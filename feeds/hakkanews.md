@@ -3882,6 +3882,78 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 
 ---
+## 立委集體收賄案大逆轉！徐永明、陳超明二審改判無罪　蘇震清判10年
+
+*2026-08-21*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-21-0.webp&q=75)
+
+【要聞中心/綜合報導】2020年爆發的前太平洋流通投資公司負責人李恒隆，為爭奪SOGO百貨經營權行賄立委案，台灣高等法院二審今天改判現任立委陳超明、前立委徐永明無罪，前立委蘇震清、廖國棟涉案部分高院駁回上訴，仍判有期徒刑10年、8年6月，可上訴。
+
+前太流公司董事長李恒隆涉嫌透過中間人郭克銘等人行賄蘇震清、廖國棟、陳超明、徐永明等人，透過公司法修法或舉辦公聽會等方式，施壓經濟部官員撤銷太流增資登記，企圖奪回SOGO經營權。
+
+![立委陳超明（左）、前立委徐永明（右）涉貪案，台灣高等法院21日二審改判兩人無罪。中央社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-21-2026-08-21-115044.webp&q=75)
+
+在涉案立委中，以蘇震清的涉案情節最為嚴重，他與李恒隆的合作關係長達五年多，期間頻繁為其召開協調會並施壓經濟部，總計收受高達2580萬元的賄款，2021年一審被依不違背職務收受賄賂罪重判有期徒刑10年。同樣受請託的廖國棟，也透過質詢與提案修法等方式協助太流公司案，共收受620萬元賄款，遭法院判處8年6月徒刑。
+
+此外，陳超明與徐永明則主要在舉辦公聽會上發揮影響力。陳超明因施壓經濟部官員出席公聽會，並以政治獻金的名義收賄，一審被判處7年8月徒刑；徐永明則因協助出面借用立法院場地舉辦公聽會，並與李恒隆有200萬元的期約賄賂，遭判處7年4月徒刑。至於另一名涉案的前立委趙正宇，其財產來源不明罪獲判無罪，僅因涉及逃漏稅被判處6個月徒刑，得併科罰金6萬元。
+
+全案經上訴後，今天二審高等法院宣判大逆轉，原本被判刑的陳超明、徐永明改判無罪，但蘇震清仍維持10年、廖國棟則維持8年6月、趙正宇維持判刑6月。
+
+![前立委蘇震清（左）和廖國棟（右）涉貪案，高院二審分別判有期徒刑10年、8年6月。中央社檔](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-21-2026-08-21-115052.webp&q=75)
+
+![客語通行語上路8年 古秀妃：檢討達標率並研議鼓勵措施](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-8.webp&q=75)
+
+![川普喊美掌握5成晶片產能 龔明鑫：2035年台積電總產能「台灣仍占7至8成」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F04%2F2026-04-27-dsc09741-3.webp&q=75)
+
+![最低工資明年漲至30900元、時薪205元 估261萬勞工受惠](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-01-file-1790834458.webp&q=75)
+
+![連假好去處！台灣設計展移師桃園 18天光雕秀、互動展免費逛](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-24-1-1.webp&q=75)
+
+![台積電加碼投資美國1000億美元 經濟部：最大產能仍留台灣](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-17-20261.webp&q=75)
+
+![全台水庫解渴！梅雨為全台帶來5.9億噸蓄水 秋季前不怕缺水](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F06%2F2026-06-15-1-12.webp&q=75)
+
+![塑膠袋短缺有解？ 經長：台塑增量5千噸明天出貨](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F04%2F2026-04-09-1.webp&q=75)
+
+![買不到塑膠袋？ 經濟部：協調通路穩定供貨、加強產能](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F03%2F2026-03-31-1-14.webp&q=75)
+
+![京華城案宣判 柯文哲遭判17年有期徒刑、褫奪公權6年](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F03%2F2026-03-27-2026-wen1761.webp&q=75)
+
+![水情吃緊 新竹地區每天減壓供水時間再提早1小時](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F03%2F2026-03-16-2-1.webp&q=75)
+
+![竹科超高壓變電所火警 2傷、1命危送醫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F03%2F2026-03-16-1-10.webp&q=65)
+
+![中東戰事衝擊半導體氦氣供應 經部：台灣目前穩定](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F03%2F2026-03-13-2026zh-1.webp&q=75)
+
+![文學柯南解碼鐵血詩人！張典婉導讀吳濁流經典小說中的女性](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-08-0.webp&q=75)
+
+![客家傳奇歌手陳永淘週六開唱！破天荒選「半世紀蛇窯」唱響《來自故鄉的風聲》](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-13-file-1791882641.webp&q=75)
+
+![台灣新戰力！首批2架全新F-16V自美升空 飛躍太平洋近期抵台](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-19-file-1787119209.webp&q=75)
+
+![陳權欣／關刀山大地震近百年 新竹人不能不知道腳下兩條斷層](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-12-1-7.webp&q=75)
+
+![強化離島反艦！國軍首公開雄風飛彈車部署](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-10-2026-1-0.webp&q=75)
+
+![解嚴39週年 賴清德：團結護民主不讓威權重返台灣](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-15-1.webp&q=75)
+
+![致癌油延燒鼎泰豐！ 急下架牛肉麵、紅油炒手等7款禮盒](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-14-2026-71.webp&q=75)
+
+![中聯毒油延燒！高雄再增29家 饗食天堂、旭集、漢來、王品都中鏢](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-08-zh-2.webp&q=75)
+
+![追中聯致癌油案 卓揆：清查360家下游、隱匿不報將重罰](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-07-zh1.webp&q=75)
+
+![致癌油風暴！中市再查中聯 不排除問題在巴西黃豆或烘烤受污染](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-06-zhzh1x1.webp&q=75)
+
+![2026風城藝術節夏日登場 7/4起連七個周六精彩演出](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F06%2F2026-06-26-1-6-e1782446312259.webp&q=75)
+
+![劇團被加碼演出「酬勞竟是兩袋麵包」 舞空術：盼藝文工作者能獲尊重](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F06%2F2026-06-12-2026wen.webp&q=60)
+
+> 原文出處：[立委集體收賄案大逆轉！徐永明、陳超明二審改判無罪　蘇震清判10年](https://hakkanews.tw/2026/08/21/298675/)｜授權：版權屬客家公共傳播基金會及公眾
+
+
+---
 ## 立院大亂鬥！沈伯洋被推墜地緊急送醫　500群眾包圍立院怒吼「拒絕黑箱」
 
 *2024-05-18*
@@ -3997,78 +4069,6 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 ![國安基金拍板進場護盤 金管會祭「限空令」提出五大救市措施](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-06-1-2.webp&q=75)
 
 > 原文出處：[立院大亂鬥！沈伯洋被推墜地緊急送醫　500群眾包圍立院怒吼「拒絕黑箱」](https://hakkanews.tw/2024/05/18/118455/)｜授權：版權屬客家公共傳播基金會及公眾
-
-
----
-## 立委集體收賄案大逆轉！徐永明、陳超明二審改判無罪　蘇震清判10年
-
-*2026-08-21*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-21-0.webp&q=75)
-
-【要聞中心/綜合報導】2020年爆發的前太平洋流通投資公司負責人李恒隆，為爭奪SOGO百貨經營權行賄立委案，台灣高等法院二審今天改判現任立委陳超明、前立委徐永明無罪，前立委蘇震清、廖國棟涉案部分高院駁回上訴，仍判有期徒刑10年、8年6月，可上訴。
-
-前太流公司董事長李恒隆涉嫌透過中間人郭克銘等人行賄蘇震清、廖國棟、陳超明、徐永明等人，透過公司法修法或舉辦公聽會等方式，施壓經濟部官員撤銷太流增資登記，企圖奪回SOGO經營權。
-
-![立委陳超明（左）、前立委徐永明（右）涉貪案，台灣高等法院21日二審改判兩人無罪。中央社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-21-2026-08-21-115044.webp&q=75)
-
-在涉案立委中，以蘇震清的涉案情節最為嚴重，他與李恒隆的合作關係長達五年多，期間頻繁為其召開協調會並施壓經濟部，總計收受高達2580萬元的賄款，2021年一審被依不違背職務收受賄賂罪重判有期徒刑10年。同樣受請託的廖國棟，也透過質詢與提案修法等方式協助太流公司案，共收受620萬元賄款，遭法院判處8年6月徒刑。
-
-此外，陳超明與徐永明則主要在舉辦公聽會上發揮影響力。陳超明因施壓經濟部官員出席公聽會，並以政治獻金的名義收賄，一審被判處7年8月徒刑；徐永明則因協助出面借用立法院場地舉辦公聽會，並與李恒隆有200萬元的期約賄賂，遭判處7年4月徒刑。至於另一名涉案的前立委趙正宇，其財產來源不明罪獲判無罪，僅因涉及逃漏稅被判處6個月徒刑，得併科罰金6萬元。
-
-全案經上訴後，今天二審高等法院宣判大逆轉，原本被判刑的陳超明、徐永明改判無罪，但蘇震清仍維持10年、廖國棟則維持8年6月、趙正宇維持判刑6月。
-
-![前立委蘇震清（左）和廖國棟（右）涉貪案，高院二審分別判有期徒刑10年、8年6月。中央社檔](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-21-2026-08-21-115052.webp&q=75)
-
-![客語通行語上路8年 古秀妃：檢討達標率並研議鼓勵措施](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-8.webp&q=75)
-
-![川普喊美掌握5成晶片產能 龔明鑫：2035年台積電總產能「台灣仍占7至8成」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F04%2F2026-04-27-dsc09741-3.webp&q=75)
-
-![最低工資明年漲至30900元、時薪205元 估261萬勞工受惠](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-01-file-1790834458.webp&q=75)
-
-![連假好去處！台灣設計展移師桃園 18天光雕秀、互動展免費逛](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-24-1-1.webp&q=75)
-
-![台積電加碼投資美國1000億美元 經濟部：最大產能仍留台灣](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-17-20261.webp&q=75)
-
-![全台水庫解渴！梅雨為全台帶來5.9億噸蓄水 秋季前不怕缺水](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F06%2F2026-06-15-1-12.webp&q=75)
-
-![塑膠袋短缺有解？ 經長：台塑增量5千噸明天出貨](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F04%2F2026-04-09-1.webp&q=75)
-
-![買不到塑膠袋？ 經濟部：協調通路穩定供貨、加強產能](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F03%2F2026-03-31-1-14.webp&q=75)
-
-![京華城案宣判 柯文哲遭判17年有期徒刑、褫奪公權6年](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F03%2F2026-03-27-2026-wen1761.webp&q=75)
-
-![水情吃緊 新竹地區每天減壓供水時間再提早1小時](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F03%2F2026-03-16-2-1.webp&q=75)
-
-![竹科超高壓變電所火警 2傷、1命危送醫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F03%2F2026-03-16-1-10.webp&q=65)
-
-![中東戰事衝擊半導體氦氣供應 經部：台灣目前穩定](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F03%2F2026-03-13-2026zh-1.webp&q=75)
-
-![文學柯南解碼鐵血詩人！張典婉導讀吳濁流經典小說中的女性](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-08-0.webp&q=75)
-
-![客家傳奇歌手陳永淘週六開唱！破天荒選「半世紀蛇窯」唱響《來自故鄉的風聲》](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-13-file-1791882641.webp&q=75)
-
-![台灣新戰力！首批2架全新F-16V自美升空 飛躍太平洋近期抵台](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-19-file-1787119209.webp&q=75)
-
-![陳權欣／關刀山大地震近百年 新竹人不能不知道腳下兩條斷層](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-12-1-7.webp&q=75)
-
-![強化離島反艦！國軍首公開雄風飛彈車部署](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-10-2026-1-0.webp&q=75)
-
-![解嚴39週年 賴清德：團結護民主不讓威權重返台灣](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-15-1.webp&q=75)
-
-![致癌油延燒鼎泰豐！ 急下架牛肉麵、紅油炒手等7款禮盒](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-14-2026-71.webp&q=75)
-
-![中聯毒油延燒！高雄再增29家 饗食天堂、旭集、漢來、王品都中鏢](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-08-zh-2.webp&q=75)
-
-![追中聯致癌油案 卓揆：清查360家下游、隱匿不報將重罰](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-07-zh1.webp&q=75)
-
-![致癌油風暴！中市再查中聯 不排除問題在巴西黃豆或烘烤受污染](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-06-zhzh1x1.webp&q=75)
-
-![2026風城藝術節夏日登場 7/4起連七個周六精彩演出](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F06%2F2026-06-26-1-6-e1782446312259.webp&q=75)
-
-![劇團被加碼演出「酬勞竟是兩袋麵包」 舞空術：盼藝文工作者能獲尊重](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F06%2F2026-06-12-2026wen.webp&q=60)
-
-> 原文出處：[立委集體收賄案大逆轉！徐永明、陳超明二審改判無罪　蘇震清判10年](https://hakkanews.tw/2026/08/21/298675/)｜授權：版權屬客家公共傳播基金會及公眾
 
 
 ---

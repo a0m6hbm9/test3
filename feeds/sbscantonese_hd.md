@@ -1,3 +1,13 @@
+## SBS廣東話新聞（2026 年 12 月 12 日）
+
+*2026-12-12*
+
+2026 年 12 月 12 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast
+
+> 原文出處：[SBS廣東話新聞（2026 年 12 月 12 日）](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/sbs-cantonese-news-2026-december-12/q0jukjmnz)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
 ## SBS晚間新聞 (2026 年 12 月 11 日)
 
 *2026-12-11*
@@ -985,13 +995,3 @@ Learn everyday English for asking about accessibility and access needs at an eve
 潘嘉浩教授 (Ivan Poon) 喜歡透過色彩繽紛的畫作，呈現自己對科學的熱愛，將顯微鏡下的世界與天馬行空的想像接軌，讓科學走進普羅大眾的日常生活。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[【人物誌】科學與藝術息息相關？ 潘嘉浩教授筆下的細胞世界](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/hic-scientist-ivan-poon-where-are-my-cells/es182h81b)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## SBS 晚間新聞 (2026 年 11 月 30 日)
-
-*2026-11-30*
-
-請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[SBS 晚間新聞 (2026 年 11 月 30 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/20261130-sbs-cantonese-nightly-news/xz6oqzxpb)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾

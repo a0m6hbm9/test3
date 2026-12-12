@@ -1,3 +1,13 @@
+## https://www.msn.com/zh-tw/news/other/%E7%8E%8B%E9%B4%BB%E8%96%87%E8%AA%8D%E4%BA%…
+
+*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+
+https://www.msn.com/zh-tw/news/other/%E7%8E%8B%E9%B4%BB%E8%96%87%E8%AA%8D%E4%BA%86%E4%B8%88%E5%A4%AB%E6%98%AF%E7%B5%B1%E6%88%B0%E9%AB%98%E5%B1%A4-%E5%BE%8B%E5%B8%AB%E6%9B%AC%E6%88%AA%E5%9C%96-%E7%B6%B2%E6%86%82-%E7%95%B6%E7%AB%8B%E5%A7%94%E6%9C%89%E5%9C%8B%E5%AE%89%E5%95%8F%E9%A1%8C/ar-AA2jjugH?ocid=msedgdhp&pc=U531&cvid=6b1bfeeb499c46bc9ea07619963eaa61&ei=12
+
+> 原文出處：[https://www.msn.com/zh-tw/news/other/%E7%8E%8B%E9%B4%BB%E8%96%87%E8%AA%8D%E4%BA%…](https://cofacts.tw/article/18igcykzp8x94)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## https://youtube.com/shorts/1mNoFQPwOcQ?si=PyNeweE1O7BaBmrU
 
 *2026-12-11｜Cofacts 真的假的（社群查核資料）*
@@ -2547,23 +2557,3 @@ https://www.facebook.com/share/r/1ek4wVzd5e/?mibextid=wwXIfr
 請大家在公共場合別忘了戴好口罩，並且家中要備好酒精，時時做好消毒，希望大家都健健康康！
 
 > 原文出處：[高度突變COVID-19新變異株PJ.2.1已經在台灣現蹤了，而衛福部的宣傳經費早已被藍白刪光光了🙄！](https://cofacts.tw/article/3abjqx4970s2o)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 各位好朋友
-
-*2026-12-10｜Cofacts 真的假的（社群查核資料）*
-
-各位好朋友
-
-人多的地方，記得帶口罩喔。
-
-台灣首例！新冠PJ.2.1變異株
-
-現蹤 30多歲男自印尼入境確診
-
-請務必口罩、酒精不離身
-
-大家互相提醒，好好保護自己。
-
-> 原文出處：[各位好朋友](https://cofacts.tw/article/313w8oapurk2q)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

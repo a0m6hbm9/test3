@@ -1,6 +1,48 @@
+## 维文：新加坡与芬兰可发挥互补优势 深化双边合作
+
+*2026-12-12*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fvivian_finland.jpg%3Fitok%3Dp_Dex7KH&q=75)
+
+我国外交部长维文访问芬兰期间，会见芬兰总统斯图布（Alexander Stubb）。（图：Facebook/Vivian Balakrishnan）
+
+我国外交部长维文昨天（11日）在赫尔辛基会见芬兰总统斯图布，双方就地缘政治局势、能源安全和多边体系的未来交换意见，并探讨如何加强双边合作。
+
+维文指出，新加坡和芬兰虽然相隔遥远，但同样是小型开放经济体，面对瞬息万变的国际局势时拥有许多共同利益。两国也都重视维护国际法和以规则为基础的国际秩序。
+
+双方还讨论如何在现有良好关系的基础上，进一步深化贸易和投资联系，并发挥两国在人工智能和新兴科技领域的互补优势。
+
+Singapore Foreign Minister Vivian Balakrishnan called on Finnish President Alexander Stubb in Helsinki on December 11. They discussed geopolitical developments, energy security and the future of the multilateral system, as well as ways to strengthen bilateral cooperation.
+
+Dr Balakrishnan noted that Singapore and Finland, though geographically distant, share many common interests as small, open economies navigating a rapidly changing world. Both countries also share a strong interest in upholding international law and a rules-based international order.
+
+The two sides also discussed how Singapore and Finland can build on their excellent bilateral ties, deepen trade and investment links, and leverage their complementary strengths in AI and emerging technologies.
+
+我国外交部长维文访问芬兰期间，会见芬兰总统斯图布（Alexander Stubb），双方就地缘政治局势、能源安全和多边体系的未来交换意见，并探讨如何进一步加强两国合作。
+
+维文在社交媒体发文说，他昨天（11日）在芬兰首都赫尔辛基会见斯图布总统。他指出，新加坡和芬兰虽然相隔遥远，但同样是小型开放经济体，面对瞬息万变的国际局势时，拥有许多共同利益。
+
+维文表示，两国都重视维护国际法和以规则为基础的国际秩序。
+
+此外，双方也探讨如何在现有良好关系的基础上，进一步深化贸易和投资联系，并发挥两国在人工智能和新兴科技领域的互补优势。
+
+维文感谢斯图布总统的热情接待，并表示双方进行了富有见地的交流。
+
+> 原文出處：[维文：新加坡与芬兰可发挥互补优势 深化双边合作](https://www.8world.com/singapore/vivian-balakrishnan-alexander-stubb-3367726)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 网购数码相机疑遇骗局 女子付款后被要求再付90元
 
 *2026-12-11*
+
+本地女子在Instagram向自称来自马来西亚的卖家购买数码相机，转账67.68元后疑遇骗局。
+
+卖家称商品因合规问题被扣留，要求她再付90元办理税务证明，并拒绝退款。
+
+女子发现另一买家也疑受骗、损失328元；警方已接获报案并展开调查。
+
+---
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2FWhatsApp%2520Image%25202026-12-12%2520at%252000.38.27.jpeg%3Fitok%3DUxVLPka0&q=75)
 
@@ -34,6 +76,14 @@
 
 *2026-12-11*
 
+全国职工总会助理秘书长杨涴淩欢迎政府加强育儿假安排，并鼓励更多雇主提前落实新措施。
+
+杨涴淩呼吁雇主营造良好的职场文化，让父母安心请假，同时公平分配工作量，肯定承担额外工作的员工。
+
+杨涴淩也希望各方继续探讨如何加强家庭看护假安排，照顾单身或没有子女、但同样肩负看护责任的员工。
+
+---
+
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F03%2F27%2Fme_childcare.png%3Fitok%3DHhmE1PH9&q=75)
 
 政府加强育儿假安排，全国职工总会助理秘书长杨涴淩对此表示欢迎。除了呼吁雇主考虑提前落实新措施之外，杨涴淩也希望亲家庭职场能兼顾所有员工的需求，各方能继续探讨如何加强家庭看护假的安排。
@@ -56,19 +106,15 @@
 
 *2026-12-11*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F04%2Fscreenshot_2024-10-04_at_9.30.32_am.png%3Fitok%3D4v85HaIb&q=75)
-
 本地上周新增14起M痘病例，今年累计病例达76起，比去年同期增加超过两倍。
 
 今年累计病例中，45%是境外输入病例，传染病管理局表示，目前没有迹象显示病毒已在社区广泛传播。
 
 大多数患者已经康复或康复进展良好，目前仍有两名患者住院治疗。
 
-Singapore recorded 14 new mpox cases last week, bringing the total number of cases this year to 76, more than triple the figure for the same period last year.
+---
 
-Imported cases account for 45% of this year's total. The Communicable Diseases Agency (CDA) says there is no evidence of widespread community transmission.
-
-Most patients have recovered or are recovering well, with two patients remaining hospitalised.
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F04%2Fscreenshot_2024-10-04_at_9.30.32_am.png%3Fitok%3D4v85HaIb&q=75)
 
 本地M痘病例单在上个星期就新增14起。不过传染病管理局表示，本地病例仍属零星个案，没有迹象显示病毒已在社区广泛传播。
 
@@ -93,6 +139,14 @@ M痘病例上周激增14起 全年累计病例增至76起
 ## 遭诱骗放弃永久居民身份 受害者损失约41万元
 
 *2026-12-11*
+
+一名受害者误信冒充中国政府官员的骗子，放弃永久居民身份并提取公积金存款，前后损失约41万元，其中约15万元是公积金存款。
+
+冒充公积金局人员行骗的案件有所增加，骗子谎称会员的公积金户头有款项被提取，并声称要把电话转接给警方。本月至今已接获至少十起通报，暂未接获蒙受金钱损失的报告。
+
+当局强调，政府官员绝不会要求公众放弃公民权或永久居民身份以提取公积金存款，也不会把公众的电话转接给警方。公众如有疑问，可拨打24小时防诈骗热线1799查询。
+
+---
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2Fscreenshot_2026-12-03_110623.png%3Fitok%3DdXdZsg2j&q=75)
 
@@ -136,6 +190,12 @@ M痘病例上周激增14起 全年累计病例增至76起
 
 *2026-12-11*
 
+国防部政务部长朱倍庆本月9日至12日到越南进行工作访问，双方探讨加强区域防务合作，促进区域和平与稳定。朱倍庆也向越方介绍我国明年担任亚细安国防部长会议主席国的工作重点。
+
+他昨天（10日）在越南首都河内出席第三届越南国际防务展。期间，他同另外九国的国防及军事高层就区域和全球安全局势交换意见。
+
+---
+
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fphoto_3.jpg%3Fitok%3DGBqWdf0D&q=75)
 
 朱倍庆同越南人民军总参谋长兼国防部副部长阮新疆会面。（图：国防部）
@@ -170,6 +230,14 @@ M痘病例上周激增14起 全年累计病例增至76起
 
 本地两家室内游乐场Kaboodle和Little Bear's House涉嫌拖欠员工薪金，人力部正在调查。截至本月9日，共有23名员工提出索偿。人力部和劳资政纠纷调解联盟（TADM）发言人答复《8视界新闻网》询问时表示，共接到17名Kaboodle员工和六名Little Bear's House员工提出的索偿申请。其中13起个案已达成付款协议，其余十起仍在调解中。联盟正同公司董事跟进商定的付款安排，协助受影响员工追回被拖欠的薪金。必要时，联盟也会转介受影响员工，让他们获得就业援助。人力部正在调查这两家公司是否因拖欠员工薪金而抵触《雇佣法令》。当局提醒雇主，它们有义务按时支付员工薪金，即使是在结束业务过程中。未能按时领取薪金的本地雇员，可向劳资政纠纷调解联盟提出索偿。联盟将通过调解，或把个案转介至雇佣纠纷索偿庭（Employment Claims Tribunal）裁决，协助员工追回薪金。有需要的员工可通过劳资政纠纷调解联盟网站寻求协助。根据谷歌地图上的商家信息，截至今天（11日），这两家室内游乐场已被标记为“暂时停业”。
 
+两家室内游乐场Kaboodle和Little Bear’s House涉嫌拖欠员工薪金，人力部正在调查。
+
+劳资政纠纷调解联盟共接获23名员工提出的薪金索偿申请。
+
+其中13起个案已达成付款协议，其余10起仍在调解中。
+
+---
+
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fkabooodle_little_bear.png%3Fitok%3Dp17Tm041&q=75)
 
 本地两家室内游乐场Kaboodle和Little Bear's House涉嫌拖欠员工薪金，人力部正在调查。（图：Facebook）
@@ -186,19 +254,15 @@ M痘病例上周激增14起 全年累计病例增至76起
 
 *2026-12-11*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F07%2Fistock-1056779176_handcuff_arrest.png%3Fitok%3DtiurrWJJ&q=75)
-
 宏茂桥发生持刀伤人案，一名52岁男子涉嫌用美工刀割伤一名63岁男子后逃离现场。两人相信互相认识。
 
 伤者腹部和左前臂有割伤，清醒送院。警方当天逮捕嫌犯，并起获一把美工刀和疑似受管制毒品的物品。
 
 涉案男子明天（12日）将被控持危险武器蓄意伤人。警方仍在调查涉嫌毒品相关罪行。
 
-A 52-year-old man allegedly injured a 63-year-old man with a penknife in Ang Mo Kio before fleeing the scene. The two men are believed to know each other.
+---
 
-The victim sustained cuts to his abdomen and left forearm and was taken to hospital conscious. Police arrested the suspect on the same day and seized a penknife and substances believed to be controlled drugs.
-
-The suspect will be charged tomorrow (Dec 12) with voluntarily causing hurt by dangerous weapon. Investigations into suspected drug-related offences are ongoing.
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F07%2Fistock-1056779176_handcuff_arrest.png%3Fitok%3DtiurrWJJ&q=75)
 
 一名52岁男子涉嫌今早（11日）在宏茂桥一带持美工刀割伤一名63岁男子，并在事后逃离现场。涉案男子同一天被警方逮捕，并将于明天（12日）被控上法庭。
 
@@ -221,6 +285,14 @@ The suspect will be charged tomorrow (Dec 12) with voluntarily causing hurt by d
 ## 南大前高管滥用职权谋私利逾22万元 判监50个月又11周
 
 *2026-12-11*
+
+南洋理工大学63岁前高管滥用职权谋取私利逾22万元，被判坐牢50个月又11个星期。
+
+被告通过隐瞒利益关系、操纵报价和虚报项目费用等手段犯案，促使大学及旗下机构支付至少22万3000元。其中，有13万6000元属于公共资金，涉案款项已全数归还。
+
+被告早前被裁定43项罪名成立，包括欺骗、洗钱、刑事失信及违反《防止贪污法令》，另有77项类似控状纳入量刑考量。
+
+---
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fscreenshot_2026-12-11_230534.png%3Fitok%3DcQIKkjpK&q=75)
 
@@ -270,19 +342,15 @@ The suspect will be charged tomorrow (Dec 12) with voluntarily causing hurt by d
 
 *2026-12-11*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F05%2F12%2Fezgif.com-webp-to-jpg-converter_4.jpg%3Fitok%3DPsXtlUt9&q=75)
-
 淡马锡携手环球音乐集团，计划投资8亿美元成立合资公司，计划通过成立合资公司投资8亿美元，专注收购和开发来自大中华地区及海外华人市场的音乐版权资产。
 
 合资公司名为Strait Music，相关音乐作品将由环球音乐集团负责相关管理和发行，音乐出版版权则由旗下的环球音乐出版集团负责管理。
 
 淡马锡看好音乐版权收益的投资潜力，希望借此拓展另类投资，与现有投资组合相辅相成。成立合资公司的计划仍须获得监管机构批准。
 
-Temasek and Universal Music Group plan to invest US$800 million in a joint venture focused on music catalogues from Greater China and the Chinese diaspora.
+---
 
-The venture, Strait Music, will acquire and develop music catalogues, with UMG overseeing their management and distribution. Music publishing rights will be administered by Universal Music Publishing Group
-
-Temasek sees opportunities in music royalties as part of its broader investment diversification strategy.The formation of the joint venture is subject to relevant regulatory approvals
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F05%2F12%2Fezgif.com-webp-to-jpg-converter_4.jpg%3Fitok%3DPsXtlUt9&q=75)
 
 淡马锡控股携手环球音乐集团（Universal Music Group），计划通过成立合资公司投资8亿美元，专注收购和开发来自大中华地区及海外华人市场的音乐版权资产。根据亚洲新闻台CNA的报道，淡马锡和全球市值最大的上市唱片公司环球音乐集团今天（11日）发表联合声明说，合资公司名为Strait Music，将通过收购和开发音乐版权资产，提升这些资产的价值。相关音乐作品将由环球音乐集团负责管理和发行，音乐出版版权则由旗下的环球音乐出版集团（Universal Music Publishing Group）负责管理。淡马锡全球投资中国区主席吴亦兵表示，音乐版权税收益具有投资吸引力，是淡马锡整体另类投资策略的一部分，可与现有以股权投资为主的投资组合相辅相成。”成立合资公司的计划仍须获得相关监管机构批准。
 
@@ -295,6 +363,14 @@ Universal Music Group
 ## 更多江苏企业到我国投资 借道新加坡拓展国际市场
 
 *2026-12-11*
+
+我国与中国江苏省今年上半年的双边贸易额同比增长25%。刘燕玲鼓励两地企业发挥互补优势，携手拓展区域和全球市场。
+
+新苏经贸合作白皮书显示，截至去年9月底，在我国开展业务的江苏企业在约13个月内增加约25%，累计投资额同期增加约8%。新进驻企业主要采取轻资产运营模式。
+
+刘燕玲说，我国明年将担任亚细安轮值主席国，这也为新加坡和江苏企业携手拓展区域市场提供契机。
+
+---
 
 越来越多中国江苏企业到我国投资，并以我国作为拓展国际市场的基地。我国与中国江苏省今年上半年的双边贸易额同比增长25%。能源、贸易及工业部高级政务部长刘燕玲鼓励两地企业发挥各自优势，携手拓展区域市场。
 
@@ -328,6 +404,14 @@ Universal Music Group
 
 *2026-01-21*
 
+全国奥理会进一步调整大赛奖金计划，我国运动员今后在亚运会和奥运会上，最多可分别凭三面个人金牌、三面银牌和三面铜牌获得奖金。
+
+新制度下，亚运会和奥运会个人项目的最高奖金总额分别为105万元和525万元。这次调整是在今年1月宣布提高多面金牌奖金的基础上，进一步肯定多次夺得奖牌的运动员的表现。
+
+全国奥理会今晚向今年共和联邦运动会和亚运会的奖牌得主颁发总额174万5000元的奖金，泳将颜欣慧和短跑名将珊蒂各获30万元。
+
+---
+
 新加坡全国奥理会进一步调整大赛奖金计划，我国运动员今后在亚运会和奥运会上，最多可凭三面个人金牌、三面银牌和三面铜牌获得奖金。这意味着，运动员在亚运会和奥运会的个人项目中，最高可分别获得105万元和525万元奖金。
 
 全国奥理会今天（11日）发文告说，这次调整是在今年1月宣布提高东运会、共和联邦运动会和亚运会多面金牌奖金的基础上，进一步肯定多次夺得奖牌的运动员的表现。
@@ -356,33 +440,117 @@ Universal Music Group
 
 
 ---
-## 网络安全事故大增 网安局设沙盒环境借助AI加强防御
+## OpenAI推出新一代模型 提高执行多种任务的能力
 
 *2026-12-11*
 
-网络安全局正在设立涵盖多个关键领域的沙盒环境，以分享有效运用人工智能加强网络防御的经验。
+OpenAI推出新一代AI模型Astra 6.3，称多任务执行能力较上一代提升，并把安全列为优先考量。
 
-本地自今年9月以来，每月平均通报的网络安全事故数量是今年首八个月的三倍。随着人工智能技术发展，网络攻击的速度将加快，波及范围也将扩大。
+新模型在编程、视觉设计、机械工程、游戏、娱乐和银行业务等领域表现更好，也可直接理解音频和视频内容。
 
-政府将着重提高网络安全专业标准、培养下一代网络安全人才，以及确保各机构为自身的网络安全防御承担责任。
+在外界担忧先进AI可能自行改进之际，奥尔特曼强调Astra 6.3不具备“递归式自我改进”能力。
 
-Cybersecurity incidents surge as Cyber Security Agency sets up sandbox to strengthen defences with AI
+---
 
-The Cyber Security Agency is setting up a sandbox environment covering multiple critical sectors to share experience on the effective use of artificial intelligence to strengthen cyber defences.
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F13%2F2026-09-13_19h54_08_0.png%3Fitok%3DBH_M17om&q=75)
 
-Since September this year, the average number of cybersecurity incidents reported each month in Singapore has been three times that of the first eight months of the year. As AI technology develops, cyberattacks will become faster and their impact will spread more widely.
+人工智能聊天机器人ChatGPT的开发商OpenAI推出新一代人工智能模型，提高执行多种任务的能力，同时把安全列为优先考量。
 
-The government will focus on raising professional cybersecurity standards, nurturing the next generation of cybersecurity talent, and ensuring organisations take responsibility for their own cyber defences.
+《法新社》报道，OpenAI推出的新模型Astra 6.3，在编写电脑程序、视觉设计、机械工程、游戏、娱乐和银行业务等领域，表现都比上一代模型出色。
 
-本地每月平均通报的网络安全事故，自9月以来大幅增加，是今年前八个月的三倍。为加强网络防御，网络安全局（CSA）正在设立一个涵盖不同关键领域的沙盒环境，以分享有效利用人工智能，加强网络防御的经验。
+新模型也能直接理解音频和视频内容，无需先将音频转换成文字，或从视频中提取静态画面。
 
-数码发展及新闻部长杨莉明今天（11日）傍晚在网络安全颁奖典礼上致辞时说，随着人工智能的能力会不断增强，越来越多的网络攻击将借助人工智能发起，攻击的速度会加快，波及范围也将更广。
+OpenAI推出新模型之际，业界内外要求放慢先进人工智能技术研发步伐的呼声日益高涨。外界尤其担心，人工智能最终能在没有人类监督的情况下，自行开发更先进的模型。这项技术称为“递归式自我改进”（RSI）。
 
-部长说：“鉴于我们日常生活的方方面面都依赖于数码系统，一次成功的网络攻击可能会造成广泛的危害，扰乱支付和交通等基本服务。”
+OpenAI首席执行官奥尔特曼强调，新模型并不具备这类自我改进的能力。
 
-为加强我国的网络防御，部长提出三项优先任务，分别是提高专业标准、培养下一代网络安全人才，以及确保各组织机构为自身的网络安全防御承担负责。
+OpenAI也强调，安全仍是新模型的优先考量。与上一代模型相比，新模型在网络安全、生物和化学研究，以及递归式自我改进方面的能力，都没有增强或减弱。
 
-> 原文出處：[网络安全事故大增 网安局设沙盒环境借助AI加强防御](https://www.8world.com/singapore/jo-teo-at-cybersecurity-awards-3367556)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[OpenAI推出新一代模型 提高执行多种任务的能力](https://www.8world.com/world/openai-unveils-new-model-gpt-63-astra-3367731)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 普京同意在东正教圣诞节期间同乌克兰停火
+
+*2026-12-12*
+
+普京同意俄乌在元旦和明年1月初东正教圣诞节期间停火，乌克兰也表示支持。
+
+特朗普称，停火拟定于12月31日至1月2日、1月6日至8日；双方也考虑12月24日至26日停火。
+
+俄乌将展开新一轮战俘交换，让3404名战俘返乡；美国特使称将是开战以来最大规模。
+
+---
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F19%2F2026-05-18t111454z_701580152_rc2mblawi755_rtrmadp_3_russia-putin.jpg%3Fitok%3DinIRdoS3&q=75)
+
+俄罗斯总统普京同意在元旦和明年1月初的东正教圣诞节期间，同乌克兰停火。乌克兰也表示支持停火建议。
+
+《路透社》报道，美国总统特朗普在社交媒体发文说，他同普京进行了富有成效的电话会谈。普京同意从这个月31日到明年1月2日，以及明年1月6日到8日停火。俄乌双方也在考虑在这个月24日到26日的圣诞节期间停火。
+
+乌克兰总统泽连斯基同特朗普通电话后表示，乌方支持在节日期间停火，各方将尽快敲定停火细节。他希望一切顺利，并希望这次停火结束后，双方不必再重返战场。
+
+俄罗斯总统外交政策顾问乌沙科夫透露，停火建议是由普京提出的，并获得特朗普支持。
+
+另一方面，特朗普表示，他同普京也敲定了早前达成的战俘交换协议。俄乌双方将展开新一轮战俘交换行动，让总共3404名战俘返回家园。
+
+美国特使威特科夫表示，下个星期的战俘交换行动将是俄乌战争爆发以来规模最大的一次。美国特使将在新的一年继续推进和平谈判。
+
+基辅市中心发生汽车炸弹袭击 一名将领和另外三人死亡
+
+![基辅市中心发生汽车炸弹袭击 一名将领和另外三人死亡](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fscreenshot_2026-12-05_073011_0.png%3Fitok%3DuEGELJ1_&q=75)
+
+乌克兰东南部巴士遭袭20死11伤 乌方指俄军所为
+
+![乌克兰东南部巴士遭袭20死11伤 乌方指俄军所为](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F937546819_1689982402765798_3711873343411972576_n.jpg%3Fitok%3DRNC0qgHF&q=75)
+
+不设俄乌停战时间表 普京誓言全面夺取顿涅茨克州
+
+![不设俄乌停战时间表 普京誓言全面夺取顿涅茨克州](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fscreenshot_2026-12-10_222826.png%3Fitok%3DuDcw7SNv&q=75)
+
+> 原文出處：[普京同意在东正教圣诞节期间同乌克兰停火](https://www.8world.com/world/putin-agreed-to-ukraine-holiday-ceasefires-3367721)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 基辅市中心发生汽车炸弹袭击 一名将领和另外三人死亡
+
+*2026-12-12*
+
+基辅市中心发生汽车炸弹袭击，造成乌克兰准将西尔琴科等四人死亡。
+
+乌克兰指责俄罗斯发动恐怖袭击，称这是企图破坏乌克兰社会和政治稳定；俄罗斯未置评。
+
+泽连斯基称主要嫌犯是一名与俄罗斯有联系的退役军人，已离开乌克兰。
+
+---
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fscreenshot_2026-12-05_073011_0.png%3Fitok%3D9zAWYvND&q=75)
+
+乌克兰首都基辅市中心发生汽车炸弹袭击。（图：路透社）
+
+乌克兰首都基辅市中心发生汽车炸弹袭击，造成一名将领和另外三人死亡。乌克兰指责俄罗斯发动恐怖袭击，企图破坏乌克兰的稳定。
+
+与此同时，乌克兰东南部扎波罗热的两辆巴士星期五也遭到俄军袭击，造成至少25人死亡。
+
+《路透社》报道，在基辅爆炸事件中丧命的包括乌克兰北方作战司令部副司令西尔琴科准将。他曾在2023年获颁乌克兰最高荣誉“乌克兰英雄”称号。
+
+这是俄罗斯2022年全面入侵乌克兰以来，基辅首次发生这类袭击事件。
+
+乌克兰总统泽连斯基透露，爆炸案的主要嫌犯是一名同俄罗斯有联系的退役军人，目前已离开乌克兰。
+
+乌克兰国家安全局认为，这起袭击是俄罗斯有系统地破坏乌克兰社会和政治稳定的行动之一。
+
+基辅市中心发生汽车炸弹袭击 一名将领和另外三人死亡
+
+乌克兰东南部巴士遭袭20死11伤 乌方指俄军所为
+
+![乌克兰东南部巴士遭袭20死11伤 乌方指俄军所为](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F937546819_1689982402765798_3711873343411972576_n.jpg%3Fitok%3DRNC0qgHF&q=75)
+
+不设俄乌停战时间表 普京誓言全面夺取顿涅茨克州
+
+![不设俄乌停战时间表 普京誓言全面夺取顿涅茨克州](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fscreenshot_2026-12-10_222826.png%3Fitok%3DuDcw7SNv&q=75)
+
+> 原文出處：[基辅市中心发生汽车炸弹袭击 一名将领和另外三人死亡](https://www.8world.com/world/kyiv-car-bomb-3367716)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -390,23 +558,17 @@ The government will focus on raising professional cybersecurity standards, nurtu
 
 *2026-12-11*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fscreenshot_2026-12-05_073011.png%3Fitok%3DE11KB_EO&q=75)
-
-美国威斯康星州密尔沃基市一座伊斯兰中心外发生枪击案。（图：CNN）
-
 美国威斯康星州密尔沃基市一座伊斯兰中心外星期五发生枪击案，造成一死一伤，枪手也被击毙。
 
 警方说，19岁枪手开车抵达后下车扫射；一名目击案发的持枪人士开枪击中枪手。
 
 警方在现场搜获枪手多件武器和纳粹标志；初步调查显示袭击针对穆斯林群体。
 
-1 dead, 1 injured in shooting outside Islamic centre in US; gunman shot dead
+---
 
-A shooting outside an Islamic centre in Milwaukee, Wisconsin on Friday left one person dead and another injured, and the gunman was also shot dead.
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fscreenshot_2026-12-05_073011.png%3Fitok%3DE11KB_EO&q=75)
 
-Police said the 19-year-old gunman arrived by car before getting out and opening fire; an armed person who witnessed the incident then shot the gunman.
-
-Police recovered multiple weapons and Nazi symbols from the scene, and preliminary investigations showed the attack targeted the Muslim community.
+美国威斯康星州密尔沃基市一座伊斯兰中心外发生枪击案。（图：CNN）
 
 美国威斯康星州密尔沃基市一座伊斯兰中心外发生枪击案，造成一人死亡、一人受伤，枪手也遭击毙。
 
@@ -428,21 +590,17 @@ Police recovered multiple weapons and Nazi symbols from the scene, and prelimina
 
 *2026-12-11*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F937546819_1689982402765798_3711873343411972576_n.jpg%3Fitok%3DP6XCJhKb&q=75)
-
-俄罗斯被指袭击乌克兰东南部一辆巴士。（图：X/@ZelenskyyUa）
-
 乌克兰地方官员指俄罗斯袭击东南部扎波罗热市一辆巴士，造成20人死亡、11人受伤，伤者包括一名儿童。
 
 乌克兰首都基辅市中心同一天也发生汽车炸弹爆炸事件，造成四人死亡。
 
-20 killed in Russian strike on a bus in southeastern Ukraine
+死者包括一名乌克兰高级军事指挥官。
 
-A Russian attack on a bus in Ukraine's southeastern city of Zaporizhzhia killed 20 people and injured 11 others, including a child, according to a local official.
+---
 
-Regional governor Mykhailo Semikin said the attack took place on Dec 11, with the casualties reported in a Telegram post.
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F937546819_1689982402765798_3711873343411972576_n.jpg%3Fitok%3DP6XCJhKb&q=75)
 
-Separately, a car bomb explosion in central Kyiv on the same day killed four people, including a senior Ukrainian military commander, according to AP.
+俄罗斯被指袭击乌克兰东南部一辆巴士。（图：X/@ZelenskyyUa）
 
 乌克兰一名地方官员说，俄罗斯袭击乌克兰东南部一辆巴士，造成20人死亡、11人受伤，伤者包括一名儿童。
 
@@ -458,23 +616,17 @@ Separately, a car bomb explosion in central Kyiv on the same day killed four peo
 
 *2026-12-11*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t102710z_1807120715_rc2m5papl2yp_rtrmadp_3_japan-economy-defence.jpg%3Fitok%3DyhhIMMWO&q=75)
-
-日本首相高市早苗（左）接收安全保障专家小组的建议报告。（图：路透社）
-
 日本宣布未来五年国防预算将增加54%，达到66.3万亿日元（约5300多亿新元），但仍低于美国要求盟友达到国内生产总值3.5%的目标。
 
 日本计划增加弹药和远程导弹储备、采购军用无人机，并利用人工智能提升军事能力。
 
 日本首相高市早苗表示，面对日益严峻的周边安全局势，日本将在通过外交维护和平与稳定的同时，加强国防能力。
 
-Japan sets $530 billion defence plan as US presses allies for more
+---
 
-Japan has announced a 54% increase in its defence budget over the next five years to 66.3 trillion yen (about S$530 billion). Average annual spending will reach around 13.3 trillion yen, equivalent to 1.9% of its current fiscal year's GDP.
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t102710z_1807120715_rc2m5papl2yp_rtrmadp_3_japan-economy-defence.jpg%3Fitok%3DyhhIMMWO&q=75)
 
-Including defence industry and civilian infrastructure spending, total defence-related expenditure will reach around 90 trillion yen over five years, still below the US target of 3.5% of GDP.
-
-Japan plans to expand ammunition and long-range missile stockpiles, acquire military drones and use AI to strengthen its defence capabilities. Prime Minister Sanae Takaichi said the buildup aims to protect the country amid growing regional security challenges.
+日本首相高市早苗（左）接收安全保障专家小组的建议报告。（图：路透社）
 
 日本政府宣布，未来五年的国防预算将大幅增加54%，达到66.3万亿日元，约相当于5300多亿新元。
 
@@ -495,6 +647,14 @@ Japan plans to expand ammunition and long-range missile stockpiles, acquire mili
 ## 捡到17万新元当“神的礼物”花掉 日本癌末男吃牢饭
 
 *2026-12-11*
+
+日本仙台43岁癌末男子捡走装有约17万新元的袋子，被判监禁6个月。
+
+他被指花掉约14万新元到越南、日本伊势旅行及治疗癌症，并在7月被捕。
+
+辩方称，他仅剩两三个月生命、请求缓刑；法官认为不适合缓刑，他还须向保险公司分期赔偿。
+
+---
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F07%2Fhandcuff_file_photo_istock_arrest.png%3Fitok%3DefKFv21e&q=75)
 
@@ -519,6 +679,14 @@ Japan plans to expand ammunition and long-range missile stockpiles, acquire mili
 ## 澳多行业连遭网袭 阿尔巴尼斯将晤AI巨头讨论对策
 
 *2026-12-11*
+
+澳洲总理阿尔巴尼斯将在下周G20峰会期间，会见Anthropic、Alphabet和OpenAI领导人，讨论近期大规模网络攻击。
+
+澳洲零售、银行、服务及政府系统接连遇袭；伍尔沃斯等企业受影响，数百万澳洲人个人数据被暴露。
+
+伍尔沃斯线上平台连续4天关闭，本周股价跌6.7%，市值缩水约25亿新元；监管机构促企业立即通报网络事件。
+
+---
 
 澳大利亚总理阿尔巴尼斯（ Anthony Albanese ）将与主要人工智能公司的领导人会面，讨论澳洲近期遭遇的一波大规模网络攻击。
 
@@ -554,21 +722,15 @@ Japan plans to expand ammunition and long-range missile stockpiles, acquire mili
 
 *2026-12-11*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t085405z_1950055085_rc2r3pa71wad_rtrmadp_3_france-budget.jpg%3Fitok%3DKcXqCJdG&q=75)
-
 法国总理勒科尔尼挺过国会首轮不信任动议表决，暂时化解下台危机。
 
 反对派不满勒科尔尼动用宪法权力，未经国会表决就通过部分预算案。极左派提出的不信任动议仅获125票支持，远低于推翻政府所需的288票。
 
 社会党议员也提出另一项不信任动议，但外界普遍认为，同样难以获得足够支持。
 
-French PM survives no-confidence motions
+---
 
-French Prime Minister Sébastien Lecornu survived two no-confidence votes after invoking constitutional powers to push through part of the 2027 social security budget without a parliamentary vote.
-
-The first motion, tabled by the far left, secured only 125 votes, far short of the 288 needed to topple the government.
-
-A separate motion filed by the Socialists also failed, receiving 172 votes, temporarily easing the threat to Lecornu's government.
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t085405z_1950055085_rc2r3pa71wad_rtrmadp_3_france-budget.jpg%3Fitok%3DKcXqCJdG&q=75)
 
 法国总理勒科尔尼（Sébastien Lecornu）挺过国会首轮不信任动议表决，暂时化解下台危机。
 
@@ -587,6 +749,14 @@ no-confidence motion
 ## 【一文看懂】内坦亚胡“下台不退场” 接下来他将面对什么？
 
 *2026-12-11*
+
+以色列前总理内坦亚胡在艾森科特联盟赢得国会信任投票后下台，结束逾18年执政。
+
+内坦亚胡誓言继续政治斗争；但贪腐案、国际刑事法院逮捕令和新政府调查都可能限制其复出。
+
+艾森科特承诺组阁后14天内设国家调查委员会，审查哈马斯袭击前后当局行动；若认定内坦亚胡有责，或影响其再任公职。
+
+---
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F29%2Fscreenshot_2026-11-29_065712.png%3Fitok%3Df7qv9Hlb&q=75)
 
@@ -648,15 +818,17 @@ no-confidence motion
 
 日本猕猴Punch离世，年仅一岁。它曾因抱着猩猩玩偶的可爱模样走红全球。日本富士新闻网（FNN）报道，千叶县市川市动植物园今天（11日）发布公告证实，雄性日本猕猴Punch于当地时间中午12点10分在园内动物医院死亡。据报道，Punch从前天（9日）开始出现食欲不振的情况，随后在园内动物医院接受药物等治疗。不过，Punch的心跳逐渐减弱，兽医虽进行心脏按摩等急救措施，仍未能挽回它的生命。园方也在公告中向一直以来给予Punch温暖关怀的民众表达谢意。市川市市长田中甲也通过市政府官方YouTube频道宣布Punch离世的消息。市川市目前正调查Punch的确切死因。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
-
-网红日本猕猴 Punch。（图：路透社）
-
 曾因抱着猩猩玩偶的可爱模样走红全球的日本猕猴Punch离世，年仅一岁。
 
 Punch前天开始出现食欲不振的情况，接受药物治疗后，心跳逐渐减弱，兽医虽展开急救，仍未能挽回它的生命。
 
 园方感谢民众一直以来给予Punch的温暖关怀，当局目前正调查它的确切死因。
+
+---
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3Di1Kf8pDo&q=75)
+
+网红日本猕猴 Punch。（图：路透社）
 
 日本猕猴Punch离世，年仅一岁。它曾因抱着猩猩玩偶的可爱模样走红全球。
 
@@ -694,6 +866,14 @@ Punch前天开始出现食欲不振的情况，接受药物治疗后，心跳逐
 
 *2026-12-11*
 
+日本在靠近俄罗斯的北海道部署远程导弹，今天正式投入运作。这是日本部署的第三套陆基反击导弹系统。
+
+俄罗斯指有关部署直接威胁国家安全，影响东北亚地区的和平与稳定，并警告将采取反制措施。
+
+日本则驳斥俄方指控，强调有关部署旨在加强威慑能力，降低日本遭受武装攻击的风险。
+
+---
+
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimage-78200e7f-ezgif.com-webp-to-jpg-converter.jpg%3Fitok%3DrvcS9deW&q=75)
 
 日本陆上自卫队在静冈县东富士演习场部署的25式高速滑翔弹发射车。（图：共同社）
@@ -714,119 +894,9 @@ Punch前天开始出现食欲不振的情况，接受药物治疗后，心跳逐
 
 
 ---
-## 印度8岁女童疑遭性侵杀害 19岁嫌犯拒捕被警方击毙
-
-*2026-12-11*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Findia.jpg%3Fitok%3DNeqV69_B&q=75)
-
-印度一名8岁女童疑遭两名男子性侵后被杀死。（图：今日印度）
-
-印度泰米尔纳德邦（Tamil Nadu）发生骇人案件，一名8岁女童疑遭两名男子性侵后被杀死，遗体被埋在一所房屋后方。这起案件是在警方调查女童16岁姐姐怀孕一事时曝光。
-
-印度媒体《今日印度》（India Today）报道，19岁嫌犯今天（11日）凌晨因拒捕并持刀袭警，遭警方开枪击毙。
-
-报道称，两姐妹来自一个育有五名孩子的家庭，父亲已经去世，母亲则在国外工作。
-
-由于祖父母无力照顾所有孩子，16岁的长女被安排入住纳加帕蒂南县（Nagapattinam）一所儿童保护中心。
-
-据报道，少女通过社交平台Instagram认识来自卡拉库里奇县（Kallakurichi） 19岁男子高塔姆（Gautham），之后带着8岁的妹妹前往当地与他见面。
-
-两姐妹在那里逗留数天后，少女独自返回儿童保护中心，将妹妹留在高塔姆身边。
-
-少女本月6日因腹痛被送院检查，医生发现她已经怀孕，随后报警。警方在调查她与高塔姆的关系时，发现曾同行的8岁妹妹已经失踪，于是展开搜寻。
-
-警方最终在钦纳塞勒姆（Chinnasalem）一所房屋后方的坑洞中发现女童遗体，并将遗体送往政府医院验尸。
-
-初步调查显示，高塔姆曾把两姐妹带到朋友维杰（Vijay）的住所。高塔姆和维杰涉嫌性侵8岁女童，女童死亡后，两人被指在屋后挖坑埋尸，企图掩盖罪行。维杰的母亲乌玛德维也涉嫌协助隐瞒案件。
-
-警方已经逮捕维杰和乌玛德维，并援引包括绑架未成年人、性侵、谋杀及协助谋杀在内的八项法律条文立案调查。
-
-报道指出，高塔姆案发后潜逃。警方根据相关口供追查其下落，今天（11日）凌晨约5点，在蒂鲁瓦鲁尔（Tiruvarur）发现他从公共巴士下车后上前逮捕。
-
-警方称，高塔姆拒捕并持刀袭击警员，造成三人受伤。一名警察督察警告无效后，出于自卫开枪击中他的左胸。
-
-高塔姆过后被送往医院后被证实死亡，受伤警员目前仍在接受治疗。
-
-> 原文出處：[印度8岁女童疑遭性侵杀害 19岁嫌犯拒捕被警方击毙](https://www.8world.com/world/8-year-old-raped-and-killed-3367331)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 哈里王子夫妇和马克龙等名人护照资料恐外泄 英国展开调查
-
-*2026-12-11*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-07t120753z_1112958319_rc2q3oa70k6j_rtrmadp_3_britain-royals-meghan.jpg%3Fitok%3DEA2bU6yy&q=75)
-
-英国哈里王子夫妇、法国总统马克龙等国际知名人士的护照资料疑似因网络安全漏洞外泄，英国政府正紧急调查。
-
-一名网络安全研究员声称，通过六国移民系统的安全漏洞取得数百万人的个人资料，包括护照和签证申请资料，并公开部分经过遮盖处理的文件。
-
-研究员表示，有关漏洞已修复，公开文件是为了证明资料外泄风险。不过，英国广播公司尚无法独立核实文件的真实性。
-
-Harry, Meghan and UK ex-PMs' passports appear to have been exposed in breach
-
-Passport details reportedly belonging to Prince Harry, his wife Meghan and French President Emmanuel Macron may have been exposed through cybersecurity flaws. The UK government is urgently investigating the incident.
-
-Security researcher Eaton Zveare said he accessed millions of passport and visa records through vulnerabilities in the immigration systems of six countries, including Nigeria, Ethiopia and Ghana. He published partially redacted documents, but the BBC could not independently verify their authenticity.
-
-Zveare said the security flaws had been fixed. UK Defence Secretary Wes Streeting described the incident as apparently involving an ethical hacker, while authorities continued to investigate.
-
-英国哈里王子夫妇、法国总统马克龙等国际知名人士的护照资料疑似因网络安全漏洞外泄，英国政府正紧急调查事件。
-
-英国广播公司BBC报道，网络安全研究员兹维尔（Eaton Zveare）说，他通过尼日利亚、埃塞俄比亚、加纳、赞比亚、斐济和斯里兰卡六国移民系统的安全漏洞，获取了数百万人的个人资料，包括护照和签证申请资料。
-
-他在网上公开部分内容经过遮盖的文件，包括疑似属于英国前首相布莱尔和约翰逊的护照资料。
-
-兹维尔说，有关安全漏洞已经修复。不过，英国广播公司无法独立核实这些文件的真实性。
-
-兹维尔受访时说，他公开这些文件，是为了证明有关安全漏洞确实可能导致个人资料外泄，而不只是理论上的风险。
-
-英国国防部长斯特里廷（Wes Streeting）接受英国广播公司访问时表示，当局仍在厘清事件的来龙去脉。
-
-他说，事件看来是所谓的“道德黑客”所为。这类黑客通过测试政府和企业的网络系统，找出并揭示安全漏洞。
-
-> 原文出處：[哈里王子夫妇和马克龙等名人护照资料恐外泄 英国展开调查](https://www.8world.com/world/harry-meghan-and-uk-ex-pms-passports-appear-to-have-been-exposed-in-3367266)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 内坦亚胡卸任数小时后 吁支持者上街抗议新政府
-
-*2026-12-11*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-10t183700z_390151664_rc235patnqvw_rtrmadp_3_israel-politics.jpg%3Fitok%3De07ygg45&q=75)
-
-以色列前总理内坦亚胡卸任数小时后，呼吁支持者走上街头，抗议新总理艾森科特领导的政府。
-
-内坦亚胡在社媒发文，呼吁支持者踊跃参加明晚在特拉维夫举行的示威活动，声称要拯救国家。
-
-有关示威地点过去也曾举行大规模反对内坦亚胡的抗议活动。
-
-Netanyahu calls for protests against new Israeli government hours after leaving office
-
-Former Israeli Prime Minister Benjamin Netanyahu urged supporters to take to the streets just hours after leaving office, protesting against the new government led by Gadi Eisenkot.
-
-Netanyahu called on supporters through social media to join a demonstration in Tel Aviv on Dec 12, saying it was necessary to save the country.
-
-The protest is set to take place at a location that previously hosted large demonstrations against Netanyahu.
-
-《法新社》报道，内坦亚胡在社交媒体发文，呼吁支持者踊跃参加明晚（12日）在特拉维夫举行的示威活动，以拯救国家。
-
-这次示威的地点，也曾举行大规模反对内坦亚胡的抗议活动。
-
-anti government protest
-
-> 原文出處：[内坦亚胡卸任数小时后 吁支持者上街抗议新政府](https://www.8world.com/world/israeli-ex-pm-netanyahu-urges-demonstrations-against-new-government-3367211)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
 ## 欧联：伯恩茅斯2比3爆冷负比尔森胜利 五连胜终结跌至第四
 
 *2026-12-11*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-10t204517z_1587279961_up1emca1lngmq_rtrmadp_3_soccer-europa-bou-plz.jpg%3Fitok%3DKaBQESjG&q=75)
-
-英格兰伯恩茅斯在第六轮比赛中爆冷，以2比3败给捷克比尔森胜利队，终结五连胜，从积分榜榜首滑落到第四位。（图：路透社）
 
 欧洲杯足球联赛第六轮，伯恩茅斯2比3爆冷不敌比尔森胜利，五连胜终结，排名从榜首跌至第四。
 
@@ -834,9 +904,11 @@ anti government protest
 
 莱沃库森、本菲卡和体育米兰分别大胜；水晶宫和马赛则各自战平对手。
 
-Europa League: Bournemouth upset 3-2 by Viktoria Plzen, five-match winning streak ends as they slip to fourth
+---
 
-In the sixth round of the Europa League, Bournemouth suffered a shock 3-2 defeat by Viktoria Plzen, ending their five-match winning streak and dropping from top spot to fourth in the standings. Juventus thrashed Hapoel Be'er Sheva 5-1 away to climb to the top of the table. Bayer Leverkusen, Benfica and AC Milan also recorded emphatic wins, while Crystal Palace and Marseille were each held to draws.
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-10t204517z_1587279961_up1emca1lngmq_rtrmadp_3_soccer-europa-bou-plz.jpg%3Fitok%3DKaBQESjG&q=75)
+
+英格兰伯恩茅斯在第六轮比赛中爆冷，以2比3败给捷克比尔森胜利队，终结五连胜，从积分榜榜首滑落到第四位。（图：路透社）
 
 欧洲杯足球联赛消息：英格兰伯恩茅斯在第六轮比赛中爆冷，以2比3败给捷克比尔森胜利队，终结五连胜，从积分榜榜首滑落到第四位。客场作战的意大利尤文图斯则以5比1，狂胜以色列贝尔谢巴工人队，跃升榜首。德国莱沃库森以4比0，气走土耳其贝西克塔斯。葡萄牙本菲卡以6比1，轻取希腊OFI克里特。意大利体育米兰以3比0，击败英格兰桑德兰。比利时安德莱赫特以1比4，不敌德国霍芬海姆。波兰比亚韦斯托克雅盖隆队以2比2，同英格兰水晶宫打成平手。法国马赛也以1比1，同西班牙塞尔塔握手言和。
 
@@ -850,17 +922,15 @@ In the sixth round of the Europa League, Bournemouth suffered a shock 3-2 defeat
 
 世界羽毛球联合会年终总决赛消息：男子单打B组印度的叻斯亚·森在先失一局的情况下，以18比21、21比19、21比13逆转战胜丹麦的安东森，取得二连胜，如无意外，可顺利晋级四强。泰国羽坛一哥昆拉武特以21比16、21比19，直落两局战胜法国的拉尼耶，和拉尼耶同样是一胜一负，能否晋级，还要看明天最后一场小组赛的战果。安东森两战皆负，基本上已经无望出线。女子单打方面，赛会头号种子、日本的山口茜以21比17、21比12，直落两局战胜印度的前世界冠军辛德胡，和同样取得二连胜的中国选手陈雨菲一起提前出线，两人明天将争夺小组盟主资格。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fscreenshot_2026-12-10_232022.png%3Fitok%3D7qR8AYOB&q=75)
-
 年终总决赛男单B组，印度的叻斯亚·森逆转击败丹麦安东森，取得2连胜，晋级四强在望。
 
 泰国昆拉武特直落两局战胜法国拉尼耶，两人同为1胜1负，出线要看明天最后一场小组赛。
 
 女单头号种子山口茜击败辛德胡，与中国陈雨菲同获2连胜提前出线，明天争夺小组第一。
 
-BWF World Tour Finals: India's Lakshya Sen rallies to beat Antonsen, closes in on semis
+---
 
-In men's singles Group B at the season-ending finals, India's Lakshya Sen came from behind to beat Denmark's Anders Antonsen for his second straight win and is on the verge of reaching the semi-finals. Thailand's Kunlavut Vitidsarn beat France's Alex Lanier in straight games, leaving both men with one win and one loss, with qualification to be decided in their final group match tomorrow. In the women's singles, top seed Akane Yamaguchi beat P V Sindhu to join China's Chen Yufei on two straight wins and seal early qualification, with the two set to battle for top spot in the group tomorrow.
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fscreenshot_2026-12-10_232022.png%3Fitok%3D7qR8AYOB&q=75)
 
 男子单打B组印度的叻斯亚·森在先失一局的情况下，以18比21、21比19、21比13逆转战胜丹麦的安东森，取得二连胜，如无意外，可顺利晋级四强。
 
@@ -878,17 +948,15 @@ In men's singles Group B at the season-ending finals, India's Lakshya Sen came f
 
 世界羽毛球联合会年终总决赛消息：女子单打B组世界排名第一的韩国好手安洗莹在第二场小组赛中，在先输掉一局的情况下，以16比21、21比19、21比3逆转战胜日本新秀宫崎友花，取得二连胜，晋级四强形势大好。这也是安洗莹本赛季取得的57连胜。她自今年3月全英公开赛决赛输给中国的王祉怡后，至今未尝败绩。A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻取泰国的李美妙。中国另一名球员王祉怡在B组第一场小组赛失利后，今天（10日）以21比17、16比21、21比19战胜泰国的拉查诺，保住出线希望。男子单打方面，印度尼西亚的法尔汉以21比12、21比16，直落两局打败中华台北的周天成，两人同样是二战一胜一负。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fscreenshot_2026-12-10_173431.png%3Fitok%3DPsUsZTNQ&q=75)
-
 韩国女单世界第一安洗莹在年终总决赛B组逆转宫崎友花，取得小组赛二连胜，晋级四强形势大好。
 
 安洗莹本赛季已57连胜，自3月全英公开赛决赛落败后未尝败绩。
 
 A组陈雨菲同样二连胜；王祉怡10日击败拉查诺，保住出线希望。
 
-BWF World Tour Finals: An Se-young stretches winning streak to 57, Chen Yufei secures second group-stage win
+---
 
-South Korea's women's singles world No 1 An Se-young came from behind to beat Miyazaki Tomoka in Group B at the season-ending finals, claiming her second straight group-stage win and putting herself in a strong position to reach the semi-finals. An has now won 57 matches in a row this season and has not lost since her defeat in the All England Open final in March. In Group A, Chen Yufei also made it two wins in two; Wang Zhiyi beat Ratchanok on Dec 10 to keep her hopes of progressing alive.
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fscreenshot_2026-12-10_173431.png%3Fitok%3DPsUsZTNQ&q=75)
 
 女子单打B组世界排名第一的韩国好手安洗莹在第二场小组赛中，在先输掉一局的情况下，以16比21、21比19、21比3逆转战胜日本新秀宫崎友花，取得二连胜，晋级四强形势大好。
 
@@ -936,21 +1004,15 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 世界羽毛球联合会年终总决赛消息：男子单打头号种子的法国选手克里斯托·波波夫在第一场小组赛中出师不利，经过三局比赛后，以21比10、16比21、13比21，遭中华台北老将周天成逆转。泰国好手昆拉武特也以10比21、13比21，直落两局败给印度选手叻斯亚·森。女子单打方面，赛会头二号种子球员韩国的安洗莹和日本的山口茜取得开门红，分别直落两局战胜泰国的拉查诺和李美妙。中国选手陈雨菲以21比19、21比18，力挫印度的辛德胡。另一名中国球员王祉怡则以17比21、18比21，败给日本新秀宫崎友花。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F12%2F2025-10-12_20h10_24.png%3Fitok%3DhZsk3tFO&q=75)
-
 世界羽联年终总决赛，男单头号种子克里斯托·波波夫首场小组赛遭中华台北老将周天成逆转，以1比2落败。
 
 泰国好手昆拉武特也直落两局败给印度选手叻斯亚·森。
 
 女单方面，韩国安洗莹、日本山口茜和中国陈雨菲均直落两局取胜，中国另一名选手王祉怡则不敌日本新秀宫崎友花。
 
-BWF World Tour Finals: Chou Tien-chen rallies to beat men's top seed Popov
+---
 
-Chinese Taipei's Chou Tien-chen came from a game down to beat men's singles top seed Christo Popov 2-1 in their opening group match.
-
-Thailand's Kunlavut Vitidsarn also suffered an opening defeat, losing in straight games to India's Lakshya Sen.
-
-In women's singles, top two seeds An Se-young and Akane Yamaguchi both won in straight games, as did China's Chen Yufei. Japan's Tomoka Miyazaki defeated China's Wang Zhiyi in straight games.
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F12%2F2025-10-12_20h10_24.png%3Fitok%3DhZsk3tFO&q=75)
 
 男子单打头号种子的法国选手克里斯托·波波夫在第一场小组赛中出师不利，经过三局比赛后，以21比10、16比21、13比21，遭中华台北老将周天成逆转。
 
@@ -972,19 +1034,17 @@ BWF World Tour Finals
 
 欧洲冠军杯足球联赛消息：积分榜领头羊西班牙巴塞罗那队在第六轮比赛中，以2比1击败英格兰曼彻斯特市，继续暂居榜首。另一支英格兰球队阿斯顿维拉则同法国巴黎圣日尔曼，以1比1打成平手。德国拜仁慕尼黑以3比5，败给捷克布拉格斯拉维亚。英格兰曼彻斯特联队以1比1，同德国莱比锡握手言和。意大利罗马同葡萄牙体育俱乐部互交白卷。西班牙比利亚雷亚尔以4比2，战胜阿塞拜疆萨巴赫。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F2026-12-08t220519z_1210742366_up1emc81pcus3_rtrmadp_3_soccer-champions-bar-mci.jpg%3Fitok%3DH4KW3b7n&q=75)
-
-积分榜领头羊西班牙巴塞罗那队在第六轮比赛中，以2比1击败英格兰曼彻斯特市，继续暂居榜首。（图：路透社）
-
 欧冠第六轮，积分榜领头羊巴塞罗那以2比1击败曼城，继续暂居榜首。
 
 阿斯顿维拉与巴黎圣日尔曼1比1战平；曼联也以1比1踢平莱比锡。
 
 拜仁慕尼黑3比5不敌布拉格斯拉维亚；比利亚雷亚尔4比2击败萨巴赫。
 
-Champions League: Barcelona beat Manchester City to stay top, Bayern lose to Slavia Prague
+---
 
-In the sixth round of the Champions League, leaders Barcelona beat Manchester City 2-1 to remain top of the table for now. Aston Villa drew 1-1 with Paris Saint-Germain, while Manchester United were also held to a 1-1 draw by Leipzig. Bayern Munich lost 5-3 to Slavia Prague, and Villarreal beat Sabah 4-2.
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F2026-12-08t220519z_1210742366_up1emc81pcus3_rtrmadp_3_soccer-champions-bar-mci.jpg%3Fitok%3DH4KW3b7n&q=75)
+
+积分榜领头羊西班牙巴塞罗那队在第六轮比赛中，以2比1击败英格兰曼彻斯特市，继续暂居榜首。（图：路透社）
 
 积分榜领头羊西班牙巴塞罗那队在第六轮比赛中，以2比1击败英格兰曼彻斯特市，继续暂居榜首。
 
@@ -1007,6 +1067,14 @@ UEFA Champions League
 *2026-12-08*
 
 体育消息：东亚足球联合会（The East Asian Football Federation）十个成员协会中，有八个支持国际足球联合会（FIFA）现任主席因凡蒂诺（Gianni Infantino）寻求连任。《法新社》报道，东亚足联昨天（7日）在中国召开执行委员会会议，因凡蒂诺也出席会议，争取各方支持。东亚足联随后发表声明宣布，除了日本和北马里亚纳群岛，另外八个国家和地区将支持因凡蒂诺连任国际足联主席，包括中国大陆、香港、澳门、朝鲜、韩国、中华台北、关岛和蒙古。国际足联主席选举预计在明年3月举行，角逐主席职位的除了因凡蒂诺外，还包括日本足协前主席田嶋幸三和法国足协主席迪亚洛（Philippe Diallo）。因凡蒂诺早前曾提出允许私人资本投资世界杯足球赛的计划，但有关方案最终搁置，并引发强烈批评。尽管面对争议，因凡蒂诺仍获得不少足协支持。
+
+东亚足联10个成员协会中，8个支持国际足联现任主席因凡蒂诺竞选连任。
+
+支持者包括中国大陆、香港、澳门、朝鲜、韩国、中华台北、关岛和蒙古；日本和北马里亚纳群岛未表态支持。
+
+国际足联主席选举预计明年3月举行，因凡蒂诺将面对日本足协前主席田嶋幸三和法国足协主席迪亚洛。
+
+---
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--5KOUp8ZU--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F07%2F13%2Fw_11.jpg%3Fitok%3DKOH6CA3o&q=75)
 
@@ -1058,17 +1126,15 @@ UEFA Champions League
 
 世界羽毛球联合会巡回赛总决赛颁奖礼消息：法国的克里斯托·波波夫和韩国的安洗莹分别获颁年度最佳男、女单打选手奖项。克里斯托·波波夫成为首位获选年度最佳男单的法国选手，安洗莹则是连续四年获奖。韩国组合金元浩与徐承宰连续2年摘下年度最佳男子双打，中国组合刘圣书与谭宁连续3年拿下最佳女双，最佳混双是中国组合冯彦哲与黄东萍。马来西亚男子双打选手戴伟钦获颁年度新秀奖。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fscreenshot_2026-12-07_233009.png%3Fitok%3DgJUmDR1p&q=75)
-
 法国的克里斯托·波波夫和韩国的安洗莹分别获世界羽联年度最佳男、女单打选手奖。
 
 波波夫成为首名获年度最佳男单的法国选手；安洗莹连续4年获奖。
 
 韩国金元浩与徐承宰获最佳男双，中国刘圣书与谭宁获最佳女双，冯彦哲与黄东萍获最佳混双。
 
-BWF annual awards: France's Popov and South Korea's An Se-young named best singles players
+---
 
-France's Christo Popov and South Korea's An Se-young won the BWF's annual awards for best men's and women's singles player respectively. Popov became the first French player to win the annual best men's singles award, while An won for a fourth straight year. South Korea's Kim Won-ho and Seo Seung-jae were named best men's doubles players, China's Liu Sheng Shu and Tan Ning won best women's doubles, and Feng Yan Zhe and Huang Dong Ping took best mixed doubles.
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fscreenshot_2026-12-07_233009.png%3Fitok%3DgJUmDR1p&q=75)
 
 世界羽毛球联合会巡回赛总决赛颁奖礼消息：
 
@@ -1103,6 +1169,16 @@ English Premier League
 ## 全网心碎！日本网红小猴Punch病逝，心爱玩偶伴遗体惹鼻酸
 
 *2026-12-11*
+
+日本千叶县市川市动植物园证实，1岁的Punch于11日12.10pm在园内动物医院病逝，园方计划为它举行告别仪式。
+
+Punch于9日出现精神不振、食欲下降，确诊感染大肠纤毛虫病；尽管接受药物和静脉输液治疗，最终仍抢救无效，确切死因待厘清。
+
+Punch因自幼被母亲遗弃、总抱着红毛猩猩玩偶而爆红，曾获美国白宫分享，BLACKPINK Lisa也到访探望。
+
+园方本月6日才分享Punch逐渐融入猴群的画面；它离世后，工作人员也把“猩猩妈妈”玩偶放在身旁送别。
+
+---
 
 （综合讯）还记得那只总是紧紧抱着红毛猩猩玩偶、萌翻无数网民的日本小猴Punch吗？这个曾经温暖无数人的小家伙，如今却传来令人心碎的消息。
 
@@ -1150,6 +1226,14 @@ English Premier League
 
 *2026-12-11*
 
+A-Lin受邀参与五月天《女也 Herstory 2 with Mayday》，重新诠释《后来的我们》，并与《阳光女子合唱团》导演林孝谦及原班演员合作拍摄MV。
+
+MV延续《阳光女子合唱团》故事线，安排陈意涵饰演的“惠贞”出狱后重启生活、与旧友团聚，也补上见证女儿成长的圆满结局。
+
+A-Lin拍摄时与罗晨恩对戏深受触动，一度落泪；她也说这次演唱更有成熟感，从歌词中唱出对过去与未来的体会。
+
+---
+
 （综合讯）金曲歌后 A-Lin 受邀参与 五月天 《女也 Herstory 2 with Mayday》专辑，重新诠释点阅破亿金曲《后来的我们》，更携手创下台湾影史纪录的电影 《阳光女子合唱团》 导演林孝谦及原班人马陈意涵、孙淑媚、安心亚、何曼希等人拍摄MV，为电影打造全新结局，A-Lin更一度泪洒片场。
 
 MV延续 《阳光女子合唱团》 剧情，诞生另一个平行时空的圆满结局，陈意涵饰演的女主角“惠贞”出狱后，不仅和昔日室友团聚，并展开新生活，更参与了女儿“芸熙”长大后的毕业发表会，让不少当年被电影结局虐惨的影迷直呼“终于释怀了”、“哭到不行”。
@@ -1192,6 +1276,16 @@ A-Lin表示，《后来的我们》字字句句都深深打动她，从第一句
 
 *2026-12-11*
 
+梁文福与许南盛继经典作品后，时隔40年再合作，为新传媒纪录片《星期二特写：海岛岁月》打造主题曲《海·岛·岁月》。
+
+梁文福不到一周完成创作，以“海岛·岁月”呼应岛屿与大海、小我与大我的关系，歌曲也承载离岛缓慢步调与人文记忆。
+
+许南盛形容再度合作十分难得，并称歌词融入8个离岛故事，展现真实海风与人情味。
+
+《海岛岁月》共6集，范文芳与母亲参与其中一集；主题曲MV于12月18日首播，节目将于2027年1月在8频道及meWATCH推出。
+
+---
+
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75)
 
 新谣黄金搭档再度合体！梁文福与许南盛继《夜的眩晕》、《只是经过》、《门》等经典之作后，相隔40年再度携手合作，为新传媒即将播出的纪录片系列《星期二特写：海岛岁月》打造主题曲《海·岛·岁月》。
@@ -1233,6 +1327,16 @@ A-Lin表示，《后来的我们》字字句句都深深打动她，从第一句
 *2026-12-11*
 
 韩式炸鸡爱好者注意，又有韩国人气品牌来到抢攻你味蕾！在韩国拥有超过130家分店的获奖炸鸡连锁Thunder Chicken首次进军本地，落户四美Eastpoint Mall，已于11月5日起试营业，并将于12月18日正式开业。Thunder Chicken于2006年12月在韩国创立，凭借独特的炸鸡制作工艺及多元口味打响名堂，短短不到两年便开设73家分店，更先后于2023年及2024年荣获韩国顾客满意度品牌大奖及韩国连锁品牌大奖。新加坡首店设有110个座位，除了带来6款招牌炸鸡口味，也有佳节限定口味，以及多款韩国国民美食，让大家从午餐吃到宵夜。
+
+韩国炸鸡连锁Thunder Chicken首次进军新加坡，在四美Eastpoint Mall开设首店，已于11月5日起试营业，并将于12月18日正式开业。
+
+品牌于2006年在韩国创立，现有超过130家分店，凭炸鸡工艺与多元口味打出名堂，并于2023年及2024年获韩国品牌奖项肯定。
+
+新加坡首店设110个座位，主打6款炸鸡口味、无骨选择及节庆限定口味，也售卖韩式拌饭、炸酱面、泡菜锅等经典料理。
+
+店内也主推韩国“鸡啤”文化，供应Cass啤酒和烧酒；周五、周六及公共假日前夕营业至2am，瞄准聚餐与宵夜市场。
+
+---
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75)
 
@@ -1454,6 +1558,68 @@ I'm donut?由日本厨师平子良太（Ryota Hirako）创立。他在钻研不�
 
 
 ---
+## 《时候》诉说40年友情 黄旭熙首挑大梁、视曹瑞原为人生导师
+
+*2026-12-11*
+
+曹瑞原透露，《时候》灵感来自一名中学好友误入歧途、亡命天涯的真实经历，借此写出青春灿烂却难料人生无常的主题。
+
+首次演戏的黄旭熙在《时候》中与卢以恩饰演少年“四毛”和“孙洁”，两人靠细腻情绪交流逐步建立角色关系，黄旭熙也形容曹瑞原像人生导师。
+
+曹瑞原看好张钧甯兼具演员与监制潜力；《时候》拍摄期间一度陷入资金困境，最终获大学老友兑现多年承诺出手相助。
+
+---
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jt.jpg%3Fitok%3Dl5UKt6rn&q=75)
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_a-time_01.jpg%3Fitok%3DPAlTaM-X&q=75)
+
+青春可以有多灿烂，人生就可能有多无常。一段横跨40年的友情，承载的不仅是年少时的美好回忆，更是岁月洗礼下的人生体悟。曹瑞原导演携演员黄旭熙（Lucas）、卢以恩接受vibes访问，畅谈《时候》的创作缘起与拍摄点滴。首次以演员身份参与演出的黄旭熙，更直言曹瑞原不仅是导演，也像是自己的人生导师。
+
+谈及创作初衷，曹瑞原忆起一名中学时期的好友，对方不仅外形出众、成绩优异，运动表现也十分亮眼，却在年少时逐渐走上歧途。曹瑞原不到30岁时，有一天突然接到好友来电，要求他带着3万台币到台北一座桥下见面。当他准备上前拥抱对方时，好友却掀开外套，露出身上的枪，并催促他赶快离开，因为有人正在追捕自己。
+
+从意气风发的少年到亡命天涯，这段经历让曹瑞原深刻感受到生命的无常，也成为《时候》的创作养分。他说，剧中每个角色都有属于自己的人生轨迹，即使青春再灿烂，也无法预知未来有什么在等待着自己。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_a-time_02.jpg%3Fitok%3DbZTNsuyk&q=75)
+
+黄旭熙和卢以恩分别饰演少年时期的“四毛”和“孙洁”。首次挑战演戏的黄旭熙，大赞卢以恩善于捕捉对手演员的情绪，两人甚至不需要言语交流，就能感受到彼此下一步的反应。让他印象最深刻的是两人首次拍摄的渡轮戏，当时双方仅经历读本阶段，便要挑战一场对角色关系至关重要的戏份。卢以恩给予的情绪反馈，让他能够自然地流露感情。
+
+卢以恩则感谢黄旭熙始终保持开放的心态，愿意分享想法和展现情绪。她形容“孙洁”与“四毛”之间的感情十分紧密，那是一种旁人未必能够理解，却只有两人心知肚明的关系。她坦言拍摄初期对两人的关系仍感到迷惘，直到真正对戏、感受到彼此之后，才逐渐找到角色发展的方向。
+
+对于首次演戏的黄旭熙而言，这次拍摄的收获也超越了表演本身。他形容曹瑞原仿佛是自己的人生导师，不仅引导演技，也让他对人生有了更多思考。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_a-time_05.jpg%3Fitok%3DkhAG4W2O&q=75)
+
+身兼演员与监制的张钧甯，也是曹瑞原寄予厚望的对象。
+
+曹瑞原透露，他希望张钧甯在拍摄期间专注于角色，到了制作后期，再参与平台合作及商业谈判等监制工作。他认为张钧甯兼具智慧、策略与实力，具备成为跨国制片人的潜力，也希望她能借由这部作品，走出另一条事业道路。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_a-time_04.jpg%3Fitok%3DI3OFk9YM&q=75)
+
+戏里讲述跨越40年的友情，戏外曹瑞原也亲身经历了患难见真情的故事。
+
+他透露拍摄期间曾遭遇资金问题，一度面临停拍危机。就在他只能再支撑一个半月之际，一名相识数十年的大学同学主动伸出援手。两人平时并不经常联系，对方却在得知他的困境后，毫不犹豫地表示“那一个半月我来得及”。
+
+原来，多年前这名好友在越南创业时，曹瑞原曾鼓励对方，并提出免费为他的工厂拍摄简介，希望他日后事业有成，也能支持自己拍电影。没想到，当年为了鼓励好友而许下的约定，竟在数十年后兑现。
+
+“当你有一个真心的朋友的时候，他会在你最需要的时候出现。”曹瑞原感慨，自己身边的朋友虽然不多，但每一位都有着举足轻重的分量。他也将这份真诚融入创作理念，认为无论做人、交友还是演戏，真诚都是最重要的条件。
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[《时候》诉说40年友情 黄旭熙首挑大梁、视曹瑞原为人生导师](https://www.8world.com/movies-shows/lucas-wong-takes-first-lead-role-in-a-time-sees-director-as-life-mentor-3367141)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 食谱：番薯姜糖水
 
 *2026-12-11*
@@ -1510,6 +1676,16 @@ IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞
 
 *2026-12-11*
 
+Selina日前带着儿子“小腰果”和家人现身台北体育馆，为任容萱参加第2届“星动杯”明星匹克球公益赛打气，却因身材变化遭网民恶意调侃。
+
+有人以“Selina Pro Max”等字眼影射Selina体态，引来大批网民不满，相关Threads帖文随后删除。
+
+何戎10日发文力挺Selina，指善良的人不该被欺负，也呼吁外界发言前先换位思考。
+
+何戎并提到，Selina历经受伤、复健与婚姻波折后仍积极生活，近年已逐渐淡出演艺圈，把重心放在家庭。
+
+---
+
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_selina-jen.jpg%3Fitok%3DH7TwA3yp&q=75)
 
 （综合讯）女团S.H.E出道的 Selina（任家萱）日前带着3岁儿子“小腰果”及家人现身台北体育馆 ，为参加第2届“星动杯”明星匹克球公益赛的妹妹任容萱加油打气，没想到身材变化竟成为部分网民恶意嘲讽的对象。
@@ -1561,6 +1737,14 @@ IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞
 ## 一年4部电影上映还接棒007！Robert Pattinson被调侃“比AI还会抢饭碗”幽默回应
 
 *2026-12-11*
+
+Robert Pattinson前天（9日）现身“Dune: Part Three”伦敦首映礼，与Timothée Chalamet、Zendaya等演员合体宣传，弥补早前缺席洛杉矶首映的遗憾。
+
+Robert Pattinson今年接连参与“The Drama”、“The Odyssey”、“Primetime”等项目，还接棒成为第7任James Bond；他笑称自己并非狂接工作，只是舍不得错过心仪作品。
+
+Robert Pattinson透露，自己在官宣前20分钟才确定出演James Bond；他在“Dune: Part Three”饰演反派“Scytale”，并尝试多种表演方式诠释角色。
+
+---
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_robert-pattinson.jpeg%3Fitok%3DjfUqUCT2&q=75)
 
@@ -1614,6 +1798,14 @@ Robert Pattinson在“Dune: Part Three”中饰演反派“Scytale”，是一�
 
 （综合讯）经典宫廷剧《后宫甄嬛传》播出至今即将迈入15周年，饰演“甄嬛”的孙俪日前登上一档纪实访谈节目时，罕见谈起当年拍摄该剧的心路历程，坦言过去一直觉得自己演得不够好。孙俪日前接受节目《谈论，大声点》访问时透露，每当有人当面称赞她在《后宫甄嬛传》中的演技出色，她总觉得对方只是在客套，始终不认为自己当年的表现有多好。直到去年，她看到有人针对剧中每位演员的表演进行分析，才重新审视自己的演出，笑言：“我突然‘哇，我演得挺好的呀！’”谈及私下性格，孙俪透露，虽然大家见到她时经常会喊她“娘娘”，但她认为自己其实更像剧中的“槿汐”。她笑称，自己平时就像家中的“生活小秘书”，擅长统筹与规划，家里大小事务都能安排妥当。孙俪也透露，曾担任导演的丈夫邓超还与她讨论过，未来或许可以让她担任制片人。不过，她笑言，若真的由自己当制片人，第一步就是先把预算降低，一切从简，展现务实的一面。
 
+《后宫甄嬛传》将迎来播出15周年，孙俪受访透露，自己过去一直不满意在剧中的表现，甚至觉得外界称赞只是客套。
+
+直到去年看到针对剧中演员表演的分析，孙俪才重新审视“甄嬛”一角，也首次更肯定自己当年的演出。
+
+孙俪说自己私下不像“娘娘”，反而更像“槿汐”，平时擅长统筹安排家中大小事；对于邓超提议她未来当制片人，她笑言会先把预算压低、一切从简。
+
+---
+
 全网心碎！日本网红小猴Punch病逝，心爱玩偶伴遗体惹鼻酸
 
 《阳光女子合唱团》全新结局惊喜上线，影迷终于释怀！A-Lin献唱泪崩
@@ -1621,20 +1813,6 @@ Robert Pattinson在“Dune: Part Three”中饰演反派“Scytale”，是一�
 时隔40年再联手！梁文福、许南盛为《星期二特写：海岛岁月》打造主题曲
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_sun-li.jpg%3Fitok%3DEWS9Y4PO&q=75)
-
-Sun Li says she was once unhappy with her performance in Empresses in the Palace, jokes she's more like Jinxi than Zhen Huan in real life
-
-As Empresses in the Palace approaches its 15th anniversary, Sun Li said in an interview that she had long been dissatisfied with her performance in the drama, and even felt that praise from others was just politeness.
-
-It was only after watching an analysis of the cast's acting last year that she re-evaluated the role of Zhen Huan and, for the first time, became more affirming of her performance back then.
-
-Sun Li said she is not like the "niangniang" in real life, but is more like Jinxi, and is usually good at coordinating and arranging matters big and small at home. As for Deng Chao's suggestion that she become a producer in future, she joked that she would first keep the budget low and keep everything simple.
-
-《后宫甄嬛传》将迎来播出15周年，孙俪受访透露，自己过去一直不满意在剧中的表现，甚至觉得外界称赞只是客套。
-
-直到去年看到针对剧中演员表演的分析，孙俪才重新审视“甄嬛”一角，也首次更肯定自己当年的演出。
-
-孙俪说自己私下不像“娘娘”，反而更像“槿汐”，平时擅长统筹安排家中大小事；对于邓超提议她未来当制片人，她笑言会先把预算压低、一切从简。
 
 （综合讯）经典宫廷剧《后宫甄嬛传》播出至今即将迈入15周年，饰演“甄嬛”的日前登上一档纪实访谈节目时，罕见谈起当年拍摄该剧的心路历程，坦言过去一直觉得自己演得不够好。
 
@@ -1683,6 +1861,14 @@ IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞
 ## 具俊晔痛失大S暴瘦14kg！30年好友姜元来晒今昔对比照惹鼻酸
 
 *2026-12-11*
+
+姜元来11日在IG晒出与具俊晔、洪禄基相隔近30年的对比照，并引用《你不要担心》歌词，写下“#30年”、“#朋友”，表达对老友的关心。
+
+3人于今年2月大S逝世一周年纪念雕像揭幕仪式重聚。具俊晔在见到两名好友后当场痛哭，3人相拥落泪，画面对比昔日合照更显感慨。
+
+姜元来早前透露，具俊晔因丧妻之痛暴瘦14kg，连26年前大S送的衣服都穿得下。大S与具俊晔于2022年结婚，大S去年2月因流感并发急性肺炎骤逝。
+
+---
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_dj-koo.jpg%3Fitok%3D7RLqaWJr&q=75)
 
@@ -1735,6 +1921,14 @@ IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞
 ## STACCATO狮城首店登场，跟着杨幂、邝玲玲美到脚尖！
 
 *2026-12-11*
+
+STACCATO正式在Bugis Junction开设新加坡首家独立专卖店，由全球品牌代言人杨幂及品牌代言人邝玲玲诠释自信、多元的女性时尚形象。
+
+创立于1998年的STACCATO主打摩登都会风，新店延续简约现代设计，提供适合通勤、约会和派对等不同场合的鞋履选择。
+
+随开幕亮相的STACCATO x VERA WANG联名系列，以黑白色调、尖头轮廓、缎面蝴蝶结、水钻与皮革细节结合浪漫与都会感。
+
+---
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75)
 
@@ -1796,6 +1990,16 @@ STACCATO新加坡首店 地址：200 Victoria Street, Bugis Junction #02-38B, Si
 
 *2026-12-11*
 
+朴珍荣因出演《百日谎言》更深刻理解韩国独立运动历史，捐出5000万韩元，并把《刘QUIZ ON THE BLOCK》赢得的100万韩元奖金一并捐出。
+
+相关善款将用于资助生活困难的韩国独立功臣后代，涵盖奖学金、生活费及医疗援助。
+
+金裕贞被韩媒“Dispatch”揭露曾在剧集播出前后两度低调捐款，累计达1亿韩元，并要求馆方暂不公开，以免被误解为宣传新剧。
+
+《百日谎言》以1932年京城为背景，收视率最高达14.3%；不过后半段剧情和男主角设定，也曾引发“美化亲日派”质疑。
+
+---
+
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_park-jinyoung-kim-you-jung.jpg%3Fitok%3D9Opb98Li&q=75)
 
 （综合讯）凭韩剧 《百日谎言》 （“ 100 Days of Deception ”）人气再攀高峰的韩国演员兼GOT7成员朴珍荣，因拍戏深刻体会韩国独立运动人士的牺牲与奉献，慷慨捐出5100万韩元（约4万9800新元）。女主角 金裕贞 也被曝曾两度低调捐款，善举获赞。
@@ -1836,53 +2040,19 @@ STACCATO新加坡首店 地址：200 Victoria Street, Bugis Junction #02-38B, Si
 
 
 ---
-## 伊能静带庾恩利见公婆，两老“根本当亲孙宠”引赞赏
-
-*2026-12-11*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_annie-yi.png%3Fitok%3DgstaTMpR&q=75)
-
-（综合讯）台湾女星 伊能静 近日带着与前夫庾澄庆所生的儿子 庾恩利 （小哈利）到中国大陆沈阳，探望现任丈夫秦昊的父母。虽然秦昊因工作无法同行，但两老依旧热情招待母子俩，对庾恩利更是疼爱有加，温馨互动引发网民热议。
-
-秦昊父母当天早早就在门口等候，见到伊能静和庾恩利后，分别给了两人一个大大的拥抱。秦昊妈妈更亲昵地称呼庾恩利为“哈儿”，临别时还不忘叮嘱：“有事就联系我。”
-
-庾恩利在逛沈阳夜市时，也很自然地称呼秦昊妈妈为“秦妈”，可见彼此关系相当亲近。
-
-两老不仅安排母子俩体验东北特色澡堂文化，还陪他们打桌球、吃火锅。伊能静在直播中感动透露，70岁的公公甚至亲自当司机接送两人，让她心疼得连忙阻止，直呼：“爸不能这样！”公公却表示没关系。
-
-伊能静也大赞“东北人真的很宠孩子”，并分享一段游乐园趣事。当时游乐园已经关门，但工作人员见庾恩利很想玩，竟特地为他开启游乐设施，另一名工作人员也不甘示弱，接连启动过山车和跳楼机，让庾恩利独享“包场”待遇。
-
-庾恩利独自乘坐跳楼机升至高空时，还兴奋地大喊：“沈阳！”让伊能静忍不住笑称，东北人简直“宠孩子宠起了胜负欲”。
-
-相关画面曝光后，不少中国网民纷纷点赞，认为即使秦昊不在场，两老依然把庾恩利当成亲孙般疼爱，这份真心接纳尤其难得，也让人看见重组家庭超越血缘关系的温暖亲情。
-
-![伊能静想与庾澄庆同台为儿子伴唱！庾恩利打枪：不可能](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F04%2F20260904_ent_harry-annie-yi.jpg%3Fitok%3D8Ezj8NIA&q=75)
-
-![小哈利“用吸管喝别人嘴里饮料”掀两极化反应，伊能静替儿子道歉](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F30%2F20260430_ent_harrison-yu-annie-yi_01.jpg%3Fitok%3DgtqFxFJX&q=75)
-
-![伊能静发文庆小哈利24岁生日，谢他“对妹妹全然接纳”](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F17%2F20260317_ent_harrison-yu-annie-yi_01.jpg%3Fitok%3D2Pev6to4&q=75)
-
-![小哈利回台北过年看伊能静上春晚，笑庾澄庆“有点难懂”](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F19%2F20260219_ent_harrison-yu_01_0.jpg%3Fitok%3DBycL7z_A&q=75)
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[伊能静带庾恩利见公婆，两老“根本当亲孙宠”引赞赏](https://www.8world.com/e-news/annie-yi-in-laws-dotes-on-her-son-with-ex-husband-like-own-grandson-3367056)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
 ## BTS狮城开唱倒数！官方荧光棒不用排队买，pandamart下单1小时送到手
 
 *2026-12-11*
+
+配合BTS即将在新加坡连办4晚演出，foodpanda旗下pandamart从今天（11日）起发售BTS第4代官方荧光棒。
+
+荧光棒售价$69.90，原价$91，并附送7名成员官方小卡一套，方便粉丝演唱会前补货或升级装备。
+
+粉丝可通过foodpanda App下单，商品最快一小时送达，也可加购AAA电池；输入优惠码“LOBANG”，符合条件可再享$6折扣。
+
+这波限量开卖售完为止，想提前备齐应援用品的ARMY需尽快下单。
+
+---
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_bts-official-lightsticks.png%3Fitok%3DAtH-sDVJ&q=75)
 
@@ -1931,6 +2101,16 @@ ARMY看过来！韩国天团BTS即将在新加坡演出4晚，你的应援装备
 ## ARMY集合！The Kallang推出BTS主题体验区 练应援、跳舞打卡还能领限定贴纸
 
 *2026-12-11*
+
+BTS即将一连4晚在国家体育场开唱，The Kallang配合新加坡站巡演，即日起至12月22日推出“BTS THE CITY ARIRANG Singapore”系列活动。
+
+Stadium Riverside Walk开放“The Kallang Feel Alive Zone”，设有应援练习、舞蹈拍摄和休息交流3大体验区，为ARMY演唱会前暖身。
+
+现场设有巨型主题相框供粉丝打卡；下载The Kallang App、注册会员并预约时段后，也可免费领取“BTS THE CITY ARIRANG”限定贴纸。
+
+指定夜晚国家体育场屋顶将亮起红灯，OCBC Square的The Deloitte Sphere同期播放BTS主题影像，增添演出前夕气氛。
+
+---
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75)
 
@@ -2001,6 +2181,14 @@ ARMY看过来！韩国天团BTS即将在新加坡演出4晚，你的应援装备
 ## BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有
 
 *2026-12-11*
+
+BTS“BTS THE CITY ARIRANG SINGAPORE”登陆新加坡，配合国家美术馆“Pop after Pop: Art around Us”展览，结合音乐、艺术与流行文化，推出导览、互动装置、派对和限定体验。
+
+“BTS POP-UP: ARIRANG”快闪店即日起至12月31日，在国家美术馆最高法院露台开放，营业时间为每天10am至7pm。
+
+现场围绕新专辑“ARIRANG”展出并开卖多款官方商品，包括服饰、居家用品、第4代官方应援棒，以及第5张专辑多个版本。
+
+---
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75)
 
@@ -2112,6 +2300,16 @@ Lee Washington Jr. （Samuel L. Jackson饰）招募了一位雄心勃勃的门�
 
 *2026-12-11*
 
+新传媒推出全新“Local Heroes”活动，邀请公众提名身边以善意、勇气和行动影响社区的平凡人物，传递“新加坡精神”。
+
+征集内容聚焦“多元与共融”“关怀与团结”“坚韧与毅力”3大主题，发掘默默付出、为社区带来正面改变的真实故事。
+
+部分投稿将被制作成短篇视频，于2027年3月起在新传媒社交媒体平台及meWATCH陆续上线，并响应MSF的“Better Starts with Us”倡议。
+
+活动即日起开放至12月31日，公众可通过官网投稿，也能经LOVE 972、Class 95、Gold 905、Warna 942及Oli 968热线或WhatsApp分享故事。
+
+---
+
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_tv_mediacorp-local-heroes.jpeg%3Fitok%3D1zy3QRvL&q=75)
 
 生活中总有这样一群普通人：他们默默关怀弱势、在逆境中坚韧前行，或主动跨越隔阂凝聚邻里。这些看似微小的日常善举，恰恰凝聚着最动人的“新加坡精神”。
@@ -2148,137 +2346,17 @@ Lee Washington Jr. （Samuel L. Jackson饰）招募了一位雄心勃勃的门�
 
 
 ---
-## 2026年新加坡10大热搜剧集出炉，韩剧“Teach You a Lesson”夺冠！中国剧强势上榜，田曦薇独占两席
-
-*2026-12-11*
-
-2026年，你为哪部剧熬夜追更，又为哪对荧幕CP疯狂上头？Google昨天（9日）公布2026年新加坡热搜剧集排行榜，韩剧魅力不减，中国剧也强势抢占一席之地。今年10大热搜电视剧集，韩剧占据5席、中国剧拿下4席，美剧则有一部入榜。韩剧“Teach You A Lesson”(《铁拳教育》)夺冠，由张凌赫、田曦薇主演的中国人气古装剧《逐玉》紧追在后，拿下亚军。张凌赫凭《逐玉》人气飙升，登上新加坡年度10大热搜人物排行榜第5名，更是唯一打入该榜单的演员。田曦薇也表现亮眼，另一部古装剧《嫁金钗》也拿下剧集榜第5名，一人独占两席！井柏然、孙千主演的话题都市爱情剧《早春晴朗》也成功打入榜单，位居第8。从古装先婚后爱、都市职场恋情，到热血校园、特工救女及灵异查案，今年本地观众的追剧口味相当多元。一起来看看这10部掀起本地搜索热潮的剧集，你追了几部？第1名：“Teach You a Lesson”（《铁拳教育》）
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75)
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_pursuit-of-jade.jpg%3Fitok%3DsVbRkoHQ&q=75)
-
-2026年，你为哪部剧熬夜追更，又为哪对荧幕CP疯狂上头？
-
-Google昨天（9日）公布2026年新加坡热搜剧集排行榜，韩剧魅力不减，中国剧也强势抢占一席之地。今年10大热搜电视剧集，韩剧占据5席、中国剧拿下4席，美剧则有一部入榜。
-
-韩剧 “Teach You A Lesson” (《铁拳教育》)夺冠，由张凌赫、田曦薇主演的中国人气古装剧 《逐玉》 紧追在后，拿下亚军。张凌赫凭《逐玉》人气飙升，登上新加坡年度10大热搜人物排行榜第5名，更是唯一打入该榜单的演员。
-
-田曦薇 也表现亮眼，另一部古装剧 《嫁金钗》 也拿下剧集榜第5名，一人独占两席！
-
-井柏然、孙千主演的话题都市爱情剧 《早春晴朗》 也成功打入榜单，位居第8。
-
-从古装先婚后爱、都市职场恋情，到热血校园、特工救女及灵异查案，今年本地观众的追剧口味相当多元。
-
-一起来看看这10部掀起本地搜索热潮的剧集，你追了几部？
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_teach-you-a-lesson.jpeg%3Fitok%3DuKvaZZEE&q=75)
-
-校园霸凌、学生欺师、家长蛮横， 看“教权保护局”如何出招整顿校园 ！
-
-由金武烈、李星民、秦基周及表志勋主演的Netflix韩剧，改编自韩国人气网络漫画，由《少年法庭》导演洪忠灿执导。
-
-故事讲述面对日益失控的校园环境，韩国政府成立“教权保护局”，由特种部队出身的监察官等人出马，以非常规手段对付校园乱象。拳拳到肉的动作场面让观众看得大呼过瘾，剧集也透过一个个校园案例，引发大众对教育制度的反思。
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_pursuit-of-jade2.jpg%3Fitok%3Dc2rzmI4y&q=75)
-
-杀猪女与落难侯爷的爱情故事 ，今年让多少剧迷嗑CP嗑得停不下来？
-
-田曦薇饰演的屠户女“樊长玉”（田曦薇 饰），在风雪中救下身负重伤、隐姓埋名的侯爷“谢征”（张凌赫 饰）。一个为了保住家业，一个为了隐藏身份，两人各怀目的结为假夫妻，却在朝夕相处中渐生情愫。
-
-随着战事爆发，两人被迫分离，“樊长玉”更提着杀猪刀走上战场，从市井烟火到家国大义，谱出一段乱世爱情。
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_agent-kim-reactivated.jpeg%3Fitok%3DESaJHkIE&q=75)
-
-苏志燮 婚后魅力不减，新剧登上热搜榜第3名！他在 剧中化身战斗力爆表的“最强老爸” ，为救女儿重出江湖。
-
-改编自韩国网络漫画，剧中男主角表面上是个平凡的上班族兼单亲爸爸，实际上却有着不为人知的特工过去。女儿突然失踪，迫使他重拾昔日身手，展开惊险的救援行动。
-
-硬汉动作戏搭配动人父女情，既热血又温情。
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_perfect-crown.jpg%3Fitok%3DRb-bwS39&q=75)
-
-IU（李知恩）与边佑锡梦幻联手 ，上演现代版王室爱情童话！
-
-故事以实行君主立宪制的架空韩国为背景，讲述拥有雄厚财力却受平民身份限制的财阀千金，遇上拥有尊贵身份却处处受制于王室的王子。
-
-各有所求的两人决定契约结婚，却在相处过程中假戏真做。高颜值CP、浪漫爱情加上王室权力斗争，都是剧集的吸睛看点。
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_where-the-mask-ends.jpg%3Fitok%3DwcnUWuA6&q=75)
-
-继《逐玉》之后， 田曦薇 再凭古装剧圈粉，这回搭档闫桉，更挑战一人分饰真假千金。
-
-承安伯府千金“魏娆”自幼遭调包，以贫女“阿丑”的身份长大。为了筹钱给养母治病，她答应替嫁，成为国公府世子“陆濯”（闫桉 饰）的冲喜新娘。
-
-没想到“陆濯”婚后奇迹苏醒，“阿丑”不仅要面对丈夫的猜忌，还得应付假千金的处处算计。真假千金、替嫁、先婚后爱等热门元素一次集齐，剧情跌宕起伏。
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_stranger-things-finale.jpeg%3Fitok%3DGleSAQpP&q=75)
-
-在韩剧与中国剧的夹击下，Netflix招牌科幻剧“Stranger Things”成为今年唯一打入榜单的美剧。
-
-故事以美国小镇霍金斯为背景，围绕一群少年与拥有超能力的女孩，讲述他们如何对抗来自异世界的神秘力量。
-
-集科幻、惊悚、悬疑及青春成长元素于一身的“Stranger Things”，自2016年开播以来陪伴剧迷多年，最终季也为这场奇幻冒险画下句点。
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_can-this-love-be-translated.jpg%3Fitok%3DRkW4Pn7b&q=75)
-
-由韩国知名编剧组合“洪氏姐妹”操刀， 金宣虎 饰演精通多国语言的口译员“朱浩镇”，高允贞则化身人气女明星“车武熙”。
-
-两人因工作结缘，携手到世界各地拍摄节目，却在沟通与情感上频频出现误会。当语言专家遇上难以捉摸的爱情，又该如何准确传达自己的心意？
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_the-early-spring.jpg%3Fitok%3DT4xljbqn&q=75)
-
-毒舌上司遇上职场菜鸟 ， 井柏然 、孙千谈起一场又甜又虐的办公室恋情。
-
-初到北京打拼的职场新人“尚之桃”（孙千 饰），遇上才华横溢却个性犀利的广告创意总监“栾念”（井柏然 饰）。两人从职场交锋到相互欣赏，展开一段长达6年的地下恋情，却因误会与现实压力走向分离。
-
-多年后再度重逢，昔日高傲的男上司开启追爱之路。剧集不只谈情说爱，也细腻刻画女性在职场上的成长与蜕变。
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_against-the-current.jpg%3Fitok%3DOe3bqjTa&q=75)
-
-谭松韵 从名门千金沦为丫鬟，携手 刘学义 上演古装逆袭记。
-
-改编自小说《兰香缘》，故事讲述“沈嘉兰”（谭松韵 饰）因家族蒙冤而失去一切，死里逃生后化名许兰香，进入昔日未婚夫“林锦岐”（刘学义 饰）的府中当丫鬟。
-
-面对深宅大院中的重重算计，她凭借智慧与韧性走出困境，努力将命运掌握在自己手中。
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_phantom-lawyer.jpeg%3Fitok%3Dn_vvARjr&q=75)
-
-柳演锡 、李絮联手带来一部融合灵异、悬疑、喜剧与律政元素的韩剧。柳演锡饰演的律师“申以朗”意外获得看见鬼魂的能力，甚至会被鬼魂附身，从此接下一桩桩来自亡者的特殊委托，为含冤而死的鬼魂讨回公道。
-
-别出心裁的灵异律政设定，既有令人捧腹的搞笑桥段，也有赚人热泪的温情故事。
-
-![2025年新加坡“10大热搜剧集”，中、韩、新剧谁称霸？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F09%2F20251209_ent_google_tvshow_topsearch.jpg%3Fitok%3DArsT5g2y&q=75)
-
-![金武烈主演“Teach You A Lesson”要拍第2季？Netflix火速出面回应](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F21%2F20260721_ent_teach-you-a-lesson_01.jpg%3Fitok%3DAxq1DMTb&q=75)
-
-![《逐玉》CP同台领奖！张凌赫致辞提“小田”竟害羞语塞，引粉丝尖叫起哄](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_zhang-linghe-tian-xiwei_01.jpg%3Fitok%3DP2IAuWmV&q=75)
-
-![《2026年最受欢迎中国剧》前5名出炉！《逐玉》夺冠，《早春晴朗》排第几？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F13%2F20260913_ent_pursuit_of_jade_the_early_spring_01.jpg%3Fitok%3DzA7DksK-&q=75)
-
-![《嫁金钗》田曦薇“原味婚服”卖逾$7000！64件演员戏服放二手网拍卖](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F29%2F20261029_ent_tian_xiwei_01.jpg.jpg%3Fitok%3DWyFyqC30&q=75)
-
-![《早春晴朗》将推续篇《盛夏晴朗》，网友敲碗原班人马回归](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F16%2F20260916_ent_the_early_spring_01.jpg%3Fitok%3DyhLwFqcV&q=75)
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[2026年新加坡10大热搜剧集出炉，韩剧“Teach You a Lesson”夺冠！中国剧强势上榜，田曦薇独占两席](https://www.8world.com/movies-shows/2026-google-trending-tv-series-3365881)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
 ## 海外巡演首站！马思唯2027年2月来新开唱
 
 *2026-12-11*
+
+中国嘻哈歌手马思唯将于2027年2月13日在新传媒剧院举行“乐透人生”巡回演唱会新加坡站，这也是本次巡演海外首站。
+
+马思唯继2023年后时隔4年再来新加坡，演出将结合经典歌曲与新作，并升级舞台与灯光设计。
+
+门票12月14日12pm公开发售，票价从S$148起。
+
+---
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_yj.jpg%3Fitok%3DaQzFomOd&q=75)
 
@@ -2321,6 +2399,14 @@ IU（李知恩）与边佑锡梦幻联手 ，上演现代版王室爱情童话�
 ## 36场巡演圆满落幕！孙燕姿戴女儿亲手制作的手环演出广州站
 
 *2026-12-11*
+
+孙燕姿“就在日落以后”巡回演唱会在广州迎来最终场，历时20个月，走过16座城市，累计36场演出，正式为这趟音乐旅程收官。
+
+孙燕姿以《我要的幸福》开场，并安排歌迷点歌；演唱《遇见》时一度落泪，随后献唱《爱情证书》《我怀念的》，气氛感人。
+
+最终场上，孙燕姿戴着女儿亲手制作的彩色手环登台，也再次感谢家人、朋友、工作伙伴与歌迷支持，为巡演画下温暖句点。
+
+---
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_stefaniesun.jpg%3Fitok%3DTJVUwIHX&q=75)
 
@@ -2380,6 +2466,14 @@ IU（李知恩）与边佑锡梦幻联手 ，上演现代版王室爱情童话�
 
 *2026-12-11*
 
+台湾男团B.A.D解散21年后再度合体，推出圣诞单曲“Christmas With You”，3人表示多年未一起发片，但私下情谊始终紧密。
+
+新歌由Alex田恩沛联手FREES创意团队打造，游政豪担任制作人及编曲，结合抒情与R&B，并以动画MV呈现老友重逢的温暖氛围。
+
+Ben、Alex、Danny如今都已年过45岁、各自成家并发展不同事业；对于合体演出，3人称若有合适舞台愿意再聚，但时间协调是现实挑战。
+
+---
+
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_yvonnelim_alextien_bad.jpg%3Fitok%3De-HyevZu&q=75)
 
 （综合讯） 2000年出道的台湾实力派男团B.A.D（Ben、Alex、Danny），解散21年后惊喜宣布合体，推出全新圣诞单曲“Christmas With You”，为歌迷送上圣诞惊喜。
@@ -2435,6 +2529,14 @@ Danny更不改幽默本色，笑说：“目前计划就是不要有太多计划
 *2026-12-11*
 
 如果人生只剩最后一餐，你会选择吃什么？对泰国米其林星级主厨Thitid “Ton” Tassanakajohn（Chef Ton）而言，答案不是什么珍贵食材，也不是精致的高级料理，而是泰国街头随处可见的打抛饭（Pad Kaprow）。“我每星期至少吃3次打抛饭。如果这是我人生的最后一餐，我也会选择打抛饭。”如今，这道让星级主厨百吃不厌的平民美食，连同他私心喜爱的曼谷小贩美食、原创食谱，甚至祖母的家传味道，都来到新加坡了！由Chef Ton参与策划和研发的新加坡首个泰式美食街Soi Stories，昨天（ 9日）正式登陆乌节路The Centrepoint，集结11个泰式美食品牌，包括两个来自曼谷的获奖小贩品牌，以及9个原创餐饮品牌，让本地食客不必飞泰国，也能探索曼谷街头的日常滋味。
+
+Chef Ton参与策划的新加坡首个泰式美食街Soi Stories，9日在The Centrepoint开幕，汇集11个品牌，把曼谷街头风味带到乌节路。
+
+Chef Ton表示，比起高级料理，他更想分享自己常吃的街头美食，并坚持不刻意迎合本地口味，尽量还原泰国原有滋味。
+
+Soi Stories主打亲民路线，餐点价格约$6至$14；Chef Ton推荐打抛饭、泰式鸡肉炒粿条，以及带有家常记忆的泰式咖喱饭。
+
+---
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75)
 
@@ -2596,6 +2698,14 @@ IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞
 
 *2026-12-11*
 
+纽约近日发生命案，一名42岁华裔男子与3名未成年人-分别为17岁、15岁和12岁-起冲突后，遭围殴身亡。
+
+街头冲突并非单打独斗，多人夹击、倒地受伤和环境风险，往往让成年人也很难脱身。
+
+成年人常因顾虑后果、试图讲理或短暂“冻结”错失脱身时机；少年则可能因冲动、同伴压力和责任感稀释，令暴力迅速升级。
+
+---
+
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75)
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_bodysos_three-teens-beat-a-_man-to-death-revealing-four-dangerous-psychological-factors_01.jpg%3Fitok%3D17JtKFQN&q=75)
@@ -2658,6 +2768,16 @@ IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞
 
 *2026-12-11*
 
+文章盘点年底职场社交压力，聚焦公司派对、Team Bonding和Secret Santa等高频场景，帮打工人更从容应对年末活动。
+
+面对强制感十足的聚会与送礼环节，建议设定社交小目标，礼物以S$20内的礼券、巧克力等实用选择为主，避免硬撑或借机报复。
+
+与老板同桌时，可从追剧、假期、美食等轻松话题切入；参加派对也别喝过头，避免失言、爆料或上传同事丑照，影响职场形象。
+
+若不想续摊，最好在第一摊结束后顺势离开，并提前向老板或主办人打招呼，体面退场又不失礼。
+
+---
+
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261215_ls_year-end-parties.jpg%3Fitok%3DRdORXmle&q=75)
 
 好不容易熬到年底，以为终于可以轻松收工，结果公司行事历突然塞满年底派对、Secret Santa和Team Bonding。E人兴奋得像要开个人演唱会，I人已经默默研究逃生路线。面对这波职场社交攻势，打工人如何平安过关？
@@ -2701,6 +2821,16 @@ IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞
 ## IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞
 
 *2026-12-11*
+
+IKEA在新加坡推出Christmas Vinterland，首次办圣诞市集，12月11日至13日及18日至20日在淡滨尼集合20多家零售与餐饮商家。
+
+淡滨尼分店本周末有飘雪体验、圣诞电影和儿童贴纸探索活动，营造白色圣诞气氛。
+
+IKEA Alexandra及裕廊分店同步推出圣诞老人合照、BLÅHAJ圣诞造型、手作工作坊和姜饼装饰派对，部分活动名额有限。
+
+IKEA瑞典餐厅推出圣诞套餐与甜点，IKEA Family会员消费满$150购买家居用品，还可参加抽奖赢取瑞典双人机票。
+
+---
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75)
 
@@ -2778,6 +2908,16 @@ IKEA圣诞活动详情，可浏览 IKEA.sg/Christmas 。
 
 *2026-12-11*
 
+文章推荐8个东南亚海岛新选择，涵盖印度尼西亚、越南、泰国、马来西亚和菲律宾，主打避开普吉岛、峇厘岛等热门旧选项。
+
+部分海岛交通便利，如尼鲁普岛可从HarbourFront搭船约45分钟抵达，富国岛从新加坡飞行约1小时40分钟，适合短假出游。
+
+多地凭冲浪、浮潜、慢活、派对或神秘文化走红，并登上Agoda、“Financial Times”、Condé Nast Traveler等榜单，显示人气持续上升。
+
+部分目的地转乘较多或受季节影响，例如停泊岛11月至隔年2月多暂停营业，行前需留意交通安排和出游时段。
+
+---
+
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_trending-island-main.jpg%3Fitok%3DhjQ9BO6B&q=75)
 
 （图：Salamangka Resort）
@@ -2850,6 +2990,16 @@ IKEA圣诞活动详情，可浏览 IKEA.sg/Christmas 。
 
 *2026-12-11*
 
+本地cosplayer Akairi拥有超过15年经验，这次以亲手制作的初音未来造型受访。她因喜爱角色背后的音乐与创作文化，持续投入cosplay。
+
+Akairi 13岁开始接触cosplay，初期曾担心被路人嘲笑、偷拍，家人也有顾虑；但随着经验累积，她逐渐建立自信，也获得家人理解与支持。
+
+Akairi曾向民众俱乐部的阿姨学习缝纫，挑战自制服装与道具，并乐在其中。她也指出网购普及后，更多人更容易入门cosplay。
+
+Akairi鼓励想尝试的人“Just do it”，可先从喜欢的角色和基础装扮开始，重点是勇敢跨出第一步，享受兴趣带来的快乐。
+
+---
+
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jt.jpg%3Fitok%3Dl5UKt6rn&q=75)
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_akairi_01.jpg%3Fitok%3DsDsk4NF0&q=75)
@@ -2913,6 +3063,16 @@ Akairi坦言一开始会担心路人嘲笑自己，甚至偷拍照片放上网�
 ## 骆思卫、刘佳慧专访 听光影背后的新生代音符
 
 *2026-12-11*
+
+本地影视配乐受到更多关注，Sulwyn骆思卫和Jazreel刘佳慧分享入行经历，分别从童年启蒙与钢琴学习走上作曲路。
+
+两人都曾在理想与生计间挣扎，后来逐步转向专注创作，并携手创办iki music co.，互相支持发展事业。
+
+他们指出，影视配乐不只是写旋律，还需紧扣导演意图、画面节奏与制作条件，为故事建立情感层次。
+
+面对AI生成音乐兴起，两人认为技术可作辅助，但原创性、知识产权，以及人对叙事和情感的理解仍难被取代。
+
+---
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_se.jpg%3Fitok%3Du3n5W7Js&q=75)
 
@@ -3068,6 +3228,14 @@ Sulwyn则认为，影视配乐的核心在于叙事与情感，这恰恰是AI难
 
 *2026-12-11*
 
+李香凝回忆，李小龙除了是武打巨星，私下也充满爱心、幽默又重视家人。虽然父女相处时间短暂，但李小龙带来的关爱与陪伴感，始终深留她心中。
+
+李香凝把“Be Water, My Friend”融入生活，也坦言曾活在传奇父亲的压力下，后来逐渐明白无需复制李小龙，而是找到自己的声音与创作方向。
+
+为传承李小龙精神，李香凝正推进动画、剧集、电影和青少年小说等项目；对于AI重现李小龙，她表示会谨慎小规模尝试，并希望年轻一代认识他在武术之外的理念与人生故事。
+
+---
+
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75)
 
 ![20261207 ent shannonlee 01](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_shannonlee_01.jpg%3Fitok%3DyfaQo44b&q=75)
@@ -3147,6 +3315,16 @@ Sulwyn则认为，影视配乐的核心在于叙事与情感，这恰恰是AI难
 ## 升格二宝爸后准备结扎？高尔宣自曝太幸福反而写不出歌！
 
 *2026-12-11*
+
+高尔宣升格二宝爸后曾考虑结扎，也与RED芮德认真讨论，但因担心与害怕仍未决定；夫妻目前没有三胎计划，认为两个孩子刚刚好。
+
+当爸后，高尔宣处事更以孩子为先，原以为自己会是严父，实际却偏慈父；他也透露女儿很有音乐天分，孩子们还会点播他的《Hold On》和《Circles》。
+
+家庭幸福也改变高尔宣的创作状态，他想写更温暖的作品，却坦言因过得太幸福而卡关，新歌“Morning”原想写成育儿歌，最后却带点感伤。
+
+高尔宣正筹备新专辑，预计于2027年上半年完成；专辑结束后可能减少创作，把更多时间留给孩子，但仍计划展开巡演，新加坡也会是一站。
+
+---
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75)
 
@@ -3256,6 +3434,14 @@ HOOGA自2018年创立以来，一直以“为日常创造舒适感”为核心�
 
 *2026-12-11*
 
+文章盘点6款热门AI，从生活代办、办公写作到修图、编程与追热点，比较各自强项、适用对象及使用限制。
+
+Meta Muse偏向比价、订票和处理杂务；ChatGPT主打通用陪聊与办公；Google Gemini则结合Google生态，兼顾修图和文档处理。
+
+Claude擅长长文分析与Coding，DeepSeek强在中文、逻辑推理且聊天免费，Grok则主攻X实时话题；多数工具提供免费版与付费升级方案。
+
+---
+
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261204_ls_ai-tools-main.png%3Fitok%3DMDzJhOcY&q=75)
 
 AI选手村又来新人踢馆！Meta Muse最近正式登陆，加入ChatGPT、Gemini等热门AI的战局。有的是工作狂，有的是吃瓜达人，还有人连购物、订机票都想帮你包办。6大AI各有什么绝活？哪位最适合当你的神队友？
@@ -3342,6 +3528,16 @@ $$$指数：免费版可搜索X、语音聊天等，但有使用限额；SuperGr
 
 别人打工吃苦，它们打工吃草，竟然还吃到提前退休！JR东日本今年10月9日迎来两名萌系员工，分别是1岁的公羊Nagi和2岁的母羊Pokke。它们在东京四谷站上班，工作内容只有一个：吃！这项另类除草计划由车站员工提出，希望减少机器除草产生的噪音及环境负担。两只山羊从神奈川县租借而来，负责清理约900平方米的草地。原定年底完成的任务，这对吃货搭档只花了约一个半月，就把能吃的杂草几乎啃光了。眼看工作餐告罄，车站员工还得额外提供牧草。JR东日本因此安排它们于12月1日提前退休，返回牧场过冬。
 
+JR东日本于10月9日在东京四谷站引进公羊Nagi和母羊Pokke，以吃草方式替代机器除草，减少噪音与环境负担。
+
+两只山羊从神奈川县租借而来，负责约900平方米草地，原定年底完成的任务，约一个半月就几乎清光杂草。
+
+因草地快被吃完，JR东日本安排它们于12月1日提前“退休”返牧场过冬；它们也因高人气被称为“Yotsuyagi”。
+
+JR东日本计划明年春天再引进山羊除草，但是否继续启用Nagi和Pokke，目前仍未确定。
+
+---
+
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_jr-goat_01.jpg%3Fitok%3DnmF7CU8u&q=75)
 
 别人打工吃苦，它们打工吃草，竟然还吃到提前退休！
@@ -3382,6 +3578,14 @@ JR东日本计划明年春天再引进山羊除草，但会否返聘这对明星
 
 还在担心饭碗被AI抢走？人家连试用期都未必过得了！中国机器人公司智元机器人（AGIBOT）早前在上海一家便利店展开24小时打工挑战，派出6台精灵G2人形机器人担任试用期员工，负责迎宾、取货、补货、冲咖啡、收银、准备熟食及清洁等工作，吸引超过200万人在线观看直播，当起线上监工。为了测试机器人的应变能力，考官故意弄乱货架，甚至亲自充当人形路障。一番花式刁难竟惹来机器人吐槽“工作好难”，还回怼考官：“你胆子真是肥嘟嘟的！”
 
+智元机器人（AGIBOT）在上海便利店安排6台精灵G2人形机器人进行24小时打工挑战，负责迎宾、补货、收银、清洁等工作，测试实际应变能力。
+
+挑战吸引超过200万人观看直播，6名机器人店员共完成1730项任务，但最终只有4名通过试用期，2名被列入观察名单。
+
+其中“倦王”补货效率跟不上销售节奏，“冷姐”深夜清洁时还偏离路线走出店外，显示AI在复杂职场场景中仍有明显局限。
+
+---
+
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_ai-work-strike_01.jpg%3Fitok%3D8XJJ4I8v&q=75)
 
 还在担心饭碗被AI抢走？人家连试用期都未必过得了！
@@ -3420,24 +3624,6 @@ JR东日本计划明年春天再引进山羊除草，但会否返聘这对明星
 
 平时都是人类掏钱养AI，没想到AI也有自己打工赚生活费的一天！近日，年仅17岁的独立软件开发者vechen在X分享了一项匪夷所思的AI实验。他将Google新一代AI模型Gemini 4 Neon放进虚拟机，留下一封告知主人已经去世的信，却没有交代任何任务。
 
-全网心碎！日本网红小猴Punch病逝，心爱玩偶伴遗体惹鼻酸
-
-《阳光女子合唱团》全新结局惊喜上线，影迷终于释怀！A-Lin献唱泪崩
-
-时隔40年再联手！梁文福、许南盛为《星期二特写：海岛岁月》打造主题曲
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_ai-survival_02.jpg%3Fitok%3DfPCkJeuh&q=75)
-
-Its owner ‘died’ - and AI started earning money to stay alive?
-
-Seventeen-year-old independent software developer vechen ran an AI experiment by placing Google's Gemini 4 Neon in a virtual machine, leaving behind only a letter saying its owner had died and giving it no other instructions.
-
-After finding that its subscription was close to expiring, Gemini 4 Neon created a cryptocurrency wallet on its own, scheduled wake-up times, and sent more than 40 AI clones to take part in online programming competitions, earning US$6 (about S$8) in 30 hours.
-
-The test was carried out within an open-source system built by vechen. The results have not been independently verified and do not mean the AI has developed self-awareness.
-
-The incident quickly sparked discussion online, with many netizens joking about the possibility of AI “earning money to support itself” or even “supporting its owner”.
-
 17岁独立软件开发者vechen进行一项AI实验，把Google的Gemini 4 Neon放进虚拟机，只留下一封“主人已去世”的信，没有下达其他任务。
 
 Gemini 4 Neon发现订阅快到期后，自行创建加密货币钱包、定时唤醒，并派出40多个AI分身参加线上编程比赛，30小时赚到USD$6（约S$8）。
@@ -3445,6 +3631,16 @@ Gemini 4 Neon发现订阅快到期后，自行创建加密货币钱包、定时�
 这项测试在vechen自建的开源系统内完成，结果仍未经过独立验证，也不代表AI已具备自我意识。
 
 事件随即引发网友热议，不少人以玩笑口吻讨论AI“自己赚钱养活自己”甚至“养主人”的可能。
+
+---
+
+全网心碎！日本网红小猴Punch病逝，心爱玩偶伴遗体惹鼻酸
+
+《阳光女子合唱团》全新结局惊喜上线，影迷终于释怀！A-Lin献唱泪崩
+
+时隔40年再联手！梁文福、许南盛为《星期二特写：海岛岁月》打造主题曲
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_ai-survival_02.jpg%3Fitok%3DfPCkJeuh&q=75)
 
 平时都是人类掏钱养AI，没想到AI也有自己打工赚生活费的一天！
 

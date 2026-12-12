@@ -2,7 +2,7 @@
 
 *2026-12-11*
 
-Burnham has insisted details of his dealings with the club will show he "acted in the right way".
+The prime minister has insisted details of his dealings with the club will show he "acted in the right way".
 
 > 原文出處：[Burnham releases list of 54 events showing dealings with Manchester City](https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
@@ -28,6 +28,16 @@ At least 25 are killed in strikes on buses in one city, after three senior Ukrai
 
 
 ---
+## Outdated 'no water' advice for surgery patients scrapped by NHS
+
+*2026-12-12*
+
+Rather than stopping all fluid intake two hours before surgery, most patients will now be allowed to sip water right up to going under the knife, say new guidelines.
+
+> 原文出處：[Outdated 'no water' advice for surgery patients scrapped by NHS](https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Harry, Meghan and ex-PMs' passports appear to have been exposed in breach
 
 *2026-12-11*
@@ -48,6 +58,16 @@ Passport details appearing to belong to the Duke and Duchess of Sussex, French P
 
 
 ---
+## One person killed in 'targeted attack on Muslim community' at Milwaukee mosque
+
+*2026-12-11*
+
+The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.
+
+> 原文出處：[One person killed in 'targeted attack on Muslim community' at Milwaukee mosque](https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Eritrea threatens UK with 'reciprocal measures' over visa ban
 
 *2026-12-11*
@@ -55,16 +75,6 @@ Passport details appearing to belong to the Duke and Duchess of Sussex, French P
 The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.
 
 > 原文出處：[Eritrea threatens UK with 'reciprocal measures' over visa ban](https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Children allowed to keep gold jewellery worth €28,000 found in German woods
-
-*2026-12-11*
-
-The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May.
-
-> 原文出處：[Children allowed to keep gold jewellery worth €28,000 found in German woods](https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -158,6 +168,16 @@ The Princess of Wales was joined by senior royals, stars and charity workers for
 
 
 ---
+## Children allowed to keep gold jewellery worth €28,000 found in German woods
+
+*2026-12-11*
+
+The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May.
+
+> 原文出處：[Children allowed to keep gold jewellery worth €28,000 found in German woods](https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Driving tests facing disruption from strike action next week
 
 *2026-12-11*
@@ -175,16 +195,6 @@ The action could affect a range of driving tests although theory tests will go a
 The prime minister tells the BBC he wants to find a solution that maximises public support for the corporation.
 
 > 原文出處：[No decision has been made on BBC funding yet, says Burnham](https://www.bbc.co.uk/news/articles/c95y1zyyvd1lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Senate moves closer to averting US government shutdown
-
-*2026-12-11*
-
-The Senate advances spending legislation already passed by the House, paving the way for a final vote later on Friday.
-
-> 原文出處：[Senate moves closer to averting US government shutdown](https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -258,6 +268,16 @@ Luke Littler starts his PDC World Championship title defence with a comfortable 
 
 
 ---
+## Rosenior, a Paris derby and the Ligue 1 title race
+
+*2026-12-11*
+
+Liam Rosenior takes his Paris FC side across the road to rivals PSG on Saturday with both sides having eyes on the Ligue 1 title.
+
+> 原文出處：[Rosenior, a Paris derby and the Ligue 1 title race](https://www.bbc.co.uk/sport/football/articles/c90k62lerp8ko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## What time are the ringwalks? All you need to know about Fury v Joshua
 
 *2026-12-11*
@@ -268,6 +288,16 @@ All you need to know about the WBA 'super' heavyweight world-title fight between
 
 
 ---
+## When the world stopped for Cardiff's first Battle of Britain
+
+*2026-12-11*
+
+Before Tyson Fury v Anthony Joshua, Cardiff was the stage for the remarkable story of Frank Bruno and Lennox Lewis' 1993 world title fight.
+
+> 原文出處：[When the world stopped for Cardiff's first Battle of Britain](https://www.bbc.co.uk/sport/boxing/articles/ckn9041w0q0wo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Northampton seize victory at Stade in Champions Cup
 
 *2026-12-11*
@@ -275,16 +305,6 @@ All you need to know about the WBA 'super' heavyweight world-title fight between
 Northampton close in on the knockout stages of the Champions Cup as young guns Archie McParland and James Pater shine in a hard-fought victory away to Stade Francais in Paris.
 
 > 原文出處：[Northampton seize victory at Stade in Champions Cup](https://www.bbc.co.uk/sport/rugby-union/articles/cry495gz4ldgo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Rosenior, a Paris derby and the Ligue 1 title race
-
-*2026-12-11*
-
-Liam Rosenior takes his Paris FC side across the road to rivals PSG on Saturday with both sides having eyes on the Ligue 1 title.
-
-> 原文出處：[Rosenior, a Paris derby and the Ligue 1 title race](https://www.bbc.co.uk/sport/football/articles/c90k62lerp8ko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

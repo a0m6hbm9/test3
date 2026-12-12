@@ -1,92 +1,10 @@
-## 聚焦．Podcast｜37 分鐘回顧　宏福苑業主大會爭議　新聞自由指數新低　悼念張賢登　私隱連環外洩　47 人案新消息
+## Just a moment...
 
-*2026-12-12*
+*2026-12-11*
 
-Skip to content
+Enable JavaScript and cookies to continue
 
-![Image 1](https://thecollectivehk.com/wp-content/uploads/2022/11/HEADER2x.png)
-
-專業傳承 在地記錄
-
-Facebook-f Spotify Telegram Youtube Instagram
-
-Search
-
-* 深度 * 台灣九合一選舉 * 宏福苑 * 47人案 * 23條 * 反修例運動 * 六四35 * 垃圾收費 * 區選 * 721 * 巴黎奧運 * 台灣大選
-
-* 聚焦 * Podcast * 影像 * 圖解 * 媒體聯乘
-
-* 深度 * 台灣九合一選舉 * 宏福苑 * 47人案 * 23條 * 反修例運動 * 六四35 * 垃圾收費 * 區選 * 721 * 巴黎奧運 * 台灣大選
-
-* 聚焦 * Podcast * 影像 * 圖解 * 媒體聯乘
-
-關於我們
-
-訂閱支持
-
-* 深度 * 台灣九合一選舉 * 宏福苑 * 47人案 * 23條 * 反修例運動 * 六四35 * 垃圾收費 * 區選 * 721 * 巴黎奧運 * 台灣大選
-
-* 聚焦 * Podcast * 影像 * 圖解 * 媒體聯乘
-
-* 深度 * 台灣九合一選舉 * 宏福苑 * 47人案 * 23條 * 反修例運動 * 六四35 * 垃圾收費 * 區選 * 721 * 巴黎奧運 * 台灣大選
-
-* 聚焦 * Podcast * 影像 * 圖解 * 媒體聯乘
-
-* Podcast * 2026-12-12 * 1:19 am * 集誌社記者
-
-分享：
-
-宏福苑召開第三次業主大會 ，居民批評管理公司合安各項安排欠妥當外，亦質疑公司沒清楚交代宏福苑淨餘現金流問題。當居民離場以示不滿之際，又發現有最少兩名男子懷疑偷影居民相片，其中一名男子更涉將街坊推倒在地。阿妙綜合不同街坊的訪問，還原業主大會現場的情況。
-
-建制連續多日藉宏福苑事件， 批評網媒和記協 ，記協主席鄭嘉如就事件回應，又 公布最新的「新聞自由指數」 ，顯示香港新聞自由指數公眾評分再見新低。
-
-此外， 前民主黨秘書長張賢登因癌症復發，本周一離世 。阿妙訪問與張賢登相識近 40 載的蔡耀昌，回顧他為何深受黨友信賴，前民陣召集人陳皓桓亦感謝張賢登多次為民陣的活動擔任義務糾察長。
-
-47人案中，其中 11 名被告申請終極上訴，今年 8 月獲上訴庭批出證明書，指涉及的法律議題具廣泛重要性。 終審法院星期四聆訊 ，阿妙為大家簡介重點，以及有一段時間未有露面的 11 位被告，他們嘅近況如何。
-
-![Image 4](https://thecollectivehk.com/wp-content/uploads/2026/12/Desy-Cover-500x263.jpeg)
-
-![Image 5](https://thecollectivehk.com/wp-content/uploads/2026/12/BBB-1-e1797004554204-500x263.jpg?v=1797004559)
-
-![Image 6](https://thecollectivehk.com/wp-content/uploads/2026/12/AAA-e1796966714326-500x263.jpeg?v=1796966718)
-
-![Image 7](https://thecollectivehk.com/wp-content/uploads/2026/12/jacover-500x263.jpeg)
-
-* 47人案 , 宏福苑業主大會 , 張賢登 , 新聞自由指數 , 記協
-
-Prev Previous 宏福苑大火一年｜印傭照顧行動不便長者罹難 弟仍難接受：盼記得她為照顧對象犧牲自己
-
-深入瞭解
-
-香港新聞報導
-
-宏福苑社區服務
-
-台灣選舉分析
-
-![Image 8](https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg)
-
-Facebook-f Spotify Telegram Youtube Instagram
-
-一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
-
-接收新聞資訊
-
-訂閱支持
-
-* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： info@thecollectivehk.com * WhatsApp/Signal 報料：64631619
-
-接收新聞資訊
-
-訂閱支持
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![Image 3](https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png)
-
-> 原文出處：[聚焦．Podcast｜37 分鐘回顧　宏福苑業主大會爭議　新聞自由指數新低　悼念張賢登　私隱連環外洩　47 人案新消息](https://thecollectivehk.com/podcast-%e5%9b%9e%e9%a1%a7%e5%ae%8f%e7%a6%8f%e8%8b%91%e6%a5%ad%e4%b8%bb%e5%a4%a7%e6%9c%83-%e6%96%b0%e8%81%9e%e8%87%aa%e7%94%b1%e6%8c%87%e6%95%b8-%e5%bc%b5%e8%b3%a2%e7%99%bb-47%e4%ba%ba%e6%a1%88/)｜授權：CC BY（見官方版權聲明）
+> 原文出處：[Just a moment...](https://thecollectivehk.com/podcast-%e5%9b%9e%e9%a1%a7%e5%ae%8f%e7%a6%8f%e8%8b%91%e6%a5%ad%e4%b8%bb%e5%a4%a7%e6%9c%83-%e6%96%b0%e8%81%9e%e8%87%aa%e7%94%b1%e6%8c%87%e6%95%b8-%e5%bc%b5%e8%b3%a2%e7%99%bb-47%e4%ba%ba%e6%a1%88/)｜授權：CC BY（見官方版權聲明）
 
 
 ---

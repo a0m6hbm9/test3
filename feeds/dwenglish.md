@@ -2,7 +2,7 @@
 
 *2026-12-11*
 
-An apparent shooting at an Islamic center in Milwaukee has reportedly left at least one person dead and another injured. The suspected shooter is dead, according to police.
+Police are treating the shooting as a "targeted attack on the Muslim community." Ballistic armor emblazoned with a swastika belonging to the suspect was recovered from the scene.
 
 > 原文出處：[Milwaukee mosque shooting leaves at least 1 dead](https://www.dw.com/en/milwaukee-mosque-shooting-leaves-at-least-1-dead/a-80205992?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
