@@ -124,6 +124,38 @@ G20峰会：越南发挥作用、提升国家地位，负责任地参与国际�
 
 
 ---
+## 2026年越南数字内容创作奖：弘扬数字内容创作中的正向价值
+
+*2026-12-12 10:44*
+
+12月11日晚，以“活出精彩”为主题的2026年越南数字内容创作奖颁奖典礼在胡志明市举行，旨在表彰在数字内容创作领域表现突出、积极履行社会责任，并为传播越南文化、展现越南风土人情作出积极贡献的个人和组织。
+
+![在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75)
+
+国际合作在顺化遗产保护工作中发挥重要作用
+
+历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
+
+> 原文出處：[2026年越南数字内容创作奖：弘扬数字内容创作中的正向价值](https://zh.vietnamplus.vn/article-post272506.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## G20为越美合作开辟新空间
+
+*2026-12-12 10:23*
+
+应美国总统唐纳德·特朗普邀请，越共中央总书记、国家主席苏林将于12月12日至15日率领越南高级代表团出席2026年二十国集团（G20）领导人峰会，并在美国开展双边活动。
+
+![越南建议美国客观、平衡评价越南所作努力及取得的成果](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fkq-r0hqTrT8ZUQM7fQ-9lDW4glZxIjL5P8cfGpTKmWeC12S0iAbSuvZDo-wxmqsPo0Kk67cF1d8j20oHWCHWhXzcnhauUdZfzCfAQQuOeA684_yh6bDxf6jODdxTK7hb%2Fvna-potal-bo-ngoai-giao-hop-bao-thuong-ky-thang-112026-9180543.jpg.avif&q=75)
+
+越南建议美国客观、平衡评价越南所作努力及取得的成果
+
+越南建议美国客观、平衡评价越南在贸易和知识产权保护等领域所作出的努力及取得的成果，并表示将继续本着诚意与美方开展直接磋商，通过加强信息分享、政策沟通，妥善解决双方存在的分歧。这是越南外交部发言人11月26日在例行记者会上针对美国拟对越南加征新关税及延长相关贸易调查期限所作出的表态。
+
+> 原文出處：[G20为越美合作开辟新空间](https://zh.vietnamplus.vn/article-post272504.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
 ## 加强越俄两国友好议员小组合作
 
 *2026-12-12 10:34*
@@ -170,49 +202,17 @@ G20峰会：越南发挥作用、提升国家地位，负责任地参与国际�
 
 
 ---
-## 2026年越南国际防务展：加强越南同古巴、布隆迪和阿塞拜疆防务合作
-
-*2026-12-11 23:29*
-
-12月11日晚，越共中央政治局委员、政府副总理、国防部部长潘文江大将在河内国防部驻地同古共中央政治局委员、古巴革命武装力量部部长阿尔瓦罗•洛佩斯•米耶拉上将举行双边会晤。
-
-![2026年9月1日，在美国北卡罗来纳州阿什维尔举行的二十国集团财长和央行行长会议。图：越通社发](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FEUwR4K9eClbgpgCMxr7bPhOV656yCxIvvR9waUaMBvf5D_ta6xmHPLJyKToKn-MGUxI-mETw4Jb-JsFR27Ykw8erJwZqoIOG5Y6iPBnzQdP-936RTPqnezdWk1B2-ZkMQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_potal-bat-dong-sau-sac-phu-bong-den-len-hoi-nghi-g20-8997739.jpg.avif&q=75)
-
-G20峰会：越南发挥作用、提升国家地位，负责任地参与国际事务
-
-越共中央总书记、国家主席苏林率领越南高级代表团于2026年12月12日至15日赴美国出席二十国集团（G20）领导人第二十一次峰会并在美国开展双边活动。这是越南第七次受邀出席G20峰会，体现了国际社会对越南在G20等具有全球作用和影响力的论坛上积极贡献的认可不断提高。
-
-> 原文出處：[2026年越南国际防务展：加强越南同古巴、布隆迪和阿塞拜疆防务合作](https://zh.vietnamplus.vn/article-post272495.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 布鲁金斯学会专家：二十国集团领导人峰会助力越南拓展双边与区域合作机遇
-
-*2026-12-11 21:52*
-
-随着贸易谈判基本完成，越南可利用二十国集团领导人峰会的契机，将讨论重点转向投资领域，特别是发电、输电和储能环节。美国在担任二十国集团轮值主席国期间高度重视能源安全为越南在峰会期与美国高级官员和投资者接触创造了良机。
-
-![越南外交部发言人范秋姮。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FkHpkfDs1HCUtht-DhR6j3Ln0nVqhVB_CThts4k7LkWfQwoj9qMUGSXA0R5hkKxNj%2Fvnanet-npn-3.jpg.avif&q=75)
-
-外交部例行记者会：越共中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
-
-12月10日下午，越南外交部发言人范秋姮在外交部例行记者会上表示，应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林将于12月12日至15日率领越南高级代表团赴美国出席二十国集团（G20）峰会并开展双边活动。
-
-> 原文出處：[布鲁金斯学会专家：二十国集团领导人峰会助力越南拓展双边与区域合作机遇](https://zh.vietnamplus.vn/article-post272492.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
 ## 📝时评 越共十四届四中全会：吸引人才战略——大格局中的专项战略
 
 *2026-10-14 09:20*
 
 人才是特殊的战略资源，与干部工作创新紧密相连。总体目标是到2030年，使越南在全球人才竞争力方面跻身东盟前三。
 
-![2026年9月1日，在美国北卡罗来纳州阿什维尔举行的二十国集团财长和央行行长会议。图：越通社发](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FEUwR4K9eClbgpgCMxr7bPhOV656yCxIvvR9waUaMBvf5D_ta6xmHPLJyKToKn-MGUxI-mETw4Jb-JsFR27Ykw8erJwZqoIOG5Y6iPBnzQdP-936RTPqnezdWk1B2-ZkMQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_potal-bat-dong-sau-sac-phu-bong-den-len-hoi-nghi-g20-8997739.jpg.avif&q=75)
+![2026年11月19日，越共中央总书记、国家主席苏林在中国深圳举行的2026年APEC领导人会议周期间会见美国总统唐纳德·特朗普。图：越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk3Lt-bwn1cM1Bkps6pJiOXrUhoHayqRxd_sNdktTC0L0l0uILttXMlZnsEBDyCT14QRsAho7h67AikLyaYvFl3bnLvpGsVj7vSKnpIFRgxsz1B4aVY0EKpD11yZjf8_5xSykt_Q1BoC8GCL5tLpV2iOhcFwZyWC4M3Nqb7TjB-8n%2Fvnanet_potal-apec-2026-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-hoa-ky-donald-trump-9166419.jpg.avif&q=75)
 
-G20峰会：越南发挥作用、提升国家地位，负责任地参与国际事务
+越美全面战略伙伴关系持续深化 合作迎来新机遇
 
-越共中央总书记、国家主席苏林率领越南高级代表团于2026年12月12日至15日赴美国出席二十国集团（G20）领导人第二十一次峰会并在美国开展双边活动。这是越南第七次受邀出席G20峰会，体现了国际社会对越南在G20等具有全球作用和影响力的论坛上积极贡献的认可不断提高。
+2026年12月12日至15日，越共中央总书记、国家主席苏林将率领越南高级代表团赴美国出席二十国集团（G20）峰会并开展双边活动。此访正值越美关系保持积极发展势头之际，旨在进一步巩固政治互信，推动落实高层共识，拓展长期合作，为两国关系稳定、可持续发展注入新动力。
 
 > 原文出處：[📝时评 越共十四届四中全会：吸引人才战略——大格局中的专项战略](https://zh.vietnamplus.vn/article-post269697.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
@@ -245,6 +245,38 @@ G20峰会：越南发挥作用、提升国家地位，负责任地参与国际�
 本周，极端高温天气导致越南全国用电量连续刷新纪录。据国家电力系统与市场调度运行公司消息， 5月26日国家电力系统及北部地区系统在最大功率和用电量上同步创下2026年新高。其中，国家系统最大功率达58,103兆瓦，较2025年纪录增长5.7%；日产量达12.12亿千瓦时，增长9.1%。北部系统最大功率达29,716兆瓦，增长5.4%；产量达6.29亿千瓦时，增长5.4%。
 
 > 原文出處：[一周要闻: 越南芒族“芒巫”正式被列入《UNESCO急需保护的非物质文化遗产名录》](https://zh.vietnamplus.vn/article-post272052.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 2026年越南国际防务展：加强越南同古巴、布隆迪和阿塞拜疆防务合作
+
+*2026-12-11 23:29*
+
+12月11日晚，越共中央政治局委员、政府副总理、国防部部长潘文江大将在河内国防部驻地同古共中央政治局委员、古巴革命武装力量部部长阿尔瓦罗•洛佩斯•米耶拉上将举行双边会晤。
+
+![2026年9月1日，在美国北卡罗来纳州阿什维尔举行的二十国集团财长和央行行长会议。图：越通社发](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FEUwR4K9eClbgpgCMxr7bPhOV656yCxIvvR9waUaMBvf5D_ta6xmHPLJyKToKn-MGUxI-mETw4Jb-JsFR27Ykw8erJwZqoIOG5Y6iPBnzQdP-936RTPqnezdWk1B2-ZkMQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_potal-bat-dong-sau-sac-phu-bong-den-len-hoi-nghi-g20-8997739.jpg.avif&q=75)
+
+G20峰会：越南发挥作用、提升国家地位，负责任地参与国际事务
+
+越共中央总书记、国家主席苏林率领越南高级代表团于2026年12月12日至15日赴美国出席二十国集团（G20）领导人第二十一次峰会并在美国开展双边活动。这是越南第七次受邀出席G20峰会，体现了国际社会对越南在G20等具有全球作用和影响力的论坛上积极贡献的认可不断提高。
+
+> 原文出處：[2026年越南国际防务展：加强越南同古巴、布隆迪和阿塞拜疆防务合作](https://zh.vietnamplus.vn/article-post272495.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 布鲁金斯学会专家：二十国集团领导人峰会助力越南拓展双边与区域合作机遇
+
+*2026-12-11 21:52*
+
+随着贸易谈判基本完成，越南可利用二十国集团领导人峰会的契机，将讨论重点转向投资领域，特别是发电、输电和储能环节。美国在担任二十国集团轮值主席国期间高度重视能源安全为越南在峰会期与美国高级官员和投资者接触创造了良机。
+
+![越南外交部发言人范秋姮。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FkHpkfDs1HCUtht-DhR6j3Ln0nVqhVB_CThts4k7LkWfQwoj9qMUGSXA0R5hkKxNj%2Fvnanet-npn-3.jpg.avif&q=75)
+
+外交部例行记者会：越共中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
+
+12月10日下午，越南外交部发言人范秋姮在外交部例行记者会上表示，应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林将于12月12日至15日率领越南高级代表团赴美国出席二十国集团（G20）峰会并开展双边活动。
+
+> 原文出處：[布鲁金斯学会专家：二十国集团领导人峰会助力越南拓展双边与区域合作机遇](https://zh.vietnamplus.vn/article-post272492.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -344,49 +376,17 @@ G20峰会：越南发挥作用、提升国家地位，负责任地参与国际�
 
 
 ---
-## 政府总理黎明兴参观2026年越南国际防务展
-
-*2026-12-11 20:08*
-
-越南政府总理黎明兴12月11日下午前往首都河内嘉林机场，参观2026年越南国际防务展。
-
-![APEC 2027：越南贡献智慧与力量，促进亚太共同繁荣](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FqJNpX8zmUfo1R6S6HYqiM2aO7kUlpgKSxz_tqoZnuQoqHMykn-dC8N2s-xW68OyLX2atBX2B2Gcmt4UpDrpYGuYzduAs0U2wg0_14DcG7VIHDmGF2Z_oYmbXwEaecvYKQeJ2AXtlXJmG29AFarFa8A%2Fts-sxtt-15752-bieu-trung-nam-apec-2027-nobarmp4-snapshot-0001280.jpg.avif&q=75)
-
-APEC 2027：越南贡献智慧与力量，促进亚太共同繁荣
-
-越南已正式接过2027年亚太经合组织（APEC）东道主接力棒，确定会议主题为“携手开创一个更具韧性、创新活力和共同繁荣的新时代”。在世界和地区经济形势复杂多变的背景下，承办这一盛会不仅为越南提升国际影响力、发挥更大作用提供了重要机遇，也有助于推动务实合作倡议落地，促进亚太地区互联互通、增强发展韧性，实现包容和共同繁荣。
-
-> 原文出處：[政府总理黎明兴参观2026年越南国际防务展](https://zh.vietnamplus.vn/article-post272486.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 韩国国防工业企业寻求拓展对越合作
-
-*2026-12-12 03:01*
-
-韩国国防工业企业正借助2026年越南国际防务展积极拓展越南市场，通过推介产品与技术、物色国防工业领域合作伙伴，在越南推进军队现代化建设并着力提升国内国防生产能力的背景下，为两国进一步拓展合作创造了机遇。
-
-![2026年9月1日，在美国北卡罗来纳州阿什维尔举行的二十国集团财长和央行行长会议。图：越通社发](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FEUwR4K9eClbgpgCMxr7bPhOV656yCxIvvR9waUaMBvf5D_ta6xmHPLJyKToKn-MGUxI-mETw4Jb-JsFR27Ykw8erJwZqoIOG5Y6iPBnzQdP-936RTPqnezdWk1B2-ZkMQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_potal-bat-dong-sau-sac-phu-bong-den-len-hoi-nghi-g20-8997739.jpg.avif&q=75)
-
-G20峰会：越南发挥作用、提升国家地位，负责任地参与国际事务
-
-越共中央总书记、国家主席苏林率领越南高级代表团于2026年12月12日至15日赴美国出席二十国集团（G20）领导人第二十一次峰会并在美国开展双边活动。这是越南第七次受邀出席G20峰会，体现了国际社会对越南在G20等具有全球作用和影响力的论坛上积极贡献的认可不断提高。
-
-> 原文出處：[韩国国防工业企业寻求拓展对越合作](https://zh.vietnamplus.vn/article-post272463.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
 ## 第十六届国会第二次会议：正式新增两个法定带薪节假日
 
 *2026-11-21 15:39*
 
 在越南第十六届国会第二次会议框架下，11月21日上午，国会以出席会议的463名代表中的461名代表投赞成票的结果，通过了《〈劳动法〉、〈档案法〉、〈性别平等法〉、〈红十字会活动法〉和〈就业法〉若干条款修改补充法》。该法共6条，自2027年3月1日起生效。
 
-![2026年9月1日，在美国北卡罗来纳州阿什维尔举行的二十国集团财长和央行行长会议。图：越通社发](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FEUwR4K9eClbgpgCMxr7bPhOV656yCxIvvR9waUaMBvf5D_ta6xmHPLJyKToKn-MGUxI-mETw4Jb-JsFR27Ykw8erJwZqoIOG5Y6iPBnzQdP-936RTPqnezdWk1B2-ZkMQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_potal-bat-dong-sau-sac-phu-bong-den-len-hoi-nghi-g20-8997739.jpg.avif&q=75)
+![公安部部长梁三光大将。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FNZKylzS-zcQXynWO9yyT_IWJGGYEGASONTRNQPm6eqJ24g14iM_dgDWLxJGSCmuzQ_9O7wpnJ4NK-wzPjBhR8Ok8Dkeb_l9cL-11GdP1y24LZvTEhMy5zd_rfJTzuxs1zjtOllmPlPTvS4qtEypyf59cE9RzkbdPlH4ZnLjbuqk%2Fvnanet_potal-quoc-hoi-thao-luan-ve-du-an-luat-giao-dich-hang-hoa-phai-sinh-9168620.jpg.avif&q=75)
 
-G20峰会：越南发挥作用、提升国家地位，负责任地参与国际事务
+第十六届国会第二次会议：通过关于司法与防范打击犯罪的3部法律和2项决议
 
-越共中央总书记、国家主席苏林率领越南高级代表团于2026年12月12日至15日赴美国出席二十国集团（G20）领导人第二十一次峰会并在美国开展双边活动。这是越南第七次受邀出席G20峰会，体现了国际社会对越南在G20等具有全球作用和影响力的论坛上积极贡献的认可不断提高。
+11月20日下午，国会表决通过了《刑法（修正案）》、《国会关于施行〈刑法（修正案）〉的决议》、《刑事侦查机关组织法（修正案）》、《行政违法处理法（修正案）》以及《关于批准2026—2035年阶段预防和打击毒品与犯罪国家目标计划投资主张的决议》。
 
 > 原文出處：[第十六届国会第二次会议：正式新增两个法定带薪节假日](https://zh.vietnamplus.vn/article-post271528.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
@@ -426,11 +426,11 @@ G20峰会：越南发挥作用、提升国家地位，负责任地参与国际�
 
 越通社特派记者报道，在中国深圳举行的APEC第33次领导人会议期间，11月19日上午，越共中央总书记、国家主席苏林正式从中共中央总书记、国家主席习近平手中接过2027年APEC东道主接力棒，标志着2027年APEC会议（APEC越南年）的正式启动。
 
-![2026年9月1日，在美国北卡罗来纳州阿什维尔举行的二十国集团财长和央行行长会议。图：越通社发](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FEUwR4K9eClbgpgCMxr7bPhOV656yCxIvvR9waUaMBvf5D_ta6xmHPLJyKToKn-MGUxI-mETw4Jb-JsFR27Ykw8erJwZqoIOG5Y6iPBnzQdP-936RTPqnezdWk1B2-ZkMQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_potal-bat-dong-sau-sac-phu-bong-den-len-hoi-nghi-g20-8997739.jpg.avif&q=75)
+![2026年11月19日，越共中央总书记、国家主席苏林在中国深圳举行的2026年APEC领导人会议周期间会见美国总统唐纳德·特朗普。图：越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk3Lt-bwn1cM1Bkps6pJiOXrUhoHayqRxd_sNdktTC0L0l0uILttXMlZnsEBDyCT14QRsAho7h67AikLyaYvFl3bnLvpGsVj7vSKnpIFRgxsz1B4aVY0EKpD11yZjf8_5xSykt_Q1BoC8GCL5tLpV2iOhcFwZyWC4M3Nqb7TjB-8n%2Fvnanet_potal-apec-2026-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-hoa-ky-donald-trump-9166419.jpg.avif&q=75)
 
-G20峰会：越南发挥作用、提升国家地位，负责任地参与国际事务
+越美全面战略伙伴关系持续深化 合作迎来新机遇
 
-越共中央总书记、国家主席苏林率领越南高级代表团于2026年12月12日至15日赴美国出席二十国集团（G20）领导人第二十一次峰会并在美国开展双边活动。这是越南第七次受邀出席G20峰会，体现了国际社会对越南在G20等具有全球作用和影响力的论坛上积极贡献的认可不断提高。
+2026年12月12日至15日，越共中央总书记、国家主席苏林将率领越南高级代表团赴美国出席二十国集团（G20）峰会并开展双边活动。此访正值越美关系保持积极发展势头之际，旨在进一步巩固政治互信，推动落实高层共识，拓展长期合作，为两国关系稳定、可持续发展注入新动力。
 
 > 原文出處：[越南正式接任2027年APEC东道主](https://zh.vietnamplus.vn/article-post271426.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
@@ -442,11 +442,11 @@ G20峰会：越南发挥作用、提升国家地位，负责任地参与国际�
 
 应中国共产党中央委员会总书记、中华人民共和国主席习近平及夫人邀请，11月17日，越共中央总书记、国家主席苏林及夫人吴芳璃和越南高级代表团离开河内，启程出席从11月17日至20日在中国深圳举行的2026年亚太经合组织（APEC）领导人会议周并开展双边活动。
 
-![2026年9月1日，在美国北卡罗来纳州阿什维尔举行的二十国集团财长和央行行长会议。图：越通社发](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FEUwR4K9eClbgpgCMxr7bPhOV656yCxIvvR9waUaMBvf5D_ta6xmHPLJyKToKn-MGUxI-mETw4Jb-JsFR27Ykw8erJwZqoIOG5Y6iPBnzQdP-936RTPqnezdWk1B2-ZkMQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_potal-bat-dong-sau-sac-phu-bong-den-len-hoi-nghi-g20-8997739.jpg.avif&q=75)
+![2026年11月19日，越共中央总书记、国家主席苏林在中国深圳举行的2026年APEC领导人会议周期间会见美国总统唐纳德·特朗普。图：越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk3Lt-bwn1cM1Bkps6pJiOXrUhoHayqRxd_sNdktTC0L0l0uILttXMlZnsEBDyCT14QRsAho7h67AikLyaYvFl3bnLvpGsVj7vSKnpIFRgxsz1B4aVY0EKpD11yZjf8_5xSykt_Q1BoC8GCL5tLpV2iOhcFwZyWC4M3Nqb7TjB-8n%2Fvnanet_potal-apec-2026-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-hoa-ky-donald-trump-9166419.jpg.avif&q=75)
 
-G20峰会：越南发挥作用、提升国家地位，负责任地参与国际事务
+越美全面战略伙伴关系持续深化 合作迎来新机遇
 
-越共中央总书记、国家主席苏林率领越南高级代表团于2026年12月12日至15日赴美国出席二十国集团（G20）领导人第二十一次峰会并在美国开展双边活动。这是越南第七次受邀出席G20峰会，体现了国际社会对越南在G20等具有全球作用和影响力的论坛上积极贡献的认可不断提高。
+2026年12月12日至15日，越共中央总书记、国家主席苏林将率领越南高级代表团赴美国出席二十国集团（G20）峰会并开展双边活动。此访正值越美关系保持积极发展势头之际，旨在进一步巩固政治互信，推动落实高层共识，拓展长期合作，为两国关系稳定、可持续发展注入新动力。
 
 > 原文出處：[越共中央总书记、国家主席苏林启程出席2026年APEC领导人会议周并在中国开展双边活动](https://zh.vietnamplus.vn/article-post271283.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
@@ -817,38 +817,6 @@ G20峰会：越南发挥作用、提升国家地位，负责任地参与国际�
 历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
 
 > 原文出處：[2026年国际艺术展——ART HANOI精彩开幕](https://zh.vietnamplus.vn/article-post272479.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 文化照亮国民前行之路：越南茶——UNESCO国际茶日上的文化桥梁
-
-*2026-12-12 05:05*
-
-越通社驻巴黎记者报道，第五届国际茶日近日在法国巴黎联合国教育、科学及文化组织（UNESCO）总部举行，来自多个国家的外交代表、生产者和茶爱好者参加。
-
-![在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75)
-
-国际合作在顺化遗产保护工作中发挥重要作用
-
-历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
-
-> 原文出處：[文化照亮国民前行之路：越南茶——UNESCO国际茶日上的文化桥梁](https://zh.vietnamplus.vn/article-post272455.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越南数字基础设施加快向现代化、一体化发展
-
-*2026-12-11 09:37*
-
-面对网络速度、传输容量、运行稳定性和数据安全等方面日益增长的需求，越南正从扩大数字服务覆盖范围转向提升基础设施自主掌控能力和服务质量，为新兴技术发展提供支撑，进一步提升其在地区数字生态系统中的地位，推动落实越共中央政治局2024年12月22日颁布的关于推动科技创新和国家数字化转型实现突破的第57-NQ/TW号决议。
-
-![2026年VinFuture大奖奖金为300万美元，由越共中央总书记、国家主席苏林颁发给六位科学家。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FEUwR4K9eClbgpgCMxr7bPidNUhf1_V0ZRWcI62tnXWK_k6iLivxb9r5hZ7SKRAv9Lh3uMk_5ZNgFvouvgYzRgBEQt29f4s-z2AmxwWxNU34tDz96RSf8Yg_F8ZHOhqWCK_KKXZyRwdHuM-v-eKs0NB5rvJuceXbN9cMDtKLAloQ%2Fvnanet_potal-le-trao-giai-thuong-vinfuture-2026-khoa-hoc-khai-mo-kien-tao-phon-vinh-9199895.jpg.avif&q=75)
-
-2026年VinFuture大奖表彰海洋跨学科科学领域的开创性贡献
-
-12月4日晚，来自世界各地的数百位杰出人才齐聚河内还剑湖歌剧院，出席第六届全球年度科技奖VinFuture颁奖典礼。本届活动以“启迪科学，创造繁荣”（Science Drives - Prosperity Rises）为主题。颁奖典礼由越南电视台VTV1频道现场直播，同时在多个社交媒体平台进行网络直播。
-
-> 原文出處：[越南数字基础设施加快向现代化、一体化发展](https://zh.vietnamplus.vn/article-post272447.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---

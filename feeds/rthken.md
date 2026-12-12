@@ -1,3 +1,43 @@
+## Joshua beats Fury as 'Battle of Britain' falls flat
+
+*2026-12-12 12:06*
+
+Joshua beats Fury as 'Battle of Britain' falls flat
+
+2026-12-12 HKT 12:06
+
+![Both Anthony Joshua and Tyson Fury fail to connect at one stage in their fight in Cardiff. Photo: Action Images via Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881260_1_20261212114448.jpg&q=75)
+
+Both Anthony Joshua and Tyson Fury fail to connect at one stage in their fight in Cardiff. Photo: Action Images via Reuters
+
+Anthony Joshua beat Tyson Fury by a majority decision to win the vacant WBA "super" heavyweight title in Cardiff as their long-awaited "Battle of Britain" failed to ignite. Joshua won 114-114, 116-112, 116-112 to become a three-time world champion in a dour contest where the spectacular backdrop provided by a capacity crowd gathered under the close roof of the Principality Stadium was in stark contrast to the fight that unfolded. There were jeers throughout the majority of the 12 rounds as the richest fight in British boxing history, worth a reported £150 million, was marred by repeated holding. Joshua, however, produced the cleaner shots without landing a telling blow against British rival Fury, who also entered the ring as a fellow two-time former world heavyweight champion. Both boxers were repeatedly warned by referee Howard Foster but his words had little impact, with scores of frustrated fans leaving before the final bell. The only subsequent surprise was that Joshua had failed to finish ahead on all three scorecards as he extended his professional record to 31 wins and four defeats. Joshua survived two first-round knockdowns to beat the unheralded Kristian Prenga in July. That was his first bout since being involved in a car crash in Nigeria last December that killed two of his close friends. Recent fights suggested Fury and Joshua were past their peak. But such was the desire of boxing fans to witness this clash, a sold-out and raucous crowd of 74,074, their voices reverberating off the closed, retractable, roof filled the Principality Stadium. This was despite the opening bell not ringing until shortly before 2am on Saturday, or 10am in Hong Kong time, a consequence of the fight being broadcast live by subscription service Netflix primarily for the benefit of a US television audience. The WBA "super" heavyweight belt had been vacated by Ukraine's Oleksandr Usyk – who has twice beaten both Fury and Joshua. Usyk's presence at ringside was a reminder of where Fury and Joshua stand in the pecking order of current heavyweight boxing. Joshua, the younger by a year at 37, made a lively start. He backed up Fury early on, and encouraged by chants of 'Oh Anthony Joshua', connected in third round after several air shots. Joshua landed a clean head shot at the start of the fourth, with Fury reduced to repeatedly holding on in a bid to the audible annoyance of the crowd. Joshua, the 2012 Olympic super-heavyweight champion, and Fury met for a sparring session in London in 2010 that became part of British boxing folklore even though it was witnessed by just a handful of observers. But on Saturday they fought as professionals after injuries, defeats and contractual wrangling had all delayed a seemingly inevitable contest. There was a grim reminder of the dangers of boxing past your prime in the undercard fight immediately before the main event. (AFP)
+
+Edited by Robert Kemp
+
+> 原文出處：[Joshua beats Fury as 'Battle of Britain' falls flat](https://news.rthk.hk/rthk/en/component/k2/1881260-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## HK to adopt London bullion market standards
+
+*2026-12-12 11:55*
+
+HK to adopt London bullion market standards
+
+2026-12-12 HKT 11:55
+
+![Christopher Hui says the partnership will embed London Bullion Market Association standards in the SAR’s gold infrastructure. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881255_1_20261212103324.jpg&q=75)
+
+Christopher Hui says the partnership will embed London Bullion Market Association standards in the SAR’s gold infrastructure. Photo: RTHK
+
+Hong Kong will anchor its gold market development in internationally recognised delivery standards, Secretary for Financial Services and the Treasury Christopher Hui said on Saturday. He was speaking a day after the signing of a licensing agreement between Hong Kong Precious Metals Central Clearing Company and the London Bullion Market Association (LBMA). Speaking after appearing on RTHK, Hui said the partnership would embed the London association's standards into the city’s gold-market infrastructure. "The gold that goes into our system will make reference to the delivery list that is provided by the LBMA with a view to ensuring that our market as a whole is going to comply with the global standard," he said. "The overall mission of us developing a gold market in Hong Kong is to connect both international standards with the Asian liquidity and one of the underlying principles or items regarding these international standards will be the delivery list in the London Bullion Market Association." The list Hui referred to is the Good Delivery List, which is an official roster of gold and silver refineries accredited by the association. The Hong Kong clearing company said it would refer to the list to create and maintain its own roster of accredited refiners for the system. It will also check and verify that refiners of any bullion products accepted or deposited into the system meet the standards set out in the Good Delivery List. On Hong Kong’s new central clearing and settlement system for gold, expected to launch in the first quarter of 2027, Hui said the system has operated smoothly since its trial launch in July. "Before that is doable, we have to do several tests to ensure that the system is ready and also at the same time connect the current fiscal settlement system with the money settlement system in a way that we can do the DVP, delivery versus payment, in one go," he said. Bryan Chan, the clearing company’s chief executive, said on an RTHK radio programme that 11 banks are participating in the trial phase, including the three local note-issuing banks, major mainland lenders and various international financial institutions.
+
+Edited by Robert Kemp
+
+> 原文出處：[HK to adopt London bullion market standards](https://news.rthk.hk/rthk/en/component/k2/1881255-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
 ## Maresca tight-lipped ahead of return to Chelsea
 
 *2026-12-12 06:21*
@@ -2005,43 +2045,3 @@ Chief Executive John Lee said on Tuesday Hong Kong is naturally positioned to wo
 Edited by Edmond Fong
 
 > 原文出處：[HK wants to be 'global capital of mediation': CE](https://news.rthk.hk/rthk/en/component/k2/1880757-20261208.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## HK stocks climb after Politburo pledge, trade rise
-
-*2026-12-08 16:59*
-
-HK stocks climb after Politburo pledge, trade rise
-
-2026-12-08 HKT 16:59
-
-![The Shenzhen Component Index ended 168 points, or 1.59 percent, higher at 10,768 on Tuesday. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880743_1_20261208164144.jpg&q=75)
-
-The Shenzhen Component Index ended 168 points, or 1.59 percent, higher at 10,768 on Tuesday. File photo: Reuters
-
-Hong Kong stocks gained ground while mainland shares snapped a five-day losing streak, led by tech and non-ferrous metal shares, after the Politburo pledged market stability and data showed a record trade surplus. The benchmark Hang Seng Index ended 200 points, or 0.9 percent, higher at 22,552 on turnover of HK$177.87 billion on Tuesday. The tech index rose 46 points, or 1.3 percent, to 3,548 while the China enterprises index was 57 points, or 0.8 percent, up at 7,552. On the mainland, the Shanghai Composite Index rose 38 points, or 1.08 percent, to close at 3,639 on turnover of 743.14 billion yuan. The Shenzhen Component Index was 168 points, or 1.59 percent, higher at 10,768 on turnover of 814.59 billion yuan while the ChiNext Index put on 34 points, or 1.51 percent, to close at 2,335 on turnover of 361.31 billion yuan. Artificial intelligence shares gained 2.4 percent while the CSI Robot Index climbed 3.6 percent. The gains came after China's trade surplus swelled to a record US$1.16 trillion in the first 11 months of the year, supporting economic growth. Non-ferrous metal shares jumped nearly 4 percent, leading gains onshore. Materials stocks listed in Hong Kong were up 2.6 percent. China's top leaders pledged to stabilise the property sector and capital markets, and promised to modernise the country's industrial complex and "lead a technological revolution" next year. "This builds on November's State Council pledge for a more active National Team role, reinforcing expectations of a policy backstop at current levels," UBS analysts said in a note to clients. The State Council used the term "national team" for the first time in a press release in late November, referring to state-backed investors. "Volumes have yet to follow through, with full-day turnover tracking around 1.6 trillion yuan, suggesting limited conviction behind the bounce," UBS analysts said. Traditional sectors such as financials and consumer staples edged down 0.4 percent and 0.2 percent, respectively. Investors are focused on the upcoming Central Economic Work Conference, where top leaders are expected to set out economic priorities for 2027. In Tokyo, the Nikkei reversed course to end 388 points, or 0.65 percent, higher at 60,012, supported by gains such as 5.37 percent for chip-making equipment maker Tokyo Electron and 7.52 percent for SoftBank Group. The broader Topix also recouped earlier losses to nudge its way up to 3,893. In Seoul, the Kospi closed up 104 points, or 2 percent, at 5,328 after declining more than 5 percent in the last two sessions, with gains of 2.92 percent for chipmaker SK Hynix and 7.95 percent for Tesla battery maker LG Energy Solution following the resumption of operations at 13 of its 15 plants worldwide following a cyberattack. (Agencies)
-
-Edited by Edmond Fong
-
-> 原文出處：[HK stocks climb after Politburo pledge, trade rise](https://news.rthk.hk/rthk/en/component/k2/1880743-20261208.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Tech chief gauges cybersecurity plugs for loopholes
-
-*2026-12-08 16:49*
-
-Tech chief gauges cybersecurity plugs for loopholes
-
-2026-12-08 HKT 16:49
-
-![Sun Dong meets industry leaders on using AI to detect and respond to cyberattacks. Photo courtesy of Innovation, Technology and Industry Bureau’s Facebook](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880741_1_20261208154903.jpg&q=75)
-
-Sun Dong meets industry leaders on using AI to detect and respond to cyberattacks. Photo courtesy of Innovation, Technology and Industry Bureau’s Facebook
-
-Secretary for Innovation, Technology and Industry Sun Dong has met AI and cybersecurity experts in an attempt to enhance the defence capabilities of the city’s information system. In a social media post on Tuesday, the Innovation, Technology and Industry Bureau said Sun exchanged views with experts on artificial intelligence and representatives from cybersecurity companies on the current cyber safety landscape. They also discussed the latest technological developments involving the use of artificial intelligence to detect, warn and respond to cyberattacks, as well as AI tools available in the market, it said. The bureau added that Sun and industry leaders sought to formulate forward-looking and practical plans to prevent and defend against potential cyber risks in the future. It said the government would continue to monitor technological developments, introduce creative plans and enhance cross-sector collaboration to consolidate the digital defences of information systems, ensuring safe and secure public services. Sun's moves came as the Office of the Privacy Commissioner for Personal Data released a new version of guidance on the protection of personal data privacy while using social media and instant messaging apps. The city’s privacy watchdog said there had been an increasing number of data breaches given the rising global threat of cyberattacks. It said the guidance seeks to comprehensively review the privacy risks of social media use in the era of artificial intelligence and provide advice for users to lower such risks, covering ways to prevent online scams and the use of users’ data by social media for training AI models. The office urged users to carefully read the privacy policies and terms of social media platforms, assess personal data risks associated with changes to the policies, and review their privacy settings regularly. Users, it added, should also think twice before sharing information on social media and not fully trust photos and videos on social media.
-
-Edited by Edmond Fong
-
-> 原文出處：[Tech chief gauges cybersecurity plugs for loopholes](https://news.rthk.hk/rthk/en/component/k2/1880741-20261208.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾

@@ -1,3 +1,15 @@
+## AI「駭客末日」恐幾周內來襲！專家籲備妥現金、淘汰1物 4招自保 - 國際 - 中時新聞網
+
+*2026-12-12 04:11｜Cofacts 真的假的（社群查核資料）*
+
+AI「駭客末日」恐幾周內來襲！專家籲備妥現金、淘汰1物 4招自保 - 國際 - 中時新聞網
+
+https://www.chinatimes.com/realtimenews/20261212001255-260408
+
+> 原文出處：[AI「駭客末日」恐幾周內來襲！專家籲備妥現金、淘汰1物 4招自保 - 國際 - 中時新聞網](https://cofacts.tw/article/1hrmnqhm1xhi7)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## https://www.threads.com/share/BAYs2IqZ9s
 
 *2026-12-12 03:36｜Cofacts 真的假的（社群查核資料）*
@@ -1204,6 +1216,16 @@ https://www.facebook.com/share/r/1F2yUkiUuQ/?mibextid=wwXIfr
 
 
 ---
+## https://www.youtube.com/watch?v=7nX1ctgKGPA
+
+*2026-12-11 05:50｜Cofacts 真的假的（社群查核資料）*
+
+https://www.youtube.com/watch?v=7nX1ctgKGPA
+
+> 原文出處：[https://www.youtube.com/watch?v=7nX1ctgKGPA](https://cofacts.tw/article/2e28jjvtlzfkm)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## 快來試試專屬個人 AI 助理 Muse！只要在加入後的 48 小時內至「設定」中兌換我的邀請碼，我們雙方都能各自獲得 10 億枚 Muse 代幣。
 
 *2026-12-11 05:50｜Cofacts 真的假的（社群查核資料）*
@@ -1215,16 +1237,6 @@ https://www.facebook.com/share/r/1F2yUkiUuQ/?mibextid=wwXIfr
 https://muse.ai/join
 
 > 原文出處：[快來試試專屬個人 AI 助理 Muse！只要在加入後的 48 小時內至「設定」中兌換我的邀請碼，我們雙方都能各自獲得 10 億枚 Muse 代幣。](https://cofacts.tw/article/34v13xpqymu68)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://www.youtube.com/watch?v=7nX1ctgKGPA
-
-*2026-12-11 05:50｜Cofacts 真的假的（社群查核資料）*
-
-https://www.youtube.com/watch?v=7nX1ctgKGPA
-
-> 原文出處：[https://www.youtube.com/watch?v=7nX1ctgKGPA](https://cofacts.tw/article/2e28jjvtlzfkm)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
 
 
 ---
@@ -2789,55 +2801,3 @@ https://www.facebook.com/share/p/1F1HVbEzqW/
 https://youtube.com/shorts/UdnCqMO4kZY?si=zfpLXRklJBkL7gAS
 
 > 原文出處：[https://youtube.com/shorts/UdnCqMO4kZY?si=zfpLXRklJBkL7gAS](https://cofacts.tw/article/ehma44hpff1w)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 【Apple Store 購物商城｜訂單確認通知】
-
-*2026-12-10 11:16｜Cofacts 真的假的（社群查核資料）*
-
-【Apple Store 購物商城｜訂單確認通知】
-
-親愛的顧客您好：
-
-感謝您選購 Apple Store 商品！我們已收到您的訂購資料，以下為本次訂單明細：
-
-【訂單商品資訊】
-
-商品名稱：Apple Watch Series 12 (GPS + 行動網路)
-
-錶殼尺寸：42 公釐
-
-錶殼材質：原色鈦金屬
-
-錶帶款式：運動型錶帶 (RED)
-
-錶帶尺寸：S/M
-
-購買數量：1 個
-
-商品單價：NT$24,900
-
-訂單總金額：NT$24,900
-
-訂購日期：2026-12-10
-
-付款方式：Apple pay
-
-付款狀態：交易待處理（款項確認中）
-
-服務啟用狀態：系統已收到您的交易授權，目前正在與銀行端進行款項確認！
-
-實際扣款狀態：系統將依綁定「信用卡 / 簽帳金融卡」自動扣款。
-
-如果上述資訊與您相符，您可以忽略此通知。
-
-如對本筆交易有疑問，若並非本人操作，您的帳號密碼與信用卡或金融卡資料疑似外洩並遭到盜刷。
-
-請立即聯絡 Apple 支援官方客服。
-
-Apple 支援客服LINE ID：@788vukov
-
-Apple Store 感謝您的支持與選購。
-
-> 原文出處：[【Apple Store 購物商城｜訂單確認通知】](https://cofacts.tw/article/9i2i7f1nqwve)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

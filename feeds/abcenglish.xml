@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-12T03:51:47+00:00</updated>
+  <updated>2026-12-12T04:02:06+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,18 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-12/indonesia-investigates-skin-boosters-from-south-korea/107425988</id>
+    <title>'Corpse skin' beauty treatment controversy undeserved, says dermatologist</title>
+    <updated>2026-12-12T04:02:06+00:00</updated>
+    <author>
+      <name>Raffa Athallah</name>
+    </author>
+    <content type="html">&lt;p&gt;A South Korean beauty product made from material derived from donated human skin sparks debate on social media in Indonesia.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.abc.net.au/news/2026-12-12/indonesia-investigates-skin-boosters-from-south-korea/107425988"&gt;ABC News English（澳洲廣播公司英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬澳洲廣播公司（ABC）及公眾&lt;br/&gt;ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。&lt;br/&gt;🏛️ 公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
+    <link href="https://www.abc.net.au/news/2026-12-12/indonesia-investigates-skin-boosters-from-south-korea/107425988"/>
+    <summary>A South Korean beauty product made from material derived from donated human skin sparks debate on social media in Indonesia.</summary>
+    <published>2026-12-12T04:02:06+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-12/australia-can-learn-from-european-data-laws/107478646</id>
     <title>What Australia can learn from data protection laws overseas</title>
@@ -78,14 +90,14 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-12/live-updates-australia-vs-new-zealand-perth-test-day-four/107492508</id>
-    <title>Live: Cummins breaks wicket drought as Black Caps push ahead</title>
+    <title>Live: Black Caps finally bowled out after Blundell ton with Aussies well behind</title>
     <updated>2026-12-12T01:53:13+00:00</updated>
     <author>
       <name>Chris De Silva, Henry Hanson, and Dean Bilton</name>
     </author>
-    <content type="html">&lt;p&gt;Australia's weary attack will be hoping to bring about a swift end to New Zealand's first innings, with the Perth Test on a knife's edge at the start of day four. Follow live.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.abc.net.au/news/2026-12-12/live-updates-australia-vs-new-zealand-perth-test-day-four/107492508"&gt;ABC News English（澳洲廣播公司英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬澳洲廣播公司（ABC）及公眾&lt;br/&gt;ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。&lt;br/&gt;🏛️ 公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;Tom Blundell brings up a century as New Zealand takes a 101-run first-innings lead over Australia on day four in Perth. Follow live.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.abc.net.au/news/2026-12-12/live-updates-australia-vs-new-zealand-perth-test-day-four/107492508"&gt;ABC News English（澳洲廣播公司英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬澳洲廣播公司（ABC）及公眾&lt;br/&gt;ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。&lt;br/&gt;🏛️ 公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
     <link href="https://www.abc.net.au/news/2026-12-12/live-updates-australia-vs-new-zealand-perth-test-day-four/107492508"/>
-    <summary>Australia's weary attack will be hoping to bring about a swift end to New Zealand's first innings, with the Perth Test on a knife's edge at the start of day four. Follow live.</summary>
+    <summary>Tom Blundell brings up a century as New Zealand takes a 101-run first-innings lead over Australia on day four in Perth. Follow live.</summary>
     <published>2026-12-12T01:53:13+00:00</published>
   </entry>
   <entry>
@@ -279,17 +291,5 @@
     <link href="https://www.abc.net.au/news/2026-12-12/trisha-graf-missing-for-one-year-presumed-murdered/107471338"/>
     <summary>A year after Trisha Graf went missing, police are still searching for answers as to what happened to the mother-of-two, whose car was found perched on a dirt mound in outback South Australia.</summary>
     <published>2026-12-11T20:44:27+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-12/heatwave-warnings-issued-across-queensland-for-start-holidays/107490454</id>
-    <title>Queensland braces for heatwaves, 'whack of humidity' for school holidays</title>
-    <updated>2026-12-11T20:42:00+00:00</updated>
-    <author>
-      <name>Aisling Brennan</name>
-    </author>
-    <content type="html">&lt;p&gt;Large swathes of Queensland are forecast to swelter through a heatwave on the weekend and into early next week.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.abc.net.au/news/2026-12-12/heatwave-warnings-issued-across-queensland-for-start-holidays/107490454"&gt;ABC News English（澳洲廣播公司英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬澳洲廣播公司（ABC）及公眾&lt;br/&gt;ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。&lt;br/&gt;🏛️ 公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
-    <link href="https://www.abc.net.au/news/2026-12-12/heatwave-warnings-issued-across-queensland-for-start-holidays/107490454"/>
-    <summary>Large swathes of Queensland are forecast to swelter through a heatwave on the weekend and into early next week.</summary>
-    <published>2026-12-11T20:42:00+00:00</published>
   </entry>
 </feed>

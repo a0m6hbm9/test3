@@ -1,3 +1,13 @@
+## 'Corpse skin' beauty treatment controversy undeserved, says dermatologist
+
+*2026-12-12 04:02｜Raffa Athallah*
+
+A South Korean beauty product made from material derived from donated human skin sparks debate on social media in Indonesia.
+
+> 原文出處：['Corpse skin' beauty treatment controversy undeserved, says dermatologist](https://www.abc.net.au/news/2026-12-12/indonesia-investigates-skin-boosters-from-south-korea/107425988)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## What Australia can learn from data protection laws overseas
 
 *2026-12-12 03:51｜Scout Wallen*
@@ -58,13 +68,13 @@ Cardiologists at the centre of a years-long campaign at Canberra Hospital have s
 
 
 ---
-## Live: Cummins breaks wicket drought as Black Caps push ahead
+## Live: Black Caps finally bowled out after Blundell ton with Aussies well behind
 
 *2026-12-12 01:53｜Chris De Silva, Henry Hanson, and Dean Bilton*
 
-Australia's weary attack will be hoping to bring about a swift end to New Zealand's first innings, with the Perth Test on a knife's edge at the start of day four. Follow live.
+Tom Blundell brings up a century as New Zealand takes a 101-run first-innings lead over Australia on day four in Perth. Follow live.
 
-> 原文出處：[Live: Cummins breaks wicket drought as Black Caps push ahead](https://www.abc.net.au/news/2026-12-12/live-updates-australia-vs-new-zealand-perth-test-day-four/107492508)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Live: Black Caps finally bowled out after Blundell ton with Aussies well behind](https://www.abc.net.au/news/2026-12-12/live-updates-australia-vs-new-zealand-perth-test-day-four/107492508)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -235,13 +245,3 @@ New Israeli Prime Minister Gadi Eisenkot has had a busy first day in the job but
 A year after Trisha Graf went missing, police are still searching for answers as to what happened to the mother-of-two, whose car was found perched on a dirt mound in outback South Australia.
 
 > 原文出處：[Mother presumed murdered a year on from her disappearance](https://www.abc.net.au/news/2026-12-12/trisha-graf-missing-for-one-year-presumed-murdered/107471338)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Queensland braces for heatwaves, 'whack of humidity' for school holidays
-
-*2026-12-11 20:42｜Aisling Brennan*
-
-Large swathes of Queensland are forecast to swelter through a heatwave on the weekend and into early next week.
-
-> 原文出處：[Queensland braces for heatwaves, 'whack of humidity' for school holidays](https://www.abc.net.au/news/2026-12-12/heatwave-warnings-issued-across-queensland-for-start-holidays/107490454)｜授權：版權屬澳洲廣播公司（ABC）及公眾

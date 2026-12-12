@@ -38,6 +38,16 @@ Rather than stopping all fluid intake two hours before surgery, most patients wi
 
 
 ---
+## Joshua outpoints Fury as anticlimactic showdown ends in jeers
+
+*2026-12-12 03:32*
+
+Anthony Joshua outpoints a subdued Tyson Fury to become a three-time heavyweight world champion on an anticlimactic night in Cardiff.
+
+> 原文出處：[Joshua outpoints Fury as anticlimactic showdown ends in jeers](https://www.bbc.co.uk/sport/boxing/articles/cry86e9jv18wo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Who is 'ethical hacker' behind apparent passport details leak?
 
 *2026-12-11 18:21*
@@ -268,16 +278,6 @@ Happy homemaker or modern-day submission? Poppy Jay steps inside the world of tr
 
 
 ---
-## Joshua outpoints Fury as anticlimactic showdown ends in jeers
-
-*2026-12-12 03:32*
-
-Anthony Joshua outpoints a subdued Tyson Fury to become a three-time heavyweight world champion on an anticlimactic night in Cardiff.
-
-> 原文出處：[Joshua outpoints Fury as anticlimactic showdown ends in jeers](https://www.bbc.co.uk/sport/boxing/articles/cry86e9jv18wo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Littler sweeps past Kist to start Worlds title defence
 
 *2026-12-11 22:52*
@@ -295,16 +295,6 @@ Luke Littler starts his PDC World Championship title defence with a comfortable 
 Liam Rosenior takes his Paris FC side across the road to rivals PSG on Saturday with both sides having eyes on the Ligue 1 title.
 
 > 原文出處：[Rosenior, a Paris derby and the Ligue 1 title race](https://www.bbc.co.uk/sport/football/articles/c90k62lerp8ko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## What time are the ringwalks? All you need to know about Fury v Joshua
-
-*2026-12-11 23:38*
-
-All you need to know about the WBA 'super' heavyweight world-title fight between Tyson Fury and Anthony Joshua in Cardiff.
-
-> 原文出處：[What time are the ringwalks? All you need to know about Fury v Joshua](https://www.bbc.co.uk/sport/boxing/articles/c83vg55exrgxo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
