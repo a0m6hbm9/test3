@@ -1,3 +1,13 @@
+### Germany news: Anti-AfD protests expected nationwide
+
+*2026-12-12 12:27*
+
+Mass protests are expected nationwide after a far-right premier was elected by a legislative majority in the eastern state of Saxony-Anhalt. The number of mpox infections in Germany is on the rise again. DW has more.
+
+> 原文出處：[Germany news: Anti-AfD protests expected nationwide](https://www.dw.com/en/germany-news-anti-afd-protests-expected-nationwide/live-80206830?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ### Ethel Caterham, world's oldest person, dies at 117
 
 *2026-12-12 11:36*
@@ -5,16 +15,6 @@
 She lived through two world wars, traveled across continents and survived COVID-19 at 110. Ethel Caterham, the world's oldest person, has died at 117.
 
 > 原文出處：[Ethel Caterham, world's oldest person, dies at 117](https://www.dw.com/en/ethel-caterham-world-s-oldest-person-dies-at-117/a-80207786?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-### Germany news: Anti-AfD protests expected nationwide
-
-*2026-12-12 11:19*
-
-Mass protests are expected nationwide after a far-right premier was elected by a legislative majority in the eastern state of Saxony-Anhalt. The number of mpox infections in Germany is on the rise again. DW has more.
-
-> 原文出處：[Germany news: Anti-AfD protests expected nationwide](https://www.dw.com/en/germany-news-anti-afd-protests-expected-nationwide/live-80206830?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

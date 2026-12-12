@@ -1,3 +1,17 @@
+### 越南国会主席陈青敏会见俄罗斯联邦共产党主席久加诺夫
+
+*2026-12-12 16:19｜更新：2026-12-12 16:41*
+
+越通社特派记者报道，当地时间12月12日上午，在对俄罗斯进行正式访问期间，越南国会主席陈青敏在莫斯科会见了俄罗斯联邦共产党主席根纳季·久加诺夫及该党领导人。
+
+![河内市代表团和越南驻新西兰大使馆代表合影。图自越通社](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURl0oOk8whT4cQZZLh8ZEGnf5nd2IS8hdJ6Iw7Zbmqdps98-HdJwVdIhkoLnzzkE6RXMyJpeyILZQRNsqDb5ylRyNAusu1esiEAGPxPnGWffEWRq4_CuS7qnmhg4kmxfRvLpc15Tuziap_4zP6DaiV9PFrB33oIc4iXtFDcdG15yCly-FtA6RQBKUilY1G-mx2Cg%2Fvnanet_potal-doan-dai-bieu-thanh-pho-ha-noi-trao-doi-kinh-nghiem-hoat-dong-dan-cu-va-quan-tri-do-thi-tai-new-zealand-9215979-3.jpg.avif&q=75)
+
+12月10日至11日，在对澳大利亚和新西兰进行工作访问期间，由河内市委员、专职国会代表团副团长陈清河率领的河内市代表团分别与越南驻新西兰大使馆、新西兰创意总部（Creative HQ）和惠灵顿市议会举行工作会谈，就民选机构的组织与运作、数字化转型和城市治理等议题交流经验，并促进河内与惠灵顿两座首都的交流合作。
+
+> 原文出處：[越南国会主席陈青敏会见俄罗斯联邦共产党主席久加诺夫](https://zh.vietnamplus.vn/article-post272513.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
 ### 在数字空间推广旅游 塑造旅游目的地形象
 
 *2026-12-12 14:00*
@@ -30,19 +44,33 @@
 
 
 ---
-### 让传统艺术在校园中焕发魅力
+### 越南国会主席陈青敏会见俄越友好组织代表
 
-*2026-12-12 10:00*
+*2026-12-12 19:03｜更新：2026-12-12 19:11*
 
-为让越南文化更加贴近年轻一代，兴安省各幼儿园积极将嘲剧、民歌等传统艺术形式融入教育活动。这一做法不仅为孩子们创造了有益的活动空间，而且从幼儿时期开启了文化教育的新途径，为保护和弘扬地方文化特色作出贡献。
+据越通社特派记者报道，当地时间12日上午，在对俄罗斯进行正式访问期间，越南国会主席陈青敏在莫斯科会见了由俄罗斯越南友好协会主席弗拉基米尔·彼得罗维奇·布亚诺夫（Vladimir Petrovich Buyanov）率领的俄罗斯越南友好协会和俄罗斯退伍军人协会代表团。
 
-![在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75)
+![河内市代表团和越南驻新西兰大使馆代表合影。图自越通社](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURl0oOk8whT4cQZZLh8ZEGnf5nd2IS8hdJ6Iw7Zbmqdps98-HdJwVdIhkoLnzzkE6RXMyJpeyILZQRNsqDb5ylRyNAusu1esiEAGPxPnGWffEWRq4_CuS7qnmhg4kmxfRvLpc15Tuziap_4zP6DaiV9PFrB33oIc4iXtFDcdG15yCly-FtA6RQBKUilY1G-mx2Cg%2Fvnanet_potal-doan-dai-bieu-thanh-pho-ha-noi-trao-doi-kinh-nghiem-hoat-dong-dan-cu-va-quan-tri-do-thi-tai-new-zealand-9215979-3.jpg.avif&q=75)
 
-国际合作在顺化遗产保护工作中发挥重要作用
+12月10日至11日，在对澳大利亚和新西兰进行工作访问期间，由河内市委员、专职国会代表团副团长陈清河率领的河内市代表团分别与越南驻新西兰大使馆、新西兰创意总部（Creative HQ）和惠灵顿市议会举行工作会谈，就民选机构的组织与运作、数字化转型和城市治理等议题交流经验，并促进河内与惠灵顿两座首都的交流合作。
 
-历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
+> 原文出處：[越南国会主席陈青敏会见俄越友好组织代表](https://zh.vietnamplus.vn/article-post272518.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
-> 原文出處：[让传统艺术在校园中焕发魅力](https://zh.vietnamplus.vn/article-post272394.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+---
+### 国会主席陈青敏与俄罗斯联邦委员会主席马特维延科举行会谈
+
+*2026-12-12 16:34*
+
+在对俄罗斯联邦进行正式访问期间，莫斯科时间12月11日中午，越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。
+
+![苏林总书记、国家主席：海外越南人是越南民族大家庭不可分割的一部分](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURl_H-tIB0_5PoG3SEHoacQT7Sa9flYgXgf1STHO9Uf3w3KTbITqmKXExxKpeEuwW79xswW-wAD2DMpql7bJAaXMUmtRZ-8d774NNmZTRivzI7jRPv0uHTmqAYMDDVqLdwAsdfsfTWVjRX8eCHQXQAW2O6mBGZ0qhtuyPeH0NSAP26Q5L2h-saSNYfKDKDB-ZfTg%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-nguoi-viet-nam-o-nuoc-ngoai-toan-the-gioi-lan-thu-5-9207026.jpg.avif&q=75)
+
+苏林总书记、国家主席：海外越南人是越南民族大家庭不可分割的一部分
+
+12月8日下午，越南外交部与有关部门和地方在河内联合举行第五届全球海外越南人大会开幕式。越共中央总书记、国家主席苏林出席并发表讲话，强调要为海外越南人参与国家建设发展创造更多机会，充分发挥侨胞的智慧、人才和资源优势。
+
+> 原文出處：[国会主席陈青敏与俄罗斯联邦委员会主席马特维延科举行会谈](https://zh.vietnamplus.vn/article-post272509.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -62,39 +90,9 @@
 
 
 ---
-### 2026年越南国际防务展：加强越南同古巴、布隆迪和阿塞拜疆防务合作
-
-*2026-12-11 23:29｜更新：2026-12-11 23:38*
-
-12月11日晚，越共中央政治局委员、政府副总理、国防部部长潘文江大将在河内国防部驻地同古共中央政治局委员、古巴革命武装力量部部长阿尔瓦罗•洛佩斯•米耶拉上将举行双边会晤。
-
-![河内市代表团和越南驻新西兰大使馆代表合影。图自越通社](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURl0oOk8whT4cQZZLh8ZEGnf5nd2IS8hdJ6Iw7Zbmqdps98-HdJwVdIhkoLnzzkE6RXMyJpeyILZQRNsqDb5ylRyNAusu1esiEAGPxPnGWffEWRq4_CuS7qnmhg4kmxfRvLpc15Tuziap_4zP6DaiV9PFrB33oIc4iXtFDcdG15yCly-FtA6RQBKUilY1G-mx2Cg%2Fvnanet_potal-doan-dai-bieu-thanh-pho-ha-noi-trao-doi-kinh-nghiem-hoat-dong-dan-cu-va-quan-tri-do-thi-tai-new-zealand-9215979-3.jpg.avif&q=75)
-
-12月10日至11日，在对澳大利亚和新西兰进行工作访问期间，由河内市委员、专职国会代表团副团长陈清河率领的河内市代表团分别与越南驻新西兰大使馆、新西兰创意总部（Creative HQ）和惠灵顿市议会举行工作会谈，就民选机构的组织与运作、数字化转型和城市治理等议题交流经验，并促进河内与惠灵顿两座首都的交流合作。
-
-> 原文出處：[2026年越南国际防务展：加强越南同古巴、布隆迪和阿塞拜疆防务合作](https://zh.vietnamplus.vn/article-post272495.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-### 政府总理黎明兴参观2026年越南国际防务展
-
-*2026-12-11 20:08*
-
-越南政府总理黎明兴12月11日下午前往首都河内嘉林机场，参观2026年越南国际防务展。
-
-![越南国际防务展射击模拟体验系统给公众带来全新感受](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD18yL2MtnR5PCJwqKBQVTxEm18KbRVSx5q9CQEinHkdT5d2iW_A2m-_NpcpEuzn8Sw%2Fviettel00000000.jpg.avif&q=75)
-
-越南国际防务展射击模拟体验系统给公众带来全新感受
-
-在2024年越南国际防务展上，越南自豪地展示了由本国工程师研发生产的高科技军事武器产品。河内市民和游客踊跃前往国际防务展，在越南军用电子电信公司展位通过已赢得国际市场的认可系统——模拟系统体验射击。这一体验活动给参与者带来全新感受。
-
-> 原文出處：[政府总理黎明兴参观2026年越南国际防务展](https://zh.vietnamplus.vn/article-post272486.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
 ### 越南将进一步深化与古巴的特殊关系
 
-*2026-12-12 16:59｜更新：2026-12-12 17:13*
+*2026-12-12 16:59｜更新：2026-12-12 19:19*
 
 12月12日，越南政府总理黎明兴在政府驻地会见了来访并出席2026年越南国际防务展的古巴共产党中央政治局委员、革命武装力量部部长阿尔瓦罗·洛佩斯·米耶拉（Álvaro López Miera）。
 
@@ -103,20 +101,6 @@
 12月10日至11日，在对澳大利亚和新西兰进行工作访问期间，由河内市委员、专职国会代表团副团长陈清河率领的河内市代表团分别与越南驻新西兰大使馆、新西兰创意总部（Creative HQ）和惠灵顿市议会举行工作会谈，就民选机构的组织与运作、数字化转型和城市治理等议题交流经验，并促进河内与惠灵顿两座首都的交流合作。
 
 > 原文出處：[越南将进一步深化与古巴的特殊关系](https://zh.vietnamplus.vn/article-post272514.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-### 越南国会主席陈青敏会见俄罗斯联邦共产党主席久加诺夫
-
-*2026-12-12 16:19｜更新：2026-12-12 16:41*
-
-越通社特派记者报道，当地时间12月12日上午，在对俄罗斯进行正式访问期间，越南国会主席陈青敏在莫斯科会见了俄罗斯联邦共产党主席根纳季·久加诺夫及该党领导人。
-
-![河内市代表团和越南驻新西兰大使馆代表合影。图自越通社](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURl0oOk8whT4cQZZLh8ZEGnf5nd2IS8hdJ6Iw7Zbmqdps98-HdJwVdIhkoLnzzkE6RXMyJpeyILZQRNsqDb5ylRyNAusu1esiEAGPxPnGWffEWRq4_CuS7qnmhg4kmxfRvLpc15Tuziap_4zP6DaiV9PFrB33oIc4iXtFDcdG15yCly-FtA6RQBKUilY1G-mx2Cg%2Fvnanet_potal-doan-dai-bieu-thanh-pho-ha-noi-trao-doi-kinh-nghiem-hoat-dong-dan-cu-va-quan-tri-do-thi-tai-new-zealand-9215979-3.jpg.avif&q=75)
-
-12月10日至11日，在对澳大利亚和新西兰进行工作访问期间，由河内市委员、专职国会代表团副团长陈清河率领的河内市代表团分别与越南驻新西兰大使馆、新西兰创意总部（Creative HQ）和惠灵顿市议会举行工作会谈，就民选机构的组织与运作、数字化转型和城市治理等议题交流经验，并促进河内与惠灵顿两座首都的交流合作。
-
-> 原文出處：[越南国会主席陈青敏会见俄罗斯联邦共产党主席久加诺夫](https://zh.vietnamplus.vn/article-post272513.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -179,22 +163,6 @@
 2026年12月12日至15日，越共中央总书记、国家主席苏林将率领越南高级代表团赴美国出席二十国集团（G20）峰会并开展双边活动。此访正值越美关系保持积极发展势头之际，旨在进一步巩固政治互信，推动落实高层共识，拓展长期合作，为两国关系稳定、可持续发展注入新动力。
 
 > 原文出處：[越南与新西兰促进城市治理与发展合作](https://zh.vietnamplus.vn/article-post272510.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-### 国会主席陈青敏与俄罗斯联邦委员会主席马特维延科举行会谈
-
-*2026-12-12 16:34*
-
-在对俄罗斯联邦进行正式访问期间，莫斯科时间12月11日中午，越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。
-
-![苏林总书记、国家主席：海外越南人是越南民族大家庭不可分割的一部分](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURl_H-tIB0_5PoG3SEHoacQT7Sa9flYgXgf1STHO9Uf3w3KTbITqmKXExxKpeEuwW79xswW-wAD2DMpql7bJAaXMUmtRZ-8d774NNmZTRivzI7jRPv0uHTmqAYMDDVqLdwAsdfsfTWVjRX8eCHQXQAW2O6mBGZ0qhtuyPeH0NSAP26Q5L2h-saSNYfKDKDB-ZfTg%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-nguoi-viet-nam-o-nuoc-ngoai-toan-the-gioi-lan-thu-5-9207026.jpg.avif&q=75)
-
-苏林总书记、国家主席：海外越南人是越南民族大家庭不可分割的一部分
-
-12月8日下午，越南外交部与有关部门和地方在河内联合举行第五届全球海外越南人大会开幕式。越共中央总书记、国家主席苏林出席并发表讲话，强调要为海外越南人参与国家建设发展创造更多机会，充分发挥侨胞的智慧、人才和资源优势。
-
-> 原文出處：[国会主席陈青敏与俄罗斯联邦委员会主席马特维延科举行会谈](https://zh.vietnamplus.vn/article-post272509.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---

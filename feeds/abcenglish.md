@@ -62,7 +62,7 @@ The Tasmanian government has been affected by a cybersecurity hack, but says no 
 
 *2026-12-12 07:25｜Rex Siu*
 
-At least one person has been killed and 1,000 injured after a blast ripped through an explosives factory in Serbia, prompting evacuations and fears of a mass casualty event.
+At least seven people have been killed and 1,000 injured after a blast ripped through an explosives factory in Serbia, prompting evacuations and fears of a mass casualty event.
 
 > 原文出處：[Mass casualties feared as huge blast rips through Serbian explosives factory](https://www.abc.net.au/news/2026-12-12/serbia-belgrade-explosives-factory-huge-blast/107493070)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 

@@ -2040,7 +2040,7 @@ Our favorite fossils for #FossilFriday ! The Fighting #dinosaurs , protoceratops
 
 — Institute for the Study of Mongolian Dinosaurs (@MongolianDinos) August 4, 2017
 
-#FossilFriday （化石星期五）! 我們最愛的化石：迅猛龍與原角龍的打鬥現場──這是 1971 年所出土的一組 #dinosaurs （恐龍）化石。 #ProtoceratopsWeek （原角龍週）
+\#FossilFriday （化石星期五）! 我們最愛的化石：迅猛龍與原角龍的打鬥現場──這是 1971 年所出土的一組 #dinosaurs （恐龍）化石。 #ProtoceratopsWeek （原角龍週）
 
 在出土於蒙古的恐龍之中，最有名的要算是生活在七千萬年前的 勇士特暴龍 了；〔有些科學家〕 認為 ，牠是〔當時〕北美 頂級掠食者 ── 暴龍 ──的亞洲近親。這組勇士特暴龍的化石目前被收藏在烏蘭巴托的蒙古恐龍中央博物館；是這家首都博物館的主要館藏之一。
 
@@ -2700,7 +2700,7 @@ A post shared by upasna 🎙️ Comeback Minimalist (@comebackminimalist)
 
 我兒子和他的新玩具──廚房組。感謝他老爸，願意和我一起 #BreakingStereotypes （打破刻板印象）。
 
-#livingfearlesslyauthentic （敢於真誠地活著） #indianstereotypes （印度的刻板印象） #jobroles （工作角色） #genderstereotypes （性別刻板印象） #kitchensettoys （玩具廚房組）
+\#livingfearlesslyauthentic （敢於真誠地活著） #indianstereotypes （印度的刻板印象） #jobroles （工作角色） #genderstereotypes （性別刻板印象） #kitchensettoys （玩具廚房組）
 
 如果孩子們不需要遵守既定的性別刻板印象，他們可以學會擺脫框架、用粉紅與藍色之外的濾鏡來看待這個世界。在玩家家酒的當兒，男孩子也許就能自然學會分擔家務，而不必讓一支洗衣精廣告來教育男人：偶爾也該用用洗衣機、 多少分擔分擔 。
 
@@ -3736,7 +3736,7 @@ Vijesti 想藉著這首反戰歌曲、鼓勵各界投入援助烏克蘭的人道
 
 從前的香港，曾在 2002 年、以第 18 名的排名，被視為亞洲、乃至於全世界新聞自由的標竿；但如今，香港的新聞自由已然崩壞──自《 國安法 》施行以來，香港的排名已在去年大幅下跌至第 80 名；未幾，大型獨立傳媒《 蘋果日報 》及《 立場新聞 》在當局的打壓之下相繼停刊，更使得香港本年度的排名再度滑落，來到第 148 名。
 
-#HongKong has plummeted down an international press freedom chart as authorities have wielded a draconian new security law to silence critical news outlets and jail journalists, a new @RSF_inter report said on Tuesday. In full: https://t.co/JZNmkgKhIk #pressfreedomday #WPFD pic.twitter.com/P8M8gZWRaK
+\#HongKong has plummeted down an international press freedom chart as authorities have wielded a draconian new security law to silence critical news outlets and jail journalists, a new @RSF_inter report said on Tuesday. In full: https://t.co/JZNmkgKhIk #pressfreedomday #WPFD pic.twitter.com/P8M8gZWRaK
 
 — Hong Kong Free Press HKFP (@hkfp) May 3, 2022
 
@@ -4056,11 +4056,11 @@ You may remember that a while ago we did a Q&A about what films #CCP hates, well
 
 現居英國的香港僑民巫堃泰觀察到，本片導演在領獎時，說出了在政治上有點敏感的「 Hong Kong Add Oil ／香港加油」：
 
-#HongKong based film #Drifting have just won the best adapted script at the 58th @Golden_Horse Awards. At the end, the director gave his speech in Cantonese, ending with #香港加油 (Cheer up Hong Kong), a slogan which is deemed seditious now. Thank you #Taiwan . pic.twitter.com/0JcYdPCGFR
+\#HongKong based film #Drifting have just won the best adapted script at the 58th @Golden_Horse Awards. At the end, the director gave his speech in Cantonese, ending with #香港加油 (Cheer up Hong Kong), a slogan which is deemed seditious now. Thank you #Taiwan . pic.twitter.com/0JcYdPCGFR
 
 — Michael Mo (@michaelmohk) November 27, 2021
 
-#HongKong （香港）電影 #Drifting （濁水漂流）剛剛贏得 58 屆 @Golden_Horse （金馬獎）最佳改編劇本。導演用廣東話發表感言，並以 #香港加油 作結──這句口號現在已被視為具有煽動性質。 謝謝 #Taiwan （台灣）。
+\#HongKong （香港）電影 #Drifting （濁水漂流）剛剛贏得 58 屆 @Golden_Horse （金馬獎）最佳改編劇本。導演用廣東話發表感言，並以 #香港加油 作結──這句口號現在已被視為具有煽動性質。 謝謝 #Taiwan （台灣）。
 
 除了上述獲獎者之外，還有兩部入圍港片也同樣得到了影展評審的 好評 。
 
@@ -4566,7 +4566,7 @@ Onyinye in an ambulance after the fire incident ( graphic content, viewer discre
 
 火災事件發生后，奧尼耶在救護車上（圖片或引致不安 謹慎觀看）。
 
-#justiceforonyi #justiceforonyiand4others The media is our voice since we don't have who will fight for us we are using the media to call on our government to come to our aid we can't be losing our colleague's (AFLAN)to the hands of careless Chinese pic.twitter.com/85xDbsKOoD
+\#justiceforonyi #justiceforonyiand4others The media is our voice since we don't have who will fight for us we are using the media to call on our government to come to our aid we can't be losing our colleague's (AFLAN)to the hands of careless Chinese pic.twitter.com/85xDbsKOoD
 
 — Maurice Monday (@MauriceMonday) July 20, 2021
 
@@ -4974,7 +4974,7 @@ in response to @Raise3Fingers call. I intended to post yesterday but was stunned
 
 It's hard not to lose hope. But if you do, they win.
 
-#MilkTeaAlliance #WhatsHappeningInMyanmar pic.twitter.com/tn3Oq9a9od
+\#MilkTeaAlliance #WhatsHappeningInMyanmar pic.twitter.com/tn3Oq9a9od
 
 — Tams Lu (@tamyumkung) March 28, 2021
 
@@ -4982,7 +4982,7 @@ It's hard not to lose hope. But if you do, they win.
 
 要保持希望，真是太難了；但如果你失去希望，他們就贏了。
 
-#MilkTeaAlliance （奶茶聯盟） #WhatsHappeningInMyanmar （緬甸現場） pic.twitter.com/tn3Oq9a9od
+\#MilkTeaAlliance （奶茶聯盟） #WhatsHappeningInMyanmar （緬甸現場） pic.twitter.com/tn3Oq9a9od
 
 在緬甸，確實有很多的藝術家都甘願冒著生命危險、挺身與軍方相抗；除了以創作分享來展現反抗意志，許多人更是不惜走上街頭、投身群眾。而像「三指禮」這樣的聲援活動，則是持續提醒著人們：不要忘記緬甸人民對於民主的追求，也不要忘記他們需要全世界來做他們堅定的後盾。
 
@@ -5026,11 +5026,11 @@ For instance, the [state-owned–ed.] newspaper of Alyaksandr Lukashenka's admin
 
 同為記者的 Hanna Liubakova 推文 道，她預期新聞從業人員將會受到更嚴重的打壓。
 
-#Belarus Brilliant professionals and talented journalists Daria Chultsova and Kaciaryna Andreeva have been sentenced to 2 years of imprisonment. In November,they were detained for live streaming from a rally in #Minsk . If no response from the West follows, there will be more pic.twitter.com/dFtH4ugAYt
+\#Belarus Brilliant professionals and talented journalists Daria Chultsova and Kaciaryna Andreeva have been sentenced to 2 years of imprisonment. In November,they were detained for live streaming from a rally in #Minsk . If no response from the West follows, there will be more pic.twitter.com/dFtH4ugAYt
 
 — Hanna Liubakova (@HannaLiubakova) February 18, 2021
 
-#Belarus （白俄羅斯）才華橫溢的兩位專業記者 Daria Chultsova 和 Kaciaryna Andreeva 被判處兩年監禁。〔去年〕十一月，她們因為在 #Minsk （明斯克）的一場集會中進行直播報導而被逮補。如果西方世界對此保持沉默，只怕這樣的事情還要層出不窮。
+\#Belarus （白俄羅斯）才華橫溢的兩位專業記者 Daria Chultsova 和 Kaciaryna Andreeva 被判處兩年監禁。〔去年〕十一月，她們因為在 #Minsk （明斯克）的一場集會中進行直播報導而被逮補。如果西方世界對此保持沉默，只怕這樣的事情還要層出不窮。
 
 無國界記者 柏林辦事處的負責人 Christian Mihr 將這項判決 稱之為 「駭人聽聞」；他告訴德國之聲，此一判決預示了（對於新聞自由的）「壓制正在愈演愈烈」：
 
@@ -5788,7 +5788,7 @@ Izoizolyatsiya臉書社團發起名畫再創作的挑戰，變成一股舉國狂
 
 在這股浪潮中，口罩和溫度計這兩樣新冠肺炎的象徵物，成為重新創作名畫最主要的道具。一個戴著上頭用麥克筆畫出嘴巴的口罩的男人，出現在孟克的名畫〈吶喊〉中，賦予這幅畫家庭生活的風格，捲筒衛生紙（不亞於這時代的象徵）被用來作為一名正端坐在鋼琴面前男子的假髮，則是擬仿主角為莫札特的一副名畫。這些只是俄羅斯的臉書團體 “ IZOIZOLIZACIA ”【1】展現不受拘束的創意的少數例子。該團體的臉書頁面已在俄羅斯變成一股舉國狂熱，這麼說絲毫不誇張。
 
-#изоизоляция pic.twitter.com/3G7tzFTj9r
+\#изоизоляция pic.twitter.com/3G7tzFTj9r
 
 — Vogel (@Artwings31) April 21, 2020
 
@@ -6064,7 +6064,7 @@ hacer visible la violencia estructural que vivimos las niñas y mujeres en el pa
 
 薩帕塔民族解放軍( Zapatista Army of National Liberation ，EZLN)的原住民女性也響應了這次號召，在3月1日發表了一份聲明，文中解釋了這類女性主義行動的意義：「如果我們多辦幾次、辦得更好，那會有怎樣的結果呢？因為有時，痛苦及憤怒並不總是跟隨著絕望或放棄而來。跟隨而來的可能是行動的組織。」
 
-#EZLN #NuevoComunidado
+\#EZLN #NuevoComunidado
 
 NO NECESITAMOS PERMISO PARA LUCHAR POR LA VIDA.
 
@@ -6088,7 +6088,7 @@ Amigas, una vez vi un caso de un feminicidio a una chica de EEUU en el que filtr
 
 朋友們，我曾聽過一起美國發生的謀殺婦女事件，當受害者遺體的照片被外流到媒體手上時，她的親友在網路上分享美好事物的照片，這樣一來，當人們在網路上搜尋她的姓名時，那些不幸的照片就不會出現，而是被標記為垃圾資訊。
 
-#IngridEscamilla #IngridEscamila #ingridescamillacuerpo pic.twitter.com/9yAQyDsbNM
+\#IngridEscamilla #IngridEscamila #ingridescamillacuerpo pic.twitter.com/9yAQyDsbNM
 
 — rebeca🌸 (@rebcap_) March 1, 2020
 
@@ -6122,7 +6122,7 @@ pic.twitter.com/24uLLvn8g6
 
 除非他們停止殺害我們，我們不會停止。除非他們停止強暴我們，我們不會停止。
 
-#ZONALocal | Este sábado la fuente de la glorieta de La Minerva amaneció teñida de color rojo junto con una lona que dice “México Feminicida”, frente a la avenida Vallarta ⚠⬇⬇ pic.twitter.com/rLX4KeTriL
+\#ZONALocal | Este sábado la fuente de la glorieta de La Minerva amaneció teñida de color rojo junto con una lona que dice “México Feminicida”, frente a la avenida Vallarta ⚠⬇⬇ pic.twitter.com/rLX4KeTriL
 
 — ZONA 3 (@zona3noticias) March 7, 2020
 
@@ -6198,7 +6198,7 @@ ADN-Balkans的創始成員包含兩個全球之聲的內容夥伴，分別是來
 
 A post shared by FEB Echeverría (@febecheverria)
 
-#Ruidazo 反對所有女性遭謀殺和因仇視女性所引發的暴力
+\#Ruidazo 反對所有女性遭謀殺和因仇視女性所引發的暴力
 
 https://www.instagram.com/p/B-X1vSQAD8f/
 
@@ -6658,10 +6658,10 @@ Social structures dictate the state of indigenous languages, and this is where d
 
 值此之際，隨著原住民族語國際年（2019）劃下了句點，聯合國也已宣布：將於 2022 年展開 原住民族語國際十年 的相關活動，以便持續進行原住民語言的推廣、復振。
 
-#Today , following the conclusion of #IYIL2019 , #UNGA adopted the resolution on the rights of #IndigenousPeoples 👉 https://t.co/6cQ1S5vWah which includes, inter alia, proclamation of 2022-2032 as International Decade of #IndigenousLanguages The work continues! #WeAreIndigenous pic.twitter.com/0sid5PAH3a
+\#Today , following the conclusion of #IYIL2019 , #UNGA adopted the resolution on the rights of #IndigenousPeoples 👉 https://t.co/6cQ1S5vWah which includes, inter alia, proclamation of 2022-2032 as International Decade of #IndigenousLanguages The work continues! #WeAreIndigenous pic.twitter.com/0sid5PAH3a
 
 — UNPFII (@UN4Indigenous) December 18, 2019
 
-#Today （今天），在 #IYIL2019 （原住民族語國際年）劃下句點之後， #UNGA （聯合國大會）通過了有關 #IndigenousPeoples （原住民）權利的一項決議 案 👉 https://bit.ly/38PJo6I ；在各項相關事務之外，聯合國也宣布了：2022─2032 年為 #IndigenousLanguages （原住民族語）國際十年。 我們還有很多事要做！ #WeAreIndigenous （我們都是原住民）
+\#Today （今天），在 #IYIL2019 （原住民族語國際年）劃下句點之後， #UNGA （聯合國大會）通過了有關 #IndigenousPeoples （原住民）權利的一項決議 案 👉 https://bit.ly/38PJo6I ；在各項相關事務之外，聯合國也宣布了：2022─2032 年為 #IndigenousLanguages （原住民族語）國際十年。 我們還有很多事要做！ #WeAreIndigenous （我們都是原住民）
 
 > 原文出處：[從瑞典到墨西哥：原住民族的語言正在消失](https://zht.globalvoices.org/2020/04/05/33592/)｜授權：CC BY 3.0

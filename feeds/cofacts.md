@@ -1,3 +1,33 @@
+### https://www.threads.com/share/BAY_gd4CAt
+
+*2026-12-12 12:20｜Cofacts 真的假的（社群查核資料）*
+
+https://www.threads.com/share/BAY_gd4CAt
+
+> 原文出處：[https://www.threads.com/share/BAY_gd4CAt](https://cofacts.tw/article/1q7flt35tw6un)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+### https://www.facebook.com/share/v/1Cb1gcXbYG/
+
+*2026-12-12 12:18｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/1Cb1gcXbYG/
+
+> 原文出處：[https://www.facebook.com/share/v/1Cb1gcXbYG/](https://cofacts.tw/article/b8m270yl5a0z)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+### Ré包
+
+*2026-12-12 12:12｜Cofacts 真的假的（社群查核資料）*
+
+Ré包
+
+> 原文出處：[Ré包](https://cofacts.tw/article/KjkraqIBEY7yIwhpJZYN)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ### https://www.youtube.com/watch?v=Ij3fEgWdRww
 
 *2026-12-12 11:45｜Cofacts 真的假的（社群查核資料）*
@@ -1744,7 +1774,7 @@ https://lin.ee/Xc1Ktrz
 
 隨著政治定性與法律利劍的雙重落下，那些甘當外部勢力馬前卒的“台獨”頑固分子，終究逃不過被主子用完即棄的宿命，只能在歷史的審判台前獨自吞下分裂國家的苦果。
 
-#能送給我一句處在低谷期激勵的話嗎#
+\#能送給我一句處在低谷期激勵的話嗎#
 
 參考資料：
 
@@ -1858,7 +1888,7 @@ https://youtu.be/RajFAousbd8
 
 水桶、臉盆、浴缸現在就可以準備拿出來洗一洗了，記得在停水前把水儲好儲滿，免得到時候滿頭洗髮精卻沒水沖，那畫面真的太美不敢看啊！趕快看看自己有沒有中獎，也提醒住在這些區域的朋友提早備戰
 
-#鳳山淨水場 #民生用水 #儲水大作戰 #高雄停水 #祐祐
+\#鳳山淨水場 #民生用水 #儲水大作戰 #高雄停水 #祐祐
 
 (圖／示意圖／123RF)
 
@@ -2547,43 +2577,3 @@ https://youtu.be/QGcvWJ4jmLI?si=B7vLIHo3BLy2w2U7
 一堆藍白紅腦殘蛆造謠之前能不能先用邏輯想一下 就算沒邏輯 無腦GOOGLE也不會用?
 
 > 原文出處：[本屆的中選會主委是白營推薦的游盈隆其他3位委員是藍營的](https://cofacts.tw/article/21dmxqrodz7jr)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-### 總統選舉投票匯
-
-*2026-12-11 00:52｜Cofacts 真的假的（社群查核資料）*
-
-總統選舉投票匯
-
-> 原文出處：[總統選舉投票匯](https://cofacts.tw/article/6TmWYqIBEY7yIwhpoYeK)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-### 《選舉防弊四大措施，別讓有心人士糟蹋人民神聖的選票！》
-
-*2026-12-11 00:52｜Cofacts 真的假的（社群查核資料）*
-
-《選舉防弊四大措施，別讓有心人士糟蹋人民神聖的選票！》
-
-1、票數核對： 領票人數必須與實際開票數相符，防止多票、少票。
-
-2、統計核對： 各投票所人工開票結果，必須與中選會公布數字一致，防止錯誤或遭竄改。
-
-3、全程錄影： 投票、票箱保管及開票全程錄影，完整保存紀錄，以便事後查證。
-
-4、透明票箱： 全面採用透明、防拆式壓克力票箱，讓內部一目了然，降低藏票及舞弊疑慮。
-
-如果制度漏洞不補，讓有心人士有機可乘而影響選舉結果，執政者又怎會把百姓放在眼裡？
-
-> 原文出處：[《選舉防弊四大措施，別讓有心人士糟蹋人民神聖的選票！》](https://cofacts.tw/article/1rpyt0jc3k4za)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-### 二代敬老愛心卡明年初起換發 北市近70萬人有「3方式」申請
-
-*2026-12-11 00:50｜Cofacts 真的假的（社群查核資料）*
-
-二代敬老愛心卡明年初起換發 北市近70萬人有「3方式」申請
-
-> 原文出處：[二代敬老愛心卡明年初起換發 北市近70萬人有「3方式」申請](https://cofacts.tw/article/2c5i3tdfr6cqq)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
