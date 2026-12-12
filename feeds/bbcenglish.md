@@ -1,4 +1,4 @@
-## 'It's a catastrophe': Moment blast rips through Serbia explosives factory
+### 'It's a catastrophe': Moment blast rips through Serbia explosives factory
 
 *2026-12-12 09:30*
 
@@ -8,7 +8,7 @@ A number of people are dead and hundreds injured, local officials say.
 
 
 ---
-## Burnham insists 10-year-plan will show he can face up to decisions
+### Burnham insists 10-year-plan will show he can face up to decisions
 
 *2026-12-12 06:00*
 
@@ -18,7 +18,7 @@ The prime minister is due to set out his long-term vision for the country next w
 
 
 ---
-## Fury and Joshua - the end of an era, but not the farewell boxing wanted
+### Fury and Joshua - the end of an era, but not the farewell boxing wanted
 
 *2026-12-12 06:21*
 
@@ -28,7 +28,7 @@ Anthony Joshua and Tyson Fury brought the curtain down on a golden era of Britis
 
 
 ---
-## Outdated 'no water' advice for surgery patients scrapped by NHS
+### Outdated 'no water' advice for surgery patients scrapped by NHS
 
 *2026-12-12 00:11*
 
@@ -38,7 +38,7 @@ Rather than stopping all fluid intake two hours before surgery, most patients wi
 
 
 ---
-## Sports presenter Mike Bushell leaving BBC after 37 years
+### Sports presenter Mike Bushell leaving BBC after 37 years
 
 *2026-12-12 10:08*
 
@@ -48,7 +48,7 @@ Bushell has spent 25 years as a sports present on BBC Breakfast and 37 years at 
 
 
 ---
-## Temperatures could reach 17C as exceptionally mild weather heads for the UK
+### Temperatures could reach 17C as exceptionally mild weather heads for the UK
 
 *2026-12-12 01:03*
 
@@ -58,7 +58,7 @@ After the recent cold snap, temperatures are expected to rise over the weekend w
 
 
 ---
-## A psychiatrist who killed her husband escaped jail by impersonating her daughter. Then she vanished
+### A psychiatrist who killed her husband escaped jail by impersonating her daughter. Then she vanished
 
 *2026-12-12 00:32*
 
@@ -68,7 +68,7 @@ Jessica Lancini, who was serving 30 years for the murder, has been on the run si
 
 
 ---
-## I tried to lower my biological age by 10 years in 10 weeks - here's how
+### I tried to lower my biological age by 10 years in 10 weeks - here's how
 
 *2026-12-12 02:03*
 
@@ -78,7 +78,7 @@ Join the BBC's Chloe Hayward as she finds out if she can hack the ageing process
 
 
 ---
-## We said goodbye to our brothers and never saw them alive again
+### We said goodbye to our brothers and never saw them alive again
 
 *2026-12-12 00:11*
 
@@ -88,7 +88,7 @@ Seventeen people were abducted, murdered and secretly buried by the IRA but, dec
 
 
 ---
-## Stray Kids say they feel really old after nine years in K-pop - despite all being under 30
+### Stray Kids say they feel really old after nine years in K-pop - despite all being under 30
 
 *2026-12-11 23:09*
 
@@ -98,7 +98,7 @@ The BBC sits down the eight-member group to talk all things from topping the cha
 
 
 ---
-## Gotye sues Doechii over sample from Somebody That I Used To Know
+### Gotye sues Doechii over sample from Somebody That I Used To Know
 
 *2026-12-12 07:42*
 
@@ -108,7 +108,7 @@ The singer claims his song was never properly licensed for use in the rapper's h
 
 
 ---
-## Tributes to world's oldest person after death at 117
+### Tributes to world's oldest person after death at 117
 
 *2026-12-12 09:34*
 
@@ -118,7 +118,7 @@ Ethel Caterham's family say she "will be missed by all who had the good fortune 
 
 
 ---
-## Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires
+### Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires
 
 *2026-12-12 06:02*
 
@@ -128,7 +128,7 @@ Putin and Zelensky held separate calls with Trump to discuss a planned prisoner 
 
 
 ---
-## The Papers: 'Slippery Burnham at 54 events' and 'Princesses return'
+### The Papers: 'Slippery Burnham at 54 events' and 'Princesses return'
 
 *2026-12-12 05:51*
 
@@ -138,7 +138,7 @@ Saturday's papers look at Andy Burnham and his connection to events with Man Cit
 
 
 ---
-## Ryanair and Jet2 hit by data breach on 575,000 passengers
+### Ryanair and Jet2 hit by data breach on 575,000 passengers
 
 *2026-12-12 07:37*
 
@@ -148,7 +148,7 @@ Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,
 
 
 ---
-## MP Sultana quits Your Party she founded with Corbyn
+### MP Sultana quits Your Party she founded with Corbyn
 
 *2026-12-11 23:31*
 
@@ -158,7 +158,7 @@ Coventry South MP Zarah Sultana says she was "subjected to smears and character 
 
 
 ---
-## Blind BBC News correspondent has surgery to remove both eyes
+### Blind BBC News correspondent has surgery to remove both eyes
 
 *2026-12-11 21:21*
 
@@ -168,7 +168,7 @@ Sean Dilley was born with congenital blindness and lost his remaining vision in 
 
 
 ---
-## 'Mega fan' buys Mr Blobby suit for £3.5k at auction
+### 'Mega fan' buys Mr Blobby suit for £3.5k at auction
 
 *2026-12-08 10:25*
 
@@ -178,7 +178,7 @@ The costume was one of three originals of the "iconic" 1990s TV character.
 
 
 ---
-## Are you already spending too much? Here's how to stop
+### Are you already spending too much? Here's how to stop
 
 *2026-12-07 09:11*
 
@@ -188,7 +188,7 @@ Sticking to a budget doesn't mean missing out and three experts share their tips
 
 
 ---
-## Ferrari boss says controversial EV was launched in wrong colour
+### Ferrari boss says controversial EV was launched in wrong colour
 
 *2026-12-09 09:57*
 
@@ -198,7 +198,7 @@ The luxury car brand faced a fierce fan backlash when the Luce was unveiled in M
 
 
 ---
-## Dog trapped on ledge for 30 hours found by thermal drone
+### Dog trapped on ledge for 30 hours found by thermal drone
 
 *2026-12-07 13:38*
 
@@ -208,7 +208,7 @@ The cocker spaniel called Charlie went missing in the Pentland Hills on Thursday
 
 
 ---
-## Download now
+### Download now
 
 *2025-04-30 14:04*
 
@@ -218,7 +218,7 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 
 
 ---
-## Lasers and Lies: Exposing the Beauty Blaggers
+### Lasers and Lies: Exposing the Beauty Blaggers
 
 *2026-12-11 06:00*
 
@@ -228,7 +228,7 @@ Beauty dreams, missing machines and thousands of pounds lost. Nicola Goodwin inv
 
 
 ---
-## Poppy Jay explores the appeal of being a tradwife
+### Poppy Jay explores the appeal of being a tradwife
 
 *2026-11-16 06:00*
 
@@ -238,7 +238,7 @@ Happy homemaker or modern-day submission? Poppy Jay steps inside the world of tr
 
 
 ---
-## Joshua beats Fury as Cardiff superfight disappoints fans
+### Joshua beats Fury as Cardiff superfight disappoints fans
 
 *2026-12-12 04:30*
 
@@ -248,7 +248,7 @@ Anthony Joshua outpointed a subdued Tyson Fury to become a three-time heavyweigh
 
 
 ---
-## Joshua outpoints Fury as anticlimactic showdown ends in jeers
+### Joshua outpoints Fury as anticlimactic showdown ends in jeers
 
 *2026-12-12 04:32*
 
@@ -258,7 +258,17 @@ Anthony Joshua outpoints a subdued Tyson Fury to become a three-time heavyweight
 
 
 ---
-## Busy schedule exposes Liverpool squad - will they act in January?
+### Australia face battle to save first Test against New Zealand
+
+*2026-12-12 10:37*
+
+Australia face a battle to save the first Test against New Zealand after slipping to 185-4 - having conceded a 101-run first-innings lead on day four.
+
+> 原文出處：[Australia face battle to save first Test against New Zealand](https://www.bbc.co.uk/sport/cricket/articles/crq8l97dgvkpo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+### Busy schedule exposes Liverpool squad - will they act in January?
 
 *2026-12-12 07:33*
 
@@ -268,7 +278,7 @@ The past two weeks have highlighted the shallow nature of Liverpool's squad - an
 
 
 ---
-## Rosenior, a Paris derby and the Ligue 1 title race
+### Rosenior, a Paris derby and the Ligue 1 title race
 
 *2026-12-11 16:57*
 
@@ -278,17 +288,7 @@ Liam Rosenior takes his Paris FC side across the road to rivals PSG on Saturday 
 
 
 ---
-## Littler sweeps past Kist to start Worlds title defence
-
-*2026-12-11 22:52*
-
-Luke Littler starts his PDC World Championship title defence with a comfortable 3-0 victory over Christian Kist.
-
-> 原文出處：[Littler sweeps past Kist to start Worlds title defence](https://www.bbc.co.uk/sport/darts/articles/c3qj51jk1dx4o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Is teenage superstar Lamine Yamal at risk of burnout?
+### Is teenage superstar Lamine Yamal at risk of burnout?
 
 *2026-12-12 08:31*
 

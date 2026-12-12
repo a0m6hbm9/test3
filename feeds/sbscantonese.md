@@ -1,4 +1,4 @@
-## SBS廣東話新聞（2026 年 12 月 12 日）
+### SBS廣東話新聞（2026 年 12 月 12 日）
 
 *2026-12-12 10:23*
 
@@ -8,7 +8,7 @@
 
 
 ---
-## SBS晚間新聞 (2026 年 12 月 11 日)
+### SBS晚間新聞 (2026 年 12 月 11 日)
 
 *2026-12-11 18:30*
 
@@ -18,7 +18,7 @@
 
 
 ---
-## After Bondi: How the tragedy brought out the best of Australia - 【SBS Examines】邦迪恐襲一周年：澳洲社區如何從傷痛中凝聚及展現人性光輝？
+### After Bondi: How the tragedy brought out the best of Australia - 【SBS Examines】邦迪恐襲一周年：澳洲社區如何從傷痛中凝聚及展現人性光輝？
 
 *2026-12-11 17:41*
 
@@ -28,7 +28,7 @@ From food relief to trauma-informed support for children — Australia's communi
 
 
 ---
-## 【境內申請費】畢業生簽證變相加價 港人一家申請費增至逾萬元
+### 【境內申請費】畢業生簽證變相加價 港人一家申請費增至逾萬元
 
 *2026-12-11 15:54*
 
@@ -38,7 +38,7 @@ From food relief to trauma-informed support for children — Australia's communi
 
 
 ---
-## 【淨零排放犧牲更平電費】環保代價應由誰支付？
+### 【淨零排放犧牲更平電費】環保代價應由誰支付？
 
 *2026-12-11 15:34*
 
@@ -48,7 +48,7 @@ From food relief to trauma-informed support for children — Australia's communi
 
 
 ---
-## 政府大削NDIS及基建工程 冀四年慳132億元
+### 政府大削NDIS及基建工程 冀四年慳132億元
 
 *2026-12-11 13:34*
 
@@ -58,7 +58,7 @@ From food relief to trauma-informed support for children — Australia's communi
 
 
 ---
-## 【旅程一波三折】瓦努阿圖有何魅力令 Mavis 想重遊？
+### 【旅程一波三折】瓦努阿圖有何魅力令 Mavis 想重遊？
 
 *2026-12-11 12:26*
 
@@ -68,7 +68,7 @@ From food relief to trauma-informed support for children — Australia's communi
 
 
 ---
-## Koorie Krismas以原住民文化特色迎接聖誕
+### Koorie Krismas以原住民文化特色迎接聖誕
 
 *2026-12-11 12:16*
 
@@ -78,7 +78,7 @@ From food relief to trauma-informed support for children — Australia's communi
 
 
 ---
-## 【大型基金倒閉賠過億業界要埋單】財務規劃服務只會更貴？
+### 【大型基金倒閉賠過億業界要埋單】財務規劃服務只會更貴？
 
 *2026-12-11 12:14*
 
@@ -88,7 +88,7 @@ From food relief to trauma-informed support for children — Australia's communi
 
 
 ---
-## SBS廣東話新聞 (2026 年 12 月 11 日)
+### SBS廣東話新聞 (2026 年 12 月 11 日)
 
 *2026-12-11 11:07*
 
@@ -98,7 +98,7 @@ From food relief to trauma-informed support for children — Australia's communi
 
 
 ---
-## 澳洲接連有公司資料外洩 保安專家指可能與外判工作有關
+### 澳洲接連有公司資料外洩 保安專家指可能與外判工作有關
 
 *2026-12-11 10:08*
 
@@ -108,7 +108,7 @@ From food relief to trauma-informed support for children — Australia's communi
 
 
 ---
-## 【瀛寰搜奇】名曲Last Christmas太煩厭？有人發起眾籌冀令此曲成絕響
+### 【瀛寰搜奇】名曲Last Christmas太煩厭？有人發起眾籌冀令此曲成絕響
 
 *2026-12-11 10:00*
 
@@ -118,7 +118,7 @@ From food relief to trauma-informed support for children — Australia's communi
 
 
 ---
-## SBS九點半新聞 (2026 年 12 月 11 日)
+### SBS九點半新聞 (2026 年 12 月 11 日)
 
 *2026-12-11 09:33*
 
@@ -128,7 +128,7 @@ From food relief to trauma-informed support for children — Australia's communi
 
 
 ---
-## SBS 晚間新聞 (2026 年 12 月 10 日)
+### SBS 晚間新聞 (2026 年 12 月 10 日)
 
 *2026-12-10 18:35*
 
@@ -138,7 +138,7 @@ From food relief to trauma-informed support for children — Australia's communi
 
 
 ---
-## 新一輪熱浪將至 新州火災風險上升
+### 新一輪熱浪將至 新州火災風險上升
 
 *2026-12-10 18:12*
 
@@ -148,7 +148,7 @@ From food relief to trauma-informed support for children — Australia's communi
 
 
 ---
-## 【維州選舉】三位華人當選州議員 悉數代表自由黨
+### 【維州選舉】三位華人當選州議員 悉數代表自由黨
 
 *2026-12-10 17:24*
 
@@ -158,7 +158,7 @@ From food relief to trauma-informed support for children — Australia's communi
 
 
 ---
-## 16歲以下社交媒體禁令實施一年 有青少年指可輕易避規
+### 16歲以下社交媒體禁令實施一年 有青少年指可輕易避規
 
 *2026-12-10 12:56*
 
@@ -168,7 +168,7 @@ From food relief to trauma-informed support for children — Australia's communi
 
 
 ---
-## 澳洲家庭消費縮減 你的生活水平是否正在倒退 ?
+### 澳洲家庭消費縮減 你的生活水平是否正在倒退 ?
 
 *2026-12-10 12:24*
 
@@ -178,7 +178,7 @@ From food relief to trauma-informed support for children — Australia's communi
 
 
 ---
-## 邦迪恐襲一周年 SBS紀錄片《BONDI: 7 Minutes That Changed Australia》
+### 邦迪恐襲一周年 SBS紀錄片《BONDI: 7 Minutes That Changed Australia》
 
 *2026-12-10 11:12*
 
@@ -188,7 +188,7 @@ From food relief to trauma-informed support for children — Australia's communi
 
 
 ---
-## SBS廣東話新聞 (2026 年 12 月 10 日)
+### SBS廣東話新聞 (2026 年 12 月 10 日)
 
 *2026-12-10 10:56*
 
@@ -198,7 +198,7 @@ From food relief to trauma-informed support for children — Australia's communi
 
 
 ---
-## 【兩日三宗大型網絡攻擊】NAB成新受害者 專家憂威脅陸續有來
+### 【兩日三宗大型網絡攻擊】NAB成新受害者 專家憂威脅陸續有來
 
 *2026-12-10 10:10*
 
@@ -208,7 +208,7 @@ From food relief to trauma-informed support for children — Australia's communi
 
 
 ---
-## 【環球薈報】加拿大多地12月仍未降初雪 原因為何？
+### 【環球薈報】加拿大多地12月仍未降初雪 原因為何？
 
 *2026-12-10 10:00*
 
@@ -218,7 +218,7 @@ From food relief to trauma-informed support for children — Australia's communi
 
 
 ---
-## 【美聯儲加息0.25厘】經濟、通脹及利率預測齊升 明年息口重上5厘？
+### 【美聯儲加息0.25厘】經濟、通脹及利率預測齊升 明年息口重上5厘？
 
 *2026-12-10 09:46*
 
@@ -228,7 +228,7 @@ From food relief to trauma-informed support for children — Australia's communi
 
 
 ---
-## SBS九點半新聞 (2026 年 12 月 10 日)
+### SBS九點半新聞 (2026 年 12 月 10 日)
 
 *2026-12-10 09:30*
 
@@ -238,7 +238,7 @@ From food relief to trauma-informed support for children — Australia's communi
 
 
 ---
-## SBS 晚間新聞 (2026 年 12 月 9 日)
+### SBS 晚間新聞 (2026 年 12 月 9 日)
 
 *2026-12-09 18:30*
 
@@ -248,7 +248,7 @@ From food relief to trauma-informed support for children — Australia's communi
 
 
 ---
-## 【護照迷思】蓋紀念印章也有風險？拆解護照使用禁忌及須注意事項
+### 【護照迷思】蓋紀念印章也有風險？拆解護照使用禁忌及須注意事項
 
 *2026-12-09 15:07*
 
@@ -258,7 +258,7 @@ From food relief to trauma-informed support for children — Australia's communi
 
 
 ---
-## 黑斑、雀斑點樣去？拆解美白護膚迷思
+### 黑斑、雀斑點樣去？拆解美白護膚迷思
 
 *2026-12-09 12:00*
 
@@ -268,7 +268,7 @@ From food relief to trauma-informed support for children — Australia's communi
 
 
 ---
-## 許智峯感謝聯邦警察提供保護 呼籲澳洲堅定抵抗外國干預
+### 許智峯感謝聯邦警察提供保護 呼籲澳洲堅定抵抗外國干預
 
 *2026-12-09 11:43*
 
@@ -278,7 +278,7 @@ From food relief to trauma-informed support for children — Australia's communi
 
 
 ---
-## 【派對小食之選】越式炸春卷
+### 【派對小食之選】越式炸春卷
 
 *2026-12-09 11:12*
 
@@ -288,7 +288,7 @@ From food relief to trauma-informed support for children — Australia's communi
 
 
 ---
-## SBS廣東話新聞 (2026 年 12 月 9 日)
+### SBS廣東話新聞 (2026 年 12 月 9 日)
 
 *2026-12-09 11:02*
 
@@ -298,7 +298,7 @@ From food relief to trauma-informed support for children — Australia's communi
 
 
 ---
-## Woolworths及澳洲郵政先後遭黑客入侵 近2,000萬人資料外洩
+### Woolworths及澳洲郵政先後遭黑客入侵 近2,000萬人資料外洩
 
 *2026-12-09 10:16*
 
@@ -308,7 +308,7 @@ From food relief to trauma-informed support for children — Australia's communi
 
 
 ---
-## 一夜限定 粵語流行金曲爵士新演繹
+### 一夜限定 粵語流行金曲爵士新演繹
 
 *2026-12-09 10:00*
 
@@ -318,7 +318,7 @@ From food relief to trauma-informed support for children — Australia's communi
 
 
 ---
-## SBS九點半新聞 (2026 年 12 月 9 日)
+### SBS九點半新聞 (2026 年 12 月 9 日)
 
 *2026-12-09 09:38*
 
@@ -328,7 +328,7 @@ From food relief to trauma-informed support for children — Australia's communi
 
 
 ---
-## 【全年五度加息】抗通脹只能靠加息？儲銀還有甚麼選擇？
+### 【全年五度加息】抗通脹只能靠加息？儲銀還有甚麼選擇？
 
 *2026-12-09 09:00*
 
@@ -338,7 +338,7 @@ From food relief to trauma-informed support for children — Australia's communi
 
 
 ---
-## Bonus Practice: #124 Asking about accessibility (Med) - 【SBS學英語】重溫 124 集：了解無障礙設施
+### Bonus Practice: #124 Asking about accessibility (Med) - 【SBS學英語】重溫 124 集：了解無障礙設施
 
 *2026-12-09 07:00*
 
@@ -348,7 +348,7 @@ Practise speaking the dialogue from episode #124 Talking about accessibility - �
 
 
 ---
-## SBS 晚間新聞 (2026 年 12 月 8 日)
+### SBS 晚間新聞 (2026 年 12 月 8 日)
 
 *2026-12-08 18:30*
 
@@ -358,7 +358,7 @@ Practise speaking the dialogue from episode #124 Talking about accessibility - �
 
 
 ---
-## 全球軍費開支飆升創歷史新高 百大軍火商完整排名
+### 全球軍費開支飆升創歷史新高 百大軍火商完整排名
 
 *2026-12-08 13:44*
 
@@ -368,7 +368,7 @@ Practise speaking the dialogue from episode #124 Talking about accessibility - �
 
 
 ---
-## 高息加劇3%壓力測試重擔 按揭人士困「房貸監獄」
+### 高息加劇3%壓力測試重擔 按揭人士困「房貸監獄」
 
 *2026-12-08 13:06*
 
@@ -378,7 +378,7 @@ Practise speaking the dialogue from episode #124 Talking about accessibility - �
 
 
 ---
-## 【醫家等你Call】白內障手術應該何時做？
+### 【醫家等你Call】白內障手術應該何時做？
 
 *2026-12-08 12:46*
 
@@ -388,7 +388,7 @@ Practise speaking the dialogue from episode #124 Talking about accessibility - �
 
 
 ---
-## 【經濟前景黯淡未至衰退】失業率料升至5.25% GDP增長放緩
+### 【經濟前景黯淡未至衰退】失業率料升至5.25% GDP增長放緩
 
 *2026-12-08 12:00*
 
@@ -398,7 +398,7 @@ Practise speaking the dialogue from episode #124 Talking about accessibility - �
 
 
 ---
-## SBS廣東話新聞（2026 年 12 月 8 日）
+### SBS廣東話新聞（2026 年 12 月 8 日）
 
 *2026-12-08 11:00*
 
@@ -408,7 +408,7 @@ Practise speaking the dialogue from episode #124 Talking about accessibility - �
 
 
 ---
-## SBS九點半新聞 (2026 年 12 月 8 日)
+### SBS九點半新聞 (2026 年 12 月 8 日)
 
 *2026-12-08 09:32*
 
@@ -418,7 +418,7 @@ Practise speaking the dialogue from episode #124 Talking about accessibility - �
 
 
 ---
-## 【華文報紙疑清盤】僱員收到通知等同失業？律師分析權益保障
+### 【華文報紙疑清盤】僱員收到通知等同失業？律師分析權益保障
 
 *2026-12-07 19:29*
 
@@ -428,7 +428,7 @@ Practise speaking the dialogue from episode #124 Talking about accessibility - �
 
 
 ---
-## SBS 晚間新聞 (2026 年 12 月 7 日)
+### SBS 晚間新聞 (2026 年 12 月 7 日)
 
 *2026-12-07 18:57*
 
@@ -438,7 +438,7 @@ Practise speaking the dialogue from episode #124 Talking about accessibility - �
 
 
 ---
-## 多項福利金明年元旦起增加3.9%
+### 多項福利金明年元旦起增加3.9%
 
 *2026-12-07 16:56*
 
@@ -448,7 +448,7 @@ Practise speaking the dialogue from episode #124 Talking about accessibility - �
 
 
 ---
-## 【重返邦廸海灘】走出悲痛慶祝光明節 譴責仇恨延續凝聚力
+### 【重返邦廸海灘】走出悲痛慶祝光明節 譴責仇恨延續凝聚力
 
 *2026-12-07 12:01*
 
@@ -458,7 +458,7 @@ Practise speaking the dialogue from episode #124 Talking about accessibility - �
 
 
 ---
-## SBS廣東話新聞（2026 年 12 月 7 日）
+### SBS廣東話新聞（2026 年 12 月 7 日）
 
 *2026-12-07 11:00*
 
@@ -468,7 +468,7 @@ Practise speaking the dialogue from episode #124 Talking about accessibility - �
 
 
 ---
-## 【職‧夢‧人】一件馬卡龍燃起烘焙夢 Rita從手造四千個月餅到開班授徒
+### 【職‧夢‧人】一件馬卡龍燃起烘焙夢 Rita從手造四千個月餅到開班授徒
 
 *2026-12-07 11:00*
 
@@ -478,7 +478,7 @@ Practise speaking the dialogue from episode #124 Talking about accessibility - �
 
 
 ---
-## 【每9人1人患哮喘】澳洲哮喘死亡個案十年最多 女性佔近三份之二
+### 【每9人1人患哮喘】澳洲哮喘死亡個案十年最多 女性佔近三份之二
 
 *2026-12-07 10:36*
 
@@ -488,7 +488,7 @@ Practise speaking the dialogue from episode #124 Talking about accessibility - �
 
 
 ---
-## SBS九點半新聞 (2026 年 12 月 7 日)
+### SBS九點半新聞 (2026 年 12 月 7 日)
 
 *2026-12-07 09:47*
 
@@ -498,7 +498,7 @@ Practise speaking the dialogue from episode #124 Talking about accessibility - �
 
 
 ---
-## 【潮玩科技】免費AI時代步入尾聲 拆解分級收費與私隱代價
+### 【潮玩科技】免費AI時代步入尾聲 拆解分級收費與私隱代價
 
 *2026-12-07 09:45*
 
@@ -508,7 +508,7 @@ Practise speaking the dialogue from episode #124 Talking about accessibility - �
 
 
 ---
-## 昆州官員因救護車延誤致病人死亡宣布辭職
+### 昆州官員因救護車延誤致病人死亡宣布辭職
 
 *2026-12-07 08:30*
 
@@ -518,7 +518,7 @@ Practise speaking the dialogue from episode #124 Talking about accessibility - �
 
 
 ---
-## 芝士控必試！香濃素菜焗通心粉
+### 芝士控必試！香濃素菜焗通心粉
 
 *2026-12-06 16:20*
 
@@ -528,7 +528,7 @@ Practise speaking the dialogue from episode #124 Talking about accessibility - �
 
 
 ---
-## 【文化360】《廣州十三行》（一）
+### 【文化360】《廣州十三行》（一）
 
 *2026-12-06 10:00*
 
@@ -538,7 +538,7 @@ Practise speaking the dialogue from episode #124 Talking about accessibility - �
 
 
 ---
-## SBS廣東話新聞（2026 年 12 月 6 日）
+### SBS廣東話新聞（2026 年 12 月 6 日）
 
 *2026-12-06 09:35*
 
@@ -548,7 +548,7 @@ Practise speaking the dialogue from episode #124 Talking about accessibility - �
 
 
 ---
-## 【創業搵食GUIDE】公司聖誕派對一旦出事 僱主要負責？
+### 【創業搵食GUIDE】公司聖誕派對一旦出事 僱主要負責？
 
 *2026-12-06 09:15*
 
@@ -558,7 +558,7 @@ Practise speaking the dialogue from episode #124 Talking about accessibility - �
 
 
 ---
-## This Queensland region was named an International City of Peace. We went there to find out why - 【SBS Examines】昆州Toowoomba獲頒「國際和平城市」美譽 背後有何秘訣？
+### This Queensland region was named an International City of Peace. We went there to find out why - 【SBS Examines】昆州Toowoomba獲頒「國際和平城市」美譽 背後有何秘訣？
 
 *2026-12-05 17:05*
 
@@ -568,7 +568,7 @@ Last year, Toowoomba was named an International City of Peace. Locals told SBS E
 
 
 ---
-## 【瀛寰搜奇】耗資逾四億英鎊改建 看盡倫敦百態博物館重開
+### 【瀛寰搜奇】耗資逾四億英鎊改建 看盡倫敦百態博物館重開
 
 *2026-12-05 15:00*
 
@@ -578,7 +578,7 @@ Museum of London 適逢五十周年慶祝，改名為 London Museum 外，亦搬
 
 
 ---
-## SBS廣東話新聞（2026 年 12 月 5 日）
+### SBS廣東話新聞（2026 年 12 月 5 日）
 
 *2026-12-05 10:05*
 
@@ -588,7 +588,7 @@ Museum of London 適逢五十周年慶祝，改名為 London Museum 外，亦搬
 
 
 ---
-## SBS 晚間新聞 (2026 年 12 月 4 日)
+### SBS 晚間新聞 (2026 年 12 月 4 日)
 
 *2026-12-04 19:00*
 
@@ -598,7 +598,7 @@ Museum of London 適逢五十周年慶祝，改名為 London Museum 外，亦搬
 
 
 ---
-## 【最有人情味島國湯加】周日全民返教會 遊客搵食點算好？
+### 【最有人情味島國湯加】周日全民返教會 遊客搵食點算好？
 
 *2026-12-04 16:43*
 
@@ -608,7 +608,7 @@ Museum of London 適逢五十周年慶祝，改名為 London Museum 外，亦搬
 
 
 ---
-## 【昆州畢業狂歡釀悲劇】律師：青少年刑罰改革後未見罪案減少
+### 【昆州畢業狂歡釀悲劇】律師：青少年刑罰改革後未見罪案減少
 
 *2026-12-04 16:06*
 
@@ -618,7 +618,7 @@ Museum of London 適逢五十周年慶祝，改名為 London Museum 外，亦搬
 
 
 ---
-## 調查：澳洲人對美國信心下跌 對中國不信任
+### 調查：澳洲人對美國信心下跌 對中國不信任
 
 *2026-12-04 14:10*
 
@@ -628,7 +628,7 @@ Museum of London 適逢五十周年慶祝，改名為 London Museum 外，亦搬
 
 
 ---
-## 澳洲飲食指引13年來重要更新 建議果汁「少飲為妙」
+### 澳洲飲食指引13年來重要更新 建議果汁「少飲為妙」
 
 *2026-12-04 13:22*
 
@@ -638,7 +638,7 @@ Museum of London 適逢五十周年慶祝，改名為 London Museum 外，亦搬
 
 
 ---
-## 【澳洲陷家庭開支衰退】滯脹或已悄然降臨？
+### 【澳洲陷家庭開支衰退】滯脹或已悄然降臨？
 
 *2026-12-04 11:27*
 
@@ -648,7 +648,7 @@ Museum of London 適逢五十周年慶祝，改名為 London Museum 外，亦搬
 
 
 ---
-## SBS廣東話新聞 (2026 年 12 月 4 日)
+### SBS廣東話新聞 (2026 年 12 月 4 日)
 
 *2026-12-04 11:02*
 
@@ -658,7 +658,7 @@ Museum of London 適逢五十周年慶祝，改名為 London Museum 外，亦搬
 
 
 ---
-## 邦迪恐襲一周年 安全情報組織警告恐襲風險或上升
+### 邦迪恐襲一周年 安全情報組織警告恐襲風險或上升
 
 *2026-12-04 10:03*
 
@@ -668,7 +668,7 @@ Museum of London 適逢五十周年慶祝，改名為 London Museum 外，亦搬
 
 
 ---
-## SBS九點半新聞 (2026 年 12 月 4 日)
+### SBS九點半新聞 (2026 年 12 月 4 日)
 
 *2026-12-04 09:55*
 
@@ -678,7 +678,7 @@ Museum of London 適逢五十周年慶祝，改名為 London Museum 外，亦搬
 
 
 ---
-## 【人物誌】金庸小說啟發入行 中醫師赴澳進修盼結合中西醫術
+### 【人物誌】金庸小說啟發入行 中醫師赴澳進修盼結合中西醫術
 
 *2026-12-03 20:00*
 
@@ -688,7 +688,7 @@ Museum of London 適逢五十周年慶祝，改名為 London Museum 外，亦搬
 
 
 ---
-## SBS 晚間新聞 (2026 年 12 月 3 日)
+### SBS 晚間新聞 (2026 年 12 月 3 日)
 
 *2026-12-03 18:30*
 
@@ -698,7 +698,7 @@ Museum of London 適逢五十周年慶祝，改名為 London Museum 外，亦搬
 
 
 ---
-## 【光影會客室】不止於主播枱 方健儀探索新聞人更多可能
+### 【光影會客室】不止於主播枱 方健儀探索新聞人更多可能
 
 *2026-12-03 18:30*
 
@@ -708,7 +708,7 @@ Museum of London 適逢五十周年慶祝，改名為 London Museum 外，亦搬
 
 
 ---
-## 【家庭團聚簽證收緊】港人碩士生為家人與生活放棄留澳
+### 【家庭團聚簽證收緊】港人碩士生為家人與生活放棄留澳
 
 *2026-12-03 16:13*
 
@@ -718,7 +718,7 @@ Museum of London 適逢五十周年慶祝，改名為 London Museum 外，亦搬
 
 
 ---
-## 分析：減淨海外移民數字或令澳洲財政惡化
+### 分析：減淨海外移民數字或令澳洲財政惡化
 
 *2026-12-03 13:04*
 
@@ -728,7 +728,7 @@ Museum of London 適逢五十周年慶祝，改名為 London Museum 外，亦搬
 
 
 ---
-## 踩板文化拉近兩地 香港代表走訪澳洲體驗滑板熱情
+### 踩板文化拉近兩地 香港代表走訪澳洲體驗滑板熱情
 
 *2026-12-03 12:45*
 
@@ -738,7 +738,7 @@ Museum of London 適逢五十周年慶祝，改名為 London Museum 外，亦搬
 
 
 ---
-## 氣候變化問題該如何應對？
+### 氣候變化問題該如何應對？
 
 *2026-12-03 12:28*
 
@@ -748,7 +748,7 @@ Museum of London 適逢五十周年慶祝，改名為 London Museum 外，亦搬
 
 
 ---
-## SBS廣東話新聞 (2026 年 12 月 3 日)
+### SBS廣東話新聞 (2026 年 12 月 3 日)
 
 *2026-12-03 11:04*
 
@@ -758,7 +758,7 @@ Museum of London 適逢五十周年慶祝，改名為 London Museum 外，亦搬
 
 
 ---
-## 【全國熱浪】部份地區氣溫破40度 醫護籲民眾留家避暑
+### 【全國熱浪】部份地區氣溫破40度 醫護籲民眾留家避暑
 
 *2026-12-03 10:07*
 
@@ -768,7 +768,7 @@ Museum of London 適逢五十周年慶祝，改名為 London Museum 外，亦搬
 
 
 ---
-## 黃仁勳重返Nvidia尚有後續 人事變動及管治問題受關注
+### 黃仁勳重返Nvidia尚有後續 人事變動及管治問題受關注
 
 *2026-12-03 10:00*
 
@@ -778,7 +778,7 @@ Nvidia 行政總裁黃仁勳重返美國加州總部，回歸令公司的人事�
 
 
 ---
-## SBS九點半新聞 (2026 年 12 月 3 日)
+### SBS九點半新聞 (2026 年 12 月 3 日)
 
 *2026-12-03 09:50*
 
@@ -788,7 +788,7 @@ Nvidia 行政總裁黃仁勳重返美國加州總部，回歸令公司的人事�
 
 
 ---
-## 【金價高位急挫近四成】央行大舉買金仍難托市 黃金牛市告終？
+### 【金價高位急挫近四成】央行大舉買金仍難托市 黃金牛市告終？
 
 *2026-12-03 09:06*
 
@@ -798,7 +798,7 @@ Nvidia 行政總裁黃仁勳重返美國加州總部，回歸令公司的人事�
 
 
 ---
-## SBS晚間新聞 (2026 年 12 月 2 日)
+### SBS晚間新聞 (2026 年 12 月 2 日)
 
 *2026-12-02 18:30*
 
@@ -808,7 +808,7 @@ Nvidia 行政總裁黃仁勳重返美國加州總部，回歸令公司的人事�
 
 
 ---
-## 中國女子楊蘭蘭改口認罪 明年初作量刑聆訊
+### 中國女子楊蘭蘭改口認罪 明年初作量刑聆訊
 
 *2026-12-02 17:30*
 
@@ -818,7 +818,7 @@ Nvidia 行政總裁黃仁勳重返美國加州總部，回歸令公司的人事�
 
 
 ---
-## CHOICE評測三大聖誕食品 一超市品牌大滿貫
+### CHOICE評測三大聖誕食品 一超市品牌大滿貫
 
 *2026-12-02 15:00*
 
@@ -828,7 +828,7 @@ Nvidia 行政總裁黃仁勳重返美國加州總部，回歸令公司的人事�
 
 
 ---
-## 永久居民離境後能否返澳？關鍵在於簽證權限有效期
+### 永久居民離境後能否返澳？關鍵在於簽證權限有效期
 
 *2026-12-02 13:45*
 
@@ -838,7 +838,7 @@ Nvidia 行政總裁黃仁勳重返美國加州總部，回歸令公司的人事�
 
 
 ---
-## 【車房經濟】澳洲住宅車房成移民創業基地
+### 【車房經濟】澳洲住宅車房成移民創業基地
 
 *2026-12-02 12:13*
 
@@ -848,7 +848,7 @@ Nvidia 行政總裁黃仁勳重返美國加州總部，回歸令公司的人事�
 
 
 ---
-## 【創意家常菜】蕃茄響鈴肥牛蝦滑卷
+### 【創意家常菜】蕃茄響鈴肥牛蝦滑卷
 
 *2026-12-02 11:47*
 
@@ -858,7 +858,7 @@ Nvidia 行政總裁黃仁勳重返美國加州總部，回歸令公司的人事�
 
 
 ---
-## SBS廣東話新聞 (2026 年 12 月 2 日)
+### SBS廣東話新聞 (2026 年 12 月 2 日)
 
 *2026-12-02 11:00*
 
@@ -868,7 +868,7 @@ Nvidia 行政總裁黃仁勳重返美國加州總部，回歸令公司的人事�
 
 
 ---
-## 澳洲境內申請特定簽證費用再加
+### 澳洲境內申請特定簽證費用再加
 
 *2026-12-02 10:14*
 
@@ -878,7 +878,7 @@ Nvidia 行政總裁黃仁勳重返美國加州總部，回歸令公司的人事�
 
 
 ---
-## SBS九點半新聞 (2026 年 12 月 2 日)
+### SBS九點半新聞 (2026 年 12 月 2 日)
 
 *2026-12-02 09:43*
 
@@ -888,7 +888,7 @@ Nvidia 行政總裁黃仁勳重返美國加州總部，回歸令公司的人事�
 
 
 ---
-## 【維州政權變天】「信心蜜月期」能否持續？投資、營商與樓市迎轉機？
+### 【維州政權變天】「信心蜜月期」能否持續？投資、營商與樓市迎轉機？
 
 *2026-12-02 09:08*
 
@@ -898,7 +898,7 @@ Nvidia 行政總裁黃仁勳重返美國加州總部，回歸令公司的人事�
 
 
 ---
-## #124 Asking about accessibility (Med) - 【SBS學英語】第 124 集：了解無障礙設施
+### #124 Asking about accessibility (Med) - 【SBS學英語】第 124 集：了解無障礙設施
 
 *2026-12-02 07:00*
 
@@ -908,7 +908,7 @@ Learn everyday English for asking about accessibility and access needs at an eve
 
 
 ---
-## SBS 晚間新聞 (2026 年 12 月 1 日)
+### SBS 晚間新聞 (2026 年 12 月 1 日)
 
 *2026-12-01 19:02*
 
@@ -918,7 +918,7 @@ Learn everyday English for asking about accessibility and access needs at an eve
 
 
 ---
-## 私人醫保去年支付索償金額破紀錄達104億元
+### 私人醫保去年支付索償金額破紀錄達104億元
 
 *2026-12-01 12:32*
 
@@ -928,7 +928,7 @@ Learn everyday English for asking about accessibility and access needs at an eve
 
 
 ---
-## 【醫家等你Call】肽類產品流行 減肥增肌抗衰老功效有幾可信？
+### 【醫家等你Call】肽類產品流行 減肥增肌抗衰老功效有幾可信？
 
 *2026-12-01 12:27*
 
@@ -938,7 +938,7 @@ Learn everyday English for asking about accessibility and access needs at an eve
 
 
 ---
-## 旅遊需求升溫 有平台聯同澳洲旅遊局拓展亞太客源及地區景點
+### 旅遊需求升溫 有平台聯同澳洲旅遊局拓展亞太客源及地區景點
 
 *2026-12-01 12:03*
 
@@ -948,7 +948,7 @@ Learn everyday English for asking about accessibility and access needs at an eve
 
 
 ---
-## 【全國樓價急跌】40年最大跌幅 八個月蒸發8.1萬元
+### 【全國樓價急跌】40年最大跌幅 八個月蒸發8.1萬元
 
 *2026-12-01 11:41*
 
@@ -958,7 +958,7 @@ Learn everyday English for asking about accessibility and access needs at an eve
 
 
 ---
-## SBS廣東話新聞（2026 年 12 月 1 日）
+### SBS廣東話新聞（2026 年 12 月 1 日）
 
 *2026-12-01 11:15*
 
@@ -968,7 +968,7 @@ Learn everyday English for asking about accessibility and access needs at an eve
 
 
 ---
-## SBS九點半新聞 (2026 年 12 月 1 日)
+### SBS九點半新聞 (2026 年 12 月 1 日)
 
 *2026-12-01 09:33*
 
@@ -978,7 +978,7 @@ Learn everyday English for asking about accessibility and access needs at an eve
 
 
 ---
-## 達爾文重推消費券計劃刺激消費
+### 達爾文重推消費券計劃刺激消費
 
 *2026-12-01 09:28*
 
@@ -988,7 +988,7 @@ Learn everyday English for asking about accessibility and access needs at an eve
 
 
 ---
-## 【人物誌】科學與藝術息息相關？ 潘嘉浩教授筆下的細胞世界
+### 【人物誌】科學與藝術息息相關？ 潘嘉浩教授筆下的細胞世界
 
 *2026-11-30 20:25*
 

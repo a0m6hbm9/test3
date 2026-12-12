@@ -1,4 +1,14 @@
-## An easy-listening Perth Test looks set for a dramatic crescendo
+### Quick hits: Injury added to insult for Rocc, Cummins notches unwanted first
+
+*2026-12-12 10:40｜Henry Hanson*
+
+Corey Rocchiccioli's rollercoaster debut continues, and Matt Renshaw puts an old adage to the test as Australia battles to an unwanted Cummins-era first. Here are the quick hits from day four of the first Test in Perth.
+
+> 原文出處：[Quick hits: Injury added to insult for Rocc, Cummins notches unwanted first](https://www.abc.net.au/news/2026-12-12/australia-new-zealand-first-test-day-four-quick-hits/107489902)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+### An easy-listening Perth Test looks set for a dramatic crescendo
 
 *2026-12-12 10:25｜Dean Bilton*
 
@@ -8,7 +18,7 @@ The first Test in Perth has cruised rather than meandered through four days, wit
 
 
 ---
-## Two car wreckers ablaze in northern suburbs
+### Two car wreckers ablaze in northern suburbs
 
 *2026-12-12 08:09｜Matthew Ward Agius*
 
@@ -18,7 +28,7 @@ Fires were reported at two separate wrecking yards in Adelaide's northern suburb
 
 
 ---
-## Commonwealth Bank says issue with app, internet banking is 'resolved'
+### Commonwealth Bank says issue with app, internet banking is 'resolved'
 
 *2026-12-12 07:52｜Scout Wallen*
 
@@ -28,7 +38,7 @@ CBA says the issue that blocked some customers from accessing their online banki
 
 
 ---
-## 'Personal data not compromised' in Tasmanian government cyber attack
+### 'Personal data not compromised' in Tasmanian government cyber attack
 
 *2026-12-12 07:29｜Josh Duggan*
 
@@ -38,7 +48,7 @@ The Tasmanian government has been affected by a cybersecurity hack, but says no 
 
 
 ---
-## Mass casualties feared as huge blast rips through Serbian explosives factory
+### Mass casualties feared as huge blast rips through Serbian explosives factory
 
 *2026-12-12 07:25｜Rex Siu*
 
@@ -48,7 +58,7 @@ At least one person has been killed and 700 injured after a blast ripped through
 
 
 ---
-## Woolworths hit by supply shortages as reward points return, pork deliveries slashed
+### Woolworths hit by supply shortages as reward points return, pork deliveries slashed
 
 *2026-12-12 07:09｜Andrew Thorpe*
 
@@ -58,7 +68,7 @@ Customers looking for some types of groceries are faced with empty shelves, with
 
 
 ---
-## Parkland trees gone but protesters vow to continue fight
+### Parkland trees gone but protesters vow to continue fight
 
 *2026-12-12 06:41｜Matthew Ward Agius*
 
@@ -68,7 +78,7 @@ Nearly 300 trees marked for removal have now been taken out by contractors in Ad
 
 
 ---
-## Victims, witnesses confidential information accessed in Qld cyber incident
+### Victims, witnesses confidential information accessed in Qld cyber incident
 
 *2026-12-12 06:20｜Liana Walker*
 
@@ -78,7 +88,7 @@ At least 12 individuals who were victims or witnesses of crime have had confiden
 
 
 ---
-## Lifeguard panicked when young boy drowned at local pool
+### Lifeguard panicked when young boy drowned at local pool
 
 *2026-12-12 06:05｜Jackson Byrne*
 
@@ -88,7 +98,7 @@ A coronial inquest hears life-saving equipment was not operational when a young 
 
 
 ---
-## World's oldest person dies aged 117
+### World's oldest person dies aged 117
 
 *2026-12-12 05:39｜Rex Siu*
 
@@ -98,7 +108,7 @@ Ethel Caterham, the world’s oldest person and the longest-living Briton, has d
 
 
 ---
-## Perth Bears CEO says sacking coach Mal Meninga never considered
+### Perth Bears CEO says sacking coach Mal Meninga never considered
 
 *2026-12-12 05:14｜Blake Kagi*
 
@@ -108,7 +118,7 @@ Perth Bears chief executive Tony Rea has insisted the new NRL club never conside
 
 
 ---
-## Treaty body vows to celebrate every anniversary despite Jess Wilson plan
+### Treaty body vows to celebrate every anniversary despite Jess Wilson plan
 
 *2026-12-12 04:21｜Melissa Brown*
 
@@ -118,7 +128,7 @@ Thousands of people have attended a celebration in Melbourne to mark one year si
 
 
 ---
-## Korean 'corpse skin' beauty controversy ill-informed, dermatologist says
+### Korean 'corpse skin' beauty controversy ill-informed, dermatologist says
 
 *2026-12-12 04:02｜Raffa Athallah*
 
@@ -128,7 +138,7 @@ A South Korean beauty product made from material derived from donated human skin
 
 
 ---
-## Europe's rigorous data laws could prove inspirational for Australia
+### Europe's rigorous data laws could prove inspirational for Australia
 
 *2026-12-12 03:51｜Scout Wallen*
 
@@ -138,7 +148,7 @@ From "the right to be forgotten" to strong penalties for companies whose data is
 
 
 ---
-## One Nation lands second seat in Victorian Parliament with win in Eureka
+### One Nation lands second seat in Victorian Parliament with win in Eureka
 
 *2026-12-12 03:39｜Casey Briggs and Melissa Brown*
 
@@ -148,7 +158,7 @@ The full distribution of preferences reveals business owner and mortgage broker 
 
 
 ---
-## NSW MP told to find a way forward for respite centre without business case
+### NSW MP told to find a way forward for respite centre without business case
 
 *2026-12-12 02:57｜Niki Burnside and James Vyver*
 
@@ -158,7 +168,7 @@ Construction is now complete on a respite centre in Queanbeyan for people aged 1
 
 
 ---
-## Queen Mary's details exposed in global passport data breach
+### Queen Mary's details exposed in global passport data breach
 
 *2026-12-12 02:56*
 
@@ -168,7 +178,7 @@ Not even royals are safe from hackers, with Australian-born Queen Mary among doz
 
 
 ---
-## Blak Powerhouse to kick off new Sydney museum's 2027 line-up
+### Blak Powerhouse to kick off new Sydney museum's 2027 line-up
 
 *2026-12-12 02:55｜Nandini Dhir*
 
@@ -178,7 +188,7 @@ An event on January 26 showcasing First nations artists will for the first time 
 
 
 ---
-## Cardiologists speak out about false allegations made by 'old guard'
+### Cardiologists speak out about false allegations made by 'old guard'
 
 *2026-12-12 02:22｜Jade Toomey*
 
@@ -188,17 +198,17 @@ Cardiologists at the centre of a years-long campaign at Canberra Hospital have s
 
 
 ---
-## Clayton helps Australia scrape a lead over New Zealand after tense day four
+### Clayton helps Australia scrape lead over New Zealand after tense day four
 
 *2026-12-12 01:53｜Chris De Silva, Henry Hanson, and Dean Bilton*
 
-Debutant Jack Clayton reaches 50 late on day four as Australia try to build a lead over New Zealand in Perth.
+Debutant Jack Clayton helps Australia edge into the lead, but two crucial wickets have put New Zealand into a strong position heading into the final day of the Perth Test.
 
-> 原文出處：[Clayton helps Australia scrape a lead over New Zealand after tense day four](https://www.abc.net.au/news/2026-12-12/live-updates-australia-vs-new-zealand-perth-test-day-four/107492508)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Clayton helps Australia scrape lead over New Zealand after tense day four](https://www.abc.net.au/news/2026-12-12/live-updates-australia-vs-new-zealand-perth-test-day-four/107492508)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
-## Gotye sues Doechii for $15m over sample of hit song
+### Gotye sues Doechii for $15m over sample of hit song
 
 *2026-12-12 00:59｜Hanan Dervisevic*
 
@@ -208,7 +218,7 @@ Australian singer Gotye has filed a federal copyright lawsuit against Doechii, a
 
 
 ---
-## Matildas to face reigning champ, but it's no World Cup group of death
+### Matildas to face reigning champ, but it's no World Cup group of death
 
 *2026-12-12 00:58｜Amanda Shalala*
 
@@ -218,7 +228,7 @@ A cursory look at the Matildas' group for next year's Women's World Cup may be t
 
 
 ---
-## Cyclists turn out to honour man killed in 'tragic' Canberra crash
+### Cyclists turn out to honour man killed in 'tragic' Canberra crash
 
 *2026-12-12 00:39｜Peter Lusted*
 
@@ -228,20 +238,10 @@ About 150 cyclists participate in a memorial ride around the Parliamentary Trian
 
 
 ---
-## The 'ticking time bomb' on Australia's doorstep
+### The 'ticking time bomb' on Australia's doorstep
 
 *2026-12-12 00:13*
 
 Tensions have simmered for decades in the Indonesian territory of Papua, but a recent escalation in violence has left 60 dead and thousands displaced.
 
 > 原文出處：[The 'ticking time bomb' on Australia's doorstep](https://www.abc.net.au/news/2026-12-12/papua-forgotten-independence-war-on-australia-doorstep/107484492)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Crocodile attack survivor calls for controlled culling as population 'explodes'
-
-*2026-12-11 23:43｜Rachel Jackson and Natasha Clark*
-
-A fisherman who survived a crocodile attack in the Kimberley says his community is concerned about increased sightings, but the WA government has ruled out a cull.
-
-> 原文出處：[Crocodile attack survivor calls for controlled culling as population 'explodes'](https://www.abc.net.au/news/2026-12-12/crocodile-attack-survivor-speaks-out-northern-western-australia/107446734)｜授權：版權屬澳洲廣播公司（ABC）及公眾

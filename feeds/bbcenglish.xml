@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-12T10:08:37+00:00</updated>
+  <updated>2026-12-12T10:37:38+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -245,6 +245,15 @@
     <published>2026-12-12T04:32:38+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/cricket/articles/crq8l97dgvkpo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title>Australia face battle to save first Test against New Zealand</title>
+    <updated>2026-12-12T10:37:38+00:00</updated>
+    <content type="html">&lt;p&gt;Australia face a battle to save the first Test against New Zealand after slipping to 185-4 - having conceded a 101-run first-innings lead on day four.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.bbc.co.uk/sport/cricket/articles/crq8l97dgvkpo?at_medium=RSS&amp;amp;at_campaign=rss"&gt;BBC News English（英國廣播公司英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬英國廣播公司（BBC）及公眾&lt;br/&gt;BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。&lt;br/&gt;🏛️ 公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/crq8l97dgvkpo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Australia face a battle to save the first Test against New Zealand after slipping to 185-4 - having conceded a 101-run first-innings lead on day four.</summary>
+    <published>2026-12-12T10:37:38+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/c3ewvqjdznvyo?at_medium=RSS&amp;at_campaign=rss</id>
     <title>Busy schedule exposes Liverpool squad - will they act in January?</title>
     <updated>2026-12-12T07:33:23+00:00</updated>
@@ -261,15 +270,6 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/c90k62lerp8ko?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>Liam Rosenior takes his Paris FC side across the road to rivals PSG on Saturday with both sides having eyes on the Ligue 1 title.</summary>
     <published>2026-12-11T16:57:15+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/darts/articles/c3qj51jk1dx4o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title>Littler sweeps past Kist to start Worlds title defence</title>
-    <updated>2026-12-11T22:52:14+00:00</updated>
-    <content type="html">&lt;p&gt;Luke Littler starts his PDC World Championship title defence with a comfortable 3-0 victory over Christian Kist.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.bbc.co.uk/sport/darts/articles/c3qj51jk1dx4o?at_medium=RSS&amp;amp;at_campaign=rss"&gt;BBC News English（英國廣播公司英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬英國廣播公司（BBC）及公眾&lt;br/&gt;BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。&lt;br/&gt;🏛️ 公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
-    <link href="https://www.bbc.co.uk/sport/darts/articles/c3qj51jk1dx4o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Luke Littler starts his PDC World Championship title defence with a comfortable 3-0 victory over Christian Kist.</summary>
-    <published>2026-12-11T22:52:14+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cw33gygd82nyo?at_medium=RSS&amp;at_campaign=rss</id>

@@ -1,4 +1,4 @@
-## Man found dead in sports ground toilet days after jog
+### Man found dead in sports ground toilet days after jog
 
 *2026-12-12 17:48*
 
@@ -16,7 +16,7 @@ The Leisure and Cultural Services Department has launched an investigation after
 
 
 ---
-## Hung Shui Kiu 'drawing strong interest from unis'
+### Hung Shui Kiu 'drawing strong interest from unis'
 
 *2026-12-12 16:45*
 
@@ -34,7 +34,7 @@ Secretary for Education Christine Choi said bids for the three sites in the Hung
 
 
 ---
-## Brands and products expo opens with 'rich rewards' vow
+### Brands and products expo opens with 'rich rewards' vow
 
 *2026-12-12 15:54*
 
@@ -48,7 +48,7 @@ Crowds gathered at Victoria Park on Saturday for the opening of the annual Hong 
 
 
 ---
-## Celtics down Spurs to deny Wemby yet another NBA Cup
+### Celtics down Spurs to deny Wemby yet another NBA Cup
 
 *2026-12-12 15:28*
 
@@ -66,7 +66,7 @@ Paul George scored 22 points to spark the Boston Celtics over San Antonio 94-84 
 
 
 ---
-## At least 700 injured in blasts at Serbian factory
+### At least 700 injured in blasts at Serbian factory
 
 *2026-12-12 15:19*
 
@@ -82,7 +82,7 @@ Last updated: 2026-12-12 HKT 16:40
 
 
 ---
-## OpenAI sets up first Chinese unit in electronics push
+### OpenAI sets up first Chinese unit in electronics push
 
 *2026-12-12 15:06*
 
@@ -100,7 +100,7 @@ ChatGPT maker OpenAI has established its first subsidiary on the Chinese mainlan
 
 
 ---
-## Mable Chan says bus fare hikes 'difficult but needed'
+### Mable Chan says bus fare hikes 'difficult but needed'
 
 *2026-12-12 14:58*
 
@@ -118,7 +118,7 @@ Secretary for Transport and Logistics Mable Chan described the upcoming bus fare
 
 
 ---
-## Two die in 'targeted' gun attack at Milwaukee mosque
+### Two die in 'targeted' gun attack at Milwaukee mosque
 
 *2026-12-12 12:36*
 
@@ -138,7 +138,7 @@ Edited by Robert Kemp
 
 
 ---
-## New drug-approval system 'brings faster, cheaper care'
+### New drug-approval system 'brings faster, cheaper care'
 
 *2026-12-12 12:31*
 
@@ -156,7 +156,7 @@ Edited by Robert Kemp
 
 
 ---
-## US senate averts government shutdown just in time
+### US senate averts government shutdown just in time
 
 *2026-12-12 12:23*
 
@@ -176,7 +176,7 @@ Edited by Robert Kemp
 
 
 ---
-## Joshua beats Fury as 'Battle of Britain' falls flat
+### Joshua beats Fury as 'Battle of Britain' falls flat
 
 *2026-12-12 12:06*
 
@@ -196,7 +196,7 @@ Edited by Robert Kemp
 
 
 ---
-## HK to adopt London bullion market standards
+### HK to adopt London bullion market standards
 
 *2026-12-12 11:55*
 
@@ -216,7 +216,7 @@ Edited by Robert Kemp
 
 
 ---
-## Maresca tight-lipped ahead of return to Chelsea
+### Maresca tight-lipped ahead of return to Chelsea
 
 *2026-12-12 06:21*
 
@@ -236,7 +236,7 @@ Edited by Robert Kemp
 
 
 ---
-## US markets end mixed, helped by fall in oil prices
+### US markets end mixed, helped by fall in oil prices
 
 *2026-12-12 06:18*
 
@@ -256,7 +256,7 @@ Edited by Robert Kemp
 
 
 ---
-## Iran to have fresh public holiday to save energy
+### Iran to have fresh public holiday to save energy
 
 *2026-12-12 06:12*
 
@@ -276,7 +276,7 @@ Edited by Robert Kemp
 
 
 ---
-## Wai Yuen Tong database hit by unauthorised access
+### Wai Yuen Tong database hit by unauthorised access
 
 *2026-12-11 22:19*
 
@@ -296,7 +296,7 @@ Edited by Edmond Fong
 
 
 ---
-## Farm minister Amran chosen as Indonesia vice president
+### Farm minister Amran chosen as Indonesia vice president
 
 *2026-12-11 21:23*
 
@@ -318,7 +318,7 @@ Edited by Edmond Fong
 
 
 ---
-## Evening News on TV32 - Dec 11
+### Evening News on TV32 - Dec 11
 
 *2026-12-11 20:34*
 
@@ -336,7 +336,7 @@ Top stories for Friday, Dec 11, 2026
 
 
 ---
-## Punch, a Japan zoo crowd favourite, dies
+### Punch, a Japan zoo crowd favourite, dies
 
 *2026-12-11 19:56*
 
@@ -356,7 +356,7 @@ Edited by Edmond Fong
 
 
 ---
-## Unregistered injections seized, 1 arrested
+### Unregistered injections seized, 1 arrested
 
 *2026-12-11 19:30*
 
@@ -376,7 +376,7 @@ Edited by Edmond Fong
 
 
 ---
-## QMH to move clinical service to new block starting Jan
+### QMH to move clinical service to new block starting Jan
 
 *2026-12-11 17:50*
 
@@ -394,7 +394,7 @@ The Health Bureau announced that the Architectural Services Department plans to 
 
 
 ---
-## HSI slips as US AI concerns fuel Asia selloff
+### HSI slips as US AI concerns fuel Asia selloff
 
 *2026-12-11 17:02*
 
@@ -412,7 +412,7 @@ Mainland stocks fell on Friday as renewed financing concerns over the US AI sect
 
 
 ---
-## US Senate in race to avoid government shutdown
+### US Senate in race to avoid government shutdown
 
 *2026-12-11 15:55*
 
@@ -430,7 +430,7 @@ US senators scrambled on Friday to avert a holiday-season government shutdown, w
 
 
 ---
-## Xi to attend G20 summit and give important speech
+### Xi to attend G20 summit and give important speech
 
 *2026-12-11 15:50*
 
@@ -444,7 +444,7 @@ President Xi Jinping will travel to Miami from December 13 to 16 to attend the G
 
 
 ---
-## 'Legco has strengthened HK's development momentum'
+### 'Legco has strengthened HK's development momentum'
 
 *2026-12-11 14:47*
 
@@ -462,7 +462,7 @@ Starry Lee said the biggest challenge in her first year as Legislative Council p
 
 
 ---
-## Wuxia game Phantom Blade Zero wins best action title
+### Wuxia game Phantom Blade Zero wins best action title
 
 *2026-12-11 14:22*
 
@@ -480,7 +480,7 @@ A Chinese mainland action role-playing game, rooted in wuxia worldbuilding and a
 
 
 ---
-## Reckoning looms for Netanyahu on 2023 attack failures
+### Reckoning looms for Netanyahu on 2023 attack failures
 
 *2026-12-11 14:10*
 
@@ -498,7 +498,7 @@ Newly ousted from power in Israel, Benjamin Netanyahu could face a reckoning ove
 
 
 ---
-## Chip pilot lines 'can help make mass production jump'
+### Chip pilot lines 'can help make mass production jump'
 
 *2026-12-11 14:06*
 
@@ -516,7 +516,7 @@ Chief Executive John Lee said on Friday that third-generation semiconductor pilo
 
 
 ---
-## 14 nabbed over substandard pillars at Tung Chung West
+### 14 nabbed over substandard pillars at Tung Chung West
 
 *2026-12-11 12:18*
 
@@ -530,7 +530,7 @@ The ICAC has arrested 14 workers from the main contractor of the Tung Chung West
 
 
 ---
-## 'AI to vastly outstrip most capable humans by 2028'
+### 'AI to vastly outstrip most capable humans by 2028'
 
 *2026-12-11 11:33*
 
@@ -548,7 +548,7 @@ Further development of advanced artificial intelligence models, increasingly car
 
 
 ---
-## Password-protected files 'may no longer be safe'
+### Password-protected files 'may no longer be safe'
 
 *2026-12-11 11:22*
 
@@ -562,7 +562,7 @@ A cybersecurity professor said on Friday that people should immediately stop ass
 
 
 ---
-## Tech fears see HK and regional market losses scale up
+### Tech fears see HK and regional market losses scale up
 
 *2026-12-11 11:01*
 
@@ -580,7 +580,7 @@ Asian stocks slumped on Friday as renewed financing concerns hit the AI sector, 
 
 
 ---
-## Two injured in Mei Foo gas explosion
+### Two injured in Mei Foo gas explosion
 
 *2026-12-11 10:54*
 
@@ -598,7 +598,7 @@ Edited by Cecil Wong
 
 
 ---
-## Uzbekistan's Sindarov wins World Chess Championship
+### Uzbekistan's Sindarov wins World Chess Championship
 
 *2026-12-11 08:02*
 
@@ -618,7 +618,7 @@ Edited by Cecil Wong
 
 
 ---
-## Rushdie attacker gets 10 more years in prison
+### Rushdie attacker gets 10 more years in prison
 
 *2026-12-11 07:48*
 
@@ -638,7 +638,7 @@ Edited by Cecil Wong
 
 
 ---
-## US House demands end to Iran war in rebuke to Trump
+### US House demands end to Iran war in rebuke to Trump
 
 *2026-12-11 07:42*
 
@@ -658,7 +658,7 @@ Edited by Cecil Wong
 
 
 ---
-## Bournemouth made to wait for Europa League last 16
+### Bournemouth made to wait for Europa League last 16
 
 *2026-12-11 07:41*
 
@@ -678,7 +678,7 @@ Edited by Cecil Wong
 
 
 ---
-## Bye bye, American Pie: Don McLean dead at 81
+### Bye bye, American Pie: Don McLean dead at 81
 
 *2026-12-11 07:31*
 
@@ -694,7 +694,7 @@ Edited by Cecil Wong
 
 
 ---
-## English football cup to trial manager challenge system
+### English football cup to trial manager challenge system
 
 *2026-12-11 07:16*
 
@@ -714,7 +714,7 @@ Edited by Cecil Wong
 
 
 ---
-## Villa boss Emery signs new deal until 2031
+### Villa boss Emery signs new deal until 2031
 
 *2026-12-11 07:15*
 
@@ -734,7 +734,7 @@ Edited by Cecil Wong
 
 
 ---
-## US consumer inflation slows in November, as expected
+### US consumer inflation slows in November, as expected
 
 *2026-12-11 07:13*
 
@@ -754,7 +754,7 @@ Edited by Cecil Wong
 
 
 ---
-## Anthropic CEO Dario Amodei named 'Person of the Year'
+### Anthropic CEO Dario Amodei named 'Person of the Year'
 
 *2026-12-11 07:12*
 
@@ -774,7 +774,7 @@ Edited by Cecil Wong
 
 
 ---
-## IMF says war taking 'heavy toll' on Iranian economy
+### IMF says war taking 'heavy toll' on Iranian economy
 
 *2026-12-11 07:08*
 
@@ -794,7 +794,7 @@ Edited by Cecil Wong
 
 
 ---
-## Quake jolts Venezuela, no major damage reported
+### Quake jolts Venezuela, no major damage reported
 
 *2026-12-11 07:05*
 
@@ -814,7 +814,7 @@ Edited by Cecil Wong
 
 
 ---
-## Nvidia unveils AI chip supply overhaul
+### Nvidia unveils AI chip supply overhaul
 
 *2026-12-11 06:52*
 
@@ -834,7 +834,7 @@ Edited by Cecil Wong
 
 
 ---
-## Wall St tumbles as AI fears jolt tech
+### Wall St tumbles as AI fears jolt tech
 
 *2026-12-11 06:38*
 
@@ -856,7 +856,7 @@ Edited by Cecil Wong
 
 
 ---
-## Eisenkot ousts Netanyahu as PM, promises 'new chapter'
+### Eisenkot ousts Netanyahu as PM, promises 'new chapter'
 
 *2026-12-11 05:20*
 
@@ -878,7 +878,7 @@ Edited by Robert Kemp
 
 
 ---
-## Trump says US will extend trade truce with China
+### Trump says US will extend trade truce with China
 
 *2026-12-10 22:51*
 
@@ -900,7 +900,7 @@ Edited by Edmond Fong
 
 
 ---
-## Wang Fuk residents warned of false messaging account
+### Wang Fuk residents warned of false messaging account
 
 *2026-12-10 22:00*
 
@@ -1016,7 +1016,7 @@ Stiffer penalties in works in Buildings Ordinance fix
 
 
 ---
-## Key conference highlights economic priorities
+### Key conference highlights economic priorities
 
 *2026-12-10 21:32*
 
@@ -1036,7 +1036,7 @@ Edited by Edmond Fong
 
 
 ---
-## Evening News on TV32 - Dec 10
+### Evening News on TV32 - Dec 10
 
 *2026-12-10 20:45*
 
@@ -1054,7 +1054,7 @@ Top stories for Thursday, Dec 10, 2026
 
 
 ---
-## Putin says no end in sight to Ukraine war
+### Putin says no end in sight to Ukraine war
 
 *2026-12-10 19:43*
 
@@ -1076,7 +1076,7 @@ Edited by Edmond Fong
 
 
 ---
-## Exports tipped to grow by 10pc in 2027, says TDC
+### Exports tipped to grow by 10pc in 2027, says TDC
 
 *2026-12-10 18:13*
 
@@ -1098,7 +1098,7 @@ Edited by Edmond Fong
 
 
 ---
-## Record-size machine completes tunnel excavation
+### Record-size machine completes tunnel excavation
 
 *2026-12-10 18:04*
 
@@ -1120,7 +1120,7 @@ Edited by Edmond Fong
 
 
 ---
-## China denounces US bill banning auto imports
+### China denounces US bill banning auto imports
 
 *2026-12-10 17:36*
 
@@ -1140,7 +1140,7 @@ Edited by Edmond Fong
 
 
 ---
-## Leading local banks raise interest rates
+### Leading local banks raise interest rates
 
 *2026-12-10 17:12*
 
@@ -1160,7 +1160,7 @@ Edited by Edmond Fong
 
 
 ---
-## HK stocks slip as mainland shrugs off new tech curbs
+### HK stocks slip as mainland shrugs off new tech curbs
 
 *2026-12-10 16:53*
 
@@ -1180,7 +1180,7 @@ Edited by Edmond Fong
 
 
 ---
-## Eight held over alleged HK$18m card-laundering ring
+### Eight held over alleged HK$18m card-laundering ring
 
 *2026-12-10 16:48*
 
@@ -1200,7 +1200,7 @@ Edited by Edmond Fong
 
 
 ---
-## Media reps get to nation's roots with Sun Yat-sen tour
+### Media reps get to nation's roots with Sun Yat-sen tour
 
 *2026-12-10 16:40*
 
@@ -1220,7 +1220,7 @@ Edited by Edmond Fong
 
 
 ---
-## HKMA 'highly concerned' about AI-driven cyberattacks
+### HKMA 'highly concerned' about AI-driven cyberattacks
 
 *2026-12-10 15:45*
 
@@ -1240,7 +1240,7 @@ Edited by Raymond Yeung
 
 
 ---
-## Cathay set on winning over hearts with cabin upgrade
+### Cathay set on winning over hearts with cabin upgrade
 
 *2026-12-10 15:29*
 
@@ -1262,7 +1262,7 @@ Edited by Raymond Yeung
 
 
 ---
-## John Lee says HK to help forge I&T centre in GBA
+### John Lee says HK to help forge I&T centre in GBA
 
 *2026-12-10 14:18*
 
@@ -1278,7 +1278,7 @@ Edited by Raymond Yeung
 
 
 ---
-## HK businesses broadly optimistic on 2027 outlook
+### HK businesses broadly optimistic on 2027 outlook
 
 *2026-12-10 13:45*
 
@@ -1300,7 +1300,7 @@ Edited by Raymond Yeung
 
 
 ---
-## Cyberattackers stronger than HK's defences: Sun Dong
+### Cyberattackers stronger than HK's defences: Sun Dong
 
 *2026-12-10 13:09*
 
@@ -1316,7 +1316,7 @@ Edited by Raymond Yeung
 
 
 ---
-## Ocean Park to keep Water World open this winter
+### Ocean Park to keep Water World open this winter
 
 *2026-12-10 12:36*
 
@@ -1336,7 +1336,7 @@ Edited by Raymond Yeung
 
 
 ---
-## HKMA raises base rate by 0.25pc, in line with US Fed
+### HKMA raises base rate by 0.25pc, in line with US Fed
 
 *2026-12-10 11:19*
 
@@ -1352,7 +1352,7 @@ Edited by Raymond Yeung
 
 
 ---
-## Hang Seng Index falls as Fed boss eases market jitters
+### Hang Seng Index falls as Fed boss eases market jitters
 
 *2026-12-10 10:49*
 
@@ -1372,7 +1372,7 @@ Edited by Wendy Wong
 
 
 ---
-## Fury, Joshua trade insults ahead of heavyweight clash
+### Fury, Joshua trade insults ahead of heavyweight clash
 
 *2026-12-10 07:57*
 
@@ -1392,7 +1392,7 @@ Edited by Cecil Wong
 
 
 ---
-## Real down Arsenal to reach Champions League last 16
+### Real down Arsenal to reach Champions League last 16
 
 *2026-12-10 07:53*
 
@@ -1416,7 +1416,7 @@ Edited by Cecil Wong
 
 
 ---
-## Andrew Tate charged with lewd acts with underage girl
+### Andrew Tate charged with lewd acts with underage girl
 
 *2026-12-10 07:48*
 
@@ -1436,7 +1436,7 @@ Edited by Cecil Wong
 
 
 ---
-## Diana's 'revenge dress' sells for US$5.8mn at auction
+### Diana's 'revenge dress' sells for US$5.8mn at auction
 
 *2026-12-10 07:47*
 
@@ -1458,7 +1458,7 @@ Edited by Cecil Wong
 
 
 ---
-## ECB's Lagarde urges ramping up of security over AI
+### ECB's Lagarde urges ramping up of security over AI
 
 *2026-12-10 07:44*
 
@@ -1478,7 +1478,7 @@ Edited by Cecil Wong
 
 
 ---
-## US House votes to avert shutdown
+### US House votes to avert shutdown
 
 *2026-12-10 07:43*
 
@@ -1498,7 +1498,7 @@ Edited by Cecil Wong
 
 
 ---
-## US House approves Chinese car ban bill
+### US House approves Chinese car ban bill
 
 *2026-12-10 07:33*
 
@@ -1518,7 +1518,7 @@ Edited by Cecil Wong
 
 
 ---
-## Nvidia says it faces fines amid probes, cuts CEO pay
+### Nvidia says it faces fines amid probes, cuts CEO pay
 
 *2026-12-10 07:20*
 
@@ -1538,7 +1538,7 @@ Edited by Cecil Wong
 
 
 ---
-## US Fed raises rates, sees more hikes coming
+### US Fed raises rates, sees more hikes coming
 
 *2026-12-10 06:43*
 
@@ -1558,7 +1558,7 @@ Edited by Cecil Wong
 
 
 ---
-## Wall Street ends volatile day with indexes nearly flat
+### Wall Street ends volatile day with indexes nearly flat
 
 *2026-12-10 06:30*
 
@@ -1578,7 +1578,7 @@ Edited by Cecil Wong
 
 
 ---
-## Burst water pipe floods To Kwa Wan streets
+### Burst water pipe floods To Kwa Wan streets
 
 *2026-12-09 23:06*
 
@@ -1596,7 +1596,7 @@ A number of streets in To Kwa Wan were flooded on Wednesday after a water pipe b
 
 
 ---
-## 'HK can offer better experiences for Mice visitors'
+### 'HK can offer better experiences for Mice visitors'
 
 *2026-12-09 22:28*
 
@@ -1614,7 +1614,7 @@ Lawmaker Kenneth Fok on Wednesday said Hong Kong can better cater to visitors co
 
 
 ---
-## Evening News on TV32 - Dec 9
+### Evening News on TV32 - Dec 9
 
 *2026-12-09 21:18*
 
@@ -1632,7 +1632,7 @@ Top stories for Wednesday, Dec 9, 2026
 
 
 ---
-## Seminar to promote spirit of Fifth Plenary Session
+### Seminar to promote spirit of Fifth Plenary Session
 
 *2026-12-09 19:26*
 
@@ -1650,7 +1650,7 @@ A seminar hosted by two members of the central government's publicity delegation
 
 
 ---
-## CM hospital to roll out 24-hour inpatient services
+### CM hospital to roll out 24-hour inpatient services
 
 *2026-12-09 19:24*
 
@@ -1668,7 +1668,7 @@ The Chinese Medicine Hospital will begin 24-hour inpatient services on Friday, e
 
 
 ---
-## 'Strong interest in Hung Shui Kiu Industry Park'
+### 'Strong interest in Hung Shui Kiu Industry Park'
 
 *2026-12-09 17:39*
 
@@ -1688,7 +1688,7 @@ Edited by Edmond Fong
 
 
 ---
-## HK, regional stocks lose ground on rate, Nvidia fears
+### HK, regional stocks lose ground on rate, Nvidia fears
 
 *2026-12-09 16:50*
 
@@ -1708,7 +1708,7 @@ Edited by Edmond Fong
 
 
 ---
-## Ocean Park deficit widens to HK$385m
+### Ocean Park deficit widens to HK$385m
 
 *2026-12-09 16:33*
 
@@ -1728,7 +1728,7 @@ Edited by Edmond Fong
 
 
 ---
-## 'Suppliers face penalties if recycling targets missed'
+### 'Suppliers face penalties if recycling targets missed'
 
 *2026-12-09 15:33*
 
@@ -1748,7 +1748,7 @@ Edited by Edmond Fong
 
 
 ---
-## Check-in disruption for airport passengers
+### Check-in disruption for airport passengers
 
 *2026-12-09 15:13*
 
@@ -1766,7 +1766,7 @@ Edited by Edmond Fong
 
 
 ---
-## 'Help the elderly brave the cold'
+### 'Help the elderly brave the cold'
 
 *2026-12-09 13:54*
 
@@ -1786,7 +1786,7 @@ Edited by Edmond Fong
 
 
 ---
-## 2 dead at Hiroshima clinic in suspected shooting
+### 2 dead at Hiroshima clinic in suspected shooting
 
 *2026-12-09 13:19*
 
@@ -1806,7 +1806,7 @@ Edited by Edmond Fong
 
 
 ---
-## 'Fare hike requests for buses carefully scrutinised'
+### 'Fare hike requests for buses carefully scrutinised'
 
 *2026-12-09 13:06*
 
@@ -1826,7 +1826,7 @@ Edited by Edmond Fong
 
 
 ---
-## China CPI up 0.6pc last month
+### China CPI up 0.6pc last month
 
 *2026-12-09 12:07*
 
@@ -1844,7 +1844,7 @@ Edited by Edmond Fong
 
 
 ---
-## HKO issues first-ever December rainstorm warning
+### HKO issues first-ever December rainstorm warning
 
 *2026-12-09 11:23*
 
@@ -1868,7 +1868,7 @@ Edited by Edmond Fong
 
 
 ---
-## HSI opens lower ahead of Fed rate decision
+### HSI opens lower ahead of Fed rate decision
 
 *2026-12-09 10:51*
 
@@ -1888,7 +1888,7 @@ Edited by Edmond Fong
 
 
 ---
-## Houthis strikes Kingdom Tower, 13 injured
+### Houthis strikes Kingdom Tower, 13 injured
 
 *2026-12-09 10:24*
 
@@ -1910,7 +1910,7 @@ Edited by Cecil Wong
 
 
 ---
-## Chinese salon owner hurt in alleged New York attack
+### Chinese salon owner hurt in alleged New York attack
 
 *2026-12-09 10:12*
 
@@ -1930,7 +1930,7 @@ Edited by Altis Wong
 
 
 ---
-## Alisson willing to extend Liverpool stay
+### Alisson willing to extend Liverpool stay
 
 *2026-12-09 08:05*
 
@@ -1950,7 +1950,7 @@ Edited by Cecil Wong
 
 
 ---
-## Bayern stunned in Champions League as Barca beat City
+### Bayern stunned in Champions League as Barca beat City
 
 *2026-12-09 07:54*
 
@@ -1974,7 +1974,7 @@ Edited by Cecil Wong
 
 
 ---
-## Afghan strikes target Pakistan intelligence site
+### Afghan strikes target Pakistan intelligence site
 
 *2026-12-09 07:51*
 
@@ -1996,7 +1996,7 @@ Edited by Cecil Wong
 
 
 ---
-## Iran's economy is collapsing: Scott Bessent
+### Iran's economy is collapsing: Scott Bessent
 
 *2026-12-09 07:35*
 
@@ -2016,7 +2016,7 @@ Edited by Cecil Wong
 
 
 ---
-## French govt forces partial budget through parliament
+### French govt forces partial budget through parliament
 
 *2026-12-09 07:26*
 

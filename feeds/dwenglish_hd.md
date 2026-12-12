@@ -1,4 +1,4 @@
-## Several killed, hundreds hurt by blast at Serbian explosives factory
+### Several killed, hundreds hurt by blast at Serbian explosives factory
 
 *2026-12-12 10:11*
 
@@ -8,7 +8,7 @@ An explosion at a Serbian explosives factory killed several people, including a 
 
 
 ---
-## Catalan separatist Puigdemont lands in Spain as power shifts in Madrid
+### Catalan separatist Puigdemont lands in Spain as power shifts in Madrid
 
 *2026-12-12 09:13*
 
@@ -18,7 +18,7 @@ Former Catalan leader Carles Puigdemont has returned to Spain nearly a decade af
 
 
 ---
-## Germany news: Anti-AfD protests expected nationwide
+### Germany news: Anti-AfD protests expected nationwide
 
 *2026-12-12 08:34*
 
@@ -28,7 +28,7 @@ Mass protests are expected nationwide after a far-right premier was elected by a
 
 
 ---
-## Nationalist gains in Germany and Spain embolden France's Le Pen and RN
+### Nationalist gains in Germany and Spain embolden France's Le Pen and RN
 
 *2026-12-12 08:17*
 
@@ -38,7 +38,7 @@ Marine Le Pen, head of the right-populist National Rally party, is topping the p
 
 
 ---
-## El Niño has hit hard from California to the Amazon — and it's not over
+### El Niño has hit hard from California to the Amazon — and it's not over
 
 *2026-12-12 05:37*
 
@@ -48,7 +48,7 @@ As El Niño persists, its impacts multiply. Some of the latest include flooding 
 
 
 ---
-## India news: Modi's Toronto rally draws thousands, also protesters
+### India news: Modi's Toronto rally draws thousands, also protesters
 
 *2026-12-12 05:29*
 
@@ -58,7 +58,7 @@ Indian Prime Minister Narendra Modi praised Canadian counterpart Mark Carney for
 
 
 ---
-## Ryanair data breach exposes personal details of 500,000 passengers
+### Ryanair data breach exposes personal details of 500,000 passengers
 
 *2026-12-12 03:45*
 
@@ -68,7 +68,7 @@ A cyberattack on a third-party payment provider exposed the personal information
 
 
 ---
-## Man held over suspected Cologne Christmas market attack plot
+### Man held over suspected Cologne Christmas market attack plot
 
 *2026-12-12 03:30*
 
@@ -78,7 +78,7 @@ The Iraqi man is believed to have ties to the "Islamic State" (IS) terror group,
 
 
 ---
-## Milwaukee shooting: Gunman kills 1, injures 1 outside mosque
+### Milwaukee shooting: Gunman kills 1, injures 1 outside mosque
 
 *2026-12-12 00:14*
 
@@ -88,7 +88,7 @@ Police are treating the shooting as a "targeted attack on the Muslim community."
 
 
 ---
-## Ukraine: Zelenskyy backs holiday ceasefires announced by Trump
+### Ukraine: Zelenskyy backs holiday ceasefires announced by Trump
 
 *2026-12-11 21:22*
 
@@ -98,7 +98,7 @@ Donald Trump had earlier said that Vladimir Putin had agreed to two end-of-year 
 
 
 ---
-## US winter traditions are on thin ice
+### US winter traditions are on thin ice
 
 *2026-12-11 21:08*
 
@@ -108,7 +108,7 @@ Winter is warming faster than any other season across much of the US. From snow 
 
 
 ---
-## FIFA Women's World Cup draw: USA face Sweden rematch
+### FIFA Women's World Cup draw: USA face Sweden rematch
 
 *2026-12-11 18:36*
 
@@ -118,7 +118,7 @@ The United States have a chance for revenge against Sweden while holders Spain w
 
 
 ---
-## EU to raise minimum tobacco tax, extend levies to vapes
+### EU to raise minimum tobacco tax, extend levies to vapes
 
 *2026-12-11 18:15*
 
@@ -128,7 +128,7 @@ The overhaul will more than double the bloc's minimum tax on cigarettes and expa
 
 
 ---
-## EU's delayed budget showdown puts Ukraine support in 'limbo'
+### EU's delayed budget showdown puts Ukraine support in 'limbo'
 
 *2026-12-11 16:56*
 
@@ -138,7 +138,7 @@ EU leaders had hoped to agree on the bloc's next budget before the end of the ye
 
 
 ---
-## France: PM survives no-confidence votes to pass 2027 budget by decree
+### France: PM survives no-confidence votes to pass 2027 budget by decree
 
 *2026-12-11 16:52*
 
@@ -148,7 +148,7 @@ French Prime Minister Sebastien Lecornu has survived two no-confidence votes as 
 
 
 ---
-## Germany: Vice Chancellor Klingbeil to step down as SPD chief
+### Germany: Vice Chancellor Klingbeil to step down as SPD chief
 
 *2026-12-11 16:41*
 
@@ -158,7 +158,7 @@ Lars Klingbeil will not run for re-election as co-chair of Germany's Social Demo
 
 
 ---
-## New AfD state premier shakes Berlin's political establishment
+### New AfD state premier shakes Berlin's political establishment
 
 *2026-12-11 15:56*
 
@@ -168,7 +168,7 @@ The election of Ulrich Siegmund of the far-right AfD to head the state governmen
 
 
 ---
-## Sindarov wins World Chess Championship
+### Sindarov wins World Chess Championship
 
 *2026-12-11 14:55*
 
@@ -178,7 +178,7 @@ A hard-fought draw in the 13th game was all it took to clinch the title for the 
 
 
 ---
-## How Indian migration patterns are shaped by gender
+### How Indian migration patterns are shaped by gender
 
 *2026-12-11 14:26*
 
@@ -188,7 +188,7 @@ Indian men tend to migrate to Gulf countries, while women often choose the West,
 
 
 ---
-## Nazis in video games: What they can teach us about history
+### Nazis in video games: What they can teach us about history
 
 *2026-12-11 14:04*
 
@@ -198,7 +198,7 @@ Nazis are common villains in video games. They require little explanation and gi
 
 
 ---
-## Can humans have babies on Mars? Why science isn't ready yet
+### Can humans have babies on Mars? Why science isn't ready yet
 
 *2026-12-11 06:57*
 
@@ -208,7 +208,7 @@ Elon Musk wants a million people on Mars, and a permanent civilization there wou
 
 
 ---
-## Ursula von der Leyen rules out third term as EU chief
+### Ursula von der Leyen rules out third term as EU chief
 
 *2026-12-11 04:01*
 
@@ -218,7 +218,7 @@ Von der Leyen did not say what she plans to do when her current term ends in 202
 
 
 ---
-## Jewish voices sound alarm as far-right AfD takes power in German state
+### Jewish voices sound alarm as far-right AfD takes power in German state
 
 *2026-12-10 15:11*
 
@@ -228,7 +228,7 @@ Jews in Germany have reacted to the Alternative for Germany's rise to power in S
 
 
 ---
-## Guggenheim Abu Dhabi opens after two decades in the making
+### Guggenheim Abu Dhabi opens after two decades in the making
 
 *2026-12-10 13:41*
 
@@ -238,7 +238,7 @@ Announced 20 years ago, the long-delayed museum designed by Frank Gehry finally 
 
 
 ---
-## Women's football: Study finds 1 in 5 players unpaid for country
+### Women's football: Study finds 1 in 5 players unpaid for country
 
 *2026-12-10 12:23*
 
@@ -248,7 +248,7 @@ As FIFA gears up for the draw for next year's Women's World Cup, a survey shows 
 
 
 ---
-## How China's WTO membership changed global trade forever
+### How China's WTO membership changed global trade forever
 
 *2026-12-10 10:25*
 
@@ -258,7 +258,7 @@ The shockwaves from China joining the World Trade Organization are still reshapi
 
 
 ---
-## EU reaches key agreement on digital euro
+### EU reaches key agreement on digital euro
 
 *2026-12-10 09:40*
 
@@ -268,7 +268,7 @@ The digital euro is intended to complement cash and be Europe's response to a gr
 
 
 ---
-## Germany news: Far-right state premier makes Berlin debut
+### Germany news: Far-right state premier makes Berlin debut
 
 *2026-12-10 08:37*
 
@@ -278,7 +278,7 @@ State premiers, including the new far-right leader of Saxony-Anhalt, are to meet
 
 
 ---
-## How Russia's war against Ukraine is changing life in Kaliningrad
+### How Russia's war against Ukraine is changing life in Kaliningrad
 
 *2026-12-10 05:46*
 
@@ -288,7 +288,7 @@ Kaliningrad was long thought of as the most "European" part of Russia. But since
 
 
 ---
-## Azerbaijan opposition leader Karimli sentenced to 17 years in prison
+### Azerbaijan opposition leader Karimli sentenced to 17 years in prison
 
 *2026-12-09 18:00*
 
@@ -298,7 +298,7 @@ Azerbaijani president Ilham Aliyev's political opponent Karimli has been behind 
 
 
 ---
-## AfD in Saxony-Anhalt: How far-right is the new government?
+### AfD in Saxony-Anhalt: How far-right is the new government?
 
 *2026-12-09 16:42*
 
@@ -308,7 +308,7 @@ The AfD has appointed an all-male cabinet for Saxony-Anhalt. Several of the new 
 
 
 ---
-## Turkish Cypriot election result boosts federal camp ahead of UN talks
+### Turkish Cypriot election result boosts federal camp ahead of UN talks
 
 *2026-12-09 15:04*
 
@@ -318,7 +318,7 @@ What does Sunday's election victory for the Turkish Cypriot left mean for talks 
 
 
 ---
-## Bayern Munich reeling as problems pile up
+### Bayern Munich reeling as problems pile up
 
 *2026-12-09 14:34*
 
@@ -328,7 +328,7 @@ Bayern Munich are used to breaking records but a shock Champions League defeat s
 
 
 ---
-## G20 summit: Can it overcome growing geopolitical divisions?
+### G20 summit: Can it overcome growing geopolitical divisions?
 
 *2026-12-09 11:26*
 
@@ -338,7 +338,7 @@ As trade disputes and geopolitical tensions deepen, experts say the G20 remains 
 
 
 ---
-## Far-right AfD threatens to cut funding for 'modern-thinking' culture
+### Far-right AfD threatens to cut funding for 'modern-thinking' culture
 
 *2026-12-09 09:22*
 
@@ -348,7 +348,7 @@ The AfD has become the first far-right party to lead a German state since WWII. 
 
 
 ---
-## President Steinmeier's Middle East farewell tour: A focus on diplomacy
+### President Steinmeier's Middle East farewell tour: A focus on diplomacy
 
 *2026-12-08 18:16*
 
@@ -358,7 +358,7 @@ As Frank-Walter Steinmeier prepares to leave office in 2027, his final trip to t
 
 
 ---
-## Are Russia and North Korea no longer partners?
+### Are Russia and North Korea no longer partners?
 
 *2026-12-08 15:31*
 
@@ -368,7 +368,7 @@ Reports of a complete breakdown in the Russia-North Korea relationship may be ov
 
 
 ---
-## AfD in charge: What will change in Saxony-Anhalt?
+### AfD in charge: What will change in Saxony-Anhalt?
 
 *2026-12-08 14:48*
 
@@ -378,7 +378,7 @@ The small eastern state of Saxony-Anhalt is now making history as the AfD takes 
 
 
 ---
-## Who owns what? Humboldt Forum explores responsibility issues
+### Who owns what? Humboldt Forum explores responsibility issues
 
 *2026-12-08 14:41*
 
@@ -388,7 +388,7 @@ Amid complex restitution debates, Berlin's Humboldt Forum launches reflections o
 
 
 ---
-## Serbia: Muted presidential race after a political earthquake
+### Serbia: Muted presidential race after a political earthquake
 
 *2026-12-08 14:36*
 
@@ -398,7 +398,7 @@ Just weeks after the sweeping change brought by the Student List's victory in th
 
 
 ---
-## Ethiopian athlete, 20, dies with husband named as suspect
+### Ethiopian athlete, 20, dies with husband named as suspect
 
 *2026-12-08 12:10*
 
@@ -408,7 +408,7 @@ Steeplechaser Frehiwot Gesese has died at the age of 20 with her husband a suspe
 
 
 ---
-## Germany's AfD becomes first far-right party to lead a state since WWII
+### Germany's AfD becomes first far-right party to lead a state since WWII
 
 *2026-12-08 12:07*
 
@@ -418,7 +418,7 @@ In the second round of voting, Ulrich Siegmund became Germany's first far-right 
 
 
 ---
-## Who is Ulrich Siegmund, Germany's first AfD premier?
+### Who is Ulrich Siegmund, Germany's first AfD premier?
 
 *2026-12-08 11:35*
 
@@ -428,7 +428,7 @@ Ulrich Siegmund has become the first Alternative for Germany (AfD) politician to
 
 
 ---
-## Soaring prices: Can central banks bring inflation under control?
+### Soaring prices: Can central banks bring inflation under control?
 
 *2026-12-08 10:52*
 
@@ -438,7 +438,7 @@ Inflation in the eurozone and the United States has remained high, forcing the E
 
 
 ---
-## Ukraine updates: Zelenskyy, Finnish PM host civil defense summit
+### Ukraine updates: Zelenskyy, Finnish PM host civil defense summit
 
 *2026-12-08 09:14*
 
@@ -448,7 +448,7 @@ Zelenskyy and Finnish PM Petteri Orpo hosted a civil defense summit in Helsinki 
 
 
 ---
-## UK youth social media ban set to start in May
+### UK youth social media ban set to start in May
 
 *2026-12-08 08:04*
 
@@ -458,7 +458,7 @@ Under 16-year-olds in the UK will be banned from using several social media plat
 
 
 ---
-## Why Fields Medal winner Peter Scholze refuses to use AI
+### Why Fields Medal winner Peter Scholze refuses to use AI
 
 *2026-12-08 07:40*
 
@@ -468,7 +468,7 @@ AI systems are now producing proposed proofs for some of mathematics' hardest pr
 
 
 ---
-## Why music is good for the brain
+### Why music is good for the brain
 
 *2026-12-07 15:49*
 
@@ -478,7 +478,7 @@ The "Notes and Neurons" concert series explores how music can support brain heal
 
 
 ---
-## Roya Karimi: From child bride to top bodybuilder
+### Roya Karimi: From child bride to top bodybuilder
 
 *2026-12-07 15:49*
 
@@ -488,7 +488,7 @@ In Afghanistan, Roya Karimi escaped a forced marriage. In Norway, she's built a 
 
 
 ---
-## Far-right AfD takes aim at how Germany remembers the Holocaust
+### Far-right AfD takes aim at how Germany remembers the Holocaust
 
 *2026-12-07 13:58*
 
@@ -498,7 +498,7 @@ Germany has long sought to remember Nazi-era crimes to avert future atrocities. 
 
 
 ---
-## Germany: 'White Tiger' online abuser gets over 9 years in jail
+### Germany: 'White Tiger' online abuser gets over 9 years in jail
 
 *2026-12-07 10:47*
 
@@ -508,7 +508,7 @@ A German-Iranian man has been convicted of abusing children and young people onl
 
 
 ---
-## Germany news: Merz ally warns against backing far right in state vote
+### Germany news: Merz ally warns against backing far right in state vote
 
 *2026-12-07 08:45*
 
@@ -518,7 +518,7 @@ A top conservative says members of his CDU who vote for a far-right candidate in
 
 
 ---
-## Some scientists have linked tear gas to reproduction issues
+### Some scientists have linked tear gas to reproduction issues
 
 *2026-12-06 16:03*
 
@@ -528,7 +528,7 @@ Cramps, bleeding, even miscarriages: That is what respondents to a French survey
 
 
 ---
-## German car industry lags in international comparison
+### German car industry lags in international comparison
 
 *2026-12-06 11:56*
 
@@ -538,7 +538,7 @@ Key German carmakers turned in losses in the third quarter, while international 
 
 
 ---
-## Less sex, fewer children: How technology is changing our sexuality
+### Less sex, fewer children: How technology is changing our sexuality
 
 *2026-12-06 06:19*
 
@@ -548,7 +548,7 @@ People around the world are having less sex and fewer children. Researchers beli
 
 
 ---
-## Germany is desperately seeking its fighter jet of the future
+### Germany is desperately seeking its fighter jet of the future
 
 *2026-12-06 06:10*
 
@@ -558,7 +558,7 @@ Germany's military needs a new fighter jet. Since plans to develop one with Fran
 
 
 ---
-## Armenia's draft equality law leaves queer citizens skeptical
+### Armenia's draft equality law leaves queer citizens skeptical
 
 *2026-12-05 14:44*
 
@@ -568,7 +568,7 @@ Armenia’s draft equality law includes sexual orientation for the first time. W
 
 
 ---
-## 'Act now' on AI weapons threat, warns UK spy chief
+### 'Act now' on AI weapons threat, warns UK spy chief
 
 *2026-12-05 13:45*
 
@@ -578,7 +578,7 @@ The head of MI6, Blaise Metreweli, told a security forum in Qatar that the world
 
 
 ---
-## AI and economic stagnation reshape employment prospects for youths
+### AI and economic stagnation reshape employment prospects for youths
 
 *2026-12-05 12:11*
 
@@ -588,7 +588,7 @@ As millions of youths struggle to find a foothold in work and education prospect
 
 
 ---
-## The far-right AfD has a pathway to power in Saxony-Anhalt
+### The far-right AfD has a pathway to power in Saxony-Anhalt
 
 *2026-12-05 10:23*
 
@@ -598,7 +598,7 @@ Ulrich Siegmund, of the far-right Alternative for Germany party, is hoping to be
 
 
 ---
-## Germany news: Steinmeier urges Israel to pursue two-state solution
+### Germany news: Steinmeier urges Israel to pursue two-state solution
 
 *2026-12-05 08:31*
 
@@ -608,7 +608,7 @@ Frank-Walter Steinmeier has renewed his call for a two-state solution during a v
 
 
 ---
-## Russia: What really happened at the nuclear research center blast?
+### Russia: What really happened at the nuclear research center blast?
 
 *2026-12-04 23:59*
 
@@ -618,7 +618,7 @@ Russian authorities have given the all-clear after 5 were killed in a fire and e
 
 
 ---
-## Christine Lagarde elected to head WEF in Davos, as ECB stint wraps up
+### Christine Lagarde elected to head WEF in Davos, as ECB stint wraps up
 
 *2026-12-04 20:03*
 
@@ -628,7 +628,7 @@ The World Economic Forum has announced Christine Lagarde as its choice to head t
 
 
 ---
-## Crete: Protests as more and more refugees arrive from Libya
+### Crete: Protests as more and more refugees arrive from Libya
 
 *2026-12-04 18:33*
 
@@ -638,7 +638,7 @@ Crete has increasingly become a hub for migration out of Libya. Politicians and 
 
 
 ---
-## Chess reinvents itself — but at what cost?
+### Chess reinvents itself — but at what cost?
 
 *2026-12-04 13:10*
 
@@ -648,7 +648,7 @@ The 2026 World Chess Championship is held in a Geneva library — but chess has 
 
 
 ---
-## Frozen dreams: Walt Disney myths and the science of cryonics
+### Frozen dreams: Walt Disney myths and the science of cryonics
 
 *2026-12-04 13:00*
 
@@ -658,7 +658,7 @@ Walt Disney was born 125 years ago and died 65 years later. An urban legend clai
 
 
 ---
-## Germany's energy transition boosted by first electricity highway
+### Germany's energy transition boosted by first electricity highway
 
 *2026-12-04 12:43*
 
@@ -668,7 +668,7 @@ To reach its renewable energy goals, Germany needs to transfer green electricity
 
 
 ---
-## Faced with overcrowded prisons, Europe is releasing inmates early
+### Faced with overcrowded prisons, Europe is releasing inmates early
 
 *2026-12-04 09:09*
 
@@ -678,7 +678,7 @@ Overcrowded prisons are forcing countries across Europe to release inmates befor
 
 
 ---
-## AI to create and destroy millions of jobs by 2032, says WEF
+### AI to create and destroy millions of jobs by 2032, says WEF
 
 *2026-12-03 17:16*
 
@@ -688,7 +688,7 @@ The World Economic Forum says employers expect 217 million jobs to be created an
 
 
 ---
-## African leaders push to end reliance on outside money
+### African leaders push to end reliance on outside money
 
 *2026-12-03 16:08*
 
@@ -698,7 +698,7 @@ Ghanaian President John Mahama signed a number of memoranda of understanding to 
 
 
 ---
-## How Monet invites us to slow down and enjoy the moment
+### How Monet invites us to slow down and enjoy the moment
 
 *2026-12-03 14:05*
 
@@ -708,7 +708,7 @@ A century after the death of the "Father of Impressionism," Monet's work still h
 
 
 ---
-## Bitcoin, crypto shares tumble after AI giants' encryption warning
+### Bitcoin, crypto shares tumble after AI giants' encryption warning
 
 *2026-12-03 13:45*
 
@@ -718,7 +718,7 @@ Investors rushed to offload cryptocurrency holdings as trading ramped up on Thur
 
 
 ---
-## Israeli historian and Netanyahu critic Moshe Zimmermann dies at 82
+### Israeli historian and Netanyahu critic Moshe Zimmermann dies at 82
 
 *2026-12-03 13:15*
 
@@ -728,7 +728,7 @@ A leading interpreter of the German-Jewish experience, Zimmermann was also a voc
 
 
 ---
-## Gündogan, Götze and Özil lead push for player voice at FIFA
+### Gündogan, Götze and Özil lead push for player voice at FIFA
 
 *2026-12-03 11:54*
 
@@ -738,7 +738,7 @@ A group of current and former players including Ilkay Gündogan, Mario Götze an
 
 
 ---
-## Stressed? Depressed? Watching a puppy live stream could help
+### Stressed? Depressed? Watching a puppy live stream could help
 
 *2026-12-03 10:52*
 
@@ -748,7 +748,7 @@ Viewers around the world are watching six Finnish puppies grow up live, around t
 
 
 ---
-## Can a SpaceX-Tesla merger help Elon Musk achieve the impossible?
+### Can a SpaceX-Tesla merger help Elon Musk achieve the impossible?
 
 *2026-12-03 10:49*
 
@@ -758,7 +758,7 @@ A plan to merge SpaceX and Tesla is reportedly moving toward a potential year-en
 
 
 ---
-## Women's Bundesliga struggles ahead of World Cup
+### Women's Bundesliga struggles ahead of World Cup
 
 *2026-12-03 08:08*
 
@@ -768,7 +768,7 @@ Six months before the tournament in Brazil, the German women's football authorit
 
 
 ---
-## Syria general, Assad adviser extradited to France on war crime charges
+### Syria general, Assad adviser extradited to France on war crime charges
 
 *2026-12-02 20:23*
 
@@ -778,7 +778,7 @@ Bassam Hassan, a senior Syrian military officer and adviser to former President 
 
 
 ---
-## EU: Far-right ESN party alliance could lose public funding
+### EU: Far-right ESN party alliance could lose public funding
 
 *2026-12-02 19:00*
 
@@ -788,7 +788,7 @@ The ESN alliance, founded by Germany's hard-right AfD party in 2024, has violate
 
 
 ---
-## Russia threatens Munich Olympic bid over hockey ban
+### Russia threatens Munich Olympic bid over hockey ban
 
 *2026-12-02 15:31*
 
@@ -798,7 +798,7 @@ Russia's sports minister has warned that Munich's Olympic bid could be annulled 
 
 
 ---
-## Ford's long history of car production in Germany comes to an end
+### Ford's long history of car production in Germany comes to an end
 
 *2026-12-02 15:17*
 
@@ -808,7 +808,7 @@ US automaker Ford built cars in Cologne for nearly 100 years. By June 2028, that
 
 
 ---
-## What is looksmaxxing? Risks, bonesmashing and warning signs
+### What is looksmaxxing? Risks, bonesmashing and warning signs
 
 *2026-12-02 12:59*
 
@@ -818,7 +818,7 @@ Looksmaxxing starts with skin care and the gym. For some young men, it ends with
 
 
 ---
-## Germany's plans for Rwanda deportations face criticism
+### Germany's plans for Rwanda deportations face criticism
 
 *2026-12-02 12:49*
 
@@ -828,7 +828,7 @@ It's only a pilot project, but Germany's plan to send asylum-seekers to deportat
 
 
 ---
-## A lesson for Netflix: Why ancient statues have small penises
+### A lesson for Netflix: Why ancient statues have small penises
 
 *2026-12-02 12:28*
 
@@ -838,7 +838,7 @@ Netflix has been slapped with a huge fine for a joke about the short penis of Mi
 
 
 ---
-## Azerbaijan between Ukraine and Russia: a risky balancing act?
+### Azerbaijan between Ukraine and Russia: a risky balancing act?
 
 *2026-12-02 08:23*
 
@@ -848,7 +848,7 @@ Azerbaijan is expanding cooperation with Kyiv while maintaining close ties with 
 
 
 ---
-## NBA's €10-billion European bet — will it pay off?
+### NBA's €10-billion European bet — will it pay off?
 
 *2026-12-02 07:41*
 
@@ -858,7 +858,7 @@ The NBA is pushing a €10-billion plan to aid development of a European league 
 
 
 ---
-## Warren Buffett: Oracle of Omaha dies
+### Warren Buffett: Oracle of Omaha dies
 
 *2026-12-02 00:26*
 
@@ -868,7 +868,7 @@ US business magnate Warren Buffett was one of the world's most successful invest
 
 
 ---
-## Germany: Ford to end Cologne vehicle production
+### Germany: Ford to end Cologne vehicle production
 
 *2026-12-01 20:44*
 
@@ -878,7 +878,7 @@ About 2,300 jobs in the German city of Cologne would be impacted by the decision
 
 
 ---
-## Oscar winner Michael Caine dies aged 93
+### Oscar winner Michael Caine dies aged 93
 
 *2026-12-01 17:26*
 
@@ -888,7 +888,7 @@ Michael Caine, the British actor who rose to fame in Alfie and The Italian Job, 
 
 
 ---
-## 'Slopaganda' is named the Oxford Word of the Year, reflecting AI disinformation fears and awareness
+### 'Slopaganda' is named the Oxford Word of the Year, reflecting AI disinformation fears and awareness
 
 *2026-12-01 17:04*
 
@@ -898,7 +898,7 @@ Michael Caine, the British actor who rose to fame in Alfie and The Italian Job, 
 
 
 ---
-## Germany's small parties BSW, FDP open door to far-right AfD
+### Germany's small parties BSW, FDP open door to far-right AfD
 
 *2026-12-01 15:57*
 
@@ -908,7 +908,7 @@ Two small political parties, the BSW and the FDP, have decided to consider coope
 
 
 ---
-## Germany charges 2 with spying on drone executive for Russia, preparing for assassination
+### Germany charges 2 with spying on drone executive for Russia, preparing for assassination
 
 *2026-12-01 13:50*
 
@@ -918,7 +918,7 @@ Germany's Federal Prosecutor's Office has announced a case against two people ar
 
 
 ---
-## Greece-Cyprus-Israel power cable faces political and financial hurdles
+### Greece-Cyprus-Israel power cable faces political and financial hurdles
 
 *2026-12-01 12:46*
 
@@ -928,7 +928,7 @@ An electricity interconnector between Greece, Cyprus and Israel promises greater
 
 
 ---
-## US green energy booms, defying Trump rollbacks
+### US green energy booms, defying Trump rollbacks
 
 *2026-12-01 10:41*
 
@@ -938,7 +938,7 @@ Despite the Trump administration's efforts to wind back solar and wind energy, a
 
 
 ---
-## Germany news: Majority opposes ban on selling sex
+### Germany news: Majority opposes ban on selling sex
 
 *2026-12-01 10:07*
 
@@ -948,7 +948,7 @@ Amid debate on prostitution law reform, a poll shows most oppose the Nordic mode
 
 
 ---
-## Chess: World championship challenger Sindarov wins back-to-back games, takes pole position versus Gukesh
+### Chess: World championship challenger Sindarov wins back-to-back games, takes pole position versus Gukesh
 
 *2026-11-30 18:29*
 
@@ -958,7 +958,7 @@ Uzbekistan's Javokhir Sindarov has struck a pair of hammer blows on consecutive 
 
 
 ---
-## Ulay: From art heist to performance art
+### Ulay: From art heist to performance art
 
 *2026-11-30 15:57*
 
@@ -968,7 +968,7 @@ From painting theft to overt nudity with Marina Abramović, the late performance
 
 
 ---
-## Germany's new heavyweight boxing champion wants recognition at home
+### Germany's new heavyweight boxing champion wants recognition at home
 
 *2026-11-30 15:12*
 
@@ -978,7 +978,7 @@ Kabayel won his World Heavyweight Championship bout, following in the footsteps 
 
 
 ---
-## Baby boomers hit retirement age, and Germany's pension system is running out of workers to fund it
+### Baby boomers hit retirement age, and Germany's pension system is running out of workers to fund it
 
 *2026-11-30 14:40*
 
@@ -988,7 +988,7 @@ Millions of baby boomers are retiring while fewer and fewer workers are replacin
 
 
 ---
-## Poland's amber industry faces fight for survival after EU sanctions cut off Russian supplies
+### Poland's amber industry faces fight for survival after EU sanctions cut off Russian supplies
 
 *2026-11-30 12:35*
 

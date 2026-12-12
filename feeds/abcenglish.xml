@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-12T10:25:50+00:00</updated>
+  <updated>2026-12-12T10:40:18+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,18 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-12/australia-new-zealand-first-test-day-four-quick-hits/107489902</id>
+    <title>Quick hits: Injury added to insult for Rocc, Cummins notches unwanted first</title>
+    <updated>2026-12-12T10:40:18+00:00</updated>
+    <author>
+      <name>Henry Hanson</name>
+    </author>
+    <content type="html">&lt;p&gt;Corey Rocchiccioli's rollercoaster debut continues, and Matt Renshaw puts an old adage to the test as Australia battles to an unwanted Cummins-era first. Here are the quick hits from day four of the first Test in Perth.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.abc.net.au/news/2026-12-12/australia-new-zealand-first-test-day-four-quick-hits/107489902"&gt;ABC News English（澳洲廣播公司英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬澳洲廣播公司（ABC）及公眾&lt;br/&gt;ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。&lt;br/&gt;🏛️ 公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
+    <link href="https://www.abc.net.au/news/2026-12-12/australia-new-zealand-first-test-day-four-quick-hits/107489902"/>
+    <summary>Corey Rocchiccioli's rollercoaster debut continues, and Matt Renshaw puts an old adage to the test as Australia battles to an unwanted Cummins-era first. Here are the quick hits from day four of the first Test in Perth.</summary>
+    <published>2026-12-12T10:40:18+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-12/australia-new-zealand-first-test-day-four-analysis/107492888</id>
     <title>An easy-listening Perth Test looks set for a dramatic crescendo</title>
@@ -237,14 +249,14 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-12/live-updates-australia-vs-new-zealand-perth-test-day-four/107492508</id>
-    <title>Clayton helps Australia scrape a lead over New Zealand after tense day four</title>
+    <title>Clayton helps Australia scrape lead over New Zealand after tense day four</title>
     <updated>2026-12-12T01:53:13+00:00</updated>
     <author>
       <name>Chris De Silva, Henry Hanson, and Dean Bilton</name>
     </author>
-    <content type="html">&lt;p&gt;Debutant Jack Clayton reaches 50 late on day four as Australia try to build a lead over New Zealand in Perth.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.abc.net.au/news/2026-12-12/live-updates-australia-vs-new-zealand-perth-test-day-four/107492508"&gt;ABC News English（澳洲廣播公司英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬澳洲廣播公司（ABC）及公眾&lt;br/&gt;ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。&lt;br/&gt;🏛️ 公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;Debutant Jack Clayton helps Australia edge into the lead, but two crucial wickets have put New Zealand into a strong position heading into the final day of the Perth Test.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.abc.net.au/news/2026-12-12/live-updates-australia-vs-new-zealand-perth-test-day-four/107492508"&gt;ABC News English（澳洲廣播公司英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬澳洲廣播公司（ABC）及公眾&lt;br/&gt;ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。&lt;br/&gt;🏛️ 公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
     <link href="https://www.abc.net.au/news/2026-12-12/live-updates-australia-vs-new-zealand-perth-test-day-four/107492508"/>
-    <summary>Debutant Jack Clayton reaches 50 late on day four as Australia try to build a lead over New Zealand in Perth.</summary>
+    <summary>Debutant Jack Clayton helps Australia edge into the lead, but two crucial wickets have put New Zealand into a strong position heading into the final day of the Perth Test.</summary>
     <published>2026-12-12T01:53:13+00:00</published>
   </entry>
   <entry>
@@ -291,17 +303,5 @@
     <link href="https://www.abc.net.au/news/2026-12-12/papua-forgotten-independence-war-on-australia-doorstep/107484492"/>
     <summary>Tensions have simmered for decades in the Indonesian territory of Papua, but a recent escalation in violence has left 60 dead and thousands displaced.</summary>
     <published>2026-12-12T00:13:02+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-12/crocodile-attack-survivor-speaks-out-northern-western-australia/107446734</id>
-    <title>Crocodile attack survivor calls for controlled culling as population 'explodes'</title>
-    <updated>2026-12-11T23:43:38+00:00</updated>
-    <author>
-      <name>Rachel Jackson and Natasha Clark</name>
-    </author>
-    <content type="html">&lt;p&gt;A fisherman who survived a crocodile attack in the Kimberley says his community is concerned about increased sightings, but the WA government has ruled out a cull.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.abc.net.au/news/2026-12-12/crocodile-attack-survivor-speaks-out-northern-western-australia/107446734"&gt;ABC News English（澳洲廣播公司英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬澳洲廣播公司（ABC）及公眾&lt;br/&gt;ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。&lt;br/&gt;🏛️ 公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
-    <link href="https://www.abc.net.au/news/2026-12-12/crocodile-attack-survivor-speaks-out-northern-western-australia/107446734"/>
-    <summary>A fisherman who survived a crocodile attack in the Kimberley says his community is concerned about increased sightings, but the WA government has ruled out a cull.</summary>
-    <published>2026-12-11T23:43:38+00:00</published>
   </entry>
 </feed>

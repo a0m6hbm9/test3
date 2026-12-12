@@ -1,4 +1,4 @@
-## 法迪拉：冀砂选投票率突破60% - TVS
+### 法迪拉：冀砂选投票率突破60% - TVS
 
 *2026-12-12 09:02*
 
@@ -32,7 +32,7 @@
 
 
 ---
-## ART打造无障碍设施 兼顾乐龄残障人需求 - TVS
+### ART打造无障碍设施 兼顾乐龄残障人需求 - TVS
 
 *2026-12-11 10:59*
 
@@ -56,7 +56,7 @@
 
 
 ---
-## 智轨列车料明年3或4月启用 - TVS
+### 智轨列车料明年3或4月启用 - TVS
 
 *2026-12-11 10:33*
 
@@ -88,7 +88,7 @@
 
 
 ---
-## 砂选举明投票 柏拉旺105普通票箱全面就绪 - TVS
+### 砂选举明投票 柏拉旺105普通票箱全面就绪 - TVS
 
 *2026-12-11 10:17*
 
@@ -108,7 +108,7 @@
 
 
 ---
-## 冷布斯制氢厂日产5吨氢气 满足智轨与氢能车辆需求 - TVS
+### 冷布斯制氢厂日产5吨氢气 满足智轨与氢能车辆需求 - TVS
 
 *2026-12-11 10:09*
 
@@ -132,9 +132,9 @@
 
 
 ---
-## Ribuan masyarakat Cina hadiri ceramah penutup kempen Abang Johari malam ini - TVS
+### Ribuan masyarakat Cina hadiri ceramah penutup kempen Abang Johari malam ini - TVS
 
-*2026-12-11 14:50*
+*2026-12-11 14:50｜更新：2026-12-11 16:08*
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-11T225012.304.jpg&q=75)
 
@@ -160,7 +160,7 @@ Kehadiran Abang Johari bersama komuniti Cina pada acara berkenaan turut memberi 
 
 
 ---
-## Kerajaan Sarawak sedia ambil alih bekas jalan balak di Limbang, Lawas - TVS
+### Kerajaan Sarawak sedia ambil alih bekas jalan balak di Limbang, Lawas - TVS
 
 *2026-12-11 12:36*
 
@@ -188,7 +188,7 @@ Katanya, komitmen berkenaan selaras dengan aspirasi kerajaan negeri untuk memast
 
 
 ---
-## Warga emas hilang di Saratok belum ditemui, operasi SAR ditamatkan - TVS
+### Warga emas hilang di Saratok belum ditemui, operasi SAR ditamatkan - TVS
 
 *2026-12-11 14:09*
 
@@ -213,3 +213,39 @@ Ahli keluarga bersama penduduk kampung mencari mangsa di sekitar kebun itu, namu
 Operasi membabitkan lima anggota Balai Bomba dan Penyelamat (BBP) Saratok, empat anggota Polis Diraja Malaysia (PDRM), enam anggota Angkatan Pertahanan Awam Malaysia (APM) dan 45 penduduk kampung. – TVS
 
 > 原文出處：[Warga emas hilang di Saratok belum ditemui, operasi SAR ditamatkan - TVS](https://www.tvsarawak.my/2026/12/11/warga-emas-hilang-di-saratok-belum-ditemui-operasi-sar-ditamatkan/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+### John Sikie sasar 75 peratus keluar mengundi di Kakus - TVS
+
+*2026-12-11 11:45｜更新：2026-12-11 15:06*
+
+TATAU, 11 Dis: Calon Gabungan Parti Sarawak (GPS) bagi Dewan Undangan Negeri (DUN) Kakus, Dato Sri John Sikie Tayai menyasarkan kadar keluar mengundi antara 70 hingga 75 peratus pada Pilihan Raya Umum Dewan Undangan Negeri (PRU DUN) Sarawak Ke-13 esok.
+
+Bagaimanapun beliau berkata, kehadiran pengundi muda berusia 18 hingga 22 tahun mungkin sedikit mempengaruhi peratusan berkenaan, memandangkan sebahagian mereka masih menuntut di institusi pendidikan atau baru memulakan pekerjaan.
+
+“Saya bimbang sebahagian pengundi muda mungkin tidak berkesempatan pulang mengundi kerana masih belajar di sekolah, universiti atau baru bekerja.
+
+“Tetapi saya menjangkakan kehadiran pengundi berusia 40 tahun ke atas lebih tinggi dan berharap sasaran 70 hingga 75 peratus dapat dicapai,” katanya.
+
+Beliau berkata demikian ketika ditemui TVS pada Majlis Penutupan Kempen Bersama Calon GPS di Rumah Dickson Pedas, Jalan Sangan, di sini hari ini.
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-11T194252.766.jpg&q=75)
+
+Sementara itu, mengulas perancangan 100 hari pertama sekiranya diberikan mandat semula, John Sikie berkata, beliau akan mengutamakan sesi libat urus bersama ketua rumah panjang, pemimpin masyarakat serta agensi kerajaan bagi merangka hala tuju pembangunan DUN Kakus.
+
+Katanya, pendekatan itu penting untuk memastikan perancangan pembangunan mengambil kira keperluan sebenar penduduk, khususnya di kawasan pedalaman dan penempatan rumah panjang.
+
+“Kita perlu duduk bersama semua ketua masyarakat, ketua kaum dan agensi kerajaan, merancang apa yang perlu dilakukan untuk terus membangunkan DUN Kakus ini,” katanya lagi.
+
+Dengan keluasan melebihi 5,700 kilometer persegi serta menempatkan lebih 400 rumah panjang dan 24,308 pengundi, John Sikie berkata pembangunan menyeluruh di DUN Kakus memerlukan perancangan rapi dan pelaksanaan secara berperingkat.
+
+“Ketika mula-mula menjadi wakil rakyat, memang tiada jalan raya dan bekalan elektrik. Namun, kita laksanakan pembangunan sedikit demi sedikit sehingga banyak perubahan dapat dinikmati penduduk hari ini,” jelas beliau.
+
+Mengimbas rekod politiknya, John Sikie yang juga Menteri di Jabatan Premier Sarawak dan Presiden Parti Rakyat Sarawak (PRS) telah mempertahankan kerusi DUN Kakus sebanyak tujuh penggal berturut-turut sejak 1991.
+
+Pada PRN Sarawak Ke-12 tahun 2021, beliau sekali lagi mengekalkan kerusi berkenaan dengan memperoleh 5,307 undi, menewaskan calon Parti Sarawak Bersatu (PSB), Peter Tuan yang meraih 3,410 undi, sekali gus mencatat majoriti 1,897 undi.
+
+Rekod majoriti tertingginya pula dicatatkan pada PRN 2016 apabila beliau memperoleh 5,211 undi. -TVS
+
+> 原文出處：[John Sikie sasar 75 peratus keluar mengundi di Kakus - TVS](https://www.tvsarawak.my/2026/12/11/john-sikie-sasar-75-peratus-keluar-mengundi-di-kakus/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾

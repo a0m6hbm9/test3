@@ -1,4 +1,4 @@
-## 美國之音粵語廣播節目表
+### 美國之音粵語廣播節目表
 
 *2017-03-30 18:42*
 
@@ -18,7 +18,7 @@
 
 
 ---
-## G7外長聲明涉台措辭不再提 “一個中國” 中方批評干涉內政
+### G7外長聲明涉台措辭不再提 “一個中國” 中方批評干涉內政
 
 *2025-03-15 13:24*
 
@@ -44,15 +44,9 @@ Print Options:
 
 Link has been copied to clipboard
 
-* [主頁](https://www.voacantonese.com/p/9257.html "主頁") * [美國大選2024](https://www.voacantonese.com/us-elections-2024 "美國大選2024") * [港澳](https://www.voacantonese.com/p/7741.html "港澳") * [台灣](https://www.voacantonese.com/p/7952.html "台灣") * [美中關係](https://www.voacantonese.com/p/7740.html "美中關係") * [海外港人](https://www.voacantonese.com/p/7953.html "海外港人") * [新聞自由](https://www.voacantonese.com/PressFreedom "新聞自由") * [揭謊頻道](https://www.voacantonese.com/Factcheck "揭謊頻道") * [美國](https://www.voacantonese.com/p/7951.html "美國") * [中國](https://www.voacantonese.com/China "中國") * [國際](https://www.voacantonese.com/z/2158 "國際") * [經貿](https://www.voacantonese.com/z/2161 "經貿") * 視頻 [每日視頻新聞](https://www.voacantonese.com/z/2071 "每日視頻新聞")[VOA 60秒 (國際)](https://www.voacantonese.com/z/2073 "VOA 60秒 (國際)")[美國專訊](https://www.voacantonese.com/z/2069 "美國專訊")[視頻存檔](https://www.voacantonese.com/z/2068 "視頻存檔")[YouTube頻道](http://youtube.com/voacantonese "YouTube頻道") * 音頻 [時事經緯](https://www.voacantonese.com/z/4065 "時事經緯")[新聞音頻](https://www.voacantonese.com/z/3587 "新聞音頻")[海外港人](https://www.voacantonese.com/z/7716 "海外港人")[港人港心](https://www.voacantonese.com/z/7847 "港人港心")[美國透視](https://www.voacantonese.com/z/7715 "美國透視")[建國史話](https://www.voacantonese.com/z/7149 "建國史話")[廣播節目表](https://www.voacantonese.com/a/cantonese-radio-schedules-2017-03-26-2017-10-28/3789670.html "廣播節目表")
-
-國語
+* 主頁 * 美國大選2024 * 港澳 * 台灣 * 美中關係 * 海外港人 * 新聞自由 * 揭謊頻道 * 美國 * 中國 * 國際 * 經貿 * 視頻 每日視頻新聞 VOA 60秒 (國際) 美國專訊 視頻存檔 YouTube頻道 * 音頻 時事經緯 新聞音頻 海外港人 港人港心 美國透視 建國史話 廣播節目表
 
 關注我們
-
-[](https://www.facebook.com/VOACantonese "Follow us on Facebook")[](https://www.twitter.com/voacantonese "Follow us on X (Twitter)")[](https://www.youtube.com/voacantonese "Follow us on Youtube")[](https://www.instagram.com/voacantonese/ "Follow us on Instagram")
-
-其他語言網站
 
 檢索
 
@@ -60,45 +54,25 @@ Link has been copied to clipboard
 
 ![Image 5: site logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75)
 
-[](https://www.voacantonese.com/z/4065 "Audio")[](https://www.voacantonese.com/z/2068 "Video")[](https://www.voacantonese.com/s "檢索")
-
-[直播](https://www.voacantonese.com/live "直播")
-
 直播
-
-檢索
 
 ![Image 6: site logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75)
 
 ![Image 7: site logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75)
 
-[後退](https://www.voacantonese.com/a/tough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315/8011634.html# "後退")[前進](https://www.voacantonese.com/a/tough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315/8011634.html# "前進")
+後退 前進
 
 突發新聞
-
-國際
 
 * 美國之音
 
 2025年3月15日
 
-[](https://www.voacantonese.com/)
-
 G7外長聲明涉台措辭不再提 “一個中國” 中方批評干涉內政
 
 分享
 
-* Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html&text=G7%e5%a4%96%e9%95%b7%e8%81%b2%e6%98%8e%e6%b6%89%e5%8f%b0%e6%8e%aa%e8%be%ad%e4%b8%8d%e5%86%8d%e6%8f%90+%e2%80%9c%e4%b8%80%e5%80%8b%e4%b8%ad%e5%9c%8b%e2%80%9d+%e4%b8%ad%e6%96%b9%e6%89%b9%e8%a9%95%e5%b9%b2%e6%b6%89%e5%85%a7%e6%94%bf "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html&subject=G7%E5%A4%96%E9%95%B7%E8%81%B2%E6%98%8E%E6%B6%89%E5%8F%B0%E6%8E%AA%E8%BE%AD%E4%B8%8D%E5%86%8D%E6%8F%90%20%E2%80%9C%E4%B8%80%E5%80%8B%E4%B8%AD%E5%9C%8B%E2%80%9D%20%E4%B8%AD%E6%96%B9%E6%89%B9%E8%A9%95%E5%B9%B2%E6%B6%89%E5%85%A7%E6%94%BF "Email")
-
-分享
-
-分享
-
-* Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html&text=G7%e5%a4%96%e9%95%b7%e8%81%b2%e6%98%8e%e6%b6%89%e5%8f%b0%e6%8e%aa%e8%be%ad%e4%b8%8d%e5%86%8d%e6%8f%90+%e2%80%9c%e4%b8%80%e5%80%8b%e4%b8%ad%e5%9c%8b%e2%80%9d+%e4%b8%ad%e6%96%b9%e6%89%b9%e8%a9%95%e5%b9%b2%e6%b6%89%e5%85%a7%e6%94%bf "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html&subject=G7%E5%A4%96%E9%95%B7%E8%81%B2%E6%98%8E%E6%B6%89%E5%8F%B0%E6%8E%AA%E8%BE%AD%E4%B8%8D%E5%86%8D%E6%8F%90%20%E2%80%9C%E4%B8%80%E5%80%8B%E4%B8%AD%E5%9C%8B%E2%80%9D%20%E4%B8%AD%E6%96%B9%E6%89%B9%E8%A9%95%E5%B9%B2%E6%B6%89%E5%85%A7%E6%94%BF "Email")
-
-分享
-
-評論
+* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
 
 ![Image 8: G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0ac2973a-4180-4a3f-bdb7-a87072a16380_w250_r1_s.jpg&q=75)
 
@@ -130,29 +104,9 @@ G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除
 
 (本文部分依據了路透社的報道。)
 
-[](https://www.voacantonese.com/)
-
-G7外長聲明涉台措辭不再提 “一個中國” 中方批評干涉內政
-
-分享
-
-* Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html&text=G7%e5%a4%96%e9%95%b7%e8%81%b2%e6%98%8e%e6%b6%89%e5%8f%b0%e6%8e%aa%e8%be%ad%e4%b8%8d%e5%86%8d%e6%8f%90+%e2%80%9c%e4%b8%80%e5%80%8b%e4%b8%ad%e5%9c%8b%e2%80%9d+%e4%b8%ad%e6%96%b9%e6%89%b9%e8%a9%95%e5%b9%b2%e6%b6%89%e5%85%a7%e6%94%bf "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html&subject=G7%E5%A4%96%E9%95%B7%E8%81%B2%E6%98%8E%E6%B6%89%E5%8F%B0%E6%8E%AA%E8%BE%AD%E4%B8%8D%E5%86%8D%E6%8F%90%20%E2%80%9C%E4%B8%80%E5%80%8B%E4%B8%AD%E5%9C%8B%E2%80%9D%20%E4%B8%AD%E6%96%B9%E6%89%B9%E8%A9%95%E5%B9%B2%E6%B6%89%E5%85%A7%E6%94%BF "Email")
-
-分享
-
-分享
-
-* Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html&text=G7%e5%a4%96%e9%95%b7%e8%81%b2%e6%98%8e%e6%b6%89%e5%8f%b0%e6%8e%aa%e8%be%ad%e4%b8%8d%e5%86%8d%e6%8f%90+%e2%80%9c%e4%b8%80%e5%80%8b%e4%b8%ad%e5%9c%8b%e2%80%9d+%e4%b8%ad%e6%96%b9%e6%89%b9%e8%a9%95%e5%b9%b2%e6%b6%89%e5%85%a7%e6%94%bf "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2ftough-g7-statement-drops-one-china-reference-from-taiwan-language-20250315%2f8011634.html&subject=G7%E5%A4%96%E9%95%B7%E8%81%B2%E6%98%8E%E6%B6%89%E5%8F%B0%E6%8E%AA%E8%BE%AD%E4%B8%8D%E5%86%8D%E6%8F%90%20%E2%80%9C%E4%B8%80%E5%80%8B%E4%B8%AD%E5%9C%8B%E2%80%9D%20%E4%B8%AD%E6%96%B9%E6%89%B9%E8%A9%95%E5%B9%B2%E6%B6%89%E5%85%A7%E6%94%BF "Email")
-
-分享
-
-評論
-
 Follow us
 
-* [Facebook](https://www.facebook.com/VOACantonese "Follow us on Facebook") * [X (Twitter)](https://www.twitter.com/voacantonese "Follow us on X (Twitter)") * [Youtube](https://www.youtube.com/voacantonese "Follow us on Youtube") * [Instagram](https://www.instagram.com/voacantonese/ "Follow us on Instagram")
-
-Follow us
+* Facebook * X (Twitter) * Youtube * Instagram
 
 打印
 
@@ -164,41 +118,37 @@ This item is part of
 
 關閉
 
-關閉
-
-[​](https://www.voacantonese.com/p/8834.html "Continue reading")
-
 * 關注我們
 
-* [](https://www.facebook.com/VOACantonese "Follow us on Facebook") * [](https://www.twitter.com/voacantonese "Follow us on X (Twitter)") * [](https://www.youtube.com/voacantonese "Follow us on Youtube") * [](https://www.instagram.com/voacantonese/ "Follow us on Instagram") * [](https://www.voacantonese.com/rssfeeds "RSS") * [](https://www.voacantonese.com/podcasts "Podcast")
+* * * * * *
 
 * 視頻
 
-* [每日視頻新聞](https://www.voacantonese.com/z/2071 "每日視頻新聞") * [VOA60秒(國際)](https://www.voacantonese.com/z/2073 "VOA60秒(國際)") * [美國專訊](https://www.voacantonese.com/z/2069 "美國專訊")
+* 每日視頻新聞 * VOA60秒(國際) * 美國專訊
 
 * 聯絡我們
 
-* [聯絡我們](https://www.voacantonese.com/p/3887.html "聯絡我們")
+* 聯絡我們
 
 * 音頻
 
-* [粵語新聞(晚上9-10點)](https://www.voacantonese.com/z/4065 "粵語新聞(晚上9-10點)") * [粵語新聞(晚上10-11點)](https://www.voacantonese.com/z/4066 "粵語新聞(晚上10-11點)") * [新聞音頻存檔](https://www.voacantonese.com/z/3587 "新聞音頻存檔") * [粵語節目簡介](https://www.voacantonese.com/p/3895.html "粵語節目簡介") * [粵語廣播節目及頻率表](https://www.voacantonese.com/p/3883.html "粵語廣播節目及頻率表") * [播客](http://m.voacantonese.com/rss.html?tab=Podcast "播客")
+* 粵語新聞(晚上9-10點) * 粵語新聞(晚上10-11點) * 新聞音頻存檔 * 粵語節目簡介 * 粵語廣播節目及頻率表 * 播客
 
 * 新聞報導
 
-* [美國](https://www.voacantonese.com/z/2165 "美國") * [中國](https://www.voacantonese.com/z/2157 "中國") * [港澳](https://www.voacantonese.com/p/7741.html "港澳") * [台灣](https://www.voacantonese.com/z/2166 "台灣") * [國際](https://www.voacantonese.com/z/2158 "國際") * [經貿](https://www.voacantonese.com/z/2161 "經貿")
+* 美國 * 中國 * 港澳 * 台灣 * 國際 * 經貿
 
 * 聚合新聞
 
-* [聚合新聞](http://m.voacantonese.com/rss.html?tab=Rss "聚合新聞")
+* 聚合新聞
 
 * 關於我們
 
-* [節目簡介](https://www.voacantonese.com/p/3895.html "節目簡介") * [聯繫我們](https://www.voacantonese.com/p/3887.html "聯繫我們") * [隱私聲明](https://www.voacantonese.com/p/3889.html "隱私聲明") * [評論規則](https://www.voacantonese.com/p/4330.html "評論規則")
+* 節目簡介 * 聯繫我們 * 隱私聲明 * 評論規則
 
 * 其他信息
 
-* [關於美國之音](https://www.voacantonese.com/p/7104.html "關於美國之音") * [美國全球媒體總署](https://www.usagm.gov/ "美國全球媒體總署") * [美國之音手機應用程序](https://www.voacantonese.com/p/3912.html "美國之音手機應用程序") * [上網辦法](https://www.voacantonese.com/p/3914.html "上網辦法") * [技術解難](https://www.voacantonese.com/p/5854.html "技術解難") * [社論](https://editorials.voa.gov/p/7453.html "社論") * [美國之音中文網](https://www.voachinese.com/ "美國之音中文網") * [美國之音藏語網](https://www.voatibetan.com/ "美國之音藏語網") * [自由亞洲](http://www.rfa.org/cantonese/ "自由亞洲") * [VOA English](https://www.voanews.com/ "VOA English") * [Accessibility](https://www.voanews.com/section-508 "Accessibility") * [VOA Student Union](https://www.facebook.com/voastudentu/ "VOA Student Union")
+* 關於美國之音 * 美國全球媒體總署 * 美國之音手機應用程序 * 上網辦法 * 技術解難 * 社論 * 美國之音中文網 * 美國之音藏語網 * 自由亞洲 * VOA English * Accessibility * VOA Student Union
 
 XS
 
@@ -212,7 +162,7 @@ LG
 
 
 ---
-## 參議院通過臨時支出法案 避免政府停擺
+### 參議院通過臨時支出法案 避免政府停擺
 
 *2025-03-15 11:57*
 
@@ -256,7 +206,7 @@ This item is part of
 
 
 ---
-## 中國官員試圖限制社交媒體和手機上網時間
+### 中國官員試圖限制社交媒體和手機上網時間
 
 *2025-03-15 12:35*
 
@@ -314,7 +264,7 @@ This item is part of
 
 
 ---
-## 為維護國家安全 特朗普政府考慮對40多國實施簽證禁限制措施
+### 為維護國家安全 特朗普政府考慮對40多國實施簽證禁限制措施
 
 *2025-03-15 13:34*
 
@@ -340,15 +290,9 @@ Print Options:
 
 Link has been copied to clipboard
 
-* [主頁](https://www.voacantonese.com/p/9257.html "主頁") * [美國大選2024](https://www.voacantonese.com/us-elections-2024 "美國大選2024") * [港澳](https://www.voacantonese.com/p/7741.html "港澳") * [台灣](https://www.voacantonese.com/p/7952.html "台灣") * [美中關係](https://www.voacantonese.com/p/7740.html "美中關係") * [海外港人](https://www.voacantonese.com/p/7953.html "海外港人") * [新聞自由](https://www.voacantonese.com/PressFreedom "新聞自由") * [揭謊頻道](https://www.voacantonese.com/Factcheck "揭謊頻道") * [美國](https://www.voacantonese.com/p/7951.html "美國") * [中國](https://www.voacantonese.com/China "中國") * [國際](https://www.voacantonese.com/z/2158 "國際") * [經貿](https://www.voacantonese.com/z/2161 "經貿") * 視頻 [每日視頻新聞](https://www.voacantonese.com/z/2071 "每日視頻新聞")[VOA 60秒 (國際)](https://www.voacantonese.com/z/2073 "VOA 60秒 (國際)")[美國專訊](https://www.voacantonese.com/z/2069 "美國專訊")[視頻存檔](https://www.voacantonese.com/z/2068 "視頻存檔")[YouTube頻道](http://youtube.com/voacantonese "YouTube頻道") * 音頻 [時事經緯](https://www.voacantonese.com/z/4065 "時事經緯")[新聞音頻](https://www.voacantonese.com/z/3587 "新聞音頻")[海外港人](https://www.voacantonese.com/z/7716 "海外港人")[港人港心](https://www.voacantonese.com/z/7847 "港人港心")[美國透視](https://www.voacantonese.com/z/7715 "美國透視")[建國史話](https://www.voacantonese.com/z/7149 "建國史話")[廣播節目表](https://www.voacantonese.com/a/cantonese-radio-schedules-2017-03-26-2017-10-28/3789670.html "廣播節目表")
-
-國語
+* 主頁 * 美國大選2024 * 港澳 * 台灣 * 美中關係 * 海外港人 * 新聞自由 * 揭謊頻道 * 美國 * 中國 * 國際 * 經貿 * 視頻 每日視頻新聞 VOA 60秒 (國際) 美國專訊 視頻存檔 YouTube頻道 * 音頻 時事經緯 新聞音頻 海外港人 港人港心 美國透視 建國史話 廣播節目表
 
 關注我們
-
-[](https://www.facebook.com/VOACantonese "Follow us on Facebook")[](https://www.twitter.com/voacantonese "Follow us on X (Twitter)")[](https://www.youtube.com/voacantonese "Follow us on Youtube")[](https://www.instagram.com/voacantonese/ "Follow us on Instagram")
-
-其他語言網站
 
 檢索
 
@@ -356,45 +300,25 @@ Link has been copied to clipboard
 
 ![Image 5: site logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75)
 
-[](https://www.voacantonese.com/z/4065 "Audio")[](https://www.voacantonese.com/z/2068 "Video")[](https://www.voacantonese.com/s "檢索")
-
-[直播](https://www.voacantonese.com/live "直播")
-
 直播
-
-檢索
 
 ![Image 6: site logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75)
 
 ![Image 7: site logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75)
 
-[](https://www.voacantonese.com/)
-
 為維護國家安全 特朗普政府考慮對40多國實施簽證禁限制措施
 
 分享
 
-* Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html&text=%e7%82%ba%e7%b6%ad%e8%ad%b7%e5%9c%8b%e5%ae%b6%e5%ae%89%e5%85%a8+%e7%89%b9%e6%9c%97%e6%99%ae%e6%94%bf%e5%ba%9c%e8%80%83%e6%85%ae%e5%b0%8d40%e5%a4%9a%e5%9c%8b%e5%af%a6%e6%96%bd%e7%b0%bd%e8%ad%89%e7%a6%81%e9%99%90%e5%88%b6%e6%8e%aa%e6%96%bd "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html&subject=%E7%82%BA%E7%B6%AD%E8%AD%B7%E5%9C%8B%E5%AE%B6%E5%AE%89%E5%85%A8%20%E7%89%B9%E6%9C%97%E6%99%AE%E6%94%BF%E5%BA%9C%E8%80%83%E6%85%AE%E5%B0%8D40%E5%A4%9A%E5%9C%8B%E5%AF%A6%E6%96%BD%E7%B0%BD%E8%AD%89%E7%A6%81%E9%99%90%E5%88%B6%E6%8E%AA%E6%96%BD "Email")
+* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
 
-分享
-
-[後退](https://www.voacantonese.com/a/trump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525/8011639.html# "後退")[前進](https://www.voacantonese.com/a/trump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525/8011639.html# "前進")
+後退 前進
 
 突發新聞
-
-美國
 
 * 美國之音
 
 2025年3月15日
-
-分享
-
-* Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html&text=%e7%82%ba%e7%b6%ad%e8%ad%b7%e5%9c%8b%e5%ae%b6%e5%ae%89%e5%85%a8+%e7%89%b9%e6%9c%97%e6%99%ae%e6%94%bf%e5%ba%9c%e8%80%83%e6%85%ae%e5%b0%8d40%e5%a4%9a%e5%9c%8b%e5%af%a6%e6%96%bd%e7%b0%bd%e8%ad%89%e7%a6%81%e9%99%90%e5%88%b6%e6%8e%aa%e6%96%bd "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html&subject=%E7%82%BA%E7%B6%AD%E8%AD%B7%E5%9C%8B%E5%AE%B6%E5%AE%89%E5%85%A8%20%E7%89%B9%E6%9C%97%E6%99%AE%E6%94%BF%E5%BA%9C%E8%80%83%E6%85%AE%E5%B0%8D40%E5%A4%9A%E5%9C%8B%E5%AF%A6%E6%96%BD%E7%B0%BD%E8%AD%89%E7%A6%81%E9%99%90%E5%88%B6%E6%8E%AA%E6%96%BD "Email")
-
-分享
-
-評論
 
 ![Image 8: 美國國務院(資料圖片)](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F597CAD29-E1CA-4855-B805-69E437D28B51_w1023_r1_s.jpg&q=75)
 
@@ -432,29 +356,9 @@ Link has been copied to clipboard
 
 路透社曾聯絡美國國務院，尋求對此事的評論，但是沒有收到立即的回應。
 
-[](https://www.voacantonese.com/)
-
-為維護國家安全 特朗普政府考慮對40多國實施簽證禁限制措施
-
-分享
-
-* Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html&text=%e7%82%ba%e7%b6%ad%e8%ad%b7%e5%9c%8b%e5%ae%b6%e5%ae%89%e5%85%a8+%e7%89%b9%e6%9c%97%e6%99%ae%e6%94%bf%e5%ba%9c%e8%80%83%e6%85%ae%e5%b0%8d40%e5%a4%9a%e5%9c%8b%e5%af%a6%e6%96%bd%e7%b0%bd%e8%ad%89%e7%a6%81%e9%99%90%e5%88%b6%e6%8e%aa%e6%96%bd "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html&subject=%E7%82%BA%E7%B6%AD%E8%AD%B7%E5%9C%8B%E5%AE%B6%E5%AE%89%E5%85%A8%20%E7%89%B9%E6%9C%97%E6%99%AE%E6%94%BF%E5%BA%9C%E8%80%83%E6%85%AE%E5%B0%8D40%E5%A4%9A%E5%9C%8B%E5%AF%A6%E6%96%BD%E7%B0%BD%E8%AD%89%E7%A6%81%E9%99%90%E5%88%B6%E6%8E%AA%E6%96%BD "Email")
-
-分享
-
-分享
-
-* Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html&text=%e7%82%ba%e7%b6%ad%e8%ad%b7%e5%9c%8b%e5%ae%b6%e5%ae%89%e5%85%a8+%e7%89%b9%e6%9c%97%e6%99%ae%e6%94%bf%e5%ba%9c%e8%80%83%e6%85%ae%e5%b0%8d40%e5%a4%9a%e5%9c%8b%e5%af%a6%e6%96%bd%e7%b0%bd%e8%ad%89%e7%a6%81%e9%99%90%e5%88%b6%e6%8e%aa%e6%96%bd "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2ftrump-administration-weighs-travel-ban-on-dozens-of-countries-memo-says--31525%2f8011639.html&subject=%E7%82%BA%E7%B6%AD%E8%AD%B7%E5%9C%8B%E5%AE%B6%E5%AE%89%E5%85%A8%20%E7%89%B9%E6%9C%97%E6%99%AE%E6%94%BF%E5%BA%9C%E8%80%83%E6%85%AE%E5%B0%8D40%E5%A4%9A%E5%9C%8B%E5%AF%A6%E6%96%BD%E7%B0%BD%E8%AD%89%E7%A6%81%E9%99%90%E5%88%B6%E6%8E%AA%E6%96%BD "Email")
-
-分享
-
-評論
-
 Follow us
 
-* [Facebook](https://www.facebook.com/VOACantonese "Follow us on Facebook") * [X (Twitter)](https://www.twitter.com/voacantonese "Follow us on X (Twitter)") * [Youtube](https://www.youtube.com/voacantonese "Follow us on Youtube") * [Instagram](https://www.instagram.com/voacantonese/ "Follow us on Instagram")
-
-Follow us
+* Facebook * X (Twitter) * Youtube * Instagram
 
 打印
 
@@ -466,41 +370,37 @@ This item is part of
 
 關閉
 
-關閉
-
-[​](https://www.voacantonese.com/p/8834.html "Continue reading")
-
 * 關注我們
 
-* [](https://www.facebook.com/VOACantonese "Follow us on Facebook") * [](https://www.twitter.com/voacantonese "Follow us on X (Twitter)") * [](https://www.youtube.com/voacantonese "Follow us on Youtube") * [](https://www.instagram.com/voacantonese/ "Follow us on Instagram") * [](https://www.voacantonese.com/rssfeeds "RSS") * [](https://www.voacantonese.com/podcasts "Podcast")
+* * * * * *
 
 * 視頻
 
-* [每日視頻新聞](https://www.voacantonese.com/z/2071 "每日視頻新聞") * [VOA60秒(國際)](https://www.voacantonese.com/z/2073 "VOA60秒(國際)") * [美國專訊](https://www.voacantonese.com/z/2069 "美國專訊")
+* 每日視頻新聞 * VOA60秒(國際) * 美國專訊
 
 * 聯絡我們
 
-* [聯絡我們](https://www.voacantonese.com/p/3887.html "聯絡我們")
+* 聯絡我們
 
 * 音頻
 
-* [粵語新聞(晚上9-10點)](https://www.voacantonese.com/z/4065 "粵語新聞(晚上9-10點)") * [粵語新聞(晚上10-11點)](https://www.voacantonese.com/z/4066 "粵語新聞(晚上10-11點)") * [新聞音頻存檔](https://www.voacantonese.com/z/3587 "新聞音頻存檔") * [粵語節目簡介](https://www.voacantonese.com/p/3895.html "粵語節目簡介") * [粵語廣播節目及頻率表](https://www.voacantonese.com/p/3883.html "粵語廣播節目及頻率表") * [播客](http://m.voacantonese.com/rss.html?tab=Podcast "播客")
+* 粵語新聞(晚上9-10點) * 粵語新聞(晚上10-11點) * 新聞音頻存檔 * 粵語節目簡介 * 粵語廣播節目及頻率表 * 播客
 
 * 新聞報導
 
-* [美國](https://www.voacantonese.com/z/2165 "美國") * [中國](https://www.voacantonese.com/z/2157 "中國") * [港澳](https://www.voacantonese.com/p/7741.html "港澳") * [台灣](https://www.voacantonese.com/z/2166 "台灣") * [國際](https://www.voacantonese.com/z/2158 "國際") * [經貿](https://www.voacantonese.com/z/2161 "經貿")
+* 美國 * 中國 * 港澳 * 台灣 * 國際 * 經貿
 
 * 聚合新聞
 
-* [聚合新聞](http://m.voacantonese.com/rss.html?tab=Rss "聚合新聞")
+* 聚合新聞
 
 * 關於我們
 
-* [節目簡介](https://www.voacantonese.com/p/3895.html "節目簡介") * [聯繫我們](https://www.voacantonese.com/p/3887.html "聯繫我們") * [隱私聲明](https://www.voacantonese.com/p/3889.html "隱私聲明") * [評論規則](https://www.voacantonese.com/p/4330.html "評論規則")
+* 節目簡介 * 聯繫我們 * 隱私聲明 * 評論規則
 
 * 其他信息
 
-* [關於美國之音](https://www.voacantonese.com/p/7104.html "關於美國之音") * [美國全球媒體總署](https://www.usagm.gov/ "美國全球媒體總署") * [美國之音手機應用程序](https://www.voacantonese.com/p/3912.html "美國之音手機應用程序") * [上網辦法](https://www.voacantonese.com/p/3914.html "上網辦法") * [技術解難](https://www.voacantonese.com/p/5854.html "技術解難") * [社論](https://editorials.voa.gov/p/7453.html "社論") * [美國之音中文網](https://www.voachinese.com/ "美國之音中文網") * [美國之音藏語網](https://www.voatibetan.com/ "美國之音藏語網") * [自由亞洲](http://www.rfa.org/cantonese/ "自由亞洲") * [VOA English](https://www.voanews.com/ "VOA English") * [Accessibility](https://www.voanews.com/section-508 "Accessibility") * [VOA Student Union](https://www.facebook.com/voastudentu/ "VOA Student Union")
+* 關於美國之音 * 美國全球媒體總署 * 美國之音手機應用程序 * 上網辦法 * 技術解難 * 社論 * 美國之音中文網 * 美國之音藏語網 * 自由亞洲 * VOA English * Accessibility * VOA Student Union
 
 XS
 
@@ -514,7 +414,7 @@ LG
 
 
 ---
-## 眾院共和黨人提案 推動禁中國公民獲學生簽證
+### 眾院共和黨人提案 推動禁中國公民獲學生簽證
 
 *2025-03-15 12:04*
 
@@ -560,7 +460,7 @@ This item is part of
 
 
 ---
-## 路透：美國在台協會政治組長獲任命駐北京大使館臨時代辦
+### 路透：美國在台協會政治組長獲任命駐北京大使館臨時代辦
 
 *2025-03-15 13:10*
 
@@ -586,15 +486,9 @@ Print Options:
 
 Link has been copied to clipboard
 
-* [主頁](https://www.voacantonese.com/p/9257.html "主頁") * [美國大選2024](https://www.voacantonese.com/us-elections-2024 "美國大選2024") * [港澳](https://www.voacantonese.com/p/7741.html "港澳") * [台灣](https://www.voacantonese.com/p/7952.html "台灣") * [美中關係](https://www.voacantonese.com/p/7740.html "美中關係") * [海外港人](https://www.voacantonese.com/p/7953.html "海外港人") * [新聞自由](https://www.voacantonese.com/PressFreedom "新聞自由") * [揭謊頻道](https://www.voacantonese.com/Factcheck "揭謊頻道") * [美國](https://www.voacantonese.com/p/7951.html "美國") * [中國](https://www.voacantonese.com/China "中國") * [國際](https://www.voacantonese.com/z/2158 "國際") * [經貿](https://www.voacantonese.com/z/2161 "經貿") * 視頻 [每日視頻新聞](https://www.voacantonese.com/z/2071 "每日視頻新聞")[VOA 60秒 (國際)](https://www.voacantonese.com/z/2073 "VOA 60秒 (國際)")[美國專訊](https://www.voacantonese.com/z/2069 "美國專訊")[視頻存檔](https://www.voacantonese.com/z/2068 "視頻存檔")[YouTube頻道](http://youtube.com/voacantonese "YouTube頻道") * 音頻 [時事經緯](https://www.voacantonese.com/z/4065 "時事經緯")[新聞音頻](https://www.voacantonese.com/z/3587 "新聞音頻")[海外港人](https://www.voacantonese.com/z/7716 "海外港人")[港人港心](https://www.voacantonese.com/z/7847 "港人港心")[美國透視](https://www.voacantonese.com/z/7715 "美國透視")[建國史話](https://www.voacantonese.com/z/7149 "建國史話")[廣播節目表](https://www.voacantonese.com/a/cantonese-radio-schedules-2017-03-26-2017-10-28/3789670.html "廣播節目表")
-
-國語
+* 主頁 * 美國大選2024 * 港澳 * 台灣 * 美中關係 * 海外港人 * 新聞自由 * 揭謊頻道 * 美國 * 中國 * 國際 * 經貿 * 視頻 每日視頻新聞 VOA 60秒 (國際) 美國專訊 視頻存檔 YouTube頻道 * 音頻 時事經緯 新聞音頻 海外港人 港人港心 美國透視 建國史話 廣播節目表
 
 關注我們
-
-[](https://www.facebook.com/VOACantonese "Follow us on Facebook")[](https://www.twitter.com/voacantonese "Follow us on X (Twitter)")[](https://www.youtube.com/voacantonese "Follow us on Youtube")[](https://www.instagram.com/voacantonese/ "Follow us on Instagram")
-
-其他語言網站
 
 檢索
 
@@ -602,45 +496,25 @@ Link has been copied to clipboard
 
 ![Image 5: site logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75)
 
-[](https://www.voacantonese.com/z/4065 "Audio")[](https://www.voacantonese.com/z/2068 "Video")[](https://www.voacantonese.com/s "檢索")
-
-[直播](https://www.voacantonese.com/live "直播")
-
 直播
-
-檢索
 
 ![Image 6: site logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75)
 
 ![Image 7: site logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75)
 
-[](https://www.voacantonese.com/)
-
 路透：美國在台協會政治組長獲任命駐北京大使館臨時代辦
 
 分享
 
-* Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html&text=%e8%b7%af%e9%80%8f%ef%bc%9a%e7%be%8e%e5%9c%8b%e5%9c%a8%e5%8f%b0%e5%8d%94%e6%9c%83%e6%94%bf%e6%b2%bb%e7%b5%84%e9%95%b7%e7%8d%b2%e4%bb%bb%e5%91%bd%e9%a7%90%e5%8c%97%e4%ba%ac%e5%a4%a7%e4%bd%bf%e9%a4%a8%e8%87%a8%e6%99%82%e4%bb%a3%e8%be%a6 "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html&subject=%E8%B7%AF%E9%80%8F%EF%BC%9A%E7%BE%8E%E5%9C%8B%E5%9C%A8%E5%8F%B0%E5%8D%94%E6%9C%83%E6%94%BF%E6%B2%BB%E7%B5%84%E9%95%B7%E7%8D%B2%E4%BB%BB%E5%91%BD%E9%A7%90%E5%8C%97%E4%BA%AC%E5%A4%A7%E4%BD%BF%E9%A4%A8%E8%87%A8%E6%99%82%E4%BB%A3%E8%BE%A6 "Email")
+* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
 
-分享
-
-[後退](https://www.voacantonese.com/a/us-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315/8011627.html# "後退")[前進](https://www.voacantonese.com/a/us-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315/8011627.html# "前進")
+後退 前進
 
 突發新聞
-
-美國
 
 * 美國之音
 
 2025年3月15日
-
-分享
-
-* Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html&text=%e8%b7%af%e9%80%8f%ef%bc%9a%e7%be%8e%e5%9c%8b%e5%9c%a8%e5%8f%b0%e5%8d%94%e6%9c%83%e6%94%bf%e6%b2%bb%e7%b5%84%e9%95%b7%e7%8d%b2%e4%bb%bb%e5%91%bd%e9%a7%90%e5%8c%97%e4%ba%ac%e5%a4%a7%e4%bd%bf%e9%a4%a8%e8%87%a8%e6%99%82%e4%bb%a3%e8%be%a6 "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html&subject=%E8%B7%AF%E9%80%8F%EF%BC%9A%E7%BE%8E%E5%9C%8B%E5%9C%A8%E5%8F%B0%E5%8D%94%E6%9C%83%E6%94%BF%E6%B2%BB%E7%B5%84%E9%95%B7%E7%8D%B2%E4%BB%BB%E5%91%BD%E9%A7%90%E5%8C%97%E4%BA%AC%E5%A4%A7%E4%BD%BF%E9%A4%A8%E8%87%A8%E6%99%82%E4%BB%A3%E8%BE%A6 "Email")
-
-分享
-
-評論
 
 ![Image 8: 武安妮(Anny Vu)](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fba90d11b-6543-4af9-10c4-08dd5c8d307c_cx0_cy30_cw97_w1023_r1_s.jpg&q=75)
 
@@ -666,29 +540,9 @@ AIT官網上已經移除了武安妮的個人簡歷頁面；至截稿前AIT未�
 
 特朗普在他的社交媒體真相社交上發帖說：“作為財富500強的首席執行官，戴維擁有40年的國際商業生涯，並曾在美國參議院任職，他帶來寶貴的專業知識，以幫助我們建立與中國的關系。他將在實施我的戰略以維護該地區的和平以及與中國領導人建立富有成效的工作關系方面發揮重要作用。”
 
-[](https://www.voacantonese.com/)
-
-路透：美國在台協會政治組長獲任命駐北京大使館臨時代辦
-
-分享
-
-* Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html&text=%e8%b7%af%e9%80%8f%ef%bc%9a%e7%be%8e%e5%9c%8b%e5%9c%a8%e5%8f%b0%e5%8d%94%e6%9c%83%e6%94%bf%e6%b2%bb%e7%b5%84%e9%95%b7%e7%8d%b2%e4%bb%bb%e5%91%bd%e9%a7%90%e5%8c%97%e4%ba%ac%e5%a4%a7%e4%bd%bf%e9%a4%a8%e8%87%a8%e6%99%82%e4%bb%a3%e8%be%a6 "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html&subject=%E8%B7%AF%E9%80%8F%EF%BC%9A%E7%BE%8E%E5%9C%8B%E5%9C%A8%E5%8F%B0%E5%8D%94%E6%9C%83%E6%94%BF%E6%B2%BB%E7%B5%84%E9%95%B7%E7%8D%B2%E4%BB%BB%E5%91%BD%E9%A7%90%E5%8C%97%E4%BA%AC%E5%A4%A7%E4%BD%BF%E9%A4%A8%E8%87%A8%E6%99%82%E4%BB%A3%E8%BE%A6 "Email")
-
-分享
-
-分享
-
-* Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html&text=%e8%b7%af%e9%80%8f%ef%bc%9a%e7%be%8e%e5%9c%8b%e5%9c%a8%e5%8f%b0%e5%8d%94%e6%9c%83%e6%94%bf%e6%b2%bb%e7%b5%84%e9%95%b7%e7%8d%b2%e4%bb%bb%e5%91%bd%e9%a7%90%e5%8c%97%e4%ba%ac%e5%a4%a7%e4%bd%bf%e9%a4%a8%e8%87%a8%e6%99%82%e4%bb%a3%e8%be%a6 "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2fus-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315%2f8011627.html&subject=%E8%B7%AF%E9%80%8F%EF%BC%9A%E7%BE%8E%E5%9C%8B%E5%9C%A8%E5%8F%B0%E5%8D%94%E6%9C%83%E6%94%BF%E6%B2%BB%E7%B5%84%E9%95%B7%E7%8D%B2%E4%BB%BB%E5%91%BD%E9%A7%90%E5%8C%97%E4%BA%AC%E5%A4%A7%E4%BD%BF%E9%A4%A8%E8%87%A8%E6%99%82%E4%BB%A3%E8%BE%A6 "Email")
-
-分享
-
-評論
-
 Follow us
 
-* [Facebook](https://www.facebook.com/VOACantonese "Follow us on Facebook") * [X (Twitter)](https://www.twitter.com/voacantonese "Follow us on X (Twitter)") * [Youtube](https://www.youtube.com/voacantonese "Follow us on Youtube") * [Instagram](https://www.instagram.com/voacantonese/ "Follow us on Instagram")
-
-Follow us
+* Facebook * X (Twitter) * Youtube * Instagram
 
 打印
 
@@ -700,41 +554,37 @@ This item is part of
 
 關閉
 
-關閉
-
-[​](https://www.voacantonese.com/p/8834.html "Continue reading")
-
 * 關注我們
 
-* [](https://www.facebook.com/VOACantonese "Follow us on Facebook") * [](https://www.twitter.com/voacantonese "Follow us on X (Twitter)") * [](https://www.youtube.com/voacantonese "Follow us on Youtube") * [](https://www.instagram.com/voacantonese/ "Follow us on Instagram") * [](https://www.voacantonese.com/rssfeeds "RSS") * [](https://www.voacantonese.com/podcasts "Podcast")
+* * * * * *
 
 * 視頻
 
-* [每日視頻新聞](https://www.voacantonese.com/z/2071 "每日視頻新聞") * [VOA60秒(國際)](https://www.voacantonese.com/z/2073 "VOA60秒(國際)") * [美國專訊](https://www.voacantonese.com/z/2069 "美國專訊")
+* 每日視頻新聞 * VOA60秒(國際) * 美國專訊
 
 * 聯絡我們
 
-* [聯絡我們](https://www.voacantonese.com/p/3887.html "聯絡我們")
+* 聯絡我們
 
 * 音頻
 
-* [粵語新聞(晚上9-10點)](https://www.voacantonese.com/z/4065 "粵語新聞(晚上9-10點)") * [粵語新聞(晚上10-11點)](https://www.voacantonese.com/z/4066 "粵語新聞(晚上10-11點)") * [新聞音頻存檔](https://www.voacantonese.com/z/3587 "新聞音頻存檔") * [粵語節目簡介](https://www.voacantonese.com/p/3895.html "粵語節目簡介") * [粵語廣播節目及頻率表](https://www.voacantonese.com/p/3883.html "粵語廣播節目及頻率表") * [播客](http://m.voacantonese.com/rss.html?tab=Podcast "播客")
+* 粵語新聞(晚上9-10點) * 粵語新聞(晚上10-11點) * 新聞音頻存檔 * 粵語節目簡介 * 粵語廣播節目及頻率表 * 播客
 
 * 新聞報導
 
-* [美國](https://www.voacantonese.com/z/2165 "美國") * [中國](https://www.voacantonese.com/z/2157 "中國") * [港澳](https://www.voacantonese.com/p/7741.html "港澳") * [台灣](https://www.voacantonese.com/z/2166 "台灣") * [國際](https://www.voacantonese.com/z/2158 "國際") * [經貿](https://www.voacantonese.com/z/2161 "經貿")
+* 美國 * 中國 * 港澳 * 台灣 * 國際 * 經貿
 
 * 聚合新聞
 
-* [聚合新聞](http://m.voacantonese.com/rss.html?tab=Rss "聚合新聞")
+* 聚合新聞
 
 * 關於我們
 
-* [節目簡介](https://www.voacantonese.com/p/3895.html "節目簡介") * [聯繫我們](https://www.voacantonese.com/p/3887.html "聯繫我們") * [隱私聲明](https://www.voacantonese.com/p/3889.html "隱私聲明") * [評論規則](https://www.voacantonese.com/p/4330.html "評論規則")
+* 節目簡介 * 聯繫我們 * 隱私聲明 * 評論規則
 
 * 其他信息
 
-* [關於美國之音](https://www.voacantonese.com/p/7104.html "關於美國之音") * [美國全球媒體總署](https://www.usagm.gov/ "美國全球媒體總署") * [美國之音手機應用程序](https://www.voacantonese.com/p/3912.html "美國之音手機應用程序") * [上網辦法](https://www.voacantonese.com/p/3914.html "上網辦法") * [技術解難](https://www.voacantonese.com/p/5854.html "技術解難") * [社論](https://editorials.voa.gov/p/7453.html "社論") * [美國之音中文網](https://www.voachinese.com/ "美國之音中文網") * [美國之音藏語網](https://www.voatibetan.com/ "美國之音藏語網") * [自由亞洲](http://www.rfa.org/cantonese/ "自由亞洲") * [VOA English](https://www.voanews.com/ "VOA English") * [Accessibility](https://www.voanews.com/section-508 "Accessibility") * [VOA Student Union](https://www.facebook.com/voastudentu/ "VOA Student Union")
+* 關於美國之音 * 美國全球媒體總署 * 美國之音手機應用程序 * 上網辦法 * 技術解難 * 社論 * 美國之音中文網 * 美國之音藏語網 * 自由亞洲 * VOA English * Accessibility * VOA Student Union
 
 XS
 
@@ -748,7 +598,7 @@ LG
 
 
 ---
-## G7促俄國接受停火協議 否則面臨進一步制裁
+### G7促俄國接受停火協議 否則面臨進一步制裁
 
 *2025-03-15 12:48*
 
@@ -810,7 +660,7 @@ LG
 
 
 ---
-## 克里姆林宮：有理由對停火協議感到樂觀
+### 克里姆林宮：有理由對停火協議感到樂觀
 
 *2025-03-15 13:00*
 
@@ -836,15 +686,9 @@ Print Options:
 
 Link has been copied to clipboard
 
-* [主頁](https://www.voacantonese.com/p/9257.html "主頁") * [美國大選2024](https://www.voacantonese.com/us-elections-2024 "美國大選2024") * [港澳](https://www.voacantonese.com/p/7741.html "港澳") * [台灣](https://www.voacantonese.com/p/7952.html "台灣") * [美中關係](https://www.voacantonese.com/p/7740.html "美中關係") * [海外港人](https://www.voacantonese.com/p/7953.html "海外港人") * [新聞自由](https://www.voacantonese.com/PressFreedom "新聞自由") * [揭謊頻道](https://www.voacantonese.com/Factcheck "揭謊頻道") * [美國](https://www.voacantonese.com/p/7951.html "美國") * [中國](https://www.voacantonese.com/China "中國") * [國際](https://www.voacantonese.com/z/2158 "國際") * [經貿](https://www.voacantonese.com/z/2161 "經貿") * 視頻 [每日視頻新聞](https://www.voacantonese.com/z/2071 "每日視頻新聞")[VOA 60秒 (國際)](https://www.voacantonese.com/z/2073 "VOA 60秒 (國際)")[美國專訊](https://www.voacantonese.com/z/2069 "美國專訊")[視頻存檔](https://www.voacantonese.com/z/2068 "視頻存檔")[YouTube頻道](http://youtube.com/voacantonese "YouTube頻道") * 音頻 [時事經緯](https://www.voacantonese.com/z/4065 "時事經緯")[新聞音頻](https://www.voacantonese.com/z/3587 "新聞音頻")[海外港人](https://www.voacantonese.com/z/7716 "海外港人")[港人港心](https://www.voacantonese.com/z/7847 "港人港心")[美國透視](https://www.voacantonese.com/z/7715 "美國透視")[建國史話](https://www.voacantonese.com/z/7149 "建國史話")[廣播節目表](https://www.voacantonese.com/a/cantonese-radio-schedules-2017-03-26-2017-10-28/3789670.html "廣播節目表")
-
-國語
+* 主頁 * 美國大選2024 * 港澳 * 台灣 * 美中關係 * 海外港人 * 新聞自由 * 揭謊頻道 * 美國 * 中國 * 國際 * 經貿 * 視頻 每日視頻新聞 VOA 60秒 (國際) 美國專訊 視頻存檔 YouTube頻道 * 音頻 時事經緯 新聞音頻 海外港人 港人港心 美國透視 建國史話 廣播節目表
 
 關注我們
-
-[](https://www.facebook.com/VOACantonese "Follow us on Facebook")[](https://www.twitter.com/voacantonese "Follow us on X (Twitter)")[](https://www.youtube.com/voacantonese "Follow us on Youtube")[](https://www.instagram.com/voacantonese/ "Follow us on Instagram")
-
-其他語言網站
 
 檢索
 
@@ -852,45 +696,25 @@ Link has been copied to clipboard
 
 ![Image 5: site logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75)
 
-[](https://www.voacantonese.com/z/4065 "Audio")[](https://www.voacantonese.com/z/2068 "Video")[](https://www.voacantonese.com/s "檢索")
-
-[直播](https://www.voacantonese.com/live "直播")
-
 直播
-
-檢索
 
 ![Image 6: site logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75)
 
 ![Image 7: site logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75)
 
-[後退](https://www.voacantonese.com/a/kremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314/8011618.html# "後退")[前進](https://www.voacantonese.com/a/kremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314/8011618.html# "前進")
+後退 前進
 
 突發新聞
-
-國際
 
 * 美國之音
 
 2025年3月15日
 
-[](https://www.voacantonese.com/)
-
 克里姆林宮：有理由對停火協議感到樂觀
 
 分享
 
-* Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html&text=%e5%85%8b%e9%87%8c%e5%a7%86%e6%9e%97%e5%ae%ae%ef%bc%9a%e6%9c%89%e7%90%86%e7%94%b1%e5%b0%8d%e5%81%9c%e7%81%ab%e5%8d%94%e8%ad%b0%e6%84%9f%e5%88%b0%e6%a8%82%e8%a7%80 "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html&subject=%E5%85%8B%E9%87%8C%E5%A7%86%E6%9E%97%E5%AE%AE%EF%BC%9A%E6%9C%89%E7%90%86%E7%94%B1%E5%B0%8D%E5%81%9C%E7%81%AB%E5%8D%94%E8%AD%B0%E6%84%9F%E5%88%B0%E6%A8%82%E8%A7%80 "Email")
-
-分享
-
-分享
-
-* Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html&text=%e5%85%8b%e9%87%8c%e5%a7%86%e6%9e%97%e5%ae%ae%ef%bc%9a%e6%9c%89%e7%90%86%e7%94%b1%e5%b0%8d%e5%81%9c%e7%81%ab%e5%8d%94%e8%ad%b0%e6%84%9f%e5%88%b0%e6%a8%82%e8%a7%80 "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html&subject=%E5%85%8B%E9%87%8C%E5%A7%86%E6%9E%97%E5%AE%AE%EF%BC%9A%E6%9C%89%E7%90%86%E7%94%B1%E5%B0%8D%E5%81%9C%E7%81%AB%E5%8D%94%E8%AD%B0%E6%84%9F%E5%88%B0%E6%A8%82%E8%A7%80 "Email")
-
-分享
-
-評論
+* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
 
 ![Image 8: 烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4db52748-a7a7-49aa-8f44-f2e30ba596b8_w250_r1_s.jpg&q=75)
 
@@ -922,29 +746,9 @@ Link has been copied to clipboard
 
 英國國防部說，俄羅斯在烏克蘭戰爭中遭受的50萬人傷亡幾乎可以肯定會繼續對俄羅斯軍事醫療系統所有層級的醫療照護造成壓力。
 
-[](https://www.voacantonese.com/)
-
-克里姆林宮：有理由對停火協議感到樂觀
-
-分享
-
-* Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html&text=%e5%85%8b%e9%87%8c%e5%a7%86%e6%9e%97%e5%ae%ae%ef%bc%9a%e6%9c%89%e7%90%86%e7%94%b1%e5%b0%8d%e5%81%9c%e7%81%ab%e5%8d%94%e8%ad%b0%e6%84%9f%e5%88%b0%e6%a8%82%e8%a7%80 "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html&subject=%E5%85%8B%E9%87%8C%E5%A7%86%E6%9E%97%E5%AE%AE%EF%BC%9A%E6%9C%89%E7%90%86%E7%94%B1%E5%B0%8D%E5%81%9C%E7%81%AB%E5%8D%94%E8%AD%B0%E6%84%9F%E5%88%B0%E6%A8%82%E8%A7%80 "Email")
-
-分享
-
-分享
-
-* Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html&text=%e5%85%8b%e9%87%8c%e5%a7%86%e6%9e%97%e5%ae%ae%ef%bc%9a%e6%9c%89%e7%90%86%e7%94%b1%e5%b0%8d%e5%81%9c%e7%81%ab%e5%8d%94%e8%ad%b0%e6%84%9f%e5%88%b0%e6%a8%82%e8%a7%80 "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2fkremlin-reasons-to-be-optimistic-about-ceasefire-deal-20250314%2f8011618.html&subject=%E5%85%8B%E9%87%8C%E5%A7%86%E6%9E%97%E5%AE%AE%EF%BC%9A%E6%9C%89%E7%90%86%E7%94%B1%E5%B0%8D%E5%81%9C%E7%81%AB%E5%8D%94%E8%AD%B0%E6%84%9F%E5%88%B0%E6%A8%82%E8%A7%80 "Email")
-
-分享
-
-評論
-
 Follow us
 
-* [Facebook](https://www.facebook.com/VOACantonese "Follow us on Facebook") * [X (Twitter)](https://www.twitter.com/voacantonese "Follow us on X (Twitter)") * [Youtube](https://www.youtube.com/voacantonese "Follow us on Youtube") * [Instagram](https://www.instagram.com/voacantonese/ "Follow us on Instagram")
-
-Follow us
+* Facebook * X (Twitter) * Youtube * Instagram
 
 打印
 
@@ -956,41 +760,37 @@ This item is part of
 
 關閉
 
-關閉
-
-[​](https://www.voacantonese.com/p/8834.html "Continue reading")
-
 * 關注我們
 
-* [](https://www.facebook.com/VOACantonese "Follow us on Facebook") * [](https://www.twitter.com/voacantonese "Follow us on X (Twitter)") * [](https://www.youtube.com/voacantonese "Follow us on Youtube") * [](https://www.instagram.com/voacantonese/ "Follow us on Instagram") * [](https://www.voacantonese.com/rssfeeds "RSS") * [](https://www.voacantonese.com/podcasts "Podcast")
+* * * * * *
 
 * 視頻
 
-* [每日視頻新聞](https://www.voacantonese.com/z/2071 "每日視頻新聞") * [VOA60秒(國際)](https://www.voacantonese.com/z/2073 "VOA60秒(國際)") * [美國專訊](https://www.voacantonese.com/z/2069 "美國專訊")
+* 每日視頻新聞 * VOA60秒(國際) * 美國專訊
 
 * 聯絡我們
 
-* [聯絡我們](https://www.voacantonese.com/p/3887.html "聯絡我們")
+* 聯絡我們
 
 * 音頻
 
-* [粵語新聞(晚上9-10點)](https://www.voacantonese.com/z/4065 "粵語新聞(晚上9-10點)") * [粵語新聞(晚上10-11點)](https://www.voacantonese.com/z/4066 "粵語新聞(晚上10-11點)") * [新聞音頻存檔](https://www.voacantonese.com/z/3587 "新聞音頻存檔") * [粵語節目簡介](https://www.voacantonese.com/p/3895.html "粵語節目簡介") * [粵語廣播節目及頻率表](https://www.voacantonese.com/p/3883.html "粵語廣播節目及頻率表") * [播客](http://m.voacantonese.com/rss.html?tab=Podcast "播客")
+* 粵語新聞(晚上9-10點) * 粵語新聞(晚上10-11點) * 新聞音頻存檔 * 粵語節目簡介 * 粵語廣播節目及頻率表 * 播客
 
 * 新聞報導
 
-* [美國](https://www.voacantonese.com/z/2165 "美國") * [中國](https://www.voacantonese.com/z/2157 "中國") * [港澳](https://www.voacantonese.com/p/7741.html "港澳") * [台灣](https://www.voacantonese.com/z/2166 "台灣") * [國際](https://www.voacantonese.com/z/2158 "國際") * [經貿](https://www.voacantonese.com/z/2161 "經貿")
+* 美國 * 中國 * 港澳 * 台灣 * 國際 * 經貿
 
 * 聚合新聞
 
-* [聚合新聞](http://m.voacantonese.com/rss.html?tab=Rss "聚合新聞")
+* 聚合新聞
 
 * 關於我們
 
-* [節目簡介](https://www.voacantonese.com/p/3895.html "節目簡介") * [聯繫我們](https://www.voacantonese.com/p/3887.html "聯繫我們") * [隱私聲明](https://www.voacantonese.com/p/3889.html "隱私聲明") * [評論規則](https://www.voacantonese.com/p/4330.html "評論規則")
+* 節目簡介 * 聯繫我們 * 隱私聲明 * 評論規則
 
 * 其他信息
 
-* [關於美國之音](https://www.voacantonese.com/p/7104.html "關於美國之音") * [美國全球媒體總署](https://www.usagm.gov/ "美國全球媒體總署") * [美國之音手機應用程序](https://www.voacantonese.com/p/3912.html "美國之音手機應用程序") * [上網辦法](https://www.voacantonese.com/p/3914.html "上網辦法") * [技術解難](https://www.voacantonese.com/p/5854.html "技術解難") * [社論](https://editorials.voa.gov/p/7453.html "社論") * [美國之音中文網](https://www.voachinese.com/ "美國之音中文網") * [美國之音藏語網](https://www.voatibetan.com/ "美國之音藏語網") * [自由亞洲](http://www.rfa.org/cantonese/ "自由亞洲") * [VOA English](https://www.voanews.com/ "VOA English") * [Accessibility](https://www.voanews.com/section-508 "Accessibility") * [VOA Student Union](https://www.facebook.com/voastudentu/ "VOA Student Union")
+* 關於美國之音 * 美國全球媒體總署 * 美國之音手機應用程序 * 上網辦法 * 技術解難 * 社論 * 美國之音中文網 * 美國之音藏語網 * 自由亞洲 * VOA English * Accessibility * VOA Student Union
 
 XS
 
@@ -1004,7 +804,7 @@ LG
 
 
 ---
-## 擔憂研發核武器 美國能源部將南韓列為“敏感”國家
+### 擔憂研發核武器 美國能源部將南韓列為“敏感”國家
 
 *2025-03-15 13:18*
 
@@ -1048,7 +848,7 @@ LG
 
 
 ---
-## 律師說杜特爾特 “被綁架”和生病 無法在國際刑事法院作證
+### 律師說杜特爾特 “被綁架”和生病 無法在國際刑事法院作證
 
 *2025-03-15 13:29*
 
@@ -1100,7 +900,7 @@ LG
 
 
 ---
-## 伊拉克：伊斯蘭國一重要領導人被打死
+### 伊拉克：伊斯蘭國一重要領導人被打死
 
 *2025-03-15 12:40*
 
@@ -1150,7 +950,7 @@ This item is part of
 
 
 ---
-## 第二艘疑似運載導彈原料的伊朗船隻離開中國
+### 第二艘疑似運載導彈原料的伊朗船隻離開中國
 
 *2025-03-15 12:55*
 
@@ -1200,7 +1000,7 @@ This item is part of
 
 
 ---
-## 文革陰魂不散 廣西街頭驚現防疫違規遭遊街示眾者
+### 文革陰魂不散 廣西街頭驚現防疫違規遭遊街示眾者
 
 *2021-12-29 18:55*
 
@@ -1226,15 +1026,9 @@ Print Options:
 
 Link has been copied to clipboard
 
-* [主頁](https://www.voacantonese.com/p/9257.html "主頁") * [美國大選2024](https://www.voacantonese.com/us-elections-2024 "美國大選2024") * [港澳](https://www.voacantonese.com/p/7741.html "港澳") * [台灣](https://www.voacantonese.com/p/7952.html "台灣") * [美中關係](https://www.voacantonese.com/p/7740.html "美中關係") * [海外港人](https://www.voacantonese.com/p/7953.html "海外港人") * [新聞自由](https://www.voacantonese.com/PressFreedom "新聞自由") * [揭謊頻道](https://www.voacantonese.com/Factcheck "揭謊頻道") * [美國](https://www.voacantonese.com/p/7951.html "美國") * [中國](https://www.voacantonese.com/China "中國") * [國際](https://www.voacantonese.com/z/2158 "國際") * [經貿](https://www.voacantonese.com/z/2161 "經貿") * 視頻 [每日視頻新聞](https://www.voacantonese.com/z/2071 "每日視頻新聞")[VOA 60秒 (國際)](https://www.voacantonese.com/z/2073 "VOA 60秒 (國際)")[美國專訊](https://www.voacantonese.com/z/2069 "美國專訊")[視頻存檔](https://www.voacantonese.com/z/2068 "視頻存檔")[YouTube頻道](http://youtube.com/voacantonese "YouTube頻道") * 音頻 [時事經緯](https://www.voacantonese.com/z/4065 "時事經緯")[新聞音頻](https://www.voacantonese.com/z/3587 "新聞音頻")[海外港人](https://www.voacantonese.com/z/7716 "海外港人")[港人港心](https://www.voacantonese.com/z/7847 "港人港心")[美國透視](https://www.voacantonese.com/z/7715 "美國透視")[建國史話](https://www.voacantonese.com/z/7149 "建國史話")[廣播節目表](https://www.voacantonese.com/a/cantonese-radio-schedules-2017-03-26-2017-10-28/3789670.html "廣播節目表")
-
-國語
+* 主頁 * 美國大選2024 * 港澳 * 台灣 * 美中關係 * 海外港人 * 新聞自由 * 揭謊頻道 * 美國 * 中國 * 國際 * 經貿 * 視頻 每日視頻新聞 VOA 60秒 (國際) 美國專訊 視頻存檔 YouTube頻道 * 音頻 時事經緯 新聞音頻 海外港人 港人港心 美國透視 建國史話 廣播節目表
 
 關注我們
-
-[](https://www.facebook.com/VOACantonese "Follow us on Facebook")[](https://www.twitter.com/voacantonese "Follow us on X (Twitter)")[](https://www.youtube.com/voacantonese "Follow us on Youtube")[](https://www.instagram.com/voacantonese/ "Follow us on Instagram")
-
-其他語言網站
 
 檢索
 
@@ -1242,43 +1036,25 @@ Link has been copied to clipboard
 
 ![Image 5: site logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75)
 
-[](https://www.voacantonese.com/z/4065 "Audio")[](https://www.voacantonese.com/z/2068 "Video")[](https://www.voacantonese.com/s "檢索")
-
-[直播](https://www.voacantonese.com/live "直播")
-
 直播
-
-檢索
 
 ![Image 6: site logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75)
 
 ![Image 7: site logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75)
 
-[](https://www.voacantonese.com/)
-
 文革陰魂不散 廣西街頭驚現防疫違規遭遊街示眾者
 
 分享
 
-* Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2fsuspects-paraded-through-Chinese-streets-like-Cultural-Revolution-20211229-ry%2f6374474.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fsuspects-paraded-through-Chinese-streets-like-Cultural-Revolution-20211229-ry%2f6374474.html&text=%e6%96%87%e9%9d%a9%e9%99%b0%e9%ad%82%e4%b8%8d%e6%95%a3++%e5%bb%a3%e8%a5%bf%e8%a1%97%e9%a0%ad%e9%a9%9a%e7%8f%be%e9%98%b2%e7%96%ab%e9%81%95%e8%a6%8f%e9%81%ad%e9%81%8a%e8%a1%97%e7%a4%ba%e7%9c%be%e8%80%85%c2%a0 "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fsuspects-paraded-through-Chinese-streets-like-Cultural-Revolution-20211229-ry%2f6374474.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2fsuspects-paraded-through-Chinese-streets-like-Cultural-Revolution-20211229-ry%2f6374474.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fsuspects-paraded-through-Chinese-streets-like-Cultural-Revolution-20211229-ry%2f6374474.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fsuspects-paraded-through-Chinese-streets-like-Cultural-Revolution-20211229-ry%2f6374474.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2fsuspects-paraded-through-Chinese-streets-like-Cultural-Revolution-20211229-ry%2f6374474.html&subject=%E6%96%87%E9%9D%A9%E9%99%B0%E9%AD%82%E4%B8%8D%E6%95%A3%20%20%E5%BB%A3%E8%A5%BF%E8%A1%97%E9%A0%AD%E9%A9%9A%E7%8F%BE%E9%98%B2%E7%96%AB%E9%81%95%E8%A6%8F%E9%81%AD%E9%81%8A%E8%A1%97%E7%A4%BA%E7%9C%BE%E8%80%85%C2%A0 "Email")
+* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
 
-分享
-
-[後退](https://www.voacantonese.com/a/suspects-paraded-through-Chinese-streets-like-Cultural-Revolution-20211229-ry/6374474.html# "後退")[前進](https://www.voacantonese.com/a/suspects-paraded-through-Chinese-streets-like-Cultural-Revolution-20211229-ry/6374474.html# "前進")
+後退 前進
 
 突發新聞
 
-中國
-
-* 美國之音 * [松仁](https://www.voacantonese.com/author/%E6%9D%BE%E4%BB%81/-utyr "松仁")
+* 美國之音 * 松仁
 
 2021年12月30日
-
-分享
-
-* Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2fsuspects-paraded-through-Chinese-streets-like-Cultural-Revolution-20211229-ry%2f6374474.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fsuspects-paraded-through-Chinese-streets-like-Cultural-Revolution-20211229-ry%2f6374474.html&text=%e6%96%87%e9%9d%a9%e9%99%b0%e9%ad%82%e4%b8%8d%e6%95%a3++%e5%bb%a3%e8%a5%bf%e8%a1%97%e9%a0%ad%e9%a9%9a%e7%8f%be%e9%98%b2%e7%96%ab%e9%81%95%e8%a6%8f%e9%81%ad%e9%81%8a%e8%a1%97%e7%a4%ba%e7%9c%be%e8%80%85%c2%a0 "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fsuspects-paraded-through-Chinese-streets-like-Cultural-Revolution-20211229-ry%2f6374474.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2fsuspects-paraded-through-Chinese-streets-like-Cultural-Revolution-20211229-ry%2f6374474.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fsuspects-paraded-through-Chinese-streets-like-Cultural-Revolution-20211229-ry%2f6374474.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fsuspects-paraded-through-Chinese-streets-like-Cultural-Revolution-20211229-ry%2f6374474.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2fsuspects-paraded-through-Chinese-streets-like-Cultural-Revolution-20211229-ry%2f6374474.html&subject=%E6%96%87%E9%9D%A9%E9%99%B0%E9%AD%82%E4%B8%8D%E6%95%A3%20%20%E5%BB%A3%E8%A5%BF%E8%A1%97%E9%A0%AD%E9%A9%9A%E7%8F%BE%E9%98%B2%E7%96%AB%E9%81%95%E8%A6%8F%E9%81%AD%E9%81%8A%E8%A1%97%E7%A4%BA%E7%9C%BE%E8%80%85%C2%A0 "Email")
-
-分享
 
 ![Image 8: 資料照：習近平的父親習仲勳在“文革”中被遊街批鬥。 （網絡圖片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4ebb69ad-de60-4fe1-900d-b0e594546053_w1023_r1_s.jpg&q=75)
 
@@ -1286,13 +1062,9 @@ Link has been copied to clipboard
 
 華盛頓 —
 
-Audio 2
-
 ![Image 9: 文革陰魂不散 廣西街頭驚現防疫違規遭遊街示眾者](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4ebb69ad-de60-4fe1-900d-b0e594546053_w250_r1.jpg&q=75)
 
 Video Player is loading.
-
-play
 
 play
 
@@ -1310,8 +1082,6 @@ source switch
 
 * 64 kbps, selected * 128 kbps
 
-source switch
-
 This is a modal window.
 
 The media could not be loaded, either because the server or network failed or because the format is not supported.
@@ -1328,15 +1098,13 @@ Close Modal Dialog End of dialog window.
 
 嵌入 分享
 
-by [美國之音](https://www.voacantonese.com/ "美國之音")
-
-嵌入 分享
+by 美國之音
 
 代碼已複製到剪貼板。
 
 The URL has been copied to your clipboard
 
-* [](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2f6374680.html "Facebook") * [](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2f6374680.html&text=%e6%96%87%e9%9d%a9%e9%99%b0%e9%ad%82%e4%b8%8d%e6%95%a3++%e5%bb%a3%e8%a5%bf%e8%a1%97%e9%a0%ad%e9%a9%9a%e7%8f%be%e9%98%b2%e7%96%ab%e9%81%95%e8%a6%8f%e9%81%ad%e9%81%8a%e8%a1%97%e7%a4%ba%e7%9c%be%e8%80%85 "Twitter") * [](https://www.voacantonese.com/a/6374680.html "Share this media")
+* * *
 
 * * *
 
@@ -1378,65 +1146,45 @@ No media source currently available
 
 “按照法律來行不？法律裡有哪一條是遊街示眾的？”還有人指出。
 
-[](https://www.voacantonese.com/)
-
-文革陰魂不散 廣西街頭驚現防疫違規遭遊街示眾者
-
-分享
-
-* Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2fsuspects-paraded-through-Chinese-streets-like-Cultural-Revolution-20211229-ry%2f6374474.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fsuspects-paraded-through-Chinese-streets-like-Cultural-Revolution-20211229-ry%2f6374474.html&text=%e6%96%87%e9%9d%a9%e9%99%b0%e9%ad%82%e4%b8%8d%e6%95%a3++%e5%bb%a3%e8%a5%bf%e8%a1%97%e9%a0%ad%e9%a9%9a%e7%8f%be%e9%98%b2%e7%96%ab%e9%81%95%e8%a6%8f%e9%81%ad%e9%81%8a%e8%a1%97%e7%a4%ba%e7%9c%be%e8%80%85%c2%a0 "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fsuspects-paraded-through-Chinese-streets-like-Cultural-Revolution-20211229-ry%2f6374474.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2fsuspects-paraded-through-Chinese-streets-like-Cultural-Revolution-20211229-ry%2f6374474.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fsuspects-paraded-through-Chinese-streets-like-Cultural-Revolution-20211229-ry%2f6374474.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fsuspects-paraded-through-Chinese-streets-like-Cultural-Revolution-20211229-ry%2f6374474.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2fsuspects-paraded-through-Chinese-streets-like-Cultural-Revolution-20211229-ry%2f6374474.html&subject=%E6%96%87%E9%9D%A9%E9%99%B0%E9%AD%82%E4%B8%8D%E6%95%A3%20%20%E5%BB%A3%E8%A5%BF%E8%A1%97%E9%A0%AD%E9%A9%9A%E7%8F%BE%E9%98%B2%E7%96%AB%E9%81%95%E8%A6%8F%E9%81%AD%E9%81%8A%E8%A1%97%E7%A4%BA%E7%9C%BE%E8%80%85%C2%A0 "Email")
-
-分享
-
-分享
-
-* Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2fsuspects-paraded-through-Chinese-streets-like-Cultural-Revolution-20211229-ry%2f6374474.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fsuspects-paraded-through-Chinese-streets-like-Cultural-Revolution-20211229-ry%2f6374474.html&text=%e6%96%87%e9%9d%a9%e9%99%b0%e9%ad%82%e4%b8%8d%e6%95%a3++%e5%bb%a3%e8%a5%bf%e8%a1%97%e9%a0%ad%e9%a9%9a%e7%8f%be%e9%98%b2%e7%96%ab%e9%81%95%e8%a6%8f%e9%81%ad%e9%81%8a%e8%a1%97%e7%a4%ba%e7%9c%be%e8%80%85%c2%a0 "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fsuspects-paraded-through-Chinese-streets-like-Cultural-Revolution-20211229-ry%2f6374474.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2fsuspects-paraded-through-Chinese-streets-like-Cultural-Revolution-20211229-ry%2f6374474.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fsuspects-paraded-through-Chinese-streets-like-Cultural-Revolution-20211229-ry%2f6374474.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fsuspects-paraded-through-Chinese-streets-like-Cultural-Revolution-20211229-ry%2f6374474.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2fsuspects-paraded-through-Chinese-streets-like-Cultural-Revolution-20211229-ry%2f6374474.html&subject=%E6%96%87%E9%9D%A9%E9%99%B0%E9%AD%82%E4%B8%8D%E6%95%A3%20%20%E5%BB%A3%E8%A5%BF%E8%A1%97%E9%A0%AD%E9%A9%9A%E7%8F%BE%E9%98%B2%E7%96%AB%E9%81%95%E8%A6%8F%E9%81%AD%E9%81%8A%E8%A1%97%E7%A4%BA%E7%9C%BE%E8%80%85%C2%A0 "Email")
-
-分享
-
 Follow us
 
-* [Facebook](https://www.facebook.com/VOACantonese "Follow us on Facebook") * [X (Twitter)](https://www.twitter.com/voacantonese "Follow us on X (Twitter)") * [Youtube](https://www.youtube.com/voacantonese "Follow us on Youtube") * [Instagram](https://www.instagram.com/voacantonese/ "Follow us on Instagram")
-
-Follow us
+* Facebook * X (Twitter) * Youtube * Instagram
 
 打印
 
 * #### 文革陰魂不散 廣西街頭驚現防疫違規遭遊街示眾者 * #### 宋永毅文革新著- 毛澤東的非理性思維加劇文革災難 * #### 半個世紀後，他寫下自己逃港奔自由的故事 * #### 中共淨化意識形態建立新時代的“學習班” * #### 文革檄文驚天下 誰讓這份“大字報”出籠？
 
-[​](https://www.voacantonese.com/p/8834.html "Continue reading")
-
 * 關注我們
 
-* [](https://www.facebook.com/VOACantonese "Follow us on Facebook") * [](https://www.twitter.com/voacantonese "Follow us on X (Twitter)") * [](https://www.youtube.com/voacantonese "Follow us on Youtube") * [](https://www.instagram.com/voacantonese/ "Follow us on Instagram") * [](https://www.voacantonese.com/rssfeeds "RSS") * [](https://www.voacantonese.com/podcasts "Podcast")
+* * * * * *
 
 * 視頻
 
-* [每日視頻新聞](https://www.voacantonese.com/z/2071 "每日視頻新聞") * [VOA60秒(國際)](https://www.voacantonese.com/z/2073 "VOA60秒(國際)") * [美國專訊](https://www.voacantonese.com/z/2069 "美國專訊")
+* 每日視頻新聞 * VOA60秒(國際) * 美國專訊
 
 * 聯絡我們
 
-* [聯絡我們](https://www.voacantonese.com/p/3887.html "聯絡我們")
+* 聯絡我們
 
 * 音頻
 
-* [粵語新聞(晚上9-10點)](https://www.voacantonese.com/z/4065 "粵語新聞(晚上9-10點)") * [粵語新聞(晚上10-11點)](https://www.voacantonese.com/z/4066 "粵語新聞(晚上10-11點)") * [新聞音頻存檔](https://www.voacantonese.com/z/3587 "新聞音頻存檔") * [粵語節目簡介](https://www.voacantonese.com/p/3895.html "粵語節目簡介") * [粵語廣播節目及頻率表](https://www.voacantonese.com/p/3883.html "粵語廣播節目及頻率表") * [播客](http://m.voacantonese.com/rss.html?tab=Podcast "播客")
+* 粵語新聞(晚上9-10點) * 粵語新聞(晚上10-11點) * 新聞音頻存檔 * 粵語節目簡介 * 粵語廣播節目及頻率表 * 播客
 
 * 新聞報導
 
-* [美國](https://www.voacantonese.com/z/2165 "美國") * [中國](https://www.voacantonese.com/z/2157 "中國") * [港澳](https://www.voacantonese.com/p/7741.html "港澳") * [台灣](https://www.voacantonese.com/z/2166 "台灣") * [國際](https://www.voacantonese.com/z/2158 "國際") * [經貿](https://www.voacantonese.com/z/2161 "經貿")
+* 美國 * 中國 * 港澳 * 台灣 * 國際 * 經貿
 
 * 聚合新聞
 
-* [聚合新聞](http://m.voacantonese.com/rss.html?tab=Rss "聚合新聞")
+* 聚合新聞
 
 * 關於我們
 
-* [節目簡介](https://www.voacantonese.com/p/3895.html "節目簡介") * [聯繫我們](https://www.voacantonese.com/p/3887.html "聯繫我們") * [隱私聲明](https://www.voacantonese.com/p/3889.html "隱私聲明") * [評論規則](https://www.voacantonese.com/p/4330.html "評論規則")
+* 節目簡介 * 聯繫我們 * 隱私聲明 * 評論規則
 
 * 其他信息
 
-* [關於美國之音](https://www.voacantonese.com/p/7104.html "關於美國之音") * [美國全球媒體總署](https://www.usagm.gov/ "美國全球媒體總署") * [美國之音手機應用程序](https://www.voacantonese.com/p/3912.html "美國之音手機應用程序") * [上網辦法](https://www.voacantonese.com/p/3914.html "上網辦法") * [技術解難](https://www.voacantonese.com/p/5854.html "技術解難") * [社論](https://editorials.voa.gov/p/7453.html "社論") * [美國之音中文網](https://www.voachinese.com/ "美國之音中文網") * [美國之音藏語網](https://www.voatibetan.com/ "美國之音藏語網") * [自由亞洲](http://www.rfa.org/cantonese/ "自由亞洲") * [VOA English](https://www.voanews.com/ "VOA English") * [Accessibility](https://www.voanews.com/section-508 "Accessibility") * [VOA Student Union](https://www.facebook.com/voastudentu/ "VOA Student Union")
+* 關於美國之音 * 美國全球媒體總署 * 美國之音手機應用程序 * 上網辦法 * 技術解難 * 社論 * 美國之音中文網 * 美國之音藏語網 * 自由亞洲 * VOA English * Accessibility * VOA Student Union
 
 XS
 
@@ -1450,7 +1198,7 @@ LG
 
 
 ---
-## 聿文視界：從“當年明月”疑似精神病 看黨國官僚體制如何吞噬官員
+### 聿文視界：從“當年明月”疑似精神病 看黨國官僚體制如何吞噬官員
 
 *2025-01-13 13:29*
 
@@ -1494,7 +1242,7 @@ LG
 
 
 ---
-## 塔利班發佈旅行新法規進一步限制阿富汗婦女
+### 塔利班發佈旅行新法規進一步限制阿富汗婦女
 
 *2021-12-27 10:35*
 
@@ -1520,15 +1268,9 @@ Print Options:
 
 Link has been copied to clipboard
 
-* [主頁](https://www.voacantonese.com/p/9257.html "主頁") * [美國大選2024](https://www.voacantonese.com/us-elections-2024 "美國大選2024") * [港澳](https://www.voacantonese.com/p/7741.html "港澳") * [台灣](https://www.voacantonese.com/p/7952.html "台灣") * [美中關係](https://www.voacantonese.com/p/7740.html "美中關係") * [海外港人](https://www.voacantonese.com/p/7953.html "海外港人") * [新聞自由](https://www.voacantonese.com/PressFreedom "新聞自由") * [揭謊頻道](https://www.voacantonese.com/Factcheck "揭謊頻道") * [美國](https://www.voacantonese.com/p/7951.html "美國") * [中國](https://www.voacantonese.com/China "中國") * [國際](https://www.voacantonese.com/z/2158 "國際") * [經貿](https://www.voacantonese.com/z/2161 "經貿") * 視頻 [每日視頻新聞](https://www.voacantonese.com/z/2071 "每日視頻新聞")[VOA 60秒 (國際)](https://www.voacantonese.com/z/2073 "VOA 60秒 (國際)")[美國專訊](https://www.voacantonese.com/z/2069 "美國專訊")[視頻存檔](https://www.voacantonese.com/z/2068 "視頻存檔")[YouTube頻道](http://youtube.com/voacantonese "YouTube頻道") * 音頻 [時事經緯](https://www.voacantonese.com/z/4065 "時事經緯")[新聞音頻](https://www.voacantonese.com/z/3587 "新聞音頻")[海外港人](https://www.voacantonese.com/z/7716 "海外港人")[港人港心](https://www.voacantonese.com/z/7847 "港人港心")[美國透視](https://www.voacantonese.com/z/7715 "美國透視")[建國史話](https://www.voacantonese.com/z/7149 "建國史話")[廣播節目表](https://www.voacantonese.com/a/cantonese-radio-schedules-2017-03-26-2017-10-28/3789670.html "廣播節目表")
-
-國語
+* 主頁 * 美國大選2024 * 港澳 * 台灣 * 美中關係 * 海外港人 * 新聞自由 * 揭謊頻道 * 美國 * 中國 * 國際 * 經貿 * 視頻 每日視頻新聞 VOA 60秒 (國際) 美國專訊 視頻存檔 YouTube頻道 * 音頻 時事經緯 新聞音頻 海外港人 港人港心 美國透視 建國史話 廣播節目表
 
 關注我們
-
-[](https://www.facebook.com/VOACantonese "Follow us on Facebook")[](https://www.twitter.com/voacantonese "Follow us on X (Twitter)")[](https://www.youtube.com/voacantonese "Follow us on Youtube")[](https://www.instagram.com/voacantonese/ "Follow us on Instagram")
-
-其他語言網站
 
 檢索
 
@@ -1536,43 +1278,25 @@ Link has been copied to clipboard
 
 ![Image 5: site logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75)
 
-[](https://www.voacantonese.com/z/4065 "Audio")[](https://www.voacantonese.com/z/2068 "Video")[](https://www.voacantonese.com/s "檢索")
-
-[直播](https://www.voacantonese.com/live "直播")
-
 直播
-
-檢索
 
 ![Image 6: site logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75)
 
 ![Image 7: site logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75)
 
-[](https://www.voacantonese.com/)
-
 塔利班發佈旅行新法規進一步限制阿富汗婦女
 
 分享
 
-* Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2fTaliban-further-restrict-afghan-women-with-new-travel-rules-20211226%2f6371081.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fTaliban-further-restrict-afghan-women-with-new-travel-rules-20211226%2f6371081.html&text=%e5%a1%94%e5%88%a9%e7%8f%ad%e7%99%bc%e4%bd%88%e6%97%85%e8%a1%8c%e6%96%b0%e6%b3%95%e8%a6%8f%e9%80%b2%e4%b8%80%e6%ad%a5%e9%99%90%e5%88%b6%e9%98%bf%e5%af%8c%e6%b1%97%e5%a9%a6%e5%a5%b3 "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fTaliban-further-restrict-afghan-women-with-new-travel-rules-20211226%2f6371081.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2fTaliban-further-restrict-afghan-women-with-new-travel-rules-20211226%2f6371081.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fTaliban-further-restrict-afghan-women-with-new-travel-rules-20211226%2f6371081.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fTaliban-further-restrict-afghan-women-with-new-travel-rules-20211226%2f6371081.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2fTaliban-further-restrict-afghan-women-with-new-travel-rules-20211226%2f6371081.html&subject=%E5%A1%94%E5%88%A9%E7%8F%AD%E7%99%BC%E4%BD%88%E6%97%85%E8%A1%8C%E6%96%B0%E6%B3%95%E8%A6%8F%E9%80%B2%E4%B8%80%E6%AD%A5%E9%99%90%E5%88%B6%E9%98%BF%E5%AF%8C%E6%B1%97%E5%A9%A6%E5%A5%B3 "Email")
+* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
 
-分享
-
-[後退](https://www.voacantonese.com/a/Taliban-further-restrict-afghan-women-with-new-travel-rules-20211226/6371081.html# "後退")[前進](https://www.voacantonese.com/a/Taliban-further-restrict-afghan-women-with-new-travel-rules-20211226/6371081.html# "前進")
+後退 前進
 
 突發新聞
-
-國際
 
 * 古爾
 
 最後更新 {0} 2021年12月27日
-
-分享
-
-* Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2fTaliban-further-restrict-afghan-women-with-new-travel-rules-20211226%2f6371081.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fTaliban-further-restrict-afghan-women-with-new-travel-rules-20211226%2f6371081.html&text=%e5%a1%94%e5%88%a9%e7%8f%ad%e7%99%bc%e4%bd%88%e6%97%85%e8%a1%8c%e6%96%b0%e6%b3%95%e8%a6%8f%e9%80%b2%e4%b8%80%e6%ad%a5%e9%99%90%e5%88%b6%e9%98%bf%e5%af%8c%e6%b1%97%e5%a9%a6%e5%a5%b3 "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fTaliban-further-restrict-afghan-women-with-new-travel-rules-20211226%2f6371081.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2fTaliban-further-restrict-afghan-women-with-new-travel-rules-20211226%2f6371081.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fTaliban-further-restrict-afghan-women-with-new-travel-rules-20211226%2f6371081.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fTaliban-further-restrict-afghan-women-with-new-travel-rules-20211226%2f6371081.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2fTaliban-further-restrict-afghan-women-with-new-travel-rules-20211226%2f6371081.html&subject=%E5%A1%94%E5%88%A9%E7%8F%AD%E7%99%BC%E4%BD%88%E6%97%85%E8%A1%8C%E6%96%B0%E6%B3%95%E8%A6%8F%E9%80%B2%E4%B8%80%E6%AD%A5%E9%99%90%E5%88%B6%E9%98%BF%E5%AF%8C%E6%B1%97%E5%A9%A6%E5%A5%B3 "Email")
-
-分享
 
 ![Image 8: 2021年12月20日，阿富汗首都喀布爾一市場，身穿從頭到腳遮蓋全身長袍的阿富汗女子。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd603e923-431c-402a-9fbd-1e6e3521c997_w1023_r1_s.jpg&q=75)
 
@@ -1580,13 +1304,9 @@ Link has been copied to clipboard
 
 伊斯蘭堡 —
 
-Audio 2
-
 ![Image 9: 塔利班發佈旅行新法規進一步限制阿富汗婦女](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd603e923-431c-402a-9fbd-1e6e3521c997_w250_r1.jpg&q=75)
 
 Video Player is loading.
-
-play
 
 play
 
@@ -1604,8 +1324,6 @@ source switch
 
 * 64 kbps, selected * 128 kbps
 
-source switch
-
 This is a modal window.
 
 The media could not be loaded, either because the server or network failed or because the format is not supported.
@@ -1622,15 +1340,13 @@ Close Modal Dialog End of dialog window.
 
 嵌入 分享
 
-by [美國之音](https://www.voacantonese.com/ "美國之音")
-
-嵌入 分享
+by 美國之音
 
 代碼已複製到剪貼板。
 
 The URL has been copied to your clipboard
 
-* [](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2f6371102.html "Facebook") * [](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2f6371102.html&text=%e5%a1%94%e5%88%a9%e7%8f%ad%e7%99%bc%e4%bd%88%e6%97%85%e8%a1%8c%e6%96%b0%e6%b3%95%e8%a6%8f%e9%80%b2%e4%b8%80%e6%ad%a5%e9%99%90%e5%88%b6%e9%98%bf%e5%af%8c%e6%b1%97%e5%a9%a6%e5%a5%b3 "Twitter") * [](https://www.voacantonese.com/a/6371102.html "Share this media")
+* * *
 
 * * *
 
@@ -1662,65 +1378,45 @@ No media source currently available
 
 塔利班一直敦促華盛頓解凍阿富汗中央銀行大約94億美元的資金，解除相關的金融限制，聲言塔利班新政府代表全體阿富汗人，而且也根據伊斯蘭法尊重所有公民的人權。
 
-[](https://www.voacantonese.com/)
-
-塔利班發佈旅行新法規進一步限制阿富汗婦女
-
-分享
-
-* Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2fTaliban-further-restrict-afghan-women-with-new-travel-rules-20211226%2f6371081.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fTaliban-further-restrict-afghan-women-with-new-travel-rules-20211226%2f6371081.html&text=%e5%a1%94%e5%88%a9%e7%8f%ad%e7%99%bc%e4%bd%88%e6%97%85%e8%a1%8c%e6%96%b0%e6%b3%95%e8%a6%8f%e9%80%b2%e4%b8%80%e6%ad%a5%e9%99%90%e5%88%b6%e9%98%bf%e5%af%8c%e6%b1%97%e5%a9%a6%e5%a5%b3 "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fTaliban-further-restrict-afghan-women-with-new-travel-rules-20211226%2f6371081.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2fTaliban-further-restrict-afghan-women-with-new-travel-rules-20211226%2f6371081.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fTaliban-further-restrict-afghan-women-with-new-travel-rules-20211226%2f6371081.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fTaliban-further-restrict-afghan-women-with-new-travel-rules-20211226%2f6371081.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2fTaliban-further-restrict-afghan-women-with-new-travel-rules-20211226%2f6371081.html&subject=%E5%A1%94%E5%88%A9%E7%8F%AD%E7%99%BC%E4%BD%88%E6%97%85%E8%A1%8C%E6%96%B0%E6%B3%95%E8%A6%8F%E9%80%B2%E4%B8%80%E6%AD%A5%E9%99%90%E5%88%B6%E9%98%BF%E5%AF%8C%E6%B1%97%E5%A9%A6%E5%A5%B3 "Email")
-
-分享
-
-分享
-
-* Copy link * [Facebook](https://facebook.com/sharer.php?u=https%3a%2f%2fwww.voacantonese.com%2fa%2fTaliban-further-restrict-afghan-women-with-new-travel-rules-20211226%2f6371081.html "Facebook") * [Twitter](https://twitter.com/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fTaliban-further-restrict-afghan-women-with-new-travel-rules-20211226%2f6371081.html&text=%e5%a1%94%e5%88%a9%e7%8f%ad%e7%99%bc%e4%bd%88%e6%97%85%e8%a1%8c%e6%96%b0%e6%b3%95%e8%a6%8f%e9%80%b2%e4%b8%80%e6%ad%a5%e9%99%90%e5%88%b6%e9%98%bf%e5%af%8c%e6%b1%97%e5%a9%a6%e5%a5%b3 "Twitter") * [WhatsApp](https://web.whatsapp.com/send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fTaliban-further-restrict-afghan-women-with-new-travel-rules-20211226%2f6371081.html "WhatsApp") * [Line](https://line.me/R/msg/text/?https%3a%2f%2fwww.voacantonese.com%2fa%2fTaliban-further-restrict-afghan-women-with-new-travel-rules-20211226%2f6371081.html "Line") * [Line](https://timeline.line.me/social-plugin/share?url=https%3a%2f%2fwww.voacantonese.com%2fa%2fTaliban-further-restrict-afghan-women-with-new-travel-rules-20211226%2f6371081.html "Line") * [WhatsApp](whatsapp://send?text=https%3a%2f%2fwww.voacantonese.com%2fa%2fTaliban-further-restrict-afghan-women-with-new-travel-rules-20211226%2f6371081.html "WhatsApp") * [Email](mailto:?body=https%3a%2f%2fwww.voacantonese.com%2fa%2fTaliban-further-restrict-afghan-women-with-new-travel-rules-20211226%2f6371081.html&subject=%E5%A1%94%E5%88%A9%E7%8F%AD%E7%99%BC%E4%BD%88%E6%97%85%E8%A1%8C%E6%96%B0%E6%B3%95%E8%A6%8F%E9%80%B2%E4%B8%80%E6%AD%A5%E9%99%90%E5%88%B6%E9%98%BF%E5%AF%8C%E6%B1%97%E5%A9%A6%E5%A5%B3 "Email")
-
-分享
-
 Follow us
 
-* [Facebook](https://www.facebook.com/VOACantonese "Follow us on Facebook") * [X (Twitter)](https://www.twitter.com/voacantonese "Follow us on X (Twitter)") * [Youtube](https://www.youtube.com/voacantonese "Follow us on Youtube") * [Instagram](https://www.instagram.com/voacantonese/ "Follow us on Instagram")
-
-Follow us
+* Facebook * X (Twitter) * Youtube * Instagram
 
 打印
 
 * #### 塔利班發佈旅行新法規進一步限制阿富汗婦女 * #### 年終報導：風雨飄搖的阿富汗 * #### 穆斯林世界設立基金幫助阿富汗避免人道主義災難 * #### 帕米爾高原民怨鼎沸 中國在當地活動也日益活躍 * #### 中國恢復從阿富汗進口松子
 
-[​](https://www.voacantonese.com/p/8834.html "Continue reading")
-
 * 關注我們
 
-* [](https://www.facebook.com/VOACantonese "Follow us on Facebook") * [](https://www.twitter.com/voacantonese "Follow us on X (Twitter)") * [](https://www.youtube.com/voacantonese "Follow us on Youtube") * [](https://www.instagram.com/voacantonese/ "Follow us on Instagram") * [](https://www.voacantonese.com/rssfeeds "RSS") * [](https://www.voacantonese.com/podcasts "Podcast")
+* * * * * *
 
 * 視頻
 
-* [每日視頻新聞](https://www.voacantonese.com/z/2071 "每日視頻新聞") * [VOA60秒(國際)](https://www.voacantonese.com/z/2073 "VOA60秒(國際)") * [美國專訊](https://www.voacantonese.com/z/2069 "美國專訊")
+* 每日視頻新聞 * VOA60秒(國際) * 美國專訊
 
 * 聯絡我們
 
-* [聯絡我們](https://www.voacantonese.com/p/3887.html "聯絡我們")
+* 聯絡我們
 
 * 音頻
 
-* [粵語新聞(晚上9-10點)](https://www.voacantonese.com/z/4065 "粵語新聞(晚上9-10點)") * [粵語新聞(晚上10-11點)](https://www.voacantonese.com/z/4066 "粵語新聞(晚上10-11點)") * [新聞音頻存檔](https://www.voacantonese.com/z/3587 "新聞音頻存檔") * [粵語節目簡介](https://www.voacantonese.com/p/3895.html "粵語節目簡介") * [粵語廣播節目及頻率表](https://www.voacantonese.com/p/3883.html "粵語廣播節目及頻率表") * [播客](http://m.voacantonese.com/rss.html?tab=Podcast "播客")
+* 粵語新聞(晚上9-10點) * 粵語新聞(晚上10-11點) * 新聞音頻存檔 * 粵語節目簡介 * 粵語廣播節目及頻率表 * 播客
 
 * 新聞報導
 
-* [美國](https://www.voacantonese.com/z/2165 "美國") * [中國](https://www.voacantonese.com/z/2157 "中國") * [港澳](https://www.voacantonese.com/p/7741.html "港澳") * [台灣](https://www.voacantonese.com/z/2166 "台灣") * [國際](https://www.voacantonese.com/z/2158 "國際") * [經貿](https://www.voacantonese.com/z/2161 "經貿")
+* 美國 * 中國 * 港澳 * 台灣 * 國際 * 經貿
 
 * 聚合新聞
 
-* [聚合新聞](http://m.voacantonese.com/rss.html?tab=Rss "聚合新聞")
+* 聚合新聞
 
 * 關於我們
 
-* [節目簡介](https://www.voacantonese.com/p/3895.html "節目簡介") * [聯繫我們](https://www.voacantonese.com/p/3887.html "聯繫我們") * [隱私聲明](https://www.voacantonese.com/p/3889.html "隱私聲明") * [評論規則](https://www.voacantonese.com/p/4330.html "評論規則")
+* 節目簡介 * 聯繫我們 * 隱私聲明 * 評論規則
 
 * 其他信息
 
-* [關於美國之音](https://www.voacantonese.com/p/7104.html "關於美國之音") * [美國全球媒體總署](https://www.usagm.gov/ "美國全球媒體總署") * [美國之音手機應用程序](https://www.voacantonese.com/p/3912.html "美國之音手機應用程序") * [上網辦法](https://www.voacantonese.com/p/3914.html "上網辦法") * [技術解難](https://www.voacantonese.com/p/5854.html "技術解難") * [社論](https://editorials.voa.gov/p/7453.html "社論") * [美國之音中文網](https://www.voachinese.com/ "美國之音中文網") * [美國之音藏語網](https://www.voatibetan.com/ "美國之音藏語網") * [自由亞洲](http://www.rfa.org/cantonese/ "自由亞洲") * [VOA English](https://www.voanews.com/ "VOA English") * [Accessibility](https://www.voanews.com/section-508 "Accessibility") * [VOA Student Union](https://www.facebook.com/voastudentu/ "VOA Student Union")
+* 關於美國之音 * 美國全球媒體總署 * 美國之音手機應用程序 * 上網辦法 * 技術解難 * 社論 * 美國之音中文網 * 美國之音藏語網 * 自由亞洲 * VOA English * Accessibility * VOA Student Union
 
 XS
 
