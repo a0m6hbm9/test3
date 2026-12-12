@@ -1,3 +1,49 @@
+### 刘可杰击败刘强燕 助砂盟夺回峇旺阿山 - TVS
+
+*2026-12-12 13:03*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-36.png&q=75)
+
+（诗巫12日讯）砂政党联盟（GPS）候选人刘可杰成功击败对手，助人联党夺回峇旺阿山议席。
+
+刘可杰获得1万1690张选票，击败行动党候选人刘强宴4053票，以7637张多数票获胜。
+
+峇旺阿山区的投票率68.6%，废票达167张。
+
+选举官庄超俊于今晚8时15分，在诗巫室内体育馆官方计票中心宣布选举成绩。
+
+刘可杰在今晚约7时45分，在家人、党员及支持者的陪同下抵达计票中心。
+
+这场一对一的选战中，刘可杰成功获得选民委托，将在新一届任期内代表峇旺阿山选区。
+
+> 原文出處：[刘可杰击败刘强燕 助砂盟夺回峇旺阿山 - TVS](https://www.tvsarawak.my/2026/12/12/%e5%88%98%e5%8f%af%e6%9d%b0%e5%87%bb%e8%b4%a5%e5%88%98%e5%bc%ba%e7%87%95-%e5%8a%a9%e7%a0%82%e7%9b%9f%e5%a4%ba%e5%9b%9e%e5%b3%87%e6%97%ba%e9%98%bf%e5%b1%b1/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+### 峇都林当选情不如预期 施志豪坦然接受败选 - TVS
+
+*2026-12-12 12:45*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_3391.jpeg&q=75)
+
+（古晋12日讯）尽管正式成绩未公布，砂盟峇都林当区候选人施志豪坦然接受败选，率先向胜选的行动党候选人俞利文表示祝贺。
+
+施志豪指出，虽然目前各方陆续传来的非正式成绩已经显示，他的得票情况不如预期，预计将以约2000张选票的差距落败，但他仍会等待所有正式成绩及选票统计表格完成核实后，才以最终成绩为准。
+
+他说，选举是民主程序，选民已经作出选择，因此他尊重选民的决定，并接受选举结果。
+
+他也表示，虽然最终成绩与原先预期有所落差，但他对整个竞选团队的付出感到满意，感谢团队成员在过去数周以来的努力与支持。
+
+施志豪今晚在抵达峇都林当选区计票中心指出，竞选结束后，团队将进行全面检讨，分析此次选举的整体情况，包括选民的反应，以及竞选过程中有哪些地方需要改进。
+
+他坦言，尽管砂目前的发展令人鼓舞，但有关发展成果似乎未能获得部分选民的认同，至于是否存在其他因素，则有待进一步分析。
+
+他表示，团队在经历数周密集的竞选工作后，将先稍作休息，之后再进行检讨，并决定下一步的方向。
+
+> 原文出處：[峇都林当选情不如预期 施志豪坦然接受败选 - TVS](https://www.tvsarawak.my/2026/12/12/%e5%b3%87%e9%83%bd%e6%9e%97%e5%bd%93%e9%80%89%e6%83%85%e4%b8%8d%e5%a6%82%e9%a2%84%e6%9c%9f-%e6%96%bd%e5%bf%97%e8%b1%aa%e5%9d%a6%e7%84%b6%e6%8e%a5%e5%8f%97%e8%b4%a5%e9%80%89/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
 ### 法迪拉：冀砂选投票率突破60% - TVS
 
 *2026-12-12 09:02*
@@ -88,50 +134,6 @@
 
 
 ---
-### 砂选举明投票 柏拉旺105普通票箱全面就绪 - TVS
-
-*2026-12-11 10:17*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-11-at-18.04.41.jpeg&q=75)
-
-（诗巫11日讯）第13届砂拉越选举明日举行，柏拉旺选区选举官黄圣为表示，该选区已完成各项投票及计票准备工作，共涉及107个票箱，包括105个普通投票票箱、1个提前投票票箱及1个邮寄选票票箱。
-
-黄圣为今日在柏拉旺选区计票中心巡视及检查准备工作时，接受TVS记者访问时指出，目前各投票站的选举官（KTM）已陆续完成相关准备，包括检查票箱及清点选票，并将所需的选举物资妥善收纳及封存，确保明日投票工作顺利展开。他说，各投票站工作人员将于明早6时30分抵达各自的投票站，在完成最后准备后，于上午7时30分正式开放投票，投票时间至下午5时30分结束。
-
-他指出，投票结束后，各投票站将在原地进行计票工作，随后将选举成绩送往柏拉旺选区计票中心，交由选举官接收及处理。
-
-黄圣为也表示，各政党委派的代理人将驻守各自获安排的投票站，从早上7时30分至下午5时30分监督投票过程。
-
-他补充，各投票站工作人员今日也将陆续前往所属投票站，完成桌椅摆设及场地布置等最后准备，确保明日选举工作如期进行。
-
-> 原文出處：[砂选举明投票 柏拉旺105普通票箱全面就绪 - TVS](https://www.tvsarawak.my/2026/12/11/%e7%a0%82%e9%80%89%e4%b8%be%e6%98%8e%e6%8a%95%e7%a5%a8-%e6%9f%8f%e6%8b%89%e6%97%ba105%e6%99%ae%e9%80%9a%e7%a5%a8%e7%ae%b1%e5%85%a8%e9%9d%a2%e5%b0%b1%e7%bb%aa/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-### 冷布斯制氢厂日产5吨氢气 满足智轨与氢能车辆需求 - TVS
-
-*2026-12-11 10:09*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-11T171322.749.jpg&q=75)
-
-（三马拉汉11日讯）位于三马拉汉冷布斯的制氢厂，每日氢气产能可达5吨，除了足以满足智轨列车（ART）营运需求，剩余氢气也可供应其他采用氢燃料电池技术的交通工具，进一步拓展氢能在交通领域的应用。
-
-砂总理拿督巴丁宜丹斯里阿邦佐哈里指出，有关制氢厂的生产能力足以支撑智轨列车系统营运，同时也为其他氢能交通工具的发展创造更多机会。
-
-他说，制氢厂在满足智轨列车营运需求后，剩余氢气仍可供其他采用燃料电池技术的车辆使用。
-
-“冷布斯制氢厂每日可生产5吨氢气。虽然氢气使用量以公斤计算，但目前产能不仅足以满足智轨列车的营运需求，剩余氢气也可供应其他采用燃料电池技术的车辆。”
-
-阿邦佐哈里今日巡视智轨列车项目，并参与从冷布斯至三马拉汉Summer Mall购物广场的试运行后，如是表示。
-
-他指出，有关制氢厂由本地企业与砂经济发展机构（SEDC）合作推动，有助于提升砂自主生产氢气的能力。
-
-他表示，该制氢设施是落实以氢能为动力的智轨列车公共交通系统的重要组成部分，为砂发展氢能公共交通及扩大氢能应用奠定基础。
-
-> 原文出處：[冷布斯制氢厂日产5吨氢气 满足智轨与氢能车辆需求 - TVS](https://www.tvsarawak.my/2026/12/11/%e5%86%b7%e5%b8%83%e6%96%af%e5%88%b6%e6%b0%a2%e5%8e%82%e6%97%a5%e4%ba%a75%e5%90%a8%e6%b0%a2%e6%b0%94-%e6%bb%a1%e8%b6%b3%e6%99%ba%e8%bd%a8%e4%b8%8e%e6%b0%a2%e8%83%bd%e8%bd%a6%e8%be%86%e9%9c%80%e6%b1%82/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
 ### Ribuan masyarakat Cina hadiri ceramah penutup kempen Abang Johari malam ini - TVS
 
 *2026-12-11 14:50｜更新：2026-12-11 16:08*
@@ -157,34 +159,6 @@ Ceramah Mega bersama SUPP di Saradise itu merupakan antara acara utama GPS pada 
 Kehadiran Abang Johari bersama komuniti Cina pada acara berkenaan turut memberi ruang kepada beliau menyampaikan mesej mengenai perpaduan, pendidikan dan hala tuju pembangunan Sarawak. -TVS
 
 > 原文出處：[Ribuan masyarakat Cina hadiri ceramah penutup kempen Abang Johari malam ini - TVS](https://www.tvsarawak.my/2026/12/11/ribuan-masyarakat-cina-hadiri-ceramah-penutup-kempen-abang-johari-malam-ini/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-### Kerajaan Sarawak sedia ambil alih bekas jalan balak di Limbang, Lawas - TVS
-
-*2026-12-11 12:36*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX1-AWANG-TENGAH-JALAN-BALAK-LIMBANG-20261211-YAZID.jpg&q=75)
-
-LIMBANG, 11 Dis: Kerajaan Sarawak bersedia mengambil alih bekas jalan balak di kawasan Limbang dan Lawas bagi meningkatkan kemudahan perhubungan serta akses penduduk, khususnya di kawasan luar bandar.
-
-Timbalan Premier Sarawak, Datuk Amar Awang Tengah Ali Hasan berkata, keputusan itu telah dibuat oleh Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg sebelum pembubaran Dewan Undangan Negeri (DUN) dan pelaksanaannya akan dilakukan secara berperingkat.
-
-“Semasa kita Konvensyen PBB di Miri, melibatkan semua kawasan utara, beliau mengulangi lagi bahawa kalau kita diberi mandat dalam pilihan raya ini, ini sudah diputuskan sebelum pembubaran DUN. Kerajaan Negeri sanggup untuk membiayai, meningkatkan jalan-jalan balak.
-
-“Dia sebut di kawasan Baram. Saya beritahu dia, kami di Limbang, di Lawas pun sama, kami juga memerlukan. Ya, masukkan Limbang dan Lawas,” katanya.
-
-Beliau berkata demikian ketika berucap pada Program Pemimpin Bersama Masyarakat di Long Napir, di sini hari ini.
-
-Menurut beliau, kepentingan jalan balak amat dirasai penduduk, khususnya ketika membawa masuk bahan binaan dan keperluan lain ke kawasan pedalaman.
-
-Jelasnya, pengalaman menggunakan laluan berkenaan bagi mengangkut simen serta bahan binaan untuk pembinaan rumah kampung membuktikan kepentingan infrastruktur jalan yang lebih baik kepada masyarakat.
-
-Beliau berkata, usaha menaik taraf kemudahan jalan itu merupakan antara komitmen kerajaan negeri sekiranya Gabungan Parti Sarawak (GPS) diberikan mandat untuk terus mentadbir Sarawak.
-
-Katanya, komitmen berkenaan selaras dengan aspirasi kerajaan negeri untuk memastikan pembangunan dan kesejahteraan dapat dinikmati semua lapisan masyarakat. – TVS
-
-> 原文出處：[Kerajaan Sarawak sedia ambil alih bekas jalan balak di Limbang, Lawas - TVS](https://www.tvsarawak.my/2026/12/11/kerajaan-sarawak-sedia-ambil-alih-bekas-jalan-balak-di-limbang-lawas/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
@@ -265,3 +239,29 @@ Mengulas lanjut, Johnny turut menafikan pembabitan pihaknya dalam penyebaran han
 Menjelang hari pengundian esok, beliau turut menekankan kepentingan memelihara perpaduan dalam kalangan masyarakat Sarawak sepanjang proses pilihan raya. – TVS
 
 > 原文出處：[Kempen di lapangan dan media sosial beri pengalaman berbeza – Johnny - TVS](https://www.tvsarawak.my/2026/12/11/kempen-di-lapangan-dan-media-sosial-beri-pengalaman-berbeza-johnny/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+### PM Anwar rakam penghargaan bakti, sumbangan Amir Hamzah kepada Kerajaan MADANI - TVS
+
+*2026-12-11 14:37*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-11T223526.386.jpg&q=75)
+
+KUALA LUMPUR, 11 Dis: Perdana Menteri Datuk Seri Anwar Ibrahim merakamkan penghargaan dan ucapan terima kasih kepada Datuk Seri Amir Hamzah Azizan atas segala khidmat bakti dan sumbangan beliau sepanjang menggalas amanah sebagai Menteri Kewangan II dalam Kerajaan MADANI.
+
+Beliau berkata komitmen Amir Hamzah dalam menjayakan agenda reformasi fiskal, memperkukuh tatakelola kewangan serta memacu pertumbuhan ekonomi negara termasuk pengurangan defisit fiskal, pengukuhan ringgit dan peningkatan keyakinan pelabur amat dihargai.
+
+“Antara sumbangan besar beliau (Amir Hamzah) termasuk pelaksanaan penyasaran subsidi diesel dan RON95 serta inisiatif GEAR-uP yang merancakkan pelaburan domestik dan merintis reformasi gaji, sekali gus meletakkan asas ekonomi yang lebih kukuh, mampan dan berdaya tahan.
+
+“Besar harapan agar beliau terus memanfaatkan pengalaman dan kepakaran yang dimiliki untuk menyumbang dalam kapasiti yang lain demi kepentingan rakyat dan kemajuan negara,” kata Perdana Menteri menerusi hantaran di laman sosial beliau hari ini.
+
+Anwar merakamkan penghargaan tersebut susulan hari terakhir perkhidmatan Amir Hamzah sebagai Menteri Kewangan II dan Ahli Dewan Negara selepas dilantik pada 12 Dis, 2023.
+
+Teknokrat berusia 59 tahun itu menyertai kerajaan ketika Malaysia berdepan pelbagai cabaran ekonomi, termasuk kekangan fiskal, peningkatan kos sara hidup serta keperluan mendesak untuk terus menarik pelaburan dalam persekitaran global yang semakin tidak menentu.
+
+Sebelum menyertai Kabinet, beliau pernah berkhidmat di beberapa organisasi utama termasuk Shell, MISC Bhd, PETRONAS, Tenaga Nasional Bhd dan Kumpulan Wang Simpanan Pekerja (KWSP).
+
+Menurut Kementerian Kewangan (MOF), Amir Hamzah akan terus berkhidmat sebagai Ahli Lembaga Pengarah Khazanah Nasional Bhd selepas menamatkan tugasnya sebagai Menteri Kewangan II. -TVS
+
+> 原文出處：[PM Anwar rakam penghargaan bakti, sumbangan Amir Hamzah kepada Kerajaan MADANI - TVS](https://www.tvsarawak.my/2026/12/11/pm-anwar-rakam-penghargaan-bakti-sumbangan-amir-hamzah-kepada-kerajaan-madani/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾

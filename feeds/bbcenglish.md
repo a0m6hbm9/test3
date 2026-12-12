@@ -48,13 +48,13 @@ Bushell has spent 25 years as a sports present on BBC Breakfast and 37 years at 
 
 
 ---
-### Temperatures could reach 17C as exceptionally mild weather heads for the UK
+### UK set for exceptionally mild week as temperatures could soar to 17C
 
 *2026-12-12 01:03*
 
 After the recent cold snap, temperatures are expected to rise over the weekend with some exceptionally mild weather early next week, as Simon King explains.
 
-> 原文出處：[Temperatures could reach 17C as exceptionally mild weather heads for the UK](https://www.bbc.co.uk/weather/articles/c8g46w9rrr04o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[UK set for exceptionally mild week as temperatures could soar to 17C](https://www.bbc.co.uk/weather/articles/c8g46w9rrr04o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

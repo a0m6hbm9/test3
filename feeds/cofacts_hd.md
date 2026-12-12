@@ -1,3 +1,27 @@
+### 多麼恐怖的新消息：新的COVID-19 Variant，名稱：Perijove (PJ.2.1)
+
+*2026-12-12 13:12｜Cofacts 真的假的（社群查核資料）*
+
+多麼恐怖的新消息：新的COVID-19 Variant，名稱：Perijove (PJ.2.1)
+
+在今年12月4日已經發現擴散到至少24個國家。
+
+戴口罩、勤洗手、避開人群聚集的場，是最基本的預防方法。
+
+> 原文出處：[多麼恐怖的新消息：新的COVID-19 Variant，名稱：Perijove (PJ.2.1)](https://cofacts.tw/article/2kvfhxp49xlvn)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+### https://www.facebook.com/share/r/1PWMTYcKbd/?mibextid=wwXIfr
+
+*2026-12-12 12:57｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/1PWMTYcKbd/?mibextid=wwXIfr
+
+> 原文出處：[https://www.facebook.com/share/r/1PWMTYcKbd/?mibextid=wwXIfr](https://cofacts.tw/article/rkq3ctsv1wkk)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ### 立即聯絡 Apple 支援中心 Line：@615eyjvy，以防止您的 ID 被鎖定。
 
 *2026-12-12 12:57｜Cofacts 真的假的（社群查核資料）*
@@ -2525,31 +2549,3 @@ https://youtube.com/shorts/Q4y8KsKYDm4?si=GB5B2uNkve60tFoc
 早安 ~今天要開車去給桃園的阿姐送撥款下來的現金 目前辦理的額度和名額都不多了 早辦理早拿款 你這邊也需要現金 抓緊密我辦理了喔~
 
 > 原文出處：[早安 ~今天要開車去給桃園的阿姐送撥款下來的現金 目前辦理的額度和名額都不多了 早辦理早拿款 你這邊也需要現金 抓緊密我辦理了喔~](https://cofacts.tw/article/29lavzeqjau6l)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-### 台灣首例￼￼新冠PJ.2.1變異株￼￼‼️
-
-*2026-12-11 02:53｜Cofacts 真的假的（社群查核資料）*
-
-台灣首例￼￼新冠PJ.2.1變異株￼￼‼️
-
-症狀之一，皮膚碰水會痛。
-
-請準備好口罩、酒精+勤洗手！！
-
-因衛福部的宣傳費被大幅刪減，所以沒辦法有相關的文宣能提醒大家小心！！
-
-在此麻煩大家告訴大家彼此並多多注意！！
-
-> 原文出處：[台灣首例￼￼新冠PJ.2.1變異株￼￼‼️](https://cofacts.tw/article/33xbzmitmmjvf)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-### https://youtube.com/shorts/73-o3C5_BEw?si=ggN-skqjmBHp5Hbx
-
-*2026-12-11 02:45｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/73-o3C5_BEw?si=ggN-skqjmBHp5Hbx
-
-> 原文出處：[https://youtube.com/shorts/73-o3C5_BEw?si=ggN-skqjmBHp5Hbx](https://cofacts.tw/article/3812vzjbzq5cv)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

@@ -1326,6 +1326,8 @@ source switch
 
 This is a modal window.
 
+The media could not be loaded, either because the server or network failed or because the format is not supported.
+
 Beginning of dialog window. Escape will cancel and close the window.
 
 Text Color Opacity Text Background Color Opacity Caption Area Background Color Opacity

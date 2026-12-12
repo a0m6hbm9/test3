@@ -1,10 +1,10 @@
-### Blast at Serbian explosives factory kills 7, injures 1,300
+### Blast at Serbian explosives factory kills 11, injures 1,600
 
 *2026-12-12 12:41*
 
-An explosion at a Serbian explosives factory killed at least seven people and injured more than 1,300, authorities have said. Residents were evacuated from the area as firefighters battled the resulting fires.
+An explosion at a Serbian explosives factory killed at least 11 people and injured 1,600, authorities have said. Residents were evacuated from the area as firefighters battled the resulting fires.
 
-> 原文出處：[Blast at Serbian explosives factory kills 7, injures 1,300](https://www.dw.com/en/blast-at-serbian-explosives-factory-kills-7-injures-1-300/a-80206839?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+> 原文出處：[Blast at Serbian explosives factory kills 11, injures 1,600](https://www.dw.com/en/blast-at-serbian-explosives-factory-kills-11-injures-1-600/a-80206839?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

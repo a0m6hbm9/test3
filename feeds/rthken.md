@@ -1,3 +1,39 @@
+### 7 dead, injuries top 1,300 after blast in Serbia
+
+*2026-12-12 21:14*
+
+7 dead, injuries top 1,300 after blast in Serbia
+
+2026-12-12 HKT 21:14
+
+![Smoke and fire rise from the site of the explosion at an area housing a chemical industrial compound in Baric, Belgrade, Serbia. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881301_1_20261212211426.jpg&q=75)
+
+Smoke and fire rise from the site of the explosion at an area housing a chemical industrial compound in Baric, Belgrade, Serbia. Photo: Reuters
+
+A series of blasts ripped through an explosives manufacturer in a suburb of Serbia's capital Belgrade early on Saturday, killing seven people and injuring around 1,300 as nearby residential areas sustained widespread damage. The initial explosion occurred at around 3am local time (10am Hong Kong time) and was followed by several secondary blasts. Images shared on social media showed a ball of flame and a mushroom cloud reaching high into the night sky. The blasts shattered windows and ripped the roofs off houses, according to witnesses. Local officials ordered evacuations of areas near the facility run by Prva Iskra-Namenska Proizvodnja, a state-owned Serbian defence and chemical manufacturing company, located in Baric, roughly 20 km southwest of central Belgrade. A firefighter was among the seven people killed, Ivan Cvijovic, the deputy head of the Belgrade police department, told Serbia's parliamentary committees for defence and health. "There was a small explosion... A couple of minutes later, my wife and I went to the window to see what was going on and saw a red glow," said injured survivor Dusan Vasic. "Within about 10 seconds, a massive detonation hit and threw us across the room like ragdolls, completely wrecking the windows, doors, and everything else," he said. Serbian authorities said an investigation would establish whether the cause of the initial blast was an accident or sabotage. Established in 1938, the facility produces high explosives and defence materials for military and civilian use. "There are fatalities," Luka Causic, the head of the department for emergency situations at the interior ministry, told reporters, though he did not give a precise death toll. The blasts come at a complicated time for Serbia. A student-backed movement won a historic election to oust long-standing ruler Aleksandar Vucic in October, but it is yet to form a government. "We are not ruling out any possibility, including the possibility of sabotage," Bratislav Gasic, the outgoing defence minister, told Tanjug news agency. "The competent state authorities will thoroughly investigate all circumstances that led to this catastrophe." (Reuters)
+
+> 原文出處：[7 dead, injuries top 1,300 after blast in Serbia](https://news.rthk.hk/rthk/en/component/k2/1881301-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+### Evening News on TV32 - Dec 12
+
+*2026-12-12 20:45*
+
+Top stories for Saturday, Dec 12, 2026 ...
+
+Evening News on TV32 - Dec 12
+
+2026-12-12 HKT 20:45
+
+- Powerful explosions rip through an industrial area in Serbia, injuring over 700 people. - Authorities launch a probe after a man was found dead inside a toilet cubicle three days after he went for a jog. - Shoppers flock to Victoria Park as the annual Hong Kong Brands and Products Expo opens.
+
+Top stories for Saturday, Dec 12, 2026
+
+> 原文出處：[Evening News on TV32 - Dec 12](https://news.rthk.hk/rthk/en/component/k2/1881299-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
 ### Israel strikes in Gaza kill 4, including pregant woman
 
 *2026-12-12 19:42*
@@ -1975,49 +2011,3 @@ Alisson Becker insisted he is willing to extend his stay with Liverpool as specu
 Edited by Cecil Wong
 
 > 原文出處：[Alisson willing to extend Liverpool stay](https://news.rthk.hk/rthk/en/component/k2/1880822-20261209.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-### Bayern stunned in Champions League as Barca beat City
-
-*2026-12-09 07:54*
-
-Bayern stunned in Champions League as Barca beat City
-
-2026-12-09 HKT 07:54
-
-![A short-handed Bayern Munich were left stunned by Czech side Slavia Praha at the Allianz Arena. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880821_1_20261209073503.jpg&q=75)
-
-A short-handed Bayern Munich were left stunned by Czech side Slavia Praha at the Allianz Arena. Photo: Reuters
-
-![Raphinha netted his 101st career goal for Barcelona in a 2-1 win over Manchester City at Camp Nou. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880821_2_20261209073503.jpg&q=75)
-
-Raphinha netted his 101st career goal for Barcelona in a 2-1 win over Manchester City at Camp Nou. Photo: Reuters
-
-Bayern Munich went down to a stunning 5-3 home defeat against Slavia Prague in the Champions League on Tuesday, as Raphinha fired Barcelona to victory against Manchester City and reigning champions Paris Saint-Germain drew 1-1 away to Aston Villa. Bayern had gone 40 home games in the old group stage or new league phase of the Champions League without losing, a run going back 13 years to a 3-2 loss at the hands of City in December 2013. Almost nobody could have imagined that run ending at the hands of Czech champions Slavia, who had gone 24 games without winning in Europe's elite club competition. Their only previous victory in the Champions League proper had come in their first ever game, at home to Steaua Bucharest in 2007. Bayern have a long injury list, with Harry Kane among those missing, but they looked on course for a routine victory when Hiroki Ito put them in front inside five minutes on a snowy night at the Allianz Arena. But David Jurasek equalised and Oskar Kubiak put the visitors in front before another Jurasek goal made it 3-1 at half-time. Lennart Karl reduced the deficit, only for another Kubiak goal to make it 4-2. A superb Michael Olise strike again brought Bayern back to within one goal, but Mubarak Suleiman replied moments later to seal an unforgettable victory for Slavia. The result boosts their outside chances of finishing in the top 24 and making the knockout phase play-offs. Bayern, who had never previously conceded five at home in a European game, are currently 16th in the 36-team standings with eight points. "It was a great victory and a beautiful night," Jurasek told broadcaster Amazon Prime. "We've got no excuses. We can speak about it honestly in the dressing room but we can use this as a moment from which we must show a reaction," Bayern coach Vincent Kompany said. Barcelona are the new leaders with 15 points, the same number as Real Madrid, after beating City 2-1 at the Camp Nou. Missing the injured Lamine Yamal, Barca went ahead through Fermin Lopez on 34 minutes, but Erling Haaland equalised for City on 73 minutes with his sixth goal in five Champions League appearances this season. However, Raphinha is perhaps the form player in Europe just now and he won the game for the Spanish champions with a fine strike from a Dani Olmo lay-off. It was his 26th goal this season in all competitions. City are still well-placed to advance with 10 points from six games, but they have now won just one of their last seven matches in all competitions. PSG also have key players sidelined and their unbeaten record in the Champions League this season was under threat as Leon Goretzka fired Villa into the lead late in the first half in Birmingham. Nevertheless, centre-back Willian Pacho headed in the leveller on 89 minutes as PSG snatched a point and moved onto 14 points, one point behind the leading duo. Elsewhere, Manchester United had to settle for a 1-1 draw with RB Leipzig at Old Trafford, despite leading at half-time through a Mason Mount strike. Leipzig hit back through Ridle Baku just after the hour, leaving United with just one win in six games since Mauricio Pochettino became coach. They are 17th in the Champions League standings with eight points, behind Bayern on goal difference. They next host Bayern in late January. "I think disappointed because we didn't win but overall the performance was good," Pochettino said. "We're going to improve. It's only a matter of time." Elsewhere, Roma and Sporting drew 0-0 in Italy, while AEK Athens and Galatasaray drew 3-3 in Greece. Baris Alper Yilmaz scored twice for the Turkish visitors, but Angolan substitute Zini did likewise for AEK, including a stoppage-time equaliser. Kevin De Bruyne's late penalty gave Napoli a 2-1 home victory over Club Brugge, while Viking Stavanger kept their hopes of progress alive with a 3-2 success against Feyenoord in Norway. Ayoze Perez's brace set Villarreal on the way to a 4-2 win at home to Sabah of Azerbaijan. Arsenal host Real Madrid in the pick of Wednesday's matches. (AFP)
-
-Edited by Cecil Wong
-
-> 原文出處：[Bayern stunned in Champions League as Barca beat City](https://news.rthk.hk/rthk/en/component/k2/1880821-20261209.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-### Afghan strikes target Pakistan intelligence site
-
-*2026-12-09 07:51*
-
-Afghanistan's Defence Ministry said on Wednesday its forces carried out airstrikes in Pakistan's Balochistan p...
-
-Afghan strikes target Pakistan intelligence site
-
-2026-12-09 HKT 07:51
-
-![Afghanistan says it struck a facility linked to Pakistan's intelligence agency in Balochistan in response to Pakistani strikes against purported militants in Afghanistan (pictured). Social media screengrab: Attaullah Tarar/X via Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880824_1_20261209075145.jpg&q=75)
-
-Afghanistan says it struck a facility linked to Pakistan's intelligence agency in Balochistan in response to Pakistani strikes against purported militants in Afghanistan (pictured). Social media screengrab: Attaullah Tarar/X via Reuters
-
-Afghanistan's Defence Ministry said on Wednesday its forces carried out airstrikes in Pakistan's Balochistan province in retaliation for Pakistani strikes on Monday night, killing or wounding 24 Pakistani intelligence officers and military personnel. The ministry said the strikes, carried out at about 10.30pm local time, targeted a facility linked to Pakistan's Inter-Services Intelligence agency in the Nushki area of Balochistan province. The agency is the country's main military intelligence arm. The Afghan ministry accused the targets of being involved in training Islamic State militants intent on destabilising Afghanistan and supporting exile Afghan groups that aim to return to the country and create insecurity. "According to preliminary reports, the operation left 24 Pakistani intelligence and military officers, who had been repeatedly involved in conspiracies and plots against Afghanistan, killed or wounded," Afghanistan's Defence Ministry said in English on X, adding that Pakistani military facilities sustained significant damage. Afghanistan said if Pakistani forces "once again attempt to violate Afghanistan's territory, they will face an even stronger response." Reuters could not independently confirm the details of the latest strikes, which have reignited tensions between the neighbours after repeated cross-border skirmishes since early last year. Pakistan's military did not immediately respond to a request for comment early on Wednesday. The latest strikes followed Saturday's attack on the Reko Diq copper-gold mine project in Pakistan's Balochistan province, operated by Canada's Barrick Mining, which killed eight people, including two South Africans and an Australian. The separatist Baloch Liberation Front claimed responsibility. Pakistan said its airstrikes on Afghanistan killed more than three dozen militants linked to the attack. Pakistani Information Minister Attaullah Tarar said in a statement on Tuesday those killed included Sudais Baloch, whom he accused of acting as a liaison between India's external intelligence agency and Afghanistan's Taliban rulers. India denied the allegations and urged Pakistan to address its internal problems rather than blame others. New Delhi also condemned the Pakistani airstrikes. India's Foreign Ministry did not immediately respond to a request for comment early on Wednesday. Pakistan, which like India is a nuclear-armed nation, helped establish the Afghan Taliban in the early 1990s and initially welcomed its return to power in 2021. But relations have deteriorated over Islamabad's accusations that Kabul provides safe haven to militants responsible for attacks inside Pakistan. Islamabad has repeatedly accused Kabul of harbouring Pakistani Taliban and Baloch separatist militants. Afghanistan denies the allegations and accuses Pakistan of sheltering Islamic State militants, a charge Islamabad rejects. The neighbours have engaged in repeated cross-border clashes since October 2025, with fighting escalating earlier this year and killing hundreds. (Reuters)
-
-Edited by Cecil Wong
-
-> 原文出處：[Afghan strikes target Pakistan intelligence site](https://news.rthk.hk/rthk/en/component/k2/1880824-20261209.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
