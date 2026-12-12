@@ -1,6 +1,6 @@
 ## Burnham releases list of 54 events showing dealings with Manchester City
 
-*2026-12-11*
+*2026-12-11 21:30*
 
 The prime minister has insisted details of his dealings with the club will show he "acted in the right way".
 
@@ -10,7 +10,7 @@ The prime minister has insisted details of his dealings with the club will show 
 ---
 ## Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires
 
-*2026-12-11*
+*2026-12-11 22:08*
 
 Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.
 
@@ -20,7 +20,7 @@ Putin and Zelensky held separate calls with Trump to discuss a planned prisoner 
 ---
 ## Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine
 
-*2026-12-11*
+*2026-12-11 22:21*
 
 At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv
 
@@ -30,7 +30,7 @@ At least 25 are killed in strikes on buses in one city, after three senior Ukrai
 ---
 ## Outdated 'no water' advice for surgery patients scrapped by NHS
 
-*2026-12-12*
+*2026-12-12 00:11*
 
 Rather than stopping all fluid intake two hours before surgery, most patients will now be allowed to sip water right up to going under the knife, say new guidelines.
 
@@ -40,7 +40,7 @@ Rather than stopping all fluid intake two hours before surgery, most patients wi
 ---
 ## Harry, Meghan and ex-PMs' passports appear to have been exposed in breach
 
-*2026-12-11*
+*2026-12-11 20:56*
 
 The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.
 
@@ -50,7 +50,7 @@ The security researcher at the centre of the breach says he exposed flaws in six
 ---
 ## Who is 'ethical hacker' behind apparent passport details leak?
 
-*2026-12-11*
+*2026-12-11 18:21*
 
 Passport details appearing to belong to the Duke and Duchess of Sussex, French President Emmanuel Macron, former UK PM Boris Johnson and others were leaked.
 
@@ -60,7 +60,7 @@ Passport details appearing to belong to the Duke and Duchess of Sussex, French P
 ---
 ## Blind BBC News correspondent has surgery to remove both eyes
 
-*2026-12-11*
+*2026-12-11 21:21*
 
 Sean Dilley was born with congenital blindness and lost his remaining vision in 2014.
 
@@ -70,7 +70,7 @@ Sean Dilley was born with congenital blindness and lost his remaining vision in 
 ---
 ## One person killed in 'targeted attack on Muslim community' at Milwaukee mosque
 
-*2026-12-11*
+*2026-12-11 23:53*
 
 The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.
 
@@ -80,7 +80,7 @@ The 19-year-old suspect, who was fatally shot by an armed individual, wore body 
 ---
 ## Eritrea threatens UK with 'reciprocal measures' over visa ban
 
-*2026-12-11*
+*2026-12-11 19:32*
 
 The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.
 
@@ -90,7 +90,7 @@ The Eritrean government has accused the Home Secretary of misrepresenting its po
 ---
 ## MP Sultana quits Your Party she founded with Corbyn
 
-*2026-12-11*
+*2026-12-11 23:31*
 
 Coventry South MP Zarah Sultana says she was "subjected to smears and character assassination".
 
@@ -100,7 +100,7 @@ Coventry South MP Zarah Sultana says she was "subjected to smears and character 
 ---
 ## Ryanair reports data breach, affecting half a million passengers
 
-*2026-12-12*
+*2026-12-12 00:28*
 
 UK sales platform Gumtree also reported a "cyber-security incident" affecting private customer information.
 
@@ -110,7 +110,7 @@ UK sales platform Gumtree also reported a "cyber-security incident" affecting pr
 ---
 ## God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie
 
-*2026-12-11*
+*2026-12-11 14:55*
 
 The song's lyrics sparked fevered speculation, but McLean did reveal their secrets several years ago.
 
@@ -120,7 +120,7 @@ The song's lyrics sparked fevered speculation, but McLean did reveal their secre
 ---
 ## Lyse Doucet: Ousted and in opposition, Netanyahu is already plotting his comeback
 
-*2026-12-11*
+*2026-12-11 13:18*
 
 After decades in politics, the mantra "we don't resign, we fight" still defines his zeitgeist, writes BBC's chief international correspondent.
 
@@ -130,7 +130,7 @@ After decades in politics, the mantra "we don't resign, we fight" still defines 
 ---
 ## Worst A&Es for corridor care revealed - is your local hospital one of them?
 
-*2026-12-11*
+*2026-12-11 01:04*
 
 Half of the corridor cases last month were seen at just 26 of the 120 hospital trusts in England.
 
@@ -140,7 +140,7 @@ Half of the corridor cases last month were seen at just 26 of the 120 hospital t
 ---
 ## Eritreans flee to the mountains as military call-up intensifies
 
-*2026-12-11*
+*2026-12-11 18:56*
 
 The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.
 
@@ -150,7 +150,7 @@ The authorities are doubling down on a military call-up - targeting school dropo
 ---
 ## Will there be clear skies for the peak of the Geminid meteor shower?
 
-*2026-12-11*
+*2026-12-11 17:06*
 
 The Geminids are set to peak soon, so what are your chances of catching a glimpse?
 
@@ -160,7 +160,7 @@ The Geminids are set to peak soon, so what are your chances of catching a glimps
 ---
 ## Catherine hosts annual royal carol service at Westminster Abbey
 
-*2026-12-11*
+*2026-12-11 19:35*
 
 The Princess of Wales was joined by senior royals, stars and charity workers for her carol concert.
 
@@ -170,7 +170,7 @@ The Princess of Wales was joined by senior royals, stars and charity workers for
 ---
 ## Children allowed to keep gold jewellery worth €28,000 found in German woods
 
-*2026-12-11*
+*2026-12-11 15:11*
 
 The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May.
 
@@ -180,7 +180,7 @@ The children found the jewellery hidden inside a glass jar wrapped in two plasti
 ---
 ## Driving tests facing disruption from strike action next week
 
-*2026-12-11*
+*2026-12-11 22:00*
 
 The action could affect a range of driving tests although theory tests will go ahead as normal.
 
@@ -190,7 +190,7 @@ The action could affect a range of driving tests although theory tests will go a
 ---
 ## No decision has been made on BBC funding yet, says Burnham
 
-*2026-12-11*
+*2026-12-11 18:06*
 
 The prime minister tells the BBC he wants to find a solution that maximises public support for the corporation.
 
@@ -200,7 +200,7 @@ The prime minister tells the BBC he wants to find a solution that maximises publ
 ---
 ## World's oldest person dies aged 117
 
-*2026-12-11*
+*2026-12-11 20:27*
 
 Ethel Caterham, of Lightwater in Surrey, has died aged 117.
 
@@ -210,7 +210,7 @@ Ethel Caterham, of Lightwater in Surrey, has died aged 117.
 ---
 ## Scot convicted in Thailand after 'phone theft mistake' hopes to be home for Christmas
 
-*2026-12-11*
+*2026-12-11 18:34*
 
 Rory McColl is given a suspended jail sentence after claiming he mistakenly picked up a phone belonging to a German tourist.
 
@@ -220,7 +220,7 @@ Rory McColl is given a suspended jail sentence after claiming he mistakenly pick
 ---
 ## Napoleon sword sells for €3.16m but must remain permanently in France
 
-*2026-12-11*
+*2026-12-11 17:48*
 
 The sword is said to have been carried by Napoleon Bonaparte at the Battle of Marengo, which was key to his rise to emperor.
 
@@ -230,7 +230,7 @@ The sword is said to have been carried by Napoleon Bonaparte at the Battle of Ma
 ---
 ## Download now
 
-*2025-04-30*
+*2025-04-30 14:04*
 
 Top stories, breaking news, live reporting, and follow news topics that match your interests
 
@@ -240,7 +240,7 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 ---
 ## Lasers and Lies: Exposing the Beauty Blaggers
 
-*2026-12-11*
+*2026-12-11 06:00*
 
 Beauty dreams, missing machines and thousands of pounds lost. Nicola Goodwin investigates.
 
@@ -250,7 +250,7 @@ Beauty dreams, missing machines and thousands of pounds lost. Nicola Goodwin inv
 ---
 ## Poppy Jay explores the appeal of being a tradwife
 
-*2026-11-16*
+*2026-11-16 06:00*
 
 Happy homemaker or modern-day submission? Poppy Jay steps inside the world of tradwives
 
@@ -260,7 +260,7 @@ Happy homemaker or modern-day submission? Poppy Jay steps inside the world of tr
 ---
 ## Littler sweeps past Kist to start Worlds title defence
 
-*2026-12-11*
+*2026-12-11 22:52*
 
 Luke Littler starts his PDC World Championship title defence with a comfortable 3-0 victory over Christian Kist.
 
@@ -270,7 +270,7 @@ Luke Littler starts his PDC World Championship title defence with a comfortable 
 ---
 ## Rosenior, a Paris derby and the Ligue 1 title race
 
-*2026-12-11*
+*2026-12-11 16:57*
 
 Liam Rosenior takes his Paris FC side across the road to rivals PSG on Saturday with both sides having eyes on the Ligue 1 title.
 
@@ -280,7 +280,7 @@ Liam Rosenior takes his Paris FC side across the road to rivals PSG on Saturday 
 ---
 ## What time are the ringwalks? All you need to know about Fury v Joshua
 
-*2026-12-11*
+*2026-12-11 23:38*
 
 All you need to know about the WBA 'super' heavyweight world-title fight between Tyson Fury and Anthony Joshua in Cardiff.
 
@@ -290,7 +290,7 @@ All you need to know about the WBA 'super' heavyweight world-title fight between
 ---
 ## When the world stopped for Cardiff's first Battle of Britain
 
-*2026-12-11*
+*2026-12-11 08:47*
 
 Before Tyson Fury v Anthony Joshua, Cardiff was the stage for the remarkable story of Frank Bruno and Lennox Lewis' 1993 world title fight.
 
@@ -300,7 +300,7 @@ Before Tyson Fury v Anthony Joshua, Cardiff was the stage for the remarkable sto
 ---
 ## Northampton seize victory at Stade in Champions Cup
 
-*2026-12-11*
+*2026-12-11 22:01*
 
 Northampton close in on the knockout stages of the Champions Cup as young guns Archie McParland and James Pater shine in a hard-fought victory away to Stade Francais in Paris.
 
@@ -310,7 +310,7 @@ Northampton close in on the knockout stages of the Champions Cup as young guns A
 ---
 ## England to face Colombia and Denmark - full World Cup draw & Lionesses' route to final
 
-*2026-12-11*
+*2026-12-11 17:44*
 
 England are drawn with Denmark, Colombia and Morocco in their group for the 2027 Women's World Cup.
 

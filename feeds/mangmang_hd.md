@@ -1,6 +1,6 @@
 ## 说中文的异乡：中国留学生在马来西亚的亲近与隔阂
 
-*2026-11-23*
+*2026-11-23 09:30*
 
 ![MANG MANG Editorial's avatar](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75)
 
@@ -196,7 +196,7 @@
 ---
 ## 一开始我以为，这是“他们的事情”：当华语青年选择走进欧洲社运现场
 
-*2026-11-14*
+*2026-11-14 07:01*
 
 “以前在中国国内，她多少觉得自己没有机会建立政治参与的路径。不过在巴黎目睹了一场又一场示威的发生，她开始将眼前的经历与原本陌生的政治概念连结起来。”
 
@@ -388,7 +388,7 @@ Bolona也同样观察到，亚裔作为抗议参与者，似乎往往因为“�
 ---
 ## “窄门之后，仍是窄门”：签证收紧后，在日华人的去与留
 
-*2026-11-03*
+*2026-11-03 14:19*
 
 “他本就为了在中国做生意充满不确定性，才带着一家人来到日本，却又因为日本的签证政策变动而不得不面临新的身份危机。”
 
@@ -554,7 +554,7 @@ BS认为，日本对外来居民一直不友好，根源之一在于“它在法
 ---
 ## 再谈女巫店论战：性解放语言时至今日已“不合时宜”了吗？
 
-*2026-09-13*
+*2026-09-13 10:37*
 
 ![MANG MANG Editorial's avatar](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75)
 
@@ -636,7 +636,7 @@ BS认为，日本对外来居民一直不友好，根源之一在于“它在法
 ---
 ## 从“同志”说起：华语世界性少数群体的命名之旅
 
-*2026-08-31*
+*2026-08-31 12:50*
 
 “身份词语的更迭，是我们在寻找出路——从1989年挪用“同志”破冰，到互联网早期的社群集结；从“拉拉”讲出女同性恋的独立性，到“酷儿”挑战主流的异性恋框架；再到如今面对审查机器，大家退回社交网络，用‘通讯录’和‘室友’这样的暗语在夹缝中生存。”
 
@@ -782,7 +782,7 @@ Erica提到在做活动时，大家不再纠结于定义身份，而更看重在
 ---
 ## 重新发明“我们”：澳洲不同世代华人酷儿的归属
 
-*2026-08-20*
+*2026-08-20 11:23*
 
 ![MANG MANG Editorial's avatar](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75)
 
@@ -924,7 +924,7 @@ Cedric被这句话激怒了。 那时群里已经聚集了一千多人。他看�
 ---
 ## 打开一扇不必走进的门：当同婚倡导碰上毁婚废家
 
-*2026-08-08*
+*2026-08-08 11:06*
 
 ![MANG MANG Editorial's avatar](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75)
 
@@ -1054,7 +1054,7 @@ Kole还记得2019年5月台湾同婚法案通过的那一天，他在大雨中�
 ---
 ## 铁栏内的“春游”：重庆反虐狗集会，从和平互助到暴力清场
 
-*2026-07-21*
+*2026-07-21 09:39*
 
 一场最初诉求不过是“把小狗要回来”的集会，为何最后会演变到这一步？
 
@@ -1216,7 +1216,7 @@ Kole还记得2019年5月台湾同婚法案通过的那一天，他在大雨中�
 ---
 ## “你好，我是獵人！”：开书店的人和读书的人
 
-*2026-07-18*
+*2026-07-18 04:30*
 
 ![MANG MANG Editorial's avatar](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75)
 
@@ -1336,7 +1336,7 @@ Kole还记得2019年5月台湾同婚法案通过的那一天，他在大雨中�
 ---
 ## 大学校门到底挡住了谁：在后疫情时代讨论校园开放
 
-*2026-07-12*
+*2026-07-12 10:29*
 
 从武汉大学开放争议到“大学高中化”，校园开放之争背后，是青年对大学、安全与自由的不同想象。
 
@@ -1396,7 +1396,7 @@ Kole还记得2019年5月台湾同婚法案通过的那一天，他在大雨中�
 ---
 ## 超越“美食旅行”与“恋殖”争议：《台湾漫游录》为何引发公共讨论？
 
-*2026-07-04*
+*2026-07-04 13:10*
 
 《台湾漫游录》为什么被批评“恋殖”，又被视为台湾文学的重要时刻？
 
@@ -1506,7 +1506,7 @@ Kole还记得2019年5月台湾同婚法案通过的那一天，他在大雨中�
 ---
 ## 碰壁的自由：TA们在外媒做中国新闻
 
-*2026-06-05*
+*2026-06-05 08:01*
 
 外媒给他带来的破灭感不像中国政府的审查那样：“那种‘铁拳’般的物理攻击其实比较明显，但是外媒里的这些糟心事，像一种‘法术或化学攻击’。它在你身边，却摸不着，也不能用非常简单的‘极权’‘威权’去解释和批判。”
 
@@ -1656,7 +1656,7 @@ Julian则将希望寄托在中文独立媒体上。他期待未来能够有可�
 ---
 ## 「反辱女词」网络运动：是书写平等还是文化审查？
 
-*2026-06-23*
+*2026-06-23 10:15*
 
 ![MANG MANG Editorial's avatar](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75)
 
@@ -1746,7 +1746,7 @@ Julian则将希望寄托在中文独立媒体上。他期待未来能够有可�
 ---
 ## 爱泼斯坦文件，与一场未竟的公民追索
 
-*2026-04-25*
+*2026-04-25 12:26*
 
 “在他们之中，有甘愿放弃隐私、几十年如一日发声的受害者，有为受害者争取公义的律师，有匿名检举的吹哨人，有幕后调查的记者，也有持续为公开文件倡议的非政府组织等。”
 
@@ -1910,7 +1910,7 @@ Julian则将希望寄托在中文独立媒体上。他期待未来能够有可�
 ---
 ## 追踪ICE的人：美国草根大众的移民保卫战
 
-*2026-04-05*
+*2026-04-05 15:03*
 
 “我想这其中最振奋人心的部分在于：在任何一个社区里，都有人为争取（移民）释放而努力的。”
 
@@ -2038,7 +2038,7 @@ Zhang是在朋友介绍下与两个当地的美国草根社运组织者取得联
 ---
 ## 女人真的无国家吗？一场“简中女”争议，与无法共用的认同座标
 
-*2026-03-20*
+*2026-03-20 10:56*
 
 ![MANG MANG Editorial's avatar](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75)
 
@@ -2174,7 +2174,7 @@ Zhang是在朋友介绍下与两个当地的美国草根社运组织者取得联
 ---
 ## 一个打破玻璃天花板的女首相，并不会给日本更加性别平等的未来
 
-*2026-03-08*
+*2026-03-08 11:31*
 
 “改变现状需要一群女性，而非一个高市早苗。”
 
@@ -2290,7 +2290,7 @@ Zhang是在朋友介绍下与两个当地的美国草根社运组织者取得联
 ---
 ## 莽莽再出发：来自编辑部的新年信
 
-*2026-03-03*
+*2026-03-03 14:34*
 
 在这个春天，正式作为独立媒体的莽莽，将会走上怎样新的旅途？
 
@@ -2330,7 +2330,7 @@ Zhang是在朋友介绍下与两个当地的美国草根社运组织者取得联
 ---
 ## 银幕亮起之前：欧洲华语独立放映的日常时刻
 
-*2026-02-15*
+*2026-02-15 14:26*
 
 “华语独立放映”的生态不仅广阔，这个分类本身也正在被各个组织所处的不同现实撕扯。
 
@@ -2418,7 +2418,7 @@ Zhang是在朋友介绍下与两个当地的美国草根社运组织者取得联
 ---
 ## 夹在两地的人：当大陆青年走进大埔火灾现场
 
-*2026-01-19*
+*2026-01-19 18:14*
 
 “你有帮手，有出一份力，就会觉得你更加属于这个社会。”
 
@@ -2580,7 +2580,7 @@ Marwan回到大陆后，感受到强烈的落差。几天前，大陆媒体还�
 ---
 ## 站在2025回头望：关于中国失业的7个关键词
 
-*2025-12-15*
+*2025-12-15 12:03*
 
 “我失业近一年了，没法领失业金，是不是不在统计范围啊。”
 
@@ -2668,7 +2668,7 @@ Marwan回到大陆后，感受到强烈的落差。几天前，大陆媒体还�
 ---
 ## 香港的竹棚，是中国制度优越的证据吗？
 
-*2025-11-28*
+*2025-11-28 01:22*
 
 面对香港大埔的火灾，一些简中网络舆论对竹棚设施极尽指责，似乎为了证明中国比香港更进步。
 
@@ -2724,7 +2724,7 @@ Marwan回到大陆后，感受到强烈的落差。几天前，大陆媒体还�
 ---
 ## 这堂公民政治课，来到了第二节——荷兰大选中的华人政治参与缩影
 
-*2025-11-26*
+*2025-11-26 12:03*
 
 “华人在荷兰并不需要单一的声音，需要的是多样性。只有在所有政治光谱中都拥有华人的身影，华人在荷兰的政治中才拥有了韧性。”
 
@@ -2810,7 +2810,7 @@ Marwan回到大陆后，感受到强烈的落差。几天前，大陆媒体还�
 ---
 ## 逆向行驶或混声合唱：台湾排跨争议中的两场性别运动游行
 
-*2025-11-08*
+*2025-11-08 10:02*
 
 “当社会预设‘应该怎么爱人、谁应该成为什么样的人’，这股保守力量影响着所有人的生活。”
 
@@ -2922,7 +2922,7 @@ Marwan回到大陆后，感受到强烈的落差。几天前，大陆媒体还�
 ---
 ## 中泰国家的威权同谋，和民间的艺术团结行动
 
-*2025-10-25*
+*2025-10-25 09:00*
 
 2025年7月，曼谷，有一场题为“威权团结”的展览，被中国政府施压，要求撤下藏族、香港和维吾尔族艺术家的作品。开幕后的三天，部分展品被移除，展览介绍中“香港”、“西藏”和“维吾尔”等字样以及相关艺术家的名字都被黑色胶布遮挡。10月12日，一群来自香港、中国、台湾和泰国，经历过中国当局审查的观众们，发起了一项艺术/社会行动，来表达共同的抗议。
 
@@ -2988,7 +2988,7 @@ Mia是一位参与本次行动的香港艺术家， ta谈到香港在国安法�
 ---
 ## 杨斌的柏林：做一个孤独而自由的异乡人
 
-*2025-10-07*
+*2025-10-07 09:00*
 
 “这让我狠狠体验了一把祖国的‘伟大’，以及背‘井’离乡的深刻含义。在我看来，那与其说是背在我背上，不如说是刻在我背上的‘井’，是每个中国人几乎穷尽一生也无法摆脱的重负。”
 
@@ -3102,7 +3102,7 @@ Queen是拜访我的第一个客人，也是我在柏林的第一个朋友。记
 ---
 ## 乐迷和乐队在行动：想象一个女权精神的音乐现场
 
-*2025-09-01*
+*2025-09-01 18:01*
 
 中国摇滚圈的MeToo行动，亦随着2018年的MeToo浪潮而起。尽管这一切实在太困难，被指控者很少受到应有的惩罚；但有乐迷们持续在进行反性骚扰行动，亦有许多人开始办女权议题的演出。在艰难处境中的ta们说：“有的东西就是只要你体验过一次，你就会知道ta很重要。”
 
@@ -3264,7 +3264,7 @@ runrunrun乐队-窦朝：https://chinadigitaltimes.net/chinese/590888.html
 ---
 ## 游走在多重边缘：在英华语酷儿小组的困境与抗争
 
-*2025-08-01*
+*2025-08-01 08:20*
 
 边缘者的聚集、探索、实践皆难能可贵，“我们的行动如果能够影响到一些人，哪怕只有一个人，就已经非常重要。”
 
@@ -3498,7 +3498,7 @@ Civil Society News. (2020年9月10日). Covid fund for BAME charities was seven 
 ---
 ## 当“暴女运动”闯入中国：女性/酷儿摇滚乐迷的反叛和自由
 
-*2025-08-24*
+*2025-08-24 19:51*
 
 在摇滚乐这层由认同、崇拜、幻想构成的滤镜下，性同意是否能真正实现？女性音乐工作者的成果，是否总被隐于结构性的性别歧视里？
 
@@ -3616,7 +3616,7 @@ Tara Rodgers (2010). Pink Noises: Women on Electronic Music and Sound. Duke Univ
 ---
 ## 漫画 | “点儿”里的喜糖：一位男同志的八十年代回忆
 
-*2025-06-28*
+*2025-06-28 09:01*
 
 这是一个陈年的故事，来自上世纪八十年代。彼时的同志人群还受制于“流氓罪”的阴影之下。大家聚集于“点儿”（大多数为公园等场所），交换情感和欲望；而警察也常出没于此，抓捕那些“不符合规范”的人们……
 
@@ -3654,7 +3654,7 @@ Tara Rodgers (2010). Pink Noises: Women on Electronic Music and Sound. Duke Univ
 ---
 ## 漫画 | 那年之后只有喜丧
 
-*2025-06-06*
+*2025-06-06 20:55*
 
 这是一个虚构的故事。小区要拆迁了，但有一位“钉子户”老太太极尽干涉，在居委会门口把邻居和领导骂了个遍，也成为了所有人的眼中钉。时光倒回年轻的妇人时期，她独身抚养自己的儿子，在1988年，她曾送儿子登上火车去北京上大学……
 
@@ -3698,7 +3698,7 @@ Tara Rodgers (2010). Pink Noises: Women on Electronic Music and Sound. Duke Univ
 ---
 ## 消失的穷酷儿，无法进入的共同体
 
-*2025-06-14*
+*2025-06-14 20:33*
 
 酷儿这一身份是折叠的。在一二线城市成长、和在县城或小镇成长起来的酷儿个体可能拥有完全不同的学业和职业背景、身份认同历程、社群经验；底层的或经济更加脆弱的酷儿，可能也更难现身，去讲述自己的故事和困境……
 
@@ -3762,7 +3762,7 @@ Tara Rodgers (2010). Pink Noises: Women on Electronic Music and Sound. Duke Univ
 ---
 ## 深度报道｜中国互联网审核员的罪与罚
 
-*2024-08-28*
+*2024-08-28 12:06*
 
 生长在“互联网一代”的人，同时也是在墙内长大的一代，ta们的一些人长大后成为了互联网审核员。我们不禁会问起，这样庞大的互联网审核系统是如何运转的？系统中的人如何使这套机器有效运行？而身处于“螺丝钉”之位上的人们，ta们的故事往往隐身，被这个强大的系统本身所过滤掉，鲜有人知。《莽莽》特约作者采访了多位互联网大厂审核员，聆听ta们谈“墙”、谈“圈禁下的人生”。
 
@@ -4002,7 +4002,7 @@ Tara Rodgers (2010). Pink Noises: Women on Electronic Music and Sound. Duke Univ
 ---
 ## 港狱虹援：铁窗内外的跨儿行动者
 
-*2024-08-02*
+*2024-08-02 18:06*
 
 赖可是一位中国跨性别行动者，她与伙伴们一同为遭遇家暴和社会隔绝的跨性别群体提供救助、庇护和自杀干预工作，亦承受着来自国家和跨儿受助者家庭的双重压力。2023年初，赖可决定出国，但在出境香港时遭到拘捕和关押。监狱之外，跨性别的救助行动仍在继续。无论是持续关注赖可的案件进度，或是紧急救援被限制人身自由的伙伴，或为自杀伙伴留下一份小小档案，每个个体于无助和痛苦之中寻得一丝光线或一根稻草，以此来对抗深渊。
 
@@ -4144,7 +4144,7 @@ Christine不知道的是，赖可为紫风写了一篇长长的悼文。不幸�
 ---
 ## 我们的反性骚扰实践：责任、关怀与自治
 
-*2024-06-07*
+*2024-06-07 16:14*
 
 作者 / 吕泉靖 莽莽日前已刊发一篇揭露社运圈反性骚扰现象的报道，呈现了性骚扰于社运环境中的隐秘伤害。在「撬动冰山」、曝光问题之后，如何带着反思继续行动，是本文想直面的议题。我们试图通过走近个别性骚扰事件的处理过程，窥见年轻一代草根行动者社群应对性骚扰相关议题时的进展与困境，也通过受访伙伴和作者的反思，来探讨社运中反性骚扰行动的价值和可能性。 本文中的一手经验和感受，主要来自活跃在海外各地年轻一代社运社群的伙伴，除了都参与处理过社群内或社群间的性骚扰事件，有的伙伴也曾是性骚扰事件的当事人和支援者。作为关键词的「社群」是一个相对宽泛的概念，它既包括具有核心团队、成员之间具有情感联结的长期社群，又包含由单个活动连接起陌生人的松散社群，两者之间往往也有所交叠。而「社群」概念的模糊和复杂性，也正是文章透过反性骚扰这个议题想要探讨的。
 
@@ -4264,7 +4264,7 @@ MeToo运动的意义包括让个体看见彼此、让受害者和行动者去原
 ---
 ## 特别策划·试读 | 在中国做同运，如缝补长卷画布——六位中国同志运动家的二十年
 
-*2025-03-07*
+*2025-03-07 14:03*
 
 我们试图勾勒出中国同志的运动之旅。这也是一场现身之旅。
 
@@ -4434,7 +4434,7 @@ Sam说：希望这次大会就像中国共产党第一次代表大会一样，�
 ---
 ## 天堂或悖论：中国酷儿的泰国骄傲月见闻
 
-*2025-02-23*
+*2025-02-23 11:05*
 
 2025年1月23日，泰国同性婚姻法案正式生效。在此之前，泰国已成为中国跨性别者寻求性别肯定手术、中国LGBTQ+群体参与骄傲节的理想之地。本文作者认为，泰国在友好的表象下有着自己的社会问题和抗争脉络；看到遍地有中文标识的商店招牌，也意识到当地经济依赖于中国游客，而自己作为走出来的中国行动者，有责任了解更多当地的历史和观点、甚至加入ta们的抗争。
 
@@ -4534,7 +4534,7 @@ https://www.amnesty.org/en/latest/news/2024/05/thailand-state-backed-digital-vio
 ---
 ## 为无性恋正名：我们因何聚拢成“家”
 
-*2025-01-28*
+*2025-01-28 11:12*
 
 无性恋，指感受不到性吸引力的人，但根据个人感受性吸引力的强弱、频率和产生模式的不同，它也是一个包含诸多定义和描述的光谱。本文通过对多位受访者的采写，呈现了各自“无性”的经历和感受。
 
@@ -4720,7 +4720,7 @@ Yahoo 新闻. 终院限港府两年内承认同性关系 同志团体倡増设�
 ---
 ## “洋抖难民”涌入小红书：复归的地球村还是隐形的柏林墙？
 
-*2025-01-26*
+*2025-01-26 13:00*
 
 在防火墙坚固不倒、算法精准推送、审查力度严格的前提下，“小红书外交”能否打破来自两个国家的人们的壁垒，翻译功能是否得以穿透语言的误区，爱好社区又能否让友谊延续下去，我们还需等待浪潮退去后留下的现实。
 
@@ -4792,7 +4792,7 @@ TikTok与联邦政府的龃龉由来已久。去年4月，拜登政府签署法�
 ---
 ## 译介 | 当你每天都实践自己的价值观时，就不需要感到“行动者内疚”
 
-*2025-01-22*
+*2025-01-22 12:02*
 
 When You Live Your Values Every Day, There's No Need for Activist Guilt——回答读者关于决策疲劳、组织策略（organizing tactics）以及永远做得“不够”的羞耻的问题。
 
@@ -4912,7 +4912,7 @@ When You Live Your Values Every Day, There's No Need for Activist Guilt——回
 ---
 ## 在台湾街头，一场由八位大学生主办的METOO游行
 
-*2024-04-22*
+*2024-04-22 14:06*
 
 ![MANG MANG Editorial's avatar](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75)
 
@@ -5030,7 +5030,7 @@ MeToo行动常常招致“以大局为重”这一名由的打压。原先在某
 ---
 ## 记录、治愈与反抗：一场诞于东京的华语METOO艺术展
 
-*2024-04-01*
+*2024-04-01 08:30*
 
 「如果说四年前的“米兔在中国”展是高潮时的叠影，那么四年后的这场东京MeToo展便是回声，是浪潮续起时的风帆，亦是崭新时代开启时一处小小的注脚。」——题记
 
@@ -5166,7 +5166,7 @@ MeToo事件里，发声与记录的第一阶段过去后，便会迎来第二个
 ---
 ## 破坏“大局”，撬动冰山：华语社运圈的反性骚扰控诉、抗争和团结
 
-*2024-02-17*
+*2024-02-17 17:59*
 
 “我们不要就这么算了！”——《人选之人：造浪者》
 
@@ -5328,7 +5328,7 @@ S本人也参与了该线上讨论，她说：“当初我参加这个活动是�
 ---
 ## 写在台湾大选之后：not my president, but my duty
 
-*2024-01-31*
+*2024-01-31 09:00*
 
 如今大选已经尘埃落定，但民主不只关乎胜败。外界和政党最关注的莫过于选举结果和政治权力的分配，而作为一个人—— 一个来自中国，从来没有参与过自由选举的人，我来到台湾不只是观看一场选举，更是想看民主是什么，人民和民主的距离与关系，以及民主的语言。 ｜作者：風泰
 
@@ -5428,7 +5428,7 @@ S本人也参与了该线上讨论，她说：“当初我参加这个活动是�
 ---
 ## 莽莽×热风 | 高悬穹苍的那颗星
 
-*2024-01-28*
+*2024-01-28 20:38*
 
 ![MANG MANG Editorial's avatar](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75)
 
@@ -5620,7 +5620,7 @@ Q：她身上是否存在与中国传统的冲突，又是怎么处理的呢？
 ---
 ## 2024新年献词｜在黑暗中行走，也在雾中行走
 
-*2023-12-31*
+*2023-12-31 20:38*
 
 ![MANG MANG Editorial's avatar](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75)
 
@@ -5652,7 +5652,7 @@ Q：她身上是否存在与中国传统的冲突，又是怎么处理的呢？
 ---
 ## 特别面孔｜编辑手记：一个延长的709: “律师的律师”李昱函的执着与不屈
 
-*2023-11-22*
+*2023-11-22 11:15*
 
 莽莽为何关注这位年长的人权捍卫者的故事？
 
@@ -5682,7 +5682,7 @@ Q：她身上是否存在与中国传统的冲突，又是怎么处理的呢？
 ---
 ## 特別面孔｜一个延长的709: “律师的律师”李昱函的执着与不屈
 
-*2023-11-20*
+*2023-11-20 11:31*
 
 李昱函，曾经是一名为了儿子维权的母亲，数年前选择踏上更加危险的道路：成为一名人权律师。在代理了709镇压中的王宇案后，她正在面临报复。如今，她已经在看守所里度过了六年，刚刚过完74岁生日。“人民”法院一纸迟来的判决决定了她还要再等待半年时间才能回家。
 
@@ -5920,7 +5920,7 @@ Q：她身上是否存在与中国传统的冲突，又是怎么处理的呢？
 ---
 ## 在离散时代，一个新的 “我们”
 
-*2023-10-27*
+*2023-10-27 16:05*
 
 这篇文章来自一位柏林社群行动者“秦晓洁”的投稿。作为一名典型的“留德华”，Ta从为自己起的德语名字出发，讲述了自己从赴德读语言班到大学再到工作后关于身份认同的心路历程。而当Ta参与过在柏林的勃兰登堡门举行的乌鲁木齐大火遇难者烛光悼念活动后，Ta的想法却突然发生了转变：不想再成为“融入”，不想再成为“他者”了。
 
@@ -6000,7 +6000,7 @@ Q：她身上是否存在与中国传统的冲突，又是怎么处理的呢？
 ---
 ## 白纸之后，伦敦社群实践的三种可能性
 
-*2023-10-25*
+*2023-10-25 15:09*
 
 这是对三位伦敦运动社群行动者的采访，他们来自中国反贼（China Deviants）、伦敦女权开放麦（50 shades of feminism）、左翼中国学生联盟（Left Chinese Student Association）。
 
@@ -6114,7 +6114,7 @@ Q：她身上是否存在与中国传统的冲突，又是怎么处理的呢？
 ---
 ## 专访黄台仰：最重要乃维持身份认同（下）
 
-*2023-10-22*
+*2023-10-22 09:37*
 
 本文是“离散时代”系列文章中的第一篇的下篇。带着对身份认同问题的困惑，《莽莽》采访了离散港人行动家黄台仰、伦敦社群，并收到一份来自柏林社群的投稿。我们试着透过这三份讨论样本，定格海外华人在近一段时间里的反思、行动，也希望通过离散港人的经验为其他社群提供启发。
 
@@ -6196,7 +6196,7 @@ China Wahl Check是Freiheit für Hongkong e.V.结合 2021 年德国联邦议院�
 ---
 ## 专访黄台仰：最重要乃维持身份认同（上）
 
-*2023-10-20*
+*2023-10-20 16:34*
 
 带着对身份认同问题的困惑，《莽莽》采访了离散港人行动家黄台仰、伦敦社群，并收到一份来自柏林社群的投稿。我们试着透过这三份讨论样本，定格海外华人在近一段时间里的反思、行动，也希望通过离散港人的经验为其他社群提供启发。
 
@@ -6294,7 +6294,7 @@ Freiheit für Hongkong e.V. 是一个总部设在柏林的非营利性协会。�
 ---
 ## Uyghurs Left in Lurch After Zero- COVID
 
-*2023-10-12*
+*2023-10-12 14:00*
 
 ![MANG MANG Editorial's avatar](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75)
 
@@ -6422,7 +6422,7 @@ The Bingtuan: China’s Paramilitary Colonizing Force in East Turkestan 04.2018 
 ---
 ## 日记 |《我们在墙的这头》
 
-*2023-08-07*
+*2023-08-07 22:00*
 
 ![MANG MANG Editorial's avatar](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75)
 
@@ -6538,7 +6538,7 @@ Thanks for reading 《莽莽》杂志! Subscribe for free to receive new posts a
 ---
 ## #不要算了 | 为了未来的陈述与质问
 
-*2023-07-31*
+*2023-07-31 22:02*
 
 ![MANG MANG Editorial's avatar](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75)
 
@@ -6584,7 +6584,7 @@ Thanks for reading 《莽莽》杂志! Subscribe for free to receive new posts a
 ---
 ## 告读者 | 关于这段时间的我们
 
-*2023-06-04*
+*2023-06-04 21:21*
 
 ![MANG MANG Editorial's avatar](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75)
 
@@ -6628,7 +6628,7 @@ Thanks for reading 《莽莽》杂志! Subscribe for free to receive new posts a
 ---
 ## 特约撰稿｜“以我们朋友的鲜血起誓，我们将坚守到最后一刻。”
 
-*2023-05-11*
+*2023-05-11 20:42*
 
 “Oath to our friend’s blood, we will stay till the end of this way.”
 
@@ -6660,7 +6660,7 @@ Thanks for reading 《莽莽》杂志! Subscribe for free to receive new posts a
 ---
 ## 海外抗争多面体｜想象一个全新的未来
 
-*2023-05-10*
+*2023-05-10 18:23*
 
 ![MANG MANG Editorial's avatar](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75)
 
@@ -6756,7 +6756,7 @@ Thanks for reading 《莽莽》杂志! Subscribe for free to receive new posts a
 ---
 ## 我们这一代人因为缺乏经验 而被动，因此需要更努力去找到一个答案
 
-*2023-05-10*
+*2023-05-10 18:19*
 
 ![MANG MANG Editorial's avatar](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75)
 
@@ -6824,7 +6824,7 @@ Thanks for reading 《莽莽》杂志! Subscribe for free to receive new posts a
 ---
 ## 清零政策之后，维吾尔人仍身陷囹圄
 
-*2023-05-05*
+*2023-05-05 18:26*
 
 ![MANG MANG Editorial's avatar](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75)
 
@@ -6958,7 +6958,7 @@ The Bingtuan: China’s Paramilitary Colonizing Force in East Turkestan 04.2018 
 ---
 ## 圆桌｜海外抗议，星火燎原
 
-*2023-05-05*
+*2023-05-05 18:22*
 
 ![MANG MANG Editorial's avatar](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75)
 
@@ -7126,7 +7126,7 @@ Tabitha（美国）： 因為不知道所以才需要練習，activism不是一�
 ---
 ## “Oath to our friend’s blood, we will stay till the end of this way.”
 
-*2023-05-01*
+*2023-05-01 19:25*
 
 ![MANG MANG Editorial's avatar](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75)
 
@@ -7160,7 +7160,7 @@ Thanks for reading 莽莽 MANG MANG! Subscribe for free to receive new posts and
 ---
 ## 2022年度回顾｜从案头到街头： 双重历史责任下的抉择
 
-*2023-04-03*
+*2023-04-03 18:28*
 
 ![MANG MANG Editorial's avatar](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75)
 
@@ -7256,7 +7256,7 @@ Thanks for reading 莽莽 MANG MANG! Subscribe for free to receive new posts and
 ---
 ## 2022年度回顾｜隔离点上的心理工作者： 助人者还是维稳工具
 
-*2023-04-02*
+*2023-04-02 18:24*
 
 在“2022年度回顾”栏目中，《莽莽》邀请了多位人士回顾与评价过去一年的点滴细节，我们希望以此记录时代洪流下的细枝末节，建立起不同视角下普通人的“历史记忆”。本文来自讲述者三：P，心理咨询师，驻点在某隔离酒店工作三个月余。
 
@@ -7360,7 +7360,7 @@ Trigger Warning：文内提及精神疾病相关名词。
 ---
 ## 2022年度回顾｜离开是为了不再回来：一位跨性别者决定寻求庇护
 
-*2023-04-01*
+*2023-04-01 18:31*
 
 在“2022年度回顾”栏目中，《莽莽》邀请了多位人士回顾与评价过去一年的点滴细节，我们希望以此记录时代洪流下的细枝末节，建立起不同视角下普通人的“历史记忆”。本文来自讲述者二：王，长居东北，跨性别者。ta在这个冬天离开中国寻求庇护。
 
@@ -7418,7 +7418,7 @@ Trigger Warning：文内提及精神疾病相关名词。
 ---
 ## 《莽莽》Vol.1 - 留白留自由 编辑手记
 
-*2023-03-01*
+*2023-03-01 19:18*
 
 距2022年11月《莽莽》团队正式成立，至今已有两个月。在这短暂的历史瞬间里，我们经历了海外各地华人反对极权的抗争运动之兴起，也见证了国内白纸运动的“昙花一现”。如今抗争运动的潮水似乎渐渐退去，许多声音、图像、记忆与思想随着时间流逝，在审查中被抹去。但这并不意味着一切已经恢复平静，一切，也不可能再回到历史发生前的平静。在这人群散去的大地之下，还有滚烫的岩浆在暗自涌动。
 
@@ -7458,7 +7458,7 @@ Trigger Warning：文内提及精神疾病相关名词。
 ---
 ## 2023年新年献词 | 想象更好的明天
 
-*2023-01-01*
+*2023-01-01 19:27*
 
 ![MANG MANG Editorial's avatar](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75)
 
@@ -7492,7 +7492,7 @@ Trigger Warning：文内提及精神疾病相关名词。
 ---
 ## 与香港跨儿活动家对话：谁要一个完美QUEER？
 
-*2024-08-13*
+*2024-08-13 11:02*
 
 Christine是一位现居荷兰的香港NGO工作者，也曾深度参与中国跨性别的救助工作。在她的介绍里，跨性别工作从跨儿创作和书写、个体救援，再到公众教育、倡导游说，星星点点的行动落在了光谱的不同端；在这篇细密的访谈中，一种复杂的情绪亦徐徐展开：性少数行动者并不能被某种符号完全代表，无论是光鲜的还是伤痛的；在其并不主动迎接阳光的阴面，有着更需要理解和关注的暗流。
 
@@ -7690,7 +7690,7 @@ MtF，跨性别女性（Male to Female）。
 ---
 ## 深度报道｜失语中国：被噤声的公共知识分子们
 
-*2024-07-13*
+*2024-07-13 12:28*
 
 谁正在经历失语，缘何失语，曾经怎样抵御压力，最终又如何被人忘记……
 
@@ -7914,7 +7914,7 @@ MtF，跨性别女性（Male to Female）。
 ---
 ## 莽莽 × VOCN：五问五答
 
-*2024-04-07*
+*2024-04-07 09:00*
 
 今期《莽莽》与文宣平台“公民日报CitizensDaily”展开了一次对谈，互相给对方提出五个问题并进行作答。“公民日报”是媒体吗？又有怎样的运营策略？《莽莽》编辑平时都喜欢做些什么？理想的样子是怎样的？在流散时代之下，独立的资讯平台又该如何撬动审查的高墙？
 
@@ -7994,7 +7994,7 @@ avocado：喜欢，在任何时候能让人笑出来永远是一件有力量的�
 ---
 ## 欢迎订阅《莽莽》Newsletter
 
-*2023-10-11*
+*2023-10-11 07:52*
 
 《莽莽》杂志在此诚邀你订阅我们的Newsletter，第一时间追踪我们的最新内容和动态！（详情见下方Q&A）
 
@@ -8038,7 +8038,7 @@ Thanks for reading 莽莽 MANG MANG! Subscribe for free to receive new posts and
 ---
 ## 从29岁到34岁，李翘楚的五个生日
 
-*2025-01-12*
+*2025-01-12 16:10*
 
 1月13日是翘楚的生日，但在过去的五年间，她都没有度过一个安稳的生日。今天的李翘楚即将34岁，却因与许志永的通信权被非法中断，无法收到爱人的祝福。我们回顾五年以来翘楚的遭遇，以期送上对ta们的祝福和对自由的向往。仍然生活在中国这片土地上的人们，仍然为了中国公民社会奔走的人们，愿各位在乱流下平安。
 
@@ -8194,7 +8194,7 @@ Thanks for reading 莽莽 MANG MANG! Subscribe for free to receive new posts and
 ---
 ## 化浪潮为涓流——记纽约的白纸两周年
 
-*2024-12-14*
+*2024-12-14 12:05*
 
 ![MANG MANG Editorial's avatar](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75)
 
@@ -8384,7 +8384,7 @@ June举自己的例子说，ta和维吾尔同学今年也一起在学校张贴�
 ---
 ## 一所独立藏语民族学校的坚守与落幕——吉美坚赞民族职业学校的30年
 
-*2024-11-13*
+*2024-11-13 22:32*
 
 2024年7月，独立运营30年的吉美坚赞民族职业学校宣布停办。这被誉为大藏区最好的藏语学府、私立福利学校就此画上句点。本文作者曾在这所学校担任网络技术员，经手许多数字档案，见证了拉加学校在这片土地上的创立、挣扎发展和最终被迫的落幕。如今已在海外的作者，听闻学校关停，但曾经的师友和藏人伙伴因审查机制无法传达悲痛的心情。作者动笔写下了这篇细致的回忆记述。
 
@@ -8628,7 +8628,7 @@ http://news.bbc.co.uk/chinese/simp/hi/newsid_7950000/newsid_7957500/7957551.stm
 ---
 ## 深度报道 | 中国人的下沉年代：破产的城市精英与失败的人生重启
 
-*2024-11-22*
+*2024-11-22 10:36*
 
 中国的城市中产群体曾经是时代宠儿。在中国经济腾飞的大潮里，Ta们实现了跨越阶层，走上人生顶峰。但当这个时代落幕，其不得不面对苦涩现实。疫情三年后，中国经济没有迎来市场期待的强力复苏，反而一路下滑，裁员、失业成了常态。城市中产们背负着沉重的房贷，在愈发内卷的职场里煎熬；想要重启人生，却发现出路难寻。
 
@@ -8846,7 +8846,7 @@ http://news.bbc.co.uk/chinese/simp/hi/newsid_7950000/newsid_7957500/7957551.stm
 ---
 ## 深度对谈 | 中国Z世代审核员：生存吃饭最重要
 
-*2024-10-14*
+*2024-10-14 11:03*
 
 ![MANG MANG Editorial's avatar](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75)
 
@@ -9102,7 +9102,7 @@ A：现在公务员考试太卷了，我也不擅长考试，以我的能力我�
 ---
 ## 两岸同婚：政治角力下的未竟之路
 
-*2024-09-21*
+*2024-09-21 11:03*
 
 自2019年台湾通过同婚以来，已经陆续扩大了跨国同婚的适用范围；但迟迟没有覆盖中国大陆地区。直到2024年9月19日，台湾陆委会宣布，已经在第三地结婚的中台同性伴侣可以在台湾登记结婚。眼前是一小步的政策宽限，但对于中台同性伴侣来说，背后尚有巨大的沉重阻碍。
 
@@ -9292,7 +9292,7 @@ https://www.bbc.com/zhongwen/trad/chinese-news-52836432
 ---
 ## 当我们脚下都变成乌鲁木齐中路——全球联合放映实录
 
-*2024-05-31*
+*2024-05-31 12:46*
 
 自2022年底到2024年初，一条涌动的暗流逐渐形成。乌鲁木齐发生火灾，因防疫中的权力当道而导致令人心痛的死难；上海民众涌上乌鲁木齐中路聚集悼念，而后陷入被抓捕和镇压；回溯和重述这一切的《乌鲁木齐中路》纪录片诞生，然导演很快受制于司法、身陷囹圄。在过去的一小段时间里，全球的行动社群开启了一场联合放映，让纪录片投上大大小小的荧幕，让一场场围绕历史记忆、暴政之痛、族群间共鸣的讨论蔓延开来。
 
@@ -9368,7 +9368,7 @@ https://www.bbc.com/zhongwen/trad/chinese-news-52836432
 ---
 ## 莽原热风 | 与台湾朋友聊聊：想象一个共同生活的社会（下）
 
-*2024-05-26*
+*2024-05-26 10:31*
 
 本期《莽原热风》，一位年轻的台湾朋友作客热风现场，与我们聊了聊她从九十年代初成长以来的经验。现场的观众提问里，我们讨论了社会运动里的最大公约数，如何带着差异一同前进；也从参选的“第三派”及其支持者中去勾勒出当代台湾民众的意识和追求。从历史到今天，在台湾民主转型中清理威权创痛的过程是复杂的，在如今的高流动性之中再度建立华语的公共讨论，亦是颇具价值的。本文分设上下篇，此篇为与现场的对话碰撞。
 
@@ -9536,7 +9536,7 @@ Chia-Lun Chang《Prescribee》（詩集）
 ---
 ## 莽原热风 | 与台湾朋友聊聊：去殖民化与社会运动（上）
 
-*2024-05-22*
+*2024-05-22 21:49*
 
 本期《莽原热风》，一位年轻的台湾朋友作客热风现场，与我们聊了聊她从九十年代初成长以来的经验：台湾从二战以来经历了什么，TA们的公民社会是怎么形成的，这些历史记忆又如何塑造了今天的台湾人，TA们又是如何看待中国人和中国议题的呢？本文分设上下篇，此篇为主讲人的自我分享。
 
@@ -9650,7 +9650,7 @@ Hello大家好，我的英文名字是Sophie（張詠瑛），目前在纽泽西
 ---
 ## 主题征稿｜附近
 
-*2023-05-14*
+*2023-05-14 21:50*
 
 ![MANG MANG Editorial's avatar](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75)
 
@@ -9714,7 +9714,7 @@ L一直在欧洲，我看到她拍了许多片子，拿了奖。直到22年她�
 ---
 ## 关于我们
 
-*2023-10-15*
+*2023-10-15 12:31*
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21PzmN%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F62ecc71f-da5f-47be-9f33-a5216314ad03_500x450.png&q=75)
 

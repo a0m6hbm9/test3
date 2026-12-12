@@ -1,6 +1,6 @@
 ## ART打造无障碍设施 兼顾乐龄残障人需求 - TVS
 
-*2026-12-11*
+*2026-12-11 10:59*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-11T170912.248.jpg&q=75)
 
@@ -24,7 +24,7 @@
 ---
 ## 智轨列车料明年3或4月启用 - TVS
 
-*2026-12-11*
+*2026-12-11 10:33*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-11T170329.006.jpg&q=75)
 
@@ -56,7 +56,7 @@
 ---
 ## 砂选举明投票 柏拉旺105普通票箱全面就绪 - TVS
 
-*2026-12-11*
+*2026-12-11 10:17*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-11-at-18.04.41.jpeg&q=75)
 
@@ -76,7 +76,7 @@
 ---
 ## 冷布斯制氢厂日产5吨氢气 满足智轨与氢能车辆需求 - TVS
 
-*2026-12-11*
+*2026-12-11 10:09*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-11T171322.749.jpg&q=75)
 
@@ -100,7 +100,7 @@
 ---
 ## 砂职总促雇主灵活安排 便利员工履行投票责任 - TVS
 
-*2026-12-11*
+*2026-12-11 09:55*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-10T201524.909.jpg&q=75)
 
@@ -124,7 +124,7 @@
 ---
 ## ART bakal beroperasi dengan pengawal keselamatan, mesra OKU - Abang Johari - TVS
 
-*2026-12-11*
+*2026-12-11 09:36*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-11T170912.248.jpg&q=75)
 
@@ -148,7 +148,7 @@ Katanya, aspek keselamatan juga perlu diberi perhatian bagi memastikan pengguna 
 ---
 ## Sarawak sasar hasilkan 5,000 tan metrik metanol sehari - TVS
 
-*2026-12-11*
+*2026-12-11 06:00*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-12-3.png&q=75)
 
@@ -168,7 +168,7 @@ Katanya, pada harga pasaran yang tinggi bagi setiap tan metrik, pengeluaran meta
 ---
 ## Abang Johari dedah rahsia Sarawak bina 22 jambatan - TVS
 
-*2026-12-11*
+*2026-12-11 06:18*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-11T135748.400.jpg&q=75)
 
@@ -200,7 +200,7 @@ Beliau berkata, keupayaan menjana pendapatan sendiri juga membolehkan Sarawak me
 ---
 ## Latar kejuruteraan iringi perjalanan politik Malcolm Mussen - TVS
 
-*2026-12-11*
+*2026-12-11 03:16*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-6-2.png&q=75)
 
@@ -250,7 +250,7 @@ Pada masa sama, peningkatan kemudahan perhubungan juga berpotensi membuka peluan
 ---
 ## Loji Hidrogen Rembus mampu hasilkan lima tan sehari - TVS
 
-*2026-12-11*
+*2026-12-11 09:14*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-11T171322.749.jpg&q=75)
 

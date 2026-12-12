@@ -1,6 +1,16 @@
+## Cyclist killed in Canberra crash honoured with memorial bike ride
+
+*2026-12-12 00:39｜Peter Lusted*
+
+About 150 cyclists participate in a memorial ride around the Parliamentary Triangle on Saturday to honour Canberra man Eric Aichinger, who was killed while cycling.
+
+> 原文出處：[Cyclist killed in Canberra crash honoured with memorial bike ride](https://www.abc.net.au/news/2026-12-12/memorial-bike-ride-raises-concerns-cyclist-safety-canberra/107492362)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Forgotten independence war on Australia's doorstep a ticking 'time bomb'
 
-*2026-12-12*
+*2026-12-12 00:13*
 
 Tensions have simmered for decades in the Indonesian territory of Papua, but a recent escalation in violence has left 60 dead and thousands displaced.
 
@@ -10,7 +20,7 @@ Tensions have simmered for decades in the Indonesian territory of Papua, but a r
 ---
 ## Fisherman recounts seeing crocodile 'eye to eye' after being bitten
 
-*2026-12-11｜Rachel Jackson and Natasha Clark*
+*2026-12-11 23:43｜Rachel Jackson and Natasha Clark*
 
 A fisherman who survived a crocodile attack in the Kimberley says his community is concerned about increased sightings, but the WA government has ruled out a cull.
 
@@ -20,7 +30,7 @@ A fisherman who survived a crocodile attack in the Kimberley says his community 
 ---
 ## WA shire considers raising speed limits after road safety trial backlash
 
-*2026-12-11｜Kirsty Lichtenstein and Stan Shaw*
+*2026-12-11 22:58｜Kirsty Lichtenstein and Stan Shaw*
 
 The Augusta Margaret River Shire may wind back lower speed limits on several roads after a widespread community backlash.
 
@@ -30,7 +40,7 @@ The Augusta Margaret River Shire may wind back lower speed limits on several roa
 ---
 ## Live: Anthony Joshua and Tyson Fury face off in long-awaited boxing showdown
 
-*2026-12-11｜Jon Healy*
+*2026-12-11 22:56｜Jon Healy*
 
 Anthony Joshua and Tyson Fury are finally set to step in the ring together after years circling each other. Follow live.
 
@@ -40,7 +50,7 @@ Anthony Joshua and Tyson Fury are finally set to step in the ring together after
 ---
 ## Ex-nun says she left cult-like monastery with no bank account or support
 
-*2026-12-11｜Danielle Kutchel*
+*2026-12-11 22:38｜Danielle Kutchel*
 
 Mary Hughes says there needs to be more financial and psychological support for those who leave cults, to help them integrate back into the world.
 
@@ -50,7 +60,7 @@ Mary Hughes says there needs to be more financial and psychological support for 
 ---
 ## Two rafters rescued from Mersey River in Tasmania's north
 
-*2026-12-11*
+*2026-12-11 22:32*
 
 The two rafters, a man and a woman from Austria, have been winched to safety by a rescue helicopter.
 
@@ -60,7 +70,7 @@ The two rafters, a man and a woman from Austria, have been winched to safety by 
 ---
 ## Seven years after Black Summer, a main street emerges from the ashes
 
-*2026-12-11｜Isla Evans and Mikayla McGuirk-Scolaro*
+*2026-12-11 21:54｜Isla Evans and Mikayla McGuirk-Scolaro*
 
 The events of December 2019 left the town of Cobargo a smouldering shell, but a community rebuilding effort has given rise to a "new era" for the historic village.
 
@@ -70,7 +80,7 @@ The events of December 2019 left the town of Cobargo a smouldering shell, but a 
 ---
 ## Swastika-clad attacker kills one at US Islamic centre
 
-*2026-12-11*
+*2026-12-11 21:50*
 
 Milwaukee police said the shooter was wearing ballistic armour with a swastika on it.
 
@@ -80,7 +90,7 @@ Milwaukee police said the shooter was wearing ballistic armour with a swastika o
 ---
 ## Jobs set to go at Launceston cultural asset dismays historians, artists
 
-*2026-12-11｜Hayden Smith*
+*2026-12-11 21:33｜Hayden Smith*
 
 The Launceston City Council is facing growing community pressure to justify the timing and rationale of job losses at its flagship cultural asset, the 135-year-old Queen Victoria Museum and Art Gallery.
 
@@ -90,7 +100,7 @@ The Launceston City Council is facing growing community pressure to justify the 
 ---
 ## The extraordinary allegations aired at Queensland's CFMEU inquiry to date
 
-*2026-12-11｜Ciara Jones*
+*2026-12-11 21:19｜Ciara Jones*
 
 What began as an investigation into alleged thuggery has laid bare explosive claims of far-reaching political influence and deeply personal reprisals against the union's critics.
 
@@ -100,7 +110,7 @@ What began as an investigation into alleged thuggery has laid bare explosive cla
 ---
 ## Mixed response to Winter's 'principled' stand over Hobart stadium rising cost
 
-*2026-12-11｜Selina Bryan*
+*2026-12-11 21:15｜Selina Bryan*
 
 Dean Winter is hoping he can "sleep better at night" after opposing a "blank cheque" for the Hobart stadium, but his split from Labor's official position has been met with a mixed response on the streets.
 
@@ -110,7 +120,7 @@ Dean Winter is hoping he can "sleep better at night" after opposing a "blank che
 ---
 ## Australian teen makes history with figure skating gold in China
 
-*2026-12-11*
+*2026-12-11 21:13*
 
 Hana Bath, 16, becomes the first Australian individual figure skater to win a grand prix final.
 
@@ -120,7 +130,7 @@ Hana Bath, 16, becomes the first Australian individual figure skater to win a gr
 ---
 ## Eisenkot under pressure after forming coalition government
 
-*2026-12-11｜Matthew Doran*
+*2026-12-11 21:09｜Matthew Doran*
 
 New Israeli Prime Minister Gadi Eisenkot has had a busy first day in the job but is already under pressure to deliver on election promises.
 
@@ -130,7 +140,7 @@ New Israeli Prime Minister Gadi Eisenkot has had a busy first day in the job but
 ---
 ## Mother presumed murdered a year on from her disappearance
 
-*2026-12-11｜Eva Blandis*
+*2026-12-11 20:44｜Eva Blandis*
 
 A year after Trisha Graf went missing, police are still searching for answers as to what happened to the mother-of-two, whose car was found perched on a dirt mound in outback South Australia.
 
@@ -140,7 +150,7 @@ A year after Trisha Graf went missing, police are still searching for answers as
 ---
 ## Queensland braces for heatwaves, 'whack of humidity' for school holidays
 
-*2026-12-11｜Aisling Brennan*
+*2026-12-11 20:42｜Aisling Brennan*
 
 Large swathes of Queensland are forecast to swelter through a heatwave on the weekend and into early next week.
 
@@ -150,7 +160,7 @@ Large swathes of Queensland are forecast to swelter through a heatwave on the we
 ---
 ## Concern as brewery development proposal bypasses local voices
 
-*2026-12-11｜Erin Somerville*
+*2026-12-11 20:27｜Erin Somerville*
 
 A popular Beechworth tourism site plans to expand, but some locals are frustrated that the development has bypassed local planning.
 
@@ -160,7 +170,7 @@ A popular Beechworth tourism site plans to expand, but some locals are frustrate
 ---
 ## Matildas to face champions Spain in tough World Cup opener
 
-*2026-12-11*
+*2026-12-11 20:15*
 
 Australia faces the ultimate test first up after drawing Spain in Group C of the 2027 Women's World Cup.
 
@@ -170,7 +180,7 @@ Australia faces the ultimate test first up after drawing Spain in Group C of the
 ---
 ## How Cooper Woods calms the chaos of a 'dream' year following Olympic gold
 
-*2026-12-11｜Simon Smale*
+*2026-12-11 19:58｜Simon Smale*
 
 In the 10 months since winning Australia's first gold medal of the 2026 Milano-Cortina Winter Olympic Games, Cooper Woods has walked through many doors opened on account of his success. But staying focused on the snow remains his goal.
 
@@ -180,7 +190,7 @@ In the 10 months since winning Australia's first gold medal of the 2026 Milano-C
 ---
 ## Regulator suspends learning centre for 'unacceptable risks' to children
 
-*2026-12-11｜Grace Crivellaro*
+*2026-12-11 19:29｜Grace Crivellaro*
 
 The NSW independent regulator has shut down a Wollongong early learning centre for three months, citing "serious concerns" about children's safety.
 
@@ -190,7 +200,7 @@ The NSW independent regulator has shut down a Wollongong early learning centre f
 ---
 ## This world-class Aussie long-distance runner is also a golf content creator
 
-*2026-12-11｜Luke Pentony*
+*2026-12-11 19:21｜Luke Pentony*
 
 Lauren Ryan adds another national title to her tally at the Zatopek:10 meet, just a week after rubbing shoulders with some of the world's best golfers at the Australian Open.
 
@@ -200,7 +210,7 @@ Lauren Ryan adds another national title to her tally at the Zatopek:10 meet, jus
 ---
 ## What you need to know about the cuts to the home battery rebate
 
-*2026-12-11｜Nathan Morris and Daniel Mercer*
+*2026-12-11 19:11｜Nathan Morris and Daniel Mercer*
 
 The Cheaper Home Batteries Program has been tightened to save $3 billion, with larger cuts for larger batteries. Here's what has changed and when those changes will take effect.
 
@@ -210,7 +220,7 @@ The Cheaper Home Batteries Program has been tightened to save $3 billion, with l
 ---
 ## Jess Wilson's Suburban Rail Loop call may be the start of her legacy
 
-*2026-12-11｜Richard Willingham*
+*2026-12-11 19:11｜Richard Willingham*
 
 Had Sir Rod Eddington's original blueprint been followed, Melbourne's entire east-west road link may have been opened by now. It would probably even have some potholes.
 
@@ -220,7 +230,7 @@ Had Sir Rod Eddington's original blueprint been followed, Melbourne's entire eas
 ---
 ## How Australia's worst terror attack changed the future of surf lifesaving
 
-*2026-12-11｜Shannon Corvo and Digby Werthmuller*
+*2026-12-11 19:06｜Shannon Corvo and Digby Werthmuller*
 
 More than 100 surf lifesavers left their end-of-year Christmas celebrations to help shelter and apply critical first aid during the Bondi terror attack.
 
@@ -230,18 +240,8 @@ More than 100 surf lifesavers left their end-of-year Christmas celebrations to h
 ---
 ## The $7 billion search for answers to Defence's drone problem
 
-*2026-12-11｜Tom Lowrey*
+*2026-12-11 19:03｜Tom Lowrey*
 
 Along the Rockhampton coastline, Defence has been putting newly developed high-powered lasers and old-fashioned machine guns to the test.
 
 > 原文出處：[The $7 billion search for answers to Defence's drone problem](https://www.abc.net.au/news/2026-12-12/lasers-rockets-machine-guns-part-of-defence-drone-strategy/107491056)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Sick of 'recommendation after recommendation', First Nations demand action
-
-*2026-12-11｜Kirstie Wellauer and Dana Morse*
-
-First Nations leaders demand "urgent" action on racism inquiry's recommendations, while organisers of the Boorloo/Perth Invasion Day rally confirm it will go ahead next month, saying they "will not be silenced".
-
-> 原文出處：[Sick of 'recommendation after recommendation', First Nations demand action](https://www.abc.net.au/news/2026-12-12/indigenous-leaders-call-for-action-on-racism-inquiry-findings/107474430)｜授權：版權屬澳洲廣播公司（ABC）及公眾

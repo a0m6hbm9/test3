@@ -1,6 +1,6 @@
 ## 7菲籍人士疑闯拿笃海域被捕 · 内长不排除与贩毒集团有关
 
-*2026-12-11｜BERNAMA*
+*2026-12-11 16:36｜BERNAMA*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F14d1ef76c3b45aafea1688f8dd8eba916a27ca56dbd48&q=75)
 
@@ -32,7 +32,7 @@
 ---
 ## 大马1月4日起禁拖欠罚单狮城注册车辆离境
 
-*2026-12-11｜BERNAMA*
+*2026-12-11 15:02｜BERNAMA*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff725e0455320b6ad953094ce30b18dfe6b1b9fe69e444&q=75)
 
@@ -62,7 +62,7 @@
 ---
 ## 4年拨逾1.7亿维修非伊宗教场所 · “我照亮你”新年大游行捉垃圾虫
 
-*2026-12-11｜BERNAMA*
+*2026-12-11 16:17｜BERNAMA*
 
 4年拨逾1.7亿维修非伊宗教场所 · “我
 
@@ -114,7 +114,7 @@
 ---
 ## 安华应拉赫蒙邀请明年出访 · 成大马首位首相官访塔吉克
 
-*2026-12-11｜BERNAMA*
+*2026-12-11 12:47｜BERNAMA*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fbc1df181d6000309e7ea15a0cc5878fc6b1b7dd9309c0&q=75)
 
@@ -150,7 +150,7 @@
 ---
 ## 勿因种族宗教差异针锋相对 · 阿米尔吁全民反贪杜绝浪费
 
-*2026-12-11｜BERNAMA*
+*2026-12-11 18:21｜BERNAMA*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F27c5a0c86b4c988903972e73fb9a67456b1bcea75f088&q=75)
 
@@ -200,37 +200,9 @@
 
 
 ---
-## 扩查斯里曼丹金店投资骗局 · 内长：不排除业务涉毒活动
-
-*2026-12-11｜BERNAMA*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5f33e97bd9e9682b4d812248de72d93d6aaf576562c90&q=75)
-
-（乔治市11日马新社讯）涉嫌非法黄金投资骗局而受到调查的斯里曼丹金店（Kedai Emas Sri Semantan）私人有限公司，警方不排除其业务也涉及毒品相关活动的可能，当局仍在展开进一步调查。
-
-内政部长拿督斯里赛夫丁指出，警方的调查不仅聚焦该连锁金店的投资计划业务，也涵盖幕后活动，以全面掌握该公司的商业运作。
-
-“关于警方针对斯里曼丹金店展开的行动，全国警察总长丹斯里莫哈末卡立已向我汇报行动成果，警方将聚焦调查方向。
-
-“根据目前掌握的初步调查结果，我们不排除它与毒品活动有关的可能性，虽然还未获得确证，但我们从未排除这种可能性，因此，调查将揭开所有这些行为。”
-
-他出席植物园州议员李文兴主办的“希望之光关爱活动”后，对记者这么说。
-
-赛夫丁指出，该金店数名分行经理已被逮捕，警方手中仍有一份其他协助调查的人员名单，包括身在国内和国外的人士。
-
-他说，警方将核查所有资料，并深入审视各相关层面，以确保调查涵盖该商业网络所涉及的全部活动。
-
-早前警方针对该金店的黄金投资计划展开调查，逮捕12人，并冻结34个银行账户，涉及金额逾318万令吉。
-
-警方迄今已接获9宗投报，至于涉及的投资者总人数仍在确认中。
-
-> 原文出處：[扩查斯里曼丹金店投资骗局 · 内长：不排除业务涉毒活动](https://bernama.com/man/news.php?id=2646871)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
-
-
----
 ## 马中旗舰合作项目东铁明通车 · 肖捷今抵隆展开4天工作访问
 
-*2026-12-11｜BERNAMA*
+*2026-12-11 17:31｜BERNAMA*
 
 马中旗舰合作项目东铁明通车 · 肖捷今抵隆展开4天工作访问
 
@@ -264,7 +236,7 @@ Space42 与 Viasat 携手成立 Equatys
 ---
 ## 促执法机构向罪犯毒贩宣战 · 安华疾呼努力挽回国家形象
 
-*2026-12-11｜BERNAMA*
+*2026-12-11 16:37｜BERNAMA*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ffa322295cc8144ee15086c2d5ec2a5956b1bb47bb1dcb&q=75)
 
@@ -292,7 +264,7 @@ Space42 与 Viasat 携手成立 Equatys
 ---
 ## 空军基地运毒案：内长指主谋料下周押返大马
 
-*2026-12-11｜BERNAMA*
+*2026-12-11 16:11｜BERNAMA*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Feda875d440162b9653702dbf37d838886ae841d08e1f8&q=75)
 
@@ -322,11 +294,69 @@ Space42 与 Viasat 携手成立 Equatys
 ---
 ## 阿米尔韩沙上议员任期届满 · 安华：未敲定第二财长人选
 
-*2026-12-11｜BERNAMA*
+*2026-12-11 16:07*
 
-阿米尔韩沙上议员任期届满 · 安华：未敲定第二财长人选
+BERNAMA.com
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Faf7447dbe8fd85ad0cab223d3c4cf4c46b1baf1bec775&q=75)
+|
+
+BERNAMA TV
+
+|
+
+BERNAMA Radio
+
+|
+
+BERNAMA Images
+
+|
+
+BLIS
+
+|
+
+NewsLink5
+
+[](https://www.facebook.com/BernamaTV.CN/)
+
+[](https://twitter.com/BMNS2015/)
+
+[](https://www.instagram.com/btvchinese/)
+
+[](https://www.youtube.com/channel/UC7JFon_-EwQdAQG7LpRlShQ/)
+
+[](https://www.tiktok.com/@bernamaofficial)
+
+![Image 1: BERNAMA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75)
+
+English
+
+Malay
+
+中文
+
+Arabic
+
+Español
+
+தமிழ்
+
+* [](https://bernama.com/man/index.php) * 普通新闻 * 财经 * 国际 * 商讯 * 党团文告 * 大马统一译名 * Microsite * CPI * MAPO * Fokus BERNAMA * Thoughts * MyCheck * fotoBERNAMA
+
+* 其他 * 企业专页 * 联络处 * BERNAMA Services * 求职征才@BERNAMA * Quotation / Tender
+
+![Image 3: BERNAMA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75)
+
+* 头条新闻 * 普通新闻 * 财经 * 国际 * 商讯 * 党团文告 * 大马统一译名 * Microsite * CPI * MAPO * Fokus BERNAMA * Thoughts * MyCheck * fotoBERNAMA
+
+* 其他 * 企业专页 * 联络处 * BERNAMA Services * 求职征才@BERNAMA * Quotation / Tender
+
+普通新闻
+
+11/12/2026 04:07 PM
+
+![Image 4](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Faf7447dbe8fd85ad0cab223d3c4cf4c46b1baf1bec775&q=75)
 
 （吉隆坡11日马新社讯）第二财长拿督斯里阿米尔韩沙的上议员任期今日届满，首相兼财长拿督斯里安华指出，尚未就接替人选做出任何决定。
 
@@ -338,13 +368,83 @@ Space42 与 Viasat 携手成立 Equatys
 
 随着3年一届的上议员任期于今日届满，财政部官员特别在阿米尔韩查今早抵达财政部大厦时，安排一场欢送会。
 
-RelatedNews Recommended
+KEYWORDS
 
-勿因种族宗教差异针锋相对 · 阿米尔吁全民反贪杜绝浪费
+推荐阅读
 
-Space42 与 Viasat 携手成立 Equatys
+14h ago
 
-扩查斯里曼丹金店投资骗局 · 内长：不排除业务涉毒活动
+![Image 6](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fimg_350x219_23.jpg&q=75)
+
+14h ago
+
+14h ago
+
+BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
+
+Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
+
+PORTAL KERJAYA BERNAMA
+
+BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
+
+Close
+
+Para Pelanggan Yang Dihormati,
+
+Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
+
+Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
+
+Maklum balas yang diberikan adalah SULIT.
+
+Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
+
+Sila klik pautan berikut:
+
+https://insan.jpa.gov.my/survey/agency/f6de54bf-24f2-4858-b445-9ac506487c1c
+
+Close
+
+General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
+
+Close
+
+![Image 10](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2FfotoBERNAMA-eng.png&q=75)
+
+Close
+
+###### Malaysian National News Agency
+
+Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
+
+[[click here]](https://bernama.com/man/news.php?id=2646794#) helpdesk[at]bernama.com
+
+[](https://www.facebook.com/BernamaTV.CN/)[](https://twitter.com/BMNS2015)[](https://www.instagram.com/btvchinese/)[](https://www.youtube.com/channel/UC7JFon_-EwQdAQG7LpRlShQ)[](https://bernama.com/man/rssfeed.php)[](https://www.tiktok.com/@bernamaofficial)
+
+• 普通新闻 • 财经 • 国际 • 商讯 • 党团文告 • 大马统一译名
+
+• CPI • MAPO • MCMC • JPA • Fokus BERNAMA • Thoughts • MyCheck • fotoBERNAMA
+
+• 企业专页 • 联络处 • BERNAMA Services • 求职征才@BERNAMA • Quotation / Tender
+
+© 2026 BERNAMA • 免责声明 • 隐私权条款 • 安全条款
+
+Share
+
+![Image 12: facebook sharing button](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Ffacebook.svg&q=75)
+
+Post
+
+![Image 13: twitter sharing button](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Ftwitter.svg&q=75)
+
+Share
+
+![Image 14: whatsapp sharing button](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Fwhatsapp.svg&q=75)
+
+![Image 15: arrow_left sharing button](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_left.svg&q=75)
+
+![Image 16: arrow_right sharing button](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_right.svg&q=75)
 
 > 原文出處：[阿米尔韩沙上议员任期届满 · 安华：未敲定第二财长人选](https://bernama.com/man/news.php?id=2646794)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -352,7 +452,7 @@ Space42 与 Viasat 携手成立 Equatys
 ---
 ## MBGI: 绿化彰显进步的意义
 
-*2026-12-11｜BERNAMA*
+*2026-12-11 14:12｜BERNAMA*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F382b5aaf9f2b6a86f001a0d5f254feb66b1b91f1b71d3&q=75)
 
@@ -402,7 +502,7 @@ Space42 与 Viasat 携手成立 Equatys
 ---
 ## 砂投票日上午放晴下午料雷雨 · 选委会：内陆区准备工作顺利
 
-*2026-12-11｜BERNAMA*
+*2026-12-11 12:20｜BERNAMA*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F130656699c05f8f3df661f7c2dba0b496b1b6fc33b453&q=75)
 
@@ -440,7 +540,7 @@ Space42 与 Viasat 携手成立 Equatys
 ---
 ## 选委会确保砂州投票站联网 · 网络欠佳地区采用星链服务
 
-*2026-12-11｜BERNAMA*
+*2026-12-11 12:22｜BERNAMA*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F04d2e03fdeb7e79d00e6f44de1cc8bb66b1b7a7b600ea&q=75)
 
@@ -474,9 +574,69 @@ Space42 与 Viasat 携手成立 Equatys
 ---
 ## 安华：大马支持塔吉克提议·参与工业园及贸易物流枢纽
 
-*2026-12-11｜BERNAMA*
+*2026-12-11 18:07*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57860f39b70a24208234dd8ec3af7f746b1b9eaa0d750&q=75)
+BERNAMA.com
+
+|
+
+BERNAMA TV
+
+|
+
+BERNAMA Radio
+
+|
+
+BERNAMA Images
+
+|
+
+BLIS
+
+|
+
+NewsLink5
+
+[](https://www.facebook.com/BernamaTV.CN/)
+
+[](https://twitter.com/BMNS2015/)
+
+[](https://www.instagram.com/btvchinese/)
+
+[](https://www.youtube.com/channel/UC7JFon_-EwQdAQG7LpRlShQ/)
+
+[](https://www.tiktok.com/@bernamaofficial)
+
+![Image 1: BERNAMA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75)
+
+English
+
+Malay
+
+中文
+
+Arabic
+
+Español
+
+தமிழ்
+
+* [](https://bernama.com/man/index.php) * 普通新闻 * 财经 * 国际 * 商讯 * 党团文告 * 大马统一译名 * Microsite * CPI * MAPO * Fokus BERNAMA * Thoughts * MyCheck * fotoBERNAMA
+
+* 其他 * 企业专页 * 联络处 * BERNAMA Services * 求职征才@BERNAMA * Quotation / Tender
+
+![Image 3: BERNAMA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75)
+
+* 头条新闻 * 普通新闻 * 财经 * 国际 * 商讯 * 党团文告 * 大马统一译名 * Microsite * CPI * MAPO * Fokus BERNAMA * Thoughts * MyCheck * fotoBERNAMA
+
+* 其他 * 企业专页 * 联络处 * BERNAMA Services * 求职征才@BERNAMA * Quotation / Tender
+
+国际
+
+11/12/2026 06:07 PM
+
+![Image 4](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57860f39b70a24208234dd8ec3af7f746b1b9eaa0d750&q=75)
 
 （布城11日马新社讯）马来西亚同意支持塔吉克斯坦的提议，以参与开发该国自由经济区内的工业园及贸易物流枢纽，并在杜尚别设立贸易商行，从而加强双边经济合作。
 
@@ -508,13 +668,91 @@ Space42 与 Viasat 携手成立 Equatys
 
 此外，安华赞赏拉赫蒙的领导能力和丰富经验，带领塔吉克迈向和平与经济发展，并促进贸易和投资，并向在场的拉赫蒙保证，大马将继续加强与该国的友好关系与合作。
 
+KEYWORDS
+
+推荐阅读
+
+14h ago
+
+![Image 6](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fimg_350x219_23.jpg&q=75)
+
+14h ago
+
+14h ago
+
+BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
+
+Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
+
+PORTAL KERJAYA BERNAMA
+
+BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
+
+Close
+
+Para Pelanggan Yang Dihormati,
+
+Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
+
+Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
+
+Maklum balas yang diberikan adalah SULIT.
+
+Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
+
+Sila klik pautan berikut:
+
+https://insan.jpa.gov.my/survey/agency/f6de54bf-24f2-4858-b445-9ac506487c1c
+
+Close
+
+General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
+
+Close
+
+![Image 10](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2FfotoBERNAMA-eng.png&q=75)
+
+Close
+
+###### Malaysian National News Agency
+
+Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
+
+[[click here]](https://bernama.com/man/news.php?id=2646783#) helpdesk[at]bernama.com
+
+[](https://www.facebook.com/BernamaTV.CN/)[](https://twitter.com/BMNS2015)[](https://www.instagram.com/btvchinese/)[](https://www.youtube.com/channel/UC7JFon_-EwQdAQG7LpRlShQ)[](https://bernama.com/man/rssfeed.php)[](https://www.tiktok.com/@bernamaofficial)
+
+• 普通新闻 • 财经 • 国际 • 商讯 • 党团文告 • 大马统一译名
+
+• CPI • MAPO • MCMC • JPA • Fokus BERNAMA • Thoughts • MyCheck • fotoBERNAMA
+
+• 企业专页 • 联络处 • BERNAMA Services • 求职征才@BERNAMA • Quotation / Tender
+
+© 2026 BERNAMA • 免责声明 • 隐私权条款 • 安全条款
+
+Share
+
+![Image 12: facebook sharing button](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Ffacebook.svg&q=75)
+
+Post
+
+![Image 13: twitter sharing button](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Ftwitter.svg&q=75)
+
+Share
+
+![Image 14: whatsapp sharing button](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Fwhatsapp.svg&q=75)
+
+![Image 15: arrow_left sharing button](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_left.svg&q=75)
+
+![Image 16: arrow_right sharing button](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_right.svg&q=75)
+
 > 原文出處：[安华：大马支持塔吉克提议·参与工业园及贸易物流枢纽](https://bernama.com/man/news.php?id=2646783)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
 
 ---
 ## 马塔加强穆斯林世界合作 · 安华：齐推动阿富汗和平
 
-*2026-12-11｜BERNAMA*
+*2026-12-11 12:47｜BERNAMA*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F27f7537133035338c831683bb0f420276b1b805098f92&q=75)
 
@@ -540,7 +778,7 @@ Space42 与 Viasat 携手成立 Equatys
 ---
 ## 7菲律宾持械分子闯入沙沿海 · 防长：武装部队加强巡逻管制
 
-*2026-12-10｜BERNAMA*
+*2026-12-10 15:20｜BERNAMA*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2578b962d7b36fad8538a85ad6adda415e896ac15b01e&q=75)
 
@@ -568,7 +806,7 @@ Space42 与 Viasat 携手成立 Equatys
 ---
 ## 安华拉赫蒙敲定合作方向 · 冀明上半年落实议定事项
 
-*2026-12-11｜BERNAMA*
+*2026-12-11 12:54｜BERNAMA*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2337327f5e27e3ecae231eed3d7793ad6b1b7f5df3ee1&q=75)
 
@@ -596,39 +834,9 @@ Space42 与 Viasat 携手成立 Equatys
 
 
 ---
-## 安华与塔总统拉赫蒙四眼会谈 · 探讨能源矿产及数码领域合作
-
-*2026-12-11｜BERNAMA*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F63f74ae6740f97943f10fe2be5f9f3d96b1b5fc004477&q=75)
-
-（布城11日马新社讯）首相拿督斯里安华今日在首相署，与塔吉克斯坦总统拉赫蒙举行四眼会谈。
-
-安华是于早上9时在首相署迎接拉赫蒙，随后为这名到我国进行3天访问的政府首脑，举行官方欢迎仪式。
-
-拉赫蒙自昨天起出访大马，以期加强双边关系及提升两国合作。
-
-会晤结束后，两国领导人继续举行双边会议，并召开联合记者会。
-
-出席者的包括外交部长拿督斯里莫哈末哈山、第二财政部长拿督斯里阿米尔韩沙，以及卫生部长拿督斯里祖基菲里阿末，祖基菲里也是拉赫蒙此行的侍从部长。
-
-外交部昨天发文告指出，两国领导人预计将评估双边关系的进展，并探讨新的合作机会，以加强主要领域的合作。
-
-有关领域包括贸易与投资、农产商、基础设施与联通、矿产资源、清真工业、旅游、教育及能力建设，双方也将就共同关注的区域及国际课题交换意见。
-
-双边会议结束后，两国领导人将见证金融情报交流、关税合作、促进出口领域的谅解备忘录交换仪式，此外，双方也将互换照会，涵盖投资、交通、可再生能源及数码转型等主要领域。
-
-2025年，马来西亚与塔吉克斯坦的双边贸易总额增至7200万令吉（1690万美元）。
-
-大马对塔吉克斯坦的出口总额为7190万令吉（1690万美元），进口额则为10万令吉（3万1000美元）。
-
-> 原文出處：[安华与塔总统拉赫蒙四眼会谈 · 探讨能源矿产及数码领域合作](https://bernama.com/man/news.php?id=2646669)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
-
-
----
 ## Space42 与 Viasat 携手成立 Equatys
 
-*2026-12-11｜BERNAMA*
+*2026-12-11 18:00｜BERNAMA*
 
 Space42 与 Viasat 携手成立 Equatys
 
@@ -670,7 +878,7 @@ Geekplus RoboShuttle Hyper 入围 IFOY Award 2027 决赛，彰显紧凑空间内
 ---
 ## Geekplus RoboShuttle Hyper 入围 IFOY Award 2027 决赛，彰显紧凑空间内的高吞吐能力
 
-*2026-12-11｜BERNAMA*
+*2026-12-11 17:52｜BERNAMA*
 
 Geekplus RoboShuttle Hyper 入围 IFOY Award 2027
 

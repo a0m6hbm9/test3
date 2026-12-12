@@ -1,6 +1,6 @@
 ## 废除现金？
 
-*2025-05-28*
+*2025-05-28 12:46*
 
 经济记者索菲·希曼斯基 (Sophie Schimansky) 最青睐纯数字支付，商人弗里德曼·伯格 (Friedemann Berg) 则将现金视为自由的象征。
 
@@ -36,7 +36,7 @@
 ---
 ## 少工作，更健康？
 
-*2025-08-13*
+*2025-08-13 17:02*
 
 作家萨拉·韦伯 (Sara Weber) 认为四天工作制既合理又可行，而劳动学家法伊特·哈特曼 (Veit Hartmann) 则持怀疑态度。
 
@@ -74,7 +74,7 @@
 ---
 ## 在学校实施手机禁令是否合理？
 
-*2025-11-05*
+*2025-11-05 14:42*
 
 青少年总是泡在网上——在学校里也不例外。两位教育专家就手机禁令是能促进注意力还是阻碍发展机会展开了争论。
 
@@ -112,7 +112,7 @@
 ---
 ## 16 岁开始选举——合理还是不合理？
 
-*2026-01-14*
+*2026-01-14 14:18*
 
 联邦议院选举年龄应该降低吗？一名法学专业学生和一名政治记者阐述了支持与反对的理由。
 
@@ -146,7 +146,7 @@
 ---
 ## 16 岁以下禁止使用社交媒体：保护之举还是错误方向？
 
-*2026-03-25*
+*2026-03-25 18:12*
 
 澳大利亚率先推行，法国也在推动类似法规。在德国，相关讨论也日益升温。究竟什么才能真正保护青少年：禁令还是媒体素养？
 
@@ -184,7 +184,7 @@
 ---
 ## 你会为了自己的国家而参战吗？
 
-*2026-05-21*
+*2026-05-21 11:15*
 
 德国是否应该重新实行普遍义务兵役制？两位年轻人就此交换了意见。
 
@@ -218,7 +218,7 @@
 ---
 ## 航空出行还合乎时代吗？
 
-*2026-09-09*
+*2026-09-09 09:46*
 
 航空旅行将人与人、文化与文化连接起来，却给气候带来负担。一位航空专家和一位科学家就责任归属以及航空出行是否需要改变展开了讨论。
 
@@ -254,7 +254,7 @@
 ---
 ## 选择党禁令：支持与反对的理由分别是什么？
 
-*2026-09-17*
+*2026-09-17 13:57*
 
 是否应针对选择党启动禁令程序？历史学家诺贝特·弗赖和联邦宪法法院前院长汉斯-于尔根·帕皮尔持不同立场。
 
@@ -290,7 +290,7 @@
 ---
 ## 住房社会化：解决方案还是歧途？
 
-*2026-11-17*
+*2026-11-17 13:41*
 
 通过社会化能否打破租金上涨的恶性循环——还是会让住房变得更贵？租户和房东双方的两位代表就此展开了辩论。
 
@@ -324,7 +324,7 @@
 ---
 ## 统一了，致力于民主、和平与安全
 
-*2012-08-10*
+*2012-08-10 14:50*
 
 统一后的德国致力于欧洲一体化，并紧密融入国际共同体.
 
@@ -352,7 +352,7 @@
 ---
 ## 强大的知识所在地
 
-*2012-08-13*
+*2012-08-13 14:52*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_167024_tued_wissen_A.jpg&q=75)
 
@@ -376,7 +376,7 @@
 ---
 ## 柏林墙倒塌和两德统一
 
-*2026-11-06*
+*2026-11-06 14:52*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Fmedia%2Fimage%2Fgermany-brandenburger-tor-reunion-fall-of-the-wall.jpg&q=75)
 
@@ -410,7 +410,7 @@
 ---
 ## 丰富的多样性
 
-*2012-08-15*
+*2012-08-15 14:52*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Ffield_visuals%2Fgesellschaft-kinder-vater-mutter_a.jpg&q=75)
 
@@ -436,7 +436,7 @@
 ---
 ## 充满活力的文化国度
 
-*2012-08-13*
+*2012-08-13 14:52*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Ffield_visuals%2Ftatsachen_kultur_a_neu.jpg&q=75)
 
@@ -458,7 +458,7 @@
 ---
 ## 多彩之国
 
-*2016-08-13*
+*2016-08-13 14:52*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Ffield_visuals%2Flebensart_a.jpg&q=75)
 
@@ -482,7 +482,7 @@
 ---
 ## 媒体的飞速变迁
 
-*2012-08-13*
+*2012-08-13 14:52*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_167048_tued_medien_A.jpg&q=75)
 
@@ -512,7 +512,7 @@
 ---
 ## 成功的改革
 
-*2012-08-13*
+*2012-08-13 14:52*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Fmedia%2Fimage%2FMarie-Elisabeth-Luder-Building.jpg&q=75)
 
@@ -536,7 +536,7 @@
 ---
 ## 气候政策的先行者
 
-*2012-08-13*
+*2012-08-13 14:52*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Ffield_visuals%2Fsolar-technology_a.jpg&q=75)
 
@@ -558,7 +558,7 @@
 ---
 ## 向世界开放、现代，且生活方式多姿多彩
 
-*2012-08-14*
+*2012-08-14 09:31*
 
 这个欧盟中人口最多的国家呈现给您的品质生活、美食、运动、设计、时装和创意建筑
 
@@ -588,7 +588,7 @@
 ---
 ## 德国国家
 
-*2025-01-09*
+*2025-01-09 11:33*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Fmedia%2Fimage%2Ffederal-government-bundestag-germany.jpg&q=75)
 
@@ -620,7 +620,7 @@ www.bundesregierung.de
 ---
 ## 德国联邦州
 
-*2025-04-21*
+*2025-04-21 13:37*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Fmedia%2Fimage%2Ftdt_29092020_1_staat_16_laender_schwerin.jpg&q=75)
 
@@ -716,7 +716,7 @@ An error has occurred. Please try again later.
 ---
 ## 创新，且拥有“德国制造”的强势品牌
 
-*2012-08-14*
+*2012-08-14 10:30*
 
 德国跻身全球最大的经济体之列，凭借著名的企业集团和高效的中小企业成为一个“全球参与者”
 
@@ -738,7 +738,7 @@ An error has occurred. Please try again later.
 ---
 ## 高技能、网络化，研究与教育强势
 
-*2012-08-14*
+*2012-08-14 10:49*
 
 在全球知识网络中，创意国度德国代表着完美的教育体系和顶尖的科研
 
@@ -758,7 +758,7 @@ An error has occurred. Please try again later.
 ---
 ## 艺术和现代媒体既传统又富有创造力
 
-*2012-08-14*
+*2012-08-14 10:53*
 
 文化国度德国因文学、音乐和哲学的经典大家而闻名，并拥有生机勃勃的创意场所
 
@@ -784,7 +784,7 @@ An error has occurred. Please try again later.
 ---
 ## 致力于环境，拥有远大目标
 
-*2012-08-14*
+*2012-08-14 10:58*
 
 在气候与环境政策上，德国扮演着先锋角色，并决心在2022年前完成能源转折
 
@@ -806,7 +806,7 @@ An error has occurred. Please try again later.
 ---
 ## 德国庆祝
 
-*2025-11-14*
+*2025-11-14 10:42*
 
 2009年，德国将庆祝两个重要的纪念日：60年前，随着《基本法》的颁布，德意志联邦共和国成立。20年前，东西柏林之间的柏林墙倒塌。德国60年一览
 
@@ -832,7 +832,7 @@ An error has occurred. Please try again later.
 ---
 ## 世界自然遗产 : 北海浅滩
 
-*2024-03-18*
+*2024-03-18 10:42*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Fmedia%2Fimage%2F421530211.jpg&q=75)
 
@@ -858,7 +858,7 @@ Piwik is not available or is blocked. Please check your adblocker settings.
 ---
 ## 针对移民子女的启动资助
 
-*2012-09-25*
+*2012-09-25 18:04*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_173528_Start-Hilfe-fuer-Einwandererkinder-Interkulturell_A.jpg&q=75)
 
@@ -884,7 +884,7 @@ www.interkulturellewoche.de
 ---
 ## 行善于社会
 
-*2012-11-30*
+*2012-11-30 18:48*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_181169_Ehrenamt_buergerschaftliches_Engagement_Bundesfreiwilligendienst_A.jpg&q=75)
 
@@ -908,7 +908,7 @@ www.engagiert-in-deutschland.de
 ---
 ## 虚拟发电厂
 
-*2012-12-11*
+*2012-12-11 18:03*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_184023_Energiewende_Bundesregierung_Kraftwerke_Strom_A.jpg&q=75)
 
@@ -932,7 +932,7 @@ www.bmu.de/allgemein/aktuell/160.php
 ---
 ## 德国的双轨制教育体系
 
-*2012-12-12*
+*2012-12-12 19:00*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_184100_Video-duale-Ausbildung_B.jpg&q=75)
 
@@ -948,7 +948,7 @@ Dieses YouTube-Video kann in einem neuen Tab abgespielt werden
 ---
 ## 德国能源转型与欧洲邻国之间的关系
 
-*2012-12-17*
+*2012-12-17 17:55*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_184205_Video-Energiewende-Europa-Nachbarn-Windrad_B.jpg&q=75)
 
@@ -964,7 +964,7 @@ Dieses YouTube-Video kann in einem neuen Tab abgespielt werden
 ---
 ## 营造圣诞浪漫气氛的纪念品
 
-*2012-12-18*
+*2012-12-18 16:44*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_184122_Weihnachtsdekoration_Erzgebirge_Nussknacker_Raeuchermaennchen_A.jpg&q=75)
 
@@ -986,7 +986,7 @@ www.sachsenimports.com
 ---
 ## “发现 DE”：访问德累斯顿
 
-*2012-12-20*
+*2012-12-20 15:12*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_184114_Reise_Dresden_Tourismus_A.jpg&q=75)
 
@@ -1008,7 +1008,7 @@ www.sachsenimports.com
 ---
 ## 出自德国的好创意：波比车
 
-*2012-12-20*
+*2012-12-20 16:35*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_184142_Spielwaren_Bobby%2520Car_Made_in_Germany_A.jpg&q=75)
 
@@ -1034,7 +1034,7 @@ www.land-der-ideen.de
 ---
 ## 德意志数字图书馆上线
 
-*2012-12-20*
+*2012-12-20 17:19*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_184154_Bibliothek_A.jpg&q=75)
 
@@ -1058,7 +1058,7 @@ www.deutsche-digitale-bibliothek.de
 ---
 ## 畅销书《咕噜牛》背后的画家
 
-*2012-12-28*
+*2012-12-28 14:34*
 
 ![](https://www.deutschland.de/sites/default/files/article_images/pimg_185173_Grueffelo_0301_Kinder-lesen_A.jpg)
 
@@ -1080,7 +1080,7 @@ www.deutsche-digitale-bibliothek.de
 ---
 ## “Entdecke DE”: 山在呼唤
 
-*2013-01-08*
+*2013-01-08 17:42*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Ffield_visuals%2Fpimg_185361_reise_garmisch_partenkirchen_zugspitze_a.jpg&q=75)
 
@@ -1102,7 +1102,7 @@ www.deutsche-digitale-bibliothek.de
 ---
 ## 德国人怎么吃？
 
-*2013-01-16*
+*2013-01-16 17:20*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_185537_Deutsche_Gesellschaft_fuer_Ernaehrung_Gemuese_Obst_Fleisch_A.jpg&q=75)
 
@@ -1124,7 +1124,7 @@ www.deutsche-digitale-bibliothek.de
 ---
 ## 犹太人生活在德国
 
-*2013-01-24*
+*2013-01-24 18:07*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_185951_Juedisches_Leben_Deutschland_Juedische_Gemeinden_Dieter_Graumann_A.jpg&q=75)
 
@@ -1152,7 +1152,7 @@ www.zentrum-juedische-studien.de
 ---
 ## 7.5厘米的游戏乐趣
 
-*2013-01-28*
+*2013-01-28 17:36*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_186042_Spielwaren_Playmobil_Geobra_Brandstaetter_A.jpg&q=75)
 
@@ -1174,7 +1174,7 @@ www.spielwarenmesse.de
 ---
 ## 驭熊人
 
-*2013-02-06*
+*2013-02-06 18:57*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_186374_Film_Berlinale_2013_Dieter_Kosslick_A.jpg&q=75)
 
@@ -1196,7 +1196,7 @@ www.berlinale.de/en/im_fokus/videostreaming
 ---
 ## 小相机，大影响
 
-*2013-02-13*
+*2013-02-13 12:14*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_187097_Kamera_Leica_Fotografie_A.jpg&q=75)
 
@@ -1216,7 +1216,7 @@ www.berlinale.de/en/im_fokus/videostreaming
 ---
 ## “Entdecke .de”：拜罗伊特神话
 
-*2013-02-14*
+*2013-02-14 13:17*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_187445_Reise_Bayreuth_Richard_Wagner_A.jpg&q=75)
 
@@ -1238,7 +1238,7 @@ www.bayreuther-festspiele.de
 ---
 ## 嗅觉艺术
 
-*2013-02-15*
+*2013-02-15 16:38*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_187450_Sissel_Tolaas_Duft_Expertin_Gerueche_A.jpg&q=75)
 
@@ -1260,7 +1260,7 @@ Sissel Tolaas自视为某种气味大使。她认为人们应当更有意识地�
 ---
 ## 多代之家让年轻人和老人走到一起
 
-*2013-02-21*
+*2013-02-21 10:41*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_189009_Demografie_Mehrgenerationenhaus_Bevoelkerungsentwicklung_A.jpg&q=75)
 
@@ -1286,7 +1286,7 @@ www.mehrgenerationenhaeuser.de
 ---
 ## 密集电力推动能源转向
 
-*2013-02-26*
+*2013-02-26 18:36*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_190250_Energiewende_Elektrizitaet_Schwarmstrom_A.jpg&q=75)
 
@@ -1308,7 +1308,7 @@ www.mehrgenerationenhaeuser.de
 ---
 ## 软旅游方兴未艾
 
-*2013-03-05*
+*2013-03-05 16:44*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_191201_Sanfter_Tourismus_Nachhaltigkeit_Bergwaldprojekt_A.jpg&q=75)
 
@@ -1332,7 +1332,7 @@ www.bergwaldprojekt.de
 ---
 ## 亚洲国际旅游交易会
 
-*2013-03-06*
+*2013-03-06 15:27*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_191435_Messe_ITB_Asien_A.jpg&q=75)
 
@@ -1356,7 +1356,7 @@ www.bergwaldprojekt.de
 ---
 ## 留学德国
 
-*2013-03-08*
+*2013-03-08 12:16*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_191477_Video-Stud-in-D_Bild-B.jpg&q=75)
 
@@ -1370,7 +1370,7 @@ Dieses YouTube-Video kann in einem neuen Tab abgespielt werden
 ---
 ## 抵制偏见的电影
 
-*2013-03-13*
+*2013-03-13 16:18*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_191768_Filmfestival_Tuerkei_Deutschland_Nuernberg_Michael_Verhoeven_A.jpg&q=75)
 
@@ -1392,7 +1392,7 @@ Dieses YouTube-Video kann in einem neuen Tab abgespielt werden
 ---
 ## 德国电视里的土耳其演员
 
-*2013-03-14*
+*2013-03-14 15:42*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_192138_Deutschland_Tuerkei_Fernsehen_Adnan_Maral_Aylin_Tezel_A.jpg&q=75)
 
@@ -1414,7 +1414,7 @@ Dieses YouTube-Video kann in einem neuen Tab abgespielt werden
 ---
 ## 欧盟委员Karel De Gucht（卡雷尔•德古赫特）接受《德国》杂志专访
 
-*2013-03-15*
+*2013-03-15 12:47*
 
 ![](https://www.deutschland.de/sites/default/files/article_images/pimg_191916_De-Gucht_A.jpg)
 
@@ -1456,7 +1456,7 @@ KAREL DE GUCHT，欧盟贸易委员
 ---
 ## 世界贸易组织总干事帕斯卡尔•拉米接受《德国》杂志采访
 
-*2013-03-15*
+*2013-03-15 13:52*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_191921_Interview_Lamy_1-13_A.jpg&q=75)
 
@@ -1494,7 +1494,7 @@ KAREL DE GUCHT，欧盟贸易委员
 ---
 ## 在森林日为榉树举办仪式
 
-*2019-03-18*
+*2019-03-18 12:28*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_191885_Wald_Unesco_Tag-des-Waldes_Buche_A.jpg&q=75)
 
@@ -1520,7 +1520,7 @@ www.tag-des-waldes.de
 ---
 ## 一种音乐现象:死裤子
 
-*2013-03-19*
+*2013-03-19 17:17*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_192545_Echo-Toten-Hosen-Maerz-21_A.jpg&q=75)
 
@@ -1546,7 +1546,7 @@ www.goethe.de/ins/gb/lp/prj/mtg/men/lau/cam/de7234368.htm
 ---
 ## 享有水的人权
 
-*2013-03-20*
+*2013-03-20 16:13*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_192550_Wasser-Weltwassertag_A.jpg&q=75)
 
@@ -1572,7 +1572,7 @@ www.unwater.org/water-cooperation-2013
 ---
 ## 海上风电园Alpha Ventus
 
-*2013-03-21*
+*2013-03-21 11:34*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_192559_Energiewende_Offshore_Alpha_Ventus_Meer_A.jpg&q=75)
 
@@ -1596,7 +1596,7 @@ www.erneuerbareenergien.de
 ---
 ## “Entdecke DE”：花之梦 -- 迈瑙岛
 
-*2013-03-26*
+*2013-03-26 16:15*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_192822_Gesundheit_Videospiele_Krankheiten_Kinder_A.jpg&q=75)
 
@@ -1616,7 +1616,7 @@ www.erneuerbareenergien.de
 ---
 ## “Entdecke DE”：陈旧印象背后的汉诺威
 
-*2013-04-08*
+*2013-04-08 16:02*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Ffield_visuals%2Ftravel-tourism-hanover-hanover-fair_a.jpg&q=75)
 
@@ -1638,7 +1638,7 @@ www.erneuerbareenergien.de
 ---
 ## “科学隧道”展示3.0版的世界
 
-*2013-04-09*
+*2013-04-09 15:38*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Ffield_visuals%2Fpimg_230947_wissenschaft-forschung-brasilien_a.jpg&q=75)
 
@@ -1668,7 +1668,7 @@ www.tuneldelaciencia.pucp.edu.pe
 ---
 ## 科隆国际艺术展上的先锋派
 
-*2013-04-13*
+*2013-04-13 20:06*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_193074_Kunst_Koeln_Art_Cologne_Galerien_A.jpg&q=75)
 
@@ -1690,7 +1690,7 @@ www.tuneldelaciencia.pucp.edu.pe
 ---
 ## 德国手工制造
 
-*2013-04-17*
+*2013-04-17 10:45*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_193198_Manufakturen_Report_Meissen_Porzellan_A.jpg&q=75)
 
@@ -1712,7 +1712,7 @@ www.deutsche-manufakturen.org
 ---
 ## 精心编织的心爱座位
 
-*2013-04-17*
+*2013-04-17 11:47*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_193213_Accente_Manufaktur_geflecht_A.jpg&q=75)
 
@@ -1738,7 +1738,7 @@ www.deutsche-manufakturen.org
 ---
 ## 成功的模式 -- 生态能源村
 
-*2013-04-22*
+*2013-04-22 17:09*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Ffield_visuals%2Ferfolgsmodell_bioenergiedorf_solar_a.jpg&q=75)
 
@@ -1764,7 +1764,7 @@ www.bioenergiedorf.de
 ---
 ## 著名记者谈新闻自由
 
-*2013-04-29*
+*2013-04-29 13:24*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_193921_Menschenrechte_Pressefreiheit_Medien_Reporter-ohne-Grenzen_A.jpg&q=75)
 
@@ -1794,7 +1794,7 @@ www.unesco.de/pressefreiheit.html
 ---
 ## 与总理一起学习
 
-*2013-04-30*
+*2013-04-30 12:32*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_193931_Europa_EU_Angela-Merkel_Schueler_A.jpg&q=75)
 
@@ -1820,7 +1820,7 @@ www.bundesregierung.de/Webs/Breg/DE/Bundesregierung/Bundespresseamt/bundespresse
 ---
 ## 欧洲日、罗伯特•舒曼和4a班
 
-*2013-05-06*
+*2013-05-06 13:19*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Ffield_visuals%2Feurope.jpg&q=75)
 
@@ -1842,7 +1842,7 @@ http://www.europaeischer-wettbewerb.de/index.php?id=19617
 ---
 ## 德国影片处女作在戛纳
 
-*2013-05-13*
+*2013-05-13 16:40*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_194463_Film_Cannes_Katrin_Gebbe_Filmfestspiele_A.jpg&q=75)
 
@@ -1870,7 +1870,7 @@ www.festival-cannes.fr/en/festival.html
 ---
 ## “发现 DE”：太阳耀斑费马恩
 
-*2013-05-13*
+*2013-05-13 16:43*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_194459_Reise_Tourismus_Fehmarn_Zugvoegel_A.jpg&q=75)
 
@@ -1890,7 +1890,7 @@ www.festival-cannes.fr/en/festival.html
 ---
 ## 理查德•瓦格纳诞辰200周年
 
-*2013-05-21*
+*2013-05-21 16:00*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Ffield_visuals%2Fklassik-richard-wagner-wagnerjahr-bayreuth_a.jpg&q=75)
 
@@ -1916,7 +1916,7 @@ www.wagnerjahr2013.de
 ---
 ## 美因茨 -- 轻松相处
 
-*2013-05-28*
+*2013-05-28 09:24*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Ffield_visuals%2Fpimg_197975_reise_tourismus_mainz_johannes_gutenberg_a2.jpg&q=75)
 
@@ -1950,7 +1950,7 @@ www.touristik-mainz.de
 ---
 ## 《德国》对芭蕾舞艺术家John Neumeier的访谈
 
-*2013-06-03*
+*2013-06-03 16:31*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_198726_Hamburg-Ballett-John-Neumeier_A.jpg&q=75)
 
@@ -1978,7 +1978,7 @@ www.hamburgballett.de
 ---
 ## 柏林设计展
 
-*2013-06-03*
+*2013-06-03 16:50*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Ffield_visuals%2Fdesign-berlin-dmy-festival_a.jpg&q=75)
 
@@ -2008,7 +2008,7 @@ www.visitberlin.de/de/event/09-06-2013/dmy-international-design-festival-2013
 ---
 ## DE发现之旅”：凯泽尔施图尔的生活方式
 
-*2013-06-03*
+*2013-06-03 17:32*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_198722_Reise-Tourismus-Kaiserstuhl-Wein_A.jpg&q=75)
 
@@ -2030,7 +2030,7 @@ http://kaiserstuhl.fit-tourist.de/?gclid=CI6Mkf7tq7cCFWfItAod1nYArg
 ---
 ## 好莱坞明星在德国拍片
 
-*2013-06-05*
+*2013-06-05 10:35*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Ffield_visuals%2Ffilm-studio-babelsberg-george-clooney-cate-blanchett_a.jpg&q=75)
 
@@ -2056,7 +2056,7 @@ http://filmstadt.goerlitz-real.de/
 ---
 ## 人民起义周年纪念日
 
-*2013-06-11*
+*2013-06-11 10:44*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Ffield_visuals%2Fgeschichte-ddr-berlin-volksaufstand_a.jpg&q=75)
 
@@ -2080,7 +2080,7 @@ www.bundesstiftung-aufarbeitung.de/verwendung-im-ausland-4036.html
 ---
 ## 能源转向的速度
 
-*2013-06-11*
+*2013-06-11 10:51*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Ffield_visuals%2Fenergie-solarenergie-einspeiseverguetung-peter-altmaier_a.jpg&q=75)
 
@@ -2102,7 +2102,7 @@ www.bundesstiftung-aufarbeitung.de/verwendung-im-ausland-4036.html
 ---
 ## 世界上最大的帆船盛事“基尔周”
 
-*2013-06-18*
+*2013-06-18 09:41*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_199545_Sport-Kieler-Woche-Segeln-Gorch-Fock_A.jpg&q=75)
 
@@ -2122,7 +2122,7 @@ www.bundesstiftung-aufarbeitung.de/verwendung-im-ausland-4036.html
 ---
 ## 路德城维腾堡
 
-*2013-06-20*
+*2013-06-20 12:01*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Ffield_visuals%2Fpimg_199559_reise-tourismus-wittenberg-martin-luther_a2.jpg&q=75)
 
@@ -2154,7 +2154,7 @@ www.lutherstadt-wittenberg.de
 ---
 ## “克里斯托弗街游行日”
 
-*2013-06-25*
+*2013-06-25 10:15*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_199854_Modernes-Leben-Christopher-Street-Day-Homosexuelle-Koeln_A.jpg&q=75)
 
@@ -2178,7 +2178,7 @@ http://csd-konstanz.de/
 ---
 ## 柏林时尚周的外场
 
-*2013-06-25*
+*2013-06-25 11:20*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Ffield_visuals%2Ffashion-berlin-fashion-week-bread-butter-berlin-_a_0.jpg&q=75)
 
@@ -2204,7 +2204,7 @@ www.fashion-week-berlin.com
 ---
 ## 德法青少年协会成立50周年
 
-*2013-07-03*
+*2013-07-03 17:38*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Ffield_visuals%2Faustausch_deutsch-franzoesisches-jugendwerk_elysee-vertrag_jugendaustausch_a.jpg&q=75)
 
@@ -2224,7 +2224,7 @@ www.fashion-week-berlin.com
 ---
 ## “发现德国”：弗尔岛的岛屿情调
 
-*2023-06-04*
+*2023-06-04 14:11*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Ffield_visuals%2Ffoehr-wattenmeer-nordsee-deutschland_a.jpg&q=75)
 
@@ -2244,7 +2244,7 @@ www.fashion-week-berlin.com
 ---
 ## “退休专家服务”在全世界开展行动
 
-*2013-07-09*
+*2013-07-09 16:35*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Ffield_visuals%2Fdemografie_internationaler_weltbevoelkerung_tag_senior_experten_service_ses_stiftung-weltbevoelkerung_a.jpg&q=75)
 
@@ -2266,7 +2266,7 @@ www.unfpa.org/public/
 ---
 ## 动物回归
 
-*2013-07-12*
+*2013-07-12 09:26*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Ffield_visuals%2Fnatur-wildtiere-wolf-luchs-wisent-wildkatze_a.jpg&q=75)
 
@@ -2284,7 +2284,7 @@ www.unfpa.org/public/
 ---
 ## 威斯特法伦州的明斯特
 
-*2013-07-15*
+*2013-07-15 17:12*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Ffield_visuals%2Freise-tourismus-muenster-eduardo-chillida_a.jpg&q=75)
 
@@ -2324,7 +2324,7 @@ www.muensterland-tourismus.de
 ---
 ## 来自太空的认识
 
-*2013-07-17*
+*2013-07-17 10:38*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Ffield_visuals%2Fweltraumforschung-deutsches-zentrum-luft-raumfahrt-internationaler-weltraumforschungstag_a.jpg&q=75)
 
@@ -2342,7 +2342,7 @@ www.muensterland-tourismus.de
 ---
 ## 为了一个无障碍的社会
 
-*2013-07-22*
+*2013-07-22 16:58*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Ffield_visuals%2Fmenschenrechte_behindertenrechtskonvention_inklusion_wheelmap_a1.jpg&q=75)
 
@@ -2366,7 +2366,7 @@ www.gemeinsam-einfach-machen.de
 ---
 ## 矿井里的蓄电站
 
-*2013-07-25*
+*2013-07-25 16:31*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Ffield_visuals%2Fenergiewende_pumpspeicher_steinkohle-bergbau_erneuerbare_energie_a.jpg&q=75)
 
@@ -2390,7 +2390,7 @@ www.uni-due.de/wasserbau/upw.php
 ---
 ## “DE发现之旅”：骄傲的不伦瑞克
 
-*2013-07-29*
+*2013-07-29 16:42*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Ffield_visuals%2Freise_braunschweig_konrad_koch_eintracht_braunschweig_a.jpg&q=75)
 
@@ -2410,7 +2410,7 @@ www.uni-due.de/wasserbau/upw.php
 ---
 ## DE关于媒体对话的访谈
 
-*2013-08-05*
+*2013-08-05 16:24*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Ffield_visuals%2Fmediendialoge-internationale-beziehungen-transformationslaender-interkultureller-dialog_a2.jpg&q=75)
 
@@ -2434,7 +2434,7 @@ Grätz 先生，媒体对话的意义和目的何在？
 ---
 ## Patrick Blanc和他的植物墙
 
-*2013-08-06*
+*2013-08-06 12:26*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Ffield_visuals%2Fgartenarchitektur-patrick-blanc-kulturkaufhaus-dussmann-vertikale-gaerten_a.jpg&q=75)
 
@@ -2460,7 +2460,7 @@ www.kulturkaufhaus.de
 ---
 ## 柏林Hansa（汉莎）音乐工作室
 
-*2013-08-12*
+*2013-08-12 11:00*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Ffield_visuals%2Fmusik_hansa_studio_david_bowie_berlin_a.jpg&q=75)
 
@@ -2560,7 +2560,7 @@ Salomon先生，您的城市有什么独特之处？
 ---
 ## 城堡的国度
 
-*2018-08-27*
+*2018-08-27 11:34*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Ffield_visuals%2Fvideo_burgenland_a_0.jpg&q=75)
 
@@ -2576,7 +2576,7 @@ Dieses YouTube-Video kann in einem neuen Tab abgespielt werden
 ---
 ## 德国特产——雷司令葡萄酒
 
-*2013-08-27*
+*2013-08-27 12:34*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Ffield_visuals%2Fvideo_riesling_a.jpg&q=75)
 
@@ -2592,7 +2592,7 @@ Dieses YouTube-Video kann in einem neuen Tab abgespielt werden
 ---
 ## 社民党
 
-*2013-08-28*
+*2013-08-28 16:57*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Ffield_visuals%2Fpeer-steinbrueck-spd_ccsusieknollspd_a.jpg&q=75)
 

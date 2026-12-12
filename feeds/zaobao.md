@@ -1,6 +1,6 @@
 ## 【红蚂蚁】扩大海外保健储蓄 不是“把人推去马国看病”
 
-*2026-12-11*
+*2026-12-11 23:53*
 
 ![我国政府日前宣布将扩大海外保健储蓄计划，让国人可在柔佛更多医疗机构使用保健储蓄支付相关费用。 （档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F41f0b0c12f45177d362c21798416d12f6cfba3c7ed1527d5e7cad61f0d6a56ea%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -64,7 +64,7 @@
 ---
 ## 复刻古早味椰浆饭不言弃 表兄弟获邻里企业之星特别表扬奖
 
-*2026-12-11*
+*2026-12-11 23:24*
 
 ![林国鸿（左）和表哥王伟权（右）2019年携手创业，创办了好耶椰浆饭，在经营低谷期也不放弃，不断完善运营和管理，获颁第12届新加坡邻里企业之星奖的优秀企业奖之创业韧性特别表扬奖。 （新明日报）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fceaa130c42d8b77b94d437623592b80c9119b05bb2f51a611b4030ad67114849%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -106,7 +106,7 @@
 ---
 ## 因工作常缺席亲子活动 在职妈妈盼更多育儿假弥补遗憾
 
-*2026-12-11*
+*2026-12-11 22:50*
 
 ![我国育儿假新制将于2028年1月1日全面落实，符合条件的在职家长将按子女人数，每人每年享有八至12天育儿假，有更多时间照顾和陪伴孩子。图为家长星期五（12月11日）带孩子参加白沙—樟宜圣诞嘉年华。 （吴先邦摄）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa9739d68c8d32144b26efc06de530ec2f8fd427c77119e4e6f163ce894f23211%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -152,7 +152,7 @@
 ---
 ## 冠病新变异株PJ.2.1今年8月传入我国 本地病例维持低水平
 
-*2026-12-11*
+*2026-12-11 21:40*
 
 ![传染病管理局说，我国提供的冠病疫苗，预计仍足以对目前主要流行的XFG毒株，以及PJ.2.1变异株提供保护，建议高风险族群定期接种疫苗。 （档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa402c7283313c3734d594dbcc80bc1501c28c751f1d56e95e583dcd270a81737%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -180,7 +180,7 @@ XFG和PJ.2.1都属于奥密克戎（Omicron）变异株JN.1的亚分支。
 ---
 ## 骗南大和相关公司逾22万元 NTUitive前董事判监逾四年
 
-*2026-12-11*
+*2026-12-11 21:31*
 
 ![被告张仲恒在一年内欺骗南大和相关公司至少22万3000元和转移赃款，星期五（12月11日）被判入狱四年两个月又11周。 （档案照片／海峡时报）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F260631aa2df77ce981fa83c110a0c8d400834227b54375a192c6c49c43226d07%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -220,7 +220,7 @@ XFG和PJ.2.1都属于奥密克戎（Omicron）变异株JN.1的亚分支。
 ---
 ## 两室内游乐场突关门 疑拖欠至少23名员工薪水
 
-*2026-12-11*
+*2026-12-11 20:43*
 
 ![人力部和TADM答复媒体询问时说，TADM已协助其中13名员工与公司达成协议，要求公司支付员工薪水，并正在向公司董事跟进协议的付款进度。若有需要，TADM也将为员工转介就业援助。至于其余10名员工，当局仍在为他们进行调解。 （档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3cbb7bdd6de2a23f38ad74dfce3bb31101722ea9ff69aa5cf78af1b70051a48d%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -246,7 +246,7 @@ XFG和PJ.2.1都属于奥密克戎（Omicron）变异株JN.1的亚分支。
 ---
 ## 杨莉明：网安事故大增 加强防御刻不容缓
 
-*2026-12-11*
+*2026-12-11 20:05*
 
 ![数码发展及新闻部长杨莉明指出，网络袭击大增，是因为全球出现随机性攻击浪潮，并非只针对新加坡。 （郑一鸣摄）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fabfdb19f73c90542e59ae62d56cfd3aedbee046a7cb4eec074b064e03490925c%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -298,7 +298,7 @@ XFG和PJ.2.1都属于奥密克戎（Omicron）变异株JN.1的亚分支。
 ---
 ## 金文泰四男孩疑偷电单车OBU储值卡 车主喝止后逃离
 
-*2026-12-11*
+*2026-12-11 19:35*
 
 ![四名少年被辛格呵斥后立刻骑脚踏车仓皇离开。 （受访者提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F700c9f65172a5032a37ea2a9d63ad288d23b45363ff3426a1d0d3c553e8b71f1%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -338,7 +338,7 @@ XFG和PJ.2.1都属于奥密克戎（Omicron）变异株JN.1的亚分支。
 ---
 ## 丹那美拉海岸路脚踏车道或增设屛障 提升骑士安全
 
-*2026-12-11*
+*2026-12-11 18:44*
 
 ![陆交局星期五（12月11日）在东海岸公园一带取缔超载重型车辆，媒体受邀观察执法过程。重型货车须驶入指定区域接受排查，称重系统会通过六个车轮的载荷计算整车重量。若超载，违法者可面对最高1000元罚款，或最长三个月监禁，或两者兼施。 （谢智扬摄）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Feb381b9b9a614b92407b4f84b66246f49b4db698704f2e152b9862a42ab338f6%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -392,7 +392,7 @@ XFG和PJ.2.1都属于奥密克戎（Omicron）变异株JN.1的亚分支。
 ---
 ## 刚出狱又假卖门票手机骗钱 男子判监逾21月
 
-*2026-12-11*
+*2026-12-11 18:28*
 
 ![被告戴义杰刚出狱又重犯，骗11人近3000元，他星期四（12月11日）被判坐牢21个月又两周。 （档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe739c1715c629d17ffc302869e7c63b4bbbfe558f34b19a9649db2c3d3b52430%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -426,7 +426,7 @@ XFG和PJ.2.1都属于奥密克戎（Omicron）变异株JN.1的亚分支。
 ---
 ## 纪念西安事变90周年 王沪宁称张学良是“千古功臣”
 
-*2026-12-12*
+*2026-12-12 07:27*
 
 ![纪念西安事变90周年座谈会星期五（12月11日）在北京举行。王沪宁出席并讲话。 （新华社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6c303f0407eb2ce2855cfe99ce5dd4d4fa8cd3210290c1f7e173973fe901ba8d%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -452,7 +452,7 @@ XFG和PJ.2.1都属于奥密克戎（Omicron）变异株JN.1的亚分支。
 ---
 ## 陈婧：中国经济的老问题和新挑战
 
-*2026-12-12*
+*2026-12-12 05:00*
 
 ![中国官媒新华社关于本次中央经济工作会议的通稿中，“就业”一词出现了12次，远超2025年的四次，也多于2024年的九次。图为今年11月在浙江省建德市乾潭镇举办的一个人才市集。 （新华社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F09fbbee20f474c0f252072170cd42603c09abcc5e566d6742879def850518b5d%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -472,7 +472,7 @@ XFG和PJ.2.1都属于奥密克戎（Omicron）变异株JN.1的亚分支。
 ---
 ## 新闻人间：国民党火有了，锅呢？
 
-*2026-12-12*
+*2026-12-12 05:00*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd4e2cea6dbeea1b550b065f7e109cb90a477e3808ab0fac5e1619ca68d533001%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -490,7 +490,7 @@ XFG和PJ.2.1都属于奥密克戎（Omicron）变异株JN.1的亚分支。
 ---
 ## 调查：在欧中企称欧盟营商环境连续七年恶化
 
-*2026-12-11*
+*2026-12-11 22:32*
 
 ![一项最新调查显示，在欧盟经营的中国企业认为，欧盟营商环境已连续七年恶化，市场准入障碍增多，企业经营压力随之加大。 （路透社档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F898b7f48c882185c04a67dbfa44a730dad1b9b7d654dd460482b6e3945345b9b%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -516,7 +516,7 @@ XFG和PJ.2.1都属于奥密克戎（Omicron）变异株JN.1的亚分支。
 ---
 ## 下午察：创纪录巨贪“南京和珅”保护伞是谁？
 
-*2026-12-11*
+*2026-12-11 21:38*
 
 下午察：创纪录巨贪“南京和珅”保护伞是谁？
 
@@ -540,7 +540,7 @@ XFG和PJ.2.1都属于奥密克戎（Omicron）变异株JN.1的亚分支。
 ---
 ## 英伟达或因涉台晶片出口违规受罚 台经济部正向公司了解情况
 
-*2026-12-11*
+*2026-12-11 21:14*
 
 ![美国晶片巨企英伟达称，公司或因部分涉台晶片出口违规受罚。台湾经济部回应说，正向英伟达了解情况。 （路透社档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F22acd8a4d7d873f8c98218744bce2420322dbd2387d8c002423312c8a8ab40bb%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -570,7 +570,7 @@ XFG和PJ.2.1都属于奥密克戎（Omicron）变异株JN.1的亚分支。
 ---
 ## G20峰会前欧洲政要密集访华　力求增强谈判筹码避免被边缘化
 
-*2026-12-11*
+*2026-12-11 21:10*
 
 ![中国外长王毅（右）星期四（12月10日）在北京与到访的法国外长巴罗握手。 （新华社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe3ef4e2d070cc3c63a2fbb3cf50c67b114d4ff4f4dcf340110929ef61293c533%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -628,7 +628,7 @@ XFG和PJ.2.1都属于奥密克戎（Omicron）变异株JN.1的亚分支。
 ---
 ## 中国要求政策靠前发力 保持明年经济平稳运行
 
-*2026-12-11*
+*2026-12-11 20:14*
 
 ![中国国务院星期五（12月11日）召开会议，要求有关部门强化大局意识，推动政策靠前发力，保持明年经济平稳运行。图为上海外滩。 （法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc505242e7688722d776539108ff5437da38259f03efa450555c0eaf2aec90f3f%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -648,7 +648,7 @@ XFG和PJ.2.1都属于奥密克戎（Omicron）变异株JN.1的亚分支。
 ---
 ## OpenAI在中国大陆设立首家子公司
 
-*2026-12-11*
+*2026-12-11 19:19*
 
 ![美国人工智能（AI）巨头OpenAI在上海设立了首家中国大陆子公司。 （路透社档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa3ff18197e410357c26bf9d8c16fdf2ace22d8e6b0987f4e3de0b5871be79758%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -670,7 +670,7 @@ OpenAI正进军消费电子领域，而这一行业的供应链高度集中在�
 ---
 ## 万科债券持有人否决三年展期方案 同意给予30个工作日宽限期
 
-*2026-12-11*
+*2026-12-11 18:20*
 
 ![中国房地产开发商万科的一笔境内债券将在下星期二（12月15日）到期。债券持有人否决了万科将大部分本金展期三年的方案，但同意给予偿付宽限期。图为位于北京郊区房山区的万科Fun City住宅项目工地，摄于2011年3月。 （彭博社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0f002d9506f2b143360d1f21b196a5c8115b22297e3b4b20066d29ad8f52a5b1%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -698,7 +698,7 @@ OpenAI正进军消费电子领域，而这一行业的供应链高度集中在�
 ---
 ## 艾森科特上任首日誓言加强以色列军队建设
 
-*2026-12-12*
+*2026-12-12 08:23*
 
 ![以色列新任总理艾森科特与夫人汉娜星期五（12月11日）为儿子扫墓。 （法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2a54c57e9568c05f8fb1aad10dc7b11341beae6c5efc1876686c41c0c9f75463%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -734,7 +734,7 @@ OpenAI正进军消费电子领域，而这一行业的供应链高度集中在�
 ---
 ## 伊朗一周内两度停工停课 应对能源短缺与流感蔓延
 
-*2026-12-12*
+*2026-12-12 08:04*
 
 伊朗一周内两度停工停课 应对能源短缺与流感蔓延
 
@@ -772,7 +772,7 @@ OpenAI正进军消费电子领域，而这一行业的供应链高度集中在�
 ---
 ## 美政府宣布对量子计算技术实施出口管制
 
-*2026-12-12*
+*2026-12-12 07:21*
 
 ![根据美国商务部针对量子计算相关软件及特定设备提出的新出口限制措施，任何人将此类设备出口至美国境外，均须申请出口许可证。图为美国中性原子量子计算公司Atom Computing位于加州的量子计算机。 （路透社档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa89a9b0c145c4b517e804cdeb9a11c8a8adf82c285fe0de0fd36717358cfcb70%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -800,7 +800,7 @@ OpenAI正进军消费电子领域，而这一行业的供应链高度集中在�
 ---
 ## 俄乌同意新年和节日两次临时停火
 
-*2026-12-12*
+*2026-12-12 07:05*
 
 ![莫斯科方面说，两项节日和新年临时停火提议由俄罗斯总统普京提出，美国总统特朗普随即表示支持。图为普京（右）11月19日在中国深圳参加亚太经合组织峰会期间，与特朗普会晤。 （路透社档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F94cdfa9e52b755599585220516009820c0331fba5c6bcc19652257a2cf02b017%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -832,7 +832,7 @@ OpenAI正进军消费电子领域，而这一行业的供应链高度集中在�
 ---
 ## 法国将掘棺检验“征服者威廉”遗骸 现代科技或能破解死因与外貌之谜
 
-*2026-12-11*
+*2026-12-11 23:52*
 
 ![“征服者威廉”1066年率军横渡英吉利海峡征服英格兰，成为英格兰首位诺曼王朝国王，同年在英国建造了黑斯廷斯城堡。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F644cbb0340ab1560f03ff5914f364e6774f24ac739d5b3d90a4e5a72c2c4a783%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -868,7 +868,7 @@ OpenAI正进军消费电子领域，而这一行业的供应链高度集中在�
 ---
 ## 波兰明年6月起实施全国深夜禁酒令
 
-*2026-12-11*
+*2026-12-11 23:41*
 
 ![波兰新法规定，从明年6月起，全国禁止商家在晚上10时至隔天早上6时销售酒类饮品，以减轻医疗服务体系的负担。统计数据指出，波兰每年约有1万5000人因饮酒死亡，另有3万5000人的死亡与饮酒间接相关。 （路透社/示意图）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1e8d3753996c2e6fb95aaf1bf36331f2df415da7d7c629f1b214784412a29ef7%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -898,7 +898,7 @@ OpenAI正进军消费电子领域，而这一行业的供应链高度集中在�
 ---
 ## 以色列新政府加强遏制定居者暴力 欧盟期待改善关系
 
-*2026-12-11*
+*2026-12-11 23:19*
 
 ![12月10日，以色列定居者到以色列占领的约旦河西岸城市纳布卢斯参访约瑟夫墓，期间一辆以军装甲车封锁街道。 （法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0953f48f6800b8ea96f85cbadaba0d626288bf610703de5cef9c2dd5bab1a80d%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -934,7 +934,7 @@ OpenAI正进军消费电子领域，而这一行业的供应链高度集中在�
 ---
 ## 消息指美陆军部队调往太平洋地区 在欧洲多域作战能力或难维持
 
-*2026-12-11*
+*2026-12-11 23:13*
 
 ![美国军力调动向来深受国际关注。图为美军罗斯福号航空母舰上个月在印度洋前往中东途中。 （法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1835acb75ff5da7105e533a77b270a986fd9d437a2c601b2f570d5a7af6d545c%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -974,7 +974,7 @@ OpenAI正进军消费电子领域，而这一行业的供应链高度集中在�
 ---
 ## 参院委员会否决高市减税法案 执政党延长国会会期图挽局
 
-*2026-12-11*
+*2026-12-11 23:06*
 
 ![日本首相高市早苗星期五（12月11日）在国会参议院全体会议上回答提问。参院特别委员会当天否决高市的消费税减税法案，高市政府将拉拢参院少数党派议员的支持，择日在接下来的全体会议上寻求“逆转通过”法案。 （法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fccf0dd1d2f95b96e255743f79713c65ff92bf7f918314e8b917d5879a0f53b0f%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -1012,7 +1012,7 @@ OpenAI正进军消费电子领域，而这一行业的供应链高度集中在�
 ---
 ## 日本拟五年斥资逾5360亿新元强军 2031财年军费占GDP比重达3%
 
-*2026-12-11*
+*2026-12-11 22:34*
 
 ![日本首相高市早苗星期五（12月11日）在首相官邸发表讲话时指出，日本周边的安全环境日趋严峻，政府必须加大国家安全投资。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F669822b417eee6f997a7065e365d554f6fe812176d6821ee2b74c8fcba487d45%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -1044,7 +1044,7 @@ OpenAI正进军消费电子领域，而这一行业的供应链高度集中在�
 ---
 ## Anthropic星期五收盘后将纳入富时罗素指数
 
-*2026-12-12*
+*2026-12-12 00:02*
 
 Anthropic星期五收盘后将纳入富时罗素指数
 
@@ -1076,7 +1076,7 @@ IPO后疑虑逐渐消退 Anthropic将迎华尔街投资评估
 ---
 ## 丰益国际中国子公司旗下益海广州粮油工业破产重整申请获法院受理
 
-*2026-12-11*
+*2026-12-11 22:41*
 
 ![丰益国际的中国子公司益海嘉里金龙鱼（Yihai Kerry Arawana）旗下益海（广州）粮油工业有限公司的破产重整申请，已获中国广州市中级人民法院裁定受理。 （档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd97ad7d5f79dae0a0257accb6a7da519afddc5d1efce2a749d0b1381c5bcb1f1%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -1104,7 +1104,7 @@ YKA表示，这次破产重整不会对公司的整体业务发展或未来盈�
 ---
 ## 从企业高管到前电影导演 Megaspeed风波牵连哪些本地人士？
 
-*2026-12-11*
+*2026-12-11 22:39*
 
 ![新加坡公司超速国际被卷入涉嫌将先进人工智能晶片非法转运至中国的风波，多家与超速国际有商业往来的本地注册公司及负责人也逐渐浮出水面。 （档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F09b176198808ae526781f1b9a273416232561150929e5dad7ed104bafced4c4c%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -1174,7 +1174,7 @@ YKA表示，这次破产重整不会对公司的整体业务发展或未来盈�
 ---
 ## IPO后疑虑逐渐消退 Anthropic将迎华尔街投资评估
 
-*2026-12-11*
+*2026-12-11 21:36*
 
 ![此前，Anthropic公司股价曾短暂卷入人工智能（AI）板块的抛售潮中。这次分析师的评估将考验投资者之前的热情，这股热情曾推动Anthropic公司在上市之初创下亮眼表现。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3930571fef7fef4c15f5386336176ec8c39ec3249471944cfed5ccf7f61b3e8e%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -1212,7 +1212,7 @@ Anthropic公司股票在上市首日大涨17%，但随后三个交易日出现�
 ---
 ## 传丰树产业提交新加坡IPO申请 最快明年首季挂牌
 
-*2026-12-11*
+*2026-12-11 21:19*
 
 淡马锡控股旗下的丰树产业（Mapletree Investments），据传正推进旗下部分资产的上市计划。
 
@@ -1252,7 +1252,7 @@ IPO后疑虑逐渐消退 Anthropic将迎华尔街投资评估
 ---
 ## 港交所拟废除创业板 有关股票将并入主板
 
-*2026-12-11*
+*2026-12-11 20:40*
 
 ![根据港交所星期五（12月11日）发布的一份声明，港交所计划出台名为“第18D章”的全新专业上市规则，以此把创业板并入主板。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5d3a99209258abccbcc6cf3cd70ad1847e6fe3c6751a072e5dce6cca4202ce06%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -1278,7 +1278,7 @@ IPO后疑虑逐渐消退 Anthropic将迎华尔街投资评估
 ---
 ## 刘燕玲：新苏经贸与创新合作潜能大
 
-*2026-12-11*
+*2026-12-11 20:12*
 
 ![文化、社区及青年部兼能源贸工部高级政务部长刘燕玲星期五（12月11日）出席新加坡江苏会十周年庆典上致辞说，新加坡与江苏在创新与产业转型领域具备庞大合作空间，两地企业可发挥各自优势，携手开拓区域与国际市场。 （新加坡江苏会提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1c559526620399a537885edf0ff01d28d5432573b2b9c6d9f591ab089ecebba0%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -1312,7 +1312,7 @@ IPO后疑虑逐渐消退 Anthropic将迎华尔街投资评估
 ---
 ## 周五美市盘前小幅走高 聚焦英伟达市值波动
 
-*2026-12-11*
+*2026-12-11 19:57*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F70aed03445f86ebe92445cff0aeb1ce9897443a17bbefe8520dfe044e78bb23d%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -1376,7 +1376,7 @@ AI晶片巨头英伟达的联合创办人兼首席执行官 黄仁勋 重掌英�
 ---
 ## 美联储加息挤压新元升值 明年美元兑新元或升至1.31
 
-*2026-12-11*
+*2026-12-11 19:26*
 
 ![截至星期五（12月11日）傍晚6时，1美元可兑1.296新元，新元兑美元本周累计跌0.22%。 （档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7c0ccc63df6bc8400e61bad28db55f0128e795576a6678a99663bbf8ee4cbb15%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -1420,7 +1420,7 @@ BMI在报告中指出，9月以来，新元兑美元已略有贬值。接下来�
 ---
 ## 竞标兴趣降温 TPG传倾向推动亚洲一医疗在马上市
 
-*2026-12-11*
+*2026-12-11 19:04*
 
 ![由于部分竞购方兴趣降温，美国私募股权巨头TPG正倾向于推动其与马国亿万富豪郭令灿共同支持的亚洲一医疗（Asia OneHealthcare）核心马来西亚医院业务进行首次公开售股（IPO），而非直接出售。 （彭博社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdb2d432f8d766722643e38d8ce91f9605efa8d30d9d082cc562c987b3d57b5d5%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -1454,7 +1454,7 @@ TPG、黑石、EQT AB和KKR的代表均拒绝置评，而IHH医疗保健、亚�
 ---
 ## 泰国曼谷及40府空气污染超标 未来一周料将加剧
 
-*2026-12-11*
+*2026-12-11 21:42*
 
 ![泰国每年11月进入旱季后，空气污染问题就会加剧。首都曼谷星期五（12月11日）情况严重，灰蒙蒙的天空令城市天际线若隐若现，能见度显著下降。 （法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe131e57690aaf6bddc46cc64e2f5576e4abe7cbf2f8cdcfecfeac3ef4d099f27%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -1484,7 +1484,7 @@ TPG、黑石、EQT AB和KKR的代表均拒绝置评，而IHH医疗保健、亚�
 ---
 ## 上议员任期届满 马国第二财长阿米尔韩沙卸任
 
-*2026-12-11*
+*2026-12-11 21:31*
 
 上议员任期届满 马国第二财长阿米尔韩沙卸任 - 《联合早报》是全球华文用户信任的媒体，每天与你分享关于政治、社会、文化等热门议题的言论与观点。深入探讨各种议题，尽在zaobao.com.sg。
 
@@ -1520,7 +1520,7 @@ TPG、黑石、EQT AB和KKR的代表均拒绝置评，而IHH医疗保健、亚�
 ---
 ## 马国空军运毒案主要通缉犯 料下周二押送回国
 
-*2026-12-11*
+*2026-12-11 19:32*
 
 ![疑是马来西亚空军运毒案团伙首脑的德卫乌丁星期三（12月9日）晚在印尼落网。马国警方将派遣人员前往印尼将他押送回国。 （马国警方照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb71b781aaa0f63914bfb7985cd2e558aa7bef5a8db1b7e0b7cc3eebc952920c2%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -1554,7 +1554,7 @@ TPG、黑石、EQT AB和KKR的代表均拒绝置评，而IHH医疗保健、亚�
 ---
 ## 阿末扎希：马国暂无意全面禁用Waze
 
-*2026-12-11*
+*2026-12-11 19:16*
 
 ![马国副首相阿末扎希说，政府目前无意全面禁止使用导航应用程序位智（Waze），现阶段的禁令仅适用于公务员。 （示意图）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F62d7afd0ca67d87faf4a868e28090c5b54e46e3e4abffcd66d5ceca5860352ea%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -1590,7 +1590,7 @@ TPG、黑石、EQT AB和KKR的代表均拒绝置评，而IHH医疗保健、亚�
 ---
 ## 中国游客赴泰人数下滑 泰国旅游业复苏恐受阻
 
-*2026-12-11*
+*2026-12-11 19:03*
 
 ![泰国今年的外国游客人数预计将连续第二年下滑，泰国酒店业者警告，安全顾虑导致中国游客却步，泰国明年的旅游需求可能进一步转弱。9月30日，一名身穿泰国传统服饰的游客在曼谷的一座寺庙拍照留念。 （美联社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F46f3d172c0f5371336f6d8fd99434586e8d85263fbe6ba94525a8184d9d9b5cb%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -1624,7 +1624,7 @@ TPG、黑石、EQT AB和KKR的代表均拒绝置评，而IHH医疗保健、亚�
 ---
 ## 马国投贸部：美黑名单企业MSFusion未获准营运数据中心
 
-*2026-12-11*
+*2026-12-11 18:50*
 
 ![路透社记者星期二（12月8日）走访MSFusion位于马来西亚柔佛州新山的MAX AI Park数据中心园区时发现，部分建筑结构已建成，但现场并无施工迹象。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F39bdb1cb30bec512842245b6a8467c2deacfbf9000fe72a6d2eefbfa9fcbd338%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -1656,7 +1656,7 @@ MSFusion上个月否认与超速国际存在股权关系。双方均未回应路
 ---
 ## 印尼林火摧毁家园 红毛猩猩在康复中心重获新生
 
-*2026-12-11*
+*2026-12-11 18:11*
 
 ![这张摄于今年12月2日的照片显示，在印尼西加里曼丹省林火中获救的婆罗洲红毛猩猩，经野生动物康复中心人员的救治和照顾后已恢复健康，重获新生。 （法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa40baa75310cf313462e7f7ac19e1768969500609994484c1b5ee18f365ee1d8%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -1692,7 +1692,7 @@ MSFusion上个月否认与超速国际存在股权关系。双方均未回应路
 ---
 ## 越南超越泰国成东南亚最大电动车市场
 
-*2026-12-11*
+*2026-12-11 17:26*
 
 ![越南电动车公司VinFast在海防市的工厂，数年前已批量生产绿色智能出行（GSM）的电动出租车。目前，越南商用客运车辆中的电动车占比已达63%。 （档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7f32cd778225b3ea72de058102e5be995148bfc5ad48e59c5a7fbfe17b5a15e1%3Fo%3Dzbimg%26oloc%3Dse&q=55)
 
@@ -1722,7 +1722,7 @@ Tasco已联合约10家充电站业者，把各自网络整合到一个手机应�
 ---
 ## 印尼国会选出副总统 农业部长阿姆兰最后关头胜出
 
-*2026-12-11*
+*2026-12-11 16:29*
 
 ![印度尼西亚新任副总统阿姆兰（右）星期五在总统普拉博沃（左）的见证下宣誓就任。阿姆兰的家族政商网络庞大，他当选加强了普拉博沃与这个商业家族的联系，可为普拉博沃2029年寻求连任创造有利条件。 （彭博社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F76591a09b77df85baf8a3a99703243412449e7cfe447c1b03fd2b5ffb63aaf23%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -1766,7 +1766,7 @@ Tasco已联合约10家充电站业者，把各自网络整合到一个手机应�
 ---
 ## 普拉博沃提名两人角逐印尼副总统
 
-*2026-12-11*
+*2026-12-11 15:33*
 
 ![印尼议员2026年12月11日在雅加达国会大厦出席全体会议，选举新任副总统前，官员起立合唱国歌。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F08f1ab445a4cf2052968c1f1cc42245e112880ce7b0f68a78bbdde1d7ff8ef44%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -1800,7 +1800,7 @@ Tasco已联合约10家充电站业者，把各自网络整合到一个手机应�
 ---
 ## 早田希娜WTT年终总决赛爆冷 首胜世界头号王曼昱进八强
 
-*2026-12-11*
+*2026-12-11 23:27*
 
 ![日本女单二号早田希娜爆冷以4比3险胜世界头号的王曼昱，不仅首次战胜这名中国好手，还第一次晋级WTT年终总决赛次轮。 （WTT世界乒联提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd700fc66201ffda2489da2997e99e952c379eb45106d9f4008680e6f39ee9505%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -1844,7 +1844,7 @@ Tasco已联合约10家充电站业者，把各自网络整合到一个手机应�
 ---
 ## 运动员奖励制度大调整 颜欣慧收获30万元与珊蒂并列奖金王
 
-*2026-12-11*
+*2026-12-11 23:05*
 
 ![新加坡泳将颜欣慧（右二）与田径女将珊蒂（左二）并列为奖金王，综合格斗选手张汇雯（左一）和高尔夫球员陈暄尹（右一）则分别获得20万元与5万元。 （海峡时报）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd89c86b0546484c24b7f666cf9b0c9d0dc665477975c676ede9021788bbb3c19%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -1896,7 +1896,7 @@ MAP于1990年代设立，由新加坡赛马博彩管理局（Tote Board）赞助
 ---
 ## 卷入曼市财务丑闻 英首相受促公开与球会老板往来
 
-*2026-12-11*
+*2026-12-11 21:29*
 
 ![英国首相伯纳姆曾担任过大曼彻斯特市长。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd3f40871dcd672c8ca097459744b7a22628c374350cd0e16eef7185c7d689566%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -1940,7 +1940,7 @@ MAP于1990年代设立，由新加坡赛马博彩管理局（Tote Board）赞助
 ---
 ## 因凡蒂诺争议缠身选情仍看俏 田岛幸三硬碰拷问FIFA公信力
 
-*2026-12-11*
+*2026-12-11 21:16*
 
 ![日本足总前会长田岛幸三（图）和法国足总会长迪亚洛是唯二和国际足联主席因凡蒂诺竞争的参选者。 （法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F095848624dcdc154b637e8585836c7bb15e01de305e7520933bff092f2b10003%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -1984,7 +1984,7 @@ Ayer, en Tokio, mantuve una interesante reunión con Kozo Tashima, candidato a l
 ---
 ## 57场连胜纪录遭终结无缘总决赛四强 “大魔王”安洗莹哭了
 
-*2026-12-11*
+*2026-12-11 19:20*
 
 ![两局不敌王祉怡，不仅冲击羽毛球历史纪录（59场连胜）的征程宣告结束，还因此无缘女单四强，“大魔王”安洗莹赛后非常难过。 （法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F782c2439bd64afe3ebcac8003e70f49c61239c605ff9692eef84c879b1f7eb1e%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -2026,7 +2026,7 @@ Ayer, en Tokio, mantuve una interesante reunión con Kozo Tashima, candidato a l
 ---
 ## 唐斯砍33分率尼克斯止NBA五连败 残阵活塞爆冷挫76人
 
-*2026-12-11*
+*2026-12-11 18:03*
 
 ![尼克斯中锋唐斯（右）赛中彰显冠军本色和血性，在一度和（左）迪亚巴特爆发冲突后，率队实现逆转。 （法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd254c540f3ba7e2e2a8cde1dbc002ca5a5b0cfcbbf05dd1285acb89a27711f20%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -2074,7 +2074,7 @@ Ayer, en Tokio, mantuve una interesante reunión con Kozo Tashima, candidato a l
 ---
 ## 文班亚马和哈珀出战成疑 马刺NBA杯争冠遇考验
 
-*2026-12-11*
+*2026-12-11 16:44*
 
 ![文班亚马（左）和哈珀是队内得分最高的两名球员，两人若同时缺阵，将导致马刺整体实力下滑。 （法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F88cfe3b133e88c551bae644153d96a39379a8ca0ee74aa1997165c5036600dcb%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -2114,7 +2114,7 @@ Ayer, en Tokio, mantuve una interesante reunión con Kozo Tashima, candidato a l
 ---
 ## 被指不看好乔科维奇夺第25座大满贯 纳达尔：我的话被曲解了
 
-*2026-12-11*
+*2026-12-11 16:29*
 
 ![西班牙网球传奇纳达尔（图）澄清，自己绝不会发表不尊重同行的言论。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8a16166bf39dc4608b418221513a517f577219e6bd273f64dbb55d7c7275844a%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -2148,7 +2148,7 @@ Ayer, en Tokio, mantuve una interesante reunión con Kozo Tashima, candidato a l
 ---
 ## 击败印度卫冕冠军古克什 辛达罗夫成乌兹别克首位世界棋王
 
-*2026-12-11*
+*2026-12-11 16:14*
 
 ![在这场刮起青春风暴的决赛中，年长一岁的辛达罗夫（图）更胜一筹，为乌兹别克斯坦创造历史。 （法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7fe6b4a4c70dfccb2ad141426a727761e415cf8ebce7e1c95413a059ff75da12%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -2188,7 +2188,7 @@ Ayer, en Tokio, mantuve una interesante reunión con Kozo Tashima, candidato a l
 ---
 ## 前法国队主帅德尚：好好沉淀后一定会重返教练席
 
-*2026-12-11*
+*2026-12-11 15:31*
 
 ![法国队前主帅德尚表示，自己目前还在享受着远离足球的生活，但迟早一定会重返教练席。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1b486d5cbcdf7868c9b0acfc6ff6f557c7f57bbdf5a2963ccdc620a97cd2c1a7%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -2222,7 +2222,7 @@ Ayer, en Tokio, mantuve una interesante reunión con Kozo Tashima, candidato a l
 ---
 ## 冒充中国官员骗局升级 诱骗弃永久居民身份提公积金 受害者被卷走41万元
 
-*2026-12-11*
+*2026-12-11 18:04*
 
 ![中央公积金局与新加坡警察部队星期五（12月11日）发出联合文告，提醒公众警惕两种新兴诈骗手法：一是诱骗受害者放弃公民权或永久居民身份以提取公积金存款；二是冒充公积金局人员行骗。 （示意图）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8898c52dd24149e03679db71bd748f962b48289e979cd184de506f0acd32a835%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -2258,7 +2258,7 @@ Ayer, en Tokio, mantuve una interesante reunión con Kozo Tashima, candidato a l
 ---
 ## 2028年起育儿假增至最多12天 公共服务部门明年7月起提前实施
 
-*2026-12-11*
+*2026-12-11 17:53*
 
 ![从2028年1月1日起，全国雇主须落实育儿假新制，让符合条件的在职家长每人每年享有八至12天育儿假。 （档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb3d279b8916eba3004b93321da1081382d833ec847ad9e03c329fd82172dfe4f%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -2314,7 +2314,7 @@ Ayer, en Tokio, mantuve una interesante reunión con Kozo Tashima, candidato a l
 ---
 ## 【茶水间三问】朋友送礼带入境也要报税？你心中的四大名著是什么？邻居装修进去看也犯法？
 
-*2026-12-11*
+*2026-12-11 17:14*
 
 【茶水间三问】朋友送礼带入境也要报税？你心中的四大名著是什么？邻居装修进去看也犯法？
 
@@ -2348,7 +2348,7 @@ Ayer, en Tokio, mantuve una interesante reunión con Kozo Tashima, candidato a l
 ---
 ## 宏茂桥咖啡店持刀伤人案 嫌犯被捕警方起获疑似受管制药物
 
-*2026-12-11*
+*2026-12-11 16:39*
 
 ![记者抵达现场时，可见法证人员正在宏茂桥4道第631座组屋底层取证拍照。 （张俊杰摄）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb7c3819e92577903d00b67f56c6581edbc037fee0dadee0a26abac34dec553c4%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -2392,7 +2392,7 @@ Ayer, en Tokio, mantuve una interesante reunión con Kozo Tashima, candidato a l
 ---
 ## 我国中部增建12公里脚踏车道 加强加冷乌节路和中央商业区衔接
 
-*2026-12-11*
+*2026-12-11 16:39*
 
 我国中部增建12公里脚踏车道 加强加冷乌节路和中央商业区衔接
 
@@ -2424,7 +2424,7 @@ Ayer, en Tokio, mantuve una interesante reunión con Kozo Tashima, candidato a l
 ---
 ## 放公寓底层信箱上一晚 7000元相机不翼而飞
 
-*2026-12-11*
+*2026-12-11 16:01*
 
 放公寓底层信箱上一晚 7000元相机不翼而飞
 
@@ -2460,7 +2460,7 @@ Ayer, en Tokio, mantuve una interesante reunión con Kozo Tashima, candidato a l
 ---
 ## 公众斥：烟客在新加坡河畔乱丢烟蒂
 
-*2026-12-11*
+*2026-12-11 15:48*
 
 ![有烟客坐在阶梯上吸烟后，就直接将烟蒂丢在地上。 （新明日报）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F58c894c147a38c3dae0dbe117b4be9efa0d8bbb3904f52c9e0ba13b4f7c9a35c%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -2504,7 +2504,7 @@ Ayer, en Tokio, mantuve una interesante reunión con Kozo Tashima, candidato a l
 ---
 ## 两少年圣淘沙溺毙 网民质疑为何没救生员
 
-*2026-12-11*
+*2026-12-11 15:21*
 
 ![丹戎海滩附近的瞭望台有张贴告示，称只有周末和公共假期才会有救生员驻守。 （新明日报）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb94505758211c5f5116452212abb5303a83946eae61058a0ab14b2433b999f2f%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -2548,7 +2548,7 @@ Ayer, en Tokio, mantuve una interesante reunión con Kozo Tashima, candidato a l
 ---
 ## 企图以20元行贿求批援助 男子另涉三项提供假信息罪被控
 
-*2026-12-11*
+*2026-12-11 15:07*
 
 ![被告阿什拉夫因涉嫌行贿和向公务员提供假信息，星期五（12月11日）在国家法院被控。 （档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F12972d3fbf386b0eadf0df783f0ffa9e12b74184a4a8d92defbdb4f13c0e3c2e%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -2578,7 +2578,7 @@ Ayer, en Tokio, mantuve una interesante reunión con Kozo Tashima, candidato a l
 ---
 ## YouTrip海外刷卡突故障 用户投诉无法付款
 
-*2026-12-11*
+*2026-12-11 15:05*
 
 ![大学生何怡慧与家人到新西兰旅游途中，一行人购物时发现无法使用YouTrip刷卡付款。 （受访者提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F82bd99b930b76c3b005b4ea579f24ba6e5983e1f5de50b8c6634c5de1ebc4c2b%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -2610,7 +2610,7 @@ YouTrip当时答复《联合早报》的询问时说，这次服务中断是第�
 ---
 ## 53交通工食堂2030年前全升级 “友聚站”供餐也提供更多服务
 
-*2026-12-11*
+*2026-12-11 14:55*
 
 ![全国交通工友联合会执行秘书杨涴淩（左）和财务长王财发在珊顿道巴士终站，为第一个“友聚站”主持启用仪式。 （海峡时报）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0e3427ce67891b04d764fb3382077362c41621e5788c6e9c622bad5e616049f3%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -2648,7 +2648,7 @@ YouTrip当时答复《联合早报》的询问时说，这次服务中断是第�
 ---
 ## 闯翻新单位遭屋主质问 阿叔：我只是来看看
 
-*2026-12-11*
+*2026-12-11 14:49*
 
 ![阿叔嘴里叼着烟经过屋主单位。 （读者提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Fc90e0bdab3d6b1bfa447b67aa8709f8867866c58880430e71e94c9e1be846d37%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -2682,7 +2682,7 @@ YouTrip当时答复《联合早报》的询问时说，这次服务中断是第�
 ---
 ## 六旬妇组屋楼下被行动辅助工具撞 头撞地眼淤青
 
-*2026-12-11*
+*2026-12-11 14:44*
 
 ![陈美凤被撞倒后，右脸肿胀淤青。 （潘丰源摄）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F70121873cf4f45c08b2c98d25244273b064014453bbeca09610baba163aa94df%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -2724,7 +2724,7 @@ YouTrip当时答复《联合早报》的询问时说，这次服务中断是第�
 ---
 ## 男子超市扫马铃薯价标签 骗“买”空气炸锅
 
-*2026-12-11*
+*2026-12-11 14:33*
 
 ![被告王宁（26岁）来自中国，持有本地工作准证，面对一项欺骗和一项偷窃控状。 （潘丰源摄）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F42cd0b226955ff47a72c8713e9e76eaea6acc7ae2af3e85a069e9b6314e96a4a%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -2758,7 +2758,7 @@ YouTrip当时答复《联合早报》的询问时说，这次服务中断是第�
 ---
 ## 美联储加息后香港多家银行调高利率 或影响楼市复苏
 
-*2026-12-11*
+*2026-12-11 17:53*
 
 ![美联储宣布加息后，香港金融管理局星期四（12月10日）宣布，将基准利率上调25个基点至4.5%。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb60ab8926443e345ccf52875d359c408d4f7bb4db940c4c5ff06f3cc4368f3af%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -2798,7 +2798,7 @@ YouTrip当时答复《联合早报》的询问时说，这次服务中断是第�
 ---
 ## 赖清德宣布行动方案 10年带动台湾千亿美元投资
 
-*2026-12-11*
+*2026-12-11 17:26*
 
 ![台湾总统赖清德星期五（12月11日）上午出席台南沙仑“智慧创新算力中心”动土典礼时，宣布推出行动方案，将从人工智能（AI）基础建设、核心关键技术及产业转型升级三大方向着手，在未来10年带动1000亿美元（1295亿新元）投资。 （取自台湾总统府官网）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe8af384867745a68744165155e06dad28035f79b2a18c65582202e1a291de3be%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -2824,7 +2824,7 @@ YouTrip当时答复《联合早报》的询问时说，这次服务中断是第�
 ---
 ## 习特四会前中美再举行国防部工作会晤
 
-*2026-12-11*
+*2026-12-11 16:30*
 
 中美两国元首预计在迈阿密二十国集团（G20）峰会会晤前，中美再次举行国防部工作会晤。
 
@@ -2854,7 +2854,7 @@ YouTrip当时答复《联合早报》的询问时说，这次服务中断是第�
 ---
 ## 【图集】路易威登全球最大旗舰店落户香港 本周六开业
 
-*2026-12-11*
+*2026-12-11 16:26*
 
 ![法国奢侈品牌路易威登全球最大的旗舰店将落户香港尖沙咀K11 MUSEA商场，名为“非凡之旅”的展览星期四（12月10日）在旗舰店开业前揭幕，展览呈现沉浸式入场体验。 （彭博社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5f8c01e62a80290be8deb3bc6eb9d5eb7d39c49829c0c1250dd56b84a01f810e%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -2888,7 +2888,7 @@ YouTrip当时答复《联合早报》的询问时说，这次服务中断是第�
 ---
 ## 日本在北海道部署远程导弹 北京批以防卫为名行军事扩张之实
 
-*2026-12-11*
+*2026-12-11 16:23*
 
 ![日本国防部星期五（12月11日）正式将远程导弹“25式高速滑翔弹”部署在北海道上富良野，当地由此成为日本国内第二处部署该型远程导弹的地点。图摄于2025年6月24日、并于2025年6月25日由日本陆上自卫队提供，显示一枚“88式”导弹正在北海道北部日高郡新日高市的日本陆上自卫队静内防空靶场进行近海测试。 （法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F858c0e8d86f99ef5528896f56da667c8809b58f63db348c59e5e323cd72737c5%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -2926,7 +2926,7 @@ YouTrip当时答复《联合早报》的询问时说，这次服务中断是第�
 ---
 ## 中国一研究院被指与国安部关系密切 资助研究涉及20多国
 
-*2026-12-11*
+*2026-12-11 15:57*
 
 ![路透社调查发现，来自20多个国家的学者参与了中国通用技术研究院支持的科研项目。 （路透社档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F10c3509f0fe7c5b7efba483bddfb2ef46a8eaf8228de043b2f056fa609c4a1bb%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -2960,7 +2960,7 @@ YouTrip当时答复《联合早报》的询问时说，这次服务中断是第�
 ---
 ## 中国外交部祝贺以色列新政府 愿共推两国创新全面伙伴关系
 
-*2026-12-11*
+*2026-12-11 15:44*
 
 ![以色列新任总理艾森科特（Gadi Eisenkot）星期四（12月10日）在耶路撒冷总统官邸，与以色列总统赫尔佐格（不在图中）及新政府部长一起点燃光明节烛台。 （法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbeb977a6e5e178d0ae75a56205adc8ef4b2dba7c5a082b13220a4049a5fa1255%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -2988,7 +2988,7 @@ YouTrip当时答复《联合早报》的询问时说，这次服务中断是第�
 ---
 ## 中英两军举行防务战略磋商 同意拓展防务交流合作
 
-*2026-12-11*
+*2026-12-11 15:41*
 
 中英两军举行防务战略磋商 同意拓展防务交流合作
 
@@ -3012,7 +3012,7 @@ YouTrip当时答复《联合早报》的询问时说，这次服务中断是第�
 ---
 ## 习特四会前中国恢复美高粱采购
 
-*2026-12-11*
+*2026-12-11 15:31*
 
 ![中国据报在本周预订了美国高粱货源。 （路透社档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe665073735a4978e2203c74c4ed8a1fac8d3c1c652c5f388eebd32c43364855e%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -3038,7 +3038,7 @@ YouTrip当时答复《联合早报》的询问时说，这次服务中断是第�
 ---
 ## 习近平将赴美国迈阿密出席G20领导人峰会
 
-*2026-12-11*
+*2026-12-11 15:16*
 
 ![中国官方宣布，中国国家主席习近平将于星期天（12月13日）赴美国佛罗里达州迈阿密，出席二十国集团（G20）领导人第二十一次峰会。图为习近平 12月9日至10日在北京出席中央经济工作会议并发表讲话。 （新华社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd764b9e98f77d0d3b69ff98c8e9233a3fad3ad23cfadc1dd3f69742f5fa61152%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -3062,7 +3062,7 @@ YouTrip当时答复《联合早报》的询问时说，这次服务中断是第�
 ---
 ## 韩情报首长提名人反驳“亲华倾向”质疑
 
-*2026-12-11*
+*2026-12-11 15:11*
 
 韩国国家情报院院长被提名人康锦实回应在野党对其“亲华倾向”的质疑时重申，她此前任中国地方政府特别顾问一职是无薪荣誉职，主要负责招商引资。她也强调，除中国外，她也与美国进行了不少交流。
 
@@ -3090,7 +3090,7 @@ YouTrip当时答复《联合早报》的询问时说，这次服务中断是第�
 ---
 ## 尽管受天气干扰 中国今年粮食产量仍创新高
 
-*2026-12-11*
+*2026-12-11 14:57*
 
 ![中国国家统计局星期五（12月11日），中国今年的粮食总产量创下新高，比2025年增长1%，达到7亿2235万公吨。无人机拍摄的照片显示，安徽省黄山市黟县碧阳镇横岗村农民10月15日抢抓时机收割水稻，确保秋粮颗粒归仓。 （中新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F70ee331f97feb4eba8145526a7e5b65d9ce39694616db9d9f9f759d4f1b1d8d4%3Fo%3Dzbimg%26oloc%3Dse&q=60)
 
@@ -3120,7 +3120,7 @@ YouTrip当时答复《联合早报》的询问时说，这次服务中断是第�
 ---
 ## 吉利有望跻身首批进军加拿大中国车企 拟明年开售电动SUV
 
-*2026-12-11*
+*2026-12-11 13:37*
 
 ![中国吉利汽车计划明年开始在加拿大销售电动运动型多用途车（SUV）E5，有望成为首批进入美国北部邻国市场的中国汽车制造商之一。图为吉利汽车今年4月在巴黎展示旗下的吉利电动运动型多用途车（SUV）E5。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7f9cb3bf35326871526eb9fe143f54e767ad8d21eb4caf3be0cb172b6f1c8fab%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -3146,7 +3146,7 @@ YouTrip当时答复《联合早报》的询问时说，这次服务中断是第�
 ---
 ## 浙江宁波一厂房起火致三死33伤
 
-*2026-12-11*
+*2026-12-11 13:13*
 
 ![社交媒体上流传的画面显示，宁波市德业科技有限公司一车间星期四（12月10日）冒出滚滚火焰和浓烟。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2e32d51ff918d8dd2627bb402e3f5950d61d3512cfcb2cbbf9c51b2443035290%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -3172,7 +3172,7 @@ YouTrip当时答复《联合早报》的询问时说，这次服务中断是第�
 ---
 ## 基辅汽车爆炸致四死 乌军准将据报遇难
 
-*2026-12-11*
+*2026-12-11 22:09*
 
 ![乌克兰首都基辅市中心星期五（12月11日）发生爆炸，造成四人死亡，警方鉴证人员在现场展开调查。乌克兰检察机关已将这起爆炸事件列为恐怖袭击展开调查。 （法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe242b1beff8e19e63b0c40370f9221c22c151a703a8609a828c40ef986ce4c74%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -3204,7 +3204,7 @@ YouTrip当时答复《联合早报》的询问时说，这次服务中断是第�
 ---
 ## 变革和克制：艾森科特上台意味着什么？
 
-*2026-12-11*
+*2026-12-11 22:07*
 
 ![以色列新任总理艾森科特誓言增强团结、修补分裂，但分析认为，这个过程可能十分艰难和漫长。 （彭博社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F08e00b76065a6b37d6bc10f52c1f13700bec72428f9699c864a8a38ddd4c6ec4%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -3258,7 +3258,7 @@ CNN分析认为，在国内事务方面，艾森科特会力图以问责及重�
 ---
 ## 特朗普私人俱乐部举行G20峰会 学者料形式大于实质
 
-*2026-12-11*
+*2026-12-11 21:57*
 
 ![工人在迈阿密特朗普国家多拉尔高尔夫俱乐部外架起安保围栏，为下周举行的二十国集团峰会做准备。会场内将有一座4.5米高的特朗普镀金雕像，纪念他2024年躲过暗杀的瞬间。 （彭博社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0cb9aa39e8ac28ae0f8a10fd6e49b8a30aa14e2e19a31f788934d5b24c0e26e3%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -3296,7 +3296,7 @@ CNN分析认为，在国内事务方面，艾森科特会力图以问责及重�
 ---
 ## 黄仁勋承诺调整供货模式以防晶片流入中国 但被批为时已晚
 
-*2026-12-11*
+*2026-12-11 21:49*
 
 ![黄仁勋（中）星期四（12月10日）接受众议院情报委员会闭门质询后离开国会山。这是他一个多星期里第三次接受国会质询。 （法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F77e27b4bddf00c1c010ebf4b99edd65a12df2f59a89312632b0f0d9c6de1cfa1%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -3338,7 +3338,7 @@ CNN分析认为，在国内事务方面，艾森科特会力图以问责及重�
 ---
 ## 欧盟同意大幅提高烟草税 电子烟及尼古丁袋首次纳税
 
-*2026-12-11*
+*2026-12-11 21:37*
 
 ![欧盟成员国星期五（12月11日）达成协议，大幅提高烟草产品的最低税率，并首次将电子烟及尼古丁袋等产品纳入征税范围。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fed22d77348683882b5810e972d05460ed4c0670c5f01bcd5a901368acc0753f8%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -3366,7 +3366,7 @@ CNN分析认为，在国内事务方面，艾森科特会力图以问责及重�
 ---
 ## 美国黑客称入侵六国移民系统 多国政商名人资料外泄
 
-*2026-12-11*
+*2026-12-11 21:11*
 
 ![一名美国网络安全研究员声称成功入侵六个国家的网上移民系统，并公开据称属于多名国际政商界名人的护照资料及签证申请文件。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F079c8ba5aa9549fa2fbbd15c1b87e240bba97af911cf37703f0072a9bc3a725f%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -3398,7 +3398,7 @@ CNN分析认为，在国内事务方面，艾森科特会力图以问责及重�
 ---
 ## 也门战略重镇塔伊兹战事升级 逾百人死亡
 
-*2026-12-11*
+*2026-12-11 20:49*
 
 ![12月7日，也门首都萨那一处市场遭沙特阿拉伯领导的多国联军发动无人机袭击，当地民众查看受损情况。 （法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6cfa08246ad0f5d63783df92c3a21ca3f290a8cf903f4ab4aac1477d41179e7e%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -3426,7 +3426,7 @@ CNN分析认为，在国内事务方面，艾森科特会力图以问责及重�
 ---
 ## 特朗普签行政令严打暴力犯罪 促将重罪未成年人按成年人起诉
 
-*2026-12-11*
+*2026-12-11 20:43*
 
 ![梁杰财命案的两名未成年被告星期四（12月10日）在纽约市布鲁克林区家庭法院受审，其中一名15岁女被告的母亲盖伊（Mary Ann Gay，中）推着一辆空婴儿车抵达法院。她后来离开时情绪激动，还对记者出言不逊。 （法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3a690f3357015104e1ffe1171cc3d55bd0e0ae341ee6ee8e03aed8ee510ddc46%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -3458,7 +3458,7 @@ CNN分析认为，在国内事务方面，艾森科特会力图以问责及重�
 ---
 ## 法国总理挺过首轮不信任投票 预算案仍面临考验
 
-*2026-12-11*
+*2026-12-11 19:24*
 
 ![法国总理勒科尔尼星期五（12月11日）挺过当天两场不信任投票中的首场投票。勒科尔尼星期二（8日）在巴黎的国民议会出席2027年社会保障融资法案的新一轮辩论，并发表讲话。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F33788825affc0cd924ff4fa96608745aee2b14c82eb5616b661d7e994ea6f8e6%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -3488,7 +3488,7 @@ CNN分析认为，在国内事务方面，艾森科特会力图以问责及重�
 ---
 ## 否认与邵树伟有联系 超速国际被揭双方早有业务往来
 
-*2026-12-11*
+*2026-12-11 18:41*
 
 ![路透社查阅的文件显示，在2024年5月至2025年2月间，超速国际与邵树伟控制的中企及其子公司有至少七项交易或业务安排。 （法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2e348afd60a5e89ebb5ce94fd8d397a553bcbfccbefc88827b20e5c30a2c3514%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -3520,7 +3520,7 @@ CNN分析认为，在国内事务方面，艾森科特会力图以问责及重�
 ---
 ## 澳洲接连遭遇网络攻击 阿尔巴尼斯将与AI巨头商讨对策
 
-*2026-12-11*
+*2026-12-11 18:36*
 
 ![澳洲总理阿尔巴尼斯指出，澳洲平均每六分钟就发生一次网络攻击企图，并呼吁国际社会联手应对人工智能助长的网络攻击。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F525eb3bba6a5596b7263a20916be86fd3b08ecde3f8eac0da0c293e0cf754ebe%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
@@ -3546,7 +3546,7 @@ CNN分析认为，在国内事务方面，艾森科特会力图以问责及重�
 ---
 ## 抗拒无休止刷屏与“AI疲劳” 美国Z世代掀起“笨手机”风潮
 
-*2026-12-11*
+*2026-12-11 18:26*
 
 ![23岁的卡普在纽约曼哈顿公园接受法新社访问时，亮出手中的“笨手机”，称改用这类基础手机是对抗人工智能渗透的一种行动。 （法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4f24734955e39e28d38985fe8ea231fe9ed9c1f36877e85e3a47011283b9276a%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 

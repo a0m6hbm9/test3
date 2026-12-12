@@ -1,6 +1,6 @@
 ## NHK WORLD RADIO JAPAN - English News at 03:00 (JST), December 12
 
-*2026-12-12*
+*2026-12-12 03:29*
 
 NHK WORLD RADIO JAPAN - English News at 03:00 (JST), December 12
 

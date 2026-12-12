@@ -1,6 +1,156 @@
+## tel032871770> 北科附工黃同學 7小
+
+*2026-12-12 00:37｜Cofacts 真的假的（社群查核資料）*
+
+tel032871770> 北科附工黃同學 7小
+
+追蹤
+
+時
+
+請大家一起救救這個孩子。我是明曜興業陳總監,曾就
+
+讀桃園農工,也是北科大校友。
+
+得知黃明義同學因先天性心臟缺陷與嚴重心臟衰竭,目
+
+前以葉克膜維持生命、等待移植,家中父親又已年邁,
+
+難以獨自承受龐大醫療費,令人深感不捨。
+
+明曜興業願先捐出五萬元,也誠懇呼籲社會各界一同伸
+
+出援手,幫助這位同學渡過難關。
+
+黃明義同學,加油!
+
+急!北科附工等心的孩子
+
+需要幫助
+
+北科附工綜職科學生心臟衰竭急待換心
+
+雙葉克膜維生盼奇蹟 師生家長會發起急難募款助度難關
+
+發稿單位|國立臺北科技大學附屬桃園農工高級中等學校 發稿日期 民國115年12月10日
+
+新聞聯絡人與電話【國立北科附工秘書室/家長會(聯絡電話:03-3333921#110】
+
+國立臺北科技大學附屬桃園農工高級中等學校綜合職能科一年乙班黃明義同學,自幼罹
+
+患先天性心臟缺陷,成長過程中歷經多次大小手術。近期病情急遽惡化,原有心臟功能已嚴
+
+重衰竭不堪負荷,目前正於臺大醫院(兒童醫院)加護病房搶救,仰賴兩台葉克膜(ECMO)
+
+維持生命徵象,緊急等待心臟移植(或人工心臟植入手術)。面對龐大的醫療與照護開銷,
+
+北科附工全體師生與家長會盼匯聚社會各界愛心,陪伴明義及其家人度過生命難關。
+
+病情急轉直下 雙葉克膜維生盼一線生機
+
+明義從小便與病魔共處,歷經數次心臟手術仍樂觀向學。然而近期心臟機能急速衰退。
+
+經醫療團隊評估,原有心臟已無法維持基本循環,緊急轉入臺大兒童醫院加護病房,並同時
+
+啟用兩台葉克膜系統支撐心肺功能,分秒必爭地等待心臟移植與人工心臟治療契機。
+
+後續的心臟移植、人工心臟相關自費醫材以及加護病房長期照護費用極為龐大,遠非一
+
+般家庭所能獨力承擔。北科附工師生與家長會誠摯邀請社會各界,在自身能力許可的情況
+
+下,透過經家屬確認之校方家長會正式專戶提供協助,給予明義最實質的生命支持。
+
+75 歲高齡父不離不棄 病榻前一句「爸爸救我」令人鼻酸
+
+明義的家庭經濟本就拮据,黃爸爸今年已高齡 75 歲且行動不便,媽媽則為新住民配
+
+偶,突如其來的重症讓全家生計瞬間陷入困境。黃爸爸表示,自己身上雖也患有許多病痛
+
+(醫師甚至診斷其中一隻眼睛若再不醫治恐面臨失明)。但自己的人生已接近日暮,孩子還
+
+年輕、仍有大好的未來,無論如何都要把錢省下來用在孩子身上。
+
+這次明義緊急送入開刀房前,向爸爸說了一句「爸爸救我」;即使明義目前身受多次開
+
+刀折磨,仍展現出強烈的求生意志,父親也因此窮盡一切心力想救回孩子。聽見孩子微弱卻
+
+堅定的呼唤,年邁的黃爸爸強忍淚水、四處奔走籌措醫藥費,只盼能為愛子爭取活下去的希
+
+望。
+
+患先天性心臟缺陷,成長過程中歷經多次大小手術。近期病情急遽惡化,
+
+重衰竭不堪負荷,目前正於臺大醫院(兒童醫院)加護病房搶救,仰賴兩
+
+維持生命徵象,緊急等待心臟移植(或人工心臟植入手術)。面對龐大的
+
+北科附工全體師生與家長會盼匯聚社會各界愛心,陪伴明義及其家人度過
+
+病情急轉直下 雙葉克膜維生盼一線生機
+
+明義從小便與病魔共處,歷經數次心臟手術仍樂觀向學。然而近期心
+
+經醫療團隊評估,原有心臟已無法維持基本循環,緊急轉入臺大兒童醫院
+
+啟用兩台葉克膜系統支撐心肺功能,分秒必爭地等待心臟移植與人工心臟
+
+後續的心臟移植、人工心臟相關自費醫材以及加護病房長期照護費用
+
+般家庭所能獨力承擔。北科附工師生與家長會誠摯邀請社會各界,在自身
+
+75 歲高齡父不離不棄病榻前一句「爸爸救我」令人鼻酸
+
+明義的家庭經濟本就拮据,黃爸爸今年已高齡75歲且行動不便,媽
+
+碼,天如長米的里症康全系生計瞬間陷入困境,寅倉倉表示,自己身上班
+
+(醫師甚至診斷其中一隻眼睛若再不醫治恐面臨失明),但自己的人生已
+
+年輕、仍有大好的未來,無論如何都要把錢省下來用在孩子身上。
+
+這次明義緊急送入開刀房前,向爸爸說了一句「爸爸救我」;即使明
+
+刀折磨,仍展現出強烈的求生意志,父親也因此窮盡一切心力想救回孩子
+
+堅定的呼喚,年邁的黃爸爸強忍淚水,四處奔走籌措醫藥費,只盼能為愛
+
+望。
+
+凝聚校園與社會暖流攜手守護年輕生命
+
+得知明義的處境後,北科附工校長、導師、秘書室及家長會第一時間
+
+制,除協助申請校內外急難救助資源外,也由家長會設立專款帳號統一彙
+
+763
+
+Q 50
+
+93
+
+> 61
+
+Q 北科附工黃同學.432K則貼文 >
+
+> 原文出處：[tel032871770> 北科附工黃同學 7小](https://cofacts.tw/article/dzmuZ6IBEY7yIwhp05Dq)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## https://www.tyai.tyc.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/zhQbO4V2331…
+
+*2026-12-12 00:37｜Cofacts 真的假的（社群查核資料）*
+
+https://www.tyai.tyc.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/zhQbO4V2331/6b1ab80d5d5c75da1a11ad19?vector=private&static=false
+
+在此附上連結
+
+> 原文出處：[https://www.tyai.tyc.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/zhQbO4V2331…](https://cofacts.tw/article/6t38m5nj022r)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## https://youtube.com/shorts/4DUNlRC9bO4?si=X_cAnbiSQ9Zud9q1
 
-*2026-12-12｜Cofacts 真的假的（社群查核資料）*
+*2026-12-12 00:24｜Cofacts 真的假的（社群查核資料）*
 
 https://youtube.com/shorts/4DUNlRC9bO4?si=X_cAnbiSQ9Zud9q1
 
@@ -10,7 +160,7 @@ https://youtube.com/shorts/4DUNlRC9bO4?si=X_cAnbiSQ9Zud9q1
 ---
 ## https://orange.udn.com/orange/story/121415/9929982?utm_source=facebook&utm_mediu…
 
-*2026-12-12｜Cofacts 真的假的（社群查核資料）*
+*2026-12-12 00:11｜Cofacts 真的假的（社群查核資料）*
 
 https://orange.udn.com/orange/story/121415/9929982?utm_source=facebook&utm_medium=udnorange&utm_campaign=fbpost&fbclid=IwZnRzaAWJcGlleHRuA2FlbQIxMQBwZG9mBWZkaWQWUT5NpmQOvIkJeJO6ryYGGduk2XOUJXNydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR_o0WyT2fqd-sYwkOjMDsST6NJqyWgBu-41fPPYpDRl3Y6NAzc2C9OPV1_Fpw_aem_JmIuJNw4cjm9hLGnZo7LVQ#catalog-anchor_3
 
@@ -20,7 +170,7 @@ https://orange.udn.com/orange/story/121415/9929982?utm_source=facebook&utm_mediu
 ---
 ## https://www.msn.com/zh-tw/news/other/%E7%8E%8B%E9%B4%BB%E8%96%87%E8%AA%8D%E4%BA%…
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 23:06｜Cofacts 真的假的（社群查核資料）*
 
 https://www.msn.com/zh-tw/news/other/%E7%8E%8B%E9%B4%BB%E8%96%87%E8%AA%8D%E4%BA%86%E4%B8%88%E5%A4%AB%E6%98%AF%E7%B5%B1%E6%88%B0%E9%AB%98%E5%B1%A4-%E5%BE%8B%E5%B8%AB%E6%9B%AC%E6%88%AA%E5%9C%96-%E7%B6%B2%E6%86%82-%E7%95%B6%E7%AB%8B%E5%A7%94%E6%9C%89%E5%9C%8B%E5%AE%89%E5%95%8F%E9%A1%8C/ar-AA2jjugH?ocid=msedgdhp&pc=U531&cvid=6b1bfeeb499c46bc9ea07619963eaa61&ei=12
 
@@ -30,7 +180,7 @@ https://www.msn.com/zh-tw/news/other/%E7%8E%8B%E9%B4%BB%E8%96%87%E8%AA%8D%E4%BA%
 ---
 ## https://youtube.com/shorts/1mNoFQPwOcQ?si=PyNeweE1O7BaBmrU
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 23:01｜Cofacts 真的假的（社群查核資料）*
 
 https://youtube.com/shorts/1mNoFQPwOcQ?si=PyNeweE1O7BaBmrU
 
@@ -40,7 +190,7 @@ https://youtube.com/shorts/1mNoFQPwOcQ?si=PyNeweE1O7BaBmrU
 ---
 ## 18:45
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 22:16｜Cofacts 真的假的（社群查核資料）*
 
 18:45
 
@@ -120,7 +270,7 @@ wash22222 11小時
 ---
 ## 18:43 Uber citi
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 22:16｜Cofacts 真的假的（社群查核資料）*
 
 18:43 Uber citi
 
@@ -182,7 +332,7 @@ zoe..081012分鐘
 ---
 ## https://m.mobile01.com/topicdetail.php?f=507&t=7233493
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 18:49｜Cofacts 真的假的（社群查核資料）*
 
 https://m.mobile01.com/topicdetail.php?f=507&t=7233493
 
@@ -192,7 +342,7 @@ https://m.mobile01.com/topicdetail.php?f=507&t=7233493
 ---
 ## 又逮到機會賺錢囉……
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 15:26｜Cofacts 真的假的（社群查核資料）*
 
 又逮到機會賺錢囉……
 
@@ -202,7 +352,7 @@ https://m.mobile01.com/topicdetail.php?f=507&t=7233493
 ---
 ## 花蓮的朋友看這邊！ （幫朋友代轉發～）
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 15:06｜Cofacts 真的假的（社群查核資料）*
 
 花蓮的朋友看這邊！ （幫朋友代轉發～）
 
@@ -244,7 +394,7 @@ https://m.mobile01.com/topicdetail.php?f=507&t=7233493
 ---
 ## 【國泰航空｜訂位核對】
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 14:09｜Cofacts 真的假的（社群查核資料）*
 
 【國泰航空｜訂位核對】
 
@@ -278,7 +428,7 @@ https://lin.ee/Xc1Ktrz
 ---
 ## 耀人生九别
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 14:00｜Cofacts 真的假的（社群查核資料）*
 
 耀人生九别
 
@@ -324,7 +474,7 @@ https://lin.ee/Xc1Ktrz
 ---
 ## 2026年12月2日，中國國務院台辦新聞發佈傳出了一句分量極重的定性，發言人朱鳳蓮當著中外記者的面，直接點破了台灣政客沈伯洋的底牌：“沈伯洋就是外部勢力安插在台…
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 13:57｜Cofacts 真的假的（社群查核資料）*
 
 2026年12月2日，中國國務院台辦新聞發佈傳出了一句分量極重的定性，發言人朱鳳蓮當著中外記者的面，直接點破了台灣政客沈伯洋的底牌：“沈伯洋就是外部勢力安插在台灣的一枚棋子。”
 
@@ -420,7 +570,7 @@ https://lin.ee/Xc1Ktrz
 ---
 ## https://www.facebook.com/share/r/1A7dzjAnc8/?mibextid=wwXIfr
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 13:34｜Cofacts 真的假的（社群查核資料）*
 
 https://www.facebook.com/share/r/1A7dzjAnc8/?mibextid=wwXIfr
 
@@ -430,7 +580,7 @@ https://www.facebook.com/share/r/1A7dzjAnc8/?mibextid=wwXIfr
 ---
 ## 那憑什麼咖啡店裡面那隻薄紙杯裝上滾燙的美式，一個上午都滴水不漏呢？因為你的黑咖啡一秒鐘都沒有挨著紙。你捧著的只是一隻套了紙殼的聚乙烯塑料袋。85度以上的熱飲，靜…
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 13:11｜Cofacts 真的假的（社群查核資料）*
 
 那憑什麼咖啡店裡面那隻薄紙杯裝上滾燙的美式，一個上午都滴水不漏呢？因為你的黑咖啡一秒鐘都沒有挨著紙。你捧著的只是一隻套了紙殼的聚乙烯塑料袋。85度以上的熱飲，靜置15分鐘。微觀裂解的塑料膜會往每100毫升的液體裡崩落約25,000顆微塑料。一杯大美式喝完了，七八萬顆微米塑料直接就進了你的肚子。
 
@@ -442,7 +592,7 @@ https://www.facebook.com/share/r/1A7dzjAnc8/?mibextid=wwXIfr
 ---
 ## https://blog.udn.com/mobile/ff69584e/193151509
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 13:03｜Cofacts 真的假的（社群查核資料）*
 
 https://blog.udn.com/mobile/ff69584e/193151509
 
@@ -452,7 +602,7 @@ https://blog.udn.com/mobile/ff69584e/193151509
 ---
 ## https://classic-blog.udn.com/mobile/0e55f8ed/192752959
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 12:58｜Cofacts 真的假的（社群查核資料）*
 
 https://classic-blog.udn.com/mobile/0e55f8ed/192752959
 
@@ -462,7 +612,7 @@ https://classic-blog.udn.com/mobile/0e55f8ed/192752959
 ---
 ## https://youtu.be/RajFAousbd8
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 12:56｜Cofacts 真的假的（社群查核資料）*
 
 https://youtu.be/RajFAousbd8
 
@@ -472,7 +622,7 @@ https://youtu.be/RajFAousbd8
 ---
 ## 連續32小時沒水洗澡是什麼體驗？
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 12:31｜Cofacts 真的假的（社群查核資料）*
 
 連續32小時沒水洗澡是什麼體驗？
 
@@ -532,7 +682,7 @@ https://youtu.be/RajFAousbd8
 ---
 ## https://www.facebook.com/share/v/1Cx6nQyhmN/
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 12:24｜Cofacts 真的假的（社群查核資料）*
 
 https://www.facebook.com/share/v/1Cx6nQyhmN/
 
@@ -542,7 +692,7 @@ https://www.facebook.com/share/v/1Cx6nQyhmN/
 ---
 ## https://youtube.com/shorts/u8EC7oA1OKk?si=eR8RS-nWC8dY6BvA
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 12:22｜Cofacts 真的假的（社群查核資料）*
 
 https://youtube.com/shorts/u8EC7oA1OKk?si=eR8RS-nWC8dY6BvA
 
@@ -552,7 +702,7 @@ https://youtube.com/shorts/u8EC7oA1OKk?si=eR8RS-nWC8dY6BvA
 ---
 ## https://youtu.be/cveY-i4IORo?si=vsD-nuMAeZ7b8V7p
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 12:14｜Cofacts 真的假的（社群查核資料）*
 
 https://youtu.be/cveY-i4IORo?si=vsD-nuMAeZ7b8V7p
 
@@ -562,7 +712,7 @@ https://youtu.be/cveY-i4IORo?si=vsD-nuMAeZ7b8V7p
 ---
 ## https://youtube.com/shorts/nxVMBcZBBOA?si=Pvzb8jlGepg5PY2d
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 11:52｜Cofacts 真的假的（社群查核資料）*
 
 https://youtube.com/shorts/nxVMBcZBBOA?si=Pvzb8jlGepg5PY2d
 
@@ -572,7 +722,7 @@ https://youtube.com/shorts/nxVMBcZBBOA?si=Pvzb8jlGepg5PY2d
 ---
 ## 人真的能被一杯水害死吗？能，但不是你以为的那杯。
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 11:51｜Cofacts 真的假的（社群查核資料）*
 
 人真的能被一杯水害死吗？能，但不是你以为的那杯。
 
@@ -602,7 +752,7 @@ https://youtube.com/shorts/nxVMBcZBBOA?si=Pvzb8jlGepg5PY2d
 ---
 ## https://vt.tiktok.com/ZSG2eYA21/
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 11:43｜Cofacts 真的假的（社群查核資料）*
 
 https://vt.tiktok.com/ZSG2eYA21/
 
@@ -612,7 +762,7 @@ https://vt.tiktok.com/ZSG2eYA21/
 ---
 ## 全球股市為何殺成一片？三大利空齊發 馬斯克直言「危機已經來了」 | anue鉅亨網 | LINE TODAY
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 11:38｜Cofacts 真的假的（社群查核資料）*
 
 全球股市為何殺成一片？三大利空齊發 馬斯克直言「危機已經來了」 | anue鉅亨網 | LINE TODAY
 
@@ -624,7 +774,7 @@ https://liff.line.me/1454987169-1WAXAP3K/v3/article/ZajYJ8P?utm_source=lineshare
 ---
 ## https://youtube.com/shorts/FsljzWrnWGY?si=GyOdqYEAOi3fy4iF
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 10:43｜Cofacts 真的假的（社群查核資料）*
 
 https://youtube.com/shorts/FsljzWrnWGY?si=GyOdqYEAOi3fy4iF
 
@@ -634,7 +784,7 @@ https://youtube.com/shorts/FsljzWrnWGY?si=GyOdqYEAOi3fy4iF
 ---
 ## 【好險你看到了】台新貴賓您好，4/21已寄發簡訊通知您簡訊中指定卡別4/26前享10元購買50元券優惠，購買成功再贈全家早餐組。活動即將到期請速至 https:…
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 09:17｜Cofacts 真的假的（社群查核資料）*
 
 【好險你看到了】台新貴賓您好，4/21已寄發簡訊通知您簡訊中指定卡別4/26前享10元購買50元券優惠，購買成功再贈全家早餐組。活動即將到期請速至 https://tsbk.tw/43pmjn/ 購買，已購買者請忽略。謹慎理財信用至上循環利率6.75-15%
 
@@ -644,7 +794,7 @@ https://youtube.com/shorts/FsljzWrnWGY?si=GyOdqYEAOi3fy4iF
 ---
 ## https://www.facebook.com/share/v/1JRar59UiQ/?mibextid=wwXIfr
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 08:29｜Cofacts 真的假的（社群查核資料）*
 
 https://www.facebook.com/share/v/1JRar59UiQ/?mibextid=wwXIfr
 
@@ -654,7 +804,7 @@ https://www.facebook.com/share/v/1JRar59UiQ/?mibextid=wwXIfr
 ---
 ## 【MIAU 法國皇家美妝/私密保養專家】
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 07:05｜Cofacts 真的假的（社群查核資料）*
 
 【MIAU 法國皇家美妝/私密保養專家】
 
@@ -682,7 +832,7 @@ LINE 搜尋官方客服帳號：@831pvgfl
 ---
 ## 重點貸款100萬實拿三成30萬,其他都被中間剝削走了
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 06:46｜Cofacts 真的假的（社群查核資料）*
 
 重點貸款100萬實拿三成30萬,其他都被中間剝削走了
 
@@ -692,7 +842,7 @@ LINE 搜尋官方客服帳號：@831pvgfl
 ---
 ## https://youtu.be/iuoP2y4y8Ng?si=wYpyxZelLygIlQq
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 06:46｜Cofacts 真的假的（社群查核資料）*
 
 https://youtu.be/iuoP2y4y8Ng?si=wYpyxZelLygIlQq-
 
@@ -702,7 +852,7 @@ https://youtu.be/iuoP2y4y8Ng?si=wYpyxZelLygIlQq-
 ---
 ## 這個女生罹患三種癌症還有心臟衰竭，自認活不了多久，自願去當間諜潛伏2年
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 06:46｜Cofacts 真的假的（社群查核資料）*
 
 這個女生罹患三種癌症還有心臟衰竭，自認活不了多久，自願去當間諜潛伏2年
 
@@ -712,7 +862,7 @@ https://youtu.be/iuoP2y4y8Ng?si=wYpyxZelLygIlQq-
 ---
 ## 用賣身契騙台灣人辦中國身份證再貸款不用還錢（違法，發現要取消台灣國籍的），回到台灣介入選舉，中間透過國民黨官員協助通關，不聽話做任務就會被自殺，親近家人輕則斷手…
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 06:46｜Cofacts 真的假的（社群查核資料）*
 
 用賣身契騙台灣人辦中國身份證再貸款不用還錢（違法，發現要取消台灣國籍的），回到台灣介入選舉，中間透過國民黨官員協助通關，不聽話做任務就會被自殺，親近家人輕則斷手斷腳
 
@@ -722,7 +872,7 @@ https://youtu.be/iuoP2y4y8Ng?si=wYpyxZelLygIlQq-
 ---
 ## https://www.facebook.com/share/r/1F2yUkiUuQ/?mibextid=wwXIfr
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 06:00｜Cofacts 真的假的（社群查核資料）*
 
 https://www.facebook.com/share/r/1F2yUkiUuQ/?mibextid=wwXIfr
 
@@ -732,7 +882,7 @@ https://www.facebook.com/share/r/1F2yUkiUuQ/?mibextid=wwXIfr
 ---
 ## 快來試試專屬個人 AI 助理 Muse！只要在加入後的 48 小時內至「設定」中兌換我的邀請碼，我們雙方都能各自獲得 10 億枚 Muse 代幣。
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 05:50｜Cofacts 真的假的（社群查核資料）*
 
 快來試試專屬個人 AI 助理 Muse！只要在加入後的 48 小時內至「設定」中兌換我的邀請碼，我們雙方都能各自獲得 10 億枚 Muse 代幣。
 
@@ -746,7 +896,7 @@ https://muse.ai/join
 ---
 ## https://www.youtube.com/watch?v=7nX1ctgKGPA
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 05:50｜Cofacts 真的假的（社群查核資料）*
 
 https://www.youtube.com/watch?v=7nX1ctgKGPA
 
@@ -756,7 +906,7 @@ https://www.youtube.com/watch?v=7nX1ctgKGPA
 ---
 ## * 中華電信 4G
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 05:36｜Cofacts 真的假的（社群查核資料）*
 
 * 中華電信 4G
 
@@ -828,7 +978,7 @@ yy25291 和你分享了影片。
 ---
 ## https://vt.tiktok.com/ZSGYDoLgr/
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 05:33｜Cofacts 真的假的（社群查核資料）*
 
 https://vt.tiktok.com/ZSGYDoLgr/
 
@@ -838,7 +988,7 @@ https://vt.tiktok.com/ZSGYDoLgr/
 ---
 ## https://youtube.com/shorts/j9aNGvWc26s?si=fifuNfPvK3e63wmY
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 05:32｜Cofacts 真的假的（社群查核資料）*
 
 https://youtube.com/shorts/j9aNGvWc26s?si=fifuNfPvK3e63wmY
 
@@ -848,7 +998,7 @@ https://youtube.com/shorts/j9aNGvWc26s?si=fifuNfPvK3e63wmY
 ---
 ## https://youtube.com/shorts/fqpvMVCakzc?si=-CD5MIvM7iqYzxmc
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 05:15｜Cofacts 真的假的（社群查核資料）*
 
 https://youtube.com/shorts/fqpvMVCakzc?si=-CD5MIvM7iqYzxmc
 
@@ -858,7 +1008,7 @@ https://youtube.com/shorts/fqpvMVCakzc?si=-CD5MIvM7iqYzxmc
 ---
 ## 这里是离中国最远的国家，说出来你可能不信。
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 05:00｜Cofacts 真的假的（社群查核資料）*
 
 这里是离中国最远的国家，说出来你可能不信。
 
@@ -888,7 +1038,7 @@ https://youtube.com/shorts/fqpvMVCakzc?si=-CD5MIvM7iqYzxmc
 ---
 ## 健康
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 04:38｜Cofacts 真的假的（社群查核資料）*
 
 健康
 
@@ -960,7 +1110,7 @@ https://youtube.com/shorts/fqpvMVCakzc?si=-CD5MIvM7iqYzxmc
 ---
 ## ♡ 雙北敬老卡
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 04:38｜Cofacts 真的假的（社群查核資料）*
 
 ♡ 雙北敬老卡|
 
@@ -1012,7 +1162,7 @@ https://youtube.com/shorts/fqpvMVCakzc?si=-CD5MIvM7iqYzxmc
 ---
 ## https://youtube.com/shorts/F11nkKKZK9k?is=GGTkU9r9ZGKetIDD
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 04:38｜Cofacts 真的假的（社群查核資料）*
 
 https://youtube.com/shorts/F11nkKKZK9k?is=GGTkU9r9ZGKetIDD
 
@@ -1022,7 +1172,7 @@ https://youtube.com/shorts/F11nkKKZK9k?is=GGTkU9r9ZGKetIDD
 ---
 ## https://youtube.com/shorts/Q4y8KsKYDm4?si=GB5B2uNkve60tFoc
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 04:29｜Cofacts 真的假的（社群查核資料）*
 
 https://youtube.com/shorts/Q4y8KsKYDm4?si=GB5B2uNkve60tFoc
 
@@ -1032,7 +1182,7 @@ https://youtube.com/shorts/Q4y8KsKYDm4?si=GB5B2uNkve60tFoc
 ---
 ## 上榜就差這1分！三民輔考廖震老師教你關鍵解題技巧，考場拿高分助你上榜，12/23線上直播： sms.tw/F7uDp8
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 04:19｜Cofacts 真的假的（社群查核資料）*
 
 上榜就差這1分！三民輔考廖震老師教你關鍵解題技巧，考場拿高分助你上榜，12/23線上直播： sms.tw/F7uDp8
 
@@ -1042,7 +1192,7 @@ https://youtube.com/shorts/Q4y8KsKYDm4?si=GB5B2uNkve60tFoc
 ---
 ## 資料來源：TVBS 健康2.0 https://share.google/hsLMnPUYJ31KXhiar
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 04:14｜Cofacts 真的假的（社群查核資料）*
 
 資料來源：TVBS 健康2.0 https://share.google/hsLMnPUYJ31KXhiar
 
@@ -1052,7 +1202,7 @@ https://youtube.com/shorts/Q4y8KsKYDm4?si=GB5B2uNkve60tFoc
 ---
 ## （治痔瘡的小工具（例如：中空的坐墊）有用嗎？沒用
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 04:12｜Cofacts 真的假的（社群查核資料）*
 
 （治痔瘡的小工具（例如：中空的坐墊）有用嗎？沒用
 
@@ -1062,7 +1212,7 @@ https://youtube.com/shorts/Q4y8KsKYDm4?si=GB5B2uNkve60tFoc
 ---
 ## 舌頭運動
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 04:12｜Cofacts 真的假的（社群查核資料）*
 
 舌頭運動
 
@@ -1100,7 +1250,7 @@ https://youtube.com/shorts/Q4y8KsKYDm4?si=GB5B2uNkve60tFoc
 ---
 ## 早安 ~今天要開車去給桃園的阿姐送撥款下來的現金 目前辦理的額度和名額都不多了 早辦理早拿款 你這邊也需要現金 抓緊密我辦理了喔~
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 03:12｜Cofacts 真的假的（社群查核資料）*
 
 早安 ~今天要開車去給桃園的阿姐送撥款下來的現金 目前辦理的額度和名額都不多了 早辦理早拿款 你這邊也需要現金 抓緊密我辦理了喔~
 
@@ -1110,7 +1260,7 @@ https://youtube.com/shorts/Q4y8KsKYDm4?si=GB5B2uNkve60tFoc
 ---
 ## 台灣首例￼￼新冠PJ.2.1變異株￼￼‼️
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 02:53｜Cofacts 真的假的（社群查核資料）*
 
 台灣首例￼￼新冠PJ.2.1變異株￼￼‼️
 
@@ -1128,7 +1278,7 @@ https://youtube.com/shorts/Q4y8KsKYDm4?si=GB5B2uNkve60tFoc
 ---
 ## https://youtube.com/shorts/73-o3C5_BEw?si=ggN-skqjmBHp5Hbx
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 02:45｜Cofacts 真的假的（社群查核資料）*
 
 https://youtube.com/shorts/73-o3C5_BEw?si=ggN-skqjmBHp5Hbx
 
@@ -1138,7 +1288,7 @@ https://youtube.com/shorts/73-o3C5_BEw?si=ggN-skqjmBHp5Hbx
 ---
 ## 高麗菜不可以和小黃瓜、西瓜搭配傷腎（過60歲後的人）尤其傷腎，（高麗菜+醃泡菜），（高麗菜+海帶），（高麗菜+小黃瓜），（高麗菜+西瓜）以上這幾組高麗菜的搭配吃…
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 02:19｜Cofacts 真的假的（社群查核資料）*
 
 高麗菜不可以和小黃瓜、西瓜搭配傷腎（過60歲後的人）尤其傷腎，（高麗菜+醃泡菜），（高麗菜+海帶），（高麗菜+小黃瓜），（高麗菜+西瓜）以上這幾組高麗菜的搭配吃法會傷腎，在吃抗擬血劑的人也不要吃高麗菜。
 
@@ -1154,7 +1304,7 @@ https://youtu.be/QGcvWJ4jmLI?si=B7vLIHo3BLy2w2U7
 ---
 ## 毛孩飼主要注意了!帶狗狗出門散步,除了
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 00:54｜Cofacts 真的假的（社群查核資料）*
 
 毛孩飼主要注意了!帶狗狗出門散步,除了
 
@@ -1188,7 +1338,7 @@ https://youtu.be/QGcvWJ4jmLI?si=B7vLIHo3BLy2w2U7
 ---
 ## 本屆的中選會主委是白營推薦的游盈隆其他3位委員是藍營的
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 00:54｜Cofacts 真的假的（社群查核資料）*
 
 本屆的中選會主委是白營推薦的游盈隆其他3位委員是藍營的
 
@@ -1216,7 +1366,7 @@ https://youtu.be/QGcvWJ4jmLI?si=B7vLIHo3BLy2w2U7
 ---
 ## 總統選舉投票匯
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 00:52｜Cofacts 真的假的（社群查核資料）*
 
 總統選舉投票匯
 
@@ -1226,7 +1376,7 @@ https://youtu.be/QGcvWJ4jmLI?si=B7vLIHo3BLy2w2U7
 ---
 ## 《選舉防弊四大措施，別讓有心人士糟蹋人民神聖的選票！》
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 00:52｜Cofacts 真的假的（社群查核資料）*
 
 《選舉防弊四大措施，別讓有心人士糟蹋人民神聖的選票！》
 
@@ -1246,7 +1396,7 @@ https://youtu.be/QGcvWJ4jmLI?si=B7vLIHo3BLy2w2U7
 ---
 ## 二代敬老愛心卡明年初起換發 北市近70萬人有「3方式」申請
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 00:50｜Cofacts 真的假的（社群查核資料）*
 
 二代敬老愛心卡明年初起換發 北市近70萬人有「3方式」申請
 
@@ -1256,7 +1406,7 @@ https://youtu.be/QGcvWJ4jmLI?si=B7vLIHo3BLy2w2U7
 ---
 ## https://www.facebook.com/share/r/1CjgciEShM/?mibextid=wwXIfr
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 00:46｜Cofacts 真的假的（社群查核資料）*
 
 https://www.facebook.com/share/r/1CjgciEShM/?mibextid=wwXIfr
 
@@ -1266,7 +1416,7 @@ https://www.facebook.com/share/r/1CjgciEShM/?mibextid=wwXIfr
 ---
 ## https://youtube.com/shorts/r0P24EPRGtg?si=ip-ZBOFNeA4XCH_Z
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 00:40｜Cofacts 真的假的（社群查核資料）*
 
 https://youtube.com/shorts/r0P24EPRGtg?si=ip-ZBOFNeA4XCH_Z
 
@@ -1276,7 +1426,7 @@ https://youtube.com/shorts/r0P24EPRGtg?si=ip-ZBOFNeA4XCH_Z
 ---
 ## 美國政府直到目前都無法取得有力的証據來證明輝達走私晶片的罪行。為什麼國會和媒體的砲火還是這麼的猛烈？ 看了下面的解說就也許會讓你解些來龍去脈。
 
-*2026-12-11｜Cofacts 真的假的（社群查核資料）*
+*2026-12-11 00:34｜Cofacts 真的假的（社群查核資料）*
 
 美國政府直到目前都無法取得有力的証據來證明輝達走私晶片的罪行。為什麼國會和媒體的砲火還是這麼的猛烈？ 看了下面的解說就也許會讓你解些來龍去脈。
 
@@ -1308,7 +1458,7 @@ https://youtube.com/shorts/r0P24EPRGtg?si=ip-ZBOFNeA4XCH_Z
 ---
 ## 【華裔廚師事件，只有 Asmongold 敢把話講白】
 
-*2026-12-10｜Cofacts 真的假的（社群查核資料）*
+*2026-12-10 22:56｜Cofacts 真的假的（社群查核資料）*
 
 【華裔廚師事件，只有 Asmongold 敢把話講白】
 
@@ -1336,7 +1486,7 @@ https://www.facebook.com/share/1FydHQ21c6/?mibextid=wwXIfr
 ---
 ## https://youtube.com/shorts/MZBEFKhafbo?si=9y41C6qPh4SE39eh
 
-*2026-12-10｜Cofacts 真的假的（社群查核資料）*
+*2026-12-10 22:38｜Cofacts 真的假的（社群查核資料）*
 
 https://youtube.com/shorts/MZBEFKhafbo?si=9y41C6qPh4SE39eh
 
@@ -1346,7 +1496,7 @@ https://youtube.com/shorts/MZBEFKhafbo?si=9y41C6qPh4SE39eh
 ---
 ## 晚安祝你好夢 正好臨近下班準備回去休息 正好也再次跟你說明一下
 
-*2026-12-10｜Cofacts 真的假的（社群查核資料）*
+*2026-12-10 18:58｜Cofacts 真的假的（社群查核資料）*
 
 晚安祝你好夢 正好臨近下班準備回去休息 正好也再次跟你說明一下：
 
@@ -1360,7 +1510,7 @@ https://youtube.com/shorts/MZBEFKhafbo?si=9y41C6qPh4SE39eh
 ---
 ## https://youtube.com/shorts/sbdBWLUDnJ8?si=N5PgGyhenuYv3X5m
 
-*2026-12-10｜Cofacts 真的假的（社群查核資料）*
+*2026-12-10 16:51｜Cofacts 真的假的（社群查核資料）*
 
 https://youtube.com/shorts/sbdBWLUDnJ8?si=N5PgGyhenuYv3X5m
 
@@ -1370,7 +1520,7 @@ https://youtube.com/shorts/sbdBWLUDnJ8?si=N5PgGyhenuYv3X5m
 ---
 ## +.
 
-*2026-12-10｜Cofacts 真的假的（社群查核資料）*
+*2026-12-10 16:37｜Cofacts 真的假的（社群查核資料）*
 
 +.
 
@@ -1440,7 +1590,7 @@ Aa
 ---
 ## 17:02 1
 
-*2026-12-10｜Cofacts 真的假的（社群查核資料）*
+*2026-12-10 16:37｜Cofacts 真的假的（社群查核資料）*
 
 17:02 1
 
@@ -1520,7 +1670,7 @@ Ok
 ---
 ## 17:02 1
 
-*2026-12-10｜Cofacts 真的假的（社群查核資料）*
+*2026-12-10 16:34｜Cofacts 真的假的（社群查核資料）*
 
 17:02 1
 
@@ -1590,7 +1740,7 @@ Aa
 ---
 ## 16:59
 
-*2026-12-10｜Cofacts 真的假的（社群查核資料）*
+*2026-12-10 16:34｜Cofacts 真的假的（社群查核資料）*
 
 16:59
 
@@ -1644,7 +1794,7 @@ OⓇ
 ---
 ## 17:02
 
-*2026-12-10｜Cofacts 真的假的（社群查核資料）*
+*2026-12-10 16:34｜Cofacts 真的假的（社群查核資料）*
 
 17:02
 
@@ -1732,7 +1882,7 @@ Aa
 ---
 ## udn
 
-*2026-12-10｜Cofacts 真的假的（社群查核資料）*
+*2026-12-10 16:28｜Cofacts 真的假的（社群查核資料）*
 
 udn
 
@@ -1814,7 +1964,7 @@ bell icon
 ---
 ## 臺北市敬老愛心卡全面換發宣導
 
-*2026-12-10｜Cofacts 真的假的（社群查核資料）*
+*2026-12-10 15:37｜Cofacts 真的假的（社群查核資料）*
 
 臺北市敬老愛心卡全面換發宣導
 
@@ -1874,7 +2024,7 @@ Instagram
 ---
 ## 我們要的不是一億元諮商費！
 
-*2026-12-10｜Cofacts 真的假的（社群查核資料）*
+*2026-12-10 15:07｜Cofacts 真的假的（社群查核資料）*
 
 我們要的不是一億元諮商費！
 
@@ -1926,7 +2076,7 @@ Instagram
 ---
 ## ETtoday新聞雲
 
-*2026-12-10｜Cofacts 真的假的（社群查核資料）*
+*2026-12-10 14:35｜Cofacts 真的假的（社群查核資料）*
 
 ETtoday新聞雲
 
@@ -1986,7 +2136,7 @@ ETtoday新聞雲 版權所有
 ---
 ## https://www.threads.com/share/_gpgBvgY6
 
-*2026-12-10｜Cofacts 真的假的（社群查核資料）*
+*2026-12-10 14:22｜Cofacts 真的假的（社群查核資料）*
 
 https://www.threads.com/share/_gpgBvgY6
 
@@ -1996,7 +2146,7 @@ https://www.threads.com/share/_gpgBvgY6
 ---
 ## https://www.facebook.com/100065003023203/posts/pfbid0fymcv6duo6YvVUrv24C522Fzftw…
 
-*2026-12-10｜Cofacts 真的假的（社群查核資料）*
+*2026-12-10 14:19｜Cofacts 真的假的（社群查核資料）*
 
 https://www.facebook.com/100065003023203/posts/pfbid0fymcv6duo6YvVUrv24C522FzftwTacwu8YerDAfJRD5wgmoJ34QRzyNcfcDCcPPql/?
 
@@ -2006,7 +2156,7 @@ https://www.facebook.com/100065003023203/posts/pfbid0fymcv6duo6YvVUrv24C522Fzftw
 ---
 ## https://www.facebook.com/share/v/1AbfQSs1vY/
 
-*2026-12-10｜Cofacts 真的假的（社群查核資料）*
+*2026-12-10 14:14｜Cofacts 真的假的（社群查核資料）*
 
 https://www.facebook.com/share/v/1AbfQSs1vY/
 
@@ -2016,7 +2166,7 @@ https://www.facebook.com/share/v/1AbfQSs1vY/
 ---
 ## ❤️好消息！桃園敬老愛心卡五大升級，116年1月1日起正式上路！
 
-*2026-12-10｜Cofacts 真的假的（社群查核資料）*
+*2026-12-10 13:55｜Cofacts 真的假的（社群查核資料）*
 
 ❤️好消息！桃園敬老愛心卡五大升級，116年1月1日起正式上路！
 
@@ -2046,7 +2196,7 @@ https://www.facebook.com/share/v/1AbfQSs1vY/
 ---
 ## https://www.facebook.com/share/r/1G6vZB4imB/?mibextid=wwXIfr
 
-*2026-12-10｜Cofacts 真的假的（社群查核資料）*
+*2026-12-10 13:24｜Cofacts 真的假的（社群查核資料）*
 
 https://www.facebook.com/share/r/1G6vZB4imB/?mibextid=wwXIfr
 
@@ -2056,7 +2206,7 @@ https://www.facebook.com/share/r/1G6vZB4imB/?mibextid=wwXIfr
 ---
 ## https://www.facebook.com/share/r/1Dnn4W5axR/
 
-*2026-12-10｜Cofacts 真的假的（社群查核資料）*
+*2026-12-10 12:56｜Cofacts 真的假的（社群查核資料）*
 
 https://www.facebook.com/share/r/1Dnn4W5axR/
 
@@ -2066,7 +2216,7 @@ https://www.facebook.com/share/r/1Dnn4W5axR/
 ---
 ## https://www.mirrormedia.mg/external/mirrordaily_103225
 
-*2026-12-10｜Cofacts 真的假的（社群查核資料）*
+*2026-12-10 12:49｜Cofacts 真的假的（社群查核資料）*
 
 https://www.mirrormedia.mg/external/mirrordaily_103225
 
@@ -2076,7 +2226,7 @@ https://www.mirrormedia.mg/external/mirrordaily_103225
 ---
 ## 從李文和到黃仁勳：當「間諜」兩個字先上了頭條
 
-*2026-12-10｜Cofacts 真的假的（社群查核資料）*
+*2026-12-10 12:47｜Cofacts 真的假的（社群查核資料）*
 
 從李文和到黃仁勳：當「間諜」兩個字先上了頭條
 
@@ -2268,7 +2418,7 @@ Amy Li北美生活誌
 ---
 ## 台灣確實曾公布首例新冠病毒 PJ.2.1 變異株境外移入案例，個案為30多歲本國籍男性，自印尼返台後確診。疾管署表示該名男子在印尼出現發燒、咳嗽、喉嚨痛、鼻塞等…
 
-*2026-12-10｜Cofacts 真的假的（社群查核資料）*
+*2026-12-10 12:31｜Cofacts 真的假的（社群查核資料）*
 
 台灣確實曾公布首例新冠病毒 PJ.2.1 變異株境外移入案例，個案為30多歲本國籍男性，自印尼返台後確診。疾管署表示該名男子在印尼出現發燒、咳嗽、喉嚨痛、鼻塞等症狀，入境時接受採檢，後續定序確認為 PJ.2.1。[citation]
 
@@ -2290,7 +2440,7 @@ cna
 ---
 ## https://youtube.com/shorts/M-wJewmIxpY?si=fnkqQ3qI0Ewsbyvi
 
-*2026-12-10｜Cofacts 真的假的（社群查核資料）*
+*2026-12-10 12:19｜Cofacts 真的假的（社群查核資料）*
 
 https://youtube.com/shorts/M-wJewmIxpY?si=fnkqQ3qI0Ewsbyvi
 
@@ -2300,7 +2450,7 @@ https://youtube.com/shorts/M-wJewmIxpY?si=fnkqQ3qI0Ewsbyvi
 ---
 ## https://www.facebook.com/share/p/1F1HVbEzqW/
 
-*2026-12-10｜Cofacts 真的假的（社群查核資料）*
+*2026-12-10 12:12｜Cofacts 真的假的（社群查核資料）*
 
 https://www.facebook.com/share/p/1F1HVbEzqW/
 
@@ -2310,7 +2460,7 @@ https://www.facebook.com/share/p/1F1HVbEzqW/
 ---
 ## https://youtube.com/shorts/UdnCqMO4kZY?si=zfpLXRklJBkL7gAS
 
-*2026-12-10｜Cofacts 真的假的（社群查核資料）*
+*2026-12-10 11:58｜Cofacts 真的假的（社群查核資料）*
 
 https://youtube.com/shorts/UdnCqMO4kZY?si=zfpLXRklJBkL7gAS
 
@@ -2320,7 +2470,7 @@ https://youtube.com/shorts/UdnCqMO4kZY?si=zfpLXRklJBkL7gAS
 ---
 ## 【Apple Store 購物商城｜訂單確認通知】
 
-*2026-12-10｜Cofacts 真的假的（社群查核資料）*
+*2026-12-10 11:16｜Cofacts 真的假的（社群查核資料）*
 
 【Apple Store 購物商城｜訂單確認通知】
 
@@ -2372,7 +2522,7 @@ Apple Store 感謝您的支持與選購。
 ---
 ## https://www.genaipmarketing.com/challenge/ai-ip-6day?utm_source=google&utm_mediu…
 
-*2026-12-10｜Cofacts 真的假的（社群查核資料）*
+*2026-12-10 11:06｜Cofacts 真的假的（社群查核資料）*
 
 https://www.genaipmarketing.com/challenge/ai-ip-6day?utm_source=google&utm_medium=paid_search&utm_campaign=24530727289&utm_content=833266432455&utm_term=&google_adgroup_id=205606816987&course=aip-workshop&gg_profile=tg_high_01&gad_source=2&gad_campaignid=24530727289&gclid=CjwKCAiAuOnYBhA1EiwAH9Hv_P1ZsGV3YRjpNSqSyuB8k0lHutxFKTTcBM7I88pBg86xkkkVsMMKgBoCyekQAvD_BwE
 
@@ -2382,7 +2532,7 @@ https://www.genaipmarketing.com/challenge/ai-ip-6day?utm_source=google&utm_mediu
 ---
 ## 請教最近傳或接收影片都有上行<解鎖功能..>可以接點它吗？😗會不會被盗用资料？😗
 
-*2026-12-10｜Cofacts 真的假的（社群查核資料）*
+*2026-12-10 10:51｜Cofacts 真的假的（社群查核資料）*
 
 請教最近傳或接收影片都有上行<解鎖功能..>可以接點它吗？😗會不會被盗用资料？😗
 
@@ -2392,7 +2542,7 @@ https://www.genaipmarketing.com/challenge/ai-ip-6day?utm_source=google&utm_mediu
 ---
 ## 👓【一副眼鏡，讓尼泊爾的雙眼重新看見光】🇳🇵
 
-*2026-12-10｜Cofacts 真的假的（社群查核資料）*
+*2026-12-10 10:50｜Cofacts 真的假的（社群查核資料）*
 
 👓【一副眼鏡，讓尼泊爾的雙眼重新看見光】🇳🇵
 
@@ -2442,7 +2592,7 @@ https://www.genaipmarketing.com/challenge/ai-ip-6day?utm_source=google&utm_mediu
 ---
 ## https://youtube.com/watch?v=ycSCENXh3Dc&si=GTw5X3u4X7EQ0Juq
 
-*2026-12-10｜Cofacts 真的假的（社群查核資料）*
+*2026-12-10 10:46｜Cofacts 真的假的（社群查核資料）*
 
 https://youtube.com/watch?v=ycSCENXh3Dc&si=GTw5X3u4X7EQ0Juq
 
@@ -2452,7 +2602,7 @@ https://youtube.com/watch?v=ycSCENXh3Dc&si=GTw5X3u4X7EQ0Juq
 ---
 ## https://youtube.com/shorts/digsbofzn1I?si=QytDtMwhXiGcGfhr
 
-*2026-12-10｜Cofacts 真的假的（社群查核資料）*
+*2026-12-10 10:46｜Cofacts 真的假的（社群查核資料）*
 
 https://youtube.com/shorts/digsbofzn1I?si=QytDtMwhXiGcGfhr
 
@@ -2462,7 +2612,7 @@ https://youtube.com/shorts/digsbofzn1I?si=QytDtMwhXiGcGfhr
 ---
 ## https://www.threads.com/share/BAmXi5ijXB
 
-*2026-12-10｜Cofacts 真的假的（社群查核資料）*
+*2026-12-10 10:01｜Cofacts 真的假的（社群查核資料）*
 
 https://www.threads.com/share/BAmXi5ijXB
 
@@ -2472,7 +2622,7 @@ https://www.threads.com/share/BAmXi5ijXB
 ---
 ## 台海若衝突，77%美國民眾支持台灣，23%不確定。
 
-*2026-12-10｜Cofacts 真的假的（社群查核資料）*
+*2026-12-10 09:55｜Cofacts 真的假的（社群查核資料）*
 
 台海若衝突，77%美國民眾支持台灣，23%不確定。
 
@@ -2496,7 +2646,7 @@ https://www.threads.com/share/BAmXi5ijXB
 ---
 ## 歡迎加入【嘉里大榮物流 Kerry TJ】官方 LINE🧡
 
-*2026-12-10｜Cofacts 真的假的（社群查核資料）*
+*2026-12-10 09:50｜Cofacts 真的假的（社群查核資料）*
 
 歡迎加入【嘉里大榮物流 Kerry TJ】官方 LINE🧡
 
@@ -2520,7 +2670,7 @@ https://liff.line.me/1657484324-PbgU5dXR?ref=SZHRHPWE
 ---
 ## 台灣的健保真是世界第一。12月一號起癌症的鏢靶治療健保都免費(在美國一顆就幾百塊美金)。
 
-*2026-12-10｜Cofacts 真的假的（社群查核資料）*
+*2026-12-10 09:16｜Cofacts 真的假的（社群查核資料）*
 
 台灣的健保真是世界第一。12月一號起癌症的鏢靶治療健保都免費(在美國一顆就幾百塊美金)。
 
@@ -2534,18 +2684,8 @@ https://m.facebook.com/story.php?story_fbid=pfbid0APCkpPWpVCfce1B4M79PEHXBGo88qN
 ---
 ## https://youtube.com/post/UgkxEVNl21H-0ggZGgGG8hpvD0eFK0vb1L2N?surface=shorts&dat…
 
-*2026-12-10｜Cofacts 真的假的（社群查核資料）*
+*2026-12-10 08:48｜Cofacts 真的假的（社群查核資料）*
 
 https://youtube.com/post/UgkxEVNl21H-0ggZGgGG8hpvD0eFK0vb1L2N?surface=shorts&data=AUylCEv2_bXTwptLk_bHUQ9wl4zUeHCqkLwXkVEJ081tRr3frLCvqrTDxS2tu1wG1i3ryvyG84NE_2nx&si=YjTTmZ3RgYVn_H8o
 
 > 原文出處：[https://youtube.com/post/UgkxEVNl21H-0ggZGgGG8hpvD0eFK0vb1L2N?surface=shorts&dat…](https://cofacts.tw/article/9aa9qy7bmwyp)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://www.facebook.com/share/r/1ek4wVzd5e/?mibextid=wwXIfr
-
-*2026-12-10｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/r/1ek4wVzd5e/?mibextid=wwXIfr
-
-> 原文出處：[https://www.facebook.com/share/r/1ek4wVzd5e/?mibextid=wwXIfr](https://cofacts.tw/article/i9s92da0avih)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
