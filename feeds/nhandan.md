@@ -708,11 +708,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtamqqJqjXmt4dY13MdRlILpMonOYQBaKfZk5ODxk6Fa0s%2F1080.jpg.avif&q=75)
 
-2026年06月01日星期一 22:21
+2026年12月11日星期五 14:51
 
-大群海豚现身广宁省盖旃岛近岸海域【视频】
+2027年亚太经合组织标志彰显越南发展愿景【视频】
 
-6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
+越南外交部近日公布了2027年亚太经济合作组织（APEC）越南年视觉识别系统的标志。该标志与“携手共创自强、创新与共同繁荣的新纪元”这一主题紧密相连。
 
 > 原文出處：[河内市坚持实现地区生产总值增长11%以上的目标【视频】](https://cn.nhandan.vn/article-post162409.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -744,11 +744,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtahVAmmUfox-ZjK4X3YYU7aAB8oF4TP_u3NywBQe8F7Ci%2F1080.jpg.avif&q=75)
 
-2026年12月11日星期五 19:28
+2026年11月12日星期四 09:43
 
-从2017年APEC后的岘港发展看富国岛机遇：逾186万亿越盾投资助力跨越式发展
+全新旅游产品“飞越遗产之地”将在2026年广治文化旅游周期间迎接游客
 
-2017年亚太经合组织（APEC）会议在岘港市成功举办。两年后，该市旅游总收入增长近60%。此后，印度尼西亚巴厘岛和韩国庆州也先后举办APEC会议，并呈现类似的发展态势。迈向2027年APEC会议，富国岛拥有更好的发展基础，逾186万亿越盾资金正投入基础设施建设，为当地新一轮发展奠定基础。
+从11月24日起，前往广治省的游客将有机会在风芽-盖板地区体验滑翔伞项目。这是遗产地区首次推出的空中体验旅游产品，有望让游客从全新视角俯瞰风芽的山林、乡村以及风光旖旎的山河。
 
 > 原文出處：[越南跻身亚洲前三大重复到访目的地【视频】](https://cn.nhandan.vn/article-post162049.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -874,11 +874,9 @@ Central Retail越南集团11月26日在嘉莱省延鸿坊举行GO! Pleiku购物�
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjZiafbw7_1qniBMeK3ik64gfpRi3gjFer4BZXh4ZS3AQ%2F2-12-anh-fifa.jpg.webp&q=75)
 
-2026年12月10日星期四 23:57
+2026年12月12日星期六 12:01
 
-越共中央总书记、国家主席苏林：越南与阿尔及利亚继续有效落实已达成的协议
-
-苏林总书记、国家主席在会见阿尔及利亚国防部长级代表兼人民军总参谋长赛义德·谢赫里亚时高度评价近年来两国合作取得的丰硕成果，建议双方继续有效落实已达成的各项协议，研究制定具体举措，进一步深化能源、贸易、农业、旅游及民间交流等重要领域的专业合作。
+12月11日，在越南国会主席陈青敏对俄罗斯进行正式访问期间，越南国会副主席、越俄友好议员小组主席阮克定在俄罗斯联邦委员会驻地会见了俄罗斯联邦委员会第一副主席、俄越国会合作工作组主席安德烈·亚茨金。
 
 > 原文出處：[国际足联主席承诺全面支持越南足球发展](https://cn.nhandan.vn/article-post163716.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -904,15 +902,11 @@ Central Retail越南集团11月26日在嘉莱省延鸿坊举行GO! Pleiku购物�
 
 *2026-12-08 09:33*
 
-值此捷克共和国总理安德烈·巴比什对越南进行正式访问之际，双方就访问成果发表了联合声明。
-
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULk2DiuuApNCRkC3xwp9BOZ%2Fdsc.jpg.webp&q=75)
 
-2026年06月04日星期四 20:14
+2026年12月08日星期二 09:33
 
-越共中央总书记、国家主席苏林：致力于生态文明、绿色越南与和平、可持续的海洋
-
-值此世界环境日（5月5日）和世界海洋日（6月8日）之际，越共中央总书记、国家主席苏林已发表了题为“致力于生态文明、绿色越南与和平、可持续的海洋”的署名文章。《人民报》社谨向读者介绍文章全文。
+值此捷克共和国总理安德烈·巴比什对越南进行正式访问之际，双方就访问成果发表了联合声明。
 
 > 原文出處：[越南与捷克联合声明（全文）](https://cn.nhandan.vn/article-post163944.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 

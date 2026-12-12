@@ -4,9 +4,9 @@
 
 苏林总书记、国家主席在会见阿尔及利亚国防部长级代表兼人民军总参谋长赛义德·谢赫里亚时高度评价近年来两国合作取得的丰硕成果，建议双方继续有效落实已达成的各项协议，研究制定具体举措，进一步深化能源、贸易、农业、旅游及民间交流等重要领域的专业合作。
 
-![2026年12月4日下午，宣光省举行仪式，将渭川战场搜寻、归集的190具烈士遗骸送往渭川国家烈士陵园安葬。图自越通社](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_11%2Fpotal-tuyen-quang-190-hai-cot-liet-si-tro-ve-trong-vong-tay-dong-doi-va-nhan-dan-9199385-1375-4475.jpg&q=75)
+![美国“斯特赖克”M1256A1装甲车在室外展区公开展示。](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fanh-dsc-9562-7432-9336-155-5143.jpg&q=75)
 
-“500个昼夜行动”第二阶段：力争搜寻、归集7000具烈士遗骸，完成1.8万份遗骸DNA鉴定
+2026年越南国际防务展多国的先进武器装备集中亮相，令观众大饱眼福
 
 > 原文出處：[党中央总书记、国家主席苏林：越南与阿尔及利亚继续有效落实已达成的协议](https://cn.sggp.org.vn/%E5%85%9A%E4%B8%AD%E5%A4%AE%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E8%8B%8F%E6%9E%97%E8%B6%8A%E5%8D%97%E4%B8%8E%E9%98%BF%E5%B0%94%E5%8F%8A%E5%88%A9%E4%BA%9A%E7%BB%A7%E7%BB%AD%E6%9C%89%E6%95%88%E8%90%BD%E5%AE%9E%E5%B7%B2%E8%BE%BE%E6%88%90%E7%9A%84%E5%8D%8F%E8%AE%AE-post147540.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -290,20 +290,6 @@
 
 
 ---
-## 12月11日美元汇率：Vietcombank银行、BIDV银行同步上调牌价
-
-*2026-12-11 09:49*
-
-12月11日上午，越南国家银行公布越南盾（VND）对美元（USD）的汇率中间价格1美元为2万5689元，较前一交易日下调3元。按照+/-5%的汇率浮动区间，今(11)日适用的上限汇率1美元为2万6973元，下限汇率1美元为2万4405元。
-
-![附图。图自越通社](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Frgshuo%2F2026_12_09%2F1796795170951-1868113419473060926-3348136197936785828-ea803aa6561daaf5d1a922c9aeef5aa9-6332-4708.jpg&q=75)
-
-Online Friday 2026线上购物周：促进网络消费，推广越南国货
-
-> 原文出處：[12月11日美元汇率：Vietcombank银行、BIDV银行同步上调牌价](https://cn.sggp.org.vn/12%E6%9C%8811%E6%97%A5%E7%BE%8E%E5%85%83%E6%B1%87%E7%8E%87vietcombank%E9%93%B6%E8%A1%8Cbidv%E9%93%B6%E8%A1%8C%E5%90%8C%E6%AD%A5%E4%B8%8A%E8%B0%83%E7%89%8C%E4%BB%B7-post147548.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
 ## T-1坦克：越南掌握装甲战车核心技术迈出新步伐
 
 *2026-12-11 11:41*
@@ -318,6 +304,20 @@ T-1坦克充分展现了越南工程师和产业工人的自主研发、设计�
 
 
 ---
+## 12月11日美元汇率：Vietcombank银行、BIDV银行同步上调牌价
+
+*2026-12-11 09:49*
+
+12月11日上午，越南国家银行公布越南盾（VND）对美元（USD）的汇率中间价格1美元为2万5689元，较前一交易日下调3元。按照+/-5%的汇率浮动区间，今(11)日适用的上限汇率1美元为2万6973元，下限汇率1美元为2万4405元。
+
+![附图。图自越通社](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Frgshuo%2F2026_12_09%2F1796795170951-1868113419473060926-3348136197936785828-ea803aa6561daaf5d1a922c9aeef5aa9-6332-4708.jpg&q=75)
+
+Online Friday 2026线上购物周：促进网络消费，推广越南国货
+
+> 原文出處：[12月11日美元汇率：Vietcombank银行、BIDV银行同步上调牌价](https://cn.sggp.org.vn/12%E6%9C%8811%E6%97%A5%E7%BE%8E%E5%85%83%E6%B1%87%E7%8E%87vietcombank%E9%93%B6%E8%A1%8Cbidv%E9%93%B6%E8%A1%8C%E5%90%8C%E6%AD%A5%E4%B8%8A%E8%B0%83%E7%89%8C%E4%BB%B7-post147548.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ## 南部持续强日照天气 局地最高气温达36摄氏度
 
 *2026-12-11 09:16*
@@ -329,20 +329,6 @@ T-1坦克充分展现了越南工程师和产业工人的自主研发、设计�
 《西贡解放报》、《年轻人电子报》和胡志明市广播电视台获评2026年新闻数字化转型出色等级
 
 > 原文出處：[南部持续强日照天气 局地最高气温达36摄氏度](https://cn.sggp.org.vn/%E5%8D%97%E9%83%A8%E6%8C%81%E7%BB%AD%E5%BC%BA%E6%97%A5%E7%85%A7%E5%A4%A9%E6%B0%94-%E5%B1%80%E5%9C%B0%E6%9C%80%E9%AB%98%E6%B0%94%E6%B8%A9%E8%BE%BE36%E6%91%84%E6%B0%8F%E5%BA%A6-post147545.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 越南榴莲、大米跃居领先地位
-
-*2026-12-11 08:07*
-
-越南榴莲、大米等主要农产品已在世界市场上超越泰国。
-
-![示意图。图：越通社](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fusd-15032025-01-7512-4956.jpg&q=75)
-
-12月11日美元汇率：Vietcombank银行、BIDV银行同步上调牌价
-
-> 原文出處：[越南榴莲、大米跃居领先地位](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E6%A6%B4%E8%8E%B2%E5%A4%A7%E7%B1%B3%E8%B7%83%E5%B1%85%E9%A2%86%E5%85%88%E5%9C%B0%E4%BD%8D-post147499.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---

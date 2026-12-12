@@ -1,3 +1,39 @@
+## OpenAI sets up first Chinese unit in electronics push
+
+*2026-12-12 15:06*
+
+OpenAI sets up first Chinese unit in electronics push
+
+2026-12-12 HKT 15:06
+
+![OpenAI says its Shanghai unit has been set up to support supply-chain operations. Illustration: Reuters](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881265_1_20261212123722.jpg&q=75)
+
+OpenAI says its Shanghai unit has been set up to support supply-chain operations. Illustration: Reuters
+
+ChatGPT maker OpenAI has established its first subsidiary on the Chinese mainland as it expands into consumer electronics, an industry with supply chains heavily concentrated in the world's second-biggest economy. OpenAI acquired a hardware startup founded by former Apple design chief Jony Ive in a US$6.5 billion deal last year. It has also enlisted Chinese electronics manufacturer Luxshare to assemble a pocket AI device and approached Goertek, another Chinese supplier to Apple, for components, according to tech-focused publication The Information, which cited people familiar with the matter. An OpenAI spokesperson said the unit, Aolian (Shanghai) Supply Chain Management, was established to support supply-chain operations. The spokesperson said OpenAI needed to source some specialised components from Chinese suppliers, as did other US technology companies developing consumer hardware, including Apple, Google, Meta and Amazon. "We already have some manufacturing operations underway in the US and our goal is to expand domestic production over time, creating American jobs and strengthening American innovation," the spokesperson said. In January this year, OpenAI issued a public call for US manufacturers to submit proposals for everything from components to final assembly. Registered in Shanghai's free trade zone on October 12, its listed business activities include software development, industrial design and the sale of electronic products and machinery. (Reuters)
+
+> 原文出處：[OpenAI sets up first Chinese unit in electronics push](https://news.rthk.hk/rthk/en/component/k2/1881265-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Mable Chan says bus fare hikes 'difficult but needed'
+
+*2026-12-12 14:58*
+
+Mable Chan says bus fare hikes 'difficult but needed'
+
+2026-12-12 HKT 14:58
+
+![Kowloon Motor Bus, Citybus and New Lantao Bus will raise fares starting January 3. File photo: RTHK](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881271_1_20261212141224.jpg&q=75)
+
+Kowloon Motor Bus, Citybus and New Lantao Bus will raise fares starting January 3. File photo: RTHK
+
+Secretary for Transport and Logistics Mable Chan described the upcoming bus fare increases as a difficult but necessary step to keep operators financially viable and services stable. Kowloon Motor Bus, Citybus and New Lantao Bus will raise fares by 7.3 percent to nine percent starting January 3. Speaking on a television programme on Saturday, Chan said passenger numbers had not shown clear growth and that two years of wage increases and higher fuel costs had left bus companies under financial pressures. "If fares are not reasonably adjusted at an appropriate time, you will see them facing in the coming year or two a situation where they cannot make ends meet," she said. "This will also greatly affect bus companies’ investment in maintaining stable, reliable and efficient service performance in the future as well as affect the public’s riding experience." Chan said handling fare increase applications has always made for relatively difficult decisions. "When we consider them, especially looking ahead, we very much hope to have some changes and optimisation in a broader direction," she said. Regarding suggestions that a fuel fund be set up for bus companies, or that a fuel surcharge adjustable up or down be levied, Chan pointed out that the government had already implemented a Franchised Bus Toll Exemption Fund - a financial account maintained by each franchised bus operator to hold money saved from government tunnel and road toll waivers. "If bus companies’ routes pass through some tolled tunnels or trunk roads, the tunnel fees we collect are placed with their respective bus companies," she said. "In fact, in the past, when handling bus companies’ fare increase applications, when we approved an increase, we would first use this toll-exemption fund to provide relief and reduction, as well as play a role in stabilising fare increases." She also urged the companies to expand non-fare revenue, such as developing more sightseeing routes and subletting depot charging facilities to other commercial vehicles for daytime charging.
+
+> 原文出處：[Mable Chan says bus fare hikes 'difficult but needed'](https://news.rthk.hk/rthk/en/component/k2/1881271-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
 ## Two die in 'targeted' gun attack at Milwaukee mosque
 
 *2026-12-12 12:36*
@@ -2019,39 +2055,3 @@ Alexandria Ocasio-Cortez became the youngest woman ever elected to the House of 
 Star US Democratic congresswoman Alexandria Ocasio-Cortez announced on Tuesday that she will run for New York's open Senate seat in 2028, all but ending speculation that she would seek the presidency. The announcement in a video message laid out the 37-year-old's determination to "take on the oligarchy" and fight for the middle class. "Today, I am declaring my intention to run for the United States Senate in 2028. I do not make this decision lightly, and I want every New Yorker from the Bronx to Buffalo and beyond to know that I do not take a single measure of support for granted," she said in a video posted on X. She added that she would formally launch a campaign in the new year. Ocasio-Cortez, popularly known as "AOC", became the youngest woman ever elected to the House of Representatives in 2018 and is immensely popular on the left of the Democratic Party. Speculation had been swirling for months over whether she would run for president in 2028 or challenge Democratic Senator Chuck Schumer, but he announced on Sunday that he would not seek reelection. (AFP/Reuters)
 
 > 原文出處：[Ocasio-Cortez announces run for US Senate](https://news.rthk.hk/rthk/en/component/k2/1880788-20261208.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Asian Sports Lawyers Association to be based in HK
-
-*2026-12-08 20:59*
-
-Asian Sports Lawyers Association to be based in HK
-
-2026-12-08 HKT 20:59
-
-![Chief Executive John Lee attends the MoU signing ceremony to promote the SAR as an international centre for resolving sports disputes. Photo courtesy of Information Services Department](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880778_2_20261208212311.jpg&q=75)
-
-Chief Executive John Lee attends the MoU signing ceremony to promote the SAR as an international centre for resolving sports disputes. Photo courtesy of Information Services Department
-
-The Asian Sports Lawyers Association is set to establish its headquarters and secretariat in Hong Kong following the signing of a memorandum of understanding (MoU) to promote the SAR as an international centre for resolving sports disputes. The signing ceremony took place on Tuesday evening during the 28th General Assembly of the Association of National Olympic Committees, which is currently being held in Hong Kong. The Department of Justice, the Sports Federation & Olympic Committee of Hong Kong, China, the Olympic Council of Asia, the Asian Sports Lawyers Association, and the Asian International Centre of Arbitration for Sport jointly signed the MoU. Speaking at the ceremony before witnessing the signing, Chief Executive John Lee highlighted three reasons why Hong Kong was chosen as the association's headquarters and secretariat. He pointed out that the territory sits at the heart of Asia, where East meets West, and is the only bilingual common law jurisdiction in the world operating in both Chinese and English. Hong Kong, he said, is a leading centre for international arbitration, ranked first in the Asia-Pacific region and second globally as a preferred seat of arbitration, according to the 2025 Queen Mary University of London International Arbitration Survey. Hong Kong is also home to a thriving hub of international legal organisations, the CE said, adding that the SAR receives strong backing from China in deepening its role as an international legal and dispute resolution services centre. He expressed confidence that Hong Kong will become a home for sports lawyers across Asia. "Sportsmanship is the rule of law written into the human heart. And it is exactly what Hong Kong stands for: a level playing field, transparent rules, and merit rewarded," he said. "I have every confidence that the association, with its headquarters and secretariat to be located in downtown Central, will become a home for sports lawyers and dispute resolution practitioners across the region." Lee added that Hong Kong's five-year plan also sets a clear goal of promoting the city's rise as an international sports dispute resolution centre.
-
-> 原文出處：[Asian Sports Lawyers Association to be based in HK](https://news.rthk.hk/rthk/en/component/k2/1880778-20261208.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Evening News on TV32 - Dec 8
-
-*2026-12-08 20:41*
-
-Top stories for Tuesday, Dec 8, 2026 &l...
-
-Evening News on TV32 - Dec 8
-
-2026-12-08 HKT 20:41
-
-- Bus fares for three franchised operators are to go up in January. - The International Organization for Mediation holds its first forum in Hong Kong. - China is on track for a record full-year trade surplus.
-
-Top stories for Tuesday, Dec 8, 2026
-
-> 原文出處：[Evening News on TV32 - Dec 8](https://news.rthk.hk/rthk/en/component/k2/1880779-20261208.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾

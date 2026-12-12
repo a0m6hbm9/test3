@@ -58,13 +58,13 @@ Passport details appearing to belong to the Duke and Duchess of Sussex, French P
 
 
 ---
-## Ryanair reports data breach affecting 500,000 passengers
+## Ryanair and Jet2 hit by data breach on 575,000 passengers
 
-*2026-12-12 00:28*
+*2026-12-12 07:26*
 
 UK sales platform Gumtree also reported a "cyber-security incident" affecting private customer information.
 
-> 原文出處：[Ryanair reports data breach affecting 500,000 passengers](https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Ryanair and Jet2 hit by data breach on 575,000 passengers](https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -222,7 +222,7 @@ The prime minister tells the BBC he wants to find a solution that maximises publ
 
 *2026-12-12 01:24*
 
-"I genuinely believe that lives are at risk if the government doesn't," says health committee chair Layla Moran.
+Health committee chair Layla Moran says she "genuinely believes that lives are at risk".
 
 > 原文出處：[Ministers urged to 'get a grip' on wellness industry](https://www.bbc.co.uk/news/articles/cw1mdyvekl0jo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
@@ -278,13 +278,13 @@ Anthony Joshua and Tyson Fury brought the curtain down on a golden era of Britis
 
 
 ---
-## Joshua beats Fury as Cardiff superfight ends in boos
+## Joshua beats Fury as Cardiff superfight disappoints fans
 
 *2026-12-12 04:30*
 
 Anthony Joshua outpointed a subdued Tyson Fury to become a three-time heavyweight world champion on an anticlimactic night in Cardiff, with British boxing's defining modern rivalry ending to a chorus of jeers.
 
-> 原文出處：[Joshua beats Fury as Cardiff superfight ends in boos](https://www.bbc.co.uk/sport/boxing/videos/crd619jj0dl0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Joshua beats Fury as Cardiff superfight disappoints fans](https://www.bbc.co.uk/sport/boxing/videos/crd619jj0dl0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

@@ -2,7 +2,7 @@
 
 *2026-12-12 06:40*
 
-Emergency officials have said there were "many injured" after a blast at an explosives factory. Local media reported that hundreds of people sought medical treatment, and residents have been evacuated from the area.
+Emergency officials have said there were "many injured" and fears of fatalities after a blast at an explosives factory. Hundreds of people sought medical treatment, according to local media.
 
 > 原文出處：[Blast at Serbian explosives factory leaves many injured](https://www.dw.com/en/blast-at-serbian-explosives-factory-leaves-many-injured/a-80206839?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 

@@ -1,3 +1,23 @@
+## Breaking: Mass casualties feared as huge blast rips through Serbian explosives factory
+
+*2026-12-12 07:25｜Rex Siu*
+
+A huge blast at an explosives factory about 80 kilometres from Serbia's capital has seen at least 300 people injured and forced the evacuation of residents with deaths feared.
+
+> 原文出處：[Breaking: Mass casualties feared as huge blast rips through Serbian explosives factory](https://www.abc.net.au/news/2026-12-12/serbia-belgrade-explosives-factory-huge-blast/107493070)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Woolworths hit by supply shortages as reward points return, pork deliveries slashed
+
+*2026-12-12 07:09｜Andrew Thorpe*
+
+Customers looking for certain types of groceries are faced with empty shelves, with stores across Victoria, Queensland, South Australia and the Northern Territory particularly affected.
+
+> 原文出處：[Woolworths hit by supply shortages as reward points return, pork deliveries slashed](https://www.abc.net.au/news/2026-12-12/woolworths-hack-impacts-supply-everyday-rewards-points-back/107492774)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Parkland trees gone but protesters vow to continue fight
 
 *2026-12-12 06:41｜Matthew Ward Agius*
@@ -225,23 +245,3 @@ Mary Hughes says there needs to be more financial and psychological support for 
 The two rafters, a man and a woman from Austria, have been winched to safety by a rescue helicopter.
 
 > 原文出處：[Two rafters rescued from Mersey River in Tasmania's north](https://www.abc.net.au/news/2026-12-12/two-rafters-rescued-from-mersey-river-mole-creek-tasmania/107492334)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Seven years after Black Summer, a main street emerges from the ashes
-
-*2026-12-11 21:54｜Isla Evans and Mikayla McGuirk-Scolaro*
-
-The events of December 2019 left the town of Cobargo a smouldering shell, but a community rebuilding effort has given rise to a "new era" for the historic village.
-
-> 原文出處：[Seven years after Black Summer, a main street emerges from the ashes](https://www.abc.net.au/news/2026-12-12/cobargo-town-black-summer-bushfires-rebuild/107408328)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Swastika-clad attacker kills one at US Islamic centre
-
-*2026-12-11 21:50*
-
-Milwaukee police said the shooter was wearing ballistic armour with a swastika on it.
-
-> 原文出處：[Swastika-clad attacker kills one at US Islamic centre](https://www.abc.net.au/news/2026-12-12/two-dead-suspected-attacker-islamic-dawa-center-milwaukee-us/107492316)｜授權：版權屬澳洲廣播公司（ABC）及公眾
