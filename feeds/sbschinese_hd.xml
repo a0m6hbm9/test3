@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.sbs.com.au/language/chinese/zh-hant</id>
   <title>SBS 中文（澳洲特別廣播服務）</title>
-  <updated>2026-12-12T01:26:45.650000+00:00</updated>
+  <updated>2026-12-12T02:32:05.613000+00:00</updated>
   <author>
     <name>SBS 中文（澳洲特別廣播服務）</name>
   </author>
@@ -11,67 +11,105 @@
   <icon>https://external-content.duckduckgo.com/ip3/www.sbs.com.au.ico</icon>
   <subtitle>SBS 中文（澳洲特別廣播服務） 自動轉載 ─ 授權：版權屬澳洲特別廣播服務公司（SBS）及公眾</subtitle>
   <entry>
-    <id>https://www.sbs.com.au/language/chinese/zh-hant/article/the-pm-will-travel-to-the-us-attending-the-g20-summit-and-discuss-cybersecurity-with-major-technology-companies/m6w0wnpps</id>
-    <title>總理將赴美出席二十國集團峰會並與各科技巨頭公司討論網絡安全</title>
-    <updated>2026-12-12T01:26:45.650000+00:00</updated>
-    <content type="html">&lt;html&gt;&lt;body&gt;&lt;p&gt;總理艾巴尼斯將於今天（12月 12日）前往美國參加二十國集團峰會，預計網絡安全將會成為他此行與其他各國領袖討論的重點之一。&lt;/p&gt;&lt;p&gt;&lt;img alt="Emirates Gisec Global" loading="lazy" src="https://wsrv.nl/?n=-1&amp;amp;w=1200&amp;amp;output=webp&amp;amp;trim=1&amp;amp;url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fbd%2F8b%2Ff1276e5c47638127b2f2a8d43956%2F20260918125156876100-original.jpg&amp;amp;q=75"/&gt;&lt;/p&gt;
-&lt;p&gt;Published 12 December 2026 12:26 pm&lt;/p&gt;
-&lt;p&gt;過去多天，本地多間大型商企及公共機構均遭受網絡攻擊。&lt;/p&gt;
-&lt;p&gt;與此同時，艾巴尼斯亦會首次與 OpenAI 行政總裁阿爾特曼（Sam Altman）進行面對面會晤。 早前， OpenAI 旗下一個人工智能代理程式（AI agent）曾入侵國民醫療保健的統計網站。而OpenAI 在事件發生後數個月才通知澳洲政府。&lt;/p&gt;
-&lt;p&gt;艾巴尼斯表示，今次到美國，將會於全球各地 人工智能公司的行政總裁會面，其中包括 Anthropic、Google 及 OpenAI 的負責人。&lt;/p&gt;
-&lt;p&gt;他又表示，必須於有關業界人士交流，因為這確是一個全球性的問題。&lt;/p&gt;
-&lt;p&gt;由於近日本地發生多宗網絡攻擊事件，各界呼籲要重新檢討究竟民眾應該向商企分享多少的個人資料。&lt;/p&gt;
-&lt;p&gt;最近受網絡攻擊的公司包括 Woolworths、Bunnings、澳洲郵政、國民銀行、Coles、David Jones及多個州政府及聯邦政府部門，而現時各大商企及政府正致力協調應對措施及分享資料，以便更有效地回應未來再次發生資料外洩的事件。&lt;/p&gt;
-&lt;p&gt;墨爾本大學教授莫瑞（Toby Murray ）表示，民眾在提供個人資訊予商企前， 應審慎作出考慮；但他亦同時強調，企業本身是有責任妥善保護顧客的資料。&lt;/p&gt;
-&lt;p&gt;聯邦部長鮑文（Chris Bowen）表示，政府將繼續與近期遭受網絡攻擊影響的商企合作。&lt;/p&gt;
-&lt;p&gt;他指出，網絡安全事務部長博克（Tony Burke）正與監管機構、受影響的公司，包括 Woolworths、Bunnings 和 David Jones，以及聯邦律政部密切合作。&lt;/p&gt;
-&lt;p&gt;鮑文強調，必須確保將有關黑客攻擊的資訊，盡快提供給受影響的各方。&lt;/p&gt;
-&lt;p&gt;鮑文表示：「政府正與有關商企合作，確保應對措施是迅速及周全。相信澳洲民眾亦明白，在目前的環境下，類似事件確實是可能會發生。但最重要的是如何應對以及企業必須盡一切努力作好準備。而平心而論，他們確實有這麼做。同時，商企亦必須要與政府攜手合作，共同應對這些事件。」&lt;/p&gt;
-&lt;p&gt;另外，有網絡安全研究員指出，全球有六個國家的出入境及邊境管理系統早前出現安全漏洞，導致數以百萬計旅客的護照、簽證及旅遊紀錄等資料外洩，而黑客更在網上發布多位名人的護照圖片和簽證資料，包括法國總統馬克龍、英國前首相貝理雅和約翰遜、英國哈里王子和夫人梅根、微軟創辦人蓋茨及OpenAI創辦人阿爾特曼等。&lt;/p&gt;
-&lt;p&gt;據英國廣播公司報道，美國的一名獨立網絡安全研究員茲維爾在其個人網站宣稱，透過埃塞俄比亞、斐濟、加納、尼日利亞、斯里蘭卡和贊比亞六國移民系統的安全漏洞，獲取了數百萬人的個人資料，包括護照和簽證申請資料。當中尼日利亞系統的漏洞最為嚴重，一些未經授權的使用者，不單止可以盜取資料，甚至還能核准或拒絕申請。&lt;/p&gt;
-&lt;p&gt;但尼日利亞當局表示，有關的網絡攻擊是在去年當時系統在進行升級工程時發生，而現時所有漏洞已被發現並完成修復，今年亦無再發生新的資料外洩事故。&lt;/p&gt;
+    <id>https://www.sbs.com.au/language/chinese/zh-hant/article/myefo-2026-27-australia-visa-fee-hikes-onshore-surcharge-asylum-protection-appeals/oph1ed62g</id>
+    <title>難民權益倡議組織指政府新公布年中經濟報告是「打劫」移民</title>
+    <updated>2026-12-12T02:32:05.613000+00:00</updated>
+    <content type="html">&lt;html&gt;&lt;body&gt;&lt;p&gt;聯邦政府於昨天 （12月 11 日）公布的「年中經濟與財政展望」（MYEFO）報告顯示， 根據財政部的文件確認政府早前預測，淨海外的移民人數，將會從 2025-26 年度的 29 萬人，降至今個財政年度的 24.5 萬人，而在 2027-28 年度， 移民人數會穩定在 22.5 萬人。&lt;/p&gt;&lt;p&gt;&lt;img alt="Anthony Albanese slightly blurred as he speaks in front of a police logo. Immigration minister Tony Burke is in focus behind him." loading="lazy" src="https://wsrv.nl/?n=-1&amp;amp;w=1200&amp;amp;output=webp&amp;amp;trim=1&amp;amp;url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Ffb%2F10%2Fb7b284e348ad9ea09e74eb19a2d7%2F38f8bf64-142d-4fae-ac42-9ebd0c673a25.jpg&amp;amp;q=75"/&gt;&lt;/p&gt;
+&lt;p&gt;Published 12 December 2026 1:32 pm&lt;/p&gt;
+&lt;p&gt;雖然移民人數下降，但政府從簽證費用的收入， 預計將在一年內卻飆升近 32%， 從 2025-26 年度的 46.6 億元，增加至 2026-27 年度的 61.4 億元， 並會在 2029-30 年度，進一步攀升至 73.6 億元。這將使簽證費用成為比「主要的銀行稅」（Major Bank Levy）或煙草稅成為更龐大的收入來源。&lt;/p&gt;
+&lt;p&gt;文件還顯示，政府預計在四年內，透過預收的庇護申請上訴費及調高的法院立案費用，將收取 671 萬元， 而此舉已引發外界揚言會向高等法院提出訴訟。&lt;/p&gt;
+&lt;p&gt;政府預測，這些新決策將有助改善財政預算的收支狀況，同時確保醫療及護理方面的撥款不受影響。財長查默斯（Jim Chalmers）表示，他所提出的這份報告是「有史以來最負責任的年中預算報告」，但此舉卻備受批評。&lt;/p&gt;
+&lt;p&gt;工黨為了打擊所謂「濫用保護簽證制度」，在報告中預計在未來四年，行政審查仲裁署（Administrative Review Tribunal）將會有 5,960 萬元的收入，聯邦法院（Federal Court）則會因為上訴案件而帶來 750 萬元的收益。&lt;/p&gt;
+&lt;p&gt;這次上調有關費用，是源於上月政府低調地實施了一項新規定，就是針對「保護簽證」（protection visa）的上訴，申請人須預先繳付 1,863.50 元的費用。同時，根據「年中經濟與財政展望」報告中的措施，持保護簽證的申請人一旦離境後，並被禁止再次入境澳洲；政府也將擴大驅逐出境與拘留的數字，並禁止移民代理協助那些缺乏「合理事實或法律依據」的申請個案。&lt;/p&gt;
+&lt;p&gt;「尋求庇護者資源中心」（Asylum Seeker Resource Centre）總監卡拉帕納吉奧蒂迪斯（ Kon Karapanagiotidis）對本台新聞部表示，這些改革意味政府正是「從慈善機構手中偷錢，藉此牟利」。&lt;/p&gt;
+&lt;p&gt;由於尋求庇護者往往沒有工作權，也無法領取 Centrelink 的補助，加上在內政部（Department of Home Affairs）的初步評估階段，他們甚至無法獲得面談的保障；因此，像「尋求庇護者資源中心」 這樣的社區法律中心，必須代尋求庇護者支付近 2,000 元的費用，以免當事人錯過了 28 天的上訴期限，而要面臨被驅逐出境的風險。&lt;/p&gt;
+&lt;p&gt;卡拉帕納吉奧蒂迪斯估計，有關改變， 可能導致該中心每年要額外支出 10 至 20 萬元， 他指出，這些金錢原本是可以用來提供食物和藥物。&lt;/p&gt;
+&lt;p&gt;雖然申請成功後費用可獲退還，但卡拉帕納吉奧蒂迪斯認為這項收費是「侵害尋求庇護的權利」。他亦對本台新聞部表示，一旦他們所代表的有尋求庇護者因無法繳費而錯過期限，他便計劃向高等法院提出訴訟，挑戰有關規定。他又認為新收費是違反了「種族歧視法」（Racial Discrimination Act）， 亦極可能是違憲。&lt;/p&gt;
+&lt;p&gt;卡拉帕納吉奧蒂迪斯指，政府聲稱收取有關費用，是為了嚇阻「濫用制度的人」， 但他認為這種說法並不正確。他表示，慈善機構曾敦促工黨政府，應改為恢復尋求庇護者「強制性初步面談」的機制。&lt;/p&gt;
+&lt;p&gt;他又質疑指：「如果政府的初衷真是如此，為甚麼沒有針對慈善機構設立豁免條款？」&lt;/p&gt;
+&lt;p&gt;本台新聞部亦已聯絡內政部對此事作出回應。&lt;/p&gt;
+&lt;p&gt;根據 「年中經濟與財政展望」報告估計，在今個年度實施上調的簽證申請費用，將在五年內為政府額外帶來 53 億元的收益。&lt;/p&gt;
+&lt;p&gt;從今年7 月起，各類簽證費用已全面上升 25%，但來自太平洋島國、東帝汶及東盟國家的學生則不受影響。 「居民回澳簽證」（Resident Return Visa）、「過橋簽證 B」（Bridging Visa B）以及「新西蘭公民家庭簽證」（New Zealand Citizen Family Relationship visa）的費用則上升了兩倍。&lt;/p&gt;
+&lt;p&gt;另外，由 11 月 28 日起，針對在澳洲境內（onshore）申請的學生簽證、畢業生簽證、配偶簽證、子女簽證及父母簽證，則加徵了 1,500元的附加費。&lt;/p&gt;
+&lt;p&gt;澳洲移民學會（Migration Institute of Australia）會長範·弗利特（Peter van Vliet） 向本台新聞部表示，政府今年「大幅增加」了簽證費用，並指政府「越來越傾向將移民及澳洲公民的配偶視為是『搖錢樹』，藉此填補財政收益」。&lt;/p&gt;
+&lt;p&gt;他表示：「『臨時畢業生簽證』（Temporary Graduate visa）的費用竟然在短短一年內，從 2,300 元暴漲至 7,250 元。」他並指出，在澳洲境內申請的配偶簽證費用， 亦高達 13,210元，而 在2007 年時， 有關費用是低於 2,000 元。&lt;/p&gt;
+&lt;p&gt;範·弗利特認為，隨著費用增加，內政部提供的服務質素卻並未隨之提升， 而這些漲幅亦遠遠超過核發簽證的實際成本。&lt;/p&gt;
+&lt;p&gt;卡拉帕納吉奧蒂迪斯批評工黨此舉是「敲詐移民」，導致勞工階層的公民及已取得永久居留權的難民，因費用過高而無法與家人團聚。&lt;/p&gt;
+&lt;p&gt;由 2027 年 7 月起，內政部亦會針對 簽證狀況網上查詢系統（VEVO）的查詢收費收取最高 25 分的費用，並對申請獲取「緊急旅行紀錄」的人士，收取 45元。預計這些改變，亦會為政府額外帶來 1,420 萬元的收入。&lt;/p&gt;
+&lt;p&gt;今次的「年中經濟與財政展望」報告中的其他措施，還包括限制國際學生延長居留期限，或增加隨行親屬；亦會針對第二及第三年的「度假簽證」（Working Holiday Maker visas），分別設定了 45,000 及 25,000 的上限。不過，根據自由貿易協定，英國公民則可獲豁免。&lt;/p&gt;
 &lt;hr/&gt;&lt;p&gt;⚠️ &lt;b&gt;廣告說明：&lt;/b&gt;以下廣告由來源網站提供。Ads below are served by the source website.&lt;/p&gt;
 &lt;p&gt;Share this with family and friends&lt;/p&gt;
 &lt;p&gt;瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。&lt;/p&gt;
+&lt;/body&gt;&lt;/html&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.sbs.com.au/language/chinese/zh-hant/article/myefo-2026-27-australia-visa-fee-hikes-onshore-surcharge-asylum-protection-appeals/oph1ed62g"&gt;SBS 中文（澳洲特別廣播服務）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬澳洲特別廣播服務公司（SBS）及公眾&lt;br/&gt;SBS 依澳洲《Special Broadcasting Service Act》由聯邦政府資助；須註明出處 SBS 中文並附原文連結。&lt;br/&gt;🏛️ 公帑資助聲明：SBS 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
+    <link href="https://www.sbs.com.au/language/chinese/zh-hant/article/myefo-2026-27-australia-visa-fee-hikes-onshore-surcharge-asylum-protection-appeals/oph1ed62g"/>
+    <summary>聯邦政府於昨天 （12月 11 日）公布的「年中經濟與財政展望」（MYEFO）報告顯示， 根據財政部的文件確認政府早前預測，淨海外的移民人數，將會從 2025-26 年度的 29 萬人，降至今個財政年度的 24.5 萬人，而在 2027-28 年度， 移民人數會穩定在 22.5 萬人。</summary>
+    <published>2026-12-12T02:32:05.613000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.sbs.com.au/language/chinese/zh-hant/article/the-pm-will-travel-to-the-us-attending-the-g20-summit-and-discuss-cybersecurity-with-major-technology-companies/m6w0wnpps</id>
+    <title>總理赴美出席G20峰會 將與科技巨頭商討網絡安全</title>
+    <updated>2026-12-12T02:40:15.334716+00:00</updated>
+    <content type="html">&lt;html&gt;&lt;body&gt;&lt;p&gt;總理艾巴尼斯今天 (12 月 12 日) 前往美國參加二十國集團峰會，預計網絡安全將成為此行與其他各國領袖討論的重點之一。&lt;/p&gt;&lt;p&gt;&lt;img alt="Emirates Gisec Global" loading="lazy" src="https://wsrv.nl/?n=-1&amp;amp;w=1200&amp;amp;output=webp&amp;amp;trim=1&amp;amp;url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fbd%2F8b%2Ff1276e5c47638127b2f2a8d43956%2F20260918125156876100-original.jpg&amp;amp;q=75"/&gt;&lt;/p&gt;
+&lt;p&gt;Published 12 December 2026 12:26 pm&lt;/p&gt;
+&lt;p&gt;Updated 3 min ago, 1:36 pm&lt;/p&gt;
+&lt;p&gt;近日本地多間大型企業及公共機構相繼遭受網絡攻擊，引起外界關注網絡安全問題。&lt;/p&gt;
+&lt;p&gt;艾巴尼斯將趁出席二十國集團 (G20) 峰會期間，首次與 OpenAI 行政總裁阿爾特曼 (Sam Altman) 面對面會晤。早前 OpenAI 旗下人工智能代理程式 (AI agent) 曾入侵澳洲國民醫療保健統計局網站，而 OpenAI 事隔數月才通知澳洲政府。&lt;/p&gt;
+&lt;p&gt;艾巴尼斯表示，今次赴美期間，亦會與多間全球人工智能公司的行政總裁會面，包括 Anthropic、Google 及 OpenAI 負責人。&lt;/p&gt;
+&lt;p&gt;他指出，必須與業界人士交流，因為網絡安全是全球共同面對的問題。&lt;/p&gt;
+&lt;p&gt;又表示，必須與相關業界人士交流，因網絡安全確實是一個全球性問題。&lt;/p&gt;
+&lt;p&gt;由於近期本地接連發生多宗網絡攻擊事件，各界開始呼籲重新檢視，民眾應該向企業提供多少個人資料，以及如何保障這些資料的安全。&lt;/p&gt;
+&lt;p&gt;近期遭受網絡攻擊的機構，包括：Woolworths、Bunnings、澳洲郵政、國民銀行、Coles、David Jones，以及多個州政府和聯邦政府部門。目前各大企業及政府部門正積極協調應對措施，互相分享資訊，以便更有效地應對日後可能再次發生的資料外洩事件。&lt;/p&gt;
+&lt;p&gt;墨爾本大學教授莫瑞 (Toby Murray) 表示，民眾向企業提供個人資料前，應審慎考慮；同時強調，企業本身亦有責任妥善保護顧客的個人資料。&lt;/p&gt;
+&lt;p&gt;聯邦部長鮑文 (Chris Bowen) 表示，政府將繼續與遭受網絡攻擊影響的商企合作。&lt;/p&gt;
+&lt;p&gt;他指出，網絡安全事務部長博克 (Tony Burke) 正與監管機構、受影響企業，包括 Woolworths、Bunnings 和 David Jones，以及聯邦律政部密切合作。&lt;/p&gt;
+&lt;p&gt;鮑文強調，必須確保有關黑客攻擊的資訊，盡快傳達予所有受影響的各方。&lt;/p&gt;
+&lt;p&gt;鮑文表示：「政府正與相關企業合作，確保應對措施迅速而周全。我相信澳洲民眾亦明白，目前環境下，類似事件確實有可能發生。最重要是如何應對，以及企業必須盡一切努力做好準備。他們確實有這樣做。同時企業亦必須與政府合作，共同應對這些事件。」&lt;/p&gt;
+&lt;p&gt;另外，有網絡安全研究員指出，全球有六個國家的出入境及邊境管理系統，早前出現安全漏洞，導致數以百萬計旅客的護照、簽證及旅遊紀錄等個人資料外洩。黑客在網上公開多位名人的護照圖片及簽證資料，包括法國總統馬克龍、英國前首相貝理雅和約翰遜、英國哈里王子及夫人梅根、微軟創辦人蓋茨，以及 OpenAI 創辦人阿爾特曼等。&lt;/p&gt;
+&lt;p&gt;據英國廣播公司 (BBC) 報道，美國一名獨立網絡安全研究員茲維爾在個人網站聲稱，利用埃塞俄比亞、斐濟、加納、尼日利亞、斯里蘭卡及贊比亞，六個國家的移民系統安全漏洞，取得數以百萬計民眾的個人資料，包括護照及簽證申請資料等。&lt;/p&gt;
+&lt;p&gt;其中，尼日利亞系統的漏洞最為嚴重，未經授權的使用者不但可以盜取資料，甚至能夠核准或拒絕簽證申請。&lt;/p&gt;
+&lt;p&gt;尼日利亞當局表示，有關網絡攻擊發生於去年系統升級期間，目前所有漏洞已被發現及修復，今年亦沒有再發生新的資料外洩事故。&lt;/p&gt;
+&lt;p&gt;瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。&lt;/p&gt;
+&lt;hr/&gt;&lt;p&gt;⚠️ &lt;b&gt;廣告說明：&lt;/b&gt;以下廣告由來源網站提供。Ads below are served by the source website.&lt;/p&gt;
+&lt;p&gt;Share this with family and friends&lt;/p&gt;
+&lt;p&gt;SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。&lt;/p&gt;
 &lt;/body&gt;&lt;/html&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.sbs.com.au/language/chinese/zh-hant/article/the-pm-will-travel-to-the-us-attending-the-g20-summit-and-discuss-cybersecurity-with-major-technology-companies/m6w0wnpps"&gt;SBS 中文（澳洲特別廣播服務）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬澳洲特別廣播服務公司（SBS）及公眾&lt;br/&gt;SBS 依澳洲《Special Broadcasting Service Act》由聯邦政府資助；須註明出處 SBS 中文並附原文連結。&lt;br/&gt;🏛️ 公帑資助聲明：SBS 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
     <link href="https://www.sbs.com.au/language/chinese/zh-hant/article/the-pm-will-travel-to-the-us-attending-the-g20-summit-and-discuss-cybersecurity-with-major-technology-companies/m6w0wnpps"/>
-    <summary>總理艾巴尼斯將於今天（12月 12日）前往美國參加二十國集團峰會，預計網絡安全將會成為他此行與其他各國領袖討論的重點之一。</summary>
+    <summary>總理艾巴尼斯今天 (12 月 12 日) 前往美國參加二十國集團峰會，預計網絡安全將成為此行與其他各國領袖討論的重點之一。</summary>
     <published>2026-12-12T01:26:45.650000+00:00</published>
   </entry>
   <entry>
     <id>https://www.sbs.com.au/language/chinese/zh-hant/article/geminid-meteor-shower-australia-2026-best-time-to-watch/8j928mv22</id>
-    <title>【專家教路】雙子座流星雨最佳觀賞時間</title>
-    <updated>2026-12-12T00:26:11.866000+00:00</updated>
-    <content type="html">&lt;html&gt;&lt;body&gt;&lt;p&gt;今年的雙子座流星雨預計將會非常精彩。天文學家將為大家介紹如何能夠把握這次觀賞良機。&lt;/p&gt;&lt;p&gt;&lt;img alt="A meteor shower above silhouetted cliffs." loading="lazy" src="https://wsrv.nl/?n=-1&amp;amp;w=1200&amp;amp;output=webp&amp;amp;trim=1&amp;amp;url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Ff2%2F63%2F7fcea120433a9e68667b8c56fc01%2Fgeminids-lead.jpg&amp;amp;q=75"/&gt;&lt;/p&gt;
+    <title>每年12月雙子座流星雨 今年最佳觀賞時間</title>
+    <updated>2026-12-12T02:40:15.334716+00:00</updated>
+    <content type="html">&lt;html&gt;&lt;body&gt;&lt;p&gt;今年雙子座流星雨預計會非常精彩。天文學家介紹如何能夠把握這次觀賞良機。&lt;/p&gt;&lt;p&gt;&lt;img alt="A meteor shower above silhouetted cliffs." loading="lazy" src="https://wsrv.nl/?n=-1&amp;amp;w=1200&amp;amp;output=webp&amp;amp;trim=1&amp;amp;url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Ff2%2F63%2F7fcea120433a9e68667b8c56fc01%2Fgeminids-lead.jpg&amp;amp;q=75"/&gt;&lt;/p&gt;
 &lt;p&gt;Published 12 December 2026 11:26 am&lt;/p&gt;
-&lt;p&gt;未來幾天將會是觀看雙子座流星雨的高峰期，在澳洲亦會迎來每年最精彩的流星盛會。&lt;/p&gt;
-&lt;p&gt;預計最佳的觀賞時段是下星期一（14 日）晚至星期二（15 日）凌晨， 視乎大家所在的地理位置而定，通常在深夜至清晨時段，每小時可能觀看到多達 90 顆流星。&lt;/p&gt;
-&lt;p&gt;南昆士蘭大學（University of Southern Queensland）天文學家霍納（Jonti Horner）表示，由於月亮會在最佳觀賞時段之前落下，因此觀賞流星的情況將會「非常理想」。&lt;/p&gt;
-&lt;p&gt;他建議大家在觀賞前不要看手機，以便眼睛能夠適應黑暗環境；同時找個安全而盡可能黑暗的地方，墊上舒適的枕頭，以舒服的姿勢仰臥觀賞。&lt;/p&gt;
-&lt;p&gt;只要靜下心來幾個小時，便有機會觀賞一場壯觀的流星秀。&lt;/p&gt;
-&lt;p&gt;雙子座流星雨每年 12 月都會登場，這是因為地球會穿越一顆小行星所留下的密集碎屑帶；當這些微小顆粒衝入大氣層燃燒時，便會發出明亮的痕跡。&lt;/p&gt;
-&lt;p&gt;雖然雙子座流星雨在北半球觀賞的效果最佳，但對於身在澳洲的民眾來說，這同樣是一場極為值得觀看的流星雨盛事。&lt;/p&gt;
+&lt;p&gt;未來數天將會是觀看雙子座流星雨的高峰期，澳洲亦會出現每年最精彩的流星盛會。&lt;/p&gt;
+&lt;p&gt;預計最佳觀賞時段是下星期一 (14 日) 晚上至星期二 (15 日) 凌晨，視乎所在地理位置，通常深夜至清晨時段，每小時可觀看到多達 90 顆流星。&lt;/p&gt;
+&lt;p&gt;南昆士蘭大學 (University of Southern Queensland) 天文學家霍納 (Jonti Horner) 表示，由於月亮在最佳觀賞時段前落下，因此觀賞流星的情況將會「非常理想」。&lt;/p&gt;
+&lt;p&gt;建議大家觀賞前不要看手機，讓眼睛能夠適應黑暗環境；同時找一個安全而盡可能黑暗的地方，墊上舒適枕頭，以舒服的姿勢仰臥觀賞。只要靜下來數小時，便有機會觀賞一場壯觀的流星秀。&lt;/p&gt;
+&lt;p&gt;雙子座流星雨每年 12 月登場，這是因為地球穿越一顆小行星留下的密集碎屑帶；當這些微小顆粒衝入大氣層燃燒時，會發出明亮痕跡。&lt;/p&gt;
+&lt;p&gt;雖然雙子座流星雨在北半球觀賞效果最佳，但對於身在澳洲的民眾來說，同樣是一場極為值得觀看的流星雨盛事。&lt;/p&gt;
 &lt;p&gt;&lt;img alt="A meteor shower above trees and a building at night." loading="lazy" src="https://wsrv.nl/?n=-1&amp;amp;w=1200&amp;amp;output=webp&amp;amp;trim=1&amp;amp;url=https%3A%2F%2Fassets.sbs.com.au%2F60%2F81%2Fc90242ad47efa8ac3796b019b6e8%2Fgeminids.jpg&amp;amp;q=75"/&gt;&lt;/p&gt;
-&lt;p&gt;霍納說：「有些流星雨之所以出名，是因為它們偶爾會爆發成壯觀的流星風暴，但在其他大部份的時間的表現，其實令人失望。」&lt;/p&gt;
-&lt;p&gt;「但雙子座流星雨則非常穩定可靠，每年都有不錯的表現。」&lt;/p&gt;
-&lt;p&gt;「它會帶來許多明亮的流星。今年條件特別好，因為沒有月光的干擾。少了月光，夜空會更暗，大家亦能看見更多的流星。」&lt;/p&gt;
-&lt;p&gt;在澳洲，觀賞雙子座流星雨的最佳時時段是澳洲東部夏令時間（AEDT）下星期一 （12 月 14 日）深夜 1 點到，一直到 12 月 15 日（週二）清晨這段期間。&lt;/p&gt;
-&lt;p&gt;霍納（Horner）表示：「其實，從當地時間晚上 10 時或 11時開始，就有機會看到流星；不過越夜觀看，效果越好。」&lt;/p&gt;
-&lt;p&gt;「如果星期一晚到星期二清晨這段時間剛好多雲，或者因為工作無法熬夜，那麼周末晚上也是不錯的選擇，只是觀賞到的效果會稍微遜色一些。」&lt;/p&gt;
-&lt;p&gt;霍納指出，雙子座流星雨的活躍程度是「緩慢攀升至高峰，隨後迅速減弱」，因此星期一晚上是最佳時機，而星期日晚上次之；至於星期六（12月2日）晚上和下星期二晚上的觀賞條件則差不多。&lt;/p&gt;
-&lt;p&gt;觀賞雙子座流星雨的最佳地點在哪裡？ 霍納說：「如果你在星期二凌晨身處澳洲最北端（Top End），每小時可能看到多達 90 顆流星。」&lt;/p&gt;
-&lt;p&gt;不過他也補充，每小時約 60 顆會比較符合實際情況；越往南走，能看到的流星數量就越少。此外，距離城市和路燈越遠，觀賞的條件就越好， 因為天空越暗，看到流星就越多。&lt;/p&gt;
-&lt;p&gt;霍納又說：「要好好享受這場流星雨， 大家最好別盯著手機， 而是躺下來，與伴侶聊聊天，然後仰望星空。」&lt;/p&gt;
-&lt;p&gt;因為他解釋佢，眼睛適應黑暗環境可能需要長達 30 分鐘的時間。&lt;/p&gt;
-&lt;p&gt;他又表示，雙子座流星雨會朝著雙子座星座的方向，亦是在獵戶座的右下方。&lt;/p&gt;
-&lt;p&gt;他說：「所以，只要能找到獵戶座，那裡就是觀賞的好位置。放鬆心情，注視著獵戶座，你就會在左側看到流星。有時流星會密集出現；或許你會好幾分鐘都沒看到半顆，甚至想放棄，但接著就會看到一顆，然後又是一顆、再一顆。」&lt;/p&gt;
-&lt;p&gt;霍納建議對太空感興趣的朋友，為了這次流星雨，不妨遠離市區，找個郊外或鄉間的地方，像是露營區或露營車營地，在真正漆黑的夜空下觀賞。&lt;/p&gt;
+&lt;p&gt;霍納說：「有些流星雨之所以出名，是因為偶爾會爆發成壯觀的流星風暴，但其他大部份時間的表現，都令人失望。」&lt;/p&gt;
+&lt;p&gt;「雙子座流星雨非常穩定可靠，每年都有不錯的表現，帶來許多明亮流星。」&lt;/p&gt;
+&lt;p&gt;「今年條件特別好，因為沒有月光干擾。少了月光，夜空更暗，大家亦能看見更多流星。」&lt;/p&gt;
+&lt;p&gt;在澳洲觀賞雙子座流星雨，最佳時時段是澳洲東部夏令時間 (AEDT) 下星期一 (12 月 14 日) 深夜 1 時至 12 月 15 日清晨。&lt;/p&gt;
+&lt;p&gt;霍納表示：「由當地時間晚上 10 時或 11 時開始，有機會看到流星；不過越夜觀看，效果越好。」&lt;/p&gt;
+&lt;p&gt;「如果星期一晚上，到星期二清晨這段時間剛好多雲，或因工作無法熬夜，那麼周末晚上也是不錯的選擇，只是觀賞效果會稍微遜色。」&lt;/p&gt;
+&lt;p&gt;又指出，雙子座流星雨活躍程度是「緩慢攀升至高峰，隨後迅速減弱」，因此星期一晚上是最佳時機，星期日晚上其次；至於星期六 (12 月 12 日) 晚上和下星期二晚上的觀賞條件差不多。&lt;/p&gt;
+&lt;p&gt;霍納說：「如果星期二凌晨身處澳洲最北端 (Top End)，每小時可能看到多達 90 顆流星。」&lt;/p&gt;
+&lt;p&gt;他也補充，每小時約 60 顆較符合實際情況；越往南走，能看到的流星數量越少。此外，距離城市和路燈越遠，觀賞條件越好，因天空越暗，看到的流星越多。&lt;/p&gt;
+&lt;p&gt;霍納又說：「好好享受這場流星雨，大家最好別盯著手機，而是躺下來與伴侶聊天，然後仰望星空。」&lt;/p&gt;
+&lt;p&gt;他解釋眼睛適應黑暗環境，可能需要長達 30 分鐘。又表示雙子座流星雨朝著雙子座星座的方向，在獵戶座右下方。&lt;/p&gt;
+&lt;p&gt;「只要找到獵戶座，那裡就是觀賞的好位置。放鬆心情，注視獵戶座，你會在左側看到流星。有時流星會密集出現；或許你會數分鐘都沒看到一顆，甚至想放棄，但接著會看到一顆，然後又一顆、再一顆。」&lt;/p&gt;
+&lt;p&gt;霍納建議對太空感興趣的朋友，為了這次流星雨，不妨遠離市區，找一個郊外或鄉間地方，如露營區或露營車營地，在真正漆黑的夜空下觀賞。&lt;/p&gt;
+&lt;p&gt;瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。&lt;/p&gt;
 &lt;hr/&gt;&lt;p&gt;⚠️ &lt;b&gt;廣告說明：&lt;/b&gt;以下廣告由來源網站提供。Ads below are served by the source website.&lt;/p&gt;
 &lt;p&gt;Share this with family and friends&lt;/p&gt;
-&lt;p&gt;瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。&lt;/p&gt;
+&lt;p&gt;SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。&lt;/p&gt;
 &lt;/body&gt;&lt;/html&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.sbs.com.au/language/chinese/zh-hant/article/geminid-meteor-shower-australia-2026-best-time-to-watch/8j928mv22"&gt;SBS 中文（澳洲特別廣播服務）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬澳洲特別廣播服務公司（SBS）及公眾&lt;br/&gt;SBS 依澳洲《Special Broadcasting Service Act》由聯邦政府資助；須註明出處 SBS 中文並附原文連結。&lt;br/&gt;🏛️ 公帑資助聲明：SBS 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
     <link href="https://www.sbs.com.au/language/chinese/zh-hant/article/geminid-meteor-shower-australia-2026-best-time-to-watch/8j928mv22"/>
-    <summary>今年的雙子座流星雨預計將會非常精彩。天文學家將為大家介紹如何能夠把握這次觀賞良機。</summary>
+    <summary>今年雙子座流星雨預計會非常精彩。天文學家介紹如何能夠把握這次觀賞良機。</summary>
     <published>2026-12-12T00:26:11.866000+00:00</published>
   </entry>
   <entry>

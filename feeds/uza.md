@@ -400,16 +400,6 @@
 
 
 ---
-## 乌兹别克斯坦和世界足球中的重要事件
-
-*2026-11-19 14:55*
-
-![足球界新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F17%2F14%2F22%2FaHdc7YADD6Tbe8IwinNjFW3APZam21Gw_low.jpg&q=75)
-
-> 原文出處：[乌兹别克斯坦和世界足球中的重要事件](https://uza.uz/cn/posts/_940877)｜授權：版權屬烏茲別克國家通訊社（UzA）所有
-
-
----
 ## 我们的残疾人柔道运动员在圣保罗赢得了奖项
 
 *2026-07-13 15:20*
@@ -421,6 +411,16 @@
 残疾人柔道：我们在世界锦标赛上获得的奖牌数已达到4枚
 
 > 原文出處：[我们的残疾人柔道运动员在圣保罗赢得了奖项](https://uza.uz/cn/posts/_882087)｜授權：版權屬烏茲別克國家通訊社（UzA）所有
+
+
+---
+## 乌兹别克斯坦和世界足球中的重要事件
+
+*2026-11-19 14:55*
+
+![足球界新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F17%2F14%2F22%2FaHdc7YADD6Tbe8IwinNjFW3APZam21Gw_low.jpg&q=75)
+
+> 原文出處：[乌兹别克斯坦和世界足球中的重要事件](https://uza.uz/cn/posts/_940877)｜授權：版權屬烏茲別克國家通訊社（UzA）所有
 
 
 ---

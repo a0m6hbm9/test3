@@ -98,6 +98,10 @@ paSta'ay近乎肅穆低沉的氛圍，始終帶有獨樹一幟的神祕氣息。
 
 記者隨著《矮人祭之歌》數位修復版放映，走進位於新竹縣五峰鄉原拍攝地的賽夏矮靈祭場。恰逢十年大祭，我們從祭典的準備期、河邊會議、練歌現場、祭場，最後隨著族人抵達溪邊完成河邊送靈儀式，感受到矮人與賽夏人的約定，百年來根深蒂固。
 
+![PaSta'ay十年大祭圖輯](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210105734-f8d8d18d9b61d4333ae7503a3cdd5119-w400.jpg&q=75)
+
+在尚未建立族語書寫系統、也沒有電子設備協助記錄的年代，賽夏族人仰賴口耳相傳與百年來的身體實踐，將paSta'ay的文化意涵傳承至今。在世代交替之際，青壯輩也努力在長輩的叮囑與指導下，摸索一條自己能穩穩踏上的路。
+
 ![戰火下的記錄先行者──光啟社、李道明與《殺戮戰場的邊緣》](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260421154911-e954dbcd916389ed7747a427fa1248c5-w400.jpg&q=75)
 
 「一個17歲小孩的雙腳被地雷炸掉，他的尖叫聲和臉孔也被攝入鏡頭⋯⋯」1986年丁松筠神父與李道明赴泰柬邊境拍攝《殺戮戰場的邊緣》，是台灣首部關注國際難民問題的紀錄片，也是台灣紀錄片被重新定義的開端。
@@ -113,10 +117,6 @@ paSta'ay近乎肅穆低沉的氛圍，始終帶有獨樹一幟的神祕氣息。
 ![台灣電影的「陰濕路」_cover](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20160906030342-9fb0002ef468206314d2b1979d237269-mobile.png&q=75)
 
 電影保存了時代景物、人的生活思想，但在台灣，膠卷卻因為不被重視，正默默死去。
-
-![重新伐下族人親手種的樹──賽夏族重返山林的漫漫回家路](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20230131144600-af3379e30de71062ab6252de3fad4d36-w400.jpg&q=75)
-
-2022年，苗栗南庄首度出現賽夏族人組成的林業合作社，承包林務局伐木業務，寫下台灣林業史新頁──其中還包含曾參與盜伐的山老鼠。歷經近80年與林務局的對立、和解，原住民終以主角身分抬頭挺胸走進森林。
 
 ---
 
@@ -446,6 +446,10 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 今年適逢賽夏族矮靈祭十年大祭，影視聽中心帶著數位修復版的《矮人祭之歌》，回到當年拍攝地放映。40年後，群山環繞的祭場依然是北賽夏群的集會中心，看完紀錄片的耆老也激動地說：「40年後，我們還是唱一樣的歌、跳一樣的舞。」
 
+![PaSta'ay十年大祭圖輯](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210105734-f8d8d18d9b61d4333ae7503a3cdd5119-w400.jpg&q=75)
+
+在尚未建立族語書寫系統、也沒有電子設備協助記錄的年代，賽夏族人仰賴口耳相傳與百年來的身體實踐，將paSta'ay的文化意涵傳承至今。在世代交替之際，青壯輩也努力在長輩的叮囑與指導下，摸索一條自己能穩穩踏上的路。
+
 ![重新伐下族人親手種的樹──賽夏族重返山林的漫漫回家路](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20230131144600-af3379e30de71062ab6252de3fad4d36-w400.jpg&q=75)
 
 2022年，苗栗南庄首度出現賽夏族人組成的林業合作社，承包林務局伐木業務，寫下台灣林業史新頁──其中還包含曾參與盜伐的山老鼠。歷經近80年與林務局的對立、和解，原住民終以主角身分抬頭挺胸走進森林。
@@ -461,10 +465,6 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 ![禁用方言與日語、多說「國語」：1950年代國民黨建立國語政權的想像與裂痕](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250513101059-d898ccb917b218473d0afbff7fd85dc6-w400.jpg&q=75)
 
 1950年代的國民黨政府，為穩固政權，強行向台灣灌輸「國語」口說和文字， 但民間在語言統一的表象下卻不乏裂痕。日語、國語、台灣人的母語之間存在衝突，讓人難以硬性改變口語，也難以深入國語的核心去對國家更為效忠。
-
-![戰火下的記錄先行者──光啟社、李道明與《殺戮戰場的邊緣》](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260421154911-e954dbcd916389ed7747a427fa1248c5-w400.jpg&q=75)
-
-「一個17歲小孩的雙腳被地雷炸掉，他的尖叫聲和臉孔也被攝入鏡頭⋯⋯」1986年丁松筠神父與李道明赴泰柬邊境拍攝《殺戮戰場的邊緣》，是台灣首部關注國際難民問題的紀錄片，也是台灣紀錄片被重新定義的開端。
 
 ---
 
@@ -1643,6 +1643,138 @@ Long Game，《報導者》的運動專欄，由研究專長為運動社會學�
 ![即時追蹤最新報導](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
 
 > 原文出處：[陳正芬／求救訊息只能藏鞋底，精神護理之家虐死案後：如何建立機構工作者的吹哨者制度？](https://www.twreporter.org/a/opinion-the-abuse-scandal-of-psychiatric-care-homes)｜授權：CC BY-NC-ND 3.0 TW
+
+
+---
+## 【圖文故事】祭歌未歇──賽夏族paSta'ay十年大祭
+
+*2026-12-11 16:00*
+
+在尚未建立族語書寫系統、也沒有電子設備協助記錄的年代，賽夏族人仰賴口耳相傳與百年來的身體實踐，將paSta'ay的文化意涵傳承至今。在世代交替之際，青壯輩也努力在長輩的叮囑與指導下，摸索一條自己能穩穩踏上的路。
+
+![The Reporter Logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75)
+
+![芒草在賽夏族paSta'ay（矮靈祭）中具重要的象徵意涵，據部落耆老描述，此為賽夏族人與矮靈之間的信物。（攝影／謝佩穎）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210105734-f8d8d18d9b61d4333ae7503a3cdd5119-mobile.jpg&q=75)
+
+人口不多的賽夏族，一年間有十餘個大小祭典，其中最重要的即為paSta'ay（音近巴斯達隘，矮靈祭）。祭典的舉辦是為了表達對矮靈的感謝與歉疚。早在正式祭典前一、兩個月的準備期間，賽夏族人便懷著敬畏之心，謹慎遵循繁複的祭儀與禁忌，並將祭典視為與族群共存亡的象徵。
+
+位於新竹縣五峰鄉的賽夏北群，世代生活於泰雅族部落環繞的環境中，長期的接觸與通婚，使泰雅文化深深影響北群賽夏族人的日常生活。在人口與文化影響力相對弱勢的處境下，賽夏族語亦長期處於瀕危狀態。當族人逐漸失去以自身族語與矮靈溝通、連結的能力，語言的流失也成為paSta'ay祭儀傳承乃至整個族群認同的隱憂。
+
+![（攝影／謝佩穎）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210105753-60905fb778e19b10bcdb57f34323ed4d-mobile.jpg&q=75)
+
+![臀鈴是祭典中唯一的響器，與族人的歌聲交織，通常由數根竹管或金屬管組成，綴有小圓鏡、鈴鐺等飾物，垂掛在背負者的腰臀間。族人擺動身體，帶動臀鈴相互碰撞，發出清脆聲響。（攝影／謝佩穎）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210105810-238232a14796ba264bab1a0a7fe50a5f-mobile.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210105840-8fc95b18a829fa13f6ba6c54ade3ab3e-mobile.jpg&q=75)
+
+![（攝影／謝佩穎）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210105919-fde9a34f230569d8c0ed4975c039fff6-mobile.jpg&q=75)
+
+![（攝影／謝佩穎）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210105940-8794b41ea75feae4b9626fa08b2d48a7-mobile.jpg&q=75)
+
+![北群五峰的十年大祭，由夏家負責背負sinaton（大祭旗）。祭典中，胡姓、章姓族人協助扶旗，每隔兩小時左右會進祭場繞場。（攝影／謝佩穎）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210111920-9bf2f7ad9027b7deae2eafc5c3aa42c7-mobile.jpg&q=75)
+
+![肩旗（kilakil）呈倒扇形，南群的肩旗則為長形。旗面寫有家族姓氏，通常綴有鈴鐺與色彩鮮豔的飾物。各姓氏的壯丁扛著肩旗，全程踏著微微跳動的步伐，讓旗身持續搖晃，以此娛樂停留在旗上、觀看祭典的ta'ay（矮靈）。（攝影／謝佩穎）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112105-6934978016ba06c83293785e7daf03fe-mobile.jpg&q=75)
+
+![祭典的參加者須先前往祭屋，由朱家族人協助在身上繫上芒草，讓ta'ay（矮靈）辨識出是「自己人」。圖為族人將事先摘好的芒草帶入祭屋。（攝影／謝佩穎）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112124-4879656e966e4adb50fe33234efcd014-mobile.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112140-763aa0b0c5d3fc9673adb3f142ba56c7-mobile.jpg&q=75)
+
+![（攝影／謝佩穎）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112734-c04ea8d7506afce5125a42b0b457065f-mobile.jpg&q=75)
+
+![（攝影／謝佩穎）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112316-0676604a0cba48ef2ccc40f009796924-mobile.jpg&q=75)
+
+![族人衝上前撿拾斷梢往東方丟棄，藉此取得矮靈的祝福。（攝影／謝佩穎）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112507-eb86572907b6a4233b50c463735cd3de-mobile.jpg&q=75)
+
+![男性族人躍起抓取繫在台灣赤楊木上的芒草結，相傳抓到的人能沾得福氣。（攝影／謝佩穎）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112442-500dca09941906812def451e034ca3a6-mobile.jpg&q=75)
+
+![象徵矮人休憩的樹木架橋固定後，由族人用力抖動支架直到樹梢斷裂，重現矮人墜落場景。（攝影／謝佩穎）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112417-1af2425dde39298b5e4630229026be3e-mobile.jpg&q=75)
+
+![（攝影／謝佩穎）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112355-9c3e0b2e061261b090b25bfc1fe17e13-mobile.jpg&q=75)
+
+在尚未建立族語書寫系統、也沒有電子設備協助記錄祭歌與祭儀的年代，族人仰賴口耳相傳與百年來不曾間斷的身體實踐，將paSta'ay所蘊藏的文化意涵一代代傳承至今。然而，如今年輕族人多半在外工作、生活，留在部落者不多，能夠抽出時間返家參與練唱或協助其他祭典事宜，已屬難得。
+
+在世代交替之際，青壯一輩也期許自己能不負長輩的期待與寄託，接下祭典傳承的重任。年輕人深知任重道遠，儘管感受到莫大的壓力，仍努力在長輩殷殷的叮囑與指導下，摸索出一條自己能夠穩穩踏上的路。
+
+祭典結束後，賽夏年輕一代盡情釋放壓力。那些看似無所顧忌的笑鬧與玩樂，仍折射出恐懼、擔憂、不甘、釋然、承擔與希望等交織的情緒，泛著微微的光芒，在彼此身上相互映照。
+
+![（攝影／謝佩穎）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112540-072b5791676ed5261f6187264f193ed5-mobile.jpg&q=75)
+
+![2026年11月7日，正式祭典前，賽夏族南、北群族人依約相聚於苗栗縣南庄鄉中港溪畔，舉行'a'iyalaeho:（河邊會談）。依照paSta'ay（矮靈祭）的祭儀規矩，南、北群族人會在祭典前一、兩週舉行會談，共同檢討上次祭典的缺失，並交流此次祭典的籌備進度。（攝影／謝佩穎）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112559-f95128721a87012a62b3d85256b23418-mobile.jpg&q=75)
+
+![（攝影／謝佩穎）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112619-a3a715c54de5a7a3c62de79b934ee82d-mobile.jpg&q=75)
+
+![（攝影／謝佩穎）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112849-0fc6998f1089227053c75dc395ecbaf5-mobile.jpg&q=75)
+
+![（攝影／謝佩穎）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210113602-d3494b7072526c901f0de79be4e04efb-mobile.jpg&q=75)
+
+![（攝影／謝佩穎）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112832-615b25f7a5b256b9070c5e4371e73911-mobile.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261212101058-04d1729e78f5fbbc4727436d52c0ea0f-mobile.jpg&q=75)
+
+![（攝影／謝佩穎）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112920-f41f3bc401a630ddbd0cb73d356dd13a-mobile.jpg&q=75)
+
+![河邊送靈儀式後，族人終於卸下壓力。青年們以樹枝、空酒瓶及紙板製作簡易的「肩旗」，戲仿祭典中的儀式，以輕鬆玩鬧的方式，重現祭歌與祭舞。（攝影／謝佩穎）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112940-8ceebe2beb7dc0c42cda20ed71ab99a9-mobile.jpg&q=75)
+
+![（攝影／謝佩穎）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210113000-c12540fc902f37d1c08b65c1d85ad123-mobile.jpg&q=75)
+
+![（攝影／謝佩穎）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210113015-aaac431fef08d5669c75097f6afd3629-mobile.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210113029-e7bc9be854e755cc66b2051af1c0a316-mobile.jpg&q=75)
+
+![走進賽夏族心靈宇宙──在paSta'ay十年大祭與矮靈的約定](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210003908-44fda0deeaf0ad4fba584596dec26650-w400.jpg&q=75)
+
+記者隨著《矮人祭之歌》數位修復版放映，走進位於新竹縣五峰鄉原拍攝地的賽夏矮靈祭場。恰逢十年大祭，我們從祭典的準備期、河邊會議、練歌現場、祭場，最後隨著族人抵達溪邊完成河邊送靈儀式，感受到矮人與賽夏人的約定，百年來根深蒂固。
+
+![40年後重返記錄現場──隨《矮人祭之歌》唱進賽夏文化](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210104200-d6a14c9b5ce48ecbae590e266b13d4f4-w400.jpg&q=75)
+
+今年適逢賽夏族矮靈祭十年大祭，影視聽中心帶著數位修復版的《矮人祭之歌》，回到當年拍攝地放映。40年後，群山環繞的祭場依然是北賽夏群的集會中心，看完紀錄片的耆老也激動地說：「40年後，我們還是唱一樣的歌、跳一樣的舞。」
+
+![重新伐下族人親手種的樹──賽夏族重返山林的漫漫回家路](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20230131144600-af3379e30de71062ab6252de3fad4d36-w400.jpg&q=75)
+
+2022年，苗栗南庄首度出現賽夏族人組成的林業合作社，承包林務局伐木業務，寫下台灣林業史新頁──其中還包含曾參與盜伐的山老鼠。歷經近80年與林務局的對立、和解，原住民終以主角身分抬頭挺胸走進森林。
+
+![走入日常祭儀的「土坂時間」：擺脫觀光凝視的部落文化展現，如何成為可能？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240828151927-e4700943d84a05b0de8d5af24980ee29-w400.jpg&q=75)
+
+在東部振興觀光的討論聲中，位處南迴、沒有大山大水的土坂部落，試著跳脫觀光客的凝視，讓族人在小米收穫祭述說自己的故事。觀光客不再只是遙遠的他者，而是日常祭儀的一分子、部落文化傳播的生力軍。
+
+![走入日常祭儀的「土坂時間」：擺脫觀光凝視的部落文化展現，如何成為可能？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240828150637-03bc5bb88811d9c1158e6a3d6c5ab559-w400.jpg&q=75)
+
+有別於許多地方導覽員都是地方耆老，土坂部落見學之旅團隊大膽讓部落高中生、大學生成為引路人，介紹偷跑去喝酒睡覺的小角落，分享自己的夢想、失落和驕傲。這樣的交流讓部落新生代能被看見、也看見更多未來可能⋯⋯
+
+![林潤華／重返人間的鬼魅──讀《噤聲之界：北臺灣客庄與原民的百年纏結和對話》](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240813145910-855e7f89906c41d79ca1845d92d87869-w400.JPG&q=75)
+
+《噤聲之界》作者梁廷毓梳理自身家族、乃至北台灣許多漢人／客家移民開墾史的佚失片段，其中，「無頭祖先」便是帶領讀者進入家族史乃至於族群衝突歷史的楔子，「靈異傳說」讓歷史小人物也能藉魂發聲⋯⋯
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
+
+在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
+
+你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
+
+![有你才有報導者](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
+
+這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
+
+邀請你加入 3 種支持方案，讓報導者能夠走更長遠的路。
+
+這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
+
+台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
+
+衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
+
+![報導者學院](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
+
+![報導者學院](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
+
+![即時追蹤最新報導](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
+> 原文出處：[【圖文故事】祭歌未歇──賽夏族paSta'ay十年大祭](https://www.twreporter.org/a/photo-2026-back-to-the-ritual-site-with-songs-of-pastaay)｜授權：CC BY-NC-ND 3.0 TW
 
 
 ---
@@ -3299,134 +3431,6 @@ EP11、EP12｜ 最熱門的蝸居、最奇葩的裝潢：台灣租屋市場的�
 ![即時追蹤最新報導](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
 
 > 原文出處：[【圖輯】金馬63：把艱難化為永恆的光](https://www.twreporter.org/a/photo-2026-taipei-golden-horse-film-festival)｜授權：CC BY-NC-ND 3.0 TW
-
-
----
-## 詹育杰／在資本主義的無盡「後室」，尋找文化理論家馬克．費雪的藍色幽靈
-
-*2026-11-07 16:00*
-
-無止盡且單調的「後室」為何令人不安與害怕？文化研究者詹育杰從英國文化理論家馬克・費雪，談起「後室」如何對應晚期資本主義的空間生產邏輯，以及身在其中的當代人如何陷入無盡的飄移、等待，且喪失對另類可能的想像。
-
-![The Reporter Logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75)
-
-![2019年5月，一名匿名使用者在4chan的討論板張貼一張色調泛黃、日光燈與米色地毯的空蕩辦公室照片，後來演變成「後室」（The Backrooms）的都市傳說。（照片來源／Bob Mazza／Wiki Commons）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261103211029-cb39da08a55ce420d9db12b6d3eb8cbf-mobile.jpg&q=75)
-
-3D影像裡，辦公空間無盡而空蕩，壁紙發黃，頭頂的螢光燈發出單調而令人煩躁的嗡嗡聲。這裡沒有出口，只有令人窒息的重複感，卻精準擊中了當代人的集體焦慮，以及許多藝術家長期關注、卻始終難以命名的「閾限空間」（liminal space）。
-
-這個原本屬於人類學與建築理論的術語，如今被廣泛用來描述那些既非此地亦非他方、既被使用卻又彷彿被遺棄的過渡性場所──走廊、大廳、候機室、大賣場、辦公室等。而近年對閾限空間的探討，也早已超越了對物理空間的描摹分析，更被視為晚期資本主義下主體性消解與時間停滯的隱喻。 特別是已故英國文化理論家 馬克・費雪（Mark Fisher, 1968–2017） 提出的「詭異」（the eerie）、「幽靈學」（hauntology）與「資本主義寫實主義」（capitalist realism），對空間美學背後的感知政治與時間焦慮的思索，更是精準得嚇人。
-
-後室深藏的「閾限」，從用以重新檢視空間、記憶與身體經驗的詞彙，成為如同流行音樂分類標籤般的跨領域文化現象。在AI演算法加乘的平台、監視資本主義當下，任何形式、風格，甚至批判，都被迅速收編、複製，轉化為可反覆消費的商品，既疾如電，又如海嘯般不停襲來。
-
-迷因般的「閾限空間」作為一種時代徵候，正體現了對異化本身反覆進行美學消費的惡性迴圈。然而，在這樣驚悚、憂鬱、無止盡的循環當中，除了成為文化工業中又一種可被消費的懷舊商品，我們還能想像、期待怎樣的出口與可能性，走出「閾限」的鬼魅迷宮？
-
-![《No Passing》，Katherine Linn Sage，1954年。（圖片來源／WikiArt／Fair Use）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261103211126-c6ea3dcf525e904eba5e548bb128b8af-mobile.jpg&q=75)
-
-「閾限」（liminal，源自拉丁文limen，意為「門檻」）一詞最早由法國人類學家 阿諾德・范・傑內普（Arnold van Gennep） 於1909年的著作 《通過儀式》（The Rites of Passage） 中提出，用以描述個體在身分轉換儀式中，脫離原有社會位置、尚未進入新位置之間的「中介」階段。此後，人類學家 維克多・特納（Victor Turner） 進一步將「閾限性」（liminality）從單一儀式擴展為一種社會結構暫時懸置的狀態：階序模糊、範疇失效，原本穩固的秩序讓位給混雜、甚至帶有狂歡性質的暫時共同體。
-
-此概念在20世紀後半被建築與空間理論挪用，如人類學家 馬克．歐傑（Marc Augé） 於1992年命名的 「非地方」（non-place） 、建築學家 伊格納西．德．索拉-莫拉雷斯（Ignasi de Solà-Morales） 於1995年提出的「曖昧地帶」（terrain vague），轉而指涉實體空間──走廊、電梯間、候車室、機場、連鎖賣場、高速公路休息站，這類被功能與標示系統過度規範、設計來供人「穿越」的場所。
-
-之後，這套語彙才又被網路次文化挪用與通俗化，產生了大量描繪空無一人的購物中心、泳池更衣室、深夜停車場的影像，與 夢核（dreamcore） 、 怪核（weirdcore） 等視覺運動共同構成一套高度可辨識、卻缺乏明確作者或起源的「網路美學」。
-
-從藝術史的角度觀之，這類空曠、疏離、寄情的建築景觀，早在近一個世紀前便一再出現於超現實主義畫家的作品中：雖稱不上是他們創作的共同關鍵，卻可以見到如畫家 喬治．德．基里訶（Giorgio de Chirico） 、 凱薩琳．薩吉（Katherine Linn Sage） 等人都運用建築空間的透視，表現抽離與荒涼，反映時代的心理景觀之際，給人一種有什麼將發生的感覺。而大師 雷內．馬格利特（René Magritte） 的 《光之帝國》（L'Empire des lumières） ，更以暗夜中空無一人的居家建築外景與強烈的光線效果，成為後世驚悚電影的經典參照。
-
-綜觀現代藝術，以現代化的城市景觀最成功描繪人物、集體情緒的，無非是美國畫家 愛德華．霍普（Edward Hopper） 。他不斷將個體冷漠、孤獨、異化的內在心境化為空間氛圍，即便是「週日清晨」也成為一種單調的重複，現代社會的病徵如同鬼魅般寄居。
-
-![《Early Sunday Morning》，Edward Hopper，1930年。（圖片來源／ Wiki Commons／Public Domain）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261103211139-bd059e72ba46de5a01259041788c04e3-mobile.jpg&q=75)
-
-![《Nighthawks》，Edward Hopper，1942年。（圖片來源／ Wiki Commons／Public Domain）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261103211153-c42d169a93b985424143731cba22fcdb-mobile.jpg&q=75)
-
-而電影版《後室》看似平凡、日常卻讓人發狂的迷宮，讓人不禁想起德國藝術家 格雷戈爾・施耐德（Gregor Schneider） 從1985年起，在自家老宅內持續十餘年的改建計畫，透過在既有房間內部複製、錯置房門與偽造窗景，製造出看似熟悉卻令人迷失方向的居家空間，不安正來自那失序、無理性、失去功能、如同迷宮的壓迫感。
-
-這無非一再說明，閾限空間的美學系譜實則遠早於網路時代；後室現象則提供了讓它重新被「命名」與聚焦的契機。
-
-綜觀英國文化理論家費雪晚期3部重要著作 《資本主義寫實主義》（Capitalist Realism, 2009） 、 《我人生的幽靈》（Ghosts of My Life, 2014） 與 《怪異與詭異》（The Weird and the Eerie, 2016） 後，我們便能理解為何「後室」令人感到驚悚。
-
-最初，他認為當代文化最深層的意識形態效果，並非說服人相信資本主義是最好的制度，而是讓人們徹底喪失想像「替代方案」的能力。這種「別無選擇」的感知結構，以企業管理邏輯重新組織在教育到醫療等生活各個領域。此空間載體正是人類學家歐傑所說的「非地方」，使人淪為「使用者」而非「居住者」的場所，缺乏歷史、關係與認同的過渡空間，構成了「後室」美學的空間原型。
-
-然而「後室」並非現實中的「非地方」，而是數位時代對它們的極端「幽靈化」。這種感知結構的轉化，正如藝術家 瑞秋．懷特里德（Rachel Whiteread） 透過對房間內部空間的石膏翻模，將空無化為實體，迫使觀眾直接面對空間的壓迫感。如《Ghost》（1990）將一個原本空無一物、無法直接觸摸的室內空間，變成具體的雕塑。這也讓人思索：當空間失去原本的用途與居住者，它還剩下什麼？以空間的物質化體現人的存在、記憶與缺席所留下的痕跡，透過房間翻模、物件排列、拆除後留下的痕跡，將看不見的缺席轉化為可感知的形式。
-
-進入數位時代後，藝術家更傾向於捕捉那介於虛實的邊緣，如德國藝術家 托馬斯．德曼（Thomas Demand） 透過極度寫實的紙模型，重現了各種平凡卻帶有懸疑色彩的室內空間（如空蕩的走廊、無人的辦公室）。更年輕的藝術家則利用3D遊戲引擎創作，直接在虛擬世界中建構閾限空間，獨立於物理建築卻承載數位資本主義焦慮，如現實世界在數位鏡像中的廢墟。
-
-英國藝術家 馬克．萊基（Mark Leckey） 正是以重現這些「過時」的空間，來召喚那些「未曾實現的未來」。曾以 錄像作品《Fiorucci Made Me Hardcore》 重現1970至1990年代英國北方舞廳與夜總會的空蕩空間與閃爍燈光，召喚工人階級文化失落的幽靈而出名的他，在不同作品中，更不斷回到一處高速公路立體交叉下通道，一個典型的閾限空間。如在展覽中一比一復刻空間的裝置，把「非地方」化為幽靈「現場感」，將集體記憶與民間傳說融為一體。藉此在工人階級現實、網路文化、次文化記憶與超自然事物「之間」，訴說極為地方性的敘事。
-
-而影片《BRIDGE FALL》中，鏡頭如時空穿越般逐漸下潛，這座橋不同時代的樣貌在我們眼前一一浮現，直至地底的史前時代。這無疑與電影版《後室》中，家居空間心理學式地一一「再現」如出一轍，但藝術家顯然更著眼於集體記憶的大歷史。
-
-同樣地，2000年代初在部落格、網路論壇與當代評論中逐漸流行的「廢墟色情」（ruin porn）影像，也大量呈現廢棄的軍事設施、生鏽的巨型機械、空蕩的大劇院與被遺棄的學校，無非提醒人那些如太空時代烏托邦、冷戰後歷史終結的承諾早已破滅。「過時」空間並非因為懷舊而吸引人，在資本主義的廢墟中，人們更是尋找那些被抹除的可能未來的痕跡。
-
-![2018年1月24日，英國倫敦海沃德美術館（Hayward Gallery），參觀者觀看德國攝影師安德烈亞斯・古爾斯基（Andreas Gursky）的作品《Amazon》（2016）。作品拍攝美國亞利桑那州鳳凰城的亞馬遜物流倉庫，畫面中密集排列著貨架與商品，卻不見工作人員的身影。（攝影／TF-Images／Getty Images）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261103211933-29669dd09279bf9f69d80f3916e62f8e-mobile.jpg&q=75)
-
-生前最後完成的《怪異與詭異》中，費雪進一步區分這兩種相近卻性質迥異的美感：
-
-這精確對應「後室」美學的情感機制，後室的房間裡並無怪物，它令人不安之處恰恰在於嗡嗡作響的日光燈、辦公隔間，明明是為某種人類活動而設計，卻空無一人。
-
-理論家捕捉到的並非某個特定次文化的趣味，而是晚期資本主義主體共通的空間經驗與情感結構。費雪自己深陷其中之際，讓人得以「具體化」那種難以言喻、卻又極其普遍的空間焦慮。在當下 零工經濟 與數位勞動背後，如果有所謂「新閾限空間」，無疑是亞馬遜巨大倉庫中那些供人類員工行走的狹窄走道、伺服機房中隱蔽的散熱通道。這些當代資本主義運作的真實閾限空間，支撐著數位世界的繁榮，卻在視覺上被刻意隱藏在後台。
-
-縱觀之，「後室」之所以引發如此廣泛的共鳴，在於它結構性地對應晚期資本主義的空間生產邏輯。當代主體熟悉的空間經驗中，全球化的賣場、辦公園區在設計上刻意追求「可替換」與「去地方」，使得世界各地的過渡性空間幾乎再無區別，這正是後室駭人的現實面。當晚期資本主義讓人無法想像其外部或替代方案，主體的能動性便只剩下在這些功能性空間中無止盡地漂移與等待。而疫情期間各地的封鎖措施，荒謬地將網路迷因中的意象化為全人類共同的日常，更解釋了「閾限空間」迷因在此期間的大量擴散。
-
-反諷在於，「後室」現象既再現了資本主義的空間異化，也隨時可能滑向對這種異化本身的美學消費。更遑論當下AI演算法不斷加乘，體制收編這些影像、將其轉化為可再消費商品的速度也更加驚人，「閾限空間」美學迅速轉為懷舊濾鏡與裝飾性標籤的過程，恰恰示範了這種迴圈機制的運作──受困不安本身，也再被打包成一個個可消費的情緒商品。
-
-如果有出口，或許在於藝術家對於人類「之後」的想像，如 皮耶・雨格（Pierre Huyghe） 將一整個荒廢的溜冰場，改建為一個結合生物、AI運算、建築與自然環境的「活體系統」。這是一個持續變化、部分自主運作的生態環境，即使不依賴人類也能持續發展、改變，甚至失控。在「去人類中心主義」（post-anthropocentrism）的思緒中，人類只是眾多作用力之一，而不是唯一的主導者，體現一種尚未到來、正在形成的生命。而現實上，真實「活體」後室，廢棄大型商場長出獨立的「自然氣象系統」確實存在。
-
-就像美國所有鼎盛時期的購物中心一樣，這裡有大片天窗、瀑布、魚池、室內溜冰場⋯⋯由於長期廢棄、缺乏人類活動，建築內部出現嚴重的自然侵蝕。封閉空間出現「微氣候」（Microclimate），空間巨大且高度密封，內部濕氣無法排出，加上特定區域溫差與漏水，竟然在建築物內部形成了獨立的循環氣象系統。包括濃霧、局部降雨，甚至是因氣流形成的微型風，孕育出了獨特的生態系。
-
-巨大人造空間被大自然反噬的後末日景象，詭異令人不安，除了模糊虛實的界線，無疑展現出「生命」永遠會找到它的出口。
-
-![沈柏逸／紙間裂縫、控制之外：《托瑪斯．德曼：歷史的結舌》個展](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250220102845-1bcf6769a807e1488f9ffe1d6734a403-w400.jpg&q=75)
-
-這些無人的「名場面」，既逼真地重現出簡潔、冷調的現代性氛圍，另方面又以充滿細節的紙模型吸引觀眾凝視，呈現出宏大歷史圖像中，如紙張一般脆弱、存在著裂隙與操縱斧鑿的現實。
-
-![挖掘攝影史的礦脈](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240910154258-bb9acc39773706cdcea185e9a4f3a0ca-w400.jpg&q=75)
-
-「攝影是光被畫在銀之上。」攝影與對光的讚揚緊密相連，但其實攝影還有一段物質的歷史。《資本主義與相機》追溯貴金屬銀的使用和提煉過程，及其在底片生產中的角色，照亮視覺文化背後隱蔽的勞動歷史。
-
-![做一個遊戲，玩的人是我自己──專訪2026威尼斯雙年展台灣館藝術家李亦凡](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260514182316-76355d1a112e699bcd2c0ed991069397-w400.jpg&q=75)
-
-37歲的李亦凡，是歷屆威尼斯雙年展台灣館代表藝術家裡最年輕的。在這個人人都可透過prompt指令讓AI產出圖片影音的時代，他2021年起嘗試「遊戲引擎」改變動畫製作的方式，具有前瞻性和高度技術掌握能力，更與時代開啟對話。
-
-![詹育杰／穿西裝的馬杜洛：當AI假圖填補資訊真空，我們如何重建視覺信任？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260318051425-c3fdb934849c2550773c60f3e19f35a2-w400.jpg&q=75)
-
-AI影像不僅挑戰攝影「可信見證」的角色，更迫使影像從「再現真實」轉向「合成想像」。馬杜洛的西裝AI假照片騙過億萬人，恰如其分地展示了政治在AI合成的時代如何成為一場由演算法驅動的「現實建構」戰爭。面對此危機，我們又該如何見招拆招？
-
-![詹育杰／從「地出」到「地落」，誰有權凝視太空？拆解大國航太敘事與資本奇觀](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260612124647-34b3b23bfb72193ee179803034269aa5-w400.jpg&q=75)
-
-影像如何從科學證據轉變為太空商業私有化時代的終極募資工具？在這場巨大的全球奇觀中，當大國搶占未來、資本爭奪利益，影像是否還在扮演領土權力延伸的角色？而台灣的視角與位置，又在何處？
-
-![詹育杰／當英雄學會「倒下」：藝術家如何拆解公共紀念碑的永恆神話](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260210143818-dcdcf55e1066934294defc9540464c9e-w400.jpg&q=75)
-
-面對價值觀已過時的紀念雕像，應保留還是移除？作者以前東德攝影師記錄紀念碑「解／建構」過程的作品、德國藝術家重複傾倒的馬背英雄雕像動態雕塑、哥倫比亞藝術家翻轉與移除紀念碑的錄像，嘗試提出思考方向。
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-![有你才有報導者](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
-
-這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
-
-邀請你加入 3 種支持方案，讓報導者能夠走更長遠的路。
-
-這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
-
-台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
-
-衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-![報導者學院](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
-
-![報導者學院](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
-
-![即時追蹤最新報導](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
-
-> 原文出處：[詹育杰／在資本主義的無盡「後室」，尋找文化理論家馬克．費雪的藍色幽靈](https://www.twreporter.org/a/photo-backrooms-art-liminal-space-mark-fisher)｜授權：CC BY-NC-ND 3.0 TW
 
 
 ---

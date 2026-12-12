@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-12T01:53:13+00:00</updated>
+  <updated>2026-12-12T02:22:06+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,18 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-12/cardiologists-speak-following-report-into-allegations/107491678</id>
+    <title>Canberra doctors speak out as report finds allegations 'unsubstantiated'</title>
+    <updated>2026-12-12T02:22:06+00:00</updated>
+    <author>
+      <name>Jade Toomey</name>
+    </author>
+    <content type="html">&lt;p&gt;Cardiologists at the centre of a years-long campaign at Canberra Hospital have spoken publicly for the first time about the impact of unsubstantiated allegations against them.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.abc.net.au/news/2026-12-12/cardiologists-speak-following-report-into-allegations/107491678"&gt;ABC News English（澳洲廣播公司英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬澳洲廣播公司（ABC）及公眾&lt;br/&gt;ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。&lt;br/&gt;🏛️ 公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
+    <link href="https://www.abc.net.au/news/2026-12-12/cardiologists-speak-following-report-into-allegations/107491678"/>
+    <summary>Cardiologists at the centre of a years-long campaign at Canberra Hospital have spoken publicly for the first time about the impact of unsubstantiated allegations against them.</summary>
+    <published>2026-12-12T02:22:06+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-12/live-updates-australia-vs-new-zealand-perth-test-day-four/107492508</id>
     <title>Live: Aussies desperate for wickets as Black Caps build lead on day four</title>
@@ -93,7 +105,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-12/anthony-joshua-tyson-fury-boxing-fight-live-blog/107491448</id>
-    <title>Live: Anthony Joshua and Tyson Fury finally in the ring after years of build-up</title>
+    <title>Live: Welsh crowd jeers as Anthony Joshua-Tyson Fury fight doesn't live up to hype</title>
     <updated>2026-12-11T22:56:01+00:00</updated>
     <author>
       <name>Jon Healy</name>
@@ -282,17 +294,5 @@
     <link href="https://www.abc.net.au/news/2026-12-12/athletics-zatopek-10-lauren-ryan-seth-o-donnell-melbourne/107491664"/>
     <summary>Lauren Ryan adds another national title to her tally at the Zatopek:10 meet, just a week after rubbing shoulders with some of the world's best golfers at the Australian Open.</summary>
     <published>2026-12-11T19:21:48+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-12/home-battery-rebate-whats-changing/107485366</id>
-    <title>What you need to know about the cuts to the home battery rebate</title>
-    <updated>2026-12-11T19:11:21+00:00</updated>
-    <author>
-      <name>Nathan Morris and Daniel Mercer</name>
-    </author>
-    <content type="html">&lt;p&gt;The Cheaper Home Batteries Program has been tightened to save $3 billion, with larger cuts for larger batteries. Here's what has changed and when those changes will take effect.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.abc.net.au/news/2026-12-12/home-battery-rebate-whats-changing/107485366"&gt;ABC News English（澳洲廣播公司英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬澳洲廣播公司（ABC）及公眾&lt;br/&gt;ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。&lt;br/&gt;🏛️ 公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
-    <link href="https://www.abc.net.au/news/2026-12-12/home-battery-rebate-whats-changing/107485366"/>
-    <summary>The Cheaper Home Batteries Program has been tightened to save $3 billion, with larger cuts for larger batteries. Here's what has changed and when those changes will take effect.</summary>
-    <published>2026-12-11T19:11:21+00:00</published>
   </entry>
 </feed>
