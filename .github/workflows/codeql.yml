@@ -21,9 +21,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          # PR 嘅 merge commit 係 GitHub 臨時產生、fetch 唔返 remote ref（CodeQL 實測失敗）；
-          # 直接 checkout PR head sha（push 事件就用 github.sha）
-          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          # fetch-depth 0：full clone 先有 PR merge commit 嘅 object，
+          # codeql-action 要 fetch 嗰個 SHA 做 base/head 對比（淺 clone 實測 fetch 失敗）
+          fetch-depth: 0
       - uses: github/codeql-action/init@v4
         with:
           languages: python
