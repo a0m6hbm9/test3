@@ -68,13 +68,13 @@ The events of December 2019 left the town of Cobargo a smouldering shell, but a 
 
 
 ---
-## Two dead, including suspected attacker, after shooting at US Islamic centre
+## Swastika-clad attacker kills one at US Islamic centre
 
 *2026-12-11*
 
 Milwaukee police said the shooter was wearing ballistic armour with a swastika on it.
 
-> 原文出處：[Two dead, including suspected attacker, after shooting at US Islamic centre](https://www.abc.net.au/news/2026-12-12/two-dead-suspected-attacker-islamic-dawa-center-milwaukee-us/107492316)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Swastika-clad attacker kills one at US Islamic centre](https://www.abc.net.au/news/2026-12-12/two-dead-suspected-attacker-islamic-dawa-center-milwaukee-us/107492316)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---

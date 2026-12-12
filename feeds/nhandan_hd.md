@@ -532,11 +532,11 @@
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hMa_715hn0mPdmuIOvsiwo8XG8fCSmVKghKMP9LMzuzQ%2F311tauca.jpg.webp&q=75)
 
-2026年12月11日星期五 22:54
+2026年12月10日星期四 18:42
 
-越南学生获得第23届国际青少年科学奥林匹克竞赛的奖牌
+越南推动与哈佛大学深化科技和公共政策合作
 
-12月10日下午，河内市教育与培训局在内排国际机场迎接并祝贺代表越南参加第23届国际青少年科学奥林匹克竞赛（IJSO）并取得优异成绩的河内学生代表队。参加此次竞赛的6名河内学生全部获得奖牌，其中包括5枚银牌和1枚铜牌。
+越南政府副总理胡国勇12月10日上午在政府驻地会见哈佛大学国际事务副教务长欧立德（Mark C. Elliott）教授，双方就加强教育培训、科学技术和科研合作交换意见。
 
 > 原文出處：[解除IUU'黄牌'警告：海防市实现全部渔船数据标准化](https://cn.nhandan.vn/article-post162207.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -584,9 +584,11 @@
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjU2S_t6OMOdMqnlofMmLvmZRkWG6mec37sRJ5zoWVM14cBW8wBE-_UIMHQNksFfZlMTcYhkWofmdHgLzN9TZtTl5ULFA0ElJwEL1KX0VZ6-Qu1ZChLCByNXtlotzlvZgyV950VHVGk03SzfQsixzcIWap_TVbv-66LFiFj0N90BCf6gkNFrwMQ2nFOuM-Bz7o%2Fviet-nam-len-tieng-ve-hoat-dong-cua-tau-de-ruyter-tai-khu-vuc-quan-dao-hoang-sa-20260604162750-17805675523391846284714.jpg.webp&q=75)
 
-2026年12月11日星期五 12:05
+2026年11月27日星期五 15:52
 
-得益于两国历代领导人和人民的精心培育，越美关系已成为超越分歧、促进和平与面向未来合作的典范，是两大洲国家跨越遥远地理距离实现紧密联结的生动写照。越美全面战略伙伴关系的蓬勃发展正为两国人民带来切实利益，并为世界和平与稳定作出积极贡献。
+时评：面对网络上的'救火'言论应保持冷静
+
+11月25日上午，越共中央总书记、国家主席苏林向河内市阮文雪街疑似燃气泄漏引发爆炸事故中的遇难者家属表示慰问。越南党和国家最高领导人指示河内市政府及有关部门迅速帮助受影响居民稳定住所和生活，同时对居民区消防安全工作进行检查与完善。
 
 > 原文出處：[越南外交部例行记者会：越南始终尊重各国在东海上的航海与航空自由](https://cn.nhandan.vn/article-post154496.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -600,9 +602,11 @@
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhHLx67_oaYaJHxTg5e1zB2HkO3i02eaoDnB-9VyY4dbg%2Flaichau.jpg.webp&q=75)
 
-2026年12月11日星期五 22:54
+2026年12月04日星期五 10:34
 
-在全球国际旅游业预计增长1%至2%的背景下，越南旅游业仍保持积极增长势头，2026年前11月接待国际游客达2160万人次。在此基础上，越南旅游业力争2027年实现新突破，着力提升旅游产品质量、行业竞争力和国际地位。
+2026年会安国际灯笼节开幕 8个国家12个代表团参加
+
+12月3日晚，岘港市人民委员会在会安古镇淮河广场举行2026年会安国际灯笼节——遗产色彩活动开幕式。该活动吸引了驻岘港市外国外交机构领导代表出席，来自8个国家的12个代表团近100名代表、工艺师、艺术家和创意人士，以及5000多名当地居民和游客参与。
 
 > 原文出處：[莱州省力争到2030年无特困乡村](https://cn.nhandan.vn/article-post153174.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -668,11 +672,11 @@
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfF7MTR806Z5YnNKJMcfu161cJLrLgK8Q2RTTF7NtPgmk%2F1080.jpg.avif&q=75)
 
-2026年12月11日星期五 14:51
+2026年06月01日星期一 22:21
 
-2027年亚太经合组织标志彰显越南发展愿景【视频】
+大群海豚现身广宁省盖旃岛近岸海域【视频】
 
-越南外交部近日公布了2027年亚太经济合作组织（APEC）越南年视觉识别系统的标志。该标志与“携手共创自强、创新与共同繁荣的新纪元”这一主题紧密相连。
+6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
 
 > 原文出處：[胡志明主席陵11月3日重新开放，迎接人民和国际游客【视频】](https://cn.nhandan.vn/article-post162256.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -686,11 +690,11 @@
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtahVAmmUfox-ZjK4X3YYU7aAB8oF4TP_u3NywBQe8F7Ci%2F1080.jpg.avif&q=75)
 
-2026年11月12日星期四 09:43
+2026年12月11日星期五 19:28
 
-全新旅游产品“飞越遗产之地”将在2026年广治文化旅游周期间迎接游客
+从2017年APEC后的岘港发展看富国岛机遇：逾186万亿越盾投资助力跨越式发展
 
-从11月24日起，前往广治省的游客将有机会在风芽-盖板地区体验滑翔伞项目。这是遗产地区首次推出的空中体验旅游产品，有望让游客从全新视角俯瞰风芽的山林、乡村以及风光旖旎的山河。
+2017年亚太经合组织（APEC）会议在岘港市成功举办。两年后，该市旅游总收入增长近60%。此后，印度尼西亚巴厘岛和韩国庆州也先后举办APEC会议，并呈现类似的发展态势。迈向2027年APEC会议，富国岛拥有更好的发展基础，逾186万亿越盾资金正投入基础设施建设，为当地新一轮发展奠定基础。
 
 > 原文出處：[越南跻身亚洲前三大重复到访目的地【视频】](https://cn.nhandan.vn/article-post162049.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 

@@ -58,6 +58,16 @@ Passport details appearing to belong to the Duke and Duchess of Sussex, French P
 
 
 ---
+## Blind BBC News correspondent has surgery to remove both eyes
+
+*2026-12-11*
+
+Sean Dilley was born with congenital blindness and lost his remaining vision in 2014.
+
+> 原文出處：[Blind BBC News correspondent has surgery to remove both eyes](https://www.bbc.co.uk/news/articles/c6n4kn94j17wo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## One person killed in 'targeted attack on Muslim community' at Milwaukee mosque
 
 *2026-12-11*
@@ -90,21 +100,11 @@ Coventry South MP Zarah Sultana says she was "subjected to smears and character 
 ---
 ## Ryanair reports data breach, affecting half a million passengers
 
-*2026-12-11*
+*2026-12-12*
 
 UK sales platform Gumtree also reported a "cyber-security incident" affecting private customer information.
 
 > 原文出處：[Ryanair reports data breach, affecting half a million passengers](https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Blind BBC News correspondent has surgery to remove both eyes
-
-*2026-12-11*
-
-Sean Dilley was born with congenital blindness and lost his remaining vision in 2014.
-
-> 原文出處：[Blind BBC News correspondent has surgery to remove both eyes](https://www.bbc.co.uk/news/articles/c6n4kn94j17wo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

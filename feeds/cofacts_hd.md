@@ -1,3 +1,23 @@
+## https://youtube.com/shorts/4DUNlRC9bO4?si=X_cAnbiSQ9Zud9q1
+
+*2026-12-12｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/4DUNlRC9bO4?si=X_cAnbiSQ9Zud9q1
+
+> 原文出處：[https://youtube.com/shorts/4DUNlRC9bO4?si=X_cAnbiSQ9Zud9q1](https://cofacts.tw/article/4r3j9xv9ldo9)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## https://orange.udn.com/orange/story/121415/9929982?utm_source=facebook&utm_mediu…
+
+*2026-12-12｜Cofacts 真的假的（社群查核資料）*
+
+https://orange.udn.com/orange/story/121415/9929982?utm_source=facebook&utm_medium=udnorange&utm_campaign=fbpost&fbclid=IwZnRzaAWJcGlleHRuA2FlbQIxMQBwZG9mBWZkaWQWUT5NpmQOvIkJeJO6ryYGGduk2XOUJXNydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR_o0WyT2fqd-sYwkOjMDsST6NJqyWgBu-41fPPYpDRl3Y6NAzc2C9OPV1_Fpw_aem_JmIuJNw4cjm9hLGnZo7LVQ#catalog-anchor_3
+
+> 原文出處：[https://orange.udn.com/orange/story/121415/9929982?utm_source=facebook&utm_mediu…](https://cofacts.tw/article/3h682jx962g5c)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## https://www.msn.com/zh-tw/news/other/%E7%8E%8B%E9%B4%BB%E8%96%87%E8%AA%8D%E4%BA%…
 
 *2026-12-11｜Cofacts 真的假的（社群查核資料）*
@@ -2529,31 +2549,3 @@ https://youtube.com/post/UgkxEVNl21H-0ggZGgGG8hpvD0eFK0vb1L2N?surface=shorts&dat
 https://www.facebook.com/share/r/1ek4wVzd5e/?mibextid=wwXIfr
 
 > 原文出處：[https://www.facebook.com/share/r/1ek4wVzd5e/?mibextid=wwXIfr](https://cofacts.tw/article/i9s92da0avih)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 是這樣的喔～因為配對成功的男女雙方需要先簡單聊聊，確認彼此的喜好和需求，覺得合適後再安排見面約炮，所以需要先支付介紹費加入我們傳媒，這樣紅娘才能幫雙方牽線聯絡。
-
-*2026-12-10｜Cofacts 真的假的（社群查核資料）*
-
-是這樣的喔～因為配對成功的男女雙方需要先簡單聊聊，確認彼此的喜好和需求，覺得合適後再安排見面約炮，所以需要先支付介紹費加入我們傳媒，這樣紅娘才能幫雙方牽線聯絡。
-
-如果聊過之後覺得不適合，也可以免費更換約愛對象，或申請退款。
-
-另外，配對次數是以雙方成功約定並完成見面為準，不會只是聊聊天就扣除一次喔！😊
-
-> 原文出處：[是這樣的喔～因為配對成功的男女雙方需要先簡單聊聊，確認彼此的喜好和需求，覺得合適後再安排見面約炮，所以需要先支付介紹費加入我們傳媒，這樣紅娘才能幫雙方牽線聯絡。](https://cofacts.tw/article/3ct4bjm6uraqe)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 高度突變COVID-19新變異株PJ.2.1已經在台灣現蹤了，而衛福部的宣傳經費早已被藍白刪光光了🙄！
-
-*2026-12-10｜Cofacts 真的假的（社群查核資料）*
-
-高度突變COVID-19新變異株PJ.2.1已經在台灣現蹤了，而衛福部的宣傳經費早已被藍白刪光光了🙄！
-
-拜託大家一起「手動」幫忙宣傳！
-
-請大家在公共場合別忘了戴好口罩，並且家中要備好酒精，時時做好消毒，希望大家都健健康康！
-
-> 原文出處：[高度突變COVID-19新變異株PJ.2.1已經在台灣現蹤了，而衛福部的宣傳經費早已被藍白刪光光了🙄！](https://cofacts.tw/article/3abjqx4970s2o)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

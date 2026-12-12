@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-12T00:11:39+00:00</updated>
+  <updated>2026-12-12T00:28:04+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -65,6 +65,15 @@
     <published>2026-12-11T18:21:46+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6n4kn94j17wo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title>Blind BBC News correspondent has surgery to remove both eyes</title>
+    <updated>2026-12-11T21:21:32+00:00</updated>
+    <content type="html">&lt;p&gt;Sean Dilley was born with congenital blindness and lost his remaining vision in 2014.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.bbc.co.uk/news/articles/c6n4kn94j17wo?at_medium=RSS&amp;amp;at_campaign=rss"&gt;BBC News English（英國廣播公司英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬英國廣播公司（BBC）及公眾&lt;br/&gt;BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。&lt;br/&gt;🏛️ 公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
+    <link href="https://www.bbc.co.uk/news/articles/c6n4kn94j17wo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Sean Dilley was born with congenital blindness and lost his remaining vision in 2014.</summary>
+    <published>2026-12-11T21:21:32+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&amp;at_campaign=rss</id>
     <title>One person killed in 'targeted attack on Muslim community' at Milwaukee mosque</title>
     <updated>2026-12-11T23:53:09+00:00</updated>
@@ -94,20 +103,11 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&amp;at_campaign=rss</id>
     <title>Ryanair reports data breach, affecting half a million passengers</title>
-    <updated>2026-12-11T21:22:27+00:00</updated>
+    <updated>2026-12-12T00:28:04+00:00</updated>
     <content type="html">&lt;p&gt;UK sales platform Gumtree also reported a "cyber-security incident" affecting private customer information.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&amp;amp;at_campaign=rss"&gt;BBC News English（英國廣播公司英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬英國廣播公司（BBC）及公眾&lt;br/&gt;BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。&lt;br/&gt;🏛️ 公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
     <link href="https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>UK sales platform Gumtree also reported a "cyber-security incident" affecting private customer information.</summary>
-    <published>2026-12-11T21:22:27+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6n4kn94j17wo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title>Blind BBC News correspondent has surgery to remove both eyes</title>
-    <updated>2026-12-11T21:21:32+00:00</updated>
-    <content type="html">&lt;p&gt;Sean Dilley was born with congenital blindness and lost his remaining vision in 2014.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.bbc.co.uk/news/articles/c6n4kn94j17wo?at_medium=RSS&amp;amp;at_campaign=rss"&gt;BBC News English（英國廣播公司英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬英國廣播公司（BBC）及公眾&lt;br/&gt;BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。&lt;br/&gt;🏛️ 公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
-    <link href="https://www.bbc.co.uk/news/articles/c6n4kn94j17wo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Sean Dilley was born with congenital blindness and lost his remaining vision in 2014.</summary>
-    <published>2026-12-11T21:21:32+00:00</published>
+    <published>2026-12-12T00:28:04+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&amp;at_campaign=rss</id>
