@@ -40,7 +40,7 @@ Rather than stopping all fluid intake two hours before surgery, most patients wi
 ---
 ## Joshua outpoints Fury as anticlimactic showdown ends in jeers
 
-*2026-12-12 03:32*
+*2026-12-12 04:32*
 
 Anthony Joshua outpoints a subdued Tyson Fury to become a three-time heavyweight world champion on an anticlimactic night in Cardiff.
 
@@ -275,6 +275,16 @@ Beauty dreams, missing machines and thousands of pounds lost. Nicola Goodwin inv
 Happy homemaker or modern-day submission? Poppy Jay steps inside the world of tradwives
 
 > 原文出處：[Poppy Jay explores the appeal of being a tradwife](https://www.bbc.co.uk/iplayer/episode/m0034fdk?at_mid=rYnXJmy2He&at_campaign=Young_British_and_Tradwife&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0034fdk&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Young_British_and_Tradwife&at_bbc_team=BBC)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Joshua beats Fury as Cardiff superfight ends in boos
+
+*2026-12-12 04:30*
+
+Anthony Joshua outpointed a subdued Tyson Fury to become a three-time heavyweight world champion on an anticlimactic night in Cardiff, with British boxing's defining modern rivalry ending to a chorus of jeers.
+
+> 原文出處：[Joshua beats Fury as Cardiff superfight ends in boos](https://www.bbc.co.uk/sport/boxing/videos/crd619jj0dl0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

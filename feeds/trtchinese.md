@@ -330,6 +330,8 @@
 
 耶尔迪兹补充道：“土耳其政府发自内心地相信，德鲁兹派是叙利亚不可分割的一部分。”
 
+![从加沙到地区战争：内塔尼亚胡的毁灭遗产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F20%2F6a36497f746ac0031055ed14%2Foriginal%2F3a91d873-94d3-40e1-8b52-259b1e4d6ade-1781942655485.webp&q=75)
+
 > 原文出處：[以色列在叙利亚的代理人游戏：安卡拉将如何回应？](https://www.trtzhongwen.com/article/b7037f71a0d9)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -369,6 +371,8 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 他呼吁放缓人工智能开发，并加强对人工智能模型决策方式的安全约束。
 
 阿莫代伊说：“我认为他们（行业领导者）看待这个问题的角度是，如果我们正在开发的东西不安全，那就可以停下来，或者认为这只是一个工程问题。比如，你只需查看系统内部，如果发现漏洞，就把它修复。”
+
+![从加沙到地区战争：内塔尼亚胡的毁灭遗产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F20%2F6a36497f746ac0031055ed14%2Foriginal%2F3a91d873-94d3-40e1-8b52-259b1e4d6ade-1781942655485.webp&q=75)
 
 > 原文出處：[Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管](https://www.trtzhongwen.com/article/0c364d4338c1)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -1146,6 +1150,8 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 我希望这个有意义的日子能为包括巴勒斯坦兄弟在内、所有基本权利遭到肆意践踏的人们开启一个新时期；我衷心祝贺我国人民和全人类的人权日。”
 
+![从加沙到地区战争：内塔尼亚胡的毁灭遗产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F20%2F6a36497f746ac0031055ed14%2Foriginal%2F3a91d873-94d3-40e1-8b52-259b1e4d6ade-1781942655485.webp&q=75)
+
 > 原文出處：[埃尔多安总统发表10月12日人权日致辞](https://www.trtzhongwen.com/article/b6c3c71740d6)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -1286,6 +1292,8 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 特朗普：美国正“赢得对伊战争”，不会撤出该地区
 
+![从加沙到地区战争：内塔尼亚胡的毁灭遗产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F20%2F6a36497f746ac0031055ed14%2Foriginal%2F3a91d873-94d3-40e1-8b52-259b1e4d6ade-1781942655485.webp&q=75)
+
 土阿格三国内政部长将在伊斯坦布尔举行会晤
 
 以军对加沙北部一难民营发动袭击 致2人死亡
@@ -1297,8 +1305,6 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 《华盛顿邮报》："中央情报局与美国领先的人工智能公司共享情报"
 
 逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响
-
-微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流
 
 > 原文出處：[德国约有2.8万人露宿街头](https://www.trtzhongwen.com/article/67a081e15045)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 

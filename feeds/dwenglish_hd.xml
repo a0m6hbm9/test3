@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-12T03:45:00+00:00</updated>
+  <updated>2026-12-12T05:29:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,15 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/india-news-modi-s-toronto-rally-draws-thousands-also-protesters/live-80206533?maca=en-rss-en-all-1573-rdf</id>
+    <title>India news: Modi's Toronto rally draws thousands, also protesters</title>
+    <updated>2026-12-12T05:29:00+00:00</updated>
+    <content type="html">&lt;p&gt;Indian Prime Minister Narendra Modi praised Canadian counterpart Mark Carney for rebuilding relations as thousands gathered in Toronto, while Sikh protesters denounced his visit.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.dw.com/en/india-news-modi-s-toronto-rally-draws-thousands-also-protesters/live-80206533?maca=en-rss-en-all-1573-rdf"&gt;Deutsche Welle English（德國之聲英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬德國之聲（Deutsche Welle）及公眾&lt;br/&gt;DW 由德國聯邦政府及各州稅收資助；DW 條款原則上不允許全文轉載，本轉載註明出處並附原文連結，僅作資訊傳遞。&lt;br/&gt;🏛️ 公帑資助聲明：DW 由德國納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
+    <link href="https://www.dw.com/en/india-news-modi-s-toronto-rally-draws-thousands-also-protesters/live-80206533?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Indian Prime Minister Narendra Modi praised Canadian counterpart Mark Carney for rebuilding relations as thousands gathered in Toronto, while Sikh protesters denounced his visit.</summary>
+    <published>2026-12-12T05:29:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/ryanair-data-breach-exposes-personal-details-of-500-000-passengers/a-80206375?maca=en-rss-en-all-1573-rdf</id>
     <title>Ryanair data breach exposes personal details of 500,000 passengers</title>
@@ -180,15 +189,6 @@
     <link href="https://www.dw.com/en/ukrainian-general-among-those-killed-in-car-blast-in-kyiv/a-80200258?maca=en-rss-en-all-1573-rdf"/>
     <summary>At least three Ukrainian senior military officers were killed in a car explosion that Ukraine blamed on Russia. More deaths were reported in Russian strikes on buses in Zaporizhzhia.</summary>
     <published>2026-12-11T12:55:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/dr-congo-s-worst-ebola-outbreak-surpasses-13-000-confirmed-cases/a-80199445?maca=en-rss-en-all-1573-rdf</id>
-    <title>DR Congo's worst Ebola outbreak surpasses 13,000 confirmed cases</title>
-    <updated>2026-12-11T11:24:00+00:00</updated>
-    <content type="html">&lt;p&gt;The Democratic Republic of Congo has recorded more than 13,000 Ebola cases and nearly 6,500 deaths. Escalating violence and attacks on health facilities are hampering efforts to contain the outbreak.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.dw.com/en/dr-congo-s-worst-ebola-outbreak-surpasses-13-000-confirmed-cases/a-80199445?maca=en-rss-en-all-1573-rdf"&gt;Deutsche Welle English（德國之聲英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬德國之聲（Deutsche Welle）及公眾&lt;br/&gt;DW 由德國聯邦政府及各州稅收資助；DW 條款原則上不允許全文轉載，本轉載註明出處並附原文連結，僅作資訊傳遞。&lt;br/&gt;🏛️ 公帑資助聲明：DW 由德國納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
-    <link href="https://www.dw.com/en/dr-congo-s-worst-ebola-outbreak-surpasses-13-000-confirmed-cases/a-80199445?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The Democratic Republic of Congo has recorded more than 13,000 Ebola cases and nearly 6,500 deaths. Escalating violence and attacks on health facilities are hampering efforts to contain the outbreak.</summary>
-    <published>2026-12-11T11:24:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/can-humans-have-babies-on-mars-why-science-isn-t-ready-yet/a-80169534?maca=en-rss-en-all-1573-rdf</id>

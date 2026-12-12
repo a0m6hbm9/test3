@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-12T03:55:33+00:00</updated>
+  <updated>2026-12-12T04:32:38+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -49,11 +49,11 @@
   <entry>
     <id>https://www.bbc.co.uk/sport/boxing/articles/cry86e9jv18wo?at_medium=RSS&amp;at_campaign=rss</id>
     <title>Joshua outpoints Fury as anticlimactic showdown ends in jeers</title>
-    <updated>2026-12-12T03:32:28+00:00</updated>
+    <updated>2026-12-12T04:32:38+00:00</updated>
     <content type="html">&lt;p&gt;Anthony Joshua outpoints a subdued Tyson Fury to become a three-time heavyweight world champion on an anticlimactic night in Cardiff.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.bbc.co.uk/sport/boxing/articles/cry86e9jv18wo?at_medium=RSS&amp;amp;at_campaign=rss"&gt;BBC News English（英國廣播公司英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬英國廣播公司（BBC）及公眾&lt;br/&gt;BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。&lt;br/&gt;🏛️ 公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
     <link href="https://www.bbc.co.uk/sport/boxing/articles/cry86e9jv18wo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>Anthony Joshua outpoints a subdued Tyson Fury to become a three-time heavyweight world champion on an anticlimactic night in Cardiff.</summary>
-    <published>2026-12-12T03:32:28+00:00</published>
+    <published>2026-12-12T04:32:38+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/cr15eyep7l25o?at_medium=RSS&amp;at_campaign=rss</id>
@@ -261,6 +261,15 @@
     <link href="https://www.bbc.co.uk/iplayer/episode/m0034fdk?at_mid=rYnXJmy2He&amp;at_campaign=Young_British_and_Tradwife&amp;at_medium=display_ad&amp;at_campaign_type=owned&amp;at_nation=NET&amp;at_audience_id=SS&amp;at_product=iplayer&amp;at_brand=m0034fdk&amp;at_ptr_name=bbc&amp;at_ptr_type=media&amp;at_format=image&amp;at_objective=consumption&amp;at_link_title=Young_British_and_Tradwife&amp;at_bbc_team=BBC"/>
     <summary>Happy homemaker or modern-day submission? Poppy Jay steps inside the world of tradwives</summary>
     <published>2026-11-16T06:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/boxing/videos/crd619jj0dl0o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title>Joshua beats Fury as Cardiff superfight ends in boos</title>
+    <updated>2026-12-12T04:30:10+00:00</updated>
+    <content type="html">&lt;p&gt;Anthony Joshua outpointed a subdued Tyson Fury to become a three-time heavyweight world champion on an anticlimactic night in Cardiff, with British boxing's defining modern rivalry ending to a chorus of jeers.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.bbc.co.uk/sport/boxing/videos/crd619jj0dl0o?at_medium=RSS&amp;amp;at_campaign=rss"&gt;BBC News English（英國廣播公司英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬英國廣播公司（BBC）及公眾&lt;br/&gt;BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。&lt;br/&gt;🏛️ 公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
+    <link href="https://www.bbc.co.uk/sport/boxing/videos/crd619jj0dl0o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Anthony Joshua outpointed a subdued Tyson Fury to become a three-time heavyweight world champion on an anticlimactic night in Cardiff, with British boxing's defining modern rivalry ending to a chorus of jeers.</summary>
+    <published>2026-12-12T04:30:10+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/darts/articles/c3qj51jk1dx4o?at_medium=RSS&amp;at_campaign=rss</id>

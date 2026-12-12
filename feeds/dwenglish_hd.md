@@ -1,3 +1,13 @@
+## India news: Modi's Toronto rally draws thousands, also protesters
+
+*2026-12-12 05:29*
+
+Indian Prime Minister Narendra Modi praised Canadian counterpart Mark Carney for rebuilding relations as thousands gathered in Toronto, while Sikh protesters denounced his visit.
+
+> 原文出處：[India news: Modi's Toronto rally draws thousands, also protesters](https://www.dw.com/en/india-news-modi-s-toronto-rally-draws-thousands-also-protesters/live-80206533?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## Ryanair data breach exposes personal details of 500,000 passengers
 
 *2026-12-12 03:45*
@@ -185,16 +195,6 @@ Pope Leo has called on ​Catholics to report suspicions of abuse by members of 
 At least three Ukrainian senior military officers were killed in a car explosion that Ukraine blamed on Russia. More deaths were reported in Russian strikes on buses in Zaporizhzhia.
 
 > 原文出處：[Ukrainian general among those killed in car blast in Kyiv](https://www.dw.com/en/ukrainian-general-among-those-killed-in-car-blast-in-kyiv/a-80200258?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## DR Congo's worst Ebola outbreak surpasses 13,000 confirmed cases
-
-*2026-12-11 11:24*
-
-The Democratic Republic of Congo has recorded more than 13,000 Ebola cases and nearly 6,500 deaths. Escalating violence and attacks on health facilities are hampering efforts to contain the outbreak.
-
-> 原文出處：[DR Congo's worst Ebola outbreak surpasses 13,000 confirmed cases](https://www.dw.com/en/dr-congo-s-worst-ebola-outbreak-surpasses-13-000-confirmed-cases/a-80199445?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

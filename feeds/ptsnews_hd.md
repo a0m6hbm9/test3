@@ -1,10 +1,54 @@
+## 雲林縣長選舉驗票進度達88% 地院：已尋獲用餘票 ｜ 公視新聞 PNN
+
+*2026-12-12 12:41*
+
+雲林縣長選舉重新計票今（12）日進入第6天，目前剩下最後74個票匭，預計中午過後完成。而之前遺失的一袋用餘票，昨（11）日也在對應的投開票所尋獲。劉建國陣營表示，目前雙方總票數可能下修，但對驗票結果有信心。至於張嘉郡陣營則說，希望把爭議選票集中，留待合議庭法官認定，反映真實投票結果。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304707%2Fconversions%2F6fRY6cSxNnl9B0nUI1RbXCzgkhVfPztAQyLJCVKy-cover_lg.webp&q=75)
+
+11日傍晚5時許，雙方陣營驗票代表、法院工作人員陸續走出雲林縣選委會，完成雲林縣長選舉重新計票第5天作業，而全縣638個投開票所中，已累計完成564個票匭驗票，進度達88%，也尋獲日前備受矚目還未找到的一袋用餘票。
+
+張嘉郡委任律師朱啓仁表示，「有關之前541投票所不見的用餘票，11日在有效票袋內找到該用餘票，我們有主張多張爭議票，主要是在於因為多張選票上有指紋，但每組法官就指紋認定不一致，所以我們才會將大指紋面積的都主張為爭議票，希望將來由同一個法官進行認定。」
+
+朱啓仁表示，把爭議選票集中，留待合議庭法官認定，希望能如實反映投票結果。而劉建國驗票小組代表劉厚承則說，剩餘74個票匭大約在中午後就可完成，對最終驗票結果充滿信心。
+
+民進黨組織部主任劉厚承表示，「我們自行統計的數據，基本上我們還是維持穩定領先當中，預計12日應該會完成驗票，我們對驗票結果其實充滿信心，而且也相當穩定都在領先當中，那我想張家應該是花了200萬，驗了一個寂寞。」
+
+雲林地方法院表示，之前未尋獲的541號投開票所一袋用餘票，經過勘驗並不是獨立置放，而是隨同放入有效票總包袋內，經開啟驗票後順利尋獲。12日持續進行剩餘74投開票所重新計票工作，會在法定時程內完成全部重新計票。
+
+> 原文出處：[雲林縣長選舉驗票進度達88% 地院：已尋獲用餘票 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839757)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+## 台股本週累計重挫4149點 金管會：非單一市場異常波動 ｜ 公視新聞 PNN
+
+*2026-12-12 12:44*
+
+因為美國聯準會利率動向、和AI基礎建設融資疑慮等因素，本週台股累計重挫4149點，創下單週第2大跌點，上市公司總市值較上週蒸發了超過13兆。金管會表示，台股跌幅仍介於亞洲主要股市區間內，不是單一市場的異常波動。而有分析師表示，如果接下來外資期貨空單能減少，加上國安基金一旦確定擴大規模，則有助市場信心恢復，加權指數可望反攻，重返4萬點。
+
+台股加權指數，週五收盤狂瀉2065點，創史上收盤第6大跌點。據證交所統計，台股大盤本週重挫4149點，寫下單週第2大跌點。上市公司總市值120兆7040億元，較上週蒸發超過13兆。
+
+對於台股跌幅，金管會表示，亞洲主要股市全面走跌，台股跌幅介於亞洲主要股市之間，不是單一市場的異常波動。
+
+統一投顧資深分析師陳立委分析，「油價的部分昨天是大幅的下跌，所以台股這邊已經具備了一個反彈的條件，那預估禮拜一，指數應該是會在3萬7至3萬8之間小幅度的反彈。」
+
+面對外資連續6個交易日賣超，八大公股行庫同步擴大護盤力道，達到259.3億元。由於，近期利空消息衝擊台股走勢偏弱， 許多個股股價修正，因股價回到合理水位，加上政策鼓勵公司買回庫藏股，包含欣興、信驊等公司，宣布陸續買回庫藏股，預計從下週開始到2月底，研擬最高準備4956.2億元，進場護盤。
+
+財政部則將在17日舉行國安基金公聽會，研擬將規模擴大到2兆。另外，財政部公布11月稅收統計，在證交稅部分，11月實徵淨額511億元，呈現連續5個月下滑，不過，單月仍創歷年同月新高。
+
+台大財務金融學系教授張森林分析，「11月的這個證交稅，雖然跟上個月比減少2.2%，但是我們的市值可能下滑了20%，所以如果以這個成交的張數來講，量來講，其實不但沒有下降，還微幅的上升，投資人交易還是非常熱絡 。」
+
+分析師表示，如果接下來外資期貨空單能減少，加上國安基金如果能確定擴大規模，有助市場信心恢復，加權指數可望反攻，重返4萬點。學者則提醒，投資人切勿以融資進場，避免股市波動，影響自身財務狀況。
+
+> 原文出處：[台股本週累計重挫4149點 金管會：非單一市場異常波動 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839756)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
 ## 基輔使館區汽車爆炸 烏軍准將等4人罹難 ｜ 公視新聞 PNN
 
 *2026-12-12 10:54*
 
 烏克蘭首都基輔市中心，11日發生一起汽車爆炸案，地點靠近使館區與餐廳，造成4人死亡；其中包括曾任烏克蘭北方作戰司令部副司令，准將希爾琴科在內的3名軍官，烏方定調這是一起俄羅斯主導的恐怖攻擊。同一天，東南部的札波羅熱也傳出2輛公車遭俄軍襲擊，造成25人罹難。此外，美國總統川普表示，俄羅斯總統蒲亭已同意，在新年與東正教聖誕節期間停火，雙方也敲定將進行開戰以來最大規模，共3404人的戰俘交換。
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304705%2Fconversions%2F2XRLhObWDiuQoP6EOuNkLH23i0kIrjmAVpNwpQ2K-cover_lg.webp&q=75)
 
 汽車爆炸後燃起熊熊火光，濃煙直竄基輔天際，警消緊急拉起封鎖線灌救，並清理遺體。這起11日發生在基輔市中心的汽車爆炸案，地點鄰近各國使館區與餐廳地段，造成包括曾任烏克蘭北方作戰司令部副司令希爾琴科准將，以及另外2名軍官在內共4人死亡；也是開戰近5年來，俄國首次針對高階軍官的此類襲擊，烏克蘭當局直指幕後黑手就是俄羅斯。
 
@@ -29,8 +73,6 @@
 *2026-12-12 11:13*
 
 好萊塢影星「金鋼狼」休傑克曼，將跨足英格蘭足球圈，投資英冠球隊諾維奇。巧合的是，另一位超級英雄「死侍」萊恩雷諾斯，也是英冠球隊雷克斯漢姆的共同持有人。休傑克曼與雷諾斯這兩位好萊塢好友，也因為足球投資，讓銀幕上的英雄對決延伸到球壇。
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304706%2Fconversions%2F0lQ1DFzpmCwQLYTeHSoLZxhl99E2LsJyiKrfldkG-cover_lg.webp&q=75)
 
 好萊塢影星休傑克曼身穿死侍紅黑戰衣，胸前揹著「我輸了」的牌子。粉絲問他，「你覺得如何？」休傑克曼回應，「好糗。」
 
@@ -2463,49 +2505,3 @@ Cục Dự trữ Liên bang Mỹ vừa công bố quyết định chính sách m
 ธนาคารกลางสหรัฐฯ (Fed) ประกาศผลการประชุมเพื่อตัดสินนโยบายการเงินล่าสุด ที่ประชุมมีมติเป็นเอกฉันท์ปรับขึ้นอัตราดอกเบี้ย 0.25% ส่งผลให้อัตราดอกเบี้ยกองทุนของรัฐบาลกลาง (Federal Funds Rate) ปรับขึ้นมาอยู่ที่ 4.00%–4.25% นับเป็นการปรับขึ้นอัตราดอกเบี้ยเป็นครั้งที่ 2 ภายในระยะเวลา 3 เดือน แสดงให้เห็นถึงความมุ่งมั่นในการควบคุมเงินเฟ้อ แม้ว่าในช่วงที่ผ่านมา โดนัลด์ ทรัมป์จะออกมากดดันหลายครั้ง โดยเรียกร้องให้ปรับลดอัตราดอกเบี้ย แต่ Fed ยังคงตัดสินใจปรับขึ้นอัตราดอกเบี้ยตามเดิม ด้านทรัมป์ได้โพสต์ข้อความวิพากษ์วิจารณ์ว่า Fed กำลังพยายามทำลายเศรษฐกิจสหรัฐฯ ที่อาจกำลังเติบโตอย่างแข็งแกร่งที่สุดในประวัติศาสตร์ นอกจากนี้ จากแผนภาพจุดคาดการณ์อัตราดอกเบี้ย (Dot Plot) ฉบับล่าสุดของ Fed ยังมีแนวโน้มเปลี่ยนไปในทิศทางเข้มงวดมากขึ้นอย่างเห็นได้ชัด โดยส่งสัญญาณว่า อาจมีการปรับขึ้นอัตราดอกเบี้ยอีก 0.50% ก่อนสิ้นปี 2570
 
 > 原文出處：[ไม่สนเสียงเรียกร้องของทรัมป์ Fed ปรับขึ้นดอกเบี้ย 0.25% ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839467)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## Hari HAM Int’l, ormas kecam rumor fiktif yang berikan stigma negatif terhadap PMA ｜ 公視新聞 PNN
-
-*2026-12-10 17:34*
-
-Hari ini, 10 Desember, adalah Hari Hak Asasi Manusia Internasional. Sejumlah kelompok masyarakat mengadakan aksi unjuk rasa di Yuan Eksekutif, meneriakkan slogan protes untuk menyoroti terus mundurnya kesadaran masyarakat terhadap HAM. Mereka juga mengkritik sejumlah pihak yang terus menyebarkan informasi tidak aktual dan memberikan stigma negatif terhadap pekerja migran, yang telah memicu pertentangan antara PMA dan para pemberi kerja.
-
-Pada Hari Hak Asasi Manusia Internasional, di bawah terpaan hujan deras, perwakilan sejumlah organisasi, mencakup buruh, PMA, penyandang disabilitas, dan transgender berkumpul di depan Yuan Eksekutif sambil menyerukan slogan dalam bahasa Mandarin dan Inggris, mendesak pemerintah untuk tidak membiarkan isu HAM semakin merosot. Penyandang disabilitas bergejala akut yang bergantung pada perawatan PMA mengungkapkan, sistem yang selama ini tidak ditunjang oleh layanan perawatan jangka panjang (PJP) yang stabil dan sumber daya SDM memadai ditambah dengan anotasi diskriminatif terhadap PMA sering kali memicu konflik antara majikan dan pekerja migran.
-
-==Liu Yu-chi // Wakil Sekjen Asosiasi Hak Asasi Penyandang Disabilitas Taiwan (TADR)== Situasi konflik semacam ini Sama sekali tidak berfaedah bagi kami selaku keluarga penyandang disabilitas
-
-Serikat PMA menyampaikan, perawat migran rumah tangga dari dulu tidak tercakup dalam UU Standar Ketenagakerjaan, sehingga seandainya hamil, mereka sering dipaksa mengakhiri kontrak kerja, namun beredarnya rumor bahwa PMA hamil berhak menikmati sejumlah insentif telah memicu pertentangan.
-
-==Hsiao Yi-tsai // Staf khusus Serve the People Association== Kami mengimbau semua orang Untuk menghentikan aksi pencemaran nama baik PMA Tolak kebencian dan pertentangan antar kelompok
-
-Federasi Nasional Serikat Pekerja Independen (NAFITU) menyatakan, perekonomian Taiwan terus bertumbuh, namun hasil capaian ini tak selalu dinikmati para pekerja. Upah median tertahan di kisaran NT$40.000 per bulan, sistem pensiun juga tidak mengalami perubahan selama lebih dari 20 tahun. Hal ini membuat generasi muda putus asa dan tak berani membayangkan masa depan mereka, sedangkan para pekerja paruh baya dan lansia khawatir dilengserkan dari posisinya, yang pada akhirnya memicu ketidakpuasan karena menganggap PMA mendapatkan perlakuan dan jaminan yang lebih optimal.
-
-==Shi Yi-hsiang // Peneliti senior Asosiasi HAM Taiwan (TAHR)== Hadapi anotasi diskriminatif semacam ini Kita jangan tinggal diam, karena kebungkaman adalah komplotan kejahatan
-
-Ormas menyerukan diakhirinya konfrontasi pada Hari Hak Asasi Manusia dan mendesak pemerintah, partai politik dan politisi untuk tidak mengobarkan kebencian kepada khalayak umum.
-
-> 原文出處：[Hari HAM Int’l, ormas kecam rumor fiktif yang berikan stigma negatif terhadap PMA ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839466)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## TMS larang warga duduk dan berbaring di seluruh stasiun kecuali area papan catur ｜ 公視新聞 PNN
-
-*2026-12-10 17:33*
-
-Stasiun Utama Taipei (TMS) adalah titik yang sering dijadikan lokasi berkumpul oleh para pekerja migran pada hari libur. Namun, pihak stasiun baru-baru ini memasang pengumuman yang melarang warga duduk dan berbaring di seluruh stasiun kecuali di area multifungsi, yakni kawasan dengan lantai kotak-kotak papan catur di tengah stasiun. Bagi yang melanggar, polisi perkeretaapian akan melakukan pengusiran; dan bagi yang tidak mematuhi setelah berulang kali diperingatkan dapat dikenai denda maksimal NT$7.500.
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304502%2Fconversions%2Fcover-cover_lg.webp&q=75)
-
-Polisi perkeretaapian berpatroli di aula Stasiun Utama Taipei (TMS). Saat menemui warga duduk atau berbaring di luar area “papan catur”, petugas akan mengusir melalui teguran lunak. Perusahaan Perkeretaapian Taiwan (TRC) baru-baru ini memasang pengumuman di aula stasiun, melarang warga untuk duduk, berbaring, atau meletakkan barang-barang pribadi seperti kursi di lantai di dalam stasiun kecuali area multifungsi yakni lantai kotak-kotak “papan catur”. Pelanggar dapat dikenai denda maksimal NT$7.500 berdasarkan UU Perkeretaapian.
-
-==Liu Shuang-huo//Wakil Presiden Perusahaan Perkeretaapian Taiwan (TRC)== Belakangan ada penumpang Yang membawa kursi dan meja sendiri ke sana Kami akan memberikan teguran
-
-Mengamati aula utama TMS, memang terlihat sejumlah warga menempatkan banyak barang pribadi di lantai. TRC menegaskan, kebijakan ini diberlakukan untuk menjaga kebersihan dan ketertiban lingkungan stasiun, serta memastikan kelancaran arus penumpang. Khusus area multifungsi, yakni lantai kotak-kotak “papan catur”, tetap boleh digunakan warga untuk duduk dan beristirahat sementara selama tidak disewakan untuk kegiatan komersial.
-
-==Penumpang== Saya harap pihak stasiun bisa menyediakan beberapa kursi sepantasnya Agar masyarakat bisa duduk dan beristirahat Misalnya untuk kaum lansia, mungkin akan lebih sesuai
-
-Kebijakan baru ini dinilai sebagai upaya menertibkan para tunawisma di sekitar TMS menjelang dimulainya renovasi pusat perbelanjaan di dalam stasiun, namun TRC mengklaim bahwa ia tidak ditargetkan pada kelompok masyarakat tertentu. Terkait penanganan tunawisma, TRC akan terus bekerja sama dengan Departemen Kesejahteraan Sosial Taipei. Jika menemukan individu yang membutuhkan bantuan, akan segera dilaporkan kepada pekerja sosial untuk ditindaklanjuti melalui kunjungan dan penempatan di fasilitas penampungan.
-
-> 原文出處：[TMS larang warga duduk dan berbaring di seluruh stasiun kecuali area papan catur ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839465)｜授權：版權屬公共電視文化事業基金會（公視）及公眾

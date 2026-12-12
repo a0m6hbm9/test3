@@ -1,10 +1,30 @@
-## 'Corpse skin' beauty treatment controversy undeserved, says dermatologist
+## Perth Bears CEO says sacking coach Mal Meninga never considered
+
+*2026-12-12 05:14｜Blake Kagi*
+
+Perth Bears chief executive Tony Rea has insisted the new NRL club never considered sacking coach Mal Meninga over his drink-driving charge, as it faces a slew of turmoil ahead of its first NRL campaign in March next year.
+
+> 原文出處：[Perth Bears CEO says sacking coach Mal Meninga never considered](https://www.abc.net.au/news/2026-12-12/perth-bears-ceo-says-sacking-coach-mal-meninga-never-considered/107492814)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Treaty body vows to celebrate every anniversary despite Jess Wilson plan
+
+*2026-12-12 04:21｜Melissa Brown*
+
+Thousands of people have attended a celebration in Melbourne to mark one year since Victoria signed a historic Treaty with its First Peoples, which is now under threat from the Coalition government.
+
+> 原文出處：[Treaty body vows to celebrate every anniversary despite Jess Wilson plan](https://www.abc.net.au/news/2026-12-12/victoria-treaty-anniversary-overshadowed-by-wilson-tear-up/107489196)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Korean 'corpse skin' beauty controversy ill-informed, dermatologist says
 
 *2026-12-12 04:02｜Raffa Athallah*
 
 A South Korean beauty product made from material derived from donated human skin sparks debate on social media in Indonesia.
 
-> 原文出處：['Corpse skin' beauty treatment controversy undeserved, says dermatologist](https://www.abc.net.au/news/2026-12-12/indonesia-investigates-skin-boosters-from-south-korea/107425988)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Korean 'corpse skin' beauty controversy ill-informed, dermatologist says](https://www.abc.net.au/news/2026-12-12/indonesia-investigates-skin-boosters-from-south-korea/107425988)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -225,23 +245,3 @@ Dean Winter is hoping he can "sleep better at night" after opposing a "blank che
 Hana Bath, 16, becomes the first Australian individual figure skater to win a grand prix final.
 
 > 原文出處：[Australian teen makes history with figure skating gold in China](https://www.abc.net.au/news/2026-12-12/australia-hana-bath-gold-figure-skating-isu-junior-grand-prix/107492286)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Eisenkot under pressure after forming coalition government
-
-*2026-12-11 21:09｜Matthew Doran*
-
-New Israeli Prime Minister Gadi Eisenkot has had a busy first day in the job but is already under pressure to deliver on election promises.
-
-> 原文出處：[Eisenkot under pressure after forming coalition government](https://www.abc.net.au/news/2026-12-12/gadi-eisenkot-first-day-as-prime-minister-israel/107492216)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Mother presumed murdered a year on from her disappearance
-
-*2026-12-11 20:44｜Eva Blandis*
-
-A year after Trisha Graf went missing, police are still searching for answers as to what happened to the mother-of-two, whose car was found perched on a dirt mound in outback South Australia.
-
-> 原文出處：[Mother presumed murdered a year on from her disappearance](https://www.abc.net.au/news/2026-12-12/trisha-graf-missing-for-one-year-presumed-murdered/107471338)｜授權：版權屬澳洲廣播公司（ABC）及公眾

@@ -26,7 +26,7 @@
 
 事發後，不少日本民眾到車站外悼念和獻花，當中也有中國留學生和在日華人。
 
-![Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0194%2Flive%2Fbb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp&q=75)
+![谷愛凌在人群裡。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F102b%2Flive%2F83c86530-f477-11f1-a84a-317f12e8f123.jpg.webp&q=75)
 
 在東京就讀語言學校的中國留學生小李是其中一位，他說看到新聞報導後他感到非常難過。「她跟我的年紀是一樣的，都是19歲。」小李告訴BBC中文。
 
@@ -142,7 +142,7 @@ UHoai Chhoa也有點擔心，之後會否再發生針對中國人的暴力事件
 
 他在BBC廣播電台第四台晨間新聞節目《今日》（Today, BBC Radio 4）中表示，他能夠利用這些漏洞存取資料，在某些情況下甚至能夠批准或拒絕簽證申請，而這類攻擊可能暴露出「對全球旅行更廣泛的影響」。
 
-![Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0194%2Flive%2Fbb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp&q=75)
+![谷愛凌在人群裡。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F102b%2Flive%2F83c86530-f477-11f1-a84a-317f12e8f123.jpg.webp&q=75)
 
 他補充說，這項研究歷時數月，而且「完全是手動進行，使用傳統工具和技術」。
 
@@ -288,7 +288,7 @@ BBC網絡安全記者喬·泰迪（Joe Tidy）
 
 特朗普未有說明兩人是在何時就梁傑財一事通話，美國白宮與中國政府也未就此次通話發佈新聞稿。
 
-![Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0194%2Flive%2Fbb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp&q=75)
+![谷愛凌在人群裡。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F102b%2Flive%2F83c86530-f477-11f1-a84a-317f12e8f123.jpg.webp&q=75)
 
 中國外交部發言人毛寧週五被問及特朗普所述通話時說：「中國政府高度重視維護海外中國公民安全及合法權益，希望美方為中國公民在美生活提供安全、友善的環境。」
 
@@ -364,8 +364,6 @@ BBC已向紐約市長辦公室查詢有關這次會面及據稱道歉一事的�
 
 人工智能代理能協助用戶「辦事」，但科技專家警告，免費的應用背後有代價，大量個資或會被科技公司利用。「你覺得Meta和Muse會做慈善嗎？大家要醒一醒，不要只顧著使用，你使用會貢獻很多資料。」
 
-![Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0194%2Flive%2Fbb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp&q=75)
-
 美國科技公司Meta近日於香港、台灣推出名為「Muse」的人工智能代理（AI agent），迅速登上兩地的蘋果App Store免費應用程式排行榜首位。
 
 有別於只會「問答」的聊天機器人，人工智能代理能協助用戶「辦事」，自動處理格價、訂票、電郵等生活事務。但科技專家警告，免費的應用背後有代價，大量個人資料或會被科技公司利用。
@@ -383,6 +381,8 @@ Muse是一款人工智能代理，根據官網簡介，用戶可為Muse設定目
 Muse今年9月在美國率先推出，隨後10月底在英國推出，歐盟27國在12月7日開放使用。
 
 台灣和香港在12月10日開放使用。而中國大陸、澳門仍未開放使用。
+
+![谷愛凌在人群裡。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F102b%2Flive%2F83c86530-f477-11f1-a84a-317f12e8f123.jpg.webp&q=75)
 
 香港資訊科技商會榮譽會長方保僑向BBC中文表示，人工智能代理可以理解為「一位能夠代辦事情的數碼助手」，它與一般聊天機械人不同，不只回答問題或提供建議，更能在取得用戶同意後理解目標、拆解步驟、調用不同工具，並代為完成任務。
 
@@ -1370,6 +1370,8 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 梁傑財遇害後，中國網民要求亞裔名人表態，谷愛凌、歐陽萬成等人陷入輿論風暴。事件亦引發外界對名人發聲責任、身分認同與群體代表性的討論。
 
+![谷愛凌在人群裡。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F102b%2Flive%2F83c86530-f477-11f1-a84a-317f12e8f123.jpg.webp&q=75)
+
 紐約華人梁傑財（Liang Jiecai）在地鐵遇害一事持續發酵，在中國社交媒體上，一場原本圍繞案件本身的討論，逐漸演變成對亞裔名人的輿論審判。
 
 過去一週，大批中國網民湧入冬奧金牌得主谷愛凌（Eileen Gu）、單口喜劇演員歐陽萬成（Jimmy O. Yang）、喜劇演員史蒂芬·何（Steven He O'Byrne，又稱何嘉）等在華語世界具有知名度的亞裔人物的社交平台，追問他們為何尚未公開發聲聲援死者。其中一些名人目前已經捐款。
@@ -1387,8 +1389,6 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 谷愛凌隨後向梁傑財家屬捐款11萬1111美元，同時發出一條貼文悼念梁傑財，並在文中表示「街頭暴力和文字暴力都是我們應該一起反抗的」。
 
 這條評論快速吸引使用簡體中文用戶的質詢。有人說，「你不是關心他，你只是被罵怕了」。谷愛凌則直接在評論區回覆這一條稱：「希望你也能進步」。
-
-![Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0194%2Flive%2Fbb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp&q=75)
 
 這條來自谷愛凌本人的回應迅速引發新一輪批評，不少網民認為，她將矛頭指向要求發聲的人，而非施暴者。
 
@@ -1424,13 +1424,13 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 
 ---
-## 中國「鐵飯碗」背後：BBC調查央國企招聘陷阱的幕後操盤人
+## 「上岸」：千萬中國畢業生求職記 BBC調查國企招聘騙局操盤人
 
 *2026-12-10 15:02*
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0psgp6d.jpg&q=75)
 
-中國「鐵飯碗」背後：BBC調查央國企招聘陷阱的幕後操盤人
+「上岸」：千萬中國畢業生求職記 揭開國企招聘騙局
 
 在中國，高等教育一直被視為通往穩定生活、「上岸」的敲門磚。然而，2026年高校畢業生人數創下歷史新高，達到1270萬，加上經濟增長放緩，中國城鎮青年失業率升至近19%。
 
@@ -1440,7 +1440,7 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 當一代中國年輕人按照社會的期望努力，卻無法擁有被許諾的未來，他們將何去何從？
 
-> 原文出處：[中國「鐵飯碗」背後：BBC調查央國企招聘陷阱的幕後操盤人](https://www.bbc.com/zhongwen/articles/c6pw4ezx82wwo/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC）及公眾
+> 原文出處：[「上岸」：千萬中國畢業生求職記 BBC調查國企招聘騙局操盤人](https://www.bbc.com/zhongwen/articles/c6pw4ezx82wwo/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC）及公眾
 
 
 ---

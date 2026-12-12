@@ -2,7 +2,19 @@
 
 *2026-12-12 11:13｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Faba6e52b8799fa47988037cd233d7d5e.jpg&q=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3ebc9de3be9d1be137597f448d99cd36.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5542e55c111b7f66ca2f8ff790a4c110.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F07b7d17f826259d57fbed9136090078e.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F461055dee6079a6dde4c5221c35e1ce6.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8cfdd0ce05f979c3095ba7a45a4d77cd.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fba71b94c8f2dc050a6b65822d7b05082.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fde1a4d31261fbf0bf16cb581fc939c9d.jpg&q=75)
 
 (澳門電台消息) 廣珠 (澳) 高鐵鶴洲至橫琴段開工儀式在横琴粤澳深合區舉行，行政長官岑浩輝、廣東省委書記黃坤明，省委副書記、省長孟凡利等人出席。
 
@@ -14,17 +26,39 @@
 
 
 ---
-## 氹仔精神科門診藥房下週一啟用
+## 國家金牌運動員走訪社區 感受澳門歷史文化
 
-*2026-12-12 10:57｜澳廣視 TDM（澳門廣播電視）*
+*2026-12-12 12:37｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F511b8226c19b11800237d95f42f20114.jpg&q=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcf17c6b21760352a4ff1221027d5d2ff.jpg&q=75)
 
-(澳門電台消息) 氹仔精神科門診藥房下週一 (14日) 啟用，居民在氹仔精神科完成診治後，可在藥房領取處方藥物，毋須跨區赴山頂醫院專科門診藥房取藥。
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb2785104fe80c0f78a0d5c8a53fec202.jpg&q=75)
 
-藥房設在氹仔天津街的精神科大樓地下。衛生局稱，會因應居民需要及藥房運作情況，持續優化藥事服務安排，提升醫療服務質素。 (黃翠婷 鄭家賜)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6566302a5d7780e6f60d1d451906babf.jpg&q=75)
 
-> 原文出處：[氹仔精神科門診藥房下週一啟用](https://www.tdm.com.mo/zh-hant/news/1271928)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3bc23f6f6b85abf64a506956a6172f1c.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8e442c722c8c59d9e0e2466f6b620d66.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7b62e5ee06f1581d26c2af821a9323fc.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc4828978e435177611ace7a0a3637b74.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fac440329effc3bde67625a4a8413c71a.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8ba3021d369c04788a496dd9b6754252.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Faa92a81c03297205bb79925f5a744704.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fef218b2541a35a6ee9e15f63008e9c7d.jpg&q=75)
+
+(澳門電台消息) 國家金牌運動員代表團繼續訪澳行程，上午先後參觀望德堂坊和《望廈條約》簽訂處，深入了解本澳歷史文化。
+
+在望德堂坊一帶，多名運動員先後簽名及留下手印，其中短跑名將蘇炳添壓軸登場，以雙腳留下“足跡”；他們又分別走訪區內多處建築，包括演藝學院音樂學校舊址，期間亦體驗製作蟲仔餅、觀賞書法作品，以及與本澳旅遊吉祥物“麥麥”合照。而在《望廈條約》簽訂處，運動員在教育及青年發展局局長龔志明、文化體育局代局長蔡健龍和學生等陪同下，聽取導賞員講解，期間與學生交流及自拍。
+
+濠江中學學生黃同學受訪時稱，今次與運動員一同參觀《望廈條約》簽訂處，透過運動員的佳績結合歷史，感受到國家發展和強大，形容非常自豪；鏡平學校學生呂同學稱，會學習運動員堅毅的信念，並將這份信念與更多同學分享，一同努力共創更美好的澳門；培正中學學生張同學就稱，透過活動體會到國家歷史文化與體育精神相結合，會學習運動員永不放棄的精神，為目標持續奮鬥。(譚偉浩 黃翠婷)
+
+> 原文出處：[國家金牌運動員走訪社區 感受澳門歷史文化](https://www.tdm.com.mo/zh-hant/news/1271958)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
 
 
 ---
@@ -43,6 +77,68 @@
 《澳門講場特派員》是由澳廣視中文電台新聞及資訊節目科製作的網上短視頻或圖文的節目。我們的特派員會跟進了解《澳門講場》聽眾反映的問題，採訪真情實況。歡迎大家透過澳廣視網站電台節目《澳門講場》網上重溫、澳廣視Facebook專頁、TDM 微信公眾號，以及訂閱TDM YouTube頻道收看短視頻節目。
 
 > 原文出處：[《澳門講場特派員》2026年12月7日](https://www.tdm.com.mo/zh-hant/news/1270134)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+
+
+---
+## 美參議院通過臨時撥款 避過停擺危機
+
+*2026-12-12 13:18｜澳廣視 TDM（澳門廣播電視）*
+
+美國參議院通過臨時撥款法案，令聯邦政府避過停擺。
+
+美國國會參議院當地周五深夜、即撥款期限屆滿前，以82票贊成、14票反對，通過臨時撥款法案。
+
+法案將為大部分政府機構提供資金直至明年3月19日；立法機構、軍事建設和退伍軍人事務的撥款將延續至明年9月底。
+
+有關法案早前已獲眾議院通過，預計將提交總統特朗普簽署生效。
+
+> 原文出處：[美參議院通過臨時撥款 避過停擺危機](https://www.tdm.com.mo/zh-hant/news/1271979)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+
+
+---
+## 庇道英文部3學生染流感樣疾病
+
+*2026-12-12 12:49｜澳廣視 TDM（澳門廣播電視）*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F91c7ad1c1f7dc2d0d7db698564ab30e9.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F02304f8a671e5850f07a0c44ab6f4228.jpg&q=75)
+
+(澳門電台消息) 庇道學校英文部 F1A班 3名學生群集性感染流感樣疾病，全部患者已就醫，病情較輕，未見重症或其他嚴重併發症。
+
+衛生局稱，患者週三 (9日)起出現發熱及咳嗽等上呼吸道症狀，有關場所已加強清潔消毒、患者隔離等感染控制措施。當局稱，本澳流感病毒近期轉趨活躍，呼籲居民加強防範，儘快接種流感疫苗。(郭錦冰 鄭家賜)
+
+> 原文出處：[庇道英文部3學生染流感樣疾病](https://www.tdm.com.mo/zh-hant/news/1271970)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+
+
+---
+## 新生代年終賽：蘭達盧斯擊敗仙拿晉四強
+
+*2026-12-12 12:48｜澳廣視 TDM（澳門廣播電視）*
+
+新生代網球年終總決賽，西班牙球手蘭達盧斯，直落三盤擊敗意大利的仙拿，小組賽三戰全勝晉級四強。
+
+賽事在意大利舉行，白衫頭號種籽的蘭達盧斯，面對東道主球手仙拿，雙方早段打得緊湊，首盤便要打入決勝局，仙拿賽前錄得兩連敗，確定無緣出線，但在主場球迷打氣下，表現相當落力，這球網前重扣得分，只是蘭達盧斯在關鍵時候，心態更加穩定，挽救三個局點，細分先贏11比9。
+
+這項賽事有八位球手角逐，都是二十歲或以下，分兩組進行單循環，小組頭兩名出線四強，採用五盤三勝制，每盤先贏四局為之勝出，目前世界排名71的蘭達盧斯，去年小組賽三戰全敗，今年強勢回歸，先後在邁阿密和羅馬大師賽打入八強，面臨五個破發點挽救到四個，最終蘭達盧斯再贏4比0和細分7比3，直落三盤勝出，成為賽會史上第二位不失一盤下晉級四強，將會與日本的坂本怜爭入決賽。
+
+至於同組藍衫美國的白蘭治對奧地利球手舒禾斯拿，勝出一方才能夠晉級，兩位左撇子球手對決，能夠笑到最後的是白蘭治，造出近九成一發得分率，加上舒禾斯拿有31個無壓力失誤，最終白蘭治盤數3比1勝出，晉級四強。
+
+> 原文出處：[新生代年終賽：蘭達盧斯擊敗仙拿晉四強](https://www.tdm.com.mo/zh-hant/news/1271964)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+
+
+---
+## 王毅:中方願與英方推動中英關係邁上更高台階
+
+*2026-12-12 12:47｜澳廣視 TDM（澳門廣播電視）*
+
+中共中央政治局委員、中央外辦主任王毅周五在北京與英國首相國家安全事務顧問鮑威爾會面。
+
+王毅表示，中方願同英方保持高層交往，增進政治互信，深化務實合作，加強人文交流，推動中英關係行穩致遠、邁上更高台階。又指中英都是安理會常任理事國，有必要從維護世界和平與穩定的共同責任出發，帶頭遵守聯合國憲章，踐行多邊主義，致力於和平解決爭端，推進世界多極化進程。
+
+鮑威爾表示，英方願同中方密切高層互訪，加強在服務貿易、人工智能、金融、氣候變化等領域合作。英方重視中國在國際地區事務中的重要作用，期待同中方保持密切戰略溝通。
+
+> 原文出處：[王毅:中方願與英方推動中英關係邁上更高台階](https://www.tdm.com.mo/zh-hant/news/1271961)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
 
 
 ---
@@ -113,6 +209,20 @@
 外電報道，多個州的失業救濟或付款系統上週五 (4日) 起開始遭受攻擊，相信攻擊有人工智能工具協助。有官員透露，至少 17個州受影響，部分已關閉網站，改用電話服務。另外，多個州的醫療保險交易所網站週五晚部分功能無法使用。美國總統特朗普下令對聯邦機構展開安全審查。美國勞工部表示，正展開刑事調查。 (歐婉姍 鄭家賜)
 
 > 原文出處：[美國馬里蘭州遭網攻進入緊急狀態](https://www.tdm.com.mo/zh-hant/news/1271931)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+
+
+---
+## 氹仔精神科門診藥房下週一啟用
+
+*2026-12-12 10:57｜澳廣視 TDM（澳門廣播電視）*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F511b8226c19b11800237d95f42f20114.jpg&q=75)
+
+(澳門電台消息) 氹仔精神科門診藥房下週一 (14日) 啟用，居民在氹仔精神科完成診治後，可在藥房領取處方藥物，毋須跨區赴山頂醫院專科門診藥房取藥。
+
+藥房設在氹仔天津街的精神科大樓地下。衛生局稱，會因應居民需要及藥房運作情況，持續優化藥事服務安排，提升醫療服務質素。 (黃翠婷 鄭家賜)
+
+> 原文出處：[氹仔精神科門診藥房下週一啟用](https://www.tdm.com.mo/zh-hant/news/1271928)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
 
 
 ---
@@ -1695,93 +1805,3 @@ B組方面，兩支以“學生軍”碰頭，粉紅衫的聖羅撒中面對夜�
 德業公司在上海證券交易所發公告稱，火災在旗下子公司的廠區與隔壁廠區交界處發生，具體原因仍在調查，損失情況以及對生產經營的影響有待核查評估。 (何嘉敏 鄭家賜)
 
 > 原文出處：[寧波廠區火災3死33人傷](https://www.tdm.com.mo/zh-hant/news/1271604)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
-
-
----
-## 美參院通過航空安全法案
-
-*2026-12-11 14:27｜澳廣視 TDM（澳門廣播電視）*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd04d8e9877db8ab6e784bb69439403ec.jpg&q=75)
-
-(澳門電台消息) 美國參議院以口頭表決方式，一致通過航空安全法案，要求飛機配備可顯示附近航空器的技術，眾議院最快下週審議。
-
-法案回應國家運輸安全委員會就去年 (2025年) 1月的航空事故提出的數十項建議。根據法案，較大型飛機的營運商須在 2031年底前，為機隊安裝廣播式自動監視系統，所有已使用發送功能位置的民用及軍用航空器，亦須具備接收信號的功能。軍方在例行訓練飛行及擁擠空域須使用有關系統，但敏感軍事任務除外。(歐婉姍 鄭家賜)
-
-> 原文出處：[美參院通過航空安全法案](https://www.tdm.com.mo/zh-hant/news/1271598)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
-
-
----
-## 歐霸般尼茅夫主場落敗終止5連勝
-
-*2026-12-11 14:01｜澳廣視 TDM（澳門廣播電視）*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9a94108d40d23e6229547ec1926ee6e9.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd7e72dabc297cdf944f3dd3e1c1f6b68.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F547c3d0d1c428e6c020337c83477214d.jpg&q=75)
-
-(澳門電台消息) 歐霸 (歐洲聯賽) 第六輪，英超般尼茅夫主場 2:3不敵捷克球隊柏辛域陀尼亞，終止 5連勝。另一支英超水晶宮作客波蘭的積基朗尼亞，逼和 2:2完場。
-
-世界乒乓球職業大聯盟 (WTT) 香港總決賽，國乒的孫穎莎和蒯曼躋身 8強。
-
-NBA常規賽，達拉斯獨行俠主場 34分大勝波特蘭拓荒者，贏 129:95，終止3連敗。(鄭家賜 歐婉姍)
-
-> 原文出處：[歐霸般尼茅夫主場落敗終止5連勝](https://www.tdm.com.mo/zh-hant/news/1271580)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
-
-
----
-## 立法會調研澳門機場橫琴前置貨站 料明年中投運
-
-*2026-12-11 13:48｜澳廣視 TDM（澳門廣播電視）*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F237b7da6f28f702c39433b36176a9160.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5eeb286262e1d92c009116e33b4bea1f.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fdcada6951a0887d5d5f0874879b88542.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe17e9a6637627ed6d61e9e2625a7130f.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F29f41e1a1d3093dcd98a8d95b40794a2.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F956e4ecb5b50d11c37f27907c2c9b697.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6a0b078905bc27bcd8a23b94acbee159.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff12da02012643fb5cbcb38bb65e88447.jpg&q=75)
-
-(澳門電台消息) 立法會土地及公共批給事務跟進委員會今日(11日)調研澳門國際機場橫琴前置貨站，在深合區執委會副主任符永革、澳門民航局局長潘華健及澳門海關副關長李煜輝等陪同下，考察前置貨站項目建設進展，並與深合區有關部門、澳門國際機場專營公司和廣東橫琴澳門國際機場物流有限公司等舉行座談，探討前置貨站“首單首飛”航空打板業務啟航後的運作經驗、配合澳門機場擴建工程推動業界發展、以及鼓勵澳企參與前置貨站項目等。
-
-委員會主席李靜儀受訪時表示，前置貨站的基建工程已完成 97%，預料將於今年(2026年)內完工，明年 1月驗收，之後將推動設施裝建等，整個前置貨站預計於明年中投入運作。她又指出，前置貨站目前仍處於先行先試階段，日均貨運量較少，明年將爭取擴大運量，讓澳琴合作進一步服務珠江西岸貨運物流發展。 (譚偉浩於橫琴報道)
-
-> 原文出處：[立法會調研澳門機場橫琴前置貨站 料明年中投運](https://www.tdm.com.mo/zh-hant/news/1271574)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
-
-
----
-## 西灣湖景馬路將建行人天橋 明年次季動工
-
-*2026-12-11 13:32｜澳廣視 TDM（澳門廣播電視）*
-
-西灣湖景大馬路將建設一條行人天橋，連接輕軌媽閣站天台花園和媽閣海濱區域，預計明年第二季動工。
-
-西灣湖景大馬路行人天橋建造工程公開開標，公共建設局收到20份標書。行人天橋橫跨西灣湖景大馬路，連接輕軌媽閣站天台花園和媽閣海濱區域，全長約35米，橋面通行寬度約3米，將設有兩個落腳點。
-
-公建局建築工程處處長許海岐：“其中一個落腳點位於西灣湖景大馬路海濱沿岸，落腳點會設有扶手梯和升降機，另一邊會直接連入媽閣輕軌站，也會建造雨篷，連線媽閣輕軌站現有的升降機和樓梯。主要影響可能是天橋吊裝，短暫封閉交通，通常都在晚上進行吊裝，對交通影響比較少。”
-
-工程最長施工期為320個工作天，預計明年第二季動工。
-
-> 原文出處：[西灣湖景馬路將建行人天橋 明年次季動工](https://www.tdm.com.mo/zh-hant/news/1271532)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
-
-
----
-## 國家出入境管理局代表團訪澳共研創新通關
-
-*2026-12-11 13:29｜澳廣視 TDM（澳門廣播電視）*
-
-為深化粵澳口岸科技協作，推動通關便利化與澳琴一體化發展，國家出入境管理局代表團訪澳，研討內地與澳門創新通關技術。
-
-國家出入境管理局信息科技司副司長曹昌豐率代表團來澳，開展為期三日的專項技術交流考察。在創新通關模式專題交流會上，與會代表回顧粵澳科技協作成果，由“合作查驗、一次放行”聯合一站式車道，到生物識別智能通關車道新技術測試等相繼落地，持續優化跨境通行體驗。各方達成共識，探討微感高效通關方案，緊密跟進澳門大學橫琴口岸附屬通道智能化建設。
-
-> 原文出處：[國家出入境管理局代表團訪澳共研創新通關](https://www.tdm.com.mo/zh-hant/news/1271565)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾

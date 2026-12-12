@@ -122,30 +122,6 @@
 
 
 ---
-## ART bakal beroperasi dengan pengawal keselamatan, mesra OKU - Abang Johari - TVS
-
-*2026-12-11 09:36*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-11T170912.248.jpg&q=75)
-
-SAMARAHAN, 11 Dis: Kemudahan Sistem Transit Aliran Autonomi (ART) yang sedang dibangunkan di Sarawak turut mengambil kira keperluan golongan orang kurang upaya (OKU) dan warga emas bagi memastikan akses pengangkutan awam lebih inklusif serta selamat.
-
-Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, kemudahan khas termasuk sistem tanjakan automatik (automatic ramp) akan disediakan bagi memudahkan pengguna OKU, khususnya pengguna kerusi roda, menaiki dan turun daripada kenderaan ART.
-
-Menurut beliau, aspek keselamatan penumpang turut diberikan perhatian menerusi penempatan pengawal keselamatan bagi memastikan kelancaran serta keselamatan penggunaan perkhidmatan berkenaan.
-
-“Macam OKU, memang kita akan bina ramp. Ramp ini akan keluar secara automatik untuk OKU masuk. Semua menggunakan teknologi automatik,” katanya.
-
-Beliau berkata demikian selepas mengadakan lawatan dan menyertai ujian percubaan ART dari Rembus ke Summer Mall, Samarahan, hari ini.
-
-Abang Johari berkata, penyediaan kemudahan berkenaan penting bagi memastikan sistem pengangkutan awam baharu itu dapat dimanfaatkan oleh semua lapisan masyarakat tanpa mengabaikan keperluan penumpang yang memerlukan bantuan khusus.
-
-Katanya, aspek keselamatan juga perlu diberi perhatian bagi memastikan pengguna ART mendapat perkhidmatan yang selesa dan terjamin.
-
-> 原文出處：[ART bakal beroperasi dengan pengawal keselamatan, mesra OKU - Abang Johari - TVS](https://www.tvsarawak.my/2026/12/11/art-bakal-beroperasi-dengan-pengawal-keselamatan-mesra-oku-abang-johari/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
 ## Ribuan masyarakat Cina hadiri ceramah penutup kempen Abang Johari malam ini - TVS
 
 *2026-12-11 14:50*
@@ -171,6 +147,58 @@ Ceramah Mega bersama SUPP di Saradise itu merupakan antara acara utama GPS pada 
 Kehadiran Abang Johari bersama komuniti Cina pada acara berkenaan turut memberi ruang kepada beliau menyampaikan mesej mengenai perpaduan, pendidikan dan hala tuju pembangunan Sarawak. -TVS
 
 > 原文出處：[Ribuan masyarakat Cina hadiri ceramah penutup kempen Abang Johari malam ini - TVS](https://www.tvsarawak.my/2026/12/11/ribuan-masyarakat-cina-hadiri-ceramah-penutup-kempen-abang-johari-malam-ini/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## ART bakal beroperasi dengan pengawal keselamatan, mesra OKU - Abang Johari - TVS
+
+*2026-12-11 09:36*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-11T170912.248.jpg&q=75)
+
+SAMARAHAN, 11 Dis: Kemudahan Sistem Transit Aliran Autonomi (ART) yang sedang dibangunkan di Sarawak turut mengambil kira keperluan golongan orang kurang upaya (OKU) dan warga emas bagi memastikan akses pengangkutan awam lebih inklusif serta selamat.
+
+Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, kemudahan khas termasuk sistem tanjakan automatik (automatic ramp) akan disediakan bagi memudahkan pengguna OKU, khususnya pengguna kerusi roda, menaiki dan turun daripada kenderaan ART.
+
+Menurut beliau, aspek keselamatan penumpang turut diberikan perhatian menerusi penempatan pengawal keselamatan bagi memastikan kelancaran serta keselamatan penggunaan perkhidmatan berkenaan.
+
+“Macam OKU, memang kita akan bina ramp. Ramp ini akan keluar secara automatik untuk OKU masuk. Semua menggunakan teknologi automatik,” katanya.
+
+Beliau berkata demikian selepas mengadakan lawatan dan menyertai ujian percubaan ART dari Rembus ke Summer Mall, Samarahan, hari ini.
+
+Abang Johari berkata, penyediaan kemudahan berkenaan penting bagi memastikan sistem pengangkutan awam baharu itu dapat dimanfaatkan oleh semua lapisan masyarakat tanpa mengabaikan keperluan penumpang yang memerlukan bantuan khusus.
+
+Katanya, aspek keselamatan juga perlu diberi perhatian bagi memastikan pengguna ART mendapat perkhidmatan yang selesa dan terjamin.
+
+> 原文出處：[ART bakal beroperasi dengan pengawal keselamatan, mesra OKU - Abang Johari - TVS](https://www.tvsarawak.my/2026/12/11/art-bakal-beroperasi-dengan-pengawal-keselamatan-mesra-oku-abang-johari/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## Kerajaan Sarawak sedia ambil alih bekas jalan balak di Limbang, Lawas - TVS
+
+*2026-12-11 12:36*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX1-AWANG-TENGAH-JALAN-BALAK-LIMBANG-20261211-YAZID.jpg&q=75)
+
+LIMBANG, 11 Dis: Kerajaan Sarawak bersedia mengambil alih bekas jalan balak di kawasan Limbang dan Lawas bagi meningkatkan kemudahan perhubungan serta akses penduduk, khususnya di kawasan luar bandar.
+
+Timbalan Premier Sarawak, Datuk Amar Awang Tengah Ali Hasan berkata, keputusan itu telah dibuat oleh Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg sebelum pembubaran Dewan Undangan Negeri (DUN) dan pelaksanaannya akan dilakukan secara berperingkat.
+
+“Semasa kita Konvensyen PBB di Miri, melibatkan semua kawasan utara, beliau mengulangi lagi bahawa kalau kita diberi mandat dalam pilihan raya ini, ini sudah diputuskan sebelum pembubaran DUN. Kerajaan Negeri sanggup untuk membiayai, meningkatkan jalan-jalan balak.
+
+“Dia sebut di kawasan Baram. Saya beritahu dia, kami di Limbang, di Lawas pun sama, kami juga memerlukan. Ya, masukkan Limbang dan Lawas,” katanya.
+
+Beliau berkata demikian ketika berucap pada Program Pemimpin Bersama Masyarakat di Long Napir, di sini hari ini.
+
+Menurut beliau, kepentingan jalan balak amat dirasai penduduk, khususnya ketika membawa masuk bahan binaan dan keperluan lain ke kawasan pedalaman.
+
+Jelasnya, pengalaman menggunakan laluan berkenaan bagi mengangkut simen serta bahan binaan untuk pembinaan rumah kampung membuktikan kepentingan infrastruktur jalan yang lebih baik kepada masyarakat.
+
+Beliau berkata, usaha menaik taraf kemudahan jalan itu merupakan antara komitmen kerajaan negeri sekiranya Gabungan Parti Sarawak (GPS) diberikan mandat untuk terus mentadbir Sarawak.
+
+Katanya, komitmen berkenaan selaras dengan aspirasi kerajaan negeri untuk memastikan pembangunan dan kesejahteraan dapat dinikmati semua lapisan masyarakat. – TVS
+
+> 原文出處：[Kerajaan Sarawak sedia ambil alih bekas jalan balak di Limbang, Lawas - TVS](https://www.tvsarawak.my/2026/12/11/kerajaan-sarawak-sedia-ambil-alih-bekas-jalan-balak-di-limbang-lawas/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
@@ -203,34 +231,6 @@ Abang Johari berkata, kerajaan negeri menganggarkan kos keseluruhan beberapa pro
 Beliau berkata, keupayaan menjana pendapatan sendiri juga membolehkan Sarawak melaksanakan projek pembangunan menggunakan sumber kewangan negeri tanpa mengenakan tol kepada pengguna. -TVS
 
 > 原文出處：[Abang Johari dedah rahsia Sarawak bina 22 jambatan - TVS](https://www.tvsarawak.my/2026/12/11/abang-johari-dedah-rahsia-sarawak-bina-22-jambatan/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-## Kerajaan Sarawak sedia ambil alih bekas jalan balak di Limbang, Lawas - TVS
-
-*2026-12-11 12:36*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX1-AWANG-TENGAH-JALAN-BALAK-LIMBANG-20261211-YAZID.jpg&q=75)
-
-LIMBANG, 11 Dis: Kerajaan Sarawak bersedia mengambil alih bekas jalan balak di kawasan Limbang dan Lawas bagi meningkatkan kemudahan perhubungan serta akses penduduk, khususnya di kawasan luar bandar.
-
-Timbalan Premier Sarawak, Datuk Amar Awang Tengah Ali Hasan berkata, keputusan itu telah dibuat oleh Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg sebelum pembubaran Dewan Undangan Negeri (DUN) dan pelaksanaannya akan dilakukan secara berperingkat.
-
-“Semasa kita Konvensyen PBB di Miri, melibatkan semua kawasan utara, beliau mengulangi lagi bahawa kalau kita diberi mandat dalam pilihan raya ini, ini sudah diputuskan sebelum pembubaran DUN. Kerajaan Negeri sanggup untuk membiayai, meningkatkan jalan-jalan balak.
-
-“Dia sebut di kawasan Baram. Saya beritahu dia, kami di Limbang, di Lawas pun sama, kami juga memerlukan. Ya, masukkan Limbang dan Lawas,” katanya.
-
-Beliau berkata demikian ketika berucap pada Program Pemimpin Bersama Masyarakat di Long Napir, di sini hari ini.
-
-Menurut beliau, kepentingan jalan balak amat dirasai penduduk, khususnya ketika membawa masuk bahan binaan dan keperluan lain ke kawasan pedalaman.
-
-Jelasnya, pengalaman menggunakan laluan berkenaan bagi mengangkut simen serta bahan binaan untuk pembinaan rumah kampung membuktikan kepentingan infrastruktur jalan yang lebih baik kepada masyarakat.
-
-Beliau berkata, usaha menaik taraf kemudahan jalan itu merupakan antara komitmen kerajaan negeri sekiranya Gabungan Parti Sarawak (GPS) diberikan mandat untuk terus mentadbir Sarawak.
-
-Katanya, komitmen berkenaan selaras dengan aspirasi kerajaan negeri untuk memastikan pembangunan dan kesejahteraan dapat dinikmati semua lapisan masyarakat. – TVS
-
-> 原文出處：[Kerajaan Sarawak sedia ambil alih bekas jalan balak di Limbang, Lawas - TVS](https://www.tvsarawak.my/2026/12/11/kerajaan-sarawak-sedia-ambil-alih-bekas-jalan-balak-di-limbang-lawas/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
