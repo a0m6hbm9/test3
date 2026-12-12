@@ -44,7 +44,7 @@
 
 蒙通社乌兰巴托12月11日电，12月4日至6日，ENJOY AI 2026全球总决赛暨横店影视AI科技嘉年华在中国浙江省横店举办，世界81个国家和地区的青少年选手通过人工智能与科技技能展开激烈角逐。代表蒙古国参加本届比赛的蒙古国第11普通教育学校的学生再创佳绩，超越以往成绩，在世界舞台上取得了历史性突破。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FEUVZhJkC0ir6BBz8N5saw%E5%A5%B9%E5%A5%B9%E5%A5%B9.png&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FLLlhT7Xwr4Wia2elo66uw932201609_1601485602025440_8266085832246035777_n.jpg&q=75)
 
 蒙古学生在ENJOY AI 2026全球总决赛中夺得金牌
 
@@ -102,7 +102,7 @@
 
 *2026-12-11 06:20*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FyD7AXU6I1a6M0LfLmOvvf348894-09122026-1796809537-492179272-933884086_1621133666446664_5020306083585665059_n1.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FWQE1k8GrlVGS5LiniP3PSimage-e3ec30c6-f15d-438f-8a19-69935a76e665.png&q=75)
 
 蒙通社乌兰巴托12月11日电， 截至11月，房价同比上涨6%，环比上涨0.8%。新房每平方米平均价格较上月上涨4万图格里克，达到487万图格里克。
 
@@ -170,7 +170,7 @@
 
 蒙通社乌兰巴托12月11日电，根据蒙古国总理第233号令，成立了负责巴彦660兆瓦电站项目投资谈判的工作组，由第一副总理扎·恩赫巴亚尔牵头开展工作。 12月9日，投资协议工作组首次会议在经济发展部举...
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FEUVZhJkC0ir6BBz8N5saw%E5%A5%B9%E5%A5%B9%E5%A5%B9.png&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FS4Zn0H9poWXvJlB2gaFqn1_0O7A4335.jpg&q=75)
 
 巴彦电站660兆瓦电厂投资协议谈判正式启动
 
@@ -194,7 +194,7 @@
 
 蒙通社乌兰巴托12月11日电，据塔斯社报道，俄罗斯联邦安全会议秘书长谢尔盖·绍伊古日前表示，发展对蒙关系是俄罗斯亚洲外交政策的优先方向，俄方愿意接受蒙古国提出的以优惠价格购买燃料的提议。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FEUVZhJkC0ir6BBz8N5saw%E5%A5%B9%E5%A5%B9%E5%A5%B9.png&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2Fag2ObJvEhMEsWlOyamfri%E9%A6%96%E5%8F%A4.png&q=75)
 
 绍伊古：俄方愿接受蒙古国以优惠价格购买燃料的提议
 
@@ -238,7 +238,7 @@
 
 *2026-12-10 09:38*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FyD7AXU6I1a6M0LfLmOvvf348894-09122026-1796809537-492179272-933884086_1621133666446664_5020306083585665059_n1.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FPsHrSzA5C6K0ievihY259media.jpg&q=75)
 
 蒙通社乌兰巴托12月10日电， 据国家统计总局消息， 蒙古国今年前11个月与169个国家开展贸易，外贸进出口总额达到323亿美元。其中，出口额为200亿美元，进口额为123亿美元，实现贸易顺差77亿美元。
 
@@ -260,7 +260,7 @@
 
 *2026-12-10 09:32*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FyD7AXU6I1a6M0LfLmOvvf348894-09122026-1796809537-492179272-933884086_1621133666446664_5020306083585665059_n1.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FhN6Q8XwdlsS4TIMSBuqOWUntitled.png&q=75)
 
 蒙通社乌兰巴托12月10日电， 在联合国水事会议期间，蒙古国总理尼·乌其日勒荣获全球水资源领域领导力奖。
 
@@ -280,7 +280,7 @@
 
 *2026-12-10 08:44*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FEUVZhJkC0ir6BBz8N5saw%E5%A5%B9%E5%A5%B9%E5%A5%B9.png&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2Fi3UNtSEbpKR60mYyT9l0iUntitled.png&q=75)
 
 蒙通社乌兰巴托12月10日电， 为了提高乌兰巴托市公共交通的覆盖率、运行速度和服务质量，缓解道路交通拥堵，乌兰巴托市计划从2027年起实施大容量公共交通项目——“智能有轨电车”和“Sky Shuttle”（云巴）交通系统。
 
@@ -302,7 +302,7 @@
 
 *2026-12-10 08:04*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FNLXduyJZdQRsE2Jl35JHzoman.png&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FLSjRb9yuadQv45z62id5H%E9%98%BB%E7%87%83%E7%AE%A1.png&q=75)
 
 蒙通社乌兰巴托12月10日电 ，据国家大呼拉尔对外合作办公室消息，正在阿拉伯联合酋长国阿布扎比出席2026年联合国水事会议的蒙古国国家大呼拉尔议员会见了Al Tayeb公司总经理曼祖尔·J.B.和LuLu Retail公司阿布扎比分区经理阿姆尔·穆罕默德·尼扎尔。
 
@@ -342,7 +342,7 @@
 
 *2026-12-10 04:09*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FaP1kgjr0r4j1Jg6lKsm2Omedia.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FWXEBtQUD9aNNqO2uZ1uSQmedia.jpg&q=75)
 
 蒙通社乌兰巴托12月10日电， 据自然环境与气候变化部消息，蒙古国将在联合国水事会议期间宣布加入“全民水与环境卫生全球伙伴关系”。
 
@@ -366,7 +366,7 @@
 
 *2026-12-09 07:20*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FaP1kgjr0r4j1Jg6lKsm2Omedia.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FWXEBtQUD9aNNqO2uZ1uSQmedia.jpg&q=75)
 
 蒙通社乌兰巴托12月9日电， 蒙古国首次实现了一年内接待100万名外国游客的目标。12月8日，蒙古国迎来了来自韩国的金苏众（音译），他成为蒙古国2026年度第100万名外国游客。
 
@@ -388,7 +388,7 @@
 
 *2026-12-01 12:12*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FaP1kgjr0r4j1Jg6lKsm2Omedia.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FWXEBtQUD9aNNqO2uZ1uSQmedia.jpg&q=75)
 
 蒙通社乌兰巴托12月1日电， 蒙古国科学院中国研究中心揭牌仪式今日在该科学院所属研究机构新综合大楼举行。
 
@@ -420,7 +420,7 @@
 
 *2026-11-30 03:47*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FaP1kgjr0r4j1Jg6lKsm2Omedia.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FWXEBtQUD9aNNqO2uZ1uSQmedia.jpg&q=75)
 
 蒙通社乌兰巴托11月30日电， 据成吉思汗国家博物馆消息，在“散落世界各地的蒙古文化遗产”项目框架下，蒙方对俄罗斯国立东方艺术博物馆收藏的蒙古艺术品进行了系统研究，并出版了《俄罗斯国立东方艺术博物馆藏蒙古艺术品》一书。
 
@@ -458,7 +458,7 @@
 
 *2026-12-05 06:21*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FaP1kgjr0r4j1Jg6lKsm2Omedia.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FWXEBtQUD9aNNqO2uZ1uSQmedia.jpg&q=75)
 
 蒙通社乌兰巴托12月5日电 ，为庆祝中国传统饮食文化列入联合国教科文组织人类非物质文化遗产代表作名录，12月5日，乌兰巴托中国文化中心与中国中央广播电视总台乌兰巴托记者站联合举办“中国味道”美食活动。
 

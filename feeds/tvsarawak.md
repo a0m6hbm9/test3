@@ -180,6 +180,28 @@ Beliau turut berbangga kerana pada usia semuda 18 tahun, beliau sudah berpeluang
 
 
 ---
+### 峇卡拉兰国小选票箱 乘直升机运抵计票中心 - TVS
+
+*2026-12-12 08:58*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2Fheli.sarawak.jpg-e1797062848634.jpeg&q=75)
+
+（老越12日讯）峇卡拉兰国民小学的选票箱，今天下午率先乘坐直升机，运抵老越室内体育馆的峇卡拉兰议席计票中心。
+
+选票箱由3名选举委员会工作人员及1名警员随行护送，于下午3时16分降落在体育馆足球场，这也是该选区首个抵达的票箱。
+
+据了解，另一架直升机也将负责运送来自弄瑟玛都国小的投票箱，预计于下午4时10分抵达。
+
+这两个投票中心是本届砂选举唯一采用空运方式运送选票的地点，其余19个投票中心则通过陆路运送。
+
+另一方面，来自马来西亚伊斯兰培训学院老越分院（ILIM）的投票箱，于下午3时44分抵达官方计票中心，成为第二个送抵的选票箱。
+
+峇卡拉兰议席本届共有1万4743名注册选民。截至下午3时53分，已有6306名选民完成投票，投票率为35.03%。
+
+> 原文出處：[峇卡拉兰国小选票箱 乘直升机运抵计票中心 - TVS](https://www.tvsarawak.my/2026/12/12/%e5%b3%87%e5%8d%a1%e6%8b%89%e5%85%b0%e5%9b%bd%e5%b0%8f%e9%80%89%e7%a5%a8%e7%ae%b1-%e4%b9%98%e7%9b%b4%e5%8d%87%e6%9c%ba%e8%bf%90%e6%8a%b5%e8%ae%a1%e7%a5%a8%e4%b8%ad%e5%bf%83/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
 ### 20 tahanan warga Indonesia dihantar pulang - TVS
 
 *2026-12-11 23:20*
@@ -204,58 +226,30 @@ Ia juga mencerminkan kerjasama antara agensi penguatkuasaan Malaysia dan Indones
 
 
 ---
-### Anggota Angkatan Pertahanan Awam antara pengundi muda di Senadin - TVS
+### Jarak bukan penghalang dua beradik pulang mengundi - TVS
 
-*2026-12-12 04:18*
+*2026-12-12 08:14｜更新：2026-12-12 08:16*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-24-1.png&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-6-4.png&q=75)
 
-MIRI, 12 Dis: Anggota Angkatan Pertahanan Awam Malaysia (APM) antara kumpulan pengundi muda yang menunaikan tanggungjawab mengundi sempena Pilihan Raya Umum Dewan Undangan Negeri (PRU DUN) Sarawak Ke-13 di Sekolah Menengah Kebangsaan (SMK) Merbau, hari ini.
+SRI AMAN, 12 Dis: Wajah seiras sehingga sering disangka kembar, dua beradik, Dayang Nur Ainina Abg Mohamad, 35, dan adiknya, Dayang Nur Fatima Abg Mohamad, 31, mencuri perhatian apabila hadir bersama menunaikan tanggungjawab sebagai pengundi pada Pilihan Raya Umum (PRU) Dewan Undangan Negeri (DUN) Sarawak ke-13.
 
-Bagi anggota MyASPA-Operasi APM, Azrul Atem, 24, pengalaman pertama menunaikan tanggungjawab sebagai pengundi pada pilihan raya kali ini disifatkan sebagai pengalaman yang cukup bermakna.
+Walaupun menetap dan bekerja di luar Sri Aman, kedua-duanya sanggup pulang ke kampung halaman bagi menunaikan hak sebagai pengundi serta memilih wakil rakyat yang bakal menentukan hala tuju pembangunan kawasan berkenaan.
 
-Beliau mengakui berasa sedikit berdebar, namun pada masa sama teruja kerana berpeluang mengambil bahagian dalam proses demokrasi dan memilih wakil rakyat.
+Bagi Dayang Nur Fatima yang bekerja di Kuala Lumpur, kepulangannya kali ini cukup bermakna apabila beliau baru tiba dari ibu negara pada malam sebelum hari pengundian.
 
-“Ini merupakan kali pertama saya mengundi sebagai penjawat awam. Saya berasa sedikit berdebar, tetapi dalam masa yang sama gembira kerana dapat menunaikan tanggungjawab sebagai pengundi pada hari ini,” katanya ketika ditemui TVS.
+Beliau berkata, ini merupakan kali kedua dirinya menunaikan tanggungjawab sebagai pengundi dan mengakui sedikit gementar menghadapi suasana pilihan raya kali ini.
 
-Sementara itu, anggota MyASPA-Pentadbiran (Unit Latihan) Angkatan Pertahanan Awam Daerah Miri, Che Aiman Faris Che Nadzari, 23, yang mengundi buat kali kedua berkata pengalaman pada pilihan raya terdahulu membantunya memahami dengan lebih baik proses pengundian.
+“Saya datang dari Kuala Lumpur. Saya bertugas di Kuala Lumpur dan baru sampai malam tadi. Saya pulang untuk menunaikan kewajipan PRN Sarawak kali ini.
 
-Menurutnya, berbanding pengalaman pertama, beliau kini lebih memahami proses politik serta kepentingan setiap undi dalam menentukan hala tuju negeri.
+“Ini adalah kali kedua saya mengundi. Saya rasa agak gementar. Saya harapkan yang terbaik untuk Sarawak,” katanya ketika ditemui TVS di pusat mengundi SK St Luke, hari ini.
 
-“Ini merupakan kali kedua saya mengundi. Pada pertama kali saya mengundi, mungkin kita baru pertama kali mengundi, jadi ada sedikit kekeliruan.
+Sementara itu, kakaknya, Dayang Nur Ainina yang bekerja di Kuching berkata, mereka berdua bertolak pulang ke Sri Aman bersama-sama pada malam sebelumnya bagi memastikan tidak terlepas peluang menunaikan tanggungjawab tersebut.
 
-“Kali ini saya sudah mula faham apa itu politik,” katanya.
+Menurutnya, antara perkara utama yang dipertimbangkan sebelum membuat pilihan ialah keupayaan dan kewibawaan calon untuk membawa pembangunan terbaik kepada Sri Aman.
 
-Dalam pada itu, Pembantu Pertahanan Awam KP1 APM, Azfar Alif Amat, 28, berkata beliau tetap meluangkan masa untuk mengundi meskipun perlu bertugas pada hari pengundian.
+“Persiapan sebelum mengundi ialah memilih pemimpin yang betul-betul berwibawa, siapa yang dapat mengangkat Sri Aman dengan sebaik-baiknya,” ujarnya.
 
-Menurutnya, sebagai penjawat awam, tanggungjawab mengundi perlu dilaksanakan bagi memastikan suara rakyat diwakili dalam menentukan kesejahteraan masyarakat.
+Selesai mengundi, kedua-duanya akan kembali ke tempat kerja masing-masing, dengan Dayang Nur Ainina menuju ke Kuching manakala adiknya kembali ke Kuala Lumpur.-TVS
 
-“Perasaan sangat gembira juga sebenarnya walaupun dalam keadaan bekerja, tetapi tanggungjawab kita sebagai seorang rakyat haruslah kita mengundi,” katanya.
-
-Untuk rekod, DUN Senadin merekodkan jumlah pengundi muda berusia 18 hingga 20 tahun tertinggi di Miri, iaitu seramai 6,119 orang.
-
-Daripada jumlah tersebut, seramai 698 pengundi muda dalam lingkungan usia berkenaan berdaftar di pusat mengundi SMK Merbau. – TVS
-
-> 原文出處：[Anggota Angkatan Pertahanan Awam antara pengundi muda di Senadin - TVS](https://www.tvsarawak.my/2026/12/12/anggota-angkatan-pertahanan-awam-antara-pengundi-muda-di-senadin/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-### 峇卡拉兰国小选票箱 乘直升机运抵计票中心 - TVS
-
-*2026-12-12 08:58*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2Fheli.sarawak.jpg-e1797062848634.jpeg&q=75)
-
-（老越12日讯）峇卡拉兰国民小学的选票箱，今天下午率先乘坐直升机，运抵老越室内体育馆的峇卡拉兰议席计票中心。
-
-选票箱由3名选举委员会工作人员及1名警员随行护送，于下午3时16分降落在体育馆足球场，这也是该选区首个抵达的票箱。
-
-据了解，另一架直升机也将负责运送来自弄瑟玛都国小的投票箱，预计于下午4时10分抵达。
-
-这两个投票中心是本届砂选举唯一采用空运方式运送选票的地点，其余19个投票中心则通过陆路运送。
-
-另一方面，来自马来西亚伊斯兰培训学院老越分院（ILIM）的投票箱，于下午3时44分抵达官方计票中心，成为第二个送抵的选票箱。
-
-峇卡拉兰议席本届共有1万4743名注册选民。截至下午3时53分，已有6306名选民完成投票，投票率为35.03%。
-
-> 原文出處：[峇卡拉兰国小选票箱 乘直升机运抵计票中心 - TVS](https://www.tvsarawak.my/2026/12/12/%e5%b3%87%e5%8d%a1%e6%8b%89%e5%85%b0%e5%9b%bd%e5%b0%8f%e9%80%89%e7%a5%a8%e7%ae%b1-%e4%b9%98%e7%9b%b4%e5%8d%87%e6%9c%ba%e8%bf%90%e6%8a%b5%e8%ae%a1%e7%a5%a8%e4%b8%ad%e5%bf%83/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[Jarak bukan penghalang dua beradik pulang mengundi - TVS](https://www.tvsarawak.my/2026/12/12/jarak-bukan-penghalang-dua-beradik-pulang-mengundi/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾

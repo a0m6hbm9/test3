@@ -1,3 +1,13 @@
+### 【特色蛋糕】清香豆腐芝士蛋糕
+
+*2026-12-13 07:00*
+
+清香豆腐芝士蛋糕將豆腐融入芝士蛋糕之中，結合芝士的香濃與豆腐的淡淡豆香，口感綿密細滑，味道清新。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[【特色蛋糕】清香豆腐芝士蛋糕](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/silky-tofu-cheesecake/zo7kyjwd8)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
 ### SBS廣東話新聞（2026 年 12 月 12 日）
 
 *2026-12-12 10:23*
@@ -985,13 +995,3 @@ Learn everyday English for asking about accessibility and access needs at an eve
 今集【澳洲專線】，達爾文通訊員伍妙嬋和鄺美玲為大家報道達爾文重推 myDarwin 消費券計劃，希望刺激年底消費。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[達爾文重推消費券計劃刺激消費](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/darwin-relaunches-mydarwin-voucher-scheme-to-boost-spending/p9f8ms7k1)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-### 【人物誌】科學與藝術息息相關？ 潘嘉浩教授筆下的細胞世界
-
-*2026-11-30 20:25*
-
-潘嘉浩教授 (Ivan Poon) 喜歡透過色彩繽紛的畫作，呈現自己對科學的熱愛，將顯微鏡下的世界與天馬行空的想像接軌，讓科學走進普羅大眾的日常生活。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[【人物誌】科學與藝術息息相關？ 潘嘉浩教授筆下的細胞世界](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/hic-scientist-ivan-poon-where-are-my-cells/es182h81b)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾

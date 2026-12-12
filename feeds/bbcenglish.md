@@ -1,3 +1,13 @@
+### Blast at Serbia explosives factory devastates town, killing 11 and injuring more than 1,700
+
+*2026-12-12 18:15*
+
+Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.
+
+> 原文出處：[Blast at Serbia explosives factory devastates town, killing 11 and injuring more than 1,700](https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ### 'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast
 
 *2026-12-12 17:03*
@@ -15,6 +25,16 @@ A massive blast at a Serbian explosives factory has killed 11 people and injured
 The prime minister released a list of 54 events and meetings involving figures from the club on Friday
 
 > 原文出處：[Chris Mason: Burnham's Manchester City dealings are about much more than football](https://www.bbc.co.uk/news/articles/c60rkd0dej45o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+### Lacey Turner forced to withdraw from Strictly after injury
+
+*2026-12-12 20:22*
+
+The EastEnders star and her professional dance partner Vito Coppola were due to appear in Saturday's semi-final show.
+
+> 原文出處：[Lacey Turner forced to withdraw from Strictly after injury](https://www.bbc.co.uk/news/articles/cm62p9gw82kyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -38,19 +58,19 @@ Bart De Wever quits after months of failed negotiations over the country's budge
 
 
 ---
-### Arrest made over Strictly Come Dancing lewd noises
+### Nick Robinson: Burnham's big plan for Britain has been a lifetime in the making
 
-*2026-12-12 16:45*
+*2026-12-12 15:14*
 
-Lancashire Police says a 38-year-old man, from Gravesend, Kent, has been arrested.
+Burnham's 10-year plan is due to be published next week - but will it be credible with pledges, dates and prices?
 
-> 原文出處：[Arrest made over Strictly Come Dancing lewd noises](https://www.bbc.co.uk/news/articles/cw33g0m0zmgeo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Nick Robinson: Burnham's big plan for Britain has been a lifetime in the making](https://www.bbc.co.uk/news/articles/cwvg2mgzy88yo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
 ### Serbia explosion survivors describe waking to screams and blasts rocking homes
 
-*2026-12-12 18:04*
+*2026-12-12 19:36*
 
 The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.
 
@@ -65,16 +85,6 @@ The country's Seismological Survey says it recorded more than 10 detonations wit
 Jessica Lancini, who was serving 30 years for the murder, has been on the run since Sunday.
 
 > 原文出處：[A psychiatrist who killed her husband escaped jail by impersonating her daughter. Then she vanished](https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-### Nick Robinson: Burnham's big plan for Britain has been a lifetime in the making
-
-*2026-12-12 15:14*
-
-Burnham's 10-year plan is due to be published next week - but will it be credible with pledges, dates and prices?
-
-> 原文出處：[Nick Robinson: Burnham's big plan for Britain has been a lifetime in the making](https://www.bbc.co.uk/news/articles/cwvg2mgzy88yo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -95,6 +105,16 @@ Join the BBC's Chloe Hayward as she finds out if she can hack the ageing process
 Bushell has spent 25 years as a sports present on BBC Breakfast and 37 years at the BBC and was a fan favourite Strictly Come Dancing competitor
 
 > 原文出處：[Sports presenter Mike Bushell leaving BBC after 37 years](https://www.bbc.co.uk/news/articles/c6e9k73r9243o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+### Arrest made over Strictly Come Dancing lewd noises
+
+*2026-12-12 16:45*
+
+Lancashire Police says a 38-year-old man, from Gravesend, Kent, has been arrested.
+
+> 原文出處：[Arrest made over Strictly Come Dancing lewd noises](https://www.bbc.co.uk/news/articles/cw33g0m0zmgeo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -125,16 +145,6 @@ Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,
 The baby's father says doctors thought his son had flu and a heat rash and sent him home.
 
 > 原文出處：[Parents want answers over death of baby sent home from hospital twice](https://www.bbc.co.uk/news/articles/c81dvyl5w21qo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-### UK set for exceptionally mild week as temperatures could soar to 17C
-
-*2026-12-12 01:03*
-
-After the recent cold snap, temperatures are expected to rise over the weekend with some exceptionally mild weather early next week, as Simon King explains.
-
-> 原文出處：[UK set for exceptionally mild week as temperatures could soar to 17C](https://www.bbc.co.uk/weather/articles/c8g46w9rrr04o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -228,6 +238,26 @@ Happy homemaker or modern-day submission? Poppy Jay steps inside the world of tr
 
 
 ---
+### Rogers and Palmer shine against former club - Man City v Chelsea player ratings
+
+*2026-12-12 19:34*
+
+How Manchester City and Chelsea players rated in their thrilling 3-3 Premier League match.
+
+> 原文出處：[Rogers and Palmer shine against former club - Man City v Chelsea player ratings](https://www.bbc.co.uk/sport/football/articles/cme394w56vr9o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+### Liverpool's goalscoring problems prove costly for Iraola
+
+*2026-12-12 19:03*
+
+Liverpool failed to score at Anfield for the fourth time in the Premier League this season in the draw with Leeds. Do they have a goal problem?
+
+> 原文出處：[Liverpool's goalscoring problems prove costly for Iraola](https://www.bbc.co.uk/sport/football/articles/cx5y102nv08ro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ### Drayton enjoys dream debut after ditching golf for darts
 
 *2026-12-12 17:32*
@@ -238,20 +268,20 @@ Scratch golfer Jack Drayton makes dream debut at the World Darts Championship wi
 
 
 ---
-### Fury and Joshua - the end of an era, but not the farewell boxing wanted
+### Lewis-Potter catches the eye in front of Tuchel
 
-*2026-12-12 06:21*
+*2026-12-12 19:54*
 
-Anthony Joshua and Tyson Fury brought the curtain down on a golden era of British heavyweight boxing but it was not the farewell boxing wanted, writes Kal Sajad.
+Brentford defender Keane Lewis-Potter caps an eye-catching display against Fulham with a goal in front of England boss Thomas Tuchel.
 
-> 原文出處：[Fury and Joshua - the end of an era, but not the farewell boxing wanted](https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Lewis-Potter catches the eye in front of Tuchel](https://www.bbc.co.uk/sport/football/articles/c3qj5x9r1w2yo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-### 'That hurts a lot' - emotional Joshua reflects on beating Fury
+### Superb Sale stun Leinster in Champions Cup thriller
 
-*2026-12-12 09:12*
+*2026-12-12 19:25*
 
-Anthony Joshua reflects on beating Tyson Fury, paying tribute to the friends he lost in a car crash and saying that he's not ready to retire.
+Sale Sharks produce a superb performance to stun Leinster and hand the Irish province a rare Champions Cup pool stage loss in a thrilling pool one contest in Dublin.
 
-> 原文出處：['That hurts a lot' - emotional Joshua reflects on beating Fury](https://www.bbc.co.uk/sport/boxing/videos/ck0jxl914w7go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Superb Sale stun Leinster in Champions Cup thriller](https://www.bbc.co.uk/sport/rugby-union/articles/cr9304v4vqzjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾

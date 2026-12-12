@@ -1,3 +1,63 @@
+### Big Bash season launches in India as Scorchers down Renegades
+
+*2026-12-12 20:32*
+
+The BBL season opens in India, as the Scorchers overcome a shaky start to down the Renegades.
+
+> 原文出處：[Big Bash season launches in India as Scorchers down Renegades](https://www.abc.net.au/news/2026-12-13/bbl-season-starts-in-india-with-scorchers-beating-renegades/107493784)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+### Serbia mourns after 11 people die in explosives factory blasts
+
+*2026-12-12 20:26*
+
+Serbia has declared three days of mourning after a series of blasts at an explosives plant killed 11 people and injured 1,700 more.
+
+> 原文出處：[Serbia mourns after 11 people die in explosives factory blasts](https://www.abc.net.au/news/2026-12-13/serbia-mourns-explosives-factory-blasts-11-dead/107493680)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+### Gun owners hope new Victorian government will reduce licence wait-times
+
+*2026-12-12 20:14｜Coco Veldkamp*
+
+It takes on average more than four months to process a new firearm licence application in Victoria, on top of a mandatory 28-day waiting period that applies to new applications.
+
+> 原文出處：[Gun owners hope new Victorian government will reduce licence wait-times](https://www.abc.net.au/news/2026-12-13/gun-owners-hope-liberals-bring-down-licensing-wait-times/107479958)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+### Aussie athletics prodigy sets 2027 target ahead of LA Olympics
+
+*2026-12-12 20:05｜Luke Pentony*
+
+The Olympics may loom on the horizon, but Cameron Myers has unfinished business to take care of before turning his attention to the 2028 Games in Los Angeles.
+
+> 原文出處：[Aussie athletics prodigy sets 2027 target ahead of LA Olympics](https://www.abc.net.au/news/2026-12-13/athletics-cameron-myers-2027-world-championships-australia/107492930)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+### Brother of Bondi victim Matilda reflects on 'extremely difficult' year
+
+*2026-12-12 19:20｜Gavin Coote*
+
+Vadym Dellidis says he still struggles to comprehend the tragedy of losing his 10-year-old sister Matilda in the Bondi terror attack.
+
+> 原文出處：[Brother of Bondi victim Matilda reflects on 'extremely difficult' year](https://www.abc.net.au/news/2026-12-13/bondi-victim-matilda-bee-brother-vadym-dellidis-speaks/107487908)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+### Potoroo 'locally extinct' after Grampians fires but wallabies saved
+
+*2026-12-12 19:09｜Melissa Brown*
+
+There has been no sign of the vulnerable long-nosed potoroo in the Grampians (Gariwerd) National Park for more than a year.
+
+> 原文出處：[Potoroo 'locally extinct' after Grampians fires but wallabies saved](https://www.abc.net.au/news/2026-12-13/gariwerd-potoroos-extinct-after-fires-but-rock-wallabies-saved/107333634)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ### Malaysian 'vigilante content' creators join anti-Rohingya social media pile-on
 
 *2026-12-12 18:55｜Will Jackson*
@@ -8,13 +68,13 @@ Amid growing resentment and hostility towards Malaysia's refugee population, "vi
 
 
 ---
-### Hefty fines, CEOs accountable in tough data protection laws overseas
+### Could Australia learn from Korea's approach to commercial data breaches?
 
 *2026-12-12 18:53｜Doug Dingwall and Libby Hogan*
 
 Australia can learn from measures other countries are taking against weak data protection as it looks to strengthen its cybersecurity, analysts say.
 
-> 原文出處：[Hefty fines, CEOs accountable in tough data protection laws overseas](https://www.abc.net.au/news/2026-12-13/data-security-around-the-world-cyber-attacks/107480056)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Could Australia learn from Korea's approach to commercial data breaches?](https://www.abc.net.au/news/2026-12-13/data-security-around-the-world-cyber-attacks/107480056)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -38,16 +98,6 @@ The flood of hacks sweeping across Australia and the rest of the world is being 
 
 
 ---
-### This award-winning Kiwi film gets the messiness of teenage love
-
-*2026-12-12 18:30｜Stephen A Russell*
-
-Kristen Stewart is a big fan of Big Girls Don't Cry, Paloma Schneideman's award-winning debut feature, and so will millennials.
-
-> 原文出處：[This award-winning Kiwi film gets the messiness of teenage love](https://www.abc.net.au/news/2026-12-13/big-girls-dont-cry-film/107488234)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
 ### Twenty years later, we check in on the Choir of Hard Knocks
 
 *2026-12-12 18:30｜Anastasia Safioleas*
@@ -68,6 +118,16 @@ Our last Wordage quiz of the year takes you from the beach to the barbecue to so
 
 
 ---
+### Emerging sexuality muddies the waters in this emotionally rich movie
+
+*2026-12-12 18:30｜Stephen A Russell*
+
+Kristen Stewart is a big fan of Big Girls Don't Cry, Paloma Schneideman's award-winning debut feature, and so will millennials.
+
+> 原文出處：[Emerging sexuality muddies the waters in this emotionally rich movie](https://www.abc.net.au/news/2026-12-13/big-girls-dont-cry-film/107488234)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ### AOC picks the Senate over the White House. What now for Democrats?
 
 *2026-12-12 18:00｜Lauren Day*
@@ -75,16 +135,6 @@ Our last Wordage quiz of the year takes you from the beach to the barbecue to so
 The announcement that Alexandria Ocasio-Cortez will run for the Senate has blown the competition for Democratic presidential candidate wide open. So who will lead the party into 2028?
 
 > 原文出處：[AOC picks the Senate over the White House. What now for Democrats?](https://www.abc.net.au/news/2026-12-13/aoc-senate-what-now-for-democrats/107484262)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-### A boy was left to die. His family is fighting a loophole for hit-and-run drivers
-
-*2026-12-12 18:00*
-
-When 14-year-old Bryson was killed in a hit and run the driver waited six hours to hand himself in. The boy's family believe the law gives drivers an incentive to flee. Now they are fighting for change.
-
-> 原文出處：[A boy was left to die. His family is fighting a loophole for hit-and-run drivers](https://www.abc.net.au/news/2026-12-13/hit-and-run-car-accident-alcohol-drugs-law/107475990)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -98,6 +148,16 @@ Data from the first year of Australia’s landmark youth social media ban is not
 
 
 ---
+### Fiji exports 'Earth's finest water' as almost 100 communities run dry
+
+*2026-12-12 18:00｜Nick Sas, Lice Movono, and Romy Stephens*
+
+Boutique brand Fiji Water has come under criticism for exporting hundreds of millions of litres of water as Fiji suffers through an El Niño-induced drought — a system that climate scientists say is "extraordinary".
+
+> 原文出處：[Fiji exports 'Earth's finest water' as almost 100 communities run dry](https://www.abc.net.au/news/2026-12-13/pacific-el-nino-drought-fiji-water/107456062)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ### The mystery couple at the centre of Nvidia's spy scandal
 
 *2026-12-12 18:00｜Lucia Stein and Phoebe Hosier*
@@ -108,13 +168,13 @@ From a modest upbringing in a rural town, Alice Huang rose quickly to the top of
 
 
 ---
-### Fiji exports 'Earth's finest water' as almost 100 communities run dry
+### Family fights hit-and-run loophole after boy left to die
 
-*2026-12-12 18:00｜Nick Sas, Lice Movono, and Romy Stephens*
+*2026-12-12 18:00*
 
-Boutique brand Fiji Water has come under criticism for exporting hundreds of millions of litres of water as Fiji suffers through an El Niño-induced drought — a system that climate scientists say is "extraordinary".
+When 14-year-old Bryson was killed in a hit and run the driver waited six hours to hand himself in. The boy's family believe the law gives drivers an incentive to flee. Now they are fighting for change.
 
-> 原文出處：[Fiji exports 'Earth's finest water' as almost 100 communities run dry](https://www.abc.net.au/news/2026-12-13/pacific-el-nino-drought-fiji-water/107456062)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Family fights hit-and-run loophole after boy left to die](https://www.abc.net.au/news/2026-12-13/hit-and-run-car-accident-alcohol-drugs-law/107475990)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -185,63 +245,3 @@ Fires were reported at two separate wrecking yards in Adelaide's northern suburb
 CBA says the issue that blocked some customers from accessing their online banking has been resolved and was a technical issue — not a cyber incident.
 
 > 原文出處：[Commonwealth Bank says issue with app, internet banking is 'resolved'](https://www.abc.net.au/news/2026-12-12/commonwealth-bank-online-banking-issues/107493094)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-### 'Personal data not compromised' in Tasmanian government cyber attack
-
-*2026-12-12 07:29｜Josh Duggan*
-
-The Tasmanian government has been affected by a cybersecurity hack, but says no personal data has been compromised.
-
-> 原文出處：['Personal data not compromised' in Tasmanian government cyber attack](https://www.abc.net.au/news/2026-12-12/tasmanian-government-cyber-attack/107493074)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-### Mass casualties feared as huge blast rips through Serbian explosives factory
-
-*2026-12-12 07:25｜Rex Siu*
-
-At least 11 people have been killed and 1,600 injured after a blast ripped through an explosives factory in Serbia, prompting evacuations and fears of a mass casualty event.
-
-> 原文出處：[Mass casualties feared as huge blast rips through Serbian explosives factory](https://www.abc.net.au/news/2026-12-12/serbia-belgrade-explosives-factory-huge-blast/107493070)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-### Woolworths hit by supply shortages as reward points return, pork deliveries slashed
-
-*2026-12-12 07:09｜Andrew Thorpe*
-
-Customers looking for some types of groceries are faced with empty shelves, with stores across Victoria, Queensland, South Australia and the Northern Territory particularly affected.
-
-> 原文出處：[Woolworths hit by supply shortages as reward points return, pork deliveries slashed](https://www.abc.net.au/news/2026-12-12/woolworths-hack-impacts-supply-everyday-rewards-points-back/107492774)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-### Parkland trees gone but protesters vow to continue fight
-
-*2026-12-12 06:41｜Matthew Ward Agius*
-
-Nearly 300 trees marked for removal have now been taken out by contractors in Adelaide's east parklands ahead of new asphalt being placed for 2027's MotoGP debut in the city.
-
-> 原文出處：[Parkland trees gone but protesters vow to continue fight](https://www.abc.net.au/news/2026-12-12/sa-parklands-trees-cut-amid-protest-traders-challenges/107492658)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-### Victims, witnesses confidential information accessed in Qld cyber incident
-
-*2026-12-12 06:20｜Liana Walker*
-
-At least 12 individuals who were victims or witnesses of crime have had confidential information accessed during a data breach at Queensland's Department of Justice.
-
-> 原文出處：[Victims, witnesses confidential information accessed in Qld cyber incident](https://www.abc.net.au/news/2026-12-12/victims-witnesses-information-accessed-justice-dept-scam/107492478)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-### Lifeguard panicked when young boy drowned at local pool
-
-*2026-12-12 06:05｜Jackson Byrne*
-
-A coronial inquest hears life-saving equipment was not operational when a young boy drowned at a Riverland pool.
-
-> 原文出處：[Lifeguard panicked when young boy drowned at local pool](https://www.abc.net.au/news/2026-12-12/coronial-inquest-into-riverland-nine-year-old-drowning-cyrus/107484810)｜授權：版權屬澳洲廣播公司（ABC）及公眾
