@@ -108,6 +108,16 @@ UK sales platform Gumtree also reported a "cyber-security incident" affecting pr
 
 
 ---
+## This killer psychiatrist escaped prison by impersonating her daughter. Then she vanished
+
+*2026-12-12 00:32*
+
+Jessica Lancini, who was serving 30 years for murdering her husband, has been on the run since Sunday.
+
+> 原文出處：[This killer psychiatrist escaped prison by impersonating her daughter. Then she vanished](https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie
 
 *2026-12-11 14:55*
@@ -125,16 +135,6 @@ The song's lyrics sparked fevered speculation, but McLean did reveal their secre
 After decades in politics, the mantra "we don't resign, we fight" still defines his zeitgeist, writes BBC's chief international correspondent.
 
 > 原文出處：[Lyse Doucet: Ousted and in opposition, Netanyahu is already plotting his comeback](https://www.bbc.co.uk/news/articles/cxr5gjy349nmo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Worst A&Es for corridor care revealed - is your local hospital one of them?
-
-*2026-12-11 01:04*
-
-Half of the corridor cases last month were seen at just 26 of the 120 hospital trusts in England.
-
-> 原文出處：[Worst A&Es for corridor care revealed - is your local hospital one of them?](https://www.bbc.co.uk/news/articles/c8dx1ppy9e0zo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

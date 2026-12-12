@@ -148,55 +148,31 @@
 
 
 ---
-## 勿因种族宗教差异针锋相对 · 阿米尔吁全民反贪杜绝浪费
+## 扩查斯里曼丹金店投资骗局 · 内长：不排除业务涉毒活动
 
-*2026-12-11 18:21｜BERNAMA*
+*2026-12-11 17:54｜BERNAMA*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F27c5a0c86b4c988903972e73fb9a67456b1bcea75f088&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5f33e97bd9e9682b4d812248de72d93d6aaf576562c90&q=75)
 
-（吉隆坡11日马新社讯）第二财长拿督斯里阿米尔韩沙在卸任之际呼吁国人凝聚力量打击贪污、杜绝浪费、跨越种族与宗教分歧，以及共同担起守护国家未来的重任。
+（乔治市11日马新社讯）涉嫌非法黄金投资骗局而受到调查的斯里曼丹金店（Kedai Emas Sri Semantan）私人有限公司，警方不排除其业务也涉及毒品相关活动的可能，当局仍在展开进一步调查。
 
-他说，社会团结是马来西亚成功的关键，我国在追求发展与进步的同时，也必须团结一致，进而在国际舞台上争取一席之地。
+内政部长拿督斯里赛夫丁指出，警方的调查不仅聚焦该连锁金店的投资计划业务，也涵盖幕后活动，以全面掌握该公司的商业运作。
 
-他在卸任感言中说：“在卸下职务之际，我希望大马同胞能够重新审视我们共同努力的方向，切勿针锋相对，也别纠结于彼此姓名或信仰的不同。
+“关于警方针对斯里曼丹金店展开的行动，全国警察总长丹斯里莫哈末卡立已向我汇报行动成果，警方将聚焦调查方向。
 
-“将它（力量）用来反贪、制止浪费，对抗那些让我们彼此猜忌、难以携手向前的煽动言论。有人试图让我们相信这些分歧能把我们分开，但我们团结起来的力量远比这些分歧强大。”
+“根据目前掌握的初步调查结果，我们不排除它与毒品活动有关的可能性，虽然还未获得确证，但我们从未排除这种可能性，因此，调查将揭开所有这些行为。”
 
-现年59岁的阿米尔韩沙的部长及上议员任期今日届满，他选择不续任。
+他出席植物园州议员李文兴主办的“希望之光关爱活动”后，对记者这么说。
 
-他指出，我国贫富差距的分界线从来都不在种族或宗教，而是在各族群中，有人能获得机会，有人却没有。
+赛夫丁指出，该金店数名分行经理已被逮捕，警方手中仍有一份其他协助调查的人员名单，包括身在国内和国外的人士。
 
-他强调，昌明经济框架是面向全体大马人，并非为单一族群而设，其中的各项举措旨在改善人民生活，让不同背景的人民均能受惠。
+他说，警方将核查所有资料，并深入审视各相关层面，以确保调查涵盖该商业网络所涉及的全部活动。
 
-“基尼系数改善了。没有哪个群体是靠牺牲另一个群体的利益而获益的。我们选择提高基本生活水平，让所有人都能随之受益。”
+早前警方针对该金店的黄金投资计划展开调查，逮捕12人，并冻结34个银行账户，涉及金额逾318万令吉。
 
-基尼系数是衡量分配不均程度的指标，数值介于0至1，0代表完全平等，1代表极度不平等，通常用于评估人口收入或财富分配的差距。
+警方迄今已接获9宗投报，至于涉及的投资者总人数仍在确认中。
 
-回顾3年任期，阿米尔韩沙说，我国取得的经济成绩，实属是人民、公务员、官联投资公司、官联公司及私人领域共同努力的成果。
-
-他说，我国投资额连续3年创新高，2025年达4311亿令吉，创造24万4902个新就业机会，而我国的基尼系数也降至0.39，创下50年来的最佳水平。
-
-不过，他强调，衡量经济增长的意义，除了看数字，更要看它如何改善大马老百姓的生活。
-
-阿米尔韩沙也以官联公司激活与改革计划（GEAR-uP）为荣，除了数字上的成绩，更令他自豪的是，这项计划让各机构携手为共同的国家目标尽一份力。
-
-“这项工作还没完成，也永远没有完成的一天。治理本就如此：我们接过责任，尽力把工作做好，再把比接手时更好的面貌传承下去。
-
-“这就是共同担起重托的精神。谢谢大家相信这个愿景，也谢谢大家一路携手努力。我们要记得，大马不是大国。要在国际舞台上占有一席之地，我们始终得靠自己争取。与其各自努力，我们更应该并肩奋斗。”
-
-阿米尔韩沙也呼吁维护各项制度保障，包括2023年公共财政与财政责任法令、2026年政府采购法令、2026年国家信托基金法令，以及即将提呈的国有企业法案。
-
-他说，这些立法措施是对子孙后代作出的承诺，要守护好应当留给他们的一切。
-
-“我们绝不能为了满足自身的需要，而牺牲孩子的未来。”
-
-他指出，治理是一代接一代的责任，每一代人都受托尽力履责，以将更好的面貌交给下一代。
-
-“我上任时的身份是技术官僚，并非政治人物，卸任时也一样。现在是时候回到企业界了。我已完成上任时要做的事，接下来的工作需要新的想法和活力来推动。”
-
-阿米尔韩沙说，他将先休息一阵子，多陪伴家人，弥补过去错过的相处时光，再寻找下一个能让他回馈国家的岗位。
-
-> 原文出處：[勿因种族宗教差异针锋相对 · 阿米尔吁全民反贪杜绝浪费](https://bernama.com/man/news.php?id=2646891)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
+> 原文出處：[扩查斯里曼丹金店投资骗局 · 内长：不排除业务涉毒活动](https://bernama.com/man/news.php?id=2646871)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
 
 ---
@@ -236,65 +212,7 @@ Space42 与 Viasat 携手成立 Equatys
 ---
 ## 促执法机构向罪犯毒贩宣战 · 安华疾呼努力挽回国家形象
 
-*2026-12-11 16:37｜BERNAMA*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ffa322295cc8144ee15086c2d5ec2a5956b1bb47bb1dcb&q=75)
-
-（吉隆坡11日马新社讯）首相拿督斯里安华今日号召所有执法机构，向危害国家的罪犯、盗匪和毒贩全面宣战，并敦促加强执法力度，努力挽回国家因过去连串纰漏和走私案而受损的形象。
-
-“我要向各执法机构、警方、肃毒部门、负责反洗黑钱、反恐怖主义融资及非法活动收益法令（AMLA）执法的单位、反贪污委员会，以及在发生这么多宗纰漏和走私事件后，致力于挽回国家形象的所有机关喊话，我要求大家不要止步于现状。
-
-“让我们向这些危害国家的罪犯、盗匪和毒贩全面宣战。”
-
-他为苏丹阿都沙末占美清真寺展览馆主持重开仪式后，对记者这么说。
-
-较早前，安华在此进行周五聚礼，并抽空参观该清真寺的展览馆。
-
-首相也向所有不遗余力打击不法活动的执法机关表达谢意。
-
-此外，询及有关成立皇家调查委员会，调查空军设施遭利用运毒案的建议，安华表明已收到这项建议，不过，他仅简短提醒各相关人士，继续尽力履行各自的职责。
-
-苏丹阿都沙末占美清真寺展览馆重新开放，是“占美清真寺故事”（Kisah MJSAS）倡议之一，内容包括设有8个站点的文化遗产导览路线，以及为访客提供全新的文化服饰系列展览。
-
-该展馆将从明日起免费对外开放，开放时间为每周六至周四，上午10时至中午12时30分，以及下午2时30分至4时两个时段。
-
-> 原文出處：[促执法机构向罪犯毒贩宣战 · 安华疾呼努力挽回国家形象](https://bernama.com/man/news.php?id=2646819)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
-
-
----
-## 空军基地运毒案：内长指主谋料下周押返大马
-
-*2026-12-11 16:11｜BERNAMA*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Feda875d440162b9653702dbf37d838886ae841d08e1f8&q=75)
-
-（居林11日马新社讯）涉嫌利用大马皇家空军设施运毒的不法集团主谋大卫乌丁，预计下周从印尼押返我国，以协助完成相关案件的调查工作。
-
-内政部长拿督斯里赛夫丁今日出席居林移民局开幕式时对记者说，押返程序将由武吉阿曼肃毒部总监拿督胡申主导。
-
-他说，这名在印尼北加里曼丹省的打拉根（Tarakan）落网的主谋，将先被移送至雅加达，由印尼当局办理相关文件手续，再被押返大马。
-
-“印尼国家警察负责逮捕行动，并在逮捕嫌犯后联系我们，因为我们之前已通知对方，他是我国通缉名单上的其中一人。
-
-“他将从打拉根被移送至雅加达。我刚才已与律政司和肃毒部总监拿督胡申商议，以尽快赴当地办理押返事宜。”
-
-赛夫丁说，嫌犯一旦被押返我国，警方将申请延扣令，以展开进一步调查。
-
-他也感谢印尼警方的配合并共享情报，促成该主谋落网。
-
-谈及此前追大卫乌丁下落的工作，他说，大马执法当局掌握嫌犯失踪后的行踪，包括使用的渡轮船票、出发时间和前往的目的地。
-
-他说，大马与邻国的情报合作也发挥重要作用，使当局成功追踪到他的下落，并最终在印尼将他逮捕。
-
-警方早前揭露，47岁的大卫乌丁相信是利用空军设施运毒集团的幕后主脑，另有一对夫妇也遭执法当局通缉。
-
-> 原文出處：[空军基地运毒案：内长指主谋料下周押返大马](https://bernama.com/man/news.php?id=2646803)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
-
-
----
-## 阿米尔韩沙上议员任期届满 · 安华：未敲定第二财长人选
-
-*2026-12-11 16:07*
+*2026-12-11 16:37*
 
 BERNAMA.com
 
@@ -354,19 +272,27 @@ Español
 
 普通新闻
 
-11/12/2026 04:07 PM
+11/12/2026 04:37 PM
 
-![Image 4](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Faf7447dbe8fd85ad0cab223d3c4cf4c46b1baf1bec775&q=75)
+![Image 4](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ffa322295cc8144ee15086c2d5ec2a5956b1bb47bb1dcb&q=75)
 
-（吉隆坡11日马新社讯）第二财长拿督斯里阿米尔韩沙的上议员任期今日届满，首相兼财长拿督斯里安华指出，尚未就接替人选做出任何决定。
+（吉隆坡11日马新社讯）首相拿督斯里安华今日号召所有执法机构，向危害国家的罪犯、盗匪和毒贩全面宣战，并敦促加强执法力度，努力挽回国家因过去连串纰漏和走私案而受损的形象。
 
-安华今午为苏丹阿都沙末占美清真寺展览馆主持重开仪式后对记者说，他现阶段会继续履行该职责。
+“我要向各执法机构、警方、肃毒部门、负责反洗黑钱、反恐怖主义融资及非法活动收益法令（AMLA）执法的单位、反贪污委员会，以及在发生这么多宗纰漏和走私事件后，致力于挽回国家形象的所有机关喊话，我要求大家不要止步于现状。
 
-入阁前的阿米尔韩沙曾任雇员公积金局总执行长。
+“让我们向这些危害国家的罪犯、盗匪和毒贩全面宣战。”
 
-他是在全国大选后，于2023年杪内阁改组时，在12月12日宣誓为上议员并受委为第二财长。
+他为苏丹阿都沙末占美清真寺展览馆主持重开仪式后，对记者这么说。
 
-随着3年一届的上议员任期于今日届满，财政部官员特别在阿米尔韩查今早抵达财政部大厦时，安排一场欢送会。
+较早前，安华在此进行周五聚礼，并抽空参观该清真寺的展览馆。
+
+首相也向所有不遗余力打击不法活动的执法机关表达谢意。
+
+此外，询及有关成立皇家调查委员会，调查空军设施遭利用运毒案的建议，安华表明已收到这项建议，不过，他仅简短提醒各相关人士，继续尽力履行各自的职责。
+
+苏丹阿都沙末占美清真寺展览馆重新开放，是“占美清真寺故事”（Kisah MJSAS）倡议之一，内容包括设有8个站点的文化遗产导览路线，以及为访客提供全新的文化服饰系列展览。
+
+该展馆将从明日起免费对外开放，开放时间为每周六至周四，上午10时至中午12时30分，以及下午2时30分至4时两个时段。
 
 KEYWORDS
 
@@ -378,7 +304,7 @@ KEYWORDS
 
 14h ago
 
-14h ago
+15h ago
 
 BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
 
@@ -418,7 +344,7 @@ Close
 
 Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
 
-[[click here]](https://bernama.com/man/news.php?id=2646794#) helpdesk[at]bernama.com
+[[click here]](https://bernama.com/man/news.php?id=2646819#) helpdesk[at]bernama.com
 
 [](https://www.facebook.com/BernamaTV.CN/)[](https://twitter.com/BMNS2015)[](https://www.instagram.com/btvchinese/)[](https://www.youtube.com/channel/UC7JFon_-EwQdAQG7LpRlShQ)[](https://bernama.com/man/rssfeed.php)[](https://www.tiktok.com/@bernamaofficial)
 
@@ -445,6 +371,36 @@ Share
 ![Image 15: arrow_left sharing button](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_left.svg&q=75)
 
 ![Image 16: arrow_right sharing button](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_right.svg&q=75)
+
+> 原文出處：[促执法机构向罪犯毒贩宣战 · 安华疾呼努力挽回国家形象](https://bernama.com/man/news.php?id=2646819)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
+
+
+---
+## 阿米尔韩沙上议员任期届满 · 安华：未敲定第二财长人选
+
+*2026-12-11 16:07｜BERNAMA*
+
+阿米尔韩沙上议员任期届满 · 安华：未敲定第二财长人选
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Faf7447dbe8fd85ad0cab223d3c4cf4c46b1baf1bec775&q=75)
+
+（吉隆坡11日马新社讯）第二财长拿督斯里阿米尔韩沙的上议员任期今日届满，首相兼财长拿督斯里安华指出，尚未就接替人选做出任何决定。
+
+安华今午为苏丹阿都沙末占美清真寺展览馆主持重开仪式后对记者说，他现阶段会继续履行该职责。
+
+入阁前的阿米尔韩沙曾任雇员公积金局总执行长。
+
+他是在全国大选后，于2023年杪内阁改组时，在12月12日宣誓为上议员并受委为第二财长。
+
+随着3年一届的上议员任期于今日届满，财政部官员特别在阿米尔韩查今早抵达财政部大厦时，安排一场欢送会。
+
+RelatedNews Recommended
+
+勿因种族宗教差异针锋相对 · 阿米尔吁全民反贪杜绝浪费
+
+Space42 与 Viasat 携手成立 Equatys
+
+扩查斯里曼丹金店投资骗局 · 内长：不排除业务涉毒活动
 
 > 原文出處：[阿米尔韩沙上议员任期届满 · 安华：未敲定第二财长人选](https://bernama.com/man/news.php?id=2646794)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -500,81 +456,9 @@ Share
 
 
 ---
-## 砂投票日上午放晴下午料雷雨 · 选委会：内陆区准备工作顺利
-
-*2026-12-11 12:20｜BERNAMA*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F130656699c05f8f3df661f7c2dba0b496b1b6fc33b453&q=75)
-
-（古晋11日马新社讯）第13届砂拉越州选举明日投票，预计州内所有12省明早天气晴朗。
-
-气象局国家天气与地震行动中心发布的特别天气预报显示，古晋、西连、三马拉汉、斯里阿曼、木中、泗里街、诗巫、沐胶、民都鲁、加帛、美里及林梦，上半天预计放晴。
-
-不过，古晋、西连、三马拉汉、斯里阿曼、木中、泗里街及诗巫这7个省，下午预计会有雷雨。
-
-在投票日，砂州几乎所有省份的气温预计介于摄氏23至35度。
-
-气象局建议公众，包括明日投票的选民，随时留意天气变化，并通过气象局官网 www.met.gov.my 或myCuaca应用程序查询详情。
-
-砂拉越政党联盟（砂盟）的29名候选人已在11月28日提名日不战而胜，其余53个州选区的139万2826名登记选民将于明日投票，以选出各自的人民代议士。
-
-选举委员会指出，明日将开放1308个投票中心，共设3125条投票渠道，并由2万8080名选举工作人员协助投票工作。
-
-另一方面，选举委员会副主席阿兹米沙隆博士说，投票日的准备工作在全州各地进展顺利，至今未接获任何有关准备工作出现问题的报告，包括内陆地区。
-
-他今日在哥打三马拉汉进行票箱检查后在记者会说，一切准备就绪，准备工作已如一部运作顺畅的机器，因为选委会已经多次执行这项工作。
-
-提到计票程序，他说，选票将在各自投票渠道计算，正式成绩只会在投票箱送抵官方计票中心后公布。
-
-他说，若发生问题，导致投票箱无法运出有关地区，成绩公布可能被迫展延至翌日。
-
-“有时，这个过程可能需要更长时间，因为投票箱需要时间送抵。如果出现问题，导致投票箱无法运出，我们可能必须等到隔天。
-
-“监票员和计票监督员（PACA）也在场，他们各自掌握投票成绩。因此，无需担心，这只是时间上的问题。”
-
-欲掌握第13届砂州选的最新消息，可浏览马新社专页 https://election.bernama.com/prn/sarawak/2026/ 。
-
-> 原文出處：[砂投票日上午放晴下午料雷雨 · 选委会：内陆区准备工作顺利](https://bernama.com/man/news.php?id=2646721)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
-
-
----
 ## 选委会确保砂州投票站联网 · 网络欠佳地区采用星链服务
 
-*2026-12-11 12:22｜BERNAMA*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F04d2e03fdeb7e79d00e6f44de1cc8bb66b1b7a7b600ea&q=75)
-
-（哥打三马拉汉11日马新社讯）第13届砂拉越州选举明天迎来投票日，选举委员会保证为包括内陆地区在内的所有投票中心提供网络连接，以确保选举管理系统顺畅运作。
-
-选委会副主席阿兹米沙隆博士说，网络连接是非常重要的一环，以确保系统顺畅运作，尤其是MyKTM系统，须联网才能使用。
-
-他配合今日的票箱检查日召开记者会时说，在网络覆盖有限或网速较慢的地区，选委会提供星链（Starlink）服务，以确保系统可正常使用。
-
-“我们了解砂拉越这类州属的需要，有些地区没有网络覆盖，所以我们提供星链服务，至今一切顺利。
-
-“否则，我们的系统就无法运作。提供网络连接是我们必须做的事。”
-
-阿兹米指出，截至目前，选委会尚未接获任何地区面对后勤问题的报告，包括内陆地区。
-
-他说，选委会将动用直升机前往交通不便的地区，其他地区则采用陆路运输。
-
-“对于十分偏远的地区，我们会动用直升机，这是我们一贯的做法。
-
-“如果天气良好，我们希望直升机能顺利出勤，各项工作也能迅速有效的完成。”
-
-选委会昨日指出，砂州明日将开放1308个投票中心，共设3125条投票渠道，让139万2826名选民在本届州选举中履行公民义务。
-
-选委会说，当局将调派2万8080名工作人员执行投票日任务。
-
-欲掌握第13届砂州选的最新消息，可浏览马新社专页 https://election.bernama.com/prn/sarawak/2026/ 。
-
-> 原文出處：[选委会确保砂州投票站联网 · 网络欠佳地区采用星链服务](https://bernama.com/man/news.php?id=2646703)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
-
-
----
-## 安华：大马支持塔吉克提议·参与工业园及贸易物流枢纽
-
-*2026-12-11 18:07*
+*2026-12-11 12:22*
 
 BERNAMA.com
 
@@ -632,41 +516,35 @@ Español
 
 * 其他 * 企业专页 * 联络处 * BERNAMA Services * 求职征才@BERNAMA * Quotation / Tender
 
-国际
+普通新闻
 
-11/12/2026 06:07 PM
+11/12/2026 12:22 PM
 
-![Image 4](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57860f39b70a24208234dd8ec3af7f746b1b9eaa0d750&q=75)
+![Image 4](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F04d2e03fdeb7e79d00e6f44de1cc8bb66b1b7a7b600ea&q=75)
 
-（布城11日马新社讯）马来西亚同意支持塔吉克斯坦的提议，以参与开发该国自由经济区内的工业园及贸易物流枢纽，并在杜尚别设立贸易商行，从而加强双边经济合作。
+（哥打三马拉汉11日马新社讯）第13届砂拉越州选举明天迎来投票日，选举委员会保证为包括内陆地区在内的所有投票中心提供网络连接，以确保选举管理系统顺畅运作。
 
-首相拿督斯里安华说，这些举措将为大马企业创造机会，让它们拓展在塔吉克的业务，发掘当地的经济潜力，尤其是能源、矿产及水资源领域的商机。
+选委会副主席阿兹米沙隆博士说，网络连接是非常重要的一环，以确保系统顺畅运作，尤其是MyKTM系统，须联网才能使用。
 
-他今日与塔吉克总统拉赫蒙召开联合记者会时说，大马也欢迎塔吉克致力于加强两国的贸易、投资及商业合作，包括成立大马与塔吉克联合商业理事会。
+他配合今日的票箱检查日召开记者会时说，在网络覆盖有限或网速较慢的地区，选委会提供星链（Starlink）服务，以确保系统可正常使用。
 
-“我感受到他进一步加强贸易、投资及商业合作的诚意和坦率，并支持大马与塔吉克联合商业理事会。吁请两国外长尽快建立工作联系。
+“我们了解砂拉越这类州属的需要，有些地区没有网络覆盖，所以我们提供星链服务，至今一切顺利。
 
-“作为回应，我们支持塔吉克提出的建议，由大马参与开发其自由经济区内的工业园及贸易物流枢纽，并在杜尚别设立贸易商行。塔吉克在能源、矿产和水资源方面具有很大优势。”
+“否则，我们的系统就无法运作。提供网络连接是我们必须做的事。”
 
-安华指出，两国应以长期建立的外交关系为基础，推动更具体的经济合作，尤其应鼓励私人领域更积极的参与其中，并为两国企业往来提供便利。
+阿兹米指出，截至目前，选委会尚未接获任何地区面对后勤问题的报告，包括内陆地区。
 
-此外，安华在面子书贴文说，大马很荣幸接待拉赫蒙到访，这体现两国加强双边关系，以及开拓战略合作新领域的共同决心。
+他说，选委会将动用直升机前往交通不便的地区，其他地区则采用陆路运输。
 
-“我们在双边会谈中着重讨论如何扩大贸易、投资、工业发展、伊斯兰金融、数码经济、教育及互联互通领域的合作。”
+“对于十分偏远的地区，我们会动用直升机，这是我们一贯的做法。
 
-他说，双方也承诺加强两国机构与商界的合作，尤其是通过大马与塔吉克联合商业理事会提供助力，并确保立即采取具体行动，落实双方达成的各项共识。
+“如果天气良好，我们希望直升机能顺利出勤，各项工作也能迅速有效的完成。”
 
-他指出，塔吉克在伊斯兰文明史上拥有独特地位，尤其是其丰富的科学与学术遗产，为世界文明增添内涵。
+选委会昨日指出，砂州明日将开放1308个投票中心，共设3125条投票渠道，让139万2826名选民在本届州选举中履行公民义务。
 
-另一方面，安华出席塔吉克-大马商业与投资论坛时表明，大马寻求加强与塔吉克在贸易、投资和旅游领域的关系，并扩大与整个中亚地区的经济往来，包括通过东盟平台深化合作。
+选委会说，当局将调派2万8080名工作人员执行投票日任务。
 
-他说，两国在今日举行的双边会晤，讨论多个政府间合作领域，并同意由双方外交部长于2027年首季举行会晤，就关键议题展开磋商并作出决定。
-
-他强调，大马商界，包括各全国性和不同族群商会的代表，在加强两国经贸关系方面起到重要作用，部分代表已熟悉塔吉克和其他中亚共和国的情况。
-
-他也指出，大马秉持基于稳定、互信和互相尊重的外交方针，与东西方国家保持建设性关系，有助于加强与美国和中国等经济体的国际经济关系。
-
-此外，安华赞赏拉赫蒙的领导能力和丰富经验，带领塔吉克迈向和平与经济发展，并促进贸易和投资，并向在场的拉赫蒙保证，大马将继续加强与该国的友好关系与合作。
+欲掌握第13届砂州选的最新消息，可浏览马新社专页 https://election.bernama.com/prn/sarawak/2026/ 。
 
 KEYWORDS
 
@@ -678,7 +556,7 @@ KEYWORDS
 
 14h ago
 
-14h ago
+15h ago
 
 BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
 
@@ -718,7 +596,7 @@ Close
 
 Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
 
-[[click here]](https://bernama.com/man/news.php?id=2646783#) helpdesk[at]bernama.com
+[[click here]](https://bernama.com/man/news.php?id=2646703#) helpdesk[at]bernama.com
 
 [](https://www.facebook.com/BernamaTV.CN/)[](https://twitter.com/BMNS2015)[](https://www.instagram.com/btvchinese/)[](https://www.youtube.com/channel/UC7JFon_-EwQdAQG7LpRlShQ)[](https://bernama.com/man/rssfeed.php)[](https://www.tiktok.com/@bernamaofficial)
 
@@ -745,6 +623,46 @@ Share
 ![Image 15: arrow_left sharing button](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_left.svg&q=75)
 
 ![Image 16: arrow_right sharing button](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_right.svg&q=75)
+
+> 原文出處：[选委会确保砂州投票站联网 · 网络欠佳地区采用星链服务](https://bernama.com/man/news.php?id=2646703)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
+
+
+---
+## 安华：大马支持塔吉克提议·参与工业园及贸易物流枢纽
+
+*2026-12-11 18:07｜BERNAMA*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57860f39b70a24208234dd8ec3af7f746b1b9eaa0d750&q=75)
+
+（布城11日马新社讯）马来西亚同意支持塔吉克斯坦的提议，以参与开发该国自由经济区内的工业园及贸易物流枢纽，并在杜尚别设立贸易商行，从而加强双边经济合作。
+
+首相拿督斯里安华说，这些举措将为大马企业创造机会，让它们拓展在塔吉克的业务，发掘当地的经济潜力，尤其是能源、矿产及水资源领域的商机。
+
+他今日与塔吉克总统拉赫蒙召开联合记者会时说，大马也欢迎塔吉克致力于加强两国的贸易、投资及商业合作，包括成立大马与塔吉克联合商业理事会。
+
+“我感受到他进一步加强贸易、投资及商业合作的诚意和坦率，并支持大马与塔吉克联合商业理事会。吁请两国外长尽快建立工作联系。
+
+“作为回应，我们支持塔吉克提出的建议，由大马参与开发其自由经济区内的工业园及贸易物流枢纽，并在杜尚别设立贸易商行。塔吉克在能源、矿产和水资源方面具有很大优势。”
+
+安华指出，两国应以长期建立的外交关系为基础，推动更具体的经济合作，尤其应鼓励私人领域更积极的参与其中，并为两国企业往来提供便利。
+
+此外，安华在面子书贴文说，大马很荣幸接待拉赫蒙到访，这体现两国加强双边关系，以及开拓战略合作新领域的共同决心。
+
+“我们在双边会谈中着重讨论如何扩大贸易、投资、工业发展、伊斯兰金融、数码经济、教育及互联互通领域的合作。”
+
+他说，双方也承诺加强两国机构与商界的合作，尤其是通过大马与塔吉克联合商业理事会提供助力，并确保立即采取具体行动，落实双方达成的各项共识。
+
+他指出，塔吉克在伊斯兰文明史上拥有独特地位，尤其是其丰富的科学与学术遗产，为世界文明增添内涵。
+
+另一方面，安华出席塔吉克-大马商业与投资论坛时表明，大马寻求加强与塔吉克在贸易、投资和旅游领域的关系，并扩大与整个中亚地区的经济往来，包括通过东盟平台深化合作。
+
+他说，两国在今日举行的双边会晤，讨论多个政府间合作领域，并同意由双方外交部长于2027年首季举行会晤，就关键议题展开磋商并作出决定。
+
+他强调，大马商界，包括各全国性和不同族群商会的代表，在加强两国经贸关系方面起到重要作用，部分代表已熟悉塔吉克和其他中亚共和国的情况。
+
+他也指出，大马秉持基于稳定、互信和互相尊重的外交方针，与东西方国家保持建设性关系，有助于加强与美国和中国等经济体的国际经济关系。
+
+此外，安华赞赏拉赫蒙的领导能力和丰富经验，带领塔吉克迈向和平与经济发展，并促进贸易和投资，并向在场的拉赫蒙保证，大马将继续加强与该国的友好关系与合作。
 
 > 原文出處：[安华：大马支持塔吉克提议·参与工业园及贸易物流枢纽](https://bernama.com/man/news.php?id=2646783)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -776,61 +694,33 @@ Share
 
 
 ---
-## 7菲律宾持械分子闯入沙沿海 · 防长：武装部队加强巡逻管制
+## 安华与塔总统拉赫蒙四眼会谈 · 探讨能源矿产及数码领域合作
 
-*2026-12-10 15:20｜BERNAMA*
+*2026-12-11 10:28｜BERNAMA*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2578b962d7b36fad8538a85ad6adda415e896ac15b01e&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F63f74ae6740f97943f10fe2be5f9f3d96b1b5fc004477&q=75)
 
-（峇株巴辖10日马新社讯）随着周二发生沙巴拿笃丹绒峇都（Tanjung Batu）沿海地区遭7名菲律宾籍持械分子闯入被捕事件，马来西亚武装部队已加强我国海域的巡逻和安全管制。
+（布城11日马新社讯）首相拿督斯里安华今日在首相署，与塔吉克斯坦总统拉赫蒙举行四眼会谈。
 
-国防部长拿督斯里卡立诺丁说，当局正深入调查此事，包括鉴定涉事船只的实际航行路线，以及潜入我国海域的原因。
+安华是于早上9时在首相署迎接拉赫蒙，随后为这名到我国进行3天访问的政府首脑，举行官方欢迎仪式。
 
-“逮捕这些人后，武装部队第一时间就是将所有涉事者移交警方，因为刑事调查属于警察的职责范围。
+拉赫蒙自昨天起出访大马，以期加强双边关系及提升两国合作。
 
-“我们要了解一艘来自当地的船只，为何能够载着武器漂流至我国境内并登陆。因此，我们要求联合其他军种，如海军，加强协调管制，确保监控工作时刻维持在最高水平。”
+会晤结束后，两国领导人继续举行双边会议，并召开联合记者会。
 
-他今天在敦胡先翁大学（UTHM），为UTHM-ATSC综合工程中心主持开幕仪式后，在记者会上这么说。
+出席者的包括外交部长拿督斯里莫哈末哈山、第二财政部长拿督斯里阿米尔韩沙，以及卫生部长拿督斯里祖基菲里阿末，祖基菲里也是拉赫蒙此行的侍从部长。
 
-周二晚上8时40分，沙巴沿海安全行动拿笃区的执勤军人，在一个哨站附近发现一艘快艇行迹可疑，随即上前拦截和检查。
+外交部昨天发文告指出，两国领导人预计将评估双边关系的进展，并探讨新的合作机会，以加强主要领域的合作。
 
-检查发现快艇上共有7人，其中2人身穿类似菲律宾警察制服的服装，其余5人则穿着便服。
+有关领域包括贸易与投资、农产商、基础设施与联通、矿产资源、清真工业、旅游、教育及能力建设，双方也将就共同关注的区域及国际课题交换意见。
 
-军方同时起获多支枪械和其他装备，包括M16步枪、IWI Galil ACE-N 22步枪、M4榴弹发射器、3支手枪、手枪弹匣、3件防弹背心和一把巴冷刀。
+双边会议结束后，两国领导人将见证金融情报交流、关税合作、促进出口领域的谅解备忘录交换仪式，此外，双方也将互换照会，涵盖投资、交通、可再生能源及数码转型等主要领域。
 
-沙巴警察总监拿督维克多桑乔斯说，上述7名菲律宾公民被延扣4天至本星期日，警方援引1960年军火法令第8（a）条文，即在没有合法军火执照或准证的情况下，持有、保管、控制、携带或使用军火或弹药罪行，调查此案。
+2025年，马来西亚与塔吉克斯坦的双边贸易总额增至7200万令吉（1690万美元）。
 
-> 原文出處：[7菲律宾持械分子闯入沙沿海 · 防长：武装部队加强巡逻管制](https://bernama.com/man/news.php?id=2646317)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
+大马对塔吉克斯坦的出口总额为7190万令吉（1690万美元），进口额则为10万令吉（3万1000美元）。
 
-
----
-## 安华拉赫蒙敲定合作方向 · 冀明上半年落实议定事项
-
-*2026-12-11 12:54｜BERNAMA*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2337327f5e27e3ecae231eed3d7793ad6b1b7f5df3ee1&q=75)
-
-（布城11日马新社讯）塔吉克斯坦有意在伊斯兰金融、数码经济、互联互通、培训及高等教育交流方面，扩大与马来西亚的合作。
-
-首相拿督斯里安华说，他与正在我国展开3天官访的塔吉克总统拉赫蒙进行会谈时，讨论上述课题。
-
-安华今日与拉赫蒙召开联合记者会时说：“塔吉克是中亚的重要国家，他身为总统，一直亲自推动与大马的合作，以进一步加强两国在各领域的关系。
-
-“从我与他的私下会谈，到随后的双边会议，我都感受到他的诚意与坦率。他希望两国进一步加强贸易、投资和商业合作，也支持大马与塔吉克联合商业理事会。”
-
-他也建议两国的大学及研究中心加强合作，包括通过学生交换等方式。
-
-安华说，塔吉克希望加强中亚与东盟的互联互通，大马对此予以支持，并将提出建议，以在东盟现有框架内进行审议。
-
-他指出，他下周将与外交部长拿督斯里莫哈末哈山及投资、贸易及工业部长拿督斯里佐哈里阿都干尼，一同向内阁汇报会谈成果，以确保两国议定的各项事宜尽快落实，最好在明年初，最迟不超过年中。
-
-另一方面，大马与塔吉克今日互换3份谅解备忘录及6份照会，旨在进一步加强两国在投资、再生能源及数码转型等重点领域的合作。
-
-安华与拉赫蒙见证交换3份谅解备忘录，分别涉及金融情报交换、海关合作及促进出口。
-
-双方互换的照会涵盖外交培训、能源合作、投资保护、避免双重征税及数码转型等重点领域。
-
-> 原文出處：[安华拉赫蒙敲定合作方向 · 冀明上半年落实议定事项](https://bernama.com/man/news.php?id=2646733)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
+> 原文出處：[安华与塔总统拉赫蒙四眼会谈 · 探讨能源矿产及数码领域合作](https://bernama.com/man/news.php?id=2646669)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
 
 ---
@@ -878,18 +768,170 @@ Geekplus RoboShuttle Hyper 入围 IFOY Award 2027 决赛，彰显紧凑空间内
 ---
 ## Geekplus RoboShuttle Hyper 入围 IFOY Award 2027 决赛，彰显紧凑空间内的高吞吐能力
 
-*2026-12-11 17:52｜BERNAMA*
+*2026-12-11 17:52*
 
-Geekplus RoboShuttle Hyper 入围 IFOY Award 2027
+BERNAMA.com
+
+|
+
+BERNAMA TV
+
+|
+
+BERNAMA Radio
+
+|
+
+BERNAMA Images
+
+|
+
+BLIS
+
+|
+
+NewsLink5
+
+[](https://www.facebook.com/BernamaTV.CN/)
+
+[](https://twitter.com/BMNS2015/)
+
+[](https://www.instagram.com/btvchinese/)
+
+[](https://www.youtube.com/channel/UC7JFon_-EwQdAQG7LpRlShQ/)
+
+[](https://www.tiktok.com/@bernamaofficial)
+
+![Image 1: BERNAMA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75)
+
+English
+
+Malay
+
+中文
+
+Arabic
+
+Español
+
+தமிழ்
+
+* [](https://bernama.com/man/index.php) * 普通新闻 * 财经 * 国际 * 商讯 * 党团文告 * 大马统一译名 * Microsite * CPI * MAPO * Fokus BERNAMA * Thoughts * MyCheck * fotoBERNAMA
+
+* 其他 * 企业专页 * 联络处 * BERNAMA Services * 求职征才@BERNAMA * Quotation / Tender
+
+![Image 3: BERNAMA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75)
+
+* 头条新闻 * 普通新闻 * 财经 * 国际 * 商讯 * 党团文告 * 大马统一译名 * Microsite * CPI * MAPO * Fokus BERNAMA * Thoughts * MyCheck * fotoBERNAMA
+
+* 其他 * 企业专页 * 联络处 * BERNAMA Services * 求职征才@BERNAMA * Quotation / Tender
+
+商讯
+
+11/12/2026 05:52 PM
+
+![Image 4](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fimg_825x516_23.jpg&q=75)
 
 北京, Dec 11 (Bernama) -- 全球智能机器人领域的领导者 Geekplus (HKEX: 2590) 今日宣布，其 RoboShuttle Hyper (RS Hyper) 入围 International Intralogistics and Forklift Truck of the Year (IFOY) Award 2027 的机器人仓储系统类别决赛。作为一款采用爬升式机器人的“货箱到人”解决方案，RS Hyper 专为在有限空间内实现高吞吐量作业而设计，适用于微型运营中心 (MFC)、区域配送枢纽以及即时零售运营业务等场景。
 
 IFOY AWARD 是内部物流领域的重要国际奖项。入围产品将接受全面评估，评审内容包括技术创新性以及为客户带来的实际效益。RS Hyper 此次入围，凸显了其应对仓储生产效率、运营可靠性和空间利用效率不断增长的需求的能力。
 
+实现高吞吐量与高效运营
+
 RS Hyper 专为最大限度提高空间受限型仓库环境中的吞吐量而设计，每 1,000 平方米每小时最多可处理 6,000 个货箱，每个 Max Workstation 每小时可处理 800 多个货箱，两项指标均比行业平均水平高出 30% 以上。
 
 除了出色的吞吐能力，该系统还通过多层防坠保护机制，将最大下降距离限制在仅 50 毫米，从而有助于保障高频作业流程中的运营安全。同时，RS Hyper 采用模块化架构，可简化维护流程、加快部件更换速度，并降低长期运营成本。
 
+面向高性能自动化的工程创新
+
 RS Hyper 在高并发作业、路径密度、取货效率、运营安全和工业设计等方面实现了多项技术突破：
+
+* 高并发能力突破： 支持两台机器人在同一列货架中同时运行，最大限度提高垂直方向的吞吐量。这是目前唯一具备该能力的爬升式机器人解决方案，同时还支持相邻货架列之间的并行作业。 * 独有的双车道设计： 使机器人能够在货架下方实现无拥堵的高密度通行，将路径网络密度提升 30% 以上。 * 最大化取货效率： 采用双向、双通道和双深位配置，在实现快速料箱取货的同时，保持较高的存储密度。 * 立柱与轨道一体化结构： 采用独特的一体化结构设计，将爬升立柱与轨道整合为统一框架，从而增强整体结构刚性，并最大限度减少轨道变形。 * 独特的极简工业设计： 通过轻量化工程设计和模块化架构，在紧凑的结构中兼顾运营效率与客户体验。
+
+此次入围 IFOY 决赛，是 Geekplus 在“货箱到人”自动化领域持续创新历程中的又一重要里程碑。从最初的 RoboShuttle 于 2020 年获得 IFOY 认可，到 2025 年推出 RoboShuttle + P40 集成解决方案，Geekplus 的每一次技术进步都为仓储运营带来了新的可能。
+
+关于 Geekplus Geekplus (HKEX: 2590) 是全球智能机器人领域的领导者，致力于将机器人技术与人工智能相结合，推动仓库实现全天候自主运行。其解决方案融合了自主移动机器人、人形机器人和机器人拣选工作站，并由其 AI 驱动的软件平台 Warehouse Brain 统一协调。Geekplus 连续七年蝉联全球 AMR 市场份额第一，商业化部署已覆盖 40 多个国家和地区。
+
+媒体垂询 Bernice Zhang bernice.zhang@geekplus.com
+
+SOURCE: Geekplus --BERNAMA
+
+KEYWORDS
+
+推荐阅读
+
+14h ago
+
+![Image 6](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fimg_350x219_23.jpg&q=75)
+
+14h ago
+
+15h ago
+
+BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
+
+Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
+
+PORTAL KERJAYA BERNAMA
+
+BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
+
+Close
+
+Para Pelanggan Yang Dihormati,
+
+Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
+
+Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
+
+Maklum balas yang diberikan adalah SULIT.
+
+Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
+
+Sila klik pautan berikut:
+
+https://insan.jpa.gov.my/survey/agency/f6de54bf-24f2-4858-b445-9ac506487c1c
+
+Close
+
+General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
+
+Close
+
+![Image 10](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2FfotoBERNAMA-eng.png&q=75)
+
+Close
+
+###### Malaysian National News Agency
+
+Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
+
+[[click here]](https://bernama.com/man/news.php?id=2646869#) helpdesk[at]bernama.com
+
+[](https://www.facebook.com/BernamaTV.CN/)[](https://twitter.com/BMNS2015)[](https://www.instagram.com/btvchinese/)[](https://www.youtube.com/channel/UC7JFon_-EwQdAQG7LpRlShQ)[](https://bernama.com/man/rssfeed.php)[](https://www.tiktok.com/@bernamaofficial)
+
+• 普通新闻 • 财经 • 国际 • 商讯 • 党团文告 • 大马统一译名
+
+• CPI • MAPO • MCMC • JPA • Fokus BERNAMA • Thoughts • MyCheck • fotoBERNAMA
+
+• 企业专页 • 联络处 • BERNAMA Services • 求职征才@BERNAMA • Quotation / Tender
+
+© 2026 BERNAMA • 免责声明 • 隐私权条款 • 安全条款
+
+Share
+
+![Image 12: facebook sharing button](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Ffacebook.svg&q=75)
+
+Post
+
+![Image 13: twitter sharing button](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Ftwitter.svg&q=75)
+
+Share
+
+![Image 14: whatsapp sharing button](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Fwhatsapp.svg&q=75)
+
+![Image 15: arrow_left sharing button](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_left.svg&q=75)
+
+![Image 16: arrow_right sharing button](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_right.svg&q=75)
 
 > 原文出處：[Geekplus RoboShuttle Hyper 入围 IFOY Award 2027 决赛，彰显紧凑空间内的高吞吐能力](https://bernama.com/man/news.php?id=2646869)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
