@@ -58,6 +58,16 @@ After the recent cold snap, temperatures are expected to rise over the weekend w
 
 
 ---
+## Ryanair reports data breach, affecting half a million passengers
+
+*2026-12-12 00:28*
+
+UK sales platform Gumtree also reported a "cyber-security incident" affecting private customer information.
+
+> 原文出處：[Ryanair reports data breach, affecting half a million passengers](https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Blind BBC News correspondent has surgery to remove both eyes
 
 *2026-12-11 21:21*
@@ -98,16 +108,6 @@ Coventry South MP Zarah Sultana says she was "subjected to smears and character 
 
 
 ---
-## Ryanair reports data breach, affecting half a million passengers
-
-*2026-12-12 00:28*
-
-UK sales platform Gumtree also reported a "cyber-security incident" affecting private customer information.
-
-> 原文出處：[Ryanair reports data breach, affecting half a million passengers](https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## This killer psychiatrist escaped prison by impersonating her daughter. Then she vanished
 
 *2026-12-12 00:32*
@@ -118,13 +118,13 @@ Jessica Lancini, who was serving 30 years for murdering her husband, has been on
 
 
 ---
-## God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie
+## We said goodbye to our brothers and never saw them alive again
 
-*2026-12-11 14:55*
+*2026-12-12 00:11*
 
-The song's lyrics sparked fevered speculation, but McLean did reveal their secrets several years ago.
+Seventeen people were abducted, murdered and secretly buried by the IRA but, decades on, not all their bodies have been found - and time is running out.
 
-> 原文出處：[God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie](https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[We said goodbye to our brothers and never saw them alive again](https://www.bbc.co.uk/news/articles/cm4gn9renx5go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -138,13 +138,13 @@ After decades in politics, the mantra "we don't resign, we fight" still defines 
 
 
 ---
-## Eritreans flee to the mountains as military call-up intensifies
+## We feel really old after nine years in K-pop, say Stray Kids who are all under 30
 
-*2026-12-11 18:56*
+*2026-12-11 23:09*
 
-The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.
+The BBC sits down the eight-member group to talk all things from topping the charts to looming mandatory military service.
 
-> 原文出處：[Eritreans flee to the mountains as military call-up intensifies](https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[We feel really old after nine years in K-pop, say Stray Kids who are all under 30](https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -158,13 +158,13 @@ The Princess of Wales was joined by senior royals, stars and charity workers for
 
 
 ---
-## Children allowed to keep gold jewellery worth €28,000 found in German woods
+## World's oldest person dies aged 117
 
-*2026-12-11 15:11*
+*2026-12-11 20:27*
 
-The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May.
+Ethel Caterham, of Lightwater in Surrey, has died aged 117.
 
-> 原文出處：[Children allowed to keep gold jewellery worth €28,000 found in German woods](https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[World's oldest person dies aged 117](https://www.bbc.co.uk/news/articles/cj1dv1576x6qo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

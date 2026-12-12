@@ -245,27 +245,3 @@ Akses jalan raya yang lebih baik dijangka memudahkan penduduk membawa hasil pert
 Pada masa sama, peningkatan kemudahan perhubungan juga berpotensi membuka peluang kepada pembangunan pertanian komersial serta aktiviti ekonomi lain di kawasan Ulu Batang Ai.
 
 > 原文出處：[Latar kejuruteraan iringi perjalanan politik Malcolm Mussen - TVS](https://www.tvsarawak.my/2026/12/11/latar-kejuruteraan-iringi-perjalanan-politik-malcolm-mussen/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-## Loji Hidrogen Rembus mampu hasilkan lima tan sehari - TVS
-
-*2026-12-11 09:14*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-11T171322.749.jpg&q=75)
-
-SAMARAHAN, 11 Dis: Loji hidrogen di Rembus, Samarahan berupaya menghasilkan sehingga lima tan hidrogen sehari bagi memenuhi keperluan operasi Sistem Transit Aliran Autonomi (ART), selain membekalkan lebihan pengeluaran kepada kenderaan lain yang menggunakan teknologi sel bahan api (fuel cell).
-
-Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, kapasiti pengeluaran loji berkenaan mencukupi untuk menyokong operasi ART, sekali gus membuka peluang penggunaan hidrogen dalam sektor pengangkutan yang lebih luas.
-
-Menurut beliau, lebihan bekalan hidrogen yang dihasilkan turut boleh dimanfaatkan oleh kenderaan lain yang menggunakan teknologi berkenaan.
-
-“Pengeluaran hidrogen di Rembus ini ialah satu hari lima tan. Hidrogen ini diukur dalam kilogram, tetapi pengeluaran ini cukup untuk ART dan ada lebihan pula yang boleh digunakan oleh kenderaan yang mempunyai teknologi fuel cell,” katanya.
-
-Beliau berkata demikian selepas mengadakan lawatan dan menyertai ujian percubaan ART dari Rembus ke Summer Mall, Samarahan, hari ini.
-
-Abang Johari berkata, pengeluaran hidrogen di loji berkenaan dilaksanakan menerusi kerjasama syarikat tempatan bersama Perbadanan Pembangunan Ekonomi Sarawak (SEDC), sekali gus menyokong pembangunan keupayaan pengeluaran hidrogen sendiri di Sarawak.
-
-Menurutnya, kemudahan itu merupakan antara komponen penting dalam menyokong pelaksanaan sistem pengangkutan awam ART yang menggunakan hidrogen sebagai sumber tenaga. -TVS
-
-> 原文出處：[Loji Hidrogen Rembus mampu hasilkan lima tan sehari - TVS](https://www.tvsarawak.my/2026/12/11/loji-hidrogen-rembus-mampu-hasilkan-lima-tan-sehari/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
