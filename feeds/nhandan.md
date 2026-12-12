@@ -338,24 +338,6 @@
 
 
 ---
-## 各国媒体走进广西融安 探索“中国金桔之乡”的发展变迁
-
-*2026-12-11 00:00*
-
-本月10日，“世界桔乡•甜蜜融安”——2026境外媒体融安行活动在“中国金桔之乡”广西柳州市融安县正式启动。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLFsq1eOBCO6Uc2tdKtajnV38ihhI6Og6iQvXb-CQFSjeoMEc-zrCbFzYD6xRFXKX0jKs_droFzu4Cp6hTftTDDogTFjVhLx0mbVS3RHS8YPVSXqgxW9uRgCeNNmDXBfpom6I9T94suWitj85d7LKKkikKTVE18J3N_2B3mAVTt3p%2F1796912186157-1922091360479653437-2073665216613565270-5a4390b9000b3b6e7178976a6dd8add3.jpg.webp&q=75)
-
-2026年11月25日星期三 21:05
-
-越南呼吁发挥科技作用 服务于和平与可持续发展
-
-当地时间11月24日，联合国安全理事会在美国纽约联合国总部举行主题为“快速技术变革时代的冲突解决”的公开辩论会。会议由2026年11月安理会轮值主席国拉脱维亚总统埃德加斯·林克维奇斯主持。
-
-> 原文出處：[各国媒体走进广西融安 探索“中国金桔之乡”的发展变迁](https://cn.nhandan.vn/article-post164131.html)｜授權：版權屬越南人民報（Nhan Dan）所有
-
-
----
 ## 菲律宾国防部长对越南进行正式访问
 
 *2026-12-09 18:34*
@@ -371,6 +353,24 @@
 当地时间12月11日上午，越南国会主席陈青敏同俄罗斯联邦国家杜马主席维亚切斯拉夫·沃洛金在莫斯科共同主持越南国会与俄罗斯国家杜马合作委员会第五次会议。
 
 > 原文出處：[菲律宾国防部长对越南进行正式访问](https://cn.nhandan.vn/article-post164056.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+
+
+---
+## 各国媒体走进广西融安 探索“中国金桔之乡”的发展变迁
+
+*2026-12-11 00:00*
+
+本月10日，“世界桔乡•甜蜜融安”——2026境外媒体融安行活动在“中国金桔之乡”广西柳州市融安县正式启动。
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLFsq1eOBCO6Uc2tdKtajnV38ihhI6Og6iQvXb-CQFSjeoMEc-zrCbFzYD6xRFXKX0jKs_droFzu4Cp6hTftTDDogTFjVhLx0mbVS3RHS8YPVSXqgxW9uRgCeNNmDXBfpom6I9T94suWitj85d7LKKkikKTVE18J3N_2B3mAVTt3p%2F1796912186157-1922091360479653437-2073665216613565270-5a4390b9000b3b6e7178976a6dd8add3.jpg.webp&q=75)
+
+2026年11月25日星期三 21:05
+
+越南呼吁发挥科技作用 服务于和平与可持续发展
+
+当地时间11月24日，联合国安全理事会在美国纽约联合国总部举行主题为“快速技术变革时代的冲突解决”的公开辩论会。会议由2026年11月安理会轮值主席国拉脱维亚总统埃德加斯·林克维奇斯主持。
+
+> 原文出處：[各国媒体走进广西融安 探索“中国金桔之乡”的发展变迁](https://cn.nhandan.vn/article-post164131.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
 
 ---
@@ -568,11 +568,9 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHSvO_L60TO1pjZOhXSDT3GMS_j-2Xks6SYirqQK0nSxfLWAYeOzhVx1UAYSnuaCFy1glJu3Cz4vGCg1oKOvzdEac0y2GzEfWRcERKZBcDGfVJsTfiotbdk4RdMbL4ymIb2bw0RC25o3IbdCzjsWHna%2Fvnanet-khanh-hoa-phat-trien-kinh-te-tu-nhan-dong-luc-moi-cua-kinh-te-dia-phuong-8166967jpg.jpg.webp&q=75)
 
-2026年12月11日星期五 18:26
+2026年11月29日星期日 16:24
 
-将越南三地美食与OCOP产品推向国际友人
-
-在河内嘉林机场举行的2026年越南国际防务展框架内，组委会专门设立了与“一乡一品”（OCOP）产品相结合的越南北中南三地美食推介与体验空间，打造出独具特色的文化经济亮点，助力越南农产品直接触达各国代表团及国际企业。
+年末时节，在宁平省各地桃花种植区，各桃花种植户正忙碌护花，采取各项技术措施，确保桃树长势良好，在2027年丁未春节期间如期开花。凭借丰富的种植经验和积极主动的精神，广大种植户期待迎来一个丰收年，满足市场需求，增加收入。
 
 > 原文出處：[第68号决议为经济增长释放新空间](https://cn.nhandan.vn/article-post153277.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -602,9 +600,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhHLx67_oaYaJHxTg5e1zB2HkO3i02eaoDnB-9VyY4dbg%2Flaichau.jpg.webp&q=75)
 
-2026年12月11日星期五 22:54
+2026年12月02日星期三 23:26
 
-在全球国际旅游业预计增长1%至2%的背景下，越南旅游业仍保持积极增长势头，2026年前11月接待国际游客达2160万人次。在此基础上，越南旅游业力争2027年实现新突破，着力提升旅游产品质量、行业竞争力和国际地位。
+纪念越南与联合国教科文组织建立合作关系50周年
+
+12月1日晚，在拜订寺国际会议中心，宁平省与越南外交部、越南联合国教科文组织全国委员会及文化体育和旅游部联合举办纪念越南与联合国教科文组织建立合作关系50周年暨在越南启动“文化促进可持续发展国际十年”活动。
 
 > 原文出處：[莱州省力争到2030年无特困乡村](https://cn.nhandan.vn/article-post153174.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -634,11 +634,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtaoUNIPx5TnSG1C5-m9ok4_-MHfEMfeTWunV1t9K85N-e%2F1080.jpg.avif&q=75)
 
-2026年12月11日星期五 14:51
+2026年05月13日星期三 10:56
 
-2027年亚太经合组织标志彰显越南发展愿景【视频】
+富国岛被誉为东南亚发展最快的海岛旅游目的地【视频】
 
-越南外交部近日公布了2027年亚太经济合作组织（APEC）越南年视觉识别系统的标志。该标志与“携手共创自强、创新与共同繁荣的新纪元”这一主题紧密相连。
+富国岛被誉为东南亚发展最快的热门旅游目的地。据泰国《Khaosod》报报道，得益于热带自然景观与现代旅游基础设施的结合，这座越南的"玉岛"正成为区域内引人注目的旅行地。
 
 > 原文出處：[越南跻身基建明显改善国家行列【视频】](https://cn.nhandan.vn/article-post162957.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -652,11 +652,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtamqqJqjXmt4dY13MdRlILpMonOYQBaKfZk5ODxk6Fa0s%2F1080.jpg.avif&q=75)
 
-2026年12月11日星期五 14:51
+2026年05月13日星期三 10:56
 
-2027年亚太经合组织标志彰显越南发展愿景【视频】
+富国岛被誉为东南亚发展最快的海岛旅游目的地【视频】
 
-越南外交部近日公布了2027年亚太经济合作组织（APEC）越南年视觉识别系统的标志。该标志与“携手共创自强、创新与共同繁荣的新纪元”这一主题紧密相连。
+富国岛被誉为东南亚发展最快的热门旅游目的地。据泰国《Khaosod》报报道，得益于热带自然景观与现代旅游基础设施的结合，这座越南的"玉岛"正成为区域内引人注目的旅行地。
 
 > 原文出處：[河内市坚持实现地区生产总值增长11%以上的目标【视频】](https://cn.nhandan.vn/article-post162409.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -804,11 +804,11 @@ Central Retail越南集团11月26日在嘉莱省延鸿坊举行GO! Pleiku购物�
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjZiafbw7_1qniBMeK3ik64gfpRi3gjFer4BZXh4ZS3AQ%2F2-12-anh-fifa.jpg.webp&q=75)
 
-2026年12月10日星期四 18:48
+2026年12月10日星期四 18:47
 
-越南国会主席陈青敏在哈萨克斯坦会见部分典范企业领导
+塔吉克斯坦总统埃莫马利·拉赫蒙圆满结束对越南正式访问
 
-当地时间12月10日上午，在对哈萨克斯坦共和国进行正式访问期间，越南国会主席陈青敏在首都阿斯塔纳会见了若干代表性企业领导及合作伙伴。
+12月10日中午，应越共中央总书记、国家主席苏林邀请，塔吉克斯坦共和国总统埃莫马利·拉赫蒙圆满结束12月8日至10日对越南的正式访问。
 
 > 原文出處：[国际足联主席承诺全面支持越南足球发展](https://cn.nhandan.vn/article-post163716.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -818,15 +818,13 @@ Central Retail越南集团11月26日在嘉莱省延鸿坊举行GO! Pleiku购物�
 
 *2026-11-28 18:35*
 
-2026年U17男足世界杯小组赛结束后，在比赛中取得乐观赛绩的越南U17男足队11月28日早晨已乘坐飞机抵达河内。
-
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw6Bjz3-8nTXFjjLslmMoOAT8KKOsJEpSGFPL0hrzqmb-w%2Fu17.png.webp&q=75)
 
-2026年10月18日星期日 20:48
+2026年11月28日星期六 18:35
 
-1.1万余名国内外选手角逐河内马拉松赛 在体育竞技中领略首都文化
+2026年U17男足世界杯：越南U17男足队赛后回国【组图】
 
-10月18日上午，来自38个国家和地区以及越南全国200多家跑步俱乐部的1.1万余名选手相聚河内，共同参加2026年VPBank河内国际马拉松赛（VPIM 2026）。
+2026年U17男足世界杯小组赛结束后，在比赛中取得乐观赛绩的越南U17男足队11月28日早晨已乘坐飞机抵达河内。
 
 > 原文出處：[2026年U17男足世界杯：越南U17男足队赛后回国【组图】](https://cn.nhandan.vn/article-post163475.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -854,9 +852,11 @@ Central Retail越南集团11月26日在嘉莱省延鸿坊举行GO! Pleiku购物�
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhMJG7jVUTaMlGUlSXKUdNJJ_qCQ0WvAxDacU64z4HPug%2Fthu-do.jpg.webp&q=75)
 
-2026年12月08日星期二 09:33
+2026年06月04日星期四 20:14
 
-值此捷克共和国总理安德烈·巴比什对越南进行正式访问之际，双方就访问成果发表了联合声明。
+越共中央总书记、国家主席苏林：致力于生态文明、绿色越南与和平、可持续的海洋
+
+值此世界环境日（5月5日）和世界海洋日（6月8日）之际，越共中央总书记、国家主席苏林已发表了题为“致力于生态文明、绿色越南与和平、可持续的海洋”的署名文章。《人民报》社谨向读者介绍文章全文。
 
 > 原文出處：[抗战首都内的一场外交宴会](https://cn.nhandan.vn/article-post163371.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 

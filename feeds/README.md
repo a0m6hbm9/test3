@@ -107,7 +107,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：Public domain（僅限 VOA 原創內容）及公眾
 - 轉載條件 Reuse terms：VOA 原創報導屬美國公共領域（public domain）；AP、路透社、AFP 等第三方通訊社素材除外，本轉載只轉文字。
 - 公帑資助聲明 Public-funding statement：VOA 由美國國會撥款（USAGM）資助、章程保障編輯獨立；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-10 00:12 UTC
+- 最新文章時間 Latest article：未知（尚未生成）unknown (not generated yet)
 - 訂閱 Subscribe：[XML](voachinese.xml)｜[MD](voachinese.md)｜[XML 高清 HD](voachinese_hd.xml)｜[MD 高清 HD](voachinese_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/www.voacantonese.com.ico" width="20" height="20"> 美国之音粤语网 VOA Cantonese

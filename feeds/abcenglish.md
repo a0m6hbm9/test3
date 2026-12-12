@@ -1,3 +1,13 @@
+## Live: Aussies desperate for wickets as Black Caps build lead on day four
+
+*2026-12-12 01:53｜Chris De Silva, Henry Hanson, and Dean Bilton*
+
+Australia's weary attack will be hoping to bring about a swift end to New Zealand's first innings, with the Perth Test on a knife's edge at the start of day four. Follow live.
+
+> 原文出處：[Live: Aussies desperate for wickets as Black Caps build lead on day four](https://www.abc.net.au/news/2026-12-12/live-updates-australia-vs-new-zealand-perth-test-day-four/107492508)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Gotye sues Doechii for $15m over sample of hit song
 
 *2026-12-12 00:59｜Hanan Dervisevic*
@@ -28,13 +38,13 @@ About 150 cyclists participate in a memorial ride around the Parliamentary Trian
 
 
 ---
-## Forgotten independence war on Australia's doorstep a ticking 'time bomb'
+## The 'ticking time bomb' on Australia’s doorstep
 
 *2026-12-12 00:13*
 
 Tensions have simmered for decades in the Indonesian territory of Papua, but a recent escalation in violence has left 60 dead and thousands displaced.
 
-> 原文出處：[Forgotten independence war on Australia's doorstep a ticking 'time bomb'](https://www.abc.net.au/news/2026-12-12/papua-forgotten-independence-war-on-australia-doorstep/107484492)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[The 'ticking time bomb' on Australia’s doorstep](https://www.abc.net.au/news/2026-12-12/papua-forgotten-independence-war-on-australia-doorstep/107484492)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -58,13 +68,13 @@ The Augusta Margaret River Shire may wind back lower speed limits on several roa
 
 
 ---
-## Live: Anthony Joshua and Tyson Fury next up after former champ knocked out
+## Live: Anthony Joshua and Tyson Fury finally in the ring after years of build-up
 
 *2026-12-11 22:56｜Jon Healy*
 
-Anthony Joshua and Tyson Fury are finally set to step in the ring together after years circling each other. Follow live.
+Anthony Joshua and Tyson Fury are finally in the ring together after years circling each other in the heavyweight boxing division. Follow live.
 
-> 原文出處：[Live: Anthony Joshua and Tyson Fury next up after former champ knocked out](https://www.abc.net.au/news/2026-12-12/anthony-joshua-tyson-fury-boxing-fight-live-blog/107491448)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Live: Anthony Joshua and Tyson Fury finally in the ring after years of build-up](https://www.abc.net.au/news/2026-12-12/anthony-joshua-tyson-fury-boxing-fight-live-blog/107491448)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -235,13 +245,3 @@ Lauren Ryan adds another national title to her tally at the Zatopek:10 meet, jus
 The Cheaper Home Batteries Program has been tightened to save $3 billion, with larger cuts for larger batteries. Here's what has changed and when those changes will take effect.
 
 > 原文出處：[What you need to know about the cuts to the home battery rebate](https://www.abc.net.au/news/2026-12-12/home-battery-rebate-whats-changing/107485366)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Jess Wilson's Suburban Rail Loop call may be the start of her legacy
-
-*2026-12-11 19:11｜Richard Willingham*
-
-Had Sir Rod Eddington's original blueprint been followed, Melbourne's entire east-west road link may have been opened by now. It would probably even have some potholes.
-
-> 原文出處：[Jess Wilson's Suburban Rail Loop call may be the start of her legacy](https://www.abc.net.au/news/2026-12-12/jess-wilson-suburban-rail-loop-srl-future-decision/107489888)｜授權：版權屬澳洲廣播公司（ABC）及公眾

@@ -86,6 +86,22 @@
 
 
 ---
+## 哥倫比亞載炸藥電單車警局附近爆炸12傷
+
+*2026-12-12 09:36｜澳廣視 TDM（澳門廣播電視）*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F89ad6571046755d11f4f889afaba8c91.jpg&q=75)
+
+(澳門電台消息) 哥倫比亞西南部卡克塔省發生炸彈襲擊，一輛載有炸藥的電單車在警局附近爆炸，造成 12人受傷，其中 2人傷勢嚴重。未有組織承認責任。
+
+事發於當地週五 (11日)，現場片段所見，有電單車燒成廢鐵，附近建築損毀。哥倫比亞總統德拉埃斯普列亞在社交平台發文，強烈譴責針對警察的恐襲，他稱政府絕不向恐怖主義屈服，不容罪犯挑戰國家權威，要求當地安全部隊加強行動，全力緝兇。省長稱，襲擊是原反政府武裝“哥倫比亞革命武裝力量”的異見分子所為。
+
+哥倫比亞安全形勢惡化，本月 (12月) 至今已錄得 14宗炸彈襲擊，造成 5死多傷。德拉埃斯普列亞週三稱，自己在西南部帕斯托市險遭暗殺，施襲的無人機最終墜落民居，1對父女死亡，至今 4人涉案被捕。 (何嘉敏 歐婉姍)
+
+> 原文出處：[哥倫比亞載炸藥電單車警局附近爆炸12傷](https://www.tdm.com.mo/zh-hant/news/1271910)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+
+
+---
 ## 歐盟就新一輪對俄制裁達共識
 
 *2026-12-12 08:13｜澳廣視 TDM（澳門廣播電視）*
@@ -1791,35 +1807,3 @@ NBA常規賽，達拉斯獨行俠主場 34分大勝波特蘭拓荒者，贏 129:
 會計專業聯會認同有關措施，並就內控內稽建立、以科技賦能社服內部管理、強化專業人員培訓等方面提出實務意見。社工局稱，將與會計專業團體保持緊密溝通和協作，循序漸進推動受資助社服機構提升治理水平及風險防控能力。 (黃翠婷 雷翠雲)
 
 > 原文出處：[社工局將推動社服機構建內部管理制度](https://www.tdm.com.mo/zh-hant/news/1271538)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
-
-
----
-## 工聯東區服務中心開幕 助新遷家庭融入A區
-
-*2026-12-11 12:19｜澳廣視 TDM（澳門廣播電視）*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc5849e10473f3cc60e4cac6e34cc4af2.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe853cb640022a50c6212eaf252d37fc5.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6c71e470b88615581f4954237d156052.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1d23b5881fb1114bbe2e544cfcf77dd3.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc6b6a370f8d4910bf0cbbf2d3e99fef2.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F59ded019ecfc7f3ed65fcde8b6c4dcda.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd7ad0b3e94e3980bbbf3e37ae514339c.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb4f8f077ec3b5b83d207983e3d37f8c3.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa5469a7fad6ad3def1ecb8e2e141d963.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1b8cb8baa08de5d9a7ba3a26a48a4f48.jpg&q=75)
-
-(澳門電台消息) 工聯位於新城 A區的東區家庭及社區綜合服務中心開幕。中心今年(2026年) 7月起投入運作，設禮堂、輔導室、活動室、烹飪室等，服務團隊包括社工、心理輔導員和家事調解員。
-
-工聯理事長江銳輝致辭時表示，隨著新城 A區各個經屋及社屋項目陸續落成入伙，居民對家庭支援、長幼照顧及社區融入等服務的需求日益增加，中心將為區內居民開展家庭生活教育、育兒支援、創傷輔導、男士支援等服務，並透過社區心理健康推廣、青年職涯導向、興趣康體活動等，促進居民交流，協助新遷入家庭融入社區。(陳彩新 黃翠婷)
-
-> 原文出處：[工聯東區服務中心開幕 助新遷家庭融入A區](https://www.tdm.com.mo/zh-hant/news/1271529)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾

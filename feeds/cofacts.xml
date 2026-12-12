@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-12T01:21:35.490000+00:00</updated>
+  <updated>2026-12-12T01:28:00.147000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,20 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/cofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/tkathafmrhfa</id>
+    <title>我是Hiyori 日和優選助理😊</title>
+    <updated>2026-12-12T01:28:00.147000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html">&lt;p&gt;我是Hiyori 日和優選助理😊&lt;/p&gt;
+&lt;p&gt;看到您有留下資料，想了解如何利用空閒時間增加收入，所以加您跟您聯繫～&lt;/p&gt;
+&lt;p&gt;想先確認一下，這邊是您本人嗎？回覆一個「是」就可以囉！&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://cofacts.tw/article/tkathafmrhfa"&gt;Cofacts 真的假的&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）&lt;br/&gt;須署名並以相同方式分享（CC BY-SA 4.0）；資料由公民協作產生、真偽由社群查核，公開轉載前請自行到 cofacts.tw 確認最新授權條款。&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
+    <link href="https://cofacts.tw/article/tkathafmrhfa"/>
+    <summary>我是Hiyori 日和優選助理😊</summary>
+    <published>2026-12-12T01:28:00.147000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/1lh9m0w0ttxel</id>
     <title>line的設定.最近很多人分享</title>
@@ -2070,24 +2084,5 @@
     <link href="https://cofacts.tw/article/3m3xvs02csmsq"/>
     <summary>台海若衝突，77%美國民眾支持台灣，23%不確定。</summary>
     <published>2026-12-10T09:55:47.354000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/12bzq1ergojmj</id>
-    <title>歡迎加入【嘉里大榮物流 Kerry TJ】官方 LINE🧡</title>
-    <updated>2026-12-10T09:50:27.719000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html">&lt;p&gt;歡迎加入【嘉里大榮物流 Kerry TJ】官方 LINE🧡&lt;/p&gt;
-&lt;p&gt;📦 貨件查詢｜掌握貨件進度&lt;/p&gt;
-&lt;p&gt;🚚 預約託運｜運費試算、快速寄件&lt;/p&gt;
-&lt;p&gt;🤖 AI 智慧客服｜輸入問題，即時為您解答&lt;/p&gt;
-&lt;p&gt;⚠️ 防詐提醒&lt;/p&gt;
-&lt;p&gt;請認明嘉里大榮官方管道，本公司未授權非關係企業使用本公司名義招攬或提供託運服務，請勿透過不明平台寄件。&lt;/p&gt;
-&lt;p&gt;🔗 加入官方 LINE 好友，讓物流服務更便利！&lt;/p&gt;
-&lt;p&gt;https://liff.line.me/1657484324-PbgU5dXR?ref=SZHRHPWE&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://cofacts.tw/article/12bzq1ergojmj"&gt;Cofacts 真的假的&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）&lt;br/&gt;須署名並以相同方式分享（CC BY-SA 4.0）；資料由公民協作產生、真偽由社群查核，公開轉載前請自行到 cofacts.tw 確認最新授權條款。&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
-    <link href="https://cofacts.tw/article/12bzq1ergojmj"/>
-    <summary>歡迎加入【嘉里大榮物流 Kerry TJ】官方 LINE🧡</summary>
-    <published>2026-12-10T09:50:27.719000+00:00</published>
   </entry>
 </feed>
