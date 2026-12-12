@@ -1,3 +1,13 @@
+### Rallies and recrimination in wake of brutal NY killing of Asian cook
+
+*2026-12-12 23:35*
+
+"National Jacky Liang Day" rallies are underway in the US in the wake of a brutal murder in New York City. The killing has set off a political blame game, with President Donald Trump among the loudest voices.
+
+> 原文出處：[Rallies and recrimination in wake of brutal NY killing of Asian cook](https://www.dw.com/en/rallies-and-recrimination-in-wake-of-brutal-ny-killing-of-asian-cook/a-80210725?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ### India, Canada end trade talks to cut tariffs, Carney says
 
 *2026-12-12 22:24*
@@ -185,16 +195,6 @@ Police are treating the shooting as a "targeted attack on the Muslim community."
 Donald Trump had earlier said that Vladimir Putin had agreed to two end-of-year ceasefires. It comes after Ukraine blamed Russia for a car bomb in Kyiv that killed a commander and other military personnel.
 
 > 原文出處：[Ukraine: Zelenskyy backs holiday ceasefires announced by Trump](https://www.dw.com/en/ukraine-zelenskyy-backs-holiday-ceasefires-announced-by-trump/live-80204878?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-### US winter traditions are on thin ice
-
-*2026-12-11 21:08*
-
-Winter is warming faster than any other season across much of the US. From snow days to winter traditions, what's disappearing as climate change makes temperatures rise?
-
-> 原文出處：[US winter traditions are on thin ice](https://www.dw.com/en/us-winter-traditions-are-on-thin-ice/a-80181495?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

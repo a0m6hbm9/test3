@@ -38,13 +38,13 @@ The EastEnders star and her professional dance partner Vito Coppola were due to 
 
 
 ---
-### Belgium's prime minister resigns after failed budget negotiations
+### Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US
 
-*2026-12-12 19:03*
+*2026-12-12 23:17*
 
-Bart De Wever quits after months of failed negotiations over the country's budget.
+More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of "Jacky" and better public safety.
 
-> 原文出處：[Belgium's prime minister resigns after failed budget negotiations](https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US](https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -108,6 +108,16 @@ The one-month-old calf is exploring a bigger enclosure, and the public can help 
 
 
 ---
+### Belgium's prime minister resigns after failed budget negotiations
+
+*2026-12-12 19:03*
+
+Bart De Wever quits after months of failed negotiations over the country's budget.
+
+> 原文出處：[Belgium's prime minister resigns after failed budget negotiations](https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ### Arrest made over Strictly Come Dancing lewd noises
 
 *2026-12-12 16:45*
@@ -145,16 +155,6 @@ A 17-year-old boy is arrested on suspicion of causing death by dangerous driving
 Bushell has spent 25 years as a sports present on BBC Breakfast and 37 years at the BBC and was a fan favourite Strictly Come Dancing competitor
 
 > 原文出處：[Sports presenter Mike Bushell leaving BBC after 37 years](https://www.bbc.co.uk/news/articles/c6e9k73r9243o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-### Outdated 'no water' advice for surgery patients scrapped by NHS
-
-*2026-12-12 00:11*
-
-Rather than stopping all fluid intake two hours before surgery, most patients will now be allowed to sip water right up to going under the knife, say new guidelines.
-
-> 原文出處：[Outdated 'no water' advice for surgery patients scrapped by NHS](https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -250,7 +250,7 @@ Manchester City's dramatic 3-3 draw against Chelsea sums up Enzo Maresca's side'
 ---
 ### More glory for Greaves with dominant win over Wade
 
-*2026-12-12 22:35*
+*2026-12-12 23:25*
 
 Beau Greaves dominates James Wade 3-0 for her first World Darts Championship victory, while scratch golfer Jack Drayton makes a dream debut.
 
@@ -278,16 +278,6 @@ Sale Sharks produce a superb performance to stun Leinster and hand the Irish pro
 
 
 ---
-### Lewis-Potter catches the eye in front of Tuchel
-
-*2026-12-12 19:54*
-
-Brentford defender Keane Lewis-Potter caps an eye-catching display against Fulham with a goal in front of England boss Thomas Tuchel.
-
-> 原文出處：[Lewis-Potter catches the eye in front of Tuchel](https://www.bbc.co.uk/sport/football/articles/c3qj5x9r1w2yo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ### 'Pathetic' and 'humiliating' - pressure increases on O'Neil after loss
 
 *2026-12-12 18:51*
@@ -298,10 +288,20 @@ Ipswich's defending against Newcastle is described as "pathetic" and "humiliatin
 
 
 ---
-### Rogers and Palmer shine against former club - Man City v Chelsea player ratings
+### Britain's Smith beaten by Bivol as two-weight world title dream dashed
 
-*2026-12-12 19:34*
+*2026-12-12 18:06*
 
-How Manchester City and Chelsea players rated in their thrilling 3-3 Premier League match.
+Callum Smith's dream of becoming a two-weight world champion looks over after he is comfortably outpointed by Dmitry Bivol.
 
-> 原文出處：[Rogers and Palmer shine against former club - Man City v Chelsea player ratings](https://www.bbc.co.uk/sport/football/articles/cme394w56vr9o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Britain's Smith beaten by Bivol as two-weight world title dream dashed](https://www.bbc.co.uk/sport/boxing/articles/cj3vg0en3d2qo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+### Chelsea hammer rivals Lionesses as London remains royal blue
+
+*2026-12-12 16:36*
+
+Chelsea teach London City Lionesses a bruising lesson about the top of the Women's Super League to keep bragging rights in the capital.
+
+> 原文出處：[Chelsea hammer rivals Lionesses as London remains royal blue](https://www.bbc.co.uk/sport/football/articles/c6wy0rp0levvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾

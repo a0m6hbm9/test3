@@ -1,3 +1,23 @@
+### Parents in this WA town are forced to choose between food and child care
+
+*2026-12-12 23:01｜Giulia Bertoglio*
+
+In Kununurra, where childcare fees have increased by hundreds of dollars a week, some parents have to choose between food, employment and early education.
+
+> 原文出處：[Parents in this WA town are forced to choose between food and child care](https://www.abc.net.au/news/2026-12-13/kununurra-childcare-centre-crisis-fee-rise-hours-cut/107489884)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+### How golden girl of the pool Lisa Curry found love with her king of rock
+
+*2026-12-12 23:00*
+
+When Mark Tabone made a post about fire extinguishers in a Kombi lovers' Facebook group, he wasn't expecting a reply from an Australian sporting icon. He also didn't anticipate it leading to enduring love and a second marriage for both of them.
+
+> 原文出處：[How golden girl of the pool Lisa Curry found love with her king of rock](https://www.abc.net.au/news/2026-12-13/love-story-lisa-curry-mark-tabone/107393176)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ### Parents urged to avoid dangerous e-bikes and e-scooters as Christmas gifts
 
 *2026-12-12 22:30｜Gavin McGrath*
@@ -225,23 +245,3 @@ Kristen Stewart is a big fan of Big Girls Don't Cry, Paloma Schneideman's award-
 Trauma, disadvantage and a love of music brought the Choir of Hard Knocks together when we first met them in 2006. The choir "family" remains as committed as ever to making sure every voice is heard.
 
 > 原文出處：[Twenty years later, we check in on the Choir of Hard Knocks](https://www.abc.net.au/news/2026-12-13/choir-of-hard-knocks-20-years-later/107420000)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-### Despite a sluggish first year, Australia’s social media ban is gaining fans
-
-*2026-12-12 18:00｜Clare Armstrong*
-
-Data from the first year of Australia’s landmark youth social media ban is not particularly exciting, but there are glimmers of change, and countries around the world are joining the experiment.
-
-> 原文出處：[Despite a sluggish first year, Australia’s social media ban is gaining fans](https://www.abc.net.au/news/2026-12-13/social-media-ban-anniversary-still-impactful-underwhelming/107489956)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-### Fiji exports 'Earth's finest water' as almost 100 communities run dry
-
-*2026-12-12 18:00｜Nick Sas, Lice Movono, and Romy Stephens*
-
-Boutique brand Fiji Water has come under criticism for exporting hundreds of millions of litres of water as Fiji suffers through an El Niño-induced drought — a system that climate scientists say is "extraordinary".
-
-> 原文出處：[Fiji exports 'Earth's finest water' as almost 100 communities run dry](https://www.abc.net.au/news/2026-12-13/pacific-el-nino-drought-fiji-water/107456062)｜授權：版權屬澳洲廣播公司（ABC）及公眾

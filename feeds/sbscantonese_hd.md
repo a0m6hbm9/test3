@@ -1,3 +1,13 @@
+### 【文化360】《廣州十三行》（二）
+
+*2026-12-13 10:00*
+
+清朝時期的廣州十三行，曾經是中國與西方世界進行貿易的重要窗口，其繁盛景象究竟如何？隨著中西貿易日益繁盛，廣州十三行的商人亦累積了龐大的財富。究竟當年廣州十三行的貿易規模有多大？十三行的商人又如何憑藉對外貿易致富？本集《文化360》，陳玉清將繼續講述廣州十三行的歷史，回顧昔日商船雲集、貨通海外的繁盛景象。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[【文化360】《廣州十三行》（二）](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/culture-360-the-thirteen-hongs-of-canton-part-2/hmt9p0jvi)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
 ### SBS廣東話新聞（2026 年 12 月 13 日）
 
 *2026-12-13 09:41*
@@ -985,13 +995,3 @@ Learn everyday English for asking about accessibility and access needs at an eve
 房地產數據公司 Cotality 最新資料顯示，全國樓市跌勢進一步加劇。全國住宅價格 11 月跌1.7%。自今年 4 月樓價高位以來，全國住宅價格中位數累計下跌約 8.1 萬元，跌幅 8.5%，是 1980 年代中期有紀錄以來，最大樓市跌勢。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[【全國樓價急跌】40年最大跌幅 八個月蒸發8.1萬元](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/house-price-slide-biggest-in-40-years/62cgu5zcd)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-### SBS廣東話新聞（2026 年 12 月 1 日）
-
-*2026-12-01 11:15*
-
-2026 年 12 月 1 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[SBS廣東話新聞（2026 年 12 月 1 日）](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-new-bulletin-20261201/rvb5hcnx3)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾

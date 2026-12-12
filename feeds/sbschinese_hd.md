@@ -1,3 +1,57 @@
+### 【享年117歲】全球最長壽英國人瑞離世 曾在香港創辦幼兒學校
+
+*2026-12-13 10:33*
+
+英國女士卡特姆 (Ethel Caterham) 於 1909 年出生，是英王愛德華七世在位期間出生的最後一名在世臣民。愛德華七世於 1910 年 5 月離世。
+
+![Woman in colourful blouse smiles at a camera while sitting on a chair](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F63%2F2b%2Feb352be2438baf5d59bd5191dab8%2F20250502170972515890-original.jpg&q=75)
+
+Published 13 December 2026 10:33 am
+
+保持全球最長壽在世人士紀錄的英國人瑞卡特姆 (Ethel Caterham) 離世，享年 117 歲。
+
+據追蹤全球最長壽人士的機構 LongeviQuest 表示，卡特姆周四早上在英國 Surrey 一間護理院於睡夢中安詳離世。
+
+卡特姆於 1909 年 8 月 21 日在英國 Hampshire 的 Shipton Bellinger 出生，是英王愛德華七世 (King Edward VII) 在位期間出生的最後一名在世臣民。愛德華七世於 1910 年 5 月離世。
+
+2026 年，英王查理斯三世在卡特姆度過 116 歲生日數周後，親身到位於薩里郡 Lightwater 的 Hallmark Lakeview 護理院探望她。
+
+卡特姆憶述查理斯於 1969 年獲冊封為威爾斯親王的情景，並對他說：「當年所有女孩子都迷戀你，想嫁給你。」
+
+兩人亦談及卡特姆在 1960 年代出席白金漢宮花園派對的美好回憶。
+
+2023 年，英國王室曾在官方社交媒體帳戶發布一段影片，記錄卡特姆收到英王送贈的生日賀卡，慶祝她 114 歲生日。
+
+卡特姆在第一次世界大戰爆發前五年出生，家中有八兄弟姊妹，她排行第七。
+
+1927 年，年僅 18 歲的卡特姆前往印度，為一個軍人家庭擔任住家保姆，直至 21 歲。
+
+1931 年，卡特姆在一次晚宴上認識日後的丈夫諾曼 (Norman)，他是英國陸軍中校，於 1976 年離世。
+
+兩夫婦曾在英國 Salisbury 居住，其後因諾曼的軍務調派，先後移居直布羅陀及香港。
+
+在香港生活期間，卡特姆創辦了一間幼兒學校，並養育兩名女兒，兩名女兒均較她早離世。
+
+她直至 97 歲仍有駕車，年過百歲仍喜歡打合約橋牌 (Contract Bridge)。
+
+2020 年，110 歲的卡特姆感染新冠病毒，其後康復，成為全球感染新冠病毒後康復的最年長人士之一。
+
+她其中一名姊妹格拉迪斯 (Gladys) 亦活至 104 歲。
+
+瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+Share this with family and friends
+
+SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
+> 原文出處：[【享年117歲】全球最長壽英國人瑞離世 曾在香港創辦幼兒學校](https://www.sbs.com.au/language/chinese/zh-hant/article/ethel-caterham-worlds-oldest-person-dies-aged-117-in-england/3hw60fbk5)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
 ### 【澳洲極端高溫】全國多地發熱浪及山火警告 各州何時降溫？
 
 *2026-12-13 09:33*
@@ -76,7 +130,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 12 December 2026 1:32 pm
 
-Updated 20 hrs ago, 1:59 pm
+Updated 21 hrs ago, 1:59 pm
 
 雖然移民人數下降，但政府從簽證費用的收入，預計將在一年內增加近 32%。由 2025-26 年度的 46.6 億元，增至 2026-27 年度的 61.4 億元，並會在 2029-30 年度，進一步攀升至 73.6 億元。這意味簽證費用將成為政府一項規模更大的收入來源，甚至超越主要銀行稅 (Major Bank Levy) 及煙草稅。
 
@@ -146,7 +200,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 12 December 2026 12:26 pm
 
-Updated 20 hrs ago, 1:53 pm
+Updated 21 hrs ago, 1:53 pm
 
 近日本地多間大型企業及公共機構相繼遭受網絡攻擊，引起外界關注網絡安全問題。
 
