@@ -1,3 +1,131 @@
+### 12:10
+
+*2026-12-12 16:17｜Cofacts 真的假的（社群查核資料）*
+
+12:10
+
+=
+
+goods.famiport.com.nsdbvr.top
+
+Threads
+
+— FamilyMart
+
+全家便利商店
+
+付款明細
+
+訂單編號
+
+GM5504580694
+
+訂單時間 2026-12-13 00:09:40
+
+付款方式 取貨付款
+
+訂單金額 $60.00
+
+完成下單
+
+訂單備註
+
+備註說明(限150字以内)
+
+25
+
+> 原文出處：[12:10](https://cofacts.tw/article/CjkLa6IBEY7yIwhpvZjO)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+### 12:16
+
+*2026-12-12 16:17｜Cofacts 真的假的（社群查核資料）*
+
+12:16
+
+goods.famiport.com.nsdbvr.top
+
+Threads
+
+24
+
+FamilyMart 全家便利商店
+
+訂單鎖定提示
+
+系統偵測到異常,訂單已被暫時鎖定
+
+結帳失敗!
+
+系統偵測到買家未通過【實名認證】導致訂單被鎖定。
+
+請點擊聯繫線上客服進行解除,超時將視為風險交易做
+
+永久凍結。
+
+訂單資訊
+
+訂單編號
+
+GM5504580694
+
+訂單時間
+
+2026-12-13 00:09:40
+
+商品名稱
+
+取貨付款60
+
+LINE
+
+聯絡線上客服
+
+> 原文出處：[12:16](https://cofacts.tw/article/CTkLa6IBEY7yIwhpvZjF)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+### 👇🏻請點選以下連結加入捐贈社
+
+*2026-12-12 15:53｜Cofacts 真的假的（社群查核資料）*
+
+👇🏻請點選以下連結加入捐贈社
+
+https://line.me/ti/g2/oxXS7JV5iL62qLcVx5BIcTHbvKQ51rBt-m8d1w?utm_source=invitation&utm_medium=link_copy&utm_campaign=default
+
+⚠️隨意取一個名稱，就可以加入👆🏻
+
+> 原文出處：[👇🏻請點選以下連結加入捐贈社](https://cofacts.tw/article/3a0wn399ylkcx)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+### https://youtube.com/shorts/q8arDiM5X2k?si=2-LzG-uylecsJZP8
+
+*2026-12-12 15:35｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/q8arDiM5X2k?si=2-LzG-uylecsJZP8
+
+> 原文出處：[https://youtube.com/shorts/q8arDiM5X2k?si=2-LzG-uylecsJZP8](https://cofacts.tw/article/7peznuj2jdme)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+### 沒有錯❌外籍移工生育❗️勞動部補助給［移工母嬰］安置費每月3.9萬元‼️四個月共計15.6萬元‼️
+
+*2026-12-12 15:31｜Cofacts 真的假的（社群查核資料）*
+
+沒有錯❌外籍移工生育❗️勞動部補助給［移工母嬰］安置費每月3.9萬元‼️四個月共計15.6萬元‼️
+
+若移工懷孕進入安置中心，1天有500元的安置費用、小孩出生後1天有800元的補助，（500+800）*30日=3.9萬元❗️安置中心每月可向勞動部請領3.9萬元。最高可領4個月共計15.6萬元❗️比政府補助給台灣人的生育補助10萬元還多‼️
+
+若小孩待在台灣至6歲，（800元/日*30日*12月*6年=安置中心可領走172.8萬元就安基金。
+
+https://m.youtube.com/shorts/abAVjfo6M14?ra=m
+
+> 原文出處：[沒有錯❌外籍移工生育❗️勞動部補助給［移工母嬰］安置費每月3.9萬元‼️四個月共計15.6萬元‼️](https://cofacts.tw/article/bhcwuypqxvog)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ### https://www.facebook.com/share/v/1Dr9rovQao/?mibextid=wwXIfr
 
 *2026-12-12 15:29｜Cofacts 真的假的（社群查核資料）*
@@ -2311,53 +2439,3 @@ LINE 搜尋官方客服帳號：@831pvgfl
 本通知為系統自動發送；請勿回復。
 
 > 原文出處：[【MIAU 法國皇家美妝/私密保養專家】](https://cofacts.tw/article/1ezs7d8ntefzh)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-### 重點貸款100萬實拿三成30萬,其他都被中間剝削走了
-
-*2026-12-11 06:46｜Cofacts 真的假的（社群查核資料）*
-
-重點貸款100萬實拿三成30萬,其他都被中間剝削走了
-
-> 原文出處：[重點貸款100萬實拿三成30萬,其他都被中間剝削走了](https://cofacts.tw/article/2ik0sasb9jrvv)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-### https://youtu.be/iuoP2y4y8Ng?si=wYpyxZelLygIlQq
-
-*2026-12-11 06:46｜Cofacts 真的假的（社群查核資料）*
-
-https://youtu.be/iuoP2y4y8Ng?si=wYpyxZelLygIlQq-
-
-> 原文出處：[https://youtu.be/iuoP2y4y8Ng?si=wYpyxZelLygIlQq](https://cofacts.tw/article/whtojhywrl39)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-### 這個女生罹患三種癌症還有心臟衰竭，自認活不了多久，自願去當間諜潛伏2年
-
-*2026-12-11 06:46｜Cofacts 真的假的（社群查核資料）*
-
-這個女生罹患三種癌症還有心臟衰竭，自認活不了多久，自願去當間諜潛伏2年
-
-> 原文出處：[這個女生罹患三種癌症還有心臟衰竭，自認活不了多久，自願去當間諜潛伏2年](https://cofacts.tw/article/3m6dprzyotsxb)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-### 用賣身契騙台灣人辦中國身份證再貸款不用還錢（違法，發現要取消台灣國籍的），回到台灣介入選舉，中間透過國民黨官員協助通關，不聽話做任務就會被自殺，親近家人輕則斷手…
-
-*2026-12-11 06:46｜Cofacts 真的假的（社群查核資料）*
-
-用賣身契騙台灣人辦中國身份證再貸款不用還錢（違法，發現要取消台灣國籍的），回到台灣介入選舉，中間透過國民黨官員協助通關，不聽話做任務就會被自殺，親近家人輕則斷手斷腳
-
-> 原文出處：[用賣身契騙台灣人辦中國身份證再貸款不用還錢（違法，發現要取消台灣國籍的），回到台灣介入選舉，中間透過國民黨官員協助通關，不聽話做任務就會被自殺，親近家人輕則斷手…](https://cofacts.tw/article/1i4v89avzib4z)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-### https://www.facebook.com/share/r/1F2yUkiUuQ/?mibextid=wwXIfr
-
-*2026-12-11 06:00｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/r/1F2yUkiUuQ/?mibextid=wwXIfr
-
-> 原文出處：[https://www.facebook.com/share/r/1F2yUkiUuQ/?mibextid=wwXIfr](https://cofacts.tw/article/2e3qrwg4cgyws)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

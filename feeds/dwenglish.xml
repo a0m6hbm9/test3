@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-12T15:28:00+00:00</updated>
+  <updated>2026-12-12T15:49:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,15 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/japan-fans-of-punch-gather-at-zoo-to-mourn-his-death/a-80208832?maca=en-rss-en-all-1573-rdf</id>
+    <title>Japan: Fans of Punch gather at zoo to mourn his death</title>
+    <updated>2026-12-12T15:49:00+00:00</updated>
+    <content type="html">&lt;p&gt;Hundreds gathered to pay tribute to the young macaque, who touched many around the world with his inseparable orangutan plushie. The news of his death prompted widespread grief in Japan and beyond.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.dw.com/en/japan-fans-of-punch-gather-at-zoo-to-mourn-his-death/a-80208832?maca=en-rss-en-all-1573-rdf"&gt;Deutsche Welle English（德國之聲英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬德國之聲（Deutsche Welle）及公眾&lt;br/&gt;DW 由德國聯邦政府及各州稅收資助；DW 條款原則上不允許全文轉載，本轉載註明出處並附原文連結，僅作資訊傳遞。&lt;br/&gt;🏛️ 公帑資助聲明：DW 由德國納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
+    <link href="https://www.dw.com/en/japan-fans-of-punch-gather-at-zoo-to-mourn-his-death/a-80208832?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Hundreds gathered to pay tribute to the young macaque, who touched many around the world with his inseparable orangutan plushie. The news of his death prompted widespread grief in Japan and beyond.</summary>
+    <published>2026-12-12T15:49:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/what-lgbtq-migrant-and-disability-communities-fear-under-afd/a-80198115?maca=en-rss-en-all-1573-rdf</id>
     <title>What LGBTQ+, migrant and disability communities fear under AfD</title>
@@ -180,15 +189,6 @@
     <link href="https://www.dw.com/en/france-pm-survives-no-confidence-votes-to-pass-2027-budget-by-decree/a-80200259?maca=en-rss-en-all-1573-rdf"/>
     <summary>French Prime Minister Sebastien Lecornu has survived two no-confidence votes as he attempts to pass his budget bit by bit using constitutional powers. He appeased the far-right National Rally with pension concessions.</summary>
     <published>2026-12-11T16:52:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/germany-vice-chancellor-klingbeil-to-step-down-as-spd-chief/a-80204626?maca=en-rss-en-all-1573-rdf</id>
-    <title>Germany: Vice Chancellor Klingbeil to step down as SPD chief</title>
-    <updated>2026-12-11T16:41:00+00:00</updated>
-    <content type="html">&lt;p&gt;Lars Klingbeil will not run for re-election as co-chair of Germany's Social Democratic Party, which is set to elect a new leadership duo in January. Klingbeil intends to continue as vice chancellor and finance minister.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.dw.com/en/germany-vice-chancellor-klingbeil-to-step-down-as-spd-chief/a-80204626?maca=en-rss-en-all-1573-rdf"&gt;Deutsche Welle English（德國之聲英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬德國之聲（Deutsche Welle）及公眾&lt;br/&gt;DW 由德國聯邦政府及各州稅收資助；DW 條款原則上不允許全文轉載，本轉載註明出處並附原文連結，僅作資訊傳遞。&lt;br/&gt;🏛️ 公帑資助聲明：DW 由德國納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
-    <link href="https://www.dw.com/en/germany-vice-chancellor-klingbeil-to-step-down-as-spd-chief/a-80204626?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Lars Klingbeil will not run for re-election as co-chair of Germany's Social Democratic Party, which is set to elect a new leadership duo in January. Klingbeil intends to continue as vice chancellor and finance minister.</summary>
-    <published>2026-12-11T16:41:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/new-afd-state-premier-shakes-berlin-s-political-establishment/a-80199242?maca=en-rss-en-all-1573-rdf</id>

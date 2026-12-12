@@ -18,13 +18,23 @@ The prime minister released a list of 54 events and meetings involving figures f
 
 
 ---
-### Gaza doctors save baby delivered from mother killed in Israeli air strike
+### BBC's enemies 'very strong', says former boss as he urges 'reasoned debate' on funding
 
-*2026-12-12 12:44*
+*2026-12-12 16:06*
 
-The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.
+Former director general Lord Hall backed proposals for a household levy to fund the corporation
 
-> 原文出處：[Gaza doctors save baby delivered from mother killed in Israeli air strike](https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[BBC's enemies 'very strong', says former boss as he urges 'reasoned debate' on funding](https://www.bbc.co.uk/news/articles/cvwy0lxn91ljo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+### Belgium's prime minister resigns after failed budget negotiations
+
+*2026-12-12 15:57*
+
+Bart De Wever quits after months of failed negotiations over the country's budget.
+
+> 原文出處：[Belgium's prime minister resigns after failed budget negotiations](https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -35,16 +45,6 @@ The latest attacks have shattered a sense of cautious optimism at the arrival of
 After the recent cold snap, temperatures are expected to rise over the weekend with some exceptionally mild weather early next week, as Simon King explains.
 
 > 原文出處：[UK set for exceptionally mild week as temperatures could soar to 17C](https://www.bbc.co.uk/weather/articles/c8g46w9rrr04o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-### Sports presenter Mike Bushell leaving BBC after 37 years
-
-*2026-12-12 11:48*
-
-Bushell has spent 25 years as a sports present on BBC Breakfast and 37 years at the BBC and was a fan favourite Strictly Come Dancing competitor
-
-> 原文出處：[Sports presenter Mike Bushell leaving BBC after 37 years](https://www.bbc.co.uk/news/articles/c6e9k73r9243o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -88,6 +88,16 @@ Seventeen people were abducted, murdered and secretly buried by the IRA but, dec
 
 
 ---
+### Sports presenter Mike Bushell leaving BBC after 37 years
+
+*2026-12-12 11:48*
+
+Bushell has spent 25 years as a sports present on BBC Breakfast and 37 years at the BBC and was a fan favourite Strictly Come Dancing competitor
+
+> 原文出處：[Sports presenter Mike Bushell leaving BBC after 37 years](https://www.bbc.co.uk/news/articles/c6e9k73r9243o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ### Outdated 'no water' advice for surgery patients scrapped by NHS
 
 *2026-12-12 00:11*
@@ -98,23 +108,23 @@ Rather than stopping all fluid intake two hours before surgery, most patients wi
 
 
 ---
-### Burnham insists 10-year-plan will show he can face up to decisions
+### Ryanair and Jet2 hit by data breach on 575,000 passengers
 
-*2026-12-12 06:00*
+*2026-12-12 11:14*
 
-The prime minister is due to set out his long-term vision for the country next week.
+Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their "limited personal data" impacted
 
-> 原文出處：[Burnham insists 10-year-plan will show he can face up to decisions](https://www.bbc.co.uk/news/articles/cm5y1zypdy9no?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Ryanair and Jet2 hit by data breach on 575,000 passengers](https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-### Fury and Joshua - the end of an era, but not the farewell boxing wanted
+### Gaza doctors save baby delivered from mother killed in Israeli air strike
 
-*2026-12-12 06:21*
+*2026-12-12 12:44*
 
-Anthony Joshua and Tyson Fury brought the curtain down on a golden era of British heavyweight boxing but it was not the farewell boxing wanted, writes Kal Sajad.
+The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.
 
-> 原文出處：[Fury and Joshua - the end of an era, but not the farewell boxing wanted](https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Gaza doctors save baby delivered from mother killed in Israeli air strike](https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -125,16 +135,6 @@ Anthony Joshua and Tyson Fury brought the curtain down on a golden era of Britis
 The baby's father says doctors thought his son had flu and a heat rash and sent him home.
 
 > 原文出處：[Parents want answers over death of baby sent home from hospital twice](https://www.bbc.co.uk/news/articles/c81dvyl5w21qo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-### Ex-Catalan president renews independence call after returning to Spain from exile
-
-*2026-12-12 13:56*
-
-Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.
-
-> 原文出處：[Ex-Catalan president renews independence call after returning to Spain from exile](https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -228,10 +228,20 @@ Happy homemaker or modern-day submission? Poppy Jay steps inside the world of tr
 
 
 ---
-### Joshua beats Fury as Cardiff superfight disappoints fans
+### Fury and Joshua - the end of an era, but not the farewell boxing wanted
 
-*2026-12-12 04:30*
+*2026-12-12 06:21*
 
-Anthony Joshua outpointed a subdued Tyson Fury to become a three-time heavyweight world champion on an anticlimactic night in Cardiff, with British boxing's defining modern rivalry ending to a chorus of jeers.
+Anthony Joshua and Tyson Fury brought the curtain down on a golden era of British heavyweight boxing but it was not the farewell boxing wanted, writes Kal Sajad.
 
-> 原文出處：[Joshua beats Fury as Cardiff superfight disappoints fans](https://www.bbc.co.uk/sport/boxing/videos/crd619jj0dl0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Fury and Joshua - the end of an era, but not the farewell boxing wanted](https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+### 'That hurts a lot' - emotional Joshua reflects on beating Fury
+
+*2026-12-12 09:12*
+
+Anthony Joshua reflects on beating Tyson Fury, paying tribute to the friends he lost in a car crash and saying that he's not ready to retire.
+
+> 原文出處：['That hurts a lot' - emotional Joshua reflects on beating Fury](https://www.bbc.co.uk/sport/boxing/videos/ck0jxl914w7go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾

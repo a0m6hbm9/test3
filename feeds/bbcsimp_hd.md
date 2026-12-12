@@ -26,7 +26,7 @@
 
 事發後，不少日本民眾到車站外悼念和獻花，當中也有中國留學生和在日華人。
 
-![紐約市布魯克林區，地鐵D線漢密爾頓堡大道車站，市民在月台上一根柱子上張貼梁傑財的遺像敬獻鮮花致哀（中新社圖片10/12/2026）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe7e7%2Flive%2F69927200-f52b-11f1-a177-cdd300155b36.jpg.webp&q=75)
+![一名男子頭戴寫有「生日快樂」的金色紙皇冠，坐在室內捧着一個插有點燃蠟燭的生日蛋糕，父母站在他兩旁。](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fbfbc%2Flive%2F111c0fa0-f3c3-11f1-aa6d-cfaee771ca81.jpg.webp&q=75)
 
 在東京就讀語言學校的中國留學生小李是其中一位，他說看到新聞報導後他感到非常難過。「她跟我的年紀是一樣的，都是19歲。」小李告訴BBC中文。
 
@@ -142,7 +142,7 @@ UHoai Chhoa也有點擔心，之後會否再發生針對中國人的暴力事件
 
 他在BBC廣播電台第四台晨間新聞節目《今日》（Today, BBC Radio 4）中表示，他能夠利用這些漏洞存取資料，在某些情況下甚至能夠批准或拒絕簽證申請，而這類攻擊可能暴露出「對全球旅行更廣泛的影響」。
 
-![紐約市布魯克林區，地鐵D線漢密爾頓堡大道車站，市民在月台上一根柱子上張貼梁傑財的遺像敬獻鮮花致哀（中新社圖片10/12/2026）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe7e7%2Flive%2F69927200-f52b-11f1-a177-cdd300155b36.jpg.webp&q=75)
+![一名男子頭戴寫有「生日快樂」的金色紙皇冠，坐在室內捧着一個插有點燃蠟燭的生日蛋糕，父母站在他兩旁。](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fbfbc%2Flive%2F111c0fa0-f3c3-11f1-aa6d-cfaee771ca81.jpg.webp&q=75)
 
 他補充說，這項研究歷時數月，而且「完全是手動進行，使用傳統工具和技術」。
 
@@ -380,7 +380,7 @@ Muse今年9月在美國率先推出，隨後10月底在英國推出，歐盟27�
 
 台灣和香港在12月10日開放使用。而中國大陸、澳門仍未開放使用。
 
-![紐約市布魯克林區，地鐵D線漢密爾頓堡大道車站，市民在月台上一根柱子上張貼梁傑財的遺像敬獻鮮花致哀（中新社圖片10/12/2026）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe7e7%2Flive%2F69927200-f52b-11f1-a177-cdd300155b36.jpg.webp&q=75)
+![一名男子頭戴寫有「生日快樂」的金色紙皇冠，坐在室內捧着一個插有點燃蠟燭的生日蛋糕，父母站在他兩旁。](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fbfbc%2Flive%2F111c0fa0-f3c3-11f1-aa6d-cfaee771ca81.jpg.webp&q=75)
 
 香港資訊科技商會榮譽會長方保僑向BBC中文表示，人工智能代理可以理解為「一位能夠代辦事情的數碼助手」，它與一般聊天機械人不同，不只回答問題或提供建議，更能在取得用戶同意後理解目標、拆解步驟、調用不同工具，並代為完成任務。
 
@@ -1384,7 +1384,7 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 這條評論快速吸引使用簡體中文用戶的質詢。有人說，「你不是關心他，你只是被罵怕了」。谷愛凌則直接在評論區回覆這一條稱：「希望你也能進步」。
 
-![紐約市布魯克林區，地鐵D線漢密爾頓堡大道車站，市民在月台上一根柱子上張貼梁傑財的遺像敬獻鮮花致哀（中新社圖片10/12/2026）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe7e7%2Flive%2F69927200-f52b-11f1-a177-cdd300155b36.jpg.webp&q=75)
+![一名男子頭戴寫有「生日快樂」的金色紙皇冠，坐在室內捧着一個插有點燃蠟燭的生日蛋糕，父母站在他兩旁。](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fbfbc%2Flive%2F111c0fa0-f3c3-11f1-aa6d-cfaee771ca81.jpg.webp&q=75)
 
 這條來自谷愛凌本人的回應迅速引發新一輪批評，不少網民認為，她將矛頭指向要求發聲的人，而非施暴者。
 

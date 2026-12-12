@@ -1,3 +1,13 @@
+### Japan: Fans of Punch gather at zoo to mourn his death
+
+*2026-12-12 15:49*
+
+Hundreds gathered to pay tribute to the young macaque, who touched many around the world with his inseparable orangutan plushie. The news of his death prompted widespread grief in Japan and beyond.
+
+> 原文出處：[Japan: Fans of Punch gather at zoo to mourn his death](https://www.dw.com/en/japan-fans-of-punch-gather-at-zoo-to-mourn-his-death/a-80208832?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ### What LGBTQ+, migrant and disability communities fear under AfD
 
 *2026-12-12 15:28*
@@ -185,16 +195,6 @@ EU leaders had hoped to agree on the bloc's next budget before the end of the ye
 French Prime Minister Sebastien Lecornu has survived two no-confidence votes as he attempts to pass his budget bit by bit using constitutional powers. He appeased the far-right National Rally with pension concessions.
 
 > 原文出處：[France: PM survives no-confidence votes to pass 2027 budget by decree](https://www.dw.com/en/france-pm-survives-no-confidence-votes-to-pass-2027-budget-by-decree/a-80200259?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-### Germany: Vice Chancellor Klingbeil to step down as SPD chief
-
-*2026-12-11 16:41*
-
-Lars Klingbeil will not run for re-election as co-chair of Germany's Social Democratic Party, which is set to elect a new leadership duo in January. Klingbeil intends to continue as vice chancellor and finance minister.
-
-> 原文出處：[Germany: Vice Chancellor Klingbeil to step down as SPD chief](https://www.dw.com/en/germany-vice-chancellor-klingbeil-to-step-down-as-spd-chief/a-80204626?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
