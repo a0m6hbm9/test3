@@ -340,15 +340,26 @@ def extract_published(ctx, soup, url):
         except ValueError:
             pass
     # 正文開頭嘅撰稿日期線（例如「金边2026年12月8日」）
-    head_text = " ".join(p.get_text(" ", strip=True) for p in soup.find_all("p")[:8])
-    head_text = re.sub(r"(\d)\s+(年|月|日)", r"\1\2", head_text)
-    head_text = re.sub(r"(年|月)\s+(\d)", r"\1\2", head_text)
-    m = re.search(r"((?:19|20)\d\d)年(\d{1,2})月(\d{1,2})日", head_text)
-    if m:
+    # 撰稿日期線只認段落開頭（容許短前綴如城市名，APS 首段「2026年十二月9日 周三 17:33 阿尔及尔——」）；
+    # 年份要接近當下——內文提到嘅歷史事件日期（「1960年12月11日」嗰種）唔係發布日期，唔好誤抽
+    _CN_MONTHS = {"一": 1, "二": 2, "三": 3, "四": 4, "五": 5, "六": 6, "七": 7, "八": 8, "九": 9, "十": 10, "十一": 11, "十二": 12}
+    _min_year = datetime.now(timezone.utc).year - 1
+    for _p in soup.find_all("p")[:8]:
+        _txt = re.sub(r"\s+", " ", _p.get_text(" ", strip=True)).strip()
+        _txt = re.sub(r"(\d)\s+(年|月|日)", r"\1\2", _txt)
+        _txt = re.sub(r"(年|月)\s+(\d)", r"\1\2", _txt)
+        _m = re.match(r"^\s*[^\d]{0,16}?((?:19|20)\d\d)年(\d{1,2}|[一二三四五六七八九十]{1,3})月(\d{1,2})日", _txt)
+        if not _m or int(_m.group(1)) < _min_year:
+            continue
+        _mon = int(_m.group(2)) if _m.group(2).isdigit() else _CN_MONTHS.get(_m.group(2))
+        if not _mon:
+            continue
+        _t_m = re.search(r"(\d{1,2}):(\d{2})(?::(\d{2}))?", _txt[_m.end():])
+        _hh, _mm, _ss = (int(_t_m.group(1)), int(_t_m.group(2)), int(_t_m.group(3) or 0)) if _t_m else (0, 0, 0)
         try:
-            return datetime(int(m.group(1)), int(m.group(2)), int(m.group(3)), tzinfo=timezone.utc)
+            return datetime(int(_m.group(1)), _mon, int(_m.group(3)), _hh, _mm, _ss, tzinfo=timezone.utc)
         except ValueError:
-            pass
+            continue
     h1_tag = soup.find("h1")
     if h1_tag and h1_tag.parent:
         scope_text = h1_tag.parent.get_text(" ", strip=True)[:800]
@@ -356,7 +367,7 @@ def extract_published(ctx, soup, url):
         scope_text = re.sub(r"(年|月)\s+(\d)", r"\1\2", scope_text)
         for cand in re.findall(r"\d{4}年[一二三四五六七八九十]{1,3}月\d{1,2}日(?:\s*\d{1,2}:\d{2})?|\d{1,2}/\d{1,2}/\d{4}(?:\s+\d{1,2}:\d{2})?|\d{4}[-/]\d{1,2}[-/]\d{1,2}(?:[ T]\d{1,2}:\d{2})?", scope_text):
             parsed = parse_date(cand)
-            if parsed:
+            if parsed and parsed.year >= _min_year:
                 return parsed
     url_date = re.search(r"/(2\d{3})/(\d{1,2})/", url)
     if url_date:

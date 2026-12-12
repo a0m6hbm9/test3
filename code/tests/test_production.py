@@ -725,6 +725,26 @@ class JinaSummaryAndMdTimeTests(unittest.TestCase):
         self.assertNotIn("English bullet", body)
         self.assertLess(body.index("本摘要由AI辅助生成，仅供参考"), body.index("直連正文第一段"))
 
+    def test_extract_published_aps_dateline_chinese_month(self):
+        # APS 首段 dateline 用漢字月份（2026年十二月9日），唔好跌落去撞中內文 1960 歷史日期
+        from bs4 import BeautifulSoup
+        import _engine
+
+        ctx = _engine.Ctx(slug="apsdz", source="S", site_name="", source_url="", license="")
+        html = ("<html><body><article>"
+                "<p>2026年十二月9日 周三 17:33 阿尔及尔——共和国总统纪念1960年12月11日示威游行66周年致辞，活动在阿尔及举行。</p>"
+                "<p>第二段正文內容，繼續講述紀念活動嘅詳細情況同背景資料，夠長。</p>"
+                "</article></body></html>")
+        dt = _engine.extract_published(ctx, BeautifulSoup(html, "lxml"), "https://www.aps.dz/cn/x/mx0001-test")
+        self.assertIsNotNone(dt)
+        self.assertEqual((dt.year, dt.month, dt.day, dt.hour, dt.minute), (2026, 12, 9, 17, 33))
+        # 得歷史日期嗰陣唔好誤抽做發布日期
+        html2 = ("<html><body><article>"
+                 "<p>纪念1960年12月11日示威游行，本文回顧當年歷史背景同相關事件經過，內容夠長。</p>"
+                 "</article></body></html>")
+        dt2 = _engine.extract_published(ctx, BeautifulSoup(html2, "lxml"), "https://www.aps.dz/cn/x/mx0002-test")
+        self.assertTrue(dt2 is None or dt2.year >= 2025)
+
     def test_build_markdown_datetime_meta(self):
         from datetime import datetime, timezone
 
