@@ -316,203 +316,27 @@ TVBS民調顯示，過半數藍營支持者認為現任國民黨主席鄭麗文�
 
 
 ---
-## 輝達股價跌破黃仁勳復職前價位　市場疑慮加深 | 證券
+## 陽明山磁山協會信徒疑遭虐死案　5被告遭羈押禁見 | 社會
 
-*2026-12-11*
+*2026-12-12*
 
-輝達股價跌破黃仁勳復職前價位 市場疑慮加深
+![圖為士林地方法院大門。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20260617%2F1200x900_wmky_552024130308_202504230093000000.jpg&q=70)
 
-（中央社紐約11日綜合外電報導）在外界對輝達（Nvidia）執行長黃仁勳與一名疑似中國間諜有染的疑慮加深之際，輝達股價今天跌破黃仁勳復職前的價位，延續近期跌勢。
+（中央社記者 林長順 台北12日電）台北市陽明山磁山協會林姓信徒疑遭虐死案，士林地檢署2日聲請羈押禁見周姓主嫌獲准，士林地方法院裁定4名林姓被告、賴姓被告交保，高院發回更裁。士院昨天審理後，裁定5名被告羈押禁見。
 
-法新社報導，在格林威治時間14時45分左右，輝達股價下跌0.4%，報125.14美元，稍早曾一度跌破124美元。
+士檢接獲台北市警察局士林分局通報，指稱陽明山磁山育禾觀音協會周姓負責人涉嫌假借宗教名義斂財，並私行拘禁及凌虐信徒致死。檢警共組專案小組偵辦。
 
-在黃仁勳意外回任執行長前的那個週五（11月20日），輝達收在125.53美元。（編譯：）1151211
+檢警調查，被害人林姓女子從事公職，數年前因民俗療法而接觸該協會，隨後認識周女並成為信徒，因誠心信仰欲入住，還捐出新台幣200萬元積蓄。未料，110年間林女卻遭凌虐、囚禁致死，相關人員還聯手葬儀社，營造林女在家中死亡的假象。
 
-防堵晶片流入中國 輝達改營運模式變身全球AI守門人
+周女等人當時聲稱，林女是因長期茹素才營養不良致死。檢警掌握新事證後，針對該命案重啟調查，發現林女實際上疑遭虐死。士檢2日指揮警方兵分13路搜索，並拘提周女等17名被告到案。
 
-Anthropic示警自動化研發風險 批科技巨頭不懂AI本質
+檢察官訊問後，認為周女涉犯傷害、遺棄、私行拘禁致死、詐欺取財、公益侵占等罪嫌；4名林姓死者家屬涉犯傷害、遺棄、私行拘禁致死等罪嫌；賴姓被告涉犯詐欺取財、公益侵占等罪嫌，6名被告犯嫌重大，有湮滅證據、勾串共犯、反覆實施之虞，向法院聲請羈押禁見。
 
----
+其餘被告依涉案情節，分別諭知3萬元至15萬元具保候傳，或命限制住居及限制出境、出海。
 
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+士林地方法院3日裁定周女羈押禁見，4名林姓被告及賴姓被告分別以新台幣20萬元、10萬元不等金額交保，並限制出境、出海8個月。士檢不服，提起抗告。台灣高等法院撤銷原裁定，發回更裁。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[輝達股價跌破黃仁勳復職前價位　市場疑慮加深 | 證券](https://www.cna.com.tw/news/afe/202612110292.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 川習4會前　中美舉行國防部工作會晤 | 兩岸
-
-*2026-12-11*
-
-（中央社台北11日電）在今年第4次美中元首「川習會」即將登場前，中國官方今天公布，第20次中美國防部工作會晤10日至11日在北京舉行，會中對於落實兩國元首重要共識等交換意見。
-
-中國國防部官方微信公眾號公布，中共中央軍委國際軍事合作辦公室領導與美國國防部助理國防部長幫辦共同主持此次會晤。
-
-中國國防部表示，雙方就落實中美兩國元首重要共識、保持中美兩軍關係穩定發展、下階段兩軍交往及共同關心的問題深入交換意見。（編輯：/廖文綺）1151211
-
-中國駐美大使謝鋒預告 川習四會G20期間有望登場
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[川習4會前　中美舉行國防部工作會晤 | 兩岸](https://www.cna.com.tw/news/acn/202612110291.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 歐洲政要接連訪中 分析：G20峰會前爭取外交地位 | 兩岸
-
-*2026-12-11*
-
-（中央社台北11日電）20國集團（G20）邁阿密峰會召開在即，德國、波蘭及法國政要本週接連訪中，討論經貿與歐洲安全問題。新加坡聯合早報今天引述學者分析，歐洲政要是為在G20峰會前爭取外交地位，避免被邊緣化，也是為了在對中競爭加劇之際維護自身利益。
-
-新加坡聯合早報報導，法國外長巴霍（Jean-Noel Barrot）10日訪中並與中國外交部長王毅會晤。據中國外交部通稿，雙方談及中歐經貿摩擦，王毅呼籲避免正常合作泛安全化、政治化。巴霍則說，歐洲不願打貿易戰，主張通過對話磋商妥處分歧。
-
-他是繼德國外長瓦德福（Johann Wadephul）和波蘭總理圖斯克（Donald Tusk）後，本週第3位訪中的歐洲政要。
-
-這輪密集訪問，恰逢美中俄元首三方會晤後幾週，以及G20下週舉行前。報導指出，從德、波、法3國政要表態來看，確保歐洲參與涉及自身安全的談判，尤其是俄烏和平進程，是這輪接觸的主要訴求之一。
-
-瓦德福7日與王毅會談後說，兩人一致認為，關乎歐洲未來的談判必須有歐洲參與。圖斯克8日與中國國家主席習近平會晤後說，樂見「中國認為波蘭理應參與所有涉及烏克蘭、俄羅斯及歐洲未來的討論」。巴霍訪中期間也敦促中國協助防止俄烏戰爭升級。
-
-報導引述美國非營利智庫解釋性研究與科學預測中心（CERSP）歐洲—亞洲專案主任唐茲（James Downes）表示，深圳中美俄三方會晤加劇了歐洲對自身被邊緣化的擔憂。歐洲政要此時密集訪中，主要是為了在G20峰會前爭取有利的外交位置，確保自身在俄烏戰爭、貿易及關鍵礦產等議題上的訴求受到重視。
-
-北京外國語大學歐盟與區域發展研究中心主任崔洪建指出，歐洲也擔心中美俄三方互動演變成長期的「大國共治」機制，希望通過與北京接觸，了解大國關係演變對自身利益的影響。
-
-此外，歐盟9日公布一系列被認為主要針對中國的貿易防禦措施。唐茲分析，這反映布魯塞爾希望在保持對話的同時，降低對中依賴風險、防範經濟脅迫，並增強對中談判籌碼。
-
-崔洪建則指出，歐洲各國正在歐盟整體立場與本國利益之間尋求平衡，希望在保持接觸的前提下與中國競爭，而非走向脫鉤或對立，這意味著「去風險而非脫鉤」已從經貿政策延伸至外交層面。
-
-唐斯評估，從成果來看，中歐在貿易失衡、關鍵原材料出口管制及俄烏問題上仍未見突破。這些訪問的價值在於釋放外交訊號、保持溝通管道暢通，以及為雙方領導人會晤鋪路。
-
-報導指出，傳歐盟執行委員會主席范德賴恩（Ursula von der Leyen）和歐盟理事會主席柯斯塔（Antonio Costa）正尋求在G20峰會期間與習近平會晤，但會晤尚未敲定。
-
-唐斯預計，若歐中會晤，有望在關鍵礦產出口許可及氣候合作等議題上取得進展，但產能過剩及對俄關係等分歧仍難以化解，「防止歐中關係進一步惡化，是現階段最現實的目標」。（編輯： 廖文綺 /馮昭）1151211
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[歐洲政要接連訪中 分析：G20峰會前爭取外交地位 | 兩岸](https://www.cna.com.tw/news/acn/202612110290.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 夫妻攻擊超商店員、砸茶葉蛋鍋　新北警逮捕送辦 | 社會
-
-*2026-12-11*
-
-夫妻攻擊超商店員、砸茶葉蛋鍋 新北警逮捕送辦
-
-![新北市中和區一對年輕夫妻11日晚間疑不滿超商店員態度，不僅破壞店內商品，更徒手攻擊店員、丟擲茶葉蛋鍋等，導致店員輕微燙傷，店內更是一片狼藉。（翻攝畫面）中央社記者曹亞沿傳真 115年12月11日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261211%2F1598x900_wmky_0_C20261211000174.jpg&q=75)
-
-新北市中和區一對年輕夫妻11日晚間疑不滿超商店員態度，不僅破壞店內商品，更徒手攻擊店員、丟擲茶葉蛋鍋等，導致店員輕微燙傷，店內更是一片狼藉。（翻攝畫面）中央社記者曹亞沿傳真 115年12月11日
-
-（中央社記者新北11日電）1對夫妻今天晚間疑不滿新北市中和區中山路3段某超商店員態度，出手攻擊，還向對方砸茶葉蛋鍋，導致店員輕微燙傷。警方立即依現行犯逮捕2人，依傷害、毀損等罪送辦。
-
-新北市政府警察局中和分局獲報後，立即派巡邏員警到場，經查陳姓男子及林姓女子認為蔡姓店員態度不佳，不僅毀損店內商品，還徒手攻擊蔡姓男子，甚至拿起店內茶葉蛋鍋砸向對方，鍋內熱湯潑灑一地，也造成蔡姓男子臉部紅腫、手部輕微燙傷。
-
-員警到場後立即將這對夫妻依傷害現行犯逮捕，帶返派出所偵訊。受傷店員到亞東紀念醫院驗傷治療，將提告傷害、毀損與妨害名譽等罪，全案警詢後移請台灣新北地方檢察署偵辦。（編輯：李明宗）1151211
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[夫妻攻擊超商店員、砸茶葉蛋鍋　新北警逮捕送辦 | 社會](https://www.cna.com.tw/news/asoc/202612110289.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 基輔汽車爆炸案釀4死含軍官　烏克蘭指控俄羅斯主使 | 國際
-
-*2026-12-11*
-
-基輔汽車爆炸案釀4死含軍官 烏克蘭指控俄羅斯主使
-
-（中央社基輔11日綜合外電報導）烏克蘭首都基輔市中心今天發生一起汽車爆炸事件，造成4人喪生，死者包括軍方高階官員，烏克蘭指控，俄羅斯是幕後黑手。
-
-法新社報導，這起爆炸事件發生於上午接近中午時分，地點在基輔熱門地段維利卡·日托米爾斯卡街（Velyka Zhytomyrska Street），附近有多間大使館及餐廳。
-
-法新社記者在現場目擊兩具遺體，屍身旁邊是一輛遭火燒得焦黑的汽車殘骸。多名官員表示，這起爆炸奪走4條人命。
-
-烏克蘭安全局（SBU）在社群平台Telegram指出：「烏克蘭安全局已將今天基輔市中心爆炸事件定調為恐怖攻擊，並認為這是俄羅斯聯邦破壞烏克蘭穩定的系統性政策之一環。」（編譯：）1151211
-
-普丁年度記者會甫結束 澤倫斯基控俄軍彈襲烏克蘭
-
-澤倫斯基示警：俄擬在飛地加里寧格勒部署逾4萬兵力
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[基輔汽車爆炸案釀4死含軍官　烏克蘭指控俄羅斯主使 | 國際](https://www.cna.com.tw/news/aopl/202612110288.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 彰捷路網修正須新縣長確認？鐵道局：綜合考量 | 地方
-
-*2026-12-11*
-
-（中央社記者 吳哲豪 、黃巧雯彰化11日電）彰化縣長王惠美說，鐵道局審彰捷整體路網的會議記錄，要求彰化縣政府須先「與新任首長確認」修正意見後再提報，政治凌駕專業；鐵道局說，綜合考量，非增設審查要件。
-
-王惠美今天透過社群網站臉書（Facebook）表示，4日交通部鐵道局審彰化捷運整體路網會議記錄中，要求縣府後續須先「與新任首長確認」整體路網修正意見後再提報。
-
-她說，新縣長雖已選出，但現任縣長任期尚未屆滿，縣府仍依法執行各公務，難道現階段行政作業也須先取得尚未就任的新任首長確認？何況會議記錄中呈現，沒任何審查委員提這項意見，為何最後成為結論？重大建設應回歸專業審查，不應假行政權政治干擾。
-
-鐵道局告訴中央社記者，依大眾捷運系統建設及周邊土地開發計畫申請與審查作業要點規定，捷運整體路網規劃應考量地方都市發展願景、運輸需求、路網分期發展及財源籌措等事項，這次彰化縣府提報整體路網為民國108年備查後首次修正，調整幅度較大，審查委員就部分路網必要性及可行性提相關意見。
-
-鐵道局說，綜合考量地方長期發展需求、財政負擔及計畫執行可行性，經與會委員形成共識，建議縣府於修正計畫時與新任首長確認後續推動方向，以維持計畫推動延續性及公共資源有效運用，非增設審查要件。（編輯：李明宗）1151211
+士院昨天重開聲押庭後，認為5名被告涉犯傷害致死、私行拘禁致死、詐欺取財等罪，犯罪嫌疑重大，且有勾串共犯之虞，裁定羈押，並禁止接見通信，但不禁止收受物件。（編輯：徐睿承）1151212
 
 ---
 
@@ -530,7 +354,267 @@ Anthropic示警自動化研發風險 批科技巨頭不懂AI本質
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[彰捷路網修正須新縣長確認？鐵道局：綜合考量 | 地方](https://www.cna.com.tw/news/aloc/202612110287.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+> 原文出處：[陽明山磁山協會信徒疑遭虐死案　5被告遭羈押禁見 | 社會](https://www.cna.com.tw/news/asoc/202612120003.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 科技股跌深反彈　美股多數收紅 | 證券
+
+*2026-12-12*
+
+（中央社紐約11日綜合外電報導）華爾街科技股經歷一週動盪走勢後，跌深反彈，加上油價重挫影響，美股今天多數收紅。
+
+道瓊工業指數終場下跌154.71點，或0.31%，收在48993.88點。
+
+標準普爾500指數上漲19.60點，或0.28%，收在7066.17點。
+
+以科技股為主的那斯達克指數上漲253.62點，或1.09%，收在23587.96點。
+
+費城半導體指數上漲372.895點，或4.24%，收在9167.840點。（編譯：）1151212
+
+AI疑慮與升息預期夾擊 美股收盤盡墨道瓊跌逾1500點
+
+美股盤中重挫 道瓊跌近1200點、標普那指下滑約2%
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[科技股跌深反彈　美股多數收紅 | 證券](https://www.cna.com.tw/news/afe/202612120010.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 市場交易清淡　油價跌至8月初以來最低 | 產經
+
+*2026-12-12*
+
+（中央社紐約11日綜合外電報導）波斯灣原油出口強勁，投資者紛紛撤離原油市場，油價今天大幅走弱，西德州中級原油期貨價格創8月初以來最低。
+
+紐約市場西德州中級原油的1月期貨價格重挫5.8%，收在每桶77.20美元。
+
+倫敦市場北海布倫特原油的2月期貨價格大跌6%，收在每桶84.77美元。（編譯：）1151212
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[市場交易清淡　油價跌至8月初以來最低 | 產經](https://www.cna.com.tw/news/afe/202612120009.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 美國密爾瓦基市伊斯蘭中心傳槍擊　媒體：1死1傷 | 國際
+
+*2026-12-12*
+
+（中央社華盛頓11日綜合外電報導）美國警方今天接獲通報，指威斯康辛州密爾瓦基市（Milwaukee）一處伊斯蘭中心發生槍擊事件，隨即派員前往處理。當地電視台WISN引述消息人士指出，有2人遭槍擊，目擊者表示，攻擊者已經死亡。
+
+密爾瓦基伊斯蘭協會（Islamic Society of Milwaukee）執行主任艾塔（Othman Atta）告訴WISN，他接獲中心內人士通知，1名身穿迷彩服的男子試圖闖入中心，但遭保全人員開槍擊中。
+
+美國廣播公司新聞網（ABC News）引述聽取簡報官員所提供的初步資訊報導，密爾瓦基市一處伊斯蘭中心發生槍擊案，造成1人死亡、1人受傷。
+
+ABC News報導，攻擊者據信已經死亡。（編譯： 徐睿承 ）1151212
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[美國密爾瓦基市伊斯蘭中心傳槍擊　媒體：1死1傷 | 國際](https://www.cna.com.tw/news/aopl/202612120008.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## AI恐威脅數位加密防線　OpenAI推新模型並強化安全性 | 科技
+
+*2026-12-12*
+
+（中央社舊金山11日綜合外電報導）人工智慧（AI）模型自主作業能力持續提升，可能衝擊數位系統加密安全的疑慮也日益升高。ChatGPT開發商OpenAI今天推出新一代模型GPT-6.3 Astra，新增可對單一問題持續運作超過一天的功能，並強調提升效率之餘，也將安全性列為優先考量。
+
+綜合法新社和路透社報導，OpenAI推出旗艦AI模型新版本，旨在追趕競爭對手Anthropic，但外界對這項技術恐破解保護電腦系統加密機制的憂慮也加深。
+
+這款GPT-6.3 Astra新模型問世之際，業界內外要求放緩先進AI研究的呼聲愈來愈高，擔心相關研究可能導致所謂的「遞迴式自我改進」（recursive self-improvement，RSI），也就是AI模型能在沒有人類監督下，自行創造出新的版本。
+
+OpenAI執行長阿特曼（Sam Altman）今天在媒體簡報會上說：「我不會以任何方式，將這款模型視為具備遞迴式自我改進能力的模型。」
+
+OpenAI表示，GPT-Astra 6.3新增「持續模式」（persistent mode），能針對單一問題持續運作超過一天。此外，新模型也能直接處理音訊與影片，不必依賴逐字稿或靜態畫面。
+
+OpenAI目前面臨愈來愈大的壓力，上週一份報告指出，由於GPT-6.2模型上市初期表現不如預期，OpenAI未能達成季度目標。
+
+由於外界憂慮AI可能揭露支撐數位經濟的加密技術漏洞，導致AI產業受到更嚴格的檢視。本月稍早，OpenAI與其他美國科技公司共同呼籲各機構「盡快」採用更強大的加密技術。
+
+OpenAI高層今天在一場記者簡報會上表示，AI模型數學能力提升，加密安全風險隨之增加。
+
+OpenAI目前正與密碼學研究人員合作，但未進一步透露相關細節。（編譯： 徐睿承 ）1151212
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[AI恐威脅數位加密防線　OpenAI推新模型並強化安全性 | 科技](https://www.cna.com.tw/news/ait/202612120007.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 奧運舉重卡達資格賽　郭婞淳總和240公斤對積分大有幫助 | 運動
+
+*2026-12-12*
+
+（中央社記者 黎建忠 台北12日電）在卡達杜哈舉行的洛杉磯奧運舉重資格賽，台灣好手郭婞淳今天在女子61公斤級A組，以抓舉105公斤、挺舉135公斤、總和240公斤作收，儘管沒能奪牌，仍對奧運積分排名有相當大幫助。
+
+2028洛杉磯奧運男、女舉重各只有6個量級，賽前郭婞淳在奧運積分榜高居第3，因此這場資格賽競爭相當激烈。女子61公斤級就分為4個組別，而郭婞淳所處的A組強敵環伺，要面對2名中國選手、2名北韓選手圍攻。
+
+郭婞淳在今年11月中的世界舉重錦標賽61公斤級（同屬奧運資格賽），繳出抓舉104公斤、挺舉137公斤、總和241公斤的成績，挺舉與總和皆排在第4名。
+
+相隔1個月再戰卡達奧運資格賽，抓舉開把重量100公斤，接著103公斤、105公斤共3次試舉都順利舉起，只不過這個成績，在A組的11人當中僅排在第8。
+
+接著輪到挺舉項目，郭婞淳開把130公斤順利舉起，第2次試舉135公斤同樣輕鬆過關，只可惜第3次試舉要挑戰138公斤不幸失敗排在第4，而最終總和就以240公斤排在第5。
+
+郭婞淳告訴中央社記者，從名古屋亞運、世錦賽、奧運資格賽，等於1個月1場大賽，「世錦賽的時候狀態已經拉起來，所以這次來到卡達想說可以舉超過235公斤就滿意了，沒想到還多了5公斤。」
+
+依照洛杉磯舉重的參賽資格，會從選手參加第1階段資格賽中3場最佳總和，第2階段資格賽中2場最佳總和的成績，以1公斤換算1積分的方式，積分排在前8名的選手就自動取得奧運席次。
+
+郭婞淳笑說：「這次再來拚，就是希望先多搶些積分，這樣明年賽程比較好安排，也可以輕鬆一點，就不會給自己太大的壓力。」
+
+除了郭婞淳以外，台灣另一女將陳冠伶也參加61公斤級B組，最終抓舉94公斤、挺舉127公斤、總和221公斤。（編輯：徐睿承）1151212
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[奧運舉重卡達資格賽　郭婞淳總和240公斤對積分大有幫助 | 運動](https://www.cna.com.tw/news/aspt/202612120006.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 川普稱普丁同意新年假期俄烏停火　敲定新一波換俘3404人 | 國際
+
+*2026-12-12*
+
+（中央社記者 侯姿瑩 華盛頓11日專電）俄烏戰爭持續近5年，美國總統川普今天發文表示，俄羅斯總統普丁同意本月底開始實施數天的停火；另外，川普還說，已敲定俄烏雙方新一波的戰俘交換協議，將有3404名戰俘獲准返家與家人團聚，俄烏各1702人。
+
+川普（Donald Trump）今天在自家社群媒體平台「真實社群」（Truth Social）發文寫道，他和普丁（Vladimir Putin）進行富有成效的對話，普丁同意自12月31日至明年1月2日，以及自1月6日至1月8日實施節日停火。
+
+川普表示，希望俄羅斯和烏克蘭人民能在和平中迎接新年並慶祝東正教耶誕節（Orthodox Christmas）。「我們還額外提出了（12月）24日、25日和26日的停火請求，雙方正在考慮中」。
+
+另外，川普還表示，已敲定先前在阿布達比（Abu Dhabi）談判期間達成的戰俘交換協議，根據該協議，將有3404名戰俘獲准返家與家人團聚，俄烏各1702人。
+
+由美國主導的俄烏和平談判11月在阿拉伯聯合大公國首都阿布達比進行。外電先前報導，當時俄烏雙方均表達繼續談判的意願，且已同意進行大規模換俘。
+
+川普今天表示，「我們的目標是將所有戰俘帶回家，且最重要的是，儘快結束這場荒謬、血跡斑斑的戰爭！」。他希望能在新的一年裡，為俄羅斯、烏克蘭、歐洲乃至整個世界開啟和平、穩定與繁榮的新時代。
+
+與此同時，路透社報導，烏克蘭今天指責俄羅斯在烏克蘭首都基輔市中心發動汽車炸彈攻擊，並稱此舉是繼一連串飛彈與無人機攻勢之後的恐怖主義行為。（編輯：徐睿承）1151212
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[川普稱普丁同意新年假期俄烏停火　敲定新一波換俘3404人 | 國際](https://www.cna.com.tw/news/aopl/202612120005.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 美核輻射偵測機飛近俄北部軍事管制區　華府未說明原因 | 國際
+
+*2026-12-12*
+
+（中央社巴黎11日綜合外電報導）根據法新社分析飛行追蹤資料，美國在俄羅斯一處核設施發生爆炸兩天後，派遣一架用於偵測輻射的特殊飛機前往歐洲。
+
+這架波音WC-135「鳳凰」核輻射偵測機（Boeing WC-135 Constant Phoenix）是美國3架專門收集空氣中放射性微粒與氣體的飛機之一，已於12月5日降落在英格蘭東部的麥登豪空軍基地（Mildenhall Airbase）。
+
+此後，這架核輻射偵測機飛往俄羅斯北部的新地島（Novaya Zemlya）方向，至少已執行兩次飛行任務。這個地區屬於軍事管制區，與核武器試驗活動有關。
+
+美國官方目前尚未對這次部署的原因發表任何聲明。
+
+根據俄羅斯國營核子企業Rosatom說法，12月3日發生爆炸的地點位於莫斯科以東約400公里一處大型核設施內，但實際發生爆炸的是此處非核區域中的常規彈藥工坊。事故至少造成5人死亡。
+
+德國政府12月4日表示，尚未偵測到任何放射性物質外洩。
+
+法新社分析AirNav Radar飛行追蹤資料發現，美國上一次派遣WC-135飛機前往歐洲是在今年1月，當時距離美國對伊朗展開軍事行動還有數週時間。
+
+這架WC-135飛機今天朝西方飛行，方向為返回美國。（編譯： 徐睿承 ）1151212
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[美核輻射偵測機飛近俄北部軍事管制區　華府未說明原因 | 國際](https://www.cna.com.tw/news/aopl/202612120004.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -898,6 +982,44 @@ Anthropic示警自動化研發風險 批科技巨頭不懂AI本質
 
 
 ---
+## 基輔汽車爆炸案釀4死含軍官　烏克蘭指控俄羅斯主使 | 國際
+
+*2026-12-11*
+
+基輔汽車爆炸案釀4死含軍官 烏克蘭指控俄羅斯主使
+
+（中央社基輔11日綜合外電報導）烏克蘭首都基輔市中心今天發生一起汽車爆炸事件，造成4人喪生，死者包括軍方高階官員，烏克蘭指控，俄羅斯是幕後黑手。
+
+法新社報導，這起爆炸事件發生於上午接近中午時分，地點在基輔熱門地段維利卡·日托米爾斯卡街（Velyka Zhytomyrska Street），附近有多間大使館及餐廳。
+
+法新社記者在現場目擊兩具遺體，屍身旁邊是一輛遭火燒得焦黑的汽車殘骸。多名官員表示，這起爆炸奪走4條人命。
+
+烏克蘭安全局（SBU）在社群平台Telegram指出：「烏克蘭安全局已將今天基輔市中心爆炸事件定調為恐怖攻擊，並認為這是俄羅斯聯邦破壞烏克蘭穩定的系統性政策之一環。」（編譯：）1151211
+
+普丁年度記者會甫結束 澤倫斯基控俄軍彈襲烏克蘭
+
+澤倫斯基示警：俄擬在飛地加里寧格勒部署逾4萬兵力
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[基輔汽車爆炸案釀4死含軍官　烏克蘭指控俄羅斯主使 | 國際](https://www.cna.com.tw/news/aopl/202612110288.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ## 金主愛頻亮相　美媒：金正恩領導權可能由男性子嗣繼承 | 國際
 
 *2026-12-11*
@@ -1112,194 +1234,6 @@ Anthropic示警自動化研發風險 批科技巨頭不懂AI本質
 
 
 ---
-## OECD：AI職場應用已提升生產力　窮國採用率低恐落後 | 國際
-
-*2026-12-11*
-
-![經濟合作暨發展組織（OECD）最新發布的調查報告指出，低收入開發中國家及新興國家的AI採用率明顯偏低，恐有落後之虞。示意圖。（圖取自Pixabay圖庫）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20240511%2F1280x717_wmkn_936252401059_0.jpg&q=75)
-
-（中央社倫敦11日綜合外電報導）OECD今天發布調查報告指出，人工智慧（AI）目前在職場的採用程度雖然不高，但已開始提升生產力。低收入開發中國家及新興國家的AI採用率明顯偏低，恐有落後之虞。
-
-路透社報導，經濟合作暨發展組織（OECD）調查資料來自62個國家的7萬1652名受訪者，蒐集時間為2026年2月底至7月初。
-
-OECD提及，多數會員國有60%至75%的成年人正使用生成式AI（generative AI），但工作上的使用情況仍有限。
-
-受訪的就業者中，僅20%使用AI處理核心工作，只有6%稱自己每天在工作中使用AI。
-
-然而，根據截至目前的AI採用情況，OECD國家年度生產力成長率可能提高0.2至0.6個百分點。
-
-年輕人、高教育程度者，以及任職於較容易受到AI影響產業的人，使用率較高。
-
-OECD表示：「低收入國家的AI採用率及認知程度特別低，顯示全球AI落差恐日益擴大。」
-
-該組織發現，富裕經濟體對AI的擔憂較為普遍，而持負面看法者大多是不使用AI的人。（編譯： 陳正健 ）1151211
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[OECD：AI職場應用已提升生產力　窮國採用率低恐落後 | 國際](https://www.cna.com.tw/news/aopl/202612110276.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 泰國人權參議員籲落實法律　批強迫失蹤調查不力【專訪】 | 國際
-
-*2026-12-11*
-
-![泰國參議員安卡娜接受中央社專訪，分享投入人權倡議及擔任民代的歷程。中央社記者李宗憲曼谷攝 115年12月11日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261211%2F1343x900_wmky_0_C20261211000165.jpg&q=75)
-
-（中央社記者 李宗憲 曼谷11日專電）泰國參議員安卡娜（Angkhana Neelapaijit）頭戴頭巾，舉止親切，給人和藹可親的印象，但談起強迫失蹤、少數族群權益等人權議題時，語氣堅定，字句鏗鏘有力。她接受中央社專訪，分享投入人權倡議的歷程，也談及對台灣民主自由的肯定，強調人權無國界。
-
-泰國參議員安卡娜行事低調，平時搭乘交通工具，沒有司機也鮮少有助理陪同，作為一名議員，她比較喜歡被稱為「人權捍衛者」。
-
-安卡娜的丈夫、律師宋猜（Somchai Neelapaijit）2004年失蹤至今下落不明，外界普遍認為，他的失蹤與協助南部穆斯林控訴遭警方刑求有關。
-
-丈夫失蹤後，安卡娜投入人權倡議，2019年獲頒菲律賓麥格塞塞獎（Ramon Magsaysay Award），2024年正式上任成為泰國參議員。
-
-安卡娜告訴中央社，丈夫失蹤後的20多年，「自己曾經非常脆弱，但從未失去希望」，過去這些年，她逐漸從為丈夫及家人爭取正義，轉而為維吾爾人、洛興雅人（Rohingya）、難民及其他弱勢群體發聲。
-
-她說：「無論你是好人還是壞人，都不應該遭到強迫失蹤。」她認為，只有當整個社會都認知到這項原則，才能真正改變現況。
-
-安卡娜表示，泰國2022年通過「反酷刑與強迫失蹤法」，2024年批准「禁止強迫失蹤公約」，但法律通過後至今，距離真正落實仍有漫漫長路。
-
-她指出，自己曾詢問司法部長泰國目前有多少起強迫失蹤案件，對方卻無法回答。根據她引用的聯合國強迫失蹤問題工作小組資料，泰國累計紀錄約有91起相關案件等待處理。
-
-安卡娜認為，政府調查強迫失蹤案件時，往往只著重尋找遺骸，卻忽略尋找失蹤者本人。
-
-她說：「如果你找的是人，就會知道整件事的來龍去脈，但如果你找的是遺骸，也許只能找到一些骨頭碎片，卻永遠無法知道真相，也不知道涉案的加害者是誰。」她強調，法律再完善，如果沒有執行，就沒有意義。
-
-![泰國參議員安卡娜談及泰國強迫失蹤案件及人權保障問題，並表示，缺然泰國法律已逐漸完備，卻缺乏執行力，強迫失蹤問題仍未解決。中央社記者李宗憲曼谷攝 115年12月11日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261211%2F1490x900_wmky_0_C20261211000166.jpg&q=75)
-
-擔任議員後，安卡娜積極為弱勢群體發聲，其中包括遭泰國拘留的維吾爾人。
-
-2025年，泰國政府將40名維吾爾人遣返至中國，受到國際社會廣泛譴責。安卡娜當時曾透露，維吾爾人被送回中國前一週，司法部長才親口告訴她沒有相關計畫。
-
-安卡娜現在仍持續關注這些維吾爾人遭遣返後的狀況，她告訴中央社，事後調查發現，只有3個家庭能與遭遣返者取得聯繫，其餘37人的情況至今仍不明。
-
-她特別關注其中一名患有結核病而癱瘓的維吾爾人，該男子曾在泰國住院，在被遣返中國後卻再也沒有消息。
-
-2025年3月，泰國時任副總理兼國防部長普譚（Phumtham Wechayachai）與司法部長塔維（Tawee Sodsong）等官員及隨行泰媒赴新疆喀什，並在中國官員陪同下探視被泰國遣返的維吾爾人，還會見中共新疆維吾爾自治區黨委書記馬興瑞等高層官員。
-
-對此，安卡娜表示，「即使泰國司法部長率團訪問中國，當她詢問這名病患的下落時，仍沒有人能夠回答」。
-
-安卡娜透露，自己曾獲邀加入訪中代表團，但她要求行程必須保持獨立，能自行前往想探訪的地方，包括新疆再教育營等，最終未獲回應。
-
-目前泰國有5名遭中國通緝的維吾爾人，泰國國家安全委員會11月表示，未來若中國提出引渡要求，將依泰中引渡條約及泰國司法程序處理。
-
-這5名維吾爾人中的2人已於10月獲特赦，目前轉至拘留中心，引發人權團體關切，呼籲泰國政府勿將他們遣返中國。
-
-安卡娜直言，泰國對中國及緬甸等國家過於客氣，並呼籲東協（ASEAN）應透過集體談判，保障區域人民權益，而非只考量投資及經濟利益。
-
-安卡娜同時也指出，東協憲章的不干涉原則及共識決制度，限制區域人權合作，亞洲至今也缺乏類似歐洲及美洲的人權法院等區域司法機制。
-
-談及台灣，安卡娜表示，雖然自己從未到訪台灣，但一直關注曾赴台灣留學的同事及新世代發展。
-
-她指出，台灣是民主發展相當進步的地方，這讓她印象深刻，同時指出，泰國與台灣雖沒有正式外交關係，但人權倡議不應受到外交政策限制，「言論自由、和平集會及人民表達意見的權利都應受到尊重」。
-
-安卡娜強調，作為參議員，沒人能要求或說服她反對台灣。她說：「畢竟，人權是沒有國界的，我們尊重每個人的尊嚴，並且給予支持。」（編輯：陳承功）1151211
-
-![泰國參議員安卡娜談及台灣民主與人權保障，強調人權倡議不應受到外交關係限制。中央社記者李宗憲曼谷攝 115年12月11日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261211%2F1446x900_wmky_0_C20261211000167.jpg&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[泰國人權參議員籲落實法律　批強迫失蹤調查不力【專訪】 | 國際](https://www.cna.com.tw/news/aopl/202612110272.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## G20峰會下週登場　貿易、能源安全及戰爭成焦點 | 國際
-
-*2026-12-11*
-
-![美國總統川普（左）下週將在佛羅里達州主持20國集團（G20）領袖峰會。（路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20250906%2F960x640_wmkn_357362579555_0.jpg&q=75)
-
-（中央社華盛頓11日綜合外電報導）隨著美國總統川普下週在佛羅里達州主持20國集團（G20）領袖峰會，貿易緊張、能源安全，以及伊朗與烏克蘭戰爭預料將成為峰會焦點。
-
-法新社報導，美國在擔任G20輪值主席國期間，倡議「回歸基本面」的作法，聚焦經濟成長等議題，但這個平台迄今幾未取得突破。
-
-除G20成員國外，川普還邀請包括越南與哈薩克在內的另外15個國家，並排除G20成員國南非，改邀波蘭與會。以下是法新社檢視這場峰會5大焦點。
-
-川普與中國國家主席習近平預計將在G20峰會場邊舉行今年來第4度會晤。各界關注美中是否會延長明年1月10日到期的貿易休戰協議。川普昨天表示：「我們會延長。」
-
-這場會晤也正值輝達（Nvidia）執行長黃仁勳坦承，該公司先進晶片遭走私海外。另有報導指稱，黃仁勳與一名疑似中國間諜的女性有婚外情。
-
-這些風波引發要求加強先進晶片管制的呼聲，美國會正審議法案，擬進一步限制中國取得先進半導體與晶片製造設備。
-
-儘管川普發出邀請，俄羅斯總統普丁（Vladimir Putin）預計仍將缺席峰會，而由外交部長拉夫羅夫（Sergei Lavrov）率領莫斯科代表團。
-
-不過，隨著俄烏戰爭即將屆滿5週年，俄羅斯的出席仍為今年G20峰會帶來沉重壓力。
-
-在先前舉行的財長與外長會議中，歐洲領袖拒絕與俄羅斯官員一同拍攝傳統「大合照」，預示下週峰會恐生波折。
-
-另一方面，烏克蘭總統澤倫斯基（Volodymyr Zelenskyy）並未受邀出席峰會。他敦促華府向莫斯科施壓，以結束戰爭。
-
-美國與以色列今年2月底聯手空襲德黑蘭，引發伊朗戰爭，隨著華府將焦點轉向重創伊朗經濟的制裁，主要作戰行動已暫緩。
-
-但這場衝突仍持續威脅能源安全並擾亂全球貿易，德黑蘭當局持續在油氣運輸要道荷莫茲海峽（Strait of Hormuz）攻擊船隻。華府則對伊朗港口實施海軍封鎖，並協助航經荷莫茲海峽的油輪。
-
-荷莫茲海峽遭封鎖在亞洲引發重大石油衝擊，日本與韓國等高度依賴中東石油的G20成員國首當其衝。
-
-策略諮詢公司亞洲集團（The Asia Group）管理合夥人唐偉康（Kurt Tong）指出：「無論在烏克蘭議題或伊朗議題上，似乎都不太可能成為全球事務的歷史性時刻。」
-
-渴望在人工智慧（AI）競賽中勝出的川普曾表示，華府「反對任何企圖建立全球主義體系來控制」他如今所稱的「超級智慧」（super intelligence）。
-
-儘管川普反對監管，許多世界領袖卻呼籲針對先進AI制定具約束力的安全措施。
-
-英國首相柏南（Andy Burnham）表示，英國明年接手G20輪值主席國後，將推動建立全球AI標準。
-
-曾任美國亞太經濟合作會議（APEC）大使的唐偉康表示：「不要期待AI治理方面會有重大成果。但考量到AI發展的速度，這仍是一項重要的里程碑與契機。」
-
-川普選擇在邁阿密附近的多羅高爾夫俱樂部（Doral golf club）舉辦峰會。他還將在距離峰會會場112公里、位於棕櫚灘（Palm Beach）的海湖俱樂部（Mar-a-Lago）款待G20領袖。
-
-川普說：「每個國家都想來。那將會是個盛大的夜晚。」
-
-除了後勤挑戰之外，此舉也可能再次引發外界批評，質疑總統職務與川普私人商業利益之間的界線模糊。（編譯： 劉淑琴 ）1151211
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[G20峰會下週登場　貿易、能源安全及戰爭成焦點 | 國際](https://www.cna.com.tw/news/aopl/202612110268.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
 ## 台港交流 策進會：2027年力促經貿、觀光交流互訪 | 兩岸
 
 *2026-12-11*
@@ -1339,6 +1273,84 @@ OECD表示：「低收入國家的AI採用率及認知程度特別低，顯示�
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[台港交流 策進會：2027年力促經貿、觀光交流互訪 | 兩岸](https://www.cna.com.tw/news/acn/202612110273.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 川習4會前　中美舉行國防部工作會晤 | 兩岸
+
+*2026-12-11*
+
+（中央社台北11日電）在今年第4次美中元首「川習會」即將登場前，中國官方今天公布，第20次中美國防部工作會晤10日至11日在北京舉行，會中對於落實兩國元首重要共識等交換意見。
+
+中國國防部官方微信公眾號公布，中共中央軍委國際軍事合作辦公室領導與美國國防部助理國防部長幫辦共同主持此次會晤。
+
+中國國防部表示，雙方就落實中美兩國元首重要共識、保持中美兩軍關係穩定發展、下階段兩軍交往及共同關心的問題深入交換意見。（編輯：/廖文綺）1151211
+
+中國駐美大使謝鋒預告 川習四會G20期間有望登場
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[川習4會前　中美舉行國防部工作會晤 | 兩岸](https://www.cna.com.tw/news/acn/202612110291.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 歐洲政要接連訪中 分析：G20峰會前爭取外交地位 | 兩岸
+
+*2026-12-11*
+
+（中央社台北11日電）20國集團（G20）邁阿密峰會召開在即，德國、波蘭及法國政要本週接連訪中，討論經貿與歐洲安全問題。新加坡聯合早報今天引述學者分析，歐洲政要是為在G20峰會前爭取外交地位，避免被邊緣化，也是為了在對中競爭加劇之際維護自身利益。
+
+新加坡聯合早報報導，法國外長巴霍（Jean-Noel Barrot）10日訪中並與中國外交部長王毅會晤。據中國外交部通稿，雙方談及中歐經貿摩擦，王毅呼籲避免正常合作泛安全化、政治化。巴霍則說，歐洲不願打貿易戰，主張通過對話磋商妥處分歧。
+
+他是繼德國外長瓦德福（Johann Wadephul）和波蘭總理圖斯克（Donald Tusk）後，本週第3位訪中的歐洲政要。
+
+這輪密集訪問，恰逢美中俄元首三方會晤後幾週，以及G20下週舉行前。報導指出，從德、波、法3國政要表態來看，確保歐洲參與涉及自身安全的談判，尤其是俄烏和平進程，是這輪接觸的主要訴求之一。
+
+瓦德福7日與王毅會談後說，兩人一致認為，關乎歐洲未來的談判必須有歐洲參與。圖斯克8日與中國國家主席習近平會晤後說，樂見「中國認為波蘭理應參與所有涉及烏克蘭、俄羅斯及歐洲未來的討論」。巴霍訪中期間也敦促中國協助防止俄烏戰爭升級。
+
+報導引述美國非營利智庫解釋性研究與科學預測中心（CERSP）歐洲—亞洲專案主任唐茲（James Downes）表示，深圳中美俄三方會晤加劇了歐洲對自身被邊緣化的擔憂。歐洲政要此時密集訪中，主要是為了在G20峰會前爭取有利的外交位置，確保自身在俄烏戰爭、貿易及關鍵礦產等議題上的訴求受到重視。
+
+北京外國語大學歐盟與區域發展研究中心主任崔洪建指出，歐洲也擔心中美俄三方互動演變成長期的「大國共治」機制，希望通過與北京接觸，了解大國關係演變對自身利益的影響。
+
+此外，歐盟9日公布一系列被認為主要針對中國的貿易防禦措施。唐茲分析，這反映布魯塞爾希望在保持對話的同時，降低對中依賴風險、防範經濟脅迫，並增強對中談判籌碼。
+
+崔洪建則指出，歐洲各國正在歐盟整體立場與本國利益之間尋求平衡，希望在保持接觸的前提下與中國競爭，而非走向脫鉤或對立，這意味著「去風險而非脫鉤」已從經貿政策延伸至外交層面。
+
+唐斯評估，從成果來看，中歐在貿易失衡、關鍵原材料出口管制及俄烏問題上仍未見突破。這些訪問的價值在於釋放外交訊號、保持溝通管道暢通，以及為雙方領導人會晤鋪路。
+
+報導指出，傳歐盟執行委員會主席范德賴恩（Ursula von der Leyen）和歐盟理事會主席柯斯塔（Antonio Costa）正尋求在G20峰會期間與習近平會晤，但會晤尚未敲定。
+
+唐斯預計，若歐中會晤，有望在關鍵礦產出口許可及氣候合作等議題上取得進展，但產能過剩及對俄關係等分歧仍難以化解，「防止歐中關係進一步惡化，是現階段最現實的目標」。（編輯： 廖文綺 /馮昭）1151211
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[歐洲政要接連訪中 分析：G20峰會前爭取外交地位 | 兩岸](https://www.cna.com.tw/news/acn/202612110290.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1924,50 +1936,6 @@ OpenAI今年還支持更嚴格的美國晶片出口管制，以及制裁非法�
 
 
 ---
-## Garmin全球製造基地多元化　台灣擔綱核心產值占9成 | 產經
-
-*2026-12-11*
-
-![全球衛星導航、穿戴品牌Garmin近年積極併購垂直整合，亞洲區行銷與業務副總經理林孟垣表示，全球生產基地因此逐步走向多元化，但台灣仍是Garmin最重要的製造與研發核心。中央社記者江明晏攝 115年12月11日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261211%2F1598x900_wmky_0_C20261211000134.jpg&q=75)
-
-（中央社記者 江明晏 台北11日電）全球衛星導航、穿戴品牌Garmin近年積極併購垂直整合，亞洲區行銷與業務副總經理林孟垣表示，全球生產基地因此逐步走向多元化，但台灣仍是Garmin最重要的製造與研發核心，產值占全球比重仍達9成，可說是「全球工廠的工廠」。
-
-Garmin今天舉行Play harder記者會展示互動體驗，林孟垣會後受訪表示，Garmin近年收購多家企業，包括荷蘭自行車訓練台品牌Tacx、全球運動賽事計時晶片公司MYLAPS，以及美國高階音響品牌JL Audio等，這些企業原本就有成熟的供應鏈與生產設施，因此併購後也保留各自的生產基地，讓Garmin全球製造據點擴大至十多個。
-
-他指出，受到供應鏈配置及客戶需求影響，Garmin目前採取較多元化的生產策略，不再將製造集中於單一地區，也符合全球企業分散生產基地的趨勢。不過，各地工廠仍會盡可能統一製程與生產方法，相關製程設計、製造工程及研發支援，主要仍由台灣團隊負責。
-
-林孟垣表示，台灣仍是Garmin全球最重要的生產基地，傳統核心產品包括航海、穿戴、戶外及車用產品，台灣不僅擁有最多工程師，也是製造工程與研發能量最集中的地方，目前Garmin全球員工約2萬2000人，台灣就有1萬1000多人，占全球約一半。
-
-他表示，若以產值計算，台灣目前仍占Garmin全球約9成。不過，若以產量衡量，則會受到不同產品特性影響。台灣從製程設計、製造工程到生產設備研發，台灣都扮演關鍵角色，甚至可說是「其他工廠的工廠」。
-
-林孟垣指出，由於部分製程相當特殊，市面上買不到符合需求的現成設備，因此Garmin在台灣也有廠房製造上游的技術與硬體，讓台灣成為支援全球製造體系的重要據點。
-
-在台灣投資方面，林孟垣表示，Garmin並未因全球生產基地多元化而減少對台灣的投資，反而持續擴充生產與物流設施。其中，台南廠是Garmin在台灣規模最大的生產基地，生產面積約相當於北部3座工廠的總和，近期也在既有廠區旁興建完成一座智慧倉儲設施，規模與原有廠房相當。
-
-車用產品則是另一項布局考量。林孟垣指出，Garmin供應BMW等車廠，並以Tier 1（第一階供應商）身分提供產品，車廠通常希望供應商的生產基地靠近自身組裝廠，因此Garmin也會依客戶需求，在歐洲、美國及亞洲等地配置生產據點，未來亞洲生產布局也將涵蓋泰國。
-
-面對全球半導體及零組件成本波動，Garmin是否調漲產品售價也受到關注。林孟垣表示，調漲售價是「最後才會考慮的選項」，目前仍盡可能自行吸收成本壓力，維持產品價格競爭力，至於2027年能否持續守住價格，還要繼續觀察。（編輯：楊蘭軒）1151211
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[Garmin全球製造基地多元化　台灣擔綱核心產值占9成 | 產經](https://www.cna.com.tw/news/afe/202612110221.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
 ## 台股本週重挫1成　上市公司市值減逾13兆元 | 證券
 
 *2026-12-11*
@@ -2003,6 +1971,72 @@ Garmin今天舉行Play harder記者會展示互動體驗，林孟垣會後受訪
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[台股本週重挫1成　上市公司市值減逾13兆元 | 證券](https://www.cna.com.tw/news/afe/202612110262.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 英國經濟成長停滯　歐股承壓收黑 | 證券
+
+*2026-12-12*
+
+（中央社倫敦11日綜合外電報導）受英國10月經濟成長意外停滯影響，歐洲股市今天收黑。
+
+倫敦FTSE 100指數下跌86.40點或0.79%，收在10790.92點。
+
+法蘭克福DAX指數下跌289.45點或1.13%，收在25315.60點。
+
+巴黎CAC 40指數下跌30.52點或0.37%，收在8230.29點。（編譯：）1151212
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[英國經濟成長停滯　歐股承壓收黑 | 證券](https://www.cna.com.tw/news/afe/202612120002.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 輝達股價跌破黃仁勳復職前價位　市場疑慮加深 | 證券
+
+*2026-12-11*
+
+輝達股價跌破黃仁勳復職前價位 市場疑慮加深
+
+（中央社紐約11日綜合外電報導）在外界對輝達（Nvidia）執行長黃仁勳與一名疑似中國間諜有染的疑慮加深之際，輝達股價今天跌破黃仁勳復職前的價位，延續近期跌勢。
+
+法新社報導，在格林威治時間14時45分左右，輝達股價下跌0.4%，報125.14美元，稍早曾一度跌破124美元。
+
+在黃仁勳意外回任執行長前的那個週五（11月20日），輝達收在125.53美元。（編譯：）1151211
+
+防堵晶片流入中國 輝達改營運模式變身全球AI守門人
+
+Anthropic示警自動化研發風險 批科技巨頭不懂AI本質
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[輝達股價跌破黃仁勳復職前價位　市場疑慮加深 | 證券](https://www.cna.com.tw/news/afe/202612110292.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -2183,92 +2217,6 @@ Garmin今天舉行Play harder記者會展示互動體驗，林孟垣會後受訪
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[受惠AI需求　上市公司11月總營收6.35兆年增51% | 證券](https://www.cna.com.tw/news/afe/202612110205.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## AI疑慮升溫拖累科技股下跌　亞股收盤盡墨 | 證券
-
-*2026-12-11*
-
-（中央社香港11日綜合外電報導）投資人權衡美國明年進一步升息的可能性之際，再次質疑企業斥資興建人工智慧（AI）基礎設施的前景，科技股今天應聲下挫，亞洲股市多收低。
-
-法新社報導，市場憂心企業鉅額投資AI恐需花費更長時間才能取得報酬，拖累微軟（Microsoft）、亞馬遜（Amazon）及蘋果（Apple）在內的美股「7巨頭」（Magnificent Seven）股價下挫，華爾街股市賣壓沉重。
-
-美國聯準會（Fed）聯邦公開市場委員會（FOMC）官員美東時間9日一致無異議同意，今年第2度升息1碼（0.25個百分點），使聯邦資金利率目標區間升至4%至4.25%。這是聯準會3個月內第2度升息，顯示美國通膨情況仍然嚴峻，預期明年至少有2次升息機會。
-
-聯準會聲明指出，美國通膨仍偏高，9日的政策決定有助維繫2%通膨水準。
-
-然而，AI雲端公司Nscale表示因資金匱乏，將暫停在美國進行的一項大型資料中心建設計畫，消息傳出後重創市場信心。這座設施原定為AI巨頭Anthropic供應算力，此舉凸顯融資壓力持續升高，正擠壓規模較小的AI雲端服務供應商。
-
-SPI資產管理公司（SPI Asset Management）策略師殷尼斯（Stephen Innes）指出：「算力需求未必已消失，但若缺乏融資支撐，對半導體製造商而言，就如同餐廳裡坐滿客人，卻發現大家都忘了帶錢包一樣，毫無商業價值可言。」
-
-綜觀亞股，日股基準日經225指數重摔2249.43點或3.76%，收報57564.61點。韓國綜合股價指數（KOSPI）大跌286.77點或5.36%，收在5064.32點。
-
-台股加權指數下殺2065.73點或5.31%，收報36814.39點。香港、上海、雪梨、威靈頓及馬尼拉股市均收黑。（編譯： 洪啓原 ）1151211
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[AI疑慮升溫拖累科技股下跌　亞股收盤盡墨 | 證券](https://www.cna.com.tw/news/afe/202612110185.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## AI融資疑慮與Fed放鷹　日股瀉逾2000點韓股重挫5%以上 | 證券
-
-*2026-12-11*
-
-AI融資疑慮與Fed放鷹 日股瀉逾2000點韓股重挫5%以上
-
-![AI資金籌措的疑慮再起，加上預期Fed可能再升息，導致晶片與AI相關股遭拋售，日韓股市11日收盤雙雙重挫。圖為韓國綜合股價指數示意圖。（韓聯社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261211%2F2000x1013_wmkn_38551330539210_0.jpg&q=75)
-
-AI資金籌措的疑慮再起，加上預期Fed可能再升息，導致晶片與AI相關股遭拋售，日韓股市11日收盤雙雙重挫。圖為韓國綜合股價指數示意圖。（韓聯社）
-
-（中央社東京11日綜合外電報導）市場對人工智慧（AI）資金籌措的疑慮再起，加上預期美國聯邦準備理事會（Fed）未來可能再進一步升息，導致晶片與AI相關股遭拋售，日韓股市今天收盤雙雙重挫。
-
-日股基準日經225指數收盤下滑2249.43點或3.76%，收57564.61點。
-
-東證股價指數收盤下跌115.37點或2.96%，收3779.24點。
-
-韓國綜合股價指數（KOSPI）收盤重挫286.77點或5.36%，收5064.32點。（編譯：）1151211
-
-無視川普降息要求 聯準會升息1碼且明年恐持續緊縮
-
-台股重挫2065點失守37000點 科技股淪重災區
-
-股匯雙殺 台股崩跌逾2000點新台幣貶破33.1元
-
-台積電ADR市值降至1.68兆美元 排名落居全球第8
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[AI融資疑慮與Fed放鷹　日股瀉逾2000點韓股重挫5%以上 | 證券](https://www.cna.com.tw/news/afe/202612110152.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -2646,38 +2594,6 @@ Meta台灣暨香港總經理潘先國表示，Muse是Meta將個人化超級智�
 
 
 ---
-## Google發表新圖像模型　可一鍵去背精準修圖 | 科技
-
-*2026-12-09*
-
-（中央社記者 吳家豪 台北9日電）Google今天宣布在人工智慧（AI）助理Gemini推出升級版圖片創作介面，並同步發表至今最強大的圖像模型Nano Banana 3，使用者能從內建的靈感圖庫挑選範本、透過@標籤一鍵套用一致的自訂風格，還能運用自動物件辨識與一鍵去背工具精準修圖。
-
-Google在官方部落格發文說明，Nano Banana 3能讓創作與編輯的每一個步驟都變得更直覺。例如想要生成圖片時，可以直接從全新的靈感圖庫挑選範本或風格；也能在每次下完指令後獲得更多選擇，單次最多可同時生成4張圖片。
-
-如果想讓一系列作品維持一致的視覺風格，不必再重複輸入一長串指令。只要上傳幾張參考圖，或是在Gemini裡儲存慣用的配色與字體，就能建立專屬的自訂風格。之後只要在指令中輸入「@風格名稱」或「@我的品牌」，Gemini就能把這套視覺風格套用到任何想生成或編輯的圖片上，無論是邀請函、社群貼文、傳單或簡報投影片都沒問題。
-
-Google提醒，如同所有在Gemini中生成或編輯的圖片，Nano Banana 3輸出成品都會內嵌肉眼看不見的SynthID數位浮水印，並附上C2PA內容憑證，方便驗證圖片的製作來源。（編輯：林淑媛）1151209
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[Google發表新圖像模型　可一鍵去背精準修圖 | 科技](https://www.cna.com.tw/news/ait/202612090274.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
 ## 彭啓明：減碳從成本變機會　提升淨零競爭力 | 生活
 
 *2026-12-11*
@@ -3000,6 +2916,40 @@ Google提醒，如同所有在Gemini中生成或編輯的圖片，Nano Banana 3�
 
 
 ---
+## 夫妻攻擊超商店員、砸茶葉蛋鍋　新北警逮捕送辦 | 社會
+
+*2026-12-11*
+
+夫妻攻擊超商店員、砸茶葉蛋鍋 新北警逮捕送辦
+
+![新北市中和區一對年輕夫妻11日晚間疑不滿超商店員態度，不僅破壞店內商品，更徒手攻擊店員、丟擲茶葉蛋鍋等，導致店員輕微燙傷，店內更是一片狼藉。（翻攝畫面）中央社記者曹亞沿傳真 115年12月11日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261211%2F1598x900_wmky_0_C20261211000174.jpg&q=75)
+
+新北市中和區一對年輕夫妻11日晚間疑不滿超商店員態度，不僅破壞店內商品，更徒手攻擊店員、丟擲茶葉蛋鍋等，導致店員輕微燙傷，店內更是一片狼藉。（翻攝畫面）中央社記者曹亞沿傳真 115年12月11日
+
+（中央社記者新北11日電）1對夫妻今天晚間疑不滿新北市中和區中山路3段某超商店員態度，出手攻擊，還向對方砸茶葉蛋鍋，導致店員輕微燙傷。警方立即依現行犯逮捕2人，依傷害、毀損等罪送辦。
+
+新北市政府警察局中和分局獲報後，立即派巡邏員警到場，經查陳姓男子及林姓女子認為蔡姓店員態度不佳，不僅毀損店內商品，還徒手攻擊蔡姓男子，甚至拿起店內茶葉蛋鍋砸向對方，鍋內熱湯潑灑一地，也造成蔡姓男子臉部紅腫、手部輕微燙傷。
+
+員警到場後立即將這對夫妻依傷害現行犯逮捕，帶返派出所偵訊。受傷店員到亞東紀念醫院驗傷治療，將提告傷害、毀損與妨害名譽等罪，全案警詢後移請台灣新北地方檢察署偵辦。（編輯：李明宗）1151211
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[夫妻攻擊超商店員、砸茶葉蛋鍋　新北警逮捕送辦 | 社會](https://www.cna.com.tw/news/asoc/202612110289.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ## 前央視記者王志安不服入出境許可證遭廢　敗訴確定 | 社會
 
 *2026-12-11*
@@ -3276,44 +3226,6 @@ Google提醒，如同所有在Gemini中生成或編輯的圖片，Nano Banana 3�
 
 
 ---
-## 集體占用車道飆車翹孤輪　台中9男涉公危遭起訴 | 社會
-
-*2026-12-11*
-
-![張姓男子等人於3月間在網路號召同好，赴台中市南屯區道路集體騎乘改裝機車飆車，警方獲報偵辦並查扣車輛等。11日依法針對涉案9人提起公訴。（檢方提供）中央社記者蘇木春傳真 115年12月11日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261211%2F1200x900_wmkn_0_C20261211000070.jpg&q=75)
-
-（中央社記者 蘇木春 台中11日電）張姓男子等人今年3月間在網路號召同好，在台中道路集體騎乘改裝機車飆車還「翹孤輪」。台中地檢署偵辦後，今天依公共危險等罪嫌起訴張男等9人，並分別求處10月至1年以上徒刑。
-
-台灣台中地方檢察署發布新聞稿表示，檢方接獲台中市警局第四分局情資，指南屯區有車隊違規集體飆車案，立即指揮警方展開偵辦。
-
-檢方查出，張男為車隊創辦人，與潘姓成員在社群平台Instagram發布限時動態，邀集不特定人於3月8日參加飆車活動，並選定台中市南屯區龍富路2段與永春東一路、永春東二路間公共道路，作為競速路段。
-
-案發當日清晨，張男等人以小貨車將改裝機車載運到場，在供公眾通行的道路上，騎乘多部改裝機車集體併排、占用多個車道，並有逆向、超速、燒胎及「翹孤輪」等危險駕駛行為，致生車輛及行人往來危險。
-
-案經檢方偵辦後，認定被告張男、潘男2人涉犯刑法妨害秩序罪及公共危險等罪嫌；到場參與的林男等7人涉犯公共危險罪嫌，今天依法提起公訴。
-
-檢方並對邀集活動的張男2人，各求處有期徒刑1年以上；對林男等7名參與者，各求處有期徒刑10月以上。（編輯：吳素柔）1151211
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[集體占用車道飆車翹孤輪　台中9男涉公危遭起訴 | 社會](https://www.cna.com.tw/news/asoc/202612110146.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
 ## 台中議員選舉驗票完成　豐原后里選區落選頭未翻盤 | 地方
 
 *2026-12-11*
@@ -3347,6 +3259,40 @@ Google提醒，如同所有在Gemini中生成或編輯的圖片，Nano Banana 3�
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[台中議員選舉驗票完成　豐原后里選區落選頭未翻盤 | 地方](https://www.cna.com.tw/news/aloc/202612110281.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 彰捷路網修正須新縣長確認？鐵道局：綜合考量 | 地方
+
+*2026-12-11*
+
+（中央社記者 吳哲豪 、黃巧雯彰化11日電）彰化縣長王惠美說，鐵道局審彰捷整體路網的會議記錄，要求彰化縣政府須先「與新任首長確認」修正意見後再提報，政治凌駕專業；鐵道局說，綜合考量，非增設審查要件。
+
+王惠美今天透過社群網站臉書（Facebook）表示，4日交通部鐵道局審彰化捷運整體路網會議記錄中，要求縣府後續須先「與新任首長確認」整體路網修正意見後再提報。
+
+她說，新縣長雖已選出，但現任縣長任期尚未屆滿，縣府仍依法執行各公務，難道現階段行政作業也須先取得尚未就任的新任首長確認？何況會議記錄中呈現，沒任何審查委員提這項意見，為何最後成為結論？重大建設應回歸專業審查，不應假行政權政治干擾。
+
+鐵道局告訴中央社記者，依大眾捷運系統建設及周邊土地開發計畫申請與審查作業要點規定，捷運整體路網規劃應考量地方都市發展願景、運輸需求、路網分期發展及財源籌措等事項，這次彰化縣府提報整體路網為民國108年備查後首次修正，調整幅度較大，審查委員就部分路網必要性及可行性提相關意見。
+
+鐵道局說，綜合考量地方長期發展需求、財政負擔及計畫執行可行性，經與會委員形成共識，建議縣府於修正計畫時與新任首長確認後續推動方向，以維持計畫推動延續性及公共資源有效運用，非增設審查要件。（編輯：李明宗）1151211
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[彰捷路網修正須新縣長確認？鐵道局：綜合考量 | 地方](https://www.cna.com.tw/news/aloc/202612110287.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -4067,39 +4013,3 @@ Google提醒，如同所有在Gemini中生成或編輯的圖片，Nano Banana 3�
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[WTT年終總決賽　林昀儒、鄭怡靜勝香港組合闖冠軍戰影 | 運動](https://www.cna.com.tw/news/aspt/202612110275.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## TLPGA大亞集團女子公開賽　曾雅妮2桿差距獲亞軍 | 運動
-
-*2026-12-11*
-
-![2026大亞集團女子公開賽11日在台南嘉南高爾夫球場進行最終回合，台灣「微笑球后」曾雅妮（右）抓4博蒂、吞2柏忌繳出70桿，並以3天低於標準12桿的204桿獲亞軍，賽後並獲頒一桿進洞獎。（TLPGA提供）中央社記者黎建忠傳真 115年12月11日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261211%2F1126x1200_wmkn_0_C20261211000169.jpg&q=75)
-
-（中央社記者 黎建忠 台北11日電）TLPGA大亞集團女子高爾夫公開賽今天進行最終回合，台灣「微笑球后」曾雅妮抓4博蒂、吞2柏忌繳出70桿，並以3天低於標準12桿的204桿獲亞軍，泰國的帕查拉朱達帶走冠軍。
-
-由台灣女子職業高爾夫協會（TLPGA）主辦的大亞集團女子公開賽，總獎金高達新台幣1000萬元，台灣好手曾雅妮昨在第2回合的第14洞還擊出一桿進洞，並且在前3回合結束僅以1桿之差落後領先者。
-
-今天的最終回合，曾雅妮開局打得相當出色，下場連2洞都抓博蒂，前7洞打完甚至還以1桿之差單獨位居領先，只可惜第9洞曾雅妮吞柏忌、帕查拉朱達（P.K. Kongkraphan）抓博蒂，又將領先位置讓出去。
-
-轉場後曾雅妮攻勢停歇，後9洞博蒂、柏忌各1，最終就以2桿之差排在第2，無緣捧起冠軍盃，第3名同樣是台灣球員彭婕。
-
-曾雅妮賽後受訪時表示，「出發的時候我當然以爭冠為目標，主要是推桿沒有掌握得很好，即便帕查拉朱達也有一些發生失誤的狀況，但推桿的影響下我也未能把握住這些機會，我會持續加強，為下週的比賽做好準備。」（編輯：李亨山）1151211
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[TLPGA大亞集團女子公開賽　曾雅妮2桿差距獲亞軍 | 運動](https://www.cna.com.tw/news/aspt/202612110270.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾

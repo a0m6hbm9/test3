@@ -122,6 +122,82 @@
 
 
 ---
+## Sarawak sasar hasilkan 5,000 tan metrik metanol sehari - TVS
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-12-3.png&q=75)
+
+IGAN, 11 Dis: Sarawak menyasarkan pengeluaran 5,000 tan metrik metanol sehari bagi memenuhi permintaan industri perkapalan yang semakin menggunakan bahan itu sebagai bahan api alternatif.
+
+Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg, berkata permintaan daripada sektor berkenaan membuka peluang kepada Sarawak untuk menjadikan pengeluaran metanol sebagai sumber ekonomi baharu.
+
+“Pendapatan daripada jualan ini akan menambah hasil negeri melalui cukai jualan dan kita akan mengembalikannya kepada rakyat menerusi pelbagai projek pembangunan,” katanya ketika berucap pada majlis perasmian Jambatan Batang Igan di sini, hari ini.
+
+Abang Johari berkata, penggunaan metanol sebagai bahan api alternatif oleh industri perkapalan memberi Sarawak peluang membekalkan bahan itu kepada sektor berkenaan.
+
+Katanya, pada harga pasaran yang tinggi bagi setiap tan metrik, pengeluaran metanol pada skala yang besar, berpotensi memberi pulangan ekonomi kepada Sarawak.
+
+> 原文出處：[Sarawak sasar hasilkan 5,000 tan metrik metanol sehari - TVS](https://www.tvsarawak.my/2026/12/11/sarawak-sasar-hasilkan-5000-tan-metrik-metanol-sehari/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## ART bakal beroperasi dengan pengawal keselamatan, mesra OKU - Abang Johari - TVS
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-11T170912.248.jpg&q=75)
+
+SAMARAHAN, 11 Dis: Kemudahan Sistem Transit Aliran Autonomi (ART) yang sedang dibangunkan di Sarawak turut mengambil kira keperluan golongan orang kurang upaya (OKU) dan warga emas bagi memastikan akses pengangkutan awam lebih inklusif serta selamat.
+
+Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, kemudahan khas termasuk sistem tanjakan automatik (automatic ramp) akan disediakan bagi memudahkan pengguna OKU, khususnya pengguna kerusi roda, menaiki dan turun daripada kenderaan ART.
+
+Menurut beliau, aspek keselamatan penumpang turut diberikan perhatian menerusi penempatan pengawal keselamatan bagi memastikan kelancaran serta keselamatan penggunaan perkhidmatan berkenaan.
+
+“Macam OKU, memang kita akan bina ramp. Ramp ini akan keluar secara automatik untuk OKU masuk. Semua menggunakan teknologi automatik,” katanya.
+
+Beliau berkata demikian selepas mengadakan lawatan dan menyertai ujian percubaan ART dari Rembus ke Summer Mall, Samarahan, hari ini.
+
+Abang Johari berkata, penyediaan kemudahan berkenaan penting bagi memastikan sistem pengangkutan awam baharu itu dapat dimanfaatkan oleh semua lapisan masyarakat tanpa mengabaikan keperluan penumpang yang memerlukan bantuan khusus.
+
+Katanya, aspek keselamatan juga perlu diberi perhatian bagi memastikan pengguna ART mendapat perkhidmatan yang selesa dan terjamin.
+
+> 原文出處：[ART bakal beroperasi dengan pengawal keselamatan, mesra OKU - Abang Johari - TVS](https://www.tvsarawak.my/2026/12/11/art-bakal-beroperasi-dengan-pengawal-keselamatan-mesra-oku-abang-johari/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## Abang Johari dedah rahsia Sarawak bina 22 jambatan - TVS
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-11T135748.400.jpg&q=75)
+
+IGAN, 11 Dis: Kebijaksanaan mengurus kewangan dan meneroka sumber pendapatan baharu menjadi antara faktor kemampuan Sarawak membina 22 jambatan dalam tempoh enam tahun.
+
+Premier Sarawak, Tan Sri Abang Johari Tun Openg berkata, keupayaan itu turut mendapat perhatian pemimpin dari luar Sarawak yang ingin mengetahui bagaimana negeri ini mampu melaksanakan beberapa projek infrastruktur berskala besar dalam tempoh singkat.
+
+“Mungkin ada seorang pemimpin di Semenanjung bertanya kepada saya, bagaimana kamu boleh membina 22 jambatan dalam tempoh enam tahun?
+
+“Saya jawab, ‘That’s my secret’. Itulah kebijaksanaan orang Sarawak,” katanya ketika berucap pada majlis perasmian Jambatan Batang Igan di sini, hari ini.
+
+Menurut beliau, kemampuan kerajaan negeri membiayai projek pembangunan turut didorong peningkatan hasil negeri menerusi pelbagai pendekatan baharu.
+
+Antaranya termasuk pengenalan cukai jualan negeri serta usaha mendapatkan hak hasil petroleum melalui saluran perundangan.
+
+“Alhamdulillah, saya bersyukur kerana dapat meningkatkan pendapatan Sarawak menerusi kaedah baharu dan penggunaan undang-undang sedia ada.
+
+“Kita membawa perkara ini ke mahkamah dan mencabar Petronas (royaliti minyak dan. gas). Akhirnya, kita menang dan memperoleh pampasan serta hasil lain.
+
+“Daripada sekitar RM7 bilion sebelum ini, pendapatan Sarawak dijangka meningkat kepada lebih RM15 bilion menjelang tahun hadapan,” ujarnya lagi.
+
+Abang Johari berkata, kerajaan negeri menganggarkan kos keseluruhan beberapa projek jambatan yang menghubungkan kawasan Rajang Delta sahaja mencecah sekurang-kurangnya RM2.5 bilion.
+
+Beliau berkata, keupayaan menjana pendapatan sendiri juga membolehkan Sarawak melaksanakan projek pembangunan menggunakan sumber kewangan negeri tanpa mengenakan tol kepada pengguna. -TVS
+
+> 原文出處：[Abang Johari dedah rahsia Sarawak bina 22 jambatan - TVS](https://www.tvsarawak.my/2026/12/11/abang-johari-dedah-rahsia-sarawak-bina-22-jambatan/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
 ## Latar kejuruteraan iringi perjalanan politik Malcolm Mussen - TVS
 
 *2026-12-11*
@@ -172,118 +248,24 @@ Pada masa sama, peningkatan kemudahan perhubungan juga berpotensi membuka peluan
 
 
 ---
-## Sarawak sasar hasilkan 5,000 tan metrik metanol sehari - TVS
+## Loji Hidrogen Rembus mampu hasilkan lima tan sehari - TVS
 
 *2026-12-11*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-12-3.png&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-11T171322.749.jpg&q=75)
 
-IGAN, 11 Dis: Sarawak menyasarkan pengeluaran 5,000 tan metrik metanol sehari bagi memenuhi permintaan industri perkapalan yang semakin menggunakan bahan itu sebagai bahan api alternatif.
+SAMARAHAN, 11 Dis: Loji hidrogen di Rembus, Samarahan berupaya menghasilkan sehingga lima tan hidrogen sehari bagi memenuhi keperluan operasi Sistem Transit Aliran Autonomi (ART), selain membekalkan lebihan pengeluaran kepada kenderaan lain yang menggunakan teknologi sel bahan api (fuel cell).
 
-Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg, berkata permintaan daripada sektor berkenaan membuka peluang kepada Sarawak untuk menjadikan pengeluaran metanol sebagai sumber ekonomi baharu.
+Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, kapasiti pengeluaran loji berkenaan mencukupi untuk menyokong operasi ART, sekali gus membuka peluang penggunaan hidrogen dalam sektor pengangkutan yang lebih luas.
 
-“Pendapatan daripada jualan ini akan menambah hasil negeri melalui cukai jualan dan kita akan mengembalikannya kepada rakyat menerusi pelbagai projek pembangunan,” katanya ketika berucap pada majlis perasmian Jambatan Batang Igan di sini, hari ini.
+Menurut beliau, lebihan bekalan hidrogen yang dihasilkan turut boleh dimanfaatkan oleh kenderaan lain yang menggunakan teknologi berkenaan.
 
-Abang Johari berkata, penggunaan metanol sebagai bahan api alternatif oleh industri perkapalan memberi Sarawak peluang membekalkan bahan itu kepada sektor berkenaan.
+“Pengeluaran hidrogen di Rembus ini ialah satu hari lima tan. Hidrogen ini diukur dalam kilogram, tetapi pengeluaran ini cukup untuk ART dan ada lebihan pula yang boleh digunakan oleh kenderaan yang mempunyai teknologi fuel cell,” katanya.
 
-Katanya, pada harga pasaran yang tinggi bagi setiap tan metrik, pengeluaran metanol pada skala yang besar, berpotensi memberi pulangan ekonomi kepada Sarawak.
+Beliau berkata demikian selepas mengadakan lawatan dan menyertai ujian percubaan ART dari Rembus ke Summer Mall, Samarahan, hari ini.
 
-> 原文出處：[Sarawak sasar hasilkan 5,000 tan metrik metanol sehari - TVS](https://www.tvsarawak.my/2026/12/11/sarawak-sasar-hasilkan-5000-tan-metrik-metanol-sehari/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+Abang Johari berkata, pengeluaran hidrogen di loji berkenaan dilaksanakan menerusi kerjasama syarikat tempatan bersama Perbadanan Pembangunan Ekonomi Sarawak (SEDC), sekali gus menyokong pembangunan keupayaan pengeluaran hidrogen sendiri di Sarawak.
 
+Menurutnya, kemudahan itu merupakan antara komponen penting dalam menyokong pelaksanaan sistem pengangkutan awam ART yang menggunakan hidrogen sebagai sumber tenaga. -TVS
 
----
-## Alexander Donald sedia galas amanah pertahan kerusi Ngemah - TVS
-
-*2026-12-11*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-11T120224.791.png&q=75)
-
-KANOWIT, 11 Dis: Calon Gabungan Parti Sarawak (GPS) bagi kerusi Dewan Undangan Negeri (DUN) Ngemah, Alexander Donald menyatakan kesediaannya menggalas tanggungjawab besar untuk mempertahankan kerusi berkenaan pada Pilihan Raya Umum Dewan Undangan Negeri (PRU DUN) Sarawak Ke-13.
-
-Beliau berkata, kepercayaan yang diberikan Premier Sarawak merangkap Pengerusi GPS, Datuk Patinggi Tan Sri Abang Johari Tun Openg untuk mencalonkannya di Ngemah merupakan satu amanah besar.
-
-“Saya telah pergi berjumpa dengan masyarakat di sini untuk menerangkan kepada mereka mengapa kita perlu bersama GPS.
-
-“Saya berharap penerangan saya kepada mereka dapat diterima dengan baik,” katanya pada sidang media di Bilik Gerakan GPS di Pekan Kanowit, di sini hari ini.
-
-Mengulas cabaran sepanjang tempoh berkempen, Alexander mengakui berdepan cabaran di tiga kawasan, iaitu SPS Ngungun, SPS Jagau dan Damu.
-
-Bagaimanapun, beliau telah mengadakan pertemuan dengan masyarakat di kawasan berkenaan bagi memberikan penerangan mengenai kepentingan kesinambungan pembangunan di Ngemah.
-
-“Setakat ini, nampaknya rakyat di sini masih memerlukan pembangunan, masih memerlukan bantuan daripada GPS.
-
-“Penerimaan terhadap GPS dan juga penerimaan kepada saya setakat ini sangat menggalakkan,” katanya.
-
-Alexander turut berharap agar pengundi keluar beramai-ramai menunaikan tanggungjawab masing-masing pada hari pengundian esok.
-
-Pada PRU DUN Sarawak Ke-13, Alexander berdepan pertandingan tiga penjuru menentang bekas penyandang kerusi berkenaan, Anyi Jana yang bertanding sebagai calon Bebas dan calon Parti Bansa Dayak Sarawak (PBDS), Tedwin Beti. – TVS
-
-> 原文出處：[Alexander Donald sedia galas amanah pertahan kerusi Ngemah - TVS](https://www.tvsarawak.my/2026/12/11/alexander-donald-sedia-galas-amanah-pertahan-kerusi-ngemah/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-## Abang Johari dedah rahsia Sarawak bina 22 jambatan - TVS
-
-*2026-12-11*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-11T135748.400.jpg&q=75)
-
-IGAN, 11 Dis: Kebijaksanaan mengurus kewangan dan meneroka sumber pendapatan baharu menjadi antara faktor kemampuan Sarawak membina 22 jambatan dalam tempoh enam tahun.
-
-Premier Sarawak, Tan Sri Abang Johari Tun Openg berkata, keupayaan itu turut mendapat perhatian pemimpin dari luar Sarawak yang ingin mengetahui bagaimana negeri ini mampu melaksanakan beberapa projek infrastruktur berskala besar dalam tempoh singkat.
-
-“Mungkin ada seorang pemimpin di Semenanjung bertanya kepada saya, bagaimana kamu boleh membina 22 jambatan dalam tempoh enam tahun?
-
-“Saya jawab, ‘That’s my secret’. Itulah kebijaksanaan orang Sarawak,” katanya ketika berucap pada majlis perasmian Jambatan Batang Igan di sini, hari ini.
-
-Menurut beliau, kemampuan kerajaan negeri membiayai projek pembangunan turut didorong peningkatan hasil negeri menerusi pelbagai pendekatan baharu.
-
-Antaranya termasuk pengenalan cukai jualan negeri serta usaha mendapatkan hak hasil petroleum melalui saluran perundangan.
-
-“Alhamdulillah, saya bersyukur kerana dapat meningkatkan pendapatan Sarawak menerusi kaedah baharu dan penggunaan undang-undang sedia ada.
-
-“Kita membawa perkara ini ke mahkamah dan mencabar Petronas (royaliti minyak dan. gas). Akhirnya, kita menang dan memperoleh pampasan serta hasil lain.
-
-“Daripada sekitar RM7 bilion sebelum ini, pendapatan Sarawak dijangka meningkat kepada lebih RM15 bilion menjelang tahun hadapan,” ujarnya lagi.
-
-Abang Johari berkata, kerajaan negeri menganggarkan kos keseluruhan beberapa projek jambatan yang menghubungkan kawasan Rajang Delta sahaja mencecah sekurang-kurangnya RM2.5 bilion.
-
-Beliau berkata, keupayaan menjana pendapatan sendiri juga membolehkan Sarawak melaksanakan projek pembangunan menggunakan sumber kewangan negeri tanpa mengenakan tol kepada pengguna. -TVS
-
-> 原文出處：[Abang Johari dedah rahsia Sarawak bina 22 jambatan - TVS](https://www.tvsarawak.my/2026/12/11/abang-johari-dedah-rahsia-sarawak-bina-22-jambatan/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-## 选委会：砂选举筹备完成85% - TVS
-
-*2026-12-11*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-5-2.png&q=75)
-
-（古晋11日讯）选举委员会（SPR）预计，第13届砂选举投票日的筹备工作已完成85%，并有信心在今日全面完成所有准备工作。
-
-选委会副主席阿兹米沙隆表示，哥打三马拉汉民众会堂的筹备工作已全面完成，其他地区包括内陆地区的准备工作也已接近尾声。
-
-他说，选委会早已展开各项筹备工作，截至目前尚未接获任何有关问题的报告，并有信心顺利迎接明日的投票日。
-
-阿兹米沙隆今日在哥打三马拉汉民众会堂出席第13届砂选举投票设备检查工作后，接受媒体访问时如是指出。
-
-针对可能出现的恶劣天气，包括暴雨及水灾，阿兹米沙隆表示，选委会与相关政府机构保持密切联系，以便在突发情况下及时协调应对措施。
-
-实时更新投票率 内陆地区配置Starlink
-
-谈及光学字符识别选民出席记录系统（OCR-VA），阿兹米沙隆指出，选委会将继续采用该系统，以更有效地掌握选民投票数据。
-
-尽管该系统仍处于初步应用阶段，可能出现一些小问题，但整体成效正面。
-
-他说，目前公众及媒体可通过选委会官方网站实时查询投票率，有别于过去每小时更新一次的方式。
-
-此外，由于该系统需要互联网连接，选委会也在网络覆盖有限的内陆地区配置星链（Starlink）卫星网络设施，确保系统顺利运作。
-
-阿兹米沙隆指出，选委会将沿用以往的做法，利用直升机从极偏远地区运送投票箱，部分地区则须通过陆路运输，所需时间可能较长。
-
-他强调，所有选票将在各别投票渠道进行计票，并须按照法律规定，在完成投票箱汇集程序后，方可公布正式选举成绩。
-
-若因交通运输问题导致投票箱延迟运出，相关选区的正式选举成绩可能延迟至隔日公布。
-
-> 原文出處：[选委会：砂选举筹备完成85% - TVS](https://www.tvsarawak.my/2026/12/11/%e9%80%89%e5%a7%94%e4%bc%9a%ef%bc%9a%e7%a0%82%e9%80%89%e4%b8%be%e7%ad%b9%e5%a4%87%e5%ae%8c%e6%88%9085/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[Loji Hidrogen Rembus mampu hasilkan lima tan sehari - TVS](https://www.tvsarawak.my/2026/12/11/loji-hidrogen-rembus-mampu-hasilkan-lima-tan-sehari/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾

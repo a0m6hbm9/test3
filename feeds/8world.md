@@ -386,6 +386,44 @@ The government will focus on raising professional cybersecurity standards, nurtu
 
 
 ---
+## 美国伊斯兰中心外发生枪击案 造成1死1伤枪手被击毙
+
+*2026-12-11*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fscreenshot_2026-12-05_073011.png%3Fitok%3DE11KB_EO&q=75)
+
+美国威斯康星州密尔沃基市一座伊斯兰中心外发生枪击案。（图：CNN）
+
+美国威斯康星州密尔沃基市一座伊斯兰中心外星期五发生枪击案，造成一死一伤，枪手也被击毙。
+
+警方说，19岁枪手开车抵达后下车扫射；一名目击案发的持枪人士开枪击中枪手。
+
+警方在现场搜获枪手多件武器和纳粹标志；初步调查显示袭击针对穆斯林群体。
+
+1 dead, 1 injured in shooting outside Islamic centre in US; gunman shot dead
+
+A shooting outside an Islamic centre in Milwaukee, Wisconsin on Friday left one person dead and another injured, and the gunman was also shot dead.
+
+Police said the 19-year-old gunman arrived by car before getting out and opening fire; an armed person who witnessed the incident then shot the gunman.
+
+Police recovered multiple weapons and Nazi symbols from the scene, and preliminary investigations showed the attack targeted the Muslim community.
+
+美国威斯康星州密尔沃基市一座伊斯兰中心外发生枪击案，造成一人死亡、一人受伤，枪手也遭击毙。
+
+《美国有线电视新闻网》报道，密尔沃基警察总长诺曼说，事件发生在当地时间星期五下午。枪手开车抵达伊斯兰中心后，下车开枪扫射，造成一名受害者当场死亡，另一人受伤送院。
+
+警方表示，19岁的枪手遭一名目击枪击案的持枪人士开枪击中，送院后伤重不治。
+
+警方在现场搜获属于枪手的多件武器，也发现纳粹标志。
+
+初步调查显示，这起枪击案是针对穆斯林群体的袭击。
+
+事发的伊斯兰中心成立于上世纪90年代，除了为有需要的人提供食物，也推出计划，协助曾经服刑的穆斯林重新融入社会。
+
+> 原文出處：[美国伊斯兰中心外发生枪击案 造成1死1伤枪手被击毙](https://www.8world.com/world/us-milwaukee-islamic-center-shooting-3367711)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 乌克兰东南部巴士遭袭20死11伤 乌方指俄军所为
 
 *2026-12-11*
@@ -779,42 +817,6 @@ The protest is set to take place at a location that previously hosted large demo
 anti government protest
 
 > 原文出處：[内坦亚胡卸任数小时后 吁支持者上街抗议新政府](https://www.8world.com/world/israeli-ex-pm-netanyahu-urges-demonstrations-against-new-government-3367211)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 英伟达宣布推出新措施 防止先进AI晶片流入中国
-
-*2026-12-11*
-
-美国晶片巨头英伟达宣布推出新措施，防止公司的先进人工智能晶片被转运到中国。《路透社》报道，英伟达首席执行官黄仁勋昨天（10日）出席美国众议院情报委员会闭门听证会时宣布，公司将保留供应给部分海外云端服务供应商的晶片所有权，并定期进行检查，以防止客户擅自转售晶片。英伟达也要求部分海外客户使用能够追踪晶片位置的软件，并在公司内部增设职位，加强监督。不过，美国国会议员认为有关措施力度不足，也为时已晚。众议院情报委员会首席民主党议员海姆斯在近三个小时的闭门听证会结束后，形容整起事件是一场反情报灾难，并批评美国政府未能保护国家重要的战略资产。委员会主席、共和党籍众议员克劳福德也对黄仁勋无法回答部分问题感到失望，并强调英伟达有责任保护美国的先进科技。美国和新加坡目前正在调查英伟达前主要客户Megaspeed是否涉嫌违反美国出口管制条例，将先进晶片走私到中国。黄仁勋已经承认同Megaspeed前高管黄乐有婚外情，同时承认这段婚外情是严重的个人错误，也反映出他在安全问题上判断失当。不过，黄仁勋仍主张维持对中国的大规模晶片出口，以确保中国继续依赖美国科技。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-10t202746z_823297147_rc201pah0oct_rtrmadp_3_megaspeed-nvidia-shao.jpg%3Fitok%3DEOvxtnfM&q=75)
-
-美国晶片巨头英伟达宣布推出新措施，防止公司的先进人工智能晶片被转运到中国。
-
-《路透社》报道，英伟达首席执行官黄仁勋昨天（10日）出席美国众议院情报委员会闭门听证会时宣布，公司将保留供应给部分海外云端服务供应商的晶片所有权，并定期进行检查，以防止客户擅自转售晶片。
-
-英伟达也要求部分海外客户使用能够追踪晶片位置的软件，并在公司内部增设职位，加强监督。
-
-不过，美国国会议员认为有关措施力度不足，也为时已晚。
-
-众议院情报委员会首席民主党议员海姆斯在近三个小时的闭门听证会结束后，形容整起事件是一场反情报灾难，并批评美国政府未能保护国家重要的战略资产。
-
-委员会主席、共和党籍众议员克劳福德也对黄仁勋无法回答部分问题感到失望，并强调英伟达有责任保护美国的先进科技。
-
-美国和新加坡目前正在调查英伟达前主要客户Megaspeed是否涉嫌违反美国出口管制条例，将先进晶片走私到中国。
-
-黄仁勋已经承认同Megaspeed前高管黄乐有婚外情，同时承认这段婚外情是严重的个人错误，也反映出他在安全问题上判断失当。
-
-不过，黄仁勋仍主张维持对中国的大规模晶片出口，以确保中国继续依赖美国科技。
-
-![黄仁勋再赴国会听证 为国家安全问题判断失误道歉](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-10t220157z_1842109335_rc295pa8ztds_rtrmadp_3_nvidia-ceo.jpg%3Fitok%3Dm3qRJggA&q=75)
-
-![黄仁勋再赴国会作证 美国聚焦先进晶片流入中国](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F1796912133-image.jpg%3Fitok%3DBIrQrEAg&q=75)
-
-![黄仁勋今天第三度接受美国国会议员质询](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fscreenshot_2026-12-10_180355.png%3Fitok%3Dt-MrBsQR&q=75)
-
-> 原文出處：[英伟达宣布推出新措施 防止先进AI晶片流入中国](https://www.8world.com/world/s-lawmakers-blast-nvidia-despite-new-move-to-fight-chip-smuggling-3367091)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---

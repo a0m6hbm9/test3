@@ -1,247 +1,247 @@
-## Prince Harry's and Meghan's passports leaked in data breach
+## WA shire considers raising speed limits after road safety trial backlash
+
+*2026-12-11｜Kirsty Lichtenstein and Stan Shaw*
+
+The Augusta Margaret River Shire may wind back lower speed limits on several roads after a widespread community backlash.
+
+> 原文出處：[WA shire considers raising speed limits after road safety trial backlash](https://www.abc.net.au/news/2026-12-12/wa-south-west-shire-reconsiders-speed-limit-reductions/107485580)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Live: Heavyweight icons face off in long-awaited boxing showdown
+
+*2026-12-11｜Jon Healy*
+
+Anthony Joshua and Tyson Fury are finally set to step in the ring together after years circling each other. Follow live.
+
+> 原文出處：[Live: Heavyweight icons face off in long-awaited boxing showdown](https://www.abc.net.au/news/2026-12-12/anthony-joshua-tyson-fury-boxing-fight-live-blog/107491448)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Ex-nun says she left cult-like monastery with no bank account or support
+
+*2026-12-11｜Danielle Kutchel*
+
+Former nun Mary Hughes says there needs to be more financial and psychological support for those who leave cults to help them integrate back into the world.
+
+> 原文出處：[Ex-nun says she left cult-like monastery with no bank account or support](https://www.abc.net.au/news/2026-12-12/ex-carmelite-nuns-call-for-support-for-cult-leavers-inquiry/107134076)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Two rafters rescued from Mersey River in Tasmania's north
 
 *2026-12-11*
 
-The UK has said it is urgently investigating a potential breach of British nationals' data including Prince Harry's passport.
+The two rafters, a man and a woman from Austria, have been winched to safety by a rescue helicopter.
 
-> 原文出處：[Prince Harry's and Meghan's passports leaked in data breach](https://www.abc.net.au/news/2026-12-12/passport-data-may-have-been-breached/107491686)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## New Zealand edges ahead in Perth with the energy and intent Australia lacks
-
-*2026-12-11｜Russell Jackson*
-
-New Zealand creeps ahead of Australia after three days of the Perth Test, as the home side cuts a frustrated and often ragged figure.
-
-> 原文出處：[New Zealand edges ahead in Perth with the energy and intent Australia lacks](https://www.abc.net.au/news/2026-12-11/australia-new-zealand-first-test-day-three-analysis/107491434)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Two rafters rescued from Mersey River in Tasmania's north](https://www.abc.net.au/news/2026-12-12/two-rafters-rescued-from-mersey-river-mole-creek-tasmania/107492334)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
-## Documents reveal 'workplace challenges' in Canberra cardiology department
+## Seven years after Black Summer, a main street emerges from the ashes
 
-*2026-12-11｜Jade Toomey*
+*2026-12-11｜Isla Evans and Mikayla McGuirk-Scolaro*
 
-Serious allegations against senior cardiologists at the Canberra Hospital have been investigated and found to be unsubstantiated, newly released documents reveal.
+The events of December 2019 left the town of Cobargo a smouldering shell, but a community rebuilding effort has given rise to a "new era" for the historic village.
 
-> 原文出處：[Documents reveal 'workplace challenges' in Canberra cardiology department](https://www.abc.net.au/news/2026-12-11/canberra-hospital-cardiology-department-reports/107489936)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Seven years after Black Summer, a main street emerges from the ashes](https://www.abc.net.au/news/2026-12-12/cobargo-town-black-summer-bushfires-rebuild/107408328)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
-## Punch the abandoned baby monkey dies, Japanese zoo says
+## Two dead, including suspected attacker, after shooting at US Islamic centre
 
 *2026-12-11*
 
-The Japanese macaque had become an international sensation this year as he was rarely seen without a stuffed orangutan toy.
+Milwaukee police said the shooter was wearing ballistic armour with a swastika on it.
 
-> 原文出處：[Punch the abandoned baby monkey dies, Japanese zoo says](https://www.abc.net.au/news/2026-12-11/punch-the-baby-monkey-dies-japan-ichikawa-zoo-says/107491490)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Two dead, including suspected attacker, after shooting at US Islamic centre](https://www.abc.net.au/news/2026-12-12/two-dead-suspected-attacker-islamic-dawa-center-milwaukee-us/107492316)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
-## Quick hits: Starc clips Cornes over 'unfit' claim as Cummins nabs screamer
+## Fears job cuts will hurt 'nationally significant' cultural asset
+
+*2026-12-11｜Hayden Smith*
+
+The Launceston City Council is facing growing community pressure to justify the timing and rationale of job losses at its flagship cultural asset, the 135-year-old Queen Victoria Museum and Art Gallery.
+
+> 原文出處：[Fears job cuts will hurt 'nationally significant' cultural asset](https://www.abc.net.au/news/2026-12-12/tas-queen-victoria-museum-and-art-gallery-qvmag-cuts/107479696)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## The extraordinary allegations aired at Queensland's CFMEU inquiry to date
+
+*2026-12-11｜Ciara Jones*
+
+What began as an investigation into alleged thuggery has laid bare explosive claims of far-reaching political influence and deeply personal reprisals against the union's critics.
+
+> 原文出處：[The extraordinary allegations aired at Queensland's CFMEU inquiry to date](https://www.abc.net.au/news/2026-12-12/queensland-cfmeu-commission-of-inquiry-key-takeaways-2026/107441766)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Mixed response to Winter's 'principled' stand over Hobart stadium rising cost
+
+*2026-12-11｜Selina Bryan*
+
+Dean Winter is hoping he can "sleep better at night" after opposing a "blank cheque" for the Hobart stadium, but his split from Labor's official position has been met with a mixed response on the streets.
+
+> 原文出處：[Mixed response to Winter's 'principled' stand over Hobart stadium rising cost](https://www.abc.net.au/news/2026-12-12/community-reax-voxpop-dean-winter-labor-stadium-cost/107490444)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Australian teen makes history with figure skating gold in China
 
 *2026-12-11*
 
-Mitchell Starc fires shots before play even starts, and Pat Cummins takes a worldie before being denied a wicket by the barest of margins. Here are the quick hits from day three of the first Test between Australia and New Zealand in Perth.
+Hana Bath, 16, becomes the first Australian individual figure skater to win a grand prix final.
 
-> 原文出處：[Quick hits: Starc clips Cornes over 'unfit' claim as Cummins nabs screamer](https://www.abc.net.au/news/2026-12-11/australia-new-zealand-first-test-day-three-quick-hits/107490740)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Australian teen makes history with figure skating gold in China](https://www.abc.net.au/news/2026-12-12/australia-hana-bath-gold-figure-skating-isu-junior-grand-prix/107492286)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
-## Indonesia elects new vice-president in a sign of reconfiguring power
+## Eisenkot under pressure after forming coalition government
+
+*2026-12-11｜Matthew Doran*
+
+New Israeli Prime Minister Gadi Eisenkot has had a busy first day in the job but is already under pressure to deliver on election promises.
+
+> 原文出處：[Eisenkot under pressure after forming coalition government](https://www.abc.net.au/news/2026-12-12/gadi-eisenkot-first-day-as-prime-minister-israel/107492216)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Mother presumed murdered a year on from her disappearance
+
+*2026-12-11｜Eva Blandis*
+
+A year after Trisha Graf went missing, police are still searching for answers as to what happened to the mother-of-two, whose car was found perched on a dirt mound in outback South Australia.
+
+> 原文出處：[Mother presumed murdered a year on from her disappearance](https://www.abc.net.au/news/2026-12-12/trisha-graf-missing-for-one-year-presumed-murdered/107471338)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Queensland braces for heatwaves, 'whack of humidity' for school holidays
+
+*2026-12-11｜Aisling Brennan*
+
+Large swathes of Queensland are forecast to swelter through a heatwave on the weekend and into early next week.
+
+> 原文出處：[Queensland braces for heatwaves, 'whack of humidity' for school holidays](https://www.abc.net.au/news/2026-12-12/heatwave-warnings-issued-across-queensland-for-start-holidays/107490454)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Concern as brewery development proposal bypasses local voices
+
+*2026-12-11｜Erin Somerville*
+
+A popular Beechworth tourism site plans to expand, but some locals are frustrated that the development has bypassed local planning.
+
+> 原文出處：[Concern as brewery development proposal bypasses local voices](https://www.abc.net.au/news/2026-12-12/last-st-brewery-development-plans-beechworth/107484092)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Matildas to face champions Spain in tough World Cup opener
 
 *2026-12-11*
 
-Indonesia's Agriculture Minister Andi Amran Sulaiman has been selected as the country's new vice-president. President Prabowo Subianto had hand-picked the candidates, both considered his key allies.
+Australia faces the ultimate test first up after drawing Spain in Group C of the 2027 Women's World Cup.
 
-> 原文出處：[Indonesia elects new vice-president in a sign of reconfiguring power](https://www.abc.net.au/news/2026-12-11/indonesia-vice-president-andi-amran-sulaiman-elected/107491458)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## 'Astronomical' number of emu chicks sighted trailing an adult male in WA
-
-*2026-12-11｜Yousuf Shameel and Andrew Collins*
-
-Emus are common in Western Australia's north, but the rare sight of dozens of chicks trailing one adult male has residents and wildlife carers in awe.
-
-> 原文出處：['Astronomical' number of emu chicks sighted trailing an adult male in WA](https://www.abc.net.au/news/2026-12-11/dozens-of-emu-chicks-seen-following-the-one-dad/107488640)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Matildas to face champions Spain in tough World Cup opener](https://www.abc.net.au/news/2026-12-12/womens-world-cup-2027-australia-matildas-draw-spain/107492214)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
-## Former CFMEU boss warned he may have perjured himself at royal commission
+## How Cooper Woods calms the chaos of a 'dream' year following Olympic gold
 
-*2026-12-11｜Antonia O'Flaherty and Costa Haritos*
+*2026-12-11｜Simon Smale*
 
-The Big Build royal commission issued the warning during questioning about whether former CFMEU vice-president Joe Myles received kickbacks and fabricated safety concerns to pressure construction companies.
+In the 10 months since winning Australia's first gold medal of the 2026 Milano-Cortina Winter Olympic Games, Cooper Woods has walked through many doors opened on account of his success. But staying focused on the snow remains his goal.
 
-> 原文出處：[Former CFMEU boss warned he may have perjured himself at royal commission](https://www.abc.net.au/news/2026-12-11/big-build-former-cfmeu-perjury-warning/107491268)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Residents given unsuitable lifejackets in fatal flood evacuation, inquest told
-
-*2026-12-11｜Christopher Testa*
-
-A coroner is examining the death of Jessie Billy, 63, who drowned after an SES flood boat capsized during an evacuation in the north Queensland town of Ingham in February 2025.
-
-> 原文出處：[Residents given unsuitable lifejackets in fatal flood evacuation, inquest told](https://www.abc.net.au/news/2026-12-11/jessie-billy-ingham-flood-death-coronial-inquest/107489260)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[How Cooper Woods calms the chaos of a 'dream' year following Olympic gold](https://www.abc.net.au/news/2026-12-12/cooper-woods-returns-to-world-cup-a-year-after-olympic-gold/107223732)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
-## Liberals claim Essendon and Ivanhoe as final Victorian lower house results roll in
+## Regulator suspends learning centre for 'unacceptable risks' to children
 
-*2026-12-11｜Casey Briggs and Alex Sinnott*
+*2026-12-11｜Grace Crivellaro*
 
-Essendon and Ivanhoe have been won by the Liberal Party for the first time since the 1990s, adding to the Wilson government's sizeable majority.
+The NSW independent regulator has shut down a Wollongong early learning centre for three months, citing "serious concerns" about children's safety.
 
-> 原文出處：[Liberals claim Essendon and Ivanhoe as final Victorian lower house results roll in](https://www.abc.net.au/news/2026-12-11/victorian-election-2026-electorate-results-broadmeadows-essendon/107485108)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Adelaide beach fights prompt additional police powers
-
-*2026-12-11｜Shannon Pearce*
-
-SA Police will be able to use metal detectors, search for drugs without cause and remove people from a popular Adelaide beach after several public brawls in recent months.
-
-> 原文出處：[Adelaide beach fights prompt additional police powers](https://www.abc.net.au/news/2026-12-11/henley-beach-declared-public-precinct-after-fights/107489976)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Regulator suspends learning centre for 'unacceptable risks' to children](https://www.abc.net.au/news/2026-12-12/little-scholars-academy-child-safety-risk-suspension/107483838)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
-## Aussie sports legends immortalised in portraits
+## This world-class Aussie long-distance runner is also a golf content creator
 
-*2026-12-11｜Lily Nothling*
+*2026-12-11｜Luke Pentony*
 
-Two celebrated Australian athletes and advocates have been immortalised with new artworks at the National Portrait Gallery.
+Lauren Ryan adds another national title to her tally at the Zatopek:10 meet, just a week after rubbing shoulders with some of the world's best golfers at the Australian Open.
 
-> 原文出處：[Aussie sports legends immortalised in portraits](https://www.abc.net.au/news/2026-12-11/athletes-dylan-alcott-patty-mills-national-portrait-gallery/107489120)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Bystanders disarm knife-wielding man on busy Melbourne street
-
-*2026-12-11*
-
-Police say witnesses reported a man acting erratically while armed with the knife on Moreland Road in Coburg this afternoon.
-
-> 原文出處：[Bystanders disarm knife-wielding man on busy Melbourne street](https://www.abc.net.au/news/2026-12-11/nicholson-st-moreland-rd-coburg-knife-man-disarmed-police/107490638)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[This world-class Aussie long-distance runner is also a golf content creator](https://www.abc.net.au/news/2026-12-12/athletics-zatopek-10-lauren-ryan-seth-o-donnell-melbourne/107491664)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
-## Former Kiwi cop sacked from NT land council CEO role after 10 months
+## What you need to know about the cuts to the home battery rebate
 
-*2026-12-11｜Matt Garrick*
+*2026-12-11｜Nathan Morris and Daniel Mercer*
 
-The Anindilyakwa Land Council is refusing to say why it has sacked Kupa Teao from the chief executive role after just 10 months.
+The Cheaper Home Batteries Program has been tightened to save $3 billion, with larger cuts for larger batteries. Here's what has changed and when those changes will take effect.
 
-> 原文出處：[Former Kiwi cop sacked from NT land council CEO role after 10 months](https://www.abc.net.au/news/2026-12-11/alc-ceo-kupa-teao-sacked-after-less-than-year-in-role/107486634)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## An 11-year old ate lunch alone for eight weeks. Her parents were never told
-
-*2026-12-11｜Nadia Mitsopoulos and Alicia  Hanson*
-
-A Perth mother says her 11-year-old daughter was made to eat lunch alone in a corridor for eight weeks as punishment, and the school did not tell her family.
-
-> 原文出處：[An 11-year old ate lunch alone for eight weeks. Her parents were never told](https://www.abc.net.au/news/2026-12-11/mother-questions-daughter-lunchtime-exclusion-school/107490896)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[What you need to know about the cuts to the home battery rebate](https://www.abc.net.au/news/2026-12-12/home-battery-rebate-whats-changing/107485366)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
-## Remote Qld rescue helicopter faces uncertain future despite funding boost
+## Jess Wilson's Suburban Rail Loop call may be the start of her legacy
 
-*2026-12-11｜Bella Munro*
+*2026-12-11｜Richard Willingham*
 
-A Queensland rescue service will keep flying for another year, but a long-term solution has still not been found.
+Had Sir Rod Eddington's original blueprint been followed, Melbourne's entire east-west road link may have been opened by now. It would probably even have some potholes.
 
-> 原文出處：[Remote Qld rescue helicopter faces uncertain future despite funding boost](https://www.abc.net.au/news/2026-12-11/lifeflight-rescue-helicopter-funding-uncertainty-south-west-qld/107485000)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Police release vision of alleged machete chase through Westfield Carousel
-
-*2026-12-11｜Briana Shepherd*
-
-Dramatic vision of a swarm of teenage boys, some armed with machetes, chasing people through one of Perth's biggest shopping centres is released by police.
-
-> 原文出處：[Police release vision of alleged machete chase through Westfield Carousel](https://www.abc.net.au/news/2026-12-11/westfield-carousel-shopping-centre-teens-armed-gang-machetes/107489894)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Jess Wilson's Suburban Rail Loop call may be the start of her legacy](https://www.abc.net.au/news/2026-12-12/jess-wilson-suburban-rail-loop-srl-future-decision/107489888)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
-## AFL to bring back Indigenous All-Star game
+## How Australia's worst terror attack changed the future of surf lifesaving
 
-*2026-12-11*
+*2026-12-11｜Shannon Corvo and Digby Werthmuller*
 
-The AFL will relaunch the Indigenous All-Star game in the 2028 pre-season to increase the profile of First Nations players.
+More than 100 surf lifesavers left their end-of-year Christmas celebrations to help shelter and apply critical first aid during the Bondi terror attack.
 
-> 原文出處：[AFL to bring back Indigenous All-Star game](https://www.abc.net.au/news/2026-12-11/afl-indigenous-all-star-game-return-2028-season/107490822)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## No time to read the mid-year budget's 322 pages? Here's the short version
-
-*2026-12-11｜Holly Tregenza*
-
-There was no significant cost of living relief in the mid-year budget. So what was actually in it?
-
-> 原文出處：[No time to read the mid-year budget's 322 pages? Here's the short version](https://www.abc.net.au/news/2026-12-11/myefo-mid-year-budget-federal-government-jim-chalmers-ndis/107488432)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[How Australia's worst terror attack changed the future of surf lifesaving](https://www.abc.net.au/news/2026-12-12/surf-lifesavers-who-helped-bondi-terror-attack-victims-reflect/107486582)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
-## PM to take up cyber attack surge fight with AI bosses
+## The $7 billion search for answers to Defence's drone problem
 
-*2026-12-11｜Ewa Staszewska*
+*2026-12-11｜Tom Lowrey*
 
-Anthony Albanese has defended his trip to Miami for the G20, which he will use to demand action from the bosses of major artificial intelligence firms.
+Along the Rockhampton coastline, Defence has been putting newly developed high-powered lasers and old-fashioned machine guns to the test.
 
-> 原文出處：[PM to take up cyber attack surge fight with AI bosses](https://www.abc.net.au/news/2026-12-11/albanese-to-meet-with-ai-top-bosses/107490202)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## What to expect from Israel's new government
-
-*2026-12-11｜Caitlin Kelly*
-
-Israel's new prime minister has brought together five parties from across the political spectrum to form a coalition government. Who are the key players and what do they stand for?
-
-> 原文出處：[What to expect from Israel's new government](https://www.abc.net.au/news/2026-12-11/who-is-in-gadi-eisenkot-new-israeli-government/107488512)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[The $7 billion search for answers to Defence's drone problem](https://www.abc.net.au/news/2026-12-12/lasers-rockets-machine-guns-part-of-defence-drone-strategy/107491056)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
-## How to spot tiny pests that 'suck the life' out of indoor plants
+## Sick of 'recommendation after recommendation', First Nations demand action
 
-*2026-12-11｜Amy Sheehan*
+*2026-12-11｜Kirstie Wellauer and Dana Morse*
 
-Pests can suck the life out of indoor plants. Here’s how to spot, treat and prevent four of the most common ones.
+First Nations leaders demand "urgent" action on racism inquiry's recommendations, while organisers of the Boorloo/Perth Invasion Day rally confirm it will go ahead next month, saying they "will not be silenced".
 
-> 原文出處：[How to spot tiny pests that 'suck the life' out of indoor plants](https://www.abc.net.au/news/2026-12-11/four-common-plant-pests/107246396)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Attorney-general's department apologises for family law cyber attack
-
-*2026-12-11｜Paige Cockburn*
-
-Family law practitioners have been advised to consider their safety as a register containing their personal information becomes the latest database to fall victim to a cyber attack.
-
-> 原文出處：[Attorney-general's department apologises for family law cyber attack](https://www.abc.net.au/news/2026-12-11/australian-attorney-general-department-hit-by-cyber-attack/107489054)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Sick of 'recommendation after recommendation', First Nations demand action](https://www.abc.net.au/news/2026-12-12/indigenous-leaders-call-for-action-on-racism-inquiry-findings/107474430)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
-## Ex-police officer charged with historical sex offences
+## Ominous global warnings as AI cracks security foundations of the internet
 
-*2026-12-11｜Madeleine Stuchbery*
+*2026-12-11｜Cason Ho*
 
-A former police officer who served in the 1990s has been charged with a dozen historical sex offences.
+It's been a bad week for Australians' online data, and security agencies are warning we may be on the verge of a "potentially catastrophic" demise in internet protections, brought about by AI models with untold security-busting power.
 
-> 原文出處：[Ex-police officer charged with historical sex offences](https://www.abc.net.au/news/2026-12-11/ex-sale-police-officer-charged-with-historic-offences/107317568)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Ominous global warnings as AI cracks security foundations of the internet](https://www.abc.net.au/news/2026-12-12/ai-cracks-cryptography-foundation-of-digital-security/107488864)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
-## Pregnant 14yo avoids jail over fatal bashing of Sunshine grocer
+## Santa's little helpers hit the road on motorbikes for kids in need
 
-*2026-12-11｜Olivia Jenkins*
+*2026-12-11｜Grace Macpherson*
 
-A pregnant teenager has avoided jail over her role in the fatal bashing of a Sunshine grocer in August.
+Santa Claus led a parade of about 70 motorcyclists around Broken Hill on a toy run to collect presents for local kids in need.
 
-> 原文出處：[Pregnant 14yo avoids jail over fatal bashing of Sunshine grocer](https://www.abc.net.au/news/2026-12-11/sunshine-grocer-court-hearing-pregnant-teen/107488416)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Santa's little helpers hit the road on motorbikes for kids in need](https://www.abc.net.au/news/2026-12-12/ulysses-toy-run-santas-little-helpers-hit-the-road/107438292)｜授權：版權屬澳洲廣播公司（ABC）及公眾
