@@ -679,6 +679,52 @@ class JinaSummaryAndMdTimeTests(unittest.TestCase):
         self.assertNotIn("In Brief", body)
         self.assertLess(body.index("中文摘要第一點"), body.index("正文第一段"))
 
+    def test_8world_jina_summary_supplement_when_direct_lacks_widget(self):
+        import asyncio
+        import importlib
+
+        m8 = importlib.import_module("8world")
+        m8.CTX.max_retries, m8.CTX.retry_backoff = 1, 0.01
+        m8.CTX.direct_fail_counts.clear()
+        direct_html = ("<html><head><meta property='og:title' content='直連標題'></head>"
+                       "<body><article><p>直連正文第一段，內容夠長用來通過抽取檢查。</p></article></body></html>")
+        jina_md = ("Title: 直連標題\n\nMarkdown Content:\n"
+                   " 摘要  In Brief \n\n"
+                   "*   中文摘要第一點，內容夠長。\n*   中文摘要第二點，內容夠長。\n\n"
+                   "English headline\n\n*   English bullet one is here.\n\n"
+                   "![icon](https://www.8world.com/icon.svg)本摘要由AI辅助生成，仅供参考\n\n"
+                   "Read More\n\n正文第一段，內容夠長用來測試後備路徑是否正常運作，寫多啲字。\n")
+
+        class Resp:
+            def __init__(self, text):
+                self.status_code = 200
+                self.text = text
+                self.content = text.encode()
+                self.extensions = {}
+                self.headers = {}
+
+            def raise_for_status(self):
+                pass
+
+        class FakeC:
+            async def get(self, url, headers=None, **kw):
+                if url.startswith("https://r.jina.ai/"):
+                    return Resp(jina_md)
+                return Resp(direct_html)
+
+        try:
+            item = asyncio.run(m8.fetch_article_page(FakeC(), "https://www.8world.com/news/x-1"))
+        finally:
+            m8.CTX.direct_fail_counts.clear()
+        self.assertIsNotNone(item)
+        body = item["content_html"]
+        self.assertIn("本摘要由AI辅助生成，仅供参考", body)
+        self.assertIn("中文摘要第一點", body)
+        self.assertIn("<hr/>", body)
+        self.assertIn("直連正文第一段", body)
+        self.assertNotIn("English bullet", body)
+        self.assertLess(body.index("本摘要由AI辅助生成，仅供参考"), body.index("直連正文第一段"))
+
     def test_build_markdown_datetime_meta(self):
         from datetime import datetime, timezone
 

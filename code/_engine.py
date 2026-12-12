@@ -539,6 +539,23 @@ async def _fetch_article_via_jina(ctx, client, url):
     return make_item(ctx, title, url, published, "", body, "")
 
 
+async def _8world_jina_summary_html(ctx, client, url):
+    # CI 經 WARP 出口攞到嘅 8world 頁面冇 AI 摘要 widget（2026-12-12 log 實證）：
+    # 專登經 Jina 拎 markdown 抽中文摘要補返；拎唔到就回 ""（唔加任何字）
+    if os.environ.get("JINA_FALLBACK", "1") == "0":
+        return ""
+    try:
+        resp = await _fetch(ctx, client, "https://r.jina.ai/" + url, retries=1, headers=jina_headers())
+        resp.raise_for_status()
+        text = resp.text or ""
+    except Exception as exc:
+        ctx.log("⚠️", f"8world Jina 摘要後備失敗 {url}（{type(exc).__name__}: {exc}）")
+        return ""
+    body_md = text.split("Markdown Content:", 1)[1] if "Markdown Content:" in text else text
+    _rest, summary_html = _8world_jina_summary(body_md)
+    return summary_html
+
+
 async def fetch_article_page(ctx, client, url):
     host = urlsplit(url).netloc
     if ctx.direct_fail_counts.get(host, 0) >= 3 and os.environ.get("JINA_FALLBACK", "1") != "0":
@@ -546,6 +563,11 @@ async def fetch_article_page(ctx, client, url):
         return await _fetch_article_via_jina(ctx, client, url)
     item = await _fetch_article_page_direct(ctx, client, url)
     if item is not None and item["content_html"]:
+        if ctx.slug == "8world" and "本摘要由AI辅助生成，仅供参考" not in item["content_html"]:
+            summary_html = await _8world_jina_summary_html(ctx, client, url)
+            if summary_html:
+                item["content_html"] = summary_html + "\n" + item["content_html"]
+                ctx.log("🔁", f"8world 經 Jina 補摘要：{url}")
         ctx.direct_fail_counts[host] = 0
         return item
     ctx.direct_fail_counts[host] = ctx.direct_fail_counts.get(host, 0) + 1
