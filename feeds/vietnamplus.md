@@ -1,3 +1,19 @@
+## 越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
+
+*2026-12-11*
+
+莫斯科时间12月11日中午，越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科（Valentina Matviyenko）举行会谈。
+
+![2026年9月1日，在美国北卡罗来纳州阿什维尔举行的二十国集团财长和央行行长会议。图：越通社发](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FEUwR4K9eClbgpgCMxr7bPhOV656yCxIvvR9waUaMBvf5D_ta6xmHPLJyKToKn-MGUxI-mETw4Jb-JsFR27Ykw8erJwZqoIOG5Y6iPBnzQdP-936RTPqnezdWk1B2-ZkMQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_potal-bat-dong-sau-sac-phu-bong-den-len-hoi-nghi-g20-8997739.jpg.avif&q=75)
+
+G20峰会：越南发挥作用、提升国家地位，负责任地参与国际事务
+
+越共中央总书记、国家主席苏林率领越南高级代表团于2026年12月12日至15日赴美国出席二十国集团（G20）领导人第二十一次峰会并在美国开展双边活动。这是越南第七次受邀出席G20峰会，体现了国际社会对越南在G20等具有全球作用和影响力的论坛上积极贡献的认可不断提高。
+
+> 原文出處：[越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈](https://zh.vietnamplus.vn/article-post272496.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
 ## 越南国会与俄罗斯国家杜马议会合作委员会第五次会议在莫斯科举行
 
 *2026-12-11*
@@ -30,19 +46,51 @@ G20峰会：越南发挥作用、提升国家地位，负责任地参与国际�
 
 
 ---
-## 越南国会主席陈青敏会见莫斯科州州长安德烈·沃罗比约夫
+## 2026年前11个月，越南对外投资资金达 34.6 亿美元
 
-*2026-12-11*
+*2026-12-12*
 
-对俄罗斯联邦进行正式访问期间，当地时间12月11日上午，越南国会主席陈青敏会见了莫斯科州州长安德烈·尤里耶维奇·沃罗比约夫。
+2026年前11个月，越南对外投资总额（包括新批投资和追加增资）达34.6亿美元，是去年同期的3.1倍。
 
-![2026年9月1日，在美国北卡罗来纳州阿什维尔举行的二十国集团财长和央行行长会议。图：越通社发](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FEUwR4K9eClbgpgCMxr7bPhOV656yCxIvvR9waUaMBvf5D_ta6xmHPLJyKToKn-MGUxI-mETw4Jb-JsFR27Ykw8erJwZqoIOG5Y6iPBnzQdP-936RTPqnezdWk1B2-ZkMQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_potal-bat-dong-sau-sac-phu-bong-den-len-hoi-nghi-g20-8997739.jpg.avif&q=75)
+![2026年前5个月：越南对外投资总额达7.946亿美元](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FS9ruuLUhI27S2pwzUG3LJONcs_9geqP-1zqjdtzQqw74wuitM9992jTw4mSBlGtMKyBxYn-aGvTpbGQwZkFaJg%2Fava-91bbe18da-1406.png.avif&q=75)
 
-G20峰会：越南发挥作用、提升国家地位，负责任地参与国际事务
+2026年前5个月：越南对外投资总额达7.946亿美元
 
-越共中央总书记、国家主席苏林率领越南高级代表团于2026年12月12日至15日赴美国出席二十国集团（G20）领导人第二十一次峰会并在美国开展双边活动。这是越南第七次受邀出席G20峰会，体现了国际社会对越南在G20等具有全球作用和影响力的论坛上积极贡献的认可不断提高。
+2026年前五个月，越南对外投资总额（包括新增和调整后的资本）达7.946亿美元，是去年同期的2.5倍。其中：建筑业投资额达1.788亿美元，占总投资额的22.5%；电力、燃气、热水、蒸汽和空调生产及分销业投资额达1.638亿美元，占总投资额的20.6%；运输和仓储业投资额达1.505亿美元，占总投资额的18.9%。
 
-> 原文出處：[越南国会主席陈青敏会见莫斯科州州长安德烈·沃罗比约夫](https://zh.vietnamplus.vn/article-post272484.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+> 原文出處：[2026年前11个月，越南对外投资资金达 34.6 亿美元](https://zh.vietnamplus.vn/article-post272307.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 2026年前10个月：越南对外投资达34.1亿美元
+
+*2026-11-22*
+
+2026年前10个月，越南对外投资总额（包括新批投资资本和追加投资资本）达34.1亿美元，与上年同期相比增长2.1倍。
+
+![2026年前5个月：越南对外投资总额达7.946亿美元](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FS9ruuLUhI27S2pwzUG3LJONcs_9geqP-1zqjdtzQqw74wuitM9992jTw4mSBlGtMKyBxYn-aGvTpbGQwZkFaJg%2Fava-91bbe18da-1406.png.avif&q=75)
+
+2026年前5个月：越南对外投资总额达7.946亿美元
+
+2026年前五个月，越南对外投资总额（包括新增和调整后的资本）达7.946亿美元，是去年同期的2.5倍。其中：建筑业投资额达1.788亿美元，占总投资额的22.5%；电力、燃气、热水、蒸汽和空调生产及分销业投资额达1.638亿美元，占总投资额的20.6%；运输和仓储业投资额达1.505亿美元，占总投资额的18.9%。
+
+> 原文出處：[2026年前10个月：越南对外投资达34.1亿美元](https://zh.vietnamplus.vn/article-post271244.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 2026年前9个月，越南对外投资额达27.7亿美元
+
+*2026-10-18*
+
+2026年前9个月，越南对外投资额达27.7亿美元，是上年同期的3.3倍。
+
+![岘港入选全球十大圣诞与新年理想旅游目的地](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F3gKAfAVw-DtKLT3vQZxV-cHtbPmcuLmZaSzd8Eur1XjlGTLs4XmXrk5rZShaUEyuTm4PQUknumJGTy224W4iKyX9UiQNnoPaT6DNl2bXk-tutivicRVDk3mVIirxi-5PaNM6gI7GOlfbpmcszzPFQw%2F90a0-nbae18dt-top-10-91ibbc4e1bfn-lbd-tb0bbe1a5t-thbae19bi-dbbc3c3c4e19bi.png.avif&q=75)
+
+岘港入选全球十大圣诞与新年理想旅游目的地
+
+国际旅游杂志《孤独星球》（Lonely Planet）将岘港列为圣诞至新年前夕期间全球十大最佳旅游目的地之一，排名第四。该市凭借其海滨风光与山地景观的和谐交融、地道美食，以及邻近多处联合国教科文组织世界遗产的地理优势而备受推崇。岘港跻身《孤独星球》年终假期推荐目的地榜单第四位，进一步彰显了这座城市在国际旅游版图上日益增长的吸引力。
+
+> 原文出處：[2026年前9个月，越南对外投资额达27.7亿美元](https://zh.vietnamplus.vn/article-post269782.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -75,22 +123,6 @@ G20峰会：越南发挥作用、提升国家地位，负责任地参与国际�
 越共中央总书记、国家主席苏林率领越南高级代表团于2026年12月12日至15日赴美国出席二十国集团（G20）领导人第二十一次峰会并在美国开展双边活动。这是越南第七次受邀出席G20峰会，体现了国际社会对越南在G20等具有全球作用和影响力的论坛上积极贡献的认可不断提高。
 
 > 原文出處：[越南国会主席陈青敏会见俄罗斯总统普京](https://zh.vietnamplus.vn/article-post272497.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
-
-*2026-12-11*
-
-莫斯科时间12月11日中午，越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科（Valentina Matviyenko）举行会谈。
-
-![2026年9月1日，在美国北卡罗来纳州阿什维尔举行的二十国集团财长和央行行长会议。图：越通社发](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FEUwR4K9eClbgpgCMxr7bPhOV656yCxIvvR9waUaMBvf5D_ta6xmHPLJyKToKn-MGUxI-mETw4Jb-JsFR27Ykw8erJwZqoIOG5Y6iPBnzQdP-936RTPqnezdWk1B2-ZkMQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_potal-bat-dong-sau-sac-phu-bong-den-len-hoi-nghi-g20-8997739.jpg.avif&q=75)
-
-G20峰会：越南发挥作用、提升国家地位，负责任地参与国际事务
-
-越共中央总书记、国家主席苏林率领越南高级代表团于2026年12月12日至15日赴美国出席二十国集团（G20）领导人第二十一次峰会并在美国开展双边活动。这是越南第七次受邀出席G20峰会，体现了国际社会对越南在G20等具有全球作用和影响力的论坛上积极贡献的认可不断提高。
-
-> 原文出處：[越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈](https://zh.vietnamplus.vn/article-post272496.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -187,22 +219,6 @@ G20峰会：越南发挥作用、提升国家地位，负责任地参与国际�
 越共中央总书记、国家主席苏林率领越南高级代表团于2026年12月12日至15日赴美国出席二十国集团（G20）领导人第二十一次峰会并在美国开展双边活动。这是越南第七次受邀出席G20峰会，体现了国际社会对越南在G20等具有全球作用和影响力的论坛上积极贡献的认可不断提高。
 
 > 原文出處：[📝时评 越共十四届四中全会：吸引人才战略——大格局中的专项战略](https://zh.vietnamplus.vn/article-post269697.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 以议会间合作之力，推动越南-俄罗斯全面战略伙伴关系行稳致远
-
-*2026-12-11*
-
-应俄罗斯联邦国家杜马主席维亚切斯拉夫·沃洛金邀请，越南国会主席陈青敏偕夫人率领越南高级代表团于12月10日至13日对俄罗斯联邦进行正式访问，并共同主持越南国会与俄罗斯联邦国家杜马合作委员会第五次会议。
-
-![岘港入选全球十大圣诞与新年理想旅游目的地](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F3gKAfAVw-DtKLT3vQZxV-cHtbPmcuLmZaSzd8Eur1XjlGTLs4XmXrk5rZShaUEyuTm4PQUknumJGTy224W4iKyX9UiQNnoPaT6DNl2bXk-tutivicRVDk3mVIirxi-5PaNM6gI7GOlfbpmcszzPFQw%2F90a0-nbae18dt-top-10-91ibbc4e1bfn-lbd-tb0bbe1a5t-thbae19bi-dbbc3c3c4e19bi.png.avif&q=75)
-
-岘港入选全球十大圣诞与新年理想旅游目的地
-
-国际旅游杂志《孤独星球》（Lonely Planet）将岘港列为圣诞至新年前夕期间全球十大最佳旅游目的地之一，排名第四。该市凭借其海滨风光与山地景观的和谐交融、地道美食，以及邻近多处联合国教科文组织世界遗产的地理优势而备受推崇。岘港跻身《孤独星球》年终假期推荐目的地榜单第四位，进一步彰显了这座城市在国际旅游版图上日益增长的吸引力。
-
-> 原文出處：[以议会间合作之力，推动越南-俄罗斯全面战略伙伴关系行稳致远](https://zh.vietnamplus.vn/article-post272414.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---

@@ -187,7 +187,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬澳洲廣播公司（ABC）及公眾
 - 轉載條件 Reuse terms：ABC 由澳洲聯邦政府撥款資助；須註明出處 ABC 中文並附原文連結。
 - 公帑資助聲明 Public-funding statement：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-09 02:54 UTC
+- 最新文章時間 Latest article：未知（尚未生成）unknown (not generated yet)
 - 訂閱 Subscribe：[XML](abcchinese.xml)｜[MD](abcchinese.md)｜[XML 高清 HD](abcchinese_hd.xml)｜[MD 高清 HD](abcchinese_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/www.cna.com.tw.ico" width="20" height="20"> 中央社 CNA 全球書面語新聞
@@ -331,7 +331,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬原住民族文化事業基金會（財團法人原住民族文化事業基金會）及公眾
 - 轉載條件 Reuse terms：TITV 由台灣原住民族文化事業基金會營運（文化部及原民會公帑資助）；須註明出處 原視新聞網並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：原視新聞網（TITV）由台灣政府公帑資助之原住民族文化事業基金會營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-11 11:44 UTC
+- 最新文章時間 Latest article：未知（尚未生成）unknown (not generated yet)
 - 訂閱 Subscribe：[XML](titv.xml)｜[MD](titv.md)｜[XML 高清 HD](titv_hd.xml)｜[MD 高清 HD](titv_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/hakkanews.tw.ico" width="20" height="20"> 客新聞 HakkaNews（客家公共傳播基金會）
@@ -412,7 +412,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬柬埔寨新聞社（AKP）所有
 - 轉載條件 Reuse terms：AKP 為柬埔寨新聞部轄下國家通訊社；須註明出處 柬埔寨新聞社並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：柬埔寨新聞社（AKP）由柬埔寨新聞部公帑營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-11 00:00 UTC
+- 最新文章時間 Latest article：未知（尚未生成）unknown (not generated yet)
 - 訂閱 Subscribe：[XML](akp.xml)｜[MD](akp.md)｜[XML 高清 HD](akp_hd.xml)｜[MD 高清 HD](akp_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/chinese.app.com.pk.ico" width="20" height="20"> 巴基斯坦聯合通訊社中文 APP（Associated Press of Pakistan）
@@ -475,7 +475,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬白俄羅斯國家通訊社（BelTA）所有
 - 轉載條件 Reuse terms：BelTA 為白俄羅斯國家通訊社（國有）；須註明出處 白通社並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：白通社（BelTA）為白俄羅斯國家通訊社（國有公帑營運）；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-11 20:27 UTC
+- 最新文章時間 Latest article：未知（尚未生成）unknown (not generated yet)
 - 訂閱 Subscribe：[XML](belta.xml)｜[MD](belta.md)｜[XML 高清 HD](belta_hd.xml)｜[MD 高清 HD](belta_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/www.trtzhongwen.com.ico" width="20" height="20"> TRT 中文（土耳其國家公共廣播電視公司）
@@ -511,7 +511,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬羅馬尼亞國際廣播電台（RRI）所有
 - 轉載條件 Reuse terms：RRI 為羅馬尼亞國營廣播電台對外頻道（國會公帑撥款）；須註明出處 RRI 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：羅馬尼亞國際廣播電台（RRI）由羅馬尼亞國會公帑撥款；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-11 15:02 UTC
+- 最新文章時間 Latest article：未知（尚未生成）unknown (not generated yet)
 - 訂閱 Subscribe：[XML](rri.xml)｜[MD](rri.md)｜[XML 高清 HD](rri_hd.xml)｜[MD 高清 HD](rri_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/vovworld.vn.ico" width="20" height="20"> 越南之聲 VOV5 中文（越南國家廣播電台對外部）

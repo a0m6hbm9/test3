@@ -1,10 +1,10 @@
-## Milwaukee mosque shooting leaves at least 1 dead
+## Milwaukee shooting: Gunman kills 1, injures 1 outside mosque
 
-*2026-12-11*
+*2026-12-12*
 
 Police are treating the shooting as a "targeted attack on the Muslim community." Ballistic armor emblazoned with a swastika belonging to the suspect was recovered from the scene.
 
-> 原文出處：[Milwaukee mosque shooting leaves at least 1 dead](https://www.dw.com/en/milwaukee-mosque-shooting-leaves-at-least-1-dead/a-80205992?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+> 原文出處：[Milwaukee shooting: Gunman kills 1, injures 1 outside mosque](https://www.dw.com/en/milwaukee-shooting-gunman-kills-1-injures-1-outside-mosque/a-80205992?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

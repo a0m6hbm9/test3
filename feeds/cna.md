@@ -358,6 +358,48 @@ TVBS民調顯示，過半數藍營支持者認為現任國民黨主席鄭麗文�
 
 
 ---
+## 洛杉磯華人團體悼念梁傑財　要求群眾勿煽動族群對立 | 國際
+
+*2026-12-12*
+
+（中央社記者 林宏翰 洛杉磯11日專電）中國移民廚師梁傑財在紐約地鐵站遇害，洛杉磯華人團體將於12日響應全美串聯的示威活動，預計有千人走上街頭。主辦單位要求參與者勿煽動族群對立，不要將個別犯罪歸咎於特定族裔。
+
+羅省中華會館、美國華人聯盟等5個華人團體10日在洛杉磯近郊柔似密市（Rosemead）舉行記者會，號召民眾參加12日的示威活動，響應全美60多座城市的串聯行動，要求司法公正、改善公共安全，呼籲各族裔團結反對暴力。
+
+42歲的梁傑財來自中國廣東恩平，2022年赴美，持有美國綠卡，即永久居留權。他11月25日在紐約一處地鐵站遭數名青少年攻擊，9天後傷重不治。
+
+警方逮捕3名青少年，年齡分別為12歲、15歲及17歲，3人均已遭起訴，其中2人被控謀殺罪。檢方表示，目前沒有證據顯示犯案動機涉及種族仇恨。
+
+5個發起集會的華人團體中，多個與中國大陸移民有較深連結。美國華人聯合總會、美國華人社團聯合會曾於今年9月共同舉辦中華人民共和國國慶晚宴，中國駐洛杉磯總領事郭少春出席致詞。
+
+發起全美串聯行動的美國華人聯盟（United Chinese Americans，UCA）成立於2016年，創辦人薛海培2019年接受中國媒體訪問時表示，早期美國華人組織以台灣、香港移民為主，他希望建立代表中國大陸移民政治利益的組織。
+
+美國華人政治聯盟的前身是1999年創立的越柬寮華人政治組織，後來擴大吸納來自台灣、中國、香港等地的移民，推動華人參政。
+
+5個團體當中，與台灣淵源較深的是羅省中華會館。這個傳統「老僑」組織在1889年由廣東移民創立，至今已有137年歷史。會館長年支持中華民國，館外懸掛中華民國國旗，館內懸掛中華民國總統照片，每年在洛杉磯華埠舉辦雙十國慶活動。
+
+根據美國人口普查局2023年統計，全美自我認同為中國裔（Chinese）的人口約550萬人，占全美總人口1.6%；台灣裔（Taiwanese）約33萬人，占0.1%。（編輯：韋樞）1151212
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[洛杉磯華人團體悼念梁傑財　要求群眾勿煽動族群對立 | 國際](https://www.cna.com.tw/news/aopl/202612120013.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ## 歐盟對俄第22輪制裁達共識　涉金融、軍事與運動員 | 國際
 
 *2026-12-12*
@@ -593,48 +635,6 @@ OpenAI目前正與密碼學研究人員合作，但未進一步透露相關細�
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[AI恐威脅數位加密防線　OpenAI推新模型並強化安全性 | 科技](https://www.cna.com.tw/news/ait/202612120007.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 奧運舉重卡達資格賽　郭婞淳總和240公斤對積分大有幫助 | 運動
-
-*2026-12-12*
-
-（中央社記者 黎建忠 台北12日電）在卡達杜哈舉行的洛杉磯奧運舉重資格賽，台灣好手郭婞淳今天在女子61公斤級A組，以抓舉105公斤、挺舉135公斤、總和240公斤作收，儘管沒能奪牌，仍對奧運積分排名有相當大幫助。
-
-2028洛杉磯奧運男、女舉重各只有6個量級，賽前郭婞淳在奧運積分榜高居第3，因此這場資格賽競爭相當激烈。女子61公斤級就分為4個組別，而郭婞淳所處的A組強敵環伺，要面對2名中國選手、2名北韓選手圍攻。
-
-郭婞淳在今年11月中的世界舉重錦標賽61公斤級（同屬奧運資格賽），繳出抓舉104公斤、挺舉137公斤、總和241公斤的成績，挺舉與總和皆排在第4名。
-
-相隔1個月再戰卡達奧運資格賽，抓舉開把重量100公斤，接著103公斤、105公斤共3次試舉都順利舉起，只不過這個成績，在A組的11人當中僅排在第8。
-
-接著輪到挺舉項目，郭婞淳開把130公斤順利舉起，第2次試舉135公斤同樣輕鬆過關，只可惜第3次試舉要挑戰138公斤不幸失敗排在第4，而最終總和就以240公斤排在第5。
-
-郭婞淳告訴中央社記者，從名古屋亞運、世錦賽、奧運資格賽，等於1個月1場大賽，「世錦賽的時候狀態已經拉起來，所以這次來到卡達想說可以舉超過235公斤就滿意了，沒想到還多了5公斤。」
-
-依照洛杉磯舉重的參賽資格，會從選手參加第1階段資格賽中3場最佳總和，第2階段資格賽中2場最佳總和的成績，以1公斤換算1積分的方式，積分排在前8名的選手就自動取得奧運席次。
-
-郭婞淳笑說：「這次再來拚，就是希望先多搶些積分，這樣明年賽程比較好安排，也可以輕鬆一點，就不會給自己太大的壓力。」
-
-除了郭婞淳以外，台灣另一女將陳冠伶也參加61公斤級B組，最終抓舉94公斤、挺舉127公斤、總和221公斤。（編輯：徐睿承）1151212
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[奧運舉重卡達資格賽　郭婞淳總和240公斤對積分大有幫助 | 運動](https://www.cna.com.tw/news/aspt/202612120006.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1175,58 +1175,6 @@ OpenAI目前正與密碼學研究人員合作，但未進一步透露相關細�
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[金主愛頻亮相　美媒：金正恩領導權可能由男性子嗣繼承 | 國際](https://www.cna.com.tw/news/aopl/202612110280.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 資安研究員稱駭入6國系統　公布阿特曼、哈利王子夫婦等名人護照 | 國際
-
-*2026-12-11*
-
-（中央社倫敦11日綜合外電報導）住在美國的資安研究員茲維爾表示，他駭入6個國家的線上邊境管理系統，並公布他指稱屬於多位知名人士的護照資料和簽證申請文件，包括OpenAI執行長阿特曼、英國哈利王子夫婦及法國總統馬克宏。
-
-法新社報導，茲維爾（Eaton Zveare）近日在倫敦一場網路安全會議上發表他的發現。
-
-他的說法促使英國政府展開調查。一名政府發言人告訴法新社，當局正「緊急調查英國公民的資料可能從國際資料庫外洩」一事。
-
-人工智慧（AI）聊天機器人ChatGPT開發商OpenAI告訴科技媒體「連線」（Wired），阿特曼（Sam Altman）確實受到影響，並已更換護照。
-
-茲維爾也在自己的網站上公布據稱是哈利王子（Prince Harry）及妻子梅根（Meghan Markle）、微軟（Microsoft）共同創辦人比爾．蓋茲（Bill Gates），以及前英國首相強生（Boris Johnson）與布萊爾（Tony Blair）的護照影像，敏感個資均已模糊處理。
-
-他的網站還公布了據稱是馬克宏（Emmanuel Macron）與印度總理莫迪（Narendra Modi）等人的簽證申請文件。
-
-英國廣播公司（BBC）報導，其他被波及的名人還包括前美國國務卿希拉蕊．柯林頓（Hillary Clinton）、前美國副總統賀錦麗（Kamala Harris）、前美國第一夫人吉兒．拜登（Jill Biden）、美國女星安潔莉娜裘莉（Angelina Jolie）等。
-
-茲維爾指出：「AI現在讓這類駭客攻擊1天內就能完成，幾乎不需人力介入。外國政府的系統缺乏安全性，如今已成全球問題。」
-
-茲維爾表示，他已向奈及利亞、衣索比亞、斐濟、斯里蘭卡、尚比亞與迦納等線上系統遭他駭入的6個國家通報他的研究發現。
-
-他寫道，目前「所有漏洞均已修補，不再構成即時威脅」。
-
-茲維爾題為「邊境的上帝模式：入侵全球護照、簽證與移民系統」（God Mode at the Border: Compromising Global Passport, Visa and Immigration Systems）的部落格文章，詳述他如何在網路程式碼中找到弱點，隨後進入國家邊境管理系統。
-
-根據他的說法，在上述6國中，奈及利亞「暴露的風險規模最大」，並稱自己不僅取得83萬份護照申請文件的存取權，甚至能核准或駁回這些申請。
-
-茲維爾告訴BBC：「儘管這些入口網站全都由完全不同的團隊設計，卻擁有非常相似的缺陷。」
-
-他說：「若是AI或惡意駭客比我先發現這些漏洞，問題可能會更嚴重得多。」（編譯： 洪培英 ）1151211
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[資安研究員稱駭入6國系統　公布阿特曼、哈利王子夫婦等名人護照 | 國際](https://www.cna.com.tw/news/aopl/202612110279.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -3967,6 +3915,48 @@ Meta台灣暨香港總經理潘先國表示，Muse是Meta將個人化超級智�
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[BWF年終總決賽　周天成勝賴浩俊晉4強創賽史男單最年長 | 運動](https://www.cna.com.tw/news/aspt/202612110282.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 奧運舉重卡達資格賽　郭婞淳總和240公斤對積分大有幫助 | 運動
+
+*2026-12-12*
+
+（中央社記者 黎建忠 台北12日電）在卡達杜哈舉行的洛杉磯奧運舉重資格賽，台灣好手郭婞淳今天在女子61公斤級A組，以抓舉105公斤、挺舉135公斤、總和240公斤作收，儘管沒能奪牌，仍對奧運積分排名有相當大幫助。
+
+2028洛杉磯奧運男、女舉重各只有6個量級，賽前郭婞淳在奧運積分榜高居第3，因此這場資格賽競爭相當激烈。女子61公斤級就分為4個組別，而郭婞淳所處的A組強敵環伺，要面對2名中國選手、2名北韓選手圍攻。
+
+郭婞淳在今年11月中的世界舉重錦標賽61公斤級（同屬奧運資格賽），繳出抓舉104公斤、挺舉137公斤、總和241公斤的成績，挺舉與總和皆排在第4名。
+
+相隔1個月再戰卡達奧運資格賽，抓舉開把重量100公斤，接著103公斤、105公斤共3次試舉都順利舉起，只不過這個成績，在A組的11人當中僅排在第8。
+
+接著輪到挺舉項目，郭婞淳開把130公斤順利舉起，第2次試舉135公斤同樣輕鬆過關，只可惜第3次試舉要挑戰138公斤不幸失敗排在第4，而最終總和就以240公斤排在第5。
+
+郭婞淳告訴中央社記者，從名古屋亞運、世錦賽、奧運資格賽，等於1個月1場大賽，「世錦賽的時候狀態已經拉起來，所以這次來到卡達想說可以舉超過235公斤就滿意了，沒想到還多了5公斤。」
+
+依照洛杉磯舉重的參賽資格，會從選手參加第1階段資格賽中3場最佳總和，第2階段資格賽中2場最佳總和的成績，以1公斤換算1積分的方式，積分排在前8名的選手就自動取得奧運席次。
+
+郭婞淳笑說：「這次再來拚，就是希望先多搶些積分，這樣明年賽程比較好安排，也可以輕鬆一點，就不會給自己太大的壓力。」
+
+除了郭婞淳以外，台灣另一女將陳冠伶也參加61公斤級B組，最終抓舉94公斤、挺舉127公斤、總和221公斤。（編輯：徐睿承）1151212
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[奧運舉重卡達資格賽　郭婞淳總和240公斤對積分大有幫助 | 運動](https://www.cna.com.tw/news/aspt/202612120006.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
