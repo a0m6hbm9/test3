@@ -69,6 +69,29 @@ class DedupImageTests(unittest.TestCase):
         out = clean_article_html("yahoo", html)
         self.assertEqual(out.count("<img"), 2)
 
+    def test_drop_empty_paras_after_image_removal(self):
+        import _engine
+        from bs4 import BeautifulSoup
+
+        soup = BeautifulSoup(
+            '<p></p><p><img src="https://e.com/a.jpg"></p><p>正文文字</p><p><br/></p>', "lxml")
+        _engine._drop_empty_paras(soup)
+        out = str(soup)
+        self.assertNotIn("<p></p>", out)
+        self.assertNotIn("<p><br/></p>", out)
+        self.assertIn('<img src="https://e.com/a.jpg"/>', out)
+        self.assertIn("正文文字", out)
+
+    def test_empty_paragraphs_dropped(self):
+        # 來源 HTML 嘅空段落（<p></p> 占位）係垃圾，唔好留喺 feed 正文
+        html = ('<p></p><p>正文段落文字，內容夠長用來測試清理流程正常運作，繼續寫多啲。</p>'
+                '<p> </p><p><img src="https://e.com/a.jpg"></p><p></p>')
+        out = clean_article_html("demo", html)
+        self.assertNotIn("<p></p>", out)
+        self.assertNotIn("<p> </p>", out)
+        self.assertIn("正文段落文字", out)
+        self.assertEqual(out.count("<img"), 1)
+
 
 class AdShownTests(unittest.TestCase):
     # 用戶政策：來源網站嘅真廣告要顯示（多謝來源媒體），分類做 ad 嘅內容搬去文末保留，唔好剔除

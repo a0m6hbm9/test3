@@ -719,6 +719,13 @@ def _merge_hd_fallback(hd_html, sd_html):
     return str(hd_soup)
 
 
+def _drop_empty_paras(soup):
+    # 圖片被剔走（重複／已下線／no_images 模式）後留低嘅空 <p> 包裹一併清走
+    for p in soup.find_all("p"):
+        if not p.get_text(strip=True) and not p.find("img"):
+            p.decompose()
+
+
 async def optimize_item_images(ctx, client, item, width=800, fixed_q=None, record_stats=True):
     body = item["content_html"]
     if not body:
@@ -727,6 +734,7 @@ async def optimize_item_images(ctx, client, item, width=800, fixed_q=None, recor
         soup = BeautifulSoup(body, "lxml")
         for img_tag in soup.find_all("img"):
             img_tag.decompose()
+        _drop_empty_paras(soup)
         item["content_html"] = str(soup)
         return
     soup = BeautifulSoup(body, "lxml")
@@ -824,6 +832,7 @@ async def optimize_item_images(ctx, client, item, width=800, fixed_q=None, recor
         for r in results:
             if isinstance(r, Exception):
                 ctx.log("⚠️", f"圖片處理異常（{type(r).__name__}: {r}）")
+        _drop_empty_paras(soup)
         item["content_html"] = str(soup)
 
 

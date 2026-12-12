@@ -502,6 +502,9 @@ def clean_article_html(slug, html_text, drop_srcs=frozenset(), drop_texts=frozen
         if block.startswith("<p"):
             text = _text_of(block)
             srcs = _img_srcs(block)
+            if not text and not srcs:
+                pos = m.end()
+                continue  # 空段落（來源占位 <p></p>）係垃圾，剔走
             if srcs and not text:
                 ids = [img_identity(s) for s in srcs]
                 if all(i in seen_img_ids for i in ids):
