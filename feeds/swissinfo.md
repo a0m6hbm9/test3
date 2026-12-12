@@ -1,3 +1,27 @@
+## 美国密尔瓦基市伊斯兰中心传枪击　媒体：1死1伤
+
+*2026-12-11 21:35*
+
+美国密尔瓦基市伊斯兰中心传枪击 媒体：1死1伤
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92530495.jpg%3Fver%3D4ee86c84&q=75)
+
+（法新社华盛顿11日电） 美国警方今天接获通报，指威斯康辛州密尔瓦基市（Milwaukee）一处伊斯兰中心发生枪击事件，随即派员前往处理。当地电视台WISN引述消息人士指出，有2人遭枪击，目击者表示，攻击者已经死亡。
+
+密尔瓦基伊斯兰协会（Islamic Society of Milwaukee）执行主任艾塔（Othman Atta）告诉WISN，他接获中心内人士通知，1名身穿迷彩服的男子试图闯入中心，但遭保全人员开枪击中。
+
+美国广播公司新闻网（ABC News）引述听取简报官员所提供的初步资讯报导，密尔瓦基市一处伊斯兰中心发生枪击案，造成1人死亡、1人受伤。
+
+ABC News报导，攻击者据信已经死亡。（编译：徐睿承）
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+> 原文出處：[美国密尔瓦基市伊斯兰中心传枪击　媒体：1死1伤](https://www.swissinfo.ch/chi/%e7%be%8e%e5%9b%bd%e5%af%86%e5%b0%94%e7%93%a6%e5%9f%ba%e5%b8%82%e4%bc%8a%e6%96%af%e5%85%b0%e4%b8%ad%e5%bf%83%e4%bc%a0%e6%9e%aa%e5%87%bb%e3%80%80%e5%aa%92%e4%bd%93%ef%bc%9a1%e6%ad%bb1%e4%bc%a4/92530508)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
 ## 美核辐射侦测机飞近俄北部军事管制区　华府未说明原因
 
 *2026-12-11 18:35*

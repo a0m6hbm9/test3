@@ -1,99 +1,3 @@
-## 越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
-
-*2026-12-11 23:52*
-
-莫斯科时间12月11日中午，越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科（Valentina Matviyenko）举行会谈。
-
-![2026年9月1日，在美国北卡罗来纳州阿什维尔举行的二十国集团财长和央行行长会议。图：越通社发](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FEUwR4K9eClbgpgCMxr7bPhOV656yCxIvvR9waUaMBvf5D_ta6xmHPLJyKToKn-MGUxI-mETw4Jb-JsFR27Ykw8erJwZqoIOG5Y6iPBnzQdP-936RTPqnezdWk1B2-ZkMQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_potal-bat-dong-sau-sac-phu-bong-den-len-hoi-nghi-g20-8997739.jpg.avif&q=75)
-
-G20峰会：越南发挥作用、提升国家地位，负责任地参与国际事务
-
-越共中央总书记、国家主席苏林率领越南高级代表团于2026年12月12日至15日赴美国出席二十国集团（G20）领导人第二十一次峰会并在美国开展双边活动。这是越南第七次受邀出席G20峰会，体现了国际社会对越南在G20等具有全球作用和影响力的论坛上积极贡献的认可不断提高。
-
-> 原文出處：[越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈](https://zh.vietnamplus.vn/article-post272496.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越南国会与俄罗斯国家杜马议会合作委员会第五次会议在莫斯科举行
-
-*2026-12-11 22:54*
-
-当地时间12月11日上午，越南国会主席陈青敏同俄罗斯联邦国家杜马主席维亚切斯拉夫·沃洛金在莫斯科共同主持越南国会与俄罗斯国家杜马议会合作委员会第五次会议。
-
-![2026年9月1日，在美国北卡罗来纳州阿什维尔举行的二十国集团财长和央行行长会议。图：越通社发](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FEUwR4K9eClbgpgCMxr7bPhOV656yCxIvvR9waUaMBvf5D_ta6xmHPLJyKToKn-MGUxI-mETw4Jb-JsFR27Ykw8erJwZqoIOG5Y6iPBnzQdP-936RTPqnezdWk1B2-ZkMQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_potal-bat-dong-sau-sac-phu-bong-den-len-hoi-nghi-g20-8997739.jpg.avif&q=75)
-
-G20峰会：越南发挥作用、提升国家地位，负责任地参与国际事务
-
-越共中央总书记、国家主席苏林率领越南高级代表团于2026年12月12日至15日赴美国出席二十国集团（G20）领导人第二十一次峰会并在美国开展双边活动。这是越南第七次受邀出席G20峰会，体现了国际社会对越南在G20等具有全球作用和影响力的论坛上积极贡献的认可不断提高。
-
-> 原文出處：[越南国会与俄罗斯国家杜马议会合作委员会第五次会议在莫斯科举行](https://zh.vietnamplus.vn/article-post272494.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越南国会主席陈青敏和夫人参观俄罗斯国立特列季亚科夫画廊
-
-*2026-12-11 20:13*
-
-对俄罗斯联邦进行正式访问期间，当地时间12月11日上午，越南国会主席陈青敏和夫人阮氏清娥以及越南高级代表团参观了俄罗斯联邦最重要的文化艺术机构之一——俄罗斯国立特列季亚科夫画廊。
-
-![在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75)
-
-国际合作在顺化遗产保护工作中发挥重要作用
-
-历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
-
-> 原文出處：[越南国会主席陈青敏和夫人参观俄罗斯国立特列季亚科夫画廊](https://zh.vietnamplus.vn/article-post272487.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 2026年前11个月，越南对外投资资金达 34.6 亿美元
-
-*2026-12-12 07:30*
-
-2026年前11个月，越南对外投资总额（包括新批投资和追加增资）达34.6亿美元，是去年同期的3.1倍。
-
-![2026年前5个月：越南对外投资总额达7.946亿美元](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FS9ruuLUhI27S2pwzUG3LJONcs_9geqP-1zqjdtzQqw74wuitM9992jTw4mSBlGtMKyBxYn-aGvTpbGQwZkFaJg%2Fava-91bbe18da-1406.png.avif&q=75)
-
-2026年前5个月：越南对外投资总额达7.946亿美元
-
-2026年前五个月，越南对外投资总额（包括新增和调整后的资本）达7.946亿美元，是去年同期的2.5倍。其中：建筑业投资额达1.788亿美元，占总投资额的22.5%；电力、燃气、热水、蒸汽和空调生产及分销业投资额达1.638亿美元，占总投资额的20.6%；运输和仓储业投资额达1.505亿美元，占总投资额的18.9%。
-
-> 原文出處：[2026年前11个月，越南对外投资资金达 34.6 亿美元](https://zh.vietnamplus.vn/article-post272307.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 2026年前10个月：越南对外投资达34.1亿美元
-
-*2026-11-22 07:30*
-
-2026年前10个月，越南对外投资总额（包括新批投资资本和追加投资资本）达34.1亿美元，与上年同期相比增长2.1倍。
-
-![2026年前5个月：越南对外投资总额达7.946亿美元](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FS9ruuLUhI27S2pwzUG3LJONcs_9geqP-1zqjdtzQqw74wuitM9992jTw4mSBlGtMKyBxYn-aGvTpbGQwZkFaJg%2Fava-91bbe18da-1406.png.avif&q=75)
-
-2026年前5个月：越南对外投资总额达7.946亿美元
-
-2026年前五个月，越南对外投资总额（包括新增和调整后的资本）达7.946亿美元，是去年同期的2.5倍。其中：建筑业投资额达1.788亿美元，占总投资额的22.5%；电力、燃气、热水、蒸汽和空调生产及分销业投资额达1.638亿美元，占总投资额的20.6%；运输和仓储业投资额达1.505亿美元，占总投资额的18.9%。
-
-> 原文出處：[2026年前10个月：越南对外投资达34.1亿美元](https://zh.vietnamplus.vn/article-post271244.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 2026年前9个月，越南对外投资额达27.7亿美元
-
-*2026-10-18 07:30*
-
-2026年前9个月，越南对外投资额达27.7亿美元，是上年同期的3.3倍。
-
-![岘港入选全球十大圣诞与新年理想旅游目的地](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F3gKAfAVw-DtKLT3vQZxV-cHtbPmcuLmZaSzd8Eur1XjlGTLs4XmXrk5rZShaUEyuTm4PQUknumJGTy224W4iKyX9UiQNnoPaT6DNl2bXk-tutivicRVDk3mVIirxi-5PaNM6gI7GOlfbpmcszzPFQw%2F90a0-nbae18dt-top-10-91ibbc4e1bfn-lbd-tb0bbe1a5t-thbae19bi-dbbc3c3c4e19bi.png.avif&q=75)
-
-岘港入选全球十大圣诞与新年理想旅游目的地
-
-国际旅游杂志《孤独星球》（Lonely Planet）将岘港列为圣诞至新年前夕期间全球十大最佳旅游目的地之一，排名第四。该市凭借其海滨风光与山地景观的和谐交融、地道美食，以及邻近多处联合国教科文组织世界遗产的地理优势而备受推崇。岘港跻身《孤独星球》年终假期推荐目的地榜单第四位，进一步彰显了这座城市在国际旅游版图上日益增长的吸引力。
-
-> 原文出處：[2026年前9个月，越南对外投资额达27.7亿美元](https://zh.vietnamplus.vn/article-post269782.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
 ## 越南国会主席陈青敏会见旅俄越南人代表
 
 *2026-12-12 06:17*
@@ -123,6 +27,100 @@ G20峰会：越南发挥作用、提升国家地位，负责任地参与国际�
 越共中央总书记、国家主席苏林率领越南高级代表团于2026年12月12日至15日赴美国出席二十国集团（G20）领导人第二十一次峰会并在美国开展双边活动。这是越南第七次受邀出席G20峰会，体现了国际社会对越南在G20等具有全球作用和影响力的论坛上积极贡献的认可不断提高。
 
 > 原文出處：[越南国会主席陈青敏会见俄罗斯总统普京](https://zh.vietnamplus.vn/article-post272497.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
+
+*2026-12-11 23:52*
+
+莫斯科时间12月11日中午，越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科（Valentina Matviyenko）举行会谈。
+
+![2026年9月1日，在美国北卡罗来纳州阿什维尔举行的二十国集团财长和央行行长会议。图：越通社发](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FEUwR4K9eClbgpgCMxr7bPhOV656yCxIvvR9waUaMBvf5D_ta6xmHPLJyKToKn-MGUxI-mETw4Jb-JsFR27Ykw8erJwZqoIOG5Y6iPBnzQdP-936RTPqnezdWk1B2-ZkMQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_potal-bat-dong-sau-sac-phu-bong-den-len-hoi-nghi-g20-8997739.jpg.avif&q=75)
+
+G20峰会：越南发挥作用、提升国家地位，负责任地参与国际事务
+
+越共中央总书记、国家主席苏林率领越南高级代表团于2026年12月12日至15日赴美国出席二十国集团（G20）领导人第二十一次峰会并在美国开展双边活动。这是越南第七次受邀出席G20峰会，体现了国际社会对越南在G20等具有全球作用和影响力的论坛上积极贡献的认可不断提高。
+
+> 原文出處：[越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈](https://zh.vietnamplus.vn/article-post272496.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越共中央总书记、国家主席苏林启程赴美出席二十国集团峰会并在美国开展双边活动
+
+*2026-12-12 08:17*
+
+应美国总统唐纳德·特朗普（Donald J. Trump）邀请，2026年12月12日，越共中央总书记、国家主席苏林率领越南高级代表团离开首都河内，启程于12月12日至15日赴美国出席二十国集团（G20）峰会，并在美国开展双边活动。
+
+![2026年9月1日，在美国北卡罗来纳州阿什维尔举行的二十国集团财长和央行行长会议。图：越通社发](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FEUwR4K9eClbgpgCMxr7bPhOV656yCxIvvR9waUaMBvf5D_ta6xmHPLJyKToKn-MGUxI-mETw4Jb-JsFR27Ykw8erJwZqoIOG5Y6iPBnzQdP-936RTPqnezdWk1B2-ZkMQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_potal-bat-dong-sau-sac-phu-bong-den-len-hoi-nghi-g20-8997739.jpg.avif&q=75)
+
+G20峰会：越南发挥作用、提升国家地位，负责任地参与国际事务
+
+越共中央总书记、国家主席苏林率领越南高级代表团于2026年12月12日至15日赴美国出席二十国集团（G20）领导人第二十一次峰会并在美国开展双边活动。这是越南第七次受邀出席G20峰会，体现了国际社会对越南在G20等具有全球作用和影响力的论坛上积极贡献的认可不断提高。
+
+> 原文出處：[越共中央总书记、国家主席苏林启程赴美出席二十国集团峰会并在美国开展双边活动](https://zh.vietnamplus.vn/article-post272491.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越南最高领导人出席G20峰会并在美国开展双边活动：助力提升越南国际地位，推动国际合作
+
+*2026-12-10 10:49*
+
+应美国总统唐纳德·特朗普邀请，越共中央总书记、国家主席苏林将率领越南高级代表团于12月12日至15日赴美国出席2026年二十国集团（G20）领导人峰会并开展双边活动。
+
+![2026年9月1日，在美国北卡罗来纳州阿什维尔举行的二十国集团财长和央行行长会议。图：越通社发](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FEUwR4K9eClbgpgCMxr7bPhOV656yCxIvvR9waUaMBvf5D_ta6xmHPLJyKToKn-MGUxI-mETw4Jb-JsFR27Ykw8erJwZqoIOG5Y6iPBnzQdP-936RTPqnezdWk1B2-ZkMQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_potal-bat-dong-sau-sac-phu-bong-den-len-hoi-nghi-g20-8997739.jpg.avif&q=75)
+
+G20峰会：越南发挥作用、提升国家地位，负责任地参与国际事务
+
+越共中央总书记、国家主席苏林率领越南高级代表团于2026年12月12日至15日赴美国出席二十国集团（G20）领导人第二十一次峰会并在美国开展双边活动。这是越南第七次受邀出席G20峰会，体现了国际社会对越南在G20等具有全球作用和影响力的论坛上积极贡献的认可不断提高。
+
+> 原文出處：[越南最高领导人出席G20峰会并在美国开展双边活动：助力提升越南国际地位，推动国际合作](https://zh.vietnamplus.vn/article-post272380.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 美国佐治亚大学研究团队利用环境DNA技术协助越南搜寻失踪烈士遗骸
+
+*2026-12-07 16:41*
+
+美国佐治亚大学有一支研究团队，专门从事失踪人员遗骸搜寻、收迁和身份鉴定工作。佐治亚大学富兰克林文理学院副院长斯蒂芬·米姆（Stephen Mihm）教授表示，利用技术搜寻人体遗骸、为越南提供支持的项目正在搭建人与人之间的联系，并产生切实影响。
+
+![职能力量在乂安省东孝乡烈士陵园组织墓穴发掘和遗骸采样工作。图自越通社](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4Lvj68CbPBYpxJU7dfZ5PGKQwCvqdhvfvb9PvCPASWHkpb1xXdmEFN48bbnddDT0A-GcCRzWwqKkTUqJ-S7uB5pGHZsiKTfz3gQx8BiUdnadLlIHr1mMx5WEpHz16Gqmjl2mg%2Fvnanet_potal-nghe-an-hoan-thanh-vuot-tien-do-chien-dich-500-ngay-dem-9038426.jpg.avif&q=75)
+
+500个昼夜行动：接收近15.9万份烈士遗骸样本 提前9个月完成采样任务
+
+截至2026年10月10日，全国34个省市已全部完成烈士陵园烈士遗骸采样任务，比“500个昼夜行动”计划提前9个月完成。各鉴定单位已接收并保存了158916份烈士遗骸样本，其中已完成2510份样本的鉴定，并通过DNA方法确认了35名烈士的身份。
+
+> 原文出處：[美国佐治亚大学研究团队利用环境DNA技术协助越南搜寻失踪烈士遗骸](https://zh.vietnamplus.vn/article-post272213.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 琉璃瓦：顺化宫廷建筑的灵魂
+
+*2026-12-12 08:15*
+
+琉璃瓦是一种具有鲜明特色的彩釉瓦，以其庄严华美的外观和历久弥新的独特魅力，成为阮朝时期顺化宫廷建筑的灵魂。
+
+![2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_01-isom-apec.jpg.avif&q=75)
+
+2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
+
+> 原文出處：[琉璃瓦：顺化宫廷建筑的灵魂](https://zh.vietnamplus.vn/article-post272441.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 2026年前11个月，越南对外投资资金达 34.6 亿美元
+
+*2026-12-12 07:30*
+
+2026年前11个月，越南对外投资总额（包括新批投资和追加增资）达34.6亿美元，是去年同期的3.1倍。
+
+![2026年前5个月：越南对外投资总额达7.946亿美元](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FS9ruuLUhI27S2pwzUG3LJONcs_9geqP-1zqjdtzQqw74wuitM9992jTw4mSBlGtMKyBxYn-aGvTpbGQwZkFaJg%2Fava-91bbe18da-1406.png.avif&q=75)
+
+2026年前5个月：越南对外投资总额达7.946亿美元
+
+2026年前五个月，越南对外投资总额（包括新增和调整后的资本）达7.946亿美元，是去年同期的2.5倍。其中：建筑业投资额达1.788亿美元，占总投资额的22.5%；电力、燃气、热水、蒸汽和空调生产及分销业投资额达1.638亿美元，占总投资额的20.6%；运输和仓储业投资额达1.505亿美元，占总投资额的18.9%。
+
+> 原文出處：[2026年前11个月，越南对外投资资金达 34.6 亿美元](https://zh.vietnamplus.vn/article-post272307.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -624,20 +622,6 @@ G20峰会：越南发挥作用、提升国家地位，负责任地参与国际�
 
 
 ---
-## 越共中央总书记、国家主席苏林举行仪式 欢迎塔吉克斯坦总统对越南进行正式访问
-
-*2026-12-09 11:13*
-
-2026年12月9日上午，越共中央总书记、国家主席苏林在河内主持仪式，欢迎塔吉克斯坦共和国总统埃莫马利·拉赫蒙对越南进行正式访问。
-
-![2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_01-isom-apec.jpg.avif&q=75)
-
-2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
-
-> 原文出處：[越共中央总书记、国家主席苏林举行仪式 欢迎塔吉克斯坦总统对越南进行正式访问](https://zh.vietnamplus.vn/article-post272314.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
 ## 越南旅游业力争在2027年实现新突破
 
 *2026-12-11 14:59*
@@ -803,6 +787,22 @@ G20峰会：越南发挥作用、提升国家地位，负责任地参与国际�
 10月30日至11月1日，在阿尔及利亚学习越南传统武术的学员参加了在布迈尔代斯省举行的比赛，角逐国家队入选资格。这不仅是一项体育赛事，更展现了越南文化在数千公里之外的阿尔及利亚所焕发的生命力和传播力。在这个越南侨民人数不多的国家，越南文化价值依然受到当地民众的欢迎和珍视，并得到传承。
 
 > 原文出處：[龙舟赛：将社区体育活动与传统文化保护相结合的平台](https://zh.vietnamplus.vn/article-post271648.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越南国会主席陈青敏和夫人参观俄罗斯国立特列季亚科夫画廊
+
+*2026-12-11 20:13*
+
+对俄罗斯联邦进行正式访问期间，当地时间12月11日上午，越南国会主席陈青敏和夫人阮氏清娥以及越南高级代表团参观了俄罗斯联邦最重要的文化艺术机构之一——俄罗斯国立特列季亚科夫画廊。
+
+![在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75)
+
+国际合作在顺化遗产保护工作中发挥重要作用
+
+历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
+
+> 原文出處：[越南国会主席陈青敏和夫人参观俄罗斯国立特列季亚科夫画廊](https://zh.vietnamplus.vn/article-post272487.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-12T00:39:02+00:00</updated>
+  <updated>2026-12-12T00:59:27+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -11,8 +11,32 @@
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-12/gotye-sues-doechii-somebody-that-i-used-to-know-sample-anxiety/107492388</id>
+    <title>Gotye sues Doechii for $15m over sample of hit song</title>
+    <updated>2026-12-12T00:59:27+00:00</updated>
+    <author>
+      <name>Hanan Dervisevic</name>
+    </author>
+    <content type="html">&lt;p&gt;Australian singer Gotye has filed a federal copyright lawsuit against Doechii, alleging she used an uncleared sample of his 2011 track, Somebody That I Used to Know.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.abc.net.au/news/2026-12-12/gotye-sues-doechii-somebody-that-i-used-to-know-sample-anxiety/107492388"&gt;ABC News English（澳洲廣播公司英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬澳洲廣播公司（ABC）及公眾&lt;br/&gt;ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。&lt;br/&gt;🏛️ 公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
+    <link href="https://www.abc.net.au/news/2026-12-12/gotye-sues-doechii-somebody-that-i-used-to-know-sample-anxiety/107492388"/>
+    <summary>Australian singer Gotye has filed a federal copyright lawsuit against Doechii, alleging she used an uncleared sample of his 2011 track, Somebody That I Used to Know.</summary>
+    <published>2026-12-12T00:59:27+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-12/matildas-to-face-spain-womens-world-cup-draw/107492262</id>
+    <title>Matildas to face reigning champ, but it's no World Cup group of death</title>
+    <updated>2026-12-12T00:58:11+00:00</updated>
+    <author>
+      <name>Amanda Shalala</name>
+    </author>
+    <content type="html">&lt;p&gt;A cursory look at the Matildas' group for next year's Women's World Cup may be terrifying to the uninitiated, but it presents a golden opportunity for a deep run.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.abc.net.au/news/2026-12-12/matildas-to-face-spain-womens-world-cup-draw/107492262"&gt;ABC News English（澳洲廣播公司英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬澳洲廣播公司（ABC）及公眾&lt;br/&gt;ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。&lt;br/&gt;🏛️ 公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
+    <link href="https://www.abc.net.au/news/2026-12-12/matildas-to-face-spain-womens-world-cup-draw/107492262"/>
+    <summary>A cursory look at the Matildas' group for next year's Women's World Cup may be terrifying to the uninitiated, but it presents a golden opportunity for a deep run.</summary>
+    <published>2026-12-12T00:58:11+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2026-12-12/memorial-bike-ride-raises-concerns-cyclist-safety-canberra/107492362</id>
-    <title>Cyclist killed in Canberra crash honoured with memorial bike ride</title>
+    <title>Cyclists turn out to honour man killed in 'tragic' Canberra crash</title>
     <updated>2026-12-12T00:39:02+00:00</updated>
     <author>
       <name>Peter Lusted</name>
@@ -57,7 +81,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-12/anthony-joshua-tyson-fury-boxing-fight-live-blog/107491448</id>
-    <title>Live: Anthony Joshua and Tyson Fury face off in long-awaited boxing showdown</title>
+    <title>Live: Anthony Joshua and Tyson Fury next up after former champ knocked out</title>
     <updated>2026-12-11T22:56:01+00:00</updated>
     <author>
       <name>Jon Healy</name>
@@ -270,29 +294,5 @@
     <link href="https://www.abc.net.au/news/2026-12-12/jess-wilson-suburban-rail-loop-srl-future-decision/107489888"/>
     <summary>Had Sir Rod Eddington's original blueprint been followed, Melbourne's entire east-west road link may have been opened by now. It would probably even have some potholes.</summary>
     <published>2026-12-11T19:11:06+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-12/surf-lifesavers-who-helped-bondi-terror-attack-victims-reflect/107486582</id>
-    <title>How Australia's worst terror attack changed the future of surf lifesaving</title>
-    <updated>2026-12-11T19:06:41+00:00</updated>
-    <author>
-      <name>Shannon Corvo and Digby Werthmuller</name>
-    </author>
-    <content type="html">&lt;p&gt;More than 100 surf lifesavers left their end-of-year Christmas celebrations to help shelter and apply critical first aid during the Bondi terror attack.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.abc.net.au/news/2026-12-12/surf-lifesavers-who-helped-bondi-terror-attack-victims-reflect/107486582"&gt;ABC News English（澳洲廣播公司英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬澳洲廣播公司（ABC）及公眾&lt;br/&gt;ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。&lt;br/&gt;🏛️ 公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
-    <link href="https://www.abc.net.au/news/2026-12-12/surf-lifesavers-who-helped-bondi-terror-attack-victims-reflect/107486582"/>
-    <summary>More than 100 surf lifesavers left their end-of-year Christmas celebrations to help shelter and apply critical first aid during the Bondi terror attack.</summary>
-    <published>2026-12-11T19:06:41+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-12/lasers-rockets-machine-guns-part-of-defence-drone-strategy/107491056</id>
-    <title>The $7 billion search for answers to Defence's drone problem</title>
-    <updated>2026-12-11T19:03:11+00:00</updated>
-    <author>
-      <name>Tom Lowrey</name>
-    </author>
-    <content type="html">&lt;p&gt;Along the Rockhampton coastline, Defence has been putting newly developed high-powered lasers and old-fashioned machine guns to the test.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.abc.net.au/news/2026-12-12/lasers-rockets-machine-guns-part-of-defence-drone-strategy/107491056"&gt;ABC News English（澳洲廣播公司英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬澳洲廣播公司（ABC）及公眾&lt;br/&gt;ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。&lt;br/&gt;🏛️ 公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
-    <link href="https://www.abc.net.au/news/2026-12-12/lasers-rockets-machine-guns-part-of-defence-drone-strategy/107491056"/>
-    <summary>Along the Rockhampton coastline, Defence has been putting newly developed high-powered lasers and old-fashioned machine guns to the test.</summary>
-    <published>2026-12-11T19:03:11+00:00</published>
   </entry>
 </feed>

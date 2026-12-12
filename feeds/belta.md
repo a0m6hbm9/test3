@@ -212,7 +212,7 @@
 
 [ ](https://chn.belta.by/society/view/-49970-2026/ " 政治学家格沃尔吉扬解析中东动荡策源地：南高加索局势“极度紧张” ")[政治学家格沃尔吉扬解析中东动荡策源地：南高加索局势“极度紧张”](https://chn.belta.by/society/view/-49970-2026/ " 政治学家格沃尔吉扬解析中东动荡策源地：南高加索局势“极度紧张” ")
 
-![Image 18](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796979684_49970_medium.png&q=75)
+![Image 18](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1796979684_49970_medium.png?w=800&ssl=1&quality=75)
 
 [ ](https://chn.belta.by/society/view/-49985-2026/ " 独联体政府首脑理事会批准约二十份文件一揽子方案 ")[独联体政府首脑理事会批准约二十份文件一揽子方案](https://chn.belta.by/society/view/-49985-2026/ " 独联体政府首脑理事会批准约二十份文件一揽子方案 ")
 
@@ -1758,7 +1758,7 @@
 
 [ ](https://chn.belta.by/president/view/-50004-2026/ " 想用战争吓唬民众: 卢卡申科谈西方关于白俄罗斯和俄罗斯 “威胁” 的言论 ")[想用战争吓唬民众: 卢卡申科谈西方关于白俄罗斯和俄罗斯 “威胁” 的言论](https://chn.belta.by/president/view/-50004-2026/ " 想用战争吓唬民众: 卢卡申科谈西方关于白俄罗斯和俄罗斯 “威胁” 的言论 ")
 
-![Image 12](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797005173_50004_medium.jpg&q=75)
+![Image 12](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1797005173_50004_medium.jpg?w=800&ssl=1&quality=75)
 
 [卢卡申科：欧盟可以给乌克兰输血，但战争不只是、也不主要是武器](https://chn.belta.by/president/view/-50001-2026/ " 卢卡申科：欧盟可以给乌克兰输血，但战争不只是、也不主要是武器 ")
 
@@ -2078,7 +2078,7 @@
 
 [ ](https://chn.belta.by/president/view/-50004-2026/ " 想用战争吓唬民众: 卢卡申科谈西方关于白俄罗斯和俄罗斯 “威胁” 的言论 ")[想用战争吓唬民众: 卢卡申科谈西方关于白俄罗斯和俄罗斯 “威胁” 的言论](https://chn.belta.by/president/view/-50004-2026/ " 想用战争吓唬民众: 卢卡申科谈西方关于白俄罗斯和俄罗斯 “威胁” 的言论 ")
 
-![Image 11](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797005173_50004_medium.jpg&q=75)
+![Image 11](https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1797005173_50004_medium.jpg?w=800&ssl=1&quality=75)
 
 [卢卡申科：欧盟可以给乌克兰输血，但战争不只是、也不主要是武器](https://chn.belta.by/president/view/-50001-2026/ " 卢卡申科：欧盟可以给乌克兰输血，但战争不只是、也不主要是武器 ")
 

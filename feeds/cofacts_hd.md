@@ -1,3 +1,107 @@
+## line的設定.最近很多人分享
+
+*2026-12-12 01:21｜Cofacts 真的假的（社群查核資料）*
+
+line的設定.最近很多人分享
+
+LINE 這幾個隱私開關，建議一次關好關滿 🔒
+
+最近大家都在討論，我整理成懶人包，存起來照著關就好👇
+
+📍 STEP 1｜打開隱私設定
+
+主頁 → 右上角「設定」→「隱私設定」
+
+📍 STEP 2｜提供使用資料
+
+▸ 關閉「LINE Beacon」
+
+LINE Beacon 是一種藍牙訊號裝置。你走到附近時，LINE 就會自動推播店家的優惠或活動。
+
+大家擔心的有三點：行蹤可能被記錄、廣告推播很干擾、手機比較耗電
+
+📍 STEP 3｜廣告相關設定
+
+▸ 兩個「接收個人化廣告」的開關全部關掉
+
+📍 STEP 4｜相簿
+
+回到設定 →「相簿」→ 關閉「同意提供相簿項目資訊」
+
+📍 STEP 5｜隱私權中心（藏最深⚠️ 要慢慢滑）
+
+① 設定頁滑到最底 →「隱私權中心」
+
+② 點有手機圖案的「隱私權設置」
+
+③ 繼續找同一個手機圖案。在黑色粗體字「個人資料使用設定」底下，點那行藍色小字「依據客戶屬性進行的服務最佳化」
+
+④ 會看到整頁密密麻麻的文字，慢慢往下滑，找到超小的藍色超連結「這裡」，點下去
+
+⑤ 把「連動」改成「不連動」，就完成了✅
+
+> 原文出處：[line的設定.最近很多人分享](https://cofacts.tw/article/1lh9m0w0ttxel)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 🔥🔥【AI時代來臨！青年第一桶金，政府幫你準備好了！】🔥🔥
+
+*2026-12-12 01:18｜Cofacts 真的假的（社群查核資料）*
+
+🔥🔥【AI時代來臨！青年第一桶金，政府幫你準備好了！】🔥🔥
+
+🚀 2026產業新尖兵計畫｜AI人才培訓說明會
+
+AI正在改變世界，你準備好迎接新機會了嗎？
+
+現在政府提供青年職業訓練補助，學習熱門AI技能，培養第二專長，為未來職涯與創業接案開啟新方向！
+
+🎓 三大超值學習資源
+
+💰 本班學費51,023元，全額補助！
+
+💵 每月最高8,000元學習獎勵金！
+
+🎁 加贈價值38,800元AI業配接案平台一年使用權！
+
+🌟 三大AI實戰課程
+
+1️⃣ AI市場與品牌定位
+
+2️⃣ AI圖文與業配創作
+
+3️⃣ AI自動化營運
+
+📅 說明會日期：
+
+第一場｜12/16（三）
+
+第二場｜12/19（六）
+
+⏰ 下午14:00～16:00
+
+🎤 主講：林春蓉院長
+
+👥 招生對象：15～29歲符合資格之本國籍待業青年（不含日間部在學學生）。
+
+📍 地點：宏大職訓
+
+台南市永康區中山路430號
+
+☎️ 洽詢報名：06-313-4182 南希老師
+
+🔥 學AI、學專業、創造未來！
+
+🔥 把握政府補助資源，讓自己成為AI時代的新人才！
+
+立即線上報名，預約參加免費說明會！
+
+宏大職訓中心 敬邀
+
+> 原文出處：[🔥🔥【AI時代來臨！青年第一桶金，政府幫你準備好了！】🔥🔥](https://cofacts.tw/article/317mrvnxczuc1)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## tel032871770> 北科附工黃同學 7小
 
 *2026-12-12 00:37｜Cofacts 真的假的（社群查核資料）*
@@ -2665,27 +2769,3 @@ https://www.threads.com/share/BAmXi5ijXB
 https://liff.line.me/1657484324-PbgU5dXR?ref=SZHRHPWE
 
 > 原文出處：[歡迎加入【嘉里大榮物流 Kerry TJ】官方 LINE🧡](https://cofacts.tw/article/12bzq1ergojmj)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 台灣的健保真是世界第一。12月一號起癌症的鏢靶治療健保都免費(在美國一顆就幾百塊美金)。
-
-*2026-12-10 09:16｜Cofacts 真的假的（社群查核資料）*
-
-台灣的健保真是世界第一。12月一號起癌症的鏢靶治療健保都免費(在美國一顆就幾百塊美金)。
-
-https://m.facebook.com/story.php?story_fbid=pfbid0APCkpPWpVCfce1B4M79PEHXBGo88qNtaiSnUyYCSzq77Kj2qkz6oXRHrVzxo4Q8bl&id=100044573580122&mibextid=wwXIfr
-
-可惜立法院刪除了媒體宣傳費，很少人知道，希望大家轉傳這連結，我們真的要好好珍惜這塊美麗寶島。
-
-> 原文出處：[台灣的健保真是世界第一。12月一號起癌症的鏢靶治療健保都免費(在美國一顆就幾百塊美金)。](https://cofacts.tw/article/39ycvegbiqxtf)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://youtube.com/post/UgkxEVNl21H-0ggZGgGG8hpvD0eFK0vb1L2N?surface=shorts&dat…
-
-*2026-12-10 08:48｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/post/UgkxEVNl21H-0ggZGgGG8hpvD0eFK0vb1L2N?surface=shorts&data=AUylCEv2_bXTwptLk_bHUQ9wl4zUeHCqkLwXkVEJ081tRr3frLCvqrTDxS2tu1wG1i3ryvyG84NE_2nx&si=YjTTmZ3RgYVn_H8o
-
-> 原文出處：[https://youtube.com/post/UgkxEVNl21H-0ggZGgGG8hpvD0eFK0vb1L2N?surface=shorts&dat…](https://cofacts.tw/article/9aa9qy7bmwyp)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

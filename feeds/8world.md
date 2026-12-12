@@ -1,3 +1,111 @@
+## 易塔通推出巴士车长新制服 明年元旦起亮相
+
+*2026-12-11 18:08*
+
+[x] 简体 繁体
+
+---
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Ftower_transit_new_unifrom.jpg%3Fitok%3DRf0EW3-M&q=75)
+
+公共巴士业者易塔通（Tower Transit）的车长将从明年1月1日起穿上全新设计的制服。（图：Facebook/Tower Transit Singapore）
+
+公共巴士业者易塔通旗下巴士车长将从2027年1月1日起穿上新制服，为乘客提供服务。公司本周已开始向车长派发全新设计的制服。
+
+新制服根据员工反馈设计，以浅灰色为主，搭配深绿色肩袖和衣领，并以亮绿色线条点缀。公司表示，新设计兼顾舒适度、实用性、安全性和外观。
+
+制服采用柔软、吸汗排湿的再生布料，帮助车长保持凉爽舒适，袖口也配有反光边饰，提高可见度和安全性。易塔通表示，新制服体现公司重视员工意见的承诺。
+
+Bus captains at public transport operator Tower Transit Singapore will begin wearing newly designed uniforms from January 1, 2027, while serving passengers. The company began distributing the new uniforms to its bus captains this week.
+
+Designed in response to staff feedback, the new uniforms feature a light grey base with dark green shoulders, sleeves and collars, accented by bright green lines. The design brings together comfort, functionality, safety and style.
+
+Made with soft, sweat-wicking recycled fabric, the uniforms help bus captains stay cool and comfortable throughout their working day. Reflective sleeve hems enhance visibility and safety. Tower Transit said the new uniforms reflect its commitment to listening to staff feedback.
+
+公共巴士业者易塔通（Tower Transit）的车长将从明年1月1日起穿上全新设计的制服，为乘客提供服务。
+
+易塔通本周已开始向车长派发新制服。公司在社交媒体发文表示，新制服根据员工反馈设计，兼顾舒适度、实用性、安全性和外观。
+
+新制服以浅灰色为主，搭配深绿色肩部、短袖和衣领，领口和肩部点缀亮绿色线条，胸前印有易塔通标志。
+
+这套制服以柔软、吸汗排湿的再生布料制成，有助于巴士车长在工作期间保持凉爽舒适。制服也加入棉质设计细节，袖口则配有反光边饰，提高车长的可见度和安全性。
+
+易塔通指出，新制服不仅是外观上的更新，也体现公司重视员工意见、持续改善员工日常工作体验的承诺。
+
+![新制服以浅灰色为主，搭配深绿色肩部、短袖和衣领，领口和肩部点缀亮绿色线条，胸前印有易塔通标志。（图：Facebook/Tower Transit Singapore）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Ftau_huey.jpg%3Fitok%3DcO6MqRED&q=75)
+
+![公司表示，新设计兼顾舒适度、实用性、安全性和外观。（图：Facebook/Tower Transit Singapore）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Ftower_transit_uniform.jpg%3Fitok%3DQRyDJqPM&q=75)
+
+![易塔通本周已开始向车长派发新制服。（图：Facebook/Tower Transit Singapore）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Funiform_ceremony.jpg%3Fitok%3DAfoA8g2D&q=75)
+
+![公司员工特别呈献舞蹈表演。（图：Facebook/Tower Transit Singapore）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fstaff_performance.jpg%3Fitok%3D8YAnCeTh&q=75)
+
+> 原文出處：[易塔通推出巴士车长新制服 明年元旦起亮相](https://www.8world.com/singapore/tower-transit-new-uniform-3367756)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 自动贩卖机果汁够新鲜吗？实测结果揭晓
+
+*2026-12-11 18:08*
+
+现榨果汁自动贩卖机在本地越来越普遍。CNA英语时事节目《Talking Point》从18台机器购买橙汁、苹果汁和甘蔗汁，与另外18杯人工现榨果汁送往实验室比较。
+
+检测发现，机器榨出的苹果汁和甘蔗汁与人工现榨的相近，其中苹果汁最接近。机器榨出的橙汁平均更酸、更甜，但专家指出，这不一定意味着果汁不够新鲜。
+
+这次检测主要比较果汁的新鲜程度，并未直接评估卫生安全。食品局规定，具备榨汁等食品加工功能的自动贩卖机业者必须取得执照，并定期清洗机器，当局也会根据风险进行检查。
+
+---
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fapple_vending_machine.jpg%3Fitok%3D9RVfDIVS&q=75)
+
+现榨果汁自动贩卖机在本地越来越普遍。不过，机器榨出的果汁究竟有多新鲜？机器内部又是否干净卫生？
+
+我国目前有超过1700台现榨果汁自动贩卖机，售卖橙汁、苹果汁和甘蔗汁，每天售出数万杯。不过，有消费者投诉机器内的水果腐烂、果汁不新鲜，甚至在饮料中发现昆虫，引发卫生疑虑。
+
+新传媒亚洲新闻台CNA英语时事节目《Talking Point》从全岛18台自动贩卖机购买三种果汁，并送往实验室，同另外18杯人工现榨的果汁进行比较。
+
+实验室主要检测果汁的可溶性固形物含量和酸度，前者主要反映糖分等溶解物质的含量。这两项指标会随着水果存放时间而改变，因此可用来比较果汁的新鲜程度。
+
+新加坡国立大学食品科学与科技系讲师加特（Vinayak Ghate）指出，机器榨出的橙汁平均更酸、更甜，但这不一定意味着果汁不够新鲜，因为橙子的品种和成熟程度都会影响检测结果。
+
+机器榨出的苹果汁和甘蔗汁，检测结果则和人工现榨的相近，其中苹果汁最接近。
+
+苹果汁自动贩卖机业者QBjooze联合创办人Christel Ng受访时说，为了让苹果保持新鲜，机器内的温度维持在摄氏4度到8度，并设有臭氧消毒装置。
+
+如果温度超过摄氏10度长达25分钟，系统就会发出警报通知业者，并暂停销售。工作人员在放入苹果前，也会检查水果有没有碰伤或破损。
+
+至于为何没有检测果汁中的细菌含量，节目制作团队解释，部分细菌本来就存在新鲜水果中，即使检测到细菌，也难以判断是水果本身带有的，还是因处理不当或机器受污染所致，而且缺乏可直接对照的相关监管标准。
+
+因此，这次检测主要比较果汁的新鲜程度，并没有直接评估果汁的卫生安全。
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fgrinder.jpg%3Fitok%3Dq5WSN-Ny&q=75)
+
+卫生方面， 《8视界新闻网》上个月报道 ，有网民拍到橙汁自动贩卖机内出现壁虎，并将照片上传社交媒体。涉事公司随后彻底清洗和消毒机器，并暂停运作，同时展开调查。
+
+另有消费者投诉，指淡滨尼一台自动贩卖机售卖的甘蔗汁中出现昆虫。业者事后道歉，并加强卫生管理。新加坡食品局随后检查涉事机器，没有发现食品安全方面的违规情况。
+
+甘蔗汁自动贩卖机业者SuperCane在全岛设有超过100台贩卖机。公司联合创办人Leroy Chiang表示，每台机器每星期至少彻底清洗三次，工作人员会拆下接触果汁的零件，逐一清洗和消毒。
+
+机器每隔四小时或每卖出60杯甘蔗汁，也会自动用水清洗，冲走残留的甘蔗渣。
+
+具备榨汁等食品加工功能的自动贩卖机业者，必须取得食品局颁发的执照，并定期清洗机器。当局也会根据风险进行检查，但确保机器获得妥善保养、果汁可安全饮用，仍是业者的责任。
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Frachel_tay.jpg%3Fitok%3DXFk-CquB&q=75)
+
+鹰阁医院高级营养师Rachel Tay接受亚洲新闻台访问。
+
+除了现榨果汁，使用冷冻水果制作冰沙（Smoothie）的自动贩卖机也越来越受欢迎。
+
+鹰阁医院高级营养师Rachel Tay指出，只要使用相同分量的水果和水，机器制作的冰沙和人工制作的冰沙，营养价值大致相同。只要储存和处理得当，冷冻水果也可以和新鲜水果一样有营养。
+
+不过，她提醒消费者，即使饮料没有添加糖，也不代表冰沙不含糖。
+
+她建议消费者注意饮用分量，尽量选择小份，或和朋友一起分享。
+
+> 原文出處：[自动贩卖机果汁够新鲜吗？实测结果揭晓](https://www.8world.com/singapore/fresh-vending-machine-juice-lab-test-3367741)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 骗子冒充关税局人员索取包裹清关费 一人损失至少1300元
 
 *2026-12-11 18:08*
@@ -31,6 +139,10 @@
 ## 维文：新加坡与芬兰可发挥互补优势 深化双边合作
 
 *2026-12-11 18:08*
+
+[x] 简体 繁体
+
+---
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fvivian_finland.jpg%3Fitok%3Dp_Dex7KH&q=75)
 
@@ -368,65 +480,35 @@ M痘病例上周激增14起 全年累计病例增至76起
 
 
 ---
-## 淡马锡携手环球音乐集团 拟投资8亿美元收购及开发音乐版权
+## 美媒称卢比奥或在明年头离职 展开总统竞选活动
 
 *2026-12-11 18:08*
 
-淡马锡携手环球音乐集团，计划投资8亿美元成立合资公司，计划通过成立合资公司投资8亿美元，专注收购和开发来自大中华地区及海外华人市场的音乐版权资产。
+美国广播公司引述消息人士报道，国务卿卢比奥制定明年工作计划时，已考虑明年初离职并展开总统竞选。
 
-合资公司名为Strait Music，相关音乐作品将由环球音乐集团负责相关管理和发行，音乐出版版权则由旗下的环球音乐出版集团负责管理。
+消息称，卢比奥已提前部分出访行程，幕僚也在准备宣传材料和另一场高规格演讲。
 
-淡马锡看好音乐版权收益的投资潜力，希望借此拓展另类投资，与现有投资组合相辅相成。成立合资公司的计划仍须获得监管机构批准。
-
----
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F05%2F12%2Fezgif.com-webp-to-jpg-converter_4.jpg%3Fitok%3DPsXtlUt9&q=75)
-
-淡马锡控股携手环球音乐集团（Universal Music Group），计划通过成立合资公司投资8亿美元，专注收购和开发来自大中华地区及海外华人市场的音乐版权资产。根据亚洲新闻台CNA的报道，淡马锡和全球市值最大的上市唱片公司环球音乐集团今天（11日）发表联合声明说，合资公司名为Strait Music，将通过收购和开发音乐版权资产，提升这些资产的价值。相关音乐作品将由环球音乐集团负责管理和发行，音乐出版版权则由旗下的环球音乐出版集团（Universal Music Publishing Group）负责管理。淡马锡全球投资中国区主席吴亦兵表示，音乐版权税收益具有投资吸引力，是淡马锡整体另类投资策略的一部分，可与现有以股权投资为主的投资组合相辅相成。”成立合资公司的计划仍须获得相关监管机构批准。
-
-Universal Music Group
-
-> 原文出處：[淡马锡携手环球音乐集团 拟投资8亿美元收购及开发音乐版权](https://www.8world.com/singapore/temasek-umg-launch-venture-3367571)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 更多江苏企业到我国投资 借道新加坡拓展国际市场
-
-*2026-12-11 18:08*
-
-我国与中国江苏省今年上半年的双边贸易额同比增长25%。刘燕玲鼓励两地企业发挥互补优势，携手拓展区域和全球市场。
-
-新苏经贸合作白皮书显示，截至去年9月底，在我国开展业务的江苏企业在约13个月内增加约25%，累计投资额同期增加约8%。新进驻企业主要采取轻资产运营模式。
-
-刘燕玲说，我国明年将担任亚细安轮值主席国，这也为新加坡和江苏企业携手拓展区域市场提供契机。
+卢比奥早前称热爱现职、无意从事其他工作；长期盟友霍勒离职后，或在未来竞选团队中扮演关键角色。
 
 ---
 
-越来越多中国江苏企业到我国投资，并以我国作为拓展国际市场的基地。我国与中国江苏省今年上半年的双边贸易额同比增长25%。能源、贸易及工业部高级政务部长刘燕玲鼓励两地企业发挥各自优势，携手拓展区域市场。
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F26%2Fezgif.com-avif-to-jpg-converter_7.jpg%3Fitok%3DAUW8KE1z&q=75)
 
-新加坡江苏会今天（11日）举行成立十周年论坛，并发布《“新苏共潮”新加坡·江苏经贸合作与品牌发展白皮书》。白皮书由新加坡国立大学中文系高级研究员杨妍博士担任主编。
+美国广播公司引述多名消息人士的话报道，国务卿卢比奥在制定明年的工作计划时，已考虑到可能在明年头几个月离职，展开总统竞选活动。
 
-数据显示，截至去年9月底，在我国开展业务的江苏企业在13个月内增加了约25%。累计投资额同期增加约8%，达到63亿7000万美元，也就是约82亿6000万新元。
+两名消息人士透露，卢比奥已将部分出访行程提前，以便在离职前完成这些外交访问。
 
-白皮书指出，新进驻我国的江苏企业主要采取轻资产运营模式，包括设立区域总部、销售和服务平台。我国对江苏企业而言，也已从出口市场逐渐转变为国际业务枢纽。
+其他消息人士说，卢比奥的幕僚正准备宣传材料，突出他过去两年取得的政绩，同时也在筹备另一场备受瞩目的演讲。
 
-刘燕玲在论坛上致辞时指出，截至今年6月底，我国在江苏的投资项目累计超过4500个，目前也已有超过800家江苏企业在我国设立分支机构。
+卢比奥今年10月曾在希腊首都雅典发表有关捍卫西方文明的演讲。这场演讲的活动规格之高实属罕见，也引发外界揣测，认为卢比奥可能有意竞选总统。
 
-她指出，我国在研发、技术商业化和国际商务网络方面的优势，与江苏在制造业、工程和供应链方面的实力形成互补。
+兼任总统国家安全顾问的卢比奥早前表示，他非常热爱目前担任的两个职务，无意从事其他工作，也不愿进一步谈论未来的安排。
 
-“我们可以通过结合我们双边的优势，让我们新苏两地的企业可以多合作、合资，开发创新的解决方案，并将新的产业和新的服务，通过新加坡推向区域和推向全世界。”
+与此同时，卢比奥的长期盟友兼重要顾问霍勒（Dan Holler）较早前宣布即将离职。有消息指，如果卢比奥日后竞选总统，霍勒可能在竞选团队中扮演关键角色。
 
-刘燕玲说，我国明年将担任亚细安轮值主席国，这也为新加坡和江苏企业携手拓展区域市场提供契机。
+presidential campaign
 
-新加坡江苏会也揭晓首届新苏品牌荣耀榜，表彰在科技创新、国际化和可持续发展等领域，表现突出的18家企业和机构。
-
-总理公署部长英兰妮表示，除了促进经贸联系，江苏会在协助新移民融入本地社会方面，也扮演重要角色。
-
-“融入社会也意味着与国人建立友谊、参与社区活动，以及培养归属感。江苏会具备有利条件，能够在这个过程中提供支持。”
-
-部长指出，江苏会可通过社区活动和跨机构合作，协助新移民融入并回馈社会。
-
-> 原文出處：[更多江苏企业到我国投资 借道新加坡拓展国际市场](https://www.8world.com/singapore/sg-jiangsu-bilateral-trade-3367471)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[美媒称卢比奥或在明年头离职 展开总统竞选活动](https://www.8world.com/world/rubio-may-resign-in-early-2027-to-launch-presidential-campaign-3367746)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -849,38 +931,6 @@ Punch前天开始出现食欲不振的情况，接受药物治疗后，心跳逐
 ![因抱猩猩玩偶走红 小猴Punch被成年猴拖拽网民心疼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F20%2Fpunch.jpeg%3Fitok%3DhpTrKIoc&q=75)
 
 > 原文出處：[抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://www.8world.com/world/punch-the-monkey-dies-3367421)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 日本在靠近俄罗斯的北海道部署远程导弹
-
-*2026-12-11 18:08*
-
-日本在靠近俄罗斯的北海道部署远程导弹，今天正式投入运作。这是日本部署的第三套陆基反击导弹系统。
-
-俄罗斯指有关部署直接威胁国家安全，影响东北亚地区的和平与稳定，并警告将采取反制措施。
-
-日本则驳斥俄方指控，强调有关部署旨在加强威慑能力，降低日本遭受武装攻击的风险。
-
----
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimage-78200e7f-ezgif.com-webp-to-jpg-converter.jpg%3Fitok%3DrvcS9deW&q=75)
-
-日本陆上自卫队在静冈县东富士演习场部署的25式高速滑翔弹发射车。（图：共同社）
-
-日本在靠近俄罗斯的北海道部署远程导弹，这可能进一步加剧日本同俄罗斯之间的紧张关系。
-
-日本防卫省发言人中野纯一（Junichi Nakano）告诉《法新社》，导弹系统今天（11日）正式投入运作。这是日本部署的第三套陆基反击导弹系统。
-
-导弹部署在北海道的上富良野驻地，距离日俄存在主权争议的国后岛约250公里。国后岛是千岛群岛的一部分，也是日本所称的北方四岛之一。这些岛屿在第二次世界大战结束时被苏联占领，至今仍由俄罗斯控制。日俄两国在岛屿主权问题上的争议已持续数十年。
-
-俄罗斯星期一就日本计划部署导弹一事，向日本驻莫斯科大使馆提出抗议。
-
-俄罗斯外交部指有关部署将直接威胁俄罗斯的国家安全，严重影响东北亚地区的和平与稳定，并警告如果日本执意落实计划，俄方将采取反制措施。
-
-日本内阁秘书长木原稔（Minoru Kihara）驳斥俄方的指控，表示有关部署旨在加强日本的威慑能力，降低日本遭受武装攻击的风险。
-
-> 原文出處：[日本在靠近俄罗斯的北海道部署远程导弹](https://www.8world.com/world/japan-deploys-long-range-missiles-near-russia-3367371)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1548,6 +1598,50 @@ I'm donut?由日本厨师平子良太（Ryota Hirako）创立。他在钻研不�
 
 
 ---
+## Nicky Hilton批保母点龙虾没礼貌！遭网友骂爆终于低头道歉
+
+*2026-12-11 17:55*
+
+Nicky Hilton在Podcast节目“The Bossticks”谈“餐桌礼仪”时，提到前保母点约55美元（约71新元）的龙虾沙拉，批评对方不懂替请客者着想，随即掀起争议。
+
+事件曝光后，网友质疑Nicky Hilton以豪门身份计较一餐费用；她在TikTok反击并称前保母曾因“偷窃”被开除，反让批评持续扩大。
+
+面对连日炎上，Nicky Hilton于10日发IG限时动态道歉，承认言论缺乏同理心、回应过于防卫，并向育儿工作者表达感谢与敬意。
+
+---
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F20261212_ent_nicky-hilton_01.jpg%3Fitok%3DxWSKiYLY&q=75)
+
+（综合讯）43岁美国希尔顿酒店集团千金Nicky Hilton近期因在Podcast节目上公开批评前保母“没礼貌”，竟只是因为对方在她外带午餐时点了一道约55美元（约71新元）的龙虾沙拉，引爆全网怒火！由于她不仅出身豪门、丈夫更是顶级金融世家罗斯柴尔德家族成员，小气言论遭网友群起炮轰“何不食肉糜”。在连日炎上后，Nicky Hilton终于低头道歉，坦承自己的发言“缺乏同理心”。
+
+这起引发轩然大波的“龙虾沙拉风波”，起因于Nicky Hilton于11月30日登上Podcast节目“The Bossticks”大谈“餐桌礼仪”。她在节目中表示，从小被教育“别人请客时，永远要点菜单上最便宜的品项之一”。
+
+她随即举出约10年前大女儿刚出生时的亲身经历，直言每次外出用餐都会贴心截图菜单问保母：“你想吃什么？我可以外带沙拉或三明治回家。”没想到有次她在高档餐厅的菜单截图过去，保母竟回覆想吃“龙虾沙拉”，让她当场感到“非常尴尬”，认为对方不懂得替付钱的人着想。
+
+节目播出后立刻在社群引爆众怒，大批网友狠酸她身为希尔顿酒店继承人，丈夫又是身家惊人的金融家James Rothschild，却连一顿龙虾沙拉都要计较。
+
+面对排山倒海的批评，Nicky Hilton起初态度强硬，直接在TikTok留言区反击网友“完全搞错重点”，强调这与财力无关而是礼貌问题，甚至加码爆料该名保母当年最终因“偷窃”被开除，直言“或许你们感受到的是我对她残留的怨恨”。
+
+然而，这番“反咬前保母偷窃”的辩解不仅没能止血，反而让外界更加反感，批评她身为雇主却在公开场合羞辱基层育儿工作者。眼见舆论持续延烧，Nicky Hilton终于在前天（10日）透过IG限时动态发布正式道歉声明：“我已经对我近期在Podcast上的言论进行了深刻反省，我认知到我所分享的这段轶事非常缺乏同理心（insensitive），而我事后的回应也太具防卫心。”
+
+身为3个孩子的母亲，Nicky Hilton在声明中也向所有育儿工作者致意，表示自己对全心全意照顾孩子、支持家庭的人们怀有极大的敬意与感激，并在文末坦言：“我的言论没有反映出我从小被教导要重视的善良与体贴，对此，我真诚地感到抱歉。”
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[Nicky Hilton批保母点龙虾没礼貌！遭网友骂爆终于低头道歉](https://www.8world.com/e-news/nicky-hilton-apologises-for-lobster-salad-saga-3367751)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 《时候》诉说40年友情 黄旭熙首挑大梁、视曹瑞原为人生导师
 
 *2026-12-11 17:55*
@@ -1973,60 +2067,6 @@ STACCATO新加坡首店 地址：200 Victoria Street, Bugis Junction #02-38B, Si
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[STACCATO狮城首店登场，跟着杨幂、邝玲玲美到脚尖！](https://www.8world.com/beauty-fashion/singapore-first-staccato-standalone-store-opens-at-bugis-3367146)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 《百日谎言》拍出感触！金裕贞、朴珍荣合捐近15万元助韩国独立功臣后代
-
-*2026-12-11 17:55*
-
-朴珍荣因出演《百日谎言》更深刻理解韩国独立运动历史，捐出5000万韩元，并把《刘QUIZ ON THE BLOCK》赢得的100万韩元奖金一并捐出。
-
-相关善款将用于资助生活困难的韩国独立功臣后代，涵盖奖学金、生活费及医疗援助。
-
-金裕贞被韩媒“Dispatch”揭露曾在剧集播出前后两度低调捐款，累计达1亿韩元，并要求馆方暂不公开，以免被误解为宣传新剧。
-
-《百日谎言》以1932年京城为背景，收视率最高达14.3%；不过后半段剧情和男主角设定，也曾引发“美化亲日派”质疑。
-
----
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_park-jinyoung-kim-you-jung.jpg%3Fitok%3D9Opb98Li&q=75)
-
-（综合讯）凭韩剧 《百日谎言》 （“ 100 Days of Deception ”）人气再攀高峰的韩国演员兼GOT7成员朴珍荣，因拍戏深刻体会韩国独立运动人士的牺牲与奉献，慷慨捐出5100万韩元（约4万9800新元）。女主角 金裕贞 也被曝曾两度低调捐款，善举获赞。
-
-综合韩媒报道，朴珍荣除了自掏腰包捐出5000万韩元（约4万8800新元），也将日前参加综艺节目《刘QUIZ ON THE BLOCK》赢得的100万韩元（约980新元）奖金一并捐出。善款将用于资助生活困难的韩国独立功臣后代，为他们提供奖学金、生活费及医疗援助。
-
-朴珍荣曾在节目中透露，拍摄期间看到搭档金裕贞高喊“大韩独立万岁”时，内心深受震撼，对过去未能真正体会的历史故事有了更深刻的感受，也因此希望尽一份心力，帮助独立运动人士的后代。
-
-韩媒“Dispatch”今天（11日）揭露，金裕贞在《百日谎言》播出前后分别捐出5000万韩元，累计捐款达1亿韩元（约9万7600新元）。
-
-据报道，金裕贞在为角色做准备时深入了解韩国历史，得知韩国独立纪念馆正在推动教育项目，便主动捐款支持。她当时还特别叮嘱馆方不要在剧集播出前公开此事，以免善举被误解为替新剧宣传。
-
-剧集播毕后，金裕贞再次低调捐款，帮助独立运动人士的后代改善生活。
-
-《百日谎言》以1932年日本殖民统治下的京城（现首尔）为背景，讲述顶尖扒手“李佳景”（金裕贞饰）潜入总督府担任密探，却与总督儿子“金泰雄”（朴珍荣饰）产生感情，并卷入独立运动的故事。
-
-该剧在韩国收视率节节攀升，大结局全国平均收视率达14.3%，刷新自身纪录，跻身今年韩剧收视前列。不过，后半段剧情及男主角的角色设定，也曾引发部分韩国网民质疑剧集“美化亲日派”。
-
-![每天吃6颗蛋，胆固醇超标遭医生劝停！金裕贞真实反应笑翻全场](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F21%2F20261021_ent_kim-you-jung_01.png%3Fitok%3D83WmEfj9&q=75)
-
-![金智媛、金裕贞新剧片尾突现悼念字幕 韩媒证实动作演员金贤伊8月车祸离世](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F13%2F20261013_ent_doctor-x-mafia-in-white-1.jpg%3Fitok%3D-h_Jsorp&q=75)
-
-![演到观众恨得牙痒痒！“100 Days of Deception”陈善圭反派演太好 遭当街问“何时才会死”](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_100-days-of-deception-jin-seon-kyu-1.jpg%3Fitok%3D4IOQRPXe&q=75)
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[《百日谎言》拍出感触！金裕贞、朴珍荣合捐近15万元助韩国独立功臣后代](https://www.8world.com/jk-zone/kim-you-jung-park-jin-young-make-donation-after-filming-100-days-of-3367066)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---

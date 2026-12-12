@@ -38,16 +38,6 @@ Rather than stopping all fluid intake two hours before surgery, most patients wi
 
 
 ---
-## Harry, Meghan and ex-PMs' passports appear to have been exposed in breach
-
-*2026-12-11 20:56*
-
-The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.
-
-> 原文出處：[Harry, Meghan and ex-PMs' passports appear to have been exposed in breach](https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Who is 'ethical hacker' behind apparent passport details leak?
 
 *2026-12-11 18:21*
@@ -55,6 +45,16 @@ The security researcher at the centre of the breach says he exposed flaws in six
 Passport details appearing to belong to the Duke and Duchess of Sussex, French President Emmanuel Macron, former UK PM Boris Johnson and others were leaked.
 
 > 原文出處：[Who is 'ethical hacker' behind apparent passport details leak?](https://www.bbc.co.uk/news/videos/cr15eyep7l25o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Temperatures could reach 17C as exceptionally mild weather heads for the UK
+
+*2026-12-12 01:03*
+
+After the recent cold snap, temperatures are expected to rise over the weekend with some exceptionally mild weather early next week, as Simon King explains.
+
+> 原文出處：[Temperatures could reach 17C as exceptionally mild weather heads for the UK](https://www.bbc.co.uk/weather/articles/c8g46w9rrr04o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -70,7 +70,7 @@ Sean Dilley was born with congenital blindness and lost his remaining vision in 
 ---
 ## One person killed in 'targeted attack on Muslim community' at Milwaukee mosque
 
-*2026-12-11 23:53*
+*2026-12-12 01:25*
 
 The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.
 
@@ -148,16 +148,6 @@ The authorities are doubling down on a military call-up - targeting school dropo
 
 
 ---
-## Will there be clear skies for the peak of the Geminid meteor shower?
-
-*2026-12-11 17:06*
-
-The Geminids are set to peak soon, so what are your chances of catching a glimpse?
-
-> 原文出處：[Will there be clear skies for the peak of the Geminid meteor shower?](https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Catherine hosts annual royal carol service at Westminster Abbey
 
 *2026-12-11 19:35*
@@ -198,13 +188,13 @@ The prime minister tells the BBC he wants to find a solution that maximises publ
 
 
 ---
-## World's oldest person dies aged 117
+## Ministers urged to 'get a grip' on wellness industry
 
-*2026-12-11 20:27*
+*2026-12-12 01:24*
 
-Ethel Caterham, of Lightwater in Surrey, has died aged 117.
+"I genuinely believe that lives are at risk if the government doesn't," says health committee chair Layla Moran.
 
-> 原文出處：[World's oldest person dies aged 117](https://www.bbc.co.uk/news/articles/cj1dv1576x6qo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Ministers urged to 'get a grip' on wellness industry](https://www.bbc.co.uk/news/articles/cw1mdyvekl0jo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

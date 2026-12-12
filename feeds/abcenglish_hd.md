@@ -1,10 +1,30 @@
-## Cyclist killed in Canberra crash honoured with memorial bike ride
+## Gotye sues Doechii for $15m over sample of hit song
+
+*2026-12-12 00:59｜Hanan Dervisevic*
+
+Australian singer Gotye has filed a federal copyright lawsuit against Doechii, alleging she used an uncleared sample of his 2011 track, Somebody That I Used to Know.
+
+> 原文出處：[Gotye sues Doechii for $15m over sample of hit song](https://www.abc.net.au/news/2026-12-12/gotye-sues-doechii-somebody-that-i-used-to-know-sample-anxiety/107492388)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Matildas to face reigning champ, but it's no World Cup group of death
+
+*2026-12-12 00:58｜Amanda Shalala*
+
+A cursory look at the Matildas' group for next year's Women's World Cup may be terrifying to the uninitiated, but it presents a golden opportunity for a deep run.
+
+> 原文出處：[Matildas to face reigning champ, but it's no World Cup group of death](https://www.abc.net.au/news/2026-12-12/matildas-to-face-spain-womens-world-cup-draw/107492262)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Cyclists turn out to honour man killed in 'tragic' Canberra crash
 
 *2026-12-12 00:39｜Peter Lusted*
 
 About 150 cyclists participate in a memorial ride around the Parliamentary Triangle on Saturday to honour Canberra man Eric Aichinger, who was killed while cycling.
 
-> 原文出處：[Cyclist killed in Canberra crash honoured with memorial bike ride](https://www.abc.net.au/news/2026-12-12/memorial-bike-ride-raises-concerns-cyclist-safety-canberra/107492362)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Cyclists turn out to honour man killed in 'tragic' Canberra crash](https://www.abc.net.au/news/2026-12-12/memorial-bike-ride-raises-concerns-cyclist-safety-canberra/107492362)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -38,13 +58,13 @@ The Augusta Margaret River Shire may wind back lower speed limits on several roa
 
 
 ---
-## Live: Anthony Joshua and Tyson Fury face off in long-awaited boxing showdown
+## Live: Anthony Joshua and Tyson Fury next up after former champ knocked out
 
 *2026-12-11 22:56｜Jon Healy*
 
 Anthony Joshua and Tyson Fury are finally set to step in the ring together after years circling each other. Follow live.
 
-> 原文出處：[Live: Anthony Joshua and Tyson Fury face off in long-awaited boxing showdown](https://www.abc.net.au/news/2026-12-12/anthony-joshua-tyson-fury-boxing-fight-live-blog/107491448)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Live: Anthony Joshua and Tyson Fury next up after former champ knocked out](https://www.abc.net.au/news/2026-12-12/anthony-joshua-tyson-fury-boxing-fight-live-blog/107491448)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -225,23 +245,3 @@ The Cheaper Home Batteries Program has been tightened to save $3 billion, with l
 Had Sir Rod Eddington's original blueprint been followed, Melbourne's entire east-west road link may have been opened by now. It would probably even have some potholes.
 
 > 原文出處：[Jess Wilson's Suburban Rail Loop call may be the start of her legacy](https://www.abc.net.au/news/2026-12-12/jess-wilson-suburban-rail-loop-srl-future-decision/107489888)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## How Australia's worst terror attack changed the future of surf lifesaving
-
-*2026-12-11 19:06｜Shannon Corvo and Digby Werthmuller*
-
-More than 100 surf lifesavers left their end-of-year Christmas celebrations to help shelter and apply critical first aid during the Bondi terror attack.
-
-> 原文出處：[How Australia's worst terror attack changed the future of surf lifesaving](https://www.abc.net.au/news/2026-12-12/surf-lifesavers-who-helped-bondi-terror-attack-victims-reflect/107486582)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## The $7 billion search for answers to Defence's drone problem
-
-*2026-12-11 19:03｜Tom Lowrey*
-
-Along the Rockhampton coastline, Defence has been putting newly developed high-powered lasers and old-fashioned machine guns to the test.
-
-> 原文出處：[The $7 billion search for answers to Defence's drone problem](https://www.abc.net.au/news/2026-12-12/lasers-rockets-machine-guns-part-of-defence-drone-strategy/107491056)｜授權：版權屬澳洲廣播公司（ABC）及公眾

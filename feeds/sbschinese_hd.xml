@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.sbs.com.au/language/chinese/zh-hant</id>
   <title>SBS 中文（澳洲特別廣播服務）</title>
-  <updated>2026-12-12T00:26:11.866000+00:00</updated>
+  <updated>2026-12-12T01:26:45.650000+00:00</updated>
   <author>
     <name>SBS 中文（澳洲特別廣播服務）</name>
   </author>
@@ -10,6 +10,34 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.sbs.com.au.ico</icon>
   <subtitle>SBS 中文（澳洲特別廣播服務） 自動轉載 ─ 授權：版權屬澳洲特別廣播服務公司（SBS）及公眾</subtitle>
+  <entry>
+    <id>https://www.sbs.com.au/language/chinese/zh-hant/article/the-pm-will-travel-to-the-us-attending-the-g20-summit-and-discuss-cybersecurity-with-major-technology-companies/m6w0wnpps</id>
+    <title>總理將赴美出席二十國集團峰會並與各科技巨頭公司討論網絡安全</title>
+    <updated>2026-12-12T01:26:45.650000+00:00</updated>
+    <content type="html">&lt;html&gt;&lt;body&gt;&lt;p&gt;總理艾巴尼斯將於今天（12月 12日）前往美國參加二十國集團峰會，預計網絡安全將會成為他此行與其他各國領袖討論的重點之一。&lt;/p&gt;&lt;p&gt;&lt;img alt="Emirates Gisec Global" loading="lazy" src="https://wsrv.nl/?n=-1&amp;amp;w=1200&amp;amp;output=webp&amp;amp;trim=1&amp;amp;url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fbd%2F8b%2Ff1276e5c47638127b2f2a8d43956%2F20260918125156876100-original.jpg&amp;amp;q=75"/&gt;&lt;/p&gt;
+&lt;p&gt;Published 12 December 2026 12:26 pm&lt;/p&gt;
+&lt;p&gt;過去多天，本地多間大型商企及公共機構均遭受網絡攻擊。&lt;/p&gt;
+&lt;p&gt;與此同時，艾巴尼斯亦會首次與 OpenAI 行政總裁阿爾特曼（Sam Altman）進行面對面會晤。 早前， OpenAI 旗下一個人工智能代理程式（AI agent）曾入侵國民醫療保健的統計網站。而OpenAI 在事件發生後數個月才通知澳洲政府。&lt;/p&gt;
+&lt;p&gt;艾巴尼斯表示，今次到美國，將會於全球各地 人工智能公司的行政總裁會面，其中包括 Anthropic、Google 及 OpenAI 的負責人。&lt;/p&gt;
+&lt;p&gt;他又表示，必須於有關業界人士交流，因為這確是一個全球性的問題。&lt;/p&gt;
+&lt;p&gt;由於近日本地發生多宗網絡攻擊事件，各界呼籲要重新檢討究竟民眾應該向商企分享多少的個人資料。&lt;/p&gt;
+&lt;p&gt;最近受網絡攻擊的公司包括 Woolworths、Bunnings、澳洲郵政、國民銀行、Coles、David Jones及多個州政府及聯邦政府部門，而現時各大商企及政府正致力協調應對措施及分享資料，以便更有效地回應未來再次發生資料外洩的事件。&lt;/p&gt;
+&lt;p&gt;墨爾本大學教授莫瑞（Toby Murray ）表示，民眾在提供個人資訊予商企前， 應審慎作出考慮；但他亦同時強調，企業本身是有責任妥善保護顧客的資料。&lt;/p&gt;
+&lt;p&gt;聯邦部長鮑文（Chris Bowen）表示，政府將繼續與近期遭受網絡攻擊影響的商企合作。&lt;/p&gt;
+&lt;p&gt;他指出，網絡安全事務部長博克（Tony Burke）正與監管機構、受影響的公司，包括 Woolworths、Bunnings 和 David Jones，以及聯邦律政部密切合作。&lt;/p&gt;
+&lt;p&gt;鮑文強調，必須確保將有關黑客攻擊的資訊，盡快提供給受影響的各方。&lt;/p&gt;
+&lt;p&gt;鮑文表示：「政府正與有關商企合作，確保應對措施是迅速及周全。相信澳洲民眾亦明白，在目前的環境下，類似事件確實是可能會發生。但最重要的是如何應對以及企業必須盡一切努力作好準備。而平心而論，他們確實有這麼做。同時，商企亦必須要與政府攜手合作，共同應對這些事件。」&lt;/p&gt;
+&lt;p&gt;另外，有網絡安全研究員指出，全球有六個國家的出入境及邊境管理系統早前出現安全漏洞，導致數以百萬計旅客的護照、簽證及旅遊紀錄等資料外洩，而黑客更在網上發布多位名人的護照圖片和簽證資料，包括法國總統馬克龍、英國前首相貝理雅和約翰遜、英國哈里王子和夫人梅根、微軟創辦人蓋茨及OpenAI創辦人阿爾特曼等。&lt;/p&gt;
+&lt;p&gt;據英國廣播公司報道，美國的一名獨立網絡安全研究員茲維爾在其個人網站宣稱，透過埃塞俄比亞、斐濟、加納、尼日利亞、斯里蘭卡和贊比亞六國移民系統的安全漏洞，獲取了數百萬人的個人資料，包括護照和簽證申請資料。當中尼日利亞系統的漏洞最為嚴重，一些未經授權的使用者，不單止可以盜取資料，甚至還能核准或拒絕申請。&lt;/p&gt;
+&lt;p&gt;但尼日利亞當局表示，有關的網絡攻擊是在去年當時系統在進行升級工程時發生，而現時所有漏洞已被發現並完成修復，今年亦無再發生新的資料外洩事故。&lt;/p&gt;
+&lt;hr/&gt;&lt;p&gt;⚠️ &lt;b&gt;廣告說明：&lt;/b&gt;以下廣告由來源網站提供。Ads below are served by the source website.&lt;/p&gt;
+&lt;p&gt;Share this with family and friends&lt;/p&gt;
+&lt;p&gt;瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。&lt;/p&gt;
+&lt;/body&gt;&lt;/html&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.sbs.com.au/language/chinese/zh-hant/article/the-pm-will-travel-to-the-us-attending-the-g20-summit-and-discuss-cybersecurity-with-major-technology-companies/m6w0wnpps"&gt;SBS 中文（澳洲特別廣播服務）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬澳洲特別廣播服務公司（SBS）及公眾&lt;br/&gt;SBS 依澳洲《Special Broadcasting Service Act》由聯邦政府資助；須註明出處 SBS 中文並附原文連結。&lt;br/&gt;🏛️ 公帑資助聲明：SBS 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
+    <link href="https://www.sbs.com.au/language/chinese/zh-hant/article/the-pm-will-travel-to-the-us-attending-the-g20-summit-and-discuss-cybersecurity-with-major-technology-companies/m6w0wnpps"/>
+    <summary>總理艾巴尼斯將於今天（12月 12日）前往美國參加二十國集團峰會，預計網絡安全將會成為他此行與其他各國領袖討論的重點之一。</summary>
+    <published>2026-12-12T01:26:45.650000+00:00</published>
+  </entry>
   <entry>
     <id>https://www.sbs.com.au/language/chinese/zh-hant/article/geminid-meteor-shower-australia-2026-best-time-to-watch/8j928mv22</id>
     <title>【專家教路】雙子座流星雨最佳觀賞時間</title>
