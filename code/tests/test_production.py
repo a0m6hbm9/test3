@@ -1066,6 +1066,40 @@ class GeneratedTemplateTests(unittest.TestCase):
         self.assertEqual(item["published"].year, 2026)
         self.assertIn('<img src="https://chn.belta.by/images/b.jpg">', item["content_html"])
 
+    def test_list_host_failure_shortcuts_to_jina(self):
+        # 同一主機直連失敗一次之後，後續列表頁直接行 Jina，唔好逐條 URL 等晒逾時（RRI 實例：
+        # 6 條列表 URL × 每次直連逾時食晒成個 600 秒 budget）
+        import asyncio
+        import _engine
+
+        ctx = _engine.Ctx(slug="demo", source="S", site_name="", source_url="", license="")
+        ctx.max_retries, ctx.retry_backoff, ctx.max_items = 1, 0.01, 10
+        calls = {"direct": 0}
+        md = "[a](https://e.com/news/a1) [b](https://e.com/news/a2)"
+
+        class Resp:
+            def __init__(self, text):
+                self.status_code = 200
+                self.text = text
+                self.content = text.encode()
+                self.extensions = {}
+                self.headers = {}
+
+            def raise_for_status(self):
+                pass
+
+        class FakeC:
+            async def get(self, url, headers=None, **kw):
+                if url.startswith("https://r.jina.ai/"):
+                    return Resp(md)
+                calls["direct"] += 1
+                raise RuntimeError("connect timeout simulated")
+
+        urls = ["https://e.com/news", "https://e.com/news/2", "https://e.com/news/3"]
+        items = asyncio.run(_engine.fetch_list(ctx, FakeC(), urls, r"e\.com/news/a\d", []))
+        self.assertEqual(len(items), 2)
+        self.assertEqual(calls["direct"], 1)
+
     def test_direct_article_preferred_over_jina(self):
         import asyncio
         import belta

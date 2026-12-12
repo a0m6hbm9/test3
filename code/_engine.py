@@ -1578,15 +1578,25 @@ async def fetch_list(ctx, client, list_urls, link_pattern, exclude_keywords):
     seen = set()
     for page_url in list_urls:
         hrefs = None
-        try:
-            resp = await _fetch(ctx, client, page_url)
-            resp.raise_for_status()
-            hrefs = [anchor["href"].strip() for anchor in BeautifulSoup(resp.content, "lxml").find_all("a", href=True)]
-        except Exception as exc:
-            ctx.log("⚠️", f"列表頁抓取失敗 {page_url}（{type(exc).__name__}: {exc}）")
+        host = urlsplit(page_url).netloc
+        if ctx.direct_fail_counts.get(host, 0) >= 1 and os.environ.get("JINA_FALLBACK", "1") != "0":
+            # 同一主機直連已經失敗過：唔好每條列表 URL 都等晒逾時重試，先行 Jina（RRI 實例：
+            # 6 條列表 URL 逐個逾時食晒成個 600 秒 budget，文章處理都未開始就被殺）
             hrefs = await _jina_links(ctx, client, page_url)
             if hrefs:
                 ctx.log("🔁", f"列表頁經 Jina 後備取得連結：{page_url}")
+        if not hrefs:
+            try:
+                resp = await _fetch(ctx, client, page_url)
+                resp.raise_for_status()
+                hrefs = [anchor["href"].strip() for anchor in BeautifulSoup(resp.content, "lxml").find_all("a", href=True)]
+                ctx.direct_fail_counts[host] = 0
+            except Exception as exc:
+                ctx.log("⚠️", f"列表頁抓取失敗 {page_url}（{type(exc).__name__}: {exc}）")
+                ctx.direct_fail_counts[host] = ctx.direct_fail_counts.get(host, 0) + 1
+                hrefs = await _jina_links(ctx, client, page_url)
+                if hrefs:
+                    ctx.log("🔁", f"列表頁經 Jina 後備取得連結：{page_url}")
         if not hrefs:
             continue
         links = []
