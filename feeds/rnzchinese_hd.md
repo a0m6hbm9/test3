@@ -3494,7 +3494,7 @@ McLauchlan今年早些时候在【听众】杂志刊发的一篇文章中提到�
 
 他认为，政客们数十年来对短期政治胜利的过度关注，导致了民主政体和经济的失能。
 
-![Danyl McLauchlan.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--HoBgBH-O--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JEUF5R_Danyl_McLauchlan_AP_by_Russell_Kleyn_2021_webp?w=1200&ssl=1&quality=75)
+![Danyl McLauchlan.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--HoBgBH-O--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JEUF5R_Danyl_McLauchlan_AP_by_Russell_Kleyn_2021_webp&q=75)
 
 时政专栏作家Danyl McLauchlan。
 
@@ -3508,7 +3508,7 @@ Gluckman在大选后接受RNZ采访时表示，这次结果印证了他此前的
 
 他认为，这类"大难题"不应该在"三年一届的政治周期中"用短期手段干预。"我们新西兰迫切地需要一些具备长远眼光的思考。"
 
-![Veronica Tawhai.](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--gf3MwHkt--/t_kt-crop-1x1/w_292/f_auto/q_auto:eco/4JEUEYP_Veronica_Tawhai_webp?w=1200&ssl=1&quality=75)
+![Veronica Tawhai.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--gf3MwHkt--%2Ft_kt-crop-1x1%2Fw_292%2Ff_auto%2Fq_auto%3Aeco%2F4JEUEYP_Veronica_Tawhai_webp&q=75)
 
 Supplied / Huia Publishers
 
@@ -3826,7 +3826,7 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2660157%2Fmmp
 
-![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--vuhVplnd--/w_32/f_auto/q_auto:eco/4JM8EXH_russell_palmer_profile_tight_2026_png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--vuhVplnd--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JM8EXH_russell_palmer_profile_tight_2026_png&q=75)
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--SzASk6B9--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JEZAQH_IMG_0984_JPG_16x10_jpg&q=75)
 
@@ -3882,7 +3882,7 @@ Rashbrooke说，不应因为MMP制度存在缺陷就因噎废食。
 
 "这就有点像--比如说你有一栋非常坚固的房子，屋况整体很好，但你刚刚发现它存在一个很小的缺陷……有些地方需要补一补，有些地方需要修一修，但房子整体地基仍然是相当坚固的。"
 
-![Writer and researcher Max Rashbrooke](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--viz3vgaF--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JMVUT5_Max_Rashbrooke_4F0A0111_jpg?w=1200&ssl=1&quality=75)
+![Writer and researcher Max Rashbrooke](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--viz3vgaF--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JMVUT5_Max_Rashbrooke_4F0A0111_jpg&q=75)
 
 RNZ / Cole Eastham-Farrelly
 

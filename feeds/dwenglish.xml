@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-12T10:11:00+00:00</updated>
+  <updated>2026-12-12T11:19:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,15 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/germany-news-anti-afd-protests-expected-nationwide/live-80206830?maca=en-rss-en-all-1573-rdf</id>
+    <title>Germany news: Anti-AfD protests expected nationwide</title>
+    <updated>2026-12-12T11:19:00+00:00</updated>
+    <content type="html">&lt;p&gt;Mass protests are expected nationwide after a far-right premier was elected by a legislative majority in the eastern state of Saxony-Anhalt. The number of mpox infections in Germany is on the rise again. DW has more.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.dw.com/en/germany-news-anti-afd-protests-expected-nationwide/live-80206830?maca=en-rss-en-all-1573-rdf"&gt;Deutsche Welle English（德國之聲英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬德國之聲（Deutsche Welle）及公眾&lt;br/&gt;DW 由德國聯邦政府及各州稅收資助；DW 條款原則上不允許全文轉載，本轉載註明出處並附原文連結，僅作資訊傳遞。&lt;br/&gt;🏛️ 公帑資助聲明：DW 由德國納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
+    <link href="https://www.dw.com/en/germany-news-anti-afd-protests-expected-nationwide/live-80206830?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Mass protests are expected nationwide after a far-right premier was elected by a legislative majority in the eastern state of Saxony-Anhalt. The number of mpox infections in Germany is on the rise again. DW has more.</summary>
+    <published>2026-12-12T11:19:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/several-killed-hundreds-hurt-by-blast-at-serbian-explosives-factory/a-80206839?maca=en-rss-en-all-1573-rdf</id>
     <title>Several killed, hundreds hurt by blast at Serbian explosives factory</title>
@@ -27,15 +36,6 @@
     <link href="https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334?maca=en-rss-en-all-1573-rdf"/>
     <summary>Former Catalan leader Carles Puigdemont has returned to Spain nearly a decade after fleeing to Belgium to avoid prison for his role in the failed declaration of independence.</summary>
     <published>2026-12-12T09:13:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/germany-news-anti-afd-protests-expected-nationwide/live-80206830?maca=en-rss-en-all-1573-rdf</id>
-    <title>Germany news: Anti-AfD protests expected nationwide</title>
-    <updated>2026-12-12T08:34:00+00:00</updated>
-    <content type="html">&lt;p&gt;Mass protests are expected nationwide after a far-right premier was elected by a legislative majority in the eastern state of Saxony-Anhalt. The number of mpox infections in Germany is on the rise again. DW has more.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.dw.com/en/germany-news-anti-afd-protests-expected-nationwide/live-80206830?maca=en-rss-en-all-1573-rdf"&gt;Deutsche Welle English（德國之聲英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬德國之聲（Deutsche Welle）及公眾&lt;br/&gt;DW 由德國聯邦政府及各州稅收資助；DW 條款原則上不允許全文轉載，本轉載註明出處並附原文連結，僅作資訊傳遞。&lt;br/&gt;🏛️ 公帑資助聲明：DW 由德國納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
-    <link href="https://www.dw.com/en/germany-news-anti-afd-protests-expected-nationwide/live-80206830?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Mass protests are expected nationwide after a far-right premier was elected by a legislative majority in the eastern state of Saxony-Anhalt. The number of mpox infections in Germany is on the rise again. DW has more.</summary>
-    <published>2026-12-12T08:34:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/nationalist-gains-in-germany-and-spain-embolden-france-s-le-pen-and-rn/a-80173387?maca=en-rss-en-all-1573-rdf</id>

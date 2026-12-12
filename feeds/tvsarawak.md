@@ -249,3 +249,27 @@ Pada PRN Sarawak Ke-12 tahun 2021, beliau sekali lagi mengekalkan kerusi berkena
 Rekod majoriti tertingginya pula dicatatkan pada PRN 2016 apabila beliau memperoleh 5,211 undi. -TVS
 
 > 原文出處：[John Sikie sasar 75 peratus keluar mengundi di Kakus - TVS](https://www.tvsarawak.my/2026/12/11/john-sikie-sasar-75-peratus-keluar-mengundi-di-kakus/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+### Persiapan akhir menjelang Hari Mengundi bagi DUN Pelawan berjalan lancar - TVS
+
+*2026-12-11 12:15*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-19.jpg&q=75)
+
+SIBU, 11 Dis: Semua Ketua Tempat Mengundi (KTM) di DUN Pelawan selesai memeriksa peti undi dan mengira kertas undi sebagai persiapan menghadapi pengundian Pilihan Raya Umum Dewan Undangan Negeri (PRU DUN) Sarawak pada Sabtu.
+
+Pegawai Pengurus Pilihan Raya DUN Pelawan, Ng Siang Wei, berkata kelengkapan pilihan raya sudah disimpan dan dimeterai selepas pemeriksaan, manakala petugas bergerak secara berperingkat ke pusat mengundi pada Jumaat untuk menyusun meja, kerusi dan kemudahan lain.
+
+Beliau berkata demikian ketika ditemui TVS semasa meninjau persiapan di Pusat Penjumlahan Rasmi Undi (PPRU) DUN Pelawan, di sini, hari ini.
+
+Katanya, petugas akan berada di pusat mengundi masing-masing seawal jam 6.30 pagi Sabtu untuk melengkapkan persiapan sebelum pengundian bermula pada jam 7.30 pagi.
+
+Wakil parti politik yang dilantik akan memantau perjalanan pengundian di pusat mengundi masing-masing sehingga tamat pada jam 5.30 petang.
+
+Ng berkata, pengiraan undi akan dijalankan di pusat mengundi masing-masing sebelum keputusannya dibawa ke PPRU DUN Pelawan untuk diserahkan kepada Pegawai Pengurus Pilihan Raya.
+
+Sebanyak 107 peti undi disediakan bagi DUN Pelawan, membabitkan 105 peti undi biasa, satu peti undi awal dan satu peti undi pos. – TVS
+
+> 原文出處：[Persiapan akhir menjelang Hari Mengundi bagi DUN Pelawan berjalan lancar - TVS](https://www.tvsarawak.my/2026/12/11/persiapan-akhir-menjelang-hari-mengundi-bagi-dun-pelawan-berjalan-lancar/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾

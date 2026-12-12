@@ -326,7 +326,9 @@ TVBS民調顯示，過半數藍營支持者認為現任國民黨主席鄭麗文�
 ---
 ### 塞爾維亞炸藥廠爆炸案增至約700傷　救難人員通報數人喪生 | 國際
 
-*2026-12-12 18:41*
+*2026-12-12 18:41｜更新：2026-12-12 19:24*
+
+![塞爾維亞首都貝爾格勒近郊一座炸藥廠12日發生強烈爆炸、造成大範圍破壞。（路透社）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261212%2F1200x800_wmkn_142539762106_0.jpg&q=75)
 
 （中央社貝爾格勒12日綜合外電報導）塞爾維亞首都貝爾格勒（Belgrade）近郊一座炸藥廠夜間發生強烈爆炸、造成大範圍破壞，緊急救援部門今天通報「約700人受傷、數人喪生」，罹難者包含1名消防員。
 
@@ -350,6 +352,8 @@ TVBS民調顯示，過半數藍營支持者認為現任國民黨主席鄭麗文�
 
 范德賴恩表示：「對於今晨發生在巴瑞克的毀滅性爆炸，我深感震驚與難過。我的心與罹難者、他們的家屬以及所有受影響的人同在。歐洲與塞爾維亞人民完全站在一起，我們隨時準備提供任何必要的協助。」（編譯： 洪啓原 ）1151212
 
+![貝爾格勒市政經理丘奇科維奇表示，炸藥廠12日爆炸引發的大火吞噬另一座工廠和一處停放卡車的停車場，已調度所有可用的緊急醫療救援。（路透社）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261212%2F1200x800_wmkn_126821563295_0.jpg&q=75)
+
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
@@ -367,6 +371,44 @@ TVBS民調顯示，過半數藍營支持者認為現任國民黨主席鄭麗文�
 ![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[塞爾維亞炸藥廠爆炸案增至約700傷　救難人員通報數人喪生 | 國際](https://www.cna.com.tw/news/aopl/202612120153.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+### 馬來西亞再遣返近1500名緬甸移民　回國安危引關注 | 國際
+
+*2026-12-12 19:05*
+
+（中央社緬甸丹林12日綜合外電報導）法新社記者目擊，遭馬來西亞經海路遣返的第2批近1500名緬甸移民已抵達母國。外界憂心，他們回到飽受戰火蹂躪的緬甸後恐遭遇危險。
+
+馬來西亞政府表示，這支遣送移民船隊本月7日晚間從大馬西部紅土坎海軍基地（Lumut Naval Base）啟航，船上載有1265名男子、152名女子，以及年齡介於13至17歲的26名男孩與7名女孩。
+
+一位不願具名的海軍軍官透露，3艘載有1450名移民的緬甸海軍船艦，已停泊在緬甸舊都仰光（Yangon）以南的丹林（Thanlyin）。
+
+數十個家庭從黎明前就開始聚集等待，準備迎接從馬來西亞返鄉的親屬。大馬長期向流亡的緬甸人提供庇護，但今年陸續將數千人送回緬甸。
+
+馬來西亞政府未說明本週末遭遣返者的族裔，但堅稱其中並無登記在案的難民或尋求庇護者。
+
+然而，人權觀察人士指出，無論族裔為何，將緬甸公民遣返至飽受內戰蹂躪的母國，都侵犯了他們應享有的受保護權利。
+
+國際法院（ICJ）3週前才裁定，緬甸對國內穆斯林少數族裔洛興雅人（Rohingya）犯下種族滅絕罪；洛興雅人是在馬來西亞棲身的最大難民群體。（譯者： 高照芬 /核稿：洪培英）1151212
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[馬來西亞再遣返近1500名緬甸移民　回國安危引關注 | 國際](https://www.cna.com.tw/news/aopl/202612120154.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -565,42 +607,6 @@ MOL集團策略長巴克薩（Gyorgy Bacsa）本週稍早向中歐媒體「維�
 ![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[塞爾維亞俄資石油公司獲美延長制裁豁免　可續進口原油 | 國際](https://www.cna.com.tw/news/aopl/202612120147.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-### 加泰隆尼亞獨派領袖流亡9年返抵西班牙　矢言續推獨立 | 國際
-
-*2026-12-12 18:07*
-
-（中央社巴塞隆納12日綜合外電報導）加泰隆尼亞獨立運動領袖、前加泰隆尼亞自治區政府主席普伊格蒙特今天返抵巴塞隆納，結束長達9年多的流亡生涯。在西班牙右翼中央政府即將形成之際，他希望重新凝聚分離主義運動的力量。
-
-路透社報導，普伊格蒙特（Carles Puigdemont）2017年舉行被西班牙法院認定為非法的獨立公投，隨後面臨叛亂罪指控，並流亡比利時。
-
-普伊格蒙特搭乘包機從布魯塞爾出發，今天上午約10時（台灣時間12日下午5時）抵達加泰隆尼亞首府巴塞隆納，身邊有數十名支持者同行。他預定出席在加泰隆尼亞自治區議會舉行的一場儀式。
-
-西班牙最高法院上月裁決他適用特赦法，並擱置他的刑事案件後，他因此得以返國。
-
-普伊格蒙特承諾，將於本月17日公布新一輪推動獨立運動的計畫，並呼籲加泰隆尼亞成立一個對中央政府採取強硬對抗路線的民族政府。
-
-加泰隆尼亞民意研究中心（Centre of Opinion Studies）10月公布的民調顯示，支持加泰隆尼亞獨立的民意已從2017年獨立聲勢高漲的50%左右，逐漸減弱至現今的43%。（編譯： 洪培英 ）1151212
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[加泰隆尼亞獨派領袖流亡9年返抵西班牙　矢言續推獨立 | 國際](https://www.cna.com.tw/news/aopl/202612120135.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -940,6 +946,42 @@ MOL集團策略長巴克薩（Gyorgy Bacsa）本週稍早向中歐媒體「維�
 
 
 ---
+### 加泰隆尼亞獨派領袖流亡9年返抵西班牙　矢言續推獨立 | 國際
+
+*2026-12-12 18:07*
+
+（中央社巴塞隆納12日綜合外電報導）加泰隆尼亞獨立運動領袖、前加泰隆尼亞自治區政府主席普伊格蒙特今天返抵巴塞隆納，結束長達9年多的流亡生涯。在西班牙右翼中央政府即將形成之際，他希望重新凝聚分離主義運動的力量。
+
+路透社報導，普伊格蒙特（Carles Puigdemont）2017年舉行被西班牙法院認定為非法的獨立公投，隨後面臨叛亂罪指控，並流亡比利時。
+
+普伊格蒙特搭乘包機從布魯塞爾出發，今天上午約10時（台灣時間12日下午5時）抵達加泰隆尼亞首府巴塞隆納，身邊有數十名支持者同行。他預定出席在加泰隆尼亞自治區議會舉行的一場儀式。
+
+西班牙最高法院上月裁決他適用特赦法，並擱置他的刑事案件後，他因此得以返國。
+
+普伊格蒙特承諾，將於本月17日公布新一輪推動獨立運動的計畫，並呼籲加泰隆尼亞成立一個對中央政府採取強硬對抗路線的民族政府。
+
+加泰隆尼亞民意研究中心（Centre of Opinion Studies）10月公布的民調顯示，支持加泰隆尼亞獨立的民意已從2017年獨立聲勢高漲的50%左右，逐漸減弱至現今的43%。（編譯： 洪培英 ）1151212
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[加泰隆尼亞獨派領袖流亡9年返抵西班牙　矢言續推獨立 | 國際](https://www.cna.com.tw/news/aopl/202612120135.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ### 日本獼猴寶寶Panchi感動全球無數人　驟逝後粉絲含淚哀悼 | 國際
 
 *2026-12-12 17:07｜更新：2026-12-12 17:10*
@@ -1101,48 +1143,6 @@ OpenAI正與前蘋果公司（Apple）設計師艾夫（Jony Ive）合作，開�
 ![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[美國擴大出口管制項目　納入量子運算相關科技 | 國際](https://www.cna.com.tw/news/aopl/202612120115.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-### AI技術發展助長網攻風險　川普下令聯邦機關盤點資安漏洞 | 國際
-
-*2026-12-12 15:51*
-
-（中央社華盛頓12日綜合外電報導）根據美國白宮11日公布的備忘錄，總統川普要求各個聯邦政府非軍事機關在90天內評估連網系統面臨的資安風險。
-
-法新社報導，川普在備忘錄中指出，美國關鍵基礎設施的許多數位系統已經老舊，愈來愈容易遭受網路攻擊。隨著人工智慧（AI）技術快速發展，近幾個月來網路威脅也日益升高。
-
-這份備忘錄延續川普6月發布、要求運用AI強化資安的行政命令，但未提及自12月初以來，導致數個州失業保險服務中斷的網攻事件。
-
-根據紐澤西州當局說法，全美已有過12個負責發放地方失業救濟金的勞工機關淪為攻擊目標。
-
-馬里蘭州失業民眾11日仍無法透過網路申請失業救濟金。州長摩爾（Wes Moore）因此宣布進入緊急狀態，並動員國民兵的網路安全專家協助應對。
-
-摩爾發布聲明稱，數個州發生「利用AI協調發動的資安事件」。
-
-美國勞工部（Department of Labor）表示，針對失業保險系統網攻事件，該部督察長正進行刑事調查，但聯邦政府的網路基礎設施並未遭到入侵，也未因此暴露於網攻風險之下。
-
-川普在備忘錄中要求各機關，在「獲得授權、適當且有效的情況下」運用AI找出自身系統的漏洞。
-
-此外各機關必須擬定計畫，以在1年內停用或汰換過時系統，但「須視可取得的預算而定」。備忘錄並未要求額外編列經費以支應這項工作。（編譯： 施施 ）1151212
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[AI技術發展助長網攻風險　川普下令聯邦機關盤點資安漏洞 | 國際](https://www.cna.com.tw/news/aopl/202612120111.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---

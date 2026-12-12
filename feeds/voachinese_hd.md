@@ -1,3 +1,129 @@
+### 美国对基地组织也门分支的两名头目实施反恐制裁
+
+*2026-12-11 23:26*
+
+* 跳转到内容 * 跳转到导航 * 跳转到检索
+
+下一页
+
+关闭 上一页 下一页
+
+![Image 2: 请稍等](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75)
+
+![Image 3](https://www.voachinese.com/a/us-imposes-terrorism-sanctions-on-2-leaders-of-al-qaida-s-yemen-affiliate-20261211/8234073.html)
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+* 主页 * 美国 * 中国 * 台湾 * 港澳 * 国际 最新国际新闻 印太 中东 欧洲 非洲 美洲 全球议题 * 分类新闻 经济·金融·贸易 人权·法律·宗教 科教·文娱·体健 军事 劳工 环境 * 美中关系 * 热点专题 白宫要闻 国会报道 美中关系 美中峰会 台海两岸关系 南中国海争端 乌克兰局势 关注西藏 关注新疆 美国之音专访 埃博拉疫情 重要讲话与声明 美国建国250周年 9/11事件25周年 * 视频 美国之音中文视频 VOA今日焦点 原声带 鹰与盾 矢板明夫印太时事三分钟 美国之音专访 美国建国250周年 Gen Z 看美国 * 中文广播
+
+关注我们
+
+检索
+
+![Image 4: site logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75)
+
+![Image 5: site logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75)
+
+直播
+
+![Image 6: site logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75)
+
+![Image 7: site logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75)
+
+上一页 下一页
+
+VOA快讯
+
+中国时间 18:43 2026年12月12日 星期六
+
+* 美国之音
+
+2026年12月12日 07:26
+
+美国对基地组织也门分支的两名头目实施反恐制裁
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+![Image 8: 美国国务卿马尔科·卢比奥在国务院举行的年终新闻发布会上发言。(2026年12月9日)](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa19f2d79-c322-4114-b9d9-2a96585edfdc_w250_r1_s.jpg&q=75)
+
+美国国务卿马尔科·卢比奥在国务院举行的年终新闻发布会上发言。(2026年12月9日)
+
+美国星期五(12月11日)对基地组织(al-Qaida)也门分支的两名高级头目实施了与恐怖主义相关的制裁，制裁对象包括该组织的首领及其协商委员会(Shura council)的一名核心成员。
+
+美国国务卿马尔科·卢比奥(Marco Rubio)在社交媒体平台X上表示，他“已将这两名男子列为‘特别指定的全球恐怖分子’，并对其资产和交易实施了金融限制。”
+
+卢比奥表示，“阿拉伯半岛基地组织”(简称AQAP)应对恐怖袭击负责，而且它还号召针对美国及其盟友发动袭击。
+
+“AQAP应对多起袭击事件负责，其中包括2015年针对《查理周刊》(Charlie Hebdo)的袭击，以及2019年发生在彭萨科拉海军航空站(Naval Air Station Pensacola)的袭击，导致3名美国海军水兵死亡，8人受伤，”卢比奥在X平台上说。
+
+“特朗普政府将继续动用一切可用手段，切断那些传统伊斯兰恐怖组织为其恐怖活动提供资金、进而威胁美国本土所需的资源。”
+
+美国国务院在一份 声明 中表示，该组织头目萨阿德·本·阿提夫·奥拉基(Sa'ad bin Atef al-Awlaki)以及该组织高级成员易卜拉欣·艾哈迈德·马哈茂德·库西(Ibrahim Ahmed Mahmoud al-Qosi)现已被列为“特别指定的全球恐怖分子”。
+
+“今天，美国国务院将‘阿拉伯半岛基地组织’领导人萨阿德·本·阿提夫·奥拉基以及易卜拉欣·艾哈迈德·马哈茂德·库西，又名胡拜卜·苏丹尼(Khubayb al-Sudani)列为‘特别指定的全球恐怖分子’，”声明说。
+
+“奥拉基于2024年被任命为‘阿拉伯半岛基地组织’的埃米尔，并曾公开呼吁针对美国及其盟友发动袭击。阿尔-库西是该组织协商委员会的成员，曾参与策划并监督该组织的对外行动，”国务院的声明又说。
+
+“阿拉伯半岛基地组织”成立于2009年，由基地组织在也门和沙特的分支合并而成。美国官员将其形容为该组织网络中最活跃的分支之一。
+
+该组织寻求推翻也门和沙特政府，并建立一个伊斯兰哈里发国。它已宣称对两国境内多起致命袭击事件负责，并被认为与几起针对美国航空业、但最终被挫败的阴谋有关。
+
+据称，近年来该组织利用也门的暴力局势建立了据点，尤其是在该国南部和东部地区。
+
+* Facebook * X (Twitter) * Youtube * Instagram
+
+打印
+
+This item is part of
+
+* 中东 * 每日要闻
+
+* #### 胡塞武装导弹袭击沙特摩天大楼，造成13人受伤 * #### 巴基斯坦向沙特派兵；联军称胡塞武装如愿谈判，也门战争“明天”就能结束 * #### 沙特领导的联军称胡塞武装再袭沙特炼油厂 * #### 卢比奥国务卿谴责胡塞武装持续袭击沙特阿拉伯 * #### 沙特领导的空袭轰炸也门，胡塞武装报告17人死亡 * #### 在也门遭遇挫折之际，沙特阿拉伯调整了领导也门联军的指挥官人选
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 订阅电邮新闻 * 美国之音应用程序简介
+
+* 卫星信息
+
+* 通过卫星收看VOA卫视 * 如何收听VOA短波广播
+
+* 其他信息
+
+* 关于美国之音 * 联系我们 * VOA+ * 美国之音宪章 * 条款及私隐政策 * 美国全球媒体总署 * 社论 * 美國之音粵語網 * VOA English * བོད་ཡིག * Media Relations * Accessibility * 自由亚洲网站
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+> 原文出處：[美国对基地组织也门分支的两名头目实施反恐制裁](https://www.voachinese.com/a/us-imposes-terrorism-sanctions-on-2-leaders-of-al-qaida-s-yemen-affiliate-20261211/8234073.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾
+
+
+---
 ### 台湾空军首批美制MQ-9B无人机接装，专家：掌握台海周边动态的关键利器
 
 *2026-12-11 23:12*
@@ -42,13 +168,151 @@
 
 
 ---
+### 特朗普称美中将延长贸易休战，北京尚未确认；迈阿密特习会能否化解经贸分歧？
+
+*2026-12-11 21:39*
+
+华盛顿 —
+
+唐纳德·特朗普(Donald Trump)总统表示，美国和中国将延长贸易休战。中国外交部星期五(12月11日)证实，中国国家主席习近平将前来美国佛罗里达州出席二十国集团(G20)峰会，但没有确认双方已就延期达成协议。两大经济体的贸易休战即将在明年1月10日到期，休战能否延长、延长多久以及附带哪些条件，都还有待双方敲定。
+
+中国采购美国农产品的进度，以及北京审批对美稀土出口许可证的速度，可能影响华盛顿愿意把休战期延长多久。
+
+“是的，我们会延长，”特朗普星期四对记者说。“他们会购买更多的大豆和其他商品。”他没有说明打算延长多久，也没有透露美方愿意为此开出什么条件。
+
+中国外交部发言人毛宁星期五在回答有关特朗普这番话的提问时表示，中美双方应共同落实两国元首达成的重要共识，保持双边经贸关系稳定发展。她没有证实双方已同意延长贸易休战。
+
+习近平此次行程为12月13日至16日。特朗普和习近平预计将在12月14日至15日于迈阿密附近举行的二十国集团峰会期间会面。这将是两人今年第四次面对面会晤，距离上一次在中国深圳会面还不到一个月。
+
+华盛顿愿意把休战期延长多久？
+
+美国贸易代表杰米森·格里尔(Jamieson Greer)在深圳会晤后透露了华盛顿的考量。他11月20日接受彭博电视采访时说，美中两国政府9月同意将贸易休战期只延长两个月，主要是出于对履约情况的担忧。
+
+格里尔说，如果美方看到履约方面取得进展，华盛顿愿意考虑把休战期延长两个月以上。谈到中国发放稀土出口许可证的情况时，他预计中国将加快出货速度，增加供应量。他没有说明，履约进展需要达到什么程度，美方才愿意接受更长的休战期。
+
+美中两国政府11月落实了9月达成的延期安排。据路透社报道，特朗普和习近平随后在深圳会晤，中方发布的会晤通报没有提及贸易休战、农产品采购或稀土问题。
+
+美国智库史汀生中心(Stimson Center)中国项目高级研究员孔明尚(Michael Cunningham)在特朗普发表上述言论前接受美国之音(VOA)采访时说，双方谈判团队可能要到明年1月休战期即将届满时，才能敲定延期安排。
+
+“双方都觉得对方没有真正信守承诺，”他说。尽管如此，他认为，贸易休战加上特朗普与习近平多次会晤，已经使两国间的紧张局势明显缓和。
+
+大豆订单接近目标，其他农产品出口进展较慢
+
+在中国采购美国农产品的承诺中，大豆采购的进展最为明显。
+
+据路透社报道，贸易商估计，截至11月30日，中国已订购近2200万吨美国大豆。按照白宫的说法，北京承诺在2026至2027销售年度采购2500万吨美国大豆。据此计算，中国的订单量已达到这一目标的约88%。
+
+其中部分订单要到明年才交货。贸易商告诉路透社，11月最后一个完整星期，中国国有企业订购了14至18船美国大豆，定于今年12月至明年2月期间，从美国墨西哥湾沿岸和太平洋西北地区的港口装船启运。
+
+美国其他农产品对华出口的进展则较为缓慢。白宫说，中国今年5月同意每年采购价值170亿美元的美国农产品，大豆不计入这一金额。今年的采购目标按协议当年适用的时间折算。
+
+路透社查阅的美国政府数据显示，从5月北京特习会到9月底，美国对华出口的这类农产品总值不足25亿美元。这一数字只涵盖这段时间内实际出口的货物。中国另有多少已签约、尚待交货的订单，从这组数据中还看不出来。
+
+稀土出口许可仍是谈判难点
+
+对美国制造商来说，中国何时批准稀土出口申请，可能决定它们能否及时拿到原料，维持生产线运转。
+
+美中经济与安全审查委员会(USCC)在11月公布的 报告 中说，企业向北京申请稀土出口许可证时仍屡遇审批延误。申请方必须详细说明最终用户是谁、这些材料将用于什么用途。
+
+中国海关数据显示，中国对美国的稀土永磁体出口量9月比8月增加18%，10月又比9月下降6.7%，降至563.6公吨。但仅凭这些数据，还无法判断审批延误在多大程度上导致了出口量下降。
+
+美国智库哈德逊研究所(Hudson Institute)高级研究员约翰·李(John Lee)对美国之音说，北京有能力限制稀土供应，这让中国在短期内占有优势。不过，他说，中国经济面临的困难也让习近平有理由避免再打一场关税战。
+
+相互降税能走多远？
+
+今年9月，两国政府成立的双边经贸机制美中贸易理事会(U.S.-China Board of Trade)建议，两国各自对从对方进口的价值300亿美元的非敏感商品降低关税。
+
+美方在另一起贸易调查中已提出与这份清单相关的豁免方案。美国贸易代表办公室11月提议，对部分中国商品免征美方为应对产能过剩而拟加征的关税。这些商品列在美中贸易理事会建议降税的清单上。
+
+这项提议如果实施，相关商品可以免缴这笔新增关税。至于双方相互削减关税的具体安排，路透社星期四报道说，美中仍在磋商。
+
+约翰·李说，中国的经济模式优先扶持国有企业和政府选定的重点行业龙头企业，华盛顿说服北京改变这一模式的可能性很小。
+
+谈到两国经贸争端的根源，他说：“我认为，双方会一次又一次地延长贸易休战期，但我不认为这个问题最终能得到解决。”
+
+休战一旦到期，美国出口商面临哪些风险？
+
+对美国出口商来说，明年1月10日还有另一层意义。美国商务部一项扩大出口管制范围的规定，目前暂缓执行的期限也将在当天届满。
+
+根据这项规定，如果一家企业由美国商务部“实体清单”(Entity List)上的一个或多个实体合计持股至少50%，即使这家企业本身没有被列入清单，也可能受到相关出口限制。
+
+风险咨询公司化险集团(Control Risks)政治与监管风险专家丹尼尔·雷希特沙芬(Daniel Rechtschaffen)对美国之音说，美国供应商可能不得不调查现有客户的股权结构，在某些情况下还可能被迫终止与中国企业签订的合同。
+
+他说，北京随后可能挑选个别美国企业作为报复对象，或进一步收紧稀土出口管制。
+
+“我觉得，局面很快就会变得非常混乱，”雷希特沙芬说。
+
+> 原文出處：[特朗普称美中将延长贸易休战，北京尚未确认；迈阿密特习会能否化解经贸分歧？](https://www.voachinese.com/a/trump-says-us-china-trade-truce-will-be-extended-beijing-has-yet-to-confirm-20261211/8233952.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾
+
+
+---
 ### 日本在北海道部署远程导弹，分析人士：这是事关东北亚安全的里程碑事件
 
 *2026-12-11 21:02*
 
-华盛顿 —
+Powered by Translate
 
-星期五(12月11日)，日本证实已在北海道部署远程导弹“25式高速滑翔弹”。中国和俄罗斯对此部署提出抗议。不过也有分析人士认为，此项部署是东北亚安全的里程碑事件，预计将对东北亚地区安全带来积极影响。
+![Image 2: Google Translate](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75)
+
+* 跳转到内容 * 跳转到导航 * 跳转到检索
+
+下一页
+
+关闭 上一页 下一页
+
+![Image 3: 请稍等](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75)
+
+![Image 4](https://www.voachinese.com/a/japan-deploys-long-range-missiles-near-russia--20261211/8234049.html)
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+* 主页 * 美国 * 中国 * 台湾 * 港澳 * 国际 最新国际新闻 印太 中东 欧洲 非洲 美洲 全球议题 * 分类新闻 经济·金融·贸易 人权·法律·宗教 科教·文娱·体健 军事 劳工 环境 * 美中关系 * 热点专题 白宫要闻 国会报道 美中关系 美中峰会 台海两岸关系 南中国海争端 乌克兰局势 关注西藏 关注新疆 美国之音专访 埃博拉疫情 重要讲话与声明 美国建国250周年 9/11事件25周年 * 视频 美国之音中文视频 VOA今日焦点 原声带 鹰与盾 矢板明夫印太时事三分钟 美国之音专访 美国建国250周年 Gen Z 看美国 * 中文广播
+
+关注我们
+
+检索
+
+![Image 5: site logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75)
+
+![Image 6: site logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75)
+
+直播
+
+![Image 7: site logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75)
+
+![Image 8: site logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75)
+
+日本在北海道部署远程导弹，分析人士：这是事关东北亚安全的里程碑事件
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+上一页 下一页
+
+VOA快讯
+
+中国时间 19:20 2026年12月12日 星期六
+
+* 吴心欣
+
+2026年12月12日 05:02
+
+![Image 9: 资料照片：日本自卫队队员在东京防卫省入口处执勤(2026年4月6日)](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4091ff75-a976-4003-c387-08df3efe370f_w1023_r1_s.jpg&q=75)
+
+资料照片：日本自卫队队员在东京防卫省入口处执勤(2026年4月6日)
+
+华盛顿 — 星期五(12月11日)，日本证实已在北海道部署远程导弹“25式高速滑翔弹”。中国和俄罗斯对此部署提出抗议。不过也有分析人士认为，此项部署是东北亚安全的里程碑事件，预计将对东北亚地区安全带来积极影响。
 
 日本防卫大臣小泉进次郎(Shinjiro Koizumi)星期五在内阁会议后的记者会上宣布，日本当天已在北海道的上富良野驻地部署了远程导弹“25式高速滑翔弹”。
 
@@ -98,7 +362,219 @@
 
 美国战争部在回复美国之音请求置评的电邮中，表示对日本部署远程导弹一事“无可置评”。
 
+* Facebook * X (Twitter) * Youtube * Instagram
+
+打印
+
+This item is part of
+
+* 印太 * 军事 * 每日要闻
+
+* #### 海格塞斯重申亚太防务战略：强化第一岛链拒止能力，以寻求“体面和平” * #### 日本驳斥中方“侵权挑衅”指控 称紧急出动战机应对中国军机 * #### 中国军方近期在东中国海空域开展“战备巡航”，日防卫省回应目前无法对此置评
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 订阅电邮新闻 * 美国之音应用程序简介
+
+* 卫星信息
+
+* 通过卫星收看VOA卫视 * 如何收听VOA短波广播
+
+* 其他信息
+
+* 关于美国之音 * 联系我们 * VOA+ * 美国之音宪章 * 条款及私隐政策 * 美国全球媒体总署 * 社论 * 美國之音粵語網 * VOA English * བོད་ཡིག * Media Relations * Accessibility * 自由亚洲网站
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+![Image 10](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Df12c435b-d2e3-4ad5-b964-d867bd077408%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D97a47b2a-be4e-4a7a-a307-8d90a2890ce9%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D1%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797069968801-504571994%26tw_session_start%3D1%26twpid%3Dtw.1797069968800.899778161260034393%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75)
+
+![Image 11](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D76f82fb4-2648-47fc-8a6b-a8de662568f3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D58b05ca8-9318-4138-8f46-1955a7ee9593%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Frubio-says-america-defined-by-individual-liberty-self-governance-as-he-accepts-patriot-of-year-award-20261211%252F8233899.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797069967689-316624697%26tw_session_start%3D1%26twpid%3Dtw.1797069967688.69492322955029807%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75)
+
+![Image 12](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75)
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
+
 > 原文出處：[日本在北海道部署远程导弹，分析人士：这是事关东北亚安全的里程碑事件](https://www.voachinese.com/a/japan-deploys-long-range-missiles-near-russia--20261211/8234049.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾
+
+
+---
+### 面对美国经济压力，伊朗宣布再次实施全国范围停摆
+
+*2026-12-11 19:48*
+
+Powered by Translate
+
+![Image 2: Google Translate](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75)
+
+* 跳转到内容 * 跳转到导航 * 跳转到检索
+
+下一页
+
+关闭 上一页 下一页
+
+![Image 3: 请稍等](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75)
+
+![Image 4](https://www.voachinese.com/a/iran-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211/8234007.html)
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+* 主页 * 美国 * 中国 * 台湾 * 港澳 * 国际 最新国际新闻 印太 中东 欧洲 非洲 美洲 全球议题 * 分类新闻 经济·金融·贸易 人权·法律·宗教 科教·文娱·体健 军事 劳工 环境 * 美中关系 * 热点专题 白宫要闻 国会报道 美中关系 美中峰会 台海两岸关系 南中国海争端 乌克兰局势 关注西藏 关注新疆 美国之音专访 埃博拉疫情 重要讲话与声明 美国建国250周年 9/11事件25周年 * 视频 美国之音中文视频 VOA今日焦点 原声带 鹰与盾 矢板明夫印太时事三分钟 美国之音专访 美国建国250周年 Gen Z 看美国 * 中文广播
+
+关注我们
+
+检索
+
+![Image 5: site logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75)
+
+![Image 6: site logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75)
+
+直播
+
+![Image 7: site logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75)
+
+![Image 8: site logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75)
+
+面对美国经济压力，伊朗宣布再次实施全国范围停摆
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+上一页 下一页
+
+VOA快讯
+
+中国时间 19:20 2026年12月12日 星期六
+
+* 美国之音
+
+2026年12月12日 03:48
+
+![Image 9: 资料照片：在伊朗霍尔木兹海峡沿岸港口城市阿巴斯港的一处传统集市上，一名鱼贩正与一位顾客交谈。(2026年12月8日)](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd24bbe3e-2b51-47c1-88f0-e64570fda321_w1023_r1_s.jpg&q=75)
+
+资料照片：在伊朗霍尔木兹海峡沿岸港口城市阿巴斯港的一处传统集市上，一名鱼贩正与一位顾客交谈。(2026年12月8日)
+
+面对美国持续的经济压力，伊朗宣布将于星期六(12月12日)再次关闭政府办公机构及公共设施，以管控燃料消耗和防止流感蔓延。这是伊朗本星期第二次宣布停摆。
+
+伊朗政府发言人法蒂玛·穆哈杰拉尼(Fatemeh Mohajerani)表示，当局计划将能源消耗量削减20%，以便“度过一年中的寒冷月份”。
+
+美国政府誓言要加强对伊朗的制裁和经济孤立，直至该政权重新开放霍尔木兹海峡，并就其核计划展开谈判。
+
+与此同时，美国众议院星期四通过了一项战争权力决议，这是试图遏制美国与伊朗之间冲突的最新举措。该决议现已提交至参议院，但具体表决日期尚未确定，各方意见不一。
+
+该决议在众议院以213票赞成、208票反对的结果获得通过，几位共和党议员也投下赞成票。决议要求总统将美军从与伊朗的敌对行动中撤出，除非得到国会授权。
+
+这是众议院第四次通过此类议案。即便在参议院也获通过，该议案仍可能面临唐纳德·特朗普(Donald Trump)总统的否决。
+
+1973年颁布的《战争权力决议》规定，若美军参与某项冲突的时间超过60天，总统必须寻求国会的批准，但总统也可要求将撤军期限延长30天。
+
+特朗普于5月1日告知国会，4月8日与伊朗达成的初步停火已使双方敌对状态“终止”。尽管美军与伊朗军队之间仍有摩擦和交火，但美国政府认为，这些事件尚未达到重启与伊朗之间大规模作战行动的临界点。
+
+特朗普星期三拒绝了从与伊朗的冲突中撤出美军的提议。与此同时，众议院民主党人提出，待他们明年初掌握多数席位后，将切断针对德黑兰的进攻行动的资金。
+
+“我们正处于赢得对伊朗战争的过程中，而民主党人却要求我们撤回军队、就此罢手，”特朗普在真相社交(Truth Social)平台上写道。
+
+投票支持该决议的众议院外交委员会首席民主党成员格雷戈里·米克斯(Gregory Meeks)表示，授权进行一场既无结束日期、又缺乏问责机制的战争是不可接受的。
+
+对2月28日开始的美军行动持批评态度的米克斯表示，如果美国的目标是阻止伊朗制造核武器，那么就必须达成一项协议，让核查人员重返伊朗的核设施。
+
+“让总统到这里来，陈述他的理由，并寻求授权，”他在投票前说道。“让我们结束这场战争。”
+
+众议院多数的共和党人投票反对该决议，理由是伊朗对美国构成了直接威胁。
+
+众议院外交委员会主席、共和党众议员布莱恩·马斯特(Brian Mast)表示，行政当局曾多次就美军行动向国会进行通报。
+
+“终局近在眼前--打击全球最大恐怖主义国家支持者伊朗所构成的迫在眉睫的威胁。这是阻止他们进攻我们，”他在辩论中说道。“伊朗过去是，现在依然是一个迫在眉睫的威胁。”
+
+马斯特表示，美军正在保护相关利益及商业航运免遭伊朗的攻击。他指责伊朗政权一直在武装德黑兰在该地区的代理人，并向美军基地及周边国家发射导弹。
+
+“行政部门的行动完全符合《战争权力法案》，”他说。
+
+即将离任的共和党众议员托马斯·马西(Thomas Massie)是该决议的共同提案人之一，他为决议获得通过感到高兴。
+
+“宣战权仅属于国会，”他在X平台的一则帖文中表示。
+
+该议案现已提交至参议院。参议院此前曾三次就类似议案进行投票，其中两次经表决未获通过，仅有一次获得通过。
+
+* Facebook * X (Twitter) * Youtube * Instagram
+
+打印
+
+This item is part of
+
+* 国会报道 * 中东 * 军事 * 每日要闻
+
+* #### 法国常驻联合国代表: 伊朗无权管控霍尔木兹海峡；法国支持在乌克兰实现公正和平 * #### 中央司令部：美国的海上封锁切断了伊朗350亿美元的石油收入 * #### 卢比奥告诉VOA：美国与伊朗人民“没有争端”，批评德黑兰的政策 * #### 面临压力，伊朗关闭政府办公机构一天以节约能源
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 订阅电邮新闻 * 美国之音应用程序简介
+
+* 卫星信息
+
+* 通过卫星收看VOA卫视 * 如何收听VOA短波广播
+
+* 其他信息
+
+* 关于美国之音 * 联系我们 * VOA+ * 美国之音宪章 * 条款及私隐政策 * 美国全球媒体总署 * 社论 * 美國之音粵語網 * VOA English * བོད་ཡིག * Media Relations * Accessibility * 自由亚洲网站
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+![Image 10](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Df12c435b-d2e3-4ad5-b964-d867bd077408%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D97a47b2a-be4e-4a7a-a307-8d90a2890ce9%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D1%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797069968801-504571994%26tw_session_start%3D1%26twpid%3Dtw.1797069968800.899778161260034393%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75)
+
+![Image 11](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75)
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
+
+![Image 12](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D76f82fb4-2648-47fc-8a6b-a8de662568f3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D58b05ca8-9318-4138-8f46-1955a7ee9593%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Frubio-says-america-defined-by-individual-liberty-self-governance-as-he-accepts-patriot-of-year-award-20261211%252F8233899.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797069967689-316624697%26tw_session_start%3D1%26twpid%3Dtw.1797069967688.69492322955029807%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75)
+
+> 原文出處：[面对美国经济压力，伊朗宣布再次实施全国范围停摆](https://www.voachinese.com/a/iran-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211/8234007.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾
 
 
 ---
@@ -238,7 +714,7 @@ LG
 
 ![Image 12](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Df12c435b-d2e3-4ad5-b964-d867bd077408%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D97a47b2a-be4e-4a7a-a307-8d90a2890ce9%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D1%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797069968801-504571994%26tw_session_start%3D1%26twpid%3Dtw.1797069968800.899778161260034393%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75)
 
-![Image 13](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Df12c435b-d2e3-4ad5-b964-d867bd077408%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D97a47b2a-be4e-4a7a-a307-8d90a2890ce9%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D1%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797069968801-504571994%26tw_session_start%3D1%26twpid%3Dtw.1797069968800.899778161260034393%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75)
+![Image 13](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D76f82fb4-2648-47fc-8a6b-a8de662568f3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D58b05ca8-9318-4138-8f46-1955a7ee9593%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Frubio-says-america-defined-by-individual-liberty-self-governance-as-he-accepts-patriot-of-year-award-20261211%252F8233899.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797069967689-316624697%26tw_session_start%3D1%26twpid%3Dtw.1797069967688.69492322955029807%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75)
 
 ![Image 14](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75)
 
@@ -382,9 +858,9 @@ MD
 
 LG
 
-![Image 10](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Df12c435b-d2e3-4ad5-b964-d867bd077408%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D97a47b2a-be4e-4a7a-a307-8d90a2890ce9%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D1%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797069968801-504571994%26tw_session_start%3D1%26twpid%3Dtw.1797069968800.899778161260034393%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75)
+![Image 10](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D76f82fb4-2648-47fc-8a6b-a8de662568f3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D58b05ca8-9318-4138-8f46-1955a7ee9593%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Frubio-says-america-defined-by-individual-liberty-self-governance-as-he-accepts-patriot-of-year-award-20261211%252F8233899.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797069967689-316624697%26tw_session_start%3D1%26twpid%3Dtw.1797069967688.69492322955029807%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75)
 
-![Image 11](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Df12c435b-d2e3-4ad5-b964-d867bd077408%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D97a47b2a-be4e-4a7a-a307-8d90a2890ce9%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fformer-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211%252F8233980.html%26tw_engaged_ms%3D1%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797069968801-504571994%26tw_session_start%3D1%26twpid%3Dtw.1797069968800.899778161260034393%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75)
+![Image 11](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D76f82fb4-2648-47fc-8a6b-a8de662568f3%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D58b05ca8-9318-4138-8f46-1955a7ee9593%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Frubio-says-america-defined-by-individual-liberty-self-governance-as-he-accepts-patriot-of-year-award-20261211%252F8233899.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797069967689-316624697%26tw_session_start%3D1%26twpid%3Dtw.1797069967688.69492322955029807%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75)
 
 ![Image 12](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75)
 

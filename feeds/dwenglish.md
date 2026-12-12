@@ -1,3 +1,13 @@
+### Germany news: Anti-AfD protests expected nationwide
+
+*2026-12-12 11:19*
+
+Mass protests are expected nationwide after a far-right premier was elected by a legislative majority in the eastern state of Saxony-Anhalt. The number of mpox infections in Germany is on the rise again. DW has more.
+
+> 原文出處：[Germany news: Anti-AfD protests expected nationwide](https://www.dw.com/en/germany-news-anti-afd-protests-expected-nationwide/live-80206830?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ### Several killed, hundreds hurt by blast at Serbian explosives factory
 
 *2026-12-12 10:11*
@@ -15,16 +25,6 @@ An explosion at a Serbian explosives factory killed several people, including a 
 Former Catalan leader Carles Puigdemont has returned to Spain nearly a decade after fleeing to Belgium to avoid prison for his role in the failed declaration of independence.
 
 > 原文出處：[Catalan separatist Puigdemont lands in Spain as power shifts in Madrid](https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-### Germany news: Anti-AfD protests expected nationwide
-
-*2026-12-12 08:34*
-
-Mass protests are expected nationwide after a far-right premier was elected by a legislative majority in the eastern state of Saxony-Anhalt. The number of mpox infections in Germany is on the rise again. DW has more.
-
-> 原文出處：[Germany news: Anti-AfD protests expected nationwide](https://www.dw.com/en/germany-news-anti-afd-protests-expected-nationwide/live-80206830?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

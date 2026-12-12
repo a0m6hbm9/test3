@@ -1,10 +1,10 @@
-### 'It's a catastrophe': Moment blast rips through Serbia explosives factory
+### Moment blast rips through Serbia explosives factory
 
 *2026-12-12 09:30*
 
 A number of people are dead and hundreds injured, local officials say.
 
-> 原文出處：['It's a catastrophe': Moment blast rips through Serbia explosives factory](https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Moment blast rips through Serbia explosives factory](https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -128,19 +128,9 @@ Putin and Zelensky held separate calls with Trump to discuss a planned prisoner 
 
 
 ---
-### The Papers: 'Slippery Burnham at 54 events' and 'Princesses return'
-
-*2026-12-12 05:51*
-
-Saturday's papers look at Andy Burnham and his connection to events with Man City, and the return of Princesses Beatrice and Euginie.
-
-> 原文出處：[The Papers: 'Slippery Burnham at 54 events' and 'Princesses return'](https://www.bbc.co.uk/news/articles/cqp86x7ddnddo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ### Ryanair and Jet2 hit by data breach on 575,000 passengers
 
-*2026-12-12 07:37*
+*2026-12-12 11:14*
 
 Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their "limited personal data" impacted
 
@@ -165,6 +155,16 @@ Coventry South MP Zarah Sultana says she was "subjected to smears and character 
 Sean Dilley was born with congenital blindness and lost his remaining vision in 2014.
 
 > 原文出處：[Blind BBC News correspondent has surgery to remove both eyes](https://www.bbc.co.uk/news/articles/c6n4kn94j17wo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+### Rare bats get £260,000 home renovation to protect species
+
+*2026-12-12 07:12*
+
+A stone building and an old cottage are being renovated to make them better homes for rare bats.
+
+> 原文出處：[Rare bats get £260,000 home renovation to protect species](https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
