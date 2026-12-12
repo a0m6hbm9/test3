@@ -1,6 +1,6 @@
 ### Moment blast rips through Serbia explosives factory
 
-*2026-12-12 09:30*
+*2026-12-12 11:33*
 
 A number of people are dead and hundreds injured, local officials say.
 
@@ -28,13 +28,13 @@ Anthony Joshua and Tyson Fury brought the curtain down on a golden era of Britis
 
 
 ---
-### Outdated 'no water' advice for surgery patients scrapped by NHS
+### Gaza doctors save baby delivered from mother killed in Israeli air strike
 
-*2026-12-12 00:11*
+*2026-12-12 11:25*
 
-Rather than stopping all fluid intake two hours before surgery, most patients will now be allowed to sip water right up to going under the knife, say new guidelines.
+The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.
 
-> 原文出處：[Outdated 'no water' advice for surgery patients scrapped by NHS](https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Gaza doctors save baby delivered from mother killed in Israeli air strike](https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -108,23 +108,13 @@ The singer claims his song was never properly licensed for use in the rapper's h
 
 
 ---
-### Tributes to world's oldest person after death at 117
+### Outdated 'no water' advice for surgery patients scrapped by NHS
 
-*2026-12-12 09:34*
+*2026-12-12 00:11*
 
-Ethel Caterham's family say she "will be missed by all who had the good fortune to be part of her life."
+Rather than stopping all fluid intake two hours before surgery, most patients will now be allowed to sip water right up to going under the knife, say new guidelines.
 
-> 原文出處：[Tributes to world's oldest person after death at 117](https://www.bbc.co.uk/news/articles/c623j5g7d0xro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-### Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires
-
-*2026-12-12 06:02*
-
-Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.
-
-> 原文出處：[Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires](https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Outdated 'no water' advice for surgery patients scrapped by NHS](https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -138,6 +128,26 @@ Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,
 
 
 ---
+### Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires
+
+*2026-12-12 06:02*
+
+Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.
+
+> 原文出處：[Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires](https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+### Tributes to world's oldest person after death at 117
+
+*2026-12-12 09:34*
+
+Ethel Caterham's family say she "will be missed by all who had the good fortune to be part of her life."
+
+> 原文出處：[Tributes to world's oldest person after death at 117](https://www.bbc.co.uk/news/articles/c623j5g7d0xro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ### MP Sultana quits Your Party she founded with Corbyn
 
 *2026-12-11 23:31*
@@ -145,16 +155,6 @@ Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,
 Coventry South MP Zarah Sultana says she was "subjected to smears and character assassination".
 
 > 原文出處：[MP Sultana quits Your Party she founded with Corbyn](https://www.bbc.co.uk/news/articles/cq2e8l7mvkelo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-### Blind BBC News correspondent has surgery to remove both eyes
-
-*2026-12-11 21:21*
-
-Sean Dilley was born with congenital blindness and lost his remaining vision in 2014.
-
-> 原文出處：[Blind BBC News correspondent has surgery to remove both eyes](https://www.bbc.co.uk/news/articles/c6n4kn94j17wo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -268,6 +268,16 @@ Australia face a battle to save the first Test against New Zealand after slippin
 
 
 ---
+### FIA rejects McLaren bid to overturn Norris penalty
+
+*2026-12-12 11:27*
+
+F1's governing body rejects McLaren's attempt to overturn a penalty for Lando Norris in Abu Dhabi that cost them third place in the constructors' championship.
+
+> 原文出處：[FIA rejects McLaren bid to overturn Norris penalty](https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ### Busy schedule exposes Liverpool squad - will they act in January?
 
 *2026-12-12 07:33*
@@ -275,16 +285,6 @@ Australia face a battle to save the first Test against New Zealand after slippin
 The past two weeks have highlighted the shallow nature of Liverpool's squad - and the weaknesses that must be addressed.
 
 > 原文出處：[Busy schedule exposes Liverpool squad - will they act in January?](https://www.bbc.co.uk/sport/football/articles/c3ewvqjdznvyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-### Rosenior, a Paris derby and the Ligue 1 title race
-
-*2026-12-11 16:57*
-
-Liam Rosenior takes his Paris FC side across the road to rivals PSG on Saturday with both sides having eyes on the Ligue 1 title.
-
-> 原文出處：[Rosenior, a Paris derby and the Ligue 1 title race](https://www.bbc.co.uk/sport/football/articles/c90k62lerp8ko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

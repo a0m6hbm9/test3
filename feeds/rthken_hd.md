@@ -1,3 +1,21 @@
+### Pricerite and AXA hit in latest data-breach attacks
+
+*2026-12-12 19:15*
+
+Pricerite and AXA hit in latest data-breach attacks
+
+2026-12-12 HKT 19:15
+
+![Two data breaches hit retailer Pricerite while a third hit insurer AXA. Photo montage: RTHK](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881283_1_20261212171547.jpg&q=75)
+
+Two data breaches hit retailer Pricerite while a third hit insurer AXA. Photo montage: RTHK
+
+A fresh wave of data-breach cases has hit Hong Kong, with the city’s largest home-furnishing and homeware retailer reporting two breaches and insurer AXA disclosing another. The Office of the Privacy Commissioner for Personal Data (PCPD) said it received a data-breach notification from retailer Pricerite Group on November 18. The company said it had discovered on November 9 a suspected hacking incident in which member-account data had been changed without authorisation. Preliminary information indicates the incident may affect nearly 1.4 million members. The names, email addresses and membership numbers of about 1,339,650 members may have been affected, while another 18 members may also have had their phone numbers and addresses exposed. Pricerite Group said it had suspended all application programming interface services and shut down the relevant platform as a remedial measure, and had notified all affected individuals. Meanwhile, the PCPD said it had also received a data-breach notification from Pricerite Group's subsidiary, Pricerite Home, on November 9. In that incident, the number of affected individuals has not yet been determined, but preliminary information indicates the compromised data may include names, phone numbers, addresses, shopping dates, details of goods purchased and purchase amounts. The privacy commissioner's office said it had commenced investigations into both incidents in accordance with established mechanisms. Separately, AXA said it discovered on December 8 an information-security incident involving non-customers directly using its system, which led to unauthorised access to personal data belonging to some customers in Hong Kong and Macao and related financial advisers. The company apologised to affected individuals and said the incident had not affected its customer services, with all services operating normally. AXA said it has taken measures to control the situation, suspended the operation of affected functions, strengthened system security and monitoring, and reported the incident to the relevant regulators. It is notifying affected individuals and providing the necessary assistance.
+
+> 原文出處：[Pricerite and AXA hit in latest data-breach attacks](https://news.rthk.hk/rthk/en/component/k2/1881283-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
 ### Man found dead in sports ground toilet days after jog
 
 *2026-12-12 17:48*
@@ -5,10 +23,6 @@
 Man found dead in sports ground toilet days after jog
 
 2026-12-12 HKT 17:48
-
-![The LCSD says staff at its venues are supposed to conduct regular inspections of facilities. File photo: RTHK](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881278_1_20261212155802.jpg&q=75)
-
-The LCSD says staff at its venues are supposed to conduct regular inspections of facilities. File photo: RTHK
 
 The Leisure and Cultural Services Department has launched an investigation after a 45-year-old man was found dead inside a toilet cubicle in Cheung Sha Wan. The man, surnamed Au Yeung, is believed to have gone running at Sham Shui Po Sports Ground on Tuesday night before he was found dead in the cubicle about three days later. Police said uniformed officers were carrying out duties at the venue when they found him at around 2.30pm on Friday. He was suspected to have fainted or collapsed inside the cubicle. He was certified dead at the scene, and the cause of death is pending an autopsy. Officers said the man’s belongings were found in the sports ground’s changing room earlier this week and sent to police as lost property. In response to enquiries, the LCSD said it was deeply saddened by the incident and offered its deepest condolences to the man’s family. The department said it has launched an in-depth internal investigation and will seriously handle any violations or negligence that it finds. It said there are guidelines in place requiring venue staff to conduct regular, scheduled inspections of facilities under their management and to report any abnormalities to superiors immediately for follow-up action. The LCSD added that it is highly concerned about the incident, has immediately reviewed and strengthened inspections at the venue, and is fully cooperating with the police investigation.
 
@@ -125,10 +139,6 @@ Secretary for Transport and Logistics Mable Chan described the upcoming bus fare
 Two die in 'targeted' gun attack at Milwaukee mosque
 
 2026-12-12 HKT 12:36
-
-![Police responders swarm the mosque in Milwaukee in the wake of the shooting attack. Photo: ABC affiliate WISN via Reuters](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881247_1_20261212095650.jpg&q=75)
-
-Police responders swarm the mosque in Milwaukee in the wake of the shooting attack. Photo: ABC affiliate WISN via Reuters
 
 A 19-year-old man armed with multiple weapons and wearing ballistic armour with a swastika on it shot and killed one person and injured a second outside of a Milwaukee mosque in a “targeted attack” on the Muslim community, police said. The suspect wounded one person and fatally shot another in a parking lot outside the Milwaukee Islamic Dawah Center on Friday before he was shot by an observer and died of his injuries, Milwaukee police chief Jeffrey Norman said. Authorities have identified the shooter as Kaiden Fitterer. The attack occurred during Friday afternoon prayers. Ahmed Quereshi, a board member of the Islamic Society of Milwaukee, said over 200 people typically attend the weekly gathering, which features a sermon, or khutbah, followed by a congregational prayer. A document created before the attack by a writer identifying himself as Fitterer contains a litany of race-based grievances over what the man says are demographic changes in the United States harming the “white race”/ Fitterer, who writes that he grew up in rural Wisconsin, said he planned the attack for months and had quietly quit his job, been stockpiling weapons and planned to livestream his attack. The suspect had multiple firearms, Norman said. Authorities said they were aware of a video posted to social media purporting to show the shooting. The video begins with the person inside a car putting on a body camera and then driving and parking on a street near the mosque. The person gets out of the vehicle carrying a rifle. The shooter fires several times at someone sitting outside the mosque and then quickly moves to the front of the mosque and fires more rounds at an another person, who tries to take cover behind a brick column. Shortly after, the shooter falls to the ground and groans. Until the stream ends, people can be heard frantically calling for passersby to call 911. Norman called the person who shot the suspect “heroic,” saying they protected others from harm. Quereshi said the Dawah Center is one of the oldest mosques in the county. About half of the congregants at the centre, located on the north side of Milwaukee, are African-American, he said. Wisconsin governor-elect David Crowley, who lives in Milwaukee where he currently serves as county executive, said in a statement that he was “keeping the victims, their families, and the entire community” in his prayers. He also thanked first responders for their “swift response.” Police were increasing patrols at mosques across the country in response to the shooting, including in San Diego, where two teenagers shot and killed three people at a mosque earlier this year. (AP)
 
@@ -2013,25 +2023,3 @@ US Treasury Secretary Scott Bessent said on Tuesday that Iran's economic collaps
 Edited by Cecil Wong
 
 > 原文出處：[Iran's economy is collapsing: Scott Bessent](https://news.rthk.hk/rthk/en/component/k2/1880797-20261209.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-### French govt forces partial budget through parliament
-
-*2026-12-09 07:26*
-
-France's government on Tuesday used a constitutional power to ram part of its budget for next year through parliame...
-
-French govt forces partial budget through parliament
-
-2026-12-09 HKT 07:26
-
-![Prime Minister Sébastien Lecornu is expected in the coming days to use the same constitutional powers to impose other parts of the social security budget. Photo: Reuters](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880809_1_20261209052523.jpg&q=75)
-
-Prime Minister Sébastien Lecornu is expected in the coming days to use the same constitutional powers to impose other parts of the social security budget. Photo: Reuters
-
-France's government on Tuesday used a constitutional power to ram part of its budget for next year through parliament, immediately exposing itself to no-confidence motions. The move is the first of several expected this week from Prime Minister Sébastien Lecornu to push the spending plan through a hung parliament without a vote by year-end, before next year's elections to replace President Emmanuel Macron. But far-right presidential frontrunner Marine Le Pen has suggested that her party – the largest in the lower house – might help the government survive, because it preferred "a bad budget that we can change as soon as we take office" over "no budget at all." Lecornu told parliament that he was "invoking the government's responsibility on the preliminary article of the first part of the 2027 Social Security Financing Bill." He is expected in the coming days to use the same power to impose other parts of the social security budget, as well as the state budget. The left-wing Socialists immediately announced they would file a no-confidence motion. The hard-left France Unbowed (LFI) party, whose leader, Jean-Luc Mélenchon, is projected by polls to be the likely runner-up behind Le Pen in the first round, also said it would be filing its own motion. But Le Pen's National Rally (RN) party has suggested it might not vote down the government on certain conditions, including that it abandon a plan to stop indexing some pensions to inflation. In an apparent concession to the RN, Lecornu, before he used the constitutional power, announced in parliament "the full indexation of retirement pensions" to inflation next year. RN lawmaker Thomas Ménagé said after the session that it appeared Lecornu had heard his party made "protecting pensioners a red line." But the far-right group would wait to see what the rest of the budget entailed before taking a final decision on whether to back the government, he added. The prime minister survived a move to topple his government last year, after forcing through the 2026 budget, by making concessions to gain the backing of the Socialists – a key swing group in parliament. The RN had put forward a motion to bring down his cabinet. International investors are increasingly concerned about French public debt, which stands at around 120 percent of GDP – one of the highest levels in the eurozone and well above the EU limit of 60 percent. The country has in recent months also faced nationwide protests denouncing the surging cost of living and demanding higher spending on education and other public services. Macron called a snap poll in 2024 in a bid to stem the advance of the far right. But the move backfired, leading the RN to become the largest single party in the lower chamber and him to lose his parliamentary majority. (AFP)
-
-Edited by Cecil Wong
-
-> 原文出處：[French govt forces partial budget through parliament](https://news.rthk.hk/rthk/en/component/k2/1880809-20261209.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾

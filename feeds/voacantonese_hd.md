@@ -60,6 +60,12 @@ Link has been copied to clipboard
 
 ![Image 7: site logo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75)
 
+G7外長聲明涉台措辭不再提 “一個中國” 中方批評干涉內政
+
+分享
+
+* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
+
 後退 前進
 
 突發新聞
@@ -68,13 +74,7 @@ Link has been copied to clipboard
 
 2025年3月15日
 
-G7外長聲明涉台措辭不再提 “一個中國” 中方批評干涉內政
-
-分享
-
-* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
-
-![Image 8: G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0ac2973a-4180-4a3f-bdb7-a87072a16380_w250_r1_s.jpg&q=75)
+![Image 8: G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0ac2973a-4180-4a3f-bdb7-a87072a16380_w1023_r1_s.jpg&q=75)
 
 G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)
 

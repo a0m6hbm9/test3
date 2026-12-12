@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-12T10:40:18+00:00</updated>
+  <updated>2026-12-12T11:35:35+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,18 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-12/liberals-win-sunbury-victoria-election/107493222</id>
+    <title>Liberal candidate wins Sunbury in Victorian election</title>
+    <updated>2026-12-12T11:35:35+00:00</updated>
+    <author>
+      <name>Casey Briggs</name>
+    </author>
+    <content type="html">&lt;p&gt;The Coalition now has a confirmed 72 seats in the 88 member Legislative Assembly, with 3 seats still in doubt.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.abc.net.au/news/2026-12-12/liberals-win-sunbury-victoria-election/107493222"&gt;ABC News English（澳洲廣播公司英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬澳洲廣播公司（ABC）及公眾&lt;br/&gt;ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。&lt;br/&gt;🏛️ 公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
+    <link href="https://www.abc.net.au/news/2026-12-12/liberals-win-sunbury-victoria-election/107493222"/>
+    <summary>The Coalition now has a confirmed 72 seats in the 88 member Legislative Assembly, with 3 seats still in doubt.</summary>
+    <published>2026-12-12T11:35:35+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-12/australia-new-zealand-first-test-day-four-quick-hits/107489902</id>
     <title>Quick hits: Injury added to insult for Rocc, Cummins notches unwanted first</title>
@@ -294,14 +306,5 @@
     <link href="https://www.abc.net.au/news/2026-12-12/memorial-bike-ride-raises-concerns-cyclist-safety-canberra/107492362"/>
     <summary>About 150 cyclists participate in a memorial ride around the Parliamentary Triangle on Saturday to honour Canberra man Eric Aichinger, who was killed while cycling.</summary>
     <published>2026-12-12T00:39:02+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-12/papua-forgotten-independence-war-on-australia-doorstep/107484492</id>
-    <title>The 'ticking time bomb' on Australia's doorstep</title>
-    <updated>2026-12-12T00:13:02+00:00</updated>
-    <content type="html">&lt;p&gt;Tensions have simmered for decades in the Indonesian territory of Papua, but a recent escalation in violence has left 60 dead and thousands displaced.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.abc.net.au/news/2026-12-12/papua-forgotten-independence-war-on-australia-doorstep/107484492"&gt;ABC News English（澳洲廣播公司英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬澳洲廣播公司（ABC）及公眾&lt;br/&gt;ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。&lt;br/&gt;🏛️ 公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
-    <link href="https://www.abc.net.au/news/2026-12-12/papua-forgotten-independence-war-on-australia-doorstep/107484492"/>
-    <summary>Tensions have simmered for decades in the Indonesian territory of Papua, but a recent escalation in violence has left 60 dead and thousands displaced.</summary>
-    <published>2026-12-12T00:13:02+00:00</published>
   </entry>
 </feed>

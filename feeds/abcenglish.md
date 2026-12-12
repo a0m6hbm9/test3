@@ -1,3 +1,13 @@
+### Liberal candidate wins Sunbury in Victorian election
+
+*2026-12-12 11:35｜Casey Briggs*
+
+The Coalition now has a confirmed 72 seats in the 88 member Legislative Assembly, with 3 seats still in doubt.
+
+> 原文出處：[Liberal candidate wins Sunbury in Victorian election](https://www.abc.net.au/news/2026-12-12/liberals-win-sunbury-victoria-election/107493222)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ### Quick hits: Injury added to insult for Rocc, Cummins notches unwanted first
 
 *2026-12-12 10:40｜Henry Hanson*
@@ -235,13 +245,3 @@ A cursory look at the Matildas' group for next year's Women's World Cup may be t
 About 150 cyclists participate in a memorial ride around the Parliamentary Triangle on Saturday to honour Canberra man Eric Aichinger, who was killed while cycling.
 
 > 原文出處：[Cyclists turn out to honour man killed in 'tragic' Canberra crash](https://www.abc.net.au/news/2026-12-12/memorial-bike-ride-raises-concerns-cyclist-safety-canberra/107492362)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-### The 'ticking time bomb' on Australia's doorstep
-
-*2026-12-12 00:13*
-
-Tensions have simmered for decades in the Indonesian territory of Papua, but a recent escalation in violence has left 60 dead and thousands displaced.
-
-> 原文出處：[The 'ticking time bomb' on Australia's doorstep](https://www.abc.net.au/news/2026-12-12/papua-forgotten-independence-war-on-australia-doorstep/107484492)｜授權：版權屬澳洲廣播公司（ABC）及公眾

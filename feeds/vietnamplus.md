@@ -82,11 +82,11 @@
 
 越南政府总理黎明兴12月11日下午前往首都河内嘉林机场，参观2026年越南国际防务展。
 
-![APEC 2027：越南贡献智慧与力量，促进亚太共同繁荣](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FqJNpX8zmUfo1R6S6HYqiM2aO7kUlpgKSxz_tqoZnuQoqHMykn-dC8N2s-xW68OyLX2atBX2B2Gcmt4UpDrpYGuYzduAs0U2wg0_14DcG7VIHDmGF2Z_oYmbXwEaecvYKQeJ2AXtlXJmG29AFarFa8A%2Fts-sxtt-15752-bieu-trung-nam-apec-2027-nobarmp4-snapshot-0001280.jpg.avif&q=75)
+![越南国际防务展射击模拟体验系统给公众带来全新感受](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD18yL2MtnR5PCJwqKBQVTxEm18KbRVSx5q9CQEinHkdT5d2iW_A2m-_NpcpEuzn8Sw%2Fviettel00000000.jpg.avif&q=75)
 
-APEC 2027：越南贡献智慧与力量，促进亚太共同繁荣
+越南国际防务展射击模拟体验系统给公众带来全新感受
 
-越南已正式接过2027年亚太经合组织（APEC）东道主接力棒，确定会议主题为“携手开创一个更具韧性、创新活力和共同繁荣的新时代”。在世界和地区经济形势复杂多变的背景下，承办这一盛会不仅为越南提升国际影响力、发挥更大作用提供了重要机遇，也有助于推动务实合作倡议落地，促进亚太地区互联互通、增强发展韧性，实现包容和共同繁荣。
+在2024年越南国际防务展上，越南自豪地展示了由本国工程师研发生产的高科技军事武器产品。河内市民和游客踊跃前往国际防务展，在越南军用电子电信公司展位通过已赢得国际市场的认可系统——模拟系统体验射击。这一体验活动给参与者带来全新感受。
 
 > 原文出處：[政府总理黎明兴参观2026年越南国际防务展](https://zh.vietnamplus.vn/article-post272486.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 

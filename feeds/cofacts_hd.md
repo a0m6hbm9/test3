@@ -1,3 +1,23 @@
+### https://www.facebook.com/share/v/1CeDrTsbap/
+
+*2026-12-12 11:34｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/1CeDrTsbap/
+
+> 原文出處：[https://www.facebook.com/share/v/1CeDrTsbap/](https://cofacts.tw/article/21iwdqvfr0jju)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+### https://www.facebook.com/share/r/1A4yzhKpSF/
+
+*2026-12-12 11:25｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/1A4yzhKpSF/
+
+> 原文出處：[https://www.facebook.com/share/r/1A4yzhKpSF/](https://cofacts.tw/article/17r3lerhnlmcb)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ### 枸杞是男人的必备品吗？
 
 *2026-12-12 11:18｜Cofacts 真的假的（社群查核資料）*
@@ -2567,45 +2587,3 @@ https://youtu.be/QGcvWJ4jmLI?si=B7vLIHo3BLy2w2U7
 https://www.facebook.com/share/r/1CjgciEShM/?mibextid=wwXIfr
 
 > 原文出處：[https://www.facebook.com/share/r/1CjgciEShM/?mibextid=wwXIfr](https://cofacts.tw/article/1fmf1dwgoirvm)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-### https://youtube.com/shorts/r0P24EPRGtg?si=ip-ZBOFNeA4XCH_Z
-
-*2026-12-11 00:40｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/r0P24EPRGtg?si=ip-ZBOFNeA4XCH_Z
-
-> 原文出處：[https://youtube.com/shorts/r0P24EPRGtg?si=ip-ZBOFNeA4XCH_Z](https://cofacts.tw/article/3111pz2aeefb3)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-### 美國政府直到目前都無法取得有力的証據來證明輝達走私晶片的罪行。為什麼國會和媒體的砲火還是這麼的猛烈？ 看了下面的解說就也許會讓你解些來龍去脈。
-
-*2026-12-11 00:34｜Cofacts 真的假的（社群查核資料）*
-
-美國政府直到目前都無法取得有力的証據來證明輝達走私晶片的罪行。為什麼國會和媒體的砲火還是這麼的猛烈？ 看了下面的解說就也許會讓你解些來龍去脈。
-
-​
-
-政府表面查走私，要理解這件事，得先看懂 AI 產業裡兩套對立的生意模式 - 開放式模型 vs 封閉式模型。
-
-​
-
-黃仁勳長期力挺開放模型。他的政策很簡單：把模型免費送出去，讓企業買NVIDIA 的硬體，直接在自己的機器上跑 AI。晶片買斷就是你的，不用付訂閱費，也不用按量計費。
-
-​
-
-但黃仁勳的這套企業策略，直接威脅到 像OpenAI 和 Anthropic 這類封閉大廠的利益。因為封閉大廠靠的是把最強模型鎖在自家雲端，大家每問一次問題，就收一次費用。如果哪天企業都能自己跑出夠強的開放模型，這門收租生意就會被大幅稀釋。
-
-​
-
-所以為了擋下這股趨勢，封閉大廠加上一群相信「AI 會毀滅人類」的末日派，就聯手把「晶片流向中國」炒成了輿論風暴。商業利益跟安全焦慮一拍即合，國安問題再扣上間諜罪就成了封殺黃仁勳最強的武器。
-
-聽證會上的煙霧彈很快會散去，但這件事攤在陽光下的，是 AI 產業最深的一道裂縫：未來的 AI 基礎設施，到底是由少數幾家封閉巨頭集中收租，還是透過 NVIDIA 的硬體加上開放模型，分散到全球企業自己手裡？
-
-​
-
-這兩種模式在商業上天生對立。當技術競爭進入深水區，把國安當成政策武器來打擊對手的戲碼，恐怕才正要開始。
-
-> 原文出處：[美國政府直到目前都無法取得有力的証據來證明輝達走私晶片的罪行。為什麼國會和媒體的砲火還是這麼的猛烈？ 看了下面的解說就也許會讓你解些來龍去脈。](https://cofacts.tw/article/119ai6vnrixvb)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

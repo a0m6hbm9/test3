@@ -1,3 +1,13 @@
+### Ethel Caterham, world's oldest person, dies at 117
+
+*2026-12-12 11:36*
+
+She lived through two world wars, traveled across continents and survived COVID-19 at 110. Ethel Caterham, the world's oldest person, has died at 117.
+
+> 原文出處：[Ethel Caterham, world's oldest person, dies at 117](https://www.dw.com/en/ethel-caterham-world-s-oldest-person-dies-at-117/a-80207786?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ### Germany news: Anti-AfD protests expected nationwide
 
 *2026-12-12 11:19*
@@ -8,13 +18,13 @@ Mass protests are expected nationwide after a far-right premier was elected by a
 
 
 ---
-### Several killed, hundreds hurt by blast at Serbian explosives factory
+### Several killed, over 1,000 hurt by blast at Serbian explosives factory
 
 *2026-12-12 10:11*
 
-An explosion at a Serbian explosives factory killed several people, including a firefighter, and injured hundreds more, authorities said. Residents were evacuated from the area as firefighters battled blazes.
+An explosion at a Serbian explosives factory killed several people and injured more than 1,000, authorities have said. Residents were evacuated from the area as firefighters battled the resulting fires.
 
-> 原文出處：[Several killed, hundreds hurt by blast at Serbian explosives factory](https://www.dw.com/en/several-killed-hundreds-hurt-by-blast-at-serbian-explosives-factory/a-80206839?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+> 原文出處：[Several killed, over 1,000 hurt by blast at Serbian explosives factory](https://www.dw.com/en/several-killed-over-1-000-hurt-by-blast-at-serbian-explosives-factory/a-80206839?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -985,13 +995,3 @@ Kabayel won his World Heavyweight Championship bout, following in the footsteps 
 Millions of baby boomers are retiring while fewer and fewer workers are replacing them. DW examines why Germany's pension system is under growing pressure and what can be done to fix it.
 
 > 原文出處：[Baby boomers hit retirement age, and Germany's pension system is running out of workers to fund it](https://www.dw.com/en/baby-boomers-hit-retirement-age-and-germany-s-pension-system-is-running-out-of-workers-to-fund-it/a-80096866?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-### Poland's amber industry faces fight for survival after EU sanctions cut off Russian supplies
-
-*2026-11-30 12:35*
-
-EU sanctions have cut Polish manufacturers off from Russian amber, forcing producers to find new supplies while proving the origin of a stone that carries few geological fingerprints.
-
-> 原文出處：[Poland's amber industry faces fight for survival after EU sanctions cut off Russian supplies](https://www.dw.com/en/poland-s-amber-industry-faces-fight-for-survival-after-eu-sanctions-cut-off-russian-supplies/a-80001352?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾

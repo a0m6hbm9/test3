@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2026-12-12T19:10:00+08:00</updated>
+  <updated>2026-12-12T19:28:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,9 +11,18 @@
   <icon>https://external-content.duckduckgo.com/ip3/news.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1881288-20261212.htm</id>
+    <title>【重溫】2026年12月12日新聞天地</title>
+    <updated>2026-12-12T19:28:00+08:00</updated>
+    <content type="html">&lt;p&gt;詳盡報道本地時事、大中華消息、國際局勢等新聞，緊貼最新熱話。&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://news.rthk.hk/rthk/ch/component/k2/1881288-20261212.htm"&gt;香港電台 RTHK 中文新聞&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬香港電台（RTHK）所有及公眾&lt;br/&gt;香港電台為香港特區政府全資資助的公共廣播機構；本轉載註明出處 RTHK 並附原文連結，僅作資訊傳遞。&lt;br/&gt;🏛️ 公帑資助聲明：香港電台（RTHK）由香港納稅人公帑全資資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1881288-20261212.htm"/>
+    <summary>詳盡報道本地時事、大中華消息、國際局勢等新聞，緊貼最新熱話。</summary>
+    <published>2026-12-12T19:28:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1881291-20261212.htm</id>
     <title>海關於機場偵破兩宗販毒案　2人被捕</title>
-    <updated>2026-12-12T19:10:00+08:00</updated>
+    <updated>2026-12-12T11:10:00+00:00</updated>
     <content type="html">&lt;html&gt;&lt;body&gt;&lt;p&gt;2026-12-12 HKT 19:10&lt;/p&gt;
 &lt;p&gt;&lt;img alt="海關共檢獲約16公斤懷疑大麻花及64支未完稅香煙，估計總市值約340萬元。（政府新聞處）" loading="lazy" src="https://wsrv.nl/?n=-1&amp;amp;we&amp;amp;w=800&amp;amp;output=webp&amp;amp;trim=1&amp;amp;url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881291_1_20261212191013.jpg&amp;amp;q=75"/&gt;&lt;/p&gt;
 &lt;p&gt;海關共檢獲約16公斤懷疑大麻花及64支未完稅香煙，估計總市值約340萬元。（政府新聞處）&lt;/p&gt;
@@ -26,7 +35,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1881290-20261212.htm</id>
     <title>以色列駐美大使據報告知新總理將辭去職務</title>
-    <updated>2026-12-12T18:56:00+08:00</updated>
+    <updated>2026-12-12T10:56:00+00:00</updated>
     <content type="html">&lt;html&gt;&lt;body&gt;&lt;p&gt;2026-12-12 HKT 18:56&lt;/p&gt;
 &lt;p&gt;&lt;img alt="報道指萊特（圖）是內塔尼亞胡的盟友。（法新社資料圖片）" loading="lazy" src="https://wsrv.nl/?n=-1&amp;amp;we&amp;amp;w=800&amp;amp;output=webp&amp;amp;trim=1&amp;amp;url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881290_1_20261212192128.jpg&amp;amp;q=75"/&gt;&lt;/p&gt;
 &lt;p&gt;報道指萊特（圖）是內塔尼亞胡的盟友。（法新社資料圖片）&lt;/p&gt;
@@ -39,7 +48,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1881289-20261212.htm</id>
     <title>美參院通過短期支出法案避免聯邦政府陷入局部停擺</title>
-    <updated>2026-12-12T18:50:00+08:00</updated>
+    <updated>2026-12-12T10:50:00+00:00</updated>
     <content type="html">&lt;html&gt;&lt;body&gt;&lt;p&gt;美參院通過短期支出法案避免聯邦政府陷入局部停擺&lt;/p&gt;
 &lt;p&gt;2026-12-12 HKT 18:50&lt;/p&gt;
 &lt;p&gt;&lt;img alt="法案先後獲眾議院及參議院通過。（法新社資料圖片）" loading="lazy" src="https://wsrv.nl/?n=-1&amp;amp;we&amp;amp;w=800&amp;amp;output=webp&amp;amp;trim=1&amp;amp;url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881289_1_20261212191743.jpg&amp;amp;q=75"/&gt;&lt;/p&gt;
@@ -587,13 +596,28 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1881238-20261212.htm</id>
     <title>普京同意俄烏戰場節日停火　澤連斯基支持稱將盡快敲定細節</title>
-    <updated>2026-12-12T10:57:26.111048+00:00</updated>
-    <content type="html">&lt;html&gt;&lt;body&gt;&lt;p&gt;普京同意俄烏戰場節日停火 澤連斯基支持稱將盡快敲定細節&lt;/p&gt;
+    <updated>2026-12-12T11:38:56.707454+00:00</updated>
+    <content type="html">
+
+
+
+
+
+
+
+
+
+
+
+&lt;p&gt;普京同意俄烏戰場節日停火 澤連斯基支持稱將盡快敲定細節&lt;/p&gt;
 &lt;p&gt;2026-12-12 HKT 06:19&lt;/p&gt;
-&lt;p&gt;&lt;img alt="札波羅熱一架巴士據報遭俄軍襲擊，執法人員在現場調查。（路透社）" loading="lazy" src="https://wsrv.nl/?n=-1&amp;amp;we&amp;amp;w=800&amp;amp;output=webp&amp;amp;trim=1&amp;amp;url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881238_1_20261212062415.jpg&amp;amp;q=75"/&gt;&lt;/p&gt;
-&lt;p&gt;札波羅熱一架巴士據報遭俄軍襲擊，執法人員在現場調查。（路透社）&lt;/p&gt;
+
+
 &lt;p&gt;美國總統特朗普同俄羅斯總統普京通電話。特朗普說，普京同意在本月31日至明年1月2日，以及1月6日至8日在俄烏戰場實施節日停火。他亦提出本月24日至26日停火的請求，目前雙方正在考慮。 烏克蘭總統澤連斯基與特朗普通電話後，在社交平台發文表示，烏克蘭支持假期停火建議，各方將盡快敲定細節，強調烏方希望一切順利，亦希望避免在停火結束後重返戰火。 較早時，俄羅斯向烏克蘭發動新一輪襲擊，南部城市扎波羅熱兩架巴士被擊中，至少25人死亡。另外，首都基輔市中心發生汽車爆炸，造成4人死亡，烏克蘭指控俄羅斯策動恐怖襲擊。 編輯︰張萬燕&lt;/p&gt;
-&lt;/body&gt;&lt;/html&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://news.rthk.hk/rthk/ch/component/k2/1881238-20261212.htm"&gt;香港電台 RTHK 中文新聞&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬香港電台（RTHK）所有及公眾&lt;br/&gt;香港電台為香港特區政府全資資助的公共廣播機構；本轉載註明出處 RTHK 並附原文連結，僅作資訊傳遞。&lt;br/&gt;🏛️ 公帑資助聲明：香港電台（RTHK）由香港納稅人公帑全資資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
+
+
+
+&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://news.rthk.hk/rthk/ch/component/k2/1881238-20261212.htm"&gt;香港電台 RTHK 中文新聞&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬香港電台（RTHK）所有及公眾&lt;br/&gt;香港電台為香港特區政府全資資助的公共廣播機構；本轉載註明出處 RTHK 並附原文連結，僅作資訊傳遞。&lt;br/&gt;🏛️ 公帑資助聲明：香港電台（RTHK）由香港納稅人公帑全資資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1881238-20261212.htm"/>
     <summary>美國總統特朗普同俄羅斯總統普京通電話。特朗普說，普京同意在本月31日至明年1月2日，以及1月6日至8日在俄烏戰場實施節日停火。他亦提出本月24日至26日停火的請求，目前雙方正在考慮。 烏克蘭總統澤連斯基與特朗普通電話後，在社交平台發文表示，...</summary>
     <published>2026-12-12T06:19:00+08:00</published>
@@ -1591,18 +1615,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1881159-20261211.htm"/>
     <summary>港鐵東涌西站月台層部分石屎支柱「未到頂」的事件，廉政公署拘捕總承建商14名員工，包括7名項目監督人員和7名前線地盤人員。 廉署調查發現，涉事人員用發泡膠及沙石等填補支柱和天花之間的罅隙、用英泥及沙漿塗抹表面，以及用虛假文件隱瞞施工缺陷，沒有...</summary>
     <published>2026-12-11T13:18:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1881157-20261211.htm</id>
-    <title>港股下午初段跌約200點</title>
-    <updated>2026-12-12T10:57:26.111048+00:00</updated>
-    <content type="html">&lt;html&gt;&lt;body&gt;&lt;p&gt;2026-12-11 HKT 13:13&lt;/p&gt;
-&lt;p&gt;&lt;img alt="恒生指數較早時報22227點，跌196點，跌幅0.88%。（港台圖片）" loading="lazy" src="https://wsrv.nl/?n=-1&amp;amp;we&amp;amp;w=800&amp;amp;output=webp&amp;amp;trim=1&amp;amp;url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881157_1_20261211130757.jpg&amp;amp;q=75"/&gt;&lt;/p&gt;
-&lt;p&gt;恒生指數較早時報22227點，跌196點，跌幅0.88%。（港台圖片）&lt;/p&gt;
-&lt;p&gt;港股下午跌幅收窄，恒生指數較早時報22227點，跌196點，跌幅0.88%。 科技指數報3539點，跌9點，跌幅0.26%。 編輯：李意琴&lt;/p&gt;
-&lt;/body&gt;&lt;/html&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://news.rthk.hk/rthk/ch/component/k2/1881157-20261211.htm"&gt;香港電台 RTHK 中文新聞&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬香港電台（RTHK）所有及公眾&lt;br/&gt;香港電台為香港特區政府全資資助的公共廣播機構；本轉載註明出處 RTHK 並附原文連結，僅作資訊傳遞。&lt;br/&gt;🏛️ 公帑資助聲明：香港電台（RTHK）由香港納稅人公帑全資資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1881157-20261211.htm"/>
-    <summary>港股下午跌幅收窄，恒生指數較早時報22227點，跌196點，跌幅0.88%。 科技指數報3539點，跌9點，跌幅0.26%。 編輯：李意琴</summary>
-    <published>2026-12-11T13:13:00+08:00</published>
   </entry>
 </feed>
