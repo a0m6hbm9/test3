@@ -174,26 +174,6 @@ Kehadiran Abang Johari bersama komuniti Cina pada acara berkenaan turut memberi 
 
 
 ---
-## Sarawak sasar hasilkan 5,000 tan metrik metanol sehari - TVS
-
-*2026-12-11 06:00*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-12-3.png&q=75)
-
-IGAN, 11 Dis: Sarawak menyasarkan pengeluaran 5,000 tan metrik metanol sehari bagi memenuhi permintaan industri perkapalan yang semakin menggunakan bahan itu sebagai bahan api alternatif.
-
-Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg, berkata permintaan daripada sektor berkenaan membuka peluang kepada Sarawak untuk menjadikan pengeluaran metanol sebagai sumber ekonomi baharu.
-
-“Pendapatan daripada jualan ini akan menambah hasil negeri melalui cukai jualan dan kita akan mengembalikannya kepada rakyat menerusi pelbagai projek pembangunan,” katanya ketika berucap pada majlis perasmian Jambatan Batang Igan di sini, hari ini.
-
-Abang Johari berkata, penggunaan metanol sebagai bahan api alternatif oleh industri perkapalan memberi Sarawak peluang membekalkan bahan itu kepada sektor berkenaan.
-
-Katanya, pada harga pasaran yang tinggi bagi setiap tan metrik, pengeluaran metanol pada skala yang besar, berpotensi memberi pulangan ekonomi kepada Sarawak.
-
-> 原文出處：[Sarawak sasar hasilkan 5,000 tan metrik metanol sehari - TVS](https://www.tvsarawak.my/2026/12/11/sarawak-sasar-hasilkan-5000-tan-metrik-metanol-sehari/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
 ## Abang Johari dedah rahsia Sarawak bina 22 jambatan - TVS
 
 *2026-12-11 06:18*
@@ -251,3 +231,23 @@ Beliau berkata, usaha menaik taraf kemudahan jalan itu merupakan antara komitmen
 Katanya, komitmen berkenaan selaras dengan aspirasi kerajaan negeri untuk memastikan pembangunan dan kesejahteraan dapat dinikmati semua lapisan masyarakat. – TVS
 
 > 原文出處：[Kerajaan Sarawak sedia ambil alih bekas jalan balak di Limbang, Lawas - TVS](https://www.tvsarawak.my/2026/12/11/kerajaan-sarawak-sedia-ambil-alih-bekas-jalan-balak-di-limbang-lawas/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## Sarawak sasar hasilkan 5,000 tan metrik metanol sehari - TVS
+
+*2026-12-11 06:00*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-12-3.png&q=75)
+
+IGAN, 11 Dis: Sarawak menyasarkan pengeluaran 5,000 tan metrik metanol sehari bagi memenuhi permintaan industri perkapalan yang semakin menggunakan bahan itu sebagai bahan api alternatif.
+
+Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg, berkata permintaan daripada sektor berkenaan membuka peluang kepada Sarawak untuk menjadikan pengeluaran metanol sebagai sumber ekonomi baharu.
+
+“Pendapatan daripada jualan ini akan menambah hasil negeri melalui cukai jualan dan kita akan mengembalikannya kepada rakyat menerusi pelbagai projek pembangunan,” katanya ketika berucap pada majlis perasmian Jambatan Batang Igan di sini, hari ini.
+
+Abang Johari berkata, penggunaan metanol sebagai bahan api alternatif oleh industri perkapalan memberi Sarawak peluang membekalkan bahan itu kepada sektor berkenaan.
+
+Katanya, pada harga pasaran yang tinggi bagi setiap tan metrik, pengeluaran metanol pada skala yang besar, berpotensi memberi pulangan ekonomi kepada Sarawak.
+
+> 原文出處：[Sarawak sasar hasilkan 5,000 tan metrik metanol sehari - TVS](https://www.tvsarawak.my/2026/12/11/sarawak-sasar-hasilkan-5000-tan-metrik-metanol-sehari/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾

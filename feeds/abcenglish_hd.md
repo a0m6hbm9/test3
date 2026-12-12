@@ -1,20 +1,50 @@
-## Canberra doctors speak out as report finds allegations 'unsubstantiated'
+## NSW MP told to find a way forward for respite centre without business case
+
+*2026-12-12 02:57｜Niki Burnside and James Vyver*
+
+Construction is now complete on a respite centre in Queanbeyan for people aged 18 to 60 with terminal or chronic illness, but it is unable to open.
+
+> 原文出處：[NSW MP told to find a way forward for respite centre without business case](https://www.abc.net.au/news/2026-12-12/queanbeyan-respite-centre-completed-but-unable-to-operate/107491650)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Queen Mary's details exposed in global passport data breach
+
+*2026-12-12 02:56*
+
+Not even royals are safe from hackers, with Australian-born Queen Mary among dozens of high-profile figures caught up in a potential global data breach.
+
+> 原文出處：[Queen Mary's details exposed in global passport data breach](https://www.abc.net.au/news/2026-12-12/queen-mary-world-figures-caught-passport-visa-data-breach/107492374)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Blak Powerhouse to kick off new Sydney museum's 2027 line-up
+
+*2026-12-12 02:55｜Nandini Dhir*
+
+An event on January 26 showcasing First nations artists will for the first time take place at Powerhouse Parramatta next year.
+
+> 原文出處：[Blak Powerhouse to kick off new Sydney museum's 2027 line-up](https://www.abc.net.au/news/2026-12-12/blak-powerhouse-heads-powerhouse-parramatta-2027-line-up/107489916)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Cardiologists speak out about false allegations made by 'old guard'
 
 *2026-12-12 02:22｜Jade Toomey*
 
 Cardiologists at the centre of a years-long campaign at Canberra Hospital have spoken publicly for the first time about the impact of unsubstantiated allegations against them.
 
-> 原文出處：[Canberra doctors speak out as report finds allegations 'unsubstantiated'](https://www.abc.net.au/news/2026-12-12/cardiologists-speak-following-report-into-allegations/107491678)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Cardiologists speak out about false allegations made by 'old guard'](https://www.abc.net.au/news/2026-12-12/cardiologists-speak-following-report-into-allegations/107491678)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
-## Live: Aussies desperate for wickets as Black Caps build lead on day four
+## Live: More dropped catches plague weary Aussies as Black Caps build lead
 
 *2026-12-12 01:53｜Chris De Silva, Henry Hanson, and Dean Bilton*
 
 Australia's weary attack will be hoping to bring about a swift end to New Zealand's first innings, with the Perth Test on a knife's edge at the start of day four. Follow live.
 
-> 原文出處：[Live: Aussies desperate for wickets as Black Caps build lead on day four](https://www.abc.net.au/news/2026-12-12/live-updates-australia-vs-new-zealand-perth-test-day-four/107492508)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Live: More dropped catches plague weary Aussies as Black Caps build lead](https://www.abc.net.au/news/2026-12-12/live-updates-australia-vs-new-zealand-perth-test-day-four/107492508)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -78,13 +108,13 @@ The Augusta Margaret River Shire may wind back lower speed limits on several roa
 
 
 ---
-## Live: Welsh crowd jeers as Anthony Joshua-Tyson Fury fight doesn't live up to hype
+## Live: Anthony Joshua defeats Tyson Fury by majority decision
 
 *2026-12-11 22:56｜Jon Healy*
 
-Anthony Joshua and Tyson Fury are finally in the ring together after years circling each other in the heavyweight boxing division. Follow live.
+Anthony Joshua beats Tyson Fury in their much-anticipated heavyweight bout in Cardiff. Follow live.
 
-> 原文出處：[Live: Welsh crowd jeers as Anthony Joshua-Tyson Fury fight doesn't live up to hype](https://www.abc.net.au/news/2026-12-12/anthony-joshua-tyson-fury-boxing-fight-live-blog/107491448)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Live: Anthony Joshua defeats Tyson Fury by majority decision](https://www.abc.net.au/news/2026-12-12/anthony-joshua-tyson-fury-boxing-fight-live-blog/107491448)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -215,33 +245,3 @@ A popular Beechworth tourism site plans to expand, but some locals are frustrate
 Australia faces the ultimate test first up after drawing Spain in Group C of the 2027 Women's World Cup.
 
 > 原文出處：[Matildas to face champions Spain in tough World Cup opener](https://www.abc.net.au/news/2026-12-12/womens-world-cup-2027-australia-matildas-draw-spain/107492214)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## How Cooper Woods calms the chaos of a 'dream' year following Olympic gold
-
-*2026-12-11 19:58｜Simon Smale*
-
-In the 10 months since winning Australia's first gold medal of the 2026 Milano-Cortina Winter Olympic Games, Cooper Woods has walked through many doors opened on account of his success. But staying focused on the snow remains his goal.
-
-> 原文出處：[How Cooper Woods calms the chaos of a 'dream' year following Olympic gold](https://www.abc.net.au/news/2026-12-12/cooper-woods-returns-to-world-cup-a-year-after-olympic-gold/107223732)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Regulator suspends learning centre for 'unacceptable risks' to children
-
-*2026-12-11 19:29｜Grace Crivellaro*
-
-The NSW independent regulator has shut down a Wollongong early learning centre for three months, citing "serious concerns" about children's safety.
-
-> 原文出處：[Regulator suspends learning centre for 'unacceptable risks' to children](https://www.abc.net.au/news/2026-12-12/little-scholars-academy-child-safety-risk-suspension/107483838)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## This world-class Aussie long-distance runner is also a golf content creator
-
-*2026-12-11 19:21｜Luke Pentony*
-
-Lauren Ryan adds another national title to her tally at the Zatopek:10 meet, just a week after rubbing shoulders with some of the world's best golfers at the Australian Open.
-
-> 原文出處：[This world-class Aussie long-distance runner is also a golf content creator](https://www.abc.net.au/news/2026-12-12/athletics-zatopek-10-lauren-ryan-seth-o-donnell-melbourne/107491664)｜授權：版權屬澳洲廣播公司（ABC）及公眾

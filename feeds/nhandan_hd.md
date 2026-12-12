@@ -310,11 +310,15 @@ CPTPP—欧盟贸易与投资对话会在《全面与进步跨太平洋伙伴关
 
 *2026-12-10 23:58*
 
+2026年前10个月，美国继续成为越南农林水产品的第二大出口市场。今年最后几个月，美国农产品进口需求预计将大幅增长，为越南多个农产品出口行业实现出口量和出口额双增长创造机遇。
+
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGKOeryBre0tmLKYfbyVeCN9xbxxLUs9Gb2o12fLzLOXqQpNUTXwnc3_YHeYBVO3ek%2F0af33cb65a2ada74833b.jpg.webp&q=75)
 
-2026年12月10日星期四 23:58
+2026年11月29日星期日 10:53
 
-2026年前10个月，美国继续成为越南农林水产品的第二大出口市场。今年最后几个月，美国农产品进口需求预计将大幅增长，为越南多个农产品出口行业实现出口量和出口额双增长创造机遇。
+越中（谅山2026）国际贸易与旅游博览会开幕
+
+11月28日晚，越南谅山省人民委员会举行越中（谅山2026）国际贸易与旅游博览会开幕式。该活动每两年在越南谅山省与中国广西凭祥市之间轮流举办一次。
 
 > 原文出處：[巩固越南农产品在美国市场的地位](https://cn.nhandan.vn/article-post164124.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -372,17 +376,21 @@ CPTPP—欧盟贸易与投资对话会在《全面与进步跨太平洋伙伴关
 
 
 ---
-## 越共中央总书记、国家主席苏林出席2026年越南国际防务展开幕式【组图】
+## 越共中央总书记、国家主席苏林在2026年越南国际防务展开幕式上的讲话（全文）
 
-*2026-12-10 15:15*
+*2026-12-10 18:58*
 
-值此全国抗战80周年、越南人民军建军82周年暨全民国防日37周年之际，12月10日上午，越南国防部在河内隆重举行主题为“和平—友谊—合作共发展”的2026年第三届越南国际防务展开幕式。
+值此全国抗战日80周年、越南人民军建军82周年暨全民国防日37周年之际，12月10日上午，越南国防部在河内隆重举行以“和平—友谊—合作共发展”为主题的2026年第三届越南国际防务展开幕式。
 
-![苏林总书记、国家主席会见阿尔及利亚国防部长级代表兼人民军总参谋长赛义德·谢赫里亚大将。（登科 摄）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FaqHIMMoaesRILnx16PKUzHPkdQmRMDKnvUYQc-7NdDgjVZSfmDMoz2o5lNsPgbNuFBvnpS0fnWliCMJqjqD1tg%2F2612-11-tbt01.png.avif&q=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7g7DEnInSo5w_uEBNhRVcOF%2F13121.jpg.webp&q=75)
 
-越共中央总书记、国家主席苏林会见阿尔及利亚国防部长级代表兼人民军总参谋长赛义德·谢赫里亚【组图】
+2026年12月11日星期五 22:56
 
-> 原文出處：[越共中央总书记、国家主席苏林出席2026年越南国际防务展开幕式【组图】](https://cn.nhandan.vn/article-post164105.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+越南积极发挥海外侨胞资源优势 助力提升国家综合实力
+
+第五届全球海外越南人会议围绕科技创新、经济贸易、文化传承和社群建设等领域提出150多项意见、倡议和建议，进一步明确海外侨胞参与国家发展的方向。
+
+> 原文出處：[越共中央总书记、国家主席苏林在2026年越南国际防务展开幕式上的讲话（全文）](https://cn.nhandan.vn/article-post164110.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
 
 ---
@@ -570,11 +578,9 @@ CPTPP—欧盟贸易与投资对话会在《全面与进步跨太平洋伙伴关
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHSvO_L60TO1pjZOhXSDT3GMS_j-2Xks6SYirqQK0nSxfLWAYeOzhVx1UAYSnuaCFy1glJu3Cz4vGCg1oKOvzdEac0y2GzEfWRcERKZBcDGfVJsTfiotbdk4RdMbL4ymIb2bw0RC25o3IbdCzjsWHna%2Fvnanet-khanh-hoa-phat-trien-kinh-te-tu-nhan-dong-luc-moi-cua-kinh-te-dia-phuong-8166967jpg.jpg.webp&q=75)
 
-2026年12月11日星期五 18:26
+2026年11月29日星期日 16:24
 
-将越南三地美食与OCOP产品推向国际友人
-
-在河内嘉林机场举行的2026年越南国际防务展框架内，组委会专门设立了与“一乡一品”（OCOP）产品相结合的越南北中南三地美食推介与体验空间，打造出独具特色的文化经济亮点，助力越南农产品直接触达各国代表团及国际企业。
+年末时节，在宁平省各地桃花种植区，各桃花种植户正忙碌护花，采取各项技术措施，确保桃树长势良好，在2027年丁未春节期间如期开花。凭借丰富的种植经验和积极主动的精神，广大种植户期待迎来一个丰收年，满足市场需求，增加收入。
 
 > 原文出處：[第68号决议为经济增长释放新空间](https://cn.nhandan.vn/article-post153277.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -588,11 +594,9 @@ CPTPP—欧盟贸易与投资对话会在《全面与进步跨太平洋伙伴关
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjU2S_t6OMOdMqnlofMmLvmZRkWG6mec37sRJ5zoWVM14cBW8wBE-_UIMHQNksFfZlMTcYhkWofmdHgLzN9TZtTl5ULFA0ElJwEL1KX0VZ6-Qu1ZChLCByNXtlotzlvZgyV950VHVGk03SzfQsixzcIWap_TVbv-66LFiFj0N90BCf6gkNFrwMQ2nFOuM-Bz7o%2Fviet-nam-len-tieng-ve-hoat-dong-cua-tau-de-ruyter-tai-khu-vuc-quan-dao-hoang-sa-20260604162750-17805675523391846284714.jpg.webp&q=75)
 
-2026年12月01日星期二 14:54
+2026年12月11日星期五 12:05
 
-社论：推动越南与白俄罗斯关系务实且高效发展
-
-应越共中央总书记、国家主席苏林的邀请，白俄罗斯共和国总统亚历山大·卢卡申科于2026年12月1日至3日对越南进行正式访问。
+得益于两国历代领导人和人民的精心培育，越美关系已成为超越分歧、促进和平与面向未来合作的典范，是两大洲国家跨越遥远地理距离实现紧密联结的生动写照。越美全面战略伙伴关系的蓬勃发展正为两国人民带来切实利益，并为世界和平与稳定作出积极贡献。
 
 > 原文出處：[越南外交部例行记者会：越南始终尊重各国在东海上的航海与航空自由](https://cn.nhandan.vn/article-post154496.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -606,9 +610,11 @@ CPTPP—欧盟贸易与投资对话会在《全面与进步跨太平洋伙伴关
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhHLx67_oaYaJHxTg5e1zB2HkO3i02eaoDnB-9VyY4dbg%2Flaichau.jpg.webp&q=75)
 
-2026年12月11日星期五 22:54
+2026年12月04日星期五 10:34
 
-在全球国际旅游业预计增长1%至2%的背景下，越南旅游业仍保持积极增长势头，2026年前11月接待国际游客达2160万人次。在此基础上，越南旅游业力争2027年实现新突破，着力提升旅游产品质量、行业竞争力和国际地位。
+2026年会安国际灯笼节开幕 8个国家12个代表团参加
+
+12月3日晚，岘港市人民委员会在会安古镇淮河广场举行2026年会安国际灯笼节——遗产色彩活动开幕式。该活动吸引了驻岘港市外国外交机构领导代表出席，来自8个国家的12个代表团近100名代表、工艺师、艺术家和创意人士，以及5000多名当地居民和游客参与。
 
 > 原文出處：[莱州省力争到2030年无特困乡村](https://cn.nhandan.vn/article-post153174.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -640,11 +646,11 @@ CPTPP—欧盟贸易与投资对话会在《全面与进步跨太平洋伙伴关
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtaoUNIPx5TnSG1C5-m9ok4_-MHfEMfeTWunV1t9K85N-e%2F1080.jpg.avif&q=75)
 
-2026年05月13日星期三 10:56
+2026年06月01日星期一 22:21
 
-富国岛被誉为东南亚发展最快的海岛旅游目的地【视频】
+大群海豚现身广宁省盖旃岛近岸海域【视频】
 
-富国岛被誉为东南亚发展最快的热门旅游目的地。据泰国《Khaosod》报报道，得益于热带自然景观与现代旅游基础设施的结合，这座越南的"玉岛"正成为区域内引人注目的旅行地。
+6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
 
 > 原文出處：[越南跻身基建明显改善国家行列【视频】](https://cn.nhandan.vn/article-post162957.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -808,11 +814,11 @@ CPTPP—欧盟贸易与投资对话会在《全面与进步跨太平洋伙伴关
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjZiafbw7_1qniBMeK3ik64gfpRi3gjFer4BZXh4ZS3AQ%2F2-12-anh-fifa.jpg.webp&q=75)
 
-2026年12月11日星期五 23:44
+2026年12月10日星期四 18:48
 
-越南国会与俄罗斯国家杜马合作委员会第五次会议在莫斯科举行
+越南国会主席陈青敏在哈萨克斯坦会见部分典范企业领导
 
-当地时间12月11日上午，越南国会主席陈青敏同俄罗斯联邦国家杜马主席维亚切斯拉夫·沃洛金在莫斯科共同主持越南国会与俄罗斯国家杜马合作委员会第五次会议。
+当地时间12月10日上午，在对哈萨克斯坦共和国进行正式访问期间，越南国会主席陈青敏在首都阿斯塔纳会见了若干代表性企业领导及合作伙伴。
 
 > 原文出處：[国际足联主席承诺全面支持越南足球发展](https://cn.nhandan.vn/article-post163716.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 

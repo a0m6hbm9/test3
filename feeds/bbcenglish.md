@@ -1,6 +1,6 @@
 ## Burnham releases list of 54 events showing dealings with Manchester City
 
-*2026-12-11 21:30*
+*2026-12-12 03:07*
 
 The prime minister has insisted details of his dealings with the club will show he "acted in the right way".
 
@@ -268,6 +268,16 @@ Happy homemaker or modern-day submission? Poppy Jay steps inside the world of tr
 
 
 ---
+## Joshua outpoints Fury as anticlimactic showdown ends in jeers
+
+*2026-12-12 03:17*
+
+Anthony Joshua outpoints a subdued Tyson Fury to become a three-time heavyweight world champion on an anticlimactic night in Cardiff.
+
+> 原文出處：[Joshua outpoints Fury as anticlimactic showdown ends in jeers](https://www.bbc.co.uk/sport/boxing/articles/cry86e9jv18wo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Littler sweeps past Kist to start Worlds title defence
 
 *2026-12-11 22:52*
@@ -295,16 +305,6 @@ Liam Rosenior takes his Paris FC side across the road to rivals PSG on Saturday 
 All you need to know about the WBA 'super' heavyweight world-title fight between Tyson Fury and Anthony Joshua in Cardiff.
 
 > 原文出處：[What time are the ringwalks? All you need to know about Fury v Joshua](https://www.bbc.co.uk/sport/boxing/articles/c83vg55exrgxo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## When the world stopped for Cardiff's first Battle of Britain
-
-*2026-12-11 08:47*
-
-Before Tyson Fury v Anthony Joshua, Cardiff was the stage for the remarkable story of Frank Bruno and Lennox Lewis' 1993 world title fight.
-
-> 原文出處：[When the world stopped for Cardiff's first Battle of Britain](https://www.bbc.co.uk/sport/boxing/articles/ckn9041w0q0wo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
