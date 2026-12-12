@@ -198,50 +198,52 @@ Beliau berkata, keupayaan menjana pendapatan sendiri juga membolehkan Sarawak me
 
 
 ---
-## Latar kejuruteraan iringi perjalanan politik Malcolm Mussen - TVS
+## Ribuan masyarakat Cina hadiri ceramah penutup kempen Abang Johari malam ini - TVS
 
-*2026-12-11 03:16*
+*2026-12-11 14:50*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-6-2.png&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-11T225012.304.jpg&q=75)
 
-PENGALAMAN dalam bidang kejuruteraan menjadi antara latar belakang yang membentuk perjalanan politik Datuk Dr Malcolm Mussen Lamoh, khususnya dalam membawa agenda pembangunan di kawasan Dewan Undangan Negeri (DUN) N.34 Batang Ai.
+KUCHING, 11 Dis: Pengerusi Gabungan Parti Sarawak (GPS), Datuk Patinggi Tan Sri Abang Johari Tun Openg mengakhiri kempen GPS bagi Pilihan Raya Umum (PRU) Dewan Undangan Negeri (DUN) Sarawak Ke-13 menerusi Ceramah Mega bersama komponen GPS, Parti Rakyat Bersatu Sarawak (SUPP) yang menghimpunkan ribuan komuniti Cina di Saradise, malam ini.
 
-Sebelum menceburi bidang politik, Malcolm pernah berkhidmat sebagai jurutera di Jabatan Pertanian Sarawak (DOA), pengalaman yang mendahului penglibatannya sebagai wakil rakyat.
+Kehadiran masyarakat berbilang latar belakang pada ceramah berkenaan turut menjadi platform untuk Abang Johari menyampaikan mesej perpaduan serta menegaskan komitmen kerajaan negeri dalam memastikan kepentingan semua kaum terus diberi perhatian.
 
-Beliau mula dipilih sebagai Ahli Dewan Undangan Negeri (ADUN) Batang Ai menerusi Pilihan Raya Kecil pada 2009 sebelum mempertahankan kerusi itu dalam pilihan raya negeri pada 2011, 2016 dan 2021.
+Dalam ucapannya, beliau menekankan bahawa kepelbagaian kaum merupakan kekuatan Sarawak yang perlu terus dipelihara.
 
-Pada peringkat politik negeri, beliau merupakan Setiausaha Agung Parti Rakyat Sarawak (PRS), komponen Gabungan Parti Sarawak (GPS), dan pernah memegang jawatan Menteri Muda Pertanian Sarawak, Timbalan Menteri Pembangunan Usahawan, Industri dan Terminal sebelum dilantik sebagai Timbalan Menteri Perdagangan Antarabangsa, Industri dan Pelaburan Sarawak pada 2022.
+Beliau turut menyentuh komitmen kerajaan negeri terhadap pembangunan pendidikan Cina menerusi bantuan berjumlah RM30 juta, merangkumi RM10 juta untuk sekolah rendah dan tambahan RM20 juta.
 
-Pengalaman dalam bidang kejuruteraan dan pentadbiran kerajaan menjadi sebahagian daripada latar belakang beliau ketika membawa isu pembangunan, khususnya berkaitan keperluan infrastruktur di kawasan pedalaman Batang Ai.
+Menurut Abang Johari, kepelbagaian masyarakat di Sarawak turut menuntut pendekatan yang inklusif dalam mengiktiraf latar belakang serta keperluan setiap komuniti.
 
-Sepanjang tempoh perkhidmatannya, pembangunan jalan raya, bekalan air bersih, kemudahan rumah panjang serta pendidikan antara bidang yang diberikan perhatian.
+Beliau turut menyentuh pengiktirafan Sarawak terhadap Sijil Peperiksaan Bersepadu (UEC), sebagai antara aspek yang mencerminkan pendekatan negeri dalam menghargai kepelbagaian sistem pendidikan.
 
-Antara rekod pembangunan yang diketengahkan ialah pelaksanaan 442 projek Program Transformasi Luar Bandar (RTP) bernilai kira-kira RM50 juta bagi tempoh 2016 hingga 2026.
+“Sarawak sahaja yang mengiktirafnya. Jika kamu lulus UEC, kamu boleh melanjutkan pengajian di Universiti Sarawak secara percuma,” kata Abang Johari.
 
-Daripada jumlah itu, sebanyak 176 projek dilaksanakan antara 2016 hingga 2020, manakala 266 lagi direalisasikan dalam tempoh 2021 hingga 2026, merangkumi pembangunan infrastruktur jalan raya dan pembaikan rumah panjang.
+Ceramah Mega bersama SUPP di Saradise itu merupakan antara acara utama GPS pada malam terakhir kempen PRU DUN Sarawak Ke-13, sebelum pengundi keluar menunaikan tanggungjawab pada hari pengundian.
 
-Dalam bidang pendidikan pula, kira-kira RM2.7 juta disalurkan kepada 777 penerima sejak 2018 bagi membantu pelajar dan keluarga mereka menampung keperluan pendidikan.
+Kehadiran Abang Johari bersama komuniti Cina pada acara berkenaan turut memberi ruang kepada beliau menyampaikan mesej mengenai perpaduan, pendidikan dan hala tuju pembangunan Sarawak. -TVS
 
-Bagaimanapun, cabaran pembangunan di Batang Ai masih tertumpu kepada usaha memperluas jaringan perhubungan dan memastikan kemudahan asas dapat dinikmati penduduk di kawasan pedalaman.
+> 原文出處：[Ribuan masyarakat Cina hadiri ceramah penutup kempen Abang Johari malam ini - TVS](https://www.tvsarawak.my/2026/12/11/ribuan-masyarakat-cina-hadiri-ceramah-penutup-kempen-abang-johari-malam-ini/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
-Antara projek utama yang sedang dilaksanakan ialah empat projek pembangunan jalan raya di kawasan DUN N.34 Batang Ai dengan nilai keseluruhan kira-kira RM670 juta, seperti diumumkan Timbalan Premier Sarawak Datuk Amar Douglas Uggah Embas.
 
-Daripada projek berkenaan, dua projek utama melibatkan pembinaan jalan ke Ulu Batang Ai bernilai lebih RM165 juta serta jalan di Ulu Lemanak dari Sebeliau ke Bilararap yang dianggarkan menelan kos RM215 juta.
+---
+## Loji Hidrogen Rembus mampu hasilkan lima tan sehari - TVS
 
-Projek jalan ke Ulu Batang Ai turut merangkumi pembinaan dua jambatan, manakala kedua-dua projek menggunakan kaedah pelaksanaan reka dan bina.
+*2026-12-11 09:14*
 
-Jalan ke Ulu Batang Ai dijangka siap pada 2028, sementara projek jalan Ulu Lemanak disasarkan selesai pada 2029.
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-11T171322.749.jpg&q=75)
 
-Selain itu, projek jalan bekas balak sepanjang kira-kira 285 kilometer turut menjadi antara agenda penting bagi meningkatkan hubungan perhubungan di kawasan tanah tinggi Batang Ai, termasuk usaha kerajaan negeri mengambil alih tanggungjawab projek berkenaan untuk tujuan naik taraf dan penyelenggaraan. Dalam aspek bekalan air, projek yang dilancarkan pada 2017 kini mencapai kemajuan kira-kira 99 peratus.
+SAMARAHAN, 11 Dis: Loji hidrogen di Rembus, Samarahan berupaya menghasilkan sehingga lima tan hidrogen sehari bagi memenuhi keperluan operasi Sistem Transit Aliran Autonomi (ART), selain membekalkan lebihan pengeluaran kepada kenderaan lain yang menggunakan teknologi sel bahan api (fuel cell).
 
-Baki kerja yang perlu diselesaikan melibatkan penyambungan paip ke setiap kediaman, pemasangan meter serta pelarasan tekanan sistem pengagihan air bagi memastikan bekalan dapat disalurkan dengan lebih teratur.
+Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, kapasiti pengeluaran loji berkenaan mencukupi untuk menyokong operasi ART, sekali gus membuka peluang penggunaan hidrogen dalam sektor pengangkutan yang lebih luas.
 
-Perkembangan itu memperlihatkan usaha berterusan dalam memperluas kemudahan asas kepada penduduk, meskipun kerja penyambungan dan penyelenggaraan masih perlu diberi perhatian sebelum projek dapat disempurnakan sepenuhnya.
+Menurut beliau, lebihan bekalan hidrogen yang dihasilkan turut boleh dimanfaatkan oleh kenderaan lain yang menggunakan teknologi berkenaan.
 
-Bagi Malcolm, pembangunan infrastruktur bukan sekadar melibatkan pembinaan jalan dan penyediaan kemudahan asas, sebaliknya turut membuka ruang kepada kegiatan ekonomi masyarakat setempat.
+“Pengeluaran hidrogen di Rembus ini ialah satu hari lima tan. Hidrogen ini diukur dalam kilogram, tetapi pengeluaran ini cukup untuk ART dan ada lebihan pula yang boleh digunakan oleh kenderaan yang mempunyai teknologi fuel cell,” katanya.
 
-Akses jalan raya yang lebih baik dijangka memudahkan penduduk membawa hasil pertanian, getah dan produk kampung ke pekan Lubok Antu, selain mengurangkan kebergantungan kepada laluan sungai atau jalan tidak berturap.
+Beliau berkata demikian selepas mengadakan lawatan dan menyertai ujian percubaan ART dari Rembus ke Summer Mall, Samarahan, hari ini.
 
-Pada masa sama, peningkatan kemudahan perhubungan juga berpotensi membuka peluang kepada pembangunan pertanian komersial serta aktiviti ekonomi lain di kawasan Ulu Batang Ai.
+Abang Johari berkata, pengeluaran hidrogen di loji berkenaan dilaksanakan menerusi kerjasama syarikat tempatan bersama Perbadanan Pembangunan Ekonomi Sarawak (SEDC), sekali gus menyokong pembangunan keupayaan pengeluaran hidrogen sendiri di Sarawak.
 
-> 原文出處：[Latar kejuruteraan iringi perjalanan politik Malcolm Mussen - TVS](https://www.tvsarawak.my/2026/12/11/latar-kejuruteraan-iringi-perjalanan-politik-malcolm-mussen/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+Menurutnya, kemudahan itu merupakan antara komponen penting dalam menyokong pelaksanaan sistem pengangkutan awam ART yang menggunakan hidrogen sebagai sumber tenaga. -TVS
+
+> 原文出處：[Loji Hidrogen Rembus mampu hasilkan lima tan sehari - TVS](https://www.tvsarawak.my/2026/12/11/loji-hidrogen-rembus-mampu-hasilkan-lima-tan-sehari/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾

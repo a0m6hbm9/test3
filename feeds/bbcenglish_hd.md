@@ -128,13 +128,23 @@ Seventeen people were abducted, murdered and secretly buried by the IRA but, dec
 
 
 ---
-## Lyse Doucet: Ousted and in opposition, Netanyahu is already plotting his comeback
+## I tried to lower my biological age by 10 years in 10 weeks - here's how
 
-*2026-12-11 13:18*
+*2026-12-12 02:03*
 
-After decades in politics, the mantra "we don't resign, we fight" still defines his zeitgeist, writes BBC's chief international correspondent.
+Join the BBC's Chloe Hayward as she finds out if she can hack the ageing process.
 
-> 原文出處：[Lyse Doucet: Ousted and in opposition, Netanyahu is already plotting his comeback](https://www.bbc.co.uk/news/articles/cxr5gjy349nmo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[I tried to lower my biological age by 10 years in 10 weeks - here's how](https://www.bbc.co.uk/news/articles/cqly4dgdplg3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## The Papers: 'Slippery Burnham at 54 events' and 'Princesses return'
+
+*2026-12-12 02:03*
+
+Saturday's papers look at Andy Burnham and his connection to events with Man City, and the return of Princesses Beatrice and Euginie.
+
+> 原文出處：[The Papers: 'Slippery Burnham at 54 events' and 'Princesses return'](https://www.bbc.co.uk/news/articles/cqp86x7ddnddo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -145,6 +155,16 @@ After decades in politics, the mantra "we don't resign, we fight" still defines 
 The BBC sits down the eight-member group to talk all things from topping the charts to looming mandatory military service.
 
 > 原文出處：[We feel really old after nine years in K-pop, say Stray Kids who are all under 30](https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Move over, James Bond: Canada finally gets its own real-life spies
+
+*2026-12-12 00:50*
+
+Canada has been the only G7 country without a dedicated foreign human-intelligence agency - until now.
+
+> 原文出處：[Move over, James Bond: Canada finally gets its own real-life spies](https://www.bbc.co.uk/news/articles/ckx28v2x3vzvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

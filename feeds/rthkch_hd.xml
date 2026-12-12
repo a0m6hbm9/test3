@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2026-12-12T08:45:00+08:00</updated>
+  <updated>2026-12-12T09:51:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -10,6 +10,19 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/news.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1881246-20261212.htm</id>
+    <title>中方呼籲促進中部非洲地區政治穩定</title>
+    <updated>2026-12-12T09:51:00+08:00</updated>
+    <content type="html">&lt;html&gt;&lt;body&gt;&lt;p&gt;2026-12-12 HKT 09:51&lt;/p&gt;
+&lt;p&gt;&lt;img alt="中國常駐聯合國副代表孫磊（前排左二）說，政治穩定是維護國家安全、實現可持續發展的重要前提。（新華社資料圖片）" loading="lazy" src="https://wsrv.nl/?n=-1&amp;amp;w=1200&amp;amp;output=webp&amp;amp;trim=1&amp;amp;url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881246_1_20261212090257.jpg&amp;amp;q=75"/&gt;&lt;/p&gt;
+&lt;p&gt;中國常駐聯合國副代表孫磊（前排左二）說，政治穩定是維護國家安全、實現可持續發展的重要前提。（新華社資料圖片）&lt;/p&gt;
+&lt;p&gt;中國常駐聯合國副代表孫磊在安理會中部非洲問題公開會，呼籲促進地區政治穩定。 他表示，政治穩定是維護國家安全、實現可持續發展的重要前提。地區多國正籌備重要選舉、推進政治過渡。中方支持有關各方從國家長遠利益出發，堅持對話協商，妥善處理分歧，增進政治互信，維護國家團結和社會穩定。國際社會應在尊重各國主權和主導權基礎上，支持有關國家推進包容對話，為實現長治久安創造有利條件。 孫磊說，周邊衝突外溢、族群矛盾、恐怖主義和跨國有組織犯罪等問題相互交織，對地區安全穩定構成持續挑戰。中方讚賞有關國家在相互尊重主權和領土完整的基礎上，通過和平方式解決爭端，防止本國領土被用來威脅他國安全。中方支持地區國家充分利用和完善雙多邊安全合作機制，加強反恐情報交流、邊境管控和聯合執法，支持地區組織協調推進地區安全合作。中方願同國際社會一同為促進地區和平穩定與發展繁榮作出更大貢獻。 編輯：鄭皓璟&lt;/p&gt;
+&lt;/body&gt;&lt;/html&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://news.rthk.hk/rthk/ch/component/k2/1881246-20261212.htm"&gt;香港電台 RTHK 中文新聞&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬香港電台（RTHK）所有及公眾&lt;br/&gt;香港電台為香港特區政府全資資助的公共廣播機構；本轉載註明出處 RTHK 並附原文連結，僅作資訊傳遞。&lt;br/&gt;🏛️ 公帑資助聲明：香港電台（RTHK）由香港納稅人公帑全資資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1881246-20261212.htm"/>
+    <summary>中國常駐聯合國副代表孫磊在安理會中部非洲問題公開會，呼籲促進地區政治穩定。 他表示，政治穩定是維護國家安全、實現可持續發展的重要前提。地區多國正籌備重要選舉、推進政治過渡。中方支持有關各方從國家長遠利益出發，堅持對話協商，妥善處理分歧，增進...</summary>
+    <published>2026-12-12T09:51:00+08:00</published>
+  </entry>
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1881245-20261212.htm</id>
     <title>加拿大就韋恩賴特軍事基地火災成立調查委員會調查</title>
@@ -1604,19 +1617,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1881121-20261211.htm"/>
     <summary>美孚新邨清晨發生石油氣爆炸，兩人受傷送院。 事發早上六時，美孚新邨二期一個單位發生爆炸，消防到場時火種已經熄滅。兩名受傷住戶包括一男一女，女住戶全身燒傷，男住戶左手及左邊大腿燒傷，送往瑪嘉烈醫院治理。 事件中大約50名住戶一度疏散。 編輯：...</summary>
     <published>2026-12-11T08:57:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1881120-20261211.htm</id>
-    <title>天文台稱未來一兩小時香港廣泛地區可能受大雨影響</title>
-    <updated>2026-12-11T00:53:00+00:00</updated>
-    <content type="html">&lt;html&gt;&lt;body&gt;&lt;p&gt;天文台稱未來一兩小時香港廣泛地區可能受大雨影響&lt;/p&gt;
-&lt;p&gt;2026-12-11 HKT 08:53&lt;/p&gt;
-&lt;p&gt;&lt;img alt="天文台表示，未來一兩小時香港廣泛地區可能受大雨影響，市民應提高警覺。（港台圖片）" loading="lazy" src="https://wsrv.nl/?n=-1&amp;amp;w=1200&amp;amp;output=webp&amp;amp;trim=1&amp;amp;url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881120_1_20261211085535.jpg&amp;amp;q=75"/&gt;&lt;/p&gt;
-&lt;p&gt;天文台表示，未來一兩小時香港廣泛地區可能受大雨影響，市民應提高警覺。（港台圖片）&lt;/p&gt;
-&lt;p&gt;天文台表示，未來一兩小時香港廣泛地區可能受大雨影響，市民應提高警覺。 編輯：李俊傑&lt;/p&gt;
-&lt;/body&gt;&lt;/html&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://news.rthk.hk/rthk/ch/component/k2/1881120-20261211.htm"&gt;香港電台 RTHK 中文新聞&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬香港電台（RTHK）所有及公眾&lt;br/&gt;香港電台為香港特區政府全資資助的公共廣播機構；本轉載註明出處 RTHK 並附原文連結，僅作資訊傳遞。&lt;br/&gt;🏛️ 公帑資助聲明：香港電台（RTHK）由香港納稅人公帑全資資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1881120-20261211.htm"/>
-    <summary>天文台表示，未來一兩小時香港廣泛地區可能受大雨影響，市民應提高警覺。 編輯：李俊傑</summary>
-    <published>2026-12-11T08:53:00+08:00</published>
   </entry>
 </feed>

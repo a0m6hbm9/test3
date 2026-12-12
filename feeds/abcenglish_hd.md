@@ -238,10 +238,10 @@ Lauren Ryan adds another national title to her tally at the Zatopek:10 meet, jus
 
 
 ---
-## What you need to know about the cuts to the home battery rebate
+## What you need to know about cuts to the home battery rebate
 
 *2026-12-11 19:11｜Nathan Morris and Daniel Mercer*
 
-The Cheaper Home Batteries Program has been tightened to save $3 billion, with larger cuts for larger batteries. Here's what has changed and when those changes will take effect.
+The Cheaper Home Batteries Program has been tightened to save $3 billion, with larger cuts for larger batteries. Here's what has changed and when those changes will kick in.
 
-> 原文出處：[What you need to know about the cuts to the home battery rebate](https://www.abc.net.au/news/2026-12-12/home-battery-rebate-whats-changing/107485366)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[What you need to know about cuts to the home battery rebate](https://www.abc.net.au/news/2026-12-12/home-battery-rebate-whats-changing/107485366)｜授權：版權屬澳洲廣播公司（ABC）及公眾
