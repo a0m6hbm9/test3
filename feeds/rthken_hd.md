@@ -1,3 +1,43 @@
+### Malaysian railway rolls in new link for Belt and Road
+
+*2026-12-12 23:20*
+
+After a decade in the making, Malaysia's China-backed, US$18 billion railway began operations on Saturday, in a mil...
+
+Malaysian railway rolls in new link for Belt and Road
+
+2026-12-12 HKT 23:20
+
+![The East Coast Rail Link connects the east and west coasts of peninsula Malaysia. Photo: Reuters](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881280_1_20261212165702.jpg&q=75)
+
+The East Coast Rail Link connects the east and west coasts of peninsula Malaysia. Photo: Reuters
+
+After a decade in the making, Malaysia's China-backed, US$18 billion railway began operations on Saturday, in a milestone for Beijing's Belt and Road Initiative. The 665-kilometre East Coast Rail Link (ECRL) project, connecting northeastern Malaysia to the Strait of Malacca, was scrapped in 2018 by then-prime minister Mahathir Mohamad but was revived a year later. Malaysia estimates total costs of around 75 billion ringgit, including about 50 billion ringgit for construction. Prime Minister Anwar Ibrahim said on Saturday that the rail link is a significant project, not only for Malaysia but also for the Asean region and Asia. "We are not merely talking about a single project, the ECRL. We are talking about maintaining and further strengthening bilateral relations, particularly as we face an uncertain political environment and increasingly heated geopolitical tensions," he said. National People's Congress Standing Committee vice chairman Xiao Jie, said the rail link would create economic opportunities and improve the lives of residents. Built by China Communications Construction, the link connects Port Klang on the west coast with Kota Bharu in the northeastern state of Kelantan. Initial services will run between Gombak, near Kuala Lumpur, and Kota Bharu, cutting travel time between the cities to about four hours, compared to seven by road. The link is expected to carry 1.4 million passengers annually from 2027, according to project owner Malaysia Rail Link. In October, Anwar said Malaysia and China had agreed to extend the railway to the Thai border, potentially connecting it to other China-backed rail projects in the region. Premier Li Qiang said in 2024 the move could help realise a proposed pan-Asia railway from Kunming to Singapore. (Reuters)
+
+> 原文出處：[Malaysian railway rolls in new link for Belt and Road](https://news.rthk.hk/rthk/en/component/k2/1881280-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+### 11 dead, injuries top 1,600 after blast in Serbia
+
+*2026-12-12 21:14*
+
+11 dead, injuries top 1,600 after blast in Serbia
+
+2026-12-12 HKT 21:14
+
+![Smoke and fire rise from the site of the explosion at an area housing a chemical industrial compound in Baric, Belgrade, Serbia. Photo: Reuters](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881301_1_20261212211426.jpg&q=75)
+
+Smoke and fire rise from the site of the explosion at an area housing a chemical industrial compound in Baric, Belgrade, Serbia. Photo: Reuters
+
+A series of blasts ripped through an explosives manufacturer in a suburb of Serbia's capital Belgrade early on Saturday, killing 11 people and injuring around 1,600 as nearby residential areas sustained widespread damage. The initial explosion occurred at around 3am local time (10am Hong Kong time) and was followed by several secondary blasts. More than 20 Chinese nationals were in hospital, Xinhua news agency reported, citing the Chinese embassy in Serbia. Images shared on social media showed a ball of flame and a mushroom cloud reaching high into the night sky. The blasts shattered windows and ripped the roofs off houses, according to witnesses. Local officials ordered evacuations of areas near the facility run by Prva Iskra-Namenska Proizvodnja, a state-owned Serbian defence and chemical manufacturing company, located in Baric, roughly 20 km southwest of central Belgrade. A firefighter was among the seven people killed, Ivan Cvijovic, the deputy head of the Belgrade police department, told Serbia's parliamentary committees for defence and health. "There was a small explosion... A couple of minutes later, my wife and I went to the window to see what was going on and saw a red glow," said injured survivor Dusan Vasic. "Within about 10 seconds, a massive detonation hit and threw us across the room like ragdolls, completely wrecking the windows, doors, and everything else," he said. Serbian authorities said an investigation would establish whether the cause of the initial blast was an accident or sabotage. Established in 1938, the facility produces high explosives and defence materials for military and civilian use. "There are fatalities," Luka Causic, the head of the department for emergency situations at the interior ministry, told reporters, though he did not give a precise death toll. The blasts come at a complicated time for Serbia. A student-backed movement won a historic election to oust long-standing ruler Aleksandar Vucic in October, but it is yet to form a government. "We are not ruling out any possibility, including the possibility of sabotage," Bratislav Gasic, the outgoing defence minister, told Tanjug news agency. "The competent state authorities will thoroughly investigate all circumstances that led to this catastrophe." There has been an outpouring of condolences globally. Moscow expressed condolences to Serbia and said it stands ready to provide assistance. Uk Foreign Minister Ed Miliband said he was shocked and saddened by the development. (Reuters/Xinhua) _____________________________
+
+Last updated: 2026-12-12 HKT 23:26
+
+> 原文出處：[11 dead, injuries top 1,600 after blast in Serbia](https://news.rthk.hk/rthk/en/component/k2/1881301-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
 ### Evening News on TV32 - Dec 12
 
 *2026-12-12 20:45*
@@ -1973,47 +2013,3 @@ As thousands of protesters angered by the brutal beating death of Jacky Liang Ji
 Edited by Altis Wong
 
 > 原文出處：[Chinese salon owner hurt in alleged New York attack](https://news.rthk.hk/rthk/en/component/k2/1880840-20261209.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-### Alisson willing to extend Liverpool stay
-
-*2026-12-09 08:05*
-
-Alisson willing to extend Liverpool stay
-
-2026-12-09 HKT 08:05
-
-![Alisson reiterated that talks are ongoing ahead of Liverpool's Champions League match against Porto. Photo: Reuters](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880822_1_20261209073831.jpg&q=75)
-
-Alisson reiterated that talks are ongoing ahead of Liverpool's Champions League match against Porto. Photo: Reuters
-
-Alisson Becker insisted he is willing to extend his stay with Liverpool as speculation whirls about the Brazilian's future. Alisson was linked with Juventus earlier this year and could sign a pre-contract agreement with a foreign club in January. The 34-year-old, whose current deal expires at the end of this season, would have no shortage of suitors if he signalled his intention to leave Anfield. But the Reds goalkeeper is adamant he would happily prolong his spell on Merseyside. "Nothing changed to me since the last time I spoke about that," Alisson told reporters on the eve of Wednesday's Champions League tie against Porto. "My will is the same, so far as I know the club thinks the same and we are talking about having something for the future. "I don't know how long it is going to take, it can take time, we can reach an agreement, we can get to a point where we cannot reach an agreement. It is football, those things happen." Alisson has made some unusually careless mistakes this season, including one that led to a goal for Sunderland in last week's win over the Black Cats. His wayward pass nearly led to a Chelsea goal in the Reds' dismal 3-0 defeat at Stamford Bridge on Saturday. But Alisson is confident his form will not be affected by the rumours about his future. "The important thing is that my will is to stay and the club is showing they want me to stay and I am very focused on keep doing my job," he said. "I don't want this to affect, to worry me, about any kind of situation because I want to deliver my best for the team and the supporters." Liverpool head into matchday six of the Champions League in fifth place and on course for the top-eight finish which would avoid an extra play-off round to reach the knockout stage. Dutch forward Cody Gakpo could be included in the squad after missing five matches with a calf problem. Liverpool and Porto will pay tribute to their former player Diogo Jota prior to the match. Jota and his brother Andre Silva, who both played for the Portuguese club, were killed in a car crash in July 2025. It is the first time the two clubs have met since the tragedy. The occasion will be marked by both team captains presenting commemorative shirts featuring Jota's image and signed by their respective squads to the forward's widow Rute Cardoso. Porto also planned to pay their own tribute at the Jota memorial outside Anfield before training at the ground on Tuesday. (AFP)
-
-Edited by Cecil Wong
-
-> 原文出處：[Alisson willing to extend Liverpool stay](https://news.rthk.hk/rthk/en/component/k2/1880822-20261209.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-### Bayern stunned in Champions League as Barca beat City
-
-*2026-12-09 07:54*
-
-Bayern stunned in Champions League as Barca beat City
-
-2026-12-09 HKT 07:54
-
-![A short-handed Bayern Munich were left stunned by Czech side Slavia Praha at the Allianz Arena. Photo: Reuters](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880821_1_20261209073503.jpg&q=75)
-
-A short-handed Bayern Munich were left stunned by Czech side Slavia Praha at the Allianz Arena. Photo: Reuters
-
-![Raphinha netted his 101st career goal for Barcelona in a 2-1 win over Manchester City at Camp Nou. Photo: Reuters](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880821_2_20261209073503.jpg&q=75)
-
-Raphinha netted his 101st career goal for Barcelona in a 2-1 win over Manchester City at Camp Nou. Photo: Reuters
-
-Bayern Munich went down to a stunning 5-3 home defeat against Slavia Prague in the Champions League on Tuesday, as Raphinha fired Barcelona to victory against Manchester City and reigning champions Paris Saint-Germain drew 1-1 away to Aston Villa. Bayern had gone 40 home games in the old group stage or new league phase of the Champions League without losing, a run going back 13 years to a 3-2 loss at the hands of City in December 2013. Almost nobody could have imagined that run ending at the hands of Czech champions Slavia, who had gone 24 games without winning in Europe's elite club competition. Their only previous victory in the Champions League proper had come in their first ever game, at home to Steaua Bucharest in 2007. Bayern have a long injury list, with Harry Kane among those missing, but they looked on course for a routine victory when Hiroki Ito put them in front inside five minutes on a snowy night at the Allianz Arena. But David Jurasek equalised and Oskar Kubiak put the visitors in front before another Jurasek goal made it 3-1 at half-time. Lennart Karl reduced the deficit, only for another Kubiak goal to make it 4-2. A superb Michael Olise strike again brought Bayern back to within one goal, but Mubarak Suleiman replied moments later to seal an unforgettable victory for Slavia. The result boosts their outside chances of finishing in the top 24 and making the knockout phase play-offs. Bayern, who had never previously conceded five at home in a European game, are currently 16th in the 36-team standings with eight points. "It was a great victory and a beautiful night," Jurasek told broadcaster Amazon Prime. "We've got no excuses. We can speak about it honestly in the dressing room but we can use this as a moment from which we must show a reaction," Bayern coach Vincent Kompany said. Barcelona are the new leaders with 15 points, the same number as Real Madrid, after beating City 2-1 at the Camp Nou. Missing the injured Lamine Yamal, Barca went ahead through Fermin Lopez on 34 minutes, but Erling Haaland equalised for City on 73 minutes with his sixth goal in five Champions League appearances this season. However, Raphinha is perhaps the form player in Europe just now and he won the game for the Spanish champions with a fine strike from a Dani Olmo lay-off. It was his 26th goal this season in all competitions. City are still well-placed to advance with 10 points from six games, but they have now won just one of their last seven matches in all competitions. PSG also have key players sidelined and their unbeaten record in the Champions League this season was under threat as Leon Goretzka fired Villa into the lead late in the first half in Birmingham. Nevertheless, centre-back Willian Pacho headed in the leveller on 89 minutes as PSG snatched a point and moved onto 14 points, one point behind the leading duo. Elsewhere, Manchester United had to settle for a 1-1 draw with RB Leipzig at Old Trafford, despite leading at half-time through a Mason Mount strike. Leipzig hit back through Ridle Baku just after the hour, leaving United with just one win in six games since Mauricio Pochettino became coach. They are 17th in the Champions League standings with eight points, behind Bayern on goal difference. They next host Bayern in late January. "I think disappointed because we didn't win but overall the performance was good," Pochettino said. "We're going to improve. It's only a matter of time." Elsewhere, Roma and Sporting drew 0-0 in Italy, while AEK Athens and Galatasaray drew 3-3 in Greece. Baris Alper Yilmaz scored twice for the Turkish visitors, but Angolan substitute Zini did likewise for AEK, including a stoppage-time equaliser. Kevin De Bruyne's late penalty gave Napoli a 2-1 home victory over Club Brugge, while Viking Stavanger kept their hopes of progress alive with a 3-2 success against Feyenoord in Norway. Ayoze Perez's brace set Villarreal on the way to a 4-2 win at home to Sabah of Azerbaijan. Arsenal host Real Madrid in the pick of Wednesday's matches. (AFP)
-
-Edited by Cecil Wong
-
-> 原文出處：[Bayern stunned in Champions League as Barca beat City](https://news.rthk.hk/rthk/en/component/k2/1880821-20261209.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾

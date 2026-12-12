@@ -1434,7 +1434,7 @@ Nora Zainea（小玉） , 12.12.2026, 13:20
 
 罗马尼亚总统尼库绍尔·达恩本周在布鲁塞尔出席欧洲理事会特别会议期间表示，罗马尼亚只能在本国领空击落俄罗斯无人机或导弹，如果在他国领空实施拦截，就可能构成直接参战。
 
-![一周要闻回顾](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025.jpg&q=75)
+![一周要闻回顾](https://i3.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025.jpg?w=800&ssl=1&quality=75)
 
 Roxana Vasile 和 Irina Ivașcu （逸雪） , 28.11.2026, 12:00
 
@@ -1530,7 +1530,7 @@ Xuebin Burican (学斌) , 07.11.2026, 15:34
 
 罗马尼亚反黑手党和反恐检察官局与罗马尼亚情报局本周记录并公布了三名外国公民的犯罪活动，其中两名是白俄罗斯人，一名是乌克兰人。
 
-![一周要闻回顾](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025.jpg&q=75)
+![一周要闻回顾](https://i3.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025.jpg?w=800&ssl=1&quality=75)
 
 Ştefan Stoica 和 Roxana Ribu (洛河) , 31.10.2026, 12:09
 
@@ -1554,7 +1554,7 @@ Xuebin Burican (学斌) , 07.11.2026, 15:34
 
 本周，罗马尼亚终于组建了一个拥有完整权力的政府，此前上一届政府于5月5日被议会通过不信任案罢免。以自由党人伊利耶·博洛冉为首的，由国家自由党（PNL）、拯救罗马尼亚联盟（USR）和匈牙利族民主联盟（UDMR）组成的前政府，以过渡政府形式运作了一个多月。
 
-![一周要闻回顾](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025.jpg&q=75)
+![一周要闻回顾](https://i3.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025.jpg?w=800&ssl=1&quality=75)
 
 Roxana Vasile 和 Irina Ivașcu （逸雪） , 24.10.2026, 12:00
 
@@ -1612,7 +1612,7 @@ Nora Zainea（小玉） , 17.10.2026, 14:54
 
 自由派欧洲议会议员西格弗里德·穆雷尚未能说服罗参众两院233名议员中的多数，使其相信自己的执政纲领和拟任内阁部长值得他们投票支持。
 
-![一周要闻回顾](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025.jpg&q=75)
+![一周要闻回顾](https://i3.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025.jpg?w=800&ssl=1&quality=75)
 
 Ştefan Stoica 和 Irina Ivașcu （逸雪） , 03.10.2026, 12:10
 
@@ -1660,7 +1660,7 @@ Nora Zainea（小玉） , 26.09.2026, 13:01
 
 在与布加勒斯特各政党进行新一轮磋商后，罗总统尼库索尔·丹本周四任命欧洲议会议员西格弗里德·穆雷善组建新政府，接替因不信任动议而被解职并自5月5日起担任临时总理的伊利耶·博洛冉。
 
-![一周要闻回顾](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025.jpg&q=75)
+![一周要闻回顾](https://i3.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025.jpg?w=800&ssl=1&quality=75)
 
 Roxana Ribu (洛河) , 19.09.2026, 12:44
 
@@ -1716,7 +1716,7 @@ Nora Zainea（小玉） , 29.08.2026, 13:18
 
 由于干旱导致河流流量大幅减少，罗马尼亚八月都处于能源警戒状态，电力产量也因此大幅下降。就在切尔纳沃德核电站1号反应堆因多瑙河水位过低而关闭几天后，当局警告称，2号反应堆也可能因同样的原因而无法运行。
 
-![一周要闻回顾](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025.jpg&q=75)
+![一周要闻回顾](https://i3.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025.jpg?w=800&ssl=1&quality=75)
 
 Roxana Vasile 和 Roxana Ribu (洛河) , 08.08.2026, 15:21
 
@@ -1740,7 +1740,7 @@ Roxana Vasile 和 Roxana Ribu (洛河) , 08.08.2026, 15:21
 
 本周，罗马尼亚议会继续就国家经济复苏计划中的阶段性目标进行辩论和投票，这些目标必须在8月31日前获得通过，以免失去欧盟资金。参众两院先后通过了有关脱碳以及国土整治、城市规划和建设法典的法案。
 
-![一周要闻回顾](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025.jpg&q=75)
+![一周要闻回顾](https://i3.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025.jpg?w=800&ssl=1&quality=75)
 
 Daniela Budu 和 Irina Ivașcu （逸雪） , 01.08.2026, 12:10
 

@@ -1,3 +1,13 @@
+### https://www.facebook.com/share/v/1Dr9rovQao/?mibextid=wwXIfr
+
+*2026-12-12 15:29｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/1Dr9rovQao/?mibextid=wwXIfr
+
+> 原文出處：[https://www.facebook.com/share/v/1Dr9rovQao/?mibextid=wwXIfr](https://cofacts.tw/article/22nqt7980ejfw)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ### 🎁$77禮券快到期！雙12快結帳💨20W急速雙孔充電器：券後$202免運費，myfone網路門市👉 twm5g.co/5trtmh
 
 *2026-12-12 14:58｜Cofacts 真的假的（社群查核資料）*
@@ -2351,17 +2361,3 @@ https://youtu.be/iuoP2y4y8Ng?si=wYpyxZelLygIlQq-
 https://www.facebook.com/share/r/1F2yUkiUuQ/?mibextid=wwXIfr
 
 > 原文出處：[https://www.facebook.com/share/r/1F2yUkiUuQ/?mibextid=wwXIfr](https://cofacts.tw/article/2e3qrwg4cgyws)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-### 快來試試專屬個人 AI 助理 Muse！只要在加入後的 48 小時內至「設定」中兌換我的邀請碼，我們雙方都能各自獲得 10 億枚 Muse 代幣。
-
-*2026-12-11 05:50｜Cofacts 真的假的（社群查核資料）*
-
-快來試試專屬個人 AI 助理 Muse！只要在加入後的 48 小時內至「設定」中兌換我的邀請碼，我們雙方都能各自獲得 10 億枚 Muse 代幣。
-
-代碼：DFBR4L
-
-https://muse.ai/join
-
-> 原文出處：[快來試試專屬個人 AI 助理 Muse！只要在加入後的 48 小時內至「設定」中兌換我的邀請碼，我們雙方都能各自獲得 10 億枚 Muse 代幣。](https://cofacts.tw/article/34v13xpqymu68)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

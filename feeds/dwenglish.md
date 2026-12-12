@@ -1,3 +1,13 @@
+### What LGBTQ+, migrant and disability communities fear under AfD
+
+*2026-12-12 15:28*
+
+Migrants and refugees have long been targets of the far-right Alternative for Germany party in Saxony-Anhalt. Now, the AfD's policies may also target children with disabilities and LGBTQ+ communities.
+
+> 原文出處：[What LGBTQ+, migrant and disability communities fear under AfD](https://www.dw.com/en/what-lgbtq-migrant-and-disability-communities-fear-under-afd/a-80198115?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ### Homeless EU citizens in Germany face deportation push
 
 *2026-12-12 14:56*
@@ -985,13 +995,3 @@ Uzbekistan's Javokhir Sindarov has struck a pair of hammer blows on consecutive 
 From painting theft to overt nudity with Marina Abramović, the late performance artist takes center stage at Berlin’s Neue Nationalgalerie. The exhibition explores how his work blurred boundaries.
 
 > 原文出處：[Ulay: From art heist to performance art](https://www.dw.com/en/ulay-from-art-heist-to-performance-art/a-80100012?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-### Germany's new heavyweight boxing champion wants recognition at home
-
-*2026-11-30 15:12*
-
-Kabayel won his World Heavyweight Championship bout, following in the footsteps of German boxing legend Max Schmeling. Outside the ring, the 'Boy from Bochum' fights for recognition of Kurdish immigrants in Germany.
-
-> 原文出處：[Germany's new heavyweight boxing champion wants recognition at home](https://www.dw.com/en/germany-s-new-heavyweight-boxing-champion-wants-recognition-at-home/a-80098784?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾

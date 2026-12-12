@@ -1,3 +1,83 @@
+### 砂盟夺77席再获委托 阿邦佐矢言兑现承诺 - TVS
+
+*2026-12-12 15:19*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-12-at-23.15.42.jpeg&q=75)
+
+（古晋12日讯）砂盟在第13届砂选举中赢得77个议席，较2021年砂选举增加一席。砂盟主席拿督巴丁宜丹斯里阿邦佐哈里表示，这场胜利不仅彰显人民对砂盟的信任与支持，更意味着砂盟肩负着重大责任，必须切实履行人民所赋予的委托。
+
+也是砂总理的阿邦佐哈里今晚发表胜选演说时，代表砂盟全体领导层向砂人民表达谢意，感谢人民再次给予砂盟信任与委托。
+
+他强调，随着选举尘埃落定，砂盟将着重落实竞选宣言中所列明的各项政策与承诺，其中首要任务包括继续争取《1963年大马建国契约》下尚未落实的砂权益、进一步强化经济发展，以及加快城乡基础设施建设。
+
+“教育发展同样是砂盟未来施政重点之一。砂政府将持续完善教育政策，为砂年轻一代创造更多发展机会，确保他们拥有更加光明未来。”
+
+阿邦佐哈里表示，稳健的经济基础是推动砂持续发展的重要支柱。随着经济实力进一步增强，砂政府将有能力加大各领域发展力度，包括完善全砂水电供应设施，尤其是改善乡区基本民生设施。
+
+他也呼吁砂盟全体领导层继续团结一致、凝聚力量，以实际行动履行人民赋予的使命，共同推动砂迈向先进与繁荣，朝着成为马来西亚最先进区域的目标迈进。
+
+同时，阿邦佐哈里也向选举委员会及安全部队致谢，感谢各方努力与配合，确保本届砂选举在和平、有序及顺利情况下进行。
+
+他亦肯定媒体在选举期间所扮演的重要角色，感谢媒体工作者秉持公平与公正原则进行报道，让人民进一步了解砂政府所推行的政策、施政理念及未来发展方向。
+
+阿邦佐哈里重申，选举胜利并非终点，而是履行人民委托的重要起点。砂盟将继续肩负执政责任，兑现竞选承诺，稳步推进砂各项发展议程，致力建设一个更加先进、繁荣的砂拉越。
+
+> 原文出處：[砂盟夺77席再获委托 阿邦佐矢言兑现承诺 - TVS](https://www.tvsarawak.my/2026/12/12/%e7%a0%82%e7%9b%9f%e5%a4%ba77%e5%b8%ad%e5%86%8d%e8%8e%b7%e5%a7%94%e6%89%98-%e9%98%bf%e9%82%a6%e4%bd%90%e7%9f%a2%e8%a8%80%e5%85%91%e7%8e%b0%e6%89%bf%e8%af%ba/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+### 行动党杨薇讳守住朋岭议席 - TVS
+
+*2026-12-12 15:12*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F935832133_122304972698036806_3238158744869476295_n.jpg&q=75)
+
+（古晋12日讯）砂盟朋岭候选人拿督黄鸿圣在第13届砂选举中获得8852张选票，惟最终不敌行动党原任议员杨薇讳，未能成功攻下朋岭议席。
+
+杨薇讳以1万零3张选票胜出，成功以1151张多数票第五度守住朋岭议席。
+
+此次朋岭议席共有3名候选人角逐，除了黄鸿圣和杨薇讳，另一名候选人为砂肯雅兰全民党的张詠能，他获得462张选票。
+
+选举成绩由选举官莫哈末道菲于今晚9时38分，在设于古晋南市市政局冷气讲堂的朋岭议席计票中心上，作出以上宣布。
+
+杨薇讳亲自到场聆听成绩宣布，至于另外两名候选人则未出现在计票中心。
+
+根据官方数据，朋岭议席的3万8029名注册选民中，共有1万9317名选民进行投票，投票率为51.16%，另有115张废票。
+
+据了解，朋岭议席此次共有77个票箱，包括军警提前投票、邮寄选票，以及今日来自73个普通投票中心的选票。
+
+> 原文出處：[行动党杨薇讳守住朋岭议席 - TVS](https://www.tvsarawak.my/2026/12/12/%e8%a1%8c%e5%8a%a8%e5%85%9a%e6%9d%a8%e8%96%87%e8%ae%b3%e5%ae%88%e4%bd%8f%e6%9c%8b%e5%b2%ad%e8%ae%ae%e5%b8%ad/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+### 陈冠勋：未来5年为马拉端争取更多发展工程 - TVS
+
+*2026-12-12 15:05*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-8-3.png&q=75)
+
+（民丹莪12日讯）成功连任马拉端区议员的拿督陈冠勋承诺，未来5年将继续为马拉端争取更多发展工程，让当地人民共享发展成果。
+
+他称，此次选举充满挑战，对于成功连任感到高兴，而多数票较上届选举大幅增加，也让他感到有些意外。
+
+“这次的胜利不是我个人的胜利，而是全体马拉端人民的胜利。我要向所有选民说声谢谢。”
+
+陈冠勋今晚在民丹莪民众会堂获宣布胜选后，接受媒体访问时如是表示。
+
+他希望，拉让三角洲发展机构（RADDA）旗下尚未启动的工程，能够在未来数个月内陆续启动，同时也期待未来5年能有新一轮的发展工程惠及马拉端。
+
+“我将一如既往地努力工作，确保马拉端每一名人民都受到照顾，不让任何人掉队。”
+
+与此同时，陈冠勋也感谢砂总理拿督巴丁宜丹斯里阿邦佐哈里及党领袖给予信任，让他有机会再次披甲上阵。
+
+他也感谢砂人联党马拉端支部全体党员在过去两周竞选期间的辛勤付出，以及选举委员会、警方和相关部门为确保选举顺利进行所作出的努力，同时向媒体工作者表达谢意。
+
+陈冠勋在第13届砂选举中获得9952张选票，以5073张多数票击败获得4879张选票的行动党候选人黄秀励，成功捍卫马拉端区议席。
+
+> 原文出處：[陈冠勋：未来5年为马拉端争取更多发展工程 - TVS](https://www.tvsarawak.my/2026/12/12/%e9%99%88%e5%86%a0%e5%8b%8b%ef%bc%9a%e6%9c%aa%e6%9d%a55%e5%b9%b4%e4%b8%ba%e9%a9%ac%e6%8b%89%e7%ab%af%e4%ba%89%e5%8f%96%e6%9b%b4%e5%a4%9a%e5%8f%91%e5%b1%95%e5%b7%a5%e7%a8%8b/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
 ### 沈桂贤成功守土 以1万677票蝉联石角议席 - TVS
 
 *2026-12-12 14:07*
@@ -60,52 +140,6 @@
 
 
 ---
-### 刘可杰击败刘强燕 助砂盟夺回峇旺阿山 - TVS
-
-*2026-12-12 13:03*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-36.png&q=75)
-
-（诗巫12日讯）砂政党联盟（GPS）候选人刘可杰成功击败对手，助人联党夺回峇旺阿山议席。
-
-刘可杰获得1万1690张选票，击败行动党候选人刘强宴4053票，以7637张多数票获胜。
-
-峇旺阿山区的投票率68.6%，废票达167张。
-
-选举官庄超俊于今晚8时15分，在诗巫室内体育馆官方计票中心宣布选举成绩。
-
-刘可杰在今晚约7时45分，在家人、党员及支持者的陪同下抵达计票中心。
-
-这场一对一的选战中，刘可杰成功获得选民委托，将在新一届任期内代表峇旺阿山选区。
-
-> 原文出處：[刘可杰击败刘强燕 助砂盟夺回峇旺阿山 - TVS](https://www.tvsarawak.my/2026/12/12/%e5%88%98%e5%8f%af%e6%9d%b0%e5%87%bb%e8%b4%a5%e5%88%98%e5%bc%ba%e7%87%95-%e5%8a%a9%e7%a0%82%e7%9b%9f%e5%a4%ba%e5%9b%9e%e5%b3%87%e6%97%ba%e9%98%bf%e5%b1%b1/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-### 峇都林当选情不如预期 施志豪坦然接受败选 - TVS
-
-*2026-12-12 12:45*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_3391.jpeg&q=75)
-
-（古晋12日讯）尽管正式成绩未公布，砂盟峇都林当区候选人施志豪坦然接受败选，率先向胜选的行动党候选人俞利文表示祝贺。
-
-施志豪指出，虽然目前各方陆续传来的非正式成绩已经显示，他的得票情况不如预期，预计将以约2000张选票的差距落败，但他仍会等待所有正式成绩及选票统计表格完成核实后，才以最终成绩为准。
-
-他说，选举是民主程序，选民已经作出选择，因此他尊重选民的决定，并接受选举结果。
-
-他也表示，虽然最终成绩与原先预期有所落差，但他对整个竞选团队的付出感到满意，感谢团队成员在过去数周以来的努力与支持。
-
-施志豪今晚在抵达峇都林当选区计票中心指出，竞选结束后，团队将进行全面检讨，分析此次选举的整体情况，包括选民的反应，以及竞选过程中有哪些地方需要改进。
-
-他坦言，尽管砂目前的发展令人鼓舞，但有关发展成果似乎未能获得部分选民的认同，至于是否存在其他因素，则有待进一步分析。
-
-他表示，团队在经历数周密集的竞选工作后，将先稍作休息，之后再进行检讨，并决定下一步的方向。
-
-> 原文出處：[峇都林当选情不如预期 施志豪坦然接受败选 - TVS](https://www.tvsarawak.my/2026/12/12/%e5%b3%87%e9%83%bd%e6%9e%97%e5%bd%93%e9%80%89%e6%83%85%e4%b8%8d%e5%a6%82%e9%a2%84%e6%9c%9f-%e6%96%bd%e5%bf%97%e8%b1%aa%e5%9d%a6%e7%84%b6%e6%8e%a5%e5%8f%97%e8%b4%a5%e9%80%89/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
 ### 法迪拉：冀砂选投票率突破60% - TVS
 
 *2026-12-12 09:02*
@@ -137,34 +171,6 @@
 此外，他也提到，为期14天的砂选举竞选活动整体上遵循法律程序，也展现良好的政治文化，让执政党与反对党领袖之间仍能保持交流和互动。
 
 > 原文出處：[法迪拉：冀砂选投票率突破60% - TVS](https://www.tvsarawak.my/2026/12/12/%e6%b3%95%e8%bf%aa%e6%8b%89%ef%bc%9a%e5%86%80%e7%a0%82%e9%80%89%e6%8a%95%e7%a5%a8%e7%8e%87%e7%aa%81%e7%a0%b460/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-### Ribuan masyarakat Cina hadiri ceramah penutup kempen Abang Johari malam ini - TVS
-
-*2026-12-11 14:50｜更新：2026-12-11 16:08*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-11T225012.304.jpg&q=75)
-
-KUCHING, 11 Dis: Pengerusi Gabungan Parti Sarawak (GPS), Datuk Patinggi Tan Sri Abang Johari Tun Openg mengakhiri kempen GPS bagi Pilihan Raya Umum (PRU) Dewan Undangan Negeri (DUN) Sarawak Ke-13 menerusi Ceramah Mega bersama komponen GPS, Parti Rakyat Bersatu Sarawak (SUPP) yang menghimpunkan ribuan komuniti Cina di Saradise, malam ini.
-
-Kehadiran masyarakat berbilang latar belakang pada ceramah berkenaan turut menjadi platform untuk Abang Johari menyampaikan mesej perpaduan serta menegaskan komitmen kerajaan negeri dalam memastikan kepentingan semua kaum terus diberi perhatian.
-
-Dalam ucapannya, beliau menekankan bahawa kepelbagaian kaum merupakan kekuatan Sarawak yang perlu terus dipelihara.
-
-Beliau turut menyentuh komitmen kerajaan negeri terhadap pembangunan pendidikan Cina menerusi bantuan berjumlah RM30 juta, merangkumi RM10 juta untuk sekolah rendah dan tambahan RM20 juta.
-
-Menurut Abang Johari, kepelbagaian masyarakat di Sarawak turut menuntut pendekatan yang inklusif dalam mengiktiraf latar belakang serta keperluan setiap komuniti.
-
-Beliau turut menyentuh pengiktirafan Sarawak terhadap Sijil Peperiksaan Bersepadu (UEC), sebagai antara aspek yang mencerminkan pendekatan negeri dalam menghargai kepelbagaian sistem pendidikan.
-
-“Sarawak sahaja yang mengiktirafnya. Jika kamu lulus UEC, kamu boleh melanjutkan pengajian di Universiti Sarawak secara percuma,” kata Abang Johari.
-
-Ceramah Mega bersama SUPP di Saradise itu merupakan antara acara utama GPS pada malam terakhir kempen PRU DUN Sarawak Ke-13, sebelum pengundi keluar menunaikan tanggungjawab pada hari pengundian.
-
-Kehadiran Abang Johari bersama komuniti Cina pada acara berkenaan turut memberi ruang kepada beliau menyampaikan mesej mengenai perpaduan, pendidikan dan hala tuju pembangunan Sarawak. -TVS
-
-> 原文出處：[Ribuan masyarakat Cina hadiri ceramah penutup kempen Abang Johari malam ini - TVS](https://www.tvsarawak.my/2026/12/11/ribuan-masyarakat-cina-hadiri-ceramah-penutup-kempen-abang-johari-malam-ini/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
@@ -209,6 +215,28 @@ Pelaksanaan operasi itu mencerminkan komitmen berterusan JIMS dalam memastikan p
 Ia juga mencerminkan kerjasama antara agensi penguatkuasaan Malaysia dan Indonesia dalam pengurusan imigresen serta keselamatan sempadan kedua-dua negara.-TVS
 
 > 原文出處：[20 tahanan warga Indonesia dihantar pulang - TVS](https://www.tvsarawak.my/2026/12/12/20-tahanan-warga-indonesia-dihantar-pulang/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+### 峇卡拉兰国小选票箱 乘直升机运抵计票中心 - TVS
+
+*2026-12-12 08:58*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2Fheli.sarawak.jpg-e1797062848634.jpeg&q=75)
+
+（老越12日讯）峇卡拉兰国民小学的选票箱，今天下午率先乘坐直升机，运抵老越室内体育馆的峇卡拉兰议席计票中心。
+
+选票箱由3名选举委员会工作人员及1名警员随行护送，于下午3时16分降落在体育馆足球场，这也是该选区首个抵达的票箱。
+
+据了解，另一架直升机也将负责运送来自弄瑟玛都国小的投票箱，预计于下午4时10分抵达。
+
+这两个投票中心是本届砂选举唯一采用空运方式运送选票的地点，其余19个投票中心则通过陆路运送。
+
+另一方面，来自马来西亚伊斯兰培训学院老越分院（ILIM）的投票箱，于下午3时44分抵达官方计票中心，成为第二个送抵的选票箱。
+
+峇卡拉兰议席本届共有1万4743名注册选民。截至下午3时53分，已有6306名选民完成投票，投票率为35.03%。
+
+> 原文出處：[峇卡拉兰国小选票箱 乘直升机运抵计票中心 - TVS](https://www.tvsarawak.my/2026/12/12/%e5%b3%87%e5%8d%a1%e6%8b%89%e5%85%b0%e5%9b%bd%e5%b0%8f%e9%80%89%e7%a5%a8%e7%ae%b1-%e4%b9%98%e7%9b%b4%e5%8d%87%e6%9c%ba%e8%bf%90%e6%8a%b5%e8%ae%a1%e7%a5%a8%e4%b8%ad%e5%bf%83/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---

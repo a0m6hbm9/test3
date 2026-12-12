@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-12T14:07:29+00:00</updated>
+  <updated>2026-12-12T15:14:14+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -74,6 +74,15 @@
     <published>2026-12-12T02:03:00+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cwvg2mgzy88yo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title>Nick Robinson: Burnham's big plan for Britain has been a lifetime in the making</title>
+    <updated>2026-12-12T15:14:14+00:00</updated>
+    <content type="html">&lt;p&gt;Burnham's 10-year plan is due to be published next week - but will it be credible with pledges, dates and prices?&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.bbc.co.uk/news/articles/cwvg2mgzy88yo?at_medium=RSS&amp;amp;at_campaign=rss"&gt;BBC News English（英國廣播公司英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬英國廣播公司（BBC）及公眾&lt;br/&gt;BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。&lt;br/&gt;🏛️ 公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
+    <link href="https://www.bbc.co.uk/news/articles/cwvg2mgzy88yo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Burnham's 10-year plan is due to be published next week - but will it be credible with pledges, dates and prices?</summary>
+    <published>2026-12-12T15:14:14+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cm4gn9renx5go?at_medium=RSS&amp;at_campaign=rss</id>
     <title>We said goodbye to our brothers and never saw them alive again</title>
     <updated>2026-12-12T00:11:54+00:00</updated>
@@ -81,15 +90,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cm4gn9renx5go?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>Seventeen people were abducted, murdered and secretly buried by the IRA but, decades on, not all their bodies have been found - and time is running out.</summary>
     <published>2026-12-12T00:11:54+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title>Stray Kids say they feel really old after nine years in K-pop - despite all being under 30</title>
-    <updated>2026-12-11T23:09:01+00:00</updated>
-    <content type="html">&lt;p&gt;The BBC sits down the eight-member group to talk all things from topping the charts to looming mandatory military service.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&amp;amp;at_campaign=rss"&gt;BBC News English（英國廣播公司英文）&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：版權屬英國廣播公司（BBC）及公眾&lt;br/&gt;BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。&lt;br/&gt;🏛️ 公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&amp;#x27;s money; therefore, people get to use its contents for non-profit use cases.&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
-    <link href="https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>The BBC sits down the eight-member group to talk all things from topping the charts to looming mandatory military service.</summary>
-    <published>2026-12-11T23:09:01+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o?at_medium=RSS&amp;at_campaign=rss</id>

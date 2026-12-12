@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-12T14:58:41.987000+00:00</updated>
+  <updated>2026-12-12T15:29:06.065000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,18 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/cofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/22nqt7980ejfw</id>
+    <title>https://www.facebook.com/share/v/1Dr9rovQao/?mibextid=wwXIfr</title>
+    <updated>2026-12-12T15:29:06.065000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html">&lt;p&gt;https://www.facebook.com/share/v/1Dr9rovQao/?mibextid=wwXIfr&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://cofacts.tw/article/22nqt7980ejfw"&gt;Cofacts 真的假的&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）&lt;br/&gt;須署名並以相同方式分享（CC BY-SA 4.0）；資料由公民協作產生、真偽由社群查核，公開轉載前請自行到 cofacts.tw 確認最新授權條款。&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
+    <link href="https://cofacts.tw/article/22nqt7980ejfw"/>
+    <summary>https://www.facebook.com/share/v/1Dr9rovQao/?mibextid=wwXIfr</summary>
+    <published>2026-12-12T15:29:06.065000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/1a3ubsvco1z9w</id>
     <title>🎁$77禮券快到期！雙12快結帳💨20W急速雙孔充電器：券後$202免運費，myfone網路門市👉 twm5g.co/5trtmh</title>
@@ -1845,19 +1857,5 @@
     <link href="https://cofacts.tw/article/2e3qrwg4cgyws"/>
     <summary>https://www.facebook.com/share/r/1F2yUkiUuQ/?mibextid=wwXIfr</summary>
     <published>2026-12-11T06:00:17.127000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/34v13xpqymu68</id>
-    <title>快來試試專屬個人 AI 助理 Muse！只要在加入後的 48 小時內至「設定」中兌換我的邀請碼，我們雙方都能各自獲得 10 億枚 Muse 代幣。</title>
-    <updated>2026-12-12T10:56:28.108557+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html">&lt;p&gt;快來試試專屬個人 AI 助理 Muse！只要在加入後的 48 小時內至「設定」中兌換我的邀請碼，我們雙方都能各自獲得 10 億枚 Muse 代幣。&lt;/p&gt;
-&lt;p&gt;代碼：DFBR4L&lt;/p&gt;
-&lt;p&gt;https://muse.ai/join&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;📄 原文出處：&lt;a href="https://cofacts.tw/article/34v13xpqymu68"&gt;Cofacts 真的假的&lt;/a&gt;&lt;br/&gt;⚖️ 授權條款：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）&lt;br/&gt;須署名並以相同方式分享（CC BY-SA 4.0）；資料由公民協作產生、真偽由社群查核，公開轉載前請自行到 cofacts.tw 確認最新授權條款。&lt;br/&gt;本文由程式自動整理轉載，如有出入一律以原文為準。&lt;/p&gt;</content>
-    <link href="https://cofacts.tw/article/34v13xpqymu68"/>
-    <summary>快來試試專屬個人 AI 助理 Muse！只要在加入後的 48 小時內至「設定」中兌換我的邀請碼，我們雙方都能各自獲得 10 億枚 Muse 代幣。</summary>
-    <published>2026-12-11T05:50:47.935000+00:00</published>
   </entry>
 </feed>
