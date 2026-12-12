@@ -146,6 +146,34 @@ Katanya, aspek keselamatan juga perlu diberi perhatian bagi memastikan pengguna 
 
 
 ---
+## Ribuan masyarakat Cina hadiri ceramah penutup kempen Abang Johari malam ini - TVS
+
+*2026-12-11 14:50*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-11T225012.304.jpg&q=75)
+
+KUCHING, 11 Dis: Pengerusi Gabungan Parti Sarawak (GPS), Datuk Patinggi Tan Sri Abang Johari Tun Openg mengakhiri kempen GPS bagi Pilihan Raya Umum (PRU) Dewan Undangan Negeri (DUN) Sarawak Ke-13 menerusi Ceramah Mega bersama komponen GPS, Parti Rakyat Bersatu Sarawak (SUPP) yang menghimpunkan ribuan komuniti Cina di Saradise, malam ini.
+
+Kehadiran masyarakat berbilang latar belakang pada ceramah berkenaan turut menjadi platform untuk Abang Johari menyampaikan mesej perpaduan serta menegaskan komitmen kerajaan negeri dalam memastikan kepentingan semua kaum terus diberi perhatian.
+
+Dalam ucapannya, beliau menekankan bahawa kepelbagaian kaum merupakan kekuatan Sarawak yang perlu terus dipelihara.
+
+Beliau turut menyentuh komitmen kerajaan negeri terhadap pembangunan pendidikan Cina menerusi bantuan berjumlah RM30 juta, merangkumi RM10 juta untuk sekolah rendah dan tambahan RM20 juta.
+
+Menurut Abang Johari, kepelbagaian masyarakat di Sarawak turut menuntut pendekatan yang inklusif dalam mengiktiraf latar belakang serta keperluan setiap komuniti.
+
+Beliau turut menyentuh pengiktirafan Sarawak terhadap Sijil Peperiksaan Bersepadu (UEC), sebagai antara aspek yang mencerminkan pendekatan negeri dalam menghargai kepelbagaian sistem pendidikan.
+
+“Sarawak sahaja yang mengiktirafnya. Jika kamu lulus UEC, kamu boleh melanjutkan pengajian di Universiti Sarawak secara percuma,” kata Abang Johari.
+
+Ceramah Mega bersama SUPP di Saradise itu merupakan antara acara utama GPS pada malam terakhir kempen PRU DUN Sarawak Ke-13, sebelum pengundi keluar menunaikan tanggungjawab pada hari pengundian.
+
+Kehadiran Abang Johari bersama komuniti Cina pada acara berkenaan turut memberi ruang kepada beliau menyampaikan mesej mengenai perpaduan, pendidikan dan hala tuju pembangunan Sarawak. -TVS
+
+> 原文出處：[Ribuan masyarakat Cina hadiri ceramah penutup kempen Abang Johari malam ini - TVS](https://www.tvsarawak.my/2026/12/11/ribuan-masyarakat-cina-hadiri-ceramah-penutup-kempen-abang-johari-malam-ini/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
 ## Sarawak sasar hasilkan 5,000 tan metrik metanol sehari - TVS
 
 *2026-12-11 06:00*
@@ -198,52 +226,28 @@ Beliau berkata, keupayaan menjana pendapatan sendiri juga membolehkan Sarawak me
 
 
 ---
-## Ribuan masyarakat Cina hadiri ceramah penutup kempen Abang Johari malam ini - TVS
+## Kerajaan Sarawak sedia ambil alih bekas jalan balak di Limbang, Lawas - TVS
 
-*2026-12-11 14:50*
+*2026-12-11 12:36*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-11T225012.304.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX1-AWANG-TENGAH-JALAN-BALAK-LIMBANG-20261211-YAZID.jpg&q=75)
 
-KUCHING, 11 Dis: Pengerusi Gabungan Parti Sarawak (GPS), Datuk Patinggi Tan Sri Abang Johari Tun Openg mengakhiri kempen GPS bagi Pilihan Raya Umum (PRU) Dewan Undangan Negeri (DUN) Sarawak Ke-13 menerusi Ceramah Mega bersama komponen GPS, Parti Rakyat Bersatu Sarawak (SUPP) yang menghimpunkan ribuan komuniti Cina di Saradise, malam ini.
+LIMBANG, 11 Dis: Kerajaan Sarawak bersedia mengambil alih bekas jalan balak di kawasan Limbang dan Lawas bagi meningkatkan kemudahan perhubungan serta akses penduduk, khususnya di kawasan luar bandar.
 
-Kehadiran masyarakat berbilang latar belakang pada ceramah berkenaan turut menjadi platform untuk Abang Johari menyampaikan mesej perpaduan serta menegaskan komitmen kerajaan negeri dalam memastikan kepentingan semua kaum terus diberi perhatian.
+Timbalan Premier Sarawak, Datuk Amar Awang Tengah Ali Hasan berkata, keputusan itu telah dibuat oleh Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg sebelum pembubaran Dewan Undangan Negeri (DUN) dan pelaksanaannya akan dilakukan secara berperingkat.
 
-Dalam ucapannya, beliau menekankan bahawa kepelbagaian kaum merupakan kekuatan Sarawak yang perlu terus dipelihara.
+“Semasa kita Konvensyen PBB di Miri, melibatkan semua kawasan utara, beliau mengulangi lagi bahawa kalau kita diberi mandat dalam pilihan raya ini, ini sudah diputuskan sebelum pembubaran DUN. Kerajaan Negeri sanggup untuk membiayai, meningkatkan jalan-jalan balak.
 
-Beliau turut menyentuh komitmen kerajaan negeri terhadap pembangunan pendidikan Cina menerusi bantuan berjumlah RM30 juta, merangkumi RM10 juta untuk sekolah rendah dan tambahan RM20 juta.
+“Dia sebut di kawasan Baram. Saya beritahu dia, kami di Limbang, di Lawas pun sama, kami juga memerlukan. Ya, masukkan Limbang dan Lawas,” katanya.
 
-Menurut Abang Johari, kepelbagaian masyarakat di Sarawak turut menuntut pendekatan yang inklusif dalam mengiktiraf latar belakang serta keperluan setiap komuniti.
+Beliau berkata demikian ketika berucap pada Program Pemimpin Bersama Masyarakat di Long Napir, di sini hari ini.
 
-Beliau turut menyentuh pengiktirafan Sarawak terhadap Sijil Peperiksaan Bersepadu (UEC), sebagai antara aspek yang mencerminkan pendekatan negeri dalam menghargai kepelbagaian sistem pendidikan.
+Menurut beliau, kepentingan jalan balak amat dirasai penduduk, khususnya ketika membawa masuk bahan binaan dan keperluan lain ke kawasan pedalaman.
 
-“Sarawak sahaja yang mengiktirafnya. Jika kamu lulus UEC, kamu boleh melanjutkan pengajian di Universiti Sarawak secara percuma,” kata Abang Johari.
+Jelasnya, pengalaman menggunakan laluan berkenaan bagi mengangkut simen serta bahan binaan untuk pembinaan rumah kampung membuktikan kepentingan infrastruktur jalan yang lebih baik kepada masyarakat.
 
-Ceramah Mega bersama SUPP di Saradise itu merupakan antara acara utama GPS pada malam terakhir kempen PRU DUN Sarawak Ke-13, sebelum pengundi keluar menunaikan tanggungjawab pada hari pengundian.
+Beliau berkata, usaha menaik taraf kemudahan jalan itu merupakan antara komitmen kerajaan negeri sekiranya Gabungan Parti Sarawak (GPS) diberikan mandat untuk terus mentadbir Sarawak.
 
-Kehadiran Abang Johari bersama komuniti Cina pada acara berkenaan turut memberi ruang kepada beliau menyampaikan mesej mengenai perpaduan, pendidikan dan hala tuju pembangunan Sarawak. -TVS
+Katanya, komitmen berkenaan selaras dengan aspirasi kerajaan negeri untuk memastikan pembangunan dan kesejahteraan dapat dinikmati semua lapisan masyarakat. – TVS
 
-> 原文出處：[Ribuan masyarakat Cina hadiri ceramah penutup kempen Abang Johari malam ini - TVS](https://www.tvsarawak.my/2026/12/11/ribuan-masyarakat-cina-hadiri-ceramah-penutup-kempen-abang-johari-malam-ini/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-## Loji Hidrogen Rembus mampu hasilkan lima tan sehari - TVS
-
-*2026-12-11 09:14*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-11T171322.749.jpg&q=75)
-
-SAMARAHAN, 11 Dis: Loji hidrogen di Rembus, Samarahan berupaya menghasilkan sehingga lima tan hidrogen sehari bagi memenuhi keperluan operasi Sistem Transit Aliran Autonomi (ART), selain membekalkan lebihan pengeluaran kepada kenderaan lain yang menggunakan teknologi sel bahan api (fuel cell).
-
-Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, kapasiti pengeluaran loji berkenaan mencukupi untuk menyokong operasi ART, sekali gus membuka peluang penggunaan hidrogen dalam sektor pengangkutan yang lebih luas.
-
-Menurut beliau, lebihan bekalan hidrogen yang dihasilkan turut boleh dimanfaatkan oleh kenderaan lain yang menggunakan teknologi berkenaan.
-
-“Pengeluaran hidrogen di Rembus ini ialah satu hari lima tan. Hidrogen ini diukur dalam kilogram, tetapi pengeluaran ini cukup untuk ART dan ada lebihan pula yang boleh digunakan oleh kenderaan yang mempunyai teknologi fuel cell,” katanya.
-
-Beliau berkata demikian selepas mengadakan lawatan dan menyertai ujian percubaan ART dari Rembus ke Summer Mall, Samarahan, hari ini.
-
-Abang Johari berkata, pengeluaran hidrogen di loji berkenaan dilaksanakan menerusi kerjasama syarikat tempatan bersama Perbadanan Pembangunan Ekonomi Sarawak (SEDC), sekali gus menyokong pembangunan keupayaan pengeluaran hidrogen sendiri di Sarawak.
-
-Menurutnya, kemudahan itu merupakan antara komponen penting dalam menyokong pelaksanaan sistem pengangkutan awam ART yang menggunakan hidrogen sebagai sumber tenaga. -TVS
-
-> 原文出處：[Loji Hidrogen Rembus mampu hasilkan lima tan sehari - TVS](https://www.tvsarawak.my/2026/12/11/loji-hidrogen-rembus-mampu-hasilkan-lima-tan-sehari/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[Kerajaan Sarawak sedia ambil alih bekas jalan balak di Limbang, Lawas - TVS](https://www.tvsarawak.my/2026/12/11/kerajaan-sarawak-sedia-ambil-alih-bekas-jalan-balak-di-limbang-lawas/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾

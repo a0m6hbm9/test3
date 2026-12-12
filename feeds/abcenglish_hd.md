@@ -1,3 +1,13 @@
+## Canberra doctors speak out as report finds allegations 'unsubstantiated'
+
+*2026-12-12 02:22｜Jade Toomey*
+
+Cardiologists at the centre of a years-long campaign at Canberra Hospital have spoken publicly for the first time about the impact of unsubstantiated allegations against them.
+
+> 原文出處：[Canberra doctors speak out as report finds allegations 'unsubstantiated'](https://www.abc.net.au/news/2026-12-12/cardiologists-speak-following-report-into-allegations/107491678)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Live: Aussies desperate for wickets as Black Caps build lead on day four
 
 *2026-12-12 01:53｜Chris De Silva, Henry Hanson, and Dean Bilton*
@@ -68,13 +78,13 @@ The Augusta Margaret River Shire may wind back lower speed limits on several roa
 
 
 ---
-## Live: Anthony Joshua and Tyson Fury finally in the ring after years of build-up
+## Live: Welsh crowd jeers as Anthony Joshua-Tyson Fury fight doesn't live up to hype
 
 *2026-12-11 22:56｜Jon Healy*
 
 Anthony Joshua and Tyson Fury are finally in the ring together after years circling each other in the heavyweight boxing division. Follow live.
 
-> 原文出處：[Live: Anthony Joshua and Tyson Fury finally in the ring after years of build-up](https://www.abc.net.au/news/2026-12-12/anthony-joshua-tyson-fury-boxing-fight-live-blog/107491448)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Live: Welsh crowd jeers as Anthony Joshua-Tyson Fury fight doesn't live up to hype](https://www.abc.net.au/news/2026-12-12/anthony-joshua-tyson-fury-boxing-fight-live-blog/107491448)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -235,13 +245,3 @@ The NSW independent regulator has shut down a Wollongong early learning centre f
 Lauren Ryan adds another national title to her tally at the Zatopek:10 meet, just a week after rubbing shoulders with some of the world's best golfers at the Australian Open.
 
 > 原文出處：[This world-class Aussie long-distance runner is also a golf content creator](https://www.abc.net.au/news/2026-12-12/athletics-zatopek-10-lauren-ryan-seth-o-donnell-melbourne/107491664)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## What you need to know about cuts to the home battery rebate
-
-*2026-12-11 19:11｜Nathan Morris and Daniel Mercer*
-
-The Cheaper Home Batteries Program has been tightened to save $3 billion, with larger cuts for larger batteries. Here's what has changed and when those changes will kick in.
-
-> 原文出處：[What you need to know about cuts to the home battery rebate](https://www.abc.net.au/news/2026-12-12/home-battery-rebate-whats-changing/107485366)｜授權：版權屬澳洲廣播公司（ABC）及公眾
