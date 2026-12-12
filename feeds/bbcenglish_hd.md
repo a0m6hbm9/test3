@@ -128,6 +128,16 @@ Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,
 
 
 ---
+### Boy, 17, arrested after two die in four-vehicle crash
+
+*2026-12-12 19:55*
+
+A 17-year-old boy is arrested on suspicion of causing death by dangerous driving, say police.
+
+> 原文出處：[Boy, 17, arrested after two die in four-vehicle crash](https://www.bbc.co.uk/news/articles/c6jd7494ynp8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ### Sports presenter Mike Bushell leaving BBC after 37 years
 
 *2026-12-12 11:48*
@@ -145,16 +155,6 @@ Bushell has spent 25 years as a sports present on BBC Breakfast and 37 years at 
 Rather than stopping all fluid intake two hours before surgery, most patients will now be allowed to sip water right up to going under the knife, say new guidelines.
 
 > 原文出處：[Outdated 'no water' advice for surgery patients scrapped by NHS](https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-### Parents want answers over death of baby sent home from hospital twice
-
-*2026-12-12 14:05*
-
-The baby's father says doctors thought his son had flu and a heat rash and sent him home.
-
-> 原文出處：[Parents want answers over death of baby sent home from hospital twice](https://www.bbc.co.uk/news/articles/c81dvyl5w21qo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -248,13 +248,13 @@ Manchester City's dramatic 3-3 draw against Chelsea sums up Enzo Maresca's side'
 
 
 ---
-### Rogers and Palmer shine against former club - Man City v Chelsea player ratings
+### More glory for Greaves with dominant win over Wade
 
-*2026-12-12 19:34*
+*2026-12-12 22:35*
 
-How Manchester City and Chelsea players rated in their thrilling 3-3 Premier League match.
+Beau Greaves dominates James Wade 3-0 for her first World Darts Championship victory, while scratch golfer Jack Drayton makes a dream debut.
 
-> 原文出處：[Rogers and Palmer shine against former club - Man City v Chelsea player ratings](https://www.bbc.co.uk/sport/football/articles/cme394w56vr9o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[More glory for Greaves with dominant win over Wade](https://www.bbc.co.uk/sport/darts/articles/crq5v600x54zo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -268,13 +268,13 @@ Liverpool failed to score at Anfield for the fourth time in the Premier League t
 
 
 ---
-### Drayton enjoys dream debut after ditching golf for darts
+### Superb Sale beat Leinster in Dublin in Champions Cup thriller
 
-*2026-12-12 17:32*
+*2026-12-12 19:25*
 
-Scratch golfer Jack Drayton makes dream debut at the World Darts Championship with 3-0 win over Cameron Menzies as 16-year-old Kaya Baysal impresses in defeat
+Sale Sharks produce a superb performance to stun Leinster and hand the Irish province a rare Champions Cup pool stage loss in a thrilling pool one contest in Dublin.
 
-> 原文出處：[Drayton enjoys dream debut after ditching golf for darts](https://www.bbc.co.uk/sport/darts/articles/crq5v600x54zo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Superb Sale beat Leinster in Dublin in Champions Cup thriller](https://www.bbc.co.uk/sport/rugby-union/articles/cr9304v4vqzjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -288,10 +288,20 @@ Brentford defender Keane Lewis-Potter caps an eye-catching display against Fulha
 
 
 ---
-### Superb Sale stun Leinster in Champions Cup thriller
+### 'Pathetic' and 'humiliating' - pressure increases on O'Neil after loss
 
-*2026-12-12 19:25*
+*2026-12-12 18:51*
 
-Sale Sharks produce a superb performance to stun Leinster and hand the Irish province a rare Champions Cup pool stage loss in a thrilling pool one contest in Dublin.
+Ipswich's defending against Newcastle is described as "pathetic" and "humiliating" as pressure increases on boss Gary O'Neil following their latest loss.
 
-> 原文出處：[Superb Sale stun Leinster in Champions Cup thriller](https://www.bbc.co.uk/sport/rugby-union/articles/cr9304v4vqzjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：['Pathetic' and 'humiliating' - pressure increases on O'Neil after loss](https://www.bbc.co.uk/sport/football/articles/cx7v2g0p706zo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+### Rogers and Palmer shine against former club - Man City v Chelsea player ratings
+
+*2026-12-12 19:34*
+
+How Manchester City and Chelsea players rated in their thrilling 3-3 Premier League match.
+
+> 原文出處：[Rogers and Palmer shine against former club - Man City v Chelsea player ratings](https://www.bbc.co.uk/sport/football/articles/cme394w56vr9o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾

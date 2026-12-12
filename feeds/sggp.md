@@ -124,6 +124,20 @@
 
 
 ---
+### G20为越美合作开辟新空间
+
+*2026-12-13 06:01*
+
+据越通社报道，应美国总统唐纳德·特朗普邀请，越南党中央总书记、国家主席苏林将于12月12日至15日率领越南高级代表团出席2026年二十国集团（G20）领导人峰会，并在美国开展双边活动。
+
+![美国“斯特赖克”M1256A1装甲车在室外展区公开展示。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fanh-dsc-9562-7432-9336-155-5143.jpg&q=75)
+
+2026年越南国际防务展多国的先进武器装备集中亮相，令观众大饱眼福
+
+> 原文出處：[G20为越美合作开辟新空间](https://cn.sggp.org.vn/g20%E4%B8%BA%E8%B6%8A%E7%BE%8E%E5%90%88%E4%BD%9C%E5%BC%80%E8%BE%9F%E6%96%B0%E7%A9%BA%E9%97%B4-post147605.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ### 越南2026年国际防务展赢得国际合作伙伴好评
 
 *2026-12-12 20:30*
@@ -219,20 +233,6 @@
 《西贡解放报》、《年轻人电子报》和胡志明市广播电视台获评2026年新闻数字化转型出色等级
 
 > 原文出處：[正确认识欠税暂缓出境规定 助力海外侨胞安心回国过年](https://cn.sggp.org.vn/%E6%AD%A3%E7%A1%AE%E8%AE%A4%E8%AF%86%E6%AC%A0%E7%A8%8E%E6%9A%82%E7%BC%93%E5%87%BA%E5%A2%83%E8%A7%84%E5%AE%9A-%E5%8A%A9%E5%8A%9B%E6%B5%B7%E5%A4%96%E4%BE%A8%E8%83%9E%E5%AE%89%E5%BF%83%E5%9B%9E%E5%9B%BD%E8%BF%87%E5%B9%B4-post147615.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-### 泽连斯基与特朗普通话 敦促美方持续援助
-
-*2026-12-12 16:24*
-
-据新华社报道，乌克兰总统泽连斯基12月11日晚说，他与美国总统特朗普进行了一次“重要通话”，乌方支持特朗普提出的“节日停火”，同时敦促美方持续对乌提供援助，尤其是“爱国者”防空系统。
-
-![越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg&q=75)
-
-越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
-
-> 原文出處：[泽连斯基与特朗普通话 敦促美方持续援助](https://cn.sggp.org.vn/%E6%B3%BD%E8%BF%9E%E6%96%AF%E5%9F%BA%E4%B8%8E%E7%89%B9%E6%9C%97%E6%99%AE%E9%80%9A%E8%AF%9D-%E6%95%A6%E4%BF%83%E7%BE%8E%E6%96%B9%E6%8C%81%E7%BB%AD%E6%8F%B4%E5%8A%A9-post147617.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -334,6 +334,20 @@
 
 
 ---
+### 泽连斯基与特朗普通话 敦促美方持续援助
+
+*2026-12-12 16:24*
+
+据新华社报道，乌克兰总统泽连斯基12月11日晚说，他与美国总统特朗普进行了一次“重要通话”，乌方支持特朗普提出的“节日停火”，同时敦促美方持续对乌提供援助，尤其是“爱国者”防空系统。
+
+![越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg&q=75)
+
+越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
+
+> 原文出處：[泽连斯基与特朗普通话 敦促美方持续援助](https://cn.sggp.org.vn/%E6%B3%BD%E8%BF%9E%E6%96%AF%E5%9F%BA%E4%B8%8E%E7%89%B9%E6%9C%97%E6%99%AE%E9%80%9A%E8%AF%9D-%E6%95%A6%E4%BF%83%E7%BE%8E%E6%96%B9%E6%8C%81%E7%BB%AD%E6%8F%B4%E5%8A%A9-post147617.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ### 美国马里兰州因网络攻击进入紧急状态
 
 *2026-12-12 16:18*
@@ -387,20 +401,6 @@
 《西贡解放报》、《年轻人电子报》和胡志明市广播电视台获评2026年新闻数字化转型出色等级
 
 > 原文出處：[筹集逾540亿元助力山区与海岛青少年成长](https://cn.sggp.org.vn/%E7%AD%B9%E9%9B%86%E9%80%BE540%E4%BA%BF%E5%85%83%E5%8A%A9%E5%8A%9B%E5%B1%B1%E5%8C%BA%E4%B8%8E%E6%B5%B7%E5%B2%9B%E9%9D%92%E5%B0%91%E5%B9%B4%E6%88%90%E9%95%BF-post147610.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-### 2026年越南数字内容创作奖：弘扬数字内容创作中的正向价值
-
-*2026-12-12 14:00*
-
-据越通社報道，12月11日晚，以“活出精彩”为主题的2026年越南数字内容创作奖（Vietnam iContent Awards 2026）颁奖典礼在胡志明市举行，旨在表彰在数字内容创作领域表现突出、积极履行社会责任，并为传播越南文化、展现越南风土人情作出积极贡献的个人和组织。
-
-![国内外游客纷纷前来探访宣光省龙鼓乡倮倮寨的建筑风貌、自然景观与传统文化之美。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_11_26%2Fpotal-khong-co-vung-cam-trong-quan-ly-xay-dung-giu-gin-ban-sac-lo-lo-chai-4931-5026.jpg&q=75)
-
-贯彻落实党中央总书记、国家主席苏林重要指示：将文化发展精神融入山区与边境地区实践
-
-> 原文出處：[2026年越南数字内容创作奖：弘扬数字内容创作中的正向价值](https://cn.sggp.org.vn/2026%E5%B9%B4%E8%B6%8A%E5%8D%97%E6%95%B0%E5%AD%97%E5%86%85%E5%AE%B9%E5%88%9B%E4%BD%9C%E5%A5%96%E5%BC%98%E6%89%AC%E6%95%B0%E5%AD%97%E5%86%85%E5%AE%B9%E5%88%9B%E4%BD%9C%E4%B8%AD%E7%9A%84%E6%AD%A3%E5%90%91%E4%BB%B7%E5%80%BC-post147604.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -693,6 +693,20 @@ Viettel启用两座AI专用数据中心，进一步完善数字基础设施
 12月11日美元汇率：Vietcombank银行、BIDV银行同步上调牌价
 
 > 原文出處：[越南成为韩国医疗产业海外扩张的第二大目的地](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E6%88%90%E4%B8%BA%E9%9F%A9%E5%9B%BD%E5%8C%BB%E7%96%97%E4%BA%A7%E4%B8%9A%E6%B5%B7%E5%A4%96%E6%89%A9%E5%BC%A0%E7%9A%84%E7%AC%AC%E4%BA%8C%E5%A4%A7%E7%9B%AE%E7%9A%84%E5%9C%B0-post147371.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+### 2026年越南数字内容创作奖：弘扬数字内容创作中的正向价值
+
+*2026-12-12 14:00*
+
+据越通社報道，12月11日晚，以“活出精彩”为主题的2026年越南数字内容创作奖（Vietnam iContent Awards 2026）颁奖典礼在胡志明市举行，旨在表彰在数字内容创作领域表现突出、积极履行社会责任，并为传播越南文化、展现越南风土人情作出积极贡献的个人和组织。
+
+![国内外游客纷纷前来探访宣光省龙鼓乡倮倮寨的建筑风貌、自然景观与传统文化之美。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_11_26%2Fpotal-khong-co-vung-cam-trong-quan-ly-xay-dung-giu-gin-ban-sac-lo-lo-chai-4931-5026.jpg&q=75)
+
+贯彻落实党中央总书记、国家主席苏林重要指示：将文化发展精神融入山区与边境地区实践
+
+> 原文出處：[2026年越南数字内容创作奖：弘扬数字内容创作中的正向价值](https://cn.sggp.org.vn/2026%E5%B9%B4%E8%B6%8A%E5%8D%97%E6%95%B0%E5%AD%97%E5%86%85%E5%AE%B9%E5%88%9B%E4%BD%9C%E5%A5%96%E5%BC%98%E6%89%AC%E6%95%B0%E5%AD%97%E5%86%85%E5%AE%B9%E5%88%9B%E4%BD%9C%E4%B8%AD%E7%9A%84%E6%AD%A3%E5%90%91%E4%BB%B7%E5%80%BC-post147604.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---

@@ -1,3 +1,13 @@
+### India, Canada end trade talks to cut tariffs, Carney says
+
+*2026-12-12 22:24*
+
+Prime ministers Mark Carney and Narendra Modi announced the conclusion of talks over a free trade agreement that will cut or eliminate tariffs on 95% of trade. DW has more.
+
+> 原文出處：[India, Canada end trade talks to cut tariffs, Carney says](https://www.dw.com/en/india-canada-end-trade-talks-to-cut-tariffs-carney-says/live-80206533?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ### In Gaza, Morocco balances ties with Israel and aid for Palestinians
 
 *2026-12-12 20:46*
@@ -135,16 +145,6 @@ Marine Le Pen, head of the right-populist National Rally party, is topping the p
 As El Niño persists, its impacts multiply. Some of the latest include flooding in California and shrinking rivers in the Amazon.
 
 > 原文出處：[El Niño has hit hard from California to the Amazon — and it's not over](https://www.dw.com/en/el-ni%C3%B1o-has-hit-hard-from-california-to-the-amazon-and-it-s-not-over/a-80191976?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-### India news: Modi's Toronto rally draws thousands, also protesters
-
-*2026-12-12 05:29*
-
-Indian Prime Minister Narendra Modi praised Canadian counterpart Mark Carney for rebuilding relations as thousands gathered in Toronto, while Sikh protesters denounced his visit.
-
-> 原文出處：[India news: Modi's Toronto rally draws thousands, also protesters](https://www.dw.com/en/india-news-modi-s-toronto-rally-draws-thousands-also-protesters/live-80206533?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

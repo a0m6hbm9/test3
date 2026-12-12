@@ -2,6 +2,8 @@
 
 *2026-12-12*
 
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Faff7d89d6b9e9e3ce52269809676cb0a.webp&q=75)
+
 2026年十二月12日 周六 18:09
 
 阿尔及尔——根据共和国总统府发布的一份公报，共和国总统阿卜杜勒马吉德·特本先生于周六解除奥马尔·雷卡什先生（Omar Rekkache）国家投资促进局（AAPI）局长的职务，并责成总理任命一名临时局长，负责该机构的管理工作。
@@ -46,6 +48,8 @@
 
 *2026-12-12*
 
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F6f8adefd2bbe0572e9daf3ddcd08a2d4.webp&q=75)
+
 阿尔及利亚在环境保护方面的经验获得联合国、非洲联盟和阿拉伯国家联盟的赞扬
 
 2026年十二月12日 周六 19:51
@@ -88,6 +92,8 @@
 
 *2026-12-12*
 
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F634eb4b087dfcc9ba22e067fec0ce3b9.webp&q=75)
+
 中国全国人民代表大会常务委员会委员长开始对阿尔及利亚进行访问
 
 2026年十二月12日 周六 19:19
@@ -102,6 +108,8 @@
 
 *2026-12-12*
 
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F20d2d73cc4a3807189d14d6052bceb51.webp&q=75)
+
 阿尔及利亚参加非洲联盟常驻代表委员会第53届常规会议的工作
 
 2026年十二月12日 周六 17:59
@@ -115,6 +123,8 @@
 ### 在阿尔及尔，“阿尔及利亚与非洲关系的文明与精神层面”国际会议正式开幕
 
 *2026-12-12*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fdac801d2e985d94cb884e67535112279.webp&q=75)
 
 在阿尔及尔，“阿尔及利亚与非洲关系的文明与精神层面”国际会议正式开幕
 

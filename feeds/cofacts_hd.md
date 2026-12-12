@@ -1,3 +1,25 @@
+### 您已受邀加入“愛心以善為本計劃☁️”。請訪問以下鏈接，加入該OpenChat。
+
+*2026-12-12 22:54｜Cofacts 真的假的（社群查核資料）*
+
+您已受邀加入“愛心以善為本計劃☁️”。請訪問以下鏈接，加入該OpenChat。
+
+https://line.me/ti/g2/cKFPtZd8F_ZXsr3rKHAkcI9yANNXwL32st7j3Q?utm_source=invitation&utm_medium=link_copy&utm_campaign=default
+
+> 原文出處：[您已受邀加入“愛心以善為本計劃☁️”。請訪問以下鏈接，加入該OpenChat。](https://cofacts.tw/article/1t5qa1c5rqfxf)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+### https://www.facebook.com/share/v/1EUUiC7KKp/
+
+*2026-12-12 22:00｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/1EUUiC7KKp/
+
+> 原文出處：[https://www.facebook.com/share/v/1EUUiC7KKp/](https://cofacts.tw/article/2ywjuj0oo28jf)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ### AI直播解密 免費雙書
 
 *2026-12-12 21:43｜Cofacts 真的假的（社群查核資料）*
@@ -2465,23 +2487,3 @@ https://www.facebook.com/share/v/1Cx6nQyhmN/
 https://youtube.com/shorts/u8EC7oA1OKk?si=eR8RS-nWC8dY6BvA
 
 > 原文出處：[https://youtube.com/shorts/u8EC7oA1OKk?si=eR8RS-nWC8dY6BvA](https://cofacts.tw/article/3upjjigyuw632)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-### https://youtu.be/cveY-i4IORo?si=vsD-nuMAeZ7b8V7p
-
-*2026-12-11 12:14｜Cofacts 真的假的（社群查核資料）*
-
-https://youtu.be/cveY-i4IORo?si=vsD-nuMAeZ7b8V7p
-
-> 原文出處：[https://youtu.be/cveY-i4IORo?si=vsD-nuMAeZ7b8V7p](https://cofacts.tw/article/31uq94lfpd9l8)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-### https://youtube.com/shorts/nxVMBcZBBOA?si=Pvzb8jlGepg5PY2d
-
-*2026-12-11 11:52｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/nxVMBcZBBOA?si=Pvzb8jlGepg5PY2d
-
-> 原文出處：[https://youtube.com/shorts/nxVMBcZBBOA?si=Pvzb8jlGepg5PY2d](https://cofacts.tw/article/1pwkyx6op18ax)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

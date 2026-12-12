@@ -1,3 +1,23 @@
+### SBS廣東話新聞（2026 年 12 月 13 日）
+
+*2026-12-13 09:41*
+
+2026 年 12 月 13 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[SBS廣東話新聞（2026 年 12 月 13 日）](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantponese-new-bulletin-20261213/008qdka39)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+### 【創業搵食GUIDE】如何安全參與公司聖誕派對？打工仔必知注意事項
+
+*2026-12-13 09:15*
+
+公司聖誕派對結束後，同事私下繼續聚會，期間如果發生意外，僱主仍然需要負責嗎？今集【創業搵食GUIDE】探討非正式聚會涉及的職場責任，以及員工應注意的事項。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[【創業搵食GUIDE】如何安全參與公司聖誕派對？打工仔必知注意事項](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/20261213-career-kickstart-guide-dec-ep46/80mj4wsfp)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
 ### 【特色蛋糕】清香豆腐芝士蛋糕
 
 *2026-12-13 07:00*
@@ -975,23 +995,3 @@ Learn everyday English for asking about accessibility and access needs at an eve
 2026 年 12 月 1 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[SBS廣東話新聞（2026 年 12 月 1 日）](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-new-bulletin-20261201/rvb5hcnx3)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-### SBS九點半新聞 (2026 年 12 月 1 日)
-
-*2026-12-01 09:33*
-
-2026 年 12 月 1 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[SBS九點半新聞 (2026 年 12 月 1 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-930news-01122026/wlqn2pqam)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-### 達爾文重推消費券計劃刺激消費
-
-*2026-12-01 09:28*
-
-今集【澳洲專線】，達爾文通訊員伍妙嬋和鄺美玲為大家報道達爾文重推 myDarwin 消費券計劃，希望刺激年底消費。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[達爾文重推消費券計劃刺激消費](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/darwin-relaunches-mydarwin-voucher-scheme-to-boost-spending/p9f8ms7k1)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾

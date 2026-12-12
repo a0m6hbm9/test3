@@ -1,3 +1,33 @@
+### Parents urged to avoid dangerous e-bikes and e-scooters as Christmas gifts
+
+*2026-12-12 22:30｜Gavin McGrath*
+
+Many teens would have an e-scooter or e-bike at the top of their Christmas wish list. Experts say they can be dangerous and are, in many cases, illegal.
+
+> 原文出處：[Parents urged to avoid dangerous e-bikes and e-scooters as Christmas gifts](https://www.abc.net.au/news/2026-12-13/parents-urged-to-avoid-dangerous-illegal-ebikes-and-escooters/107487922)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+### Breaking: Two people dead, three critical after Sydney music festival
+
+*2026-12-12 22:20*
+
+Two men are dead and three people are in critical condition after attending Epik music festival last night.
+
+> 原文出處：[Breaking: Two people dead, three critical after Sydney music festival](https://www.abc.net.au/news/2026-12-13/nsw-two-die-three-critically-ill-epik-music-festival-/107493830)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+### Basil variant emerges as potential holy grail weed control
+
+*2026-12-12 21:59｜Tayla Larsen*
+
+First-time Queensland mango farmers say they have stumbled across a new crop with a surprising potential use.
+
+> 原文出處：[Basil variant emerges as potential holy grail weed control](https://www.abc.net.au/news/rural/2026-12-13/holy-basil-potential-weed-control-giant-rat-tail-grass-qld/107471016)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ### Backup ambulance defibrillators rolled out as paused model investigated
 
 *2026-12-12 21:35｜Rachael Merritt*
@@ -38,13 +68,13 @@ David Crisafulli has again refused to release the results of taxpayer-funded mar
 
 
 ---
-### Frog's Hollow was Brisbane's first Chinatown and forgotten red-light district
+### The tale of Brisbane's seedy, forgotten red-light district
 
 *2026-12-12 21:09｜Jordan Bissell*
 
 The area formerly known as Frog's Hollow is now home to trendy cafes, bookshops and office buildings, but it once had a seedy reputation and was associated with "moral decay".
 
-> 原文出處：[Frog's Hollow was Brisbane's first Chinatown and forgotten red-light district](https://www.abc.net.au/news/2026-12-13/qld-frogs-hollow-history-brisbane/107471188)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[The tale of Brisbane's seedy, forgotten red-light district](https://www.abc.net.au/news/2026-12-13/qld-frogs-hollow-history-brisbane/107471188)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -128,13 +158,13 @@ There has been no sign of the vulnerable long-nosed potoroo in the Grampians (Ga
 
 
 ---
-### Malaysian 'vigilante content' creators join anti-Rohingya social media pile-on
+### Why Malaysian influencers are filming and confronting refugees
 
 *2026-12-12 18:55｜Will Jackson*
 
 Amid growing resentment and hostility towards Malaysia's refugee population, "vigilante content" creators are posting videos of themselves confronting and scolding Rohingya.
 
-> 原文出處：[Malaysian 'vigilante content' creators join anti-Rohingya social media pile-on](https://www.abc.net.au/news/2026-12-13/anti-rohingya-vigilante-content-creators-malaysia/107436492)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Why Malaysian influencers are filming and confronting refugees](https://www.abc.net.au/news/2026-12-13/anti-rohingya-vigilante-content-creators-malaysia/107436492)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -168,16 +198,6 @@ The flood of hacks sweeping across Australia and the rest of the world is being 
 
 
 ---
-### Twenty years later, we check in on the Choir of Hard Knocks
-
-*2026-12-12 18:30｜Anastasia Safioleas*
-
-Trauma, disadvantage and a love of music brought the Choir of Hard Knocks together when we first met them in 2006. The choir "family" remains as committed as ever to making sure every voice is heard.
-
-> 原文出處：[Twenty years later, we check in on the Choir of Hard Knocks](https://www.abc.net.au/news/2026-12-13/choir-of-hard-knocks-20-years-later/107420000)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
 ### ABC Wordage quiz: Scenes of summer
 
 *2026-12-12 18:30｜Lincoln Archer*
@@ -198,6 +218,16 @@ Kristen Stewart is a big fan of Big Girls Don't Cry, Paloma Schneideman's award-
 
 
 ---
+### Twenty years later, we check in on the Choir of Hard Knocks
+
+*2026-12-12 18:30｜Anastasia Safioleas*
+
+Trauma, disadvantage and a love of music brought the Choir of Hard Knocks together when we first met them in 2006. The choir "family" remains as committed as ever to making sure every voice is heard.
+
+> 原文出處：[Twenty years later, we check in on the Choir of Hard Knocks](https://www.abc.net.au/news/2026-12-13/choir-of-hard-knocks-20-years-later/107420000)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ### Despite a sluggish first year, Australia’s social media ban is gaining fans
 
 *2026-12-12 18:00｜Clare Armstrong*
@@ -215,33 +245,3 @@ Data from the first year of Australia’s landmark youth social media ban is not
 Boutique brand Fiji Water has come under criticism for exporting hundreds of millions of litres of water as Fiji suffers through an El Niño-induced drought — a system that climate scientists say is "extraordinary".
 
 > 原文出處：[Fiji exports 'Earth's finest water' as almost 100 communities run dry](https://www.abc.net.au/news/2026-12-13/pacific-el-nino-drought-fiji-water/107456062)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-### The mystery couple at the centre of Nvidia's spy scandal
-
-*2026-12-12 18:00｜Lucia Stein and Phoebe Hosier*
-
-From a modest upbringing in a rural town, Alice Huang rose quickly to the top of the global tech world with help from her well-connected husband. Then, just as quickly, they vanished.
-
-> 原文出處：[The mystery couple at the centre of Nvidia's spy scandal](https://www.abc.net.au/news/2026-12-13/who-is-alice-huang-and-her-husband-nvdia-spy-scandal/107478674)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-### Family fights hit-and-run loophole after boy left to die
-
-*2026-12-12 18:00*
-
-When 14-year-old Bryson was killed in a hit and run the driver waited six hours to hand himself in. The boy's family believe the law gives drivers an incentive to flee. Now they are fighting for change.
-
-> 原文出處：[Family fights hit-and-run loophole after boy left to die](https://www.abc.net.au/news/2026-12-13/hit-and-run-car-accident-alcohol-drugs-law/107475990)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-### AOC picks the Senate over the White House. What now for Democrats?
-
-*2026-12-12 18:00｜Lauren Day*
-
-The announcement that Alexandria Ocasio-Cortez will run for the Senate has blown the competition for Democratic presidential candidate wide open. So who will lead the party into 2028?
-
-> 原文出處：[AOC picks the Senate over the White House. What now for Democrats?](https://www.abc.net.au/news/2026-12-13/aoc-senate-what-now-for-democrats/107484262)｜授權：版權屬澳洲廣播公司（ABC）及公眾

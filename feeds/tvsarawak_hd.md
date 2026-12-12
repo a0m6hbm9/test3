@@ -182,26 +182,6 @@
 
 
 ---
-### Charvee teruja mengundi kali pertama pada usia 18 tahun di Padungan - TVS
-
-*2026-12-12 02:21*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-6-3.png&q=75)
-
-KUCHING, 12 Dis: Berpeluang mengundi buat kali pertama sebaik mencapai usia 18 tahun menjadi pengalaman bermakna buat Charvee Sim, pengundi muda bagi kerusi Dewan Undangan Negeri (DUN) Padungan.
-
-Charvee yang hadir bersama ibu bapanya di pusat mengundi Sekolah Menengah Kebangsaan (SMK) Kuching High, di sini, pagi ini, mengakui teruja kerana tidak perlu menunggu lama untuk merasai pengalaman mengundi selepas mencapai usia kelayakan.
-
-“Saya berasa seperti dapat melakukan sesuatu untuk negara dengan menunaikan tanggungjawab sebagai pengundi. Saya berharap semuanya berjalan lancar,” katanya ketika ditemui TVS.
-
-Menurut Charvee, peluang itu cukup istimewa baginya memandangkan pilihan raya lazimnya diadakan lima tahun sekali.
-
-Beliau turut berbangga kerana pada usia semuda 18 tahun, beliau sudah berpeluang mengambil bahagian dalam proses demokrasi serta menentukan masa depan negara menerusi undiannya. – TVS
-
-> 原文出處：[Charvee teruja mengundi kali pertama pada usia 18 tahun di Padungan - TVS](https://www.tvsarawak.my/2026/12/12/charvee-teruja-mengundi-kali-pertama-pada-usia-18-tahun-di-padungan/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
 ### Jarak bukan penghalang dua beradik pulang mengundi - TVS
 
 *2026-12-12 08:14｜更新：2026-12-12 08:16*
@@ -232,24 +212,20 @@ Selesai mengundi, kedua-duanya akan kembali ke tempat kerja masing-masing, denga
 
 
 ---
-### 20 tahanan warga Indonesia dihantar pulang - TVS
+### Charvee teruja mengundi kali pertama pada usia 18 tahun di Padungan - TVS
 
-*2026-12-11 23:20*
+*2026-12-12 02:21*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-25.jpg&q=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-6-3.png&q=75)
 
-SERIAN, 12 Dis: Seramai 20 tahanan lelaki warga Indonesia dipindahkan dari Depot Imigresen Semuja ke Kompleks Imigresen, Kastam, Kuarantin dan Keselamatan (ICQS) Tebedu bagi tujuan penghantaran pulang ke negara asal.
+KUCHING, 12 Dis: Berpeluang mengundi buat kali pertama sebaik mencapai usia 18 tahun menjadi pengalaman bermakna buat Charvee Sim, pengundi muda bagi kerusi Dewan Undangan Negeri (DUN) Padungan.
 
-Pemindahan khas melalui jalan darat itu dilaksanakan Jabatan Imigresen Malaysia Negeri Sarawak (JIMS) dengan penglibatan 10 pegawai dan anggota pengiring bagi memastikan keselamatan serta kelancaran operasi semalam.
+Charvee yang hadir bersama ibu bapanya di pusat mengundi Sekolah Menengah Kebangsaan (SMK) Kuching High, di sini, pagi ini, mengakui teruja kerana tidak perlu menunggu lama untuk merasai pengalaman mengundi selepas mencapai usia kelayakan.
 
-Menurut kenyataan JIM Sarawak, penyerahan kesemua tahanan berkenaan disempurnakan kepada Staf Teknis Polri dari Konsulat Jeneral Republik Indonesia di Kuching, Louis Stefanus Gregory Kaunang.
+“Saya berasa seperti dapat melakukan sesuatu untuk negara dengan menunaikan tanggungjawab sebagai pengundi. Saya berharap semuanya berjalan lancar,” katanya ketika ditemui TVS.
 
-“Proses penyerahan itu turut mendapat kerjasama beberapa pegawai khas Polis Republik Indonesia (Polri) dari Kalimantan, Indonesia.
+Menurut Charvee, peluang itu cukup istimewa baginya memandangkan pilihan raya lazimnya diadakan lima tahun sekali.
 
-“Sepanjang proses pemindahan dan penyerahan, kawalan keselamatan dilaksanakan dengan rapi oleh pihak berkuasa berkaitan bagi memastikan keseluruhan urusan berjalan lancar, selamat dan terkawal,” kata kenyataan itu.
+Beliau turut berbangga kerana pada usia semuda 18 tahun, beliau sudah berpeluang mengambil bahagian dalam proses demokrasi serta menentukan masa depan negara menerusi undiannya. – TVS
 
-Pelaksanaan operasi itu mencerminkan komitmen berterusan JIMS dalam memastikan pengurusan tahanan serta proses penghantaran pulang warga asing dilaksanakan secara teratur dan mengikut prosedur ditetapkan.
-
-Ia juga mencerminkan kerjasama antara agensi penguatkuasaan Malaysia dan Indonesia dalam pengurusan imigresen serta keselamatan sempadan kedua-dua negara.-TVS
-
-> 原文出處：[20 tahanan warga Indonesia dihantar pulang - TVS](https://www.tvsarawak.my/2026/12/12/20-tahanan-warga-indonesia-dihantar-pulang/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[Charvee teruja mengundi kali pertama pada usia 18 tahun di Padungan - TVS](https://www.tvsarawak.my/2026/12/12/charvee-teruja-mengundi-kali-pertama-pada-usia-18-tahun-di-padungan/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾

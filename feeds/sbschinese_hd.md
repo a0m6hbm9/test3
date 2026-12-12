@@ -1,3 +1,71 @@
+### 【澳洲極端高溫】全國多地發熱浪及山火警告 各州何時降溫？
+
+*2026-12-13 09:33*
+
+澳洲大部份地區正受熱浪侵襲，除塔州外，各州及領地均已發出熱浪警告。昆州一個偏遠小鎮周五錄得攝氏 44.5 度高溫。
+
+![A man and a woman sit by an ocean pool at Bronte Beach in Sydney](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fcc%2F77%2Fe43e7247431db4d05a8ea72a4421%2F20260205199307827484-original.jpg&q=75)
+
+Published 13 December 2026 9:33 am
+
+澳洲大陸大部份地區正受熱浪侵襲，部份地區周末氣溫預料升至攝氏 45 度左右。
+
+隨著多地氣溫升至攝氏 30 多度，除塔州外，全澳各州及領地均已發出熱浪警告。
+
+位於昆州與北領地交界附近的偏遠小鎮 Urandangi，周五錄得攝氏 44.5 度高溫，是當日全澳最高氣溫。
+
+布里斯本、Ipswich、Goondiwindi、Mapoon、Weipa、Windorah、Aurukun、Boulia、Birdsville 及 Beaudesert，亦預料出現極端熱浪。
+
+周末熱浪進一步加劇，昆州多地最高氣溫預料升至攝氏 40 度以上。
+
+昆州消防部門周六發出兩項警告，呼籲居民避免接觸該州西北部 Camooweal 及最北部 Helenvale 附近山火產生的濃煙。
+
+新州中北部沿岸地區已發出極端熱浪警告，州內大範圍地區亦預料出現嚴重熱浪。
+
+預料受影響最嚴重的地區包括雪梨西部及北部、Gosford、Newcastle、Armidale、Grafton 及 Lismore。
+
+氣溫預料於周日升至最高，介乎攝氏 30 多度接近 40 度至 45 度左右，到下周較後時間才會回落。
+
+新州由 Northern Slopes 至維州邊境的大範圍地區，周末的山火危險級別均為「高」(High)，消防人員正致力撲救山火。
+
+在澳洲首都領地，坎培拉多區氣溫預料升至接近攝氏 40 度，包括 Belconnen、Tuggeranong、Woden Valley 及 Gungahlin。
+
+維州東北部及 East Gippsland 預料出現嚴重熱浪，受影響地區包括 Corryong、Mallacoota、Omeo 及周邊地區。
+
+氣溫預料升至接近攝氏 40 度，其後逐步回落。
+
+南澳西部氣溫預料率先升至最高，炎熱天氣其後向東蔓延。Coober Pedy、Oodnadatta、Roxby Downs、Hawker、Leigh Creek、Marree 及 Oak Valley 的氣溫，預料介乎攝氏 30 多度接近 40 度至 45 度左右。
+
+西澳南部內陸地區，包括大維多利亞沙漠 (Great Victoria Desert) 部份地區，氣溫預料升至攝氏 40 度以上。
+
+北領地氣溫可能升至攝氏 45 度左右，雷暴亦可能帶來乾雷電 (dry lightning) 的風險。
+
+氣象專家何特 (Jonathan How) 警告，由於降雨量不足，雷暴可能引發新的山火。
+
+他接受澳洲廣播公司 (ABC) 節目訪問時表示：「這些雷暴帶來的降雨量不多，而土地相當乾燥。因此，有可能會引發新的山火。」
+
+維州及南澳部份地區預料由周日起降溫，但新州東岸氣溫可能要到周一晚才會回落。
+
+內陸地區氣溫預料持續接近攝氏 40 度，直至下周中期。
+
+塔州雖然周末未有發出熱浪警告，但仍面臨山火威脅，尤其是該州東岸 Triabunna 一帶。
+
+當局呼籲居民密切留意情況，預料該區發生山火將難以控制。
+
+瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+Share this with family and friends
+
+SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
+> 原文出處：[【澳洲極端高溫】全國多地發熱浪及山火警告 各州何時降溫？](https://www.sbs.com.au/language/chinese/zh-hant/article/temperatures-in-sydney-melbourne-brisbane-adelaide-as-heatwave-grows/jizl54pis)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
 ### 難民權益組織批評政府年中經濟報告 削減移民權益如同「打劫」
 
 *2026-12-12 13:32*
@@ -8,7 +76,7 @@
 
 Published 12 December 2026 1:32 pm
 
-Updated 19 hrs ago, 1:59 pm
+Updated 20 hrs ago, 1:59 pm
 
 雖然移民人數下降，但政府從簽證費用的收入，預計將在一年內增加近 32%。由 2025-26 年度的 46.6 億元，增至 2026-27 年度的 61.4 億元，並會在 2029-30 年度，進一步攀升至 73.6 億元。這意味簽證費用將成為政府一項規模更大的收入來源，甚至超越主要銀行稅 (Major Bank Levy) 及煙草稅。
 
@@ -78,7 +146,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 12 December 2026 12:26 pm
 
-Updated 19 hrs ago, 1:53 pm
+Updated 20 hrs ago, 1:53 pm
 
 近日本地多間大型企業及公共機構相繼遭受網絡攻擊，引起外界關注網絡安全問題。
 
@@ -185,48 +253,6 @@ Share this with family and friends
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
 > 原文出處：[每年12月雙子座流星雨 今年最佳觀賞時間](https://www.sbs.com.au/language/chinese/zh-hant/article/geminid-meteor-shower-australia-2026-best-time-to-watch/8j928mv22)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-### NAPLAN數據分析 全國最佳公立小學公布
-
-*2026-12-10 15:07*
-
-News Corp 根據 2026 年全國讀寫及計算能力測試 (NAPLAN) 考試成績進行分析，找出全國表現最出色的公立小學。
-
-![Primary school children in Queensland](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Fyourlanguage%2Fpublic%2Fprimary_school_childen_in_qld_aap.jpg&q=75)
-
-Published 10 December 2026 3:07 pm
-
-Updated 10 December 2026 4:20 pm
-
-分析發現，新州學校在排名中，佔主導地位，共有 11 間學校入選。其次是維州有 8 間，以及昆州 1 間。
-
-雪梨 Beecroft Public School 名列全國榜首。
-
-Beecroft Public School 位於雪梨北部，2026 年全國讀寫及計算能力測試 (NAPLAN) 五年級評估中，取得全國最佳成績，學生在閱讀、串字、文法及數學方面均表現出色。
-
-Beecroft Public School 約四份三的學生家庭，來自經濟條件最好的四份之一家庭。另外，77% 學生來自非英語語言背景。
-
-與背景相近的學生比較，該校五年級學生的表現，評為「遠高於」同類學生。
-
-墨爾本東部地區，多間小學在 NAPLAN 評估中，取得優異成績。位於 Glen Waverley 的 Highvale Primary 是維州表現最佳的公立小學。
-
-Templestowe 的 Serpell Primary 排第二，其次是 Doncaster 的 Birralee Primary。排名第四及第五，分別是位於 Bellarine Peninsula 南端 Queenscliff Primary，以及墨爾本東南部 Oakleigh South Primary。
-
-Queenscliff Primary 五年級學生中，近七成在閱讀方面取得遠高於平均水平的成績。
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-> 原文出處：[NAPLAN數據分析 全國最佳公立小學公布](https://www.sbs.com.au/language/chinese/zh-hant/article/naplan-results-show-the-best-government-primary-schools/tk5yl8ucu)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
 
 ---
