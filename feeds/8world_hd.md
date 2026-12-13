@@ -754,46 +754,6 @@ Grab发言人答复《8视界新闻网》询问时表示，餐饮合作伙伴努
 
 
 ---
-### 第四届新加坡华乐比赛落幕 386人参赛近半数独奏选手曾参加往届赛事
-
-*2026-12-12 22:37｜標籤：第四届新加坡华乐比赛、二胡、新加坡华乐团、文化、社区及青年部长兼教育部第二部长梁振伟*
-
-摘要：第四届新加坡华乐比赛今天（12日）落幕，19岁二胡演奏者焦惠夺得卓越组大奖，赢得1万元现金奖。
-
-今年的比赛吸引386人参加，其中近半数独奏选手曾参加往届赛事。
-
-经过多轮角逐，共有67名独奏选手和六个组合获奖。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-第四届新加坡华乐比赛今天（12日）落幕，今年共有386人参赛，近半数曾参加往届比赛，同时也迎来不少首次参赛的新面孔。19岁二胡演奏者焦惠夺得卓越组大奖，赢得1万元现金奖。
-
-由新加坡华乐团主办的比赛从11月24日举行至今天，文化、社区及青年部长兼教育部第二部长梁振伟出席卓越组决赛暨颁奖典礼，并担任主宾。
-
-比赛分为独奏和组合两大项目。独奏项目设有初级组、中级组、高级组及卓越组，组合项目则分为A组和B组。
-
-参加独奏比赛的共有328人，其中169人是首次参赛，反映赛事在鼓励华乐人才持续精进的同时，也吸引新血加入。今年的参赛者年龄介于7岁至38岁。
-
-经过多轮选拔，最终共有67名独奏选手和六个组合获奖。
-
-今年共有三名选手晋级卓越组决赛，分别是琵琶演奏者柴佳岐、二胡演奏者焦惠，以及板胡演奏者林祐辰。
-
-三人在新加坡华乐团副指挥倪恩辉的指挥下，与乐团合作演出，角逐卓越组大奖。
-
-最终，19岁的焦惠凭借精湛的演奏技艺，以及对作曲家王建民的作品《第二二胡狂想曲》的出色诠释脱颖而出，夺得卓越组大奖，赢得1万元现金奖。
-
-为肯定指导老师在培养华乐人才方面的贡献，主办方今年也向六名老师颁发育苗奖。每名获奖老师都至少指导五名学生晋级决赛。
-
-新加坡华乐团行政总监何伟山表示，今年适逢乐团成立30周年，本届比赛别具意义。他希望通过赛事、专业交流及本地创作，为年轻音乐家提供持续学习和成长的机会。
-
-新加坡华乐比赛每两年举办一次，前身是始于1980年代的全国华乐比赛，旨在发掘和培养本地华乐人才。
-
-> 原文出處：[第四届新加坡华乐比赛落幕 386人参赛近半数独奏选手曾参加往届赛事](https://www.8world.com/singapore/sco-music-competition-3368216)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 泰国曼谷空气污染预计加剧 当局吁明后两天居家办公
 
 *2026-12-13 15:30｜標籤：空气污染、居家办公、泰国曼谷、Bangkok、work from home*
@@ -808,7 +768,7 @@ Grab发言人答复《8视界新闻网》询问时表示，餐饮合作伙伴努
 
 ---
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_154642.png%3Fitok%3Dp3-XcFpi&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_154642.png?w=1200&ssl=1&quality=75)
 
 泰国曼谷的空气污染预计加剧，曼谷市政府呼吁政府机构、私人企业和教育机构考虑在明天和后天（14日和15日）安排员工居家办公。
 
@@ -1170,7 +1130,7 @@ Sarawak state election
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F1212china.jpeg%3Fitok%3DqIWdiSrt&q=75" alt="华裔厨师纽约遇害 美国中餐馆店主买防弹衣护员工"></div><p align="center"><em>华裔厨师纽约遇害 美国中餐馆店主买防弹衣护员工</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Ff17b8c68-e852-412d-8b7e-d367824f54f0.png%3Fitok%3D9Eu8MpRQ&q=75" alt="纽约13岁少年涉打死华裔厨师 首次表达歉意"></div><p align="center"><em>纽约13岁少年涉打死华裔厨师 首次表达歉意</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/f17b8c68-e852-412d-8b7e-d367824f54f0.png?w=1200&ssl=1&quality=75" alt="纽约13岁少年涉打死华裔厨师 首次表达歉意"></div><p align="center"><em>纽约13岁少年涉打死华裔厨师 首次表达歉意</em></p>
 
 > 原文出處：[华裔厨师遇袭不治 美国逾百城市民众集会悼念](https://www.8world.com/world/thousands-gather-across-us-to-demand-justice-for-jacky-liang-3368461)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1392,7 +1352,7 @@ Chinese chef subway murder
 
 纽约13岁少年涉打死华裔厨师 首次表达歉意
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Ff17b8c68-e852-412d-8b7e-d367824f54f0.png%3Fitok%3D9Eu8MpRQ&q=75" alt="纽约13岁少年涉打死华裔厨师 首次表达歉意"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/f17b8c68-e852-412d-8b7e-d367824f54f0.png?w=1200&ssl=1&quality=75" alt="纽约13岁少年涉打死华裔厨师 首次表达歉意"></div>
 
 > 原文出處：[华裔厨师遇袭身亡 家属获逾1200万美元捐款](https://www.8world.com/world/fundraiser-for-family-of-chinese-chef-killed-on-nyc-subway-tops-us12-3368366)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1803,3 +1763,63 @@ UEFA Champions League
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F14%2Fistock-1417647975.jpg%3Fitok%3Dz59WaTI0&q=75)
 
 > 原文出處：[西甲：塞维利亚轻取马拉加](https://www.8world.com/sports/laliga-3363266)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 一场婚宴两个喜讯！霍启山完婚 霍启仁同场报喜：老婆预产期3月尾
+
+*2026-12-13 07:32｜標籤：霍启山、Eric Fok、霍启仁、Jeremy Fok*
+
+摘要：霍启山12日在香港湾仔君悦酒店与娜然举行私人结婚酒会，霍家再添喜事。
+
+婚宴结束后，霍启仁陪同怀孕中的泰籍太太Namfon现身，并亲口证实预产期在2027年3月尾。
+
+38岁的霍启仁与建筑师Namfon拍拖多年，2025年在云南玉龙雪山完婚，如今即将迎来宝宝。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ent_jeremy-fok-1.jpg?w=1200&ssl=1&quality=75" alt="一场婚宴两个喜讯！霍启山完婚 霍启仁同场报喜：老婆预产期3月尾"></div><p align="center"><em>一场婚宴两个喜讯！霍启山完婚 霍启仁同场报喜：老婆预产期3月尾</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ent_taylor-swift-and-travis-kelce-2.jpg?w=1200&ssl=1&quality=75" alt="Taylor Swift新婚5个月爆怀孕？ 球星老公Travis Kelce一句“太真实了！！！”引遐想"></div><p align="center"><em>Taylor Swift新婚5个月爆怀孕？ 球星老公Travis Kelce一句“太真实了！！！”引遐想</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ent_punch-1.jpg?w=1200&ssl=1&quality=75" alt="日本小猴Punch病逝 园方还原最后抢救过程：饲育员替它暖身、在耳边哭喊“加油”"></div><p align="center"><em>日本小猴Punch病逝 园方还原最后抢救过程：饲育员替它暖身、在耳边哭喊“加油”</em></p>
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ent_jeremy-fok-1.jpg%3Fitok%3DKqCugEE0&q=75)
+
+（综合讯）霍家这一天，喜事不止一桩。霍英东集团副主席、香港足球总会主席霍启山昨天（12日）与29岁俄蒙混血女星娜然，在香港湾仔君悦酒店 举行私人结婚酒会 。婚宴结束后，霍家三公子霍启仁陪同步履稳健、大腹便便的泰籍太太Namfon现身酒店大堂，大方让传媒拍照，还亲口证实太太预产期在2027年3月尾，一场婚宴，两个喜讯。
+
+婚宴结束后，霍启仁与怀孕多月的Namfon双双步出会场，站定让现场守候的传媒拍照。Namfon已明显腹大便便，但手脚依然纤幼，精神相当不错，霍启仁则全程在旁细心护航，尽显体贴。当在场记者纷纷上前恭喜即将荣升人父的霍启仁时，他随即展露灿烂笑容并礼貌回应：“Thank you”。
+
+被追问太太的预产期在何时，他亦大方报喜：“3月尾，好快。”至于问到腹中宝宝的性别，他则保持神秘未有回应，仅向传媒双手合十致谢，随即护送太太再次返回会场。
+
+现年38岁的霍启仁与泰国建筑师太太Namfon拍拖多年，感情稳定，2025年二人在云南玉龙雪山举行浪漫婚礼，正式结为夫妇。婚后二人积极造人，如今成功怀上爱情结晶品，预产期更落在明年3月底。适逢二哥霍启山大婚，霍家在短短数月内连环迎来喜事，可谓喜上加喜。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F20261212_ent_na-ran-eric-fok_01.jpg%3Fitok%3DyEfpbOpB&q=75" alt="霍启山、娜然香港大婚！霍启刚盛装到贺"></div><p align="center"><em>霍启山、娜然香港大婚！霍启刚盛装到贺</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F29%2F20261129_ent_eric-fok-narana-erdyneeva-1.jpg%3Fitok%3D_J945Myp&q=75" alt="霍启山获颁铜紫荆星章 晒全家福、娜然合照放闪，正式公开恋情登热搜"></div><p align="center"><em>霍启山获颁铜紫荆星章 晒全家福、娜然合照放闪，正式公开恋情登热搜</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F11%2F20261111_ent_naranaerdyneeva_ericfok.jpg%3Fitok%3D7icOdhsR&q=75" alt="霍启山、娜然喜帖曝光，12月12日香港办婚宴"></div><p align="center"><em>霍启山、娜然喜帖曝光，12月12日香港办婚宴</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F18%2F20260618_ent_narana-erdyneeva-eric-fok-1.jpg%3Fitok%3DhVcVjwXU&q=75" alt="《封神》娜然爆嫁相差14岁霍启山，传海南办婚礼！曾陪霍震霆庆80大寿"></div><p align="center"><em>《封神》娜然爆嫁相差14岁霍启山，传海南办婚礼！曾陪霍震霆庆80大寿</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/20261211_ls_ikea-christmas-vinterland_market2.jpg?w=1200&ssl=1&quality=75" alt="IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞"></div><p align="center"><em>IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_christmas_2026_buffet_listicle.gif?w=1200&ssl=1&quality=75" alt="佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！"></div><p align="center"><em>佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_prada-caffe-louisa-lim_01.jpg?w=1200&ssl=1&quality=75" alt="意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品"></div><p align="center"><em>意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+> 原文出處：[一场婚宴两个喜讯！霍启山完婚 霍启仁同场报喜：老婆预产期3月尾](https://www.8world.com/e-news/jeremy-fok-3368296)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準

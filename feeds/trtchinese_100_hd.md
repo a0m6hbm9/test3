@@ -30,6 +30,8 @@
 
 菲丹部长谈及对国家利益至关重要、塑造欧洲新安全架构的北约安卡拉峰会时表示：“通过提出具体政策建议并作出贡献，我们表明自己是这一进程中最重要的参与者之一。这里不仅涉及接待和礼宾工作，更重要的是把握这些会议的战略内容。值得庆幸的是，我们也出色地完成了这项工作。”
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F28%2F6a40da0f178b887e2db52853%2Foriginal%2F45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg&q=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
+
 > 原文出處：[菲丹：土耳其不是一个会被迫接受人为设定选项的国家](https://www.trtzhongwen.com/article/d0c47b09538b)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -63,6 +65,8 @@
 埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案
 
 土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F28%2F6a40da0f178b887e2db52853%2Foriginal%2F45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg&q=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
 
 俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
 
@@ -180,6 +184,8 @@
 
 桑达尔补充道：“我拒绝这种观点，相反，我呼吁政策制定者采取更强有力的措施，将这个‘恶魔’重新装回瓶中。”
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F28%2F6a40da0f178b887e2db52853%2Foriginal%2F45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg&q=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
+
 > 原文出處：[新一轮太空竞赛：目标是轨道军事优势](https://www.trtzhongwen.com/article/a3063b9d864a)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -290,6 +296,8 @@
 
 那么，我们面临的问题是：人类能否在为时已晚之前，找到一个共同利用太空的解决方案？
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F28%2F6a40da0f178b887e2db52853%2Foriginal%2F45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg&q=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
+
 > 原文出處：[太空中的无声威胁：54,000个物体，零规则](https://www.trtzhongwen.com/article/e0e5236e4958)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -325,6 +333,8 @@
 埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案
 
 土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F28%2F6a40da0f178b887e2db52853%2Foriginal%2F45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg&q=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
 
 俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
 
@@ -430,11 +440,7 @@
 
 现在，所有人的目光都集中在即将组建的以色列新政府上。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F09%2F6b1918fc5fb7c92fdd7e540d%2Foriginal%2Fe31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG&q=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div><p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F09%2F6b18ebec5fb7c92fdd7e5358%2Foriginal%2F1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG&q=75" alt="印度南部全力防范尼帕病毒传播"></div><p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F08%2F14%2F6a7edf848d43cef76fafdf98%2Foriginal%2F1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg&q=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div><p align="center"><em>日本各机场发生的系统故障导致航班延误和取消</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F28%2F6a40da0f178b887e2db52853%2Foriginal%2F45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg&q=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
 
 > 原文出處：[从加沙到地区战争：内塔尼亚胡的毁灭遗产](https://www.trtzhongwen.com/article/56947010642d)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 
@@ -540,6 +546,8 @@
 
 在缺乏针对相互竞争的海洋主权主张的谈判的情况下，该争端有陷入外交抗议僵局的风险，而土耳其和利比亚则继续在东地中海巩固其地位。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F28%2F6a40da0f178b887e2db52853%2Foriginal%2F45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg&q=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
+
 > 原文出處：[利比亚批准与土耳其签署的海洋管辖权协议对希腊构成挑战](https://www.trtzhongwen.com/article/fcc6414f3cf5)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -628,6 +636,8 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 峰会期间，亚马逊雨林的保护以及作为受气候危机影响最严重的群体之一的土著人民所面临的问题成为焦点。在此背景下，土著人民在包括获得融资在内的多个领域所面临的困难屡屡被提及。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F28%2F6a40da0f178b887e2db52853%2Foriginal%2F45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg&q=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
+
 > 原文出處：[从柏林到安塔利亚：全球气候外交31年的历程](https://www.trtzhongwen.com/article/a4c18c5dc8f2)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -697,6 +707,8 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 这一最新决定，在自2019年起生效的谅解备忘录框架下，进一步加强了在利比亚的机构支持。这一进展对于两国在海洋管辖区及经济合作方面采取协同行动具有重要意义。
 
 塔什奇表示，土耳其在开展外交接触的同时保持实地存在，这对发展与利比亚各派系的关系起到了积极作用。预计未来双方的合作将围绕维护利比亚的统一、保护其资源以及捍卫其在东地中海的权益而推进。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F28%2F6a40da0f178b887e2db52853%2Foriginal%2F45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg&q=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
 
 > 原文出處：[土耳其与利比亚的海上管辖权协议为何重要？](https://www.trtzhongwen.com/article/fa12b6b08065)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 
@@ -776,6 +788,8 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 问题在于，这种介导会拓宽还是狭窄病人被倾听的空间。一个无法相信面前这个人的卫生体系，就不再是一个真正的卫生体系。医学以信任为运行基础，无论多么准确的模型，都无法替代病人的声音。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F28%2F6a40da0f178b887e2db52853%2Foriginal%2F45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg&q=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
+
 > 原文出處：[算法性的“煽动”：人工智能在医疗保健中的隐藏危害](https://www.trtzhongwen.com/article/3c5dc52f3ff6)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -807,6 +821,8 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案
 
 土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F28%2F6a40da0f178b887e2db52853%2Foriginal%2F45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg&q=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
 
 俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
 
@@ -856,6 +872,8 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F28%2F6a40da0f178b887e2db52853%2Foriginal%2F45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg&q=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
+
 俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
 
 埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛
@@ -896,7 +914,13 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 预计埃尔多安还将在峰会期间与G20成员国及其他受邀国家的领导人举行双边会谈。
 
+土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制
+
+埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案
+
 土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F28%2F6a40da0f178b887e2db52853%2Foriginal%2F45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg&q=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
 
 俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
 
@@ -911,14 +935,6 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 以军对加沙北部一难民营发动袭击 致2人死亡
 
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F09%2F6b1918fc5fb7c92fdd7e540d%2Foriginal%2Fe31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG&q=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div><p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F09%2F6b18ebec5fb7c92fdd7e5358%2Foriginal%2F1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG&q=75" alt="印度南部全力防范尼帕病毒传播"></div><p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F08%2F14%2F6a7edf848d43cef76fafdf98%2Foriginal%2F1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg&q=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div>
-
-日本各机场发生的系统故障导致航班延误和取消
 
 > 原文出處：[埃尔多安总统将前往美国](https://www.trtzhongwen.com/article/9c44c9db3c92)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 
@@ -949,6 +965,8 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案
 
 土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F28%2F6a40da0f178b887e2db52853%2Foriginal%2F45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg&q=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
 
 俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
 
@@ -996,6 +1014,8 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 他说，该模型在土耳其语人工智能应用中的表现将更好。他补充道：“更重要的是，它将属于我们，属于土耳其，而且值得信赖。”
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F28%2F6a40da0f178b887e2db52853%2Foriginal%2F45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg&q=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
+
 > 原文出處：[土耳其推出国产人工智能模型BİLGE](https://www.trtzhongwen.com/article/34a0506ad99f)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -1023,6 +1043,8 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案
 
 土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F28%2F6a40da0f178b887e2db52853%2Foriginal%2F45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg&q=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
 
 俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
 
@@ -1080,6 +1102,8 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 菲丹表示，埃尔多安的外交政策理念优先考虑和平而非冲突、共同点而非分歧。他补充说，在中东地区运用这一理念，有助于为地区和全球的持久稳定奠定基础。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F28%2F6a40da0f178b887e2db52853%2Foriginal%2F45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg&q=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
+
 > 原文出處：[菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”](https://www.trtzhongwen.com/article/e20abec409bb)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -1120,6 +1144,8 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 阿莫代伊说：“我认为他们（行业领导者）看待这个问题的角度是，如果我们正在开发的东西不安全，那就可以停下来，或者认为这只是一个工程问题。比如，你只需查看系统内部，如果发现漏洞，就把它修复。”
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F28%2F6a40da0f178b887e2db52853%2Foriginal%2F45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg&q=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
+
 > 原文出處：[Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管](https://www.trtzhongwen.com/article/0c364d4338c1)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -1156,6 +1182,8 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 今年3月，日本在西南部九州地区的熊本部署了25式高速滑翔弹。这是一种陆基机动打击导弹系统，部署地点靠近中国。日本与北京的关系也处于极度低迷的状态。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F28%2F6a40da0f178b887e2db52853%2Foriginal%2F45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg&q=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
+
 > 原文出處：[日本在紧张局势升级之际于俄附近部署远程导弹](https://www.trtzhongwen.com/article/385cd34f179c)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -1189,6 +1217,8 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案
 
 土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F28%2F6a40da0f178b887e2db52853%2Foriginal%2F45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg&q=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
 
 俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
 
@@ -1234,11 +1264,7 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 普京说，俄罗斯计划提高核能在本国能源结构中的占比。他预计，随着人工智能技术推动电力需求增长，全球核能行业将迎来发展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F09%2F6b1918fc5fb7c92fdd7e540d%2Foriginal%2Fe31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG&q=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div><p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F09%2F6b18ebec5fb7c92fdd7e5358%2Foriginal%2F1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG&q=75" alt="印度南部全力防范尼帕病毒传播"></div><p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F08%2F14%2F6a7edf848d43cef76fafdf98%2Foriginal%2F1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg&q=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div><p align="center"><em>日本各机场发生的系统故障导致航班延误和取消</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F28%2F6a40da0f178b887e2db52853%2Foriginal%2F45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg&q=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
 
 > 原文出處：[普京：阿库尤项目正在落实埃尔多安设定的目标](https://www.trtzhongwen.com/article/d7b743e4a985)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 
@@ -1268,7 +1294,13 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 他说：“尼日尔拥有丰富的地下资源和年轻的人口，不仅是西非，也是整个非洲大陆最具潜力的地区之一。土耳其公共采矿部门的机构实力与尼日尔丰富的自然资源相结合，将产生强大的协同效应。我们建立的这一伙伴关系将直接推动尼日尔的工业化和发展，同时也将把两国战略关系提升到一个全新水平。”
 
+土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制
+
+埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案
+
 土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F28%2F6a40da0f178b887e2db52853%2Foriginal%2F45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg&q=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
 
 俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
 
@@ -1283,14 +1315,6 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 以军对加沙北部一难民营发动袭击 致2人死亡
 
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F09%2F6b1918fc5fb7c92fdd7e540d%2Foriginal%2Fe31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG&q=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div><p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F09%2F6b18ebec5fb7c92fdd7e5358%2Foriginal%2F1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG&q=75" alt="印度南部全力防范尼帕病毒传播"></div><p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F08%2F14%2F6a7edf848d43cef76fafdf98%2Foriginal%2F1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg&q=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div>
-
-日本各机场发生的系统故障导致航班延误和取消
 
 > 原文出處：[部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"](https://www.trtzhongwen.com/article/75dae9dc3e63)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 
@@ -1323,6 +1347,8 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案
 
 土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F28%2F6a40da0f178b887e2db52853%2Foriginal%2F45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg&q=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
 
 俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
 
@@ -1368,6 +1394,8 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 泽连斯基说：“有些时候，我们两三个月都没有从美国获得导弹。遗憾的是，我们只能在没有这些导弹的情况下生活，也因此失去生命。”
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F28%2F6a40da0f178b887e2db52853%2Foriginal%2F45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg&q=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
+
 > 原文出處：[泽连斯基称特朗普不希望乌克兰赢得战争](https://www.trtzhongwen.com/article/405fb0d2be92)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -1395,6 +1423,8 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 会谈结束后，阿拉格齐对媒体表示，美国正向巴格达当局施压，要求伊拉克更严厉地执行美国对伊朗的单方面制裁。他说：“我们确信伊拉克朋友不会允许这种情况发生。伊朗和伊拉克之间有着深厚的历史、文化和宗教纽带，我们相信伊朗人民将昂首挺过美国新一轮封锁和制裁。”
 
 阿拉格齐表示，伊朗无意干预伊拉克中央政府与伊拉克库尔德地区政府之间现有的问题，但“如果为实现更大的团结而请求帮助，伊朗愿意提供协助”。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F28%2F6a40da0f178b887e2db52853%2Foriginal%2F45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg&q=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
 
 > 原文出處：[伊朗外长表示伊拉克安全对整个地区安全具有重要意义](https://www.trtzhongwen.com/article/5dc8f2905939)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 
@@ -1429,6 +1459,8 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案
 
 土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F28%2F6a40da0f178b887e2db52853%2Foriginal%2F45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg&q=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
 
 俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
 
@@ -1482,6 +1514,8 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F28%2F6a40da0f178b887e2db52853%2Foriginal%2F45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg&q=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
+
 俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
 
 埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛
@@ -1515,6 +1549,8 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 奇夫特奇说：“在今天的会谈中，我们分别与阿塞拜疆和格鲁吉亚探讨了在更有效打击有组织犯罪集团、引渡犯罪嫌疑人、打击毒品犯罪以及应对非正常移民等方面的合作可能性。”
 
 奇夫特奇强调，不会让犯罪及犯罪分子有可乘之机。他说：“无论犯罪分子逃往何处、藏身于世界上哪个国家，我都要说，那里已不再是他们的安全港。今后，我们将继续坚定不移地追捕他们，将他们从逃往的国家带回我国，让他们在我们的国旗和人民面前屈膝，并将他们绳之以法。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F28%2F6a40da0f178b887e2db52853%2Foriginal%2F45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg&q=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
 
 > 原文出處：[土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制](https://www.trtzhongwen.com/article/ee2a809beb4a)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 
@@ -1554,6 +1590,8 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 托帕克苏寄语年轻人：“不要失去好奇心，多提问，勤学习。”切尔奇则呼吁年轻人：“追随自己的好奇心，永不放弃，始终保持提问并寻找答案。”
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F28%2F6a40da0f178b887e2db52853%2Foriginal%2F45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg&q=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
+
 > 原文出處：[四位土耳其物理学家跻身全球百强榜单](https://www.trtzhongwen.com/article/1e53ecdb0726)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -1590,6 +1628,8 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 埃尔多安表示，希望世界人权日能为巴勒斯坦人以及所有基本权利持续受到侵犯的人开启新的篇章。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F28%2F6a40da0f178b887e2db52853%2Foriginal%2F45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg&q=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
+
 > 原文出處：[埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案](https://www.trtzhongwen.com/article/35913866ecd4)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -1615,6 +1655,8 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 今天，我愿再次表示，土耳其将从我们的历史和悠久的价值观中汲取力量，继续反对压迫、不公和违法行为。我们今后也将坚定履行责任，为受压迫者发声，表达全人类的共同良知。
 
 我希望这个有意义的日子能为包括巴勒斯坦兄弟在内、所有基本权利遭到肆意践踏的人们开启一个新时期；我衷心祝贺我国人民和全人类的人权日。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F28%2F6a40da0f178b887e2db52853%2Foriginal%2F45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg&q=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
 
 > 原文出處：[埃尔多安总统发表10月12日人权日致辞](https://www.trtzhongwen.com/article/b6c3c71740d6)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 
@@ -1643,6 +1685,8 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制
 
 埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F28%2F6a40da0f178b887e2db52853%2Foriginal%2F45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg&q=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
 
 俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
 
@@ -1688,6 +1732,8 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F28%2F6a40da0f178b887e2db52853%2Foriginal%2F45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg&q=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
+
 俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
 
 埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛
@@ -1711,6 +1757,8 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 *2026-12-10 08:34*
 
 据报道，截至2026年初，德国约有52万人无家可归，其中约2.8万人露宿街头。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F28%2F6a40da0f178b887e2db52853%2Foriginal%2F45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg&q=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
 
 德国约有2.8万人流落街头 / AFP (Wire)
 
@@ -1792,6 +1840,8 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F28%2F6a40da0f178b887e2db52853%2Foriginal%2F45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg&q=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
+
 埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛
 
 哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤
@@ -1835,6 +1885,8 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案
 
 土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F28%2F6a40da0f178b887e2db52853%2Foriginal%2F45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg&q=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
 
 俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
 
@@ -1884,6 +1936,8 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F28%2F6a40da0f178b887e2db52853%2Foriginal%2F45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg&q=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
+
 俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
 
 埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛
@@ -1927,6 +1981,8 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案
 
 土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F28%2F6a40da0f178b887e2db52853%2Foriginal%2F45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg&q=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
 
 俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
 
@@ -1974,6 +2030,8 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F28%2F6a40da0f178b887e2db52853%2Foriginal%2F45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg&q=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
+
 俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
 
 埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛
@@ -2014,6 +2072,8 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 会上，土耳其与保加利亚签署了开设新边境口岸的协议，三国还决定加强在打击跨境犯罪方面的联系。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F28%2F6a40da0f178b887e2db52853%2Foriginal%2F45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg&q=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
+
 > 原文出處：[土阿格三国内政部长将在伊斯坦布尔举行会晤](https://www.trtzhongwen.com/article/a79c4dc31937)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -2047,6 +2107,8 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案
 
 土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F28%2F6a40da0f178b887e2db52853%2Foriginal%2F45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg&q=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
 
 俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
 
@@ -2086,6 +2148,8 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 根据巴勒斯坦方面的数据，在此期间，已有超过1220名巴勒斯坦人死亡、约14230人受伤，拘捕人次超过26000。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F28%2F6a40da0f178b887e2db52853%2Foriginal%2F45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg&q=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
+
 > 原文出處：[以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人](https://www.trtzhongwen.com/article/9fa1fff7b631)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -2121,6 +2185,8 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案
 
 土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F28%2F6a40da0f178b887e2db52853%2Foriginal%2F45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg&q=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
 
 俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
 
@@ -2168,6 +2234,8 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 以色列媒体报道称，亚沙尔党预计将在组阁后继续就联合托拉犹太教党加入联盟一事进行谈判。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F28%2F6a40da0f178b887e2db52853%2Foriginal%2F45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg&q=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
+
 > 原文出處：[以色列：艾森科特宣布已组建结束内塔尼亚胡时代的联合政府](https://www.trtzhongwen.com/article/39db67a2db45)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -2192,6 +2260,8 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 拉特克利夫说：“我们在这方面的情报能力极强，清楚地知道伊朗在化学、生物、放射性和核领域究竟在做什么。总统也会获悉相关情况，以便在适当的时候作出正确决定。”
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F28%2F6a40da0f178b887e2db52853%2Foriginal%2F45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg&q=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
+
 > 原文出處：[中情局局长称伊朗的石油出口将于12月底停止](https://www.trtzhongwen.com/article/9b13601e7591)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -2213,6 +2283,8 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 沙拉强调，过去被当作危机讨论的叙利亚问题，如今在国际上被视为一个机遇。他说：“几天前传出了唐纳德·特朗普总统解除针对叙利亚禁令的消息，这是所能达到的最高成果之一。”
 
 沙拉还谈到了与卡塔尔埃米尔谢赫塔米姆·本·哈马德·阿勒萨尼、沙特阿拉伯王储穆罕默德·本·萨勒曼、阿联酋总统穆罕默德·本·扎耶德、土耳其总统雷杰普·塔伊普·埃尔多安和约旦国王阿卜杜拉建立的关系。他表示，叙利亚也有能力在俄罗斯、美国和法国之间的关系平衡中发挥作用。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F28%2F6a40da0f178b887e2db52853%2Foriginal%2F45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg&q=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
 
 > 原文出處：[沙拉：联合国中支持戈兰高地为叙利亚领土的国家数量增至138个](https://www.trtzhongwen.com/article/5bf0b02d9650)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 
@@ -2251,6 +2323,8 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案
 
 土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F28%2F6a40da0f178b887e2db52853%2Foriginal%2F45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg&q=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
 
 俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
 
@@ -2297,5 +2371,7 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 该法案在批准特朗普为军舰项目申请的10亿美元预算的同时，也对向中国出口先进人工智能芯片施加了新的限制。
 
 虽然文本中未包含任何关于伊朗战争的限制条款，但五角大楼必须在2027年4月1日之前向公众披露该战争的成本。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F28%2F6a40da0f178b887e2db52853%2Foriginal%2F45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg&q=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
 
 > 原文出處：[美国国会给以色列一记重击](https://www.trtzhongwen.com/article/1afe2c93ce9b)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準

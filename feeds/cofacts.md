@@ -1,3 +1,25 @@
+### 您好，我這邊是職人搬家貨運，因為希望能給大家更好的服務品質，以下為滿意度調查表，再麻煩不吝指教謝謝。 mitake.tw/QA0QBN
+
+*2026-12-13 09:41｜Cofacts 真的假的（社群查核資料）*
+
+您好，我這邊是職人搬家貨運，因為希望能給大家更好的服務品質，以下為滿意度調查表，再麻煩不吝指教謝謝。 mitake.tw/QA0QBN
+
+希望大家都可以幫我們填寫，讓我們可以去更好的服務各位，給各位更好的品質，謝謝。
+
+> 原文出處：[您好，我這邊是職人搬家貨運，因為希望能給大家更好的服務品質，以下為滿意度調查表，再麻煩不吝指教謝謝。 mitake.tw/QA0QBN](https://cofacts.tw/article/2rb4yd03utlzn)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### https://youtube.com/shorts/KstbdsFBwGU?si=XqWkAh4KGRhLuSFk
+
+*2026-12-13 09:31｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/KstbdsFBwGU?si=XqWkAh4KGRhLuSFk
+
+> 原文出處：[https://youtube.com/shorts/KstbdsFBwGU?si=XqWkAh4KGRhLuSFk](https://cofacts.tw/article/2xj0jxm751qdw)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 【一卡通電支帳務中心】代扣協議生效提醒
 
 *2026-12-13 09:25｜Cofacts 真的假的（社群查核資料）*
@@ -903,89 +925,3 @@ Objective
 https://youtu.be/C52WfWvpYhA?is=8dLxzNQnTZUBxslB
 
 > 原文出處：[https://youtu.be/C52WfWvpYhA?is=8dLxzNQnTZUBxslB](https://cofacts.tw/article/1rtxfm2r5zfku)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### 07:39 66
-
-*2026-12-12 23:40｜Cofacts 真的假的（社群查核資料）*
-
-07:39 66
-
-4G+
-
-62%
-
-吃芭樂、啃骨頭、咬檳榔?小case啦!這副...
-
-吃芭樂、啃骨頭、咬檳榔?小
-
-case啦!這副假牙吸力比吸盤還
-
-強,颱風天去公園運動都不怕飛
-
-走~阿公正要示範咬輪胎,嚇到
-
-里長趕緊阻止!廠商拍胸脯:
-
-『你拿去開啤酒蓋,壞掉我賠你
-
-十副!』現在廟口阿伯都在比誰
-
-咬得比較勇,第一名送醬油一箱
-
-~你還在怕假牙掉下來?免操煩
-
-啦!
-
-NT$
-
-NT$
-
-980.00 2998.00
-
-距離結束:
-
-00:47:24
-
-特價 促銷
-
-↑
-
-已售數:
-
-27148
-
-郵
-
-貨
-
-退
-
-免費郵寄 貨到付款
-
-15天鑒賞
-
-LINE
-
-蓋
-
-段
-
-目 訂單查詢
-
-購買
-
-三
-
-> 原文出處：[07:39 66](https://cofacts.tw/article/szmhbKIBEY7yIwhpS5ln)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### https://youtu.be/9By6r5-yW1A?is=0HPVU97qwy0EFLN4
-
-*2026-12-12 23:20｜Cofacts 真的假的（社群查核資料）*
-
-https://youtu.be/9By6r5-yW1A?is=0HPVU97qwy0EFLN4
-
-> 原文出處：[https://youtu.be/9By6r5-yW1A?is=0HPVU97qwy0EFLN4](https://cofacts.tw/article/3vjnjz4l43jsx)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準

@@ -1,18 +1,62 @@
+### 从明年起 杨厝港新生儿家庭可获200元现金援助
+
+*2026-12-13 17:35｜標籤：叶汉荣、杨厝港、育儿*
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/25d24ca73b30f91b6c587798aae7934badd7bb6235a7cddf08904999e533756d?w=1200&ssl=1&quality=75" alt="一年一度的“杨厝港日”星期日（12月13日）在杨厝港民众俱乐部举行，现场为六至12个月大的婴儿举办了婴儿爬行比赛“爬爬乐”（Diaper Dash）。杨厝港区议员叶汉荣在活动上，宣布推出育儿奖励计划“杨厝港小新生”（Yio Little Beginnings）。 （邝启聪摄）"></div><p align="center"><em>一年一度的“杨厝港日”星期日（12月13日）在杨厝港民众俱乐部举行，现场为六至12个月大的婴儿举办了婴儿爬行比赛“爬爬乐”（Diaper Dash）。杨厝港区议员叶汉荣在活动上，宣布推出育儿奖励计划“杨厝港小新生”（Yio Little Beginnings）。 （邝启聪摄）</em></p>
+
+为鼓励居民 生育 ，杨厝港基层组织推出新计划，为符合条件的新生儿家庭提供200元现金及多项商家优惠，预计每年惠及约50户家庭。
+
+杨厝港 区议员 叶汉荣 星期天（12月13日）在一年一度的“杨厝港日”活动上，宣布推出“杨厝港小新生”（Yio Little Beginnings）计划。凡是明年1月1日或之后迎接新生儿的杨厝港居民家庭都可提出申请，具体详情将在日后公布。
+
+杨厝港公民咨询委员会社区发展福利基金每年将拨出至少1万元资助这项计划，帮助新生儿家庭应付育儿初期的开销和挑战。
+
+叶汉荣受访时说：“除了国家政策提供的援助，我们也希望在社区层面给予家庭更多鼓励。”
+
+这项计划不仅着眼于新生儿的需求，也旨在为整个家庭提供支持。除了200元现金，符合条件的家庭还可获得100元昇菘超市购物券、家庭式连锁卡拉OK品牌Teo Heng的两张50元消费券，以及在租用杨厝港民众俱乐部多功能室时可享有25％折扣。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f2452702c68bfccbf25761fbb21de8c3dc60ab518096774cbd230322c916eb17?w=1200&ssl=1&quality=75" alt="2028年起育儿假增至最多12天 公共服务部门明年7月起提前实施"></div><p align="center"><em>2028年起育儿假增至最多12天 公共服务部门明年7月起提前实施</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/880580323d542264edabf9ac4c05e01d37c13db8d8251cd1d66bfab985ddbf79?w=1200&ssl=1&quality=75" alt="因工作常缺席亲子活动 在职妈妈盼更多育儿假弥补遗憾"></div><p align="center"><em>因工作常缺席亲子活动 在职妈妈盼更多育儿假弥补遗憾</em></p>
+
+学前教育机构Star Learners也是这项计划的社区伙伴，将为报读旗下托儿所的18个月及以上孩童提供300元入学津贴，免收130元注册费，还附送价值150元的迎新礼包，包括书包、午睡垫等上学用品。
+
+Star Learners总裁林丽美（48岁）受访时说：“我们认为这是个很好的计划，能在政府现有援助的基础上，为家庭提供更多支持。”
+
+叶汉荣透露，基层组织接下来将邀请更多商家加入计划，逐步扩大社区育儿支援网络。
+
+银行经理邬巧慧（34岁）育有一名11个月大的女儿，目前怀有四个月身孕，腹中男宝宝的预产期是明年5月。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a7593bd7a982dcad1ab85b6d4ab27d6e0eec09be352320f83354c615498c0c72?w=1200&ssl=1&quality=75" alt="邬巧慧（34岁，右起）抱着11个月大的女儿罗子妍，与丈夫罗伟汉（40岁）一同参加“杨厝港日”活动。（邝启聪摄）"></div><p align="center"><em>邬巧慧（34岁，右起）抱着11个月大的女儿罗子妍，与丈夫罗伟汉（40岁）一同参加“杨厝港日”活动。（邝启聪摄）</em></p>
+
+她在活动上得知这项计划后说：“正好我明年就要生产，这对我来说是个很好的消息。”
+
+在各项援助中，她认为100元昇菘超市购物券对她最有帮助，因为她经常到该超市购买日常用品。
+
+在杨厝港居住逾20年的邬巧慧说：“身为杨厝港居民，我能感受到特别的关怀，这让我觉得很暖心。”
+
+> 原文出處：[从明年起 杨厝港新生儿家庭可获200元现金援助](https://www.zaobao.com.sg/news/singapore/story20261213-10146971)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 客工帮佣休息日有更多去处 全岛增设10个临时康乐空间
 
-*2026-12-13 17:00｜標籤：人力部、刘洁敏、客工、应用*
+*2026-12-13 17:00｜標籤：人力部、刘洁敏、客工、应用、活动*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F36f12cce60cb36f929458d85a87c30aad5e3f8ee49a536da636d51bd83849616%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="一群家庭帮佣在旧加冷机场的临时康乐空间练习瑜伽。这个空间今年11月启用，由新加坡宿舍协会负责管理，为客工和家庭帮佣举办体育活动、游戏和舞蹈表演等，首月就吸引约6200人次到访。 （新加坡宿舍协会提供）"></div><p align="center"><em>一群家庭帮佣在旧加冷机场的临时康乐空间练习瑜伽。这个空间今年11月启用，由新加坡宿舍协会负责管理，为客工和家庭帮佣举办体育活动、游戏和舞蹈表演等，首月就吸引约6200人次到访。 （新加坡宿舍协会提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/36f12cce60cb36f929458d85a87c30aad5e3f8ee49a536da636d51bd83849616?w=1200&ssl=1&quality=75" alt="一群家庭帮佣在旧加冷机场的临时康乐空间练习瑜伽。这个空间今年11月启用，由新加坡宿舍协会负责管理，为客工和家庭帮佣举办体育活动、游戏和舞蹈表演等，首月就吸引约6200人次到访。 （新加坡宿舍协会提供）"></div><p align="center"><em>一群家庭帮佣在旧加冷机场的临时康乐空间练习瑜伽。这个空间今年11月启用，由新加坡宿舍协会负责管理，为客工和家庭帮佣举办体育活动、游戏和舞蹈表演等，首月就吸引约6200人次到访。 （新加坡宿舍协会提供）</em></p>
 
 客工和家庭帮佣休息日将有更多去处，可与朋友聚会、参加体育活动、学习新技能或培养个人兴趣。人力部与社区伙伴合作，在全岛试点增设10个临时康乐空间，其中两个已启用，其余八个本月起陆续开放。
 
-当局也将在明年上半年推出新的手机应用，方便客工和帮佣查询各地的休闲活动。
+当局也将在明年上半年推出新的手机 应用 ，方便 客工 和帮佣查询各地的休闲活动。
 
-人力部代部长刘洁敏星期天（12月13日）在新加坡博览中心举行的国际客工日庆祝活动上致辞时说，客工应该能自主安排和享受休息日，因此当局正努力让他们有更多机会就近参与各类活动。
+人力部代部长 刘洁敏 星期天（12月13日）在新加坡博览中心举行的国际客工日庆祝活动上致辞时说，客工应该能自主安排和享受休息日，因此当局正努力让他们有更多机会就近参与各类活动。
 
 10个试点康乐空间中，已有两个在今年启用。位于巴耶利峇的终身学习学院自今年5月起，每月选定一个星期天，为家庭帮佣举办健康讲座、体检、技能工作坊和尊巴舞等活动，至今已吸引超过1600人次参与。
 
 旧加冷机场则从11月起成为客工和家庭帮佣的另一个休闲去处，由新加坡宿舍协会（DASL）负责管理，举办体育活动、游戏和舞蹈表演等，首月就吸引约6200人次到访。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b478155e340f9c24e2b50ff70772e54023ee9ac59999057db4168bc26766a92f?w=1200&ssl=1&quality=75" alt="本地员工和客工混合组队踢球深化友谊 缅甸客工五场进九球"></div><p align="center"><em>本地员工和客工混合组队踢球深化友谊 缅甸客工五场进九球</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/01295418274f762e8d5feb1f1ed43e53893247f62a8c1558c0b7ba74ee2c49ed?w=1200&ssl=1&quality=75" alt="本地废料管理公司推全员分红 50名客工人人有份"></div><p align="center"><em>本地废料管理公司推全员分红 50名客工人人有份</em></p>
 
 其余八个临时康乐空间将从12月起陆续启用，试点为期六个月。人力部通过客工活动资助金，为六个获选的非政府组织和社区伙伴提供经费，让他们在客工和帮佣休息日经常到访的地点开办活动。
 
@@ -34,25 +78,25 @@
 
 *2026-12-13 16:58｜標籤：民生民声、公寓、野生动物、国家公园局*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5946542709353492bbd65827b331fa84222c6db878f6cabac90824115a04f02e%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="一只灰头渔雕星期天早上被发现动也不动地倒挂在嘉湖庭（The LakeGarden Residences）公寓外。 （受访者提供）"></div><p align="center"><em>一只灰头渔雕星期天早上被发现动也不动地倒挂在嘉湖庭（The LakeGarden Residences）公寓外。 （受访者提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5946542709353492bbd65827b331fa84222c6db878f6cabac90824115a04f02e?w=1200&ssl=1&quality=75" alt="一只灰头渔雕星期天早上被发现动也不动地倒挂在嘉湖庭（The LakeGarden Residences）公寓外。 （受访者提供）"></div><p align="center"><em>一只灰头渔雕星期天早上被发现动也不动地倒挂在嘉湖庭（The LakeGarden Residences）公寓外。 （受访者提供）</em></p>
 
 疑似单爪卡在 公寓 窗缝，一只灰头渔雕倒挂在高楼外约40分钟后不见踪影。巧的是，前一天也有人拍到一只灰头渔雕在同一地点受困，疑似是同一只禽鸟。目击者推测，鸟儿可能把玻璃外墙的倒影误认成同类，试图攻击时不慎受困。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8b73e7039d0959cb252f394d1c498744f53d9268a3a04b9ccc900f9cc77dcf1c&q=75" alt="灰头渔雕疑似单爪卡在公寓窗缝，倒挂在高楼外约40分钟后不见踪影。（受访者提供）"></div><p align="center"><em>灰头渔雕疑似单爪卡在公寓窗缝，倒挂在高楼外约40分钟后不见踪影。（受访者提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8b73e7039d0959cb252f394d1c498744f53d9268a3a04b9ccc900f9cc77dcf1c?w=1200&ssl=1&quality=75" alt="灰头渔雕疑似单爪卡在公寓窗缝，倒挂在高楼外约40分钟后不见踪影。（受访者提供）"></div><p align="center"><em>灰头渔雕疑似单爪卡在公寓窗缝，倒挂在高楼外约40分钟后不见踪影。（受访者提供）</em></p>
 
 目击者马志伟（55岁，游泳教练）告诉《联合早报》，他在星期天（12月13日）早上约8时16分，发现一只灰头渔雕倒挂在嘉湖庭（The LakeGarden Residences）公寓的玻璃外墙上。
 
 同天较早时候，爱好摄影的他到裕华园拍摄珍稀鸟类时，途中就看到一只灰头渔雕（Grey-headed Fish Eagle）在公寓附近飞行。约20分钟后，他走近公寓时，就发现这只鸟的一只脚疑似卡在15楼的窗户缝隙中，倒挂在建筑物外墙。根据视频画面，鸟儿展开了单侧翅膀，倒挂纹丝不动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe888e91b8a684d27be25fa2d6892216f04763c03a0593cb37d6d3957183f8d0a&q=75" alt="目击者马志伟星期天早上发现一只灰头渔雕倒挂在嘉湖庭（The LakeGarden Residences）公寓外。（受访者提供）"></div><p align="center"><em>目击者马志伟星期天早上发现一只灰头渔雕倒挂在嘉湖庭（The LakeGarden Residences）公寓外。（受访者提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e888e91b8a684d27be25fa2d6892216f04763c03a0593cb37d6d3957183f8d0a?w=1200&ssl=1&quality=75" alt="目击者马志伟星期天早上发现一只灰头渔雕倒挂在嘉湖庭（The LakeGarden Residences）公寓外。（受访者提供）"></div><p align="center"><em>目击者马志伟星期天早上发现一只灰头渔雕倒挂在嘉湖庭（The LakeGarden Residences）公寓外。（受访者提供）</em></p>
 
 马志伟说，他观察了一阵子后，便向附近正在施工的承包商求助，希望他们协助鸟儿脱困，同时也通知了 国家公园局 。他接着到别处继续拍摄，稍后再返回时，鸟儿已经不见踪影。他估计，鸟儿至少受困40分钟。
 
 国家公园局人员于上午约10时48分回电，告知他承包商前往现场时已看不见鸟儿。马志伟推测，鸟儿可能已经自行脱困，但他并未亲眼看见鸟儿飞走，因此无法确认它是否安全。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff59652079b27d357517c59994a06b47b6e4983df1f4134e3614a4d64d45fe9b0&q=75" alt="犀鸟义顺组屋垃圾桶探头探脑 网民笑称忙找“预购组屋”"></div><p align="center"><em>犀鸟义顺组屋垃圾桶探头探脑 网民笑称忙找“预购组屋”</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f59652079b27d357517c59994a06b47b6e4983df1f4134e3614a4d64d45fe9b0?w=1200&ssl=1&quality=75" alt="犀鸟义顺组屋垃圾桶探头探脑 网民笑称忙找“预购组屋”"></div><p align="center"><em>犀鸟义顺组屋垃圾桶探头探脑 网民笑称忙找“预购组屋”</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbbac7459c87b0f4859b3641a90a68bc6e0e2abc4f20b32e9bed52877522a03d4&q=75" alt="硕鸟疑受惊闯入组屋住家 住户拿晾衣杆“请”它出门"></div><p align="center"><em>硕鸟疑受惊闯入组屋住家 住户拿晾衣杆“请”它出门</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/bbac7459c87b0f4859b3641a90a68bc6e0e2abc4f20b32e9bed52877522a03d4?w=1200&ssl=1&quality=75" alt="硕鸟疑受惊闯入组屋住家 住户拿晾衣杆“请”它出门"></div><p align="center"><em>硕鸟疑受惊闯入组屋住家 住户拿晾衣杆“请”它出门</em></p>
 
 至于鸟儿受困的原因，马志伟猜测可能与建筑物的窗户设计或玻璃反射有关。“它可能把玻璃上的倒影误认为另一只灰头渔雕，试图攻击对方时不慎受困。”他也提到，猛禽有时会在空中互相抓住对方的脚爪，纠缠在一起，甚至一起坠落地面。
 
@@ -72,7 +116,7 @@
 
 *2026-12-13 15:49｜標籤：民生民声、国家法院、法庭新闻、投诉*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe0df350574f1d1fbf9b276b83109d755eb1ce1b82d5b1ee8c81c86054190417e%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="推事庭认为，在新加坡炎热潮湿的气候下，男子穿短裤、赤膊，在公园跑步、散步或运动，是普遍为公众接受的现象。 （王佳慧摄）"></div><p align="center"><em>推事庭认为，在新加坡炎热潮湿的气候下，男子穿短裤、赤膊，在公园跑步、散步或运动，是普遍为公众接受的现象。 （王佳慧摄）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e0df350574f1d1fbf9b276b83109d755eb1ce1b82d5b1ee8c81c86054190417e?w=1200&ssl=1&quality=75" alt="推事庭认为，在新加坡炎热潮湿的气候下，男子穿短裤、赤膊，在公园跑步、散步或运动，是普遍为公众接受的现象。 （王佳慧摄）"></div><p align="center"><em>推事庭认为，在新加坡炎热潮湿的气候下，男子穿短裤、赤膊，在公园跑步、散步或运动，是普遍为公众接受的现象。 （王佳慧摄）</em></p>
 
 看到男人在外跑步遛狗打赤膊，女子认为伤风化报警35次，甚至闹上推事庭，被驳回后又上诉，结果遭斥责是无理缠讼、滥用司法资源。
 
@@ -84,9 +128,9 @@
 
 11月4日，她在聆讯开始前，提交43页书面陈词并附上照片，并援引相关法令条文。她主张这些男子的穿着“有伤公共风化或公共秩序”，应被视为在公共场所“裸体”，构成违法行为。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8efba67aa0d50202b97de45d0307792a9457168eb7becba94c7696eb5780c5ab&q=75" alt="18次恶作剧拨电报警还朝警车扔鸡蛋 28岁男子被押回现场助查"></div><p align="center"><em>18次恶作剧拨电报警还朝警车扔鸡蛋 28岁男子被押回现场助查</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8efba67aa0d50202b97de45d0307792a9457168eb7becba94c7696eb5780c5ab?w=1200&ssl=1&quality=75" alt="18次恶作剧拨电报警还朝警车扔鸡蛋 28岁男子被押回现场助查"></div><p align="center"><em>18次恶作剧拨电报警还朝警车扔鸡蛋 28岁男子被押回现场助查</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0332e9f47b98dd5e36ed6fb163f356a27a44d926b892f6ecd53ed6535e6c89ba&q=75" alt="索偿失败骂推事“当对方律师” 妇女遭批或涉藐视法庭"></div><p align="center"><em>索偿失败骂推事“当对方律师” 妇女遭批或涉藐视法庭</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0332e9f47b98dd5e36ed6fb163f356a27a44d926b892f6ecd53ed6535e6c89ba?w=1200&ssl=1&quality=75" alt="索偿失败骂推事“当对方律师” 妇女遭批或涉藐视法庭"></div><p align="center"><em>索偿失败骂推事“当对方律师” 妇女遭批或涉藐视法庭</em></p>
 
 警方经调查未发现任何刑事犯罪行为，推事庭因此驳回投诉，但投诉人不满结果，提出此次上诉。
 
@@ -104,13 +148,13 @@
 
 *2026-12-13 15:48｜標籤：民生民声、摊贩、心脏病、大巴窑、鸡饭*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff73e2f4c3e9f84c2e25fd91bd23aae05d935b0bf88f08645b4908bb6e9638084%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="傅记鸡饭摊位于大巴窑北第206座组屋楼下。 （黄慧君摄）"></div><p align="center"><em>傅记鸡饭摊位于大巴窑北第206座组屋楼下。 （黄慧君摄）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f73e2f4c3e9f84c2e25fd91bd23aae05d935b0bf88f08645b4908bb6e9638084?w=1200&ssl=1&quality=75" alt="傅记鸡饭摊位于大巴窑北第206座组屋楼下。 （黄慧君摄）"></div><p align="center"><em>傅记鸡饭摊位于大巴窑北第206座组屋楼下。 （黄慧君摄）</em></p>
 
 鸡饭摊摊主突然心脏病复发送院，顾客们纷纷在脸书留言关心。摊主事后回应，称会尽力继续营业，直到无法撑下去为止。
 
 这起事件发生在星期三（12月9日）下午，在大巴窑北路第206座组屋开档的傅记鸡饭摊主傅宝贵（46岁）在家中突感腹部不适，随后蔓延到心脏，即使用药了也无法抑制疼痛，最终让妻子电召救护车入院。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3f64a829e292ed1d0576c994da432fdca2137480fd7bf294738ec561cfcda04c&q=75" alt="傅宝贵心脏不适，妻子电召救护车。（取自傅记鸡饭脸书）"></div><p align="center"><em>傅宝贵心脏不适，妻子电召救护车。（取自傅记鸡饭脸书）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/3f64a829e292ed1d0576c994da432fdca2137480fd7bf294738ec561cfcda04c?w=1200&ssl=1&quality=75" alt="傅宝贵心脏不适，妻子电召救护车。（取自傅记鸡饭脸书）"></div><p align="center"><em>傅宝贵心脏不适，妻子电召救护车。（取自傅记鸡饭脸书）</em></p>
 
 他入院后，妻子在脸书专页上发贴文说明情况，以免有顾客来光顾时扑空。不少顾客获悉后纷纷在留言区送上祝福和关心，期待他能尽快好起来，并且恢复营业。
 
@@ -118,9 +162,9 @@
 
 他说，感觉心脏不适时就会立即用药，大部分情况都能缓和好转。“这一次事发前几天，我曾感觉胸口发紧，脖子僵硬。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Fef02fe96ab99ac95d7ad8137d4e30b65fd132be6ba7c29cb38f36ec12145d3f2&q=75" alt="大巴窑开面摊 九旬翁手伤数月仍日开档九小时"></div><p align="center"><em>大巴窑开面摊 九旬翁手伤数月仍日开档九小时</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/ef02fe96ab99ac95d7ad8137d4e30b65fd132be6ba7c29cb38f36ec12145d3f2?w=1200&ssl=1&quality=75" alt="大巴窑开面摊 九旬翁手伤数月仍日开档九小时"></div><p align="center"><em>大巴窑开面摊 九旬翁手伤数月仍日开档九小时</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F70b739c55b2172fc09efaea7210501f3012470c68efaa16e2ea7be2d160f6494&q=75" alt="男摊主生日当天确诊末期癌 大巴窑老字号面摊暂休业"></div><p align="center"><em>男摊主生日当天确诊末期癌 大巴窑老字号面摊暂休业</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/70b739c55b2172fc09efaea7210501f3012470c68efaa16e2ea7be2d160f6494?w=1200&ssl=1&quality=75" alt="男摊主生日当天确诊末期癌 大巴窑老字号面摊暂休业"></div><p align="center"><em>男摊主生日当天确诊末期癌 大巴窑老字号面摊暂休业</em></p>
 
 谈及鸡饭摊，傅宝贵说，他会尽力继续经营，直到自己不得不放弃为止。“没多少人会愿意来接手一个普普通通的摊位。”
 
@@ -134,7 +178,7 @@
 
 *2026-12-13 15:46｜標籤：民生民声、食品安全、老鼠、南洋理工大学、鼠患*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffa7087145fd72a28a08e416ba67489ba6dcfde66cf817147ce7d1705e53ed4d7%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="一只老鼠在素食摊的展示柜内吃米粉。 （受访者提供）"></div><p align="center"><em>一只老鼠在素食摊的展示柜内吃米粉。 （受访者提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/fa7087145fd72a28a08e416ba67489ba6dcfde66cf817147ce7d1705e53ed4d7?w=1200&ssl=1&quality=75" alt="一只老鼠在素食摊的展示柜内吃米粉。 （受访者提供）"></div><p align="center"><em>一只老鼠在素食摊的展示柜内吃米粉。 （受访者提供）</em></p>
 
 南大食堂素食摊惊现“肥鼠”，紧挨着盛放炒米粉等餐食的托盘，引发学生关注 食品安全 。负责人称，摊位已关闭消杀，待检查后才重新营业。
 
@@ -146,9 +190,9 @@
 
 劳先生说，之前也曾看见食堂门口有老鼠跑来跑去，希望事件能引起有关部门重视。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F298703e98c63f8aae928fcbe066a6871e5db73344ecfa08d77189097db2b4610&q=75" alt="饮料惊见死苍蝇漂浮 消费者举报 食品局调查"></div><p align="center"><em>饮料惊见死苍蝇漂浮 消费者举报 食品局调查</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/298703e98c63f8aae928fcbe066a6871e5db73344ecfa08d77189097db2b4610?w=1200&ssl=1&quality=75" alt="饮料惊见死苍蝇漂浮 消费者举报 食品局调查"></div><p align="center"><em>饮料惊见死苍蝇漂浮 消费者举报 食品局调查</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7d9dd33a8fd964cd0cab94f7de51db5d4acb341a2977e141533ba5b2225d89cb&q=75" alt="本地鼠洞数量回升近18%至4000个 组屋区最多"></div><p align="center"><em>本地鼠洞数量回升近18%至4000个 组屋区最多</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7d9dd33a8fd964cd0cab94f7de51db5d4acb341a2977e141533ba5b2225d89cb?w=1200&ssl=1&quality=75" alt="本地鼠洞数量回升近18%至4000个 组屋区最多"></div><p align="center"><em>本地鼠洞数量回升近18%至4000个 组屋区最多</em></p>
 
 记者星期六晚上走访时，一进入食堂，便闻到浓浓的消毒水味，几名身穿制服的清洁人员正在食堂内忙碌地进行清洁工作。
 
@@ -172,7 +216,7 @@
 
 *2026-12-13 15:11｜標籤：民生民声、交通意外、脚踏车、兀兰、致命车祸、车祸*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Fc21b1d22ea6f31f8b0ca1da11ba83a2ccad5dcff4eb43da918bd87356d0a9c2e%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="女骑士遭垃圾车倒车时撞倒并碾过，当场不治。 （纪允贤摄）"></div><p align="center"><em>女骑士遭垃圾车倒车时撞倒并碾过，当场不治。 （纪允贤摄）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/c21b1d22ea6f31f8b0ca1da11ba83a2ccad5dcff4eb43da918bd87356d0a9c2e?w=1200&ssl=1&quality=75" alt="女骑士遭垃圾车倒车时撞倒并碾过，当场不治。 （纪允贤摄）"></div><p align="center"><em>女骑士遭垃圾车倒车时撞倒并碾过，当场不治。 （纪允贤摄）</em></p>
 
 七旬嫂骑脚踏车经过组屋楼下时，遭倒车的垃圾车撞倒碾过，肚破肠流丧命。
 
@@ -182,29 +226,29 @@
 
 据观察，帐篷与垃圾车之间的地面上，铺着一块约2米长的塑料布，相信是用来遮盖死者的残骸。警方也在现场拉起警戒线，防止公众靠近。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F285441252bb0e4067caab5e5fd7508b9294668a2a3fb975d1d5e2d34c2ff96c3&q=75" alt="警方封锁现场调查超过四个小时。（纪允贤摄）"></div><p align="center"><em>警方封锁现场调查超过四个小时。（纪允贤摄）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/285441252bb0e4067caab5e5fd7508b9294668a2a3fb975d1d5e2d34c2ff96c3?w=1200&ssl=1&quality=75" alt="警方封锁现场调查超过四个小时。（纪允贤摄）"></div><p align="center"><em>警方封锁现场调查超过四个小时。（纪允贤摄）</em></p>
 
 附近一名男居民（40岁，销售员）受访时说，事发时垃圾车正在倒车入库，七旬阿嫂在车后方的车道上。“一般相信阿嫂应该是躲闪不及，才被撞倒碾过。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F31d2bd9c5dddd2e0a307371d131085711a589f970ec1e61a5524902672ea2b05&q=75" alt="七旬叔骑车送餐遭撞 战胜癌魔车祸丧命"></div><p align="center"><em>七旬叔骑车送餐遭撞 战胜癌魔车祸丧命</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/31d2bd9c5dddd2e0a307371d131085711a589f970ec1e61a5524902672ea2b05?w=1200&ssl=1&quality=75" alt="七旬叔骑车送餐遭撞 战胜癌魔车祸丧命"></div><p align="center"><em>七旬叔骑车送餐遭撞 战胜癌魔车祸丧命</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Ff500c4ee5230d887c5d91aa86e103a00c9fae58da0e5e3bb474ddb761e2520d3&q=75" alt="三天三起致命车祸 75岁送餐员遭撞飞吐血死"></div><p align="center"><em>三天三起致命车祸 75岁送餐员遭撞飞吐血死</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/f500c4ee5230d887c5d91aa86e103a00c9fae58da0e5e3bb474ddb761e2520d3?w=1200&ssl=1&quality=75" alt="三天三起致命车祸 75岁送餐员遭撞飞吐血死"></div><p align="center"><em>三天三起致命车祸 75岁送餐员遭撞飞吐血死</em></p>
 
 记者现场所见，死者身穿粉色上衣和黑色花纹短裤，腹部有大量鲜红的血迹，场面令人触目惊心。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F7f11bcacac0ec1e481cc8bee8e30633e6170e48dfc9a79fbd43bdf365678a755&q=75" alt="死者留下来的脚踏车。（纪允贤摄）"></div><p align="center"><em>死者留下来的脚踏车。（纪允贤摄）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/7f11bcacac0ec1e481cc8bee8e30633e6170e48dfc9a79fbd43bdf365678a755?w=1200&ssl=1&quality=75" alt="死者留下来的脚踏车。（纪允贤摄）"></div><p align="center"><em>死者留下来的脚踏车。（纪允贤摄）</em></p>
 
 新加坡警察部队受询时证实，指上述地点发生一起涉及垃圾车和脚踏车的交通事故。一名72岁女骑士被救护人员当场宣告不治，52岁男垃圾车司机则在清醒的情况下送院，目前协助警方调查。案件在调查中。
 
 新加坡民防部队也证实，一人在现场被宣告不治。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F86c91ac4f8cc8f97915c522beef44e7ef52d0000fcd59f15e8577d8e2bd75d7e&q=75" alt="当局事后清理血迹斑斑的现场。（纪允贤摄）"></div><p align="center"><em>当局事后清理血迹斑斑的现场。（纪允贤摄）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/86c91ac4f8cc8f97915c522beef44e7ef52d0000fcd59f15e8577d8e2bd75d7e?w=1200&ssl=1&quality=75" alt="当局事后清理血迹斑斑的现场。（纪允贤摄）"></div><p align="center"><em>当局事后清理血迹斑斑的现场。（纪允贤摄）</em></p>
 
 路人目击撞人一幕，吓得尖叫，赶紧喊司机停车。
 
 男居民也指出，事发时有一名阿叔正在现场，目睹死者遭垃圾车撞倒碾过的一幕，顿时吓得失声尖叫，并赶紧大喊让司机停车。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F28715700fa5a1f393665fef58a4b13f01d239a1aa28fb3ccd96fdbd930d5ee4b&q=75" alt="警方在现场展开调查。（纪允贤摄）"></div><p align="center"><em>警方在现场展开调查。（纪允贤摄）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/28715700fa5a1f393665fef58a4b13f01d239a1aa28fb3ccd96fdbd930d5ee4b?w=1200&ssl=1&quality=75" alt="警方在现场展开调查。（纪允贤摄）"></div><p align="center"><em>警方在现场展开调查。（纪允贤摄）</em></p>
 
 根据他描述，阿叔事后疑因受到过度惊吓，没在现场多作逗留，便匆匆离去。
 
@@ -218,7 +262,7 @@
 
 *2026-12-13 14:37｜標籤：民生民声、伪造文件、保险、诈骗*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F56f67b4dfa7c729817a27f593c927eb978de3d941da5b12b7f2294bab2865d5d%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="一名女子向一家保险公司提交15份虚假医疗保险索赔，涉及五家医疗机构，索赔总额为1万9226元5角7分。她星期一（12月14日）将被控上法庭。 （示意图／iStock）"></div><p align="center"><em>一名女子向一家保险公司提交15份虚假医疗保险索赔，涉及五家医疗机构，索赔总额为1万9226元5角7分。她星期一（12月14日）将被控上法庭。 （示意图／iStock）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/56f67b4dfa7c729817a27f593c927eb978de3d941da5b12b7f2294bab2865d5d?w=1200&ssl=1&quality=75" alt="一名女子向一家保险公司提交15份虚假医疗保险索赔，涉及五家医疗机构，索赔总额为1万9226元5角7分。她星期一（12月14日）将被控上法庭。 （示意图／iStock）"></div><p align="center"><em>一名女子向一家保险公司提交15份虚假医疗保险索赔，涉及五家医疗机构，索赔总额为1万9226元5角7分。她星期一（12月14日）将被控上法庭。 （示意图／iStock）</em></p>
 
 涉嫌伪造文件，向保险公司提交15份总额近2万元的虚假索赔，并骗得其中约6567元赔偿，39岁女子星期一（12月14日）将被控上法庭。
 
@@ -230,9 +274,9 @@
 
 警方提醒公众，保险诈骗是严重罪行，会损害保险制度的诚信。保险公司与执法部门会紧密合作，侦查和调查虚假索赔活动。任何人若涉及提交虚假或伪造文件、提出虚假保险索赔，或协助相关活动，都将依法处理。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2cf4079a15d5443bb202c44cbea1e9faa26a212a951f7d324777eba335ac65d5&q=75" alt="工料测量师提交假报价单 男女两人将被控"></div><p align="center"><em>工料测量师提交假报价单 男女两人将被控</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2cf4079a15d5443bb202c44cbea1e9faa26a212a951f7d324777eba335ac65d5?w=1200&ssl=1&quality=75" alt="工料测量师提交假报价单 男女两人将被控"></div><p align="center"><em>工料测量师提交假报价单 男女两人将被控</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F603f90af141f2580e6b1d9b9b730f2ed236eb7b5bfa507221906935cd0a6a5dc&q=75" alt="花旗接20造假申请 误批数十万元贷款"></div><p align="center"><em>花旗接20造假申请 误批数十万元贷款</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/603f90af141f2580e6b1d9b9b730f2ed236eb7b5bfa507221906935cd0a6a5dc?w=1200&ssl=1&quality=75" alt="花旗接20造假申请 误批数十万元贷款"></div><p align="center"><em>花旗接20造假申请 误批数十万元贷款</em></p>
 
 > 原文出處：[15次伪造医疗收据 39岁女子图骗近2万元保险金被捕](https://www.zaobao.com.sg/news/singapore/story20261213-10146590)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
@@ -242,7 +286,7 @@
 
 *2026-12-13 14:25｜標籤：民生民声、逝世*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F3b264954832fe1aad83c4546886f321af445f2aebb31d6f3426969611105a486%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="吴芯芳的葬礼布置得五彩缤纷。 （受访者提供）"></div><p align="center"><em>吴芯芳的葬礼布置得五彩缤纷。 （受访者提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/3b264954832fe1aad83c4546886f321af445f2aebb31d6f3426969611105a486?w=1200&ssl=1&quality=75" alt="吴芯芳的葬礼布置得五彩缤纷。 （受访者提供）"></div><p align="center"><em>吴芯芳的葬礼布置得五彩缤纷。 （受访者提供）</em></p>
 
 少女2岁起出现发育退化，逐步丧失说话、行动和自主呼吸能力，15岁生日前才确诊全球发病率仅约百万分之一的罕见病，最终未能撑到成年就离世。家人特地将灵堂布置得五彩缤纷，为她梳妆打扮，送她最后一程。
 
@@ -254,9 +298,9 @@
 
 5岁是吴芯芳退化最严重的一年，癫痫频繁发作，一天可达千次，还会像发呆般睁大眼睛、对呼唤毫无反应，经过约一年治疗后病情才逐渐稳定。同年，她丧失了吞咽能力，并患上睡眠呼吸暂停症，夜间须佩戴呼吸机。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F65dffac8bb26d5f39275c6647bc60eead79caa9ea14f2bee55031eceb985b7e0&q=75" alt="第八胎患罕见病 夫妻不弃老幺勇跨周岁"></div><p align="center"><em>第八胎患罕见病 夫妻不弃老幺勇跨周岁</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/65dffac8bb26d5f39275c6647bc60eead79caa9ea14f2bee55031eceb985b7e0?w=1200&ssl=1&quality=75" alt="第八胎患罕见病 夫妻不弃老幺勇跨周岁"></div><p align="center"><em>第八胎患罕见病 夫妻不弃老幺勇跨周岁</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F119cfc552018e6a09982927b2a2ca6ae41f96a03d9598b56db1426bc92d85083&q=75" alt="守护罕病女29年 母：她健康即最大祝福"></div><p align="center"><em>守护罕病女29年 母：她健康即最大祝福</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/119cfc552018e6a09982927b2a2ca6ae41f96a03d9598b56db1426bc92d85083?w=1200&ssl=1&quality=75" alt="守护罕病女29年 母：她健康即最大祝福"></div><p align="center"><em>守护罕病女29年 母：她健康即最大祝福</em></p>
 
 后来，她逐渐丧失排尿能力，12岁那年因普通感冒导致肺部塌陷，从此丧失自主呼吸能力。
 
@@ -280,7 +324,7 @@
 
 *2026-12-13 14:25｜標籤：组屋、法庭新闻、纠纷、民事诉讼、转售组屋、高庭*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F2967653e5489a165fb39b134686041a113e66c6f5fd896854b8dfb9bcca5eda6%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="新婚夫妻欲购买145万元单位当“婚房”，但因屋主妻子拒签同意书，导致交易告吹。夫妻告上高庭，法官下令屋主履行合约。 （档案照片）"></div><p align="center"><em>新婚夫妻欲购买145万元单位当“婚房”，但因屋主妻子拒签同意书，导致交易告吹。夫妻告上高庭，法官下令屋主履行合约。 （档案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/2967653e5489a165fb39b134686041a113e66c6f5fd896854b8dfb9bcca5eda6?w=1200&ssl=1&quality=75" alt="新婚夫妻欲购买145万元单位当“婚房”，但因屋主妻子拒签同意书，导致交易告吹。夫妻告上高庭，法官下令屋主履行合约。 （档案照片）"></div><p align="center"><em>新婚夫妻欲购买145万元单位当“婚房”，但因屋主妻子拒签同意书，导致交易告吹。夫妻告上高庭，法官下令屋主履行合约。 （档案照片）</em></p>
 
 新婚夫妻欲买145万元的组屋单位当“婚房”，与男屋主签好合约后却因对方妻子拒签同意书，导致交易告吹。夫妇告上高庭后胜诉，法官下令屋主履行合约。
 
@@ -292,9 +336,9 @@
 
 今年1月，男屋主黄伟明向起诉人签发售价145万元的选购权书，其中明确约定，卖家有义务向 建屋发展局 提交审批文件，包括获取妻子在配偶同意书上的签字。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2c4d3db4b2da0567c81c4c87d0bd0dbbde197210d035ac3d6fbe80187747b40a&q=75" alt="情侣以“99对1”买公寓计划逃税 分手后闹产权纠纷 女方获判99％权益"></div><p align="center"><em>情侣以“99对1”买公寓计划逃税 分手后闹产权纠纷 女方获判99％权益</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2c4d3db4b2da0567c81c4c87d0bd0dbbde197210d035ac3d6fbe80187747b40a?w=1200&ssl=1&quality=75" alt="情侣以“99对1”买公寓计划逃税 分手后闹产权纠纷 女方获判99％权益"></div><p align="center"><em>情侣以“99对1”买公寓计划逃税 分手后闹产权纠纷 女方获判99％权益</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F904d7ae063b99858dc7f7c1d1c79a5aad2d79c84ef51fe75530c17d8dda65cd1&q=75" alt="因要不要卖屋闹僵 夫妻破产仍在新马两地打官司"></div><p align="center"><em>因要不要卖屋闹僵 夫妻破产仍在新马两地打官司</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/904d7ae063b99858dc7f7c1d1c79a5aad2d79c84ef51fe75530c17d8dda65cd1?w=1200&ssl=1&quality=75" alt="因要不要卖屋闹僵 夫妻破产仍在新马两地打官司"></div><p align="center"><em>因要不要卖屋闹僵 夫妻破产仍在新马两地打官司</em></p>
 
 买家随后于2月14日行使选购权，双方于3月提交联合转售申请，建屋局受理后将交易完成日期定于5月18日。
 
@@ -312,41 +356,65 @@
 
 
 ---
-### 被车撞昏迷 醒来躺车内 妇女报警疑男驾驶“假好心”
+### 南京大屠杀公祭日 刘国中警告“军国主义余毒潜滋暗长”
 
-*2026-12-13 14:19｜標籤：民生民声、车祸、宏茂桥、撞后逃*
+*2026-12-13 17:44｜標籤：中国、南京大屠杀、日本、中日关系*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Fae12373076ccf713fff25da614d20cac7603807077fbb8595c0a8539c10a7dd5%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="林女士指，她在过斑马线时被撞倒。 （蔡振鸿摄）"></div><p align="center"><em>林女士指，她在过斑马线时被撞倒。 （蔡振鸿摄）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/153c76088af4d9fd7f7e8374108f43097beeaefdad573423cb3f46f9054cbb01?w=1200&ssl=1&quality=75" alt="中国星期天（12月13日）上午在“侵华日军南京大屠杀遇难同胞纪念馆”集会广场，举行南京大屠杀死难者国家公祭仪式。仪式尾声，3000只和平鸽展翅高飞，寄托对死难者的哀思和对世界和平的期许。 （中新社）"></div><p align="center"><em>中国星期天（12月13日）上午在“侵华日军南京大屠杀遇难同胞纪念馆”集会广场，举行南京大屠杀死难者国家公祭仪式。仪式尾声，3000只和平鸽展翅高飞，寄托对死难者的哀思和对世界和平的期许。 （中新社）</em></p>
 
-妇女称，清晨过斑马线时遭车子撞昏，醒来时发现自己在“好心男子”车内，但对方没电召救护车，而是亲自送她回家后不再现身，她事后怀疑对方其实就是“肇事者”。
+今年是南京大屠杀89周年，在 中日关系持续紧张 之际，中国星期天（12月13日）举行第13个南京大屠杀死难者国家公祭日。中共政治局委员、国务院副总理刘国中在仪式上讲话时，指“日本军国主义余毒未清，潜滋暗长”，强调要坚决维护战后国际秩序，并提出要“坚决防止和 遏制新型军国主义 ”。
 
-这起 车祸 发生在今年7月17日清晨6时10分至6时45分之间，地点是宏茂桥22街的斑马线，靠近宏茂桥3道第214座组屋。
+公祭仪式上午10时在雨中于“侵华日军南京大屠杀遇难同胞纪念馆”集会广场举行。防空警报鸣响一分钟，全场默哀，南京市主城区多地同步鸣笛致哀。仪式尾声，3000只和平鸽展翅升空，寄托人们对死难者的哀思与对和平的期盼。新华社报道，约8000名各界代表出席公祭仪式。
 
-遭撞伤的林女士（54岁，销售员）告诉《新明日报》，她每天早上都会到碧山公园运动，当天早上过斑马线时，竟遭一辆车子撞倒。
+中国多地当天也举行悼念活动，包括位于北京宛平城内的中国人民抗日战争纪念馆、上海淞沪抗战纪念馆、沈阳“九·一八”历史博物馆，以及长春伪满皇宫博物院东北沦陷史陈列馆。
 
-她说，被车撞上后就失去意识，再次醒来时，她发现自己坐在一辆车子的前座，车子就停在事发地点。
+中国在2014年设立南京大屠杀死难者国家公祭日。中共总书记习近平曾于2014年，以及2017年80周年公祭时出席仪式。2022年85周年公祭由中共政治局常委蔡奇出席，其余年份由政治局委员级别领导人出席。
 
-“我醒来时觉得怪怪的，问驾驶员怎么回事，他就说看到我倒在路边，看我没反应，就把我抱上车，打算送我去医院。”
+日本首相高市早苗去年11月在国会应询时发表“台湾有事、日本有事”言论，引发北京强烈不满后，中日关系螺旋式下滑，一年多来仍未解冻。在此背景下，中共高层在公祭日上的讲话备受外界关注。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faf33a016f74d6836a075c82d3fe547448f402e8aef9f1fbb60a210e1c2a481f0&q=75" alt="车祸逆驶撞栏杆 男子涉酒驾被捕"></div><p align="center"><em>车祸逆驶撞栏杆 男子涉酒驾被捕</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5b7ba81ac6cef36df8c53a1739029867c9f0ed00cd1208da3858a088d5a9d7a4?w=1200&ssl=1&quality=75" alt="中日韩文化部长会议重启无期 三国城市间交流仍持续"></div><p align="center"><em>中日韩文化部长会议重启无期 三国城市间交流仍持续</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcdefc0f0fa9a825d083f3aae04c25a784d7ddf72dd6106e33f22ca01aa7bae90&q=75" alt="冲路堤铲电箱 汽车与罗厘相撞 56岁女乘客受伤送院"></div><p align="center"><em>冲路堤铲电箱 汽车与罗厘相撞 56岁女乘客受伤送院</em></p>
+与去年出席仪式的政治局委员、中央组织部部长石泰峰一样，刘国中今年并未直接点名批评高市早苗。他还引述习近平讲话强调，“牢记历史不是要延续仇恨，而是要唤起善良的人们对和平的向往和坚守”。
 
-获悉需要去医院，林女士想回家拿身份证，驾驶员停在附近停车场后，就送她回家。然而，驾驶员事后称急着要送孩子上学，因此匆匆离开。
+不过，对比去年，刘国中今年对日本右翼势力的批判更为具体。他说，在南京大屠杀中，“30万同胞惨遭杀戮”，“铁证如山，不容篡改”。他并直指“日本军国主义余毒未清，潜滋暗长”，批评右翼势力“极力否定、极尽歪曲，甚至美化侵略罪行，篡改历史教科书，向日本社会灌输错误历史”。
 
-林女士说，她之后发现脚趾流血，因此拨电给大哥求助。到医院检查后，医生眼见伤势不像跌倒所致，就替林女士报警。
+他还将历史警示延伸至现实安全层面，强调坚持正确二战史观、维护战后国际秩序，并明确提出“两个决不”和“两个坚决”：“决不允许日本右翼势力开历史倒车，决不允许日本军国主义死灰复燃，坚决防止和遏制新型军国主义，坚决捍卫人类正义与和平。”
 
-不过，林女士透露，调查官事后联系她，指附近的电眼并没有拍到事发经过。她说：“我只记得他看起来是一名40来岁的男子，所以希望可以找到其他目击者，还原事发经过。”
+面向未来，他呼吁推动构建人类命运共同体、消弭战争根源；强调团结在以习近平为核心的中共中央周围，为以中国式现代化推进强国建设、民族复兴伟业而奋斗。
 
-林女士也说，回想起来觉得奇怪，“好心男子”当下没有电召救护车，事后也没有再次出现。
+日本政府近年来以周边安全环境日趋复杂为由，持续调整防卫政策，在2023至2027财年的五年《防卫力整备计划》中安排约43万亿日元（约3454亿新元），较此前五年计划增加逾五成，并 推进远程导弹 、反击能力及弹药储备建设。日本国内也出现 重新讨论“无核三原则” 及加强与美国核威慑合作的声音。
 
-“我没有记下对方的车牌或联系方式，无法确定他究竟是好心人还是肇事者。为了进一步调查，我8月份也再次报警。”
+这个周末在南京街头，多处可见“牢记历史，不忘过去，珍爱和平，开创未来”“促进世界和平与发展，推动构建人类命运共同体”等标语。老门东、秦淮河等旅游点市民生活如常，揽客和叫卖声不断，惟德云社老门东剧场显得冷清，大门外贴出告示称，为寄托哀思与缅怀先烈，12月12日至13日停演。
 
-新加坡警察部队受询时证实接获报案，案件还在调查中。
+受访南京市民认为，公祭日具有历史提醒作用。开网约车的王师傅回忆，学生时代学校曾组织参观多个历史纪念场所，如今部分年轻人对抗日历史印象不深，“不提醒的话就没那么深刻”。
 
-完整报道，请翻阅2026年12月13日的《新明日报》。
+从甘肃到南京生活十多年的杜师傅也说，平时生活中虽不会刻意谈论，但“事实都摆在那儿，全国人民都记得住”，一年一次的公祭能唤起人们对历史的记忆。
 
-> 原文出處：[被车撞昏迷 醒来躺车内 妇女报警疑男驾驶“假好心”](https://www.zaobao.com.sg/news/singapore/story20261213-10147378)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
+> 原文出處：[南京大屠杀公祭日 刘国中警告“军国主义余毒潜滋暗长”](https://www.zaobao.com.sg/news/china/story20261213-10147299)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 香港与海南及三亚签合作备忘录 推一程多站旅游
+
+*2026-12-13 17:30｜標籤：香港、海南岛、旅游*
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6342307138eba22b81f36542e3f3bbe0b88abcde391a62e7d8e94dea812a4bf6?w=1200&ssl=1&quality=75" alt="2026第十五届环海南岛国际大帆船赛12月7日在海南省三亚市扬帆开赛，开启约680海里环海南岛航程。 （中新社）"></div><p align="center"><em>2026第十五届环海南岛国际大帆船赛12月7日在海南省三亚市扬帆开赛，开启约680海里环海南岛航程。 （中新社）</em></p>
+
+香港特区旅游发展局上星期六（12月12日）分别与海南省旅游和文化广电体育厅、三亚市旅游发展局，以及香港中国旅行社签署合作备忘录，推动“香港＋海南／三亚”的“一程多站”旅游。
+
+综合香港《明报》、“星岛头条”等报道，香港旅发局主席林建岳称，琼港两地旅游合作，彰显香港与中国大陆及业界伙伴深化合作的成果，并指香港与海南及三亚各具独特旅游优势，透过进一步加强合作，不但能丰富旅客体验，更有助开拓更多国际客源市场。
+
+海南省旅游和文化广电体育厅厅长陈铁军说，签约标志着琼港旅游合作由专案对接转向机制化推进，既助海南借助香港“超级联系人”优势联通全球，也为港人及经港中转国际旅客提供新度假选择。
+
+香港中国旅行社总经理张克雄指出，将善用香港与海南免签便利及国家扩大免签范围等政策，在入境团、高端入境MICE（会议、会展与奖励旅游业）及旅游包机发力，并共同开拓俄语等地区市场。
+
+香港旅发局也从上星期六至星期一（14日）参与在海口市举行的中国国际旅游交易会，推广“只在香港”的活动体验等，并安排商务配对及洽谈，助业界拓展商机。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/fd932bc4dc8fbedad3ef6e1d413c407ff1a73515c24d2a79439774c9ce86cab2?w=1200&ssl=1&quality=75" alt="李家超：香港和海南两个自贸港可以优势互补强强联手"></div><p align="center"><em>李家超：香港和海南两个自贸港可以优势互补强强联手</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a533e5f248e06a0e35b596edbccbc034379964c4783c4d740e1ff01f74dfadc8?w=1200&ssl=1&quality=75" alt="戴庆成：海南封关使香港面临挑战"></div><p align="center"><em>戴庆成：海南封关使香港面临挑战</em></p>
+
+> 原文出處：[香港与海南及三亚签合作备忘录 推一程多站旅游](https://www.zaobao.com.sg/news/china/story20261213-10148159)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -354,7 +422,7 @@
 
 *2026-12-13 17:07｜標籤：黄河、中国*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75)
+![](https://i3.wp.com/www.zaobao.com.sg/_web2/assets/social-share.png?w=1200&ssl=1&quality=75)
 
 中国黄河内蒙古河段星期天（12月13日）出现本年度首次封河，标志着黄河进入封河关键期。今年首次封河的时间较常年平均时间推迟九天。
 
@@ -380,7 +448,7 @@
 
 塞尔维亚爆炸事故20余名中方伤者无生命危险
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F79fd197bd99d52bd614f303785a59f8335b25c47039b6b68071fd838dc641f67%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="位于贝尔格莱德附近巴里奇镇的第一火花（Prva Iskra）炸药厂星期六（12月12日）发生连环爆炸，造成11人死亡、近1800人受伤。航拍画面显示，爆炸将附近多处住宅和其他建筑夷为平地。 （法新社）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/79fd197bd99d52bd614f303785a59f8335b25c47039b6b68071fd838dc641f67?w=1200&ssl=1&quality=75" alt="位于贝尔格莱德附近巴里奇镇的第一火花（Prva Iskra）炸药厂星期六（12月12日）发生连环爆炸，造成11人死亡、近1800人受伤。航拍画面显示，爆炸将附近多处住宅和其他建筑夷为平地。 （法新社）"></div>
 
 位于贝尔格莱德附近巴里奇镇的第一火花（Prva Iskra）炸药厂星期六（12月12日）发生连环爆炸，造成11人死亡、近1800人受伤。航拍画面显示，爆炸将附近多处住宅和其他建筑夷为平地。 （法新社）
 
@@ -396,11 +464,11 @@
 
 中使馆：两中企20余名中方员工在塞国军工厂爆炸事故受伤
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbe92ce8f650523d972cc49d4ec312af691945ed93a15b2c659f11f050049cf8a&q=75" alt="中使馆：两中企20余名中方员工在塞国军工厂爆炸事故受伤"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/be92ce8f650523d972cc49d4ec312af691945ed93a15b2c659f11f050049cf8a?w=1200&ssl=1&quality=75" alt="中使馆：两中企20余名中方员工在塞国军工厂爆炸事故受伤"></div>
 
 塞尔维亚炸药厂爆炸致11死近1800伤 全国哀悼三天
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe320464bd20bf49fe858ad90a42ca2779587dea0965a5ecaf79d65dcb2411ca6&q=75" alt="塞尔维亚炸药厂爆炸致11死近1800伤 全国哀悼三天"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e320464bd20bf49fe858ad90a42ca2779587dea0965a5ecaf79d65dcb2411ca6?w=1200&ssl=1&quality=75" alt="塞尔维亚炸药厂爆炸致11死近1800伤 全国哀悼三天"></div>
 
 中国多地低温雨雪冰冻 三部门调拨救灾物资
 
@@ -412,7 +480,7 @@
 
 *2026-12-13 16:24｜標籤：天气*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2bdabf4d2aa6646af8aa1042ece3f60c21f0dd452260dbb1a3915a70264c3b10%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国气象部门预测，12月12日至15日，陕西南部、河南中南部、湖北、苏皖中北部等地部分地区有大到暴雪，河南中南部、湖北西部等地局地大暴雪，最强降雪时段为14日至15日。 （中新社档案照）"></div><p align="center"><em>中国气象部门预测，12月12日至15日，陕西南部、河南中南部、湖北、苏皖中北部等地部分地区有大到暴雪，河南中南部、湖北西部等地局地大暴雪，最强降雪时段为14日至15日。 （中新社档案照）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2bdabf4d2aa6646af8aa1042ece3f60c21f0dd452260dbb1a3915a70264c3b10?w=1200&ssl=1&quality=75" alt="中国气象部门预测，12月12日至15日，陕西南部、河南中南部、湖北、苏皖中北部等地部分地区有大到暴雪，河南中南部、湖北西部等地局地大暴雪，最强降雪时段为14日至15日。 （中新社档案照）"></div><p align="center"><em>中国气象部门预测，12月12日至15日，陕西南部、河南中南部、湖北、苏皖中北部等地部分地区有大到暴雪，河南中南部、湖北西部等地局地大暴雪，最强降雪时段为14日至15日。 （中新社档案照）</em></p>
 
 中国三部门调拨1.5万件中央救灾物资，支持豫鄂湘低温雨雪冰冻救灾救助。
 
@@ -434,7 +502,7 @@
 
 *2026-12-13 16:14｜標籤：中美、二十国集团（G20）、习近平、特朗普*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcd90aa737cd64599d03425d869edbdd2de712c2a00264bd3b515396bd28970df%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国国家主席星期日（12月13日）离京赴美参加G20峰会，中共中央机关报《人民日报》同日刊登谢锋题为《不断推动中美建设性战略稳定关系取得新进展》的署名文章。图为11月19日，美国总统特朗普（左）赴深圳参加APEC峰会期间，与习近平在麒麟山庄步行前往参加午宴时，欣赏现场演奏的音乐。 （路透社）"></div><p align="center"><em>中国国家主席星期日（12月13日）离京赴美参加G20峰会，中共中央机关报《人民日报》同日刊登谢锋题为《不断推动中美建设性战略稳定关系取得新进展》的署名文章。图为11月19日，美国总统特朗普（左）赴深圳参加APEC峰会期间，与习近平在麒麟山庄步行前往参加午宴时，欣赏现场演奏的音乐。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/cd90aa737cd64599d03425d869edbdd2de712c2a00264bd3b515396bd28970df?w=1200&ssl=1&quality=75" alt="中国国家主席星期日（12月13日）离京赴美参加G20峰会，中共中央机关报《人民日报》同日刊登谢锋题为《不断推动中美建设性战略稳定关系取得新进展》的署名文章。图为11月19日，美国总统特朗普（左）赴深圳参加APEC峰会期间，与习近平在麒麟山庄步行前往参加午宴时，欣赏现场演奏的音乐。 （路透社）"></div><p align="center"><em>中国国家主席星期日（12月13日）离京赴美参加G20峰会，中共中央机关报《人民日报》同日刊登谢锋题为《不断推动中美建设性战略稳定关系取得新进展》的署名文章。图为11月19日，美国总统特朗普（左）赴深圳参加APEC峰会期间，与习近平在麒麟山庄步行前往参加午宴时，欣赏现场演奏的音乐。 （路透社）</em></p>
 
 中国国家主席习近平赴美出席二十国集团（G20）峰会并将与美国总统特朗普会晤之际，中国驻美国大使谢锋在官媒撰文，称习近平年内二度访美，实现中美关系历史性、标志性“大年”的圆满收官。
 
@@ -446,7 +514,7 @@
 
 他呼吁双方把尊重、公平、对等落到实处，坚持合作是主流，竞争有边界，分歧管得住，和平可预期，巩固中美关系稳定改善势头。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbadcd63bf60f3fc64a8d3f33a505f547099fdd679d7c5749e8a4f4149ec34622&q=75" alt="“习特四会”前中美贸易休兵科技博弈加剧 学者：明年或开打新一轮科技战"></div><p align="center"><em>“习特四会”前中美贸易休兵科技博弈加剧 学者：明年或开打新一轮科技战</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/badcd63bf60f3fc64a8d3f33a505f547099fdd679d7c5749e8a4f4149ec34622?w=1200&ssl=1&quality=75" alt="“习特四会”前中美贸易休兵科技博弈加剧 学者：明年或开打新一轮科技战"></div><p align="center"><em>“习特四会”前中美贸易休兵科技博弈加剧 学者：明年或开打新一轮科技战</em></p>
 
 谢锋也强调台湾问题是中国核心利益中的核心，美方务必慎之又慎，严格按照中美三个联合公报妥善处理。
 
@@ -470,7 +538,7 @@
 
 不敌巴西名将 王楚钦无缘WTT总决赛男单决赛
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe59134acc4cb91244bab5bdcadc7ab01b3e642646602820f41bc1d53194cc396%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="12月13日在香港举行的2026世界乒乓球职业大联盟（WTT）香港总决赛男单半决赛中，中国选手王楚钦3比4不敌巴西选手雨果·卡尔德拉诺，无缘决赛。 （新华社）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e59134acc4cb91244bab5bdcadc7ab01b3e642646602820f41bc1d53194cc396?w=1200&ssl=1&quality=75" alt="12月13日在香港举行的2026世界乒乓球职业大联盟（WTT）香港总决赛男单半决赛中，中国选手王楚钦3比4不敌巴西选手雨果·卡尔德拉诺，无缘决赛。 （新华社）"></div>
 
 12月13日在香港举行的2026世界乒乓球职业大联盟（WTT）香港总决赛男单半决赛中，中国选手王楚钦3比4不敌巴西选手雨果·卡尔德拉诺，无缘决赛。 （新华社）
 
@@ -484,11 +552,11 @@
 
 王楚钦曾三次获得WTT总决赛男单冠军。上届总决赛，王楚钦因伤退赛，中国男乒首次无缘决赛，如今中国选手连续两年无缘男单决赛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc1f49a615bc14424724d0f0596a5a215960a698c248c8aabeb3709aa361e8aca&q=75" alt="新华社：中国男乒新老交替阵痛客观存在"></div><p align="center"><em>新华社：中国男乒新老交替阵痛客观存在</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c1f49a615bc14424724d0f0596a5a215960a698c248c8aabeb3709aa361e8aca?w=1200&ssl=1&quality=75" alt="新华社：中国男乒新老交替阵痛客观存在"></div><p align="center"><em>新华社：中国男乒新老交替阵痛客观存在</em></p>
 
 中国国乒主帅遭围堵辱骂 《人民日报》吁斩断饭圈利益链
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F465cf61730c30a2f76b709fbb7c98e0500f5e37518d7f437545b88dd660ec447&q=75" alt="中国国乒主帅遭围堵辱骂 《人民日报》吁斩断饭圈利益链"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/465cf61730c30a2f76b709fbb7c98e0500f5e37518d7f437545b88dd660ec447?w=1200&ssl=1&quality=75" alt="中国国乒主帅遭围堵辱骂 《人民日报》吁斩断饭圈利益链"></div>
 
 南京大屠杀幸存者首次缺席国家公祭仪式 登记在册幸存者剩19人
 
@@ -516,7 +584,7 @@
 
 中国举行南京大屠杀公祭 刘国中警告日本军国主义死灰复燃
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F496db7cf994154c8c42342ba745f220cbeecef4c22163e067e384b3d5fd06d4c&q=75" alt="中国举行南京大屠杀公祭 刘国中警告日本军国主义死灰复燃"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/496db7cf994154c8c42342ba745f220cbeecef4c22163e067e384b3d5fd06d4c?w=1200&ssl=1&quality=75" alt="中国举行南京大屠杀公祭 刘国中警告日本军国主义死灰复燃"></div>
 
 不敌巴西名将 王楚钦无缘WTT总决赛男单决赛
 
@@ -528,7 +596,7 @@
 
 *2026-12-13 15:05｜標籤：电影*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75)
+![](https://i3.wp.com/www.zaobao.com.sg/_web2/assets/social-share.png?w=1200&ssl=1&quality=75)
 
 中国电影市场极度低迷，电影院推出观看电竞比赛、冥想颂钵等业务，力图自救。
 
@@ -550,7 +618,7 @@
 
 李嘉诚次子李泽楷携金发女伴赴霍启山结婚酒会
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4047377fc261304b9fe353b2309aa2808975d8c93b28bfc0ea0ac80f9cf735ab%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="香港首富李嘉诚的次子李泽楷星期六（12月12日）携一名金发女伴，出席霍英东集团副主席霍启山的结婚酒会。 （互联网）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4047377fc261304b9fe353b2309aa2808975d8c93b28bfc0ea0ac80f9cf735ab?w=1200&ssl=1&quality=75" alt="香港首富李嘉诚的次子李泽楷星期六（12月12日）携一名金发女伴，出席霍英东集团副主席霍启山的结婚酒会。 （互联网）"></div>
 
 香港首富李嘉诚的次子李泽楷星期六（12月12日）携一名金发女伴，出席霍英东集团副主席霍启山的结婚酒会。 （互联网）
 
@@ -566,11 +634,11 @@
 
 【图集】霍启山大婚 李家超梁振英林郑月娥等人到贺
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1a902a2f0fe9eab23ca392a5f8f283ab1e71d146ed487660d9d204dcd56c3ae1&q=75" alt="【图集】霍启山大婚 李家超梁振英林郑月娥等人到贺"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1a902a2f0fe9eab23ca392a5f8f283ab1e71d146ed487660d9d204dcd56c3ae1?w=1200&ssl=1&quality=75" alt="【图集】霍启山大婚 李家超梁振英林郑月娥等人到贺"></div>
 
 霍启山娜然婚宴细节曝光：新娘华语谢宾客 弟媳孕肚成焦点
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb3ccc46cee0586807bfae1f08f81861e52bc00982553ba2f8c15de3ebab51ad3&q=75" alt="霍启山娜然婚宴细节曝光：新娘华语谢宾客 弟媳孕肚成焦点"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b3ccc46cee0586807bfae1f08f81861e52bc00982553ba2f8c15de3ebab51ad3?w=1200&ssl=1&quality=75" alt="霍启山娜然婚宴细节曝光：新娘华语谢宾客 弟媳孕肚成焦点"></div>
 
 目前尚不清楚这名女子的身份、国籍，以及她与李泽楷的关系。
 
@@ -578,55 +646,63 @@
 
 
 ---
-### 国民党举办Threads支持者线下聚会
+### 美快餐巨头纷纷迎合减肥药风潮 减分量增蛋白质
 
-*2026-12-13 14:09｜標籤：国民党*
+*2026-12-13 17:44｜標籤：快餐、减肥药、麦当劳*
 
-社交媒体Threads在台湾“九合一”选举中成为重要影响因素，为夺回“制空权”，国民党选后大举进军Threads，并举办支持者线下聚会。
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/593d625ecc218b8fff71ac2636ed29926e0874a91e13076d4c9c4a4043a78851?w=1200&ssl=1&quality=75" alt="美国内容创作者埃蒙德11月23日在加州的家中使用GLP-1减肥药物。为迎合像她这样的消费者，麦当劳等快餐巨头纷纷宣布推出较小份量及更高蛋白的餐点。 （法新社）"></div><p align="center"><em>美国内容创作者埃蒙德11月23日在加州的家中使用GLP-1减肥药物。为迎合像她这样的消费者，麦当劳等快餐巨头纷纷宣布推出较小份量及更高蛋白的餐点。 （法新社）</em></p>
 
-据联合新闻网报道，国民党青年团星期六（12月12日）下午于中央党部举办台北首场“原来你也是国民党？”Threads支持者线下聚会。
+随着越来越多的美国人开始使用GLP-1减肥药物，美国快餐巨头们正因应顾客饮食习惯改变调整菜单，纷纷推出较小份量或更高蛋白的餐品。
 
-活动吸引逾90位来自各大学校系与不同专业领域的年轻世代报名参与，其中包含海外留学生及政治自媒体经营者，不少青年是首次踏入国民党中央党部。
+53岁的唐纳利-博伊伦（Michael Donnelly-Boylen）曾酷爱快餐，但在冠病疫情后确诊二型糖尿病，他开始使用GLP-1药物，至今已减重超过140磅（64公斤）。
 
-活动由国民党青年团总团长暨指定中常委徐致远主持，青发会主委连胜武、青年部主任李昶志也到场。
+他接受法新社采访时说，如今吃快餐只为填饱肚子而非摄取油腻食物，只点单层芝士汉堡，不再吃巨无霸。
 
-徐致远说，尽管与会青年各自立场与路线主张不尽相同，但一致期盼国民党能确立稳定的核心论述，加速党内世代交替、让青年世代拥有更多发言权。
+目前有超过3000万名美国人使用Ozempic、Wegovy和Mounjaro等GLP-1药物。由于这类药物能抑制饥饿感，它的影响也反映在了家庭消费习惯上。康奈尔大学的研究发现，在有家庭成员开始服药的六个月内，家庭快餐支出下降了8%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F51fc05915b454d075b6c4439062e0242e96a74be7bba5e385354b06685082782&q=75" alt="新闻人间：国民党火有了，锅呢？"></div><p align="center"><em>新闻人间：国民党火有了，锅呢？</em></p>
+食品行业分析师桑德琳·多普勒（Sandrine Doppler）指出，高脂高糖曾是快餐业的核心卖点，但大份量时代已经结束了。
 
-青年团称，台北首场聚会后，12月23日将于桃园举办下一场次，未来也将结合公共议题讲座、模拟立法院及培力营队等多元形式，持续串联全台各地年轻世代，将青年的建言带进党内决策。
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d405d034c944cbcedc5b3c3a92081fbf094e772cf4990ad524637dc675091586?w=1200&ssl=1&quality=75" alt="解读食品标签 选择吃出健康"></div><p align="center"><em>解读食品标签 选择吃出健康</em></p>
 
-李嘉诚次子李泽楷携金发女伴赴霍启山结婚酒会
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b0acfbee66167818a9aafdb5cdccae397f64351daee69cd715c33e0a35502e67?w=1200&ssl=1&quality=75" alt="连续两个星期吃快餐 男子瘦1.7公斤"></div><p align="center"><em>连续两个星期吃快餐 男子瘦1.7公斤</em></p>
 
-> 原文出處：[国民党举办Threads支持者线下聚会](https://www.zaobao.com.sg/news/china/story20261213-10147340)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
+她指出，过去是食品业制造垃圾食品、药房负责治病，如今则是药物倒逼饮食重塑。
+
+为留住顾客，快餐品牌纷纷出招。麦当劳指出，有成员使用GLP-1药物的美国家庭中，仍有84%会光顾餐厅；为此，公司公布了一项85亿美元的现代化计划，以推出高蛋白产品及更灵活的份量选择。
+
+其他连锁店也迅速跟进：肯德基推出“零食大小”的份量；汉堡王正测试迷你版皇堡；Shake Shack则在“健康菜单”中提供生菜包裹的牛肉饼。
+
+不过，洛杉矶营养师戈德堡（Robyn Goldberg）对此持怀疑态度，认为新菜单只是“精明的营销策略”。她警告，快餐的高钠含量，可能会导致饮水本就偏少的服药者进一步脱水。
+
+> 原文出處：[美快餐巨头纷纷迎合减肥药风潮 减分量增蛋白质](https://www.zaobao.com.sg/news/world/story20261213-10148158)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
-### 据报宗馥莉拟布局“哈兜兜”等新品牌
+### 研究：全球8%人口受下背痛困扰
 
-*2026-12-13 14:03｜標籤：中国、品牌*
+*2026-12-13 17:39｜標籤：健康、肥胖、饮食、寿命*
 
-中国饮料巨头娃哈哈集团创始人宗庆后之女宗馥莉担任总裁的宏胜饮料集团，据报正加快自有品牌布局，计划使用“哈兜兜”“呦yo快线”等新商标。
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4d47301d8b350cc78543ac1438abf4bc1324d4131c8868aab2295b9d115e7388?w=1200&ssl=1&quality=75" alt="研究显示，2023年女性中每10万人有8960人受下背痛困扰。 （示意图/Pixabay）"></div><p align="center"><em>研究显示，2023年女性中每10万人有8960人受下背痛困扰。 （示意图/Pixabay）</em></p>
 
-第一财经星期六（12月12日）报道，宏胜上星期四（10日）至星期六在浙江杭州召开年度总结大会。报道引述知情者说，宏胜在会上提出2027年销售目标为300多亿元人民币（约58亿新元），并同步38个现代渠道新品的推进进度，宏胜计划使用“哈兜兜”“呦yo快线”等商标。
+（伦敦讯）研究发现，从1990年至2023年，受下背疼痛困扰的人数增加了64%，达到6亿3500万人，占全球总人口近8%，其中女性受到的影响尤为显著。
 
-中国商标网信息显示，上述两个商标均于去年10月获准注册。其中，“哈兜兜”的申请人为宗馥莉全资持有的杭州宏振投资有限公司，“呦yo快线”的申请人为宏胜。
+英国《卫报》报道，最新一期医学期刊《柳叶刀-风湿病学》刊登的研究指出，下背痛是全球导致残疾的首要原因‌，每年因此损失的健康寿命合计约7000万年。
 
-宏胜与杭州娃哈哈集团有限公司（简称娃哈哈）之间有着长期的生产合作关系。知情者说，娃哈哈对宏胜的生产商标授权即将到期。在此背景下，宏胜计划逐步在相关业务中启用自有品牌。
+研究员说，这个发现标志着全球疾病负担正从致命性疾病转向慢性致残性疾病，而肥胖、不良饮食及久坐不动的生活方式可能进一步加剧这一趋势。
 
-宗馥莉去年辞去娃哈哈董事长等职务。不过，她仍持有娃哈哈29.4%的股权。
+这项研究的首席作者、澳大利亚乔治全球健康研究所肌肉骨骼健康部门主管费雷拉教授说：“人们的寿命虽然延长了，但未必健康良好……导致寿命缩短的疾病正逐渐被那些限制生活质量的健康问题所取代。”
 
-中国媒体：娃哈哈董事长兼总经理许思敏辞职
+研究显示，2023年女性中每10万人有8960人受下背痛困扰，而男性中每10万人有5501例；因下背痛相关残疾而损失的健康寿命，女性比男性高出约60%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F32cec45dfeb4591421519b3d7f3b31b37d7e18c7bd12f559fc1ef2f6597bce50&q=75" alt="中国媒体：娃哈哈董事长兼总经理许思敏辞职"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6848f8a423410a9a71e2307cf7500d83650d4e2c128eae7b4904d9ad38684a41?w=1200&ssl=1&quality=75" alt="抗拒无休止刷屏与“AI疲劳” 美国Z世代掀起“笨手机”风潮"></div><p align="center"><em>抗拒无休止刷屏与“AI疲劳” 美国Z世代掀起“笨手机”风潮</em></p>
 
-香港高院再驳回宗馥莉上诉申请 维持冻结18亿美元资产
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/56c5678411fc1a001053e39dd10b5a6b2cad2b1822128f59d84fd3bace5fc465?w=1200&ssl=1&quality=75" alt="用实惠食材做地中海式健康餐 国大研究团队拟推食谱让家庭照着做"></div><p align="center"><em>用实惠食材做地中海式健康餐 国大研究团队拟推食谱让家庭照着做</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F35ffe042531fb58be1d050706ef1d3ab6b194ab92965f2e796c80e1119829532&q=75" alt="香港高院再驳回宗馥莉上诉申请 维持冻结18亿美元资产"></div>
+研究员认为，女性患者较多或许与更年期激素水平下降有关。雌激素等激素减少，可能导致肌肉流失和骨密度下降，并加速椎间盘退变。此外，与下背痛相关残疾风险有关的因素如睡眠不佳、抑郁和焦虑，在女性中也较为常见。
 
-中国举行南京大屠杀公祭 刘国中警告日本军国主义死灰复燃
+下背疼痛带来的负担也随年龄增长而急剧增加，在80岁至84岁的人群中达到峰值。费雷拉说，研究结果显示，若要遏制下背痛问题，就需要投入资源，支持各年龄段人群保持健康饮食、规律运动，并打造更健康的生活环境。
 
-> 原文出處：[据报宗馥莉拟布局“哈兜兜”等新品牌](https://www.zaobao.com.sg/news/china/story20261213-10147288)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
+> 原文出處：[研究：全球8%人口受下背痛困扰](https://www.zaobao.com.sg/news/world/story20261213-10125367)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -634,7 +710,7 @@
 
 *2026-12-13 17:23｜標籤：债务、美国、法国、欧洲*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F105f39636d6620bf914e143d3e584c399476eea873bfaf83b95aca4973f9d0a6%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="法国高等学府师生11月26日在巴黎举行示威，抗议者手持总统马克龙的面具，要求政府增加大学名额与教职员招聘。 （法新社）"></div><p align="center"><em>法国高等学府师生11月26日在巴黎举行示威，抗议者手持总统马克龙的面具，要求政府增加大学名额与教职员招聘。 （法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/105f39636d6620bf914e143d3e584c399476eea873bfaf83b95aca4973f9d0a6?w=1200&ssl=1&quality=75" alt="法国高等学府师生11月26日在巴黎举行示威，抗议者手持总统马克龙的面具，要求政府增加大学名额与教职员招聘。 （法新社）"></div><p align="center"><em>法国高等学府师生11月26日在巴黎举行示威，抗议者手持总统马克龙的面具，要求政府增加大学名额与教职员招聘。 （法新社）</em></p>
 
 （纽约彭博电）专家警告，随着全球多个富裕经济体背负破纪录债务，美国、日本、法国、英国等国恐在2027年爆发严重的公共债务危机。
 
@@ -646,9 +722,9 @@
 
 哈佛大学经济学者罗格夫（Ken Rogoff）指出，在利率处于低位时，各国债务水平不是什么大问题，但随着利率攀升，这带来了巨大的压力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F43f71d474d39bf47c1664740fe01d1993b9007824d1c3a06999bfabc0e029989&q=75" alt="美联储抵着压力加息 被特朗普猛批企图“扼杀”国家经济"></div><p align="center"><em>美联储抵着压力加息 被特朗普猛批企图“扼杀”国家经济</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/43f71d474d39bf47c1664740fe01d1993b9007824d1c3a06999bfabc0e029989?w=1200&ssl=1&quality=75" alt="美联储抵着压力加息 被特朗普猛批企图“扼杀”国家经济"></div><p align="center"><em>美联储抵着压力加息 被特朗普猛批企图“扼杀”国家经济</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F720b10e30705541a332fc0a8388eb999c40bc297cfd2e2205386560cf81a8265&q=75" alt="老龄化与AI加剧资本竞争 全球债务破纪录"></div><p align="center"><em>老龄化与AI加剧资本竞争 全球债务破纪录</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/720b10e30705541a332fc0a8388eb999c40bc297cfd2e2205386560cf81a8265?w=1200&ssl=1&quality=75" alt="老龄化与AI加剧资本竞争 全球债务破纪录"></div><p align="center"><em>老龄化与AI加剧资本竞争 全球债务破纪录</em></p>
 
 在美国，公共债务已达国内生产总值（GDP）的125%左右，单是利息支出就占政府总支出的15%。其他国家的处境也和美国相似。
 
@@ -678,7 +754,7 @@
 
 *2026-12-13 17:06｜標籤：伊朗、美伊冲突、中东局势*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcf9b0965138ccdf296d8863ad751d8db4487cbc17681d95967d482ac38bd6e99%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="12月2日，从阿曼穆桑代姆望向霍尔木兹海峡，一艘船只冒出浓烟。 （路透社档案照片）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/cf9b0965138ccdf296d8863ad751d8db4487cbc17681d95967d482ac38bd6e99?w=1200&ssl=1&quality=75" alt="12月2日，从阿曼穆桑代姆望向霍尔木兹海峡，一艘船只冒出浓烟。 （路透社档案照片）"></div>
 
 12月2日，从阿曼穆桑代姆望向霍尔木兹海峡，一艘船只冒出浓烟。 （路透社档案照片）
 
@@ -692,9 +768,11 @@
 
 霍尔木兹海峡美战机坠毁三油轮触雷 万斯：尚未进入大规模作战阶段
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F77206f0728dc0757dc1e09ed7f17bff3f349071f1794ec361e222b63266aa54a&q=75" alt="霍尔木兹海峡美战机坠毁三油轮触雷 万斯：尚未进入大规模作战阶段"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/77206f0728dc0757dc1e09ed7f17bff3f349071f1794ec361e222b63266aa54a?w=1200&ssl=1&quality=75" alt="霍尔木兹海峡美战机坠毁三油轮触雷 万斯：尚未进入大规模作战阶段"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9086e6aaeba343af61317c604056f2e51bc0cefcee0ab64c5e6c264ad2029d8b&q=75" alt="卡塔尔指伊朗袭击其液化天然气运输船"></div><p align="center"><em>卡塔尔指伊朗袭击其液化天然气运输船</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9086e6aaeba343af61317c604056f2e51bc0cefcee0ab64c5e6c264ad2029d8b?w=1200&ssl=1&quality=75" alt="卡塔尔指伊朗袭击其液化天然气运输船"></div><p align="center"><em>卡塔尔指伊朗袭击其液化天然气运输船</em></p>
+
+专家警告：2027年富裕经济体恐酿债务危机
 
 > 原文出處：[伊朗称三油轮在霍尔木兹海峡触雷起火](https://www.zaobao.com.sg/news/world/story20261213-10148025)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
@@ -704,7 +782,7 @@
 
 *2026-12-13 17:03｜標籤：北极、气候变暖、全球暖化*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faf6c9b6e42ca72e3b73915bf8fc00b3545d645ffd38efcabc122f0551a50d1a5%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="包括白令海在内的太平洋北极海盆，已被列为全球首个大范围出现海水腐蚀环境的海洋区域。图为2018年12月，白令海新形成的海冰景象。 （路透社档案照片）"></div><p align="center"><em>包括白令海在内的太平洋北极海盆，已被列为全球首个大范围出现海水腐蚀环境的海洋区域。图为2018年12月，白令海新形成的海冰景象。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/af6c9b6e42ca72e3b73915bf8fc00b3545d645ffd38efcabc122f0551a50d1a5?w=1200&ssl=1&quality=75" alt="包括白令海在内的太平洋北极海盆，已被列为全球首个大范围出现海水腐蚀环境的海洋区域。图为2018年12月，白令海新形成的海冰景象。 （路透社档案照片）"></div><p align="center"><em>包括白令海在内的太平洋北极海盆，已被列为全球首个大范围出现海水腐蚀环境的海洋区域。图为2018年12月，白令海新形成的海冰景象。 （路透社档案照片）</em></p>
 
 （华盛顿法新电）一份年度北极报告指出，随着化石燃料燃烧加剧全球暖化，北极地区的冰冻土地比以往任何时候更绿意盎然，冬季海冰面积降至历史新低，海水酸化速度也持续加快。
 
@@ -716,9 +794,9 @@
 
 报告联合编辑德鲁肯米勒指出，随着更多海面暴露在外，海洋吸收并储存的热量会使大气升温，也让北极沿岸地区的气候变得较为温和。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa7eee0856a54e49d2c783ffe8039dead904217c50a2f0ed9d269cb77be555e7e&q=75" alt="全球单月平均气温升幅首破2摄氏度 2026或成最热一年"></div><p align="center"><em>全球单月平均气温升幅首破2摄氏度 2026或成最热一年</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a7eee0856a54e49d2c783ffe8039dead904217c50a2f0ed9d269cb77be555e7e?w=1200&ssl=1&quality=75" alt="全球单月平均气温升幅首破2摄氏度 2026或成最热一年"></div><p align="center"><em>全球单月平均气温升幅首破2摄氏度 2026或成最热一年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0a85e4af4564274bbc69b91cb2105079ef59b98e28436c521e06d2b7f865a928&q=75" alt="印尼今年首11个月林火烧毁逾350万公顷土地"></div><p align="center"><em>印尼今年首11个月林火烧毁逾350万公顷土地</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0a85e4af4564274bbc69b91cb2105079ef59b98e28436c521e06d2b7f865a928?w=1200&ssl=1&quality=75" alt="印尼今年首11个月林火烧毁逾350万公顷土地"></div><p align="center"><em>印尼今年首11个月林火烧毁逾350万公顷土地</em></p>
 
 这一变化与北极苔原地区日益绿化密切相关，受影响地区包括阿拉斯加、加拿大北部、格陵兰、斯堪的纳维亚半岛、冰岛和西伯利亚。
 
@@ -738,7 +816,7 @@
 
 *2026-12-13 16:45｜標籤：印度、老虎、动物园*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fda66fd39c8df27080859bc7a680f38dfbfdb7833b1f4bb6fb4a74c6522481a4f%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="12月7日发布的监控视频截图显示，这只逃脱的老虎出现在印度泰米尔纳德邦万达卢尔（Vandalur）一带。 （路透社）"></div><p align="center"><em>12月7日发布的监控视频截图显示，这只逃脱的老虎出现在印度泰米尔纳德邦万达卢尔（Vandalur）一带。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/da66fd39c8df27080859bc7a680f38dfbfdb7833b1f4bb6fb4a74c6522481a4f?w=1200&ssl=1&quality=75" alt="12月7日发布的监控视频截图显示，这只逃脱的老虎出现在印度泰米尔纳德邦万达卢尔（Vandalur）一带。 （路透社）"></div><p align="center"><em>12月7日发布的监控视频截图显示，这只逃脱的老虎出现在印度泰米尔纳德邦万达卢尔（Vandalur）一带。 （路透社）</em></p>
 
 印度南部泰米尔纳德邦一家动物园救援中心的一只曾咬死过人的老虎逃脱，经过约一星期的追捕，终于被找到、麻醉并捕获带回。
 
@@ -750,9 +828,9 @@
 
 文件显示，这只老虎在12月5日从位于动物园内的万达卢尔救援与康复中心（Vandalur Rescue and Rehabilitation Centre）笼中逃脱。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0fd5e72daa0088bc4ac62e11722f815212bc3bcd927a3a95313f95904d7eadf1&q=75" alt="英国动物园老虎咬死前童星 生前受精神疾病折磨"></div><p align="center"><em>英国动物园老虎咬死前童星 生前受精神疾病折磨</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0fd5e72daa0088bc4ac62e11722f815212bc3bcd927a3a95313f95904d7eadf1?w=1200&ssl=1&quality=75" alt="英国动物园老虎咬死前童星 生前受精神疾病折磨"></div><p align="center"><em>英国动物园老虎咬死前童星 生前受精神疾病折磨</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9f5e2338d63f33f53b3b140c01368c4acc770cec12072153f7c7574a85a2093f&q=75" alt="13岁孟加拉白虎因癌接受人道毁灭 万态发文沉痛送别"></div><p align="center"><em>13岁孟加拉白虎因癌接受人道毁灭 万态发文沉痛送别</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9f5e2338d63f33f53b3b140c01368c4acc770cec12072153f7c7574a85a2093f?w=1200&ssl=1&quality=75" alt="13岁孟加拉白虎因癌接受人道毁灭 万态发文沉痛送别"></div><p align="center"><em>13岁孟加拉白虎因癌接受人道毁灭 万态发文沉痛送别</em></p>
 
 此前，它在奥瓦利镇（O’Valley）咬死至少一人，自9月19日起便被安置在救援中心。
 
@@ -770,7 +848,7 @@
 
 *2026-12-13 16:15｜標籤：黑客、斐济*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc6d85e6d7ff25847a53d88da1afce6fa996c390f7cbc53659c02b6243207dd86%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="2022年7月13日，斐济塞鲁阿村（Serua Village）的儿童在海堤旁玩耍。 （路透社档案照片）"></div><p align="center"><em>2022年7月13日，斐济塞鲁阿村（Serua Village）的儿童在海堤旁玩耍。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c6d85e6d7ff25847a53d88da1afce6fa996c390f7cbc53659c02b6243207dd86?w=1200&ssl=1&quality=75" alt="2022年7月13日，斐济塞鲁阿村（Serua Village）的儿童在海堤旁玩耍。 （路透社档案照片）"></div><p align="center"><em>2022年7月13日，斐济塞鲁阿村（Serua Village）的儿童在海堤旁玩耍。 （路透社档案照片）</em></p>
 
 一名自称道德黑客的男子攻破了六个国家的移民系统，获取了大量全球知名人士的护照信息后，被攻击的国家之一斐济称，已修复了黑客在移民门户网站中所发现的漏洞。
 
@@ -782,9 +860,9 @@
 
 他还在博客文章中写道：“斐济这个岛国，向来受游客和新婚夫妇欢迎，现在也成了黑客的目标！”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe22a9c29c1ad06cb45b9608c964720966f66138ee36e030b07a18d47d9c84643&q=75" alt="雀巢证实遭黑客入侵 传被勒索8000万美元"></div><p align="center"><em>雀巢证实遭黑客入侵 传被勒索8000万美元</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e22a9c29c1ad06cb45b9608c964720966f66138ee36e030b07a18d47d9c84643?w=1200&ssl=1&quality=75" alt="雀巢证实遭黑客入侵 传被勒索8000万美元"></div><p align="center"><em>雀巢证实遭黑客入侵 传被勒索8000万美元</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdb7ea401719ab2604e99941aaa6f962d9870fe5762836b8e5599296d2c380ca6&q=75" alt="黑攻白防 白帽黑客网安隐形守护者"></div><p align="center"><em>黑攻白防 白帽黑客网安隐形守护者</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/db7ea401719ab2604e99941aaa6f962d9870fe5762836b8e5599296d2c380ca6?w=1200&ssl=1&quality=75" alt="黑攻白防 白帽黑客网安隐形守护者"></div><p align="center"><em>黑攻白防 白帽黑客网安隐形守护者</em></p>
 
 斐济移民局星期六（12日）证实，兹维尔确实“进行了一次漏洞测试”，并在“斐济移民局网上门户发现了一些漏洞”。
 
@@ -804,7 +882,7 @@
 
 *2026-12-13 15:27｜標籤：古巴、美国、特朗普、总统*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F625a69196f08e4d4b00d54c574e7f9181b98a5a748a5e96c4cb6d292223729ce%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="美国总统特朗普指出，在美国实施燃料禁运的情况下，古巴面临严重能源危机。8月3日，古巴全国电网崩溃后，首都哈瓦那的民众为躲避酷热，在哈瓦那大学的户外台阶上睡觉和休息。 （路透社）"></div><p align="center"><em>美国总统特朗普指出，在美国实施燃料禁运的情况下，古巴面临严重能源危机。8月3日，古巴全国电网崩溃后，首都哈瓦那的民众为躲避酷热，在哈瓦那大学的户外台阶上睡觉和休息。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/625a69196f08e4d4b00d54c574e7f9181b98a5a748a5e96c4cb6d292223729ce?w=1200&ssl=1&quality=75" alt="美国总统特朗普指出，在美国实施燃料禁运的情况下，古巴面临严重能源危机。8月3日，古巴全国电网崩溃后，首都哈瓦那的民众为躲避酷热，在哈瓦那大学的户外台阶上睡觉和休息。 （路透社）"></div><p align="center"><em>美国总统特朗普指出，在美国实施燃料禁运的情况下，古巴面临严重能源危机。8月3日，古巴全国电网崩溃后，首都哈瓦那的民众为躲避酷热，在哈瓦那大学的户外台阶上睡觉和休息。 （路透社）</em></p>
 
 美国总统 特朗普 淡化近期对古巴动武的可能性，但古巴总统迪亚斯—卡内尔强调，美国的军事威胁真实存在且日益加剧，古巴正加强国防准备。
 
@@ -816,7 +894,7 @@
 
 特朗普政府此前曾暗示可能推翻古巴共产党政权，美国国务卿鲁比奥也曾呼吁古巴民众与美国情报部门合作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9a2188dda8fd31c51a43670856925d79e8dbf23d3aa9e696a2bc6f268843bd5b&q=75" alt="古巴医疗体系陷入危机 世卫总干事吁美国解除制裁"></div><p align="center"><em>古巴医疗体系陷入危机 世卫总干事吁美国解除制裁</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9a2188dda8fd31c51a43670856925d79e8dbf23d3aa9e696a2bc6f268843bd5b?w=1200&ssl=1&quality=75" alt="古巴医疗体系陷入危机 世卫总干事吁美国解除制裁"></div><p align="center"><em>古巴医疗体系陷入危机 世卫总干事吁美国解除制裁</em></p>
 
 美国《大西洋》星期五报道，美军可能在年底前对古巴采取军事行动，相关计划正等待鲁比奥和特朗普批准。
 
@@ -838,7 +916,7 @@
 
 *2026-12-13 15:26｜標籤：美国中期选举、共和党、民主党*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F42dbd5c25c1eea2a6a3c5917816ca4fc83b7e5a77fe5a045ad22a8f22ff7b14e%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="共和党籍众议员加布·菲尔门特（Gabe Firment）路易斯安那州第五国会选区获胜。图为他11月12日在华盛顿国会大楼前留影。 （法新社）"></div><p align="center"><em>共和党籍众议员加布·菲尔门特（Gabe Firment）路易斯安那州第五国会选区获胜。图为他11月12日在华盛顿国会大楼前留影。 （法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/42dbd5c25c1eea2a6a3c5917816ca4fc83b7e5a77fe5a045ad22a8f22ff7b14e?w=1200&ssl=1&quality=75" alt="共和党籍众议员加布·菲尔门特（Gabe Firment）路易斯安那州第五国会选区获胜。图为他11月12日在华盛顿国会大楼前留影。 （法新社）"></div><p align="center"><em>共和党籍众议员加布·菲尔门特（Gabe Firment）路易斯安那州第五国会选区获胜。图为他11月12日在华盛顿国会大楼前留影。 （法新社）</em></p>
 
 共和党在路易斯安那州的两场美国众议院席位决选中胜出，标志着这轮美国中期选举随新一届众议院的最终党派格局敲定，终于尘埃落定。民主党以85席的多数优势掌控众议院。
 
@@ -850,9 +928,9 @@
 
 根据预测，菲尔门特将接替上个月当选参议员的朱莉娅·莱特洛（Julia Letlow）；米格斯则将接替即将退休的民主党籍众议员克莱奥·菲尔兹（Cleo Fields）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F86e56a7d25a90996240695bd04d266c2b7fc5a5b88c9bd684590e6b7c9aecc9f&q=75" alt="美众院通过临时拨款法案 政府停摆危机未除"></div><p align="center"><em>美众院通过临时拨款法案 政府停摆危机未除</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/86e56a7d25a90996240695bd04d266c2b7fc5a5b88c9bd684590e6b7c9aecc9f?w=1200&ssl=1&quality=75" alt="美众院通过临时拨款法案 政府停摆危机未除"></div><p align="center"><em>美众院通过临时拨款法案 政府停摆危机未除</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F12529deb0c4e85502f46426d0522371b5bed92a9161b1de30628dffedc20dd25&q=75" alt="俄亥俄州议席漏算选票 或让民主党再添州众议席"></div><p align="center"><em>俄亥俄州议席漏算选票 或让民主党再添州众议席</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/12529deb0c4e85502f46426d0522371b5bed92a9161b1de30628dffedc20dd25?w=1200&ssl=1&quality=75" alt="俄亥俄州议席漏算选票 或让民主党再添州众议席"></div><p align="center"><em>俄亥俄州议席漏算选票 或让民主党再添州众议席</em></p>
 
 民主党上个月在全国范围内取得决定性胜利，已提前锁定明年众议院的控制权，但多数优势的具体规模直到这最后两场角逐才得以确定。随着最终结果出炉，共和党在众议院共获175席，民主党则占260席；民主党也在参议院以56席对44席占多数。
 
@@ -870,7 +948,7 @@
 
 日本全日空疑遭网络攻击 暂停网上会员服务
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6b7480dd3ea97ce10e988dc182d38762fec7e5478bbcb676739ac34557fa43d3%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="日本全日本空输公司发现有人试图非法入侵电脑系统，已暂停包括网上预订机票在内的会员服务，但航班运作不受影响。 （档案照片）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6b7480dd3ea97ce10e988dc182d38762fec7e5478bbcb676739ac34557fa43d3?w=1200&ssl=1&quality=75" alt="日本全日本空输公司发现有人试图非法入侵电脑系统，已暂停包括网上预订机票在内的会员服务，但航班运作不受影响。 （档案照片）"></div>
 
 日本全日本空输公司发现有人试图非法入侵电脑系统，已暂停包括网上预订机票在内的会员服务，但航班运作不受影响。 （档案照片）
 
@@ -886,75 +964,17 @@
 
 樟宜机场170万名乘客护照资料被窃 民航局吁业者加强网安监护
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb048a9044c4cf68b0a9dfeb674ef423b5ccd0e7ed56a7c059031fbe96140f876&q=75" alt="樟宜机场170万名乘客护照资料被窃 民航局吁业者加强网安监护"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b048a9044c4cf68b0a9dfeb674ef423b5ccd0e7ed56a7c059031fbe96140f876?w=1200&ssl=1&quality=75" alt="樟宜机场170万名乘客护照资料被窃 民航局吁业者加强网安监护"></div>
 
 三家欧洲廉航支付合作方遭网络攻击 近60万乘客资料外泄
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6f6acc45758e3365694651ae7983956da4f0899cd85e426dc3103370803a610c&q=75" alt="三家欧洲廉航支付合作方遭网络攻击 近60万乘客资料外泄"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6f6acc45758e3365694651ae7983956da4f0899cd85e426dc3103370803a610c?w=1200&ssl=1&quality=75" alt="三家欧洲廉航支付合作方遭网络攻击 近60万乘客资料外泄"></div>
 
 美国清真寺枪击案后再爆冲突 右翼活动人士被拘留
 
 共和党赢下路易斯安那州两众议院席位 中期选举尘埃落定
 
 > 原文出處：[日本全日空疑遭网络攻击 暂停网上会员服务](https://www.zaobao.com.sg/news/world/story20261213-10147202)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 美国清真寺枪击案后再爆冲突 右翼活动人士被拘留
-
-*2026-12-13 12:26｜標籤：美国、示威、伊斯兰、枪击案*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F05ce456fc0b20b16a3684311cfb333f63f0091f0a38724542b691d029228b1bb%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="12月12日，美国威斯康星州密尔沃基市民众聚集在前一天发生致命枪击事件的伊斯兰中心附近，声援当地穆斯林社群。极右翼活动人士杰克·朗（中）到场后，与反对他的示威者发生对峙。 （路透社）"></div><p align="center"><em>12月12日，美国威斯康星州密尔沃基市民众聚集在前一天发生致命枪击事件的伊斯兰中心附近，声援当地穆斯林社群。极右翼活动人士杰克·朗（中）到场后，与反对他的示威者发生对峙。 （路透社）</em></p>
-
-美国 威斯康星州密尔沃基市一座清真寺星期五发生致命枪击案后，右翼活动人士杰克·朗等人隔日到当地与聚集在清真寺外的民众对峙，随后遭警方拘留。
-
-威斯康星州格伦代尔警方星期六（12月12日）发声明说，警方截查一辆据报正逃离骚乱现场的皮卡车，并拘留车上六人，其中一人自称是杰克·朗（Jake Lang）。随后，多达150人聚集在警方截查车辆的现场，导致局势变得不安全。
-
-密尔沃基警方说，这辆皮卡车撞到一名警员。截至星期六晚间，警方尚未宣布对杰克·朗等人提出任何控罪。
-
-密尔沃基一座伊斯兰宣教中心星期五（12月11日） 发生枪击事件 ，造成一人死亡、一人受伤，枪手也被击毙。警方确认，19岁枪手菲特勒（Kaiden Fitterer）以穆斯林为袭击目标。
-
-杰克·朗事后公开赞扬枪手，并称计划为枪手家属筹款。他隔日（12月12日）前往清真寺与当地民众对峙，并在网上进行直播。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3ba3e914f9a7c385f9b1013788c64f8e54345756d02b56913af037440e186005&q=75" alt="美密尔沃基爆针对穆斯林枪击案酿一死 19岁枪手遭击毙"></div><p align="center"><em>美密尔沃基爆针对穆斯林枪击案酿一死 19岁枪手遭击毙</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1e0cae92760a182039cc69fa8927411a66fe81cc381c0313ac5b212f4367284e&q=75" alt="特朗普赦免两只火鸡 延续白宫感恩节传统"></div><p align="center"><em>特朗普赦免两只火鸡 延续白宫感恩节传统</em></p>
-
-密尔沃基市长约翰逊批评美国总统 特朗普 赦免杰克·朗。特朗普此前对涉及2021年1月6日国会山骚乱案的罪犯实施赦免，杰克·朗则是其中一人。约翰逊在社媒发文说，密尔沃基不欢迎煽动白人至上主义、纳粹思想鼓动及仇恨对立的人。
-
-特朗普星期六被问及清真寺枪击案时，形容事件十分可怕，并赞扬制止枪手的民众。
-
-杰克·朗今年3月也曾在纽约领导示威活动，抗议信奉伊斯兰教的纽约市长马姆达尼，并声称纽约正遭伊斯兰势力“接管”。
-
-> 原文出處：[美国清真寺枪击案后再爆冲突 右翼活动人士被拘留](https://www.zaobao.com.sg/news/world/story20261213-10146970)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 普京将以视频方式出席G20峰会 泽连斯基接受节日停火提议
-
-*2026-12-13 11:25｜標籤：特朗普、俄乌战争、俄罗斯、普京、二十国集团峰会、泽连斯基*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe129c03813dcbe347f803b9da926510c7d6b84177d46be9d46714f0934e971b9%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="美国总统特朗普星期六（12月12日）透露，俄罗斯总统普京将通过视频连线方式出席下周举行的二十国集团（G20）领导人峰会。 （法新社）"></div><p align="center"><em>美国总统特朗普星期六（12月12日）透露，俄罗斯总统普京将通过视频连线方式出席下周举行的二十国集团（G20）领导人峰会。 （法新社）</em></p>
-
-美国 总统 特朗普 透露， 俄罗斯 总统 普京 将通过视频连线方式出席下周举行的 二十国集团（G20） 领导人峰会。 乌克兰 总统 泽连斯基 则证实，他已接受特朗普提出的节日期间停火建议。
-
-综合路透社和法新社报道，特朗普星期六（12月12日）抵达佛罗里达州西棕榈滩后告诉记者，普京将通过视频会议平台Zoom参与峰会。
-
-特朗普当天也证实，他前一天与泽连斯基通电话，双方谈话气氛良好，但他对俄乌迟迟未能达成和平协议感到不满。
-
-他说：“我告诉他，你们必须达成协议、签署协议，结束这一切。你们必须结束这场每月造成2万5000人死亡的战争。”
-
-泽连斯基在社媒发文说，他与特朗普通话50分钟，并已接受特朗普提出的节日期间停火建议。经过美国主导的谈判， 俄乌也正筹备战争 持续近六年来最大规模的战俘交换行动，预计很快就会落实。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd1c8dd9515f8b4b6b01d6c27ca8d53e89a1175e4f5a20298bf1c3729d17a78b5&q=75" alt="乌克兰明年国防开支创新高 占国内生产总值43.5%"></div><p align="center"><em>乌克兰明年国防开支创新高 占国内生产总值43.5%</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fab9a7fda20287d022a02e71d0ccb913b83327d6544400b62c92250990557bd4e&q=75" alt="特朗普据报促泽连斯基赴莫斯科与普京直接谈判"></div><p align="center"><em>特朗普据报促泽连斯基赴莫斯科与普京直接谈判</em></p>
-
-泽连斯基指出，节日期间停火将有助于增强各方对外交斡旋的信心，并为结束战争及通过谈判实现持久和平创造机会。
-
-美国官员透露，特朗普预计将与各国领导人讨论俄乌战争。
-
-> 原文出處：[普京将以视频方式出席G20峰会 泽连斯基接受节日停火提议](https://www.zaobao.com.sg/news/world/story20261213-10146863)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---

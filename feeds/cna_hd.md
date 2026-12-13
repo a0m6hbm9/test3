@@ -192,7 +192,7 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+![](https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -276,7 +276,7 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+![](https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -310,7 +310,7 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+![](https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -324,29 +324,29 @@
 
 
 ---
-### 廢棄腹膜透析袋年逾千噸焚燒傷地球　專家籲建立回收減碳
+### 台日棒球交流賽門票18日全面開賣　最貴票價2680元
 
-*2026-12-13 16:56｜更新：2026-12-13 17:11｜標籤：衛生福利部、碳排放、醫福會、環境部、衛福部、廢棄物、林名男*
+*2026-12-13 17:30｜更新：2026-12-13 17:42｜標籤：台日棒球國際交流賽、台北大巨蛋、高志綱、愛爾達、日本武士隊、台灣隊、井口資仁*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1200x900_wmky_0_C20261213000115.jpg&q=75" alt="衛生福利部醫福會副執行長林名男（圖）13日指出，全台腹膜透析患者每年產生超過1000公噸廢棄物，建議給廢棄透析袋回程票，有部分具備回收再利用價值。 中央社記者陳婕翎攝 115年12月13日"></div><p align="center"><em>衛生福利部醫福會副執行長林名男（圖）13日指出，全台腹膜透析患者每年產生超過1000公噸廢棄物，建議給廢棄透析袋回程票，有部分具備回收再利用價值。 中央社記者陳婕翎攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1347x900_wmky_0_C20261213000092.jpg?w=1200&ssl=1&quality=75" alt="台日棒球國際交流賽2027 FORMOSA SERIES將於明年在台北大巨蛋舉行，13日在台北賓館舉行記者會，總統府秘書長潘孟安（右3）、中職會長蔡其昌（右2）、日職秘書長中村勝彥（左3）、文總秘書長李厚慶（左1）、日本隊總教練井口資仁（左4），台灣代表隊總教練高志綱（右4）等人出席與會。中央社記者張新偉攝 115年12月13日"></div><p align="center"><em>台日棒球國際交流賽2027 FORMOSA SERIES將於明年在台北大巨蛋舉行，13日在台北賓館舉行記者會，總統府秘書長潘孟安（右3）、中職會長蔡其昌（右2）、日職秘書長中村勝彥（左3）、文總秘書長李厚慶（左1）、日本隊總教練井口資仁（左4），台灣代表隊總教練高志綱（右4）等人出席與會。中央社記者張新偉攝 115年12月13日</em></p>
 
-（中央社記者 陳婕翎 台北13日電）全台腹膜透析患者每年產生超過1000公噸廢棄物，專家指出，廢棄透析袋現行全當一般垃圾焚燒傷地球，建議給廢棄透析袋回程票，建立有效回收管道，減少塑膠廢棄物焚化產生碳排放。
+（中央社記者 謝靜雯 台北13日電）日本武士隊睽違14年再度來台打交流賽，將於2027年3月6日、7日迎戰台灣隊，今天記者會公布售票資訊，門票最便宜新台幣580元、最貴2680元，將於12月18日中午12時全面開賣。
 
-PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣醫療領導者將氣候風險評估與品質改善運用於日常工作，今天舉行台澳合作PETALS期末創新提案發表會，發表19項提案，涵蓋醫院在極端天氣下維持服務、居家透析袋回收，及透過綠處方支持長者參與自然活動等議題。
+由中國信託銀行冠名贊助的2027年台日棒球國際交流賽將在台北大巨蛋舉行，今天在台北賓館舉辦賽事宣告記者會別具意義，落成於1901年的台北賓館，前身為日治時期的台灣總督官邸，現為外交部管理的國家招待廳舍及國定古蹟，主要用於接待國賓及舉辦重要慶典。
 
-台灣透析人口約9萬人，其中在家腹膜透析，也就是俗稱「洗肚子」的病患約7000至8000人，衛生福利部醫福會副執行長林名男說，病患在家中完成透析後，使用過的塑膠袋及相關耗材多半作為家庭一般垃圾焚燒處理，依初步估算，1名腹膜透析病患1年約產生250公斤塑膠廢棄物。
+此次台日棒球界代表齊聚這座承載百年歷史與外交交流意義的場域，彰顯雙方對棒球交流的重視，也期盼以棒球為橋梁，進一步深化台日人民情誼。
 
-林名男表示，以全台現有病患人數推估，每年相關塑膠廢棄物可能超過1000公噸，未來若腹膜透析人口持續增加，廢棄物產生量也將同步增加，將產生相當程度的碳排放。這些塑膠耗材仍有部分具備回收再利用價值，若能建立有效回收管道，將可減少塑膠廢棄物及焚化所產生的碳排放。
+日本武士隊由總教練井口資仁領軍，台灣隊由總教練高志綱領軍，3月6日開賽時間為下午5時30分，3月7日開賽時間為下午4時30分，台灣隊休息區安排在一壘側、日本隊在三壘側。
 
-林名男呼籲建立回收機制，現階段全台主要由2家業者負責配送腹膜透析藥水，可由透析液配送業者在每月配送透析液至病患家中的同時，也能順道收回使用後的塑膠耗材，送往合格的資源處理業者進行後續處理。
+今天記者會也公布售票資訊，票價自580元至2680元，台灣隊將採全主場應援，日本武士隊也規劃專屬應援區（左外野131至137區），讓台日球迷在同一座球場感受不同的棒球應援文化。
 
-林名男說，由於目前業者每個月原本就必須將透析藥水配送至病患家中，若能在既有配送路線中，同時收回使用後的塑膠耗材，就不必額外增加一趟運輸行程，有機會降低回收成本。不過，仍須進一步確認業者參廢棄物收運資格、感控要求，及後續送往資源處理廠商的合法途徑。
+賽事門票將於12月17日中午12時至晚間11時59分開放中國信託銀行卡友限區限量優先購票，並於12月18日中午12時全面開賣。球迷可透過拓元售票系統（tixcraft）購票，於全家便利商店FamiPort取票。
 
-林名男建議可優先從3個面向規劃，第1點是鼓勵透析液配送業者投入回收；第2點為建立病患端的回收誘因，鼓勵病患在家中妥善分類，透過專用回收袋或循環箱等方式，降低回收過程不便；第3是建立資源回收處理端的合作機制，讓回收塑膠順利交合格業者處理，轉化為可再利用資源。
+兩場賽事將由愛爾達體育台、緯來電視網及DAZN台灣轉播，讓無法親臨現場的球迷也能共同見證台日棒球精彩對決。
 
-林名男提到，政府目前已有透過相關品質保證措施及經費，鼓勵民眾選擇腹膜透析，以提升居家透析的可近性及便利性。未來是否能結合既有機制，將環境永續納入品質管理的一環，研議提供適當誘因，鼓勵醫療院所、配送業者及病患共同參與。
+此次賽事兩日皆推出別具台日文化特色的入場贈品，3月6日全區發放「祈願在一起繪馬」，B1內野全區加贈應援毛巾；3月7日全區發放「一起好勝筊」，B1內野全區加贈「絕對好勝法批」。
 
-林名男表示，環境部及衛福部仍待釐清病患家中產生的腹膜透析塑膠耗材，其廢棄物分類、收運及後續處理方式，確認是否能在現行法規架構下建立合法回收途徑。部分醫院曾自行推動回收，但若將回收物帶回醫院，可能涉及醫療廢棄物處理成本增加，值得進一步討論。（編輯：李淑華）1151213
+從日本的繪馬祈願文化到台灣的民間信仰，透過兩地祈福文化與棒球應援的創意結合，讓球迷一同為勝利祈願，也為這場台日棒球盛會留下獨特紀念。（編輯：張雅淨）1151213
 
 ---
 
@@ -364,13 +364,131 @@ PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-> 原文出處：[廢棄腹膜透析袋年逾千噸焚燒傷地球　專家籲建立回收減碳](https://www.cna.com.tw/news/ahel/202612130116.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[台日棒球交流賽門票18日全面開賣　最貴票價2680元](https://www.cna.com.tw/news/aspt/202612130134.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 台積電帶來人潮 熊本機場對外鐵道估2034年度營運
+
+*2026-12-13 17:31｜標籤：熊本機場、台積電、國土交通省、星宇航空*
+
+（中央社記者 余曉涵 熊本13日電）旅客進出日本熊本機場，目前以搭乘巴士或自駕為主，熊本縣廳官員表示，規劃興建熊本機場對外聯絡鐵道，終點站為台積電設廠附近的JR肥後大津站，至熊本站可望節省40分鐘，預估2034年度開始營運。
+
+根據日本國土交通省統計，熊本機場2025年度（2025年4月至2026年3月）的總旅客量達385萬993人次，創下自1971年遷至現址以來的歷史新高。
+
+熊本機場國際線航班增加，以台灣來說，包含星宇航空與台灣虎航皆有往返航班，不過目前進出熊本機場旅客若非自駕，則需透過機場接駁巴士往返JR肥後大津站，或者直接搭乘高速巴士前往熊本市中心。
+
+熊本縣廳官方資料指出，將興建熊本機場對外聯絡鐵道，除了改善熊本機場的交通旅運便利性外，也可紓解因應台積電至熊本設廠，後續帶來半導體聚落人潮造成的交通壅塞狀況。
+
+熊本縣企劃振興部交通政策統計局交通政策課長浦本雄介向參訪縣廳的台灣媒體指出，規劃2034年度（2034年4月至2035年3月）間完工通車，今年並成立全新負責興建與管理的阿蘇熊本空港Access鐵道公司（阿蘇くまもと空港アクセス鉄道）。
+
+根據日本熊本縣廳官網資料，阿蘇熊本空港Access線，起點站為熊本機場，終點站為台積電設廠附近的車站JR肥後大津站，全長約6.8公里。
+
+日媒也報導，阿蘇熊本空港Access線，經費超過600億日圓（約新台幣122.8億元），預計明年開工，未來將交給九州旅客鐵道株式會社（JR九州）負責營運。
+
+熊本縣廳的資料顯示，阿蘇熊本空港Access線可以大幅縮短進出機場時間，以熊本站為例，目前從熊本機場搭乘巴士至熊本站約需60分鐘至80分鐘，阿蘇熊本空港Access線則只需40分鐘，可望縮短20至40分鐘的車程。1151213（編輯：陳清芳）1151213
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+> 原文出處：[台積電帶來人潮 熊本機場對外鐵道估2034年度營運](https://www.cna.com.tw/news/aopl/202612130135.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### CNN：中文駭客利用AI工具　入侵美國逾80政府網站
+
+*2026-12-13 17:24｜更新：2026-12-13 17:37｜標籤：人工智慧、美國、網站、美國有線電視新聞網、美國中央情報局、政府*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20220705/1920x1280_89994884073.jpg?w=1200&ssl=1&quality=75" alt="示意圖。（圖取自pixabay圖庫）"></div><p align="center"><em>示意圖。（圖取自pixabay圖庫）</em></p>
+
+（中央社華盛頓12日綜合外電報導）美國有線電視新聞網（CNN）引述最新研究報導，使用中文的駭客本週利用AI工具，在數小時內入侵美國政府逾80個不同網站，凸顯AI輔助的駭客攻擊迅速升級，政府防禦備受考驗。
+
+英國網路安全公司Infrawatch表示，這波駭客入侵事件涉及美國7個聯邦機構、多個聯邦法院、10個州政府機構，以及45個市鎮政府單位。
+
+Infrawatch指出，這些駭客也試圖入侵美國多個軍方電腦伺服器未果。該公司未公布受害單位名稱，僅稱遭入侵的聯邦機構中，有3個「負責國安事務」。
+
+美國官員已緊急展開調查，以釐清這些據報發生的駭客入侵事件。Infrawatch表示，已將調查結果提供給美國網路安全和基礎設施安全局（CISA）。
+
+Infrawatch認為，這些駭客使用一套名為Artex的人工智慧（AI）工具組。美國官員也懷疑，這套工具被用於近期一起針對美國中央情報局（CIA）及國家情報總監辦公室（ODNI）非機密系統的網路攻擊。
+
+據報導，使用中文的駭客在受害者電腦伺服器植入俗稱「網頁殼層」（web shell）的惡意程式碼。駭客通常利用這類程式碼取得立足點，以便進一步採取行動。
+
+Infrawatch指出，駭客也建立了通往伺服器的備用途徑，以防失去存取權限。（編譯： 陳正健 ）1151213
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![](https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+> 原文出處：[CNN：中文駭客利用AI工具　入侵美國逾80政府網站](https://www.cna.com.tw/news/aopl/202612130133.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 農業部：產蛋量與去年同期相當　下週蛋價持平
+
+*2026-12-13 17:22｜標籤：雞蛋、農業部、蛋價*
+
+（中央社記者 張雄風 台北13日電）農業部今天表示，針對部分通路雞蛋限購情形，主因是貨源調度，並非缺蛋；目前產蛋量與去年同期相當，下週蛋價也維持不變，呼籲業者維持合理交易，民眾也無須囤蛋。
+
+農業部今天發布新聞稿表示，經過蛋商公會及養雞協會協調，下週蛋價將持平；目前國內蛋雞在養數及每日雞蛋產量均與去年同期相當，整體供應穩定，可滿足國人日常需求，呼籲民眾安心消費、無須囤積。
+
+針對部分通路限購雞蛋，農業部表示，主要是供貨商因應部分通路需求進行貨源調度，並非市場整體缺蛋，目前多數通路及傳統市場供貨均正常；農業部將持續掌握各通路供應情形，呼籲業者維持正常供貨及合理交易，共同維護市場秩序。
+
+農業部指出，受到蛋品加工需求成長，以及農曆春節前烘焙及食品加工業提前備貨等因素影響，近期蛋價上漲屬季節性短期波動，預期明年1月中旬後，隨著春節前加工備貨需求趨緩及學校寒假開始，蛋價可望回穩。
+
+為因應短期雞蛋消費需求，農業部近期將召開產銷協調會議，研商強化短期調節措施，包括加強通路調度、鼓勵農民適度延長產蛋期及減少換羽淘汰，以穩定市場供應。
+
+農業部進一步說明，考量國內用蛋需求持續成長，將協調業者自明年起增加蛋種雞進口量，由26萬隻提高至28萬隻，並視生產情形適度延長種雞飼養週期，以提升國內雞蛋生產整體量能。（編輯：李亨山）1151213
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+> 原文出處：[農業部：產蛋量與去年同期相當　下週蛋價持平](https://www.cna.com.tw/news/ahel/202612130132.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 井口資仁台日交流賽將帶12強主力　點名亞冠對林子崴印象深
 
-*2026-12-13 17:09｜標籤：12強賽、世界12強棒球賽、亞洲職棒冠軍爭霸賽、高志綱、樂天桃猿、林子崴、日本武士隊、井口資仁*
+*2026-12-13 17:09｜更新：2026-12-13 17:41｜標籤：12強賽、世界12強棒球賽、亞洲職棒冠軍爭霸賽、高志綱、樂天桃猿、林子崴、日本武士隊、井口資仁*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1209x900_wmky_0_C20261213000118.jpg?w=1200&ssl=1&quality=75" alt="台日棒球國際交流賽2027 FORMOSA SERIES將在台北大巨蛋登場，13日舉行開賽記者會，日本隊總教練井口資仁預告，將以2027年底世界12強棒球賽主力為主體。圖為井口資仁（中）接受台、日記者聯訪。中央社記者張新偉攝 115年12月13日"></div><p align="center"><em>台日棒球國際交流賽2027 FORMOSA SERIES將在台北大巨蛋登場，13日舉行開賽記者會，日本隊總教練井口資仁預告，將以2027年底世界12強棒球賽主力為主體。圖為井口資仁（中）接受台、日記者聯訪。中央社記者張新偉攝 115年12月13日</em></p>
 
 （中央社記者 謝靜雯 台北13日電）日本武士隊明年3月將來台打交流賽，總教練井口資仁預告將以明年底12強賽主力為主體。井口資仁也談起從亞冠賽觀察到台灣球員特色，點名對樂天桃猿隊左投林子崴印象深。
 
@@ -440,7 +558,9 @@ PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣�
 ---
 ### 賴總統頒黑客松獎　盼善用台灣AI優勢打造人本智慧國家
 
-*2026-12-13 17:09｜標籤：蔡英文、農業部、陳駿季、賴清德、AI*
+*2026-12-13 17:09｜更新：2026-12-13 17:36｜標籤：蔡英文、農業部、陳駿季、賴清德、AI*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1350x900_wmkn_0_C20261213000117.jpg?w=1200&ssl=1&quality=75" alt="總統賴清德（中）13日在「2026總統盃黑客松頒獎典禮」表示，期盼善用台灣在全球AI產業的科技優勢，打造「以人為本」的智慧國家。（總統府提供）中央社記者游凱翔傳真 115年12月13日"></div><p align="center"><em>總統賴清德（中）13日在「2026總統盃黑客松頒獎典禮」表示，期盼善用台灣在全球AI產業的科技優勢，打造「以人為本」的智慧國家。（總統府提供）中央社記者游凱翔傳真 115年12月13日</em></p>
 
 （中央社記者 游凱翔 台北13日電）總統賴清德今天在「2026總統盃黑客松頒獎典禮」表示，總統盃黑客松帶給政府最寶貴資產，除來自世界各地優秀提案，也提醒政府要從「事後改善」轉向「事前預警」；期盼善用台灣在全球AI產業的科技優勢，打造「以人為本」的智慧國家。
 
@@ -498,7 +618,7 @@ PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣�
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+![](https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -509,116 +629,6 @@ PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 > 原文出處：[宜蘭起重機吊掛超重翻覆奪子命　父判刑4月、緩刑2年](https://www.cna.com.tw/news/asoc/202612130117.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 台日交流賽是否納入旅外大聯盟球員　高志綱：詢問協調中
-
-*2026-12-13 16:49｜標籤：美國職棒大聯盟、世界12強棒球賽、台北大巨蛋、陳傑憲、高志綱、鄧愷威、世界棒球經典賽、日本武士隊、李灝宇*
-
-（中央社記者 謝靜雯 台北13日電）日本武士隊明年3月將來台打交流賽，被視為明年底世界12強棒球賽前哨戰。台灣隊由總教練高志綱領軍，受美職封館影響，是否有望納入旅外大聯盟球員，他表示持續詢問協調中。
-
-台日棒球國際交流賽2027 FORMOSA SERIES將於2027年3月6、7日在台北大巨蛋舉行，也是日本武士隊睽違14年再度來台打交流賽，被視為明年底世界12強棒球賽前哨戰。
-
-台灣隊由總教練高志綱領軍，但高志綱表示，目前的任務就是到3月交流賽，年底世界12強棒球賽的事還沒辦法說什麼。
-
-被問起台日交流賽的選才規劃，高志綱表示，目前都持續詢問中，徵詢球員重點是健康、意願高，想辦法組出最強的陣容應戰，中職球團的配合度都蠻高的。
-
-美國職棒大聯盟封館，是否代表明年3月美職大聯盟球員有機會在交流賽亮相，高志綱表示，目前沒辦法確認，已經開始詢問，但細節沒辦法講太多，如果狀況允許，球員是健康的、意願又高，應該非常有機會。台灣目前在大聯盟40人名單中球員包括野手李灝宇、投手鄧愷威。
-
-世界12強棒球賽、世界棒球經典賽都曾任「台灣隊長」的陳傑憲先前表態有意願參賽，彌補經典賽因傷沒能和日本隊交手的遺憾。高志綱表示，相信陳傑憲意願很高，知道國家隊對他的意義，但目前還沒有正式詢問，都在持續進行中。（編輯：蕭博文）1151213
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-> 原文出處：[台日交流賽是否納入旅外大聯盟球員　高志綱：詢問協調中](https://www.cna.com.tw/news/aspt/202612130115.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 竹縣文化局圖書館整修　自修室延長開放至明年1月底
-
-*2026-12-13 16:48｜更新：2026-12-13 17:16｜標籤：新竹縣政府、新竹縣文化局*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1200x900_wmky_0_C20261213000116.jpg&q=75" alt="新竹縣政府文化局圖書館將閉館整修，12月22日起關閉1至3樓書庫、資訊檢索區、故事城堡及地下室；考量考生及讀者需求，自修室延長開放至116年1月31日。中央社記者郭宣彣攝 115年12月13日"></div><p align="center"><em>新竹縣政府文化局圖書館將閉館整修，12月22日起關閉1至3樓書庫、資訊檢索區、故事城堡及地下室；考量考生及讀者需求，自修室延長開放至116年1月31日。中央社記者郭宣彣攝 115年12月13日</em></p>
-
-（中央社記者 郭宣彣 新竹縣13日電）陪伴縣民近30年的新竹縣政府文化局圖書館將閉館整修，轉型為兒少主題圖書館。文化局今天表示，考量考生及讀者需求，自修室將延長開放至明年1月31日。
-
-新竹縣文化局在臉書公告表示，近日收到許多讀者分享在圖書館求學、準備考試的回憶，為回應民眾需求，調整原訂閉館時程，12月22日起關閉1至3樓書庫、資訊檢索區、故事城堡及地下室；另外自修室則延長開放至明年1月31日。
-
-文化局指出，臨櫃領取預約書、還書及還書箱服務也將維持至明年1月31日。明年2月1日起，原指定文化局圖書館領取的預約書，將統一轉至新竹縣立總圖書館；若民眾不便前往，須在預約書到館前取消預約，重新選擇取書地點。
-
-文化局表示，舊館整修後將以兒童及青少年閱讀服務為主，規劃兒童、青少年及全齡閱覽空間，並增設期刊閱覽區、五感體驗與創意手作空間，同時改善自修室及故事城堡，兼顧不同年齡層讀者需求，重新開館時間將另行公告。（編輯：李亨山）1151213
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-> 原文出處：[竹縣文化局圖書館整修　自修室延長開放至明年1月底](https://www.cna.com.tw/news/aloc/202612130114.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 打造全齡博物館 故宮南院曬物節吸近萬人
-
-*2026-12-13 16:40｜更新：2026-12-13 17:06｜標籤：故宮南院、博物館*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1600x900_wmky_0_C20261213000107.jpg&q=75" alt="國立故宮博物院南部院區12、13日舉辦曬物節，邀請家長帶著嬰幼兒來參加，室外空間擠滿大小朋友。中央社記者蔡智明攝 115年12月13日"></div><p align="center"><em>國立故宮博物院南部院區12、13日舉辦曬物節，邀請家長帶著嬰幼兒來參加，室外空間擠滿大小朋友。中央社記者蔡智明攝 115年12月13日</em></p>
-
-（中央社記者 蔡智明 嘉義縣13日電）打造全齡博物館，故宮南院昨天及今天舉辦曬物節，結合永續市集、展覽幕後物件展示與跨界親子活動，邀請家長帶著嬰幼兒來參加，2天活動吸引近萬人參與，院內院外都熱鬧非凡。
-
-故宮南院告訴中央社記者，以往辦活動都針對學齡的孩童，但教育專家建議，嬰幼兒階段是透過感官探索與實際體驗來建構對世界的認識，而博物館正是結合個人、社會與物理環境的最佳「脈絡化學習」場域。
-
-而且，嬰幼兒在家人陪伴下進入博物館，透過整體空間氛圍、親子互動與五感刺激，不僅能促進感覺統合能力、累積豐富的探索體驗，對於未來的認知學習與美感經驗也將產生正向的影響。
-
-因此，故宮南院表示，曬物節首度與丁丁藥局、林貝兒等品牌跨界合作，在博物館一樓大廳舉辦0至2歲「寶寶運動會」，包含寶寶爬行與搬搬樂比賽。同時也邀請嘉義縣兒童及青少年家庭福利館進行「兒童權利公約（CRC）」宣導，將親子教育活動、肢體活動延伸至兒童基本權利的推廣，實踐全齡博物館的公共服務精神。
-
-故宮南院表示，此次還舉辦手作市集，集結180攤位，2天活動參加人數近萬人，院內展館及院外沙池、草坪都擠滿人潮，是近年來人潮最多的活動。
-
-故宮南院接著將迎向12月28日開館紀念日，館慶當日及明年1月1日元旦均免費參觀，而1月1日上午更推出新春揮毫迎春活動，誠摯邀請大小朋友與家人、朋友到訪南院，共慶館慶、迎接新年。（編輯：李亨山）1151213
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1600x900_wmky_0_C20261213000108.jpg&q=75" alt="故宮南院12、13日舉辦曬物節，邀請家長帶著嬰幼兒前來參加，室內舉辦幼兒爬行比賽，相當熱鬧。中央社記者蔡智明攝 115年12月13日"></div><p align="center"><em>故宮南院12、13日舉辦曬物節，邀請家長帶著嬰幼兒前來參加，室內舉辦幼兒爬行比賽，相當熱鬧。中央社記者蔡智明攝 115年12月13日</em></p>
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-> 原文出處：[打造全齡博物館 故宮南院曬物節吸近萬人](https://www.cna.com.tw/news/acul/202612130113.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -648,7 +658,7 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+![](https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -726,7 +736,7 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+![](https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -806,7 +816,7 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+![](https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -952,7 +962,7 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+![](https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1064,7 +1074,7 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+![](https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1104,7 +1114,7 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+![](https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1146,7 +1156,7 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+![](https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1286,7 +1296,7 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+![](https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1297,114 +1307,6 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 > 原文出處：[美軍航艦華盛頓號結束中東任務　返抵日本母港](https://www.cna.com.tw/news/aopl/202612130083.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 愛爾蘭攝影師記錄東南亞30年　反思鏡頭倫理難題
-
-*2026-12-13 13:52｜更新：2026-12-13 14:01｜標籤：人工智慧、緬甸、翁山蘇姬、東南亞*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1200x900_wmky_0_C20261213000058.jpg&q=75" alt="愛爾蘭籍紀實攝影師鄧樂普在曼谷舉辦攝影回顧展，展出他過去30多年在亞洲各地拍攝的作品，吸引民眾前往參觀。中央社記者李宗憲曼谷攝 115年12月13日"></div><p align="center"><em>愛爾蘭籍紀實攝影師鄧樂普在曼谷舉辦攝影回顧展，展出他過去30多年在亞洲各地拍攝的作品，吸引民眾前往參觀。中央社記者李宗憲曼谷攝 115年12月13日</em></p>
-
-（中央社記者 李宗憲 曼谷13日專電）愛爾蘭籍紀實攝影師鄧樂普（Nic Dunlop）在東南亞各地記錄戰爭、政治動盪與社會變遷逾30年，透過鏡頭留下柬埔寨、緬甸及泰國等地的歷史影像，也反思攝影是否成為對他人故事的掠取，並指出當今資訊眾多，媒體最欠缺的是深度。
-
-鄧樂普正在曼谷藝術文化中心（BACC）舉辦攝影回顧展「我如賊般到來」（I Come As A Thief），展出他從1990年代至2020年代的攝影作品，包括柬埔寨紅色高棉政權、緬甸民主運動、泰國政治衝突及洛興雅難民等議題。
-
-鄧樂普接受中央社訪問表示，「我如賊般到來」這個展覽名稱反映他身為攝影師的不安，並解釋當他拍下一張照片，其實也是在掠取他人的故事，因此這是「隱喻新聞工作具有剝削性質的想法」。
-
-他說：「雖然它同時也是我認為有價值的事，但我覺得它在道德和倫理上都很複雜。」
-
-鄧樂普曾花了約20年走訪緬甸各地，記錄軍事統治下的日常生活，而柬埔寨的作品則講述了紅色高棉（Khmer Rouge）時期，飽受暴力摧殘的家庭故事，以及在戰火平息後，仍面臨地雷威脅的村民處境。
-
-展覽作品中，有一張男孩手持父親肖像的照片。男孩的父親是紅色高棉高層指揮官，涉及殺害數以萬計的人。
-
-鄧樂普向中央社表示，他選擇拍攝男孩，而非直接呈現犯下暴行的父親，是希望打破人們將大規模屠殺者視為怪物的簡單二元觀點。
-
-他說：「針對這類涉及暴行且充滿戲劇性的故事，希望展現出截然不同的面貌，證明犯罪的並非怪物，而是活生生的一個人。」
-
-鄧樂普也曾在諾貝爾和平獎得主翁山蘇姬（Aung San Suu Kyi）1995年短暫獲釋後，前往她在仰光的家中拍攝肖像。
-
-他表示，當時媒體呈現的翁山蘇姬多半是美麗、面帶笑容的女性形象，但他希望透過光線、背景及人物姿態，呈現她作為政治領袖堅毅、不輕易退讓的一面。
-
-長期記錄東南亞各地的鄧樂普表示，緬甸衝突至今看不到終點，他認為，「許多事情難以預料，儘管區域內不少方面已有改善，緬甸局勢卻持續變化，而且並未朝好的方向發展」。
-
-另外，談及新聞攝影的未來，鄧樂普表示，他認為當今媒體真正欠缺的是深度，並說：「我有些攝影計畫可能只花一個月，但有些作品持續數年，甚至長達數十年，持續追蹤以深入理解一個議題，這是目前新聞報導較為缺乏的部分」。不過，他也坦承，取得經費是一大挑戰。
-
-對於人工智慧（AI）生成影像及假訊息對紀實攝影帶來的影響，鄧樂普認為，民眾如今必須更加質疑影像的真實性，這未必是一件壞事。
-
-他說：「過去人們往往將新聞媒體提供的資訊視為不容質疑的事實，如今培養批判思考、審慎檢視各種資訊，包括攝影師自己的說法，反而有其正面意義。」
-
-鄧樂普表示，接下來他希望推動以泰緬死亡鐵路為主題的攝影計畫，記錄沿線風景與歷史。他告訴中央社，鐵路部分路段是由二戰日軍時期的戰俘及亞洲勞工修建，而他一直對美麗景觀與其中曾發生的悲慘歷史形成的反差深感興趣。
-
-這場展覽吸引不同國籍民眾參觀，鄧樂普希望，人們看完展覽後，「能帶著啟發和思考離開」。
-
-來自德國的席娜（Sina）向中央社表示，展區一張年輕士兵的照片令她印象深刻。她說：「照片中士兵的眼神仍充滿喜悅，旁邊另一名士兵的眼神卻顯得空洞，彷彿已經歷太多事情。」
-
-俄羅斯遊客維塔利（Vitaliy）則表示，展覽讓他感受到戰爭留下的傷痛，尤其柬埔寨部分照片呈現文化遺產遭戰火破壞後的處境，感覺相當難過。（編輯：唐聲揚）1151213
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1200x900_wmky_0_C20261213000060.jpg&q=75" alt="愛爾蘭籍紀實攝影師鄧樂普站在自己拍攝的緬甸政治人物翁山蘇姬肖像前，回顧多年來在東南亞各地記錄歷史與社會變遷的攝影歷程。中央社記者李宗憲曼谷攝 115年12月13日"></div><p align="center"><em>愛爾蘭籍紀實攝影師鄧樂普站在自己拍攝的緬甸政治人物翁山蘇姬肖像前，回顧多年來在東南亞各地記錄歷史與社會變遷的攝影歷程。中央社記者李宗憲曼谷攝 115年12月13日</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1200x900_wmky_0_C20261213000061.jpg&q=75" alt="愛爾蘭籍紀實攝影師鄧樂普在曼谷展出攝影作品，透過歷史照片及相關資料，呈現東南亞戰爭、社會衝突及人道議題。中央社記者李宗憲曼谷攝 115年12月13日"></div><p align="center"><em>愛爾蘭籍紀實攝影師鄧樂普在曼谷展出攝影作品，透過歷史照片及相關資料，呈現東南亞戰爭、社會衝突及人道議題。中央社記者李宗憲曼谷攝 115年12月13日</em></p>
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-> 原文出處：[愛爾蘭攝影師記錄東南亞30年　反思鏡頭倫理難題](https://www.cna.com.tw/news/aopl/202612130081.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 美清真寺槍案現場爆衝突　右翼分子朗恩等5人被捕
-
-*2026-12-13 13:27｜標籤：密爾瓦基、槍擊、清真寺*
-
-（中央社密爾瓦基12日綜合外電報導）美國密爾瓦基近郊一座清真寺昨天發生一名男子在午間禮拜期間遭槍擊身亡事件後，一名被指為右翼挑釁人士的朗恩，今天因疑似與其他人在清真寺外和聚集民眾對峙而遭拘留。
-
-路透社報導，威斯康辛州格倫代爾（Glendale）警方在聲明中表示，一輛載有朗恩（Jake Lang）等人的皮卡車被通報正「逃離暴動現場」，車上一名「口頭自稱」為朗恩的男子與另外5人隨後遭拘留。
-
-警方指出，當時有多達150人包圍警方攔查車輛的現場，導致周遭環境變得不安全。
-
-朗恩和其他人隨後被移交給密爾瓦基警方。警方表示，這輛皮卡車曾撞上一名員警。截至當地時間晚間8時30分，警方尚未宣布是否對朗恩及其他人提出任何指控。
-
-一名持有全副武裝的槍手昨天在密爾瓦基一座伊斯蘭中心外開槍，造成1人死亡、1人受傷，槍手隨後遭擊斃。
-
-密爾瓦基警方表示，槍手為19歲的菲特勒（Kaiden Fitterer），他當時鎖定穆斯林為攻擊目標，身上穿著印有納粹「卐」符號的防彈背心。警方指出，一名目擊者開槍擊中菲特勒，阻止這場威脅。
-
-朗恩今天前往密爾瓦基之前，曾公開讚揚菲特勒，並表示計劃發起募款活動以協助這名槍手的家屬。
-
-他搭乘皮卡車前往該座清真寺準備與聚集民眾對峙時，曾全程直播。當地新聞媒體報導，現場群眾中有人朝這輛皮卡車丟擲物品。
-
-密爾瓦基市長強生（Cavalier Johnson）批評美國總統川普赦免朗恩。朗恩是川普大赦對象之一，這項特赦涵蓋所有因2021年1月6日華府美國國會大廈暴動相關罪行而被定罪的人。（編譯： 陳昱婷 ）1151213
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-> 原文出處：[美清真寺槍案現場爆衝突　右翼分子朗恩等5人被捕](https://www.cna.com.tw/news/aopl/202612130078.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1428,7 +1330,7 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+![](https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1462,7 +1364,7 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+![](https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1500,7 +1402,7 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+![](https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1518,7 +1420,7 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 *2026-12-13 11:19｜更新：2026-12-13 11:39｜標籤：川習會、陳波、美國、吳心伯、川普、中國、人工智慧*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F800x600_wmkn_337040920831_0.jpg&q=75" alt="今年第4次「川習會」將隨G20邁阿密峰會同時登場，中國學者認為，美中2027年有可能展開新一輪科技戰。（示意圖／shutterstock圖庫）"></div><p align="center"><em>今年第4次「川習會」將隨G20邁阿密峰會同時登場，中國學者認為，美中2027年有可能展開新一輪科技戰。（示意圖／shutterstock圖庫）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/800x600_wmkn_337040920831_0.jpg?w=1200&ssl=1&quality=75" alt="今年第4次「川習會」將隨G20邁阿密峰會同時登場，中國學者認為，美中2027年有可能展開新一輪科技戰。（示意圖／shutterstock圖庫）"></div><p align="center"><em>今年第4次「川習會」將隨G20邁阿密峰會同時登場，中國學者認為，美中2027年有可能展開新一輪科技戰。（示意圖／shutterstock圖庫）</em></p>
 
 （中央社台北13日電）今年第4次「川習會」將隨G20邁阿密峰會同時登場，近來美中貿易領域較趨緩和，但科技領域交鋒加劇。中國學者認為，美中2027年有可能展開新一輪科技戰，雙方不排除通過科技交鋒達成新的平衡。
 
@@ -1546,7 +1448,7 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+![](https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1662,7 +1564,7 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 *2026-12-13 10:20｜更新：2026-12-13 13:25｜標籤：中國作家協會、中國文學藝術界聯合會、吳克群、小紅書、彭麗媛、明道、朱鳳蓮、伊能靜、微博、習近平*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F2000x1333_wmkn_29194906068870_0.jpg&q=75" alt="中國文聯第12次全國代表大會與中國作協第11次全國代表大會11日在北京閉幕。（中新社）"></div><p align="center"><em>中國文聯第12次全國代表大會與中國作協第11次全國代表大會11日在北京閉幕。（中新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/2000x1333_wmkn_29194906068870_0.jpg?w=1200&ssl=1&quality=75" alt="中國文聯第12次全國代表大會與中國作協第11次全國代表大會11日在北京閉幕。（中新社）"></div><p align="center"><em>中國文聯第12次全國代表大會與中國作協第11次全國代表大會11日在北京閉幕。（中新社）</em></p>
 
 （中央社台北13日電）中國文聯第12次全國代表大會與中國作協第11次全國代表大會11日在北京閉幕。中國國家主席習近平夫人、歌唱家彭麗媛再度當選中國文聯副主席；另據港媒報導，台灣至少有2人當選中國文聯委員，但目前名單尚未正式公布。
 
@@ -1670,7 +1572,7 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 另外，中國文學藝術界聯合會第12次全國代表大會11日在京閉幕，產生200多名中國文聯全國委員會委員。台灣藝人伊能靜也現身。明報報導，台灣至少有2人當選中國文聯委員，但目前名單尚未正式公布。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F2000x2667_wmkn_92905626827313_0.jpg&q=75" alt="香港藝人惠英紅（左）在社群媒體分享她參加中國文聯第12次代表大會照片，包括1張台灣藝人伊能靜（右）坐在主席台下的相片。（圖取自惠英紅微博weibo.com）"></div><p align="center"><em>香港藝人惠英紅（左）在社群媒體分享她參加中國文聯第12次代表大會照片，包括1張台灣藝人伊能靜（右）坐在主席台下的相片。（圖取自惠英紅微博weibo.com）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/2000x2667_wmkn_92905626827313_0.jpg?w=1200&ssl=1&quality=75" alt="香港藝人惠英紅（左）在社群媒體分享她參加中國文聯第12次代表大會照片，包括1張台灣藝人伊能靜（右）坐在主席台下的相片。（圖取自惠英紅微博weibo.com）"></div><p align="center"><em>香港藝人惠英紅（左）在社群媒體分享她參加中國文聯第12次代表大會照片，包括1張台灣藝人伊能靜（右）坐在主席台下的相片。（圖取自惠英紅微博weibo.com）</em></p>
 
 香港藝人惠英紅在社群媒體平台小紅書與微博分享她在人民大會堂參加中國文聯第12次代表大會的照片。據明報報導，其中包括1張台灣藝人伊能靜坐在主席台下的相片，而惠英紅與相片中另一人胸前均有配戴紅色的「代表證」，伊能靜則未佩戴。
 
@@ -1678,7 +1580,7 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 台灣藝人吳克群、明道現身中國文聯大會引發兩岸關注。陸委會指出，陸委會有公告一批大陸地區的黨政軍機關，台灣地區人民不得任職也不可擔任其成員，否則將違反「兩岸人民關係條例」第33條，名單包含中國文聯以及中國作家協會，因此可能作出必要處置。（編輯：邱國強）1151213
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F2000x2667_wmkn_25966505031260_0.jpg&q=75" alt="台灣藝人吳克群現身中國文聯大會引發兩岸關注。（圖取自吳克群微博weibo.com）"></div><p align="center"><em>台灣藝人吳克群現身中國文聯大會引發兩岸關注。（圖取自吳克群微博weibo.com）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/2000x2667_wmkn_25966505031260_0.jpg?w=1200&ssl=1&quality=75" alt="台灣藝人吳克群現身中國文聯大會引發兩岸關注。（圖取自吳克群微博weibo.com）"></div><p align="center"><em>台灣藝人吳克群現身中國文聯大會引發兩岸關注。（圖取自吳克群微博weibo.com）</em></p>
 
 ---
 
@@ -1686,7 +1588,7 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+![](https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1704,7 +1606,7 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 *2026-12-13 09:21｜更新：2026-12-13 09:36｜標籤：中國文學藝術界聯合會、吳克群、明道、朱延平*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1350x900_wmky_0_C20261213000016.jpg&q=75" alt="「『光影同舟』兩岸電影共創匯」12日在北京舉行，台灣導演朱延平（左2）受訪時，對於陸方一些團體可能會要台灣人加入，但台灣政府並不允許加入的情況，他表示，個人自己斟酌，要知道分寸，該怎麼做他沒有建議。中央社記者張淑伶北京攝 115年12月13日"></div><p align="center"><em>「『光影同舟』兩岸電影共創匯」12日在北京舉行，台灣導演朱延平（左2）受訪時，對於陸方一些團體可能會要台灣人加入，但台灣政府並不允許加入的情況，他表示，個人自己斟酌，要知道分寸，該怎麼做他沒有建議。中央社記者張淑伶北京攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1350x900_wmky_0_C20261213000016.jpg?w=1200&ssl=1&quality=75" alt="「『光影同舟』兩岸電影共創匯」12日在北京舉行，台灣導演朱延平（左2）受訪時，對於陸方一些團體可能會要台灣人加入，但台灣政府並不允許加入的情況，他表示，個人自己斟酌，要知道分寸，該怎麼做他沒有建議。中央社記者張淑伶北京攝 115年12月13日"></div><p align="center"><em>「『光影同舟』兩岸電影共創匯」12日在北京舉行，台灣導演朱延平（左2）受訪時，對於陸方一些團體可能會要台灣人加入，但台灣政府並不允許加入的情況，他表示，個人自己斟酌，要知道分寸，該怎麼做他沒有建議。中央社記者張淑伶北京攝 115年12月13日</em></p>
 
 （中央社記者 張淑伶 北京13日電）一場兩岸電影交流活動昨日在北京登場，除推介兩岸合作影片，也宣布徵集「台灣歷史題材電影劇本」。導演朱延平談到台灣藝人加入中國文聯等組織被罰款的爭議時說「自己斟酌、要知道分寸」。
 
@@ -1722,11 +1624,11 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 台灣歷史題材電影劇本徵集，聚焦「明代以來在台灣歷史進程中留下重要印記的人物」，近現代人物包括抗日將領李友邦、台灣民主國副總統丘逢甲與兒子丘念台、白色恐怖受難者鍾浩東等，家族則列出霧峰林家。（編輯：呂佳蓉）1151213
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1350x900_wmky_0_C20261213000020.jpg&q=75" alt="「『光影同舟』兩岸電影共創匯」12日在北京舉行，浙江、重慶等地影視機構簽署支持台灣劇組在當地開展影視創作合作框架協議。海協會副會長黃文濤（左1）、台北市影音節目製作商業同業公會理事長陳仲祺（左2）等人代表簽署。中央社記者張淑伶北京攝 115年12月13日"></div><p align="center"><em>「『光影同舟』兩岸電影共創匯」12日在北京舉行，浙江、重慶等地影視機構簽署支持台灣劇組在當地開展影視創作合作框架協議。海協會副會長黃文濤（左1）、台北市影音節目製作商業同業公會理事長陳仲祺（左2）等人代表簽署。中央社記者張淑伶北京攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1350x900_wmky_0_C20261213000020.jpg?w=1200&ssl=1&quality=75" alt="「『光影同舟』兩岸電影共創匯」12日在北京舉行，浙江、重慶等地影視機構簽署支持台灣劇組在當地開展影視創作合作框架協議。海協會副會長黃文濤（左1）、台北市影音節目製作商業同業公會理事長陳仲祺（左2）等人代表簽署。中央社記者張淑伶北京攝 115年12月13日"></div><p align="center"><em>「『光影同舟』兩岸電影共創匯」12日在北京舉行，浙江、重慶等地影視機構簽署支持台灣劇組在當地開展影視創作合作框架協議。海協會副會長黃文濤（左1）、台北市影音節目製作商業同業公會理事長陳仲祺（左2）等人代表簽署。中央社記者張淑伶北京攝 115年12月13日</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1350x900_wmky_0_C20261213000019.jpg&q=75" alt="「『光影同舟』兩岸電影共創匯」12日在北京舉行，在向行業內人士徵集意見後，陸方公布了5部「最受期待台灣西進影片」，包括「雙囍」、「一家之主」等片。中央社記者張淑伶北京攝 115年12月13日"></div><p align="center"><em>「『光影同舟』兩岸電影共創匯」12日在北京舉行，在向行業內人士徵集意見後，陸方公布了5部「最受期待台灣西進影片」，包括「雙囍」、「一家之主」等片。中央社記者張淑伶北京攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1350x900_wmky_0_C20261213000019.jpg?w=1200&ssl=1&quality=75" alt="「『光影同舟』兩岸電影共創匯」12日在北京舉行，在向行業內人士徵集意見後，陸方公布了5部「最受期待台灣西進影片」，包括「雙囍」、「一家之主」等片。中央社記者張淑伶北京攝 115年12月13日"></div><p align="center"><em>「『光影同舟』兩岸電影共創匯」12日在北京舉行，在向行業內人士徵集意見後，陸方公布了5部「最受期待台灣西進影片」，包括「雙囍」、「一家之主」等片。中央社記者張淑伶北京攝 115年12月13日</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1350x900_wmky_0_C20261213000018.jpg&q=75" alt="「『光影同舟』兩岸電影共創匯」12日在北京舉行，會上發布台灣歷史題材劇本徵集和2027年「光影同舟」電影項目徵集公告。中央社記者張淑伶北京攝 115年12月13日"></div><p align="center"><em>「『光影同舟』兩岸電影共創匯」12日在北京舉行，會上發布台灣歷史題材劇本徵集和2027年「光影同舟」電影項目徵集公告。中央社記者張淑伶北京攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1350x900_wmky_0_C20261213000018.jpg?w=1200&ssl=1&quality=75" alt="「『光影同舟』兩岸電影共創匯」12日在北京舉行，會上發布台灣歷史題材劇本徵集和2027年「光影同舟」電影項目徵集公告。中央社記者張淑伶北京攝 115年12月13日"></div><p align="center"><em>「『光影同舟』兩岸電影共創匯」12日在北京舉行，會上發布台灣歷史題材劇本徵集和2027年「光影同舟」電影項目徵集公告。中央社記者張淑伶北京攝 115年12月13日</em></p>
 
 ---
 
@@ -1734,7 +1636,7 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+![](https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1752,7 +1654,7 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 *2026-12-13 10:12｜更新：2026-12-13 10:39｜標籤：K型經濟、美國聯邦準備理事會、理監事會議、降息、吳大任、台股、劉佩真、美股、升息、央行*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F2000x1537_wmky_81542909143101_202403200026000001.jpg&q=75" alt="中央銀行理監事會議將於17日舉行。（中央社檔案照片）"></div><p align="center"><em>中央銀行理監事會議將於17日舉行。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/2000x1537_wmky_81542909143101_202403200026000001.jpg?w=1200&ssl=1&quality=75" alt="中央銀行理監事會議將於17日舉行。（中央社檔案照片）"></div><p align="center"><em>中央銀行理監事會議將於17日舉行。（中央社檔案照片）</em></p>
 
 （中央社記者 高華謙 台北13日電）中央銀行理監事會議將於17日舉行，將決定台灣是否升息。學者認為，考量匯率穩定及抑制通膨預期心理，央行可能升息半碼，但K型經濟問題尚未解決，升息恐加重低薪族貸款負擔；房市方面，預期央行仍會維持審慎基調，大幅鬆綁信用管制可能性不高。
 
@@ -1804,7 +1706,7 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 *2026-12-13 09:48｜更新：2026-12-13 11:39｜標籤：晶呈科技、人工智慧*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1200x1200_wmky_623054928743_202403200206000000.jpg&q=75" alt="特用化學廠晶呈科技表示，已透過購買鐳射機台搭配化學蝕刻氣體完成玻璃通孔，獲客戶認證，但須整體產業鏈就緒才能大量生產。(中央社檔案照片)"></div><p align="center"><em>特用化學廠晶呈科技表示，已透過購買鐳射機台搭配化學蝕刻氣體完成玻璃通孔，獲客戶認證，但須整體產業鏈就緒才能大量生產。(中央社檔案照片)</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1200x1200_wmky_623054928743_202403200206000000.jpg?w=1200&ssl=1&quality=75" alt="特用化學廠晶呈科技表示，已透過購買鐳射機台搭配化學蝕刻氣體完成玻璃通孔，獲客戶認證，但須整體產業鏈就緒才能大量生產。(中央社檔案照片)"></div><p align="center"><em>特用化學廠晶呈科技表示，已透過購買鐳射機台搭配化學蝕刻氣體完成玻璃通孔，獲客戶認證，但須整體產業鏈就緒才能大量生產。(中央社檔案照片)</em></p>
 
 （中央社記者 潘智義 台北13日電）人工智慧產業中長期發展趨勢明確，先進封裝玻璃鑽孔（TGV）技術成為台廠尋求跨域半導體供應鏈、搶攻AI商機的熱門選擇。特用化學氣體廠晶呈科技表示，已透過購買鐳射機台搭配化學蝕刻氣體完成玻璃通孔，獲客戶認證，但須整體產業鏈就緒才能大量生產。
 
@@ -1850,7 +1752,7 @@ BT載板是以BT樹脂（雙馬來醯亞胺三嗪樹脂，Bismaleimide Triazine 
 
 *2026-12-12 21:34｜更新：2026-12-12 21:46｜標籤：人工智慧*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261212%2F1350x900_wmkn_0_C20261212000130.jpg&q=75" alt="第2屆育秀AI數位科技研創論文競賽12日舉行決賽，結果由Reddy Ibrachim、Yu-Chih Lin、Hung-Chang等3人團隊論文獲得特優。（育秀教育基金會提供）中央社記者張建中傳真 115年12月12日"></div><p align="center"><em>第2屆育秀AI數位科技研創論文競賽12日舉行決賽，結果由Reddy Ibrachim、Yu-Chih Lin、Hung-Chang等3人團隊論文獲得特優。（育秀教育基金會提供）中央社記者張建中傳真 115年12月12日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261212/1350x900_wmkn_0_C20261212000130.jpg?w=1200&ssl=1&quality=75" alt="第2屆育秀AI數位科技研創論文競賽12日舉行決賽，結果由Reddy Ibrachim、Yu-Chih Lin、Hung-Chang等3人團隊論文獲得特優。（育秀教育基金會提供）中央社記者張建中傳真 115年12月12日"></div><p align="center"><em>第2屆育秀AI數位科技研創論文競賽12日舉行決賽，結果由Reddy Ibrachim、Yu-Chih Lin、Hung-Chang等3人團隊論文獲得特優。（育秀教育基金會提供）中央社記者張建中傳真 115年12月12日</em></p>
 
 （中央社記者 張建中 台北12日電）第2屆育秀AI數位科技研創論文競賽今天舉行決賽，結果由Reddy Ibrachim、Yu-Chih Lin、Hung-Chang等3人團隊論文獲得特優，贏得獎金新台幣10萬元。
 
@@ -1872,7 +1774,7 @@ BT載板是以BT樹脂（雙馬來醯亞胺三嗪樹脂，Bismaleimide Triazine 
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+![](https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1924,7 +1826,7 @@ BT載板是以BT樹脂（雙馬來醯亞胺三嗪樹脂，Bismaleimide Triazine 
 
 *2026-12-12 16:36｜更新：2026-12-12 17:01｜標籤：造山者－世紀的賭注、半導體產業、立陶宛、王雪虹*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261212%2F1200x900_wmkn_0_C20261212003009.jpg&q=75" alt="台灣半導體發展史紀錄片「造山者－世紀的賭注」近日於立陶宛舉行多場放映會，圖為駐立陶宛代表王雪虹在立陶宛物理科學暨科技中心場次致詞。（駐立陶宛代表處提供）中央社記者游堯茹維爾紐斯傳真 115年12月12日"></div><p align="center"><em>台灣半導體發展史紀錄片「造山者－世紀的賭注」近日於立陶宛舉行多場放映會，圖為駐立陶宛代表王雪虹在立陶宛物理科學暨科技中心場次致詞。（駐立陶宛代表處提供）中央社記者游堯茹維爾紐斯傳真 115年12月12日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261212/1200x900_wmkn_0_C20261212003009.jpg?w=1200&ssl=1&quality=75" alt="台灣半導體發展史紀錄片「造山者－世紀的賭注」近日於立陶宛舉行多場放映會，圖為駐立陶宛代表王雪虹在立陶宛物理科學暨科技中心場次致詞。（駐立陶宛代表處提供）中央社記者游堯茹維爾紐斯傳真 115年12月12日"></div><p align="center"><em>台灣半導體發展史紀錄片「造山者－世紀的賭注」近日於立陶宛舉行多場放映會，圖為駐立陶宛代表王雪虹在立陶宛物理科學暨科技中心場次致詞。（駐立陶宛代表處提供）中央社記者游堯茹維爾紐斯傳真 115年12月12日</em></p>
 
 （中央社記者 游堯茹 維爾紐斯12日專電）台灣半導體發展史紀錄片「造山者－世紀的賭注」昨日在立陶宛維爾紐斯格迪米納斯理工大學放映，副校長梅德西斯表示，紀錄片呈現小國只要有願景、堅持追求並克服阻礙，也能成就許多事，盼學生從中獲得啟發。
 
@@ -1948,13 +1850,13 @@ Vilnius Tech電子學院3年級學生耶非莫丘斯（Robertas Jefimovicius）�
 
 此次Vilnius Tech放映是「造山者：世紀的賭注」在立陶宛第3場放映，前2場分別於立陶宛物理科學暨科技中心（FTMC）及考納斯科技大學 （Kaunas University of Technology）舉行。（編輯：陳慧萍）1151212
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261212%2F1200x900_wmky_0_C20261212000075.jpg&q=75" alt="「造山者－世紀的賭注」11日在立陶宛維爾紐斯格迪米納斯理工大學放映，副校長梅德西斯（左）與駐立陶宛代表王雪虹（右）勉勵學生勇敢追夢，只要堅持願景、努力實踐，就有機會像「造山者」一樣取得成功。中央社記者游堯茹維爾紐斯攝 115年12月12日"></div><p align="center"><em>「造山者－世紀的賭注」11日在立陶宛維爾紐斯格迪米納斯理工大學放映，副校長梅德西斯（左）與駐立陶宛代表王雪虹（右）勉勵學生勇敢追夢，只要堅持願景、努力實踐，就有機會像「造山者」一樣取得成功。中央社記者游堯茹維爾紐斯攝 115年12月12日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261212/1200x900_wmky_0_C20261212000075.jpg?w=1200&ssl=1&quality=75" alt="「造山者－世紀的賭注」11日在立陶宛維爾紐斯格迪米納斯理工大學放映，副校長梅德西斯（左）與駐立陶宛代表王雪虹（右）勉勵學生勇敢追夢，只要堅持願景、努力實踐，就有機會像「造山者」一樣取得成功。中央社記者游堯茹維爾紐斯攝 115年12月12日"></div><p align="center"><em>「造山者－世紀的賭注」11日在立陶宛維爾紐斯格迪米納斯理工大學放映，副校長梅德西斯（左）與駐立陶宛代表王雪虹（右）勉勵學生勇敢追夢，只要堅持願景、努力實踐，就有機會像「造山者」一樣取得成功。中央社記者游堯茹維爾紐斯攝 115年12月12日</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261212%2F1200x900_wmkn_0_C20261212003007.jpg&q=75" alt="台灣半導體發展史紀錄片「造山者－世紀的賭注」近日於立陶宛放映，駐立陶宛代表王雪虹（左）在考納斯科技大學放映場次與學生交流。（駐立陶宛代表處提供）中央社記者游堯茹維爾紐斯傳真 115年12月12日"></div><p align="center"><em>台灣半導體發展史紀錄片「造山者－世紀的賭注」近日於立陶宛放映，駐立陶宛代表王雪虹（左）在考納斯科技大學放映場次與學生交流。（駐立陶宛代表處提供）中央社記者游堯茹維爾紐斯傳真 115年12月12日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261212/1200x900_wmkn_0_C20261212003007.jpg?w=1200&ssl=1&quality=75" alt="台灣半導體發展史紀錄片「造山者－世紀的賭注」近日於立陶宛放映，駐立陶宛代表王雪虹（左）在考納斯科技大學放映場次與學生交流。（駐立陶宛代表處提供）中央社記者游堯茹維爾紐斯傳真 115年12月12日"></div><p align="center"><em>台灣半導體發展史紀錄片「造山者－世紀的賭注」近日於立陶宛放映，駐立陶宛代表王雪虹（左）在考納斯科技大學放映場次與學生交流。（駐立陶宛代表處提供）中央社記者游堯茹維爾紐斯傳真 115年12月12日</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261212%2F1200x900_wmkn_0_C20261212003008.jpg&q=75" alt="台灣半導體發展史紀錄片「造山者－世紀的賭注」近日於立陶宛放映，考納斯科技大學場次吸引眾多觀眾。（駐立陶宛代表處提供）中央社記者游堯茹維爾紐斯傳真 115年12月12日"></div><p align="center"><em>台灣半導體發展史紀錄片「造山者－世紀的賭注」近日於立陶宛放映，考納斯科技大學場次吸引眾多觀眾。（駐立陶宛代表處提供）中央社記者游堯茹維爾紐斯傳真 115年12月12日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261212/1200x900_wmkn_0_C20261212003008.jpg?w=1200&ssl=1&quality=75" alt="台灣半導體發展史紀錄片「造山者－世紀的賭注」近日於立陶宛放映，考納斯科技大學場次吸引眾多觀眾。（駐立陶宛代表處提供）中央社記者游堯茹維爾紐斯傳真 115年12月12日"></div><p align="center"><em>台灣半導體發展史紀錄片「造山者－世紀的賭注」近日於立陶宛放映，考納斯科技大學場次吸引眾多觀眾。（駐立陶宛代表處提供）中央社記者游堯茹維爾紐斯傳真 115年12月12日</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261212%2F1200x900_wmky_0_C20261212000076.jpg&q=75" alt="「造山者－世紀的賭注」11日在立陶宛維爾紐斯格迪米納斯理工大學放映，映前校方特地安排管樂演奏表演。中央社記者游堯茹維爾紐斯攝 115年12月12日"></div><p align="center"><em>「造山者－世紀的賭注」11日在立陶宛維爾紐斯格迪米納斯理工大學放映，映前校方特地安排管樂演奏表演。中央社記者游堯茹維爾紐斯攝 115年12月12日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261212/1200x900_wmky_0_C20261212000076.jpg?w=1200&ssl=1&quality=75" alt="「造山者－世紀的賭注」11日在立陶宛維爾紐斯格迪米納斯理工大學放映，映前校方特地安排管樂演奏表演。中央社記者游堯茹維爾紐斯攝 115年12月12日"></div><p align="center"><em>「造山者－世紀的賭注」11日在立陶宛維爾紐斯格迪米納斯理工大學放映，映前校方特地安排管樂演奏表演。中央社記者游堯茹維爾紐斯攝 115年12月12日</em></p>
 
 ---
 
@@ -1962,7 +1864,7 @@ Vilnius Tech電子學院3年級學生耶非莫丘斯（Robertas Jefimovicius）�
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+![](https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1980,7 +1882,7 @@ Vilnius Tech電子學院3年級學生耶非莫丘斯（Robertas Jefimovicius）�
 
 *2026-12-12 12:29｜更新：2026-12-12 12:44｜標籤：高效能運算、人工智慧、新竹科學園區、竹科管理局*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261212%2F2000x1325_wmkn_190765600878_0.jpg&q=75" alt="晶片示意圖。（圖取自Unsplash圖庫）"></div><p align="center"><em>晶片示意圖。（圖取自Unsplash圖庫）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261212/2000x1325_wmkn_190765600878_0.jpg?w=1200&ssl=1&quality=75" alt="晶片示意圖。（圖取自Unsplash圖庫）"></div><p align="center"><em>晶片示意圖。（圖取自Unsplash圖庫）</em></p>
 
 （中央社記者 張建中 新竹12日電）新竹科學園區成立滿46年，隨著全球AI產業快速發展，帶動先進半導體和高效能運算需求強勁，竹科產業高度成長，今年營業額可望達到新台幣2.73兆元，將成長60.6%，竹科管理局預期，明年營業額可望持續穩健成長，將挑戰2.95兆元。
 
@@ -2034,7 +1936,7 @@ Vilnius Tech電子學院3年級學生耶非莫丘斯（Robertas Jefimovicius）�
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+![](https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -2072,7 +1974,7 @@ Vilnius Tech電子學院3年級學生耶非莫丘斯（Robertas Jefimovicius）�
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+![](https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -2090,7 +1992,7 @@ Vilnius Tech電子學院3年級學生耶非莫丘斯（Robertas Jefimovicius）�
 
 *2026-12-12 09:05｜更新：2026-12-12 09:27｜標籤：國家檔案館、國發會檔案管理局、人工智慧、莊明芬*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261212%2F1350x900_wmky_0_C20261212000004.jpg&q=75" alt="國家檔案館開館屆滿一週年，累計吸引逾75萬人次參觀，國發會檔案管理局局長莊明芬表示，將持續透過多元策展，拉近與民眾的距離。中央社記者王騰毅攝 115年12月12日"></div><p align="center"><em>國家檔案館開館屆滿一週年，累計吸引逾75萬人次參觀，國發會檔案管理局局長莊明芬表示，將持續透過多元策展，拉近與民眾的距離。中央社記者王騰毅攝 115年12月12日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261212/1350x900_wmky_0_C20261212000004.jpg?w=1200&ssl=1&quality=75" alt="國家檔案館開館屆滿一週年，累計吸引逾75萬人次參觀，國發會檔案管理局局長莊明芬表示，將持續透過多元策展，拉近與民眾的距離。中央社記者王騰毅攝 115年12月12日"></div><p align="center"><em>國家檔案館開館屆滿一週年，累計吸引逾75萬人次參觀，國發會檔案管理局局長莊明芬表示，將持續透過多元策展，拉近與民眾的距離。中央社記者王騰毅攝 115年12月12日</em></p>
 
 （中央社記者 潘姿羽 台北12日電）一頁頁泛黃的檔案，記錄著台灣走過的歲月，國發會檔案管理局局長莊明芬認為，這些國家檔案都是承載歷史記憶的瑰寶，她將著手把珍貴的檔案影像轉為AI讀得懂的文字資料，目標明年衝上1億Tokens（詞元），期望國家檔案成為養分，豐富台灣在地AI語料。
 
@@ -2104,7 +2006,7 @@ Vilnius Tech電子學院3年級學生耶非莫丘斯（Robertas Jefimovicius）�
 
 另外，莊明芬指出，國家檔案開放應用前，也須檢視內容是否涉及高度隱私或機敏資訊，並依法進行必要遮罩，相當耗費人力，這也是導入AI協助的重要方向。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261212%2F1350x900_wmky_0_C20261212000001.jpg&q=75" alt="國家檔案館2025年11月正式開館，現在是「局館合一」。圖為國家檔案館內部空間與裝置藝術。中央社記者王騰毅攝 115年12月12日"></div><p align="center"><em>國家檔案館2025年11月正式開館，現在是「局館合一」。圖為國家檔案館內部空間與裝置藝術。中央社記者王騰毅攝 115年12月12日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261212/1350x900_wmky_0_C20261212000001.jpg?w=1200&ssl=1&quality=75" alt="國家檔案館2025年11月正式開館，現在是「局館合一」。圖為國家檔案館內部空間與裝置藝術。中央社記者王騰毅攝 115年12月12日"></div><p align="center"><em>國家檔案館2025年11月正式開館，現在是「局館合一」。圖為國家檔案館內部空間與裝置藝術。中央社記者王騰毅攝 115年12月12日</em></p>
 
 國家檔案館典藏豐富歷史文件、影像，猶如保存著台灣記憶的時光寶庫。莊明芬進一步指出，這些蘊含國家記憶的瑰寶不應只是在庫房內，更應結合AI浪潮，為台灣的主權AI注入深厚底蘊。
 
@@ -2126,7 +2028,7 @@ Vilnius Tech電子學院3年級學生耶非莫丘斯（Robertas Jefimovicius）�
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+![](https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -2137,3 +2039,99 @@ Vilnius Tech電子學院3年級學生耶非莫丘斯（Robertas Jefimovicius）�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 > 原文出處：[歷史記憶化為AI養分　檔案局拚明年1億詞元豐富在地語料](https://www.cna.com.tw/news/afe/202612120017.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 美股走揚助台股反彈　法人：前波低點不宜跌破待量能回流
+
+*2026-12-13 09:54｜更新：2026-12-13 11:12｜標籤：黃詣庭、費城半導體指數、人工智慧、黃文清、台積電、台股、輝達、美國聯準會*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/2000x1333_wmky_6676524007935_202611240075000000.jpg?w=1200&ssl=1&quality=75" alt="台股上週下跌10.13%。由於美國費城半導體指數強彈逾4%、台積電ADR上漲2.07%，法人認為，台股短線有機會跌深反彈。（中央社檔案照片）"></div><p align="center"><em>台股上週下跌10.13%。由於美國費城半導體指數強彈逾4%、台積電ADR上漲2.07%，法人認為，台股短線有機會跌深反彈。（中央社檔案照片）</em></p>
+
+（中央社記者 潘智義 台北13日電）在美國聯準會（Fed）升息、人工智慧（AI）業者融資成本升高及美國加強出口管制力道下，台股上週下跌10.13%。由於美國費城半導體指數強彈逾4%、台積電ADR上漲2.07%，法人認為，台股短線有機會跌深反彈，仍待市場信心及量能回流助攻。
+
+美國道瓊工業指數上週五下跌154.71點或0.31%，收在48993.88點；標準普爾500指數上漲19.6點或0.28%，收在7066.17點；以科技股為主的那斯達克指數上漲253.62點或1.09%，收在23587.96點；費城半導體指數上漲372.895點或4.24%，收在9167.840點。
+
+台股上週五收盤為36814.39點，單週下跌4149.07點，跌幅10.13%。台股上市融資餘額為4238.24億元，單日減少95.79億元；上櫃融資餘額約1316億元，單日減少26.2億元，合計上市櫃單日減少121.99億元。
+
+第一金投顧董事長黃詣庭表示，上週台股表現疲弱，呈現明顯量縮拉回格局，量能萎縮快速，已近窒息量，顯示投資人買股意願低迷，市場持續關注AI發展疑慮，以及輝達後續經營策略改變。
+
+他指出，就中長期發展路徑而言，AI產業發展仍將挺進；但在美國政府收緊AI晶片出口管制，以及州政府嚴審新資料中心申請兩大衝擊下，供應鏈不確定性上升，致使AI概念股估值下修回跌。
+
+就台股而言，黃詣庭指出，明年台灣電子業營運展望仍佳，但產業龍頭股價已明顯挫低，中長期投資價值逐漸浮現。
+
+短線而言，下週三期指結算後，如外資未平倉空單明顯下降，將有助於營造有利於年底作帳行情的環境，前波低點35442點為重要心理支撐價位，不宜跌破；若前低有撐，有利於台股在下週三後展開反彈行情，上方先以站回年線為首要目標。
+
+台新投顧策略長黃文清指出，台股前波低點已至35000多點，上週美國Fed升息，輝達（NVIDIA）執行長黃仁勳赴美國會聽證，台股上週下跌1成，且融資水位已下降；由於上週五美國科技股、台指期夜盤彈升，有利台股下週一反彈。他認為，美國商務部長盧特尼克預計17日出席參議院銀行委員會聽證會，將是市場關注重點。（編輯：張良知）1151213
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![](https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+> 原文出處：[美股走揚助台股反彈　法人：前波低點不宜跌破待量能回流](https://www.cna.com.tw/news/afe/202612130029.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 外籍散戶買台股遇隱形關卡　在台港日韓投資人點3痛點
+
+*2026-12-13 09:27｜更新：2026-12-13 10:35｜標籤：證交所、櫃買中心、券商公會、台股、金管會、元大證券*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/2000x1436_wmky_58802910619340_202509010141000000.jpg?w=1200&ssl=1&quality=75" alt="台灣證券交易所招牌。（中央社檔案照片）"></div><p align="center"><em>台灣證券交易所招牌。（中央社檔案照片）</em></p>
+
+（中央社記者 高華謙 台北13日電）受惠於AI產業蓬勃發展，台股成為這波外國人投資關注市場之一，不過在台日韓港籍投資人反映，投資台股遇3痛點，包括開立證券戶程序繁瑣且須臨櫃辦理，其次為外語資訊不足，也無法使用定期定額服務，外國人投資台股形成一道道隱形關卡。
+
+金管會表示，因涉及居留有效性查驗、護照辨識等多項文件審查流程，券商考量成本效益，目前以臨櫃辦理為主；至於證交所官網已提供英文、日文服務，公開資訊觀測站也有英文資訊。
+
+今年3月移居台灣的韓籍投資人鄭小姐，曾在中國上海生活及工作約10年。她表示，雖然中文溝通無礙，但開戶時須在多份文件上手寫地址及個人資料，寫錯字就得整份重寫，光是填寫文件及券商確認程序就耗時約1小時，從臨櫃申辦到完成開戶約需1週。
+
+她直言，若沒有中文基礎或台灣丈夫協助，外國人即使對台股感興趣，實際投資仍可能面臨困難，希望能擴大提供外國人線上預填文件、電子簽名及多語言開戶說明資料等服務，同時期盼券商APP能支援多種語言，並增加外語版企業營運及市場分析資訊。
+
+香港民眾李先生也指出，他在香港只要有銀行帳戶，就能透過網路開立證券帳戶，但在台灣必須臨櫃申辦，填寫在港工作、所得及報稅等資料，還要辦理外資登記，申辦過程約耗時2至3小時。
+
+金管會表示，外國人開戶因涉及居留有效性查驗、護照等第二證件辨識、法令遵循文件簽署及多語化契約文件建置等，券商仍須評估系統建置、流程設計及成本效益，目前多數券商仍以臨櫃辦理為主。
+
+至於在多語言支援介面，金管會表示，目前國內部分券商官網有英文版本，但需要外語服務的客戶仍屬少數，因此券商APP仍以中文介面為主，不過證交所官網提供英文、日文服務，公開資訊觀測站也有英文資訊。另外也會督導證交所及櫃買中心針對台股儀表板，研議擴大外語資訊及多語言介面服務，並適時檢討調整。
+
+投資台股10年的日本民眾Ken表示，他曾想透過定期定額投資台股卻沒辦法，只能每天看盤、挑選合適時機進場，對於外籍投資人來說，不太便利。
+
+金管會指出，現行法規並未限制外國投資人定期定額投資台股，但考量申辦需求相對有限，券商基於作業成本及效益考量，目前仍以本國投資人為主要服務對象，尊重券商經營判斷及市場機制。
+
+券商公會則說，券商主要考量成本包括系統開發、APP雙語介面、跨境稅務及洗錢防制等。
+
+鄭小姐表示，韓國近期積極推動外國投資人綜合帳戶制度，讓外國投資人不必另外開立韓國證券帳戶，即可透過海外當地券商交易韓股，希望台灣也能擴大與海外券商及金融平台合作。
+
+金管會指出，境外外國人已可透過複委託方式投資台股，外國券商可在台辦理外資登記及開戶，接受各國客戶透過複委託投資台股，客戶無須個別在台辦理外資登記及開立證券帳戶，金管會也未限制外國券商的資格及合作對象。
+
+元大證券也說，目前已在韓國、香港及泰國開放當地散戶透過元大投資台股。以韓國為例，韓國元大證券、三星證券及未來資產證券共3家券商皆透過以券商名義的綜合帳戶（Omnibus Account）處理台股交易；韓國元大證券今年台股月均交易金額為248億韓元（約新台幣6.2億元），月均交易客戶數為1688人。
+
+金管會說，未來將持續與外資、保管銀行等市場參與者溝通交流，積極研議相關措施，提升投資便利性、並兼顧市場穩定及投資人保護。（編輯：潘羿菁）1151213
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![](https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+> 原文出處：[外籍散戶買台股遇隱形關卡　在台港日韓投資人點3痛點](https://www.cna.com.tw/news/afe/202612130019.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準

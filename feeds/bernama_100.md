@@ -92,6 +92,10 @@
 
 “我赞赏阿邦佐哈里的领导，他为砂拉越发展带来各种新理念与新举措，同时维护砂拉越州政府与联邦政府之间良好的关系与合作。”
 
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc80d46cd2f58c1e7cb51eabc565c78e46b1e4d0aed37d-medium&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F38cbd4594ae64b35b730607532e7afdf6b1e436e214e8-medium&q=75)
+
 > 原文出處：[法米：砂盟胜选增强联邦政局稳定·安华近期会晤砂总理加强双方合作](https://bernama.com/man/news.php?id=2647487)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -210,7 +214,11 @@ RelatedNews Recommended
 
 军机运毒案复杂且嫌犯众多·内长：援引SOSMA延长扣留期
 
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc80d46cd2f58c1e7cb51eabc565c78e46b1e4d0aed37d-medium&q=75)
+
 警方申请延扣7持枪械菲籍男子 赛夫丁：援引移民法令扩大调查
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F38cbd4594ae64b35b730607532e7afdf6b1e436e214e8-medium&q=75)
 
 联邦沙巴良好关系推动发展·安华：已批准15亿临时拨款
 
@@ -342,7 +350,11 @@ RelatedNews Recommended
 
 军机运毒案复杂且嫌犯众多·内长：援引SOSMA延长扣留期
 
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc80d46cd2f58c1e7cb51eabc565c78e46b1e4d0aed37d-medium&q=75)
+
 警方申请延扣7持枪械菲籍男子 赛夫丁：援引移民法令扩大调查
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F38cbd4594ae64b35b730607532e7afdf6b1e436e214e8-medium&q=75)
 
 联邦沙巴良好关系推动发展·安华：已批准15亿临时拨款
 
@@ -481,6 +493,10 @@ RelatedNews Recommended
 他也指出，大马秉持基于稳定、互信和互相尊重的外交方针，与东西方国家保持建设性关系，有助于加强与美国和中国等经济体的国际经济关系。
 
 此外，安华赞赏拉赫蒙的领导能力和丰富经验，带领塔吉克迈向和平与经济发展，并促进贸易和投资，并向在场的拉赫蒙保证，大马将继续加强与该国的友好关系与合作。
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc80d46cd2f58c1e7cb51eabc565c78e46b1e4d0aed37d-medium&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F38cbd4594ae64b35b730607532e7afdf6b1e436e214e8-medium&q=75)
 
 > 原文出處：[安华：大马支持塔吉克提议·参与工业园及贸易物流枢纽](https://bernama.com/man/news.php?id=2646783)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有｜自動轉載整理，如有出入以原文為準
 
