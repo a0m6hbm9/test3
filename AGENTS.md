@@ -418,3 +418,12 @@ python3 -m unittest discover -s code/tests -v  # 回歸測試（喺 code/tests/�
   MD 頁尾行同步加強；`feed_clean` 頁尾分界標記新舊兩種寫法都認。
 - 片縮圖維持：正文冇圖先用（YouTube iframe→poster→og:video:image→
   JSON-LD thumbnailUrl→og:image），置頂放正文最前，有測試鎖「有圖唔用」。回歸測試 117 個。
+
+## 列表零命中 Jina 後備＋Jina 文章日期回推（2026-12-13 追加七）
+
+- `fetch_list`／`fetch_hybrid` 嘅列表頁直連回 200 但零命中（Cloudflare 挑戰頁，
+  連 anchor 都冇嗰種）嗰陣行 Jina 後備重抽連結——AKP 全站俾挑戰頁實證
+  （本機＋CI 都係，直連唔會 raise exception，舊邏輯永遠唔觸發後備）。
+- `_fetch_article_via_jina` 冇 Published Time 嗰陣用 `extract_published` 喺正文
+  日期線回推發布日期（VOA 經 Jina 文章常態冇日期，之前會出冇 published 嘅文章，
+  俾 validator 成批 revert 連 `_100` 檔一齊刪走）。

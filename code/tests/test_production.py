@@ -1833,6 +1833,84 @@ class XmlImgCaptionTests(unittest.TestCase):
         self.assertNotIn("<em>", item["content_html"])
 
 
+class ListZeroHitJinaTests(unittest.TestCase):
+    def test_fetch_list_zero_hit_retries_via_jina(self):
+        # 直連回 200 挑戰頁（Cloudflare "One moment, please..."）零命中嗰陣，
+        # 要行 Jina 後備，唔好當成功頁面收貨（AKP 實證：直連同本機/curl 都係挑戰頁）
+        try:
+            import _engine
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        import asyncio
+
+        class Resp:
+            def __init__(self, body):
+                self.content = body.encode()
+                self.text = body
+                self.status_code = 200
+                self.extensions = {}
+                self.headers = {}
+
+            def raise_for_status(self):
+                pass
+
+        challenge = ('<html><head><title>One moment, please...</title></head>'
+                     '<body>checking your browser, no anchors at all</body></html>')
+        jina_md = "[第一篇](https://e.com/article/1) [第二篇](https://e.com/article/2)"
+
+        class FakeC:
+            async def get(self, url, headers=None, **kw):
+                if url.startswith("https://r.jina.ai/"):
+                    return Resp(jina_md)
+                return Resp(challenge)
+
+        ctx = _engine.Ctx(slug="demo", source="S", site_name="", source_url="https://e.com",
+                          license="x", max_items=10, max_retries=1, retry_backoff=0.01,
+                          log_fn=lambda i, m: None)
+        items = asyncio.run(_engine.fetch_list(
+            ctx, FakeC(), ["https://e.com/category/1"], r"e\.com/article/\d+", []))
+        self.assertEqual([i["link"] for i in items],
+                         ["https://e.com/article/1", "https://e.com/article/2"])
+
+    def test_jina_article_published_fallback_from_body_dateline(self):
+        # Jina 頭資訊冇 Published Time 嗰陣（VOA 常態）由正文日期線回推發布日期，
+        # 唔好出冇 published 嘅文章俾 validator 成批 revert
+        try:
+            import _engine
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        import asyncio
+
+        class Resp:
+            def __init__(self, text):
+                self.text = text
+                self.content = text.encode()
+                self.status_code = 200
+                self.extensions = {}
+                self.headers = {}
+
+            def raise_for_status(self):
+                pass
+
+        jina_text = ("Title: 測試標題\n\nURL Source: https://e.com/a/1\n\n"
+                     "Markdown Content:\n"
+                     "2026年12月11日 華盛頓電訊，今日發生重要事件，詳情稍後公布，內容夠長用來測試日期回推功能。\n\n"
+                     "第二段正文內容，繼續寫多啲字湊長度，確保文章夠實質可以通過檢查。\n")
+
+        class FakeC:
+            async def get(self, url, headers=None, **kw):
+                return Resp(jina_text)
+
+        ctx = _engine.Ctx(slug="demo", source="S", site_name="", source_url="https://e.com",
+                          license="x", max_retries=1, retry_backoff=0.01,
+                          log_fn=lambda i, m: None)
+        item = asyncio.run(_engine._fetch_article_via_jina(ctx, FakeC(), "https://e.com/a/1"))
+        self.assertIsNotNone(item)
+        self.assertIsNotNone(item["published"])
+        self.assertEqual((item["published"].year, item["published"].month, item["published"].day),
+                         (2026, 12, 11))
+
+
 class MaxItems50Tests(unittest.TestCase):
     def test_all_configs_default_100(self):
         # 雙版本：生成上限 100（主版寫頭 50 篇 + _100 版寫全 100 篇，見 DualVersionTests）

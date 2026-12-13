@@ -657,6 +657,9 @@ async def _fetch_article_via_jina(ctx, client, url):
         body = summary_html + ("\n" + body if body else "")
     if not body:
         return None
+    if published is None:
+        # Jina 頭資訊冇 Published Time（VOA 常態）嗰陣由正文日期線回推（extract_published 嘅日期線邏輯）
+        published = extract_published(ctx, BeautifulSoup(body, "lxml"), url)
     ctx.log("🔁", f"文章頁經 Jina 後備取得：{url}")
     return make_item(ctx, title, url, published, "", body, "", source_updated)
 
@@ -1733,7 +1736,16 @@ async def fetch_hybrid(ctx, client, list_urls, link_pattern, exclude_keywords):
             ctx.log("⚠️", f"列表頁抓取失敗 {page_url}（{type(exc).__name__}: {exc}）")
             continue
         links = _collect_list_links(BeautifulSoup(resp.content, "lxml"), page_url, link_pattern, exclude_keywords)
-        fresh = [link for link in links if link not in seen]
+        if not links and os.environ.get("JINA_FALLBACK", "1") != "0":
+            _jh = await _jina_links(ctx, client, page_url)
+            if _jh:
+                ctx.log("🔁", f"列表頁直連零命中，經 Jina 後備取得連結：{page_url}")
+                links = _filter_hrefs(_jh, page_url, link_pattern, exclude_keywords, seen)
+                fresh = list(links)  # _filter_hrefs 已記入 seen，下面 loop 再加都係重複加（無害），重點係 append 文章
+            else:
+                fresh = []
+        else:
+            fresh = [link for link in links if link not in seen]
         for link in fresh:
             seen.add(link)
             items.append(make_item(ctx, "", link, None))
@@ -1821,17 +1833,35 @@ async def _jina_links(ctx, client, page_url):
     return hrefs
 
 
+def _filter_hrefs(hrefs, page_url, link_pattern, exclude_keywords, seen):
+    out = []
+    for raw_href in hrefs:
+        href = absolutize_url(raw_href, page_url).split("#")[0]
+        if not href.startswith("http"):
+            continue
+        if not re.search(link_pattern, href):
+            continue
+        if any(keyword in href for keyword in exclude_keywords):
+            continue
+        if href not in seen:
+            seen.add(href)
+            out.append(href)
+    return out
+
+
 async def fetch_list(ctx, client, list_urls, link_pattern, exclude_keywords):
     items = []
     seen = set()
     for page_url in list_urls:
         hrefs = None
+        _via_jina = False
         host = urlsplit(page_url).netloc
         if ctx.direct_fail_counts.get(host, 0) >= 1 and os.environ.get("JINA_FALLBACK", "1") != "0":
             # 同一主機直連已經失敗過：唔好每條列表 URL 都等晒逾時重試，先行 Jina（RRI 實例：
             # 6 條列表 URL 逐個逾時食晒成個 600 秒 budget，文章處理都未開始就被殺）
             hrefs = await _jina_links(ctx, client, page_url)
             if hrefs:
+                _via_jina = True
                 ctx.log("🔁", f"列表頁經 Jina 後備取得連結：{page_url}")
         if not hrefs:
             try:
@@ -1844,21 +1874,16 @@ async def fetch_list(ctx, client, list_urls, link_pattern, exclude_keywords):
                 ctx.direct_fail_counts[host] = ctx.direct_fail_counts.get(host, 0) + 1
                 hrefs = await _jina_links(ctx, client, page_url)
                 if hrefs:
+                    _via_jina = True
                     ctx.log("🔁", f"列表頁經 Jina 後備取得連結：{page_url}")
-        if not hrefs:
-            continue
-        links = []
-        for raw_href in hrefs:
-            href = absolutize_url(raw_href, page_url).split("#")[0]
-            if not href.startswith("http"):
-                continue
-            if not re.search(link_pattern, href):
-                continue
-            if any(keyword in href for keyword in exclude_keywords):
-                continue
-            if href not in seen:
-                seen.add(href)
-                links.append(href)
+        links = _filter_hrefs(hrefs or [], page_url, link_pattern, exclude_keywords, seen)
+        if not links and not _via_jina and os.environ.get("JINA_FALLBACK", "1") != "0":
+            # 直連回 200 但零命中（Cloudflare 挑戰頁實例：AKP 全站俾挑戰頁，連 anchor 都冇）：
+            # 唔好當成功，行 Jina 後備重抽
+            _jh = await _jina_links(ctx, client, page_url)
+            if _jh:
+                ctx.log("🔁", f"列表頁直連零命中，經 Jina 後備取得連結：{page_url}")
+                links = _filter_hrefs(_jh, page_url, link_pattern, exclude_keywords, seen)
         items.extend(make_item(ctx, "", link, None) for link in links)
         ctx.log("📄", f"{page_url} → {len(links)} 條連結（累計 {len(seen)}）")
     return items[:ctx.max_items]
