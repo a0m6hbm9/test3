@@ -34,7 +34,7 @@
 
 當局尚未對長期重建計畫的具體進度發布 更進一步的消息 。 大部分的外援目前仍然用於滿足醫療援助、食物和臨時住所（如帳篷）等緊急需求 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FWhat-are-the-houses.webp&q=75" alt="空無一人的房子還能叫做家嗎？圖中為記者 Susmita Aryal。怒瓦闊特縣比德爾市／攝於2026 年 10 月 7 日（照片由 Maya Devi Aryal 提供）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FWhat-are-the-houses.webp&q=75" alt="空無一人的房子還能叫做家嗎？圖中為記者 Susmita Aryal。怒瓦闊特縣比德爾市／攝於2026 年 10 月 7 日（照片由 Maya Devi Aryal 提供）"></div>
 
 <p align="center"><em>空無一人的房子還能叫做家嗎？圖中為記者 Susmita Aryal。怒瓦闊特縣比德爾市／攝於2026 年 10 月 7 日（照片由 Maya Devi Aryal 提供）</em></p>
 
@@ -1472,7 +1472,7 @@ Todo ano o governo do Rio Grande do Sul fica extremamente espantado que as chuva
 
 州長 愛德華多．萊特，在面對批評時僅表示 「現在不是究責的時機」。各界質疑，南大河州是否做足了面對暴雨和洪災的相關準備，以及是否能在後續協助受災民眾。在萊特的兩屆任期當中，他 改變 了對於環境法案的看法， 鬆綁 了在環境保護地區建置水壩的法規，更將2024年的 民防預算刪減 到比前一年更低。
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F05%2F20240505121422_IMG_8971.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F05%2F20240505121422_IMG_8971.jpg&q=75)
 
 獲救的南大河州阿列格雷港市民眾。 照片 來源：Giulian Serafim/PMPA。 自由使用 。
 
@@ -2934,7 +2934,7 @@ Why do we have to see this poster [Editor's note: the poster reads “we want br
 
 「公民科學」的概念，就是鼓勵未經訓練的社會大眾〔一起投入科學活動〕，來協助專業團隊達成他們的研究目標；這些民眾可以參與的任務也是相當多元，比方說：在美國航太總署的「 特徵獵人 」計畫中，他們就在資料分析方面幫了大忙；在「 看見鬣蜥 」的計畫裡，他們也在瀕危物種的數量統計中起到了作用；有時候，他們也會協助收集樣本 ── 收集塑膠碎片的活動，便是這樣的例子。我總認為，如果可以從宏觀的角度去看事情、再搭配生活中的在地實踐，那麼便可以期待最好的結果 ── 因為你在拯救地球的同時，也可以造福鄉里。我在我任職的科學中心負責推動這項有關塑膠碎片的公民科學計畫時，也是這樣想的。
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F07%2FFot.-Michal-Karmelita-4-800x600.jpg&q=75)
+![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2022/07/Fot.-Michal-Karmelita-4.jpg?w=1200&ssl=1&quality=75)
 
 公民科學的參與者是尋找塑膠碎片的重要助力（攝影：Michał Karmelita／經許可使用）
 

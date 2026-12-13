@@ -78,7 +78,7 @@ The Independent also reported firework-related incidents in other Indian states,
 
 Viral posts suggested the winner condescendingly discussed Japan’s reliance on foreign workers, but his speech was a reflection on his regret over a past video and not about labor needs.
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2F20261116_JapanSpeech_1_new.png&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2F20261116_JapanSpeech_1_new.png&q=75)
 
 Since mid-November, a short clip taken from an award-winning speech at a Japanese-language speech contest for non-native speakers has circulated on social media.
 

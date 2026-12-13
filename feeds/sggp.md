@@ -126,6 +126,22 @@
 
 
 ---
+### 缤纷绚丽花车巡游大勒春香湖周边
+
+*2026-12-13 11:51*
+
+12月13日上午，1000人及5辆装饰得五彩缤纷的花车在林同省大勒春香湖周边巡游。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fusd-15032025-01-7512-4956.jpg&q=75" alt="示意图。图：越通社"></div>
+
+<p align="center"><em>示意图。图：越通社</em></p>
+
+12月11日美元汇率：Vietcombank银行、BIDV银行同步上调牌价
+
+> 原文出處：[缤纷绚丽花车巡游大勒春香湖周边](https://cn.sggp.org.vn/%E7%BC%A4%E7%BA%B7%E7%BB%9A%E4%B8%BD%E8%8A%B1%E8%BD%A6%E5%B7%A1%E6%B8%B8%E5%A4%A7%E5%8B%92%E6%98%A5%E9%A6%99%E6%B9%96%E5%91%A8%E8%BE%B9-post147637.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ### 菲律宾发生运钞车劫案
 
 *2026-12-13 11:39*
@@ -235,22 +251,6 @@
 2026年越南国际防务展多国的先进武器装备集中亮相，令观众大饱眼福
 
 > 原文出處：[越南与新西兰促进城市治理与发展合作](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E4%B8%8E%E6%96%B0%E8%A5%BF%E5%85%B0%E4%BF%83%E8%BF%9B%E5%9F%8E%E5%B8%82%E6%B2%BB%E7%90%86%E4%B8%8E%E5%8F%91%E5%B1%95%E5%90%88%E4%BD%9C-post147623.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-### G20为越美合作开辟新空间
-
-*2026-12-13 06:01*
-
-据越通社报道，应美国总统唐纳德·特朗普邀请，越南党中央总书记、国家主席苏林将于12月12日至15日率领越南高级代表团出席2026年二十国集团（G20）领导人峰会，并在美国开展双边活动。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fanh-dsc-9562-7432-9336-155-5143.jpg&q=75" alt="美国“斯特赖克”M1256A1装甲车在室外展区公开展示。"></div>
-
-<p align="center"><em>美国“斯特赖克”M1256A1装甲车在室外展区公开展示。</em></p>
-
-2026年越南国际防务展多国的先进武器装备集中亮相，令观众大饱眼福
-
-> 原文出處：[G20为越美合作开辟新空间](https://cn.sggp.org.vn/g20%E4%B8%BA%E8%B6%8A%E7%BE%8E%E5%90%88%E4%BD%9C%E5%BC%80%E8%BE%9F%E6%96%B0%E7%A9%BA%E9%97%B4-post147605.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -366,6 +366,22 @@
 
 
 ---
+### G20为越美合作开辟新空间
+
+*2026-12-13 06:01*
+
+据越通社报道，应美国总统唐纳德·特朗普邀请，越南党中央总书记、国家主席苏林将于12月12日至15日率领越南高级代表团出席2026年二十国集团（G20）领导人峰会，并在美国开展双边活动。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fanh-dsc-9562-7432-9336-155-5143.jpg&q=75" alt="美国“斯特赖克”M1256A1装甲车在室外展区公开展示。"></div>
+
+<p align="center"><em>美国“斯特赖克”M1256A1装甲车在室外展区公开展示。</em></p>
+
+2026年越南国际防务展多国的先进武器装备集中亮相，令观众大饱眼福
+
+> 原文出處：[G20为越美合作开辟新空间](https://cn.sggp.org.vn/g20%E4%B8%BA%E8%B6%8A%E7%BE%8E%E5%90%88%E4%BD%9C%E5%BC%80%E8%BE%9F%E6%96%B0%E7%A9%BA%E9%97%B4-post147605.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ### 越南2026年国际防务展赢得国际合作伙伴好评
 
 *2026-12-12 20:30*
@@ -462,22 +478,6 @@
 
 
 ---
-### 塞尔维亚一军工厂爆炸致人员死亡 约700人受伤
-
-*2026-12-12 17:43*
-
-据新华社报道，塞尔维亚内务部应急管理部门负责人12月12日说，当天凌晨，首都贝尔格莱德郊区一家军工厂发生剧烈爆炸，已造成人员死亡，另有约700人受伤。目前具体死亡人数尚未公布。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg&q=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div>
-
-<p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
-
-越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
-
-> 原文出處：[塞尔维亚一军工厂爆炸致人员死亡 约700人受伤](https://cn.sggp.org.vn/%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E4%B8%80%E5%86%9B%E5%B7%A5%E5%8E%82%E7%88%86%E7%82%B8%E8%87%B4%E4%BA%BA%E5%91%98%E6%AD%BB%E4%BA%A1-%E7%BA%A6700%E4%BA%BA%E5%8F%97%E4%BC%A4-post147621.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
 ### 非法携带逾3.5公斤金片经机场口岸入境遭起诉
 
 *2026-12-11 15:59*
@@ -526,22 +526,6 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 
 ---
-### 2026年“河粉日”正式开幕
-
-*2026-12-12 10:12*
-
-12月12日上午，2026年“河粉日”在胡志明市黎文八公园正式拉开帷幕。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fusd-15032025-01-7512-4956.jpg&q=75" alt="示意图。图：越通社"></div>
-
-<p align="center"><em>示意图。图：越通社</em></p>
-
-12月11日美元汇率：Vietcombank银行、BIDV银行同步上调牌价
-
-> 原文出處：[2026年“河粉日”正式开幕](https://cn.sggp.org.vn/2026%E5%B9%B4%E6%B2%B3%E7%B2%89%E6%97%A5%E6%AD%A3%E5%BC%8F%E5%BC%80%E5%B9%95-post147599.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
 ### 节庆美馔 —— 在 Noi 特选菜单跨年盛宴尽享节庆风味
 
 *2026-12-03 10:01*
@@ -587,6 +571,22 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 西贡银庭承袭三十余载粤菜精髓 — “品鉴鲜萃顶级火锅” 焕新启幕
 
 > 原文出處：[TWOSIX COFFEE 推出纸袋咖啡 便捷冲泡新选择](https://cn.sggp.org.vn/twosix-coffee-%E6%8E%A8%E5%87%BA%E7%BA%B8%E8%A2%8B%E5%92%96%E5%95%A1-%E4%BE%BF%E6%8D%B7%E5%86%B2%E6%B3%A1%E6%96%B0%E9%80%89%E6%8B%A9-post146939.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+### 塞尔维亚一军工厂爆炸致人员死亡 约700人受伤
+
+*2026-12-12 17:43*
+
+据新华社报道，塞尔维亚内务部应急管理部门负责人12月12日说，当天凌晨，首都贝尔格莱德郊区一家军工厂发生剧烈爆炸，已造成人员死亡，另有约700人受伤。目前具体死亡人数尚未公布。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg&q=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div>
+
+<p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
+
+越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
+
+> 原文出處：[塞尔维亚一军工厂爆炸致人员死亡 约700人受伤](https://cn.sggp.org.vn/%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E4%B8%80%E5%86%9B%E5%B7%A5%E5%8E%82%E7%88%86%E7%82%B8%E8%87%B4%E4%BA%BA%E5%91%98%E6%AD%BB%E4%BA%A1-%E7%BA%A6700%E4%BA%BA%E5%8F%97%E4%BC%A4-post147621.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---

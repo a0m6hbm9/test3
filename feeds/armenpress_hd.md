@@ -940,33 +940,33 @@ TRIPP是一个过境和基础设施项目，旨在通过亚美尼亚领土确保
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2FvDUTEzIrGU2FTiIy0c9ZQVPEOe2Bv3EiMeFk7CHq.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/24/bmJHi7gkeckbd5G738Av73caIskPqw1eWsYPXNtZ.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2FbmJHi7gkeckbd5G738Av73caIskPqw1eWsYPXNtZ.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/24/i1VquSHquea39ssLk9krlon8Barqqt9lvLQcozcG.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2Fi1VquSHquea39ssLk9krlon8Barqqt9lvLQcozcG.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/24/nblwmh5xOzvA3EE9C3l2wp64LIvoGmpZGTX5RjbS.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2Fnblwmh5xOzvA3EE9C3l2wp64LIvoGmpZGTX5RjbS.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/24/8xmErnDzMtZGhI7y17QkZDMVxxtkLQKle35j2cG8.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2F8xmErnDzMtZGhI7y17QkZDMVxxtkLQKle35j2cG8.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/24/CeOhbrVrqwFPAJdfdSTizQFXANO6VvONKUaVSBDj.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2FCeOhbrVrqwFPAJdfdSTizQFXANO6VvONKUaVSBDj.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/27/f4ohWRhFdXu0HEZd5LSA2zaZT22YHFRv5SHS5tsB.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F27%2Ff4ohWRhFdXu0HEZd5LSA2zaZT22YHFRv5SHS5tsB.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/27/9dsyCk7pbGTCPO770ZglGxvIkWo5peQ20P1BqlWr.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F27%2F9dsyCk7pbGTCPO770ZglGxvIkWo5peQ20P1BqlWr.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/27/KOAX35dbSJYSjo0IzsCvnabIJxgwB8BQBOja5Lba.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F27%2FKOAX35dbSJYSjo0IzsCvnabIJxgwB8BQBOja5Lba.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/27/EpO8bDpWUgaMGIrPIp8CNa5i552SPQnfzSpBFs1t.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F27%2FEpO8bDpWUgaMGIrPIp8CNa5i552SPQnfzSpBFs1t.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/27/QNiWqbxLPiqKeRrEFjxHTHSGFPTxOu9UjPo18d5a.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F27%2FQNiWqbxLPiqKeRrEFjxHTHSGFPTxOu9UjPo18d5a.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/27/6w5n9JpHK4zYFRghv9Om3XpX0VwSS0l33SSkpE4A.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F27%2F6w5n9JpHK4zYFRghv9Om3XpX0VwSS0l33SSkpE4A.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/27/hrXcgdyP6kdF5lX8JiH9UXRSdVmzOjsE5zpHh1PA.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F27%2FhrXcgdyP6kdF5lX8JiH9UXRSdVmzOjsE5zpHh1PA.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/27/WmMi2RDd1bgDs4uFla2USUb1ReETaypCcZmlJH7n.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F27%2FWmMi2RDd1bgDs4uFla2USUb1ReETaypCcZmlJH7n.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/27/zSnWDJu6mrMpBFqazqxBHnis1p0Kpiu3qvxVSG4F.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F27%2FzSnWDJu6mrMpBFqazqxBHnis1p0Kpiu3qvxVSG4F.webp&q=75)
 
 亚美尼亚总理尼科尔.帕什尼扬与罗马尼亚总统尼库绍尔.丹的一对一会晤
 
@@ -1002,91 +1002,91 @@ TRIPP是一个过境和基础设施项目，旨在通过亚美尼亚领土确保
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2F7hvLI5t3oRcR3EsDyfNo2DqJGyTrtwezbEBC7W7M.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/10/29/GQwGljR52qfFmv3ITttFdSB6xOYDJ3rcpE6LuLBL.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FGQwGljR52qfFmv3ITttFdSB6xOYDJ3rcpE6LuLBL.webp&q=75)
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2F8QxL0IIi82oiZX1GEm4cWnmhGK5bhVXHUOBPycL7.webp&q=75)
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FbCxZ5q4co90ijxBnwSaOV3XLpyxRauu1ZKhMfQGY.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/10/29/lgOPuKGsLQU2yaPjQAY2wwcneo9DfgZyw2ybA1QY.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FlgOPuKGsLQU2yaPjQAY2wwcneo9DfgZyw2ybA1QY.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/10/29/TfFyWmen9gYqJ3P4N1zPXn7SNVwlK0fBt0Ldk7NK.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FTfFyWmen9gYqJ3P4N1zPXn7SNVwlK0fBt0Ldk7NK.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/10/29/jZfqaD3vgzFMm37BqHLjdqgUzieMWgdd3zGRm7In.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FjZfqaD3vgzFMm37BqHLjdqgUzieMWgdd3zGRm7In.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/10/29/MGGk3q8sese2E4gHR7OKsbsIo19zZHDQvoIxGkjp.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FMGGk3q8sese2E4gHR7OKsbsIo19zZHDQvoIxGkjp.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/10/29/pyJrXcVg6ufpyIbIW676Hdv209v0IojPw3j5Pmx8.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FpyJrXcVg6ufpyIbIW676Hdv209v0IojPw3j5Pmx8.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/10/29/dCX7jZTrYD6DgmbglWHt6ZnWTed25qgMqWpETxuI.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FdCX7jZTrYD6DgmbglWHt6ZnWTed25qgMqWpETxuI.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/10/29/tgnmjrGqvQxcdgPol523IZzTETDy34vNSf3COzFM.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FtgnmjrGqvQxcdgPol523IZzTETDy34vNSf3COzFM.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/10/29/oVc40phxNVCAMgbFz2f8axC76tT3gp60HAyT3fWt.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FoVc40phxNVCAMgbFz2f8axC76tT3gp60HAyT3fWt.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/10/29/VPbtIUhDp0UjWszC7UancW9kPqyhY89sKVdQIfXH.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FVPbtIUhDp0UjWszC7UancW9kPqyhY89sKVdQIfXH.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/10/29/HH99l8CacafJTIWZL8AIDTK7HZZG3wzZh9pyUVEw.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FHH99l8CacafJTIWZL8AIDTK7HZZG3wzZh9pyUVEw.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/10/29/yrDtN6Ymzs78UcQ5ljEt9BdEdFIS9tkmpg7Cmbm6.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FyrDtN6Ymzs78UcQ5ljEt9BdEdFIS9tkmpg7Cmbm6.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/10/29/XLef5rAwRZAkwXaZFM3ckQTH8rZkKDhPwp6jGHFs.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FXLef5rAwRZAkwXaZFM3ckQTH8rZkKDhPwp6jGHFs.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/10/29/bCGpyvB6DoDDceJ3zMPBr8yLZOqfFh5pijyvZUnY.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FbCGpyvB6DoDDceJ3zMPBr8yLZOqfFh5pijyvZUnY.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/10/29/AMAGVaJCAiW4H7qr50OzbUqkcUUdEYa3c0itZrXL.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FAMAGVaJCAiW4H7qr50OzbUqkcUUdEYa3c0itZrXL.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/10/29/kfNY8fUocCFZ35LrBlvRyemIrtoLRa6Hz9lxrs59.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FkfNY8fUocCFZ35LrBlvRyemIrtoLRa6Hz9lxrs59.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/10/29/Wg5OeRHiyhqnnx22ZnR1OctzeySg5isYLTdrG0Jw.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FWg5OeRHiyhqnnx22ZnR1OctzeySg5isYLTdrG0Jw.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/10/29/HMze29SNwCQDU6pDz2kvGrmOMNrE3JEJ0b9AW5Xg.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FHMze29SNwCQDU6pDz2kvGrmOMNrE3JEJ0b9AW5Xg.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/10/29/8BVIA6PxxC5kpxYtYRsHcOj14FcDeGt9tIzOdS4l.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2F8BVIA6PxxC5kpxYtYRsHcOj14FcDeGt9tIzOdS4l.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/10/29/VgxBx2mqVM4OV4AXg0SL7CHclXyO7Ci9V3h5RGdy.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FVgxBx2mqVM4OV4AXg0SL7CHclXyO7Ci9V3h5RGdy.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/10/29/2nLcCgGQbvhwwsfWqalwUmUUC6vF9LqzkB3Kgeb6.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2F2nLcCgGQbvhwwsfWqalwUmUUC6vF9LqzkB3Kgeb6.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/10/29/zANex03aRNCQjhCUONYu8QPMtZwj7aB3sKpaXPT4.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FzANex03aRNCQjhCUONYu8QPMtZwj7aB3sKpaXPT4.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/10/29/M0S3W9ZfUeNgJrOw0iEfXwpspT9OAM2fhw3zFb1i.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FM0S3W9ZfUeNgJrOw0iEfXwpspT9OAM2fhw3zFb1i.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/10/29/jB51RCdfZFHCLxtg0Vpb6h4iDegAHkH1w37koJXX.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FjB51RCdfZFHCLxtg0Vpb6h4iDegAHkH1w37koJXX.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/10/29/iHQ7aoMck4MG2FnFKCj0U4n8QrIbIsymFZ3tx7va.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FiHQ7aoMck4MG2FnFKCj0U4n8QrIbIsymFZ3tx7va.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/10/29/I8kFowfZdydXeCldRvpg8QaHJoLyAixHkHg4W0pG.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FI8kFowfZdydXeCldRvpg8QaHJoLyAixHkHg4W0pG.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/10/29/4dcgA4xXw4PBc8stUSddF5lvRMdDmY52DRJXQGS6.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2F4dcgA4xXw4PBc8stUSddF5lvRMdDmY52DRJXQGS6.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/10/29/71uPpR7oIJQtoTmjcquYLohvd3hpwcIzIxb2FQrA.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2F71uPpR7oIJQtoTmjcquYLohvd3hpwcIzIxb2FQrA.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/10/29/s1qpETndel5dmVKTz1WGGbSyIw7HqpKeV0Zb0pE0.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2Fs1qpETndel5dmVKTz1WGGbSyIw7HqpKeV0Zb0pE0.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/10/29/VZmQIywKwcMAJtqSwSV6i8svAM5Bm9343rAa8Nou.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FVZmQIywKwcMAJtqSwSV6i8svAM5Bm9343rAa8Nou.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/10/29/Rg13SFm75ArwAtNfoMmWoBBoGIjs6K06doeisfhZ.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FRg13SFm75ArwAtNfoMmWoBBoGIjs6K06doeisfhZ.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/10/29/mjS6jJi4RJUVCwca4E9dx0PVDA0fnVw8mbzs8bqk.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FmjS6jJi4RJUVCwca4E9dx0PVDA0fnVw8mbzs8bqk.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/10/29/dbkmYUhwtmWDofa3eTMkVMGyrRVSYfBlzqbMOXFS.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FdbkmYUhwtmWDofa3eTMkVMGyrRVSYfBlzqbMOXFS.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/10/29/1XXyoH9SS9ERpkCCD3DbVMAwcRZtWRpqGIkJDrLn.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2F1XXyoH9SS9ERpkCCD3DbVMAwcRZtWRpqGIkJDrLn.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/10/29/JmSBM0bXbksXRQMTCwUIHeKKg7mr1nY9isSSIBey.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FJmSBM0bXbksXRQMTCwUIHeKKg7mr1nY9isSSIBey.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/10/29/i0UuOW2RZiv8OphUjUWOKZDcAKepyKjRZ9vpg61X.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2Fi0UuOW2RZiv8OphUjUWOKZDcAKepyKjRZ9vpg61X.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/10/29/Amdhza3DA8LeTXh9g1mSlRAIEsFkrB97H0Ay5bkI.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FAmdhza3DA8LeTXh9g1mSlRAIEsFkrB97H0Ay5bkI.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/10/29/4200zZxkwidhsvaq3mGlQqVbfb1ALVH2Y3jd1we1.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2F4200zZxkwidhsvaq3mGlQqVbfb1ALVH2Y3jd1we1.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/10/29/iy2rN67Ju2uMuTffu6u6CIuSnooCZeKGT1NcllPv.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2Fiy2rN67Ju2uMuTffu6u6CIuSnooCZeKGT1NcllPv.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/10/29/OpRbNivr2QZsuTdQYvloPjenpgxLOZqVK6RE7h9U.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FOpRbNivr2QZsuTdQYvloPjenpgxLOZqVK6RE7h9U.webp&q=75)
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/10/29/DfqlA51hfYbXRg4xB5oKekum46i8Vj7z6aOdoSRW.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FDfqlA51hfYbXRg4xB5oKekum46i8Vj7z6aOdoSRW.webp&q=75)
 
 2026年塔拉勒王子人类发展国际奖颁奖典礼
 
@@ -1152,7 +1152,7 @@ TRIPP是一个过境和基础设施项目，旨在通过亚美尼亚领土确保
 
 团队成员包括15至16岁的西尔维·哈恰特良、埃伦·哈恰特良和大卫·彼得罗相。他们的教练是阿绍特·齐尔菲米扬。
 
-![](https://i3.wp.com/armenpress.am/storage/images/articles/2026/10/22/TxJ7mfcukLE2s9zvZ5qkAEeBsDq1TdG9d3fkdl6A.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F22%2FTxJ7mfcukLE2s9zvZ5qkAEeBsDq1TdG9d3fkdl6A.webp&q=75)
 
 久姆里发展实验室成立于2021年。它促进儿童技术知识、工程技能和创新思维的发展。
 
