@@ -576,7 +576,7 @@
 
 12月9日下午，胡志明市数字化转型中心与越南胡志明市国际金融中心（VIFC-HCMC）联合举行数字产品和数字服务促消费优惠套餐发布仪式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FdnYyIDUB4W3btKcHR7LjzaEDl7Pox3xbIitD-jRrr5lGomB-TYSVoeyjvSdKTv7xQeJ2AXtlXJmG29AFarFa8A%2Fvnanet-ha-noi2.jpg.avif&q=75" alt="河内市启动科学技术与创新发展基金。图自越通社"></div><p align="center"><em>河内市启动科学技术与创新发展基金。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/dnYyIDUB4W3btKcHR7LjzaEDl7Pox3xbIitD-jRrr5lGomB-TYSVoeyjvSdKTv7xQeJ2AXtlXJmG29AFarFa8A/vnanet-ha-noi2.jpg.avif?w=800&ssl=1&quality=75" alt="河内市启动科学技术与创新发展基金。图自越通社"></div><p align="center"><em>河内市启动科学技术与创新发展基金。图自越通社</em></p>
 
 河内市启动科学技术与创新发展基金 推出两个新数字平台
 
@@ -696,7 +696,7 @@
 
 贯彻落实越南共产党第十四次全国代表大会文件精神以及中央政治局2026年1月7日颁布的关于发展越南文化的第80-NQ/TW号决议，广宁将文化产业确定为重要增长动力，着力从单纯开发资源转向建设创意生态体系。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FC7MMHZ450-pVN3JsF5JXil8Yt3if3Wcv5MQqenCko3H60tts6sPJ70KG8fK3sGi_e2LsYA1V4XL05av0q9lcI1Ovwim4sjQf-yBlITSFd-CwnxwMiW9t5uxFzuOkpodioXBcGclguDNzam-04wfvJw%2Fvnanet_potal-thanh-pho-ho-chi-minh-ruc-ro-dem-quoc-khanh-8998931.jpg.avif&q=75" alt="在胡志明市参观旅游的国际游客。图自越通社"></div><p align="center"><em>在胡志明市参观旅游的国际游客。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/C7MMHZ450-pVN3JsF5JXil8Yt3if3Wcv5MQqenCko3H60tts6sPJ70KG8fK3sGi_e2LsYA1V4XL05av0q9lcI1Ovwim4sjQf-yBlITSFd-CwnxwMiW9t5uxFzuOkpodioXBcGclguDNzam-04wfvJw/vnanet_potal-thanh-pho-ho-chi-minh-ruc-ro-dem-quoc-khanh-8998931.jpg.avif?w=800&ssl=1&quality=75" alt="在胡志明市参观旅游的国际游客。图自越通社"></div><p align="center"><em>在胡志明市参观旅游的国际游客。图自越通社</em></p>
 
 胡志明市：串联客流 打造多元节庆体验空间
 
@@ -732,7 +732,7 @@
 
 凭借独特的洞穴资源、自然景观和当地文化特色，广治省山区金富乡正积极应用数字技术推广旅游目的地、吸引游客并吸引投资。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FC7MMHZ450-pVN3JsF5JXil8Yt3if3Wcv5MQqenCko3H60tts6sPJ70KG8fK3sGi_e2LsYA1V4XL05av0q9lcI1Ovwim4sjQf-yBlITSFd-CwnxwMiW9t5uxFzuOkpodioXBcGclguDNzam-04wfvJw%2Fvnanet_potal-thanh-pho-ho-chi-minh-ruc-ro-dem-quoc-khanh-8998931.jpg.avif&q=75" alt="在胡志明市参观旅游的国际游客。图自越通社"></div><p align="center"><em>在胡志明市参观旅游的国际游客。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/C7MMHZ450-pVN3JsF5JXil8Yt3if3Wcv5MQqenCko3H60tts6sPJ70KG8fK3sGi_e2LsYA1V4XL05av0q9lcI1Ovwim4sjQf-yBlITSFd-CwnxwMiW9t5uxFzuOkpodioXBcGclguDNzam-04wfvJw/vnanet_potal-thanh-pho-ho-chi-minh-ruc-ro-dem-quoc-khanh-8998931.jpg.avif?w=800&ssl=1&quality=75" alt="在胡志明市参观旅游的国际游客。图自越通社"></div><p align="center"><em>在胡志明市参观旅游的国际游客。图自越通社</em></p>
 
 胡志明市：串联客流 打造多元节庆体验空间
 
@@ -1708,7 +1708,7 @@
 
 越南文化、体育与旅游部设定目标：到2027年，文化产业增加值增速达到12%及以上；旅游业接待国际游客2800万至2900万人次，其中国内游客1.55亿人次；旅游总收入突破1230万亿越盾。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FC7MMHZ450-pVN3JsF5JXil8Yt3if3Wcv5MQqenCko3H60tts6sPJ70KG8fK3sGi_e2LsYA1V4XL05av0q9lcI1Ovwim4sjQf-yBlITSFd-CwnxwMiW9t5uxFzuOkpodioXBcGclguDNzam-04wfvJw%2Fvnanet_potal-thanh-pho-ho-chi-minh-ruc-ro-dem-quoc-khanh-8998931.jpg.avif&q=75" alt="在胡志明市参观旅游的国际游客。图自越通社"></div><p align="center"><em>在胡志明市参观旅游的国际游客。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/C7MMHZ450-pVN3JsF5JXil8Yt3if3Wcv5MQqenCko3H60tts6sPJ70KG8fK3sGi_e2LsYA1V4XL05av0q9lcI1Ovwim4sjQf-yBlITSFd-CwnxwMiW9t5uxFzuOkpodioXBcGclguDNzam-04wfvJw/vnanet_potal-thanh-pho-ho-chi-minh-ruc-ro-dem-quoc-khanh-8998931.jpg.avif?w=800&ssl=1&quality=75" alt="在胡志明市参观旅游的国际游客。图自越通社"></div><p align="center"><em>在胡志明市参观旅游的国际游客。图自越通社</em></p>
 
 胡志明市：串联客流 打造多元节庆体验空间
 

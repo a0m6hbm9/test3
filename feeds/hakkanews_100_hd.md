@@ -298,7 +298,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-1-2.webp&q=75" alt="漲！北北基計程車明年4月起跳價「100元」、夜間加收費「30元」"></div><p align="center"><em>漲！北北基計程車明年4月起跳價「100元」、夜間加收費「30元」</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-1.webp&q=75" alt="今晚變天！兩波鋒面接力報到 週四北台灣明顯轉涼"></div><p align="center"><em>今晚變天！兩波鋒面接力報到 週四北台灣明顯轉涼</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-1.webp?w=1200&ssl=1&quality=75" alt="今晚變天！兩波鋒面接力報到 週四北台灣明顯轉涼"></div><p align="center"><em>今晚變天！兩波鋒面接力報到 週四北台灣明顯轉涼</em></p>
 
 > 原文出處：[【易誤解】網傳9名移工吸毒撥打1955拒離境？吃住全民買單？時序、細節皆與事實不符](https://hakkanews.tw/2026/12/12/317470/)｜授權：版權屬客家公共傳播基金會及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -448,7 +448,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-117923.webp&q=75" alt="台灣11月新生兒7923人 總人口連35個月負成長"></div><p align="center"><em>台灣11月新生兒7923人 總人口連35個月負成長</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-1.webp&q=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-1.webp?w=1200&ssl=1&quality=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-11.webp&q=75" alt="卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯"></div><p align="center"><em>卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯</em></p>
 
@@ -860,7 +860,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-20-1.webp&q=75" alt="金馬創投揭獎！《沖喜》抱回客傳匯流獎 用同志婚姻碰撞古禮"></div><p align="center"><em>金馬創投揭獎！《沖喜》抱回客傳匯流獎 用同志婚姻碰撞古禮</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-16-0.webp&q=75" alt="客家勇奪亞洲電視獎！《那張照片裡的我們》刻劃台灣民主 客台《小包袱》獲殊榮"></div><p align="center"><em>客家勇奪亞洲電視獎！《那張照片裡的我們》刻劃台灣民主 客台《小包袱》獲殊榮</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-16-0.webp?w=1200&ssl=1&quality=75" alt="客家勇奪亞洲電視獎！《那張照片裡的我們》刻劃台灣民主 客台《小包袱》獲殊榮"></div><p align="center"><em>客家勇奪亞洲電視獎！《那張照片裡的我們》刻劃台灣民主 客台《小包袱》獲殊榮</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-11-file-1794387091.webp&q=75" alt="TCCF星光特映首發《丟包》 文策院董事長王時思讚：台灣獨特性的最好答案"></div><p align="center"><em>TCCF星光特映首發《丟包》 文策院董事長王時思讚：台灣獨特性的最好答案</em></p>
 
@@ -1188,7 +1188,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-2026-1.webp&q=75" alt="羅世宏／當母語走上大銀幕：語言復振影展的可貴"></div><p align="center"><em>羅世宏／當母語走上大銀幕：語言復振影展的可貴</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-hak-1.webp&q=75" alt="向盛言／從「畫圈」到「破圈」：讓世界走進客庄"></div><p align="center"><em>向盛言／從「畫圈」到「破圈」：讓世界走進客庄</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-hak-1.webp?w=1200&ssl=1&quality=75" alt="向盛言／從「畫圈」到「破圈」：讓世界走進客庄"></div><p align="center"><em>向盛言／從「畫圈」到「破圈」：讓世界走進客庄</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-1-2.webp&q=75" alt="陳權欣／造福還是造孽？從客庄見聞談外來種的生態代價"></div><p align="center"><em>陳權欣／造福還是造孽？從客庄見聞談外來種的生態代價</em></p>
 
@@ -1538,7 +1538,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-47.webp&q=75" alt="美麗島47週年 蕭美琴：台灣人將自由民主抱更緊"></div><p align="center"><em>美麗島47週年 蕭美琴：台灣人將自由民主抱更緊</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-1.webp&q=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-1.webp?w=1200&ssl=1&quality=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-11.webp&q=75" alt="卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯"></div><p align="center"><em>卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯</em></p>
 
@@ -1826,7 +1826,7 @@ LINE – 相簿內容使用協議 同意提供相簿項目資訊後可以使用�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-1-2.webp&q=75" alt="漲！北北基計程車明年4月起跳價「100元」、夜間加收費「30元」"></div><p align="center"><em>漲！北北基計程車明年4月起跳價「100元」、夜間加收費「30元」</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-1.webp&q=75" alt="今晚變天！兩波鋒面接力報到 週四北台灣明顯轉涼"></div><p align="center"><em>今晚變天！兩波鋒面接力報到 週四北台灣明顯轉涼</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-1.webp?w=1200&ssl=1&quality=75" alt="今晚變天！兩波鋒面接力報到 週四北台灣明顯轉涼"></div><p align="center"><em>今晚變天！兩波鋒面接力報到 週四北台灣明顯轉涼</em></p>
 
 > 原文出處：[【查證】網傳LINE「相簿項目資訊」與「聊天室資訊」設定沒關個資外洩？比對官方條款與實際影響](https://hakkanews.tw/2026/12/11/317293/)｜授權：版權屬客家公共傳播基金會及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -2222,7 +2222,7 @@ TRASH也透露，此次特別安排與FLOW攜手合作，當台灣金曲搖滾�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-2kobeshinrin.webp&q=75" alt="高雄直飛神戶明元旦開航 市民免費遊萌黃之館、風見雞之館等4景點"></div><p align="center"><em>高雄直飛神戶明元旦開航 市民免費遊萌黃之館、風見雞之館等4景點</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-1.webp&q=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-1.webp?w=1200&ssl=1&quality=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-2027fb.webp&q=75" alt="台中跨年水湳登場 美秀集團「跨後第一唱」預告新年充滿搖滾"></div><p align="center"><em>台中跨年水湳登場 美秀集團「跨後第一唱」預告新年充滿搖滾</em></p>
 
@@ -2368,7 +2368,7 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-19-1.webp&q=75" alt="曹佑寧驚喜現身《胡來旅行社》！小禎、Emma母女一秒變粉絲"></div><p align="center"><em>曹佑寧驚喜現身《胡來旅行社》！小禎、Emma母女一秒變粉絲</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-hak-1.webp&q=75" alt="向盛言／從「畫圈」到「破圈」：讓世界走進客庄"></div><p align="center"><em>向盛言／從「畫圈」到「破圈」：讓世界走進客庄</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-hak-1.webp?w=1200&ssl=1&quality=75" alt="向盛言／從「畫圈」到「破圈」：讓世界走進客庄"></div><p align="center"><em>向盛言／從「畫圈」到「破圈」：讓世界走進客庄</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-hak-1.webp&q=75" alt="徐麗雯／回歸影視內容，不再問一齣戲為何以客語發音"></div><p align="center"><em>徐麗雯／回歸影視內容，不再問一齣戲為何以客語發音</em></p>
 
@@ -3402,7 +3402,7 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 湯頌君提醒，最近已進入中風高風險期，「在這1、2週，全國都能感受到」，像昨天凌晨接到院內照會電話，便提到當時腦中風加護病床已滿，照會個案只能先轉到其他加護病房。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-1.webp&q=75" alt="今晚變天！兩波鋒面接力報到 週四北台灣明顯轉涼"></div><p align="center"><em>今晚變天！兩波鋒面接力報到 週四北台灣明顯轉涼</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-1.webp?w=1200&ssl=1&quality=75" alt="今晚變天！兩波鋒面接力報到 週四北台灣明顯轉涼"></div><p align="center"><em>今晚變天！兩波鋒面接力報到 週四北台灣明顯轉涼</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-37f2ae61708946c7425d669cedb35d10m.webp&q=75" alt="2027年健康幣擴大兌換通路 有望納入旅宿業、連鎖店"></div><p align="center"><em>2027年健康幣擴大兌換通路 有望納入旅宿業、連鎖店</em></p>
 
@@ -3646,7 +3646,7 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-117923.webp&q=75" alt="台灣11月新生兒7923人 總人口連35個月負成長"></div><p align="center"><em>台灣11月新生兒7923人 總人口連35個月負成長</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-1.webp&q=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-1.webp?w=1200&ssl=1&quality=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-11.webp&q=75" alt="卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯"></div><p align="center"><em>卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯</em></p>
 
@@ -3730,7 +3730,7 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-117923.webp&q=75" alt="台灣11月新生兒7923人 總人口連35個月負成長"></div><p align="center"><em>台灣11月新生兒7923人 總人口連35個月負成長</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-1.webp&q=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-1.webp?w=1200&ssl=1&quality=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-11.webp&q=75" alt="卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯"></div><p align="center"><em>卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯</em></p>
 
@@ -3786,7 +3786,7 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-2026-1.webp&q=75" alt="羅世宏／當母語走上大銀幕：語言復振影展的可貴"></div><p align="center"><em>羅世宏／當母語走上大銀幕：語言復振影展的可貴</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-hak-1.webp&q=75" alt="向盛言／從「畫圈」到「破圈」：讓世界走進客庄"></div><p align="center"><em>向盛言／從「畫圈」到「破圈」：讓世界走進客庄</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-hak-1.webp?w=1200&ssl=1&quality=75" alt="向盛言／從「畫圈」到「破圈」：讓世界走進客庄"></div><p align="center"><em>向盛言／從「畫圈」到「破圈」：讓世界走進客庄</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-2027fb.webp&q=75" alt="台中跨年水湳登場 美秀集團「跨後第一唱」預告新年充滿搖滾"></div><p align="center"><em>台中跨年水湳登場 美秀集團「跨後第一唱」預告新年充滿搖滾</em></p>
 
@@ -3806,7 +3806,7 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-117923.webp&q=75" alt="台灣11月新生兒7923人 總人口連35個月負成長"></div><p align="center"><em>台灣11月新生兒7923人 總人口連35個月負成長</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-1.webp&q=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-1.webp?w=1200&ssl=1&quality=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-11.webp&q=75" alt="卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯"></div><p align="center"><em>卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯</em></p>
 
@@ -3856,7 +3856,7 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 立法院大洗牌59人連任、54人新任 國民黨新人增加最多
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-1.webp&q=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-1.webp?w=1200&ssl=1&quality=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-11.webp&q=75" alt="卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯"></div><p align="center"><em>卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯</em></p>
 
@@ -4134,7 +4134,7 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-117923.webp&q=75" alt="台灣11月新生兒7923人 總人口連35個月負成長"></div><p align="center"><em>台灣11月新生兒7923人 總人口連35個月負成長</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-1.webp&q=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-1.webp?w=1200&ssl=1&quality=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-11.webp&q=75" alt="卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯"></div><p align="center"><em>卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯</em></p>
 
@@ -5370,7 +5370,7 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-2026-1.webp&q=75" alt="羅世宏／當母語走上大銀幕：語言復振影展的可貴"></div><p align="center"><em>羅世宏／當母語走上大銀幕：語言復振影展的可貴</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-hak-1.webp&q=75" alt="向盛言／從「畫圈」到「破圈」：讓世界走進客庄"></div><p align="center"><em>向盛言／從「畫圈」到「破圈」：讓世界走進客庄</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-hak-1.webp?w=1200&ssl=1&quality=75" alt="向盛言／從「畫圈」到「破圈」：讓世界走進客庄"></div><p align="center"><em>向盛言／從「畫圈」到「破圈」：讓世界走進客庄</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-file-1796719009.webp&q=75" alt="客家老山歌與平埔歌謠共樂 〈山線尋客〉12/10國家音樂廳首演"></div><p align="center"><em>客家老山歌與平埔歌謠共樂 〈山線尋客〉12/10國家音樂廳首演</em></p>
 
@@ -5466,7 +5466,7 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-2026-1.webp&q=75" alt="羅世宏／當母語走上大銀幕：語言復振影展的可貴"></div><p align="center"><em>羅世宏／當母語走上大銀幕：語言復振影展的可貴</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-hak-1.webp&q=75" alt="向盛言／從「畫圈」到「破圈」：讓世界走進客庄"></div><p align="center"><em>向盛言／從「畫圈」到「破圈」：讓世界走進客庄</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-hak-1.webp?w=1200&ssl=1&quality=75" alt="向盛言／從「畫圈」到「破圈」：讓世界走進客庄"></div><p align="center"><em>向盛言／從「畫圈」到「破圈」：讓世界走進客庄</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-2026-1.webp&q=75" alt="楊國鑫／竹塹城東的人，怎麼這麼愛打來打去"></div><p align="center"><em>楊國鑫／竹塹城東的人，怎麼這麼愛打來打去</em></p>
 
@@ -5488,7 +5488,7 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-117923.webp&q=75" alt="台灣11月新生兒7923人 總人口連35個月負成長"></div><p align="center"><em>台灣11月新生兒7923人 總人口連35個月負成長</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-1.webp&q=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-1.webp?w=1200&ssl=1&quality=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-11.webp&q=75" alt="卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯"></div><p align="center"><em>卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯</em></p>
 
@@ -5722,9 +5722,9 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-2026-1.webp&q=75" alt="羅世宏／當母語走上大銀幕：語言復振影展的可貴"></div><p align="center"><em>羅世宏／當母語走上大銀幕：語言復振影展的可貴</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-1.webp&q=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-1.webp?w=1200&ssl=1&quality=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-hak-1.webp&q=75" alt="向盛言／從「畫圈」到「破圈」：讓世界走進客庄"></div><p align="center"><em>向盛言／從「畫圈」到「破圈」：讓世界走進客庄</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-hak-1.webp?w=1200&ssl=1&quality=75" alt="向盛言／從「畫圈」到「破圈」：讓世界走進客庄"></div><p align="center"><em>向盛言／從「畫圈」到「破圈」：讓世界走進客庄</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-202619-fenix-1.webp&q=75" alt="桃園客家文化館整修19日重新開館 邀FEniX、羅文裕、黃子軒嗨唱"></div><p align="center"><em>桃園客家文化館整修19日重新開館 邀FEniX、羅文裕、黃子軒嗨唱</em></p>
 
@@ -5946,9 +5946,9 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-2026-1.webp&q=75" alt="羅世宏／當母語走上大銀幕：語言復振影展的可貴"></div><p align="center"><em>羅世宏／當母語走上大銀幕：語言復振影展的可貴</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-1.webp&q=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-1.webp?w=1200&ssl=1&quality=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-hak-1.webp&q=75" alt="向盛言／從「畫圈」到「破圈」：讓世界走進客庄"></div><p align="center"><em>向盛言／從「畫圈」到「破圈」：讓世界走進客庄</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-hak-1.webp?w=1200&ssl=1&quality=75" alt="向盛言／從「畫圈」到「破圈」：讓世界走進客庄"></div><p align="center"><em>向盛言／從「畫圈」到「破圈」：讓世界走進客庄</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-202619-fenix-1.webp&q=75" alt="桃園客家文化館整修19日重新開館 邀FEniX、羅文裕、黃子軒嗨唱"></div><p align="center"><em>桃園客家文化館整修19日重新開館 邀FEniX、羅文裕、黃子軒嗨唱</em></p>
 
@@ -6260,7 +6260,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-2026-1.webp&q=75" alt="羅世宏／當母語走上大銀幕：語言復振影展的可貴"></div><p align="center"><em>羅世宏／當母語走上大銀幕：語言復振影展的可貴</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-hak-1.webp&q=75" alt="向盛言／從「畫圈」到「破圈」：讓世界走進客庄"></div><p align="center"><em>向盛言／從「畫圈」到「破圈」：讓世界走進客庄</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-hak-1.webp?w=1200&ssl=1&quality=75" alt="向盛言／從「畫圈」到「破圈」：讓世界走進客庄"></div><p align="center"><em>向盛言／從「畫圈」到「破圈」：讓世界走進客庄</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-2026-1.webp&q=75" alt="楊國鑫／竹塹城東的人，怎麼這麼愛打來打去"></div><p align="center"><em>楊國鑫／竹塹城東的人，怎麼這麼愛打來打去</em></p>
 
@@ -6284,7 +6284,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-117923.webp&q=75" alt="台灣11月新生兒7923人 總人口連35個月負成長"></div><p align="center"><em>台灣11月新生兒7923人 總人口連35個月負成長</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-1.webp&q=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-1.webp?w=1200&ssl=1&quality=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-11.webp&q=75" alt="卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯"></div><p align="center"><em>卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯</em></p>
 
@@ -6370,7 +6370,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-2026-1.webp&q=75" alt="羅世宏／當母語走上大銀幕：語言復振影展的可貴"></div><p align="center"><em>羅世宏／當母語走上大銀幕：語言復振影展的可貴</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-hak-1.webp&q=75" alt="向盛言／從「畫圈」到「破圈」：讓世界走進客庄"></div><p align="center"><em>向盛言／從「畫圈」到「破圈」：讓世界走進客庄</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-hak-1.webp?w=1200&ssl=1&quality=75" alt="向盛言／從「畫圈」到「破圈」：讓世界走進客庄"></div><p align="center"><em>向盛言／從「畫圈」到「破圈」：讓世界走進客庄</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-file-1796719009.webp&q=75" alt="客家老山歌與平埔歌謠共樂 〈山線尋客〉12/10國家音樂廳首演"></div><p align="center"><em>客家老山歌與平埔歌謠共樂 〈山線尋客〉12/10國家音樂廳首演</em></p>
 
@@ -6394,7 +6394,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-117923.webp&q=75" alt="台灣11月新生兒7923人 總人口連35個月負成長"></div><p align="center"><em>台灣11月新生兒7923人 總人口連35個月負成長</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-1.webp&q=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-1.webp?w=1200&ssl=1&quality=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-35-160-0.webp&q=75" alt="雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐"></div><p align="center"><em>雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐</em></p>
 
@@ -6522,7 +6522,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-1-1.webp&q=75" alt="稀有冬候鳥「白額雁」報到 成群現蹤高雄茄萣濕地"></div><p align="center"><em>稀有冬候鳥「白額雁」報到 成群現蹤高雄茄萣濕地</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-1.webp&q=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-1.webp?w=1200&ssl=1&quality=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-fb.webp&q=75" alt="搶救腦中風就打119！醫師：觀望、自駕送醫都是NG行為"></div><p align="center"><em>搶救腦中風就打119！醫師：觀望、自駕送醫都是NG行為</em></p>
 
@@ -6580,7 +6580,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 【要聞中心／綜合報導】「面對一再想把我們推向孤立的北風，台灣人反而把自由與民主抱得更緊。」今（10）天迎來世界人權日，同時也是美麗島事件47週年，副總統蕭美琴以寓言故事《北風與太陽》比擬兩岸處境，她表示，相信凜冽的北風颳不掉我們的外衣，只有太陽的亮光能帶來溫暖。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-1.webp&q=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-1.webp?w=1200&ssl=1&quality=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
 
 蕭美琴於個人臉書上發文說，47年前，民主前輩在威權時代承受苦難，甚至失去自由，才為台灣撐開民主的天空。她並回憶，年輕時投入公共事務，身邊許多啟蒙我的前輩都走過那段歲月，他們即便受過傷，依然選擇用包容與善意，在黑暗中為後代點亮一條路。
 
@@ -6598,7 +6598,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-hak-1.webp&q=75" alt="徐麗雯／回歸影視內容，不再問一齣戲為何以客語發音"></div><p align="center"><em>徐麗雯／回歸影視內容，不再問一齣戲為何以客語發音</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-hak-1.webp&q=75" alt="向盛言／從「畫圈」到「破圈」：讓世界走進客庄"></div><p align="center"><em>向盛言／從「畫圈」到「破圈」：讓世界走進客庄</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-hak-1.webp?w=1200&ssl=1&quality=75" alt="向盛言／從「畫圈」到「破圈」：讓世界走進客庄"></div><p align="center"><em>向盛言／從「畫圈」到「破圈」：讓世界走進客庄</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-file-1796985308.webp&q=75" alt="「台灣全民安全包」橘黑雙款亮相 全家、全聯、萬家福18日起預購"></div><p align="center"><em>「台灣全民安全包」橘黑雙款亮相 全家、全聯、萬家福18日起預購</em></p>
 
@@ -6656,7 +6656,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 *2026-12-10 14:49｜簡琬真*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-1.webp&q=75)
+![](https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-1.webp?w=1200&ssl=1&quality=75)
 
 【要聞中心／綜合報導】「民主沒有回頭路，人權沒有局外人。」今（10）天適逢世界人權日，總統賴清德出席亞洲民主人權獎頒獎典禮，將殊榮獻給來自西藏的學者嘉洛（Gyal Lo）博士，感謝他長年不畏壓力，持續在國際上為藏人發聲的精神，並期盼能跨越國界與黨派，堅定守護每個族群保存文化與身分的權利，讓世界各地的孩子都能在自由與尊嚴中長大。
 
@@ -6806,7 +6806,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-117923.webp&q=75" alt="台灣11月新生兒7923人 總人口連35個月負成長"></div><p align="center"><em>台灣11月新生兒7923人 總人口連35個月負成長</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-1.webp&q=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-1.webp?w=1200&ssl=1&quality=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-35-160-0.webp&q=75" alt="雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐"></div><p align="center"><em>雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐</em></p>
 
@@ -7090,7 +7090,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-117923.webp&q=75" alt="台灣11月新生兒7923人 總人口連35個月負成長"></div><p align="center"><em>台灣11月新生兒7923人 總人口連35個月負成長</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-1.webp&q=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-1.webp?w=1200&ssl=1&quality=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-35-160-0.webp&q=75" alt="雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐"></div><p align="center"><em>雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐</em></p>
 
@@ -7172,7 +7172,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-11-1-6.webp&q=75" alt="全台大選政見會時程一次看 新北蘇巧慧、李四川13日對辯交鋒"></div><p align="center"><em>全台大選政見會時程一次看 新北蘇巧慧、李四川13日對辯交鋒</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-11-2-1.webp&q=75" alt="張善政合體蔣萬安逛延三夜市 黃世杰邀沈伯洋週五中壢車掃"></div><p align="center"><em>張善政合體蔣萬安逛延三夜市 黃世杰邀沈伯洋週五中壢車掃</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-11-2-1.webp?w=1200&ssl=1&quality=75" alt="張善政合體蔣萬安逛延三夜市 黃世杰邀沈伯洋週五中壢車掃"></div><p align="center"><em>張善政合體蔣萬安逛延三夜市 黃世杰邀沈伯洋週五中壢車掃</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-04-2026-11.webp&q=75" alt="彭莉惠／設計都會客家：檢驗縣市長客家政見的五個問題"></div><p align="center"><em>彭莉惠／設計都會客家：檢驗縣市長客家政見的五個問題</em></p>
 
@@ -7322,7 +7322,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-17-2026-1-0.webp&q=75" alt="桃園政見交鋒！黃世杰端三級路網滅幽靈公車 張善政舉捷運實績求通車安全"></div><p align="center"><em>桃園政見交鋒！黃世杰端三級路網滅幽靈公車 張善政舉捷運實績求通車安全</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-11-2-1.webp&q=75" alt="張善政合體蔣萬安逛延三夜市 黃世杰邀沈伯洋週五中壢車掃"></div><p align="center"><em>張善政合體蔣萬安逛延三夜市 黃世杰邀沈伯洋週五中壢車掃</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-11-2-1.webp?w=1200&ssl=1&quality=75" alt="張善政合體蔣萬安逛延三夜市 黃世杰邀沈伯洋週五中壢車掃"></div><p align="center"><em>張善政合體蔣萬安逛延三夜市 黃世杰邀沈伯洋週五中壢車掃</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-11-6bd964c578b17ba211df5b84d7a3fddem.webp&q=75" alt="北部偏涼、東半部偶有雨 週四起全台氣溫緩升"></div><p align="center"><em>北部偏涼、東半部偶有雨 週四起全台氣溫緩升</em></p>
 
@@ -8362,7 +8362,7 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-1-4.webp&q=75" alt="免出門也能用敬老愛心卡！新竹縣推「委託代買」開放申請"></div><p align="center"><em>免出門也能用敬老愛心卡！新竹縣推「委託代買」開放申請</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-hak-1.webp&q=75" alt="向盛言／從「畫圈」到「破圈」：讓世界走進客庄"></div><p align="center"><em>向盛言／從「畫圈」到「破圈」：讓世界走進客庄</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-hak-1.webp?w=1200&ssl=1&quality=75" alt="向盛言／從「畫圈」到「破圈」：讓世界走進客庄"></div><p align="center"><em>向盛言／從「畫圈」到「破圈」：讓世界走進客庄</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2026-1.webp&q=75" alt="何來美／鄭永金、鄭朝方父子的參政傳奇"></div><p align="center"><em>何來美／鄭永金、鄭朝方父子的參政傳奇</em></p>
 
@@ -8896,7 +8896,7 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-2026-1.webp&q=75" alt="羅世宏／當母語走上大銀幕：語言復振影展的可貴"></div><p align="center"><em>羅世宏／當母語走上大銀幕：語言復振影展的可貴</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-hak-1.webp&q=75" alt="向盛言／從「畫圈」到「破圈」：讓世界走進客庄"></div><p align="center"><em>向盛言／從「畫圈」到「破圈」：讓世界走進客庄</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-hak-1.webp?w=1200&ssl=1&quality=75" alt="向盛言／從「畫圈」到「破圈」：讓世界走進客庄"></div><p align="center"><em>向盛言／從「畫圈」到「破圈」：讓世界走進客庄</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-2026-1.webp&q=75" alt="楊國鑫／竹塹城東的人，怎麼這麼愛打來打去"></div><p align="center"><em>楊國鑫／竹塹城東的人，怎麼這麼愛打來打去</em></p>
 
@@ -8984,7 +8984,7 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-2026-1.webp&q=75" alt="羅世宏／當母語走上大銀幕：語言復振影展的可貴"></div><p align="center"><em>羅世宏／當母語走上大銀幕：語言復振影展的可貴</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-hak-1.webp&q=75" alt="向盛言／從「畫圈」到「破圈」：讓世界走進客庄"></div><p align="center"><em>向盛言／從「畫圈」到「破圈」：讓世界走進客庄</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-hak-1.webp?w=1200&ssl=1&quality=75" alt="向盛言／從「畫圈」到「破圈」：讓世界走進客庄"></div><p align="center"><em>向盛言／從「畫圈」到「破圈」：讓世界走進客庄</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-202619-fenix-1.webp&q=75" alt="桃園客家文化館整修19日重新開館 邀FEniX、羅文裕、黃子軒嗨唱"></div><p align="center"><em>桃園客家文化館整修19日重新開館 邀FEniX、羅文裕、黃子軒嗨唱</em></p>
 

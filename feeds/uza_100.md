@@ -378,13 +378,27 @@
 
 
 ---
+### 共同努力，变革咸海地区的水资源治理
+
+*2026-03-02 14:05｜Sherzod Isayev*
+
+在水资源部举行的签约仪式标志着联合国开发计划署新的里程碑式项目“加强咸海地区水资源治理和应对气候变化的能力”正式启动。
+
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/04/22/19/33/egqj8wO8NN7fpOv0jkxN2FQI1bIWQFVr_low.jpg?w=800&ssl=1&quality=75" alt="乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫在拯救咸海国际基金会创始国元首理事会会议上的讲话"></div>
+
+乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫在拯救咸海国际基金会创始国元首理事会会议上的讲话
+
+> 原文出處：[共同努力，变革咸海地区的水资源治理](https://uza.uz/cn/posts/_826030)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 住房供应将大幅增加
 
 *2025-01-23 21:35｜Sherzod Isayev*
 
 1月23日，总统沙夫卡特·米尔济约耶夫主持会议，讨论2024年抵押贷款计划框架内工作成果以及2025年的计划。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F01%2F23%2F16%2F47%2FtE3jxddv1RkGX7x8kPx2oJXag7iiXGW8_low.jpg&q=75" alt="今年，预算中将拨出 15.5 万亿苏姆资源用于资助住房计划"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2025/01/23/16/47/tE3jxddv1RkGX7x8kPx2oJXag7iiXGW8_low.jpg?w=800&ssl=1&quality=75" alt="今年，预算中将拨出 15.5 万亿苏姆资源用于资助住房计划"></div>
 
 今年，预算中将拨出 15.5 万亿苏姆资源用于资助住房计划
 
@@ -398,11 +412,25 @@
 
 根据国家统计委员会的数据，截至2026年1月1日，乌兹别克斯坦共和国的主要人口统计指标如下：
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F03%2F20%2F08%2FqmX8p687h2DuORGW111ho3jXJIOMIR4u_low.jpg&q=75" alt="乌兹别克斯坦国内生产总值达到1072.7万亿苏姆"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/08/03/20/08/qmX8p687h2DuORGW111ho3jXJIOMIR4u_low.jpg?w=800&ssl=1&quality=75" alt="乌兹别克斯坦国内生产总值达到1072.7万亿苏姆"></div>
 
 乌兹别克斯坦国内生产总值达到1072.7万亿苏姆
 
 > 原文出處：[乌兹别克斯坦共和国人口统计指标（数据）](https://uza.uz/cn/posts/_812312)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 在布哈拉地区，与会者讨论了改革的成效和未来的优先事项
+
+*2026-04-02 16:36｜Sherzod Isayev*
+
+沙夫卡特·米尔济约耶夫总统召开会议，讨论布哈拉地区正在实施的改革的成效、该地区经济潜力的有效利用以及未来的优先事项。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F24%2F15%2F43%2FeiYmVf1AFP4l0WqnqOgwlhynfG1wfrUu_low.jpg&q=75" alt="在安集延，确保经济增长和人民福祉的优先任务已经确定"></div>
+
+在安集延，确保经济增长和人民福祉的优先任务已经确定
+
+> 原文出處：[在布哈拉地区，与会者讨论了改革的成效和未来的优先事项](https://uza.uz/cn/posts/_839301)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -412,33 +440,9 @@
 
 自2025年6月1日起，乌兹别克斯坦共和国与中华人民共和国之间的免签证协议生效，允许两国公民免签证旅行，停留时间最长为30天。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2021%2F12%2F17%2F09%2F51%2FSdXSer1vMGjkHRpmvtsWRJ0o2aCt7HQY_low.jpg&q=75" alt="企业家可能被允许开展货币兑换服务"></div><p align="center"><em>企业家可能被允许开展货币兑换服务</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2021/12/17/09/51/SdXSer1vMGjkHRpmvtsWRJ0o2aCt7HQY_low.jpg?w=800&ssl=1&quality=75" alt="企业家可能被允许开展货币兑换服务"></div><p align="center"><em>企业家可能被允许开展货币兑换服务</em></p>
 
 > 原文出處：[乌兹别克斯坦国家银行推出人民币兑换服务](https://uza.uz/cn/posts/_726499)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 共同努力，变革咸海地区的水资源治理
-
-*2026-03-02 14:05｜Sherzod Isayev*
-
-在水资源部举行的签约仪式标志着联合国开发计划署新的里程碑式项目“加强咸海地区水资源治理和应对气候变化的能力”正式启动。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F04%2F22%2F19%2F33%2Fegqj8wO8NN7fpOv0jkxN2FQI1bIWQFVr_low.jpg&q=75" alt="乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫在拯救咸海国际基金会创始国元首理事会会议上的讲话"></div>
-
-乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫在拯救咸海国际基金会创始国元首理事会会议上的讲话
-
-> 原文出處：[共同努力，变革咸海地区的水资源治理](https://uza.uz/cn/posts/_826030)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 乌兹别克斯坦和世界足球中的重要事件
-
-*2026-11-19 14:55｜Sherzod Isayev*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F17%2F14%2F22%2FaHdc7YADD6Tbe8IwinNjFW3APZam21Gw_low.jpg&q=75" alt="足球界新闻"></div><p align="center"><em>足球界新闻</em></p>
-
-> 原文出處：[乌兹别克斯坦和世界足球中的重要事件](https://uza.uz/cn/posts/_940877)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---

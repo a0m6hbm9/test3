@@ -532,7 +532,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 2026 年第11届大勒花卉节尚未正式开幕，但已有大量游客涌向大勒，享受年末的清新凉爽空气。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fusd-15032025-01-7512-4956.jpg&q=75" alt="示意图。图：越通社"></div><p align="center"><em>示意图。图：越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_11/usd-15032025-01-7512-4956.jpg?w=1200&ssl=1&quality=75" alt="示意图。图：越通社"></div><p align="center"><em>示意图。图：越通社</em></p>
 
 12月11日美元汇率：Vietcombank银行、BIDV银行同步上调牌价
 

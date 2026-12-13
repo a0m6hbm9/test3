@@ -1,3 +1,15 @@
+### Serbian prosecutors probe deadly blast at explosives factory
+
+*2026-12-13 19:29*
+
+As Serbia begins three days of mourning for victims, criminal prosecutors are looking for causes of Saturday's disaster. Possible sabotage cannot be ruled out, according to the country's caretaker defense minister.
+
+標籤：News
+
+> 原文出處：[Serbian prosecutors probe deadly blast at explosives factory](https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Nigerian opposition leader Atiku decries alleged attack on campaign
 
 *2026-12-13 17:22*
@@ -82,23 +94,11 @@ Trump says the US is not considering immediate military action against Cuba, as 
 
 
 ---
-### Serbian prosecutors probe deadly blast at explosives factory
-
-*2026-12-13 08:44*
-
-As Serbia begins three days of mourning for victims, criminal prosecutors are looking for causes of Saturday's disaster. Possible sabotage cannot be ruled out, according to the country's caretaker defense minister.
-
-標籤：News
-
-> 原文出處：[Serbian prosecutors probe deadly blast at explosives factory](https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### Germany news: Anti-AfD protests take place nationwide
 
 *2026-12-13 08:27*
 
-Mass nationwide protests have taken place in response to the Saxony-Anhalt legislature's election of a far-right state premier on Tuesday. The number of mpox infections in Germany is on the rise again. DW has more.
+Mass nationwide protests have taken place in response to the Saxony-Anhalt legislature's election of a far-right state premier on Tuesday. The number of mpox infections in Germany is on the rise again.
 
 標籤：News
 

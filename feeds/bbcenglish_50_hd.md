@@ -8,6 +8,26 @@ Europe correspondent Nick Beake reports from inside Baric a day after a deadly b
 
 
 ---
+### Burnham to stay in room if Putin joins G20 via video
+
+*2026-12-13 20:01*
+
+The prime minister tells reporters he will stay in meetings to "call out" Russia's invasion of Ukraine.
+
+> 原文出處：[Burnham to stay in room if Putin joins G20 via video](https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Kane wins BBC Sports Personality of the Year 2026
+
+*2026-12-13 19:42*
+
+England captain Harry Kane is named BBC Sports Personality of the Year and Men's Footballer of the Year 2026.
+
+> 原文出處：[Kane wins BBC Sports Personality of the Year 2026](https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Buckingham Palace issued warning over Andrew bankers’ North Korea links
 
 *2026-12-13 06:01*
@@ -18,13 +38,13 @@ The Palace relayed information about ex-Prince Andrew's business associates to a
 
 
 ---
-### Merit in BBC being funded by everyone but council tax idea not 'great', director general says
+### Israel's new foreign minister says suffering of Gazans is 'human tragedy'
 
-*2026-12-13 17:44*
+*2026-12-13 18:45*
 
-The government is due to set out its preferred funding model in a white paper that could overhaul the £180-a year licence fee.
+In his first major speech, Yair Lapid says the plight of Palestinians in the Strip "contributed nothing to Israel's security".
 
-> 原文出處：[Merit in BBC being funded by everyone but council tax idea not 'great', director general says](https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Israel's new foreign minister says suffering of Gazans is 'human tragedy'](https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -38,6 +58,26 @@ Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy 
 
 
 ---
+### Merit in BBC being funded by everyone but council tax idea not 'great', director general says
+
+*2026-12-13 17:44*
+
+The government is due to set out its preferred funding model in a white paper that could overhaul the £180-a year licence fee.
+
+> 原文出處：[Merit in BBC being funded by everyone but council tax idea not 'great', director general says](https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### A year on from Bondi shooting, a divided Australia looks for hope
+
+*2026-12-13 19:02*
+
+Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.
+
+> 原文出處：[A year on from Bondi shooting, a divided Australia looks for hope](https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Lacey Turner quit Strictly with suspected broken rib
 
 *2026-12-13 16:28*
@@ -45,16 +85,6 @@ Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy 
 The EastEnders star and her professional dance partner Vito Coppola were due to appear in Saturday's semi-final show.
 
 > 原文出處：[Lacey Turner quit Strictly with suspected broken rib](https://www.bbc.co.uk/news/articles/cwe85exggxx3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Ten-year plan will repair 'social vandalism' of austerity, says PM
-
-*2026-12-13 15:10*
-
-No 10 says next week's blueprint will detail new powers for councils to tax empty shops, and plans for more libraries.
-
-> 原文出處：[Ten-year plan will repair 'social vandalism' of austerity, says PM](https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -68,23 +98,23 @@ Richard Moth will be one of seven new cardinals spanning Europe, Africa and the 
 
 
 ---
-### Man charged after allegedly spitting at statue of murdered MP, Sir David Amess
+### A plea that moved the PM - swimmer Goodburn wins Helen Rollason award
 
-*2026-12-13 13:19*
+*2026-12-13 18:58*
 
-The police investigation relates to a video posted on social media platform TikTok.
+Archie Goodburn is presented the Helen Rollason Award after his impassioned plea to the Prime Minister to invest more into brain cancer research.
 
-> 原文出處：[Man charged after allegedly spitting at statue of murdered MP, Sir David Amess](https://www.bbc.co.uk/news/articles/cqj6l420jlxko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[A plea that moved the PM - swimmer Goodburn wins Helen Rollason award](https://www.bbc.co.uk/sport/swimming/articles/cw8r72n8n58lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
-### The Chase star in hospital after falling ill before panto
+### All of the winners from Sports Personality 2026
 
-*2026-12-13 11:21*
+*2026-12-13 19:44*
 
-Merseyside's Theatre Royal says Mark Labbett, nicknamed The Beast, was "seriously unwell".
+Find out who was honoured at the BBC Sports Personality of the Year 2026 awards show.
 
-> 原文出處：[The Chase star in hospital after falling ill before panto](https://www.bbc.co.uk/news/articles/c84gnwg5nzgxo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[All of the winners from Sports Personality 2026](https://www.bbc.co.uk/sport/articles/cwp9dl3j21rjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -105,16 +135,6 @@ Merseyside's Theatre Royal says Mark Labbett, nicknamed The Beast, was "seriousl
 Cocaine deaths now outstrip those related to heroin, with drug charities warning people are underestimating the risks.
 
 > 原文出處：[Cocaine has never been cheaper, purer, more available - or more deadly](https://www.bbc.co.uk/news/articles/cqde1jzkkw5wo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Michael Palin 'not sure truce is possible' over John Cleese and Eric Idle feud
-
-*2026-12-13 00:28*
-
-The comedians starred in the successful Monty Python troupe, but in recent years reports have emerged of a falling out.
-
-> 原文出處：[Michael Palin 'not sure truce is possible' over John Cleese and Eric Idle feud](https://www.bbc.co.uk/news/articles/cj752gxznryxo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -148,23 +168,33 @@ Museums have changed over the last 20 years, with an arguably greater focus on p
 
 
 ---
-### 500 applications and no luck: A top student's battle to find a job in China
+### Michael Palin 'not sure truce is possible' over John Cleese and Eric Idle feud
 
-*2026-12-12 22:59*
+*2026-12-13 00:28*
 
-For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.
+The comedians starred in the successful Monty Python troupe, but in recent years reports have emerged of a falling out.
 
-> 原文出處：[500 applications and no luck: A top student's battle to find a job in China](https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Michael Palin 'not sure truce is possible' over John Cleese and Eric Idle feud](https://www.bbc.co.uk/news/articles/cj752gxznryxo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
-### Folic acid's addition to white flour may now save lives, says dad of boy with spina bifida
+### The Chase star in hospital after falling ill before panto
 
-*2026-12-13 06:27*
+*2026-12-13 11:21*
 
-Food producers must now add folic acid to non-wholemeal flour after experts recommended the move.
+Merseyside's Theatre Royal says Mark Labbett, nicknamed The Beast, was "seriously unwell".
 
-> 原文出處：[Folic acid's addition to white flour may now save lives, says dad of boy with spina bifida](https://www.bbc.co.uk/news/articles/cqkg5xx2w82zo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[The Chase star in hospital after falling ill before panto](https://www.bbc.co.uk/news/articles/c84gnwg5nzgxo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Man charged after allegedly spitting at statue of murdered MP, Sir David Amess
+
+*2026-12-13 13:19*
+
+The police investigation relates to a video posted on social media platform TikTok.
+
+> 原文出處：[Man charged after allegedly spitting at statue of murdered MP, Sir David Amess](https://www.bbc.co.uk/news/articles/cqj6l420jlxko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -175,26 +205,6 @@ Food producers must now add folic acid to non-wholemeal flour after experts reco
 Emergency services were called at 05:10 on Friday to Creebridge Caravan Park.
 
 > 原文出處：[Two found dead in static caravan which caught fire at holiday park](https://www.bbc.co.uk/news/articles/ckqx5vwed3dlo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 'Delayed post in my rural area led to £1,000 fine for missing jury service'
-
-*2026-12-13 11:16*
-
-Fresh concerns have been raised about the impact of postal delays in rural parts of Mid Ulster.
-
-> 原文出處：['Delayed post in my rural area led to £1,000 fine for missing jury service'](https://www.bbc.co.uk/news/articles/cwx2e1e5g7rxo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Republicans win last two House seats of midterms following Louisiana runoffs
-
-*2026-12-13 11:33*
-
-Saturday's vote was triggered after no candidate won a majority in November's midterm elections.
-
-> 原文出處：[Republicans win last two House seats of midterms following Louisiana runoffs](https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -248,16 +258,6 @@ Happy homemaker or modern-day submission? Poppy Jay steps inside the world of tr
 
 
 ---
-### Vote open for Sports Personality of the Year 2026 top three
-
-*2026-12-13 18:41*
-
-Vote from a shortlist of three for the BBC Sports Personality of the Year award.
-
-> 原文出處：[Vote open for Sports Personality of the Year 2026 top three](https://www.bbc.co.uk/sport/articles/cjn50l4e106xo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### Title feels like a formality for Arsenal side yet to hit top gear
 
 *2026-12-13 18:24*
@@ -268,10 +268,20 @@ Why does Arsenal's Premier League title defence increasingly feel like a formali
 
 
 ---
-### A plea that moved the PM - swimmer Goodburn wins Helen Rollason award
+### Wife's tip sparks Scutt fightback & Dekker downs Dobey
 
-*2026-12-13 18:44*
+*2026-12-13 17:24*
 
-Archie Goodburn is presented the Helen Rollason Award after his impassioned plea to the Prime Minister to invest more into brain cancer research.
+Connor Scutt thanks his wife for the coaching tip that sparked a stunning turnaround in his victory, while 16th seed Chris Dobey loses in sudden death to Cor Dekker.
 
-> 原文出處：[A plea that moved the PM - swimmer Goodburn wins Helen Rollason award](https://www.bbc.co.uk/sport/swimming/articles/cw8r72n8n58lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Wife's tip sparks Scutt fightback & Dekker downs Dobey](https://www.bbc.co.uk/sport/darts/articles/c6grevyvjjn4o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Resilient Rangers end trophy famine - now they hope feast will follow
+
+*2026-12-13 19:35*
+
+It wasn't easy, but Rangers ended their three-year trophy drought by showing their personality, writes Tom English.
+
+> 原文出處：[Resilient Rangers end trophy famine - now they hope feast will follow](https://www.bbc.co.uk/sport/football/articles/c6n0l714y2evo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準

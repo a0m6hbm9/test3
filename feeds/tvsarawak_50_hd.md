@@ -166,6 +166,38 @@ Pada masa sama, Bidah menzahirkan penghargaan kepada petugas Polis Diraja Malays
 
 
 ---
+### PBDS gagal menang 29 kerusi, mesej rakyat tolak politik perkauman - Dr Simon
+
+*2026-12-13 03:45｜Muqri Aziz*
+
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Watermark-16-1.png?w=1200&ssl=1&quality=75)
+
+TEBEDU, 13 Dis: Kegagalan Parti Bansa Dayak Sarawak (PBDS) memenangi kesemua 29 kerusi Dewan Undangan Negeri (DUN) yang ditandinginya pada Pilihan Raya Umum (PRU) Dewan Undangan Negeri (DUN) Sarawak Ke-13 membuktikan rakyat menolak politik berasaskan kaum.
+
+Ahli Dewan Undangan Negeri (ADUN) Tebedu, Dr Simon Sinang Bada berkata, keputusan itu merupakan isyarat jelas bahawa pendekatan politik yang hanya berpaksikan kepentingan satu kaum tidak mendapat tempat dalam masyarakat Sarawak yang terdiri daripada pelbagai etnik dan kepercayaan.
+
+Menurutnya, kegagalan PBDS memenangi sebarang kerusi juga seharusnya menjadi pengajaran kepada parti itu untuk memahami realiti kepelbagaian masyarakat serta isu setempat sebelum menawarkan pendekatan politik kepada pengundi.
+
+“Di Sarawak, tidak ada satu kaum atau komuniti yang menjadi majoriti mutlak. Sebaliknya, kita saling memerlukan antara satu sama lain. Justeru, politik yang berasaskan kaum tertentu tidak mempunyai tempat di Sarawak dan keputusan itu membuktikan bahawa rakyat menolak politik berasaskan kaum.
+
+“Ini merupakan satu pengajaran kepada kita bahawa sekiranya mahu terus hidup dalam suasana aman dan harmoni, kita perlu menghormati setiap bangsa, agama, warna kulit dan kepercayaan. Kita perlu memastikan Sarawak terus kekal sebagai negeri yang aman dan damai seperti yang dinikmati pada hari ini,” katanya.
+
+Beliau berkata demikian pada sidang media selepas mempertahankan kerusi DUN Tebedu pada PRU DUN Sarawak Ke-13 di Awah Gawai Tun Abdul Razak, Kampung Pichin, di sini, hari ini.
+
+Mengulas lanjut, Dr Simon turut mempersoalkan pendekatan kempen PBDS yang memulakan gerakan sebulan sebelum pembubaran DUN, sambil menyifatkan perkara itu mungkin mencerminkan kelemahan calon parti berkenaan dalam memahami keadaan serta isu setempat.
+
+Tambahnya, Sarawak perlu terus mempertahankan keharmonian masyarakat dan menolak sebarang pendekatan politik yang berpotensi mencetuskan perpecahan dalam kalangan rakyat.
+
+“Rakyat hari ini menolak parti berkenaan kerana tidak bersetuju dengan pendekatan politik berasaskan kaum yang cuba dibawa PBDS kepada masyarakat.
+
+“Bagi saya, kita menerima kepelbagaian yang menjadi kekuatan Sarawak dan menolak politik yang hanya berpaksikan kepada satu kaum,” katanya lagi.
+
+Dr Simon mempertahankan kerusi DUN Tebedu dengan majoriti 7,221 undi selepas memperoleh 9,461 undi, mengatasi calon PBDS, Kembi Rigong (2,240 undi), calon PBK, Dr Anselm Diye (339 undi) dan calon Bebas, Roland Bangu (141 undi), sekali gus melebarkan majoriti berbanding 3,273 undi pada PRU DUN Sarawak Ke-12.- TVS
+
+> 原文出處：[PBDS gagal menang 29 kerusi, mesej rakyat tolak politik perkauman - Dr Simon](https://www.tvsarawak.my/2026/12/13/pbds-gagal-menang-29-kerusi-mesej-rakyat-tolak-politik-perkauman-dr-simon/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Tiga ekor buaya berjaya ditangkap di Tebingan Sungai Sarawak
 
 *2026-12-13 02:33｜TVS*
@@ -193,38 +225,6 @@ SFC merakamkan penghargaan kepada orang ramai yang menyalurkan maklumat serta se
 SFC menegaskan komitmennya untuk terus mengurus konflik manusia-buaya dengan mengutamakan keselamatan komuniti.-TVS
 
 > 原文出處：[Tiga ekor buaya berjaya ditangkap di Tebingan Sungai Sarawak](https://www.tvsarawak.my/2026/12/13/tiga-ekor-buaya-berjaya-ditangkap-di-tebingan-sungai-sarawak/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### PBDS gagal menang 29 kerusi, mesej rakyat tolak politik perkauman - Dr Simon
-
-*2026-12-13 03:45｜Muqri Aziz*
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWatermark-16-1.png&q=75)
-
-TEBEDU, 13 Dis: Kegagalan Parti Bansa Dayak Sarawak (PBDS) memenangi kesemua 29 kerusi Dewan Undangan Negeri (DUN) yang ditandinginya pada Pilihan Raya Umum (PRU) Dewan Undangan Negeri (DUN) Sarawak Ke-13 membuktikan rakyat menolak politik berasaskan kaum.
-
-Ahli Dewan Undangan Negeri (ADUN) Tebedu, Dr Simon Sinang Bada berkata, keputusan itu merupakan isyarat jelas bahawa pendekatan politik yang hanya berpaksikan kepentingan satu kaum tidak mendapat tempat dalam masyarakat Sarawak yang terdiri daripada pelbagai etnik dan kepercayaan.
-
-Menurutnya, kegagalan PBDS memenangi sebarang kerusi juga seharusnya menjadi pengajaran kepada parti itu untuk memahami realiti kepelbagaian masyarakat serta isu setempat sebelum menawarkan pendekatan politik kepada pengundi.
-
-“Di Sarawak, tidak ada satu kaum atau komuniti yang menjadi majoriti mutlak. Sebaliknya, kita saling memerlukan antara satu sama lain. Justeru, politik yang berasaskan kaum tertentu tidak mempunyai tempat di Sarawak dan keputusan itu membuktikan bahawa rakyat menolak politik berasaskan kaum.
-
-“Ini merupakan satu pengajaran kepada kita bahawa sekiranya mahu terus hidup dalam suasana aman dan harmoni, kita perlu menghormati setiap bangsa, agama, warna kulit dan kepercayaan. Kita perlu memastikan Sarawak terus kekal sebagai negeri yang aman dan damai seperti yang dinikmati pada hari ini,” katanya.
-
-Beliau berkata demikian pada sidang media selepas mempertahankan kerusi DUN Tebedu pada PRU DUN Sarawak Ke-13 di Awah Gawai Tun Abdul Razak, Kampung Pichin, di sini, hari ini.
-
-Mengulas lanjut, Dr Simon turut mempersoalkan pendekatan kempen PBDS yang memulakan gerakan sebulan sebelum pembubaran DUN, sambil menyifatkan perkara itu mungkin mencerminkan kelemahan calon parti berkenaan dalam memahami keadaan serta isu setempat.
-
-Tambahnya, Sarawak perlu terus mempertahankan keharmonian masyarakat dan menolak sebarang pendekatan politik yang berpotensi mencetuskan perpecahan dalam kalangan rakyat.
-
-“Rakyat hari ini menolak parti berkenaan kerana tidak bersetuju dengan pendekatan politik berasaskan kaum yang cuba dibawa PBDS kepada masyarakat.
-
-“Bagi saya, kita menerima kepelbagaian yang menjadi kekuatan Sarawak dan menolak politik yang hanya berpaksikan kepada satu kaum,” katanya lagi.
-
-Dr Simon mempertahankan kerusi DUN Tebedu dengan majoriti 7,221 undi selepas memperoleh 9,461 undi, mengatasi calon PBDS, Kembi Rigong (2,240 undi), calon PBK, Dr Anselm Diye (339 undi) dan calon Bebas, Roland Bangu (141 undi), sekali gus melebarkan majoriti berbanding 3,273 undi pada PRU DUN Sarawak Ke-12.- TVS
-
-> 原文出處：[PBDS gagal menang 29 kerusi, mesej rakyat tolak politik perkauman - Dr Simon](https://www.tvsarawak.my/2026/12/13/pbds-gagal-menang-29-kerusi-mesej-rakyat-tolak-politik-perkauman-dr-simon/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

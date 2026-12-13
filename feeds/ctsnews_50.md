@@ -134,11 +134,11 @@ JTBC新聞台記者說：「南韓國家情報院表示，正在確認金主愛�
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111597.jpg&q=75)
+![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111597.jpg)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111588.jpg&q=75)
+![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111588.jpg)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111587.jpg&q=75)
+![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111587.jpg)
 
 標籤：飛彈、北韓、核彈、G20
 
@@ -248,76 +248,6 @@ JTBC新聞台記者說：「南韓國家情報院表示，正在確認金主愛�
 
 
 ---
-### 今雨緩天氣穩定　北台氣溫回升高溫上看30度 - 氣象
-
-*2026-12-13 08:45｜華視新聞網*
-
-今雨緩天氣穩定 北台氣溫回升高溫上看30度
-
-即時影像看到的是台北的景色，天氣看起來比昨(12)日穩定，昨(12)日包括大台北和東半部地區都有降雨情形，不過其實東北季風是逐漸在減弱，今(13)日轉吹東南風，不只降雨減緩，北部溫度又會回到溫暖，白天甚至還會有點熱的情形。
-
-不過來看到今(13)日晚上的地面天氣圖，有道鋒面開始接近台灣，中部以北地區夜晚開始，就會有一些零星降雨的機率，而且接下來幾天受到東北季風的影響，北部、東半部的天氣都不是很好。
-
-所以從降雨趨勢來看，今(13)日除了晚間，中部以北開始變天，會有零星降雨外，白天各地天氣都很不錯。明後2日，鋒面通過加上東北季風影響，北部、東半部到恆春半島都會有局部短暫雨。週三東北季風減弱，包括東半部地區、恆春半島和大台北的山區，會有局部短暫雨外，其他地區則是多雲到晴。不過週四、週五水氣又會再增加，同樣是北部、東半部地區和恆春半島，又會再出現局部短暫陣雨的情形。
-
-至於溫度方面，今(13)日包括白色線的北部、宜蘭，還有綠色線的花東地區，高溫回升到28度左右，不過夜晚到明(14)日，氣溫就像溜滑梯，尤其北部地區低溫來到17度，而且各地低溫都不超過20度。週三氣溫短暫回升到24到26度，週四又會再下降個3度左右。前前後後隨著東北季風的強弱，氣溫變化的很快，尤其北部觀眾朋友，提醒您要隨時留意天氣變化。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB-5dk1h7La0%2Fmaxresdefault.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjixcTpf44to%2Fmaxresdefault.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSUAm6pej7us%2Fmaxresdefault.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111433.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612133111431.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612133111429.jpg&q=1)
-
-標籤：天氣、氣象、華視生活氣象
-
-> 原文出處：[今雨緩天氣穩定　北台氣溫回升高溫上看30度 - 氣象](https://news.cts.com.tw/cts/weather/202612/202612133111434.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 盧秀燕戰2028？　傳密會韓國瑜.李四川.張善政整合 - 政治
-
-*2026-12-13 12:10｜華視新聞網*
-
-盧秀燕戰2028？ 傳密會韓國瑜.李四川.張善政整合
-
-台中市長盧秀燕任期進入最後倒數，但她的政治能量沒有消退，更傳出早已把觸角伸向全台，近期密集拜會立法院長韓國瑜、桃園市長張善政與李四川等藍營要角，更傳出她當面直球探詢選總統意願、尋求結盟，就連前民眾黨主席柯文哲也正面回應，直言盧秀燕是「適當人選之一」，盧秀燕子弟兵黃健豪也證實，盧秀燕正在積極整合，外傳26日盧秀燕將表態參選一事，黃健豪保留不願證實。
-
-台中市長盧秀燕，12日晚上來到自己本命區北屯，出席親子活動提前陪市民過耶誕節，面對即將到來的卸任交接，盧秀燕積極維持高曝光度，盧秀燕在九合一選後，動作頻頻，政治觸角更悄悄跨出中台灣，鎖定拜會立法院長韓國瑜、桃園市長張善政，以及新北市長當選人李四川等黨內要角。
-
-據了解，她和張善政針對黨主席動向和桃園六席立委選情交換意見，而在會見韓國瑜、李四川時，更直接切入2028深水區，傳出她當面「打直球」探詢兩人是否有意角逐總統，確認對方態度後，隨即毛遂自薦、爭取支持，連前民眾黨主席柯文哲，也給出正面回應，直言盧秀燕是適當的人選之一。
-
-前民眾黨主席柯文哲說：「英文叫one of them，就是適當的人選之一，但是這樣我們又不能替國民黨決定，你們要誰出來選總統。」
-
-外界普遍看好盧秀燕成為藍營新共主，子弟兵黃健豪也間接證實，盧秀燕確實密集會晤黨內大老，不過外界盛傳，盧秀燕將在卸任市長後，最快26日就會正式表態角逐總統大位，對此黃健豪則是話說得保留，立委(國)黃健豪說：「應該不會這麼快，還需要一點時間，目前也還有一些時間跟空間，我認為說還是先整合好黨內各方面意見，再做一個明確的表態會比較好。」
-
-子弟兵口風緊不願提前掀底牌，盧秀燕究竟何時才要正式揮軍2028，政壇都在等她25號交接後，親自給出答案。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB-5dk1h7La0%2Fmaxresdefault.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjixcTpf44to%2Fmaxresdefault.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSUAm6pej7us%2Fmaxresdefault.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612093110046.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612013107370.jpg&q=1)
-
-標籤：參選、總統、盧秀燕
-
-> 原文出處：[盧秀燕戰2028？　傳密會韓國瑜.李四川.張善政整合 - 政治](https://news.cts.com.tw/cts/politics/202612/202612133111490.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 紅毛港百桌「烏魚饗宴」　吸千人吃辦桌.看大船入港 - 生活
 
 *2026-12-13 12:10｜華視新聞網*
@@ -340,15 +270,89 @@ JTBC新聞台記者說：「南韓國家情報院表示，正在確認金主愛�
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611153101264.jpg&q=1)
+![](https://www.cts.com.tw/data/news/photo/cts/202611/202611153101264.jpg)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611153101223.jpg&q=1)
+![](https://www.cts.com.tw/data/news/photo/cts/202611/202611153101223.jpg)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111502.jpg&q=75)
+![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111502.jpg)
 
 標籤：辦桌、高雄、紅毛港、烏魚
 
 > 原文出處：[紅毛港百桌「烏魚饗宴」　吸千人吃辦桌.看大船入港 - 生活](https://news.cts.com.tw/cts/life/202612/202612133111493.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 造價5.5億！南投「玄天上帝麥克風」限時開放登塔 - 綜合
+
+*2026-12-13 18:20｜華視新聞網*
+
+造價5.5億！南投「玄天上帝麥克風」限時開放登塔
+
+南投縣府斥資5.5億元，在名間鄉設置58公尺高的新地標「松嶺之星」，由於本身的外型設計，加上坐落位置緊鄰主祀玄天上帝的松柏嶺受天宮，因此經常被稱作是玄天上帝的麥克風，13號上午縣府搶先開放1天，讓300位民眾登塔體驗，站在塔的頂端能遠眺彰化平原、濁水溪的景致，不過縣府說「松嶺之星」還在招標階段，後續將等廠商得標進駐後，才會正式對外開放。
+
+南投名間鄉松柏嶺上，有一座高塔佇立，塔身黑白雙螺旋階梯設計，加上頂端有一顆黑色圓球，拉遠一看就像是一支麥克風，這是南投縣在地的新景點「松嶺之星」，縣府斥資5.5億元興建，塔高58公尺，站在塔的頂端向下俯瞰，可以欣賞360度環景，除了能遠眺彰化平原及濁水溪的景致，而這座「松嶺之星」，坐落的位置緊鄰主祀玄天上帝的松柏嶺受天宮，因此也被稱作是玄天上帝的麥克風。
+
+南投縣府副秘書長簡育民說：「大家來這邊可以去頂樓，如果有一些心聲要跟玄天上帝祈禱，可以透過麥克風上達天聽。」，南投縣府今(13)日這天，搶先開放300人登塔體驗，遊客們邊爬邊欣賞風景，不過來到50公尺高的位置，這裡是特別搭設的透明玻璃步道。
+
+參觀民眾說：「會怕，踩下來先不要看底下，先看旁邊。」，民眾嚇得不敢踏出第一步，畢竟往下一看，完全是透明的，呈現強烈的視覺與感官落差，參觀民眾說：「很漂亮，但是一看到地上就會頭暈，就不要看，看上面或前面比較好，不要往下看，不然越看越怕。」
+
+走著走著民眾逐漸適應，也開始樂在其中，不過今日這天只是暫時開放，縣府說目前仍在招標階段，後續要等民間廠商進駐後，才會正式對外開放。
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB-5dk1h7La0%2Fmaxresdefault.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjixcTpf44to%2Fmaxresdefault.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSUAm6pej7us%2Fmaxresdefault.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111602.jpg&q=1)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111601.jpg&q=1)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111599.jpg&q=75)
+
+標籤：南投、玄天上帝麥克風、登塔
+
+> 原文出處：[造價5.5億！南投「玄天上帝麥克風」限時開放登塔 - 綜合](https://news.cts.com.tw/cts/general/202612/202612133111580.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 遺失VIP演唱會門票　女粉絲查序號揪疑似侵占者 - 綜合
+
+*2026-12-13 18:15｜華視新聞網*
+
+遺失VIP演唱會門票 女粉絲查序號揪疑似侵占者
+
+饒舌歌手Top Barry，近日在台北流行音樂中心舉行演唱會，吸引大批歌迷買票進場支持。但是有粉絲買了最貴的VIP特區，卻在入場前意外遺失，她靈機一動去排隊人群一一詢問，問到第三人時，就發現了本來屬於她的序號。雖然最終順利進場觀賞演出，但她愈想愈氣，看完演唱會後便到派出所提出侵占告訴，除了幫自己出口氣，也希望撿票賊可以乖乖記取教訓。
+
+一開場，就獲得滿滿尖叫聲，饒舌歌手Top Barry，近日來台開唱，不少粉絲都買票進場支持，沒想到卻有女子，在前往演唱會會場的路上搞丟了票，當事人戴小姐說：「(從路上我還有摸到到剪票口就沒有)，(去問排隊的粉絲發現自己的序號)。」
+
+戴小姐在演唱會前，遺失自己花錢買來的門票相當失落，但沒想到竟有女子，拿著這張撿來的票準備進場，手腕上綁著藍色手環，戴小姐發現的時候，這名撿到門票的女子，早已完成報到，讓她相當傻眼，11日晚間，戴小姐與男友搭捷運到昆陽站，步行6分鐘，就能抵達台北流行音樂中心，沒想到因為外套口袋比較淺，門票半路掉了出來，還被其他人占為己有。
+
+歌曲Can't go back說：「What can I say，What can I talk，當熟悉的臉龐他對著我，我記不清多少次睡不著，可能我忘了初心是為什麼。」，雖然戴小姐後續仍有順利進場，但原本是滿懷期待，買了最貴的VIP特區，進場前卻出現這樣的插曲，心情難免受到影響。
+
+當事人戴小姐說：「(很傻眼掉5秒就被撿去用。」律師葉碩美說：「原買主只要拿著購票證明，或者是相關的兌換紀錄，以證明自己是所有權人，就可以對這個拾得人提出告訴。」
+
+雖然撿到門票的女子，最終沒能夠僥倖入場，但這樣的行為已經觸法，戴小姐事後也經到派出所提告侵占，除了幫自己出口氣，也希望撿票賊能記取教訓。
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB-5dk1h7La0%2Fmaxresdefault.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjixcTpf44to%2Fmaxresdefault.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSUAm6pej7us%2Fmaxresdefault.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
+
+![](https://www.cts.com.tw/data/images/9c/17/92/49/9c17924940077429a61e741896d8968d.webp)
+
+![](https://www.cts.com.tw/data/news/photo/cts/202611/202611123100397.jpg)
+
+![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111583.jpg)
+
+標籤：演唱會、VIP、門票、侵占
+
+> 原文出處：[遺失VIP演唱會門票　女粉絲查序號揪疑似侵占者 - 綜合](https://news.cts.com.tw/cts/general/202612/202612133111576.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

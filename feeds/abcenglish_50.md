@@ -1,3 +1,111 @@
+### Live: ASX to edge higher after Wall Street pulls out of dive, oil prices sink on renewed peace hopes
+
+*2026-12-13 20:00｜Stephen Letts*
+
+The ASX is set to follow Wall Street's lead higher after oil prices and global interest rates fall. Follow the day's events and insights from our business reporters on the ABC News live markets blog.
+
+標籤：Stock Market、Financial Markets、Currency、Cryptocurrency、Economy、Company News
+
+> 原文出處：[Live: ASX to edge higher after Wall Street pulls out of dive, oil prices sink on renewed peace hopes](https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Live: PM meets with OpenAI chief during trip to the US
+
+*2026-12-13 19:58｜Joshua Boscaini*
+
+OpenAI's chief tells the prime minister there is no evidence its artificial intelligence models are behind cyber attacks on Australian businesses. Follow live.
+
+標籤：Government and Politics、Federal Government、Parliament
+
+> 原文出處：[Live: PM meets with OpenAI chief during trip to the US](https://www.abc.net.au/news/2026-12-14/federal-politics-live-blog-albanese-openai-meeting/107495226)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### CSIRO reveals tick-induced meat allergy hotspots
+
+*2026-12-13 19:55｜Emma Johnson*
+
+Research has flagged parts of NSW and Queensland as hotspots for mammalian meat allergy, which causes severe or potentially life-threatening reactions to meat products.
+
+標籤：Public Health、Allergies
+
+> 原文出處：[CSIRO reveals tick-induced meat allergy hotspots](https://www.abc.net.au/news/2026-12-14/csiro-tick-induced-mammalian-meat-allergy-hotspots-qld-nsw/107487486)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Sweltering days ahead for Queensland as heatwave conditions continue
+
+*2026-12-13 19:48｜Charmayne Allison*
+
+Queenslanders are being warned "hot and sticky" conditions will likely persist across parts of the state until Wednesday.
+
+標籤：Weather
+
+> 原文出處：[Sweltering days ahead for Queensland as heatwave conditions continue](https://www.abc.net.au/news/2026-12-14/queensland-heatwave-conditions-continue-until-wednesday/107493886)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### As inflation hits, country towns urge tourists to keep visiting
+
+*2026-12-13 19:39｜Josh Brine and Becc Bird*
+
+Operators in the regions rely on summer tourism, but financial strain is leading some customers to cut their holidays short.
+
+標籤：Tourism and Leisure Industry、Travel and Tourism、Regional Communities
+
+> 原文出處：[As inflation hits, country towns urge tourists to keep visiting](https://www.abc.net.au/news/2026-12-14/financial-pressures-behind-tourism-decline/107480054)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Belgrade explosives plant blast 'felt like an atom bomb', resident says
+
+*2026-12-13 19:32｜Elias Clure*
+
+A Belgrade resident thought his country was under attack when a series of massive blasts levelled an explosives and munitions factory on the weekend.
+
+標籤：Explosions
+
+> 原文出處：[Belgrade explosives plant blast 'felt like an atom bomb', resident says](https://www.abc.net.au/news/2026-12-14/belgrade-prva-iskra-explosives-factory-blast-aftermath/107494664)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Tasmanian columnist quits after paper rejects stadium opinion piece
+
+*2026-12-13 19:32｜Josh Duggan*
+
+A Hobart barrister ends his weekly column in The Mercury after 24 years, saying the newspaper has rejected his piece criticising the financial burden imposed by the Macquarie Point stadium project.
+
+標籤：Print Media、Media Industry、Media、State and Territory Government、Infrastructure、AFL
+
+> 原文出處：[Tasmanian columnist quits after paper rejects stadium opinion piece](https://www.abc.net.au/news/2026-12-14/greg-barns-quits-as-mercury-columnist-over-stadium-piece/107494202)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### People at Bondi during terror attack say the trauma is still 'raw'
+
+*2026-12-13 19:19｜Pablo Viñales*
+
+A year on from Australia's worst terrorist attack, those affected by Bondi say the tragedy has shown the best of human nature.
+
+標籤：Terrorism、Community and Society、Religion
+
+> 原文出處：[People at Bondi during terror attack say the trauma is still 'raw'](https://www.abc.net.au/news/2026-12-14/nsw-bondi-terror-attack-one-year-anniversary-community-reflects/107475960)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Man on the run after Melbourne crime spree
+
+*2026-12-13 18:57*
+
+The offender is accused of robbery, assault and stealing a car while an 82-year-old woman was still inside.
+
+標籤：Crime、Police
+
+> 原文出處：[Man on the run after Melbourne crime spree](https://www.abc.net.au/news/2026-12-14/melbourne-crime-spree-suspect-on-run/107495166)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### The fight to stop defamation laws silencing women
 
 *2026-12-13 18:30｜Georgia Hitch*
@@ -94,7 +202,7 @@ It's a commonly held view — among borrowers, at least — that higher interest
 
 
 ---
-### Live: Australia marks one-year anniversary of Bondi Beach terror attack
+### Live: Bondi 'shattered some innocence' Minns says as Australia marks terror anniversary
 
 *2026-12-13 17:56｜Georgie Hewson and Thomas Morgan*
 
@@ -102,11 +210,11 @@ Commemorations will be held throughout today as Australians and the local Jewish
 
 標籤：Terrorism、Terrorist Attacks、Anniversaries
 
-> 原文出處：[Live: Australia marks one-year anniversary of Bondi Beach terror attack](https://www.abc.net.au/news/2026-12-14/bondi-beach-anniversary-one-year-live-coverage/107495084)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Live: Bondi 'shattered some innocence' Minns says as Australia marks terror anniversary](https://www.abc.net.au/news/2026-12-14/bondi-beach-anniversary-one-year-live-coverage/107495084)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
-### 'Human suffering is not a weapon': Israel's new foreign minsiter wants a reset
+### 'Human suffering is not a weapon': Israel's new foreign minister wants a reset
 
 *2026-12-13 14:30｜Matthew Doran*
 
@@ -114,7 +222,7 @@ Israel's new foreign minister is vowing the country's new government will reset 
 
 標籤：World Politics、Foreign Affairs、Unrest, Conflict and War
 
-> 原文出處：['Human suffering is not a weapon': Israel's new foreign minsiter wants a reset](https://www.abc.net.au/news/2026-12-14/israel-foreign-minister-yair-lapid-speech-palestinian-suffering/107494684)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：['Human suffering is not a weapon': Israel's new foreign minister wants a reset](https://www.abc.net.au/news/2026-12-14/israel-foreign-minister-yair-lapid-speech-palestinian-suffering/107494684)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -166,7 +274,7 @@ Both Australia and New Zealand will be left to count the cost of a gruelling dra
 
 
 ---
-### Governor-general posts first photos of Helen Haines since alleged attack
+### Governor-general shares first photos of Helen Haines since alleged attack
 
 *2026-12-13 08:41*
 
@@ -174,7 +282,7 @@ A post on Governor-General Sam Mostyn's social media account said she had spent 
 
 標籤：Health、Community and Society、Federal Government、Disabilities
 
-> 原文出處：[Governor-general posts first photos of Helen Haines since alleged attack](https://www.abc.net.au/news/2026-12-13/helen-haines-photos-released/107494478)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Governor-general shares first photos of Helen Haines since alleged attack](https://www.abc.net.au/news/2026-12-13/helen-haines-photos-released/107494478)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -187,111 +295,3 @@ Members of Melbourne's Jewish community have gathered in St Kilda at Songs for B
 標籤：Communities、Funerals and Memorial Services、Terrorist Attacks
 
 > 原文出處：[Melbourne's Jewish community looks for a brighter future after Bondi](https://www.abc.net.au/news/2026-12-13/songs-for-bondi-commemorations-melbourne-jewish-community/107489228)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Israelis hold rival rallies over Eisenkot’s government, 30 arrested in Tel Aviv
-
-*2026-12-13 06:57｜Rex Siu*
-
-Israeli police arrest 30 people blocking Tel Aviv's main highway as they protest against the new government of Gadi Eisenkot, while a pro-government rally expresses relief at the end of Benjamin Netanyahu's time in office.
-
-標籤：Protests and Demonstrations、World Politics
-
-> 原文出處：[Israelis hold rival rallies over Eisenkot’s government, 30 arrested in Tel Aviv](https://www.abc.net.au/news/2026-12-13/israel-reallies-eisenkot-netanyahu-tel-aviv-arrests/107494256)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 'We belong': Australia's youngest MP promises to be a voice for youth
-
-*2026-12-13 04:34｜Melissa Brown and Natasha Schapova*
-
-From Pakistan to her parents' pizza shop in Melbourne's northern suburbs, new Broadmeadows MP 19-year-old Maryam Nasim says she won't take any day in Victoria's parliament for granted.
-
-標籤：State and Territory Elections
-
-> 原文出處：['We belong': Australia's youngest MP promises to be a voice for youth](https://www.abc.net.au/news/2026-12-13/maryam-nasim-broadmeadows-youngest-mp-elected-in-australia/107493900)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Escaped tiger from Indian zoo caught after massive search
-
-*2026-12-13 04:30*
-
-A tiger that escaped from an Indian zoo and sparked a massive search operation involving commandos, drones and elephants was caught early on Sunday, officials said.
-
-標籤：Animals
-
-> 原文出處：[Escaped tiger from Indian zoo caught after massive search](https://www.abc.net.au/news/2026-12-13/indian-authorities-say-escaped-tiger-captured-drones-deployed/107494220)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Outback cheerleader eyes NFL prestige with LA Rams
-
-*2026-12-13 04:00｜Kristina Rosengren and Sarah McConnell*
-
-Maxine Rose has been a cheerleader in the NRL for eight years, but now her sights are set on the NFL.
-
-標籤：Cheerleading
-
-> 原文出處：[Outback cheerleader eyes NFL prestige with LA Rams](https://www.abc.net.au/news/2026-12-13/outback-cheerleader-eyes-nfl-prestige-with-la-rams/107455460)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### From aquabikes to 'Cuddle n Bubble' offers, selling Canberra over the years
-
-*2026-12-13 03:32｜Penny Travers and Lish  Fejer*
-
-Since the capital's beginnings, Canberra has been promoting itself to tourists as a unique destination.
-
-標籤：Libraries, Museums and Galleries、Tourism and Leisure Industry、Culture
-
-> 原文出處：[From aquabikes to 'Cuddle n Bubble' offers, selling Canberra over the years](https://www.abc.net.au/news/2026-12-13/history-of-canberra-tourism-exhibition/107492406)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### New hope for sea lions threatened by bird flu, hookworm and feral cats
-
-*2026-12-13 03:27｜Matthew Ward Agius and Peta Doherty*
-
-It is hoped a bird flu vaccine developed by a US company for cattle will see positive results in Australia's endemic endangered sea lions.
-
-標籤：Veterinary Medicine、Animals、Bird Flu
-
-> 原文出處：[New hope for sea lions threatened by bird flu, hookworm and feral cats](https://www.abc.net.au/news/2026-12-13/us-bird-flu-vaccine-to-be-trialled-in-sa-sea-lions/107494100)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Protesters take to streets over new law banning Japanese princess from throne
-
-*2026-12-13 03:22*
-
-With popular Japanese Princess Aiko banned from becoming empress, her fans take to the streets in protest.
-
-標籤：Royalty、World Politics、Gender Equality
-
-> 原文出處：[Protesters take to streets over new law banning Japanese princess from throne](https://www.abc.net.au/news/2026-12-13/japan-princess-aiko-s-fans-protest-laws-that-prevent-her-rule/107494060)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Serbian government not ruling out sabotage after deadly explosion
-
-*2026-12-13 03:11*
-
-It is not clear what cause the huge multiple explosions at a TNT plant near Belgrade, but officials said that sabotage could not yet be ruled out.
-
-標籤：Explosions、Fires、Industrial Fires
-
-> 原文出處：[Serbian government not ruling out sabotage after deadly explosion](https://www.abc.net.au/news/2026-12-13/what-we-know-serbia-prva-iskra-explosion-why-it-matters/107493994)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### How Kai went from sudden paralysis to world champ shredder
-
-*2026-12-13 03:08｜Annabelle Kablean and Fletcher Crowley*
-
-Emergency scans revealed a spinal condition so rare the doctors treating teen Kai Colless didn't recognise it. But he went from lying in a hospital bed unable to move to a world champion surfer just four months later.
-
-標籤：Surfing、Disabilities、Sport、Exercise and Fitness、Health、Human Interest、Mental Health
-
-> 原文出處：[How Kai went from sudden paralysis to world champ shredder](https://www.abc.net.au/news/2026-12-13/kai-colless-para-surf-champion/107483446)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準

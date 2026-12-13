@@ -86,7 +86,7 @@
 
 越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F613-11-57-13.png&q=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-11-57-13.png?w=1200&ssl=1&quality=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div>
 
 越南与保加利亚分享核电和灵活电力系统经验
 
@@ -484,7 +484,7 @@
 
 越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F613-11-57-13.png&q=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-11-57-13.png?w=1200&ssl=1&quality=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div>
 
 越南与保加利亚分享核电和灵活电力系统经验
 
@@ -644,7 +644,7 @@
 
 越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F613-11-57-13.png&q=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-11-57-13.png?w=1200&ssl=1&quality=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div>
 
 越南与保加利亚分享核电和灵活电力系统经验
 
@@ -706,7 +706,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F513-11-57-11.png&q=75" alt="越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章"></div><p align="center"><em>越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F613-11-57-13.png&q=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div><p align="center"><em>越南与保加利亚分享核电和灵活电力系统经验</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-11-57-13.png?w=1200&ssl=1&quality=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div><p align="center"><em>越南与保加利亚分享核电和灵活电力系统经验</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F313-11-57-8.png&q=75" alt="越南国会主席陈青敏会见俄越友好组织代表"></div><p align="center"><em>越南国会主席陈青敏会见俄越友好组织代表</em></p>
 
@@ -760,7 +760,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F613-11-57-13.png&q=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-11-57-13.png?w=1200&ssl=1&quality=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div>
 
 越南与保加利亚分享核电和灵活电力系统经验
 
@@ -842,7 +842,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 2026年前11个月货物进出口总额增长 35.2%
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F613-11-57-13.png&q=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-11-57-13.png?w=1200&ssl=1&quality=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div>
 
 越南与保加利亚分享核电和灵活电力系统经验
 
@@ -990,7 +990,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F513-11-57-11.png&q=75" alt="越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章"></div><p align="center"><em>越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F613-11-57-13.png&q=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div><p align="center"><em>越南与保加利亚分享核电和灵活电力系统经验</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-11-57-13.png?w=1200&ssl=1&quality=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div><p align="center"><em>越南与保加利亚分享核电和灵活电力系统经验</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F713-11-57-16.png&q=75" alt="越南与新西兰促进城市治理与发展合作"></div><p align="center"><em>越南与新西兰促进城市治理与发展合作</em></p>
 
@@ -1042,7 +1042,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F513-11-57-11.png&q=75" alt="越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章"></div><p align="center"><em>越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F613-11-57-13.png&q=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div><p align="center"><em>越南与保加利亚分享核电和灵活电力系统经验</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-11-57-13.png?w=1200&ssl=1&quality=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div><p align="center"><em>越南与保加利亚分享核电和灵活电力系统经验</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F313-11-57-8.png&q=75" alt="越南国会主席陈青敏会见俄越友好组织代表"></div><p align="center"><em>越南国会主席陈青敏会见俄越友好组织代表</em></p>
 
@@ -1182,7 +1182,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F613-11-57-13.png&q=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-11-57-13.png?w=1200&ssl=1&quality=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div>
 
 越南与保加利亚分享核电和灵活电力系统经验
 
@@ -1258,7 +1258,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F613-11-57-13.png&q=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-11-57-13.png?w=1200&ssl=1&quality=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div>
 
 越南与保加利亚分享核电和灵活电力系统经验
 
@@ -1316,7 +1316,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F513-11-57-11.png&q=75" alt="越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章"></div><p align="center"><em>越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F613-11-57-13.png&q=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div><p align="center"><em>越南与保加利亚分享核电和灵活电力系统经验</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-11-57-13.png?w=1200&ssl=1&quality=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div><p align="center"><em>越南与保加利亚分享核电和灵活电力系统经验</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F313-11-57-8.png&q=75" alt="越南国会主席陈青敏会见俄越友好组织代表"></div><p align="center"><em>越南国会主席陈青敏会见俄越友好组织代表</em></p>
 
@@ -1384,7 +1384,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F613-11-57-13.png&q=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-11-57-13.png?w=1200&ssl=1&quality=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div>
 
 越南与保加利亚分享核电和灵活电力系统经验
 
@@ -1472,7 +1472,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F613-11-57-13.png&q=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-11-57-13.png?w=1200&ssl=1&quality=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div>
 
 越南与保加利亚分享核电和灵活电力系统经验
 
@@ -1722,7 +1722,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/10/26/www26-12-41-19.jpg?w=1200&ssl=1&quality=75" alt="烟火气里的无界课堂"></div><p align="center"><em>烟火气里的无界课堂</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F24%2Ftbt24-15-39-53.jpg&q=75" alt="越南文化日：构筑越南价值"></div><p align="center"><em>越南文化日：构筑越南价值</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/24/tbt24-15-39-53.jpg?w=1200&ssl=1&quality=75" alt="越南文化日：构筑越南价值"></div><p align="center"><em>越南文化日：构筑越南价值</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F10%2F29%2F1429-15-29-13.jpg&q=75" alt="南部高棉族的史诗舞蹈与神话面具"></div><p align="center"><em>南部高棉族的史诗舞蹈与神话面具</em></p>
 
@@ -2582,7 +2582,7 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F513-11-57-11.png&q=75" alt="越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章"></div><p align="center"><em>越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F613-11-57-13.png&q=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div><p align="center"><em>越南与保加利亚分享核电和灵活电力系统经验</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-11-57-13.png?w=1200&ssl=1&quality=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div><p align="center"><em>越南与保加利亚分享核电和灵活电力系统经验</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F313-11-57-8.png&q=75" alt="越南国会主席陈青敏会见俄越友好组织代表"></div><p align="center"><em>越南国会主席陈青敏会见俄越友好组织代表</em></p>
 
@@ -2628,7 +2628,7 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F513-11-57-11.png&q=75" alt="越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章"></div><p align="center"><em>越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F613-11-57-13.png&q=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div><p align="center"><em>越南与保加利亚分享核电和灵活电力系统经验</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-11-57-13.png?w=1200&ssl=1&quality=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div><p align="center"><em>越南与保加利亚分享核电和灵活电力系统经验</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F313-11-57-8.png&q=75" alt="越南国会主席陈青敏会见俄越友好组织代表"></div><p align="center"><em>越南国会主席陈青敏会见俄越友好组织代表</em></p>
 
@@ -2692,7 +2692,7 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F613-11-57-13.png&q=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-11-57-13.png?w=1200&ssl=1&quality=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div>
 
 越南与保加利亚分享核电和灵活电力系统经验
 
@@ -2756,7 +2756,7 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F06%2F26-9-2-45.png&q=75" alt="战略技术为九龙江三角洲发展注入动力"></div><p align="center"><em>战略技术为九龙江三角洲发展注入动力</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F03%2F133-23-55-14.png&q=75" alt="越南应用机器人技术推动工业发展"></div><p align="center"><em>越南应用机器人技术推动工业发展</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/03/133-23-55-14.png?w=1200&ssl=1&quality=75" alt="越南应用机器人技术推动工业发展"></div><p align="center"><em>越南应用机器人技术推动工业发展</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F02%2F32-0-9-39.png&q=75" alt="越南迈向数字基础设施自主化"></div><p align="center"><em>越南迈向数字基础设施自主化</em></p>
 
@@ -2792,7 +2792,7 @@ IMD世界竞争力中心主任阿图罗·布里斯(Arturo Bris)教授指出，�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F06%2F26-9-2-45.png&q=75" alt="战略技术为九龙江三角洲发展注入动力"></div><p align="center"><em>战略技术为九龙江三角洲发展注入动力</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F03%2F133-23-55-14.png&q=75" alt="越南应用机器人技术推动工业发展"></div><p align="center"><em>越南应用机器人技术推动工业发展</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/03/133-23-55-14.png?w=1200&ssl=1&quality=75" alt="越南应用机器人技术推动工业发展"></div><p align="center"><em>越南应用机器人技术推动工业发展</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F02%2F32-0-9-39.png&q=75" alt="越南迈向数字基础设施自主化"></div><p align="center"><em>越南迈向数字基础设施自主化</em></p>
 

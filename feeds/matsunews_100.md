@@ -3000,74 +3000,6 @@ ShareThis BEGIN ShareThis END
 
 
 ---
-### 《馬祖閩東語字辭典》發表會暨紀念展覽　見證母語傳承
-
-*2026-12-11*
-
-《馬祖閩東語字辭典》發表會暨紀念展覽 見證母語傳承
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Flogo520.png&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261211175835_48.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261211175851_65.jpg&q=75)
-
-【本報訊】為緬懷陳高志老師辭世一周年，今（11）日於馬祖梅石藝文中心舉辦《馬祖閩東語字辭典》發表會暨紀念展覽，邀請家屬、教育界及關心馬祖文化的各界人士參與。活動結合書籍發表、導讀與展覽，回顧老師投入閩東語研究、教育及文化保存的足跡，讓其對家鄉與母語的深情，透過文字與聲音持續傳遞。代理秘書長陳明傑代表縣長王忠銘出席，與關心馬祖文化的各界人士，共同見證字辭典問世，回顧陳高志投入母語研究、教育及文化保存的足跡。
-
-代理秘書長陳明傑致詞時，感謝文化部對此次出版與文化工作的支持，現場亦頒發感謝狀，感謝家屬捐贈陳高志相關珍貴藏書給連江縣圖書館典藏，讓他多年累積的研究成果得以保存、延續，並與大眾共享。
-
-隨後，由深耕馬祖教育多年的劉碧雲校長，向與會者介紹字辭典的編排特色與使用導讀。該書不僅釐清詞義、記錄文字，更在詞條旁附有 QR Code，掃描即可聆聽標準發音，搭配插圖重現馬祖日常風貌。在活動現場中，透過安排閩東語互動問答，引導民眾從熟悉詞彙重拾母語記憶，讓馬祖語走出紙本，重新融入家庭與社區生活。
-
-縣府文化處表示，這次搭配的紀念展覽以「酒香食憶」、「校園記事」、「母語傳承」及「歌詠馬祖」四大主題為軸，展出書籍、手稿、歌曲與老照片，呈現陳高志老師多元的文化貢獻。從家族釀酒記憶、飲食民俗書寫，到返鄉任教、編撰母語教材，再到以歌謠吟唱家鄉情感，件件展品串起老師的生命片段，引領觀者循著文字、影像與旋律，走進他畢生耕耘馬祖文化的歷程。
-
-活動尾聲，伴隨老師創作曲〈彼岸花開時〉的旋律，現場播放影像回顧其生平足跡。展場也特別呈現老師親筆寫下的文字 ：「走在文化斑斕的路上，我正在路上，我還在路上，做紮根的工作。」短短數語，道盡他始終如一的信念與不曾停歇的耕耘。老師雖已遠行，但留下的文字、歌聲與研究成果，仍持續訴說對文化的深情；期盼藉由字辭典出版與紀念展覽，讓馬祖語在生活中持續被聽見、被使用，世代傳承。
-
-文化處指出，陳高志老師紀念展將於梅石一樓展出至12月13日(週日)，歡迎各界踴躍前往參觀。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75" alt="縣長臉書"></div><p align="center"><em>縣長臉書</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75" alt="馬祖酒廠"></div><p align="center"><em>馬祖酒廠</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75" alt="3智慧水管家"></div><p align="center"><em>3智慧水管家</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75" alt="4北海坑道藍眼淚"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75" alt="5衛生局毒防中心"></div><p align="center"><em>5衛生局毒防中心</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75" alt="8消防局"></div><p align="center"><em>8消防局</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75" alt="10白日夢-馬祖好物"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75" alt="12白日夢-藝術島商標"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261204182514_65.jpeg&q=75" alt="6圖亞圖-社區規劃師"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75" alt="9環資局-環境維護"></div><p align="center"><em>9環資局-環境維護</em></p>
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Ffrontend%2Fimg%2FItop2.png&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Ffrontend%2Fimg%2Ftop2.png&q=75)
-
-標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
-
-> 原文出處：[《馬祖閩東語字辭典》發表會暨紀念展覽　見證母語傳承](https://www.matsu-news.gov.tw/news/article/246813)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 「包中」傳祝福　縣長王忠銘赴馬祖高中為高三學子大考加油
 
 *2026-12-11*
@@ -3131,6 +3063,74 @@ ShareThis BEGIN ShareThis END
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
 > 原文出處：[「包中」傳祝福　縣長王忠銘赴馬祖高中為高三學子大考加油](https://www.matsu-news.gov.tw/news/article/246803)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 《馬祖閩東語字辭典》發表會暨紀念展覽　見證母語傳承
+
+*2026-12-11*
+
+《馬祖閩東語字辭典》發表會暨紀念展覽 見證母語傳承
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Flogo520.png&q=75)
+
+![](https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261211175835_48.jpg?w=800&ssl=1&quality=75)
+
+![](https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261211175851_65.jpg?w=800&ssl=1&quality=75)
+
+【本報訊】為緬懷陳高志老師辭世一周年，今（11）日於馬祖梅石藝文中心舉辦《馬祖閩東語字辭典》發表會暨紀念展覽，邀請家屬、教育界及關心馬祖文化的各界人士參與。活動結合書籍發表、導讀與展覽，回顧老師投入閩東語研究、教育及文化保存的足跡，讓其對家鄉與母語的深情，透過文字與聲音持續傳遞。代理秘書長陳明傑代表縣長王忠銘出席，與關心馬祖文化的各界人士，共同見證字辭典問世，回顧陳高志投入母語研究、教育及文化保存的足跡。
+
+代理秘書長陳明傑致詞時，感謝文化部對此次出版與文化工作的支持，現場亦頒發感謝狀，感謝家屬捐贈陳高志相關珍貴藏書給連江縣圖書館典藏，讓他多年累積的研究成果得以保存、延續，並與大眾共享。
+
+隨後，由深耕馬祖教育多年的劉碧雲校長，向與會者介紹字辭典的編排特色與使用導讀。該書不僅釐清詞義、記錄文字，更在詞條旁附有 QR Code，掃描即可聆聽標準發音，搭配插圖重現馬祖日常風貌。在活動現場中，透過安排閩東語互動問答，引導民眾從熟悉詞彙重拾母語記憶，讓馬祖語走出紙本，重新融入家庭與社區生活。
+
+縣府文化處表示，這次搭配的紀念展覽以「酒香食憶」、「校園記事」、「母語傳承」及「歌詠馬祖」四大主題為軸，展出書籍、手稿、歌曲與老照片，呈現陳高志老師多元的文化貢獻。從家族釀酒記憶、飲食民俗書寫，到返鄉任教、編撰母語教材，再到以歌謠吟唱家鄉情感，件件展品串起老師的生命片段，引領觀者循著文字、影像與旋律，走進他畢生耕耘馬祖文化的歷程。
+
+活動尾聲，伴隨老師創作曲〈彼岸花開時〉的旋律，現場播放影像回顧其生平足跡。展場也特別呈現老師親筆寫下的文字 ：「走在文化斑斕的路上，我正在路上，我還在路上，做紮根的工作。」短短數語，道盡他始終如一的信念與不曾停歇的耕耘。老師雖已遠行，但留下的文字、歌聲與研究成果，仍持續訴說對文化的深情；期盼藉由字辭典出版與紀念展覽，讓馬祖語在生活中持續被聽見、被使用，世代傳承。
+
+文化處指出，陳高志老師紀念展將於梅石一樓展出至12月13日(週日)，歡迎各界踴躍前往參觀。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75" alt="縣長臉書"></div><p align="center"><em>縣長臉書</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75" alt="馬祖酒廠"></div><p align="center"><em>馬祖酒廠</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75" alt="3智慧水管家"></div><p align="center"><em>3智慧水管家</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75" alt="4北海坑道藍眼淚"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75" alt="5衛生局毒防中心"></div><p align="center"><em>5衛生局毒防中心</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75" alt="8消防局"></div><p align="center"><em>8消防局</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75" alt="10白日夢-馬祖好物"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75" alt="12白日夢-藝術島商標"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261204182514_65.jpeg&q=75" alt="6圖亞圖-社區規劃師"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75" alt="9環資局-環境維護"></div><p align="center"><em>9環資局-環境維護</em></p>
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Ffrontend%2Fimg%2FItop2.png&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Ffrontend%2Fimg%2Ftop2.png&q=75)
+
+標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
+
+> 原文出處：[《馬祖閩東語字辭典》發表會暨紀念展覽　見證母語傳承](https://www.matsu-news.gov.tw/news/article/246813)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

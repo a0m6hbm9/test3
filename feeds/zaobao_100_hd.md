@@ -166,9 +166,9 @@
 
 身兼国防部高级政务部长的扎吉哈，是继费绍尔之后，第二名主管回教事务的非正部长级政务官。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff50447aaac5583a7e89bb98b4f7be8e30bbc0fa007e90a2773541fc523c928b9&q=75" alt="扎吉哈：主管回教事务不只落实政策 更要赢得社群信任"></div><p align="center"><em>扎吉哈：主管回教事务不只落实政策 更要赢得社群信任</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f50447aaac5583a7e89bb98b4f7be8e30bbc0fa007e90a2773541fc523c928b9?w=1200&ssl=1&quality=75" alt="扎吉哈：主管回教事务不只落实政策 更要赢得社群信任"></div><p align="center"><em>扎吉哈：主管回教事务不只落实政策 更要赢得社群信任</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F97092e19d30f8c29743f07779a205334e4fd41ad640cdc6b54ee1250928bb557&q=75" alt="扎吉哈：要打破“掉队一群”刻板印象 提供机会让马来青年发挥潜能"></div><p align="center"><em>扎吉哈：要打破“掉队一群”刻板印象 提供机会让马来青年发挥潜能</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/97092e19d30f8c29743f07779a205334e4fd41ad640cdc6b54ee1250928bb557?w=1200&ssl=1&quality=75" alt="扎吉哈：要打破“掉队一群”刻板印象 提供机会让马来青年发挥潜能"></div><p align="center"><em>扎吉哈：要打破“掉队一群”刻板印象 提供机会让马来青年发挥潜能</em></p>
 
 扎吉哈透露，费绍尔对外宣布辞职约两天前， 黄循财 总理在一次内阁会议结束后告知他有关消息，并表明有意让他接管回教事务。
 
