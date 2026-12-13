@@ -1334,7 +1334,7 @@ www.bergwaldprojekt.de
 
 *2013-03-06 15:27｜更新：2015-02-25 09:17*
 
-![](https://i3.wp.com/www.deutschland.de/sites/default/files/article_images/pimg_191435_Messe_ITB_Asien_A.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.deutschland.de%2Fsites%2Fdefault%2Ffiles%2Farticle_images%2Fpimg_191435_Messe_ITB_Asien_A.jpg&q=75)
 
 亚洲是一个增长中的市场 -- 对于正在乐观展望2013年的旅游业也是如此。第六届亚洲国际旅游交易会将于10月在新加坡举行。
 

@@ -1,13 +1,3 @@
-### Blast at Serbia explosives factory devastates town, killing 11 and injuring more than 1,700
-
-*2026-12-13 02:09*
-
-The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.
-
-> 原文出處：[Blast at Serbia explosives factory devastates town, killing 11 and injuring more than 1,700](https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ### Burnham says plan will address 'social vandalism' of austerity
 
 *2026-12-13 03:07*

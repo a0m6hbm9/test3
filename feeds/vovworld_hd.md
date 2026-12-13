@@ -218,13 +218,13 @@ Latest Tab Most Popular Tab
 
 2027年APEC非正式高官会（ISOM）：从首场活动便留下印记
 
-2026年越南国际防务展开幕：和平、友谊、合作、共同发展
-
 国际社会要求胡塞武装开放通往塔伊兹市的援助通道
 
-美联储面临持续加息以遏制通胀的压力美联储面临持续加息以遏制通胀的压力
+2026年越南国际防务展开幕：和平、友谊、合作、共同发展
 
 APEC 2027：共同构建共同繁荣的新合作阶段
+
+美联储面临持续加息以遏制通胀的压力美联储面临持续加息以遏制通胀的压力
 
 美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景
 
@@ -258,13 +258,13 @@ Latest Tab Most Popular Tab
 
 2026年越南国际防务展开幕：和平、友谊、合作、共同发展
 
-美联储面临持续加息以遏制通胀的压力美联储面临持续加息以遏制通胀的压力
-
 APEC 2027：共同构建共同繁荣的新合作阶段
 
-2026年越南国际防务展开幕式第二次彩排
+美联储面临持续加息以遏制通胀的压力美联储面临持续加息以遏制通胀的压力
 
 美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景
+
+2026年越南国际防务展开幕式第二次彩排
 
 > 原文出處：[2026/12/11](https://vovworld.vn/zh-CN/yizhouyinpin/20261211-2487300.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
 
@@ -618,7 +618,7 @@ APEC 2027：共同构建共同繁荣的新合作阶段
 
 [VOVWORLD] - 越南政府总理黎明兴和新加坡总理黄循财12月3日下午在胡志明市共同主持两国总理第三次年度会议，并出席越新工业园区联营责任有限公司成立30周年纪念典礼。
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq-3.12-am_toi-23-viet_nam-anh_1.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq-3.12-am_toi-23-viet_nam-anh_1.jpg&q=75)
 
 会议上，黎明兴建议双方继续增强传统增长动力，同时推进数字经济、绿色经济、能源转型、基础设施互联互通等新领域合作，以及朝着智慧、可持续方向发展新一代越新工业园区。黎明兴表示，两国将加强在各多边论坛上的密切协调，尤其是在2027年越南担任亚太经合组织主席国和新加坡担任东盟轮值主席的背景下。
 
@@ -724,7 +724,7 @@ APEC 2027：共同构建共同繁荣的新合作阶段
 
 *2026-12-08*
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/8.12_fms_10.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F8.12_fms_10.jpg&q=75)
 
 星期二, 11:38, 08/12/2026
 
@@ -938,7 +938,7 @@ Audio Player Latest Section Popular Section
 
 [VOVWORLD] - 越南政府常务副总理、2027年亚太经合组织（APEC）国家委员会主席范家足12月7日在嘉莱省归仁坊出席2027 APEC年优先事项国际会议并致开幕辞。这是2027 APEC越南年的开幕活动，在APEC非正式高官会（ISOM）框架内举行。
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/07.12_amc_17.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F07.12_amc_17.jpg&q=75)
 
 范家足在开幕致辞中强调，第三次担任APEC东道主是越南的荣誉、责任和机会，有助于越南为巩固该论坛的作用与生命力作出更切实贡献。
 
@@ -1024,7 +1024,7 @@ Audio Player Latest Section Popular Section
 
 [VOVWORLD] - 2026年越南国际防务展揭幕
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_10.12_fms_1_anh_2.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_10.12_fms_1_anh_2.jpg&q=75)
 
 12月10日上午，2026年越南国际防务展在河内嘉林机场开幕。以“和平、友谊、合作促发展”为主题的本届展会是重要的防务外交活动，旨在彰显越南和平、以自卫为导向的国防政策，同时增进与国际伙伴之间的相互了解和信任。 2026年越南国际防务展总占地面积近12.4万平方米，较2024年增加约2.4万平方米。来自44个国家的80个国际代表团报名参会，其中包括9个由部长级官员率领的代表团。这是越南第三次举办国际防务展。越南人民军总政治局宣训局副局长阮春水少将表示：“本届展会在规模、内容及组织形式上均有诸多创新。除了展示越南及其他国家先进的国防技术与装备外，展会还将举办丰富多彩的活动，包括研讨会、专题讨论、实地演练、现场演示以及企业商务交流对接会。从而促进专业经验交流、深化合作、推动技术交流，并为国内外国防机构、相关单位及企业拓展合作伙伴关系创造机遇”。 2026年越南国际防务展于12月10日至13日在河内嘉林机场举行。其中，12月12日和13日将向公众开放。
 
@@ -1036,7 +1036,7 @@ Audio Player Latest Section Popular Section
 
 *2026-12-06*
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/6.12_am_1_anh_2.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F6.12_am_1_anh_2.jpg&q=75)
 
 苏林总书记、国家主席出席“山河誓言”政论艺术晚会
 
@@ -1064,7 +1064,7 @@ Audio Player Latest Section Popular Section
 
 [VOVWORLD] - 中东冲突引发的能源冲击，以及人工智能（AI）技术投资浪潮是2026年主导全球经济的主要因素，与此同时，主要经济体之间的贸易冲突和关税问题得到了一定程度的控制。
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/11.12%20tsqt%20am%20anh%201.JPG?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F11.12%2520tsqt%2520am%2520anh%25201.JPG&q=75)
 
 在2026年全球经济展望年终报告中，主要经济和金融机构预测2026年全球经济增长率为3.1%至3.2%，低于2025年，但可以避免衰退风险。
 
@@ -1096,7 +1096,7 @@ Audio Player Latest Section Popular Section
 
 [VOVWORLD] - 12月10日至13日在首都河内嘉林机场举行的第三届越南国际防务展吸引数百家国防工业企业和国际代表团参加。展会不仅介绍越南国防工业成就，还为越南扩大合作关系，推介国内研发生产能力，重申对地区和世界和平、稳定的责任创造机会。
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F10.12_tsct_am_anh_1.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F10.12_tsct_am_anh_1.jpg&q=75)
 
 以“和平·友好·合作共促发展”为主题，2026年越南国际防务展不仅展示军事成就，还为各伙伴对话和对接搭建平台。
 
@@ -1134,7 +1134,7 @@ Audio Player Latest Section Popular Section
 
 [VOVWORLD] - 2026年12月，越南将全力以赴实现既定目标，其中核心任务是加快公共投资资金到位，刺激国内消费。在时间紧迫的情况下，各部委、行业和各地方政府正竭尽所能，挖掘一切机遇和发展潜力，以实现既定的增长目标。
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/09.12_tsct_am_anh_1.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F09.12_tsct_am_anh_1.jpg&q=75)
 
 政府总理黎明兴要求重点促进那些仍有发展潜能或增长未达标的行业、领域和地区的增长；并具体化与资源有效调动、配置和利用相关的增长目标。
 
@@ -1168,7 +1168,7 @@ Audio Player Latest Section Popular Section
 
 [VOVWORLD] - 2026年，全球气候和环境指标持续恶化，屡创新低，人类也日益遭受极端天气现象带来的严重后果。
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/8.12_tsqt_am_anh_1_0.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F8.12_tsqt_am_anh_1_0.jpg&q=75)
 
 2026年，世界多地出现创纪录的高温；尼泊尔遭受严重的自然灾害；数十年来最强的超级厄尔尼诺现象将再次出现；而《联合国气候变化框架公约》第31届缔约方大会（COP31）也以令人失望的失败告终。
 
@@ -1200,7 +1200,7 @@ Audio Player Latest Section Popular Section
 
 [VOVWORLD] - 捷克总理安德烈·巴比什（Andrej Babiš）12月6日至9日对越南进行正式访问。此访在两国关系积极发展，尤其是在2025年1月提升为战略伙伴关系的背景下进行，不仅巩固两国76年的友好基础，还提供机会以挖掘新合作潜力，推动双边关系走向深入、务实和有效。
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_07.12_tsct_anh1.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_07.12_tsct_anh1.jpg&q=75)
 
 巴比什总理的访问不仅旨在加强政治关系，还着眼于通过具体计划和项目扩大经济合作。
 
@@ -1236,7 +1236,7 @@ Audio Player Latest Section Popular Section
 
 *2026-12-09*
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/pho-viet-nam-tai-trung-quoc-nguoi-trung-quoc-nau-pho-viet-.vov_.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fpho-viet-nam-tai-trung-quoc-nguoi-trung-quoc-nau-pho-viet-.vov_.jpg&q=75)
 
 星期三, 09:22, 09/12/2026
 
@@ -1262,7 +1262,7 @@ Audio Player Latest Section Popular Section
 
 [VOVWORLD] - 第十二届全国对外新闻奖颁奖典礼12月2日晚在河内举行。越南之声广播电台对外部（VOV5）记者组荣获广播类别一等奖。
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq-thong_tin_doi_ngoai_7.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq-thong_tin_doi_ngoai_7.png&q=75)
 
 今年全国对外新闻奖由中央对外工作与融入国际事务指导委员会、中央宣教部主办，有关机构协办。出席颁奖典礼的有政治局委员、中央书记处书记、中央宣教部部长郑文决，政治局委员、中央书记处书记、越南人民军总政治局局长阮仲义大将。
 
@@ -1288,7 +1288,7 @@ Audio Player Latest Section Popular Section
 
 *2026-11-26*
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/bq-ngay_vh_1.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fbq-ngay_vh_1.jpg&q=75)
 
 Thứ năm, 19:02, 26/11/2026
 
@@ -1338,7 +1338,7 @@ Audio Player Latest Section Popular Section
 
 *2026-11-21*
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/bq-dinh_nam_huong_1.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fbq-dinh_nam_huong_1.jpg&q=75)
 
 星期六, 17:00, 21/11/2026
 
@@ -1390,7 +1390,7 @@ Audio Player Latest Section Popular Section
 
 *2026-11-18*
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/05.6%20-%20ANH%20THEU_LANG%20SON.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F05.6%2520-%2520ANH%2520THEU_LANG%2520SON.png&q=75)
 
 星期三, 12:14, 18/11/2026
 
@@ -1414,7 +1414,7 @@ Audio Player Latest Section Popular Section
 
 *2026-11-15*
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/van_mieu_3.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fvan_mieu_3.jpg&q=75)
 
 文庙—国子监950年：继承越南民族好学传统
 
@@ -1464,7 +1464,7 @@ Audio Player Latest Section Popular Section
 
 *2026-11-07*
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/mua_vang_13_0.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fmua_vang_13_0.jpg&q=75)
 
 星期六, 22:37, 07/11/2026
 

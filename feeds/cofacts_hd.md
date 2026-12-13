@@ -1,3 +1,13 @@
+### https://news.tvbs.com.tw/life/4064261?utm_source=facebook&utm_medium=fbarticleco…
+
+*2026-12-13 05:41｜Cofacts 真的假的（社群查核資料）*
+
+https://news.tvbs.com.tw/life/4064261?utm_source=facebook&utm_medium=fbarticlecomments&fbclid=IwZnRzaAWLDy9leHRuA2FlbQIxMQBwZG9mBWZkaWQWUUCAlN7UPRvZP-8o6h0WWh4G77UNynNydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR_tYR1alGXuiOdhhqPiTdusMLRCKpuy0PZLl0Tu6-NQCwGERhP-7Xn35f_hTQ_aem_43H2K2nWQuL_t0ZXHMuSww
+
+> 原文出處：[https://news.tvbs.com.tw/life/4064261?utm_source=facebook&utm_medium=fbarticleco…](https://cofacts.tw/article/ngwg0l0u989f)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ### https://youtube.com/shorts/tJtaCznjIZo?si=-jXVpuPtfskWS75E
 
 *2026-12-13 05:25｜Cofacts 真的假的（社群查核資料）*
@@ -1019,19 +1029,3 @@ https://line.me/ti/g2/oxXS7JV5iL62qLcVx5BIcTHbvKQ51rBt-m8d1w?utm_source=invitati
 https://youtube.com/shorts/q8arDiM5X2k?si=2-LzG-uylecsJZP8
 
 > 原文出處：[https://youtube.com/shorts/q8arDiM5X2k?si=2-LzG-uylecsJZP8](https://cofacts.tw/article/7peznuj2jdme)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-### 沒有錯❌外籍移工生育❗️勞動部補助給［移工母嬰］安置費每月3.9萬元‼️四個月共計15.6萬元‼️
-
-*2026-12-12 15:31｜Cofacts 真的假的（社群查核資料）*
-
-沒有錯❌外籍移工生育❗️勞動部補助給［移工母嬰］安置費每月3.9萬元‼️四個月共計15.6萬元‼️
-
-若移工懷孕進入安置中心，1天有500元的安置費用、小孩出生後1天有800元的補助，（500+800）*30日=3.9萬元❗️安置中心每月可向勞動部請領3.9萬元。最高可領4個月共計15.6萬元❗️比政府補助給台灣人的生育補助10萬元還多‼️
-
-若小孩待在台灣至6歲，（800元/日*30日*12月*6年=安置中心可領走172.8萬元就安基金。
-
-https://m.youtube.com/shorts/abAVjfo6M14?ra=m
-
-> 原文出處：[沒有錯❌外籍移工生育❗️勞動部補助給［移工母嬰］安置費每月3.9萬元‼️四個月共計15.6萬元‼️](https://cofacts.tw/article/bhcwuypqxvog)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

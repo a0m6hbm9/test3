@@ -4,10 +4,6 @@
 
 中國國家主席習近平週日（12月13日）上午乘專機離開北京，赴美國邁阿密出席二十國集團（G20）領導人第二十一次峰會。這是習近平今年第二次訪美，也是中美元首今年的第四次會晤。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa891%2Flive%2Fb2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp&q=75" alt="習近平和特朗普"></div>
-
-<p align="center"><em>習近平和特朗普</em></p>
-
 據中國官方媒體報導，中國國家主席習近平週日（12月13日）上午乘專機離開北京，應美國總統特朗普邀請，赴美國佛羅里達州邁阿密出席二十國集團（G20）領導人第二十一次峰會。
 
 這是習近平繼9月對美國進行國事訪問之後第二次訪美，也是中美元首今年的第四次會晤。
@@ -23,6 +19,10 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 而今年的峰會格外令人關注。去年約翰內斯堡峰會，美國缺席；今年則輪到特朗普政府做東，議程被收攏為放寬監管促增長、保障能源供應與價格、推動人工智能創新三條主軸。
 
 不過，卡內基國際和平基金會的分析認為，華盛頓在很大程度上把這次峰會當作「習特會」的背景板，特朗普想把成果做成展示他與習近平「良好個人關係」的舞台。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F102b%2Flive%2F83c86530-f477-11f1-a84a-317f12e8f123.jpg.webp&q=75" alt="谷愛凌在人群裡。"></div>
+
+<p align="center"><em>谷愛凌在人群裡。</em></p>
 
 比宣言更早到來的懸念，是在週日的邁阿密機場。
 
@@ -274,9 +274,9 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 事發後，不少日本民眾到車站外悼念和獻花，當中也有中國留學生和在日華人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe7e5%2Flive%2F2c361ab0-f553-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="北京某連鎖服裝店店員整理打折促銷的夾克（18/10/2026）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F102b%2Flive%2F83c86530-f477-11f1-a84a-317f12e8f123.jpg.webp&q=75" alt="谷愛凌在人群裡。"></div>
 
-<p align="center"><em>北京某連鎖服裝店店員整理打折促銷的夾克（18/10/2026）</em></p>
+<p align="center"><em>谷愛凌在人群裡。</em></p>
 
 在東京就讀語言學校的中國留學生小李是其中一位，他說看到新聞報導後他感到非常難過。「她跟我的年紀是一樣的，都是19歲。」小李告訴BBC中文。
 
@@ -492,9 +492,9 @@ Muse今年9月在美國率先推出，隨後10月底在英國推出，歐盟27�
 
 台灣和香港在12月10日開放使用。而中國大陸、澳門仍未開放使用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe7e5%2Flive%2F2c361ab0-f553-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="北京某連鎖服裝店店員整理打折促銷的夾克（18/10/2026）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F102b%2Flive%2F83c86530-f477-11f1-a84a-317f12e8f123.jpg.webp&q=75" alt="谷愛凌在人群裡。"></div>
 
-<p align="center"><em>北京某連鎖服裝店店員整理打折促銷的夾克（18/10/2026）</em></p>
+<p align="center"><em>谷愛凌在人群裡。</em></p>
 
 香港資訊科技商會榮譽會長方保僑向BBC中文表示，人工智能代理可以理解為「一位能夠代辦事情的數碼助手」，它與一般聊天機械人不同，不只回答問題或提供建議，更能在取得用戶同意後理解目標、拆解步驟、調用不同工具，並代為完成任務。
 
@@ -596,9 +596,9 @@ Muse並非首款人工智能代理，去年11月俗稱「龍蝦」的人工智�
 
 他在BBC廣播電台第四台晨間新聞節目《今日》（Today, BBC Radio 4）中表示，他能夠利用這些漏洞存取資料，在某些情況下甚至能夠批准或拒絕簽證申請，而這類攻擊可能暴露出「對全球旅行更廣泛的影響」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe7e5%2Flive%2F2c361ab0-f553-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="北京某連鎖服裝店店員整理打折促銷的夾克（18/10/2026）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F102b%2Flive%2F83c86530-f477-11f1-a84a-317f12e8f123.jpg.webp&q=75" alt="谷愛凌在人群裡。"></div>
 
-<p align="center"><em>北京某連鎖服裝店店員整理打折促銷的夾克（18/10/2026）</em></p>
+<p align="center"><em>谷愛凌在人群裡。</em></p>
 
 他補充說，這項研究歷時數月，而且「完全是手動進行，使用傳統工具和技術」。
 
@@ -1416,6 +1416,10 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 梁傑財遇害後，中國網民要求亞裔名人表態，谷愛凌、歐陽萬成等人陷入輿論風暴。事件亦引發外界對名人發聲責任、身分認同與群體代表性的討論。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F102b%2Flive%2F83c86530-f477-11f1-a84a-317f12e8f123.jpg.webp&q=75" alt="谷愛凌在人群裡。"></div>
+
+<p align="center"><em>谷愛凌在人群裡。</em></p>
+
 紐約華人梁傑財（Liang Jiecai）在地鐵遇害一事持續發酵，在中國社交媒體上，一場原本圍繞案件本身的討論，逐漸演變成對亞裔名人的輿論審判。
 
 過去一週，大批中國網民湧入冬奧金牌得主谷愛凌（Eileen Gu）、單口喜劇演員歐陽萬成（Jimmy O. Yang）、喜劇演員史蒂芬·何（Steven He O'Byrne，又稱何嘉）等在華語世界具有知名度的亞裔人物的社交平台，追問他們為何尚未公開發聲聲援死者。其中一些名人目前已經捐款。
@@ -1435,10 +1439,6 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 谷愛凌隨後向梁傑財家屬捐款11萬1111美元，同時發出一條貼文悼念梁傑財，並在文中表示「街頭暴力和文字暴力都是我們應該一起反抗的」。
 
 這條評論快速吸引使用簡體中文用戶的質詢。有人說，「你不是關心他，你只是被罵怕了」。谷愛凌則直接在評論區回覆這一條稱：「希望你也能進步」。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe7e5%2Flive%2F2c361ab0-f553-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="北京某連鎖服裝店店員整理打折促銷的夾克（18/10/2026）"></div>
-
-<p align="center"><em>北京某連鎖服裝店店員整理打折促銷的夾克（18/10/2026）</em></p>
 
 這條來自谷愛凌本人的回應迅速引發新一輪批評，不少網民認為，她將矛頭指向要求發聲的人，而非施暴者。
 

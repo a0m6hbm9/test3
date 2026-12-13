@@ -384,9 +384,103 @@ TVBS民調顯示，過半數藍營支持者認為現任國民黨主席鄭麗文�
 
 
 ---
-### 「Taiwan」登世界衛生組織文件 年輕病友協會倡議獲採納
+### 曝已逝父親沒遺憾 滅火器楊大正：我讓他很放心
 
-*2026-12-13 13:19｜更新：2026-12-13 13:26*
+*2026-12-13 13:19｜更新：2026-12-13 13:46*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F2000x1333_wmkn_08611018929149_202612120144000000.jpg&q=75" alt="樂團滅火器12日晚間唱進高雄巨蛋，主唱楊大正（圖）分享樂團從高雄三民家商發跡，沒想到在26年後回到母校旁開唱，「當時這裡不是水泥地，是一片菱角田，我們也沒想到菱角田會長出一座巨蛋體育館，也沒想過有一天我們會在這體育館唱歌」。（火氣音樂提供）中央社記者洪素津傳真 115年12月12日"></div>
+
+<p align="center"><em>樂團滅火器12日晚間唱進高雄巨蛋，主唱楊大正（圖）分享樂團從高雄三民家商發跡，沒想到在26年後回到母校旁開唱，「當時這裡不是水泥地，是一片菱角田，我們也沒想到菱角田會長出一座巨蛋體育館，也沒想過有一天我們會在這體育館唱歌」。（火氣音樂提供）中央社記者洪素津傳真 115年12月12日</em></p>
+
+（中央社記者 洪素津 高雄13日電）樂團滅火器連2天在高雄巨蛋開唱，演唱會中楊大正相信已逝的父親一定在現場，回想父親生病到離去的過程，爸爸沒有多交代只說謝謝，「我知道我讓爸爸很放心」，父子倆都沒遺憾。
+
+金曲最佳樂團滅火器一連2天在高雄巨蛋舉辦「ON FIRE DAY 2026滅火器」演唱會，12日演唱結束，滅火器熱情分享心情，表示知道市長陳其邁和立委沈伯洋、蔡其昌有來觀賞，楊大正笑說，「和他們認識很久，也不需要安慰沈伯洋，選舉很累，來看演唱會好好休息一下」；至於會不會拱陳其邁上台歡唱，「這是他們私人時間，好好聽歌就好了啦！」
+
+演唱會中楊大正提及父親已經畢業，「有緣分當家人，在人生中就是很特別的位置，這樣的緣分往往是一種很複雜的羈絆，希望大家都能在這樣的課題裡面找到一種平衡，互相支持得到幸福」；訪問時也提及新專輯錄製時有一首歌是希望爸爸能繼續保持健康，沒想到發行時爸爸卻離開了，楊大正幽默說，「是不是要把歌詞改成希望你一路順風」。
+
+回想爸爸生病到離開的過程，楊大正坦言爸爸臨終前沒多說什麼，「他只是一直跟我說謝謝，我回應說，不要想那麼多，做子女應該做的，心情放輕鬆面對治療，我知道我沒什麼好讓他擔心，他也對我滿放心的」。
+
+滅火器從今年年底到明年農曆年前有不少活動，2027年也將積極宣傳新專輯「你也是夢想家START to have a dream」，楊大正個人部分也有影集、短片和舞台劇的拍攝。（編輯：張銘坤）1151213
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1348x900_wmkn_0_C20261213000062.jpg&q=75" alt="樂團滅火器（圖）12日晚間唱進高雄巨蛋，解鎖「北高雙蛋」紀錄。主唱楊大正在會後受訪表示，父親生病到離開沒有多交代只說謝謝，「我知道我讓爸爸很放心」，父子倆都沒遺憾。（火氣音樂提供）中央社記者洪素津傳真 115年12月13日"></div>
+
+<p align="center"><em>樂團滅火器（圖）12日晚間唱進高雄巨蛋，解鎖「北高雙蛋」紀錄。主唱楊大正在會後受訪表示，父親生病到離開沒有多交代只說謝謝，「我知道我讓爸爸很放心」，父子倆都沒遺憾。（火氣音樂提供）中央社記者洪素津傳真 115年12月13日</em></p>
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div>
+
+<p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div>
+
+<p align="center"><em>Android App下載</em></p>
+
+> 原文出處：[曝已逝父親沒遺憾 滅火器楊大正：我讓他很放心](https://www.cna.com.tw/news/amov/202612130077.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+### 美清真寺槍案現場爆衝突　右翼分子朗恩等5人被捕
+
+*2026-12-13 13:27*
+
+（中央社密爾瓦基12日綜合外電報導）美國密爾瓦基近郊一座清真寺昨天發生一名男子在午間禮拜期間遭槍擊身亡事件後，一名被指為右翼挑釁人士的朗恩，今天因疑似與其他人在清真寺外和聚集民眾對峙而遭拘留。
+
+路透社報導，威斯康辛州格倫代爾（Glendale）警方在聲明中表示，一輛載有朗恩（Jake Lang）等人的皮卡車被通報正「逃離暴動現場」，車上一名「口頭自稱」為朗恩的男子與另外5人隨後遭拘留。
+
+警方指出，當時有多達150人包圍警方攔查車輛的現場，導致周遭環境變得不安全。
+
+朗恩和其他人隨後被移交給密爾瓦基警方。警方表示，這輛皮卡車曾撞上一名員警。截至當地時間晚間8時30分，警方尚未宣布是否對朗恩及其他人提出任何指控。
+
+一名持有全副武裝的槍手昨天在密爾瓦基一座伊斯蘭中心外開槍，造成1人死亡、1人受傷，槍手隨後遭擊斃。
+
+密爾瓦基警方表示，槍手為19歲的菲特勒（Kaiden Fitterer），他當時鎖定穆斯林為攻擊目標，身上穿著印有納粹「卐」符號的防彈背心。警方指出，一名目擊者開槍擊中菲特勒，阻止這場威脅。
+
+朗恩今天前往密爾瓦基之前，曾公開讚揚菲特勒，並表示計劃發起募款活動以協助這名槍手的家屬。
+
+他搭乘皮卡車前往該座清真寺準備與聚集民眾對峙時，曾全程直播。當地新聞媒體報導，現場群眾中有人朝這輛皮卡車丟擲物品。
+
+密爾瓦基市長強生（Cavalier Johnson）批評美國總統川普赦免朗恩。朗恩是川普大赦對象之一，這項特赦涵蓋所有因2021年1月6日華府美國國會大廈暴動相關罪行而被定罪的人。（編譯： 陳昱婷 ）1151213
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div>
+
+<p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div>
+
+<p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div>
+
+<p align="center"><em>Android App下載</em></p>
+
+> 原文出處：[美清真寺槍案現場爆衝突　右翼分子朗恩等5人被捕](https://www.cna.com.tw/news/aopl/202612130078.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+### 「Taiwan」登世界衛生組織文件　年輕病友協會倡議獲採納
+
+*2026-12-13 13:19｜更新：2026-12-13 13:45*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F963x1200_wmkn_0_C20261213003001.jpg&q=75" alt="世界衛生組織發布《2026全民健康覆蓋青年夥伴關係政策指南》，台灣年輕病友協會提出建議獲採納，甚至台灣以「Taiwan」被寫入官方文件。（台灣年輕病友協會提供） 中央社記者陳婕翎傳真 115年12月13日"></div>
 
@@ -430,45 +524,7 @@ TVBS民調顯示，過半數藍營支持者認為現任國民黨主席鄭麗文�
 
 <p align="center"><em>Android App下載</em></p>
 
-> 原文出處：[「Taiwan」登世界衛生組織文件 年輕病友協會倡議獲採納](https://www.cna.com.tw/news/ahel/202612130076.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-### 曝已逝父親沒遺憾 滅火器楊大正：我讓他很放心
-
-*2026-12-13 13:19*
-
-（中央社記者 洪素津 高雄13日電）樂團滅火器連2天在高雄巨蛋開唱，演唱會中楊大正相信已逝的父親一定在現場，回想父親生病到離去的過程，爸爸沒有多交代只說謝謝，「我知道我讓爸爸很放心」，父子倆都沒遺憾。
-
-金曲最佳樂團滅火器一連2天在高雄巨蛋舉辦「ON FIRE DAY 2026滅火器」演唱會，12日演唱結束，滅火器熱情分享心情，表示知道市長陳其邁和立委沈伯洋、蔡其昌有來觀賞，楊大正笑說，「和他們認識很久，也不需要安慰沈伯洋，選舉很累，來看演唱會好好休息一下」；至於會不會拱陳其邁上台歡唱，「這是他們私人時間，好好聽歌就好了啦！」
-
-演唱會中楊大正提及父親已經畢業，「有緣分當家人，在人生中就是很特別的位置，這樣的緣分往往是一種很複雜的羈絆，希望大家都能在這樣的課題裡面找到一種平衡，互相支持得到幸福」；訪問時也提及新專輯錄製時有一首歌是希望爸爸能繼續保持健康，沒想到發行時爸爸卻離開了，楊大正幽默說，「是不是要把歌詞改成希望你一路順風」。
-
-回想爸爸生病到離開的過程，楊大正坦言爸爸臨終前沒多說什麼，「他只是一直跟我說謝謝，我回應說，不要想那麼多，做子女應該做的，心情放輕鬆面對治療，我知道我沒什麼好讓他擔心，他也對我滿放心的」。
-
-滅火器從今年年底到明年農曆年前有不少活動，2027年也將積極宣傳新專輯「你也是夢想家START to have a dream」，楊大正個人部分也有影集、短片和舞台劇的拍攝。（編輯：張銘坤）1151213
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div>
-
-<p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div>
-
-<p align="center"><em>Android App下載</em></p>
-
-> 原文出處：[曝已逝父親沒遺憾 滅火器楊大正：我讓他很放心](https://www.cna.com.tw/news/amov/202612130077.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+> 原文出處：[「Taiwan」登世界衛生組織文件　年輕病友協會倡議獲採納](https://www.cna.com.tw/news/ahel/202612130076.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -650,7 +706,11 @@ TVBS民調顯示，過半數藍營支持者認為現任國民黨主席鄭麗文�
 ---
 ### 高雄116年中央擴大租金補貼　新戶元旦開放申請
 
-*2026-12-13 12:36*
+*2026-12-13 12:36｜更新：2026-12-13 13:46*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1005x1200_wmkn_0_C20261213000057.jpg&q=75" alt="高雄市民國116年中央擴大租金補貼專案計畫，可於受理期間的上班時間，至高雄市苓雅區凱旋青樹社會住宅1樓住宅補貼服務辦公室臨櫃洽辦。（高雄市都發局提供）中央社記者蔡孟妤傳真 115年12月13日"></div>
+
+<p align="center"><em>高雄市民國116年中央擴大租金補貼專案計畫，可於受理期間的上班時間，至高雄市苓雅區凱旋青樹社會住宅1樓住宅補貼服務辦公室臨櫃洽辦。（高雄市都發局提供）中央社記者蔡孟妤傳真 115年12月13日</em></p>
 
 （中央社記者 蔡孟妤 高雄13日電）高雄市政府都市發展局今天表示，民國116年中央擴大租金補貼專案計畫，符合條件的舊戶會由系統主動帶入資料，無須重新申請。新申請的案件於明年1月1日上午9時起開放受理。
 
@@ -691,56 +751,6 @@ TVBS民調顯示，過半數藍營支持者認為現任國民黨主席鄭麗文�
 <p align="center"><em>Android App下載</em></p>
 
 > 原文出處：[高雄116年中央擴大租金補貼　新戶元旦開放申請](https://www.cna.com.tw/news/aloc/202612130071.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-### 新北U18台南王柏翔變化球配多樣握法　盼球速提升拚職棒
-
-*2026-12-13 12:33｜更新：2026-12-13 12:46*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1200x900_wmky_0_C20261213000051.jpg&q=75" alt="新北富邦U18棒球賽台南市先發投手王柏翔（圖）13日投4.1局飆7K無失分，王柏翔有變速球、曲球又有多種握法，可快可慢，希望提升球速被看見。中央社記者謝靜雯攝 115年12月13日"></div>
-
-<p align="center"><em>新北富邦U18棒球賽台南市先發投手王柏翔（圖）13日投4.1局飆7K無失分，王柏翔有變速球、曲球又有多種握法，可快可慢，希望提升球速被看見。中央社記者謝靜雯攝 115年12月13日</em></p>
-
-（中央社記者 謝靜雯 新北13日電）新北富邦U18棒球賽台南市先發投手王柏翔今天投4.1局飆7K無失分；王柏翔有變化球，變速球、曲球又有多種握法，可快可慢，希望提升球速被看見，目標挑戰職棒幫助改善家中環境。
-
-新北富邦國際城市U18棒球邀請賽今天開打，台南市隊首戰與台東縣交手，台南市隊先發投手王柏翔雖然開賽面對首名打者就投出四壞保送，但沒讓台東縣隊延續攻勢，今天總計用73球投4.1局，僅被敲出1支安打，投出7次三振、無失分，台南、台東終場以0比0握手言和。
-
-左投的王柏翔球速不快，之前最快球速約投到136公里，但有陣子因為肌力不足、動作跑掉，球速一度掉到剩123公里，近期才又慢慢把球速往上拉。
-
-王柏翔變化球種多樣，除了直球外還有變速、曲球、滑球、卡特、蝴蝶球，而變速球有4種握法，曲球有2種握法，變速、曲球都能快能慢，他透露，變化球種多搭配不同握法是自己摸索，教練也會給建議，有多樣變化球、多種握法，讓配球更靈活，可以擾亂打者節奏。
-
-王柏翔自認求知慾大，喜歡多問多學，不想跟別人一樣，勇於嘗試不同球種，也自信這些球種不是只有會投，也都是可以拿來當武器對決的。
-
-高二的王柏翔表示，目標高中畢業前球速可突破140公里，希望可以被球探看見、挑戰職棒，家裡經濟環境比較不好，也希望靠棒球幫助家裡改善環境。
-
-台南市隊總教練田家銘表示，母隊台南海事結束黑豹旗後，接著又有高中鋁棒聯賽，這批球員整合、打練習賽的時間很短，一開始感覺有點落差，但慢慢越來越好，賽後也有鼓勵球員，也希望球員透過每場比賽成長。
-
-台南市隊王牌投手吳杰叡今天也有登板後援，投2.2局無失分，田家銘表示，吳杰叡今天用7、8分力投，這個盃賽設定讓吳杰叡登板最多每場就是投30至35球。（編輯：張銘坤）1151213
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div>
-
-<p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div>
-
-<p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div>
-
-<p align="center"><em>Android App下載</em></p>
-
-> 原文出處：[新北U18台南王柏翔變化球配多樣握法　盼球速提升拚職棒](https://www.cna.com.tw/news/aspt/202612130070.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1608,58 +1618,6 @@ JR九州營業部販賣課助理課長井上菜菜子表示，台灣旅客的佔
 
 
 ---
-### 川普稱普丁將視訊參與G20　喊話俄烏戰爭必須停止
-
-*2026-12-13 10:46｜更新：2026-12-13 11:24*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F2000x1336_wmky_388457600726_0.jpg&q=75" alt="美國總統川普。（中央社檔案照片）"></div>
-
-<p align="center"><em>美國總統川普。（中央社檔案照片）</em></p>
-
-（中央社西棕櫚灘／華盛頓12日綜合外電報導）美國總統川普今天表示，俄羅斯總統普丁（Vladimir Putin）將透過視訊方式，參與下週舉行的20國集團（G20）峰會，並重申俄烏戰爭必須停止。
-
-法新社報導，川普在佛羅里達州西棕櫚灘（West Palm Beach）告訴記者：「普丁總統將透過視訊會議軟體平台Zoom參與峰會。」
-
-川普今天還說，他有信心俄羅斯總統蒲亭（Vladimir Putin）將停止讓烏克蘭戰事升級。在此之前，俄軍發動攻擊擊中兩輛巴士，造成至少25名平民喪命。
-
-當被問及普丁是否會繼續加劇這場已持續近5年的衝突時，川普告訴記者：「他會停手。他會停下來的。」
-
-川普在佛羅里達州出席G20峰會前，發表上述談話；俄烏戰爭將是峰會討論議題之一。川普11日與普丁通話後，宣布雙方將在年終假期期間實施兩次短暫停火。
-
-俄羅斯外長拉夫羅夫（Sergei Lavrov）將率團出席在佛羅里達州多羅（Doral）舉行的峰會，烏克蘭則未獲邀請。
-
-烏克蘭總統澤倫斯基（Volodymyr Zelenskyy）說，俄軍11日攻擊烏克蘭南部城市札波羅熱（Zaporizhzhia）兩輛巴士，是「完全瘋狂」且「蓄意」之舉。
-
-川普今天上午被問及這起攻擊事件時表示：「這一切必須結束，必須停止。這場戰爭必須停止。」
-
-川普重返白宮時，矢言將迅速終結俄烏戰爭，然而相關談判一再陷入僵局。這場被視為二戰以來歐洲最嚴重戰爭已造成數十萬人喪生、數百萬人流離失所。（編譯： 劉文瑜 ）1151213
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div>
-
-<p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div>
-
-<p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div>
-
-<p align="center"><em>Android App下載</em></p>
-
-> 原文出處：[川普稱普丁將視訊參與G20　喊話俄烏戰爭必須停止](https://www.cna.com.tw/news/aopl/202612130040.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
 ### 美中科技交鋒加劇 中國學者：2027恐開打新一輪科技戰
 
 *2026-12-13 11:19｜更新：2026-12-13 11:39*
@@ -2457,3 +2415,65 @@ Vilnius Tech電子學院3年級學生耶非莫丘斯（Robertas Jefimovicius）�
 <p align="center"><em>Android App下載</em></p>
 
 > 原文出處：[美加強管制輝達晶片　專家籲台灣AI供應鏈正視地緣政治風險](https://www.cna.com.tw/news/afe/202612120035.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+### 歷史記憶化為AI養分　檔案局拚明年1億詞元豐富在地語料
+
+*2026-12-12 09:05｜更新：2026-12-12 09:27*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261212%2F1350x900_wmky_0_C20261212000004.jpg&q=75" alt="國家檔案館開館屆滿一週年，累計吸引逾75萬人次參觀，國發會檔案管理局局長莊明芬表示，將持續透過多元策展，拉近與民眾的距離。中央社記者王騰毅攝 115年12月12日"></div>
+
+<p align="center"><em>國家檔案館開館屆滿一週年，累計吸引逾75萬人次參觀，國發會檔案管理局局長莊明芬表示，將持續透過多元策展，拉近與民眾的距離。中央社記者王騰毅攝 115年12月12日</em></p>
+
+（中央社記者 潘姿羽 台北12日電）一頁頁泛黃的檔案，記錄著台灣走過的歲月，國發會檔案管理局局長莊明芬認為，這些國家檔案都是承載歷史記憶的瑰寶，她將著手把珍貴的檔案影像轉為AI讀得懂的文字資料，目標明年衝上1億Tokens（詞元），期望國家檔案成為養分，豐富台灣在地AI語料。
+
+莊明芬長期深耕圖書資訊、數位治理與資料創新領域，曾任國發會資訊管理處副處長、勞動部資訊處處長，以及數發部資料創新司司長。今年7月接任國發會檔案局局長後，她將加速國家檔案數位化列為要務，然而，實際接觸後才發現許多實務問題必須考量，如歷經歲月的紙張脆弱得禁不起折騰，「可能掃描完，都變成雪花片片了」。
+
+莊明芬也說，國家檔案館2025年11月正式開館，現在是「局館合一」，檔案局員工除了規劃豐富的展覽與活動，也積極推進各項業務，但其實人力相當有限，僅增加約用人員10人。在「人少事多」的情況下，希望強化檔案局導入人工智慧（AI）運用，在人機協作下加快處理，使民眾更容易近用國家檔案。
+
+莊明芬提出4大應用方向，包括輔助機關檔案銷毀目錄審核、辨識及遮蔽高度隱私資訊，建置國家檔案AI資料集、豐富台灣在地AI語料，以及開發公文生成模組。
+
+檔案管理方面，由於檔案訂有保存年限，屆期將辦理銷毀，而檔案局作為檔案主管機關，各機關會送銷毀目錄由檔案局審查。莊明芬直言，檔案局平均每年需辦理至少3000個機關次的檔案銷毀目錄審核，過去均需仰賴人員逐筆檢視，工作量龐大；未來希望導入AI協助初步篩檢，再由人員把關，在避免誤銷檔案的前提下，加速審核作業。
+
+另外，莊明芬指出，國家檔案開放應用前，也須檢視內容是否涉及高度隱私或機敏資訊，並依法進行必要遮罩，相當耗費人力，這也是導入AI協助的重要方向。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261212%2F1350x900_wmky_0_C20261212000001.jpg&q=75" alt="國家檔案館2025年11月正式開館，現在是「局館合一」。圖為國家檔案館內部空間與裝置藝術。中央社記者王騰毅攝 115年12月12日"></div>
+
+<p align="center"><em>國家檔案館2025年11月正式開館，現在是「局館合一」。圖為國家檔案館內部空間與裝置藝術。中央社記者王騰毅攝 115年12月12日</em></p>
+
+國家檔案館典藏豐富歷史文件、影像，猶如保存著台灣記憶的時光寶庫。莊明芬進一步指出，這些蘊含國家記憶的瑰寶不應只是在庫房內，更應結合AI浪潮，為台灣的主權AI注入深厚底蘊。
+
+莊明芬表示，政府推動AI新十大建設，主權AI是其中一項重要工作，確保AI切合本土脈絡，但很現實的問題是，主流大語言模型的訓練庫當中，繁中語料比率非常低、僅個位數占比；所幸，國家檔案保存豐富的台灣在地文獻，正好可作為充實主權AI語料的重要來源。
+
+莊明芬說明，許多國家檔案雖已數位化，但尚未轉為可供AI直接讀取的素材。檔案局透過光學字元辨識（OCR）技術，將影像轉為文字，並透過共筆結合民間能量，以及整合標準化詮釋資料（metadata）描述檔案內容，建置以國家檔案影像為基礎的AI資料集，讓過去不易運用的檔案影像，成為AI訓練素材。
+
+檔案局已著手建置資料集，莊明芬表示，目標116年先試做至少1億Tokens規模的語料，待資料集成熟後，希望開放各界應用，豐富台灣在地AI語料。
+
+檔案局除了主管檔案管理業務，也依法負責文書與檔案管理資訊系統的規劃及協調推動。莊明芬表示，AI時代之下，檔案局必須做出示範，因而規劃建置公文製作生成範本模組，預計117年能有試辦案例，希望開發可透過API介接各機關公文資訊系統的共用AI模組，協助各機關生成公文。
+
+莊明芬表示，考量公文可能涉及機敏資訊，模組規劃全程於地端發展，按目前開發架構，將可切換地端或國網中心的算力，讓AI生成草稿後，再介接回原有公文資訊系統供人員編輯，也同步提供公版操作介面，以降低各機關開發與建置成本。預計116年由檔案局先行試用，釐清環境配備、系統介接及操作注意事項後，117年再擴大試辦。
+
+莊明芬指出，各部會業務屬性不同，未來希望讓機關匯入各自的公文及業務文本，供AI檢索參考，並研議回饋機制，持續提升生成內容的精準度，讓草稿更貼近實際公文需求。（編輯：潘羿菁）1151212
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div>
+
+<p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div>
+
+<p align="center"><em>Android App下載</em></p>
+
+> 原文出處：[歷史記憶化為AI養分　檔案局拚明年1億詞元豐富在地語料](https://www.cna.com.tw/news/afe/202612120017.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾

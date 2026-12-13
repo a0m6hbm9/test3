@@ -108,13 +108,13 @@ Stretching over the New Year's period, the Victorian festival has become a place
 
 
 ---
-### Live: Green falls in the shadows of lunch as Black Caps dream of famous win
+### Live: Carey, Cummins ease Aussie fears on final day in Perth
 
 *2026-12-13 01:52｜Chris De Silva and Henry Hanson*
 
 Cam Green and Josh Inglis both fall in the first session as Australia looks to dig in with New Zealand chasing victory on day five in Perth. Follow live.
 
-> 原文出處：[Live: Green falls in the shadows of lunch as Black Caps dream of famous win](https://www.abc.net.au/news/2026-12-13/live-updates-australia-vs-new-zealand-perth-test-day-five/107494002)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Live: Carey, Cummins ease Aussie fears on final day in Perth](https://www.abc.net.au/news/2026-12-13/live-updates-australia-vs-new-zealand-perth-test-day-five/107494002)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -158,13 +158,13 @@ Advocates and First Nations mums forced to birth off country due to doctor short
 
 
 ---
-### Live: Lara searching for knockout blow against Tszyu in world title bout
+### Live: Tszyu brutally knocked out by Lara in world title bout
 
 *2026-12-13 00:46｜Jon Healy*
 
-Tim Tszyu fights American Erislandy Lara in a middleweight bout on the Gold Coast for a chance to return to the ranks of world champions. Follow live.
+Tim Tszyu is knocked out by Erislandy Lara in the 10th round of their middleweight title fight on the Gold Coast. Follow live.
 
-> 原文出處：[Live: Lara searching for knockout blow against Tszyu in world title bout](https://www.abc.net.au/news/2026-12-13/live-tim-tszyu-vs-erislandy-lara-boxing-fight/107492344)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Live: Tszyu brutally knocked out by Lara in world title bout](https://www.abc.net.au/news/2026-12-13/live-tim-tszyu-vs-erislandy-lara-boxing-fight/107492344)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
