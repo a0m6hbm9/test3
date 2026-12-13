@@ -218,7 +218,7 @@ def atomic_write(path, text):
 
 
 
-LIST_URLS = ['https://www.tvsarawak.my/category/mandarin-2/']
+LIST_URLS = ['https://www.tvsarawak.my/category/mandarin-2/', 'https://www.tvsarawak.my/category/mandarin-2/page/2/', 'https://www.tvsarawak.my/category/mandarin-2/page/3/']
 LIST_LINK_PATTERN = 'tvsarawak\\.my/2\\d{3}/\\d{2}/\\d{2}/'
 EXCLUDE_KEYWORDS = ['page/']
 

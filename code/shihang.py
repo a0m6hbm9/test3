@@ -218,7 +218,7 @@ def atomic_write(path, text):
 
 
 
-LIST_URLS = ['https://www.shihang.org/zh/news']
+LIST_URLS = ['https://www.shihang.org/zh/news', 'https://www.shihang.org/zh/news/all?lang_exact=Chinese&displayconttype_exact=Press%20Release']
 LIST_LINK_PATTERN = 'shihang\\.org/zh/news/[a-z-]+/2\\d{3}/'
 EXCLUDE_KEYWORDS = []
 

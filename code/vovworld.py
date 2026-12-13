@@ -218,7 +218,7 @@ def atomic_write(path, text):
 
 
 
-LIST_URLS = ['https://vovworld.vn/zh-CN']
+LIST_URLS = ['https://vovworld.vn/zh-CN', 'https://vovworld.vn/zh-CN/%E7%A4%BE%E4%BC%9A%E7%94%9F%E6%B4%BB', 'https://vovworld.vn/zh-CN/%E8%B6%8A%E5%8D%97%E6%96%87%E5%8C%96', 'https://vovworld.vn/zh-CN/%E9%83%BD%E5%B8%82%E7%94%9F%E6%B4%BB%E8%8A%82%E5%A5%8F']
 LIST_LINK_PATTERN = 'vovworld\\.vn/zh-CN/[a-z0-9/-]+-\\d{6,}\\.vov5'
 EXCLUDE_KEYWORDS = []
 

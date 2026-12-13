@@ -218,7 +218,7 @@ def atomic_write(path, text):
 
 
 
-LIST_URLS = ['https://cn.kabar.kg/']
+LIST_URLS = ['https://cn.kabar.kg/', 'https://cn.kabar.kg/cat/politics/', 'https://cn.kabar.kg/cat/culture/']
 LIST_LINK_PATTERN = 'kabar\\.kg/news/\\d+/?'
 EXCLUDE_KEYWORDS = []
 

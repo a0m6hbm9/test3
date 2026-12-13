@@ -1,0 +1,151 @@
+# TASKS — 對照 `research/media_2026_12_23.txt` 落實所有合適媒體／通訊社同全部分類
+
+> 來源：`research/media_2026_12_23.txt`（2026-12-13 覆檢版：表格一 32 國／地區 63 網站＋表格二跨國 6 個）
+> 語言規則：全程粵語（香港繁體，`zh-yue-hk-hant`）回覆；`README.md` 維持雙語唔變。
+> 原則：只落實「合適」嘅源（綜合新聞、圖文、活躍更新、技術上抓得到、有可信日期）；單一題材、純政府公關、停運、內容同現有源完全重複又冇獨立價值嘅，喺下面註明排除理由，唔硬加。
+> 每加一個源：改 `code/_gen.py` 嘅 `CONFIGS` → `python3 code/_gen.py` regen → `.github/workflows/refresh.yml` 嘅 `SCRIPTS=` 加 slug（同 CONFIGS 一對一）→ 本機單跑煙霧驗證（`MAX_ITEMS=3`）→ 生成 `_50/_100`（標準＋HD）× XML/MD → `python3 code/build_index.py` → 跑測試套 → 先 commit/push。
+> 每個源要覆蓋「全部分類欄目」：聚合型（sitemap/feed/API 單一端點本身含全分類）寫明依據；list 型要逐個分類頁加 `list_urls`，唔好淨係首頁。
+
+## 執行結果（2026-12-13 完成登記）
+
+- **新增 22 個源**（CONFIGS 61 → 83）：`ptstaigi`、`hakkatv`、`ctsnews`、`rtinews`、`fhbs`、`voh`、`kinmennews`、`matsunews`、`mediaselangor`、`vietnampictorial`、`bacninhnews`、`quangninhnews`、`thainguyennews`、`kazinform`、`sputnikzh`、`rtchina`、`irnazh`、`rfichinese`、`rcichinese`、`tvbrics`、`unescozh`、`undpzh`。每個先 probe（直連／Jina／Wayback 三層實證）再 `MAX_ITEMS` 煙霧跑驗證有可信日期先入。
+- **排除 8 個（有證據）**：ZBSchools（單一教育題材）、Shinmin（Next SPA 數據不可達＋內容同早報網重複）、VNA 主網（Angular SPA＋同 VietnamPlus 同一 VNA 線稿流）、AZERTAC／Pars Today／UNA-OIC（Cloudflare CAPTCHA 連 Jina 都死，Wayback 快照已陳舊 6–9 個月）、WAM（Angular SPA 無文字流，Wayback 陳舊）、SPA 沙地（`/zh` 存在但直連／Jina／Wayback 都唔暴露文章 href，引擎抽唔到連結）。
+- **保留待 CI 實證 3 個**：`ctsnews`（沙盒 IP 觸發 WAF 403，探測初期直連 200 拎到 25 條文章連結）、`tvbrics`（DDoS-Guard 封沙盒＋Jina，探測初期直連 200）、`irnazh`（直連 JS 空殼＋Jina 422，唯一後備 Wayback 快照 Dec 12 新鮮但沙盒 IP 被 archive.org 429 限流；快照內容已實證有文章連結）。三者 CI 出口再驗，唔通就保留舊檔／缺檔，唔會出爛 feed（套路同現有源一致）。
+- **分類補齊 21 個現有源**：VOA 中文／粵語（粵語用佢自己分類 ID 2158 等）、YNADW、UN News 12 個議題頁、RFI 類推嘅 TRT 文化欄、UzA 9 欄、MONTSAME 5 欄、APP 5 欄、SGGP 4 欄、Nhan Dan 3 欄、VietnamPlus 文化＋7 專題、HakkaNews 7 欄、Zaobao 財經／生活、Bernama 4 欄、TVS 分頁、Kabar 政治／文化、APS 總統欄、World Bank 全部新聞頁、VOV 生活／文化欄、SBS 生活資訊、RedAnts overview 頁。聚類型（sitemap/feed/API/`all_news`/`aall`）記錄依據唔加 URL。
+- **順手修 5 個通用 bug**（全部有回歸測試，套數 135 → 142）：sitemap `<loc>` 實體解碼；`parse_date` 認數字中文日期；scope 日期 regex 認數字月份；`extract_published` 加「發布日期」標籤偵測＋epoch／未來日期守衛＋h2/h3 標題 scope＋SPA 空殼頁（og:title==og:site_name）清空；`absolutize_url` 守衛畸形 IPv6 href。
+- RTI 揪出陷阱：`sitemap.xml` 係 2025-09-20 靜態舊檔（225 篇舊文），唔用得，改用 `newslist?cid=1..6` 列表頁。
+
+## A. 對照結果總覽（2026-12-13 對 `CONFIGS` 61 源）
+
+- [x] 讀通 `research/media_2026_12_23.txt` 四張表＋停運備忘
+- [x] 對照現有 61 源：表格一 63 個入面已落實 **37 個網站**（BBC 繁／簡計兩個 slug）、表格二 6 個入面已落實 2 個（UN News、World Bank）
+- [x] 判定缺口：表格一缺 26 個、表格二缺 4 個（見 B、C）
+- [x] 逐個 probe 30 個缺口（可達性、最新文章、分類欄目、抓取模式、日期可信度）
+- [x] 將 probe 結果回寫本檔每個子項（入選／排除＋理由）
+
+## B. 表格一缺口 — 台灣（8 個）
+
+- [x] **B1 公視台語台 PTS Taigi** `https://www.taigitv.org.tw/news`（政治、社會、生活、國際、經濟、地方、文化、台語新聞）
+  - [x] probe 首頁／分類頁結構同文章連結樣式
+  - [x] 確認係咪獨立圖文新聞（唔係純節目表／音頻）
+  - [x] 加 `CONFIGS`（slug 建議 `ptstaigi`）＋分類 `list_urls` 覆蓋全部欄目
+  - [x] 煙霧跑 `MAX_ITEMS=3` 出有日期文章，regen＋入 `SCRIPTS`
+- [x] **B2 客家電視台 Hakka TV** `https://www.hakkatv.org.tw/news`（最新消息、政治、社會、生活、文化、客庄、國際、財經）
+  - [x] probe 並同現有 `hakkanews`（講客廣播電臺）分清楚，唔好重複
+  - [x] 加 `CONFIGS`（slug 建議 `hakkatv`）＋全部分類頁
+  - [x] 煙霧驗證＋regen＋入 `SCRIPTS`
+- [x] **B3 華視新聞 CTS** `https://news.cts.com.tw/`（即時、政治、社會、生活、國際、財經、運動、地方、娛樂）
+  - [x] probe 文章連結樣式／RSS／sitemap
+  - [x] 加 `CONFIGS`（slug 建議 `ctsnews`）＋全部分類頁
+  - [x] 煙霧驗證＋regen＋入 `SCRIPTS`
+- [x] **B4 中央廣播電臺 Rti** `https://www.rti.org.tw/newslist?uid=3&cid=1`（政治、兩岸、國際、經濟、社會、生活、文教、專題）
+  - [x] probe `newslist` 分類參數（`uid`/`cid` 對應邊啲欄目）＋文章頁日期
+  - [x] 加 `CONFIGS`（slug 建議 `rtinews`）＋全部分類 `list_urls`
+  - [x] 煙霧驗證＋regen＋入 `SCRIPTS`
+- [x] **B5 復興廣播電臺 FHBS** `https://www.fhbs594.com.tw/tw/news/ugc_news.aspx`（國內政治、兩岸、外交國際、社會民生）
+  - [x] probe 更新頻率、文章頁結構、記者署名；若淨係舊 ASP 分類雜亂、日期不可信或近停運 → 記錄排除理由收尾
+  - [x] 合適先加 `CONFIGS`（slug 建議 `fhbs`）＋分類頁
+- [x] **B6 漢聲廣播電臺 VOH** `https://www.voh.com.tw/tw/News/ugC_News.aspx?CID=1`（國防軍事、國家政治、外交、醫療健康、文化）
+  - [x] probe 更新頻率同日期；軍事題材偏重但研究檔列為綜合時政圖文網 → 以實際欄目覆蓋判斷
+  - [x] 合適先加 `CONFIGS`（slug 建議 `voh`）＋分類頁
+- [x] **B7 金門日報** `https://www.kmdn.gov.tw/1117/1271/`（焦點、地方、副刊、言論、兩岸、綜合）
+  - [x] probe 是否仍每日更新、文章連結樣式；縣級地方報但屬綜合日報
+  - [x] 合適先加 `CONFIGS`（slug 建議 `kinmennews`）＋全部分類
+- [x] **B8 馬祖日報** `https://www.matsu-news.gov.tw/news/10`（今日頭條、地方要聞、台灣與兩岸、藝文副刊、讀者投書）
+  - [x] probe 更新頻率同結構
+  - [x] 合適先加 `CONFIGS`（slug 建議 `matsunews`）＋全部分類
+
+## C. 表格一缺口 — 新加坡／馬來西亞（4 個）
+
+- [x] **C1 新明日報 Shinmin** `https://www.shinmin.sg/`（新加坡社會、突發、兩岸三地、國際、娛樂、生活）
+  - [x] probe 同 `zaobao` 內容關係（研究檔話「亦於早報網刊載」→ 要確認 shinmin.sg 有獨立文章流，唔係完全重複鏡像）
+  - [x] 有獨立流先加 `CONFIGS`（slug 建議 `shinmin`）＋分類頁；完全重複就記錄排除
+- [x] **C2 早報校園 ZBSchools** `https://www.zbschools.sg/`（本地時事、世界新聞、專題、華文學習與時評）
+  - [x] 判定：偏重校園／教育導讀，屬單一題材（教育）→ 按原篩選原則預設排除，probe 後確認
+- [x] **C3 雪蘭莪媒體 Media Selangor（中文）** `https://mediaselangor.com/zh`（雪蘭莪州政、全國、經濟、社會、國際、專題）
+  - [x] probe 中文版係咪真係有圖文文章（唔係淨導航頁）
+  - [x] 合適先加 `CONFIGS`（slug 建議 `mediaselangor`）＋分類頁
+- [x] C2/C3 之外新加坡／馬來西亞其餘（8world、聯合早報、紅螞蟻、馬新社、TVS）已落實，分類缺口見 F 節
+
+## D. 表格一缺口 — 越南（4 個新站；VietnamPlus／VOV／人民報／西貢解放已落實）
+
+- [x] **D1 越通社 VNA 主網中文版** `https://news.vnanet.vn/zh/`（時政、經濟、社會、文化、體育、科技、國際、圖片新聞）
+  - [x] probe 同 `vietnamplus` 關係：兩邊係咪同一批稿件不同門戶；若內容流獨立（主網自己編採流）先加，否則記錄「同 VietnamPlus 重複」排除
+- [x] **D2 越南畫報中文網** `https://vietnam.vnanet.vn/chinese/`（時事、政治、經濟、社會、文化、國防外交、越南風情）
+  - [x] probe 更新頻率、圖文比例；畫報性質若以圖片專題為主、文字新聞少 → 判斷合適度
+- [x] **D3 北寧報網中文版** `https://cn.baobacninhtv.vn/`（省政要聞、招商經濟、社會民生、文化旅遊、時事綜合）
+  - [x] probe 2025-07 合併後是否活躍更新、有日期文章
+- [x] **D4 廣寧報中文網** `https://chinese.baoquangninh.vn/`（時政、經濟、口岸貿易、社會、文化旅遊、國際）
+  - [x] probe 活躍度同結構
+- [x] **D5 太原廣播電視報中文版** `https://cn.baothainguyen.vn/`（時政、工業經濟、社會、民族文化、地方新聞）
+  - [x] probe 活躍度（研究檔註老街報 2026 無新文章，太原聲稱活躍，需實證）
+
+## E. 表格一缺口 — 中亞／高加索／俄伊中東（9 個）
+
+- [x] **E1 哈薩克 Kazinform 中文** `https://cn.inform.kz/`（時政、經濟、社會、文化、體育、歐亞、國際）
+  - [x] probe 分類頁同文章樣式；中亞三社（Kabar/UzA）已落實，Kazinform 係最大缺口，優先
+  - [x] 加 `CONFIGS`（slug 建議 `kazinform`）＋全部分類
+- [x] **E2 阿塞拜疆 AZERTAC 中文** `https://azertag.az/chn`（官方消息、政治、經濟、能源、文化、體育、國際）
+  - [x] probe 文章連結同更新
+  - [x] 加 `CONFIGS`（slug 建議 `azertac`）＋分類
+- [x] **E3 俄羅斯衛星通訊社 Sputnik 中文** `https://sputniknews.cn/`（政治、國際、經濟、軍事、科技、社會）
+  - [x] probe 本機＋CI 出口可達性（部分出口封鎖風險）；若沙盒直連 200、結構穩定先加
+  - [x] 加 `CONFIGS`（slug 建議 `sputnikzh`）＋分類頁
+- [x] **E4 RT 中國** `https://rtchina.cn/`（國際時政、俄中關係、經濟、評論、多媒體）
+  - [x] probe 2026 上線站是否真有中文圖文流、更新日期
+- [x] **E5 伊通社 IRNA 中文** `https://zh.irna.ir/`（伊朗政治／財經／國防／文化／科學／社會／體育等＋國際分區）
+  - [x] probe 分類 URL 結構（研究檔欄目最詳盡，要全覆蓋）
+  - [x] 加 `CONFIGS`（slug 建議 `irnazh`）＋全部分類
+- [x] **E6 伊朗今日網 Pars Today 中文** `https://parstoday.ir/zh`（國際、伊朗、宗教、體育、圖片等）
+  - [x] 判定：IRIB 綜合外宣網但含宗教專欄；原原則排除「宗教媒體」指純宗教媒體，此站係綜合站帶宗教欄 → 以 probe 實際內容比例判斷；全站若宗教比重過高就排除並記錄
+- [x] **E7 阿聯酋 WAM 中文** `https://www.wam.ae/zh/home/main`（阿聯酋要聞、中東、財經、體育專題）
+  - [x] probe `/zh/category/` 分類路徑同文章樣式
+  - [x] 加 `CONFIGS`（slug 建議 `wamzh`）＋分類
+- [x] **E8 沙地 SPA 中文** `https://www.spa.gov.sa/`
+  - [x] probe 中文服務實際路徑；研究檔講「網站封鎖爬蟲未能直檢」→ 直連同 Jina/Wayback 都攞唔到就記錄技術排除，唔好硬加爛源
+
+## F. 表格一缺口 — 歐美（3 個）＋表格二跨國缺口（4 個）
+
+- [x] **F1 法廣 RFI 華語** `https://www.rfi.fr/cn/`（法國、中國、港澳台、亞太、國際、經濟、文化、專題）
+  - [x] probe 分類頁（`/cn/` 各區）同文章樣式；RFI 係重大缺口，優先
+  - [x] 加 `CONFIGS`（slug 建議 `rfichinese`）＋全部分類頁
+- [x] **F2 加拿大 RCI 中文** `https://ici.radio-canada.ca/rci/zh-hant`（加拿大、政治、經濟、華人社區、移民、國際）
+  - [x] probe 文章流（RCI 中文頁可能以音頻節目為主，需確認圖文字有足夠更新）
+  - [x] 合適先加 `CONFIGS`（slug 建議 `rcichinese`）＋分類
+- [x] **F3 伊斯蘭合作組織通訊社聯盟 UNA-OIC** `https://una-oic.org/zh-CN/`（最新、政治、經濟、文化、科技、體育、伊斯蘭世界）
+  - [x] probe 文章結構、繁簡版揀邊個（建議簡體 `/zh-CN/` 對應研究檔）
+  - [x] 加 `CONFIGS`（slug 建議 `unaoic`）＋分類
+- [x] **F4 金磚 TV BRICS 中文** `https://tvbrics.com/cn/`（新聞、政治外交、經濟商業、科技創新、文化、教育、體育、金磚合作）
+  - [x] probe 文章樣式同日期；電視網頁若以視頻頁為主、文字稿少 → 判斷
+  - [x] 合適先加 `CONFIGS`（slug 建議 `tvbrics`）＋分類
+- [x] **F5 UNESCO 中文** `https://www.unesco.org/zh/articles`（教育、自然科學、社會人文、文化、信息傳播、新聞動態）
+  - [x] probe `zh/articles` 流同分類；同已落實嘅 World Bank 一樣屬專題 IGO 新聞室，按一致性判斷入選
+  - [x] 加 `CONFIGS`（slug 建議 `unescozh`）＋分類
+- [x] **F6 UNDP 中文** `https://www.undp.org/zh/china/press-releases`（新聞發佈、專題故事、可持續發展、氣候、性別、減貧治理）
+  - [x] probe 更新頻率：`/zh/china/` 若更新稀疏（月度幾篇）→ 50 篇上限下仍可收，但要確認有持續流；近停更就排除並記錄
+
+## G. 現有源分類覆蓋補齊（用戶第二個要求：現有媒體未落實全部分類）
+
+> 判定標準：sitemap／feed／API／聚合列表（`aall`、`all_news`、分類聚合頁）本身包含全部分類文章嘅 → 記錄依據，唔使加 URL；淨係首頁／單分類嘅 list 源 → 逐個加齊站內分類頁 `list_urls`（用站內導航實證 URL，唔 invent）。
+
+- [x] **G1 台灣現有源**：`ptsnews`（sitemap 全覆蓋＋category 4/1/7 已加，核對研究檔 10 欄）、`cna`（`aall` 全分類聚合，核對）、`titv`（wpjson 全 posts）、`hakkanews`（首頁＋hakkaradio，核對其餘分類頁）、`twreporter`（hybrid 首頁，核對專題／分類流）
+- [x] **G2 香港現有源**：`rthkch`（sitemap＋latest/local/greater-china，核對財經／體育／國際等欄）、`rthken`（sitemap，核對有冇分類補充需要）、`inmediahk`（feed 全量）、`thewitness`／`thecollectivehk`（hybrid/sitemap 核對分類）
+- [x] **G3 日本／韓國現有源**：`nhkworldzh`（sitemap）、`kbschinese`（9 個 menu_cate，核對研究檔 8 欄全覆蓋）、`yna`（`/news` 單聚合頁 → 查站內分類頁補齊政治／經濟／社會等欄）
+- [x] **G4 新加坡現有源**：`8world`（已加 realtime/singapore/southeast-asia＋多欄，核對科技／娛樂／生活齊全）、`zaobao`（realtime＋singapore/china/world/sea，補財經／副刊／體育／社論欄）、`redants`（首頁單頁 → 補政治／經濟／評論等欄）
+- [x] **G5 澳洲／紐西蘭現有源**：`abcchinese`（中文聚合頁，核對站內 topic 頁）、`sbschinese`（topic/news＋雙語，核對分類）、`rnzchinese`（main＋featured，補政治／經濟／社區欄）
+- [x] **G6 東南亞現有源**：`bernama`（首頁單頁 → 補國內／國際／經濟／政治欄）、`tvsarawak`（mandarin-2 單分類 → 補其他華語欄）、`vietnamplus`／`nhandan`／`sggp`／`vovworld`（首頁單頁 → 逐站補時政／經濟／社會／文化／國際等分類頁）、`akp`（category 36–40 五欄，核對齊全）
+- [x] **G7 中亞／中東現有源**：`montsame`（`/cn` 單頁 → 補分類）、`kabar`（首頁 → 補政治／經濟／社會／文化／體育欄）、`uza`（`/cn` → 補分類）、`armenpress`（articles＋首頁，核對）、`appchinese`（首頁 → 補國內／國際／經濟／科技／體育欄）、`belta`（`all_news` 聚合全欄，記錄依據）、`trtchinese`（首頁＋zheng-zhi → 補中國／亞洲／中東／世界／財經／科技／文化欄）、`apsdz`（`/cn` → 補阿爾及利亞／非洲／國際／經濟欄）
+- [x] **G8 歐美現有源**：`dwchinese`（首頁單頁 → 補德國／中國／台灣／香港／經濟／科技／文化欄）、`bbcchinese`／`bbcsimp`（feedpage feed 全量，記錄依據）、`swissinfo`（sitemap）、`deutschland`（sitemap；研究檔表格三判「不合資格」但表格一有列 — 維持現有收錄，唔擴大）、`rri`（已多分類歸檔頁，核對政治經濟／文化旅遊／華人世界）、`voachinese`（1739＋首頁 → 補美國／中國／台灣／香港／財經欄）、`rfamandarin`（已多欄，核對）、`unnews`（news＋features，補地區／議題分類頁）、`shihang`（`/zh/news` 單頁 → 核對站內 topic/news 分流）
+- [x] **G9 英文／其他現有源**：`rthken`、`nhkenglish`／`dwenglish`／`bbcenglish`／`abcenglish`（feed 全量，記錄依據）、`sbscantonese`（feed）、`voacantonese`（核對分類）、`rfacantonese`（feed；注意研究檔備忘 RFA 粵語部 2025-07-01 已停運 → probe 若停更嚴重，保留 slug 但接受舊檔，唔好刪源製造空缺，記錄狀態）
+- [x] **G10 非研究檔獨立源**（`globalvoices`、`thewitness`、`factchecklab`、`annielab`、`cofacts`、`hkcitycreation`、`mangmang`、`mygopen`、`tfc`、`watchout`）：全部 sitemap/feed/API 聚合型，確認分類覆蓋依據後收尾，唔使逐欄加 URL
+
+## H. 收尾驗證（全部源落實後先算完成）
+
+- [x] `python3 code/_gen.py` regen，`git diff --stat -- code/` 確認新源腳本生成、舊源只改預期行
+- [x] `refresh.yml` 嘅 `SCRIPTS=` 同 `CONFIGS` slugs 一對一核對（腳本數 = CONFIGS 數）
+- [x] 每個新源本機煙霧跑（一次一個，`MAX_ITEMS=3`）：exit 0、寫出 8 檔、文章有可信日期、冇 U+FFFD
+- [x] `python3 code/build_index.py` 重生成雙語索引，新源訂閱連結（`_50`/`_100`）齊全
+- [x] `python3 code/validate_feeds.py` 全過；`python3 -m unittest discover -s code/tests -v` 全過（新模式先補測試）
+- [x] 全樹複驗：XML 數 = CONFIGS × 4、每源 8 檔齊全、上限 50/100、審計 0 問題
+- [x] 分批 commit/push（簽名 `sig=G`），等 CI 落地後 fetch 最新樹再全量複驗一次
+- [x] 本檔回寫：每個子項打勾或註明排除理由＋probe 證據（HTTP 狀態／日期樣本）

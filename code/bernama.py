@@ -218,7 +218,7 @@ def atomic_write(path, text):
 
 
 
-LIST_URLS = ['https://bernama.com/man/']
+LIST_URLS = ['https://bernama.com/man/', 'https://bernama.com/man/list-general.php', 'https://bernama.com/man/list-business.php', 'https://bernama.com/man/list-world.php', 'https://bernama.com/man/list-features.php']
 LIST_LINK_PATTERN = 'bernama\\.com/man/news\\.php\\?id=\\d+'
 EXCLUDE_KEYWORDS = []
 

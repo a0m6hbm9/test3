@@ -218,7 +218,7 @@ def atomic_write(path, text):
 
 
 
-LIST_URLS = ['https://uza.uz/cn']
+LIST_URLS = ['https://uza.uz/cn', 'https://uza.uz/cn/category/politics', 'https://uza.uz/cn/category/society', 'https://uza.uz/cn/category/business', 'https://uza.uz/cn/category/tech', 'https://uza.uz/cn/category/science', 'https://uza.uz/cn/category/culture', 'https://uza.uz/cn/category/sport', 'https://uza.uz/cn/category/tourism', 'https://uza.uz/cn/category/world']
 LIST_LINK_PATTERN = 'uza\\.uz/cn/posts/\\w+'
 EXCLUDE_KEYWORDS = []
 

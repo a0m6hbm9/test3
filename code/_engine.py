@@ -329,8 +329,14 @@ def _ldjson_values(obj, key):
 
 
 def extract_published(ctx, soup, url):
+    # 結構化日期守衛：年份 <2000（TV BRICS 部分文章 datePublished=1970 epoch，站方未填日期
+    # 嘅預設值，2026-12-13 實證）或未來 >2 日（同 validator 門檻對齊）唔當可信日期，
+    # 跳過繼續搵其他來源，全部唔合格先跌落正文日期線／最後回 None 剔除
+    _now = datetime.now(timezone.utc)
+    def _ok(dt):
+        return dt is not None and dt.year >= 2000 and dt <= _now + timedelta(days=2)
     parsed = parse_date(og_text(soup, "article:published_time"))
-    if parsed:
+    if _ok(parsed):
         return parsed
     # JSON-LD datePublished 係文章本身嘅結構化資料，優先過第一個 <time>：
     # 文章頁側欄/相關文章都有 <time>，抽第一個會攞錯人個日期（8world 實測多個 <time> 混雜）
@@ -341,12 +347,12 @@ def extract_published(ctx, soup, url):
             continue
         for _val in _ldjson_values(data, "datePublished"):
             parsed = parse_date(str(_val))
-            if parsed:
+            if _ok(parsed):
                 return parsed
     time_tag = soup.find("time")
     if time_tag:
         parsed = parse_date(time_tag.get("datetime") or time_tag.get_text(strip=True))
-        if parsed:
+        if _ok(parsed):
             return parsed
     for script in soup.find_all("script"):
         text = script.string or ""
@@ -355,12 +361,12 @@ def extract_published(ctx, soup, url):
         m = re.search(r'"datePublished"\s*:\s*"([^"]+)"', text)
         if m:
             parsed = parse_date(m.group(1))
-            if parsed:
+            if _ok(parsed):
                 return parsed
     # 站方自訂日期 meta（RTHK livetime=YYYYMMDDHHMM 等）
     for meta_name in ("livetime", "date", "publishdate", "pubdate", "published_at"):
         parsed = parse_date(og_text(soup, meta_name))
-        if parsed:
+        if _ok(parsed):
             if meta_name == "livetime":
                 # RTHK livetime 係香港時間（UTC+8）牆上時間，要標返 +08:00 先係正確時刻
                 parsed = parsed.replace(tzinfo=timezone(timedelta(hours=8)))
@@ -371,7 +377,7 @@ def extract_published(ctx, soup, url):
         m = re.search(r"\d{1,2}/\d{1,2}/\d{4}(?:\s+\d{1,2}:\d{2}(?::\d{2})?)?|\d{4}[-/]\d{1,2}[-/]\d{1,2}(?:[ T]\d{1,2}:\d{2}(?::\d{2})?)?", txt)
         if m:
             parsed = parse_date(m.group(0))
-            if parsed:
+            if _ok(parsed):
                 return parsed
     # URL 入面嘅緊湊日期（NHK /20261207de.../ 嗰種）優先過正文日期線：
     # 正文第一個完整日期好可能係內文提到嘅歷史事件日期（例：NHK 文章內文「1996年12月7日被列為世界遺產」）
@@ -382,6 +388,17 @@ def extract_published(ctx, soup, url):
         except ValueError:
             pass
     # 正文開頭嘅撰稿日期線（例如「金边2026年12月8日」）
+    # 明確標籤日期（FHBS/VOH 文章頁「發佈日期：2026/12/03」實證，2026-12-13）：
+    # 標籤本身就係來源俾嘅發布日期，唔使估；「更新日期」唔認（嗰個係修改時間）
+    _label_m = re.search(
+        r"(?:發布日期|發佈日期|刊登日期|出版日期|上架日期)\s*[:：]?\s*"
+        r"((?:19|20)\d\d[-/年]\d{1,2}[-/月]\d{1,2}日?(?:\s*\d{1,2}:\d{2}(?::\d{2})?)?)",
+        soup.get_text(" ", strip=True))
+    if _label_m:
+        _label_dt = parse_date(_label_m.group(1))
+        if _label_dt is not None and _label_dt.year >= datetime.now(timezone.utc).year - 1 \
+                and _label_dt <= datetime.now(timezone.utc) + timedelta(days=2):
+            return _label_dt
     # 撰稿日期線只認段落開頭（容許短前綴如城市名，APS 首段「2026年十二月9日 周三 17:33 阿尔及尔——」）；
     # 年份要接近當下——內文提到嘅歷史事件日期（「1960年12月11日」嗰種）唔係發布日期，唔好誤抽
     _CN_MONTHS = {"一": 1, "二": 2, "三": 3, "四": 4, "五": 5, "六": 6, "七": 7, "八": 8, "九": 9, "十": 10, "十一": 11, "十二": 12}
@@ -391,6 +408,9 @@ def extract_published(ctx, soup, url):
         _txt = re.sub(r"(\d)\s+(年|月|日)", r"\1\2", _txt)
         _txt = re.sub(r"(年|月)\s+(\d)", r"\1\2", _txt)
         _m = re.match(r"^\s*[^\d]{0,16}?((?:19|20)\d\d)年(\d{1,2}|[一二三四五六七八九十]{1,3})月(\d{1,2})日", _txt)
+        if not _m:
+            # ISO 日期線（Hakka TV 經 Jina 正文「【記者 苗栗銅鑼】 2026-12-13 …」實證，2026-12-13）
+            _m = re.match(r"^\s*[^\d]{0,16}?((?:19|20)\d\d)[-/](\d{1,2})[-/](\d{1,2})(?!\d)", _txt)
         if not _m or int(_m.group(1)) < _min_year:
             continue
         _mon = int(_m.group(2)) if _m.group(2).isdigit() else _CN_MONTHS.get(_m.group(2))
@@ -399,17 +419,41 @@ def extract_published(ctx, soup, url):
         _t_m = re.search(r"(\d{1,2}):(\d{2})(?::(\d{2}))?", _txt[_m.end():])
         _hh, _mm, _ss = (int(_t_m.group(1)), int(_t_m.group(2)), int(_t_m.group(3) or 0)) if _t_m else (0, 0, 0)
         try:
-            return datetime(int(_m.group(1)), _mon, int(_m.group(3)), _hh, _mm, _ss, tzinfo=timezone.utc)
+            _cand_dt = datetime(int(_m.group(1)), _mon, int(_m.group(3)), _hh, _mm, _ss, tzinfo=timezone.utc)
         except ValueError:
             continue
-    h1_tag = soup.find("h1")
+        if _cand_dt > datetime.now(timezone.utc) + timedelta(days=2):
+            # 未來日期唔係發布日期（北寧報內文「比賽預計於2026年12月18日舉行」實證）；
+            # 跳過呢個候選繼續搵其他日期線，同 validator 未來 >2 日門檻對齊
+            continue
+        return _cand_dt
+    h1_tag = None
+    for _tn in ("h1", "h2", "h3"):
+        for _t in soup.find_all(_tn):
+            if len(_t.get_text(" ", strip=True)) >= 10:
+                h1_tag = _t
+                break
+        if h1_tag is not None:
+            break
+    if h1_tag is None:
+        h1_tag = soup.find("h1") or soup.find("h2") or soup.find("h3")
     if h1_tag and h1_tag.parent:
-        scope_text = h1_tag.parent.get_text(" ", strip=True)[:800]
+        scope_text = h1_tag.parent.get_text(" ", strip=True)
+        if h1_tag.name != "h1":
+            # h2/h3 回退（馬祖日報標題係 h3，日期喺標題旁 post-tools 列）：
+            # 淨搜尋標題之後 250 字，費事成個內文容器入面嘅活動日期
+            # （北寧報「比賽預計於2026年12月18日舉行」實證）俾人誤當發布日期
+            _pos = scope_text.find(h1_tag.get_text(" ", strip=True)[:20])
+            scope_text = scope_text[_pos:] if _pos >= 0 else scope_text
+            scope_text = scope_text[:250]
+        else:
+            scope_text = scope_text[:800]
         scope_text = re.sub(r"(\d)\s+(年|月|日)", r"\1\2", scope_text)
         scope_text = re.sub(r"(年|月)\s+(\d)", r"\1\2", scope_text)
-        for cand in re.findall(r"\d{4}年[一二三四五六七八九十]{1,3}月\d{1,2}日(?:\s*\d{1,2}:\d{2})?|\d{1,2}/\d{1,2}/\d{4}(?:\s+\d{1,2}:\d{2})?|\d{4}[-/]\d{1,2}[-/]\d{1,2}(?:[ T]\d{1,2}:\d{2})?", scope_text):
+        for cand in re.findall(r"\d{4}年(?:\d{1,2}|[一二三四五六七八九十]{1,3})月\d{1,2}日(?:\s*\d{1,2}:\d{2})?|\d{1,2}/\d{1,2}/\d{4}(?:\s+\d{1,2}:\d{2})?|\d{4}[-/]\d{1,2}[-/]\d{1,2}(?:[ T]\d{1,2}:\d{2})?", scope_text):
             parsed = parse_date(cand)
-            if parsed and parsed.year >= _min_year:
+            if parsed and parsed.year >= _min_year \
+                    and parsed <= datetime.now(timezone.utc) + timedelta(days=2):
                 return parsed
     url_date = re.search(r"/(2\d{3})/(\d{1,2})/", url)
     if url_date:
@@ -582,6 +626,15 @@ def _parse_article_soup(ctx, soup, url):
         summary_probe = re.sub(r"\s+", "", summary)[:40]
         if summary_probe and summary_probe not in re.sub(r"\s+", "", body):
             body = "<p>" + html_mod.escape(summary) + "</p>" + body
+    # SPA 空殼頁（Hakka TV 實證，2026-12-13）：JS 應用直連只回網站外殼，
+    # og:title == og:site_name（都係網站名）、內文只係 og:description 通用簡介＋logo。
+    # 呢種頁面當真文章收貨會出「網站名標題＋logo」假文章兼無日期；
+    # 清空 body 令 fetch_article_page 行 Jina 後備重抓（Jina 都死先由 process_item
+    # 保留列表內容，唔會用空殼洗走）
+    _site_name = og_text(soup, "og:site_name")
+    if _site_name and title.strip() == _site_name.strip() and published is None \
+            and len(re.sub(r"<[^>]+>", "", body)) < 400:
+        body = ""
     return make_item(ctx, title, url, published, author, body, description, extract_updated(ctx, soup, url), tags=extract_tags(ctx, soup))
 
 
@@ -1671,7 +1724,8 @@ async def fetch_tdm(ctx, client, tdm_api, tdm_base_params, tdm_page_size):
 def _extract_sitemap_entries(text):
     pairs = []
     for match in re.finditer(r"<loc>\s*([^<]+?)\s*</loc>\s*(?:<lastmod>\s*([^<]+?)\s*</lastmod>)?", text):
-        pairs.append((match.group(1).strip(), (match.group(2) or "").strip()))
+        # XML 嘅 &amp; 等實體要還原先至啱用（RTI sitemap loc 帶 &amp;pid=，2026-12-13 實證）
+        pairs.append((html_mod.unescape(match.group(1).strip()), html_mod.unescape((match.group(2) or "").strip())))
     return pairs
 
 
@@ -1752,7 +1806,11 @@ async def fetch_sitemap(ctx, client, sitemap_urls, sitemap_child_pattern, link_p
         m = re.search(r"(?<!\d)(2\d{3})[-/](\d{1,2})(?!\d)", url)
         if m:
             return m.group(1) + f"{int(m.group(2)):02d}" + "00"
-        return re.sub(r"\D", "", lastmod)[:8]
+        _lastmod8 = re.sub(r"\D", "", lastmod)[:8]
+        _pid = re.search(r"[?&](?:pid|id|hid)=(\d+)", url)
+        # RTI sitemap lastmod 全係靜態舊日期（2025-09-20），pid 遞增即係時間序，
+        # 喺 lastmod之後黐 pid 做次排序，先排到最新文章（2026-12-13 probe 實證）
+        return _lastmod8 + (_pid.group(1).zfill(8) if _pid else "")
 
     if sort_posts:
         ranked = sorted(posts.items(), key=_date_key, reverse=True)

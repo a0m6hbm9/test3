@@ -218,7 +218,7 @@ def atomic_write(path, text):
 
 
 
-LIST_URLS = ['https://news.un.org/zh/news', 'https://news.un.org/zh/news?page=1', 'https://news.un.org/zh/news?page=2', 'https://news.un.org/zh/features', 'https://www.un.org/zh/']
+LIST_URLS = ['https://news.un.org/zh/news', 'https://news.un.org/zh/news?page=1', 'https://news.un.org/zh/news?page=2', 'https://news.un.org/zh/features', 'https://www.un.org/zh/', 'https://news.un.org/zh/news/topic/peace-and-security', 'https://news.un.org/zh/news/topic/economic-development', 'https://news.un.org/zh/news/topic/humanitarian-aid', 'https://news.un.org/zh/news/topic/climate-change', 'https://news.un.org/zh/news/topic/human-rights', 'https://news.un.org/zh/news/topic/health', 'https://news.un.org/zh/news/topic/culture-and-education', 'https://news.un.org/zh/news/topic/sdgs', 'https://news.un.org/zh/news/topic/migrants-and-refugees', 'https://news.un.org/zh/news/topic/women', 'https://news.un.org/zh/news/topic/law-and-crime-prevention', 'https://news.un.org/zh/news/topic/un-affairs']
 LIST_LINK_PATTERN = '^https://news\\.un\\.org/zh/story/2\\d{3}/\\d{2}/\\d+'
 EXCLUDE_KEYWORDS = []
 

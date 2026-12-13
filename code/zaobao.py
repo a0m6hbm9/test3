@@ -218,7 +218,7 @@ def atomic_write(path, text):
 
 
 
-LIST_URLS = ['https://www.zaobao.com.sg/realtime', 'https://www.zaobao.com.sg/news/singapore', 'https://www.zaobao.com.sg/news/china', 'https://www.zaobao.com.sg/news/world', 'https://www.zaobao.com.sg/news/sea']
+LIST_URLS = ['https://www.zaobao.com.sg/realtime', 'https://www.zaobao.com.sg/news/singapore', 'https://www.zaobao.com.sg/news/china', 'https://www.zaobao.com.sg/news/world', 'https://www.zaobao.com.sg/news/sea', 'https://www.zaobao.com.sg/finance', 'https://www.zaobao.com.sg/finance/singapore', 'https://www.zaobao.com.sg/finance/world', 'https://www.zaobao.com.sg/lifestyle']
 LIST_LINK_PATTERN = 'zaobao\\.com\\.sg/.+/story\\d+-\\d+'
 EXCLUDE_KEYWORDS = ['/videos', '/multimedia']
 

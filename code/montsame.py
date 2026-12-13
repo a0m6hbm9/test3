@@ -218,7 +218,7 @@ def atomic_write(path, text):
 
 
 
-LIST_URLS = ['https://montsame.mn/cn']
+LIST_URLS = ['https://montsame.mn/cn', 'https://montsame.mn/cn/news?categoryId=IliQSmmpAvM_jrDLN0g_b', 'https://montsame.mn/cn/news?categoryId=mcat-205', 'https://montsame.mn/cn/news?categoryId=7PIfdXtSW810m8I4Z8Hmb', 'https://montsame.mn/cn/news?categoryId=J2XYfGQqvxiGrC4d_d7jS', 'https://montsame.mn/cn/news?categoryId=mcat-207']
 LIST_LINK_PATTERN = 'montsame\\.mn/cn/article/[A-Za-z0-9_-]+'
 EXCLUDE_KEYWORDS = []
 

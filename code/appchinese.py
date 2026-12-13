@@ -218,7 +218,7 @@ def atomic_write(path, text):
 
 
 
-LIST_URLS = ['https://chinese.app.com.pk/']
+LIST_URLS = ['https://chinese.app.com.pk/', 'https://chinese.app.com.pk/%e4%b8%ad%e5%b7%b4%e7%bb%8f%e6%b5%8e%e8%b5%b0%e5%bb%8a/', 'https://chinese.app.com.pk/%e5%9b%bd%e9%99%85%e6%96%b0%e9%97%bb/', 'https://chinese.app.com.pk/%e5%b7%b4%e5%9f%ba%e6%96%af%e5%9d%a6%e6%96%b0%e9%97%bb/', 'https://chinese.app.com.pk/%e6%96%87%e5%8c%96%e4%b8%8e%e4%bd%93%e8%82%b2/', 'https://chinese.app.com.pk/%e8%b4%a2%e7%bb%8f%e4%b8%8e%e5%95%86%e5%8a%a1/']
 LIST_LINK_PATTERN = 'app\\.com\\.pk/2\\d{3}/\\d{2}/\\d{2}/\\d+/'
 EXCLUDE_KEYWORDS = []
 

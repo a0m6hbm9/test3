@@ -875,7 +875,12 @@ def og_text(soup, prop):
 def absolutize_url(href, page_url):
     if href.startswith("//"):
         return "https:" + href
-    return urljoin(page_url, href)
+    try:
+        return urljoin(page_url, href)
+    except ValueError:
+        # Jina markdown 偶然回帶括號嘅畸形 href（bernama 實證：[::1] 類字串令 urljoin 爆
+        # Invalid IPv6 URL 殺成個腳本）：原樣回返，交俾上層 pattern／scheme 檢查剔走佢
+        return href
 
 
 def parse_date(raw):
@@ -935,6 +940,16 @@ def parse_date(raw):
                 return datetime(int(m_cn.group(1)), cn_months[m_cn.group(2)], int(m_cn.group(3)), hh, mm, ss, tzinfo=timezone.utc)
             except ValueError:
                 pass
+    # 數字中文日期「2026年12月13日」（北寧報／太原等越南中文站標題日期實證，2026-12-13）：
+    # 上面只認中文月份數字（十二月），數字月份要喺度補返，否則 scope 日期候選全部 parse 唔到跌落 None
+    m_cn_num = re.search(r"((?:19|20)\d\d)年(\d{1,2})月(\d{1,2})日", raw)
+    if m_cn_num:
+        t_m = re.search(r"(\d{1,2}):(\d{2})(?::(\d{2}))?", raw[m_cn_num.end():])
+        hh, mm, ss = (int(t_m.group(1)), int(t_m.group(2)), int(t_m.group(3) or 0)) if t_m else (0, 0, 0)
+        try:
+            return datetime(int(m_cn_num.group(1)), int(m_cn_num.group(2)), int(m_cn_num.group(3)), hh, mm, ss, tzinfo=timezone.utc)
+        except ValueError:
+            pass
     for fmt in (
         "%Y-%m-%d %H:%M:%S", "%Y-%m-%d %H:%M",
         "%d/%m/%Y %H:%M:%S", "%d/%m/%Y %H:%M", "%d/%m/%Y",

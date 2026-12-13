@@ -218,7 +218,7 @@ def atomic_write(path, text):
 
 
 
-LIST_URLS = ['https://zh.vietnamplus.vn/']
+LIST_URLS = ['https://zh.vietnamplus.vn/', 'https://zh.vietnamplus.vn/culture/', 'https://zh.vietnamplus.vn/topic/tp-107.vnp', 'https://zh.vietnamplus.vn/topic/tp-155.vnp', 'https://zh.vietnamplus.vn/topic/tp-175.vnp', 'https://zh.vietnamplus.vn/topic/tp-153.vnp', 'https://zh.vietnamplus.vn/topic/tp-158.vnp', 'https://zh.vietnamplus.vn/topic/tp-186.vnp', 'https://zh.vietnamplus.vn/topic/tp-132.vnp']
 LIST_LINK_PATTERN = 'vietnamplus\\.vn/article-post\\d+\\.vnp'
 EXCLUDE_KEYWORDS = []
 

@@ -218,7 +218,7 @@ def atomic_write(path, text):
 
 
 
-LIST_URLS = ['https://hakkanews.tw/', 'https://hakkanews.tw/category/hakkaradio/']
+LIST_URLS = ['https://hakkanews.tw/', 'https://hakkanews.tw/category/hakkaradio/', 'https://hakkanews.tw/category/focus/', 'https://hakkanews.tw/category/highlights/', 'https://hakkanews.tw/category/life/', 'https://hakkanews.tw/category/hakkavillage/', 'https://hakkanews.tw/category/global/', 'https://hakkanews.tw/category/deep/', 'https://hakkanews.tw/category/column/']
 LIST_LINK_PATTERN = 'hakkanews\\.tw/2\\d{3}/\\d{2}/\\d{2}/\\d+/'
 EXCLUDE_KEYWORDS = ['page/']
 

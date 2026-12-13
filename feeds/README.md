@@ -540,3 +540,179 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 公帑資助聲明 Public-funding statement：deutschland.de 由德國聯邦外交部公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
 - 最新文章時間 Latest article：2026-11-17 13:41 UTC
 - 訂閱 Subscribe：[XML 50篇](deutschland_50.xml)｜[MD 50篇](deutschland_50.md)｜[XML 50篇高清 HD](deutschland_50_hd.xml)｜[MD 50篇高清 HD](deutschland_50_hd.md)｜[XML 100篇](deutschland_100.xml)｜[MD 100篇](deutschland_100.md)｜[XML 100篇高清 HD](deutschland_100_hd.xml)｜[MD 100篇高清 HD](deutschland_100_hd.md)
+
+## <img src="https://external-content.duckduckgo.com/ip3/www.taigitv.org.tw.ico" width="20" height="20"> 公視台語台 PTS Taigi（公視基金會台語頻道）
+
+- 官方網站 Official site：https://www.taigitv.org.tw/news
+- 授權條款 License：版權屬公共電視文化事業基金會及公眾
+- 轉載條件 Reuse terms：PTS Taigi 由台灣公視基金會公帑營運；須註明出處 公視台語台並附原文連結，僅作資訊傳遞。
+- 公帑資助聲明 Public-funding statement：公視台語台由台灣政府預算及公共基金資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
+- 最新文章時間 Latest article：未知（尚未生成）unknown (not generated yet)
+
+## <img src="https://external-content.duckduckgo.com/ip3/www.hakkatv.org.tw.ico" width="20" height="20"> 客家電視台 Hakka TV（客家委員會／公視基金會）
+
+- 官方網站 Official site：https://www.hakkatv.org.tw/news
+- 授權條款 License：版權屬客家電視台（客家委員會）及公眾
+- 轉載條件 Reuse terms：客家電視台由台灣客家委員會公帑資助；須註明出處 客家電視台並附原文連結，僅作資訊傳遞。
+- 公帑資助聲明 Public-funding statement：客家電視台由台灣政府公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
+- 最新文章時間 Latest article：未知（尚未生成）unknown (not generated yet)
+
+## <img src="https://external-content.duckduckgo.com/ip3/news.cts.com.tw.ico" width="20" height="20"> 華視新聞網 CTS（中華電視公司）
+
+- 官方網站 Official site：https://news.cts.com.tw/
+- 授權條款 License：版權屬中華電視股份有限公司及公眾
+- 轉載條件 Reuse terms：華視屬台灣公廣集團，政府及公視基金會控股；須註明出處 華視新聞網並附原文連結，僅作資訊傳遞。
+- 公帑資助聲明 Public-funding statement：華視由台灣公廣集團（政府及公視基金會）控股，屬公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
+- 最新文章時間 Latest article：未知（尚未生成）unknown (not generated yet)
+
+## <img src="https://external-content.duckduckgo.com/ip3/www.rti.org.tw.ico" width="20" height="20"> 中央廣播電臺 Rti（國家對外廣播）
+
+- 官方網站 Official site：https://www.rti.org.tw/newslist?uid=3&cid=1
+- 授權條款 License：版權屬中央廣播電臺及公眾
+- 轉載條件 Reuse terms：Rti 由台灣政府捐助成立，屬國家對外廣播電臺；須註明出處 中央廣播電臺並附原文連結，僅作資訊傳遞。
+- 公帑資助聲明 Public-funding statement：中央廣播電臺由台灣政府公帑捐助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
+- 最新文章時間 Latest article：未知（尚未生成）unknown (not generated yet)
+
+## <img src="https://external-content.duckduckgo.com/ip3/www.fhbs594.com.tw.ico" width="20" height="20"> 復興廣播電臺 FHBS（國防部政戰局）
+
+- 官方網站 Official site：https://www.fhbs594.com.tw/tw/news/ugc_news.aspx
+- 授權條款 License：版權屬復興廣播電臺及公眾
+- 轉載條件 Reuse terms：FHBS 屬台灣國防部政戰局國營電臺；須註明出處 復興廣播電臺並附原文連結，僅作資訊傳遞。
+- 公帑資助聲明 Public-funding statement：復興廣播電臺由台灣政府（國防部）公帑營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
+- 最新文章時間 Latest article：未知（尚未生成）unknown (not generated yet)
+
+## <img src="https://external-content.duckduckgo.com/ip3/voh.mnd.gov.tw.ico" width="20" height="20"> 漢聲廣播電臺 VOH（國防部）
+
+- 官方網站 Official site：https://voh.mnd.gov.tw/tw/News/ugC_News.aspx?CID=1
+- 授權條款 License：版權屬漢聲廣播電臺及公眾
+- 轉載條件 Reuse terms：VOH 屬台灣國防部國營廣播電臺（原 voh.com.tw 轉址至 voh.mnd.gov.tw）；須註明出處 漢聲廣播電臺並附原文連結，僅作資訊傳遞。
+- 公帑資助聲明 Public-funding statement：漢聲廣播電臺由台灣政府（國防部）公帑營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
+- 最新文章時間 Latest article：未知（尚未生成）unknown (not generated yet)
+
+## <img src="https://external-content.duckduckgo.com/ip3/www.kmdn.gov.tw.ico" width="20" height="20"> 金門日報（金門縣政府）
+
+- 官方網站 Official site：https://www.kmdn.gov.tw/1117/1271/
+- 授權條款 License：版權屬金門日報社（金門縣政府）及公眾
+- 轉載條件 Reuse terms：金門日報為金門縣政府所屬公營日報；須註明出處 金門日報並附原文連結，僅作資訊傳遞。
+- 公帑資助聲明 Public-funding statement：金門日報由台灣金門縣政府公帑營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
+- 最新文章時間 Latest article：未知（尚未生成）unknown (not generated yet)
+
+## <img src="https://external-content.duckduckgo.com/ip3/www.matsu-news.gov.tw.ico" width="20" height="20"> 馬祖日報（連江縣政府）
+
+- 官方網站 Official site：https://www.matsu-news.gov.tw/news/10
+- 授權條款 License：版權屬馬祖日報社（連江縣政府）及公眾
+- 轉載條件 Reuse terms：馬祖日報為連江縣政府所屬公營報社；須註明出處 馬祖日報並附原文連結，僅作資訊傳遞。
+- 公帑資助聲明 Public-funding statement：馬祖日報由台灣連江縣政府公帑營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
+- 最新文章時間 Latest article：未知（尚未生成）unknown (not generated yet)
+
+## <img src="https://external-content.duckduckgo.com/ip3/mediaselangor.com.ico" width="20" height="20"> 雪蘭莪媒體 Media Selangor 中文（州政府 MBI）
+
+- 官方網站 Official site：https://mediaselangor.com/zh
+- 授權條款 License：版權屬雪蘭莪媒體（Media Selangor）及公眾
+- 轉載條件 Reuse terms：Media Selangor 由雪蘭莪州大臣機構（MBI）全資擁有，屬州級公營媒體；須註明出處 Media Selangor 並附原文連結，僅作資訊傳遞。
+- 公帑資助聲明 Public-funding statement：Media Selangor 由馬來西亞雪蘭莪州政府（MBI）公帑擁有；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
+- 最新文章時間 Latest article：未知（尚未生成）unknown (not generated yet)
+
+## <img src="https://external-content.duckduckgo.com/ip3/vietnam.vnanet.vn.ico" width="20" height="20"> 越南畫報中文網（越通社 VNA）
+
+- 官方網站 Official site：https://vietnam.vnanet.vn/chinese/
+- 授權條款 License：版權屬越南通訊社（VNA）旗下越南畫報及公眾
+- 轉載條件 Reuse terms：越南畫報為越通社旗下國家級對外畫報；須註明出處 越南畫報並附原文連結，僅作資訊傳遞。
+- 公帑資助聲明 Public-funding statement：越南畫報由越南政府（越通社）公帑營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
+- 最新文章時間 Latest article：未知（尚未生成）unknown (not generated yet)
+
+## <img src="https://external-content.duckduckgo.com/ip3/cn.baobacninhtv.vn.ico" width="20" height="20"> 北寧報網中文版（北寧省媒體）
+
+- 官方網站 Official site：https://cn.baobacninhtv.vn/
+- 授權條款 License：版權屬北寧報（北寧省）及公眾
+- 轉載條件 Reuse terms：北寧報為 2025 年 7 月北寧省與北江省合併後之省級報網；須註明出處 北寧報並附原文連結，僅作資訊傳遞。
+- 公帑資助聲明 Public-funding statement：北寧報由越南北寧省政府公帑營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
+- 最新文章時間 Latest article：未知（尚未生成）unknown (not generated yet)
+
+## <img src="https://external-content.duckduckgo.com/ip3/chinese.baoquangninh.vn.ico" width="20" height="20"> 廣寧報中文網（廣寧省官方報業）
+
+- 官方網站 Official site：https://chinese.baoquangninh.vn/
+- 授權條款 License：版權屬廣寧報（廣寧省）及公眾
+- 轉載條件 Reuse terms：廣寧報為廣寧省官方報業傳媒中心；須註明出處 廣寧報並附原文連結，僅作資訊傳遞。
+- 公帑資助聲明 Public-funding statement：廣寧報由越南廣寧省政府公帑營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
+- 最新文章時間 Latest article：未知（尚未生成）unknown (not generated yet)
+
+## <img src="https://external-content.duckduckgo.com/ip3/cn.baothainguyen.vn.ico" width="20" height="20"> 太原廣播電視報中文版（太原省媒體）
+
+- 官方網站 Official site：https://cn.baothainguyen.vn/
+- 授權條款 License：版權屬太原廣播電視報（太原省）及公眾
+- 轉載條件 Reuse terms：太原廣播電視報為 2025 年 7 月太原省與北𣴓省合併後整合之省級傳媒；須註明出處 太原廣播電視報並附原文連結，僅作資訊傳遞。
+- 公帑資助聲明 Public-funding statement：太原廣播電視報由越南太原省政府公帑營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
+- 最新文章時間 Latest article：未知（尚未生成）unknown (not generated yet)
+
+## <img src="https://external-content.duckduckgo.com/ip3/cn.inform.kz.ico" width="20" height="20"> 哈通社 Kazinform 中文（哈薩克總統事務部）
+
+- 官方網站 Official site：https://cn.inform.kz/
+- 授權條款 License：版權屬哈薩克哈通社（Kazinform）及公眾
+- 轉載條件 Reuse terms：哈通社為哈薩克總統事務部直屬國家通訊社（QazContent 旗下）；須註明出處 哈通社並附原文連結，僅作資訊傳遞。
+- 公帑資助聲明 Public-funding statement：哈通社由哈薩克斯坦政府公帑營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
+- 最新文章時間 Latest article：未知（尚未生成）unknown (not generated yet)
+
+## <img src="https://external-content.duckduckgo.com/ip3/sputniknews.cn.ico" width="20" height="20"> 俄羅斯衛星通訊社 Sputnik 中文（Rossiya Segodnya）
+
+- 官方網站 Official site：https://sputniknews.cn/
+- 授權條款 License：版權屬俄羅斯衛星通訊社（Rossiya Segodnya）及公眾
+- 轉載條件 Reuse terms：Sputnik 中文為俄羅斯聯邦國有媒體集團 Rossiya Segodnya 旗下；須註明出處 俄羅斯衛星通訊社並附原文連結，僅作資訊傳遞。
+- 公帑資助聲明 Public-funding statement：Sputnik 中文由俄羅斯聯邦政府公帑（國有媒體集團）營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
+- 最新文章時間 Latest article：未知（尚未生成）unknown (not generated yet)
+
+## <img src="https://external-content.duckduckgo.com/ip3/rtchina.cn.ico" width="20" height="20"> RT 中國（RT 中文網，TV-Novosti）
+
+- 官方網站 Official site：https://rtchina.cn/
+- 授權條款 License：版權屬 RT 中國（TV-Novosti）及公眾
+- 轉載條件 Reuse terms：RT 中國為俄羅斯聯邦政府全額資助對外媒體 TV-Novosti 旗下；須註明出處 RT 中國並附原文連結，僅作資訊傳遞。
+- 公帑資助聲明 Public-funding statement：RT 中國由俄羅斯聯邦政府公帑全額資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
+- 最新文章時間 Latest article：未知（尚未生成）unknown (not generated yet)
+
+## <img src="https://external-content.duckduckgo.com/ip3/zh.irna.ir.ico" width="20" height="20"> 伊通社中文網 IRNA Chinese（伊朗官方國家通訊社）
+
+- 官方網站 Official site：https://zh.irna.ir/
+- 授權條款 License：版權屬伊朗伊斯蘭共和國通訊社（IRNA）及公眾
+- 轉載條件 Reuse terms：IRNA 中文為伊朗官方國家通訊社；須註明出處 伊通社並附原文連結，僅作資訊傳遞。
+- 公帑資助聲明 Public-funding statement：伊通社由伊朗政府公帑營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
+- 最新文章時間 Latest article：未知（尚未生成）unknown (not generated yet)
+
+## <img src="https://external-content.duckduckgo.com/ip3/www.rfi.fr.ico" width="20" height="20"> 法廣 RFI 華語（France Médias Monde）
+
+- 官方網站 Official site：https://www.rfi.fr/cn/
+- 授權條款 License：版權屬法國國際廣播電台（RFI）及公眾
+- 轉載條件 Reuse terms：RFI 華語屬法國國有公共廣播集團 France Médias Monde；須註明出處 法廣 RFI 並附原文連結，僅作資訊傳遞。
+- 公帑資助聲明 Public-funding statement：RFI 由法國政府公帑（國有公共廣播集團）資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
+- 最新文章時間 Latest article：未知（尚未生成）unknown (not generated yet)
+
+## <img src="https://external-content.duckduckgo.com/ip3/ici.radio-canada.ca.ico" width="20" height="20"> 加拿大國際廣播電臺 RCI 中文（CBC/Radio-Canada）
+
+- 官方網站 Official site：https://ici.radio-canada.ca/rci/zh-hant
+- 授權條款 License：版權屬加拿大廣播公司（CBC/Radio-Canada）及公眾
+- 轉載條件 Reuse terms：RCI 中文屬加拿大 CBC/Radio-Canada 公共廣播體系；須註明出處 加拿大國際廣播電臺並附原文連結，僅作資訊傳遞。
+- 公帑資助聲明 Public-funding statement：RCI 由加拿大聯邦公共廣播撥款資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
+- 最新文章時間 Latest article：未知（尚未生成）unknown (not generated yet)
+
+## <img src="https://external-content.duckduckgo.com/ip3/tvbrics.com.ico" width="20" height="20"> 金磚國家電視台 TV BRICS 中文（多國官媒聯營）
+
+- 官方網站 Official site：https://tvbrics.com/cn/
+- 授權條款 License：版權屬 TV BRICS（多國媒體夥伴聯營網絡）及公眾
+- 轉載條件 Reuse terms：TV BRICS 為俄羅斯股份公司聯同 35+ 國 100+ 媒體夥伴聯營之多國官媒換稿網絡；須註明出處 TV BRICS 並附原文連結，僅作資訊傳遞。
+- 公帑資助聲明 Public-funding statement：TV BRICS 由多國政府媒體夥伴公帑聯營；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
+- 最新文章時間 Latest article：未知（尚未生成）unknown (not generated yet)
+
+## <img src="https://external-content.duckduckgo.com/ip3/www.unesco.org.ico" width="20" height="20"> 聯合國教科文組織 UNESCO 中文（跨國政府組織）
+
+- 官方網站 Official site：https://www.unesco.org/zh/articles
+- 授權條款 License：版權屬聯合國教科文組織（UNESCO）及公眾
+- 轉載條件 Reuse terms：UNESCO 為聯合國專門機構，由各會員國會費運作；須註明出處 UNESCO 並附原文連結，僅作資訊傳遞。
+- 公帑資助聲明 Public-funding statement：UNESCO 由聯合國各會員國政府會費（跨國公帑）資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
+- 最新文章時間 Latest article：未知（尚未生成）unknown (not generated yet)
+
+## <img src="https://external-content.duckduckgo.com/ip3/www.undp.org.ico" width="20" height="20"> 聯合國開發計劃署 UNDP 中文（多國政府捐助）
+
+- 官方網站 Official site：https://www.undp.org/zh/china/press-releases
+- 授權條款 License：版權屬聯合國開發計劃署（UNDP）及公眾
+- 轉載條件 Reuse terms：UNDP 為聯合國多邊發展機構，由多國政府自願捐款運作；須註明出處 UNDP 並附原文連結，僅作資訊傳遞。
+- 公帑資助聲明 Public-funding statement：UNDP 由聯合國各會員國政府捐款（跨國公帑）資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
+- 最新文章時間 Latest article：未知（尚未生成）unknown (not generated yet)

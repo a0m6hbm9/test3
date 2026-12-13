@@ -2570,5 +2570,127 @@ class SitemapListSupplementTests(unittest.TestCase):
         self.assertEqual(links, ["https://e.com/article/1", "https://e.com/article/2"])
 
 
+class Research2026PhaseTests(unittest.TestCase):
+    """2026-12-13 新媒體擴充嗰輪揪出嘅通用修正（每項都有真實來源實證喺註解）"""
+
+    def _ctx(self, slug="demo"):
+        import _engine
+        return _engine.Ctx(slug=slug, source="S", site_name="", source_url="https://e.com",
+                           license="x", log_fn=lambda i, m: None)
+
+    def test_parse_date_numeric_chinese_date(self):
+        # 北寧報標題日期「2026年12月13日 星期日 08:57」：parse_date 以前只認中文月份數字（十二月）
+        from feed_clean import parse_date
+        dt = parse_date("2026年12月13日 星期日 08:57")
+        self.assertIsNotNone(dt)
+        self.assertEqual((dt.year, dt.month, dt.day, dt.hour, dt.minute), (2026, 12, 13, 8, 57))
+        self.assertEqual(parse_date("2026年12月13日").day, 13)
+
+    def test_sitemap_entries_unescape_amp(self):
+        # RTI sitemap loc 帶 &amp;pid=：唔解碼 pattern 會零命中（2026-12-13 實證）
+        import _engine
+        entries = _engine._extract_sitemap_entries(
+            '<urlset><url><loc>https://www.rti.org.tw/news?uid=3&amp;pid=1057243</loc>'
+            '<lastmod>2026-12-13</lastmod></url></urlset>')
+        self.assertEqual(entries, [("https://www.rti.org.tw/news?uid=3&pid=1057243", "2026-12-13")])
+
+    def test_absolutize_malformed_ipv6_href_no_crash(self):
+        # bernama 經 Jina 拎到畸形 href 令 urljoin 爆 Invalid IPv6 URL 殺成個腳本
+        from feed_clean import absolutize_url
+        out = absolutize_url("http://[::1/bad", "https://bernama.com/man/")
+        self.assertEqual(out, "http://[::1/bad")
+
+    def test_extract_published_label_date_and_epoch_guard(self):
+        # FHBS/VOH「發佈日期：2026/12/03」標籤日期要認；TV BRICS datePublished=1970 epoch 要跳過
+        try:
+            import _engine
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        from bs4 import BeautifulSoup
+        soup = BeautifulSoup(
+            '<html><body><div>發佈日期:<span>2026/12/03</span></div><h1>標題</h1></body></html>', "lxml")
+        dt = _engine.extract_published(self._ctx(), soup, "https://e.com/a/1")
+        self.assertIsNotNone(dt)
+        self.assertEqual((dt.year, dt.month, dt.day), (2026, 12, 3))
+        soup2 = BeautifulSoup(
+            '<html><head><script type="application/ld+json">'
+            '{"@type":"NewsArticle","datePublished":"1970-01-01T03:00:00+03:00"}'
+            '</script></head><body><p>2026年12月9日 訊</p><p>正文內容，夠長用來做測試段落。</p></body></html>', "lxml")
+        dt2 = _engine.extract_published(self._ctx(), soup2, "https://e.com/a/2")
+        self.assertIsNotNone(dt2)
+        self.assertEqual((dt2.year, dt2.month, dt2.day), (2026, 12, 9))
+
+    def test_extract_published_future_event_date_skipped(self):
+        # 北寧報內文活動日期「比賽預計於2026年12月18日舉行」唔好當發布日期
+        try:
+            import _engine
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        from bs4 import BeautifulSoup
+        soup = BeautifulSoup(
+            '<html><body><p>(北宁报网）本報訊，活動將舉行。</p>'
+            '<p>比賽預計於2099年12月18日至20日舉行，為期三天。</p></body></html>', "lxml")
+        dt = _engine.extract_published(self._ctx(), soup, "https://e.com/a/3")
+        self.assertIsNone(dt)
+
+    def test_extract_published_h3_scope_date(self):
+        # 馬祖日報：標題係 h3，日期喺標題旁 post-tools 列（ISO 日期）
+        try:
+            import _engine
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        from bs4 import BeautifulSoup
+        soup = BeautifulSoup(
+            '<html><body><div><h3>一篇夠長嘅新聞標題文字內容</h3>'
+            '<ul class="post-tools"><li>2026-12-13</li></ul></div>'
+            '<p>正文第一段，內容夠長用嚟做測試，繼續寫多幾句確保段落存在。</p></body></html>', "lxml")
+        dt = _engine.extract_published(self._ctx(), soup, "https://e.com/a/4")
+        self.assertIsNotNone(dt)
+        self.assertEqual((dt.year, dt.month, dt.day), (2026, 12, 13))
+
+    def test_spa_shell_short_dateless_falls_to_jina(self):
+        # Hakka TV SPA 空殼：直連回 og:title==og:site_name 嘅網站外殼嗰陣，
+        # _parse_article_soup 清空 body，fetch_article_page 改行 Jina 文章後備
+        try:
+            import _engine
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        import asyncio
+        from unittest.mock import patch
+
+        shell_html = (
+            '<html><head><meta property="og:title" content="客家電視台">'
+            '<meta property="og:site_name" content="客家電視台">'
+            '<meta property="og:description" content="客家電視是屬於全民的頻道，這是網站通用簡介文字內容。">'
+            '<meta property="og:image" content="https://e.com/img/logo.png"></head>'
+            '<body><header><p>客家電視台網站導航選單文字內容</p></header></body></html>')
+
+        class Resp:
+            def __init__(self, text):
+                self.status_code = 200
+                self.text = text
+                self.content = text.encode()
+                self.extensions = {}
+                self.headers = {}
+
+            def raise_for_status(self):
+                pass
+
+        class FakeC:
+            async def get(self, url, headers=None, **kw):
+                return Resp(shell_html)
+
+        async def fake_jina(ctx, client, url):
+            return _engine.make_item(ctx, "真文章標題", url,
+                                     _engine.datetime(2026, 12, 13, tzinfo=_engine.timezone.utc), "",
+                                     "<p>真文章正文內容，夠長用來測試空殼保護是否正確運作，繼續寫。</p>", "", None)
+
+        ctx = self._ctx(slug="hakkatv")
+        with patch.object(_engine, "_fetch_article_via_jina", fake_jina):
+            item = asyncio.run(_engine.fetch_article_page(ctx, FakeC(), "https://e.com/news-detail/1"))
+        self.assertEqual(item["title"], "真文章標題")
+        self.assertIsNotNone(item.get("published"))
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)

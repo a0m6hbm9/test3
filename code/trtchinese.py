@@ -218,7 +218,7 @@ def atomic_write(path, text):
 
 
 
-LIST_URLS = ['https://www.trtzhongwen.com/', 'https://www.trtzhongwen.com/zheng-zhi']
+LIST_URLS = ['https://www.trtzhongwen.com/', 'https://www.trtzhongwen.com/zheng-zhi', 'https://www.trtzhongwen.com/wen-hua']
 LIST_LINK_PATTERN = 'trtzhongwen\\.com/article/[0-9a-f]{8,}'
 EXCLUDE_KEYWORDS = []
 

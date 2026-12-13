@@ -460,3 +460,28 @@ python3 -m unittest discover -s code/tests -v  # 回歸測試（喺 code/tests/�
   244 個主版檔已 `git mv` 改名；template 輸出路徑、`build_index` 訂閱連結、
   `latest_pub`（先揾 `_50` 檔）同步。舊 `<slug>.xml` 訂閱 URL 會轉址到 `_50`
   （新檔名），注意通知訂閱者更新連結。
+
+## 新媒體擴充 22 源＋分類補齊（2026-12-13 追加十一，任務檔 `TASKS.md`）
+
+- 對照 `research/media_2026_12_23.txt`（表格一 63＋表格二 6）：新增 22 源
+  （`ptstaigi hakkatv ctsnews rtinews fhbs voh kinmennews matsunews mediaselangor
+  vietnampictorial bacninhnews quangninhnews thainguyennews kazinform sputnikzh
+  rtchina irnazh rfichinese rcichinese tvbrics unescozh undpzh`），CONFIGS 61 → 83，
+  每個 probe 直連／Jina／Wayback 三層＋煙霧驗證有可信日期先入；排除 8 個
+  （ZBSchools 單一題材、Shinmin／VNA 係 SPA＋同現有源重複、AZERTAC／Pars Today／
+  UNA-OIC／WAM／SPA 技術上抽唔到文章流，證據喺 `TASKS.md`）。
+- `ctsnews`／`tvbrics`／`irnazh` 沙盒出口俾 WAF／DDoS-Guard／archive.org 429 擋，
+  設定保留待 CI 出口驗證（探測初期直連或快照都實證過有文章）。
+- 現有源分類補齊 21 個（VOA 中／粵、YNA、DW、UN News 議題頁、UzA、MONTSAME、
+  APP、SGGP、Nhan Dan、VietnamPlus、HakkaNews、Zaobao、Bernama、TVS、Kabar、
+  APS、World Bank、VOV、SBS 生活、RedAnts、TRT 文化欄）：全部用站內導航實證 URL。
+- RTI 陷阱：`sitemap.xml` 係 2025-09-20 靜態舊檔（225 篇 6 位 pid 舊文）唔更新，
+  改用 `newslist?cid=1..6`（7 位 pid 新文，日期正確）。
+- 順手通用修正（有測試，135 → 142）：sitemap `<loc>` 實體解碼（`_extract_sitemap_entries`
+  用 `html.unescape`）；`feed_clean.parse_date` 認數字中文日期「2026年12月13日」
+  （以前只認中文月份）；scope 日期 regex 補數字月份；`extract_published` 加
+  「發布日期」標籤日期、結構化日期守衛（<2000 epoch／未來 >2 日跳過，TV BRICS
+  datePublished=1970 實證）、日期線未來守衛、h2/h3 標題 scope（250 字窗）；
+  SPA 空殼保護：og:title == og:site_name 又無日期又短正文 → 清空 body 行 Jina
+  （Hakka TV 實證）；`absolutize_url` 守衛畸形 IPv6 href（bernama 經 Jina 實證，
+  以前會殺成個腳本）。

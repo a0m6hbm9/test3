@@ -218,7 +218,7 @@ def atomic_write(path, text):
 
 
 
-LIST_URLS = ['https://www.voachinese.com/z/1739', 'https://www.voachinese.com/']
+LIST_URLS = ['https://www.voachinese.com/z/1739', 'https://www.voachinese.com/', 'https://www.voachinese.com/z/1745', 'https://www.voachinese.com/z/5374', 'https://www.voachinese.com/z/1748', 'https://www.voachinese.com/z/5120', 'https://www.voachinese.com/z/5679', 'https://www.voachinese.com/z/1772', 'https://www.voachinese.com/z/1752', 'https://www.voachinese.com/z/1753', 'https://www.voachinese.com/z/1741']
 LIST_LINK_PATTERN = 'voachinese\\.com/a/.+\\.html'
 EXCLUDE_KEYWORDS = ['/z/', '/p/', 'VOAapps', 'audio', 'embed']
 

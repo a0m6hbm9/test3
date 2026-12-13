@@ -218,7 +218,7 @@ def atomic_write(path, text):
 
 
 
-LIST_URLS = ['https://cn.yna.co.kr/news']
+LIST_URLS = ['https://cn.yna.co.kr/news', 'https://cn.yna.co.kr/politics/index', 'https://cn.yna.co.kr/economy/index', 'https://cn.yna.co.kr/society/index']
 LIST_LINK_PATTERN = 'yna\\.co\\.kr/view/ACK[0-9]+'
 EXCLUDE_KEYWORDS = []
 

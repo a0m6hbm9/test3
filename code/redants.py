@@ -218,7 +218,7 @@ def atomic_write(path, text):
 
 
 
-LIST_URLS = ['https://www.redants.sg/']
+LIST_URLS = ['https://www.redants.sg/', 'https://www.redants.sg/overview']
 LIST_LINK_PATTERN = 'redants\\.sg/.+/story-\\d+'
 EXCLUDE_KEYWORDS = ['/videos/']
 

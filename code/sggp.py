@@ -218,7 +218,7 @@ def atomic_write(path, text):
 
 
 
-LIST_URLS = ['https://cn.sggp.org.vn/']
+LIST_URLS = ['https://cn.sggp.org.vn/', 'https://cn.sggp.org.vn/%E5%9B%BD%E9%99%85/', 'https://cn.sggp.org.vn/%E7%A4%BE%E4%BC%9A/', 'https://cn.sggp.org.vn/%E7%BB%8F%E6%B5%8E/', 'https://cn.sggp.org.vn/%E6%96%87%E5%8C%96%E8%89%BA%E6%9C%AF/']
 LIST_LINK_PATTERN = 'sggp\\.org\\.vn/.+post\\d+\\.html'
 EXCLUDE_KEYWORDS = []
 

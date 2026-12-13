@@ -1,0 +1,301 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""中央廣播電臺 Rti（國家對外廣播） 轉載產生器
+
+資料來源：純列表頁爬取（唔用 RSS）：抓取設定嘅列表頁抽文章連結，再逐篇抓文章頁取 og 資料＋內文
+官方網站：https://www.rti.org.tw/newslist?uid=3&cid=1
+授權條款：版權屬中央廣播電臺及公眾
+轉載條件：Rti 由台灣政府捐助成立，屬國家對外廣播電臺；須註明出處 中央廣播電臺並附原文連結，僅作資訊傳遞。
+內容深度：完整全文；所有圖片一律改經 wsrv.nl CDN（w=800、webp、q=75）並確保 ≤100 KB；wsrv 失敗時自動改試 wsrv+DDG（external-content.duckduckgo.com/iu）組合，再不行改試 wsrv+i3.wp.com 組合（wp.com 只收無參數圖片）
+
+用法：
+    python3 rtinews.py
+
+環境變數：
+    MAX_ITEMS    最多輸出幾多篇（預設 100）
+    TIMEOUT      單一 HTTP 請求逾時秒數（預設 30）
+    MAX_RETRIES  每個請求最多重試幾多次（預設 3）
+    RSS_WORKERS  worker threads 數目覆蓋（預設自動：free-threaded build 用最多 8 條）
+    LOG_FILE     檔案日誌路徑（預設 code/output/rtinews.log）
+
+輸出：<repo>/feeds/rtinews.xml（RSS 2.0）＋ <repo>/feeds/rtinews.md（Markdown 匯總），
+      每篇附出處＋授權署名尾註，全部原子寫入；另產 code/output/rtinews.log 檔案日誌
+
+HTTP 快取（平價 revalidation，同 rthk.py 一套設計）：
+    · hishel（RFC 9111 模式）＋ AsyncSqliteStorage 內嵌 SQLite 快取（code/output/rtinews.httpcache*.sqlite3，
+      每條 worker thread 獨立一個 DB，免鎖競爭）
+    · 所有回應一律改寫成 Cache-Control: max-age=0, must-revalidate（保留 no-store）→ 強制每次重用
+      前都要向 origin 做條件式 revalidate（If-None-Match／If-Modified-Since），server 回 304 就直接用返
+      快取 body——即係 always_revalidate=True 嘅語義，平＋快＋輕
+    · CacheOptions(allow_stale=True, shared=False)：用戶指定嘅 allow_stale 已開啟；RFC 規定 must-revalidate
+      回應不得用 stale，所以呢個選項喺呢個組合下係保底性質，唔會反而跳過驗證
+    · response.extensions['caching'] 統計 revalidated／from_cache 次數，執行完會印出嚟
+
+執行模式（同 rthk.py 一套設計）：
+    · 完全異步：httpx AsyncClient（HTTP/2）＋ asyncio，每個 worker 一條獨立 event loop
+    · 自由執行緒：喺 free-threaded build（python3.14t，PEP 703／779）會自動用多條 worker
+      threads（每條獨立 client），所有共享統計以 threading.Lock 保護；一般 build 用單一 loop
+    · 圖片：全部經 wsrv.nl CDN（w=800、webp），q=75 起步每輪 -5 至 q=1，
+      HEAD 檢查確保每張 ≤100 KB，失敗逐張記錄原因；
+      wsrv 直連失敗（failed／timed out／refused／denied）時，自動改試
+      wsrv+DDG（external-content.duckduckgo.com/iu/?u=）組合，再不行改試
+      wsrv+i3.wp.com 組合（wp.com 只收無參數圖片，query 自動剝走）
+
+生產級配置：SIGTERM 優雅關機、UTF-8 輸出重設、指數退避重試、UA 輪換、原子寫入、檔案日誌
+
+離開代碼：0 成功；2 無任何文章；130 使用者中斷（SIGINT／SIGTERM）"""
+import asyncio
+import html as html_mod
+import json as json_mod
+import os
+import re
+import signal
+import sqlite3
+import sys
+import threading
+import warnings as warnings_mod
+import xml.etree.ElementTree as ET
+from datetime import datetime, timedelta, timezone
+
+# lxml 6.x 喺 free-threaded build 上 import 時會重新啟用 GIL 並發 RuntimeWarning；
+# 唔好強制 PYTHON_GIL，等日後 lxml 7.0（真正支援 GIL-disabled）自動受惠 free-threading
+warnings_mod.filterwarnings("ignore", message="The global interpreter lock.*")
+from email.utils import parsedate_to_datetime
+import hashlib
+
+import httpx
+from bs4 import BeautifulSoup
+from feedgen.feed import FeedGenerator
+from urllib.parse import urljoin, urlsplit
+
+from rss_imageopt import normalize_original_url, optimize_image_quality, strip_image_transforms, wsrv_base_url, wsrv_base_url_raw
+from feed_clean import absolutize_url, atomic_write_text, clean_article_html, clean_text_line, clean_title, dedup_items, dedupe_by_link, filter_substance, img_identity, md_url_encode, og_text as _og_text, parse_date as _parse_date, unescape_feed_xml, unescape_text_deep
+from _engine import Ctx as EngineCtx, make_item as _make_item_impl
+from _engine import (build_feed as _build_feed_impl, build_markdown as _build_markdown_impl,
+                    extract_published as _extract_published_impl, fetch_article_page as _fetch_article_page_impl,
+                    optimize_item_images as _optimize_impl, parse_feed as _parse_feed_impl,
+                    print_image_stats as _print_stats_impl, process_item as _process_item_impl,
+                    run as _run_impl, state_load_seen as _state_load_impl,
+                    state_mark_processed as _state_mark_impl, strip_title_suffix as _strip_title_impl,
+                    video_thumbnail_html as _video_thumbnail_impl, is_junk_text as _is_junk_text_impl,
+                    _img_src, fetch_feed as _fetch_feed_impl, fetch_wpjson as _fetch_wpjson_impl,
+                    fetch_cofacts as _fetch_cofacts_impl, fetch_tdm as _fetch_tdm_impl,
+                    fetch_sitemap as _fetch_sitemap_impl, fetch_hybrid as _fetch_hybrid_impl,
+                    fetch_watchout as _fetch_watchout_impl, fetch_list as _fetch_list_impl)
+from _httpclient import build_client as _make_client_impl, fetch_with_retry as _fetch_impl, jina_headers as _jina_headers
+from _concurrency import detect_cpu_cores, worker_count
+
+SOURCE = '中央廣播電臺 Rti（國家對外廣播）'
+SITE_NAME = 'www.rti.org.tw'
+SOURCE_URL = 'https://www.rti.org.tw/newslist?uid=3&cid=1'
+FEED_URL = 'https://www.rti.org.tw/newslist?uid=3&cid=1（改為爬取列表頁；sitemap.xml 係 2025-09-20 靜態舊檔唔更新，唔用）'
+LICENSE = '版權屬中央廣播電臺及公眾'
+LICENSE_NOTE = 'Rti 由台灣政府捐助成立，屬國家對外廣播電臺；須註明出處 中央廣播電臺並附原文連結，僅作資訊傳遞。'
+PUBLIC_FUND_NOTE = "中央廣播電臺由台灣政府公帑捐助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases."
+TITLE_SUFFIXES = ()
+NO_IMAGES = False
+FETCH_FULLTEXT = False
+LOAD_ARTICLE_PAGE = True
+OUTPUT_FILE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feeds", 'rtinews' + "_50.xml")
+OUTPUT_MD = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feeds", 'rtinews' + "_50.md")
+OUTPUT_HD_FILE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feeds", 'rtinews' + "_50_hd.xml")
+OUTPUT_MD_HD = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feeds", 'rtinews' + "_50_hd.md")
+OUTPUT100_FILE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feeds", 'rtinews' + "_100.xml")
+OUTPUT_MD100 = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feeds", 'rtinews' + "_100.md")
+OUTPUT100_HD_FILE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feeds", 'rtinews' + "_100_hd.xml")
+OUTPUT_MD100_HD = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feeds", 'rtinews' + "_100_hd.md")
+LOG_FILE = os.environ.get("LOG_FILE", os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", 'rtinews' + ".log"))
+HTTP_CACHE_DB = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", 'rtinews' + ".httpcache")
+STATE_DB = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", 'rtinews' + ".state.sqlite3")
+
+MAX_ITEMS = int(os.environ.get("MAX_ITEMS", '100'))
+HTTP2 = True
+TIMEOUT = float(os.environ.get("TIMEOUT", '30'))
+MAX_RETRIES = int(os.environ.get("MAX_RETRIES", "3"))
+RETRY_BACKOFF = float(os.environ.get("RETRY_BACKOFF", "2"))
+
+USER_AGENTS = [
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:137.0) Gecko/20100101 Firefox/137.0",
+    "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 Edg/130.0.0.0",
+    "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Safari/605.1.15",
+    "Mozilla/5.0 (X11; Linux x86_64; rv:136.0) Gecko/20100101 Firefox/136.0",
+]
+
+
+def _now_str():
+    return datetime.now().strftime("%m-%d %H:%M:%S")
+
+
+_log_lock = threading.Lock()
+
+
+def log(icon, message):
+    line = f"{icon} {_now_str()} │ {message}"
+    print(line, flush=True)
+    try:
+        os.makedirs(os.path.dirname(LOG_FILE), exist_ok=True)
+        with _log_lock:
+            with open(LOG_FILE, "a", encoding="utf-8") as handle:
+                handle.write(line + "\n")
+    except OSError:
+        pass
+
+
+# worker 數偵測（detect_free_threading／detect_cpu_cores／worker_count）已抽去 _concurrency 模組
+
+
+def _handle_sigterm(signum, frame):
+    raise KeyboardInterrupt
+
+
+def _note_stale(request):
+    with stats_lock:
+        COUNTERS["stale_served"] += 1
+        STALE_URLS.append(str(request.url))
+
+
+def _cache_status(revalidated, from_cache):
+    with stats_lock:
+        if revalidated:
+            COUNTERS["http_revalidated"] += 1
+        elif from_cache:
+            COUNTERS["http_from_cache"] += 1
+
+
+def _build_client(db_suffix=""):
+    # hishel（RFC 9111）只存 GET／HEAD；POST（如 Cofacts GraphQL）唔入快取，靠 fetch_with_retry，係刻意設計
+    # 客戶端工廠本體喺共用模組 _httpclient.py（強制 revalidate＋stale-on-error＋cache 輪換）
+    return _make_client_impl(HTTP_CACHE_DB, db_suffix, TIMEOUT, HTTP2, log, on_stale=_note_stale)
+
+
+stats_lock = threading.Lock()
+IMAGE_RECORDS = []
+_IMG_CHOOSE_CACHE = {}
+IMAGE_FAILURES = []
+STALE_URLS = []
+COUNTERS = {"total": 0, "changed": 0, "http_revalidated": 0, "http_from_cache": 0, "stale_served": 0}
+_PENDING = {"n": 0}
+
+
+# 共用引擎（_engine.py）嘅 context：由本腳本常數組裝，集合直接引用全域同一批物件
+CTX = EngineCtx(
+    slug='rtinews', source=SOURCE, site_name=SITE_NAME, source_url=SOURCE_URL,
+    license=LICENSE, license_note=LICENSE_NOTE, public_fund_note=PUBLIC_FUND_NOTE,
+    feed_url=FEED_URL,
+    title_suffixes=tuple(TITLE_SUFFIXES), no_images=NO_IMAGES,
+    fetch_fulltext=FETCH_FULLTEXT, load_article_page=LOAD_ARTICLE_PAGE,
+    output_file=OUTPUT_FILE, output_md=OUTPUT_MD,
+    output_hd_file=OUTPUT_HD_FILE, output_md_hd=OUTPUT_MD_HD,
+    output100_file=OUTPUT100_FILE, output_md100=OUTPUT_MD100,
+    output100_hd_file=OUTPUT100_HD_FILE, output_md100_hd=OUTPUT_MD100_HD,
+    state_db=STATE_DB, max_items=MAX_ITEMS, timeout=TIMEOUT,
+    max_retries=MAX_RETRIES, retry_backoff=RETRY_BACKOFF,
+    user_agents=tuple(USER_AGENTS), log_fn=log, stats_lock=stats_lock,
+    image_records=IMAGE_RECORDS, image_failures=IMAGE_FAILURES,
+    counters=COUNTERS, img_choose_cache=_IMG_CHOOSE_CACHE,
+    stale_urls=STALE_URLS, pending=_PENDING,
+    cache_status_fn=_cache_status,
+    client_factory=lambda db_suffix="": _build_client(db_suffix),
+)
+
+
+async def fetch_with_retry(client, url, method="GET", retries=None, **kwargs):
+    return await _fetch_impl(
+        client, url, method=method, retries=retries,
+        max_retries=MAX_RETRIES, user_agents=USER_AGENTS,
+        retry_backoff=RETRY_BACKOFF, log_fn=log,
+        on_cache_status=_cache_status, **kwargs,
+    )
+
+
+
+
+def atomic_write(path, text):
+    # 共用實現放喺 feed_clean.atomic_write_text（tmp＋fsync＋os.replace＋失敗清理）
+    atomic_write_text(path, text)
+
+
+
+
+LIST_URLS = ['https://www.rti.org.tw/newslist?uid=3&cid=1', 'https://www.rti.org.tw/newslist?uid=3&cid=2', 'https://www.rti.org.tw/newslist?uid=3&cid=3', 'https://www.rti.org.tw/newslist?uid=3&cid=4', 'https://www.rti.org.tw/newslist?uid=3&cid=5', 'https://www.rti.org.tw/newslist?uid=3&cid=6']
+LIST_LINK_PATTERN = 'rti\\.org\\.tw/news\\?uid=3&pid=\\d+'
+EXCLUDE_KEYWORDS = []
+
+
+async def fetch_items(client):
+    return await _fetch_list_impl(CTX, client, LIST_URLS, LIST_LINK_PATTERN, EXCLUDE_KEYWORDS)
+
+
+
+def _item(title, link, published=None, author="", content_html="", summary="", source_updated=None):
+    return _make_item_impl(CTX, title, link, published, author, content_html, summary, source_updated)
+
+
+def _strip_title_suffix(t):
+    return _strip_title_impl(CTX, t)
+
+
+def _is_junk_text(t):
+    return _is_junk_text_impl(t)
+
+
+def parse_feed(raw_bytes):
+    return _parse_feed_impl(CTX, raw_bytes)
+
+
+def _extract_published(soup, url):
+    return _extract_published_impl(CTX, soup, url)
+
+
+def _video_thumbnail_html(soup, page_url=""):
+    return _video_thumbnail_impl(CTX, soup, page_url)
+
+
+async def fetch_article_page(client, url):
+    return await _fetch_article_page_impl(CTX, client, url)
+
+
+async def process_item(client, item):
+    return await _process_item_impl(CTX, client, item)
+
+
+async def optimize_item_images(client, item, width=800, fixed_q=None, record_stats=True):
+    return await _optimize_impl(CTX, client, item, width=width, fixed_q=fixed_q, record_stats=record_stats)
+
+
+def build_feed(items, hd=False):
+    return _build_feed_impl(CTX, items, hd=hd)
+
+
+def build_markdown(items, hd=False):
+    return _build_markdown_impl(CTX, items, hd=hd)
+
+
+def print_image_stats(records, failures):
+    return _print_stats_impl(CTX, records, failures)
+
+
+def state_load_seen():
+    return _state_load_impl(CTX)
+
+
+def state_mark_processed(pairs):
+    return _state_mark_impl(CTX, pairs)
+
+
+def main():
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8")
+    signal.signal(signal.SIGTERM, _handle_sigterm)
+    try:
+        return _run_impl(CTX, fetch_items)
+    except KeyboardInterrupt:
+        log("🛑", "收到中斷訊號，結束")
+        sys.stdout.flush()
+        os._exit(130)
+
+
+if __name__ == "__main__":
+    sys.exit(main())

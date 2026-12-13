@@ -218,7 +218,7 @@ def atomic_write(path, text):
 
 
 
-LIST_URLS = ['https://www.sbs.com.au/language/chinese/zh-hant/topic/news', 'https://www.sbs.com.au/language/chinese/zh-hans/topic/news', 'https://www.sbs.com.au/language/chinese/zh-hant', 'https://www.sbs.com.au/language/chinese/zh-hans']
+LIST_URLS = ['https://www.sbs.com.au/language/chinese/zh-hant/topic/news', 'https://www.sbs.com.au/language/chinese/zh-hans/topic/news', 'https://www.sbs.com.au/language/chinese/zh-hant', 'https://www.sbs.com.au/language/chinese/zh-hans', 'https://www.sbs.com.au/language/chinese/zh-hant/topic/life-in-australia', 'https://www.sbs.com.au/language/chinese/zh-hans/topic/life-in-australia']
 LIST_LINK_PATTERN = 'sbs\\.com\\.au/language/chinese/(zh-hant|zh-hans)/article/'
 EXCLUDE_KEYWORDS = ['podcast-episode', '/listen', '/watch', 'collection']
 
