@@ -308,7 +308,7 @@
 
 *2026-12-13 10:06｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/82206f639c2127a8d99341bdbb70790f.jpg?w=800&ssl=1&quality=65" alt="喜迎白孟加拉虎双胞胎 甘马挽动物园两虎宝料成新景点"></div><p align="center"><em>喜迎白孟加拉虎双胞胎 甘马挽动物园两虎宝料成新景点</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/82206f639c2127a8d99341bdbb70790f.jpg?w=800&ssl=1&quality=70" alt="喜迎白孟加拉虎双胞胎 甘马挽动物园两虎宝料成新景点"></div><p align="center"><em>喜迎白孟加拉虎双胞胎 甘马挽动物园两虎宝料成新景点</em></p>
 
 （朱盖13日讯）登嘉楼甘马挽动物园再添新成员！一对白孟加拉虎（White Bengal Tiger）于10月22日诞下双胞胎雌虎宝宝，为园内珍稀动物阵容增添新成员。
 
@@ -572,7 +572,7 @@ Worldwide Holdings集团总执行长阿末扎基指出，雪州作为我国唯�
 
 益山慈悯市集今早来到 圣淘沙、史里肯邦安、丹绒士拔及淡江
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/1cecebc0d45667759daac8879de31168.jpg?w=800&ssl=1&quality=65" alt="益山慈悯市集今早来到 圣淘沙、史里肯邦安、丹绒士拔及淡江"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/1cecebc0d45667759daac8879de31168.jpg?w=800&ssl=1&quality=60" alt="益山慈悯市集今早来到 圣淘沙、史里肯邦安、丹绒士拔及淡江"></div>
 
 益山慈悯市集明4地促销 有米油鸡鱼等食材出售
 
@@ -750,7 +750,7 @@ Worldwide Holdings集团总执行长阿末扎基指出，而榄的第一及第�
 
 他希望，园区恢复运作后，当地居民也能参与相关商业、就业及管理活动，让旅游复苏带来的发展成果惠及社区。
 
-![](https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/52c171ad33d23df2e840e759ab31f763.jpg?w=800&ssl=1&quality=65)
+![](https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/52c171ad33d23df2e840e759ab31f763.jpg?w=800&ssl=1&quality=70)
 
 甘拜瀑布复苏计划也将着重提升各项基础设施，以改善游客体验，重新吸引人潮到访。其中一项重点工作是重新规划小贩区，为商贩提供更整齐、有序及舒适的营业空间。
 
@@ -1526,7 +1526,7 @@ DUKE冼都巴刹休息站暂关闭 厕所及祈祷室提升至明年3月
 
 *2026-12-13 00:30｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/1cecebc0d45667759daac8879de31168.jpg?w=800&ssl=1&quality=65" alt="益山慈悯市集今早来到 圣淘沙、史里肯邦安、丹绒士拔及淡江"></div><p align="center"><em>益山慈悯市集今早来到 圣淘沙、史里肯邦安、丹绒士拔及淡江</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/1cecebc0d45667759daac8879de31168.jpg?w=800&ssl=1&quality=60" alt="益山慈悯市集今早来到 圣淘沙、史里肯邦安、丹绒士拔及淡江"></div><p align="center"><em>益山慈悯市集今早来到 圣淘沙、史里肯邦安、丹绒士拔及淡江</em></p>
 
 （莎阿南13日讯）益山慈悯市集今日将到雪兰莪州4个地点，民众记得带环保袋来采购。
 
@@ -1718,7 +1718,7 @@ DUKE冼都巴刹休息站暂关闭 厕所及祈祷室提升至明年3月
 
 提交支持文件给服务中心，包括申请者身份证副本、医院预约信/出院信、收入表/收入证明信
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/f80003dd9b42907d060d469cba4a8953.png?w=800&ssl=1&quality=75" alt="雪州免费救护车服务扩至全州"></div><p align="center"><em>雪州免费救护车服务扩至全州</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/f80003dd9b42907d060d469cba4a8953.png?w=800&ssl=1&quality=70" alt="雪州免费救护车服务扩至全州"></div><p align="center"><em>雪州免费救护车服务扩至全州</em></p>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/338dc58c8bc9dc245d0ffaae384970b0.jpg?w=800&ssl=1&quality=75" alt="雪州免费救护车服务扩至全州 大臣：不能让人民因交通耽误治疗"></div><p align="center"><em>雪州免费救护车服务扩至全州 大臣：不能让人民因交通耽误治疗</em></p>
 

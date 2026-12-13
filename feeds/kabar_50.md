@@ -414,61 +414,73 @@
 
 
 ---
-### 吉总统萨德尔·扎帕罗夫签署提高英雄母亲养老金补贴的法律
+### 吉尔吉斯斯坦将于2027年在比什凯克举办欧亚经济论坛
 
-*2026-12-11 07:33*
+*2026-12-11 13:29*
 
-吉总统萨德尔·扎帕罗夫签署提高英雄母亲养老金补贴的法律
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__tUnHeAI.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
 
-据吉尔吉斯斯坦总统办公厅消息，吉尔吉斯共和国总统萨德尔·扎帕罗夫签署了吉尔吉斯共和国《关于修改吉尔吉斯共和国部分法规（〈国家养老社会保险法〉、〈军人养老金保障法〉）的法律》。
+（比什凯克，12月11日，卡巴尔通讯社） 据吉尔吉斯斯坦内阁消息，吉尔吉斯斯坦内阁总理阿德尔别克·卡瑟马利耶夫在莫斯科举行的欧亚政府间理事会例行会议上表示，吉尔吉斯斯坦计划在2027年担任欧亚经济联盟机构主席国期间，在比什凯克举办欧亚经济论坛。
 
-（比什凯克，12月10日，卡巴尔通讯社）
+据他介绍，吉尔吉斯斯坦担任欧亚经济联盟机构主席国将于2027年1月1日开始。
 
-该法由吉尔吉斯共和国最高议会于2026年11月18日通过。
+卡瑟马利耶夫指出：“在此期间，我国将特别关注确保此前成果的延续性和推进联合倡议。”
 
-该法旨在加强对多子女母亲的国家支持，保障为国家人口发展作出贡献的女性享有体面生活水平。
+卡瑟马利耶夫强调，在比什凯克举办论坛将有助于展示欧亚经济联盟作为一个开放、充满活力、对国际投资有吸引力的经济空间。
 
-该法对吉尔吉斯共和国《国家养老社会保险法》和《军人养老金保障法》作出修改，规定获得“英雄母亲”或“英雄母亲”勋章母亲的养老金补贴从计算指标的1000%提高至5000%，相当于每月5000索姆。
+据他介绍，吉尔吉斯斯坦将尽一切努力高水平组织活动，为与会者富有成效的工作创造必要条件。
 
-萨德尔·扎帕罗夫呼吁吉尔吉斯斯坦民众积极参加体育运动
+内阁总理还提出了联盟框架内一系列优先合作方向，具体涉及加快形成石油和石油产品共同市场、统一适用电子商务规则以及协调与劳动移民相关的问题。
 
-吉尔吉斯斯坦总统萨德尔·扎帕罗夫与保加利亚总理通电话
+卡瑟马利耶夫最后说：“在我们担任主席国期间，我们将努力使欧亚经济联盟的工作开放、建设性并注重具体成果。最重要的是，这些成果要符合生产者和普通公民的利益。”
 
-萨德尔·扎帕罗夫携夫人到“阿拉套度假区”滑雪
-
-> 原文出處：[吉总统萨德尔·扎帕罗夫签署提高英雄母亲养老金补贴的法律](https://cn.kabar.kg/news/981235798034646/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
+> 原文出處：[吉尔吉斯斯坦将于2027年在比什凯克举办欧亚经济论坛](https://cn.kabar.kg/news/202790873590817409876436/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
-### 吉尔吉斯斯坦总统萨德尔·扎帕罗夫与保加利亚总理通电话
+### 吉尔吉斯斯坦确定2027年欧亚经济联盟轮值主席国优先方向
 
-*2026-12-11 07:29*
+*2026-12-11 13:26*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__9XuI6Tc.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__aLMoVbP.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75)
 
-吉尔吉斯斯坦总统萨德尔·扎帕罗夫与保加利亚总理通电话
+（比什凯克，12月11日，卡巴尔通讯社） 据吉尔吉斯斯坦内阁消息，吉尔吉斯斯坦内阁总理兼总统办公厅主任阿德尔别克·卡瑟马利耶夫参加了在莫斯科举行的欧亚政府间理事会本年度总结会议。
 
-据吉尔吉斯斯坦总统办公厅消息，吉尔吉斯斯坦总统萨德尔·扎帕罗夫12月10日与保加利亚总理鲁门·拉德夫通电话。
+他在发言中感谢哈萨克斯坦对欧亚经济联盟机构的高效主席国工作，并指出自2027年1月1日起主席国将移交吉尔吉斯共和国。主席国工作的核心活动将是将在比什凯克举行的欧亚经济论坛。
 
-（比什凯克，12月10日，卡巴尔通讯社）
+卡瑟马利耶夫强调：“自2027年1月1日起，联盟机构主席国将移交吉尔吉斯共和国。我们非常负责任地接过这一接力棒。”
 
-通话中，双方讨论了政治和经贸领域双边合作的热点问题，以及进一步加强协作的前景。
+内阁总理指出，今年前10个月，吉尔吉斯斯坦经济呈现稳定增长。具体而言，国内生产总值增长10.5%，工业产值增长5.2%，农业增长4.7%，建筑业增长超过61.5%。
 
-总统萨德尔·扎帕罗夫指出，吉方特别重视深化与欧洲国家包括保加利亚的政治对话。
+他还通报了大型基础设施和投资项目的实施情况，同时强调必须通过发展工业潜力和扩大销售市场来巩固已取得的经济增长速度。
 
-保加利亚总理邀请萨德尔·扎帕罗夫参加将于2027年4月8日在保加利亚首都索非亚举行的交通和能源互联互通区域峰会。
+谈到交通互联互通问题时，卡瑟马利耶夫指出，各国正投入大量资金发展公路和口岸。但内部路线上的货物滞留和重复检查程序阻碍了预期经济效果的实现。
 
-国家元首欣然接受邀请，并邀请鲁门·拉德夫于2027年对吉尔吉斯斯坦进行回访。吉方邀请获得对方接受。
+他说：“我们可以建设现代化道路、改造口岸并引进新技术。但如果货物继续在内部路线上滞留，承运人被迫重复接受检查程序，我们就无法获得预期的经济成果。”
 
-双方特别关注了吉尔吉斯斯坦与欧盟互动的现实和问题。
+内阁总理指出，合作项目已成为联盟发展的有效务实工具，强调其有效性必须通过具体成果来评估：各国参与生产链的企业数量和在其境内实施的项目数量。
 
-萨德尔·扎帕罗夫呼吁吉尔吉斯斯坦民众积极参加体育运动
+在这方面，他通报，吉尔吉斯斯坦创建的“塔姆奇”特别金融投资区已向欧亚经济联盟成员国投资者开放合作。
 
-吉总统萨德尔·扎帕罗夫签署提高英雄母亲养老金补贴的法律
+内阁总理还提出了未来任务。具体而言，自2027年1月1日起，共同电力市场将以有限形式开始运作，全面启动计划于2029年。此外，明年将生效规范电子商务的法规基础。因此，确保其在联盟所有国家统一适用尤为重要。
 
-萨德尔·扎帕罗夫携夫人到“阿拉套度假区”滑雪
+卡瑟马利耶夫还特别谈到劳动力自由流动问题，称其为联盟的关键成就之一。他指出，2025年在其他国家工作的公民数量减少了6.3%。据他介绍，必须分析这一趋势的原因，并就入境规则问题制定协调一致的解决方案。
 
-> 原文出處：[吉尔吉斯斯坦总统萨德尔·扎帕罗夫与保加利亚总理通电话](https://cn.kabar.kg/news/32948968746/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
+发言最后，卡瑟马利耶夫强调，吉尔吉斯共和国打算确保在欧亚经济联盟机构中实现开放而富有成效的主席国工作。
+
+欧亚政府间理事会会议成果是签署了一系列文件：
+
+《关于暂停、终止（认定无效）和恢复欧亚经济联盟技术法规产品符合性评估文件（包括研究和（或）测试测量协议）效力程序，以及对签发此类文件的认可符合性评估机构采取行动的决定》；
+
+《关于旨在制止不诚信经营主体活动以防止在欧亚经济联盟对设有强制性要求、规则和强制符合性评估程序的产品投放（进口）和（或）流通时出现竞争扭曲风险的综合措施》的指令；
+
+《关于批准农工综合体领域联合合作项目遴选及欧亚经济联盟成员国实施财政支持条例的决定》；
+
+《关于批准欧亚经济联盟数字倡议审议和数字项目实施程序并认定欧亚政府间理事会某些文件失效的决定》；
+
+《关于欧亚政府间理事会下次会议时间和地点的指令》。
+
+> 原文出處：[吉尔吉斯斯坦确定2027年欧亚经济联盟轮值主席国优先方向](https://cn.kabar.kg/news/202790835718736564/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -526,11 +538,41 @@
 
 
 ---
+### 吉尔吉斯斯坦最高议会议员在广州会见同胞和律师
+
+*2026-11-27 12:04*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__INgeutN.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+
+（比什凯克，11月27日，卡巴尔通讯社） 据吉尔吉斯斯坦议会新闻处消息，最高议会国际事务、国防、安全和移民委员会议员在赴华工作访问期间，会见了广东金桥百信律师事务所代表以及居住在吉尔吉斯斯坦驻广州总领事馆领区的同胞。
+
+11月26日，吉尔吉斯斯坦代表团与所长莫哲率领的律师事务所代表会晤，了解了该所主要业务方向、组织结构和法律服务经验。
+
+委员会主席埃尔维拉·苏拉巴尔迪耶娃指出，加强吉中战略伙伴关系、发展经贸联系、吸引投资和为企业创造有利条件十分重要。
+
+她还强调，必须完善投资立法、确保国家程序透明度、加强对本国和外国投资者的法律保障。
+
+双方特别关注保护在华吉尔吉斯斯坦公民的权利，讨论了中国法律组织与吉尔吉斯斯坦外交代表机构合作，为同胞提供专业法律帮助和咨询的可能性。
+
+在第二场会见中，议员们与居住在吉尔吉斯斯坦驻广州总领事馆领区的吉尔吉斯斯坦公民交流。与会者讨论了海外公民权利保护、劳动移民、领事服务和遵守中国移民法等问题。
+
+同胞们还提出了教育、就业、劳动移民家庭成员在华居留、医疗服务可及性和国家创业支持等问题。
+
+埃尔维拉·苏拉巴尔迪耶娃指出，必须完善海外公民权利保护立法、提高国家机关互动效率、扩大电子政务和领事服务获取渠道。
+
+就提出的问题，委员会委员和吉尔吉斯斯坦驻广州总领事埃尔尼斯特·扎曼库洛夫向同胞提供了必要信息。
+
+会见结束后，双方表示有意进一步发展投资项目法律支持、专业经验交流和两国公民及企业家权利保护领域的合作。
+
+> 原文出處：[吉尔吉斯斯坦最高议会议员在广州会见同胞和律师](https://cn.kabar.kg/news/2391857789360970/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 吉尔吉斯斯坦柔道选手达尼亚尔·梅利索夫夺得东京大满贯赛金牌
 
 *2026-12-09 14:46*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__vugwZHi.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__vugwZHi.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75)
 
 （比什凯克，12月9日，卡巴尔通讯社） 据吉尔吉斯斯坦最高议会消息，议员塔莱别克·马萨比罗夫祝贺吉尔吉斯斯坦柔道选手达尼亚尔·梅利索夫在东京（日本）大满贯赛上夺冠，并指出其在国际赛场上的出色表现。
 
@@ -578,7 +620,7 @@
 
 *2026-12-07 17:51*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__ly0dPKS.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__ly0dPKS.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75)
 
 吉尔吉斯斯坦桑搏选手在喀山赛事中斩获两枚金牌
 
@@ -808,7 +850,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 *2026-12-07 17:56*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__ULYffUW.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__ULYffUW.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75)
 
 35年来，吉尔吉斯斯坦在完善选举进程方面走过了一段复杂的道路。在某些历史阶段，投票组织存在缺陷、计票透明度受到质疑以及选举结果缺乏公信力等问题，曾引发社会不满。自独立以来，吉尔吉斯斯坦历次重大社会政治危机，都或多或少与公众对选举结果的认知有关。
 
@@ -900,7 +942,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 预告：卡巴尔通讯社新闻发布会 2025年11月21日 14:00 – "中吉'护心2025'项目（ «Защита сердца 2025» ）" 参会人员： 中方外科医生： Shao Rong, Liu Wei, Wang Lu, Miao Peng, Zou Yifang, Shu Ruo 艾布拉克·朱马克， "护心"慈善基金会主任。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2F424_wO.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/424_wO.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75)
 
 发布会预告：11月21日 14:00 – "中吉'护心2025'项目"
 
@@ -924,7 +966,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 *2026-12-04 15:34*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__TTTuoVX.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__TTTuoVX.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75)
 
 （比什凯克，12月4日，卡巴尔通讯社） 吉尔吉斯斯坦中央选举委员会主席滕奇克·沙伊纳扎罗夫回答了有关总统选举组织、竞选宣传规则和候选人登记的问题。以下为发布在委员会网站上的专访全文。
 
@@ -970,7 +1012,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 *2026-11-18 13:19*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__rLWWz7D.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__rLWWz7D.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75)
 
 （比什凯克，11月17日，卡巴尔通讯社） 许多吉尔吉斯斯坦年轻人正在国外学习、积累新经验。努尔苏丹和别克苏丹这对双胞胎兄弟就是其中之一。目前他们在位于中国克拉玛依市的中国石油大学学习。在接受卡巴尔通讯社采访时，这对双胞胎讲述了海外求学的特点、学生生活以及未来规划。
 
@@ -1024,7 +1066,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 *2026-12-02 14:35｜更新：2026-12-07 18:02*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__VkTthG1.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__VkTthG1.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75)
 
 “阿拉套度假区”在日尔加兰举行盛大开业活动——图片报道
 
@@ -1046,7 +1088,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 *2026-11-30 19:59*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2F27815.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/27815.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75)
 
 （比什凯克，11月30日，卡巴尔通讯社）中国知名博主陶陶爱马（Taotaoaima）近日抵达吉尔吉斯斯坦，准备参加伊塞克湖旅游综合体“阿拉套度假区”的开业活动。她在社交媒体上的账号拥有约300万粉丝。吉尔吉斯斯坦总统办公厅信息政策局局长戴尔别克·奥伦别科夫在社交媒体上发布了这一消息。 他表示，届时还将有多位知名外国嘉宾和博主前来参加开业活动，他们发布的内容在国际上具有较高关注度。 奥伦别科夫指出，陶陶爱马以拍摄骑马表演视频而闻名。此前，这位博主曾通过Instagram与他取得联系，并表示自己一直梦想着到吉尔吉斯斯坦旅行，在这里拍摄有趣的视频。 陶陶爱马本人表示，这是她第一次来到吉尔吉斯斯坦，她早就希望能够到访这个国家。她说，自己通过互联网了解了许多有关吉尔吉斯斯坦的信息，这里的自然风光和山脉一直令她十分向往。 她表示：“我在中国有很多吉尔吉斯斯坦朋友，我们相处得很好。这次我想拍摄吉尔吉斯斯坦的马匹、金雕和美丽的自然风光，然后将视频分享到社交媒体上，让更多人了解这个国家，并来到这里旅游。” 奥伦别科夫表示，预计将有数十名外国博主参加“阿拉套度假区”开业活动，并向各自的国际受众介绍这一旅游综合体。
 
@@ -1060,7 +1102,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 过去五年，纳伦州在住房建设、交通、能源和文化领域实施了一系列项目。 吉尔吉斯斯坦总统办公厅信息政策局局长达伊尔别克·奥伦别科夫在社交媒体发布的视频中介绍了近期大规模基础设施和社会改造情况。 据视频介绍，纳伦市中心新落成一座现代化文化中心，成为当地居民期盼已久的聚集场所。 此外，该地区住房建设蓬勃发展：纳伦市建成216套住房的住宅楼，科奇科尔建成217套住房的住宅楼，使数百个家庭改善了居住条件...
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__SpRcJ0h.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__SpRcJ0h.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75)
 
 过去五年，纳伦州在住房建设、交通、能源和文化领域实施了一系列项目。
 
@@ -1106,7 +1148,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 *2026-09-08 12:52*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__B8wSbAz.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__B8wSbAz.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75)
 
 据吉尔吉斯斯坦国家投资署发布的消息，俄罗斯投资者讨论了参与“阿斯曼”生态城项目实施的可能性。
 
@@ -1130,7 +1172,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 *2026-09-08 12:25*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__OgYfuQQ.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__OgYfuQQ.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75)
 
 （比什凯克，9月8日，卡巴尔通讯社） 第六届世界游牧民族运动会在吉尔吉斯斯坦举办，预计经济效益将超过1亿美元。如果说往届运动会更多被视为形象工程，那么本届盛会则标志着吉尔吉斯斯坦经济的成熟，并为新的创收渠道开辟了道路。经济学家指出，本届运动会符合吉尔吉斯斯坦的战略目标，是旨在将国家打造为中亚主要旅游中心的长远举措。可以说，吉尔吉斯斯坦展示了将文化转化为旅游服务和出口商品的能力。
 
@@ -1170,7 +1212,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 *2026-12-07 22:00*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__1ZBkPi4.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__1ZBkPi4.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75)
 
 在伊塞克湖州，大型山地集群“阿拉套度假区”一期已经开始运行。在日尔加兰山谷，目前已开放47公里的滑雪道和6条缆车。未来计划建设度假基础设施，使其能够每年接待多达200万游客，并为数千人提供就业岗位。
 
@@ -1258,7 +1300,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 *2026-12-08 08:41*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__574RW1l.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__574RW1l.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75)
 
 阿扎玛特·卡德拉利耶夫被免去总统办公厅副主任职务
 
@@ -1280,7 +1322,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 *2026-11-23 11:05*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__gripNlc.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__gripNlc.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75)
 
 扎米尔别克·纳德尔别科夫被任命为紧急情况部副部长
 
@@ -1302,7 +1344,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 *2026-11-20 13:30*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__A0Rsgsb.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__A0Rsgsb.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75)
 
 钦吉兹·埃森古尔·乌鲁被任命为文化部第一副部长
 
@@ -1334,7 +1376,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 距离新年仅剩数周。莫斯科红场洋溢着节日临近的氛围。 卡巴尔通讯社记者米尔兰·扎内别科夫拍摄了俄罗斯首都最著名地点之一的氛围。 广场吸引着市民和游客，成为散步和拍照留念的场所。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__hlIMSOl.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__hlIMSOl.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75)
 
 新年前夕的莫斯科红场——卡巴尔通讯社图片
 
@@ -1356,7 +1398,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 *2026-12-09 14:01*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__2ja48ba.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__2ja48ba.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75)
 
 （比什凯克，12月9日，卡巴尔通讯社） 据俄罗斯报援引《巴厘时报》报道，中国ARIDGE公司在巴厘岛首次公开展示飞行汽车。在2026年新亚洲论坛上，Land Aircraft Carrier（陆地航空母舰）进行了展示和首次飞行。
 
@@ -1400,7 +1442,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 *2026-12-08 10:24*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__0oUUWIT.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__0oUUWIT.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75)
 
 吉尔吉斯斯坦与法国将于2027年庆祝建交35周年
 
@@ -1428,7 +1470,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 *2026-12-08 08:14*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__J9kdcWU.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__J9kdcWU.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75)
 
 吉尔吉斯斯坦批准与法国关于文化中心的协定
 
@@ -1445,27 +1487,3 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 吉尔吉斯斯坦外长将赴瑞士出席欧安组织会议
 
 > 原文出處：[吉尔吉斯斯坦批准与法国关于文化中心的协定](https://cn.kabar.kg/news/29083750849634/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 吉尔吉斯斯坦外长将赴瑞士出席欧安组织会议
-
-*2026-12-02 15:25*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__Df3xz9B.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
-
-吉尔吉斯斯坦外长将赴瑞士出席欧安组织会议
-
-据吉尔吉斯斯坦外交部消息，外交部长热恩别克·库卢巴耶夫将于12月3日至4日出席在瑞士卢加诺举行的第33届欧洲安全与合作组织（欧安组织）外交部长理事会会议。
-
-据该部消息，欧安组织成员国代表团团长将讨论地区和国际安全现实问题，以及该组织活动的现状和前景。
-
-访问期间，库卢巴耶夫还将与欧安组织领导层举行双边会晤，并参加欧安组织外长理事会会议配套活动。
-
-吉尔吉斯斯坦与葡萄牙外长讨论联合国安理会合作
-
-吉尔吉斯斯坦与法国将于2027年庆祝建交35周年
-
-吉尔吉斯斯坦批准与法国关于文化中心的协定
-
-> 原文出處：[吉尔吉斯斯坦外长将赴瑞士出席欧安组织会议](https://cn.kabar.kg/news/902183750986/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準

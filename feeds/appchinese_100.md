@@ -34,6 +34,8 @@
 
 *2026-12-11*
 
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-11-143953.png?w=800&ssl=1&quality=75)
+
 巴通社迪拜12月11日电 巴基斯坦技术和电信部长莎扎·法蒂玛·哈瓦贾(Shaza Fatima Khawaja)会见了由华为全球网络安全与隐私保护总裁王杰夫(Jeff Wang)率领的华为高级代表团，双方就人工智能(AI)、网络安全、数字基础设施、互联互通、创新和技能发展等领域的合作进行了探讨。
 
 会谈期间，双方签署了三份谅解备忘录(MoU)，旨在加强与巴基斯坦技术生态系统的合作。
@@ -55,6 +57,12 @@
 会议重点讨论了巴基斯坦国家人工智能赋能计划、自主人工智能基础设施以及发展国内人工智能计算能力的机遇。
 
 双方探讨了与华为合作建立国家人工智能中心的可能性，旨在为初创企业、开发者、专业人士和学生提供价格合理的计算资源。双方还探讨了人工智能代币和本地人工智能基础设施投资的相关机遇。
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-41.jpg?w=800&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-10.51.13-AM-2048x1366-1.jpeg?w=800&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Beijing-Shanghai-high.jpeg?w=800&ssl=1&quality=75)
 
 > 原文出處：[技术部长与华为代表团探讨人工智能网络安全和数字基础设施领域的合作](https://chinese.app.com.pk/2026/12/11/35714/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有｜自動轉載整理，如有出入以原文為準
 
@@ -218,6 +226,8 @@ HBM芯片产量的增长尤为重要，因为其复杂的制造工艺需要用�
 
 他表示，人工智能、数据中心、高性能计算和先进电子产品的快速发展，促使制造商投资于日益复杂的生产技术。
 
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113717.png?w=800&ssl=1&quality=75)
+
 > 原文出處：[中国芯片设备行业蓄势待发，即将迎来强劲增长](https://chinese.app.com.pk/2026/12/10/35695/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -330,6 +340,14 @@ Al-Yami真诚地感谢并赞赏由其秘书长Sheikh Dr. Muhammad bin Abdul Kari
 
 联盟总干事Mohammed bin Abdulrab Al-Yami代表联盟签名，主管企业传播的助理秘书长Abdulwahab Al-Shehri代表伊斯兰世界联盟签名。
 
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-41.jpg?w=800&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-11-143953.png?w=800&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-10.51.13-AM-2048x1366-1.jpeg?w=800&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Beijing-Shanghai-high.jpeg?w=800&ssl=1&quality=75)
+
 > 原文出處：[国际新闻机构齐聚伊斯兰世界联盟，表达对巴勒斯坦人的声援，打击仇恨和暴力言论](https://chinese.app.com.pk/2023/11/27/18800/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -409,6 +427,8 @@ Al-Yami真诚地感谢并赞赏由其秘书长Sheikh Dr. Muhammad bin Abdul Kari
 国际会议探讨中巴经济走廊2.0框架下青年机遇与数字化转型
 
 技术部长与华为代表团探讨人工智能网络安全和数字基础设施领域的合作
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-10.51.13-AM-2048x1366-1.jpeg?w=800&ssl=1&quality=75)
 
 北京—上海高铁将再次提速，所有列车将采用时速350公里的“复兴号”动车组
 

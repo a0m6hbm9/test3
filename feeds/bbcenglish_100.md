@@ -28,23 +28,23 @@ The government is due to set out its preferred funding model in a white paper th
 
 
 ---
-### Christmas travel and last day for post: Your essential guide to the festive period
+### Lacey Turner quit Strictly with suspected broken rib
 
-*2026-12-13 00:10*
+*2026-12-13 16:28*
 
-From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.
+The EastEnders star and her professional dance partner Vito Coppola were due to appear in Saturday's semi-final show.
 
-> 原文出處：[Christmas travel and last day for post: Your essential guide to the festive period](https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Lacey Turner quit Strictly with suspected broken rib](https://www.bbc.co.uk/news/articles/cwe85exggxx3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
-### Michael Palin 'not sure truce is possible' over John Cleese and Eric Idle feud
+### TV actor Lee Majors dies aged 87
 
-*2026-12-13 00:28*
+*2026-12-13 16:43*
 
-The comedians starred in the successful Monty Python troupe, but in recent years reports have emerged of a falling out.
+Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.
 
-> 原文出處：[Michael Palin 'not sure truce is possible' over John Cleese and Eric Idle feud](https://www.bbc.co.uk/news/articles/cj752gxznryxo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[TV actor Lee Majors dies aged 87](https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -98,6 +98,16 @@ For Chinese graduates, the belief that degrees will lead to a better life is cru
 
 
 ---
+### Archbishop of Westminster Richard Moth to become Cardinal
+
+*2026-12-13 16:14*
+
+Richard Moth will be one of seven new cardinals spanning Europe, Africa and the US appointed by Pope Leo.
+
+> 原文出處：[Archbishop of Westminster Richard Moth to become Cardinal](https://www.bbc.co.uk/news/articles/cmx20zd9qxzlo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Folic acid's addition to white flour may now save lives, says dad of boy with spina bifida
 
 *2026-12-13 06:27*
@@ -105,6 +115,16 @@ For Chinese graduates, the belief that degrees will lead to a better life is cru
 Food producers must now add folic acid to non-wholemeal flour after experts recommended the move.
 
 > 原文出處：[Folic acid's addition to white flour may now save lives, says dad of boy with spina bifida](https://www.bbc.co.uk/news/articles/cqkg5xx2w82zo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Michael Palin 'not sure truce is possible' over John Cleese and Eric Idle feud
+
+*2026-12-13 00:28*
+
+The comedians starred in the successful Monty Python troupe, but in recent years reports have emerged of a falling out.
+
+> 原文出處：[Michael Palin 'not sure truce is possible' over John Cleese and Eric Idle feud](https://www.bbc.co.uk/news/articles/cj752gxznryxo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -135,26 +155,6 @@ No 10 says next week's blueprint will detail new powers for councils to tax empt
 Merseyside's Theatre Royal says Mark Labbett, nicknamed The Beast, was "seriously unwell".
 
 > 原文出處：[The Chase star in hospital after falling ill before panto](https://www.bbc.co.uk/news/articles/c84gnwg5nzgxo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 'It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25
-
-*2026-12-13 00:33*
-
-The BBC speaks to Karan Johar as his epic Bollywood family drama celebrates its 25th anniversary.
-
-> 原文出處：['It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25](https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Lacey Turner forced to withdraw from Strictly after injury
-
-*2026-12-12 21:06*
-
-The EastEnders star and her professional dance partner Vito Coppola were due to appear in Saturday's semi-final show.
-
-> 原文出處：[Lacey Turner forced to withdraw from Strictly after injury](https://www.bbc.co.uk/news/articles/cm62p9gw82kyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -248,10 +248,20 @@ Happy homemaker or modern-day submission? Poppy Jay steps inside the world of tr
 
 
 ---
-### Hansen stars as Connacht battle past Exeter
+### Odegaard 9/10 but who got 4? Player ratings for Arsenal v Bournemouth
 
-*2026-12-13 15:08*
+*2026-12-13 15:56*
 
-Connacht hold on to secure back-to-back Champions Cup wins and leave Exeter without a victory in Pool Two.
+How Arsenal and Bournemouth's players rated in their Premier League match.
 
-> 原文出處：[Hansen stars as Connacht battle past Exeter](https://www.bbc.co.uk/sport/rugby-union/articles/crwy4z92gdj5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Odegaard 9/10 but who got 4? Player ratings for Arsenal v Bournemouth](https://www.bbc.co.uk/sport/football/articles/cqd018zk9781o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### All you need to know about Sports Personality of the Year 2026
+
+*2026-12-11 13:14*
+
+Our Ask Me Anything team tell you all you need to know about this weekend's Sports Personality of the Year ceremony.
+
+> 原文出處：[All you need to know about Sports Personality of the Year 2026](https://www.bbc.co.uk/sport/articles/cwq6ejvl7dpdo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準

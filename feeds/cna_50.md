@@ -32,7 +32,7 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+![](https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -84,7 +84,7 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+![](https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -382,7 +382,7 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+![](https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -560,7 +560,7 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+![](https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -722,7 +722,7 @@ GNSS定位基準站屬「電信管制射頻器材」，如果未取得NCC審驗�
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+![](https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -818,7 +818,7 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+![](https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -894,7 +894,7 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+![](https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1110,7 +1110,7 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+![](https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1192,7 +1192,7 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+![](https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1278,7 +1278,7 @@ OpenAI在2025年5月宣布收購艾夫參與創立的硬體公司io Products，�
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+![](https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1354,7 +1354,7 @@ OpenAI在2025年5月宣布收購艾夫參與創立的硬體公司io Products，�
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+![](https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1394,7 +1394,7 @@ OpenAI在2025年5月宣布收購艾夫參與創立的硬體公司io Products，�
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+![](https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1442,7 +1442,7 @@ OpenAI在2025年5月宣布收購艾夫參與創立的硬體公司io Products，�
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+![](https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1692,7 +1692,7 @@ BT載板是以BT樹脂（雙馬來醯亞胺三嗪樹脂，Bismaleimide Triazine 
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+![](https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1786,7 +1786,7 @@ Vilnius Tech電子學院3年級學生耶非莫丘斯（Robertas Jefimovicius）�
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+![](https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1862,7 +1862,7 @@ Vilnius Tech電子學院3年級學生耶非莫丘斯（Robertas Jefimovicius）�
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+![](https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1906,7 +1906,7 @@ Vilnius Tech電子學院3年級學生耶非莫丘斯（Robertas Jefimovicius）�
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+![](https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1962,7 +1962,7 @@ Vilnius Tech電子學院3年級學生耶非莫丘斯（Robertas Jefimovicius）�
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+![](https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -2128,7 +2128,7 @@ Anthropic本月稍早已獲證實納入指數，可能為股價帶來新一波�
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+![](https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 

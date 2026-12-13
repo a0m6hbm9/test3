@@ -924,7 +924,7 @@ G20峰會將在14日於美國邁阿密登場，川普預計在峰會期間與越
 
 日本東京都一位高齡100歲的老人、臥病在床20年，日常大部份時間都是由79歲的兒子獨力照顧，至少包括每天3餐餵食、更換尿布4次。去（2025）年11月，這個兒子打電話報警，自白「殺害母親」，因為「照顧累了」。檢察官調查後，認為本案的確是照護疲勞引發的悲劇，具有「可同情之處」，但考量被害人的痛苦，仍求處5年徒刑。律師則強調，被告本人年紀大又患病，因為聽到妹妹也要住進安養中心，頓時感到孤立無援，當時幾乎無路可走，因此請求法院給予緩刑。
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304704%2Fconversions%2FXuIFHllfyHQWtCntJ8QedKW8e4XdO2FwHq68RDdP-cover_lg.webp&q=75)
+![](https://i3.wp.com/news-data.pts.org.tw/media/304704/conversions/XuIFHllfyHQWtCntJ8QedKW8e4XdO2FwHq68RDdP-cover_lg.webp?w=1200&ssl=1&quality=75)
 
 這起悲劇發生在去年11月25日，當時79歲的渡部真人在東京町田市住處，用手和濕巾及塑膠袋掩住母親口鼻，導致高齡100歲的母親窒息死亡，隨後他打電話向警方自首，提到「照護負擔讓他筋疲力盡」；消息傳開後震驚日本社會。
 

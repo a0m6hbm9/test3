@@ -76,7 +76,7 @@
 
 *2026-12-13 09:32｜Bong Yi Sien*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-13T090713.964.png&q=75)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-13T090713.964.png?w=800&ssl=1&quality=75)
 
 （古晋13日讯）砂森林企业机构从12月7日起，在砂拉越河沿岸展开监测及捕捉行动，至今已成功捕获3跳鳄鱼，并将它们从河域移除。
 
@@ -136,83 +136,11 @@
 
 
 ---
-### 选战落幕回归服务 沈桂贤：续落实人民委托
-
-*2026-12-12 15:57｜更新：2026-12-13 04:20｜Jeeridyne*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-12-at-23.53.54.jpeg&q=75)
-
-（古晋12日讯）砂人联党主席拿督阿玛沈桂贤表示，随着为期14天竞选活动落下帷幕，人民已作出选择，无论胜选或落败，各方都应重新投入工作，履行各自责任。
-
-他强调，人民赋予的委托，必须通过实际行动和工作成果来兑现，而非仅停留在口头承诺。
-
-沈桂贤也感谢石角区选民给予大力支持，坦言此次以较大优势胜选，超出他预期，也激励他更努力为人民服务。
-
-同时，他祝贺所有胜选候选人，并希望包括行动党在内的当选议员，都能以砂利益为优先考量。
-
-谈及《1963年大马建国契约》，沈桂贤指出，砂仍有多项权益尚未落实，而人民此次给予强大委托，也向联邦政府传达明确信息，即砂在联邦宪法下享有的权益必须受到尊重。
-
-”砂将继续与联邦政府维持良好合作关系，并以医疗领域合作为例，说明双方能在互信与相互尊重基础上共同推动发展。”
-
-他表示，砂发展与繁荣，也将带动马来西亚整体进步。
-
-沈桂贤重申，选举已结束，各方应尊重人民选择，将重心重新放在履行承诺、服务人民及推动砂发展。
-
-> 原文出處：[选战落幕回归服务 沈桂贤：续落实人民委托](https://www.tvsarawak.my/2026/12/12/%e9%80%89%e6%88%98%e8%90%bd%e5%b9%95%e5%9b%9e%e5%bd%92%e6%9c%8d%e5%8a%a1-%e6%b2%88%e6%a1%82%e8%b4%a4%ef%bc%9a%e7%bb%ad%e8%90%bd%e5%ae%9e%e4%ba%ba%e6%b0%91%e5%a7%94%e6%89%98/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 罗克强获1万3316票 强势守住峇都吉当
-
-*2026-12-12 15:46｜Wee Sing Chia*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-12-at-23.38.50.jpeg&q=75)
-
-（古晋12日讯）砂政党联盟（GPS）峇都吉当区议席候选人拿督罗克强成功守土，以7159张多数票击败行动党候选人苏天仁，第三度蝉联该议席。
-
-选举官今晚9时16分宣布选举成绩时指出，罗克强获得1万3316张选票，远超苏天仁的6157张选票，以逾7千张多数票胜出。
-
-本次选举投票率为49.6%，共有171张废票。
-
-这是罗克强第三度成功捍卫峇都吉当议席。他在成绩公布后接受媒体访问时表示，对于能够再次获得选民支持，感到荣幸与高兴，并感谢选民给予的信任。
-
-他说，未来将继续做好本分，善用砂盟的平台为人民服务，进一步推动峇都吉当的发展。
-
-“我会善用砂盟的平台为人民服务，把峇都吉当建设得更好。我们也会继续积极推动相关发展议程，并尽最大努力落实。”
-
-> 原文出處：[罗克强获1万3316票 强势守住峇都吉当](https://www.tvsarawak.my/2026/12/12/%e7%bd%97%e5%85%8b%e5%bc%ba%e8%8e%b71%e4%b8%873316%e7%a5%a8-%e5%bc%ba%e5%8a%bf%e5%ae%88%e4%bd%8f%e5%b3%87%e9%83%bd%e5%90%89%e5%bd%93/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### PM Anwar hubungi Abang Johari, zahir tahniah atas kemenangan GPS
-
-*2026-12-12 15:26｜更新：2026-12-12 17:02｜Luqman Muhammad*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-45-1.jpg&q=75)
-
-KUCHING, 12 Dis: Perdana Menteri, Datuk Seri Anwar Ibrahim menghubungi Pengerusi Gabungan Parti Sarawak (GPS), Datuk Patinggi Tan Sri Abang Johari Tun Openg bagi menzahirkan ucapan tahniah atas kemenangan gabungan itu pada Pilihan Raya DUN Sarawak Ke-13.
-
-Abang Johari mengesahkan menerima panggilan daripada Anwar ketika sidang media selepas Majlis Memantau Keputusan PRU DUN Sarawak Ke-13 di Borneo Convention Centre Kuching (BCCK), malam ini.
-
-Menurut beliau, hubungan baik antara Kerajaan Persekutuan dan kerajaan Sarawak perlu terus diperkukuh bagi memastikan kerjasama antara kedua-dua pihak dapat diteruskan.
-
-“Saya mendapat panggilan daripada Perdana Menteri dan Perdana Menteri mengucapkan selamat kepada kami dalam kemenangan kami.
-
-“Dan kami ingin mempunyai hubungan yang baik, hubungan antara kerajaan Perdana Menteri dan kerajaan Sarawak untuk teruskan hubungan antara Perdana Menteri dan kami,” kata beliau.
-
-GPS memperoleh 77 daripada 82 kerusi Dewan Undangan Negeri (DUN) yang dipertandingkan pada PRU DUN Sarawak Ke-13.
-
-Kemenangan itu membolehkan gabungan berkenaan meneruskan pentadbiran negeri dengan mandat baharu daripada rakyat.
-
-> 原文出處：[PM Anwar hubungi Abang Johari, zahir tahniah atas kemenangan GPS](https://www.tvsarawak.my/2026/12/12/pm-anwar-hubungi-abang-johari-zahir-tahniah-atas-kemenangan-gps/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### Peti undi terakhir selamat tiba, DUN Belaga dimenangi Liwan Lagang
 
 *2026-12-13 04:51｜Connie Grace*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-13T123304.226.png&q=75)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-13T123304.226.png?w=800&ssl=1&quality=75)
 
 BELAGA, 13 Dis: Keputusan Pilihan Raya Umum (PRU) Dewan Undangan Negeri (DUN) Sarawak bagi kawasan DUN Belaga yang ditangguhkan malam tadi akhirnya berjaya diisytiharkan hari ini selepas peti undi terakhir yang sebelum ini terkandas akibat faktor lokasi dan keselamatan petugas Suruhanjaya Pilihan Raya (SPR) selamat tiba di Belaga.
 
@@ -242,7 +170,7 @@ Pada masa sama, Bidah menzahirkan penghargaan kepada petugas Polis Diraja Malays
 
 *2026-12-13 02:33｜TVS*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-13T090713.964.png&q=75)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-13T090713.964.png?w=800&ssl=1&quality=75)
 
 KUCHING, 13 Dis: Tiga ekor buaya berjaya ditangkap dan dikeluarkan dari Sungai Sarawak menerusi operasi pemantauan dan penangkapan yang dijalankan Sarawak Forestry Corporation (SFC) sejak 7 Disember lalu.
 
@@ -265,6 +193,86 @@ SFC merakamkan penghargaan kepada orang ramai yang menyalurkan maklumat serta se
 SFC menegaskan komitmennya untuk terus mengurus konflik manusia-buaya dengan mengutamakan keselamatan komuniti.-TVS
 
 > 原文出處：[Tiga ekor buaya berjaya ditangkap di Tebingan Sungai Sarawak](https://www.tvsarawak.my/2026/12/13/tiga-ekor-buaya-berjaya-ditangkap-di-tebingan-sungai-sarawak/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Wanita ditemukan rentung dalam kebakaran rumah di Lundu
+
+*2026-12-13 04:03｜TVS*
+
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Unknown-47.jpg?w=800&ssl=1&quality=75)
+
+LUNDU, 13 Dis: Seorang wanita ditemukan rentung dalam kebakaran sebuah rumah di Kampung Jangkar, Jalan Biawak di sini, pagi tadi.
+
+Mangsa, Noramsiah Marai, 47, ditemukan anggota bomba ketika operasi pemadaman kebakaran sedang dijalankan.
+
+Menurut Pusat Gerakan Operasi (PGO) Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak, pihaknya menerima panggilan kecemasan berhubung kejadian itu pada jam 8 pagi sebelum jentera dari Balai Bomba dan Penyelamat (BBP) Lundu tiba di lokasi 22 minit kemudian.
+
+“Kebakaran melibatkan sebuah rumah kediaman satu tingkat berstruktur kekal dengan kira-kira 50 peratus daripada keseluruhan struktur rumah musnah.
+
+“Rumah berkenaan dihuni empat individu, namun tiga penghuni lain berjaya menyelamatkan diri manakala Noramsiah ditemukan dalam keadaan rentung,” kata kenyataan itu.
+
+Operasi pemadaman diketuai Komander Operasi, PBK I Nelson Phang Siaw Mang, dengan menggunakan satu aliran salur bantu mula dan dua aliran salur sepanjang 200 kaki sehingga kebakaran berjaya dipadamkan sepenuhnya.
+
+Kebakaran berjaya dikawal pada jam 8.45 pagi sebelum operasi ditamatkan sepenuhnya pada jam 9.45 pagi.
+
+Mangsa kemudian diserahkan kepada pihak polis dan Kementerian Kesihatan Malaysia (KKM) untuk tindakan selanjutnya.
+
+Operasi melibatkan seramai 11 anggota BBP Lundu dengan bantuan sebuah jentera CFRT, LFRT dan EMRS, selain enam anggota polis serta dua anggota KKM.-TVS
+
+> 原文出處：[Wanita ditemukan rentung dalam kebakaran rumah di Lundu](https://www.tvsarawak.my/2026/12/13/wanita-ditemukan-rentung-dalam-kebakaran-rumah-di-lundu/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Datu Jack akui gembira, gugup raih kemenangan Batu Danau
+
+*2026-12-13 00:58｜Yazid Ibrahim*
+
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Watermark-14-1.png?w=800&ssl=1&quality=75)
+
+LIMBANG, 13 Dis: Gembira bercampur gugup mewarnai kemenangan Ahli Dewan Undangan Negeri (ADUN) Batu Danau, Datu Jack Liam selepas diberi kepercayaan pengundi untuk mewakili DUN Batu Danau pada Pilihan Raya Umum (PRU) Dewan Undangan Negeri (DUN) Sarawak Ke-13.
+
+Beliau berkata, kemenangan itu cukup bermakna kerana ia merupakan pengalaman pertama beliau menyertai arena politik dan bertanding dalam pilihan raya.
+
+“Saya sangat gembira, walaupun ada rasa gementar dan gugup kerana ini kali pertama dan pengalaman baharu bagi saya dalam arena politik.Terima kasih kepercayaan yang diberikan pengundi di Batu Danau,” katanya.
+
+Jack turut merakamkan penghargaan kepada pengundi serta menegaskan kerjasama semua pihak penting bagi merealisasikan agenda pembangunan di kawasan berkenaan.
+
+Dalam keputusan rasmi PRU DUN Sarawak Ke-13, Datu Jack yang mewakili Gabungan Parti Sarawak (GPS) memperoleh 7,044 undi untuk menang dengan majoriti 6,277 undi, manakala calon Parti Bansa Dayak Sarawak (PBDS), Peri Lusong, memperoleh 767 undi. -TVS
+
+> 原文出處：[Datu Jack akui gembira, gugup raih kemenangan Batu Danau](https://www.tvsarawak.my/2026/12/13/datu-jack-akui-gembira-gugup-raih-kemenangan-batu-danau/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### PBDS gagal menang 29 kerusi, mesej rakyat tolak politik perkauman - Dr Simon
+
+*2026-12-13 03:45｜Muqri Aziz*
+
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Watermark-16-1.png?w=800&ssl=1&quality=75)
+
+TEBEDU, 13 Dis: Kegagalan Parti Bansa Dayak Sarawak (PBDS) memenangi kesemua 29 kerusi Dewan Undangan Negeri (DUN) yang ditandinginya pada Pilihan Raya Umum (PRU) Dewan Undangan Negeri (DUN) Sarawak Ke-13 membuktikan rakyat menolak politik berasaskan kaum.
+
+Ahli Dewan Undangan Negeri (ADUN) Tebedu, Dr Simon Sinang Bada berkata, keputusan itu merupakan isyarat jelas bahawa pendekatan politik yang hanya berpaksikan kepentingan satu kaum tidak mendapat tempat dalam masyarakat Sarawak yang terdiri daripada pelbagai etnik dan kepercayaan.
+
+Menurutnya, kegagalan PBDS memenangi sebarang kerusi juga seharusnya menjadi pengajaran kepada parti itu untuk memahami realiti kepelbagaian masyarakat serta isu setempat sebelum menawarkan pendekatan politik kepada pengundi.
+
+“Di Sarawak, tidak ada satu kaum atau komuniti yang menjadi majoriti mutlak. Sebaliknya, kita saling memerlukan antara satu sama lain. Justeru, politik yang berasaskan kaum tertentu tidak mempunyai tempat di Sarawak dan keputusan itu membuktikan bahawa rakyat menolak politik berasaskan kaum.
+
+“Ini merupakan satu pengajaran kepada kita bahawa sekiranya mahu terus hidup dalam suasana aman dan harmoni, kita perlu menghormati setiap bangsa, agama, warna kulit dan kepercayaan. Kita perlu memastikan Sarawak terus kekal sebagai negeri yang aman dan damai seperti yang dinikmati pada hari ini,” katanya.
+
+Beliau berkata demikian pada sidang media selepas mempertahankan kerusi DUN Tebedu pada PRU DUN Sarawak Ke-13 di Awah Gawai Tun Abdul Razak, Kampung Pichin, di sini, hari ini.
+
+Mengulas lanjut, Dr Simon turut mempersoalkan pendekatan kempen PBDS yang memulakan gerakan sebulan sebelum pembubaran DUN, sambil menyifatkan perkara itu mungkin mencerminkan kelemahan calon parti berkenaan dalam memahami keadaan serta isu setempat.
+
+Tambahnya, Sarawak perlu terus mempertahankan keharmonian masyarakat dan menolak sebarang pendekatan politik yang berpotensi mencetuskan perpecahan dalam kalangan rakyat.
+
+“Rakyat hari ini menolak parti berkenaan kerana tidak bersetuju dengan pendekatan politik berasaskan kaum yang cuba dibawa PBDS kepada masyarakat.
+
+“Bagi saya, kita menerima kepelbagaian yang menjadi kekuatan Sarawak dan menolak politik yang hanya berpaksikan kepada satu kaum,” katanya lagi.
+
+Dr Simon mempertahankan kerusi DUN Tebedu dengan majoriti 7,221 undi selepas memperoleh 9,461 undi, mengatasi calon PBDS, Kembi Rigong (2,240 undi), calon PBK, Dr Anselm Diye (339 undi) dan calon Bebas, Roland Bangu (141 undi), sekali gus melebarkan majoriti berbanding 3,273 undi pada PRU DUN Sarawak Ke-12.- TVS
+
+> 原文出處：[PBDS gagal menang 29 kerusi, mesej rakyat tolak politik perkauman - Dr Simon](https://www.tvsarawak.my/2026/12/13/pbds-gagal-menang-29-kerusi-mesej-rakyat-tolak-politik-perkauman-dr-simon/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -427,26 +435,6 @@ SFC menegaskan komitmennya untuk terus mengurus konflik manusia-buaya dengan men
 随着砂盟在本届选举中大获全胜，该盟已获得人民赋予的新委托，将继续掌舵砂政权。
 
 > 原文出處：[阿邦佐：砂依法争取权益 携联邦寻求共赢](https://www.tvsarawak.my/2026/12/13/%e9%98%bf%e9%82%a6%e4%bd%90%ef%bc%9a%e7%a0%82%e4%be%9d%e6%b3%95%e4%ba%89%e5%8f%96%e6%9d%83%e7%9b%8a-%e6%90%ba%e8%81%94%e9%82%a6%e5%af%bb%e6%b1%82%e5%85%b1%e8%b5%a2/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Datu Jack akui gembira, gugup raih kemenangan Batu Danau
-
-*2026-12-13 00:58｜Yazid Ibrahim*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWatermark-14-1.png&q=75)
-
-LIMBANG, 13 Dis: Gembira bercampur gugup mewarnai kemenangan Ahli Dewan Undangan Negeri (ADUN) Batu Danau, Datu Jack Liam selepas diberi kepercayaan pengundi untuk mewakili DUN Batu Danau pada Pilihan Raya Umum (PRU) Dewan Undangan Negeri (DUN) Sarawak Ke-13.
-
-Beliau berkata, kemenangan itu cukup bermakna kerana ia merupakan pengalaman pertama beliau menyertai arena politik dan bertanding dalam pilihan raya.
-
-“Saya sangat gembira, walaupun ada rasa gementar dan gugup kerana ini kali pertama dan pengalaman baharu bagi saya dalam arena politik.Terima kasih kepercayaan yang diberikan pengundi di Batu Danau,” katanya.
-
-Jack turut merakamkan penghargaan kepada pengundi serta menegaskan kerjasama semua pihak penting bagi merealisasikan agenda pembangunan di kawasan berkenaan.
-
-Dalam keputusan rasmi PRU DUN Sarawak Ke-13, Datu Jack yang mewakili Gabungan Parti Sarawak (GPS) memperoleh 7,044 undi untuk menang dengan majoriti 6,277 undi, manakala calon Parti Bansa Dayak Sarawak (PBDS), Peri Lusong, memperoleh 767 undi. -TVS
-
-> 原文出處：[Datu Jack akui gembira, gugup raih kemenangan Batu Danau](https://www.tvsarawak.my/2026/12/13/datu-jack-akui-gembira-gugup-raih-kemenangan-batu-danau/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

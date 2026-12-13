@@ -1518,11 +1518,11 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 2026年11月19日，在APEC 的21个成员经济体领导的共同见证下，越共中央总书记、国家主席苏林正式从中共中央总书记、中国国家主席习近平手中接过2027 APEC年东道主重任。
 
-<div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/11/30/potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cap-cao-apec-2026-va-tiep-nhan-vai-tro-chu-nha-apec-2027-9164748.jpg?w=1200&ssl=1&quality=75" alt="potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cap-cao-apec-2026-va-tiep-nhan-vai-tro-chu-nha-apec-2027-9164748.jpg"></div><p align="center"><em>potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cap-cao-apec-2026-va-tiep-nhan-vai-tro-chu-nha-apec-2027-9164748.jpg</em></p>
+<div align="center"><img src="https://vnp.1cdn.vn/2026/11/30/potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cap-cao-apec-2026-va-tiep-nhan-vai-tro-chu-nha-apec-2027-9164748.jpg" alt="potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cap-cao-apec-2026-va-tiep-nhan-vai-tro-chu-nha-apec-2027-9164748.jpg"></div><p align="center"><em>potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cap-cao-apec-2026-va-tiep-nhan-vai-tro-chu-nha-apec-2027-9164748.jpg</em></p>
 
-<div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/11/30/potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cap-cao-apec-2026-va-tiep-nhan-vai-tro-chu-nha-apec-2027-9164682.jpg?w=1200&ssl=1&quality=75" alt="potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cap-cao-apec-2026-va-tiep-nhan-vai-tro-chu-nha-apec-2027-9164682.jpg"></div><p align="center"><em>potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cap-cao-apec-2026-va-tiep-nhan-vai-tro-chu-nha-apec-2027-9164682.jpg</em></p>
+<div align="center"><img src="https://vnp.1cdn.vn/2026/11/30/potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cap-cao-apec-2026-va-tiep-nhan-vai-tro-chu-nha-apec-2027-9164682.jpg" alt="potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cap-cao-apec-2026-va-tiep-nhan-vai-tro-chu-nha-apec-2027-9164682.jpg"></div><p align="center"><em>potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cap-cao-apec-2026-va-tiep-nhan-vai-tro-chu-nha-apec-2027-9164682.jpg</em></p>
 
-<div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/11/30/potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cap-cao-dien-dan-hop-tac-kinh-te-chau-a-thai-binh-duong-apec-lan-thu-33-9165025.jpg?w=1200&ssl=1&quality=75" alt="potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cap-cao-dien-dan-hop-tac-kinh-te-chau-a-thai-binh-duong-apec-lan-thu-33-9165025.jpg"></div><p align="center"><em>potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cap-cao-dien-dan-hop-tac-kinh-te-chau-a-thai-binh-duong-apec-lan-thu-33-9165025.jpg</em></p>
+<div align="center"><img src="https://vnp.1cdn.vn/2026/11/30/potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cap-cao-dien-dan-hop-tac-kinh-te-chau-a-thai-binh-duong-apec-lan-thu-33-9165025.jpg" alt="potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cap-cao-dien-dan-hop-tac-kinh-te-chau-a-thai-binh-duong-apec-lan-thu-33-9165025.jpg"></div><p align="center"><em>potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cap-cao-dien-dan-hop-tac-kinh-te-chau-a-thai-binh-duong-apec-lan-thu-33-9165025.jpg</em></p>
 
 2026年11月19日，在APEC的21个成员经济体领导的共同见证下，越共中央总书记、国家主席苏林正式从中共中央总书记、中国国家主席习近平手中接过2027 APEC年东道主重任。图自越通社
 
@@ -1544,9 +1544,9 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 在全球经济呈现碎片化趋势、主要经济体之间竞争日益加剧的背景下，如何在21个成员经济体之间寻求共同立场是2027 APEC年东道主面临的挑战之一。
 
-<div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/11/30/apec-375.jpg?w=1200&ssl=1&quality=75" alt="apec-375.jpg"></div><p align="center"><em>apec-375.jpg</em></p>
+<div align="center"><img src="https://vnp.1cdn.vn/2026/11/30/apec-375.jpg" alt="apec-375.jpg"></div><p align="center"><em>apec-375.jpg</em></p>
 
-<div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/11/30/apec-3885.jpg?w=1200&ssl=1&quality=75" alt="apec-3885.jpg"></div><p align="center"><em>apec-3885.jpg</em></p>
+<div align="center"><img src="https://vnp.1cdn.vn/2026/11/30/apec-3885.jpg" alt="apec-3885.jpg"></div><p align="center"><em>apec-3885.jpg</em></p>
 
 在11月27日于河内举行的2027年APEC会议国际新闻发布会上，越南外交部常务副部长、2027 APEC年国家秘书处主任阮明羽在回答越通社记者提问时强调，APEC拥有21个成员经济体，各经济体的发展水平和利益诉求各不相同，因此，寻找各方的共同点对于制定会议主题和合作优先事项具有重要意义。
 
@@ -1568,7 +1568,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 阮克江也高度评价越南在其与主要经济体保持积极合作关系的背景下的协调能力。作为APEC东道主，越南可以发挥外交枢纽作用，凝聚各成员力量，推动多边倡议，共同应对贸易、能源和新技术领域的挑战。
 
-<div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/12/03/tt-apec-ruby.jpg?w=1200&ssl=1&quality=75" alt="tt-apec-ruby.jpg"></div><p align="center"><em>tt-apec-ruby.jpg</em></p>
+<div align="center"><img src="https://vnp.1cdn.vn/2026/12/03/tt-apec-ruby.jpg" alt="tt-apec-ruby.jpg"></div><p align="center"><em>tt-apec-ruby.jpg</em></p>
 
 在11月19日举行的东道主职责交接仪式上，越共中央总书记、国家主席苏林公布了2027 APEC年主题：“共建自立自强、创新创意与共同繁荣的新纪元”。
 
@@ -1576,17 +1576,17 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 “共建自立自强、创新创意与共同繁荣的新纪元”。
 
-<div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/12/01/potal-gia-lai-mo-hanh-lang-logistics-dong-tay-8850035.jpg?w=1200&ssl=1&quality=75" alt="potal-gia-lai-mo-hanh-lang-logistics-dong-tay-8850035.jpg"></div><p align="center"><em>potal-gia-lai-mo-hanh-lang-logistics-dong-tay-8850035.jpg</em></p>
+<div align="center"><img src="https://vnp.1cdn.vn/2026/12/01/potal-gia-lai-mo-hanh-lang-logistics-dong-tay-8850035.jpg" alt="potal-gia-lai-mo-hanh-lang-logistics-dong-tay-8850035.jpg"></div><p align="center"><em>potal-gia-lai-mo-hanh-lang-logistics-dong-tay-8850035.jpg</em></p>
 
 三、增强经济韧性、活力以及提升民众生活质量
 
-<div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/12/01/kinh-te%281%29.jpg?w=1200&ssl=1&quality=75" alt="Nâng cao năng suất của nền kinh tế là một trong ba ưu tiên của Năm APEC Việt Nam 2027. Ảnh: TTXVN"></div><p align="center"><em>Nâng cao năng suất của nền kinh tế là một trong ba ưu tiên của Năm APEC Việt Nam 2027. Ảnh: TTXVN</em></p>
+<div align="center"><img src="https://vnp.1cdn.vn/2026/12/01/kinh-te%281%29.jpg" alt="Nâng cao năng suất của nền kinh tế là một trong ba ưu tiên của Năm APEC Việt Nam 2027. Ảnh: TTXVN"></div><p align="center"><em>Nâng cao năng suất của nền kinh tế là một trong ba ưu tiên của Năm APEC Việt Nam 2027. Ảnh: TTXVN</em></p>
 
 阮明羽表示，在各经济体面临发展瓶颈的背景下，科技领域取得的重大进步为通过技术应用、促进创新，特别是开发高素质人力资源来提高劳动生产率带来了机遇。
 
 提高劳动生产率的议程涉及海关、科技、数字能力开发、标准协调等多个领域，有助于营造APEC便利的投资环境，降低企业成本，从而为民众带来实实在在利益，提升民众的生活质量。
 
-<div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/12/01/potal-phu-quoc-ghi-danh-vao-top-10-hon-dao-nghi-duong-noi-bat-nam-2026-8908118.jpg?w=1200&ssl=1&quality=75" alt="Du khách xem show diễn Kiss Of The Sea - Nụ hôn của biển cả tại đặc khu Phú Quốc (An Giang). Ảnh: TTXVN phát"></div><p align="center"><em>Du khách xem show diễn Kiss Of The Sea - Nụ hôn của biển cả tại đặc khu Phú Quốc (An Giang). Ảnh: TTXVN phát</em></p>
+<div align="center"><img src="https://vnp.1cdn.vn/2026/12/01/potal-phu-quoc-ghi-danh-vao-top-10-hon-dao-nghi-duong-noi-bat-nam-2026-8908118.jpg" alt="Du khách xem show diễn Kiss Of The Sea - Nụ hôn của biển cả tại đặc khu Phú Quốc (An Giang). Ảnh: TTXVN phát"></div><p align="center"><em>Du khách xem show diễn Kiss Of The Sea - Nụ hôn của biển cả tại đặc khu Phú Quốc (An Giang). Ảnh: TTXVN phát</em></p>
 
 在2027 APEC年的倡议和合作成果方面，阮明羽表示，越南将注重两大内容。
 
@@ -4100,11 +4100,11 @@ AMM-59会议：越南深化与巴拿马、卢森堡、荷兰及卡塔尔之间�
 
 2026年11月19日，在APEC 的21个成员经济体领导的共同见证下，越共中央总书记、国家主席苏林正式从中共中央总书记、中国国家主席习近平手中接过2027 APEC年东道主重任。
 
-<div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/11/30/potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cap-cao-apec-2026-va-tiep-nhan-vai-tro-chu-nha-apec-2027-9164748.jpg?w=1200&ssl=1&quality=75" alt="potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cap-cao-apec-2026-va-tiep-nhan-vai-tro-chu-nha-apec-2027-9164748.jpg"></div><p align="center"><em>potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cap-cao-apec-2026-va-tiep-nhan-vai-tro-chu-nha-apec-2027-9164748.jpg</em></p>
+<div align="center"><img src="https://vnp.1cdn.vn/2026/11/30/potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cap-cao-apec-2026-va-tiep-nhan-vai-tro-chu-nha-apec-2027-9164748.jpg" alt="potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cap-cao-apec-2026-va-tiep-nhan-vai-tro-chu-nha-apec-2027-9164748.jpg"></div><p align="center"><em>potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cap-cao-apec-2026-va-tiep-nhan-vai-tro-chu-nha-apec-2027-9164748.jpg</em></p>
 
-<div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/11/30/potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cap-cao-apec-2026-va-tiep-nhan-vai-tro-chu-nha-apec-2027-9164682.jpg?w=1200&ssl=1&quality=75" alt="potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cap-cao-apec-2026-va-tiep-nhan-vai-tro-chu-nha-apec-2027-9164682.jpg"></div><p align="center"><em>potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cap-cao-apec-2026-va-tiep-nhan-vai-tro-chu-nha-apec-2027-9164682.jpg</em></p>
+<div align="center"><img src="https://vnp.1cdn.vn/2026/11/30/potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cap-cao-apec-2026-va-tiep-nhan-vai-tro-chu-nha-apec-2027-9164682.jpg" alt="potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cap-cao-apec-2026-va-tiep-nhan-vai-tro-chu-nha-apec-2027-9164682.jpg"></div><p align="center"><em>potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cap-cao-apec-2026-va-tiep-nhan-vai-tro-chu-nha-apec-2027-9164682.jpg</em></p>
 
-<div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/11/30/potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cap-cao-dien-dan-hop-tac-kinh-te-chau-a-thai-binh-duong-apec-lan-thu-33-9165025.jpg?w=1200&ssl=1&quality=75" alt="potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cap-cao-dien-dan-hop-tac-kinh-te-chau-a-thai-binh-duong-apec-lan-thu-33-9165025.jpg"></div><p align="center"><em>potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cap-cao-dien-dan-hop-tac-kinh-te-chau-a-thai-binh-duong-apec-lan-thu-33-9165025.jpg</em></p>
+<div align="center"><img src="https://vnp.1cdn.vn/2026/11/30/potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cap-cao-dien-dan-hop-tac-kinh-te-chau-a-thai-binh-duong-apec-lan-thu-33-9165025.jpg" alt="potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cap-cao-dien-dan-hop-tac-kinh-te-chau-a-thai-binh-duong-apec-lan-thu-33-9165025.jpg"></div><p align="center"><em>potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cap-cao-dien-dan-hop-tac-kinh-te-chau-a-thai-binh-duong-apec-lan-thu-33-9165025.jpg</em></p>
 
 2026年11月19日，在APEC的21个成员经济体领导的共同见证下，越共中央总书记、国家主席苏林正式从中共中央总书记、中国国家主席习近平手中接过2027 APEC年东道主重任。图自越通社
 
@@ -4126,9 +4126,9 @@ AMM-59会议：越南深化与巴拿马、卢森堡、荷兰及卡塔尔之间�
 
 在全球经济呈现碎片化趋势、主要经济体之间竞争日益加剧的背景下，如何在21个成员经济体之间寻求共同立场是2027 APEC年东道主面临的挑战之一。
 
-<div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/11/30/apec-375.jpg?w=1200&ssl=1&quality=75" alt="apec-375.jpg"></div><p align="center"><em>apec-375.jpg</em></p>
+<div align="center"><img src="https://vnp.1cdn.vn/2026/11/30/apec-375.jpg" alt="apec-375.jpg"></div><p align="center"><em>apec-375.jpg</em></p>
 
-<div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/11/30/apec-3885.jpg?w=1200&ssl=1&quality=75" alt="apec-3885.jpg"></div><p align="center"><em>apec-3885.jpg</em></p>
+<div align="center"><img src="https://vnp.1cdn.vn/2026/11/30/apec-3885.jpg" alt="apec-3885.jpg"></div><p align="center"><em>apec-3885.jpg</em></p>
 
 在11月27日于河内举行的2027年APEC会议国际新闻发布会上，越南外交部常务副部长、2027 APEC年国家秘书处主任阮明羽在回答越通社记者提问时强调，APEC拥有21个成员经济体，各经济体的发展水平和利益诉求各不相同，因此，寻找各方的共同点对于制定会议主题和合作优先事项具有重要意义。
 
@@ -4150,7 +4150,7 @@ AMM-59会议：越南深化与巴拿马、卢森堡、荷兰及卡塔尔之间�
 
 阮克江也高度评价越南在其与主要经济体保持积极合作关系的背景下的协调能力。作为APEC东道主，越南可以发挥外交枢纽作用，凝聚各成员力量，推动多边倡议，共同应对贸易、能源和新技术领域的挑战。
 
-<div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/12/03/tt-apec-ruby.jpg?w=1200&ssl=1&quality=75" alt="tt-apec-ruby.jpg"></div><p align="center"><em>tt-apec-ruby.jpg</em></p>
+<div align="center"><img src="https://vnp.1cdn.vn/2026/12/03/tt-apec-ruby.jpg" alt="tt-apec-ruby.jpg"></div><p align="center"><em>tt-apec-ruby.jpg</em></p>
 
 在11月19日举行的东道主职责交接仪式上，越共中央总书记、国家主席苏林公布了2027 APEC年主题：“共建自立自强、创新创意与共同繁荣的新纪元”。
 
@@ -4158,17 +4158,17 @@ AMM-59会议：越南深化与巴拿马、卢森堡、荷兰及卡塔尔之间�
 
 “共建自立自强、创新创意与共同繁荣的新纪元”。
 
-<div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/12/01/potal-gia-lai-mo-hanh-lang-logistics-dong-tay-8850035.jpg?w=1200&ssl=1&quality=75" alt="potal-gia-lai-mo-hanh-lang-logistics-dong-tay-8850035.jpg"></div><p align="center"><em>potal-gia-lai-mo-hanh-lang-logistics-dong-tay-8850035.jpg</em></p>
+<div align="center"><img src="https://vnp.1cdn.vn/2026/12/01/potal-gia-lai-mo-hanh-lang-logistics-dong-tay-8850035.jpg" alt="potal-gia-lai-mo-hanh-lang-logistics-dong-tay-8850035.jpg"></div><p align="center"><em>potal-gia-lai-mo-hanh-lang-logistics-dong-tay-8850035.jpg</em></p>
 
 三、增强经济韧性、活力以及提升民众生活质量
 
-<div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/12/01/kinh-te%281%29.jpg?w=1200&ssl=1&quality=75" alt="Nâng cao năng suất của nền kinh tế là một trong ba ưu tiên của Năm APEC Việt Nam 2027. Ảnh: TTXVN"></div><p align="center"><em>Nâng cao năng suất của nền kinh tế là một trong ba ưu tiên của Năm APEC Việt Nam 2027. Ảnh: TTXVN</em></p>
+<div align="center"><img src="https://vnp.1cdn.vn/2026/12/01/kinh-te%281%29.jpg" alt="Nâng cao năng suất của nền kinh tế là một trong ba ưu tiên của Năm APEC Việt Nam 2027. Ảnh: TTXVN"></div><p align="center"><em>Nâng cao năng suất của nền kinh tế là một trong ba ưu tiên của Năm APEC Việt Nam 2027. Ảnh: TTXVN</em></p>
 
 阮明羽表示，在各经济体面临发展瓶颈的背景下，科技领域取得的重大进步为通过技术应用、促进创新，特别是开发高素质人力资源来提高劳动生产率带来了机遇。
 
 提高劳动生产率的议程涉及海关、科技、数字能力开发、标准协调等多个领域，有助于营造APEC便利的投资环境，降低企业成本，从而为民众带来实实在在利益，提升民众的生活质量。
 
-<div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/12/01/potal-phu-quoc-ghi-danh-vao-top-10-hon-dao-nghi-duong-noi-bat-nam-2026-8908118.jpg?w=1200&ssl=1&quality=75" alt="Du khách xem show diễn Kiss Of The Sea - Nụ hôn của biển cả tại đặc khu Phú Quốc (An Giang). Ảnh: TTXVN phát"></div><p align="center"><em>Du khách xem show diễn Kiss Of The Sea - Nụ hôn của biển cả tại đặc khu Phú Quốc (An Giang). Ảnh: TTXVN phát</em></p>
+<div align="center"><img src="https://vnp.1cdn.vn/2026/12/01/potal-phu-quoc-ghi-danh-vao-top-10-hon-dao-nghi-duong-noi-bat-nam-2026-8908118.jpg" alt="Du khách xem show diễn Kiss Of The Sea - Nụ hôn của biển cả tại đặc khu Phú Quốc (An Giang). Ảnh: TTXVN phát"></div><p align="center"><em>Du khách xem show diễn Kiss Of The Sea - Nụ hôn của biển cả tại đặc khu Phú Quốc (An Giang). Ảnh: TTXVN phát</em></p>
 
 在2027 APEC年的倡议和合作成果方面，阮明羽表示，越南将注重两大内容。
 
@@ -4428,7 +4428,7 @@ AMM-59会议：越南深化与巴拿马、卢森堡、荷兰及卡塔尔之间�
 
 从1943年《越南文化提纲》、1946年“文化为国民发展指路”的经典论点，到“抗战文化化、文化抗战化”方针，胡志明主席和我们党始终肯定文化作为引路火炬的作用。
 
-<div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/11/06/vietchuc.jpg?w=1200&ssl=1&quality=75" alt="Tiến sĩ (TS) Nguyễn Viết Chức - Nguyên Phó Chủ nhiệm Ủy ban Văn hóa, Giáo dục của Quốc hội. Ảnh: TTXVN"></div><p align="center"><em>Tiến sĩ (TS) Nguyễn Viết Chức - Nguyên Phó Chủ nhiệm Ủy ban Văn hóa, Giáo dục của Quốc hội. Ảnh: TTXVN</em></p>
+<div align="center"><img src="https://vnp.1cdn.vn/2026/11/06/vietchuc.jpg" alt="Tiến sĩ (TS) Nguyễn Viết Chức - Nguyên Phó Chủ nhiệm Ủy ban Văn hóa, Giáo dục của Quốc hội. Ảnh: TTXVN"></div><p align="center"><em>Tiến sĩ (TS) Nguyễn Viết Chức - Nguyên Phó Chủ nhiệm Ủy ban Văn hóa, Giáo dục của Quốc hội. Ảnh: TTXVN</em></p>
 
 国会文化教育委员会原副主任阮越职。图自越通社
 
@@ -4598,11 +4598,11 @@ AMM-59会议：越南深化与巴拿马、卢森堡、荷兰及卡塔尔之间�
 
 在国子监，有82块进士碑。每块碑对应黎朝和莫朝时期从1442年到1779年的一次科举，刻有1300多名进士的姓名以及碑文，记录各朝代组织科举和重用贤才的思想。这些碑立于石龟背上，受到遗迹区碑亭的保护。
 
-<div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/10/30/biatiensy.jpg?w=1200&ssl=1&quality=75" alt="biatiensy.jpg"></div><p align="center"><em>biatiensy.jpg</em></p>
+<div align="center"><img src="https://vnp.1cdn.vn/2026/10/30/biatiensy.jpg" alt="biatiensy.jpg"></div><p align="center"><em>biatiensy.jpg</em></p>
 
 进士碑的价值也得到国际社会的认可。2011年5月底，时任联合国教科文组织总干事伊琳娜·博科娃（Irina Bokova）批准将国子监进士碑刻系统列入《世界记忆名录》。2015年1月14日，越南政府总理将82块进士碑列入国宝名录。
 
-<div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/10/28/kieu.jpg?w=1200&ssl=1&quality=75" alt="kieu.jpg"></div><p align="center"><em>kieu.jpg</em></p>
+<div align="center"><img src="https://vnp.1cdn.vn/2026/10/28/kieu.jpg" alt="kieu.jpg"></div><p align="center"><em>kieu.jpg</em></p>
 
 文庙-国子监文化科学活动中心主任黎春峤表示，进士碑系统是民族特别珍贵的遗产。
 
@@ -4610,7 +4610,7 @@ AMM-59会议：越南深化与巴拿马、卢森堡、荷兰及卡塔尔之间�
 
 越南外交部副部长、越南联合国教科文组织全国委员会主席吴黎文称文庙-国子监为“越南文脉的象征，是好学传统、尊师重道和重用贤才传统的结晶之地。”
 
-<div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/10/28/levan.jpg?w=1200&ssl=1&quality=75" alt="levan.jpg"></div><p align="center"><em>levan.jpg</em></p>
+<div align="center"><img src="https://vnp.1cdn.vn/2026/10/28/levan.jpg" alt="levan.jpg"></div><p align="center"><em>levan.jpg</em></p>
 
 <div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/10/28/unesco.jpg?w=1200&ssl=1&quality=75" alt="unesco.jpg"></div><p align="center"><em>unesco.jpg</em></p>
 
@@ -4618,25 +4618,25 @@ AMM-59会议：越南深化与巴拿马、卢森堡、荷兰及卡塔尔之间�
 
 越南常驻联合国教科文组织代表团团长阮氏云英大使表示，“道学”活动获得国际代表和联合国教科文组织领导的积极评价，同时帮助朋友们更深入了解越南的历史、文化和人文价值。
 
-<div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/10/28/dai-suuvanah.jpg?w=1200&ssl=1&quality=75" alt="dai-suuvanah.jpg"></div><p align="center"><em>dai-suuvanah.jpg</em></p>
+<div align="center"><img src="https://vnp.1cdn.vn/2026/10/28/dai-suuvanah.jpg" alt="dai-suuvanah.jpg"></div><p align="center"><em>dai-suuvanah.jpg</em></p>
 
 2026年，一系列活动连续举办，以弘扬国子监价值，从2026年升龙-河内节中以当代艺术语言讲述道学故事的“开文”节目，到10月11日至11月底在越南各民族文化旅游村举办的“升龙国子监950周年”展览系列活动。
 
-<div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/10/30/vanmieu-3243.jpg?w=1200&ssl=1&quality=75" alt="vanmieu-3243.jpg"></div><p align="center"><em>vanmieu-3243.jpg</em></p>
+<div align="center"><img src="https://vnp.1cdn.vn/2026/10/30/vanmieu-3243.jpg" alt="vanmieu-3243.jpg"></div><p align="center"><em>vanmieu-3243.jpg</em></p>
 
 <div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/10/30/vanmieu-9170.jpg?w=1200&ssl=1&quality=75" alt="vanmieu-9170.jpg"></div><p align="center"><em>vanmieu-9170.jpg</em></p>
 
 <div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/10/30/vanmieu.jpg?w=1200&ssl=1&quality=75" alt="vanmieu.jpg"></div>
 
-<div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/10/30/vanmieu-926.jpg?w=1200&ssl=1&quality=75" alt="vanmieu-926.jpg"></div><p align="center"><em>vanmieu-926.jpg</em></p>
+<div align="center"><img src="https://vnp.1cdn.vn/2026/10/30/vanmieu-926.jpg" alt="vanmieu-926.jpg"></div><p align="center"><em>vanmieu-926.jpg</em></p>
 
 <div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/10/30/vanmieu-1214.jpg?w=1200&ssl=1&quality=75" alt="vanmieu-1214.jpg"></div><p align="center"><em>vanmieu-1214.jpg</em></p>
 
-<div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/10/30/phapngu.jpg?w=1200&ssl=1&quality=75" alt="phapngu.jpg"></div><p align="center"><em>phapngu.jpg</em></p>
+<div align="center"><img src="https://vnp.1cdn.vn/2026/10/30/phapngu.jpg" alt="phapngu.jpg"></div><p align="center"><em>phapngu.jpg</em></p>
 
-<div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/10/30/sytu.jpg?w=1200&ssl=1&quality=75" alt="sytu.jpg"></div><p align="center"><em>sytu.jpg</em></p>
+<div align="center"><img src="https://vnp.1cdn.vn/2026/10/30/sytu.jpg" alt="sytu.jpg"></div><p align="center"><em>sytu.jpg</em></p>
 
-<div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/10/31/vm.jpg?w=1200&ssl=1&quality=75" alt="vm.jpg"></div><p align="center"><em>vm.jpg</em></p>
+<div align="center"><img src="https://vnp.1cdn.vn/2026/10/31/vm.jpg" alt="vm.jpg"></div><p align="center"><em>vm.jpg</em></p>
 
 <div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/10/31/vm-337.jpg?w=1200&ssl=1&quality=75" alt="vm-337.jpg"></div><p align="center"><em>vm-337.jpg</em></p>
 
@@ -4646,11 +4646,11 @@ AMM-59会议：越南深化与巴拿马、卢森堡、荷兰及卡塔尔之间�
 
 国际交流与合作活动也在6月至10月期间连接举办，有联合国教科文组织、外交机构、国际组织、外国专家和学者参加。以文化、教育和学术语言将国子监的故事带给国际公众。
 
-<div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/10/30/lanhdaotham-vm.jpg?w=1200&ssl=1&quality=75" alt="lanhdaotham-vm.jpg"></div><p align="center"><em>lanhdaotham-vm.jpg</em></p>
+<div align="center"><img src="https://vnp.1cdn.vn/2026/10/30/lanhdaotham-vm.jpg" alt="lanhdaotham-vm.jpg"></div><p align="center"><em>lanhdaotham-vm.jpg</em></p>
 
-<div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/10/30/lanhdaotham-van-mieu1.jpg?w=1200&ssl=1&quality=75" alt="lanhdaotham-van-mieu1.jpg"></div><p align="center"><em>lanhdaotham-van-mieu1.jpg</em></p>
+<div align="center"><img src="https://vnp.1cdn.vn/2026/10/30/lanhdaotham-van-mieu1.jpg" alt="lanhdaotham-van-mieu1.jpg"></div><p align="center"><em>lanhdaotham-van-mieu1.jpg</em></p>
 
-<div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/10/30/thamvammieu.jpg?w=1200&ssl=1&quality=75" alt="thamvammieu.jpg"></div><p align="center"><em>thamvammieu.jpg</em></p>
+<div align="center"><img src="https://vnp.1cdn.vn/2026/10/30/thamvammieu.jpg" alt="thamvammieu.jpg"></div><p align="center"><em>thamvammieu.jpg</em></p>
 
 <div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/10/30/lanh-dao-tham-vm.jpg?w=1200&ssl=1&quality=75" alt="lanh-dao-tham-vm.jpg"></div><p align="center"><em>lanh-dao-tham-vm.jpg</em></p>
 
@@ -4738,7 +4738,7 @@ AMM-59会议：越南深化与巴拿马、卢森堡、荷兰及卡塔尔之间�
 
 <div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/10/27/vnanet_potal-vung-ang-khang-dinh-4.jpg?w=1200&ssl=1&quality=75" alt="vnanet_potal-vung-ang-khang-dinh 4"></div><p align="center"><em>vnanet_potal-vung-ang-khang-dinh 4</em></p>
 
-<div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/10/27/4.jpg?w=1200&ssl=1&quality=75" alt="4.jpg"></div><p align="center"><em>4.jpg</em></p>
+<div align="center"><img src="https://vnp.1cdn.vn/2026/10/27/4.jpg" alt="4.jpg"></div><p align="center"><em>4.jpg</em></p>
 
 河静省的永昂1号和永昂2号热电厂在保障国家能源安全、贡献财政收入、创造就业和促进经济增长方面发挥着重要作用。图：越通社
 
@@ -4764,9 +4764,9 @@ AMM-59会议：越南深化与巴拿马、卢森堡、荷兰及卡塔尔之间�
 
 <div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/10/27/vnanet_potal-50-nam-giai-phong-h.jpg?w=1200&ssl=1&quality=75" alt="vnanet_potal-50-nam-giai-phong-h.jpg"></div><p align="center"><em>vnanet_potal-50-nam-giai-phong-h.jpg</em></p>
 
-<div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/10/27/vnanet_potal-hue-don-tau-du-lich.jpg?w=1200&ssl=1&quality=75" alt="vnanet_potal-hue-don-tau-du-lich.jpg"></div><p align="center"><em>vnanet_potal-hue-don-tau-du-lich.jpg</em></p>
+<div align="center"><img src="https://vnp.1cdn.vn/2026/10/27/vnanet_potal-hue-don-tau-du-lich.jpg" alt="vnanet_potal-hue-don-tau-du-lich.jpg"></div><p align="center"><em>vnanet_potal-hue-don-tau-du-lich.jpg</em></p>
 
-<div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/10/27/vnanet_potal-hue-xay-dung-cang-c-2.jpg?w=1200&ssl=1&quality=75" alt="vnanet_potal-hue-xay-dung-cang-c 2"></div><p align="center"><em>vnanet_potal-hue-xay-dung-cang-c 2</em></p>
+<div align="center"><img src="https://vnp.1cdn.vn/2026/10/27/vnanet_potal-hue-xay-dung-cang-c-2.jpg" alt="vnanet_potal-hue-xay-dung-cang-c 2"></div><p align="center"><em>vnanet_potal-hue-xay-dung-cang-c 2</em></p>
 
 <div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/10/27/vnanet_potal-50-nam-giai-phong-h-ok.jpg?w=1200&ssl=1&quality=75" alt="vnanet_potal-50-nam-giai-phong-h ok"></div><p align="center"><em>vnanet_potal-50-nam-giai-phong-h ok</em></p>
 
@@ -4818,13 +4818,13 @@ AMM-59会议：越南深化与巴拿马、卢森堡、荷兰及卡塔尔之间�
 
 近年来，富国旅游业快速发展，2025年接待游客超过820万人次，2026年前8个月接待游客超过780万人次。其中，国际游客超过170万人次，同比增长57.6%。然而，当地环境基础设施仍存在诸多不足：生活污水收集和处理率仅为17%；获得绿色标签的旅游经营场所占比仅为1%至3%；垃圾变能源技术尚未投入应用。
 
-<div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/10/20/phuquoc-7.jpg?w=1200&ssl=1&quality=75" alt="phuquoc-7.jpg"></div><p align="center"><em>phuquoc-7.jpg</em></p>
+<div align="center"><img src="https://vnp.1cdn.vn/2026/10/20/phuquoc-7.jpg" alt="phuquoc-7.jpg"></div><p align="center"><em>phuquoc-7.jpg</em></p>
 
-<div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/10/20/phuquoc-6.jpg?w=1200&ssl=1&quality=75" alt="phuquoc-6.jpg"></div><p align="center"><em>phuquoc-6.jpg</em></p>
+<div align="center"><img src="https://vnp.1cdn.vn/2026/10/20/phuquoc-6.jpg" alt="phuquoc-6.jpg"></div><p align="center"><em>phuquoc-6.jpg</em></p>
 
-<div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/10/20/phuquoc-2.jpg?w=1200&ssl=1&quality=75" alt="phuquoc-2.jpg"></div><p align="center"><em>phuquoc-2.jpg</em></p>
+<div align="center"><img src="https://vnp.1cdn.vn/2026/10/20/phuquoc-2.jpg" alt="phuquoc-2.jpg"></div><p align="center"><em>phuquoc-2.jpg</em></p>
 
-<div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/10/20/phuquoc-3.jpg?w=1200&ssl=1&quality=75" alt="phuquoc-3.jpg"></div><p align="center"><em>phuquoc-3.jpg</em></p>
+<div align="center"><img src="https://vnp.1cdn.vn/2026/10/20/phuquoc-3.jpg" alt="phuquoc-3.jpg"></div><p align="center"><em>phuquoc-3.jpg</em></p>
 
 <div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/10/20/phuquoc-1.jpg?w=1200&ssl=1&quality=75" alt="phuquoc-1.jpg"></div><p align="center"><em>phuquoc-1.jpg</em></p>
 
@@ -4848,13 +4848,13 @@ AMM-59会议：越南深化与巴拿马、卢森堡、荷兰及卡塔尔之间�
 
 <div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/10/20/dienmao-5.jpg?w=1200&ssl=1&quality=75" alt="dienmao-5.jpg"></div><p align="center"><em>dienmao-5.jpg</em></p>
 
-<div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/10/20/vanet-dienmao-6.jpg?w=1200&ssl=1&quality=75" alt="vanet-dienmao-6.jpg"></div><p align="center"><em>vanet-dienmao-6.jpg</em></p>
+<div align="center"><img src="https://vnp.1cdn.vn/2026/10/20/vanet-dienmao-6.jpg" alt="vanet-dienmao-6.jpg"></div><p align="center"><em>vanet-dienmao-6.jpg</em></p>
 
-<div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/10/20/dienmao-4.jpg?w=1200&ssl=1&quality=75" alt="dienmao-4.jpg"></div><p align="center"><em>dienmao-4.jpg</em></p>
+<div align="center"><img src="https://vnp.1cdn.vn/2026/10/20/dienmao-4.jpg" alt="dienmao-4.jpg"></div><p align="center"><em>dienmao-4.jpg</em></p>
 
-<div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/10/20/dienmao.jpg?w=1200&ssl=1&quality=75" alt="dienmao.jpg"></div><p align="center"><em>dienmao.jpg</em></p>
+<div align="center"><img src="https://vnp.1cdn.vn/2026/10/20/dienmao.jpg" alt="dienmao.jpg"></div><p align="center"><em>dienmao.jpg</em></p>
 
-<div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/10/20/dienmao-2.jpg?w=1200&ssl=1&quality=75" alt="dienmao-2.jpg"></div><p align="center"><em>dienmao-2.jpg</em></p>
+<div align="center"><img src="https://vnp.1cdn.vn/2026/10/20/dienmao-2.jpg" alt="dienmao-2.jpg"></div><p align="center"><em>dienmao-2.jpg</em></p>
 
 安江省旅游厅厅长裴国泰表示，旅游业将与有关职能部门和地方政府加强协作，将国家绿色增长战略具体化，提高社区的环保意识，制定绿色旅游标准，打造绿色旅游空间，推进数字化转型，发展与资源保护和当地文化遗产保护相结合的旅游业。
 
@@ -4868,15 +4868,15 @@ AMM-59会议：越南深化与巴拿马、卢森堡、荷兰及卡塔尔之间�
 
 在服务2027年APEC会议的21个基础设施项目中，富国正在实施5个垃圾和污水处理项目，总投资额超过1.9万亿越盾（折合人民币4.87亿元），以解决岛上的环境瓶颈问题。
 
-<div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/11/03/ban-sao-cua-viet-nam-tang-toc-ha-tang-1.png?w=1200&ssl=1&quality=75" alt="ban-sao-cua-viet-nam-tang-toc-ha-tang-1.png"></div><p align="center"><em>ban-sao-cua-viet-nam-tang-toc-ha-tang-1.png</em></p>
+<div align="center"><img src="https://vnp.1cdn.vn/2026/11/03/ban-sao-cua-viet-nam-tang-toc-ha-tang-1.png" alt="ban-sao-cua-viet-nam-tang-toc-ha-tang-1.png"></div><p align="center"><em>ban-sao-cua-viet-nam-tang-toc-ha-tang-1.png</em></p>
 
 平阳水务与环境股份公司（BIWASE）负责实施本滩生活固体废物处理厂、安泰生活固体废物处理厂和本滩垃圾焚烧发电厂等3个项目。另外两个项目分别是阳东污水处理厂和安泰污水处理厂。其中，阳东污水处理厂投资额为6000亿越盾，日处理能力为1.5万至2万立方米；安泰污水处理厂投资额为4800亿越盾，日处理能力为1.5万立方米。这两个项目由Seraphin绿色环境技术股份公司与越南建设投资发展股份公司联合实施。
 
 <div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/10/20/thugomg-4.jpg?w=1200&ssl=1&quality=75" alt="thugomg-4.jpg"></div><p align="center"><em>thugomg-4.jpg</em></p>
 
-<div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/10/20/thugom.jpg?w=1200&ssl=1&quality=75" alt="thugom.jpg"></div><p align="center"><em>thugom.jpg</em></p>
+<div align="center"><img src="https://vnp.1cdn.vn/2026/10/20/thugom.jpg" alt="thugom.jpg"></div><p align="center"><em>thugom.jpg</em></p>
 
-<div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/10/20/thugom2.jpg?w=1200&ssl=1&quality=75" alt="thugom2.jpg"></div><p align="center"><em>thugom2.jpg</em></p>
+<div align="center"><img src="https://vnp.1cdn.vn/2026/10/20/thugom2.jpg" alt="thugom2.jpg"></div><p align="center"><em>thugom2.jpg</em></p>
 
 <div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/10/20/thugom-1.jpg?w=1200&ssl=1&quality=75" alt="thugom-1.jpg"></div><p align="center"><em>thugom-1.jpg</em></p>
 
@@ -4946,15 +4946,15 @@ AMM-59会议：越南深化与巴拿马、卢森堡、荷兰及卡塔尔之间�
 
 专家认为，在胡志明市建设国际海事中心一事可能成为补齐海事价值链缺失环节的战略举措。与传统港口模式不同，该中心将被打造为多层次生态系统，整合港口运营、物流、船舶服务、金融与保险、技术、培训和研究等领域。
 
-<div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/10/07/43.jpg?w=1200&ssl=1&quality=75" alt="43.jpg"></div><p align="center"><em>43.jpg</em></p>
+<div align="center"><img src="https://vnp.1cdn.vn/2026/10/07/43.jpg" alt="43.jpg"></div><p align="center"><em>43.jpg</em></p>
 
 <div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/10/07/40.jpg?w=1200&ssl=1&quality=75" alt="40.jpg"></div><p align="center"><em>40.jpg</em></p>
 
-<div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/10/07/13.jpg?w=1200&ssl=1&quality=75" alt="13.jpg"></div><p align="center"><em>13.jpg</em></p>
+<div align="center"><img src="https://vnp.1cdn.vn/2026/10/07/13.jpg" alt="13.jpg"></div><p align="center"><em>13.jpg</em></p>
 
 <div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/10/07/14.jpg?w=1200&ssl=1&quality=75" alt="14.jpg"></div><p align="center"><em>14.jpg</em></p>
 
-<div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/10/07/44.jpg?w=1200&ssl=1&quality=75" alt="44.jpg"></div><p align="center"><em>44.jpg</em></p>
+<div align="center"><img src="https://vnp.1cdn.vn/2026/10/07/44.jpg" alt="44.jpg"></div><p align="center"><em>44.jpg</em></p>
 
 在越南胡志明市国际金融中心的发展规划中，海事金融被确定为四大重要支柱之一。图自越通社
 

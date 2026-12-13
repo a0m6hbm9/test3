@@ -1,3 +1,15 @@
+### Israeli PM Eisenkot to launch independent probe into October 7 attacks
+
+*2026-12-13 15:57*
+
+New Israeli Prime Minister Gadi Eisenkot has promised to set up an independent state inquiry into the Hamas attack. His predecessor, Benjamin Netanyahu, long opposed such demands.
+
+標籤：News
+
+> 原文出處：[Israeli PM Eisenkot to launch independent probe into October 7 attacks](https://www.dw.com/en/israeli-pm-eisenkot-to-launch-independent-probe-into-october-7-attacks/a-80213057?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Can India's rare earth industry challenge China's dominance?
 
 *2026-12-13 14:33*
@@ -10,15 +22,15 @@ India has the mineral resources but lacks China's processing capacity. New Delhi
 
 
 ---
-### Zelenskyy urges allies not to embrace Russia as attacks continue
+### As Trump welcomes Russia to G20, Zelenskyy appeals to Ukraine's allies
 
 *2026-12-13 13:55*
 
-On the eve of the G20 summit in Miami, Ukraine's Volodymyr Zelenskyy has called on allies not to overlook Moscow's continued attacks on Ukraine. He also urged them to remember that Russia started the war.
+On the eve of the G20 summit in Miami, President Volodymyr Zelenskyy has called on allies not to overlook Russia's continued attacks on Ukraine. He also urged them to remember that Russia started the war.
 
 標籤：News
 
-> 原文出處：[Zelenskyy urges allies not to embrace Russia as attacks continue](https://www.dw.com/en/zelenskyy-urges-allies-not-to-embrace-russia-as-attacks-continue/a-80212564?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[As Trump welcomes Russia to G20, Zelenskyy appeals to Ukraine's allies](https://www.dw.com/en/as-trump-welcomes-russia-to-g20-zelenskyy-appeals-to-ukraine-s-allies/a-80212564?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -223,18 +235,6 @@ The deadly blasts at an explosives plant near Belgrade have shaken Serbia's defe
 標籤：World
 
 > 原文出處：[Serbia: Is the Balkans' arms powerhouse in trouble?](https://www.dw.com/en/serbia-is-the-balkans-arms-powerhouse-in-trouble/a-80210125?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Belgium: Prime Minister Bart de Wever resigns over budget impasse
-
-*2026-12-12 16:41*
-
-PM Bart de Wever has stepped down over a budget impasse, tendering his government's resignation to King Philippe on Saturday. The king accepted and instructed the coalition government to continue conducting business.
-
-標籤：News
-
-> 原文出處：[Belgium: Prime Minister Bart de Wever resigns over budget impasse](https://www.dw.com/en/belgium-prime-minister-bart-de-wever-resigns-over-budget-impasse/a-80209316?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
