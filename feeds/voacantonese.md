@@ -506,7 +506,7 @@ This item is part of
 
 關閉 後退 前進
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 2: please wait"></div>
+<div align="center"><img src="https://i3.wp.com/www.voacantonese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 2: please wait"></div>
 
 <p align="center"><em>Image 2: please wait</em></p>
 

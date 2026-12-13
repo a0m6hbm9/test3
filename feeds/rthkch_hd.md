@@ -1,10 +1,38 @@
+### 特朗普簽署短期撥款法案避免美國聯邦政府停擺
+
+*2026-12-13 14:44*
+
+特朗普簽署短期撥款法案避免美國聯邦政府停擺
+
+2026-12-13 HKT 14:44
+
+美國總統特朗普簽署短期撥款法案，避免聯邦政府停擺，並為大部分聯邦政府機構提供資金至明年3月19日。 美國國會參議院於當地星期五晚、撥款於午夜截止的期限前數小時通過有關法案。隨著民主黨在上月中期選舉中，贏得國會兩院多數議席，新一輪政府撥款談判將在民主黨掌控國會後展開。 根據法案，美國退伍軍人事務部、軍事建設項目及國會立法部門，將獲得本財年全年撥款，其餘政府部門的撥款將於明年3月到期。特朗普對記者表示，美國政府不會停擺。 編輯：羅宇光
+
+> 原文出處：[特朗普簽署短期撥款法案避免美國聯邦政府停擺](https://news.rthk.hk/rthk/ch/component/k2/1881345-20261213.htm)｜授權：版權屬香港電台（RTHK）所有及公眾
+
+
+---
+### 謝鋒稱習近平年內二度訪美實現中美關係歷史性「大年」圓滿收官
+
+*2026-12-13 14:30*
+
+謝鋒稱習近平年內二度訪美實現中美關係歷史性「大年」圓滿收官
+
+2026-12-13 HKT 14:30
+
+中國駐美國大使謝鋒在人民日報發表署名文章，指出中美元首將在邁阿密書寫兩國交往的又一時代新篇，要沿著兩國元首指明的方向，不斷推動中美建設性戰略穩定關係取得新進展。 文章題為《不斷推動中美建設性戰略穩定關係取得新進展》。謝鋒在文中說，國家主席習近平應美國總統特朗普邀請，今日至星期四赴美國邁阿密出席二十國集團領導人峰會，是繼9月成功國事訪美之後，習近平年內第二次訪美，將為中美關係穩定發展繼續注入強勁動能，實現中美關係歷史性、標誌性的「大年」的圓滿收官。 謝鋒說中美要將尊重、公平、對等落到實處，堅持合作是主流，競爭有邊界，分歧管得住，和平可預期，鞏固中美關係穩定改善勢頭。他強調台灣問題是中國核心利益中的核心，美方務必慎之又慎，嚴格按照中美三個聯合公報妥善處理。 謝鋒又指要拓展合作共贏的空間，中美經貿關係的本質是互利共贏，兩國產業界、老百姓熱切期盼擴大合作。雙方亦要彰顯世界大國擔當，面對世界、時代及歷史之變，中美兩個大國肩負促進人類發展進步的歷史重任。 謝鋒說在即將舉行的二十國集團邁阿密峰會上，中美等全球主要經濟體將加強戰略溝通，深化政策協調，為推動世界經濟強勁、可持續、平衡、包容增長展現魄力及擔當。 編輯：羅宇光
+
+> 原文出處：[謝鋒稱習近平年內二度訪美實現中美關係歷史性「大年」圓滿收官](https://news.rthk.hk/rthk/ch/component/k2/1881344-20261213.htm)｜授權：版權屬香港電台（RTHK）所有及公眾
+
+
+---
 ### 港鐵：荃灣綫列車服務逐步回復正常
 
 *2026-12-13 13:52*
 
 2026-12-13 HKT 13:52
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881342_1_20261213135221.jpg&q=75" alt="港鐵表示，荃灣綫列車服務逐步回復正常。（港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881342_1_20261213135221.jpg?w=1200&ssl=1&quality=75" alt="港鐵表示，荃灣綫列車服務逐步回復正常。（港台圖片）"></div>
 
 <p align="center"><em>港鐵表示，荃灣綫列車服務逐步回復正常。（港台圖片）</em></p>
 
@@ -24,7 +52,7 @@
 
 2026-12-13 HKT 13:01
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881341_1_20261213130107.jpg&q=75" alt="菲律賓發生運鈔車劫案 損失相當於300多萬美元現金"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881341_1_20261213130107.jpg?w=1200&ssl=1&quality=75" alt="菲律賓發生運鈔車劫案 損失相當於300多萬美元現金"></div>
 
 <p align="center"><em>菲律賓發生運鈔車劫案 損失相當於300多萬美元現金</em></p>
 
@@ -42,7 +70,7 @@
 
 2026-12-13 HKT 12:55
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881340_1_20261213125755.jpg&q=75" alt="港鐵呼籲乘客考慮使用港鐵其他綫路或其他交通工具，並為行程預留充裕時間。（港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881340_1_20261213125755.jpg?w=1200&ssl=1&quality=75" alt="港鐵呼籲乘客考慮使用港鐵其他綫路或其他交通工具，並為行程預留充裕時間。（港台圖片）"></div>
 
 <p align="center"><em>港鐵呼籲乘客考慮使用港鐵其他綫路或其他交通工具，並為行程預留充裕時間。（港台圖片）</em></p>
 
@@ -74,7 +102,7 @@
 
 2026-12-13 HKT 12:43
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881338_1_20261213124357.jpg&q=75" alt="兩名工人懷疑墮坑，其後被救出。（陳裕行攝）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881338_1_20261213124357.jpg?w=1200&ssl=1&quality=75" alt="兩名工人懷疑墮坑，其後被救出。（陳裕行攝）"></div>
 
 <p align="center"><em>兩名工人懷疑墮坑，其後被救出。（陳裕行攝）</em></p>
 
@@ -94,7 +122,7 @@
 
 2026-12-13 HKT 12:08
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881337_1_20261213122029.jpg&q=75" alt="《財政預算案》將於明年2月24日發表，公眾諮詢今天正式展開。（《財政預算案》宣傳片段截圖）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881337_1_20261213122029.jpg?w=1200&ssl=1&quality=75" alt="《財政預算案》將於明年2月24日發表，公眾諮詢今天正式展開。（《財政預算案》宣傳片段截圖）"></div>
 
 <p align="center"><em>《財政預算案》將於明年2月24日發表，公眾諮詢今天正式展開。（《財政預算案》宣傳片段截圖）</em></p>
 
@@ -128,7 +156,7 @@
 
 2026-12-13 HKT 11:33
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881333_1_20261213113335.jpg&q=75" alt="李家超今早出席南京大屠殺死難者國家公祭日的儀式。（李家超社交專頁）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881333_1_20261213113335.jpg?w=1200&ssl=1&quality=75" alt="李家超今早出席南京大屠殺死難者國家公祭日的儀式。（李家超社交專頁）"></div>
 
 <p align="center"><em>李家超今早出席南京大屠殺死難者國家公祭日的儀式。（李家超社交專頁）</em></p>
 
@@ -148,7 +176,7 @@
 
 2026-12-13 HKT 11:19
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881330_1_20261213112039.jpg&q=75" alt="其中一人已被救出，由擔架送上救護車，送院時清醒。（彭冠中攝）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881330_1_20261213112039.jpg?w=1200&ssl=1&quality=75" alt="其中一人已被救出，由擔架送上救護車，送院時清醒。（彭冠中攝）"></div>
 
 <p align="center"><em>其中一人已被救出，由擔架送上救護車，送院時清醒。（彭冠中攝）</em></p>
 
@@ -168,7 +196,7 @@
 
 2026-12-13 HKT 10:50
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881329_1_20261213105133.jpg&q=75" alt="院方目標在醫院運作的第二個年度，啟用93張有關病床。（港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881329_1_20261213105133.jpg?w=1200&ssl=1&quality=75" alt="院方目標在醫院運作的第二個年度，啟用93張有關病床。（港台圖片）"></div>
 
 <p align="center"><em>院方目標在醫院運作的第二個年度，啟用93張有關病床。（港台圖片）</em></p>
 
@@ -188,7 +216,7 @@
 
 2026-12-13 HKT 10:43
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881328_1_20261213104348.jpg&q=75" alt="孫東指，現時進駐園區的企業機構有部分來自內地，但也充滿國際化元素。（港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881328_1_20261213104348.jpg?w=1200&ssl=1&quality=75" alt="孫東指，現時進駐園區的企業機構有部分來自內地，但也充滿國際化元素。（港台圖片）"></div>
 
 <p align="center"><em>孫東指，現時進駐園區的企業機構有部分來自內地，但也充滿國際化元素。（港台圖片）</em></p>
 
@@ -208,7 +236,7 @@
 
 2026-12-13 HKT 10:31
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881327_1_20261213103905.jpg&q=75" alt="習近平早上乘坐專機，到美國邁阿密，出席二十國集團領導人峰會。（新華社資料圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881327_1_20261213103905.jpg?w=1200&ssl=1&quality=75" alt="習近平早上乘坐專機，到美國邁阿密，出席二十國集團領導人峰會。（新華社資料圖片）"></div>
 
 <p align="center"><em>習近平早上乘坐專機，到美國邁阿密，出席二十國集團領導人峰會。（新華社資料圖片）</em></p>
 
@@ -242,12 +270,6 @@
 
 2026-12-13 HKT 10:05
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881325_2_20261213133848.jpg&q=75" alt="南京大屠殺死難者國家公祭儀式早上舉行。（新華社）"></div>
-
-<p align="center"><em>南京大屠殺死難者國家公祭儀式早上舉行。（新華社）</em></p>
-
-南京大屠殺死難者國家公祭儀式早上舉行。（新華社）
-
 南京早上舉行南京大屠殺死難者國家公祭儀式。 上午8時，侵華日軍南京大屠殺遇難同胞紀念館舉行升國旗和下半旗儀式。 公祭上午10時在紀念館集會廣場舉行。禮兵向公祭台敬獻了花圈。全體奏唱中華人民共和國國歌，全場向南京大屠殺死難者默哀。 出席的中央政治局委員、國務院副總理劉國中說，日本軍國主義餘毒未清，右翼勢力極盡歪曲甚至美化侵略罪行，篡改歷史教科書，向日本社會灌輸錯誤歷史觀，要堅持正確二戰史觀，堅決維護二戰勝利成果和戰後國際秩序，絕不允許日本右翼勢力開歷史倒車，絕不允許日本軍國主義死灰復燃堅，決防止和遏制新型軍國主義，堅定防守人類正義與和平，要更加堅定地推動構建人類命運共同體。 編輯：方潤南
 
 > 原文出處：[南京早上舉行南京大屠殺死難者國家公祭儀式](https://news.rthk.hk/rthk/ch/component/k2/1881325-20261213.htm)｜授權：版權屬香港電台（RTHK）所有及公眾
@@ -260,7 +282,7 @@
 
 2026-12-13 HKT 09:50
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881324_1_20261213095007.jpg&q=75" alt="黃色暴雨警告信號生效"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881324_1_20261213095007.jpg?w=1200&ssl=1&quality=75" alt="黃色暴雨警告信號生效"></div>
 
 <p align="center"><em>黃色暴雨警告信號生效</em></p>
 
@@ -278,7 +300,7 @@
 
 2026-12-13 HKT 09:47
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881323_1_20261213094718.jpg&q=75" alt="加拿大總理卡尼會見到訪的印度總理莫迪。（路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881323_1_20261213094718.jpg?w=1200&ssl=1&quality=75" alt="加拿大總理卡尼會見到訪的印度總理莫迪。（路透社）"></div>
 
 <p align="center"><em>加拿大總理卡尼會見到訪的印度總理莫迪。（路透社）</em></p>
 
@@ -298,7 +320,7 @@
 
 2026-12-13 HKT 09:44
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881322_4_20261213101520.jpg&q=75" alt="長沙灣道一個地盤發生工業意外，救護人員正在場拯救。（彭冠中攝）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881322_4_20261213101520.jpg?w=1200&ssl=1&quality=75" alt="長沙灣道一個地盤發生工業意外，救護人員正在場拯救。（彭冠中攝）"></div>
 
 <p align="center"><em>長沙灣道一個地盤發生工業意外，救護人員正在場拯救。（彭冠中攝）</em></p>
 
@@ -316,7 +338,7 @@
 
 2026-12-13 HKT 09:38
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881321_1_20261213093804.jpg&q=75" alt="天文台：短期內香港廣泛地區受大雨影響"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881321_1_20261213093804.jpg?w=1200&ssl=1&quality=75" alt="天文台：短期內香港廣泛地區受大雨影響"></div>
 
 <p align="center"><em>天文台：短期內香港廣泛地區受大雨影響</em></p>
 
@@ -334,7 +356,7 @@
 
 2026-12-13 HKT 08:54
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881319_2_20261213085606.jpg&q=75" alt="紀念館舉行升國旗和下半旗儀式。（央視新聞）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881319_2_20261213085606.jpg?w=1200&ssl=1&quality=75" alt="紀念館舉行升國旗和下半旗儀式。（央視新聞）"></div>
 
 <p align="center"><em>紀念館舉行升國旗和下半旗儀式。（央視新聞）</em></p>
 
@@ -366,7 +388,7 @@
 
 2026-12-13 HKT 08:17
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881317_1_20261213081746.jpg&q=75" alt="天文台料未來數小時本港部分地區雨勢較大"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881317_1_20261213081746.jpg?w=1200&ssl=1&quality=75" alt="天文台料未來數小時本港部分地區雨勢較大"></div>
 
 <p align="center"><em>天文台料未來數小時本港部分地區雨勢較大</em></p>
 
@@ -382,7 +404,7 @@
 
 2026-12-13 HKT 06:26
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881314_1_20261213062652.jpg&q=75" alt="以色列總理任命新任駐美大使"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881314_1_20261213062652.jpg?w=1200&ssl=1&quality=75" alt="以色列總理任命新任駐美大使"></div>
 
 <p align="center"><em>以色列總理任命新任駐美大使</em></p>
 
@@ -398,7 +420,7 @@
 
 2026-12-13 HKT 05:13
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881313_1_20261213051311.jpg&q=75" alt="有家屬到場迎接回來的親人。（路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881313_1_20261213051311.jpg?w=1200&ssl=1&quality=75" alt="有家屬到場迎接回來的親人。（路透社）"></div>
 
 <p align="center"><em>有家屬到場迎接回來的親人。（路透社）</em></p>
 
@@ -416,7 +438,7 @@
 
 2026-12-13 HKT 03:46
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881312_1_20261213034632.jpg&q=75" alt="在曼哈頓一場大型示威中，民眾手持印有梁傑財肖像的標語，呼籲終結暴力。（路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881312_1_20261213034632.jpg?w=1200&ssl=1&quality=75" alt="在曼哈頓一場大型示威中，民眾手持印有梁傑財肖像的標語，呼籲終結暴力。（路透社）"></div>
 
 <p align="center"><em>在曼哈頓一場大型示威中，民眾手持印有梁傑財肖像的標語，呼籲終結暴力。（路透社）</em></p>
 
@@ -436,7 +458,7 @@
 
 2026-12-13 HKT 03:43
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881311_1_20261213034349.jpg&q=75" alt="夏蘭特最後一擊炒高，曼城未能全取3分。（路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881311_1_20261213034349.jpg?w=1200&ssl=1&quality=75" alt="夏蘭特最後一擊炒高，曼城未能全取3分。（路透社）"></div>
 
 <p align="center"><em>夏蘭特最後一擊炒高，曼城未能全取3分。（路透社）</em></p>
 
@@ -456,7 +478,7 @@
 
 2026-12-13 HKT 03:09
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881310_1_20261213030935.jpg&q=75" alt="特朗普證實，星期五曾經與烏克蘭總統澤連斯基通話。（路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881310_1_20261213030935.jpg?w=1200&ssl=1&quality=75" alt="特朗普證實，星期五曾經與烏克蘭總統澤連斯基通話。（路透社）"></div>
 
 <p align="center"><em>特朗普證實，星期五曾經與烏克蘭總統澤連斯基通話。（路透社）</em></p>
 
@@ -476,11 +498,11 @@
 
 2026-12-13 HKT 01:25
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881309_1_20261213012541.jpg&q=75" alt="居民返回住所清理。（路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881309_1_20261213012541.jpg?w=1200&ssl=1&quality=75" alt="居民返回住所清理。（路透社）"></div>
 
 <p align="center"><em>居民返回住所清理。（路透社）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881309_2_20261213012541.jpg&q=75" alt="傷者送到貝爾格萊德的醫院治理。（路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881309_2_20261213012541.jpg?w=1200&ssl=1&quality=75" alt="傷者送到貝爾格萊德的醫院治理。（路透社）"></div>
 
 <p align="center"><em>傷者送到貝爾格萊德的醫院治理。（路透社）</em></p>
 
@@ -500,7 +522,7 @@
 
 2026-12-13 HKT 00:37
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881308_1_20261213003715.jpg&q=75" alt="普伊格德蒙特向數千名支持者發表演說。（路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881308_1_20261213003715.jpg?w=1200&ssl=1&quality=75" alt="普伊格德蒙特向數千名支持者發表演說。（路透社）"></div>
 
 <p align="center"><em>普伊格德蒙特向數千名支持者發表演說。（路透社）</em></p>
 
@@ -520,7 +542,7 @@
 
 2026-12-13 HKT 00:13
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881307_1_20261213001352.jpg&q=75" alt="安華乘坐馬來西亞東海岸鐵路列車。（新華社）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881307_1_20261213001352.jpg?w=1200&ssl=1&quality=75" alt="安華乘坐馬來西亞東海岸鐵路列車。（新華社）"></div>
 
 <p align="center"><em>安華乘坐馬來西亞東海岸鐵路列車。（新華社）</em></p>
 
@@ -540,7 +562,7 @@
 
 2026-12-13 HKT 00:10
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881306_1_20261212235613.jpg&q=75" alt="由於預算談判失敗，德韋弗提交辭呈。（路透社資料圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881306_1_20261212235613.jpg?w=1200&ssl=1&quality=75" alt="由於預算談判失敗，德韋弗提交辭呈。（路透社資料圖片）"></div>
 
 <p align="center"><em>由於預算談判失敗，德韋弗提交辭呈。（路透社資料圖片）</em></p>
 
@@ -560,7 +582,7 @@
 
 2026-12-12 HKT 23:17
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881305_1_20261212234837.jpg&q=75" alt="白宮官員透露，雙邊晚宴旨在作為回禮，答謝習近平上月在特朗普到深圳參加APEC峰會時，安排氣氛友好的午宴。(路透社資料圖片)"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881305_1_20261212234837.jpg?w=1200&ssl=1&quality=75" alt="白宮官員透露，雙邊晚宴旨在作為回禮，答謝習近平上月在特朗普到深圳參加APEC峰會時，安排氣氛友好的午宴。(路透社資料圖片)"></div>
 
 <p align="center"><em>白宮官員透露，雙邊晚宴旨在作為回禮，答謝習近平上月在特朗普到深圳參加APEC峰會時，安排氣氛友好的午宴。(路透社資料圖片)</em></p>
 
@@ -580,7 +602,7 @@
 
 2026-12-12 HKT 22:45
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881304_1_20261212225353.jpg&q=75" alt="爆炸波及範圍廣闊。（路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881304_1_20261212225353.jpg?w=1200&ssl=1&quality=75" alt="爆炸波及範圍廣闊。（路透社）"></div>
 
 <p align="center"><em>爆炸波及範圍廣闊。（路透社）</em></p>
 
@@ -598,7 +620,7 @@
 
 2026-12-12 HKT 21:57
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881303_1_20261212225208.jpg&q=75" alt="孫穎莎與王楚欽組合，在混雙決賽遇上林昀儒與鄭怡靜組合。（央視截圖）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881303_1_20261212225208.jpg?w=1200&ssl=1&quality=75" alt="孫穎莎與王楚欽組合，在混雙決賽遇上林昀儒與鄭怡靜組合。（央視截圖）"></div>
 
 <p align="center"><em>孫穎莎與王楚欽組合，在混雙決賽遇上林昀儒與鄭怡靜組合。（央視截圖）</em></p>
 
@@ -618,7 +640,7 @@
 
 2026-12-12 HKT 21:39
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881302_1_20261212213954.jpg&q=75" alt="爆炸導致當地大批居民受傷。（路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881302_1_20261212213954.jpg?w=1200&ssl=1&quality=75" alt="爆炸導致當地大批居民受傷。（路透社）"></div>
 
 <p align="center"><em>爆炸導致當地大批居民受傷。（路透社）</em></p>
 
@@ -636,7 +658,7 @@
 
 2026-12-12 HKT 20:53
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881300_1_20261212205817.jpg&q=75" alt="當局說消防已阻止火勢向其他區域蔓延，正逐家逐戶搜索。（路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881300_1_20261212205817.jpg?w=1200&ssl=1&quality=75" alt="當局說消防已阻止火勢向其他區域蔓延，正逐家逐戶搜索。（路透社）"></div>
 
 <p align="center"><em>當局說消防已阻止火勢向其他區域蔓延，正逐家逐戶搜索。（路透社）</em></p>
 
@@ -656,7 +678,7 @@
 
 2026-12-12 HKT 20:16
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881298_1_20261212203220.jpg&q=75" alt="爆炸現場附近社區有建築物內部嚴重受損。（路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881298_1_20261212203220.jpg?w=1200&ssl=1&quality=75" alt="爆炸現場附近社區有建築物內部嚴重受損。（路透社）"></div>
 
 <p align="center"><em>爆炸現場附近社區有建築物內部嚴重受損。（路透社）</em></p>
 
@@ -676,7 +698,7 @@
 
 2026-12-12 HKT 19:54
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881297_1_20261212195410.jpg&q=75" alt="許正宇表示，香港黃金中央清算及結算系統的試營運暢順。（港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881297_1_20261212195410.jpg?w=1200&ssl=1&quality=75" alt="許正宇表示，香港黃金中央清算及結算系統的試營運暢順。（港台圖片）"></div>
 
 <p align="center"><em>許正宇表示，香港黃金中央清算及結算系統的試營運暢順。（港台圖片）</em></p>
 
@@ -696,7 +718,7 @@
 
 2026-12-12 HKT 19:52
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881296_1_20261212204029.jpg&q=75" alt="公署表示，相關機構已通知受影響人士並採取補救措施。（港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881296_1_20261212204029.jpg?w=1200&ssl=1&quality=75" alt="公署表示，相關機構已通知受影響人士並採取補救措施。（港台圖片）"></div>
 
 <p align="center"><em>公署表示，相關機構已通知受影響人士並採取補救措施。（港台圖片）</em></p>
 
@@ -716,7 +738,7 @@
 
 2026-12-12 HKT 19:44
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881295_1_20261212194636.jpg&q=75" alt="當局進行救援，亦安排居民疏散。（路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881295_1_20261212194636.jpg?w=1200&ssl=1&quality=75" alt="當局進行救援，亦安排居民疏散。（路透社）"></div>
 
 <p align="center"><em>當局進行救援，亦安排居民疏散。（路透社）</em></p>
 
@@ -770,7 +792,7 @@
 
 2026-12-12 HKT 19:10
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881291_1_20261212191013.jpg&q=75" alt="海關共檢獲約16公斤懷疑大麻花及64支未完稅香煙，估計總市值約340萬元。（政府新聞處）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881291_1_20261212191013.jpg?w=1200&ssl=1&quality=75" alt="海關共檢獲約16公斤懷疑大麻花及64支未完稅香煙，估計總市值約340萬元。（政府新聞處）"></div>
 
 <p align="center"><em>海關共檢獲約16公斤懷疑大麻花及64支未完稅香煙，估計總市值約340萬元。（政府新聞處）</em></p>
 
@@ -788,7 +810,7 @@
 
 2026-12-12 HKT 18:56
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881290_1_20261212192128.jpg&q=75" alt="報道指萊特（圖）是內塔尼亞胡的盟友。（法新社資料圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881290_1_20261212192128.jpg?w=1200&ssl=1&quality=75" alt="報道指萊特（圖）是內塔尼亞胡的盟友。（法新社資料圖片）"></div>
 
 <p align="center"><em>報道指萊特（圖）是內塔尼亞胡的盟友。（法新社資料圖片）</em></p>
 
@@ -808,7 +830,7 @@
 
 2026-12-12 HKT 18:50
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881289_1_20261212191743.jpg&q=75" alt="法案先後獲眾議院及參議院通過。（法新社資料圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881289_1_20261212191743.jpg?w=1200&ssl=1&quality=75" alt="法案先後獲眾議院及參議院通過。（法新社資料圖片）"></div>
 
 <p align="center"><em>法案先後獲眾議院及參議院通過。（法新社資料圖片）</em></p>
 
@@ -828,7 +850,7 @@
 
 2026-12-12 HKT 18:22
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881287_1_20261212182202.jpg&q=75" alt="何珮玲在「樓宇安全周2026」開幕禮上致辭。（政府新聞處）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881287_1_20261212182202.jpg?w=1200&ssl=1&quality=75" alt="何珮玲在「樓宇安全周2026」開幕禮上致辭。（政府新聞處）"></div>
 
 <p align="center"><em>何珮玲在「樓宇安全周2026」開幕禮上致辭。（政府新聞處）</em></p>
 
@@ -848,7 +870,7 @@
 
 2026-12-12 HKT 17:41
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881286_1_20261212174154.jpg&q=75" alt="兩名男子因分別非法進口另類吸煙產品，於西九龍裁判法院分別被判即時監禁3個月。（港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881286_1_20261212174154.jpg?w=1200&ssl=1&quality=75" alt="兩名男子因分別非法進口另類吸煙產品，於西九龍裁判法院分別被判即時監禁3個月。（港台圖片）"></div>
 
 <p align="center"><em>兩名男子因分別非法進口另類吸煙產品，於西九龍裁判法院分別被判即時監禁3個月。（港台圖片）</em></p>
 
@@ -868,7 +890,7 @@
 
 2026-12-12 HKT 17:17
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881285_1_20261212172027.jpg&q=75" alt="炸藥廠在爆炸中幾乎被夷為平地，周邊大量民房嚴重受損。（路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881285_1_20261212172027.jpg?w=1200&ssl=1&quality=75" alt="炸藥廠在爆炸中幾乎被夷為平地，周邊大量民房嚴重受損。（路透社）"></div>
 
 <p align="center"><em>炸藥廠在爆炸中幾乎被夷為平地，周邊大量民房嚴重受損。（路透社）</em></p>
 
@@ -877,43 +899,3 @@
 塞爾維亞內務部應急管理部門負責人說，星期六凌晨首都貝爾格萊德郊區一間炸藥廠發生猛烈爆炸，有人死亡，另有約700人受傷，具體死亡人數尚未公布。 該名負責人在現場向傳媒表示，遇難者包括一名消防救援人員，炸藥廠在爆炸中幾乎被夷為平地，周邊大量民房嚴重受損，部分房屋坍塌，消防救援人員已阻止火勢向其他區域蔓延，正逐家逐戶搜尋有無人被困。 看守政府內務部長達契奇表示，仍存在再次發生爆炸的風險，有關部門正密切關注現場情況。 報道指炸藥廠所在的市鎮已宣布進入緊急狀態，當局安排居民疏散，多所學校已被用作臨時安置中心，救援工作正在進行。塞爾維亞檢察當局說，將授權有關部門調查爆炸事件。 編輯：羅宇光
 
 > 原文出處：[塞爾維亞炸藥廠爆炸增至約7百傷有人死亡　大批民房嚴重受損](https://news.rthk.hk/rthk/ch/component/k2/1881285-20261212.htm)｜授權：版權屬香港電台（RTHK）所有及公眾
-
-
----
-### 私隱公署接獲實惠通報疑遭黑客入侵　初步涉約134萬會員資料
-
-*2026-12-12 16:59*
-
-私隱公署接獲實惠通報疑遭黑客入侵 初步涉約134萬會員資料
-
-2026-12-12 HKT 16:59
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881284_2_20261212171527.jpg&q=75" alt="私隱專員公署表示，上月18日接獲實惠集團有限公司通報，表示於11月9日發現懷疑遭黑客入侵。"></div>
-
-<p align="center"><em>私隱專員公署表示，上月18日接獲實惠集團有限公司通報，表示於11月9日發現懷疑遭黑客入侵。</em></p>
-
-私隱專員公署表示，上月18日接獲實惠集團有限公司通報，表示於11月9日發現懷疑遭黑客入侵。
-
-個人資料私隱專員公署表示，上月18日接獲實惠集團有限公司通報，表示於11月9日發現懷疑遭黑客入侵，會員帳戶資料在未授權下被更改。初步資料顯示，事故可能影響接近134萬名會員的個人資料，會員姓名、電郵地址及會員編號可能受影響，有18名會員的電話號碼及地址亦可能受影響。機構已通知所有受影響人士並採取補救措施，停止所有API服務並關閉相關平台。 有會員上月20日收到集團有限公司電郵，指近日發現供應商提供的平台懷疑遭黑客入侵，導致系統曾遭未經授權人士存取部分資料。集團已採取額外保安措施，個別帳戶可能因系統偵測到可疑活動而觸發額外安全保護機制，被暫時鎖定或收到密碼重設通知，又提醒客人密切留意帳戶有否任何未經授權的操作。 另外，Pricerite Home Limited 於上月9日亦就資料外洩事故通報公署，受影響人數仍有待確定，初步資料顯示，涉及的個人資料可能包括姓名、電話號碼、地址、購物日期、購買貨品詳情及購物金額。事故起因仍有待確定，機構已通知所有受影響人士，並採取補救措施，聘用第三方網絡安全公司對電腦系統進行全面的掃描及調查。 編輯：汪溟曦
-
-> 原文出處：[私隱公署接獲實惠通報疑遭黑客入侵　初步涉約134萬會員資料](https://news.rthk.hk/rthk/ch/component/k2/1881284-20261212.htm)｜授權：版權屬香港電台（RTHK）所有及公眾
-
-
----
-### 塞爾維亞首都郊區發生爆炸約3百人傷　部分房屋窗戶破損
-
-*2026-12-12 16:13*
-
-塞爾維亞首都郊區發生爆炸約3百人傷 部分房屋窗戶破損
-
-2026-12-12 HKT 16:13
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881281_1_20261212161306.jpg&q=75" alt="懷疑發生爆炸的現場有建築物起火，冒出濃煙。（路透社）"></div>
-
-<p align="center"><em>懷疑發生爆炸的現場有建築物起火，冒出濃煙。（路透社）</em></p>
-
-懷疑發生爆炸的現場有建築物起火，冒出濃煙。（路透社）
-
-塞爾維亞廣播電視台引述貝爾格萊德急救中心消息報道，首都貝爾格萊德西南郊區巴里奇地區，當地星期六凌晨發生爆炸，造成約300人受傷。 綜合當地多家傳媒報道，事發時巴里奇地區至少發生4次爆炸，第一次發生於3時半左右，貝爾格萊德市區及周邊多處的居民都感受到明顯震動，事發地點附近部分房屋的窗戶破損，局部地區斷電。事故原因暫未確定。 塞爾維亞共和國報引述非官方消息報道，爆炸懷疑發生在巴里奇一間軍工企業廠區內，但未得到官方證實。目前警方、消防及急救人員已趕到現場。 編輯：羅宇光
-
-> 原文出處：[塞爾維亞首都郊區發生爆炸約3百人傷　部分房屋窗戶破損](https://news.rthk.hk/rthk/ch/component/k2/1881281-20261212.htm)｜授權：版權屬香港電台（RTHK）所有及公眾

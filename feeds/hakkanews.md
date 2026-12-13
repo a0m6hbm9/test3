@@ -118,7 +118,7 @@
 
 <p align="center"><em>【寫客文】有智慧个草</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-06-file-1793968671.webp&q=75" alt="【寫客文】新屋海脣个蚵螺石同海客文化"></div>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-06-file-1793968671.webp?w=800&ssl=1&quality=75" alt="【寫客文】新屋海脣个蚵螺石同海客文化"></div>
 
 <p align="center"><em>【寫客文】新屋海脣个蚵螺石同海客文化</em></p>
 
@@ -337,6 +337,14 @@
 勞動部勞動法令查詢系統 – 《受聘僱從事就業服務法第四十六條第一項第八款至第十一款規定工作之外國人臨時安置作業要點》 勞動部 – 【聲明】有關外界關切疑似涉毒移工安置與離境一事，勞動部說明 法務部全國法規資料庫 – 《就業服務法》
 
 【錯誤】網傳外籍人士來台福利數不完？台灣人變次等公民？不實圖卡！多數福利有資格或特定職業限制 【易誤解】移工提告公司雇主須幫忙支付律師費、翻譯費？無相關規定！費用支付須依訴訟結果決定
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-file-1796975292.webp?w=800&ssl=1&quality=75" alt="產學聯手！客傳會攜手屏科大、台師大簽MOU 六堆錄音室成學生實作基地"></div>
+
+<p align="center"><em>產學聯手！客傳會攜手屏科大、台師大簽MOU 六堆錄音室成學生實作基地</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-1-1.webp&q=75" alt="稀有冬候鳥「白額雁」報到 成群現蹤高雄茄萣濕地"></div>
+
+<p align="center"><em>稀有冬候鳥「白額雁」報到 成群現蹤高雄茄萣濕地</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-fb.webp&q=75" alt="搶救腦中風就打119！醫師：觀望、自駕送醫都是NG行為"></div>
 
@@ -562,6 +570,10 @@
 
 不過蕭新煌也坦言，語言復振的速度很慢，目前老人家講客語沒有問題，小孩在學校也透過鄉土教學慢慢學母語，流失最嚴重的是中年人，至於推動「客語家庭」，他認為要好好思考作法，不要用強制性的。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-file-1796975292.webp&q=75" alt="產學聯手！客傳會攜手屏科大、台師大簽MOU 六堆錄音室成學生實作基地"></div>
+
+<p align="center"><em>產學聯手！客傳會攜手屏科大、台師大簽MOU 六堆錄音室成學生實作基地</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-2.webp&q=65" alt="全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠"></div>
 
 <p align="center"><em>全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠</em></p>
@@ -755,6 +767,10 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-10-file-1791621186.webp&q=75" alt="國慶表演搜救人員從空而降 雷虎小組彩煙震撼衝場【圖輯】"></div>
 
 <p align="center"><em>國慶表演搜救人員從空而降 雷虎小組彩煙震撼衝場【圖輯】</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-file-1796975292.webp&q=75" alt="產學聯手！客傳會攜手屏科大、台師大簽MOU 六堆錄音室成學生實作基地"></div>
+
+<p align="center"><em>產學聯手！客傳會攜手屏科大、台師大簽MOU 六堆錄音室成學生實作基地</em></p>
 
 > 原文出處：[「台灣全民安全包」橘黑雙款亮相　全家、全聯、萬家福18日起預購](https://hakkanews.tw/2026/12/11/317374/)｜授權：版權屬客家公共傳播基金會及公眾
 
@@ -1163,6 +1179,8 @@
 ### 產學聯手！客傳會攜手屏科大、台師大簽MOU　六堆錄音室成學生實作基地
 
 *2026-12-11 16:12｜更新：2026-12-11 20:16*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-file-1796975292.webp&q=75)
 
 【莊勝鴻／屏東報導】客家公共傳播基金會與屏東科技大學客家文化產業研究所、客家產業研究中心，及台灣師範大學文學院客語與客家文化教學研究中心，今天共同簽署「學術合作交流備忘錄」，客傳會董事長宋廷棟表示，屏科大及台師大在客家發展上都有卓著貢獻，這次簽約象徵各方展開產學合作的意願，兩校不僅能成為客傳會在學術上的後盾，客傳會也能成為學生實習合作的場域，讓客家發展能更深入都會及傳統客庄。
 
@@ -1792,6 +1810,10 @@
 
 <p align="center"><em>孟加拉創數十年最嚴重麻疹疫情 逾500名兒童死亡</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-file-1796975292.webp&q=75" alt="產學聯手！客傳會攜手屏科大、台師大簽MOU 六堆錄音室成學生實作基地"></div>
+
+<p align="center"><em>產學聯手！客傳會攜手屏科大、台師大簽MOU 六堆錄音室成學生實作基地</em></p>
+
 > 原文出處：[網傳新病毒爆發？疾管署澄清「未偵測到」勿過度恐慌](https://hakkanews.tw/2026/12/11/317307/)｜授權：版權屬客家公共傳播基金會及公眾
 
 
@@ -2036,6 +2058,10 @@
 
 <p align="center"><em>伯公照護站用繪本陪伴長輩 86歲阿公愛上變裝秀找回笑容</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-file-1796975292.webp&q=75" alt="產學聯手！客傳會攜手屏科大、台師大簽MOU 六堆錄音室成學生實作基地"></div>
+
+<p align="center"><em>產學聯手！客傳會攜手屏科大、台師大簽MOU 六堆錄音室成學生實作基地</em></p>
+
 > 原文出處：[山邊媽祖12/12淡水老街遶境開放鑽轎腳　交通管制一次看](https://hakkanews.tw/2026/12/10/317255/)｜授權：版權屬客家公共傳播基金會及公眾
 
 
@@ -2248,6 +2274,10 @@
 
 <p align="center"><em>串聯全台文化據點！百大基地推跨館活化 各界齊聚蕭如松園區</em></p>
 
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-file-1796975292.webp?w=800&ssl=1&quality=75" alt="產學聯手！客傳會攜手屏科大、台師大簽MOU 六堆錄音室成學生實作基地"></div>
+
+<p align="center"><em>產學聯手！客傳會攜手屏科大、台師大簽MOU 六堆錄音室成學生實作基地</em></p>
+
 > 原文出處：[台灣紅龍果登上日本小學營養午餐　茨城縣590名師生讚清甜爽口](https://hakkanews.tw/2026/12/11/317308/)｜授權：版權屬客家公共傳播基金會及公眾
 
 
@@ -2340,6 +2370,10 @@
 
 <p align="center"><em>移除23萬綠鬣蜥防治初見成效！烏溪、古坑等地仍須持續監測</em></p>
 
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-file-1796975292.webp?w=800&ssl=1&quality=75" alt="產學聯手！客傳會攜手屏科大、台師大簽MOU 六堆錄音室成學生實作基地"></div>
+
+<p align="center"><em>產學聯手！客傳會攜手屏科大、台師大簽MOU 六堆錄音室成學生實作基地</em></p>
+
 > 原文出處：[稀有冬候鳥「白額雁」報到　成群現蹤高雄茄萣濕地](https://hakkanews.tw/2026/12/11/317326/)｜授權：版權屬客家公共傳播基金會及公眾
 
 
@@ -2394,6 +2428,10 @@ LINE – 相簿內容使用協議 同意提供相簿項目資訊後可以使用�
 
 【假LINE】要照著影片做LINE隱私設定才不會被入侵？謠言！ 【錯誤】七大Line假好友？竊取隱私與個資且不讓群組管理員刪除？不實謠言！ 【查證】LINE將於2026年底刪除「僅連結臉書、未綁定電話」的帳號？官方證實與3步驟綁定教學
 
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-file-1796975292.webp?w=800&ssl=1&quality=75" alt="產學聯手！客傳會攜手屏科大、台師大簽MOU 六堆錄音室成學生實作基地"></div>
+
+<p align="center"><em>產學聯手！客傳會攜手屏科大、台師大簽MOU 六堆錄音室成學生實作基地</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-fb.webp&q=75" alt="搶救腦中風就打119！醫師：觀望、自駕送醫都是NG行為"></div>
 
 <p align="center"><em>搶救腦中風就打119！醫師：觀望、自駕送醫都是NG行為</em></p>
@@ -2402,7 +2440,7 @@ LINE – 相簿內容使用協議 同意提供相簿項目資訊後可以使用�
 
 <p align="center"><em>高雄眷村齊點燈！醒村12公尺耶誕樹 黃埔新村推星空電影院</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-2026google.webp&q=75" alt="2026台灣Google竄升搜尋榜 世足排第1、黃仁勳只排第9"></div>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-2026google.webp?w=800&ssl=1&quality=75" alt="2026台灣Google竄升搜尋榜 世足排第1、黃仁勳只排第9"></div>
 
 <p align="center"><em>2026台灣Google竄升搜尋榜 世足排第1、黃仁勳只排第9</em></p>
 
@@ -2414,11 +2452,11 @@ LINE – 相簿內容使用協議 同意提供相簿項目資訊後可以使用�
 
 <p align="center"><em>2027年健康幣擴大兌換通路 有望納入旅宿業、連鎖店</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-1-1.webp&q=75" alt="12/16雙城論壇登場簽署時尚合作MOU 陸委會：同意上海副市長訪台"></div>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-1-1.webp?w=800&ssl=1&quality=75" alt="12/16雙城論壇登場簽署時尚合作MOU 陸委會：同意上海副市長訪台"></div>
 
 <p align="center"><em>12/16雙城論壇登場簽署時尚合作MOU 陸委會：同意上海副市長訪台</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796729390050.webp&q=75" alt="【易誤解】網傳美民調僅11%支持出兵、不值得為台開戰的報導？去脈絡標題！77%受訪者支持不同形式援台"></div>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1796729390050.webp?w=800&ssl=1&quality=75" alt="【易誤解】網傳美民調僅11%支持出兵、不值得為台開戰的報導？去脈絡標題！77%受訪者支持不同形式援台"></div>
 
 <p align="center"><em>【易誤解】網傳美民調僅11%支持出兵、不值得為台開戰的報導？去脈絡標題！77%受訪者支持不同形式援台</em></p>
 
@@ -2426,7 +2464,7 @@ LINE – 相簿內容使用協議 同意提供相簿項目資訊後可以使用�
 
 <p align="center"><em>桃園市民卡乘車碼可搭桃捷 轉乘公車享優惠</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-file-1796719009.webp&q=75" alt="客家老山歌與平埔歌謠共樂 〈山線尋客〉12/10國家音樂廳首演"></div>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-file-1796719009.webp?w=800&ssl=1&quality=75" alt="客家老山歌與平埔歌謠共樂 〈山線尋客〉12/10國家音樂廳首演"></div>
 
 <p align="center"><em>客家老山歌與平埔歌謠共樂 〈山線尋客〉12/10國家音樂廳首演</em></p>
 
@@ -2438,7 +2476,7 @@ LINE – 相簿內容使用協議 同意提供相簿項目資訊後可以使用�
 
 <p align="center"><em>漲！北北基計程車明年4月起跳價「100元」、夜間加收費「30元」</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-1.webp&q=75" alt="今晚變天！兩波鋒面接力報到 週四北台灣明顯轉涼"></div>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-1.webp?w=800&ssl=1&quality=75" alt="今晚變天！兩波鋒面接力報到 週四北台灣明顯轉涼"></div>
 
 <p align="center"><em>今晚變天！兩波鋒面接力報到 週四北台灣明顯轉涼</em></p>
 
@@ -2500,11 +2538,15 @@ LINE – 相簿內容使用協議 同意提供相簿項目資訊後可以使用�
 
 <p align="center"><em>高雄眷村齊點燈！醒村12公尺耶誕樹 黃埔新村推星空電影院</em></p>
 
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-file-1796975292.webp?w=800&ssl=1&quality=75" alt="產學聯手！客傳會攜手屏科大、台師大簽MOU 六堆錄音室成學生實作基地"></div>
+
+<p align="center"><em>產學聯手！客傳會攜手屏科大、台師大簽MOU 六堆錄音室成學生實作基地</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-fb.webp&q=75" alt="搶救腦中風就打119！醫師：觀望、自駕送醫都是NG行為"></div>
 
 <p align="center"><em>搶救腦中風就打119！醫師：觀望、自駕送醫都是NG行為</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-2026google.webp&q=75" alt="2026台灣Google竄升搜尋榜 世足排第1、黃仁勳只排第9"></div>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-2026google.webp?w=800&ssl=1&quality=75" alt="2026台灣Google竄升搜尋榜 世足排第1、黃仁勳只排第9"></div>
 
 <p align="center"><em>2026台灣Google竄升搜尋榜 世足排第1、黃仁勳只排第9</em></p>
 
@@ -2516,11 +2558,11 @@ LINE – 相簿內容使用協議 同意提供相簿項目資訊後可以使用�
 
 <p align="center"><em>2027年健康幣擴大兌換通路 有望納入旅宿業、連鎖店</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-1-1.webp&q=75" alt="12/16雙城論壇登場簽署時尚合作MOU 陸委會：同意上海副市長訪台"></div>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-1-1.webp?w=800&ssl=1&quality=75" alt="12/16雙城論壇登場簽署時尚合作MOU 陸委會：同意上海副市長訪台"></div>
 
 <p align="center"><em>12/16雙城論壇登場簽署時尚合作MOU 陸委會：同意上海副市長訪台</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796729390050.webp&q=75" alt="【易誤解】網傳美民調僅11%支持出兵、不值得為台開戰的報導？去脈絡標題！77%受訪者支持不同形式援台"></div>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1796729390050.webp?w=800&ssl=1&quality=75" alt="【易誤解】網傳美民調僅11%支持出兵、不值得為台開戰的報導？去脈絡標題！77%受訪者支持不同形式援台"></div>
 
 <p align="center"><em>【易誤解】網傳美民調僅11%支持出兵、不值得為台開戰的報導？去脈絡標題！77%受訪者支持不同形式援台</em></p>
 
@@ -2528,7 +2570,7 @@ LINE – 相簿內容使用協議 同意提供相簿項目資訊後可以使用�
 
 <p align="center"><em>桃園市民卡乘車碼可搭桃捷 轉乘公車享優惠</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-file-1796719009.webp&q=75" alt="客家老山歌與平埔歌謠共樂 〈山線尋客〉12/10國家音樂廳首演"></div>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-file-1796719009.webp?w=800&ssl=1&quality=75" alt="客家老山歌與平埔歌謠共樂 〈山線尋客〉12/10國家音樂廳首演"></div>
 
 <p align="center"><em>客家老山歌與平埔歌謠共樂 〈山線尋客〉12/10國家音樂廳首演</em></p>
 
@@ -2540,7 +2582,7 @@ LINE – 相簿內容使用協議 同意提供相簿項目資訊後可以使用�
 
 <p align="center"><em>漲！北北基計程車明年4月起跳價「100元」、夜間加收費「30元」</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-1.webp&q=75" alt="今晚變天！兩波鋒面接力報到 週四北台灣明顯轉涼"></div>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-1.webp?w=800&ssl=1&quality=75" alt="今晚變天！兩波鋒面接力報到 週四北台灣明顯轉涼"></div>
 
 <p align="center"><em>今晚變天！兩波鋒面接力報到 週四北台灣明顯轉涼</em></p>
 
@@ -2638,6 +2680,10 @@ LINE – 相簿內容使用協議 同意提供相簿項目資訊後可以使用�
 
 <p align="center"><em>不斷更新！屏東全縣、美濃、旗山、茂林 嘉義5鄉下午停班課</em></p>
 
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-file-1796975292.webp?w=800&ssl=1&quality=75" alt="產學聯手！客傳會攜手屏科大、台師大簽MOU 六堆錄音室成學生實作基地"></div>
+
+<p align="center"><em>產學聯手！客傳會攜手屏科大、台師大簽MOU 六堆錄音室成學生實作基地</em></p>
+
 > 原文出處：[高雄直飛神戶明元旦開航　市民免費遊萌黃之館、風見雞之館等4景點](https://hakkanews.tw/2026/12/10/317227/)｜授權：版權屬客家公共傳播基金會及公眾
 
 
@@ -2712,6 +2758,10 @@ LINE – 相簿內容使用協議 同意提供相簿項目資訊後可以使用�
 
 <p align="center"><em>蓋定了！高鐵宜蘭段引反對聲浪 交通部：一定往前走</em></p>
 
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-file-1796975292.webp?w=800&ssl=1&quality=75" alt="產學聯手！客傳會攜手屏科大、台師大簽MOU 六堆錄音室成學生實作基地"></div>
+
+<p align="center"><em>產學聯手！客傳會攜手屏科大、台師大簽MOU 六堆錄音室成學生實作基地</em></p>
+
 > 原文出處：[北捷閘門新增紅綠通行燈　國父紀念館站、市政府站啟用](https://hakkanews.tw/2026/12/10/317193/)｜授權：版權屬客家公共傳播基金會及公眾
 
 
@@ -2758,7 +2808,7 @@ LINE – 相簿內容使用協議 同意提供相簿項目資訊後可以使用�
 
 <p align="center"><em>2027年健康幣擴大兌換通路 有望納入旅宿業、連鎖店</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-1.webp&q=75" alt="今晚變天！兩波鋒面接力報到 週四北台灣明顯轉涼"></div>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-1.webp?w=800&ssl=1&quality=75" alt="今晚變天！兩波鋒面接力報到 週四北台灣明顯轉涼"></div>
 
 <p align="center"><em>今晚變天！兩波鋒面接力報到 週四北台灣明顯轉涼</em></p>
 
@@ -2805,6 +2855,10 @@ LINE – 相簿內容使用協議 同意提供相簿項目資訊後可以使用�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-1-3.webp&q=75" alt="不斷更新／週五放假有望？薔琵來襲全台停班停課一次看"></div>
 
 <p align="center"><em>不斷更新／週五放假有望？薔琵來襲全台停班停課一次看</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-file-1796975292.webp?w=800&ssl=1&quality=75" alt="產學聯手！客傳會攜手屏科大、台師大簽MOU 六堆錄音室成學生實作基地"></div>
+
+<p align="center"><em>產學聯手！客傳會攜手屏科大、台師大簽MOU 六堆錄音室成學生實作基地</em></p>
 
 > 原文出處：[北台灣濕涼有感！一週3波東北季風　僅13日、16日短暫回溫](https://hakkanews.tw/2026/12/10/317114/)｜授權：版權屬客家公共傳播基金會及公眾
 
@@ -3565,6 +3619,10 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-20-f6d1f32850c53b27a3148536ed978733-e1784538017968.webp&q=75" alt="小琉球2遊客觸摸海龜遭逮 海巡：最重可罰30萬"></div>
 
 <p align="center"><em>小琉球2遊客觸摸海龜遭逮 海巡：最重可罰30萬</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-file-1796975292.webp?w=800&ssl=1&quality=75" alt="產學聯手！客傳會攜手屏科大、台師大簽MOU 六堆錄音室成學生實作基地"></div>
+
+<p align="center"><em>產學聯手！客傳會攜手屏科大、台師大簽MOU 六堆錄音室成學生實作基地</em></p>
 
 > 原文出處：[12月新制！飛機上禁用「電子煙、加熱菸」　最重可罰15萬](https://hakkanews.tw/2026/12/01/315279/)｜授權：版權屬客家公共傳播基金會及公眾
 
@@ -4638,7 +4696,7 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 湯頌君提醒，最近已進入中風高風險期，「在這1、2週，全國都能感受到」，像昨天凌晨接到院內照會電話，便提到當時腦中風加護病床已滿，照會個案只能先轉到其他加護病房。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-1.webp&q=75" alt="今晚變天！兩波鋒面接力報到 週四北台灣明顯轉涼"></div>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-1.webp?w=800&ssl=1&quality=75" alt="今晚變天！兩波鋒面接力報到 週四北台灣明顯轉涼"></div>
 
 <p align="center"><em>今晚變天！兩波鋒面接力報到 週四北台灣明顯轉涼</em></p>
 
@@ -4700,6 +4758,10 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <p align="center"><em>林口長庚年賺37.26億！連9年坐穩「最賺醫院」寶座</em></p>
 
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-file-1796975292.webp?w=800&ssl=1&quality=75" alt="產學聯手！客傳會攜手屏科大、台師大簽MOU 六堆錄音室成學生實作基地"></div>
+
+<p align="center"><em>產學聯手！客傳會攜手屏科大、台師大簽MOU 六堆錄音室成學生實作基地</em></p>
+
 > 原文出處：[搶救腦中風就打119！醫師：觀望、自駕送醫都是NG行為](https://hakkanews.tw/2026/12/09/317063/)｜授權：版權屬客家公共傳播基金會及公眾
 
 
@@ -4758,6 +4820,10 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <p align="center"><em>免出門也能用敬老愛心卡！新竹縣推「委託代買」開放申請</em></p>
 
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-file-1796975292.webp?w=800&ssl=1&quality=75" alt="產學聯手！客傳會攜手屏科大、台師大簽MOU 六堆錄音室成學生實作基地"></div>
+
+<p align="center"><em>產學聯手！客傳會攜手屏科大、台師大簽MOU 六堆錄音室成學生實作基地</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-file-1796972130.webp&q=75" alt="你「中召」了嗎？國軍教召新制「1年1次連訓4年」明年上路"></div>
 
 <p align="center"><em>你「中召」了嗎？國軍教召新制「1年1次連訓4年」明年上路</em></p>
@@ -4774,7 +4840,7 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <p align="center"><em>高雄眷村齊點燈！醒村12公尺耶誕樹 黃埔新村推星空電影院</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-2026google.webp&q=75" alt="2026台灣Google竄升搜尋榜 世足排第1、黃仁勳只排第9"></div>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-2026google.webp?w=800&ssl=1&quality=75" alt="2026台灣Google竄升搜尋榜 世足排第1、黃仁勳只排第9"></div>
 
 <p align="center"><em>2026台灣Google竄升搜尋榜 世足排第1、黃仁勳只排第9</em></p>
 
@@ -4880,6 +4946,10 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <p align="center"><em>400年尋金航路解密！黃金博物館推特展 日本純金大判亮相</em></p>
 
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-file-1796975292.webp?w=800&ssl=1&quality=75" alt="產學聯手！客傳會攜手屏科大、台師大簽MOU 六堆錄音室成學生實作基地"></div>
+
+<p align="center"><em>產學聯手！客傳會攜手屏科大、台師大簽MOU 六堆錄音室成學生實作基地</em></p>
+
 > 原文出處：[淡江大橋通車後首場跨年　「20:27」施放13分14秒超廣角煙火](https://hakkanews.tw/2026/12/07/316500/)｜授權：版權屬客家公共傳播基金會及公眾
 
 
@@ -4940,7 +5010,7 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <p align="center"><em>台中跨年水湳登場 美秀集團「跨後第一唱」預告新年充滿搖滾</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-file-1796719009.webp&q=75" alt="客家老山歌與平埔歌謠共樂 〈山線尋客〉12/10國家音樂廳首演"></div>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-file-1796719009.webp?w=800&ssl=1&quality=75" alt="客家老山歌與平埔歌謠共樂 〈山線尋客〉12/10國家音樂廳首演"></div>
 
 <p align="center"><em>客家老山歌與平埔歌謠共樂 〈山線尋客〉12/10國家音樂廳首演</em></p>
 
@@ -5470,7 +5540,7 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2024%2F04%2Fhakkanews.tw-2024-04-19_10-36-22_368090-jpg.webp&q=75)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-file-1796719009.webp&q=75" alt="客家老山歌與平埔歌謠共樂 〈山線尋客〉12/10國家音樂廳首演"></div>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-file-1796719009.webp?w=800&ssl=1&quality=75" alt="客家老山歌與平埔歌謠共樂 〈山線尋客〉12/10國家音樂廳首演"></div>
 
 <p align="center"><em>客家老山歌與平埔歌謠共樂 〈山線尋客〉12/10國家音樂廳首演</em></p>
 
@@ -5626,7 +5696,11 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <p align="center"><em>客語漸失、客家仍在！蕭新煌修正鍾老名言：台灣政策讓認同逆勢成長</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-file-1796719009.webp&q=75" alt="客家老山歌與平埔歌謠共樂 〈山線尋客〉12/10國家音樂廳首演"></div>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-file-1796975292.webp?w=800&ssl=1&quality=75" alt="產學聯手！客傳會攜手屏科大、台師大簽MOU 六堆錄音室成學生實作基地"></div>
+
+<p align="center"><em>產學聯手！客傳會攜手屏科大、台師大簽MOU 六堆錄音室成學生實作基地</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-file-1796719009.webp?w=800&ssl=1&quality=75" alt="客家老山歌與平埔歌謠共樂 〈山線尋客〉12/10國家音樂廳首演"></div>
 
 <p align="center"><em>客家老山歌與平埔歌謠共樂 〈山線尋客〉12/10國家音樂廳首演</em></p>
 

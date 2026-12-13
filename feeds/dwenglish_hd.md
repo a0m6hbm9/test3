@@ -1,3 +1,23 @@
+### Ukrainian steel town in dire straits as Russia's war grinds on
+
+*2026-12-13 06:48*
+
+Kryvyi Rih was once an industrial powerhouse, but key production sites are shutting down amid Russia's relentless attacks. What does this mean for the city's residents?
+
+> 原文出處：[Ukrainian steel town in dire straits as Russia's war grinds on](https://www.dw.com/en/ukrainian-steel-town-in-dire-straits-as-russia-s-war-grinds-on/a-80193361?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+### India: Escaped tiger recaptured after days on the loose
+
+*2026-12-13 06:47*
+
+A dayslong search for an escaped tiger using drones and even elephants has been successful. The prodigal animal is now in the care of vets.
+
+> 原文出處：[India: Escaped tiger recaptured after days on the loose](https://www.dw.com/en/india-escaped-tiger-recaptured-after-days-on-the-loose/a-80211086?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ### Australia: Two dead, three critical after Sydney music festival
 
 *2026-12-13 05:15*
@@ -175,26 +195,6 @@ Former Catalan leader Carles Puigdemont has returned to Spain after nearly a dec
 Marine Le Pen, head of the right-populist National Rally party, is topping the polls ahead of France's 2027 presidential election. What has happened to the "cordon" that prevented collaboration with the far right?
 
 > 原文出處：[Nationalist gains in Germany and Spain embolden France's Le Pen and RN](https://www.dw.com/en/nationalist-gains-in-germany-and-spain-embolden-france-s-le-pen-and-rn/a-80173387?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-### El Niño has hit hard from California to the Amazon — and it's not over
-
-*2026-12-12 05:37*
-
-As El Niño persists, its impacts multiply. Some of the latest include flooding in California and shrinking rivers in the Amazon.
-
-> 原文出處：[El Niño has hit hard from California to the Amazon — and it's not over](https://www.dw.com/en/el-ni%C3%B1o-has-hit-hard-from-california-to-the-amazon-and-it-s-not-over/a-80191976?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-### Ryanair data breach exposes personal details of 500,000 passengers
-
-*2026-12-12 03:45*
-
-A cyberattack on a third-party payment provider exposed the personal information of hundreds of thousands of Ryanair customers. Two other European airlines also reported data breaches.
-
-> 原文出處：[Ryanair data breach exposes personal details of 500,000 passengers](https://www.dw.com/en/ryanair-data-breach-exposes-personal-details-of-500-000-passengers/a-80206375?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

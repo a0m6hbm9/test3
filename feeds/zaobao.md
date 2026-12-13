@@ -1,3 +1,153 @@
+### 15次伪造医疗收据 39岁女子图骗近2万元保险金被捕
+
+*2026-12-13 14:37*
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/56f67b4dfa7c729817a27f593c927eb978de3d941da5b12b7f2294bab2865d5d?w=800&ssl=1&quality=75" alt="一名女子向一家保险公司提交15份虚假医疗保险索赔，涉及五家医疗机构，索赔总额为1万9226元5角7分。她星期一（12月14日）将被控上法庭。 （示意图／iStock）"></div>
+
+<p align="center"><em>一名女子向一家保险公司提交15份虚假医疗保险索赔，涉及五家医疗机构，索赔总额为1万9226元5角7分。她星期一（12月14日）将被控上法庭。 （示意图／iStock）</em></p>
+
+涉嫌伪造文件，向保险公司提交15份总额近2万元的虚假索赔，并骗得其中约6567元赔偿，39岁女子星期一（12月14日）将被控上法庭。
+
+警方星期天（13日）发文告说，6月8日接获报案，指女子在2019年3月1日至2026年2月25日期间，向一家保险公司提交15份虚假医疗保险索赔，涉及五家医疗机构，索赔总额为1万9226元5角7分。
+
+调查发现，女子伪造医疗机构开出的发票和收据，作为虚假索赔的证明文件，并从保险公司骗取6567元5角5分的赔偿。
+
+女子星期一将面对15项伪造文件以欺骗他人的控状，其中四项抵触《刑事法典》第468节条文，另外11项则抵触《1871年刑事法典》第468节条文。一旦罪成，她可被判坐牢最长10年，或罚款。
+
+警方提醒公众，保险诈骗是严重罪行，会损害保险制度的诚信。保险公司与执法部门会紧密合作，侦查和调查虚假索赔活动。任何人若涉及提交虚假或伪造文件、提出虚假保险索赔，或协助相关活动，都将依法处理。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2cf4079a15d5443bb202c44cbea1e9faa26a212a951f7d324777eba335ac65d5?w=800&ssl=1&quality=75" alt="工料测量师提交假报价单 男女两人将被控"></div>
+
+<p align="center"><em>工料测量师提交假报价单 男女两人将被控</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/603f90af141f2580e6b1d9b9b730f2ed236eb7b5bfa507221906935cd0a6a5dc?w=800&ssl=1&quality=75" alt="花旗接20造假申请 误批数十万元贷款"></div>
+
+<p align="center"><em>花旗接20造假申请 误批数十万元贷款</em></p>
+
+> 原文出處：[15次伪造医疗收据 39岁女子图骗近2万元保险金被捕](https://www.zaobao.com.sg/news/singapore/story20261213-10146590)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
+
+
+---
+### 发育退化确诊罕病 17岁少女离世
+
+*2026-12-13 14:25*
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/3b264954832fe1aad83c4546886f321af445f2aebb31d6f3426969611105a486?w=800&ssl=1&quality=75" alt="吴芯芳的葬礼布置得五彩缤纷。 （受访者提供）"></div>
+
+<p align="center"><em>吴芯芳的葬礼布置得五彩缤纷。 （受访者提供）</em></p>
+
+少女2岁起出现发育退化，逐步丧失说话、行动和自主呼吸能力，15岁生日前才确诊全球发病率仅约百万分之一的罕见病，最终未能撑到成年就离世。家人特地将灵堂布置得五彩缤纷，为她梳妆打扮，送她最后一程。
+
+吴芯芳出生时与一般健康婴儿无异，早期发育甚至比姐姐吴歆恩还要快。不过到了2岁时，她开始出现发育退化的迹象，先是向后爬行、持续哭闹打头，逐渐丧失坐立能力，身体变得软弱无力。
+
+家人为吴芯芳辗转求医，也尝试过中医和脑部训练，但都以失败告终，也不知道病因。到了4岁时，她基本已无法行走或抬头。
+
+姐姐吴歆恩接受《新明日报》访问时说，当年全家抱着姑且一试的心态，飞到中国广州接受干细胞治疗。“她去的时候还能哭能闹，回来却丧失了这个能力，好像连疼痛都表达不了。”
+
+5岁是吴芯芳退化最严重的一年，癫痫频繁发作，一天可达千次，还会像发呆般睁大眼睛、对呼唤毫无反应，经过约一年治疗后病情才逐渐稳定。同年，她丧失了吞咽能力，并患上睡眠呼吸暂停症，夜间须佩戴呼吸机。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/65dffac8bb26d5f39275c6647bc60eead79caa9ea14f2bee55031eceb985b7e0?w=800&ssl=1&quality=75" alt="第八胎患罕见病 夫妻不弃老幺勇跨周岁"></div>
+
+<p align="center"><em>第八胎患罕见病 夫妻不弃老幺勇跨周岁</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/119cfc552018e6a09982927b2a2ca6ae41f96a03d9598b56db1426bc92d85083?w=800&ssl=1&quality=75" alt="守护罕病女29年 母：她健康即最大祝福"></div>
+
+<p align="center"><em>守护罕病女29年 母：她健康即最大祝福</em></p>
+
+后来，她逐渐丧失排尿能力，12岁那年因普通感冒导致肺部塌陷，从此丧失自主呼吸能力。
+
+“当时我转成居家自学，帮忙照顾妹妹。大概14岁时，我就学会在妹妹停止呼吸时，进行急救。”
+
+患病之路虽然艰辛，但吴芯芳并非只活在病痛中。吴歆恩说，妹妹11岁时靠眨眼表达意愿，并用眼睛“打字”，自行操作应用软件听歌或听笑话。“她性格幽默，也爱开玩笑。”
+
+随着医学进步，吴芯芳重启基因检测，在15岁生日前一周确诊婴儿型神经轴索营养不良症（infantile neuroaxonal dystrophy，简称INAD），成为我国首名患这种罕见病的患者。确诊那年，医学文献显示患儿通常活不过10岁，当时全球在世的患者仅约150人。
+
+2024年2月6日晚上，在全家和医护人员的陪伴和歌声中，17岁的吴芯芳于家中安详离世。
+
+吴歆恩说，虽然当时正逢农历新年，但仍有许多社会人士和亲友前来吊唁，让她倍感窝心。“我们也特地将灵堂布置得五彩缤纷，最后一次为爱美的她做美甲，换上她最喜欢的衣服，送她最后一程。”
+
+完整报道，请翻阅2026年12月13日的《新明日报》。
+
+> 原文出處：[发育退化确诊罕病 17岁少女离世](https://www.zaobao.com.sg/news/singapore/story20261213-10147397)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
+
+
+---
+### 夫签字卖145万元组屋妻却拒签 买家提告胜诉
+
+*2026-12-13 14:25*
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/2967653e5489a165fb39b134686041a113e66c6f5fd896854b8dfb9bcca5eda6?w=800&ssl=1&quality=75" alt="新婚夫妻欲购买145万元单位当“婚房”，但因屋主妻子拒签同意书，导致交易告吹。夫妻告上高庭，法官下令屋主履行合约。 （示意图）"></div>
+
+<p align="center"><em>新婚夫妻欲购买145万元单位当“婚房”，但因屋主妻子拒签同意书，导致交易告吹。夫妻告上高庭，法官下令屋主履行合约。 （示意图）</em></p>
+
+新婚夫妻欲买145万元的组屋单位当“婚房”，与男屋主签好合约后却因对方妻子拒签同意书，导致交易告吹。夫妇告上高庭后胜诉，法官下令屋主履行合约。
+
+根据高庭判词，起诉人是一对新婚夫妇陈庆川与陆伟婷。两人提起诉讼时已订婚，并于今年11月7日正式完婚。他们看中单位的因素包括面积、便利交通、较长的剩余屋契以及靠近女方父母住家等。
+
+第一答辩人是该组屋的唯一注册屋主黄伟明，第二答辩人是他的妻子冯金兰。冯金兰持长期探访准证，不具备拥有组屋的资格，仅被列为单位的基本住户（essential occupier）。
+
+陈庆川与陆伟婷原计划今年5月左右收房并完成装修，以便婚后蜜月归来入住新居。
+
+今年1月，男屋主黄伟明向起诉人签发售价145万元的选购权书，其中明确约定，卖家有义务向建屋发展局提交审批文件，包括获取妻子在配偶同意书上签字。
+
+买家随后于2月14日行使选购权，双方于3月提交联合转售申请，建屋局原定于5月18日成交。
+
+然而，冯金兰从一开始便反对卖屋，男屋主是在未告知她的情况下推进交易。尽管男屋主已签署文件，冯金兰却拒绝签署配偶同意书。
+
+陈庆川与陆伟婷曾向建屋局申请豁免配偶同意书但被拒绝，建屋局最终于6月23日取消了该宗转售申请。
+
+法官下判时指出，不能否定双方已订立合约的法律约束力。
+
+法官批准起诉人申请，并仅针对男屋主一人颁布强制履行令，责令其促成妻子签字以完成卖房交易。（人名译音）
+
+完整报道，请翻阅2026年12月13日的《新明日报》。
+
+> 原文出處：[夫签字卖145万元组屋妻却拒签 买家提告胜诉](https://www.zaobao.com.sg/news/singapore/story20261213-10147406)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
+
+
+---
+### 被车撞昏迷 醒来躺车内 妇女报警疑男驾驶“假好心”
+
+*2026-12-13 14:19*
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/ae12373076ccf713fff25da614d20cac7603807077fbb8595c0a8539c10a7dd5?w=800&ssl=1&quality=75" alt="林女士指，她在过斑马线时被撞倒。 （蔡振鸿摄）"></div>
+
+<p align="center"><em>林女士指，她在过斑马线时被撞倒。 （蔡振鸿摄）</em></p>
+
+妇女称，清晨过斑马线时遭车子撞昏，醒来时发现自己在“好心人”车内，但对方没电召救护车，而是亲自送她回家后不再现身，她事后怀疑对方其实就是“肇事者”。
+
+这起 车祸 发生在今年7月17日清晨6时10分到6时45分期间，地点是宏茂桥22街的斑马线，靠近宏茂桥3道第214座组屋。
+
+遭撞伤的林女士（54岁，销售员）告诉《新明日报》，她每天早上都会到碧山公园运动，当天早上过斑马线时，竟遭一辆车子撞倒。
+
+她说，被车撞上后就失去意识，再次醒来时，她发现自己坐在一辆车子的前座，而车子就停在事发地点。“我醒来时觉得怪怪的，问驾驶员怎么回事，他就说看到我倒在路边，看我没反应，就把我抱上车，打算送我去医院。”
+
+获悉需要去医院，林女士想回家拿身份证，驾驶员停在附近停车场后，就送她回家。然而，驾驶员事后称急着要送孩子上学，因此匆匆离开。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/af33a016f74d6836a075c82d3fe547448f402e8aef9f1fbb60a210e1c2a481f0?w=800&ssl=1&quality=75" alt="车祸逆驶撞栏杆 男子涉酒驾被捕"></div>
+
+<p align="center"><em>车祸逆驶撞栏杆 男子涉酒驾被捕</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/cdefc0f0fa9a825d083f3aae04c25a784d7ddf72dd6106e33f22ca01aa7bae90?w=800&ssl=1&quality=75" alt="冲路堤铲电箱 汽车与罗厘相撞 56岁女乘客受伤送院"></div>
+
+<p align="center"><em>冲路堤铲电箱 汽车与罗厘相撞 56岁女乘客受伤送院</em></p>
+
+林女士说，她之后发现脚趾流血，因此拨电给大哥求助。到医院检查后，医生眼见伤势不像跌倒所致，就替林女士报警。
+
+不过，林女士透露，调查官事后联系她，指附近的电眼并没有拍到事发经过。她说：“我只记得他看起来是一名40来岁的男子，所以希望可以找到其他目击者，还原事发经过。”
+
+林女士也说，回想起来觉得奇怪，“好心人”当下没有电召救护车，事后也没有再次出现。
+
+“我没有记下对方的车牌或联系方式，无法确定他究竟是好心人还是肇事者。为了进一步调查，我8月份也再次报警。”
+
+警方受询时证实接获报案，案件还在调查中。
+
+完整报道，请翻阅2026年12月13日的《新明日报》。
+
+> 原文出處：[被车撞昏迷 醒来躺车内 妇女报警疑男驾驶“假好心”](https://www.zaobao.com.sg/news/singapore/story20261213-10147378)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
+
+
+---
 ### 阿姆斯特丹飞新途中机舱冒烟 新航客机改道备降
 
 *2026-12-13 13:54*
@@ -50,7 +200,7 @@
 
 今年，区域林火引发的跨境 烟霾 再次影响本地民众的日常生活与健康。“烧”字在本地读者中获得相当高的票数，或也反映出人们对气候变化和人为破坏环境的忧虑。
 
-相比之下，“熬”在新加坡以外的读者中以显著优势领先。这些读者投出的约45万票中，超过一半投给了“熬”；“弈”以6万多票排名第二，“惑”则以5万多票位居第三。
+相比之下，“熬”在新加坡以外的读者中以显著优势领先。这些读者投出的约45万票中，超过一半投给了“熬”；“弈”以5万多票排名第二，“惑”则以4万多票位居第三。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe69acc9be24d6c0ce623336d77d6f750741dd3f700a3749d9f6c893751d8ddbe&q=75" alt="“字述一年”投选 “烧”“熬”“弈”本地票数领先"></div>
 
@@ -268,231 +418,43 @@
 
 
 ---
-### 用实惠食材做地中海式健康餐 国大研究团队拟推食谱让家庭照着做
+### 李嘉诚次子李泽楷携金发女伴赴霍启山结婚酒会
 
-*2026-12-12 22:43*
+*2026-12-13 14:31*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F91954274be083f8dab5c5881e6514115dac16052f8b21f7a8a8eb46309e81ffe%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="由国际健康、幸福与长寿组织、新加坡国立大学杨潞龄医学院与中国清华大学医学院联合主办的首届国际健康、幸福与长寿大会，汇聚健康生活方式、幸福心理学，以及生命科学与技术领域的前沿研究成果，构建国际合作平台，推动全生命周期健康体系的发展。H2L创始人童之磊星期六在大会开幕式致辞。 （张俊杰摄）"></div>
+李嘉诚次子李泽楷携金发女伴赴霍启山结婚酒会
 
-<p align="center"><em>由国际健康、幸福与长寿组织、新加坡国立大学杨潞龄医学院与中国清华大学医学院联合主办的首届国际健康、幸福与长寿大会，汇聚健康生活方式、幸福心理学，以及生命科学与技术领域的前沿研究成果，构建国际合作平台，推动全生命周期健康体系的发展。H2L创始人童之磊星期六在大会开幕式致辞。 （张俊杰摄）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4047377fc261304b9fe353b2309aa2808975d8c93b28bfc0ea0ac80f9cf735ab?w=800&ssl=1&quality=75" alt="香港首富李嘉诚的次子李泽楷星期六（12月12日）携一名金发女伴，出席霍英东集团副主席霍启山的结婚酒会。 （互联网）"></div>
 
-本地家庭今后有望用熟悉又实惠的本地食材，做出既符合地中海式健康饮食原则、又合自家口味的餐食。一项本地研究正在探索适合亚洲华人的 健康饮食 方案，有望把研究成果转化为家庭可以照着做的食谱。
+<p align="center"><em>香港首富李嘉诚的次子李泽楷星期六（12月12日）携一名金发女伴，出席霍英东集团副主席霍启山的结婚酒会。 （互联网）</em></p>
 
-这项名为A++MEAL的亚洲地中海饮食专项研究，由在新加坡注册的非政府组织国际健康、幸福与长寿组织（H2L）与 新加坡国立大学杨潞龄医学院 合作开展，旨在探索如何通过饮食促进健康老龄化。
+香港首富李嘉诚的次子李泽楷星期六（12月12日）携一名金发女伴，出席霍英东集团副主席霍启山的结婚酒会。 （互联网）
 
-研究以国大医学院全球亚洲妇女健康中心此前针对地中海饮食对女性健康影响的研究为基础，将研究对象扩大至男性。
+香港首富李嘉诚的次子李泽楷星期六（12月12日）携一名金发女伴，出席已故香港爱国商人霍英东的孙子、霍英东集团副主席霍启山的结婚酒会。
 
-地中海饮食是以天然原型食物为主的均衡饮食模式，核心在于多吃蔬果、全谷杂粮、豆类与坚果，以橄榄油取代动物油，多选鱼类与白肉，少吃红肉、加工食品与甜食，从而减少身体慢性发炎并保护心血管与代谢系统。
+综合网媒“香港01”和星岛头条报道，霍启山星期六与演员娜然在香港君悦酒店举行结婚酒会，多名政商界名流到场道贺，其中包括现年60岁的李泽楷。
 
-H2L创始人童之磊星期六（12月12日）在国际健康、幸福与长寿大会上接受《联合早报》采访时说，亚洲人与地中海地区居民的饮食习惯不同。研究团队希望了解，用亚洲本地食材设计的饮食方案，能否达到与地中海饮食相近的健康效果。
+现场画面显示，李泽楷身穿浅灰色格纹西装外套，搭配白色衬衫及卡其色长裤，抵达酒店时笑容满面，并主动向在场记者挥手致意。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1d94f5954540697a6a54e40fe9ac09ace6ddec373371e86627054daeeacbda47&q=75" alt="专家：多数人日常蛋白质摄入足够 不需高蛋白饮料补充"></div>
+与李泽楷同行的金发女伴据报年约20多岁，身材高挑，身穿黑色连身短裙，外搭深灰色西装外套。
 
-<p align="center"><em>专家：多数人日常蛋白质摄入足够 不需高蛋白饮料补充</em></p>
+两人在君悦酒店门前下车后，一前一后步入酒店大堂，未见牵手或其他亲密互动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F74efb70821be84d07e26267d1db4f570a64bbdbba02920f16fe42fb3059fe8b3&q=75" alt="一盘杂菜饭钠也超标？营养专家支招如何吃出健康"></div>
+【图集】霍启山大婚 李家超梁振英林郑月娥等人到贺
 
-<p align="center"><em>一盘杂菜饭钠也超标？营养专家支招如何吃出健康</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1a902a2f0fe9eab23ca392a5f8f283ab1e71d146ed487660d9d204dcd56c3ae1?w=800&ssl=1&quality=75" alt="【图集】霍启山大婚 李家超梁振英林郑月娥等人到贺"></div>
 
-“最后，我们可能会推出一套健康食谱，让大家照着做，吃得更健康，也有助于长寿。”
+<p align="center"><em>【图集】霍启山大婚 李家超梁振英林郑月娥等人到贺</em></p>
 
-参与研究的国大医学院全球亚洲妇女健康中心创始主任张翠林说，健康饮食对男女的整体影响可能相近，但在制定适合个人的饮食方案时，仍须考虑两者在总热量和蛋白质摄入量上的需求差异。团队正调整食谱，以满足男性参与者的营养需求。
+霍启山娜然婚宴细节曝光：新娘华语谢宾客 弟媳孕肚成焦点
 
-她说，研究也探索如何用容易买到、价格实惠的本地食材，做出符合地中海饮食原则的餐食，让新加坡家庭更容易把这种吃法融入日常生活，长期坚持。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb3ccc46cee0586807bfae1f08f81861e52bc00982553ba2f8c15de3ebab51ad3&q=75" alt="霍启山娜然婚宴细节曝光：新娘华语谢宾客 弟媳孕肚成焦点"></div>
 
-“健康又好吃的食物不一定贵。下一步是让社区里更多人买得到、吃得起这样的餐食。”
+<p align="center"><em>霍启山娜然婚宴细节曝光：新娘华语谢宾客 弟媳孕肚成焦点</em></p>
 
-由H2L、国大医学院及中国清华大学医学院联合主办的首届国际健康、幸福与长寿大会，星期五（11日）在本地举办。
+目前尚不清楚这名女子的身份、国籍，以及她与李泽楷的关系。
 
-为期三天的大会以“从预期寿命到健康寿命—全球视角下的健康、幸福与长寿创新”为题，汇聚约300名政界、产业界和学术界人士，交流健康生活方式、幸福心理学及生命科学与技术领域的最新研究，推动全生命周期健康领域的国际合作。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F41d85d7c94a947051020f878cf356e91a582f0f5eb06bb7372c9481623cd3e47&q=75" alt="首届国际健康、幸福与长寿大会星期六开幕，出席者包括主宾国家发展部兼交通部高级政务部长孙雪玲（前排右二）、国际健康、幸福与长寿组织创始人童之磊（右一）、新加坡国立大学杨潞龄医学院院长钟业成（左一）、新加坡国立大学校长陈永财（左二）。（张俊杰摄）"></div>
-
-<p align="center"><em>首届国际健康、幸福与长寿大会星期六开幕，出席者包括主宾国家发展部兼交通部高级政务部长孙雪玲（前排右二）、国际健康、幸福与长寿组织创始人童之磊（右一）、新加坡国立大学杨潞龄医学院院长钟业成（左一）、新加坡国立大学校长陈永财（左二）。（张俊杰摄）</em></p>
-
-新加坡人的预期寿命已达85.4岁，但健康寿命与预期寿命之间仍相差11.3年。
-
-大会主宾国家发展部兼交通部高级政务部长 孙雪玲 星期六出席大会开幕式致辞时说，当前的重要课题，是帮助长者在更长的岁月里保持活跃、融入社区，并继续享受与家人朋友相处、从事有意义活动的生活。
-
-对此，孙雪玲提出三项合作重点：推动跨学科研究；及早听取长者、照护者和一线工作人员的意见，共同设计切合社区实际的方案；以及负责任地运用数码科技与人工智能。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F79f7bfc5a4419d7fa1ca4cc541c180b308da7d9e610bcbf824107f4ec282f6c8&q=75" alt="首届国际健康、幸福与长寿大会主宾，国家发展部兼交通部高级政务部长孙雪玲，星期六在大会开幕式上致辞时，呼吁我国加强跨领域与社区合作，缩小预期寿命与健康寿命的差距。（张俊杰摄）"></div>
-
-<p align="center"><em>首届国际健康、幸福与长寿大会主宾，国家发展部兼交通部高级政务部长孙雪玲，星期六在大会开幕式上致辞时，呼吁我国加强跨领域与社区合作，缩小预期寿命与健康寿命的差距。（张俊杰摄）</em></p>
-
-> 原文出處：[用实惠食材做地中海式健康餐 国大研究团队拟推食谱让家庭照着做](https://www.zaobao.com.sg/news/singapore/story20261212-10145392)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
-
-
----
-### 政府拨款助民间公益 政民合作提案今年增近四成达2200份
-
-*2026-12-12 22:10*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3293aab6ae7c3a78707d16bcd1442660b817694649ef6c7f8dd9955f4dccbebb%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="惜食助人创办人江伟强星期六在文庆路的社会企业厨尊举办圣诞聚餐，招待约50名年长者。图为江伟强展示为午餐会准备的娘惹豆酱焖鸡，后方坐着正在享用餐食的年长者。圣诞聚餐以娘惹美食为主题，菜单还包括咸菜鸭汤和咖喱番薯叶等。 （吴先邦摄）"></div>
-
-<p align="center"><em>惜食助人创办人江伟强星期六在文庆路的社会企业厨尊举办圣诞聚餐，招待约50名年长者。图为江伟强展示为午餐会准备的娘惹豆酱焖鸡，后方坐着正在享用餐食的年长者。圣诞聚餐以娘惹美食为主题，菜单还包括咸菜鸭汤和咖喱番薯叶等。 （吴先邦摄）</em></p>
-
-回收卖相不佳或过剩的食材，制成餐食招待有需要的人。民间组织“惜食助人”星期六（12月12日）举办圣诞聚餐，招待约50名 年长者 。
-
-这项由江伟强（47岁，数码营销与传播人员）发起的民间倡议，也是新加坡政民合作基金（SG Partnerships Fund）资助的项目之一。他希望通过回收食材减少食物浪费，同时让有需要者在节日期间有机会与他人相聚。
-
-越来越多新加坡人主动提出构想，通过民间倡议为社区作出贡献。根据新加坡政民合作署星期六发出的文告，各政府机构截至今年10月，收到约2200份合作提案，比2025年全年收到的约1600份增加近40%。其中，超过500份是针对今年4月推出的 新加坡政民合作基金 所提出的申请。
-
-基金分为“播种”（Seed）、“萌芽”（Sprout）和“成长”（Scale）三个级别，分别提供最高5000元、5万元和100万元资助。
-
-据了解，在这三个资助级别中，“播种”级别收到的申请和获批数目都最多。当局没有透露各级别具体的申请和获批数字。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F09b9d2365e9355e5a2f6bfa674ac511dc9c9b8487b049a29b61bdb49612fbaeb&q=75" alt="政民合作基金推出三个月 收逾200申请催生民间公益点子"></div>
-
-<p align="center"><em>政民合作基金推出三个月 收逾200申请催生民间公益点子</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4382290127d80077a532ddfeb47760b2e45ad945e2564de0187fca809861bde7&q=75" alt="政府设新加坡政民合作基金 个别项目可获高达100万元资助"></div>
-
-<p align="center"><em>政府设新加坡政民合作基金 个别项目可获高达100万元资助</em></p>
-
-政府在 今年 财政预算案 中宣布拨款5000万元设立新加坡政民合作基金，支持国人自主发起社区公益项目。文告指出，在公共服务领域，各机构正积极寻找与公民合作的机会，共同制定解决方案，并支持他们发起民间项目。
-
-政府目前通过不同基金和渠道鼓励公众参与，包括活力社区基金、年轻变革者基金、和谐基金，以及今年推出的新加坡政民合作基金。相关提案涵盖扶助年长者和有需要群体、加强社区凝聚力、推广艺术及保留本地文化遗产等领域。
-
-“惜食助人”（Food for Soul）由曾在意大利餐饮业工作的江伟强发起。当地厨师回收农场过剩和卖相不佳的食材，制成餐食帮助有需要者。受他们启发，江伟强回到新加坡后，便尝试与本地农场、批发商及供应商合作，回收仍可食用的食材。
-
-他强调，回收的食材主要是供应过剩或外观不够美观，但品质良好、仍适合食用的食材，并非已经变质或不适合食用的食物。通过重新利用这些食材，他希望减少浪费，同时让有需要的人享用餐食。
-
-这场圣诞聚餐与社会企业“厨尊”（Dignity Kitchen）合作，约有20名厨师和义工参与，并根据回收食材设计菜单，大部分食材须自行购买。
-
-江伟强希望受惠者亲自到场用餐，而不只是接受送餐服务。他说：“他们当中很多都是独居的年长者。如果把食物送到他们家里，他们还是一个人坐在电视机前吃饭。这有什么意义？我希望他们能走出家门，与他人建立联系，认识新朋友，也了解周围发生的事情。”
-
-他希望未来吸引更多厨师和餐饮业者加入，目前计划每年举办一次活动。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7ff8912e0556d62c0ebbb3c82a6a843b41238e24aaddd63724339c00dedb68c3&q=75" alt="就读拉萨尔艺术学院的陆卉颐（白色上衣）发起“小小心愿”，通过数码平台让公众共同认捐礼物，帮助低收入家庭的儿童实现圣诞心愿。图为她星期六与团队成员在组屋楼下包装礼物，准备在下星期天的圣诞派对派发。（谢智扬摄）"></div>
-
-<p align="center"><em>就读拉萨尔艺术学院的陆卉颐（白色上衣）发起“小小心愿”，通过数码平台让公众共同认捐礼物，帮助低收入家庭的儿童实现圣诞心愿。图为她星期六与团队成员在组屋楼下包装礼物，准备在下星期天的圣诞派对派发。（谢智扬摄）</em></p>
-
-另一项由政民合作基金资助的项目——“小小心愿”（Little Wishes），通过数码平台让公众携手认捐礼物，帮助 低收入家庭 儿童实现圣诞心愿。此计划由就读拉萨尔艺术学院的陆卉颐（21岁）发起，目前团队有13名成员。
-
-她说：“考虑到生活成本不低，有些想回馈社会的人未必负担得起整份礼物，因此我们让公众根据自己的能力捐款，不必独自承担购买整份礼物的费用。”
-
-计划针对7岁至12岁的低收入家庭儿童，收集他们的心愿，已有超过60名儿童参与。孩子们许愿想获得的礼物包括书包、玩具、故事书和水壶等。团队将在下星期天（20日）举行圣诞派对，派发礼物。
-
-> 原文出處：[政府拨款助民间公益 政民合作提案今年增近四成达2200份](https://www.zaobao.com.sg/news/singapore/story20261212-10134242)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
-
-
----
-### 环保更便捷 预订免费邮袋 全国逾2万信箱星期一起可回收电子垃圾
-
-*2026-12-12 21:22*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Feabd8677e2c88d4768da2b4d8d613055f98a937f324fb78fca388eb9dc7e66a4%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="电子垃圾回收商KGS星期六（12月12日）在榜鹅第274A座底层展示，如何使用免费的小型邮袋TakeBag Mini投递电子垃圾，包裹将由新邮政寄往回收厂，公众无须自行填写收件地址。 （邬福梁摄）"></div>
-
-<p align="center"><em>电子垃圾回收商KGS星期六（12月12日）在榜鹅第274A座底层展示，如何使用免费的小型邮袋TakeBag Mini投递电子垃圾，包裹将由新邮政寄往回收厂，公众无须自行填写收件地址。 （邬福梁摄）</em></p>
-
-专用邮袋免费送到家楼下的信箱，回收 电子垃圾 现在也可以是一件顺手的小事。家里有旧手机或废弃电池的居民，可利用全岛超过2万个组屋和公寓底层的专属信箱格，将小型电子垃圾寄往回收厂，为环保尽一分力。
-
-电子垃圾回收公司KGS携手 新加坡邮政 扩大自助回收计划，公众从星期一（12月14日）起可将电子垃圾装入免费小型邮袋“TakeBag Mini”，投放到楼下的新邮政信箱，即可完成回收。
-
-公众可上网（ takebag.kgs.com.sg ）免费预订绿色邮袋并寄到自己的信箱。邮袋分为大小两个尺寸，TakeBag Mini长33厘米、宽23厘米，可容纳一台11英寸苹果平板电脑（iPad），并刚好能装进信箱口。
-
-电子垃圾必须装入专用邮袋才能回收。目前，新邮政已在所有组屋底层和部分公寓底层设置了用来寄件的信箱格，这些信箱格都贴有新邮政的蓝色标签。若小型邮袋无法装下电子垃圾，公众可订购更大的邮袋，通过新邮政的邮局或邮筒寄往回收厂。
-
-可回收的物品包括废弃手机、平板电脑、U盘和充电线等小型设备。符合标准的充电宝和废弃电池也可回收。至于会否出现安全隐患，KGS联合创办人郑琪铭（38岁）告诉《联合早报》，只要未出现膨胀或鼓胀，都可安全回收。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6f4c892116bae0b49aaac9c6667eed25c6687baa3474f335a9efd37ad107cc86&q=75" alt="回收商与伙伴推出试点 公众可用电子垃圾换甘榜鸡蛋"></div>
-
-<p align="center"><em>回收商与伙伴推出试点 公众可用电子垃圾换甘榜鸡蛋</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe06d682bf66da727604c2fd6875f7aeac06aab4df83275a1c63db7280198663a&q=75" alt="旧手机电脑回收更安全 可全程追踪获销毁证书"></div>
-
-<p align="center"><em>旧手机电脑回收更安全 可全程追踪获销毁证书</em></p>
-
-“一般来说，只要电池还在设备里且看不出异常，便没有问题。若把电量消耗完才回收，就会更加安全。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1e690ccb334eedc29f920615d0c0e235fb0462ddaf57a2009f0a41e3160cb035&q=75" alt="电子垃圾必须装入KGS的专用邮袋才可能回收。目前，所有组屋底层和部分公寓底层已有一个用于寄件的信箱格，这些信箱格贴有新邮政的蓝色标签。（邬福梁摄）"></div>
-
-<p align="center"><em>电子垃圾必须装入KGS的专用邮袋才可能回收。目前，所有组屋底层和部分公寓底层已有一个用于寄件的信箱格，这些信箱格贴有新邮政的蓝色标签。（邬福梁摄）</em></p>
-
-教育部兼永续发展与环境部高级政务部长 普杰立 医生星期六（12日）在榜鹅第274A座组屋底层了解这项新计划，体验将电子垃圾投入信箱。普杰立也是榜鹅集选区议员。
-
-普杰立受访时说，小型邮袋让电子垃圾回收走入日常，鼓励人们以更小批次进行回收，处理较小型的电器。
-
-他说：“大家不必非得等到攒满一大箱才送去回收，由于包装较小，我们可以利用现有的邮寄渠道，将其纳入我们的回收网络中，希望这能为居民带来更多便利。”
-
-他指出，人们不会每天都考虑如何处置废弃电子设备，因此电子垃圾回收须更加便捷和安全，才能鼓励更多人参与。“回收点越多，且越常出现在日常场合，人们就越会顺手将电器送去回收。”
-
-此外，一些电子设备包含晶片和硬盘，公众会担心数据安全问题。普杰立说，回收商应提供数据已彻底销毁的验证，保障回收者的个人隐私。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F639cbd5922967d512f3f6ad11088baf1cb1ea33cd4f220ae21a337919cf8e288&q=75" alt="教育部兼永续发展与环境部高级政务部长普杰立医生（右）12月12日在榜鹅第274A座组屋底层，尝试将11英寸的苹果iPad Pro放入KGS公司推出的回收专用邮袋TakeBag Mini，通过信箱回收电子垃圾。（邬福梁摄）"></div>
-
-<p align="center"><em>教育部兼永续发展与环境部高级政务部长普杰立医生（右）12月12日在榜鹅第274A座组屋底层，尝试将11英寸的苹果iPad Pro放入KGS公司推出的回收专用邮袋TakeBag Mini，通过信箱回收电子垃圾。（邬福梁摄）</em></p>
-
-郑琪铭说，KGS通过TakeBag回收的电子垃圾多数是废弃手机。在收到存储数据的电子设备后，回收厂会负责进行数据销毁，但他鼓励公众在寄出设备前，先备份文件和清除个人信息。
-
-密封的邮袋贴有标签，让回收商全程追踪包裹去向，用户也会通过电邮得知电子垃圾何时抵达回收厂。
-
-榜鹅居民林肇鸿（43岁，工程师）说，他平时会到平价超市回收旧电池，还曾专程骑电单车到民众俱乐部回收旧显示器。他说：“我觉得家楼下设回收点确实更方便，不过，回收电子垃圾也是偶尔才做的事。”
-
-KGS自2024年起与百宝柜（Pick Locker）合作推出TakeBag回收计划，上月还推出 电子垃圾换鸡蛋 的回收计划。网站显示，KGS已通过这项计划发放超过4万6000个邮袋，回收超过7公吨电子垃圾。
-
-KGS市场主管涂骏杰（35岁）说，榜鹅是全岛电子垃圾回收重量最多的区域，订单量也排在前三名。“曾经有一名榜鹅居民一口气回收751公斤的电子垃圾，创下我们有史以来的最高纪录。”
-
-他透露，与蛋商周氏农业的合作，让订单量达到平时的六倍。我国自2021年7月实施电子垃圾制造商延伸责任制度，规定电子产品制造与进口商必须妥善回收和处置电子垃圾。
-
-自这项计划启动以来，电子垃圾回收量从2021年的约6000公吨，增至去年的约1万2000公吨。截至今年8月底，本地累计回收超过4万5000公吨电子垃圾。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F64ea4d8349a60ddae76c6450eeccc36eb638932ec9fa31b87b84d51103eee796&q=75" alt="新邮政翻新后的邮筒，增设鞋盒大小的投递口，用于邮寄小型包裹。配合与电子垃圾回收公司KGS的新合作计划，公众从12月14日起也可使用升级版邮筒投递装有电子垃圾的专属TakeBag邮袋。（邬福梁摄）"></div>
-
-<p align="center"><em>新邮政翻新后的邮筒，增设鞋盒大小的投递口，用于邮寄小型包裹。配合与电子垃圾回收公司KGS的新合作计划，公众从12月14日起也可使用升级版邮筒投递装有电子垃圾的专属TakeBag邮袋。（邬福梁摄）</em></p>
-
-全岛超过700个路边邮筒，12月起陆续增设较大的投递口，可用于邮寄小型包裹。
-
-根据新邮政的文告，这项升级计划将在未来三至六个月内分阶段完成，首阶段提升了约300个邮筒。原有的国内和国际信件投递口将合并，腾出的空间用于扩大的第二个投递口。
-
-新投递口可接收26厘米长、13厘米宽的包裹，约等于一个鞋盒的尺寸。公众可投递已写好地址的包裹、退货商品、SmartPac包裹，以及贴有预付邮票的包裹。寄件人可通过新邮政应用扫描邮筒上的二维码，再扫描包裹上的条形码完成登记，以追踪包裹的去向。
-
-未与新邮政签订企业合约的小型零售商，若使用邮筒寄包裹，则须提前通过ezy2ship平台申报并支付邮费，同时贴上带有追踪功能的寄件标签。
-
-由于美国和欧盟地区的关税、税费和报关要求不断变化，新邮政建议寄往这些地区的包裹，仍应到柜台办理。截至今年6月，新邮政在全岛设有40个邮局和786个邮筒。
-
-配合与电子垃圾回收公司KGS的新合作计划，公众从下星期一起也可使用升级版邮筒投递装有电子垃圾的专属TakeBag邮袋。
-
-> 原文出處：[环保更便捷 预订免费邮袋 全国逾2万信箱星期一起可回收电子垃圾](https://www.zaobao.com.sg/news/singapore/story20261212-10144368)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
-
-
----
-### 西南区7000户弱势家庭将获赠价值120元佳节礼包
-
-*2026-12-12 20:10*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff6f140d0b88947de24f8875a105ee0f6e68badc911645916ca784a535dd8b90f%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="除了发放佳节礼包给弱势家庭，宝洁公司也准备礼物给低收入家庭的250名儿童。右起是宝洁公司政府关系专员高明颖、西南区市长刘燕玲，以及永续发展与环境部长傅海燕。 （张俊杰摄）"></div>
-
-<p align="center"><em>除了发放佳节礼包给弱势家庭，宝洁公司也准备礼物给低收入家庭的250名儿童。右起是宝洁公司政府关系专员高明颖、西南区市长刘燕玲，以及永续发展与环境部长傅海燕。 （张俊杰摄）</em></p>
-
-西南区约7000户 弱势家庭 ，将各收到价值120元的佳节礼包，金额比去年增加逾35%。礼包内装有保健和生活必需品，让他们在圣诞和新年佳节期间感受关怀，减少生活开销。
-
-长达三个月的“欢庆佳节在西南”（Festive Cheers @ South West）活动，星期六（12月12日）在裕华民众俱乐部启动。活动主宾是永续发展与环境部长 傅海燕 ，她也是 裕廊东—武吉巴督集选区 议员。
-
-她致辞时说：“我们生活在一个充满不确定性的世界。全球局势的发展和不断上涨的成本会影响日常生活必需品的价格，并给家庭带来额外压力。政府将继续帮助国人应对生活费带来的压力。但仅靠政府无法做到这点，还需要企业、社区合作伙伴和义工挺身而出，协助那些需要额外帮助的家庭。”
-
-西南社区发展理事会连同合作伙伴许国良企业与宝洁公司（P&G），将在今年12月至明年3月派发总值84万元的佳节礼包，每份礼包价值从去年的88元提高至120元，增幅超过35%。
-
-每份礼包内装有食品和生活必需品，例如糙米、牙膏、洗发精、花生酱、午餐肉罐头和奶油饼干等，并新增抗菌湿纸巾和止痛贴。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2f79e59eb9fbf3fbcb9fd0a0000bee9aadaf4c901acd277890f434cb43d961b2&q=75" alt="平价课本分享计划44周年 助家庭减轻负担也助环保"></div>
-
-<p align="center"><em>平价课本分享计划44周年 助家庭减轻负担也助环保</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F045f7e83d7bfe3d64c4fb428d17abb7321faa10e0044436076ddb41194a8ef47&q=75" alt="政府拟改变家庭服务模式 为有需要家庭协调全面支援"></div>
-
-<p align="center"><em>政府拟改变家庭服务模式 为有需要家庭协调全面支援</em></p>
-
-约600名义工参与活动。其中100人来自新加坡国立大学协会和国大，包括校友、家属和在籍学生，协助包装和分发佳节礼包。
-
-此外，宝洁公司也会赠送礼物给低收入家庭的250名儿童，由员工根据孩子的愿望和需求准备。其中60名儿童在活动当天领取了礼物。
-
-受惠家庭也参与互动活动和产品示范，从中学习有关健康、卫生与日常保健的实用知识。现场也安排了教育活动，包括讲解良好睡眠对健康的重要性，以及破解伤风和流感的常见迷思。这些家庭也受惠于西南邻里关怀计划（Adopt @ South West），这个计划为住在租赁组屋的弱势居民提供援助，改善他们的生活。
-
-西南区市长 刘燕玲 为活动主持推介仪式。刘燕玲也是文化、社区及青年部兼能源、贸易及工业部高级政务部长。她致辞时说：“‘欢庆佳节在西南’体现社区互相关怀的精神，看到来自国大不同世代的学生与青年制服团体合作服务社区，令人感到欣慰。无论年龄或背景，每个人都能为提升社会福祉作出贡献。”
-
-> 原文出處：[西南区7000户弱势家庭将获赠价值120元佳节礼包](https://www.zaobao.com.sg/news/singapore/story20261212-10143388)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
+> 原文出處：[李嘉诚次子李泽楷携金发女伴赴霍启山结婚酒会](https://www.zaobao.com.sg/news/china/story20261213-10147419)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
 
 
 ---
@@ -510,11 +472,13 @@ KGS市场主管涂骏杰（35岁）说，榜鹅是全岛电子垃圾回收重量
 
 徐致远说，尽管与会青年各自立场与路线主张不尽相同，但一致期盼国民党能确立稳定的核心论述，加速党内世代交替、让青年世代拥有更多发言权。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F51fc05915b454d075b6c4439062e0242e96a74be7bba5e385354b06685082782&q=75" alt="新闻人间：国民党火有了，锅呢？"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/51fc05915b454d075b6c4439062e0242e96a74be7bba5e385354b06685082782?w=800&ssl=1&quality=75" alt="新闻人间：国民党火有了，锅呢？"></div>
 
 <p align="center"><em>新闻人间：国民党火有了，锅呢？</em></p>
 
 青年团称，台北首场聚会后，12月23日将于桃园举办下一场次，未来也将结合公共议题讲座、模拟立法院及培力营队等多元形式，持续串联全台各地年轻世代，将青年的建言带进党内决策。
+
+李嘉诚次子李泽楷携金发女伴赴霍启山结婚酒会
 
 > 原文出處：[国民党举办Threads支持者线下聚会](https://www.zaobao.com.sg/news/china/story20261213-10147340)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
 
@@ -536,13 +500,13 @@ KGS市场主管涂骏杰（35岁）说，榜鹅是全岛电子垃圾回收重量
 
 中国媒体：娃哈哈董事长兼总经理许思敏辞职
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F32cec45dfeb4591421519b3d7f3b31b37d7e18c7bd12f559fc1ef2f6597bce50&q=75" alt="中国媒体：娃哈哈董事长兼总经理许思敏辞职"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/32cec45dfeb4591421519b3d7f3b31b37d7e18c7bd12f559fc1ef2f6597bce50?w=800&ssl=1&quality=75" alt="中国媒体：娃哈哈董事长兼总经理许思敏辞职"></div>
 
 <p align="center"><em>中国媒体：娃哈哈董事长兼总经理许思敏辞职</em></p>
 
 香港高院再驳回宗馥莉上诉申请 维持冻结18亿美元资产
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F35ffe042531fb58be1d050706ef1d3ab6b194ab92965f2e796c80e1119829532&q=75" alt="香港高院再驳回宗馥莉上诉申请 维持冻结18亿美元资产"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/35ffe042531fb58be1d050706ef1d3ab6b194ab92965f2e796c80e1119829532?w=800&ssl=1&quality=75" alt="香港高院再驳回宗馥莉上诉申请 维持冻结18亿美元资产"></div>
 
 <p align="center"><em>香港高院再驳回宗馥莉上诉申请 维持冻结18亿美元资产</em></p>
 
@@ -556,7 +520,7 @@ KGS市场主管涂骏杰（35岁）说，榜鹅是全岛电子垃圾回收重量
 
 *2026-12-13 13:44*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbddb4eb93d31a98472eae145c34ceeb020e571141e45dd309600c53158d50629%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="星期日（12月13日）是中国第13个南京大屠杀死难者国家公祭日。南京大屠杀死难者国家公祭仪式星期日上午在侵华日军南京大屠杀遇难同胞纪念馆举行。 （新华社）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/bddb4eb93d31a98472eae145c34ceeb020e571141e45dd309600c53158d50629?w=800&ssl=1&quality=75" alt="星期日（12月13日）是中国第13个南京大屠杀死难者国家公祭日。南京大屠杀死难者国家公祭仪式星期日上午在侵华日军南京大屠杀遇难同胞纪念馆举行。 （新华社）"></div>
 
 <p align="center"><em>星期日（12月13日）是中国第13个南京大屠杀死难者国家公祭日。南京大屠杀死难者国家公祭仪式星期日上午在侵华日军南京大屠杀遇难同胞纪念馆举行。 （新华社）</em></p>
 
@@ -570,7 +534,7 @@ KGS市场主管涂骏杰（35岁）说，榜鹅是全岛电子垃圾回收重量
 
 约8000名各界代表出席公祭仪式。刘国中讲话后，89名南京市青少年代表宣读《和平宣言》。中国全国人大常委会副委员长彭清华主持公祭仪式，全国政协副主席周强出席。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4ba5f20b6c9bdf4b3cd94c0b12ca9e32c3fd04216ca39df1f3ddcaddc2e98bbb&q=75" alt="中国举行南京大屠杀公祭不点名警告日本"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4ba5f20b6c9bdf4b3cd94c0b12ca9e32c3fd04216ca39df1f3ddcaddc2e98bbb?w=800&ssl=1&quality=75" alt="中国举行南京大屠杀公祭不点名警告日本"></div>
 
 <p align="center"><em>中国举行南京大屠杀公祭不点名警告日本</em></p>
 
@@ -578,7 +542,7 @@ KGS市场主管涂骏杰（35岁）说，榜鹅是全岛电子垃圾回收重量
 
 综合“香港01”、香港无线新闻等报道，出席仪式的包括香港特首李家超、终审法院首席法官张举能、前特首曾荫权、林郑月娥、政务司司长陈国基、财政司司长陈茂波、署理律政司司长张国钧、中联办主任周霁、驻港国安公署署长董经纬、中国外交部驻港特派员公署特派员崔建春等。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1877343afc6445f0cd5f5d261ac5e3c30f789531ccd5fb3b642beafb528a80a4&q=75" alt="香港特区政府总部星期日（12月13日）早上举行仪式纪念南京大屠杀89周年。（取自李家超脸书）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1877343afc6445f0cd5f5d261ac5e3c30f789531ccd5fb3b642beafb528a80a4?w=800&ssl=1&quality=75" alt="香港特区政府总部星期日（12月13日）早上举行仪式纪念南京大屠杀89周年。（取自李家超脸书）"></div>
 
 <p align="center"><em>香港特区政府总部星期日（12月13日）早上举行仪式纪念南京大屠杀89周年。（取自李家超脸书）</em></p>
 
@@ -773,32 +737,6 @@ KGS市场主管涂骏杰（35岁）说，榜鹅是全岛电子垃圾回收重量
 【图集】霍启山大婚 李家超梁振英林郑月娥等人到贺
 
 > 原文出處：[中国驻朝鲜大使赴上甘岭附近祭扫志愿军烈士陵园](https://www.zaobao.com.sg/news/china/story20261213-10146810)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
-
-
----
-### 中国电影《狂徒末路》涉伪造公章调用警力 将被追责
-
-*2026-12-13 10:49*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fafcd42465d9e1108bce3c086b8c2aa1b7be744a9ca9506884125f326e5882deb%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国法治教育题材电影《狂徒末路》涉伪造公章违规调用警力，将被中国公安部追究法律责任。 （互联网）"></div>
-
-<p align="center"><em>中国法治教育题材电影《狂徒末路》涉伪造公章违规调用警力，将被中国公安部追究法律责任。 （互联网）</em></p>
-
-中国法治教育题材电影《狂徒末路》涉伪造公章，冒名发出虚假文件违规调用警力，将被中国公安部追究法律责任。
-
-综合《南方都市报》《新京报》旗下“政事儿”等报道，中国公安部新闻传媒中心星期六（12月12日） 发布声明，指剧组冒用中心名义，持《关于商请支持电影〈狂徒末路〉拍摄工作的函》违规调用警力，严重损害中心声誉。
-
-声明称，经查上述函件为虚假文件，公章也属伪造。中国公安部传媒中心从未制作、签发该文件，也不是这部影片的指导单位，从未参与任何摄制工作。
-
-中国公安部称，任何单位或个人以中心名义、使用上述或类似文件开展的活动，均属冒用，与中心无关。鉴于造成的不良影响，中心将依法追究剧组的法律责任。
-
-公开信息显示，《狂徒末路》是由姚亮担任总导演、娄镇东联合执导，鄂靖文、于荣光、王海祥、赫子铭、关亚军、石兆琪等主演的法治教育题材电影，由四川中农云启航出品 。
-
-影片讲述刑满释放人员路晨为照顾患病女儿四处奔波，意外卷入一场阴谋，最终在警方调查下揭开真相的故事。电影于2024年12月在山东烟台市芝罘区开机，2025年1月杀青。
-
-据芝罘区政府新闻办公室官方微博“芝罘发布”此前消息，《狂徒末路》导演姚亮接受采访时称，拍摄遇到了种种困难，“但芝罘宣传部、文旅及烟台市的公安，一一帮我们保障得特别好，保障了整个剧组在烟台的拍摄顺利完成。”
-
-> 原文出處：[中国电影《狂徒末路》涉伪造公章调用警力 将被追责](https://www.zaobao.com.sg/news/china/story20261213-10146775)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
 
 
 ---
@@ -1508,11 +1446,41 @@ IPO后疑虑逐渐消退 Anthropic将迎华尔街投资评估
 
 
 ---
+### 菲律宾发生运钞车劫案
+
+*2026-12-13 14:22*
+
+菲律宾媒体报道，菲律宾甲米地省罗萨里奥镇日前发生一起运钞车劫案，七名持枪嫌犯抢走约2亿菲律宾比索（约405万新元）的现金。
+
+媒体报道，菲律宾甲米地省罗萨里奥镇日前发生一起运钞车劫案，七名持枪嫌犯抢走约2亿菲律宾比索（约405万新元）的现金。
+
+根据《马尼拉公报》报道，这起劫案发生在星期四（12月10日）晚上，被抢运钞车属于当地一家专业安保运输公司。
+
+当地警方说，运钞车司机、一名银行柜员和两名押运保安事后报案。初步调查显示，他们当晚约7时30分从一家银行提取现金后，把车停在路旁，下车用餐。
+
+四人返回运钞车时，遭四名持枪男子拦截。枪手抢走车上现金，再强迫四人登上一辆未见悬挂车牌的白色厢型车。劫匪在抢走上述金额现金后，释放了运钞车工作人员。
+
+目前当地警方已调取沿途监控录像，以查明嫌犯的逃跑路线，并已要求邻近地区协助搜捕。
+
+中使馆：津巴布韦一中企被入室抢劫 涉案10人中八人被捕
+
+哥伦比亚超市发生人质劫持事件 劫持者随后遭击毙
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1d8dcd880e9882d0baee6675a8cf13b6d5b3ed64edbe4f3b6ec142f94eab9356?w=800&ssl=1&quality=75" alt="哥伦比亚超市发生人质劫持事件 劫持者随后遭击毙"></div>
+
+<p align="center"><em>哥伦比亚超市发生人质劫持事件 劫持者随后遭击毙</em></p>
+
+特朗普将在G20峰会期间与越南签署贸易协议
+
+> 原文出處：[菲律宾发生运钞车劫案](https://www.zaobao.com.sg/news/sea/story20261213-10147333)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
+
+
+---
 ### 特朗普将在G20峰会期间与越南签署贸易协议
 
 *2026-12-13 09:16*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8033286e3b63dee1ce22641e446e994500258dc19a8778681082d90492342884%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="美国官员透露，美国总统特朗普将在下周举行的二十国集团（G20）领导人峰会期间与越南签署贸易协议，美国与印度的贸易谈判也取得进展。 （路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8033286e3b63dee1ce22641e446e994500258dc19a8778681082d90492342884?w=800&ssl=1&quality=75" alt="美国官员透露，美国总统特朗普将在下周举行的二十国集团（G20）领导人峰会期间与越南签署贸易协议，美国与印度的贸易谈判也取得进展。 （路透社）"></div>
 
 <p align="center"><em>美国官员透露，美国总统特朗普将在下周举行的二十国集团（G20）领导人峰会期间与越南签署贸易协议，美国与印度的贸易谈判也取得进展。 （路透社）</em></p>
 
@@ -1526,7 +1494,7 @@ IPO后疑虑逐渐消退 Anthropic将迎华尔街投资评估
 
 这名官员说：“过去几天，我们进行了许多积极的磋商，敲定协议文本及相关承诺，因此我们相当乐观。”双方未来几天将继续磋商。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5796c9648de4c5e9c9a10e0328d1fad6a984d3c0908690559c2c6c32e7bb1fc3&q=75" alt="白宫：特朗普下周二晚设宴款待习近平"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5796c9648de4c5e9c9a10e0328d1fad6a984d3c0908690559c2c6c32e7bb1fc3?w=800&ssl=1&quality=75" alt="白宫：特朗普下周二晚设宴款待习近平"></div>
 
 <p align="center"><em>白宫：特朗普下周二晚设宴款待习近平</em></p>
 
@@ -1550,7 +1518,7 @@ IPO后疑虑逐渐消退 Anthropic将迎华尔街投资评估
 
 *2026-12-13 00:33*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd975814744dc1d7fb3b5c9b79d0f1ab4562cee39a7253a14c75262d81eb5f3fb%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="砂拉越被称为“铜环女”（Ring Ladies）的比达友族妇女贝鲁阿贝（75岁，左）及辛盖内坎（74岁），投票后展示沾有不褪色墨汁的手指，显示她们已履行公民义务。砂拉越种族结构多元，没有单一族群占全砂人口过半优势，因此塑造了与马国其他州属大不相同的政治面貌。 （马新社）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d975814744dc1d7fb3b5c9b79d0f1ab4562cee39a7253a14c75262d81eb5f3fb?w=800&ssl=1&quality=75" alt="砂拉越被称为“铜环女”（Ring Ladies）的比达友族妇女贝鲁阿贝（75岁，左）及辛盖内坎（74岁），投票后展示沾有不褪色墨汁的手指，显示她们已履行公民义务。砂拉越种族结构多元，没有单一族群占全砂人口过半优势，因此塑造了与马国其他州属大不相同的政治面貌。 （马新社）"></div>
 
 <p align="center"><em>砂拉越被称为“铜环女”（Ring Ladies）的比达友族妇女贝鲁阿贝（75岁，左）及辛盖内坎（74岁），投票后展示沾有不褪色墨汁的手指，显示她们已履行公民义务。砂拉越种族结构多元，没有单一族群占全砂人口过半优势，因此塑造了与马国其他州属大不相同的政治面貌。 （马新社）</em></p>
 
@@ -1562,17 +1530,17 @@ IPO后疑虑逐渐消退 Anthropic将迎华尔街投资评估
 
 在野阵营方面，首相 安华 领导的希望联盟只有民行党参选，最终赢得三席，较上届多出一席。此外，全民党主席孙伟瑄和无党籍候选人安依查纳各赢得一席。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faec41223008e484193a7a4448b83e7c27cd868895276b99e4c7b0ec13e553808&q=75" alt="砂拉越幅员辽阔且内陆地形复杂，许多偏远内陆选区的选民得跋山涉水才能到投票站投票。加帛（Kapit）区的村民星期六（12月12日）一早便结伴穿越湿滑的森林小径前往投票站履行公民责任。（马新社）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/aec41223008e484193a7a4448b83e7c27cd868895276b99e4c7b0ec13e553808?w=800&ssl=1&quality=75" alt="砂拉越幅员辽阔且内陆地形复杂，许多偏远内陆选区的选民得跋山涉水才能到投票站投票。加帛（Kapit）区的村民星期六（12月12日）一早便结伴穿越湿滑的森林小径前往投票站履行公民责任。（马新社）"></div>
 
 <p align="center"><em>砂拉越幅员辽阔且内陆地形复杂，许多偏远内陆选区的选民得跋山涉水才能到投票站投票。加帛（Kapit）区的村民星期六（12月12日）一早便结伴穿越湿滑的森林小径前往投票站履行公民责任。（马新社）</em></p>
 
 阿邦佐哈里在胜选记者会上说，这场胜利不仅是选民给予砂盟的信任，更是必须履行的重大责任。他承诺砂盟将兑现竞选承诺，包括继续争取1963年建国契约权益、推动经济发展、改善城乡基础设施及落实教育政策，确保砂拉越持续繁荣进步。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F20cc5c417d6787b1569e61a039006c688243bbd9b171ba51fd88a6d0e3b59206&q=75" alt="砂选举提名：砂盟29席不战而胜 距执政门槛仅差13席"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/20cc5c417d6787b1569e61a039006c688243bbd9b171ba51fd88a6d0e3b59206?w=800&ssl=1&quality=75" alt="砂选举提名：砂盟29席不战而胜 距执政门槛仅差13席"></div>
 
 <p align="center"><em>砂选举提名：砂盟29席不战而胜 距执政门槛仅差13席</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F013f249d65d3b2ca0397518c640ba5973df7c18b8372f01313434f3738d4cfe7&q=75" alt="砂拉越州选逾1万军警及配偶提前投票 投票率达93.26%"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/013f249d65d3b2ca0397518c640ba5973df7c18b8372f01313434f3738d4cfe7?w=800&ssl=1&quality=75" alt="砂拉越州选逾1万军警及配偶提前投票 投票率达93.26%"></div>
 
 <p align="center"><em>砂拉越州选逾1万军警及配偶提前投票 投票率达93.26%</em></p>
 
@@ -1610,7 +1578,7 @@ IPO后疑虑逐渐消退 Anthropic将迎华尔街投资评估
 
 砂拉越选举非正式结果：砂盟已得77席确定蝉联执政
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4a6914b14b37d034fcc3e0ac1dadd4b797b8bd0b0aeaede16131d3e43b923440%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="第13届砂拉越邦选举星期六（12月12日）投票。根据非正式计票结果，砂拉越邦看守总理阿邦佐哈里领导的砂盟已经胜选。 （海峡时报）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4a6914b14b37d034fcc3e0ac1dadd4b797b8bd0b0aeaede16131d3e43b923440?w=800&ssl=1&quality=75" alt="第13届砂拉越邦选举星期六（12月12日）投票。根据非正式计票结果，砂拉越邦看守总理阿邦佐哈里领导的砂盟已经胜选。 （海峡时报）"></div>
 
 <p align="center"><em>第13届砂拉越邦选举星期六（12月12日）投票。根据非正式计票结果，砂拉越邦看守总理阿邦佐哈里领导的砂盟已经胜选。 （海峡时报）</em></p>
 
@@ -1626,13 +1594,13 @@ IPO后疑虑逐渐消退 Anthropic将迎华尔街投资评估
 
 据选举委员会数据，这次投票率50.55％，即仅约一半选民出来投票，比上届60.67％低，是近几届砂拉越选举的新低。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fff2d46baee2a93c18f48ceba88c879bb548a8207ed2278bc300866db4bc97d4c&q=75" alt="砂拉越选举在即 安华重申与沙砂互信尊重"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ff2d46baee2a93c18f48ceba88c879bb548a8207ed2278bc300866db4bc97d4c?w=800&ssl=1&quality=75" alt="砂拉越选举在即 安华重申与沙砂互信尊重"></div>
 
 <p align="center"><em>砂拉越选举在即 安华重申与沙砂互信尊重</em></p>
 
 马国砂拉越选举：11月28日提名 12月12日投票
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fab31c817f300df82021ba65fb523ffd301fedf2fb080e975b5ad5b307abf7444&q=75" alt="马国砂拉越选举：11月28日提名 12月12日投票"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ab31c817f300df82021ba65fb523ffd301fedf2fb080e975b5ad5b307abf7444?w=800&ssl=1&quality=75" alt="马国砂拉越选举：11月28日提名 12月12日投票"></div>
 
 <p align="center"><em>马国砂拉越选举：11月28日提名 12月12日投票</em></p>
 
@@ -1666,7 +1634,7 @@ IPO后疑虑逐渐消退 Anthropic将迎华尔街投资评估
 
 韩国江原道山林发生大火迅速蔓延 500多人紧急疏散
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe9e1c35dfe9be8d147fb3ecc33b110486258b56823721e3a6b11a43ee5d88e14&q=75" alt="韩国江原道山林发生大火迅速蔓延 500多人紧急疏散"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e9e1c35dfe9be8d147fb3ecc33b110486258b56823721e3a6b11a43ee5d88e14?w=800&ssl=1&quality=75" alt="韩国江原道山林发生大火迅速蔓延 500多人紧急疏散"></div>
 
 <p align="center"><em>韩国江原道山林发生大火迅速蔓延 500多人紧急疏散</em></p>
 
@@ -1684,7 +1652,7 @@ IPO后疑虑逐渐消退 Anthropic将迎华尔街投资评估
 
 *2026-12-12 17:11*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb3f4570e476180c4cd74ca37c23479ea048f89ccfb50c406d3b531e5ee771142%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="盗猎、因发展与农业扩张导致的栖息地丧失，以及猎物减少等威胁，令马来西亚的马来亚虎数量估计已不足150只，较1950年代记录的3000只大幅减少。图摄于2025年吉隆坡。 （路透社档案照片）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b3f4570e476180c4cd74ca37c23479ea048f89ccfb50c406d3b531e5ee771142?w=800&ssl=1&quality=75" alt="盗猎、因发展与农业扩张导致的栖息地丧失，以及猎物减少等威胁，令马来西亚的马来亚虎数量估计已不足150只，较1950年代记录的3000只大幅减少。图摄于2025年吉隆坡。 （路透社档案照片）"></div>
 
 <p align="center"><em>盗猎、因发展与农业扩张导致的栖息地丧失，以及猎物减少等威胁，令马来西亚的马来亚虎数量估计已不足150只，较1950年代记录的3000只大幅减少。图摄于2025年吉隆坡。 （路透社档案照片）</em></p>
 
@@ -1698,11 +1666,11 @@ IPO后疑虑逐渐消退 Anthropic将迎华尔街投资评估
 
 《星报》报道，发现虎踪令岭嘉垦殖区居民感到担忧。近几个月来，当地至少有11头牛失踪或被发现死亡，当地居民起初怀疑是偷牛贼所为，直到监控画面据报拍到出现老虎。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F13042ff5df10f29d785dee0414affd2d3cd3ac5bfd4154567d69c28001696d4d&q=75" alt="马国五年2316野生动物命丧公路 包括马来貘等濒危动物"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/13042ff5df10f29d785dee0414affd2d3cd3ac5bfd4154567d69c28001696d4d?w=800&ssl=1&quality=75" alt="马国五年2316野生动物命丧公路 包括马来貘等濒危动物"></div>
 
 <p align="center"><em>马国五年2316野生动物命丧公路 包括马来貘等濒危动物</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F51d3161547ddf96f86fc96aa71401feabd568452932dc0b167c78b5039cab885&q=75" alt="霹雳苏丹响应保育计划 为四只马来亚虎幼崽命名"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/51d3161547ddf96f86fc96aa71401feabd568452932dc0b167c78b5039cab885?w=800&ssl=1&quality=75" alt="霹雳苏丹响应保育计划 为四只马来亚虎幼崽命名"></div>
 
 <p align="center"><em>霹雳苏丹响应保育计划 为四只马来亚虎幼崽命名</em></p>
 
@@ -1724,7 +1692,7 @@ IPO后疑虑逐渐消退 Anthropic将迎华尔街投资评估
 
 马国东铁首阶段正式通车 鹅唛至哥打峇鲁车程缩至约四小时 - 《联合早报》是全球华文用户信任的媒体，每天与你分享关于政治、社会、文化等热门议题的言论与观点。深入探讨各种议题，尽在zaobao.com.sg。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbfbe84ae7f4bcbef75d5be560424bc993253ec3bc5845ac5d8beb970fdb8a159%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="马来西亚首相安华（前排右二）与中国全国人大常委会副委员长肖捷（前排右三）在东铁通车仪式上剪彩，宣布东铁正式投入运营。参与见证的嘉宾还包括马国交通部长陆兆福（肖捷正后方）在内。 （马新社）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/bfbe84ae7f4bcbef75d5be560424bc993253ec3bc5845ac5d8beb970fdb8a159?w=800&ssl=1&quality=75" alt="马来西亚首相安华（前排右二）与中国全国人大常委会副委员长肖捷（前排右三）在东铁通车仪式上剪彩，宣布东铁正式投入运营。参与见证的嘉宾还包括马国交通部长陆兆福（肖捷正后方）在内。 （马新社）"></div>
 
 <p align="center"><em>马来西亚首相安华（前排右二）与中国全国人大常委会副委员长肖捷（前排右三）在东铁通车仪式上剪彩，宣布东铁正式投入运营。参与见证的嘉宾还包括马国交通部长陆兆福（肖捷正后方）在内。 （马新社）</em></p>
 
@@ -1738,11 +1706,11 @@ IPO后疑虑逐渐消退 Anthropic将迎华尔街投资评估
 
 安华也感谢中国对东铁的支持。他说：“这些重大项目不仅对马来西亚至关重要，对整个亚细安地区也同样关键。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6e87ab3043e2715d642fa2f94885666e36e79eb4303ba5b8f923ab3d25534a68&q=75" alt="东海岸铁路12月12日通车 马国公民首月乘车折扣30%"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6e87ab3043e2715d642fa2f94885666e36e79eb4303ba5b8f923ab3d25534a68?w=800&ssl=1&quality=75" alt="东海岸铁路12月12日通车 马国公民首月乘车折扣30%"></div>
 
 <p align="center"><em>东海岸铁路12月12日通车 马国公民首月乘车折扣30%</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcb8dd4c9ede3fa733054791d78c569b2bac97db7f9174207d3c90a51a2336b0c&q=75" alt="马国邀请中国总理李强12月访马 见证东铁通车"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/cb8dd4c9ede3fa733054791d78c569b2bac97db7f9174207d3c90a51a2336b0c?w=800&ssl=1&quality=75" alt="马国邀请中国总理李强12月访马 见证东铁通车"></div>
 
 <p align="center"><em>马国邀请中国总理李强12月访马 见证东铁通车</em></p>
 
@@ -1754,7 +1722,7 @@ IPO后疑虑逐渐消退 Anthropic将迎华尔街投资评估
 
 他说，马国地处东南亚，且具备独特区位优势，东铁作为泛亚铁路的关键工程，通车后将有力促进地区交通连接，持续释放辐射效应，促进区域经济一体化。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3a500c7e016d6dff7f04b8a4819e05cbe1e237d3acd0911506ccdbb78953b473&q=75" alt="马来西亚首相安华（左二）在通车仪式结束后，与中国全国人大常委会副委员长肖捷（左一）一同搭乘首趟东铁列车，从雪兰莪州鹅唛站前往彭亨州文冬站，再返回鹅唛站，亲身体验东铁的便捷服务。（马国首相办公室提供）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/3a500c7e016d6dff7f04b8a4819e05cbe1e237d3acd0911506ccdbb78953b473?w=800&ssl=1&quality=75" alt="马来西亚首相安华（左二）在通车仪式结束后，与中国全国人大常委会副委员长肖捷（左一）一同搭乘首趟东铁列车，从雪兰莪州鹅唛站前往彭亨州文冬站，再返回鹅唛站，亲身体验东铁的便捷服务。（马国首相办公室提供）"></div>
 
 <p align="center"><em>马来西亚首相安华（左二）在通车仪式结束后，与中国全国人大常委会副委员长肖捷（左一）一同搭乘首趟东铁列车，从雪兰莪州鹅唛站前往彭亨州文冬站，再返回鹅唛站，亲身体验东铁的便捷服务。（马国首相办公室提供）</em></p>
 
@@ -1776,7 +1744,7 @@ IPO后疑虑逐渐消退 Anthropic将迎华尔街投资评估
 
 *2026-12-12 09:51*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fce1f9085268b34de7b292557c05fff2e5d08d80dcda045ba56efe788e9560397%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="载有近1500名缅甸移民的缅军舰艇星期星期六（12月12日）抵达仰光附近的港口城镇丹林，这些移民的亲属在海军基地外等候。 （法新社）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ce1f9085268b34de7b292557c05fff2e5d08d80dcda045ba56efe788e9560397?w=800&ssl=1&quality=75" alt="载有近1500名缅甸移民的缅军舰艇星期星期六（12月12日）抵达仰光附近的港口城镇丹林，这些移民的亲属在海军基地外等候。 （法新社）"></div>
 
 <p align="center"><em>载有近1500名缅甸移民的缅军舰艇星期星期六（12月12日）抵达仰光附近的港口城镇丹林，这些移民的亲属在海军基地外等候。 （法新社）</em></p>
 
@@ -1794,13 +1762,13 @@ IPO后疑虑逐渐消退 Anthropic将迎华尔街投资评估
 
 联合国人权理事会促缅甸履行种族灭绝裁决 安理会同步开会施压
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F95e3505ac7faba570dbffdd8cc1026726383ccf5b6bf61fb64c97fac4dc91772&q=75" alt="联合国人权理事会促缅甸履行种族灭绝裁决 安理会同步开会施压"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/95e3505ac7faba570dbffdd8cc1026726383ccf5b6bf61fb64c97fac4dc91772?w=800&ssl=1&quality=75" alt="联合国人权理事会促缅甸履行种族灭绝裁决 安理会同步开会施压"></div>
 
 <p align="center"><em>联合国人权理事会促缅甸履行种族灭绝裁决 安理会同步开会施压</em></p>
 
 马国第二轮遣返行动 1450缅甸人乘军舰回国
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1e301908bfce08dbf04e3535ca5467812a0b962878cab11e208fd449e689fa8a&q=75" alt="马国第二轮遣返行动 1450缅甸人乘军舰回国"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1e301908bfce08dbf04e3535ca5467812a0b962878cab11e208fd449e689fa8a?w=800&ssl=1&quality=75" alt="马国第二轮遣返行动 1450缅甸人乘军舰回国"></div>
 
 <p align="center"><em>马国第二轮遣返行动 1450缅甸人乘军舰回国</em></p>
 
@@ -1818,7 +1786,7 @@ IPO后疑虑逐渐消退 Anthropic将迎华尔街投资评估
 
 *2026-12-11 21:42*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe131e57690aaf6bddc46cc64e2f5576e4abe7cbf2f8cdcfecfeac3ef4d099f27%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="泰国每年11月进入旱季后，空气污染问题就会加剧。首都曼谷星期五（12月11日）情况严重，灰蒙蒙的天空令城市天际线若隐若现，能见度显著下降。 （法新社）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e131e57690aaf6bddc46cc64e2f5576e4abe7cbf2f8cdcfecfeac3ef4d099f27?w=800&ssl=1&quality=75" alt="泰国每年11月进入旱季后，空气污染问题就会加剧。首都曼谷星期五（12月11日）情况严重，灰蒙蒙的天空令城市天际线若隐若现，能见度显著下降。 （法新社）"></div>
 
 <p align="center"><em>泰国每年11月进入旱季后，空气污染问题就会加剧。首都曼谷星期五（12月11日）情况严重，灰蒙蒙的天空令城市天际线若隐若现，能见度显著下降。 （法新社）</em></p>
 
@@ -1832,11 +1800,11 @@ IPO后疑虑逐渐消退 Anthropic将迎华尔街投资评估
 
 泰国近期雾霾显著加剧，主要是季节性气象条件恶化。泰国环境与健康问题专家颂提在社交媒体发文说，曼谷正进入一个四种气象因素可能同时出现的时期，这包括低风速、高湿度、温度逆温和大气混合层高度下降在内。它们相互作用，加剧了PM2.5积聚。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7d551511c1e74f514fe10c595882d931f773537d1b1eb58531650318049e8b03&q=75" alt="民众即将欢庆排灯节 新德里空气污染恶化"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7d551511c1e74f514fe10c595882d931f773537d1b1eb58531650318049e8b03?w=800&ssl=1&quality=75" alt="民众即将欢庆排灯节 新德里空气污染恶化"></div>
 
 <p align="center"><em>民众即将欢庆排灯节 新德里空气污染恶化</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F523550101e78086fd57d1d69ec01021926f37f5dd95d6eb0085efe50cd2d4797&q=45" alt="缅甸采矿活动疑污染泰北河流 威胁沿岸居民生计"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/523550101e78086fd57d1d69ec01021926f37f5dd95d6eb0085efe50cd2d4797?w=800&ssl=1&quality=65" alt="缅甸采矿活动疑污染泰北河流 威胁沿岸居民生计"></div>
 
 <p align="center"><em>缅甸采矿活动疑污染泰北河流 威胁沿岸居民生计</em></p>
 
@@ -1856,7 +1824,7 @@ IPO后疑虑逐渐消退 Anthropic将迎华尔街投资评估
 
 上议员任期届满 马国第二财长阿米尔韩沙卸任 - 《联合早报》是全球华文用户信任的媒体，每天与你分享关于政治、社会、文化等热门议题的言论与观点。深入探讨各种议题，尽在zaobao.com.sg。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F503a6bf2a75bccc0bf4574d389bebd524078059157ff1d712817218e522aec6e%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="马来西亚首相兼财政部长安华（左）星期五（12月11日）在脸书贴文，感谢阿米尔韩沙担任第二财长期间的服务与贡献。 （取自安华脸书）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/503a6bf2a75bccc0bf4574d389bebd524078059157ff1d712817218e522aec6e?w=800&ssl=1&quality=75" alt="马来西亚首相兼财政部长安华（左）星期五（12月11日）在脸书贴文，感谢阿米尔韩沙担任第二财长期间的服务与贡献。 （取自安华脸书）"></div>
 
 <p align="center"><em>马来西亚首相兼财政部长安华（左）星期五（12月11日）在脸书贴文，感谢阿米尔韩沙担任第二财长期间的服务与贡献。 （取自安华脸书）</em></p>
 
@@ -1870,11 +1838,11 @@ IPO后疑虑逐渐消退 Anthropic将迎华尔街投资评估
 
 马国财政部当天发文告指出，阿米尔韩沙任职期间，在制定2025年至2027年财政预算案，以及落实各项预算措施方面发挥重要作用。卸任第二财长后，他将继续担任国库控股董事，运用自身经验与专业知识，为国家经济及投资发展作出贡献。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5f2466825c0cdc15031aef84305f9b23ddbce683b40fc411f6ba6cf92f708a47&q=75" alt="AI需求带动 马国第三季经济增长5.5%"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5f2466825c0cdc15031aef84305f9b23ddbce683b40fc411f6ba6cf92f708a47?w=800&ssl=1&quality=75" alt="AI需求带动 马国第三季经济增长5.5%"></div>
 
 <p align="center"><em>AI需求带动 马国第三季经济增长5.5%</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdf6cd6e7fea952bd5d1b225dbecaddeb3d6c14056fd25ad236dc995936b337fa&q=75" alt="财政表现改善 马总审计署：濒海战斗舰再延误"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/df6cd6e7fea952bd5d1b225dbecaddeb3d6c14056fd25ad236dc995936b337fa?w=800&ssl=1&quality=75" alt="财政表现改善 马总审计署：濒海战斗舰再延误"></div>
 
 <p align="center"><em>财政表现改善 马总审计署：濒海战斗舰再延误</em></p>
 
@@ -1889,43 +1857,3 @@ IPO后疑虑逐渐消退 Anthropic将迎华尔街投资评估
 安华期望阿米尔韩沙继续发挥自身经验与专业知识，在其他岗位上为人民福祉及国家发展作出贡献。
 
 > 原文出處：[上议员任期届满 马国第二财长阿米尔韩沙卸任](https://www.zaobao.com.sg/news/sea/story20261211-10142357)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
-
-
----
-### 马国空军运毒案主要通缉犯 料下周二押送回国
-
-*2026-12-11 19:32*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb71b781aaa0f63914bfb7985cd2e558aa7bef5a8db1b7e0b7cc3eebc952920c2%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="疑是马来西亚空军运毒案团伙首脑的德卫乌丁星期三（12月9日）晚在印尼落网。马国警方将派遣人员前往印尼将他押送回国。 （马国警方照片）"></div>
-
-<p align="center"><em>疑是马来西亚空军运毒案团伙首脑的德卫乌丁星期三（12月9日）晚在印尼落网。马国警方将派遣人员前往印尼将他押送回国。 （马国警方照片）</em></p>
-
-（亚庇综合讯）涉嫌利用马来西亚空军航空设施 走私毒品 案的主要通缉犯德卫乌丁， 日前在印度尼西亚落网后 ，预计将于下周二移交马国警方调查。
-
-德卫乌丁是沙巴州巫统前基层领袖，马国警方早前指他很可能是此案的贩毒团伙首脑。他星期三（12月9日）晚在印尼北加里曼丹省一间住家内落网，随后被押往雅加达。
-
-据马国媒体报道，马国警察总部毒品罪案调查部总监胡申星期五（12月11日）召开记者会说，根据马印两国执法当局达成的共识，马国警方将派遣一支队伍前往雅加达，将德卫乌丁押送回国，以展开进一步调查。
-
-他说，德卫乌丁落网是两国执法单位共享情报及合作的成果。目前，警方仍在调查他如何潜逃出境，并将查明他是否拥有双重身份。
-
-胡申透露，警方已锁定沙巴两个大型贩毒团伙——“德卫帮”及“迈克帮”。其中，“德卫帮”首脑正是德卫乌丁，而“迈克帮”则涉及警方今年3月在实邦加港口侦破的毒品案。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F29817c11bf1994fd18d1a2aaa1c3bfe794c4a56c16af36d36b3728409feff61f&q=75" alt="沙巴仙本那起获逾196万冰毒 警追查是否涉空军运毒案"></div>
-
-<p align="center"><em>沙巴仙本那起获逾196万冰毒 警追查是否涉空军运毒案</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb6d8fc7366789e950fb2776c4d4c64efe1ce769976f1cfd78899e57a106f40c6&q=75" alt="马国空军贩毒案 涉案毒品多达3公吨"></div>
-
-<p align="center"><em>马国空军贩毒案 涉案毒品多达3公吨</em></p>
-
-警方调查发现，相关贩毒网络长期从泰国走私毒品，再利用马国半岛的雪兰莪州巴生港口将毒品运入东马沙巴，继而转运至菲律宾及印尼。
-
-马国警方于11月中揭露这起轰动全国的空军运毒案，捣破涉嫌利用军事航空设施走私毒品的国际贩毒团伙，起获1136公斤毒品，估计价值5688万令吉（约1777万新元）。
-
-警方至今已逮捕36名嫌犯，并提控其中12人。目前，警方仍在追捕一对34岁的夫妇努鲁莱达及纳兹里，两人涉嫌负责毒品分销与运输工作。
-
-马国首相 安华 星期五告诉媒体，他同意成立皇家调查委员会，调查不法分子利用空军资产走私毒品案。
-
-不过，他强调，执法当局应继续打击毒品走私活动，不应等到皇委会成立后才采取行动。
-
-> 原文出處：[马国空军运毒案主要通缉犯 料下周二押送回国](https://www.zaobao.com.sg/news/sea/story20261211-10141582)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有

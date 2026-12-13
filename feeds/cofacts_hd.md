@@ -1,3 +1,13 @@
+### https://www.facebook.com/share/v/1MrtP2KfXv/
+
+*2026-12-13 06:17｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/1MrtP2KfXv/
+
+> 原文出處：[https://www.facebook.com/share/v/1MrtP2KfXv/](https://cofacts.tw/article/393o3fxr1rycf)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ### https://news.cnyes.com/news/id/6691708
 
 *2026-12-13 06:14｜Cofacts 真的假的（社群查核資料）*
@@ -955,43 +965,3 @@ https://www.threads.com/share/BBis0dzkRu
 支援中心 Line ID：@281bqjhs
 
 > 原文出處：[您的 Apple ID 帳戶正處於異常狀態。](https://cofacts.tw/article/1p006jdw89kxb)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-### 12:10
-
-*2026-12-12 16:17｜Cofacts 真的假的（社群查核資料）*
-
-12:10
-
-=
-
-goods.famiport.com.nsdbvr.top
-
-Threads
-
-— FamilyMart
-
-全家便利商店
-
-付款明細
-
-訂單編號
-
-GM5504580694
-
-訂單時間 2026-12-13 00:09:40
-
-付款方式 取貨付款
-
-訂單金額 $60.00
-
-完成下單
-
-訂單備註
-
-備註說明(限150字以内)
-
-25
-
-> 原文出處：[12:10](https://cofacts.tw/article/CjkLa6IBEY7yIwhpvZjO)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

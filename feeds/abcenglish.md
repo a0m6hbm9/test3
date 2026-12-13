@@ -158,13 +158,13 @@ Advocates and First Nations mums forced to birth off country due to doctor short
 
 
 ---
-### Live: Tszyu brutally knocked out by Lara in world title bout
+### Tszyu's boxing future questioned again after another brutal knockout in title fight
 
 *2026-12-13 00:46｜Jon Healy*
 
-Tim Tszyu is knocked out by Erislandy Lara in the 10th round of their middleweight title fight on the Gold Coast. Follow live.
+Tim Tszyu cops another devastating knockout, sent to the canvas three times in his middleweight world title fight against American veteran Erislandy Lara.
 
-> 原文出處：[Live: Tszyu brutally knocked out by Lara in world title bout](https://www.abc.net.au/news/2026-12-13/live-tim-tszyu-vs-erislandy-lara-boxing-fight/107492344)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Tszyu's boxing future questioned again after another brutal knockout in title fight](https://www.abc.net.au/news/2026-12-13/live-tim-tszyu-vs-erislandy-lara-boxing-fight/107492344)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---

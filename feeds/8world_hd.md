@@ -1,3 +1,43 @@
+### 扎吉哈父亲逝世 享年78岁
+
+*2026-12-13 13:59*
+
+摘要：主管回教事务代部长扎吉哈的父亲、莫哈末阿末（Mohamad bin Ahmad）在星期四（10日）逝世，享年78岁。
+
+新传媒马来新闻网Berita报道，莫哈末阿末的遗体隔天在巴亚维回教堂（Masjid Ba'alwie）接受殡礼祈祷，接着在同天下午约2点30分入土为安。
+
+他自1985年起在回教社会发展理事会（MENDAKI）担任志工，通过回教社会发展理事会补习计划（MTP）辅导年轻人学习，提升马来、回教社群的教育水平。
+
+此外，他曾服务过的组织也包括新加坡马来教师联合会（Kesatuan Guru-Guru Melayu Singapura，简称KGMS）、全国学生军团（National Cadet Corps，简称NCC）和阿尔穆塔金回教堂（Masjid Al-Muttaqin）。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/design_untitled_19.png?w=1200&ssl=1&quality=75)
+
+主管回教事务的代部长扎吉哈（左图白衣者）与家人在蔡厝港回教坟场和平墓地（Pusara Aman）送别父亲（右图右二）。（图：新传媒BERITA/Batrisyia Kamal Baharim、Facebook/扎吉哈）
+
+主管回教事务代部长兼国防部高级政务部长扎吉哈的父亲、莫哈末阿末（Mohamad bin Ahmad）在星期四（10日）逝世，享年78岁。 新传媒马来新闻网Berita报道，莫哈末阿末的遗体隔天在巴亚维回教堂（Masjid Ba'alwie）接受殡礼祈祷，接着在同天下午约2点30分入土为安。 莫哈末阿末一生持续在教育和社会工作领域奉献，退休后也不例外。 他自1985年起在回教社会发展理事会（MENDAKI）担任义工，通过回教社会发展理事会补习计划（MTP）辅导年轻人学习，提升马来、回教社群的教育水平。 此外，他曾服务过的组织也包括新加坡马来教师联合会（Kesatuan Guru-Guru Melayu Singapura，简称KGMS）、全国学生军团（National Cadet Corps，简称NCC）和阿尔穆塔金回教堂（Masjid Al-Muttaqin）。
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/202612_zaqy_family_pusara_aman.png?w=1200&ssl=1&quality=75)
+
+主管回教事务的代部长扎吉哈（白衣者）与家人雨中在蔡厝港回教坟场和平墓地（Pusara Aman）送别父亲。（图：新传媒BERITA/Batrisyia Kamal Baharim）
+
+也是马西岭-油池集选区国会议员的扎吉哈星期四在Facebook发布讣闻，表示父亲在回教具深厚教义的Rejab（七月份）伊始时回归真主的怀抱，在众亲的陪伴之下离世。 他说，父亲在过去一年与病魔搏斗，如今离世，令家人万分不舍。 但他很庆幸，父亲自小为他树立了好榜样。 “对很多人来说，他是莫哈末老师（Cikgu Mohamad）。他影响了无数人的生命，并深信终身学习和回馈社会的重要性。” “即使是退休之后，他依旧回馈社区。今天的我还有那想要服务他人的心志都是受他影响。”
+
+扎吉哈在1980年代在美华中学（Mayflower Secondary School）就读期间，也曾参加回教社会发展理事会的补习计划，当时他的父亲正是补习计划的导师之一。 这段经历后来促使扎吉哈追随父亲的脚步，在南洋理工大学求学期间成为回教社会发展理事会的导师。 目前，身为回教社会发展理事会主席的扎吉哈领导着父亲长期服务社群的组织，延续父亲灌输的奉献精神。
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/202612_prayer_zaqy_father.png?w=1200&ssl=1&quality=75)
+
+星期五聚礼后，多个马来回教社区代表在巴亚维回教堂为莫哈末阿莫的遗体举行殡礼。（图：新传媒BERITA/Batrisyia Kamal Baharim）
+
+回教社会发展理事会副总裁诺拉斯琳达祖贝博士（Noraslinda Zuber），在安葬仪式结束后在蔡厝港回教坟场和平墓地（Pusara Aman）接受访问时，感谢莫哈末阿末为提升社群教育水平所作的一切贡献。 “他在回教社会发展理事会期间，传授知识，帮助我们的年轻人学习。 “已故者的贡献对回教社会发展理事会和整个社群意义重大。我希望他的一切贡献能激励回教社会发展理事会的年轻义工，也激励所有希望帮助我们社群的人士。” 前往回教堂向已故者致以最后敬意的包括：前主管回教事务部长雅国博士；文化、社区及青年部兼交通部政务部长马炎庆；碧山--大巴窑集选区国会议员安迪（Saktiandi Supaat）；白沙-樟宜集选区国会议员沙礼尔（Sharael Taha），以及东海岸集选区国会议员何礼娜（Hazlina Abdul Halim）。
+
+> 原文出處：[扎吉哈父亲逝世 享年78岁](https://www.8world.com/singapore/acting-minister-muslim-affairs-zaqy-mohamad-pays-tribute-to-father-3368466)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ### 塞尔维亚军工炸药厂爆炸酿严重死伤 全国哀悼三天
 
 *2026-12-13 13:59*
@@ -12,7 +52,7 @@
 
 ---
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-12t141610z_2011314774_rc276paq9iwi_rtrmadp_3_serbia-blast.jpg%3Fitok%3DaqX3iJb0&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t141610z_2011314774_rc276paq9iwi_rtrmadp_3_serbia-blast.jpg?w=1200&ssl=1&quality=75)
 
 塞尔维亚首都贝尔格莱德的军工炸药厂发生猛烈爆炸。（图：路透社）
 
@@ -42,7 +82,7 @@
 
 ---
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg%3Fitok%3Dy2RYwZYI&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75)
 
 在纽约布鲁克林，数百名民众聚集在事发地铁站外；月台铁柱上插满了鲜花寄托哀思。（图：路透社）
 
@@ -50,7 +90,7 @@
 
 在纽约布鲁克林，数百名民众聚集在事发地铁站外，梁杰财的亲属及纽约州议员也到场悼念。月台铁柱上插满了鲜花寄托哀思。 现场搭起临时舞台，摆放梁杰财面带微笑的黑白遗照、蜡烛及多个白色花圈。不少民众手持写有“我们都是梁杰财”和“为梁杰财伸张正义”等字眼的标语，也有人在地铁站周围摆放鲜花、照片及食物，表达哀思。
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-13t000607z_767394527_rc2l6pa2bcw8_rtrmadp_3_usa-crime-new-york.jpg%3Fitok%3DHN8JI7Au&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-13t000607z_767394527_rc2l6pa2bcw8_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75)
 
 梁杰财的表弟吴继明（右）到场悼念，呼吁民众团结一致。（图：路透社）
 
@@ -58,7 +98,7 @@
 
 在首都华盛顿，数百名民众聚集在华盛顿纪念碑附近，有人高举美国国旗，也有人手持写有“亚裔生命同样重要”及“为梁杰财伸张正义”等字眼的标语。 一名带着父亲及两名年幼孩子出席集会的女子说，自己是移民的后代，父亲也曾在餐馆长时间工作，因此对梁杰财的遭遇特别有感触。 主办方也安排民众默哀42秒，纪念梁杰财42年的人生，以及他生前作为一名厨师辛勤工作的付出。 美国华人联合会全国董事会主席表示，除了为梁杰财伸张正义，主办方更希望保障所有人的安全，并探讨如何从根本上防止类似事件再次发生。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-12t222647z_172923502_rc2l6pay4vhd_rtrmadp_3_usa-crime-new-york.jpg%3Fitok%3Dg54kBcK1&q=75" alt="华裔厨师遇袭身亡 家属获逾1200万美元捐款"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t222647z_172923502_rc2l6pay4vhd_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭身亡 家属获逾1200万美元捐款"></div>
 
 <p align="center"><em>华裔厨师遇袭身亡 家属获逾1200万美元捐款</em></p>
 
@@ -88,7 +128,7 @@
 
 ---
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-11t170725z_505507514_rc2t5pag91v9_rtrmadp_3_russia-putin.jpg%3Fitok%3D0vpYOQ5E&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-11t170725z_505507514_rc2t5pag91v9_rtrmadp_3_russia-putin.jpg?w=1200&ssl=1&quality=75)
 
 美国总统特朗普表示，俄罗斯总统普京将通过视频连线方式，参加二十国集团领导人峰会。
 
@@ -110,7 +150,7 @@
 
 英格兰超级足球联赛消息：曼彻斯特市队以3比3，踢和切尔西。利物浦和利兹联队互交白卷。富勒姆以0比2，不敌布伦特福德。伊普斯维奇以0比3，败给纽卡斯尔。
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-12t200004z_365694144_up1emcc1hdjn1_rtrmadp_3_soccer-england-mci-che.jpg%3Fitok%3DLl5GZ-mb&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t200004z_365694144_up1emcc1hdjn1_rtrmadp_3_soccer-england-mci-che.jpg?w=1200&ssl=1&quality=75)
 
 曼彻斯特市队以3比3，踢和切尔西。（图：路透社）
 
@@ -134,7 +174,7 @@ English Premier League
 
 ---
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fap26346802405413.jpg%3Fitok%3DEW-lF7QD&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/ap26346802405413.jpg?w=1200&ssl=1&quality=75)
 
 美国副总统万斯指全球主义时代已经结束，并敦促美国企业高管优先聘用国内工人，而不是外国劳工。
 
@@ -168,7 +208,7 @@ English Premier League
 
 ---
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fimage-92230bc9.jpg%3Fitok%3D5FoplXXR&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/image-92230bc9.jpg?w=1200&ssl=1&quality=75)
 
 悉尼两名年轻男子出席音乐节时，疑似因为吸食过量毒品而丧命。（图：澳洲广播公司)
 
@@ -204,7 +244,7 @@ English Premier League
 
 ---
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F32bc7d11-b047-4e47-b506-ced253d33b93.png%3Fitok%3D7vjgs5Ea&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/32bc7d11-b047-4e47-b506-ced253d33b93.png?w=1200&ssl=1&quality=75)
 
 枪击案后，人们在密尔沃基伊斯兰宣教中心外的抗议活动中相互安慰。(图：美联社）
 
@@ -252,7 +292,7 @@ English Premier League
 
 ---
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_113648.png%3Fitok%3DEwt0UmyC&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_113648.png?w=1200&ssl=1&quality=75)
 
 众筹平台The Give Collective为父子一家三口另设独立众筹渠道，让善心人士直接提供经济援助。（图：The Give Collection）
 
@@ -278,7 +318,7 @@ The Give Collective昨天在Facebook发文说，视频发布后有不少网民�
 
 ---
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Ffirefighter_extinguishing_forest_fire_indonesia_20260905_kalimantan_ap_regina_safri.png%3Fitok%3DCUey_0Rx&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/firefighter_extinguishing_forest_fire_indonesia_20260905_kalimantan_ap_regina_safri.png?w=1200&ssl=1&quality=75)
 
 资料画面：印尼消防员今年9月在加里曼丹尝试扑灭林火。（图：美联社/Regina Safri）
 
@@ -288,19 +328,19 @@ The Give Collective昨天在Facebook发文说，视频发布后有不少网民�
 
 环境局强调，将根据《跨境烟霾污染法令》，追究所有造成或加剧新加坡跨境烟霾问题企业的责任。 《8视界新闻网》早前报道 ，根据《跨境烟霾污染法令》(THPA)，无合理理由而不遵守通知要求，以及妨碍总监履行职责，均属违法行为。可被罚款最高5000元、监禁最长一个月，或两者兼施。 不过，收到通知并不代表企业已被认定须为烟霾负责。 当局可通过所收集的资料，厘清在新加坡注册的企业与旗下印尼业务之间的关系，以及企业采取了哪些措施，预防和处理特许经营地内的火患。 若企业被认定造成或加剧跨境烟霾污染，每天可被罚款最高10万元，罚款总额以200万元为上限。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F26%2F20261026_indo_haze_firefighter.jpg%3Fitok%3Do62YZmWO&q=75" alt="两家棕榈油公司先后披露 接获环境局进一步调查通知"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_indo_haze_firefighter.jpg?w=1200&ssl=1&quality=75" alt="两家棕榈油公司先后披露 接获环境局进一步调查通知"></div>
 
 <p align="center"><em>两家棕榈油公司先后披露 接获环境局进一步调查通知</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F26%2F20261026_chinatown_haze.jpg%3Fitok%3DE8eX4g4X&q=75" alt="【一文看懂】因跨境烟霾接环境局通知 十家企业什么来历？"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="【一文看懂】因跨境烟霾接环境局通知 十家企业什么来历？"></div>
 
 <p align="center"><em>【一文看懂】因跨境烟霾接环境局通知 十家企业什么来历？</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Flaw.jpg%3Fitok%3DMZBaXucc&q=75" alt="政府将追查造成烟霾的企业 成立专家小组跨境调查"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/law.jpg?w=1200&ssl=1&quality=75" alt="政府将追查造成烟霾的企业 成立专家小组跨境调查"></div>
 
 <p align="center"><em>政府将追查造成烟霾的企业 成立专家小组跨境调查</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F04%2F120493.jpg%3Fitok%3D0MNfj99w&q=75" alt="国会提呈跨境烟霾污染法令修正案 涉事企业未定罪也可受商业限制"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/04/120493.jpg?w=1200&ssl=1&quality=75" alt="国会提呈跨境烟霾污染法令修正案 涉事企业未定罪也可受商业限制"></div>
 
 <p align="center"><em>国会提呈跨境烟霾污染法令修正案 涉事企业未定罪也可受商业限制</em></p>
 
@@ -322,7 +362,7 @@ The Give Collective昨天在Facebook发文说，视频发布后有不少网民�
 
 ---
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F934959453_1767890544692505_652798238495026321_n.jpg%3Fitok%3DamQqqLFQ&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/934959453_1767890544692505_652798238495026321_n.jpg?w=1200&ssl=1&quality=75)
 
 马来西亚东海岸铁路第一阶段昨天（12日）正式通车。（图：Facebook/Anwar Ibrahim）
 
@@ -352,7 +392,7 @@ The Give Collective昨天在Facebook发文说，视频发布后有不少网民�
 
 因此，这条运输路线可能对制药原料、农产品和食品等对运输时间要求较高的货物更具吸引力。
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_105741.png%3Fitok%3D2RSM2YK1&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_105741.png?w=1200&ssl=1&quality=75)
 
 2022年6月23日，马来西亚彭亨州文冬的东海岸铁路（ECRL）云顶隧道。（图：法新社）
 
@@ -396,7 +436,7 @@ The Give Collective昨天在Facebook发文说，视频发布后有不少网民�
 
 从业界人士的分析来看，东铁有望改善马国东西海岸之间的物流衔接，并为国际货运提供替代路线，但要动摇新加坡作为国际中转枢纽的地位，并非易事。
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F02%2F000_9ap4jg.jpg%3Fitok%3DmH5p-_B2&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2022/02/02/000_9ap4jg.jpg?w=1200&ssl=1&quality=75)
 
 丹戎巴葛集装箱码头。（图：法新社/ROSLAN RAHMAN）
 
@@ -432,7 +472,7 @@ The Give Collective昨天在Facebook发文说，视频发布后有不少网民�
 
 ---
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-12t112010z_95139585_rc2henav4llh_rtrmadp_3_belgium-government-de-wever.jpg%3Fitok%3DAFMa9cny&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t112010z_95139585_rc2henav4llh_rtrmadp_3_belgium-government-de-wever.jpg?w=1200&ssl=1&quality=75)
 
 比利时执政联盟就削减开支的财政预算谈判失败，比利时首相德韦弗（Bart De Wever）请辞，并获得国王接纳，令当地政局陷入不明朗。
 
@@ -445,58 +485,6 @@ The Give Collective昨天在Facebook发文说，视频发布后有不少网民�
 德韦弗在上个月初也曾因为联合政府未能就新预算达成协议，而提出辞职，但被国王拒绝。
 
 > 原文出處：[比利时执政联盟预算谈判破裂 首相德韦弗请辞获准](https://www.8world.com/world/belgiums-prime-minister-resigns-after-failed-budget-negotiations-3368391)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-### 柔佛州务大臣试乘新柔地铁 建议改善指示牌和遮雨棚
-
-*2026-12-13 10:34*
-
-摘要：新柔地铁进入最后准备阶段，柔佛州务大臣翁哈菲兹试乘往返新山武吉查卡站和新加坡兀兰北站。
-
-代表团建议改善方向指示牌，并在新山中央车站周边行人通道增建遮雨棚，提升跨境乘客体验。
-
-报道指出，两国相关机构协调合作，是确保新柔地铁系统顺利运作的关键。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F5d22fe00-f624-4e2b-abf8-61620b66e805.png%3Fitok%3DjZM4dsL0&q=75)
-
-柔佛州务大臣翁哈菲兹亲自试乘新柔地铁。（图：星洲日报）
-
-新柔地铁系统进入最后准备阶段，柔佛州务大臣翁哈菲兹亲自试乘后，提出改善方向指示牌及增建遮雨棚等建议，以提升乘客的跨境通行体验。
-
-《星洲日报》报道，翁哈菲兹日前率领代表团搭乘新柔地铁，往返从新山武吉查卡站和新加坡兀兰北站，了解系统运作及通关流程。
-
-随行者包括马来西亚驻新加坡最高专员阿妮占，以及柔州公共工程、交通、基础设施及通讯委员会主席莫哈末法兹里等。
-
-代表团在试乘过程中发现，部分细节仍有改善空间，包括增设更清晰的方向指示牌，以及在新山中央车站（JB Sentral）周边行人通道加建遮雨棚，让乘客免受日晒雨淋。
-
-报道指出，两国相关机构保持协调与合作，是确保新柔地铁系统顺利运作的关键。
-
-柔佛州务大臣试乘新柔地铁 建议改善指示牌和遮雨棚
-
-陆兆福：将确保新柔地铁及东铁顺利启用 解决列车服务中断问题
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2Floke.jpg%3Fitok%3DIZvuZfJ-&q=75" alt="陆兆福：将确保新柔地铁及东铁顺利启用 解决列车服务中断问题"></div>
-
-<p align="center"><em>陆兆福：将确保新柔地铁及东铁顺利启用 解决列车服务中断问题</em></p>
-
-新柔地铁通车在即 柔州拟推广平价美食中心
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2Fjb.jpg%3Fitok%3DZe5Xe7GU&q=75" alt="新柔地铁通车在即 柔州拟推广平价美食中心"></div>
-
-<p align="center"><em>新柔地铁通车在即 柔州拟推广平价美食中心</em></p>
-
-新柔地铁通车在即 跨境巴士业者不怕失客源反看好商机
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fbernama.jpg%3Fitok%3DOusbfcFy&q=75" alt="新柔地铁通车在即 跨境巴士业者不怕失客源反看好商机"></div>
-
-<p align="center"><em>新柔地铁通车在即 跨境巴士业者不怕失客源反看好商机</em></p>
-
-> 原文出處：[柔佛州务大臣试乘新柔地铁 建议改善指示牌和遮雨棚](https://www.8world.com/southeast-asia/johor-singapore-rapid-transit-system-rts-link-in-final-preparation-stage-3368381)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -846,39 +834,55 @@ browse-n-borrow kiosk
 
 
 ---
-### 小型电子垃圾回收更便利 居民可免费索取回收袋投进信箱
+### 柔佛州务大臣试乘新柔地铁 建议改善指示牌和遮雨棚
 
-*2026-12-12 18:36*
+*2026-12-13 10:34*
 
-摘要：小型电子垃圾回收将更加方便。从来临星期一（14日）起，本地居民可以将旧手机、平板电脑和电池等小型电子垃圾装入特制回收袋中，再投入附近组屋或公寓的指定信箱进行回收。
+摘要：新柔地铁进入最后准备阶段，柔佛州务大臣翁哈菲兹试乘往返新山武吉查卡站和新加坡兀兰北站。
 
-本地电子垃圾回收公司KGS与新加坡邮政合作，推出一项名为TakeBag Mini的电子垃圾回收计划，让居民可以上网免费索取回收袋，并通过住家信箱领取，无须预约。
+代表团建议改善方向指示牌，并在新山中央车站周边行人通道增建遮雨棚，提升跨境乘客体验。
 
-居民只须将符合规定的小型电子垃圾装入袋中，封好回收袋后，再投入附近组屋或公寓楼下，标有SingPost@MyBlock的指定信箱即可。目前全岛共有超过2万个这样的指定信箱。
+报道指出，两国相关机构协调合作，是确保新柔地铁系统顺利运作的关键。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-小型电子垃圾回收将更加方便。从来临星期一（14日）起，本地居民可以将旧手机、平板电脑和电池等小型电子垃圾装入特制回收袋中，再投入附近组屋或公寓的指定信箱进行回收。
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/5d22fe00-f624-4e2b-abf8-61620b66e805.png?w=1200&ssl=1&quality=75)
 
-居民只须将符合规定的小型电子垃圾装入袋中，封好回收袋后，再投入附近组屋或公寓楼下，标有SingPost@MyBlock的指定信箱即可。
+柔佛州务大臣翁哈菲兹亲自试乘新柔地铁。（图：星洲日报）
 
-新加坡邮政目前在全岛组屋区和参与计划的私人公寓内，共设有超过2万个SingPost@MyBlock信箱。
+新柔地铁系统进入最后准备阶段，柔佛州务大臣翁哈菲兹亲自试乘后，提出改善方向指示牌及增建遮雨棚等建议，以提升乘客的跨境通行体验。
 
-如果指定信箱已满，居民也可按照回收袋上的指示，将袋子投入新邮政的邮筒，或送往其他指定投递点。
+《星洲日报》报道，翁哈菲兹日前率领代表团搭乘新柔地铁，往返从新山武吉查卡站和新加坡兀兰北站，了解系统运作及通关流程。
 
-整个回收过程，包括回收袋、邮寄、退回及回收处理，居民都无须付费。
+随行者包括马来西亚驻新加坡最高专员阿妮占，以及柔州公共工程、交通、基础设施及通讯委员会主席莫哈末法兹里等。
 
-每个回收袋都附有条形码，新邮政可借此核实回收袋是否已退回，再交由KGS进行回收处理。条形码也可用于核实袋内电子垃圾的种类。
+代表团在试乘过程中发现，部分细节仍有改善空间，包括增设更清晰的方向指示牌，以及在新山中央车站（JB Sentral）周边行人通道加建遮雨棚，让乘客免受日晒雨淋。
 
-居民可通过TakeBag Mini网站查询符合回收规定的物品清单，并按照指示包装电子垃圾。
+报道指出，两国相关机构保持协调与合作，是确保新柔地铁系统顺利运作的关键。
 
-永续发展与环境部高级政务部长普杰立医生，今天（12日）晚间在Facebook发文表示，新计划的目的是让居民能够更便捷地回收小型电子垃圾。
+柔佛州务大臣试乘新柔地铁 建议改善指示牌和遮雨棚
 
-他说：“我们希望通过提供更便利的回收渠道，鼓励大家养成可持续的生活习惯，共同构建一个更绿色的社区。”
+陆兆福：将确保新柔地铁及东铁顺利启用 解决列车服务中断问题
 
-> 原文出處：[小型电子垃圾回收更便利 居民可免费索取回收袋投进信箱](https://www.8world.com/singapore/small-ewaste-dropped-off-at-letterboxes-3368026)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/loke.jpg?w=1200&ssl=1&quality=75" alt="陆兆福：将确保新柔地铁及东铁顺利启用 解决列车服务中断问题"></div>
+
+<p align="center"><em>陆兆福：将确保新柔地铁及东铁顺利启用 解决列车服务中断问题</em></p>
+
+新柔地铁通车在即 柔州拟推广平价美食中心
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/jb.jpg?w=1200&ssl=1&quality=75" alt="新柔地铁通车在即 柔州拟推广平价美食中心"></div>
+
+<p align="center"><em>新柔地铁通车在即 柔州拟推广平价美食中心</em></p>
+
+新柔地铁通车在即 跨境巴士业者不怕失客源反看好商机
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/08/bernama.jpg?w=1200&ssl=1&quality=75" alt="新柔地铁通车在即 跨境巴士业者不怕失客源反看好商机"></div>
+
+<p align="center"><em>新柔地铁通车在即 跨境巴士业者不怕失客源反看好商机</em></p>
+
+> 原文出處：[柔佛州务大臣试乘新柔地铁 建议改善指示牌和遮雨棚](https://www.8world.com/southeast-asia/johor-singapore-rapid-transit-system-rts-link-in-final-preparation-stage-3368381)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1598,7 +1602,7 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 *2026-12-10 06:33*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F14%2Fistock-1417647975.jpg%3Fitok%3Dz59WaTI0&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/01/14/istock-1417647975.jpg?w=1200&ssl=1&quality=75)
 
 西班牙甲组足球联赛消息：巴列卡诺以0比5，惨败给毕尔巴鄂。
 
@@ -1728,6 +1732,6 @@ UEFA Champions League
 
 西班牙甲组足球联赛消息：塞维利亚以6比1，轻取马拉加。
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F14%2Fistock-1417647975.jpg%3Fitok%3Dz59WaTI0&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/01/14/istock-1417647975.jpg?w=1200&ssl=1&quality=75)
 
 > 原文出處：[西甲：塞维利亚轻取马拉加](https://www.8world.com/sports/laliga-3363266)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾

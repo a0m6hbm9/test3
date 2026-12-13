@@ -476,9 +476,7 @@ ADOR表示，谐潾和惠仁明年将通过新辑回归，玟池将挑战演技�
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F12%2FMYH20261212004400038_P1.jpg&q=75" alt="韩联社主办河南国际越野跑嘉年华圆满举行"></div>
-
-<p align="center"><em>韩联社主办河南国际越野跑嘉年华圆满举行</em></p>
+韩最高院长弹劾案审理下周启动 一线法官会否表态引关注
 
 韩羽球名将安洗莹无缘年终总决赛四强 57连胜告破
 

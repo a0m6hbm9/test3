@@ -126,6 +126,22 @@
 
 
 ---
+### 2026年第十届全国体育运动会闭幕：胡志明市体育代表团荣获团体总成绩第一
+
+*2026-12-13 13:49*
+
+12月12日，2026年第十届全国体育运动会闭幕仪式在胡志明市富寿马戏团和多功能表演剧场（富寿坊）隆重举行。
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/aoboplu/2026_12_11/potal-hon-400-van-dong-vien-tham-du-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-9212599-2439-3430.jpg?w=1200&ssl=1&quality=75" alt="老街省文体旅游厅关于2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛的新闻发布会。图自越通社"></div>
+
+<p align="center"><em>老街省文体旅游厅关于2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛的新闻发布会。图自越通社</em></p>
+
+数百名运动员报名参加2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛
+
+> 原文出處：[2026年第十届全国体育运动会闭幕：胡志明市体育代表团荣获团体总成绩第一](https://cn.sggp.org.vn/2026%E5%B9%B4%E7%AC%AC%E5%8D%81%E5%B1%8A%E5%85%A8%E5%9B%BD%E4%BD%93%E8%82%B2%E8%BF%90%E5%8A%A8%E4%BC%9A%E9%97%AD%E5%B9%95%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E4%BD%93%E8%82%B2%E4%BB%A3%E8%A1%A8%E5%9B%A2%E8%8D%A3%E8%8E%B7%E5%9B%A2%E4%BD%93%E6%80%BB%E6%88%90%E7%BB%A9%E7%AC%AC%E4%B8%80-post147640.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ### 菲律宾发生运钞车劫案
 
 *2026-12-13 11:39*
@@ -148,7 +164,7 @@
 
 12月13日上午，胡志明市慈裕医院经过改造升级后，正式启用400张医疗保险（医保）服务病床，有助于提高诊疗质量，为民众在宽敞、现代化的环境中享受医疗服务创造条件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_09%2F7-panel-discussion-ai-and-digital-transformation-of-healthcare-7611-4761.jpeg&q=75" alt="活动现场。图自VFT"></div>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cqjwqcadl/2026_12_09/7-panel-discussion-ai-and-digital-transformation-of-healthcare-7611-4761.jpeg?w=1200&ssl=1&quality=75" alt="活动现场。图自VFT"></div>
 
 <p align="center"><em>活动现场。图自VFT</em></p>
 
@@ -212,7 +228,7 @@
 
 从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情。2026年越南河粉日不仅将为胡志明市带来一场美食盛宴，也将成为向世界推介越南特色美食、提升越南河粉国际影响力的重要契机。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_03%2Fvf-5924-4316.jpg&q=75" alt="Vincom当代艺术中心与VinFuture基金会代表向参加《绽放 VI》展览的9位艺术家献花致谢。图自VinFuture基金会"></div>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_03/vf-5924-4316.jpg?w=1200&ssl=1&quality=75" alt="Vincom当代艺术中心与VinFuture基金会代表向参加《绽放 VI》展览的9位艺术家献花致谢。图自VinFuture基金会"></div>
 
 <p align="center"><em>Vincom当代艺术中心与VinFuture基金会代表向参加《绽放 VI》展览的9位艺术家献花致谢。图自VinFuture基金会</em></p>
 
@@ -235,22 +251,6 @@
 2026年越南国际防务展多国的先进武器装备集中亮相，令观众大饱眼福
 
 > 原文出處：[越南与新西兰促进城市治理与发展合作](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E4%B8%8E%E6%96%B0%E8%A5%BF%E5%85%B0%E4%BF%83%E8%BF%9B%E5%9F%8E%E5%B8%82%E6%B2%BB%E7%90%86%E4%B8%8E%E5%8F%91%E5%B1%95%E5%90%88%E4%BD%9C-post147623.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-### 越美全面战略伙伴关系持续深化 合作迎来新机遇
-
-*2026-12-13 06:33*
-
-据越通社报道，2026年12月12日至15日，越南党中央总书记、国家主席苏林将率领越南高级代表团赴美国出席二十国集团（G20）峰会并开展双边活动。此访正值越美关系保持积极发展势头之际，旨在进一步巩固政治互信，推动落实高层共识，拓展长期合作，为两国关系稳定、可持续发展注入新动力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fanh-dsc-9562-7432-9336-155-5143.jpg&q=75" alt="美国“斯特赖克”M1256A1装甲车在室外展区公开展示。"></div>
-
-<p align="center"><em>美国“斯特赖克”M1256A1装甲车在室外展区公开展示。</em></p>
-
-2026年越南国际防务展多国的先进武器装备集中亮相，令观众大饱眼福
-
-> 原文出處：[越美全面战略伙伴关系持续深化 合作迎来新机遇](https://cn.sggp.org.vn/%E8%B6%8A%E7%BE%8E%E5%85%A8%E9%9D%A2%E6%88%98%E7%95%A5%E4%BC%99%E4%BC%B4%E5%85%B3%E7%B3%BB%E6%8C%81%E7%BB%AD%E6%B7%B1%E5%8C%96-%E5%90%88%E4%BD%9C%E8%BF%8E%E6%9D%A5%E6%96%B0%E6%9C%BA%E9%81%87-post147607.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -350,6 +350,22 @@
 
 
 ---
+### 越美全面战略伙伴关系持续深化 合作迎来新机遇
+
+*2026-12-13 06:33*
+
+据越通社报道，2026年12月12日至15日，越南党中央总书记、国家主席苏林将率领越南高级代表团赴美国出席二十国集团（G20）峰会并开展双边活动。此访正值越美关系保持积极发展势头之际，旨在进一步巩固政治互信，推动落实高层共识，拓展长期合作，为两国关系稳定、可持续发展注入新动力。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fanh-dsc-9562-7432-9336-155-5143.jpg&q=75" alt="美国“斯特赖克”M1256A1装甲车在室外展区公开展示。"></div>
+
+<p align="center"><em>美国“斯特赖克”M1256A1装甲车在室外展区公开展示。</em></p>
+
+2026年越南国际防务展多国的先进武器装备集中亮相，令观众大饱眼福
+
+> 原文出處：[越美全面战略伙伴关系持续深化 合作迎来新机遇](https://cn.sggp.org.vn/%E8%B6%8A%E7%BE%8E%E5%85%A8%E9%9D%A2%E6%88%98%E7%95%A5%E4%BC%99%E4%BC%B4%E5%85%B3%E7%B3%BB%E6%8C%81%E7%BB%AD%E6%B7%B1%E5%8C%96-%E5%90%88%E4%BD%9C%E8%BF%8E%E6%9D%A5%E6%96%B0%E6%9C%BA%E9%81%87-post147607.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ### G20为越美合作开辟新空间
 
 *2026-12-13 06:01*
@@ -404,7 +420,7 @@
 
 12月12日，胡志明市教育与培训厅通报了元康外语中心的运营情况。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_11_30%2Fhs-8835-9184.jpg&q=75" alt="各参赛队根据年龄和水平分为5个组别展开角逐。图自《人民军队报》"></div>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_11_30/hs-8835-9184.jpg?w=1200&ssl=1&quality=75" alt="各参赛队根据年龄和水平分为5个组别展开角逐。图自《人民军队报》"></div>
 
 <p align="center"><em>各参赛队根据年龄和水平分为5个组别展开角逐。图自《人民军队报》</em></p>
 
@@ -443,22 +459,6 @@
 《西贡解放报》、《年轻人电子报》和胡志明市广播电视台获评2026年新闻数字化转型出色等级
 
 > 原文出處：[携手清洁海岸，传播社区责任理念](https://cn.sggp.org.vn/%E6%90%BA%E6%89%8B%E6%B8%85%E6%B4%81%E6%B5%B7%E5%B2%B8%E4%BC%A0%E6%92%AD%E7%A4%BE%E5%8C%BA%E8%B4%A3%E4%BB%BB%E7%90%86%E5%BF%B5-post147620.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-### 胡志明市及南部东区多地出现高温天气，气温达36摄氏度
-
-*2026-12-12 17:58*
-
-据南部气象水文台消息，12月12日，南部东区大范围出现高温天气。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_10%2F2hgb6fibrkhcgqmketgkcyjazqlbn2bhqv16-1-1184-1309jpg-5669-5136-9800-2990.jpg&q=75" alt="2026年10月，胡志明市国立大学所属人文与社会科学大学新闻与传播系师生到《西贡解放报》参观、学习和交流。"></div>
-
-<p align="center"><em>2026年10月，胡志明市国立大学所属人文与社会科学大学新闻与传播系师生到《西贡解放报》参观、学习和交流。</em></p>
-
-《西贡解放报》、《年轻人电子报》和胡志明市广播电视台获评2026年新闻数字化转型出色等级
-
-> 原文出處：[胡志明市及南部东区多地出现高温天气，气温达36摄氏度](https://cn.sggp.org.vn/%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E5%8F%8A%E5%8D%97%E9%83%A8%E4%B8%9C%E5%8C%BA%E5%A4%9A%E5%9C%B0%E5%87%BA%E7%8E%B0%E9%AB%98%E6%B8%A9%E5%A4%A9%E6%B0%94%E6%B0%94%E6%B8%A9%E8%BE%BE36%E6%91%84%E6%B0%8F%E5%BA%A6-post147622.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -610,11 +610,11 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 老街省文化、体育和旅游厅10日表示，截至目前，已有400多名越南和中国运动员报名参加2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛。其中，越方有来自全国多个省市的23个代表团200多名运动员报名参赛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fbajokv%2F2026_11_26%2Fimg-7921-5084-2405.jpeg&q=75" alt="11月26日举行越南金球奖2026新闻发布会。"></div>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/trncmxjwq/2026_12_13/dai-hoi-the-thao-6515-871.jpg?w=1200&ssl=1&quality=75" alt="本届运动会成绩优异的10个代表团及3个山区体育代表团接受文化、体育与旅游部颁发的奖励旗帜。图：黄潮"></div>
 
-<p align="center"><em>11月26日举行越南金球奖2026新闻发布会。</em></p>
+<p align="center"><em>本届运动会成绩优异的10个代表团及3个山区体育代表团接受文化、体育与旅游部颁发的奖励旗帜。图：黄潮</em></p>
 
-11月26日越南金球奖2026评选启动新闻发布会：期待精彩角逐
+2026年第十届全国体育运动会闭幕：胡志明市体育代表团荣获团体总成绩第一
 
 > 原文出處：[数百名运动员报名参加2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛](https://cn.sggp.org.vn/%E6%95%B0%E7%99%BE%E5%90%8D%E8%BF%90%E5%8A%A8%E5%91%98%E6%8A%A5%E5%90%8D%E5%8F%82%E5%8A%A02026%E5%B9%B4%E4%B8%A4%E5%9B%BD%E4%B8%80%E8%B5%9B%E9%81%93%E8%80%81%E8%A1%97%E8%B6%8A%E5%8D%97%E6%B2%B3%E5%8F%A3%E4%B8%AD%E5%9B%BD%E5%9B%BD%E9%99%85%E8%87%AA%E8%A1%8C%E8%BD%A6%E8%B5%9B-post147578.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -633,22 +633,6 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 数百名运动员报名参加2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛
 
 > 原文出處：[国际足联主席吉安尼·因凡蒂诺承诺全面支持越南足球发展](https://cn.sggp.org.vn/%E5%9B%BD%E9%99%85%E8%B6%B3%E8%81%94%E4%B8%BB%E5%B8%AD%E5%90%89%E5%AE%89%E5%B0%BC%E5%9B%A0%E5%87%A1%E8%92%82%E8%AF%BA%E6%89%BF%E8%AF%BA%E5%85%A8%E9%9D%A2%E6%94%AF%E6%8C%81%E8%B6%8A%E5%8D%97%E8%B6%B3%E7%90%83%E5%8F%91%E5%B1%95-post147199.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-### 豪勇堂勇夺全国体育大会传统南狮冠军
-
-*2026-12-02 07:52｜更新：2026-12-02 09:37*
-
-12月1日晚，豪勇堂代表胡志明市龙狮队参加2026年全国体育大会传统南狮项目比赛，凭借出色表现勇夺冠军。这是豪勇堂连续第二届在全国体育大会该项目中夺冠，成功为胡志明市蝉联冠军。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_02%2Fscreenshot-2026-12-02-143948-9100-7047.png&q=75" alt="胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事"></div>
-
-<p align="center"><em>胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事</em></p>
-
-胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事
-
-> 原文出處：[豪勇堂勇夺全国体育大会传统南狮冠军](https://cn.sggp.org.vn/%E8%B1%AA%E5%8B%87%E5%A0%82%E5%8B%87%E5%A4%BA%E5%85%A8%E5%9B%BD%E4%BD%93%E8%82%B2%E5%A4%A7%E4%BC%9A%E4%BC%A0%E7%BB%9F%E5%8D%97%E7%8B%AE%E5%86%A0%E5%86%9B-post147113.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -754,7 +738,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 据越通社报道，人工智能（AI）正被民众广泛用于获取症状查询、疾病咨询等信息，甚至寻求治疗建议。然而，在国际医学研究中关于越南人的数据仍较为匮乏的情况下，这项技术给出的看似精准的答案，是否真的契合越南患者的实际情况？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_09%2Fz63-4679-1962.jpeg&q=75" alt="越南军队电信工业集团（Viettel）正式启用河内安庆数据中心和胡志明市黄花探数据中心。"></div>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cqjwqcadl/2026_12_09/z63-4679-1962.jpeg?w=1200&ssl=1&quality=75" alt="越南军队电信工业集团（Viettel）正式启用河内安庆数据中心和胡志明市黄花探数据中心。"></div>
 
 <p align="center"><em>越南军队电信工业集团（Viettel）正式启用河内安庆数据中心和胡志明市黄花探数据中心。</em></p>
 
@@ -793,3 +777,19 @@ Viettel启用两座AI专用数据中心，进一步完善数字基础设施
 贯彻落实党中央总书记、国家主席苏林重要指示：将文化发展精神融入山区与边境地区实践
 
 > 原文出處：[让传统艺术在校园中焕发魅力](https://cn.sggp.org.vn/%E8%AE%A9%E4%BC%A0%E7%BB%9F%E8%89%BA%E6%9C%AF%E5%9C%A8%E6%A0%A1%E5%9B%AD%E4%B8%AD%E7%84%95%E5%8F%91%E9%AD%85%E5%8A%9B-post147600.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+### 筹集逾540亿元助力山区与海岛青少年成长
+
+*2026-12-12 14:41｜更新：2026-12-12 15:21*
+
+12月12日上午，“为了山区和海岛青少年”基金（前身为“韦阿英”助学基金）配合胡志明市广播电视台共同举办了2026年“上山下海迎新春之旅”电视直播文艺节目。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_10%2F2hgb6fibrkhcgqmketgkcyjazqlbn2bhqv16-1-1184-1309jpg-5669-5136-9800-2990.jpg&q=75" alt="2026年10月，胡志明市国立大学所属人文与社会科学大学新闻与传播系师生到《西贡解放报》参观、学习和交流。"></div>
+
+<p align="center"><em>2026年10月，胡志明市国立大学所属人文与社会科学大学新闻与传播系师生到《西贡解放报》参观、学习和交流。</em></p>
+
+《西贡解放报》、《年轻人电子报》和胡志明市广播电视台获评2026年新闻数字化转型出色等级
+
+> 原文出處：[筹集逾540亿元助力山区与海岛青少年成长](https://cn.sggp.org.vn/%E7%AD%B9%E9%9B%86%E9%80%BE540%E4%BA%BF%E5%85%83%E5%8A%A9%E5%8A%9B%E5%B1%B1%E5%8C%BA%E4%B8%8E%E6%B5%B7%E5%B2%9B%E9%9D%92%E5%B0%91%E5%B9%B4%E6%88%90%E9%95%BF-post147610.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有

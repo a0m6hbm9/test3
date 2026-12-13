@@ -1,3 +1,13 @@
+### Volunteers give mattresses and food to those displaced by Serbian blast
+
+*2026-12-13 00:02*
+
+Thousands of people have been evacuated from the area around Barič were asked late on Saturday to stay away from their homes due to a potential risk of further explosions.
+
+> 原文出處：[Volunteers give mattresses and food to those displaced by Serbian blast](https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ### Palace warning over Andrew bankers' North Korea links
 
 *2026-12-13 06:01*
@@ -25,16 +35,6 @@ Museums have changed over the last 20 years, with an arguably greater focus on p
 Ahead of the release of his 10-year plan on Thursday, the prime minister gives some details in an opinion piece.
 
 > 原文出處：[Burnham says plan will address 'social vandalism' of austerity](https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-### Lacey Turner forced to withdraw from Strictly after injury
-
-*2026-12-12 21:06*
-
-The EastEnders star and her professional dance partner Vito Coppola were due to appear in Saturday's semi-final show.
-
-> 原文出處：[Lacey Turner forced to withdraw from Strictly after injury](https://www.bbc.co.uk/news/articles/cm62p9gw82kyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -118,6 +118,16 @@ More than 100 rallies were held on Saturday in at least 84 cities as protesters 
 
 
 ---
+### Lacey Turner forced to withdraw from Strictly after injury
+
+*2026-12-12 21:06*
+
+The EastEnders star and her professional dance partner Vito Coppola were due to appear in Saturday's semi-final show.
+
+> 原文出處：[Lacey Turner forced to withdraw from Strictly after injury](https://www.bbc.co.uk/news/articles/cm62p9gw82kyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ### Wife of The Killers guitarist says she jumped from a window carrying infant during burglary
 
 *2026-12-13 02:20*
@@ -145,16 +155,6 @@ The escaped tiger triggered an intensive search using elephants, armed commandos
 Former director general Lord Hall backed proposals for a household levy to fund the corporation
 
 > 原文出處：[BBC's enemies 'very strong', says former boss as he urges 'reasoned debate' on funding](https://www.bbc.co.uk/news/articles/cvwy0lxn91ljo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-### 'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast
-
-*2026-12-12 17:03*
-
-A massive blast at a Serbian explosives factory has killed 11 people and injured nearly 1,800 others, Serbia's PM says.
-
-> 原文出處：['Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast](https://www.bbc.co.uk/news/videos/cwm2jg4xlpmmo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
