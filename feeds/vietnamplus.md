@@ -1,3 +1,17 @@
+### 越南国会主席陈青敏会见俄越友好组织代表
+
+*2026-12-12 19:03｜更新：2026-12-12 19:11*
+
+据越通社特派记者报道，当地时间12日上午，在对俄罗斯进行正式访问期间，越南国会主席陈青敏在莫斯科会见了由俄罗斯越南友好协会主席弗拉基米尔·彼得罗维奇·布亚诺夫（Vladimir Petrovich Buyanov）率领的俄罗斯越南友好协会和俄罗斯退伍军人协会代表团。
+
+![河内市代表团和越南驻新西兰大使馆代表合影。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURl0oOk8whT4cQZZLh8ZEGnf5nd2IS8hdJ6Iw7Zbmqdps98-HdJwVdIhkoLnzzkE6RXMyJpeyILZQRNsqDb5ylRyNAusu1esiEAGPxPnGWffEWRq4_CuS7qnmhg4kmxfRvLpc15Tuziap_4zP6DaiV9PFrB33oIc4iXtFDcdG15yCly-FtA6RQBKUilY1G-mx2Cg%2Fvnanet_potal-doan-dai-bieu-thanh-pho-ha-noi-trao-doi-kinh-nghiem-hoat-dong-dan-cu-va-quan-tri-do-thi-tai-new-zealand-9215979-3.jpg.avif&q=75)
+
+12月10日至11日，在对澳大利亚和新西兰进行工作访问期间，由河内市委员、专职国会代表团副团长陈清河率领的河内市代表团分别与越南驻新西兰大使馆、新西兰创意总部（Creative HQ）和惠灵顿市议会举行工作会谈，就民选机构的组织与运作、数字化转型和城市治理等议题交流经验，并促进河内与惠灵顿两座首都的交流合作。
+
+> 原文出處：[越南国会主席陈青敏会见俄越友好组织代表](https://zh.vietnamplus.vn/article-post272518.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
 ### 越南2026年国际防务展赢得国际合作伙伴好评
 
 *2026-12-12 17:32｜更新：2026-12-12 17:41*
@@ -28,17 +42,51 @@
 
 
 ---
-### 越南国会主席陈青敏会见俄罗斯联邦共产党主席久加诺夫
+### 2026年前11个月货物进出口总额增长 35.2%
 
-*2026-12-12 16:19｜更新：2026-12-12 16:41*
+*2026-12-13 07:30*
 
-越通社特派记者报道，当地时间12月12日上午，在对俄罗斯进行正式访问期间，越南国会主席陈青敏在莫斯科会见了俄罗斯联邦共产党主席根纳季·久加诺夫及该党领导人。
+2026年前11个月，越南货物进出口总额达11371.7亿美元，同比增长35.2%；其中，出口同比增长31%，进口同比增长39.5%。
 
-![河内市代表团和越南驻新西兰大使馆代表合影。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURl0oOk8whT4cQZZLh8ZEGnf5nd2IS8hdJ6Iw7Zbmqdps98-HdJwVdIhkoLnzzkE6RXMyJpeyILZQRNsqDb5ylRyNAusu1esiEAGPxPnGWffEWRq4_CuS7qnmhg4kmxfRvLpc15Tuziap_4zP6DaiV9PFrB33oIc4iXtFDcdG15yCly-FtA6RQBKUilY1G-mx2Cg%2Fvnanet_potal-doan-dai-bieu-thanh-pho-ha-noi-trao-doi-kinh-nghiem-hoat-dong-dan-cu-va-quan-tri-do-thi-tai-new-zealand-9215979-3.jpg.avif&q=75)
+![岘港入选全球十大圣诞与新年理想旅游目的地](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F3gKAfAVw-DtKLT3vQZxV-cHtbPmcuLmZaSzd8Eur1XjlGTLs4XmXrk5rZShaUEyuTm4PQUknumJGTy224W4iKyX9UiQNnoPaT6DNl2bXk-tutivicRVDk3mVIirxi-5PaNM6gI7GOlfbpmcszzPFQw%2F90a0-nbae18dt-top-10-91ibbc4e1bfn-lbd-tb0bbe1a5t-thbae19bi-dbbc3c3c4e19bi.png.avif&q=75)
 
-12月10日至11日，在对澳大利亚和新西兰进行工作访问期间，由河内市委员、专职国会代表团副团长陈清河率领的河内市代表团分别与越南驻新西兰大使馆、新西兰创意总部（Creative HQ）和惠灵顿市议会举行工作会谈，就民选机构的组织与运作、数字化转型和城市治理等议题交流经验，并促进河内与惠灵顿两座首都的交流合作。
+岘港入选全球十大圣诞与新年理想旅游目的地
 
-> 原文出處：[越南国会主席陈青敏会见俄罗斯联邦共产党主席久加诺夫](https://zh.vietnamplus.vn/article-post272513.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+国际旅游杂志《孤独星球》（Lonely Planet）将岘港列为圣诞至新年前夕期间全球十大最佳旅游目的地之一，排名第四。该市凭借其海滨风光与山地景观的和谐交融、地道美食，以及邻近多处联合国教科文组织世界遗产的地理优势而备受推崇。岘港跻身《孤独星球》年终假期推荐目的地榜单第四位，进一步彰显了这座城市在国际旅游版图上日益增长的吸引力。
+
+> 原文出處：[2026年前11个月货物进出口总额增长 35.2%](https://zh.vietnamplus.vn/article-post272195.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+### 2026年前10个月越南货物进出口总额达约 10105.5亿美元创历史新高
+
+*2026-11-13 07:30*
+
+2026年前10个月，越南货物进出口总额初步统计达1010.55亿美元，同比增长32.3%。这是越南货物进出口总额首次突破1万亿美元大关，创历史新高，表明越南国际贸易规模持续快速扩大。
+
+![附图。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FkXxg3NkhI7-iLh4dF-P8AseHfqmAxbqrjbkml-CZJ4xcQiAZkKnJoG1qSWJRciiFDDOJw4xdqnXfA2RY76ECnCXE_zUeaddLFOn3TkcGEZkocj0ee1mNc79Wqzi9cFy57SagQqB6eoVLLqK60dlQ2jmvdtRoaRDsQ-Nqg8PFmq0%2Fvnanet_potal-hai-quan-day-manh-chuyen-doi-so-ho-tro-doanh-nghiep-xuat-nhap-khau-9086601.jpg.avif&q=75)
+
+越南10个月货物进出口额突破1万亿美元大关
+
+越南工贸部进出口局10月29日下午公布，2026年前10个月，越南货物进出口总额估计达1.0106万亿美元，同比增长32.3%，正式突破1万亿美元大关。其中，10月份进出口额估计达1222亿美元，同比增长47.6%。出口继续保持强劲增长势头，前10个月出口额估计达4990亿美元，增长27.4%，为实现并超越全年出口增长15%–16%的目标注入了积极动力。
+
+> 原文出處：[2026年前10个月越南货物进出口总额达约 10105.5亿美元创历史新高](https://zh.vietnamplus.vn/article-post270998.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+### 2026年前8个月：进出口总额增长28.7%
+
+*2026-09-10 07:30*
+
+2026年前8个月，货物进出口总额达7701.4亿美元，创历史新高，同比增长28.7%；其中出口增长22.4%；进口增长35.3%。
+
+![岘港入选全球十大圣诞与新年理想旅游目的地](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F3gKAfAVw-DtKLT3vQZxV-cHtbPmcuLmZaSzd8Eur1XjlGTLs4XmXrk5rZShaUEyuTm4PQUknumJGTy224W4iKyX9UiQNnoPaT6DNl2bXk-tutivicRVDk3mVIirxi-5PaNM6gI7GOlfbpmcszzPFQw%2F90a0-nbae18dt-top-10-91ibbc4e1bfn-lbd-tb0bbe1a5t-thbae19bi-dbbc3c3c4e19bi.png.avif&q=75)
+
+岘港入选全球十大圣诞与新年理想旅游目的地
+
+国际旅游杂志《孤独星球》（Lonely Planet）将岘港列为圣诞至新年前夕期间全球十大最佳旅游目的地之一，排名第四。该市凭借其海滨风光与山地景观的和谐交融、地道美食，以及邻近多处联合国教科文组织世界遗产的地理优势而备受推崇。岘港跻身《孤独星球》年终假期推荐目的地榜单第四位，进一步彰显了这座城市在国际旅游版图上日益增长的吸引力。
+
+> 原文出處：[2026年前8个月：进出口总额增长28.7%](https://zh.vietnamplus.vn/article-post267855.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -58,34 +106,6 @@
 
 
 ---
-### 越共中央总书记、国家主席苏林启程赴美出席二十国集团峰会并在美国开展双边活动
-
-*2026-12-12 08:17*
-
-应美国总统唐纳德·特朗普（Donald J. Trump）邀请，2026年12月12日，越共中央总书记、国家主席苏林率领越南高级代表团离开首都河内，启程于12月12日至15日赴美国出席二十国集团（G20）峰会，并在美国开展双边活动。
-
-![河内市代表团和越南驻新西兰大使馆代表合影。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURl0oOk8whT4cQZZLh8ZEGnf5nd2IS8hdJ6Iw7Zbmqdps98-HdJwVdIhkoLnzzkE6RXMyJpeyILZQRNsqDb5ylRyNAusu1esiEAGPxPnGWffEWRq4_CuS7qnmhg4kmxfRvLpc15Tuziap_4zP6DaiV9PFrB33oIc4iXtFDcdG15yCly-FtA6RQBKUilY1G-mx2Cg%2Fvnanet_potal-doan-dai-bieu-thanh-pho-ha-noi-trao-doi-kinh-nghiem-hoat-dong-dan-cu-va-quan-tri-do-thi-tai-new-zealand-9215979-3.jpg.avif&q=75)
-
-12月10日至11日，在对澳大利亚和新西兰进行工作访问期间，由河内市委员、专职国会代表团副团长陈清河率领的河内市代表团分别与越南驻新西兰大使馆、新西兰创意总部（Creative HQ）和惠灵顿市议会举行工作会谈，就民选机构的组织与运作、数字化转型和城市治理等议题交流经验，并促进河内与惠灵顿两座首都的交流合作。
-
-> 原文出處：[越共中央总书记、国家主席苏林启程赴美出席二十国集团峰会并在美国开展双边活动](https://zh.vietnamplus.vn/article-post272491.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-### 越共中央总书记、国家主席苏林会见俄罗斯联邦政府副总理德米特里·切尔内申科
-
-*2026-12-10 22:10｜更新：2026-12-10 22:43*
-
-12月10日，越共中央总书记、国家主席苏林在河内会见了自12月9日至10日对越南进行正式访问并共同主持越南—俄罗斯经贸与科技合作政府间委员会第26次会议的俄罗斯联邦政府副总理德米特里·切尔内申科。
-
-![河内市代表团和越南驻新西兰大使馆代表合影。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURl0oOk8whT4cQZZLh8ZEGnf5nd2IS8hdJ6Iw7Zbmqdps98-HdJwVdIhkoLnzzkE6RXMyJpeyILZQRNsqDb5ylRyNAusu1esiEAGPxPnGWffEWRq4_CuS7qnmhg4kmxfRvLpc15Tuziap_4zP6DaiV9PFrB33oIc4iXtFDcdG15yCly-FtA6RQBKUilY1G-mx2Cg%2Fvnanet_potal-doan-dai-bieu-thanh-pho-ha-noi-trao-doi-kinh-nghiem-hoat-dong-dan-cu-va-quan-tri-do-thi-tai-new-zealand-9215979-3.jpg.avif&q=75)
-
-12月10日至11日，在对澳大利亚和新西兰进行工作访问期间，由河内市委员、专职国会代表团副团长陈清河率领的河内市代表团分别与越南驻新西兰大使馆、新西兰创意总部（Creative HQ）和惠灵顿市议会举行工作会谈，就民选机构的组织与运作、数字化转型和城市治理等议题交流经验，并促进河内与惠灵顿两座首都的交流合作。
-
-> 原文出處：[越共中央总书记、国家主席苏林会见俄罗斯联邦政府副总理德米特里·切尔内申科](https://zh.vietnamplus.vn/article-post272429.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
 ### 越南国会主席陈青敏见证越俄油气合作协议签署
 
 *2026-12-12 19:30｜更新：2026-12-12 19:35*
@@ -97,20 +117,6 @@
 12月10日至11日，在对澳大利亚和新西兰进行工作访问期间，由河内市委员、专职国会代表团副团长陈清河率领的河内市代表团分别与越南驻新西兰大使馆、新西兰创意总部（Creative HQ）和惠灵顿市议会举行工作会谈，就民选机构的组织与运作、数字化转型和城市治理等议题交流经验，并促进河内与惠灵顿两座首都的交流合作。
 
 > 原文出處：[越南国会主席陈青敏见证越俄油气合作协议签署](https://zh.vietnamplus.vn/article-post272521.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-### 越南国会主席陈青敏会见俄越友好组织代表
-
-*2026-12-12 19:03｜更新：2026-12-12 19:11*
-
-据越通社特派记者报道，当地时间12日上午，在对俄罗斯进行正式访问期间，越南国会主席陈青敏在莫斯科会见了由俄罗斯越南友好协会主席弗拉基米尔·彼得罗维奇·布亚诺夫（Vladimir Petrovich Buyanov）率领的俄罗斯越南友好协会和俄罗斯退伍军人协会代表团。
-
-![河内市代表团和越南驻新西兰大使馆代表合影。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURl0oOk8whT4cQZZLh8ZEGnf5nd2IS8hdJ6Iw7Zbmqdps98-HdJwVdIhkoLnzzkE6RXMyJpeyILZQRNsqDb5ylRyNAusu1esiEAGPxPnGWffEWRq4_CuS7qnmhg4kmxfRvLpc15Tuziap_4zP6DaiV9PFrB33oIc4iXtFDcdG15yCly-FtA6RQBKUilY1G-mx2Cg%2Fvnanet_potal-doan-dai-bieu-thanh-pho-ha-noi-trao-doi-kinh-nghiem-hoat-dong-dan-cu-va-quan-tri-do-thi-tai-new-zealand-9215979-3.jpg.avif&q=75)
-
-12月10日至11日，在对澳大利亚和新西兰进行工作访问期间，由河内市委员、专职国会代表团副团长陈清河率领的河内市代表团分别与越南驻新西兰大使馆、新西兰创意总部（Creative HQ）和惠灵顿市议会举行工作会谈，就民选机构的组织与运作、数字化转型和城市治理等议题交流经验，并促进河内与惠灵顿两座首都的交流合作。
-
-> 原文出處：[越南国会主席陈青敏会见俄越友好组织代表](https://zh.vietnamplus.vn/article-post272518.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -201,22 +207,6 @@
 12月10日至11日，在对澳大利亚和新西兰进行工作访问期间，由河内市委员、专职国会代表团副团长陈清河率领的河内市代表团分别与越南驻新西兰大使馆、新西兰创意总部（Creative HQ）和惠灵顿市议会举行工作会谈，就民选机构的组织与运作、数字化转型和城市治理等议题交流经验，并促进河内与惠灵顿两座首都的交流合作。
 
 > 原文出處：[📝时评 越共十四届四中全会：吸引人才战略——大格局中的专项战略](https://zh.vietnamplus.vn/article-post269697.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-### 2026年前11个月，越南对外投资资金达 34.6 亿美元
-
-*2026-12-12 07:30*
-
-2026年前11个月，越南对外投资总额（包括新批投资和追加增资）达34.6亿美元，是去年同期的3.1倍。
-
-![2026年前5个月：越南对外投资总额达7.946亿美元](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FS9ruuLUhI27S2pwzUG3LJONcs_9geqP-1zqjdtzQqw74wuitM9992jTw4mSBlGtMKyBxYn-aGvTpbGQwZkFaJg%2Fava-91bbe18da-1406.png.avif&q=75)
-
-2026年前5个月：越南对外投资总额达7.946亿美元
-
-2026年前五个月，越南对外投资总额（包括新增和调整后的资本）达7.946亿美元，是去年同期的2.5倍。其中：建筑业投资额达1.788亿美元，占总投资额的22.5%；电力、燃气、热水、蒸汽和空调生产及分销业投资额达1.638亿美元，占总投资额的20.6%；运输和仓储业投资额达1.505亿美元，占总投资额的18.9%。
-
-> 原文出處：[2026年前11个月，越南对外投资资金达 34.6 亿美元](https://zh.vietnamplus.vn/article-post272307.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---

@@ -4,6 +4,8 @@
 
 案發後，前往悼念的人群中有中國留學生和在日華人，但他們也成為網絡謾罵的目標，有人甚至不敢在外說中文。
 
+![2026年12月1日早上，列車駛經池袋車站。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd3b5%2Flive%2Fba42c130-f528-11f1-8db4-1dd05332343c.jpg.webp&q=75)
+
 圖像來源， AFP via Getty Images
 
 加班到晚上9點後，花店早已關門，洸希只好轉到超市。他買了白菊花與雛菊相襯的花束，前往東京馬喰町站外獻花，悼念一名19歲的日本女大學生。
@@ -25,8 +27,6 @@
 圖像來源， BBC News Chinese
 
 事發後，不少日本民眾到車站外悼念和獻花，當中也有中國留學生和在日華人。
-
-![北京某連鎖服裝店店員整理打折促銷的夾克（18/10/2026）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe7e5%2Flive%2F2c361ab0-f553-11f1-8195-9b194497d3ab.jpg.webp&q=75)
 
 在東京就讀語言學校的中國留學生小李是其中一位，他說看到新聞報導後他感到非常難過。「她跟我的年紀是一樣的，都是19歲。」小李告訴BBC中文。
 
@@ -142,7 +142,7 @@ UHoai Chhoa也有點擔心，之後會否再發生針對中國人的暴力事件
 
 他在BBC廣播電台第四台晨間新聞節目《今日》（Today, BBC Radio 4）中表示，他能夠利用這些漏洞存取資料，在某些情況下甚至能夠批准或拒絕簽證申請，而這類攻擊可能暴露出「對全球旅行更廣泛的影響」。
 
-![北京某連鎖服裝店店員整理打折促銷的夾克（18/10/2026）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe7e5%2Flive%2F2c361ab0-f553-11f1-8195-9b194497d3ab.jpg.webp&q=75)
+![2026年12月1日早上，列車駛經池袋車站。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd3b5%2Flive%2Fba42c130-f528-11f1-8db4-1dd05332343c.jpg.webp&q=75)
 
 他補充說，這項研究歷時數月，而且「完全是手動進行，使用傳統工具和技術」。
 
@@ -380,7 +380,7 @@ Muse今年9月在美國率先推出，隨後10月底在英國推出，歐盟27�
 
 台灣和香港在12月10日開放使用。而中國大陸、澳門仍未開放使用。
 
-![北京某連鎖服裝店店員整理打折促銷的夾克（18/10/2026）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe7e5%2Flive%2F2c361ab0-f553-11f1-8195-9b194497d3ab.jpg.webp&q=75)
+![2026年12月1日早上，列車駛經池袋車站。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd3b5%2Flive%2Fba42c130-f528-11f1-8db4-1dd05332343c.jpg.webp&q=75)
 
 香港資訊科技商會榮譽會長方保僑向BBC中文表示，人工智能代理可以理解為「一位能夠代辦事情的數碼助手」，它與一般聊天機械人不同，不只回答問題或提供建議，更能在取得用戶同意後理解目標、拆解步驟、調用不同工具，並代為完成任務。
 
@@ -479,6 +479,8 @@ Muse並非首款人工智能代理，去年11月俗稱「龍蝦」的人工智�
 「加大逆週期和跨週期調節力度」的提法，則沒有再出現在今年的總體政策表述中，與12月7日政治局會議「保持宏觀政策基本穩定」的要求一致。
 
 穆迪評級副總裁李秀軍、高級副總裁阿努什卡·沙阿（Anushka Shah）向BBC中文表示，北京在2026年水平之上加大財政擴張的意願較為有限，而化解地方政府債務風險、確保融資平台按時退出並優化完善相關金融支持政策的決心依然不變。隨著通過債務置換化解地方政府債務的工作接近完成，更多資源有望投向投資、民營經濟以及社會保障等重點領域。
+
+![2026年12月1日早上，列車駛經池袋車站。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd3b5%2Flive%2Fba42c130-f528-11f1-8db4-1dd05332343c.jpg.webp&q=75)
 
 人工智能正日益成為一個跨領域政策議題，同時牽動產業競爭力、就業和安全治理三條線。AI在今年通稿中三度出現：「人工智能+」行動、AI對就業的影響，以及AI治理和風險防範處置體系。相比之下，2025年通稿出現過兩次，2024年一次。
 
@@ -859,6 +861,8 @@ BBC國際部（BBC World Service）記者費爾南多·杜阿爾特（Fernando D
 不過，若與2024年同期相比，2026年的重大犯罪案件數量反而減少了1.1%。
 
 事實上， 在2026年之前的三年間 ，紐約市公共交通系統內通報的重大犯罪案件數量，一直呈現逐年下降的趨勢。
+
+![2026年12月1日早上，列車駛經池袋車站。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd3b5%2Flive%2Fba42c130-f528-11f1-8db4-1dd05332343c.jpg.webp&q=75)
 
 罪案數量在2020年和2021年大幅下降，這主要是因為新冠疫情期間，使用公共運輸系統的人數大幅減少。
 
@@ -1286,6 +1290,8 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 「法國過去曾歸還過人類遺骸，但這次尤其重要，因為涉及的是法國海外領地。」
 
+![2026年12月1日早上，列車駛經池袋車站。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd3b5%2Flive%2Fba42c130-f528-11f1-8db4-1dd05332343c.jpg.webp&q=75)
+
 邦塞爾指出，法國當局必須在今年7月通過特別立法，才能允許將遺骸歸還法屬圭亞那，因為原有法律框架只涵蓋外國政府提出的歸還要求。
 
 12月3日，法國總統埃馬克龍（Emmanuel Macron；馬克宏）在巴黎舉行的儀式上，帶有歉意地發表談話，他說：「這是一項正義之舉，因為我們正藉此正視自己的殖民歷史。」
@@ -1384,7 +1390,7 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 這條評論快速吸引使用簡體中文用戶的質詢。有人說，「你不是關心他，你只是被罵怕了」。谷愛凌則直接在評論區回覆這一條稱：「希望你也能進步」。
 
-![北京某連鎖服裝店店員整理打折促銷的夾克（18/10/2026）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe7e5%2Flive%2F2c361ab0-f553-11f1-8195-9b194497d3ab.jpg.webp&q=75)
+![2026年12月1日早上，列車駛經池袋車站。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd3b5%2Flive%2Fba42c130-f528-11f1-8db4-1dd05332343c.jpg.webp&q=75)
 
 這條來自谷愛凌本人的回應迅速引發新一輪批評，不少網民認為，她將矛頭指向要求發聲的人，而非施暴者。
 
@@ -2089,6 +2095,8 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 「現在距離二十一大還有大約一年，不清楚上海下一任市委書記是否已經選定。」史宗瀚推測，要麼加快遴選，要麼張國清將一直身兼兩職，直到黨代會召開。
 
 前美國中情局（CIA）中國分析師、中國戰略集團（China Strategies Group）創辦人克里斯托弗·約翰遜（Christopher K. Johnson）也注意到張國清的履歷。他在近期一場Sinocism舉辦的線上活動中指出：「張國清去過很多地方『收拾殘局』：薄熙來事件後不久到了重慶，孫政才落馬時他在那裡；後來去天津，據我所知，是在當地主要領導被撤換之後；遼寧也是如此。他在這方面有很長的經歷，這是原因之一。」
+
+![2026年12月1日早上，列車駛經池袋車站。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd3b5%2Flive%2Fba42c130-f528-11f1-8db4-1dd05332343c.jpg.webp&q=75)
 
 ![2025年3月中國兩會期間，張國清和陳吉寧在會場交談。1年9個月後，陳吉寧落馬，張國清赴上海「收拾殘局」。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe7c4%2Flive%2Fb5b75f10-f39b-11f1-99b6-a35a62fa4264.jpg.webp&q=75)
 

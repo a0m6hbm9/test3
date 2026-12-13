@@ -1,14 +1,46 @@
+### 越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程
+
+*2026-12-13 06:55｜更新：2026-12-13 07:44*
+
+据越通社特派记者报道，当地时间12月12日下午，越共中央总书记、国家主席苏林代表团一行抵达美国迈阿密，开始应美国总统唐纳德·J·特朗普的邀请出席2026年二十国集团（G20）峰会并开展双边活动。
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo3emP6z3TWDAvr0iVX_2YnwHkO3i02eaoDnB-9VyY4dbg%2F01-3737.jpg.webp&q=75)
+
+2026年12月11日星期五 22:53
+
+越南国会主席陈青敏会见莫斯科州州长安德烈·沃罗比约夫
+
+对俄罗斯联邦进行正式访问期间，当地时间12月11日上午，越南国会主席陈青敏会见了莫斯科州州长安德烈·尤里耶维奇·沃罗比约夫。
+
+> 原文出處：[越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程](https://cn.nhandan.vn/article-post164245.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+
+
+---
+### 全球疫情应对的短板
+
+*2026-12-12 22:57｜更新：2026-12-13 07:44*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIgbYxTLNQHNlyzUh-6buxq8XhUNjwF3kpXvHTyJRMXXC_CfhIj7g9pJOP6nmE0u65M%2F98539a983615b74bee04.jpg.webp&q=75)
+
+2026年12月12日星期六 22:57
+
+自2020年新冠疫情暴发以来，近七年过去了，全球卫生安全再次面临传染病蔓延带来的挑战。
+
+> 原文出處：[全球疫情应对的短板](https://cn.nhandan.vn/article-post164244.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+
+
+---
 ### 越南与委内瑞拉建交37周年纪念活动丰富多彩
 
 *2026-12-12 21:38｜更新：2026-12-12 23:22*
 
-值此越南与委内瑞拉建交37周年（1989.12.18～2026.12.18）之际，当地时间12月10日，越南驻委内瑞拉大使馆举办了一系列纪念活动，包括在胡志明主席雕像前敬献鲜花、新闻发布会，以及题为“从深情厚谊到新时代携手发展的伙伴关系”的招待会。
-
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIiV3nmUP4lQ9uyoPAJyICq2%2Fv1.jpg.webp&q=75)
 
-2026年12月10日星期四 14:54
+2026年12月12日星期六 21:38
 
-在对希腊进行工作访问期间，越南财政部副部长高英俊和财政部工作代表团日前到访越南驻希腊大使馆并举行工作会谈。
+越南与委内瑞拉建交37周年纪念活动丰富多彩
+
+值此越南与委内瑞拉建交37周年（1989.12.18～2026.12.18）之际，当地时间12月10日，越南驻委内瑞拉大使馆举办了一系列纪念活动，包括在胡志明主席雕像前敬献鲜花、新闻发布会，以及题为“从深情厚谊到新时代携手发展的伙伴关系”的招待会。
 
 > 原文出處：[越南与委内瑞拉建交37周年纪念活动丰富多彩](https://cn.nhandan.vn/article-post164243.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -48,38 +80,6 @@
 
 
 ---
-### 越南河粉荟萃 南北风味开启香飘世界新征程
-
-*2026-12-12 21:22｜更新：2026-12-12 23:23*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnTy8s8HKF-aEQvBtKqmH4ZuM_LguaLY-hAJ8VTmxhQgUPCfhIj7g9pJOP6nmE0u65M%2Fngay-cua-pho-2716.jpg.webp&q=75)
-
-2026年12月12日星期六 21:22
-
-越南河粉荟萃 南北风味开启香飘世界新征程
-
-从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情。2026年越南河粉日不仅将为胡志明市带来一场美食盛宴，也将成为向世界推介越南特色美食、提升越南河粉国际影响力的重要契机。
-
-> 原文出處：[越南河粉荟萃 南北风味开启香飘世界新征程](https://cn.nhandan.vn/article-post164240.html)｜授權：版權屬越南人民報（Nhan Dan）所有
-
-
----
-### 越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章
-
-*2026-12-12 21:20｜更新：2026-12-12 23:23*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnTPoGi3gAYOYwnpfVR_4n03J_qCQ0WvAxDacU64z4HPug%2Fanh.jpg.webp&q=75)
-
-2026年12月12日星期六 21:20
-
-越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章
-
-应越共中央总书记、国家主席苏林邀请，塔吉克斯坦总统埃莫马利·拉赫蒙于2026年12月8日至10日对越南进行正式访问。此访进一步巩固了两国传统友谊，明确了新阶段双边合作方向。越南外交部副部长黎英俊就此次访问的意义、成果及未来合作重点接受媒体采访。
-
-> 原文出處：[越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章](https://cn.nhandan.vn/article-post164239.html)｜授權：版權屬越南人民報（Nhan Dan）所有
-
-
----
 ### 提升国家的地位 彰显对外新姿态
 
 *2026-12-12 17:42｜更新：2026-12-12 23:26*
@@ -102,11 +102,9 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQrVXmSoUA0mXVmXtxK5kNFMwipLTDNLjgFn4wvGrb5bQ%2Fdaukhi.jpg.webp&q=75)
 
-2026年12月11日星期五 22:53
+2026年12月11日星期五 23:44
 
-越南国会主席陈青敏会见莫斯科州州长安德烈·沃罗比约夫
-
-对俄罗斯联邦进行正式访问期间，当地时间12月11日上午，越南国会主席陈青敏会见了莫斯科州州长安德烈·尤里耶维奇·沃罗比约夫。
+12月11日，越南外交部副部长吴黎文在外交部驻地会见了出席2026年越南国际防务展的克罗地亚驻马来西亚兼驻越南大使伊万·维利米尔·斯塔切维奇。
 
 > 原文出處：[越南国会主席陈青敏见证越俄油气合作协议签署](https://cn.nhandan.vn/article-post164238.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -120,11 +118,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnR_OyfsjluAKuY9NuE879Q1fiN1UXeHaygnVwcXIVe9zw%2Fhuunghi2.jpg.webp&q=75)
 
-2026年12月11日星期五 22:53
+2026年12月13日星期日 06:55
 
-越南国会主席陈青敏会见莫斯科州州长安德烈·沃罗比约夫
+越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程
 
-对俄罗斯联邦进行正式访问期间，当地时间12月11日上午，越南国会主席陈青敏会见了莫斯科州州长安德烈·尤里耶维奇·沃罗比约夫。
+据越通社特派记者报道，当地时间12月12日下午，越共中央总书记、国家主席苏林代表团一行抵达美国迈阿密，开始应美国总统唐纳德·J·特朗普的邀请出席2026年二十国集团（G20）峰会并开展双边活动。
 
 > 原文出處：[越南国会主席陈青敏会见俄越友好协会主席弗拉基米尔·彼得罗维奇·布亚诺夫](https://cn.nhandan.vn/article-post164237.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -156,11 +154,9 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSBgU_BTFxFJeeOgWEtUSrCJ_qCQ0WvAxDacU64z4HPug%2Fbun.jpg.webp&q=75)
 
-2026年12月11日星期五 22:53
+2026年12月11日星期五 23:44
 
-越南国会主席陈青敏会见莫斯科州州长安德烈·沃罗比约夫
-
-对俄罗斯联邦进行正式访问期间，当地时间12月11日上午，越南国会主席陈青敏会见了莫斯科州州长安德烈·尤里耶维奇·沃罗比约夫。
+12月11日，越南外交部副部长吴黎文在外交部驻地会见了出席2026年越南国际防务展的克罗地亚驻马来西亚兼驻越南大使伊万·维利米尔·斯塔切维奇。
 
 > 原文出處：[越南与保加利亚分享核电和灵活电力系统经验](https://cn.nhandan.vn/article-post164234.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -174,11 +170,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnRrZrr3_Phjyof0D0KDs4RCSdM9XAPFeVYyh6HsdiCdzA%2Fquocphong.jpg.webp&q=75)
 
-2026年12月11日星期五 22:53
+2026年12月13日星期日 06:55
 
-越南国会主席陈青敏会见莫斯科州州长安德烈·沃罗比约夫
+越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程
 
-对俄罗斯联邦进行正式访问期间，当地时间12月11日上午，越南国会主席陈青敏会见了莫斯科州州长安德烈·尤里耶维奇·沃罗比约夫。
+据越通社特派记者报道，当地时间12月12日下午，越共中央总书记、国家主席苏林代表团一行抵达美国迈阿密，开始应美国总统唐纳德·J·特朗普的邀请出席2026年二十国集团（G20）峰会并开展双边活动。
 
 > 原文出處：[越南2026年国际防务展赢得国际合作伙伴好评](https://cn.nhandan.vn/article-post164233.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -192,11 +188,9 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSxxynrM3W8okk4jABti7QNHkO3i02eaoDnB-9VyY4dbg%2Fcuba.jpg.webp&q=75)
 
-2026年12月11日星期五 22:53
+2026年12月11日星期五 23:44
 
-越南国会主席陈青敏会见莫斯科州州长安德烈·沃罗比约夫
-
-对俄罗斯联邦进行正式访问期间，当地时间12月11日上午，越南国会主席陈青敏会见了莫斯科州州长安德烈·尤里耶维奇·沃罗比约夫。
+12月11日，越南外交部副部长吴黎文在外交部驻地会见了出席2026年越南国际防务展的克罗地亚驻马来西亚兼驻越南大使伊万·维利米尔·斯塔切维奇。
 
 > 原文出處：[进一步深化越南与古巴的特殊关系](https://cn.nhandan.vn/article-post164230.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -206,13 +200,15 @@
 
 *2026-12-12 18:18｜更新：2026-12-12 18:28*
 
+当地时间12月12日上午，在对俄罗斯进行正式访问期间，越南国会主席陈青敏在莫斯科会见了俄罗斯联邦共产党主席根纳季·久加诺夫及该党领导人。
+
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQH6PqChCSw950mGuCNcv56HkO3i02eaoDnB-9VyY4dbg%2Fnga3.jpg.webp&q=75)
 
-2026年12月12日星期六 21:12
+2026年12月09日星期三 20:20
 
-越南国会主席陈青敏会见俄越友好协会主席弗拉基米尔·彼得罗维奇·布亚诺夫【组图】
+越南国会主席陈青敏荣获欧亚国立大学“荣誉教授”称号【组图】
 
-当地时间12月12日上午，在对俄罗斯进行正式访问期间，越南国会主席陈青敏在莫斯科会见了由俄罗斯越南友好协会主席弗拉基米尔·彼得罗维奇·布亚诺夫（Vladimir Petrovich Buyanov）率领的俄罗斯越南友好协会和俄罗斯退伍军人协会代表团。
+当地时间12月9日下午，正在对哈萨克斯坦共和国进行正式访问的越南国会主席陈青敏在阿斯塔纳发表施政演讲，并在欧亚国立大学获颁“荣誉教授”称号。
 
 > 原文出處：[越南国会主席陈青敏会见俄罗斯联邦共产党主席久加诺夫【组图】](https://cn.nhandan.vn/article-post164227.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -240,11 +236,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnRZkce6IPan82ABgZcqZxURHkO3i02eaoDnB-9VyY4dbg%2Fnga1.jpg.webp&q=75)
 
-2026年12月12日星期六 21:20
+2026年12月13日星期日 06:55
 
-越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章
+越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程
 
-应越共中央总书记、国家主席苏林邀请，塔吉克斯坦总统埃莫马利·拉赫蒙于2026年12月8日至10日对越南进行正式访问。此访进一步巩固了两国传统友谊，明确了新阶段双边合作方向。越南外交部副部长黎英俊就此次访问的意义、成果及未来合作重点接受媒体采访。
+据越通社特派记者报道，当地时间12月12日下午，越共中央总书记、国家主席苏林代表团一行抵达美国迈阿密，开始应美国总统唐纳德·J·特朗普的邀请出席2026年二十国集团（G20）峰会并开展双边活动。
 
 > 原文出處：[越南国会主席陈青敏会见俄罗斯联邦共产党主席久加诺夫](https://cn.nhandan.vn/article-post164226.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -258,31 +254,47 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhH0Y-3NRN1nuqOExKlTqeAsN0tPs6V_0rW7f1nsHsUamjezB9G5jgU6Kzd0GShA0rSTBjLxR5ubl-SX7XkwWHp1uSb05A_a0vWekBGTeJi0YQC7TbyU7BlAsov9Y-Cu5Bkh4ZGfdkqUt9wbQk2Gc5nL0j0g2N3crYf0l9mNvSr_w%2Fpotal-pho-chu-tich-quoc-hoi-nguyen-khac-dinh-lam-viec-voi-pho-chu-tich-thu-nhat-hoi-dong-lien-bang-nga-av-yatskin.jpg.webp&q=75)
 
-2026年12月12日星期六 21:20
+2026年12月13日星期日 06:55
 
-越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章
+越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程
 
-应越共中央总书记、国家主席苏林邀请，塔吉克斯坦总统埃莫马利·拉赫蒙于2026年12月8日至10日对越南进行正式访问。此访进一步巩固了两国传统友谊，明确了新阶段双边合作方向。越南外交部副部长黎英俊就此次访问的意义、成果及未来合作重点接受媒体采访。
+据越通社特派记者报道，当地时间12月12日下午，越共中央总书记、国家主席苏林代表团一行抵达美国迈阿密，开始应美国总统唐纳德·J·特朗普的邀请出席2026年二十国集团（G20）峰会并开展双边活动。
 
 > 原文出處：[加强越俄两国友好议员小组合作](https://cn.nhandan.vn/article-post164214.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
 
 ---
-### G20为越美合作开辟新空间
+### 越南河粉荟萃 南北风味开启香飘世界新征程
 
-*2026-12-12 11:47｜更新：2026-12-12 12:59*
+*2026-12-12 21:22｜更新：2026-12-12 23:23*
 
-应美国总统唐纳德·特朗普邀请，越共中央总书记、国家主席苏林于12月12日至15日率领越南高级代表团出席2026年二十国集团（G20）领导人峰会，并在美国开展双边活动。
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnTy8s8HKF-aEQvBtKqmH4ZuM_LguaLY-hAJ8VTmxhQgUPCfhIj7g9pJOP6nmE0u65M%2Fngay-cua-pho-2716.jpg.webp&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhbrANxIYSXQSHIo-YBcGxJ1UCtdNS9AyJJV0Gm2jePqtZGR-cv25DPq3VRk8TmFy0Nvan7jPhOLbNkNh5qakXDkDZLO2EpDX95xmsQAVAsft5wuCfxiAvW2FzzSB8EjtO2THpsiw2R3K3q1M9z6XJn%2Fpotal-hoi-nghi-thuong-dinh-g20-mo-duong-cho-nhung-buoc-tien-moi-trong-hop-tac-viet-nam-my.jpg.webp&q=75)
+2026年12月12日星期六 21:22
 
-2026年12月12日星期六 21:38
+越南河粉荟萃 南北风味开启香飘世界新征程
 
-越南与委内瑞拉建交37周年纪念活动丰富多彩
+从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情。2026年越南河粉日不仅将为胡志明市带来一场美食盛宴，也将成为向世界推介越南特色美食、提升越南河粉国际影响力的重要契机。
 
-值此越南与委内瑞拉建交37周年（1989.12.18～2026.12.18）之际，当地时间12月10日，越南驻委内瑞拉大使馆举办了一系列纪念活动，包括在胡志明主席雕像前敬献鲜花、新闻发布会，以及题为“从深情厚谊到新时代携手发展的伙伴关系”的招待会。
+> 原文出處：[越南河粉荟萃 南北风味开启香飘世界新征程](https://cn.nhandan.vn/article-post164240.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
-> 原文出處：[G20为越美合作开辟新空间](https://cn.nhandan.vn/article-post164213.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+
+---
+### 越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章
+
+*2026-12-12 21:20｜更新：2026-12-12 23:23*
+
+应越共中央总书记、国家主席苏林邀请，塔吉克斯坦总统埃莫马利·拉赫蒙于2026年12月8日至10日对越南进行正式访问。此访进一步巩固了两国传统友谊，明确了新阶段双边合作方向。越南外交部副部长黎英俊就此次访问的意义、成果及未来合作重点接受媒体采访。
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnTPoGi3gAYOYwnpfVR_4n03J_qCQ0WvAxDacU64z4HPug%2Fanh.jpg.webp&q=75)
+
+2026年12月13日星期日 06:55
+
+越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程
+
+据越通社特派记者报道，当地时间12月12日下午，越共中央总书记、国家主席苏林代表团一行抵达美国迈阿密，开始应美国总统唐纳德·J·特朗普的邀请出席2026年二十国集团（G20）峰会并开展双边活动。
+
+> 原文出處：[越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章](https://cn.nhandan.vn/article-post164239.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
 
 ---
@@ -299,24 +311,6 @@
 2027年丁未年春节将至，海外越南人回国探亲、阖家团聚的需求日益增加。围绕欠税引发的相关问题，一些不准确甚至歪曲、误读法律规定的说法容易误导公众，使人误以为欠税人员将无法回国。事实上，暂缓出境与入境是两个不同的法律概念，适用范围必须明确区分；对有关部门正在采取的措施，也应客观看待，推动解决实际问题，切实保障民众的合法权益。
 
 > 原文出處：[正确认识欠税暂缓出境规定 助力海外侨胞安心回国过年](https://cn.nhandan.vn/article-post164228.html)｜授權：版權屬越南人民報（Nhan Dan）所有
-
-
----
-### 社论：积极深化多边外交，吸引国际资源助力国家发展
-
-*2026-12-12 15:53｜更新：2026-12-12 18:27*
-
-应美国总统唐纳德·特朗普邀请，越共中央总书记、越南国家主席苏林于2026年12月12日至15日率领越南高级代表团赴美国出席2026年二十国集团（G20）峰会并开展双边活动。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjhrL2wzLUWHrYb2AGmnjQbpCk1RNfCdzf9gd5gFU7d6Q%2Fg20.jpg.webp&q=75)
-
-2026年12月01日星期二 14:54
-
-社论：推动越南与白俄罗斯关系务实且高效发展
-
-应越共中央总书记、国家主席苏林的邀请，白俄罗斯共和国总统亚历山大·卢卡申科于2026年12月1日至3日对越南进行正式访问。
-
-> 原文出處：[社论：积极深化多边外交，吸引国际资源助力国家发展](https://cn.nhandan.vn/article-post164222.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
 
 ---
@@ -342,9 +336,9 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLFsq1eOBCO6Uc2tdKtajnV38ihhI6Og6iQvXb-CQFSjeoMEc-zrCbFzYD6xRFXKX0jKs_droFzu4Cp6hTftTDDogTFjVhLx0mbVS3RHS8YPVSXqgxW9uRgCeNNmDXBfpom6I9T94suWitj85d7LKKkikKTVE18J3N_2B3mAVTt3p%2F1796912186157-1922091360479653437-2073665216613565270-5a4390b9000b3b6e7178976a6dd8add3.jpg.webp&q=75)
 
-2026年12月11日星期五 18:27
+2026年11月23日星期一 22:51
 
-12月11日，泰国国会下议院就针对阿努廷总理的不信任动议进行投票。最终，阿努廷先生获得346票信任票、148票不信任票和5票弃权，成功通过信任投票，继续履职。
+古巴《波希米亚》（Bohemia）杂志近日刊登了作者玛丽亚·维多利亚·巴尔德斯·罗达（Maria Victoria Valdes Rodda）的文章，高度赞扬了越南始终砥砺前行、不断谋求发展与革新以及凝聚团结力量的精神。
 
 > 原文出處：[各国媒体走进广西融安 探索“中国金桔之乡”的发展变迁](https://cn.nhandan.vn/article-post164131.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -442,11 +436,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQHp86ynl2qynSSDI_8coNg8XG8fCSmVKghKMP9LMzuzQ%2Fhn.jpg.webp&q=75)
 
-2026年12月12日星期六 21:20
+2026年12月13日星期日 06:55
 
-越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章
+越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程
 
-应越共中央总书记、国家主席苏林邀请，塔吉克斯坦总统埃莫马利·拉赫蒙于2026年12月8日至10日对越南进行正式访问。此访进一步巩固了两国传统友谊，明确了新阶段双边合作方向。越南外交部副部长黎英俊就此次访问的意义、成果及未来合作重点接受媒体采访。
+据越通社特派记者报道，当地时间12月12日下午，越共中央总书记、国家主席苏林代表团一行抵达美国迈阿密，开始应美国总统唐纳德·J·特朗普的邀请出席2026年二十国集团（G20）峰会并开展双边活动。
 
 > 原文出處：[越南与新西兰促进城市治理与发展合作](https://cn.nhandan.vn/article-post164231.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -540,11 +534,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTrvKP_VSXEGVY_VA4Cez-wBJCtR-FX-EGAs6c3IfdNsojhzPpZFCihL10uhDmCWPnbkunv_GhsM0to2F7W-Cuxn0aPaaJFvdYKVTN9KiknIy24t1CSkDMZx32vryPIBY9RsTVsACEQYHNmF0KS5Sq9wHscd0NOnRqaVgJZlSrtq-Q%2Fttxvn-chu-tich-quoc-hoi-dong-chu-tri-phien-hop-lan-thu-5-uy-ban-hop-tac-lien-nghi-vien-viet-nam-lien-bang-nga.jpg.webp&q=75)
 
-2026年12月12日星期六 21:20
+2026年12月13日星期日 06:55
 
-越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章
+越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程
 
-应越共中央总书记、国家主席苏林邀请，塔吉克斯坦总统埃莫马利·拉赫蒙于2026年12月8日至10日对越南进行正式访问。此访进一步巩固了两国传统友谊，明确了新阶段双边合作方向。越南外交部副部长黎英俊就此次访问的意义、成果及未来合作重点接受媒体采访。
+据越通社特派记者报道，当地时间12月12日下午，越共中央总书记、国家主席苏林代表团一行抵达美国迈阿密，开始应美国总统唐纳德·J·特朗普的邀请出席2026年二十国集团（G20）峰会并开展双边活动。
 
 > 原文出處：[越南国会与俄罗斯国家杜马合作委员会第五次会议在莫斯科举行](https://cn.nhandan.vn/article-post164202.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -558,31 +552,13 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTqoCplVAWpNaGErsTJWcMhg7a6UaBVApTk_H144bjuA1ZmahEplGjW2Gnh-WiiA13If7rRzuACNkb5pnkYJfYPDBZvjKC9relxYPle3wdagYkfzR_N-MaDU2brjZK3_VWbwn4SI-4PaSTj-p5hNLuuT%2Fvna-potal-chu-tich-quoc-hoi-tran-thanh-man-hoi-kien-tong-thong-nga-vladimir-putin.jpg.webp&q=75)
 
-2026年12月09日星期三 20:20
+2026年12月12日星期六 21:12
 
-越南国会主席陈青敏荣获欧亚国立大学“荣誉教授”称号【组图】
+越南国会主席陈青敏会见俄越友好协会主席弗拉基米尔·彼得罗维奇·布亚诺夫【组图】
 
-当地时间12月9日下午，正在对哈萨克斯坦共和国进行正式访问的越南国会主席陈青敏在阿斯塔纳发表施政演讲，并在欧亚国立大学获颁“荣誉教授”称号。
+当地时间12月12日上午，在对俄罗斯进行正式访问期间，越南国会主席陈青敏在莫斯科会见了由俄罗斯越南友好协会主席弗拉基米尔·彼得罗维奇·布亚诺夫（Vladimir Petrovich Buyanov）率领的俄罗斯越南友好协会和俄罗斯退伍军人协会代表团。
 
 > 原文出處：[越南国会主席陈青敏会见俄罗斯联邦总统弗拉基米尔·普京【组图】](https://cn.nhandan.vn/article-post164200.html)｜授權：版權屬越南人民報（Nhan Dan）所有
-
-
----
-### 越南积极发挥海外侨胞资源优势 助力提升国家综合实力
-
-*2026-12-11 22:56*
-
-第五届全球海外越南人会议围绕科技创新、经济贸易、文化传承和社群建设等领域提出150多项意见、倡议和建议，进一步明确海外侨胞参与国家发展的方向。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTpHesyQP0axnrfZEi_WmWrtvDOy77iHuJpvMQ-1m-Odkc41wU7hlcEk8g9knOxNn1fjSKEcgvDxXTZT2HOtURiF1NIfML-HPBHfBBBgfsXgrzdM0oXkEFu2jeOSYvyaUGjwn4SI-4PaSTj-p5hNLuuT%2Fpotal-khai-mac-hoi-nghi-nguoi-viet-nam-o-nuoc-ngoai-toan-the-gioi-lan-thu-5-stand.jpg.webp&q=75)
-
-2026年12月07日星期一 10:21
-
-越共中央书记处常务书记陈锦秀出席“广岘——不屈的精神源流”特别艺术晚会
-
-12月6日晚，越南电视台（VTV）与岘港市在奠海城国家级特别遗迹联合举办题为“广岘——不屈的精神源流”的政论性特别艺术晚会，弘扬广南—岘港军民历代爱国传统和不屈不挠的斗争精神。
-
-> 原文出處：[越南积极发挥海外侨胞资源优势 助力提升国家综合实力](https://cn.nhandan.vn/article-post164186.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
 
 ---
@@ -594,9 +570,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hMa_715hn0mPdmuIOvsiwo8XG8fCSmVKghKMP9LMzuzQ%2F311tauca.jpg.webp&q=75)
 
-2026年12月12日星期六 15:46
+2026年12月10日星期四 18:47
 
-科技进步、机械化与数字化转型的应用正为推广高质量、低碳水稻生产模式注入动力，推动农业向绿色可持续发展迈进。
+2026年越南近9000万人接受健康检查
+
+2026年，全国约有8930万人接受定期体检或疾病筛查，占人口总数的87%。2027年，卫生部门力争将这一比例提升至95%以上。
 
 > 原文出處：[解除IUU'黄牌'警告：海防市实现全部渔船数据标准化](https://cn.nhandan.vn/article-post162207.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -626,11 +604,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHSvO_L60TO1pjZOhXSDT3GMS_j-2Xks6SYirqQK0nSxfLWAYeOzhVx1UAYSnuaCFy1glJu3Cz4vGCg1oKOvzdEac0y2GzEfWRcERKZBcDGfVJsTfiotbdk4RdMbL4ymIb2bw0RC25o3IbdCzjsWHna%2Fvnanet-khanh-hoa-phat-trien-kinh-te-tu-nhan-dong-luc-moi-cua-kinh-te-dia-phuong-8166967jpg.jpg.webp&q=75)
 
-2026年12月09日星期三 18:34
+2026年12月11日星期五 18:26
 
-越南嘉莱省吸引300个投资项目 预计投资总额逾402万亿越盾
+将越南三地美食与OCOP产品推向国际友人
 
-12月8日，2026年嘉莱省投资、贸易与旅游促进会议举行。会上，该省向203个项目颁发投资主张批准决定和投资登记证书，注册资本总额达136.072万亿越盾（约合52亿美元）；同时与97个项目签署投资合作谅解备忘录，预计投资额达266.713万亿越盾（约合103亿美元）。
+在河内嘉林机场举行的2026年越南国际防务展框架内，组委会专门设立了与“一乡一品”（OCOP）产品相结合的越南北中南三地美食推介与体验空间，打造出独具特色的文化经济亮点，助力越南农产品直接触达各国代表团及国际企业。
 
 > 原文出處：[第68号决议为经济增长释放新空间](https://cn.nhandan.vn/article-post153277.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -644,11 +622,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjU2S_t6OMOdMqnlofMmLvmZRkWG6mec37sRJ5zoWVM14cBW8wBE-_UIMHQNksFfZlMTcYhkWofmdHgLzN9TZtTl5ULFA0ElJwEL1KX0VZ6-Qu1ZChLCByNXtlotzlvZgyV950VHVGk03SzfQsixzcIWap_TVbv-66LFiFj0N90BCf6gkNFrwMQ2nFOuM-Bz7o%2Fviet-nam-len-tieng-ve-hoat-dong-cua-tau-de-ruyter-tai-khu-vuc-quan-dao-hoang-sa-20260604162750-17805675523391846284714.jpg.webp&q=75)
 
-2026年12月01日星期二 20:56
+2026年12月12日星期六 15:53
 
-中国专家：越南有望在2027年APEC会议上推动包容性增长与创新合作
+社论：积极深化多边外交，吸引国际资源助力国家发展
 
-中国人民大学经济学院教授王孝松认为，越南在经济增长、吸引外资、自贸协定（FTA）网络、人力资源和地理位置等方面拥有诸多优势，能够为推动区域经济一体化进程作出积极贡献。
+应美国总统唐纳德·特朗普邀请，越共中央总书记、越南国家主席苏林于2026年12月12日至15日率领越南高级代表团赴美国出席2026年二十国集团（G20）峰会并开展双边活动。
 
 > 原文出處：[越南外交部例行记者会：越南始终尊重各国在东海上的航海与航空自由](https://cn.nhandan.vn/article-post154496.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -698,11 +676,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtaoUNIPx5TnSG1C5-m9ok4_-MHfEMfeTWunV1t9K85N-e%2F1080.jpg.avif&q=75)
 
-2026年06月01日星期一 22:21
+2026年12月11日星期五 14:51
 
-大群海豚现身广宁省盖旃岛近岸海域【视频】
+2027年亚太经合组织标志彰显越南发展愿景【视频】
 
-6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
+越南外交部近日公布了2027年亚太经济合作组织（APEC）越南年视觉识别系统的标志。该标志与“携手共创自强、创新与共同繁荣的新纪元”这一主题紧密相连。
 
 > 原文出處：[越南跻身基建明显改善国家行列【视频】](https://cn.nhandan.vn/article-post162957.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -716,11 +694,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtamqqJqjXmt4dY13MdRlILpMonOYQBaKfZk5ODxk6Fa0s%2F1080.jpg.avif&q=75)
 
-2026年12月11日星期五 14:51
+2026年06月01日星期一 22:21
 
-2027年亚太经合组织标志彰显越南发展愿景【视频】
+大群海豚现身广宁省盖旃岛近岸海域【视频】
 
-越南外交部近日公布了2027年亚太经济合作组织（APEC）越南年视觉识别系统的标志。该标志与“携手共创自强、创新与共同繁荣的新纪元”这一主题紧密相连。
+6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
 
 > 原文出處：[河内市坚持实现地区生产总值增长11%以上的目标【视频】](https://cn.nhandan.vn/article-post162409.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -784,13 +762,15 @@
 
 *2026-12-11 18:26*
 
+在河内嘉林机场举行的2026年越南国际防务展框架内，组委会专门设立了与“一乡一品”（OCOP）产品相结合的越南北中南三地美食推介与体验空间，打造出独具特色的文化经济亮点，助力越南农产品直接触达各国代表团及国际企业。
+
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAERdMH8Tr0brp5u55Jz_XmMZ7nAiq6JGAsfRHj2S9OWiY87y3RIWPL03aIipH0TBt8%2Fanh-man-hinh-2026-12-10-luc.png.webp&q=75)
 
-2026年12月11日星期五 18:26
+2026年11月27日星期五 16:48
 
-将越南三地美食与OCOP产品推向国际友人
+超过6000亿越盾投资建设GO! Pleiku购物中心
 
-在河内嘉林机场举行的2026年越南国际防务展框架内，组委会专门设立了与“一乡一品”（OCOP）产品相结合的越南北中南三地美食推介与体验空间，打造出独具特色的文化经济亮点，助力越南农产品直接触达各国代表团及国际企业。
+Central Retail越南集团11月26日在嘉莱省延鸿坊举行GO! Pleiku购物中心开工仪式，项目规模约1.5公顷，总投资超过6000亿越盾，预计于2027年第四季度投入运营。
 
 > 原文出處：[将越南三地美食与OCOP产品推向国际友人](https://cn.nhandan.vn/article-post164177.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -836,9 +816,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhYckmAIMSIRhNCnlil_4SlkE84k5sq5Uzl7VyJAv1C01UhXVuM1VPS_0LxTPnfSiq0xs3vgLmppNnLE3rgI6Iakro15zBNkTUiJtUygTyGcO37sTbPn-rWVlOxDYAhFYg%2Fpotal-gieo-mam-tinh-yeu-nghe-thuat-truyen-thong-tu-moi-truong-hoc-9188716.jpg.webp&q=75)
 
-2026年12月07日星期一 18:09
+2026年12月12日星期六 21:22
 
-此次活动是一次务实的文化外交和民间交流活动，有助于在年轻一代中培育友谊，进一步深化越古特殊关系。
+越南河粉荟萃 南北风味开启香飘世界新征程
+
+从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情。2026年越南河粉日不仅将为胡志明市带来一场美食盛宴，也将成为向世界推介越南特色美食、提升越南河粉国际影响力的重要契机。
 
 > 原文出處：[让传统艺术在校园中焕发魅力](https://cn.nhandan.vn/article-post164217.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -868,9 +850,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjZiafbw7_1qniBMeK3ik64gfpRi3gjFer4BZXh4ZS3AQ%2F2-12-anh-fifa.jpg.webp&q=75)
 
-2026年12月11日星期五 23:44
+2026年12月13日星期日 06:55
 
-12月11日，越南外交部副部长吴黎文在外交部驻地会见了出席2026年越南国际防务展的克罗地亚驻马来西亚兼驻越南大使伊万·维利米尔·斯塔切维奇。
+越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程
+
+据越通社特派记者报道，当地时间12月12日下午，越共中央总书记、国家主席苏林代表团一行抵达美国迈阿密，开始应美国总统唐纳德·J·特朗普的邀请出席2026年二十国集团（G20）峰会并开展双边活动。
 
 > 原文出處：[国际足联主席承诺全面支持越南足球发展](https://cn.nhandan.vn/article-post163716.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -892,15 +876,35 @@
 
 
 ---
+### G20为越美合作开辟新空间
+
+*2026-12-12 11:47｜更新：2026-12-12 12:59*
+
+应美国总统唐纳德·特朗普邀请，越共中央总书记、国家主席苏林于12月12日至15日率领越南高级代表团出席2026年二十国集团（G20）领导人峰会，并在美国开展双边活动。
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhbrANxIYSXQSHIo-YBcGxJ1UCtdNS9AyJJV0Gm2jePqtZGR-cv25DPq3VRk8TmFy0Nvan7jPhOLbNkNh5qakXDkDZLO2EpDX95xmsQAVAsft5wuCfxiAvW2FzzSB8EjtO2THpsiw2R3K3q1M9z6XJn%2Fpotal-hoi-nghi-thuong-dinh-g20-mo-duong-cho-nhung-buoc-tien-moi-trong-hop-tac-viet-nam-my.jpg.webp&q=75)
+
+2026年12月12日星期六 21:38
+
+越南与委内瑞拉建交37周年纪念活动丰富多彩
+
+值此越南与委内瑞拉建交37周年（1989.12.18～2026.12.18）之际，当地时间12月10日，越南驻委内瑞拉大使馆举办了一系列纪念活动，包括在胡志明主席雕像前敬献鲜花、新闻发布会，以及题为“从深情厚谊到新时代携手发展的伙伴关系”的招待会。
+
+> 原文出處：[G20为越美合作开辟新空间](https://cn.nhandan.vn/article-post164213.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+
+
+---
 ### 增强世界经济韧性
 
 *2026-12-11 22:57*
 
+世界经济被认为在地缘政治动荡、能源危机和持续不确定性等多重冲击下，仍表现出较强韧性。然而，在相对积极的增长数据背后仍潜藏着诸多风险，包括公共债务负担、通胀压力以及能源供应中断风险。面对新一轮冲击的风险，国际社会亟须建立信任、加强对话、凝聚共识，共同应对挑战。
+
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHVbTFGldST9eLVX0WP9iWoG7fBP-sKHhpSjoIZk8iiOpfH5UtZ9GIrOXOgqDgiZYq0oPPqIx3qDb_oLGdCRcMh8J-EiPuD2kk4_qeYTS7rkw%2Fvna-potal-wb-nang-du-bao-tang-truong-kinh-te-the-gioi.jpg.webp&q=75)
 
-2026年12月11日星期五 22:57
+2026年12月12日星期六 22:57
 
-世界经济被认为在地缘政治动荡、能源危机和持续不确定性等多重冲击下，仍表现出较强韧性。然而，在相对积极的增长数据背后仍潜藏着诸多风险，包括公共债务负担、通胀压力以及能源供应中断风险。面对新一轮冲击的风险，国际社会亟须建立信任、加强对话、凝聚共识，共同应对挑战。
+自2020年新冠疫情暴发以来，近七年过去了，全球卫生安全再次面临传染病蔓延带来的挑战。
 
 > 原文出處：[增强世界经济韧性](https://cn.nhandan.vn/article-post164191.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -946,11 +950,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhMJG7jVUTaMlGUlSXKUdNJJ_qCQ0WvAxDacU64z4HPug%2Fthu-do.jpg.webp&q=75)
 
-2026年06月01日星期一 17:02
+2026年06月04日星期四 20:14
 
-关于越南社会主义共和国与菲律宾共和国增强型战略伙伴关系的联合声明
+越共中央总书记、国家主席苏林：致力于生态文明、绿色越南与和平、可持续的海洋
 
-越共中央总书记、国家主席苏林偕夫人吴芳璃于2026年5月31日至6月1日对菲律宾进行国事访问期间，两国领导人发表了《关于越南与菲律宾增强型战略伙伴关系的联合声明》。
+值此世界环境日（5月5日）和世界海洋日（6月8日）之际，越共中央总书记、国家主席苏林已发表了题为“致力于生态文明、绿色越南与和平、可持续的海洋”的署名文章。《人民报》社谨向读者介绍文章全文。
 
 > 原文出處：[抗战首都内的一场外交宴会](https://cn.nhandan.vn/article-post163371.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 

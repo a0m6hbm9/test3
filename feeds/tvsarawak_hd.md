@@ -160,28 +160,6 @@
 
 
 ---
-### 峇卡拉兰国小选票箱 乘直升机运抵计票中心 - TVS
-
-*2026-12-12 08:58*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2Fheli.sarawak.jpg-e1797062848634.jpeg&q=75)
-
-（老越12日讯）峇卡拉兰国民小学的选票箱，今天下午率先乘坐直升机，运抵老越室内体育馆的峇卡拉兰议席计票中心。
-
-选票箱由3名选举委员会工作人员及1名警员随行护送，于下午3时16分降落在体育馆足球场，这也是该选区首个抵达的票箱。
-
-据了解，另一架直升机也将负责运送来自弄瑟玛都国小的投票箱，预计于下午4时10分抵达。
-
-这两个投票中心是本届砂选举唯一采用空运方式运送选票的地点，其余19个投票中心则通过陆路运送。
-
-另一方面，来自马来西亚伊斯兰培训学院老越分院（ILIM）的投票箱，于下午3时44分抵达官方计票中心，成为第二个送抵的选票箱。
-
-峇卡拉兰议席本届共有1万4743名注册选民。截至下午3时53分，已有6306名选民完成投票，投票率为35.03%。
-
-> 原文出處：[峇卡拉兰国小选票箱 乘直升机运抵计票中心 - TVS](https://www.tvsarawak.my/2026/12/12/%e5%b3%87%e5%8d%a1%e6%8b%89%e5%85%b0%e5%9b%bd%e5%b0%8f%e9%80%89%e7%a5%a8%e7%ae%b1-%e4%b9%98%e7%9b%b4%e5%8d%87%e6%9c%ba%e8%bf%90%e6%8a%b5%e8%ae%a1%e7%a5%a8%e4%b8%ad%e5%bf%83/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
 ### Jarak bukan penghalang dua beradik pulang mengundi - TVS
 
 *2026-12-12 08:14｜更新：2026-12-12 08:16*
@@ -209,6 +187,28 @@ Menurutnya, antara perkara utama yang dipertimbangkan sebelum membuat pilihan ia
 Selesai mengundi, kedua-duanya akan kembali ke tempat kerja masing-masing, dengan Dayang Nur Ainina menuju ke Kuching manakala adiknya kembali ke Kuala Lumpur.-TVS
 
 > 原文出處：[Jarak bukan penghalang dua beradik pulang mengundi - TVS](https://www.tvsarawak.my/2026/12/12/jarak-bukan-penghalang-dua-beradik-pulang-mengundi/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+### 峇卡拉兰国小选票箱 乘直升机运抵计票中心 - TVS
+
+*2026-12-12 08:58*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2Fheli.sarawak.jpg-e1797062848634.jpeg&q=75)
+
+（老越12日讯）峇卡拉兰国民小学的选票箱，今天下午率先乘坐直升机，运抵老越室内体育馆的峇卡拉兰议席计票中心。
+
+选票箱由3名选举委员会工作人员及1名警员随行护送，于下午3时16分降落在体育馆足球场，这也是该选区首个抵达的票箱。
+
+据了解，另一架直升机也将负责运送来自弄瑟玛都国小的投票箱，预计于下午4时10分抵达。
+
+这两个投票中心是本届砂选举唯一采用空运方式运送选票的地点，其余19个投票中心则通过陆路运送。
+
+另一方面，来自马来西亚伊斯兰培训学院老越分院（ILIM）的投票箱，于下午3时44分抵达官方计票中心，成为第二个送抵的选票箱。
+
+峇卡拉兰议席本届共有1万4743名注册选民。截至下午3时53分，已有6306名选民完成投票，投票率为35.03%。
+
+> 原文出處：[峇卡拉兰国小选票箱 乘直升机运抵计票中心 - TVS](https://www.tvsarawak.my/2026/12/12/%e5%b3%87%e5%8d%a1%e6%8b%89%e5%85%b0%e5%9b%bd%e5%b0%8f%e9%80%89%e7%a5%a8%e7%ae%b1-%e4%b9%98%e7%9b%b4%e5%8d%87%e6%9c%ba%e8%bf%90%e6%8a%b5%e8%ae%a1%e7%a5%a8%e4%b8%ad%e5%bf%83/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---

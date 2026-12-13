@@ -160,40 +160,6 @@
 
 
 ---
-### 张健仁接受败选暂别州议会 · 继续政治斗争发挥制衡作用
-
-*2026-12-12 22:50｜BERNAMA*
-
-张健仁接受败选暂别州议会 · 继续政治斗争发挥制衡作用
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F38d7d7fd8aaf79be394139037f3175696b1d5e1eb946b&q=75)
-
-（古晋12日马新社讯）砂拉越民主行动党主席张健仁坦然接受在第13届砂州选举攻打哥打圣淘沙州议席落败的结果，并指担任人民代议士约20年后，如今是时候暂时告别州议会舞台。
-
-他说：“我尊重人民的决定，并将暂时告别州议会舞台，但仍将继续政治斗争，我将专注于在国会的角色。”
-
-他今晚在砂行动党总部观看非正式成绩后，对媒体这么说。
-
-张健仁说，本次败选不会阻碍他继续扮演制衡州政府的角色。
-
-他说：“尽管我无法在州议会发言，但我们拥有方式表达意见，我仍可在外扮演制衡角色。”
-
-代表砂拉越政党联盟（砂盟）出战哥打圣淘沙州席的人联党候选人叶耀星获得1万1925票，以875张多数票击败张健仁（1万1050票）及肯雅兰全民党候选人吕增兴（315票），在三角战中成功守土。
-
-哥打圣淘沙州议席自2006年设立以来，一直由张健仁担任州议员，直至他在上届州选转战浮罗岸，行动党改派江峰年上阵，惟不敌叶耀星。
-
-RelatedNews Recommended
-
-砂州选：砂盟77席扩大逾9成强势执政地位
-
-安华致电阿邦佐恭贺胜选 · 联邦与砂政府保持良好关系
-
-阿邦佐：赢77席任重道远·砂盟续争取MA63所赋权益
-
-> 原文出處：[张健仁接受败选暂别州议会 · 继续政治斗争发挥制衡作用](https://bernama.com/man/news.php?id=2647365)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
-
-
----
 ### 联邦火箭代表续加强与砂政府合作·陆兆福：维护民利推动砂州发展
 
 *2026-12-12 23:04｜BERNAMA*
@@ -286,9 +252,25 @@ RelatedNews Recommended
 ---
 ### 安华主持东铁运营启动仪式· 与众嘉宾乘搭列车前往文冬
 
-*2026-12-12 16:10｜BERNAMA*
+*2026-12-12 16:10*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fee99a013c897611b4d67fb42844495eb6a30bb0323838&q=75)
+|
+
+![Image 1: BERNAMA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75)
+
+* * 普通新闻 * 财经 * 国际 * 商讯 * 党团文告 * 大马统一译名 * Microsite * CPI * MAPO * Fokus BERNAMA * Thoughts * MyCheck * fotoBERNAMA
+
+* 其他 * 企业专页 * 联络处 * BERNAMA Services * 求职征才@BERNAMA * Quotation / Tender
+
+![Image 3: BERNAMA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75)
+
+* 头条新闻 * 普通新闻 * 财经 * 国际 * 商讯 * 党团文告 * 大马统一译名 * Microsite * CPI * MAPO * Fokus BERNAMA * Thoughts * MyCheck * fotoBERNAMA
+
+普通新闻
+
+12/12/2026 04:10 PM
+
+![Image 4](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fee99a013c897611b4d67fb42844495eb6a30bb0323838&q=75)
 
 （鹅唛12日马新社讯）首相拿督斯里安华今日在鹅唛综合交通终站，主持东海岸铁路（ECRL）商业运营启动仪式，中国全国人大常委会副委员长肖捷也出席启动仪式。
 
@@ -305,6 +287,80 @@ RelatedNews Recommended
 除了停靠鹅唛站、关丹苏丹阿末沙城（KotaSAS）站、瓜拉登嘉楼站及哥打峇鲁站4个主要车站，东铁沿线16个车站也提供中途服务。
 
 东铁每周一至周四每天提供12个班次，两个方向各有6趟；周五至周日则增加至每天16个班次，两个方向各有8趟，运营时间从早上6时至午夜12时。
+
+KEYWORDS
+
+推荐阅读
+
+![Image 5](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6d94ccec92f5d04ff884cff34053ad7c6b0290ae7d765-medium&q=75)
+
+2h ago
+
+![Image 6](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F9cf8943299d86207a19d54f9985c85b36b1cfa2c68e21-medium&q=75)
+
+3h ago
+
+![Image 7](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F53645f3300bb7393ef8db5e3c4f8c2666b1cec3f13077-medium&q=75)
+
+4h ago
+
+BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
+
+Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
+
+PORTAL KERJAYA BERNAMA
+
+BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
+
+Close
+
+Para Pelanggan Yang Dihormati,
+
+Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
+
+Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
+
+Maklum balas yang diberikan adalah SULIT.
+
+Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
+
+Sila klik pautan berikut:
+
+https://insan.jpa.gov.my/survey/agency/f6de54bf-24f2-4858-b445-9ac506487c1c
+
+General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
+
+![Image 10](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2FfotoBERNAMA-eng.png&q=75)
+
+\###### Malaysian National News Agency
+
+Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
+
+[[click here]](https://bernama.com/man/news.php?id=2647186#) helpdesk[at]bernama.com
+
+• 普通新闻 • 财经 • 国际 • 商讯 • 党团文告 • 大马统一译名
+
+• CPI • MAPO • MCMC • JPA • Fokus BERNAMA • Thoughts • MyCheck • fotoBERNAMA
+
+• 企业专页 • 联络处 • BERNAMA Services • 求职征才@BERNAMA • Quotation / Tender
+
+© 2026 BERNAMA • 免责声明 • 隐私权条款 • 安全条款
+
+Share
+
+![Image 12: facebook sharing button](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Ffacebook.svg&q=75)
+
+Post
+
+![Image 13: twitter sharing button](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Ftwitter.svg&q=75)
+
+Share
+
+![Image 14: whatsapp sharing button](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Fwhatsapp.svg&q=75)
+
+![Image 15: arrow_left sharing button](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_left.svg&q=75)
+
+![Image 16: arrow_right sharing button](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_right.svg&q=75)
 
 > 原文出處：[安华主持东铁运营启动仪式· 与众嘉宾乘搭列车前往文冬](https://bernama.com/man/news.php?id=2647186)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -404,38 +460,6 @@ RelatedNews Recommended
 
 
 ---
-### 打击政府机构贪污走私舞弊·安华：执法行动不得有偏袒
-
-*2026-12-12 23:54｜BERNAMA*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F1a38973933ea853c86db7f8092164c056b1cea2dcb45a&q=75)
-
-（吉隆坡12日马新社讯）首相拿督斯里安华指示执法机构，针对政府机构内部发生的任何贪污、走私及舞弊行为，立即采取严厉行动，不得拖延。
-
-他说，他已向警方、反贪污委员会、国家银行及所有相关机构发出指示，确保任何违法行为都能迅速受到对付。
-
-他说，无论涉案者的地位或利益，执法行动都必须一视同仁。
-
-他今日在2026年昌明伊斯兰宣教志愿者集会上，这么说。
-
-安华指出，目前在巴生港口、吉隆坡国际机场（KLIA）、皇家空军及沙巴等地方仍存在纰漏问题。
-
-他说，这些活动不仅导致国家收入流失，也可能危及人民的安全与福祉，尤其涉及毒品走私。
-
-“试想，如果没有舞弊、贪污、欺诈或背叛，我们能为人民做更多的事。尽管这些情况仍在发生，但我绝不会妥协。
-
-“我肩负使命为民服务。只要我仍肩负这项责任，我会继续做下去。如果出现问题，就采取行动。”
-
-他补充，打击贪污及滥权行为至关重要，以确保国家资金能用于推动教育发展、建设宗教学校，以及提供更完善的基本设施。
-
-另一方面，安华明日将到沙巴展开为期一天的工作访问，包括在吧巴为沙巴州昌明信心计划主持闭幕仪式，以及在必打丹出席活动。
-
-他定于明日上午11时在吧巴民众会堂主持闭幕仪式，随后于下午1时在一家酒店出席首相与公正党基层交流会。
-
-> 原文出處：[打击政府机构贪污走私舞弊·安华：执法行动不得有偏袒](https://bernama.com/man/news.php?id=2647173)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
-
-
----
 ### 拉赫蒙结束访问离马
 
 *2026-12-12 12:13｜BERNAMA*
@@ -468,9 +492,25 @@ RelatedNews Recommended
 ---
 ### 安华：大马支持塔吉克提议·参与工业园及贸易物流枢纽
 
-*2026-12-11 18:07｜BERNAMA*
+*2026-12-11 18:07*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57860f39b70a24208234dd8ec3af7f746b1b9eaa0d750&q=75)
+|
+
+![Image 1: BERNAMA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75)
+
+* * 普通新闻 * 财经 * 国际 * 商讯 * 党团文告 * 大马统一译名 * Microsite * CPI * MAPO * Fokus BERNAMA * Thoughts * MyCheck * fotoBERNAMA
+
+* 其他 * 企业专页 * 联络处 * BERNAMA Services * 求职征才@BERNAMA * Quotation / Tender
+
+![Image 3: BERNAMA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75)
+
+* 头条新闻 * 普通新闻 * 财经 * 国际 * 商讯 * 党团文告 * 大马统一译名 * Microsite * CPI * MAPO * Fokus BERNAMA * Thoughts * MyCheck * fotoBERNAMA
+
+国际
+
+11/12/2026 06:07 PM
+
+![Image 4](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57860f39b70a24208234dd8ec3af7f746b1b9eaa0d750&q=75)
 
 （布城11日马新社讯）马来西亚同意支持塔吉克斯坦的提议，以参与开发该国自由经济区内的工业园及贸易物流枢纽，并在杜尚别设立贸易商行，从而加强双边经济合作。
 
@@ -501,6 +541,72 @@ RelatedNews Recommended
 他也指出，大马秉持基于稳定、互信和互相尊重的外交方针，与东西方国家保持建设性关系，有助于加强与美国和中国等经济体的国际经济关系。
 
 此外，安华赞赏拉赫蒙的领导能力和丰富经验，带领塔吉克迈向和平与经济发展，并促进贸易和投资，并向在场的拉赫蒙保证，大马将继续加强与该国的友好关系与合作。
+
+KEYWORDS
+
+推荐阅读
+
+8h ago
+
+9h ago
+
+BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
+
+Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
+
+PORTAL KERJAYA BERNAMA
+
+BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
+
+Close
+
+Para Pelanggan Yang Dihormati,
+
+Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
+
+Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
+
+Maklum balas yang diberikan adalah SULIT.
+
+Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
+
+Sila klik pautan berikut:
+
+https://insan.jpa.gov.my/survey/agency/f6de54bf-24f2-4858-b445-9ac506487c1c
+
+General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
+
+![Image 10](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2FfotoBERNAMA-eng.png&q=75)
+
+\###### Malaysian National News Agency
+
+Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
+
+[[click here]](https://bernama.com/man/news.php?id=2646783#) helpdesk[at]bernama.com
+
+• 普通新闻 • 财经 • 国际 • 商讯 • 党团文告 • 大马统一译名
+
+• CPI • MAPO • MCMC • JPA • Fokus BERNAMA • Thoughts • MyCheck • fotoBERNAMA
+
+• 企业专页 • 联络处 • BERNAMA Services • 求职征才@BERNAMA • Quotation / Tender
+
+© 2026 BERNAMA • 免责声明 • 隐私权条款 • 安全条款
+
+Share
+
+![Image 12: facebook sharing button](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Ffacebook.svg&q=75)
+
+Post
+
+![Image 13: twitter sharing button](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Ftwitter.svg&q=75)
+
+Share
+
+![Image 14: whatsapp sharing button](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Fwhatsapp.svg&q=75)
+
+![Image 15: arrow_left sharing button](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_left.svg&q=75)
+
+![Image 16: arrow_right sharing button](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_right.svg&q=75)
 
 > 原文出處：[安华：大马支持塔吉克提议·参与工业园及贸易物流枢纽](https://bernama.com/man/news.php?id=2646783)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -534,9 +640,25 @@ RelatedNews Recommended
 ---
 ### 安华拉赫蒙敲定合作方向 · 冀明上半年落实议定事项
 
-*2026-12-11 12:54｜BERNAMA*
+*2026-12-11 12:54*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2337327f5e27e3ecae231eed3d7793ad6b1b7f5df3ee1&q=75)
+|
+
+![Image 1: BERNAMA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75)
+
+* * 普通新闻 * 财经 * 国际 * 商讯 * 党团文告 * 大马统一译名 * Microsite * CPI * MAPO * Fokus BERNAMA * Thoughts * MyCheck * fotoBERNAMA
+
+* 其他 * 企业专页 * 联络处 * BERNAMA Services * 求职征才@BERNAMA * Quotation / Tender
+
+![Image 3: BERNAMA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75)
+
+* 头条新闻 * 普通新闻 * 财经 * 国际 * 商讯 * 党团文告 * 大马统一译名 * Microsite * CPI * MAPO * Fokus BERNAMA * Thoughts * MyCheck * fotoBERNAMA
+
+更多新闻
+
+11/12/2026 12:54 PM
+
+![Image 4](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2337327f5e27e3ecae231eed3d7793ad6b1b7f5df3ee1&q=75)
 
 （布城11日马新社讯）塔吉克斯坦有意在伊斯兰金融、数码经济、互联互通、培训及高等教育交流方面，扩大与马来西亚的合作。
 
@@ -557,6 +679,72 @@ RelatedNews Recommended
 安华与拉赫蒙见证交换3份谅解备忘录，分别涉及金融情报交换、海关合作及促进出口。
 
 双方互换的照会涵盖外交培训、能源合作、投资保护、避免双重征税及数码转型等重点领域。
+
+KEYWORDS
+
+推荐阅读
+
+8h ago
+
+9h ago
+
+BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
+
+Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
+
+PORTAL KERJAYA BERNAMA
+
+BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
+
+Close
+
+Para Pelanggan Yang Dihormati,
+
+Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
+
+Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
+
+Maklum balas yang diberikan adalah SULIT.
+
+Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
+
+Sila klik pautan berikut:
+
+https://insan.jpa.gov.my/survey/agency/f6de54bf-24f2-4858-b445-9ac506487c1c
+
+General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
+
+![Image 10](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2FfotoBERNAMA-eng.png&q=75)
+
+\###### Malaysian National News Agency
+
+Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
+
+[[click here]](https://bernama.com/man/news.php?id=2646733#) helpdesk[at]bernama.com
+
+• 普通新闻 • 财经 • 国际 • 商讯 • 党团文告 • 大马统一译名
+
+• CPI • MAPO • MCMC • JPA • Fokus BERNAMA • Thoughts • MyCheck • fotoBERNAMA
+
+• 企业专页 • 联络处 • BERNAMA Services • 求职征才@BERNAMA • Quotation / Tender
+
+© 2026 BERNAMA • 免责声明 • 隐私权条款 • 安全条款
+
+Share
+
+![Image 12: facebook sharing button](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Ffacebook.svg&q=75)
+
+Post
+
+![Image 13: twitter sharing button](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Ftwitter.svg&q=75)
+
+Share
+
+![Image 14: whatsapp sharing button](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Fwhatsapp.svg&q=75)
+
+![Image 15: arrow_left sharing button](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_left.svg&q=75)
+
+![Image 16: arrow_right sharing button](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_right.svg&q=75)
 
 > 原文出處：[安华拉赫蒙敲定合作方向 · 冀明上半年落实议定事项](https://bernama.com/man/news.php?id=2646733)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 

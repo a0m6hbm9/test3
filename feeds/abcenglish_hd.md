@@ -1,3 +1,43 @@
+### Police seek e-scooter rider after hit-and-run crash injures pedestrian
+
+*2026-12-13 00:41｜Sian Johnson*
+
+The husband of a woman injured in a hit-run collision with an e-scooter while walking has described the treatment of his wife as "inhuman" as police hunt for the rider believed to be responsible.
+
+> 原文出處：[Police seek e-scooter rider after hit-and-run crash injures pedestrian](https://www.abc.net.au/news/2026-12-13/appeal-after-escooter-hit-run-crash/107493814)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+### Tasmania Police increasing patrols to target shoplifting, damage
+
+*2026-12-13 00:36｜Bec Pridham and Kelsey Reid*
+
+A Tasmanian shopkeeper says theft and antisocial behaviour is getting worse, as police reveal reports of shoplifting have risen across the state.
+
+> 原文出處：[Tasmania Police increasing patrols to target shoplifting, damage](https://www.abc.net.au/news/2026-12-13/shoplifting-anti-social-behaviour-police-increase-patrols/107493690)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+### Zempilas taking inspiration from Labor's Victorian election drubbing
+
+*2026-12-13 00:17｜Keane Bourke*
+
+An historic result for his Liberal-National colleagues in Victoria has given WA Opposition Leader Basil Zempilas some wind in his sails, and its a success he's hoping to replicate in a little over two years time.
+
+> 原文出處：[Zempilas taking inspiration from Labor's Victorian election drubbing](https://www.abc.net.au/news/2026-12-13/basil-zempilas-wa-liberal-leader-takes-inspiration-from-victoria/107486814)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+### Baby boy delivered by C-section after mother killed in Israeli air strike
+
+*2026-12-13 00:15*
+
+An infant was delivered by emergency caesarean at a Gaza hospital overnight after the child's parents were killed in an Israeli air strike, according to a doctor at the hospital.
+
+> 原文出處：[Baby boy delivered by C-section after mother killed in Israeli air strike](https://www.abc.net.au/news/2026-12-13/baby-born-c-section-in-gaza-after-mother-killed-in-israel-strike/107493866)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ### Parents in this WA town are forced to choose between food and child care
 
 *2026-12-12 23:01｜Giulia Bertoglio*
@@ -28,13 +68,13 @@ Many teens would have an e-scooter or e-bike at the top of their Christmas wish 
 
 
 ---
-### Breaking: Two people dead, three critical after Sydney music festival
+### Two people dead, three critical after Sydney music festival
 
 *2026-12-12 22:20*
 
 Two men are dead and three people are in critical condition after attending Epik music festival last night.
 
-> 原文出處：[Breaking: Two people dead, three critical after Sydney music festival](https://www.abc.net.au/news/2026-12-13/nsw-two-die-three-critically-ill-epik-music-festival-/107493830)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Two people dead, three critical after Sydney music festival](https://www.abc.net.au/news/2026-12-13/nsw-two-die-three-critically-ill-epik-music-festival-/107493830)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -68,13 +108,13 @@ Following its success at one aged care home last year, a gift-giving program tha
 
 
 ---
-### Native logging contracts signed until 2040 despite federal environmental reforms
+### Logging contracts signed until 2040 to supply native forest wood
 
 *2026-12-12 21:17｜Adam Holmes*
 
 Tasmania's state-owned logging company has signed half of its contracts until 2040, arguing that incoming federal environmental law reforms are unlikely to have broad impacts on native forest log supply.
 
-> 原文出處：[Native logging contracts signed until 2040 despite federal environmental reforms](https://www.abc.net.au/news/2026-12-13/tasmanian-native-log-supply-contracts-signed-until-2040/107489350)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Logging contracts signed until 2040 to supply native forest wood](https://www.abc.net.au/news/2026-12-13/tasmanian-native-log-supply-contracts-signed-until-2040/107489350)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -205,43 +245,3 @@ Australia can learn from measures other countries are taking against weak data p
 Australia's aviation safety authority is probing why staffing at Western Sydney airport's troubled fire station dropped below minimum standards during the arrival of a major passenger airliner last week.
 
 > 原文出處：[Western Sydney airport fire station understaffed during landing](https://www.abc.net.au/news/2026-12-13/casa-probes-western-sydney-airport-fire-station-understaffing/107491064)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-### Australia has reached a 'tipping point' of AI hacks
-
-*2026-12-12 18:34｜Cam Wilson*
-
-The flood of hacks sweeping across Australia and the rest of the world is being fuelled by AI, but political and business leaders say access to the most powerful AI models is needed as a defence.
-
-> 原文出處：[Australia has reached a 'tipping point' of AI hacks](https://www.abc.net.au/news/2026-12-13/ai-cyber-attacks-sweep-australia/107490210)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-### ABC Wordage quiz: Scenes of summer
-
-*2026-12-12 18:30｜Lincoln Archer*
-
-Our last Wordage quiz of the year takes you from the beach to the barbecue to some backyard cricket.
-
-> 原文出處：[ABC Wordage quiz: Scenes of summer](https://www.abc.net.au/news/2026-12-13/abc-wordage-quiz-summer/107442804)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-### Emerging sexuality muddies the waters in this emotionally rich movie
-
-*2026-12-12 18:30｜Stephen A Russell*
-
-Kristen Stewart is a big fan of Big Girls Don't Cry, Paloma Schneideman's award-winning debut feature, and so will millennials.
-
-> 原文出處：[Emerging sexuality muddies the waters in this emotionally rich movie](https://www.abc.net.au/news/2026-12-13/big-girls-dont-cry-film/107488234)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-### Twenty years later, we check in on the Choir of Hard Knocks
-
-*2026-12-12 18:30｜Anastasia Safioleas*
-
-Trauma, disadvantage and a love of music brought the Choir of Hard Knocks together when we first met them in 2006. The choir "family" remains as committed as ever to making sure every voice is heard.
-
-> 原文出處：[Twenty years later, we check in on the Choir of Hard Knocks](https://www.abc.net.au/news/2026-12-13/choir-of-hard-knocks-20-years-later/107420000)｜授權：版權屬澳洲廣播公司（ABC）及公眾

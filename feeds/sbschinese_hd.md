@@ -8,6 +8,8 @@
 
 Published 13 December 2026 10:33 am
 
+Updated 5 min ago, 11:43 am
+
 保持全球最長壽在世人士紀錄的英國人瑞卡特姆 (Ethel Caterham) 離世，享年 117 歲。
 
 據追蹤全球最長壽人士的機構 LongeviQuest 表示，卡特姆周四早上在英國 Surrey 一間護理院於睡夢中安詳離世。
@@ -130,7 +132,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 12 December 2026 1:32 pm
 
-Updated 21 hrs ago, 1:59 pm
+Updated 22 hrs ago, 1:59 pm
 
 雖然移民人數下降，但政府從簽證費用的收入，預計將在一年內增加近 32%。由 2025-26 年度的 46.6 億元，增至 2026-27 年度的 61.4 億元，並會在 2029-30 年度，進一步攀升至 73.6 億元。這意味簽證費用將成為政府一項規模更大的收入來源，甚至超越主要銀行稅 (Major Bank Levy) 及煙草稅。
 
@@ -200,7 +202,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 12 December 2026 12:26 pm
 
-Updated 21 hrs ago, 1:53 pm
+Updated 22 hrs ago, 1:53 pm
 
 近日本地多間大型企業及公共機構相繼遭受網絡攻擊，引起外界關注網絡安全問題。
 

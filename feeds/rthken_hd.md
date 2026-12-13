@@ -1,3 +1,43 @@
+### Fundraising drive, rallies for family of slain chef
+
+*2026-12-13 07:56*
+
+Fundraising drive, rallies for family of slain chef
+
+2026-12-13 HKT 07:56
+
+![Police stand guard near a memorial for Liang Jiecai on the Fort Hamilton Parkway subway platform. File photo: Reuters](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881316_1_20261213075659.jpg&q=75)
+
+Police stand guard near a memorial for Liang Jiecai on the Fort Hamilton Parkway subway platform. File photo: Reuters
+
+An online fundraiser for the family of Chinese chef Liang "Jacky" Jiecai, whose violent killing on the New York subway has sparked protests and international outrage, topped US$12 million on Saturday. The 42-year-old died on December 4, days after a brutal beating on a subway platform that was caught on video. Two boys, aged 13 and 17, have been charged with murder, while a 15-year-old girl faces lesser charges. A man identifying himself as Liang's cousin has set up a GoFundMe campaign to cover the slain chef's medical expenses, support his family, and help them travel from China to New York for his funeral. "Jacky was a hardworking chef, a loving father, a devoted husband, and a responsible son," said Jiming "Jimmy" Wu. He said that Jacky's 75-year-old mother, 11-year-old son and other relatives had been unable to visit him in hospital from China. "Our family urgently needs support to help his mother, son, and immediate relatives travel to New York to say their final goodbyes, while ensuring his household is cared for during this heartbreaking time," he said. Highlighting the widespread shock at the killing, the fundraiser as of Saturday afternoon had received US$12.2 million from nearly 160,000 donations. Publicly identified donors have included skiing star Eileen Gu and cryptocurrency entrepreneur Justin Sun. GoFundMe told The Washington Post that the fundraiser was among its 10 largest in history. Rallies have taken place across the country since last weekend to demand justice for Jacky and express outrage at violence against Asian Americans. Some members of his family who have arrived in New York are due to take part in a protest Saturday. Marches are also planned in dozens of cities, from Los Angeles to Toronto. The younger boy charged with Liang's murder, who was 12 at the time of the attack, has denied the charges through his lawyer. If found guilty, he could face an initial period of detention of 18 months because of his age, but the city could apply to have it extended. US President Donald Trump, who has repeatedly lashed out at the sentencing guidelines, called again on Saturday for them to be changed, reiterating his belief that the boy would always be a danger to the public. "No matter what is done with him, he will always be a 'ticking time bomb,'" he wrote on Truth Social. (AFP)
+
+Edited by Tony Sabine
+
+> 原文出處：[Fundraising drive, rallies for family of slain chef](https://news.rthk.hk/rthk/en/component/k2/1881316-20261213.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+### Man City, Liverpool stumble in pursuit of Arsenal
+
+*2026-12-13 07:47*
+
+Man City, Liverpool stumble in pursuit of Arsenal
+
+2026-12-13 HKT 07:47
+
+![Manchester City's Erling Haaland shoots at goal at the Etihad Stadium. Photo: Reuters](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881315_1_20261213074715.jpg&q=75)
+
+Manchester City's Erling Haaland shoots at goal at the Etihad Stadium. Photo: Reuters
+
+Manchester City squandered a golden chance to crank up the pressure on Premier League leaders Arsenal on Saturday after being held to a 3-3 draw by Chelsea while toothless Liverpool also fluffed their lines. The Etihad witnessed a thrilling see-saw match between City and Chelsea, but Erling Haaland will rue a glaring miss in the dying seconds. City boss Enzo Maresca was facing Chelsea for the first time since his acrimonious exit from Stamford Bridge in the middle of last season. His former club drew first blood when Levi Colwill turned the ball home in the 20th minute following a clever free-kick routine. But the home team, who came into the match with just two wins from 11 games in all competitions, came out firing after the break. Haaland swept home Jeremy Doku's cross for his 125th Premier League goal in the 52nd minute. Ten minutes later they were ahead after Elliot Anderson danced through the Chelsea defence and hit a beautifully weighted cross for Iliman Ndiaye to finish. City were now well on top but the game still had plenty of twists and turns to come. Chelsea drew level against the run of play after England forward Morgan Rogers rose at the near post and glanced home and Cole Palmer put them back in front, with his goal given following a long VAR check. But the visitors' celebrations were cut short when Colwill scored an own goal after colliding with his goalkeeper Emiliano Martinez. The officials announced there would be 11 minutes of stoppage time. Martinez was called into action to keep out a deflected Ndiaye effort and Haaland blazed over with the goal at his mercy. City are three points behind Arsenal, who have a game in hand, while Liverpool are a further two points back after a frustrating goalless draw against Leeds. The Reds have now won just three out of their eight Premier League home games this season and forward Alexander Isak has gone off the boil after an impressive start to the season. The Reds were keen to make amends after last week's 3-0 hammering by Chelsea and a late collapse against Porto in midweek. Liverpool created plenty of openings, but they were thwarted by a stubborn defence, and James Trafford impressed in the visitors' goal. "I'm frustrated," said Liverpool boss Andoni Iraola. "It's another of those games, no? We should have won it, had enough chances to, but didn't win it. "Two points we're definitely going to miss, I liked the spirit, Leeds is not an easy team, we had clear chances to score goals but haven't done it." Elsewhere on Saturday, Newcastle blew away Ipswich with three goals in the opening nine minutes. Newcastle boss Matthias Jaissle called for a reaction from his team after last week's painful loss to neighbours Sunderland and his team delivered in spectacular style. Belgium international Matias Fernandez-Pardo opened the scoring in the first minute and dinked home a second shortly afterwards. Dara O'Shea turned the ball into his own net in the ninth minute after Joelinton played the ball back across the box following a Fernandez-Pardo cross. Ipswich were unable to respond and end the day in the bottom three, with pressure mounting on manager Gary O'Neil. Brentford are up to fourth in the table after a 2-0 win at Fulham's Craven Cottage ground, with goals from Jaidon Anthony and Keane Lewis-Potter. Arsenal, who are winless in their past six games in all competitions, host Bournemouth on Sunday. (AFP)
+
+Edited by Tony Sabine
+
+> 原文出處：[Man City, Liverpool stumble in pursuit of Arsenal](https://news.rthk.hk/rthk/en/component/k2/1881315-20261213.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
 ### Malaysian railway rolls in new link for Belt and Road
 
 *2026-12-12 23:20*
@@ -1971,45 +2011,3 @@ Local and regional markets mostly traded lower on Wednesday, as investors strapp
 Edited by Edmond Fong
 
 > 原文出處：[HSI opens lower ahead of Fed rate decision](https://news.rthk.hk/rthk/en/component/k2/1880845-20261209.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-### Houthis strikes Kingdom Tower, 13 injured
-
-*2026-12-09 10:24*
-
-Saudi Arabia's Kingdom Tower, a skyscraper famous for its bottle-opener-shaped inverted arch, was damaged in a Hout...
-
-Houthis strikes Kingdom Tower, 13 injured
-
-2026-12-09 HKT 10:24
-
-![Journalists witnessed a projectile heading towards the iconic Kingdom Tower in Riyadh before it appeared to be hit. File photo: AFP](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880805_1_20261209034012.jpg&q=75)
-
-Journalists witnessed a projectile heading towards the iconic Kingdom Tower in Riyadh before it appeared to be hit. File photo: AFP
-
-Saudi Arabia's Kingdom Tower, a skyscraper famous for its bottle-opener-shaped inverted arch, was damaged in a Houthi attack in the early hours of Wednesday in yet another strike by the Iran-aligned group on a Saudi landmark. Thirteen people were injured when a projectile launched by Yemen's Houthi movement struck a tower in Riyadh, Saudi Arabia's Civil Defence authority said on Wednesday, without naming the Kingdom Tower. The injured included seven Saudi citizens and six residents, the Civil Defence spokesperson said in a statement. The type of projectile was still being determined by the relevant authorities, the statement said, adding that the incident had also caused material damage. It marks the third time a building in Riyadh's busy central Olaya district has been hit in less than a week, and the sixth strike on a tall building since November, in a Houthi campaign that has targeted symbols of Riyadh's economic development. A Reuters reporter saw the bright streak of a projectile heading towards an area near the base of the 300-metre tower at 1.20am local time, followed by an orange flash, a resounding boom and a cloud of thick smoke. At the scene, the glass doors of a high-end fashion store across the street from the tower had been blown out, but onlookers could not find any visible signs of damage to Kingdom Tower itself. Saudi billionaire Alwaleed bin Talal, who owns Kingdom Tower via his Kingdom Holding Company, said in a post on X that he had ordered the damage to be fixed starting "tomorrow". The Saudi-led coalition, which has been engaged in an aerial campaign against the Houthis in Yemen, said it had intercepted two ballistic missiles but said a Riyadh tower had sustained material damage. It did not identify which building. Police cars had blocked off the streets around Kingdom Tower and ambulances were parked near an entrance to a luxury mall at its base. Cafes and restaurants usually busy after midnight on Olaya Street, where the tower is located, had mostly emptied out. The Houthis' cross-border attacks have intensified in recent weeks, with the group stepping up missile and drone strikes against Saudi infrastructure and energy facilities and Saudi Arabia responding with airstrikes in Yemen. The escalation is part of a wider regional spillover following US and Israeli attacks on Iran, and has unravelled a 2022 UN-brokered truce that had largely halted fighting between the Saudi-led coalition, which backs Yemen's internationally recognised government, and the Houthis, who control the most populous parts of Yemen. Earlier this week, the Houthis struck the Faisaliah Tower, another prominent office tower in Riyadh. They hit the offices of Saudi state oil company Aramco and the kingdom's sovereign wealth fund in November, and struck Riyadh's airport four times in one week in October, leaving more than a dozen people dead. Hostilities have intensified since the Houthis captured strategic areas along Yemen's Red Sea coast in September and advanced towards the Bab el-Mandeb Strait, a key global shipping route for Gulf oil producers. The Houthis had issued an evacuation warning for the Kingdom Tower on Tuesday, calling it a "legitimate target." Saudi Civil Defence had issued a threat alert in Riyadh shortly before the blast, and later said the danger had passed. (Reuters)
-
-Edited by Cecil Wong
-
-> 原文出處：[Houthis strikes Kingdom Tower, 13 injured](https://news.rthk.hk/rthk/en/component/k2/1880805-20261209.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-### Chinese salon owner hurt in alleged New York attack
-
-*2026-12-09 10:12*
-
-Chinese salon owner hurt in alleged New York attack
-
-2026-12-09 HKT 10:12
-
-![People attend a vigil in memory of Jacky Liang Jiecai, who died last month after being attacked in New York. Photo: Reuters](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880840_1_20261209095607.jpg&q=75)
-
-People attend a vigil in memory of Jacky Liang Jiecai, who died last month after being attacked in New York. Photo: Reuters
-
-As thousands of protesters angered by the brutal beating death of Jacky Liang Jiecai marched in New York City last weekend, Qin Liang was fighting off an attack in her Lower East Side nail salon. She said a woman came in on Saturday and immediately began hurling racial slurs and demands of “Chinese get out" at the 43-year-old owner of Fancy Nails Salon II. Liang says that's when things turned violent and the woman began trashing the shop. She then came at Liang from behind, dragging her by the hair outside. A bystander who was on his way to the protest intervened. Video of a bloody and crying Qin Liang, no relation to Jacky Liang, has since circulated on TikTok. Still bruised and in pain on Tuesday, she feels “scared mentally” to come into work. “I truly feel that if it wasn’t for the person who helped me that day, I might have been a second Jacky Liang in the news,” she told The Associated Press. Asian Americans in New York City and beyond are navigating how to channel outrage, horror and anxiety in the wake of the vicious killing of the Chinese immigrant at the hands of three teenagers. Liang died on Friday, nine days after the assault on a subway platform. Two teenagers, aged 13 and 17, have been charged with murder. Since January through November, the NYPD’s preliminary count of hate crimes totals 587 cases, 25 of which were categorised as anti-Asian hate. According to the New York State Division of Criminal Justice Services, reported anti-Asian hate crimes across the five boroughs shot up from just one pre-pandemic in 2019 to 133 in 2021. The number has fallen since, with 41 incidents reported in 2024. The FBI, which collects hate crime data from local law enforcement agencies, reported 1,948 anti-Asian incidents nationwide from November 2021 through November of this year. Over that period, 30,115 of the 57,236 hate crime incidents reported to the FBI were motivated by bias against race, ethnicity or ancestry. Meanwhile, city and state officials are trying to counter the public's fears by increasing law enforcement presence. “I definitely think the increase in NYPD will help my sense of safety and hopefully stop people from attacking our community,” said Qin Liang. (AP)
-
-Edited by Altis Wong
-
-> 原文出處：[Chinese salon owner hurt in alleged New York attack](https://news.rthk.hk/rthk/en/component/k2/1880840-20261209.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
