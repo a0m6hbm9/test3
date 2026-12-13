@@ -438,3 +438,10 @@ python3 -m unittest discover -s code/tests -v  # 回歸測試（喺 code/tests/�
 - Jina 呼叫重試由 1 次加到 2 次（列表連結／文章／sitemap 三處；8world 摘要嗰次
   有 25 秒硬上限維持 1 次）。長遠最穩係喺 CI repo secret 加 `JINA_API_KEY`
   （程式碼已支援，`_httpclient.jina_headers`），唔使同匿名配額搏鬥。
+
+## 無日期文章直接剔走（2026-12-13 追加九）
+
+- `run()` 喺組 feed 前剔走冇可信發布日期（`published` 為 None 或 naive）嘅文章，
+  唔 mark processed 留返下輪重試；全部都冇日期就 exit 2 保留舊 feed。
+  之前係出無 `published` 嘅 entry 再俾 validator 成批 revert（連 `_100` 檔一齊刪），
+  剔一兩篇好過成個源唔更新（VOA 經 Jina 數字 URL 短訊實例）。

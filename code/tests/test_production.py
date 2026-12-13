@@ -2140,6 +2140,53 @@ class DualVersionTests(unittest.TestCase):
             self.assertEqual(n_titles(os.path.join(d, "demo_100_hd.md")), 60)
 
 
+class DatelessDropTests(unittest.TestCase):
+    def test_run_drops_dateless_items_instead_of_emitting(self):
+        # 冇可信日期嘅文章直接剔走（留返下輪重試），唔好出無 published 嘅 entry
+        # 俾 validator 成批 revert（VOA 經 Jina 冇日期短訊實例：2 篇拖垮成個源）
+        try:
+            import _engine
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        from datetime import datetime, timezone
+
+        class DummyCM:
+            async def __aenter__(self):
+                return object()
+
+            async def __aexit__(self, *a):
+                return False
+
+        with tempfile.TemporaryDirectory() as d:
+            ctx = _engine.Ctx(
+                slug="demo", source="S", site_name="", source_url="https://e.com",
+                license="x", max_items=100, load_article_page=False, fetch_fulltext=False,
+                state_db=os.path.join(d, "s.sqlite3"),
+                output_file=os.path.join(d, "demo.xml"), output_md=os.path.join(d, "demo.md"),
+                output_hd_file=os.path.join(d, "demo_hd.xml"), output_md_hd=os.path.join(d, "demo_hd.md"),
+                output100_file=os.path.join(d, "demo_100.xml"), output_md100=os.path.join(d, "demo_100.md"),
+                output100_hd_file=os.path.join(d, "demo_100_hd.xml"), output_md100_hd=os.path.join(d, "demo_100_hd.md"),
+                log_fn=lambda i, m: None)
+            ctx.client_factory = lambda suffix="": DummyCM()
+            items = [
+                _engine.make_item(ctx, "有日期標題", "https://e.com/dated",
+                                  datetime(2026, 12, 9, 1, 2, 3, tzinfo=timezone.utc), "",
+                                  "<p>有日期嘅正文內容，用來測試保留功能，夠長。</p>", ""),
+                _engine.make_item(ctx, "冇日期標題", "https://e.com/dateless", None, "",
+                                  "<p>冇日期嘅正文內容，用來測試剔除功能，夠長。</p>", ""),
+            ]
+
+            async def fake_fetch(client):
+                return items
+
+            self.assertEqual(_engine.run(ctx, fake_fetch), 0)
+            xml = open(os.path.join(d, "demo.xml"), encoding="utf-8").read()
+            self.assertEqual(xml.count("<entry>"), 1)
+            self.assertIn("有日期標題", xml)
+            self.assertNotIn("冇日期標題", xml)
+            self.assertEqual(open(os.path.join(d, "demo_100.xml"), encoding="utf-8").read().count("<entry>"), 1)
+
+
 class XmlExpandTests(unittest.TestCase):
     def test_expand_html_blocks(self):
         try:

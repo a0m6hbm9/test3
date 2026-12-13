@@ -1417,9 +1417,15 @@ def run(ctx, fetch_items_fn):
     if ctx.counters.get("dead_dropped"):
         ctx.log("🧹", f"剔除 {ctx.counters['dead_dropped']} 張原圖已下線（HEAD 404）嘅圖片")
     items = dedup_items(ctx.slug, items)
-    dateless = sum(1 for it in items if not it["published"])
-    if dateless:
-        ctx.log("⚠️", f"{dateless} 篇文章冇可信發布日期，將無 published 出 feed（來源頁缺日期資料）")
+    _dated = [it for it in items if it["published"] is not None and it["published"].tzinfo is not None]
+    if len(_dated) != len(items):
+        # 冇可信日期嘅文章直接剔走（唔 mark processed，下輪重試）：出一篇無 published 嘅 entry
+        # 會俾 validator 成批 revert 成個源，剔一兩篇好過成批唔更新（VOA 實例）
+        ctx.log("⚠️", f"剔除 {len(items) - len(_dated)} 篇冇可信發布日期嘅文章（來源頁缺日期資料，下輪重試）")
+        items = _dated
+        if not items:
+            ctx.log("❌", "全部文章都冇可信發布日期，不寫出檔案（保留上輪 feed）")
+            return 2
     if ctx.slug == "8world":
         ctx.log("🔍", f"8world build 前含摘要標籤：{sum(1 for it in items if '本摘要由AI辅助生成，仅供参考' in (it.get('content_html') or ''))} 篇")
     entry_updates = compute_entry_updates(ctx, items)
