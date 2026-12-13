@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title><![CDATA[Deutsche Welle English（德國之聲英文）]]></title>
-  <updated>2026-12-13T15:57:00+00:00</updated>
+  <updated>2026-12-13T17:22:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,20 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/nigerian-opposition-leader-atiku-decries-alleged-attack-on-campaign/a-80213370?maca=en-rss-en-all-1573-rdf</id>
+    <title><![CDATA[Nigerian opposition leader Atiku decries alleged attack on campaign]]></title>
+    <updated>2026-12-13T17:22:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Atiku Abubakar's ADC party said there was a "calculated assassination" attempt prior to the rally in Rivers state, but local police have rejected the claims.
+</p>
+<hr/>
+<p>原文出處：<a href="https://www.dw.com/en/nigerian-opposition-leader-atiku-decries-alleged-attack-on-campaign/a-80213370?maca=en-rss-en-all-1573-rdf">Deutsche Welle English（德國之聲英文）</a><br/>授權條款：版權屬德國之聲（Deutsche Welle）及公眾<br/>DW 由德國聯邦政府及各州稅收資助；DW 條款原則上不允許全文轉載，本轉載註明出處並附原文連結，僅作資訊傳遞。<br/>公帑資助聲明：DW 由德國納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
+</p>]]></content>
+    <link href="https://www.dw.com/en/nigerian-opposition-leader-atiku-decries-alleged-attack-on-campaign/a-80213370?maca=en-rss-en-all-1573-rdf"/>
+    <summary><![CDATA[Atiku Abubakar's ADC party said there was a "calculated assassination" attempt prior to the rally in Rivers state, but local police have rejected the claims.]]></summary>
+    <category term="News"/>
+    <published>2026-12-13T17:22:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/israeli-pm-eisenkot-to-launch-independent-probe-into-october-7-attacks/a-80213057?maca=en-rss-en-all-1573-rdf</id>
     <title><![CDATA[Israeli PM Eisenkot to launch independent probe into October 7 attacks]]></title>
@@ -695,19 +709,5 @@
     <summary><![CDATA[Just weeks after the sweeping change brought by the Student List's victory in the parliamentary election, Serbia is preparing to choose a new president — with none of the euphoria that accompanied the October poll.]]></summary>
     <category term="World"/>
     <published>2026-12-08T14:36:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/ethiopian-athlete-20-dies-with-husband-named-as-suspect/a-80166772?maca=en-rss-en-all-1573-rdf</id>
-    <title><![CDATA[Ethiopian athlete, 20, dies with husband named as suspect]]></title>
-    <updated>2026-12-08T12:10:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Steeplechaser Frehiwot Gesese has died at the age of 20 with her husband a suspect in the case. Gesese's death comes amid increasing concern over the killing of female athletes in East Africa in recent years.
-</p>
-<hr/>
-<p>原文出處：<a href="https://www.dw.com/en/ethiopian-athlete-20-dies-with-husband-named-as-suspect/a-80166772?maca=en-rss-en-all-1573-rdf">Deutsche Welle English（德國之聲英文）</a><br/>授權條款：版權屬德國之聲（Deutsche Welle）及公眾<br/>DW 由德國聯邦政府及各州稅收資助；DW 條款原則上不允許全文轉載，本轉載註明出處並附原文連結，僅作資訊傳遞。<br/>公帑資助聲明：DW 由德國納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
-</p>]]></content>
-    <link href="https://www.dw.com/en/ethiopian-athlete-20-dies-with-husband-named-as-suspect/a-80166772?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[Steeplechaser Frehiwot Gesese has died at the age of 20 with her husband a suspect in the case. Gesese's death comes amid increasing concern over the killing of female athletes in East Africa in recent years.]]></summary>
-    <category term="Sports"/>
-    <published>2026-12-08T12:10:00+00:00</published>
   </entry>
 </feed>

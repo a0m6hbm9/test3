@@ -26,8 +26,6 @@
 
 发言嘉宾包括Muhammad Asim Khan Nyazee、Zarmina Baloch博士、Sidra Jalil、Junaid Ahmed、Kamran Khan以及巴赫里亚大学学生Laiba Farid。
 
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Senate-Standing-Committee-on-Defence-Chairman-Mushahid-Hussain-Syed-768x432-1.jpg?w=1200&ssl=1&quality=75)
-
 > 原文出處：[国际会议探讨中巴经济走廊2.0框架下青年机遇与数字化转型](https://chinese.app.com.pk/2026/12/11/35717/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -57,8 +55,6 @@
 会议重点讨论了巴基斯坦国家人工智能赋能计划、自主人工智能基础设施以及发展国内人工智能计算能力的机遇。
 
 双方探讨了与华为合作建立国家人工智能中心的可能性，旨在为初创企业、开发者、专业人士和学生提供价格合理的计算资源。双方还探讨了人工智能代币和本地人工智能基础设施投资的相关机遇。
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Senate-Standing-Committee-on-Defence-Chairman-Mushahid-Hussain-Syed-768x432-1.jpg?w=1200&ssl=1&quality=75)
 
 > 原文出處：[技术部长与华为代表团探讨人工智能网络安全和数字基础设施领域的合作](https://chinese.app.com.pk/2026/12/11/35714/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有｜自動轉載整理，如有出入以原文為準
 
@@ -95,8 +91,6 @@
 总统在国际人权日重申巴基斯坦对人权的承诺
 
 中国芯片设备行业蓄势待发，即将迎来强劲增长
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Senate-Standing-Committee-on-Defence-Chairman-Mushahid-Hussain-Syed-768x432-1.jpg?w=1200&ssl=1&quality=75)
 
 Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛起的关键
 
@@ -148,8 +142,6 @@ Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛�
 
 他指出，金砖国家机制可以帮助各国共同应对人工智能、就业和青年发展等方面的挑战，并表示希望中国在即将担任轮值主席国期间能够提出更多富有启发性的想法。
 
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Senate-Standing-Committee-on-Defence-Chairman-Mushahid-Hussain-Syed-768x432-1.jpg?w=1200&ssl=1&quality=75)
-
 > 原文出處：[金砖国家论坛在厦门举行，聚焦合作与共同发展](https://chinese.app.com.pk/2026/12/10/35706/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -167,8 +159,6 @@ Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛�
 英国-巴基斯坦工商会领导层以及苏格兰政府、英美烟草公司、科奇集团、BSQ资本、Fodere Critical Minerals和Tech & Over的代表也出席了会议。
 
 一些关注酒店业、培训技能和妇女经济赋权的商界人士也参加了会议。部长在开场白中感谢英国巴基斯坦工商会自1979年以来为促进英巴两国企业与两国政府之间的联系所做出的努力。他表示，巴基斯坦的地理位置、年轻且技术娴熟的劳动力以及正在进行的经济改革，使其成为英国企业拓展供应链、进军海湾地区、中亚和中国市场的天然合作伙伴。
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Senate-Standing-Committee-on-Defence-Chairman-Mushahid-Hussain-Syed-768x432-1.jpg?w=1200&ssl=1&quality=75)
 
 > 原文出處：[巴基斯坦商务部长：巴基斯坦崛起为贸易枢纽和投资目的地](https://chinese.app.com.pk/2026/12/10/35702/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有｜自動轉載整理，如有出入以原文為準
 
@@ -191,8 +181,6 @@ Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛�
 扎尔达里总统强调人权的切实落实，指出衡量承诺的真正标准在于确保遭受暴力的妇女得到保护，儿童享有不受歧视的受教育权，残疾人享有公共服务，以及所有信仰的人享有宗教自由。
 
 他强调，任何权利受到侵犯的人都必须获得司法救济和公平对待。
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Senate-Standing-Committee-on-Defence-Chairman-Mushahid-Hussain-Syed-768x432-1.jpg?w=1200&ssl=1&quality=75)
 
 > 原文出處：[总统在国际人权日重申巴基斯坦对人权的承诺](https://chinese.app.com.pk/2026/12/10/35699/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有｜自動轉載整理，如有出入以原文為準
 
@@ -229,8 +217,6 @@ HBM芯片产量的增长尤为重要，因为其复杂的制造工艺需要用�
 巴基斯坦国家电子研究所首席研究员阿卜杜勒·哈迪表示，对半导体设备需求的增长与技术进步和现代芯片生产日益复杂密切相关。
 
 他表示，人工智能、数据中心、高性能计算和先进电子产品的快速发展，促使制造商投资于日益复杂的生产技术。
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Senate-Standing-Committee-on-Defence-Chairman-Mushahid-Hussain-Syed-768x432-1.jpg?w=1200&ssl=1&quality=75)
 
 > 原文出處：[中国芯片设备行业蓄势待发，即将迎来强劲增长](https://chinese.app.com.pk/2026/12/10/35695/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有｜自動轉載整理，如有出入以原文為準
 

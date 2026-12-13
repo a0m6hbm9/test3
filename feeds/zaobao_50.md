@@ -2,7 +2,7 @@
 
 *2026-12-14 00:16｜林伟杰*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5f4842bb35fe9161b2850f93736aa276afd041a672c36ff5a132c4ea040efd1a?w=800&ssl=1&quality=75" alt="榜鹅数码园区开幕庆典星期天晚上迎来压轴节目，1600架无人机在夜空中变换出组屋、幸福家庭和水獭等图案，展现榜鹅的生活风貌。这场本地迄今规模最大的无人机灯光秀吸引大批公众到场观赏，不少人举起手机记录精彩瞬间。 （吴先邦摄）"></div><p align="center"><em>榜鹅数码园区开幕庆典星期天晚上迎来压轴节目，1600架无人机在夜空中变换出组屋、幸福家庭和水獭等图案，展现榜鹅的生活风貌。这场本地迄今规模最大的无人机灯光秀吸引大批公众到场观赏，不少人举起手机记录精彩瞬间。 （吴先邦摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5f4842bb35fe9161b2850f93736aa276afd041a672c36ff5a132c4ea040efd1a%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="榜鹅数码园区开幕庆典星期天晚上迎来压轴节目，1600架无人机在夜空中变换出组屋、幸福家庭和水獭等图案，展现榜鹅的生活风貌。这场本地迄今规模最大的无人机灯光秀吸引大批公众到场观赏，不少人举起手机记录精彩瞬间。 （吴先邦摄）"></div><p align="center"><em>榜鹅数码园区开幕庆典星期天晚上迎来压轴节目，1600架无人机在夜空中变换出组屋、幸福家庭和水獭等图案，展现榜鹅的生活风貌。这场本地迄今规模最大的无人机灯光秀吸引大批公众到场观赏，不少人举起手机记录精彩瞬间。 （吴先邦摄）</em></p>
 
 随着更多科技企业进驻榜鹅数码园区，榜鹅及东北区居民将有更多机会在住家附近就业。副总理颜金勇指出，园区也汇集教育、商业和休闲等设施，让居民就近享有工作、学习和生活上的便利。
 
@@ -14,15 +14,15 @@
 
 新加坡理工大学与科技企业同处一个园区，也为学生创造更多实习机会，让他们能将课堂上学到的知识应用于实际工作，提升学习成效。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c777f70ab8ee318c2f951d9df2ac4c10853339b4fafab98a8135d466c09e555a?w=800&ssl=1&quality=75" alt="智能清洁巡逻机器人 助员工腾出时间做更高价值工作"></div><p align="center"><em>智能清洁巡逻机器人 助员工腾出时间做更高价值工作</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc777f70ab8ee318c2f951d9df2ac4c10853339b4fafab98a8135d466c09e555a&q=75" alt="智能清洁巡逻机器人 助员工腾出时间做更高价值工作"></div><p align="center"><em>智能清洁巡逻机器人 助员工腾出时间做更高价值工作</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b5119372c351fa136cef480782c5af080ab7957288cc9ab1e9d97910c84d7cf0?w=800&ssl=1&quality=75" alt="榜鹅数码园区及周边组屋区首设机器人区域 为日后全岛广泛应用探路"></div><p align="center"><em>榜鹅数码园区及周边组屋区首设机器人区域 为日后全岛广泛应用探路</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb5119372c351fa136cef480782c5af080ab7957288cc9ab1e9d97910c84d7cf0&q=75" alt="榜鹅数码园区及周边组屋区首设机器人区域 为日后全岛广泛应用探路"></div><p align="center"><em>榜鹅数码园区及周边组屋区首设机器人区域 为日后全岛广泛应用探路</em></p>
 
 颜金勇指出，新工大为不同年龄层的民众提供学习机会，无论年轻人还是年长者，都可接触机器人、无人机和人工智能等新兴科技，学习未来所需技能。
 
 颜金勇也感谢居民多年来对园区建设的支持，并鼓励他们继续提供意见和建议。他说：“我们与基层组织和居民合作，听取他们的想法，并向相关机构反映他们的意见，确保这个项目符合居民的需求。”
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0fd711c244198433fcaf96d29a1345976b2250c22ca854c9ed446417cb5667ae?w=800&ssl=1&quality=75" alt="1600架无人机点亮榜鹅夜空，呈献本地迄今规模最大的无人机灯光秀。现场观众纷纷举起手机，捕捉精彩画面。（吴先邦摄）"></div><p align="center"><em>1600架无人机点亮榜鹅夜空，呈献本地迄今规模最大的无人机灯光秀。现场观众纷纷举起手机，捕捉精彩画面。（吴先邦摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0fd711c244198433fcaf96d29a1345976b2250c22ca854c9ed446417cb5667ae&q=75" alt="1600架无人机点亮榜鹅夜空，呈献本地迄今规模最大的无人机灯光秀。现场观众纷纷举起手机，捕捉精彩画面。（吴先邦摄）"></div><p align="center"><em>1600架无人机点亮榜鹅夜空，呈献本地迄今规模最大的无人机灯光秀。现场观众纷纷举起手机，捕捉精彩画面。（吴先邦摄）</em></p>
 
 由裕廊集团总体规划和开发的榜鹅数码园区占地50公顷，相当于70个标准足球场。随着园区的发展，新科技将进一步走入周边组屋区。
 
@@ -38,7 +38,7 @@
 
 国家公园局将旧榜鹅路改造为全长1.3公里的 榜鹅历史走道 （Punggol Heritage Trail），第二段走道星期天正式开放，整条走道预计明年中全面落成。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/cc8f9daf25e6b13b1e081cb0f6532d698fa4b28345314371b121fb74b7ccb77a?w=800&ssl=1&quality=75" alt="颜金勇副总理（左四）为第二段榜鹅历史走道开幕，过后带领众人健步行走，途中在地下通道的壁画前拍照留念。左起为国家公园局局长陈培育教授、裕廊集团总裁傅美晶、榜鹅集选区基层组织第二顾问埃莉亚妮博士、教育部兼永续发展与环境部高级政务部长普杰立医生、国家发展部兼交通部高级政务部长孙雪玲，和新加坡理工大学校长蔡其昌教授。（吴先邦摄）"></div><p align="center"><em>颜金勇副总理（左四）为第二段榜鹅历史走道开幕，过后带领众人健步行走，途中在地下通道的壁画前拍照留念。左起为国家公园局局长陈培育教授、裕廊集团总裁傅美晶、榜鹅集选区基层组织第二顾问埃莉亚妮博士、教育部兼永续发展与环境部高级政务部长普杰立医生、国家发展部兼交通部高级政务部长孙雪玲，和新加坡理工大学校长蔡其昌教授。（吴先邦摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcc8f9daf25e6b13b1e081cb0f6532d698fa4b28345314371b121fb74b7ccb77a&q=75" alt="颜金勇副总理（左四）为第二段榜鹅历史走道开幕，过后带领众人健步行走，途中在地下通道的壁画前拍照留念。左起为国家公园局局长陈培育教授、裕廊集团总裁傅美晶、榜鹅集选区基层组织第二顾问埃莉亚妮博士、教育部兼永续发展与环境部高级政务部长普杰立医生、国家发展部兼交通部高级政务部长孙雪玲，和新加坡理工大学校长蔡其昌教授。（吴先邦摄）"></div><p align="center"><em>颜金勇副总理（左四）为第二段榜鹅历史走道开幕，过后带领众人健步行走，途中在地下通道的壁画前拍照留念。左起为国家公园局局长陈培育教授、裕廊集团总裁傅美晶、榜鹅集选区基层组织第二顾问埃莉亚妮博士、教育部兼永续发展与环境部高级政务部长普杰立医生、国家发展部兼交通部高级政务部长孙雪玲，和新加坡理工大学校长蔡其昌教授。（吴先邦摄）</em></p>
 
 颜金勇与榜鹅集选区另外两名议员普杰立医生和孙雪玲、榜鹅集选区基层组织第二顾问埃莉亚妮（Erlyani Hamid）博士及居民一同沿着新开放的路段健行，并在地下通道的壁画前拍照留念。
 
@@ -60,7 +60,7 @@
 
 *2026-12-14｜许翔宇*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c72020aab0a6eb8261b2a6dfc7ad88f33bb867f09443a2281fe1cd257151fb34?w=800&ssl=1&quality=75" alt="主管回教事务代部长扎吉哈在马来文化馆前接受早报访问时指出，联系马来回教社群的工作不应只落在主管部长一人身上，他准备推动各马来回教组织与机构也积极参与这项工作，更深入地联系社群。 （谢智扬摄）"></div><p align="center"><em>主管回教事务代部长扎吉哈在马来文化馆前接受早报访问时指出，联系马来回教社群的工作不应只落在主管部长一人身上，他准备推动各马来回教组织与机构也积极参与这项工作，更深入地联系社群。 （谢智扬摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc72020aab0a6eb8261b2a6dfc7ad88f33bb867f09443a2281fe1cd257151fb34%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="主管回教事务代部长扎吉哈在马来文化馆前接受早报访问时指出，联系马来回教社群的工作不应只落在主管部长一人身上，他准备推动各马来回教组织与机构也积极参与这项工作，更深入地联系社群。 （谢智扬摄）"></div><p align="center"><em>主管回教事务代部长扎吉哈在马来文化馆前接受早报访问时指出，联系马来回教社群的工作不应只落在主管部长一人身上，他准备推动各马来回教组织与机构也积极参与这项工作，更深入地联系社群。 （谢智扬摄）</em></p>
 
 在 扎吉哈 看来，主管回教事务代部长的职责，不只是确保政策有效落实，更重要的是赢得社群的信任，而这并非一朝一夕能做到的事。
 
@@ -72,9 +72,9 @@
 
 谈及如何与社群建立联系，扎吉哈认为，很多时候，人们最想知道的是你是否真正关心他们，而前主管回教事务代部长费绍尔过去在这方面做得很好。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8204139c369f810a9d7e582ab822d1b5073d4dff8565ed19f8f15ccda82b177b?w=800&ssl=1&quality=75" alt="扎吉哈：壮大马来政务官接班梯队 须从各行各业储才"></div><p align="center"><em>扎吉哈：壮大马来政务官接班梯队 须从各行各业储才</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8204139c369f810a9d7e582ab822d1b5073d4dff8565ed19f8f15ccda82b177b&q=75" alt="扎吉哈：壮大马来政务官接班梯队 须从各行各业储才"></div><p align="center"><em>扎吉哈：壮大马来政务官接班梯队 须从各行各业储才</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/97092e19d30f8c29743f07779a205334e4fd41ad640cdc6b54ee1250928bb557?w=800&ssl=1&quality=75" alt="扎吉哈盼打破马来社群刻板印象 助青年拓展人脉发挥潜能"></div><p align="center"><em>扎吉哈盼打破马来社群刻板印象 助青年拓展人脉发挥潜能</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F97092e19d30f8c29743f07779a205334e4fd41ad640cdc6b54ee1250928bb557&q=75" alt="扎吉哈：要打破“掉队一群”刻板印象 提供机会让马来青年发挥潜能"></div><p align="center"><em>扎吉哈：要打破“掉队一群”刻板印象 提供机会让马来青年发挥潜能</em></p>
 
 “你要坐下来聆听，关心人们的诉求、期盼、想法和感受……重点是与人建立联系，让他们感受到关怀，让他们知道你站在他们这边，觉得‘你是挺我的’。这是马来回教社群普遍的心理。”
 
@@ -104,7 +104,7 @@
 
 *2026-12-14｜许翔宇*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/cc24411c5c2e9aa4c775e4c38f762919a9d4437e1afb8f2fbf0310f470d9fc20?w=800&ssl=1&quality=75" alt="主管回教事务代部长扎吉哈（左一）希望打破马来社群是掉队的一群、需要大量社会扶持的刻板印象。他接下来的工作重点之一，是让年轻人看到有哪些机会，并协助他们发挥潜能。图为扎吉哈今年10月在他服务的马西岭—油池集选区与居民互动。 （档案照片）"></div><p align="center"><em>主管回教事务代部长扎吉哈（左一）希望打破马来社群是掉队的一群、需要大量社会扶持的刻板印象。他接下来的工作重点之一，是让年轻人看到有哪些机会，并协助他们发挥潜能。图为扎吉哈今年10月在他服务的马西岭—油池集选区与居民互动。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcc24411c5c2e9aa4c775e4c38f762919a9d4437e1afb8f2fbf0310f470d9fc20%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="主管回教事务代部长扎吉哈（左一）希望打破马来社群是掉队的一群、需要大量社会扶持的刻板印象。他接下来的工作重点之一，是让年轻人看到有哪些机会，并协助他们发挥潜能。图为扎吉哈今年10月在他服务的马西岭—油池集选区与居民互动。 （档案照片）"></div><p align="center"><em>主管回教事务代部长扎吉哈（左一）希望打破马来社群是掉队的一群、需要大量社会扶持的刻板印象。他接下来的工作重点之一，是让年轻人看到有哪些机会，并协助他们发挥潜能。图为扎吉哈今年10月在他服务的马西岭—油池集选区与居民互动。 （档案照片）</em></p>
 
 主管回教事务代部长 扎吉哈 希望打破马来社群是掉队的一群、需要大量社会扶持的刻板印象。他认为，马来社群仍有发展空间，但更需要的是机会，让他们充分发挥潜能。
 
@@ -116,9 +116,9 @@
 
 扎吉哈以 回教社会发展理事会 的筹款活动为例说，来自商界和各行业的华社人士捐助了数百万元，包括资助奖学金的款项，一些捐款也来自新移民。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8204139c369f810a9d7e582ab822d1b5073d4dff8565ed19f8f15ccda82b177b?w=800&ssl=1&quality=75" alt="扎吉哈：壮大马来政务官接班梯队 须从各行各业储才"></div><p align="center"><em>扎吉哈：壮大马来政务官接班梯队 须从各行各业储才</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8204139c369f810a9d7e582ab822d1b5073d4dff8565ed19f8f15ccda82b177b&q=75" alt="扎吉哈：壮大马来政务官接班梯队 须从各行各业储才"></div><p align="center"><em>扎吉哈：壮大马来政务官接班梯队 须从各行各业储才</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f50447aaac5583a7e89bb98b4f7be8e30bbc0fa007e90a2773541fc523c928b9?w=800&ssl=1&quality=75" alt="扎吉哈：主管回教事务不只落实政策 更要赢得社群信任"></div><p align="center"><em>扎吉哈：主管回教事务不只落实政策 更要赢得社群信任</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff50447aaac5583a7e89bb98b4f7be8e30bbc0fa007e90a2773541fc523c928b9&q=75" alt="扎吉哈：主管回教事务不只落实政策 更要赢得社群信任"></div><p align="center"><em>扎吉哈：主管回教事务不只落实政策 更要赢得社群信任</em></p>
 
 扎吉哈认为，他接下来的工作重点之一，是让年轻人看到有哪些机会，并协助他们发挥潜能。这不仅关乎马来青年，也关系到所有新加坡年轻人的发展。
 
@@ -130,7 +130,7 @@
 
 为此，回教社理会与不同企业和机构合作，提供奖学金、安排导师指导，并推出实习和海外交流项目，让更多马来青年有机会开拓视野、拓展人脉。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/562179657a78c91eea5c3aa75e229191507cb165028502c83346853b9c05d337?w=800&ssl=1&quality=75" alt="主管回教事务代部长兼国防部高级政务部长扎吉哈（左四），12月4日在红山甘榜立达回教堂，宣布“新加坡人道援助行动”协调网络自11月成立以来的首个打包活动，招募义工打包御寒毛毯与储水罐等物资给加沙民众。图为扎吉哈与甘榜立达回教堂理事、全福基金会及回教理事会代表等，以行动呼吁公众支持全福基金会为加沙民众提供物资，所发动的筹款活动。（郑一鸣摄）"></div><p align="center"><em>主管回教事务代部长兼国防部高级政务部长扎吉哈（左四），12月4日在红山甘榜立达回教堂，宣布“新加坡人道援助行动”协调网络自11月成立以来的首个打包活动，招募义工打包御寒毛毯与储水罐等物资给加沙民众。图为扎吉哈与甘榜立达回教堂理事、全福基金会及回教理事会代表等，以行动呼吁公众支持全福基金会为加沙民众提供物资，所发动的筹款活动。（郑一鸣摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F562179657a78c91eea5c3aa75e229191507cb165028502c83346853b9c05d337&q=75" alt="主管回教事务代部长兼国防部高级政务部长扎吉哈（左四），12月4日在红山甘榜立达回教堂，宣布“新加坡人道援助行动”协调网络自11月成立以来的首个打包活动，招募义工打包御寒毛毯与储水罐等物资给加沙民众。图为扎吉哈与甘榜立达回教堂理事、全福基金会及回教理事会代表等，以行动呼吁公众支持全福基金会为加沙民众提供物资，所发动的筹款活动。（郑一鸣摄）"></div><p align="center"><em>主管回教事务代部长兼国防部高级政务部长扎吉哈（左四），12月4日在红山甘榜立达回教堂，宣布“新加坡人道援助行动”协调网络自11月成立以来的首个打包活动，招募义工打包御寒毛毯与储水罐等物资给加沙民众。图为扎吉哈与甘榜立达回教堂理事、全福基金会及回教理事会代表等，以行动呼吁公众支持全福基金会为加沙民众提供物资，所发动的筹款活动。（郑一鸣摄）</em></p>
 
 我国上个月成立 “新加坡人道援助行动” （SG for Humanity）协调网络，汇聚政府和民间力量，更有效地为 加沙 民众提供人道援助。
 
@@ -166,9 +166,9 @@
 
 身兼国防部高级政务部长的扎吉哈，是继费绍尔之后，第二名主管回教事务的非正部长级政务官。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f50447aaac5583a7e89bb98b4f7be8e30bbc0fa007e90a2773541fc523c928b9?w=800&ssl=1&quality=75" alt="扎吉哈：主管回教事务不只落实政策 更要赢得社群信任"></div><p align="center"><em>扎吉哈：主管回教事务不只落实政策 更要赢得社群信任</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff50447aaac5583a7e89bb98b4f7be8e30bbc0fa007e90a2773541fc523c928b9&q=75" alt="扎吉哈：主管回教事务不只落实政策 更要赢得社群信任"></div><p align="center"><em>扎吉哈：主管回教事务不只落实政策 更要赢得社群信任</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/97092e19d30f8c29743f07779a205334e4fd41ad640cdc6b54ee1250928bb557?w=800&ssl=1&quality=75" alt="扎吉哈盼打破马来社群刻板印象 助青年拓展人脉发挥潜能"></div><p align="center"><em>扎吉哈盼打破马来社群刻板印象 助青年拓展人脉发挥潜能</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F97092e19d30f8c29743f07779a205334e4fd41ad640cdc6b54ee1250928bb557&q=75" alt="扎吉哈：要打破“掉队一群”刻板印象 提供机会让马来青年发挥潜能"></div><p align="center"><em>扎吉哈：要打破“掉队一群”刻板印象 提供机会让马来青年发挥潜能</em></p>
 
 扎吉哈透露，费绍尔对外宣布辞职约两天前， 黄循财 总理在一次内阁会议结束后告知他有关消息，并表明有意让他接管回教事务。
 
@@ -180,7 +180,7 @@
 
 扎吉哈认为，他当前的任务是让其他马来政务官有更多展现能力的机会，壮大接班梯队，让现任或未来的总理有更多可擢升的人选。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/64292a0464c44cc756156a695e8c5268cff80eb063f6298814344cffb527ec63?w=800&ssl=1&quality=75" alt="黄循财总理今年在国庆群众大会上以马来语发表演说时，对主管回教事务代部长扎吉哈带领的马来回教政务官和议员团队给予高度评价。总理也说，这个团队将持续更新与强化，而马来回教年轻政务官也将逐渐肩负更多责任。图为今年国庆庆典上，来自回教社群的人民行动党议员和政务官合影，包括娜蒂雅（左上角顺时针）、沙礼尔、贺明医生、安迪、扎吉哈、佳馥梅、赛义德哈伦医生、文礼佳博士、何礼娜、拉哈尤，以及周凯年。（数码发展及新闻部提供）"></div><p align="center"><em>黄循财总理今年在国庆群众大会上以马来语发表演说时，对主管回教事务代部长扎吉哈带领的马来回教政务官和议员团队给予高度评价。总理也说，这个团队将持续更新与强化，而马来回教年轻政务官也将逐渐肩负更多责任。图为今年国庆庆典上，来自回教社群的人民行动党议员和政务官合影，包括娜蒂雅（左上角顺时针）、沙礼尔、贺明医生、安迪、扎吉哈、佳馥梅、赛义德哈伦医生、文礼佳博士、何礼娜、拉哈尤，以及周凯年。（数码发展及新闻部提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F64292a0464c44cc756156a695e8c5268cff80eb063f6298814344cffb527ec63&q=75" alt="黄循财总理今年在国庆群众大会上以马来语发表演说时，对主管回教事务代部长扎吉哈带领的马来回教政务官和议员团队给予高度评价。总理也说，这个团队将持续更新与强化，而马来回教年轻政务官也将逐渐肩负更多责任。图为今年国庆庆典上，来自回教社群的人民行动党议员和政务官合影，包括娜蒂雅（左上角顺时针）、沙礼尔、贺明医生、安迪、扎吉哈、佳馥梅、赛义德哈伦医生、文礼佳博士、何礼娜、拉哈尤，以及周凯年。（数码发展及新闻部提供）"></div><p align="center"><em>黄循财总理今年在国庆群众大会上以马来语发表演说时，对主管回教事务代部长扎吉哈带领的马来回教政务官和议员团队给予高度评价。总理也说，这个团队将持续更新与强化，而马来回教年轻政务官也将逐渐肩负更多责任。图为今年国庆庆典上，来自回教社群的人民行动党议员和政务官合影，包括娜蒂雅（左上角顺时针）、沙礼尔、贺明医生、安迪、扎吉哈、佳馥梅、赛义德哈伦医生、文礼佳博士、何礼娜、拉哈尤，以及周凯年。（数码发展及新闻部提供）</em></p>
 
 他说，几名马来政务官接下来将在不同领域发挥更大作用。例如，今年1月出任政务官的内政部兼外交部政务部长周凯年，将更积极参与上个月成立的 “新加坡人道援助行动”（SG for Humanity） 。这个网络汇聚政府、本地人道援助组织和民间力量，加强对 加沙 的人道援助。
 
@@ -862,7 +862,7 @@ OpenAI于美国时间星期五（12月11日）发布GPT-6.3 Astra。新模型进
 
 *2026-12-13 23:55｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6169976ff7d3905fd9f0799d1a81805fc21e236e77e6f06e72cb718c7eccb5f3?w=800&ssl=1&quality=75" alt="12月13日，一架索马里航空客机在索马里摩加迪沙的亚丁阿德国际机场降落后，接受水门礼。 （路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6169976ff7d3905fd9f0799d1a81805fc21e236e77e6f06e72cb718c7eccb5f3%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="12月13日，一架索马里航空客机在索马里摩加迪沙的亚丁阿德国际机场降落后，接受水门礼。 （路透社）"></div>
 
 12月13日，一架索马里航空客机在索马里摩加迪沙的亚丁阿德国际机场降落后，接受水门礼。 （路透社）
 
@@ -888,7 +888,7 @@ OpenAI于美国时间星期五（12月11日）发布GPT-6.3 Astra。新模型进
 
 *2026-12-13 23:51｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1a0324eeb5568dbd04868c647ebca95a87bb1b117bd4d1a121c881aa06982a5c?w=800&ssl=1&quality=75" alt="塞尔维亚巴里奇的炸药厂所在区域发生致命爆炸后，41岁的米利奇（Milan Milic）12月13日站在受损的房屋内。 （路透社）"></div><p align="center"><em>塞尔维亚巴里奇的炸药厂所在区域发生致命爆炸后，41岁的米利奇（Milan Milic）12月13日站在受损的房屋内。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1a0324eeb5568dbd04868c647ebca95a87bb1b117bd4d1a121c881aa06982a5c%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="塞尔维亚巴里奇的炸药厂所在区域发生致命爆炸后，41岁的米利奇（Milan Milic）12月13日站在受损的房屋内。 （路透社）"></div><p align="center"><em>塞尔维亚巴里奇的炸药厂所在区域发生致命爆炸后，41岁的米利奇（Milan Milic）12月13日站在受损的房屋内。 （路透社）</em></p>
 
 塞尔维亚炸药厂发生连环大爆炸一天后，巴里奇镇（Baric）的居民们在满目疮痍的家园中翻找物品，试图理解这场突如其来的灾难如何彻底打乱了他们的生活。
 
@@ -898,7 +898,7 @@ OpenAI于美国时间星期五（12月11日）发布GPT-6.3 Astra。新模型进
 
 她的26岁儿子神情恍惚，额头上的缝针处包扎着绷带，眼周也有淤青。他仍心有余悸地说：“我当时根本不明白发生了什么事，只是一心想把妹妹带到安全的地方。”
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d5dee08694e1fb808458cb048b3c663640ce368da1a09c62a2d93e128c0a0f2c?w=800&ssl=1&quality=75" alt="塞尔维亚炸药厂大爆炸引发2.8级地震 至少11死1600余伤"></div><p align="center"><em>塞尔维亚炸药厂大爆炸引发2.8级地震 至少11死1600余伤</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd5dee08694e1fb808458cb048b3c663640ce368da1a09c62a2d93e128c0a0f2c&q=75" alt="塞尔维亚炸药厂大爆炸引发2.8级地震 至少11死1600余伤"></div><p align="center"><em>塞尔维亚炸药厂大爆炸引发2.8级地震 至少11死1600余伤</em></p>
 
 与镇上许多居民一样，斯塔莱托维奇一家人前往附近的主要城镇奥布雷诺瓦茨避难。义工将食物和饮用水送往一座被征用的体育馆。
 
@@ -938,7 +938,7 @@ RNA剪接是细胞将遗传信息转化为功能性蛋白质过程中的关键�
 
 此外，通过分析不同细胞和组织中的RNA剪接模式，研究人员还有望发现可用于疾病早期检测和预防的生物标志物。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0945b41503cb5bd9c2f6e0399ba2b0386fc215b74ecc9995aef609112ba0076c?w=800&ssl=1&quality=75" alt="研究：全球8%人口受下背痛困扰"></div><p align="center"><em>研究：全球8%人口受下背痛困扰</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0945b41503cb5bd9c2f6e0399ba2b0386fc215b74ecc9995aef609112ba0076c&q=75" alt="研究：全球8%人口受下背痛困扰"></div><p align="center"><em>研究：全球8%人口受下背痛困扰</em></p>
 
 但研究人员也指出，这个研究领域仍面临一些挑战，包括如何识别那些驱动疾病发生的RNA剪接异常，以及如何确保RNA靶向疗法能够准确作用于目标部位并减少副作用等。
 
@@ -954,7 +954,7 @@ RNA剪接是细胞将遗传信息转化为功能性蛋白质过程中的关键�
 
 *2026-12-13 22:04｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/db301b322d1b24ab97cb7bb0b5b98788f299f32c51fb750d450df47bfea36d7a?w=800&ssl=1&quality=75" alt="利比亚代外长巴乌尔（右）与伊朗外交部长阿拉格齐12月13日在的黎波里的记者会上，手持纪念礼物合影。 （法新社）"></div><p align="center"><em>利比亚代外长巴乌尔（右）与伊朗外交部长阿拉格齐12月13日在的黎波里的记者会上，手持纪念礼物合影。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdb301b322d1b24ab97cb7bb0b5b98788f299f32c51fb750d450df47bfea36d7a%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="利比亚代外长巴乌尔（右）与伊朗外交部长阿拉格齐12月13日在的黎波里的记者会上，手持纪念礼物合影。 （法新社）"></div><p align="center"><em>利比亚代外长巴乌尔（右）与伊朗外交部长阿拉格齐12月13日在的黎波里的记者会上，手持纪念礼物合影。 （法新社）</em></p>
 
 伊朗外交部长阿拉格齐时隔15年首次访问利比亚西部，与受联合国承认的利比亚政府官员会面，就国际问题协调立场。
 
@@ -966,9 +966,9 @@ RNA剪接是细胞将遗传信息转化为功能性蛋白质过程中的关键�
 
 对于面临来自美国和以色列的外交与经济压力的伊朗，这次访问也是德黑兰试图打破孤立的举措之一。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/eb95ea8e06892fdfe906626831192a88c92092e7bb23ebd23943bf20ba4c005c?w=800&ssl=1&quality=75" alt="过度耗能遭罚 伊朗最大商场被断天然气"></div><p align="center"><em>过度耗能遭罚 伊朗最大商场被断天然气</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Feb95ea8e06892fdfe906626831192a88c92092e7bb23ebd23943bf20ba4c005c&q=75" alt="过度耗能遭罚 伊朗最大商场被断天然气"></div><p align="center"><em>过度耗能遭罚 伊朗最大商场被断天然气</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2bd2f8165956d85d3f80d93e56f3d1063d787bafe70f58d427b5fb3ed41fc419?w=800&ssl=1&quality=75" alt="伊朗称三油轮在霍尔木兹海峡触雷起火"></div><p align="center"><em>伊朗称三油轮在霍尔木兹海峡触雷起火</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2bd2f8165956d85d3f80d93e56f3d1063d787bafe70f58d427b5fb3ed41fc419&q=75" alt="伊朗称三油轮在霍尔木兹海峡触雷起火"></div><p align="center"><em>伊朗称三油轮在霍尔木兹海峡触雷起火</em></p>
 
 伊朗与利比亚自1967年起维持外交关系，但在利比亚长期统治者卡扎菲于2011年倒台后，伊朗驻的黎波里大使馆曾关闭数年，直到2024年，德黑兰才重新向的黎波里派驻了大使。
 
@@ -984,7 +984,7 @@ RNA剪接是细胞将遗传信息转化为功能性蛋白质过程中的关键�
 
 *2026-12-13 21:07｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f7167252c9198fcf11146959d7d661b887a21f9a2e9deb73bbb692095840d042?w=800&ssl=1&quality=70" alt="由内坦亚胡号召的反新政府示威者星期六（12月12日）深夜封锁特拉维夫的高速公路，遭到警方用高压水枪驱逐。 （路透社）"></div><p align="center"><em>由内坦亚胡号召的反新政府示威者星期六（12月12日）深夜封锁特拉维夫的高速公路，遭到警方用高压水枪驱逐。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff7167252c9198fcf11146959d7d661b887a21f9a2e9deb73bbb692095840d042%3Fo%3Dzbimg%26oloc%3Dse&q=70" alt="由内坦亚胡号召的反新政府示威者星期六（12月12日）深夜封锁特拉维夫的高速公路，遭到警方用高压水枪驱逐。 （路透社）"></div><p align="center"><em>由内坦亚胡号召的反新政府示威者星期六（12月12日）深夜封锁特拉维夫的高速公路，遭到警方用高压水枪驱逐。 （路透社）</em></p>
 
 在以色列前总理内坦亚胡呼吁民众抗议后，数千名右翼示威者在特拉维夫集会反对艾森科特的新政府，并与警方发生冲突，其中数十人因封锁高速公路而被捕。内坦亚胡则称，示威才刚开始。
 
@@ -996,9 +996,9 @@ RNA剪接是细胞将遗传信息转化为功能性蛋白质过程中的关键�
 
 内坦亚胡在集会上播放的预录视频中，站在三面以色列国旗前，指责艾森科特及其盟友违背了不与阿拉伯政党合作的竞选承诺。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/54d28e5a540d08dfb981b016ab24e1eead787f9ec36505be41b78ba9af113ed3?w=800&ssl=1&quality=75" alt="以色列新政府上台引发两派示威 内坦亚胡号召支持者发声"></div><p align="center"><em>以色列新政府上台引发两派示威 内坦亚胡号召支持者发声</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F54d28e5a540d08dfb981b016ab24e1eead787f9ec36505be41b78ba9af113ed3&q=75" alt="以色列新政府上台引发两派示威 内坦亚胡号召支持者发声"></div><p align="center"><em>以色列新政府上台引发两派示威 内坦亚胡号召支持者发声</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9d924942ef0ef771aac2f856f898bbe4e57af1342fe77847e58e9b902987ec4b?w=800&ssl=1&quality=75" alt="终结内坦亚胡强人执政 艾森科特任以色列总理"></div><p align="center"><em>终结内坦亚胡强人执政 艾森科特任以色列总理</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9d924942ef0ef771aac2f856f898bbe4e57af1342fe77847e58e9b902987ec4b&q=75" alt="终结内坦亚胡强人执政 艾森科特任以色列总理"></div><p align="center"><em>终结内坦亚胡强人执政 艾森科特任以色列总理</em></p>
 
 艾森科特领导的中间派、右翼和左翼政党联盟星期四（10日）在议会赢得信任投票，组建少数派政府，将内坦亚胡拉下台。
 
@@ -1016,7 +1016,7 @@ RNA剪接是细胞将遗传信息转化为功能性蛋白质过程中的关键�
 
 *2026-12-13 20:52｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/dc19dbe6f04ebbc5919839c9da2838d7e504656063c7455ef1e75865e08deb95?w=800&ssl=1&quality=75" alt="澳大利亚入夏仅两个星期，已接连遭遇两波热浪。气象局指出，受热浪影响的地区，气温预计将比平均水平高出6至15摄氏度。 （路透社）"></div><p align="center"><em>澳大利亚入夏仅两个星期，已接连遭遇两波热浪。气象局指出，受热浪影响的地区，气温预计将比平均水平高出6至15摄氏度。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdc19dbe6f04ebbc5919839c9da2838d7e504656063c7455ef1e75865e08deb95%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="澳大利亚入夏仅两个星期，已接连遭遇两波热浪。气象局指出，受热浪影响的地区，气温预计将比平均水平高出6至15摄氏度。 （路透社）"></div><p align="center"><em>澳大利亚入夏仅两个星期，已接连遭遇两波热浪。气象局指出，受热浪影响的地区，气温预计将比平均水平高出6至15摄氏度。 （路透社）</em></p>
 
 （悉尼讯）太平洋地区正受强厄尔尼诺现象影响，澳大利亚入夏仅两个星期，已遭遇第二波热浪袭击，多地气温预计将突破40摄氏度。
 
@@ -1028,9 +1028,9 @@ RNA剪接是细胞将遗传信息转化为功能性蛋白质过程中的关键�
 
 该州另外约12个地区也接获严重热浪警报，包括拥有500万人口的沿海城市悉尼。其中，悉尼以西的彭里斯星期天和星期一（14日）的气温预计将达到40至43摄氏度。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/042fcaa1004c07b98a76a2b33c4dfd193f1d3d3b269b364195a9a1e2de95802c?w=800&ssl=1&quality=70" alt="厄尔尼诺带来暖冬 日本滑雪场苦盼降雪"></div><p align="center"><em>厄尔尼诺带来暖冬 日本滑雪场苦盼降雪</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F042fcaa1004c07b98a76a2b33c4dfd193f1d3d3b269b364195a9a1e2de95802c&q=65" alt="厄尔尼诺带来暖冬 日本滑雪场苦盼降雪"></div><p align="center"><em>厄尔尼诺带来暖冬 日本滑雪场苦盼降雪</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1caec5a8c986c202920da1843640ce11e8f94171bad282eeff9ace72a2d83678?w=800&ssl=1&quality=75" alt="全球经历有记录以来最热11月 影响10亿人"></div><p align="center"><em>全球经历有记录以来最热11月 影响10亿人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1caec5a8c986c202920da1843640ce11e8f94171bad282eeff9ace72a2d83678&q=75" alt="全球经历有记录以来最热11月 影响10亿人"></div><p align="center"><em>全球经历有记录以来最热11月 影响10亿人</em></p>
 
 气象局警告，严重热浪范围预计将扩大至新南威尔士州大部分地区，并于星期一迎来更严峻的高温。
 
@@ -1050,7 +1050,7 @@ RNA剪接是细胞将遗传信息转化为功能性蛋白质过程中的关键�
 
 *2026-12-13 19:31｜陈婕洺*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d0117056ff962708262b5155df029afffb9b18d66230a18f75fc5f3da5fa1de3?w=800&ssl=1&quality=75" alt="大批民众星期六（12月12日）在美国首都华盛顿的华盛顿纪念碑前集会，悼念在纽约地铁遇袭身亡的42岁华裔厨师梁杰财。 （法新社）"></div><p align="center"><em>大批民众星期六（12月12日）在美国首都华盛顿的华盛顿纪念碑前集会，悼念在纽约地铁遇袭身亡的42岁华裔厨师梁杰财。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd0117056ff962708262b5155df029afffb9b18d66230a18f75fc5f3da5fa1de3%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="大批民众星期六（12月12日）在美国首都华盛顿的华盛顿纪念碑前集会，悼念在纽约地铁遇袭身亡的42岁华裔厨师梁杰财。 （法新社）"></div><p align="center"><em>大批民众星期六（12月12日）在美国首都华盛顿的华盛顿纪念碑前集会，悼念在纽约地铁遇袭身亡的42岁华裔厨师梁杰财。 （法新社）</em></p>
 
 （纽约／华盛顿综合电）美国数千名民众举行集会，悼念在纽约地铁遇袭身亡的华裔厨师梁杰财，要求当局依法追究涉案人员的责任，并加强公共交通安全，保障亚裔及移民家庭的安全。
 
@@ -1062,11 +1062,11 @@ RNA剪接是细胞将遗传信息转化为功能性蛋白质过程中的关键�
 
 据美国《侨报》报道，梁杰财11岁的儿子、前妻和胞姐已于星期四（10日）晚抵达纽约处理后事。美国总统特朗普星期六也在社交媒体发文说，梁杰财的家属将出席12月18日举行的葬礼。他此前批准向梁杰财的亲属发放紧急旅行签证。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/853e1b4b40aec1076521ca17634b6145e47fd7849f5b27ba3ccbdd9135123a78?w=800&ssl=1&quality=75" alt="梁杰财纽约遇害 广东七旬母亲不知情村民小心隐瞒"></div><p align="center"><em>梁杰财纽约遇害 广东七旬母亲不知情村民小心隐瞒</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F853e1b4b40aec1076521ca17634b6145e47fd7849f5b27ba3ccbdd9135123a78&q=75" alt="梁杰财纽约遇害 广东七旬母亲不知情村民小心隐瞒"></div><p align="center"><em>梁杰财纽约遇害 广东七旬母亲不知情村民小心隐瞒</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6e6e3cab93ca3f1971e45c8eac99aeda5af7687d661da3f4d19f9b4bf93dbe7b?w=800&ssl=1&quality=75" alt="梁杰财案舆论争议延烧 谷爱凌遭代言品牌撤下宣传内容"></div><p align="center"><em>梁杰财案舆论争议延烧 谷爱凌遭代言品牌撤下宣传内容</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6e6e3cab93ca3f1971e45c8eac99aeda5af7687d661da3f4d19f9b4bf93dbe7b&q=75" alt="梁杰财案舆论争议延烧 谷爱凌遭代言品牌撤下宣传内容"></div><p align="center"><em>梁杰财案舆论争议延烧 谷爱凌遭代言品牌撤下宣传内容</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5e471b9705f6ce55a89814b5f56167fa8a963cf73850168ff95a8f2a8428233d?w=800&ssl=1&quality=75" alt="梁杰财的表弟吴继明（手持麦克风）星期六（12月12日）在纽约参加一场守夜悼念活动。梁杰财在布鲁克林地铁站台遇袭后伤重不治，引发全美多地民众集会抗议。（法新社）"></div><p align="center"><em>梁杰财的表弟吴继明（手持麦克风）星期六（12月12日）在纽约参加一场守夜悼念活动。梁杰财在布鲁克林地铁站台遇袭后伤重不治，引发全美多地民众集会抗议。（法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5e471b9705f6ce55a89814b5f56167fa8a963cf73850168ff95a8f2a8428233d&q=75" alt="梁杰财的表弟吴继明（手持麦克风）星期六（12月12日）在纽约参加一场守夜悼念活动。梁杰财在布鲁克林地铁站台遇袭后伤重不治，引发全美多地民众集会抗议。（法新社）"></div><p align="center"><em>梁杰财的表弟吴继明（手持麦克风）星期六（12月12日）在纽约参加一场守夜悼念活动。梁杰财在布鲁克林地铁站台遇袭后伤重不治，引发全美多地民众集会抗议。（法新社）</em></p>
 
 梁杰财11月25日下班后搭地铁回家，在布鲁克林遇袭，送院抢救后于12月4日伤重不治。三名涉案青少年目前均被拘押，其中两名分别为17岁和13岁的少年已被控谋杀，另一名15岁少女则面对较轻控状。当局仍在调查袭击动机。
 
@@ -1092,7 +1092,7 @@ RNA剪接是细胞将遗传信息转化为功能性蛋白质过程中的关键�
 
 以色列新政府设委员会 彻查哈马斯袭击安全失误
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4066f049a79348281f8d7db61cb7b9844ab78938e0231710ed070c4a98f51345?w=800&ssl=1&quality=75" alt="艾森科特12月10日在耶路撒冷的以色列议会发言。 （彭博社档案照片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4066f049a79348281f8d7db61cb7b9844ab78938e0231710ed070c4a98f51345%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="艾森科特12月10日在耶路撒冷的以色列议会发言。 （彭博社档案照片）"></div>
 
 艾森科特12月10日在耶路撒冷的以色列议会发言。 （彭博社档案照片）
 
@@ -1108,11 +1108,11 @@ RNA剪接是细胞将遗传信息转化为功能性蛋白质过程中的关键�
 
 以色列新政府上台引发两派示威 内坦亚胡号召支持者发声
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/54d28e5a540d08dfb981b016ab24e1eead787f9ec36505be41b78ba9af113ed3?w=800&ssl=1&quality=75" alt="以色列新政府上台引发两派示威 内坦亚胡号召支持者发声"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F54d28e5a540d08dfb981b016ab24e1eead787f9ec36505be41b78ba9af113ed3&q=75" alt="以色列新政府上台引发两派示威 内坦亚胡号召支持者发声"></div>
 
 以色列新政府加强遏制定居者暴力 欧盟期待改善关系
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/dc6fab51f87aba46e56261813cc606343daa0e262c5ecd29efae6eca4bdbf525?w=800&ssl=1&quality=75" alt="以色列新政府加强遏制定居者暴力 欧盟期待改善关系"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdc6fab51f87aba46e56261813cc606343daa0e262c5ecd29efae6eca4bdbf525&q=75" alt="以色列新政府加强遏制定居者暴力 欧盟期待改善关系"></div>
 
 法国绿党退选转挺梅朗雄 极左翼赞“历史性”决定
 
@@ -1126,7 +1126,7 @@ RNA剪接是细胞将遗传信息转化为功能性蛋白质过程中的关键�
 
 *2026-12-13 19:19｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/efe65a5805de8efe6764b3b754eb2a1dcdf7abd5a153198f8af8e511948ff47d?w=800&ssl=1&quality=75" alt="8月27日，梅朗雄（左）与通德利耶（右）在巴黎一场2027年法国总统大选七名候选人辩论会上同台。 （法新社）"></div><p align="center"><em>8月27日，梅朗雄（左）与通德利耶（右）在巴黎一场2027年法国总统大选七名候选人辩论会上同台。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fefe65a5805de8efe6764b3b754eb2a1dcdf7abd5a153198f8af8e511948ff47d%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="8月27日，梅朗雄（左）与通德利耶（右）在巴黎一场2027年法国总统大选七名候选人辩论会上同台。 （法新社）"></div><p align="center"><em>8月27日，梅朗雄（左）与通德利耶（右）在巴黎一场2027年法国总统大选七名候选人辩论会上同台。 （法新社）</em></p>
 
 法国绿党宣布，将在明年的总统选举中支持极左翼领袖梅朗雄。在绿党领袖通德利耶（Marine Tondelier）决定退出竞选后，梅朗雄所领导的极左翼党“不屈法国”对此表示欢迎，并形容这是一个“历史性决定”。
 
@@ -1138,9 +1138,9 @@ RNA剪接是细胞将遗传信息转化为功能性蛋白质过程中的关键�
 
 绿党的这一举动，可能会削弱中左翼总统候选人格鲁克斯曼（Raphaël Glucksmann）试图团结左翼阵营的努力。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/bcfcfc03eaaeb97309f07182cb62d72c1ef2d42fecd14e1dcf15c02de0c9060a?w=800&ssl=1&quality=75" alt="民调：勒庞和梅朗雄在明年法国总统大选中领先"></div><p align="center"><em>民调：勒庞和梅朗雄在明年法国总统大选中领先</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbcfcfc03eaaeb97309f07182cb62d72c1ef2d42fecd14e1dcf15c02de0c9060a&q=75" alt="民调：勒庞和梅朗雄在明年法国总统大选中领先"></div><p align="center"><em>民调：勒庞和梅朗雄在明年法国总统大选中领先</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d6f10e4442cd921816f1e3eff6275527ff6f122f07ef8caaa3f3f6943f58b7ac?w=800&ssl=1&quality=75" alt="法国中间派内斗分裂选票 极右与极左候选人或在总统选举对决"></div><p align="center"><em>法国中间派内斗分裂选票 极右与极左候选人或在总统选举对决</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd6f10e4442cd921816f1e3eff6275527ff6f122f07ef8caaa3f3f6943f58b7ac&q=75" alt="法国中间派内斗分裂选票 极右与极左候选人或在总统选举对决"></div><p align="center"><em>法国中间派内斗分裂选票 极右与极左候选人或在总统选举对决</em></p>
 
 目前总统选举民调显示，极右翼候选人勒庞领先，梅朗雄以微弱劣势紧随其后，位居第二。中间派的内斗以及左翼缺乏团结，增加了勒庞与梅朗雄在决选中对决的可能性。
 
@@ -1156,7 +1156,7 @@ RNA剪接是细胞将遗传信息转化为功能性蛋白质过程中的关键�
 
 韩国贫富差距加剧 前两成家庭拥有超六成净资产
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/88b7ca3012ebb8059ae75cd0f4793d165f7bce300b31e2c48feca9ed771cee27?w=800&ssl=1&quality=75" alt="12月12日，人们在首尔市中心的圣诞节装饰前拍照。 （法新社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F88b7ca3012ebb8059ae75cd0f4793d165f7bce300b31e2c48feca9ed771cee27%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="12月12日，人们在首尔市中心的圣诞节装饰前拍照。 （法新社）"></div>
 
 12月12日，人们在首尔市中心的圣诞节装饰前拍照。 （法新社）
 
@@ -1172,11 +1172,11 @@ RNA剪接是细胞将遗传信息转化为功能性蛋白质过程中的关键�
 
 新加坡人均净金融资产全球第四 财富增长慢于亚洲平均
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e12d16e68a27be69a6f619769ca0160dd24c96209ba3c13f984b8dd3c21dcfae?w=800&ssl=1&quality=75" alt="新加坡人均净金融资产全球第四 财富增长慢于亚洲平均"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe12d16e68a27be69a6f619769ca0160dd24c96209ba3c13f984b8dd3c21dcfae&q=75" alt="新加坡人均净金融资产全球第四 财富增长慢于亚洲平均"></div>
 
 新加坡人均财富近53万美元 拥10万美元以上人口不足五成
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/fa74962d0b25670b290c58c04eeba0e5c93092e8ba7d20c8bae978300ebc2bcf?w=800&ssl=1&quality=75" alt="新加坡人均财富近53万美元 拥10万美元以上人口不足五成"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffa74962d0b25670b290c58c04eeba0e5c93092e8ba7d20c8bae978300ebc2bcf&q=75" alt="新加坡人均财富近53万美元 拥10万美元以上人口不足五成"></div>
 
 法国绿党退选转挺梅朗雄 极左翼赞“历史性”决定
 
@@ -1190,7 +1190,7 @@ RNA剪接是细胞将遗传信息转化为功能性蛋白质过程中的关键�
 
 *2026-12-14 00:01｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b0742affe0071c2fd52438ce7396e46a2afd59311999e29065f3f01059bd68fc?w=800&ssl=1&quality=75" alt="现货黄金上周初开盘报每安士3786.51美元（约4911新元），受逢低买盘及美债收益率走低支撑，金价震荡上行。在星期三美联储利率决议公布前，现货黄金一度触及3853.87美元的一周高点。 （路透社）"></div><p align="center"><em>现货黄金上周初开盘报每安士3786.51美元（约4911新元），受逢低买盘及美债收益率走低支撑，金价震荡上行。在星期三美联储利率决议公布前，现货黄金一度触及3853.87美元的一周高点。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb0742affe0071c2fd52438ce7396e46a2afd59311999e29065f3f01059bd68fc%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="现货黄金上周初开盘报每安士3786.51美元（约4911新元），受逢低买盘及美债收益率走低支撑，金价震荡上行。在星期三美联储利率决议公布前，现货黄金一度触及3853.87美元的一周高点。 （路透社）"></div><p align="center"><em>现货黄金上周初开盘报每安士3786.51美元（约4911新元），受逢低买盘及美债收益率走低支撑，金价震荡上行。在星期三美联储利率决议公布前，现货黄金一度触及3853.87美元的一周高点。 （路透社）</em></p>
 
 国际 黄金 市场再度经历了剧烈震荡。美国联邦储备局宣布加息并释放2027年进一步收紧政策的鹰派信号后，金价过去一周遭挫，下跌近2%。
 
@@ -1202,9 +1202,9 @@ RNA剪接是细胞将遗传信息转化为功能性蛋白质过程中的关键�
 
 星期四公布的美国11月消费价格指数（CPI）数据进一步加剧了黄金抛售潮。数据显示，11月核心通胀升至2.9%。强劲的通胀数据印证央行的鹰派立场，金价跌破3800美元关口，更下探至每安士3640.90美元的周内低点。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/30d451deb718d751617689a19aac51606d845d3dd7d1c7d00139a6150144dc46?w=800&ssl=1&quality=75" alt="金价连跌两日 星期五上午跌0.9%"></div><p align="center"><em>金价连跌两日 星期五上午跌0.9%</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F30d451deb718d751617689a19aac51606d845d3dd7d1c7d00139a6150144dc46&q=75" alt="金价连跌两日 星期五上午跌0.9%"></div><p align="center"><em>金价连跌两日 星期五上午跌0.9%</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0ceb7d96278d1a89f4d49cf8f285a09ca2fb532e8c3d822d8374954f492fee07?w=800&ssl=1&quality=75" alt="现货黄金本周收跌近2% 市场静待下周“超级央行周”"></div><p align="center"><em>现货黄金本周收跌近2% 市场静待下周“超级央行周”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0ceb7d96278d1a89f4d49cf8f285a09ca2fb532e8c3d822d8374954f492fee07&q=75" alt="现货黄金本周收跌近2% 市场静待下周“超级央行周”"></div><p align="center"><em>现货黄金本周收跌近2% 市场静待下周“超级央行周”</em></p>
 
 总结一周黄金表现，现货黄金收报每安士3730.43美元，一周跌幅近2%，最高上探每安士3853.87美元，最低下探每安士3640.90美元。
 
@@ -1236,7 +1236,7 @@ FxPro高级市场分析师库普齐凯维奇（Alex Kuptsikevich）则是看空�
 
 分析：2027年房贷利率仍低于2023年高点 私宅市场可保韧性
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/810accdbbf17233716d0dd261c70edc18f70dfee9f353fcb966524f66ab5a8e1?w=800&ssl=1&quality=75" alt="新加坡房贷主要参照的三个月新元隔夜利率（SORA），2026年初处于约1.18%的水平，4月底一度跌至约1%的低点。不过下半年以来它已稳步回升，截至12月11日升至约1.4316%的水平。 （吴先邦摄）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F810accdbbf17233716d0dd261c70edc18f70dfee9f353fcb966524f66ab5a8e1%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="新加坡房贷主要参照的三个月新元隔夜利率（SORA），2026年初处于约1.18%的水平，4月底一度跌至约1%的低点。不过下半年以来它已稳步回升，截至12月11日升至约1.4316%的水平。 （吴先邦摄）"></div>
 
 新加坡房贷主要参照的三个月新元隔夜利率（SORA），2026年初处于约1.18%的水平，4月底一度跌至约1%的低点。不过下半年以来它已稳步回升，截至12月11日升至约1.4316%的水平。 （吴先邦摄）
 
@@ -1262,7 +1262,7 @@ FxPro高级市场分析师库普齐凯维奇（Alex Kuptsikevich）则是看空�
 
 如果一款新药物，在还没有进入人体前，就能在虚拟世界，先在和患者相同体质的虚拟人体里，进行无数次测试，那么今后的医疗成效将突飞猛进。在研发罕见疑难杂症药品时，制药厂能在虚拟人体“试药”成千上万次，找出救命药方。这听起来有点像科幻电影，但是对法国老字号工业软件企业达索系统（Dassault Systèmes）来说，这已是可能的事。从最初帮助工程师绘图，到模拟产品如何运行，再到让整个产业链进入虚拟世界，如今更进一步让人工智能（AI）参与设计、研发、生产，甚至医疗创新，今天达索系统要打造的就是虚拟人。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/45d86de21b141a9f66cdf5fff3a85d9183b172b7b00adcbf3a82ea33ca277bb2?w=800&ssl=1&quality=75" alt="许善淞认为，在本区域，新加坡对达索系统尤其重要与特别，因为在12年前，达索系统就和新加坡国家研究基金会（NRF）合作推动“虚拟新加坡”（Virtual Singapore）计划。 （达索系统提供）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F45d86de21b141a9f66cdf5fff3a85d9183b172b7b00adcbf3a82ea33ca277bb2%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="许善淞认为，在本区域，新加坡对达索系统尤其重要与特别，因为在12年前，达索系统就和新加坡国家研究基金会（NRF）合作推动“虚拟新加坡”（Virtual Singapore）计划。 （达索系统提供）"></div>
 
 许善淞认为，在本区域，新加坡对达索系统尤其重要与特别，因为在12年前，达索系统就和新加坡国家研究基金会（NRF）合作推动“虚拟新加坡”（Virtual Singapore）计划。 （达索系统提供）
 
@@ -1284,7 +1284,7 @@ FxPro高级市场分析师库普齐凯维奇（Alex Kuptsikevich）则是看空�
 
 *2026-12-13 17:59｜张仕婷*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/394bd1467fd164bb79e436116fc4913bd6b5d9cc1d7af1215cb37aeab809620f?w=800&ssl=1&quality=75" alt="丰益国际星期天（12月13日）发文告披露，公司在星期二（8日）接获环境局的进一步通知，要求其在下星期五（18日）前补交烟霾调查相关资料。 （取自丰益国际网站）"></div><p align="center"><em>丰益国际星期天（12月13日）发文告披露，公司在星期二（8日）接获环境局的进一步通知，要求其在下星期五（18日）前补交烟霾调查相关资料。 （取自丰益国际网站）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F394bd1467fd164bb79e436116fc4913bd6b5d9cc1d7af1215cb37aeab809620f%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="丰益国际星期天（12月13日）发文告披露，公司在星期二（8日）接获环境局的进一步通知，要求其在下星期五（18日）前补交烟霾调查相关资料。 （取自丰益国际网站）"></div><p align="center"><em>丰益国际星期天（12月13日）发文告披露，公司在星期二（8日）接获环境局的进一步通知，要求其在下星期五（18日）前补交烟霾调查相关资料。 （取自丰益国际网站）</em></p>
 
 丰益国际 （Wilmar International）披露，集团收到 新加坡国家环境局 （NEA）通知，涉跨境 烟霾 污染调查所需的部分文件和资料仍未提交，要求其在下星期五（18日）前提交。
 
@@ -1296,9 +1296,9 @@ FxPro高级市场分析师库普齐凯维奇（Alex Kuptsikevich）则是看空�
 
 丰益国际在文告中解释，已在星期三（9日）告知环境局，此前已将资料交给了委任调查其是否涉跨境烟霾污染的评估机构化险集团（Control Risks Group），并理解这是基于“化险集团会将所有文件和信息与环境局共享”的共识而进行的。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ef75447a017a3349e5516027e892418ac20b996e45e9c9d416601a53284121b0?w=800&ssl=1&quality=75" alt="收到环境局“后续通知” 布米达马农业被调查是否违反烟霾规定"></div><p align="center"><em>收到环境局“后续通知” 布米达马农业被调查是否违反烟霾规定</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fef75447a017a3349e5516027e892418ac20b996e45e9c9d416601a53284121b0&q=75" alt="收到环境局“后续通知” 布米达马农业被调查是否违反烟霾规定"></div><p align="center"><em>收到环境局“后续通知” 布米达马农业被调查是否违反烟霾规定</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e9dee1d259d45e544b24a3fe2f94070aa1d806929c5248bc9913048f9fe57a56?w=800&ssl=1&quality=75" alt="陈顺风资源：环境局已指派调查公司 将全面配合调查"></div><p align="center"><em>陈顺风资源：环境局已指派调查公司 将全面配合调查</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe9dee1d259d45e544b24a3fe2f94070aa1d806929c5248bc9913048f9fe57a56&q=75" alt="陈顺风资源：环境局已指派调查公司 将全面配合调查"></div><p align="center"><em>陈顺风资源：环境局已指派调查公司 将全面配合调查</em></p>
 
 环境局随后告知丰益国际，即使已向评估机构提交资料，公司仍须在下星期五前，直接向环境局补交相关文件和资料。
 
@@ -1316,7 +1316,7 @@ FxPro高级市场分析师库普齐凯维奇（Alex Kuptsikevich）则是看空�
 
 *2026-12-13 05:01｜沈越*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/188afac383603f054846cdae8512fd24ab73e5a22c6378f709759609fff0c615?w=800&ssl=1&quality=75" alt="今年10月27日，纽约市街头一块广告荧幕屏上，展示预测平台Kalshi有关美国参议院控制权押注的广告。 （路透社）"></div><p align="center"><em>今年10月27日，纽约市街头一块广告荧幕屏上，展示预测平台Kalshi有关美国参议院控制权押注的广告。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F188afac383603f054846cdae8512fd24ab73e5a22c6378f709759609fff0c615%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="今年10月27日，纽约市街头一块广告荧幕屏上，展示预测平台Kalshi有关美国参议院控制权押注的广告。 （路透社）"></div><p align="center"><em>今年10月27日，纽约市街头一块广告荧幕屏上，展示预测平台Kalshi有关美国参议院控制权押注的广告。 （路透社）</em></p>
 
 每到年关，各大金融机构总会发出新一年的展望报告，有些还会借用传统风水或五行来占卜开年可投资的领域，博君一笑。人类对预测未来的执迷古已有之，从星象、龟甲到塔罗牌，总想着提前推演吉凶做出判断。今年，站在2026年的尾声回望，市场预测未来或早已演变成真实的牌桌：周期越来越短，波动越来越大。
 
@@ -1338,7 +1338,7 @@ FxPro高级市场分析师库普齐凯维奇（Alex Kuptsikevich）则是看空�
 
 近年来，随着新一波中资企业涌入新加坡，以中国省市为纽带的地方商团也在新加坡越开越多。不仅商团地域划分越来越细，同一地区还出现多个名字相似商团并存的现象。本期《悉看大势》探讨已有一批老牌商会的新加坡，为何迎来一批新商会？这些规模不大、靠人脉牵线的地方商团，如何找到生态位？
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/98e0d328cf6ed36239d798ad0b8c938d94b8ac26051aec99959391285fb8d2c0?w=800&ssl=1&quality=75" alt="（插图／陈伟朝）"></div><p align="center"><em>（插图／陈伟朝）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F98e0d328cf6ed36239d798ad0b8c938d94b8ac26051aec99959391285fb8d2c0%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="（插图／陈伟朝）"></div><p align="center"><em>（插图／陈伟朝）</em></p>
 
 近年来，新一波中资企业进军新加坡，催生出一批以中国省市为纽带的新商团。单是过去三年，就至少有八家新成立并开展活动，总计会员超过700人。
 
@@ -1360,7 +1360,7 @@ FxPro高级市场分析师库普齐凯维奇（Alex Kuptsikevich）则是看空�
 
 *2026-12-13 05:00｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/cdd45135e6491ad97d3651c86d898bedeb545c497046a9c3615aa68c47d2a55b?w=800&ssl=1&quality=75" alt="2027年投资回报可能较为温和，投资者必须构建具韧性的投资组合，以应对不同的市场情景、实现长期目标。 （林明顺摄）"></div><p align="center"><em>2027年投资回报可能较为温和，投资者必须构建具韧性的投资组合，以应对不同的市场情景、实现长期目标。 （林明顺摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcdd45135e6491ad97d3651c86d898bedeb545c497046a9c3615aa68c47d2a55b%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="2027年投资回报可能较为温和，投资者必须构建具韧性的投资组合，以应对不同的市场情景、实现长期目标。 （林明顺摄）"></div><p align="center"><em>2027年投资回报可能较为温和，投资者必须构建具韧性的投资组合，以应对不同的市场情景、实现长期目标。 （林明顺摄）</em></p>
 
 2027年，投资者面临更为多样的市场结果。倘若通胀放缓，且大举投资数据中心的企业开始获得预期中的回报，本轮股票涨势还有上行空间。但如果通胀居高不下， 人工智能 （AI）相关收入又不如预期，市场可能面临融资成本上升、企业盈利走弱的双重压力。必须注意的一项风险是，看似分散的投资组合，背后的驱动因素可能仍高度相关。
 
@@ -1372,9 +1372,9 @@ FxPro高级市场分析师库普齐凯维奇（Alex Kuptsikevich）则是看空�
 
 投资者必须构建具韧性的投资组合，以应对不同的市场情景、实现长期目标。以下七项措施值得考虑 。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/fc669557c346f75030868452ae2ef2cc7211b4a182437eeaab0e21bba37e729f?w=800&ssl=1&quality=75" alt="美股下周开启“全天候模式” 新加坡散户该怎么买？"></div><p align="center"><em>美股下周开启“全天候模式” 新加坡散户该怎么买？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffc669557c346f75030868452ae2ef2cc7211b4a182437eeaab0e21bba37e729f&q=75" alt="美股下周开启“全天候模式” 新加坡散户该怎么买？"></div><p align="center"><em>美股下周开启“全天候模式” 新加坡散户该怎么买？</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/620ce4eeb8b312ad57181f3b7ec4aa9bb06427fcc4ff7d93a954d548457e6e87?w=800&ssl=1&quality=75" alt="摩根大通：亚细安股市明年上半年震荡 新加坡股市有望冲上6000点"></div><p align="center"><em>摩根大通：亚细安股市明年上半年震荡 新加坡股市有望冲上6000点</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F620ce4eeb8b312ad57181f3b7ec4aa9bb06427fcc4ff7d93a954d548457e6e87&q=75" alt="摩根大通：亚细安股市明年上半年震荡 新加坡股市有望冲上6000点"></div><p align="center"><em>摩根大通：亚细安股市明年上半年震荡 新加坡股市有望冲上6000点</em></p>
 
 1）将股票权重调回既定目标水平。假设2024年初，在全球股票和全球债券分别投入100美元。到2026年11月中，股票价值升至约160美元，而债券为105美元。这使得股票占比从原本的50%升至约60%，投资组合对市场下跌的敏感度也随之上升。
 
@@ -1414,7 +1414,7 @@ FxPro高级市场分析师库普齐凯维奇（Alex Kuptsikevich）则是看空�
 
 *2026-12-12 21:59｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9f3539488397e4331859a200f3e209e810b859ccb3ae3cd510ac833555fa32be?w=800&ssl=1&quality=75" alt="总结一周黄金表现，现货黄金收报每安士3730.43美元，一周跌幅近2%，最高上探每安士3853.87美元，最低下探每安士3640.90美元。 （路透社）"></div><p align="center"><em>总结一周黄金表现，现货黄金收报每安士3730.43美元，一周跌幅近2%，最高上探每安士3853.87美元，最低下探每安士3640.90美元。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9f3539488397e4331859a200f3e209e810b859ccb3ae3cd510ac833555fa32be%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="总结一周黄金表现，现货黄金收报每安士3730.43美元，一周跌幅近2%，最高上探每安士3853.87美元，最低下探每安士3640.90美元。 （路透社）"></div><p align="center"><em>总结一周黄金表现，现货黄金收报每安士3730.43美元，一周跌幅近2%，最高上探每安士3853.87美元，最低下探每安士3640.90美元。 （路透社）</em></p>
 
 国际 黄金 市场本周再度经历剧烈震荡。在 美国联邦储备局 宣布加息并释放2027年进一步收紧政策的鹰派信号后，金价遭遇重挫，现货黄金一周收跌近2%。
 
@@ -1426,9 +1426,9 @@ FxPro高级市场分析师库普齐凯维奇（Alex Kuptsikevich）则是看空�
 
 星期四（10日）公布的美国11月消费价格指数（CPI）数据进一步加剧了黄金抛售潮，导致金价跌破3800美元关口。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/30d451deb718d751617689a19aac51606d845d3dd7d1c7d00139a6150144dc46?w=800&ssl=1&quality=75" alt="金价连跌两日 星期五上午跌0.9%"></div><p align="center"><em>金价连跌两日 星期五上午跌0.9%</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F30d451deb718d751617689a19aac51606d845d3dd7d1c7d00139a6150144dc46&q=75" alt="金价连跌两日 星期五上午跌0.9%"></div><p align="center"><em>金价连跌两日 星期五上午跌0.9%</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5094e9e5f05049e3fccd72b5acd5bc2c53daf365384a9a07177146a4a503c9b0?w=800&ssl=1&quality=75" alt="交易员评估美联储加息意愿 金价星期一下跌0.49%"></div><p align="center"><em>交易员评估美联储加息意愿 金价星期一下跌0.49%</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5094e9e5f05049e3fccd72b5acd5bc2c53daf365384a9a07177146a4a503c9b0&q=75" alt="交易员评估美联储加息意愿 金价星期一下跌0.49%"></div><p align="center"><em>交易员评估美联储加息意愿 金价星期一下跌0.49%</em></p>
 
 星期五，随着美元逼近21个月高点，现货黄金一度下探至3640.90美元的周内低点。随后，由于美债收益率回落、美元走软，加之空头回补与逢低买盘介入，金价强势反弹，单日上扬1.35%，重回3700美元上方。
 
@@ -1452,7 +1452,7 @@ Adrian Day资产管理公司总裁戴伊（Adrian Day）认为，市场对美联
 
 *2026-12-12 16:36｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/3930571fef7fef4c15f5386336176ec8c39ec3249471944cfed5ccf7f61b3e8e?w=800&ssl=1&quality=75" alt="美国人工智能公司Anthropic将被纳入纳斯达克100指数（Nasdaq 100），并于2026年12月21日美股开盘前正式生效。 （路透社）"></div><p align="center"><em>美国人工智能公司Anthropic将被纳入纳斯达克100指数（Nasdaq 100），并于2026年12月21日美股开盘前正式生效。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3930571fef7fef4c15f5386336176ec8c39ec3249471944cfed5ccf7f61b3e8e%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="美国人工智能公司Anthropic将被纳入纳斯达克100指数（Nasdaq 100），并于2026年12月21日美股开盘前正式生效。 （路透社）"></div><p align="center"><em>美国人工智能公司Anthropic将被纳入纳斯达克100指数（Nasdaq 100），并于2026年12月21日美股开盘前正式生效。 （路透社）</em></p>
 
 交易所运营商纳斯达克（Nasdaq）星期五（12月11日）宣布，美国人工智能公司 Anthropic 将被纳入纳斯达克100指数（Nasdaq 100），并于2026年12月21日美股开盘前正式生效。
 
@@ -1464,9 +1464,9 @@ Anthropic获纳入纳斯达克100指数，有望为它的股价带来新的提�
 
 作为首家进入公开市场的纯人工智能公司，Anthropic正在为投资者开辟新领域，目前市场仍在探索如何对它估值并评估它的长期增长前景。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c5a38b59d8da83c52c4ed138fde9a7e3c4485e15180d431388424567a38dabdd?w=800&ssl=1&quality=75" alt="Anthropic星期五收盘后将纳入富时罗素指数"></div><p align="center"><em>Anthropic星期五收盘后将纳入富时罗素指数</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc5a38b59d8da83c52c4ed138fde9a7e3c4485e15180d431388424567a38dabdd&q=75" alt="Anthropic星期五收盘后将纳入富时罗素指数"></div><p align="center"><em>Anthropic星期五收盘后将纳入富时罗素指数</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b94b2c2cb1b937850f417d00898cc992c90971c6d1c63c2420e707903df2d47f?w=800&ssl=1&quality=75" alt="Anthropic上调自动化AI研究风险评级至“不确定”"></div><p align="center"><em>Anthropic上调自动化AI研究风险评级至“不确定”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb94b2c2cb1b937850f417d00898cc992c90971c6d1c63c2420e707903df2d47f&q=75" alt="Anthropic上调自动化AI研究风险评级至“不确定”"></div><p align="center"><em>Anthropic上调自动化AI研究风险评级至“不确定”</em></p>
 
 標籤：纳斯达克综合指数、Anthropic、美股
 
@@ -1478,7 +1478,7 @@ Anthropic获纳入纳斯达克100指数，有望为它的股价带来新的提�
 
 *2026-12-12 16:29｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b6ea96a3d38038456a5d048c2317f94ec05c2dd523cf6c76dd5558d8ab9cd852?w=800&ssl=1&quality=75" alt="美国证交会12月11日在一份声明中称，此次拟议的修改是遵循去年的一项法院裁决，旨在减轻市场机构在报告证券借贷方面的负担，并简化总空头头寸的报告流程。 （REUTERS）"></div><p align="center"><em>美国证交会12月11日在一份声明中称，此次拟议的修改是遵循去年的一项法院裁决，旨在减轻市场机构在报告证券借贷方面的负担，并简化总空头头寸的报告流程。 （REUTERS）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb6ea96a3d38038456a5d048c2317f94ec05c2dd523cf6c76dd5558d8ab9cd852%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="美国证交会12月11日在一份声明中称，此次拟议的修改是遵循去年的一项法院裁决，旨在减轻市场机构在报告证券借贷方面的负担，并简化总空头头寸的报告流程。 （REUTERS）"></div><p align="center"><em>美国证交会12月11日在一份声明中称，此次拟议的修改是遵循去年的一项法院裁决，旨在减轻市场机构在报告证券借贷方面的负担，并简化总空头头寸的报告流程。 （REUTERS）</em></p>
 
 美国证券交易委员会 （SEC）拟对拜登政府时期出台的做空交易监管规定进行修改。该规定最初是在“游戏驿站”（GameStop）风波后于2023年通过，旨在提高华尔街做空操作的透明度。
 
@@ -1490,7 +1490,7 @@ Anthropic获纳入纳斯达克100指数，有望为它的股价带来新的提�
 
 然而，代表基金经理的行业组织在2023年提起诉讼，称证交会未能充分评估新规暴露的投资策略风险。2025年，立场偏保守的美国第五巡回上诉法院裁定，证交会未能妥善分析这些规定的累计经济成本与收益，并指令该机构重新制定相关规则。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a684018791dc3f9a35ce8906f7ae93873785b7689b66e6512a5cc5583599ace8?w=800&ssl=1&quality=75" alt="周五美市盘前小幅走高 聚焦英伟达市值波动"></div><p align="center"><em>周五美市盘前小幅走高 聚焦英伟达市值波动</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa684018791dc3f9a35ce8906f7ae93873785b7689b66e6512a5cc5583599ace8&q=75" alt="周五美市盘前小幅走高 聚焦英伟达市值波动"></div><p align="center"><em>周五美市盘前小幅走高 聚焦英伟达市值波动</em></p>
 
 对于证交会公布的修改提案，美国行业组织“管理基金协会”（Managed Funds Association）发表声明表示欢迎。协会说，证券借贷和做空是一体两面，协会欢迎证交会决定将两者结合起来加以考量。
 

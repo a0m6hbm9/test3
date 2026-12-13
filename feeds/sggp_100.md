@@ -212,7 +212,7 @@
 
 手机在充电过程中突然爆炸，导致一名男童双眼及双手严重受伤。患儿被迫接受右眼球摘除手术，一节手指断离，其余手指亦遭受重创。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cqjwqcadl/2026_12_09/7-panel-discussion-ai-and-digital-transformation-of-healthcare-7611-4761.jpeg?w=800&ssl=1&quality=75" alt="活动现场。图自VFT"></div><p align="center"><em>活动现场。图自VFT</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_09%2F7-panel-discussion-ai-and-digital-transformation-of-healthcare-7611-4761.jpeg&q=75" alt="活动现场。图自VFT"></div><p align="center"><em>活动现场。图自VFT</em></p>
 
 越南在医疗领域的人工智能拥有快速发展机遇，但必须从越南本土数据起步
 
@@ -532,7 +532,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 2026 年第11届大勒花卉节尚未正式开幕，但已有大量游客涌向大勒，享受年末的清新凉爽空气。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_11/usd-15032025-01-7512-4956.jpg?w=800&ssl=1&quality=75" alt="示意图。图：越通社"></div><p align="center"><em>示意图。图：越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fusd-15032025-01-7512-4956.jpg&q=75" alt="示意图。图：越通社"></div><p align="center"><em>示意图。图：越通社</em></p>
 
 12月11日美元汇率：Vietcombank银行、BIDV银行同步上调牌价
 

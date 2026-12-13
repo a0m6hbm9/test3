@@ -178,24 +178,6 @@
 
 
 ---
-### 12月4日主要外汇牌价和韩国综合股价指数
-
-*2026-12-04 16:23*
-
-韩国国际广播电台报道：顾客现钞买入价，1美元兑韩币的汇率是1比1347.98, 1元人民币兑韩币的汇率是1比208.49；顾客现钞卖出价，1美元兑韩币的汇率是1比1301.62，1元人民币兑韩币的汇率是1比188.65。12月4日韩国综合股价指数（KOSPI）以5241.55点收 ...
-
-《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
-
-> 原文出處：[12月4日主要外汇牌价和韩国综合股价指数](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91454)｜授權：版權屬韓國廣播公司（KBS）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 北韩再次向东海发射弹道导弹 连续两天进行军事挑衅
 
 *2026-12-10 17:26*
@@ -229,3 +211,21 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
 
 > 原文出處：[韩国江原道山区大雪预警持续至11日 最大降雪量或达15厘米](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91513)｜授權：版權屬韓國廣播公司（KBS）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 李在明定于13日至19日出访 出席G20峰会并对秘鲁进行正式访问
+
+*2026-12-10 16:07*
+
+韩国国际广播电台报道：韩国总统李在明定于本月13日至19日出访，先赴美国迈阿密出席二十国集团（G20）领导人峰会，随后对秘鲁进行正式访问，并经由加拿大温哥华回国。韩国总统府青瓦台国家安保室第三次长宋基昊10日在新闻发布会上公布了上述日程。他表示，韩方将通过出席G20峰会，向国际社 ...
+
+《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
+
+> 原文出處：[李在明定于13日至19日出访 出席G20峰会并对秘鲁进行正式访问](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91512)｜授權：版權屬韓國廣播公司（KBS）及公眾｜自動轉載整理，如有出入以原文為準

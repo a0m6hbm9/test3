@@ -22,7 +22,7 @@
 
 曾任杂志编辑、现为支持爱子公主继承皇位运动成员的木俣正刚（Seigo Kimata）说，这场运动需要更多人参与，尤其是年轻一代，以推动修改皇位继承法律。 他认为，这是日本改变现状的机会，也让社会重新关注性别不平等，以及政治人物忽视民意等问题。 上久保诚人则指出，高市政府能够轻易修改《皇室典范》，说明相关法律并非不能改变，相关修订甚至可能让爱子公主有朝一日成为日本女天皇。 自民党资深议员森山裕（Hiroshi Moriyama）也透露，部分自民党议员在修订《皇室典范》后与选民会面时，曾接获爱子公主支持者的投诉。 集会组织者久保田贞夫（Sadao Kubota）则认为，支持爱子公主继承皇位的集会人数增加，反映民众对政治人物未能回应社会诉求感到不满。 他说，重要的是深入讨论皇室对日本及日本人民所具有的意义。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1312aiko2.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F1312aiko2.jpg%3Fitok%3DBWp8y9qo&q=75)
 
 12月5日，示威者在东京集会，要求允许爱子公主继承日本皇位。（图：Anadolu）
 
@@ -46,7 +46,7 @@
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/ashr-07.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fashr-07.jpg%3Fitok%3Dg7HAZE9a&q=75)
 
 在新加坡国际青少年羽球系列赛的一场表演赛中，新加坡律政部长兼内政部第二部长唐振辉（中）与印尼前世界冠军Mohammad Ahsan搭档出赛；南洋理工大学的研究人员利用人工智能技术对他们的动作进行了分析。（图：0G SINGAPORE/YB EVENTS & SPORTS）
 
@@ -56,7 +56,7 @@
 
 南大研究团队拍摄了这场表演赛的画面，利用人工智能分析球员的移动速度、击球方式、跑动范围，以及双打搭档之间的站位。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/ashr6919.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fashr6919.jpg%3Fitok%3DckgSEcmG&q=75)
 
 南洋理工大学研究团队通过人工智能分析进行了3D重现。该系统不仅能识别出每一拍由哪位球员击出以及击球类型，还能追踪每位球员的移动速度、场地覆盖范围，以及他们与搭档之间的站位情况。（图：0G SINGAPORE/YB EVENTS & SPORTS）
 
@@ -67,8 +67,6 @@
 唐振辉说：“人工智能应该为人服务，帮助我们加强维系社区的人际联系。人工智能企业可以通过与社区合作，展示科技如何切实改善我们的生活、健康，以及我们所热爱的运动。”
 
 为期七天的赛事共吸引来自17个国家的565名球员参赛，其中超过半数来自海外。赛事期间举行的人工智能与运动科学研讨会，也吸引近50人报名参加。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
 
 標籤：人工智能技术、羽球、新加坡国际青少年羽球系列赛、唐振辉、artificial intelligence、Nanyang Technological University
 
@@ -90,13 +88,11 @@
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1312casino.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1312casino.jpg%3Fitok%3D4mn1k1lA&q=75)
 
 截至今年11月30日，柬埔寨当局已吊销22家赌场执照，并暂停另外27家赌场营业。这些赌场被指涉及网络诈骗活动。（图：柬华日报）
 
 截至今年11月30日，柬埔寨当局已吊销22家赌场执照，并暂停另外27家赌场营业。执法检查发现，涉事赌场涉及网络诈骗活动，且未在规定期限内完成整改。《柬华日报》报道，柬埔寨商业博彩管理委员会（CGMC）根据《商业博彩管理法》及相关法律法规展开整治行动。执法检查发现，涉事赌场严重违反牌照管理规定，除了涉及参与网络诈骗活动，也在规定期限内未按要求落实整改。委员会表示，此次行动体现柬埔寨政府加强商业博彩业监管、预防和打击相关犯罪的决心，以维护国家安全、社会秩序及国家声誉。委员会提醒商业博彩场所业者，必须严格遵守当地法律法规及牌照运营条件。当局重申，严禁在场所内从事或涉及网络诈骗、非法拘禁、人口贩运、非法持有及使用武器，以及毒品相关犯罪等违法活动。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
 
 標籤：赌场、吊销执照、网络诈骗、柬埔寨
 
@@ -118,7 +114,7 @@
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/boys_arrested_for_stealing_motorbike.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fboys_arrested_for_stealing_motorbike.jpg%3Fitok%3DfbLtAtXJ&q=75)
 
 三名少年为了兜风，涉嫌在盛港偷走一辆摩托车。（图：Facebook/SGRV FRONT MAN）
 
@@ -162,7 +158,7 @@
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_233713.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_233713.png%3Fitok%3DuyxywxhL&q=75)
 
 马来西亚政府把柴油补贴范围扩大至宗教、慈善与福利组织，以减少这些组织的燃油开销，同时上调执法津贴以防纰漏。
 
@@ -177,8 +173,6 @@
 “这些陆路交通局及移民局人员，我已要求他们更严格执法，不要出现纰漏与漏洞。”
 
 他说，马国必须打击漏洞及贪污问题，同时维护和平与政治稳定，以推动经济增长。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
 
 標籤：Anwar Ibrahim、安华、津贴、柴油补贴
 
@@ -200,21 +194,13 @@
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1312twn.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1312twn.jpg%3Fitok%3DZUVIExjM&q=75)
 
 陈姓女宫主涉嫌假借神佛与过世家人附身等名义，对信徒谎称捐献金钱可保家人平安。（图：ETtoday新闻云）
 
 台湾桃园市一名道院女宫主涉嫌假借神佛及已故亲人附身，谎称奉献钱财可保家人平安及兴旺家运，诈骗一对母女共543万新台币（约新币21万1550新元），直到支票遭退票，母女才惊觉受骗并报警，女宫主目前被提控。 台湾ETtoday新闻云报道，检警调查发现，陈姓女宫主于2022年3月至2023年4月期间，陆续向周姓信众及其高龄母亲谎称，必须奉献钱财，才能保护家人平安及兴旺家运。 周姓信众及母亲信以为真，陆续将款项交给女宫主。女宫主之后又声称，必须将钱财放在神佛处转运。 周姓信众于2023年4月17日开出四张未填写日期、每张金额40万新台币（约1万5580新元）的支票，交给女宫主。 陈女被指未经授权，擅自填写支票的发票日期，将支票提示兑现，惟因账户存款不足遭退票，周姓信众及母亲才察觉有异，随后报警。
 
 检方调查时，女宫主否认诈骗指控，辩称自己负责联系无形世界及冤亲债主，收取的款项是用于宗教仪式，包括制作旗帜、准备供品及酥油灯等。 她声称，单是制作旗帜就需要耗资100万新台币（约3万8960新元），并向检方提供一些法会照片。 不过，检方指出，女宫主向事主母女索取的款项总额高达543万人民币，直到案件侦查结束，她仍无法提供任何消费单据，也无法交代相关商品卖家的资料。 检方认为，女宫主的说法不合逻辑，侦查结束后依诈骗取财等罪嫌提控她。 检方也指出，女宫主涉嫌犯案后始终否认指控，且据信利用宗教信仰作为诈骗手段，不仅破坏宗教的神圣性，也严重损害信众之间的信任关系，危害社会善良风俗及宗教秩序，建议法院判处女宫主有期徒刑六年。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797146709-image.jpg&q=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
 標籤：诈骗、神佛、保平安、台湾桃园市、提控
 
@@ -236,19 +222,11 @@
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/untitled_design_13.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Funtitled_design_13.png%3Fitok%3DF6yt8h0B&q=75)
 
 七男四女因涉嫌充当诈骗集团的钱骡，协助诈骗集团洗钱，将在明天（14日）起陆续被控上庭。（图：新加坡警察部队）
 
 七男四女因涉嫌充当诈骗集团的钱骡，协助诈骗集团洗钱，将在明天（14日）起陆续被控上庭。 新加坡警察部队今天（13日）发文告说，落网的11人年龄介于21岁到53岁，涉及的案件包括冒充政府官员、网络爱情、投资、电子商务和求职诈骗案。 调查显示，这11人涉嫌通过交出或出售银行户头、协助接收或转移款项，或向诈骗案受害者收取现金，协助犯罪集团洗钱。 其中一些人涉嫌欺骗银行开设户头，再将网上银行登录资料交给身份不明的人士。另一些人则涉嫌非法泄露个人电子政府密码（Singpass）的登录资料，让犯罪集团冒用他们的身份开设银行户头。 11人将在明天起到来临星期五（18日）陆续被控，他们所面对的罪名包括教唆欺骗、获取他人犯罪所得、协助他人保留犯罪所得、教唆未经授权获取电脑资料，以及非法披露密码或访问码等。 警方强调，当局严肃看待任何涉及诈骗活动的行为，并将依法处置涉案者。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
 標籤：新加坡警察部队
 
@@ -270,7 +248,7 @@ Sgcarmart目前尚未发现相关资料遭滥用的证据，但仍提醒会员�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/02/2025-07-02_19h00_30.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F02%2F2025-07-02_19h00_30.png%3Fitok%3Dc1PpUa2D&q=75)
 
 Sgcarmart和MyCarForum共用的会员资料库遭入侵，会员的住址和车牌号码等个人资料可能外泄。（示意图：iStock）
 
@@ -306,7 +284,7 @@ Sgcarmart表示，公司在发现事件后立即采取措施控制事态，并�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1312ballon.jpeg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1312ballon.jpeg%3Fitok%3DbjYhff2J&q=75)
 
 网红米歇尔·卡雷（Michelle Khare）进行挑战，利用609个氦气球让一间房子升空，尝试打破氦气球飞行时间世界纪录，不过最终挑战失败。（图：纽约时报）
 
@@ -348,16 +326,6 @@ Punggol Heritage Trail
 
 Punggol Digital District
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797160820-image.jpg&q=75" alt="20261213_Bishan_Trail"></div><p align="center"><em>20261213_Bishan_Trail</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
 標籤：榜鹅历史走道、榜鹅数码园区、无人机、Punggol Heritage Trail、Punggol Digital District、drone
 
 > 原文出處：[榜鹅历史走道延长400米 重现昔日甘榜风貌](https://www.8world.com/singapore/punggol-heritage-trail-extended-400-meters-3368886)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
@@ -378,7 +346,7 @@ Punggol Digital District
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_yio_little_beginning.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_yio_little_beginning.png%3Fitok%3DJ9VRjddP&q=75)
 
 杨厝港在“杨厝港日”活动上推介新生儿家庭援助计划。图为活动宣传海报。（图：Facebook/Yio Chu Kang）
 
@@ -393,8 +361,6 @@ Punggol Digital District
 杨厝港基层组织顾问叶汉荣说：“迎接新生命本应是人生中最幸福的时刻之一，父母不该觉得凡事都得独自应付。”
 
 他说，这项计划除了通过社区伙伴为年轻家庭提供实际援助，也让他们在孩子出生后的头几个月里，感受到邻里社区的支持。他希望有更多商家和社区伙伴加入计划。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
 
 標籤：杨厝港、yio chu kang、新生儿、newborn
 
@@ -416,7 +382,7 @@ Punggol Digital District
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/fdz_9931.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Ffdz_9931.jpg%3Fitok%3Dv95Bk7Dl&q=75)
 
 砂拉越政党联盟在州选中横扫77席，以压倒性优势继续执政。（图：CNA）
 
@@ -436,7 +402,7 @@ Punggol Digital District
 
 不过，阿旺阿兹曼提醒，砂盟大胜并不意味着联邦政府就会接受砂拉越的所有诉求。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/936038064_4612514228996032_8698160843084071341_n.jpeg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F936038064_4612514228996032_8698160843084071341_n.jpeg%3Fitok%3DgmbyuWmQ&q=75)
 
 砂拉越民主行动党主席张健仁走访选区，向选民谢票。（图：Facebook/@Chong Chieng Jen）
 
@@ -450,7 +416,7 @@ Punggol Digital District
 
 阿旺阿兹曼也指出，民行党在城市选民中依然有一定的支持度，尤其是在权力制衡、行政透明度及地方社区事务等议题上。不过，诗巫和美里的选举结果显示，民行党已不能再把城市及华裔占多数选区的支持视为理所当然。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/fdz_0129.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Ffdz_0129.jpg%3Fitok%3DEpsaNNgF&q=75)
 
 砂拉越总理阿邦佐哈里（Abang Johari Openg，中）在古晋举行的选举成绩之夜活动上召开记者会。（图：CNA）
 
@@ -464,7 +430,7 @@ Punggol Digital District
 
 马国第16届全国大选最迟须于2028年2月举行。在2022年的全国大选中，砂盟赢得砂拉越31个国会议席中的23席。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_224717.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_224717.png%3Fitok%3DfiSIur5S&q=75)
 
 砂拉越古晋（Kuching）街头悬挂着砂拉越政党联盟（GPS）的旗帜。（图：CNA）
 
@@ -475,16 +441,6 @@ Punggol Digital District
 他指出，砂盟这次在诗巫（Sibu）、民都鲁（Bintulu）和美里（Miri）等华裔选民较多的地区表现亮眼，部分选区的多数票也比上届增加。这让砂盟更有信心在来届全国大选中，争取夺回行动党目前掌握的国会议席。
 
 另一方面，砂盟势力越来越强，西马政党要在砂拉越扩大影响力也更加困难。因此，希盟和砂盟必须在来届全国大选前，协调好国会议席的分配，避免出现“自己人打自己人”的局面。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
 標籤：砂拉越、GPS、砂拉越政党联盟、阿邦佐哈里
 
@@ -550,18 +506,6 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 新加坡国立大学政策研究所首席研究员兼社会研究室主管马修博士(Dr Mathew Mathews）表示，社会融合通常是双向的，因此无论是本地居民还是新来人士，双方都需要为促进融合付出努力。 如何增进彼此的信任与理解，建立共同的归属感，是我国面对人口结构变化的一大挑战。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
-
 標籤：低生育率、人口老龄化、外籍员工、融合、integration、foreign employees
 
 > 原文出處：[我国经济需要外籍员工 如何促进社会融合成挑战](https://www.8world.com/singapore/population-and-integration-singapore-3368741)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
@@ -595,8 +539,6 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 52岁男垃圾车司机则在清醒的情况下被送往医院，目前正协助警方调查。警方调查仍在进行中。
 
 《8视界新闻网》已向涉事的垃圾车公司发出询问，以了解更多。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797146709-image.jpg&q=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
 
 標籤：交通意外、脚踏车骑士、垃圾车、fatal accident、cyclist、died
 
@@ -674,7 +616,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 一名56岁男子失踪，警方呼吁公众提供线索，协助寻找他的下落。警方今天（13日）发文告说，56岁的Rosli Bin Hakim最后一次被人看见，是在昨天（12日）晚上9点，地点是宏茂桥10道第406座组屋附近。他当时身穿黑色T恤和黑色裤子，脚穿黑色鞋子，头戴黑色帽子。知情人士可拨打警方热线1800-255-0000，或通过警方网站（www.police.gov.sg/i-witness）提供线索。所有信息将严格保密。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/rosli_bin_hakim_missing_man.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Frosli_bin_hakim_missing_man.png%3Fitok%3D07dU4wfM&q=75)
 
 56岁的Rosli Bin Hakim最后一次被人看见，是在昨天（12日）晚上9点，地点是宏茂桥10道第406座组屋附近。（图：新加坡警察部队）
 
@@ -685,18 +627,6 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 他当时身穿黑色T恤和黑色裤子，脚穿黑色鞋子，头戴黑色帽子。
 
 知情人士可拨打警方热线1800-255-0000，或通过警方网站（www.police.gov.sg/i-witness）提供线索。所有信息将严格保密。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
 標籤：失踪人口、missing person、宏茂桥、警方
 
@@ -746,18 +676,6 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 警方也提醒居民留意在住宅区徘徊的可疑人物，并拨打999通报警方。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
-
 標籤：破门行窃、house breaking、新加坡警察部队、Singapore Police Force
 
 > 原文出處：[中国籍男子涉破门行窃 警方一个半小时内迅速破案](https://www.8world.com/singapore/greenmead-ave-housebreaking-cases-3368606)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
@@ -778,7 +696,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/07/screenshot_2026-11-07_194502.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F07%2Fscreenshot_2026-11-07_194502.png%3Fitok%3DZpuxoDAb&q=75)
 
 马来西亚首相安华。（图：Facebook/Anwar Ibrahim）
 
@@ -793,18 +711,6 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 他强调，党领袖必须真诚为民服务，善用手中的权力改善人民生活，不能只在选举期间才展开工作。
 
 他也鼓励年轻领袖多向资深党员学习，了解如何做好党务，并深入基层，争取人民支持。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
 標籤：安华、Anwar Ibrahim、人民公正党、州选举、全国大选
 
@@ -828,7 +734,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_214700.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_214700.png%3Fitok%3Dp_PQhlnM&q=75)
 
 印度尼西亚一架军用直升机在西爪哇省坠毁。（图：X/RadioElshinta）
 
@@ -839,18 +745,6 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 印尼军方确认有六人死亡，另外一人受伤，目前正在医院接受治疗。
 
 印尼军方对六名军人过世深感悲痛，并表示会彻查直升机坠毁的原因。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
 標籤：军用直升机、坠毁、military helicopter、军人
 
@@ -872,7 +766,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_171746.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_171746.png%3Fitok%3DKPfNAgsf&q=75)
 
 马来西亚柔佛州陆路交通局取缔非法赛车活动。（图：Facebook / JPJ Johor）
 
@@ -889,18 +783,6 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 祖卡奈因透露，当局在展开行动前，已进行长达一个月的监视和搜证工作。
 
 调查发现，非法赛车活动通常在晚上11点到凌晨3点之间进行，地点较为偏僻，也吸引不少人到场围观。当局目前也在监视其他涉嫌进行非法赛车活动的地点。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
 標籤：非法赛车活动、illegal racing、柔佛州陆路交通局、JPJ
 
@@ -922,7 +804,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/image_20261213170537_290_2.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fimage_20261213170537_290_2.jpg%3Fitok%3DfEcZUacY&q=75)
 
 网贷公司遭曝光后变本加厉扬言烧屋。（图：星洲日报）
 
@@ -950,19 +832,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 李文彬计划下星期派助理前往武吉阿曼警察总部，致函全国总警长，要求警方尽快逮捕涉案跑腿，以起到阻吓作用，防止类似事件再次发生。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/fe32d73c-4241-4509-b1fc-30247f8412a6.png?w=1200&ssl=1&quality=75" alt="马国单亲妈妈在狮城求职被骗 家人遭恐吓住家被泼漆"></div><p align="center"><em>马国单亲妈妈在狮城求职被骗 家人遭恐吓住家被泼漆</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Ffe32d73c-4241-4509-b1fc-30247f8412a6.png%3Fitok%3Dg3y2FbXL&q=75" alt="马国单亲妈妈在狮城求职被骗 家人遭恐吓住家被泼漆"></div><p align="center"><em>马国单亲妈妈在狮城求职被骗 家人遭恐吓住家被泼漆</em></p>
 
 標籤：网贷骗局、变本加厉、扬言烧屋、恐吓信、泼漆、人生安全威胁、投掷汽油弹
 
@@ -984,7 +854,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_164516.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_164516.png%3Fitok%3DUXXjmqwl&q=75)
 
 菲律宾发生一起涉及2亿菲律宾比索（约405万新元）的运钞车抢劫案。（图：马尼拉公报）
 
@@ -1030,18 +900,6 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 警方正追查其他可能涉案的人员，并搜集证据，不排除以加重盗窃罪提控涉案人士。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
-
 標籤：菲律宾、Philippines、运钞车、抢劫案、盗窃、自导自演
 
 > 原文出處：[菲律宾运钞车劫案疑监守自盗 四人证词漏洞百出反被查](https://www.8world.com/southeast-asia/philippines-p200-million-armored-van-robbery-3368566)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
@@ -1062,25 +920,13 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1312klang.jpeg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1312klang.jpeg%3Fitok%3DMGMItI-E&q=75)
 
 警员和消防员合力摇晃轿车，唤醒在车内熟睡的男子。（图：光华日报）
 
 马来西亚雪兰莪州巴生一名男子开车在交通灯路口停车后，疑因疲劳不堪，竟直接在车内睡着，轿车迟迟没有移动，导致交通受阻，民众见状后报警，警方及消防员随后合力摇晃车辆，才把他唤醒。马国《中国报》报道，事件于昨天（12日）下午2点左右，在巴生中路镇的一处交通灯路口发生。巴生北区警区主任发文告指出，警方于当天下午约2点05分接获民众投报，有一辆轿车停在巴生中路镇的交通灯交界处，长时间没有移动，民众觉得情况不妥，于是报警。警方与消防及拯救队伍赶抵现场时，发现一名30多岁印裔男子在车内熟睡，随后合力摇晃轿车，唤醒男子。
 
 警方指出，经医疗人员检查后，证实男子意识清醒，身体状况无恙，也没有受到酒精影响，只是因疲劳而睡着。由于男子的行为已阻碍交通，警方援引《交通条例》向他开出罚单。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
 標籤：睡着、阻碍交通、疲劳、开罚、巴生
 
@@ -1102,7 +948,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/c3ee420d-da26-4d54-9f6b-f93ee9cb4877.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fc3ee420d-da26-4d54-9f6b-f93ee9cb4877.png%3Fitok%3D9DZsEsGI&q=75)
 
 韩籍男子试图驾车逃跑，最终被警方追踪逮捕。（图：曼谷邮报）
 
@@ -1130,18 +976,6 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 报道指出，男子接受警方盘问时言辞闪烁，拍摄嫌犯照片时甚至面带微笑。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
-
 標籤：泰国芭堤雅、高级公寓、韩国女子遗体、红色通缉令、驾车逃跑、被警方逮捕
 
 > 原文出處：[芭堤雅公寓惊现腐烂女尸 韩籍通缉犯逃跑未果落网](https://www.8world.com/southeast-asia/korean-held-after-decaying-female-body-found-in-pattaya-condo-3368526)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
@@ -1162,7 +996,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/29/whatsapp_image_2026-08-28_at_11.30.52_pm_1.jpeg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F29%2Fwhatsapp_image_2026-08-28_at_11.30.52_pm_1.jpeg%3Fitok%3DTpi_5nOP&q=75)
 
 马来西亚跨境德士在万山街德士站等候载客。（图：叶衍娴）
 
@@ -1177,18 +1011,6 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 至于新措施对司机收入和福利的影响，当局还需要根据实际营运数据做进一步评估。
 
 柔佛新山—新加坡跨境德士协会主席莫哈末苏海米早前指出，不少乘客选择乘搭巴士或非法德士，导致德士司机在新山拉庆德士站等候载客的时间越来越长。他担心，增加配额会进一步延长司机的等候时间。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
 標籤：跨境德士、cross border taxi、配额
 
@@ -1210,7 +1032,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_154642.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_154642.png%3Fitok%3Dp3-XcFpi&q=75)
 
 泰国曼谷的空气污染预计加剧，曼谷市政府呼吁政府机构、私人企业和教育机构考虑在明天和后天（14日和15日）安排员工居家办公。
 
@@ -1223,18 +1045,6 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 市政府也呼吁公众少开车，尽量乘搭公共交通工具，同时避免进行会产生烟雾和粉尘的活动。
 
 市政府也会继续加强取缔排放黑烟的车辆，并管制建筑工地扬尘，以减少空气污染。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
 標籤：空气污染、居家办公、泰国曼谷、Bangkok、work from home
 
@@ -1274,18 +1084,6 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 麦肯蒂说，拉皮德推翻内坦亚胡政府先前的决定，为双方改善外交关系提供了机会。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
-
 標籤：拉皮德、外交部长、Yair Lapid、以色列驻爱尔兰大使馆
 
 > 原文出處：[以色列新外长拟派驻西班牙大使 重开驻爱尔兰大使馆](https://www.8world.com/world/israel-planning-to-reopen-its-embassy-in-dublin-3368826)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
@@ -1322,34 +1120,6 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 塞尔维亚各地民众纷纷伸出援手，捐赠救援物资，数百人也排队捐血。当地酒店和出租房屋业者则免费提供住宿。
 
-塞尔维亚首都化工园区发生猛烈爆炸 约300人受伤
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_160429.png?w=1200&ssl=1&quality=75" alt="塞尔维亚首都化工园区发生猛烈爆炸 约300人受伤"></div>
-
-塞尔维亚化工园区爆炸事故 伤者人数增至至少700人
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_160901.png?w=1200&ssl=1&quality=75" alt="塞尔维亚化工园区爆炸事故 伤者人数增至至少700人"></div>
-
-塞尔维亚化工厂猛烈爆炸引发大火 逾千人伤11人丧命
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_202503.png?w=1200&ssl=1&quality=75" alt="塞尔维亚化工厂猛烈爆炸引发大火 逾千人伤11人丧命"></div>
-
-塞尔维亚军工炸药厂爆炸酿严重死伤 全国哀悼三天
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t141610z_2011314774_rc276paq9iwi_rtrmadp_3_serbia-blast.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚军工炸药厂爆炸酿严重死伤 全国哀悼三天"></div>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
-
 標籤：大爆炸、军工炸药厂、塞尔维亚、explosion、Serbia
 
 > 原文出處：[塞尔维亚军工厂爆炸再寻获两具遗体 死亡人数增至13人](https://www.8world.com/world/serbia-blast-3368746)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
@@ -1370,7 +1140,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_181708.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_181708.png%3Fitok%3Db9E66kWh&q=75)
 
 梁杰财的家人从中国抵达美国。（图：极目新闻）
 
@@ -1381,34 +1151,6 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 梁杰财的家人，包括11岁儿子及兄弟姐妹，星期五（11日）从中国抵达美国，部分亲友也前往他遭到攻击的地铁月台致意。
 
 根据报道，儿子因为悲伤、疲惫，加上长途飞行的时差影响，始终没有下车，而是留在车厢内悲伤哭泣。
-
-Chinese chef subway murder
-
-梁杰财11岁儿子抵美奔丧 CNN：他躲车内哭不停
-
-华裔厨师遇袭不治 美国逾百城市民众集会悼念
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭不治 美国逾百城市民众集会悼念"></div>
-
-华裔厨师遇袭身亡 家属获逾1200万美元捐款
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t222647z_172923502_rc2l6pay4vhd_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭身亡 家属获逾1200万美元捐款"></div>
-
-华裔厨师纽约遇害 美国中餐馆店主买防弹衣护员工
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/1212china.jpeg?w=1200&ssl=1&quality=75" alt="华裔厨师纽约遇害 美国中餐馆店主买防弹衣护员工"></div>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
 標籤：华裔厨师遇袭、Chinese chef subway murder、梁杰财、Jacky Liang Jie Cai、地铁袭击、Subway Attack
 
@@ -1430,7 +1172,7 @@ Chinese chef subway murder
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/image_20261213164649_286_2.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fimage_20261213164649_286_2.jpg%3Fitok%3DU42xNwGQ&q=75)
 
 印度八岁女童惨遭奸杀，两嫌犯落网另一人被警方击毙。（图：NDTV）
 
@@ -1454,18 +1196,6 @@ Chinese chef subway murder
 
 中部警区警察总监巴拉克里希南（V. Balakrishnan）说，高塔姆和维杰涉嫌性侵女童后将她杀害。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
-
 標籤：印度、八岁女童、奸杀、嫌犯、落网、杀害
 
 > 原文出處：[印度八岁女童惨遭奸杀 两嫌犯落网另一人被警方击毙](https://www.8world.com/world/8-year-old-girl-raped-and-murdered-in-tamil-nadu-accused-shot-dead-by-cops-3368561)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
@@ -1486,7 +1216,7 @@ Chinese chef subway murder
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t141610z_2011314774_rc276paq9iwi_rtrmadp_3_serbia-blast.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-12t141610z_2011314774_rc276paq9iwi_rtrmadp_3_serbia-blast.jpg%3Fitok%3DaqX3iJb0&q=75)
 
 塞尔维亚首都贝尔格莱德的军工炸药厂发生猛烈爆炸。（图：路透社）
 
@@ -1497,18 +1227,6 @@ Chinese chef subway murder
 看守政府国防部长加希奇（Bratislav Gasic）表示，不排除人为蓄意破坏的可能性。
 
 这座位于巴里奇镇（Baric）的军工炸药厂昨天（12日）凌晨发生连环爆炸，摧毁多栋房屋和建筑物。爆炸产生的火光照亮夜空，震动强度相当于2.8级地震。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
 標籤：大爆炸、军工炸药厂、塞尔维亚、explosion、Serbia
 
@@ -1534,37 +1252,13 @@ Chinese chef subway murder
 
 在纽约布鲁克林，数百名民众聚集在事发地铁站外，梁杰财的亲属及纽约州议员也到场悼念。月台铁柱上插满了鲜花寄托哀思。 现场搭起临时舞台，摆放梁杰财面带微笑的黑白遗照、蜡烛及多个白色花圈。不少民众手持写有“我们都是梁杰财”和“为梁杰财伸张正义”等字眼的标语，也有人在地铁站周围摆放鲜花、照片及食物，表达哀思。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-13t000607z_767394527_rc2l6pa2bcw8_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-13t000607z_767394527_rc2l6pa2bcw8_rtrmadp_3_usa-crime-new-york.jpg%3Fitok%3DHN8JI7Au&q=75)
 
 梁杰财的表弟吴继明（右）到场悼念，呼吁民众团结一致。（图：路透社）
 
 梁杰财的表弟吴继明（Jimmy Wu Jiming）在台上致辞时，以筷子为例，呼吁民众团结一致。 他说：“一根筷子很容易折断，但如果把20根筷子放在一起，就很难折断。” 他也感谢世界各地民众在事发后给予家属的支持，随后含泪献唱 香港歌手林子祥的经典名曲《每一个晚上》 ，表达对梁杰财的思念。 现场民众也合唱《海阔天空》《朋友》等梁杰财生前喜欢的歌曲。 一名到场悼念的女子说，虽然自己只是在新闻报道中认识梁杰财，但如今大家都认识了他。她特地带来面包和水，希望梁杰财在天堂不会挨饿。 傍晚时分，约300名民众陪同梁杰财的亲属，游行至梁杰财离世的医院，并高喊“修改法律”和“我们都是梁杰财”等口号。
 
 在首都华盛顿，数百名民众聚集在华盛顿纪念碑附近，有人高举美国国旗，也有人手持写有“亚裔生命同样重要”及“为梁杰财伸张正义”等字眼的标语。 一名带着父亲及两名年幼孩子出席集会的女子说，自己是移民的后代，父亲也曾在餐馆长时间工作，因此对梁杰财的遭遇特别有感触。 主办方也安排民众默哀42秒，纪念梁杰财42年的人生，以及他生前作为一名厨师辛勤工作的付出。 美国华人联合会全国董事会主席表示，除了为梁杰财伸张正义，主办方更希望保障所有人的安全，并探讨如何从根本上防止类似事件再次发生。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_181708.png?w=1200&ssl=1&quality=75" alt="梁杰财11岁儿子抵美奔丧 CNN：他躲车内哭不停"></div><p align="center"><em>梁杰财11岁儿子抵美奔丧 CNN：他躲车内哭不停</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭不治 美国逾百城市民众集会悼念"></div><p align="center"><em>华裔厨师遇袭不治 美国逾百城市民众集会悼念</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t222647z_172923502_rc2l6pay4vhd_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭身亡 家属获逾1200万美元捐款"></div><p align="center"><em>华裔厨师遇袭身亡 家属获逾1200万美元捐款</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/1212china.jpeg?w=1200&ssl=1&quality=75" alt="华裔厨师纽约遇害 美国中餐馆店主买防弹衣护员工"></div><p align="center"><em>华裔厨师纽约遇害 美国中餐馆店主买防弹衣护员工</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F29%2Fwhatsapp_image_2026-08-28_at_11.30.52_pm_1.jpeg%3Fitok%3D2Hlq1Sf6&q=75" alt="新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务"></div><p align="center"><em>新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_111005_0.png?w=1200&ssl=1&quality=75" alt="前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工"></div><p align="center"><em>前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工</em></p>
 
 標籤：华裔厨师遇袭、梁杰财、Jacky Liang Jie Cai、美国、United States、遇袭、悼念
 
@@ -1586,7 +1280,7 @@ Chinese chef subway murder
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-11t170725z_505507514_rc2t5pag91v9_rtrmadp_3_russia-putin.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-11t170725z_505507514_rc2t5pag91v9_rtrmadp_3_russia-putin.jpg%3Fitok%3D0vpYOQ5E&q=75)
 
 美国总统特朗普表示，俄罗斯总统普京将通过视频连线方式，参加二十国集团领导人峰会。
 
@@ -1597,18 +1291,6 @@ Chinese chef subway murder
 当被问及乌克兰总统泽连斯基会否以线上方式参加峰会，特朗普说，俄罗斯是二十国集团成员国，而乌克兰不是。
 
 不过，美方已邀请多个非成员国，出席峰会。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
 標籤：普京、二十国集团领导人峰会、G20 Leaders' Summit、Putin、视频连线
 
@@ -1630,7 +1312,7 @@ Chinese chef subway murder
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/ap26346802405413.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fap26346802405413.jpg%3Fitok%3DEW-lF7QD&q=75)
 
 美国副总统万斯指全球主义时代已经结束，并敦促美国企业高管优先聘用国内工人，而不是外国劳工。
 
@@ -1645,18 +1327,6 @@ Chinese chef subway murder
 万斯敦促企业高管在考虑将目光投向海外之前，先将利润重新投资于美国，并招聘和培训美国工人。
 
 他也指出，要实现人工智能带来生产力飞跃的愿景，企业领导人就必须同员工分享相关成果。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
 標籤：万斯、外国劳工、美国工人
 
@@ -1678,7 +1348,7 @@ Chinese chef subway murder
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/image-92230bc9.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fimage-92230bc9.jpg%3Fitok%3D5FoplXXR&q=75)
 
 悉尼两名年轻男子出席音乐节时，疑似因为吸食过量毒品而丧命。（图：澳洲广播公司)
 
@@ -1695,18 +1365,6 @@ Chinese chef subway murder
 报道也说，新南威尔士州卫生部门发言人表示，当局在Epik音乐节收集并分析了120份毒品样本，其中以摇头丸主要成分MDMA最常见。
 
 警方昨晚（12日）也在音乐节场外展开搜查行动，起获多种毒品，包括MDMA、大麻、可卡因等，并以持有毒品的罪名起诉11人，另有三人因涉嫌供应毒品而被控。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
 標籤：音乐节、毒品、丧命、澳大利亚、drug overdose、music festival
 
@@ -1728,7 +1386,7 @@ Chinese chef subway murder
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/32bc7d11-b047-4e47-b506-ced253d33b93.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F32bc7d11-b047-4e47-b506-ced253d33b93.png%3Fitok%3D7vjgs5Ea&q=75)
 
 枪击案后，人们在密尔沃基伊斯兰宣教中心外的抗议活动中相互安慰。(图：美联社）
 
@@ -1758,18 +1416,6 @@ Chinese chef subway murder
 
 美联社取得的一份文件显示，枪手疑因种族仇恨而蓄谋发动袭击。案件仍在调查中。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
-
 標籤：美国威斯康星州、回教堂、枪击案、志愿保安、中枪身亡、恐怖主义行为、种族主义
 
 > 原文出處：[美国回教堂发生枪击事件 21岁志愿保安舍身救人身亡](https://www.8world.com/world/milwaukee-mosque-leaders-praise-sacrifice-of-man-killed-by-gunman-saying-3368416)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
@@ -1787,18 +1433,6 @@ Chinese chef subway murder
 曼彻斯特市队以3比3，踢和切尔西。（图：路透社）
 
 English Premier League
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
 標籤：英格兰超级足球联赛、EPL、English Premier League
 
@@ -1842,18 +1476,6 @@ English Premier League
 
 另外，马来西亚羽毛球总会长扎富睿也呼吁外界尊重苏伟译的隐私，避免过多追问细节。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
-
 標籤：Soh Wooi Yik、苏伟译、退役、羽球、马来西亚、Malaysia
 
 > 原文出處：[遗憾未实现奥运金牌梦 马国羽球名将苏伟译宣布退役](https://www.8world.com/sports/soh-wooi-yik-retire-from-badminton-3368266)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
@@ -1879,18 +1501,6 @@ English Premier League
 英格兰伯恩茅斯在第六轮比赛中爆冷，以2比3败给捷克比尔森胜利队，终结五连胜，从积分榜榜首滑落到第四位。（图：路透社）
 
 欧洲杯足球联赛消息：英格兰伯恩茅斯在第六轮比赛中爆冷，以2比3败给捷克比尔森胜利队，终结五连胜，从积分榜榜首滑落到第四位。客场作战的意大利尤文图斯则以5比1，狂胜以色列贝尔谢巴工人队，跃升榜首。德国莱沃库森以4比0，气走土耳其贝西克塔斯。葡萄牙本菲卡以6比1，轻取希腊OFI克里特。意大利体育米兰以3比0，击败英格兰桑德兰。比利时安德莱赫特以1比4，不敌德国霍芬海姆。波兰比亚韦斯托克雅盖隆队以2比2，同英格兰水晶宫打成平手。法国马赛也以1比1，同西班牙塞尔塔握手言和。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
 標籤：欧洲杯足球联赛、UEFA Europa League、伯恩茅斯、比尔森胜利
 
@@ -1921,18 +1531,6 @@ English Premier League
 泰国羽坛一哥昆拉武特以21比16、21比19，直落两局战胜法国的拉尼耶，和拉尼耶同样是一胜一负，能否晋级，还要看明天最后一场小组赛的战果。安东森两战皆负，基本上已经无望出线。
 
 女子单打方面，赛会头号种子、日本的山口茜以21比17、21比12，直落两局战胜印度的前世界冠军辛德胡，和同样取得二连胜的中国选手陈雨菲一起提前出线，两人明天将争夺小组盟主资格。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
 標籤：世界羽毛球联合会年终总决赛、叻斯亚·森、安东森、Lakshya Sen
 
@@ -1968,18 +1566,6 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 男子单打方面，印度尼西亚的法尔汉以21比12、21比16，直落两局打败中华台北的周天成，两人同样是二战一胜一负。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
-
 標籤：世界羽毛球联合会年终总决赛、安洗莹、陈雨菲、BWF
 
 > 原文出處：[羽联年终总决赛：安洗莹豪取赛季57连胜 陈雨菲取得小组赛二连胜](https://www.8world.com/sports/bwf-world-tour-finals-3366301)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
@@ -1996,18 +1582,6 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 欧洲冠军杯足球联赛消息：客场作战的西班牙皇家马德里队在第六轮比赛中，以4比2击败英格兰阿申纳队，在积分榜上超越西班牙另一支球队巴塞罗那队，提前报到16强。斯洛伐克斯洛万布拉迪斯拉发以0比3，惨败给乌克兰顿涅茨克矿工队。西班牙贝迪斯和意大利科莫互交白卷。德国多特蒙德以2比1，险胜意大利国际米兰。奥地利林茨队以2比2，踢和土耳其费内尔巴赫切。法国朗斯队以4比0，轻取挪威博德闪耀队。英格兰利物浦以1比2，败给葡萄牙波尔图。荷兰艾恩德霍芬以1比1，逼和西班牙马德里竞技队。德国斯图加特以0比1，不敌法国里尔。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
-
 標籤：欧洲冠军杯足球联赛、足球
 
 > 原文出處：[欧冠：西班牙皇家马德里队提前报到16强](https://www.8world.com/sports/champions-3365761)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
@@ -2021,18 +1595,6 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F14%2Fistock-1417647975.jpg%3Fitok%3Dz59WaTI0&q=75)
 
 西班牙甲组足球联赛消息：巴列卡诺以0比5，惨败给毕尔巴鄂。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
 標籤：西甲、LaLiga
 
@@ -2067,18 +1629,6 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 中国选手陈雨菲以21比19、21比18，力挫印度的辛德胡。另一名中国球员王祉怡则以17比21、18比21，败给日本新秀宫崎友花。
 
 BWF World Tour Finals
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
 標籤：世界羽毛球联合会年终总决赛、BWF World Tour Finals
 
@@ -2118,18 +1668,6 @@ BWF World Tour Finals
 
 UEFA Champions League
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
-
 標籤：欧洲冠军杯足球联赛、UEFA Champions League
 
 > 原文出處：[欧冠：巴塞罗那力挫曼城继续领跑 拜仁不敌布拉格斯拉维亚](https://www.8world.com/sports/champions-3363966)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
@@ -2166,18 +1704,6 @@ UEFA Champions League
 
 因凡蒂诺早前曾提出允许私人资本投资 世界杯 足球赛的计划，但有关方案最终搁置，并引发强烈批评。尽管面对争议，因凡蒂诺仍获得不少足协支持。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
-
 標籤：东亚足球联合会、国际足球联合会、FIFA、因凡蒂诺、Gianni Infantino、连任
 
 > 原文出處：[东亚足联十成员中八个表态 支持国际足联主席因凡蒂诺寻求连任](https://www.8world.com/sports/china-north-korea-back-infantino-for-re-election-as-fifa-boss-3363596)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
@@ -2194,18 +1720,6 @@ UEFA Champions League
 
 菲奥伦蒂那队球员希门尼斯（Alex Jimenez）在对垒卡利亚里队的比赛中带球前进。照片摄于12月7日。（图：美联社）
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
-
 標籤：Italy Serie A、意甲
 
 > 原文出處：[意甲：菲奥伦蒂那击退卡利亚里](https://www.8world.com/sports/serie-a-3363276)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
@@ -2219,18 +1733,6 @@ UEFA Champions League
 西班牙甲组足球联赛消息：塞维利亚以6比1，轻取马拉加。
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F14%2Fistock-1417647975.jpg%3Fitok%3Dz59WaTI0&q=75)
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
 標籤：西甲、LaLiga
 

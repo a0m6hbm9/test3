@@ -398,6 +398,118 @@
 
 
 ---
+### 川習會前夕　美貿易代表：不會因中國威脅對晶片管制讓步
+
+*2026-12-14 02:18*
+
+（中央社華盛頓13日綜合外電報導）美國貿易代表葛里爾（Jamieson Greer）淡化中國揚言對美方晶片管制採取報復措施的威脅，強調美方即便尋求穩定的對中關係，也絕不犧牲國安。
+
+彭博（Bloomberg News）報導，葛里爾接受美國廣播公司（ABC）節目「本週」（This Week）訪問，被問及中國反制美方出口管制的風險時，他表示：「每當任何國家做了中國不喜歡的事情，中國總是喜歡採取報復措施。」
+
+葛里爾表示，中國是重要國家，美方希望與北京打交道，同時致力「盡量減少報復事件」。
+
+他說：「但我們也必須保護國家安全。因此，針對人工智慧（AI）技術體系最核心的關鍵技術，我們已推進關於走私與遠端存取的規範，這麼做非常重要。」
+
+美國總統川普（Donald Trump）與中國國家主席習近平預計在邁阿密20國集團（G20）領袖峰會期間會晤，並於15日共進晚餐。
+
+美國官員表示，他們預期美國國會對出口管制措施的審查，不會對雙方會談造成任何影響。
+
+葛里爾指出，美中可在農產品等非敏感商品貿易領域找到適合的合作空間，同時避開較敏感的出口商品，以及存在對抗性競爭的領域。
+
+他說：「我們將把重點放在非敏感商品貿易上，而對於敏感商品，我們就會實施管制。」
+
+他還補充，技術管制能採取動態調整，隨著某些技術不再那麼尖端，且隨時間過去變得不那麼敏感，可以逐步放寬管制。（編輯：洪培英）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：葛里爾、美國廣播公司、人工智慧、彭博、習近平、川普、中國、20國集團
+
+> 原文出處：[川習會前夕　美貿易代表：不會因中國威脅對晶片管制讓步](https://www.cna.com.tw/news/aopl/202612143002.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 美民主黨眾議員：將索取盧比歐有關黃仁勳機密備忘錄
+
+*2026-12-14 01:37*
+
+（中央社華盛頓13日綜合外電報導）美國民主黨籍聯邦眾議員海姆斯表示，他將要求政府提供國務卿盧比歐先前傳閱的一份機密情報備忘錄，其內容曾就輝達執行長黃仁勳與中國女商人黃樂的關係提出警告。
+
+彭博（Bloomberg News）報導，海姆斯（Jim Himes）預計出任美國聯邦眾議院情報委員會主席，他是在接受美國哥倫比亞廣播公司（CBS）節目「面對全國」（Face the Nation）時做出上述發言。
+
+海姆斯強調：「我們將要求政府提供這份備忘錄，如果被拒絕，我們將發出傳票索取。」
+
+他說：「我們必須了解，今年3月盧比歐（Marco Rubio）就（黃仁勳與黃樂的）這段關係提出警告時，政府掌握了什麼情況。」（編譯：洪培英）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：黃樂、盧比歐、輝達、哥倫比亞廣播公司、黃仁勳、彭博
+
+> 原文出處：[美民主黨眾議員：將索取盧比歐有關黃仁勳機密備忘錄](https://www.cna.com.tw/news/aopl/202612143001.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 中國官媒：習近平抵達邁阿密　準備出席G20峰會
+
+*2026-12-14 00:58｜洪培英*
+
+中國官媒：習近平抵達邁阿密 準備出席G20峰會
+
+（中央社邁阿密13日綜合外電報導）中國中央電視台報導，中國國家主席習近平今天已抵達美國佛羅里達州，準備出席明後天將在邁阿密舉行的20國集團（G20）領袖峰會，並與美國總統川普（Donald Trump）會晤。
+
+全球兩大經濟體的領袖預計在G20峰會場邊舉行會談。中國官方媒體稍早報導，習近平本次出訪美國，是由外交部長王毅與國務院副總理何立峰等高層官員陪同。（編譯：）1151214
+
+G20峰會前夕 澤倫斯基籲盟友勿忽視俄軍攻擊
+
+日相高市啟程訪美 是否在G20與川普對話受矚目
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：美國、習近平、川普、王毅、中國、G20峰會、20國集團
+
+> 原文出處：[中國官媒：習近平抵達邁阿密　準備出席G20峰會](https://www.cna.com.tw/news/aopl/202612140002.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 「天外奇蹟」真實版　600顆氣球載彩色小屋加州升空
 
 *2026-12-13 23:12｜陳正健*
@@ -571,82 +683,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 > 原文出處：[駐南非代表陳瑩莉履新 僑界盼深化雙邊交流](https://www.cna.com.tw/news/aipl/202612130163.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 台中南屯民宅遭車衝撞、丟鞭炮釀火警　2嫌羈押禁見
-
-*2026-12-13 22:14｜更新：2026-12-13 22:21｜郝雪卿*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1544x900_wmkn_0_C20261213003007.jpg&q=75" alt="台中市南屯區某民宅日前遭車輛衝撞大門，再被丟擲鞭炮致民宅起火，台中地檢署指揮市警局第四分局將2名涉案男子拘提到案，13日向台中地方法院聲請羈押並禁止接見、通信獲准。（讀者提供）中央社記者郝雪卿傳真 115年12月13日"></div><p align="center"><em>台中市南屯區某民宅日前遭車輛衝撞大門，再被丟擲鞭炮致民宅起火，台中地檢署指揮市警局第四分局將2名涉案男子拘提到案，13日向台中地方法院聲請羈押並禁止接見、通信獲准。（讀者提供）中央社記者郝雪卿傳真 115年12月13日</em></p>
-
-（中央社記者 郝雪卿 台中13日電）台中地檢署接獲市警局第四分局通報，南屯某民宅日前遭人駕車衝撞大門、丟擲鞭炮致民宅起火，導致屋內2人跳樓逃生受傷。2涉案男子拘提到案，檢方今天向台中地院聲押獲准。
-
-台中地方檢察署今晚發布新聞稿說明，接獲台中市警察局第四分局通報，指稱南屯區某民宅遭車輛衝撞大門，檢方對此高度重視，昨天深夜指派檢察官拘提吳姓男子、蔡姓男子等2人到場。
-
-中檢表示，檢察官今天訊問後，認被告2人均涉犯公共危險、恐嚇危害安全、毀損及傷害等罪嫌，犯罪嫌疑重大，且有逃亡、湮滅證據及勾串共犯或證人之虞，向台中地方法院聲請羈押並禁止接見、通信獲准。
-
-中檢指出，經查，吳姓被告疑因與他人有債務糾紛，夥同蔡姓被告於12月10日凌晨，前往南屯區一處民宅，被告2人先駕車衝撞民宅鐵捲門，再扔擲鞭炮，致該民宅內紙箱、衣物等物品起火燃燒，造成屋內2人跳樓逃生時受傷。
-
-中檢重申對暴力行為零容忍一貫立場，呼籲民眾處理債務糾紛應循合法途徑處理，任何人不得以暴力、恐嚇手段討債。檢方將持續釐清案情，對危害民眾生命、身體及居住安全的暴力犯罪，依法嚴查速辦。（編輯：蕭博文）1151213
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：台中地方檢察署、南屯區、台中地方法院、台中市警察局第四分局
-
-> 原文出處：[台中南屯民宅遭車衝撞、丟鞭炮釀火警　2嫌羈押禁見](https://www.cna.com.tw/news/asoc/202612130162.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 台鐵南迴線跳電 EMU3000卡隧道啟動公路接駁
-
-*2026-12-13 21:49｜余曉涵*
-
-台鐵南迴線跳電 EMU3000卡隧道啟動公路接駁
-
-（中央社記者台北13日電）台鐵今天晚間指出，因南迴線大武至瀧溪間電車線不明原因發生跳電，導致428次EMU3000自強號列車暫停於隧道內，目前已由台東開行柴電機車前往救援。
-
-台鐵官網表示，南迴線大武至瀧溪間由於電力設備故障，該區間路線暫時不通，上、下行列車均有延誤，受影響車站包含大武站、瀧溪站。
-
-台鐵指出，今天晚間7時10分大武至瀧溪間電車線不明原因發生跳電，428次EMU3000自強號列車停於該區間，電力單位已前往現場查看。
-
-台鐵說，由台東開行柴電機車前往救援，台鐵已成立二級緊急應變小組，晚間7時50分起大武至瀧溪間啟動公路接駁。（編輯：李亨山）1151213
-
-台鐵南港站公共鋼琴啟用 讓藝文走入日常生活
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：台鐵、台東、南迴線、自強號
-
-> 原文出處：[台鐵南迴線跳電 EMU3000卡隧道啟動公路接駁](https://www.cna.com.tw/news/ahel/202612130160.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1037,136 +1073,6 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 標籤：菊陽町、熊本縣、李奇嶽、台積電、日本
 
 > 原文出處：[台積電進駐熊本　台灣居民增逾11倍帶動房價漲](https://www.cna.com.tw/news/aopl/202612130143.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 日相高市啟程訪美　是否在G20與川普對話受矚目
-
-*2026-12-13 18:09｜楊惟敬*
-
-（中央社東京13日綜合外電報導）日本首相高市早苗為了出席20國集團（G20）峰會，今晚搭乘政府專機從東京羽田機場出發飛往美國邁阿密（Miami），並尋求在此行與美國總統川普對話的機會。
-
-共同社、「日本經濟新聞」報導，白宮12日公布川普（Donald Trump）的行程未包含與高市舉行領袖會談。因此高市將尋求與川普短暫對話的機會。
-
-報導指出，若美日領袖得以對話，可能會提及日本的國防預算（防衛費）。
-
-高市在訪美之前，已經於11日先行公布2027年起，為期5年的國防預算計畫，目標是在2032年3月前，將年度國家安全相關支出提高至國內生產毛額（GDP）的3%。
-
-高市當時指出，日本政府未來5年將投入66.3兆日圓（約4110億美元）用於國防，較現行5年期計畫編列的43兆日圓大幅增加。
-
-美國今年主辦的G20峰會將於美東時間14日到15日登場，議題預料包含能源、人工智慧（AI）、國際貿易等。
-
-高市預計在這場會議說明，日本在加強供應鏈韌性與穩定能源供應的措施。
-
-她從機場出發前，在首相官邸向媒體強調，「將呼籲強化供應鏈韌性，以及國際社會協調因應的必要性」。
-
-歐洲的領袖也預計參加這次G20峰會。歐盟目前正在研議對歐洲製電動車（EV）等產品提供優惠措施，日本組裝的汽車恐怕會被排除在優惠對象之外。（編譯： 楊惟敬 ）1151213
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：邁阿密、人工智慧、國防預算、美國、高市早苗、川普、日本、G20峰會、20國集團
-
-> 原文出處：[日相高市啟程訪美　是否在G20與川普對話受矚目](https://www.cna.com.tw/news/aopl/202612130140.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 聯合國通過贊成成立新工作小組　加強查核生物武器
-
-*2026-12-13 17:59｜張正芊*
-
-（中央社日內瓦12日綜合外電報導）聯合國（UN）所有成員國今天開會通過贊成成立1個新的工作小組，來查核1975年生效的「禁止生物武器公約」各締約國遵守情況，為加強把關生物武器開啟大門。
-
-法新社報導，「禁止生物武器公約」（Biological Weapons Convention，BWC）是首個針對某類別大規模毀滅性武器要求全面禁止的多邊裁軍條約，目前有189個締約國，但始終缺乏查核機制。
-
-1個工作小組過去4年來持續討論強化這份公約的方法，並於7日起在瑞士日內瓦召開最後1次會議，為工作畫下句點。
-
-小組提出的最終報告今天在聯合國獲得共識通過，當中贊成成立1個不限名額工作小組（OEWG）來強化遵約與查核。
-
-根據通過的報告內容，為了「建立對遵約情形的信心，以及偵測和嚇阻違約行為」，這個新工作小組將負責提出具體建議，「包括可能具有法律約束力的措施」。
-
-報告指出，新工作小組在過程中應考量「與生物武器的製劑、毒素、製造設備及投放工具有關的研發、生產、儲存、取得及持有」等活動；此外從2028到2031年，各締約國每年應安排20天與小組開會。
-
-聯合國秘書長古特瑞斯（Antonio Guterres）在今天會議開幕致詞時警告，生物武器可能引發「讓世界永遠無法復原的浩劫」，尤其是生物科技的發展正受惠於人工智慧（AI）而加速前進。目前運用AI強化的生物武器仍在公約禁止之列。
-
-接下來「禁止生物武器公約」締約國將在14至16日於聯合國日內瓦辦事處開會，最新提案則預定在明年舉行的下屆公約檢討會議通過。這項會議通常每5年舉行一次，是公約的重要會議。（編譯： 張正芊 ）1151213
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：人工智慧、古特瑞斯、聯合國
-
-> 原文出處：[聯合國通過贊成成立新工作小組　加強查核生物武器](https://www.cna.com.tw/news/aopl/202612130139.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 美官員：沙烏地承認以色列前　不會與沙國敲定核能協議
-
-*2026-12-13 17:52｜高照芬*
-
-（中央社華盛頓12日綜合外電報導）川普政府一名官員本週重申，除非沙烏地阿拉伯承認以色列，否則美國與沙國分享核能技術的協議不會定案。
-
-路透社報導，美國總統川普（Donald Trump）自7月以來一再表示，除非沙烏地加入美國斡旋促成的「亞伯拉罕協議」（Abraham Accords），否則美國不會與沙國達成技術共享協議。多個阿拉伯國家已透過「亞伯拉罕協議」與以色列建立關係。
-
-不過，川普這項要求未被納入其政府8月提交國會的所謂「123協定」（123 Agreement）文本中，因此令人不確定這項要求是否仍然有效。
-
-「123協定」是美國法律中為促進與他國間進行和平核能合作所建、具備約束力的法律架構，法源是美國「1954年原子能法」。
-
-美國聯邦參議院8日否決一項旨在阻擋「123協定」的決議案。多位民主黨人士指出，這項協議可能引發中東核武競賽，而民主黨將於明年1月掌控國會。
-
-一名美國官員11日晚間表示，在沙烏地加入「亞伯拉罕協議」之前，美國與沙國不會進行核能技術協議的最後一道程序，也就是交換外交照會。
-
-這名官員說：「這項協議最後將由川普總統批准，但最終敲定取決於沙烏地是否加入『亞伯拉罕協議』。」這番談話最先由「華爾街日報」（The Wall Street Journal）披露。
-
-沙烏地尚未簽署「亞伯拉罕協議」，因為沙國要求在承認以色列之前，必須先確立一條不可逆轉的巴勒斯坦建國進程。關於上述說法，沙國駐美大使館未立即回應置評要求。
-
-沙國王儲穆罕默德．沙爾曼（Mohammed bin Salman）曾表示，沙烏地不希望擁有核武，但若區域競爭對手伊朗擁有核武，沙國也會尋求取得核武。（譯者： 高照芬 /核稿：陳正健）1151213
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：亞伯拉罕協議、華爾街日報、美國、沙烏地阿拉伯、以色列、川普
-
-> 原文出處：[美官員：沙烏地承認以色列前　不會與沙國敲定核能協議](https://www.cna.com.tw/news/aopl/202612130138.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2185,3 +2091,77 @@ AI疑慮與升息預期夾擊 美股收盤盡墨道瓊跌逾1500點
 標籤：費城半導體指數、那斯達克指數、標準普爾500指數、道瓊工業指數
 
 > 原文出處：[科技股跌深反彈　美股多數收紅](https://www.cna.com.tw/news/afe/202612120010.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 英國經濟成長停滯　歐股承壓收黑
+
+*2026-12-12 01:19｜徐睿承*
+
+（中央社倫敦11日綜合外電報導）受英國10月經濟成長意外停滯影響，歐洲股市今天收黑。
+
+倫敦FTSE 100指數下跌86.40點或0.79%，收在10790.92點。
+
+法蘭克福DAX指數下跌289.45點或1.13%，收在25315.60點。
+
+巴黎CAC 40指數下跌30.52點或0.37%，收在8230.29點。（編譯：）1151212
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：英國、法蘭克福、歐洲股市、倫敦、巴黎
+
+> 原文出處：[英國經濟成長停滯　歐股承壓收黑](https://www.cna.com.tw/news/afe/202612120002.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 輝達股價跌破黃仁勳復職前價位　市場疑慮加深
+
+*2026-12-11 23:13｜陳正健*
+
+輝達股價跌破黃仁勳復職前價位 市場疑慮加深
+
+（中央社紐約11日綜合外電報導）在外界對輝達（Nvidia）執行長黃仁勳與一名疑似中國間諜有染的疑慮加深之際，輝達股價今天跌破黃仁勳復職前的價位，延續近期跌勢。
+
+法新社報導，在格林威治時間14時45分左右，輝達股價下跌0.4%，報125.14美元，稍早曾一度跌破124美元。
+
+在黃仁勳意外回任執行長前的那個週五（11月20日），輝達收在125.53美元。（編譯：）1151211
+
+美民主黨眾議員：將索取盧比歐有關黃仁勳機密備忘錄
+
+美加強管制輝達晶片 專家籲台灣AI供應鏈正視地緣政治風險
+
+Anthropic示警自動化研發風險 批科技巨頭不懂AI本質
+
+黃仁勳再赴國會閉門聽證會 美議員批晶片供應鏈保護漏洞百出
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：中國間諜、輝達
+
+> 原文出處：[輝達股價跌破黃仁勳復職前價位　市場疑慮加深](https://www.cna.com.tw/news/afe/202612110292.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準

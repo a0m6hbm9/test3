@@ -22,7 +22,7 @@
 
 曾任杂志编辑、现为支持爱子公主继承皇位运动成员的木俣正刚（Seigo Kimata）说，这场运动需要更多人参与，尤其是年轻一代，以推动修改皇位继承法律。 他认为，这是日本改变现状的机会，也让社会重新关注性别不平等，以及政治人物忽视民意等问题。 上久保诚人则指出，高市政府能够轻易修改《皇室典范》，说明相关法律并非不能改变，相关修订甚至可能让爱子公主有朝一日成为日本女天皇。 自民党资深议员森山裕（Hiroshi Moriyama）也透露，部分自民党议员在修订《皇室典范》后与选民会面时，曾接获爱子公主支持者的投诉。 集会组织者久保田贞夫（Sadao Kubota）则认为，支持爱子公主继承皇位的集会人数增加，反映民众对政治人物未能回应社会诉求感到不满。 他说，重要的是深入讨论皇室对日本及日本人民所具有的意义。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1312aiko2.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F1312aiko2.jpg%3Fitok%3DBWp8y9qo&q=75)
 
 12月5日，示威者在东京集会，要求允许爱子公主继承日本皇位。（图：Anadolu）
 
@@ -46,7 +46,7 @@
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/ashr-07.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fashr-07.jpg%3Fitok%3Dg7HAZE9a&q=75)
 
 在新加坡国际青少年羽球系列赛的一场表演赛中，新加坡律政部长兼内政部第二部长唐振辉（中）与印尼前世界冠军Mohammad Ahsan搭档出赛；南洋理工大学的研究人员利用人工智能技术对他们的动作进行了分析。（图：0G SINGAPORE/YB EVENTS & SPORTS）
 
@@ -56,7 +56,7 @@
 
 南大研究团队拍摄了这场表演赛的画面，利用人工智能分析球员的移动速度、击球方式、跑动范围，以及双打搭档之间的站位。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/ashr6919.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fashr6919.jpg%3Fitok%3DckgSEcmG&q=75)
 
 南洋理工大学研究团队通过人工智能分析进行了3D重现。该系统不仅能识别出每一拍由哪位球员击出以及击球类型，还能追踪每位球员的移动速度、场地覆盖范围，以及他们与搭档之间的站位情况。（图：0G SINGAPORE/YB EVENTS & SPORTS）
 
@@ -88,7 +88,7 @@
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1312casino.jpg?w=800&ssl=1&quality=70)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1312casino.jpg%3Fitok%3D4mn1k1lA&q=75)
 
 截至今年11月30日，柬埔寨当局已吊销22家赌场执照，并暂停另外27家赌场营业。这些赌场被指涉及网络诈骗活动。（图：柬华日报）
 
@@ -114,7 +114,7 @@
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/boys_arrested_for_stealing_motorbike.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fboys_arrested_for_stealing_motorbike.jpg%3Fitok%3DfbLtAtXJ&q=75)
 
 三名少年为了兜风，涉嫌在盛港偷走一辆摩托车。（图：Facebook/SGRV FRONT MAN）
 
@@ -158,7 +158,7 @@
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_233713.png?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_233713.png%3Fitok%3DuyxywxhL&q=75)
 
 马来西亚政府把柴油补贴范围扩大至宗教、慈善与福利组织，以减少这些组织的燃油开销，同时上调执法津贴以防纰漏。
 
@@ -194,7 +194,7 @@
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1312twn.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1312twn.jpg%3Fitok%3DZUVIExjM&q=75)
 
 陈姓女宫主涉嫌假借神佛与过世家人附身等名义，对信徒谎称捐献金钱可保家人平安。（图：ETtoday新闻云）
 
@@ -222,7 +222,7 @@
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/untitled_design_13.png?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Funtitled_design_13.png%3Fitok%3DF6yt8h0B&q=75)
 
 七男四女因涉嫌充当诈骗集团的钱骡，协助诈骗集团洗钱，将在明天（14日）起陆续被控上庭。（图：新加坡警察部队）
 
@@ -248,7 +248,7 @@ Sgcarmart目前尚未发现相关资料遭滥用的证据，但仍提醒会员�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/02/2025-07-02_19h00_30.png?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F02%2F2025-07-02_19h00_30.png%3Fitok%3Dc1PpUa2D&q=75)
 
 Sgcarmart和MyCarForum共用的会员资料库遭入侵，会员的住址和车牌号码等个人资料可能外泄。（示意图：iStock）
 
@@ -284,7 +284,7 @@ Sgcarmart表示，公司在发现事件后立即采取措施控制事态，并�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1312ballon.jpeg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1312ballon.jpeg%3Fitok%3DbjYhff2J&q=75)
 
 网红米歇尔·卡雷（Michelle Khare）进行挑战，利用609个氦气球让一间房子升空，尝试打破氦气球飞行时间世界纪录，不过最终挑战失败。（图：纽约时报）
 
@@ -346,7 +346,7 @@ Punggol Digital District
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_yio_little_beginning.png?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_yio_little_beginning.png%3Fitok%3DJ9VRjddP&q=75)
 
 杨厝港在“杨厝港日”活动上推介新生儿家庭援助计划。图为活动宣传海报。（图：Facebook/Yio Chu Kang）
 
@@ -382,7 +382,7 @@ Punggol Digital District
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/fdz_9931.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Ffdz_9931.jpg%3Fitok%3Dv95Bk7Dl&q=75)
 
 砂拉越政党联盟在州选中横扫77席，以压倒性优势继续执政。（图：CNA）
 
@@ -402,7 +402,7 @@ Punggol Digital District
 
 不过，阿旺阿兹曼提醒，砂盟大胜并不意味着联邦政府就会接受砂拉越的所有诉求。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/936038064_4612514228996032_8698160843084071341_n.jpeg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F936038064_4612514228996032_8698160843084071341_n.jpeg%3Fitok%3DgmbyuWmQ&q=75)
 
 砂拉越民主行动党主席张健仁走访选区，向选民谢票。（图：Facebook/@Chong Chieng Jen）
 
@@ -416,7 +416,7 @@ Punggol Digital District
 
 阿旺阿兹曼也指出，民行党在城市选民中依然有一定的支持度，尤其是在权力制衡、行政透明度及地方社区事务等议题上。不过，诗巫和美里的选举结果显示，民行党已不能再把城市及华裔占多数选区的支持视为理所当然。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/fdz_0129.jpg?w=800&ssl=1&quality=65)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Ffdz_0129.jpg%3Fitok%3DEpsaNNgF&q=75)
 
 砂拉越总理阿邦佐哈里（Abang Johari Openg，中）在古晋举行的选举成绩之夜活动上召开记者会。（图：CNA）
 
@@ -430,7 +430,7 @@ Punggol Digital District
 
 马国第16届全国大选最迟须于2028年2月举行。在2022年的全国大选中，砂盟赢得砂拉越31个国会议席中的23席。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_224717.png?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_224717.png%3Fitok%3DfiSIur5S&q=75)
 
 砂拉越古晋（Kuching）街头悬挂着砂拉越政党联盟（GPS）的旗帜。（图：CNA）
 
@@ -616,7 +616,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 一名56岁男子失踪，警方呼吁公众提供线索，协助寻找他的下落。警方今天（13日）发文告说，56岁的Rosli Bin Hakim最后一次被人看见，是在昨天（12日）晚上9点，地点是宏茂桥10道第406座组屋附近。他当时身穿黑色T恤和黑色裤子，脚穿黑色鞋子，头戴黑色帽子。知情人士可拨打警方热线1800-255-0000，或通过警方网站（www.police.gov.sg/i-witness）提供线索。所有信息将严格保密。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/rosli_bin_hakim_missing_man.png?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Frosli_bin_hakim_missing_man.png%3Fitok%3D07dU4wfM&q=75)
 
 56岁的Rosli Bin Hakim最后一次被人看见，是在昨天（12日）晚上9点，地点是宏茂桥10道第406座组屋附近。（图：新加坡警察部队）
 
@@ -696,7 +696,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/07/screenshot_2026-11-07_194502.png?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F07%2Fscreenshot_2026-11-07_194502.png%3Fitok%3DZpuxoDAb&q=75)
 
 马来西亚首相安华。（图：Facebook/Anwar Ibrahim）
 
@@ -734,7 +734,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_214700.png?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_214700.png%3Fitok%3Dp_PQhlnM&q=75)
 
 印度尼西亚一架军用直升机在西爪哇省坠毁。（图：X/RadioElshinta）
 
@@ -766,7 +766,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_171746.png?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_171746.png%3Fitok%3DKPfNAgsf&q=75)
 
 马来西亚柔佛州陆路交通局取缔非法赛车活动。（图：Facebook / JPJ Johor）
 
@@ -804,7 +804,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/image_20261213170537_290_2.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fimage_20261213170537_290_2.jpg%3Fitok%3DfEcZUacY&q=75)
 
 网贷公司遭曝光后变本加厉扬言烧屋。（图：星洲日报）
 
@@ -832,7 +832,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 李文彬计划下星期派助理前往武吉阿曼警察总部，致函全国总警长，要求警方尽快逮捕涉案跑腿，以起到阻吓作用，防止类似事件再次发生。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/fe32d73c-4241-4509-b1fc-30247f8412a6.png?w=800&ssl=1&quality=75" alt="马国单亲妈妈在狮城求职被骗 家人遭恐吓住家被泼漆"></div><p align="center"><em>马国单亲妈妈在狮城求职被骗 家人遭恐吓住家被泼漆</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Ffe32d73c-4241-4509-b1fc-30247f8412a6.png%3Fitok%3Dg3y2FbXL&q=75" alt="马国单亲妈妈在狮城求职被骗 家人遭恐吓住家被泼漆"></div><p align="center"><em>马国单亲妈妈在狮城求职被骗 家人遭恐吓住家被泼漆</em></p>
 
 標籤：网贷骗局、变本加厉、扬言烧屋、恐吓信、泼漆、人生安全威胁、投掷汽油弹
 
@@ -854,7 +854,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_164516.png?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_164516.png%3Fitok%3DUXXjmqwl&q=75)
 
 菲律宾发生一起涉及2亿菲律宾比索（约405万新元）的运钞车抢劫案。（图：马尼拉公报）
 
@@ -920,7 +920,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1312klang.jpeg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1312klang.jpeg%3Fitok%3DMGMItI-E&q=75)
 
 警员和消防员合力摇晃轿车，唤醒在车内熟睡的男子。（图：光华日报）
 
@@ -948,7 +948,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/c3ee420d-da26-4d54-9f6b-f93ee9cb4877.png?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fc3ee420d-da26-4d54-9f6b-f93ee9cb4877.png%3Fitok%3D9DZsEsGI&q=75)
 
 韩籍男子试图驾车逃跑，最终被警方追踪逮捕。（图：曼谷邮报）
 
@@ -996,7 +996,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/29/whatsapp_image_2026-08-28_at_11.30.52_pm_1.jpeg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F29%2Fwhatsapp_image_2026-08-28_at_11.30.52_pm_1.jpeg%3Fitok%3DTpi_5nOP&q=75)
 
 马来西亚跨境德士在万山街德士站等候载客。（图：叶衍娴）
 
@@ -1032,7 +1032,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_154642.png?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_154642.png%3Fitok%3Dp3-XcFpi&q=75)
 
 泰国曼谷的空气污染预计加剧，曼谷市政府呼吁政府机构、私人企业和教育机构考虑在明天和后天（14日和15日）安排员工居家办公。
 
@@ -1140,7 +1140,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_181708.png?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_181708.png%3Fitok%3Db9E66kWh&q=75)
 
 梁杰财的家人从中国抵达美国。（图：极目新闻）
 
@@ -1172,7 +1172,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/image_20261213164649_286_2.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fimage_20261213164649_286_2.jpg%3Fitok%3DU42xNwGQ&q=75)
 
 印度八岁女童惨遭奸杀，两嫌犯落网另一人被警方击毙。（图：NDTV）
 
@@ -1216,7 +1216,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t141610z_2011314774_rc276paq9iwi_rtrmadp_3_serbia-blast.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-12t141610z_2011314774_rc276paq9iwi_rtrmadp_3_serbia-blast.jpg%3Fitok%3DaqX3iJb0&q=75)
 
 塞尔维亚首都贝尔格莱德的军工炸药厂发生猛烈爆炸。（图：路透社）
 
@@ -1252,7 +1252,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 在纽约布鲁克林，数百名民众聚集在事发地铁站外，梁杰财的亲属及纽约州议员也到场悼念。月台铁柱上插满了鲜花寄托哀思。 现场搭起临时舞台，摆放梁杰财面带微笑的黑白遗照、蜡烛及多个白色花圈。不少民众手持写有“我们都是梁杰财”和“为梁杰财伸张正义”等字眼的标语，也有人在地铁站周围摆放鲜花、照片及食物，表达哀思。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-13t000607z_767394527_rc2l6pa2bcw8_rtrmadp_3_usa-crime-new-york.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-13t000607z_767394527_rc2l6pa2bcw8_rtrmadp_3_usa-crime-new-york.jpg%3Fitok%3DHN8JI7Au&q=75)
 
 梁杰财的表弟吴继明（右）到场悼念，呼吁民众团结一致。（图：路透社）
 
@@ -1280,7 +1280,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-11t170725z_505507514_rc2t5pag91v9_rtrmadp_3_russia-putin.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-11t170725z_505507514_rc2t5pag91v9_rtrmadp_3_russia-putin.jpg%3Fitok%3D0vpYOQ5E&q=75)
 
 美国总统特朗普表示，俄罗斯总统普京将通过视频连线方式，参加二十国集团领导人峰会。
 
@@ -1312,7 +1312,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/ap26346802405413.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fap26346802405413.jpg%3Fitok%3DEW-lF7QD&q=75)
 
 美国副总统万斯指全球主义时代已经结束，并敦促美国企业高管优先聘用国内工人，而不是外国劳工。
 
@@ -1348,7 +1348,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/image-92230bc9.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fimage-92230bc9.jpg%3Fitok%3D5FoplXXR&q=75)
 
 悉尼两名年轻男子出席音乐节时，疑似因为吸食过量毒品而丧命。（图：澳洲广播公司)
 
@@ -1386,7 +1386,7 @@ Facebook专页SG Road Vigilante发布的多张照片显示，一辆深灰色汽�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/32bc7d11-b047-4e47-b506-ced253d33b93.png?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F32bc7d11-b047-4e47-b506-ced253d33b93.png%3Fitok%3D7vjgs5Ea&q=75)
 
 枪击案后，人们在密尔沃基伊斯兰宣教中心外的抗议活动中相互安慰。(图：美联社）
 

@@ -12,19 +12,19 @@
 
 員工在菜園裡忙著採收，車板上堆了滿滿高麗菜，本來要開放給民眾自採，但因土壤太濕擔心安危，才改由員工採收便宜販售，后里區高麗菜園老闆說：「要趕快把它處理掉，我少賺一點，趕快賣給這些鄉親。」高麗菜價跌，農民開放自採或便宜販售，不只省了運送成本，也讓民眾體驗農夫樂趣，一舉兩得。
 
-![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB-5dk1h7La0%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjixcTpf44to%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSUAm6pej7us%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/rfrqrJy2KAw/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
 
-![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111601.jpg)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111601.jpg&q=1)
 
-![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111599.jpg)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111599.jpg&q=75)
 
-![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111598.jpg)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111598.jpg&q=75)
 
 標籤：高麗菜、價跌、自採
 
@@ -50,19 +50,19 @@
 
 不只球迷有福氣，也是Team Taiwan的重要契機。備戰明年11月登場的12強賽，要力拚衛冕，更要爭奧運資格。最強假想敵提前送上眼前，不論前線作戰、後勤情蒐，都得好好把握。
 
-![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB-5dk1h7La0%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjixcTpf44to%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSUAm6pej7us%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/rfrqrJy2KAw/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
 
-![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111599.jpg)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111599.jpg&q=75)
 
-![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111598.jpg)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111598.jpg&q=75)
 
-![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111597.jpg)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111597.jpg&q=75)
 
 標籤：棒球、主帥、台日國際交流賽
 
@@ -88,19 +88,19 @@
 
 非當事律師黃柏榮說：「有沒有散布的情況下，在精神慰撫金的考量就會不一樣，所以在如果說有散布的情形，通常應該是會判賠比較多。」，偷拍案涉及台北市府多個單位，當事人捍衛自身權益尋求幫助，一次次的說明都得再次揭開傷疤，只希望相關單位給個交代，讓這些傷口慢慢癒合。
 
-![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB-5dk1h7La0%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjixcTpf44to%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSUAm6pej7us%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/rfrqrJy2KAw/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
 
-![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111579.jpg)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111579.jpg&q=75)
 
-![](https://www.cts.com.tw/data/images/86/91/eb/05/8691eb05ae7ce451b7152f7a624dff4c.webp)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F86%2F91%2Feb%2F05%2F8691eb05ae7ce451b7152f7a624dff4c.webp&q=1)
 
-![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111598.jpg)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111598.jpg&q=75)
 
 標籤：護理長、湮滅證據、醫檢師
 
@@ -126,19 +126,19 @@ JTBC新聞台記者說：「南韓國家情報院表示，正在確認金主愛�
 
 北韓9日和10日，連續兩天從平壤，朝朝鮮半島東部海域，發射多枚短程彈道飛彈，分析認為，北韓可能是抗議美韓核協商小組，重申北韓無核化原則，也可能是在G20前夕，展現核彈技術能力。
 
-![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB-5dk1h7La0%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjixcTpf44to%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSUAm6pej7us%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/rfrqrJy2KAw/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
 
-![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111597.jpg)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111597.jpg&q=75)
 
-![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111588.jpg)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111588.jpg&q=75)
 
-![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111587.jpg)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111587.jpg&q=75)
 
 標籤：飛彈、北韓、核彈、G20
 
@@ -164,17 +164,17 @@ JTBC新聞台記者說：「南韓國家情報院表示，正在確認金主愛�
 
 另外賴清德19日，也預計在黨中央舉行策略營，將召集包括台中市新竹縣等，6個縣市的首長當選人，安排現任首長分享施政經驗之餘，也協助新科首長在就職前熟悉市政運作，並藉此強化中央地方的政策協調，九合一選戰落幕幾家歡樂幾家愁，綠營重整旗鼓蓄勢待發。
 
-![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB-5dk1h7La0%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjixcTpf44to%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSUAm6pej7us%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/rfrqrJy2KAw/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
 
-![](https://www.cts.com.tw/data/images/news/photo/cna/202612/202612133111594.jpg)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612133111594.jpg&q=75)
 
-![](https://www.cts.com.tw/data/images/news/photo/cna/202612/202612123111406.jpg)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612123111406.jpg&q=75)
 
 標籤：賴清德、宴請、落選、沈伯洋
 
@@ -198,17 +198,17 @@ JTBC新聞台記者說：「南韓國家情報院表示，正在確認金主愛�
 
 吉貝嶼三心石滬，外垵軍事碉堡遺跡西嶼燈塔，都是澎湖代表景點，觀光業者希望能藉此，讓更多美景被看見，澎湖縣旅遊發展協會理事長陳仁和說：「對於地方的觀光，它還是會有一定的助益，就是有一些小眾的這個景點(會被發現)啊。」，影集帶動話題，透過鏡頭走進島嶼生活，感受在地澎湖風情，。
 
-![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB-5dk1h7La0%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjixcTpf44to%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSUAm6pej7us%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/rfrqrJy2KAw/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
 
-![](https://www.cts.com.tw/data/images/1b/20/71/2b/1b20712b6c850018ff5c4927197b4525.webp)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1b%2F20%2F71%2F2b%2F1b20712b6c850018ff5c4927197b4525.webp&q=75)
 
-![](https://www.cts.com.tw/data/images/news/photo/cna/202610/202610113088667.jpg)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202610%2F202610113088667.jpg&q=75)
 
 標籤：澎湖、宣傳片、台劇、觀光署
 
@@ -230,17 +230,17 @@ JTBC新聞台記者說：「南韓國家情報院表示，正在確認金主愛�
 
 為了紀念牠的離世，Google搜尋引擎打上Panchi，就會發現有卡通Panchi，抱著紅毛猩猩玩偶的愛心圖樣飄落下來，免費線上寵物紀念館Light a Paw，也建立了Panchi專屬空間，已經有4.2萬人次幫牠點燈，加拿大女子職業冰球聯盟賽事中，更特別為PANCHI播出紀念畫面，上面用法文寫著，「永遠留在我們心中」，「渺小的生命，卻留下深刻的印記」，「向逝去的Panchi致上敬意」，Panchi走了，卻永遠留在人們心中。
 
-![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB-5dk1h7La0%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjixcTpf44to%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSUAm6pej7us%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/rfrqrJy2KAw/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
 
-![](https://www.cts.com.tw/data/news/photo/cts/202612/202612123111283.jpg)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612123111283.jpg&q=1)
 
-![](https://www.cts.com.tw/data/news/photo/cts/202612/202612113111145.jpg)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612113111145.jpg&q=75)
 
 標籤：獻花、悼念、Panchi
 
@@ -262,19 +262,19 @@ JTBC新聞台記者說：「南韓國家情報院表示，正在確認金主愛�
 
 至於溫度方面，今(13)日包括白色線的北部、宜蘭，還有綠色線的花東地區，高溫回升到28度左右，不過夜晚到明(14)日，氣溫就像溜滑梯，尤其北部地區低溫來到17度，而且各地低溫都不超過20度。週三氣溫短暫回升到24到26度，週四又會再下降個3度左右。前前後後隨著東北季風的強弱，氣溫變化的很快，尤其北部觀眾朋友，提醒您要隨時留意天氣變化。
 
-![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB-5dk1h7La0%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjixcTpf44to%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSUAm6pej7us%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/rfrqrJy2KAw/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
 
-![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111433.jpg)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111433.jpg&q=75)
 
-![](https://www.cts.com.tw/data/images/news/photo/cna/202612/202612133111431.jpg)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612133111431.jpg&q=75)
 
-![](https://www.cts.com.tw/data/images/news/photo/cna/202612/202612133111429.jpg)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612133111429.jpg&q=1)
 
 標籤：天氣、氣象、華視生活氣象
 
@@ -300,17 +300,17 @@ JTBC新聞台記者說：「南韓國家情報院表示，正在確認金主愛�
 
 子弟兵口風緊不願提前掀底牌，盧秀燕究竟何時才要正式揮軍2028，政壇都在等她25號交接後，親自給出答案。
 
-![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB-5dk1h7La0%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjixcTpf44to%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSUAm6pej7us%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/rfrqrJy2KAw/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
 
-![](https://www.cts.com.tw/data/news/photo/cts/202612/202612093110046.jpg)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612093110046.jpg&q=75)
 
-![](https://www.cts.com.tw/data/news/photo/cts/202612/202612013107370.jpg)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612013107370.jpg&q=1)
 
 標籤：參選、總統、盧秀燕
 
@@ -332,19 +332,19 @@ JTBC新聞台記者說：「南韓國家情報院表示，正在確認金主愛�
 
 13日同樣也安排一整天的文化體驗活動，開放民眾參加，兩天下來透過傳統辦桌和文化體驗，用不同角度感受獨特人文風情，讓紅毛港不再只是觀光景點，更成為鄉親凝聚情感的重要場域。
 
-![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB-5dk1h7La0%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjixcTpf44to%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSUAm6pej7us%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/rfrqrJy2KAw/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
 
-![](https://www.cts.com.tw/data/news/photo/cts/202611/202611153101264.jpg)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611153101264.jpg&q=1)
 
-![](https://www.cts.com.tw/data/news/photo/cts/202611/202611153101223.jpg)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611153101223.jpg&q=1)
 
-![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111502.jpg)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111502.jpg&q=75)
 
 標籤：辦桌、高雄、紅毛港、烏魚
 
@@ -366,27 +366,27 @@ JTBC新聞台記者說：「南韓國家情報院表示，正在確認金主愛�
 
 經濟部的「住宅家電汰舊換新節能補助」方案，每台補助 3000 元，購機與舊機回收期限至 2026 年 12 月 31 日 止 ( 申請期限至 2027 年 1 月 31 日止 ) ，搭配財政部貨物稅減徵最高 2000 元，合計最高可享 5000 元補助優惠。
 
-![](https://www.cts.com.tw/data/images/6e/39/2c/e7/6e392ce7504b1a511861dfa975fb18f0.webp)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F6e%2F39%2F2c%2Fe7%2F6e392ce7504b1a511861dfa975fb18f0.webp&q=1)
 
 小蔡電器董事長蔡在隆：「這一次的雙 11 到雙 12 期間，我們大概有 2 成左右的業績成長幅度，冷氣及冰箱部分都可以補助到 5000 元，另外針對其他品牌的指定家電，可以再進行額外補助。」
 
-![](https://www.cts.com.tw/data/images/a3/28/a7/63/a328a7633ec4ce25798698ea50ce673d.webp)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fa3%2F28%2Fa7%2F63%2Fa328a7633ec4ce25798698ea50ce673d.webp&q=75)
 
 看準年底商機，各大通路紛紛祭出不同優惠，小蔡電器則有「舒服分 48 期」優惠方案，主打降低一次性付款壓力。另外每年 9 月至隔年 2 月只要購買冷氣，安裝費用也有 8 折優惠。業者也提供 3 年保固、終身服務等周邊保障，並提醒民眾購買前先確認資格，趁過年前一次換到位！
 
-![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB-5dk1h7La0%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjixcTpf44to%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSUAm6pej7us%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/rfrqrJy2KAw/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
 
-![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111588.jpg)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111588.jpg&q=75)
 
-![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111587.jpg)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111587.jpg&q=75)
 
-![](https://www.cts.com.tw/data/images/news/photo/cna/202612/202612133111594.jpg)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612133111594.jpg&q=75)
 
 標籤：節能補助、小蔡電器、舒服分48期
 
@@ -410,19 +410,19 @@ JTBC新聞台記者說：「南韓國家情報院表示，正在確認金主愛�
 
 而且氣溫部分也要留意，尤其是紅色線的北部和宜蘭，還有綠色線的花東地區，今(13)日雖然溫度回升，但是明(14)日開始氣溫就會溜滑梯，低溫降到17、18度，而且即便週三開始，稍微回升個幾度，幅度也不大，北部和中部低溫，幾乎都不會超過20度，都會是偏濕涼的天氣，而南部則是要留意日夜溫差會比較大。
 
-![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB-5dk1h7La0%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjixcTpf44to%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSUAm6pej7us%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/rfrqrJy2KAw/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
 
-![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111500.jpg)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111500.jpg&q=1)
 
-![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111501.jpg)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111501.jpg&q=1)
 
-![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111499.jpg)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111499.jpg&q=1)
 
 標籤：天氣、氣象、華視生活氣象
 
@@ -448,19 +448,19 @@ JTBC新聞台記者說：「南韓國家情報院表示，正在確認金主愛�
 
 隨著時代轉變，刺繡產業也走向機械化，即便機器刺繡逐漸取代人工，謝玉華沒有放下手中的針線，持續用雙手延續傳統老工藝。
 
-![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB-5dk1h7La0%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjixcTpf44to%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSUAm6pej7us%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/rfrqrJy2KAw/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
 
-![](https://www.cts.com.tw/data/news/photo/cts/202612/202612013107330.jpg)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612013107330.jpg&q=75)
 
-![](https://www.cts.com.tw/data/news/photo/cts/202611/202611103099338.jpg)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611103099338.jpg&q=75)
 
-![](https://www.cts.com.tw/data/news/photo/cts/202611/202611063098242.jpg)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611063098242.jpg&q=75)
 
 標籤：刺繡、手工、斗南、謝玉華
 
@@ -502,17 +502,17 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 鈴木誠也披教士新戰袍 學長達比修有親眼見證
 
-![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB-5dk1h7La0%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjixcTpf44to%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSUAm6pej7us%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/rfrqrJy2KAw/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
 
-![](https://www.cts.com.tw/data/news/photo/cts/202612/202612093110004.jpg)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612093110004.jpg&q=75)
 
-![](https://www.cts.com.tw/data/images/news/photo/cna/202612/202612133111557.jpg)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612133111557.jpg&q=1)
 
 童畫變身布拉格街燈爆紅 純真夢幻被疑AI造假查核認證還清白
 
@@ -526,33 +526,33 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 *2026-09-04 16:57｜華視新聞網*
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/b3/74/04/9c/b374049c4ee736dd81b9972ea131efa3.webp" alt="放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F74%2F04%2F9c%2Fb374049c4ee736dd81b9972ea131efa3.webp&q=75" alt="放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
 
 電源雙雄台達電和光寶科，近期股價表現兩樣情！台達電漲幅壓抑，光寶科卻逆勢大漲，半年來漲幅將近一倍，讓不少台達電投資人感到無奈。資深分析師蔡明翰分析，不同屬性的投資人，就會做出不一樣的選擇，以目前盤勢來看，光寶科適合短線操作，長線還是選擇台達電。
 
 蔡明翰比對台達電和光寶科優勢並指出，台達電是AI電力基礎建設龍頭，台達電護城河較深且廣，盈餘能見度高；光寶科集中於特定強勢產品，盈餘快速改善但波動較大。他進一步解釋，光寶科因為現在基期低，所以相對比較有成長空間，但波動也會因此變大。
 
-![](https://www.cts.com.tw/data/images/56/c9/a7/f7/56c9a7f7eb6f129b5b88145d3ae7c7ec.webp)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F56%2Fc9%2Fa7%2Ff7%2F56c9a7f7eb6f129b5b88145d3ae7c7ec.webp&q=1)
 
 從未來預估獲利成長幅度來看，資料顯示，台達電去年EPS成長幅度是70%，2026年再成長77%，甚至到2027年還有58.5%的成長幅度；光寶科2025年EPS成長幅度是27%，2026年成長52%，2027年成長13.5%。以目前的預估來看，長線來看，台達電是較有成長潛力，光寶科則是反映今年營收的成長。
 
 蔡明翰建議，剛進買進台達電的投資人，若是閒錢這筆資金最好抱到年底，相對來說風險會比較低，如果只是1-2週的時間，短線較難獲利。總結而言，短線可考慮光寶科，長線則建議選擇市占率高且技術層次較佳的台達電。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/9c/dd/bd/bd/9cddbdbd22b3b6add211a92a895eb033.webp" alt="放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75" alt="放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法"></div>
 
-![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB-5dk1h7La0%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjixcTpf44to%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSUAm6pej7us%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/rfrqrJy2KAw/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
 
-![](https://www.cts.com.tw/data/images/08/43/d8/d7/0843d8d77eac5b29a7a20afbc211919d.webp)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75)
 
-![](https://www.cts.com.tw/data/images/4a/bc/7d/19/4abc7d19a49365468cb4b9555476a3d6.webp)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=1)
 
-![](https://www.cts.com.tw/data/images/news/photo/cna/202612/202612133111613.jpg)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612133111613.jpg&q=75)
 
 標籤：台達電、盧燕俐、鈔錢部署
 
@@ -602,19 +602,19 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 從曾經的影子歌后，到如今唱出屬於自己的名字，歲月更迭歌聲依舊，林淑容始終懷抱對音樂的熱愛，唱著屬於自己的故事。
 
-![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB-5dk1h7La0%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjixcTpf44to%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSUAm6pej7us%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/rfrqrJy2KAw/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
 
-![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111465.jpg)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111465.jpg&q=1)
 
-![](https://www.cts.com.tw/data/images/news/photo/cna/202612/202612133111463.jpg)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612133111463.jpg&q=75)
 
-![](https://www.cts.com.tw/data/images/news/photo/cna/202612/202612133111460.jpg)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612133111460.jpg&q=75)
 
 標籤：藝人、歌曲、歌手、華視新聞雜誌、演唱會、歌后、經典
 
@@ -636,19 +636,19 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 主辦單位設置了18個永續展區，要寓教於樂，傳達環境永續、愛護自然生態的理念，現場還有親子設施可以讓家長和小朋友一起同樂，希望能讓大小朋友，在探索萬物同時，一起為環境永續盡一份心力。
 
-![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB-5dk1h7La0%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjixcTpf44to%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSUAm6pej7us%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/rfrqrJy2KAw/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
 
-![](https://www.cts.com.tw/data/news/photo/cts/202602/20260228-1266964.jpg)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75)
 
-![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111602.jpg)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111602.jpg&q=1)
 
-![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111601.jpg)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111601.jpg&q=1)
 
 標籤：宜蘭、環境、博覽會、永續
 
@@ -692,23 +692,23 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 傳施壓幫中國瑞幸咖啡引進台灣？ 鄭正鈐認「收陳情」：從未要求任何機關違法放行
 
-![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB-5dk1h7La0%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjixcTpf44to%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSUAm6pej7us%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/rfrqrJy2KAw/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
 
-![](https://www.cts.com.tw/data/news/photo/cts/202607/202607083053289.jpg)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202607%2F202607083053289.jpg&q=75)
 
 藍白推經部主責「無人機」遭綠批 藍委：國防部仍監督機密
 
-![](https://www.cts.com.tw/data/images/ac/ec/8c/af/acec8caf5fcbfb87fb794643f8d80fae.webp)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fac%2Fec%2F8c%2Faf%2Facec8caf5fcbfb87fb794643f8d80fae.webp&q=75)
 
 痛批翁曉玲「一稿13用」亂砍13部會預算 吳思瑤：無差別預算恐攻
 
-![](https://www.cts.com.tw/data/news/photo/cts/202606/202606163044611.jpg)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202606%2F202606163044611.jpg&q=75)
 
 會期中！ 立委現身印尼台商晚宴 政院籲速審預算
 
@@ -732,19 +732,19 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 只是tripleS有兩名成員，疑似因為護照問題，無法如期抵達，臨時取消今日的登台，粉絲說：「主辦單位跟相關售票單位應該要有一些補償的措施，不然對歌迷來說，真的是還滿傷心的，如果可以退的話，可能會退啦。」，粉絲難免失望，還有人喊退票，不過大部分的還是期待，她們第二場的精彩表演。
 
-![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB-5dk1h7La0%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjixcTpf44to%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSUAm6pej7us%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/rfrqrJy2KAw/maxresdefault.jpg?w=800&ssl=1&quality=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
 
-![](https://www.cts.com.tw/data/images/news/photo/cna/202612/202612093110133.jpg)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612093110133.jpg&q=75)
 
-![](https://www.cts.com.tw/data/images/news/photo/cna/202612/202612133111523.jpg)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612133111523.jpg&q=75)
 
-![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111519.jpg)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111519.jpg&q=75)
 
 標籤：高雄、音樂、亞洲明星盛典AAA
 

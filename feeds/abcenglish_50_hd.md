@@ -1,3 +1,111 @@
+### The fight to stop defamation laws silencing women
+
+*2026-12-13 18:30｜Georgia Hitch*
+
+In a new documentary, internationally renowned human rights lawyer Jennifer Robinson examines how costly and public defamation court cases are used to silence women.
+
+標籤：Courts、Human Rights、Human Interest、Women、Journalism、Crime、Government and Politics
+
+> 原文出處：[The fight to stop defamation laws silencing women](https://www.abc.net.au/news/2026-12-14/jennifer-robinson-silenced-defamation-laws-gendered-violence/107473390)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Absurdly funny, this twisty-turny time-loop movie will have you in stitches
+
+*2026-12-13 18:30｜Stephen A Russell*
+
+Set on subantarctic Macquarie Island, this new Australian film uses a time-loop concept for maximum comedic effect.
+
+標籤：Comedy Movies、Movies
+
+> 原文出處：[Absurdly funny, this twisty-turny time-loop movie will have you in stitches](https://www.abc.net.au/news/2026-12-14/yesterday-island-ivan-aristeguieta/107484914)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Friction-maxxing makes life harder. Here's why people are adopting it
+
+*2026-12-13 18:30｜Kellie Scott*
+
+Friction-maxxing is the act of deliberately introducing slower and less convenient options to your everyday life. A neuroscientist explains why that's good for our brain.
+
+標籤：Technology、Wellbeing
+
+> 原文出處：[Friction-maxxing makes life harder. Here's why people are adopting it](https://www.abc.net.au/news/2026-12-14/friction-maxxing-and-how-it-improves-brain-health-explained/107425712)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Charging queues forecast as EV uptake collides with holiday season
+
+*2026-12-13 18:30｜James Purtill and Alex Lim*
+
+EV ownership is outstripping public charging infrastructure; here's what it means for summer road trips.
+
+標籤：Electric Vehicles、Science and Technology、Road Trips、Roads、Technology、Science
+
+> 原文出處：[Charging queues forecast as EV uptake collides with holiday season](https://www.abc.net.au/news/science/2026-12-14/the-forecast-this-summer-is-ev-charging-queues/107462600)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Jetting off on your summer holiday? Here's how to stay healthy
+
+*2026-12-13 18:30｜Lauren Roberts*
+
+Are you up to date with your measles vaccine? We ask the experts about which vaccines travellers need, and how to keep safe this holiday season.
+
+標籤：Vaccines and Immunity、Travel Preparation、Christmas、Community and Cultural Events
+
+> 原文出處：[Jetting off on your summer holiday? Here's how to stay healthy](https://www.abc.net.au/news/health/2026-12-14/vaccines-before-you-travel-christmas/107468984)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Hundreds of Tasmanian nurses miss out on graduate jobs
+
+*2026-12-13 18:23｜Ashleigh Barraclough and Josh Duggan*
+
+There are concerns about shrinking opportunities for young Tasmanian workers, after hundreds of nursing graduates missed out on positions and the state government cut the state service graduate program for next year.
+
+標籤：Work、State and Territory Government、Nurses、Public Sector
+
+> 原文出處：[Hundreds of Tasmanian nurses miss out on graduate jobs](https://www.abc.net.au/news/2026-12-14/tasmanian-nurses-miss-out-graduate-jobs-state-service-cut/107473528)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Albanese contemplates a political reset as new poll paints stark picture
+
+*2026-12-13 18:00｜Patricia Karvelas*
+
+Australians are heading into this summer with confidence in the federal government at 26.3 per cent, lower than it was during the Black Summer fires.
+
+標籤：Federal Government、Federal Parliament、ALP、Community and Society
+
+> 原文出處：[Albanese contemplates a political reset as new poll paints stark picture](https://www.abc.net.au/news/2026-12-14/anupoll-dissatisfaction-grows/107494582)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Are higher interest rates really a bad thing?
+
+*2026-12-13 18:00｜Jessica Irvine*
+
+It's a commonly held view — among borrowers, at least — that higher interest rates are universally a bad thing.
+
+標籤：Interest Rates、Economy、Cost of Living
+
+> 原文出處：[Are higher interest rates really a bad thing?](https://www.abc.net.au/news/2026-12-14/are-higher-interest-rates-really-such-a-bad-thing/107492736)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Live: Australia marks one-year anniversary of Bondi Beach terror attack
+
+*2026-12-13 17:56｜Georgie Hewson and Thomas Morgan*
+
+Commemorations will be held throughout today as Australians and the local Jewish community come together to remember those who lost their lives or were injured in last year's attack.
+
+標籤：Terrorism、Terrorist Attacks、Anniversaries
+
+> 原文出處：[Live: Australia marks one-year anniversary of Bondi Beach terror attack](https://www.abc.net.au/news/2026-12-14/bondi-beach-anniversary-one-year-live-coverage/107495084)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 'Human suffering is not a weapon': Israel's new foreign minsiter wants a reset
 
 *2026-12-13 14:30｜Matthew Doran*
@@ -187,111 +295,3 @@ Emergency scans revealed a spinal condition so rare the doctors treating teen Ka
 標籤：Surfing、Disabilities、Sport、Exercise and Fitness、Health、Human Interest、Mental Health
 
 > 原文出處：[How Kai went from sudden paralysis to world champ shredder](https://www.abc.net.au/news/2026-12-13/kai-colless-para-surf-champion/107483446)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### What happened when a cyber attack took major UK retailer offline for weeks?
-
-*2026-12-13 03:02*
-
-There are concerns Woolworths services could stay offline for weeks. That wouldn't be unprecedented.
-
-標籤：Cyber Crime、Cyber Security、Retail Industry
-
-> 原文出處：[What happened when a cyber attack took major UK retailer offline for weeks?](https://www.abc.net.au/news/2026-12-13/marks-spencer-hack-downed-services-for-weeks/107483874)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Woman, 26, in critical condition after crash, accused man faces court
-
-*2026-12-13 02:27｜Samantha Goerling and Lucy Murray*
-
-A 27-year-old man faces court after he allegedly drives into the car of a woman who police say is known to him.
-
-標籤：Courts、Police、Crime
-
-> 原文出處：[Woman, 26, in critical condition after crash, accused man faces court](https://www.abc.net.au/news/2026-12-13/man-charged-over-serious-crash-in-morley-that-injured-woman/107494028)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### The Nelly Furtado gamble that changed Beyond The Valley
-
-*2026-12-13 02:00｜Courtney Fry*
-
-Stretching over the New Year's period, the Victorian festival has become a place to celebrate not just the turn of the calendar, but community, creativity and music.
-
-標籤：Music、Arts, Culture and Entertainment
-
-> 原文出處：[The Nelly Furtado gamble that changed Beyond The Valley](https://www.abc.net.au/news/2026-12-13/beyond-the-valley-primer-history-co-founder-interview/107484876)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Cummins and Carey help Australia salvage draw against New Zealand
-
-*2026-12-13 01:52｜Chris De Silva and Henry Hanson*
-
-Pat Cummins breaks his personal record for longest Test innings as he combines with Alex Carey for a pivotal partnership to stave off defeat on day five in Perth.
-
-標籤：Cricket、Sport
-
-> 原文出處：[Cummins and Carey help Australia salvage draw against New Zealand](https://www.abc.net.au/news/2026-12-13/live-updates-australia-vs-new-zealand-perth-test-day-five/107494002)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Matildas ace shines for Chelsea in Women's Super League
-
-*2026-12-13 01:50*
-
-Ellie Carpenter continues to demonstrate why she is among Australia's premier footballers with a brilliant performance in Chelsea's 5-1 win over London City Lionesses.
-
-標籤：Soccer、Sport、Matildas、Australia Soccer
-
-> 原文出處：[Matildas ace shines for Chelsea in Women's Super League](https://www.abc.net.au/news/2026-12-13/football-womens-super-league-chelsea-ellie-carpenter-london-city/107494004)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Union claims workplace breaches at Mandurah Hospital site
-
-*2026-12-13 01:39｜Neve Brissenden*
-
-The Electrical Trades Union is taking court action over alleged safety failures at Mandurah Hospital site.
-
-標籤：Unions
-
-> 原文出處：[Union claims workplace breaches at Mandurah Hospital site](https://www.abc.net.au/news/2026-12-13/court-action-over-alleged-safety-issues-at-mandurah-hospital/107493054)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### PM demands AI companies help solve hacking wave ahead of G20
-
-*2026-12-13 01:20｜Jane Norman*
-
-Anthony Albanese has demanded US artificial intelligence companies "be a solution, not an accelerant" to the unprecedented wave of cyber attacks hitting governments and businesses globally, as he arrived in Miami for the G20 Leaders' Summit.
-
-標籤：Federal Government、Government and Politics、Federal Parliament、AI、Cyber Security
-
-> 原文出處：[PM demands AI companies help solve hacking wave ahead of G20](https://www.abc.net.au/news/2026-12-13/pm-demands-ai-companies-help-solve-hacking-wave-ahead-of-g20/107493938)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Push for birthing on country access in all Australian hospitals
-
-*2026-12-13 01:03｜Marina Trajkovich*
-
-Advocates and First Nations mums forced to birth off country due to doctor shortages are calling for Indigenous-led alternatives, with a new national road map hoped to improve health outcomes across the country.
-
-標籤：Indigenous Australians、Health Policy、Public Health、Indigenous Culture、Culture、Society、Women、Women’s Rights、Human Rights、Regional Communities
-
-> 原文出處：[Push for birthing on country access in all Australian hospitals](https://www.abc.net.au/news/2026-12-13/new-roadmap-calls-for-birthing-on-country-model-indigenous-women/107422074)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Tszyu's boxing future questioned again after another brutal knockout in title fight
-
-*2026-12-13 00:46｜Jon Healy*
-
-Tim Tszyu cops another devastating knockout, sent to the canvas three times in his middleweight world title fight against American veteran Erislandy Lara.
-
-標籤：Boxing、Sport
-
-> 原文出處：[Tszyu's boxing future questioned again after another brutal knockout in title fight](https://www.abc.net.au/news/2026-12-13/live-tim-tszyu-vs-erislandy-lara-boxing-fight/107492344)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準

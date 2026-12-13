@@ -64,7 +64,7 @@
 
 *2026-12-13*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fb4d9a5d34d5c8cef6e9bb1a5216703f5.webp&q=1)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fb4d9a5d34d5c8cef6e9bb1a5216703f5.webp&q=75)
 
 2026年十二月13日 周日 14:44
 
@@ -93,6 +93,8 @@
 ### 阿尔及利亚为巩固非洲大陆的安全、稳定与发展所采取的方针受到赞扬
 
 *2026-12-13*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F27e40c40432d97acaf2fdb2404fbf954.webp&q=75)
 
 关于“阿尔及利亚与非洲关系的文明与精神维度”的会议
 

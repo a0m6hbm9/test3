@@ -310,7 +310,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 欧洲民众日益强烈地反对战争，这既带来了希望，也蕴藏着危险：欧洲精英可能试图利用他们仅存的推动战争的势头。德国历史学家塔里克·西里尔·阿马尔发表了上述看法。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1c0aa78dd5a396fb06ece2.png?w=800&ssl=1&quality=75" alt="欧洲民众日益厌倦战争，他们的领导人却背道而驰"></div><p align="center"><em>欧洲民众日益厌倦战争，他们的领导人却背道而驰</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1c0aa78dd5a396fb06ece2.png?w=800&ssl=1&quality=70" alt="欧洲民众日益厌倦战争，他们的领导人却背道而驰"></div><p align="center"><em>欧洲民众日益厌倦战争，他们的领导人却背道而驰</em></p>
 
 如今，只有愚蠢、腐败或者心怀恶意的人，才会继续否认乌克兰冲突本来就不应该爆发，而且早就可以结束。然而，西方主流媒体和政治阶层，至少在北约和欧盟所涵盖的欧洲，其最大的愿望却是让这场冲突持续更长时间。他们最担心的，是有人出面干预，迫使他们结束这场冲突。
 

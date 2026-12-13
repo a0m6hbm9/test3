@@ -1,13 +1,3 @@
-### Buckingham Palace issued warning over Andrew bankers’ North Korea links
-
-*2026-12-13 06:01*
-
-The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.
-
-> 原文出處：[Buckingham Palace issued warning over Andrew bankers’ North Korea links](https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### Widespread damage seen in town of Baric after factory explosion
 
 *2026-12-13 12:57*
@@ -18,23 +8,23 @@ Europe correspondent Nick Beake reports from inside Baric a day after a deadly b
 
 
 ---
-### Merit in BBC being funded by everyone, director general says
+### Buckingham Palace issued warning over Andrew bankers’ North Korea links
 
-*2026-12-13 15:13*
+*2026-12-13 06:01*
 
-The government is due to set out its preferred funding model in a white paper that could overhaul the £180-a year licence fee.
+The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.
 
-> 原文出處：[Merit in BBC being funded by everyone, director general says](https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Buckingham Palace issued warning over Andrew bankers’ North Korea links](https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
-### Lacey Turner quit Strictly with suspected broken rib
+### Merit in BBC being funded by everyone but council tax idea not 'great', director general says
 
-*2026-12-13 16:28*
+*2026-12-13 17:44*
 
-The EastEnders star and her professional dance partner Vito Coppola were due to appear in Saturday's semi-final show.
+The government is due to set out its preferred funding model in a white paper that could overhaul the £180-a year licence fee.
 
-> 原文出處：[Lacey Turner quit Strictly with suspected broken rib](https://www.bbc.co.uk/news/articles/cwe85exggxx3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Merit in BBC being funded by everyone but council tax idea not 'great', director general says](https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -48,6 +38,56 @@ Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy 
 
 
 ---
+### Lacey Turner quit Strictly with suspected broken rib
+
+*2026-12-13 16:28*
+
+The EastEnders star and her professional dance partner Vito Coppola were due to appear in Saturday's semi-final show.
+
+> 原文出處：[Lacey Turner quit Strictly with suspected broken rib](https://www.bbc.co.uk/news/articles/cwe85exggxx3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Ten-year plan will repair 'social vandalism' of austerity, says PM
+
+*2026-12-13 15:10*
+
+No 10 says next week's blueprint will detail new powers for councils to tax empty shops, and plans for more libraries.
+
+> 原文出處：[Ten-year plan will repair 'social vandalism' of austerity, says PM](https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Archbishop of Westminster Richard Moth to become Cardinal
+
+*2026-12-13 16:14*
+
+Richard Moth will be one of seven new cardinals spanning Europe, Africa and the US appointed by Pope Leo.
+
+> 原文出處：[Archbishop of Westminster Richard Moth to become Cardinal](https://www.bbc.co.uk/news/articles/cmx20zd9qxzlo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Man charged after allegedly spitting at statue of murdered MP, Sir David Amess
+
+*2026-12-13 13:19*
+
+The police investigation relates to a video posted on social media platform TikTok.
+
+> 原文出處：[Man charged after allegedly spitting at statue of murdered MP, Sir David Amess](https://www.bbc.co.uk/news/articles/cqj6l420jlxko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### The Chase star in hospital after falling ill before panto
+
+*2026-12-13 11:21*
+
+Merseyside's Theatre Royal says Mark Labbett, nicknamed The Beast, was "seriously unwell".
+
+> 原文出處：[The Chase star in hospital after falling ill before panto](https://www.bbc.co.uk/news/articles/c84gnwg5nzgxo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Pride and Prejudice fans fired-up over 'feminist' scene - how far is too far when reinventing a classic?
 
 *2026-12-13 02:21*
@@ -58,16 +98,6 @@ Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy 
 
 
 ---
-### The hunt for missing flight MH370 is back on but will finding it solve the mystery?
-
-*2026-12-13 00:27*
-
-The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?
-
-> 原文出處：[The hunt for missing flight MH370 is back on but will finding it solve the mystery?](https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### Cocaine has never been cheaper, purer, more available - or more deadly
 
 *2026-12-13 01:08*
@@ -75,6 +105,36 @@ The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found
 Cocaine deaths now outstrip those related to heroin, with drug charities warning people are underestimating the risks.
 
 > 原文出處：[Cocaine has never been cheaper, purer, more available - or more deadly](https://www.bbc.co.uk/news/articles/cqde1jzkkw5wo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Michael Palin 'not sure truce is possible' over John Cleese and Eric Idle feud
+
+*2026-12-13 00:28*
+
+The comedians starred in the successful Monty Python troupe, but in recent years reports have emerged of a falling out.
+
+> 原文出處：[Michael Palin 'not sure truce is possible' over John Cleese and Eric Idle feud](https://www.bbc.co.uk/news/articles/cj752gxznryxo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Christmas travel and last day for post: Your essential guide to the festive period
+
+*2026-12-13 00:10*
+
+From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.
+
+> 原文出處：[Christmas travel and last day for post: Your essential guide to the festive period](https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### The hunt for missing flight MH370 is back on but will finding it solve the mystery?
+
+*2026-12-13 00:27*
+
+The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?
+
+> 原文出處：[The hunt for missing flight MH370 is back on but will finding it solve the mystery?](https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -98,16 +158,6 @@ For Chinese graduates, the belief that degrees will lead to a better life is cru
 
 
 ---
-### Archbishop of Westminster Richard Moth to become Cardinal
-
-*2026-12-13 16:14*
-
-Richard Moth will be one of seven new cardinals spanning Europe, Africa and the US appointed by Pope Leo.
-
-> 原文出處：[Archbishop of Westminster Richard Moth to become Cardinal](https://www.bbc.co.uk/news/articles/cmx20zd9qxzlo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### Folic acid's addition to white flour may now save lives, says dad of boy with spina bifida
 
 *2026-12-13 06:27*
@@ -118,13 +168,23 @@ Food producers must now add folic acid to non-wholemeal flour after experts reco
 
 
 ---
-### Michael Palin 'not sure truce is possible' over John Cleese and Eric Idle feud
+### Two found dead in static caravan which caught fire at holiday park
 
-*2026-12-13 00:28*
+*2026-12-13 16:44*
 
-The comedians starred in the successful Monty Python troupe, but in recent years reports have emerged of a falling out.
+Emergency services were called at 05:10 on Friday to Creebridge Caravan Park.
 
-> 原文出處：[Michael Palin 'not sure truce is possible' over John Cleese and Eric Idle feud](https://www.bbc.co.uk/news/articles/cj752gxznryxo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Two found dead in static caravan which caught fire at holiday park](https://www.bbc.co.uk/news/articles/ckqx5vwed3dlo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 'Delayed post in my rural area led to £1,000 fine for missing jury service'
+
+*2026-12-13 11:16*
+
+Fresh concerns have been raised about the impact of postal delays in rural parts of Mid Ulster.
+
+> 原文出處：['Delayed post in my rural area led to £1,000 fine for missing jury service'](https://www.bbc.co.uk/news/articles/cwx2e1e5g7rxo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -138,73 +198,13 @@ Saturday's vote was triggered after no candidate won a majority in November's mi
 
 
 ---
-### Ten-year plan will repair 'social vandalism' of austerity, says PM
+### Police warning after stuck lorry blocks famous pass
 
-*2026-12-13 15:10*
+*2026-12-13 17:32*
 
-No 10 says next week's blueprint will detail new powers for councils to tax empty shops, and plans for more libraries.
+Winnats Pass, which has a weight restriction, is known for its steep incline.
 
-> 原文出處：[Ten-year plan will repair 'social vandalism' of austerity, says PM](https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### The Chase star in hospital after falling ill before panto
-
-*2026-12-13 11:21*
-
-Merseyside's Theatre Royal says Mark Labbett, nicknamed The Beast, was "seriously unwell".
-
-> 原文出處：[The Chase star in hospital after falling ill before panto](https://www.bbc.co.uk/news/articles/c84gnwg5nzgxo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### How to keep your parcels safe from thieves ahead of Christmas
-
-*2026-12-13 01:30*
-
-Experts share tips on how to prevent doorstep parcel theft and what to do if your parcel is stolen.
-
-> 原文出處：[How to keep your parcels safe from thieves ahead of Christmas](https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Army veteran's baby born at 11:11 on Armistice Day
-
-*2026-12-07 06:42*
-
-Michael, who served for 23 years, says the birth of his third daughter Essie was a "total blessing".
-
-> 原文出處：[Army veteran's baby born at 11:11 on Armistice Day](https://www.bbc.co.uk/news/articles/cx1l0zl4qv36o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Why packaging is becoming collectable
-
-*2026-12-11 00:02*
-
-Packaging is becoming more elaborate as shoppers look for something to keep or to show off online.
-
-> 原文出處：[Why packaging is becoming collectable](https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Grieving donkey in search of new best friend
-
-*2026-12-09 06:05*
-
-The donkeys visited care homes, churches and community events together over many years.
-
-> 原文出處：[Grieving donkey in search of new best friend](https://www.bbc.co.uk/news/articles/cky862npddlpo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### A £17 foundation bought online left a burning rash. Here's how to spot fake make-up
-
-*2026-12-10 12:03*
-
-Giorgia Aloi details the skin reaction her mother got from a counterfeit foundation and experts share tips on how to spot the fakes.
-
-> 原文出處：[A £17 foundation bought online left a burning rash. Here's how to spot fake make-up](https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Police warning after stuck lorry blocks famous pass](https://www.bbc.co.uk/news/articles/cm1j64l3z60yo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -248,20 +248,30 @@ Happy homemaker or modern-day submission? Poppy Jay steps inside the world of tr
 
 
 ---
-### Odegaard 9/10 but who got 4? Player ratings for Arsenal v Bournemouth
+### Vote open for Sports Personality of the Year 2026 top three
 
-*2026-12-13 15:56*
+*2026-12-13 18:41*
 
-How Arsenal and Bournemouth's players rated in their Premier League match.
+Vote from a shortlist of three for the BBC Sports Personality of the Year award.
 
-> 原文出處：[Odegaard 9/10 but who got 4? Player ratings for Arsenal v Bournemouth](https://www.bbc.co.uk/sport/football/articles/cqd018zk9781o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Vote open for Sports Personality of the Year 2026 top three](https://www.bbc.co.uk/sport/articles/cjn50l4e106xo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
-### All you need to know about Sports Personality of the Year 2026
+### Title feels like a formality for Arsenal side yet to hit top gear
 
-*2026-12-11 13:14*
+*2026-12-13 18:24*
 
-Our Ask Me Anything team tell you all you need to know about this weekend's Sports Personality of the Year ceremony.
+Why does Arsenal's Premier League title defence increasingly feel like a formality, despite the Gunners failing to hit top gear so far?
 
-> 原文出處：[All you need to know about Sports Personality of the Year 2026](https://www.bbc.co.uk/sport/articles/cwq6ejvl7dpdo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Title feels like a formality for Arsenal side yet to hit top gear](https://www.bbc.co.uk/sport/football/articles/cmqlqwd3lp3go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### A plea that moved the PM - swimmer Goodburn wins Helen Rollason award
+
+*2026-12-13 18:44*
+
+Archie Goodburn is presented the Helen Rollason Award after his impassioned plea to the Prime Minister to invest more into brain cancer research.
+
+> 原文出處：[A plea that moved the PM - swimmer Goodburn wins Helen Rollason award](https://www.bbc.co.uk/sport/swimming/articles/cw8r72n8n58lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準

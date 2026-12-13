@@ -48,7 +48,7 @@
 
 *2026-12-13*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fd64e1cac07c13d41460d6bdfeae0884d.webp&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fd64e1cac07c13d41460d6bdfeae0884d.webp&q=75)
 
 今天的阿尔及利亚将希望寄托于青年一代，并相信青年所蕴含的巨大潜力，将其视为推动一切发展进程的主要动力
 
@@ -93,6 +93,8 @@
 ### 阿尔及利亚为巩固非洲大陆的安全、稳定与发展所采取的方针受到赞扬
 
 *2026-12-13*
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F27e40c40432d97acaf2fdb2404fbf954.webp&q=75)
 
 关于“阿尔及利亚与非洲关系的文明与精神维度”的会议
 

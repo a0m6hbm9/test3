@@ -1,3 +1,15 @@
+### Nigerian opposition leader Atiku decries alleged attack on campaign
+
+*2026-12-13 17:22*
+
+Atiku Abubakar's ADC party said there was a "calculated assassination" attempt prior to the rally in Rivers state, but local police have rejected the claims.
+
+標籤：News
+
+> 原文出處：[Nigerian opposition leader Atiku decries alleged attack on campaign](https://www.dw.com/en/nigerian-opposition-leader-atiku-decries-alleged-attack-on-campaign/a-80213370?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Israeli PM Eisenkot to launch independent probe into October 7 attacks
 
 *2026-12-13 15:57*
@@ -1027,18 +1039,6 @@ Six months before the tournament in Brazil, the German women's football authorit
 標籤：Sports
 
 > 原文出處：[Women's Bundesliga struggles ahead of World Cup](https://www.dw.com/en/women-s-bundesliga-struggles-ahead-of-world-cup/a-80114234?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Syria general, Assad adviser extradited to France on war crime charges
-
-*2026-12-02 20:23*
-
-Bassam Hassan, a senior Syrian military officer and adviser to former President Bashar Assad, is in custody in France, weeks after his arrest in Lebanon. He's charged with complicity in a 2013 sarin gas attack.
-
-標籤：News
-
-> 原文出處：[Syria general, Assad adviser extradited to France on war crime charges](https://www.dw.com/en/syria-general-assad-adviser-extradited-to-france-on-war-crime-charges/a-80123821?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

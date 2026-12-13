@@ -1,3 +1,15 @@
+### Nigerian opposition leader Atiku decries alleged attack on campaign
+
+*2026-12-13 17:22*
+
+Atiku Abubakar's ADC party said there was a "calculated assassination" attempt prior to the rally in Rivers state, but local police have rejected the claims.
+
+標籤：News
+
+> 原文出處：[Nigerian opposition leader Atiku decries alleged attack on campaign](https://www.dw.com/en/nigerian-opposition-leader-atiku-decries-alleged-attack-on-campaign/a-80213370?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Israeli PM Eisenkot to launch independent probe into October 7 attacks
 
 *2026-12-13 15:57*
@@ -583,15 +595,3 @@ Just weeks after the sweeping change brought by the Student List's victory in th
 標籤：World
 
 > 原文出處：[Serbia: Muted presidential race after a political earthquake](https://www.dw.com/en/serbia-muted-presidential-race-after-a-political-earthquake/a-80167991?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Ethiopian athlete, 20, dies with husband named as suspect
-
-*2026-12-08 12:10*
-
-Steeplechaser Frehiwot Gesese has died at the age of 20 with her husband a suspect in the case. Gesese's death comes amid increasing concern over the killing of female athletes in East Africa in recent years.
-
-標籤：Sports
-
-> 原文出處：[Ethiopian athlete, 20, dies with husband named as suspect](https://www.dw.com/en/ethiopian-athlete-20-dies-with-husband-named-as-suspect/a-80166772?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
