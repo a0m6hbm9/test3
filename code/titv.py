@@ -12,7 +12,7 @@
     python3 titv.py
 
 環境變數：
-    MAX_ITEMS    最多輸出幾多篇（預設 50）
+    MAX_ITEMS    最多輸出幾多篇（預設 100）
     TIMEOUT      單一 HTTP 請求逾時秒數（預設 30）
     MAX_RETRIES  每個請求最多重試幾多次（預設 3）
     RSS_WORKERS  worker threads 數目覆蓋（預設自動：free-threaded build 用最多 8 條）
@@ -88,7 +88,7 @@ from _concurrency import detect_cpu_cores, worker_count
 SOURCE = '原視新聞網 TITV News（財團法人原住民族文化事業基金會）'
 SITE_NAME = 'news.ipcf.org.tw'
 SOURCE_URL = 'https://news.ipcf.org.tw/'
-FEED_URL = 'https://news.ipcf.org.tw/wp-json/wp/v2/posts?per_page=100&_fields=link,date_gmt（WordPress REST API）'
+FEED_URL = 'https://news.ipcf.org.tw/wp-json/wp/v2/posts?per_page=100&_fields=link,date_gmt,categories,tags（WordPress REST API）'
 LICENSE = '版權屬原住民族文化事業基金會（財團法人原住民族文化事業基金會）及公眾'
 LICENSE_NOTE = 'TITV 由台灣原住民族文化事業基金會營運（文化部及原民會公帑資助）；須註明出處 原視新聞網並附原文連結，僅作資訊傳遞。'
 PUBLIC_FUND_NOTE = "原視新聞網（TITV）由台灣政府公帑資助之原住民族文化事業基金會營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases."
@@ -100,11 +100,15 @@ OUTPUT_FILE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__fil
 OUTPUT_MD = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feeds", 'titv' + ".md")
 OUTPUT_HD_FILE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feeds", 'titv' + "_hd.xml")
 OUTPUT_MD_HD = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feeds", 'titv' + "_hd.md")
+OUTPUT100_FILE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feeds", 'titv' + "_100.xml")
+OUTPUT_MD100 = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feeds", 'titv' + "_100.md")
+OUTPUT100_HD_FILE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feeds", 'titv' + "_100_hd.xml")
+OUTPUT_MD100_HD = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feeds", 'titv' + "_100_hd.md")
 LOG_FILE = os.environ.get("LOG_FILE", os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", 'titv' + ".log"))
 HTTP_CACHE_DB = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", 'titv' + ".httpcache")
 STATE_DB = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", 'titv' + ".state.sqlite3")
 
-MAX_ITEMS = int(os.environ.get("MAX_ITEMS", '50'))
+MAX_ITEMS = int(os.environ.get("MAX_ITEMS", '100'))
 HTTP2 = True
 TIMEOUT = float(os.environ.get("TIMEOUT", '30'))
 MAX_RETRIES = int(os.environ.get("MAX_RETRIES", "3"))
@@ -183,6 +187,8 @@ CTX = EngineCtx(
     fetch_fulltext=FETCH_FULLTEXT, load_article_page=LOAD_ARTICLE_PAGE,
     output_file=OUTPUT_FILE, output_md=OUTPUT_MD,
     output_hd_file=OUTPUT_HD_FILE, output_md_hd=OUTPUT_MD_HD,
+    output100_file=OUTPUT100_FILE, output_md100=OUTPUT_MD100,
+    output100_hd_file=OUTPUT100_HD_FILE, output_md100_hd=OUTPUT_MD100_HD,
     state_db=STATE_DB, max_items=MAX_ITEMS, timeout=TIMEOUT,
     max_retries=MAX_RETRIES, retry_backoff=RETRY_BACKOFF,
     user_agents=tuple(USER_AGENTS), log_fn=log, stats_lock=stats_lock,

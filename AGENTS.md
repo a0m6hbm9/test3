@@ -394,3 +394,27 @@ python3 -m unittest discover -s code/tests -v  # 回歸測試（喺 code/tests/�
   連結＋分隔符（頂多加短標籤如 `Edition:`）嘅段落係頁眉導航殘留（8world 實證：
   `8world/vibes/SO YOUNG` 連結列混入正文），直接剔走；帶正文文字嘅段落保留。
   文章層面嘅 vibes 過濾係 `_engine._drop_vibes_items` 按 host 剔成篇文章，兩層分開。
+
+## 雙版本 50/100＋XML 展開／MD 一行＋tags＋頁尾（2026-12-13 追加六）
+
+- 雙版本：生成上限改返 100 篇行晒成個管線，寫檔分兩套——主版
+  `<slug>.xml/.md`（＋`_hd`）只寫頭 50 篇（訂閱 URL 唔變），`_100` 版
+  （`<slug>_100.xml/.md`、`_100_hd`）寫全 100 篇；`run()` 嘅 `_write_set`
+  統一處理；`validate_feeds` 上限按版本分（主版 50、`_100` 版 100）；
+  `build_index` 訂閱行加 `_100` 連結。`clean_feeds` 遷移範圍維持主版路徑，
+  `_100` 版由 CI 每輪重新生成。
+- XML 側格式化：`_engine._expand_html_blocks` 喺 `build_feed` 序列化展開
+  block 標籤（逐行＋深度縮排，inline 內容唔拆）；MD 側收縮：圖片 HTML
+  `<div><img></div>`＋圖說 `<p><em>` 同行一行，`clean_feeds` 同步識組合行
+  （保留一行、冪等），舊 `![alt](url)` 遷移都係一行版。
+- Tags：來源有俾先用——feed `<category>`／Atom `<category term>`／RDF
+  `dc:subject`、文章頁 meta keywords／`article:tag`＋JSON-LD `keywords`
+  （`extract_tags`，只喺本來要抓文章頁嗰陣順手抽，唔為 tags 額外抓頁）、
+  WP API categories/tags ID 經 endpoint 批量解析名（`_wp_term_names`，
+  titv 嘅 `_fields` 已加拎 categories/tags）。輸出：Atom `<category term>`、
+  MD meta 行 `標籤：ａ、ｂ`；冇標籤就唔加（唔 invent）。
+- 頁尾：`attribution_footer` 去晒 emoji（📄⚖️🏛️），文字改為出處＋授權＋
+  公帑聲明＋「自動轉載程式整理…以原文為準…版權歸來源及權利人所有」；
+  MD 頁尾行同步加強；`feed_clean` 頁尾分界標記新舊兩種寫法都認。
+- 片縮圖維持：正文冇圖先用（YouTube iframe→poster→og:video:image→
+  JSON-LD thumbnailUrl→og:image），置頂放正文最前，有測試鎖「有圖唔用」。回歸測試 117 個。

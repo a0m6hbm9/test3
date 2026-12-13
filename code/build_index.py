@@ -73,6 +73,10 @@ def main():
             sub = "- 訂閱 Subscribe：[XML](" + slug + ".xml)｜[MD](" + slug + ".md)"
             if os.path.exists(os.path.join(FEEDS_DIR, slug + "_hd.xml")):
                 sub += "｜[XML 高清 HD](" + slug + "_hd.xml)｜[MD 高清 HD](" + slug + "_hd.md)"
+            if os.path.exists(os.path.join(FEEDS_DIR, slug + "_100.xml")):
+                sub += "｜[XML 100篇](" + slug + "_100.xml)｜[MD 100篇](" + slug + "_100.md)"
+            if os.path.exists(os.path.join(FEEDS_DIR, slug + "_100_hd.xml")):
+                sub += "｜[XML 100篇高清 HD](" + slug + "_100_hd.xml)｜[MD 100篇高清 HD](" + slug + "_100_hd.md)"
             lines.append(sub)
         lines.append("")
     out = os.path.join(FEEDS_DIR, "README.md")

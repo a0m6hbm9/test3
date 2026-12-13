@@ -6,6 +6,7 @@
 """
 import importlib.util
 import os
+import re
 import sys
 import tempfile
 import unittest
@@ -1833,40 +1834,285 @@ class XmlImgCaptionTests(unittest.TestCase):
 
 
 class MaxItems50Tests(unittest.TestCase):
-    def test_all_configs_default_50(self):
+    def test_all_configs_default_100(self):
+        # 雙版本：生成上限 100（主版寫頭 50 篇 + _100 版寫全 100 篇，見 DualVersionTests）
         import _gen
-        bad = [c["slug"] for c in _gen.CONFIGS if c.get("default_items") != 50]
+        bad = [c["slug"] for c in _gen.CONFIGS if c.get("default_items") != 100]
         self.assertEqual(bad, [])
 
-    def test_engine_ctx_default_50(self):
+    def test_engine_ctx_default_100(self):
         try:
             import _engine
         except Exception:
             self.skipTest("_engine deps not installed")
         ctx = _engine.Ctx(slug="demo", source="S", site_name="", source_url="", license="")
-        self.assertEqual(ctx.max_items, 50)
+        self.assertEqual(ctx.max_items, 100)
 
-    def test_validator_flags_over_50_entries(self):
+    def _atom_many(self, n):
         entries = "".join(
             f'<entry><id>https://e.com/{i}</id><title>標題{i}</title>'
             f'<link href="https://e.com/{i}"/>'
             '<published>2026-12-09T01:02:03+00:00</published>'
             '<updated>2026-12-09T01:02:03+00:00</updated>'
-            '<content type="html">&lt;p&gt;x&lt;/p&gt;</content></entry>' for i in range(51))
+            '<content type="html">&lt;p&gt;x&lt;/p&gt;</content></entry>' for i in range(n))
         atom = ('<?xml version="1.0" encoding="UTF-8"?>'
                 '<feed xmlns="http://www.w3.org/2005/Atom"><title>T</title><id>https://e.com/</id>'
                 '<link href="https://e.com/"/><updated>2026-12-09T01:02:03+00:00</updated>'
                 '<icon>https://external-content.duckduckgo.com/ip3/e.com.ico</icon>'
                 + entries + "</feed>")
-        md = "".join(f"### 標題{i}\n" for i in range(51))
+        md = "".join(f"### 標題{i}\n" for i in range(n))
+        return atom, md
+
+    def test_validator_variant_caps(self):
+        # 主版（無 _100）上限 50；_100 版上限 100；兩種超標都 FAIL
+        atom51, md51 = self._atom_many(51)
         with tempfile.TemporaryDirectory() as d:
             for stem in ("demo", "demo_hd"):
-                with open(os.path.join(d, stem + ".xml"), "w", encoding="utf-8") as fh:
-                    fh.write(atom)
-                with open(os.path.join(d, stem + ".md"), "w", encoding="utf-8") as fh:
-                    fh.write(md)
+                open(os.path.join(d, stem + ".xml"), "w", encoding="utf-8").write(atom51)
+                open(os.path.join(d, stem + ".md"), "w", encoding="utf-8").write(md51)
             bad, _ = validate_feeds.validate(d)
-            self.assertEqual(bad, {"demo"})  # 超過 50 篇上限即 FAIL
+            self.assertEqual(bad, {"demo"})  # 主版 51 > 50 即 FAIL
+        with tempfile.TemporaryDirectory() as d:
+            for stem in ("demo_100", "demo_100_hd"):
+                open(os.path.join(d, stem + ".xml"), "w", encoding="utf-8").write(atom51)
+                open(os.path.join(d, stem + ".md"), "w", encoding="utf-8").write(md51)
+            bad, _ = validate_feeds.validate(d)
+            self.assertEqual(bad, set())  # _100 版 51 篇 OK
+        atom101, md101 = self._atom_many(101)
+        with tempfile.TemporaryDirectory() as d:
+            for stem in ("demo_100", "demo_100_hd"):
+                open(os.path.join(d, stem + ".xml"), "w", encoding="utf-8").write(atom101)
+                open(os.path.join(d, stem + ".md"), "w", encoding="utf-8").write(md101)
+            bad, _ = validate_feeds.validate(d)
+            self.assertEqual(bad, {"demo_100"})  # _100 版 101 > 100 即 FAIL
+
+
+class DualVersionTests(unittest.TestCase):
+    def test_run_writes_both_50_and_100_variants(self):
+        try:
+            import _engine
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        import asyncio
+        from datetime import datetime, timezone
+
+        class DummyCM:
+            async def __aenter__(self):
+                return object()
+
+            async def __aexit__(self, *a):
+                return False
+
+        with tempfile.TemporaryDirectory() as d:
+            ctx = _engine.Ctx(
+                slug="demo", source="S", site_name="", source_url="https://e.com",
+                license="x", max_items=100, load_article_page=False, fetch_fulltext=False,
+                state_db=os.path.join(d, "s.sqlite3"),
+                output_file=os.path.join(d, "demo.xml"), output_md=os.path.join(d, "demo.md"),
+                output_hd_file=os.path.join(d, "demo_hd.xml"), output_md_hd=os.path.join(d, "demo_hd.md"),
+                output100_file=os.path.join(d, "demo_100.xml"), output_md100=os.path.join(d, "demo_100.md"),
+                output100_hd_file=os.path.join(d, "demo_100_hd.xml"), output_md100_hd=os.path.join(d, "demo_100_hd.md"),
+                log_fn=lambda i, m: None)
+            ctx.client_factory = lambda suffix="": DummyCM()
+            items = []
+            for i in range(60):
+                items.append(_engine.make_item(
+                    ctx, f"標題{i}", f"https://e.com/a{i}",
+                    datetime(2026, 12, 9, 1, 2, 3, tzinfo=timezone.utc), "",
+                    f"<p>第{i}篇正文內容，用來測試雙版本輸出是否正確，長度足夠。</p>", ""))
+
+            async def fake_fetch(client):
+                return items
+
+            self.assertEqual(_engine.run(ctx, fake_fetch), 0)
+
+            def n_entries(p):
+                return open(p, encoding="utf-8").read().count("<entry>")
+
+            def n_titles(p):
+                return len(re.findall(r"^### ", open(p, encoding="utf-8").read(), re.M))
+
+            self.assertEqual(n_entries(os.path.join(d, "demo.xml")), 50)
+            self.assertEqual(n_entries(os.path.join(d, "demo_100.xml")), 60)
+            self.assertEqual(n_entries(os.path.join(d, "demo_hd.xml")), 50)
+            self.assertEqual(n_entries(os.path.join(d, "demo_100_hd.xml")), 60)
+            self.assertEqual(n_titles(os.path.join(d, "demo.md")), 50)
+            self.assertEqual(n_titles(os.path.join(d, "demo_100_hd.md")), 60)
+
+
+class XmlExpandTests(unittest.TestCase):
+    def test_expand_html_blocks(self):
+        try:
+            import _engine
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        body = ('<p>甲段落文字內容。</p>'
+                '<p><img src="https://e.com/a.jpg" alt="圖說文字"></p>'
+                '<p>乙段落文字內容。</p>')
+        out = _engine._expand_html_blocks(body)
+        lines = out.splitlines()
+        self.assertGreaterEqual(len(lines), 4)
+        self.assertTrue(any(l.startswith("<p>甲") for l in lines))
+        self.assertTrue(any("<p" in l and "<img" in l for l in lines))  # inline 圖唔被拆散
+        self.assertIn("乙段落文字內容。", out)
+
+    def test_build_feed_content_expanded(self):
+        try:
+            import _engine
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        from datetime import datetime, timezone
+        ctx = _engine.Ctx(slug="demo", source="S", site_name="", source_url="https://e.com",
+                          license="x")
+        item = _engine.make_item(
+            ctx, "標題", "https://e.com/1",
+            datetime(2026, 12, 9, 1, 2, 3, tzinfo=timezone.utc), "",
+            "<p>第一段文字內容，夠長。</p><p>第二段文字內容，夠長。</p>", "")
+        fg = _engine.build_feed(ctx, [item])
+        xml = _engine._atom_cdata(fg.atom_str(pretty=True).decode("utf-8"))
+        self.assertIn("<p>第一段文字內容，夠長。\n</p>\n<p>第二段文字內容，夠長。", xml)
+
+
+class MdOneLineTests(unittest.TestCase):
+    def test_build_markdown_img_caption_one_line(self):
+        item = {"title": "T", "link": "https://e.com/1", "published": None, "author": "",
+                "content_html": '<p><img src="https://e.com/a.jpg" alt="圖片說明文字"></p>',
+                "summary": ""}
+        md = generated.build_markdown([item])
+        self.assertTrue(any('</div><p align="center"><em>圖片說明文字</em></p>' in l
+                            for l in md.splitlines()))
+
+    def test_clean_feeds_combined_line_kept_single_caption(self):
+        try:
+            import clean_feeds
+        except Exception:
+            self.skipTest("clean_feeds import failed")
+        lines = ["### T", "",
+                 '<div align="center"><img src="https://e.com/a.jpg" alt="圖片說明文字"></div>'
+                 '<p align="center"><em>圖片說明文字</em></p>', "",
+                 "> 原文出處：[T](https://e.com/1)｜授權：CC"]
+        out = clean_feeds._clean_article_lines("demo", lines, frozenset())
+        joined = "\n".join(out)
+        self.assertEqual(joined.count("<em>圖片說明文字</em>"), 1)
+        self.assertIn('</div><p align="center"><em>圖片說明文字</em></p>', joined)
+
+
+class TagsTests(unittest.TestCase):
+    def test_parse_feed_rss_categories(self):
+        try:
+            import _engine
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        ctx = _engine.Ctx(slug="demo", source="S", site_name="", source_url="https://e.com",
+                          license="x")
+        rss = ('<rss version="2.0"><channel><item><title>T1</title>'
+               '<link>https://e.com/1</link><pubDate>Wed, 09 Dec 2026 01:02:03 +0000</pubDate>'
+               '<category>在地</category><category>政治</category><category>在地</category>'
+               '</item></channel></rss>')
+        items = _engine.parse_feed(ctx, rss.encode())
+        self.assertEqual(items[0]["tags"], ["在地", "政治"])
+
+    def test_extract_tags_from_page_metas(self):
+        try:
+            import _engine
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        from bs4 import BeautifulSoup
+        ctx = _engine.Ctx(slug="demo", source="S", site_name="", source_url="https://e.com",
+                          license="x")
+        soup = BeautifulSoup(
+            '<html><head><meta name="keywords" content="甲, 乙">'
+            '<meta property="article:tag" content="丙">'
+            '<script type="application/ld+json">{"@type":"NewsArticle","keywords":"丁, 甲"}</script>'
+            '</head><body></body></html>', "lxml")
+        tags = _engine.extract_tags(ctx, soup)
+        self.assertEqual(tags, ["甲", "乙", "丙", "丁"])
+
+    def test_wpjson_resolves_term_ids_to_names(self):
+        # WP API posts categories/tags 係 ID，要經 categories/tags endpoint 解析返名先用到
+        try:
+            import _engine
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        import asyncio
+
+        class Resp:
+            def __init__(self, data):
+                self._data = data
+                self.status_code = 200
+                self.extensions = {}
+                self.headers = {}
+
+            def raise_for_status(self):
+                pass
+
+            def json(self):
+                return self._data
+
+        posts = [{"link": "https://e.com/1", "date_gmt": "2026-12-09T01:02:03",
+                  "categories": [11], "tags": [191, 192]}]
+
+        class FakeC:
+            async def get(self, url, headers=None, **kw):
+                if "/categories" in url:
+                    return Resp([{"id": 11, "name": "政治"}])
+                if "/tags" in url:
+                    return Resp([{"id": 191, "name": "原住民族"}, {"id": 192, "name": "文化"}])
+                return Resp(posts)
+
+        ctx = _engine.Ctx(slug="demo", source="S", site_name="", source_url="https://e.com",
+                          license="x", feed_url="https://e.com/wp-json/wp/v2/posts?per_page=100",
+                          max_items=10, max_retries=1, retry_backoff=0.01,
+                          log_fn=lambda i, m: None)
+        items = asyncio.run(_engine.fetch_wpjson(ctx, FakeC()))
+        self.assertEqual(len(items), 1)
+        self.assertEqual(set(items[0]["tags"]), {"原住民族", "文化", "政治"})
+
+    def test_build_feed_and_markdown_include_tags(self):
+        try:
+            import _engine
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        from datetime import datetime, timezone
+        ctx = _engine.Ctx(slug="demo", source="S", site_name="", source_url="https://e.com",
+                          license="x")
+        item = _engine.make_item(
+            ctx, "標題", "https://e.com/1",
+            datetime(2026, 12, 9, 1, 2, 3, tzinfo=timezone.utc), "",
+            "<p>正文內容文字，夠長用來測試標籤輸出。</p>", "", tags=["甲", "乙"])
+        fg = _engine.build_feed(ctx, [item])
+        xml = fg.atom_str(pretty=True).decode("utf-8")
+        self.assertIn('<category term="甲"/>', xml)
+        self.assertIn('<category term="乙"/>', xml)
+        md = generated.build_markdown([item])
+        self.assertIn("標籤：甲、乙", md)
+
+
+class FooterTextTests(unittest.TestCase):
+    def test_attribution_footer_no_emoji_enhanced(self):
+        try:
+            import _engine
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        ctx = _engine.Ctx(slug="demo", source="來源社", site_name="", source_url="https://e.com",
+                          license="CC BY", license_note="註明出處", public_fund_note="公帑資助")
+        footer = _engine.attribution_footer(ctx, "https://e.com/1")
+        for emo in ("📄", "⚖️", "🏛️"):
+            self.assertNotIn(emo, footer)
+        self.assertIn("原文出處", footer)
+        self.assertIn("授權條款", footer)
+        self.assertIn("公帑資助聲明", footer)
+        self.assertIn("以原文為準", footer)
+        self.assertIn("版權", footer)
+
+    def test_clean_article_html_footer_split_new_marker(self):
+        # 頁尾分界標記跟新頁尾文字同步（<hr/><p>原文出處：），舊 marker 揪唔到就正文會混埋頁尾一齊清
+        out = clean_article_html(
+            "demo",
+            '<p>正文段落文字，內容夠長用來測試頁尾分界是否正確運作。</p>'
+            '<hr/><p>原文出處：<a href="https://e.com/1">來源社</a><br/>授權條款：CC BY</p>')
+        self.assertIn("原文出處", out)
+        self.assertTrue(out.rstrip().endswith("</p>"))
 
 
 class SitemapListSupplementTests(unittest.TestCase):

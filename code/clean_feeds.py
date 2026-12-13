@@ -152,7 +152,8 @@ def _clean_article_lines(slug, lines, drop_srcs, drop_texts=frozenset()):
             _caption = None
             _hm = _HTML_IMG_RE.search(line)
             if _hm:
-                # HTML 圖片行（build_markdown 新格式：有 alt 先出 div/img；圖說行另外原樣保留）
+                # HTML 圖片行（build_markdown 新格式：有 alt 先出 div/img＋圖說同行；舊分行圖說另外原樣保留）
+                _orig_line = line
                 _src_raw = _hm.group(1).strip()
                 _alt = " ".join(html_mod.unescape(_hm.group(2) or "").split())
                 if _alt == "圖片":
@@ -161,6 +162,9 @@ def _clean_article_lines(slug, lines, drop_srcs, drop_texts=frozenset()):
                 if _alt:
                     line = ('<div align="center"><img src="' + _enc + '" alt="'
                             + html_mod.escape(_alt, quote=True) + '"></div>')
+                    if '<p align="center"><em>' in _orig_line:
+                        # 組合一行（圖＋圖說同行）保留一行，唔好拆開
+                        line += '<p align="center"><em>' + html_mod.escape(_alt) + "</em></p>"
                 else:
                     line = "![](" + _enc + ")"
                 src = real_src(_src_raw)
@@ -181,10 +185,10 @@ def _clean_article_lines(slug, lines, drop_srcs, drop_texts=frozenset()):
                     _alt = "" if m.group(1) == "圖片" else " ".join(m.group(1).split())
                     _enc = md_url_encode(repair_malformed_url(m.group(2).strip()))
                     if _alt:
-                        # 舊 ![alt](url) 遷移做 HTML＋可見圖說，同 build_markdown 新格式一致
+                        # 舊 ![alt](url) 遷移做 HTML＋可見圖說（一行），同 build_markdown 新格式一致
                         line = ('<div align="center"><img src="' + _enc + '" alt="'
-                                + html_mod.escape(_alt, quote=True) + '"></div>')
-                        _caption = '<p align="center"><em>' + html_mod.escape(_alt) + "</em></p>"
+                                + html_mod.escape(_alt, quote=True) + '"></div>'
+                                + '<p align="center"><em>' + html_mod.escape(_alt) + "</em></p>")
                     else:
                         line = "![](" + _enc + ")"
                     src = real_src(m.group(2))
@@ -200,9 +204,6 @@ def _clean_article_lines(slug, lines, drop_srcs, drop_texts=frozenset()):
                             ads.append(line)
                         continue
             out.append(line)
-            if _caption:
-                out.append("")
-                out.append(_caption)
         else:
             stripped = line.strip()
             _tt = _title_text(stripped)

@@ -528,7 +528,11 @@ def clean_article_html(slug, html_text, drop_srcs=frozenset(), drop_texts=frozen
         return html_text
     footer = ""
     # 只將「署名尾註」嗰個 <hr/> 當文末分界；正文中間嘅 <hr> 唔好誤判（生成時未加尾註就唔分）
-    idx = html_text.find("<hr/><p>📄")
+    # 新頁尾（無 emoji）同舊頁尾（📄 開頭）都認得，遷移期兩種檔都啱
+    idx = html_text.find("<hr/><p>原文出處：")
+    _old_idx = html_text.find("<hr/><p>📄")
+    if _old_idx >= 0 and (idx < 0 or _old_idx < idx):
+        idx = _old_idx
     if idx >= 0:
         footer = html_text[idx:]
         body = html_text[:idx]

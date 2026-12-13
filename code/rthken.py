@@ -12,7 +12,7 @@
     python3 rthken.py
 
 環境變數：
-    MAX_ITEMS    最多輸出幾多篇（預設 50）
+    MAX_ITEMS    最多輸出幾多篇（預設 100）
     TIMEOUT      單一 HTTP 請求逾時秒數（預設 90）
     MAX_RETRIES  每個請求最多重試幾多次（預設 3）
     RSS_WORKERS  worker threads 數目覆蓋（預設自動：free-threaded build 用最多 8 條）
@@ -101,11 +101,15 @@ OUTPUT_FILE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__fil
 OUTPUT_MD = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feeds", 'rthken' + ".md")
 OUTPUT_HD_FILE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feeds", 'rthken' + "_hd.xml")
 OUTPUT_MD_HD = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feeds", 'rthken' + "_hd.md")
+OUTPUT100_FILE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feeds", 'rthken' + "_100.xml")
+OUTPUT_MD100 = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feeds", 'rthken' + "_100.md")
+OUTPUT100_HD_FILE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feeds", 'rthken' + "_100_hd.xml")
+OUTPUT_MD100_HD = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feeds", 'rthken' + "_100_hd.md")
 LOG_FILE = os.environ.get("LOG_FILE", os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", 'rthken' + ".log"))
 HTTP_CACHE_DB = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", 'rthken' + ".httpcache")
 STATE_DB = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", 'rthken' + ".state.sqlite3")
 
-MAX_ITEMS = int(os.environ.get("MAX_ITEMS", '50'))
+MAX_ITEMS = int(os.environ.get("MAX_ITEMS", '100'))
 HTTP2 = True
 TIMEOUT = float(os.environ.get("TIMEOUT", '90'))
 MAX_RETRIES = int(os.environ.get("MAX_RETRIES", "3"))
@@ -184,6 +188,8 @@ CTX = EngineCtx(
     fetch_fulltext=FETCH_FULLTEXT, load_article_page=LOAD_ARTICLE_PAGE,
     output_file=OUTPUT_FILE, output_md=OUTPUT_MD,
     output_hd_file=OUTPUT_HD_FILE, output_md_hd=OUTPUT_MD_HD,
+    output100_file=OUTPUT100_FILE, output_md100=OUTPUT_MD100,
+    output100_hd_file=OUTPUT100_HD_FILE, output_md100_hd=OUTPUT_MD100_HD,
     state_db=STATE_DB, max_items=MAX_ITEMS, timeout=TIMEOUT,
     max_retries=MAX_RETRIES, retry_backoff=RETRY_BACKOFF,
     user_agents=tuple(USER_AGENTS), log_fn=log, stats_lock=stats_lock,

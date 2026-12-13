@@ -51,8 +51,12 @@ class Ctx:
     output_md: str = ""
     output_hd_file: str = ""
     output_md_hd: str = ""
+    output100_file: str = ""
+    output_md100: str = ""
+    output100_hd_file: str = ""
+    output_md100_hd: str = ""
     state_db: str = ""
-    max_items: int = 50
+    max_items: int = 100
     timeout: float = 30.0
     max_retries: int = 3
     retry_backoff: float = 2.0
@@ -97,7 +101,19 @@ def is_junk_text(t):
     return bool(_SITEKIT_TEXT_RE.match(t.strip()))
 
 
-def make_item(ctx, title, link, published=None, author="", content_html="", summary="", source_updated=None):
+def _clean_tags(raw):
+    # 標籤清理：去空白／控制字元、去重、限長限量（來源俾幾多都唔好成版塞入 feed）
+    out = []
+    for _t in raw or ():
+        _t = _CTRL_CHARS_RE.sub("", str(_t)).strip()
+        if _t and len(_t) <= 40 and _t not in out:
+            out.append(_t)
+        if len(out) >= 10:
+            break
+    return out
+
+
+def make_item(ctx, title, link, published=None, author="", content_html="", summary="", source_updated=None, tags=()):
     author = _CTRL_CHARS_RE.sub("", author).strip()
     if author.startswith("http"):
         author = ""
@@ -111,6 +127,7 @@ def make_item(ctx, title, link, published=None, author="", content_html="", summ
         "summary": unescape_text_deep(_CTRL_CHARS_RE.sub("", summary or "")),
         # 來源提供嘅文章更新時間（有先有）；用嚟做 Atom entry <updated> 嘅來源值
         "source_updated": source_updated,
+        "tags": _clean_tags(tags),
     }
 
 
@@ -125,7 +142,8 @@ def parse_feed(ctx, raw_bytes):
             published = parse_date(entry.findtext("{http://purl.org/dc/elements/1.1/}date", "") or "")
             content = (entry.findtext("{http://purl.org/rss/1.0/modules/content/}encoded", "") or "").strip()
             summary = (entry.findtext(rss_ns + "description", "") or "").strip()
-            items.append(make_item(ctx, title, link, published, "", content, summary))
+            _tags = [(x.text or "").strip() for x in entry.findall("{http://purl.org/dc/elements/1.1/}subject")]
+            items.append(make_item(ctx, title, link, published, "", content, summary, tags=_tags))
         return items
     if root.tag.rstrip().endswith("feed"):
         ns = {"atom": "http://www.w3.org/2005/Atom"}
@@ -141,7 +159,8 @@ def parse_feed(ctx, raw_bytes):
             published = parse_date(entry.findtext("atom:published", "", ns) or entry.findtext("atom:updated", "", ns))
             author_el = entry.find("atom:author/atom:name", ns)
             author = author_el.text.strip() if author_el is not None and author_el.text else ""
-            items.append(make_item(ctx, title, link, published, author, content.strip(), summary.strip()))
+            _tags = [(c.get("term") or (c.text or "")).strip() for c in entry.findall("atom:category", ns)]
+            items.append(make_item(ctx, title, link, published, author, content.strip(), summary.strip(), tags=_tags))
         return items
     channel = root.find("channel")
     if channel is None:
@@ -157,7 +176,8 @@ def parse_feed(ctx, raw_bytes):
         author = (entry.findtext("{http://purl.org/dc/elements/1.1/}creator", "") or entry.findtext("author", "") or "").strip()
         content = (entry.findtext("{http://purl.org/rss/1.0/modules/content/}encoded", "") or "").strip()
         summary = (entry.findtext("description", "") or "").strip()
-        items.append(make_item(ctx, title, link, published, author, content, summary))
+        _tags = [(c.text or "").strip() for c in entry.findall("category")]
+        items.append(make_item(ctx, title, link, published, author, content, summary, tags=_tags))
     return items
 
 
@@ -400,6 +420,26 @@ def extract_published(ctx, soup, url):
     return None
 
 
+def extract_tags(ctx, soup):
+    # 文章頁有俾標籤嗰陣拎：meta keywords / article:tag + JSON-LD keywords；冇就回 []（唔 invent）
+    raw = []
+    for meta in soup.find_all("meta"):
+        prop = (meta.get("property") or meta.get("name") or "").lower()
+        if prop in ("keywords", "article:tag"):
+            raw += re.split(r"[,，、;；]", meta.get("content") or "")
+    for script in soup.find_all("script", attrs={"type": re.compile(r"ld\+json", re.I)}):
+        try:
+            data = json_mod.loads(script.string or "")
+        except Exception:
+            continue
+        for val in _ldjson_values(data, "keywords"):
+            if isinstance(val, list):
+                raw += [str(x) for x in val]
+            elif isinstance(val, str):
+                raw += re.split(r"[,，、;；]", val)
+    return _clean_tags(raw)
+
+
 def extract_updated(ctx, soup, url):
     # 文章更新時間（來源有提供先用）：meta article:modified_time / og:updated_time、
     # JSON-LD dateModified、itemprop/class 標 modified 嘅 <time>；上面冇先逐個試，唔亂估
@@ -500,7 +540,7 @@ async def _fetch_article_page_direct(ctx, client, url):
         summary_probe = re.sub(r"\s+", "", summary)[:40]
         if summary_probe and summary_probe not in re.sub(r"\s+", "", body):
             body = "<p>" + html_mod.escape(summary) + "</p>" + body
-    return make_item(ctx, title, url, published, author, body, description, extract_updated(ctx, soup, url))
+    return make_item(ctx, title, url, published, author, body, description, extract_updated(ctx, soup, url), tags=extract_tags(ctx, soup))
 
 
 def _jina_md_to_html(md_text):
@@ -674,15 +714,18 @@ async def process_item(ctx, client, item):
         page = await fetch_article_page(ctx, client, item["link"])
         if page:
             keep_pub = item.get("published")
+            keep_tags = item.get("tags") or []
             if page.get("content_html"):
                 item.update(page)
             else:
                 # 文章頁抓到但抽唔到內文：唔好用空內容洗走列表內容，淨攞頁面標題／日期／作者／更新時間
                 if page.get("title") and page["title"] != item["link"]:
                     item["title"] = page["title"]
-                for _k in ("author", "source_updated"):
+                for _k in ("author", "source_updated", "tags"):
                     if page.get(_k):
                         item[_k] = page[_k]
+            if not item.get("tags") and keep_tags:
+                item["tags"] = keep_tags  # 文章頁冇標籤嗰陣保留列表/feed 嗰份
             if item.get("published") is None and keep_pub is not None:
                 item["published"] = keep_pub
         else:
@@ -909,15 +952,17 @@ def print_image_stats(ctx, records, failures):
 
 
 def attribution_footer(ctx, link):
+    # 頁尾文字（無 emoji）：出處＋授權＋（如有）公帑聲明＋自動轉載說明＋版權歸屬
     parts = [
-        '<hr/><p>📄 原文出處：<a href="' + html_mod.escape(link, quote=True) + '">' + ctx.source + "</a><br/>",
-        "⚖️ 授權條款：" + html_mod.escape(ctx.license),
+        '<hr/><p>原文出處：<a href="' + html_mod.escape(link, quote=True) + '">' + ctx.source + "</a><br/>",
+        "授權條款：" + html_mod.escape(ctx.license),
     ]
     if ctx.license_note:
         parts.append("<br/>" + ctx.license_note)
     if ctx.public_fund_note:
-        parts.append("<br/>🏛️ 公帑資助聲明：" + html_mod.escape(ctx.public_fund_note))
-    parts.append("<br/>本文由程式自動整理轉載，如有出入一律以原文為準。</p>")
+        parts.append("<br/>公帑資助聲明：" + html_mod.escape(ctx.public_fund_note))
+    parts.append("<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。"
+                 "內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。</p>")
     return "".join(parts)
 
 
@@ -933,6 +978,36 @@ def _atom_cdata(xml_text):
         return "<" + m.group(1) + (m.group(2) or "") + "><![CDATA[" + payload + "]]></" + m.group(1) + ">"
 
     return _ATOM_TEXT_ELEM_RE.sub(_repl, xml_text)
+
+
+_BLOCK_EXPAND_RE = re.compile(r"(</?(?:p|div|hr|ul|ol|li|blockquote|h[1-6]|table|thead|tbody|tr|td|th|figure|figcaption|section|article|pre)\b[^>]*>)", re.I)
+
+
+def _expand_html_blocks(html_text):
+    # Atom/XML 側格式化展開：block 標籤逐行＋按深度縮排，inline 內容（文字/圖/連結/em）原封跟行
+    if not html_text:
+        return html_text
+    lines = []
+    depth = 0
+    for tok in _BLOCK_EXPAND_RE.split(html_text):
+        if not tok:
+            continue
+        if _BLOCK_EXPAND_RE.fullmatch(tok):
+            _m = re.match(r"</?([a-zA-Z][a-zA-Z0-9]*)", tok)
+            _name = _m.group(1).lower() if _m else ""
+            if tok.startswith("</"):
+                depth = max(0, depth - 1)
+                lines.append("  " * depth + tok)
+            elif tok.rstrip().endswith("/>") or _name == "hr":
+                lines.append("  " * depth + tok)
+            else:
+                lines.append("  " * depth + tok)
+                depth += 1
+        elif lines:
+            lines[-1] += tok
+        else:
+            lines.append(tok)
+    return "\n".join(l.rstrip() for l in lines)
 
 
 def _xml_img_captions(body):
@@ -1007,6 +1082,8 @@ def build_feed(ctx, items, hd=False):
         fe.id(it["link"])
         fe.title(it["title"])
         fe.link(href=it["link"])
+        for _tag in it.get("tags") or ():
+            fe.category({"term": _tag})
         if it["published"] and it["published"].tzinfo is not None:
             fe.published(it["published"])
         fe.updated(it.get("_updated_dt") or it["published"] or feed_updated)
@@ -1017,7 +1094,7 @@ def build_feed(ctx, items, hd=False):
             body = "<p>" + it["summary"] + "</p>"
         if not body:
             body = "<p>請到原文閱讀全文。</p>"
-        fe.content(_xml_img_captions(body) + attribution_footer(ctx, it["link"]), type="html")
+        fe.content(_expand_html_blocks(_xml_img_captions(body) + attribution_footer(ctx, it["link"])), type="html")
         if it["summary"]:
             fe.summary(it["summary"])
     return fg
@@ -1045,6 +1122,8 @@ def build_markdown(ctx, items, hd=False):
                 meta.append("更新：" + _src_upd.strftime("%Y-%m-%d"))
         if it["author"]:
             meta.append(it["author"])
+        if it.get("tags"):
+            meta.append("標籤：" + "、".join(it["tags"]))
         lines.append("### " + it["title"])
         if meta:
             lines.append("")
@@ -1071,13 +1150,14 @@ def build_markdown(ctx, items, hd=False):
                         lines.append("")
                         if alt_txt:
                             # 有 alt：用 HTML 出圖＋可見圖說（GitHub 原生 div/p align 寫法；
-                            # Ghost 嘅 figure/figcaption/class 會俾 GitHub 剝走，唔抄）
-                            lines.append('<div align="center"><img src="' + md_url_encode(img_src)
+                            # Ghost 嘅 figure/figcaption/class 會俾 GitHub 剝走，唔抄）；
+                            # MD 側 HTML 收縮做一行（圖＋圖說同行）
+                            _img_html = ('<div align="center"><img src="' + md_url_encode(img_src)
                                          + '" alt="' + html_mod.escape(alt_txt, quote=True) + '"></div>')
                             if alt_txt not in _seen_caption_alts and alt_txt not in _body_para_texts:
                                 _seen_caption_alts.add(alt_txt)
-                                lines.append("")
-                                lines.append('<p align="center"><em>' + html_mod.escape(alt_txt) + "</em></p>")
+                                _img_html += '<p align="center"><em>' + html_mod.escape(alt_txt) + "</em></p>"
+                            lines.append(_img_html)
                         else:
                             # 冇 alt 就唔好加字：出空 alt（![](url)），唔好invent「圖片」呢類假替代文字
                             lines.append("![](" + md_url_encode(img_src) + ")")
@@ -1095,7 +1175,7 @@ def build_markdown(ctx, items, hd=False):
                     lines.append("")
                     lines.append(bare)
         lines.append("")
-        lines.append("> 原文出處：[" + re.sub(r"[\[\]]", "", it["title"]) + "](" + md_url_encode(it["link"]) + ")｜授權：" + ctx.license)
+        lines.append("> 原文出處：[" + re.sub(r"[\[\]]", "", it["title"]) + "](" + md_url_encode(it["link"]) + ")｜授權：" + ctx.license + "｜自動轉載整理，如有出入以原文為準")
         lines.append("")
     return "\n".join(lines)
 
@@ -1279,20 +1359,22 @@ def run(ctx, fetch_items_fn):
     if ctx.slug == "8world":
         ctx.log("🔍", f"8world build 前含摘要標籤：{sum(1 for it in items if '本摘要由AI辅助生成，仅供参考' in (it.get('content_html') or ''))} 篇")
     entry_updates = compute_entry_updates(ctx, items)
-    fg = build_feed(ctx, list(reversed(items)))
-    xml_text = _atom_cdata(fg.atom_str(pretty=True).decode("utf-8"))
-    atomic_write_text(ctx.output_file, xml_text)
-    size = os.path.getsize(ctx.output_file)
-    atomic_write_text(ctx.output_md, build_markdown(ctx, items))
-    fg_hd = build_feed(ctx, list(reversed(items)), hd=True)
-    xml_hd = _atom_cdata(fg_hd.atom_str(pretty=True).decode("utf-8"))
-    atomic_write_text(ctx.output_hd_file, xml_hd)
-    atomic_write_text(ctx.output_md_hd, build_markdown(ctx, items, hd=True))
+    # 雙版本寫檔：主版（＜slug＞.xml/.md，頭 50 篇）＋ _100 版（全 100 篇），訂閱 URL 唔變
+    def _write_set(sub_items, xml_path, md_path, hd=False):
+        fg = build_feed(ctx, list(reversed(sub_items)), hd=hd)
+        atomic_write_text(xml_path, _atom_cdata(fg.atom_str(pretty=True).decode("utf-8")))
+        atomic_write_text(md_path, build_markdown(ctx, sub_items, hd=hd))
+        ctx.log("💾", f"已寫入 {xml_path}（{os.path.getsize(xml_path)} bytes）")
+        ctx.log("💾", f"已寫入 {md_path}（{os.path.getsize(md_path)} bytes）")
+
+    primary_items = items[:50]
+    _write_set(primary_items, ctx.output_file, ctx.output_md)
+    _write_set(primary_items, ctx.output_hd_file, ctx.output_md_hd, hd=True)
+    if ctx.output100_file:
+        _write_set(items, ctx.output100_file, ctx.output_md100)
+        if ctx.output100_hd_file:
+            _write_set(items, ctx.output100_hd_file, ctx.output_md100_hd, hd=True)
     elapsed = (datetime.now() - started).total_seconds()
-    ctx.log("💾", f"已寫入 {ctx.output_file}（{size} bytes）")
-    ctx.log("💾", f"已寫入 {ctx.output_md}（{os.path.getsize(ctx.output_md)} bytes）")
-    ctx.log("💾", f"已寫入 {ctx.output_hd_file}（{os.path.getsize(ctx.output_hd_file)} bytes）")
-    ctx.log("💾", f"已寫入 {ctx.output_md_hd}（{os.path.getsize(ctx.output_md_hd)} bytes）")
     print_image_stats(ctx, ctx.image_records, ctx.image_failures)
     failed_links = {f.get("url") for f in ctx.image_failures}
     done_items = [it for it in items if it["link"] not in failed_links]
@@ -1322,11 +1404,39 @@ async def fetch_feed(ctx, client):
     return items
 
 
+async def _wp_term_names(ctx, client, kind, ids):
+    # WP API categories/tags 字段係 ID 陣列；經對應 endpoint 批量解析返名（解析失敗就略過，唔好拖垮成輪）
+    ids = sorted({i for i in ids if isinstance(i, int)})
+    if not ids:
+        return {}
+    base = (ctx.feed_url or "").split("/posts")[0].rstrip("/")
+    if not base:
+        return {}
+    try:
+        resp = await _fetch(ctx, client, base + "/" + kind + "?include=" + ",".join(str(i) for i in ids) + "&per_page=100")
+        resp.raise_for_status()
+        terms = resp.json()
+    except Exception as exc:
+        ctx.log("⚠️", f"WP {kind} 名稱解析失敗（{type(exc).__name__}: {exc}），tags 略過")
+        return {}
+    if not isinstance(terms, list):
+        return {}
+    return {t.get("id"): (t.get("name") or "").strip() for t in terms
+            if isinstance(t, dict) and t.get("id") is not None and (t.get("name") or "").strip()}
+
+
 async def fetch_wpjson(ctx, client):
     resp = await _fetch(ctx, client, ctx.feed_url)
     resp.raise_for_status()
     data = resp.json()
     posts = data if isinstance(data, list) else (data.get("posts") or [])
+    _cat_ids, _tag_ids = set(), set()
+    for _node in posts:
+        if isinstance(_node, dict):
+            _cat_ids.update(i for i in (_node.get("categories") or []) if isinstance(i, int))
+            _tag_ids.update(i for i in (_node.get("tags") or []) if isinstance(i, int))
+    _cat_names = await _wp_term_names(ctx, client, "categories", _cat_ids)
+    _tag_names = await _wp_term_names(ctx, client, "tags", _tag_ids)
     items = []
     seen = set()
     for node in posts:
@@ -1337,7 +1447,18 @@ async def fetch_wpjson(ctx, client):
             continue
         seen.add(link)
         published = parse_date(node.get("date_gmt") or node.get("date") or "")
-        items.append(make_item(ctx, "", link, published))
+        _tags = []
+        for _key, _idmap in (("tags", _tag_names), ("categories", _cat_names)):
+            for _x in node.get(_key) or []:
+                if isinstance(_x, dict):
+                    _nm = (_x.get("name") or "").strip()
+                    if _nm:
+                        _tags.append(_nm)
+                elif isinstance(_x, str) and _x.strip():
+                    _tags.append(_x)
+                elif isinstance(_x, int) and _idmap.get(_x):
+                    _tags.append(_idmap[_x])
+        items.append(make_item(ctx, "", link, published, tags=_tags))
     ctx.log("📡", f"WP JSON API 共取得 {len(items)} 篇文章連結")
     return items[:ctx.max_items]
 
@@ -1674,7 +1795,7 @@ async def fetch_watchout(ctx, client, news_url):
                     if og_image:
                         body = '<p><img src="' + html_mod.escape(og_image, quote=True) + '" /></p>' + body
             published = extract_published(ctx, soup, url)
-            return make_item(ctx, title, url, published, "沃草 Watchout", body, description, extract_updated(ctx, soup, url))
+            return make_item(ctx, title, url, published, "沃草 Watchout", body, description, extract_updated(ctx, soup, url), tags=extract_tags(ctx, soup))
 
     results = await asyncio.gather(*[detail(url) for url in links], return_exceptions=True)
     for r in results:
