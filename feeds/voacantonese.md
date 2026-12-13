@@ -506,7 +506,7 @@ This item is part of
 
 關閉 後退 前進
 
-<div align="center"><img src="https://i3.wp.com/www.voacantonese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 2: please wait"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 2: please wait"></div>
 
 <p align="center"><em>Image 2: please wait</em></p>
 
@@ -536,25 +536,19 @@ Link has been copied to clipboard
 
 <p align="center"><em>Image 4: site logo</em></p>
 
-<div align="center"><img src="https://www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo.svg?cb=325" alt="Image 5: site logo"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div>
 
 <p align="center"><em>Image 5: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 6: site logo"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 6: site logo"></div>
 
 <p align="center"><em>Image 6: site logo</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 7: site logo"></div>
 
 <p align="center"><em>Image 7: site logo</em></p>
-
-路透：美國在台協會政治組長獲任命駐北京大使館臨時代辦
-
-分享
-
-* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
 
 後退 前進
 
@@ -564,7 +558,13 @@ Link has been copied to clipboard
 
 2025年3月15日
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fba90d11b-6543-4af9-10c4-08dd5c8d307c_cx0_cy30_cw97_w1023_r1_s.jpg&q=75" alt="Image 8: 武安妮(Anny Vu)"></div>
+路透：美國在台協會政治組長獲任命駐北京大使館臨時代辦
+
+分享
+
+* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fba90d11b-6543-4af9-10c4-08dd5c8d307c_cx0_cy30_cw97_w250_r1_s.jpg&q=75" alt="Image 8: 武安妮(Anny Vu)"></div>
 
 <p align="center"><em>Image 8: 武安妮(Anny Vu)</em></p>
 

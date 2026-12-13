@@ -84,7 +84,7 @@
 
 12月13日上午，1000人及5辆装饰得五彩缤纷的花车在林同省大勒春香湖周边巡游。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_11/usd-15032025-01-7512-4956.jpg?w=1200&ssl=1&quality=75" alt="示意图。图：越通社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fusd-15032025-01-7512-4956.jpg&q=75" alt="示意图。图：越通社"></div>
 
 <p align="center"><em>示意图。图：越通社</em></p>
 
@@ -144,7 +144,7 @@
 ---
 ### SIU大学第三届“东方之行”文化节精彩纷呈
 
-*2026-12-13 14:08｜更新：2026-12-13 14:20*
+*2026-12-13 14:08｜更新：2026-12-13 14:51*
 
 西贡国际大学（SIU）日前举行第三届“东方之行”文化节（Journey to the East），通过丰富多彩的文化体验与艺术展演，带领师生领略东方文化的独特魅力，感受不同文化的深厚底蕴。
 
@@ -164,7 +164,7 @@
 
 12月12日，2026年第十届全国体育运动会闭幕仪式在胡志明市富寿马戏团和多功能表演剧场（富寿坊）隆重举行。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/aoboplu/2026_12_11/potal-hon-400-van-dong-vien-tham-du-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-9212599-2439-3430.jpg?w=1200&ssl=1&quality=75" alt="老街省文体旅游厅关于2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛的新闻发布会。图自越通社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_11%2Fpotal-hon-400-van-dong-vien-tham-du-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-9212599-2439-3430.jpg&q=75" alt="老街省文体旅游厅关于2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛的新闻发布会。图自越通社"></div>
 
 <p align="center"><em>老街省文体旅游厅关于2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛的新闻发布会。图自越通社</em></p>
 
@@ -196,7 +196,7 @@
 
 12月13日上午，胡志明市慈裕医院经过改造升级后，正式启用400张医疗保险（医保）服务病床，有助于提高诊疗质量，为民众在宽敞、现代化的环境中享受医疗服务创造条件。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cqjwqcadl/2026_12_09/7-panel-discussion-ai-and-digital-transformation-of-healthcare-7611-4761.jpeg?w=1200&ssl=1&quality=75" alt="活动现场。图自VFT"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_09%2F7-panel-discussion-ai-and-digital-transformation-of-healthcare-7611-4761.jpeg&q=75" alt="活动现场。图自VFT"></div>
 
 <p align="center"><em>活动现场。图自VFT</em></p>
 
@@ -244,7 +244,7 @@
 
 2026 年第11届大勒花卉节尚未正式开幕，但已有大量游客涌向大勒，享受年末的清新凉爽空气。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_11/usd-15032025-01-7512-4956.jpg?w=1200&ssl=1&quality=75" alt="示意图。图：越通社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fusd-15032025-01-7512-4956.jpg&q=75" alt="示意图。图：越通社"></div>
 
 <p align="center"><em>示意图。图：越通社</em></p>
 
@@ -260,7 +260,7 @@
 
 从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情。2026年越南河粉日不仅将为胡志明市带来一场美食盛宴，也将成为向世界推介越南特色美食、提升越南河粉国际影响力的重要契机。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_03/vf-5924-4316.jpg?w=1200&ssl=1&quality=75" alt="Vincom当代艺术中心与VinFuture基金会代表向参加《绽放 VI》展览的9位艺术家献花致谢。图自VinFuture基金会"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_03%2Fvf-5924-4316.jpg&q=75" alt="Vincom当代艺术中心与VinFuture基金会代表向参加《绽放 VI》展览的9位艺术家献花致谢。图自VinFuture基金会"></div>
 
 <p align="center"><em>Vincom当代艺术中心与VinFuture基金会代表向参加《绽放 VI》展览的9位艺术家献花致谢。图自VinFuture基金会</em></p>
 
@@ -292,7 +292,7 @@
 
 12月12日上午，越南政府常务副总理范家足出席了位于同奈市明兴坊的明兴工业区动工仪式。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cqjwqcadl/2026_08_04/potal-tp-ho-chi-minh-dinh-vi-doi-tac-dau-tu-fdi-the-he-moi-8887976-5065-5234.jpeg?w=1200&ssl=1&quality=75" alt="位于胡志明市新福坊的韩国晓星（Hyosung）化工厂一角 。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_08_04%2Fpotal-tp-ho-chi-minh-dinh-vi-doi-tac-dau-tu-fdi-the-he-moi-8887976-5065-5234.jpeg&q=75" alt="位于胡志明市新福坊的韩国晓星（Hyosung）化工厂一角 。"></div>
 
 <p align="center"><em>位于胡志明市新福坊的韩国晓星（Hyosung）化工厂一角 。</em></p>
 
@@ -324,7 +324,7 @@
 
 除了国内国防单位展示的现代化武器装备外，2026年越南国际防务展上由各国带来的先进设备、军用车辆及武器装备阵容同样吸引了大批参观者驻足。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_12/potal-tong-bi-thu-chu-tich-nuoc-to-lam-len-duong-tham-du-hoi-nghi-thuong-dinh-g20-tai-hoa-ky-3547-5595.jpg?w=1200&ssl=1&quality=75" alt="越南党中央总书记、国家主席苏林启程赴美出席二十国集团峰会并在美国开展双边活动"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-len-duong-tham-du-hoi-nghi-thuong-dinh-g20-tai-hoa-ky-3547-5595.jpg&q=75" alt="越南党中央总书记、国家主席苏林启程赴美出席二十国集团峰会并在美国开展双边活动"></div>
 
 <p align="center"><em>越南党中央总书记、国家主席苏林启程赴美出席二十国集团峰会并在美国开展双边活动</em></p>
 
@@ -347,22 +347,6 @@
 《西贡解放报》、《年轻人电子报》和胡志明市广播电视台获评2026年新闻数字化转型出色等级
 
 > 原文出處：[12月12日天气预报：南部炎热 北部降雨](https://cn.sggp.org.vn/12%E6%9C%8812%E6%97%A5%E5%A4%A9%E6%B0%94%E9%A2%84%E6%8A%A5%E5%8D%97%E9%83%A8%E7%82%8E%E7%83%AD-%E5%8C%97%E9%83%A8%E9%99%8D%E9%9B%A8-post147595.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-### 警方救出被困电梯的14岁女孩
-
-*2026-12-11 17:17｜更新：2026-12-12 10:28*
-
-12月10日晚，胡志明市公安厅消防与救援警察力量成功救出一名被困在滨桔坊一户居民家电梯内的14岁女孩。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_10%2F2hgb6fibrkhcgqmketgkcyjazqlbn2bhqv16-1-1184-1309jpg-5669-5136-9800-2990.jpg&q=75" alt="2026年10月，胡志明市国立大学所属人文与社会科学大学新闻与传播系师生到《西贡解放报》参观、学习和交流。"></div>
-
-<p align="center"><em>2026年10月，胡志明市国立大学所属人文与社会科学大学新闻与传播系师生到《西贡解放报》参观、学习和交流。</em></p>
-
-《西贡解放报》、《年轻人电子报》和胡志明市广播电视台获评2026年新闻数字化转型出色等级
-
-> 原文出處：[警方救出被困电梯的14岁女孩](https://cn.sggp.org.vn/%E8%AD%A6%E6%96%B9%E6%95%91%E5%87%BA%E8%A2%AB%E5%9B%B0%E7%94%B5%E6%A2%AF%E7%9A%8414%E5%B2%81%E5%A5%B3%E5%AD%A9-post147574.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -548,7 +532,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 敬请读者关注招聘信息，欢迎有意者查询及应征。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/zlhnwurwq/2026_09_28/screenshot-2026-09-28-083207-9676-564.png?w=1200&ssl=1&quality=75" alt="西贡三十载 粤菜精髓传"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_09_28%2Fscreenshot-2026-09-28-083207-9676-564.png&q=75" alt="西贡三十载 粤菜精髓传"></div>
 
 <p align="center"><em>西贡三十载 粤菜精髓传</em></p>
 
@@ -564,7 +548,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 对于喜爱越南传统滴漏咖啡的人而言，浓郁醇厚的咖啡香始终令人回味。TWOSIX COFFEE 推出纸袋滤泡咖啡，以轻巧便捷的设计，让传统咖啡融入现代生活，满足办公室、居家及旅行等不同场景的饮用需求。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/zlhnwurwq/2026_09_28/screenshot-2026-09-28-083207-9676-564.png?w=1200&ssl=1&quality=75" alt="西贡三十载 粤菜精髓传"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_09_28%2Fscreenshot-2026-09-28-083207-9676-564.png&q=75" alt="西贡三十载 粤菜精髓传"></div>
 
 <p align="center"><em>西贡三十载 粤菜精髓传</em></p>
 
@@ -626,7 +610,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 老街省文化、体育和旅游厅10日表示，截至目前，已有400多名越南和中国运动员报名参加2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛。其中，越方有来自全国多个省市的23个代表团200多名运动员报名参赛。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/trncmxjwq/2026_12_13/dai-hoi-the-thao-6515-871.jpg?w=1200&ssl=1&quality=75" alt="本届运动会成绩优异的10个代表团及3个山区体育代表团接受文化、体育与旅游部颁发的奖励旗帜。图：黄潮"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_13%2Fdai-hoi-the-thao-6515-871.jpg&q=75" alt="本届运动会成绩优异的10个代表团及3个山区体育代表团接受文化、体育与旅游部颁发的奖励旗帜。图：黄潮"></div>
 
 <p align="center"><em>本届运动会成绩优异的10个代表团及3个山区体育代表团接受文化、体育与旅游部颁发的奖励旗帜。图：黄潮</em></p>
 
@@ -642,7 +626,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 据越通社报道，国际足联（FIFA）主席吉安尼·因凡蒂诺（Gianni Infantino）重申将继续陪伴并支持越南足球发展，同时同意研究关于在越南南部地区投资建设一座青少年足球学院的提议。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/aoboplu/2026_12_11/potal-hon-400-van-dong-vien-tham-du-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-9212599-2439-3430.jpg?w=1200&ssl=1&quality=75" alt="老街省文体旅游厅关于2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛的新闻发布会。图自越通社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_11%2Fpotal-hon-400-van-dong-vien-tham-du-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-9212599-2439-3430.jpg&q=75" alt="老街省文体旅游厅关于2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛的新闻发布会。图自越通社"></div>
 
 <p align="center"><em>老街省文体旅游厅关于2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛的新闻发布会。图自越通社</em></p>
 
@@ -738,7 +722,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 据越通社报道，人工智能（AI）正被民众广泛用于获取症状查询、疾病咨询等信息，甚至寻求治疗建议。然而，在国际医学研究中关于越南人的数据仍较为匮乏的情况下，这项技术给出的看似精准的答案，是否真的契合越南患者的实际情况？
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cqjwqcadl/2026_12_09/z63-4679-1962.jpeg?w=1200&ssl=1&quality=75" alt="越南军队电信工业集团（Viettel）正式启用河内安庆数据中心和胡志明市黄花探数据中心。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_09%2Fz63-4679-1962.jpeg&q=75" alt="越南军队电信工业集团（Viettel）正式启用河内安庆数据中心和胡志明市黄花探数据中心。"></div>
 
 <p align="center"><em>越南军队电信工业集团（Viettel）正式启用河内安庆数据中心和胡志明市黄花探数据中心。</em></p>
 
@@ -754,7 +738,7 @@ Viettel启用两座AI专用数据中心，进一步完善数字基础设施
 
 据越通社報道，12月11日晚，以“活出精彩”为主题的2026年越南数字内容创作奖（Vietnam iContent Awards 2026）颁奖典礼在胡志明市举行，旨在表彰在数字内容创作领域表现突出、积极履行社会责任，并为传播越南文化、展现越南风土人情作出积极贡献的个人和组织。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_11_26/potal-khong-co-vung-cam-trong-quan-ly-xay-dung-giu-gin-ban-sac-lo-lo-chai-4931-5026.jpg?w=1200&ssl=1&quality=75" alt="国内外游客纷纷前来探访宣光省龙鼓乡倮倮寨的建筑风貌、自然景观与传统文化之美。图自越通社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_11_26%2Fpotal-khong-co-vung-cam-trong-quan-ly-xay-dung-giu-gin-ban-sac-lo-lo-chai-4931-5026.jpg&q=75" alt="国内外游客纷纷前来探访宣光省龙鼓乡倮倮寨的建筑风貌、自然景观与传统文化之美。图自越通社"></div>
 
 <p align="center"><em>国内外游客纷纷前来探访宣光省龙鼓乡倮倮寨的建筑风貌、自然景观与传统文化之美。图自越通社</em></p>
 
@@ -770,7 +754,7 @@ Viettel启用两座AI专用数据中心，进一步完善数字基础设施
 
 据越通社报道，为让越南文化更加贴近年轻一代，兴安省各幼儿园积极将嘲剧、民歌等传统艺术形式融入教育活动。这一做法不仅为孩子们创造了有益的活动空间，而且从幼儿时期开启了文化教育的新途径，为保护和弘扬地方文化特色作出贡献。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_11_26/potal-khong-co-vung-cam-trong-quan-ly-xay-dung-giu-gin-ban-sac-lo-lo-chai-4931-5026.jpg?w=1200&ssl=1&quality=75" alt="国内外游客纷纷前来探访宣光省龙鼓乡倮倮寨的建筑风貌、自然景观与传统文化之美。图自越通社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_11_26%2Fpotal-khong-co-vung-cam-trong-quan-ly-xay-dung-giu-gin-ban-sac-lo-lo-chai-4931-5026.jpg&q=75" alt="国内外游客纷纷前来探访宣光省龙鼓乡倮倮寨的建筑风貌、自然景观与传统文化之美。图自越通社"></div>
 
 <p align="center"><em>国内外游客纷纷前来探访宣光省龙鼓乡倮倮寨的建筑风貌、自然景观与传统文化之美。图自越通社</em></p>
 
@@ -793,3 +777,19 @@ Viettel启用两座AI专用数据中心，进一步完善数字基础设施
 《西贡解放报》、《年轻人电子报》和胡志明市广播电视台获评2026年新闻数字化转型出色等级
 
 > 原文出處：[筹集逾540亿元助力山区与海岛青少年成长](https://cn.sggp.org.vn/%E7%AD%B9%E9%9B%86%E9%80%BE540%E4%BA%BF%E5%85%83%E5%8A%A9%E5%8A%9B%E5%B1%B1%E5%8C%BA%E4%B8%8E%E6%B5%B7%E5%B2%9B%E9%9D%92%E5%B0%91%E5%B9%B4%E6%88%90%E9%95%BF-post147610.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+### 年轻教师两度手术与化疗家境陷困
+
+*2026-12-09 05:04｜更新：2026-12-09 07:26*
+
+丁晋发（证件姓名：Đinh Tấn Phát），42岁，从事机器操作工作，月收入约1200万元。妻子范氏黄莺，38岁，原是一名幼儿园教师，夫妻育有一名12岁的儿子丁晋富康，目前就读六年级。一家居住在胡志明市安富东坊18街区第19组。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_11_10%2Fimg-2288-2149-3478.jpeg&q=75" alt="阮氏金菊在医院照料患了癌症的幼儿阮宝日明。求助者供图"></div>
+
+<p align="center"><em>阮氏金菊在医院照料患了癌症的幼儿阮宝日明。求助者供图</em></p>
+
+罹患恶瘤两度手术后瘫痪 男童盼社会善心人士伸援手
+
+> 原文出處：[年轻教师两度手术与化疗家境陷困](https://cn.sggp.org.vn/%E5%B9%B4%E8%BD%BB%E6%95%99%E5%B8%88%E4%B8%A4%E5%BA%A6%E6%89%8B%E6%9C%AF%E4%B8%8E%E5%8C%96%E7%96%97%E5%AE%B6%E5%A2%83%E9%99%B7%E5%9B%B0-post147382.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title><![CDATA[ABC News English（澳洲廣播公司英文）]]></title>
-  <updated>2026-12-13T06:57:15+00:00</updated>
+  <updated>2026-12-13T07:48:36+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,18 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-13/songs-for-bondi-commemorations-melbourne-jewish-community/107489228</id>
+    <title><![CDATA[Melbourne's Jewish community looks for a brighter future after Bondi]]></title>
+    <updated>2026-12-13T07:48:36+00:00</updated>
+    <author>
+      <name>Melissa Brown</name>
+    </author>
+    <content type="html"><![CDATA[<p>Members of Melbourne's Jewish community have gathered in St Kilda at Songs for Bondi, a memorial to mark one year since the Bondi terror attack that killed 16 people.</p><hr/><p>📄 原文出處：<a href="https://www.abc.net.au/news/2026-12-13/songs-for-bondi-commemorations-melbourne-jewish-community/107489228">ABC News English（澳洲廣播公司英文）</a><br/>⚖️ 授權條款：版權屬澳洲廣播公司（ABC）及公眾<br/>ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。<br/>🏛️ 公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由程式自動整理轉載，如有出入一律以原文為準。</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-13/songs-for-bondi-commemorations-melbourne-jewish-community/107489228"/>
+    <summary><![CDATA[Members of Melbourne's Jewish community have gathered in St Kilda at Songs for Bondi, a memorial to mark one year since the Bondi terror attack that killed 16 people.]]></summary>
+    <published>2026-12-13T07:48:36+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-13/israel-reallies-eisenkot-netanyahu-tel-aviv-arrests/107494256</id>
     <title><![CDATA[Israelis hold rival rallies over Eisenkot’s government, 30 arrested in Tel Aviv]]></title>
@@ -276,17 +288,5 @@
     <link href="https://www.abc.net.au/news/2026-12-13/love-story-lisa-curry-mark-tabone/107393176"/>
     <summary><![CDATA[When Mark Tabone made a post about fire extinguishers in a Kombi lovers' Facebook group, he wasn't expecting a reply from an Australian sporting icon. He also didn't anticipate it leading to enduring love and a second marriage for both of them.]]></summary>
     <published>2026-12-12T23:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-13/parents-urged-to-avoid-dangerous-illegal-ebikes-and-escooters/107487922</id>
-    <title><![CDATA[Parents urged to avoid dangerous e-bikes and e-scooters as Christmas gifts]]></title>
-    <updated>2026-12-12T22:30:13+00:00</updated>
-    <author>
-      <name>Gavin McGrath</name>
-    </author>
-    <content type="html"><![CDATA[<p>Many teens would have an e-scooter or e-bike at the top of their Christmas wish list. Experts say they can be dangerous and are, in many cases, illegal.</p><hr/><p>📄 原文出處：<a href="https://www.abc.net.au/news/2026-12-13/parents-urged-to-avoid-dangerous-illegal-ebikes-and-escooters/107487922">ABC News English（澳洲廣播公司英文）</a><br/>⚖️ 授權條款：版權屬澳洲廣播公司（ABC）及公眾<br/>ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。<br/>🏛️ 公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由程式自動整理轉載，如有出入一律以原文為準。</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-13/parents-urged-to-avoid-dangerous-illegal-ebikes-and-escooters/107487922"/>
-    <summary><![CDATA[Many teens would have an e-scooter or e-bike at the top of their Christmas wish list. Experts say they can be dangerous and are, in many cases, illegal.]]></summary>
-    <published>2026-12-12T22:30:13+00:00</published>
   </entry>
 </feed>

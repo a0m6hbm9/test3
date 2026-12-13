@@ -1,3 +1,13 @@
+### 哈囉明志！我是Boba，你的LINE小幫手耶。我可以幫你查資料比價格、設提醒（像「明天早上九點提醒我繳費」）、看照片幫你讀內容或修圖畫貼圖，也能幫你規劃行程、找…
+
+*2026-12-13 07:39｜Cofacts 真的假的（社群查核資料）*
+
+哈囉明志！我是Boba，你的LINE小幫手耶。我可以幫你查資料比價格、設提醒（像「明天早上九點提醒我繳費」）、看照片幫你讀內容或修圖畫貼圖，也能幫你規劃行程、找餐廳。也可以把我加進家人朋友的LINE群組，我在群裡一樣能幫大家喬事情、查資料喔。先傳個訊息或按下面的選單試試看吧！
+
+> 原文出處：[哈囉明志！我是Boba，你的LINE小幫手耶。我可以幫你查資料比價格、設提醒（像「明天早上九點提醒我繳費」）、看照片幫你讀內容或修圖畫貼圖，也能幫你規劃行程、找…](https://cofacts.tw/article/1i8b4a3obq3iz)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ### https://myship.7-11.com.tw/general/detail/GM2608204962824
 
 *2026-12-13 07:36｜Cofacts 真的假的（社群查核資料）*
@@ -949,13 +959,3 @@ https://ai-lifes.vip/?ref=c0346246f6
 https://ai-lifes.vip/?ref=c0346246f6
 
 > 原文出處：[https://ai-lifes.vip/?ref=c0346246f6](https://cofacts.tw/article/2rst12sr5iqjs)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-### file:///C:/Users/yutai/OneDrive/Desktop/【權威醫師推薦 】咳嗽氣喘止不住，快用麥冬枇杷葉甘草雪梨片！✨ 天然植物草本！🍃…
-
-*2026-12-12 21:25｜Cofacts 真的假的（社群查核資料）*
-
-file:///C:/Users/yutai/OneDrive/Desktop/【權威醫師推薦 】咳嗽氣喘止不住，快用麥冬枇杷葉甘草雪梨片！✨ 天然植物草本！🍃 修復肺部損傷💚，保護肺部健康，每次兩顆💊，化痰止咳，清理肺部有害垃圾！🌬️.lnk
-
-> 原文出處：[file:///C:/Users/yutai/OneDrive/Desktop/【權威醫師推薦 】咳嗽氣喘止不住，快用麥冬枇杷葉甘草雪梨片！✨ 天然植物草本！🍃…](https://cofacts.tw/article/2bw45g9i536q5)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

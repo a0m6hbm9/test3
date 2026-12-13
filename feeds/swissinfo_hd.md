@@ -1,30 +1,8 @@
-### 范斯向美企高层称全球主义时代结束 吁优先聘用本国劳工
-
-*2026-12-13 06:20｜更新：2026-12-13 06:35*
-
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92533506.jpg?w=1200&ssl=1&quality=75)
-
-（法新社多罗12日电） 随着各国领袖齐聚迈阿密出席下周的20国集团（G20）峰会，美国副总统范斯（JD Vance）今天宣示「全球主义时代已经结束」，并敦促美国企业高层优先考量本国劳工而非外籍劳工。
-
-范斯在充满民粹「美国优先」修辞的演说中警告企业领袖，将工作机会与工厂外移至海外不再被视为「效率」，反而是种包袱。
-
-42岁的范斯近期在多场演说中阐述经济政策主张，这些演说被视为角逐2028年共和党总统提名的起手式，这也是10多年来首场没有美国总统川普参与的提名之争。
-
-这场呼吁「经济爱国主义」的演说，向出席G20峰会的各国领袖传递强烈讯息，其中包括中国、墨西哥与印度领袖，这些国家都受到川普保护主义关税政策的影响。
-
-范斯说：「我们绝不会回到过去那种把关厂视为效率的时代…也不会回到告诉这个国家的创造者，说失去工作某种程度上是进步代价的时代。」
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[范斯向美企高层称全球主义时代结束 吁优先聘用本国劳工](https://www.swissinfo.ch/chi/%e8%8c%83%e6%96%af%e5%90%91%e7%be%8e%e4%bc%81%e9%ab%98%e5%b1%82%e7%a7%b0%e5%85%a8%e7%90%83%e4%b8%bb%e4%b9%89%e6%97%b6%e4%bb%a3%e7%bb%93%e6%9d%9f-%e5%90%81%e4%bc%98%e5%85%88%e8%81%98%e7%94%a8%e6%9c%ac%e5%9b%bd%e5%8a%b3%e5%b7%a5/92533519)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
 ### 支持与反对以色列新政府集会同日登场　数千人齐聚特拉维夫
 
 *2026-12-13 04:50｜更新：2026-12-13 05:10*
 
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92533433.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92533433.jpg%3Fver%3Dd1f7386c&q=75)
 
 （法新社特拉维夫12日电） 数以千计以色列民众今天在特拉维夫（Tel Aviv）举行立场相左的集会，分别表达对新任总理艾森科特（Gadi Eisenkot）政府的支持与反对。前总理尼坦雅胡（Benjamin Netanyahu）则呼吁支持者站出来，「让你们的声音被听见」。
 
@@ -54,7 +32,7 @@
 
 *2026-12-13 04:05｜更新：2026-12-13 04:35*
 
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92533377.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92533377.jpg%3Fver%3D39c88ace&q=75)
 
 （法新社西棕榈滩12日电） 美国总统川普今天表示，华府并未计划对古巴采取迫在眉睫的军事行动。媒体先前报导，川普政府已敦促古巴共产党领导人在可能发生的军事入侵前流亡海外。
 
@@ -80,7 +58,7 @@
 
 *2026-12-13 04:05｜更新：2026-12-13 04:36*
 
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92533391.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92533391.jpg%3Fver%3Dd6a575f6&q=75)
 
 （法新社圣荷西12日电） 尼加拉瓜总统奥蒂嘉（Daniel Ortega）从2007年掌权至今。根据消息人士与流亡尼加拉瓜人所经营的媒体披露，这名81岁强人正面临健康危机。
 
@@ -1351,3 +1329,97 @@ HUGme还提供丰富的视频内容，涵盖性同意、性别认同及相关健
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
 > 原文出處：[美众院通过决议 要求川普停止对伊朗军事行动](https://www.swissinfo.ch/chi/%e7%be%8e%e4%bc%97%e9%99%a2%e9%80%9a%e8%bf%87%e5%86%b3%e8%ae%ae-%e8%a6%81%e6%b1%82%e5%b7%9d%e6%99%ae%e5%81%9c%e6%ad%a2%e5%af%b9%e4%bc%8a%e6%9c%97%e5%86%9b%e4%ba%8b%e8%a1%8c%e5%8a%a8/92525206)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+### 梅根父亲出庭否认持儿少性虐影像 检方控多处藏匿
+
+*2026-12-11 06:50｜更新：2026-12-11 07:06*
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92525098.jpg%3Fver%3Db4be23c9&q=75)
+
+（法新社洛杉矶10日电） 英国哈利王子（Prince Harry）之妻梅根（Meghan Markle）的父亲马克尔（Thomas Markle），今天在加州法院出庭时，否认两项持有儿童色情影像的罪名。
+
+洛杉矶一名法官将82岁的马克尔还押，等待目前排定于明年2月2日举行的审判。
+
+检方表示，昨天自佛罗里达州引渡至加州的马克尔，曾持有显示儿童性虐待的35毫米底片，其中包括至少1张涉及青春期前未成年人的影像。
+
+法院文件指控，马克尔在先前居住的菲律宾，以及洛杉矶两处承租的仓储设施内，都藏有非法照片。
+
+文件指出，联邦调查局（FBI）探员在幻灯片、底片与书籍中查扣数十张影像，其中包括2张看似描绘马克尔与全裸或衣衫不整孩童的画面。
+
+若罪名成立，马克尔每项罪名最高可能面临20年有期徒刑。
+
+梅根先前表示，对于父亲被控持有儿童性虐待影像感到「极度痛苦」。她说，基于先前的「令人困扰与不安」指控，已切断父亲与她孩子之间的联系。
+
+英王查尔斯三世（King Charles III）的次子哈利，2018年5月在温莎城堡（Windsor Castle）与前美国演员梅根结婚。
+
+这对夫妻于2020年离开英国并卸下王室职务，但于今年8月带着两名子女返回英国定居。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[梅根父亲出庭否认持儿少性虐影像 检方控多处藏匿](https://www.swissinfo.ch/chi/%e6%a2%85%e6%a0%b9%e7%88%b6%e4%ba%b2%e5%87%ba%e5%ba%ad%e5%90%a6%e8%ae%a4%e6%8c%81%e5%84%bf%e5%b0%91%e6%80%a7%e8%99%90%e5%bd%b1%e5%83%8f-%e6%a3%80%e6%96%b9%e6%8e%a7%e5%a4%9a%e5%a4%84%e8%97%8f%e5%8c%bf/92525111)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+### 泰总理阿努廷挺过不信任投票
+
+*2026-12-11 06:50｜更新：2026-12-11 07:06*
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92525084.jpg%3Fver%3D463e36b0&q=75)
+
+（法新社曼谷11日电） 泰国总理阿努廷（Anutin Charnvirakul）今天挺过国会不信任投票。国会这4天来进行辩论，反对派议员指控他的政府贪腐、滥权及施政失当。
+
+2025年9月出任总理的阿努廷在众议院获得346张信任票，另有148票反对、5票弃权。
+
+据报导，阿努廷领导的泰自豪党（Bhumjaithai Party）执政联盟在国会499席中掌握293席，拥有相当稳固的多数优势，因此今天的结果如外界所料，阿努廷成功保住总理职位，也抵挡反对派提出的多项指控。
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+> 原文出處：[泰总理阿努廷挺过不信任投票](https://www.swissinfo.ch/chi/%e6%b3%b0%e6%80%bb%e7%90%86%e9%98%bf%e5%8a%aa%e5%bb%b7%e6%8c%ba%e8%bf%87%e4%b8%8d%e4%bf%a1%e4%bb%bb%e6%8a%95%e7%a5%a8/92525097)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+### 川普获颁FBI荣誉探员头衔 演说大谈打击犯罪成果
+
+*2026-12-11 06:35｜更新：2026-12-11 07:06*
+
+川普获颁FBI荣誉探员头衔 演说大谈打击犯罪成果
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92525070.jpg%3Fver%3Dc0a2e294&q=75)
+
+（法新社匡提科10日电） 美国总统川普今天再添一项头衔，获授予联邦调查局（FBI）荣誉探员身分。
+
+现年80岁的川普向来热衷于各种头衔与奖项。上个月共和党在国会期中选举中惨败后，川普目前已进入总统任期的跛脚鸭阶段。
+
+FBI局长巴特尔（Kash Patel）在川普向维吉尼亚州匡提科（Quantico）FBI学院结业学员发表演说前，宣布授予川普「特别探员总统川普」头衔。
+
+川普开玩笑说，自己现在可以「卸下总统职务」，随后大谈犯罪率下降的成果，并表示他已经终结了「对警察的战争」。
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+> 原文出處：[川普获颁FBI荣誉探员头衔 演说大谈打击犯罪成果](https://www.swissinfo.ch/chi/%e5%b7%9d%e6%99%ae%e8%8e%b7%e9%a2%81fbi%e8%8d%a3%e8%aa%89%e6%8e%a2%e5%91%98%e5%a4%b4%e8%a1%94-%e6%bc%94%e8%af%b4%e5%a4%a7%e8%b0%88%e6%89%93%e5%87%bb%e7%8a%af%e7%bd%aa%e6%88%90%e6%9e%9c/92525083)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+### 尼坦雅胡下台　伊朗最高安全官员表乐见
+
+*2026-12-11 06:20｜更新：2026-12-11 06:40*
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92525023.jpg%3Fver%3D889f085a&q=75)
+
+（法新社德黑兰11日电） 伊朗国家媒体报导，伊朗最高国家安全委员会秘书长雷札伊（Mohsen Rezaei）今天表示乐见以色列总理尼坦雅胡（Benjamin Netanyahu）下台，并称他是「加萨屠夫」。
+
+国家媒体引述雷札伊声明报导：「败于伊朗之手代表他的梦想与犹太复国主义实体的扩张梦就此终结，也代表追究他们罪行的开端。」
+
+以色列前参谋总长艾森科特（Gadi Eisenkot）今天取代尼坦雅胡出任总理。
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+> 原文出處：[尼坦雅胡下台　伊朗最高安全官员表乐见](https://www.swissinfo.ch/chi/%e5%b0%bc%e5%9d%a6%e9%9b%85%e8%83%a1%e4%b8%8b%e5%8f%b0%e3%80%80%e4%bc%8a%e6%9c%97%e6%9c%80%e9%ab%98%e5%ae%89%e5%85%a8%e5%ae%98%e5%91%98%e8%a1%a8%e4%b9%90%e8%a7%81/92525036)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有

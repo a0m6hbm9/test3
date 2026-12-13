@@ -20,6 +20,10 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 不過，卡內基國際和平基金會的分析認為，華盛頓在很大程度上把這次峰會當作「習特會」的背景板，特朗普想把成果做成展示他與習近平「良好個人關係」的舞台。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd3b5%2Flive%2Fba42c130-f528-11f1-8db4-1dd05332343c.jpg.webp&q=75" alt="2026年12月1日早上，列車駛經池袋車站。"></div>
+
+<p align="center"><em>2026年12月1日早上，列車駛經池袋車站。</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F548b%2Flive%2F3ae38450-f67d-11f1-a7ee-e9bb23496bbd.jpg.webp&q=75" alt="民眾參加集會，悼念42歲廚師梁傑財（暱稱Jacky）。他於11月25日在紐約市一個地鐵月台遭到襲擊，最終傷重不治。示威者身後豎立着一張梁傑財的照片，數名示威者手持標語牌，上面寫着「既然到了能殺人的年齡，就到了能坐牢的年齡」、「我們支持梁傑財」、「亞裔生命同樣重要」及「團結而非分裂」。"></div>
 
 <p align="center"><em>民眾參加集會，悼念42歲廚師梁傑財（暱稱Jacky）。他於11月25日在紐約市一個地鐵月台遭到襲擊，最終傷重不治。示威者身後豎立着一張梁傑財的照片，數名示威者手持標語牌，上面寫着「既然到了能殺人的年齡，就到了能坐牢的年齡」、「我們支持梁傑財」、「亞裔生命同樣重要」及「團結而非分裂」。</em></p>
@@ -120,10 +124,6 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 梁傑財的家人表示，他們希望他的死亡能促進不同社群團結，而不是造成分裂。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div>
-
-<p align="center"><em>習近平和特朗普</em></p>
-
 吳律師向BBC表示：「他們想傳達團結一致的訊息。」
 
 梁傑財的表弟吳繼明（音譯Jiming Wu）在布魯克林的悼念活動上發言，感謝現場及世界各地人士的支持。他引用一句中國俗語，呼籲大家團結。
@@ -182,10 +182,6 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 *2026-12-13 05:02*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F06a1%2Flive%2Fd4de3760-f5fd-11f1-9cb5-3146922d28f1.jpg.webp&q=75" alt="工人們在流水線上生產車架"></div>
-
-<p align="center"><em>工人們在流水線上生產車架</em></p>
-
 上世紀七八十年代，日本小型車大量駛入美國市場。底特律的工人在街頭砸毀豐田汽車，華盛頓向東京施壓，要求限制出口。日本車企隨後轉身，把工廠建到了美國中西部。
 
 四十多年後，中國車在多個市場反超日本車。
@@ -199,10 +195,6 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 一邊是市場份額的歷史性易位，一邊是愈加密集的政策壁壘。中國車企會複製日本的成功路徑嗎？
 
 中國乘聯會數據顯示，9月日系品牌在華零售17.2萬輛，同比下跌33.5%。產量的收縮更為劇烈：《日經中文網》統計，今年4至9月，日本四大車企在華產量約102萬輛，較2020年巔峰時期萎縮超過六成。到11月，日系零售份額進一步滑落至9.2%。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div>
-
-<p align="center"><em>習近平和特朗普</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F548b%2Flive%2F3ae38450-f67d-11f1-a7ee-e9bb23496bbd.jpg.webp&q=75" alt="民眾參加集會，悼念42歲廚師梁傑財（暱稱Jacky）。他於11月25日在紐約市一個地鐵月台遭到襲擊，最終傷重不治。示威者身後豎立着一張梁傑財的照片，數名示威者手持標語牌，上面寫着「既然到了能殺人的年齡，就到了能坐牢的年齡」、「我們支持梁傑財」、「亞裔生命同樣重要」及「團結而非分裂」。"></div>
 
@@ -262,6 +254,10 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 案發後，前往悼念的人群中有中國留學生和在日華人，但他們也成為網絡謾罵的目標，有人甚至不敢在外說中文。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd3b5%2Flive%2Fba42c130-f528-11f1-8db4-1dd05332343c.jpg.webp&q=75" alt="2026年12月1日早上，列車駛經池袋車站。"></div>
+
+<p align="center"><em>2026年12月1日早上，列車駛經池袋車站。</em></p>
+
 圖像來源， AFP via Getty Images
 
 加班到晚上9點後，花店早已關門，洸希只好轉到超市。他買了白菊花與雛菊相襯的花束，前往東京馬喰町站外獻花，悼念一名19歲的日本女大學生。
@@ -285,14 +281,6 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 圖像來源， BBC News Chinese
 
 事發後，不少日本民眾到車站外悼念和獻花，當中也有中國留學生和在日華人。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div>
-
-<p align="center"><em>習近平和特朗普</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F548b%2Flive%2F3ae38450-f67d-11f1-a7ee-e9bb23496bbd.jpg.webp&q=75" alt="民眾參加集會，悼念42歲廚師梁傑財（暱稱Jacky）。他於11月25日在紐約市一個地鐵月台遭到襲擊，最終傷重不治。示威者身後豎立着一張梁傑財的照片，數名示威者手持標語牌，上面寫着「既然到了能殺人的年齡，就到了能坐牢的年齡」、「我們支持梁傑財」、「亞裔生命同樣重要」及「團結而非分裂」。"></div>
-
-<p align="center"><em>民眾參加集會，悼念42歲廚師梁傑財（暱稱Jacky）。他於11月25日在紐約市一個地鐵月台遭到襲擊，最終傷重不治。示威者身後豎立着一張梁傑財的照片，數名示威者手持標語牌，上面寫着「既然到了能殺人的年齡，就到了能坐牢的年齡」、「我們支持梁傑財」、「亞裔生命同樣重要」及「團結而非分裂」。</em></p>
 
 在東京就讀語言學校的中國留學生小李是其中一位，他說看到新聞報導後他感到非常難過。「她跟我的年紀是一樣的，都是19歲。」小李告訴BBC中文。
 
@@ -612,10 +600,6 @@ Muse並非首款人工智能代理，去年11月俗稱「龍蝦」的人工智�
 
 他在BBC廣播電台第四台晨間新聞節目《今日》（Today, BBC Radio 4）中表示，他能夠利用這些漏洞存取資料，在某些情況下甚至能夠批准或拒絕簽證申請，而這類攻擊可能暴露出「對全球旅行更廣泛的影響」。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div>
-
-<p align="center"><em>習近平和特朗普</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F548b%2Flive%2F3ae38450-f67d-11f1-a7ee-e9bb23496bbd.jpg.webp&q=75" alt="民眾參加集會，悼念42歲廚師梁傑財（暱稱Jacky）。他於11月25日在紐約市一個地鐵月台遭到襲擊，最終傷重不治。示威者身後豎立着一張梁傑財的照片，數名示威者手持標語牌，上面寫着「既然到了能殺人的年齡，就到了能坐牢的年齡」、「我們支持梁傑財」、「亞裔生命同樣重要」及「團結而非分裂」。"></div>
 
 <p align="center"><em>民眾參加集會，悼念42歲廚師梁傑財（暱稱Jacky）。他於11月25日在紐約市一個地鐵月台遭到襲擊，最終傷重不治。示威者身後豎立着一張梁傑財的照片，數名示威者手持標語牌，上面寫着「既然到了能殺人的年齡，就到了能坐牢的年齡」、「我們支持梁傑財」、「亞裔生命同樣重要」及「團結而非分裂」。</em></p>
@@ -775,14 +759,6 @@ BBC網絡安全記者喬·泰迪（Joe Tidy）
 他續說：「中國國家主席習近平非常好。要做到這件事並不容易。很多人都辦不到，但我們把他的全家從中國接了過來。」
 
 特朗普未有說明兩人是在何時就梁傑財一事通話，美國白宮與中國政府也未就此次通話發佈新聞稿。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div>
-
-<p align="center"><em>習近平和特朗普</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F548b%2Flive%2F3ae38450-f67d-11f1-a7ee-e9bb23496bbd.jpg.webp&q=75" alt="民眾參加集會，悼念42歲廚師梁傑財（暱稱Jacky）。他於11月25日在紐約市一個地鐵月台遭到襲擊，最終傷重不治。示威者身後豎立着一張梁傑財的照片，數名示威者手持標語牌，上面寫着「既然到了能殺人的年齡，就到了能坐牢的年齡」、「我們支持梁傑財」、「亞裔生命同樣重要」及「團結而非分裂」。"></div>
-
-<p align="center"><em>民眾參加集會，悼念42歲廚師梁傑財（暱稱Jacky）。他於11月25日在紐約市一個地鐵月台遭到襲擊，最終傷重不治。示威者身後豎立着一張梁傑財的照片，數名示威者手持標語牌，上面寫着「既然到了能殺人的年齡，就到了能坐牢的年齡」、「我們支持梁傑財」、「亞裔生命同樣重要」及「團結而非分裂」。</em></p>
 
 中國外交部發言人毛寧週五被問及特朗普所述通話時說：「中國政府高度重視維護海外中國公民安全及合法權益，希望美方為中國公民在美生活提供安全、友善的環境。」
 
@@ -1071,10 +1047,6 @@ BBC國際部（BBC World Service）記者費爾南多·杜阿爾特（Fernando D
 曾任以色列國防軍發言人、四年前艾森科特短暫出任議員期間曾與其共事的納達夫·肖沙尼（Nadav Shoshani）表示：「艾森科特外表看起來溫和，但事實證明他是個政治殺手。」
 
 他說：「他是一名務實主義者。當有需要時，他不害怕使用武力，但他認為軍事行動必須具有戰略層面和明確目標。」
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div>
-
-<p align="center"><em>習近平和特朗普</em></p>
 
 支持內塔尼亞胡盟友之一的珍妮·賴希（Jenny Reich）則表示：「我認為（艾森科特）是一位軟弱的領導人。我也不確定他的政府能否維持超過兩、三個月，因為它並不擁有多數席位。」
 
@@ -1472,14 +1444,6 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 這條評論快速吸引使用簡體中文用戶的質詢。有人說，「你不是關心他，你只是被罵怕了」。谷愛凌則直接在評論區回覆這一條稱：「希望你也能進步」。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div>
-
-<p align="center"><em>習近平和特朗普</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F548b%2Flive%2F3ae38450-f67d-11f1-a7ee-e9bb23496bbd.jpg.webp&q=75" alt="民眾參加集會，悼念42歲廚師梁傑財（暱稱Jacky）。他於11月25日在紐約市一個地鐵月台遭到襲擊，最終傷重不治。示威者身後豎立着一張梁傑財的照片，數名示威者手持標語牌，上面寫着「既然到了能殺人的年齡，就到了能坐牢的年齡」、「我們支持梁傑財」、「亞裔生命同樣重要」及「團結而非分裂」。"></div>
-
-<p align="center"><em>民眾參加集會，悼念42歲廚師梁傑財（暱稱Jacky）。他於11月25日在紐約市一個地鐵月台遭到襲擊，最終傷重不治。示威者身後豎立着一張梁傑財的照片，數名示威者手持標語牌，上面寫着「既然到了能殺人的年齡，就到了能坐牢的年齡」、「我們支持梁傑財」、「亞裔生命同樣重要」及「團結而非分裂」。</em></p>
-
 這條來自谷愛凌本人的回應迅速引發新一輪批評，不少網民認為，她將矛頭指向要求發聲的人，而非施暴者。
 
 在小紅書上，從12月9日晚至發稿，不少博主發佈文字、或影片，逐字分析谷愛凌的回應，認為這不妥。其中不少影片和貼文收穫數萬點贊。
@@ -1614,7 +1578,7 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 被控猛踩死者頸部的男童，可能會比與他同案被告提早許多重獲自由。
 
-![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0prx5ks.jpg.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0prx5ks.jpg.webp&q=75)
 
 兩名被控在美國紐約市地鐵殘忍毆打梁傑財致其死亡的青少年，如果被裁定罪成，可能面臨截然不同的刑罰，而原因在於他們的年齡。
 
@@ -1631,10 +1595,6 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 美國總統特朗普（Donald Trump；川普）將年紀較小的被告稱為「野獸」（animal），並表示他應該「付出更大的代價」。
 
 布魯克林地方檢察官埃里克·岡薩雷斯（Eric Gonzalez）週一（12月7日）表示：「12歲兒童被指控謀殺他人極為罕見。」
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div>
-
-<p align="center"><em>習近平和特朗普</em></p>
 
 談及最高18個月刑期時，他補充說：「但我們需要檢視家庭法院的相關法律，看看這樣的追責機制是否足夠。」
 
@@ -1733,10 +1693,6 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 自特朗普於2025年重返白宮以來，主要科技公司的老闆似乎成為美國總統身邊的常客。
 
 在11月的美國期中選舉中，民主黨在眾議院與參議院都取得壓倒性勝利。這場勝利部分源於選民的不滿，包括對數據中心、大型科技公司權力、人工智慧威脅，以及那些在某些選民眼中似乎不受約束地掌控整個科技產業的億萬富翁。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div>
-
-<p align="center"><em>習近平和特朗普</em></p>
 
 如今，當民主黨將於明年1月掌控美國政府立法部門時，這些科技公司預計將面臨嚴格審查。
 
@@ -1894,10 +1850,6 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 不過，巴爾姆說：「一項太空服務中斷，可能會對地面上多個不同領域造成連鎖影響。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div>
-
-<p align="center"><em>習近平和特朗普</em></p>
-
 巴爾姆向BBC表示，在1998年，「銀河四號（Galaxy IV）衛星的機載控制系統發生故障，導致美國約80%至90%的傳呼機無法運作，數百萬人受到影響，包括醫生和緊急聯絡人員。」
 
 「事故亦中斷了電台和電視訊號傳輸，並影響依賴電子通訊的企業。」
@@ -2016,10 +1968,6 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 今年9月，美國首次公開承認曾測試太空武器。美國空軍部長（Secretary of the Air Force）特洛伊·梅因克（Troy Meink）當時表示，這種「軌道武器」（on-orbit weapon）是保護美軍部隊免受敵對行動威脅所必需的。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div>
-
-<p align="center"><em>習近平和特朗普</em></p>
-
 中國當時回應稱，應警惕在太空展開「軍備競賽」。
 
 特朗普政府表示，太空能力以及攔截飛彈，都是其規劃中的「金穹」（Golden Dome）防禦系統的重要組成部分，旨在保護美國免受空中威脅。
@@ -2063,10 +2011,6 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 要限制未來升溫幅度並避免氣候變化最嚴重的後果，減少碳排放至關重要。然而，在減排的同時壓低能源價格，正被證明是一項艱鉅任務，而且不僅是英國面對這個問題。
 
 本週，各國領袖在土耳其安塔利亞（Antalya）出席聯合國氣候峰會COP31之際，全球各地都在面對同樣的矛盾。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div>
-
-<p align="center"><em>習近平和特朗普</em></p>
 
 能源和氣候政策已成為兩大能源超級大國競爭的前線，而其他國家則夾在其中。
 
@@ -2246,10 +2190,6 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 前美國中情局（CIA）中國分析師、中國戰略集團（China Strategies Group）創辦人克里斯托弗·約翰遜（Christopher K. Johnson）也注意到張國清的履歷。他在近期一場Sinocism舉辦的線上活動中指出：「張國清去過很多地方『收拾殘局』：薄熙來事件後不久到了重慶，孫政才落馬時他在那裡；後來去天津，據我所知，是在當地主要領導被撤換之後；遼寧也是如此。他在這方面有很長的經歷，這是原因之一。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div>
-
-<p align="center"><em>習近平和特朗普</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe7c4%2Flive%2Fb5b75f10-f39b-11f1-99b6-a35a62fa4264.jpg.webp&q=75" alt="2025年3月中國兩會期間，張國清和陳吉寧在會場交談。1年9個月後，陳吉寧落馬，張國清赴上海「收拾殘局」。"></div>
 
 <p align="center"><em>2025年3月中國兩會期間，張國清和陳吉寧在會場交談。1年9個月後，陳吉寧落馬，張國清赴上海「收拾殘局」。</em></p>
@@ -2335,10 +2275,6 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 以下是關於利率及其重要性，你需要了解的資訊。
 
 利率決定個人與企業借貸的成本，例如信用卡、房屋貸款或企業貸款的利息，同時也影響人們存款所能獲得的回報。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div>
-
-<p align="center"><em>習近平和特朗普</em></p>
 
 美聯儲透過設定聯邦基金利率（federal funds rate）的目標區間，影響美國整體利率水準。聯邦基金利率是商業銀行之間進行隔夜借貸時使用的利率。
 
@@ -2445,10 +2381,6 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 梁傑財在中國大陸與台灣的親屬，已獲批緊急簽證可前往美國，當中包括他11歲的兒子。
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0prx5ks.jpg.webp&q=75)
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div>
-
-<p align="center"><em>習近平和特朗普</em></p>
 
 警方表示，11月25日晚上美東時間約9時30分，梁傑財在粵菜餐館下班後乘搭地鐵回家，期間在布魯克林一列地鐵車廂內遭兩名男童接近。
 
@@ -2574,10 +2506,6 @@ Christy全家居於最先起火的宏昌閣，她的丈夫逃生時在樓梯間�
 
 在橫店影視城負責素人短劇拍攝項目的張金泉導演記得，在今年國慶假期，僅明清宮一個區域，每天就要給來自中國各地的遊客拍攝上百部體驗式短劇，這意味著明清宮的7個取景地需要同時開工，每個待機導演需要拍攝15部以上。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div>
-
-<p align="center"><em>習近平和特朗普</em></p>
-
 「這還是我們只拍了提前預約的遊客的情況下，有些遊客想現場買票來玩，我們都拒絕了，真的拍不過來。」張金泉這樣說。
 
 他還提到，甚至有遊客來之前就已經把劇本背得滾瓜爛熟。
@@ -2677,10 +2605,6 @@ BBC中文閱覽過的一個橫店通告群組裡，一個真人劇的男一號�
 8月中旬，他到寧夏夜市拜票，有支持者自製以「洋流」為名的應援海報，這後來被轉化成競選主軸，支持者則以「小水滴」自稱。
 
 在激烈的台北選戰中，沈伯洋最終以66萬票、45.69%得票率，敗給蔣萬安的78萬票、53.72%得票率。不過，這已是民進黨自1998年陳水扁競逐連任失利以來，在台北市長選舉中的最佳成績。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div>
-
-<p align="center"><em>習近平和特朗普</em></p>
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pqhx4z.jpg.webp&q=75)
 
@@ -2850,10 +2774,6 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 「非洲年輕人正在全球尋找機會，而中國顯然已成為他們優先考慮的目的地之一。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div>
-
-<p align="center"><em>習近平和特朗普</em></p>
-
 伊奇科維茨補充說：「對於希望與非洲建立長期關係的國家而言，能否在競爭中贏得這一代人的信任，成為他們實現抱負的地方，至關重要。」
 
 作為加強與非洲關係的一環，北京投入大量資源，推動教育交流和職業培訓，並為非洲學生提供獎學金。
@@ -2947,10 +2867,6 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 微短劇是專為手機觀看而製作、篇幅短小、節奏明快的肥皂劇式作品，近年在中國各地迅速走紅。據估計，中國有超過8.5億人觀看這類內容。
 
 中國政府一直支持微短劇產業的發展，視之為一個具有發展潛力的新興文化產業。但隨著這個產業迅速擴張，影響力日益增大，當局也越來越感到不安。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div>
-
-<p align="center"><em>習近平和特朗普</em></p>
 
 就在新規公布前幾個小時，中國官方媒體刊登了中國國家主席習近平有關互聯網治理的文章。
 
@@ -3048,9 +2964,9 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 
 路透社報道，2026年初，伊朗石油的售價一度較作為市場基準的布倫特原油每桶低10至11美元。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F548b%2Flive%2F3ae38450-f67d-11f1-a7ee-e9bb23496bbd.jpg.webp&q=75" alt="民眾參加集會，悼念42歲廚師梁傑財（暱稱Jacky）。他於11月25日在紐約市一個地鐵月台遭到襲擊，最終傷重不治。示威者身後豎立着一張梁傑財的照片，數名示威者手持標語牌，上面寫着「既然到了能殺人的年齡，就到了能坐牢的年齡」、「我們支持梁傑財」、「亞裔生命同樣重要」及「團結而非分裂」。"></div>
 
-<p align="center"><em>習近平和特朗普</em></p>
+<p align="center"><em>民眾參加集會，悼念42歲廚師梁傑財（暱稱Jacky）。他於11月25日在紐約市一個地鐵月台遭到襲擊，最終傷重不治。示威者身後豎立着一張梁傑財的照片，數名示威者手持標語牌，上面寫着「既然到了能殺人的年齡，就到了能坐牢的年齡」、「我們支持梁傑財」、「亞裔生命同樣重要」及「團結而非分裂」。</em></p>
 
 然而，這些貿易活動大多沒有反映在中國官方的海關數據中。根據船舶追蹤數據，伊朗石油經常在馬來西亞附近海域由一艘油輪轉運至另一艘油輪，抵達中國時則申報原產地為馬來西亞或印度尼西亞。
 
@@ -3186,9 +3102,9 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 「很多人這輩子從來沒去過餐廳，」一名2017年逃離朝鮮的女性告訴BBC。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd3b5%2Flive%2Fba42c130-f528-11f1-8db4-1dd05332343c.jpg.webp&q=75" alt="2026年12月1日早上，列車駛經池袋車站。"></div>
 
-<p align="center"><em>習近平和特朗普</em></p>
+<p align="center"><em>2026年12月1日早上，列車駛經池袋車站。</em></p>
 
 「外出吃一餐的費用，幾乎等於全家一個月的米錢。這是一大筆錢，」這名要求匿名的女性說。
 
@@ -3326,10 +3242,6 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 吃甚麼也很重要。他說，酒精是一種毒素，會在體內引發發炎反應，而高脂肪、高糖分的加工食品同樣如此。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div>
-
-<p align="center"><em>習近平和特朗普</em></p>
-
 他說：「兩者疊加後會形成雙重打擊，引發更強烈的發炎反應，可能使腦霧、噁心和腸胃不適等症狀變得更嚴重。」
 
 斯科利表示，外出飲酒前較理想的餐點選擇是全麥意大利麵（意粉）。由於其纖維含量高、消化速度較慢，因此能減緩酒精的吸收。
@@ -3413,10 +3325,6 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 她補充說：「因此，人們花費大量時間和金錢進行一些實際上可能正在破壞這道屏障的護理程序，這是很諷刺的。」
 
 最新潮流是「雙重清潔」。這種方法原本用於臉部，以清除化妝品和防曬霜。如今，一些網紅也開始將同樣做法用於身體，用沐浴露清洗兩次。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div>
-
-<p align="center"><em>習近平和特朗普</em></p>
 
 但皮膚科顧問醫生、英國皮膚科醫生協會（British Association of Dermatologists）成員艾瑪·韋奇沃思（Dr Emma Wedgeworth）並不認同這種做法。
 
@@ -3550,10 +3458,6 @@ NASA署長賈里德·艾薩克曼（Jared Isaacman）表示，南希·格雷斯�
 
 NASA副署長尼基·福克斯（Nicky Fox）表示：「當你看到它時，可能會覺得那看起來像雜訊，但那些全都是令人驚嘆的恆星。它是離我們最近的鄰居之一。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div>
-
-<p align="center"><em>習近平和特朗普</em></p>
-
 她說：「這是一個非常值得反覆觀測的地方。這裏的觀測大約花了24小時完成，相較之下，我們先前的望遠鏡需要花上數年時間才能做到這一點。」
 
 這座新天文台於8月30日從地球發射升空，能夠拍攝廣闊的太空全景影像。
@@ -3653,10 +3557,6 @@ BBC運用可公開獲取的技術，成功繞過了旨在防止 AI 散佈有害�
 英國政府向BBC表示，英國針對爆裂物設有嚴格法規，並期望所有網路平台採取強力措施，防止其係統遭濫用以進行非法活動。
 
 英國首相貝安德（Andy Burnham）上週警告 ，AI 正處於一個可能造成「重大危害」的「臨界點」。他表示，當英國明年接任二十國集團（G20）輪值主席國時，將推動各國領袖針對新的安全防護措施達成共識。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div>
-
-<p align="center"><em>習近平和特朗普</em></p>
 
 首相指出，英國就業與退休金部（Department for Work and Pensions） 近期遭受的網路攻擊 ，極可能是利用 AI 工具所發動。因此，他希望能針對全球性的 AI 指導原則展開「新一輪的對話」。
 
@@ -3807,10 +3707,6 @@ BBC於4月取得了詳細的炸彈製作指南；四個月後，當我們重新�
 「這意味著兩個人實際上可能在同一則貼文下方看到不同版本的對話，」社群媒體顧問、《Geekout Newsletter》作者馬特·納瓦拉（Matt Navarra）說。
 
 他向BBC分析，Instagram、X、YouTube與Meta等平台，都會對留言進行排序：「具體系統各有不同，但整體原則相當普遍。我們都已習慣動態消息會個人化，但人們可能沒意識到，貼文下方的對話也可能被個人化。因此，留言區看起來像是公眾意見的中立快照，實際上平台可能正在決定你先看到哪些意見。」
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div>
-
-<p align="center"><em>習近平和特朗普</em></p>
 
 擁有Instagram與臉書的Meta發言人告訴BBC：「Instagram與Facebook的AI系統會以與你相關的順序顯示貼文留言，預測你最可能感興趣的內容。」
 

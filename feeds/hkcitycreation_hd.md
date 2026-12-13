@@ -14,23 +14,15 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F11%2FIMG_2881.jpg&q=75" alt="IMG"></div>
 
-<p align="center"><em>IMG</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F11%2FIMG_2876.jpg&q=75" alt="IMG"></div>
 
-<p align="center"><em>IMG</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F11%2FIMG_2899.jpg&q=75" alt="IMG"></div>
-
-<p align="center"><em>IMG</em></p>
 
 悼念人群中，包括昔日居於大埔宏福苑宏昌閣29樓近18年的居民Tom。他在2021年移民英國，周六特意從愛丁堡南下參與悼念活動，並帶領群眾低頭默哀。他希望逝者安息，災民可以逐步回復正常，也希望公義可以長存，即使「我們未必能等到那一天，但始終抱有這個盼望，我們都希望香港堅強。」
 
 66歲的Tom向《大城誌》憶述，大火當日透過居民群組得悉災情，讚揚群組管理員迅速以Excel表格統籌求救及報平安資訊。他昔日居住那一層僅兩、三戶因無人在家倖免，遺憾有鄰居一家三口不幸罹難。他引述電影《玩轉極樂園》的主題曲《Remember Me》，盼各界陪伴街坊走過傷痛，並寄語大眾銘記逝者：「直至世上無一人記得你，才是真正死亡。」
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F11%2FIMG_2730.jpg&q=75" alt="IMG"></div>
-
-<p align="center"><em>IMG</em></p>
 
 已移英四年、任職當地政府部門的26歲蔡小姐說：「在香港，悼念是一件需要獲得允許的事情；但至少在這裡，悼念不是一件容不容許的問題，而是我們可以做、也應該做的事情。在我們還能自由地悼念的時候，我們都需要站出來。」
 
@@ -39,8 +31,6 @@
 另有參與港人表示，雖然身處海外，但對故鄉的悲劇仍感痛心，希望透過獻花表達支持遇難者家屬及倖存者，並送上最誠摯的祝福。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F11%2FIMG_2917.jpg&q=75" alt="IMG"></div>
-
-<p align="center"><em>IMG</em></p>
 
 > 原文出處：[倫敦港人冒雨悼宏福　宏昌閣前居民：世上無人記得，才是真正死亡](https://hkcitycreation.com/2026/11/29/%e5%80%ab%e6%95%a6%e6%b8%af%e4%ba%ba%e5%86%92%e9%9b%a8%e6%82%bc%e5%ae%8f%e7%a6%8f%e3%80%80%e5%ae%8f%e6%98%8c%e9%96%a3%e5%89%8d%e5%b1%85%e6%b0%91%ef%bc%9a%e4%b8%96%e4%b8%8a%e7%84%a1%e4%ba%ba%e8%a8%98/)｜授權：CC BY-NC 4.0
 
@@ -174,8 +164,6 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F11%2FIMG_2874.jpg&q=75" alt="IMG"></div>
 
-<p align="center"><em>IMG</em></p>
-
 已經退休的參與者Titus向《大城誌》表示，雖然火災發生在香港，但對在英港人來說仍是一件好深刻的事，希望響應天主教香港教區周守仁樞機的呼籲，參與這邊的悼念彌撒。
 
 他說：「我們來自香港，根在香港。天主教是大公教，無論任何地方發生了事情，我們都會關懷、祈禱，尤其香港發生了這件事，所以我們更加會關心，我們都很傷心。」
@@ -184,11 +172,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F11%2FIMG_2861.jpg&q=75" alt="IMG"></div>
 
-<p align="center"><em>IMG</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F11%2FIMG_2860.jpg&q=75" alt="IMG"></div>
-
-<p align="center"><em>IMG</em></p>
 
 > 原文出處：[宏福苑大火一年｜在英港人倫敦聖堂悼念：根在香港，我們都很傷心](https://hkcitycreation.com/2026/11/26/%e5%ae%8f%e7%a6%8f%e8%8b%91%e5%a4%a7%e7%81%ab%e4%b8%80%e5%b9%b4%ef%bd%9c%e5%9c%a8%e8%8b%b1%e6%b8%af%e4%ba%ba%e5%80%ab%e6%95%a6%e8%81%96%e5%a0%82%e6%82%bc%e5%bf%b5%ef%bc%9a%e6%a0%b9%e5%9c%a8%e9%a6%99/)｜授權：CC BY-NC 4.0
 
@@ -338,8 +322,6 @@ Marco就是這樣的人，思想行為不落俗套、創新別格——年少喜
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F11%2Fnoma-marco-hongkong-2-rotated.jpg&q=75" alt="Noma marco hongkong"></div>
 
-<p align="center"><em>Noma marco hongkong</em></p>
-
 和遊牧生活十分接近的概念是離散（Diaspora）。主流離散理論認為離散族群會在外地密切聯繫，關心原居地。（Gabriel Sheffer，1986）我憶起電影《給阿嬤的情書》中，主角鄭木生非常鼓勵泰國華僑下一代學習中文的情節；於是便問Marco有否教兩個兒子中文？Marco：「他們都沒機會用。就如我也想教他們英文。但這裡（神山町）根本沒有語境。」
 
 我繼續：「你還有否留意香港新聞嗎？會否因香港發生的一些事觸動情緒？」「以往做新聞，已看已讀太多新聞了。也覺得不需日日讀新聞，」Marco說。「我有訂閱《The New York Times》，相對香港，我更關心伊朗、烏克蘭。」
@@ -378,8 +360,6 @@ Marco就是這樣的人，思想行為不落俗套、創新別格——年少喜
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F11%2Fnoma-marco-hongkong-4.jpg&q=75" alt="Noma marco hongkong"></div>
 
-<p align="center"><em>Noma marco hongkong</em></p>
-
 Marco因工作了解神山町，然後一家定居那裡。當然，神山町亦盡了很大努力去吸引人去居住、工作，又舖超快速的光纖網絡，又成立「神山藝術家駐留計劃」（Kamiyama Artist in Residence），又重置空屋。現在看，當然成功。千萬不要以為肯做就成功——東京政府企圖用錢（六十萬日元） 吸引女子移居鄉下地方 ——不用想也知沒吸引力，計劃很快就流產。
 
 我問Marco「神山町有否曾令你失望？」Marco沉默了兩秒：「我的性格，就是非常Curious。這裡的國際化、Welcoming氛圍的確滿足到我。直到我和太太、小朋友之前去歐洲探朋友。那邊只需大概一小時，就可去由一個國度文化去到另一國度另一文化；這給我刺激很大，似乎可以更滿足我的好奇心。我這段日子正在考慮好不好在歐洲建立另一基地。」
@@ -388,15 +368,11 @@ Marco的感受說明了無論多好的「搶人才計劃」，都不是一勞永
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F11%2Fnoma-marco-hongkong-3.jpg&q=75" alt="Noma marco hongkong"></div>
 
-<p align="center"><em>Noma marco hongkong</em></p>
-
 Marco說過，有一件事發生，令他決定以後必須幫忙有需要的人。那是甚麼事？「有一次與朋友去肯亞長跑。跑之前去內羅比一個商場飲咖啡。突然聽到槍聲、爆炸。見到很多人衝入咖啡室。我楞住了，朋友叫我逃，我才有意識跑。後來才知發生 恐怖襲擊 。我在逃脫中，聽見有小朋友問母親，『我們會否平安？』母親說：『會平安的』我之後就決定必須幫忙他人。」聽完這段往事，我呆了一陣。
 
 他繼續：「之後我就決定組織家庭。」我正想問：「以你自由放飛的性格，為什麼會按社會主流劇本，願意結婚生子？」他自動波解說：「我之前從不覺得自己是好父親。我太投入工作了，又心急。但經歷恐怖襲擊後，我改變了。」謎底終於解開。自然，恐怖襲擊又是一宗事件，改變了Marco的人生原則。這就是旅居生活——不是說他比以往更顛覆約定俗成，而是他不會因瀟灑而堅持獨立特行，反而更願意徹底反省、改變自己，亦不會因以往決定、原則，而侷限自己的反思及下一步決定。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F11%2Fnoma-marco-hongkong-5-rotated.jpg&q=75" alt="Noma marco hongkong"></div>
-
-<p align="center"><em>Noma marco hongkong</em></p>
 
 對談之後第二日，我去了參觀Marco兒子就讀的「森林小學」。那是一所「自由」（Alternative）小學。在那裡，學生與老師會商量每天想學甚麼做甚麼。每日，學生會即場為其他同學煮午飯。如何銜接中學？神山町的自由中學將於2027年4月落成。之後子女的教育、就業如何處理？對於旅居者，世界太大又不會停止轉化，到時自有打算才做決定下一步亦未遲。
 
@@ -549,8 +525,6 @@ Gabriel Sheffer, Modern Diasporas in International Politics. New York, Saint Mar
 他向《大城誌》受訪指出，現在電檢結果幾時收到、作品最終可不可以恢復入圍，已經不是他最關心的重點：「我更在意嘅係大會對整件事嘅處理方式，以及對一套已經正式公布入圍作品嘅交代同尊重。」
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F10%2FWind_2.jpg&q=75" alt="Wind"></div>
-
-<p align="center"><em>Wind</em></p>
 
 紀錄片《風馳電掣》跟隨一班熱愛改裝街車的年輕人，捕捉他們踩車、聚會，在香港街頭尋找屬於自己的自由、友情和快樂。曾銘森說：「對好多人嚟講，佢哋可能只係一班踩住改裝單車、播住重拍音樂嘅後生仔。但我一直想透過電影問大家，一種小眾文化，係咪因為唔被大多數人理解，就唔值得被認真看待？」
 
@@ -808,23 +782,15 @@ Gabriel Sheffer, Modern Diasporas in International Politics. New York, Saint Mar
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F09%2F20260901_HKLGFF_2-1.jpg&q=75" alt="20260901 HKLGFF"></div>
 
-<p align="center"><em>20260901 HKLGFF</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F09%2F20260901_HKLGFF_3.jpeg&q=75" alt="20260901 HKLGFF"></div>
 
-<p align="center"><em>20260901 HKLGFF</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F09%2F20260901_HKLGFF_6.jpg&q=75" alt="20260901 HKLGFF"></div>
-
-<p align="center"><em>20260901 HKLGFF</em></p>
 
 由台灣公視製作的《樹冠羞避》，講述同志、家庭、人際關係等命題，影片簡介提及，長年在中國工作的母親有交往對象，驟然罹癌離世，意外揭開家裡一連串秘密，探問人與人之間究竟要相隔多近、多遠，才能接收到關心，而又不阻礙彼此成長？
 
 導演張均瑜曾受訪說過，人有不同國籍、語言、信仰，就像一棵棵樹站在一起，而組成的森林，那麼人與人之間，特別是家人之間，該如何拿捏相處的距離？如何更同理對方？該片曾入圍台灣金鐘獎多個提名，也入圍東京國際影展世界焦點單元，原本將於本月香港首映。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F09%2F20260901_HKLGFF_4.jpg&q=75" alt="20260901 HKLGFF"></div>
-
-<p align="center"><em>20260901 HKLGFF</em></p>
 
 > 原文出處：[原定同志影展香港首映　台片《樹冠羞避》遭取消放映](https://hkcitycreation.com/2026/09/01/%e5%8e%9f%e5%ae%9a%e5%90%8c%e5%bf%97%e5%bd%b1%e5%b1%95%e9%a6%99%e6%b8%af%e9%a6%96%e6%98%a0%e3%80%80%e5%8f%b0%e7%89%87%e3%80%8a%e6%a8%b9%e5%86%a0%e7%be%9e%e9%81%bf%e3%80%8b%e9%81%ad%e5%8f%96%e6%b6%88/)｜授權：CC BY-NC 4.0
 
@@ -887,8 +853,6 @@ https://youtu.be/YPQI1tRwg8c 籃球教練翁金驊在校園當眾掌摑學生風
 <p align="center"><em>IMG</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F08%2FIMG_2020.jpg&q=75" alt="IMG"></div>
-
-<p align="center"><em>IMG</em></p>
 
 今年六月初，網上流傳的片段揭發，籃球教練翁金驊曾在漢華中學當眾掌摑學生，廿秒內至少連環摑八次。翁金驊其後在社交媒體發帖文向被摑學生道歉，指無論學生犯了任何規則或過失，亦不應以此方式責罰，又表示會「深刻反省，絕不會蹈覆轍」。警方其後以涉嫌普通襲擊拘捕翁金驊，他的道歉帖文亦消失。記者就陳學宇的經歷透過社交媒體向翁查詢，暫未獲回覆。
 
@@ -1000,11 +964,7 @@ https://youtu.be/YPQI1tRwg8c 籃球教練翁金驊在校園當眾掌摑學生風
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F07%2Fkayan-Cheung_5.jpg&q=75" alt="Kayan Cheung"></div>
 
-<p align="center"><em>Kayan Cheung</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F07%2Fkayan-Cheung_2.jpg&q=75" alt="Kayan Cheung"></div>
-
-<p align="center"><em>Kayan Cheung</em></p>
 
 中學畢業後，她在2015年前往台灣發展，升讀東海大學中文系學士、國立臺北藝術大學戲劇碩士，現正攻讀東海大學中文系博士。轉眼間，已經留在台灣11年，她說未來仍然想繼續留在這塊土壤發展。因她覺得，對戲劇創作、寫劇本的她來說，台灣比較舒服和自由，而她希望創作跟平權有關的內容，需要的是創作自由。
 
@@ -1012,11 +972,7 @@ https://youtu.be/YPQI1tRwg8c 籃球教練翁金驊在校園當眾掌摑學生風
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F07%2Fkayan-Cheung_3.jpg&q=75" alt="Kayan Cheung"></div>
 
-<p align="center"><em>Kayan Cheung</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F07%2Fkayan-Cheung_4.jpg&q=75" alt="Kayan Cheung"></div>
-
-<p align="center"><em>Kayan Cheung</em></p>
 
 > 原文出處：[中學玩社際話劇比賽　跟《老表》編劇上堂　港人奪臺北戲劇最佳編劇：多謝家鄉香港](https://hkcitycreation.com/2026/07/10/%e4%b8%ad%e5%ad%b8%e7%8e%a9%e7%a4%be%e9%9a%9b%e8%a9%b1%e5%8a%87%e6%af%94%e8%b3%bd%e3%80%80%e8%b7%9f%e3%80%8a%e8%80%81%e8%a1%a8%e3%80%8b%e7%b7%a8%e5%8a%87%e4%b8%8a%e5%a0%82%e3%80%80%e6%b8%af%e4%ba%ba/)｜授權：CC BY-NC 4.0
 
@@ -1228,8 +1184,6 @@ https://youtu.be/YPQI1tRwg8c 籃球教練翁金驊在校園當眾掌摑學生風
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F05%2F20260529_light_5.jpg&q=75" alt="20260529 light"></div>
 
-<p align="center"><em>20260529 light</em></p>
-
 唐詠然分別奪得香港展能節「卡通人物設計」和「繪畫及廢物再造」的一等獎，意味有機會代表香港在明年5月，到芬蘭出戰國際展能節。她說，宏福苑的火災，還有很多後續處理未完成，也沒有具體方案，不知道要等到甚麼時候。朋友鼓勵「別再等」的情況下，她參加香港展能節，原本只為玩一玩，保持平常心，結果拿到兩個一等獎。
 
 她向《大城誌》受訪指出，宏福苑火災後，他們要勇敢面對、抬頭前行，願逝者一輩子守護宏福苑的居民，讓大家繼續堅強發光。她勉勵災民不要灰心，也不要脆弱得像微弱的燭光，失去力氣、精神和希望，要像正義的戰士一樣行動，不要放棄，也不要退出。
@@ -1238,17 +1192,11 @@ https://youtu.be/YPQI1tRwg8c 籃球教練翁金驊在校園當眾掌摑學生風
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F05%2F20260529_light_2.jpg&q=75" alt="20260529 light"></div>
 
-<p align="center"><em>20260529 light</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F05%2F20260529_light_1.jpg&q=75" alt="20260529 light"></div>
-
-<p align="center"><em>20260529 light</em></p>
 
 她早前提及，從小到大住在宏福苑金，附近滿是草地和花園，微風吹過來，能聞到綠油油的草地香氣，讓她不斷有創作靈感。每晚從窗戶望出去，看見大大的月亮，感覺溫暖、舒服，像催眠一樣使她們幸福入眠。「我們愛宏福苑，這裡留下了我們很多回憶。」大火那時，她打開家門，聽不見火警鐘，也看不見有人，她拉著媽媽一起下樓，看見火勢蔓延得很快。那刻，她感到在天堂的爸爸正保佑她們一家平安。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F05%2F20260529_light_9.jpg&q=75" alt="20260529 light"></div>
-
-<p align="center"><em>20260529 light</em></p>
 
 > 原文出處：[宏福苑聾人災民展能節奪獎　勉勵街坊堅強發光不要放棄](https://hkcitycreation.com/2026/05/29/%e5%ae%8f%e7%a6%8f%e8%8b%91%e8%81%be%e4%ba%ba%e7%81%bd%e6%b0%91%e5%b1%95%e8%83%bd%e7%af%80%e5%a5%aa%e7%8d%8e%e3%80%80%e5%8b%89%e5%8b%b5%e8%a1%97%e5%9d%8a%e5%a0%85%e5%bc%b7%e7%99%bc%e5%85%89%e4%b8%8d/)｜授權：CC BY-NC 4.0
 
@@ -1271,8 +1219,6 @@ https://youtu.be/YPQI1tRwg8c 籃球教練翁金驊在校園當眾掌摑學生風
 那時的他，本身已執好行李箱，準備出門前往會場佈置。他說，初時感到突然，但後來卻一笑置之，因為這已經是香港的常態，不時都會聽到有活動被取消。對他來說，作為一個喜歡動漫的人，會希望自己的作品會被人看見，也會希望跟別人交流自己的創作，參展「 Comic Con」對創作者有幫助，也可學習和觀摩自己欣賞的插畫家。這次被取消參展，他說直接的影響一定有，至少失去一次曝光的機會，但也有可能會因為事件帶來不同際遇，此刻並不能斷言。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F05%2Fcomic-con_IG_2.png&q=75" alt="Comic con IG"></div>
-
-<p align="center"><em>Comic con IG</em></p>
 
 翻查「Hong Kong Comic Con 2026」的官方資料，如今的參展名單上，已經刪走「3C-K38 K.Chung」的攤檔資料，社交專頁上在昨晚7時多，曾刪走原有的參展圖片，今日下午1時多，再上載更新的參展名單。與插畫師收到被取消參展通知的時間吻合。記者已向大會查詢，取消參展的原因是甚麼？涉及多少參展者？為何臨時取消這麼趕急？由誰人決定？涉不涉及政府部門和外來投訴？會否向涉事藝術家賠償？
 
@@ -1306,8 +1252,6 @@ https://youtu.be/YPQI1tRwg8c 籃球教練翁金驊在校園當眾掌摑學生風
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F05%2F%25E8%2587%25AA%25E5%25B7%25B1%25E4%25BA%25BA.jpg&q=75" alt="自己人"></div>
 
-<p align="center"><em>自己人</em></p>
-
 > 原文出處：[繼Pink Dot HK被拒租場後　新城煞停下周開播《自己人》節目](https://hkcitycreation.com/2026/05/20/%e7%b9%bcpink-dot-hk%e8%a2%ab%e6%8b%92%e7%a7%9f%e5%a0%b4%e5%be%8c%e3%80%80%e6%96%b0%e5%9f%8e%e7%85%9e%e5%81%9c%e4%b8%8b%e5%91%a8%e9%96%8b%e6%92%ad%e3%80%8a%e8%87%aa%e5%b7%b1%e4%ba%ba%e3%80%8b%e7%af%80/)｜授權：CC BY-NC 4.0
 
 
@@ -1329,8 +1273,6 @@ Pink Dot HK籌委今日向參與活動的團體發電郵，指一直嘗試另覓
 電郵指出，這十多年Pink Dot HK一直秉承信念，以與眾同樂的嘉年華形式，凝聚LGBTQIA+社群和盟友，向公眾宣揚多元共融價值，期待不久將來，在另一個粉紅天相聚。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F05%2F20260518_PINK-DOT_.jpg&q=75" alt="20260518 PINK DOT"></div>
-
-<p align="center"><em>20260518 PINK DOT</em></p>
 
 翻查資料，Pink Dot HK去年10月曾打算在西九文化區舉行活動，但活動前約兩個月，大會收到西九通知，稱無法租用場地，但未有提供原因，最終在7月31日公告取消活動。總監梁兆輝當時受訪指，與西九已合作多年，對拒絕借場感到遺憾。他不猜測真實的理由，但事件惹來公眾揣測，或多或少會影響國際城市形象。
 
@@ -1374,8 +1316,6 @@ Pink Dot HK籌委今日向參與活動的團體發電郵，指一直嘗試另覓
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F04%2F20260419_%25E9%2587%2591_2.png&q=75" alt="20260419 金"></div>
 
-<p align="center"><em>20260419 金</em></p>
-
 飾演腦麻痺女生、挑戰愛情和身障者性權益議題的廖子妤，憑《像我這樣的愛情》奪得最佳女主角。她激動說，這段時間很亂，要消化提名這件事，很多人指她是「大熱」，但她很怕被很多眼睛注視，奈何卻很喜歡做戲。她要把這個獎獻給父母，多謝對方相信她，從來沒有懷疑她的決定，即使懷疑都沒有告訴她，因為「我要做的事就會做」。
 
 她多謝多人，包括男友「小野」盧鎮業。她說：「22歲來香港，第33屆金像獎提名最佳新演員，今屆是第44屆，希望將來55屆， 66屆、77屆、88屆仍然可以參與金像獎。」
@@ -1397,8 +1337,6 @@ Pink Dot HK籌委今日向參與活動的團體發電郵，指一直嘗試另覓
 電影中，鄧濤升讀台灣新聞系，畢業將至，對身份與未來懸而未決，不願回澳、也留不下台灣，並沉溺在一段曖昧又破碎的關係，在不平凡之旅學習愛。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F04%2F20260419_%25E9%2587%2591_1.png&q=75" alt="20260419 金"></div>
-
-<p align="center"><em>20260419 金</em></p>
 
 最佳攝影：Sion Michel、Richard Bluck《風林火山》
 
@@ -1485,8 +1423,6 @@ Pink Dot HK籌委今日向參與活動的團體發電郵，指一直嘗試另覓
 <p align="center"><em>團隊</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F04%2F%25E5%259C%2598%25E9%259A%258A_2.jpg&q=75" alt="團隊"></div>
-
-<p align="center"><em>團隊</em></p>
 
 高先電影發聲明，同樣指英華女學校稱，事前無授權《給十九歲的我》參與電影節是與事實不符，對此感到非常遺憾，並提及已諮詢法律意見，不排除以法律行動維護公司的聲譽和權益。
 
@@ -1588,8 +1524,6 @@ Pink Dot HK籌委今日向參與活動的團體發電郵，指一直嘗試另覓
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F04%2FHist_2.png&q=75" alt="Hist"></div>
 
-<p align="center"><em>Hist</em></p>
-
 另一方面，記者以腳步來比較不同區域，發現提及香港「政制演變」的部分，設於走廊最入的轉彎「掘頭路」，而四面巨屏沉浸式回顧香港回歸後與中國共同渡過的「焦點時刻」部分，則屬必經之路，展覽範圍落差達數倍。
 
 在「社會變革」展區當中，走廊最入面的轉彎一角「掘頭路」，為香港的「政制演變與社會變遷」部分，內有臨時立法會的合照，亦提及市政局、區域市政局和區議會的篇幅，並展示「完善選舉制度」的文件。若以腳步來計算，該區約有3 x 9步範圍。
@@ -1667,8 +1601,6 @@ Pink Dot HK籌委今日向參與活動的團體發電郵，指一直嘗試另覓
 對他來說，這也是小說比歷史更接近療癒之處。歷史讓人知道曾經，也思考將來怎麼走；文學則讓人與人之間產生共鳴，明白彼此的痛楚和畏懼並不孤單。「這小說療癒的作用多於認識歷史，因為會看到很多不同的香港人的特性；我最想是有種共鳴，讓外面的人、離開香港的人，多點明白香港；不吃人間煙火的人，知道別人在想甚麼。」
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F04%2FHistory_02.png&q=75" alt="History"></div>
-
-<p align="center"><em>History</em></p>
 
 他說自己花了很多時間處理小說最後二十多三十頁，因為那部分正是關乎「如何應對當下」。「眼前好像沒有甚麼選擇，但其實都是要經歷這個階段，走過之後，可能會有其他選擇。」他形容自己是樂觀的。「那種孤單，不僅是你一個，以前的人也經歷過，他們還是活下來了。」時代會留下創傷，但未必只能留下創傷。人活在其中，也不一定只能非黑即白地活。
 
@@ -1794,8 +1726,6 @@ Pink Dot HK籌委今日向參與活動的團體發電郵，指一直嘗試另覓
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F04%2FYahoo_4.png&q=75" alt="Yahoo"></div>
 
-<p align="center"><em>Yahoo</em></p>
-
 記得小二電腦堂，是我人生第一次接觸那厚重重的電腦。無記錯的話，印象中，第一個接觸的網站就是雅虎香港。
 
 由搜尋、電郵到知識庫，伴隨著我一段成長的時光。又怎麼會想到，多年過後，自己的採訪和寫作內容，會被這個遙遠而龐大的美國科企垂青，有些文章可以做到頁首頭條、有些故事會被推送到全港用戶的手機訊息當中。
@@ -1876,19 +1806,13 @@ Pink Dot HK籌委今日向參與活動的團體發電郵，指一直嘗試另覓
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F03%2F260310_1541_CL106791.jpg&q=75" alt="March"></div>
 
-<p align="center"><em>March</em></p>
-
 跟其他電影節相比，王志輝認為香港國際電影節不會專攻特定類型的電影，反而以多元為主，前衛、動畫、短片、紀錄片等盡量包羅萬有；同時希望鼓勵新導演，將新導演的聲音和新思維帶給香港觀眾。
 
 他認為五十年前，大眾看電影的機會相對較少，關注的問題普遍都是民生事情，最重要當然是賺錢買樓，但人生不止於此，電影節的文化作用就是令人開眼界，看事物闊一點，了解世界多一點，從而令到大家不要成為視野狹窄、思考不夠成熟的井底之蛙。藝術從來都是開人眼界，也是電影節需要繼續存在的社會意義。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F03%2F260310_1332_NH102519.jpg&q=75" alt="March"></div>
 
-<p align="center"><em>March</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F03%2F260310_1502_HN204813.jpg&q=75" alt="March"></div>
-
-<p align="center"><em>March</em></p>
 
 筆者細細個都是看香港國際電影節長大，記得有一年在香港文化中心看法國電影《My Name is Hmmm…》，初嘗法國電影「慢慢」說故事的滋味，淡淡然訴說一個成長創傷的故事。電影講述一名被爸爸性侵的少女離家出走，爬進一架貨櫃車內，司機在途中發現女童，嚇了一頓。在女童的請求下，司機沒有趕女童下車，還真誠地照顧了女童一段時間。在車窗望出去的風景、這趟短暫的旅途，卻成了女童感到最舒服和自由自在的時刻。但後來女童被發現是失蹤人士，這位熱心司機被控上拐帶兒童等一系列罪名，而女童被爸爸性侵的問題、真正而看不見的惡卻沒有被正視。原來天意就是這麼弄人，現實社會就是有這樣的複雜性，這可能就是受訪者口中，藝術讓人打開眼界的例子。
 
@@ -1925,8 +1849,6 @@ Pink Dot HK籌委今日向參與活動的團體發電郵，指一直嘗試另覓
 值得一提的是，電影節獲發的准映證不等於商業公映的准映證，若電影節過後仍要上映，或要另外再申請電檢准映證。據知，高先電影為香港的發行商，上映的版本片長為134分鐘。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F03%2FHKIFF26_3.png&q=75" alt="HKIFF26"></div>
-
-<p align="center"><em>HKIFF26</em></p>
 
 而闊別銀幕多年的香港演員梁朝偉，亦有新作上映《寂靜的朋友》，片中研究人與樹的心靈交流。
 
@@ -2222,8 +2144,6 @@ Pink Dot HK籌委今日向參與活動的團體發電郵，指一直嘗試另覓
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F01%2Fmovie_4.png&q=75" alt="Movie"></div>
 
-<p align="center"><em>Movie</em></p>
-
 相關報道： 金像獎投票名單抽走《不赦之罪》等電影 導演譚善揚：好驚訝同難過
 
 > 原文出處：[手記：難熬的新一代](https://hkcitycreation.com/2026/01/14/%e6%89%8b%e8%a8%98%ef%bc%9a%e9%9b%a3%e7%86%ac%e7%9a%84%e6%96%b0%e4%b8%80%e4%bb%a3/)｜授權：CC BY-NC 4.0
@@ -2251,8 +2171,6 @@ Pink Dot HK籌委今日向參與活動的團體發電郵，指一直嘗試另覓
 至於由張吉安自編自導、中國演員范冰冰演出的馬來西亞電影《地母》，觸及馬來西亞政局。范冰冰去年底憑《地母》摘下金馬影后，透過電話發言，感謝金馬獎「始終如一地支持和鼓舞著華語電影人的初心，也願所有的電影可以生生不息，也願中國電影人在電影的光影中綻放出更加璀璨的光芒。」及後引來討論。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F01%2Fmovie_4.png&q=75" alt="Movie"></div>
-
-<p align="center"><em>Movie</em></p>
 
 金像獎抽走《不赦之罪》、《送院途中》等電影的提名資格，有業內人士證實，兩片曾出現在電影名單當中，但過去幾次內部會議，從無討論過會抽走電影的決定，認為可能出現凌駕金像獎內部決定的因素。
 
@@ -2368,8 +2286,6 @@ The Surreal Times／PEN SO ARTLAB
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2F20251230_%25E5%25A0%25B4%25E5%259C%25B0%25E4%25BC%2599%25E4%25BC%25B4_3.jpg&q=75" alt="20251230 場地伙伴"></div>
 
-<p align="center"><em>20251230 場地伙伴</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2F20251230_%25E5%25A0%25B4%25E5%259C%25B0%25E4%25BC%2599%25E4%25BC%25B4_4_.jpg&q=75" alt="20251230 場地伙伴 4"></div>
 
 <p align="center"><em>20251230 場地伙伴 4</em></p>
@@ -2380,15 +2296,9 @@ The Surreal Times／PEN SO ARTLAB
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2F20251230_%25E5%25A0%25B4%25E5%259C%25B0%25E4%25BC%2599%25E4%25BC%25B4_2.jpg&q=75" alt="20251230 場地伙伴"></div>
 
-<p align="center"><em>20251230 場地伙伴</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2F20251230_%25E5%25A0%25B4%25E5%259C%25B0%25E4%25BC%2599%25E4%25BC%25B4_5.jpg&q=75" alt="20251230 場地伙伴"></div>
 
-<p align="center"><em>20251230 場地伙伴</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2F20251230_%25E5%25A0%25B4%25E5%259C%25B0%25E4%25BC%2599%25E4%25BC%25B4_6.jpg&q=75" alt="20251230 場地伙伴"></div>
-
-<p align="center"><em>20251230 場地伙伴</em></p>
 
 至於新上榜的團體，包括官網簡介是簡體字的「香港天籟敦煌樂團」，其創辦人及董事會主席是前全國政協委員、曾反對陳文敏出任香港大學副校長的紀文鳳。
 
@@ -2401,8 +2311,6 @@ The Surreal Times／PEN SO ARTLAB
 康文署指，如獲選為場地伙伴的演藝團體／ 機構在提交建議書時尚未擁有法人團體的法律地位，相關團體／ 機構須在接獲康文署通知後的兩個月內取得上述法律地位， 以便簽署協議。據署方與獲選為場地伙伴的演藝團體溝通， 預計所有團體均可按要求依時辦理有關手續。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2F20251230_%25E5%25A0%25B4%25E5%259C%25B0%25E4%25BC%2599%25E4%25BC%25B4_IG_2.png&q=75" alt="20251230 場地伙伴 IG"></div>
-
-<p align="center"><em>20251230 場地伙伴 IG</em></p>
 
 三角關係：緣盡了也得繼續向前 曾發生過的不會忘記
 
@@ -2456,15 +2364,11 @@ The Surreal Times／PEN SO ARTLAB
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2F20251221_Film_3.png&q=75" alt="20251221 Film"></div>
 
-<p align="center"><em>20251221 Film</em></p>
-
 另一齣《不赦之罪》的口述影像員吳詠軒認為， 儘管健視人士和視障人士生活在同一個城市，走在一樣的街道上，卻很少有機會交流，進一步增加誤解和偏見，視障人士的其他感官，其實比許多人還要好。讓她最印象深刻的是，放映結束後，許多視障參與者積極向導演和演員提問，分享觀後感，充分用了他們最擅長的方式來欣賞、感受和消化電影。
 
 而《毛家》的口述影像員周曉彤就說， 寫稿時發現自己對身邊事物的認知很貧乏，例如她分不清狗隻的品種，也說不清不同種類的工程車輛。在寫稿和聆聽口述影像的過程中，讓她更有意識地觀察了解身邊的一草一木，不再是匆匆一瞥就算了。她希望以後任何電影場次都可以有口述影像服務，達到真正的共融。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2F20251221_Film_2.png&q=75" alt="20251221 Film"></div>
-
-<p align="center"><em>20251221 Film</em></p>
 
 > 原文出處：[從口述影像憶初戀印記　視障者：原來看齣戲這麼難](https://hkcitycreation.com/2025/12/21/%e5%be%9e%e5%8f%a3%e8%bf%b0%e5%bd%b1%e5%83%8f%e6%86%b6%e5%88%9d%e6%88%80%e5%8d%b0%e8%a8%98%e3%80%80%e8%a6%96%e9%9a%9c%e8%80%85%ef%bc%9a%e5%8e%9f%e4%be%86%e7%9c%8b%e9%bd%a3%e6%88%b2%e9%80%99%e9%ba%bc/)｜授權：CC BY-NC 4.0
 

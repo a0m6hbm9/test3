@@ -248,6 +248,16 @@ Happy homemaker or modern-day submission? Poppy Jay steps inside the world of tr
 
 
 ---
+### How fans versus owners battle gives Pochettino opportunity at Man Utd
+
+*2026-12-13 07:39*
+
+BBC Sport columnist Tony Pulis explains why Mauricio Pochettino's situation at Manchester United shows managers are not just tacticians and psychologists, sometimes they have to be politicians and peacemakers too.
+
+> 原文出處：[How fans versus owners battle gives Pochettino opportunity at Man Utd](https://www.bbc.co.uk/sport/football/articles/crgqxpdp77pgo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ### Drama, chaos and uncertainty - a game to sum up Man City's season
 
 *2026-12-12 21:19*
@@ -285,16 +295,6 @@ Liverpool failed to score at Anfield for the fourth time in the Premier League t
 Ipswich's defending against Newcastle is described as "pathetic" and "humiliating" as pressure increases on boss Gary O'Neil following their latest loss.
 
 > 原文出處：['Pathetic' and 'humiliating' - pressure increases on O'Neil after loss](https://www.bbc.co.uk/sport/football/articles/cx7v2g0p706zo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-### Britain's Smith beaten by Bivol as two-weight world title dream dashed
-
-*2026-12-12 18:06*
-
-Callum Smith's dream of becoming a two-weight world champion looks over after he is comfortably outpointed by Dmitry Bivol.
-
-> 原文出處：[Britain's Smith beaten by Bivol as two-weight world title dream dashed](https://www.bbc.co.uk/sport/boxing/articles/cj3vg0en3d2qo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

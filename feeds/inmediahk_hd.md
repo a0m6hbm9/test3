@@ -448,15 +448,11 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55698521938_a4b52e2f60_b.jpg&q=75" alt="嶺大提供圖片"></div>
 
-<p align="center"><em>嶺大提供圖片</em></p>
-
 「校園無欺凌指數」則按年下跌1.34%，由3.72跌至3.67，小學欺凌情況普遍比中學嚴重，相比肢體欺凌，言語欺凌更為普遍。
 
 嶺大提供圖片
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55697424082_817f17b596_b.jpg&q=75" alt="嶺大提供圖片"></div>
-
-<p align="center"><em>嶺大提供圖片</em></p>
 
 何濼生表示，壓力增加皆會令欺凌數字上升或下跌，一受不住壓力、較脆弱學生，如未能應付個人情緒，一旦讓其他人同學看見，便容易成為受欺凌對象。他籲家長教導小朋友管理個人情緒，受欺凌時採取「唔理咁多」、「唔係咁著意」，欺凌者便會放棄，「如果遇到啲蝦你嘅人，你唔好理咁多，亦都唔好驚，盡量你當冇到，咁樣其實係最好嘅方法減少欺凌」。
 
@@ -466,13 +462,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55698522153_cdb73c34da_b.jpg&q=75" alt="嶺大提供圖片"></div>
 
-<p align="center"><em>嶺大提供圖片</em></p>
-
 嶺大提供圖片
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55698592529_528bb7b103_b.jpg&q=75" alt="嶺大提供圖片"></div>
-
-<p align="center"><em>嶺大提供圖片</em></p>
 
 港大臨床醫學院兒童及青少年科學系臨床教授葉柏強指，香港學校之間的競爭加劇，認為小朋友快樂成長、全方位發展至為重要，如過於著重學術表現，反過來影響學生睡眠質素及身心健康，籲社會更重視全人培育，給予小朋友一個開心環境成長。
 

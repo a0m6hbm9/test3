@@ -778,7 +778,7 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 
 澳大利亚总理阿尔巴尼斯将在G20期间首次与OpenAI首席执行官奥尔特曼举行面对面会晤。
 
-<div align="center"><img src="https://i3.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/d4/6d/2cd143a44257ac408fa69b4fb446/20261211185997485509-original.jpg?w=800&ssl=1&quality=75" alt="The Prime Minister has convened a national response with agencies responding together to a spate of cyber security attacks."></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fd4%2F6d%2F2cd143a44257ac408fa69b4fb446%2F20261211185997485509-original.jpg&q=75" alt="The Prime Minister has convened a national response with agencies responding together to a spate of cyber security attacks."></div>
 
 <p align="center"><em>The Prime Minister has convened a national response with agencies responding together to a spate of cyber security attacks.</em></p>
 
@@ -826,7 +826,7 @@ Share this with family and friends
 
 SBS 廣東話節目報道澳洲各大城市、中、港、台及全球新聞，並在各地設有廣東話通訊員，搜羅當地人文時事與趣聞。
 
-![](https://i3.wp.com/videocdn-sbs.akamaized.net/u/video/SBS/managed/images/2025/06/16/2433461315812_06160406_image162505_full.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvideocdn-sbs.akamaized.net%2Fu%2Fvideo%2FSBS%2Fmanaged%2Fimages%2F2025%2F06%2F16%2F2433461315812_06160406_image162505_full.jpg&q=75)
 
 SBS廣東話電台節目，每日上午9點透過SBS Radio 1收聽我們的廣東話節目。報道澳洲各大城市、中、港、台及國際新聞，並在全球各地設有廣東話通訊員，搜羅當地人文時事與趣聞。
 

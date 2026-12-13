@@ -26,8 +26,6 @@
 
 发言嘉宾包括Muhammad Asim Khan Nyazee、Zarmina Baloch博士、Sidra Jalil、Junaid Ahmed、Kamran Khan以及巴赫里亚大学学生Laiba Farid。
 
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113500.png?w=1200&ssl=1&quality=75)
-
 > 原文出處：[国际会议探讨中巴经济走廊2.0框架下青年机遇与数字化转型](https://chinese.app.com.pk/2026/12/11/35717/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
 
 
@@ -57,8 +55,6 @@
 会议重点讨论了巴基斯坦国家人工智能赋能计划、自主人工智能基础设施以及发展国内人工智能计算能力的机遇。
 
 双方探讨了与华为合作建立国家人工智能中心的可能性，旨在为初创企业、开发者、专业人士和学生提供价格合理的计算资源。双方还探讨了人工智能代币和本地人工智能基础设施投资的相关机遇。
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113500.png?w=1200&ssl=1&quality=75)
 
 > 原文出處：[技术部长与华为代表团探讨人工智能网络安全和数字基础设施领域的合作](https://chinese.app.com.pk/2026/12/11/35714/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
 
@@ -94,8 +90,6 @@
 
 总统在国际人权日重申巴基斯坦对人权的承诺
 
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113500.png?w=1200&ssl=1&quality=75)
-
 中国芯片设备行业蓄势待发，即将迎来强劲增长
 
 Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛起的关键
@@ -126,8 +120,6 @@ Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛�
 
 此次运行图调整正值中国持续推进高速铁路技术创新之际。目前，中国正进一步朝着实现时速400公里高铁商业化运营的目标迈进。
 
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113500.png?w=1200&ssl=1&quality=75)
-
 > 原文出處：[北京—上海高铁将再次提速，所有列车将采用时速350公里的“复兴号”动车组](https://chinese.app.com.pk/2026/12/11/35708/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
 
 
@@ -150,8 +142,6 @@ Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛�
 
 他指出，金砖国家机制可以帮助各国共同应对人工智能、就业和青年发展等方面的挑战，并表示希望中国在即将担任轮值主席国期间能够提出更多富有启发性的想法。
 
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113500.png?w=1200&ssl=1&quality=75)
-
 > 原文出處：[金砖国家论坛在厦门举行，聚焦合作与共同发展](https://chinese.app.com.pk/2026/12/10/35706/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
 
 
@@ -169,8 +159,6 @@ Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛�
 英国-巴基斯坦工商会领导层以及苏格兰政府、英美烟草公司、科奇集团、BSQ资本、Fodere Critical Minerals和Tech & Over的代表也出席了会议。
 
 一些关注酒店业、培训技能和妇女经济赋权的商界人士也参加了会议。部长在开场白中感谢英国巴基斯坦工商会自1979年以来为促进英巴两国企业与两国政府之间的联系所做出的努力。他表示，巴基斯坦的地理位置、年轻且技术娴熟的劳动力以及正在进行的经济改革，使其成为英国企业拓展供应链、进军海湾地区、中亚和中国市场的天然合作伙伴。
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113500.png?w=1200&ssl=1&quality=75)
 
 > 原文出處：[巴基斯坦商务部长：巴基斯坦崛起为贸易枢纽和投资目的地](https://chinese.app.com.pk/2026/12/10/35702/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
 
@@ -194,8 +182,6 @@ Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛�
 
 他强调，任何权利受到侵犯的人都必须获得司法救济和公平对待。
 
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113500.png?w=1200&ssl=1&quality=75)
-
 > 原文出處：[总统在国际人权日重申巴基斯坦对人权的承诺](https://chinese.app.com.pk/2026/12/10/35699/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
 
 
@@ -203,8 +189,6 @@ Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛�
 ### 中国芯片设备行业蓄势待发，即将迎来强劲增长
 
 *2026-12-10*
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113500.png?w=1200&ssl=1&quality=75)
 
 巴通社伊斯兰堡，12月10日电据野村证券评估，中国半导体设备行业正进入一个重要的增长周期。预计国内领先制造商2026年的新订单增长率将超过50%，且2027年的大部分产能已被预订。人工智能、存储芯片和先进半导体制造领域的投资不断增长，推动了市场需求。
 

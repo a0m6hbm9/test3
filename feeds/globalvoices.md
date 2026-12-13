@@ -1824,8 +1824,6 @@ Firi Rahman： 我想透過這次的作品，來講述我自己的故事。我�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F01%2FDSC01063-scaled-1.jpg&q=75" alt="Photo of an installation of Firi Rahman. Courtesy of Saskia Fernando Gallery via Groundviews. Used with permission."></div>
 
-<p align="center"><em>Photo of an installation of Firi Rahman. Courtesy of Saskia Fernando Gallery via Groundviews. Used with permission.</em></p>
-
 圖片來自 Groundviews ／經授權使用
 
 Groundviews：您作品中的鸚鵡，又代表了什麼呢？
@@ -2491,8 +2489,6 @@ When we say dal bhat, it is only a short form that also includes tarkari (curry)
 Sharma 又說道：「而且我們吃的實際上不只是白飯──扁豆湯、蔬菜咖哩、還有其他的綠葉蔬菜，每樣配菜都讓米飯嘗起來更加地芳香可口，讓整道料理吃起來更加美味。」
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F04%2Fdv4.jpg&q=75" alt="Photo by Jana Ašenbrennerová via Nepali Times. Used with permission."></div>
-
-<p align="center"><em>Photo by Jana Ašenbrennerová via Nepali Times. Used with permission.</em></p>
 
 在當地，達八無疑是道樣式多變的傳統美食；但出了尼泊爾和南亞，它也同樣廣受世人喜愛。
 

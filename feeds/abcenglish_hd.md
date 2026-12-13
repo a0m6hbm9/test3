@@ -1,3 +1,13 @@
+### Melbourne's Jewish community looks for a brighter future after Bondi
+
+*2026-12-13 07:48｜Melissa Brown*
+
+Members of Melbourne's Jewish community have gathered in St Kilda at Songs for Bondi, a memorial to mark one year since the Bondi terror attack that killed 16 people.
+
+> 原文出處：[Melbourne's Jewish community looks for a brighter future after Bondi](https://www.abc.net.au/news/2026-12-13/songs-for-bondi-commemorations-melbourne-jewish-community/107489228)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ### Israelis hold rival rallies over Eisenkot’s government, 30 arrested in Tel Aviv
 
 *2026-12-13 06:57｜Rex Siu*
@@ -235,13 +245,3 @@ In Kununurra, where childcare fees have increased by hundreds of dollars a week,
 When Mark Tabone made a post about fire extinguishers in a Kombi lovers' Facebook group, he wasn't expecting a reply from an Australian sporting icon. He also didn't anticipate it leading to enduring love and a second marriage for both of them.
 
 > 原文出處：[How golden girl of the pool Lisa Curry found love with her king of rock](https://www.abc.net.au/news/2026-12-13/love-story-lisa-curry-mark-tabone/107393176)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-### Parents urged to avoid dangerous e-bikes and e-scooters as Christmas gifts
-
-*2026-12-12 22:30｜Gavin McGrath*
-
-Many teens would have an e-scooter or e-bike at the top of their Christmas wish list. Experts say they can be dangerous and are, in many cases, illegal.
-
-> 原文出處：[Parents urged to avoid dangerous e-bikes and e-scooters as Christmas gifts](https://www.abc.net.au/news/2026-12-13/parents-urged-to-avoid-dangerous-illegal-ebikes-and-escooters/107487922)｜授權：版權屬澳洲廣播公司（ABC）及公眾

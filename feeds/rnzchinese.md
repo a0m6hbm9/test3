@@ -3592,8 +3592,6 @@ Video player removed for printing
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--9INmF6XR--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JF04YY_20261117_0S8A9088_jpg&q=75" alt="Lu Qingyuan"></div>
 
-<p align="center"><em>Lu Qingyuan</em></p>
-
 长者学生通过图解的场景，学习乘坐公交时会用到的英语表达。
 
 据新西兰高等教育委员会（Tertiary Education Commission，TEC）提供的信息，目前支持移民学习英语的两个主要资助项目是英语语言教学计划（English Language Teaching，ELT）和预付费英语辅导课程（Pre-purchased English Language Tuition，PELT）。

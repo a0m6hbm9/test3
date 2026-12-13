@@ -76,17 +76,17 @@
 
 *2026-12-13 10:07｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9821e80f1a8b00a6d4eac7af08eefd82.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9821e80f1a8b00a6d4eac7af08eefd82.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4f29821f1c61268547a66bdacf2f39ea.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4f29821f1c61268547a66bdacf2f39ea.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f2f5b092a1a0f8bec8ef1799c5155584.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff2f5b092a1a0f8bec8ef1799c5155584.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8736f3623c59f5a87f4ae7f9f7d8074f.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8736f3623c59f5a87f4ae7f9f7d8074f.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/bd6ea0eb85a40e75c03851761b812a8d.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fbd6ea0eb85a40e75c03851761b812a8d.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/18b3e6c6ddf3f59a18ef10e4a8e32650.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F18b3e6c6ddf3f59a18ef10e4a8e32650.jpg&q=75)
 
 (澳門電台消息) 今日(13日)是南京大屠殺死難者國家公祭日，澳門特區政府早上在路環保安高校舉行公祭儀式。行政長官岑浩輝、全國政協副主席何厚鏵、澳門中聯辦主任鄭新聰、外交部駐澳特派員公署特派員卞立新、解放軍駐澳部隊司令員陳文勝，以及本澳主要官員和社會各界約 300人出席。
 
@@ -116,7 +116,7 @@
 
 *2026-12-13 10:33｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1d31dda0acbda761ec5ccd10631731d1.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1d31dda0acbda761ec5ccd10631731d1.jpg&q=75)
 
 (澳門電台消息) 廉署表示，有關特別的士投訴的調查接近尾聲，預計明年 (2027年)上半年公佈調查結果。
 
@@ -146,7 +146,7 @@
 
 *2026-12-13 11:13｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/05d986b09a16be93515d87279d92ac45.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F05d986b09a16be93515d87279d92ac45.jpg&q=75)
 
 (澳門電台消息) 國家主席習近平乘坐專機離開北京，應美國總統特朗普邀請，前往邁阿密出席二十國集團 (G20) 峰會。中央辦公廳主任蔡奇、外長王毅、國務院副總理何立峰等陪同出訪。
 
@@ -162,7 +162,7 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 *2026-12-07 14:50｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6fa3ccab5135d6732f361767b73adcd4.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6fa3ccab5135d6732f361767b73adcd4.jpg&q=75)
 
 【澳門再啟新程】世界冠軍朱雨玲的伯樂與傳承
 
@@ -194,11 +194,81 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 
 ---
+### 以色列總理艾森科特任命新任駐美大使
+
+*2026-12-13 15:40｜澳廣視 TDM（澳門廣播電視）*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F781f6854ac7ff67f3bca9f9ebf93084a.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe38f59de5aa409417a39f1fdcca73a1a.jpg&q=75)
+
+(澳門電台消息) 以色列總理艾森科特任命現任以色列駐德國大使普羅索爾為新任駐美國大使。以色列官員表示，有關任命由艾森科特和新任外長拉皮德共同決定。
+
+現年 68歲的普羅索爾是資深外交官，曾任以色列外交部總司長、以色列常駐聯合國代表及駐英國大使。
+
+早前有分析指，以色列新任大使將重點處理以美關係從“援助”轉為“夥伴”的談判，以及在伊朗問題上的合作等。(鄭家賜 李美琪)
+
+> 原文出處：[以色列總理艾森科特任命新任駐美大使](https://www.tdm.com.mo/zh-hant/news/1272318)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+
+
+---
+### 女籃聯賽：大昌 38-75 昊青，火鳥 78-34 赤兔
+
+*2026-12-13 15:39｜澳廣視 TDM（澳門廣播電視）*
+
+全澳籃球聯賽女子公開組，昊青75比38大勝大昌，連贏四場，排B組首位。
+
+身處B組藍衫的昊青賽前三連勝，接著面對大昌，雖然只有八人出戰，但展現出壓倒性的優勢，莫秋萍和余淑華聯手包辦球隊首19分，其中莫秋萍首節已取得雙位數得分，全場共有15分進帳，助昊青大比數24比7領先，進入第二節大昌逐漸回勇，隨後製造不少威脅給對手，但要收窄差距並不容易，半場過後仍落後20分昊青並未放慢節奏，餘下時間保持強攻，不斷拉開優勢令勝負失去懸念，結果昊青75比38大勝大昌，連贏四場，排B組首位。
+
+同組另一場，白衫的火鳥迎戰赤兔，只有在首節拉成均勢，鬥至13平手，分水嶺在第二節出現，同樣形成一面倒戰況，戴婉琪和勞美欣合力搶分，協助火鳥單這節領先21比5拉開距離，之後都能保持強勢，區藹瑩尾段更接連得手，射入全場最高18分，結果火鳥78比34大勝赤兔，暫時取得兩勝一負。
+
+> 原文出處：[女籃聯賽：大昌 38-75 昊青，火鳥 78-34 赤兔](https://www.tdm.com.mo/zh-hant/news/1272315)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+
+
+---
+### 塞國炸藥廠爆炸至少11死 全國哀悼三天
+
+*2026-12-13 15:37｜澳廣視 TDM（澳門廣播電視）*
+
+塞爾維亞首都市郊炸藥工廠爆炸事件增至最少11人死亡，超過1700人受傷，傷者包括20多名鄰近中資企業的中方員工。調查指，爆炸可能涉及人為破壞。塞爾維亞當局宣布，全國周日起哀悼三天。
+
+塞爾維亞炸藥工廠爆炸，傷者眾多，不少民眾伸出援手。在首都貝爾格萊德市中心，大批民眾當地周六排隊捐血。亦有當地居民自發組織運送飲用水及食物等應急物資援助災民。
+
+涉事的炸藥工廠位於貝爾格萊德西南部巴里奇鎮，當地周六凌晨發生多次猛烈爆炸，現場火光衝天，濃煙密布。當地地震調查局記錄到，該工廠在十五分鐘內發生超過十次爆炸，最強一次震動規模相當於2.8級地震。
+
+天亮後可以看到，工廠已被炸成廢墟，周邊多幢建築物亦嚴重受損，現場多處火種未救熄。事件造成多人死亡，逾千人受傷。中國駐塞爾維亞大使館證實，事件導致鄰近兩間中資企業20多名中方員工受傷。
+
+塞爾維亞當局已下令疏散當地及鄰近地區約六千名居民，又宣布全國周日起為爆炸罹難者哀悼三天。目前事故原因仍在調查，當局指，不排除涉及人為蓄意破壞的可能。
+
+【此稿於15:30更新】
+
+> 原文出處：[塞國炸藥廠爆炸至少11死 全國哀悼三天](https://www.tdm.com.mo/zh-hant/news/1272276)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+
+
+---
+### 團體辦AI應用課程推動智能辦公
+
+*2026-12-13 15:30｜澳廣視 TDM（澳門廣播電視）*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F66d4a32f66537423f372327d123a7cb0.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff6831c6e35529b91534b034ed20c13ed.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa26211d2c8993eca861745cdc034bbd7.jpg&q=75)
+
+(澳門電台消息) 澳門國際科技產業發展協會舉辦面向在職人士的 AI應用課程，希望解決文職、行政、秘書及中小企員工在數碼辦公時代的痛點，提升辦公效率、管理能力及競爭力，約 30人參與。
+
+課程結合主流大模型工具及文件管理、知識檢索、簡報製作等應用方法，帶領學員從零開始建立個人 AI工作系統。協會會長李彩紅稱，協會近年持續推動 AI技術在澳門各界普及應用，希望讓更多市民認識和用好 AI，今次活動亦延伸至職場場景，推動在職人士嘗試 AI工具，逐步形成澳門特色的智能化辦公文化，為區域科技創新與產業升級注入活力，提升社會數字素養。 (潘幸暉 梁婉琦)
+
+> 原文出處：[團體辦AI應用課程推動智能辦公](https://www.tdm.com.mo/zh-hant/news/1272321)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+
+
+---
 ### WTT香港總決賽 王楚欽無緣男單決賽
 
 *2026-12-13 14:52｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/716e83b2fe6b534c6894a0bc7d286d91.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F716e83b2fe6b534c6894a0bc7d286d91.jpg&q=75)
 
 (澳門電台消息) 世界乒乓球職業大聯盟 (WTT) 香港總決賽男單賽事，國乒的王楚欽無緣決賽，在 4強對巴西的卡爾德拉諾，在打足 7局下，輸 3:4出局。
 
@@ -214,9 +284,9 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 *2026-12-13 14:28｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b5e4c8d27bd1313a9905fb5eb8c488ee.jpg?w=800&ssl=1&quality=55)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb5e4c8d27bd1313a9905fb5eb8c488ee.jpg&q=50)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a340a41438a053c6011389cc8420db57.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa340a41438a053c6011389cc8420db57.jpg&q=75)
 
 (澳門電台消息) 第 43屆公益金百萬行接近尾聲，澳門日報讀者公益基金會理事長黃國勝受訪稱，今日 (13日) 天氣為活動帶來考驗，主辦方事前已制定備用方案，最終未有啟用，現場秩序井然。他稱，天氣無阻大眾參與百萬行的決心，共 4萬多人參與，並籌得 1,600多萬元善款，與去年 (2025年) 的 1,700多萬元的成績接近，形容非常滿意。
 
@@ -232,7 +302,7 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 *2026-12-13 13:33｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f17450768cc09c44a26124b6528fe702.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff17450768cc09c44a26124b6528fe702.jpg&q=75)
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2c8f6ed028de4ef4cc1cc3840ae94da0.jpg&q=75)
 
@@ -356,7 +426,7 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1a045cd370e825e2d086c3a83a68850f.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b66eed3eb396a79ee0220d611de185eb.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb66eed3eb396a79ee0220d611de185eb.jpg&q=75)
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4c01fa6d2c755d2ceb7b300d2d0520ba.jpg&q=75)
 
@@ -422,7 +492,7 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F808ccdc42d78dc006d322f82cd0f0ef3.jpg&q=75)
 
-![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/12c81b8ade4c0f7ae79e09443d482dac.jpg?w=800&ssl=1&quality=70)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F12c81b8ade4c0f7ae79e09443d482dac.jpg&q=70)
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9f16b73b3df3ce0f3019b916a56d0139.jpg&q=75)
 
@@ -879,65 +949,3 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 事發在當地今日 (12日)凌晨，涉事企業負責人表示，首次爆炸發生在處理炸藥乾燥工序的自動化生產車間。(黃彩嬋 李美琪) 註: 此稿於 23:09增加內容
 
 > 原文出處：[塞爾維亞炸藥廠爆炸事故增至11死](https://www.tdm.com.mo/zh-hant/news/1272159)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
-
-
----
-### 伊朗稱1艘超級油輪霍爾木茲海峽觸雷起火
-
-*2026-12-12 21:40｜澳廣視 TDM（澳門廣播電視）*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F64ceb65ec4d5f0937673f40875efeea1.jpg&q=75)
-
-(澳門電台消息) 伊朗伊斯蘭革命衛隊海軍發表聲明稱， 1艘違規的超級油輪於當地昨晚 (11日)在霍爾木茲海峽南部觸雷，發生爆炸並起火。
-
-聲明稱，涉事油輪載有逾 200萬桶原油，機艙嚴重受損，被棄置於霍爾木茲海峽南部沿岸水域。革命衛隊海軍持續監控海峽通航情況，伊方有關部門將嚴肅處理任何違反已公布通航規定的行為。(黃彩嬋 李美琪)
-
-> 原文出處：[伊朗稱1艘超級油輪霍爾木茲海峽觸雷起火](https://www.tdm.com.mo/zh-hant/news/1272117)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
-
-
----
-### 論壇探討AI時代產業發展
-
-*2026-12-12 21:29｜澳廣視 TDM（澳門廣播電視）*
-
-人工智能發展日新月異，有協會舉辦論壇，探討AI時代對工作、學習、產業發展的影響。
-
-有與會者表示，AI技術發展迅速，部分教材與實際職場需求有一定差距，建議增強業界與學校及培訓機構的合作，令學生及在職人士更快速地提升AI技能，並累積實際經驗。主辦的聚賢同心協會表示，將整理論壇意見，期望惠及企業、僱員及社會發展。
-
-> 原文出處：[論壇探討AI時代產業發展](https://www.tdm.com.mo/zh-hant/news/1272147)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
-
-
----
-### “廟宇多點”文化走進社區活動開幕
-
-*2026-12-12 20:51｜澳廣視 TDM（澳門廣播電視）*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcfc863c4d4c7be3400fc9540a718d542.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9f3dd17d7105bd86ba90fc5d12e7190a.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5632faedf7cf9bd263e5c458c5d5cd0c.jpg&q=75)
-
-(澳門電台消息) 以“廟宇多點”為主題的文化走進社區系列活動今日 (12日)開幕，連續 2個週六日在康公廟前地及蓮溪新廟前地同步舉行，打造傳統文化廟會，設有市集、懷舊美食、非遺技藝表演和“廟會文化盆菜體驗”等。
-
-主辦的文化體育局局長梁惠敏致辭表示，康公廟與蓮溪新廟見證城市及社區發展，承載街坊生活記憶，是澳門珍貴文化寶庫，保育廟宇文化不僅是修葺建築及保存器物，更要守護人情、信念和習俗。她稱，當局重視廟宇建築保育與傳承，持續開展修復、巡查、講座和導賞等，增進大眾尤其青少年對文化遺產的認識與責任感，同時澳門作為“一基地”角色，將善用廟宇眾多的特色優勢，講好澳門故事，傳播中華優秀傳統文化。(謝娜娜 李美琪)
-
-> 原文出處：[“廟宇多點”文化走進社區活動開幕](https://www.tdm.com.mo/zh-hant/news/1272114)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
-
-
----
-### 14中國公民受塞爾維亞炸藥廠爆炸波及留院治療
-
-*2026-12-12 20:28｜澳廣視 TDM（澳門廣播電視）*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2bc4d27d4296874a3ca1741737a1735c.jpg&q=75)
-
-(澳門電台消息) 塞爾維亞首都貝爾格萊德郊區炸藥廠爆炸事故，至今造成 1,000多人受傷，1名消防員殉職。中國駐塞爾維亞大使館表示，受事故波及，目前有14名中國公民留院治療。
-
-塞爾維亞看守政府總理馬楚特表示，目前約 340名居民因事故失去住所，被安置在 3所小學內，有關部門正籌備更多安置場所。他又稱，已召集舉行政府緊急會議，研究事故應對措施。
-
-事發當地今日 (12日)凌晨約 3時半，位於貝爾格萊德西南面郊區巴里奇地區的炸藥廠，傳出劇烈爆炸聲。內務部應急管理部門負責人稱，炸藥廠在爆炸中幾乎被夷為平地，周邊大量民房嚴重受損，部分房屋坍塌。消防救援人員已阻止火勢蔓延，正逐戶搜尋被困人員。
-
-涉事炸藥廠所在的市鎮已宣布進入緊急狀態，當地正開展救援工作。檢方稱，將授權有關部門調查爆炸事故。(黃彩嬋 李美琪)
-
-> 原文出處：[14中國公民受塞爾維亞炸藥廠爆炸波及留院治療](https://www.tdm.com.mo/zh-hant/news/1272111)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
