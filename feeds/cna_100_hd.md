@@ -30,7 +30,7 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -68,7 +68,7 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -108,7 +108,7 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -150,7 +150,7 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -234,7 +234,7 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -324,6 +324,186 @@
 
 
 ---
+### TPBL洋將洛斯柯轟32分、11籃板　海神淹沒特攻收5連勝
+
+*2026-12-13 17:45｜更新：2026-12-13 18:06｜標籤：高雄全家海神、台灣職業籃球大聯盟、阿巴西、林韋翰*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/799x1200_wmky_0_C20261213000119.jpg?w=1200&ssl=1&quality=75" alt="台灣職業籃球大聯盟（TPBL）13日下午在新莊體育館由高雄全家海神交手新北中信特攻，終場海神以108比103勝出，陣中洋將洛斯柯（Rosco Allen）（右）拿下全場最高的32分。中央社記者吳家昇攝 115年12月13日"></div><p align="center"><em>台灣職業籃球大聯盟（TPBL）13日下午在新莊體育館由高雄全家海神交手新北中信特攻，終場海神以108比103勝出，陣中洋將洛斯柯（Rosco Allen）（右）拿下全場最高的32分。中央社記者吳家昇攝 115年12月13日</em></p>
+
+（中央社記者 黎建忠 台北13日電）TPBL高雄全家海神今天作客新北中信特攻，靠著團隊高達65%的2分球命中率，加上洋將洛斯柯攻下32分、11籃板，終場以108比103擊敗特攻，拿下近期5連勝，續坐聯盟龍頭。
+
+台灣職業籃球大聯盟（TPBL）近況超夯的海神，今天作客特攻主場，首節就以28比20領先，上半場結束持續以55比49取得優勢。
+
+易籃後雙方攻勢相當，海神靠著洋將杭特、洛斯柯（Rosco Allen）分別攻下10、7分，特攻同樣靠著洋將猛士（Clay Mounce）、法拉帝（Vladimir Brodziansky）抗衡，前3節結束，海神持續以81比75領先。
+
+進入到關鍵第4節，特攻靠著一波不可思議的27比10攻勢，在時間剩下5分鐘時，將分數反以102比91超前，並取得雙位數領先。
+
+沒想到海神展現韌性，再回敬一波13比1的攻勢，讓雙方在終場前1分31秒時，再度取得1分超前；接著雙方攻勢停擺，海神靠著杭特（Hunter Maldonado）在終場前23秒投進關鍵2分中距離，幫助球隊取得106比103領先。
+
+終場前20秒內，特攻包括林韋翰、阿巴西共3次在三分線外出手，可惜都沒能破網追平戰局，只能看著海神收下5連勝。
+
+海神射手于煥亞全場雖僅攻下11分，但有9分在關鍵第4節獲得，他賽後受訪時表示，「前3節全隊失誤太多，防守也都沒有到位，我對自己表現也不滿意，所以想說還有時間，就很想幫球隊獲勝。」
+
+海神近期收下5連勝，于煥亞也提到，連勝狀態球隊氣氛一定很好，但例行賽是馬拉松，還是要維持正面心態，不可以鬆懈。（編輯：李淑華）1151213
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/799x1200_wmky_0_C20261213000121.jpg?w=1200&ssl=1&quality=75" alt="台灣職業籃球大聯盟（TPBL）13日下午在新莊體育館由高雄全家海神與新北中信特攻交手，海神洋將杭特（Hunter Maldonado）（右）攻下25分，助隊以108比103擊敗特攻。中央社記者吳家昇攝 115年12月13日"></div><p align="center"><em>台灣職業籃球大聯盟（TPBL）13日下午在新莊體育館由高雄全家海神與新北中信特攻交手，海神洋將杭特（Hunter Maldonado）（右）攻下25分，助隊以108比103擊敗特攻。中央社記者吳家昇攝 115年12月13日</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/800x1200_wmky_0_C20261213000129.jpg?w=1200&ssl=1&quality=75" alt="台灣職業籃球大聯盟（TPBL）13日下午在新莊體育館由新北中信特攻對上高雄全家海神，特攻洋將法拉帝（Vladimir Brodziansky）（右）貢獻21分、16籃板，可惜最終仍無緣助隊獲勝。中央社記者吳家昇攝 115年12月13日"></div><p align="center"><em>台灣職業籃球大聯盟（TPBL）13日下午在新莊體育館由新北中信特攻對上高雄全家海神，特攻洋將法拉帝（Vladimir Brodziansky）（右）貢獻21分、16籃板，可惜最終仍無緣助隊獲勝。中央社記者吳家昇攝 115年12月13日</em></p>
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![](https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+> 原文出處：[TPBL洋將洛斯柯轟32分、11籃板　海神淹沒特攻收5連勝](https://www.cna.com.tw/news/aspt/202612130137.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 美官員：沙烏地承認以色列前　不會與沙國敲定核能協議
+
+*2026-12-13 17:52｜標籤：亞伯拉罕協議、華爾街日報、美國、沙烏地阿拉伯、以色列、川普*
+
+（中央社華盛頓12日綜合外電報導）川普政府一名官員本週重申，除非沙烏地阿拉伯承認以色列，否則美國與沙國分享核能技術的協議不會定案。
+
+路透社報導，美國總統川普（Donald Trump）自7月以來一再表示，除非沙烏地加入美國斡旋促成的「亞伯拉罕協議」（Abraham Accords），否則美國不會與沙國達成技術共享協議。多個阿拉伯國家已透過「亞伯拉罕協議」與以色列建立關係。
+
+不過，川普這項要求未被納入其政府8月提交國會的所謂「123協定」（123 Agreement）文本中，因此令人不確定這項要求是否仍然有效。
+
+「123協定」是美國法律中為促進與他國間進行和平核能合作所建、具備約束力的法律架構，法源是美國「1954年原子能法」。
+
+美國聯邦參議院8日否決一項旨在阻擋「123協定」的決議案。多位民主黨人士指出，這項協議可能引發中東核武競賽，而民主黨將於明年1月掌控國會。
+
+一名美國官員11日晚間表示，在沙烏地加入「亞伯拉罕協議」之前，美國與沙國不會進行核能技術協議的最後一道程序，也就是交換外交照會。
+
+這名官員說：「這項協議最後將由川普總統批准，但最終敲定取決於沙烏地是否加入『亞伯拉罕協議』。」這番談話最先由「華爾街日報」（The Wall Street Journal）披露。
+
+沙烏地尚未簽署「亞伯拉罕協議」，因為沙國要求在承認以色列之前，必須先確立一條不可逆轉的巴勒斯坦建國進程。關於上述說法，沙國駐美大使館未立即回應置評要求。
+
+沙國王儲穆罕默德．沙爾曼（Mohammed bin Salman）曾表示，沙烏地不希望擁有核武，但若區域競爭對手伊朗擁有核武，沙國也會尋求取得核武。（譯者： 高照芬 /核稿：陳正健）1151213
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+> 原文出處：[美官員：沙烏地承認以色列前　不會與沙國敲定核能協議](https://www.cna.com.tw/news/aopl/202612130138.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 加拿大多個城市悼念梁傑財 高呼「亞裔命也是命」
+
+*2026-12-13 17:35｜更新：2026-12-13 18:01｜標籤：梁傑財、亞裔、多倫多、紐約、加拿大*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/900x1200_wmky_0_C20261213000120.jpg?w=1200&ssl=1&quality=75" alt="中國移民廚師梁傑財在紐約地鐵站遭攻擊死亡。在加拿大出生、父母為牙買加移民的Mark Garnes表示，梁傑財的死令人痛心不已，任何族裔都應該受到保障。中央社記者程愛芬溫哥華攝 115年12月13日"></div><p align="center"><em>中國移民廚師梁傑財在紐約地鐵站遭攻擊死亡。在加拿大出生、父母為牙買加移民的Mark Garnes表示，梁傑財的死令人痛心不已，任何族裔都應該受到保障。中央社記者程愛芬溫哥華攝 115年12月13日</em></p>
+
+（中央社記者 程愛芬 溫哥華12日專電）加拿大十幾個城市同步舉辦集會，悼念在紐約不幸遇害的中國移民廚師梁傑財，全國數千人走上街頭發聲，高呼「亞裔命也是命」，許多人分享自己曾經遭遇歧視霸凌的經歷，並呼籲聯邦政府改革司法，確保罪犯承擔該有的法律責任。
+
+大溫哥華地區的溫哥華（Vancouver）、列治文（Richmond）和高貴林（Coquitlam）3個城市，於12日下午都舉辦了「拒絕暴力、守護社區安全」的悼念梁傑財的集會，共約千人站出來表達心聲。
+
+許多華裔民眾舉著Asian Lives Matter（亞裔命也是命）、「拒絕沉默」、「反仇恨犯罪」、「我們需要安全」等標語牌，希望每天都能安全地走在馬路上、平安回到家。
+
+列治文市是加拿大華裔人口密度最高的城市，高達55%是華裔；亞裔人口則占比達75%。出席集會活動的列治文選區華裔眾議員區澤光（Chak Au）表示，這個事件觸動了許多華裔的心，因為沒有人應該擔心自己的膚色或是語言問題而會受到不公平的待遇。
+
+區澤光並提到加拿大的司法系統越來越寬鬆，「抓了便放」的保釋制度讓罪犯很容易重新犯案，而嚴重罪行最終也常獲得很輕的量刑，這都讓大眾感到不安全，因此他所屬的保守黨將敦促司法改革。
+
+少年時隨父母從台灣移民加拿大的列治文市議員賴彥宏（Kevin Lai）說，加拿大奉行多元文化，相對美國，種族歧視和分裂問題沒那麼嚴重，但這幾年因網路世界推波助瀾仇恨，一些議題透過政治操弄進一步激化族裔文化上的對立，都令他感到憂慮，他希望民眾凝聚力量、彼此守護，而不要有更多紛爭。
+
+從台灣移民加拿大的朱冠華曾在大溫哥華地區的馬路上遭遇3個年輕人當街毆打，幸虧當時有一家住戶男主人開門喝止，才沒讓他受傷情況惡化，「攻擊我的人其中有白人，但出面幫助我的也是白人，我不想強調種族問題，但希望人與人之間不要歧視、不要有暴力發生」。
+
+來自中國的移民王學文則說，看到梁傑財事件讓她想到去年到芝加哥時曾遇過的不安經歷，「我和一個女性朋友在芝加哥地鐵線內，遇到一個黑人在車廂內刻意坐在我們旁邊，還瞪我們，就算換了座位，也依然緊隨在旁。所幸後來有其他乘客上車，我們才有機會脫身」。
+
+現場也有非華裔民眾參與集會。在加拿大出生、父母為牙買加移民的Mark Garnes表示，梁傑財的死令他痛心不已，「他是一個勤奮工作的父親，只想回家休息，他不應該無辜枉死，我也是父親，我希望孩子和家人都能在加拿大平安生活」。
+
+參與集會的民眾說，亞裔遭受歧視或霸凌時常會隱忍不語，但事實證明，委曲求全不見得能獲得和諧或是公平待遇，爭取平等和正義、互相關心支持是非常重要的。
+
+42歲的梁傑財是一名廚師，11月25日在紐約布魯克林一家中餐館結束11小時的工作後，深夜搭乘地鐵返家途中遭襲重傷，於12月4日不治。
+
+多倫多市長鄒至蕙（Olivia Chow）也出席當地集會，呼籲各界共同守護公共安全。她表示，各個社群都期盼公平正義與免於恐懼的生活，「無論我們來自哪裡、是什麼背景，每個人都希望能夠平安回家」。（編輯：張芷瑄）1151213
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1200x900_wmky_0_C20261213000123.jpg?w=1200&ssl=1&quality=75" alt="中國移民廚師梁傑財在紐約地鐵站遭攻擊死亡，這起命案引起各界關注種族仇恨犯罪、青少年教育與都市治安等問題。列治文市有55%華裔、75%亞裔人口，12日的悼念集會聚集數百人參與。中央社記者程愛芬溫哥華攝 115年12月13日"></div><p align="center"><em>中國移民廚師梁傑財在紐約地鐵站遭攻擊死亡，這起命案引起各界關注種族仇恨犯罪、青少年教育與都市治安等問題。列治文市有55%華裔、75%亞裔人口，12日的悼念集會聚集數百人參與。中央社記者程愛芬溫哥華攝 115年12月13日</em></p>
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+> 原文出處：[加拿大多個城市悼念梁傑財 高呼「亞裔命也是命」](https://www.cna.com.tw/news/aopl/202612130136.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 台積電帶來人潮 熊本機場對外鐵道估2034年度營運
+
+*2026-12-13 17:31｜標籤：熊本機場、台積電、國土交通省、星宇航空*
+
+（中央社記者 余曉涵 熊本13日電）旅客進出日本熊本機場，目前以搭乘巴士或自駕為主，熊本縣廳官員表示，規劃興建熊本機場對外聯絡鐵道，終點站為台積電設廠附近的JR肥後大津站，至熊本站可望節省40分鐘，預估2034年度開始營運。
+
+根據日本國土交通省統計，熊本機場2025年度（2025年4月至2026年3月）的總旅客量達385萬993人次，創下自1971年遷至現址以來的歷史新高。
+
+熊本機場國際線航班增加，以台灣來說，包含星宇航空與台灣虎航皆有往返航班，不過目前進出熊本機場旅客若非自駕，則需透過機場接駁巴士往返JR肥後大津站，或者直接搭乘高速巴士前往熊本市中心。
+
+熊本縣廳官方資料指出，將興建熊本機場對外聯絡鐵道，除了改善熊本機場的交通旅運便利性外，也可紓解因應台積電至熊本設廠，後續帶來半導體聚落人潮造成的交通壅塞狀況。
+
+熊本縣企劃振興部交通政策統計局交通政策課長浦本雄介向參訪縣廳的台灣媒體指出，規劃2034年度（2034年4月至2035年3月）間完工通車，今年並成立全新負責興建與管理的阿蘇熊本空港Access鐵道公司（阿蘇くまもと空港アクセス鉄道）。
+
+根據日本熊本縣廳官網資料，阿蘇熊本空港Access線，起點站為熊本機場，終點站為台積電設廠附近的車站JR肥後大津站，全長約6.8公里。
+
+日媒也報導，阿蘇熊本空港Access線，經費超過600億日圓（約新台幣122.8億元），預計明年開工，未來將交給九州旅客鐵道株式會社（JR九州）負責營運。
+
+熊本縣廳的資料顯示，阿蘇熊本空港Access線可以大幅縮短進出機場時間，以熊本站為例，目前從熊本機場搭乘巴士至熊本站約需60分鐘至80分鐘，阿蘇熊本空港Access線則只需40分鐘，可望縮短20至40分鐘的車程。1151213（編輯：陳清芳）1151213
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![](https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+> 原文出處：[台積電帶來人潮 熊本機場對外鐵道估2034年度營運](https://www.cna.com.tw/news/aopl/202612130135.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 台日棒球交流賽門票18日全面開賣　最貴票價2680元
 
 *2026-12-13 17:30｜更新：2026-12-13 17:42｜標籤：台日棒球國際交流賽、台北大巨蛋、高志綱、愛爾達、日本武士隊、台灣隊、井口資仁*
@@ -354,7 +534,7 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -365,46 +545,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 > 原文出處：[台日棒球交流賽門票18日全面開賣　最貴票價2680元](https://www.cna.com.tw/news/aspt/202612130134.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 台積電帶來人潮 熊本機場對外鐵道估2034年度營運
-
-*2026-12-13 17:31｜標籤：熊本機場、台積電、國土交通省、星宇航空*
-
-（中央社記者 余曉涵 熊本13日電）旅客進出日本熊本機場，目前以搭乘巴士或自駕為主，熊本縣廳官員表示，規劃興建熊本機場對外聯絡鐵道，終點站為台積電設廠附近的JR肥後大津站，至熊本站可望節省40分鐘，預估2034年度開始營運。
-
-根據日本國土交通省統計，熊本機場2025年度（2025年4月至2026年3月）的總旅客量達385萬993人次，創下自1971年遷至現址以來的歷史新高。
-
-熊本機場國際線航班增加，以台灣來說，包含星宇航空與台灣虎航皆有往返航班，不過目前進出熊本機場旅客若非自駕，則需透過機場接駁巴士往返JR肥後大津站，或者直接搭乘高速巴士前往熊本市中心。
-
-熊本縣廳官方資料指出，將興建熊本機場對外聯絡鐵道，除了改善熊本機場的交通旅運便利性外，也可紓解因應台積電至熊本設廠，後續帶來半導體聚落人潮造成的交通壅塞狀況。
-
-熊本縣企劃振興部交通政策統計局交通政策課長浦本雄介向參訪縣廳的台灣媒體指出，規劃2034年度（2034年4月至2035年3月）間完工通車，今年並成立全新負責興建與管理的阿蘇熊本空港Access鐵道公司（阿蘇くまもと空港アクセス鉄道）。
-
-根據日本熊本縣廳官網資料，阿蘇熊本空港Access線，起點站為熊本機場，終點站為台積電設廠附近的車站JR肥後大津站，全長約6.8公里。
-
-日媒也報導，阿蘇熊本空港Access線，經費超過600億日圓（約新台幣122.8億元），預計明年開工，未來將交給九州旅客鐵道株式會社（JR九州）負責營運。
-
-熊本縣廳的資料顯示，阿蘇熊本空港Access線可以大幅縮短進出機場時間，以熊本站為例，目前從熊本機場搭乘巴士至熊本站約需60分鐘至80分鐘，阿蘇熊本空港Access線則只需40分鐘，可望縮短20至40分鐘的車程。1151213（編輯：陳清芳）1151213
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-> 原文出處：[台積電帶來人潮 熊本機場對外鐵道估2034年度營運](https://www.cna.com.tw/news/aopl/202612130135.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -470,7 +610,7 @@ Infrawatch指出，駭客也建立了通往伺服器的備用途徑，以防失�
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -508,7 +648,7 @@ Infrawatch指出，駭客也建立了通往伺服器的備用途徑，以防失�
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -519,40 +659,6 @@ Infrawatch指出，駭客也建立了通往伺服器的備用途徑，以防失�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 > 原文出處：[井口資仁台日交流賽將帶12強主力　點名亞冠對林子崴印象深](https://www.cna.com.tw/news/aspt/202612130120.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 高雄醫美診所休診引消費者恐慌　衛生局介入查察
-
-*2026-12-13 17:09｜標籤：醫美診所、高雄市、高雄市衛生局、三民區*
-
-（中央社記者 蔡孟妤 高雄13日電）高雄一間醫美診所無預警休診，引發消費者擔憂權益受損。高雄市衛生局今天表示，未接獲診所辦理歇業申請，將要求診所妥善處理民眾就醫及消費權益，並持續派員追蹤其營運及復診情形。
-
-有民眾在社群平台發文指高雄市三民區一間醫美診所突然大門深鎖，擔心消費權益受損。診所公告因內部管理原因自12月9日起暫時休診10日。有媒體報導，是內部經營溝通問題導致。
-
-衛生局今天發布訊息指出，截至今日尚未接獲相關陳情，亦未接獲診所辦理歇業申請。針對診所情形，衛生局將盡速查察釐清查辦，並嚴正要求診所務必妥善處理民眾就醫及消費權益，衛生局將持續派員追蹤其營運及復診情形。
-
-衛生局並提醒民眾，妥善保存購買合約、收據及刷卡簽單等憑證，若有相關退費爭議，可撥打1950專線向市府消費者服務中心提起消費爭議申訴。
-
-衛生局強調，將持續掌握該診所營運狀況及後續復診情形，並配合市府消費者保護官及相關單位，密切關注事件發展，維護受影響市民權益。（編輯：李亨山）1151213
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-> 原文出處：[高雄醫美診所休診引消費者恐慌　衛生局介入查察](https://www.cna.com.tw/news/aloc/202612130119.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -586,7 +692,7 @@ Infrawatch指出，駭客也建立了通往伺服器的備用途徑，以防失�
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -597,38 +703,6 @@ Infrawatch指出，駭客也建立了通往伺服器的備用途徑，以防失�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 > 原文出處：[賴總統頒黑客松獎　盼善用台灣AI優勢打造人本智慧國家](https://www.cna.com.tw/news/aipl/202612130118.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 宜蘭起重機吊掛超重翻覆奪子命　父判刑4月、緩刑2年
-
-*2026-12-13 16:58｜標籤：宜蘭地方法院、宜蘭縣、宜蘭地檢署*
-
-（中央社記者 王朝鈺 宜蘭13日電）宜蘭縣工程行游姓負責人未在起重機設置過負荷預防裝置，兒子操作吊掛時已超過額定荷重，導致起重機翻覆遭壓身亡。宜蘭地院審理後，判處游男4月徒刑，得易科罰金。緩刑2年。
-
-宜蘭地方法院判決書指出，游男承攬宜蘭縣一處農舍興建工程板模作業，兒子受僱於3月14日上午9時許，駕駛積載型移動式起重機載運模板材料到工地卸貨，起重機未設置過負荷預防裝置，吊掛重量超過當時作業半徑的額定荷重，吊臂迴旋至水池上方時，起重機向左傾翻壓住兒子，送醫後傷重不治。
-
-游男在檢察官訊問時坦承犯行，宜蘭地檢署偵查後，依涉犯過失致死罪向宜蘭地方法院聲請簡易判決。檢方表示，被告游男與被害人為父子關係，建請法院審酌刑法第57條所列各款事項，對游男宣告緩刑。
-
-法官審理後，認定游男未提供適當防護釀成這次意外事件，造成兒子死亡，審酌游男坦承犯行，並念在與被害人是父子關係，檢察官也請求給予緩刑，認為游男經過這次偵審程序及刑之宣告應知警惕，11月30日判處游男有期徒刑4月，得易科罰金。緩刑2年。全案可上訴。（編輯：張雅淨）1151213
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![](https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-> 原文出處：[宜蘭起重機吊掛超重翻覆奪子命　父判刑4月、緩刑2年](https://www.cna.com.tw/news/asoc/202612130117.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -698,7 +772,7 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -716,7 +790,7 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 *2026-12-13 11:51｜更新：2026-12-13 12:36｜標籤：藍白合、盧秀燕、柯文哲、台灣民眾黨、黃國昌、周榆修*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1200x900_wmky_0_C20261213000050.jpg&q=75" alt="民眾黨創黨主席柯文哲（前右4）13日在台中市接受媒體聯訪被問到藍白合問題時表示，現階段是由民眾黨主席黃國昌負責，包括總統選舉在內。中央社記者郝雪卿攝 115年12月13日"></div><p align="center"><em>民眾黨創黨主席柯文哲（前右4）13日在台中市接受媒體聯訪被問到藍白合問題時表示，現階段是由民眾黨主席黃國昌負責，包括總統選舉在內。中央社記者郝雪卿攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1200x900_wmky_0_C20261213000050.jpg?w=1200&ssl=1&quality=75" alt="民眾黨創黨主席柯文哲（前右4）13日在台中市接受媒體聯訪被問到藍白合問題時表示，現階段是由民眾黨主席黃國昌負責，包括總統選舉在內。中央社記者郝雪卿攝 115年12月13日"></div><p align="center"><em>民眾黨創黨主席柯文哲（前右4）13日在台中市接受媒體聯訪被問到藍白合問題時表示，現階段是由民眾黨主席黃國昌負責，包括總統選舉在內。中央社記者郝雪卿攝 115年12月13日</em></p>
 
 （中央社記者 郝雪卿 台中13日電）民眾黨創黨主席柯文哲今天表示，有關藍白合的問題，現階段是由民眾黨主席黃國昌負責，包括總統選舉在內；而他負責的是黨內的教育訓練，內部組織動員則由秘書長周榆修負責。
 
@@ -754,7 +828,7 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 *2026-12-13 11:39｜更新：2026-12-13 11:56｜標籤：岳飛艦、小小兵、國軍、蘇紫雲、國防安全研究院*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F960x1200_wmkn_0_C20261213000045.jpg&q=75" alt="聖誕節將至，停泊於高雄新濱碼頭的岳飛軍艦（PFG-1106），在方陣快砲上戴著聖誕帽的小小兵造型裝飾，鮮黃色卡通造型與軍艦形成對比。（民眾李德威提供）中央社記者游凱翔傳真 115年12月13日"></div><p align="center"><em>聖誕節將至，停泊於高雄新濱碼頭的岳飛軍艦（PFG-1106），在方陣快砲上戴著聖誕帽的小小兵造型裝飾，鮮黃色卡通造型與軍艦形成對比。（民眾李德威提供）中央社記者游凱翔傳真 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/960x1200_wmkn_0_C20261213000045.jpg?w=1200&ssl=1&quality=75" alt="聖誕節將至，停泊於高雄新濱碼頭的岳飛軍艦（PFG-1106），在方陣快砲上戴著聖誕帽的小小兵造型裝飾，鮮黃色卡通造型與軍艦形成對比。（民眾李德威提供）中央社記者游凱翔傳真 115年12月13日"></div><p align="center"><em>聖誕節將至，停泊於高雄新濱碼頭的岳飛軍艦（PFG-1106），在方陣快砲上戴著聖誕帽的小小兵造型裝飾，鮮黃色卡通造型與軍艦形成對比。（民眾李德威提供）中央社記者游凱翔傳真 115年12月13日</em></p>
 
 （中央社記者 游凱翔 台北13日電）耶誕節將至，停泊於高雄新濱碼頭的岳飛軍艦（PFG-1106），在每分鐘可射擊4500發機砲的方陣快砲上，戴著耶誕帽的小小兵造型裝飾，鮮黃色卡通造型與軍艦戰力形成對比，除吸引目光也增添幾分節慶氣氛。
 
@@ -774,7 +848,7 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 根據日前對外公布的公開資訊，方陣快砲能在短時間內擊發大量機砲，形成廣大彈幕以擊落近逼的飛彈、戰機，Block 1B一分鐘可發射機砲4500發、有效射程為1.5公里；Block 1B比起1A，不僅性能更先進，且增加可見光、紅外線瞄準系統，也增設手動模式，可大幅增加艦艇反制能力。（編輯：蘇志宗）1151213
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F959x1200_wmkn_0_C20261213000046.jpg&q=75" alt="聖誕節將至，停泊於高雄新濱碼頭的岳飛軍艦（PFG-1106），在方陣快砲上戴著聖誕帽的小小兵造型裝飾，鮮黃色卡通造型與軍艦形成對比。（民眾李德威提供）中央社記者游凱翔傳真 115年12月13日"></div>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/959x1200_wmkn_0_C20261213000046.jpg?w=1200&ssl=1&quality=75" alt="聖誕節將至，停泊於高雄新濱碼頭的岳飛軍艦（PFG-1106），在方陣快砲上戴著聖誕帽的小小兵造型裝飾，鮮黃色卡通造型與軍艦形成對比。（民眾李德威提供）中央社記者游凱翔傳真 115年12月13日"></div>
 
 ---
 
@@ -782,7 +856,7 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -800,7 +874,7 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 *2026-12-13 10:33｜更新：2026-12-13 10:45｜標籤：鳳翔專案、臉書、台東志航空軍基地、王定宇、F-16V*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F2000x1504_wmky_15465287905037_202611080062000000.jpg&q=75" alt="空軍對美採購66架F-16V（blk70）戰機，民進黨立委王定宇披露，第3批6架戰機將飛返台灣。（中央社檔案照片）"></div><p align="center"><em>空軍對美採購66架F-16V（blk70）戰機，民進黨立委王定宇披露，第3批6架戰機將飛返台灣。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/2000x1504_wmky_15465287905037_202611080062000000.jpg?w=1200&ssl=1&quality=75" alt="空軍對美採購66架F-16V（blk70）戰機，民進黨立委王定宇披露，第3批6架戰機將飛返台灣。（中央社檔案照片）"></div><p align="center"><em>空軍對美採購66架F-16V（blk70）戰機，民進黨立委王定宇披露，第3批6架戰機將飛返台灣。（中央社檔案照片）</em></p>
 
 （中央社記者 游凱翔 台北13日電）空軍鳳翔專案籌獲66架全新F-16V（block70）戰機，繼前兩批、5架飛返台灣後，民進黨立委王定宇披露，第3批6架戰機將飛返台灣，其中包括5架單座機、1架雙座機；知情人士證實此事，並提到飛返時間預計在今年底，這也是首度有雙座型機返台。
 
@@ -834,7 +908,7 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 *2026-12-13 09:42｜更新：2026-12-13 15:19｜標籤：黃溫恭、白色恐怖、陳翠蓮、蔣經國、蔣介石、陳文成、國史館、美麗島事件、李登輝*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1350x900_wmky_0_C20261213000028.jpg&q=75" alt="面對陸續開放的政治檔案，國史館館長陳翠蓮接受中央社專訪時提醒，歷史不能只看檔案上的名字，更要看見檔案背後的人與時代。中央社記者王飛華攝 115年12月13日"></div><p align="center"><em>面對陸續開放的政治檔案，國史館館長陳翠蓮接受中央社專訪時提醒，歷史不能只看檔案上的名字，更要看見檔案背後的人與時代。中央社記者王飛華攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1350x900_wmky_0_C20261213000028.jpg?w=1200&ssl=1&quality=75" alt="面對陸續開放的政治檔案，國史館館長陳翠蓮接受中央社專訪時提醒，歷史不能只看檔案上的名字，更要看見檔案背後的人與時代。中央社記者王飛華攝 115年12月13日"></div><p align="center"><em>面對陸續開放的政治檔案，國史館館長陳翠蓮接受中央社專訪時提醒，歷史不能只看檔案上的名字，更要看見檔案背後的人與時代。中央社記者王飛華攝 115年12月13日</em></p>
 
 （中央社記者 謝怡璇 、葉素萍、王揚宇台北13日電）「明明因為奉獻社會而遭槍決，遺書中卻仍叮囑弟弟要貢獻社會。」國史館長陳翠蓮研究威權統治歷史，最難忘的是數百封被扣留在政府檔案中、從未寄出的政治犯遺書，以及行刑前留下的照片。這些歷史檔案讓她看見，許多政治犯面對死亡，仍不放棄對社會的責任與理想。從這個角度來看，他們不是悲情的受害者，而是在威權壓迫下至死不屈的抵抗者。
 
@@ -878,7 +952,7 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -896,7 +970,7 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 *2026-12-13 09:41｜更新：2026-12-13 11:22｜標籤：陳翠蓮、立法院、國安局、國史館、美麗島事件*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1350x900_wmky_0_C20261213000029.jpg&q=75" alt="國史館館長陳翠蓮研究威權統治歷史，最難忘的是數百封被扣留在政府檔案中、從未寄出的政治犯遺書，以及行刑前留下的照片。中央社記者王飛華攝 115年12月13日"></div><p align="center"><em>國史館館長陳翠蓮研究威權統治歷史，最難忘的是數百封被扣留在政府檔案中、從未寄出的政治犯遺書，以及行刑前留下的照片。中央社記者王飛華攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1350x900_wmky_0_C20261213000029.jpg?w=1200&ssl=1&quality=75" alt="國史館館長陳翠蓮研究威權統治歷史，最難忘的是數百封被扣留在政府檔案中、從未寄出的政治犯遺書，以及行刑前留下的照片。中央社記者王飛華攝 115年12月13日"></div><p align="center"><em>國史館館長陳翠蓮研究威權統治歷史，最難忘的是數百封被扣留在政府檔案中、從未寄出的政治犯遺書，以及行刑前留下的照片。中央社記者王飛華攝 115年12月13日</em></p>
 
 （中央社記者 葉素萍 、王揚宇、謝怡璇台北13日電）「我要當長江一號了！」國史館長陳翠蓮高中時，險些成為情治機關吸收的線民。當時滿心以為有機會「為國奉獻」，沒想到父母卻因此徹夜難眠。多年後投入歷史研究，她逐漸理解，當年一位少女眼中的愛國機會，背後竟是威權體制綿密的監控網絡。面對陸續開放的政治檔案，她提醒，歷史不能只看檔案上的名字，更要看見檔案背後的人與時代。
 
@@ -980,7 +1054,7 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 *2026-12-13 16:38｜更新：2026-12-13 17:21｜標籤：人工智慧、耶誕節、布拉格、美國有線電視新聞網*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1200x900_wmky_0_C20261213000103.jpg&q=75" alt="捷克首都布拉格街頭出現12款別出心裁的耶誕燈飾，這些歪斜可愛的雪人、馴鹿與耶誕樹不僅點亮社區夜空，更在社群媒體掀起瘋傳熱潮，吸引國際媒體關注。中央社記者劉郁葶布拉格攝 115年12月13日"></div><p align="center"><em>捷克首都布拉格街頭出現12款別出心裁的耶誕燈飾，這些歪斜可愛的雪人、馴鹿與耶誕樹不僅點亮社區夜空，更在社群媒體掀起瘋傳熱潮，吸引國際媒體關注。中央社記者劉郁葶布拉格攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1200x900_wmky_0_C20261213000103.jpg?w=1200&ssl=1&quality=75" alt="捷克首都布拉格街頭出現12款別出心裁的耶誕燈飾，這些歪斜可愛的雪人、馴鹿與耶誕樹不僅點亮社區夜空，更在社群媒體掀起瘋傳熱潮，吸引國際媒體關注。中央社記者劉郁葶布拉格攝 115年12月13日"></div><p align="center"><em>捷克首都布拉格街頭出現12款別出心裁的耶誕燈飾，這些歪斜可愛的雪人、馴鹿與耶誕樹不僅點亮社區夜空，更在社群媒體掀起瘋傳熱潮，吸引國際媒體關注。中央社記者劉郁葶布拉格攝 115年12月13日</em></p>
 
 （中央社記者 劉郁葶 布拉格13日專電）捷克首都布拉格街頭出現12件別出心裁的耶誕燈飾，造型全出自當地幼兒園學童的純真畫作。這些歪斜可愛的雪人、馴鹿與耶誕樹不僅點亮夜空，更在社群媒體瘋傳，吸引國際媒體關注，甚至因畫面太過夢幻而被懷疑是AI後製，最終由事實查核網站澄清屬實。
 
@@ -988,9 +1062,9 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 相關照片近日在社群平台Threads與X上廣為流傳，其中一則貼文更形容這是「全世界現在最需要的節日歡樂氣息」，短短一天內便吸引逾15.3萬人按讚、5200次轉發。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1200x900_wmky_0_C20261213000102.jpg&q=75" alt="捷克首都布拉格街頭出現別出心裁的耶誕燈飾，由當地幼兒園學童創作，因畫面太過夢幻而被懷疑是AI後製，最終由事實查核網站澄清屬實。中央社記者劉郁葶布拉格攝 115年12月13日"></div><p align="center"><em>捷克首都布拉格街頭出現別出心裁的耶誕燈飾，由當地幼兒園學童創作，因畫面太過夢幻而被懷疑是AI後製，最終由事實查核網站澄清屬實。中央社記者劉郁葶布拉格攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1200x900_wmky_0_C20261213000102.jpg?w=1200&ssl=1&quality=75" alt="捷克首都布拉格街頭出現別出心裁的耶誕燈飾，由當地幼兒園學童創作，因畫面太過夢幻而被懷疑是AI後製，最終由事實查核網站澄清屬實。中央社記者劉郁葶布拉格攝 115年12月13日"></div><p align="center"><em>捷克首都布拉格街頭出現別出心裁的耶誕燈飾，由當地幼兒園學童創作，因畫面太過夢幻而被懷疑是AI後製，最終由事實查核網站澄清屬實。中央社記者劉郁葶布拉格攝 115年12月13日</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1200x900_wmky_0_C20261213000105.jpg&q=75" alt="捷克首都布拉格街頭出現12款耶誕燈飾，造型全出自當地幼兒園學童的純真畫作，包括馴鹿、禮物、雪人、耶誕樹、教堂、手持權杖的宗教人物等可愛圖樣。中央社記者劉郁葶布拉格攝 115年12月13日"></div><p align="center"><em>捷克首都布拉格街頭出現12款耶誕燈飾，造型全出自當地幼兒園學童的純真畫作，包括馴鹿、禮物、雪人、耶誕樹、教堂、手持權杖的宗教人物等可愛圖樣。中央社記者劉郁葶布拉格攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1200x900_wmky_0_C20261213000105.jpg?w=1200&ssl=1&quality=75" alt="捷克首都布拉格街頭出現12款耶誕燈飾，造型全出自當地幼兒園學童的純真畫作，包括馴鹿、禮物、雪人、耶誕樹、教堂、手持權杖的宗教人物等可愛圖樣。中央社記者劉郁葶布拉格攝 115年12月13日"></div><p align="center"><em>捷克首都布拉格街頭出現12款耶誕燈飾，造型全出自當地幼兒園學童的純真畫作，包括馴鹿、禮物、雪人、耶誕樹、教堂、手持權杖的宗教人物等可愛圖樣。中央社記者劉郁葶布拉格攝 115年12月13日</em></p>
 
 此外，這批燈飾更登上多家國際媒體版面，例如美國有線電視新聞網（CNN）、法國電視台TF1 Info、歐洲生活媒體Falstaff及「印度時報」（The Times of India）等。
 
@@ -1004,9 +1078,9 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 區公所表示，這12件燈飾自從11月28日降臨節首個週末點燈以來，已成為當地熱門打卡景點。民眾除了可在入夜後沿街漫步細細品味，也能搭乘布拉格路面電車，透過車窗一次飽覽全部12款充滿童心的街頭藝術。（編輯：何宏儒）1151213
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1200x900_wmky_0_C20261213000104.jpg&q=75" alt="捷克首都布拉格街頭出現12款別出心裁的耶誕燈飾，造型全出自當地幼兒園學童的純真畫作。中央社記者劉郁葶布拉格攝 115年12月13日"></div><p align="center"><em>捷克首都布拉格街頭出現12款別出心裁的耶誕燈飾，造型全出自當地幼兒園學童的純真畫作。中央社記者劉郁葶布拉格攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1200x900_wmky_0_C20261213000104.jpg?w=1200&ssl=1&quality=75" alt="捷克首都布拉格街頭出現12款別出心裁的耶誕燈飾，造型全出自當地幼兒園學童的純真畫作。中央社記者劉郁葶布拉格攝 115年12月13日"></div><p align="center"><em>捷克首都布拉格街頭出現12款別出心裁的耶誕燈飾，造型全出自當地幼兒園學童的純真畫作。中央社記者劉郁葶布拉格攝 115年12月13日</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1200x900_wmky_0_C20261213000106.jpg&q=75" alt="捷克布拉格街頭出現別出心裁的耶誕燈飾，造型出自幼兒園學童的純真畫作，成為熱門打卡景點。民眾可搭乘路面電車一次飽覽全部12款充滿童心的街頭藝術。中央社記者劉郁葶布拉格攝 115年12月13日"></div><p align="center"><em>捷克布拉格街頭出現別出心裁的耶誕燈飾，造型出自幼兒園學童的純真畫作，成為熱門打卡景點。民眾可搭乘路面電車一次飽覽全部12款充滿童心的街頭藝術。中央社記者劉郁葶布拉格攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1200x900_wmky_0_C20261213000106.jpg?w=1200&ssl=1&quality=75" alt="捷克布拉格街頭出現別出心裁的耶誕燈飾，造型出自幼兒園學童的純真畫作，成為熱門打卡景點。民眾可搭乘路面電車一次飽覽全部12款充滿童心的街頭藝術。中央社記者劉郁葶布拉格攝 115年12月13日"></div><p align="center"><em>捷克布拉格街頭出現別出心裁的耶誕燈飾，造型出自幼兒園學童的純真畫作，成為熱門打卡景點。民眾可搭乘路面電車一次飽覽全部12款充滿童心的街頭藝術。中央社記者劉郁葶布拉格攝 115年12月13日</em></p>
 
 ---
 
@@ -1014,7 +1088,7 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1032,11 +1106,11 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 *2026-12-13 16:38｜更新：2026-12-13 17:05｜標籤：布拉格*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1200x900_wmky_0_C20261213000097.jpg&q=75" alt="矗立在布拉格老城廣場的舊市政廳，隱藏著一座保存完好的12世紀地下迷宮。中央社記者實地走訪，不僅看見布拉格數百年來的建築演變，更一窺中世紀的商業生活與震撼歐洲的歷史現場。中央社記者劉郁葶布拉格攝 115年12月13日"></div><p align="center"><em>矗立在布拉格老城廣場的舊市政廳，隱藏著一座保存完好的12世紀地下迷宮。中央社記者實地走訪，不僅看見布拉格數百年來的建築演變，更一窺中世紀的商業生活與震撼歐洲的歷史現場。中央社記者劉郁葶布拉格攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1200x900_wmky_0_C20261213000097.jpg?w=1200&ssl=1&quality=75" alt="矗立在布拉格老城廣場的舊市政廳，隱藏著一座保存完好的12世紀地下迷宮。中央社記者實地走訪，不僅看見布拉格數百年來的建築演變，更一窺中世紀的商業生活與震撼歐洲的歷史現場。中央社記者劉郁葶布拉格攝 115年12月13日"></div><p align="center"><em>矗立在布拉格老城廣場的舊市政廳，隱藏著一座保存完好的12世紀地下迷宮。中央社記者實地走訪，不僅看見布拉格數百年來的建築演變，更一窺中世紀的商業生活與震撼歐洲的歷史現場。中央社記者劉郁葶布拉格攝 115年12月13日</em></p>
 
 （中央社記者 劉郁葶 布拉格13日專電）矗立在布拉格老城廣場的舊市政廳，地面上遊客如織，但許多人不曉得，地面下隱藏著一座保存完好的12世紀地下迷宮。中央社記者實地走訪，不僅看見布拉格數百年來的建築演變，更一窺中世紀時人們的生活智慧，以及震撼歐洲的歷史現場。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F900x1200_wmky_0_C20261213000096.jpg&q=75" alt="矗立在布拉格老城廣場的舊市政廳（Old Town Hall），地面上遊客如織，但許多人不曉得，地面下隱藏著一座保存完好的12世紀地下迷宮。中央社記者劉郁葶布拉格攝 115年12月13日"></div><p align="center"><em>矗立在布拉格老城廣場的舊市政廳（Old Town Hall），地面上遊客如織，但許多人不曉得，地面下隱藏著一座保存完好的12世紀地下迷宮。中央社記者劉郁葶布拉格攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/900x1200_wmky_0_C20261213000096.jpg?w=1200&ssl=1&quality=75" alt="矗立在布拉格老城廣場的舊市政廳（Old Town Hall），地面上遊客如織，但許多人不曉得，地面下隱藏著一座保存完好的12世紀地下迷宮。中央社記者劉郁葶布拉格攝 115年12月13日"></div><p align="center"><em>矗立在布拉格老城廣場的舊市政廳（Old Town Hall），地面上遊客如織，但許多人不曉得，地面下隱藏著一座保存完好的12世紀地下迷宮。中央社記者劉郁葶布拉格攝 115年12月13日</em></p>
 
 以天文鐘聞名的布拉格舊市政廳（Old Town Hall），成立於1338年，是遊客造訪布拉格時必去的地標。舊市政廳的地下迷宮為隱藏版的觀光景點，布拉格觀光局（Prague City Tourism）推出導覽行程，讓遊客穿梭於昔日街道、古井與牢房之間，看這座建築如何在洪水與戰火中層層疊建，成就今日所見的歷史風貌。
 
@@ -1052,7 +1126,7 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 此外，富有人家會在室內廚房旁開鑿深約6公尺的水井，不必冒險飲用受污染的河水；牆體中甚至嵌有大型動物骨骼，反映基督教傳入後，民間仍保有以動物靈魂守護家宅的異教信仰。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1200x900_wmky_0_C20261213000098.jpg&q=75" alt="舊市政廳的地下迷宮為隱藏版的觀光景點。布拉格觀光局推出導覽行程，讓遊客穿梭在被掩埋的街道落差、古井與牢房之間，一窺這座建築如何在洪水與戰火中層層疊建，成就今日所見的歷史風貌。中央社記者劉郁葶布拉格攝 115年12月13日"></div><p align="center"><em>舊市政廳的地下迷宮為隱藏版的觀光景點。布拉格觀光局推出導覽行程，讓遊客穿梭在被掩埋的街道落差、古井與牢房之間，一窺這座建築如何在洪水與戰火中層層疊建，成就今日所見的歷史風貌。中央社記者劉郁葶布拉格攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1200x900_wmky_0_C20261213000098.jpg?w=1200&ssl=1&quality=75" alt="舊市政廳的地下迷宮為隱藏版的觀光景點。布拉格觀光局推出導覽行程，讓遊客穿梭在被掩埋的街道落差、古井與牢房之間，一窺這座建築如何在洪水與戰火中層層疊建，成就今日所見的歷史風貌。中央社記者劉郁葶布拉格攝 115年12月13日"></div><p align="center"><em>舊市政廳的地下迷宮為隱藏版的觀光景點。布拉格觀光局推出導覽行程，讓遊客穿梭在被掩埋的街道落差、古井與牢房之間，一窺這座建築如何在洪水與戰火中層層疊建，成就今日所見的歷史風貌。中央社記者劉郁葶布拉格攝 115年12月13日</em></p>
 
 這座地下空間也見證捷克歷史的關鍵轉折。1618年，布拉格新教徒因不滿哈布斯堡王朝壓迫，在布拉格城堡將3名天主教官員拋出窗外，引發席捲歐洲的「三十年戰爭」（the Thirty Years' War）。
 
@@ -1060,13 +1134,13 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 監獄石牆上至今仍留有17世紀囚犯親手刻下的名字。杜夫托娃表示，捷克直到18世紀才普及義務教育，17世紀能夠識字和寫字的人極為少數，顯示當時被關押在此的並非一般罪犯，而是受過良好教育的政治犯或貴族。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1200x900_wmky_0_C20261213000101.jpg&q=75" alt="舊市政廳的地下監獄石牆仍留有17世紀囚犯親手刻下的名字。導覽員表示，捷克直到18世紀才普及義務教育，17世紀能識字寫字的人極為少數，顯示當時被關押在此的並非一般罪犯，而是受過良好教育的政治犯或貴族。中央社記者劉郁葶布拉格攝 115年12月13日"></div><p align="center"><em>舊市政廳的地下監獄石牆仍留有17世紀囚犯親手刻下的名字。導覽員表示，捷克直到18世紀才普及義務教育，17世紀能識字寫字的人極為少數，顯示當時被關押在此的並非一般罪犯，而是受過良好教育的政治犯或貴族。中央社記者劉郁葶布拉格攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1200x900_wmky_0_C20261213000101.jpg?w=1200&ssl=1&quality=75" alt="舊市政廳的地下監獄石牆仍留有17世紀囚犯親手刻下的名字。導覽員表示，捷克直到18世紀才普及義務教育，17世紀能識字寫字的人極為少數，顯示當時被關押在此的並非一般罪犯，而是受過良好教育的政治犯或貴族。中央社記者劉郁葶布拉格攝 115年12月13日"></div><p align="center"><em>舊市政廳的地下監獄石牆仍留有17世紀囚犯親手刻下的名字。導覽員表示，捷克直到18世紀才普及義務教育，17世紀能識字寫字的人極為少數，顯示當時被關押在此的並非一般罪犯，而是受過良好教育的政治犯或貴族。中央社記者劉郁葶布拉格攝 115年12月13日</em></p>
 
 除了上述歷史事件，舊市政廳也見證二戰末期的烽火印記。1945年5月，眼見納粹德國敗局已定，布拉格市民發起「布拉格起義」（Prague Uprising）反抗德軍占領，雙方爆發激烈巷戰。舊市政廳約有一半建築在戰火中燒毀，市長辦公室也因此遷往新市政廳。
 
 目前地底陳列一座由當年被燒毀的市政廳屋頂木梁製成的十字架，作為二戰紀念碑；一旁也擺放著原屬建築外牆裝飾的捷克守護聖徒雕像，包括9世紀將基督教引入波希米亞的聖魯德米拉（St. Ludmila）、聖瓦茨拉夫（Saint Wenceslas）及聖維特（St. Vitus）等人，向訪客呈現當地的宗教歷史。（編輯：張芷瑄）1151213
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F900x1200_wmky_0_C20261213000100.jpg&q=75" alt="布拉格舊市政廳見證中世紀的歷史風暴，以及二戰末期的烽火印記。地底下有一座由當年被燒毀的市政廳屋頂木梁製成的十字架，作為二戰紀念碑。中央社記者劉郁葶布拉格攝 115年12月13日"></div><p align="center"><em>布拉格舊市政廳見證中世紀的歷史風暴，以及二戰末期的烽火印記。地底下有一座由當年被燒毀的市政廳屋頂木梁製成的十字架，作為二戰紀念碑。中央社記者劉郁葶布拉格攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/900x1200_wmky_0_C20261213000100.jpg?w=1200&ssl=1&quality=75" alt="布拉格舊市政廳見證中世紀的歷史風暴，以及二戰末期的烽火印記。地底下有一座由當年被燒毀的市政廳屋頂木梁製成的十字架，作為二戰紀念碑。中央社記者劉郁葶布拉格攝 115年12月13日"></div><p align="center"><em>布拉格舊市政廳見證中世紀的歷史風暴，以及二戰末期的烽火印記。地底下有一座由當年被燒毀的市政廳屋頂木梁製成的十字架，作為二戰紀念碑。中央社記者劉郁葶布拉格攝 115年12月13日</em></p>
 
 ---
 
@@ -1092,7 +1166,7 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 *2026-12-13 16:35｜更新：2026-12-13 16:54｜標籤：坦米爾那都邦、老虎、動物園、印度*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F904x1200_wmkn_450446168766_0.jpg&q=75" alt="從印度南部救援中心逃脫的12歲公虎，在13日重新捕獲。（圖取自x.com/RvRanjithtvk）"></div><p align="center"><em>從印度南部救援中心逃脫的12歲公虎，在13日重新捕獲。（圖取自x.com/RvRanjithtvk）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/904x1200_wmkn_450446168766_0.jpg?w=1200&ssl=1&quality=75" alt="從印度南部救援中心逃脫的12歲公虎，在13日重新捕獲。（圖取自x.com/RvRanjithtvk）"></div><p align="center"><em>從印度南部救援中心逃脫的12歲公虎，在13日重新捕獲。（圖取自x.com/RvRanjithtvk）</em></p>
 
 （中央社清奈13日綜合外電報導）印度坦米爾那都邦（Tamil Nadu）森林部長今天表示，一隻從印度南部救援中心逃脫的12歲公虎，已在施打鎮靜劑後重新捕獲。
 
@@ -1132,7 +1206,7 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 *2026-12-13 16:12｜更新：2026-12-13 16:21｜標籤：美國期中選舉、參議員、眾議員、共和黨、民主黨、聯邦眾議院、路易斯安那州、川普*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F2000x1500_wmky_21544801738523_202601230001000000.jpg&q=75" alt="美國國會大廈。（中央社檔案照片）"></div><p align="center"><em>美國國會大廈。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/2000x1500_wmky_21544801738523_202601230001000000.jpg?w=1200&ssl=1&quality=75" alt="美國國會大廈。（中央社檔案照片）"></div><p align="center"><em>美國國會大廈。（中央社檔案照片）</em></p>
 
 （中央社華盛頓13日綜合外電報導）美國11月期中選舉最後兩場決選結果雙雙出爐，路易斯安那州其中2個選區的眾議院議員席次，最終均由共和黨籍的候選人拿下，代表共和黨將在聯邦眾議院取得175席。
 
@@ -1174,7 +1248,7 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 *2026-12-13 14:42｜更新：2026-12-13 14:57｜標籤：羅德里格斯、梁傑財、紐約市警察局、教育部、紐約郵報、紐約*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261209%2F960x640_wmkn_094937591427_0.jpg&q=75" alt="中國移民廚師梁傑財在紐約地鐵站遭攻擊死亡，人們在地鐵站擺放鮮花。（路透社）"></div><p align="center"><em>中國移民廚師梁傑財在紐約地鐵站遭攻擊死亡，人們在地鐵站擺放鮮花。（路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261209/960x640_wmkn_094937591427_0.jpg?w=1200&ssl=1&quality=75" alt="中國移民廚師梁傑財在紐約地鐵站遭攻擊死亡，人們在地鐵站擺放鮮花。（路透社）"></div><p align="center"><em>中國移民廚師梁傑財在紐約地鐵站遭攻擊死亡，人們在地鐵站擺放鮮花。（路透社）</em></p>
 
 （中央社紐約12日綜合外電報導）「紐約郵報」獲悉，被控殘忍踩死中國移民廚師梁傑財的兇悍少年羅德里格斯（Christopher Rodriguez），年僅10歲時就曾持刀威脅一名女同學，但校方當時並未報警。
 
@@ -1218,7 +1292,7 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1232,89 +1306,13 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 
 ---
-### 川普：中國移民廚師梁傑財家屬已抵美　18日出席告別式
-
-*2026-12-13 13:56｜標籤：梁傑財、習近平、川普*
-
-（中央社華盛頓12日綜合外電報導）美國總統川普今天表示，在紐約市地鐵遭青少年毆打後不治的中國移民廚師梁傑財，其家屬已抵達美國，準備出席他的告別式。
-
-路透社報導，川普在社群媒體發文表示，「我深感榮幸能協助將梁先生的家人帶到美國。他是遭到1名12歲暴徒殘忍殺害的廚師。他們剛剛抵達，將於18日出席告別式」，川普並感謝中國國家主席習近平促成此事。
-
-川普本週稍早表示，他曾就這起命案與習近平通話。42歲的梁傑財遭毆打致死，引發美國各地示威，中國方面也提出抗議，並促使外界要求當局設法確保美國最大城市紐約每天數以百萬計地鐵乘客的安全。
-
-11月25日感恩節假期前夕，梁傑財在布魯克林一列地鐵列車上遭到攻擊，涉案青少年目前面臨謀殺罪等指控。根據警方的報告，3名犯嫌在逃離現場前多次踢踹並毆打梁傑財的臉部及身體，造成他臉部撕裂傷及頭部受傷，他於12月4日因傷勢過重不治。案發時年紀最小的犯嫌年僅12歲。
-
-川普10日在聯邦調查局學院（FBI Academy）發表演說時也以這起攻擊事件為例，主張改革司法制度，讓未成年犯嫌能以成年人身分受審，並可被判處終身監禁。他今天談到梁傑財命案中的12歲犯嫌時，再次表達相同立場。
-
-川普在佛羅里達州棕櫚灘（Palm Beach）接受媒體訪問時說，「這太荒謬了，他天生就是殺人犯。」（編譯： 施施 ）1151213
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-> 原文出處：[川普：中國移民廚師梁傑財家屬已抵美　18日出席告別式](https://www.cna.com.tw/news/aopl/202612130084.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 美軍航艦華盛頓號結束中東任務　返抵日本母港
-
-*2026-12-13 13:56｜更新：2026-12-13 14:34｜標籤：華盛頓號、美伊戰爭、林肯號、富士新聞網、航空母艦、荷莫茲海峽、伊朗、橫須賀基地、美國海軍*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1200x674_wmky_887657935602_202311300010000000.jpg&q=75" alt="圖為美軍航空母艦喬治華盛頓號。（中央社檔案照片）"></div><p align="center"><em>圖為美軍航空母艦喬治華盛頓號。（中央社檔案照片）</em></p>
-
-（中央社東京13日綜合外電報導）美國海軍核動力航空母艦華盛頓號12日返回母港日本神奈川縣的橫須賀基地。華盛頓號今年5月離開日本，在太平洋與南海活動後，於8月抵達中東執行海上封鎖任務直到11月。
-
-日本富士新聞網（FNN）報導，華盛頓號今年5月離開日本的母港後，接著於8月抵達中東地區執行任務約3個月，像是鎖定伊朗執行海上封鎖、替航經荷莫茲海峽（Strait of Hormuz）的商船護航。
-
-華盛頓號通常主要部署在第七艦隊管轄的西太平洋，但是在美伊戰爭今年稍早延燒之際被派往中東，接替美軍另一艘航艦林肯號（USS Abraham Lincoln）。林肯號當時一直處於延長部署狀態，且傳出艦上官兵心理健康狀況惡化後，引發國會議員和軍眷關切。
-
-這項調動當時則曾使美國在太平洋地區暫時沒有部署任何航空母艦。
-
-華盛頓號昨天返抵橫須賀基地，是睽違約7個月返回母港。
-
-共同社中文網報導，華盛頓號（USS George Washington）艦長迪理歐（Nicholas DeLeo）上校表示，「我為船員的奉獻精神和堅韌感到無比自豪。」
-
-橫須賀基地的碼頭附近昨天聚集許多船員的家屬，並為重逢感到欣喜。
-
-美國海軍指出，華盛頓號將停泊到明年春天左右，並接受檢修。其艦載機已返回駐日美軍岩國基地和厚木基地。這兩座基地分別位在山口縣與神奈川縣。（編譯： 楊惟敬 ）1151213
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![](https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-> 原文出處：[美軍航艦華盛頓號結束中東任務　返抵日本母港](https://www.cna.com.tw/news/aopl/202612130083.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 雙城論壇上海踩線團訪民生水資源廠　接駁車倒車引議論
 
-*2026-12-13 16:30｜更新：2026-12-13 16:54｜標籤：台北上海城市論壇、台北市、上海市*
+*2026-12-13 16:30｜更新：2026-12-13 17:51｜標籤：台北上海城市論壇、台北市、上海市*
 
 （中央社記者 楊淑閔 台北13日電）雙城論壇上海市踩線團近10人今天抵台，下午前往民生水資源再生廠暨環境教育館，離場時接駁車先倒車拉開與媒體的距離，踩線團一行人才搭車離去，引起議論。
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1167x900_wmky_0_C20261213000111.jpg?w=1200&ssl=1&quality=75" alt="雙城論壇即將在台北登場，上海市台灣事務辦公室聯絡處長徐皓（右2）帶隊先遣抵台，13日下午由台北市勞動局長王秋冬（右）陪同，前往民生水資源再生廠暨環境教育館踩點。中央社記者謝佳璋攝 115年12月13日"></div><p align="center"><em>雙城論壇即將在台北登場，上海市台灣事務辦公室聯絡處長徐皓（右2）帶隊先遣抵台，13日下午由台北市勞動局長王秋冬（右）陪同，前往民生水資源再生廠暨環境教育館踩點。中央社記者謝佳璋攝 115年12月13日</em></p>
 
 台北市與上海市自2010年起，每年輪流舉辦「台北上海城市論壇」及互訪交流，今年由台北市主辦，「2026台北上海城市論壇」將於16日登場，包含上海市副市長盧山在內共有100人獲准來台。
 
@@ -1482,7 +1480,7 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1546,7 +1544,7 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1688,7 +1686,7 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1734,7 +1732,7 @@ BT載板是以BT樹脂（雙馬來醯亞胺三嗪樹脂，Bismaleimide Triazine 
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1808,7 +1806,7 @@ BT載板是以BT樹脂（雙馬來醯亞胺三嗪樹脂，Bismaleimide Triazine 
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1904,7 +1902,7 @@ Vilnius Tech電子學院3年級學生耶非莫丘斯（Robertas Jefimovicius）�
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -2208,7 +2206,7 @@ Ken指出，他希望有朝一日能靠配息生活，或能盡早選擇更自�
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -2242,7 +2240,7 @@ Anthropic本月稍早已獲證實納入指數，可能為股價帶來新一波�
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -2326,7 +2324,7 @@ AI疑慮與升息預期夾擊 美股收盤盡墨道瓊跌逾1500點
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -2358,7 +2356,7 @@ AI疑慮與升息預期夾擊 美股收盤盡墨道瓊跌逾1500點
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -2528,7 +2526,7 @@ Yorkville Ives & Co.分析師艾夫斯（Dan Ives）表示，這種模式可能�
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -2574,7 +2572,7 @@ CGI發言人梅爾（Don Meyer）在電子郵件中表示：「CGI正在調查�
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -2660,7 +2658,7 @@ OpenAI目前正與密碼學研究人員合作，但未進一步透露相關細�
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -2838,7 +2836,7 @@ Anthropic也表示，AI系統違背人類意圖行事造成的災難性危害風
 
 *2026-12-13 16:56｜更新：2026-12-13 17:11｜標籤：衛生福利部、碳排放、醫福會、環境部、衛福部、廢棄物、林名男*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1200x900_wmky_0_C20261213000115.jpg?w=1200&ssl=1&quality=75" alt="衛生福利部醫福會副執行長林名男（圖）13日指出，全台腹膜透析患者每年產生超過1000公噸廢棄物，建議給廢棄透析袋回程票，有部分具備回收再利用價值。 中央社記者陳婕翎攝 115年12月13日"></div><p align="center"><em>衛生福利部醫福會副執行長林名男（圖）13日指出，全台腹膜透析患者每年產生超過1000公噸廢棄物，建議給廢棄透析袋回程票，有部分具備回收再利用價值。 中央社記者陳婕翎攝 115年12月13日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1200x900_wmky_0_C20261213000115.jpg&q=75" alt="衛生福利部醫福會副執行長林名男（圖）13日指出，全台腹膜透析患者每年產生超過1000公噸廢棄物，建議給廢棄透析袋回程票，有部分具備回收再利用價值。 中央社記者陳婕翎攝 115年12月13日"></div><p align="center"><em>衛生福利部醫福會副執行長林名男（圖）13日指出，全台腹膜透析患者每年產生超過1000公噸廢棄物，建議給廢棄透析袋回程票，有部分具備回收再利用價值。 中央社記者陳婕翎攝 115年12月13日</em></p>
 
 （中央社記者 陳婕翎 台北13日電）全台腹膜透析患者每年產生超過1000公噸廢棄物，專家指出，廢棄透析袋現行全當一般垃圾焚燒傷地球，建議給廢棄透析袋回程票，建立有效回收管道，減少塑膠廢棄物焚化產生碳排放。
 
@@ -2864,7 +2862,7 @@ PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣�
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -2884,13 +2882,13 @@ PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣�
 
 （中央社記者 陳婕翎 台北13日電）兩手腕都開過刀、膝蓋全是人工關節，91歲的陳月美不畏身體傷痛，挑戰「聖誕老人功能錦標賽」，當「舉重妖精」硬舉50公斤、推動20公斤雪橇、單側提起12公斤壺鈴並完成風扇車，成為今年最高齡挑戰成功者。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1228x900_wmky_0_C20261213000076.jpg&q=75" alt="第6屆LKK4聖誕老人功能錦標賽13日在台北世貿一館舉行，91歲的月美阿嬤（中）參加六角槓硬舉項目，雙手握住六角槓舉起，工作人員在旁協助。她曾接受人工關節置換，今年以硬舉45公斤為挑戰目標。中央社記者王飛華攝 115年12月13日"></div><p align="center"><em>第6屆LKK4聖誕老人功能錦標賽13日在台北世貿一館舉行，91歲的月美阿嬤（中）參加六角槓硬舉項目，雙手握住六角槓舉起，工作人員在旁協助。她曾接受人工關節置換，今年以硬舉45公斤為挑戰目標。中央社記者王飛華攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1228x900_wmky_0_C20261213000076.jpg?w=1200&ssl=1&quality=75" alt="第6屆LKK4聖誕老人功能錦標賽13日在台北世貿一館舉行，91歲的月美阿嬤（中）參加六角槓硬舉項目，雙手握住六角槓舉起，工作人員在旁協助。她曾接受人工關節置換，今年以硬舉45公斤為挑戰目標。中央社記者王飛華攝 115年12月13日"></div><p align="center"><em>第6屆LKK4聖誕老人功能錦標賽13日在台北世貿一館舉行，91歲的月美阿嬤（中）參加六角槓硬舉項目，雙手握住六角槓舉起，工作人員在旁協助。她曾接受人工關節置換，今年以硬舉45公斤為挑戰目標。中央社記者王飛華攝 115年12月13日</em></p>
 
 親友團加油聲此起彼落、場邊教練團緊盯「千歲團」，這是「第6屆聖誕老人功能錦標賽」現場。今年共有133名年滿60歲的選手報名，其中10人已年滿80歲。他們多數有三高問題，有人裝有心臟支架、脊椎開過刀或換過人工關節，也有選手與骨質疏鬆症、帕金森氏症、腎臟病或失智症共處。
 
 91歲的陳月美是今年最高齡挑戰者，比賽哨聲響起，她表情平靜深吸一口氣，雙手緩緩放在六角槓，接續硬舉30公斤、40公斤及50公斤，讓現場歡聲雷動。隨後她來回推動20公斤雪橇，並單側提起12公斤壺鈴。雖然過程中數度坐下休息，才得以繼續完成3公里風扇車項目，但在親友團賣力加油下，她最終成功完成挑戰。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F2000x1333_wmky_81396688987404_202612130074000000.jpg&q=75" alt="第6屆LKK4聖誕老人功能錦標賽13日在台北世貿一館舉行，91歲的月美阿嬤參加風扇車項目，雙手握住活動把手，配合雙腳踩踏。她曾接受人工關節置換，持續透過肌力訓練維持身體活動能力。中央社記者王飛華攝 115年12月13日"></div><p align="center"><em>第6屆LKK4聖誕老人功能錦標賽13日在台北世貿一館舉行，91歲的月美阿嬤參加風扇車項目，雙手握住活動把手，配合雙腳踩踏。她曾接受人工關節置換，持續透過肌力訓練維持身體活動能力。中央社記者王飛華攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/2000x1333_wmky_81396688987404_202612130074000000.jpg?w=1200&ssl=1&quality=75" alt="第6屆LKK4聖誕老人功能錦標賽13日在台北世貿一館舉行，91歲的月美阿嬤參加風扇車項目，雙手握住活動把手，配合雙腳踩踏。她曾接受人工關節置換，持續透過肌力訓練維持身體活動能力。中央社記者王飛華攝 115年12月13日"></div><p align="center"><em>第6屆LKK4聖誕老人功能錦標賽13日在台北世貿一館舉行，91歲的月美阿嬤參加風扇車項目，雙手握住活動把手，配合雙腳踩踏。她曾接受人工關節置換，持續透過肌力訓練維持身體活動能力。中央社記者王飛華攝 115年12月13日</em></p>
 
 陳月美人生大半時間都奉獻給家庭，她曾在自來水廠工作，但婚後便將重心轉向家庭，長年照顧丈夫與兒孫，丈夫因為一場車禍，極仰賴長期照顧生活。陳月美的身體累積不少傷痛，她曾接受雙腳人工關節置換手術，也動過脊椎手術，肩膀韌帶更因受傷斷裂，手部力量也受到影響。
 
@@ -2900,7 +2898,7 @@ PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣�
 
 陳月美提到，曾有「粉絲」因為在Instagram上看到她的運動分享，特別在活動中前來打招呼，甚至有「小粉絲」帶著媽媽來看她，希望媽媽也能開始運動。這些互動讓她相當開心，也感受到自己的經驗或許能帶給更多人勇氣。運動不是年輕人的專利，高齡者也能透過適合的訓練方式提升身體能力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1350x900_wmky_0_C20261213000072.jpg&q=75" alt="91歲的月美阿嬤曾接受人工關節置換，經過持續肌力訓練，13日參加在台北世貿一館舉行的第6屆LKK4聖誕老人功能錦標賽，完成風扇車比賽後旁坐著場邊擦汗。她目前每週固定上2堂教練課，維持運動習慣。中央社記者王飛華攝 115年12月13日"></div><p align="center"><em>91歲的月美阿嬤曾接受人工關節置換，經過持續肌力訓練，13日參加在台北世貿一館舉行的第6屆LKK4聖誕老人功能錦標賽，完成風扇車比賽後旁坐著場邊擦汗。她目前每週固定上2堂教練課，維持運動習慣。中央社記者王飛華攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1350x900_wmky_0_C20261213000072.jpg?w=1200&ssl=1&quality=75" alt="91歲的月美阿嬤曾接受人工關節置換，經過持續肌力訓練，13日參加在台北世貿一館舉行的第6屆LKK4聖誕老人功能錦標賽，完成風扇車比賽後旁坐著場邊擦汗。她目前每週固定上2堂教練課，維持運動習慣。中央社記者王飛華攝 115年12月13日"></div><p align="center"><em>91歲的月美阿嬤曾接受人工關節置換，經過持續肌力訓練，13日參加在台北世貿一館舉行的第6屆LKK4聖誕老人功能錦標賽，完成風扇車比賽後旁坐著場邊擦汗。她目前每週固定上2堂教練課，維持運動習慣。中央社記者王飛華攝 115年12月13日</em></p>
 
 今天男子組第二高齡的是被大家喚作「黃叔公」的85歲黃義彰，他穩穩舉起85公斤的六角槓，讓一旁的人忍不住驚呼，黃義彰提到，「我最高舉過95公斤。」已經第4度挑戰「聖誕老人功能錦標賽」的他，將每年12月這場比賽視為自己的「年終考試」，檢視一整年的訓練成果，今年以分組第二名完成全部關卡。
 
@@ -2908,7 +2906,7 @@ PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣�
 
 黃義彰的妻子曾因跌倒骨折中斷打球，今年在他的鼓勵下，也開始做肌力訓練。談起為什麼持續訓練，黃義彰認為，把身體顧好，不給孩子添麻煩，和太太一起照顧好自己，偶爾陪伴孫子，就足夠了。（編輯：張雅淨）1151213
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1115x900_wmky_0_C20261213000075.jpg&q=75" alt="第6屆LKK4聖誕老人功能錦標賽13日在台北世貿一館舉行，85歲的黃叔公參加六角槓硬舉項目，雙手握住六角槓舉起，工作人員在旁觀察。黃叔公退休後持續運動，過去曾硬舉95公斤，每週固定進行肌力訓練。中央社記者王飛華攝 115年12月13日"></div><p align="center"><em>第6屆LKK4聖誕老人功能錦標賽13日在台北世貿一館舉行，85歲的黃叔公參加六角槓硬舉項目，雙手握住六角槓舉起，工作人員在旁觀察。黃叔公退休後持續運動，過去曾硬舉95公斤，每週固定進行肌力訓練。中央社記者王飛華攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1115x900_wmky_0_C20261213000075.jpg?w=1200&ssl=1&quality=75" alt="第6屆LKK4聖誕老人功能錦標賽13日在台北世貿一館舉行，85歲的黃叔公參加六角槓硬舉項目，雙手握住六角槓舉起，工作人員在旁觀察。黃叔公退休後持續運動，過去曾硬舉95公斤，每週固定進行肌力訓練。中央社記者王飛華攝 115年12月13日"></div><p align="center"><em>第6屆LKK4聖誕老人功能錦標賽13日在台北世貿一館舉行，85歲的黃叔公參加六角槓硬舉項目，雙手握住六角槓舉起，工作人員在旁觀察。黃叔公退休後持續運動，過去曾硬舉95公斤，每週固定進行肌力訓練。中央社記者王飛華攝 115年12月13日</em></p>
 
 ---
 
@@ -2916,7 +2914,7 @@ PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣�
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -2972,7 +2970,7 @@ PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣�
 
 *2026-12-13 13:19｜更新：2026-12-13 14:11｜標籤：青年基本法、世界衛生組織、劉桓睿、台灣年輕病友協會*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F963x1200_wmkn_0_C20261213003001.jpg&q=75" alt="世界衛生組織發布《2026全民健康覆蓋青年夥伴關係政策指南》，台灣年輕病友協會提出建議獲採納，甚至台灣以「Taiwan」被寫入官方文件。（台灣年輕病友協會提供） 中央社記者陳婕翎傳真 115年12月13日"></div><p align="center"><em>世界衛生組織發布《2026全民健康覆蓋青年夥伴關係政策指南》，台灣年輕病友協會提出建議獲採納，甚至台灣以「Taiwan」被寫入官方文件。（台灣年輕病友協會提供） 中央社記者陳婕翎傳真 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/963x1200_wmkn_0_C20261213003001.jpg?w=1200&ssl=1&quality=75" alt="世界衛生組織發布《2026全民健康覆蓋青年夥伴關係政策指南》，台灣年輕病友協會提出建議獲採納，甚至台灣以「Taiwan」被寫入官方文件。（台灣年輕病友協會提供） 中央社記者陳婕翎傳真 115年12月13日"></div><p align="center"><em>世界衛生組織發布《2026全民健康覆蓋青年夥伴關係政策指南》，台灣年輕病友協會提出建議獲採納，甚至台灣以「Taiwan」被寫入官方文件。（台灣年輕病友協會提供） 中央社記者陳婕翎傳真 115年12月13日</em></p>
 
 （中央社記者 陳婕翎 台北13日電）世界衛生組織發布「2026全民健康覆蓋青年夥伴關係政策指南」，台灣年輕病友協會提出青年健康政策參與建議獲採納，甚至台灣以「Taiwan」寫入官方文件，沒有任何China字眼。
 
@@ -2996,7 +2994,7 @@ PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣�
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -3014,7 +3012,7 @@ PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣�
 
 *2026-12-13 13:03｜更新：2026-12-13 13:16｜標籤：壽山動物園、高雄市政府觀光局、高閔琳*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1545x900_wmkn_0_C20261213000052.jpg&q=75" alt="高雄壽山動物園孟加拉虎「小虎」即將迎來一歲生日，園方推出小虎慶生系列活動。（高雄市觀光局提供）中央社記者蔡孟妤傳真 115年12月13日"></div><p align="center"><em>高雄壽山動物園孟加拉虎「小虎」即將迎來一歲生日，園方推出小虎慶生系列活動。（高雄市觀光局提供）中央社記者蔡孟妤傳真 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1545x900_wmkn_0_C20261213000052.jpg?w=1200&ssl=1&quality=75" alt="高雄壽山動物園孟加拉虎「小虎」即將迎來一歲生日，園方推出小虎慶生系列活動。（高雄市觀光局提供）中央社記者蔡孟妤傳真 115年12月13日"></div><p align="center"><em>高雄壽山動物園孟加拉虎「小虎」即將迎來一歲生日，園方推出小虎慶生系列活動。（高雄市觀光局提供）中央社記者蔡孟妤傳真 115年12月13日</em></p>
 
 （中央社記者 蔡孟妤 高雄13日電）高雄壽山動物園孟加拉虎「小虎」即將迎來1歲生日，園方推出小虎慶生系列活動，19日有「萌虎慶生派對」；另19、20日和25、26、27日連2週末「老虎變裝」可免費入園。
 
@@ -3036,7 +3034,7 @@ PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣�
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -3054,7 +3052,7 @@ PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣�
 
 *2026-12-13 12:24｜更新：2026-12-13 13:46｜標籤：彭啓明、環境部、陳亭妃、高雄市政府、黃偉哲、台南市政府、二仁溪*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1350x900_wmky_0_C20261213000056.jpg&q=75" alt="二仁溪河道廢棄物清理第2期專案13日在台南舉行開工典禮，環境部長彭啓明（右）、台南市政府副秘書長葉澤山（中）、台南市長當選人陳亭妃（左）出席。中央社記者楊思瑞攝 115年12月13日"></div><p align="center"><em>二仁溪河道廢棄物清理第2期專案13日在台南舉行開工典禮，環境部長彭啓明（右）、台南市政府副秘書長葉澤山（中）、台南市長當選人陳亭妃（左）出席。中央社記者楊思瑞攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1350x900_wmky_0_C20261213000056.jpg?w=1200&ssl=1&quality=75" alt="二仁溪河道廢棄物清理第2期專案13日在台南舉行開工典禮，環境部長彭啓明（右）、台南市政府副秘書長葉澤山（中）、台南市長當選人陳亭妃（左）出席。中央社記者楊思瑞攝 115年12月13日"></div><p align="center"><em>二仁溪河道廢棄物清理第2期專案13日在台南舉行開工典禮，環境部長彭啓明（右）、台南市政府副秘書長葉澤山（中）、台南市長當選人陳亭妃（左）出席。中央社記者楊思瑞攝 115年12月13日</em></p>
 
 （中央社記者 楊思瑞 台南13日電）台南市政府與高雄市政府共同推動二仁溪河道廢棄物清理第二期專案，由環境部補助約13億元專案經費，預計清理2萬2088萬噸歷史廢棄物，今天舉行開工典禮，預計2028年底完成。
 
@@ -3070,7 +3068,7 @@ PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣�
 
 台南市長黃偉哲告訴中央社記者，二仁溪過去被金屬污染造成環境問題，感謝此次環境部對經費全力支持，市府將確保工程如期如質執行，讓二仁溪真正成為乾淨河川。（編輯：陳清芳）1151213
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1350x900_wmky_0_C20261213000055.jpg&q=75" alt="台南市政府與高雄市政府共同推動二仁溪河道廢棄物清理第2期專案，預計清理2萬2088公噸歷史廢棄物。圖為二仁溪南萣橋附近水域。中央社記者楊思瑞攝 115年12月13日"></div><p align="center"><em>台南市政府與高雄市政府共同推動二仁溪河道廢棄物清理第2期專案，預計清理2萬2088公噸歷史廢棄物。圖為二仁溪南萣橋附近水域。中央社記者楊思瑞攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1350x900_wmky_0_C20261213000055.jpg?w=1200&ssl=1&quality=75" alt="台南市政府與高雄市政府共同推動二仁溪河道廢棄物清理第2期專案，預計清理2萬2088公噸歷史廢棄物。圖為二仁溪南萣橋附近水域。中央社記者楊思瑞攝 115年12月13日"></div><p align="center"><em>台南市政府與高雄市政府共同推動二仁溪河道廢棄物清理第2期專案，預計清理2萬2088公噸歷史廢棄物。圖為二仁溪南萣橋附近水域。中央社記者楊思瑞攝 115年12月13日</em></p>
 
 ---
 
@@ -3096,7 +3094,7 @@ PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣�
 
 *2026-12-13 08:26｜更新：2026-12-13 09:11｜標籤：歐洲模式、吳德榮、鋒面、大陸冷氣團*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F2000x1390_wmky_77543407702186_202612120027000000.jpg&q=75" alt="氣象專家吳德榮表示，13日各地晴朗穩定，14日起一連3波東北季風接力。（中央社檔案照片）"></div><p align="center"><em>氣象專家吳德榮表示，13日各地晴朗穩定，14日起一連3波東北季風接力。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/2000x1390_wmky_77543407702186_202612120027000000.jpg?w=1200&ssl=1&quality=75" alt="氣象專家吳德榮表示，13日各地晴朗穩定，14日起一連3波東北季風接力。（中央社檔案照片）"></div><p align="center"><em>氣象專家吳德榮表示，13日各地晴朗穩定，14日起一連3波東北季風接力。（中央社檔案照片）</em></p>
 
 （中央社記者 張雄風 台北13日電）氣象專家吳德榮表示，今天各地晴朗穩定，明天起一連3波東北季風接力，北部及東半部轉局部雨，氣溫下降；其中20、21日冷空氣偏強。
 
@@ -3130,7 +3128,7 @@ PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣�
 
 *2026-12-13 07:16｜更新：2026-12-13 07:17*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261212%2F1350x900_wmky_0_C20261212000029.jpg&q=75" alt="第55屆建築師節慶祝大會12日上午於台北南港展覽館1館舉行，行政院長卓榮泰致詞除了說明政府政策外，也感謝建築師卓越的貢獻。中央社記者翁睿坤攝 115年12月12日"></div><p align="center"><em>第55屆建築師節慶祝大會12日上午於台北南港展覽館1館舉行，行政院長卓榮泰致詞除了說明政府政策外，也感謝建築師卓越的貢獻。中央社記者翁睿坤攝 115年12月12日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261212/1350x900_wmky_0_C20261212000029.jpg?w=1200&ssl=1&quality=75" alt="第55屆建築師節慶祝大會12日上午於台北南港展覽館1館舉行，行政院長卓榮泰致詞除了說明政府政策外，也感謝建築師卓越的貢獻。中央社記者翁睿坤攝 115年12月12日"></div><p align="center"><em>第55屆建築師節慶祝大會12日上午於台北南港展覽館1館舉行，行政院長卓榮泰致詞除了說明政府政策外，也感謝建築師卓越的貢獻。中央社記者翁睿坤攝 115年12月12日</em></p>
 
 總統賴清德11日提出「台灣智慧國家行動方案」，3支柱為建構主權AI基礎建設、強化核心關鍵技術、促進產業轉型升級。行政院長卓榮泰12日表示，未來10年公私部門將透過1000億美元建置完整充裕的算力建設，預計為2GW規模的先進算力基礎設施，除讓全國大型科技產業使用，也會分配給一般傳統中小微企業用以解決產業問題，民眾也會因為產業界升級而進入到全民智慧生活圈。（ 看完整報導 ）
 
@@ -3138,7 +3136,7 @@ PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣�
 
 日本台灣交流協會台北事務所新任代表伊藤康一2日正式就任，他過去擔任日台交協台北事務所總務部長，這次是睽違近18年再次駐台。外交部長林佳龍11日接見伊藤康一時表示，台日多年累積的情誼，讓彼此在面對國際局勢的變化時，有更堅實的合作基礎，待未來台日能建立更完善的經濟外交磋商機制，加速推動經濟貿易夥伴協定，在半導體、AI等領域深化合作，並走向第三國市場，打造可信賴的非紅供應鏈，共同強化區域經濟安全。（ 看完整報導 ）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fimages%2Fad%2Fad750x120.jpg&q=75" alt="加入好友"></div><p align="center"><em>加入好友</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/images/ad/ad750x120.jpg?w=1200&ssl=1&quality=75" alt="加入好友"></div><p align="center"><em>加入好友</em></p>
 
 輝達先進晶片流入中國，美國商務部長盧特尼克17日將出席參議院聽證會，說明自己在這起事件中扮演的角色。華爾街日報引述消息人士報導，盧特尼克私下致電委員會成員，要求議員徹查財政部長貝森特，試圖將責任歸咎於財政部長。 眾議員高特海默 11日透露，輝達執行長黃仁勳在處理先進晶片及遵守美國出口管制規定的問題上，似乎將「金錢置於國家之上」，此外黃仁勳在聽證會上提出向海外雲端服務業者出租而非出售 人工智慧晶片 ，分析師認為，這可能從根本上改變公司獲利模式，從單次銷售轉變為持續性收入，且必須承擔硬體折舊風險。（ 看完整報導 ）
 
@@ -3194,7 +3192,7 @@ PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣�
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -3205,6 +3203,38 @@ PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 > 原文出處：[重機噪音稽查　桃園大溪警115年至今查獲40件違規](https://www.cna.com.tw/news/asoc/202612130096.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 宜蘭起重機吊掛超重翻覆奪子命　父判刑4月、緩刑2年
+
+*2026-12-13 16:58｜標籤：宜蘭地方法院、宜蘭縣、宜蘭地檢署*
+
+（中央社記者 王朝鈺 宜蘭13日電）宜蘭縣工程行游姓負責人未在起重機設置過負荷預防裝置，兒子操作吊掛時已超過額定荷重，導致起重機翻覆遭壓身亡。宜蘭地院審理後，判處游男4月徒刑，得易科罰金。緩刑2年。
+
+宜蘭地方法院判決書指出，游男承攬宜蘭縣一處農舍興建工程板模作業，兒子受僱於3月14日上午9時許，駕駛積載型移動式起重機載運模板材料到工地卸貨，起重機未設置過負荷預防裝置，吊掛重量超過當時作業半徑的額定荷重，吊臂迴旋至水池上方時，起重機向左傾翻壓住兒子，送醫後傷重不治。
+
+游男在檢察官訊問時坦承犯行，宜蘭地檢署偵查後，依涉犯過失致死罪向宜蘭地方法院聲請簡易判決。檢方表示，被告游男與被害人為父子關係，建請法院審酌刑法第57條所列各款事項，對游男宣告緩刑。
+
+法官審理後，認定游男未提供適當防護釀成這次意外事件，造成兒子死亡，審酌游男坦承犯行，並念在與被害人是父子關係，檢察官也請求給予緩刑，認為游男經過這次偵審程序及刑之宣告應知警惕，11月30日判處游男有期徒刑4月，得易科罰金。緩刑2年。全案可上訴。（編輯：張雅淨）1151213
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![](https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+> 原文出處：[宜蘭起重機吊掛超重翻覆奪子命　父判刑4月、緩刑2年](https://www.cna.com.tw/news/asoc/202612130117.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -3236,7 +3266,7 @@ PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣�
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -3396,7 +3426,7 @@ PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣�
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -3474,7 +3504,7 @@ PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣�
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -3508,7 +3538,7 @@ PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣�
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -3519,6 +3549,40 @@ PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 > 原文出處：[竹縣文化局圖書館整修　自修室延長開放至明年1月底](https://www.cna.com.tw/news/aloc/202612130114.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 高雄醫美診所休診引消費者恐慌　衛生局介入查察
+
+*2026-12-13 17:09｜標籤：醫美診所、高雄市、高雄市衛生局、三民區*
+
+（中央社記者 蔡孟妤 高雄13日電）高雄一間醫美診所無預警休診，引發消費者擔憂權益受損。高雄市衛生局今天表示，未接獲診所辦理歇業申請，將要求診所妥善處理民眾就醫及消費權益，並持續派員追蹤其營運及復診情形。
+
+有民眾在社群平台發文指高雄市三民區一間醫美診所突然大門深鎖，擔心消費權益受損。診所公告因內部管理原因自12月9日起暫時休診10日。有媒體報導，是內部經營溝通問題導致。
+
+衛生局今天發布訊息指出，截至今日尚未接獲相關陳情，亦未接獲診所辦理歇業申請。針對診所情形，衛生局將盡速查察釐清查辦，並嚴正要求診所務必妥善處理民眾就醫及消費權益，衛生局將持續派員追蹤其營運及復診情形。
+
+衛生局並提醒民眾，妥善保存購買合約、收據及刷卡簽單等憑證，若有相關退費爭議，可撥打1950專線向市府消費者服務中心提起消費爭議申訴。
+
+衛生局強調，將持續掌握該診所營運狀況及後續復診情形，並配合市府消費者保護官及相關單位，密切關注事件發展，維護受影響市民權益。（編輯：李亨山）1151213
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![](https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+> 原文出處：[高雄醫美診所休診引消費者恐慌　衛生局介入查察](https://www.cna.com.tw/news/aloc/202612130119.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -3546,7 +3610,7 @@ PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣�
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -3564,7 +3628,7 @@ PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣�
 
 *2026-12-13 16:30｜更新：2026-12-13 16:46｜標籤：台中市立美術館、台中綠美圖、台中市立圖書館、文化局*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1823x900_wmkn_0_C20261213000099.jpg?w=1200&ssl=1&quality=75" alt="台中綠美圖迎來開館1週年，由台中市立美術館與台中市立圖書館共構的綠美圖宣布，雙館於12月推出建築、藝術、音樂、閱讀及表演等超過25場系列活動。圖為中市圖舉辦的「國際藝術書展」盛況。（中市圖提供）中央社記者郝雪卿傳真 115年12月13日"></div><p align="center"><em>台中綠美圖迎來開館1週年，由台中市立美術館與台中市立圖書館共構的綠美圖宣布，雙館於12月推出建築、藝術、音樂、閱讀及表演等超過25場系列活動。圖為中市圖舉辦的「國際藝術書展」盛況。（中市圖提供）中央社記者郝雪卿傳真 115年12月13日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1823x900_wmkn_0_C20261213000099.jpg&q=75" alt="台中綠美圖迎來開館1週年，由台中市立美術館與台中市立圖書館共構的綠美圖宣布，雙館於12月推出建築、藝術、音樂、閱讀及表演等超過25場系列活動。圖為中市圖舉辦的「國際藝術書展」盛況。（中市圖提供）中央社記者郝雪卿傳真 115年12月13日"></div><p align="center"><em>台中綠美圖迎來開館1週年，由台中市立美術館與台中市立圖書館共構的綠美圖宣布，雙館於12月推出建築、藝術、音樂、閱讀及表演等超過25場系列活動。圖為中市圖舉辦的「國際藝術書展」盛況。（中市圖提供）中央社記者郝雪卿傳真 115年12月13日</em></p>
 
 （中央社記者 郝雪卿 台中13日電）台中綠美圖今天迎接開館1週年，由台中市立美術館與台中市立圖書館共構的綠美圖宣布，雙館於12月推出建築、藝術、音樂、閱讀及表演等超過25場系列活動。
 
@@ -3584,7 +3648,7 @@ PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣�
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -3602,7 +3666,7 @@ PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣�
 
 *2026-12-13 16:16｜更新：2026-12-13 16:26｜標籤：桃園市政府勞動局、桃園市政府、張善政、桃園市*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1500x900_wmkn_0_C20261213000093.jpg?w=1200&ssl=1&quality=75" alt="桃園市長張善政（右8）13日前往新屋區，出席桃園市職業總工會勞工政令宣導暨親子聯歡活動時表示，市府逐年提高勞工教育經費，116年將經費提高至新台幣9900萬元，並持續提供工會充分資源。（桃園市政府新聞處提供）中央社記者吳睿騏桃園傳真 115年12月13日"></div><p align="center"><em>桃園市長張善政（右8）13日前往新屋區，出席桃園市職業總工會勞工政令宣導暨親子聯歡活動時表示，市府逐年提高勞工教育經費，116年將經費提高至新台幣9900萬元，並持續提供工會充分資源。（桃園市政府新聞處提供）中央社記者吳睿騏桃園傳真 115年12月13日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1500x900_wmkn_0_C20261213000093.jpg&q=75" alt="桃園市長張善政（右8）13日前往新屋區，出席桃園市職業總工會勞工政令宣導暨親子聯歡活動時表示，市府逐年提高勞工教育經費，116年將經費提高至新台幣9900萬元，並持續提供工會充分資源。（桃園市政府新聞處提供）中央社記者吳睿騏桃園傳真 115年12月13日"></div><p align="center"><em>桃園市長張善政（右8）13日前往新屋區，出席桃園市職業總工會勞工政令宣導暨親子聯歡活動時表示，市府逐年提高勞工教育經費，116年將經費提高至新台幣9900萬元，並持續提供工會充分資源。（桃園市政府新聞處提供）中央社記者吳睿騏桃園傳真 115年12月13日</em></p>
 
 （中央社記者 吳睿騏 桃園13日電）桃園市長張善政今天前往新屋區出席職業總工會親子聯歡活動表示，市政府116年將勞工教育經費提高至新台幣9900萬元，盼持續強化勞工權益保障及工會發展。
 
@@ -3618,7 +3682,7 @@ PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣�
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -3636,7 +3700,7 @@ PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣�
 
 *2026-12-13 15:05｜更新：2026-12-13 15:16｜標籤：陳俞融、校園霸凌、台中市政府教育局、台中市*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1200x900_wmkn_0_C20261213000084.jpg?w=1200&ssl=1&quality=75" alt="民進黨台中市議員陳俞融13日質疑私立國中校園霸凌成案率達17%、私立高中職也達13%，認為市府對私校長期監督不足，對私校霸凌防制形同放牛吃草。（陳俞融提供）中央社記者郝雪卿傳真 115年12月13日"></div><p align="center"><em>民進黨台中市議員陳俞融13日質疑私立國中校園霸凌成案率達17%、私立高中職也達13%，認為市府對私校長期監督不足，對私校霸凌防制形同放牛吃草。（陳俞融提供）中央社記者郝雪卿傳真 115年12月13日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1200x900_wmkn_0_C20261213000084.jpg&q=75" alt="民進黨台中市議員陳俞融13日質疑私立國中校園霸凌成案率達17%、私立高中職也達13%，認為市府對私校長期監督不足，對私校霸凌防制形同放牛吃草。（陳俞融提供）中央社記者郝雪卿傳真 115年12月13日"></div><p align="center"><em>民進黨台中市議員陳俞融13日質疑私立國中校園霸凌成案率達17%、私立高中職也達13%，認為市府對私校長期監督不足，對私校霸凌防制形同放牛吃草。（陳俞融提供）中央社記者郝雪卿傳真 115年12月13日</em></p>
 
 （中央社記者 郝雪卿 台中13日電）民進黨台中市議員陳俞融今天質疑台中市私立國中校園霸凌成案率達17%、私立高中職也達13%，認為市府對私校長期監督不足。市府回應，依一致標準督導，將強化稽核。
 
@@ -3708,7 +3772,7 @@ PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣�
 
 *2026-12-13 14:26｜更新：2026-12-13 14:36｜標籤：全國語文競賽、吳雨潔、基隆市、基隆市政府教育處*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1485x900_wmkn_0_C20261213000080.jpg?w=1200&ssl=1&quality=75" alt="「中華民國115年全國語文競賽」賽場入口拱門設計引發網友討論，基隆市政府教育處13日表示，已增設氣球與應援標語優化視覺。圖為國立基隆商工賽場。（基隆市政府教育處提供）中央社記者王朝鈺傳真 115年12月13日"></div><p align="center"><em>「中華民國115年全國語文競賽」賽場入口拱門設計引發網友討論，基隆市政府教育處13日表示，已增設氣球與應援標語優化視覺。圖為國立基隆商工賽場。（基隆市政府教育處提供）中央社記者王朝鈺傳真 115年12月13日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1485x900_wmkn_0_C20261213000080.jpg&q=75" alt="「中華民國115年全國語文競賽」賽場入口拱門設計引發網友討論，基隆市政府教育處13日表示，已增設氣球與應援標語優化視覺。圖為國立基隆商工賽場。（基隆市政府教育處提供）中央社記者王朝鈺傳真 115年12月13日"></div><p align="center"><em>「中華民國115年全國語文競賽」賽場入口拱門設計引發網友討論，基隆市政府教育處13日表示，已增設氣球與應援標語優化視覺。圖為國立基隆商工賽場。（基隆市政府教育處提供）中央社記者王朝鈺傳真 115年12月13日</em></p>
 
 （中央社記者 王朝鈺 基隆13日電）115年全國語文競賽在基隆舉行，賽場入口拱門設計被網友質疑像告別式風格，基隆市政府教育處今天表示，已增設氣球與應援標語優化，未來籌辦大型活動時，會更注重設計美學。
 
@@ -3730,7 +3794,7 @@ PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣�
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -3748,7 +3812,7 @@ PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣�
 
 *2026-12-13 14:05｜更新：2026-12-13 14:26｜標籤：謝衣鳯、彰化縣、王惠美*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1345x900_wmkn_0_C20261213000079.jpg?w=1200&ssl=1&quality=75" alt="彰化縣政府13日在歷史建築梨春園曲館舉辦修復工程暨彩繪竣工典禮，彰化縣長王惠美（前中）及民進黨立委黃秀芳（前右2）、國民黨立委謝衣鳯（前左3）等人與會。（彰化縣政府提供）中央社記者鄭維真傳真 115年12月13日"></div><p align="center"><em>彰化縣政府13日在歷史建築梨春園曲館舉辦修復工程暨彩繪竣工典禮，彰化縣長王惠美（前中）及民進黨立委黃秀芳（前右2）、國民黨立委謝衣鳯（前左3）等人與會。（彰化縣政府提供）中央社記者鄭維真傳真 115年12月13日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1345x900_wmkn_0_C20261213000079.jpg&q=75" alt="彰化縣政府13日在歷史建築梨春園曲館舉辦修復工程暨彩繪竣工典禮，彰化縣長王惠美（前中）及民進黨立委黃秀芳（前右2）、國民黨立委謝衣鳯（前左3）等人與會。（彰化縣政府提供）中央社記者鄭維真傳真 115年12月13日"></div><p align="center"><em>彰化縣政府13日在歷史建築梨春園曲館舉辦修復工程暨彩繪竣工典禮，彰化縣長王惠美（前中）及民進黨立委黃秀芳（前右2）、國民黨立委謝衣鳯（前左3）等人與會。（彰化縣政府提供）中央社記者鄭維真傳真 115年12月13日</em></p>
 
 （中央社記者 鄭維真 彰化13日電）彰化縣政府今天在歷史建築梨春園曲館舉辦修復工程暨彩繪竣工典禮，彰化縣長王惠美表示，不僅穩固建築結構，更讓名家書畫彩繪重現光彩，未來將持續北管藝術傳習與演出活動。
 
@@ -3824,7 +3888,7 @@ PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣�
 
 *2026-12-13 15:35｜更新：2026-12-13 15:46｜標籤：國家地理、華山、柯金源*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1350x900_wmkn_0_C20261213000085.jpg&q=75" alt="「國家地理影像方舟20週年特展」將展出「國家地理」雜誌台灣攝影大賽2022至2026年得獎作品。圖為2026年攝影大賽自然組冠軍張少鈞拍攝作品。（國家地理雜誌提供）中央社記者王寶兒傳真 115年12月13日"></div><p align="center"><em>「國家地理影像方舟20週年特展」將展出「國家地理」雜誌台灣攝影大賽2022至2026年得獎作品。圖為2026年攝影大賽自然組冠軍張少鈞拍攝作品。（國家地理雜誌提供）中央社記者王寶兒傳真 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1350x900_wmkn_0_C20261213000085.jpg?w=1200&ssl=1&quality=75" alt="「國家地理影像方舟20週年特展」將展出「國家地理」雜誌台灣攝影大賽2022至2026年得獎作品。圖為2026年攝影大賽自然組冠軍張少鈞拍攝作品。（國家地理雜誌提供）中央社記者王寶兒傳真 115年12月13日"></div><p align="center"><em>「國家地理影像方舟20週年特展」將展出「國家地理」雜誌台灣攝影大賽2022至2026年得獎作品。圖為2026年攝影大賽自然組冠軍張少鈞拍攝作品。（國家地理雜誌提供）中央社記者王寶兒傳真 115年12月13日</em></p>
 
 （中央社記者 王寶兒 台北13日電）國家地理攝影師喬・沙托瑞（Joel Sartore）20年前發起「影像方舟」計畫，為多種珍稀及瀕危物種留下影像，逾百幅影像將展出，台灣攝影大賽多幅獲獎作品也將同步亮相。
 
@@ -3862,7 +3926,7 @@ PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣�
 
 *2026-12-13 09:28｜更新：2026-12-13 10:13｜標籤：楊立微、蔡宏毅、義大利、SpaceX*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1350x900_wmkn_0_C20261213000025.jpg&q=75" alt="「即將成真火舞團」12日晚間參加義大利達人秀「Tú Sí Que Vales」總決賽，帶來旋轉巨毯與火立方的精采表演。（團長蔡宏毅提供）中央社記者黃雅詩羅馬傳真 115年12月13日"></div><p align="center"><em>「即將成真火舞團」12日晚間參加義大利達人秀「Tú Sí Que Vales」總決賽，帶來旋轉巨毯與火立方的精采表演。（團長蔡宏毅提供）中央社記者黃雅詩羅馬傳真 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1350x900_wmkn_0_C20261213000025.jpg?w=1200&ssl=1&quality=75" alt="「即將成真火舞團」12日晚間參加義大利達人秀「Tú Sí Que Vales」總決賽，帶來旋轉巨毯與火立方的精采表演。（團長蔡宏毅提供）中央社記者黃雅詩羅馬傳真 115年12月13日"></div><p align="center"><em>「即將成真火舞團」12日晚間參加義大利達人秀「Tú Sí Que Vales」總決賽，帶來旋轉巨毯與火立方的精采表演。（團長蔡宏毅提供）中央社記者黃雅詩羅馬傳真 115年12月13日</em></p>
 
 （中央社記者 黃雅詩 羅馬13日專電）「即將成真火舞團」12日晚間參加義大利達人秀「Tú Sí Que Vales」總決賽，雖未能晉級奪冠，但獲得評審盛讚與觀眾起立喝采。團長蔡宏毅、表演者楊立微向中央社表示，這次挑戰多個全新高難度動作全程「零失誤」，「雖然沒有贏，但我們沒有輸，很自豪讓下一代能看著台灣火舞眼裡有光。」
 
@@ -3872,7 +3936,7 @@ PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣�
 
 多位評審在訪問楊立微與丈夫賴寬誌時都盛讚，兩人搭檔演出「太讚了」、「簡直不可思議」，評審連坐在遠方都能感受到火焰熱氣，很難想像表演者如何近距離轉動燃燒的沉重道具。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1350x900_wmkn_0_C20261213000031.jpg&q=75" alt="「即將成真火舞團」12日晚間參加義大利達人秀「Tú Sí Que Vales」總決賽，精采表演獲得高度肯定。（團長蔡宏毅提供）中央社記者黃雅詩羅馬傳真 115年12月13日"></div><p align="center"><em>「即將成真火舞團」12日晚間參加義大利達人秀「Tú Sí Que Vales」總決賽，精采表演獲得高度肯定。（團長蔡宏毅提供）中央社記者黃雅詩羅馬傳真 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1350x900_wmkn_0_C20261213000031.jpg?w=1200&ssl=1&quality=75" alt="「即將成真火舞團」12日晚間參加義大利達人秀「Tú Sí Que Vales」總決賽，精采表演獲得高度肯定。（團長蔡宏毅提供）中央社記者黃雅詩羅馬傳真 115年12月13日"></div><p align="center"><em>「即將成真火舞團」12日晚間參加義大利達人秀「Tú Sí Que Vales」總決賽，精采表演獲得高度肯定。（團長蔡宏毅提供）中央社記者黃雅詩羅馬傳真 115年12月13日</em></p>
 
 蔡宏毅在賽後接受中央社專訪表示，即使未能晉級，全團團員表演完臉上都掛滿笑容，因為外界或許不清楚，對於特技表演者來說，要執行一場滿滿都是最難動作的表演，達到零失誤非常不容易，「我們對得起自己，雖然沒有贏但我們沒有輸，在我和立微心中每個團員都是冠軍。」
 
@@ -3882,13 +3946,13 @@ PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣�
 
 楊立微說，她曾下決心許下一個願望，想要一直表演到99歲，認識火舞、有了一群伙伴之後，發現夢想可以愈做愈大，「我現在的願望還是沒有變，覺得在做很快樂的事情。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1350x900_wmkn_0_C20261213000026.jpg&q=75" alt="「即將成真火舞團」12日晚間參加義大利達人秀「Tú Sí Que Vales」總決賽，帶來火焰巨桌搭配火長棍群舞的高難度表演。（團長蔡宏毅提供）中央社記者黃雅詩羅馬傳真 115年12月13日"></div><p align="center"><em>「即將成真火舞團」12日晚間參加義大利達人秀「Tú Sí Que Vales」總決賽，帶來火焰巨桌搭配火長棍群舞的高難度表演。（團長蔡宏毅提供）中央社記者黃雅詩羅馬傳真 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1350x900_wmkn_0_C20261213000026.jpg?w=1200&ssl=1&quality=75" alt="「即將成真火舞團」12日晚間參加義大利達人秀「Tú Sí Que Vales」總決賽，帶來火焰巨桌搭配火長棍群舞的高難度表演。（團長蔡宏毅提供）中央社記者黃雅詩羅馬傳真 115年12月13日"></div><p align="center"><em>「即將成真火舞團」12日晚間參加義大利達人秀「Tú Sí Que Vales」總決賽，帶來火焰巨桌搭配火長棍群舞的高難度表演。（團長蔡宏毅提供）中央社記者黃雅詩羅馬傳真 115年12月13日</em></p>
 
 火舞團此次在義大利達人秀，帶來尚未在台灣演出過的全新原創演出。蔡宏毅說，這齣舞碼的靈感來源，是因為舞團收到科技巨頭馬斯克（Elon Musk）創辦的SpaceX邀約，可望在明年赴美演出，因此特別以火星上的異世界為想像場景，添加火立方的太空元素，穿著服裝也都是帶有電影「沙丘」風格的火星戰士。
 
 能獲得SpaceX邀約讓舞團深感榮幸。楊立微說，舞團名稱叫「即將成真」，就是希望夢想成真，舞團之前一個願望是帶團員一起出國，「這次來義大利已經成真了這個夢，或許下個夢是去美國表演，我還沒去過。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F675x1200_wmkn_0_C20261213000033.jpg&q=75" alt="「即將成真火舞團」12日晚間參加義大利達人秀「Tú Sí Que Vales」總決賽，彩排時因為義大利消防法規限制，道具使用與表演舞碼都遭到刪改，經過不斷溝通達成完美演出。（團長蔡宏毅提供）中央社記者黃雅詩羅馬傳真 115年12月13日"></div><p align="center"><em>「即將成真火舞團」12日晚間參加義大利達人秀「Tú Sí Que Vales」總決賽，彩排時因為義大利消防法規限制，道具使用與表演舞碼都遭到刪改，經過不斷溝通達成完美演出。（團長蔡宏毅提供）中央社記者黃雅詩羅馬傳真 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/675x1200_wmkn_0_C20261213000033.jpg?w=1200&ssl=1&quality=75" alt="「即將成真火舞團」12日晚間參加義大利達人秀「Tú Sí Que Vales」總決賽，彩排時因為義大利消防法規限制，道具使用與表演舞碼都遭到刪改，經過不斷溝通達成完美演出。（團長蔡宏毅提供）中央社記者黃雅詩羅馬傳真 115年12月13日"></div><p align="center"><em>「即將成真火舞團」12日晚間參加義大利達人秀「Tú Sí Que Vales」總決賽，彩排時因為義大利消防法規限制，道具使用與表演舞碼都遭到刪改，經過不斷溝通達成完美演出。（團長蔡宏毅提供）中央社記者黃雅詩羅馬傳真 115年12月13日</em></p>
 
 舞團在前一天彩排過程，歷經消防規範限制、刪改舞碼等挑戰，蔡宏毅表示，很高興能在有限彩排時間克服困難，凸顯幾個大型亮點，例如雙人旋轉巨毯搭配火立方群舞，以及雙人旋轉火焰巨桌搭配火長棍群舞，「這必須精準計算擺盪動作，讓漂浮火焰軌跡整齊完美，非常不容易。」
 
@@ -3896,7 +3960,7 @@ PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣�
 
 不過最後舞團跟義大利工作人員建立好交情。蔡宏毅說，劇組人員剛開始對火焰道具感到懼怕，但在表演結束後都來擁抱團員，「比起比賽結果，令人最感動的是過程，我們都很自豪這是可以傳給下一代的表演，讓台灣孩童看著火舞眼裡有光。」（編輯：田瑞華）1151213
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F800x1200_wmkn_0_C20261213000038.jpg&q=75" alt="「即將成真火舞團」12日晚間參加義大利達人秀「Tú Sí Que Vales」總決賽，雖因在同組強碰到最後獲得總冠軍的選手，未能從分組賽晉級四強賽，但團員都對零失誤表現感到自豪。（團長蔡宏毅提供）中央社記者黃雅詩羅馬傳真 115年12月13日"></div><p align="center"><em>「即將成真火舞團」12日晚間參加義大利達人秀「Tú Sí Que Vales」總決賽，雖因在同組強碰到最後獲得總冠軍的選手，未能從分組賽晉級四強賽，但團員都對零失誤表現感到自豪。（團長蔡宏毅提供）中央社記者黃雅詩羅馬傳真 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/800x1200_wmkn_0_C20261213000038.jpg?w=1200&ssl=1&quality=75" alt="「即將成真火舞團」12日晚間參加義大利達人秀「Tú Sí Que Vales」總決賽，雖因在同組強碰到最後獲得總冠軍的選手，未能從分組賽晉級四強賽，但團員都對零失誤表現感到自豪。（團長蔡宏毅提供）中央社記者黃雅詩羅馬傳真 115年12月13日"></div><p align="center"><em>「即將成真火舞團」12日晚間參加義大利達人秀「Tú Sí Que Vales」總決賽，雖因在同組強碰到最後獲得總冠軍的選手，未能從分組賽晉級四強賽，但團員都對零失誤表現感到自豪。（團長蔡宏毅提供）中央社記者黃雅詩羅馬傳真 115年12月13日</em></p>
 
 ---
 
@@ -3904,7 +3968,7 @@ PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣�
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -3922,7 +3986,7 @@ PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣�
 
 *2026-12-13 07:55｜更新：2026-12-13 08:11｜標籤：印度*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1200x900_wmky_0_C20261213000005.jpg&q=75" alt="許程崴製作舞團在印度巡演，將「上造」這個以台灣民間信仰的送神儀式為核心所編排的舞蹈作品，加入印度傳統樂器西塔琴的悠揚樂聲，演出深深觸動印度民眾心弦。圖為舞者及樂手。中央社記者李晉緯新德里攝 115年12月13日"></div><p align="center"><em>許程崴製作舞團在印度巡演，將「上造」這個以台灣民間信仰的送神儀式為核心所編排的舞蹈作品，加入印度傳統樂器西塔琴的悠揚樂聲，演出深深觸動印度民眾心弦。圖為舞者及樂手。中央社記者李晉緯新德里攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1200x900_wmky_0_C20261213000005.jpg?w=1200&ssl=1&quality=75" alt="許程崴製作舞團在印度巡演，將「上造」這個以台灣民間信仰的送神儀式為核心所編排的舞蹈作品，加入印度傳統樂器西塔琴的悠揚樂聲，演出深深觸動印度民眾心弦。圖為舞者及樂手。中央社記者李晉緯新德里攝 115年12月13日"></div><p align="center"><em>許程崴製作舞團在印度巡演，將「上造」這個以台灣民間信仰的送神儀式為核心所編排的舞蹈作品，加入印度傳統樂器西塔琴的悠揚樂聲，演出深深觸動印度民眾心弦。圖為舞者及樂手。中央社記者李晉緯新德里攝 115年12月13日</em></p>
 
 （中央社記者 李晉緯 新德里12日專電）許程崴製作舞團在印度巡演，將「上造」這個以台灣民間信仰的送神儀式為核心所編排的舞蹈作品，加入印度傳統樂器西塔琴的悠揚樂聲，演出深深觸動印度民眾心弦。
 
@@ -3954,13 +4018,13 @@ PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣�
 
 「上造」這次在印度巡演，由5位舞者分別演繹台灣民間信仰中的女媧、月老、虎爺、鍾馗及媽祖，透過不同的身體質地、動作節奏與角色特性，呈現神祇所象徵的創造、情感、守護、驅邪與庇佑，以當代舞蹈重新理解信仰與人的關係，使不同文化背景的觀眾都能感受作品所傳遞的祝福與生命意涵。（編輯：唐聲揚）1151213
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1200x900_wmky_0_C20261213000006.jpg&q=75" alt="許程崴製作舞團團長許程崴（如圖）在創作「上造」前，曾兩度到印度旅行，兩趟旅程都曾走訪瓦拉納西（Varanasi），看了當地的夜祭後，那些火光、煙霧、祈福的動作，都成為他的靈感。中央社記者李晉緯新德里攝 115年12月13日"></div><p align="center"><em>許程崴製作舞團團長許程崴（如圖）在創作「上造」前，曾兩度到印度旅行，兩趟旅程都曾走訪瓦拉納西（Varanasi），看了當地的夜祭後，那些火光、煙霧、祈福的動作，都成為他的靈感。中央社記者李晉緯新德里攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1200x900_wmky_0_C20261213000006.jpg?w=1200&ssl=1&quality=75" alt="許程崴製作舞團團長許程崴（如圖）在創作「上造」前，曾兩度到印度旅行，兩趟旅程都曾走訪瓦拉納西（Varanasi），看了當地的夜祭後，那些火光、煙霧、祈福的動作，都成為他的靈感。中央社記者李晉緯新德里攝 115年12月13日"></div><p align="center"><em>許程崴製作舞團團長許程崴（如圖）在創作「上造」前，曾兩度到印度旅行，兩趟旅程都曾走訪瓦拉納西（Varanasi），看了當地的夜祭後，那些火光、煙霧、祈福的動作，都成為他的靈感。中央社記者李晉緯新德里攝 115年12月13日</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1200x900_wmky_0_C20261213000007.jpg&q=75" alt="印度卡提卡文物館館長肯納（後排中）指出，許程崴製作舞團的舞者與觀眾有非常緊密的互動，他們將整個場域都變成演出「上造」的舞台，姿態優雅、身段靈活，以西塔琴演奏的音樂更是令人深深著迷。中央社記者李晉緯新德里攝 115年12月13日"></div><p align="center"><em>印度卡提卡文物館館長肯納（後排中）指出，許程崴製作舞團的舞者與觀眾有非常緊密的互動，他們將整個場域都變成演出「上造」的舞台，姿態優雅、身段靈活，以西塔琴演奏的音樂更是令人深深著迷。中央社記者李晉緯新德里攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1200x900_wmky_0_C20261213000007.jpg?w=1200&ssl=1&quality=75" alt="印度卡提卡文物館館長肯納（後排中）指出，許程崴製作舞團的舞者與觀眾有非常緊密的互動，他們將整個場域都變成演出「上造」的舞台，姿態優雅、身段靈活，以西塔琴演奏的音樂更是令人深深著迷。中央社記者李晉緯新德里攝 115年12月13日"></div><p align="center"><em>印度卡提卡文物館館長肯納（後排中）指出，許程崴製作舞團的舞者與觀眾有非常緊密的互動，他們將整個場域都變成演出「上造」的舞台，姿態優雅、身段靈活，以西塔琴演奏的音樂更是令人深深著迷。中央社記者李晉緯新德里攝 115年12月13日</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1200x900_wmky_0_C20261213000008.jpg&q=75" alt="在印度德里觀賞許程崴製作舞團作品「上造」的美國民眾哈森認為，這次演出中的音樂非常動聽，編舞也十分精彩，舞者透過演出完美地傳達了創作背後代表的故事。中央社記者李晉緯新德里攝 115年12月13日"></div><p align="center"><em>在印度德里觀賞許程崴製作舞團作品「上造」的美國民眾哈森認為，這次演出中的音樂非常動聽，編舞也十分精彩，舞者透過演出完美地傳達了創作背後代表的故事。中央社記者李晉緯新德里攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1200x900_wmky_0_C20261213000008.jpg?w=1200&ssl=1&quality=75" alt="在印度德里觀賞許程崴製作舞團作品「上造」的美國民眾哈森認為，這次演出中的音樂非常動聽，編舞也十分精彩，舞者透過演出完美地傳達了創作背後代表的故事。中央社記者李晉緯新德里攝 115年12月13日"></div><p align="center"><em>在印度德里觀賞許程崴製作舞團作品「上造」的美國民眾哈森認為，這次演出中的音樂非常動聽，編舞也十分精彩，舞者透過演出完美地傳達了創作背後代表的故事。中央社記者李晉緯新德里攝 115年12月13日</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1200x900_wmky_0_C20261213000009.jpg&q=75" alt="印度民眾柯克哈認為，許程崴製作舞團的作品「上造」，故事背景或許與宗教、文化有關，但舞蹈不分台灣、印度，演出完美地融合兩地的元素，也訴說了一個美好的故事。中央社記者李晉緯新德里攝 115年12月13日"></div><p align="center"><em>印度民眾柯克哈認為，許程崴製作舞團的作品「上造」，故事背景或許與宗教、文化有關，但舞蹈不分台灣、印度，演出完美地融合兩地的元素，也訴說了一個美好的故事。中央社記者李晉緯新德里攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1200x900_wmky_0_C20261213000009.jpg?w=1200&ssl=1&quality=75" alt="印度民眾柯克哈認為，許程崴製作舞團的作品「上造」，故事背景或許與宗教、文化有關，但舞蹈不分台灣、印度，演出完美地融合兩地的元素，也訴說了一個美好的故事。中央社記者李晉緯新德里攝 115年12月13日"></div><p align="center"><em>印度民眾柯克哈認為，許程崴製作舞團的作品「上造」，故事背景或許與宗教、文化有關，但舞蹈不分台灣、印度，演出完美地融合兩地的元素，也訴說了一個美好的故事。中央社記者李晉緯新德里攝 115年12月13日</em></p>
 
 ---
 
@@ -3986,7 +4050,7 @@ PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣�
 
 *2026-12-12 20:53｜更新：2026-12-12 21:06｜標籤：李遠、陳修程、朱銘、文化部*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261212%2F1350x900_wmkn_0_C20261212000119.jpg&q=75" alt="文化部自2025年起推動百大文化基地計畫，文化部長李遠（後左3）持續鼓勵國人拜訪百大文化基地，聆聽與感受最精彩的地方故事。（文化部提供）中央社記者趙靜瑜傳真 115年12月12日"></div><p align="center"><em>文化部自2025年起推動百大文化基地計畫，文化部長李遠（後左3）持續鼓勵國人拜訪百大文化基地，聆聽與感受最精彩的地方故事。（文化部提供）中央社記者趙靜瑜傳真 115年12月12日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261212/1350x900_wmkn_0_C20261212000119.jpg?w=1200&ssl=1&quality=75" alt="文化部自2025年起推動百大文化基地計畫，文化部長李遠（後左3）持續鼓勵國人拜訪百大文化基地，聆聽與感受最精彩的地方故事。（文化部提供）中央社記者趙靜瑜傳真 115年12月12日"></div><p align="center"><em>文化部自2025年起推動百大文化基地計畫，文化部長李遠（後左3）持續鼓勵國人拜訪百大文化基地，聆聽與感受最精彩的地方故事。（文化部提供）中央社記者趙靜瑜傳真 115年12月12日</em></p>
 
 （中央社記者 趙靜瑜 台北12日電）文化部鼓勵民眾走入百大文化基地，獲得「百大百藝影音創作」獎項的一對雙胞胎小學生，今天和媽媽分享心得說，認識這麼多美好的地方後，覺得生活在台灣真的很幸福。
 
@@ -4030,7 +4094,7 @@ PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣�
 
 *2026-12-12 15:59｜更新：2026-12-12 16:16｜標籤：阿布達比、李明維*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261212%2F1351x900_wmkn_0_C20261212003004.jpg&q=75" alt="藝術家李明維於阿布達比古根漢美術館前留影，他受館方邀請創作結合裝置藝術與社會實踐的作品「海、月」，在開幕時展出，展期長達3年。（李工作室提供，凹焦影像工作室攝影）中央社記者辜泳秝斯德哥爾摩傳真 115年12月12日"></div><p align="center"><em>藝術家李明維於阿布達比古根漢美術館前留影，他受館方邀請創作結合裝置藝術與社會實踐的作品「海、月」，在開幕時展出，展期長達3年。（李工作室提供，凹焦影像工作室攝影）中央社記者辜泳秝斯德哥爾摩傳真 115年12月12日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261212/1351x900_wmkn_0_C20261212003004.jpg?w=1200&ssl=1&quality=75" alt="藝術家李明維於阿布達比古根漢美術館前留影，他受館方邀請創作結合裝置藝術與社會實踐的作品「海、月」，在開幕時展出，展期長達3年。（李工作室提供，凹焦影像工作室攝影）中央社記者辜泳秝斯德哥爾摩傳真 115年12月12日"></div><p align="center"><em>藝術家李明維於阿布達比古根漢美術館前留影，他受館方邀請創作結合裝置藝術與社會實踐的作品「海、月」，在開幕時展出，展期長達3年。（李工作室提供，凹焦影像工作室攝影）中央社記者辜泳秝斯德哥爾摩傳真 115年12月12日</em></p>
 
 （中央社記者 辜泳秝 斯德哥爾摩12日專電）籌建多年的阿布達比古根漢美術館（Guggenheim Abu Dhabi）11日正式開幕，館方展出委託台灣藝術家李明維創作的作品「海、月」（Les Perles au fond de la mer），展期3年，邀請觀眾從他人生命經驗出發，重新觀看藝術作品。
 
@@ -4050,9 +4114,9 @@ PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣�
 
 阿布達比古根漢美術館由已故普立茲克建築獎大師法蘭克・蓋瑞（Frank Gehry）操刀，自2006年公布計畫以來，歷經近20年籌備，主打1960年代至今的現代及當代藝術，是全球規模最大的古根漢美術館。（編輯：陳慧萍）1151212
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261212%2F799x1200_wmkn_0_C20261212003003.jpg&q=75" alt="台灣藝術家李明維接受阿布達比古根漢美術館邀請，創作結合裝置藝術與社會實踐的作品「海、月」，展廳裡的一塊石頭、一幅捲軸和一張椅子，是陌生人相遇的起點。敘事者邀請觀眾同行，在一件館藏作品前分享自己的故事。（李工作室提供，凹焦影像工作室攝影）中央社記者辜泳秝斯德哥爾摩傳真 115年12月12日"></div><p align="center"><em>台灣藝術家李明維接受阿布達比古根漢美術館邀請，創作結合裝置藝術與社會實踐的作品「海、月」，展廳裡的一塊石頭、一幅捲軸和一張椅子，是陌生人相遇的起點。敘事者邀請觀眾同行，在一件館藏作品前分享自己的故事。（李工作室提供，凹焦影像工作室攝影）中央社記者辜泳秝斯德哥爾摩傳真 115年12月12日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261212/799x1200_wmkn_0_C20261212003003.jpg?w=1200&ssl=1&quality=75" alt="台灣藝術家李明維接受阿布達比古根漢美術館邀請，創作結合裝置藝術與社會實踐的作品「海、月」，展廳裡的一塊石頭、一幅捲軸和一張椅子，是陌生人相遇的起點。敘事者邀請觀眾同行，在一件館藏作品前分享自己的故事。（李工作室提供，凹焦影像工作室攝影）中央社記者辜泳秝斯德哥爾摩傳真 115年12月12日"></div><p align="center"><em>台灣藝術家李明維接受阿布達比古根漢美術館邀請，創作結合裝置藝術與社會實踐的作品「海、月」，展廳裡的一塊石頭、一幅捲軸和一張椅子，是陌生人相遇的起點。敘事者邀請觀眾同行，在一件館藏作品前分享自己的故事。（李工作室提供，凹焦影像工作室攝影）中央社記者辜泳秝斯德哥爾摩傳真 115年12月12日</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261212%2F1352x900_wmkn_0_C20261212003005.jpg&q=75" alt="「海、月」展覽中的敘事者與觀眾在展廳中相對而坐，李明維希望，在這短暫的相處時光裡，兩個原本陌生的人，能夠透過全然的專注與聆聽，感受到彼此生命的獨特與珍貴。（李工作室提供，凹焦影像工作室攝影）中央社記者辜泳秝斯德哥爾摩傳真 115年12月12日"></div><p align="center"><em>「海、月」展覽中的敘事者與觀眾在展廳中相對而坐，李明維希望，在這短暫的相處時光裡，兩個原本陌生的人，能夠透過全然的專注與聆聽，感受到彼此生命的獨特與珍貴。（李工作室提供，凹焦影像工作室攝影）中央社記者辜泳秝斯德哥爾摩傳真 115年12月12日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261212/1352x900_wmkn_0_C20261212003005.jpg?w=1200&ssl=1&quality=75" alt="「海、月」展覽中的敘事者與觀眾在展廳中相對而坐，李明維希望，在這短暫的相處時光裡，兩個原本陌生的人，能夠透過全然的專注與聆聽，感受到彼此生命的獨特與珍貴。（李工作室提供，凹焦影像工作室攝影）中央社記者辜泳秝斯德哥爾摩傳真 115年12月12日"></div><p align="center"><em>「海、月」展覽中的敘事者與觀眾在展廳中相對而坐，李明維希望，在這短暫的相處時光裡，兩個原本陌生的人，能夠透過全然的專注與聆聽，感受到彼此生命的獨特與珍貴。（李工作室提供，凹焦影像工作室攝影）中央社記者辜泳秝斯德哥爾摩傳真 115年12月12日</em></p>
 
 ---
 
@@ -4060,7 +4124,7 @@ PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣�
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -4078,7 +4142,7 @@ PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣�
 
 *2026-12-12 12:32｜更新：2026-12-12 12:45｜標籤：游源鏗、歌仔戲、台北市立國樂團*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261212%2F1350x900_wmkn_0_C20261212000046.jpg&q=75" alt="台北市立國樂團「TCO劇院」將推出原創歌劇「姊妹」，將台灣早期歌仔戲內台戲、外台戲與賣藥團的江湖歲月，搬上當代歌劇舞台。編導游源鏗（圖）以親身田調為靈感，訴說戲班人江湖歸宿。（北市國提供） 中央社記者趙靜瑜傳真 115年12月12日"></div><p align="center"><em>台北市立國樂團「TCO劇院」將推出原創歌劇「姊妹」，將台灣早期歌仔戲內台戲、外台戲與賣藥團的江湖歲月，搬上當代歌劇舞台。編導游源鏗（圖）以親身田調為靈感，訴說戲班人江湖歸宿。（北市國提供） 中央社記者趙靜瑜傳真 115年12月12日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261212/1350x900_wmkn_0_C20261212000046.jpg?w=1200&ssl=1&quality=75" alt="台北市立國樂團「TCO劇院」將推出原創歌劇「姊妹」，將台灣早期歌仔戲內台戲、外台戲與賣藥團的江湖歲月，搬上當代歌劇舞台。編導游源鏗（圖）以親身田調為靈感，訴說戲班人江湖歸宿。（北市國提供） 中央社記者趙靜瑜傳真 115年12月12日"></div><p align="center"><em>台北市立國樂團「TCO劇院」將推出原創歌劇「姊妹」，將台灣早期歌仔戲內台戲、外台戲與賣藥團的江湖歲月，搬上當代歌劇舞台。編導游源鏗（圖）以親身田調為靈感，訴說戲班人江湖歸宿。（北市國提供） 中央社記者趙靜瑜傳真 115年12月12日</em></p>
 
 （中央社記者 趙靜瑜 台北12日電）台北市立國樂團「TCO劇院」推出原創歌劇「姊妹」，將台灣早期歌仔戲內台戲、外台戲與賣藥團的江湖歲月，搬上當代歌劇舞台。編劇兼導演游源鏗以親身田調為靈感，訴說戲班人江湖歸宿。
 
@@ -4128,7 +4192,7 @@ PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣�
 
 *2026-12-12 11:12｜更新：2026-12-12 12:11｜標籤：劉玄詠、國家音樂廳、張菁珊*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261212%2F1200x1200_wmkn_0_C20261212003002.jpg&q=75" alt="在駐奧地利大使劉玄詠推動下，奧地利維也納銅管樂團首度訪台，12日在台北國家音樂廳舉行音樂會，劉玄詠也將指揮旅美作曲家張菁珊作品「寶島意象」。（台灣青年管樂團提供） 中央社記者趙靜瑜傳真 115年12月12日"></div><p align="center"><em>在駐奧地利大使劉玄詠推動下，奧地利維也納銅管樂團首度訪台，12日在台北國家音樂廳舉行音樂會，劉玄詠也將指揮旅美作曲家張菁珊作品「寶島意象」。（台灣青年管樂團提供） 中央社記者趙靜瑜傳真 115年12月12日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261212/1200x1200_wmkn_0_C20261212003002.jpg?w=1200&ssl=1&quality=75" alt="在駐奧地利大使劉玄詠推動下，奧地利維也納銅管樂團首度訪台，12日在台北國家音樂廳舉行音樂會，劉玄詠也將指揮旅美作曲家張菁珊作品「寶島意象」。（台灣青年管樂團提供） 中央社記者趙靜瑜傳真 115年12月12日"></div><p align="center"><em>在駐奧地利大使劉玄詠推動下，奧地利維也納銅管樂團首度訪台，12日在台北國家音樂廳舉行音樂會，劉玄詠也將指揮旅美作曲家張菁珊作品「寶島意象」。（台灣青年管樂團提供） 中央社記者趙靜瑜傳真 115年12月12日</em></p>
 
 （中央社記者 趙靜瑜 台北12日電）經駐奧地利大使劉玄詠推動，首度訪台的奧地利維也納銅管樂團今天晚間在台北國家音樂廳舉行音樂會，劉玄詠也將指揮旅美作曲家張菁珊作品「寶島意象」，傳遞濃濃台灣情感。
 
@@ -4164,7 +4228,7 @@ VBC這次演出以大型銅管與打擊編制為特色，演出曲目改編交�
 
 *2026-12-11 20:17｜更新：2026-12-11 20:31｜標籤：高菊花、白色恐怖、國家人權博物館、高一生、洪世芳*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261211%2F1350x900_wmkn_0_C20261211000138.jpg&q=75" alt="國家人權博物館與蓋亞文化合作，11日發表漫畫「誰在深邃處吟唱」，政治受難者遺族高菊花的弟弟高英傑（左起）、人權館長洪世芳、漫畫作者小島與高菊花女兒施昭伶出席合影。（人權館提供）中央社記者王寶兒傳真 115年12月11日"></div><p align="center"><em>國家人權博物館與蓋亞文化合作，11日發表漫畫「誰在深邃處吟唱」，政治受難者遺族高菊花的弟弟高英傑（左起）、人權館長洪世芳、漫畫作者小島與高菊花女兒施昭伶出席合影。（人權館提供）中央社記者王寶兒傳真 115年12月11日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261211/1350x900_wmkn_0_C20261211000138.jpg?w=1200&ssl=1&quality=75" alt="國家人權博物館與蓋亞文化合作，11日發表漫畫「誰在深邃處吟唱」，政治受難者遺族高菊花的弟弟高英傑（左起）、人權館長洪世芳、漫畫作者小島與高菊花女兒施昭伶出席合影。（人權館提供）中央社記者王寶兒傳真 115年12月11日"></div><p align="center"><em>國家人權博物館與蓋亞文化合作，11日發表漫畫「誰在深邃處吟唱」，政治受難者遺族高菊花的弟弟高英傑（左起）、人權館長洪世芳、漫畫作者小島與高菊花女兒施昭伶出席合影。（人權館提供）中央社記者王寶兒傳真 115年12月11日</em></p>
 
 （中央社記者 王寶兒 台北11日電）改編自白色恐怖受難者遺族高菊花的生命故事，人權館首部人權議題漫畫「誰在深邃處吟唱」今天發表，融入「蛋殼畫」典藏文物，以虛構人物深入遺族面對家人離去的心路歷程。
 
@@ -4235,37 +4299,3 @@ VBC這次演出以大型銅管與打擊編制為特色，演出曲目改編交�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 > 原文出處：[台日交流賽是否納入旅外大聯盟球員　高志綱：詢問協調中](https://www.cna.com.tw/news/aspt/202612130115.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 中職副秘書長蔡克斯被何欣純挖角　蔡其昌證實：能力受肯定是「工具人」
-
-*2026-12-13 16:30｜更新：2026-12-13 17:11｜標籤：蔡其昌、何欣純、中華職棒、台中市*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1138x900_wmky_0_C20261213000114.jpg?w=1200&ssl=1&quality=75" alt="中職副秘書長蔡克斯（左）傳出將任台中市政府運動局長，會長蔡其昌（右）13日受訪僅證實台中市長當選人何欣純有向他挖角，蔡其昌也形容蔡克斯是「工具人」，相信可善用長才。中央社記者張新偉攝 115年12月13日"></div><p align="center"><em>中職副秘書長蔡克斯（左）傳出將任台中市政府運動局長，會長蔡其昌（右）13日受訪僅證實台中市長當選人何欣純有向他挖角，蔡其昌也形容蔡克斯是「工具人」，相信可善用長才。中央社記者張新偉攝 115年12月13日</em></p>
-
-（中央社記者 謝靜雯 台北13日電）中職副秘書長蔡克斯傳出將任台中運動局長，中職會長蔡其昌今天受訪僅證實台中市長當選人何欣純有向他挖角，代表能力受到肯定、也給予祝福，並形容蔡克斯是「工具人」，相信可善用長才。
-
-外界關注台中市小內閣人選，台中市長當選人何欣純今天接受媒體訪問表示，14日預計就會公布第一波確定名單，沒有正面證實是否網羅蔡克斯擔任運動局長。
-
-中華職棒會長蔡其昌今天出席台日棒球國際交流賽2027 FORMOSA SERIES記者會，他在會後受訪回覆，「何市長確實有跟我商討借將，從我這邊挖走很多人，有點小小的心痛」，但團隊長大了就會開枝散葉，專業領域這麼多年的認真努力有成果，也代表能力受到肯定。
-
-對於蔡克斯接下來的職務，蔡其昌表示，這個需要等何欣純公布，但蔡克斯的專長不是只有運動，6年來在中職負責行銷、媒體聯絡等部分，展現很好的能力，可以說是「工具人」，就看「何總教練」怎麼安排使用這樣的工具人，期待蔡克斯可以為台中市府、台中市民貢獻長才。（編輯：張雅淨）1151213
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-> 原文出處：[中職副秘書長蔡克斯被何欣純挖角　蔡其昌證實：能力受肯定是「工具人」](https://www.cna.com.tw/news/aspt/202612130108.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準

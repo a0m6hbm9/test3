@@ -98,16 +98,6 @@ The BBC speaks to Karan Johar as his epic Bollywood family drama celebrates its 
 
 
 ---
-### Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US
-
-*2026-12-13 00:13*
-
-More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of "Jacky" and better public safety.
-
-> 原文出處：[Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US](https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### Lacey Turner forced to withdraw from Strictly after injury
 
 *2026-12-12 21:06*
@@ -115,6 +105,16 @@ More than 100 rallies were held on Saturday in at least 84 cities as protesters 
 The EastEnders star and her professional dance partner Vito Coppola were due to appear in Saturday's semi-final show.
 
 > 原文出處：[Lacey Turner forced to withdraw from Strictly after injury](https://www.bbc.co.uk/news/articles/cm62p9gw82kyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US
+
+*2026-12-13 00:13*
+
+More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of "Jacky" and better public safety.
+
+> 原文出處：[Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US](https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

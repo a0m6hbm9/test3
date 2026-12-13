@@ -68,7 +68,7 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=800&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -234,7 +234,7 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=800&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -324,6 +324,186 @@
 
 
 ---
+### TPBL洋將洛斯柯轟32分、11籃板　海神淹沒特攻收5連勝
+
+*2026-12-13 17:45｜更新：2026-12-13 18:06｜標籤：高雄全家海神、台灣職業籃球大聯盟、阿巴西、林韋翰*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/799x1200_wmky_0_C20261213000119.jpg?w=800&ssl=1&quality=75" alt="台灣職業籃球大聯盟（TPBL）13日下午在新莊體育館由高雄全家海神交手新北中信特攻，終場海神以108比103勝出，陣中洋將洛斯柯（Rosco Allen）（右）拿下全場最高的32分。中央社記者吳家昇攝 115年12月13日"></div><p align="center"><em>台灣職業籃球大聯盟（TPBL）13日下午在新莊體育館由高雄全家海神交手新北中信特攻，終場海神以108比103勝出，陣中洋將洛斯柯（Rosco Allen）（右）拿下全場最高的32分。中央社記者吳家昇攝 115年12月13日</em></p>
+
+（中央社記者 黎建忠 台北13日電）TPBL高雄全家海神今天作客新北中信特攻，靠著團隊高達65%的2分球命中率，加上洋將洛斯柯攻下32分、11籃板，終場以108比103擊敗特攻，拿下近期5連勝，續坐聯盟龍頭。
+
+台灣職業籃球大聯盟（TPBL）近況超夯的海神，今天作客特攻主場，首節就以28比20領先，上半場結束持續以55比49取得優勢。
+
+易籃後雙方攻勢相當，海神靠著洋將杭特、洛斯柯（Rosco Allen）分別攻下10、7分，特攻同樣靠著洋將猛士（Clay Mounce）、法拉帝（Vladimir Brodziansky）抗衡，前3節結束，海神持續以81比75領先。
+
+進入到關鍵第4節，特攻靠著一波不可思議的27比10攻勢，在時間剩下5分鐘時，將分數反以102比91超前，並取得雙位數領先。
+
+沒想到海神展現韌性，再回敬一波13比1的攻勢，讓雙方在終場前1分31秒時，再度取得1分超前；接著雙方攻勢停擺，海神靠著杭特（Hunter Maldonado）在終場前23秒投進關鍵2分中距離，幫助球隊取得106比103領先。
+
+終場前20秒內，特攻包括林韋翰、阿巴西共3次在三分線外出手，可惜都沒能破網追平戰局，只能看著海神收下5連勝。
+
+海神射手于煥亞全場雖僅攻下11分，但有9分在關鍵第4節獲得，他賽後受訪時表示，「前3節全隊失誤太多，防守也都沒有到位，我對自己表現也不滿意，所以想說還有時間，就很想幫球隊獲勝。」
+
+海神近期收下5連勝，于煥亞也提到，連勝狀態球隊氣氛一定很好，但例行賽是馬拉松，還是要維持正面心態，不可以鬆懈。（編輯：李淑華）1151213
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/799x1200_wmky_0_C20261213000121.jpg?w=800&ssl=1&quality=75" alt="台灣職業籃球大聯盟（TPBL）13日下午在新莊體育館由高雄全家海神與新北中信特攻交手，海神洋將杭特（Hunter Maldonado）（右）攻下25分，助隊以108比103擊敗特攻。中央社記者吳家昇攝 115年12月13日"></div><p align="center"><em>台灣職業籃球大聯盟（TPBL）13日下午在新莊體育館由高雄全家海神與新北中信特攻交手，海神洋將杭特（Hunter Maldonado）（右）攻下25分，助隊以108比103擊敗特攻。中央社記者吳家昇攝 115年12月13日</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/800x1200_wmky_0_C20261213000129.jpg?w=800&ssl=1&quality=75" alt="台灣職業籃球大聯盟（TPBL）13日下午在新莊體育館由新北中信特攻對上高雄全家海神，特攻洋將法拉帝（Vladimir Brodziansky）（右）貢獻21分、16籃板，可惜最終仍無緣助隊獲勝。中央社記者吳家昇攝 115年12月13日"></div><p align="center"><em>台灣職業籃球大聯盟（TPBL）13日下午在新莊體育館由新北中信特攻對上高雄全家海神，特攻洋將法拉帝（Vladimir Brodziansky）（右）貢獻21分、16籃板，可惜最終仍無緣助隊獲勝。中央社記者吳家昇攝 115年12月13日</em></p>
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+> 原文出處：[TPBL洋將洛斯柯轟32分、11籃板　海神淹沒特攻收5連勝](https://www.cna.com.tw/news/aspt/202612130137.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 美官員：沙烏地承認以色列前　不會與沙國敲定核能協議
+
+*2026-12-13 17:52｜標籤：亞伯拉罕協議、華爾街日報、美國、沙烏地阿拉伯、以色列、川普*
+
+（中央社華盛頓12日綜合外電報導）川普政府一名官員本週重申，除非沙烏地阿拉伯承認以色列，否則美國與沙國分享核能技術的協議不會定案。
+
+路透社報導，美國總統川普（Donald Trump）自7月以來一再表示，除非沙烏地加入美國斡旋促成的「亞伯拉罕協議」（Abraham Accords），否則美國不會與沙國達成技術共享協議。多個阿拉伯國家已透過「亞伯拉罕協議」與以色列建立關係。
+
+不過，川普這項要求未被納入其政府8月提交國會的所謂「123協定」（123 Agreement）文本中，因此令人不確定這項要求是否仍然有效。
+
+「123協定」是美國法律中為促進與他國間進行和平核能合作所建、具備約束力的法律架構，法源是美國「1954年原子能法」。
+
+美國聯邦參議院8日否決一項旨在阻擋「123協定」的決議案。多位民主黨人士指出，這項協議可能引發中東核武競賽，而民主黨將於明年1月掌控國會。
+
+一名美國官員11日晚間表示，在沙烏地加入「亞伯拉罕協議」之前，美國與沙國不會進行核能技術協議的最後一道程序，也就是交換外交照會。
+
+這名官員說：「這項協議最後將由川普總統批准，但最終敲定取決於沙烏地是否加入『亞伯拉罕協議』。」這番談話最先由「華爾街日報」（The Wall Street Journal）披露。
+
+沙烏地尚未簽署「亞伯拉罕協議」，因為沙國要求在承認以色列之前，必須先確立一條不可逆轉的巴勒斯坦建國進程。關於上述說法，沙國駐美大使館未立即回應置評要求。
+
+沙國王儲穆罕默德．沙爾曼（Mohammed bin Salman）曾表示，沙烏地不希望擁有核武，但若區域競爭對手伊朗擁有核武，沙國也會尋求取得核武。（譯者： 高照芬 /核稿：陳正健）1151213
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+> 原文出處：[美官員：沙烏地承認以色列前　不會與沙國敲定核能協議](https://www.cna.com.tw/news/aopl/202612130138.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 加拿大多個城市悼念梁傑財 高呼「亞裔命也是命」
+
+*2026-12-13 17:35｜更新：2026-12-13 18:01｜標籤：梁傑財、亞裔、多倫多、紐約、加拿大*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/900x1200_wmky_0_C20261213000120.jpg?w=800&ssl=1&quality=70" alt="中國移民廚師梁傑財在紐約地鐵站遭攻擊死亡。在加拿大出生、父母為牙買加移民的Mark Garnes表示，梁傑財的死令人痛心不已，任何族裔都應該受到保障。中央社記者程愛芬溫哥華攝 115年12月13日"></div><p align="center"><em>中國移民廚師梁傑財在紐約地鐵站遭攻擊死亡。在加拿大出生、父母為牙買加移民的Mark Garnes表示，梁傑財的死令人痛心不已，任何族裔都應該受到保障。中央社記者程愛芬溫哥華攝 115年12月13日</em></p>
+
+（中央社記者 程愛芬 溫哥華12日專電）加拿大十幾個城市同步舉辦集會，悼念在紐約不幸遇害的中國移民廚師梁傑財，全國數千人走上街頭發聲，高呼「亞裔命也是命」，許多人分享自己曾經遭遇歧視霸凌的經歷，並呼籲聯邦政府改革司法，確保罪犯承擔該有的法律責任。
+
+大溫哥華地區的溫哥華（Vancouver）、列治文（Richmond）和高貴林（Coquitlam）3個城市，於12日下午都舉辦了「拒絕暴力、守護社區安全」的悼念梁傑財的集會，共約千人站出來表達心聲。
+
+許多華裔民眾舉著Asian Lives Matter（亞裔命也是命）、「拒絕沉默」、「反仇恨犯罪」、「我們需要安全」等標語牌，希望每天都能安全地走在馬路上、平安回到家。
+
+列治文市是加拿大華裔人口密度最高的城市，高達55%是華裔；亞裔人口則占比達75%。出席集會活動的列治文選區華裔眾議員區澤光（Chak Au）表示，這個事件觸動了許多華裔的心，因為沒有人應該擔心自己的膚色或是語言問題而會受到不公平的待遇。
+
+區澤光並提到加拿大的司法系統越來越寬鬆，「抓了便放」的保釋制度讓罪犯很容易重新犯案，而嚴重罪行最終也常獲得很輕的量刑，這都讓大眾感到不安全，因此他所屬的保守黨將敦促司法改革。
+
+少年時隨父母從台灣移民加拿大的列治文市議員賴彥宏（Kevin Lai）說，加拿大奉行多元文化，相對美國，種族歧視和分裂問題沒那麼嚴重，但這幾年因網路世界推波助瀾仇恨，一些議題透過政治操弄進一步激化族裔文化上的對立，都令他感到憂慮，他希望民眾凝聚力量、彼此守護，而不要有更多紛爭。
+
+從台灣移民加拿大的朱冠華曾在大溫哥華地區的馬路上遭遇3個年輕人當街毆打，幸虧當時有一家住戶男主人開門喝止，才沒讓他受傷情況惡化，「攻擊我的人其中有白人，但出面幫助我的也是白人，我不想強調種族問題，但希望人與人之間不要歧視、不要有暴力發生」。
+
+來自中國的移民王學文則說，看到梁傑財事件讓她想到去年到芝加哥時曾遇過的不安經歷，「我和一個女性朋友在芝加哥地鐵線內，遇到一個黑人在車廂內刻意坐在我們旁邊，還瞪我們，就算換了座位，也依然緊隨在旁。所幸後來有其他乘客上車，我們才有機會脫身」。
+
+現場也有非華裔民眾參與集會。在加拿大出生、父母為牙買加移民的Mark Garnes表示，梁傑財的死令他痛心不已，「他是一個勤奮工作的父親，只想回家休息，他不應該無辜枉死，我也是父親，我希望孩子和家人都能在加拿大平安生活」。
+
+參與集會的民眾說，亞裔遭受歧視或霸凌時常會隱忍不語，但事實證明，委曲求全不見得能獲得和諧或是公平待遇，爭取平等和正義、互相關心支持是非常重要的。
+
+42歲的梁傑財是一名廚師，11月25日在紐約布魯克林一家中餐館結束11小時的工作後，深夜搭乘地鐵返家途中遭襲重傷，於12月4日不治。
+
+多倫多市長鄒至蕙（Olivia Chow）也出席當地集會，呼籲各界共同守護公共安全。她表示，各個社群都期盼公平正義與免於恐懼的生活，「無論我們來自哪裡、是什麼背景，每個人都希望能夠平安回家」。（編輯：張芷瑄）1151213
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1200x900_wmky_0_C20261213000123.jpg?w=800&ssl=1&quality=65" alt="中國移民廚師梁傑財在紐約地鐵站遭攻擊死亡，這起命案引起各界關注種族仇恨犯罪、青少年教育與都市治安等問題。列治文市有55%華裔、75%亞裔人口，12日的悼念集會聚集數百人參與。中央社記者程愛芬溫哥華攝 115年12月13日"></div><p align="center"><em>中國移民廚師梁傑財在紐約地鐵站遭攻擊死亡，這起命案引起各界關注種族仇恨犯罪、青少年教育與都市治安等問題。列治文市有55%華裔、75%亞裔人口，12日的悼念集會聚集數百人參與。中央社記者程愛芬溫哥華攝 115年12月13日</em></p>
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+> 原文出處：[加拿大多個城市悼念梁傑財 高呼「亞裔命也是命」](https://www.cna.com.tw/news/aopl/202612130136.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 台積電帶來人潮 熊本機場對外鐵道估2034年度營運
+
+*2026-12-13 17:31｜標籤：熊本機場、台積電、國土交通省、星宇航空*
+
+（中央社記者 余曉涵 熊本13日電）旅客進出日本熊本機場，目前以搭乘巴士或自駕為主，熊本縣廳官員表示，規劃興建熊本機場對外聯絡鐵道，終點站為台積電設廠附近的JR肥後大津站，至熊本站可望節省40分鐘，預估2034年度開始營運。
+
+根據日本國土交通省統計，熊本機場2025年度（2025年4月至2026年3月）的總旅客量達385萬993人次，創下自1971年遷至現址以來的歷史新高。
+
+熊本機場國際線航班增加，以台灣來說，包含星宇航空與台灣虎航皆有往返航班，不過目前進出熊本機場旅客若非自駕，則需透過機場接駁巴士往返JR肥後大津站，或者直接搭乘高速巴士前往熊本市中心。
+
+熊本縣廳官方資料指出，將興建熊本機場對外聯絡鐵道，除了改善熊本機場的交通旅運便利性外，也可紓解因應台積電至熊本設廠，後續帶來半導體聚落人潮造成的交通壅塞狀況。
+
+熊本縣企劃振興部交通政策統計局交通政策課長浦本雄介向參訪縣廳的台灣媒體指出，規劃2034年度（2034年4月至2035年3月）間完工通車，今年並成立全新負責興建與管理的阿蘇熊本空港Access鐵道公司（阿蘇くまもと空港アクセス鉄道）。
+
+根據日本熊本縣廳官網資料，阿蘇熊本空港Access線，起點站為熊本機場，終點站為台積電設廠附近的車站JR肥後大津站，全長約6.8公里。
+
+日媒也報導，阿蘇熊本空港Access線，經費超過600億日圓（約新台幣122.8億元），預計明年開工，未來將交給九州旅客鐵道株式會社（JR九州）負責營運。
+
+熊本縣廳的資料顯示，阿蘇熊本空港Access線可以大幅縮短進出機場時間，以熊本站為例，目前從熊本機場搭乘巴士至熊本站約需60分鐘至80分鐘，阿蘇熊本空港Access線則只需40分鐘，可望縮短20至40分鐘的車程。1151213（編輯：陳清芳）1151213
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+> 原文出處：[台積電帶來人潮 熊本機場對外鐵道估2034年度營運](https://www.cna.com.tw/news/aopl/202612130135.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 台日棒球交流賽門票18日全面開賣　最貴票價2680元
 
 *2026-12-13 17:30｜更新：2026-12-13 17:42｜標籤：台日棒球國際交流賽、台北大巨蛋、高志綱、愛爾達、日本武士隊、台灣隊、井口資仁*
@@ -365,46 +545,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 > 原文出處：[台日棒球交流賽門票18日全面開賣　最貴票價2680元](https://www.cna.com.tw/news/aspt/202612130134.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 台積電帶來人潮 熊本機場對外鐵道估2034年度營運
-
-*2026-12-13 17:31｜標籤：熊本機場、台積電、國土交通省、星宇航空*
-
-（中央社記者 余曉涵 熊本13日電）旅客進出日本熊本機場，目前以搭乘巴士或自駕為主，熊本縣廳官員表示，規劃興建熊本機場對外聯絡鐵道，終點站為台積電設廠附近的JR肥後大津站，至熊本站可望節省40分鐘，預估2034年度開始營運。
-
-根據日本國土交通省統計，熊本機場2025年度（2025年4月至2026年3月）的總旅客量達385萬993人次，創下自1971年遷至現址以來的歷史新高。
-
-熊本機場國際線航班增加，以台灣來說，包含星宇航空與台灣虎航皆有往返航班，不過目前進出熊本機場旅客若非自駕，則需透過機場接駁巴士往返JR肥後大津站，或者直接搭乘高速巴士前往熊本市中心。
-
-熊本縣廳官方資料指出，將興建熊本機場對外聯絡鐵道，除了改善熊本機場的交通旅運便利性外，也可紓解因應台積電至熊本設廠，後續帶來半導體聚落人潮造成的交通壅塞狀況。
-
-熊本縣企劃振興部交通政策統計局交通政策課長浦本雄介向參訪縣廳的台灣媒體指出，規劃2034年度（2034年4月至2035年3月）間完工通車，今年並成立全新負責興建與管理的阿蘇熊本空港Access鐵道公司（阿蘇くまもと空港アクセス鉄道）。
-
-根據日本熊本縣廳官網資料，阿蘇熊本空港Access線，起點站為熊本機場，終點站為台積電設廠附近的車站JR肥後大津站，全長約6.8公里。
-
-日媒也報導，阿蘇熊本空港Access線，經費超過600億日圓（約新台幣122.8億元），預計明年開工，未來將交給九州旅客鐵道株式會社（JR九州）負責營運。
-
-熊本縣廳的資料顯示，阿蘇熊本空港Access線可以大幅縮短進出機場時間，以熊本站為例，目前從熊本機場搭乘巴士至熊本站約需60分鐘至80分鐘，阿蘇熊本空港Access線則只需40分鐘，可望縮短20至40分鐘的車程。1151213（編輯：陳清芳）1151213
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-> 原文出處：[台積電帶來人潮 熊本機場對外鐵道估2034年度營運](https://www.cna.com.tw/news/aopl/202612130135.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -522,40 +662,6 @@ Infrawatch指出，駭客也建立了通往伺服器的備用途徑，以防失�
 
 
 ---
-### 高雄醫美診所休診引消費者恐慌　衛生局介入查察
-
-*2026-12-13 17:09｜標籤：醫美診所、高雄市、高雄市衛生局、三民區*
-
-（中央社記者 蔡孟妤 高雄13日電）高雄一間醫美診所無預警休診，引發消費者擔憂權益受損。高雄市衛生局今天表示，未接獲診所辦理歇業申請，將要求診所妥善處理民眾就醫及消費權益，並持續派員追蹤其營運及復診情形。
-
-有民眾在社群平台發文指高雄市三民區一間醫美診所突然大門深鎖，擔心消費權益受損。診所公告因內部管理原因自12月9日起暫時休診10日。有媒體報導，是內部經營溝通問題導致。
-
-衛生局今天發布訊息指出，截至今日尚未接獲相關陳情，亦未接獲診所辦理歇業申請。針對診所情形，衛生局將盡速查察釐清查辦，並嚴正要求診所務必妥善處理民眾就醫及消費權益，衛生局將持續派員追蹤其營運及復診情形。
-
-衛生局並提醒民眾，妥善保存購買合約、收據及刷卡簽單等憑證，若有相關退費爭議，可撥打1950專線向市府消費者服務中心提起消費爭議申訴。
-
-衛生局強調，將持續掌握該診所營運狀況及後續復診情形，並配合市府消費者保護官及相關單位，密切關注事件發展，維護受影響市民權益。（編輯：李亨山）1151213
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-> 原文出處：[高雄醫美診所休診引消費者恐慌　衛生局介入查察](https://www.cna.com.tw/news/aloc/202612130119.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 賴總統頒黑客松獎　盼善用台灣AI優勢打造人本智慧國家
 
 *2026-12-13 17:09｜更新：2026-12-13 17:36｜標籤：蔡英文、農業部、陳駿季、賴清德、AI*
@@ -586,7 +692,7 @@ Infrawatch指出，駭客也建立了通往伺服器的備用途徑，以防失�
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=800&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -597,38 +703,6 @@ Infrawatch指出，駭客也建立了通往伺服器的備用途徑，以防失�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 > 原文出處：[賴總統頒黑客松獎　盼善用台灣AI優勢打造人本智慧國家](https://www.cna.com.tw/news/aipl/202612130118.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 宜蘭起重機吊掛超重翻覆奪子命　父判刑4月、緩刑2年
-
-*2026-12-13 16:58｜標籤：宜蘭地方法院、宜蘭縣、宜蘭地檢署*
-
-（中央社記者 王朝鈺 宜蘭13日電）宜蘭縣工程行游姓負責人未在起重機設置過負荷預防裝置，兒子操作吊掛時已超過額定荷重，導致起重機翻覆遭壓身亡。宜蘭地院審理後，判處游男4月徒刑，得易科罰金。緩刑2年。
-
-宜蘭地方法院判決書指出，游男承攬宜蘭縣一處農舍興建工程板模作業，兒子受僱於3月14日上午9時許，駕駛積載型移動式起重機載運模板材料到工地卸貨，起重機未設置過負荷預防裝置，吊掛重量超過當時作業半徑的額定荷重，吊臂迴旋至水池上方時，起重機向左傾翻壓住兒子，送醫後傷重不治。
-
-游男在檢察官訊問時坦承犯行，宜蘭地檢署偵查後，依涉犯過失致死罪向宜蘭地方法院聲請簡易判決。檢方表示，被告游男與被害人為父子關係，建請法院審酌刑法第57條所列各款事項，對游男宣告緩刑。
-
-法官審理後，認定游男未提供適當防護釀成這次意外事件，造成兒子死亡，審酌游男坦承犯行，並念在與被害人是父子關係，檢察官也請求給予緩刑，認為游男經過這次偵審程序及刑之宣告應知警惕，11月30日判處游男有期徒刑4月，得易科罰金。緩刑2年。全案可上訴。（編輯：張雅淨）1151213
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-> 原文出處：[宜蘭起重機吊掛超重翻覆奪子命　父判刑4月、緩刑2年](https://www.cna.com.tw/news/asoc/202612130117.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -716,7 +790,7 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 *2026-12-13 11:51｜更新：2026-12-13 12:36｜標籤：藍白合、盧秀燕、柯文哲、台灣民眾黨、黃國昌、周榆修*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1200x900_wmky_0_C20261213000050.jpg&q=75" alt="民眾黨創黨主席柯文哲（前右4）13日在台中市接受媒體聯訪被問到藍白合問題時表示，現階段是由民眾黨主席黃國昌負責，包括總統選舉在內。中央社記者郝雪卿攝 115年12月13日"></div><p align="center"><em>民眾黨創黨主席柯文哲（前右4）13日在台中市接受媒體聯訪被問到藍白合問題時表示，現階段是由民眾黨主席黃國昌負責，包括總統選舉在內。中央社記者郝雪卿攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1200x900_wmky_0_C20261213000050.jpg?w=800&ssl=1&quality=75" alt="民眾黨創黨主席柯文哲（前右4）13日在台中市接受媒體聯訪被問到藍白合問題時表示，現階段是由民眾黨主席黃國昌負責，包括總統選舉在內。中央社記者郝雪卿攝 115年12月13日"></div><p align="center"><em>民眾黨創黨主席柯文哲（前右4）13日在台中市接受媒體聯訪被問到藍白合問題時表示，現階段是由民眾黨主席黃國昌負責，包括總統選舉在內。中央社記者郝雪卿攝 115年12月13日</em></p>
 
 （中央社記者 郝雪卿 台中13日電）民眾黨創黨主席柯文哲今天表示，有關藍白合的問題，現階段是由民眾黨主席黃國昌負責，包括總統選舉在內；而他負責的是黨內的教育訓練，內部組織動員則由秘書長周榆修負責。
 
@@ -754,7 +828,7 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 *2026-12-13 11:39｜更新：2026-12-13 11:56｜標籤：岳飛艦、小小兵、國軍、蘇紫雲、國防安全研究院*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F960x1200_wmkn_0_C20261213000045.jpg&q=75" alt="聖誕節將至，停泊於高雄新濱碼頭的岳飛軍艦（PFG-1106），在方陣快砲上戴著聖誕帽的小小兵造型裝飾，鮮黃色卡通造型與軍艦形成對比。（民眾李德威提供）中央社記者游凱翔傳真 115年12月13日"></div><p align="center"><em>聖誕節將至，停泊於高雄新濱碼頭的岳飛軍艦（PFG-1106），在方陣快砲上戴著聖誕帽的小小兵造型裝飾，鮮黃色卡通造型與軍艦形成對比。（民眾李德威提供）中央社記者游凱翔傳真 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/960x1200_wmkn_0_C20261213000045.jpg?w=800&ssl=1&quality=75" alt="聖誕節將至，停泊於高雄新濱碼頭的岳飛軍艦（PFG-1106），在方陣快砲上戴著聖誕帽的小小兵造型裝飾，鮮黃色卡通造型與軍艦形成對比。（民眾李德威提供）中央社記者游凱翔傳真 115年12月13日"></div><p align="center"><em>聖誕節將至，停泊於高雄新濱碼頭的岳飛軍艦（PFG-1106），在方陣快砲上戴著聖誕帽的小小兵造型裝飾，鮮黃色卡通造型與軍艦形成對比。（民眾李德威提供）中央社記者游凱翔傳真 115年12月13日</em></p>
 
 （中央社記者 游凱翔 台北13日電）耶誕節將至，停泊於高雄新濱碼頭的岳飛軍艦（PFG-1106），在每分鐘可射擊4500發機砲的方陣快砲上，戴著耶誕帽的小小兵造型裝飾，鮮黃色卡通造型與軍艦戰力形成對比，除吸引目光也增添幾分節慶氣氛。
 
@@ -774,7 +848,7 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 根據日前對外公布的公開資訊，方陣快砲能在短時間內擊發大量機砲，形成廣大彈幕以擊落近逼的飛彈、戰機，Block 1B一分鐘可發射機砲4500發、有效射程為1.5公里；Block 1B比起1A，不僅性能更先進，且增加可見光、紅外線瞄準系統，也增設手動模式，可大幅增加艦艇反制能力。（編輯：蘇志宗）1151213
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F959x1200_wmkn_0_C20261213000046.jpg&q=75" alt="聖誕節將至，停泊於高雄新濱碼頭的岳飛軍艦（PFG-1106），在方陣快砲上戴著聖誕帽的小小兵造型裝飾，鮮黃色卡通造型與軍艦形成對比。（民眾李德威提供）中央社記者游凱翔傳真 115年12月13日"></div>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/959x1200_wmkn_0_C20261213000046.jpg?w=800&ssl=1&quality=75" alt="聖誕節將至，停泊於高雄新濱碼頭的岳飛軍艦（PFG-1106），在方陣快砲上戴著聖誕帽的小小兵造型裝飾，鮮黃色卡通造型與軍艦形成對比。（民眾李德威提供）中央社記者游凱翔傳真 115年12月13日"></div>
 
 ---
 
@@ -800,7 +874,7 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 *2026-12-13 10:33｜更新：2026-12-13 10:45｜標籤：鳳翔專案、臉書、台東志航空軍基地、王定宇、F-16V*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F2000x1504_wmky_15465287905037_202611080062000000.jpg&q=75" alt="空軍對美採購66架F-16V（blk70）戰機，民進黨立委王定宇披露，第3批6架戰機將飛返台灣。（中央社檔案照片）"></div><p align="center"><em>空軍對美採購66架F-16V（blk70）戰機，民進黨立委王定宇披露，第3批6架戰機將飛返台灣。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/2000x1504_wmky_15465287905037_202611080062000000.jpg?w=800&ssl=1&quality=75" alt="空軍對美採購66架F-16V（blk70）戰機，民進黨立委王定宇披露，第3批6架戰機將飛返台灣。（中央社檔案照片）"></div><p align="center"><em>空軍對美採購66架F-16V（blk70）戰機，民進黨立委王定宇披露，第3批6架戰機將飛返台灣。（中央社檔案照片）</em></p>
 
 （中央社記者 游凱翔 台北13日電）空軍鳳翔專案籌獲66架全新F-16V（block70）戰機，繼前兩批、5架飛返台灣後，民進黨立委王定宇披露，第3批6架戰機將飛返台灣，其中包括5架單座機、1架雙座機；知情人士證實此事，並提到飛返時間預計在今年底，這也是首度有雙座型機返台。
 
@@ -834,7 +908,7 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 *2026-12-13 09:42｜更新：2026-12-13 15:19｜標籤：黃溫恭、白色恐怖、陳翠蓮、蔣經國、蔣介石、陳文成、國史館、美麗島事件、李登輝*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1350x900_wmky_0_C20261213000028.jpg&q=75" alt="面對陸續開放的政治檔案，國史館館長陳翠蓮接受中央社專訪時提醒，歷史不能只看檔案上的名字，更要看見檔案背後的人與時代。中央社記者王飛華攝 115年12月13日"></div><p align="center"><em>面對陸續開放的政治檔案，國史館館長陳翠蓮接受中央社專訪時提醒，歷史不能只看檔案上的名字，更要看見檔案背後的人與時代。中央社記者王飛華攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1350x900_wmky_0_C20261213000028.jpg?w=800&ssl=1&quality=75" alt="面對陸續開放的政治檔案，國史館館長陳翠蓮接受中央社專訪時提醒，歷史不能只看檔案上的名字，更要看見檔案背後的人與時代。中央社記者王飛華攝 115年12月13日"></div><p align="center"><em>面對陸續開放的政治檔案，國史館館長陳翠蓮接受中央社專訪時提醒，歷史不能只看檔案上的名字，更要看見檔案背後的人與時代。中央社記者王飛華攝 115年12月13日</em></p>
 
 （中央社記者 謝怡璇 、葉素萍、王揚宇台北13日電）「明明因為奉獻社會而遭槍決，遺書中卻仍叮囑弟弟要貢獻社會。」國史館長陳翠蓮研究威權統治歷史，最難忘的是數百封被扣留在政府檔案中、從未寄出的政治犯遺書，以及行刑前留下的照片。這些歷史檔案讓她看見，許多政治犯面對死亡，仍不放棄對社會的責任與理想。從這個角度來看，他們不是悲情的受害者，而是在威權壓迫下至死不屈的抵抗者。
 
@@ -878,7 +952,7 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=800&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -896,7 +970,7 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 *2026-12-13 09:41｜更新：2026-12-13 11:22｜標籤：陳翠蓮、立法院、國安局、國史館、美麗島事件*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1350x900_wmky_0_C20261213000029.jpg&q=75" alt="國史館館長陳翠蓮研究威權統治歷史，最難忘的是數百封被扣留在政府檔案中、從未寄出的政治犯遺書，以及行刑前留下的照片。中央社記者王飛華攝 115年12月13日"></div><p align="center"><em>國史館館長陳翠蓮研究威權統治歷史，最難忘的是數百封被扣留在政府檔案中、從未寄出的政治犯遺書，以及行刑前留下的照片。中央社記者王飛華攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1350x900_wmky_0_C20261213000029.jpg?w=800&ssl=1&quality=75" alt="國史館館長陳翠蓮研究威權統治歷史，最難忘的是數百封被扣留在政府檔案中、從未寄出的政治犯遺書，以及行刑前留下的照片。中央社記者王飛華攝 115年12月13日"></div><p align="center"><em>國史館館長陳翠蓮研究威權統治歷史，最難忘的是數百封被扣留在政府檔案中、從未寄出的政治犯遺書，以及行刑前留下的照片。中央社記者王飛華攝 115年12月13日</em></p>
 
 （中央社記者 葉素萍 、王揚宇、謝怡璇台北13日電）「我要當長江一號了！」國史館長陳翠蓮高中時，險些成為情治機關吸收的線民。當時滿心以為有機會「為國奉獻」，沒想到父母卻因此徹夜難眠。多年後投入歷史研究，她逐漸理解，當年一位少女眼中的愛國機會，背後竟是威權體制綿密的監控網絡。面對陸續開放的政治檔案，她提醒，歷史不能只看檔案上的名字，更要看見檔案背後的人與時代。
 
@@ -980,7 +1054,7 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 *2026-12-13 16:38｜更新：2026-12-13 17:21｜標籤：人工智慧、耶誕節、布拉格、美國有線電視新聞網*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1200x900_wmky_0_C20261213000103.jpg&q=75" alt="捷克首都布拉格街頭出現12款別出心裁的耶誕燈飾，這些歪斜可愛的雪人、馴鹿與耶誕樹不僅點亮社區夜空，更在社群媒體掀起瘋傳熱潮，吸引國際媒體關注。中央社記者劉郁葶布拉格攝 115年12月13日"></div><p align="center"><em>捷克首都布拉格街頭出現12款別出心裁的耶誕燈飾，這些歪斜可愛的雪人、馴鹿與耶誕樹不僅點亮社區夜空，更在社群媒體掀起瘋傳熱潮，吸引國際媒體關注。中央社記者劉郁葶布拉格攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1200x900_wmky_0_C20261213000103.jpg?w=800&ssl=1&quality=75" alt="捷克首都布拉格街頭出現12款別出心裁的耶誕燈飾，這些歪斜可愛的雪人、馴鹿與耶誕樹不僅點亮社區夜空，更在社群媒體掀起瘋傳熱潮，吸引國際媒體關注。中央社記者劉郁葶布拉格攝 115年12月13日"></div><p align="center"><em>捷克首都布拉格街頭出現12款別出心裁的耶誕燈飾，這些歪斜可愛的雪人、馴鹿與耶誕樹不僅點亮社區夜空，更在社群媒體掀起瘋傳熱潮，吸引國際媒體關注。中央社記者劉郁葶布拉格攝 115年12月13日</em></p>
 
 （中央社記者 劉郁葶 布拉格13日專電）捷克首都布拉格街頭出現12件別出心裁的耶誕燈飾，造型全出自當地幼兒園學童的純真畫作。這些歪斜可愛的雪人、馴鹿與耶誕樹不僅點亮夜空，更在社群媒體瘋傳，吸引國際媒體關注，甚至因畫面太過夢幻而被懷疑是AI後製，最終由事實查核網站澄清屬實。
 
@@ -988,9 +1062,9 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 相關照片近日在社群平台Threads與X上廣為流傳，其中一則貼文更形容這是「全世界現在最需要的節日歡樂氣息」，短短一天內便吸引逾15.3萬人按讚、5200次轉發。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1200x900_wmky_0_C20261213000102.jpg&q=75" alt="捷克首都布拉格街頭出現別出心裁的耶誕燈飾，由當地幼兒園學童創作，因畫面太過夢幻而被懷疑是AI後製，最終由事實查核網站澄清屬實。中央社記者劉郁葶布拉格攝 115年12月13日"></div><p align="center"><em>捷克首都布拉格街頭出現別出心裁的耶誕燈飾，由當地幼兒園學童創作，因畫面太過夢幻而被懷疑是AI後製，最終由事實查核網站澄清屬實。中央社記者劉郁葶布拉格攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1200x900_wmky_0_C20261213000102.jpg?w=800&ssl=1&quality=75" alt="捷克首都布拉格街頭出現別出心裁的耶誕燈飾，由當地幼兒園學童創作，因畫面太過夢幻而被懷疑是AI後製，最終由事實查核網站澄清屬實。中央社記者劉郁葶布拉格攝 115年12月13日"></div><p align="center"><em>捷克首都布拉格街頭出現別出心裁的耶誕燈飾，由當地幼兒園學童創作，因畫面太過夢幻而被懷疑是AI後製，最終由事實查核網站澄清屬實。中央社記者劉郁葶布拉格攝 115年12月13日</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1200x900_wmky_0_C20261213000105.jpg&q=75" alt="捷克首都布拉格街頭出現12款耶誕燈飾，造型全出自當地幼兒園學童的純真畫作，包括馴鹿、禮物、雪人、耶誕樹、教堂、手持權杖的宗教人物等可愛圖樣。中央社記者劉郁葶布拉格攝 115年12月13日"></div><p align="center"><em>捷克首都布拉格街頭出現12款耶誕燈飾，造型全出自當地幼兒園學童的純真畫作，包括馴鹿、禮物、雪人、耶誕樹、教堂、手持權杖的宗教人物等可愛圖樣。中央社記者劉郁葶布拉格攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1200x900_wmky_0_C20261213000105.jpg?w=800&ssl=1&quality=75" alt="捷克首都布拉格街頭出現12款耶誕燈飾，造型全出自當地幼兒園學童的純真畫作，包括馴鹿、禮物、雪人、耶誕樹、教堂、手持權杖的宗教人物等可愛圖樣。中央社記者劉郁葶布拉格攝 115年12月13日"></div><p align="center"><em>捷克首都布拉格街頭出現12款耶誕燈飾，造型全出自當地幼兒園學童的純真畫作，包括馴鹿、禮物、雪人、耶誕樹、教堂、手持權杖的宗教人物等可愛圖樣。中央社記者劉郁葶布拉格攝 115年12月13日</em></p>
 
 此外，這批燈飾更登上多家國際媒體版面，例如美國有線電視新聞網（CNN）、法國電視台TF1 Info、歐洲生活媒體Falstaff及「印度時報」（The Times of India）等。
 
@@ -1004,9 +1078,9 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 區公所表示，這12件燈飾自從11月28日降臨節首個週末點燈以來，已成為當地熱門打卡景點。民眾除了可在入夜後沿街漫步細細品味，也能搭乘布拉格路面電車，透過車窗一次飽覽全部12款充滿童心的街頭藝術。（編輯：何宏儒）1151213
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1200x900_wmky_0_C20261213000104.jpg&q=75" alt="捷克首都布拉格街頭出現12款別出心裁的耶誕燈飾，造型全出自當地幼兒園學童的純真畫作。中央社記者劉郁葶布拉格攝 115年12月13日"></div><p align="center"><em>捷克首都布拉格街頭出現12款別出心裁的耶誕燈飾，造型全出自當地幼兒園學童的純真畫作。中央社記者劉郁葶布拉格攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1200x900_wmky_0_C20261213000104.jpg?w=800&ssl=1&quality=75" alt="捷克首都布拉格街頭出現12款別出心裁的耶誕燈飾，造型全出自當地幼兒園學童的純真畫作。中央社記者劉郁葶布拉格攝 115年12月13日"></div><p align="center"><em>捷克首都布拉格街頭出現12款別出心裁的耶誕燈飾，造型全出自當地幼兒園學童的純真畫作。中央社記者劉郁葶布拉格攝 115年12月13日</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1200x900_wmky_0_C20261213000106.jpg&q=75" alt="捷克布拉格街頭出現別出心裁的耶誕燈飾，造型出自幼兒園學童的純真畫作，成為熱門打卡景點。民眾可搭乘路面電車一次飽覽全部12款充滿童心的街頭藝術。中央社記者劉郁葶布拉格攝 115年12月13日"></div><p align="center"><em>捷克布拉格街頭出現別出心裁的耶誕燈飾，造型出自幼兒園學童的純真畫作，成為熱門打卡景點。民眾可搭乘路面電車一次飽覽全部12款充滿童心的街頭藝術。中央社記者劉郁葶布拉格攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1200x900_wmky_0_C20261213000106.jpg?w=800&ssl=1&quality=75" alt="捷克布拉格街頭出現別出心裁的耶誕燈飾，造型出自幼兒園學童的純真畫作，成為熱門打卡景點。民眾可搭乘路面電車一次飽覽全部12款充滿童心的街頭藝術。中央社記者劉郁葶布拉格攝 115年12月13日"></div><p align="center"><em>捷克布拉格街頭出現別出心裁的耶誕燈飾，造型出自幼兒園學童的純真畫作，成為熱門打卡景點。民眾可搭乘路面電車一次飽覽全部12款充滿童心的街頭藝術。中央社記者劉郁葶布拉格攝 115年12月13日</em></p>
 
 ---
 
@@ -1032,11 +1106,11 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 *2026-12-13 16:38｜更新：2026-12-13 17:05｜標籤：布拉格*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1200x900_wmky_0_C20261213000097.jpg&q=55" alt="矗立在布拉格老城廣場的舊市政廳，隱藏著一座保存完好的12世紀地下迷宮。中央社記者實地走訪，不僅看見布拉格數百年來的建築演變，更一窺中世紀的商業生活與震撼歐洲的歷史現場。中央社記者劉郁葶布拉格攝 115年12月13日"></div><p align="center"><em>矗立在布拉格老城廣場的舊市政廳，隱藏著一座保存完好的12世紀地下迷宮。中央社記者實地走訪，不僅看見布拉格數百年來的建築演變，更一窺中世紀的商業生活與震撼歐洲的歷史現場。中央社記者劉郁葶布拉格攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1200x900_wmky_0_C20261213000097.jpg?w=800&ssl=1&quality=65" alt="矗立在布拉格老城廣場的舊市政廳，隱藏著一座保存完好的12世紀地下迷宮。中央社記者實地走訪，不僅看見布拉格數百年來的建築演變，更一窺中世紀的商業生活與震撼歐洲的歷史現場。中央社記者劉郁葶布拉格攝 115年12月13日"></div><p align="center"><em>矗立在布拉格老城廣場的舊市政廳，隱藏著一座保存完好的12世紀地下迷宮。中央社記者實地走訪，不僅看見布拉格數百年來的建築演變，更一窺中世紀的商業生活與震撼歐洲的歷史現場。中央社記者劉郁葶布拉格攝 115年12月13日</em></p>
 
 （中央社記者 劉郁葶 布拉格13日專電）矗立在布拉格老城廣場的舊市政廳，地面上遊客如織，但許多人不曉得，地面下隱藏著一座保存完好的12世紀地下迷宮。中央社記者實地走訪，不僅看見布拉格數百年來的建築演變，更一窺中世紀時人們的生活智慧，以及震撼歐洲的歷史現場。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F900x1200_wmky_0_C20261213000096.jpg&q=75" alt="矗立在布拉格老城廣場的舊市政廳（Old Town Hall），地面上遊客如織，但許多人不曉得，地面下隱藏著一座保存完好的12世紀地下迷宮。中央社記者劉郁葶布拉格攝 115年12月13日"></div><p align="center"><em>矗立在布拉格老城廣場的舊市政廳（Old Town Hall），地面上遊客如織，但許多人不曉得，地面下隱藏著一座保存完好的12世紀地下迷宮。中央社記者劉郁葶布拉格攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/900x1200_wmky_0_C20261213000096.jpg?w=800&ssl=1&quality=70" alt="矗立在布拉格老城廣場的舊市政廳（Old Town Hall），地面上遊客如織，但許多人不曉得，地面下隱藏著一座保存完好的12世紀地下迷宮。中央社記者劉郁葶布拉格攝 115年12月13日"></div><p align="center"><em>矗立在布拉格老城廣場的舊市政廳（Old Town Hall），地面上遊客如織，但許多人不曉得，地面下隱藏著一座保存完好的12世紀地下迷宮。中央社記者劉郁葶布拉格攝 115年12月13日</em></p>
 
 以天文鐘聞名的布拉格舊市政廳（Old Town Hall），成立於1338年，是遊客造訪布拉格時必去的地標。舊市政廳的地下迷宮為隱藏版的觀光景點，布拉格觀光局（Prague City Tourism）推出導覽行程，讓遊客穿梭於昔日街道、古井與牢房之間，看這座建築如何在洪水與戰火中層層疊建，成就今日所見的歷史風貌。
 
@@ -1052,7 +1126,7 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 此外，富有人家會在室內廚房旁開鑿深約6公尺的水井，不必冒險飲用受污染的河水；牆體中甚至嵌有大型動物骨骼，反映基督教傳入後，民間仍保有以動物靈魂守護家宅的異教信仰。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1200x900_wmky_0_C20261213000098.jpg&q=75" alt="舊市政廳的地下迷宮為隱藏版的觀光景點。布拉格觀光局推出導覽行程，讓遊客穿梭在被掩埋的街道落差、古井與牢房之間，一窺這座建築如何在洪水與戰火中層層疊建，成就今日所見的歷史風貌。中央社記者劉郁葶布拉格攝 115年12月13日"></div><p align="center"><em>舊市政廳的地下迷宮為隱藏版的觀光景點。布拉格觀光局推出導覽行程，讓遊客穿梭在被掩埋的街道落差、古井與牢房之間，一窺這座建築如何在洪水與戰火中層層疊建，成就今日所見的歷史風貌。中央社記者劉郁葶布拉格攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1200x900_wmky_0_C20261213000098.jpg?w=800&ssl=1&quality=70" alt="舊市政廳的地下迷宮為隱藏版的觀光景點。布拉格觀光局推出導覽行程，讓遊客穿梭在被掩埋的街道落差、古井與牢房之間，一窺這座建築如何在洪水與戰火中層層疊建，成就今日所見的歷史風貌。中央社記者劉郁葶布拉格攝 115年12月13日"></div><p align="center"><em>舊市政廳的地下迷宮為隱藏版的觀光景點。布拉格觀光局推出導覽行程，讓遊客穿梭在被掩埋的街道落差、古井與牢房之間，一窺這座建築如何在洪水與戰火中層層疊建，成就今日所見的歷史風貌。中央社記者劉郁葶布拉格攝 115年12月13日</em></p>
 
 這座地下空間也見證捷克歷史的關鍵轉折。1618年，布拉格新教徒因不滿哈布斯堡王朝壓迫，在布拉格城堡將3名天主教官員拋出窗外，引發席捲歐洲的「三十年戰爭」（the Thirty Years' War）。
 
@@ -1060,13 +1134,13 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 監獄石牆上至今仍留有17世紀囚犯親手刻下的名字。杜夫托娃表示，捷克直到18世紀才普及義務教育，17世紀能夠識字和寫字的人極為少數，顯示當時被關押在此的並非一般罪犯，而是受過良好教育的政治犯或貴族。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1200x900_wmky_0_C20261213000101.jpg&q=75" alt="舊市政廳的地下監獄石牆仍留有17世紀囚犯親手刻下的名字。導覽員表示，捷克直到18世紀才普及義務教育，17世紀能識字寫字的人極為少數，顯示當時被關押在此的並非一般罪犯，而是受過良好教育的政治犯或貴族。中央社記者劉郁葶布拉格攝 115年12月13日"></div><p align="center"><em>舊市政廳的地下監獄石牆仍留有17世紀囚犯親手刻下的名字。導覽員表示，捷克直到18世紀才普及義務教育，17世紀能識字寫字的人極為少數，顯示當時被關押在此的並非一般罪犯，而是受過良好教育的政治犯或貴族。中央社記者劉郁葶布拉格攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1200x900_wmky_0_C20261213000101.jpg?w=800&ssl=1&quality=65" alt="舊市政廳的地下監獄石牆仍留有17世紀囚犯親手刻下的名字。導覽員表示，捷克直到18世紀才普及義務教育，17世紀能識字寫字的人極為少數，顯示當時被關押在此的並非一般罪犯，而是受過良好教育的政治犯或貴族。中央社記者劉郁葶布拉格攝 115年12月13日"></div><p align="center"><em>舊市政廳的地下監獄石牆仍留有17世紀囚犯親手刻下的名字。導覽員表示，捷克直到18世紀才普及義務教育，17世紀能識字寫字的人極為少數，顯示當時被關押在此的並非一般罪犯，而是受過良好教育的政治犯或貴族。中央社記者劉郁葶布拉格攝 115年12月13日</em></p>
 
 除了上述歷史事件，舊市政廳也見證二戰末期的烽火印記。1945年5月，眼見納粹德國敗局已定，布拉格市民發起「布拉格起義」（Prague Uprising）反抗德軍占領，雙方爆發激烈巷戰。舊市政廳約有一半建築在戰火中燒毀，市長辦公室也因此遷往新市政廳。
 
 目前地底陳列一座由當年被燒毀的市政廳屋頂木梁製成的十字架，作為二戰紀念碑；一旁也擺放著原屬建築外牆裝飾的捷克守護聖徒雕像，包括9世紀將基督教引入波希米亞的聖魯德米拉（St. Ludmila）、聖瓦茨拉夫（Saint Wenceslas）及聖維特（St. Vitus）等人，向訪客呈現當地的宗教歷史。（編輯：張芷瑄）1151213
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F900x1200_wmky_0_C20261213000100.jpg&q=70" alt="布拉格舊市政廳見證中世紀的歷史風暴，以及二戰末期的烽火印記。地底下有一座由當年被燒毀的市政廳屋頂木梁製成的十字架，作為二戰紀念碑。中央社記者劉郁葶布拉格攝 115年12月13日"></div><p align="center"><em>布拉格舊市政廳見證中世紀的歷史風暴，以及二戰末期的烽火印記。地底下有一座由當年被燒毀的市政廳屋頂木梁製成的十字架，作為二戰紀念碑。中央社記者劉郁葶布拉格攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/900x1200_wmky_0_C20261213000100.jpg?w=800&ssl=1&quality=65" alt="布拉格舊市政廳見證中世紀的歷史風暴，以及二戰末期的烽火印記。地底下有一座由當年被燒毀的市政廳屋頂木梁製成的十字架，作為二戰紀念碑。中央社記者劉郁葶布拉格攝 115年12月13日"></div><p align="center"><em>布拉格舊市政廳見證中世紀的歷史風暴，以及二戰末期的烽火印記。地底下有一座由當年被燒毀的市政廳屋頂木梁製成的十字架，作為二戰紀念碑。中央社記者劉郁葶布拉格攝 115年12月13日</em></p>
 
 ---
 
@@ -1092,7 +1166,7 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 *2026-12-13 16:35｜更新：2026-12-13 16:54｜標籤：坦米爾那都邦、老虎、動物園、印度*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F904x1200_wmkn_450446168766_0.jpg&q=75" alt="從印度南部救援中心逃脫的12歲公虎，在13日重新捕獲。（圖取自x.com/RvRanjithtvk）"></div><p align="center"><em>從印度南部救援中心逃脫的12歲公虎，在13日重新捕獲。（圖取自x.com/RvRanjithtvk）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/904x1200_wmkn_450446168766_0.jpg?w=800&ssl=1&quality=75" alt="從印度南部救援中心逃脫的12歲公虎，在13日重新捕獲。（圖取自x.com/RvRanjithtvk）"></div><p align="center"><em>從印度南部救援中心逃脫的12歲公虎，在13日重新捕獲。（圖取自x.com/RvRanjithtvk）</em></p>
 
 （中央社清奈13日綜合外電報導）印度坦米爾那都邦（Tamil Nadu）森林部長今天表示，一隻從印度南部救援中心逃脫的12歲公虎，已在施打鎮靜劑後重新捕獲。
 
@@ -1132,7 +1206,7 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 *2026-12-13 16:12｜更新：2026-12-13 16:21｜標籤：美國期中選舉、參議員、眾議員、共和黨、民主黨、聯邦眾議院、路易斯安那州、川普*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F2000x1500_wmky_21544801738523_202601230001000000.jpg&q=75" alt="美國國會大廈。（中央社檔案照片）"></div><p align="center"><em>美國國會大廈。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/2000x1500_wmky_21544801738523_202601230001000000.jpg?w=800&ssl=1&quality=75" alt="美國國會大廈。（中央社檔案照片）"></div><p align="center"><em>美國國會大廈。（中央社檔案照片）</em></p>
 
 （中央社華盛頓13日綜合外電報導）美國11月期中選舉最後兩場決選結果雙雙出爐，路易斯安那州其中2個選區的眾議院議員席次，最終均由共和黨籍的候選人拿下，代表共和黨將在聯邦眾議院取得175席。
 
@@ -1174,7 +1248,7 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 *2026-12-13 14:42｜更新：2026-12-13 14:57｜標籤：羅德里格斯、梁傑財、紐約市警察局、教育部、紐約郵報、紐約*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261209%2F960x640_wmkn_094937591427_0.jpg&q=75" alt="中國移民廚師梁傑財在紐約地鐵站遭攻擊死亡，人們在地鐵站擺放鮮花。（路透社）"></div><p align="center"><em>中國移民廚師梁傑財在紐約地鐵站遭攻擊死亡，人們在地鐵站擺放鮮花。（路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261209/960x640_wmkn_094937591427_0.jpg?w=800&ssl=1&quality=75" alt="中國移民廚師梁傑財在紐約地鐵站遭攻擊死亡，人們在地鐵站擺放鮮花。（路透社）"></div><p align="center"><em>中國移民廚師梁傑財在紐約地鐵站遭攻擊死亡，人們在地鐵站擺放鮮花。（路透社）</em></p>
 
 （中央社紐約12日綜合外電報導）「紐約郵報」獲悉，被控殘忍踩死中國移民廚師梁傑財的兇悍少年羅德里格斯（Christopher Rodriguez），年僅10歲時就曾持刀威脅一名女同學，但校方當時並未報警。
 
@@ -1232,89 +1306,13 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 
 ---
-### 川普：中國移民廚師梁傑財家屬已抵美　18日出席告別式
-
-*2026-12-13 13:56｜標籤：梁傑財、習近平、川普*
-
-（中央社華盛頓12日綜合外電報導）美國總統川普今天表示，在紐約市地鐵遭青少年毆打後不治的中國移民廚師梁傑財，其家屬已抵達美國，準備出席他的告別式。
-
-路透社報導，川普在社群媒體發文表示，「我深感榮幸能協助將梁先生的家人帶到美國。他是遭到1名12歲暴徒殘忍殺害的廚師。他們剛剛抵達，將於18日出席告別式」，川普並感謝中國國家主席習近平促成此事。
-
-川普本週稍早表示，他曾就這起命案與習近平通話。42歲的梁傑財遭毆打致死，引發美國各地示威，中國方面也提出抗議，並促使外界要求當局設法確保美國最大城市紐約每天數以百萬計地鐵乘客的安全。
-
-11月25日感恩節假期前夕，梁傑財在布魯克林一列地鐵列車上遭到攻擊，涉案青少年目前面臨謀殺罪等指控。根據警方的報告，3名犯嫌在逃離現場前多次踢踹並毆打梁傑財的臉部及身體，造成他臉部撕裂傷及頭部受傷，他於12月4日因傷勢過重不治。案發時年紀最小的犯嫌年僅12歲。
-
-川普10日在聯邦調查局學院（FBI Academy）發表演說時也以這起攻擊事件為例，主張改革司法制度，讓未成年犯嫌能以成年人身分受審，並可被判處終身監禁。他今天談到梁傑財命案中的12歲犯嫌時，再次表達相同立場。
-
-川普在佛羅里達州棕櫚灘（Palm Beach）接受媒體訪問時說，「這太荒謬了，他天生就是殺人犯。」（編譯： 施施 ）1151213
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=800&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-> 原文出處：[川普：中國移民廚師梁傑財家屬已抵美　18日出席告別式](https://www.cna.com.tw/news/aopl/202612130084.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 美軍航艦華盛頓號結束中東任務　返抵日本母港
-
-*2026-12-13 13:56｜更新：2026-12-13 14:34｜標籤：華盛頓號、美伊戰爭、林肯號、富士新聞網、航空母艦、荷莫茲海峽、伊朗、橫須賀基地、美國海軍*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1200x674_wmky_887657935602_202311300010000000.jpg&q=75" alt="圖為美軍航空母艦喬治華盛頓號。（中央社檔案照片）"></div><p align="center"><em>圖為美軍航空母艦喬治華盛頓號。（中央社檔案照片）</em></p>
-
-（中央社東京13日綜合外電報導）美國海軍核動力航空母艦華盛頓號12日返回母港日本神奈川縣的橫須賀基地。華盛頓號今年5月離開日本，在太平洋與南海活動後，於8月抵達中東執行海上封鎖任務直到11月。
-
-日本富士新聞網（FNN）報導，華盛頓號今年5月離開日本的母港後，接著於8月抵達中東地區執行任務約3個月，像是鎖定伊朗執行海上封鎖、替航經荷莫茲海峽（Strait of Hormuz）的商船護航。
-
-華盛頓號通常主要部署在第七艦隊管轄的西太平洋，但是在美伊戰爭今年稍早延燒之際被派往中東，接替美軍另一艘航艦林肯號（USS Abraham Lincoln）。林肯號當時一直處於延長部署狀態，且傳出艦上官兵心理健康狀況惡化後，引發國會議員和軍眷關切。
-
-這項調動當時則曾使美國在太平洋地區暫時沒有部署任何航空母艦。
-
-華盛頓號昨天返抵橫須賀基地，是睽違約7個月返回母港。
-
-共同社中文網報導，華盛頓號（USS George Washington）艦長迪理歐（Nicholas DeLeo）上校表示，「我為船員的奉獻精神和堅韌感到無比自豪。」
-
-橫須賀基地的碼頭附近昨天聚集許多船員的家屬，並為重逢感到欣喜。
-
-美國海軍指出，華盛頓號將停泊到明年春天左右，並接受檢修。其艦載機已返回駐日美軍岩國基地和厚木基地。這兩座基地分別位在山口縣與神奈川縣。（編譯： 楊惟敬 ）1151213
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-> 原文出處：[美軍航艦華盛頓號結束中東任務　返抵日本母港](https://www.cna.com.tw/news/aopl/202612130083.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 雙城論壇上海踩線團訪民生水資源廠　接駁車倒車引議論
 
-*2026-12-13 16:30｜更新：2026-12-13 16:54｜標籤：台北上海城市論壇、台北市、上海市*
+*2026-12-13 16:30｜更新：2026-12-13 17:51｜標籤：台北上海城市論壇、台北市、上海市*
 
 （中央社記者 楊淑閔 台北13日電）雙城論壇上海市踩線團近10人今天抵台，下午前往民生水資源再生廠暨環境教育館，離場時接駁車先倒車拉開與媒體的距離，踩線團一行人才搭車離去，引起議論。
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1167x900_wmky_0_C20261213000111.jpg?w=800&ssl=1&quality=75" alt="雙城論壇即將在台北登場，上海市台灣事務辦公室聯絡處長徐皓（右2）帶隊先遣抵台，13日下午由台北市勞動局長王秋冬（右）陪同，前往民生水資源再生廠暨環境教育館踩點。中央社記者謝佳璋攝 115年12月13日"></div><p align="center"><em>雙城論壇即將在台北登場，上海市台灣事務辦公室聯絡處長徐皓（右2）帶隊先遣抵台，13日下午由台北市勞動局長王秋冬（右）陪同，前往民生水資源再生廠暨環境教育館踩點。中央社記者謝佳璋攝 115年12月13日</em></p>
 
 台北市與上海市自2010年起，每年輪流舉辦「台北上海城市論壇」及互訪交流，今年由台北市主辦，「2026台北上海城市論壇」將於16日登場，包含上海市副市長盧山在內共有100人獲准來台。
 
@@ -2135,3 +2133,87 @@ Vilnius Tech電子學院3年級學生耶非莫丘斯（Robertas Jefimovicius）�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 > 原文出處：[外籍散戶買台股遇隱形關卡　在台港日韓投資人點3痛點](https://www.cna.com.tw/news/afe/202612130019.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 外國人也瘋全民買股運動　在台日韓港人看台股魅力
+
+*2026-12-13 09:25｜更新：2026-12-13 12:31｜標籤：半導體產業、台積電、台股、元大證券、人工智慧*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/2000x1501_wmky_05462574149736_202503050080000000.jpg?w=800&ssl=1&quality=75" alt="北市信義區知名地標台北101。（中央社檔案照片）"></div><p align="center"><em>北市信義區知名地標台北101。（中央社檔案照片）</em></p>
+
+（中央社記者 高華謙 台北13日電）剛下班的香港人李先生身穿襯衫、難掩疲憊，但談起人工智慧（AI）、半導體產業及台股前景，眼神亮了起來，他拿起手機展示持股，只見港股、台股雙雙走跌，但台股持股仍有帳面獲利，「我看好台灣經濟，這波跌幅只是短期，5年、10年還是會漲上去」，他一派輕鬆地說。
+
+受AI類股估值下修波及，近期台、日、韓股市同步走跌，但市場震盪並未澆熄外籍散戶的熱情，像李先生這樣看好台股的外國自然人，在台並不少見。
+
+金管會統計，今年前10月外國自然人在集中交易市場成交金額達新台幣1986.8億元，為去年全年885.1億元的逾2倍，更創2009年以來新高；成交金額占比自2009年以來介於0.02%至0.05%間，今年10月單月則達0.06%。
+
+元大證券也指出，今年前10月外國自然人新開戶數、台股交易金額及交易戶數，都較去年全年成長1倍以上。
+
+在台生活逾10年的日本民眾Ken，起初來台灣目的是學習中文，隨後找到工作便定居至今。他記得當初身邊同事都在買股票，連搭捷運都看到路人在用APP操盤，「台灣為什麼這麼多人在買股票？」，因為好奇心驅使之下，他從2016年開始投資台股。
+
+人生首次買股就獻給台股，Ken盯著股市APP上的「當沖」、「損益」、「現股」、「交割」等專有名詞，即便有語言門檻，但他一邊查單字邊學習。
+
+Ken迄今投資台股10年，他分享自己採取穩健保守的長期投資策略，首先看財報了解公司體質，並綜合考量股價、產業穩定性、殖利率、是否配息等因素選股，目前主要持有金融股及傳產股，另為納入科技股成分，近期也買進國泰永續高股息（00878），並趁台股震盪時逢低加碼。
+
+Ken接受中央社訪問時表示，今年投資標的股價表現佳，雖然近期下跌，但「我沒有在管這個」，他通常領到配息後再投入，整體殖利率達4%，還算滿意。他也曾考慮買進元大台灣50（0050），但因殖利率未達預期而作罷，他也未曾入手半導體個股，主要考量股價波動劇烈及殖利率等因素。
+
+Ken指出，他希望有朝一日能靠配息生活，或能盡早選擇更自由、彈性的工作。
+
+不只Ken看好台股的財富增值潛力，今年3月結婚後在台定居的37歲韓國籍鄭小姐，也關注台股一段時間，台股今年10月下旬下跌，她被台灣丈夫催促著趕快開立證券帳戶，開戶後便鎖定0050進場。
+
+鄭小姐指出，考量自己對台股還沒有非常深入了解，透過0050長期投資台灣持續成長的代表性企業，對她更有吸引力。
+
+之所以選擇ETF，其實鄭小姐在2019年便投資韓股，COVID-19（2019冠狀病毒疾病）疫情爆發前買進深受韓國散戶歡迎的代表性科技股，長期持有下也曾獲得可觀的帳面獲利，直到今年6月投資績效仍相當亮眼；但隨韓股大幅修正，她目前持有的韓國半導體個股也出現較大帳面虧損，讓她有點後悔6月沒有賣出股票。
+
+相較之下，鄭小姐的丈夫去年才開始投資台股，主要買進半導體個股及0050。她回憶，今年10月比較投資績效時，丈夫投資報酬率達50%以上，她持有的韓股當時則虧損逾20%。儘管投資期間與標的不同，台股成長走勢仍讓她印象深刻，這段經驗也讓她對台股及ETF產生更濃厚的興趣。
+
+鄭小姐指出，韓股漲得飛快、跌幅也深，台股則給她相對穩定成長的印象。不過，台韓股市的半導體及科技業占比都很高，似乎對全球科技股走勢相當敏感，她不認為哪個市場絕對比較穩定，而是希望透過投資2個市場拓展投資機會。
+
+台灣的投資文化也讓鄭小姐印象深刻，她說，雖然韓國散戶對股市的關注度也高，但在台灣，從夫家長輩到公司同事，各年齡層都有投資股票的人，股票投資已成為台灣不分世代的日常資產管理方式。
+
+鄭小姐也觀察，近年包括台積電在內的台灣企業在韓國知名度與受關注度都提升，雖然身邊韓國朋友尚未有人投資台股或台積電ADR，但得知她開始投資台股後，朋友反而以近期韓股表現作比較，認為投資台股可能比較好。
+
+元大證券指出，根據韓國集保院（KSD）結算交割數據，韓國投資人交易台股的月均成交金額，已從2020年的15億韓元攀升至今年的519億韓元（約新台幣12.8億元），大幅成長34.6倍；截至今年10月底，透過KSD託管的台股金額更達4.9億美元（約新台幣162億元），約為2024年10月1318萬美元的37倍。
+
+若觀察韓國民眾投入海外股市的資金比重，仍以美股占比高達95%居冠，但其中不乏借道美股布局台灣龍頭企業的資金。元大證券統計，今年10月底韓國投資人持有台積電ADR金額達16億美元（約新台幣529.1億元），較去年同期大增45%。
+
+這股投資熱潮，正反映AI浪潮以台灣供應鏈為核心、吸引韓國散戶高度關注的趨勢。元大證券資料顯示，韓國元大證券客戶的台股投資標的，即以台積電、聯發科、奇鋐、台光電、金像電等AI及半導體概念股為主。
+
+大學時期就來台求學的30歲香港人李先生觀察，香港很早就可進行零股交易，身邊香港朋友很早就接觸股票；反觀他在台灣讀大學時，買股門檻較高，同學間也較少討論股票，直到開放盤中零股交易才方便許多。
+
+李先生在進一步了解台灣半導體產業後，對AI、台灣晶片產業及經濟發展深具信心，因此自2年前開始投資台股，以0050為大宗，另也買進元大高股息（0056）及半導體個股。尤其輝達（NVIDIA）執行長黃仁勳頻繁訪台，更讓他看好台灣在全球科技產業的地位。
+
+近期台股跌幅較重，李先生坦言，多少會有點緊張，但基於對台股及半導體產業基本面的信心，仍逢低分批買進。
+
+他指出，相較台股今年爆發性成長，港股表現不佳，主要受中國經濟拖累，加上中國投資人可直接透過上海、深圳股市投資中國企業，港股流動性也隨之下降。像他半年前看好AI行情買進香港科技類ETF，沒想到跌幅相當大，最後只能認賠出場，而台股投資報酬率則好太多；以半導體類股為例，即使台股上漲，港股仍可能走跌。
+
+李先生表示，香港近年無論股市或實體消費表現都不理想，許多香港人都知道台股近年大漲、表現超越港股，「我覺得香港人多半是羨慕」。
+
+談及台股潛在隱憂，Ken指出，他已在台灣生活多年，目前不打算回日本，但台灣始終存在戰爭風險；他也擔心台灣發展過度偏重科技業，一旦產業遭遇逆風，可能衝擊整體經濟及股市，目前他正考慮投資其他市場或金融商品，以分散投資風險。
+
+鄭小姐表示，台灣股市的主要風險之一，就是中國與台灣的地緣政治風險，台股很難完全避免兩岸關係變化帶來的影響，就像北韓發射飛彈或南北韓局勢升溫時，也可能牽動韓國金融市場，不過，她對這類地緣政治風險並不陌生，目前也未對她投資台股造成太大負擔。
+
+相較之下，她更留意台韓股市對半導體及科技產業的高度依賴，以及全球科技股走勢、AI產業發展、美國經濟及貿易政策的影響，未來她仍計劃持續定期投資0050。
+
+李先生也擔憂台灣對戰爭的應變準備不夠完整，且海底電纜遭破壞恐影響對外通訊及科技業發展，地震風險也可能影響半導體精密儀器。
+
+此外，李先生也密切關注美國AI及關稅等政策對台灣半導體產業的影響，他指出，儘管台股基本面很強，但股民情緒還是會受美股波動影響，他也不例外，「我跟大家都在同一條船上，要讀懂台灣股市的話，一定要跟台灣人用一樣的角度來看」。（編輯：潘羿菁）1151213
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=800&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+> 原文出處：[外國人也瘋全民買股運動　在台日韓港人看台股魅力](https://www.cna.com.tw/news/afe/202612130018.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準

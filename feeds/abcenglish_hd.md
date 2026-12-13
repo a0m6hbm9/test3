@@ -40,7 +40,7 @@ Both Australia and New Zealand will be left to count the cost of a gruelling dra
 ---
 ### Governor-general posts first photos of Helen Haines since alleged attack
 
-*2026-12-13 08:41｜標籤：Federal Government、Community and Society*
+*2026-12-13 08:41｜標籤：Health、Community and Society、Federal Government*
 
 A post on Governor-General Sam Mostyn's social media account said she had spent some time with Helen Haines and her husband Phil on Sunday afternoon.
 
