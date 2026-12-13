@@ -147,6 +147,10 @@ def validate(feeds_dir):
         if n_items == 0:
             print(f"FAIL {stem}: 冇任何 item")
             bad.add(base)
+        if n_items > 50:
+            # 每個 feed（省流／高清）上限 50 篇（用戶 2026-12-13 定版，由 100 收窄）
+            print(f"FAIL {stem}: 超過 50 篇上限（{n_items} 篇）")
+            bad.add(base)
     return bad, stats
 
 

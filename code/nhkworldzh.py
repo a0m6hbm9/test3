@@ -12,7 +12,7 @@
     python3 nhkworldzh.py
 
 環境變數：
-    MAX_ITEMS    最多輸出幾多篇（預設 100）
+    MAX_ITEMS    最多輸出幾多篇（預設 50）
     TIMEOUT      單一 HTTP 請求逾時秒數（預設 30）
     MAX_RETRIES  每個請求最多重試幾多次（預設 3）
     RSS_WORKERS  worker threads 數目覆蓋（預設自動：free-threaded build 用最多 8 條）
@@ -105,7 +105,7 @@ LOG_FILE = os.environ.get("LOG_FILE", os.path.join(os.path.dirname(os.path.abspa
 HTTP_CACHE_DB = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", 'nhkworldzh' + ".httpcache")
 STATE_DB = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", 'nhkworldzh' + ".state.sqlite3")
 
-MAX_ITEMS = int(os.environ.get("MAX_ITEMS", '100'))
+MAX_ITEMS = int(os.environ.get("MAX_ITEMS", '50'))
 HTTP2 = True
 TIMEOUT = float(os.environ.get("TIMEOUT", '30'))
 MAX_RETRIES = int(os.environ.get("MAX_RETRIES", "3"))
@@ -214,6 +214,7 @@ def atomic_write(path, text):
 
 
 SITEMAP_URLS = ['https://www3.nhk.or.jp/nhkworld/data/zh/news/sitemap.xml', 'https://www3.nhk.or.jp/nhkworld/data/zt/news/sitemap.xml']
+SITEMAP_LIST_URLS = []
 SITEMAP_CHILD_PATTERN = ''
 LINK_PATTERN = 'nhk\\.or\\.jp/nhkworld/(zh|zt)/news/\\d{8}'
 EXCLUDE_KEYWORDS = []
@@ -223,7 +224,7 @@ REVERSE_SITEMAP = False
 
 
 async def fetch_items(client):
-    return await _fetch_sitemap_impl(CTX, client, SITEMAP_URLS, SITEMAP_CHILD_PATTERN, LINK_PATTERN, EXCLUDE_KEYWORDS, MAX_SITEMAP_FILES, SORT_POSTS, REVERSE_SITEMAP)
+    return await _fetch_sitemap_impl(CTX, client, SITEMAP_URLS, SITEMAP_CHILD_PATTERN, LINK_PATTERN, EXCLUDE_KEYWORDS, MAX_SITEMAP_FILES, SORT_POSTS, REVERSE_SITEMAP, list_urls=SITEMAP_LIST_URLS)
 
 
 

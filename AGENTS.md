@@ -327,3 +327,27 @@ python3 -m unittest discover -s code/tests -v  # 回歸測試（喺 code/tests/�
   strip_image_transforms、`feed_clean` timedelta）。
 - `asyncio.gather` 三處（圖片處理／worker／watchout）全部有 semaphore 限流，保留；
   `fetch_watchout` 補返 exception log（之前靜默丟棄）。回歸測試 81 個（新增 19 個）。
+
+## 50 篇上限＋分類頁＋CDATA＋MD 圖說（2026-12-13 追加）
+
+- 每個 feed（省流／高清兩個版本）上限由 100 篇收窄做 **50 篇**：61 個 `CONFIGS`
+  嘅 `default_items` 全部改 50（template `MAX_ITEMS` 預設跟住變），`_engine.Ctx`
+  預設同步；`validate_feeds` 新增 >50 篇即 FAIL 閘門（轉型期舊檔由 revert-bad
+  處理，CI 嗰步係 warning-only，唔會殺成輪）。
+- 8world 只收 `www.8world.com`：`_engine._drop_vibes_items` 按 host 硬剔
+  `vibes.8world.com`（list 模式本來已有 `vibes` exclude keyword，雙重保險）；
+  分類頁補齊 `realtime`、`singapore`、`southeast-asia`。
+- 分類頁覆蓋：ptsnews（category 4／1／7）、rthkch（latest-news／local／greater-china）
+  係 sitemap 模式，加咗 `list_urls`；`fetch_sitemap` 新增 `list_urls` 補充參數
+  （sitemap 排前面，分類頁補充未收錄嘅，經 `_collect_list_links`），template
+  `SITEMAP_LIST_URLS` delegate 同步。其他 sitemap 源 `list_urls` 預設空、行為不變。
+- Atom `content`／`summary`／`title` 轉 CDATA：`_engine._atom_cdata` 喺 `run()`
+  寫檔前還原一次 feedgen 轉義再包 CDATA（payload 內 `]]>` 拆段），raw XML 直接
+  讀到中文＋HTML，解析結果不變；`clean_feeds` 本來已識處理 CDATA 段。
+- MD 圖片 alt 顯示（跨 GitHub／GitLab／Codeberg／Forgejo）：有 alt 嘅圖改出
+  HTML `<div align="center"><img src alt></div>`＋可見圖說
+  `<p align="center"><em>alt</em></p>`；冇 alt 維持 `![](url)` 空 alt（唔 invent）。
+  只用 div／p／img／em＋align，唔用 figure／figcaption／class／id／style（GitHub
+  會剝嗰啲，Ghost `kg-*` class 嗰套搬唔過嚟；最差情況平台剝走 align，圖同圖說照顯示）。
+  `clean_feeds` 同步識 HTML 圖行＋圖說行（去重／junk／ad 分類同 MD 語法行一致）。
+- 回歸測試 91 個（新增 10 個）。

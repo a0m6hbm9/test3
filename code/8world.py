@@ -12,7 +12,7 @@
     python3 8world.py
 
 環境變數：
-    MAX_ITEMS    最多輸出幾多篇（預設 100）
+    MAX_ITEMS    最多輸出幾多篇（預設 50）
     TIMEOUT      單一 HTTP 請求逾時秒數（預設 40）
     MAX_RETRIES  每個請求最多重試幾多次（預設 3）
     RSS_WORKERS  worker threads 數目覆蓋（預設自動：free-threaded build 用最多 8 條）
@@ -104,7 +104,7 @@ LOG_FILE = os.environ.get("LOG_FILE", os.path.join(os.path.dirname(os.path.abspa
 HTTP_CACHE_DB = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", '8world' + ".httpcache")
 STATE_DB = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", '8world' + ".state.sqlite3")
 
-MAX_ITEMS = int(os.environ.get("MAX_ITEMS", '100'))
+MAX_ITEMS = int(os.environ.get("MAX_ITEMS", '50'))
 HTTP2 = True
 TIMEOUT = float(os.environ.get("TIMEOUT", '40'))
 MAX_RETRIES = int(os.environ.get("MAX_RETRIES", "3"))
@@ -212,7 +212,7 @@ def atomic_write(path, text):
 
 
 
-LIST_URLS = ['https://www.8world.com/singapore', 'https://www.8world.com/world', 'https://www.8world.com/malaysia', 'https://www.8world.com/asia', 'https://www.8world.com/china', 'https://www.8world.com/business', 'https://www.8world.com/sports', 'https://www.8world.com/lifestyle', 'https://www.8world.com/entertainment']
+LIST_URLS = ['https://www.8world.com/realtime', 'https://www.8world.com/singapore', 'https://www.8world.com/southeast-asia', 'https://www.8world.com/world', 'https://www.8world.com/malaysia', 'https://www.8world.com/asia', 'https://www.8world.com/china', 'https://www.8world.com/business', 'https://www.8world.com/sports', 'https://www.8world.com/lifestyle', 'https://www.8world.com/entertainment']
 LIST_LINK_PATTERN = '8world\\.com/[a-z-]+/[^/"\\s]+-\\d+$'
 EXCLUDE_KEYWORDS = ['/watch/', '/topic/', '/in-depth/', 'vibes', 'soyoung']
 

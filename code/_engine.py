@@ -52,7 +52,7 @@ class Ctx:
     output_hd_file: str = ""
     output_md_hd: str = ""
     state_db: str = ""
-    max_items: int = 100
+    max_items: int = 50
     timeout: float = 30.0
     max_retries: int = 3
     retry_backoff: float = 2.0
@@ -914,6 +914,31 @@ def attribution_footer(ctx, link):
     return "".join(parts)
 
 
+_ATOM_TEXT_ELEM_RE = re.compile(r"<(content|summary|title)(\b[^>]*)?>(.*?)</\1>", re.S)
+
+
+def _atom_cdata(xml_text):
+    # feedgen 預設將 content/title/summary 轉義做 &lt;p&gt; 咁，raw XML 入面中文要撳大先睇得明；
+    # 轉做 CDATA（還原一次轉義）之後 raw 檔直接讀到 HTML＋中文，reader 解析結果完全一樣。
+    # payload 入面嘅 ]]> 要拆段（]]]]><![CDATA[>）先唔會穿爆 CDATA。
+    def _repl(m):
+        payload = html_mod.unescape(m.group(3)).replace("]]>", "]]]]><![CDATA[>")
+        return "<" + m.group(1) + (m.group(2) or "") + "><![CDATA[" + payload + "]]></" + m.group(1) + ">"
+
+    return _ATOM_TEXT_ELEM_RE.sub(_repl, xml_text)
+
+
+def _drop_vibes_items(ctx, items):
+    # 8world 只做 www.8world.com：vibes.8world.com 內容唔入我哋 feeds（雙重保險：
+    # list 模式 exclude_keywords 已有 'vibes'，呢度再按 host 硬剔，來源改版都穿唔過）
+    if ctx.slug != "8world":
+        return items
+    kept = [it for it in items if urlsplit(it.get("link") or "").netloc != "vibes.8world.com"]
+    if len(kept) != len(items):
+        ctx.log("🧹", f"剔除 {len(items) - len(kept)} 篇 vibes.8world.com 文章（8world 只收 www）")
+    return kept
+
+
 def latest_pub(items):
     stamps = [it["published"] for it in items if it["published"] and it["published"].tzinfo is not None]
     return max(stamps) if stamps else datetime.now(timezone.utc)
@@ -999,8 +1024,16 @@ def build_markdown(ctx, items, hd=False):
                     if img_src.startswith("http"):
                         alt_txt = " ".join(re.sub(r"[\[\]]", "", (el.get("alt") or "").strip()).split())
                         lines.append("")
-                        # 冇 alt 就唔好加字：出空 alt（![](url)），唔好invent「圖片」呢類假替代文字
-                        lines.append("![" + alt_txt + "](" + md_url_encode(img_src) + ")")
+                        if alt_txt:
+                            # 有 alt：用 HTML 出圖＋可見圖說（GitHub 原生 div/p align 寫法；
+                            # Ghost 嘅 figure/figcaption/class 會俾 GitHub 剝走，唔抄）
+                            lines.append('<div align="center"><img src="' + md_url_encode(img_src)
+                                         + '" alt="' + html_mod.escape(alt_txt, quote=True) + '"></div>')
+                            lines.append("")
+                            lines.append('<p align="center"><em>' + html_mod.escape(alt_txt) + "</em></p>")
+                        else:
+                            # 冇 alt 就唔好加字：出空 alt（![](url)），唔好invent「圖片」呢類假替代文字
+                            lines.append("![](" + md_url_encode(img_src) + ")")
                 else:
                     text = clean_text_line(el.get_text(" ", strip=True))
                     if text and not is_junk_text(text):
@@ -1162,7 +1195,7 @@ def run(ctx, fetch_items_fn):
     deduped = dedupe_by_link(items)
     if len(deduped) != len(items):
         ctx.log("🧹", f"剔除 {len(items) - len(deduped)} 篇重複連結文章（同一 URL 只保留第一篇）")
-    items = deduped
+    items = _drop_vibes_items(ctx, deduped)
     if not items:
         ctx.log("❌", "完全抓唔到任何文章，不寫出檔案")
         return 2
@@ -1200,12 +1233,12 @@ def run(ctx, fetch_items_fn):
         ctx.log("🔍", f"8world build 前含摘要標籤：{sum(1 for it in items if '本摘要由AI辅助生成，仅供参考' in (it.get('content_html') or ''))} 篇")
     entry_updates = compute_entry_updates(ctx, items)
     fg = build_feed(ctx, list(reversed(items)))
-    xml_text = fg.atom_str(pretty=True).decode("utf-8")
+    xml_text = _atom_cdata(fg.atom_str(pretty=True).decode("utf-8"))
     atomic_write_text(ctx.output_file, xml_text)
     size = os.path.getsize(ctx.output_file)
     atomic_write_text(ctx.output_md, build_markdown(ctx, items))
     fg_hd = build_feed(ctx, list(reversed(items)), hd=True)
-    xml_hd = fg_hd.atom_str(pretty=True).decode("utf-8")
+    xml_hd = _atom_cdata(fg_hd.atom_str(pretty=True).decode("utf-8"))
     atomic_write_text(ctx.output_hd_file, xml_hd)
     atomic_write_text(ctx.output_md_hd, build_markdown(ctx, items, hd=True))
     elapsed = (datetime.now() - started).total_seconds()
@@ -1373,7 +1406,7 @@ async def _load_sitemap(ctx, client, url):
     return _extract_sitemap_entries(resp.content.decode("utf-8", "replace"))
 
 
-async def fetch_sitemap(ctx, client, sitemap_urls, sitemap_child_pattern, link_pattern, exclude_keywords, max_sitemap_files, sort_posts, reverse_sitemap):
+async def fetch_sitemap(ctx, client, sitemap_urls, sitemap_child_pattern, link_pattern, exclude_keywords, max_sitemap_files, sort_posts, reverse_sitemap, list_urls=()):
     max_sitemap_files = int(os.environ.get("max_sitemap_files", str(max_sitemap_files)))
     posts = {}
     files_used = 0
@@ -1453,6 +1486,26 @@ async def fetch_sitemap(ctx, client, sitemap_urls, sitemap_child_pattern, link_p
             ctx.log("⚠️", f"RSS 後備都失敗（{type(exc).__name__}: {exc}）")
     by_url = dict(ranked)
     by_url.update(fallback_pub)
+    if list_urls:
+        # 分類列表頁補充：sitemap 冇收錄／截斷咗嘅分類文章（例如 pts/rthk 分類頁）喺呢度補返，
+        # 排喺 sitemap 結果之後，唔搶 sitemap 篇數上限
+        have = set(links)
+        added = 0
+        for page_url in list_urls:
+            try:
+                resp = await _fetch(ctx, client, page_url)
+                resp.raise_for_status()
+            except Exception as exc:
+                ctx.log("⚠️", f"分類列表頁抓取失敗 {page_url}（{type(exc).__name__}: {exc}）")
+                continue
+            for _link in _collect_list_links(BeautifulSoup(resp.content, "lxml"), page_url, link_pattern, exclude_keywords):
+                if _link not in have:
+                    have.add(_link)
+                    links.append(_link)
+                    by_url.setdefault(_link, "")
+                    added += 1
+        if added:
+            ctx.log("📄", f"分類列表頁補充 {added} 篇（sitemap 冇收錄）")
     return [make_item(ctx, "", url, parse_date(by_url.get(url, ""))) for url in links[:ctx.max_items]]
 
 

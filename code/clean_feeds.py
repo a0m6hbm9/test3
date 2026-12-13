@@ -60,6 +60,8 @@ FEEDS_DIR = os.path.join(ROOT, "feeds")
 
 META_LINE_RE = re.compile(r"^\*([^*]+)\*$")
 IMG_LINE_RE = re.compile(r"^!\[([^\]]*)\]\((.+)\)$")
+_HTML_IMG_RE = re.compile(r'<img\s+src="([^"]+)"(?:\s+alt="([^"]*)")?')
+_CAPTION_PREFIX = '<p align="center"><em>'
 ATTR_LINE_RE = re.compile(r"^> 原文出處：")
 CONTENT_RE = re.compile(r"(<content:encoded>)(.*?)(</content:encoded>)", re.S)
 ATOM_CONTENT_RE = re.compile(r"(<content type=\"html\">)(.*?)(</content>)", re.S)
@@ -146,29 +148,58 @@ def _clean_article_lines(slug, lines, drop_srcs, drop_texts=frozenset()):
         if not line.strip():
             out.append(line)
             continue
-        if line.startswith(IMAGE_LINE_PREFIX):
-            m = IMG_LINE_RE.match(line)
-            if m:
-                _alt = "" if m.group(1) == "圖片" else m.group(1)
-                line = "![" + _alt + "](" + md_url_encode(repair_malformed_url(m.group(2).strip())) + ")"
-                src = real_src(m.group(2))
-                ident = img_identity(m.group(2))
+        if line.startswith(IMAGE_LINE_PREFIX) or "<img" in line:
+            _hm = _HTML_IMG_RE.search(line)
+            if _hm:
+                # HTML 圖片行（build_markdown 新格式：有 alt 先出 div/img；圖說行另外原樣保留）
+                _src_raw = _hm.group(1).strip()
+                _alt = " ".join(html_mod.unescape(_hm.group(2) or "").split())
+                if _alt == "圖片":
+                    _alt = ""
+                _enc = md_url_encode(repair_malformed_url(_src_raw))
+                if _alt:
+                    line = ('<div align="center"><img src="' + _enc + '" alt="'
+                            + html_mod.escape(_alt, quote=True) + '"></div>')
+                else:
+                    line = "![](" + _enc + ")"
+                src = real_src(_src_raw)
+                ident = img_identity(_src_raw)
                 if ident in seen_img_ids:
                     continue
                 seen_img_ids.add(ident)
-                verdict = classify(slug, "img", m.group(2)) if src else "keep"
+                verdict = classify(slug, "img", _src_raw) if src else "keep"
                 if src and (verdict == "junk" or src in drop_srcs):
                     continue
                 if verdict == "ad":
                     if line not in ads:
                         ads.append(line)
                     continue
+            else:
+                m = IMG_LINE_RE.match(line)
+                if m:
+                    _alt = "" if m.group(1) == "圖片" else m.group(1)
+                    line = "![" + _alt + "](" + md_url_encode(repair_malformed_url(m.group(2).strip())) + ")"
+                    src = real_src(m.group(2))
+                    ident = img_identity(m.group(2))
+                    if ident in seen_img_ids:
+                        continue
+                    seen_img_ids.add(ident)
+                    verdict = classify(slug, "img", m.group(2)) if src else "keep"
+                    if src and (verdict == "junk" or src in drop_srcs):
+                        continue
+                    if verdict == "ad":
+                        if line not in ads:
+                            ads.append(line)
+                        continue
             out.append(line)
         else:
             stripped = line.strip()
             _tt = _title_text(stripped)
             if _tt is not None:
                 out.append("### " + _clean_t(slug, _tt))
+                continue
+            if stripped.startswith(_CAPTION_PREFIX):
+                out.append(line)  # 圖片圖說行（HTML）原樣保留，唔好俾 clean_text_line 剝走標籤變裸文字
                 continue
             if META_LINE_RE.match(stripped):
                 fixed = unescape_text_deep(stripped)
@@ -249,7 +280,7 @@ def _article_has_substance(lines):
             break
         if META_LINE_RE.match(s):
             continue
-        if s.startswith("!["):
+        if s.startswith("![") or "<img" in s:
             has_img = True
             continue
         texts.append(s)

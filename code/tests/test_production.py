@@ -1517,5 +1517,176 @@ class ValidateStrengthenedTests(unittest.TestCase):
             self.assertEqual(bad, {"demo"})
 
 
+class MdAltHtmlTests(unittest.TestCase):
+    def test_build_markdown_emits_html_img_with_visible_caption(self):
+        # 有 alt：MD 用 HTML <img alt> + 可見圖說行（GitHub 原生 div/p align 寫法，
+        # 唔用 Ghost figure/figcaption/class——GitHub 會剝走嗰啲）
+        item = {"title": "T", "link": "https://e.com/1", "published": None, "author": "",
+                "content_html": '<p>正文內容文字，夠長用來測試。</p>'
+                                '<p><img src="https://e.com/a.jpg" alt="圖片說明文字"></p>',
+                "summary": ""}
+        md = generated.build_markdown([item])
+        self.assertIn('<img src="https://e.com/a.jpg" alt="圖片說明文字">', md)
+        self.assertIn("圖片說明文字", md)
+        self.assertNotIn("![圖片說明文字](", md)
+
+    def test_build_markdown_no_alt_stays_empty_md_image(self):
+        item = {"title": "T", "link": "https://e.com/1", "published": None, "author": "",
+                "content_html": '<p><img src="https://e.com/a.jpg"></p>',
+                "summary": ""}
+        md = generated.build_markdown([item])
+        self.assertIn("![](https://e.com/a.jpg)", md)
+        self.assertNotIn("![圖片](", md)
+
+    def test_clean_feeds_preserves_html_img_and_caption(self):
+        try:
+            import clean_feeds
+        except Exception:
+            self.skipTest("clean_feeds import failed")
+        lines = ["### T", "",
+                 '<div align="center"><img src="https://e.com/a.jpg" alt="圖片說明文字"></div>', "",
+                 '<p align="center"><em>圖片說明文字</em></p>', "",
+                 '<div align="center"><img src="https://e.com/a.jpg" alt="圖片說明文字"></div>', "",
+                 "> 原文出處：[T](https://e.com/1)｜授權：CC"]
+        out = clean_feeds._clean_article_lines("demo", lines, frozenset())
+        joined = "\n".join(out)
+        self.assertIn('<img src="https://e.com/a.jpg" alt="圖片說明文字">', joined)
+        self.assertIn("<em>圖片說明文字</em>", joined)
+        self.assertEqual(joined.count("https://e.com/a.jpg"), 1)  # 重複圖只留第一張
+
+
+class CdataTests(unittest.TestCase):
+    def test_atom_cdata_unescapes_content_and_preserves_chinese(self):
+        try:
+            import _engine
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        import xml.etree.ElementTree as ET
+        raw = ('<feed xmlns="http://www.w3.org/2005/Atom"><title>中文 &amp; 標題</title>'
+               '<entry><title>中文標題</title><summary>摘要&lt;文字&gt;</summary>'
+               '<content type="html">&lt;p&gt;中文內容 &amp; 字&lt;/p&gt;'
+               '&lt;p&gt;含 ]]&gt; 矛盾字串&lt;/p&gt;</content></entry></feed>')
+        out = _engine._atom_cdata(raw)
+        self.assertIn("<![CDATA[<p>中文內容 & 字</p>", out)
+        self.assertNotIn("&lt;p&gt;", out)
+        self.assertIn("]]]]><![CDATA[>", out)  # ]]> 要拆段，唔可以穿爆 CDATA
+        root = ET.fromstring(out.encode())
+        ns = {"a": "http://www.w3.org/2005/Atom"}
+        content = root.findtext("a:entry/a:content", namespaces=ns)
+        self.assertEqual(content, "<p>中文內容 & 字</p><p>含 ]]> 矛盾字串</p>")
+        self.assertEqual(root.findtext("a:title", namespaces=ns), "中文 & 標題")
+
+
+class VibesGuardTests(unittest.TestCase):
+    def test_8world_drops_vibes_subdomain_only(self):
+        try:
+            import _engine
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        ctx = _engine.Ctx(slug="8world", source="S", site_name="", source_url="https://www.8world.com",
+                          license="x", log_fn=lambda i, m: None)
+        items = [{"link": "https://vibes.8world.com/news/a-1"},
+                 {"link": "https://www.8world.com/news/b-2"},
+                 {"link": "https://www.8world.com/singapore/c-3"}]
+        kept = _engine._drop_vibes_items(ctx, items)
+        self.assertEqual([i["link"] for i in kept],
+                         ["https://www.8world.com/news/b-2", "https://www.8world.com/singapore/c-3"])
+        ctx2 = _engine.Ctx(slug="demo", source="S", site_name="", source_url="https://e.com",
+                           license="x", log_fn=lambda i, m: None)
+        self.assertEqual(len(_engine._drop_vibes_items(ctx2, items)), 3)  # 其他源唔受影響
+
+
+class CategoryConfigTests(unittest.TestCase):
+    def test_common_categories_present(self):
+        import _gen
+        by_slug = {c["slug"]: c for c in _gen.CONFIGS}
+        self.assertTrue({"https://www.8world.com/realtime",
+                         "https://www.8world.com/singapore",
+                         "https://www.8world.com/southeast-asia"} <= set(by_slug["8world"]["list_urls"]))
+        self.assertTrue({"https://news.pts.org.tw/category/4",
+                         "https://news.pts.org.tw/category/1",
+                         "https://news.pts.org.tw/category/7"} <= set(by_slug["ptsnews"].get("list_urls", [])))
+        self.assertTrue({"https://news.rthk.hk/rthk/ch/latest-news.htm",
+                         "https://news.rthk.hk/rthk/ch/latest-news/local.htm",
+                         "https://news.rthk.hk/rthk/ch/latest-news/greater-china.htm"}
+                        <= set(by_slug["rthkch"].get("list_urls", [])))
+
+
+class MaxItems50Tests(unittest.TestCase):
+    def test_all_configs_default_50(self):
+        import _gen
+        bad = [c["slug"] for c in _gen.CONFIGS if c.get("default_items") != 50]
+        self.assertEqual(bad, [])
+
+    def test_engine_ctx_default_50(self):
+        try:
+            import _engine
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        ctx = _engine.Ctx(slug="demo", source="S", site_name="", source_url="", license="")
+        self.assertEqual(ctx.max_items, 50)
+
+    def test_validator_flags_over_50_entries(self):
+        entries = "".join(
+            f'<entry><id>https://e.com/{i}</id><title>標題{i}</title>'
+            f'<link href="https://e.com/{i}"/>'
+            '<published>2026-12-09T01:02:03+00:00</published>'
+            '<updated>2026-12-09T01:02:03+00:00</updated>'
+            '<content type="html">&lt;p&gt;x&lt;/p&gt;</content></entry>' for i in range(51))
+        atom = ('<?xml version="1.0" encoding="UTF-8"?>'
+                '<feed xmlns="http://www.w3.org/2005/Atom"><title>T</title><id>https://e.com/</id>'
+                '<link href="https://e.com/"/><updated>2026-12-09T01:02:03+00:00</updated>'
+                '<icon>https://external-content.duckduckgo.com/ip3/e.com.ico</icon>'
+                + entries + "</feed>")
+        md = "".join(f"### 標題{i}\n" for i in range(51))
+        with tempfile.TemporaryDirectory() as d:
+            for stem in ("demo", "demo_hd"):
+                with open(os.path.join(d, stem + ".xml"), "w", encoding="utf-8") as fh:
+                    fh.write(atom)
+                with open(os.path.join(d, stem + ".md"), "w", encoding="utf-8") as fh:
+                    fh.write(md)
+            bad, _ = validate_feeds.validate(d)
+            self.assertEqual(bad, {"demo"})  # 超過 50 篇上限即 FAIL
+
+
+class SitemapListSupplementTests(unittest.TestCase):
+    def test_sitemap_supplemented_by_category_list_pages(self):
+        try:
+            import _engine
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        import asyncio
+
+        class Resp:
+            def __init__(self, body):
+                self.content = body.encode()
+                self.text = body
+                self.status_code = 200
+                self.extensions = {}
+                self.headers = {}
+
+            def raise_for_status(self):
+                pass
+
+        sitemap = ('<urlset><url><loc>https://e.com/article/1</loc>'
+                   '<lastmod>2026-12-12</lastmod></url></urlset>')
+        list_html = '<html><body><article><a href="https://e.com/article/2">第二篇</a></article></body></html>'
+
+        class FakeC:
+            async def get(self, url, headers=None, **kw):
+                if "sitemap" in url:
+                    return Resp(sitemap)
+                return Resp(list_html)
+
+        ctx = _engine.Ctx(slug="demo", source="S", site_name="", source_url="https://e.com",
+                          license="x", max_items=10, max_retries=1, retry_backoff=0.01,
+                          log_fn=lambda i, m: None)
+        items = asyncio.run(_engine.fetch_sitemap(
+            ctx, FakeC(), ["https://e.com/sitemap.xml"], "", r"e\.com/article/\d+", [],
+            2, True, False, list_urls=["https://e.com/category/1"]))
+        links = [i["link"] for i in items]
+        self.assertEqual(links, ["https://e.com/article/1", "https://e.com/article/2"])
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
