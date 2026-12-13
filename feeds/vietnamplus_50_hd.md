@@ -604,6 +604,22 @@
 
 
 ---
+### 越美促进航空、物流、旅游领域合作
+
+*2026-12-14 03:52｜更新：2026-12-14 04:00｜Vietnam+ (VietnamPlus)*
+
+越通社特派记者报道，当地时间12月13日上午，越共中央总书记、国家主席苏林在美国迈阿密市会见了美国FedEx、Golding Brothers Partners、Atlas Air Worldwide、FTAI Aviation等集团领导。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURl0oOk8whT4cQZZLh8ZEGnf5nd2IS8hdJ6Iw7Zbmqdps98-HdJwVdIhkoLnzzkE6RXMyJpeyILZQRNsqDb5ylRyNAusu1esiEAGPxPnGWffEWRq4_CuS7qnmhg4kmxfRvLpc15Tuziap_4zP6DaiV9PFrB33oIc4iXtFDcdG15yCly-FtA6RQBKUilY1G-mx2Cg%2Fvnanet_potal-doan-dai-bieu-thanh-pho-ha-noi-trao-doi-kinh-nghiem-hoat-dong-dan-cu-va-quan-tri-do-thi-tai-new-zealand-9215979-3.jpg.avif&q=75" alt="河内市代表团和越南驻新西兰大使馆代表合影。图自越通社"></div><p align="center"><em>河内市代表团和越南驻新西兰大使馆代表合影。图自越通社</em></p>
+
+12月10日至11日，在对澳大利亚和新西兰进行工作访问期间，由河内市委员、专职国会代表团副团长陈清河率领的河内市代表团分别与越南驻新西兰大使馆、新西兰创意总部（Creative HQ）和惠灵顿市议会举行工作会谈，就民选机构的组织与运作、数字化转型和城市治理等议题交流经验，并促进河内与惠灵顿两座首都的交流合作。
+
+標籤：越共中央总书记、国家主席苏林、美国大型集团、美国企业、越美、CPTPP、NQ 59、HNNG 33_2、NQ10
+
+> 原文出處：[越美促进航空、物流、旅游领域合作](https://zh.vietnamplus.vn/article-post272548.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 同塔省拓展海洋经济发展空间
 
 *2026-12-13 09:58｜Vietnam+ (VietnamPlus)*
@@ -696,7 +712,7 @@
 
 贯彻落实越南共产党第十四次全国代表大会文件精神以及中央政治局2026年1月7日颁布的关于发展越南文化的第80-NQ/TW号决议，广宁将文化产业确定为重要增长动力，着力从单纯开发资源转向建设创意生态体系。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/C7MMHZ450-pVN3JsF5JXil8Yt3if3Wcv5MQqenCko3H60tts6sPJ70KG8fK3sGi_e2LsYA1V4XL05av0q9lcI1Ovwim4sjQf-yBlITSFd-CwnxwMiW9t5uxFzuOkpodioXBcGclguDNzam-04wfvJw/vnanet_potal-thanh-pho-ho-chi-minh-ruc-ro-dem-quoc-khanh-8998931.jpg.avif?w=1200&ssl=1&quality=75" alt="在胡志明市参观旅游的国际游客。图自越通社"></div><p align="center"><em>在胡志明市参观旅游的国际游客。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FC7MMHZ450-pVN3JsF5JXil8Yt3if3Wcv5MQqenCko3H60tts6sPJ70KG8fK3sGi_e2LsYA1V4XL05av0q9lcI1Ovwim4sjQf-yBlITSFd-CwnxwMiW9t5uxFzuOkpodioXBcGclguDNzam-04wfvJw%2Fvnanet_potal-thanh-pho-ho-chi-minh-ruc-ro-dem-quoc-khanh-8998931.jpg.avif&q=75" alt="在胡志明市参观旅游的国际游客。图自越通社"></div><p align="center"><em>在胡志明市参观旅游的国际游客。图自越通社</em></p>
 
 胡志明市：串联客流 打造多元节庆体验空间
 
@@ -732,7 +748,7 @@
 
 凭借独特的洞穴资源、自然景观和当地文化特色，广治省山区金富乡正积极应用数字技术推广旅游目的地、吸引游客并吸引投资。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/C7MMHZ450-pVN3JsF5JXil8Yt3if3Wcv5MQqenCko3H60tts6sPJ70KG8fK3sGi_e2LsYA1V4XL05av0q9lcI1Ovwim4sjQf-yBlITSFd-CwnxwMiW9t5uxFzuOkpodioXBcGclguDNzam-04wfvJw/vnanet_potal-thanh-pho-ho-chi-minh-ruc-ro-dem-quoc-khanh-8998931.jpg.avif?w=1200&ssl=1&quality=75" alt="在胡志明市参观旅游的国际游客。图自越通社"></div><p align="center"><em>在胡志明市参观旅游的国际游客。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FC7MMHZ450-pVN3JsF5JXil8Yt3if3Wcv5MQqenCko3H60tts6sPJ70KG8fK3sGi_e2LsYA1V4XL05av0q9lcI1Ovwim4sjQf-yBlITSFd-CwnxwMiW9t5uxFzuOkpodioXBcGclguDNzam-04wfvJw%2Fvnanet_potal-thanh-pho-ho-chi-minh-ruc-ro-dem-quoc-khanh-8998931.jpg.avif&q=75" alt="在胡志明市参观旅游的国际游客。图自越通社"></div><p align="center"><em>在胡志明市参观旅游的国际游客。图自越通社</em></p>
 
 胡志明市：串联客流 打造多元节庆体验空间
 
@@ -768,7 +784,7 @@
 
 当地时间1月7日晚，越南文化体育与旅游部国家旅游局在印度西部马哈拉施特拉邦首府孟买市举办“越南旅游推介会”。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/C7MMHZ450-pVN3JsF5JXil8Yt3if3Wcv5MQqenCko3H60tts6sPJ70KG8fK3sGi_e2LsYA1V4XL05av0q9lcI1Ovwim4sjQf-yBlITSFd-CwnxwMiW9t5uxFzuOkpodioXBcGclguDNzam-04wfvJw/vnanet_potal-thanh-pho-ho-chi-minh-ruc-ro-dem-quoc-khanh-8998931.jpg.avif?w=1200&ssl=1&quality=75" alt="在胡志明市参观旅游的国际游客。图自越通社"></div><p align="center"><em>在胡志明市参观旅游的国际游客。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FC7MMHZ450-pVN3JsF5JXil8Yt3if3Wcv5MQqenCko3H60tts6sPJ70KG8fK3sGi_e2LsYA1V4XL05av0q9lcI1Ovwim4sjQf-yBlITSFd-CwnxwMiW9t5uxFzuOkpodioXBcGclguDNzam-04wfvJw%2Fvnanet_potal-thanh-pho-ho-chi-minh-ruc-ro-dem-quoc-khanh-8998931.jpg.avif&q=75" alt="在胡志明市参观旅游的国际游客。图自越通社"></div><p align="center"><em>在胡志明市参观旅游的国际游客。图自越通社</em></p>
 
 胡志明市：串联客流 打造多元节庆体验空间
 
@@ -845,19 +861,3 @@
 標籤：越南车手、国际拉力短道赛、2026年越南长山国际越野拉力短道赛、Nghị quyết 72、Sức khỏe、NQ 72
 
 > 原文出處：[越南车手在国际拉力短道赛中表现亮眼](https://zh.vietnamplus.vn/article-post272183.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 国际足联主席吉安尼·因凡蒂诺承诺全面支持越南足球发展
-
-*2026-12-03 11:31｜更新：2026-12-03 12:25｜Vietnam+ (VietnamPlus)*
-
-国际足联（FIFA）主席吉安尼·因凡蒂诺（Gianni Infantino）重申将继续陪伴并支持越南足球发展，同时同意研究关于在越南南部地区投资建设一座青少年足球学院的提议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk6ZuQtDC9Q657oTsbj7_iGAe6Sl7e4c0WfSE7OwK21JvRAQdtrbHnurakv7CYaJl9fEfr-jc2tr0_VEjhidRuR2tkEmT-WK66rqnYDthdp55eDHSMeDpXpsxW3-yYcx2_u6vNLBU-MNcK2mRjJTOO0I%2Fvnanet_potal-vo-co-truyen-viet-nam-nhip-cau-ket-noi-van-hoa-viet-nam-va-algeria-9124664-1.jpg.avif&q=75" alt="越南传统武术不仅是一项体育赛事，更展现了越南文化在数千公里之外的阿尔及利亚所焕发的生命力和传播力 图自越通社"></div><p align="center"><em>越南传统武术不仅是一项体育赛事，更展现了越南文化在数千公里之外的阿尔及利亚所焕发的生命力和传播力 图自越通社</em></p>
-
-10月30日至11月1日，在阿尔及利亚学习越南传统武术的学员参加了在布迈尔代斯省举行的比赛，角逐国家队入选资格。这不仅是一项体育赛事，更展现了越南文化在数千公里之外的阿尔及利亚所焕发的生命力和传播力。在这个越南侨民人数不多的国家，越南文化价值依然受到当地民众的欢迎和珍视，并得到传承。
-
-標籤：VFF、国际足联主席吉安尼·因凡蒂诺、越南足球协会、足球发展、Nghị quyết 72、Sức khỏe、NQ 72
-
-> 原文出處：[国际足联主席吉安尼·因凡蒂诺承诺全面支持越南足球发展](https://zh.vietnamplus.vn/article-post272036.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準

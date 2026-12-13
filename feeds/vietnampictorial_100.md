@@ -636,7 +636,7 @@
 
 据越通社特派记者报道，当地时间12月12日下午，越共中央总书记、国家主席苏林代表团一行抵达美国迈阿密，开始应美国总统唐纳德·J·特朗普的邀请出席2026年二十国集团（G20）峰会并开展双边活动。
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/813-11-57-19.png?w=800&ssl=1&quality=75" alt="2026年前11个月货物进出口总额增长 35.2%"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F813-11-57-19.png&q=75" alt="2026年前11个月货物进出口总额增长 35.2%"></div>
 
 2026年前11个月货物进出口总额增长 35.2%
 
@@ -1038,7 +1038,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F113-11-57-5.png&q=75" alt="越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程"></div><p align="center"><em>越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/813-11-57-19.png?w=800&ssl=1&quality=75" alt="2026年前11个月货物进出口总额增长 35.2%"></div><p align="center"><em>2026年前11个月货物进出口总额增长 35.2%</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F813-11-57-19.png&q=75" alt="2026年前11个月货物进出口总额增长 35.2%"></div><p align="center"><em>2026年前11个月货物进出口总额增长 35.2%</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F513-11-57-11.png&q=75" alt="越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章"></div><p align="center"><em>越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章</em></p>
 
@@ -1250,7 +1250,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/813-11-57-19.png?w=800&ssl=1&quality=75" alt="2026年前11个月货物进出口总额增长 35.2%"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F813-11-57-19.png&q=75" alt="2026年前11个月货物进出口总额增长 35.2%"></div>
 
 2026年前11个月货物进出口总额增长 35.2%
 
@@ -1944,7 +1944,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F26%2F126-15-4-9.jpg&q=75" alt="北方美食精华节：弘扬各地饮食文化"></div><p align="center"><em>北方美食精华节：弘扬各地饮食文化</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/10/30/3030-14-34-45.jpg?w=800&ssl=1&quality=75" alt="越南河粉"></div><p align="center"><em>越南河粉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F10%2F30%2F3030-14-34-45.jpg&q=75" alt="越南河粉"></div><p align="center"><em>越南河粉</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F22%2Fvna-potal-lien-hoan-van-hoa-am-thuc-quoc-te-nam-2026-917165922-14-3-41.jpg&q=75" alt="第十四届国际美食文化节：传播文化，缔结友谊"></div><p align="center"><em>第十四届国际美食文化节：传播文化，缔结友谊</em></p>
 
@@ -2112,13 +2112,13 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F06%2F36-9-1-35.png&q=75" alt="河内发挥老年人资源优势 发展银发经济"></div><p align="center"><em>河内发挥老年人资源优势 发展银发经济</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/04/94-0-6-26.jpg?w=800&ssl=1&quality=75" alt="2026年越南一乡一品节首次在胡志明市举办"></div><p align="center"><em>2026年越南一乡一品节首次在胡志明市举办</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F04%2F94-0-6-26.jpg&q=75" alt="2026年越南一乡一品节首次在胡志明市举办"></div><p align="center"><em>2026年越南一乡一品节首次在胡志明市举办</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F03%2F93-0-26-40.png&q=75" alt="真云-陵姑经济区吸引多个工业和港口基础设施大型项目"></div><p align="center"><em>真云-陵姑经济区吸引多个工业和港口基础设施大型项目</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F01%2F71-7-50-52.jpg&q=75" alt="越南速溶咖啡位居全球第一 加工果蔬出口强劲增长"></div><p align="center"><em>越南速溶咖啡位居全球第一 加工果蔬出口强劲增长</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/23/vna-potal-can-tho-trinh-dien-cong-nghe-tien-tien-trong-san-xuat-lua-chat-luong-cao-phat-thai-thap-917246623-8-58-6.jpg?w=800&ssl=1&quality=75" alt="第二届越南国际稻米产业节开幕"></div><p align="center"><em>第二届越南国际稻米产业节开幕</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F23%2Fvna-potal-can-tho-trinh-dien-cong-nghe-tien-tien-trong-san-xuat-lua-chat-luong-cao-phat-thai-thap-917246623-8-58-6.jpg&q=75" alt="第二届越南国际稻米产业节开幕"></div><p align="center"><em>第二届越南国际稻米产业节开幕</em></p>
 
 標籤：2026年越南OCOP产品节吸引逾30万人次 成交额近4000亿越盾
 
@@ -2508,7 +2508,7 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F12%2F1012-21-56-5.jpg&q=75" alt="北宁省加强与中国企业合作"></div><p align="center"><em>北宁省加强与中国企业合作</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F11%2F1211-22-11-56.jpg&q=75" alt="越中加强边境线和界碑管理保护协调配合"></div><p align="center"><em>越中加强边境线和界碑管理保护协调配合</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/11/1211-22-11-56.jpg?w=800&ssl=1&quality=75" alt="越中加强边境线和界碑管理保护协调配合"></div><p align="center"><em>越中加强边境线和界碑管理保护协调配合</em></p>
 
 標籤：越中鲜果供应链对接论坛为双方企业创造洽谈平台
 
@@ -2578,7 +2578,7 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F113-11-57-5.png&q=75" alt="越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程"></div><p align="center"><em>越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/813-11-57-19.png?w=800&ssl=1&quality=75" alt="2026年前11个月货物进出口总额增长 35.2%"></div><p align="center"><em>2026年前11个月货物进出口总额增长 35.2%</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F813-11-57-19.png&q=75" alt="2026年前11个月货物进出口总额增长 35.2%"></div><p align="center"><em>2026年前11个月货物进出口总额增长 35.2%</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F513-11-57-11.png&q=75" alt="越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章"></div><p align="center"><em>越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章</em></p>
 
@@ -2624,7 +2624,7 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F113-11-57-5.png&q=75" alt="越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程"></div><p align="center"><em>越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/813-11-57-19.png?w=800&ssl=1&quality=75" alt="2026年前11个月货物进出口总额增长 35.2%"></div><p align="center"><em>2026年前11个月货物进出口总额增长 35.2%</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F813-11-57-19.png&q=75" alt="2026年前11个月货物进出口总额增长 35.2%"></div><p align="center"><em>2026年前11个月货物进出口总额增长 35.2%</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F513-11-57-11.png&q=75" alt="越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章"></div><p align="center"><em>越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章</em></p>
 
@@ -2684,7 +2684,7 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/813-11-57-19.png?w=800&ssl=1&quality=75" alt="2026年前11个月货物进出口总额增长 35.2%"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F813-11-57-19.png&q=75" alt="2026年前11个月货物进出口总额增长 35.2%"></div>
 
 2026年前11个月货物进出口总额增长 35.2%
 
@@ -2840,7 +2840,7 @@ IMD世界竞争力中心主任阿图罗·布里斯(Arturo Bris)教授指出，�
 
 越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/813-11-57-19.png?w=800&ssl=1&quality=75" alt="2026年前11个月货物进出口总额增长 35.2%"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F813-11-57-19.png&q=75" alt="2026年前11个月货物进出口总额增长 35.2%"></div>
 
 2026年前11个月货物进出口总额增长 35.2%
 
@@ -3026,7 +3026,7 @@ IMD世界竞争力中心主任阿图罗·布里斯(Arturo Bris)教授指出，�
 
 越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/813-11-57-19.png?w=800&ssl=1&quality=75" alt="2026年前11个月货物进出口总额增长 35.2%"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F813-11-57-19.png&q=75" alt="2026年前11个月货物进出口总额增长 35.2%"></div>
 
 2026年前11个月货物进出口总额增长 35.2%
 
@@ -3090,7 +3090,7 @@ IMD世界竞争力中心主任阿图罗·布里斯(Arturo Bris)教授指出，�
 
 越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/813-11-57-19.png?w=800&ssl=1&quality=75" alt="2026年前11个月货物进出口总额增长 35.2%"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F813-11-57-19.png&q=75" alt="2026年前11个月货物进出口总额增长 35.2%"></div>
 
 2026年前11个月货物进出口总额增长 35.2%
 
@@ -3162,7 +3162,7 @@ IMD世界竞争力中心主任阿图罗·布里斯(Arturo Bris)教授指出，�
 
 越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/813-11-57-19.png?w=800&ssl=1&quality=75" alt="2026年前11个月货物进出口总额增长 35.2%"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F813-11-57-19.png&q=75" alt="2026年前11个月货物进出口总额增长 35.2%"></div>
 
 2026年前11个月货物进出口总额增长 35.2%
 
@@ -3242,7 +3242,7 @@ IMD世界竞争力中心主任阿图罗·布里斯(Arturo Bris)教授指出，�
 
 越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/813-11-57-19.png?w=800&ssl=1&quality=75" alt="2026年前11个月货物进出口总额增长 35.2%"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F813-11-57-19.png&q=75" alt="2026年前11个月货物进出口总额增长 35.2%"></div>
 
 2026年前11个月货物进出口总额增长 35.2%
 
@@ -3304,7 +3304,7 @@ IMD世界竞争力中心主任阿图罗·布里斯(Arturo Bris)教授指出，�
 
 越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/813-11-57-19.png?w=800&ssl=1&quality=75" alt="2026年前11个月货物进出口总额增长 35.2%"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F813-11-57-19.png&q=75" alt="2026年前11个月货物进出口总额增长 35.2%"></div>
 
 2026年前11个月货物进出口总额增长 35.2%
 
@@ -3484,7 +3484,7 @@ CT Group Hi-Tech董事长陈金忠认为，该地区经济发展仍较分散，�
 
 越共中央总书记、国家主席苏林出席APEC第三十三次领导人会议
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F15%2F115-23-28-28.jpg&q=75" alt="越南数字经济发展令人惊叹"></div><p align="center"><em>越南数字经济发展令人惊叹</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/15/115-23-28-28.jpg?w=800&ssl=1&quality=75" alt="越南数字经济发展令人惊叹"></div><p align="center"><em>越南数字经济发展令人惊叹</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F15%2F1315-8-1-24.png&q=75" alt="河内：将知识转化为首都发展动力"></div><p align="center"><em>河内：将知识转化为首都发展动力</em></p>
 
@@ -3716,7 +3716,7 @@ AMM-59会议：越南深化与巴拿马、卢森堡、荷兰及卡塔尔之间�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F02%2F32-0-9-39.png&q=75" alt="越南迈向数字基础设施自主化"></div><p align="center"><em>越南迈向数字基础设施自主化</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/19/119-14-33-19.jpg?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林出席APEC第三十三次领导人会议"></div><p align="center"><em>越共中央总书记、国家主席苏林出席APEC第三十三次领导人会议</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F19%2F119-14-33-19.jpg&q=75" alt="越共中央总书记、国家主席苏林出席APEC第三十三次领导人会议"></div><p align="center"><em>越共中央总书记、国家主席苏林出席APEC第三十三次领导人会议</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F15%2F115-23-28-28.jpg&q=75" alt="越南数字经济发展令人惊叹"></div><p align="center"><em>越南数字经济发展令人惊叹</em></p>
 
@@ -5344,7 +5344,7 @@ AMM-59会议：越南深化与巴拿马、卢森堡、荷兰及卡塔尔之间�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F26%2F126-15-4-9.jpg&q=75" alt="北方美食精华节：弘扬各地饮食文化"></div><p align="center"><em>北方美食精华节：弘扬各地饮食文化</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/10/30/3030-14-34-45.jpg?w=800&ssl=1&quality=75" alt="越南河粉"></div><p align="center"><em>越南河粉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F10%2F30%2F3030-14-34-45.jpg&q=75" alt="越南河粉"></div><p align="center"><em>越南河粉</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F22%2Fvna-potal-lien-hoan-van-hoa-am-thuc-quoc-te-nam-2026-917165922-14-3-41.jpg&q=75" alt="第十四届国际美食文化节：传播文化，缔结友谊"></div>
 
@@ -5490,7 +5490,7 @@ AMM-59会议：越南深化与巴拿马、卢森堡、荷兰及卡塔尔之间�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F26%2F126-15-4-9.jpg&q=75" alt="北方美食精华节：弘扬各地饮食文化"></div><p align="center"><em>北方美食精华节：弘扬各地饮食文化</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/10/30/3030-14-34-45.jpg?w=800&ssl=1&quality=75" alt="越南河粉"></div><p align="center"><em>越南河粉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F10%2F30%2F3030-14-34-45.jpg&q=75" alt="越南河粉"></div><p align="center"><em>越南河粉</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F22%2Fvna-potal-lien-hoan-van-hoa-am-thuc-quoc-te-nam-2026-917165922-14-3-41.jpg&q=75" alt="第十四届国际美食文化节：传播文化，缔结友谊"></div><p align="center"><em>第十四届国际美食文化节：传播文化，缔结友谊</em></p>
 
@@ -5548,7 +5548,7 @@ AMM-59会议：越南深化与巴拿马、卢森堡、荷兰及卡塔尔之间�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F26%2F126-15-4-9.jpg&q=75" alt="北方美食精华节：弘扬各地饮食文化"></div><p align="center"><em>北方美食精华节：弘扬各地饮食文化</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/10/30/3030-14-34-45.jpg?w=800&ssl=1&quality=75" alt="越南河粉"></div><p align="center"><em>越南河粉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F10%2F30%2F3030-14-34-45.jpg&q=75" alt="越南河粉"></div><p align="center"><em>越南河粉</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F22%2Fvna-potal-lien-hoan-van-hoa-am-thuc-quoc-te-nam-2026-917165922-14-3-41.jpg&q=75" alt="第十四届国际美食文化节：传播文化，缔结友谊"></div><p align="center"><em>第十四届国际美食文化节：传播文化，缔结友谊</em></p>
 

@@ -576,7 +576,7 @@ paSta'ay近乎肅穆低沉的氛圍，始終帶有獨樹一幟的神祕氣息。
 
 今年適逢賽夏族矮靈祭十年大祭，影視聽中心帶著數位修復版的《矮人祭之歌》，回到當年拍攝地放映。40年後，群山環繞的祭場依然是北賽夏群的集會中心，看完紀錄片的耆老也激動地說：「40年後，我們還是唱一樣的歌、跳一樣的舞。」
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210105734-f8d8d18d9b61d4333ae7503a3cdd5119-w400.jpg?w=800&ssl=1&quality=75" alt="PaSta&#x27;ay十年大祭圖輯"></div><p align="center"><em>PaSta&#x27;ay十年大祭圖輯</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210105734-f8d8d18d9b61d4333ae7503a3cdd5119-w400.jpg&q=75" alt="PaSta&#x27;ay十年大祭圖輯"></div><p align="center"><em>PaSta&#x27;ay十年大祭圖輯</em></p>
 
 在尚未建立族語書寫系統、也沒有電子設備協助記錄的年代，賽夏族人仰賴口耳相傳與百年來的身體實踐，將paSta'ay的文化意涵傳承至今。在世代交替之際，青壯輩也努力在長輩的叮囑與指導下，摸索一條自己能穩穩踏上的路。
 
@@ -3010,7 +3010,7 @@ Long Game，《報導者》的運動專欄，由研究專長為運動社會學�
 
 是真的，《報導者》可以用聽的了！我們的Podcast頻道正式開台，在各大平台搜尋「報導者」，就能聽到我們推出的節目。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20200904151610-a67a5b009bdc4d85ea9fe993c2b59370-mobile.jpg?w=800&ssl=1&quality=75" alt="podcast banner"></div><p align="center"><em>podcast banner</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20200904151610-a67a5b009bdc4d85ea9fe993c2b59370-mobile.jpg&q=75" alt="podcast banner"></div><p align="center"><em>podcast banner</em></p>
 
 2020年7月30日，台灣獨立媒體《報導者》開啟聲音新實驗，製播Podcast內容，讓聽眾用耳朵走進採訪現場，在這裡你將聽見記者發現的故事、採訪的幕後、遇見的人物等所見所聞，透過訪談、對話、第一人稱敘事帶到節目中。
 
@@ -4164,7 +4164,7 @@ KKBOX｜ https://bit.ly/3vHAeED
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20200213144235-848ab8178492ed6b18cf6869e4c66104-mobile.jpg&q=75)
 
-![](https://i3.wp.com/www.twreporter.org/images/20200904151610-a67a5b009bdc4d85ea9fe993c2b59370-mobile.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20200904151610-a67a5b009bdc4d85ea9fe993c2b59370-mobile.jpg&q=75)
 
 是真的，《報導者》可以用聽的了！由《報導者》製播的 Podcast頻道《The Real Story》by 報導者 正式開台，在各大Podcast平台搜尋「報導者」，就能聽到我們推出的所有節目。每個星期，記者和來賓將在節目上透過訪談、對話、第一人稱敘事，帶你一起走進現場，看見我們發現的故事、採訪的幕後、遇見的人物。
 

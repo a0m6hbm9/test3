@@ -78,7 +78,7 @@
 
 *2026-12-13*
 
-![](https://i3.wp.com/www.aps.dz/cn/assets/article/b4d9a5d34d5c8cef6e9bb1a5216703f5.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fb4d9a5d34d5c8cef6e9bb1a5216703f5.webp&q=75)
 
 2026年十二月13日 周日 14:44
 
@@ -124,7 +124,7 @@
 
 *2026-12-13*
 
-![](https://i3.wp.com/www.aps.dz/cn/assets/article/0280e5299f4785d40955445ca0618008.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F0280e5299f4785d40955445ca0618008.webp&q=75)
 
 布费德什女士会见中国全国人大常委会委员长
 

@@ -626,11 +626,9 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjsR9efl2MFeGGLYO51dgM6ONMa_S53GcISCznvV1NQmg%2Fquang-ngai-iuu.jpg.webp&q=75)
 
-2026年12月13日星期日 18:01
+2026年12月10日星期四 21:15
 
-河内市启动科学技术与创新发展基金 推出两个新数字平台
-
-12月12日晚，在河内创新倡议计划框架下，为响应2026年越南国家创新创业节（TECHFEST Vietnam 2026）、迎接2027 APEC越南年，河内市正式启动河内市科学技术与创新发展基金（HANSTIF），同时推出超级应用iHanoi（SuperApp iHanoi）和科学技术、创新与数字化转型政策支持门户HanoiNext两大数字平台。
+在前6个月内确定约10至15个潜在项目，选择3至5个领域开展试点，并在3年内扩大推广成效良好的项目。这是加拿大越南专家与科学家网络（CVSEA）主席武越兴副教授提出的越加科技合作路线图。他认为，每个项目都需要明确牵头单位、配套资源和具体成果，从而有助于提升国内科研能力、技术自主掌握能力和技术应用能力。
 
 標籤：广义省、IUU、黄牌、eCDT应用程序、'广义省、eCDT应用程序'
 
@@ -664,11 +662,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjU2S_t6OMOdMqnlofMmLvmZRkWG6mec37sRJ5zoWVM14cBW8wBE-_UIMHQNksFfZlMTcYhkWofmdHgLzN9TZtTl5ULFA0ElJwEL1KX0VZ6-Qu1ZChLCByNXtlotzlvZgyV950VHVGk03SzfQsixzcIWap_TVbv-66LFiFj0N90BCf6gkNFrwMQ2nFOuM-Bz7o%2Fviet-nam-len-tieng-ve-hoat-dong-cua-tau-de-ruyter-tai-khu-vuc-quan-dao-hoang-sa-20260604162750-17805675523391846284714.jpg.webp&q=75)
 
-2026年12月03日星期四 14:04
+2026年12月13日星期日 16:02
 
-社论：为推动越新关系全面高效发展注入新动力
+巩固政治互信，深化越南与哈萨克斯坦及俄罗斯联邦的传统友谊
 
-应越南社会主义共和国政府总理黎明兴邀请，新加坡共和国总理黄循财于2026年12月3日对越南进行工作访问。
+2026年12月8日至13日，越南国会主席陈青敏和夫人率领越南高级代表团对哈萨克斯坦共和国和俄罗斯联邦进行的正式访问取得了圆满成功。此访结束后，越南外交部副部长黎氏秋姮就此次访问取得的突出成果以及今后需要重点推进落实的工作方向接受了媒体记者采访。
 
 標籤：越南、东海、航空、航海、自由、越南外交部发言人、'越南、越南外交部发言人'
 
@@ -764,11 +762,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtaoUNIPx5TnSG1C5-m9ok4_-MHfEMfeTWunV1t9K85N-e%2F1080.jpg.avif&q=75)
 
-2026年06月01日星期一 22:21
+2026年12月11日星期五 14:51
 
-大群海豚现身广宁省盖旃岛近岸海域【视频】
+2027年亚太经合组织标志彰显越南发展愿景【视频】
 
-6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
+越南外交部近日公布了2027年亚太经济合作组织（APEC）越南年视觉识别系统的标志。该标志与“携手共创自强、创新与共同繁荣的新纪元”这一主题紧密相连。
 
 標籤：基建、越南、联合国工业发展组织、可持续发展、'基建、可持续发展'
 
@@ -804,11 +802,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfF7MTR806Z5YnNKJMcfu161cJLrLgK8Q2RTTF7NtPgmk%2F1080.jpg.avif&q=75)
 
-2026年06月01日星期一 22:21
+2026年12月11日星期五 14:51
 
-大群海豚现身广宁省盖旃岛近岸海域【视频】
+2027年亚太经合组织标志彰显越南发展愿景【视频】
 
-6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
+越南外交部近日公布了2027年亚太经济合作组织（APEC）越南年视觉识别系统的标志。该标志与“携手共创自强、创新与共同繁荣的新纪元”这一主题紧密相连。
 
 標籤：胡志明主席陵、胡志明主席遗容、游客、'胡志明主席陵、游客'
 
@@ -824,11 +822,9 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtahVAmmUfox-ZjK4X3YYU7aAB8oF4TP_u3NywBQe8F7Ci%2F1080.jpg.avif&q=75)
 
-2026年12月12日星期六 21:25
+2026年11月17日星期二 23:16
 
-广治省推广旅游目的地形象 与2027APEC越南年若干活动衔接
-
-对作为2027年越南国家旅游年的承办地——广治省而言，该活动不仅是一项大型文化旅游活动，更是提升其在越南旅游版图中地位、促进招商引资、拓展市场和推动经济社会发展的重要机遇。
+顺化古都遗迹保护中心近日表示，顺化市已出台三项遗迹参观门票优惠政策，分别面向乘坐新开通旅游交通线路、参加MICE旅游（会议、研讨会和展览活动）以及医疗旅游的游客，以进一步刺激旅游需求，促进旅游业发展。
 
 標籤：越南、亚洲、旅游、回访、'越南、回访'
 
@@ -934,11 +930,9 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhMJG7jVUTaMlGUlSXKUdNJJ_qCQ0WvAxDacU64z4HPug%2Fthu-do.jpg.webp&q=75)
 
-2026年06月04日星期四 20:14
+2026年12月08日星期二 09:33
 
-越共中央总书记、国家主席苏林：致力于生态文明、绿色越南与和平、可持续的海洋
-
-值此世界环境日（5月5日）和世界海洋日（6月8日）之际，越共中央总书记、国家主席苏林已发表了题为“致力于生态文明、绿色越南与和平、可持续的海洋”的署名文章。《人民报》社谨向读者介绍文章全文。
+值此捷克共和国总理安德烈·巴比什对越南进行正式访问之际，双方就访问成果发表了联合声明。
 
 標籤：全国抗战、越南、抗战首都、外交宴会、'全国抗战、外交宴会'
 
@@ -954,11 +948,9 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULBCw_V0Otgf60VSmYUNBaD86kl8oG69pZRPYn6QLoLBK5nnvDd5GOIp4Bzfh0_U4lLbEPD7YE2EM3tdPeFIwEw5NtVXEO4ufmC09EjvJZplbEAehhcZ3-7MZfKb8AKi-dYsglQPrULzJtC7nEzmLx5%2Fvnanet-potal-le-don-tong-bi-thu-chu-tich-nuoc-to-lam-va-phu-nhan-tham-chinh-thuc-nhat-ban.jpg.webp&q=75)
 
-2026年06月01日星期一 17:02
+2026年12月08日星期二 09:33
 
-关于越南社会主义共和国与菲律宾共和国增强型战略伙伴关系的联合声明
-
-越共中央总书记、国家主席苏林偕夫人吴芳璃于2026年5月31日至6月1日对菲律宾进行国事访问期间，两国领导人发表了《关于越南与菲律宾增强型战略伙伴关系的联合声明》。
+值此捷克共和国总理安德烈·巴比什对越南进行正式访问之际，双方就访问成果发表了联合声明。
 
 標籤：越南与日本、越日、共同愿景声明、'越南与日本、共同愿景声明'
 
@@ -1136,9 +1128,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnTPoGi3gAYOYwnpfVR_4n03J_qCQ0WvAxDacU64z4HPug%2Fanh.jpg.webp&q=75)
 
-2026年12月12日星期六 07:43
+2026年12月13日星期日 16:24
 
-当地时间12月11日晚，正在俄罗斯进行正式访问的越南国会主席陈青敏与夫人阮氏清娥率越南高级代表团会见了越南驻俄罗斯大使馆馆员及旅俄越南人代表。
+越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
+
+应美国总统唐纳德·特朗普（Donald J. Trump）邀请，越共中央总书记、国家主席苏林于12月12日至15日率领越南高级代表团赴美国出席2026年二十国集团（G20）峰会并开展双边活动。这是越南最高领导人首次出席这一重要多边论坛。
 
 標籤：塔吉克斯坦、越塔关系、越塔合作、拉赫蒙访越、苏林、越塔建交35周年、全面友好互利合作、经贸投资、双边贸易、交通物流
 
@@ -1302,13 +1296,15 @@
 
 *2026-12-12 18:30｜更新：2026-12-12 19:32｜Nhan Dan Online*
 
+2027年丁未年春节将至，海外越南人回国探亲、阖家团聚的需求日益增加。围绕欠税引发的相关问题，一些不准确甚至歪曲、误读法律规定的说法容易误导公众，使人误以为欠税人员将无法回国。事实上，暂缓出境与入境是两个不同的法律概念，适用范围必须明确区分；对有关部门正在采取的措施，也应客观看待，推动解决实际问题，切实保障民众的合法权益。
+
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQyd9pJt0kd3qpGSOEAvKDL4miIc19fm-Ymfxg_VK47sS7vrfrsQAdZD2prVMtsZB6E9bXxCW0YEiae7ybsCY6jWehp_t0p9ffmq6UtgH09ckzdpbsDatZeNxIA-pKznBCl33h75l-8Sk9VhBKfxWqG%2Fvnanet-potal-cuc-thue-giai-dap-vuong-mac-cua-kieu-bao-ve-tam-hoan-xuat-canh-do-nghia-vu-thue.jpg.webp&q=75)
 
-2026年12月12日星期六 18:30
+2026年12月07日星期一 10:21
 
-正确认识欠税暂缓出境规定 助力海外侨胞安心回国过年
+越共中央书记处常务书记陈锦秀出席“广岘——不屈的精神源流”特别艺术晚会
 
-2027年丁未年春节将至，海外越南人回国探亲、阖家团聚的需求日益增加。围绕欠税引发的相关问题，一些不准确甚至歪曲、误读法律规定的说法容易误导公众，使人误以为欠税人员将无法回国。事实上，暂缓出境与入境是两个不同的法律概念，适用范围必须明确区分；对有关部门正在采取的措施，也应客观看待，推动解决实际问题，切实保障民众的合法权益。
+12月6日晚，越南电视台（VTV）与岘港市在奠海城国家级特别遗迹联合举办题为“广岘——不屈的精神源流”的政论性特别艺术晚会，弘扬广南—岘港军民历代爱国传统和不屈不挠的斗争精神。
 
 標籤：越南侨胞、海外越南人、暂缓出境、欠税、税务政策、越南税务局、2027年春节、线上缴税、绿色通道、回国探亲
 
@@ -1344,11 +1340,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjhrL2wzLUWHrYb2AGmnjQbpCk1RNfCdzf9gd5gFU7d6Q%2Fg20.jpg.webp&q=75)
 
-2026年12月13日星期日 16:02
+2026年11月30日星期一 12:35
 
-巩固政治互信，深化越南与哈萨克斯坦及俄罗斯联邦的传统友谊
+巩固越南与白俄罗斯传统友谊 拓展双边合作
 
-2026年12月8日至13日，越南国会主席陈青敏和夫人率领越南高级代表团对哈萨克斯坦共和国和俄罗斯联邦进行的正式访问取得了圆满成功。此访结束后，越南外交部副部长黎氏秋姮就此次访问取得的突出成果以及今后需要重点推进落实的工作方向接受了媒体记者采访。
+越南与白俄罗斯两国人民长期以来团结互信，在历史上相互给予宝贵支持，结下了深厚情谊，共同培育和巩固了两国传统友好关系。
 
 標籤：越共中央总书记、越南国家主席、苏林、G20峰会、美国、'越共中央总书记、美国'
 
@@ -1422,11 +1418,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAFhDVvgG9pYQErpfUrlc3i98XG8fCSmVKghKMP9LMzuzQ%2Fcorsua.jpg.webp&q=75)
 
-2026年12月12日星期六 07:55
+2026年12月13日星期日 16:24
 
-2026年越南国际防务展：加强越南同古巴、布隆迪和阿塞拜疆防务合作
+越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
 
-12月11日晚，越共中央政治局委员、政府副总理、国防部部长潘文江大将在河内国防部总部同古共中央政治局委员、古巴革命武装力量部部长阿尔瓦罗•洛佩斯•米耶拉（Álvaro López Miera）上将举行双边会晤。
+应美国总统唐纳德·特朗普（Donald J. Trump）邀请，越共中央总书记、国家主席苏林于12月12日至15日率领越南高级代表团赴美国出席2026年二十国集团（G20）峰会并开展双边活动。这是越南最高领导人首次出席这一重要多边论坛。
 
 標籤：越南、克罗地亚、投资合作、旅游、'越南、旅游'
 
@@ -1502,11 +1498,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTqoCplVAWpNaGErsTJWcMhg7a6UaBVApTk_H144bjuA1ZmahEplGjW2Gnh-WiiA13IQJYiYycxhWO74ScpzF0Nu1e9aUZQW9zlLlSn6bFZMssONHpZfqMujA7fItqPYncPNacHmus5RrWLiWsZpN9y9%2Fvna-potal-chu-tich-quoc-hoi-tran-thanh-man-va-phu-nhan-tham-bao-tang-tranh-tretyakovski-5615.jpg.webp&q=75)
 
-2026年12月12日星期六 07:55
+2026年12月13日星期日 16:24
 
-2026年越南国际防务展：加强越南同古巴、布隆迪和阿塞拜疆防务合作
+越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
 
-12月11日晚，越共中央政治局委员、政府副总理、国防部部长潘文江大将在河内国防部总部同古共中央政治局委员、古巴革命武装力量部部长阿尔瓦罗•洛佩斯•米耶拉（Álvaro López Miera）上将举行双边会晤。
+应美国总统唐纳德·特朗普（Donald J. Trump）邀请，越共中央总书记、国家主席苏林于12月12日至15日率领越南高级代表团赴美国出席2026年二十国集团（G20）峰会并开展双边活动。这是越南最高领导人首次出席这一重要多边论坛。
 
 標籤：特列季亚科夫画廊、国会主席陈青敏、俄罗斯、'特列季亚科夫画廊、俄罗斯'
 
@@ -1562,11 +1558,9 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhYckmAIMSIRhNCnlil_4SlkE84k5sq5Uzl7VyJAv1C01UhXVuM1VPS_0LxTPnfSiq0xs3vgLmppNnLE3rgI6Iakro15zBNkTUiJtUygTyGcO37sTbPn-rWVlOxDYAhFYg%2Fpotal-gieo-mam-tinh-yeu-nghe-thuat-truyen-thong-tu-moi-truong-hoc-9188716.jpg.webp&q=75)
 
-2026年12月13日星期日 12:54
+2026年12月07日星期一 22:13
 
-画家阮氏金德向韩国圆佛教宗法师赠送《未来之壳》画作印刷版
-
-通过赠送《未来之壳》（Cover of Future））画作印刷版，画家阮氏金德希望进一步传播环保信息，助力世界各地开展植树活动。
+是什么让一位越南年轻设计师的作品集在米兰时装周大放异彩，又是什么让由俄山蔺草编织的手袋随受邀嘉宾登上纽约、伦敦时装周的舞台？答案就在于“文化本色”这一关键词。
 
 標籤：越南、传统艺术、校园、兴安省、'越南、兴安省'
 
@@ -1582,11 +1576,9 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIg6xRS4t0oZptIeYjO-xKGXqEfm4Mk8cLmtD4M2t8ho0Q%2Ftr5-3-jpeg.jpg.webp&q=75)
 
-2026年12月13日星期日 12:54
+2026年12月07日星期一 22:13
 
-画家阮氏金德向韩国圆佛教宗法师赠送《未来之壳》画作印刷版
-
-通过赠送《未来之壳》（Cover of Future））画作印刷版，画家阮氏金德希望进一步传播环保信息，助力世界各地开展植树活动。
+是什么让一位越南年轻设计师的作品集在米兰时装周大放异彩，又是什么让由俄山蔺草编织的手袋随受邀嘉宾登上纽约、伦敦时装周的舞台？答案就在于“文化本色”这一关键词。
 
 標籤：新马戏、全球新趋势、'新马戏、全球新趋势'
 
@@ -1622,9 +1614,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAENLQfdqn6dLDdJgLILaHiTTv7jcM_goL-l-i0ixLcC3gfMFiFnQHRCViOLD4qrhWttcfulH5QxIOWrig9NSu78pQ8L1NYltQ6DcQlbeXzIKSf6gkNFrwMQ2nFOuM-Bz7o%2Fvnanet-potal-tra-viet-nam-cau-noi-van-hoa-tai-ngay-tra-quoc-te-o-unesco.jpg.webp&q=75)
 
-2026年12月07日星期一 22:13
+2026年12月04日星期五 10:34
 
-是什么让一位越南年轻设计师的作品集在米兰时装周大放异彩，又是什么让由俄山蔺草编织的手袋随受邀嘉宾登上纽约、伦敦时装周的舞台？答案就在于“文化本色”这一关键词。
+2026年会安国际灯笼节开幕 8个国家12个代表团参加
+
+12月3日晚，岘港市人民委员会在会安古镇淮河广场举行2026年会安国际灯笼节——遗产色彩活动开幕式。该活动吸引了驻岘港市外国外交机构领导代表出席，来自8个国家的12个代表团近100名代表、工艺师、艺术家和创意人士，以及5000多名当地居民和游客参与。
 
 標籤：UNESCO、国际茶日、越南茶、桥梁、'UNESCO、桥梁'
 
@@ -1718,11 +1712,9 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnRsrKUMXv9YnleAel0QkkNv0jTKMoDlWnai0X4K9wQymw%2F1-9298.jpg.webp&q=75)
 
-2026年12月13日星期日 12:54
+2026年12月07日星期一 22:13
 
-画家阮氏金德向韩国圆佛教宗法师赠送《未来之壳》画作印刷版
-
-通过赠送《未来之壳》（Cover of Future））画作印刷版，画家阮氏金德希望进一步传播环保信息，助力世界各地开展植树活动。
+是什么让一位越南年轻设计师的作品集在米兰时装周大放异彩，又是什么让由俄山蔺草编织的手袋随受邀嘉宾登上纽约、伦敦时装周的舞台？答案就在于“文化本色”这一关键词。
 
 標籤：越南、越通社、陈锦秀、2026年工作总结、2027年工作部署、数字化转型、战略信息、新闻传播、人工智能、新闻舆论引导
 
@@ -1836,11 +1828,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD2W9EvYXKQ1Xy0KuGING_mSSrqxcRe9vKkKVIf5LVnCGg%2F1-9784.jpg.webp&q=75)
 
-2026年12月08日星期二 14:08
+2026年12月13日星期日 12:54
 
-越南河粉的故事：从一道美食到文化象征的漫长历程
+画家阮氏金德向韩国圆佛教宗法师赠送《未来之壳》画作印刷版
 
-继2026年河粉节成功举办后，2027年3月底，该活动将继续在兴安省举行，并推出多项创新举措，既保留民族美食的独特风貌、核心风味和传统特色，又融入现代元素，旨在彰显河粉作为国家文化象征和当代“活态遗产”的价值。
+通过赠送《未来之壳》（Cover of Future））画作印刷版，画家阮氏金德希望进一步传播环保信息，助力世界各地开展植树活动。
 
 標籤：越南文化、越南品牌、文化本色、传统文化、'越南文化、传统文化'
 
@@ -1876,11 +1868,9 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEdYTmCKVbJCmcRLf9yi_7ZCyisqvfhFQvDp6lmSJOnJA%2Ftiengvietsua.jpg.webp&q=75)
 
-2026年12月13日星期日 19:36
+2026年12月11日星期五 12:04
 
-越南希望美国及国际友人继续在新时代新征程上给予支持
-
-越南常驻联合国代表团团长杜雄越大使11日晚在美国纽约主持见面会，答谢美国和国际友人，分享越南2026年突出成就和2027年发展方向。老挝、古巴和尼加拉瓜常驻联合国代表团的大使及外交官也出席了活动。
+12月10日，在对阿根廷进行工作访问期间，由越南国会经济与财政委员会副主任阮友全率领的越南国会代表团与阿根廷国会议员举行工作会谈，就立法、监督及经济财政政策决策等方面交流经验，探讨深化议会关系和经贸合作。
 
 標籤：越南语、瑞士、团结、越南文化日、'越南语、越南文化日'
 

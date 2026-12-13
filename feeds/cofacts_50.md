@@ -1,3 +1,13 @@
+### https://www.facebook.com/share/r/18yoAZpLAb/?mibextid=wwXIfr
+
+*2026-12-13 19:57｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/18yoAZpLAb/?mibextid=wwXIfr
+
+> 原文出處：[https://www.facebook.com/share/r/18yoAZpLAb/?mibextid=wwXIfr](https://cofacts.tw/article/30ycan76yzv48)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 移工變移民！近10萬名技術人力獲准留用，部分職類薪資門檻多2,000元，就能免除技術認證！
 
 *2026-12-13 16:21｜Cofacts 真的假的（社群查核資料）*
@@ -991,13 +1001,3 @@ https://youtube.com/shorts/tJtaCznjIZo?si=-jXVpuPtfskWS75E
 https://www.youtube.com/shorts/fAb6fCDunDQ?si=1GkFNhhijD8mBSDJ
 
 > 原文出處：[https://www.youtube.com/shorts/fAb6fCDunDQ?si=1GkFNhhijD8mBSDJ](https://cofacts.tw/article/2q6mlda7j60r9)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### https://www.facebook.com/share/r/19VyNLAXUf/
-
-*2026-12-13 04:55｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/r/19VyNLAXUf/
-
-> 原文出處：[https://www.facebook.com/share/r/19VyNLAXUf/](https://cofacts.tw/article/2ukmioxpcckpg)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準

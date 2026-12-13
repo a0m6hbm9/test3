@@ -458,19 +458,19 @@ Link has been copied to clipboard
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-路透：美國在台協會政治組長獲任命駐北京大使館臨時代辦
-
-分享
-
-* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
-
 突發新聞
 
 * 美國之音
 
 2025年3月15日
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fba90d11b-6543-4af9-10c4-08dd5c8d307c_cx0_cy30_cw97_w1023_r1_s.jpg&q=75" alt="Image 8: 武安妮(Anny Vu)"></div><p align="center"><em>Image 8: 武安妮(Anny Vu)</em></p>
+路透：美國在台協會政治組長獲任命駐北京大使館臨時代辦
+
+分享
+
+* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fba90d11b-6543-4af9-10c4-08dd5c8d307c_cx0_cy30_cw97_w250_r1_s.jpg&q=75" alt="Image 8: 武安妮(Anny Vu)"></div><p align="center"><em>Image 8: 武安妮(Anny Vu)</em></p>
 
 武安妮(Anny Vu)
 
@@ -638,19 +638,19 @@ Link has been copied to clipboard
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-突發新聞
-
-* 美國之音
-
-2025年3月15日
-
 克里姆林宮：有理由對停火協議感到樂觀
 
 分享
 
 * Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/4db52748-a7a7-49aa-8f44-f2e30ba596b8_w250_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 8: 烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)"></div><p align="center"><em>Image 8: 烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)</em></p>
+突發新聞
+
+* 美國之音
+
+2025年3月15日
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4db52748-a7a7-49aa-8f44-f2e30ba596b8_w1023_r1_s.jpg&q=75" alt="Image 8: 烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)"></div><p align="center"><em>Image 8: 烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)</em></p>
 
 烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)
 
@@ -1100,6 +1100,20 @@ LG
 
 
 ---
+### 聿文視界：從“當年明月”疑似精神病 看黨國官僚體制如何吞噬官員
+
+*2025-01-13 13:29｜鄧聿文*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261206100943im_%2Fhttps%3A%2Fgdb.voanews.com%2F01630000-0aff-0242-d1c5-08da7f97af70_cx0_cy40_cw0_w250_r1_s.jpg&q=75" alt="國際人權組織“保護衛士”2022年8月16日發布新的研究報告：《強制灌藥與監禁：中國的精神科監獄》。"></div><p align="center"><em>國際人權組織“保護衛士”2022年8月16日發布新的研究報告：《強制灌藥與監禁：中國的精神科監獄》。</em></p>
+
+說起石悅這個名字，在中國沒幾個人知道，但“當年明月”，則如雷貫耳。這兩個名字其實是同一個人。許多人很難把作為公務員的石悅和作為暢銷書作家的“當年明月”聯繫在一起，因為以“當年明月”的名氣和財富，他本可以過得比大多數中國人都好得多的自由自在生活，用不著棲身官場，在體制內唯唯諾諾的生存。尤其在他出事後，許多認識和不認識他的人，對他選擇做官很是不解。 在過去一周，中國社群媒體盛傳“當年明月”被關進上海宛平南路600號。宛平南路600號也就是上海市精神健康中心所在地。進這個地方的人無疑都有精神問題，需要諮詢或治療。關於“當年明月”的發病，輿論有兩種說法，一是他得了嚴重精神疾病，來此治療；二是他“猥褻女上司”，被“精神病”，實際是要在此避避風頭。後一種說法暗示他有“保護傘”。不過，也有一些人對此說持懷疑態度，有人考據他的“女上司”已經60歲，而石悅大約40多歲；此外，既然是“猥褻女上司”，在中國目前的官場政治下，免職是肯定的。但上海當局至今未把他免職，對這兩種傳言，也不置可否。 根據《知情者透露當年明月“發瘋”細節》一文披露，其精神狀態確實出了問題，長期失眠，精神萎靡，晝夜顛倒，出現幻聽，幻視，但尚未到大眾意義上的精神病地步，在宛平南路600號治療了一段時間，前陣子已經出院了。至於如何演變成“猥褻女上司”的，該文說，由於精神狀況出問題，領導安排他帶薪休假，但他在這個過程中覺得自己遭受了不公正待遇，幾次在部門討說法，跟同事和領導者發生言語衝突，甚至有肢體衝突，最後被傳成“精神分裂”和“猥褻女領導”。該文揭露的情況較為詳析，看似真實。 “當年明月”的從政路 “當年明月”現官至上海市政研室副主任，屬市管幹部，副廳級。雖然在上海魔都，這個層級的官員一抓一大把，然考慮其名氣，尤其和上海市長龔正的特殊關係，發生在他身上的傳聞，官方是要慎重對待的。龔正可稱為“當年明月”的貴人，沒有龔，他也許還窩在順德那個小地方，他讓石悅的命運發生了改變。在其還是海關順德辦事處的一名小職員時，因他寫的通俗歷史作品《明朝那些事兒》曝得大名，龔正讀到該書後，了解海關係統還有這樣一位奇才，於是把他借調到海關總署下屬雜誌《金鑰匙》做編輯。其時龔雖是海關總署領導之一，但可能也不方便為他辦理進京戶口－彼時“當年明月”自身的硬體尚夠不上北京戶籍這個門檻，從而以藉調的身份在海關總署待了七年。 後來他又遇見另一位“貴人”－環保部一位酷愛歷史的副部長，該部長愛惜“當年明月”的才學，把他從海關總署安排在部直屬的宣教中心綜合室做副主任，並在當年又要他去環保部定點幫扶縣河北省隆化掛職副縣長。再往後，出任某中字文化公司的副總經理。 2018年，龔從杭州上調山東做省長，成為地方大員，沒忘這位當年的才子，要他來山東，出任省政府辦公廳綜合處處長。 2020年龔調任上海，他又跟著過來，任市外宣辦和新聞辦副主任，並於2021年轉任政研室副主任，直到此番精神病發。這大概是“當年明月”的從政履歷。 “當年明月”到底是真瘋，還是 “猥褻女上司”，目前真假難辯，但他在精神復健中心渡過一段時間，大概是可以確認的。鑑於他不是一般的官員，其疑似精神病的故事折射出中國官場的現狀，從中可以見到，這個官僚體制和官場文化是如何將一個有才華的官員吞噬的。 中國官場的依附關係 首先，在官場出人頭地，是要有靠山和裙帶關係的。中國是個裙帶社會。這種裙帶性在官場就體現為依附性，從古至今沒有本質變化。中共雖號稱幹部來自五湖四海，但官員的等級制根深蒂固。如果只做一般公務員，也許可以不去投靠某個靠山，攀附某位權貴，讓自己保持一定的人格獨立；可如果想往上升，出人頭地，就非得要尋靠山，或等某位伯樂來發現不可，這是由中國官場的政治文化，更是由自身的政治利益所決定的。沒有靠山，純粹因自己政績，幹得出色，得到百姓愛戴，而被上面乃至最高層賞識，這種情況有沒有呢？也不能說完全沒有，但翻遍中國歷史，鳳毛麟角。現實官場政治規則，要做高官特別是大官，朝中必定有人。 如前所述，“當年明月”遇到了兩個欣賞並願幫他的“貴人”，特別是龔正，直接把他從地方的小職員，調到署裡，雖然仍是個小職員，但層次、眼界和機會是在基層沒法比的。對一個有志往官場發展的人來說，這一步實在太寶貴了。事實上，他此後基本上順風順水，40出頭就在上海做到副廳，如果沒有背景和關照，很難。坦白講，「當年明月」在歷史寫作上有才情，可不等於在公文寫作上也是一把好手，在秘書的職位上做得比其同僚要強，此中關鍵還是遇到了龔正這個“貴人” 。 或效法王陽明而從政 其次， “當年明月”為甚麼要在體制鑽營？他原本是可以不走這條路的，畢竟他20多歲就實現了絕大多數平民子女可望而不可及的財務自由。據報導，自 2007年起，他連續7屆榮登中國作家富豪榜，累計版稅收入超4100 萬，至去年底，還有近6000萬款項未結算。故而，他完全不必為一份穩定的收入而去考公，即便在基層做一個小公務員，也不必擠破頭往上升，安於現狀日子也會過得比多數國人要好。因為往上升的結果無非是權大一點，收入高一點，有更多的撈錢機會。但他竟走了做官這條路。所以，這就涉及文人從政的問題。在中國，文人為什麼喜歡從政？ 依前述文章的說法，“當年明月”進體制，緣於他家庭環境的影響，其父是公務員，父母希望他有一份穩定收入；另外也是他認為，在順德海關工作是個閑職，任務不重，不影響業餘時間的創作。然而，這可能是表面原因，在“當年明月”的內心深處，不排除他也想效法其筆下人物王陽明，懷有匡扶社稷，拯救黎民的想法。王陽明是明代大儒，其心學對後世影響深遠，又富有政治和軍事才能，幾次挽大明於危機，可謂文人從政典範。“當年明月”在書裡對王的評價非常高。王主張身體力行，積極進取，反對坐而論道，很難講這不會影響到他的人生和政治哲學。中國文人受儒家影響，入世情節很重，總以為可以做番事，成就大業，甚至可為“帝王師”。作為對歷史頗有研究的“當年明月”，從他對王陽明的描述和評價看，也難擺脫自古以來中國文化這股兼濟天下的習氣，很多文人就是在此種心理支配下從政的。 黨國體制是部絞肉機 文人從政，有濟世的情懷和抱負，當然可貴，然而，歷朝歷代的現實往往是碰一鼻子灰，什麼也改變不了，原因就在於，高看自己的能力，以為可以玩轉官場。可官場現實，比理想殘酷和黑暗得多，特別是當下中國官場，可謂集歷朝歷代的劣跡和中共黨文化弊端之大成，一般人很難適應。故而提出了一個體制對官員的壓迫問題，人們看到，在中國，許多官員都患有嚴重的憂鬱症。 在中國為官，時間久了，基本上會喪失正常人的情感和道德。因為這是一個以剝奪人性，以人的尊嚴受損為代價，對上級搖尾乞憐、唯唯諾諾，對下級和百姓唯我獨尊、趾高氣揚的體制，官員不敢說真話，沒有自己的獨立見解，也不鼓勵官員說真話，表達自己的見解。在這種官場體制和文化裡，官員很難避免不會被異化，我變成非我，一個官員，若想稍稍保持一份良知，一點尊嚴，馬上就會面臨官場乃至家庭的壓力。所以多數官員不得不做妥協，直至完全喪失對真和善的感知，不想心靈完全被扭曲的，就會帶來人格的分裂和精神的痛苦，此乃官場多抑鬱症患者的原因。 據說，“當年明月”似乎是個很難融入“建制”的人，他還想保留某種文人的底線和獨立的人格與見識，可這樣一來，勢必會使他和體制衝突。據前述知情者透露，作為龔正實際上的秘書，他為其寫過調查報告，但因報告的思路和龔有不同，兩人為此鬧過多次不愉快，漸漸龔就不太喜歡他，在政研室副主任的職位徹底成了一個閑職，加之他再也寫不出像《明朝那些事兒》那樣的文采飛揚的歷史作品，以及家庭也出現了某種變故，於是精神不可避免地受到嚴重傷害，以致連基本的一日三餐正常進食都成了問題。 “當年明月”在《明朝那些事兒》的結尾寫道：“成功只有一個－按自己的方式，去度過一生”，這話常常被人用來形容作者自己。確實，這位一代才俊用他自己的方式，被其服務的體制吞噬，他悲劇性地演繹了，黨國官僚體制是一部絞肉機，要想不被它絞殺，若不和它同流合污，那麽便要從一開始就不被它誘惑而逃離它。
+
+標籤：中國、編輯推薦
+
+> 原文出處：[聿文視界：從“當年明月”疑似精神病 看黨國官僚體制如何吞噬官員](https://www.voacantonese.com/a/a-famous-writer-is-suspected-mentally-ill-see-how-ccp-party-state-bureaucracy-swallows-up-officials-20250113/7934777.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 塔利班發佈旅行新法規進一步限制阿富汗婦女
 
 *2021-12-27 10:35*
@@ -1340,11 +1354,59 @@ LG
 ---
 ### 加沙巴勒斯坦人外遷計畫正在實施 美聯社: 可能地點在非洲
 
-*2025-03-14 16:15｜美國之音*
+*2025-03-14 16:15*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20251208024911im_%2Fhttps%3A%2Fgdb.voanews.com%2F01000000-0a00-0242-8d98-08dc2e7304a1_cx0_cy66_cw0_w250_r1_s.png&q=75" alt="加沙附近的內提維特哈薩拉以色列社區中被哈馬斯摧毀的房屋，2023年11月15日(美國之音/斯特芬妮·傅萊德)"></div><p align="center"><em>加沙附近的內提維特哈薩拉以色列社區中被哈馬斯摧毀的房屋，2023年11月15日(美國之音/斯特芬妮·傅萊德)</em></p>
+前進
 
-美國和以色列官員已經與三個東非國家的官員接觸，商談將加沙巴勒斯坦人安置在這三個國家的可能性。出於加沙戰後重建的需要，美國總統唐納德·特朗普（Donald Trump）提議在中東地區之外尋找地方安置加沙得巴勒斯坦人。
+關閉 後退 前進
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 2: please wait"></div><p align="center"><em>Image 2: please wait</em></p>
+
+<div align="center"><img src="https://www.voacantonese.com/a/us-and-israel-look-to-africa-to-resettle-palestinians-from-gaza-202503114/8010820.html" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+
+This image contains sensitive content which some people may find offensive or disturbing. Click to reveal
+
+Print Options:
+
+* - [x] Images * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] Comments
+
+取消 打印
+
+Link has been copied to clipboard
+
+關注我們
+
+檢索
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+加沙巴勒斯坦人外遷計畫正在實施 美聯社: 可能地點在非洲
+
+分享
+
+* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
+
+突發新聞
+
+* 美國之音
+
+2025年3月15日
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-8d98-08dc2e7304a1_cx0_cy66_cw0_w1023_r1_s.png&q=75" alt="Image 8: 加沙附近的內提維特哈薩拉以色列社區中被哈馬斯摧毀的房屋，2023年11月15日(美國之音/斯特芬妮·傅萊德)"></div><p align="center"><em>Image 8: 加沙附近的內提維特哈薩拉以色列社區中被哈馬斯摧毀的房屋，2023年11月15日(美國之音/斯特芬妮·傅萊德)</em></p>
+
+加沙附近的內提維特哈薩拉以色列社區中被哈馬斯摧毀的房屋，2023年11月15日(美國之音/斯特芬妮·傅萊德)
+
+華盛頓 — 美國和以色列官員已經與三個東非國家的官員接觸，商談將加沙巴勒斯坦人安置在這三個國家的可能性。出於加沙戰後重建的需要，美國總統唐納德·特朗普（Donald Trump）提議在中東地區之外尋找地方安置加沙得巴勒斯坦人。
 
 美聯社週五（3月14日）報告說，美國和以色列官員向美聯社透露，兩國官員正在與蘇丹、索馬里和從索馬里分裂出來的領土索馬利蘭等非洲國家就此事進行接觸。美聯社說，最新披露的資訊顯示出美以官員對於落實加薩巴勒斯坦人外遷計畫的態度是認真的，儘管這項計畫在阿拉伯世界及其他國家中引起了廣泛的批評，他們稱這個計畫將會產生許多嚴重的法律和道德問題。
 
@@ -1360,6 +1422,8 @@ LG
 
 加沙的巴勒斯坦人拒絕這項計劃，阿拉伯國家也對此表示譴責。本月稍早，阿拉伯國家領導人通過了一項埃及提出的在巴勒斯坦人不用離開的情況下，為加沙進行重建的價值530億美元的計畫。
 
+參與會議的國家就包含了蘇丹和sai日。
+
 不過美聯社引述白宮的話說，特朗普“堅持他的看法”。
 
 美聯社指出，受訪的美以官員不願具名，因為他們討論的是一項秘密的外交行動。美以官員證實已經跟索馬里和索馬利蘭官員有接觸，另有美方官員證實已與蘇丹官員有接觸。但他們都表示並不清楚這項外交行動已經取得多少進展或接觸是在哪一個政府層級進行。
@@ -1368,9 +1432,45 @@ LG
 
 美聯社指出，美以手中握有各種各樣的獎勵措施可以提供給潛在的非洲夥伴，包括財政、外交和安全支援。五年前，特朗普曾經運用同樣的談判策略在中東促成亞伯拉罕協議，讓以色列實現了與阿拉伯聯合大公國和巴林的關係正常化。
 
-2023年是習近平提出的“一帶一路”倡議10週年。中國已投入萬億美元，在世界各地建設基礎設施項目。 自倡議首次提出以來，習近平進一步擴大“一帶一路”項目的範圍，以覆蓋醫療、教育和技術等領域。
+Follow us
 
-標籤：國際、編輯推薦、美國、以色列、巴勒斯坦、索馬里、加沙、哈馬斯、加沙戰爭、特朗普
+打印
+
+This item is part of
+
+* #### 以色列禁援助進入加沙後 胡塞武裝稱將恢復攻擊以色列船隻 * #### 以色列稱將切斷對加沙的電力供應 * #### 特朗普特使：美國與哈馬斯的會晤“非常有益” * #### 埃及提議讓巴勒斯坦人在重建期間留在加沙並讓技術官僚管理加沙
+
+關閉
+
+* 關注我們
+
+* * * * * *
+
+* 視頻
+
+* 聯絡我們
+
+* 聯絡我們
+
+* 音頻
+
+* 新聞報導
+
+* 聚合新聞
+
+* 聚合新聞
+
+* 關於我們
+
+* 其他信息
+
+XS
+
+SM
+
+MD
+
+LG
 
 > 原文出處：[加沙巴勒斯坦人外遷計畫正在實施 美聯社: 可能地點在非洲](https://www.voacantonese.com/a/us-and-israel-look-to-africa-to-resettle-palestinians-from-gaza-202503114/8010820.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1378,9 +1478,9 @@ LG
 ---
 ### 歐盟外交政策主管卡拉斯稱歐盟今年對烏軍援將會翻倍至四百億歐元
 
-*2025-03-14 16:01｜美國之音*
+*2025-03-14 16:01*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20260521205433im_%2Fhttps%3A%2Fgdb.voanews.com%2F01000000-c0a8-0242-39c5-08dbe53c9cd3_w250_r1_s.jpg&q=75" alt="歐盟外交與安全政策高級代表卡婭·卡拉斯"></div><p align="center"><em>歐盟外交與安全政策高級代表卡婭·卡拉斯</em></p>
+華盛頓 —
 
 歐盟下週在布魯塞爾舉行的峰會上有可能討論將今年對烏克蘭的軍援增加一倍的提議。這項建議是由歐盟外交與安全政策高級代表卡婭·卡拉斯（Kaja Kallas）主導的歐盟對外行動署（EEAS）提出。
 
@@ -1418,7 +1518,7 @@ LG
 
 “我們需要保持頭腦冷靜，但當然必要時我們也準備採取行動捍衛我們的利益。”卡拉斯說。
 
-標籤：國際、烏克蘭何去何從、美國、俄羅斯、歐盟、烏克蘭、特朗普、卡拉斯
+This item is part of
 
 > 原文出處：[歐盟外交政策主管卡拉斯稱歐盟今年對烏軍援將會翻倍至四百億歐元](https://www.voacantonese.com/a/china-is-laughing-at-us-trade-wars-eu-top-diplomat-says-20250314/8010742.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1498,7 +1598,7 @@ LG
 
 *2025-03-13 09:47｜美國之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260509172121im_%2Fhttps%3A%2Fgdb.voanews.com%2F223ac1bb-bdd1-45ed-073e-08dd5c8b1668_w250_r1_s.jpg&q=75" alt="2025年3月12日，美國總統特朗普在華盛頓白宮橢圓形辦公室會晤愛爾蘭總理米歇爾馬丁。"></div><p align="center"><em>2025年3月12日，美國總統特朗普在華盛頓白宮橢圓形辦公室會晤愛爾蘭總理米歇爾馬丁。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20260509172121im_%2Fhttps%3A%2Fgdb.voanews.com%2F223ac1bb-bdd1-45ed-073e-08dd5c8b1668_w250_r1_s.jpg&q=75" alt="2025年3月12日，美國總統特朗普在華盛頓白宮橢圓形辦公室會晤愛爾蘭總理米歇爾馬丁。"></div><p align="center"><em>2025年3月12日，美國總統特朗普在華盛頓白宮橢圓形辦公室會晤愛爾蘭總理米歇爾馬丁。</em></p>
 
 美國總統特朗普(Donald Trump)星期三(3月12日)會晤愛爾蘭總理米歇爾·馬丁(Micheál Martin)，就廣泛的議題舉行了會談。儘管兩位領導人承諾擴大兩國間的合作，但雙方在貿易和加薩衝突的議題上存在分歧。
 
@@ -2268,7 +2368,7 @@ This item is part of
 
 萊布斯認為要改變這種情況，應從改善勞動力狀況做起。 “從大幅提高工資到改善福利，從幫助大衆更負擔得起住房，到為從事這項關鍵工作提供稅收優惠，從改善造船廠的生活質量，到增加機器人和自動化的使用，在我看來，如果不能充分應對勞動力的挑戰，所有其他努力都將是微不足道的，”他說。
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/f3a4d554-0afd-4149-0ca9-08dd5c8d307c_w250_r1_s.png?w=800&ssl=1&quality=75" alt="Image 1: 美國海軍助理部長布雷特·賽德爾、國會預算辦公室高級分析師艾瑞克·萊布斯等人3月11日出席國會聽證會。"></div><p align="center"><em>Image 1: 美國海軍助理部長布雷特·賽德爾、國會預算辦公室高級分析師艾瑞克·萊布斯等人3月11日出席國會聽證會。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Ff3a4d554-0afd-4149-0ca9-08dd5c8d307c_w250_r1_s.png&q=75" alt="Image 1: 美國海軍助理部長布雷特·賽德爾、國會預算辦公室高級分析師艾瑞克·萊布斯等人3月11日出席國會聽證會。"></div><p align="center"><em>Image 1: 美國海軍助理部長布雷特·賽德爾、國會預算辦公室高級分析師艾瑞克·萊布斯等人3月11日出席國會聽證會。</em></p>
 
 美國海軍助理部長布雷特·賽德爾、國會預算辦公室高級分析師艾瑞克·萊布斯等人3月11日出席國會聽證會。
 
@@ -3062,11 +3162,11 @@ Link has been copied to clipboard
 
 2025年3月14日
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/2800f4e6-7c1f-4069-08c4-08dd5c8b1668_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 8: 中國《反分裂國家法》實施20年前夕，台灣總統賴清德首次在官方場合明確將中國定義為“境外敵對勢力”。 (取自台灣總統府)"></div><p align="center"><em>Image 8: 中國《反分裂國家法》實施20年前夕，台灣總統賴清德首次在官方場合明確將中國定義為“境外敵對勢力”。 (取自台灣總統府)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F2800f4e6-7c1f-4069-08c4-08dd5c8b1668_w1023_r1_s.jpg&q=75" alt="Image 8: 中國《反分裂國家法》實施20年前夕，台灣總統賴清德首次在官方場合明確將中國定義為“境外敵對勢力”。 (取自台灣總統府)"></div><p align="center"><em>Image 8: 中國《反分裂國家法》實施20年前夕，台灣總統賴清德首次在官方場合明確將中國定義為“境外敵對勢力”。 (取自台灣總統府)</em></p>
 
 中國《反分裂國家法》實施20年前夕，台灣總統賴清德首次在官方場合明確將中國定義為“境外敵對勢力”。 (取自台灣總統府)
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/2800f4e6-7c1f-4069-08c4-08dd5c8b1668_w250_r1.jpg?w=800&ssl=1&quality=75" alt="Image 9: 中國實施《反分裂法》20年趙樂際稱完善“以法懲獨” 制度體系"></div><p align="center"><em>Image 9: 中國實施《反分裂法》20年趙樂際稱完善“以法懲獨” 制度體系</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F2800f4e6-7c1f-4069-08c4-08dd5c8b1668_w250_r1.jpg&q=75" alt="Image 9: 中國實施《反分裂法》20年趙樂際稱完善“以法懲獨” 制度體系"></div><p align="center"><em>Image 9: 中國實施《反分裂法》20年趙樂際稱完善“以法懲獨” 制度體系</em></p>
 
 Video Player is loading.
 
@@ -3876,19 +3976,19 @@ Link has been copied to clipboard
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-北京抨擊台灣對美國“予取予求” 要將台積電變成“美積電”
-
-分享
-
-* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
-
 突發新聞
 
 * 美國之音
 
 2025年2月26日
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F93a93d71-b948-4a64-b53f-cbde5750bf45_cx0_cy9_cw0_w1023_r1_s.jpg&q=75" alt="Image 8: 總部設在台灣新竹的台積電總部。 （2024年11月21日）"></div><p align="center"><em>Image 8: 總部設在台灣新竹的台積電總部。 （2024年11月21日）</em></p>
+北京抨擊台灣對美國“予取予求” 要將台積電變成“美積電”
+
+分享
+
+* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F93a93d71-b948-4a64-b53f-cbde5750bf45_cx0_cy9_cw0_w250_r1_s.jpg&q=75" alt="Image 8: 總部設在台灣新竹的台積電總部。 （2024年11月21日）"></div><p align="center"><em>Image 8: 總部設在台灣新竹的台積電總部。 （2024年11月21日）</em></p>
 
 總部設在台灣新竹的台積電總部。 （2024年11月21日）
 
@@ -4372,7 +4472,7 @@ Link has been copied to clipboard
 
 Video 2
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/eb2dc624-1f51-4e45-fa9f-08dd4a817620_tv_w1023_r0.jpg?w=800&ssl=1&quality=75" alt="Image 8: 消息人士：台灣考慮從美國購買數十億美元的武器"></div><p align="center"><em>Image 8: 消息人士：台灣考慮從美國購買數十億美元的武器</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Feb2dc624-1f51-4e45-fa9f-08dd4a817620_tv_w1023_r0.jpg&q=75" alt="Image 8: 消息人士：台灣考慮從美國購買數十億美元的武器"></div><p align="center"><em>Image 8: 消息人士：台灣考慮從美國購買數十億美元的武器</em></p>
 
 Video Player is loading.
 
@@ -4422,7 +4522,7 @@ No media source currently available
 
 下載
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/a60ec989-7cb5-4c6d-ae5a-1b1a0ecd3fef_w250_r1.jpg?w=800&ssl=1&quality=75" alt="Image 9: 消息人士：台灣考慮從美國購買數十億美元的武器"></div><p align="center"><em>Image 9: 消息人士：台灣考慮從美國購買數十億美元的武器</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa60ec989-7cb5-4c6d-ae5a-1b1a0ecd3fef_w250_r1.jpg&q=75" alt="Image 9: 消息人士：台灣考慮從美國購買數十億美元的武器"></div><p align="center"><em>Image 9: 消息人士：台灣考慮從美國購買數十億美元的武器</em></p>
 
 Loaded: 0%
 
@@ -5300,40 +5400,6 @@ LG
 
 
 ---
-### 海外港人：移英港人推動粵語文化創新 (第一集)
-
-*2024-11-28 23:28*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20251208214642%2Fhttps%3A%2Fgdb.voanews.com%2F01000000-0a00-0242-9ad8-08dbf7383e2c_w50_r5.png&q=75" alt="海外港人"></div><p align="center"><em>海外港人</em></p>
-
-海外港人：移英港人推動粵語文化創新 (第一集)
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20251208214642im_%2Fhttps%3A%2Fgdb.voanews.com%2F01000000-0a00-0242-9498-08dbbf9114f4_w250_r1.png&q=75" alt="海外港人：移英港人推動粵語文化創新 (第一集)"></div>
-
-The URL has been copied to your clipboard
-
-No media source currently available
-
-隨著新學年開始不久，如何確保年幼子女能說得一口流利粵語，繼續成為移居英國香港人父母的關注焦點。一家近年特別針對這社群而創立的港人中文學校負責人承認，他們在推廣粵語教育時面對的困難，不僅在於香港流行文化的式微，也受制於不同華人組織的背景，難以有效合作，致使粵語的承傳工作挑戰重重，其背負的使命也任重道遠。
-
-海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集)
-
-海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集)
-
-海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第二集)
-
-海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第一集)
-
-海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第二集)
-
-海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第一集)
-
-標籤：海外港人
-
-> 原文出處：[海外港人：移英港人推動粵語文化創新 (第一集)](https://www.voacantonese.com/a/7880236.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 海外港人：離散香港青年 用“另類”方式説好香港故事 (第二集)
 
 *2024-11-27 19:33*
@@ -5932,19 +5998,19 @@ Link has been copied to clipboard
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-白宮向播客和網紅開放媒體報道
-
-分享
-
-* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
-
 突發新聞
 
 * 宋禮安
 
 2025年1月29日
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fb7aed9f6-157f-4a08-871d-1234a2a25e47_w1023_r1_s.jpg&q=75" alt="Image 8: 白宮新聞秘書卡洛琳·萊維特在1月28日首次主持白宮簡報會。 (2025年1月28日)"></div><p align="center"><em>Image 8: 白宮新聞秘書卡洛琳·萊維特在1月28日首次主持白宮簡報會。 (2025年1月28日)</em></p>
+白宮向播客和網紅開放媒體報道
+
+分享
+
+* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fb7aed9f6-157f-4a08-871d-1234a2a25e47_w250_r1_s.jpg&q=75" alt="Image 8: 白宮新聞秘書卡洛琳·萊維特在1月28日首次主持白宮簡報會。 (2025年1月28日)"></div><p align="center"><em>Image 8: 白宮新聞秘書卡洛琳·萊維特在1月28日首次主持白宮簡報會。 (2025年1月28日)</em></p>
 
 白宮新聞秘書卡洛琳·萊維特在1月28日首次主持白宮簡報會。 (2025年1月28日)
 

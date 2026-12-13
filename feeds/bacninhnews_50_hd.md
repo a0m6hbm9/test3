@@ -514,7 +514,7 @@ SLP是东南亚工业和物流基础设施开发商，为现代生产业和供�
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fct4.jpg&q=75)
 
-![](https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/kt.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fkt.jpg&q=75)
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Fkt.jpg&q=75)
 
@@ -964,7 +964,7 @@ SLP在北宁市开工建设一座占地12.7万平方米的双层厂房项目
 
 （北宁报网）2026年12月，SLP正式启动了位于北宁市安丰II-C工业园区的双层现成厂房（RBF）的SLP园区安丰2C建设项目。该项目标志着SLP在越南北部扩张战略的下一步，同时也为越南最具活力的工业中心之一增添了现代化、灵活且可立即投入运营的生产空间。
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fct4.jpg&q=75)
+![](https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/ct4.jpg?w=1200&ssl=1&quality=75)
 
 外交部例行记者会：越共中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
 
@@ -1576,7 +1576,7 @@ SLP在北宁市开工建设一座占地12.7万平方米的双层厂房项目
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fkt.jpg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fct.jpg&q=75)
+![](https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/ct.jpg?w=1200&ssl=1&quality=75)
 
 標籤：新加坡国会议长谢健平访问北宁
 
@@ -1592,7 +1592,7 @@ SLP在北宁市开工建设一座占地12.7万平方米的双层厂房项目
 
 (北宁报网）12月8日上午，越南海警在河内举行2026年第三届“越南海警与朋友们”交流活动开幕式。来自10个国家的海上执法力量及多个国际组织代表出席活动，旨在增进互信、分享经验并推动海上安全保障合作。 ​
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fct.jpg&q=75)
+![](https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/ct.jpg?w=1200&ssl=1&quality=75)
 
 来自10个国家的海上执法力量代表团、国际机构和组织代表，以及越南海警首长、职能机构代表出席开幕式。
 

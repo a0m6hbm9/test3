@@ -1,3 +1,75 @@
+### Lee Majors, star of Six Million Dollar Man, dies aged 87
+
+*2026-12-13 20:57*
+
+Lee Majors, who was among the biggest stars in American television and pop culture in the 1970s and '80s, has died.
+
+標籤：Arts, Culture and Entertainment、Death and Dying、Movies、Television
+
+> 原文出處：[Lee Majors, star of Six Million Dollar Man, dies aged 87](https://www.abc.net.au/news/2026-12-14/lee-majors-six-million-dollar-man-dies-aged-87/107495308)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### NDIS cuts force 23yo woman out of home and into hospital
+
+*2026-12-13 20:23｜Charlotte Wilkes*
+
+An NDIS support provider is $80,000 in debt after trying to help maintain a woman's previous level of essential care.
+
+標籤：People With Disability、Carers、Health Policy
+
+> 原文出處：[NDIS cuts force 23yo woman out of home and into hospital](https://www.abc.net.au/news/2026-12-14/woman-with-disability-in-hospital-after-ndis-cuts/107480266)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Another 40C day for parts of Sydney as heatwave rolls on
+
+*2026-12-13 20:18*
+
+A cool change is forecast to move up the NSW coast from Monday afternoon, bringing much-needed relief to parts of the state after 40-degree-plus temperatures.
+
+標籤：Heatwaves、Weather Forecasts
+
+> 原文出處：[Another 40C day for parts of Sydney as heatwave rolls on](https://www.abc.net.au/news/2026-12-14/nsw-heatwave-conditions-continue-suburbs-to-hit-40-degrees/107494238)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Young doctor's cancer journey prompts medical graduate to stay regional
+
+*2026-12-13 20:13｜Katrina Beavan*
+
+Medical students at the city-based university can now complete their entire studies from select regional locations. As the program's inaugural cohort graduates, there are calls to build on it to address the rural doctor shortage.
+
+標籤：Doctors and Medical Professionals、Universities、Regional Communities
+
+> 原文出處：[Young doctor's cancer journey prompts medical graduate to stay regional](https://www.abc.net.au/news/2026-12-14/uq-medical-pathway-class-graduates-doctor-shortage/107479250)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Aussie misses maiden European Tour win as Frenchman hits eagle on last hole
+
+*2026-12-13 20:06*
+
+Austin Bautista has come agonisingly close to celebrating a memorable 30th birthday, but was undone by his own error and a moment of brilliance by Frenchman Julien Sale.
+
+標籤：Golf、Sport
+
+> 原文出處：[Aussie misses maiden European Tour win as Frenchman hits eagle on last hole](https://www.abc.net.au/news/2026-12-14/austin-bautista-ties-for-second-at-european-tour-mauritius-open/107495228)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Emotional Wilson fulfils promise to dad as he claims world title
+
+*2026-12-13 20:04*
+
+Australia's newest boxing world champion has detailed the extent of his rough upbringing in the aftermath of an emotional triumph on the Gold Coast.
+
+標籤：Boxing、Sport
+
+> 原文出處：[Emotional Wilson fulfils promise to dad as he claims world title](https://www.abc.net.au/news/2026-12-14/liam-wilson-wba-super-featherweight-world-title/107495230)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Live: ASX to edge higher after Wall Street pulls out of dive, oil prices sink on renewed peace hopes
 
 *2026-12-13 20:00｜Stephen Letts*
@@ -10,15 +82,15 @@ The ASX is set to follow Wall Street's lead higher after oil prices and global i
 
 
 ---
-### Live: PM meets with OpenAI chief during trip to the US
+### Live: OpenAI chief tells PM 'no evidence' its models behind cyber attacks
 
 *2026-12-13 19:58｜Joshua Boscaini*
 
-OpenAI's chief tells the prime minister there is no evidence its artificial intelligence models are behind cyber attacks on Australian businesses. Follow live.
+Anthony Albanese meets with OpenAI chief during the prime minister's visit to the US. Follow live.
 
 標籤：Government and Politics、Federal Government、Parliament
 
-> 原文出處：[Live: PM meets with OpenAI chief during trip to the US](https://www.abc.net.au/news/2026-12-14/federal-politics-live-blog-albanese-openai-meeting/107495226)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Live: OpenAI chief tells PM 'no evidence' its models behind cyber attacks](https://www.abc.net.au/news/2026-12-14/federal-politics-live-blog-albanese-openai-meeting/107495226)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -178,18 +250,6 @@ There are concerns about shrinking opportunities for young Tasmanian workers, af
 
 
 ---
-### Albanese contemplates a political reset as new poll paints stark picture
-
-*2026-12-13 18:00｜Patricia Karvelas*
-
-Australians are heading into this summer with confidence in the federal government at 26.3 per cent, lower than it was during the Black Summer fires.
-
-標籤：Federal Government、Federal Parliament、ALP、Community and Society
-
-> 原文出處：[Albanese contemplates a political reset as new poll paints stark picture](https://www.abc.net.au/news/2026-12-14/anupoll-dissatisfaction-grows/107494582)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### Are higher interest rates really a bad thing?
 
 *2026-12-13 18:00｜Jessica Irvine*
@@ -199,6 +259,18 @@ It's a commonly held view — among borrowers, at least — that higher interest
 標籤：Interest Rates、Economy、Cost of Living
 
 > 原文出處：[Are higher interest rates really a bad thing?](https://www.abc.net.au/news/2026-12-14/are-higher-interest-rates-really-such-a-bad-thing/107492736)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Albanese contemplates a political reset as new poll paints stark picture
+
+*2026-12-13 18:00｜Patricia Karvelas*
+
+Australians are heading into this summer with confidence in the federal government at 26.3 per cent, lower than it was during the Black Summer fires.
+
+標籤：Federal Government、Federal Parliament、ALP、Community and Society
+
+> 原文出處：[Albanese contemplates a political reset as new poll paints stark picture](https://www.abc.net.au/news/2026-12-14/anupoll-dissatisfaction-grows/107494582)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -223,75 +295,3 @@ Israel's new foreign minister is vowing the country's new government will reset 
 標籤：World Politics、Foreign Affairs、Unrest, Conflict and War
 
 > 原文出處：['Human suffering is not a weapon': Israel's new foreign minister wants a reset](https://www.abc.net.au/news/2026-12-14/israel-foreign-minister-yair-lapid-speech-palestinian-suffering/107494684)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### US rallies honour Chinese chef killed in NYC subway attack
-
-*2026-12-13 09:26｜Rex Siu*
-
-Thousands of demonstrators have turned out to rallies, marches and vigils across the US to honour a Chinese immigrant killed in New York City in a crime that has sparked global outrage.
-
-標籤：Protests and Demonstrations、Crime、Immigration
-
-> 原文出處：[US rallies honour Chinese chef killed in NYC subway attack](https://www.abc.net.au/news/2026-12-13/us-rallies-honour-immigrant-jie-cai-liang-nyc-subway-attack/107494450)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Spinner Rocchiccioli's Test summer ends in injury heartbreak
-
-*2026-12-13 09:11｜Tom Wildie*
-
-A dropped catch ends Corey Rocchiccioli's debut Test summer, with Australia to call up two more spinners.
-
-標籤：Cricket、Sport
-
-> 原文出處：[Spinner Rocchiccioli's Test summer ends in injury heartbreak](https://www.abc.net.au/news/2026-12-13/cricket-rocchiccioli-injury-out-of-test-series/107494548)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Quick hits: Carey's exploding bat and Cummins's 150
-
-*2026-12-13 09:02｜Henry Hanson*
-
-Alex Carey obliterates his bat, and a determined Pat Cummins observes a marathon vigil as Australia and New Zealand draw in Perth. Here are the quick hits from day five.
-
-標籤：Cricket、Sport
-
-> 原文出處：[Quick hits: Carey's exploding bat and Cummins's 150](https://www.abc.net.au/news/2026-12-13/australia-new-zealand-first-test-day-five-quick-hits/107494200)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Australia and New Zealand emerge from Perth bruised but unbeaten
-
-*2026-12-13 08:55｜Dean Bilton*
-
-Both Australia and New Zealand will be left to count the cost of a gruelling draw in Perth after a game that promised so much but ultimately fizzled out.
-
-標籤：Cricket、Sport
-
-> 原文出處：[Australia and New Zealand emerge from Perth bruised but unbeaten](https://www.abc.net.au/news/2026-12-13/australia-new-zealand-first-test-day-five-analysis/107494302)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Governor-general shares first photos of Helen Haines since alleged attack
-
-*2026-12-13 08:41*
-
-A post on Governor-General Sam Mostyn's social media account said she had spent some time with Helen Haines and her husband Phil on Sunday afternoon.
-
-標籤：Health、Community and Society、Federal Government、Disabilities
-
-> 原文出處：[Governor-general shares first photos of Helen Haines since alleged attack](https://www.abc.net.au/news/2026-12-13/helen-haines-photos-released/107494478)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Melbourne's Jewish community looks for a brighter future after Bondi
-
-*2026-12-13 07:48｜Melissa Brown*
-
-Members of Melbourne's Jewish community have gathered in St Kilda at Songs for Bondi, a memorial to mark one year since the Bondi terror attack that killed 16 people.
-
-標籤：Communities、Funerals and Memorial Services、Terrorist Attacks
-
-> 原文出處：[Melbourne's Jewish community looks for a brighter future after Bondi](https://www.abc.net.au/news/2026-12-13/songs-for-bondi-commemorations-melbourne-jewish-community/107489228)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準

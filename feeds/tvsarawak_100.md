@@ -170,7 +170,7 @@ Pada masa sama, Bidah menzahirkan penghargaan kepada petugas Polis Diraja Malays
 
 *2026-12-13 03:45｜Muqri Aziz*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Watermark-16-1.png?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWatermark-16-1.png&q=75)
 
 TEBEDU, 13 Dis: Kegagalan Parti Bansa Dayak Sarawak (PBDS) memenangi kesemua 29 kerusi Dewan Undangan Negeri (DUN) yang ditandinginya pada Pilihan Raya Umum (PRU) Dewan Undangan Negeri (DUN) Sarawak Ke-13 membuktikan rakyat menolak politik berasaskan kaum.
 

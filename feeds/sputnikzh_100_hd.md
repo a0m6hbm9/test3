@@ -10,7 +10,7 @@ https://sputniknews.cn/20261214/1074637364.html
 
 2026-12-14T02:00+0800
 
-https://cdn.sputniknews.cn/img/07e9/05/08/1065391714_0:183:3168:1965_1920x0_80_0_0_6d3228478ea71063480ee8e78c843b48.jpg
+https://cdn.sputniknews.cn/img/07e9/05/08/1065391714_0:183:3168:1965_1920x0_80_0_0_a8fd2ef2550de4665948239ad35afe59.jpg.webp
 
 此前媒体援引白宫消息报道，美国总统唐纳德·特朗普将于12月15日晚G20峰会结束后在迈阿密与习近平会晤。G20峰会将于12月14日至15日在迈阿密举行，将结束美国2026年担任“二十国集团”轮值主席国任期。俄罗斯代表团已组建完毕，将由俄罗斯外长谢尔盖·拉夫罗夫率领。
 
@@ -20,15 +20,15 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07e9/05/08/1065391714_437:0:3168:2048_1920x0_80_0_0_eff8ba01374b950acde8e1c41cbb6b71.jpg
+https://cdn.sputniknews.cn/img/07e9/05/08/1065391714_437:0:3168:2048_1920x0_80_0_0_72ae087fa8ea2515c653582e1b006c04.jpg.webp
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/05/08/1065391714_0:183:3168:1965_1920x0_80_0_0_6d3228478ea71063480ee8e78c843b48.jpg?w=1200&ssl=1&quality=75" alt="习近平抵达迈阿密，数百名同胞沿途迎接 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>习近平抵达迈阿密，数百名同胞沿途迎接 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/05/08/1065391714_0:183:3168:1965_1920x0_80_0_0_a8fd2ef2550de4665948239ad35afe59.jpg.webp?w=1200&ssl=1&quality=75" alt="习近平抵达迈阿密，数百名同胞沿途迎接 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>习近平抵达迈阿密，数百名同胞沿途迎接 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 据俄罗斯卫星通讯社记者报道，抵达迈阿密出席G20峰会的中国国家主席习近平受到数百名同胞的迎接，他们列队站在其车队经过的道路两旁。
 
 此前媒体援引白宫消息报道，美国总统唐纳德·特朗普将于12月15日晚G20峰会结束后在迈阿密与会晤。G20峰会将于12月14日至15日在迈阿密举行，将结束美国2026年担任“二十国集团”轮值主席国任期。俄罗斯代表团已组建完毕，将由俄罗斯外长谢尔盖·拉夫罗夫率领。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/102887/09/1028870959_0:6:2754:1108_1920x0_80_0_0_798559437d8af6b2d994d66ad8126b8e.jpg?w=1200&ssl=1&quality=75" alt="俄参议员：普京出席二十国集团峰会表明俄罗斯持开放态度 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>俄参议员：普京出席二十国集团峰会表明俄罗斯持开放态度 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/102887/09/1028870959_0:6:2754:1108_1920x0_80_0_0_ad558a4af07317fbd13b0cffe08217a3.jpg.webp?w=1200&ssl=1&quality=75" alt="俄参议员：普京出席二十国集团峰会表明俄罗斯持开放态度 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>俄参议员：普京出席二十国集团峰会表明俄罗斯持开放态度 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
 
 俄参议员：普京出席二十国集团峰会表明俄罗斯持开放态度
 
@@ -3478,6 +3478,114 @@ https://cdn.sputniknews.cn/img/07ea/09/03/1073054604_70:0:955:664_1920x0_80_0_0_
 
 
 ---
+### 莫斯科市长表示又有五架无人机被击落
+
+*2026-12-14 04:59｜俄罗斯卫星通讯社*
+
+LiveInternet counter /LiveInternet
+
+https://sputniknews.cn/20261214/1074638438.html
+
+俄罗斯卫星通讯社莫斯科电 莫斯科市长谢尔盖·索比亚宁表示，又有五架无人机被击落。 2026年12月14日, 俄罗斯卫星通讯社
+
+2026-12-14T04:59+0800
+
+https://cdn.sputniknews.cn/img/07e9/0b/06/1068242925_0:126:2409:1481_1920x0_80_0_0_c20e5fb497867e1f2fab8bcf572b62b5.jpg.webp
+
+索比亚宁在Max平台上写道，“又有五架无人机被击落。”
+
+https://sputniknews.cn/20261214/1074637944.html
+
+feedback.cn@sputniknews.com
+
+MIA „Rossiya Segodnya“
+
+https://cdn.sputniknews.cn/img/07e9/0b/06/1068242925_134:0:2275:1606_1920x0_80_0_0_735a73aaea9a284d5fb467df17fa9572.jpg.webp
+
+© Sputnik / Ramil Sitdikov
+
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/0b/06/1068242925_0:126:2409:1481_1920x0_80_0_0_c20e5fb497867e1f2fab8bcf572b62b5.jpg.webp?w=1200&ssl=1&quality=75" alt="俄罗斯防空系统 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>俄罗斯防空系统 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+
+俄罗斯卫星通讯社莫斯科电 莫斯科市长谢尔盖·索比亚宁表示，又有五架无人机被击落。
+
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e8/04/05/1058194233_0:407:3089:1643_1920x0_80_0_0_cc3b58b68dcb16142c4dc7db08b70a25.jpg.webp?w=1200&ssl=1&quality=75" alt="俄罗斯防空系统 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div>
+
+莫斯科市长索比亚宁：国防部防空部队击落13架飞往莫斯科的无人机
+
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=1200&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+
+© 2026 Sputnik (卫星社) 所有权利均受保护 18+
+
+京公网安备11010502053235号
+
+![](https://i3.wp.com/cdn.sputniknews.cn/i/sites/cn/cn-license.png?w=1200&ssl=1&quality=75)
+
+![](https://cdn.sputniknews.cn/i/loader.svg?)
+
+標籤：军事、俄罗斯、莫斯科、无人机
+
+> 原文出處：[莫斯科市长表示又有五架无人机被击落](https://sputniknews.cn/20261214/1074638438.html)｜授權：版權屬俄羅斯衛星通訊社（Rossiya Segodnya）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 莫斯科市长索比亚宁：国防部防空部队击落13架飞往莫斯科的无人机
+
+*2026-12-14 04:21｜俄罗斯卫星通讯社*
+
+LiveInternet counter /LiveInternet
+
+https://sputniknews.cn/20261214/1074637944.html
+
+莫斯科市长索比亚宁：国防部防空部队击落13架飞往莫斯科的无人机
+
+俄罗斯卫星通讯社莫斯科电 莫斯科市长谢尔盖·索比亚宁宣布，国防部防空部队击落了13架飞往莫斯科的无人机。 2026年12月14日, 俄罗斯卫星通讯社
+
+2026-12-14T04:21+0800
+
+https://cdn.sputniknews.cn/img/07e8/04/05/1058194233_0:0:3089:1738_1920x0_80_0_0_54b58617e7b040be2b42f10c7fef9f5b.jpg
+
+索比亚宁在Max平台上写道：“国防部防空部队击落了13架飞往莫斯科的无人机。”
+
+https://sputniknews.cn/20261208/1074534494.html
+
+feedback.cn@sputniknews.com
+
+MIA „Rossiya Segodnya“
+
+https://cdn.sputniknews.cn/img/07e8/04/05/1058194233_180:0:2911:2048_1920x0_80_0_0_958ee30ac5ef2509b8ca85b186ae497c.jpg
+
+© Sputnik / Alexey Malgavko
+
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e8/04/05/1058194233_0:0:3089:1738_1920x0_80_0_0_54b58617e7b040be2b42f10c7fef9f5b.jpg?w=1200&ssl=1&quality=75" alt="俄罗斯防空系统 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>俄罗斯防空系统 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+
+俄罗斯卫星通讯社莫斯科电 莫斯科市长谢尔盖·索比亚宁宣布，国防部防空部队击落了13架飞往莫斯科的无人机。
+
+在Max平台上写道：“国防部防空部队击落了13架飞往莫斯科的无人机。”
+
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0b/01/1073887531_0:289:3678:1760_1920x0_80_0_0_22d6902065a76c075d788711efa32f30.jpg?w=1200&ssl=1&quality=75" alt="俄国防部：俄防空系统一天内击落539架无人机和4枚“海玛斯”火箭弹 - 俄罗斯卫星通讯社, 1920, 08.12.2026"></div><p align="center"><em>俄国防部：俄防空系统一天内击落539架无人机和4枚“海玛斯”火箭弹 - 俄罗斯卫星通讯社, 1920, 08.12.2026</em></p>
+
+俄国防部：俄防空系统一天内击落539架无人机和4枚“海玛斯”火箭弹
+
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=1200&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+
+© 2026 Sputnik (卫星社) 所有权利均受保护 18+
+
+京公网安备11010502053235号
+
+![](https://i3.wp.com/cdn.sputniknews.cn/i/sites/cn/cn-license.png?w=1200&ssl=1&quality=75)
+
+![](https://cdn.sputniknews.cn/i/loader.svg?)
+
+標籤：军事、俄罗斯、莫斯科、无人机
+
+> 原文出處：[莫斯科市长索比亚宁：国防部防空部队击落13架飞往莫斯科的无人机](https://sputniknews.cn/20261214/1074637944.html)｜授權：版權屬俄羅斯衛星通訊社（Rossiya Segodnya）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 专家：一枚“萨尔马特”几乎足以毁灭英国这样的国家
 
 *2026-12-14 01:08｜俄罗斯卫星通讯社*
@@ -3552,7 +3660,7 @@ https://sputniknews.cn/20261213/1074636215.html
 
 2026-12-13T23:27+0800
 
-https://cdn.sputniknews.cn/img/07e9/0c/1e/1069125927_0:113:3008:1805_1920x0_80_0_0_c131446dc014f4d08d9fd69ede707da1.jpg.webp
+https://cdn.sputniknews.cn/img/07e9/0c/1e/1069125927_0:113:3008:1805_1920x0_80_0_0_012a1a7c49b3f2982dcfe3b962c99305.jpg
 
 卫星通讯社维也纳12月13日电 俄罗斯常驻欧安组织代表德米特里·波利扬斯基表示，欧洲人将乌克兰当作试验场，而他们自己却试图避免直接卷入冲突。 波利扬斯基认为，乌克兰目前就像一家“私人军事公司”，用欧洲的资金作战，使用欧洲人为其购买的武器。 俄罗斯常驻欧安组织代表强调，欧洲的首要目标是尽可能削弱俄罗斯，以便为其自身重新武装和准备对俄军事行动争取时间。波利扬斯基指出，根据法国总统马克龙和英国首相伯纳姆的通话记录，欧洲人正试图将乌克兰冲突延长至2029年。与此同时，他们却对乌克兰人民的命运漠不关心。 此前，一份马克龙与伯纳姆之间的对话记录在网上流传。他们在对话中讨论了拖延谈判并表达了延长乌克兰冲突直至2029年的意图。此外，他们还讨论了夺取加里宁格勒和克里米亚，以及切断俄罗斯通往地中海的出海口。 11月，波利扬斯基在欧安组织常设理事会会议上表示，乌克兰已沦为试验场，测试未来将用于对付俄罗斯的技术。俄罗斯常驻欧安组织代表指出，北约官员毫不掩饰地表示，新型武器只有在乌克兰经过测试后才能正式服役。
 
@@ -3562,13 +3670,13 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07e9/0c/1e/1069125927_277:0:3008:2048_1920x0_80_0_0_254fb82e899a0ba04969292b888fceab.jpg.webp
+https://cdn.sputniknews.cn/img/07e9/0c/1e/1069125927_277:0:3008:2048_1920x0_80_0_0_4c7cf6e9993fff9bd1c8d8b41e8eaa79.jpg
 
 俄罗斯, 欧安组织, 代表, 乌克兰, 试验场
 
 © AP Photo / Markus Schreiber
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/0c/1e/1069125927_0:113:3008:1805_1920x0_80_0_0_c131446dc014f4d08d9fd69ede707da1.jpg.webp?w=1200&ssl=1&quality=75" alt="俄罗斯常驻欧安组织代表称欧洲人将乌克兰当作试验场 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>俄罗斯常驻欧安组织代表称欧洲人将乌克兰当作试验场 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/0c/1e/1069125927_0:113:3008:1805_1920x0_80_0_0_012a1a7c49b3f2982dcfe3b962c99305.jpg?w=1200&ssl=1&quality=75" alt="俄罗斯常驻欧安组织代表称欧洲人将乌克兰当作试验场 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>俄罗斯常驻欧安组织代表称欧洲人将乌克兰当作试验场 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
 
 卫星通讯社维也纳12月13日电 俄罗斯常驻欧安组织代表德米特里·波利扬斯基表示，欧洲人将乌克兰当作试验场，而他们自己却试图避免直接卷入冲突。
 
@@ -3582,7 +3690,7 @@ https://cdn.sputniknews.cn/img/07e9/0c/1e/1069125927_277:0:3008:2048_1920x0_80_0
 
 11月，波利扬斯基在欧安组织常设理事会会议上表示，乌克兰已沦为试验场，测试未来将用于对付俄罗斯的技术。俄罗斯常驻欧安组织代表指出，北约官员毫不掩饰地表示，新型武器只有在乌克兰经过测试后才能正式服役。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/0c/01/1068638761_0:162:3074:1391_1920x0_80_0_0_2b773cbb829ed740d47061713c5c9326.jpg.webp?w=1200&ssl=1&quality=75" alt="德米特里·基谢廖夫 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>德米特里·基谢廖夫 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/0c/01/1068638761_0:162:3074:1391_1920x0_80_0_0_f13398b12352e052a9f50c25c9720f23.jpg?w=1200&ssl=1&quality=75" alt="德米特里·基谢廖夫 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>德米特里·基谢廖夫 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
 
 <div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
@@ -3614,7 +3722,7 @@ https://sputniknews.cn/20261213/1074635987.html
 
 2026-12-13T22:40+0800
 
-https://cdn.sputniknews.cn/img/07e9/0c/01/1068638761_0:238:3073:1967_1920x0_80_0_0_29d043dbd0642145c01951a6003ea7fd.jpg.webp
+https://cdn.sputniknews.cn/img/07e9/0c/01/1068638761_0:238:3073:1967_1920x0_80_0_0_e5fa6a17895b5dc51152acb855bf234e.jpg
 
 此前，乌克兰总理谢尔希·科列茨基在接受德国之声采访时表示，2027年该国的军事开支将达到1500亿欧元。而其中只有三分之一的开支将由乌克兰自身承担，其余由国际伙伴承担。 他指出，欧洲划拨给基辅军事援助的资金实际上正用于进一步摧毁乌克兰，并制造那里难以忍受的生活条件。
 
@@ -3624,13 +3732,13 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07e9/0c/01/1068638761_0:0:2732:2048_1920x0_80_0_0_d9fd50d535c3d003e653f762db0bbd21.jpg.webp
+https://cdn.sputniknews.cn/img/07e9/0c/01/1068638761_0:0:2732:2048_1920x0_80_0_0_f3515da585d0bd51e2caf340dbfac21f.jpg
 
 俄罗斯, 德米特里•基谢廖夫, 欧洲, 乌克兰, 重建
 
 © Sputnik / Kirill Zykov
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/0c/01/1068638761_0:238:3073:1967_1920x0_80_0_0_29d043dbd0642145c01951a6003ea7fd.jpg.webp?w=1200&ssl=1&quality=75" alt="德米特里·基谢廖夫 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>德米特里·基谢廖夫 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/0c/01/1068638761_0:238:3073:1967_1920x0_80_0_0_e5fa6a17895b5dc51152acb855bf234e.jpg?w=1200&ssl=1&quality=75" alt="德米特里·基谢廖夫 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>德米特里·基谢廖夫 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月13日电 俄罗斯知名记者德米特里·基谢廖夫称，支持基辅军事开支的欧洲实际上是在为乌克兰的进一步毁灭提供资金，并且欧洲并没有重建这个国家的计划。
 
@@ -3640,7 +3748,7 @@ https://cdn.sputniknews.cn/img/07e9/0c/01/1068638761_0:0:2732:2048_1920x0_80_0_0
 
 他指出，欧洲划拨给基辅军事援助的资金实际上正用于进一步摧毁乌克兰，并制造那里难以忍受的生活条件。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/03/1e/1070502288_0:143:3089:1379_1920x0_80_0_0_0da060306c510eff906e48b8f211732a.jpg.webp?w=1200&ssl=1&quality=75" alt="德米特里·基谢廖夫 - 俄罗斯卫星通讯社, 1920, 30.11.2026"></div><p align="center"><em>德米特里·基谢廖夫 - 俄罗斯卫星通讯社, 1920, 30.11.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/03/1e/1070502288_0:143:3089:1379_1920x0_80_0_0_7548e98cc4266d18dda55ab49057575a.jpg?w=1200&ssl=1&quality=75" alt="德米特里·基谢廖夫 - 俄罗斯卫星通讯社, 1920, 30.11.2026"></div><p align="center"><em>德米特里·基谢廖夫 - 俄罗斯卫星通讯社, 1920, 30.11.2026</em></p>
 
 <div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
@@ -3730,7 +3838,7 @@ https://sputniknews.cn/20261213/1074634362.html
 
 2026-12-13T18:01+0800
 
-https://cdn.sputniknews.cn/img/102887/09/1028870959_0:0:2754:1549_1920x0_80_0_0_1ba0b3b048647c0bafa22b7365a12610.jpg
+https://cdn.sputniknews.cn/img/102887/09/1028870959_0:0:2754:1549_1920x0_80_0_0_2c02a85c2a3970c343f59015ec8b68a2.jpg.webp
 
 此前，美国总统唐纳德·特朗普表示，普京可能通过视频连线方式参加在迈阿密举行的二十国集团峰会。俄罗斯总统新闻秘书德米特里·佩斯科夫向俄罗斯卫星通讯社表示，俄方正与峰会主办方协调普京远程参会的技术细节。贾巴罗夫还表示，即将举行的峰会值得关注，并祝愿俄罗斯总统参会顺利。二十国集团峰会将于12月14日至15日在迈阿密举行，届时美国2026年二十国集团轮值主席国任期将画上句号。
 
@@ -3740,11 +3848,11 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/102887/09/1028870959_23:0:2754:2048_1920x0_80_0_0_c8d1f32a98ed567c66a6ca3e6bfc54dd.jpg
+https://cdn.sputniknews.cn/img/102887/09/1028870959_23:0:2754:2048_1920x0_80_0_0_9996cbeda09630907d2f799a4004d235.jpg.webp
 
 © Sputnik / Ilya Pitalev
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/102887/09/1028870959_0:0:2754:1549_1920x0_80_0_0_1ba0b3b048647c0bafa22b7365a12610.jpg?w=1200&ssl=1&quality=75" alt="俄参议员：普京出席二十国集团峰会表明俄罗斯持开放态度 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>俄参议员：普京出席二十国集团峰会表明俄罗斯持开放态度 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/102887/09/1028870959_0:0:2754:1549_1920x0_80_0_0_2c02a85c2a3970c343f59015ec8b68a2.jpg.webp?w=1200&ssl=1&quality=75" alt="俄参议员：普京出席二十国集团峰会表明俄罗斯持开放态度 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>俄参议员：普京出席二十国集团峰会表明俄罗斯持开放态度 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
 
 俄罗斯参议员弗拉基米尔·贾巴罗夫认为，俄罗斯总统普京出席二十国集团（G20）峰会表明俄方对同西方开展对话持开放态度。
 
@@ -3756,7 +3864,7 @@ https://cdn.sputniknews.cn/img/102887/09/1028870959_23:0:2754:2048_1920x0_80_0_0
 
 二十国集团峰会将于12月14日至15日在迈阿密举行，届时美国2026年二十国集团轮值主席国任期将画上句号。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0b/12/1074178575_0:410:3070:1638_1920x0_80_0_0_99665291b0768b1db9653feec9c3bbba.jpg?w=1200&ssl=1&quality=75" alt="习近平 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>习近平 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0b/12/1074178575_0:410:3070:1638_1920x0_80_0_0_4d2053da3fba8c368191893ea957e276.jpg.webp?w=1200&ssl=1&quality=75" alt="习近平 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>习近平 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
 
 习近平离京赴迈阿密出席G20领导人第二十一次峰会
 
@@ -3794,7 +3902,7 @@ https://sputniknews.cn/20261213/1074634157.html
 
 2026-12-13T17:14+0800
 
-https://cdn.sputniknews.cn/img/07ea/0c/0a/1074585825_0:56:1024:632_1920x0_80_0_0_807f91ef4cdf9fede009fbae9824343e.jpg
+https://cdn.sputniknews.cn/img/07ea/0c/0a/1074585825_0:56:1024:632_1920x0_80_0_0_fcd1f224a833255ba76dc3b955fbd13e.jpg.webp
 
 当被问及俄罗斯是否已经做好击退欧洲可能发动的进攻准备时，普京说：“我（在直播连线活动上——编者注）谈到了战备状态、我们武装力量的装备水平。这些都在不断完善中，战斗力和能力的方方面面都在提升，这其中也包括战略力量。”
 
@@ -3804,17 +3912,17 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07ea/0c/0a/1074585825_55:0:970:686_1920x0_80_0_0_fa7dfcdd76f468a8b965648cd8fbee17.jpg
+https://cdn.sputniknews.cn/img/07ea/0c/0a/1074585825_55:0:970:686_1920x0_80_0_0_f23622877462a3bd70d843f150691775.jpg.webp
 
 © Sputnik / Grigoriy Sysoev
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/0a/1074585825_0:56:1024:632_1920x0_80_0_0_807f91ef4cdf9fede009fbae9824343e.jpg?w=1200&ssl=1&quality=75" alt="普京：在世界上所有核大国中，俄拥有最现代化的打击手段 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>普京：在世界上所有核大国中，俄拥有最现代化的打击手段 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/0a/1074585825_0:56:1024:632_1920x0_80_0_0_fcd1f224a833255ba76dc3b955fbd13e.jpg.webp?w=1200&ssl=1&quality=75" alt="普京：在世界上所有核大国中，俄拥有最现代化的打击手段 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>普京：在世界上所有核大国中，俄拥有最现代化的打击手段 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月13日电 俄罗斯总统普京表示，在世界上所有核大国中，俄罗斯拥有最现代化的打击手段。
 
 对俄罗斯电视台记者扎鲁宾说：“世界上任何一个核大国都没有这样的整体面貌，也不存在如此现代化的打击手段。”
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/102994/85/1029948588_0:175:1909:939_1920x0_80_0_0_6324b0f17d4ed0123a129567c14e893b.jpg?w=1200&ssl=1&quality=75" alt="普京：俄军与国防工业企业完成任务，将“萨尔马特”投入战斗值班 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>普京：俄军与国防工业企业完成任务，将“萨尔马特”投入战斗值班 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/102994/85/1029948588_0:175:1909:939_1920x0_80_0_0_2ccb3aa8a801b9f1132454d77723a198.jpg.webp?w=1200&ssl=1&quality=75" alt="普京：俄军与国防工业企业完成任务，将“萨尔马特”投入战斗值班 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>普京：俄军与国防工业企业完成任务，将“萨尔马特”投入战斗值班 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
 
 普京：俄军与国防工业企业完成任务，将“萨尔马特”投入战斗值班
 
@@ -4149,66 +4257,6 @@ CHEBUART项目旨在向海外公众和专业界介绍当代俄罗斯艺术家和
 標籤：俄罗斯、文化、动画
 
 > 原文出處：[俄罗斯经典卡通形象大耳猴迎来60周年，香港办展庆祝](https://sputniknews.cn/20261213/1074632944.html)｜授權：版權屬俄羅斯衛星通訊社（Rossiya Segodnya）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 特朗普：俄罗斯是G20成员，而乌克兰不是
-
-*2026-12-13 12:26｜俄罗斯卫星通讯社*
-
-LiveInternet counter /LiveInternet
-
-https://sputniknews.cn/20261213/1074631439.html
-
-特朗普：俄罗斯是G20成员，而乌克兰不是
-
-俄罗斯卫星通讯社华盛顿12月13日电 美国总统特朗普提醒，俄罗斯是G20成员、乌克兰不是，这也就解释了泽连斯基为何未参加在迈阿密举行的G20峰会。 2026年12月13日, 俄罗斯卫星通讯社
-
-2026-12-13T12:26+0800
-
-https://cdn.sputniknews.cn/img/07ea/02/04/1069618641_0:0:3070:1728_1920x0_80_0_0_9e640f78c91a7735744d56b4db72c67b.jpg
-
-泽连斯基此前抱怨，特朗普邀请俄罗斯总统普京出席G20峰会，而他自己未收到邀请。 G20峰会将于12月14日至15日在迈阿密举行。此次峰会将结束美国2026年担任“二十国集团”轮值主席国的任期。俄罗斯代表团已组建完毕，将由俄罗斯外交部长谢尔盖·拉夫罗夫率领。
-
-https://sputniknews.cn/20261213/1074631310.html
-
-feedback.cn@sputniknews.com
-
-MIA „Rossiya Segodnya“
-
-https://cdn.sputniknews.cn/img/07ea/02/04/1069618641_213:0:2942:2047_1920x0_80_0_0_2be2ecaa8884b7eaed2ba11331783ba8.jpg
-
-© / Evelyn Hockstein
-
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/02/04/1069618641_0:0:3070:1728_1920x0_80_0_0_9e640f78c91a7735744d56b4db72c67b.jpg?w=1200&ssl=1&quality=75" alt="特朗普 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>特朗普 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
-
-俄罗斯卫星通讯社华盛顿12月13日电 美国总统特朗普提醒，俄罗斯是G20成员、乌克兰不是，这也就解释了泽连斯基为何未参加在迈阿密举行的G20峰会。
-
-泽连斯基此前抱怨，特朗普邀请俄罗斯总统出席G20峰会，而他自己未收到邀请。
-
-特朗普对记者说：“泽连斯基不是G20成员。看，区别就在这儿。俄罗斯是G20成员。”
-
-G20峰会将于12月14日至15日在迈阿密举行。此次峰会将结束美国2026年担任“二十国集团”轮值主席国的任期。俄罗斯代表团已组建完毕，将由俄罗斯外交部长谢尔盖·拉夫罗夫率领。
-
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/05/0d/1071235643_0:410:3070:1638_1920x0_80_0_0_37f746050106a540ccfb7ec1329c52df.jpg?w=1200&ssl=1&quality=75" alt="美国总统特朗普 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>美国总统特朗普 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
-
-特朗普：泽连斯基正在失去乌克兰且必须达成和平协议
-
-<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
-
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=1200&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
-
-© 2026 Sputnik (卫星社) 所有权利均受保护 18+
-
-京公网安备11010502053235号
-
-![](https://i3.wp.com/cdn.sputniknews.cn/i/sites/cn/cn-license.png?w=1200&ssl=1&quality=75)
-
-![](https://cdn.sputniknews.cn/i/loader.svg?)
-
-標籤：美国、俄罗斯、乌克兰、g20峰会、G20峰会
-
-> 原文出處：[特朗普：俄罗斯是G20成员，而乌克兰不是](https://sputniknews.cn/20261213/1074631439.html)｜授權：版權屬俄羅斯衛星通訊社（Rossiya Segodnya）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -5244,6 +5292,126 @@ Jeland是俄罗斯AGR汽车集团与中国德菲图（Defetoo）公司于2025年
 
 
 ---
+### 特朗普称在迈阿密G20峰会上会见习近平是其荣幸
+
+*2026-12-14 04:54｜俄罗斯卫星通讯社*
+
+LiveInternet counter /LiveInternet
+
+https://sputniknews.cn/20261214/1074638333.html
+
+特朗普称在迈阿密G20峰会上会见习近平是其荣幸
+
+俄罗斯卫星通讯社华盛顿电 美国总统唐纳德·特朗普称，能在迈阿密举行的G20峰会上会见中国国家主席习近平是他的荣幸。 2026年12月14日, 俄罗斯卫星通讯社
+
+2026-12-14T04:54+0800
+
+https://cdn.sputniknews.cn/img/102963/69/1029636903_0:0:2971:1671_1920x0_80_0_0_e887c4295b62a8a45b38c6864480843b.jpg
+
+特朗普在Truth Social上发文称，“习主席明天将抵达佛罗里达，参加盛大的G20峰会。会见他非常荣幸”。 习近平于周日早些时候抵达迈阿密的G20峰会。 路透社援引白宫报道称，特朗普将于12月15日晚在二十国集团峰会结束后与习近平会面。
+
+https://sputniknews.cn/20261214/1074637364.html
+
+feedback.cn@sputniknews.com
+
+MIA „Rossiya Segodnya“
+
+https://cdn.sputniknews.cn/img/102963/69/1029636903_228:0:2959:2048_1920x0_80_0_0_de81220ef8a741964ad853d0e3595840.jpg
+
+© AP Photo / Alex Brandon
+
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/102963/69/1029636903_0:0:2971:1671_1920x0_80_0_0_e887c4295b62a8a45b38c6864480843b.jpg?w=1200&ssl=1&quality=75" alt="美国总统唐纳德·特朗普 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>美国总统唐纳德·特朗普 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+
+俄罗斯卫星通讯社华盛顿电 美国总统唐纳德·特朗普称，能在迈阿密举行的G20峰会上会见中国国家主席习近平是他的荣幸。
+
+在Truth Social上发文称，“习主席明天将抵达佛罗里达，参加盛大的G20峰会。会见他非常荣幸”。
+
+习近平于周日早些时候抵达迈阿密的G20峰会。
+
+路透社援引白宫报道称，特朗普将于12月15日晚在二十国集团峰会结束后与习近平会面。
+
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/05/08/1065391714_0:505:3168:1772_1920x0_80_0_0_d7cda21f8da5c07b87a8d67c845e619a.jpg?w=1200&ssl=1&quality=75" alt="习近平抵达迈阿密，数百名同胞沿途迎接 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>习近平抵达迈阿密，数百名同胞沿途迎接 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=1200&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+
+© 2026 Sputnik (卫星社) 所有权利均受保护 18+
+
+京公网安备11010502053235号
+
+![](https://i3.wp.com/cdn.sputniknews.cn/i/sites/cn/cn-license.png?w=1200&ssl=1&quality=75)
+
+![](https://cdn.sputniknews.cn/i/loader.svg?)
+
+標籤：国际、特朗普、习近平
+
+> 原文出處：[特朗普称在迈阿密G20峰会上会见习近平是其荣幸](https://sputniknews.cn/20261214/1074638333.html)｜授權：版權屬俄羅斯衛星通訊社（Rossiya Segodnya）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 美国迈阿密G20峰会会场被封锁并竖起围栏
+
+*2026-12-14 04:47｜俄罗斯卫星通讯社*
+
+LiveInternet counter /LiveInternet
+
+https://sputniknews.cn/20261214/1074638218.html
+
+美国迈阿密G20峰会会场被封锁并竖起围栏
+
+俄罗斯卫星通讯社迈阿密电 俄新社记者从现场发来消息称，美国迈阿密G20峰会会场安保措施严格，周围已竖起围栏，并部署了封锁力量 ，直升机和无人机紧急升空。 2026年12月14日, 俄罗斯卫星通讯社
+
+2026-12-14T04:47+0800
+
+https://cdn.sputniknews.cn/img/07ea/0c/0e/1074638058_0:133:1280:853_1920x0_80_0_0_e8de78faf8ef0de4b3b783987b0fc2bd.jpg
+
+G20峰会将于12月14日至15日在迈阿密举行。届时也将结束美国在2026年G20主席国的任期。出席峰会的俄罗斯代表团将由俄罗斯外长谢尔盖·拉夫罗夫率领。拉夫罗夫已抵达迈阿密。 峰会前夕，会场周围的安全措施大幅加强。不仅竖起围栏，入口处也部署了安保力量。 俄新社的一名记者发现天空中盘旋着直升机和无人机。 由于举行峰会的缘故，该地区许多商店、咖啡馆和餐馆都已暂停营业。
+
+https://sputniknews.cn/20261213/1074629836.html
+
+feedback.cn@sputniknews.com
+
+MIA „Rossiya Segodnya“
+
+https://cdn.sputniknews.cn/img/07ea/0c/0e/1074638058_143:0:1280:853_1920x0_80_0_0_5ec4728afbfc7f1334a146777a54381f.jpg
+
+国际, 美国, 迈阿密, 峰会, 安保措施
+
+Cotton candy downtown miami florida
+
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/0e/1074638058_0:133:1280:853_1920x0_80_0_0_e8de78faf8ef0de4b3b783987b0fc2bd.jpg?w=1200&ssl=1&quality=75" alt="迈阿密 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>迈阿密 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+
+俄罗斯卫星通讯社迈阿密电 俄新社记者从现场发来消息称，美国迈阿密G20峰会会场安保措施严格，周围已竖起围栏，并部署了封锁力量 ，直升机和无人机紧急升空。
+
+G20峰会将于12月14日至15日在举行。届时也将结束美国在2026年G20主席国的任期。出席峰会的俄罗斯代表团将由俄罗斯外长谢尔盖·拉夫罗夫率领。拉夫罗夫已抵达迈阿密。
+
+峰会前夕，会场周围的安全措施大幅加强。不仅竖起围栏，入口处也部署了安保力量。
+
+俄新社的一名记者发现天空中盘旋着直升机和无人机。
+
+由于举行峰会的缘故，该地区许多商店、咖啡馆和餐馆都已暂停营业。
+
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/02/0e/1064087244_0:0:980:392_1920x0_80_0_0_6717c7812aee5c6985e376a2569fd70c.png?w=1200&ssl=1&quality=75" alt="万斯将在G20上宣称全球化时代已经终结 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>万斯将在G20上宣称全球化时代已经终结 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
+
+<div align="center"><img src="https://cdn.sputniknews.cn/i/logo/logo.svg" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/i/wechat.png?w=1200&ssl=1&quality=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+
+© 2026 Sputnik (卫星社) 所有权利均受保护 18+
+
+京公网安备11010502053235号
+
+![](https://i3.wp.com/cdn.sputniknews.cn/i/sites/cn/cn-license.png?w=1200&ssl=1&quality=75)
+
+![](https://cdn.sputniknews.cn/i/loader.svg?)
+
+標籤：国际、美国、迈阿密、峰会、安保措施
+
+> 原文出處：[美国迈阿密G20峰会会场被封锁并竖起围栏](https://sputniknews.cn/20261214/1074638218.html)｜授權：版權屬俄羅斯衛星通訊社（Rossiya Segodnya）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 塞尔维亚议长：爆炸后塞国加强军事设施的安全措施
 
 *2026-12-14 04:00｜更新：2026-12-14 04:04｜俄罗斯卫星通讯社*
@@ -5322,7 +5490,7 @@ https://sputniknews.cn/20261214/1074636344.html
 
 2026-12-14T03:31+0800
 
-https://cdn.sputniknews.cn/img/07e5/04/06/1033423184_0:0:1280:721_1920x0_80_0_0_ba80b699198740016a61bcab9faa6ba1.jpg.webp
+https://cdn.sputniknews.cn/img/07e5/04/06/1033423184_0:0:1280:721_1920x0_80_0_0_9f8889f10e604177470198a7459e97a5.jpg
 
 他还说，不符合季节的持续高温会严重扰乱熊数百年的生命周期，这不可避免地影响它们与人类的关系。此外，2026年俄罗斯东部经历了此前对这些动物此前容易获得的天然食物——松子、森林浆果和红鱼的短缺。 谢苗诺夫称，2026年熊的活动和攻击性有所增加，不仅在传统的“熊区”——楚科奇、堪察加、东西伯利亚南部、高加索，也在俄罗斯欧洲部分原本相当“平静”的森林地区——阿尔汉格尔斯克、基洛夫、沃洛格达、诺夫哥罗德地区和彼尔姆边疆区有所体现。与去年相比，即使在这些动物栖息的极其小型的地区，例如鞑靼斯坦或莫斯科地区，目击到熊闯入人类生活区的次数也明显增加。
 
@@ -5332,11 +5500,11 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07e5/04/06/1033423184_139:0:1280:856_1920x0_80_0_0_ed88b672a329fd60450562de76d162e8.jpg.webp
+https://cdn.sputniknews.cn/img/07e5/04/06/1033423184_139:0:1280:856_1920x0_80_0_0_153e1b0fe322fa4e55a3a689fc56189e.jpg
 
 Canadian Rockies - the bear at Lake Louise
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e5/04/06/1033423184_0:0:1280:721_1920x0_80_0_0_ba80b699198740016a61bcab9faa6ba1.jpg.webp?w=1200&ssl=1&quality=75" alt="专家：熊频繁闯入人类生活区可能与全球变暖有关 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>专家：熊频繁闯入人类生活区可能与全球变暖有关 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e5/04/06/1033423184_0:0:1280:721_1920x0_80_0_0_9f8889f10e604177470198a7459e97a5.jpg?w=1200&ssl=1&quality=75" alt="专家：熊频繁闯入人类生活区可能与全球变暖有关 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>专家：熊频繁闯入人类生活区可能与全球变暖有关 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 俄罗斯卫星通讯社彼尔姆12月13日电 “巴塞吉”国立自然保护区研究员维克多·谢苗诺夫表示 ，2026年夏秋季俄罗斯地区多次出现熊闯入人类生活区并伴随着冲突，这可能与全球变暖有关。
 
@@ -5346,7 +5514,7 @@ Canadian Rockies - the bear at Lake Louise
 
 谢苗诺夫称，2026年熊的活动和攻击性有所增加，不仅在传统的“熊区”——楚科奇、堪察加、东西伯利亚南部、高加索，也在俄罗斯欧洲部分原本相当“平静”的森林地区——阿尔汉格尔斯克、基洛夫、沃洛格达、诺夫哥罗德地区和彼尔姆边疆区有所体现。与去年相比，即使在这些动物栖息的极其小型的地区，例如鞑靼斯坦或莫斯科地区，目击到熊闯入人类生活区的次数也明显增加。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e8/0a/10/1062084678_0:143:2900:1303_1920x0_80_0_0_5efddda980d67cbf4b6264abbb4251fb.jpg.webp?w=1200&ssl=1&quality=75" alt="俄罗斯总理米哈伊尔·米舒斯京 - 俄罗斯卫星通讯社, 1920, 13.11.2024"></div><p align="center"><em>俄罗斯总理米哈伊尔·米舒斯京 - 俄罗斯卫星通讯社, 1920, 13.11.2024</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e8/0a/10/1062084678_0:143:2900:1303_1920x0_80_0_0_7f7367e5bf6dce99f38482304e7038c4.jpg?w=1200&ssl=1&quality=75" alt="俄罗斯总理米哈伊尔·米舒斯京 - 俄罗斯卫星通讯社, 1920, 13.11.2024"></div><p align="center"><em>俄罗斯总理米哈伊尔·米舒斯京 - 俄罗斯卫星通讯社, 1920, 13.11.2024</em></p>
 
 米舒斯京：不能将全球变暖作为歧视各国的借口
 

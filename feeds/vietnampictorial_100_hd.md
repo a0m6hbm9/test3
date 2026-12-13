@@ -484,7 +484,7 @@
 
 越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-11-57-13.png?w=1200&ssl=1&quality=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F613-11-57-13.png&q=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div>
 
 越南与保加利亚分享核电和灵活电力系统经验
 
@@ -650,7 +650,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F313-11-57-8.png&q=75" alt="越南国会主席陈青敏会见俄越友好组织代表"></div><p align="center"><em>越南国会主席陈青敏会见俄越友好组织代表</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F713-11-57-16.png&q=75" alt="越南与新西兰促进城市治理与发展合作"></div><p align="center"><em>越南与新西兰促进城市治理与发展合作</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/713-11-57-16.png?w=1200&ssl=1&quality=75" alt="越南与新西兰促进城市治理与发展合作"></div><p align="center"><em>越南与新西兰促进城市治理与发展合作</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F413-11-57-10.png&q=75" alt="越南国会主席陈青敏及夫人圆满结束对俄罗斯联邦的正式访问"></div>
 
@@ -706,7 +706,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F513-11-57-11.png&q=75" alt="越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章"></div><p align="center"><em>越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-11-57-13.png?w=1200&ssl=1&quality=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div><p align="center"><em>越南与保加利亚分享核电和灵活电力系统经验</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F613-11-57-13.png&q=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div><p align="center"><em>越南与保加利亚分享核电和灵活电力系统经验</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F313-11-57-8.png&q=75" alt="越南国会主席陈青敏会见俄越友好组织代表"></div><p align="center"><em>越南国会主席陈青敏会见俄越友好组织代表</em></p>
 
@@ -760,7 +760,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-11-57-13.png?w=1200&ssl=1&quality=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F613-11-57-13.png&q=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div>
 
 越南与保加利亚分享核电和灵活电力系统经验
 
@@ -842,7 +842,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 2026年前11个月货物进出口总额增长 35.2%
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-11-57-13.png?w=1200&ssl=1&quality=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F613-11-57-13.png&q=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div>
 
 越南与保加利亚分享核电和灵活电力系统经验
 
@@ -934,7 +934,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F313-11-57-8.png&q=75" alt="越南国会主席陈青敏会见俄越友好组织代表"></div><p align="center"><em>越南国会主席陈青敏会见俄越友好组织代表</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F713-11-57-16.png&q=75" alt="越南与新西兰促进城市治理与发展合作"></div><p align="center"><em>越南与新西兰促进城市治理与发展合作</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/713-11-57-16.png?w=1200&ssl=1&quality=75" alt="越南与新西兰促进城市治理与发展合作"></div><p align="center"><em>越南与新西兰促进城市治理与发展合作</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F413-11-57-10.png&q=75" alt="越南国会主席陈青敏及夫人圆满结束对俄罗斯联邦的正式访问"></div>
 
@@ -1042,7 +1042,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F513-11-57-11.png&q=75" alt="越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章"></div><p align="center"><em>越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-11-57-13.png?w=1200&ssl=1&quality=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div><p align="center"><em>越南与保加利亚分享核电和灵活电力系统经验</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F613-11-57-13.png&q=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div><p align="center"><em>越南与保加利亚分享核电和灵活电力系统经验</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F313-11-57-8.png&q=75" alt="越南国会主席陈青敏会见俄越友好组织代表"></div><p align="center"><em>越南国会主席陈青敏会见俄越友好组织代表</em></p>
 
@@ -1182,7 +1182,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-11-57-13.png?w=1200&ssl=1&quality=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F613-11-57-13.png&q=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div>
 
 越南与保加利亚分享核电和灵活电力系统经验
 
@@ -1264,7 +1264,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F313-11-57-8.png&q=75" alt="越南国会主席陈青敏会见俄越友好组织代表"></div><p align="center"><em>越南国会主席陈青敏会见俄越友好组织代表</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F713-11-57-16.png&q=75" alt="越南与新西兰促进城市治理与发展合作"></div><p align="center"><em>越南与新西兰促进城市治理与发展合作</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/713-11-57-16.png?w=1200&ssl=1&quality=75" alt="越南与新西兰促进城市治理与发展合作"></div><p align="center"><em>越南与新西兰促进城市治理与发展合作</em></p>
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2Fkkv07.jpg&q=75)
 
@@ -1316,7 +1316,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F513-11-57-11.png&q=75" alt="越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章"></div><p align="center"><em>越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-11-57-13.png?w=1200&ssl=1&quality=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div><p align="center"><em>越南与保加利亚分享核电和灵活电力系统经验</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F613-11-57-13.png&q=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div><p align="center"><em>越南与保加利亚分享核电和灵活电力系统经验</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F313-11-57-8.png&q=75" alt="越南国会主席陈青敏会见俄越友好组织代表"></div><p align="center"><em>越南国会主席陈青敏会见俄越友好组织代表</em></p>
 
@@ -1384,7 +1384,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-11-57-13.png?w=1200&ssl=1&quality=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F613-11-57-13.png&q=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div>
 
 越南与保加利亚分享核电和灵活电力系统经验
 
@@ -1472,7 +1472,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/613-11-57-13.png?w=1200&ssl=1&quality=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F613-11-57-13.png&q=75" alt="越南与保加利亚分享核电和灵活电力系统经验"></div>
 
 越南与保加利亚分享核电和灵活电力系统经验
 
@@ -2586,7 +2586,7 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F313-11-57-8.png&q=75" alt="越南国会主席陈青敏会见俄越友好组织代表"></div><p align="center"><em>越南国会主席陈青敏会见俄越友好组织代表</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F713-11-57-16.png&q=75" alt="越南与新西兰促进城市治理与发展合作"></div><p align="center"><em>越南与新西兰促进城市治理与发展合作</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/713-11-57-16.png?w=1200&ssl=1&quality=75" alt="越南与新西兰促进城市治理与发展合作"></div><p align="center"><em>越南与新西兰促进城市治理与发展合作</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -2632,7 +2632,7 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F313-11-57-8.png&q=75" alt="越南国会主席陈青敏会见俄越友好组织代表"></div><p align="center"><em>越南国会主席陈青敏会见俄越友好组织代表</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F713-11-57-16.png&q=75" alt="越南与新西兰促进城市治理与发展合作"></div><p align="center"><em>越南与新西兰促进城市治理与发展合作</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/713-11-57-16.png?w=1200&ssl=1&quality=75" alt="越南与新西兰促进城市治理与发展合作"></div><p align="center"><em>越南与新西兰促进城市治理与发展合作</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -2698,7 +2698,7 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F313-11-57-8.png&q=75" alt="越南国会主席陈青敏会见俄越友好组织代表"></div><p align="center"><em>越南国会主席陈青敏会见俄越友好组织代表</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F713-11-57-16.png&q=75" alt="越南与新西兰促进城市治理与发展合作"></div><p align="center"><em>越南与新西兰促进城市治理与发展合作</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/713-11-57-16.png?w=1200&ssl=1&quality=75" alt="越南与新西兰促进城市治理与发展合作"></div><p align="center"><em>越南与新西兰促进城市治理与发展合作</em></p>
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2Fkkv07.jpg&q=75)
 
@@ -2754,7 +2754,7 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 除数据保护要求外，关键基础设施运营机构还可能需要满足特定条件，以确保在云服务提供商发生故障时能够维持运营。这要求企业具备独立运行系统的能力，其中，本地基础设施可能发挥重要作用。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F06%2F26-9-2-45.png&q=75" alt="战略技术为九龙江三角洲发展注入动力"></div><p align="center"><em>战略技术为九龙江三角洲发展注入动力</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/06/26-9-2-45.png?w=1200&ssl=1&quality=75" alt="战略技术为九龙江三角洲发展注入动力"></div><p align="center"><em>战略技术为九龙江三角洲发展注入动力</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/03/133-23-55-14.png?w=1200&ssl=1&quality=75" alt="越南应用机器人技术推动工业发展"></div><p align="center"><em>越南应用机器人技术推动工业发展</em></p>
 
@@ -2790,7 +2790,7 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 IMD世界竞争力中心主任阿图罗·布里斯(Arturo Bris)教授指出，该排名涵盖从世界各地区收集的数据和信息。据评价，与其他参评经济体相比，越南在数字技术、人工智能应用和数字治理方面具有一定优势。 越南政府副总理胡国勇在仪式上发表指导性讲话时强调，科技与创新已成为经济增长的关键动力；数字化转型正在改变治理、生产和服务提供方式；人工智能正为生产力、知识和创新能力的发展开辟新的空间。数字竞争力和人工智能能力是衡量各经济体把握机遇、适应变化和打造发展优势能力的重要参考依据。对越南而言，这既是重大发展机遇，也是亟待采取行动的紧迫要求。 胡国勇指出，充分认识这一发展趋势，越共中央政治局第57-NQ/TW号决议已将科技、创新和数字化转型确定为首要突破重点，提出到2030年越南数字竞争力和电子政府发展指数进入东南亚前三名、全球前50名，在人工智能研究与发展方面进入东南亚前三名的目标。这些目标要求越南坚持推进革新事业，切实提升自身能力和国家在全球价值链中的地位等。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F06%2F26-9-2-45.png&q=75" alt="战略技术为九龙江三角洲发展注入动力"></div><p align="center"><em>战略技术为九龙江三角洲发展注入动力</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/06/26-9-2-45.png?w=1200&ssl=1&quality=75" alt="战略技术为九龙江三角洲发展注入动力"></div><p align="center"><em>战略技术为九龙江三角洲发展注入动力</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/03/133-23-55-14.png?w=1200&ssl=1&quality=75" alt="越南应用机器人技术推动工业发展"></div><p align="center"><em>越南应用机器人技术推动工业发展</em></p>
 
@@ -2854,7 +2854,7 @@ IMD世界竞争力中心主任阿图罗·布里斯(Arturo Bris)教授指出，�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F313-11-57-8.png&q=75" alt="越南国会主席陈青敏会见俄越友好组织代表"></div><p align="center"><em>越南国会主席陈青敏会见俄越友好组织代表</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F713-11-57-16.png&q=75" alt="越南与新西兰促进城市治理与发展合作"></div><p align="center"><em>越南与新西兰促进城市治理与发展合作</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/713-11-57-16.png?w=1200&ssl=1&quality=75" alt="越南与新西兰促进城市治理与发展合作"></div><p align="center"><em>越南与新西兰促进城市治理与发展合作</em></p>
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2Fkkv07.jpg&q=75)
 
@@ -3040,7 +3040,7 @@ IMD世界竞争力中心主任阿图罗·布里斯(Arturo Bris)教授指出，�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F313-11-57-8.png&q=75" alt="越南国会主席陈青敏会见俄越友好组织代表"></div><p align="center"><em>越南国会主席陈青敏会见俄越友好组织代表</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F713-11-57-16.png&q=75" alt="越南与新西兰促进城市治理与发展合作"></div><p align="center"><em>越南与新西兰促进城市治理与发展合作</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/713-11-57-16.png?w=1200&ssl=1&quality=75" alt="越南与新西兰促进城市治理与发展合作"></div><p align="center"><em>越南与新西兰促进城市治理与发展合作</em></p>
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2Fkkv07.jpg&q=75)
 
@@ -3104,7 +3104,7 @@ IMD世界竞争力中心主任阿图罗·布里斯(Arturo Bris)教授指出，�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F313-11-57-8.png&q=75" alt="越南国会主席陈青敏会见俄越友好组织代表"></div><p align="center"><em>越南国会主席陈青敏会见俄越友好组织代表</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F713-11-57-16.png&q=75" alt="越南与新西兰促进城市治理与发展合作"></div><p align="center"><em>越南与新西兰促进城市治理与发展合作</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/713-11-57-16.png?w=1200&ssl=1&quality=75" alt="越南与新西兰促进城市治理与发展合作"></div><p align="center"><em>越南与新西兰促进城市治理与发展合作</em></p>
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2Fkkv07.jpg&q=75)
 
@@ -3176,7 +3176,7 @@ IMD世界竞争力中心主任阿图罗·布里斯(Arturo Bris)教授指出，�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F313-11-57-8.png&q=75" alt="越南国会主席陈青敏会见俄越友好组织代表"></div><p align="center"><em>越南国会主席陈青敏会见俄越友好组织代表</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F713-11-57-16.png&q=75" alt="越南与新西兰促进城市治理与发展合作"></div><p align="center"><em>越南与新西兰促进城市治理与发展合作</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/713-11-57-16.png?w=1200&ssl=1&quality=75" alt="越南与新西兰促进城市治理与发展合作"></div><p align="center"><em>越南与新西兰促进城市治理与发展合作</em></p>
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2Fkkv07.jpg&q=75)
 
@@ -3256,7 +3256,7 @@ IMD世界竞争力中心主任阿图罗·布里斯(Arturo Bris)教授指出，�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F313-11-57-8.png&q=75" alt="越南国会主席陈青敏会见俄越友好组织代表"></div><p align="center"><em>越南国会主席陈青敏会见俄越友好组织代表</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F713-11-57-16.png&q=75" alt="越南与新西兰促进城市治理与发展合作"></div><p align="center"><em>越南与新西兰促进城市治理与发展合作</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/713-11-57-16.png?w=1200&ssl=1&quality=75" alt="越南与新西兰促进城市治理与发展合作"></div><p align="center"><em>越南与新西兰促进城市治理与发展合作</em></p>
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2Fkkv07.jpg&q=75)
 
@@ -3318,7 +3318,7 @@ IMD世界竞争力中心主任阿图罗·布里斯(Arturo Bris)教授指出，�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F313-11-57-8.png&q=75" alt="越南国会主席陈青敏会见俄越友好组织代表"></div><p align="center"><em>越南国会主席陈青敏会见俄越友好组织代表</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F713-11-57-16.png&q=75" alt="越南与新西兰促进城市治理与发展合作"></div><p align="center"><em>越南与新西兰促进城市治理与发展合作</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/713-11-57-16.png?w=1200&ssl=1&quality=75" alt="越南与新西兰促进城市治理与发展合作"></div><p align="center"><em>越南与新西兰促进城市治理与发展合作</em></p>
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2Fkkv07.jpg&q=75)
 
@@ -3474,7 +3474,7 @@ CT Group Hi-Tech董事长陈金忠认为，该地区经济发展仍较分散，�
 
 胡志明市经济大学商业研究所所长武春荣教授建议，发展数字基础设施不能仅局限于国际连接，而必须实现从国内传输网络到数据中心及能源系统的同步推进。这是保障连接质量、长期可持续地满足高技术投资者需求的重要条件。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F06%2F26-9-2-45.png&q=75" alt="战略技术为九龙江三角洲发展注入动力"></div><p align="center"><em>战略技术为九龙江三角洲发展注入动力</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/06/26-9-2-45.png?w=1200&ssl=1&quality=75" alt="战略技术为九龙江三角洲发展注入动力"></div><p align="center"><em>战略技术为九龙江三角洲发展注入动力</em></p>
 
 越共中央政治局自2024年12月22日颁布关于推动科技、创新和国家数字化转型实现突破的第57号决议确定，科学技术、创新和数字化转型是发展动力。面对气候变化、地面沉降和海水入侵等挑战，九龙江三角洲需加大对战略技术的应用力度，加强国家、学校和企业之间的联动，进一步提高生产价值，实现可持续发展。
 
@@ -3596,7 +3596,7 @@ CT Group Hi-Tech董事长陈金忠认为，该地区经济发展仍较分散，�
 
 黎明兴总理出席第49届东盟峰会及系列相关会议并作出切实贡献，体现了东盟在越南外交政策中的战略重要性。此访有助于有效贯彻落实越共十四大对外路线，以及越共中央政治局、书记处关于融入世界的各项决议、指示和结论，特别是越南在东盟和湄公河次区域开展多边外交的相关方针。这些贡献进一步传递出越南积极主动参与、负责任地与各成员国一道建设团结、自强、包容和可持续发展的东盟共同体，同时继续维护和巩固东盟中心地位，发挥东盟在维护地区和世界和平、稳定与发展方面的负责任声音等的明确信息。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F17%2F2017-14-46-25.jpg&q=75" alt="第49届东盟峰会：携手开创东盟与日本发展与繁荣新未来"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/17/2017-14-46-25.jpg?w=1200&ssl=1&quality=75" alt="第49届东盟峰会：携手开创东盟与日本发展与繁荣新未来"></div>
 
 第49届东盟峰会：携手开创东盟与日本发展与繁荣新未来
 

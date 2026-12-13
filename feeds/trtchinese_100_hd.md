@@ -936,24 +936,6 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 此前有报道称，美国威斯康星州密尔沃基市一座名为“伊斯兰宣教中心”的清真寺遭到枪击，造成1人死亡、1人受伤。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div>
-
-菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div>
-
-Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F11%2F6b1b9448a24536f02a706135%2Foriginal%2F5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG&q=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div>
-
-日本在紧张局势升级之际于俄附近部署远程导弹
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div>
-
-中国已解除对土耳其禽肉及禽制品出口的限制
-
 普京：阿库尤项目正在落实埃尔多安设定的目标
 
 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
@@ -965,6 +947,14 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案
 
 土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
+
+俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
+
+埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛
+
+哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤
+
+特朗普：美国正“赢得对伊战争”，不会撤出该地区
 
 > 原文出處：[土耳其强烈谴责针对美国伊斯兰中心的袭击事件](https://www.trtzhongwen.com/article/585866af1c3b)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 
@@ -1142,7 +1132,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 *2026-12-12 06:46*
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F12%2F11%2F6b1ba0a0c4302c599946ee93%2Foriginal%2F3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg&q=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
 
 中国一工厂发生火灾，致3人死亡、33人受伤 / Reuters (Wire)
 
@@ -1186,7 +1176,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 土耳其外交部长呼吁地区国家承担起安全责任，并警告称，冲突与大国竞争正在加深全球分歧。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div><p align="center"><em>菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F11%2F6b1bbf7138c8735c14c5fd9d%2Foriginal%2Fb7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg&q=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div><p align="center"><em>菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”</em></p>
 
 土耳其外交部长哈坎·菲丹表示，只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能在中东实现持久、公正的和平。
 
@@ -1228,7 +1218,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 Anthropic首席执行官达里奥·阿莫代伊（Dario Amodei）据报道表示，英伟达首席执行官黄仁勋（Jensen Huang）和Meta首席执行官马克·扎克伯格（Mark Zuckerberg）等科技领袖并不理解"这些系统的本质"。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div><p align="center"><em>Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F07%2F24%2F6a6313c6c8eeb1c13d6bbead%2Foriginal%2Faa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg&q=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div><p align="center"><em>Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管</em></p>
 
 Anthropic上调了对人工智能研究自动化所带来的灾难性风险的评估。该公司首席执行官还表示，马克·扎克伯格和黄仁勋等科技行业领导者并不了解这项技术不可预测的性质。
 
@@ -1398,16 +1388,6 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 阿拉格齐表示，伊朗无意干预伊拉克中央政府与伊拉克库尔德地区政府之间现有的问题，但“如果为实现更大的团结而请求帮助，伊朗愿意提供协助”。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/11/6b1ba0a0c4302c599946ee93/original/3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg?w=1200&ssl=1&quality=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1bbf7138c8735c14c5fd9d/original/b7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg?w=1200&ssl=1&quality=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div><p align="center"><em>菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/24/6a6313c6c8eeb1c13d6bbead/original/aa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg?w=1200&ssl=1&quality=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div><p align="center"><em>Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F11%2F6b1b9448a24536f02a706135%2Foriginal%2F5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG&q=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div><p align="center"><em>日本在紧张局势升级之际于俄附近部署远程导弹</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div><p align="center"><em>中国已解除对土耳其禽肉及禽制品出口的限制</em></p>
-
 > 原文出處：[伊朗外长表示伊拉克安全对整个地区安全具有重要意义](https://www.trtzhongwen.com/article/5dc8f2905939)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -1468,7 +1448,7 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 土耳其农业和林业部宣布，中国已解除对土耳其禽肉及禽制品出口的限制。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F10%2F6b1a5e87a24536f02a705872%2Foriginal%2Fbb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG&q=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div>
 
 【资料图】在10月双方代表团互访及设施检查后，中国解除了禁令。 / Reuters (Wire)
 

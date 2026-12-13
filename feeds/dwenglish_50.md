@@ -1,3 +1,15 @@
+### Eisenkot government seeks reset of Israel's international relations
+
+*2026-12-13 20:51*
+
+Israel's new government has begun reaching out to allies and neighbors in hopes of repairing relations damaged under the Netanyahu administration. The EU praised Prime Minister Gadi Eisenkot's "reset" initiative.
+
+標籤：News
+
+> 原文出處：[Eisenkot government seeks reset of Israel's international relations](https://www.dw.com/en/eisenkot-government-seeks-reset-of-israel-s-international-relations/a-80213988?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Serbian prosecutors probe deadly blast at explosives factory
 
 *2026-12-13 19:29*
@@ -223,18 +235,6 @@ Prime ministers Mark Carney and Narendra Modi announced the conclusion of talks 
 標籤：News
 
 > 原文出處：[India, Canada end trade talks to cut tariffs, Carney says](https://www.dw.com/en/india-canada-end-trade-talks-to-cut-tariffs-carney-says/live-80206533?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### In Gaza, Morocco balances ties with Israel and aid for Palestinians
-
-*2026-12-12 20:46*
-
-Morocco plans to send troops to join the international stabilization force in Gaza. While Rabat has emphasized training and aid for the Palestinians, Israel expects the force to disarm Hamas. How does that fit together?
-
-標籤：World
-
-> 原文出處：[In Gaza, Morocco balances ties with Israel and aid for Palestinians](https://www.dw.com/en/in-gaza-morocco-balances-ties-with-israel-and-aid-for-palestinians/a-80200219?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

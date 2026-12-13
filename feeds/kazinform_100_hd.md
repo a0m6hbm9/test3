@@ -248,6 +248,8 @@ ACM 专注于风险投资管理，致力于发展哈萨克斯坦的投资生态�
 
 木合塔尔 哈力木拉 编译
 
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=1200&ssl=1&quality=75" alt="Image 9: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 9: 木合塔尔 哈力木拉</em></p>
+
 * * * * * * *
 
 <div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=1200&ssl=1&quality=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
@@ -1430,6 +1432,82 @@ Photo credit: Olympic.kz
 
 
 ---
+### “巴尔喀什”核电站野外勘察完成99% 2027年正式启动先期工程
+
+*2026-12-09 11:45*
+
+中文
+
+* 分析
+
+<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+
+11:45, 09 12月 2026
+
+（哈萨克国际通讯社讯）据哈萨克斯坦政府新闻处消息，政府总理沃勒扎斯·别克帖诺夫日前会见俄罗斯国家原子能公司总经理阿列克谢·利哈乔夫，双方就和平利用核能合作及“巴尔喀什”核电站项目推进情况进行深入讨论。根据规划，该核电站先期建设工程计划于2027年正式启动。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2025-08-09/83cee787-52f9-4cb2-8e5b-00405dbcc0af.webp?w=1200&ssl=1&quality=75" alt="Image 8: Олжас Бектенов «Росатом» бас директоры Алексей Лихачёвпен кездесті"></div><p align="center"><em>Image 8: Олжас Бектенов «Росатом» бас директоры Алексей Лихачёвпен кездесті</em></p>
+
+Фото: Үкімет
+
+发展核能是强化国家能源潜力的关键方向之一。建设核电站旨在保障稳定的电力供应，并为哈萨克斯坦的工业与科技发展注入强劲动力。过去一年间，项目所需的法律与制度基础已基本构建完成。
+
+阿列克谢·利哈乔夫介绍了在阿拉木图州江布尔区乌勒肯村一带开展工程勘察的进展情况。目前，野外勘察阶段已完成99%，勘察成果技术文件编制完成度达80%，全部勘察工作计划于2027年初收官。总体而言，俄罗斯国家原子能公司计划在2027年启动先期建设工程。
+
+沃勒扎斯·别克帖诺夫强调，必须严格遵守商定的重大项目实施进度并确保工程高质量推进，同时重点指出要提高哈萨克斯坦本土企业在核电站建设中的参与比例。为此，哈方正在落实《2026—2030年核能行业生产本地化发展综合规划》。
+
+此外，双方还探讨了本土专业人才培养问题。目前，哈萨克斯坦共和国原子能署正在制定“巴尔喀什”核电站国家级人才培养计划。
+
+会谈结束时，双方指出，通过共同、有序落实既定规划，预计将于2030年代中期实现工业级核电站投产运行。俄罗斯国家原子能公司负责人重申，公司已做好充分准备履行项目规定的全部义务；哈萨克斯坦政府也将在项目实际落地过程中提供必要支持。
+
+达娜 努尔巴克提 编译
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 9: 达娜 努尔巴克提"></div><p align="center"><em>Image 9: 达娜 努尔巴克提</em></p>
+
+* * * * * * *
+
+<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=1200&ssl=1&quality=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
+
+© 2026 哈萨克国际通讯社
+
+> 原文出處：[“巴尔喀什”核电站野外勘察完成99% 2027年正式启动先期工程](https://cn.inform.kz/news/waicheng99-2027nianzhengdonggong-f2f2fee1/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 英国《i报》将阿克套推介为夏日度假优选目的地
+
+*2026-12-11 21:58*
+
+21:58, 11 12月 2026
+
+（ 哈萨克国际通讯社讯 ）英国《i报》（The i Paper）近日刊文，将阿克套市介绍为里海沿岸新兴的夏日度假和美食旅游目的地。文章重点介绍了当地的海滩、海滨风光以及独具特色的地方美食。
+
+畅游里海、沿海滨步道漫步、在临水而建的咖啡馆小憩，欣赏壮丽的海上日落——英国《i报》在报道中向读者介绍了将阿克套列入明年旅行计划的理由。
+
+在题为《你未曾想到却不容错过的丝路海滨胜地》的文章中，作者带领读者领略了阿克套的城市风貌及其滨海生活。长期以来，许多游客主要将阿克套视为前往曼吉斯套州各地旅行的出发地，而这篇报道则从新的视角出发，将其介绍为一处独立的里海度假目的地。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-11/5b3d3fa0-0d13-4373-afc9-ecc684c50f6b.webp?w=1200&ssl=1&quality=75" alt="Image 1: 英国《i报》将阿克套推介为夏日度假优选目的地"></div><p align="center"><em>Image 1: 英国《i报》将阿克套推介为夏日度假优选目的地</em></p>
+
+Фото: Яндекс
+
+作者分享了沿海滨步道散步、在海滩游玩以及畅游里海的体验。文章还特别关注阿克套的美食文化。记者写道，自己曾探访当地的“萨热巴扎”（黄色集市），见识了那里种类丰富的新鲜捕捞鱼类和当地农产品。此外，作者还品尝了多道具有地方特色的美食，其中包括用鲟鱼烹制的鱼抓肉（фишбармақ）。作者将这道菜描述为哈萨克传统美食“手抓肉”（бешбармақ）的地方版本。此外，文章还介绍了几家可以欣赏里海海景的咖啡馆和餐厅，食客在那里能够品尝到当地海产品，包括里海虾，以及哈萨克传统奶疙瘩。
+
+阿克套给作者留下了鲜明而深刻的印象。启程前，他原本没有想到，在这个没有大洋出海口、外国游客通常以天山和辽阔草原为主要印象的内陆国家，竟能看到细软的沙滩和清澈湛蓝的海水。然而，阿克套展现了这座城市出乎意料的另一面：惬意的海滨漫步、沙滩上的度假人群、适合游泳的温暖海水，以及在里海夕阳映照下度过的美好夜晚。作者表示，在中亚典型的干旱地貌映衬下，这样充满活力的海滨生活对他而言是一次真正的惊喜。文章最后指出，阿克套是一处颇具吸引力的夏日旅游目的地，游客可以在这里将品尝地方美食、探索新的味觉体验与里海沿岸休闲度假结合起来。
+
+近年来，外国媒体对曼吉斯套州的关注不断增加。今年，《Travel + Leisure India & South Asia》《Architectural Digest》以及《CNA Lifestyle》等媒体也相继介绍了该地区的旅游潜力。这些报道向国际读者展示了曼吉斯套州丰富多样的旅游资源，从奇特壮观的自然地貌和文化圣地，到里海沿岸的休闲度假体验及地方特色美食。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-11/aa16dcf3-fbe8-4668-93f4-20cb62b3fa14.webp?w=1200&ssl=1&quality=75" alt="Image 2: 英国《i报》将阿克套推介为夏日度假优选目的地"></div><p align="center"><em>Image 2: 英国《i报》将阿克套推介为夏日度假优选目的地</em></p>
+
+Фото: Виктор Федюнин / Kazinform
+
+此类国际媒体报道有助于展现哈萨克斯坦更加多元的旅游形象，向海外游客介绍该国丰富的旅游资源和发展潜力。
+
+据悉，《i报》（The i Paper）创刊于2010年，是英国全国性日报，报道内容涵盖国际和国内新闻、政治、经济、文化、旅游及生活方式等领域。该报月均数字读者规模约为710万人。
+
+> 原文出處：[英国《i报》将阿克套推介为夏日度假优选目的地](https://cn.inform.kz/news/guoijiangweiridedi-298db8e4/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 12月10日终盘 美元、欧元、卢布和人民币兑坚戈汇率情况
 
 *2026-12-11 19:46*
@@ -2020,6 +2098,42 @@ Fortinet 是网络安全领域的全球领导者，致力于开发将网络技�
 
 
 ---
+### 哈萨克斯坦总统将赴美出席G20峰会
+
+*2026-12-12 18:13*
+
+中文
+
+* 分析
+
+<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 7: 35"></div><p align="center"><em>Image 7: 35</em></p>
+
+18:13, 12 12月 2026
+
+（哈萨克国际通讯社讯）哈萨克斯坦总统顾问兼新闻秘书阿依别克·斯玛迪亚尔沃夫表示，12月12日至15日，国家元首哈斯穆-卓玛尔特·托卡耶夫将应美国总统唐纳德·特朗普的邀请前往美国，出席二十国集团（G20）峰会。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-12/51b88990-7be9-4da0-ad31-9075f672cf1d.avif?w=1200&ssl=1&quality=75" alt="Image 9: 哈萨克斯坦总统将赴美出席G20峰会"></div><p align="center"><em>Image 9: 哈萨克斯坦总统将赴美出席G20峰会</em></p>
+
+Фото: Ақорда
+
+据了解，哈萨克斯坦总统将在讨论经济增长、能源和创新议题的会议上发言。
+
+此外，托卡耶夫将在G20峰会期间与多国元首举行会谈。
+
+访问行程还包括与美国大型企业高管的会晤。
+
+木合塔尔 哈力木拉 编译
+
+* * * * * * *
+
+<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=1200&ssl=1&quality=75" alt="Image 11: LiveInternet"></div><p align="center"><em>Image 11: LiveInternet</em></p>
+
+© 2026 哈萨克国际通讯社
+
+> 原文出處：[哈萨克斯坦总统将赴美出席G20峰会](https://cn.inform.kz/news/jiangchug20hui-e6be0c56/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 托卡耶夫总统任免一批驻外大使
 
 *2026-12-12 11:20*
@@ -2246,11 +2360,21 @@ Fortinet 是网络安全领域的全球领导者，致力于开发将网络技�
 ---
 ### 古特雷斯在阿萨德政权倒台后首次访问叙利亚
 
-*2026-07-26 13:23｜木合塔尔 木拉提*
+*2026-07-26 13:23*
+
+中文
+
+* 分析
+
+<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+
+13:23, 26 7月 2026
 
 （哈萨克国际通讯社讯）联合国秘书长安东尼奥·古特雷斯在阿萨德政权倒台后首次访问叙利亚时表示，叙利亚不仅有机会实现战后重建，更有望建设一个稳定、包容和繁荣的国家。据联合国新闻网站报道，古特雷斯是在访问期间作出上述表态的。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261007125345im_/https:/img.inform.kz/kazinform-photobank/media/2026-07-26/ce1d8a2d-7481-4c71-83f9-6dd12b74c216.webp?w=1200&quality=75" alt="Глава ООН находится с первым после падения режима Асада визитом в Сирии"></div><p align="center"><em>Глава ООН находится с первым после падения режима Асада визитом в Сирии</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-26/ce1d8a2d-7481-4c71-83f9-6dd12b74c216.webp?w=1200&ssl=1&quality=75" alt="Image 8: Глава ООН находится с первым после падения режима Асада визитом в Сирии"></div><p align="center"><em>Image 8: Глава ООН находится с первым после падения режима Асада визитом в Сирии</em></p>
+
+Фото: служба новостей ООН
 
 古特雷斯在大马士革与叙利亚外交部长阿萨德·希巴尼共同举行的新闻发布会上表示，此次访问“意义重大”。他指出，自己曾担任联合国难民事务高级专员，之后又出任联合国秘书长，多年来一直与叙利亚人民保持密切联系。
 
@@ -2258,25 +2382,33 @@ Fortinet 是网络安全领域的全球领导者，致力于开发将网络技�
 
 他说，尽管叙利亚人民多年来经历了苦难、悲痛和不确定性，但依然展现出坚韧不拔的精神和巨大的发展潜力。
 
-古特雷斯表示：“今天，叙利亚迎来了新的历史机遇。这不仅是克服战争创伤的机会，更是建设一个稳定、包容、繁荣未来的重要契机。”
+> 古特雷斯表示：“今天，叙利亚迎来了新的历史机遇。这不仅是克服战争创伤的机会，更是建设一个稳定、包容、繁荣未来的重要契机。”
 
 他指出，要实现国家重建，每一位叙利亚民众都应当感受到自己是国家未来的一部分。叙利亚的未来应由叙利亚人民自主决定，并建立服务于后代的国家治理体系。
 
 古特雷斯同时表示，经历十多年冲突后，叙利亚无法在缺乏国际社会支持的情况下完成重建。
 
-他说：“现在是国际社会支持叙利亚的时候了。帮助叙利亚重建不仅是一项人道主义责任，也是对和平、发展和地区稳定的重要投资。”
+> 他说：“现在是国际社会支持叙利亚的时候了。帮助叙利亚重建不仅是一项人道主义责任，也是对和平、发展和地区稳定的重要投资。”
 
 古特雷斯呼吁国际金融机构和发展伙伴支持叙利亚恢复经济和基础设施建设，推动基本公共服务恢复运行，创造更多就业机会，并为难民返乡提供支持。
 
 古特雷斯重申，联合国坚定支持叙利亚的主权、独立和领土完整。
 
-他说：“任何侵犯叙利亚主权和领土完整的行为都是不可接受的，必须立即停止。”
+> 他说：“任何侵犯叙利亚主权和领土完整的行为都是不可接受的，必须立即停止。”
 
 谈及戈兰高地问题时，古特雷斯强调，戈兰高地属于叙利亚领土，当前当地局势令人无法接受。
 
 根据访问安排，古特雷斯还将分别会见叙利亚总统艾哈迈德·沙拉、叙利亚政府高级官员、联合国驻戈兰高地观察员部队代表，以及妇女组织和民间社会代表。
 
 此外，古特雷斯还将于周一在叙利亚新一届人民议会发表讲话，随后启程前往塞浦路斯。
+
+木合塔尔 木拉提 编译
+
+* * * * * * *
+
+<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=1200&ssl=1&quality=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
+
+© 2026 哈萨克国际通讯社
 
 > 原文出處：[古特雷斯在阿萨德政权倒台后首次访问叙利亚](https://cn.inform.kz/news/zaizhenghouwen-c6487c28/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -2348,13 +2480,21 @@ Fortinet 是网络安全领域的全球领导者，致力于开发将网络技�
 ---
 ### 伊朗称美军在巴林和科威特的军事设施被摧毁
 
-*2026-07-21 08:52｜更新：2026-07-21 15:05｜达娜 努尔巴克提*
+*2026-07-21 08:52*
 
-伊朗称美军在巴林和科威特的军事设施被摧毁
+中文
+
+* 分析
+
+<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+
+08:52, 21 7月 2026
 
 （哈萨克国际通讯社讯）据塔斯社报道，伊朗伊斯兰革命卫队称，美军位于巴林和科威特的多处军事基础设施已被摧毁。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261007145644im_/https:/img.inform.kz/kazinform-photobank/media/2026-07-21/983d2926-2fb2-4f64-a477-234df7352dc0.webp?w=1200&quality=75" alt="伊朗称美军在巴林和科威特的军事设施被摧毁"></div>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-21/983d2926-2fb2-4f64-a477-234df7352dc0.webp?w=1200&ssl=1&quality=75" alt="Image 8: 伊朗称美军在巴林和科威特的军事设施被摧毁"></div><p align="center"><em>Image 8: 伊朗称美军在巴林和科威特的军事设施被摧毁</em></p>
+
+Фото: Fars News
 
 据伊朗方面消息，伊朗伊斯兰革命卫队航空航天部队在“纳斯尔-2”行动第24阶段期间，使用导弹和无人机同时袭击了位于巴林境内的美军目标。
 
@@ -2366,7 +2506,15 @@ Fortinet 是网络安全领域的全球领导者，致力于开发将网络技�
 
 截至消息发布时，美国、巴林和科威特官方尚未就伊朗方面的上述说法作出回应。
 
-Legacy multi-author rendering via news.Authors removed
+达娜 努尔巴克提 编译
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 9: 达娜 努尔巴克提"></div><p align="center"><em>Image 9: 达娜 努尔巴克提</em></p>
+
+* * * * * * *
+
+<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=1200&ssl=1&quality=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
+
+© 2026 哈萨克国际通讯社
 
 > 原文出處：[伊朗称美军在巴林和科威特的军事设施被摧毁](https://cn.inform.kz/news/junzaihedejunshi-0fe99380/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -2472,9 +2620,21 @@ Legacy multi-author rendering via news.Authors removed
 ---
 ### 伊朗称打击驻科威特和约旦美军基地 中东局势进一步升级
 
-*2026-07-16 11:05｜更新：2026-07-16 11:06｜木合塔尔 木拉提*
+*2026-07-16 11:05*
+
+中文
+
+* 分析
+
+<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+
+11:05, 16 7月 2026
 
 （哈萨克国际通讯社讯）随着美国与伊朗之间的军事冲突持续升级，紧张局势正向波斯湾地区其他国家蔓延。伊朗方面表示，已向驻扎有美军的科威特和约旦境内军事目标发射导弹和无人机。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-16/8466693a-640b-4e09-971b-f493c7a5f054.webp?w=1200&ssl=1&quality=75" alt="Image 8: Иран соққы жасағанын мәлімдеді"></div><p align="center"><em>Image 8: Иран соққы жасағанын мәлімдеді</em></p>
+
+фото: AP
 
 据报道，此次行动是对美国近期对伊朗境内目标实施新一轮空袭的回应。美国中央司令部表示，此次军事行动旨在削弱伊朗威胁霍尔木兹海峡商业航运安全的军事能力。
 
@@ -2487,6 +2647,16 @@ Legacy multi-author rendering via news.Authors removed
 受中东局势升级影响，国际油价已连续第四个交易日上涨。市场普遍担忧，美国与伊朗之间的军事对抗可能导致霍尔木兹海峡的石油运输受到冲击。
 
 截至昨日收盘，布伦特原油（Brent）价格报每桶84.95美元，美国西得克萨斯中质原油（WTI）价格报每桶79.60美元。
+
+木合塔尔 木拉提 编译
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=1200&ssl=1&quality=75" alt="Image 9: 木合塔尔 木拉提"></div><p align="center"><em>Image 9: 木合塔尔 木拉提</em></p>
+
+* * * * * * *
+
+<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=1200&ssl=1&quality=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
+
+© 2026 哈萨克国际通讯社
 
 > 原文出處：[伊朗称打击驻科威特和约旦美军基地 中东局势进一步升级](https://cn.inform.kz/news/hejundi-zhongjinyi-df2f53df/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -2573,6 +2743,46 @@ Photo credit: Kazinform/AI
 © 2026 哈萨克国际通讯社
 
 > 原文出處：[2026年前11个月国际公路货运量增长30% 达1670万吨](https://cn.inform.kz/news/2026nianqian11geyueguogongchang30-1670-34652449/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 哈萨克斯坦与德国商定将双边定期客运航班增至每周38班
+
+*2026-12-11 11:55*
+
+中文
+
+* 分析
+
+<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+
+11:55, 11 12月 2026
+
+（哈萨克国际通讯社讯）据哈萨克斯坦交通部民航委员会消息，哈萨克斯坦与德国就扩大双边航空运输达成协议，决定将两国间获准执飞的定期客运航班数量从每周18班增至38班，货运航班数量增至每周14班。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-11/a1c33064-64ba-4dbb-93d9-d21098952745.avif?w=1200&ssl=1&quality=75" alt="Image 8: Қазақстан мен Германия әуе рейстерін екі есе арттыруға келісті"></div><p align="center"><em>Image 8: Қазақстан мен Германия әуе рейстерін екі есе арттыруға келісті</em></p>
+
+Фото: Kazinform / ЖИ
+
+日前，在国际民航组织航空服务谈判大会（ICAN-2026）框架下，哈萨克斯坦与德国代表团举行了线上会谈。哈方代表团由交通部民航委员会主席萨勒塔娜特·托姆皮耶娃率领，德方代表团由德国联邦交通部国际航空运输司司长弗兰克·格贝尔斯率领。
+
+会谈期间，双方围绕深化民航领域合作、拓展国际航线网络以及为客货运航空运输发展创造有利条件等议题交换了意见。会后，双方签署了航空运输领域谅解备忘录。
+
+根据备忘录内容，两国指定航空承运人获准执飞的定期客运航班频次将增加一倍以上，由目前的每周18班扩大至38班；同时，获准执飞的货运航班数量将增至每周14班。
+
+民航委员会指出，该谅解备忘录的签署将为提升两国交通通达性、深化经贸与旅游往来以及加强哈德航空货运物流体系提供更多机遇。
+
+此前有报道称 ，自2027年3月28日起，德国汉莎航空公司（Lufthansa）将使用波音787-9梦想客机执飞哈萨克斯坦与德国之间的定期航班。
+
+达娜 努尔巴克提 编译
+
+* * * * * * *
+
+<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=1200&ssl=1&quality=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
+
+© 2026 哈萨克国际通讯社
+
+> 原文出處：[哈萨克斯坦与德国商定将双边定期客运航班增至每周38班](https://cn.inform.kz/news/yuguodingjiangding38-2f1377f8/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

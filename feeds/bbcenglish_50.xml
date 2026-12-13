@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title><![CDATA[BBC News English（英國廣播公司英文）]]></title>
-  <updated>2026-12-13T20:01:36+00:00</updated>
+  <updated>2026-12-13T20:59:41+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -10,6 +10,19 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.bbc.com.ico</icon>
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Serbia explosion death toll rises to 14 as thousands still displaced]]></title>
+    <updated>2026-12-13T20:59:41+00:00</updated>
+    <content type="html"><![CDATA[<p>The cause of the blast in Barič, which injured more than 1,700 people, is still unclear and officials have warned against speculation.
+</p>
+<hr/>
+<p>原文出處：<a href="https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&amp;at_campaign=rss">BBC News English（英國廣播公司英文）</a><br/>授權條款：版權屬英國廣播公司（BBC）及公眾<br/>BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。<br/>公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The cause of the blast in Barič, which injured more than 1,700 people, is still unclear and officials have warned against speculation.]]></summary>
+    <published>2026-12-13T20:59:41+00:00</published>
+  </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/crz9dzpv5d8qo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Widespread damage seen in town of Baric after factory explosion]]></title>
@@ -25,7 +38,7 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Burnham to stay in room if Putin joins G20 via video]]></title>
+    <title><![CDATA[Burnham won't walk out if Putin joins G20 via video]]></title>
     <updated>2026-12-13T20:01:36+00:00</updated>
     <content type="html"><![CDATA[<p>The prime minister tells reporters he will stay in meetings to "call out" Russia's invasion of Ukraine.
 </p>
@@ -142,8 +155,8 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/swimming/articles/cw8r72n8n58lo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[A plea that moved the PM - swimmer Goodburn wins Helen Rollason award]]></title>
-    <updated>2026-12-13T18:58:25+00:00</updated>
+    <title><![CDATA[A plea that moved the PM - Goodburn wins Helen Rollason award]]></title>
+    <updated>2026-12-13T20:18:05+00:00</updated>
     <content type="html"><![CDATA[<p>Archie Goodburn is presented the Helen Rollason Award after his impassioned plea to the Prime Minister to invest more into brain cancer research.
 </p>
 <hr/>
@@ -151,7 +164,7 @@
 </p>]]></content>
     <link href="https://www.bbc.co.uk/sport/swimming/articles/cw8r72n8n58lo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[Archie Goodburn is presented the Helen Rollason Award after his impassioned plea to the Prime Minister to invest more into brain cancer research.]]></summary>
-    <published>2026-12-13T18:58:25+00:00</published>
+    <published>2026-12-13T20:18:05+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/articles/cwp9dl3j21rjo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -362,17 +375,17 @@
     <published>2026-12-13T18:24:49+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/darts/articles/c6grevyvjjn4o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Wife's tip sparks Scutt fightback & Dekker downs Dobey]]></title>
-    <updated>2026-12-13T17:24:20+00:00</updated>
-    <content type="html"><![CDATA[<p>Connor Scutt thanks his wife for the coaching tip that sparked a stunning turnaround in his victory, while 16th seed Chris Dobey loses in sudden death to Cor Dekker.
+    <id>https://www.bbc.co.uk/sport/articles/cm0qjx1978wyo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Vonn has eyelid surgery to remove cancerous cells]]></title>
+    <updated>2026-12-13T20:17:33+00:00</updated>
+    <content type="html"><![CDATA[<p>American skiing great Lindsey Vonn has surgery on her eyelid after doctors discovered cancerous cells in a mole.
 </p>
 <hr/>
-<p>原文出處：<a href="https://www.bbc.co.uk/sport/darts/articles/c6grevyvjjn4o?at_medium=RSS&amp;at_campaign=rss">BBC News English（英國廣播公司英文）</a><br/>授權條款：版權屬英國廣播公司（BBC）及公眾<br/>BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。<br/>公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
+<p>原文出處：<a href="https://www.bbc.co.uk/sport/articles/cm0qjx1978wyo?at_medium=RSS&amp;at_campaign=rss">BBC News English（英國廣播公司英文）</a><br/>授權條款：版權屬英國廣播公司（BBC）及公眾<br/>BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。<br/>公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/darts/articles/c6grevyvjjn4o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Connor Scutt thanks his wife for the coaching tip that sparked a stunning turnaround in his victory, while 16th seed Chris Dobey loses in sudden death to Cor Dekker.]]></summary>
-    <published>2026-12-13T17:24:20+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/articles/cm0qjx1978wyo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[American skiing great Lindsey Vonn has surgery on her eyelid after doctors discovered cancerous cells in a mole.]]></summary>
+    <published>2026-12-13T20:17:33+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/c6n0l714y2evo?at_medium=RSS&amp;at_campaign=rss</id>

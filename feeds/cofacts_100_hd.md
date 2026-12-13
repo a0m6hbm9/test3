@@ -1,3 +1,13 @@
+### https://www.facebook.com/share/r/18yoAZpLAb/?mibextid=wwXIfr
+
+*2026-12-13 19:57｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/18yoAZpLAb/?mibextid=wwXIfr
+
+> 原文出處：[https://www.facebook.com/share/r/18yoAZpLAb/?mibextid=wwXIfr](https://cofacts.tw/article/30ycan76yzv48)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 移工變移民！近10萬名技術人力獲准留用，部分職類薪資門檻多2,000元，就能免除技術認證！
 
 *2026-12-13 16:21｜Cofacts 真的假的（社群查核資料）*
@@ -1923,51 +1933,3 @@ GM5504580694
 25
 
 > 原文出處：[12:10](https://cofacts.tw/article/CjkLa6IBEY7yIwhpvZjO)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### 12:16
-
-*2026-12-12 16:17｜Cofacts 真的假的（社群查核資料）*
-
-12:16
-
-goods.famiport.com.nsdbvr.top
-
-Threads
-
-24
-
-FamilyMart 全家便利商店
-
-訂單鎖定提示
-
-系統偵測到異常,訂單已被暫時鎖定
-
-結帳失敗!
-
-系統偵測到買家未通過【實名認證】導致訂單被鎖定。
-
-請點擊聯繫線上客服進行解除,超時將視為風險交易做
-
-永久凍結。
-
-訂單資訊
-
-訂單編號
-
-GM5504580694
-
-訂單時間
-
-2026-12-13 00:09:40
-
-商品名稱
-
-取貨付款60
-
-LINE
-
-聯絡線上客服
-
-> 原文出處：[12:16](https://cofacts.tw/article/CTkLa6IBEY7yIwhpvZjF)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準

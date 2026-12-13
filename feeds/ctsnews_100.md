@@ -136,9 +136,9 @@ JTBC新聞台記者說：「南韓國家情報院表示，正在確認金主愛�
 
 ![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111597.jpg)
 
-![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111588.jpg)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111588.jpg&q=75)
 
-![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111587.jpg)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111587.jpg&q=75)
 
 標籤：飛彈、北韓、核彈、G20
 
