@@ -1,3 +1,39 @@
+### Zelenskyy urges allies not to embrace Russia as attacks continue
+
+*2026-12-13 13:55*
+
+On the eve of the G20 summit in Miami, Ukraine's Volodymyr Zelenskyy has called on allies not to overlook Moscow's continued attacks on Ukraine. He also urged them to remember that Russia started the war.
+
+標籤：News
+
+> 原文出處：[Zelenskyy urges allies not to embrace Russia as attacks continue](https://www.dw.com/en/zelenskyy-urges-allies-not-to-embrace-russia-as-attacks-continue/a-80212564?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Pope Leo XIV appoints 7 new cardinals in first papal picks
+
+*2026-12-13 13:24*
+
+The group of new cardinals include the archbishops of New York, Paris and London. The appointments mark the first expansion of the College of Cardinals under his papacy.
+
+標籤：News
+
+> 原文出處：[Pope Leo XIV appoints 7 new cardinals in first papal picks](https://www.dw.com/en/pope-leo-xiv-appoints-7-new-cardinals-in-first-papal-picks/a-80212320?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### France's hard left hails Greens' backing of Melenchon for president
+
+*2026-12-13 11:59*
+
+The backing from France's Greens gives hard-left politician Jean-Luc Melenchon a boost in his bid to reach next year's presidential runoff. Far-right leader Marine Le Pen is currently topping the polls.
+
+標籤：News
+
+> 原文出處：[France's hard left hails Greens' backing of Melenchon for president](https://www.dw.com/en/france-s-hard-left-hails-greens-backing-of-melenchon-for-president/a-80212184?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Trump plays down reports of possible US military action against Cuba
 
 *2026-12-13 09:19*
@@ -26,7 +62,7 @@ As Serbia begins three days of mourning for victims, criminal prosecutors are lo
 
 *2026-12-13 08:27*
 
-Mass nationwide protests have taken place in response to Saxony-Anhalt's election of a far-right premier on Tuesday. The number of mpox infections in Germany is on the rise again. DW has more.
+Mass nationwide protests have taken place in response to the Saxony-Anhalt legislature's election of a far-right state premier on Tuesday. The number of mpox infections in Germany is on the rise again. DW has more.
 
 標籤：News
 
@@ -199,18 +235,6 @@ Indian men tend to migrate to Gulf countries, while women often choose the West,
 標籤：World
 
 > 原文出處：[Why Indian men and women migrate to different places](https://www.dw.com/en/why-indian-men-and-women-migrate-to-different-places/a-80202034?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Japan: Fans of Punch gather at zoo to mourn his death
-
-*2026-12-12 15:49*
-
-Hundreds gathered to pay tribute to the young macaque, who touched many around the world with his inseparable orangutan plushie. The news of his death prompted widespread grief in Japan and beyond.
-
-標籤：News
-
-> 原文出處：[Japan: Fans of Punch gather at zoo to mourn his death](https://www.dw.com/en/japan-fans-of-punch-gather-at-zoo-to-mourn-his-death/a-80208832?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1150,18 +1174,6 @@ Two small political parties, the BSW and the FDP, have decided to consider coope
 
 
 ---
-### Germany charges 2 with spying on drone executive for Russia, preparing for assassination
-
-*2026-12-01 13:50*
-
-Germany's Federal Prosecutor's Office has announced a case against two people arrested earlier this year, accused of spying on a businessman and laying the groundwork for an assassination attempt by Russian intelligence.
-
-標籤：News
-
-> 原文出處：[Germany charges 2 with spying on drone executive for Russia, preparing for assassination](https://www.dw.com/en/germany-charges-2-with-spying-on-drone-executive-for-russia-preparing-for-assassination/a-80107788?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### US green energy booms, defying Trump rollbacks
 
 *2026-12-01 10:41*
@@ -1171,18 +1183,6 @@ Despite the Trump administration's efforts to wind back solar and wind energy, a
 標籤：Environment
 
 > 原文出處：[US green energy booms, defying Trump rollbacks](https://www.dw.com/en/us-green-energy-booms-defying-trump-rollbacks/a-79998622?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Germany news: Majority opposes ban on selling sex
-
-*2026-12-01 10:07*
-
-Amid debate on prostitution law reform, a poll shows most oppose the Nordic model banning the purchase of sex services. But a clear majority wants private fireworks forbidden.
-
-標籤：News
-
-> 原文出處：[Germany news: Majority opposes ban on selling sex](https://www.dw.com/en/germany-news-majority-opposes-ban-on-selling-sex/live-80103584?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

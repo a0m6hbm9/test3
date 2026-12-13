@@ -1,34 +1,234 @@
+### 請AI助理代勞訂票、回信 憂Muse連動多帳號資安外洩 ｜ 公視新聞 PNN
+
+*2026-12-13 19:10｜更新：2026-12-13 19:53｜邱福財*
+
+Meta日前推出的AI助理Muse，從整理email、回覆訊息到網購訂票，都能一手包辦。不過近期傳出疑似連動社群帳號後遭盜用，引發資安疑慮。專家提醒，使用者應謹慎開放權限，涉及交易或發送訊息前，務必要求本人確認，避免AI越權操作，甚至造成個資外洩。
+
+工作排程、網購比價，或者線上訂位，不少人選擇請AI助理代勞。Meta近期推出的AI Agent Muse，就能協助使用者閱讀email和簡訊，甚至幫忙回信、發送貼文和搶票。
+
+廣告公司行銷企劃柏文指出，「我的Google的權限，還有Meta的社群權限都開給它（Muse）了，對就是因為它進來的時候，一個用旋風之姿登入台灣嘛，所以我一下就開給它，開給它之後呢，突然就覺得好像開太多了。」
+
+因為需要緊跟網路時事，柏文常利用Muse連動自己的社群帳號，幫忙瀏覽貼文、彙整重點趨勢。不過近期傳出疑似使用者連動Muse後，社群平台Threads的帳號被盜，也讓外界擔心，社群帳號都連結在同一個Meta帳號管理中心的隱憂。
+
+台灣數位安全發展協會理事長劉彥伯表示，「如果官方有更新的話，其實最好第一時間來做補足，或者是像這種代理人，它去瀏覽一些網頁的頁面，這裡面可能駭客會透過一些這種網頁的一些漏洞的方式，去注入一些可能病毒或者是攻擊的方式。」
+
+專家呼籲，使用者除了有限度開放權限，也要與AI助理「約法三章」，例如清楚條列行為框架，要求在進行線上交易、發送訊息前，必須取得同意才能執行。
+
+也可以分散風險，不讓同一個AI助理處理所有工作，並且避免AI助理之間工作重疊，導致重複下單、重複回信等亂象。
+
+台科大資訊管理系教授查士朝指出，「平台或許可以跟這個設定更細一些，或者是跟使用者講得更清楚，或是相關的風險在人家連線進來的時候，可能更進一步去看說，有沒有一些異常存取這些情境，或是異常的連線的那個狀況，來協助去發現一些問題等等。」
+
+學者則呼籲，平台方也要強化安全性，AI助理所存取到的資訊、都得明確告知使用者，並保留進行動作時的推理紀錄，供後續必要時追蹤查驗。
+
+> 原文出處：[請AI助理代勞訂票、回信 憂Muse連動多帳號資安外洩 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839846)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### G20峰會將在邁阿密登場 加拿大、印度搶先CEPA談判 ｜ 公視新聞 PNN
+
+*2026-12-13 19:16｜更新：2026-12-13 19:52｜施慧中*
+
+G20峰會將在14日於美國邁阿密登場，川普預計在峰會期間與越南簽署貿易協議，跟印度的協議也可望有重大進展，而12日加拿大與印度，先一步完成了自由貿易協定談判。
+
+印度總理莫迪（Narendra Damodardas Modi）12日在渥太華與加拿大總理卡尼（Mark Carney） 會談，雙方正式宣布完成CEPA（全面經濟夥伴關係協定）談判。根據協定內容，印加雙方將調降或取消超過95%雙邊貿易項目的關稅，目標在2030年前，將雙邊貿易額倍增到7百億加元。印度與加拿大，都因為跟川普政府貿易協商不順，多次面臨懲罰性關稅威脅，卡尼表示，這項協議是加拿大推動貿易多元化、降低對單一市場依賴的關鍵一步。
+
+加拿大總理卡尼指出，「這項協議具有歷史意義，不僅在於其談判速度之快，還在於它開拓的市場範圍之廣，以及它將為未來幾世代，印度人和加拿大人創造的機會，它傳給世界的訊息也有歷史意義，開放、多元和民主的價值。」
+
+印度總理莫迪則說，「這將為印度創造新機會，在紡織、皮革、寶石和珠寶、工程以及製藥業等等。」
+
+兩國還簽署了11項協議，涵蓋技能合作、食品安全、國防合作和民用航空等領域。這是莫迪睽違十多年來首度正式訪問加拿大，象徵兩國過去，因錫克教分離主義領袖在加國遇刺而急凍的關係，全面回暖。
+
+美國14日將在邁阿密主辦兩天的G20領袖峰會。白宮官員證實，川普預計在峰會期間，與越南國家主席蘇林正式簽署雙邊貿易協議。越南可望擺脫美方最高35%關稅陰霾，解除成衣與製鞋等出口產業危機。此外美印貿易協商也近尾聲，可望在峰會宣布重大進展，至於備受矚目的川習會，預料將聚焦延長2027年1月到期的美中貿易休戰協議，暫時不會有重大貿易協定宣布。
+
+> 原文出處：[G20峰會將在邁阿密登場 加拿大、印度搶先CEPA談判 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839839)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 遭廢五金污染遺留逾2萬噸廢棄物 二仁溪清污預計2028年完工 ｜ 公視新聞 PNN
+
+*2026-12-13 19:22｜更新：2026-12-13 19:52｜溫正衡*
+
+過去因為廢五金提煉污染，一度被稱為「台灣黑龍江」的二仁溪，13日正式啟動第二期河道廢棄物清理工程。環境部補助超過13億元，由台南市與高雄市政府聯手，預計在2028年底前，徹底清除河道內剩餘的2萬2000多公噸歷史廢棄物。
+
+啟動儀式後，重機具進駐河岸準備動工，為了徹底解決二仁溪的陳年污染問題，環境部、台南市與高雄市政府，13號上午在台南南區南萣橋下，正式啟動"二仁溪第二期河道廢棄物清理專案。
+
+二仁溪過去因為長期焚燒、酸洗提煉廢五金，留下大量重金屬與電子廢棄物，一度背負「台灣黑龍江」的惡名。經過第一期整治雖然已有初步成果，但河道內仍殘留部分廢棄物，這回中央編列超過13億元專案經費，要進行全面清除。
+
+環境部長彭啓明說，「這個預算預計是13.6億，有13億是委託台南市政府來協作，等於是說高雄跟台南一起來解決這個一個問題，未來希望在2028年底以前，可以把這個地方，把過去的『黑龍江』變成是一個清澈的環境。」
+
+根據台南市環保局調查，這次清理範圍總共有4處主要場址，包含台南端3處、高雄端1處，廢棄物總量估計高達2萬2088公噸。長期關注二仁溪污染的民間團體，對於第二期工程正式啟動也表達肯定，但更期待這次的清理工作能做到徹底，不留死角。
+
+台南社大環境小組召集人黃煥彰指出，「我們當然是樂觀其成，最重要是除惡務盡，所以我們希望說只要工程有挖到電子廢棄物的都要完全清除。」
+
+地方政府除了嚴格控管施工品質與廢棄物流向，也會結合在地生態團體，每季進行生態監測。
+
+台南市長黃偉哲表示，「會全力以赴，然後讓二仁溪恢復一個生態盎然，而且是一個非常漂亮的河川。」
+
+橫跨兩縣市的二仁溪二期清污工程，預計將在2028年底完工，中央、地方與民間共同監督，盼望能為二仁溪的生態復育，拼上最後一塊拼圖。
+
+> 原文出處：[遭廢五金污染遺留逾2萬噸廢棄物 二仁溪清污預計2028年完工 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839837)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 彰化庇護島去年至今遭撞20次 工務段強化反光警示 ｜ 公視新聞 PNN
+
+*2026-12-13 19:23｜更新：2026-12-13 19:51｜彭煥羣*
+
+彰化市彰南路的行人庇護島，繼這個月6日發生自小客車自撞後，昨日下午又有一輛白色廂型車，在左迴轉時撞上。其實該路段庇護島，自去年設置以來，已有至少20起撞擊事件。公路局彰化工務段表示，事故多集中在一段到二段間的2處路口，已陸續強化反光警示。
+
+白色廂型車行經彰南路一段路口，正要往左迴轉，沒想到發生狀況，直接撞上行人庇護島動彈不得，不只車頭嚴重毀損，指示牌也被撞斷。而這個月6日，彰南路二段也發生另一起自小客車自撞庇護島的事故。
+
+彰化警分局大竹派出所副所長王明洲指出，「酒測值為零，2起事故肇事原因尚待調查。」
+
+這已經是彰南路沿線庇護島，自去年設置以來，至少第20起車輛撞擊事件，實際回到當地觀察，附近民眾也坦言，確實經常看到駕駛人，在轉彎或迴轉時，沒有注意到突出的庇護島。
+
+附近民眾說，「設計的問題，我是覺得都沒有統一，開車的人，我覺得也沒有去注意到。」
+
+附近民眾表示，「我覺得如果是（狀況）這麼多的話，也許設計上應該是要考量一下，可能再做得更明顯的目標。」
+
+根據公路局彰化工務段統計，彰南路全線共有15處路口，22個行人庇護島，其中以彰南路一段到二段之間的2處路口，發生碰撞的頻率相對較高，並非集中在單一路口，工務段也已啟動設施升級與警示強化。
+
+公路局彰化工務段長廖志彬指出，「背面背板有做一個黃黑斜紋的反光板，裝了之後我們有給它統計，裝了之後，大概有將近好幾個月都沒有再發生（碰撞）。」
+
+台灣交通安全協會副理事長林志學表示，「駕駛人記得看好引導線轉，因為那個引導線就畫在駕駛人這一邊很靠近、很好對，你就開車的時候，你就記得你的左手邊，去對那個引導線。」
+
+交通團體分析，指出彰南路部分路口屬於小巷接大馬路，駕駛人很容易憑直覺切出不自然的轉彎軌跡，提醒駕駛人應該，把路口轉彎引導線，對齊實際行車軌跡，配合轉彎減速，才能減少誤判及意外發生的機會。
+
+> 原文出處：[彰化庇護島去年至今遭撞20次 工務段強化反光警示 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839836)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 聯手11個家庭打造紙箱商店街 中山大與當地國小活化高雄鹽埕 ｜ 公視新聞 PNN
+
+*2026-12-13 19:10｜更新：2026-12-13 19:51｜孟昭權*
+
+高雄市鹽埕區曾是南台灣重要的商業重鎮，但由於產業轉型、人口老化與商圈外移，地方發展多年遲緩。國立中山大學連續8年，推動大學社會責任，攜手在地國小把課堂搬進社區，透過跨域設計與實作，為「老鹽埕」注入新的創意與活力。
+
+將廢棄木棧板改造成大小朋友都喜愛的遊具，為了持續活化高雄市鹽埕區，中山大學連續8年，結合忠孝國小和鹽埕國小跨域共創，藉由實做帶動地方。今（2026）年最大亮點是由11個家庭共同打造的紙箱商店街。
+
+紙箱商店店長郭芸謙分享，「這些全部都是用紙箱做的，包括我們的紙球。」看似趣味的遊戲設計，背後也蘊含「社區營造」和「資源循環」的概念。
+
+林女士說，「我們家小朋友很喜歡用紙箱、用木頭蓋東西，所以我們說那你們過來看看可以學，這樣回家可以再繼續做。」
+
+謝先生表示，「就是比較親近這個社區，因為我看其實好像里長本身，就是也有參與這樣的活動，就是跟在地有點結合這樣，可以更了解這個環境。」
+
+新世代孩童和大學生的學習，不再侷限於教室，而是聯手開創跨世代的「共學場域」。
+
+中山大學人文暨科學跨領域學系副教授宋世祥說，「結合我們社區的需要與需求，我們最需要的事情，是讓我們的同學看到社區的需要是什麼，然後透過他們的創意，結合他們的實作的能力，來嘗試幫社區解決問題。」
+
+創意轉化為地方實踐，也讓社區居民在參與中凝聚共識，加上大學責任持續扎根，活化老鹽埕，正逐步累積出新能量。
+
+> 原文出處：[聯手11個家庭打造紙箱商店街 中山大與當地國小活化高雄鹽埕 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839834)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 末梢血液循環藥優庫利暖缺貨 食藥署研議開放「一證多廠」 ｜ 公視新聞 PNN
+
+*2026-12-13 19:09｜更新：2026-12-13 21:52｜陳昌維*
+
+老牌末梢血液循環用藥「優庫利暖」，近期在基層藥局傳出缺貨狀況，食藥署已經發出開會通知單，將於下週針對藥品供應進行討論。
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304771%2Fconversions%2FAR1zSei3X8noGKTDlKmLK67o0TullKYHwTuJStYx-cover_lg.webp&q=75)
+
+一片片綠色糖衣錠排開，這是國內老牌末梢血液循環用藥「優庫利暖」，過去基層藥局大約每個月就要叫貨一整盒，如今則傳出供貨亮紅燈，有藥局從10月開始就叫不到貨，也有藥局緊急向盤商訂貨，但也已經是最後庫存。
+
+予志藥局藥師王予廷說，「目前就是廠商跟中盤商都在缺貨，就是不供應的狀態，目前我們都是使用我們的庫存，如果庫存用完的話，就可能要請病人更換廠商或者是請醫生換藥。」
+
+根據了解，市面上有6種優庫利暖的替代藥物，不過，部分患者因為長期使用，未必接受換藥，目前食藥署則發出開會通知單，討論是否由藥師引導民眾，回醫療院所評估並更換替代藥品。但國內缺藥頻傳，食藥署委託相關學會，研擬《藥事法》修正，也討論「一證多廠」機制。
+
+藥品法規學會理事長康照洲指出，「一旦A廠出了問題的時候，它就直接就從B廠出來或從C廠出來，這樣子的話，對於我們的缺藥的問題，就會很快速的一個可以得到解決。」
+
+現行藥證多採取「一證一廠」，若需要更改製造地點，必須重新辦理「變更登記」，審查可能動輒半年，學會則提出，以「原則開放、例外管理」，先針對缺藥就會有立即危害的藥品，適度開放「一證多廠」。
+
+台灣製藥同業公會常務理事陳誼芬說，「不管你在哪一個國外，它都是長供應鏈，都是會花比較多的時間，所以它就造成緩不濟急，遠水救不了近火，這對於食藥署的把關來講，也是增加他們非常大的一個工作量。」
+
+台灣製藥業者則認為，一旦開放，若外商藥廠將生產線設在成本低廉的國家，可能出現削價競爭、品質難管控等問題，主管機關恐怕也難以把關。
+
+> 原文出處：[末梢血液循環藥優庫利暖缺貨 食藥署研議開放「一證多廠」 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839832)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 雞蛋供不應求 賣場平價洗選蛋每人限購4盒 ｜ 公視新聞 PNN
+
+*2026-12-13 19:07｜更新：2026-12-13 19:54｜莊志成*
+
+近期民眾吃蛋需求增加，又逢冬季雞蛋產量較低，有賣場就針對部分洗選蛋祭出限購令，而蛋商公會指出，因為本週天氣又要變冷，蛋價走勢，就要看產地的狀況。農業部表示，2027年起種雞業者會增加蛋種雞的進口數量，由每年26萬隻增加到28萬隻，因應國人需求。
+
+貨架上空了兩排，百元內相對平價的洗選蛋熱銷一空，賣場也貼出了限購令，針對部分商品，實施限購，每人每次限購4盒，讓更多顧客能買到日常所需的雞蛋。
+
+消費者說，「對於大家庭來講的話，就是會比較辛苦一點，因為用的很多。」
+
+消費者表示，「頂多是買1、2盒，所以我覺得4盒應該是還好，對一個小家庭來說。」
+
+根據台北蛋商同業公會統計，11月中，雞蛋批發價格為47元，12月初站上50元，到上周五已經來到52元，接近過去缺蛋的高點55元。
+
+公會分析，天候不穩加上國人吃蛋需求增加，像是便利商店也都開始銷售白煮蛋和滷蛋。因應此趨勢，農業部表示，種雞業計畫自明年起，增加蛋種雞進口數量，從目前26萬隻，增加到28萬隻。
+
+台北市蛋商公會理事長林天來指出，「應該的啦，比上次進口蛋好多了，量就會起來了啊。」
+
+養雞協會指出，會視國內市場調節進口量，不會一次到位，而農業部推估隨著年菜備貨結束，後續寒假開始，團膳業者供貨減少，雞蛋需求也會趨緩。
+
+> 原文出處：[雞蛋供不應求 賣場平價洗選蛋每人限購4盒 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839831)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 雙城論壇16日於晶華酒店登場 上海台辦聯絡處長徐皓率隊抵台 ｜ 公視新聞 PNN
+
+*2026-12-13 19:06｜更新：2026-12-13 19:54｜陳昌維*
+
+台北上海雙城論壇預計在12月16日登場，上海踩線團近10人，今（13）日由上海市台辦聯絡處長徐皓帶隊先遣抵台，對於媒體提問低調不回應。而這回雙城論壇預計簽署時尚、交通相關合作備忘錄，論壇主會場預計在台北晶華酒店登場，晚宴則安排在圓山大飯店舉行。
+
+台北市勞動局長王秋冬親自接機，為了12月16日登場的2026台北上海雙城論壇暖身，由上海市台辦聯絡處長徐皓率隊，約10人的踩線團，13日上午大約10點半左右抵達松山機場，中午則到君悅用餐。
+
+記者提問，「台辦主任副主任不能來，會不會覺得很可惜？」對提問低調不回應 違規倒車試圖閃避媒體。
+
+對於提問低調不回應，上海踩線團下午前往民生水資源中心參訪停留約1個小時，不過，離場時小巴士及2輛廂型車卻在塔悠路上違規倒車，試圖低調閃避守候媒體。
+
+記者提問，「處長，小貓熊的狀況還好嗎？處長，有決定好什麼物種了嗎？」
+
+上海踩線團後續還前往台北市立動物園，了解主訪團行程動線，並訪視兩市先前交流的2隻小貓熊「樂樂」、「甜甜」，但小貓熊都在冷氣室內休息未露面。一行人也勘查未來預計赴中交換的白手長臂猿。而外界關注，這回中央未同意上海市台辦正、副主任來台，創下首例，讓雙城論壇的訪團層級降低。
+
+民進黨台北市議員洪婉臻指出，「雙城論壇上海方來什麼人，對台北市民來講，並不是最大的重點，而是在這個交流的過程當中是不是公開、平等、透明。」
+
+國民黨台北市議員詹為元說，「我想不需要去特別限制上海官員來台灣的層級，畢竟層級越高 對於城市之間交流，可以更具有效率以及更直接，很多東西都可以直接對談。」
+
+今（2026）年雙城論壇預計簽署時尚、交通相關合作備忘錄，論壇主會場預計在台北晶華酒店登場，晚宴則安排在圓山大飯店舉行，至於後續交流能有多少效益，各界持續關注。
+
+> 原文出處：[雙城論壇16日於晶華酒店登場 上海台辦聯絡處長徐皓率隊抵台 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839830)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 一週大事梁傑財身亡引發抗議潮 雲林花蓮驗票結果出爐（2026.12.07-12.13） ｜ 公視新聞 PNN
 
-*2026-12-13 17:04｜更新：2026-12-13 19:04｜謝承恩*
+*2026-12-13 17:04｜更新：2026-12-13 20:34｜謝承恩*
 
 《公視新聞網》為您精選一週國內外大事，關注焦點包括：梁傑財身亡引發抗議潮、雲林花蓮驗票結果出爐、中國仲介誘國人赴中辦身分證、2027年教召改1年1召、內政部擬修《政治獻金法》、以色列新總理艾森科特上任。
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304768/conversions/jwVPHJemtkhGhmtHfCjVrhVLa9vMGcfSsnAuGNmf-cover_lg.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304786%2Fconversions%2FIMyRSoPYZbVGLpoKlXh9TQL7h7CyRzrTQN4gQ6A9-cover_lg.webp&q=75)
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304762/conversions/01M9QABK4063QCYM2X4X35DRBW-webp.webp?w=800&ssl=1&quality=75" alt="（圖／募款平台GoFundMe ）"></div><p align="center"><em>（圖／募款平台GoFundMe ）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304762%2Fconversions%2F01M9QABK4063QCYM2X4X35DRBW-webp.webp&q=75" alt="（圖／募款平台GoFundMe ）"></div><p align="center"><em>（圖／募款平台GoFundMe ）</em></p>
 
 紐約華裔廚師梁傑財在11月底搭地鐵返家途中，遭3名未成年嫌犯圍毆，送醫後仍傷重不治，引發亞裔社群示威，要求司法究責外，也呼籲改善地鐵治安。
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304763/conversions/01M9QABK88DHKPRHA9DQ37Q3K2-webp.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304763%2Fconversions%2F01M9QABK88DHKPRHA9DQ37Q3K2-webp.webp&q=75)
 
 2026年九合一大選結束， 花蓮 與 雲林 等2地縣長選戰縣市的驗票結果出爐，均維持原本結果並未翻盤。雲林縣長候選人張嘉郡表示，坦然接受敗選結果，不會提出選舉無效訴訟。花蓮縣長候選人張峻則說，因驗票過程發現多項選務違法疏失，將提出選舉無效之訴。
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304764/conversions/01M9QABKCERZPFWYMHDD9G24K4-webp.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304764%2Fconversions%2F01M9QABKCERZPFWYMHDD9G24K4-webp.webp&q=75)
 
 近期有網紅以紀錄片形式，指控有台灣仲介聯手中國代辦業者，誘騙國人赴中辦身分證。陸委會指出，檢警已展開調查，並透露近2年來，已有132人因持有中國身分證，而被取消台灣身分。
 
 仲介如何誘台人到中國辦身分證？此舉違反哪些規範？
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304765/conversions/01M9QABKGHWNQ0B1CCX98EB2MP-webp.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304765%2Fconversions%2F01M9QABKGHWNQ0B1CCX98EB2MP-webp.webp&q=75)
 
 國防部宣布自2027起，將教召頻率由現行「2年1召」縮短為「1年1召」，每次天數維持14天、總次數維持4次不變。
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304766/conversions/01M9QABKMRW8H6VFC1DENDVCEA-webp.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304766%2Fconversions%2F01M9QABKMRW8H6VFC1DENDVCEA-webp.webp&q=75)
 
 針對朝野立委在網路直播時，接受觀眾「抖內（贊助）」的情況，內政部表示，考量境外資金的疑慮及金流查核困難，擬朝禁止的方向修法。
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304767/conversions/01M9QABKRY36HZJGN2R1J7DQTZ-webp.webp?w=800&ssl=1&quality=75" alt="（圖／以色列政府新聞辦公室）"></div><p align="center"><em>（圖／以色列政府新聞辦公室）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304767%2Fconversions%2F01M9QABKRY36HZJGN2R1J7DQTZ-webp.webp&q=75" alt="（圖／以色列政府新聞辦公室）"></div><p align="center"><em>（圖／以色列政府新聞辦公室）</em></p>
 
 以色列前國防軍參謀總長艾森科特宣誓就任以色列新總理，終結納坦雅胡長達19年的執政。美國總統川普看好艾森科特表現，法國總統馬克宏也發文祝賀，但納坦雅胡痛批新政府欺騙選民，誓言全力推翻。
 
@@ -128,7 +328,7 @@
 ---
 ### 全美上百城市為梁傑財討公道 親屬預計12/18出席葬禮 ｜ 公視新聞 PNN
 
-*2026-12-13 13:00｜更新：2026-12-13 18:05｜施慧中*
+*2026-12-13 13:00｜更新：2026-12-13 19:44｜施慧中*
 
 42歲華裔移民廚師梁傑財，深夜下班後遭3名非裔青少年暴力攻擊致死，激起亞裔與社會集體憤慨，12日有上百個城市串聯，舉行全美梁傑財紀念日集會以及守夜活動，要求徹底究責伸張正義、族群團結，以及改善公共安全，梁傑財的十多名親友家屬，也已經在當天從抵達美國。
 
@@ -396,7 +596,7 @@
 
 一名男子日前逛全聯時，拿起冷藏架上的飲料，直接喝一口後再放回架上。這段畫面在網路上掀起熱烈討論，儘管當事男子隨後刪除影片，但仍遭其他網友備份轉傳。男子道歉並且澄清，影片拍完就馬上拿走飲料並結帳，沒放留在架上或影響其他商品。全聯回應，已留存相關事證交由法務單位處理，將依法採取必要行動。
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304728/conversions/uq89O4NJ4p4znNh5DyR2VyTg7EueyFVfW2c9Xk4Z-cover_lg.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304728%2Fconversions%2Fuq89O4NJ4p4znNh5DyR2VyTg7EueyFVfW2c9Xk4Z-cover_lg.webp&q=75)
 
 影片中的男子正在逛全聯門市，不過下一秒，卻直接拿起冷藏架上的飲料打開就喝，影片標題還寫下，當你逛賣場逛到一半口渴時，這段影片在網路曝光後，立刻掀起網友熱議。
 
@@ -486,7 +686,7 @@
 
 衛福部今（12）日表示，已修正《醫療機構設置標準》部分條文，將「三班護病比」正式入法。衛福部說明，考量不同層級醫院及區域護理人力資源差異，將自明（2027）年5月起分階段實施，由醫學中心先上路。
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304724/conversions/DHizdPuvWpKIdy7Sqivo1trS4VsPY2cpOVkjFneR-cover_lg.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304724%2Fconversions%2FDHizdPuvWpKIdy7Sqivo1trS4VsPY2cpOVkjFneR-cover_lg.webp&q=75)
 
 衛福部今日表示，已於11日發布修正《醫療機構設置標準》第12條之1及第23條，將2024年3月起推動的各層級醫院急性一般病床 「三班護病比」標準正式納入法規 ，以提升護理人員執業環境及維護醫療品質。
 
@@ -574,7 +774,7 @@
 
 中東的加薩以及南美洲的巴拉圭，持續因為豪雨衍生的災情而困擾。在巴拉圭，這幾天水患造成的死亡人數，已經增加到13人。至於加薩連日的豪雨，更讓歷經空襲的建築也面臨倒塌，其中一棟破舊的公寓，就在大雨中天花板崩落，造成3人罹難。
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304710/conversions/dRYTNj0uVKlLuF9cXCmRsJimbDsxnvpH42VwDf6I-cover_lg.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304710%2Fconversions%2FdRYTNj0uVKlLuF9cXCmRsJimbDsxnvpH42VwDf6I-cover_lg.webp&q=75)
 
 加薩地區大量的樓房，在以色列近年來頻頻空襲之下，本來就搖搖欲墜。目前又正好是中東地區的雨季，不少樓房牆壁倒塌，一棟建築更因為天花板崩落，讓數十名居民受困。
 
@@ -724,7 +924,7 @@
 
 日本東京都一位高齡100歲的老人、臥病在床20年，日常大部份時間都是由79歲的兒子獨力照顧，至少包括每天3餐餵食、更換尿布4次。去（2025）年11月，這個兒子打電話報警，自白「殺害母親」，因為「照顧累了」。檢察官調查後，認為本案的確是照護疲勞引發的悲劇，具有「可同情之處」，但考量被害人的痛苦，仍求處5年徒刑。律師則強調，被告本人年紀大又患病，因為聽到妹妹也要住進安養中心，頓時感到孤立無援，當時幾乎無路可走，因此請求法院給予緩刑。
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304704/conversions/XuIFHllfyHQWtCntJ8QedKW8e4XdO2FwHq68RDdP-cover_lg.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304704%2Fconversions%2FXuIFHllfyHQWtCntJ8QedKW8e4XdO2FwHq68RDdP-cover_lg.webp&q=75)
 
 這起悲劇發生在去年11月25日，當時79歲的渡部真人在東京町田市住處，用手和濕巾及塑膠袋掩住母親口鼻，導致高齡100歲的母親窒息死亡，隨後他打電話向警方自首，提到「照護負擔讓他筋疲力盡」；消息傳開後震驚日本社會。
 
@@ -848,7 +1048,7 @@ AI產業融資疑慮升溫，加上輝達晶片出口管制風波，市場擔憂
 
 花蓮縣長驗票結束待法院公布 張峻律師：將提選舉無效之訴
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304667/conversions/MAfZsVP3yGU2wcPOYTKoFfjrzjYrjc6SH5o0Uc2k-cover_lg.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304667%2Fconversions%2FMAfZsVP3yGU2wcPOYTKoFfjrzjYrjc6SH5o0Uc2k-cover_lg.webp&q=75)
 
 花蓮縣長選舉驗票今（11）日傍晚結束，344個票箱全數驗完，驗票結果待花蓮地方法院查核公布。張峻委任律師表示，因過程發現諸多選務違法疏失，將提出選舉無效之訴。花蓮縣長當選人游淑貞陣營則強調，驗票結果彰顯民意，也尊重司法救濟權利。
 
@@ -1270,7 +1470,7 @@ NGO「城市海洋研究所」創辦人兼總監戈梅斯表示，「在現今�
 
 如何讓家庭看護工獲得合理休息、有效溝通與心理支持，已是台灣面對高齡照護需求時，不容忽視的移工人權課題。因為，當家成為工作場所，當照顧別人成為沒有終點的責任，誰來照顧這些遠離家鄉的照顧者？
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304665/photo.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304665%2Fphoto.jpg&q=75)
 
 Di Balik Pintu 24 Jam
 
@@ -1316,7 +1516,7 @@ Mendapatkan bos yang tidak bagus tidak baik, kerja tidak ada istirahat kita putu
 
 如今，印尼駐台代表處正與台灣相關單位持續討論船員宿舍問題。當省下房租成為漁工選擇住在船上的理由，這究竟是個人意願，還是現實條件下不得不接受的安排？如何在尊重船員選擇的同時，提供安全、舒適且有尊嚴的居住環境，已成為台灣漁業勞動權益不容忽視的課題。
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304653/photo.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304653%2Fphoto.jpg&q=75)
 
 Kehidupan ABK Indonesia di Taiwan tidak hanya dihadapkan pada tuntutan pekerjaan, tetapi juga persoalan tempat tinggal. Sebagian ABK menjalani keseharian di atas kapal karena tidak memiliki tempat tinggal khusus di darat. Kondisi ini sudah diketahui sejak proses perekrutan dan dianggap sebagai hal yang biasa. Meski demikian, sebagian ABK tidak mempermasalahkannya karena tinggal di kapal dinilai lebih hemat dibandingkan harus menyewa tempat tinggal. Selain itu, mereka juga lebih mudah bersiap dan segera bekerja ketika harus melaut. Dengan demikian, penghasilan yang diperoleh dapat lebih banyak digunakan untuk memenuhi kebutuhan pribadi dan keluarga di Indonesia.
 
@@ -1330,7 +1530,7 @@ Kehidupan ABK Indonesia di Taiwan tidak hanya dihadapkan pada tuntutan pekerjaan
 
 台灣藝人明道、吳克群等23位台灣文藝工作者及作家，8日現身參加中國文聯大會、中國作協全國代表大會，中國國台辦稱相關人員是以「正式代表」身分出席。行政院長卓榮泰今（11）日回應，藝人及文藝團體若參與中共統戰會議，甚至發表不利於中華民國台灣的言論，會形成錯誤示範。綠委邱議瑩質疑現行罰款太輕，應修法加入撤銷國籍罰則。
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304636/conversions/eunWBslNaIUlqJ9ZmbXDagWq0lANxcUWkt3y25H1-cover_lg.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304636%2Fconversions%2FeunWBslNaIUlqJ9ZmbXDagWq0lANxcUWkt3y25H1-cover_lg.webp&q=75)
 
 台灣藝人明道、吳克群等人，8日現身中國文學藝術界聯合會第12次全國代表大會、中國作家協會第11次全國代表大會。國台辦發言人朱鳳蓮表示，此次共有18位台灣文藝工作者、5位台灣作家以「正式代表」身分與會。
 
@@ -1372,7 +1572,7 @@ Giới học giả nhận định các chính sách khuyến sinh hiện nay s�
 
 Do ảnh hưởng bởi gió mùa Đông Bắc, thời tiết tại Bắc bộ và Đông bộ vào 11/12 trở nên lạnh và ẩm, theo Sở Khí tượng Trung ương cho biết, hệ thống mây vùng Hoa Nam tiếp tục dịch chuyển theo hướng Đông, vì vậy khu vực Bắc bộ và Đông Bắc bộ có khả năng xảy ra mưa lớn cục bộ, đồng thời đã ban hành dự báo mưa lớn đối với thành phố Cơ Long và khu vực bờ biển phía Bắc.
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304644/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304644%2Fconversions%2Fcover-cover_lg.webp&q=75)
 
 Sở Khí tượng cho biết cuối tuần này, hệ thống mây Hoa Nam sẽ dịch chuyển ra xa Đài Loan, khiến mưa giảm nhẹ ở khu vực từ Đào Viên trở xuống phía nam. Trong khi đó, mưa tại Đài Bắc và miền Đông có thể tăng, đến Chủ nhật ngày 13/12 mới giảm bớt, thời tiết cũng sẽ ấm dần lên. Từ đêm Chủ nhật đến rạng sáng thứ Hai , một đợt gió mùa Đông Bắc mới sẽ tràn về, khiến miền Bắc và miền Đông chuyển lạnh và ẩm. Đến thứ Tư tuần tới, đợt không khí lạnh bắt đầu suy yếu, nhiệt độ nhích lên và mưa giảm, tuy nhiên đến thứ Năm, độ ẩm sẽ tăng trở lại. Nhắc nhở người dân nên theo dõi diễn biến thời tiết và chuẩn bị áo ấm phù hợp.
 
@@ -1386,7 +1586,7 @@ Sở Khí tượng cho biết cuối tuần này, hệ thống mây Hoa Nam sẽ
 
 Tại Cao Hùng vào tháng 2 năm nay xảy ra vụ việc một bé trai chưa đến 3 tháng tuổi tử vong do ngủ nằm sấp, nhưng kết quả kiểm tra mẫu tóc của bé lại phát hiện có phản ứng với ma túy. Qua điều tra phát hiện, cha mẹ cháu bé đã nhiều lần hút thuốc lá điện tử có chứa ma túy trước mặt các con nhỏ, vì vậy đã khởi tố hai người theo tội danh vô ý gây chết người, đồng thời giao cho Cục Xã hội sắp xếp việc chăm sóc thay thế đối với hai người con khác.
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304643/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304643%2Fconversions%2Fcover-cover_lg.webp&q=75)
 
 Chiếc nôi nhỏ vẫn đặt trong phòng trọ, hộp sữa còn nguyên trên bàn trang điểm, song bé trai chưa đầy 3 tháng tuổi đã vĩnh viễn ra đi. Tháng 2 năm nay, bé tử vong sau khi được đưa đi cấp cứu vì ngủ nằm sấp dẫn đến ngạt thở. Quá trình điều tra, phát hiện cha mẹ bé có tiền án ma túy, nên đã lấy mẫu tóc của nạn nhân đi xét nghiệm kết quả dương tính với ma túy. Mở rộng điều tra, cơ quan chức năng xác định cặp vợ chồng có 3 con nhỏ này đã nhiều lần hút thuốc lá điện tử chứa tinh dầu pha trộn với ma túy etomidate và ketamine ngay trước mặt các con, trong khoảng thời gian từ tháng 12 năm ngoái đến tháng 2 năm nay.
 
@@ -1408,7 +1608,7 @@ Hai người con còn lại của cặp vợ chồng này hiện đã được C
 
 Từ chỗ có thể trò chuyện và trả lời câu hỏi, AI tạo sinh nay đã có thể thực hiện những nhiệm vụ được người dùng giao phó. Ngày 10/12, Meta - Công ty mẹ của Facebook, chính thức cho ra mắt trợ lý AI Muse tại Đài Loan. Trợ lý ảo này có thể cung cấp thông tin và thực hiện các tác vụ theo yêu cầu. Khi AI tham gia sâu hơn vào sinh hoạt hằng ngày, những lo ngại về bảo mật thông tin và quyền riêng tư cũng gia tăng.
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304642/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304642%2Fconversions%2Fcover-cover_lg.webp&q=75)
 
 Chỉ cần nhập lệnh, AI có thể hỗ trợ người dùng so sánh giá trên nhiều nền tảng, lên kế hoạch du lịch, thậm chí AI vẫn có thể tiếp tục thực hiện nhiệm vụ ngay cả khi người dùng đã tắt ứng dụng. Lần này, Meta hợp tác với 11 đối tác tại Đài Loan, sự hợp tác này có thể làm thay đổi thói quen tiêu dùng của người dân. Tuy nhiên, việc cấp cho AI quyền truy cập email và tài khoản mạng xã hội có thể làm tăng nguy cơ rò rỉ dữ liệu cá nhân. Nếu AI mua nhầm hàng hoặc đặt nhầm vé máy bay, ai sẽ là người chịu trách nhiệm? Meta nhấn mạnh rằng, các thao tác nhạy cảm phải được người dùng đồng ý. Các chuyên gia cũng khuyến cáo người dùng chỉ cấp quyền cần thiết cho AI và tự xác nhận các giao dịch quan trọng như thanh toán.
 
@@ -1422,7 +1622,7 @@ Chỉ cần nhập lệnh, AI có thể hỗ trợ người dùng so sánh giá 
 
 Vụ án 3 thiếu hiên hành hung dã man dẫn đến cái chết thương tâm của đầu bếp người Mỹ gốc Hoa tại New York đã gây rúng động dư luận toàn thế giới. Nhưng trong phiên tòa vào ngày 10/12, việc Thẩm Phán cho phép bị cáo dưới 13 tuổi không cần hầu hòa và bác yêu cầu giam giữ tại cơ sở khép kín, đã làm châm ngòi cuộc biểu tình của hàng trăm người. Tổng thống Mỹ Donald Trump cũng kêu gọi sửa đổi luật để nghiêm trị người chưa thành niên phạm tội nghiêm trọng.
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304641/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304641%2Fconversions%2Fcover-cover_lg.webp&q=75)
 
 Ngày 8/12, Hạ viện Mỹ đã dành một phút mặc niệm cho đầu bếp gốc Hoa Lương Kiệt Tài, nạn nhân bị hành hung tử vong trên tàu điện ngầm New York. Trước đó, vào đêm trước Lễ Tạ ơn, trên đường tan ca về nhà, nạn nhân 42 tuổi đã bị 3 thiếu niên gốc Phi vô cớ gây sự, tấn công và đạp mạnh vào đầu trên tàu điện ngầm, dẫn đến chấn thương quá nặng và không qua khỏi.
 
@@ -1468,7 +1668,7 @@ Phê phán gay gắt hệ thống tư pháp bang New York, ông Trump nhấn m�
 
 อิทธิพลจากลมมรสุมตะวันออกเฉียงเหนือ ทำให้วันนี้พื้นที่ภาคเหนือและภาคตะวันออกมีอากาศชื้นเย็น กรมอุตุนิยมวิทยาไต้หวันระบุว่า กลุ่มเมฆฝนจากทางตอนใต้ของจีนยังเคลื่อนตัวไปทางตะวันออกต่อเนื่อง ประชาชนในพื้นที่ภาคเหนือและภาคตะวันออกเฉียงเหนือต้องเฝ้าระวังฝนตกหนักเป็นบางจุด ทั้งนี้ กรมอุตุฯ ได้ออกประกาศเตือนฝนตกหนักในเมืองจีหลงและชายฝั่งทางตอนเหนือแล้ว
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304639/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304639%2Fconversions%2Fcover-cover_lg.webp&q=75)
 
 กรมอุตุนิยมวิทยาไต้หวันระบุว่า ในช่วงสุดสัปดาห์นี้ กลุ่มเมฆฝนทางตอนใต้ของจีนเคลื่อนห่างออกไป พื้นที่ตั้งแต่เถาหยวนลงไปทางตอนใต้ ปริมาณฝนจะค่อยๆ ลดลง อย่างไรก็ตาม กรุงไทเปและภาคตะวันออกยังมีโอกาสเกิดฝนตกสูง จนถึงวันอาทิตย์ที่ 13 ธันวาคม ฝนจะเริ่มเบาบางลงและอากาศจะอุ่นขึ้น คืนวันอาทิตย์ถึงวันจันทร์หน้า จะมีแนวปะทะอากาศอีกระลอกเคลื่อนผ่าน ส่งผลให้ภาคเหนือและภาคตะวันออกกลับมาชื้นและเย็นลง ตั้งแต่วันพุธหน้าเป็นต้นไป ลมมรสุมตะวันออกเฉียงเหนือจะอ่อนกำลังลง อุณหภูมิจะสูงขึ้นและฝนจะลดลง แต่พฤหัสบดีหน้าอากาศจะเริ่มกลับมาชื้นอีกครั้ง
 
@@ -1482,7 +1682,7 @@ Phê phán gay gắt hệ thống tư pháp bang New York, ông Trump nhấn m�
 
 เมื่อเดือนกุมภาพันธ์ปีนี้ เกิดเหตุทารกชายวัยไม่ถึง 3 เดือนนอนคว่ำขาดอากาศหายใจเสียชีวิตในนครเกาสง ผลตรวจเส้นผมพบสารเสพติดในร่างกาย หลังเจ้าหน้าที่ตำรวจและอัยการสืบสวนพบว่าพ่อแม่สูบบุหรี่ไฟฟ้าผสมสารเสพติดใกล้ลูกบ่อยครั้ง จึงสั่งฟ้องในข้อหาประมาทเป็นเหตุให้ผู้อื่นถึงแก่ความตาย ส่วนบุตรอีก 2 คนหน่วยงานสวัสดิการสังคมได้รับไปดูแลแล้ว
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304638/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304638%2Fconversions%2Fcover-cover_lg.webp&q=75)
 
 ภายในบ้านเช่ายังมีเตียงเด็กและนมผงวางอยู่ แต่ทารกชายวัยไม่ถึง 3 เดือน ได้จากไปอย่างไม่มีวันหวนกลับ เมื่อเดือนกุมภาพันธ์ที่ผ่านมา ทารกชายนอนคว่ำจนขาดอากาศหายใจและเสียชีวิตหลังถูกนำส่งโรงพยาบาล อัยการและตำรวจพบว่าพ่อแม่มีประวัติคดียาเสพติด อีกทั้งผลตรวจเส้นผมของทารกยังพบสารเสพติดด้วย จากการขยายผลพบว่า ทั้งคู่มีลูกเล็ก 3 คน และสูบบุหรี่ไฟฟ้าผสมเอโทมิเดตและเคตามีนต่อหน้าลูกตั้งแต่เดือนธันวาคมปีก่อนถึงเดือนกุมภาพันธ์ปีนี้ บ่อยครั้ง
 
@@ -1504,7 +1704,7 @@ Phê phán gay gắt hệ thống tư pháp bang New York, ông Trump nhấn m�
 
 Meta บริษัทแม่ของเฟซบุ๊ก เปิดตัว Muse เอเจนต์ AI ตัวใหม่ อย่างเป็นทางการในไต้หวัน เมื่อวันที่ 10 ธันวาคม ซึ่งสามารถช่วยค้นหาและให้ข้อมูล รวมถึงทำงานแทนผู้ใช้ได้ อย่างไรก็ตาม เมื่อเทคโนโลยีเข้ามามีบทบาทในชีวิตประจำวันของผู้คนมากขึ้น ก็สร้างความกังวลด้านความปลอดภัยของข้อมูลส่วนบุคคลและความเป็นส่วนตัว
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304637/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304637%2Fconversions%2Fcover-cover_lg.webp&q=75)
 
 เพียงพิมพ์คำสั่ง AI ก็สามารถเทียบราคาข้ามแพลตฟอร์มและวางแผนท่องเที่ยวได้ แม้ปิดแอปฯ ไว้ก็ยังทำงานต่อได้ Meta จับมือ 11 พันธมิตร ซึ่งอาจเปลี่ยนพฤติกรรมการช้อปปิ้งของผู้คนในอนาคต อย่างไรก็ตาม การที่ AI เข้าถึงอีเมลหรือบัญชีโซเชียลมีเดีย อาจเพิ่มความเสี่ยงข้อมูลส่วนบุคคลรั่วไหล และหากซื้อสินค้าผิดหรือจองตั๋วเครื่องบินพลาด ใครจะเป็นผู้รับผิดชอบ Meta ย้ำว่า การดำเนินการที่ละเอียดอ่อนต้องได้รับความยินยอมจากผู้ใช้ ขณะที่ผู้เชี่ยวชาญเตือนว่าควรหลีกเลี่ยงการให้สิทธิ์มากเกินไป และควรตรวจสอบการชำระเงินหรือธุรกรรมสำคัญด้วยตนเอง
 
@@ -1518,7 +1718,7 @@ Meta บริษัทแม่ของเฟซบุ๊ก เปิดต�
 
 เมื่อปลายเดือนที่แล้ว เกิดคดี เหลียงเจี๋ยไฉ หรือ แจ็กกี้เหลียง เชฟชาวจีน ถูกวัยรุ่น 3 คนรุมทำร้ายจนเสียชีวิตในรถไฟใต้ดินนิวยอร์ก จนกลายเป็นประเด็นที่ทั่วโลกจับตา ในการพิจารณาคดีของศาลเมื่อวันที่ 10 ธันวาคม ผู้พิพากษายกเว้นไม่ให้จำเลยวัย 13 ปีมาศาล และไม่รับคำร้องที่จะส่งตัวไปคุมขังในสถานกักกันแบบปิด ทำให้ผู้คนหลายร้อยคนไม่พอใจและออกมาประท้วง ด้านประธานาธิบดีทรัมป์เรียกร้องให้แก้กฎหมายและลงโทษเยาวชนที่ก่อคดีอุกฉกรรจ์ขั้นรุนแรง
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304635/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304635%2Fconversions%2Fcover-cover_lg.webp&q=75)
 
 เมื่อวันที่ 8 ธ.ค.สภาสหรัฐฯ ร่วมสงบนิ่งไว้อาลัยแก่เหลียงเจี๋ยไฉ เชฟชาวจีนที่ถูกทำร้ายจนเสียชีวิตในรถไฟใต้ดินนิวยอร์ก โดยเชฟวัย 42 ปี ถูกวัยรุ่นเชื้อสายแอฟริกัน 3 คน เข้ามาหาเรื่องและรุมทำร้าย รวมถึงกระทืบศีรษะอย่างรุนแรง จนเสียชีวิตจากอาการบาดเจ็บสาหัส
 
@@ -1564,7 +1764,7 @@ Pakar menilai berbagai kebijakan pemerintah memang dapat memberikan dampak posit
 
 Angin monsun timur laut membuat cuaca di wilayah utara dan timur hari ini terasa sejuk dan lembap. CWA menyatakan, wilayah utara dan timur laut perlu mewaspadai potensi hujan lebat sporadis. Peringatan hujan lebat telah dikeluarkan untuk Kota Keelung dan wilayah pesisir utara.
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304633/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304633%2Fconversions%2Fcover-cover_lg.webp&q=75)
 
 Administrasi Cuaca Pusat (CWA) menyampaikan, seiring menjauhnya fron awan Tiongkok Selatan, curah hujan dari Taoyuan ke selatan berangsur mereda pada akhir pekan ini, namun wilayah Taipei Raya dan timur masih berpeluang diguyur hujan. Hujan akan mulai mereda dan suhu kembali menghangat pada hari Minggu tanggal 13. Menjelang Minggu larut malam hingga Senin, fron awan lainnya akan melintas dan membawa pola cuaca sejuk basah ke wilayah utara dan timur. Angin monsun timur laut melemah pada Rabu depan. Suhu bertahap naik, hujan mereda. Namun, kadar uap air akan kembali meningkat pada Kamis depan. Warga diimbau memerhatikan perubahan cuaca dan mengenakan pakaian hangat.
 
@@ -1578,7 +1778,7 @@ Administrasi Cuaca Pusat (CWA) menyampaikan, seiring menjauhnya fron awan Tiongk
 
 Seorang bayi laki-laki di Kaohsiung meninggal pada Februari lalu setelah dibaringkan dalam posisi tengkurap. Hasil uji forensik menunjukkan adanya kandungan narkoba pada rambut korban. Investigasi pihak berwenang mengungkapkan, kedua orang tuanya berkali-kali menggunakan katrid rokok elektrik yang mengandung narkoba di dekat bayi tersebut. Kini, keduanya didakwa atas sejumlah tuduhan, termasuk kelalaian yang menyebabkan kematian. Sementara kedua anak lain milik tersangka telah ditampung oleh Biro Urusan Sosial.
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304632/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304632%2Fconversions%2Fcover-cover_lg.webp&q=75)
 
 Di rumah sewaan masih terlihat ranjang bayi dan susu formula di atas meja, tapi bayi laki-laki berusia tak sampai tiga bulan sudah tidak mungkin kembali ke sana. Februari lalu, bayi tersebut mengalami sesak napas saat tidur dalam posisi tengkurap dan meninggal setelah dilarikan ke rumah sakit. Dalam penyelidikan, pihak kejaksaan menemukan kedua orang tua bayi memiliki catatan narkoba, dan hasil uji forensik menunjukkan adanya kandungan narkoba pada sampel rambut bayi. Pasutri ini juga diketahui berulang kali mengisap vape atau rokok elektrik berisi campuran etomidate dan ketamin di hadapan tiga anak mereka yang masih kecil sejak Desember tahun lalu hingga Februari tahun ini.
 
@@ -1600,7 +1800,7 @@ Dua anak lain pasutri ini sekarang telah ditampung oleh Biro Urusan Sosial. Poli
 
 Teknologi AI generatif telah berkembang dari sekadar "bisa mengobrol" menjadi "mampu melakukan tugas". Muse, sebuah agen AI pribadi yang dikembangkan oleh Meta diluncurkan di Taiwan pada tanggal 10. Agen ini bukan cuma dapat menyediakan informasi, namun juga membantu pengguna melaksanakan tugas. Namun, seiring merambahnya aplikasi teknologi AI ke dalam kehidupan warga sehari-hari, muncul pula kekhawatiran terkait isu privasi dan keamanan data pribadi.
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304631/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304631%2Fconversions%2Fcover-cover_lg.webp&q=75)
 
 Cukup dengan memasukkan perintah, pengguna dapat meminta AI untuk membandingkan harga di berbagai platform atau menyusun agenda perjalanan. Tugas tetap akan dilaksanakan walau aplikasi telah ditutup. Kali ini, Meta bekerja sama dengan 11 mitra setempat dan berpotensi mengubah pola dan sikap konsumen di masa mendatang. Namun, akses akun e-mail dan medsos yang diperoleh AI dikhawatirkan meningkatkan risiko kebocoran data pribadi. Sekali salah beli atau salah pesan tiket, siapa yang akan bertanggung jawab? Meta menegaskan, pengoperasian sensitif memerlukan izin dari pengguna. Selain menyarankan untuk tidak memberikan izin berlebihan, pakar juga mengusulkan agar pengguna memverifikasi setiap transaksi penting dan prosedur pembayaran.
 
@@ -1614,7 +1814,7 @@ Cukup dengan memasukkan perintah, pengguna dapat meminta AI untuk membandingkan 
 
 Jacky Liang, seorang koki keturunan Tionghoa di Amerika mati konyol setelah dikeroyok oleh tiga remaja kulit hitam di Kota New York akhir bulan lalu. Hakim mengizinkan terdakwa usia 13 tahun untuk tidak hadir secara langsung dan menolak permohonan untuk memindahkannya ke fasilitas penahanan yang lebih ketat. Hal ini sontak memicu protes dari berbagai pihak. Sementara itu, Presiden Donald Trump menyerukan perubahan legislatif untuk menjatuhkan hukuman yang lebih berat bagi anak di bawah umur yang melakukan tindak pidana serius.
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304630/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304630%2Fconversions%2Fcover-cover_lg.webp&q=75)
 
 Tanggal 8, Dewan Perwakilan Rakyat (DPR) AS mengheningkan cipta untuk Jacky Liang, koki usia 42 tahun keturunan Tionghoa di Amerika yang tewas diserang di kereta bawah tanah Kota New York. Saat pulang kerja semalam menjelang perayaan Thanksgiving, Liang dihadang dan dikeroyok tiga remaja kulit hitam di bawah umur. Ia tewas akibat luka parah setelah diinjak di bagian kepalanya.
 
@@ -1638,7 +1838,7 @@ Trump mengkritik undang-undang yang berlaku di Negara Bagian New York dan mengec
 
 「馬德」涉國安法獲50萬交保 檢方：仍有羈押必要已提抗告
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304629/conversions/56AFKtfYwEDTLe43lR4KQgvR7XZfqECBA1MnGkal-cover_lg.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304629%2Fconversions%2F56AFKtfYwEDTLe43lR4KQgvR7XZfqECBA1MnGkal-cover_lg.webp&q=75)
 
 中天主播「馬德」林宸佑涉犯《國安法》，於12月3日獲50萬交保。（圖／資料照）
 
@@ -1652,11 +1852,11 @@ Trump mengkritik undang-undang yang berlaku di Negara Bagian New York dan mengec
 
 根據檢方起訴書，林宸佑因涉嫌接受境外敵對勢力資助近5萬顆泰達幣，並以現金賄賂現役軍人使其交付軍事機密、製播影片影響823罷免案投票結果，且對犯罪事實供稱不諱，今（2026）年5月遭檢方依涉犯《貪污治罪條例》、《反滲透法》等罪起訴，並合併求處12年有期徒刑。
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/279872/conversions/01KQY9MBBNQ1MJBXNHPZQ79147-big.webp?w=800&ssl=1&quality=75" alt="涉收近5萬顆泰達幣助中國滲透 中天主播林宸佑起訴求刑12年 ｜ 公視新聞 PNN"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F279872%2Fconversions%2F01KQY9MBBNQ1MJBXNHPZQ79147-big.webp&q=75" alt="涉收近5萬顆泰達幣助中國滲透 中天主播林宸佑起訴求刑12年 ｜ 公視新聞 PNN"></div>
 
 涉收近5萬顆泰達幣助中國滲透 中天主播林宸佑起訴求刑12年 ｜ 公視新聞 PNN
 
-![](https://i3.wp.com/news.pts.org.tw/favicon-96.png?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75)
 
 > 原文出處：[「馬德」涉國安法獲50萬交保 檢方：仍有羈押必要已提抗告 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839645)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1672,7 +1872,7 @@ Trump mengkritik undang-undang yang berlaku di Negara Bagian New York dan mengec
 
 莊伯勛回憶，過去青蔥只要泡水，不論時間長短，都可能造成嚴重損失，災後產量甚至只剩三至五成。即使市場價格上漲，沒有產量，仍難以彌補損失。他表示，去年蔥田曾淹水48小時，當時作物的穩定度仍有八成，顯示改變種法已逐漸發揮效果。
 
-![](https://i3.wp.com/innews.pts.org.tw/uploads/asset/data/6b19c1138a833c304a439669/image-20261210045846-1.png?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Finnews.pts.org.tw%2Fuploads%2Fasset%2Fdata%2F6b19c1138a833c304a439669%2Fimage-20261210045846-1.png&q=75)
 
 農業部農業試驗所作物組研究員姚銘輝指出，過去一百多年來，台灣總雨量並沒有太大變化，但降雨型態已隨氣候變遷明顯改變，逐漸走向極端化，強降雨與乾旱交替出現，尤其近十年更加明顯。
 
@@ -1686,7 +1886,7 @@ Trump mengkritik undang-undang yang berlaku di Negara Bagian New York dan mengec
 
 青蔥多採分株繁殖，病原可能隨種苗傳播至下一期作物。林玫珠建議，繁殖用的種蔥應與販售用的菜蔥分開栽培，並挑選健康植株留種。他指出，菜蔥的管理方式若直接套用在種蔥上，帶病比例可能是健康種苗的五倍以上。
 
-![](https://i3.wp.com/innews.pts.org.tw/uploads/asset/data/6b19c1158a833c0da5c1235a/image-20261210045846-2.png?w=800&ssl=1&quality=70)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Finnews.pts.org.tw%2Fuploads%2Fasset%2Fdata%2F6b19c1158a833c0da5c1235a%2Fimage-20261210045846-2.png&q=65)
 
 除了種苗，施肥管理也是降低病害的重要環節。過去蔥農為追求產量，往往大量施肥，但肥力過高會使植株組織柔弱，遇上高溫多雨，更容易感染病害。農試所因此建議，菜蔥施肥量應降至過往四分之一以下。
 
@@ -1700,7 +1900,7 @@ Trump mengkritik undang-undang yang berlaku di Negara Bagian New York dan mengec
 
 耐淹水莧菜還須與品質好、產量高的品系雜交，經過逐代篩選，才能培育出符合需求的品種。由於葉菜類復耕速度快，過去較少投入耐淹水育種，但莧菜在非洲等地具有重要食用與營養價值，研究成果也有機會應用於經濟發展較弱、營養攝取不足的地區。
 
-![](https://i3.wp.com/innews.pts.org.tw/uploads/asset/data/6b19c1158a833c0da5c12358/image-20261210045846-3.png?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Finnews.pts.org.tw%2Fuploads%2Fasset%2Fdata%2F6b19c1158a833c0da5c12358%2Fimage-20261210045846-3.png&q=75)
 
 世界蔬菜中心番茄育種組首席研究助理顏若伊指出，氣候變遷速度遠快於育種速度，研究人員必須持續追趕時間與逆境變化。為加快篩選，團隊將部分工作移入實驗室，透過分析DNA，找出與抗病等特性相關的遺傳線索，稱為分子標誌。藉由比對DNA，研究人員能在幼苗階段初步篩選材料，不必等到植株成長數月後才確認是否具有抗病能力。
 
@@ -1708,7 +1908,7 @@ Trump mengkritik undang-undang yang berlaku di Negara Bagian New York dan mengec
 
 顏若伊表示，團隊已找到耐淹水表現良好的番茄品系，但果形較長、果色不夠紅，在台灣市場的接受度仍不高。研究團隊兩年前開始篩選符合台灣需求的品系，讓番茄淹水7至14天後仍有產量，但產量尚不如一般品種，育種工作預計還需三年。
 
-![](https://i3.wp.com/innews.pts.org.tw/uploads/asset/data/6b19c1148a833c304a43966d/image-20261210045846-4.png?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Finnews.pts.org.tw%2Fuploads%2Fasset%2Fdata%2F6b19c1148a833c304a43966d%2Fimage-20261210045846-4.png&q=75)
 
 世界蔬菜中心番椒育種專家德瑞克指出，辣椒莖部成熟後會木質化，具有一定耐淹能力。研究人員讓不同品系泡水三天，再觀察退水後的恢復情況，重點在於植株能否停止萎凋、繼續光合作用並結成果實。他表示，任何作物都無法承受強烈颱風，但若淹水時間不長，部分品系仍有不錯表現。
 
@@ -1726,7 +1926,7 @@ Trump mengkritik undang-undang yang berlaku di Negara Bagian New York dan mengec
 
 王維晨說明，研究人員也會透過葉綠素計，觀察植株受損與恢復情況，建立未來防災措施的依據。面對氣候變遷，農業必須同時處理淹水與缺水問題，不能只著眼於單一災害。
 
-![](https://i3.wp.com/innews.pts.org.tw/uploads/asset/data/6b19c1148a833c304a43966b/image-20261210045846-5.png?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Finnews.pts.org.tw%2Fuploads%2Fasset%2Fdata%2F6b19c1148a833c304a43966b%2Fimage-20261210045846-5.png&q=75)
 
 當品種與栽培技術都有極限，農業防災還需要更早掌握氣象變化。農試所自2016年起推動農業氣象防災計畫，十年來在各產區設置氣象站及災害預警平台，協助農民提前掌握風險。
 
@@ -1756,7 +1956,7 @@ Trump mengkritik undang-undang yang berlaku di Negara Bagian New York dan mengec
 
 A小姐表示，自己通常清晨七點多就得出門，搭高鐵南下，再開車回家；南北往返一趟，交通費約兩千多元，停車一天也要150元。為了照顧母親，他不得不推掉服務業客人的預約，收入因此減少，還得面對醫療、復健與照顧開銷。他說，這些費用尚能逐筆計算，真正令人喘不過氣的，是不知道何時才能結束的照顧空窗。
 
-![](https://i3.wp.com/innews.pts.org.tw/uploads/asset/data/6b19bcd88a833c0da5c12330/image-20261210044048-1.png?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Finnews.pts.org.tw%2Fuploads%2Fasset%2Fdata%2F6b19bcd88a833c0da5c12330%2Fimage-20261210044048-1.png&q=75)
 
 A小姐的弟媳小敏說，看護來台灣才五個多月，家人後來才知道他已懷孕六個半月。看護表示不想繼續工作，認為婆婆的體型超出自己能負荷的範圍，並提出合意解約。看護離開後，小敏必須同時照顧三名孩子與中風的婆婆。他表示，孩子臨時有事需要處理，婆婆的復健時間也不能延誤，但兩邊難以兼顧；一旦錯過醫院安排，當天沒完成的復健項目就無法補做。
 
@@ -1768,7 +1968,7 @@ A小姐盼望的，只是母親能獲得妥善照顧。他說，家人原本以�
 
 但移工人權團體反對強制驗孕，認為這形同歧視，侵害女性的生育自主與工作權。桃園市家庭看護工職業工會秘書長黃姿華指出，每年都有看護因懷孕而遭雇主或仲介要求離職，有時甚至是在半脅迫的情況下。他說，雇主可能以懷孕危險、應返國生產，或將病人送往機構等理由，要求看護離開；然而，有些移工認為自己仍能工作，希望做到一定孕週再待產，並不理解為何必須立即離職。
 
-![](https://i3.wp.com/innews.pts.org.tw/uploads/asset/data/6b19bcda8a833c0dab14cc75/image-20261210044048-2.png?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Finnews.pts.org.tw%2Fuploads%2Fasset%2Fdata%2F6b19bcda8a833c0dab14cc75%2Fimage-20261210044048-2.png&q=75)
 
 黃姿華表示，恢復驗孕並不能解決照顧空窗。移工即使入境時沒有懷孕，來台工作後仍可能懷孕，也可能生病、請假或失聯。若制度沒有提供替代人力，照顧中斷的風險仍會落在家庭身上。
 
@@ -1784,7 +1984,7 @@ Jane說，自己先向仲介求助，卻遭到拒絕，仲介要求他返回菲�
 
 不過張姮燕表示，雇主即使同意解約，也可能是迫於無奈；移工離開後，病人由誰照顧，才是家庭最迫切的問題。他認為，制度若只處理聘僱關係，卻沒有同步安排照顧替手，家庭仍然無所適從。
 
-![](https://i3.wp.com/innews.pts.org.tw/uploads/asset/data/6b19bcd88a833c0dab14cc73/image-20261210044048-3.png?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Finnews.pts.org.tw%2Fuploads%2Fasset%2Fdata%2F6b19bcd88a833c0dab14cc73%2Fimage-20261210044048-3.png&q=75)
 
 2026年11月4日，立委黃秀芳在立法院質詢時，關切外籍看護離職或失聯後，重症家庭等待人力的時間能否縮短。勞動部長洪申翰回應，若勞雇雙方合意解約後，雇主儘快辦理暫緩轉換，就能免去一個月等待期，重新取得聘僱資格。立委廖偉翔詢問，看護離開後的照顧空窗該如何處理。洪申翰表示，政府已編列每年52天的喘息與短期照顧服務，但也承認，部分家庭在不同資源銜接時，仍可能遇到不順暢的情況。
 
@@ -1800,7 +2000,7 @@ Jane說，自己先向仲介求助，卻遭到拒絕，仲介要求他返回菲�
 
 不過，張姮燕認為，多元陪伴服務的價格與台籍居服員相近，許多中產或中低收入家庭仍難以負擔。以24小時方案計算，每天約需3000元，連續一個月約9萬元；而同一名陪伴工作者每天最多工作14小時，若家庭需要全天不間斷照顧，還得安排其他人力輪班，費用將更高。
 
-![](https://i3.wp.com/innews.pts.org.tw/uploads/asset/data/6b19bcd48a833c304a4395d9/image-20261210044048-4.jpeg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Finnews.pts.org.tw%2Fuploads%2Fasset%2Fdata%2F6b19bcd48a833c304a4395d9%2Fimage-20261210044048-4.jpeg&q=75)
 
 陳正芬表坦言，不能同時要求照顧價格低廉、服務合法，又保障工作者勞動權益；若要兼顧各方，必須思考規模經濟。他指出，一對一居家照顧的人力成本難以降低，若持續只推動居家服務，卻無法補足人力，費用也不容易下降。
 
@@ -2068,7 +2268,7 @@ AI產業融資疑慮升溫，加上美國聯準會釋出偏鷹訊號，美股四
 
 台北市某國小近日發生多名學生腸胃不適症狀，引發家長擔憂，原因還有待釐清。台北市教育局已在第一時間介入了解；校方也已將12月9日3家供餐廠商的午餐留樣，全數送交衛生局檢驗。而台北市議員當選人劉品妡在社群發文揭露，當事國小115學年度學校午餐採購案的3家得標廠商中，包含近日被爆出廠房疑似有鼠糞的「新北食品」，不過這次孩子出現不適症狀當天供應的是另外1家廠商。
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304577/conversions/WJSN7e7sqDM9Q5QioQ9TZP8qB5VsLCyeX1sTVQDX-cover_lg.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304577%2Fconversions%2FWJSN7e7sqDM9Q5QioQ9TZP8qB5VsLCyeX1sTVQDX-cover_lg.webp&q=75)
 
 台北市議員當選人劉品妡在社群揭露，收到家長反應北市某國小多位孩子出現身體不適、甚至就醫。當事國小115學年度學校午餐採購案得標廠商共有3家，包含疑似出現鼠跡的新北市廠商，而這次傳出孩子用餐後不適的則是另一家得標廠商。雖然還無法確認不適情形與營養午餐關聯性，但家長還是很擔心，很多人決定要自己送餐。
 
@@ -2290,7 +2490,7 @@ AI產業融資疑慮升溫，加上美國聯準會釋出偏鷹訊號，美股四
 
 輝達執行長黃仁勳美國時間10日再度赴國會出席閉門聽證會，並對外發表事先擬好的聲明，除針對自己與黃樂的婚外情道歉外，也宣布將改革輝達商業營運模式，清楚掌握每套系統設備所在地及使用者身分，以遏止晶片非法轉運。
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304567/conversions/cRIrJv01e4y8z2qvyTmA1c24d5iUsRybswccOYLu-cover_lg.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304567%2Fconversions%2FcRIrJv01e4y8z2qvyTmA1c24d5iUsRybswccOYLu-cover_lg.webp&q=75)
 
 美國眾議院情報委員會10日再度召開閉門會議，針對輝達晶片涉及非法輸中的國安疑慮，邀請輝達執行長黃仁勳赴國會作證，這也是黃仁勳近期第三度前往國會作證。
 
@@ -2309,213 +2509,3 @@ BBC報導 ，黃仁勳在會議中發表一份事先擬好的聲明，為自己�
 克勞福德表示，在此次聽證會中，委員會已取得新的重要資訊，接下來將評估黃仁勳提供的證詞內容，並持續與美國情報機構接洽，確認事件可能對美國國家安全造成的影響，以及應該採取的相關行動。克勞福德也強調，輝達在美國國家安全議題中，仍扮演著重要角色。
 
 > 原文出處：[擬改革輝達營運模式 黃仁勳第三度赴聽證會聲明重點一次看 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839569)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 雲林驗票尚有190開票所待清點 張嘉郡陣營稱雙方差距縮小 ｜ 公視新聞 PNN
-
-*2026-12-11 07:33｜更新：2026-12-11 09:35｜彭耀祖*
-
-雲林縣長選舉重新計票進入第4天，已驗完448個投開票所，進度達到7成。針對外傳國民黨張嘉郡陣營，可能提起選舉無效訴訟，民進黨劉建國陣營呼籲對手務必慎思；張嘉郡陣營則透過律師回應，強調當前首要任務，是確實清點每張選票，並無刻意刁難之意。至於花蓮縣長選舉重新計票作業進入尾聲，預計最快今（11）日將能完成查驗。
-
-雲林縣長選舉重新計票第4天，雲林地方法院昨（10）日公布最新進度，已完成全縣638個投開票所中的448個，累計清點24萬9006張選票，整體進度達70.22％，目前還有190個投開票所尚待清點。
-
-針對外傳國民黨張嘉郡團隊，可能提起選舉無效訴訟，民進黨劉建國陣營喊話，提醒對手務必慎思，切勿為了個人輸贏繼續紛擾社會。
-
-民進黨中央黨部組織部主任劉厚承說，「我要奉勸張嘉郡團隊以及整個張家，好好思考清楚，你們如果提告最後輸了面子，甚至輸了裡子，會輸得一塌糊塗，不要再浪費社會資源。」
-
-張嘉郡陣營對此回應，聲請驗票主要希望真實反映每張票投給誰，也判斷雙方差距有縮小。
-
-張嘉郡委任律師朱啟仁回應，「我們在某個投開票所，我們跟劉建國委員的差距，有縮小了7張，其他投開票所也都有陸續有收穫，所以我們今天（10日）判斷，我們跟劉建國委員的差距，應該是有縮小的。」
-
-雲林地方法院表示，在合議庭最終審查認定前，暫不公布雙方候選人具體得票數，及相關明細，預計將於法定期限內完成全數作業。
-
-至於花蓮縣長選舉重新計票作業進入尾聲，只剩62個票箱未查驗，預計最快11日完成重新計票程序；無黨籍候選人張峻競總10日晚間表示，由於重大違失所涉及的爭議票數，已遠超357票勝負差距，原訂11日的記者會延後。
-
-> 原文出處：[雲林驗票尚有190開票所待清點 張嘉郡陣營稱雙方差距縮小 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839568)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 梁傑財案13歲嫌犯獲裁定免出庭 川普擬修法加重未成年刑責 ｜ 公視新聞 PNN
-
-*2026-12-11 07:33｜更新：2026-12-11 09:35｜靳元慶*
-
-紐約華裔廚師梁傑財遇害案，布魯克林家事法庭10日針對其中兩名未成年被告開庭，法官不僅免除13歲被告到庭，更駁回將他轉入封閉式拘留所的請求，引爆場外數百名抗議民眾怒火。美國總統川普10日證實，他已為此案致電中國國家主席習近平，將合力促成梁傑財的中國親屬赴美奔喪，川普更呼籲必須修法，重判未成年重犯終身監禁。
-
-華裔廚師梁傑財案，10日在紐約布魯克林家事法庭開庭，涉案的15歲少女，被控企圖襲擊、威脅與逃票等輕罪，進行審前聽證，開庭結束後，少女的母親離開法院時遭大批媒體包圍。
-
-而案發時12歲，現已滿13歲的被告，被控二級謀殺與一級過失殺人罪，法官裁定他免除到庭，同時駁回檢方將其轉移到封閉式少年拘留所的聲請，維持原本的非封閉式少年安置狀態，引發場外示威民眾不滿。
-
-示威民眾說道，「我們認為任何人犯下謀殺罪，我或是他，都將面臨25年到終身監禁，我不想看到比這個刑期短的判決，任何比這個短的，我都不認為是正義。」
-
-示威民眾指出，「對我而言，他（13歲被告）被定罪才算是正義，無論他年齡多大，我認為那些害死梁傑財的人都該被定罪，我們需要正義。」
-
-美國極右翼激進人士傑克朗恩，10日也出現在法庭外，高舉挑起種族仇恨的相關標語，也引發單純關注梁傑財案的民眾不滿，痛批他到場模糊焦點。
-
-而美國總統川普10日表示，他已針對這起案件跟中國國家主席習近平通話，兩人合力安排梁傑財在中國的家屬儘快赴美。
-
-美國總統川普說，「我致電中國的習主席，我們得知約有14或15個人要從中國過來，我與相關人員協調好了，讓他們非常迅速地獲得了批准。」
-
-川普在台上直接還原案發監視器的細節，更痛批最年輕的13歲被告病態，必須重判。
-
-美國總統川普指出，「我不管他是12歲還是100歲，他就是個病態，非常病態的孩子，而且他也不會改變的。」
-
-川普抨擊紐約州現行法律，指出該名13歲被告即便謀殺罪名成立，在家事法庭最高也只會被關在感化學校18個月就能出來，痛批簡直是恥辱。
-
-川普表示，他將簽署行政命令，讓犯下嚴重暴力重罪的未成年人，也應該以成人身分在刑事法院受審，甚至面臨終身監禁，不能再以年紀小作為逃避重罰的保護傘。
-
-> 原文出處：[梁傑財案13歲嫌犯獲裁定免出庭 川普擬修法加重未成年刑責 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839567)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 日本廣島牙科診所槍擊案 韓籍病患射殺院長後自盡 ｜ 公視新聞 PNN
-
-*2026-12-10 20:09｜更新：2026-12-10 21:10｜曾惠敏*
-
-日本廣島牙科診所槍擊案 韓籍病患射殺院長後自盡
-
-![](https://i3.wp.com/news-data.pts.org.tw/media/304566/3QdVuF8aQfGElreNeFpRxRxo8jtV033DWjg1YdBR.jpg?w=800&ssl=1&quality=75)
-
-日本廣島市一間牙科診所週三發生槍擊案，1名85歲韓國籍男性病患，疑似因為對治療方案不滿意，開槍射殺診所院長後自盡，2人都宣告不治。警方目前正在釐清槍枝來源，以及詳細作案過程。
-
-驚傳槍擊案的牙科診所位於廣島市安佐南區，案發後警方和法醫人員正在現場採集相關證據。
-
-根據NHK報導，9日上午9時許診所正在看診，2樓診間突然傳出槍響，讓附近托兒所受到驚嚇。警方隨後在診所2樓，發現67歲院長谷口正明與85歲韓國籍男性患者崔正夫的遺體，確認2人當場死亡，現場還遺留1把左輪手槍。
-
-警方研判，崔正夫疑似不滿牙齒治療方案，憤而持槍殺害院長再舉槍自盡。消息傳出後，當地居民感到相當震驚。
-
-附近居民表示，「好可怕，因為平時都會路過，帶孩子走去托兒所。」
-
-有居民指出，這家老牌診所已經經營了3代，遇害的院長和他的父親在地方上頗負盛名，現在突然傳出噩耗，讓人十分惋惜。
-
-當地居民表示，「院長是一位說話很溫柔的醫生，從來沒有聽過他說重話。」「醫生人很好，治療過很多這個社區的病人。」
-
-目前警方正在調查槍枝來源和作案細節，也要進一步釐清兇手的作案動機。
-
-> 原文出處：[日本廣島牙科診所槍擊案 韓籍病患射殺院長後自盡 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839537)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 南韓國會通過最高法院長彈劾案 追責2024戒嚴事件 ｜ 公視新聞 PNN
-
-*2026-12-10 20:09｜更新：2026-12-10 21:20｜徐家仁*
-
-南韓國會通過最高法院長彈劾案 追責2024戒嚴事件
-
-南韓國會今（10）日執政黨主導下，通過彈劾最高法院院長曹喜大，主要理由是他在2年前尹錫悅發動戒嚴的時候，沒有維護司法獨立。但是在彈劾案表決之前，國會門外有民眾自焚，送醫時已經沒有呼吸心跳。
-
-國會大樓大門外，警方拉起封鎖線，並且對自焚民眾遺留的車輛進行詳細檢查。《韓國聯合新聞社》的報導指出，民眾疑似不滿執政黨國會議員要強行通過彈劾案，在表決前的幾個小時駕車到國會大門外，引火自焚以表達抗議。
-
-這起韓國憲政史上空前的彈劾案，對象是現任最高法院院長曹喜大。KBS電視台等媒體報導指出，執政黨認為在前總統尹錫悅2024年下令戒嚴期間，曹喜大沒有採取行動捍衛司法獨立，對於總統李在明競選期間涉嫌違反選舉法的案件，卻是異常迅速的審理。
-
-10日下午的表決，全體299名議員中，扣除抵制的國民力量黨等在野議員，有180名參與投票，最後以169票過半數贊成通過。後續將交由憲法法院審理，而曹喜大即日起遭到停職。
-
-> 原文出處：[南韓國會通過最高法院長彈劾案 追責2024戒嚴事件 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839536)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 哥倫比亞總統宣稱躲過暗殺 控座機遭無人機攻擊 ｜ 公視新聞 PNN
-
-*2026-12-10 21:13｜更新：2026-12-10 21:15｜曾惠敏*
-
-哥倫比亞總統艾思普雷雅週三宣稱，他在西南部的一場視察行程當中，差一點遭到暗殺。當時，他搭乘的直升機遭到無人機攻擊，雖然沒有被擊中，但是無人墜落在附近的民宅，造成1人死亡、1人重傷。艾思普雷雅懷疑是當地的武裝團體發動攻擊，強調自己絕對不會退縮。
-
-哥倫比亞總統艾思普雷雅今（2026）年8月上台後，誓言打擊境內的游擊隊與毒品黑幫活動，不過9日他前往西南部地區視察時，差點遭到暗殺。
-
-艾思普雷雅表示，「今天在我們抵達帕斯托市，直升機停機坪時，發生了恐怖攻擊，他們派出一架無人機，無人機沒有擊中直升機，而是墜落在距離停機坪，幾個街區的地方。」
-
-無人機當時就墜毀在一處民宅，造成1死1重傷，事後現場已拉起封鎖線，但仍可看出建築屋頂、牆壁和窗戶毀損嚴重，受害者家屬對天外飛來橫禍難以置信。
-
-受害者家屬指出，「當時他們在房子後面，我記不清具體時間了，有東西掉到我表妹所在的位置引發爆炸，她幾乎當場死亡，我叔叔情況非常糟糕，只有大約3成的生存幾率。」
-
-哥國總統定調這是一起恐怖攻擊，懷疑是當地哥倫比亞革命武裝部隊FARC的分裂派系所為，隨即下令派兵強化維安，宣布地區進入紅色警戒狀態，更強調將把歹徒繩之以法。
-
-艾思普雷雅說，「我要藉此機會向那些妄圖用攻擊嚇唬我的罪犯、匪徒，和毒品恐怖分子發出警告，我們將依法嚴懲你們，我絕不退縮。」
-
-哥國政府在10年前和反政府左派組織FARC簽署和平協議，FARC同意解除武裝並轉型為合法政黨，但部分成員拒絕放下武器，至今仍在部分地區作亂，並且以毒品交易和勒索做為資金來源。
-
-艾思普雷雅目前正與美國合作，打擊毒品犯罪，美國國務卿盧比歐對這起暗殺未遂事件深感擔憂，但表示不會動搖共同打擊地區犯罪集團的決心。
-
-> 原文出處：[哥倫比亞總統宣稱躲過暗殺 控座機遭無人機攻擊 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839535)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 政院提修法納核安3原則 在野質疑拖延核二、核三重啟 ｜ 公視新聞 PNN
-
-*2026-12-10 20:24｜更新：2026-12-10 20:29｜張旻儒*
-
-配合「廢除非核家園」公投結果，行政院會今（10）日通過《環境基本法》和《氣候變遷因應法》修正草案，刪除「非核家園」等文字，改以「淨零碳排為目標」，並將作為「重啟核電」依據的「核安三原則」入法。不過，在野質疑，這可能會延緩「核二、核三」重啟進度；接下來，藍白黨團各提的版本，有望跟政院版一併到委員會討論。
-
-「廢除非核家園」公投以743萬張同意票通過門檻。配合公投結果，行政院會10日提出修法草案，刪除《環境基本法》第23條中的「非核家園」，並增訂第2項，將核安無虞等三原則入法；《氣候變遷因應法》也修正第2、第5、第8條，把「逐步落實非核家園願景」，修正為「逐步落實溫室氣體淨零排放目標」。
-
-行政院長卓榮泰表示，「修正的內容為逐步達到溫室氣體淨零排放目標，政府處理核能與核電重啟所秉持的核安無虞、核廢有解，以及社會共識三原則正式入法。」
-
-不過，在野質疑，行政院是拿核安三原則拖延核二、核三重啟。立法院國民黨團先前推動修正《環境基本法》第23條，刪除「非核家園」條文；民眾黨團版本則主張以「低碳電力」取代非核家園，並且首度明定低碳電力的排放門檻。
-
-國民黨立委李彥秀質疑，「三大原則入法這就是變相在玩文字遊戲，沒有明確的標準跟定義，貿然把空洞的概念入法，這只是把全民支持核電的共識，是無限期的卡關。」
-
-立法院民眾黨團幹事長洪毓祥則說，「核安無虞、核廢有解，這些都有解，這些都是工程的問題，所以呢，基本上根本就也沒有需要入法。台灣的能源的結構就是，政策就是一個錯誤，錯誤就趕快改。」
-
-未來政院版、藍白各自版本，可望到委員會一併討論。由於正在評估再運轉的核二廠，以及封存的核四都在新北境內，新北市長侯友宜10日出席行政院會，當面向卓榮泰表達，核安為重，能源政策應該要回應民意。
-
-新北市政府新聞局長李利貞回應，「侯市長的原則跟態度始終一致，支持重啟核電必須核安為重。」
-
-新北市長當選人李四川先前也表態，在安全無虞等前提下，會支持核二重啟。同時，能源議題也牽動產業發展。台積電創辦人張忠謀近期提及，台積電赴海外設廠，原因之一是台灣缺電。
-
-對此，經濟部回應，和台積電每2個月有定期會議，未聽聞台積電反映水、電、土地供給等問題，並重申2035年前，整體供電量能滿足民生、半導體與AI供應鏈需求。
-
-> 原文出處：[政院提修法納核安3原則 在野質疑拖延核二、核三重啟 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839529)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 政院提修法納核安無虞等3原則 廢核團體質疑無檢驗標準 ｜ 公視新聞 PNN
-
-*2026-12-10 20:25｜更新：2026-12-10 20:29｜方雋淮*
-
-重啟核電公投過關，行政院提出修法，要將重啟核電3原則入法。針對「核安無虞」原則，廢核行動平台質疑，政府始終未提具體、可檢驗的標準，要如何達到？而針對「核廢有解」原則，有學者指出，至今連高放射性核廢料處理的法律都沒有，要如何解？支持核電方則批評3原則是廢話，政府應具體提出能源配比調整。
-
-為回應公投民意，行政院將「非核家園」4個字刪除，也將重啟核電3原則入法，廢核行動平台不解意義何在，因為草案送到立院未必通過。針對「核安無虞」原則，經濟部有提出說法，但平台批評政府始終未拿出具體可檢驗的標準。
-
-經濟部次長賴建信表示，「除了台電公司要做好它的自主安全檢查的工作之外，也需要經過國際同儕的這個審認，會依照核安會的審議結果來做相關的工作。」
-
-綠色公民行動聯盟秘書長崔愫欣認為，「行政院就主動出來要修法，但我們覺得其實蠻失望也蠻遺憾的。經過這個福島核災之後，我們也可以看到，地質的這個問題被發現了，那其實我們核安標準也應該要被提高了，我們也看到現在耐震係數是不足的，那但是它要怎麼解決？」
-
-而針對「放射性廢棄物能妥善處理」原則，學者指出，德國早在實施非核家園十多年前，就已完善高放射與低放射性廢棄物處理法制；但台灣使用核電超過40年，高放射性廢棄物最終處置法制仍未問世。
-
-清大科技法律研究所教授高銘志表示，「台灣其實是針對高放選址一直沒有法律，政府一直要說核廢有解，可是問題是連法律都沒有，最簡單的、最ABC的法律都沒有，那這樣怎麼解？」
-
-「核能流言終結者」創辦人黃士修則批評，硬要把3原則的抽象文字寫入《環境基本法》，恐怕只是在對反核者交代，相關法令早有規定，這是形同具文的廢話。他建議立院審查時，應提出對案，明確要求主管機關提出具體作為與時程。
-
-黃士修認為，「行政院硬把這種抽象的文字放入《環境基本法》，那就是一個無限期的拖延。在立法院監督審查的時候，應該要把具體的核電的規劃占比，要求行政院要來提出來。」
-
-而經濟部次長賴建信被媒體問到，接下來能源配比何時會納入核能？他表示，等核安會完成審定明確之後，會納入供需，再做滾動檢討。
-
-> 原文出處：[政院提修法納核安無虞等3原則 廢核團體質疑無檢驗標準 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839528)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 全台11月新生兒7923人 總人口數連35個月負成長 ｜ 公視新聞 PNN
-
-*2026-12-10 19:40｜更新：2026-12-10 20:06｜林緯廷*
-
-內政部最新統計，今（2026）年11月新生兒只有7923人，粗出生率以基隆市最低，其次是嘉義縣及台南市；全台總人口數已連續35個月負成長。學者指出，育兒政策雖然有助於減輕負擔，不過新世代的生育觀念已經改變，政府還得從更多面向著手因應。
-
-基隆市民謝先生表示，「經濟上面關係，大家就沒辦法生育，養不起啊。」牽著女兒的手外出購物，這位住在基隆的爸爸談到自己有2個小孩，確實壓力不小，而他身邊也有朋友因為擔心壓力而沒有生育孩子。
-
-根據內政部最新統計，11月新生兒7923人，比10月少112人，比去（2025）年11月少23人。全國11月粗出生率為千分之4.15，最高3個縣市分別是台東、澎湖、雲林，最低3個縣市則是基隆、嘉義、台南。
-
-嘉義縣民政處副處長蕭瑛碧指出，「因為我們這邊就是老人多，又是農業縣，年輕人就業問題會到外縣市去。不過最近我們可能台積電進來的話，我希望我們這部分就是，人口部分有年輕人進來，就提升我們的出生率。」
-
-台南市政府發言人田玲瑚說明，「單看1個月的數字恐怕很難看出房價、育兒成本，或者是晚婚晚育，是否對出生率有直接的影響，還是應該要從長期的趨勢來看，才會比較完整。」
-
-基隆市民政處長呂謦煒回應，「畢竟全台灣都是生育率下滑，所以其實政府政策能介入的力道或許有限，但我們還是希望說，能夠多做多少，盡量做多少。」
-
-最新統計也顯示，台灣總人口數2319萬7511人，比10月減少6489人，也比去年同期減少10萬8574人，已經連續35個月負成長。
-
-有學者分析，雖然中央、地方政府紛紛提出政策，希望增進生育率，但是問題在於新的一代有自己的判斷與價值觀，生育下一代未必是必要或優先計畫。
-
-台灣大學社會系副教授郭貞蘭分析，「一點都沒有想要生孩這件事情，他不會因為政策，或者是因為育兒津貼的關係，他就想要改變。會被這些政策所牽動的是那一群，應該是有生育意圖的人，你減輕他的負擔。」
-
-學者認為，相關政策對於有生育意願的民眾來說會有效果，但並非所有民眾都有生育意願，因此如何提升生育率，可能還需要更多面向的思考。
-
-> 原文出處：[全台11月新生兒7923人 總人口數連35個月負成長 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839527)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準

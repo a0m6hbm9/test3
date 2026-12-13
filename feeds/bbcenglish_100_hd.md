@@ -8,43 +8,23 @@ The Palace relayed information about ex-Prince Andrew's business associates to a
 
 
 ---
-### Watch: Smoke rises from site of Serbia blast as cause remains unclear
+### Serbian town of Baric shows widespread damage after factory explosion
 
-*2026-12-13 10:38*
+*2026-12-13 12:57*
 
-The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.
+Europe correspondent Nick Beake reports from inside Baric a day after a deadly blast killed 13 people.
 
-> 原文出處：[Watch: Smoke rises from site of Serbia blast as cause remains unclear](https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Burnham says plan will address 'social vandalism' of austerity
-
-*2026-12-13 10:53*
-
-Ahead of the release of his 10-year plan on Thursday, the prime minister gives some details in an opinion piece.
-
-> 原文出處：[Burnham says plan will address 'social vandalism' of austerity](https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Serbian town of Baric shows widespread damage after factory explosion](https://www.bbc.co.uk/news/videos/crz9dzpv5d8qo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
-### Christmas travel and last day for post: Your essential guide to the festive period
+### Sensible that BBC is funded by 'everyone', director general says
 
-*2026-12-13 00:10*
+*2026-12-13 13:21*
 
-From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.
+The government is due to set out its preferred funding model in a white paper that could overhaul the £180-a year licence fee
 
-> 原文出處：[Christmas travel and last day for post: Your essential guide to the festive period](https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Michael Palin 'not sure truce is possible' over John Cleese and Eric Idle feud
-
-*2026-12-13 00:28*
-
-The comedians starred in the successful Monty Python troupe, but in recent years reports have emerged of a falling out.
-
-> 原文出處：[Michael Palin 'not sure truce is possible' over John Cleese and Eric Idle feud](https://www.bbc.co.uk/news/articles/cj752gxznryxo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Sensible that BBC is funded by 'everyone', director general says](https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -55,6 +35,16 @@ The comedians starred in the successful Monty Python troupe, but in recent years
 Saturday's vote was triggered after no candidate won a majority in November's midterm elections.
 
 > 原文出處：[Republicans win last two House seats of midterms following Louisiana runoffs](https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Michael Palin 'not sure truce is possible' over John Cleese and Eric Idle feud
+
+*2026-12-13 00:28*
+
+The comedians starred in the successful Monty Python troupe, but in recent years reports have emerged of a falling out.
+
+> 原文出處：[Michael Palin 'not sure truce is possible' over John Cleese and Eric Idle feud](https://www.bbc.co.uk/news/articles/cj752gxznryxo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -78,33 +68,43 @@ Cocaine deaths now outstrip those related to heroin, with drug charities warning
 
 
 ---
-### The hunt for missing flight MH370 is back on - but will finding it solve the mystery?
+### The hunt for missing flight MH370 is back on but will finding it solve the mystery?
 
 *2026-12-13 00:27*
 
 The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?
 
-> 原文出處：[The hunt for missing flight MH370 is back on - but will finding it solve the mystery?](https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[The hunt for missing flight MH370 is back on but will finding it solve the mystery?](https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
-### A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'
+### A £22 pigeon cap reveals how Britain's museums are changing and embracing 'vibes'
 
 *2026-12-13 00:03*
 
 Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences.
 
-> 原文出處：[A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'](https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[A £22 pigeon cap reveals how Britain's museums are changing and embracing 'vibes'](https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
-### 'It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25
+### 500 applications and no luck: A top student's battle to find a job in China
 
-*2026-12-13 00:33*
+*2026-12-12 22:59*
 
-The BBC speaks to Karan Johar as his epic Bollywood family drama celebrates its 25th anniversary.
+For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.
 
-> 原文出處：['It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25](https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[500 applications and no luck: A top student's battle to find a job in China](https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Christmas travel and last day for post: Your essential guide to the festive period
+
+*2026-12-13 00:10*
+
+From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.
+
+> 原文出處：[Christmas travel and last day for post: Your essential guide to the festive period](https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -118,23 +118,23 @@ Food producers must now add folic acid to non-wholemeal flour after experts reco
 
 
 ---
-### Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US
+### Burnham says plan will address 'social vandalism' of austerity
 
-*2026-12-13 00:13*
+*2026-12-13 10:53*
 
-More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of "Jacky" and better public safety.
+Ahead of the release of his 10-year plan on Thursday, the prime minister gives some details in an opinion piece.
 
-> 原文出處：[Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US](https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Burnham says plan will address 'social vandalism' of austerity](https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
-### 500 applications and no luck: A top student's battle to find a job in China
+### 'It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25
 
-*2026-12-12 22:59*
+*2026-12-13 00:33*
 
-For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.
+The BBC speaks to Karan Johar as his epic Bollywood family drama celebrates its 25th anniversary.
 
-> 原文出處：[500 applications and no luck: A top student's battle to find a job in China](https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：['It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25](https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -155,16 +155,6 @@ The EastEnders star and her professional dance partner Vito Coppola were due to 
 Merseyside's Theatre Royal says Mark Labbett, nicknamed The Beast, was "seriously unwell".
 
 > 原文出處：[The Chase star in hospital after falling ill before panto](https://www.bbc.co.uk/news/articles/c84gnwg5nzgxo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### JK Rowling to skip Harry Potter premiere citing 'family stuff'
-
-*2026-12-13 08:38*
-
-The author behind the massively popular series will not be on the red carpet at the Leicester Square premier as she has "family stuff on".
-
-> 原文出處：[JK Rowling to skip Harry Potter premiere citing 'family stuff'](https://www.bbc.co.uk/news/articles/ck8dvnnr6dmro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -258,13 +248,13 @@ Happy homemaker or modern-day submission? Poppy Jay steps inside the world of tr
 
 
 ---
-### How fans versus owners battle gives Pochettino opportunity at Man Utd
+### GB's Keith seals European cross country silver
 
-*2026-12-13 07:39*
+*2026-12-13 13:21*
 
-Tony Pulis explains why Mauricio Pochettino's situation at Manchester United shows managers are not just tacticians and psychologists - they have to be politicians and peacemakers too.
+Great Britain's Megan Keith takes silver behind Italy's Nadia Battocletti in the women's senior race at the European Cross Country Championships for the second successive year.
 
-> 原文出處：[How fans versus owners battle gives Pochettino opportunity at Man Utd](https://www.bbc.co.uk/sport/football/articles/crgqxpdp77pgo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[GB's Keith seals European cross country silver](https://www.bbc.co.uk/sport/athletics/articles/cw20xvmpjvm6o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -275,33 +265,3 @@ Tony Pulis explains why Mauricio Pochettino's situation at Manchester United sho
 Australia captain Pat Cummins and wicketkeeper Alex Carey dig in against New Zealand, ensuring the home side come out of the first Test in Perth with a draw.
 
 > 原文出處：[Australia grind out draw in first Test with New Zealand](https://www.bbc.co.uk/sport/cricket/articles/cqdr1vr5eyk3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Have Hayes' once-intimidating USA lost their aura?
-
-*2026-12-13 08:42*
-
-The United States are powerhouses of women's football and head into the 2027 Women's World Cup as record four-time winners - but have they lost their aura?
-
-> 原文出處：[Have Hayes' once-intimidating USA lost their aura?](https://www.bbc.co.uk/sport/football/articles/cq4gn396924zo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### More glory for Greaves with dominant win over Wade
-
-*2026-12-12 23:25*
-
-Beau Greaves dominates James Wade 3-0 for her first World Darts Championship victory, while scratch golfer Jack Drayton makes a dream debut.
-
-> 原文出處：[More glory for Greaves with dominant win over Wade](https://www.bbc.co.uk/sport/darts/articles/crq5v600x54zo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Drama, chaos and uncertainty - a game to sum up Man City's season
-
-*2026-12-12 21:19*
-
-Manchester City's dramatic 3-3 draw against Chelsea sums up Enzo Maresca's side's chaotic season and 101 minutes of action encapsulates the lack of control they possess both on and off the pitch.
-
-> 原文出處：[Drama, chaos and uncertainty - a game to sum up Man City's season](https://www.bbc.co.uk/sport/articles/cm782gl93d3yo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準

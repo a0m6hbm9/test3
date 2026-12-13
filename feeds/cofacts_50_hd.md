@@ -1,3 +1,193 @@
+### https://youtube.com/shorts/0eF_zXYj8y8?si=xCo5cu2nViRRKahj
+
+*2026-12-13 13:54｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/0eF_zXYj8y8?si=xCo5cu2nViRRKahj
+
+> 原文出處：[https://youtube.com/shorts/0eF_zXYj8y8?si=xCo5cu2nViRRKahj](https://cofacts.tw/article/1hz4uq5mnbmga)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### https://youtube.com/shorts/BoEUttjWyug?si=JEUmTaIXiT4eknht
+
+*2026-12-13 13:32｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/BoEUttjWyug?si=JEUmTaIXiT4eknht
+
+> 原文出處：[https://youtube.com/shorts/BoEUttjWyug?si=JEUmTaIXiT4eknht](https://cofacts.tw/article/ixn5anb9b3lw)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 21:25
+
+*2026-12-13 13:26｜Cofacts 真的假的（社群查核資料）*
+
+21:25
+
+6
+
+⑤ vincent_garcia11@icloud...》
+
+您的 Apple ID 帳戶有一筆沒
+
+有完成的購買嘗試。
+
+我們系統偵測到您的 Apple
+
+ID 賬號出現異常的購買行
+
+為。一筆於2026/12/13提
+
+交的 Apple 禮品卡的訂單*
+
+數量:30張,金額:NT$
+
+90,000*由於付款失敗而未
+
+能成功完成交易。
+
+因這筆交易與您過往的消費
+
+習慣不符,且登入裝置存在
+
+異常,為了保護您的帳號ID
+
+安全,以防鎖定ID。
+
+請您於 2026/12/13 23:59 前
+
+聯絡 Apple 支援中心客服
+
+項目:Apple Store 禮品卡
+
+3000元 (30張)
+
+總計金額:NT$90,000
+
+狀態:等待付款
+
+如果是您本人正常購買,請
+
+勿繼續手動嘗試付款,系統
+
+將依綁定「信用卡/簽帳金融
+
+卡」自動扣款並寄出
+
+若您本人並未授權此筆交易,
+
+你的ID帳號密碼可能已經外
+
+46
+
+> 原文出處：[21:25](https://cofacts.tw/article/jzmVb6IBEY7yIwhpsqCF)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### https://www.ettoday.net/news/20261213/3288129.htm?from=ettoday_app
+
+*2026-12-13 13:19｜Cofacts 真的假的（社群查核資料）*
+
+https://www.ettoday.net/news/20261213/3288129.htm?from=ettoday_app
+
+> 原文出處：[https://www.ettoday.net/news/20261213/3288129.htm?from=ettoday_app](https://cofacts.tw/article/oyilmadnaiav)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 故事-let it be
+
+*2026-12-13 13:04｜Cofacts 真的假的（社群查核資料）*
+
+故事-let it be
+
+有一首歌，幾十年來安慰了無數人，就是披頭四（The Beatles）的《Let It Be》。
+
+很多人以為歌中的 Mother Mary 是聖母馬利亞，其實不是。
+
+創作這首歌的保羅．麥卡尼（Paul McCartney），十四歲時失去了母親 Mary。多年後，當披頭四正面臨解散邊緣，團員彼此衝突，他自己也承受著巨大的壓力，常常不知道該怎麼辦。
+
+有一天晚上，他做了一個夢。
+
+夢裡，已經離世多年的母親，神情平靜地來到他身邊。沒有責備，沒有長篇大道理，只是溫柔地對他說了一句話：
+
+「Let it be。」
+
+意思不是「放棄吧」，也不是「什麼都不要做」，而是：「有些事不是你能控制的，就讓它照著它該有的樣子吧。」
+
+保羅醒來後，心裡充滿從未有過的平安。他坐到鋼琴前，很快就寫下了這首歌。
+
+幾十年過去了，這首歌依然感動著世界各地的人。每個人都會遇到無法改變的事情：失去、疾病、誤解、離別……我們總想找到一個答案，找到一個方法把一切修好。 然而，有時候，真正帶來平安的，不是找到答案，而是學會接受那些自己不能掌控的事。
+
+一句簡單的「Let it be」，不是消極，而是一種成熟；不是認輸，而是放下焦慮，繼續向前。 也許，這正是這首歌五十多年來始終打動人心的原因。
+
+Let it be 順其自然吧！
+
+https://youtu.be/T_9xGAhfRjc?si=luL1MIVeBmmZAulq
+
+> 原文出處：[故事-let it be](https://cofacts.tw/article/36wqr58g218ws)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### https://youtube.com/shorts/hw7tCuFfRm8?si=d1VFHZUG9S9k8t4J
+
+*2026-12-13 12:49｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/hw7tCuFfRm8?si=d1VFHZUG9S9k8t4J
+
+> 原文出處：[https://youtube.com/shorts/hw7tCuFfRm8?si=d1VFHZUG9S9k8t4J](https://cofacts.tw/article/2dfn8201t6yy9)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### https://www.facebook.com/share/r/1XTmBPALFS/
+
+*2026-12-13 12:44｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/1XTmBPALFS/
+
+> 原文出處：[https://www.facebook.com/share/r/1XTmBPALFS/](https://cofacts.tw/article/248gfpxtkxj9x)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### https://www.threads.com/share/BAP1877kil
+
+*2026-12-13 12:39｜Cofacts 真的假的（社群查核資料）*
+
+https://www.threads.com/share/BAP1877kil
+
+> 原文出處：[https://www.threads.com/share/BAP1877kil](https://cofacts.tw/article/1rmpgnupacvj2)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### https://youtube.com/shorts/r5WU6q1qyAE?si=hSC9_-nm0vuMn7KQ
+
+*2026-12-13 12:31｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/r5WU6q1qyAE?si=hSC9_-nm0vuMn7KQ
+
+> 原文出處：[https://youtube.com/shorts/r5WU6q1qyAE?si=hSC9_-nm0vuMn7KQ](https://cofacts.tw/article/1j19c8kqnqmmt)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### https://vt.tiktok.com/ZSGkxwgq7/
+
+*2026-12-13 12:16｜Cofacts 真的假的（社群查核資料）*
+
+https://vt.tiktok.com/ZSGkxwgq7/
+
+> 原文出處：[https://vt.tiktok.com/ZSGkxwgq7/](https://cofacts.tw/article/onidm1pc328j)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### https://www.facebook.com/share/r/1CmJLvPK3n/?mibextid=wwXIfr
+
+*2026-12-13 12:02｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/1CmJLvPK3n/?mibextid=wwXIfr
+
+> 原文出處：[https://www.facebook.com/share/r/1CmJLvPK3n/?mibextid=wwXIfr](https://cofacts.tw/article/3n3vrn433z4qb)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### https://www.instagram.com/reel/DbNvd8eh4Bt/?cnvx=Z2MycHY4cXViZnA=
 
 *2026-12-13 11:48｜Cofacts 真的假的（社群查核資料）*
@@ -737,181 +927,3 @@ https://www.facebook.com/share/r/1CipZJ8Nog/
 接收驗證碼。
 
 > 原文出處：[· 新聞網](https://cofacts.tw/article/Pzm1baIBEY7yIwhpOJzs)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### 中時
-
-*2026-12-13 04:42｜Cofacts 真的假的（社群查核資料）*
-
-中時
-
-新聞網
-
-A
-
-AI「駭客末日」恐幾周內
-
-來襲!專家籲備妥現金、
-
-淘汰1物4招自保
-
-隨著人工智慧(AI)快速發展,一場被稱為「駭客末日」(hackpocalypse)的資安危機恐正在逼近。(示意
-
-圖:shutterstock/達志)
-
-> 原文出處：[中時](https://cofacts.tw/article/Pjm1baIBEY7yIwhpNZy7)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### https://www.facebook.com/share/r/1ChZEFfAJa/
-
-*2026-12-13 04:41｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/r/1ChZEFfAJa/
-
-> 原文出處：[https://www.facebook.com/share/r/1ChZEFfAJa/](https://cofacts.tw/article/2gc3d6e6hz9bv)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### 純素食者在入冬寒季吃白蘿蔔很有幫助，特別適合搭配冬季常見的麻油、薑母、菇類或湯圓、年糕等澱粉料理，能助消化、解膩降燥並補充膳食纖維與維生素C。
-
-*2026-12-13 03:53｜Cofacts 真的假的（社群查核資料）*
-
-純素食者在入冬寒季吃白蘿蔔很有幫助，特別適合搭配冬季常見的麻油、薑母、菇類或湯圓、年糕等澱粉料理，能助消化、解膩降燥並補充膳食纖維與維生素C。
-
-冬季白蘿蔔對純素餐食的實用功效
-
-• 幫助消化、緩解脹氣：含有澱粉酶等消化酵素，冬天吃年糕、湯圓、糯米類或豆類、根莖澱粉較多時，有助分解澱粉、減輕腸胃負擔。
-
-• 中和溫補燥熱：純素冬天若吃麻油、老薑或熱鍋進補，白蘿蔔性涼、味甘辛，能幫忙平衡燥熱感，讓湯頭更清甜。
-
-• 促進腸道蠕動與排鈉：天冷活動量少容易卡卡或水腫，白蘿蔔的膳食纖維與鉀離子能助排便、幫助排出多餘鈉分。
-
-• 當季甜度高、低熱量：台灣冬季（約 11 月至隔年 3 月）低溫會讓白蘿蔔澱粉轉化為糖分，口感清甜耐煮，每 100 克熱量約十幾到 18 大卡，還含維生素C與十字花科植化素。
-
-吃法與注意事項
-
-• 搭配薑或菇類更溫和：若本身容易手腳冰冷、怕冷或腸胃較弱，建議煮熟吃，並可加薑片或搭配猴頭菇、香菇、昆布一起煮，降低寒涼感。
-
-• 避開同時大量吃補氣藥材：白蘿蔔與人參等補氣食材同食可能互相影響作用，若有在吃相關草本補品，建議錯開時間食用。
-
-> 原文出處：[純素食者在入冬寒季吃白蘿蔔很有幫助，特別適合搭配冬季常見的麻油、薑母、菇類或湯圓、年糕等澱粉料理，能助消化、解膩降燥並補充膳食纖維與維生素C。](https://cofacts.tw/article/2kg3byefo3gr0)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### https://www.facebook.com/share/r/1FqjRbiYoV/?mibextid=wwXIfr
-
-*2026-12-13 03:50｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/r/1FqjRbiYoV/?mibextid=wwXIfr
-
-> 原文出處：[https://www.facebook.com/share/r/1FqjRbiYoV/?mibextid=wwXIfr](https://cofacts.tw/article/3jroq5clh5z8a)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### https://youtube.com/shorts/9SAB4uvXQdw?si=IZY8ru1-J4aIi8sA
-
-*2026-12-13 03:50｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/9SAB4uvXQdw?si=IZY8ru1-J4aIi8sA
-
-> 原文出處：[https://youtube.com/shorts/9SAB4uvXQdw?si=IZY8ru1-J4aIi8sA](https://cofacts.tw/article/8jmmsmw15bxr)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### https://youtu.be/sALlDxlvcHU?si=Q7LdFzEjzaKxOMvi
-
-*2026-12-13 03:35｜Cofacts 真的假的（社群查核資料）*
-
-https://youtu.be/sALlDxlvcHU?si=Q7LdFzEjzaKxOMvi
-
-> 原文出處：[https://youtu.be/sALlDxlvcHU?si=Q7LdFzEjzaKxOMvi](https://cofacts.tw/article/3vyhmect8t9wb)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### https://coupouwa.shop/aKQmbG?fbclid=IwdGRzaAWJ0TxleHRuA2FlbQEwAHBkb2YBYWRpZAGrOQ…
-
-*2026-12-13 03:11｜Cofacts 真的假的（社群查核資料）*
-
-https://coupouwa.shop/aKQmbG?fbclid=IwdGRzaAWJ0TxleHRuA2FlbQEwAHBkb2YBYWRpZAGrOQUumcmVc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfc4aV1bdFRxuJ4yNPb1gFXevE4D_YiPYs974ZVV0vZJd7X8nN78tzhiG9nNs_aem_glzakW_uBdpS54rbqXkHrg&utm_medium=paid&utm_source=fb&utm_id=120252509470010373&utm_content=120252509471170373&utm_term=120252509470250373&utm_campaign=120252509470010373
-
-> 原文出處：[https://coupouwa.shop/aKQmbG?fbclid=IwdGRzaAWJ0TxleHRuA2FlbQEwAHBkb2YBYWRpZAGrOQ…](https://cofacts.tw/article/126aoedjzllux)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### 是呢，家裡養花主要也是因為媽媽喜歡啦，在我心裡媽媽能夠開心就是最好的事情(joy Cony)小時候爸爸媽媽感情破裂，然後我是跟著媽媽一起生活，基本是媽媽一個人把…
-
-*2026-12-13 03:05｜Cofacts 真的假的（社群查核資料）*
-
-是呢，家裡養花主要也是因為媽媽喜歡啦，在我心裡媽媽能夠開心就是最好的事情(joy Cony)小時候爸爸媽媽感情破裂，然後我是跟著媽媽一起生活，基本是媽媽一個人把我拉扯長大，所以對我來說，沒什麼比讓媽媽開心更重要，你說是不是這樣呀(scream)
-
-> 原文出處：[是呢，家裡養花主要也是因為媽媽喜歡啦，在我心裡媽媽能夠開心就是最好的事情(joy Cony)小時候爸爸媽媽感情破裂，然後我是跟著媽媽一起生活，基本是媽媽一個人把…](https://cofacts.tw/article/3dnvkgkya9ecy)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### 生活里藏著許多沒被我們發現的美好，需要我們用心去看哦(wink Jessica)希望我們在往後的日子裡都是遇見對的人，做對的事哦(scream)媽媽最近打算跟朋…
-
-*2026-12-13 03:03｜Cofacts 真的假的（社群查核資料）*
-
-生活里藏著許多沒被我們發現的美好，需要我們用心去看哦(wink Jessica)希望我們在往後的日子裡都是遇見對的人，做對的事哦(scream)媽媽最近打算跟朋友們出去旅遊，我先去幫媽媽一起規劃一下，稍後跟你道晚安哦(pleading)
-
-> 原文出處：[生活里藏著許多沒被我們發現的美好，需要我們用心去看哦(wink Jessica)希望我們在往後的日子裡都是遇見對的人，做對的事哦(scream)媽媽最近打算跟朋…](https://cofacts.tw/article/20ztrihfxbxws)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### 是的喔，我們都要珍惜身邊的人，時光真的很短暫，所以我們要把握當下，用更多的陪伴去對待最親近的人(red heart)我認為這是最實在的事情哦，你認同嗎
-
-*2026-12-13 03:01｜Cofacts 真的假的（社群查核資料）*
-
-是的喔，我們都要珍惜身邊的人，時光真的很短暫，所以我們要把握當下，用更多的陪伴去對待最親近的人(red heart)我認為這是最實在的事情哦，你認同嗎
-
-> 原文出處：[是的喔，我們都要珍惜身邊的人，時光真的很短暫，所以我們要把握當下，用更多的陪伴去對待最親近的人(red heart)我認為這是最實在的事情哦，你認同嗎](https://cofacts.tw/article/3nv0nzsk4x136)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### 10:23
-
-*2026-12-13 02:32｜Cofacts 真的假的（社群查核資料）*
-
-10:23
-
-11
-
-⑤.玖玖/差1w
-
-不然你來處理我嘛
-
-我等你啦
-
-等你跟我輸贏歐
-
-智障該吃藥了
-
-對方回收一則訊息
-
-搞不清楚狀況回去找你那個把自
-
-己胸p很大的人
-
-你想幫你家小寶貝出頭歐 但是你
-
-的頭夠用嗎
-
-我建議你去看看腦子是不是裝屎
-
-10:15
-
-你們製圖師也可以換一個人你們
-
-用gpt真的很難看
-
-聊一聊...
-
-5G 100
-
-處關係
-
-Δί
-
-> 原文出處：[10:23](https://cofacts.tw/article/PTk-baIBEY7yIwhpiZvK)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準

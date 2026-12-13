@@ -1,3 +1,193 @@
+### https://youtube.com/shorts/0eF_zXYj8y8?si=xCo5cu2nViRRKahj
+
+*2026-12-13 13:54｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/0eF_zXYj8y8?si=xCo5cu2nViRRKahj
+
+> 原文出處：[https://youtube.com/shorts/0eF_zXYj8y8?si=xCo5cu2nViRRKahj](https://cofacts.tw/article/1hz4uq5mnbmga)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### https://youtube.com/shorts/BoEUttjWyug?si=JEUmTaIXiT4eknht
+
+*2026-12-13 13:32｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/BoEUttjWyug?si=JEUmTaIXiT4eknht
+
+> 原文出處：[https://youtube.com/shorts/BoEUttjWyug?si=JEUmTaIXiT4eknht](https://cofacts.tw/article/ixn5anb9b3lw)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 21:25
+
+*2026-12-13 13:26｜Cofacts 真的假的（社群查核資料）*
+
+21:25
+
+6
+
+⑤ vincent_garcia11@icloud...》
+
+您的 Apple ID 帳戶有一筆沒
+
+有完成的購買嘗試。
+
+我們系統偵測到您的 Apple
+
+ID 賬號出現異常的購買行
+
+為。一筆於2026/12/13提
+
+交的 Apple 禮品卡的訂單*
+
+數量:30張,金額:NT$
+
+90,000*由於付款失敗而未
+
+能成功完成交易。
+
+因這筆交易與您過往的消費
+
+習慣不符,且登入裝置存在
+
+異常,為了保護您的帳號ID
+
+安全,以防鎖定ID。
+
+請您於 2026/12/13 23:59 前
+
+聯絡 Apple 支援中心客服
+
+項目:Apple Store 禮品卡
+
+3000元 (30張)
+
+總計金額:NT$90,000
+
+狀態:等待付款
+
+如果是您本人正常購買,請
+
+勿繼續手動嘗試付款,系統
+
+將依綁定「信用卡/簽帳金融
+
+卡」自動扣款並寄出
+
+若您本人並未授權此筆交易,
+
+你的ID帳號密碼可能已經外
+
+46
+
+> 原文出處：[21:25](https://cofacts.tw/article/jzmVb6IBEY7yIwhpsqCF)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### https://www.ettoday.net/news/20261213/3288129.htm?from=ettoday_app
+
+*2026-12-13 13:19｜Cofacts 真的假的（社群查核資料）*
+
+https://www.ettoday.net/news/20261213/3288129.htm?from=ettoday_app
+
+> 原文出處：[https://www.ettoday.net/news/20261213/3288129.htm?from=ettoday_app](https://cofacts.tw/article/oyilmadnaiav)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 故事-let it be
+
+*2026-12-13 13:04｜Cofacts 真的假的（社群查核資料）*
+
+故事-let it be
+
+有一首歌，幾十年來安慰了無數人，就是披頭四（The Beatles）的《Let It Be》。
+
+很多人以為歌中的 Mother Mary 是聖母馬利亞，其實不是。
+
+創作這首歌的保羅．麥卡尼（Paul McCartney），十四歲時失去了母親 Mary。多年後，當披頭四正面臨解散邊緣，團員彼此衝突，他自己也承受著巨大的壓力，常常不知道該怎麼辦。
+
+有一天晚上，他做了一個夢。
+
+夢裡，已經離世多年的母親，神情平靜地來到他身邊。沒有責備，沒有長篇大道理，只是溫柔地對他說了一句話：
+
+「Let it be。」
+
+意思不是「放棄吧」，也不是「什麼都不要做」，而是：「有些事不是你能控制的，就讓它照著它該有的樣子吧。」
+
+保羅醒來後，心裡充滿從未有過的平安。他坐到鋼琴前，很快就寫下了這首歌。
+
+幾十年過去了，這首歌依然感動著世界各地的人。每個人都會遇到無法改變的事情：失去、疾病、誤解、離別……我們總想找到一個答案，找到一個方法把一切修好。 然而，有時候，真正帶來平安的，不是找到答案，而是學會接受那些自己不能掌控的事。
+
+一句簡單的「Let it be」，不是消極，而是一種成熟；不是認輸，而是放下焦慮，繼續向前。 也許，這正是這首歌五十多年來始終打動人心的原因。
+
+Let it be 順其自然吧！
+
+https://youtu.be/T_9xGAhfRjc?si=luL1MIVeBmmZAulq
+
+> 原文出處：[故事-let it be](https://cofacts.tw/article/36wqr58g218ws)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### https://youtube.com/shorts/hw7tCuFfRm8?si=d1VFHZUG9S9k8t4J
+
+*2026-12-13 12:49｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/hw7tCuFfRm8?si=d1VFHZUG9S9k8t4J
+
+> 原文出處：[https://youtube.com/shorts/hw7tCuFfRm8?si=d1VFHZUG9S9k8t4J](https://cofacts.tw/article/2dfn8201t6yy9)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### https://www.facebook.com/share/r/1XTmBPALFS/
+
+*2026-12-13 12:44｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/1XTmBPALFS/
+
+> 原文出處：[https://www.facebook.com/share/r/1XTmBPALFS/](https://cofacts.tw/article/248gfpxtkxj9x)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### https://www.threads.com/share/BAP1877kil
+
+*2026-12-13 12:39｜Cofacts 真的假的（社群查核資料）*
+
+https://www.threads.com/share/BAP1877kil
+
+> 原文出處：[https://www.threads.com/share/BAP1877kil](https://cofacts.tw/article/1rmpgnupacvj2)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### https://youtube.com/shorts/r5WU6q1qyAE?si=hSC9_-nm0vuMn7KQ
+
+*2026-12-13 12:31｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/r5WU6q1qyAE?si=hSC9_-nm0vuMn7KQ
+
+> 原文出處：[https://youtube.com/shorts/r5WU6q1qyAE?si=hSC9_-nm0vuMn7KQ](https://cofacts.tw/article/1j19c8kqnqmmt)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### https://vt.tiktok.com/ZSGkxwgq7/
+
+*2026-12-13 12:16｜Cofacts 真的假的（社群查核資料）*
+
+https://vt.tiktok.com/ZSGkxwgq7/
+
+> 原文出處：[https://vt.tiktok.com/ZSGkxwgq7/](https://cofacts.tw/article/onidm1pc328j)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### https://www.facebook.com/share/r/1CmJLvPK3n/?mibextid=wwXIfr
+
+*2026-12-13 12:02｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/1CmJLvPK3n/?mibextid=wwXIfr
+
+> 原文出處：[https://www.facebook.com/share/r/1CmJLvPK3n/?mibextid=wwXIfr](https://cofacts.tw/article/3n3vrn433z4qb)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### https://www.instagram.com/reel/DbNvd8eh4Bt/?cnvx=Z2MycHY4cXViZnA=
 
 *2026-12-13 11:48｜Cofacts 真的假的（社群查核資料）*
@@ -1633,161 +1823,3 @@ https://www.facebook.com/share/v/1Dr9rovQao/?mibextid=wwXIfr
 🎁$77禮券快到期！雙12快結帳💨20W急速雙孔充電器：券後$202免運費，myfone網路門市👉 twm5g.co/5trtmh
 
 > 原文出處：[🎁$77禮券快到期！雙12快結帳💨20W急速雙孔充電器：券後$202免運費，myfone網路門市👉 twm5g.co/5trtmh](https://cofacts.tw/article/1a3ubsvco1z9w)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### 您敢相信嗎？都12月了，氣溫竟然快30度，這種奪命回溫真的來了。這幾天全台氣溫持續偏高，中南部甚至飆破30度。為什麼說它奪命？因為暖完以後等著你的是一波斷崖式的…
-
-*2026-12-12 14:52｜Cofacts 真的假的（社群查核資料）*
-
-您敢相信嗎？都12月了，氣溫竟然快30度，這種奪命回溫真的來了。這幾天全台氣溫持續偏高，中南部甚至飆破30度。為什麼說它奪命？因為暖完以後等著你的是一波斷崖式的大降溫。這時候最容易出狀況，不管是感冒或是心血管、腦血管的疾病，劇烈的溫差變化很容易引發心肌梗塞跟腦中風。
-
-冬天的太陽都是借來的，別被眼前的假象騙了。記得下週三開始，頭頸手腳要包好，帽子、圍巾一定要戴。趕快提醒家裡的人。今年聖嬰現象發威，國內外的專家特別警告，這種忽冷忽熱的天氣比真正的嚴寒還要傷人，尤其家裡有高血壓、高血脂、心臟病、氣喘或是呼吸道慢性病的人，想要平安過冬，一定要記住這四個細節。尤其最後兩點，最重要。
-
-今年冬天不是一直冷，也不是一直暖，而是像坐雲霄飛車一樣，身體根本來不及適應這種劇烈的溫差。免疫力很容易亂掉，感冒跟呼吸道明顯變多，心血管疾病的突發的風險更是翻倍。慢性病友的長輩或是體質比較弱的人，很容易中招。所以想要平安過冬，不用亂吃補，記住這四個重點。
-
-第一，千萬別憑感覺穿衣服，每天出門先看天氣預報。氣溫變化太快，衣服一定要跟著天氣隨時調整，該穿就穿，別鐵齒。
-
-第二，記住萬能式的洋蔥式穿法，內層透氣吸汗，中層保暖，外層防風。出門一定要保護好頭跟脖子，圍巾、帽子戴好，溫差再大，身體的體溫也能穩穩守住。
-
-第三，重點提醒所有的慢性病友和長輩，今年冬天千萬別太早起晨運。清晨是一整天溫差最大，也是心血管風險最高的時候。寒流來的一早一晚，盡量少出門，等太陽出來了，氣溫穩定了之後再活動，就能避開絕大多數的突發狀況。
-
-第四，出門前先在家動一動，甩甩手、原地踏步幾分鐘。從溫暖的室內突然走進冷風，血壓容易一下子往上衝。身體先暖起來，動到微微發熱就好，別流汗，再把衣服穿好出門，心臟的負擔就會小很多。再次提醒大家，寒流說來就來，降溫就像是突襲一樣，趕快把這支影片轉發給全家人，提早做好防護，讓我們一起平安過冬。
-
-> 原文出處：[您敢相信嗎？都12月了，氣溫竟然快30度，這種奪命回溫真的來了。這幾天全台氣溫持續偏高，中南部甚至飆破30度。為什麼說它奪命？因為暖完以後等著你的是一波斷崖式的…](https://cofacts.tw/article/jTm9aqIBEY7yIwhp6pfD)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### https://youtube.com/shorts/Mrz7R8ewXM0?si=-Vlwoozr4gsYlijW
-
-*2026-12-12 14:43｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/Mrz7R8ewXM0?si=-Vlwoozr4gsYlijW
-
-> 原文出處：[https://youtube.com/shorts/Mrz7R8ewXM0?si=-Vlwoozr4gsYlijW](https://cofacts.tw/article/3twf9uc19xnz2)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### 新北敬老愛心卡2027年中換二代卡 免申請、免跑區公所 - 生活 - 中時 https://share.google/QBKdcLM0pCeNkhvnF
-
-*2026-12-12 14:40｜Cofacts 真的假的（社群查核資料）*
-
-新北敬老愛心卡2027年中換二代卡 免申請、免跑區公所 - 生活 - 中時 https://share.google/QBKdcLM0pCeNkhvnF
-
-> 原文出處：[新北敬老愛心卡2027年中換二代卡 免申請、免跑區公所 - 生活 - 中時 https://share.google/QBKdcLM0pCeNkhvnF](https://cofacts.tw/article/12mrr4iqxqxwc)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### https://youtube.com/shorts/8F-8MwIMvQQ?si=1lwK-AEkkxhaXWu3
-
-*2026-12-12 14:33｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/8F-8MwIMvQQ?si=1lwK-AEkkxhaXWu3
-
-> 原文出處：[https://youtube.com/shorts/8F-8MwIMvQQ?si=1lwK-AEkkxhaXWu3](https://cofacts.tw/article/2omk4rb9njbv5)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### 臺灣大學生投書：統一後臺胞錢照值、健保照用，33條建議火了
-
-*2026-12-12 14:28｜Cofacts 真的假的（社群查核資料）*
-
-臺灣大學生投書：統一後臺胞錢照值、健保照用，33條建議火了
-
-/般若說bōrěshuō
-
-https://youtu.be/IYgavZYmnPM?si=mxFirifU3SFtdLhF
-
-> 原文出處：[臺灣大學生投書：統一後臺胞錢照值、健保照用，33條建議火了](https://cofacts.tw/article/2twvz7a5qlju9)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### https://www.facebook.com/share/v/1A46heWmZX/
-
-*2026-12-12 14:18｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/1A46heWmZX/
-
-> 原文出處：[https://www.facebook.com/share/v/1A46heWmZX/](https://cofacts.tw/article/af6cwsd2bv3h)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### https://www.tmall75288.vip
-
-*2026-12-12 14:07｜Cofacts 真的假的（社群查核資料）*
-
-https://www.tmall75288.vip
-
-> 原文出處：[https://www.tmall75288.vip](https://cofacts.tw/article/2te6jdcoewj5)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### ※人這一生
-
-*2026-12-12 13:47｜Cofacts 真的假的（社群查核資料）*
-
-※人這一生
-
-福報不是祈求而來的
-
-˙而是靠自己
-
-一點一滴修來的
-
-心存善念
-
-福氣自會相伴
-
-心懷慈悲
-
-好運自會隨行
-
-善良
-
-是一個人最好的福報
-
-也是一輩子
-
-最珍貴的護身符
-
-> 原文出處：[※人這一生](https://cofacts.tw/article/_zmCaqIBEY7yIwhpUZbh)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### https://youtube.com/shorts/albFg5RTHjU?si=srUPjA21Z5OzRCtK
-
-*2026-12-12 13:44｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/albFg5RTHjU?si=srUPjA21Z5OzRCtK
-
-> 原文出處：[https://youtube.com/shorts/albFg5RTHjU?si=srUPjA21Z5OzRCtK](https://cofacts.tw/article/34bnqnv74ztnn)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### https://www.facebook.com/share/r/1HNpu62PNF/
-
-*2026-12-12 13:36｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/r/1HNpu62PNF/
-
-> 原文出處：[https://www.facebook.com/share/r/1HNpu62PNF/](https://cofacts.tw/article/1uirgk3jmpjy2)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### 加入可參加iPhone 18抽獎，免費貼圖使用，活動只到年底，明年沒用到，就可以封鎖，所以也只是暫時加好友而已喔(喔耶)
-
-*2026-12-12 13:30｜Cofacts 真的假的（社群查核資料）*
-
-加入可參加iPhone 18抽獎，免費貼圖使用，活動只到年底，明年沒用到，就可以封鎖，所以也只是暫時加好友而已喔(喔耶)
-
-> 原文出處：[加入可參加iPhone 18抽獎，免費貼圖使用，活動只到年底，明年沒用到，就可以封鎖，所以也只是暫時加好友而已喔(喔耶)](https://cofacts.tw/article/3fpbvzd69f8t0)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### 美女，有件事想麻煩你，因為我在彰銀上班，我們公司目前有加官方Line好友活動，缺業績，可以幫我加一下好友嗎？拜託(拜託)
-
-*2026-12-12 13:30｜Cofacts 真的假的（社群查核資料）*
-
-美女，有件事想麻煩你，因為我在彰銀上班，我們公司目前有加官方Line好友活動，缺業績，可以幫我加一下好友嗎？拜託(拜託)
-
-> 原文出處：[美女，有件事想麻煩你，因為我在彰銀上班，我們公司目前有加官方Line好友活動，缺業績，可以幫我加一下好友嗎？拜託(拜託)](https://cofacts.tw/article/41inutu38y6l)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準

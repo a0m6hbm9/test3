@@ -6000,13 +6000,13 @@ Q：她身上是否存在与中国传统的冲突，又是怎么处理的呢？
 ---
 ### 白纸之后，伦敦社群实践的三种可能性
 
-*2023-10-25 15:09｜更新：2025-01-16 00:06｜MANG MANG Editorial*
+*2023-10-25 11:09*
 
-这是对三位伦敦运动社群行动者的采访，他们来自中国反贼（China Deviants）、伦敦女权开放麦（50 shades of feminism）、左翼中国学生联盟（Left Chinese Student Association）。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%214NBs%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Ffa1f3324-282e-418e-8865-cd2cdb6b3f37_941x630.png&q=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75" alt="MANG MANG Editorial&#x27;s avatar"></div><p align="center"><em>MANG MANG Editorial&#x27;s avatar</em></p>
+_China Deviants 在伦敦特拉法加广场组织的六四舞台剧（图片来源：IG@han\_zifei）_
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%214NBs%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Ffa1f3324-282e-418e-8865-cd2cdb6b3f37_941x630.png&q=75)
+特约作者 / 随便
 
 六月四日的伦敦天气燥热。因为是星期日，集会的人群在中午便占满了特拉法加广场。围在喷泉周围的是前来悼念39年前金庙屠杀的锡克人 1 ，而他们的后方是一群伊朗抗争者。再加上来来往往的游客穿梭在其中，广场上十分热闹。
 
@@ -6016,19 +6016,21 @@ Q：她身上是否存在与中国传统的冲突，又是怎么处理的呢？
 
 但在中国留学生超17万的英国，细小的“不明白”的声音却没有被吹散，并逐渐凝聚起来。在结社自由的环境中，通过各种线下活动，原子化的个体慢慢寻找到了彼此。虽然未来怎样没有人能说清楚，但大家原本无处发泄的情绪终于有了出口，对明天也敢多做些幻想。《莽莽》找到了三位伦敦社群的参与者，和ta们聊了聊过去一段时间以来的经历与感受。
 
-“当我们产生感情和共鸣，不再以政府程序化的模式去工作时，就成为了 deviants”
+_“当我们产生感情和共鸣，不再以政府程序化的模式去工作时，就成为了 deviants”_
 
 蓝莓是冒险游戏《底特律：变人》（Detroit: Become Human）的粉丝。在故事发生的未来，大量的机器人被生产出来，为人类服务。而其中突破程序限制，获得自我意识后的仿生人为了抗争人类的奴役，结成联盟为自由而战。Ta们因此也变成了联邦调查局的眼中钉，被蔑称为 “deviants”，在警察的追杀围剿中四处躲藏。
 
 对于蓝莓来说，不愿沦为国家机器齿轮的自己和朋友们与游戏中的“deviants”处境相似：“我们这些觉醒的人就像是拥有自我意识的仿生人。当我们产生感情和共鸣，不再以政府程序化的模式去工作时，就成为了 deviants。”
 
-四通桥事件发生后不久，在伦敦念书的她参与了由公民日报发起的海报运动，认识了更多志同道合的伙伴。Ta 们自行发起了 China Deviants （“中国反贼”）—— 一个由在英内地留学生为主体的抗争社群。和八九学运时不同，China Deviants 和很多其它的年轻组织都是去中心化的，没有领袖也没有固定的分工。参与者志愿承担任务，来去自由。不过，蓝莓也强调去中心化并不代表组织里没有行动的中心：“当一个人做了很多事情之后，就会往中心的方向靠近，这是不可避免的。”
+四通桥事件发生后不久，在伦敦念书的她参与了由公民日报发起的海报运动，认识了更多志同道合的伙伴。Ta 们自行发起了 China Deviants （“中国反贼”）——一个由在英内地留学生为主体的抗争社群。和八九学运时不同，China Deviants 和很多其它的年轻组织都是去中心化的，没有领袖也没有固定的分工。参与者志愿承担任务，来去自由。不过，蓝莓也强调去中心化并不代表组织里没有行动的中心：“当一个人做了很多事情之后，就会往中心的方向靠近，这是不可避免的。”
 
 “但是我们不能让权力出现在中心圈层。所以如果要以权力来定义中心化，我们就不是个中心化的组织，因为我们没有从上至下的等级制。”
 
 李文亮医生纪念会，性别问题与民主运动讨论会，防狼暴太极拳训练，六四物料工作坊……在过去的一段时间里，China Deviants 组织了各式各样的线下活动，频率每月两次左右。为了保障大家的安全，蓝莓和伙伴们会在活动前发布参与者的申请表，尽量筛除可疑人员。而在李文亮医生纪念会和六四现场，ta们也请来了安保人员，以应对意外状况的发生。“我们能做的就是把一切安全措施都做好，但是并不能百分之百消除安全隐患，因为没有什么是绝对安全的。”
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21t3N4%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F441a2786-25e3-4391-9fb5-b2d35ef72168_1079x721.png&q=50)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21t3N4%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F441a2786-25e3-4391-9fb5-b2d35ef72168_1079x721.png&q=50" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
+
+_China Deviants 的成员悼念林昭逝世55周年（图片来源：IG@han\_zifei）_
 
 谈起活动的筹划，蓝莓说很多时候主题都与认识的嘉宾感兴趣的研究领域有关，有时也会在特定的时间点举行活动。比如在四月底，蓝莓和伙伴们邀请到了学运前辈邵江先生，做了一次探讨民刊在民运中集结反抗作用的讲座。因为当天也是林昭的忌日，大家还一起用红笔抄写了她当年在狱中所作的血书，在草地上点燃蜡烛进行悼念。
 
@@ -6036,7 +6038,7 @@ Q：她身上是否存在与中国传统的冲突，又是怎么处理的呢？
 
 在年轻的白纸一代中，女性参与者绝不占少数。但在线下活动时，针对女性的暴力仍屡见不鲜。“比如在白纸运动中，就有人喊‘操你妈’。海报运动的时候还有人把习近平的头和一个裸着的女性身体拼在一起。”在六四游行到大使馆后，曾发表厌女作品的诗人胡东屡次骚扰女权社群的抗议活动 2 ，要求对方摘下口罩。这些现象都让蓝莓感到难过又无奈。
 
-而在七月份由China Deviants组织的一次小型活动中，成员们也发生了言语上的冲突。作为回应，蓝莓和伙伴们在几天后开了一次讨论会，初步拟定了社群公约的草案，并且明确了主办方在现场活动中维持秩序的作用。 “虽然这样的事情在我们的社群中目前发生几率较小，但是也不能就让它们这么过去了，”她说，“因为更重要的是解决问题的过程，而不是最终的结果。”
+而在七月份由China Deviants组织的一次小型活动中，成员们也发生了言语上的冲突。作为回应，蓝莓和伙伴们在几天后开了一次讨论会，初步拟定了社群公约的草案，并且明确了主办方在现场活动中维持秩序的作用。“虽然这样的事情在我们的社群中目前发生几率较小，但是也不能就让它们这么过去了，”她说，“因为更重要的是解决问题的过程，而不是最终的结果。”
 
 就蓝莓个人而言，尽管以往的活动并不都很顺利，她还是很开心能在 China Deviants 中找到“真正的家”的感觉：“我是个一直以来都没有家的人，没有一个能让我感到归属感的地方。家不一定要有母亲、父亲这样的存在，但一定要让我觉得安全和开心。”
 
@@ -6068,7 +6070,9 @@ Q：她身上是否存在与中国传统的冲突，又是怎么处理的呢？
 
 “让我很感动的一点是，一群社恐上台讲话，然后还讲了很多。所以说父权制让外向的人变得内向，全女环境让内向的人变得外向。”
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21z5Az%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F4894ad19-8ac7-452b-83ff-68690d2d6c2c_967x769.png&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21z5Az%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F4894ad19-8ac7-452b-83ff-68690d2d6c2c_967x769.png&q=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+
+_观众在第二期开放麦为演员画的速写（图片来源：伦敦女权开放麦）_
 
 截至采访时，暖建国和朋友们已办完第二期的开放麦。她们专门找了插画师定制海报，并在活动的前一周为演员们安排了线上工作坊，以便交流意见。在开放麦的结尾，她也鼓励台下的朋友为各自的社群打广告：“我希望大家以后形成一个互相帮助的网络。有了开放麦这样的一个girls help girls（女性互助）的空间后，自我赋权会更容易些，之后也有做更多事情的可能。”
 
@@ -6088,9 +6092,11 @@ Q：她身上是否存在与中国传统的冲突，又是怎么处理的呢？
 
 此外，德曼也认为罢工活动和华人移民的利益切切相关：“英国大学的学生很国际化，老师也有很多来自不同国家有移民背景的，甚至是中国人。而在 UCU 的结构里，移民老师的声音往往得不到很好的表达。”
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21HST9%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F9672a03f-3d5e-4f1f-9d37-172033fbcc9e_2048x1463.png&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21HST9%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F9672a03f-3d5e-4f1f-9d37-172033fbcc9e_2048x1463.png&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
-但另一方面，德曼也观察到很多中国留学生“对老师们的工资情况，就业情况，以及ta们没有长期合同的现象可能不是很了解，所以对罢工有一定反感。大家的学费又交得那么贵，他们就会觉得不应该罢工。” 为了给同学们普及 UCU 罢工的背景，德曼和朋友们专门制作了中文的传单在社交媒体上传播，并将打印版在学校附近发放了近两百份。在由China Deviants组织的李文亮医生纪念会上，笔者也收到了来自联盟成员的一份传单。虽然接传单在英国并不是件稀罕的事，但是头一次见到简体中文的纸质罢工倡议，还是让笔者感到陌生又亲切。
+_中国左翼学生联盟为支持UCU罢工制作的传单（图片来源：作者）_
+
+但另一方面，德曼也观察到很多中国留学生“对老师们的工资情况，就业情况，以及ta们没有长期合同的现象可能不是很了解，所以对罢工有一定反感。大家的学费又交得那么贵，他们就会觉得不应该罢工。”为了给同学们普及 UCU 罢工的背景，德曼和朋友们专门制作了中文的传单在社交媒体上传播，并将打印版在学校附近发放了近两百份。在由China Deviants组织的李文亮医生纪念会上，笔者也收到了来自联盟成员的一份传单。虽然接传单在英国并不是件稀罕的事，但是头一次见到简体中文的纸质罢工倡议，还是让笔者感到陌生又亲切。
 
 “我一方面想参与中国的运动，而另一方面无法忽略当地的政治，也想尝试与其它移民组织建立联系，捍卫移民在英国的权利” ——在行动的过程中，德曼逐渐明确了自己作为 “diaspora activist”（海外离散活动者）的身份。和华人朋友建立联系，一起做中国相关议题，让他感觉“比参加其它活动多了很多热情”；与本地社群相连接，则增加了他“对当地社会的参与感”。据德曼说，在罢工现场，经常有老师们对来自中国学生的声援感到惊讶。而他和朋友们也会将“中国的劳动者权利得不到保障，罢工权利被从宪法中删除的现实”告诉对方。在之后的一次抵制反跨性别组织的活动 4 中，联盟成员还向来自本地的示威者们发放了英文传单，介绍中国跨性别群体所处的困境。
 
@@ -6107,5 +6113,9 @@ Q：她身上是否存在与中国传统的冲突，又是怎么处理的呢？
 在工人罢工的情况下，工人可能会在工作场所的入口设立 picket line，以阻止其他人进入工作场所，特别是替工、临时工或公司高层。这是一种向雇主施压的方式，通过削弱工作场所的正常运营，迫使雇主采取行动来满足工人的诉求。
 
 今年二月四日，Women’s Place UK (WPUK)等反跨组织在伦敦大学学院教育研究院召开了“妇女解放会议”（“Women’s Liberation Conference”），引来酷儿群体的不满。
+
+By MANG MANG Editorial · Launched 3 years ago
+
+「高墙内外 野蛮生长」 莽莽是一家华语青年媒体，以青年视角书写多元的公共实践。我们在流动的世界里创造土壤，用文字抵抗冷漠，记录改变世界的火花。 ##欢迎订阅Newsletter(建议使用国外邮箱)##
 
 > 原文出處：[白纸之后，伦敦社群实践的三种可能性](https://read.mangmang.run/p/57a)｜授權：CC BY-NC-ND 2.0｜自動轉載整理，如有出入以原文為準

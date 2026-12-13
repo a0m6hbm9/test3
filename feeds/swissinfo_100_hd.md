@@ -1,3 +1,57 @@
+### 以色列新政府将成立调查委员会　追究3年前哈玛斯恐攻维安疏失
+
+*2026-12-13 12:05｜更新：2026-12-13 12:40｜SWI swissinfo.ch*
+
+以色列新政府将成立调查委员会 追究3年前哈玛斯恐攻维安疏失
+
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92534537.jpg?w=1200&ssl=1&quality=75)
+
+（法新社耶路撒冷13日电） 以色列总理艾森科特（Gadi Eisenkot）表示，新政府将于明天启动调查，查明2023年10月7日巴勒斯坦伊斯兰主义组织哈玛斯（Hamas）对以色列发动攻击事件背后的维安疏失。
+
+法新社报导，以色列总理办公室今天发布声明指出，艾森科特与最高法院院长艾米特（Isaac Amit）通电话时，告知对方「他有意在明天的内阁会议上，依法批准成立一个国家调查委员会，调查10月7日发生的大屠杀」。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
+以色列前总理尼坦雅胡（Benjamin Netanyahu）之前长期反对调查此事。
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+> 原文出處：[以色列新政府将成立调查委员会　追究3年前哈玛斯恐攻维安疏失](https://www.swissinfo.ch/chi/%e4%bb%a5%e8%89%b2%e5%88%97%e6%96%b0%e6%94%bf%e5%ba%9c%e5%b0%86%e6%88%90%e7%ab%8b%e8%b0%83%e6%9f%a5%e5%a7%94%e5%91%98%e4%bc%9a%e3%80%80%e8%bf%bd%e7%a9%b63%e5%b9%b4%e5%89%8d%e5%93%88%e7%8e%9b%e6%96%af%e6%81%90%e6%94%bb%e7%bb%b4%e5%ae%89%e7%96%8f%e5%a4%b1/92534550)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 印度杀人公老虎逃脱数日　挨了镇静剂后最终被捕获
+
+*2026-12-13 11:05｜更新：2026-12-13 11:35｜SWI swissinfo.ch*
+
+印度杀人公老虎逃脱数日 挨了镇静剂后最终被捕获
+
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92534400.jpg?w=1200&ssl=1&quality=75)
+
+（法新社清奈13日电） 印度官员表示，一只从动物园脱逃的老虎，今天凌晨已被捕获。这只老虎脱逃后，当局出动突击队、无人机及大象，展开大规模搜索。
+
+法新社报导，编号T37的12岁公虎，12月5日从坦米尔那都邦（Tamil Nadu）万达鲁尔动物园（Vandalur Zoo，又称Arignar Anna Zoological Park）围栏内脱逃，引发当地民众恐慌。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
+当局随即封闭当地道路、关闭学校，并展开大规模追捕行动。
+
+印度坦米尔那都邦森林部长今天在社群平台X发布声明说：「脱逃的老虎……已被安全捕获，仍然存活。」
+
+这只老虎被认为与2起各造成1人死亡的事件有关。
+
+为了捕捉这只行踪难以掌握的老虎，当局动用麻醉枪、无人机及监视摄影机等。最终老虎挨了镇静剂后，被捕获。
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+> 原文出處：[印度杀人公老虎逃脱数日　挨了镇静剂后最终被捕获](https://www.swissinfo.ch/chi/%e5%8d%b0%e5%ba%a6%e6%9d%80%e4%ba%ba%e5%85%ac%e8%80%81%e8%99%8e%e9%80%83%e8%84%b1%e6%95%b0%e6%97%a5%e3%80%80%e6%8c%a8%e4%ba%86%e9%95%87%e9%9d%99%e5%89%82%e5%90%8e%e6%9c%80%e7%bb%88%e8%a2%ab%e6%8d%95%e8%8e%b7/92534413)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 联合国赞成成立新工作小组 查核禁止生物武器公约实行
 
 *2026-12-13 10:20｜更新：2026-12-13 10:35｜SWI swissinfo.ch*
@@ -37,6 +91,8 @@
 （法新社华盛顿13日综合外电报导）美国11月期中选举最后两场决选均由共和党籍候选人胜出，仍难以扭转美国总统川普所属的共和党遭遇的败局。
 
 民主党在这次期中选举赢得胜利后一阵子，路易斯安那州第5选区与第6选区的决选结果稍早才出炉。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 由于路易斯安那州第5选区与第6选区，没有候选人在首轮取得过半票数，因此在今天举办第二轮决选投票。
 
@@ -83,6 +139,8 @@
 按绝对数量计算，新增岗位最多的却并非人工智能行业。世界经济论坛预计，农业领域将新增1200万个岗位，建筑业新增1000万个岗位，护理行业新增800万个岗位。与此同时，收银员岗位预计将减少1100万个，仓储管理人员和行政助理岗位则分别减少500万个。
 
 不过，一些数字化职业同样面临明显萎缩。世界经济论坛预测，直至2032年，网页开发人员数量将减少22%，软件测试人员数量将减少16%。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
@@ -140,6 +198,8 @@
 
 以色列新任总理艾森科特（Gadi Eisenkot）在接替强硬的前任总理尼坦雅胡（Benjamin Netanyahu）后，已承诺将恢复以色列的国际地位列为初期施政优先要务。
 
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
 由于加萨（Gaza）战争造成毁灭性打击，加上约旦河西岸屯垦者针对巴勒斯坦人的暴力攻击猖獗，以色列对外关系跌至新低，即便在主要盟友之间也是如此。
 
 拉皮德自10日深夜上任以来，已与多个国际伙伴进行一系列通话。
@@ -173,6 +233,8 @@
 （法新社多罗12日电） 随着各国领袖齐聚迈阿密出席下周的20国集团（G20）峰会，美国副总统范斯（JD Vance）今天宣示「全球主义时代已经结束」，并敦促美国企业高层优先考量本国劳工而非外籍劳工。
 
 范斯在充满民粹「美国优先」修辞的演说中警告企业领袖，将工作机会与工厂外移至海外不再被视为「效率」，反而是种包袱。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 42岁的范斯近期在多场演说中阐述经济政策主张，这些演说被视为角逐2028年共和党总统提名的起手式，这也是10多年来首场没有美国总统川普参与的提名之争。
 
@@ -228,6 +290,8 @@
 
 记者询问他是否将做出对古巴采取军事行动的决定，川普表示，「我们还没考虑到这一步，古巴当前处境已相当艰难」。
 
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
 不过，川普提到，在美国实施燃油禁运之际，古巴正面临能源危机。他说，「在不久的将来，古巴可能会有事情发生」，但没有进一步说明。
 
 川普政府先前曾暗示可能推翻古巴共产党政权，美国国务卿卢比欧（Marco Rubio）一度呼吁古巴人与美国情报机构合作。
@@ -253,6 +317,8 @@
 （法新社圣荷西12日电） 尼加拉瓜总统奥蒂嘉（Daniel Ortega）从2007年掌权至今。根据消息人士与流亡尼加拉瓜人所经营的媒体披露，这名81岁强人正面临健康危机。
 
 奥蒂嘉上一次出席公开场合是11月10日偕夫人、共同总统穆丽优（Rosario Murillo）参加一场活动。当时，奥蒂嘉就显得走路吃力，仅说了几句话，且似乎把手上的花束误认为麦克风。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 在这场活动之前，他就超过两个月没出现在公众视野。这是他2007年重新掌权以来，未公开露面最长的一段时间。
 
@@ -285,6 +351,8 @@
 （法新社多罗12日电） 美国总统川普准备在20国集团（G20）会谈期间，与中国国家主席习近平举行场边会晤之际，双方正寻求在明年局势可能更趋动荡之前，延长贸易休战。
 
 分析人士指出，这将是全球两大经济体领袖2026年第4次会晤，凸显双方努力维持停火状态，至少在名义上如此。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 布鲁金斯研究所（Brookings Institution）资深研究员何瑞恩（Ryan Hass）表示：「这场第4次会晤是今年的期末考，贸易休战显然将是会谈的焦点。」
 
@@ -320,6 +388,8 @@
 
 川普在佛罗里达州西棕榈滩（West Palm Beach）告诉记者：「普丁总统将透过视讯会议软体平台Zoom参与峰会。」
 
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
 川普今天还说，他有信心俄罗斯总统蒲亭（Vladimir Putin）将停止让乌克兰战事升级。在此之前，俄军发动攻击击中两辆巴士，造成至少25名平民丧命。
 
 当被问及普丁是否会继续加剧这场已持续近5年的冲突时，川普告诉记者：「他会停手。他会停下来的。」
@@ -350,6 +420,8 @@
 
 新南威尔斯州（New South Wales）警方在声明中指出，死者等人昨天都在雪梨奥林匹克公园（Sydney Olympic Park）参加音乐节活动。
 
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
 声明指出，警方今天凌晨接获通报，有一名22岁男子在音乐节期间身体不适，送医抢救后宣告不治。
 
 大约同一时间，紧急救援人员接获通报，有一名27岁男子在音乐节活动现场附近倒地昏迷。
@@ -377,6 +449,8 @@
 （法新社柏林13日电） 在德国极右翼另类选择党（AfD）取得邦级政权后，全德16个邦首府出现反极右示威，约13万人上街呼吁联手推动极右翼政党违宪审查。
 
 数千名民众冒着雨雪聚集在柏林布兰登堡门前，高喊「联邦参议院，提出审查声请」等口号。随着天色渐暗，群众纷纷点亮手机手电筒，在广场上汇聚成一片灯海，齐唱反法西斯歌曲。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 另类选择党政治人物席格蒙德（Ulrich Siegmund）8日当选萨克森安哈特邦（Sachsen-Anhalt）邦长，成为二战结束以来德国首位极右翼邦长。
 
@@ -411,6 +485,8 @@ Campact执行长鲍茨（Christoph Bautz）在台上警告，另类选择党企�
 （法新社渥太华12日电） 加拿大总理卡尼今天接待印度总理莫迪时表示，加拿大与印度已达成协议，将调降或取消超过95%贸易项目的关税，这也是加拿大推动降低对美国经济依赖的一环。
 
 两国领袖并未立即公布协议细节。卡尼（Mark Carney）称这是印度有史以来谈判达成的「最全面协议之一」，对加拿大而言也是至关重要的协议。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 莫迪（Narendra Modi）表示，这项协议「为两国经济关系立下历史性里程碑」。
 
@@ -1129,169 +1205,3 @@ ABC News报导，攻击者据信已经死亡。（编译：徐睿承）
 在 Google 搜索结果中查看更多 Swissinfo 报道。
 
 > 原文出處：[高市早苗揭日本新5年国防支出计画　2032年前拚占GDP3%](https://www.swissinfo.ch/chi/%e9%ab%98%e5%b8%82%e6%97%a9%e8%8b%97%e6%8f%ad%e6%97%a5%e6%9c%ac%e6%96%b05%e5%b9%b4%e5%9b%bd%e9%98%b2%e6%94%af%e5%87%ba%e8%ae%a1%e7%94%bb%e3%80%802032%e5%b9%b4%e5%89%8d%e6%8b%9a%e5%8d%a0gdp3%25/92528652)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 6国系统疑遭骇　王室成员与世界领袖出入境文件被公布
-
-*2026-12-11 13:50｜更新：2026-12-11 14:10｜SWI swissinfo.ch*
-
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92528423.jpg?w=1200&ssl=1&quality=75)
-
-（法新社伦敦11日电） 住在美国的资安研究员兹维尔表示，他骇入6个国家的线上边境管理系统，并公布他指称属于多位知名人士的护照资料和签证申请文件，包括OpenAI执行长阿特曼、英国哈利王子夫妇及法国总统马克宏。
-
-兹维尔（Eaton Zveare）近日在伦敦一场网路安全会议上发表他的发现。
-
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
-
-他的说法促使英国政府展开调查。一名政府发言人告诉法新社，当局正「紧急调查英国公民的资料可能从国际资料库外泄」一事。
-
-人工智慧（AI）聊天机器人ChatGPT开发商OpenAI告诉科技媒体「连线」（Wired），阿特曼（Sam Altman）确实受到影响，并已更换护照。
-
-兹维尔也在自己的网站上公布据称是哈利王子（Prince Harry）及妻子梅根（Meghan Markle）、微软（Microsoft）共同创办人比尔．盖兹（Bill Gates），以及前英国首相强生（Boris Johnson）与布莱尔（Tony Blair）的护照影像，敏感个资均已模糊处理。
-
-他的网站还公布了据称是马克宏（Emmanuel Macron）与印度总理莫迪（Narendra Modi）等人的签证申请文件。
-
-兹维尔指出：「AI现在让这类骇客攻击1天内就能完成，几乎不需人力介入。外国政府的系统缺乏安全性，如今已成全球问题。」
-
-兹维尔表示，他已向奈及利亚、衣索比亚、斐济、斯里兰卡、尚比亚与迦纳等线上系统遭他骇入的6个国家通报他的研究发现。
-
-他写道，目前「所有漏洞均已修补，不再构成即时威胁」。
-
-兹维尔题为「边境的上帝模式：入侵全球护照、签证与移民系统」（God Mode at the Border: Compromising Global Passport, Visa and Immigration Systems）的部落格文章，详述他如何在网路程式码中找到弱点，随后进入国家边境管理系统。
-
-根据他的说法，在上述6国中，奈及利亚「暴露的风险规模最大」，并称自己不仅取得83万份护照申请文件的存取权，甚至能核准或驳回这些申请。
-
-兹维尔告诉BBC：「尽管这些入口网站全都由完全不同的团队设计，却拥有非常相似的缺陷。」
-
-他说：「若是AI或恶意骇客比我先发现这些漏洞，问题可能会更严重得多。」
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[6国系统疑遭骇　王室成员与世界领袖出入境文件被公布](https://www.swissinfo.ch/chi/6%e5%9b%bd%e7%b3%bb%e7%bb%9f%e7%96%91%e9%81%ad%e9%aa%87%e3%80%80%e7%8e%8b%e5%ae%a4%e6%88%90%e5%91%98%e4%b8%8e%e4%b8%96%e7%95%8c%e9%a2%86%e8%a2%96%e5%87%ba%e5%85%a5%e5%a2%83%e6%96%87%e4%bb%b6%e8%a2%ab%e5%85%ac%e5%b8%83/92528436)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 巴黎法院外掌掴法国亿万富豪　80岁铁路专家称毫不后悔
-
-*2026-12-11 13:20｜更新：2026-12-11 13:36｜SWI swissinfo.ch*
-
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92528171.jpg?w=1200&ssl=1&quality=75)
-
-（法新社巴黎11日电） 一名梦想在非洲兴建跨国铁路的铁路专家表示，他不后悔本周在巴黎一处法院外，出其不意地掴了法国亿万富豪波洛黑（Vincent Bollore）一巴掌。
-
-鲍希奥（Michel Bosio）告诉法新社：「这不是预谋的。」
-
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
-
-这名80岁的工程师说：「但这是唯一能让这起陷入复杂司法程序的案件重新受到关注的方法，我毫不后悔。」
-
-74岁的波洛黑7日出庭受审，他被控以贿赂多哥领导人为代价，换取港口合约，但他否认这些指控。
-
-不过，鲍希奥7日在法院大楼外走近波洛黑时，心里想的却是另一项截然不同的商业计画。
-
-这名工程师表示，他花了多年时间推动重振西非殖民时期铁路的计画，结果却遭波洛黑排除在计画之外。
-
-他说，1996年他将这项方案提交给当时负责欧盟执委会合作与发展事务的法国前总理罗卡（Michel Rocard），两人随后开始合作。
-
-他说：「我们在『非洲铁路』（AfricaRail）计画上合作了20年。」
-
-他补充说，波洛黑「夺走了我们从4个非洲国家取得的权利，好自行推动这项计画」，他所指的国家包括尼日、贝南、布吉纳法索与多哥。
-
-鲍希奥表示，罗卡于1999年将他介绍给波洛黑，但这名富商当时认为计画「太贵了」。
-
-鲍希奥说：「接着在财团成立后，当他意识到与那些国家签署的协议价值数十亿美元，中方当时曾出价30亿美元收购，他便夺走这些权利，打算再转卖给中方。」
-
-他说：「波洛黑欺骗了所有人，包括非洲国家元首。」
-
-他还说：「他让他们相信…他获得法国官方支持，可以接手这项计画，完全违反我们与4个非洲国家达成的协议。」
-
-根据「富比世」（Forbes），波洛黑家族财富达75亿美元，投资领域涵盖媒体、广告、航运、营建与物流。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[巴黎法院外掌掴法国亿万富豪　80岁铁路专家称毫不后悔](https://www.swissinfo.ch/chi/%e5%b7%b4%e9%bb%8e%e6%b3%95%e9%99%a2%e5%a4%96%e6%8e%8c%e6%8e%b4%e6%b3%95%e5%9b%bd%e4%ba%bf%e4%b8%87%e5%af%8c%e8%b1%aa%e3%80%8080%e5%b2%81%e9%93%81%e8%b7%af%e4%b8%93%e5%ae%b6%e7%a7%b0%e6%af%ab%e4%b8%8d%e5%90%8e%e6%82%94/92528184)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### G20峰会下周登场　贸易、能源安全及战争成焦点
-
-*2026-12-11 12:35｜更新：2026-12-11 13:05｜SWI swissinfo.ch*
-
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92527928.jpg?w=1200&ssl=1&quality=75)
-
-（法新社华盛顿11日电） 随着美国总统川普下周在佛罗里达州主持20国集团（G20）领袖峰会，贸易紧张、能源安全，以及伊朗与乌克兰战争预料将成为峰会焦点。
-
-美国在担任G20轮值主席国期间，倡议「回归基本面」的作法，聚焦经济成长等议题，但这个平台迄今几未取得突破。
-
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
-
-除G20成员国外，川普还邀请包括越南与哈萨克在内的另外15个国家，并排除G20成员国南非，改邀波兰与会。以下是法新社检视这场峰会5大焦点。
-
-川普与中国国家主席习近平预计将在G20峰会场边举行今年来第4度会晤。各界关注美中是否会延长明年1月10日到期的贸易休战协议。川普昨天表示：「我们会延长。」
-
-这场会晤也正值辉达（Nvidia）执行长黄仁勋坦承，该公司先进晶片遭走私海外。另有报导指称，黄仁勋与一名疑似中国间谍的女性有婚外情。
-
-这些风波引发要求加强先进晶片管制的呼声，美国会正审议法案，拟进一步限制中国取得先进半导体与晶片制造设备。
-
-尽管川普发出邀请，俄罗斯总统普丁（Vladimir Putin）预计仍将缺席峰会，而由外交部长拉夫罗夫（Sergei Lavrov）率领莫斯科代表团。
-
-不过，随着俄乌战争即将届满5周年，俄罗斯的出席仍为今年G20峰会带来沉重压力。
-
-在先前举行的财长与外长会议中，欧洲领袖拒绝与俄罗斯官员一同拍摄传统「大合照」，预示下周峰会恐生波折。
-
-另一方面，乌克兰总统泽伦斯基（Volodymyr Zelenskyy）并未受邀出席峰会。他敦促华府向莫斯科施压，以结束战争。
-
-美国与以色列今年2月底联手空袭德黑兰，引发伊朗战争，随着华府将焦点转向重创伊朗经济的制裁，主要作战行动已暂缓。
-
-但这场冲突仍持续威胁能源安全并扰乱全球贸易，德黑兰当局持续在油气运输要道荷莫兹海峡（Strait of Hormuz）攻击船只。华府则对伊朗港口实施海军封锁，并协助航经荷莫兹海峡的油轮。
-
-荷莫兹海峡遭封锁在亚洲引发重大石油冲击，日本与韩国等高度依赖中东石油的G20成员国首当其冲。
-
-策略谘询公司亚洲集团（The Asia Group）管理合伙人唐伟康（Kurt Tong）指出：「无论在乌克兰议题或伊朗议题上，似乎都不太可能成为全球事务的历史性时刻。」
-
-渴望在人工智慧（AI）竞赛中胜出的川普曾表示，华府「反对任何企图建立全球主义体系来控制」他如今所称的「超级智慧」（super intelligence）。
-
-尽管川普反对监管，许多世界领袖却呼吁针对先进AI制定具约束力的安全措施。
-
-英国首相柏南（Andy Burnham）表示，英国明年接手G20轮值主席国后，将推动建立全球AI标准。
-
-曾任美国亚太经济合作会议（APEC）大使的唐伟康表示：「不要期待AI治理方面会有重大成果。但考量到AI发展的速度，这仍是一项重要的里程碑与契机。」
-
-川普选择在迈阿密附近的多罗高尔夫俱乐部（Doral golf club）举办峰会。他还将在距离峰会会场112公里、位于棕榈滩（Palm Beach）的海湖俱乐部（Mar-a-Lago）款待G20领袖。
-
-川普说：「每个国家都想来。那将会是个盛大的夜晚。」
-
-除了后勤挑战之外，此举也可能再次引发外界批评，质疑总统职务与川普私人商业利益之间的界线模糊。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[G20峰会下周登场　贸易、能源安全及战争成焦点](https://www.swissinfo.ch/chi/g20%e5%b3%b0%e4%bc%9a%e4%b8%8b%e5%91%a8%e7%99%bb%e5%9c%ba%e3%80%80%e8%b4%b8%e6%98%93%e3%80%81%e8%83%bd%e6%ba%90%e5%ae%89%e5%85%a8%e5%8f%8a%e6%88%98%e4%ba%89%e6%88%90%e7%84%a6%e7%82%b9/92527941)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 美伊战争加剧燃料短缺　伊朗再放国定假日节约能源
-
-*2026-12-11 11:50｜更新：2026-12-11 12:06｜SWI swissinfo.ch*
-
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92527434.jpg?w=1200&ssl=1&quality=75)
-
-（法新社德黑兰11日电） 在美伊战争加剧燃料短缺之际，伊朗今天宣布将本周六（12日）订为国定假日，以遏止流感疫情并节省燃料。在伊朗，周六是一周的首个工作日。
-
-法新社报导，伊朗先前已宣布本周三（9日）全国放假一天，以节省资源，当天政府机关及公共机构均停止办公。
-
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
-
-根据官媒伊朗通讯社（IRNA），伊朗政府发言人莫哈杰拉尼（Fatemeh Mohajerani）今天指出：「我们今天通过将周六列为国定假日的决定，以减少燃料使用并减缓流感传播，就像周三放假那样。」
-
-伊朗虽然资源丰富，但天然气供应长期短缺，而天然气对该国供暖系统至关重要。伊朗先前几个冬季也曾实施类似的节能措施。
-
-但美国与以色列2月底与伊朗爆发战争后，该国天然气设施等关键基础设施被击中，加剧了当地能源短缺情况。
-
-伊朗正面临寒流，许多地区气温已降至摄氏零度以下。莫哈杰拉尼表示：「我们仍须节省20%的能源，才能度过冬季。」
-
-伊朗冬季气候严寒，尤其是北部及西部山区。该国几乎所有发电厂和供暖系统都仰赖天然气。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[美伊战争加剧燃料短缺　伊朗再放国定假日节约能源](https://www.swissinfo.ch/chi/%e7%be%8e%e4%bc%8a%e6%88%98%e4%ba%89%e5%8a%a0%e5%89%a7%e7%87%83%e6%96%99%e7%9f%ad%e7%bc%ba%e3%80%80%e4%bc%8a%e6%9c%97%e5%86%8d%e6%94%be%e5%9b%bd%e5%ae%9a%e5%81%87%e6%97%a5%e8%8a%82%e7%ba%a6%e8%83%bd%e6%ba%90/92527447)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準

@@ -4,7 +4,7 @@
 
 值此我国同胞贾沃希尔·辛达罗夫夺得国际象棋世界冠军称号之际，阿塞拜疆共和国总统伊利哈姆·阿利耶夫向乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫发来贺信。
 
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/files/2026/12/11/5762e87009e1be167a440e168a017d02_low.jpg?w=800&ssl=1&quality=75" alt="我国总统祝贺贾沃希尔·辛达罗夫取得历史性胜利"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F11%2F5762e87009e1be167a440e168a017d02_low.jpg&q=75" alt="我国总统祝贺贾沃希尔·辛达罗夫取得历史性胜利"></div>
 
 我国总统祝贺贾沃希尔·辛达罗夫取得历史性胜利
 
@@ -18,7 +18,7 @@
 
 乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫携夫人抵达迈阿密市进行工作访问。
 
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/02/18/09/51/jRhyUX9lmQjSvNQ03IUR4fqBeMHCtfid_low.jpg?w=800&ssl=1&quality=75" alt="乌兹别克斯坦共和国总统到达华盛顿"></div><p align="center"><em>乌兹别克斯坦共和国总统到达华盛顿</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F02%2F18%2F09%2F51%2FjRhyUX9lmQjSvNQ03IUR4fqBeMHCtfid_low.jpg&q=75" alt="乌兹别克斯坦共和国总统到达华盛顿"></div><p align="center"><em>乌兹别克斯坦共和国总统到达华盛顿</em></p>
 
 > 原文出處：[乌兹别克斯坦总统抵达美国](https://uza.uz/cn/posts/post_957782)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
 
@@ -30,7 +30,7 @@
 
 12月11日，乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫与哈萨克斯坦共和国总统卡西姆-若马尔特·托卡耶夫进行了电话交谈。
 
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/07/24/17/18/78zNS8orZQhWvoRPcuCf1Vk1ee2vuoRd_low.jpg?w=800&ssl=1&quality=75" alt="哈萨克斯坦首任总统祝贺乌兹别克斯坦领导人生日快乐"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F07%2F24%2F17%2F18%2F78zNS8orZQhWvoRPcuCf1Vk1ee2vuoRd_low.jpg&q=75" alt="哈萨克斯坦首任总统祝贺乌兹别克斯坦领导人生日快乐"></div>
 
 哈萨克斯坦首任总统祝贺乌兹别克斯坦领导人生日快乐
 
@@ -44,7 +44,7 @@
 
 吉尔吉斯共和国总统萨德尔·扎帕罗夫就我国同胞贾沃希尔·辛达罗夫在国际象棋世界冠军争夺战中的历史性胜利向乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫发来贺信。
 
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2025/06/10/19/26/I2p8AEdzfEpGabQyNZeb6tdf8CoJaeLh_low.jpg?w=800&ssl=1&quality=75" alt="乌兹别克斯坦总统强调扩大与吉尔吉斯斯坦务实合作的重要性"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F06%2F10%2F19%2F26%2FI2p8AEdzfEpGabQyNZeb6tdf8CoJaeLh_low.jpg&q=75" alt="乌兹别克斯坦总统强调扩大与吉尔吉斯斯坦务实合作的重要性"></div>
 
 乌兹别克斯坦总统强调扩大与吉尔吉斯斯坦务实合作的重要性
 
@@ -58,7 +58,7 @@
 
 沙夫卡特·米尔济约耶夫总统于12月11日会见了经济可持续发展、有效治理和国际合作问题顾问苏曼特拉·查克拉巴蒂，就其任期结束表示会见。
 
-![](https://i3.wp.com/cdn.uza.uz/files/2026/12/11/eb960ee3205e48e78ab9578d30fec050_normal.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F11%2Feb960ee3205e48e78ab9578d30fec050_normal.jpg&q=75)
 
 总统授予Suma Chakrabarti勋章
 
@@ -72,7 +72,7 @@
 
 沙夫卡特·米尔济约耶夫总统今天夜间与国际象棋世界冠军、我国同胞贾沃希尔·辛达罗夫进行了电话交谈。
 
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/files/2026/12/10/d70e53d487a5b31e09985f8e184bbe48_low.jpg?w=800&ssl=1&quality=75" alt="贾沃希尔·辛达罗夫夺得国际象棋王冠，成为第19位世界冠军"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F10%2Fd70e53d487a5b31e09985f8e184bbe48_low.jpg&q=75" alt="贾沃希尔·辛达罗夫夺得国际象棋王冠，成为第19位世界冠军"></div>
 
 贾沃希尔·辛达罗夫夺得国际象棋王冠，成为第19位世界冠军
 
@@ -86,7 +86,7 @@
 
 今天，12月12日，在我国首都“奥林匹克城”球类运动场馆举行了职业排球联赛2026—2027赛季的隆重开幕仪式。
 
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/08/13/09/46/V2fZdns3QF20ScGuHLhpUFHOMBhTMmBP_low.jpg?w=800&ssl=1&quality=75" alt="排球：乌兹别克斯坦杯比赛在U18年龄组开始"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F13%2F09%2F46%2FV2fZdns3QF20ScGuHLhpUFHOMBhTMmBP_low.jpg&q=75" alt="排球：乌兹别克斯坦杯比赛在U18年龄组开始"></div>
 
 排球：乌兹别克斯坦杯比赛在U18年龄组开始
 
@@ -100,7 +100,7 @@
 
 当今全球经济在相互紧密关联的进程、相互依存的市场和共同问题的影响下发展。在一个国家的经济变化也会影响其他地区的情况下，对国际合作、互利对话和协商一致方法的需求日益增长。汇聚世界主要经济体的G20峰会正是服务于这些目标的重要国际对话平台。
 
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/11/02/17/36/0A9LUSXFbWX12YVlePJbdOFnY9KilBov_low.jpg?w=800&ssl=1&quality=75" alt="安卡拉峰会：突厥国家合作的新方向与乌兹别克斯坦的倡议"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F02%2F17%2F36%2F0A9LUSXFbWX12YVlePJbdOFnY9KilBov_low.jpg&q=75" alt="安卡拉峰会：突厥国家合作的新方向与乌兹别克斯坦的倡议"></div>
 
 安卡拉峰会：突厥国家合作的新方向与乌兹别克斯坦的倡议
 
@@ -114,7 +114,7 @@
 
 世界摔跤联合会（UWW）更新了12月的世界排名。根据该排名，古典式摔跤项目乌兹别克斯坦国家队成员阿利舍尔·加尼耶夫和艾特詹·哈尔马哈诺夫在各自重量级别中位居世界第一。
 
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2025/12/30/10/55/4ZWMeAT85bFrQMGfruMtJPlexbtdKQ1P_low.jpg?w=800&ssl=1&quality=75" alt="国际摔跤协会何时公布年度最佳摔跤运动员名单？"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F12%2F30%2F10%2F55%2F4ZWMeAT85bFrQMGfruMtJPlexbtdKQ1P_low.jpg&q=75" alt="国际摔跤协会何时公布年度最佳摔跤运动员名单？"></div>
 
 国际摔跤协会何时公布年度最佳摔跤运动员名单？
 
@@ -128,7 +128,7 @@
 
 在我国首都共和国奥林匹克和残奥会项目训练中心举行的20岁以下男子和女子手球乌兹别克斯坦锦标赛第四轮比赛中，冠军和获奖者已经产生。
 
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/09/26/10/16/in2eW0Lzj2cjobOuGz44OwWDHvGYoMjI_low.jpg?w=800&ssl=1&quality=75" alt="手球：乌兹别克斯坦锦标赛中，哪些球队处于领先地位？"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F26%2F10%2F16%2Fin2eW0Lzj2cjobOuGz44OwWDHvGYoMjI_low.jpg&q=75" alt="手球：乌兹别克斯坦锦标赛中，哪些球队处于领先地位？"></div>
 
 手球：乌兹别克斯坦锦标赛中，哪些球队处于领先地位？
 
@@ -142,7 +142,7 @@
 
 在铁尔梅兹市，乌兹别克斯坦共和国总检察长、乌兹别克斯坦体育摔跤协会主席尼格马蒂洛·尤尔多舍夫与土耳其摔跤联合会主席塔哈·阿克古尔签署了一份备忘录，旨在进一步发展两国在体育摔跤领域的合作，并巩固相互友好关系。
 
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/07/02/09/41/MImgSgdcbAytFEuAoew9M4ZLIw5LEtq7_low.jpg?w=800&ssl=1&quality=75" alt="乌兹别克斯坦摔跤队在埃里温赢得4枚奖牌"></div><p align="center"><em>乌兹别克斯坦摔跤队在埃里温赢得4枚奖牌</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F07%2F02%2F09%2F41%2FMImgSgdcbAytFEuAoew9M4ZLIw5LEtq7_low.jpg&q=75" alt="乌兹别克斯坦摔跤队在埃里温赢得4枚奖牌"></div><p align="center"><em>乌兹别克斯坦摔跤队在埃里温赢得4枚奖牌</em></p>
 
 > 原文出處：[乌兹别克斯坦与土耳其正在加强体育摔跤领域的合作](https://uza.uz/cn/posts/post_957855)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
 
@@ -154,7 +154,7 @@
 
 乌兹别克斯坦国际特级大师贾沃希尔·辛达罗夫夺得古典国际象棋世界王冠，在国际媒体空间引起巨大关注。特别是美国CNN、NBC News和《华尔街日报》等主流媒体，纷纷发表了关于我国同胞这一历史性壮举的分析文章。
 
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/files/2026/12/10/d70e53d487a5b31e09985f8e184bbe48_low.jpg?w=800&ssl=1&quality=75" alt="贾沃希尔·辛达罗夫夺得国际象棋王冠，成为第19位世界冠军"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F10%2Fd70e53d487a5b31e09985f8e184bbe48_low.jpg&q=75" alt="贾沃希尔·辛达罗夫夺得国际象棋王冠，成为第19位世界冠军"></div>
 
 贾沃希尔·辛达罗夫夺得国际象棋王冠，成为第19位世界冠军
 
@@ -168,7 +168,7 @@
 
 卡塔尔U-17世界杯正在进行中。众所周知，在半决赛阶段，西班牙和意大利国家队获胜并晋级决赛。
 
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/06/15/10/57/GUIWwcd3ETQWsWT3uHTSbUqxYiAUFt2b_low.jpg?w=800&ssl=1&quality=75" alt="安东尼·泰勒被指定为乌兹别克斯坦对阵哥伦比亚比赛的裁判"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F06%2F15%2F10%2F57%2FGUIWwcd3ETQWsWT3uHTSbUqxYiAUFt2b_low.jpg&q=75" alt="安东尼·泰勒被指定为乌兹别克斯坦对阵哥伦比亚比赛的裁判"></div>
 
 安东尼·泰勒被指定为乌兹别克斯坦对阵哥伦比亚比赛的裁判
 
@@ -182,7 +182,7 @@
 
 哈萨克斯坦共和国驻乌兹别克斯坦特命全权大使叶拉利·图格扎诺夫访问了最高会议参议院。
 
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/10/19/16/23/nc2l2BZ7m2y9PGu2slOaa9JgZTRefgHc_low.jpg?w=800&ssl=1&quality=75" alt="乌兹别克斯坦总统强调了进一步扩大与哈萨克斯坦多方面合作的重要性"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F10%2F19%2F16%2F23%2Fnc2l2BZ7m2y9PGu2slOaa9JgZTRefgHc_low.jpg&q=75" alt="乌兹别克斯坦总统强调了进一步扩大与哈萨克斯坦多方面合作的重要性"></div>
 
 乌兹别克斯坦总统强调了进一步扩大与哈萨克斯坦多方面合作的重要性
 
@@ -196,7 +196,7 @@
 
 中国汽车工业正在进一步巩固其在海外市场的地位。2026年，该国汽车出口首次超过1000万辆。这可能会加大对与更便宜电动汽车竞争的欧洲制造商的压力。
 
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/04/14/17/21/BzPFFMkpU9pKMvAFR7hu8EcHxbfCEF65_low.jpg?w=800&ssl=1&quality=75" alt="中国在世界汽车工业中处于领先地位"></div><p align="center"><em>中国在世界汽车工业中处于领先地位</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F04%2F14%2F17%2F21%2FBzPFFMkpU9pKMvAFR7hu8EcHxbfCEF65_low.jpg&q=75" alt="中国在世界汽车工业中处于领先地位"></div><p align="center"><em>中国在世界汽车工业中处于领先地位</em></p>
 
 > 原文出處：[1000万辆汽车：中国达到历史性里程碑](https://uza.uz/cn/posts/1000_957802)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
 
@@ -208,7 +208,7 @@
 
 美国总统唐纳德·特朗普家族的财富自2026年初以来减少近7亿美元，降至61亿美元。据“彭博亿万富翁指数”数据，这主要与媒体公司股价及与该家族相关的加密货币项目价值下跌有关。
 
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/08/11/15/13/FzSml2OJSx32UV4ZvrEHx9Q7BiMpRKsT_low.jpg?w=800&ssl=1&quality=75" alt="特朗普网页的首次曝光费用为每月10万美元"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F11%2F15%2F13%2FFzSml2OJSx32UV4ZvrEHx9Q7BiMpRKsT_low.jpg&q=75" alt="特朗普网页的首次曝光费用为每月10万美元"></div>
 
 特朗普网页的首次曝光费用为每月10万美元
 
@@ -222,7 +222,7 @@
 
 在波拿巴家族保存了两个多世纪的历史名剑在巴黎拍卖会上以数百万欧元成交。就这样，在拿破仑军事生涯中占有重要地位的这件武器转归新主人所有。
 
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/04/04/21/44/4cfGGCXJaawBJF8IkELJ93vjUwq84Kb6_low.jpg?w=800&ssl=1&quality=75" alt="伦敦历史上最贵的房子以3.5亿美元的价格售出"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F04%2F04%2F21%2F44%2F4cfGGCXJaawBJF8IkELJ93vjUwq84Kb6_low.jpg&q=75" alt="伦敦历史上最贵的房子以3.5亿美元的价格售出"></div>
 
 伦敦历史上最贵的房子以3.5亿美元的价格售出
 
@@ -236,7 +236,7 @@
 
 法国总统埃马纽埃尔·马克龙指出，已演变为技术革命的人工智能开启了战争的第五阶段。
 
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/04/18/19/18/M1vYTaiw5sahCZCnsOh1qnBbzpJK400c_low.jpg?w=800&ssl=1&quality=75" alt="人工智能的未来将在塔什干峰会上进行讨论"></div><p align="center"><em>人工智能的未来将在塔什干峰会上进行讨论</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F04%2F18%2F19%2F18%2FM1vYTaiw5sahCZCnsOh1qnBbzpJK400c_low.jpg&q=75" alt="人工智能的未来将在塔什干峰会上进行讨论"></div><p align="center"><em>人工智能的未来将在塔什干峰会上进行讨论</em></p>
 
 > 原文出處：[马克龙：人工智能开启了战争的新阶段，即第五代战争](https://uza.uz/cn/posts/post_957392)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
 
@@ -248,7 +248,7 @@
 
 美国中央情报局局长卡什·帕特尔秘密访问了俄罗斯。联邦调查局局长在莫斯科停留了一天多。据媒体报道，他还与俄罗斯联邦安全局负责人举行了会晤。Euronews此前报道称，帕特尔否认了有关他可能访问俄罗斯的消息。
 
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2022/03/15/09/37/EpDjKiHWOyLH5ouy0BVXW86pvUmm6j5s_low.JPG?w=800&ssl=1&quality=75" alt="美国对俄罗斯国防部门的代表实施制裁"></div><p align="center"><em>美国对俄罗斯国防部门的代表实施制裁</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2022%2F03%2F15%2F09%2F37%2FEpDjKiHWOyLH5ouy0BVXW86pvUmm6j5s_low.JPG&q=75" alt="美国对俄罗斯国防部门的代表实施制裁"></div><p align="center"><em>美国对俄罗斯国防部门的代表实施制裁</em></p>
 
 > 原文出處：[美国调查局局长抵达莫斯科](https://uza.uz/cn/posts/post_957454)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
 
@@ -260,7 +260,7 @@
 
 在中国上海举行的国际汽车联合会（FIA）年度大会会议上，确认了2027年将举行的赛事日程。
 
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2025/11/17/12/09/phfip4L3oJjUhikdAvX7pEIKx6bjidCV_low.jpg?w=800&ssl=1&quality=75" alt="塔什干将举办2025年国际马术联合会三项赛世界挑战赛"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F11%2F17%2F12%2F09%2Fphfip4L3oJjUhikdAvX7pEIKx6bjidCV_low.jpg&q=75" alt="塔什干将举办2025年国际马术联合会三项赛世界挑战赛"></div>
 
 塔什干将举办2025年国际马术联合会三项赛世界挑战赛
 
@@ -274,7 +274,7 @@
 
 在瑞士日内瓦联合国万国宫，2026年国际象棋世界冠军头衔争夺战中，我国同胞贾沃希尔·辛多罗夫与现任世界冠军古克什·多马拉朱之间这场历史性比赛的第8轮对局已载入史册。
 
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/files/2026/12/06/b02433dd483b3c96e94efa4dcd994929_low.jpg?w=800&ssl=1&quality=75" alt="辛多罗夫—古克什：在复杂对局中以一场相当于胜利的和棋收场"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F06%2Fb02433dd483b3c96e94efa4dcd994929_low.jpg&q=75" alt="辛多罗夫—古克什：在复杂对局中以一场相当于胜利的和棋收场"></div>
 
 辛多罗夫—古克什：在复杂对局中以一场相当于胜利的和棋收场
 
@@ -288,7 +288,7 @@
 
 卡塔尔知名刊物《海湾时报》刊登了一篇关于在塔什干举行的第31届“丝绸之路旅游”国际旅游博览会的文章。文章详细介绍了乌兹别克斯坦在世界旅游市场中的地位、该领域正在实施的广泛改革以及为外国投资者创造的机会。
 
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/01/16/15/22/0KaJyJciwzO1V7vCUZopdrl3TZqZMQna_low.jpg?w=800&ssl=1&quality=75" alt="乌兹别克斯坦跻身增长最快的旅游目的地之列"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F01%2F16%2F15%2F22%2F0KaJyJciwzO1V7vCUZopdrl3TZqZMQna_low.jpg&q=75" alt="乌兹别克斯坦跻身增长最快的旅游目的地之列"></div>
 
 乌兹别克斯坦跻身增长最快的旅游目的地之列
 
@@ -302,7 +302,7 @@
 
 众所周知，今年12月4日，企业家和实业家运动——乌兹别克斯坦自由民主党第二次代表大会上提出了将党更名为“新乌兹别克斯坦”的建议，该建议获得支持。
 
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2022/06/05/08/53/OeAsB4X5jB87E1EQEOyzv2DJkTeDZdkS_low.jpg?w=800&ssl=1&quality=75" alt="在乌兹别克斯坦自由民主党（UzLiDeP）结构中组织了 400 多场致力于宪法改革的活动"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2022%2F06%2F05%2F08%2F53%2FOeAsB4X5jB87E1EQEOyzv2DJkTeDZdkS_low.jpg&q=75" alt="在乌兹别克斯坦自由民主党（UzLiDeP）结构中组织了 400 多场致力于宪法改革的活动"></div>
 
 在乌兹别克斯坦自由民主党（UzLiDeP）结构中组织了 400 多场致力于宪法改革的活动
 
@@ -316,7 +316,7 @@
 
 据BBC报道，政府宣布自2027年5月26日起，禁止16岁以下儿童使用社交网络。
 
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/files/2026/12/04/7fb4e8b8a407169d6c6d8265d807dafb_low.jpg?w=800&ssl=1&quality=75" alt="英国呼吁企业转向新的网络防护系统"></div><p align="center"><em>英国呼吁企业转向新的网络防护系统</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F04%2F7fb4e8b8a407169d6c6d8265d807dafb_low.jpg&q=75" alt="英国呼吁企业转向新的网络防护系统"></div><p align="center"><em>英国呼吁企业转向新的网络防护系统</em></p>
 
 > 原文出處：[英国将禁止16岁以下儿童使用社交网络](https://uza.uz/cn/posts/16_954954)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
 
@@ -328,7 +328,7 @@
 
 世界跨文化对话论坛是一个旨在加强不同文化和宗教代表之间的相互尊重、信任与合作，并在共同价值观的基础上建设和平稳定未来的国际对话论坛。
 
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/08/26/08/30/1MxToWyAmvv1BMYQsEBFfaiYyPBDel7u_low.jpg?w=800&ssl=1&quality=75" alt="乌兹别克斯坦和阿塞拜疆——两个因共同历史和价值观而团结在一起的民族"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F26%2F08%2F30%2F1MxToWyAmvv1BMYQsEBFfaiYyPBDel7u_low.jpg&q=75" alt="乌兹别克斯坦和阿塞拜疆——两个因共同历史和价值观而团结在一起的民族"></div>
 
 乌兹别克斯坦和阿塞拜疆——两个因共同历史和价值观而团结在一起的民族
 
@@ -342,7 +342,7 @@
 
 乌兹别克斯坦伊斯兰文明中心在日内瓦联合国办事处展示了中亚的科学和精神遗产，以及旨在研究、保护和广泛推广这些遗产的现代项目。
 
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/08/14/12/42/EBYadIdVXfCLbtW5nogoBqcGvL3zi3d1_low.jpg?w=800&ssl=1&quality=75" alt="外国议员们对伊斯兰文明中心赞赏有加，该中心完美地融合了历史与现代"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F14%2F12%2F42%2FEBYadIdVXfCLbtW5nogoBqcGvL3zi3d1_low.jpg&q=75" alt="外国议员们对伊斯兰文明中心赞赏有加，该中心完美地融合了历史与现代"></div>
 
 外国议员们对伊斯兰文明中心赞赏有加，该中心完美地融合了历史与现代
 
@@ -356,7 +356,7 @@
 
 今天，11月15日，在墨西哥圣胡安-德洛斯拉戈斯市，有24个国家队伍参加的截肢者足球世界锦标赛开赛。
 
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2025/10/29/12/05/balZw6hA0QL4YNzEsPjc48p1KFYKDQZk_low.jpg?w=800&ssl=1&quality=75" alt="乌兹别克斯坦运动员参加2025年世界射击残疾人运动会世界杯"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F10%2F29%2F12%2F05%2FbalZw6hA0QL4YNzEsPjc48p1KFYKDQZk_low.jpg&q=75" alt="乌兹别克斯坦运动员参加2025年世界射击残疾人运动会世界杯"></div>
 
 乌兹别克斯坦运动员参加2025年世界射击残疾人运动会世界杯
 
@@ -370,7 +370,7 @@
 
 沙夫卡特·米尔济约耶夫总统召开会议，讨论苏尔汉河州社会经济发展问题。
 
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/09/24/15/43/eiYmVf1AFP4l0WqnqOgwlhynfG1wfrUu_low.jpg?w=800&ssl=1&quality=75" alt="在安集延，确保经济增长和人民福祉的优先任务已经确定"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F24%2F15%2F43%2FeiYmVf1AFP4l0WqnqOgwlhynfG1wfrUu_low.jpg&q=75" alt="在安集延，确保经济增长和人民福祉的优先任务已经确定"></div>
 
 在安集延，确保经济增长和人民福祉的优先任务已经确定
 
@@ -384,7 +384,7 @@
 
 1月23日，总统沙夫卡特·米尔济约耶夫主持会议，讨论2024年抵押贷款计划框架内工作成果以及2025年的计划。
 
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2025/01/23/16/47/tE3jxddv1RkGX7x8kPx2oJXag7iiXGW8_low.jpg?w=800&ssl=1&quality=75" alt="今年，预算中将拨出 15.5 万亿苏姆资源用于资助住房计划"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F01%2F23%2F16%2F47%2FtE3jxddv1RkGX7x8kPx2oJXag7iiXGW8_low.jpg&q=75" alt="今年，预算中将拨出 15.5 万亿苏姆资源用于资助住房计划"></div>
 
 今年，预算中将拨出 15.5 万亿苏姆资源用于资助住房计划
 
@@ -398,7 +398,7 @@
 
 根据国家统计委员会的数据，截至2026年1月1日，乌兹别克斯坦共和国的主要人口统计指标如下：
 
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/08/03/20/08/qmX8p687h2DuORGW111ho3jXJIOMIR4u_low.jpg?w=800&ssl=1&quality=75" alt="乌兹别克斯坦国内生产总值达到1072.7万亿苏姆"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F03%2F20%2F08%2FqmX8p687h2DuORGW111ho3jXJIOMIR4u_low.jpg&q=75" alt="乌兹别克斯坦国内生产总值达到1072.7万亿苏姆"></div>
 
 乌兹别克斯坦国内生产总值达到1072.7万亿苏姆
 
@@ -412,7 +412,7 @@
 
 自2025年6月1日起，乌兹别克斯坦共和国与中华人民共和国之间的免签证协议生效，允许两国公民免签证旅行，停留时间最长为30天。
 
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2021/12/17/09/51/SdXSer1vMGjkHRpmvtsWRJ0o2aCt7HQY_low.jpg?w=800&ssl=1&quality=75" alt="企业家可能被允许开展货币兑换服务"></div><p align="center"><em>企业家可能被允许开展货币兑换服务</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2021%2F12%2F17%2F09%2F51%2FSdXSer1vMGjkHRpmvtsWRJ0o2aCt7HQY_low.jpg&q=75" alt="企业家可能被允许开展货币兑换服务"></div><p align="center"><em>企业家可能被允许开展货币兑换服务</em></p>
 
 > 原文出處：[乌兹别克斯坦国家银行推出人民币兑换服务](https://uza.uz/cn/posts/_726499)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
 
@@ -424,7 +424,7 @@
 
 在水资源部举行的签约仪式标志着联合国开发计划署新的里程碑式项目“加强咸海地区水资源治理和应对气候变化的能力”正式启动。
 
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/04/22/19/33/egqj8wO8NN7fpOv0jkxN2FQI1bIWQFVr_low.jpg?w=800&ssl=1&quality=75" alt="乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫在拯救咸海国际基金会创始国元首理事会会议上的讲话"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F04%2F22%2F19%2F33%2Fegqj8wO8NN7fpOv0jkxN2FQI1bIWQFVr_low.jpg&q=75" alt="乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫在拯救咸海国际基金会创始国元首理事会会议上的讲话"></div>
 
 乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫在拯救咸海国际基金会创始国元首理事会会议上的讲话
 
@@ -436,7 +436,7 @@
 
 *2026-11-19 14:55｜Sherzod Isayev*
 
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/11/17/14/22/aHdc7YADD6Tbe8IwinNjFW3APZam21Gw_low.jpg?w=800&ssl=1&quality=75" alt="足球界新闻"></div><p align="center"><em>足球界新闻</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F17%2F14%2F22%2FaHdc7YADD6Tbe8IwinNjFW3APZam21Gw_low.jpg&q=75" alt="足球界新闻"></div><p align="center"><em>足球界新闻</em></p>
 
 > 原文出處：[乌兹别克斯坦和世界足球中的重要事件](https://uza.uz/cn/posts/_940877)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
 
@@ -446,7 +446,7 @@
 
 *2026-09-06*
 
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/files/2026/12/11/eb960ee3205e48e78ab9578d30fec050_low.jpg?w=800&ssl=1&quality=75" alt="乌兹别克斯坦总统授予苏曼特拉·查克拉巴蒂“劳动光荣”勋章"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F11%2Feb960ee3205e48e78ab9578d30fec050_low.jpg&q=75" alt="乌兹别克斯坦总统授予苏曼特拉·查克拉巴蒂“劳动光荣”勋章"></div>
 
 乌兹别克斯坦总统授予苏曼特拉·查克拉巴蒂“劳动光荣”勋章
 
@@ -460,7 +460,7 @@
 
 沙夫卡特·米尔济约耶夫向首任总统塑像敬献了花圈。
 
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2025/02/03/08/55/2FQPHJ480vIWGJJvbip8eGNCPs5J29ZK_low.jpg?w=800&ssl=1&quality=75" alt="每周摘要"></div><p align="center"><em>每周摘要</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F02%2F03%2F08%2F55%2F2FQPHJ480vIWGJJvbip8eGNCPs5J29ZK_low.jpg&q=75" alt="每周摘要"></div><p align="center"><em>每周摘要</em></p>
 
 > 原文出處：[一周详情](https://uza.uz/cn/posts/_904821)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
 
@@ -472,7 +472,7 @@
 
 独立为乌兹别克斯坦科学家融入世界科学、与外国科研中心建立联系、参与国际科研项目开辟了广阔的机遇。
 
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/10/25/15/53/oZI6JkhCeqG1DFzdbtsh6J13iFHCXQcq_low.jpg?w=800&ssl=1&quality=75" alt="在日内瓦联合国总部，中亚的科学和精神遗产得到了展示。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F10%2F25%2F15%2F53%2FoZI6JkhCeqG1DFzdbtsh6J13iFHCXQcq_low.jpg&q=75" alt="在日内瓦联合国总部，中亚的科学和精神遗产得到了展示。"></div>
 
 在日内瓦联合国总部，中亚的科学和精神遗产得到了展示。
 
@@ -486,7 +486,7 @@
 
 《国际新闻》节目详细介绍了世界信息领域的最新新闻。
 
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/08/18/13/41/3ng5BXPadqqDLfgwfspf0DZskgMO4Gg0_low.png?w=800&ssl=1&quality=75" alt="美国和日本计划建造世界上最深的海底矿井"></div><p align="center"><em>美国和日本计划建造世界上最深的海底矿井</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F18%2F13%2F41%2F3ng5BXPadqqDLfgwfspf0DZskgMO4Gg0_low.png&q=75" alt="美国和日本计划建造世界上最深的海底矿井"></div><p align="center"><em>美国和日本计划建造世界上最深的海底矿井</em></p>
 
 > 原文出處：[厄尔布鲁士山八名登山者失踪；美国和日本计划建造世界最深海底矿——外媒新闻](https://uza.uz/cn/posts/_896818)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
 
@@ -498,8 +498,168 @@
 
 第五届国际环境大会以“青年——未来的创造者！”为主题，在卡什卡达里亚州沙赫里萨布兹区洛钦儿童健康营举行。
 
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/11/13/08/32/Aa4cLODQLiqBWiQobxDgq1Zehr4imRM7_low.jpg?w=800&ssl=1&quality=75" alt="迈向绿色发展：乌兹别克斯坦在气候稳定道路上的倡议"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F13%2F08%2F32%2FAa4cLODQLiqBWiQobxDgq1Zehr4imRM7_low.jpg&q=75" alt="迈向绿色发展：乌兹别克斯坦在气候稳定道路上的倡议"></div>
 
 迈向绿色发展：乌兹别克斯坦在气候稳定道路上的倡议
 
 > 原文出處：[青年携手解决环境问题](https://uza.uz/cn/posts/_894566)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 确定了深化农业改革和提高经济效率的新任务
+
+*2026-12-07 17:00｜Sherzod Isayev*
+
+总统沙夫卡特·米尔济约耶夫在农业工作者日之际，与农业和水利部门代表举行了会晤。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F25%2F20%2F04%2FZ4vxY30ceICbHv4o0XWPVruKJrBMtofg_low.jpg&q=75" alt="审议了提高畜牧业生产率和改善饲料保障的措施"></div>
+
+审议了提高畜牧业生产率和改善饲料保障的措施
+
+> 原文出處：[确定了深化农业改革和提高经济效率的新任务](https://uza.uz/cn/posts/post_953750)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### “知识分子强大而活跃的民族，必然强大”——总统
+
+*2026-12-02 15:25｜Sherzod Isayev*
+
+总统沙夫卡特·米尔济约耶夫正在与乌兹别克斯坦知识分子理事会举行会晤。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F01%2F15%2F19%2F40%2Flb3m7MXCBuTOPvNjRHHKJILjUzEs1v3d_low.jpg&q=75" alt="现在是时候选拔真正爱国的外交官，他们将在国际上坚定捍卫乌兹别克斯坦的利益——总统"></div>
+
+现在是时候选拔真正爱国的外交官，他们将在国际上坚定捍卫乌兹别克斯坦的利益——总统
+
+> 原文出處：[“知识分子强大而活跃的民族，必然强大”——总统](https://uza.uz/cn/posts/post_948800)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 总统视察了道路管理领域新的科研实践中心
+
+*2026-11-27 14:45｜Sherzod Isayev*
+
+11月27日，总统沙夫卡特·米尔济约耶夫视察了公路委员会科研实践中心，了解了该机构的活动及这里创造的条件。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F12%2F30%2F15%2F22%2F0Nf8Qn71zTDV3fBlZej7VTWrlTfzGB50_low.jpg&q=75" alt="我们的总统参观了建设、住房和公共服务部的新大楼"></div>
+
+我们的总统参观了建设、住房和公共服务部的新大楼
+
+> 原文出處：[总统视察了道路管理领域新的科研实践中心](https://uza.uz/cn/posts/_945581)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 审议了“乌兹国家银行”支持经济行业和创业的融资计划
+
+*2026-11-26 23:55｜Sherzod Isayev*
+
+向总统沙夫卡特·米尔济约耶夫通报了“乌兹国家银行”股份公司正在开展的工作及今后的优先任务。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F25%2F18%2F57%2F14RFujBu3UdpI52gFEJ7O4WesaCcI3tT_low.jpg&q=75" alt="确定了发展创业和提高居民收入的优先任务"></div><p align="center"><em>确定了发展创业和提高居民收入的优先任务</em></p>
+
+> 原文出處：[审议了“乌兹国家银行”支持经济行业和创业的融资计划](https://uza.uz/cn/posts/_945325)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 讨论了充分释放旅游潜力和保护文化遗产对象的优先任务
+
+*2026-11-26 20:15｜Sherzod Isayev*
+
+总统沙夫卡特·米尔济约耶夫听取了旅游业正在开展的工作、今后优先任务以及布哈拉州大型项目的情况介绍。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F01%2F15%2F16%2F48%2FnHB2Xoo6w5TiMc0dFh2LRc650fjFjRxC_low.jpg&q=75" alt="会议讨论了旅游和文化领域的相关问题"></div><p align="center"><em>会议讨论了旅游和文化领域的相关问题</em></p>
+
+> 原文出處：[讨论了充分释放旅游潜力和保护文化遗产对象的优先任务](https://uza.uz/cn/posts/_945336)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 审议了落实与阿曼、约旦和土耳其达成的协议的措施
+
+*2026-11-25 22:00｜Sherzod Isayev*
+
+总统沙夫卡特·米尔济约耶夫就落实外访成果中达成的协议以及筹备2027年在国内举办大型国际活动的问题召开了会议。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F18%2F11%2F11%2FxvaT6VzvbJSq4XjS9ojhIKrH4k8lSC34_low.jpg&q=75" alt="乌兹别克斯坦—阿曼战略伙伴关系：迈向新的经济机遇与可持续发展的重要一步"></div>
+
+乌兹别克斯坦—阿曼战略伙伴关系：迈向新的经济机遇与可持续发展的重要一步
+
+> 原文出處：[审议了落实与阿曼、约旦和土耳其达成的协议的措施](https://uza.uz/cn/posts/_944656)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 审议了提高畜牧业生产率和改善饲料保障的措施
+
+*2026-11-25 20:35｜Sherzod Isayev*
+
+总统沙夫卡特·米尔济约耶夫听取了关于综合发展畜牧业饲料基地措施的介绍。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F04%2F08%2F20%2F57%2FZ75lqxQajv045RxbfQhbi4aa4kZkZRxx_low.jpg&q=75" alt="在塔什干地区，与会者讨论了改革的有效性和优先事项"></div>
+
+在塔什干地区，与会者讨论了改革的有效性和优先事项
+
+> 原文出處：[审议了提高畜牧业生产率和改善饲料保障的措施](https://uza.uz/cn/posts/_944653)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 确定了发展创业和提高居民收入的优先任务
+
+*2026-11-25 19:55｜Sherzod Isayev*
+
+总统沙夫卡特·米尔济约耶夫听取了关于深化创业发展和保障居民就业领域改革的介绍。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F26%2F23%2F38%2F2siJWMZghmetVvNt8ywqM5otB3FCTOvX_low.jpg&q=75" alt="审议了“乌兹国家银行”支持经济行业和创业的融资计划"></div>
+
+审议了“乌兹国家银行”支持经济行业和创业的融资计划
+
+> 原文出處：[确定了发展创业和提高居民收入的优先任务](https://uza.uz/cn/posts/_944661)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 乌兹别克斯坦总统对约旦的国事访问结束
+
+*2026-11-24 22:05｜Sherzod Isayev*
+
+乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫对约旦哈希姆王国的国事访问已结束。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F24%2F18%2F17%2FpK1Cly5EWypeih3D803khrAz9OnHJQIb_low.jpg&q=75" alt="乌兹别克斯坦与约旦的关系将提升到新阶段"></div><p align="center"><em>乌兹别克斯坦与约旦的关系将提升到新阶段</em></p>
+
+> 原文出處：[乌兹别克斯坦总统对约旦的国事访问结束](https://uza.uz/cn/posts/_944434)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 我国领导人参观了“乌兹别克斯坦—约旦”展览
+
+*2026-11-24 19:50｜Sherzod Isayev*
+
+在对约旦进行国事访问框架内，乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫参观了在安曼举办的“乌兹别克斯坦—约旦”展览。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F24%2F18%2F17%2FpK1Cly5EWypeih3D803khrAz9OnHJQIb_low.jpg&q=75" alt="乌兹别克斯坦与约旦的关系将提升到新阶段"></div><p align="center"><em>乌兹别克斯坦与约旦的关系将提升到新阶段</em></p>
+
+> 原文出處：[我国领导人参观了“乌兹别克斯坦—约旦”展览](https://uza.uz/cn/posts/_943841)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 乌兹别克斯坦与约旦的关系将提升到新阶段
+
+*2026-11-24 18:36｜Sherzod Isayev*
+
+乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫与约旦哈希姆王国国王阿卜杜拉二世·本·侯赛因在安曼“侯赛尼耶宫”举行了扩大范围会谈。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F24%2F17%2F23%2F8SxFIngLChZEk4OlqHm0V7qq7HxWgg35_low.jpg&q=75" alt="乌兹别克斯坦总统与约旦国王举行小范围会晤，并获授最高国家奖章"></div>
+
+乌兹别克斯坦总统与约旦国王举行小范围会晤，并获授最高国家奖章
+
+> 原文出處：[乌兹别克斯坦与约旦的关系将提升到新阶段](https://uza.uz/cn/posts/_943781)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 将扩大欧洲和中亚国家在保障性别平等方面的工作
+
+*2026-12-02 12:11｜Sherzod Isayev*
+
+参议院与联合国妇女署合作，在联合国妇女地位委员会第71届会议筹备框架内举行了一场在线次区域活动。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F25%2F09%2F11%2FKSkCGJ7WFgIGlZxCpijC6typbwAwyIky_low.jpg&q=75" alt="联合国妇女署驻乌兹别克斯坦办事处的设立，将国际合作提升到了一个新的水平"></div>
+
+联合国妇女署驻乌兹别克斯坦办事处的设立，将国际合作提升到了一个新的水平
+
+> 原文出處：[将扩大欧洲和中亚国家在保障性别平等方面的工作](https://uza.uz/cn/posts/post_948478)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準

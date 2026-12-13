@@ -1,3 +1,39 @@
+### Zelenskyy urges allies not to embrace Russia as attacks continue
+
+*2026-12-13 13:55*
+
+On the eve of the G20 summit in Miami, Ukraine's Volodymyr Zelenskyy has called on allies not to overlook Moscow's continued attacks on Ukraine. He also urged them to remember that Russia started the war.
+
+標籤：News
+
+> 原文出處：[Zelenskyy urges allies not to embrace Russia as attacks continue](https://www.dw.com/en/zelenskyy-urges-allies-not-to-embrace-russia-as-attacks-continue/a-80212564?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Pope Leo XIV appoints 7 new cardinals in first papal picks
+
+*2026-12-13 13:24*
+
+The group of new cardinals include the archbishops of New York, Paris and London. The appointments mark the first expansion of the College of Cardinals under his papacy.
+
+標籤：News
+
+> 原文出處：[Pope Leo XIV appoints 7 new cardinals in first papal picks](https://www.dw.com/en/pope-leo-xiv-appoints-7-new-cardinals-in-first-papal-picks/a-80212320?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### France's hard left hails Greens' backing of Melenchon for president
+
+*2026-12-13 11:59*
+
+The backing from France's Greens gives hard-left politician Jean-Luc Melenchon a boost in his bid to reach next year's presidential runoff. Far-right leader Marine Le Pen is currently topping the polls.
+
+標籤：News
+
+> 原文出處：[France's hard left hails Greens' backing of Melenchon for president](https://www.dw.com/en/france-s-hard-left-hails-greens-backing-of-melenchon-for-president/a-80212184?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Trump plays down reports of possible US military action against Cuba
 
 *2026-12-13 09:19*
@@ -26,7 +62,7 @@ As Serbia begins three days of mourning for victims, criminal prosecutors are lo
 
 *2026-12-13 08:27*
 
-Mass nationwide protests have taken place in response to Saxony-Anhalt's election of a far-right premier on Tuesday. The number of mpox infections in Germany is on the rise again. DW has more.
+Mass nationwide protests have taken place in response to the Saxony-Anhalt legislature's election of a far-right state premier on Tuesday. The number of mpox infections in Germany is on the rise again. DW has more.
 
 標籤：News
 
@@ -199,18 +235,6 @@ Indian men tend to migrate to Gulf countries, while women often choose the West,
 標籤：World
 
 > 原文出處：[Why Indian men and women migrate to different places](https://www.dw.com/en/why-indian-men-and-women-migrate-to-different-places/a-80202034?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Japan: Fans of Punch gather at zoo to mourn his death
-
-*2026-12-12 15:49*
-
-Hundreds gathered to pay tribute to the young macaque, who touched many around the world with his inseparable orangutan plushie. The news of his death prompted widespread grief in Japan and beyond.
-
-標籤：News
-
-> 原文出處：[Japan: Fans of Punch gather at zoo to mourn his death](https://www.dw.com/en/japan-fans-of-punch-gather-at-zoo-to-mourn-his-death/a-80208832?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -571,27 +595,3 @@ Steeplechaser Frehiwot Gesese has died at the age of 20 with her husband a suspe
 標籤：Sports
 
 > 原文出處：[Ethiopian athlete, 20, dies with husband named as suspect](https://www.dw.com/en/ethiopian-athlete-20-dies-with-husband-named-as-suspect/a-80166772?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Germany's AfD becomes first far-right party to lead a state since WWII
-
-*2026-12-08 12:07*
-
-In the second round of voting, Ulrich Siegmund became Germany's first far-right state premier since the Nazis were defeated in 1945. Follow DW.
-
-標籤：News
-
-> 原文出處：[Germany's AfD becomes first far-right party to lead a state since WWII](https://www.dw.com/en/germany-s-afd-becomes-first-far-right-party-to-lead-a-state-since-wwii/live-80147209?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Who is Ulrich Siegmund, Germany's first AfD premier?
-
-*2026-12-08 11:35*
-
-Ulrich Siegmund has become the first Alternative for Germany (AfD) politician to gain real political power. In Saxony-Anhalt, he will now set out to change the course of the state. Here's how he got there.
-
-標籤：Germany
-
-> 原文出處：[Who is Ulrich Siegmund, Germany's first AfD premier?](https://www.dw.com/en/who-is-ulrich-siegmund-germany-s-first-afd-premier/a-80164823?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
