@@ -52,13 +52,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0353_05_link_01-copy.jpg&q=75" alt="維園刺警案｜受襲警向施襲者索償 獲判逾66萬元賠償 官：被告惡毒、傷警自尊"></div>
 
-<p align="center"><em>維園刺警案｜受襲警向施襲者索償 獲判逾66萬元賠償 官：被告惡毒、傷警自尊</em></p>
-
 總督察涉醫院醉酒行為不檢 上訴得直 官：警員不禮貌挑釁 上訴人反應可理解
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0353_06_link_01-copy.jpg&q=75" alt="總督察涉醫院醉酒行為不檢 上訴得直 官：警員不禮貌挑釁 上訴人反應可理解"></div>
-
-<p align="center"><em>總督察涉醫院醉酒行為不檢 上訴得直 官：警員不禮貌挑釁 上訴人反應可理解</em></p>
 
 石牆花遭票控未交公司文件 代表指已申結業但未獲批 官接納非牟利性質罰6500元
 

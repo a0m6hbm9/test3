@@ -8,8 +8,6 @@ FS vows financial support for blueprint policies
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881349_1_20261213150522.jpg&q=75" alt="Paul Chan says Hong Kong must manage its finances prudently. Photo courtesy of Paul Chan’s blog"></div>
 
-<p align="center"><em>Paul Chan says Hong Kong must manage its finances prudently. Photo courtesy of Paul Chan’s blog</em></p>
-
 Paul Chan says Hong Kong must manage its finances prudently. Photo courtesy of Paul Chan’s blog
 
 Financial Secretary Paul Chan on Sunday said the public consultation for the 2027-28 Budget has started. Writing in his weekly blog, Chan said the government would make sure that policies set out in the city's first five-year plan and the Policy Address are matched with corresponding financial resources. The Budget, to be delivered on February 24, would invest in infrastructure and industries to boost long-term competitiveness, while also addressing livelihood needs such as healthcare, education and social services, he said. Chan said technological change was driving industrial transformation, changing every aspect of life. The government would think about how to use public resources precisely and promote technological innovation to facilitate people’s daily lives and create better job opportunities, he said. The finance chief said the national 15th Five-Year Plan and the city’s five-year blueprint had offered important guidance to the preparation of the Budget. The Central Economic Work Conference held in Beijing earlier had also provided the city with the latest national-level development direction of boosting domestic demand and employment, which is of great significance to the SAR’s high-quality development, he added. Chan noted that Hong Kong’s economy had expanded by 5.1 percent year-on-year in the first three quarters, and growth for the year as a whole is expected to be the fastest in five years. However, he said the pace and extent of growth vary across sectors, with some industries facing rising costs and keener competition. He added that the rapid growth of AI had also brought new opportunities as well as challenges to the job market. Against this backdrop, authorities should consider how to assist various sectors in transforming and seizing business opportunities, enabling more small and medium-sized enterprises to make good use of AI and digital tools, and strengthening support for the working population, Chan said. He went on to say that Hong Kong must manage its finances prudently given a complex and volatile external environment.
@@ -27,8 +25,6 @@ One dead, one rescued after construction accident
 2026-12-13 HKT 14:25
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881343_1_20261213135736.jpg&q=75" alt="Emergency personnel conduct rescue work at the Cheung Sha Wan construction site. Photo: RTHK"></div>
-
-<p align="center"><em>Emergency personnel conduct rescue work at the Cheung Sha Wan construction site. Photo: RTHK</em></p>
 
 Emergency personnel conduct rescue work at the Cheung Sha Wan construction site. Photo: RTHK
 
@@ -48,12 +44,6 @@ Officials pay tribute to Nanjing Massacre victims
 
 2026-12-13 HKT 12:26
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881335_1_20261213114536.jpg&q=75" alt="John Lee and officials attended the ceremony to mourn the victims of the Nanjing Massacre. Photo: RTHK"></div>
-
-<p align="center"><em>John Lee and officials attended the ceremony to mourn the victims of the Nanjing Massacre. Photo: RTHK</em></p>
-
-John Lee and officials attended the ceremony to mourn the victims of the Nanjing Massacre. Photo: RTHK
-
 Chief Executive John Lee attended a ceremony on Sunday to commemorate the Nanjing Massacre National Memorial Day at the Central Government Offices. The ceremony began at 10am with the playing of the national anthem, followed by two minutes of silence. During the ceremony, Lee laid a wreath, led participants in a bow of respect to the victims, and signed a memorial book. Those in attendance included the director of Beijing's liaison office in Hong Kong, Zhou Ji, former chief executives Donald Tsang and Carrie Lam, senior government officials, Executive Council members and lawmakers. In a social media post, Lee said the SAR government would continue to promote patriotic education so that the younger generation could remember history, carry forward national spirits and cherish the hard-won peace. On the mainland, a national memorial ceremony for the victims of the massacre was held at the Memorial Hall of the Victims in Nanjing Massacre by Japanese Invaders in Nanjing on Sunday morning. During the ceremony, the national flag was lowered to half-mast and wreaths were laid to pay tribute to the victims.
 
 Edited by Tony Sabine
@@ -71,8 +61,6 @@ HKIRC to launch real-time cyber threat alerts
 2026-12-13 HKT 12:18
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881334_1_20261213113340.jpg&q=75" alt="Secretary for Innovation, Technology and Industry Sun Dong says the new initiative will immediately alert enterprises once an hack attack was spotted. File Photo: RTHK"></div>
-
-<p align="center"><em>Secretary for Innovation, Technology and Industry Sun Dong says the new initiative will immediately alert enterprises once an hack attack was spotted. File Photo: RTHK</em></p>
 
 Secretary for Innovation, Technology and Industry Sun Dong says the new initiative will immediately alert enterprises once an hack attack was spotted. File Photo: RTHK
 
@@ -94,8 +82,6 @@ Vance declares 'era of globalisation is over'
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881332_1_20261213113010.jpg&q=75" alt="In a speech to US executives from some of America&#x27;s biggest companies, JD Vance said the era of unfettered global trade was drawing to a close. Photo: Reuters"></div>
 
-<p align="center"><em>In a speech to US executives from some of America&#x27;s biggest companies, JD Vance said the era of unfettered global trade was drawing to a close. Photo: Reuters</em></p>
-
 In a speech to US executives from some of America's biggest companies, JD Vance said the era of unfettered global trade was drawing to a close. Photo: Reuters
 
 US Vice President JD Vance proclaimed the end of globalism in an address to American industry executives in Florida on Saturday ahead of next week's G20 leaders summit, and said companies needed to better reward employees or face revolt. Vance, 42, who has sought to position himself as US President Donald Trump's successor, emphasised the need for a new brand of economic populism, urging companies to offer workers perks such as stock ownership as artificial intelligence encroaches on jobs. "So let me say it loud and clear today: The era of globalism is over," Vance told the G20 Business Roundtable event on the sidelines of a meeting of leaders from the world's biggest economies. Vance this month offered his clearest vision yet for a possible 2028 presidential campaign, while saying the Republican Party and administration have not done enough to address voters' economic frustrations, corporations also must do more on that front, he said on Saturday. "Either industry leaders, like all of you, will allow your countrymen to share in the prosperity they helped you create, or we're going to get socialism," Vance said. "I think that is really the path before us ... make sure the economy produces enough good jobs, enough steady hours, enough good benefits, and enough pay increases so that every American who works hard and plays by the rules can support a family." He urged executives to give employees a stake in their companies' success by offering them equity. "Make sure the executives aren't the only ones getting stock," he said. "Give ownership to the workers on the line, at the counter, to the guys driving the trucks." The Business Roundtable did not respond to a request for comment. During remarks at the event at Trump's golf club near Miami, Vance invoked former US president Ronald Reagan, whom Republicans revere for his stance against big government and espousal of conservative values, while drawing a line to Trump and himself. Even Democrats have moved closer to Reagan's vision, Vance said, citing former president Bill Clinton's 1996 statement that "the era of big government is over." The vice president pointed to some Democrats' support for moves to bring manufacturing back to the US. "And virtually no member of Congress will stand up and celebrate an offshored factory as the efficient relocation of capital that benefits us all," he said, adding that Trump's "Make America Great Again" initiatives have won the day. Immediately after last month's midterm elections in which Democrats made big gains, Vance identified war with Iran as the main cause of Republican losses. He has since shifted his messaging to focus on economic issues behind voter discontent. Vance has not said he will run for president in 2028, but polls indicate he is a frontrunner among possible Republican candidates, along with Secretary of State Marco Rubio, a Florida native who has strong support among Latinos. In recent remarks, and again on Saturday, Vance has seized on concern about unregulated AI and high healthcare costs. As technology continues to improve companies' output, employees must not be left behind, he said. "If that boom in productivity isn't accompanied by an increase in workers' wages, then we will have built the most productive economy in the history of the world, and the angriest population in the world to go along with it," he said. "That is a dangerous combination, my friends." (Reuters)
@@ -115,8 +101,6 @@ Canada, India agree to slash or eliminate most tariffs
 2026-12-13 HKT 11:22
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881331_1_20261213112240.jpg&q=75" alt="Canadian Prime Minister Mark Carney hailed the agreement with India as one of the most significant ever for Canada. Photo: Reuters"></div>
-
-<p align="center"><em>Canadian Prime Minister Mark Carney hailed the agreement with India as one of the most significant ever for Canada. Photo: Reuters</em></p>
 
 Canadian Prime Minister Mark Carney hailed the agreement with India as one of the most significant ever for Canada. Photo: Reuters
 
@@ -138,8 +122,6 @@ Thousands rally against AfD party's rise to power
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881320_1_20261213091200.jpg&q=75" alt="Demonstrators at Brandenburg Gate in Berlin protest against the Alternative for Germany party. Photo: Reuters"></div>
 
-<p align="center"><em>Demonstrators at Brandenburg Gate in Berlin protest against the Alternative for Germany party. Photo: Reuters</em></p>
-
 Demonstrators at Brandenburg Gate in Berlin protest against the Alternative for Germany party. Photo: Reuters
 
 Tens of thousands of Germans protested nationwide on Saturday against the far right, days after it took power for the first time since World War II by winning control of the Saxony-Anhalt state government. The anti-immigration Alternative for Germany (AfD) took charge on Tuesday in the small eastern state, with its rising star Ulrich Siegmund securing the premiership three months after the party won regional elections. At the Brandenburg Gate in Berlin, protester Anna-Katharina Heuschen said she had cried for her one-year-old son's future when Siegmund clinched power for the AfD by winning a state parliament vote to become premier. Her son "is going to grow up in this society... and I want him to have a future worth living", Heuschen told AFP. The far-right victory deals a blow to conservative Chancellor Friedrich Merz, and is a political earthquake for a country that has long sought to atone for the atrocities of the Nazi era. "Germany was never fully de-Nazified," Heuschen said. "Fascism remains deeply embedded in some people's minds." Police said more than 20,000 people had protested in Hamburg and 8,000 in Berlin. Organisers said 130,000 people had joined protests in more than 40 cities across the country, including massive demonstrations in Munich, Duesseldorf and Leipzig. Siegmund has vowed to wage a "remigration offensive", launch "citizen patrols" to back the police, revise the school history curriculum to de-emphasise the Third Reich era and end funding for public media. Protester Martina Gaffron, whose grandfather was sent to a concentration camp during the war, said she was "nauseated" by Siegmund's win. Clutching a poster with a quote from Hannah Arendt — the German-born philosopher who fled the Nazis and later analysed the workings of totalitarianism — demonstrator Martin Hanke called the political situation "very dangerous" and said he was "sad" there were not more protesters in Berlin. Protest organisers called on the government to ban the AfD. But Merz has voiced scepticism about such a measure, saying he is waiting for the outcome of an AfD court case challenging the domestic intelligence service's designation of the party in Saxony-Anhalt as a "right-wing extremist" organisation. (AFP)
@@ -160,8 +142,6 @@ Fundraising drive, rallies for family of slain chef
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881316_1_20261213075659.jpg&q=75" alt="Police stand guard near a memorial for Liang Jiecai on the Fort Hamilton Parkway subway platform. File photo: Reuters"></div>
 
-<p align="center"><em>Police stand guard near a memorial for Liang Jiecai on the Fort Hamilton Parkway subway platform. File photo: Reuters</em></p>
-
 Police stand guard near a memorial for Liang Jiecai on the Fort Hamilton Parkway subway platform. File photo: Reuters
 
 An online fundraiser for the family of Chinese chef Liang "Jacky" Jiecai, whose violent killing on the New York subway has sparked protests and international outrage, topped US$12 million on Saturday. The 42-year-old died on December 4, days after a brutal beating on a subway platform that was caught on video. Two boys, aged 13 and 17, have been charged with murder, while a 15-year-old girl faces lesser charges. A man identifying himself as Liang's cousin has set up a GoFundMe campaign to cover the slain chef's medical expenses, support his family, and help them travel from China to New York for his funeral. "Jacky was a hardworking chef, a loving father, a devoted husband, and a responsible son," said Jiming "Jimmy" Wu. He said that Jacky's 75-year-old mother, 11-year-old son and other relatives had been unable to visit him in hospital from China. "Our family urgently needs support to help his mother, son, and immediate relatives travel to New York to say their final goodbyes, while ensuring his household is cared for during this heartbreaking time," he said. Highlighting the widespread shock at the killing, the fundraiser as of Saturday afternoon had received US$12.2 million from nearly 160,000 donations. Publicly identified donors have included skiing star Eileen Gu and cryptocurrency entrepreneur Justin Sun. GoFundMe told The Washington Post that the fundraiser was among its 10 largest in history. Rallies have taken place across the country since last weekend to demand justice for Jacky and express outrage at violence against Asian Americans. Some members of his family who have arrived in New York are due to take part in a protest Saturday. Marches are also planned in dozens of cities, from Los Angeles to Toronto. The younger boy charged with Liang's murder, who was 12 at the time of the attack, has denied the charges through his lawyer. If found guilty, he could face an initial period of detention of 18 months because of his age, but the city could apply to have it extended. US President Donald Trump, who has repeatedly lashed out at the sentencing guidelines, called again on Saturday for them to be changed, reiterating his belief that the boy would always be a danger to the public. "No matter what is done with him, he will always be a 'ticking time bomb,'" he wrote on Truth Social. (AFP)
@@ -181,8 +161,6 @@ Man City, Liverpool stumble in pursuit of Arsenal
 2026-12-13 HKT 07:47
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881315_1_20261213074715.jpg&q=75" alt="Manchester City&#x27;s Erling Haaland shoots at goal at the Etihad Stadium. Photo: Reuters"></div>
-
-<p align="center"><em>Manchester City&#x27;s Erling Haaland shoots at goal at the Etihad Stadium. Photo: Reuters</em></p>
 
 Manchester City's Erling Haaland shoots at goal at the Etihad Stadium. Photo: Reuters
 
@@ -206,8 +184,6 @@ Malaysian railway rolls in new link for Belt and Road
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881280_1_20261212165702.jpg&q=75" alt="The East Coast Rail Link connects the east and west coasts of peninsula Malaysia. Photo: Reuters"></div>
 
-<p align="center"><em>The East Coast Rail Link connects the east and west coasts of peninsula Malaysia. Photo: Reuters</em></p>
-
 The East Coast Rail Link connects the east and west coasts of peninsula Malaysia. Photo: Reuters
 
 After a decade in the making, Malaysia's China-backed, US$18 billion railway began operations on Saturday, in a milestone for Beijing's Belt and Road Initiative. The 665-kilometre East Coast Rail Link (ECRL) project, connecting northeastern Malaysia to the Strait of Malacca, was scrapped in 2018 by then-prime minister Mahathir Mohamad but was revived a year later. Malaysia estimates total costs of around 75 billion ringgit, including about 50 billion ringgit for construction. Prime Minister Anwar Ibrahim said on Saturday that the rail link is a significant project, not only for Malaysia but also for the Asean region and Asia. "We are not merely talking about a single project, the ECRL. We are talking about maintaining and further strengthening bilateral relations, particularly as we face an uncertain political environment and increasingly heated geopolitical tensions," he said. National People's Congress Standing Committee vice chairman Xiao Jie, said the rail link would create economic opportunities and improve the lives of residents. Built by China Communications Construction, the link connects Port Klang on the west coast with Kota Bharu in the northeastern state of Kelantan. Initial services will run between Gombak, near Kuala Lumpur, and Kota Bharu, cutting travel time between the cities to about four hours, compared to seven by road. The link is expected to carry 1.4 million passengers annually from 2027, according to project owner Malaysia Rail Link. In October, Anwar said Malaysia and China had agreed to extend the railway to the Thai border, potentially connecting it to other China-backed rail projects in the region. Premier Li Qiang said in 2024 the move could help realise a proposed pan-Asia railway from Kunming to Singapore. (Reuters)
@@ -225,8 +201,6 @@ Death toll rises, injuries top 1700 after Serbia blast
 2026-12-12 HKT 21:14
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881301_1_20261212211426.jpg&q=75" alt="Smoke and fire rise from the site of the explosion at an area housing a chemical industrial compound in Baric, Belgrade, Serbia. Photo: Reuters"></div>
-
-<p align="center"><em>Smoke and fire rise from the site of the explosion at an area housing a chemical industrial compound in Baric, Belgrade, Serbia. Photo: Reuters</em></p>
 
 Smoke and fire rise from the site of the explosion at an area housing a chemical industrial compound in Baric, Belgrade, Serbia. Photo: Reuters
 
@@ -266,8 +240,6 @@ Israel strikes in Gaza kill pregnant woman, 3 others
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881294_1_20261212194218.jpg&q=75" alt="Palestinian boys stand on a front-end loader as Palestinians search for missing people beneath the rubble in Gaza. Photo: Reuters"></div>
 
-<p align="center"><em>Palestinian boys stand on a front-end loader as Palestinians search for missing people beneath the rubble in Gaza. Photo: Reuters</em></p>
-
 Palestinian boys stand on a front-end loader as Palestinians search for missing people beneath the rubble in Gaza. Photo: Reuters
 
 Israeli strikes in Gaza on Saturday killed four people including a man and his pregnant wife, the territory's civil defence agency said. When asked by AFP, the Israeli military confirmed "strikes targeting military operatives" in both areas, without immediately providing further details. The strikes came on Gadi Eisenkot's second full day as Israel's new prime minister, with the former military chief promising changes from predecessor Benjamin Netanyahu, but vowing to keep up strikes on Gaza to destroy Hamas's capabilities. Israeli strikes on Friday killed 11 people including a young girl in the war-shattered Palestinian territory, according to the civil defence agency, which provides rescue services. In the early hours of Saturday, the civil defence said a man and his pregnant wife were killed and three people were injured in Israeli bombardment on a tent for displaced people west of Khan Yunis in southern Gaza. Nearby Nasser Hospital confirmed receiving the bodies of a man and his pregnant wife, both in their 30s. It said the deceased woman underwent surgery, after which her baby was placed in an incubator. Another Israeli airstrike near an intersection in central Gaza City killed two people and injured several others, the civil defence said. Civil defence spokesman Mahmoud Bassal said at least 15 people had been killed since dawn on Friday. "The escalation of Israeli aggression continues, despite expectations that it might subside particularly following the departure of Netanyahu and the formation of a new government," he said. More than 1,720 Palestinians have been killed in Gaza since the ceasefire, according to an AFP tally based on Gaza's health ministry, whose figures are considered reliable by the United Nations. The Israeli military said it had killed on Friday an Islamic Jihad commander "who was presented as a basketball player in the national Palestinian team". Musa's death brought the number of people killed from Palestinian sporting, youth and scouting movements in Gaza since the war began over three years ago to 1,023, the Palestine Olympic Committee said. (AFP/Reuters)
@@ -285,8 +257,6 @@ Pricerite and AXA hit in latest data-breach attacks
 2026-12-12 HKT 19:15
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881283_1_20261212171547.jpg&q=75" alt="Two data breaches hit retailer Pricerite while a third hit insurer AXA. Photo montage: RTHK"></div>
-
-<p align="center"><em>Two data breaches hit retailer Pricerite while a third hit insurer AXA. Photo montage: RTHK</em></p>
 
 Two data breaches hit retailer Pricerite while a third hit insurer AXA. Photo montage: RTHK
 
@@ -320,8 +290,6 @@ Hung Shui Kiu 'drawing strong interest from unis'
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881282_1_20261212163057.jpg&q=75" alt="Christine Choi says universities with more diversified and stable funding plans will score higher in assessments. Photo: RTHK"></div>
 
-<p align="center"><em>Christine Choi says universities with more diversified and stable funding plans will score higher in assessments. Photo: RTHK</em></p>
-
 Christine Choi says universities with more diversified and stable funding plans will score higher in assessments. Photo: RTHK
 
 Secretary for Education Christine Choi said bids for the three sites in the Hung Shui Kiu University Town show strong interest from institutions. Speaking on Commercial Radio on Saturday, she said bids for the three campus sites at Hung Shui Kiu, the first of the Northern Metropolis university towns to be launched, would be closely evaluated by a vetting panel led by Chief Secretary Eric Chan. Choi said the panel would assess each institution's reputation as well as academic research track record, alongside its development phasing and how well its timeline aligns with local industrial development. She stressed that financing would be key and that institutions with more diversified and stable funding plans would score higher in assessments. "They cannot rely solely on government funding," Choi stressed. "We view our support as an encouragement, so in the long run, institutions really need to have diversified sources." The government is offering loans of up to HK$10 billion to help cover campus construction costs. Choi added that the vetting panel wants institutions to offer programmes tailored to the broader interests of the tech hub, supporting "industry-education integration and the alignment of industry, academia, and research". A total of around 26 hectares are up for grabs in the three Hung Shui Kiu University Town sites, with allocation results expected early next year.
@@ -353,8 +321,6 @@ Celtics down Spurs to deny Wemby yet another NBA Cup
 2026-12-12 HKT 15:28
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881268_1_20261212132916.jpg&q=75" alt="The Boston Celtics celebrate the win over the San Antonio Spurs in Indianapolis. Photo: Imagn Images via Reuters"></div>
-
-<p align="center"><em>The Boston Celtics celebrate the win over the San Antonio Spurs in Indianapolis. Photo: Imagn Images via Reuters</em></p>
 
 The Boston Celtics celebrate the win over the San Antonio Spurs in Indianapolis. Photo: Imagn Images via Reuters
 
@@ -390,8 +356,6 @@ OpenAI sets up first Chinese unit in electronics push
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881265_1_20261212123722.jpg&q=75" alt="OpenAI says its Shanghai unit has been set up to support supply-chain operations. Illustration: Reuters"></div>
 
-<p align="center"><em>OpenAI says its Shanghai unit has been set up to support supply-chain operations. Illustration: Reuters</em></p>
-
 OpenAI says its Shanghai unit has been set up to support supply-chain operations. Illustration: Reuters
 
 ChatGPT maker OpenAI has established its first subsidiary on the Chinese mainland as it expands into consumer electronics, an industry with supply chains heavily concentrated in the world's second-biggest economy. OpenAI acquired a hardware startup founded by former Apple design chief Jony Ive in a US$6.5 billion deal last year. It has also enlisted Chinese electronics manufacturer Luxshare to assemble a pocket AI device and approached Goertek, another Chinese supplier to Apple, for components, according to tech-focused publication The Information, which cited people familiar with the matter. An OpenAI spokesperson said the unit, Aolian (Shanghai) Supply Chain Management, was established to support supply-chain operations. The spokesperson said OpenAI needed to source some specialised components from Chinese suppliers, as did other US technology companies developing consumer hardware, including Apple, Google, Meta and Amazon. "We already have some manufacturing operations underway in the US and our goal is to expand domestic production over time, creating American jobs and strengthening American innovation," the spokesperson said. In January this year, OpenAI issued a public call for US manufacturers to submit proposals for everything from components to final assembly. Registered in Shanghai's free trade zone on October 12, its listed business activities include software development, industrial design and the sale of electronic products and machinery. (Reuters)
@@ -409,8 +373,6 @@ Mable Chan says bus fare hikes 'difficult but needed'
 2026-12-12 HKT 14:58
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881271_1_20261212141224.jpg&q=75" alt="Kowloon Motor Bus, Citybus and New Lantao Bus will raise fares starting January 3. File photo: RTHK"></div>
-
-<p align="center"><em>Kowloon Motor Bus, Citybus and New Lantao Bus will raise fares starting January 3. File photo: RTHK</em></p>
 
 Kowloon Motor Bus, Citybus and New Lantao Bus will raise fares starting January 3. File photo: RTHK
 
@@ -464,8 +426,6 @@ US senate averts government shutdown just in time
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881258_1_20261212112544.jpg&q=75" alt="The US senate passed the House bill by a 82-14 margin, making averting a shutdown virtually certain. Photo: Reuters"></div>
 
-<p align="center"><em>The US senate passed the House bill by a 82-14 margin, making averting a shutdown virtually certain. Photo: Reuters</em></p>
-
 The US senate passed the House bill by a 82-14 margin, making averting a shutdown virtually certain. Photo: Reuters
 
 The US senate has passed stopgap legislation to keep the government open, averting a shutdown just hours before a midnight deadline. The bill, which passed 82-14 and funds most agencies through March 19, will now go to US President Donald Trump's desk. He has indicated he will sign it, saying in a post on Friday afternoon that he wanted the senate to “keep focus” on making sure the government stays open. Senators voted on the narrower House legislation to keep the government open after trying to assemble a much broader package that included multiple year-end priorities before Democrats take over both chambers in January. But House Republicans moved ahead with their own bill instead, and senate Democrats blocked the broader package, forcing Senate majority leader John Thune to turn to the House legislation in an effort to avert a shutdown. The legislation sets up another debate over spending ahead of the March deadline, when Democrats will be in charge of both chambers. The legislation passed on Friday would provide a full year of money for the Department of Veterans Affairs, military construction projects and the legislative branch, but funding for the rest of government would expire on March 19. “Next year we start a new era where a lot of these things are going to have to be negotiated by President Trump and the Democrats in the House and the senate,” Thune said. “So that will be a different dynamic, obviously, which we clearly will be involved with.” Senate Republicans had been hoping to include an annual defence bill in their larger package, but the measure ran into roadblocks in both chambers as Democrats demanded restrictions on money for offensive operations in the Iran war. Democrats were negotiating with the White House on the measure, but the two sides were not able to come to agreement. Some Democrats voted against the final bill because it doesn't include restrictions on war spending. Virginia senator Tim Kaine, who has been part of the talks, said Democrats were still hoping to negotiate a compromise with the Trump administration. “I could not vote for a funding bill that does not limit the illegal and devastating Iran war,” Kaine said after the vote. He said he is still making progress in the negotiations and “will do all I can to see it passed” before the end of the year. Earlier in the day, Democratic senator Tammy Duckworth tried to force a vote on the war spending restrictions. The Iran war is “as pointless as it is endless” and has made the US less safe, said Duckworth, an Iraq war veteran who lost both legs in combat. Averting a shutdown was just one piece of the puzzle for Republicans who have been scrambling to pass a number of bills at the last minute, just a week before they are scheduled to recess for the end of the year. Democrats will take the majorities when the new Congress is sworn in on January 3. The House passed a bipartisan farm bill earlier on Friday that Thune said senators would consider next week. Republicans also want to confirm about a dozen judicial nominees before Democrats take control. (AP)
@@ -485,8 +445,6 @@ Joshua beats Fury as 'Battle of Britain' falls flat
 2026-12-12 HKT 12:06
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881260_1_20261212114448.jpg&q=75" alt="Both Anthony Joshua and Tyson Fury fail to connect at one stage in their fight in Cardiff. Photo: Action Images via Reuters"></div>
-
-<p align="center"><em>Both Anthony Joshua and Tyson Fury fail to connect at one stage in their fight in Cardiff. Photo: Action Images via Reuters</em></p>
 
 Both Anthony Joshua and Tyson Fury fail to connect at one stage in their fight in Cardiff. Photo: Action Images via Reuters
 
@@ -508,8 +466,6 @@ HK to adopt London bullion market standards
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881255_1_20261212103324.jpg&q=75" alt="Christopher Hui says the partnership will embed London Bullion Market Association standards in the SAR’s gold infrastructure. Photo: RTHK"></div>
 
-<p align="center"><em>Christopher Hui says the partnership will embed London Bullion Market Association standards in the SAR’s gold infrastructure. Photo: RTHK</em></p>
-
 Christopher Hui says the partnership will embed London Bullion Market Association standards in the SAR’s gold infrastructure. Photo: RTHK
 
 Hong Kong will anchor its gold market development in internationally recognised delivery standards, Secretary for Financial Services and the Treasury Christopher Hui said on Saturday. He was speaking a day after the signing of a licensing agreement between Hong Kong Precious Metals Central Clearing Company and the London Bullion Market Association (LBMA). Speaking after appearing on RTHK, Hui said the partnership would embed the London association's standards into the city’s gold-market infrastructure. "The gold that goes into our system will make reference to the delivery list that is provided by the LBMA with a view to ensuring that our market as a whole is going to comply with the global standard," he said. "The overall mission of us developing a gold market in Hong Kong is to connect both international standards with the Asian liquidity and one of the underlying principles or items regarding these international standards will be the delivery list in the London Bullion Market Association." The list Hui referred to is the Good Delivery List, which is an official roster of gold and silver refineries accredited by the association. The Hong Kong clearing company said it would refer to the list to create and maintain its own roster of accredited refiners for the system. It will also check and verify that refiners of any bullion products accepted or deposited into the system meet the standards set out in the Good Delivery List. On Hong Kong’s new central clearing and settlement system for gold, expected to launch in the first quarter of 2027, Hui said the system has operated smoothly since its trial launch in July. "Before that is doable, we have to do several tests to ensure that the system is ready and also at the same time connect the current fiscal settlement system with the money settlement system in a way that we can do the DVP, delivery versus payment, in one go," he said. Bryan Chan, the clearing company’s chief executive, said on an RTHK radio programme that 11 banks are participating in the trial phase, including the three local note-issuing banks, major mainland lenders and various international financial institutions.
@@ -529,8 +485,6 @@ Maresca tight-lipped ahead of return to Chelsea
 2026-12-12 HKT 06:21
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881239_1_20261212062203.jpg&q=75" alt="Enzo Maresca says he has no regrets about joining Manchester City despite its legal woes. File photo: Reuters"></div>
-
-<p align="center"><em>Enzo Maresca says he has no regrets about joining Manchester City despite its legal woes. File photo: Reuters</em></p>
 
 Enzo Maresca says he has no regrets about joining Manchester City despite its legal woes. File photo: Reuters
 
@@ -552,8 +506,6 @@ US markets end mixed, helped by fall in oil prices
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881237_1_20261212061843.jpg&q=75" alt="Wall Street closed mixed, but regained some lost ground. File photo: Reuters"></div>
 
-<p align="center"><em>Wall Street closed mixed, but regained some lost ground. File photo: Reuters</em></p>
-
 Wall Street closed mixed, but regained some lost ground. File photo: Reuters
 
 The US stock market held firmer on Friday, following its sell-off from the day before. Easing oil prices helped support it, along with stability for stocks tied to the build-out of artificial intelligence data centres. The S&P 500 rose 19.60 points, or 0.3 percent, to 7,066.17. The Dow Jones Industrial Average dropped 154.71, or 0.3 percent, to 48,993.88, and the Nasdaq composite climbed 253.62 to 23,587.96. On Wall Street, airlines led the way on hopes for lower fuel costs after the price for a barrel of Brent crude dropped 6 percent to US$84.77. Earlier in the day, it touched its lowest price in four months. Demand for oil may be falling , according to the International Energy Agency. And even with the war with Iran still ongoing, oil continues to flow worldwide. Nvidia climbed 1.4 percent following its 5.5 percent drop from Thursday. Another company that sells AI chips, Broadcom, rallied 8.7 percent and was the strongest single force lifting the S&P 500. Stocks were also lifted by lower yields in the bond market, which could make it more affordable to borrow money. (AP)
@@ -574,8 +526,6 @@ Iran to have fresh public holiday to save energy
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881235_1_20261212061258.jpg&q=75" alt="Customers sit in a darkened cafe in Tehran during a power outage. File photo: Reuters"></div>
 
-<p align="center"><em>Customers sit in a darkened cafe in Tehran during a power outage. File photo: Reuters</em></p>
-
 Customers sit in a darkened cafe in Tehran during a power outage. File photo: Reuters
 
 Iran said that Saturday - the first day of the working week, will be a public holiday - extending a shutdown aimed at saving fuel as war worsens shortages amid a winter cold snap. Iran had already declared a nationwide public holiday on Wednesday in an effort to save resources, closing government offices, public institutions and schools for the day. "Today we approved the decision to declare Saturday a public holiday, as Wednesday already was, in order to curb fuel consumption and slow the spread of the flu," government spokesperson Fatemeh Mohajerani said on Friday on state TV. Iran has the world's second-largest natural gas reserves, but has long experienced shortages of the fuel, which runs almost all power plants and heating systems in the country. Similar measures to conserve energy in Iran have been rolled out in previous winters, shoring up ageing, inefficient power plants struggling from years of underinvestment caused by Western sanctions. But the energy shortfalls have worsened since war broke out in late February with US and Israeli strikes, which hit critical infrastructure including gas facilities. "We still need to save 20 percent of our energy to get through the winter," Mohajerani added, as the country faces a cold spell that has sent temperatures below 0C in many regions. Winters are harsh in Iran, particularly in the north and the mountainous west. Authorities had repeatedly called on the country's 85 million people in recent days to turn down the heat and wear warmer clothes to save fuel. Iranian President Masoud Pezeshkian had sought to set an example, turning out the lights in his office. When those energy-saving measures failed to produce sufficient results, the authorities put the country on holidays. Under the measure, schools and universities will be closed for at least 10 days nationwide, with classes given online. Gas consumption reached 601 million cubic metres on Thursday, an increase of 41 million cubic metres from the previous day, ISNA news agency said, citing the oil ministry. Schools and universities will be closed for at least 10 days across almost the entire country, with classes held online. (AFP)
@@ -595,8 +545,6 @@ Wai Yuen Tong database hit by unauthorised access
 2026-12-11 HKT 22:19
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881217_1_20261211212019.jpg&q=75" alt="The incident was identified through an internal security review. Image courtesy of Wai Yuen Tong&#x27;s Facebook"></div>
-
-<p align="center"><em>The incident was identified through an internal security review. Image courtesy of Wai Yuen Tong&#x27;s Facebook</em></p>
 
 The incident was identified through an internal security review. Image courtesy of Wai Yuen Tong's Facebook
 
@@ -619,8 +567,6 @@ Farm minister Amran chosen as Indonesia vice president
 2026-12-11 HKT 21:23
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881196_1_20261211173737.jpg&q=75" alt="Observers say Andi Amran Sulaiman&#x27;s appointment could bring stability to the government. Photo: Reuters"></div>
-
-<p align="center"><em>Observers say Andi Amran Sulaiman&#x27;s appointment could bring stability to the government. Photo: Reuters</em></p>
 
 Observers say Andi Amran Sulaiman's appointment could bring stability to the government. Photo: Reuters
 
@@ -660,8 +606,6 @@ Punch, a Japan zoo crowd favourite, dies
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881210_1_20261211195653.jpg&q=75" alt="The baby Japanese macaque Punch, next to a stuffed orangutan, was a global sensation. File photo: Reuters"></div>
 
-<p align="center"><em>The baby Japanese macaque Punch, next to a stuffed orangutan, was a global sensation. File photo: Reuters</em></p>
-
 The baby Japanese macaque Punch, next to a stuffed orangutan, was a global sensation. File photo: Reuters
 
 Punch, the orphaned monkey at a Japanese zoo that clung to a stuffed orangutan toy and stole the hearts of many people worldwide, has died at 16 months, zoo officials said. The macaque developed a loss of appetite two days ago and died on Friday, the Ichikawa Zoological and Botanical Gardens said. In a solemn video message posted on the zoo's official X, Ichikawa Mayor Koh Tanaka said Punch was diagnosed with balantidiasis, a rare intestinal infection, though the exact cause of his death is still being investigated. He said Punch was treated with intravenous drips twice on Thursday. The monkey died after his heartbeat weakened and veterinarians gave him heart massage and cardiotonic, Tanaka said. Punch was abandoned by his mother after his birth in July 2025. Zookeepers nursed him and gave him the soft toy to develop his gripping ability, something newborn macaques need to survive. Images of baby Punch clinging to his toy posted by the zoo on social media became a global sensation and drove tens of thousands of visitors to the zoo, half of them from overseas. When other monkeys shooed the baby away, Punch rushed back to the toy orangutan, hugging it for comfort. Fans cheered him with a #HangInTherePunch tag on social media. Fans said his lone struggle to be gradually accepted by others struck a chord. In July, when Punch turned one, the zoo said he received some 2,500 birthday cards from well-wishers in Japan and beyond. (AP)
@@ -681,8 +625,6 @@ Unregistered injections seized, 1 arrested
 2026-12-11 HKT 19:30
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881201_1_20261211182942.jpg&q=75" alt="Authorities seize 250 unregistered injections at a medical centre in Mong Kok on Friday. Photo: RTHK"></div>
-
-<p align="center"><em>Authorities seize 250 unregistered injections at a medical centre in Mong Kok on Friday. Photo: RTHK</em></p>
 
 Authorities seize 250 unregistered injections at a medical centre in Mong Kok on Friday. Photo: RTHK
 
@@ -704,8 +646,6 @@ QMH to move clinical service to new block starting Jan
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881190_1_20261211172302.jpg&q=75" alt="Rectification works, a pilot run and simulation tests for all 28 lifts at Queen Mary Hospital&#x27;s new 34-storey block were completed earlier this month. File photo: RTHK"></div>
 
-<p align="center"><em>Rectification works, a pilot run and simulation tests for all 28 lifts at Queen Mary Hospital&#x27;s new 34-storey block were completed earlier this month. File photo: RTHK</em></p>
-
 Rectification works, a pilot run and simulation tests for all 28 lifts at Queen Mary Hospital's new 34-storey block were completed earlier this month. File photo: RTHK
 
 The Health Bureau announced that the Architectural Services Department plans to hand over Queen Mary Hospital's new clinical block by the end of this month following the completion of all remedial works and joint inspections. The bureau expects clinical services at the hospital's main block and some facilities at other blocks to be relocated to the new facility in phases starting next month. The entire relocation is expected to be completed after the Lunar New Year. During a steering committee meeting on Friday, the department said that rectification works, a pilot run and simulation tests for all 28 lifts at the 34-storey tower were completed earlier this month. The lifts – that were found to have defects – have been handed over to the Hospital Authority after an acceptance inspection. In a bid to step up oversight, the Electrical and Mechanical Services Department (EMSD) carried out 15 on-site safety re-inspections that covered critical elements, including safety devices and emergency braking functions, as well as spot checks to see if the bolts securing the lift's guide rails were tightened accordingly. It issued resumption permits after on-site re-inspection following an independent third-party check by the Guangdong Institute of Special Equipment Inspection and Research. The authority, for its part, also carried out two additional rounds of simulation tests to ensure the lifts have no operational issues. The lifts will gradually open for staff and public use, and its subcontractor will provide a round-the-clock, dedicated on-site maintenance team when clinical services begin. It will also be assigning personnel to operate the lifts, to ensure that technicians can promptly get to the site to provide support, checks and repair. The hospital, together with a team from EMSD stationed there, will monitor the maintenance team’s performance, and closely track the operations of the lifts via a centralised control and management system.
@@ -724,8 +664,6 @@ HSI slips as US AI concerns fuel Asia selloff
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881179_1_20261211164037.jpg&q=75" alt="The Nikkei finished 2,249 points, or 3.8 percent, down at 57,564 in Tokyo on Friday. Photo: Reuters"></div>
 
-<p align="center"><em>The Nikkei finished 2,249 points, or 3.8 percent, down at 57,564 in Tokyo on Friday. Photo: Reuters</em></p>
-
 The Nikkei finished 2,249 points, or 3.8 percent, down at 57,564 in Tokyo on Friday. Photo: Reuters
 
 Mainland stocks fell on Friday as renewed financing concerns over the US AI sector fuelled a fresh selloff in Asia. In Hong Kong, the benchmark Hang Seng Index ended trading for the day down 197 points, or 0.9 percent, to 22,227 on turnover of HK$214.3 billion. The tech index rose 11 points, or 0.3 percent, to 3,560 while the China Enterprises Index inched seven points, or 0.1 percent, down to 7,533. On the mainland, the Shanghai Composite Index fell 37 points, or 1.02 percent, to 3,615 on turnover of 464.94 billion yuan. The Shenzhen Component Index fell 205 points, or 1.91 percent, to 10,589 on turnover of 510.27 billion yuan while the ChiNext Index fell 50 points, or 2.14 percent, to 2,289 on turnover of 223.14 billion yuan. The CSI AI Index slid 2.4 percent while the semiconductor industry index declined four percent. Shanghai's tech-focused Star50 index dropped 2.8 percent. "Markets are looking for signs that the fundamentals behind the AI trade remain intact," analysts at Founders Securities said in a note to clients. "Indicators to watch include cloud providers' capex guidance and whether their free cash flow is improving." Before that happens, the market will lack clear directions to trade on and investors will shift to companies with stronger cash flow, attractive valuations, and less crowded trades, they added. Meanwhile, mainland AI startup DeepSeek is seeking a valuation of around US$250 billion in an initial public offering, lending some support to sentiment. The startup aims to file documents for the planned Shanghai listing by early February, Reuters reported on Thursday. In Tokyo, the Nikkei share average finished just below its low for the day to be 2,249 points, or 3.8 percent, down at 57,564, with 207 of its 225 component shares declining and losses of 9.9 percent for semiconductor materials maker Resonac, 8.2 percent for chipmaker Kioxia and 4.1 percent for AI-focused startup investor SoftBank Group. The 225 benchmark ended the week down four percent. The broader Topix shed 115 points, or 2.96 percent, at 3,779. In Seoul, the Kospi plunged 286 points, or 5.36 percent, to end the day at 5,064 and the week down 3.8 percent, with falls of 5.89 percent for Samsung Electronics and 8.12 percent for SK hynix. (Agencies)
@@ -743,8 +681,6 @@ US Senate in race to avoid government shutdown
 2026-12-11 HKT 15:55
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881176_1_20261211154750.jpg&q=75" alt="US senators will need to reach a unanimous agreement to speed up proceedings to vote on the House-passed bill to avert a shutdown. File photo: Reuters"></div>
-
-<p align="center"><em>US senators will need to reach a unanimous agreement to speed up proceedings to vote on the House-passed bill to avert a shutdown. File photo: Reuters</em></p>
 
 US senators will need to reach a unanimous agreement to speed up proceedings to vote on the House-passed bill to avert a shutdown. File photo: Reuters
 
@@ -778,8 +714,6 @@ President Xi Jinping will travel to Miami from December 13 to 16 to attend the G
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881152_1_20261211125436.jpg&q=75" alt="Starry Lee summed up the session’s work as upholding integrity and innovation while taking responsibility for the people. Photo: RTHK"></div>
 
-<p align="center"><em>Starry Lee summed up the session’s work as upholding integrity and innovation while taking responsibility for the people. Photo: RTHK</em></p>
-
 Starry Lee summed up the session’s work as upholding integrity and innovation while taking responsibility for the people. Photo: RTHK
 
 Starry Lee said the biggest challenge in her first year as Legislative Council president was making a "united and action-oriented" legislature deliver tangible results for Hong Kong. At a press conference on Friday to mark the end of the Legco session, Lee said she had deliberately limited media interviews to mid-year and year-end so she could concentrate on her duties, prioritising communication with lawmakers and the secretariat. She said the council has added value by strengthening Hong Kong’s development momentum and tackling urgent issues that residents are anxious about. Pointing to her response to this week's burst main in To Kwa Wan that saw her visit the district and convene a Water Supplies Department meeting, Lee said much of that work goes unseen in the chamber but is carried out by many members through background work and networks. Over the session, she said Legco held 33 meetings that spanned almost 324 hours and resulted in the passage of 18 government bills. These included legislation reforming the Medical Council’s composition and complaints-handling mechanisms, as well as preferential tax regime legislation aimed at attracting funds and family offices to establish a presence in Hong Kong. Lawmakers also held an additional meeting to scrutinise and pass the Huanggang Port Hong Kong Port Area Bill, while the Northern Metropolis Development Bill cleared its third reading last month, creating a statutory framework that removes restrictions and improves efficiency for the project. Lee summed up the session’s work as upholding integrity and innovation while taking responsibility for the people. "Once the government submits bills to the Legislative Council, we will start as quickly as possible. Efficiency is only one thing. Quality is more important," she said. She noted that the government had introduced 35 bills this year, with 18 passed and others still under scrutiny. "I think we manage to have a very good balance in this regard because it is the government who decides the timing to present to the council and we, as far as we can, will cooperate and work on all these bills," Lee said. A positive relationship with the government that is built on strong communication is, she stressed, essential. "Apart from formal meetings, we do have informal meetings, and this explains why most of the bills presented to the council will get passed," Lee said. "Because the government will usually at the appropriate time seek views from members and the public on the potential bills proposed by them, they will get views from members at an early stage." On procedural reform, Lee said Legco must move with the times, but the key is adapting to Hong Kong’s needs under the executive-led system. About 40 percent of the government's amendments to bills originated from members' suggestions, she said, adding that her references included the National People’s Congress (NPC) and other legislatures such as Singapore’s – not any single model. Addressing her dual role as Hong Kong’s sole delegate to the NPC Standing Committee and as Legco president, Lee said the two are complementary, especially as Hong Kong integrates into and serves national development. The NPC platform also allows her to reflect public views directly, she said, while her participation record shows Legco work comes first.
@@ -797,8 +731,6 @@ Wuxia game Phantom Blade Zero wins best action title
 2026-12-11 HKT 14:22
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881154_1_20261211125810.jpg&q=75" alt="The creators of &quot;Phantom Blade Zero&quot; gather for a photo on the sidelines of the Game Awards in Los Angeles. Photo: Reuters"></div>
-
-<p align="center"><em>The creators of &quot;Phantom Blade Zero&quot; gather for a photo on the sidelines of the Game Awards in Los Angeles. Photo: Reuters</em></p>
 
 The creators of "Phantom Blade Zero" gather for a photo on the sidelines of the Game Awards in Los Angeles. Photo: Reuters
 
@@ -818,8 +750,6 @@ Reckoning looms for Netanyahu on 2023 attack failures
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881149_1_20261211123022.jpg&q=75" alt="Benjamin Netanyahu could face a criminal probe if the inquiry finds he bears responsibility for security failures in the 2023 attack. Photo: Reuters"></div>
 
-<p align="center"><em>Benjamin Netanyahu could face a criminal probe if the inquiry finds he bears responsibility for security failures in the 2023 attack. Photo: Reuters</em></p>
-
 Benjamin Netanyahu could face a criminal probe if the inquiry finds he bears responsibility for security failures in the 2023 attack. Photo: Reuters
 
 Newly ousted from power in Israel, Benjamin Netanyahu could face a reckoning over the security failures leading to the October 7, 2023, Hamas attack as his successor moves to establish a state commission of inquiry that the former prime minister had sought to avoid. Both he and ex-military chief Gadi Eisenkot, who ousted Netanyahu from office on Thursday, could be called to testify at the commission, which legal experts said can make recommendations about individuals' responsibility for the attack, the deadliest day in Israel's history. Netanyahu has rejected blame and resisted calls from survivors and families of victims for an independent inquiry when he was in office, trying instead to establish a government-backed inquiry, which opposition lawmakers said at the time was an attempt to cover up the truth. Eisenkot, a former general who was an opposition lawmaker when Hamas attacked more than three years ago, has committed, in an agreement with coalition partners, to creating the commission within 14 days of forming government. The agreement says that the commission will examine the actions and policies of political, security and civilian authorities in the decade preceding the attack and throughout the subsequent war in Gaza. A state commission has "quasi-judicial powers" including compelling individuals and government bodies to testify and produce documents, according to Dana Blander, a research fellow at the non-partisan Israel Democracy Institute in Jerusalem. "It has legal powers to investigate," she said. While the government sets the subject and scope of any state commission, the president of the Supreme Court is responsible for selecting its members, including its chair. Eisenkot's coalition agreement suggests the state commission will examine a period of at least 13 years: the 10 years preceding the Hamas attack and the period of the Gaza war. That decade prior to October 7 means that Eisenkot himself could also be called to give evidence given that he was Israel's military chief of staff from 2015 to 2019. Mordechai Kremnitzer, a former dean of law at the Hebrew University of Jerusalem, said if the state inquiry found Netanyahu bore personal responsibility, it was possible it could recommend he be prohibited from serving in a position of power for a certain period of time – such as 10 years. Although the commission's findings and testimony cannot themselves be used as evidence in a criminal trial, he said they could prompt a criminal investigation. Eisenkot's coalition agreement said that his government would implement the commission's conclusions in full. (Reuters)
@@ -837,8 +767,6 @@ Chip pilot lines 'can help make mass production jump'
 2026-12-11 HKT 14:06
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881163_1_20261211135158.jpg&q=75" alt="John Lee unveils a plaque at the Hong Kong Microelectronics Research and Development Institute. Photo courtesy of Information Services Department"></div>
-
-<p align="center"><em>John Lee unveils a plaque at the Hong Kong Microelectronics Research and Development Institute. Photo courtesy of Information Services Department</em></p>
 
 John Lee unveils a plaque at the Hong Kong Microelectronics Research and Development Institute. Photo courtesy of Information Services Department
 
@@ -872,8 +800,6 @@ The ICAC has arrested 14 workers from the main contractor of the Tung Chung West
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881141_1_20261211111324.jpg&q=75" alt="The AI leap may see humans surpassed in fields such as math, biology, medicine, physics, robotics and chemistry. Photo illustration: Reuters"></div>
 
-<p align="center"><em>The AI leap may see humans surpassed in fields such as math, biology, medicine, physics, robotics and chemistry. Photo illustration: Reuters</em></p>
-
 The AI leap may see humans surpassed in fields such as math, biology, medicine, physics, robotics and chemistry. Photo illustration: Reuters
 
 Further development of advanced artificial intelligence models, increasingly carried out autonomously, could make the technology "vastly" more capable than humans by the end of 2028, according to economists at Anthropic. "Absent further efforts to pace AI progress, there is a better than even chance that by the end of 2028 – roughly two years from now – AI will be vastly more capable than the best humans at most cognitive tasks," the authors of the study, published on Thursday, said. Five Anthropic economists and a Stanford researcher collaborated on the report. They project that AI could surpass humans in fields such as programming, mathematics, biology, medicine, physics, materials science, chip design, robotics, chemistry and economics. The tech sector often uses the term superintelligence to describe a point beyond which AI would surpass humans in all areas, including interpersonal relations and creativity. AI could become superior at creative endeavours, financial management, mental health support and school tutoring by the end of 2028, as well, the researchers said. The two-year trajectory assumes the growing use of a technique known as recursive self-improvement (RSI), which tasks AI models with designing their own successors, a job previously reserved exclusively for human developers. Anthropic is already testing several new models, the report said, one of which has capabilities significantly superior to the most advanced AI the company currently offers commercially, Mythos 5.2, access to which is limited to a handful of clients who are vetted for cybersecurity reasons. "All our numbers are uncertain... Our model could be wrong in various ways. But after studying a wide range of potential scenarios, we find suggestive evidence that humanity could indeed be in the foothills of a dramatic acceleration in AI capabilities," the report said. Anthropic announced in late November that it had deliberately slowed the pace of development of a new model to allow more time to verify safety and compliance with safeguards. California lawmakers are considering a proposal that would limit the amount of computing power allocated to RSI, as a way of forcing major AI companies to slow down. (AFP)
@@ -906,8 +832,6 @@ Tech fears see HK and regional market losses scale up
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881133_1_20261211104715.jpg&q=75" alt="The Shanghai Composite Index opened trading down 36 points, or 0.99 percent, at 3,616 on Friday. File photo: RTHK"></div>
 
-<p align="center"><em>The Shanghai Composite Index opened trading down 36 points, or 0.99 percent, at 3,616 on Friday. File photo: RTHK</em></p>
-
 The Shanghai Composite Index opened trading down 36 points, or 0.99 percent, at 3,616 on Friday. File photo: RTHK
 
 Asian stocks slumped on Friday as renewed financing concerns hit the AI sector, triggering a rout in technology shares and driving investors to the safety of bonds and the US dollar. In Hong Kong, the benchmark Hang Seng Index opened for trading down 380 points, or 1.7 percent, at 22,044. The China Enterprises Index was 113 points, or 1.51 percent, lower at 7,427 while the tech index fell 82 points, or 2.34 percent, to 3,466. Across the border, the Shanghai Composite Index opened down 36 points, or 0.99 percent, at 3,616. The Shenzhen Component Index fell 223 points, or 2.07 percent, to 10,571 while the ChiNext Index plunged 65 points, or 2.78 percent, to 2,274. In Tokyo, the Nikkei fell 997 points, or 1.67 percent, to open at 58,816 before its losses piled up to 1972 points at one stage before noon. In Seoul, the Kospi plunged 211 points, or 3.95 percent, at 5,139 and was 231 points down at one stage before lunch. The losses in Asia tracked US stocks, where the Nasdaq fell over three percent and the S&P 500 fell 2.9 percent. In Asian hours, Nasdaq futures were 0.6 percent lower while European stock futures fell one percent. "It does feel like there is a real fear in the market today that we could see further downside as the day progresses," said Nick Twidale, chief market analyst at ATFX in Sydney. The selloff erupted after Nvidia-backed Nscale said it was pausing work at its West Virginia data centre while it sought financing, worsening investor fears about the durability and profitability of the AI trade. Those concerns have dented sentiment, stoking bouts of steep selloffs in stock markets as investors fret about the massive debt-fuelled spending on AI infrastructure and when it will pay off. "The AI financing debate is moving beyond the cost of capital and towards the availability of capital itself," said Chris Weston, head of research at Pepperstone. "Demand for compute may remain incredibly strong, but demand alone doesn't finance a data centre. What starts as a financing problem for a neoscaler can quickly become a revenue growth problem for its suppliers." Investors are also weighing the Federal Reserve's quarter-percentage-point interest rate increase on Wednesday and its projection of two rate hikes in 2027. The rate hike wagers and safe-haven flows lifted the dollar against major currencies. (Agencies)
@@ -926,8 +850,6 @@ Two injured in Mei Foo gas explosion
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881137_1_20261211105402.jpg&q=75" alt="Two injured in Mei Foo gas explosion"></div>
 
-<p align="center"><em>Two injured in Mei Foo gas explosion</em></p>
-
 Two people were injured in what police say was a suspected liquefied petroleum gas explosion at a flat in Mei Foo Sun Chuen on Friday morning, prompting the evacuation of dozens of residents. The blast happened at around 6am in a unit in phase two of the estate. By the time firefighters arrived, a brief fire that broke out had already dissipated. A female resident suffered extensive burns while a man had burn injuries to his left hand and thigh. Both were taken to Princess Margaret Hospital. About 50 residents were evacuated during the incident.
 
 Edited by Cecil Wong
@@ -945,8 +867,6 @@ Uzbekistan's Sindarov wins World Chess Championship
 2026-12-11 HKT 08:02
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881114_1_20261211074449.jpg&q=75" alt="Javokhir Sindarov, 21, is the 19th player to be crowned world champion and the first from Uzbekistan. Photo: Reuters"></div>
-
-<p align="center"><em>Javokhir Sindarov, 21, is the 19th player to be crowned world champion and the first from Uzbekistan. Photo: Reuters</em></p>
 
 Javokhir Sindarov, 21, is the 19th player to be crowned world champion and the first from Uzbekistan. Photo: Reuters
 
@@ -968,8 +888,6 @@ Rushdie attacker gets 10 more years in prison
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881115_1_20261211074857.jpg&q=75" alt="Hadi Matar&#x27;s 2022 attack on Salman Rushdie left the author blind in one eye. File photo: Reuters"></div>
 
-<p align="center"><em>Hadi Matar&#x27;s 2022 attack on Salman Rushdie left the author blind in one eye. File photo: Reuters</em></p>
-
 Hadi Matar's 2022 attack on Salman Rushdie left the author blind in one eye. File photo: Reuters
 
 The American-Lebanese man who attacked novelist Salman Rushdie with a knife in 2022 was sentenced on Thursday to an additional 10 years in prison on federal terror charges. Hadi Matar, 29, is already serving a 25-year sentence after he was convicted at the state level of attempted murder and assault for the stabbing, which left Rushdie blind in one eye. The assault at a New York cultural festival came three decades after Iran put a bounty on his head for his depiction of the Prophet Mohammed in his 1988 book "The Satanic Verses," deemed blasphemous by some Muslims. Prosecutors said that Matar had followed that fatwa calling for Rushdie's execution, first issued in 1989 by the late Iranian leader Ayatollah Ruhollah Khomeini. He was found guilty earlier this year of terror offences, including supporting the Lebanese militant group Hezbollah. Matar will spend a total of 35 years in prison following Thursday's sentencing, Barbara Burns, a spokesperson for the US Attorney's Office for the Western District of New York, told AFP. A federal judge sentenced him to 30 years for the terror charges, ten of which he will serve after his 25-year state sentence, Burns said. The rest of the prison-term will be served concurrently. "Today's sentence reflects the seriousness of his crimes and sends a clear message: those who commit acts of terrorism or provide support to terrorist organisations will be found, prosecuted, and held fully accountable," said US Attorney Michael DiGiacomo. He said that Matar "spent years embracing and promoting a terrorist cause before attempting to carry out a brutal act of violence in furtherance of a fatwa endorsed by Hezbollah." Rushdie, 79, told AFP in an interview in November that he was initially unable to write fiction after the stabbing, which he recounted in his 2024 memoir "Knife." "It became clear to me that in order to get back to my normal life, I had to deal with this abnormal event," said Rushdie, who wears a dark glasses lens to conceal the loss of a right eye. Over the years, Rushdie had defied a multitude of death threats that turned him into a global symbol of freedom of speech. He lived in seclusion in London for a decade after the 1989 fatwa, but for the past 20 years – until the attack – lived relatively normally in New York. (AFP)
@@ -989,8 +907,6 @@ US House demands end to Iran war in rebuke to Trump
 2026-12-11 HKT 07:42
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881113_1_20261211074238.jpg&q=75" alt="The largely symbolic resolution says US President Donald Trump should withdraw US forces from hostilities against Iran unless he has congressional approval. File photo: Reuters"></div>
-
-<p align="center"><em>The largely symbolic resolution says US President Donald Trump should withdraw US forces from hostilities against Iran unless he has congressional approval. File photo: Reuters</em></p>
 
 The largely symbolic resolution says US President Donald Trump should withdraw US forces from hostilities against Iran unless he has congressional approval. File photo: Reuters
 

@@ -6,8 +6,6 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FC7MMHZ450-pVN3JsF5JXirecRdeThir4QC3m2vIi5CFhu4Ytg4LSqu1zWdJxPRxRy_pyCSANqtN2jz62whoOtP2eM3zW53z_jIHWxpVG-ILALNO_9XSehzRSM6WB28o7rDmR97CRYZbWgwWMysHs2Cb4aysxRyDP5fhan45hBvmBAlvG6rUjWCaDPI_KzR8n5giPAKJUMVL9BVaxJ2Y8lg%2Fvnanet_vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-nguoi-viet-nam-o-nuoc-ngoai-toan-the-gioi-lan-thu-5-9207100.jpg.avif&q=75" alt="越南为海外侨胞知识分子掌握核心技术创造便利条件"></div>
 
-<p align="center"><em>越南为海外侨胞知识分子掌握核心技术创造便利条件</em></p>
-
 越南为海外侨胞知识分子掌握核心技术创造便利条件
 
 第五届全球海外越南人会议于12月9日下午正式闭幕，结束了12月8日至10日日程框架内的主要活动。众多海外侨胞知识分子建议从单纯联系转向务实科技合作，并与国家具体发展任务相结合；建立灵活的合作机制，加强全球越南裔专家队伍的联动，推动技术转让、技术自主以及高素质人才培养。
@@ -24,8 +22,6 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_01-isom-apec.jpg.avif&q=75" alt="2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕"></div>
 
-<p align="center"><em>2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕</em></p>
-
 2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
 
 > 原文出處：[丁礼街——河内爱书人的书香天地](https://zh.vietnamplus.vn/article-post272444.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
@@ -39,8 +35,6 @@
 2026年前11个月，越南货物进出口总额达11371.7亿美元，同比增长35.2%；其中，出口同比增长31%，进口同比增长39.5%。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F3gKAfAVw-DtKLT3vQZxV-cHtbPmcuLmZaSzd8Eur1XjlGTLs4XmXrk5rZShaUEyuTm4PQUknumJGTy224W4iKyX9UiQNnoPaT6DNl2bXk-tutivicRVDk3mVIirxi-5PaNM6gI7GOlfbpmcszzPFQw%2F90a0-nbae18dt-top-10-91ibbc4e1bfn-lbd-tb0bbe1a5t-thbae19bi-dbbc3c3c4e19bi.png.avif&q=75" alt="岘港入选全球十大圣诞与新年理想旅游目的地"></div>
-
-<p align="center"><em>岘港入选全球十大圣诞与新年理想旅游目的地</em></p>
 
 岘港入选全球十大圣诞与新年理想旅游目的地
 
@@ -73,8 +67,6 @@
 3月20日，越南胡志明共青团中央公布了2025年10名越南模范青年名单和9名越南展望青年代表名单。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F3gKAfAVw-DtKLT3vQZxV-cHtbPmcuLmZaSzd8Eur1XjlGTLs4XmXrk5rZShaUEyuTm4PQUknumJGTy224W4iKyX9UiQNnoPaT6DNl2bXk-tutivicRVDk3mVIirxi-5PaNM6gI7GOlfbpmcszzPFQw%2F90a0-nbae18dt-top-10-91ibbc4e1bfn-lbd-tb0bbe1a5t-thbae19bi-dbbc3c3c4e19bi.png.avif&q=75" alt="岘港入选全球十大圣诞与新年理想旅游目的地"></div>
-
-<p align="center"><em>岘港入选全球十大圣诞与新年理想旅游目的地</em></p>
 
 岘港入选全球十大圣诞与新年理想旅游目的地
 
@@ -109,8 +101,6 @@
 位于越中边境线上的谅山省芝麻口岸多年来已成为重要的贸易枢纽之一，为促进进出口活动，边境贸易发展，为当地居民创造生计作出了积极贡献。随着发展需求不断提高，口岸地区的基础设施和功能空间仍存在一定局限，尚未充分发挥其潜力和优势。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FC7MMHZ450-pVN3JsF5JXirecRdeThir4QC3m2vIi5CFhu4Ytg4LSqu1zWdJxPRxRy_pyCSANqtN2jz62whoOtP2eM3zW53z_jIHWxpVG-ILALNO_9XSehzRSM6WB28o7rDmR97CRYZbWgwWMysHs2Cb4aysxRyDP5fhan45hBvmBAlvG6rUjWCaDPI_KzR8n5giPAKJUMVL9BVaxJ2Y8lg%2Fvnanet_vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-nguoi-viet-nam-o-nuoc-ngoai-toan-the-gioi-lan-thu-5-9207100.jpg.avif&q=75" alt="越南为海外侨胞知识分子掌握核心技术创造便利条件"></div>
-
-<p align="center"><em>越南为海外侨胞知识分子掌握核心技术创造便利条件</em></p>
 
 越南为海外侨胞知识分子掌握核心技术创造便利条件
 
@@ -216,8 +206,6 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F3PDnhs7iydJ9piojA2UN1VgXKo6u-YXdiYsuhX7jZl-ouj5KmmzvaCbOlu_MGtxdJ_HAwVmPdLSGbvL3umRH82RcQjKaNtFTm3FGCU2BarKOZeG4KJciGfWuTNpEJOo3-Sx3WeHh1BU5e17kmCK87GbBDQDm_Z3qz0QyhD4wQpNtzE8y1-NT73eJ5a95ObY0qmHXbLjluXYQnyYOcxaVIKFwXBnJYLgzc2pvtOMH7yc%2Fvnanet-potal-35-nam-quan-he-nga-asean-vai-tro-cua-viet-nam-va-hop-tac-chien-luoc-nga-asean-truoc-nhung-thach-thuc-toan-cau-8828179.jpg.avif&q=75" alt="俄罗斯专家：越共中央总书记、国家主席苏林此访彰显越俄关系始终具有战略性质"></div>
 
-<p align="center"><em>俄罗斯专家：越共中央总书记、国家主席苏林此访彰显越俄关系始终具有战略性质</em></p>
-
 俄罗斯专家：越共中央总书记、国家主席苏林此访彰显越俄关系始终具有战略性质
 
 值此越共中央总书记、国家主席苏林对俄罗斯联邦进行国事访问之际，俄罗斯外交部莫斯科国际关系学院（MGIMO）东盟中心副主任瓦列里娅·韦尔希尼娜博士接受越通社驻俄记者采访，就双边合作前景、越南在地区安全架构中的战略地位以及推动双方经济、科技、教育和民间交流等领域的合作阐述看法。
@@ -249,8 +237,6 @@
 当地时间12日上午，在对俄罗斯进行正式访问期间，越南国会主席陈青敏会见了由俄罗斯越南友好协会主席弗拉基米尔·彼得罗维奇·布亚诺夫率领的俄罗斯越南友好协会和俄罗斯退伍军人协会代表团。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FkuyHIcyJdluox96TkzGVHVJqVIIZcxFvYjtSLZnPB6Nhu4Ytg4LSqu1zWdJxPRxRy_pyCSANqtN2jz62whoOtP2eM3zW53z_jIHWxpVG-IIzQH0142jfc_h8e0L9md-NVzYuH9oVDQZFeFEvKeud5dYK009ATLHZ8zNZ4iAzsoSFxExX8qeR-S4GvCWDeuul%2Fvnanet_vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-pho-thu-tuong-chinh-phu-lien-bang-nga-9212803.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林会见俄罗斯副总理和阿尔及利亚国防部长"></div>
-
-<p align="center"><em>越共中央总书记、国家主席苏林会见俄罗斯副总理和阿尔及利亚国防部长</em></p>
 
 越共中央总书记、国家主席苏林会见俄罗斯副总理和阿尔及利亚国防部长
 
@@ -284,8 +270,6 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FaKHCXZ2q30qCZSQEcXpLdQRDZEfym9kZryjeQuCNh-EO-S9n-XPApw23lgAYX6vNn1wT1HORt0-UfhmcuNu6qQ%2Fvnanet-nang-nong-3.jpg.avif&q=75" alt="一周要闻：极端高温来袭 全国用电量连续刷新纪录"></div>
 
-<p align="center"><em>一周要闻：极端高温来袭 全国用电量连续刷新纪录</em></p>
-
 一周要闻：极端高温来袭 全国用电量连续刷新纪录
 
 本周，极端高温天气导致越南全国用电量连续刷新纪录。据国家电力系统与市场调度运行公司消息， 5月26日国家电力系统及北部地区系统在最大功率和用电量上同步创下2026年新高。其中，国家系统最大功率达58,103兆瓦，较2025年纪录增长5.7%；日产量达12.12亿千瓦时，增长9.1%。北部系统最大功率达29,716兆瓦，增长5.4%；产量达6.29亿千瓦时，增长5.4%。
@@ -301,8 +285,6 @@
 12月12日上午9时起，2026年越南国际防务展开始向民众开放参观各展区。河内清晨有雨且寒冷，但数千人早已抵达嘉林机场。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FkuyHIcyJdluox96TkzGVHVJqVIIZcxFvYjtSLZnPB6Nhu4Ytg4LSqu1zWdJxPRxRy_pyCSANqtN2jz62whoOtP2eM3zW53z_jIHWxpVG-IIzQH0142jfc_h8e0L9md-NVzYuH9oVDQZFeFEvKeud5dYK009ATLHZ8zNZ4iAzsoSFxExX8qeR-S4GvCWDeuul%2Fvnanet_vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-pho-thu-tuong-chinh-phu-lien-bang-nga-9212803.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林会见俄罗斯副总理和阿尔及利亚国防部长"></div>
-
-<p align="center"><em>越共中央总书记、国家主席苏林会见俄罗斯副总理和阿尔及利亚国防部长</em></p>
 
 越共中央总书记、国家主席苏林会见俄罗斯副总理和阿尔及利亚国防部长
 
@@ -335,8 +317,6 @@
 当地时间12月12日上午，在对俄罗斯进行正式访问期间，越南国会主席陈青敏在莫斯科会见了俄罗斯联邦共产党主席根纳季·久加诺夫及该党领导人。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FkuyHIcyJdluox96TkzGVHVJqVIIZcxFvYjtSLZnPB6Nhu4Ytg4LSqu1zWdJxPRxRy_pyCSANqtN2jz62whoOtP2eM3zW53z_jIHWxpVG-IIzQH0142jfc_h8e0L9md-NVzYuH9oVDQZFeFEvKeud5dYK009ATLHZ8zNZ4iAzsoSFxExX8qeR-S4GvCWDeuul%2Fvnanet_vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-pho-thu-tuong-chinh-phu-lien-bang-nga-9212803.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林会见俄罗斯副总理和阿尔及利亚国防部长"></div>
-
-<p align="center"><em>越共中央总书记、国家主席苏林会见俄罗斯副总理和阿尔及利亚国防部长</em></p>
 
 越共中央总书记、国家主席苏林会见俄罗斯副总理和阿尔及利亚国防部长
 
@@ -404,8 +384,6 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FC7MMHZ450-pVN3JsF5JXirecRdeThir4QC3m2vIi5CFhu4Ytg4LSqu1zWdJxPRxRy_pyCSANqtN2jz62whoOtP2eM3zW53z_jIHWxpVG-ILALNO_9XSehzRSM6WB28o7rDmR97CRYZbWgwWMysHs2Cb4aysxRyDP5fhan45hBvmBAlvG6rUjWCaDPI_KzR8n5giPAKJUMVL9BVaxJ2Y8lg%2Fvnanet_vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-nguoi-viet-nam-o-nuoc-ngoai-toan-the-gioi-lan-thu-5-9207100.jpg.avif&q=75" alt="越南为海外侨胞知识分子掌握核心技术创造便利条件"></div>
 
-<p align="center"><em>越南为海外侨胞知识分子掌握核心技术创造便利条件</em></p>
-
 越南为海外侨胞知识分子掌握核心技术创造便利条件
 
 第五届全球海外越南人会议于12月9日下午正式闭幕，结束了12月8日至10日日程框架内的主要活动。众多海外侨胞知识分子建议从单纯联系转向务实科技合作，并与国家具体发展任务相结合；建立灵活的合作机制，加强全球越南裔专家队伍的联动，推动技术转让、技术自主以及高素质人才培养。
@@ -438,8 +416,6 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F7_b_A2A-7C7DBYWDqXzOSgKMo7wloVZAr6oYlXInC0nyiw6-8f7wXCpisBagXStR4Juu7ZxBtERL6A6Hx6xKqARsAho7h67AikLyaYvFl3ZR6GS-g4SxqT7SvVDyAGYllurd_TrMvkId8s9_HtPIuwpLWPVisrsQ468aCQNtUFdCdp6E30JmvkGCQ9PIZlnB%2Fvnanet_vnannet-potal-tong-bi-thu-chu-tich-nuoc-to-lam-len-duong-du-tuan-le-cap-cao-apec-33-9158876.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林启程出席2026年APEC领导人会议周并在中国开展双边活动"></div>
 
-<p align="center"><em>越共中央总书记、国家主席苏林启程出席2026年APEC领导人会议周并在中国开展双边活动</em></p>
-
 越共中央总书记、国家主席苏林启程出席2026年APEC领导人会议周并在中国开展双边活动
 
 > 原文出處：[越共中央总书记、国家主席苏林与中共中央总书记、国家主席习近平举行会谈](https://zh.vietnamplus.vn/article-post271308.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
@@ -453,8 +429,6 @@
 2026年11月19日，越共中央总书记、国家主席苏林出席2026年亚太经合组织第33次领导人非正式会议并接任2027年东道主职责。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_01-isom-apec.jpg.avif&q=75" alt="2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕"></div>
-
-<p align="center"><em>2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕</em></p>
 
 2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
 
@@ -622,8 +596,6 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FC7MMHZ450-pVN3JsF5JXirecRdeThir4QC3m2vIi5CFhu4Ytg4LSqu1zWdJxPRxRy_pyCSANqtN2jz62whoOtP2eM3zW53z_jIHWxpVG-ILALNO_9XSehzRSM6WB28o7rDmR97CRYZbWgwWMysHs2Cb4aysxRyDP5fhan45hBvmBAlvG6rUjWCaDPI_KzR8n5giPAKJUMVL9BVaxJ2Y8lg%2Fvnanet_vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-nguoi-viet-nam-o-nuoc-ngoai-toan-the-gioi-lan-thu-5-9207100.jpg.avif&q=75" alt="越南为海外侨胞知识分子掌握核心技术创造便利条件"></div>
 
-<p align="center"><em>越南为海外侨胞知识分子掌握核心技术创造便利条件</em></p>
-
 越南为海外侨胞知识分子掌握核心技术创造便利条件
 
 第五届全球海外越南人会议于12月9日下午正式闭幕，结束了12月8日至10日日程框架内的主要活动。众多海外侨胞知识分子建议从单纯联系转向务实科技合作，并与国家具体发展任务相结合；建立灵活的合作机制，加强全球越南裔专家队伍的联动，推动技术转让、技术自主以及高素质人才培养。
@@ -640,8 +612,6 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_01-isom-apec.jpg.avif&q=75" alt="2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕"></div>
 
-<p align="center"><em>2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕</em></p>
-
 2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
 
 > 原文出處：[琉璃瓦：顺化宫廷建筑的灵魂](https://zh.vietnamplus.vn/article-post272441.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
@@ -656,8 +626,6 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_01-isom-apec.jpg.avif&q=75" alt="2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕"></div>
 
-<p align="center"><em>2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕</em></p>
-
 2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
 
 > 原文出處：[越南2026年国际防务展首次公开展示多款新型武器装备](https://zh.vietnamplus.vn/article-post272415.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
@@ -671,8 +639,6 @@
 值此全国抗战日80周年、越南人民军建军82周年暨全民国防日37周年之际，12月10日上午，越南国防部在河内隆重举行题为“和平—友谊—合作共发展”的2026年第三届越南国际防务展开幕式。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_01-isom-apec.jpg.avif&q=75" alt="2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕"></div>
-
-<p align="center"><em>2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕</em></p>
 
 2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
 

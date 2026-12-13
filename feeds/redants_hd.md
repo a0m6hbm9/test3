@@ -6,8 +6,6 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F3f762c10570989a6c7b88e852416dd10d292e7be260b23447ec320768de70b73&q=75" alt="画面中，刚生产后的女子躺在担架上被抬出店，准备送往医院；一位身穿黑衣的男士则抱着裹得严严实实的宝宝紧随其后，脸上尽是笑意。"></div>
 
-<p align="center"><em>画面中，刚生产后的女子躺在担架上被抬出店，准备送往医院；一位身穿黑衣的男士则抱着裹得严严实实的宝宝紧随其后，脸上尽是笑意。</em></p>
-
 一位即将临盆的准妈妈在洗发店进行护理时，顺利产下宝宝。
 
 3月25日中午12点左右，在牛车水芳林大厦一家名为“Smart Cat Head Spa”的洗发店，这位准妈妈突然感觉阵痛。

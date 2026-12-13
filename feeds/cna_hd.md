@@ -430,13 +430,61 @@
 
 
 ---
+### 網路不明APP誘授存取權限 偷手機資料恐嚇取財
+
+*2026-12-13 16:04*
+
+（中央社記者 黃麗芸 台北13日電）刑事局今天表示，近期有歹徒利用社群平台發布免費影音誘騙民眾下載不明APP，取得其手機個資再恐嚇取財，中部一名男子因此財損上百萬元，提醒民眾勿任意授予存取權限。
+
+警政署刑事局今天下午發布新聞稿表示，近期分析案件發現，有歹徒利用社群平台及通訊軟體管道，發布免費影音、成人影片或粉絲專屬福利等內容做為誘餌，引導民眾下載不明APP，藉此取得手機存取權限，蒐集通訊錄、相簿等個人隱私資料，進而恐嚇取財。
+
+即便沒有裸聊、沒有傳送私密照片，也可能遭到勒索。中台灣有名男子於10月下旬透過通訊軟體Telegram下載名為「AI影院」的不明APP，並依指示開放存取權限，未料對方隨即傳來其家庭合照及親友聯絡資料，聲稱已在手機植入木馬病毒，揚言要讓其「身敗名裂」，並以「花錢消災」等話術要求付款。
+
+被害男子因擔心親友受到牽連，便依歹徒指示透過淘寶陸續購買抖音鑽石，短短數日便損失新台幣120萬餘元，仍未能阻止對方騷擾親友。
+
+此外，還有名大學生於11月上旬看到社群平台X有「限時免費觀看影片及寫真」等內容，隨即透過Telegram和對方聯繫，隨後歹徒以領取粉絲福利及保障隱私為由，誘導其下載不明APP，竟以散布個資、損害名譽等方式恐嚇，要求大學生購買遊戲點數，所幸被害人未依指示付款並立即向警方求助，才未造成財物損失。
+
+刑事局指出，透過以上兩起案件顯示，歹徒無須取得私密影像，僅憑日常生活照片及親友聯絡資料，就可能將個人隱私轉化為勒索取財籌碼。
+
+刑事局提醒，民眾應遵循「最小權限原則」，透過官方應用程式商店下載APP，勿任意授予與程式功能無關的存取權限。
+
+此外，Android使用者應關閉非必要的「安裝未知應用程式」權限，定期檢查「無障礙服務」及「通知存取權」；iPhone使用者應檢視「隱私權與安全性」設定，避免安裝不明描述檔，以防個資外洩及手機遭惡意操控。
+
+刑事局表示，民眾若遭恐嚇勒索，切勿相信付款即可刪除個資或解除病毒，應立即停止付款、切斷疑似受感染手機的網路連線、保全證據，並使用其他安全裝置撥打165諮詢或110報案，切勿讓一時的恐懼成為歹徒持續勒索的籌碼。（編輯：陳清芳）1151213
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div>
+
+<p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div>
+
+<p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div>
+
+<p align="center"><em>Android App下載</em></p>
+
+> 原文出處：[網路不明APP誘授存取權限 偷手機資料恐嚇取財](https://www.cna.com.tw/news/asoc/202612130102.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ### 林子婕世中運越級打怪摘金　獲頒王楊嬌體育賽事創紀錄獎
 
-*2026-12-13 15:22｜更新：2026-12-13 15:56*
+*2026-12-13 15:22｜更新：2026-12-13 16:03*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1387x900_wmky_0_C20261213000086.jpg&q=75" alt="在今年世界中學生運動會越級打怪，拿下女子100公尺跨欄金牌的台灣小將林子婕（見圖），13日獲頒王楊嬌體育賽事創紀錄獎。中央社記者黎建忠攝 115年12月13日"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1387x900_wmky_0_C20261213000086.jpg&q=75" alt="在今年世界中學生運動會越級打怪，拿下女子100公尺跨欄金牌的台灣小將林子婕，13日獲頒王楊嬌體育賽事創紀錄獎。中央社記者黎建忠攝 115年12月13日"></div>
 
-<p align="center"><em>在今年世界中學生運動會越級打怪，拿下女子100公尺跨欄金牌的台灣小將林子婕（見圖），13日獲頒王楊嬌體育賽事創紀錄獎。中央社記者黎建忠攝 115年12月13日</em></p>
+<p align="center"><em>在今年世界中學生運動會越級打怪，拿下女子100公尺跨欄金牌的台灣小將林子婕，13日獲頒王楊嬌體育賽事創紀錄獎。中央社記者黎建忠攝 115年12月13日</em></p>
 
 （中央社記者 黎建忠 台北13日電）在今年世界中學生運動會越級打怪，拿下女子100公尺跨欄金牌的台灣小將林子婕，今天獲頒王楊嬌體育賽事創紀錄獎；她笑說，「這是我第1次到場領獎，很開心受到肯定。」
 
@@ -645,54 +693,6 @@
 <p align="center"><em>Android App下載</em></p>
 
 > 原文出處：[中和火警　警消緊急疏散樓上長照中心長者19人](https://www.cna.com.tw/news/asoc/202612130095.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-### 王冠閎獲頒王楊嬌賽事創紀錄獎　感謝民間團體肯定
-
-*2026-12-13 14:45｜更新：2026-12-13 14:56*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1325x900_wmky_0_C20261213000081.jpg&q=75" alt="第3屆王楊嬌體育賽事創紀錄獎13日舉行頒獎典禮，拿下亞運游泳金牌的王冠閎既是獲獎人也是頒獎人，他表示：「很開心越來越多民間團體注意到運動員，給予我們最大的肯定。」中央社記者黎建忠攝 115年12月13日"></div>
-
-<p align="center"><em>第3屆王楊嬌體育賽事創紀錄獎13日舉行頒獎典禮，拿下亞運游泳金牌的王冠閎既是獲獎人也是頒獎人，他表示：「很開心越來越多民間團體注意到運動員，給予我們最大的肯定。」中央社記者黎建忠攝 115年12月13日</em></p>
-
-（中央社記者 黎建忠 台北13日電）第3屆王楊嬌體育賽事創紀錄獎今天舉行頒獎典禮，拿下亞運游泳金牌的王冠閎既是獲獎人也是頒獎人，他表示：「很開心越來越多民間團體注意到運動員，給予我們最大的肯定。」
-
-「王楊嬌體育賽事創紀錄獎」由公益信託王楊嬌信望愛基金與財團法人大眾教育基金會於2024年創立，首屆以奧運、帕運選手為主要表揚對象，後續則擴大獎勵範圍，讓更多運動員被看見。
-
-運動部長李洋今天也出席頒獎典禮，他在2024年也靠著巴黎奧運衛冕羽球男雙金牌，成為王楊嬌獎的獲獎人之一；他致詞時表示，很感謝除了政府以外，有這麼多民間企業及團體，願意投入運動的行列，給予運動員更多支持的力量。
-
-拿下今年名古屋亞運游泳金牌的王冠閎，靠著在今年全大運打破全國男子100公尺蝶式紀錄而二度獲獎，他同時也擔任破全國中等學校游泳紀錄選手的頒獎人，傳承意味相當濃厚。
-
-王冠閎告訴中央社記者，「今年拿到亞運金牌，又再度獲得王楊嬌獎項，可以算是很完美的一年，很開心有越來越多的民間團體願意頒發獎項鼓勵運動員，畢竟包括游泳在內等綜合性運動，在國內都比較冷門、比較難被大眾看見。」
-
-王冠閎也提到，接下來會投入冬季訓練，為明年的比賽打底，「我會持續訓練到明年2月，最重要的比賽就是世界大學運動會、世界游泳錦標賽，希望可以在這2項賽事的高強度刺激下，直接達到洛杉磯奧運的A標參賽標準。」
-
-今年王楊嬌體育賽事創紀錄獎也首度納入冬季奧運，共6名冬奧選手獲獎；總共則有49名選手獲獎，這3屆以來，已經累積頒發新台幣4990萬元獎金。（編輯：李淑華）1151213
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div>
-
-<p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div>
-
-<p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div>
-
-<p align="center"><em>Android App下載</em></p>
-
-> 原文出處：[王冠閎獲頒王楊嬌賽事創紀錄獎　感謝民間團體肯定](https://www.cna.com.tw/news/aspt/202612130094.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---

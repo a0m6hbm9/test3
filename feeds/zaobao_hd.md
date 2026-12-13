@@ -68,7 +68,7 @@
 
 谈及鸡饭摊，傅宝贵说，他会尽力继续经营，直到自己不得不放弃为止。“没多少人会愿意来接手一个普普通通的摊位。”
 
-他也强调，他并非要寻求资助。他目前已经出院，计划星期一（14日）恢复营业。
+他也强调，他并非要寻求资助。他目前已经出院，计划下星期一（14日）恢复营业。
 
 > 原文出處：[心脏病复发仍想撑下去 鸡饭摊主：直到做不动为止](https://www.zaobao.com.sg/news/singapore/story20261213-10147334)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
 
@@ -92,13 +92,13 @@
 
 劳先生说，之前也曾看见食堂门口有老鼠跑来跑去，希望事件能引起有关部门重视。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F298703e98c63f8aae928fcbe066a6871e5db73344ecfa08d77189097db2b4610&q=75" alt="饮料惊见死苍蝇漂浮 消费者举报 食品局调查"></div>
+
+<p align="center"><em>饮料惊见死苍蝇漂浮 消费者举报 食品局调查</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7d9dd33a8fd964cd0cab94f7de51db5d4acb341a2977e141533ba5b2225d89cb&q=75" alt="本地鼠洞数量回升近18%至4000个 组屋区最多"></div>
 
 <p align="center"><em>本地鼠洞数量回升近18%至4000个 组屋区最多</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F6b1b25c369bcf888832801c504d7d45d97ba86f9ef5a8e7fb8430fc10b4cde7a&q=75" alt="硕鼠乱窜溜上水粿 食品局展开调查"></div>
-
-<p align="center"><em>硕鼠乱窜溜上水粿 食品局展开调查</em></p>
 
 记者星期六晚上走访时，一进入食堂，便闻到浓浓的消毒水味，几名身穿制服的清洁人员正在食堂内忙碌地进行清洁工作。
 
@@ -420,6 +420,44 @@
 
 
 ---
+### 谢锋：习近平年内二度访美实现中美关系历史性大年圆满收官
+
+*2026-12-13 16:14*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcd90aa737cd64599d03425d869edbdd2de712c2a00264bd3b515396bd28970df%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国国家主席星期日（12月13日）离京赴美参加G20峰会，中共中央机关报《人民日报》同日刊登谢锋题为《不断推动中美建设性战略稳定关系取得新进展》的署名文章。图为11月19日，美国总统特朗普（左）赴深圳参加APEC峰会期间，与习近平在麒麟山庄步行前往参加午宴时，欣赏现场演奏的音乐。 （路透社）"></div>
+
+<p align="center"><em>中国国家主席星期日（12月13日）离京赴美参加G20峰会，中共中央机关报《人民日报》同日刊登谢锋题为《不断推动中美建设性战略稳定关系取得新进展》的署名文章。图为11月19日，美国总统特朗普（左）赴深圳参加APEC峰会期间，与习近平在麒麟山庄步行前往参加午宴时，欣赏现场演奏的音乐。 （路透社）</em></p>
+
+中国国家主席习近平赴美出席二十国集团（G20）峰会并将与美国总统特朗普会晤之际，中国驻美国大使谢锋在官媒撰文，称习近平年内二度访美，实现中美关系历史性、标志性“大年”的圆满收官。
+
+习近平星期天（12月13日）上午乘专机离京，赴美国迈阿密出席G20峰会。同日，中共中央机关报《人民日报》刊登谢锋题为《不断推动中美建设性战略稳定关系取得新进展》的署名文章。
+
+文章指出，习近平此行是继9月成功对美国进行国事访问之后，年内第二次访问美国，将为中美关系稳定发展继续注入强劲动能，实现中美关系历史性、标志性“大年”的圆满收官。
+
+谢锋提到，中美要坚定相向而行的步伐。他引述习近平指出，构建中美建设性战略稳定关系是前无古人的开创性事业，需要敢闯敢试、脚踏实地、善作善成。中美双方各部门、各层级都应以钉钉子精神落实好两国元首达成的共识，不断拉长合作清单，压缩问题清单。
+
+他呼吁双方把尊重、公平、对等落到实处，坚持合作是主流，竞争有边界，分歧管得住，和平可预期，巩固中美关系稳定改善势头。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbadcd63bf60f3fc64a8d3f33a505f547099fdd679d7c5749e8a4f4149ec34622&q=75" alt="“习特四会”前中美贸易休兵科技博弈加剧 学者：明年或开打新一轮科技战"></div>
+
+<p align="center"><em>“习特四会”前中美贸易休兵科技博弈加剧 学者：明年或开打新一轮科技战</em></p>
+
+谢锋也强调台湾问题是中国核心利益中的核心，美方务必慎之又慎，严格按照中美三个联合公报妥善处理。
+
+在经贸关系领域，谢锋指出，中美经贸关系的本质是互利共赢，两国产业界、老百姓热切期盼扩大合作。他呼吁两国应积极落实经贸磋商成果，不断做大互利互惠蛋糕。
+
+谢锋也强调，合作是双行道，美方应公平对待中国企业，停止将经贸合作泛安全化、政治化。
+
+面对世界之变、时代之变、历史之变，谢锋指出，中美两个大国肩负着促进人类发展进步的历史重任，要彰显世界大国的担当。
+
+他呼吁两国坚定维护战后国际秩序，维护《联合国宪章》宗旨，防止军国主义复活。
+
+谢锋在文末指出，在即将举行的G20迈阿密峰会上，中美等全球主要经济体将加强战略沟通，深化政策协调，为推动世界经济强劲、可持续、平衡、包容增长展现魄力和担当。
+
+> 原文出處：[谢锋：习近平年内二度访美实现中美关系历史性大年圆满收官](https://www.zaobao.com.sg/news/china/story20261213-10147880)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
+
+
+---
 ### 不敌巴西名将 王楚钦无缘WTT总决赛男单决赛
 
 *2026-12-13 15:45*
@@ -427,8 +465,6 @@
 不敌巴西名将 王楚钦无缘WTT总决赛男单决赛
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe59134acc4cb91244bab5bdcadc7ab01b3e642646602820f41bc1d53194cc396%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="12月13日在香港举行的2026世界乒乓球职业大联盟（WTT）香港总决赛男单半决赛中，中国选手王楚钦3比4不敌巴西选手雨果·卡尔德拉诺，无缘决赛。 （新华社）"></div>
-
-<p align="center"><em>12月13日在香港举行的2026世界乒乓球职业大联盟（WTT）香港总决赛男单半决赛中，中国选手王楚钦3比4不敌巴西选手雨果·卡尔德拉诺，无缘决赛。 （新华社）</em></p>
 
 12月13日在香港举行的2026世界乒乓球职业大联盟（WTT）香港总决赛男单半决赛中，中国选手王楚钦3比4不敌巴西选手雨果·卡尔德拉诺，无缘决赛。 （新华社）
 
@@ -450,9 +486,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F465cf61730c30a2f76b709fbb7c98e0500f5e37518d7f437545b88dd660ec447&q=75" alt="中国国乒主帅遭围堵辱骂 《人民日报》吁斩断饭圈利益链"></div>
 
-<p align="center"><em>中国国乒主帅遭围堵辱骂 《人民日报》吁斩断饭圈利益链</em></p>
-
 南京大屠杀幸存者首次缺席国家公祭仪式 登记在册幸存者剩19人
+
+谢锋：习近平年内二度访美实现中美历史性大年圆满收官
 
 > 原文出處：[不敌巴西名将 王楚钦无缘WTT总决赛男单决赛](https://www.zaobao.com.sg/news/china/story20261213-10147744)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
 
@@ -478,7 +514,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F496db7cf994154c8c42342ba745f220cbeecef4c22163e067e384b3d5fd06d4c&q=75" alt="中国举行南京大屠杀公祭 刘国中警告日本军国主义死灰复燃"></div>
 
-<p align="center"><em>中国举行南京大屠杀公祭 刘国中警告日本军国主义死灰复燃</em></p>
+不敌巴西名将 王楚钦无缘WTT总决赛男单决赛
 
 > 原文出處：[南京大屠杀幸存者首次缺席国家公祭仪式 登记在册幸存者剩19人](https://www.zaobao.com.sg/news/china/story20261213-10147696)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
 
@@ -512,8 +548,6 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4047377fc261304b9fe353b2309aa2808975d8c93b28bfc0ea0ac80f9cf735ab%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="香港首富李嘉诚的次子李泽楷星期六（12月12日）携一名金发女伴，出席霍英东集团副主席霍启山的结婚酒会。 （互联网）"></div>
 
-<p align="center"><em>香港首富李嘉诚的次子李泽楷星期六（12月12日）携一名金发女伴，出席霍英东集团副主席霍启山的结婚酒会。 （互联网）</em></p>
-
 香港首富李嘉诚的次子李泽楷星期六（12月12日）携一名金发女伴，出席霍英东集团副主席霍启山的结婚酒会。 （互联网）
 
 香港首富李嘉诚的次子李泽楷星期六（12月12日）携一名金发女伴，出席已故香港爱国商人霍英东的孙子、霍英东集团副主席霍启山的结婚酒会。
@@ -530,13 +564,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1a902a2f0fe9eab23ca392a5f8f283ab1e71d146ed487660d9d204dcd56c3ae1&q=75" alt="【图集】霍启山大婚 李家超梁振英林郑月娥等人到贺"></div>
 
-<p align="center"><em>【图集】霍启山大婚 李家超梁振英林郑月娥等人到贺</em></p>
-
 霍启山娜然婚宴细节曝光：新娘华语谢宾客 弟媳孕肚成焦点
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb3ccc46cee0586807bfae1f08f81861e52bc00982553ba2f8c15de3ebab51ad3&q=75" alt="霍启山娜然婚宴细节曝光：新娘华语谢宾客 弟媳孕肚成焦点"></div>
-
-<p align="center"><em>霍启山娜然婚宴细节曝光：新娘华语谢宾客 弟媳孕肚成焦点</em></p>
 
 目前尚不清楚这名女子的身份、国籍，以及她与李泽楷的关系。
 
@@ -588,13 +618,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F32cec45dfeb4591421519b3d7f3b31b37d7e18c7bd12f559fc1ef2f6597bce50&q=75" alt="中国媒体：娃哈哈董事长兼总经理许思敏辞职"></div>
 
-<p align="center"><em>中国媒体：娃哈哈董事长兼总经理许思敏辞职</em></p>
-
 香港高院再驳回宗馥莉上诉申请 维持冻结18亿美元资产
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F35ffe042531fb58be1d050706ef1d3ab6b194ab92965f2e796c80e1119829532&q=75" alt="香港高院再驳回宗馥莉上诉申请 维持冻结18亿美元资产"></div>
-
-<p align="center"><em>香港高院再驳回宗馥莉上诉申请 维持冻结18亿美元资产</em></p>
 
 中国举行南京大屠杀公祭 刘国中警告日本军国主义死灰复燃
 
@@ -694,29 +720,43 @@
 
 
 ---
-### 英语四级考翻译中国传统文化用语 考生大呼吃力
+### 道德黑客测试揭漏洞 斐济称已修复移民局门户网站
 
-*2026-12-13 12:25*
+*2026-12-13 16:15*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc6d85e6d7ff25847a53d88da1afce6fa996c390f7cbc53659c02b6243207dd86%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="2022年7月13日，斐济塞鲁阿村（Serua Village）的儿童在海堤旁玩耍。 （路透社档案照片）"></div>
 
-英语四级考翻译中国传统文化用语 考生大呼吃力
+<p align="center"><em>2022年7月13日，斐济塞鲁阿村（Serua Village）的儿童在海堤旁玩耍。 （路透社档案照片）</em></p>
 
-今年的中国英语四级考试中，出现许多需要翻译的中国传统文化特色用语，令不少考生大呼吃力。
+一名自称道德黑客的男子攻破了六个国家的移民系统，获取了大量全球知名人士的护照信息后，被攻击的国家之一斐济称，已修复了黑客在移民门户网站中所发现的漏洞。
 
-据荆楚网报道，中国大学英语四级考试（CET-4）星期六（12月12日）结束后，“四级翻译”迅速登上社交平台热搜榜。
+法新社报道，驻美国的黑客兹维尔（Eaton Zveare）星期五（12月11日）说，他攻破了尼日利亚、埃塞俄比亚、斐济、斯里兰卡、赞比亚和加纳六个国家的网上移民系统，并将结果通报给了这六个国家的有关机构。
 
-有考生回忆，今年翻译题涉及多个具浓厚中国本土文化色彩的题目，包括“月老牵红线”、介绍中国算盘等，以及“一方有难，八方支援”。作文题目也涉及“三百六十行，行行出状元”“三个臭皮匠顶个诸葛亮”等俗语。
+兹维尔也在经过涂黑处理后，公开了大量名人的护照资料和签证申请资料，涉及英国、丹麦和瑞典王室成员、法国和印度领导人、数名英国前首相，以及科技先驱比尔·盖茨等人。
 
-令人啼笑皆非的是，有考生干脆将“红线”译作“red things”。至于“一方有难，八方支援”，更有人译成“one people in danger, eight people is coming”。
+兹维尔称，斐济去年10月重新启用移民中心网站时，未采取任何安全措施，使网站存在漏洞，让他得以查看2万4000份附有大量私人信息的签证和准证申请。
 
-考后有教育博主分享参考译法，指“月老”可译作“Matchmaker”，“三个臭皮匠，顶个诸葛亮”则可用“Two heads are better than one”对应。
+他还在博客文章中写道：“斐济这个岛国，向来受游客和新婚夫妇欢迎，现在也成了黑客的目标！”
 
-日中韩文化部长会议重启无期 城市间交流仍持续
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe22a9c29c1ad06cb45b9608c964720966f66138ee36e030b07a18d47d9c84643&q=75" alt="雀巢证实遭黑客入侵 传被勒索8000万美元"></div>
 
-香港接连发生网安事故 约600企业申请AI保安扫描
+<p align="center"><em>雀巢证实遭黑客入侵 传被勒索8000万美元</em></p>
 
-> 原文出處：[英语四级考翻译中国传统文化用语 考生大呼吃力](https://www.zaobao.com.sg/news/china/story20261213-10146794)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdb7ea401719ab2604e99941aaa6f962d9870fe5762836b8e5599296d2c380ca6&q=75" alt="黑攻白防 白帽黑客网安隐形守护者"></div>
+
+<p align="center"><em>黑攻白防 白帽黑客网安隐形守护者</em></p>
+
+斐济移民局星期六（12日）证实，兹维尔确实“进行了一次漏洞测试”，并在“斐济移民局网上门户发现了一些漏洞”。
+
+移民局秘书萨卢萨卢（Aliki Salusalu）说，兹维尔已将漏洞测试结果提交给斐济网络安全机构，后者随即通知了移民部。
+
+萨卢萨卢在声明中说，移民部已与供应商合作，解决这些漏洞。兹维尔随后也再次进行漏洞测试，“在发布前重新确认了所有系统漏洞都已得到解决”。
+
+他也强调，“迄今没有证据显示发生任何数据丢失或系统受损的情况”。
+
+斐济这个人口约90万的太平洋岛国，每年接待约100万名游客，其中近半数来自澳大利亚。
+
+> 原文出處：[道德黑客测试揭漏洞 斐济称已修复移民局门户网站](https://www.zaobao.com.sg/news/world/story20261213-10147837)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
 
 
 ---
@@ -802,8 +842,6 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6b7480dd3ea97ce10e988dc182d38762fec7e5478bbcb676739ac34557fa43d3%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="日本全日本空输公司发现有人试图非法入侵电脑系统，已暂停包括网上预订机票在内的会员服务，但航班运作不受影响。 （档案照片）"></div>
 
-<p align="center"><em>日本全日本空输公司发现有人试图非法入侵电脑系统，已暂停包括网上预订机票在内的会员服务，但航班运作不受影响。 （档案照片）</em></p>
-
 日本全日本空输公司发现有人试图非法入侵电脑系统，已暂停包括网上预订机票在内的会员服务，但航班运作不受影响。 （档案照片）
 
 全日空航空发现有人试图非法入侵部分电脑系统，已暂停包括网上预订机票在内的会员服务，但航班运作不受影响。
@@ -820,13 +858,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb048a9044c4cf68b0a9dfeb674ef423b5ccd0e7ed56a7c059031fbe96140f876&q=75" alt="樟宜机场170万名乘客护照资料被窃 民航局吁业者加强网安监护"></div>
 
-<p align="center"><em>樟宜机场170万名乘客护照资料被窃 民航局吁业者加强网安监护</em></p>
-
 三家欧洲廉航支付合作方遭网络攻击 近60万乘客资料外泄
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6f6acc45758e3365694651ae7983956da4f0899cd85e426dc3103370803a610c&q=75" alt="三家欧洲廉航支付合作方遭网络攻击 近60万乘客资料外泄"></div>
-
-<p align="center"><em>三家欧洲廉航支付合作方遭网络攻击 近60万乘客资料外泄</em></p>
 
 美国清真寺枪击案后再爆冲突 右翼活动人士被拘留
 
@@ -984,8 +1018,6 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff975e4787214bd91978271bac8598196d8c475857571bcb263aa435fb6997a8e%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="朝鲜警告，日本部署远程攻击武器的军事设施将成为朝鲜战略武器的打击目标，并指责东京推行危险的军事扩张政策，威胁区域安全。 （路透社/示意图）"></div>
 
-<p align="center"><em>朝鲜警告，日本部署远程攻击武器的军事设施将成为朝鲜战略武器的打击目标，并指责东京推行危险的军事扩张政策，威胁区域安全。 （路透社/示意图）</em></p>
-
 朝鲜警告，日本部署远程攻击武器的军事设施将成为朝鲜战略武器的打击目标，并指责东京推行危险的军事扩张政策，威胁区域安全。 （路透社/示意图）
 
 朝鲜警告，部署远程攻击武器的军事设施将成为战略武器的打击目标，并指责东京推行危险的军事扩张政策，威胁区域安全。
@@ -1002,13 +1034,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa4c6b614fc40659664d7c9e67e12cd85611e70fb27f59c5082fdbf4de52b82e2&q=75" alt="日本在北海道部署远程导弹 北京批以防卫为名行军事扩张之实"></div>
 
-<p align="center"><em>日本在北海道部署远程导弹 北京批以防卫为名行军事扩张之实</em></p>
-
 高市赴美前夕军费增至66万亿日元 为访美送大礼
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd9b3ef2c1f21714a260448f59212db465b63419488edccd9af9b7bb22d656725&q=75" alt="高市赴美前夕军费增至66万亿日元 为访美送大礼"></div>
-
-<p align="center"><em>高市赴美前夕军费增至66万亿日元 为访美送大礼</em></p>
 
 朝鲜今年以来多次谴责日本的军事活动，并抨击日本、韩国和美国日益密切的安全合作及联合军事演习，指三国为发动侵略行动做准备。
 
@@ -1051,46 +1079,6 @@
 万斯指出，如今部分民主党人也支持推动制造业回流美国，几乎没有国会议员会公开赞扬工厂外迁，称之为惠及全民的高效资本配置。这说明特朗普的“让美国再次伟大”政策已占据上风。
 
 > 原文出處：[万斯宣告全球主义时代结束 吁企业与工人共享繁荣成果](https://www.zaobao.com.sg/news/world/story20261213-10146411)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
-
-
----
-### 特朗普据报促泽连斯基赴莫斯科与普京直接谈判
-
-*2026-12-13 08:22*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F918e903097eaf3bafe412362e87fd338c007a653b00f5e5452f40a5a5ad76aa7%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="据报，美国总统特朗普（右）敦促乌克兰总统泽连斯基（左）前往莫斯科，与俄罗斯总统普京直接谈判。9月22日，特朗普与泽连斯基在纽约出席第81届联合国大会期间进行会晤。 （路透社）"></div>
-
-<p align="center"><em>据报，美国总统特朗普（右）敦促乌克兰总统泽连斯基（左）前往莫斯科，与俄罗斯总统普京直接谈判。9月22日，特朗普与泽连斯基在纽约出席第81届联合国大会期间进行会晤。 （路透社）</em></p>
-
-美国 总统 特朗普 证实，他与 乌克兰 总统泽连斯基通电话，双方谈话气氛良好，但他对 俄乌 迟迟未能达成和平协议感到不满。据报， 特朗普敦促泽连斯基前往莫斯科 ，与俄罗斯总统普京直接谈判。
-
-路透社报道，特朗普星期六（12月12日）向记者证实，他前一天与泽连斯基通电话。
-
-他说：“谈话气氛非常好。我告诉他，你们必须达成协议、签署协议，结束这一切。你们必须结束这场每月造成2万5000人死亡的战争。”
-
-不过，英国《金融时报》星期六率先报道两人通话的消息，并指这场长达50分钟的通话气氛紧张。特朗普据报指责泽连斯基阻碍和平进程，质疑基辅是否真心寻求和平，并敦促他赴莫斯科与普京直接谈判，尽快达成协议。
-
-美国总统特使威特科夫近两年来致力于推动结束俄乌战争，但进展甚微。普京本周誓言继续作战，扩大俄罗斯在乌克兰控制的领土范围。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa0ec16402b87c0d05582bbe28fc26200ce5bbe258f367c56465d8f3a2ae9459c&q=75" alt="特朗普威胁削减对乌援助 泽连斯基促美国向俄施压"></div>
-
-<p align="center"><em>特朗普威胁削减对乌援助 泽连斯基促美国向俄施压</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd120a48af0730f8d39d015a6d9e6628b06536ca0beee0ecb797ee71ab1339571&q=75" alt="泽连斯基：俄在战场上处于多年来最弱状态"></div>
-
-<p align="center"><em>泽连斯基：俄在战场上处于多年来最弱状态</em></p>
-
-另一方面，泽连斯基在英国天空新闻台星期六播出的专访中，对未获邀出席下星期一（14日）在美国佛罗里达州揭幕的 二十国集团（G20）峰会 表示失望。
-
-他指出，俄军星期五（11日）袭击乌克兰东南部两辆巴士，造成27人死亡，乌克兰迫切需要国际社会发出强有力的信号。
-
-他说：“如果他们不邀请乌克兰，就意味着乌克兰不是他们议程的核心，也不是全球议程的核心。”
-
-泽连斯基透露，美方主办单位以峰会主要讨论全球经济为由，未邀请乌克兰出席。
-
-他说：“他们说经济是首要任务。不，人民才是首要任务。对我们来说，乌克兰能够出席峰会很重要，这不是关乎我个人的事。”
-
-> 原文出處：[特朗普据报促泽连斯基赴莫斯科与普京直接谈判](https://www.zaobao.com.sg/news/world/story20261213-10146393)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
 
 
 ---
@@ -1398,8 +1386,6 @@ Anthropic星期五收盘后将纳入富时罗素指数
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3df858c2893830ace07a83380fe6bc6d09b8da31482b6b290f694ad1d07a177f%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="人工智能公司Anthropic将于星期五（12月11日）收盘后被纳入富时罗素（FTSE Russell）指数。 （路透社）"></div>
 
-<p align="center"><em>人工智能公司Anthropic将于星期五（12月11日）收盘后被纳入富时罗素（FTSE Russell）指数。 （路透社）</em></p>
-
 人工智能公司Anthropic将于星期五（12月11日）收盘后被纳入富时罗素（FTSE Russell）指数。 （路透社）
 
 公司Anthropic将于星期五（12月11日）收盘后被纳入富时罗素（FTSE Russell）指数。这是罗素指数30多年来首次在一年内进行多次成份股调整。
@@ -1414,13 +1400,9 @@ Anthropic预测：若不加管控 AI最快2028年底全面超越顶尖人类
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff9cde6730c0ab6a3e15440a16c8d829c918c615f188e780cdc16700305d91d9d&q=75" alt="Anthropic预测：若不加管控 AI最快2028年底全面超越顶尖人类"></div>
 
-<p align="center"><em>Anthropic预测：若不加管控 AI最快2028年底全面超越顶尖人类</em></p>
-
 IPO后疑虑逐渐消退 Anthropic将迎华尔街投资评估
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F524a53586f3819d8fbd7082de66eee7a8c7d2cd6982bb6ea656c1930661e88ff&q=75" alt="IPO后疑虑逐渐消退 Anthropic将迎华尔街投资评估"></div>
-
-<p align="center"><em>IPO后疑虑逐渐消退 Anthropic将迎华尔街投资评估</em></p>
 
 乐高创始家族将全资收回“乐高乐园”全部股权
 
@@ -1449,8 +1431,6 @@ IPO后疑虑逐渐消退 Anthropic将迎华尔街投资评估
 哥伦比亚超市发生人质劫持事件 劫持者随后遭击毙
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1d8dcd880e9882d0baee6675a8cf13b6d5b3ed64edbe4f3b6ec142f94eab9356&q=75" alt="哥伦比亚超市发生人质劫持事件 劫持者随后遭击毙"></div>
-
-<p align="center"><em>哥伦比亚超市发生人质劫持事件 劫持者随后遭击毙</em></p>
 
 特朗普将在G20峰会期间与越南签署贸易协议
 
@@ -1562,8 +1542,6 @@ IPO后疑虑逐渐消退 Anthropic将迎华尔街投资评估
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4a6914b14b37d034fcc3e0ac1dadd4b797b8bd0b0aeaede16131d3e43b923440%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="第13届砂拉越邦选举星期六（12月12日）投票。根据非正式计票结果，砂拉越邦看守总理阿邦佐哈里领导的砂盟已经胜选。 （海峡时报）"></div>
 
-<p align="center"><em>第13届砂拉越邦选举星期六（12月12日）投票。根据非正式计票结果，砂拉越邦看守总理阿邦佐哈里领导的砂盟已经胜选。 （海峡时报）</em></p>
-
 第13届砂拉越邦选举星期六（12月12日）投票。根据非正式计票结果，砂拉越邦看守总理阿邦佐哈里领导的砂盟已经胜选。 （海峡时报）
 
 根据非正式计票结果，砂拉越政党联盟在第13届砂拉越邦选举中，已赢得总数82个邦议席中的至少71席，达到组建政府所需的简单多数门槛，蝉联执政。
@@ -1583,8 +1561,6 @@ IPO后疑虑逐渐消退 Anthropic将迎华尔街投资评估
 马国砂拉越选举：11月28日提名 12月12日投票
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fab31c817f300df82021ba65fb523ffd301fedf2fb080e975b5ad5b307abf7444&q=75" alt="马国砂拉越选举：11月28日提名 12月12日投票"></div>
-
-<p align="center"><em>马国砂拉越选举：11月28日提名 12月12日投票</em></p>
 
 砂盟横扫77席狂胜蝉联执政 学者：西马政党未来大选仍须“看砂脸色”
 
@@ -1612,13 +1588,9 @@ IPO后疑虑逐渐消退 Anthropic将迎华尔街投资评估
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd5dee08694e1fb808458cb048b3c663640ce368da1a09c62a2d93e128c0a0f2c&q=75" alt="塞尔维亚炸药厂大爆炸引发2.8级地震 至少11死1600余伤"></div>
 
-<p align="center"><em>塞尔维亚炸药厂大爆炸引发2.8级地震 至少11死1600余伤</em></p>
-
 韩国江原道山林发生大火迅速蔓延 500多人紧急疏散
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe9e1c35dfe9be8d147fb3ecc33b110486258b56823721e3a6b11a43ee5d88e14&q=75" alt="韩国江原道山林发生大火迅速蔓延 500多人紧急疏散"></div>
-
-<p align="center"><em>韩国江原道山林发生大火迅速蔓延 500多人紧急疏散</em></p>
 
 截至下午4时20分，消防员和紧急救援人员仍在努力控制火势，目前暂未接获人员伤亡或财产损失的报告。
 
@@ -1728,8 +1700,6 @@ IPO后疑虑逐渐消退 Anthropic将迎华尔街投资评估
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fce1f9085268b34de7b292557c05fff2e5d08d80dcda045ba56efe788e9560397%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="载有近1500名缅甸移民的缅军舰艇星期星期六（12月12日）抵达仰光附近的港口城镇丹林，这些移民的亲属在海军基地外等候。 （法新社）"></div>
 
-<p align="center"><em>载有近1500名缅甸移民的缅军舰艇星期星期六（12月12日）抵达仰光附近的港口城镇丹林，这些移民的亲属在海军基地外等候。 （法新社）</em></p>
-
 载有近1500名缅甸移民的缅军舰艇星期星期六（12月12日）抵达仰光附近的港口城镇丹林，这些移民的亲属在海军基地外等候。 （法新社）
 
 马来西亚第二次通过海路遣返的近1500名缅甸移民星期六抵达缅甸。
@@ -1746,13 +1716,9 @@ IPO后疑虑逐渐消退 Anthropic将迎华尔街投资评估
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F95e3505ac7faba570dbffdd8cc1026726383ccf5b6bf61fb64c97fac4dc91772&q=75" alt="联合国人权理事会促缅甸履行种族灭绝裁决 安理会同步开会施压"></div>
 
-<p align="center"><em>联合国人权理事会促缅甸履行种族灭绝裁决 安理会同步开会施压</em></p>
-
 马国第二轮遣返行动 1450缅甸人乘军舰回国
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1e301908bfce08dbf04e3535ca5467812a0b962878cab11e208fd449e689fa8a&q=75" alt="马国第二轮遣返行动 1450缅甸人乘军舰回国"></div>
-
-<p align="center"><em>马国第二轮遣返行动 1450缅甸人乘军舰回国</em></p>
 
 人权组织则警告，将移民遣返回饱受战乱蹂躏的缅甸，可能危及他们的安全。
 

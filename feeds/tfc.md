@@ -516,8 +516,6 @@ Q：在 AI 生成內容氾濫的時代，事實查核還有意義嗎？ A：正�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F156989-4.jpg&q=75" alt="網傳選務人員在投票所直接稱，若未要投公投票的直接到特定地點排隊就好，質疑是引導民眾不領票。"></div>
 
-<p align="center"><em>網傳選務人員在投票所直接稱，若未要投公投票的直接到特定地點排隊就好，質疑是引導民眾不領票。</em></p>
-
 網傳選務人員在投票所直接稱，若未要投公投票的直接到特定地點排隊就好，質疑是引導民眾不領票。
 
 依投票所工作人員手冊的總則，明定選務人員，不得暗示或干預民眾不行使或行使投票權，也就是說不能直接命令民眾不要投公投，依照網傳文字敘述，難以判定選務人員口語意思。
@@ -2087,8 +2085,6 @@ Pagella Politica 與 Facta 副執行長托馬索・卡內塔（Tommaso Canetta�
 2026青年查證挑戰賽「se4rch.net」開放報名至11月20日，邀請15至24歲青年組隊參賽，透過線上即時對戰提升查證能力，爭取台灣賽與國際賽獎金。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F155812-1.png&q=75" alt="2026青年查證挑戰賽「se4rch.net」"></div>
-
-<p align="center"><em>2026青年查證挑戰賽「se4rch.net」</em></p>
 
 2026青年查證挑戰賽「se4rch.net」
 

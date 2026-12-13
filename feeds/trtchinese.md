@@ -62,6 +62,8 @@
 
 根据该公司网站上的信息，这座工厂成立于1938年，是世界上少数拥有自主技术生产高破坏力爆炸物的工厂之一。
 
+土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制
+
 埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案
 
 土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
@@ -183,6 +185,10 @@
 桑达尔驳斥了将太空军事化视为“既成事实”——即不可逆转状况——的看法。
 
 桑达尔补充道：“我拒绝这种观点，相反，我呼吁政策制定者采取更强有力的措施，将这个‘恶魔’重新装回瓶中。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F09%2F6b18ebec5fb7c92fdd7e5358%2Foriginal%2F1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG&q=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
 
 > 原文出處：[新一轮太空竞赛：目标是轨道军事优势](https://www.trtzhongwen.com/article/a3063b9d864a)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -310,8 +316,6 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F12%2F6b1d961a97c3f49c06dd9519%2Foriginal%2F05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg&q=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div>
 
-<p align="center"><em>特朗普称密尔沃基清真寺遭枪击事件“可怕”</em></p>
-
 美国密尔沃基市清真寺遭武装袭击。（AA）（资料图） / Anadolu Agency (Wire)
 
 特朗普在白宫前对记者表示，他们仍在收集有关这起袭击的信息，并称这起袭击“可怕”。
@@ -327,8 +331,6 @@
 当地穆斯林社区成员此前表示，在袭击中丧生的21岁保安名叫戴维·奥尔斯顿。
 
 密尔沃基警察局长杰弗里·诺曼此前表示，奥尔斯顿出手阻止袭击者，避免了更多人员伤亡。
-
-土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制
 
 埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案
 
@@ -708,6 +710,14 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 塔什奇表示，土耳其在开展外交接触的同时保持实地存在，这对发展与利比亚各派系的关系起到了积极作用。预计未来双方的合作将围绕维护利比亚的统一、保护其资源以及捍卫其在东地中海的权益而推进。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F09%2F6b18ebec5fb7c92fdd7e5358%2Foriginal%2F1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG&q=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F08%2F14%2F6a7edf848d43cef76fafdf98%2Foriginal%2F1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg&q=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div>
+
+<p align="center"><em>日本各机场发生的系统故障导致航班延误和取消</em></p>
+
 > 原文出處：[土耳其与利比亚的海上管辖权协议为何重要？](https://www.trtzhongwen.com/article/fa12b6b08065)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -802,8 +812,6 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F08%2F03%2F6a70ed1ce5b6b5c457546ce3%2Foriginal%2Fbe9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp&q=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div>
 
-<p align="center"><em>埃尔多安总统与沙特阿拉伯王储萨勒曼通电话</em></p>
-
 埃尔多安总统与沙特阿拉伯王储萨勒曼举行会晤。（AA）（资料图） / َAA
 
 电话会谈中，双方讨论了土耳其与沙特阿拉伯的双边关系以及地区和全球议题。
@@ -815,6 +823,8 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 土耳其强烈谴责针对美国伊斯兰中心的袭击事件
 
 埃尔多安表示，土耳其正密切关注麦加防御联盟框架下开展的活动，并将继续加大支持力度。
+
+土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制
 
 埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案
 
@@ -848,8 +858,6 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F12%2F6b1cf6eafc627b401b30d408%2Foriginal%2Fe1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg&q=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div>
 
-<p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
-
 土耳其共和国外交部。（TRT新闻） / TRT Haber
 
 土耳其外交部就美国密尔沃基市一座同时作为清真寺使用的伊斯兰中心遭袭一事发表书面声明。
@@ -882,6 +890,10 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F09%2F6b18ebec5fb7c92fdd7e5358%2Foriginal%2F1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG&q=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
+
 > 原文出處：[土耳其强烈谴责针对美国伊斯兰中心的袭击事件](https://www.trtzhongwen.com/article/585866af1c3b)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -909,6 +921,8 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 土耳其强烈谴责针对美国伊斯兰中心的袭击事件
 
 预计埃尔多安还将在峰会期间与G20成员国及其他受邀国家的领导人举行双边会谈。
+
+土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制
 
 埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案
 
@@ -972,6 +986,10 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F09%2F6b18ebec5fb7c92fdd7e5358%2Foriginal%2F1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG&q=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
+
 > 原文出處：[土耳其向索马里表示慰问](https://www.trtzhongwen.com/article/2a57175f8c40)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -1029,6 +1047,8 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 中国就南海局势紧张问题对菲律宾发出严厉警告
 
 消防人员扑灭了火灾。火灾造成3人死亡，33名伤者被送往医院。
+
+土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制
 
 埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案
 
@@ -1186,8 +1206,6 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F10%2F6b1a5e87a24536f02a705872%2Foriginal%2Fbb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG&q=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div>
 
-<p align="center"><em>中国已解除对土耳其禽肉及禽制品出口的限制</em></p>
-
 【资料图】在10月双方代表团互访及设施检查后，中国解除了禁令。 / Reuters (Wire)
 
 土耳其农业和林业部周四宣布，中国已解除自2023年2月起对土耳其禽肉及相关产品实施的进口限制。
@@ -1254,6 +1272,10 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 普京说，俄罗斯计划提高核能在本国能源结构中的占比。他预计，随着人工智能技术推动电力需求增长，全球核能行业将迎来发展。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F09%2F6b18ebec5fb7c92fdd7e5358%2Foriginal%2F1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG&q=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
+
 > 原文出處：[普京：阿库尤项目正在落实埃尔多安设定的目标](https://www.trtzhongwen.com/article/d7b743e4a985)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -1267,8 +1289,6 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 能源和自然资源部长阿尔帕斯兰·拜拉克塔尔表示，尼日尔的生产将作为土耳其在国外由政府主导实施的首个黄金生产项目载入史册。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div>
-
-<p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
 
 （资料图）巴伊拉克塔尔部长：“土耳其由官方在海外开展的首次黄金生产位于尼日尔” / Anadolu Agency (Wire)
 
@@ -1331,6 +1351,8 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 工会要求将每名教师的每周工作时间降至小学22小时、中学和职业教育17小时，为优质教育投入资源，降低班级师生比例，将幼儿园、小学、初中和高中的班级人数上限分别设为13人、15人、20人和23人，并将月薪最多提高600欧元。
 
 马德里自治区政府则称，教育行业的罢工具有政治性质。政府提出加薪400欧元，并声称工会的其他要求将导致28万名学生无学可上。
+
+土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制
 
 埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案
 
@@ -1476,8 +1498,6 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F09%2F17%2F6aabe70b0a8a4fe78a47e556%2Foriginal%2F2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg&q=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div>
 
-<p align="center"><em>土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;</em></p>
-
 （资料图）国防部发言人泽基·阿克图尔克表示，美国对土耳其的诉求作出了“积极回应”。 / Anadolu Agency
 
 土耳其国防部发言人周四表示，国防部长亚沙尔·谷莱尔上周访问华盛顿期间，土方向美方表达了希望在国防相关问题上采取具体措施的期待，并得到积极回应。
@@ -1495,8 +1515,6 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 他说，安卡拉希望通过持续接触，加强与华盛顿之间的互信，并推动解除CAATSA制裁。
 
 关于S-400防空系统，阿克图尔克表示，相关工作仍在继续。
-
-土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制
 
 埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案
 
@@ -1610,6 +1628,14 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 埃尔多安表示，希望世界人权日能为巴勒斯坦人以及所有基本权利持续受到侵犯的人开启新的篇章。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F09%2F6b18ebec5fb7c92fdd7e5358%2Foriginal%2F1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG&q=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F08%2F14%2F6a7edf848d43cef76fafdf98%2Foriginal%2F1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg&q=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div>
+
+<p align="center"><em>日本各机场发生的系统故障导致航班延误和取消</em></p>
+
 > 原文出處：[埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案](https://www.trtzhongwen.com/article/35913866ecd4)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -1635,6 +1661,14 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 今天，我愿再次表示，土耳其将从我们的历史和悠久的价值观中汲取力量，继续反对压迫、不公和违法行为。我们今后也将坚定履行责任，为受压迫者发声，表达全人类的共同良知。
 
 我希望这个有意义的日子能为包括巴勒斯坦兄弟在内、所有基本权利遭到肆意践踏的人们开启一个新时期；我衷心祝贺我国人民和全人类的人权日。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F09%2F6b18ebec5fb7c92fdd7e5358%2Foriginal%2F1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG&q=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F08%2F14%2F6a7edf848d43cef76fafdf98%2Foriginal%2F1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg&q=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div>
+
+<p align="center"><em>日本各机场发生的系统故障导致航班延误和取消</em></p>
 
 > 原文出處：[埃尔多安总统发表10月12日人权日致辞](https://www.trtzhongwen.com/article/b6c3c71740d6)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -1675,6 +1709,10 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 以军对加沙北部一难民营发动袭击 致2人死亡
 
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F09%2F6b18ebec5fb7c92fdd7e5358%2Foriginal%2F1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG&q=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
 
 > 原文出處：[土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息](https://www.trtzhongwen.com/article/c55a6af4e78e)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -1717,6 +1755,10 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 以军对加沙北部一难民营发动袭击 致2人死亡
 
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F09%2F6b18ebec5fb7c92fdd7e5358%2Foriginal%2F1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG&q=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
 
 > 原文出處：[韩国和日本称：朝鲜向东海发射导弹](https://www.trtzhongwen.com/article/2212e48fb19a)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -1774,6 +1816,10 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F09%2F6b18ebec5fb7c92fdd7e5358%2Foriginal%2F1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG&q=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
+
 > 原文出處：[德国约有2.8万人露宿街头](https://www.trtzhongwen.com/article/67a081e15045)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -1799,6 +1845,8 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 斯柳萨尔表示，乌克兰军队对罗斯托夫州塔甘罗格市的袭击，导致市内4栋多层建筑、塔甘罗格机械学院的一栋建筑以及一家生产商店设备的工厂车间受损。袭击引发的火灾已被扑灭。
 
 斯柳萨尔表示，塔甘罗格发生了一场重大悲剧：“袭击造成8人死亡，78人受伤。”
+
+土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制
 
 埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案
 
@@ -1952,6 +2000,10 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F09%2F6b18ebec5fb7c92fdd7e5358%2Foriginal%2F1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG&q=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
+
 > 原文出處：[法国将研发射程达2500公里的弹道导弹](https://www.trtzhongwen.com/article/536ddb8cbd8c)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -1993,6 +2045,10 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 以军对加沙北部一难民营发动袭击 致2人死亡
 
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F09%2F6b18ebec5fb7c92fdd7e5358%2Foriginal%2F1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG&q=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
 
 > 原文出處：[特朗普：美国正“赢得对伊战争”，不会撤出该地区](https://www.trtzhongwen.com/article/8170f81fc447)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -2126,6 +2182,8 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 伯纳姆指出，为此，需要与欧洲伙伴共同推进利用被冻结俄罗斯资产的相关工作。
 
+土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制
+
 埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案
 
 土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
@@ -2242,8 +2300,6 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F07%2F15%2F6a572e43f326b018019f8553%2Foriginal%2F04b05860-9cd1-409f-a890-26cd197e1741-1784098371572.JPG&q=75" alt="泽连斯基表示乌克兰与俄罗斯核设施火灾无关"></div>
 
-<p align="center"><em>泽连斯基表示乌克兰与俄罗斯核设施火灾无关</em></p>
-
 乌克兰总统弗拉基米尔·泽连斯基 / reuters
 
 泽连斯基深夜在社交媒体账号上发布视频讲话，评述了俄乌战争在12月4日的相关进展。
@@ -2262,8 +2318,6 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 声明指出，事件发生在一处进行非核生产的场所，事发时正在开展日常工作。声明称：“不幸的是，5名工作人员在事件中丧生。”
 
-土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制
-
 埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案
 
 土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
@@ -2281,6 +2335,10 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 以军对加沙北部一难民营发动袭击 致2人死亡
 
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F09%2F6b18ebec5fb7c92fdd7e5358%2Foriginal%2F1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG&q=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
 
 > 原文出處：[泽连斯基表示乌克兰与俄罗斯核设施火灾无关](https://www.trtzhongwen.com/article/ad2aa372ce0e)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 

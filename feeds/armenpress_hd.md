@@ -6,8 +6,6 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F11%2FyCHvmopUMnVM3wk2aHQ4j4Jz3x4F9DUwkuNVf08X.webp&q=75" alt="亚美尼亚总理与独联体成员国政府首脑一起参观了《莫斯科电影公园》"></div>
 
-<p align="center"><em>亚美尼亚总理与独联体成员国政府首脑一起参观了《莫斯科电影公园》</em></p>
-
 亚美尼亚总理尼科尔.帕什尼扬与独联体成员国政府首脑一起参观了莫斯科电影公园。俄罗斯总理米哈伊尔.米舒斯京迎接了独联体伙伴们。
 
 据总理办公室介绍，政府首脑们参观了影片《莉莉娅》和《难为上帝》的拍摄场地。
@@ -26,8 +24,6 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F11%2FvJpjELFgQFwlToREhWXIDDtRR37EwbiqNHDjMdbO.webp&q=75" alt="立陶宛一直是推动亚美尼亚靠近欧盟的最坚定支持者之一：阿拉拉特.米尔佐扬"></div>
 
-<p align="center"><em>立陶宛一直是推动亚美尼亚靠近欧盟的最坚定支持者之一：阿拉拉特.米尔佐扬</em></p>
-
 亚美尼亚外交与国际贸易部长阿拉拉特.米尔佐扬在总结亚美尼亚-立陶宛欧洲一体化部长级会议时表示，立陶宛一直是推动亚美尼亚靠近欧盟的最坚定支持者之一。
 
 米尔佐扬强调，此次部长级会议再次证明了亚美尼亚与立陶宛之间不断增长且雄心勃勃的伙伴关系议程。
@@ -45,8 +41,6 @@
 立陶宛有兴趣支持亚美尼亚的欧洲道路：立陶宛外长
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F11%2FW2TKzFbsjIwkI0tIdXo1wgUHFmMX4sSs2nbKQcIP.webp&q=75" alt="立陶宛有兴趣支持亚美尼亚的欧洲道路：立陶宛外长"></div>
-
-<p align="center"><em>立陶宛有兴趣支持亚美尼亚的欧洲道路：立陶宛外长</em></p>
 
 立陶宛外交部长克斯图蒂斯.布德里斯在亚美尼亚-立陶宛欧洲一体化部长级会议后重申支持亚美尼亚的欧洲道路。
 
@@ -114,8 +108,6 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F11%2FySofLD15WVyhV0AvJCvHsxpa3HH3NFC6VSbQmktF.webp&q=75" alt="据俄罗斯外交副部长称，帕什尼扬-普京谈判是在建设性氛围中进行的"></div>
 
-<p align="center"><em>据俄罗斯外交副部长称，帕什尼扬-普京谈判是在建设性氛围中进行的</em></p>
-
 俄罗斯外交部副部长米哈伊尔.加卢津表示，亚美尼亚总理尼科尔.帕什尼扬与俄罗斯总统弗拉基米尔.普京12月初在莫斯科的会谈是在建设性氛围中进行的。
 
 加卢津在接受News.ru采访时表示，总理尼科尔.帕什尼扬将亚美尼亚-俄罗斯关系描述为战略性的。
@@ -137,8 +129,6 @@
 俄罗斯表示准备在必要时支持亚美尼亚和阿塞拜疆实现关系正常化
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F11%2Fsyc4AsEsPgosmst8E8OM8ulfO66Ra0UJAFWucMP0.webp&q=75" alt="俄罗斯表示准备在必要时支持亚美尼亚和阿塞拜疆实现关系正常化"></div>
-
-<p align="center"><em>俄罗斯表示准备在必要时支持亚美尼亚和阿塞拜疆实现关系正常化</em></p>
 
 俄罗斯外交部副部长米哈伊尔.加卢津表示，莫斯科真正关心南高加索地区的稳定，并准备在必要时支持亚美尼亚和阿塞拜疆实现关系正常化。
 
@@ -162,8 +152,6 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F10%2FpIbb9nGlZQAhNIIpFww0O5DePwExQXm9OVn6hMaO.webp&q=75" alt="尼科尔.帕什尼扬已启程对俄罗斯进行为期两天的工作访问"></div>
 
-<p align="center"><em>尼科尔.帕什尼扬已启程对俄罗斯进行为期两天的工作访问</em></p>
-
 总理尼科尔.帕什尼扬已启程对俄罗斯进行为期两天的访问，参加在莫斯科举行的欧亚经济联盟和独联体总理级会议。
 
 总理的发言人梅拉尼娅.阿鲁秋尼扬表示，欧亚政府间理事会例行会议将于12月10日举行，独联体成员国政府首脑理事会会议将于12月11日举行。
@@ -179,8 +167,6 @@
 帕什尼扬总理将出席在莫斯科举行的欧亚经济联盟和独联体总理级会议
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F10%2F3zJUcnI7SWwx1EIrVnrMwlCwzKd4Ziy7sRUpSgnx.webp&q=75" alt="帕什尼扬总理将出席在莫斯科举行的欧亚经济联盟和独联体总理级会议"></div>
-
-<p align="center"><em>帕什尼扬总理将出席在莫斯科举行的欧亚经济联盟和独联体总理级会议</em></p>
 
 亚美尼亚总理尼科尔.帕什尼扬将于12月10日前往俄罗斯首都莫斯科，参加欧亚经济联盟和独立国家联合体政府首脑理事会会议。
 
@@ -199,8 +185,6 @@
 亚美尼亚与立陶宛将举行欧洲一体化部长级会议
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F10%2Fnw5LVGeiIZs7AjcQsm39EYn6skjjV8tS87w9Jsuh.webp&q=75" alt="亚美尼亚与立陶宛将举行欧洲一体化部长级会议"></div>
-
-<p align="center"><em>亚美尼亚与立陶宛将举行欧洲一体化部长级会议</em></p>
 
 亚美尼亚外交与国际贸易部长阿拉拉特.米尔佐扬将于12月10日对立陶宛共和国进行工作访问。
 
@@ -234,8 +218,6 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F10%2F69NTnKzj0MZ7eyuQ2La4oZ3EWk4HZhMtyWdy4eLU.webp&q=75" alt="就飞地和外飞地问题已在政治层面达成协议：总理"></div>
 
-<p align="center"><em>就飞地和外飞地问题已在政治层面达成协议：总理</em></p>
-
 总理尼科尔.帕什尼扬表示，关于飞地和外飞地问题已在政治层面达成协议，而各方正朝着最终协议的方向推进。
 
 帕什尼扬12月10日在议会就2027年国家预算草案辩论作总结发言时谈到飞地和外飞地问题时说：“实质上，已在政治层面达成协议。”
@@ -257,8 +239,6 @@
 帕什尼扬总理称多家公司有兴趣为TRIPP融资
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F10%2FEqulMMluFcY7h5vhtOyLCdrpBm5yrbMCfNeQhjw4.webp&q=75" alt="帕什尼扬总理称多家公司有兴趣为TRIPP融资"></div>
-
-<p align="center"><em>帕什尼扬总理称多家公司有兴趣为TRIPP融资</em></p>
 
 总理尼科尔.帕什尼扬表示，“特朗普国际和平与繁荣之路”（TRIPP）项目的建设预计将于2027年开始。
 
@@ -284,8 +264,6 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F10%2FomJb3hsBFxQ6BngUIykyWVO8S2utB3obV5lnp14f.webp&q=75" alt="亚行预测亚美尼亚2027年实际GDP增长5.5%"></div>
 
-<p align="center"><em>亚行预测亚美尼亚2027年实际GDP增长5.5%</em></p>
-
 亚洲开发银行（ADB）发布了《亚洲发展展望》报告，预测亚美尼亚实际GDP在2026年和2027年均增长5.5%。
 
 与9月份的预测相比，亚行将2026年增长预测上调0.5个百分点，而2027年预测保持不变。
@@ -309,8 +287,6 @@
 亚美尼亚公民入境亚美尼亚的人数比出境人数多出4.4万人：总理
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F08%2F17%2FkyVliuFDgDQ00oFGlVz2pj703GfXPt5J7rB4OPRG.webp&q=75" alt="亚美尼亚公民入境亚美尼亚的人数比出境人数多出4.4万人：总理"></div>
-
-<p align="center"><em>亚美尼亚公民入境亚美尼亚的人数比出境人数多出4.4万人：总理</em></p>
 
 亚美尼亚总理尼科尔.帕什尼扬表示，截至2026年12月9日，亚美尼亚公民入境人数比出境人数多出44，000人。他是在议会政府质询环节回答“强大亚美尼亚”党团议员阿努什.米尔佐扬的提问时作出上述表述的。
 
@@ -349,8 +325,6 @@
 总理打算在同一天举行宪法和欧盟成员国问题的全民公投
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F09%2FtPhrbwii3ldSTuvJGTIZl5lEvoowEfzsoXs0XFYL.webp&q=75" alt="总理打算在同一天举行宪法和欧盟成员国问题的全民公投"></div>
-
-<p align="center"><em>总理打算在同一天举行宪法和欧盟成员国问题的全民公投</em></p>
 
 总理表示，计划在同一天举行关于通过新宪法和关于亚美尼亚加入欧盟的全民公投。据亚美尼亚通讯社报道，总理尼科尔.帕什尼扬于12月9日在政府质询环节回答议员阿图尔.霍夫汉尼斯扬的提问时宣布了这一意向。
 
@@ -400,8 +374,6 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F09%2FB4zMfXalqOL3hFLLYrrlUM8Hf1Je2zxM44rUPfKg.webp&q=75" alt="亚美尼亚外交与国际贸易副部长与瑞典外交部国务秘书讨论了两国扩大经济合作的可能性"></div>
 
-<p align="center"><em>亚美尼亚外交与国际贸易副部长与瑞典外交部国务秘书讨论了两国扩大经济合作的可能性</em></p>
-
 在访问斯德哥尔摩期间，亚美尼亚外交与国际贸易副部长瓦汉.科斯塔尼扬会见了瑞典新任外交国务秘书卡琳.奥洛夫斯多特。
 
 亚美尼亚外交部新闻稿称，会晤强调了亚美尼亚与瑞典政治对话的积极势头以及深化双边关系的机会。双方重申愿意继续作出持续努力，进一步扩大两国之间的合作议程。双方特别强调了发展贸易和经济联系、扩大经济合作以及在共同关心领域促进务实合作新机遇的重要性。
@@ -426,8 +398,6 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F09%2FIKrqr7iasIrw4VpEAmWSn6cgSn0khpqAx2r602zC.webp&q=75" alt="2026年上半年，亚美尼亚外国投资净流入额增长两倍，达到21.86亿美元"></div>
 
-<p align="center"><em>2026年上半年，亚美尼亚外国投资净流入额增长两倍，达到21.86亿美元</em></p>
-
 亚美尼亚经济部长格沃尔格·帕波扬表示，2026年前六个月亚美尼亚外国投资净流入额为21.86亿美元。
 
 帕波扬在其脸书页面发布的视频中宣布了这些数据。
@@ -447,8 +417,6 @@
 鲁比奥与菲丹讨论了推动南高加索和平的努力
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F09%2FQErhlA7JWIm6tuEAV6sdHXNxtdSqtv0RvsPTuNx8.webp&q=75" alt="鲁比奥与菲丹讨论了推动南高加索和平的努力"></div>
-
-<p align="center"><em>鲁比奥与菲丹讨论了推动南高加索和平的努力</em></p>
 
 美国国务卿马尔科.鲁比奥与土耳其外交部长哈坎.菲丹通了电话。
 
@@ -470,8 +438,6 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F09%2FRmNBR7xxfGETxv2S2oG0zYsnLUqevtQaR29fQ0Xj.webp&q=75" alt="亚美尼亚总统出席2026年阿布扎比金融周"></div>
 
-<p align="center"><em>亚美尼亚总统出席2026年阿布扎比金融周</em></p>
-
 亚美尼亚总统瓦哈根·哈恰图良在访问阿拉伯联合酋长国期间出席了2026年阿布扎比金融周（ADFW 2026）。
 
 总统办公室在新闻稿中表示，活动期间，哈恰图良总统会见了阿布扎比全球市场（ADGM）主席艾哈迈德·贾西姆·扎比。亚美尼亚证券交易所首席执行官海克·耶甘扬也出席了会晤。
@@ -491,8 +457,6 @@
 米尔佐扬与哈提卜扎德讨论了亚美尼亚-伊朗贸易和经济合作
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F09%2FmCul1q0E39cfdYp9eGHi2dg2Qcj0r7C1QrGKqw1h.webp&q=75" alt="米尔佐扬与哈提卜扎德讨论了亚美尼亚-伊朗贸易和经济合作"></div>
-
-<p align="center"><em>米尔佐扬与哈提卜扎德讨论了亚美尼亚-伊朗贸易和经济合作</em></p>
 
 亚美尼亚外交与国际贸易部长阿拉拉特.米尔佐扬接见了伊朗副外长兼政治与国际问题研究所所长赛义德.哈提卜扎德。
 
@@ -580,8 +544,6 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F08%2FCfIAGkHQfvojWPbHN4o77h32w024clNtdaOlle5t.webp&q=75" alt="帕皮基扬在《2026中国航展》展馆中了解了军事装备的先进样品"></div>
 
-<p align="center"><em>帕皮基扬在《2026中国航展》展馆中了解了军事装备的先进样品</em></p>
-
 亚美尼亚国防部长苏伦.帕皮基扬在中国“2026中国航展”国际展览的展馆中参观了军事装备和武器的先进样品。
 
 据亚美尼亚通讯社报道，苏伦.帕皮基扬在其脸书页面上分享了这一信息。
@@ -600,8 +562,6 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F08%2FJapxba7vrfcZJPm6jZgwvoiVnSehR8eO7lPR04YR.webp&q=75" alt="帕什尼扬谈及亚美尼亚-土耳其边境开放的可能性"></div>
 
-<p align="center"><em>帕什尼扬谈及亚美尼亚-土耳其边境开放的可能性</em></p>
-
 亚美尼亚总理尼科尔.帕什尼扬表示，他相信亚美尼亚-土耳其边境将在不久的将来开放。
 
 “近期最值得期待的重要进展是亚美尼亚-土耳其边境的开放。我越来越有信心地谈论这一进展。当然，所有人都清楚至少在现阶段使边境保持关闭的情况。然而，毫无疑问且不容置疑的是，随着TRIPP项目的实际实施，亚美尼亚-土耳其边境和铁路的开放将成为既成事实和现实，”亚美尼亚总理在《和平十字路口：全球转型中的亚美尼亚提议》论坛上表示。
@@ -619,8 +579,6 @@
 帕什尼扬谈到了亚美尼亚、阿塞拜疆和土耳其输电线路的连接
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F08%2FBCQyqBdKgI02cf6jCcafvuuHp5j2qqCRuEI2fZt7.webp&q=75" alt="帕什尼扬谈到了亚美尼亚、阿塞拜疆和土耳其输电线路的连接"></div>
-
-<p align="center"><em>帕什尼扬谈到了亚美尼亚、阿塞拜疆和土耳其输电线路的连接</em></p>
 
 亚美尼亚总理尼科尔·帕什尼扬在《和平十字路口：全球转型中的亚美尼亚提议》论坛上表示，亚美尼亚正与阿塞拜疆就电力合作进行积极谈判。
 
@@ -642,8 +600,6 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F07%2Fa4FdN4KBCICRrrMtMTNzcEZDLnY8jUrSdjMSya8w.webp&q=75" alt="伊朗正密切关注TRIPP项目相关事态发展：埃斯梅尔.巴加伊"></div>
 
-<p align="center"><em>伊朗正密切关注TRIPP项目相关事态发展：埃斯梅尔.巴加伊</em></p>
-
 伊朗外交部官方人埃斯梅尔.巴加伊表示，德黑兰正在密切关注TRIPP项目相关事态发展。
 
 “我们正与亚美尼亚政府代表保持联系。他们的一位高级外交官上周在德黑兰。我们多次强调，虽然我们欢迎加强互联互通，但我们绝不会允许出现可能对我国边境沿线构成安全威胁的状况。亚美尼亚官员一贯坚持认为该项目不对伊朗构成威胁。尽管我们之间有互信，但我们不信任第三方。我们正在密切关注TRIPP项目的相关事态发展，”巴加伊说，据伊朗塔斯尼姆通讯社报道。
@@ -659,8 +615,6 @@
 亚美尼亚-伊朗战略伙伴关系文件预计将于明年签署
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F07%2Ffaem4WqRSkUFEatmEtYzaT31UC8lf3rWKcJp93i0.webp&q=75" alt="亚美尼亚-伊朗战略伙伴关系文件预计将于明年签署"></div>
-
-<p align="center"><em>亚美尼亚-伊朗战略伙伴关系文件预计将于明年签署</em></p>
 
 亚美尼亚外交与国际贸易部副部长瓦汉.科斯塔尼扬表示，希望亚美尼亚与伊朗明年能最终敲定并签署战略伙伴关系文件。
 
@@ -709,8 +663,6 @@
 莫斯科期待帕什尼扬出席欧亚经济联盟总理级会议
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F07%2FOznfqWHzmZCrbio6QCTyxtAGd4F1P85RzqH65HtB.webp&q=75" alt="莫斯科期待帕什尼扬出席欧亚经济联盟总理级会议"></div>
-
-<p align="center"><em>莫斯科期待帕什尼扬出席欧亚经济联盟总理级会议</em></p>
 
 俄罗斯副总理阿列克谢.奥韦尔丘克预计亚美尼亚总理尼科尔.帕什尼扬将出席下周在莫斯科举行的有欧亚经济联盟成员国政府首脑参加的理事会会议。
 
@@ -769,8 +721,6 @@
 特朗普在与阿利耶夫的会晤中谈及了TRIPP项目
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F01%2F0OK8MzgwTg7Vjj7SxG2rO7qWEgdTa3pTY1DDTwUJ.webp&q=75" alt="特朗普在与阿利耶夫的会晤中谈及了TRIPP项目"></div>
-
-<p align="center"><em>特朗普在与阿利耶夫的会晤中谈及了TRIPP项目</em></p>
 
 美国总统唐纳德.特朗普在白宫会见阿塞拜疆总统伊利哈姆.阿利耶夫时提到了“特朗普国际和平与繁荣之路”（TRIPP）项目。
 
@@ -896,8 +846,6 @@ TRIPP是一个过境和基础设施项目，旨在通过亚美尼亚领土确保
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstatic%2Fnews%2Fb%2F2023%2F11%2F1123809.jpg&q=75" alt="独家报道：前国际刑事法院首席检察官路易斯•莫雷诺•奥坎波表示，纳戈尔诺-卡拉巴赫的逃亡是种族灭绝"></div>
 
-<p align="center"><em>独家报道：前国际刑事法院首席检察官路易斯•莫雷诺•奥坎波表示，纳戈尔诺-卡拉巴赫的逃亡是种族灭绝</em></p>
-
 布鲁塞尔，11月9日，阿尔门新闻媒体。国际刑事法院（ICC）前首席检察官路易斯•莫雷诺•奥坎波表示，各国故意忽视种族灭绝的风险，以逃避防止种族灭绝的义务。 奥坎波在接受“阿尔门新闻媒体”通诉社驻布鲁塞尔的记者采访时表示，阿塞拜疆袭击后，亚美尼亚人在纳戈尔诺-卡拉巴赫被迫流离失所，构成种族灭绝。 "奥坎波先生，8月7日，你向阿尔察赫共和国总统提供并发表了你的专业意见，认为封锁和完全围困阿尔察赫是种族灭绝。当时可以启动什么程序来防止即将到来的灾难？" "这份报告很重要，因为我们在公众舆论中提出了一个观点。然而，各国正在做一些令人着迷的事情，他们故意忽视种族灭绝的风险，以逃避防止种族灭绝的义务。我们基本上发现，各国都在努力避免使用种族灭绝这个词。甚至因为当美国国会收到这份报告并开始活动时，当时的美国国务院在没有提及种族灭绝的情况下表示，他们将在国际上保护纳戈尔诺-卡拉巴赫。但为时已晚。他们说，三天后阿利耶夫发动了袭击。" "你如何解读9月19日之后在纳戈尔诺-卡拉巴赫发生的事情？看起来，当许多人说种族灭绝时，他们只是想象一场大屠杀。但在几天内，超过十万人被迫离开了他们的家园，留下了一切。" "根据 《灭绝种族罪公约》 第2B条，这也是一种种族灭绝。 胡安•门德斯（Juan Mendes）的一份新报告称，10万人的离开表明了精神上的伤害。因此，这是另一种形式的种族灭绝，而不仅仅是杀戮。" "有哪些法律机制可以保障阿尔扎赫人民的权利？您认为根据国际规范恢复这些人民的权利有多现实？" "我认为目前重要的是法国正在推动这一点。我们应该争取尊重人民的权利，即使人民已经离开那个地区，他们仍然是土地和地方的所有者，因此他们的权利必须得到尊重。我认为另一个优先事项是恢复，释放人质。阿塞拜疆有53人在监狱里。问题是，国际法并不是说，如果有人偷了你的自行车，你可以去警察局和法院。不，没有这样的事。我们有国际法院，大概是为国家服务的，还有国际刑事法院，负责起诉个人。 释放这些人的法律程序尚不清楚，但我们应该在政治上发展这一程序。这就是为什么这次会议很重要。" "您如何评价国际社会的行为？哪些事情是国际社会本来可以做却没有做的，以及无为就导致了这样的结果？" "好的，这是一个问题，一个设计上的失败。因为世界上没有全球性的机构。基本上，唯一的全球性独立机构是国际刑事法院，仅此而已。这还不够。想象一下，一个国家只有一个法院，没有政府，没有政治制度。因此，亚美尼亚应该参与解决这个问题。这就是为什么这样的会议，与政治领导人讨论他们能做什么，并与欧盟和国际刑事法院阐明这是我们需要做的。亚美尼亚正在表明，不仅亚美尼亚面临风险，文明也面临风险，这就是为什么亚美尼亚人并不孤单。但亚美尼亚至关重要。亚美尼亚在世界各地有一个非常重要的社区，所以你们在那里拥有令人难以置信的力量，我们可以利用它。" "有些冲突比其他冲突更受关注，就好像所有的孩子都不是孩子，所有的女人都不是女人。你对这种二元性的解释是什么？" "媒体的关注时间只有6秒。这很正常。达尔富尔种族灭绝是媒体关注的焦点，然后是阿拉伯之春，然后是利比亚，叙利亚，俄罗斯，耶兹迪人，然后是罗兴亚人。总有一场新的冲突掩盖了前一场冲突的失败。这就是为什么今年我们谈论的话题是在2023年发生五次种族灭绝。现在是时候解决这个问题了。亚美尼亚社区和犹太社区如此广泛，这确实有助于改变这种情况。我理解这对亚美尼亚社区来说是一个非常困难的时刻，甚至有可能袭击亚美尼亚，但你必须明白，如果你停止战斗，你永远不会赢。所以，你必须继续战斗，你并不孤单。" 莉莉特•加斯帕里安
 
 > 原文出處：[独家报道：前国际刑事法院首席检察官路易斯•莫雷诺•奥坎波表示，纳戈尔诺-卡拉巴赫的逃亡是种族灭绝](https://armenpress.am/zh/article/1123809)｜授權：版權屬亞美尼亞通訊社（ARMENPRESS）所有
@@ -913,8 +861,6 @@ TRIPP是一个过境和基础设施项目，旨在通过亚美尼亚领土确保
 亚美尼亚对在哈萨克斯坦实施的核电站建设模式感兴趣
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F03%2F7jF2ze2t1pIP8XOx2OpyClZ4H79uTq4zhJoRqcF8.webp&q=75" alt="亚美尼亚对在哈萨克斯坦实施的核电站建设模式感兴趣"></div>
-
-<p align="center"><em>亚美尼亚对在哈萨克斯坦实施的核电站建设模式感兴趣</em></p>
 
 亚美尼亚对哈萨克斯坦的新核电站建设模式感兴趣。
 

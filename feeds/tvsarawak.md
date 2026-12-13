@@ -1,3 +1,45 @@
+### 紫卯阁扎根地方21载 弘扬德教广结善缘
+
+*2026-12-13 08:14*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-13-at-11.56.09-AM.jpeg&q=75)
+
+（古晋13日讯）石隆门碧湖德教会紫卯阁昨日圆满举行创阁21周年庆典，吸引来自东马31个友阁及友社的同德参与，共襄盛举。
+
+尽管当天适逢第13届砂选举投票日，各地友阁同德依然踊跃赴会，充分展现“德教一家亲”的团结精神。
+
+东马德教联合会署理阁长兼晋汉省德教会紫辉阁阁长蔡岷谷在庆典晚宴上致词时指出，联合会成立宗旨，是凝聚砂沙德教组织力量，共同弘扬德教，贯彻扶鸾、宣教及慈善济世三大使命。
+
+他表示，联合会致力加强城乡友阁之间的交流与合作，在推动慈善事业的同时，将德教善念传递至乡镇、村落及偏远长屋地区，让更多有需要民众受惠。
+
+蔡岷谷透露，由东马德教联合会主催的南砂区免费义肢装置慈善活动已于上个月圆满落幕，并获得社会各界好评。
+
+目前，由诗巫紫金阁主导的中砂区义肢慈善活动，已展开申请登记及脚型测量工作，预计明年初完成。北砂区项目则由美里紫理阁统筹筹备，预计明年春季开展。
+
+“砂各区项目完成后，联合会也计划将有关慈善服务延伸至沙巴东海岸及西海岸，协助更多有需要人士重拾行动能力。”
+
+此外，联合会也将陆续在东马各区推出免费助听器服务，为有听力障碍的学生提供援助，改善他们的学习条件。
+
+蔡岷谷指出，德育教育也是联合会未来重点推动的工作之一。
+
+马来德教德育中心将进一步加强东马区组织架构，并委任砂贝清湛阁长及沙巴黄省成阁长担任副主席，协助沙砂友阁开办及发展德育班，从小培养孩童的良好品德，传承德教《十章八则》及中华传统美德。
+
+目前，全国已有96间德教会开办德育班，距离100间目标仅差4间。他呼吁砂沙同德共同努力，让德育教育惠及更多孩童。
+
+他也赞扬紫卯阁过去21年来扎根石隆门，积极推动慈善公益事业，为地方社区作出贡献。
+
+另外，碧湖紫卯阁阁长温燕清在致欢迎词时表示，紫卯阁创阁21年来，阁务得以稳步发展，有赖历届董班辛勤耕耘，以及社会各界善心人士鼎力支持。
+
+“未来我们将继续凝聚同德力量，积极鼓励青年参与德教事务，传承德教美德，弘扬慈善精神，为阁务发展注入新活力。”
+
+另一方面，砂德教总会副会长兼新村紫河阁阁长李清泉也肯定紫卯阁多年来在地方慈善及社会福利方面的贡献，尤其是积极举办捐血活动、施医赠药及开办德育班，不分种族，为有需要民众提供援助。
+
+李清泉强调，德教事业能持续发展，有赖全体同德团结一致、尊师重道，并秉持“德教一家亲”精神，以德树人、济世利民，让慈善精神与传统美德代代相传。
+
+> 原文出處：[紫卯阁扎根地方21载 弘扬德教广结善缘](https://www.tvsarawak.my/2026/12/13/%e7%b4%ab%e5%8d%af%e9%98%81%e6%89%8e%e6%a0%b9%e5%9c%b0%e6%96%b921%e8%bd%bd-%e5%bc%98%e6%89%ac%e5%be%b7%e6%95%99%e5%b9%bf%e7%bb%93%e5%96%84%e7%bc%98/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
 ### 程明智：坚持做事路线 不分背景服务全民
 
 *2026-12-13 07:37*
@@ -108,30 +150,6 @@
 
 
 ---
-### 李景胜高票实现七连任 美里史纳汀续谋发展
-
-*2026-12-13 04:45*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-13-at-12.17.55-PM.jpeg&q=75)
-
-（美里13日讯）砂盟史纳汀区候任议员拿督斯里李景胜在第13届砂选举中，以1万1274张多数票击败三名对手，成功捍卫史纳汀议席，迎来第七届议员任期。
-
-李景胜今日透过文告，向全体选民、选举工作人员、志愿者、支持者及各界人士表达谢意，感谢大家一路以来的支持、付出与鼓励。
-
-“再次获得人民信任与委托，不仅是一份荣誉，更意味着肩负着更重大责任与使命。”
-
-他承诺，未来五年将继续秉持尽责、廉洁、诚信及谦逊为民服务理念，全力兑现竞选承诺，推动史纳汀与美里各项发展议程，致力建设一个更加进步、繁荣与包容社会。
-
-李景胜指出，多年来，他与人民携手并肩，共同见证史纳汀与美里发展及蜕变。
-
-他期盼，未来五年能继续凝聚各界力量，携手推动地方发展，为史纳汀与美里开创新局面，不负人民所赋予的执政委托。
-
-在本届砂选举中，李景胜共获得2万零451张选票，得票率达65.74%，其胜选多数票也从2021年砂选举的7591张，增加至本届的1万1274张，增幅达48.52%。
-
-> 原文出處：[李景胜高票实现七连任 美里史纳汀续谋发展](https://www.tvsarawak.my/2026/12/13/%e6%9d%8e%e6%99%af%e8%83%9c%e9%ab%98%e7%a5%a8%e5%ae%9e%e7%8e%b0%e4%b8%83%e8%bf%9e%e4%bb%bb-%e7%be%8e%e9%87%8c%e5%8f%b2%e7%ba%b3%e6%b1%80%e7%bb%ad%e8%b0%8b%e5%8f%91%e5%b1%95/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
 ### 砂盟夺77席再获委托 阿邦佐矢言兑现承诺
 
 *2026-12-12 15:19｜更新：2026-12-13 04:21*
@@ -160,33 +178,31 @@
 
 
 ---
-### Jarak bukan penghalang dua beradik pulang mengundi
+### 陈冠勋：未来5年为马拉端争取更多发展工程
 
-*2026-12-12 08:14｜更新：2026-12-12 08:16*
+*2026-12-12 15:05*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-6-4.png&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-8-3.png&q=75)
 
-SRI AMAN, 12 Dis: Wajah seiras sehingga sering disangka kembar, dua beradik, Dayang Nur Ainina Abg Mohamad, 35, dan adiknya, Dayang Nur Fatima Abg Mohamad, 31, mencuri perhatian apabila hadir bersama menunaikan tanggungjawab sebagai pengundi pada Pilihan Raya Umum (PRU) Dewan Undangan Negeri (DUN) Sarawak ke-13.
+（民丹莪12日讯）成功连任马拉端区议员的拿督陈冠勋承诺，未来5年将继续为马拉端争取更多发展工程，让当地人民共享发展成果。
 
-Walaupun menetap dan bekerja di luar Sri Aman, kedua-duanya sanggup pulang ke kampung halaman bagi menunaikan hak sebagai pengundi serta memilih wakil rakyat yang bakal menentukan hala tuju pembangunan kawasan berkenaan.
+他称，此次选举充满挑战，对于成功连任感到高兴，而多数票较上届选举大幅增加，也让他感到有些意外。
 
-Bagi Dayang Nur Fatima yang bekerja di Kuala Lumpur, kepulangannya kali ini cukup bermakna apabila beliau baru tiba dari ibu negara pada malam sebelum hari pengundian.
+“这次的胜利不是我个人的胜利，而是全体马拉端人民的胜利。我要向所有选民说声谢谢。”
 
-Beliau berkata, ini merupakan kali kedua dirinya menunaikan tanggungjawab sebagai pengundi dan mengakui sedikit gementar menghadapi suasana pilihan raya kali ini.
+陈冠勋今晚在民丹莪民众会堂获宣布胜选后，接受媒体访问时如是表示。
 
-“Saya datang dari Kuala Lumpur. Saya bertugas di Kuala Lumpur dan baru sampai malam tadi. Saya pulang untuk menunaikan kewajipan PRN Sarawak kali ini.
+他希望，拉让三角洲发展机构（RADDA）旗下尚未启动的工程，能够在未来数个月内陆续启动，同时也期待未来5年能有新一轮的发展工程惠及马拉端。
 
-“Ini adalah kali kedua saya mengundi. Saya rasa agak gementar. Saya harapkan yang terbaik untuk Sarawak,” katanya ketika ditemui TVS di pusat mengundi SK St Luke, hari ini.
+“我将一如既往地努力工作，确保马拉端每一名人民都受到照顾，不让任何人掉队。”
 
-Sementara itu, kakaknya, Dayang Nur Ainina yang bekerja di Kuching berkata, mereka berdua bertolak pulang ke Sri Aman bersama-sama pada malam sebelumnya bagi memastikan tidak terlepas peluang menunaikan tanggungjawab tersebut.
+与此同时，陈冠勋也感谢砂总理拿督巴丁宜丹斯里阿邦佐哈里及党领袖给予信任，让他有机会再次披甲上阵。
 
-Menurutnya, antara perkara utama yang dipertimbangkan sebelum membuat pilihan ialah keupayaan dan kewibawaan calon untuk membawa pembangunan terbaik kepada Sri Aman.
+他也感谢砂人联党马拉端支部全体党员在过去两周竞选期间的辛勤付出，以及选举委员会、警方和相关部门为确保选举顺利进行所作出的努力，同时向媒体工作者表达谢意。
 
-“Persiapan sebelum mengundi ialah memilih pemimpin yang betul-betul berwibawa, siapa yang dapat mengangkat Sri Aman dengan sebaik-baiknya,” ujarnya.
+陈冠勋在第13届砂选举中获得9952张选票，以5073张多数票击败获得4879张选票的行动党候选人黄秀励，成功捍卫马拉端区议席。
 
-Selesai mengundi, kedua-duanya akan kembali ke tempat kerja masing-masing, dengan Dayang Nur Ainina menuju ke Kuching manakala adiknya kembali ke Kuala Lumpur.-TVS
-
-> 原文出處：[Jarak bukan penghalang dua beradik pulang mengundi](https://www.tvsarawak.my/2026/12/12/jarak-bukan-penghalang-dua-beradik-pulang-mengundi/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[陈冠勋：未来5年为马拉端争取更多发展工程](https://www.tvsarawak.my/2026/12/12/%e9%99%88%e5%86%a0%e5%8b%8b%ef%bc%9a%e6%9c%aa%e6%9d%a55%e5%b9%b4%e4%b8%ba%e9%a9%ac%e6%8b%89%e7%ab%af%e4%ba%89%e5%8f%96%e6%9b%b4%e5%a4%9a%e5%8f%91%e5%b1%95%e5%b7%a5%e7%a8%8b/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
@@ -224,34 +240,6 @@ Selesai mengundi, kedua-duanya akan kembali ke tempat kerja masing-masing, denga
 
 
 ---
-### 陈冠勋：未来5年为马拉端争取更多发展工程
-
-*2026-12-12 15:05*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-8-3.png&q=75)
-
-（民丹莪12日讯）成功连任马拉端区议员的拿督陈冠勋承诺，未来5年将继续为马拉端争取更多发展工程，让当地人民共享发展成果。
-
-他称，此次选举充满挑战，对于成功连任感到高兴，而多数票较上届选举大幅增加，也让他感到有些意外。
-
-“这次的胜利不是我个人的胜利，而是全体马拉端人民的胜利。我要向所有选民说声谢谢。”
-
-陈冠勋今晚在民丹莪民众会堂获宣布胜选后，接受媒体访问时如是表示。
-
-他希望，拉让三角洲发展机构（RADDA）旗下尚未启动的工程，能够在未来数个月内陆续启动，同时也期待未来5年能有新一轮的发展工程惠及马拉端。
-
-“我将一如既往地努力工作，确保马拉端每一名人民都受到照顾，不让任何人掉队。”
-
-与此同时，陈冠勋也感谢砂总理拿督巴丁宜丹斯里阿邦佐哈里及党领袖给予信任，让他有机会再次披甲上阵。
-
-他也感谢砂人联党马拉端支部全体党员在过去两周竞选期间的辛勤付出，以及选举委员会、警方和相关部门为确保选举顺利进行所作出的努力，同时向媒体工作者表达谢意。
-
-陈冠勋在第13届砂选举中获得9952张选票，以5073张多数票击败获得4879张选票的行动党候选人黄秀励，成功捍卫马拉端区议席。
-
-> 原文出處：[陈冠勋：未来5年为马拉端争取更多发展工程](https://www.tvsarawak.my/2026/12/12/%e9%99%88%e5%86%a0%e5%8b%8b%ef%bc%9a%e6%9c%aa%e6%9d%a55%e5%b9%b4%e4%b8%ba%e9%a9%ac%e6%8b%89%e7%ab%af%e4%ba%89%e5%8f%96%e6%9b%b4%e5%a4%9a%e5%8f%91%e5%b1%95%e5%b7%a5%e7%a8%8b/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
 ### Keputusan Belaga ditangguh esok susulan satu peti undi belum tiba
 
 *2026-12-12 13:31｜更新：2026-12-12 13:32*
@@ -275,3 +263,27 @@ Penangguhan tersebut dibuat selaras dengan Peraturan 25A(3), Peraturan-Peraturan
 Kerusi berkenaan menyaksikan pertandingan dua penjuru antara calon Gabungan Parti Sarawak (GPS), Datuk Liwan Lagang dan calon Parti Bansa Dayak Sarawak (PBDS), Richard Saging. -TVS
 
 > 原文出處：[Keputusan Belaga ditangguh esok susulan satu peti undi belum tiba](https://www.tvsarawak.my/2026/12/12/keputusan-belaga-ditangguh-esok-susulan-satu-peti-undi-belum-tiba/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+### Nicholas Kudi pertahan kerusi DUN Baleh bagi penggal kedua
+
+*2026-12-12 13:59*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-39.png&q=75)
+
+KAPIT, 12 Dis: Calon Gabungan Parti Sarawak (GPS) bagi kerusi Dewan Undangan Negeri (DUN) Baleh, Nicholas Kudi Jantai berjaya mengekalkan kemenangannya di kerusi itu dengan majoriti 4,217 undi pada Pilihan Raya Umum (PRU) DUN Sarawak ke-13.
+
+Kudi meraih 5,410 undi, iaitu bersamaan dengan 81.9 peratus daripada keseluruhan undi, sekali gus menewaskan pencabar tunggalnya, Leighton Manjah daripada Parti Bansa Dayak Sarawak (PBDS).
+
+Kemenangan itu menjadikan beliau sekali lagi diberi mandat menjadi wakil rakyat tempatan di kawasan Baleh untuk penggal yang kedua.
+
+Untuk rekod, Kudi telah meraih kemenangan sulung pada PRU DUN Sarawak pada 2021 dengan majoriti 1,909 undi.
+
+Pada pilihan raya 2021, Nicholas memperoleh 3,541 undi, menewaskan Koh Kumbong daripada Parti Sarawak Bersatu (PSB) yang mendapat 1,632 undi, Kenneth Usang George Lagong daripada DAP dengan 470 undi, serta Irwan Iskandar Sukarno Abdullah daripada Parti Bumi Kenyalang (PBK) yang memperoleh 82 undi.
+
+Kudi juga merupakan anak saudara kepada mendiang Tan Sri Datuk Amar Dr James Jemut Masing, yang mewakili Baleh selama lapan penggal berturut-turut sebelum meninggal dunia pada Oktober 2021.
+
+Kemenangannya itu turut menjadi bukti bahawa kedudukan GPS di kawasan Baleh masih kukuh dan berakar.
+
+> 原文出處：[Nicholas Kudi pertahan kerusi DUN Baleh bagi penggal kedua](https://www.tvsarawak.my/2026/12/12/nicholas-kudi-pertahan-kerusi-dun-baleh-bagi-penggal-kedua/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾

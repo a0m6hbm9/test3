@@ -128,13 +128,13 @@ Stretching over the New Year's period, the Victorian festival has become a place
 
 
 ---
-### Live: Carey, Cummins ease Aussie fears on final day in Perth
+### Live: Cummins and Carey help Australia salvage draw against New Zealand
 
 *2026-12-13 01:52｜Chris De Silva and Henry Hanson*
 
-Cam Green and Josh Inglis both fall in the first session as Australia looks to dig in with New Zealand chasing victory on day five in Perth. Follow live.
+Pat Cummins breaks his personal record for longest Test innings as he combines with Alex Carey for a pivotal partnership to stave off defeat on day five in Perth. Follow live.
 
-> 原文出處：[Live: Carey, Cummins ease Aussie fears on final day in Perth](https://www.abc.net.au/news/2026-12-13/live-updates-australia-vs-new-zealand-perth-test-day-five/107494002)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Live: Cummins and Carey help Australia salvage draw against New Zealand](https://www.abc.net.au/news/2026-12-13/live-updates-australia-vs-new-zealand-perth-test-day-five/107494002)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---

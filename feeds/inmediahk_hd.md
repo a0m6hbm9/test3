@@ -442,8 +442,6 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55698592129_8378f8b4d7_b.jpg&q=75" alt="嶺大提供圖片"></div>
 
-<p align="center"><em>嶺大提供圖片</em></p>
-
 嶺大提供圖片
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55698521938_a4b52e2f60_b.jpg&q=75" alt="嶺大提供圖片"></div>
@@ -472,8 +470,6 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55699342380_16e80c90cf_b.jpg&q=75" alt="港大臨床醫學院兒童及青少年科學系臨床教授葉柏強"></div>
 
-<p align="center"><em>港大臨床醫學院兒童及青少年科學系臨床教授葉柏強</em></p>
-
 施永青指年輕員工不善與人相處
 
 獲邀出席記者會的中原地產創辦人施永青指，公司新招聘的員工中，很多不善於與他人相處，「成日坐喺個位唔同人哋傾偈呀，晏晝食飯就唔會話約埋一齊去，淨係好孤獨地自己喺個世界生存。」他認為小朋友習慣使用電子產品，對成長以至日後在社會工作好深遠影響，「做嘢一定係人同人相處，要溝通要識得觀察人哋嘅情緒。」施永青又稱，學校僅著重成績表及學科，「其實知識係一個整體，而家變成分割一個科一個科去完成考試要求，呢個都唔係一個好健康嘅發展。」
@@ -481,8 +477,6 @@
 中原地產創辦人施永青
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55697950202_363aff9109_b.jpg&q=75" alt="中原地產創辦人施永青"></div>
-
-<p align="center"><em>中原地產創辦人施永青</em></p>
 
 > 原文出處：[調查指學童活動壓力急升 指與追獎追排名及學校「殺校」壓力有關](https://www.inmediahk.net/node/%E6%94%BF%E7%B6%93/%E8%AA%BF%E6%9F%A5%E6%8C%87%E5%AD%B8%E7%AB%A5%E6%B4%BB%E5%8B%95%E5%A3%93%E5%8A%9B%E6%80%A5%E5%8D%87-%E6%8C%87%E8%88%87%E8%BF%BD%E7%8D%8E%E8%BF%BD%E6%8E%92%E5%90%8D%E5%8F%8A%E5%AD%B8%E6%A0%A1%E3%80%8C%E6%AE%BA%E6%A0%A1%E3%80%8D%E5%A3%93%E5%8A%9B%E6%9C%89%E9%97%9C)｜授權：未見公開授權條款（預設版權保留）
 

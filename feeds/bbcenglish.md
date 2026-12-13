@@ -12,7 +12,7 @@ The Palace relayed information about ex-Prince Andrew's business associates to a
 
 *2026-12-13 00:02*
 
-Thousands of people have been evacuated from the area around Barič were asked late on Saturday to stay away from their homes due to a potential risk of further explosions.
+Thousands of people evacuated from the area around Barič were asked late on Saturday to stay away from their homes due to a potential risk of further explosions.
 
 > 原文出處：[Volunteers give mattresses and food to those displaced by Serbian blast](https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
@@ -88,13 +88,13 @@ For Chinese graduates, the belief that degrees will lead to a better life is cru
 
 
 ---
-### The hunt for missing flight MH370 is back on - but would finding it solve the mystery?
+### The hunt for missing flight MH370 is back on - but will finding it solve the mystery?
 
 *2026-12-13 00:27*
 
 The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?
 
-> 原文出處：[The hunt for missing flight MH370 is back on - but would finding it solve the mystery?](https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[The hunt for missing flight MH370 is back on - but will finding it solve the mystery?](https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -178,43 +178,43 @@ Burnham's 10-year plan is due to be published next week - but will it be credibl
 
 
 ---
-### 'Mega fan' buys Mr Blobby suit for £3.5k at auction
+### Army veteran's baby born at 11:11 on Armistice Day
 
-*2026-12-08 10:25*
+*2026-12-07 06:42*
 
-The costume was one of three originals of the "iconic" 1990s TV character.
+Michael, who served for 23 years, says the birth of his third daughter Essie was a "total blessing".
 
-> 原文出處：['Mega fan' buys Mr Blobby suit for £3.5k at auction](https://www.bbc.co.uk/news/articles/cm36gr2g6x6yo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-### Are you already spending too much? Here's how to stop
-
-*2026-12-07 09:11*
-
-Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.
-
-> 原文出處：[Are you already spending too much? Here's how to stop](https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Army veteran's baby born at 11:11 on Armistice Day](https://www.bbc.co.uk/news/articles/cx1l0zl4qv36o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-### Ferrari boss says controversial EV was launched in wrong colour
+### Why packaging is becoming collectable
 
-*2026-12-09 09:57*
+*2026-12-11 00:02*
 
-The luxury car brand faced a fierce fan backlash when the Luce was unveiled in May.
+Packaging is becoming more elaborate as shoppers look for something to keep or to show off online.
 
-> 原文出處：[Ferrari boss says controversial EV was launched in wrong colour](https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Why packaging is becoming collectable](https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-### Dog trapped on ledge for 30 hours found by thermal drone
+### Is it safe for teens to lift weights? What the evidence says
 
-*2026-12-07 13:38*
+*2026-12-10 01:27*
 
-The cocker spaniel called Charlie went missing in the Pentland Hills on Thursday evening.
+A look at why gyms impose restrictions on under 16s - and whether the rules are justified.
 
-> 原文出處：[Dog trapped on ledge for 30 hours found by thermal drone](https://www.bbc.co.uk/news/articles/c6x294p4gr5yo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Is it safe for teens to lift weights? What the evidence says](https://www.bbc.co.uk/news/articles/c9772jz3rr1lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+### Louise Minchin says she had toe amputations after Arctic challenge
+
+*2026-12-08 22:15*
+
+The broadcaster says the procedure due to frostbite meant for weeks she could not do simple things.
+
+> 原文出處：[Louise Minchin says she had toe amputations after Arctic challenge](https://www.bbc.co.uk/news/articles/cmpdwp4pgvxvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

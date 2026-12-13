@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.cna.com.tw/</id>
   <title><![CDATA[中央社 CNA 全球書面語新聞]]></title>
-  <updated>2026-12-13T15:35:00+08:00</updated>
+  <updated>2026-12-13T16:04:00+08:00</updated>
   <author>
     <name>中央社 CNA 全球書面語新聞</name>
   </author>
@@ -13,7 +13,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/aipl/202612130100.aspx</id>
     <title><![CDATA[張峻指花蓮縣長選務4大違失　12/19前提選舉無效之訴]]></title>
-    <updated>2026-12-13T15:41:00+08:00</updated>
+    <updated>2026-12-13T07:41:00+00:00</updated>
     <content type="html"><![CDATA[<html><body><p align="center"><img alt="無黨籍花蓮縣長候選人張峻（右）11月28日開票當晚，現身向支持者鞠躬道歉。（中央社檔案照片）" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F2000x1500_wmky_16354677254408_202611280242000000.jpg&amp;q=75"/></p><p align="center"><em>無黨籍花蓮縣長候選人張峻（右）11月28日開票當晚，現身向支持者鞠躬道歉。（中央社檔案照片）</em></p>
 <p>（中央社記者 李先鳳 花蓮縣13日電）花蓮縣長選舉驗票落幕，無黨籍候選人張峻今天在臉書貼文，批評驗票過程揭露4大選務違失，宣布將在12月19日法定期限前提起選舉無效之訴，並呼籲檢調介入徹查。</p>
 <p>張峻表示，6天驗票下來，和律師團看著現場一項又一項被揭發的選務亂象，內心的沉重與震驚，遠遠大過於數字的增減。雖然最終確切的數字要等花蓮地方法院正式公告，但經過律師團初步統計，追近了超過120票，雙方原本357票的差距，已經縮小了超過1/3。而所謂的追近，就代表有這麼多選票的認定，出了問題。</p>
@@ -208,7 +208,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/acul/202612130101.aspx</id>
     <title><![CDATA[國家地理影像方舟20週年特展　台灣攝影獲獎作品將同步亮相]]></title>
-    <updated>2026-12-13T15:46:00+08:00</updated>
+    <updated>2026-12-13T07:46:00+00:00</updated>
     <content type="html"><![CDATA[<html><body><p align="center"><img alt="「國家地理影像方舟20週年特展」將展出「國家地理」雜誌台灣攝影大賽2022至2026年得獎作品。圖為2026年攝影大賽自然組冠軍張少鈞拍攝作品。（國家地理雜誌提供）中央社記者王寶兒傳真　115年12月13日" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1350x900_wmkn_0_C20261213000085.jpg&amp;q=75"/></p><p align="center"><em>「國家地理影像方舟20週年特展」將展出「國家地理」雜誌台灣攝影大賽2022至2026年得獎作品。圖為2026年攝影大賽自然組冠軍張少鈞拍攝作品。（國家地理雜誌提供）中央社記者王寶兒傳真 115年12月13日</em></p>
 <p>（中央社記者 王寶兒 台北13日電）國家地理攝影師喬・沙托瑞（Joel Sartore）20年前發起「影像方舟」計畫，為多種珍稀及瀕危物種留下影像，逾百幅影像將展出，台灣攝影大賽多幅獲獎作品也將同步亮相。</p>
 <p>國家地理影像方舟20週年特展預計將展出153幅作品，展覽規劃「國際物種」、「二十週年精選」及「台灣物種」三大展區，精選全球具代表性的物種，以及部分珍稀、瀕危動物的影像。「影像方舟」20年來拍攝現場花絮將在其中揭露。</p>
@@ -229,10 +229,35 @@
     <published>2026-12-13T15:35:00+08:00</published>
   </entry>
   <entry>
+    <id>https://www.cna.com.tw/news/asoc/202612130102.aspx</id>
+    <title><![CDATA[網路不明APP誘授存取權限 偷手機資料恐嚇取財]]></title>
+    <updated>2026-12-13T16:04:00+08:00</updated>
+    <content type="html"><![CDATA[<html><body><p>（中央社記者 黃麗芸 台北13日電）刑事局今天表示，近期有歹徒利用社群平台發布免費影音誘騙民眾下載不明APP，取得其手機個資再恐嚇取財，中部一名男子因此財損上百萬元，提醒民眾勿任意授予存取權限。</p>
+<p>警政署刑事局今天下午發布新聞稿表示，近期分析案件發現，有歹徒利用社群平台及通訊軟體管道，發布免費影音、成人影片或粉絲專屬福利等內容做為誘餌，引導民眾下載不明APP，藉此取得手機存取權限，蒐集通訊錄、相簿等個人隱私資料，進而恐嚇取財。</p>
+<p>即便沒有裸聊、沒有傳送私密照片，也可能遭到勒索。中台灣有名男子於10月下旬透過通訊軟體Telegram下載名為「AI影院」的不明APP，並依指示開放存取權限，未料對方隨即傳來其家庭合照及親友聯絡資料，聲稱已在手機植入木馬病毒，揚言要讓其「身敗名裂」，並以「花錢消災」等話術要求付款。</p>
+<p>被害男子因擔心親友受到牽連，便依歹徒指示透過淘寶陸續購買抖音鑽石，短短數日便損失新台幣120萬餘元，仍未能阻止對方騷擾親友。</p>
+<p>此外，還有名大學生於11月上旬看到社群平台X有「限時免費觀看影片及寫真」等內容，隨即透過Telegram和對方聯繫，隨後歹徒以領取粉絲福利及保障隱私為由，誘導其下載不明APP，竟以散布個資、損害名譽等方式恐嚇，要求大學生購買遊戲點數，所幸被害人未依指示付款並立即向警方求助，才未造成財物損失。</p>
+<p>刑事局指出，透過以上兩起案件顯示，歹徒無須取得私密影像，僅憑日常生活照片及親友聯絡資料，就可能將個人隱私轉化為勒索取財籌碼。</p>
+<p>刑事局提醒，民眾應遵循「最小權限原則」，透過官方應用程式商店下載APP，勿任意授予與程式功能無關的存取權限。</p>
+<p>此外，Android使用者應關閉非必要的「安裝未知應用程式」權限，定期檢查「無障礙服務」及「通知存取權」；iPhone使用者應檢視「隱私權與安全性」設定，避免安裝不明描述檔，以防個資外洩及手機遭惡意操控。</p>
+<p>刑事局表示，民眾若遭恐嚇勒索，切勿相信付款即可刪除個資或解除病毒，應立即停止付款、切斷疑似受感染手機的網路連線、保全證據，並使用其他安全裝置撥打165諮詢或110報案，切勿讓一時的恐懼成為歹徒持續勒索的籌碼。（編輯：陳清芳）1151213</p>
+<hr/><p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.</p>
+<p><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/></p>
+<p align="center"><img alt="google news" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&amp;q=75"/></p><p align="center"><em>google news</em></p>
+<p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量</p>
+<p>下載中央社「一手新聞」APP，即時掌握最新消息</p>
+<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/></p><p align="center"><em>iOS App下載</em></p>
+<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/></p><p align="center"><em>Android App下載</em></p>
+</body></html><hr/><p>📄 原文出處：<a href="https://www.cna.com.tw/news/asoc/202612130102.aspx">中央社 CNA 全球書面語新聞</a><br/>⚖️ 授權條款：版權屬中央通訊社（中央社 CNA）及公眾<br/>中央社為台灣政府捐助成立的財團法人通訊社；須註明出處中央社並附原文連結。<br/>🏛️ 公帑資助聲明：中央社由台灣政府（公帑）捐助營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由程式自動整理轉載，如有出入一律以原文為準。</p>]]></content>
+    <link href="https://www.cna.com.tw/news/asoc/202612130102.aspx"/>
+    <summary><![CDATA[刑事局今天表示，近期有歹徒利用社群平台發布免費影音誘騙民眾下載不明APP，取得其手機個資再恐嚇取財，中部一名男子因此財損上百萬元，提醒民眾勿任意授予存取權限。]]></summary>
+    <published>2026-12-13T16:04:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.cna.com.tw/news/aspt/202612130099.aspx</id>
     <title><![CDATA[林子婕世中運越級打怪摘金　獲頒王楊嬌體育賽事創紀錄獎]]></title>
-    <updated>2026-12-13T08:03:32.018255+00:00</updated>
-    <content type="html"><![CDATA[<html><body><p align="center"><img alt="在今年世界中學生運動會越級打怪，拿下女子100公尺跨欄金牌的台灣小將林子婕（見圖），13日獲頒王楊嬌體育賽事創紀錄獎。中央社記者黎建忠攝 115年12月13日" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1387x900_wmky_0_C20261213000086.jpg&amp;q=75"/></p><p align="center"><em>在今年世界中學生運動會越級打怪，拿下女子100公尺跨欄金牌的台灣小將林子婕（見圖），13日獲頒王楊嬌體育賽事創紀錄獎。中央社記者黎建忠攝 115年12月13日</em></p>
+    <updated>2026-12-13T08:24:38.496651+00:00</updated>
+    <content type="html"><![CDATA[<html><body><p align="center"><img alt="在今年世界中學生運動會越級打怪，拿下女子100公尺跨欄金牌的台灣小將林子婕，13日獲頒王楊嬌體育賽事創紀錄獎。中央社記者黎建忠攝 115年12月13日" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1387x900_wmky_0_C20261213000086.jpg&amp;q=75"/></p><p align="center"><em>在今年世界中學生運動會越級打怪，拿下女子100公尺跨欄金牌的台灣小將林子婕，13日獲頒王楊嬌體育賽事創紀錄獎。中央社記者黎建忠攝 115年12月13日</em></p>
 <p>（中央社記者 黎建忠 台北13日電）在今年世界中學生運動會越級打怪，拿下女子100公尺跨欄金牌的台灣小將林子婕，今天獲頒王楊嬌體育賽事創紀錄獎；她笑說，「這是我第1次到場領獎，很開心受到肯定。」</p>
 <p>世界中學生運動會是由國際中學生體育聯合會（ISF）主辦的國際綜合性中學生賽事，2021年後分設U18（雙數年）與U15（單數年）2個級別。</p>
 <p>今年12月在巴西里約熱內盧舉辦的世中運屬於U18組別，年僅15歲的林子婕「越級打怪」，在女子100公尺跨欄決賽以13秒49的成績摘金，也是台灣代表團當時的第1金。</p>
@@ -340,30 +365,6 @@
     <link href="https://www.cna.com.tw/news/asoc/202612130095.aspx"/>
     <summary><![CDATA[新北市中和區中山路二段一棟大樓今天中午12時許火警，由於4樓為長照中心，警消獲報迅速到場搶救並緊急疏散19名長者，所幸僅1名女住戶受驚嚇預防性送醫觀察。]]></summary>
     <published>2026-12-13T14:51:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/aspt/202612130094.aspx</id>
-    <title><![CDATA[王冠閎獲頒王楊嬌賽事創紀錄獎　感謝民間團體肯定]]></title>
-    <updated>2026-12-13T08:03:32.018255+00:00</updated>
-    <content type="html"><![CDATA[<html><body><p align="center"><img alt="第3屆王楊嬌體育賽事創紀錄獎13日舉行頒獎典禮，拿下亞運游泳金牌的王冠閎既是獲獎人也是頒獎人，他表示：「很開心越來越多民間團體注意到運動員，給予我們最大的肯定。」中央社記者黎建忠攝 115年12月13日" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1325x900_wmky_0_C20261213000081.jpg&amp;q=75"/></p><p align="center"><em>第3屆王楊嬌體育賽事創紀錄獎13日舉行頒獎典禮，拿下亞運游泳金牌的王冠閎既是獲獎人也是頒獎人，他表示：「很開心越來越多民間團體注意到運動員，給予我們最大的肯定。」中央社記者黎建忠攝 115年12月13日</em></p>
-<p>（中央社記者 黎建忠 台北13日電）第3屆王楊嬌體育賽事創紀錄獎今天舉行頒獎典禮，拿下亞運游泳金牌的王冠閎既是獲獎人也是頒獎人，他表示：「很開心越來越多民間團體注意到運動員，給予我們最大的肯定。」</p>
-<p>「王楊嬌體育賽事創紀錄獎」由公益信託王楊嬌信望愛基金與財團法人大眾教育基金會於2024年創立，首屆以奧運、帕運選手為主要表揚對象，後續則擴大獎勵範圍，讓更多運動員被看見。</p>
-<p>運動部長李洋今天也出席頒獎典禮，他在2024年也靠著巴黎奧運衛冕羽球男雙金牌，成為王楊嬌獎的獲獎人之一；他致詞時表示，很感謝除了政府以外，有這麼多民間企業及團體，願意投入運動的行列，給予運動員更多支持的力量。</p>
-<p>拿下今年名古屋亞運游泳金牌的王冠閎，靠著在今年全大運打破全國男子100公尺蝶式紀錄而二度獲獎，他同時也擔任破全國中等學校游泳紀錄選手的頒獎人，傳承意味相當濃厚。</p>
-<p>王冠閎告訴中央社記者，「今年拿到亞運金牌，又再度獲得王楊嬌獎項，可以算是很完美的一年，很開心有越來越多的民間團體願意頒發獎項鼓勵運動員，畢竟包括游泳在內等綜合性運動，在國內都比較冷門、比較難被大眾看見。」</p>
-<p>王冠閎也提到，接下來會投入冬季訓練，為明年的比賽打底，「我會持續訓練到明年2月，最重要的比賽就是世界大學運動會、世界游泳錦標賽，希望可以在這2項賽事的高強度刺激下，直接達到洛杉磯奧運的A標參賽標準。」</p>
-<p>今年王楊嬌體育賽事創紀錄獎也首度納入冬季奧運，共6名冬奧選手獲獎；總共則有49名選手獲獎，這3屆以來，已經累積頒發新台幣4990萬元獎金。（編輯：李淑華）1151213</p>
-<hr/><p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.</p>
-<p><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/></p>
-<p align="center"><img alt="google news" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&amp;q=75"/></p><p align="center"><em>google news</em></p>
-<p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量</p>
-<p>下載中央社「一手新聞」APP，即時掌握最新消息</p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/></p><p align="center"><em>iOS App下載</em></p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/></p><p align="center"><em>Android App下載</em></p>
-</body></html><hr/><p>📄 原文出處：<a href="https://www.cna.com.tw/news/aspt/202612130094.aspx">中央社 CNA 全球書面語新聞</a><br/>⚖️ 授權條款：版權屬中央通訊社（中央社 CNA）及公眾<br/>中央社為台灣政府捐助成立的財團法人通訊社；須註明出處中央社並附原文連結。<br/>🏛️ 公帑資助聲明：中央社由台灣政府（公帑）捐助營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由程式自動整理轉載，如有出入一律以原文為準。</p>]]></content>
-    <link href="https://www.cna.com.tw/news/aspt/202612130094.aspx"/>
-    <summary><![CDATA[第3屆王楊嬌體育賽事創紀錄獎今天舉行頒獎典禮，拿下亞運游泳金牌的王冠閎既是獲獎人也是頒獎人，他表示：「很開心越來越多民間團體注意到運動員，給予我們最大的肯定。」]]></summary>
-    <published>2026-12-13T14:45:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/aipl/202612130087.aspx</id>

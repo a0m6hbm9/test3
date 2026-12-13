@@ -118,11 +118,25 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_02%2Fscreenshot-2026-12-02-143948-9100-7047.png&q=75" alt="胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事"></div>
 
-<p align="center"><em>胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事</em></p>
-
 胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事
 
 > 原文出處：[左关坊与各华人会馆值建军节探访第四海军区](https://cn.sggp.org.vn/%E5%B7%A6%E5%85%B3%E5%9D%8A%E4%B8%8E%E5%90%84%E5%8D%8E%E4%BA%BA%E4%BC%9A%E9%A6%86%E5%80%BC%E5%BB%BA%E5%86%9B%E8%8A%82%E6%8E%A2%E8%AE%BF%E7%AC%AC%E5%9B%9B%E6%B5%B7%E5%86%9B%E5%8C%BA-post147627.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+### 胡志明市：稳定市场，保障丁未年春节民生
+
+*2026-12-13 15:08*
+
+12月13日上午，胡志明市人民议会联合胡志明市新闻与广播电视机构举办2026年12月“市民提问-政府回答”节目，主题为“2027丁未年春节：安乐、情义”，介绍春节关怀政策、市场稳定方案及食品安全保障措施等。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_10%2F2hgb6fibrkhcgqmketgkcyjazqlbn2bhqv16-1-1184-1309jpg-5669-5136-9800-2990.jpg&q=75" alt="2026年10月，胡志明市国立大学所属人文与社会科学大学新闻与传播系师生到《西贡解放报》参观、学习和交流。"></div>
+
+<p align="center"><em>2026年10月，胡志明市国立大学所属人文与社会科学大学新闻与传播系师生到《西贡解放报》参观、学习和交流。</em></p>
+
+《西贡解放报》、《年轻人电子报》和胡志明市广播电视台获评2026年新闻数字化转型出色等级
+
+> 原文出處：[胡志明市：稳定市场，保障丁未年春节民生](https://cn.sggp.org.vn/%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E7%A8%B3%E5%AE%9A%E5%B8%82%E5%9C%BA%E4%BF%9D%E9%9A%9C%E4%B8%81%E6%9C%AA%E5%B9%B4%E6%98%A5%E8%8A%82%E6%B0%91%E7%94%9F-post147644.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -238,22 +252,6 @@
 
 
 ---
-### 花卉节前夕 大勒吸引众多游客
-
-*2026-12-13 09:42*
-
-2026 年第11届大勒花卉节尚未正式开幕，但已有大量游客涌向大勒，享受年末的清新凉爽空气。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fusd-15032025-01-7512-4956.jpg&q=75" alt="示意图。图：越通社"></div>
-
-<p align="center"><em>示意图。图：越通社</em></p>
-
-12月11日美元汇率：Vietcombank银行、BIDV银行同步上调牌价
-
-> 原文出處：[花卉节前夕 大勒吸引众多游客](https://cn.sggp.org.vn/%E8%8A%B1%E5%8D%89%E8%8A%82%E5%89%8D%E5%A4%95-%E5%A4%A7%E5%8B%92%E5%90%B8%E5%BC%95%E4%BC%97%E5%A4%9A%E6%B8%B8%E5%AE%A2-post147632.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
 ### 越南河粉荟萃 南北风味开启香飘世界新征程
 
 *2026-12-13 08:40｜更新：2026-12-13 12:24*
@@ -310,8 +308,6 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_02%2Fscreenshot-2026-12-02-143948-9100-7047.png&q=75" alt="胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事"></div>
 
-<p align="center"><em>胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事</em></p>
-
 胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事
 
 > 原文出處：[胡志明市8名优秀少数民族学生、青年获表扬](https://cn.sggp.org.vn/%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%828%E5%90%8D%E4%BC%98%E7%A7%80%E5%B0%91%E6%95%B0%E6%B0%91%E6%97%8F%E5%AD%A6%E7%94%9F%E9%9D%92%E5%B9%B4%E8%8E%B7%E8%A1%A8%E6%89%AC-post147609.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
@@ -325,8 +321,6 @@
 除了国内国防单位展示的现代化武器装备外，2026年越南国际防务展上由各国带来的先进设备、军用车辆及武器装备阵容同样吸引了大批参观者驻足。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-len-duong-tham-du-hoi-nghi-thuong-dinh-g20-tai-hoa-ky-3547-5595.jpg&q=75" alt="越南党中央总书记、国家主席苏林启程赴美出席二十国集团峰会并在美国开展双边活动"></div>
-
-<p align="center"><em>越南党中央总书记、国家主席苏林启程赴美出席二十国集团峰会并在美国开展双边活动</em></p>
 
 越南党中央总书记、国家主席苏林启程赴美出席二十国集团峰会并在美国开展双边活动
 
@@ -347,6 +341,22 @@
 《西贡解放报》、《年轻人电子报》和胡志明市广播电视台获评2026年新闻数字化转型出色等级
 
 > 原文出處：[12月12日天气预报：南部炎热 北部降雨](https://cn.sggp.org.vn/12%E6%9C%8812%E6%97%A5%E5%A4%A9%E6%B0%94%E9%A2%84%E6%8A%A5%E5%8D%97%E9%83%A8%E7%82%8E%E7%83%AD-%E5%8C%97%E9%83%A8%E9%99%8D%E9%9B%A8-post147595.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+### 花卉节前夕 大勒吸引众多游客
+
+*2026-12-13 09:42*
+
+2026 年第11届大勒花卉节尚未正式开幕，但已有大量游客涌向大勒，享受年末的清新凉爽空气。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fusd-15032025-01-7512-4956.jpg&q=75" alt="示意图。图：越通社"></div>
+
+<p align="center"><em>示意图。图：越通社</em></p>
+
+12月11日美元汇率：Vietcombank银行、BIDV银行同步上调牌价
+
+> 原文出處：[花卉节前夕 大勒吸引众多游客](https://cn.sggp.org.vn/%E8%8A%B1%E5%8D%89%E8%8A%82%E5%89%8D%E5%A4%95-%E5%A4%A7%E5%8B%92%E5%90%B8%E5%BC%95%E4%BC%97%E5%A4%9A%E6%B8%B8%E5%AE%A2-post147632.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -443,22 +453,6 @@
 2026年越南国际防务展多国的先进武器装备集中亮相，令观众大饱眼福
 
 > 原文出處：[越南国会主席陈青敏会见俄越友好组织代表](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E5%9B%BD%E4%BC%9A%E4%B8%BB%E5%B8%AD%E9%99%88%E9%9D%92%E6%95%8F%E4%BC%9A%E8%A7%81%E4%BF%84%E8%B6%8A%E5%8F%8B%E5%A5%BD%E7%BB%84%E7%BB%87%E4%BB%A3%E8%A1%A8-post147628.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-### 携手清洁海岸，传播社区责任理念
-
-*2026-12-12 18:40*
-
-12月12日上午，胡志明市福海乡越南祖国阵线委员会与越南CJ食品股份公司（越南CJ Foods）和头顿蓝海俱乐部配合举行海岸环境卫生清洁行动启动仪式，并向当地捐赠社会民生项目。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_10%2F2hgb6fibrkhcgqmketgkcyjazqlbn2bhqv16-1-1184-1309jpg-5669-5136-9800-2990.jpg&q=75" alt="2026年10月，胡志明市国立大学所属人文与社会科学大学新闻与传播系师生到《西贡解放报》参观、学习和交流。"></div>
-
-<p align="center"><em>2026年10月，胡志明市国立大学所属人文与社会科学大学新闻与传播系师生到《西贡解放报》参观、学习和交流。</em></p>
-
-《西贡解放报》、《年轻人电子报》和胡志明市广播电视台获评2026年新闻数字化转型出色等级
-
-> 原文出處：[携手清洁海岸，传播社区责任理念](https://cn.sggp.org.vn/%E6%90%BA%E6%89%8B%E6%B8%85%E6%B4%81%E6%B5%B7%E5%B2%B8%E4%BC%A0%E6%92%AD%E7%A4%BE%E5%8C%BA%E8%B4%A3%E4%BB%BB%E7%90%86%E5%BF%B5-post147620.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -579,8 +573,6 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 *2026-12-10 10:44｜更新：2026-12-10 15:03*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_02%2Fscreenshot-2026-12-02-143948-9100-7047.png&q=75" alt="胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事"></div>
-
-<p align="center"><em>胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事</em></p>
 
 胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事
 
