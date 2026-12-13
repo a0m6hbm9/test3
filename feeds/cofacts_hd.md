@@ -1,3 +1,47 @@
+### https://www.facebook.com/share/v/1A1ygG6PJi/
+
+*2026-12-13 10:50｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/1A1ygG6PJi/
+
+> 原文出處：[https://www.facebook.com/share/v/1A1ygG6PJi/](https://cofacts.tw/article/2k3s11rszb3gn)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 尊敬陳啟航您好：您的跨境匯款已出境，收款方境內未能聯繫，請確認是否被騙，如否，請收款人聯繫我們：http://line.me/ti/p/~135889 中華民國…
+
+*2026-12-13 10:31｜Cofacts 真的假的（社群查核資料）*
+
+尊敬陳啟航您好：您的跨境匯款已出境，收款方境內未能聯繫，請確認是否被騙，如否，請收款人聯繫我們：http://line.me/ti/p/~135889 中華民國中央銀行外匯部朱專員
+
+台灣中華民國中央銀行
+
+（溫馨提示：匯款需謹慎，防止詐騙）
+
+> 原文出處：[尊敬陳啟航您好：您的跨境匯款已出境，收款方境內未能聯繫，請確認是否被騙，如否，請收款人聯繫我們：http://line.me/ti/p/~135889 中華民國…](https://cofacts.tw/article/27mas6s30t2dm)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### https://health.tvbs.com.tw/life/367452?from=readmore&utm_medium=health_fb_cmttex…
+
+*2026-12-13 10:23｜Cofacts 真的假的（社群查核資料）*
+
+https://health.tvbs.com.tw/life/367452?from=readmore&utm_medium=health_fb_cmttext&fbclid=IwRlRTSAWLUUJleHRuA2FlbQIxMQBwZG9mBWZkaWQWUUCZhmacQzeYMLNNZ9NQR4FKwHDxnXNydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR8LKG-5GsGN0EIVQF6WDq9IQgkY68ht2pvVTk2q0jjOBSpzp-OGyi_kHV7lrQ_aem_qEvCNbdyon_Iq7l-mQvqlQ
+
+> 原文出處：[https://health.tvbs.com.tw/life/367452?from=readmore&utm_medium=health_fb_cmttex…](https://cofacts.tw/article/1pnesogq1m4f9)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### https://youtube.com/shorts/uD02SB1jwuo?si=MHV8L5vedNrBCSjv
+
+*2026-12-13 10:23｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/uD02SB1jwuo?si=MHV8L5vedNrBCSjv
+
+> 原文出處：[https://youtube.com/shorts/uD02SB1jwuo?si=MHV8L5vedNrBCSjv](https://cofacts.tw/article/2jh0muxqy5cuk)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 您好，我這邊是職人搬家貨運，因為希望能給大家更好的服務品質，以下為滿意度調查表，再麻煩不吝指教謝謝。 mitake.tw/QA0QBN
 
 *2026-12-13 09:41｜Cofacts 真的假的（社群查核資料）*
@@ -791,137 +835,3 @@ Apple 支援中心客服LINE ID：@224amtnj
 複製連接打開瀏覽器可直接跳轉聯絡
 
 > 原文出處：[【Apple 支援團隊】](https://cofacts.tw/article/1ucuzaq9zbvay)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### 頂尖學府實證|守護健康的科學力量
-
-*2026-12-12 23:55｜Cofacts 真的假的（社群查核資料）*
-
-頂尖學府實證|守護健康的科學力量
-
-高登氧補給液(能酸素)學術研究與產學合作實證
-
-國立陽明交通大學|學術實證研究
-
-對於棘蛋白結合力影響評估
-
-Omicron (BA.4/5)
-
-國立陽明交通大學
-
-Binding efficiency (%)
-
-100-
-
-75-
-
-20-
-
-15-
-
-10-
-
-Spike only
-
-Full binding
-
-Inhibitor
-
-計畫主持人:黃教授 劉康 副教授
-
-25%
-
-50%
-
-75%
-
-100%
-
-Oxygloden oxygen tonic (%)
-
-+ Catalase
-
-實證要點:
-
-.針對 Omicron BA.4/BA.5棘蛋白結合力進行評估
-
-25%~100%測試組皆展現佳的低結合表現
-
-·數據顯示有效降低轉蛋白與受體之結合潛力
-
-國立臺灣大學| 產學合作實證
-
-高登氧補給液(能酸素)研究計畫期末驗收報告
-
-管中閔
-
-Objective
-
-?
-
-產學合作重點:
-
-*國立臺灣大學食品科技研究所 潘敏雄教授團隊產學合作
-
-*進行體內外模式評估「高登氧補給液(能酸案)」
-
-之保健功效
-
-健康管理師 蘇福:服務電話 28 0912325962
-
-> 原文出處：[頂尖學府實證|守護健康的科學力量](https://cofacts.tw/article/zjmubKIBEY7yIwhp-pka)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### 【頂尖學府實證｜守護健康的科學力量 🔬】
-
-*2026-12-12 23:55｜Cofacts 真的假的（社群查核資料）*
-
-【頂尖學府實證｜守護健康的科學力量 🔬】
-
-面對外在環境的考驗，選擇真正有「科學數據」背書的補給，才是最安心的日常防護！
-
-「高登氧補給液（能酸素）」 經過 國立陽明交通大學（黃琤 教授、劉慧康 副教授團隊）進行「對於棘蛋白結合力影響評估」測試：
-
-✅ 顯著數據表現：在針對 Omicron (BA.4/5) 的實驗數據中，展現出令人驚豔的低結合效率表現。
-
-✅ 高濃度實證：從 25%、50%、75% 到 100% 的測試組別中，皆呈現穩定且優異的實驗結果。
-
-不靠口號，用頂尖大學的實驗室數據說話，為你和家人的健康打好底子！
-
-健康管理師 蘇福：服務電話☎️0912325962
-
-> 原文出處：[【頂尖學府實證｜守護健康的科學力量 🔬】](https://cofacts.tw/article/35sijuysk5xf5)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### 【強強聯手｜國立臺灣大學產學合作實證 🏆】
-
-*2026-12-12 23:55｜Cofacts 真的假的（社群查核資料）*
-
-【強強聯手｜國立臺灣大學產學合作實證 🏆】
-
-好的產品，經得起最高學術殿堂的檢驗！
-
-「高登氧補給液（能酸素）」 正式與 國立臺灣大學食品科技研究所（計畫主持人：潘敏雄 教授）展開產學合作研究計畫，並取得校方正式公文與期末驗收報告：
-
-📌 嚴謹學術把關：透過體內外模式評估「高登氧補給液（能酸素）」的保健功效。
-
-📌 三大核心研究方向：深入探討抗氧化（Antioxidant）、抗發炎（Anti-inflammation）與延緩老化（Ameliorate aging）之潛力。
-
-有台大頂尖科研團隊的產學合作背書，讓你每一口喝下的都是純粹、安全與科學實證的健康能量！
-
-健康管理師 蘇福：服務電話☎️0912325962
-
-> 原文出處：[【強強聯手｜國立臺灣大學產學合作實證 🏆】](https://cofacts.tw/article/3a20fowq4bxth)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### https://youtu.be/C52WfWvpYhA?is=8dLxzNQnTZUBxslB
-
-*2026-12-12 23:42｜Cofacts 真的假的（社群查核資料）*
-
-https://youtu.be/C52WfWvpYhA?is=8dLxzNQnTZUBxslB
-
-> 原文出處：[https://youtu.be/C52WfWvpYhA?is=8dLxzNQnTZUBxslB](https://cofacts.tw/article/1rtxfm2r5zfku)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準

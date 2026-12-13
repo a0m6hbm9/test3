@@ -20,7 +20,7 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 不過，卡內基國際和平基金會的分析認為，華盛頓在很大程度上把這次峰會當作「習特會」的背景板，特朗普想把成果做成展示他與習近平「良好個人關係」的舞台。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/548b/live/3ae38450-f67d-11f1-a7ee-e9bb23496bbd.jpg.webp?w=1200&ssl=1&quality=75" alt="民眾參加集會，悼念42歲廚師梁傑財（暱稱Jacky）。他於11月25日在紐約市一個地鐵月台遭到襲擊，最終傷重不治。示威者身後豎立着一張梁傑財的照片，數名示威者手持標語牌，上面寫着「既然到了能殺人的年齡，就到了能坐牢的年齡」、「我們支持梁傑財」、「亞裔生命同樣重要」及「團結而非分裂」。"></div><p align="center"><em>民眾參加集會，悼念42歲廚師梁傑財（暱稱Jacky）。他於11月25日在紐約市一個地鐵月台遭到襲擊，最終傷重不治。示威者身後豎立着一張梁傑財的照片，數名示威者手持標語牌，上面寫着「既然到了能殺人的年齡，就到了能坐牢的年齡」、「我們支持梁傑財」、「亞裔生命同樣重要」及「團結而非分裂」。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5ef0%2Flive%2F5675be80-f54d-11f1-a3b0-edb0cfb0b68a.jpg.webp&q=75" alt="英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）"></div><p align="center"><em>英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）</em></p>
 
 比宣言更早到來的懸念，是在週日的邁阿密機場。
 
@@ -166,7 +166,7 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 ---
 ### 中國失業問題：頂尖大學優異生申請了500份工作仍沒有回音
 
-*2026-12-13 08:16｜更新：2026-12-13 10:00｜標籤：中國、失業、哈爾濱市、北京、就業、年輕人、經濟*
+*2026-12-13 08:16｜更新：2026-12-13 10:23｜標籤：中國、失業、哈爾濱市、北京、就業、年輕人、經濟*
 
 隨着中國經濟增長放緩，對大學畢業生來說，學歷能帶來更好生活的信念正逐漸瓦解。
 
@@ -187,6 +187,8 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd83e%2Flive%2Fa270fc10-f484-11f1-aca7-67635249aad1.png.webp&q=75" alt="一名身穿條紋上衣的年輕女子坐在咖啡店內，舉起手機，面帶笑容。桌上放着一杯冰凍飲品，旁邊有一個印有圖案的袋子。"></div><p align="center"><em>一名身穿條紋上衣的年輕女子坐在咖啡店內，舉起手機，面帶笑容。桌上放着一杯冰凍飲品，旁邊有一個印有圖案的袋子。</em></p>
 
 那年夏天，她是約1,200萬名爭取理想工作的應屆畢業生之一。截至8月，16至24歲青年失業率達到18.9%，創下自2023年調整統計方法、將全日制大學生排除在外以來的新高。網上隨處可見畢業生求職無果的故事。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5ef0%2Flive%2F5675be80-f54d-11f1-a3b0-edb0cfb0b68a.jpg.webp&q=75" alt="英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）"></div><p align="center"><em>英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）</em></p>
 
 小張也感受到這種挫折：「很多同齡人都會有同感就是生不逢時，好像自己的努力再也難以撼動，已經既定成事實的，比如說貧富差距、階級差距這些。」
 
@@ -238,7 +240,7 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc264%2Flive%2F39732070-f485-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="中國哈爾濱的景色。陽光下，船隻停泊在河岸旁，工業煙囪和高樓大廈沿着天際線綿延伸展。"></div><p align="center"><em>中國哈爾濱的景色。陽光下，船隻停泊在河岸旁，工業煙囪和高樓大廈沿着天際線綿延伸展。</em></p>
 
-正當世界驚嘆於中國機器人能做出後空翻動作之際，中國經濟也正經歷轉型，從過去生產廉價消費品轉向製造先進機械。這種轉變，加上自動化程度的日益提升，正促使市場產生變化，在這個過程中，就業機會的增長速度，已趕不上大學培育畢業生的速度。
+當世界驚嘆於中國機器人已經能夠完成後空翻時，中國經濟也正經歷着一場轉型：從過去生產廉價消費品，轉向製造高端機械設備。隨着產業升級和自動啟化程度不斷提高，就業市場也在發生變化，新增就業崗位的速度，已趕不上大學培養畢業生的速度。
 
 解決青年失業問題已成為中國政府的首要議程，因為這被視為是對社會穩定的威脅。當局推出稅務優惠、補貼及其他激勵措施，鼓勵私營企業聘用更多畢業生。
 
@@ -246,31 +248,29 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 但許多人別無選擇。官方數據顯示，中國有超過2億人從事靈活就業工作。最近一份報告估計，到今年年底，這個數字將達到3.2億，約佔勞動人口的一半。
 
-「大環境不好的話，去哪裡都是要做牛馬。」個性鮮明的畢業生小迪說道，她為自己開創了一份相當獨特的工作。
+「大環境不好的話，去哪裡都是要做牛馬。」個性鮮明的畢業生小狄（化名）說道，她為自己開創了一份相當獨特的工作。
 
-小迪曾在網上發文，講述一份工廠工作如何令她感到沮喪和憤怒。令她意外的是，竟有這麼多人聯絡她，向她提出各種問題。他們都需要工作。當中許多人上過大學，有些甚至擁有研究生學位，令她「相當驚訝」。
+小狄曾在網上發文，分享自己在工廠工作的經歷，以及這份工作如何令她感到沮喪和憤怒。令她意外的是，帖子發出後，竟有很多人主動聯繫她，向她打聽相關情况。他們都在找工作，而且不少人上過大學，甚至擁有研究生學歷，這讓她「相當驚訝」。
 
-於是，她開始到不同工廠從事短期工作，評價工作內容、工時、住宿環境、廁所及員工餐廳的食物。去年，她與另一名畢業生小燕成立了一間中介機構，為求職者配對工廠工作。
+於是，她開始了所謂的「探廠」：到不同工廠做短期工作，親身體驗並評價工作內容、工時、住宿條件，甚至廁所和員工餐廳的伙食。去年，她與另一名畢業生小言（化名）聯手創辦了一家中介機構，為求職者匹配工廠工作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5beb%2Flive%2F91a0aa70-f623-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="小迪坐在小燕的單車後座，兩人出發與正在尋找工廠工作的客戶見面。"></div><p align="center"><em>小迪坐在小燕的單車後座，兩人出發與正在尋找工廠工作的客戶見面。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5beb%2Flive%2F91a0aa70-f623-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="小狄坐在小言的單車後座，兩人出發與正在尋找工廠工作的客戶見面。"></div><p align="center"><em>小狄坐在小言的單車後座，兩人出發與正在尋找工廠工作的客戶見面。</em></p>
 
 工作的種類繁多，從檢查洗衣機零件、翻新遊艇，到組裝和包裝電子產品都有。她們每天收到20至30宗查詢。如果經她們配對的求職者工作超過一個月，她們便可獲得佣金。
 
-她們已將辦公地點從共用的宿舍房間搬到一間工作室，聘請了八名員工，並經營一間供求職者入住的旅館。「我們給工作室取名叫『人生停靠站』，」小迪說，「就是想要給正在經歷這些的大家提供一個避風港。」
+她們已將辦公地點從共用的宿舍房間搬到一間工作室，聘請了八名員工，並經營一間供求職者入住的旅館。「我們給工作室取名叫『人生停靠站』，」小狄說，「就是想要給正在經歷這些的大家提供一個避風港。」
 
-她們的生意蒸蒸日上，正是中國各地年輕人以自己或許從未想像過的方式尋找立足之地的其中一個例子。
+她們的生意蒸蒸日上，也折射出中國各地的年輕人，正以一些自己或許從未想過的方式，在就業市場中尋找出路。
 
-她們蓬勃發展的事業，正是中國各地年輕人以各種或許連他們自己都未曾想像過的方式，在社會中尋找立足之地。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fbece%2Flive%2Fd55bebb0-f625-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="小狄和小言站在她們的工作室外自拍，霓虹燈招牌上寫着：「為打工人遮風擋雨」。"></div><p align="center"><em>小狄和小言站在她們的工作室外自拍，霓虹燈招牌上寫着：「為打工人遮風擋雨」。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fbece%2Flive%2Fd55bebb0-f625-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="小迪和小燕站在她們的工作室外自拍，霓虹燈招牌上寫着：「為打工人遮風擋雨」。"></div><p align="center"><em>小迪和小燕站在她們的工作室外自拍，霓虹燈招牌上寫着：「為打工人遮風擋雨」。</em></p>
+對於多年來一直以進入傳統辦公室、從事白領工作為目標的小張來說，要適應新的現實就更加困難。
 
-對於多年來一直以傳統辦公室工作為目標的小張來說，要適應新的現實則更加困難。
-
-她平常會陪母親到當地市場買菜，或到田野間散步。與已找到工作的朋友聊天時，她聽到的是工時漫長、且幾乎沒有加薪機會的情況。她們之中，似乎沒有誰過得特別快樂。
+她平常會陪母親到當地市場買菜，或到田野間散步。和那些已經找到工作的朋友聊天時，她聽到的卻是工時漫長、幾乎沒有加薪機會的工作處境。她們似乎沒有對自己的工作感到特別滿意。
 
 「是啊，」她的母親說。「你看這就這段時間，你在家裡呆著讓自己不開心，如果你很開心地過了這段時間，是不是也很珍貴？以後就學會了。」小張表示同意。
 
-不久後，她在一家大型直播經紀公司的當地辦事處找到工作。這家公司負責管理直播主播和網絡內容創作者。
+不久後，她在一家大型直播經紀公司的分公司找到工作。這家公司負責管理直播主播和網絡內容創作者。
 
 才剛入職沒幾天，她就收到了一家位於北京、擁有超過一萬名員工的科技公司的錄取通知。
 
@@ -282,9 +282,9 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 離開阿城前，小張拍下了田野上空的夕陽。她和母親曾在晚飯後到那裏散步。
 
-然後，她再次返回北京，嘗試在這座城市建立自己的生活。
+隨後，她再次回到北京，嘗試在這座城市重新安頓下來。
 
-她在辦公室附近找到一間合租公寓的房間，面積不足五平方米。要從書桌走到衣櫃，她得爬過床鋪。單是房租就佔了她薪金的三分之一。上班第一天，她一直工作到晚上9時過後才離開。
+她在公司附近租了一間合租公寓裡的小房間，面積不到五平方米。有時，她甚至得爬過床鋪，才能從書桌走到衣櫃。儘管房間如此狹小，房租仍佔了她薪水的三分之一。入職第一天的培訓就一直持續到晚上9點多，她才終於下班。
 
 但她沒有抱怨。她很高興得到這個機會，她說：「能感到公司確實是比較用心地在培養我們。」
 
@@ -292,19 +292,19 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 如今她擁有了工作，也有了自己的收入，她希望能好好欣賞這座城市的美麗，甚至買點東西犒賞自己。
 
-那個週末，她去了景山公園拍照——在這座昔日皇家園林裡，紅牆映襯著紫禁城，將覆蓋著白雪的金色屋頂與古老建築盡收眼底。
+那個週末，她去了景山公園拍照。這座昔日的皇家園林，可以俯瞰紫禁城。紅牆、覆雪的金色屋頂與古老建築交相映襯，盡收眼底。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Faa86%2Flive%2F6c70aca0-f484-11f1-aca7-67635249aad1.png.webp&q=75" alt="一名留着棕色長髮、身穿深色外套的年輕女子站在陽光明媚的戶外，面帶笑容。背景是一座石雕獅子像和一棟紅色傳統風格建築。"></div><p align="center"><em>一名留着棕色長髮、身穿深色外套的年輕女子站在陽光明媚的戶外，面帶笑容。背景是一座石雕獅子像和一棟紅色傳統風格建築。</em></p>
 
-然而，隨着時間過去，加上工作時數帶來的沉重負擔，她發現要騰出這樣的時間變得相當困難。到了週末，她幾乎已無力再做其他事，最多只能洗洗衣服、整理一下環境。
+然而，隨着時間過去，加上工作時數帶來的沉重負擔，她發現要騰出這樣的時間變得相當困難。到了週末，她幾乎已無力再做其他事，最多只能洗洗衣服、整理一下房間。
 
 她入職的是一個管培生崗位，這類計畫旨在為管理職位尋找人才。六個月後，公司對他們的表現進行了評估，並裁減了三分之一與小張同期加入的員工。
 
-她表示，為了在裁員潮中留下來，她付出了極大的努力。後來，她獲聘擔任一個自己喜歡的長期職位。她為自己能挺過這一關感到自豪。
+工作表現出色的小張最終留下來了，後來還獲聘擔任一份自己喜歡的長期職位。能夠堅持熬過這段時間，她也為自己感到自豪。
 
 但兩個月後，公司進行全面重組，要求每個團隊裁減一至兩名員工。她是其中之一。
 
-她的突然失去工作並非罕見。畢業生發現，新找到的工作遠非穩定可靠。
+她的情況並非個例。畢業生發現，新找到的工作遠非穩定可靠。
 
 據路透社及中國財經媒體《財新》報道，中國最大互聯網企業之一百度，在2025年底裁減了多個部門共10%至25%的員工。
 
@@ -314,7 +314,7 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 一個細雨綿綿的秋日，小張趁大部分同事不在時收拾個人物品，以免場面尷尬。
 
-她將平時午睡用的毯子，以及那些陪伴她度過漫長日子的傳統中藥與藥膏，全都收進了袋子裡。
+她將平時午睡用的毯子，以及那些陪伴她度過漫長工作時間的傳統中藥與藥膏，全都收進了袋子裡。
 
 入職公司不到一年的小張說她說：「我也馬上就要過我23歲的生日了，說不定後面會有一些更好的機會等著我。」她在走出辦公室時說。
 
@@ -322,7 +322,7 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 這一次，她決定不會立即開始尋找工作。或許她會聽從母親的建議，享受這段休息的時間。
 
-幾個月過去，她一直在旅行——到了天津和北戴河——也嘗試了包括瑜伽在內的新事物。她說，不管發生什麼變化，自己都能找到好好生活的方式。
+幾個月來，她一直在外旅行，去過天津和北戴河，也嘗試了瑜伽等新活動。她說，不管發生什麼變化，自己都能找到好好生活的方式。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4dd5%2Flive%2F974f5700-f628-11f1-9a85-3b6e7eefe97a.png.webp&q=75" alt="小張最近到北戴河遊覽，坐在海灘旁的一道磚牆上。"></div><p align="center"><em>小張最近到北戴河遊覽，坐在海灘旁的一道磚牆上。</em></p>
 
@@ -360,7 +360,7 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 中國乘聯會數據顯示，9月日系品牌在華零售17.2萬輛，同比下跌33.5%。產量的收縮更為劇烈：《日經中文網》統計，今年4至9月，日本四大車企在華產量約102萬輛，較2020年巔峰時期萎縮超過六成。到11月，日系零售份額進一步滑落至9.2%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F548b%2Flive%2F3ae38450-f67d-11f1-a7ee-e9bb23496bbd.jpg.webp&q=75" alt="民眾參加集會，悼念42歲廚師梁傑財（暱稱Jacky）。他於11月25日在紐約市一個地鐵月台遭到襲擊，最終傷重不治。示威者身後豎立着一張梁傑財的照片，數名示威者手持標語牌，上面寫着「既然到了能殺人的年齡，就到了能坐牢的年齡」、「我們支持梁傑財」、「亞裔生命同樣重要」及「團結而非分裂」。"></div><p align="center"><em>民眾參加集會，悼念42歲廚師梁傑財（暱稱Jacky）。他於11月25日在紐約市一個地鐵月台遭到襲擊，最終傷重不治。示威者身後豎立着一張梁傑財的照片，數名示威者手持標語牌，上面寫着「既然到了能殺人的年齡，就到了能坐牢的年齡」、「我們支持梁傑財」、「亞裔生命同樣重要」及「團結而非分裂」。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5ef0%2Flive%2F5675be80-f54d-11f1-a3b0-edb0cfb0b68a.jpg.webp&q=75" alt="英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）"></div><p align="center"><em>英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）</em></p>
 
 東南亞是中國車滲透最快的區域。Mobility Global的數據顯示，在泰國，日系份額一年內下降8個百分點至56%，中國品牌上升11個百分點至32%；泰國的電動車市場，七成以上已被中國品牌佔據。印尼和菲律賓的中日份額差距，也分別收窄了16和7個百分點。
 
@@ -410,7 +410,7 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 *2026-12-13 10:07｜標籤：心理健康、健康衛生、社會、網紅、社交媒體*
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/25f3/live/ebcc2e90-f6d5-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="一個人坐在長椅上，望向大海。"></div><p align="center"><em>一個人坐在長椅上，望向大海。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F25f3%2Flive%2Febcc2e90-f6d5-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="一個人坐在長椅上，望向大海。"></div><p align="center"><em>一個人坐在長椅上，望向大海。</em></p>
 
 「孤獨網紅」推崇獨處時與思緒相伴的時光。科學顯示，他們的觀點或許有其道理——前提是你抱持著正確的心態。
 
@@ -424,7 +424,7 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 值得慶幸的是，研究也歸納出一些簡單的方法，能將負面的觀點轉化為正面的視角。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2853/live/9c4d84c0-f6dc-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="一位男性坐在咖啡桌前，望著窗外"></div><p align="center"><em>一位男性坐在咖啡桌前，望著窗外</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2853%2Flive%2F9c4d84c0-f6dc-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="一位男性坐在咖啡桌前，望著窗外"></div><p align="center"><em>一位男性坐在咖啡桌前，望著窗外</em></p>
 
 已有強力的證據顯示，重新定義人生事件可以有效地影響結果，就像我在我的作品《期望效應》（The Expectation Effect）一書中也探討過這一點。
 
@@ -446,7 +446,7 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 如果您也受到啟發，希望改變對獨處的心態，你可以觀看由我的同事梅麗莎·霍根布姆（Melissa Hogenboom）製作的影片，她在片中詳述了許多獨處的好處：
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9f5a/live/acf659a0-f6dc-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="一位女性在沙發上看手機"></div><p align="center"><em>一位女性在沙發上看手機</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9f5a%2Flive%2Facf659a0-f6dc-11f1-a177-cdd300155b36.jpg.webp&q=75" alt="一位女性在沙發上看手機"></div><p align="center"><em>一位女性在沙發上看手機</em></p>
 
 尼基廷的研究呈現出非常相似的圖像。總數超過200 人的參與者首先閱讀了一段簡短的文字，解釋每個人都會有獨處的時候，而這些時刻或許能提供機會，讓人以正面的方式善用獨處的時光。
 
@@ -476,7 +476,7 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 「我鼓勵人們將獨處視為一種需要透過時間來培養的技能，」羅德里格斯表示。她推薦莎拉·梅特蘭（Sara Maitland）所著的《如何獨處》（How to Be Alone）一書，認為這是一個很好的入門。
 
-![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0klhv3w.jpg.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0klhv3w.jpg.webp&q=75)
 
 顯然，我們必須小心避免將此觀點過度延伸。長期缺乏社會支援會對身心健康造成負面影響。尼基廷強調，重新詮釋獨處只是「多了一項心理工具」，若要應對長期的孤立狀態以及導致孤獨感的深層社會問題，我們仍需仰賴其他介入措施。
 
@@ -504,7 +504,7 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 案發後，前往悼念的人群中有中國留學生和在日華人，但他們也成為網絡謾罵的目標，有人甚至不敢在外說中文。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d3b5/live/ba42c130-f528-11f1-8db4-1dd05332343c.jpg.webp?w=1200&ssl=1&quality=75" alt="2026年12月1日早上，列車駛經池袋車站。"></div><p align="center"><em>2026年12月1日早上，列車駛經池袋車站。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd3b5%2Flive%2Fba42c130-f528-11f1-8db4-1dd05332343c.jpg.webp&q=75" alt="2026年12月1日早上，列車駛經池袋車站。"></div><p align="center"><em>2026年12月1日早上，列車駛經池袋車站。</em></p>
 
 圖像來源， AFP via Getty Images
 
@@ -522,7 +522,7 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 而身在日本的華人，也擔憂事件後的排外氣氛，有人提醒外出時要避免「說中文」。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1f32/live/ad73dd10-f526-11f1-a177-cdd300155b36.png.webp?w=1200&ssl=1&quality=75" alt="洸希"></div><p align="center"><em>洸希</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1f32%2Flive%2Fad73dd10-f526-11f1-a177-cdd300155b36.png.webp&q=75" alt="洸希"></div><p align="center"><em>洸希</em></p>
 
 圖像來源， BBC News Chinese
 
@@ -538,7 +538,7 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 他有預感，自己會因為中國人的身份而被罵。
 
-![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0psgpb6.jpg.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0psgpb6.jpg.webp&q=75)
 
 不久之後，洸希就在社交平台上，看到自己的訪問被截圖及傳播，有人以日語寫下：「原來像這種會哭的中國人也存在」，伴隨著一連串的網民評論，有人說「這是裝的」、「這是演的」、甚至質疑他是演員。
 
@@ -558,7 +558,7 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 「我本來以為基本上都是中國留學生來，但人數比我想像中要多。」海月說，集會歷時約三個多小時，現場氣氛大致平靜，也有著哀傷的感覺，期間有不少日本人嘗試了解，這讓她感到意外。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/002d/live/e1ebded0-f526-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="馬喰町站外放上了民眾的獻花"></div><p align="center"><em>馬喰町站外放上了民眾的獻花</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F002d%2Flive%2Fe1ebded0-f526-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="馬喰町站外放上了民眾的獻花"></div><p align="center"><em>馬喰町站外放上了民眾的獻花</em></p>
 
 另一方面，事件也引發了「女性殺害」（femicide）的討論。
 
@@ -584,7 +584,7 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 她接受BBC中文採訪時表示，不管是來自哪個地方的人，最重要的是行為舉止、以及有否尊重日本的文化。UHoai Chhoa擔心，「如果有一些人可能覺得，我只要貼上這個貼紙，那就沒有問題了」，那會忽略了最重要的事情。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3a12/live/24df0000-f527-11f1-a11e-7d1d67700488.png.webp?w=1200&ssl=1&quality=75" alt="UHoai Chhoa"></div><p align="center"><em>UHoai Chhoa</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3a12%2Flive%2F24df0000-f527-11f1-a11e-7d1d67700488.png.webp&q=75" alt="UHoai Chhoa"></div><p align="center"><em>UHoai Chhoa</em></p>
 
 圖像來源， BBC News Chinese
 
@@ -602,7 +602,7 @@ UHoai Chhoa也有點擔心，之後會否再發生針對中國人的暴力事件
 
 日本東京都知事小池百合子在談及案件時稱，中國「從早到晚都在播放抗日電影」。對此，毛寧回應指中方對悲劇表示遺憾，並稱中國沒有所謂的「仇日教育」。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8c28/live/044ee0a0-f56b-11f1-9d6e-911d62292df9.jpg.webp?w=1200&ssl=1&quality=75" alt="2025年10月31日，在APEC峰會上，中國國家主席習近平（右）與日本首相高市早苗（左）握手。"></div><p align="center"><em>2025年10月31日，在APEC峰會上，中國國家主席習近平（右）與日本首相高市早苗（左）握手。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8c28%2Flive%2F044ee0a0-f56b-11f1-9d6e-911d62292df9.jpg.webp&q=75" alt="2025年10月31日，在APEC峰會上，中國國家主席習近平（右）與日本首相高市早苗（左）握手。"></div><p align="center"><em>2025年10月31日，在APEC峰會上，中國國家主席習近平（右）與日本首相高市早苗（左）握手。</em></p>
 
 圖像來源， AFP via Getty Images
 
@@ -626,7 +626,7 @@ UHoai Chhoa也有點擔心，之後會否再發生針對中國人的暴力事件
 
 亞洲協會在發給BBC中文的分析中預計，2027年中國增長目標將定在4.5%左右；北京將維持大體支持性的財政和貨幣立場，但財政赤字不會大幅擴張。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6847/live/6c8c22d0-f553-11f1-a3b0-edb0cfb0b68a.jpg.webp?w=1200&ssl=1&quality=75" alt="2026年12月1日，市民在長寧區虹橋南豐城內購物（中新社圖片）"></div><p align="center"><em>2026年12月1日，市民在長寧區虹橋南豐城內購物（中新社圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6847%2Flive%2F6c8c22d0-f553-11f1-a3b0-edb0cfb0b68a.jpg.webp&q=75" alt="2026年12月1日，市民在長寧區虹橋南豐城內購物（中新社圖片）"></div><p align="center"><em>2026年12月1日，市民在長寧區虹橋南豐城內購物（中新社圖片）</em></p>
 
 圖像來源， China News Service
 
@@ -638,7 +638,7 @@ UHoai Chhoa也有點擔心，之後會否再發生針對中國人的暴力事件
 
 從政策措辭的細微增減，到內需、就業和增長目標之間的取捨，這份通稿釋放了哪些值得關注的信號？
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7e1d/live/df1fa600-f553-11f1-a3b0-edb0cfb0b68a.jpg.webp?w=1200&ssl=1&quality=75" alt="上海世界人工智能大會（WAIC）上一位女士在一處 AI 人形機器人展覽攤位坐在沙發上端詳一台機器人（17/7/2026）"></div><p align="center"><em>上海世界人工智能大會（WAIC）上一位女士在一處 AI 人形機器人展覽攤位坐在沙發上端詳一台機器人（17/7/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7e1d%2Flive%2Fdf1fa600-f553-11f1-a3b0-edb0cfb0b68a.jpg.webp&q=75" alt="上海世界人工智能大會（WAIC）上一位女士在一處 AI 人形機器人展覽攤位坐在沙發上端詳一台機器人（17/7/2026）"></div><p align="center"><em>上海世界人工智能大會（WAIC）上一位女士在一處 AI 人形機器人展覽攤位坐在沙發上端詳一台機器人（17/7/2026）</em></p>
 
 對比去年會議的通稿文本，宏觀政策的措辭有幾處微調。2025年通稿的表述是「實施更加積極有為的宏觀政策」，今年刪去「更加」，變為「實施積極有為的宏觀政策」。
 
@@ -654,7 +654,7 @@ UHoai Chhoa也有點擔心，之後會否再發生針對中國人的暴力事件
 
 值得一提的是，關於AI監管的內容去年出現在聚焦創新的部分，今年則跟厄爾尼諾一起出現在「統籌發展和安全」的部分。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f339/live/7f8751e0-a790-11f1-9bb7-af8e8fd3d806.jpg.webp?w=1200&ssl=1&quality=75" alt="2026年8月9日，上海市長寧區紫雲路聯建新村，受颱風白海豚影響，上海普降大雨，市民涉水行走（中新社圖片）"></div><p align="center"><em>2026年8月9日，上海市長寧區紫雲路聯建新村，受颱風白海豚影響，上海普降大雨，市民涉水行走（中新社圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff339%2Flive%2F7f8751e0-a790-11f1-9bb7-af8e8fd3d806.jpg.webp&q=75" alt="2026年8月9日，上海市長寧區紫雲路聯建新村，受颱風白海豚影響，上海普降大雨，市民涉水行走（中新社圖片）"></div><p align="center"><em>2026年8月9日，上海市長寧區紫雲路聯建新村，受颱風白海豚影響，上海普降大雨，市民涉水行走（中新社圖片）</em></p>
 
 圖像來源， China News Service
 
@@ -662,7 +662,7 @@ UHoai Chhoa也有點擔心，之後會否再發生針對中國人的暴力事件
 
 新加坡國立大學東亞研究所客座高級研究員郝福滿（Bert Hofman）在社交媒體上評論稱，對於那些把希望寄託在中國內需上的人來說，內需（又一次）排在第一位；但今年的文本有一個明確變化，它與政策工具掛鉤：「制定實施以高質量發展促進居民增收的政策措施」「優化財政金融協同促內需政策」。第五項任務還承諾，維護社會公平，提高勞動報酬和居民收入這「兩個比重」。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5a3e/live/fab32090-f553-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="北京某連鎖服裝店店員整理打折促銷的夾克（18/10/2026）"></div><p align="center"><em>北京某連鎖服裝店店員整理打折促銷的夾克（18/10/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5a3e%2Flive%2Ffab32090-f553-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="北京某連鎖服裝店店員整理打折促銷的夾克（18/10/2026）"></div><p align="center"><em>北京某連鎖服裝店店員整理打折促銷的夾克（18/10/2026）</em></p>
 
 亞洲協會政策研究所（Asia Society Policy Institute）中國分析中心在其發給BBC中文的郵件中指出，更根本的問題在於，中國的消費問題靠刺激解決不了，短期內也不可能真正有解，因為它觸及收入、資本和政治資源再分配的核心。曾是關鍵融資渠道的房地產下行，削弱了居民資產負債表，也讓地方政府失去了提供公共服務的收入來源，而恰恰是這些公共服務才能讓居民更敢花錢。這使問題雪上加霜，房地產危機的化解需要數年時間，是一個剛性約束。
 
@@ -670,7 +670,7 @@ UHoai Chhoa也有點擔心，之後會否再發生針對中國人的暴力事件
 
 不過，北京似乎也在嘗試對症下藥。為解決官員任期與政績考核時限之間的錯配，國務院辦公廳今年4月印發《關於深化投資審批制度改革的意見》，這是投資領域首個對政府投資項目決策建立終身負責制的政策。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a7c6/live/6ba21b80-f554-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="2026年11月20日，在貴州省遵義市新蒲新區的一家樂器配件研發、製造企業車間內，工人們正開足馬力生產訂單產品（中新社圖片）"></div><p align="center"><em>2026年11月20日，在貴州省遵義市新蒲新區的一家樂器配件研發、製造企業車間內，工人們正開足馬力生產訂單產品（中新社圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa7c6%2Flive%2F6ba21b80-f554-11f1-a177-cdd300155b36.jpg.webp&q=75" alt="2026年11月20日，在貴州省遵義市新蒲新區的一家樂器配件研發、製造企業車間內，工人們正開足馬力生產訂單產品（中新社圖片）"></div><p align="center"><em>2026年11月20日，在貴州省遵義市新蒲新區的一家樂器配件研發、製造企業車間內，工人們正開足馬力生產訂單產品（中新社圖片）</em></p>
 
 圖像來源， China News Service
 
@@ -686,7 +686,7 @@ UHoai Chhoa也有點擔心，之後會否再發生針對中國人的暴力事件
 
 「綜合來看，這些信號指向對需求和就業的擔憂上升，但對技術升級的投入並未動搖。12月7日的政治局會議把就業優先戰略提到了與擴大內需同等的高度，並要求主動適應引領新一輪科技革命。資源配置不太可能出現重大轉向。」該分析稱。
 
-![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0p4g2q7.jpg.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0p4g2q7.jpg.webp&q=75)
 
 今年的增長目標是4.5%至5%的區間。習近平11月在廣東中山考察時強調要實現今年主要目標，12月4日在黨外人士座談會上亦重申目標可以實現。
 
@@ -716,7 +716,7 @@ UHoai Chhoa也有點擔心，之後會否再發生針對中國人的暴力事件
 
 Muse有什麼功能？用戶如何減少資安風險？哪些關鍵步驟應由「人類把關」？BBC中文請專家逐一分析。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d83a/live/d7eedf90-f549-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="Muse"></div><p align="center"><em>Muse</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd83a%2Flive%2Fd7eedf90-f549-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="Muse"></div><p align="center"><em>Muse</em></p>
 
 Muse是一款人工智能代理，根據官網簡介，用戶可為Muse設定目標或任務，讓工具自行處理生活事務。
 
@@ -724,13 +724,13 @@ Muse今年9月在美國率先推出，隨後10月底在英國推出，歐盟27�
 
 台灣和香港在12月10日開放使用。而中國大陸、澳門仍未開放使用。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/548b/live/3ae38450-f67d-11f1-a7ee-e9bb23496bbd.jpg.webp?w=1200&ssl=1&quality=75" alt="民眾參加集會，悼念42歲廚師梁傑財（暱稱Jacky）。他於11月25日在紐約市一個地鐵月台遭到襲擊，最終傷重不治。示威者身後豎立着一張梁傑財的照片，數名示威者手持標語牌，上面寫着「既然到了能殺人的年齡，就到了能坐牢的年齡」、「我們支持梁傑財」、「亞裔生命同樣重要」及「團結而非分裂」。"></div><p align="center"><em>民眾參加集會，悼念42歲廚師梁傑財（暱稱Jacky）。他於11月25日在紐約市一個地鐵月台遭到襲擊，最終傷重不治。示威者身後豎立着一張梁傑財的照片，數名示威者手持標語牌，上面寫着「既然到了能殺人的年齡，就到了能坐牢的年齡」、「我們支持梁傑財」、「亞裔生命同樣重要」及「團結而非分裂」。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5ef0%2Flive%2F5675be80-f54d-11f1-a3b0-edb0cfb0b68a.jpg.webp&q=75" alt="英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）"></div><p align="center"><em>英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）</em></p>
 
 香港資訊科技商會榮譽會長方保僑向BBC中文表示，人工智能代理可以理解為「一位能夠代辦事情的數碼助手」，它與一般聊天機械人不同，不只回答問題或提供建議，更能在取得用戶同意後理解目標、拆解步驟、調用不同工具，並代為完成任務。
 
 「例如用戶只需說出想預訂餐廳、整理電郵或規劃行程，它便會在背後查資料、比較選擇、跟進進度，並在關鍵步驟向用戶確認。這種由『問答』走向『辦事』的轉變，正是AI變得更實用的重要一步。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/08e9/live/f6d3eb90-f548-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="台灣與香港同日開放使用Muse，圖為台北西門町商圈，行人一邊過馬路一邊查看手機。"></div><p align="center"><em>台灣與香港同日開放使用Muse，圖為台北西門町商圈，行人一邊過馬路一邊查看手機。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F08e9%2Flive%2Ff6d3eb90-f548-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="台灣與香港同日開放使用Muse，圖為台北西門町商圈，行人一邊過馬路一邊查看手機。"></div><p align="center"><em>台灣與香港同日開放使用Muse，圖為台北西門町商圈，行人一邊過馬路一邊查看手機。</em></p>
 
 根據台灣和香港媒體報導，Muse在兩地開放下載後，迅速成為蘋果App Store免費應用程式排行榜首位，社交媒體掀起如何使用Muse的討論。
 
@@ -742,7 +742,7 @@ Muse今年9月在美國率先推出，隨後10月底在英國推出，歐盟27�
 
 台灣媒體 引述電子產品達人廖阿輝表示，Muse免費使用額度相當大方，一般民眾的日常需求幾乎不必額外付費，但最大遺憾是Muse未有支援連接台灣民眾最常使用的通訊軟件LINE。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/de1f/live/14afcf80-f549-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="人工智能代理Muse最早9月在美國率先推出，圖為美國加州舊金山Muse的數位廣告螢幕。"></div><p align="center"><em>人工智能代理Muse最早9月在美國率先推出，圖為美國加州舊金山Muse的數位廣告螢幕。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fde1f%2Flive%2F14afcf80-f549-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="人工智能代理Muse最早9月在美國率先推出，圖為美國加州舊金山Muse的數位廣告螢幕。"></div><p align="center"><em>人工智能代理Muse最早9月在美國率先推出，圖為美國加州舊金山Muse的數位廣告螢幕。</em></p>
 
 香港專家賴灼東提醒，免費使用Muse的代價可能是交出用戶資料，協助Meta訓練AI。
 
@@ -762,7 +762,7 @@ Meta官網表示，啟用機密虛擬機器後，Muse無法看到用戶與Muse�
 
 另一個風險是冒牌應用程式，香港《明報》報道指出，平台上出現仿冒應用程式「Muse：AI個人助理」，下載熱度僅次於官方版本；另有釣魚廣告吸引網民下載仿冒App。方保僑提醒，用戶只應從官方應用程式商店下載正版應用程式。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5f51/live/297642f0-f549-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="香港在12月10日可以下載使用Muse，圖為2026年萬聖節有港人穿上印有熱門聊天機器人標誌的服裝。"></div><p align="center"><em>香港在12月10日可以下載使用Muse，圖為2026年萬聖節有港人穿上印有熱門聊天機器人標誌的服裝。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5f51%2Flive%2F297642f0-f549-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="香港在12月10日可以下載使用Muse，圖為2026年萬聖節有港人穿上印有熱門聊天機器人標誌的服裝。"></div><p align="center"><em>香港在12月10日可以下載使用Muse，圖為2026年萬聖節有港人穿上印有熱門聊天機器人標誌的服裝。</em></p>
 
 Muse並非首款人工智能代理，去年11月俗稱「龍蝦」的人工智能助理程式OpenClaw推出後，在幾個月內風靡全球，中國騰訊、百度等巨頭入局，接連舉辦免費安裝活動。
 
@@ -778,7 +778,7 @@ Muse並非首款人工智能代理，去年11月俗稱「龍蝦」的人工智�
 
 他指出，「人類把關」是業界的發展方向，「AI可代辦繁瑣步驟，但在付款、發送重要訊息或更改重要設定等關鍵時刻，仍需由人確認。只要用戶保持適度警覺，平台持續加強透明度與保障，AI Agent便能在安全框架下發揮更大價值。」
 
-![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pb8d58.jpg.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pb8d58.jpg.webp&q=75)
 
 人工智能代理興起，也成為大國在AI競賽其中一環。
 
@@ -802,7 +802,7 @@ Muse並非首款人工智能代理，去年11月俗稱「龍蝦」的人工智�
 
 這名處於此次資料外洩事件核心的安全研究員表示，他揭露了六個國家出入境與移民管理系統中的漏洞，這些漏洞讓他能夠存取數百萬本護照和簽證資料。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0e93/live/0f7f2660-f561-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="一名英屬查戈斯群島社群成員手持英國護照，在英國倫敦高等法院外等待法院禁制令的裁決結果（22/5/2025）"></div><p align="center"><em>一名英屬查戈斯群島社群成員手持英國護照，在英國倫敦高等法院外等待法院禁制令的裁決結果（22/5/2025）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0e93%2Flive%2F0f7f2660-f561-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="一名英屬查戈斯群島社群成員手持英國護照，在英國倫敦高等法院外等待法院禁制令的裁決結果（22/5/2025）"></div><p align="center"><em>一名英屬查戈斯群島社群成員手持英國護照，在英國倫敦高等法院外等待法院禁制令的裁決結果（22/5/2025）</em></p>
 
 一名美國安全研究員在網上發布了一些照片，顯示似乎是屬於知名人士、經過遮蓋處理的護照，這其中包括英國薩塞克斯公爵哈里王子及公爵夫人梅根（Prince Harry and Meghan, Duke and Duchess of Sussex）。
 
@@ -818,17 +818,15 @@ Muse並非首款人工智能代理，去年11月俗稱「龍蝦」的人工智�
 
 他在BBC廣播電台第四台晨間新聞節目《今日》（Today, BBC Radio 4）中表示，他能夠利用這些漏洞存取資料，在某些情況下甚至能夠批准或拒絕簽證申請，而這類攻擊可能暴露出「對全球旅行更廣泛的影響」。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/548b/live/3ae38450-f67d-11f1-a7ee-e9bb23496bbd.jpg.webp?w=1200&ssl=1&quality=75" alt="民眾參加集會，悼念42歲廚師梁傑財（暱稱Jacky）。他於11月25日在紐約市一個地鐵月台遭到襲擊，最終傷重不治。示威者身後豎立着一張梁傑財的照片，數名示威者手持標語牌，上面寫着「既然到了能殺人的年齡，就到了能坐牢的年齡」、「我們支持梁傑財」、「亞裔生命同樣重要」及「團結而非分裂」。"></div><p align="center"><em>民眾參加集會，悼念42歲廚師梁傑財（暱稱Jacky）。他於11月25日在紐約市一個地鐵月台遭到襲擊，最終傷重不治。示威者身後豎立着一張梁傑財的照片，數名示威者手持標語牌，上面寫着「既然到了能殺人的年齡，就到了能坐牢的年齡」、「我們支持梁傑財」、「亞裔生命同樣重要」及「團結而非分裂」。</em></p>
-
 他補充說，這項研究歷時數月，而且「完全是手動進行，使用傳統工具和技術」。
 
 「如果我使用目前的（人工智能）模型，它們一天內就能發現這些問題。」
 
 茲維爾補充說，他能夠透過尼日利亞出入境管理系統取得英國知名人士的護照資料。隨後，他在星期四於倫敦舉行的歐洲黑帽大會（Black Hat Europe）安全會議發表演講之前，將這些經過遮蓋處理的護照圖片發布在自己的網誌上。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9754/live/09e52db0-f3c4-11f1-a11e-7d1d67700488.png.webp?w=1200&ssl=1&quality=75" alt="水平分隔線"></div><p align="center"><em>水平分隔線</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9754%2Flive%2F09e52db0-f3c4-11f1-a11e-7d1d67700488.png.webp&q=75" alt="水平分隔線"></div><p align="center"><em>水平分隔線</em></p>
 
-![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0psnf5t.jpg.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0psnf5t.jpg.webp&q=75)
 
 伊頓·茲維爾（Eaton Zveare）是一名安全研究員，現居美國佛羅里達州布雷登頓（Bradenton）。他在個人網站 Eaton Works 上發布其研究發現和技術分析文章。
 
@@ -856,7 +854,7 @@ Muse並非首款人工智能代理，去年11月俗稱「龍蝦」的人工智�
 
 報告中提到的其他似乎受到影響的人士，還包括美國前總統喬·拜登（Joe Biden）、美國前國務卿兼前第一夫人希拉里·克林頓（Hillary Clinton），以及前副總統賀錦麗（Kamala Harris）。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1a02/live/b78e4530-f54c-11f1-a3b0-edb0cfb0b68a.png.webp?w=1200&ssl=1&quality=75" alt="薩塞克斯公爵及公爵夫人2026年12月11日在英格蘭新港（Newport）出席「不屈不撓」運動會（Invictus Games）英國隊名單公布活動。Meghan 面帶笑容，兩人正與兩名英國隊成員交談。"></div><p align="center"><em>薩塞克斯公爵及公爵夫人2026年12月11日在英格蘭新港（Newport）出席「不屈不撓」運動會（Invictus Games）英國隊名單公布活動。Meghan 面帶笑容，兩人正與兩名英國隊成員交談。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1a02%2Flive%2Fb78e4530-f54c-11f1-a3b0-edb0cfb0b68a.png.webp&q=75" alt="薩塞克斯公爵及公爵夫人2026年12月11日在英格蘭新港（Newport）出席「不屈不撓」運動會（Invictus Games）英國隊名單公布活動。Meghan 面帶笑容，兩人正與兩名英國隊成員交談。"></div><p align="center"><em>薩塞克斯公爵及公爵夫人2026年12月11日在英格蘭新港（Newport）出席「不屈不撓」運動會（Invictus Games）英國隊名單公布活動。Meghan 面帶笑容，兩人正與兩名英國隊成員交談。</em></p>
 
 斯里蘭卡出入境管理部門表示，目前正就事件展開跨部門調查。
 
@@ -870,11 +868,11 @@ Muse並非首款人工智能代理，去年11月俗稱「龍蝦」的人工智�
 
 「在如此重要的基礎設施中看到這類常見漏洞，的確令人驚訝。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a12b/live/96916440-f522-11f1-8659-2b4e6006424a.jpg.webp?w=1200&ssl=1&quality=75" alt="英國時任外交大臣約翰遜在禮節性訪問尼日利亞維多利亞島（Victoria Island）的尼日利亞海軍船塢期間，與海軍少將弗格森·杜克·鮑勃（Ferguson Dukas Bobai）、英國駐尼日利亞高級專員保羅·阿克萊特（Paul Arkwright），以及一名英國皇家海軍陸戰隊員交談。（31/8/2017）"></div><p align="center"><em>英國時任外交大臣約翰遜在禮節性訪問尼日利亞維多利亞島（Victoria Island）的尼日利亞海軍船塢期間，與海軍少將弗格森·杜克·鮑勃（Ferguson Dukas Bobai）、英國駐尼日利亞高級專員保羅·阿克萊特（Paul Arkwright），以及一名英國皇家海軍陸戰隊員交談。（31/8/2017）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa12b%2Flive%2F96916440-f522-11f1-8659-2b4e6006424a.jpg.webp&q=75" alt="英國時任外交大臣約翰遜在禮節性訪問尼日利亞維多利亞島（Victoria Island）的尼日利亞海軍船塢期間，與海軍少將弗格森·杜克·鮑勃（Ferguson Dukas Bobai）、英國駐尼日利亞高級專員保羅·阿克萊特（Paul Arkwright），以及一名英國皇家海軍陸戰隊員交談。（31/8/2017）"></div><p align="center"><em>英國時任外交大臣約翰遜在禮節性訪問尼日利亞維多利亞島（Victoria Island）的尼日利亞海軍船塢期間，與海軍少將弗格森·杜克·鮑勃（Ferguson Dukas Bobai）、英國駐尼日利亞高級專員保羅·阿克萊特（Paul Arkwright），以及一名英國皇家海軍陸戰隊員交談。（31/8/2017）</em></p>
 
 圖像來源， AFP via Getty Images
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/21bc/live/b8cb0190-f565-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="設計圖片：一名男子在使用電腦的剪影，其背景是英文「黑客」與數碼字樣"></div><p align="center"><em>設計圖片：一名男子在使用電腦的剪影，其背景是英文「黑客」與數碼字樣</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F21bc%2Flive%2Fb8cb0190-f565-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="設計圖片：一名男子在使用電腦的剪影，其背景是英文「黑客」與數碼字樣"></div><p align="center"><em>設計圖片：一名男子在使用電腦的剪影，其背景是英文「黑客」與數碼字樣</em></p>
 
 六個國家 的出入境管理系統似乎在伊頓·茲維爾的研究過程中遭到入侵，分別是 尼日利亞 、 埃塞俄比亞 、 斐濟 、 斯里蘭卡 、 贊比亞 和 加納 。
 
@@ -916,7 +914,7 @@ BBC 已聯絡 OpenAI、印度外交部及斐濟政府尋求回應。
 
 BBC網絡安全記者喬·泰迪（Joe Tidy）
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e7ba/live/d36b4d10-f566-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="設計圖片：黑客的手從電腦屏幕伸出來，偷取某人褲子口袋裏的英國護照"></div><p align="center"><em>設計圖片：黑客的手從電腦屏幕伸出來，偷取某人褲子口袋裏的英國護照</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe7ba%2Flive%2Fd36b4d10-f566-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="設計圖片：黑客的手從電腦屏幕伸出來，偷取某人褲子口袋裏的英國護照"></div><p align="center"><em>設計圖片：黑客的手從電腦屏幕伸出來，偷取某人褲子口袋裏的英國護照</em></p>
 
 圖像來源， davidevison / iStock / Getty Images Plus
 
@@ -946,7 +944,7 @@ BBC網絡安全記者喬·泰迪（Joe Tidy）
 
 據與會人士表示，紐約市長曼達尼承認自己對中國籍廚師梁傑財遭毆打致死一案的回應過慢。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d231/live/e5cecc10-f52b-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="紐約市布魯克林家事法庭外，一名警員（右）在舉起梁傑財遺照（左）大型條幅抗議的群眾旁站崗（10/12/2026）"></div><p align="center"><em>紐約市布魯克林家事法庭外，一名警員（右）在舉起梁傑財遺照（左）大型條幅抗議的群眾旁站崗（10/12/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd231%2Flive%2Fe5cecc10-f52b-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="紐約市布魯克林家事法庭外，一名警員（右）在舉起梁傑財遺照（左）大型條幅抗議的群眾旁站崗（10/12/2026）"></div><p align="center"><em>紐約市布魯克林家事法庭外，一名警員（右）在舉起梁傑財遺照（左）大型條幅抗議的群眾旁站崗（10/12/2026）</em></p>
 
 美國總統特朗普（Donald Trump；川普）表示，他日前就中國移民廚師梁傑財（Jacky Liang Jie Cai）遇襲身亡事件與中國國家主席習近平通話。
 
@@ -982,7 +980,7 @@ BBC已向紐約市長辦公室查詢有關這次會面及據稱道歉一事的�
 
 他表示，自己已聆聽社區領袖的「恐懼、悲傷和決心」，並承諾今後每季與同一批社區領袖會面一次。
 
-![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0prx5ks.jpg.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0prx5ks.jpg.webp&q=75)
 
 梁傑財遇害引發紐約以至其他地區廣泛憤怒。12月5日，即他去世翌日，數以千計民眾在紐約市舉行示威。
 
@@ -1422,7 +1420,7 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 被控猛踩死者頸部的男童，可能會比與他同案被告提早許多重獲自由。
 
-![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0prx5ks.jpg.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0prx5ks.jpg.webp&q=75)
 
 兩名被控在美國紐約市地鐵殘忍毆打梁傑財致其死亡的青少年，如果被裁定罪成，可能面臨截然不同的刑罰，而原因在於他們的年齡。
 
@@ -2174,7 +2172,7 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 梁傑財在中國大陸與台灣的親屬，已獲批緊急簽證可前往美國，當中包括他11歲的兒子。
 
-![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0prx5ks.jpg.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0prx5ks.jpg.webp&q=75)
 
 警方表示，11月25日晚上美東時間約9時30分，梁傑財在粵菜餐館下班後乘搭地鐵回家，期間在布魯克林一列地鐵車廂內遭兩名男童接近。
 

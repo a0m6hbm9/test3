@@ -40,7 +40,7 @@ Both Australia and New Zealand will be left to count the cost of a gruelling dra
 ---
 ### Governor-general posts first photos of Helen Haines since alleged attack
 
-*2026-12-13 08:41｜標籤：Health、Community and Society、Federal Government*
+*2026-12-13 08:41｜標籤：Health、Community and Society、Federal Government、Disabilities*
 
 A post on Governor-General Sam Mostyn's social media account said she had spent some time with Helen Haines and her husband Phil on Sunday afternoon.
 
@@ -100,7 +100,7 @@ Maxine Rose has been a cheerleader in the NRL for eight years, but now her sight
 ---
 ### From aquabikes to 'Cuddle n Bubble' offers, selling Canberra over the years
 
-*2026-12-13 03:32｜Penny Travers and Lish  Fejer｜標籤：Libraries, Museums and Galleries、Tourism and Leisure Industry*
+*2026-12-13 03:32｜Penny Travers and Lish  Fejer｜標籤：Libraries, Museums and Galleries、Tourism and Leisure Industry、Culture*
 
 Since the capital's beginnings, Canberra has been promoting itself to tourists as a unique destination.
 

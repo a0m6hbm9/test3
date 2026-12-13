@@ -160,7 +160,7 @@
 
 *2026-12-11 14:37*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__mWWprqJ.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__mWWprqJ.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75)
 
 （比什凯克，12月11日，卡巴尔通讯社） 据俄罗斯国立赫尔岑师范大学新闻处消息，吉尔吉斯斯坦作家钦吉斯·艾特玛托夫中心在圣彼得堡俄罗斯国立赫尔岑师范大学揭幕。
 
@@ -184,7 +184,7 @@
 
 *2026-12-12 15:18*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__R5b96f2.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__R5b96f2.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75)
 
 卡瑟马利耶夫祝贺乌兹别克斯坦选手贾沃希尔·辛达罗夫夺得国际象棋世界冠军
 
@@ -256,7 +256,7 @@
 
 *2026-12-04 15:58*
 
-![](https://i3.wp.com/cn.kabar.kg/media/images/image__AjyYw4i.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__AjyYw4i.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
 
 （比什凯克，12月4日，卡巴尔通讯社） 比什凯克已开工建设25层商业中心“飞行员”，该中心将纳入“吉尔吉斯斯坦机场”股份公司架构。项目造价估计约2500万美元，建设周期为两年至两年半。
 
@@ -286,7 +286,7 @@
 
 吉尔吉斯斯坦将在高峰时段临时限制用电功率。 据吉尔吉斯斯坦国家电网消息，限制措施将在上午7:00至9:00和晚间18:00至22:00实施。 居民用户限额将从5千瓦降至3千瓦，无替代供暖来源的多层住宅居民将从7千瓦降至5千瓦。 但这不是拉闸限电。据解释，如果同时开启的电器总功率超过规定限额，电表将自动暂时停止向住宅或公寓供电。负荷降低后，供电将自动恢复。 一天中其他时段维持原有规定用电功率。...
 
-![](https://i3.wp.com/cn.kabar.kg/media/images/image__fwodNhH.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__fwodNhH.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
 
 （比什凯克，12月4日，卡巴尔通讯社） 吉尔吉斯斯坦将在高峰时段临时限制用电功率。
 
@@ -312,7 +312,7 @@
 
 *2026-12-08 17:13*
 
-![](https://i3.wp.com/cn.kabar.kg/media/images/image__oGxiyhT.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__oGxiyhT.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
 
 据吉尔吉斯斯坦国家海关总署消息，吉尔吉斯斯坦已启用一套系统，可实时追踪商品和车辆从过境海关边界到交付地点的全程移动。
 
@@ -336,7 +336,7 @@
 
 *2026-12-04 15:38*
 
-![](https://i3.wp.com/cn.kabar.kg/media/images/image__nT2j05j.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__nT2j05j.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
 
 吉总理阿德尔别克·卡瑟马利耶夫抵达伊朗进行工作访问
 
@@ -388,7 +388,7 @@
 
 *2026-12-11 13:39*
 
-![](https://i3.wp.com/cn.kabar.kg/media/images/image__URKHi23.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__URKHi23.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
 
 （比什凯克，12月11日，卡巴尔通讯社） 据吉尔吉斯斯坦总统办公厅消息，吉总统萨德尔·扎帕罗夫12月11日在出席有国家元首参加的第十届“遗产”迷你足球纪念赛时，呼吁各年龄段公民定期锻炼、积极生活。
 
@@ -444,27 +444,29 @@
 
 
 ---
-### 萨德尔·扎帕罗夫携夫人到“阿拉套度假区”滑雪
+### 吉总统萨德尔·扎帕罗夫签署提高英雄母亲养老金补贴的法律
 
-*2026-12-07 22:05*
+*2026-12-11 07:33*
 
-![](https://i3.wp.com/cn.kabar.kg/media/images/image__9m3fTxX.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75)
+吉总统萨德尔·扎帕罗夫签署提高英雄母亲养老金补贴的法律
 
-（比什凯克，2026年12月6日，卡巴尔通讯社） 吉尔吉斯斯坦总统萨德尔·扎帕罗夫12月6日与夫人艾古丽·扎帕罗娃一道，到“阿拉套度假区”滑雪。此消息由总统办公厅发布。
+据吉尔吉斯斯坦总统办公厅消息，吉尔吉斯共和国总统萨德尔·扎帕罗夫签署了吉尔吉斯共和国《关于修改吉尔吉斯共和国部分法规（〈国家养老社会保险法〉、〈军人养老金保障法〉）的法律》。
 
-截至目前，“阿拉套度假区”滑雪场已建成 47 公里滑雪道，并于 12 月 1 日投入运营，其中 7 公里为一条不间断的连续雪道。
+（比什凯克，12月10日，卡巴尔通讯社）
 
-明年，将在这 7 公里基础上再增加 8 公里，使这条不间断滑雪道的总长度达到 15 公里。
+该法由吉尔吉斯共和国最高议会于2026年11月18日通过。
 
-目前，度假区境内的积雪深度约为 1.5 米。据预测，未来几天积雪可能达到 2 米，这将为滑雪度假创造有利条件。
+该法旨在加强对多子女母亲的国家支持，保障为国家人口发展作出贡献的女性享有体面生活水平。
 
-项目全部完工后，位于海拔 2250 至 3500 米之间的滑雪道总长度将达到 250 公里。同时还将投入运营 24 条现代化缆车以及超过 6950 间酒店客房。
+该法对吉尔吉斯共和国《国家养老社会保险法》和《军人养老金保障法》作出修改，规定获得“英雄母亲”或“英雄母亲”勋章母亲的养老金补贴从计算指标的1000%提高至5000%，相当于每月5000索姆。
 
-凭借这些，“阿拉套度假区”将成为中亚最大的滑雪度假区，并能够与欧洲及世界知名的滑雪中心展开竞争。
+萨德尔·扎帕罗夫呼吁吉尔吉斯斯坦民众积极参加体育运动
 
-以 250 公里的雪道总长，“阿拉套度假区”将跻身全球最大滑雪度假村之列，并在世界排名中位列第四。
+吉尔吉斯斯坦总统萨德尔·扎帕罗夫与保加利亚总理通电话
 
-> 原文出處：[萨德尔·扎帕罗夫携夫人到“阿拉套度假区”滑雪](https://cn.kabar.kg/news/26120713/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
+萨德尔·扎帕罗夫携夫人到“阿拉套度假区”滑雪
+
+> 原文出處：[吉总统萨德尔·扎帕罗夫签署提高英雄母亲养老金补贴的法律](https://cn.kabar.kg/news/981235798034646/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -523,30 +525,6 @@
 会见结束后，双方表示有意进一步发展投资项目法律支持、专业经验交流和两国公民及企业家权利保护领域的合作。
 
 > 原文出處：[吉尔吉斯斯坦最高议会议员在广州会见同胞和律师](https://cn.kabar.kg/news/2391857789360970/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 最高议会二读通过奥什州农村供水项目
-
-*2026-11-17 13:10*
-
-![](https://i3.wp.com/cn.kabar.kg/media/images/image__tmDfchK.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75)
-
-（比什凯克，11月17日，卡巴尔通讯社） 据吉尔吉斯斯坦议会新闻中心消息，吉尔吉斯斯坦最高议会国际事务、国防、安全和移民委员会二读通过了关于为奥什州农村居民点改善供水和卫生项目融资的法案。融资总额为6670万美元。
-
-该法案规定批准吉尔吉斯共和国与欧亚稳定与发展基金（EFSR）于7月16日在比什凯克签署的协定。
-
-据吉尔吉斯斯坦水资源、农业和加工业部副部长米尔别克·杜伊舍耶夫介绍，该项目旨在为奥什州卡拉苏区和乌兹根区超过17.8万名农村居民提供集中安全饮用水，并改善卫生条件。
-
-融资总额中6000万美元为欧亚稳定与发展基金贷款，另有670万美元为吉尔吉斯斯坦以税费形式提供的配套资金。
-
-贷款期限为20年，含8年宽限期，年利率为1%。
-
-讨论中，议员乌兰·贾安巴耶夫提出了纳奥卡特区库拉托夫乡建设农村医疗点的问 题。阿迪列特·别列科夫关注了托古兹-托罗区卡扎尔曼村的饮用水保障问题，乌兰·巴卡索夫询问了纳伦州居民点饮用水保障水平。
-
-此外，委员会二读还通过了关于批准修改2014年5月29日《欧亚经济联盟条约》议定书的法案。该文件规定在欧亚经济联盟成员国实施农工综合体领域联合合作项目时提供财政支持。该议定书于5月29日在阿斯塔纳最高欧亚经济委员会会议上签署。
-
-> 原文出處：[最高议会二读通过奥什州农村供水项目](https://cn.kabar.kg/news/90879698768578/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---

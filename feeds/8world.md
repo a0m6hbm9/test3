@@ -1,3 +1,55 @@
+### 56岁男子下落不明 最后现身宏茂桥10道
+
+*2026-12-13 18:42｜標籤：失踪人口、missing person、宏茂桥、警方*
+
+一名56岁男子失踪，警方呼吁公众提供线索，协助寻找他的下落。警方今天（13日）发文告说，56岁的Rosli Bin Hakim最后一次被人看见，是在昨天（12日）晚上9点，地点是宏茂桥10道第406座组屋附近。他当时身穿黑色T恤和黑色裤子，脚穿黑色鞋子，头戴黑色帽子。知情人士可拨打警方热线1800-255-0000，或通过警方网站（www.police.gov.sg/i-witness）提供线索。所有信息将严格保密。
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Frosli_bin_hakim_missing_man.png%3Fitok%3D07dU4wfM&q=75)
+
+56岁的Rosli Bin Hakim最后一次被人看见，是在昨天（12日）晚上9点，地点是宏茂桥10道第406座组屋附近。（图：新加坡警察部队）
+
+一名56岁男子失踪，警方呼吁公众提供线索，协助寻找他的下落。
+
+警方今天（13日）发文告说，56岁的Rosli Bin Hakim最后一次被人看见，是在昨天（12日）晚上9点，地点是宏茂桥10道第406座组屋附近。
+
+他当时身穿黑色T恤和黑色裤子，脚穿黑色鞋子，头戴黑色帽子。
+
+知情人士可拨打警方热线1800-255-0000，或通过警方网站（www.police.gov.sg/i-witness）提供线索。所有信息将严格保密。
+
+> 原文出處：[56岁男子下落不明 最后现身宏茂桥10道](https://www.8world.com/singapore/missing-man-rosli-bin-hakim-ang-mo-kio-3368621)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 梁杰财11岁儿子抵美奔丧 CNN：他躲车内哭不停
+
+*2026-12-13 18:17｜標籤：华裔厨师遇袭、Chinese chef subway murder、梁杰财、Jacky Liang Jie Cai、地铁袭击、Subway Attack*
+
+摘要：中国厨师梁杰财在纽约布鲁克林地铁站被多名青少年打死。
+
+亲友和民众12日在案发地附近举行哀悼仪式，献花点烛并唱歌悼念。
+
+梁杰财11岁儿子及家人11日从中国抵美；儿子因悲伤和疲惫留在车内痛哭。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_181708.png%3Fitok%3Db9E66kWh&q=75)
+
+梁杰财的家人从中国抵达美国。（图：极目新闻）
+
+中国厨师梁杰财在美国纽约地铁站被多名青少年打死，他的11岁儿子已经抵达美国，一直在布鲁克林案发地点附近的车内哭不停。
+
+美国有线电视新闻网（CNN） 报道，梁杰财的亲友与家人星期六（12日）在布鲁克林地铁站附近举行哀悼仪式，现场挤满民众，手持鲜花、在梁杰财的黑白照片前点燃蜡烛，并唱歌悼念这名热爱歌唱的厨师与父亲。
+
+梁杰财的家人，包括11岁儿子及兄弟姐妹，星期五（11日）从中国抵达美国，部分亲友也前往他遭到攻击的地铁月台致意。
+
+根据报道，儿子因为悲伤、疲惫，加上长途飞行的时差影响，始终没有下车，而是留在车厢内悲伤哭泣。
+
+> 原文出處：[梁杰财11岁儿子抵美奔丧 CNN：他躲车内哭不停](https://www.8world.com/world/chinese-chef-subway-murder-3368611)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论
 
 *2026-12-13 12:28｜標籤：20国集团峰会、G20、总理黄循财、Lawrence Wong、美国、佛罗里达州、迈阿密、florida、miami*
@@ -12,25 +64,19 @@
 
 ---
 
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fwhatsapp_image_2026-12-13_at_11.57.28.jpeg%3Fitok%3DxvyRsgym&q=75)
+
 黄循财总理应邀出席今年在美国佛罗里达州迈阿密举行的20国集团峰会。（图：洪宝玲）
 
 黄循财总理应邀出席今年的20国集团峰会。总理公署表示，黄总理将从今天起出访美国迈阿密直到星期三。总理将在峰会上参与有关创新和新兴科技的讨论。 美国今年担任20国集团轮值主席国，聚焦的三大主题分别是通过减轻监管负担促进经济繁荣、确保能源供应链安全和能源价格合理，以及引领新兴科技创新。 我国总理公署发文告表示，总理兼财政部长黄循财应美国总统特朗普的邀请出席峰会。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28_1.jpeg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fwhatsapp_image_2026-12-13_at_11.57.28_1.jpeg%3Fitok%3D6g4Fck-B&q=75)
 
 今年的20国集团峰会将在美国总统特朗普名下的多拉尔高尔夫球度假村（Trump National Doral Miami）举行。（图：洪宝玲）
 
 黄总理将参与有关推进亲创新政策和新兴科技，以带动经济增长的讨论。 总理将在峰会场边同其他国家领导人进行双边会议。 随行的还包括总理夫人、外交部长维文医生，以及来自总理公署和外交部的官员。
 
 黄总理出国期间，副总理兼能源、贸易及工业部长 （贸易）颜金勇将在12月13日至15日担任代总理，国务资政兼国家安全统筹部长及内政部长尚穆根则会在12月16日代理总理职务。 新加坡虽然不是20国集团成员，但近20年来一直以受邀国身份积极参与集团事务，并作出建设性贡献，体现我国对多边主义的承诺。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/21/screenshot_2026-11-21_222552.png?w=800&ssl=1&quality=75" alt="特朗普：普京预计不会出席20国集团峰会"></div><p align="center"><em>特朗普：普京预计不会出席20国集团峰会</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-11t170725z_505507514_rc2t5pag91v9_rtrmadp_3_russia-putin.jpg?w=800&ssl=1&quality=75" alt="特朗普：普京将通过视频连线出席G20领导人峰会"></div><p align="center"><em>特朗普：普京将通过视频连线出席G20领导人峰会</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/2026-11-19t105447z_482010835_rc2xqoa0elpl_rtrmadp_3_apec-summit.jpg?w=800&ssl=1&quality=75" alt="习近平将赴美出席20国集团领导人峰会"></div><p align="center"><em>习近平将赴美出席20国集团领导人峰会</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/01/screenshot_2026-11-01_193543.png?w=800&ssl=1&quality=75" alt="G20外长会议闭幕 国际安全和俄乌问题分歧严重"></div><p align="center"><em>G20外长会议闭幕 国际安全和俄乌问题分歧严重</em></p>
 
 > 原文出處：[黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论](https://www.8world.com/singapore/pm-lawrence-wong-attending-g20-summit-us-miami-3368426)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -52,6 +98,8 @@
 
 ---
 
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fa82f801e-e56f-4180-ae6c-d48a3950e63a.jpg%3Fitok%3DX7BgDm2z&q=75)
+
 警方起获总值超过2800新元的现金和外币，以及多件首饰。
 
 一名34岁中国籍男子涉嫌在武吉知马一带破门行窃。警方在接获通报后不到一个半小时将他逮捕，并起获总值超过2800新元的现金和外币，以及多件首饰。
@@ -68,9 +116,9 @@
 
 男子将于明天（14日）被控破门行窃。一旦罪成，可被判监禁最长十年或罚款。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/47e19c98-6ba7-4da8-a6b2-b629d5f31638.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F47e19c98-6ba7-4da8-a6b2-b629d5f31638.jpg%3Fitok%3DiGJ5Ah-v&q=75)
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/c07cc8ad-c5a8-45ef-8a35-a5d1663a7817.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fc07cc8ad-c5a8-45ef-8a35-a5d1663a7817.jpg%3Fitok%3D8dw6G6ea&q=75)
 
 警方透露，一名女公众提供了关键的目击证词，协助警方迅速逮捕涉案男子。警方今天（13日）颁发感谢状给她，以表扬她协助警方打击罪案。
 
@@ -100,7 +148,7 @@
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/appeal_for_info_ronald_htun.png?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fappeal_for_info_ronald_htun.png%3Fitok%3D-u-61vL8&q=75)
 
 20岁男子Ronald Htun失踪，最后一次被人看见是在昨天（12日）下午4点左右，地点是宏茂桥52街第588A座组屋附近。 (图：新加坡警察部队)
 
@@ -128,7 +176,7 @@
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_171746.png?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_171746.png%3Fitok%3DKPfNAgsf&q=75)
 
 马来西亚柔佛州陆路交通局取缔非法赛车活动。（图：Facebook / JPJ Johor）
 
@@ -448,52 +496,6 @@
 
 
 ---
-### 芭堤雅公寓惊现腐烂女尸 韩籍通缉犯逃跑未果落网
-
-*2026-12-13 15:27｜標籤：泰国芭堤雅、高级公寓、韩国女子遗体、红色通缉令、驾车逃跑、被警方逮捕*
-
-摘要：泰国芭堤雅一座高级公寓11日发现一具严重腐烂的韩国女子遗体，警方相信她已死亡至少两个星期。
-
-28岁韩国男子Kim Dong-wook企图逃跑并撞向警车，最终在约23公里外被捕；他是国际刑警组织红色通缉令对象。
-
-现场有血迹和打斗痕迹，死因未明；男子声称女子吸毒过量死亡，警方存疑并继续调查。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fc3ee420d-da26-4d54-9f6b-f93ee9cb4877.png%3Fitok%3D9DZsEsGI&q=75)
-
-韩籍男子试图驾车逃跑，最终被警方追踪逮捕。（图：曼谷邮报）
-
-泰国芭堤雅一座高级公寓发现一具严重腐烂的韩国女子遗体，警方相信女子已死亡至少两个星期。一名被国际刑警组织发出红色通缉令的28岁韩国男子企图驾车逃跑，最终被警方逮捕。
-
-综合《曼谷邮报》、Thai Examiner等媒体报道，芭堤雅警方星期五（11日）接获通报，指一座公寓30楼的一个单位传出恶臭，调查后发现女尸。
-
-公寓工作人员试图开门查看时，遭男子阻拦。男子随后从30楼攀爬至29楼，再驾车逃离现场。
-
-警方通过全球定位系统（GPS）追踪，在距离公寓约23公里处发现男子的踪迹。男子一度驾车撞向警车，最终在考基赞水库（Khao Chi Chan Reservoir）附近落网。
-
-警方相信，女子已死亡至少两个星期。遗体被黑色塑料袋覆盖，双腿被黑布捆绑，头部附近还有一个垃圾桶。
-
-现场发现血迹及打斗痕迹，法医暂时无法确定女子的死因。
-
-嫌犯是28岁的韩国男子Kim Dong-wook，他曾于去年在芭堤雅因涉嫌非法禁锢泰国籍女友及持枪威胁而被警方扣查。当时，他同样企图攀爬阳台逃跑，最终被捕。
-
-警方指出，男子也是国际刑警组织红色通缉令的对象，并在泰国逾期逗留。
-
-他将面对多项指控，包括隐匿或损毁尸体、未及时通报死亡、驾车撞击警车及逾期逗留等。
-
-嫌犯供称，死者是34岁的Khao Chi Chan ，因注射毒品过量死亡。他声称自己担心受到怀疑，因此没有报警。
-
-不过，警方对其说法存疑。男子的尿液毒品检测结果呈阳性，但他否认吸毒。
-
-报道指出，男子接受警方盘问时言辞闪烁，拍摄嫌犯照片时甚至面带微笑。
-
-> 原文出處：[芭堤雅公寓惊现腐烂女尸 韩籍通缉犯逃跑未果落网](https://www.8world.com/southeast-asia/korean-held-after-decaying-female-body-found-in-pattaya-condo-3368526)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 扎吉哈父亲逝世 享年78岁
 
 *2026-12-13 13:59｜標籤：主管回教事务代部长、扎吉哈、Zaqy bin Mohamad、丧事、回教社会发展理事会、mendaki*
@@ -640,37 +642,49 @@ The woman will be charged in court on 14 December 2026 with 15 counts of forgery
 
 
 ---
-### 兀兰关卡附近早上一度有车抛锚 出境交通或延误
+### 芭堤雅公寓惊现腐烂女尸 韩籍通缉犯逃跑未果落网
 
-*2026-12-13 08:15｜標籤：兀兰关卡、Woodlands checkpoint、BKE、breakdown、车子抛锚、武吉知马快速公路、出境、兀兰到新山*
+*2026-12-13 15:27｜標籤：泰国芭堤雅、高级公寓、韩国女子遗体、红色通缉令、驾车逃跑、被警方逮捕*
 
-摘要：兀兰关卡附近今天（13日）上午有车辆抛锚，造成一条车道一度受阻，影响出境交通。
+摘要：泰国芭堤雅一座高级公寓11日发现一具严重腐烂的韩国女子遗体，警方相信她已死亡至少两个星期。
 
-移民与关卡局今天上午7点24分在Facebook发布消息，指武吉知马快速公路10B出口之后，在通往兀兰关卡方向的位置有汽车抛锚，占据三条车道的其中一条。
+28岁韩国男子Kim Dong-wook企图逃跑并撞向警车，最终在约23公里外被捕；他是国际刑警组织红色通缉令对象。
 
-到了上午7点55分，移民与关卡局在Facebook发布更新，指抛锚车子已被移除，所有通往兀兰关卡的出境车道皆能如常通行。
+现场有血迹和打斗痕迹，死因未明；男子声称女子吸毒过量死亡，警方存疑并继续调查。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fdesign_untitled_15.png%3Fitok%3DTHqvnCXA&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fc3ee420d-da26-4d54-9f6b-f93ee9cb4877.png%3Fitok%3D9DZsEsGI&q=75)
 
-兀兰关卡附近今天（13日）上午有车辆抛锚，造成一条车道一度受阻，影响出境交通。（图：陆路交通管理局/Checkpoint.sg）
+韩籍男子试图驾车逃跑，最终被警方追踪逮捕。（图：曼谷邮报）
 
-兀兰关卡附近今天（13日）早上有车辆抛锚，一条车道一度受阻，影响出境交通。 移民与关卡局今天上午7点24分在Facebook发布消息，指武吉知马快速公路10B出口之后，在通往兀兰关卡方向的位置有汽车抛锚，占据三条车道的其中一条。 出境交通因此可能受到影响。 手机应用程序Checkpoint.sg的数据显示，截至上午7点36分，从兀兰关卡通往新山大约需要60到90分钟，从大士关卡往新山则需时约50到75分钟。 到了上午7点55分，移民与关卡局在Facebook发布更新，指抛锚车子已被移除，所有通往兀兰关卡的车道都能如常通行。 当局吁请想要从兀兰关卡出境的旅客通过当局的Facebook页面实时掌握关卡路况消息。
+泰国芭堤雅一座高级公寓发现一具严重腐烂的韩国女子遗体，警方相信女子已死亡至少两个星期。一名被国际刑警组织发出红色通缉令的28岁韩国男子企图驾车逃跑，最终被警方逮捕。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_083457.png%3Fitok%3DAHLNpJDM&q=75)
+综合《曼谷邮报》、Thai Examiner等媒体报道，芭堤雅警方星期五（11日）接获通报，指一座公寓30楼的一个单位传出恶臭，调查后发现女尸。
 
-同天上午8点38分的交通摄影画面显示，从兀兰立交桥（Woodlands Flyover）通往兀兰关卡的路段通畅。（截图：陆交局OneMotoring网站）
+公寓工作人员试图开门查看时，遭男子阻拦。男子随后从30楼攀爬至29楼，再驾车逃离现场。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F926872620_10164210471793597_3382845433076549051_n.jpg%3Fitok%3DmE_fssMF&q=75" alt="巴士兀兰通关区抛锚致交通堵塞 通关时间一度超过2小时"></div><p align="center"><em>巴士兀兰通关区抛锚致交通堵塞 通关时间一度超过2小时</em></p>
+警方通过全球定位系统（GPS）追踪，在距离公寓约23公里处发现男子的踪迹。男子一度驾车撞向警车，最终在考基赞水库（Khao Chi Chan Reservoir）附近落网。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2Fdesign-untitled-10.png%3Fitok%3DKSUpIPYh&q=75" alt="车藏3000多包咀嚼烟草 21岁马国男涉走私被捕"></div><p align="center"><em>车藏3000多包咀嚼烟草 21岁马国男涉走私被捕</em></p>
+警方相信，女子已死亡至少两个星期。遗体被黑色塑料袋覆盖，双腿被黑布捆绑，头部附近还有一个垃圾桶。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2Fbke-accident.jpg%3Fitok%3DCJV3zzea&q=75" alt="轿车疑为插队车道中急停 摩托车追尾翻覆酿连环撞"></div><p align="center"><em>轿车疑为插队车道中急停 摩托车追尾翻覆酿连环撞</em></p>
+现场发现血迹及打斗痕迹，法医暂时无法确定女子的死因。
 
-> 原文出處：[兀兰关卡附近早上一度有车抛锚 出境交通或延误](https://www.8world.com/singapore/traffic-departing-sg-via-woodlands-checkpoint-met-delay-says-ica-3368321)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+嫌犯是28岁的韩国男子Kim Dong-wook，他曾于去年在芭堤雅因涉嫌非法禁锢泰国籍女友及持枪威胁而被警方扣查。当时，他同样企图攀爬阳台逃跑，最终被捕。
+
+警方指出，男子也是国际刑警组织红色通缉令的对象，并在泰国逾期逗留。
+
+他将面对多项指控，包括隐匿或损毁尸体、未及时通报死亡、驾车撞击警车及逾期逗留等。
+
+嫌犯供称，死者是34岁的Khao Chi Chan ，因注射毒品过量死亡。他声称自己担心受到怀疑，因此没有报警。
+
+不过，警方对其说法存疑。男子的尿液毒品检测结果呈阳性，但他否认吸毒。
+
+报道指出，男子接受警方盘问时言辞闪烁，拍摄嫌犯照片时甚至面带微笑。
+
+> 原文出處：[芭堤雅公寓惊现腐烂女尸 韩籍通缉犯逃跑未果落网](https://www.8world.com/southeast-asia/korean-held-after-decaying-female-body-found-in-pattaya-condo-3368526)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -722,7 +736,7 @@ The woman will be charged in court on 14 December 2026 with 15 counts of forgery
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_154642.png?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_154642.png%3Fitok%3Dp3-XcFpi&q=75)
 
 泰国曼谷的空气污染预计加剧，曼谷市政府呼吁政府机构、私人企业和教育机构考虑在明天和后天（14日和15日）安排员工居家办公。
 
@@ -754,7 +768,7 @@ The woman will be charged in court on 14 December 2026 with 15 counts of forgery
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/934959453_1767890544692505_652798238495026321_n.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F934959453_1767890544692505_652798238495026321_n.jpg%3Fitok%3DamQqqLFQ&q=75)
 
 马来西亚东海岸铁路第一阶段昨天（12日）正式通车。（图：Facebook/Anwar Ibrahim）
 
@@ -784,7 +798,7 @@ The woman will be charged in court on 14 December 2026 with 15 counts of forgery
 
 因此，这条运输路线可能对制药原料、农产品和食品等对运输时间要求较高的货物更具吸引力。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_105741.png?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_105741.png%3Fitok%3D2RSM2YK1&q=75)
 
 2022年6月23日，马来西亚彭亨州文冬的东海岸铁路（ECRL）云顶隧道。（图：法新社）
 
@@ -828,7 +842,7 @@ The woman will be charged in court on 14 December 2026 with 15 counts of forgery
 
 从业界人士的分析来看，东铁有望改善马国东西海岸之间的物流衔接，并为国际货运提供替代路线，但要动摇新加坡作为国际中转枢纽的地位，并非易事。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2022/02/02/000_9ap4jg.jpg?w=800&ssl=1&quality=65)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F02%2F000_9ap4jg.jpg%3Fitok%3DmH5p-_B2&q=55)
 
 丹戎巴葛集装箱码头。（图：法新社/ROSLAN RAHMAN）
 
@@ -864,7 +878,7 @@ The woman will be charged in court on 14 December 2026 with 15 counts of forgery
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/5d22fe00-f624-4e2b-abf8-61620b66e805.png?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F5d22fe00-f624-4e2b-abf8-61620b66e805.png%3Fitok%3DjZM4dsL0&q=75)
 
 柔佛州务大臣翁哈菲兹亲自试乘新柔地铁。（图：星洲日报）
 
@@ -877,20 +891,6 @@ The woman will be charged in court on 14 December 2026 with 15 counts of forgery
 代表团在试乘过程中发现，部分细节仍有改善空间，包括增设更清晰的方向指示牌，以及在新山中央车站（JB Sentral）周边行人通道加建遮雨棚，让乘客免受日晒雨淋。
 
 报道指出，两国相关机构保持协调与合作，是确保新柔地铁系统顺利运作的关键。
-
-柔佛州务大臣试乘新柔地铁 建议改善指示牌和遮雨棚
-
-陆兆福：将确保新柔地铁及东铁顺利启用 解决列车服务中断问题
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/loke.jpg?w=800&ssl=1&quality=75" alt="陆兆福：将确保新柔地铁及东铁顺利启用 解决列车服务中断问题"></div>
-
-新柔地铁通车在即 柔州拟推广平价美食中心
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/jb.jpg?w=800&ssl=1&quality=75" alt="新柔地铁通车在即 柔州拟推广平价美食中心"></div>
-
-新柔地铁通车在即 跨境巴士业者不怕失客源反看好商机
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/08/bernama.jpg?w=800&ssl=1&quality=75" alt="新柔地铁通车在即 跨境巴士业者不怕失客源反看好商机"></div>
 
 > 原文出處：[柔佛州务大臣试乘新柔地铁 建议改善指示牌和遮雨棚](https://www.8world.com/southeast-asia/johor-singapore-rapid-transit-system-rts-link-in-final-preparation-stage-3368381)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -910,7 +910,7 @@ The woman will be charged in court on 14 December 2026 with 15 counts of forgery
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/fe32d73c-4241-4509-b1fc-30247f8412a6.png?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Ffe32d73c-4241-4509-b1fc-30247f8412a6.png%3Fitok%3DNej1hvlC&q=75)
 
 沈女士称已报警，李文彬（右）呼吁警察严正看待此案。（图：星洲日报）
 
@@ -966,7 +966,7 @@ The woman will be charged in court on 14 December 2026 with 15 counts of forgery
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/image-c93281a7.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fimage-c93281a7.jpg%3Fitok%3D4XZ2VDmn&q=75)
 
 阿邦佐哈里（中）抵达古晋婆罗洲会展中心，与其他砂盟领袖一同等待官方选举成绩出炉。（图：中国报）
 
@@ -1000,7 +1000,7 @@ Sarawak state election
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/bangkok_pollution_afp.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fbangkok_pollution_afp.jpg%3Fitok%3DqzBl188A&q=75)
 
 泰国曼谷PM2.5悬浮颗粒浓度数据达到可危害健康水平，全市平均浓度超过安全标准，以巴吞旺区（Pathum Wan）浓度最高。
 
@@ -1034,7 +1034,7 @@ Sarawak state election
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t141610z_2011314774_rc276paq9iwi_rtrmadp_3_serbia-blast.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-12t141610z_2011314774_rc276paq9iwi_rtrmadp_3_serbia-blast.jpg%3Fitok%3DaqX3iJb0&q=75)
 
 塞尔维亚首都贝尔格莱德的军工炸药厂发生猛烈爆炸。（图：路透社）
 
@@ -1064,7 +1064,7 @@ Sarawak state election
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg%3Fitok%3Dy2RYwZYI&q=75)
 
 在纽约布鲁克林，数百名民众聚集在事发地铁站外；月台铁柱上插满了鲜花寄托哀思。（图：路透社）
 
@@ -1072,19 +1072,13 @@ Sarawak state election
 
 在纽约布鲁克林，数百名民众聚集在事发地铁站外，梁杰财的亲属及纽约州议员也到场悼念。月台铁柱上插满了鲜花寄托哀思。 现场搭起临时舞台，摆放梁杰财面带微笑的黑白遗照、蜡烛及多个白色花圈。不少民众手持写有“我们都是梁杰财”和“为梁杰财伸张正义”等字眼的标语，也有人在地铁站周围摆放鲜花、照片及食物，表达哀思。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-13t000607z_767394527_rc2l6pa2bcw8_rtrmadp_3_usa-crime-new-york.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-13t000607z_767394527_rc2l6pa2bcw8_rtrmadp_3_usa-crime-new-york.jpg%3Fitok%3DHN8JI7Au&q=75)
 
 梁杰财的表弟吴继明（右）到场悼念，呼吁民众团结一致。（图：路透社）
 
 梁杰财的表弟吴继明（Jimmy Wu Jiming）在台上致辞时，以筷子为例，呼吁民众团结一致。 他说：“一根筷子很容易折断，但如果把20根筷子放在一起，就很难折断。” 他也感谢世界各地民众在事发后给予家属的支持，随后含泪献唱 香港歌手林子祥的经典名曲《每一个晚上》 ，表达对梁杰财的思念。 现场民众也合唱《海阔天空》《朋友》等梁杰财生前喜欢的歌曲。 一名到场悼念的女子说，虽然自己只是在新闻报道中认识梁杰财，但如今大家都认识了他。她特地带来面包和水，希望梁杰财在天堂不会挨饿。 傍晚时分，约300名民众陪同梁杰财的亲属，游行至梁杰财离世的医院，并高喊“修改法律”和“我们都是梁杰财”等口号。
 
 在首都华盛顿，数百名民众聚集在华盛顿纪念碑附近，有人高举美国国旗，也有人手持写有“亚裔生命同样重要”及“为梁杰财伸张正义”等字眼的标语。 一名带着父亲及两名年幼孩子出席集会的女子说，自己是移民的后代，父亲也曾在餐馆长时间工作，因此对梁杰财的遭遇特别有感触。 主办方也安排民众默哀42秒，纪念梁杰财42年的人生，以及他生前作为一名厨师辛勤工作的付出。 美国华人联合会全国董事会主席表示，除了为梁杰财伸张正义，主办方更希望保障所有人的安全，并探讨如何从根本上防止类似事件再次发生。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-12t222647z_172923502_rc2l6pay4vhd_rtrmadp_3_usa-crime-new-york.jpg%3Fitok%3Dg54kBcK1&q=75" alt="华裔厨师遇袭身亡 家属获逾1200万美元捐款"></div><p align="center"><em>华裔厨师遇袭身亡 家属获逾1200万美元捐款</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F1212china.jpeg%3Fitok%3DqIWdiSrt&q=75" alt="华裔厨师纽约遇害 美国中餐馆店主买防弹衣护员工"></div><p align="center"><em>华裔厨师纽约遇害 美国中餐馆店主买防弹衣护员工</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Ff17b8c68-e852-412d-8b7e-d367824f54f0.png%3Fitok%3D9Eu8MpRQ&q=75" alt="纽约13岁少年涉打死华裔厨师 首次表达歉意"></div><p align="center"><em>纽约13岁少年涉打死华裔厨师 首次表达歉意</em></p>
 
 > 原文出處：[华裔厨师遇袭不治 美国逾百城市民众集会悼念](https://www.8world.com/world/thousands-gather-across-us-to-demand-justice-for-jacky-liang-3368461)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1104,7 +1098,7 @@ Sarawak state election
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-11t170725z_505507514_rc2t5pag91v9_rtrmadp_3_russia-putin.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-11t170725z_505507514_rc2t5pag91v9_rtrmadp_3_russia-putin.jpg%3Fitok%3D0vpYOQ5E&q=75)
 
 美国总统特朗普表示，俄罗斯总统普京将通过视频连线方式，参加二十国集团领导人峰会。
 
@@ -1134,7 +1128,7 @@ Sarawak state election
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/ap26346802405413.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fap26346802405413.jpg%3Fitok%3DEW-lF7QD&q=75)
 
 美国副总统万斯指全球主义时代已经结束，并敦促美国企业高管优先聘用国内工人，而不是外国劳工。
 
@@ -1168,7 +1162,7 @@ Sarawak state election
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/image-92230bc9.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fimage-92230bc9.jpg%3Fitok%3D5FoplXXR&q=75)
 
 悉尼两名年轻男子出席音乐节时，疑似因为吸食过量毒品而丧命。（图：澳洲广播公司)
 
@@ -1204,7 +1198,7 @@ Sarawak state election
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/32bc7d11-b047-4e47-b506-ced253d33b93.png?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F32bc7d11-b047-4e47-b506-ced253d33b93.png%3Fitok%3D7vjgs5Ea&q=75)
 
 枪击案后，人们在密尔沃基伊斯兰宣教中心外的抗议活动中相互安慰。(图：美联社）
 
@@ -1252,7 +1246,7 @@ Sarawak state election
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t112010z_95139585_rc2henav4llh_rtrmadp_3_belgium-government-de-wever.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-12t112010z_95139585_rc2henav4llh_rtrmadp_3_belgium-government-de-wever.jpg%3Fitok%3DAFMa9cny&q=75)
 
 比利时执政联盟就削减开支的财政预算谈判失败，比利时首相德韦弗（Bart De Wever）请辞，并获得国王接纳，令当地政局陷入不明朗。
 
@@ -1282,7 +1276,7 @@ Sarawak state election
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t222647z_172923502_rc2l6pay4vhd_rtrmadp_3_usa-crime-new-york.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-12t222647z_172923502_rc2l6pay4vhd_rtrmadp_3_usa-crime-new-york.jpg%3Fitok%3DGc_DfZUc&q=75)
 
 民众在纽约曼哈顿参加悼念活动，缅怀在地铁站遇袭身亡的42岁华裔厨师梁杰财。（图：路透社）
 
@@ -1295,18 +1289,6 @@ Sarawak state election
 GoFundMe告诉《华盛顿邮报》，这项筹款活动是平台历来筹款额最高的十个项目之一。
 
 另一方面，美国多座城市昨天（12日）举行了示威集会，要求为梁杰财讨回公道，并呼吁终止针对亚裔的歧视。
-
-Chinese chef subway murder
-
-华裔厨师遇袭身亡 家属获逾1200万美元捐款
-
-华裔厨师纽约遇害 美国中餐馆店主买防弹衣护员工
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/1212china.jpeg?w=800&ssl=1&quality=75" alt="华裔厨师纽约遇害 美国中餐馆店主买防弹衣护员工"></div>
-
-纽约13岁少年涉打死华裔厨师 首次表达歉意
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/f17b8c68-e852-412d-8b7e-d367824f54f0.png?w=800&ssl=1&quality=75" alt="纽约13岁少年涉打死华裔厨师 首次表达歉意"></div>
 
 > 原文出處：[华裔厨师遇袭身亡 家属获逾1200万美元捐款](https://www.8world.com/world/fundraiser-for-family-of-chinese-chef-killed-on-nyc-subway-tops-us12-3368366)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1328,7 +1310,7 @@ Chinese chef subway murder
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/ap26347030795150.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fap26347030795150.jpg%3Fitok%3DnoRR3yXh&q=75)
 
 加拿大总理卡尼和印度总理莫迪。（图：美联社/加新社）
 
@@ -1366,7 +1348,7 @@ Chinese chef subway murder
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_085305.png?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_085305.png%3Fitok%3DW4b-AJ0_&q=75)
 
 根据航班追踪网站Flightradar24的资料，这趟SQ323航班于阿姆斯特丹当地时间星期五（11日）上午10点46分起飞。（图：Flightradar24）
 
@@ -1388,51 +1370,13 @@ Chinese chef subway murder
 
 
 ---
-### 内坦亚胡支持者集会反对新政府 16人被捕
-
-*2026-12-13 08:25｜標籤：以色列、反政府示威、逮捕、Israel Protest*
-
-摘要：以色列前总理内坦亚胡号召支持者在特拉维夫举行集会，反对新任总理艾森科特领导的政府，并表示将继续领导支持者。
-
-数百名示威者封锁主要公路，部分人与警方发生冲突。警方出动水炮驱散人群，逮捕16人，另有四名警员受伤。
-
-与此同时，另一批民众也在附近的人质广场举行集会，庆祝内坦亚胡领导的政府下台。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t233028z_1438282276_rc2l6pa5qahr_rtrmadp_3_israel-politics-netanyahu-rally.jpg?w=800&ssl=1&quality=75)
-
-部分示威者同警方发生冲突被逮捕。（图：路透社）
-
-以色列新任总理艾森科特领导的政府上台后，前总理内坦亚胡号召支持者举行集会，反对新政府。部分示威者同警方发生冲突，16人被逮捕。
-
-《法新社》报道，内坦亚胡号召支持者昨天（12日）到特拉维夫的卡普兰街，举行集会。这个地点具有特殊象征意义，因为2023年，以色列民众曾在这里爆发历来规模最大的反政府示威之一，抗议内坦亚胡削弱司法独立性的改革计划。
-
-内坦亚胡通过视频告诉支持者，会继续与他们站在一起，并继续领导他们。
-
-数百名示威者封锁了一条主要公路。极右翼的前国家安全部长本格维尔（Itamar Ben Gvir）也加入示威行列。警方则出动水炮，驱散示威者。
-
-法新社拍摄的画面显示，部分示威者与警方发生冲突。
-
-警方表示，因现场发生暴力骚乱、有人投掷石块及袭击警员，当局逮捕了16人。
-
-此外，有四名警员在冲突中受伤，需要接受治疗。
-
-与此同时，在附近的人质广场（Hostages Square），另一批民众挥舞以色列国旗，并举着标语，庆祝内坦亚胡领导的极右翼政府下台。现场播放着流行音乐，一些集会者敲打鼓乐，并通过扩音器高喊口号。
-
-> 原文出處：[内坦亚胡支持者集会反对新政府 16人被捕](https://www.8world.com/world/protest-against-israels-new-government-leads-to-arrests-3368316)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 英超：曼市以3比3踢和切尔西
 
 *2026-12-13 12:49｜標籤：英格兰超级足球联赛、EPL、English Premier League*
 
 英格兰超级足球联赛消息：曼彻斯特市队以3比3，踢和切尔西。利物浦和利兹联队互交白卷。富勒姆以0比2，不敌布伦特福德。伊普斯维奇以0比3，败给纽卡斯尔。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t200004z_365694144_up1emcc1hdjn1_rtrmadp_3_soccer-england-mci-che.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-12t200004z_365694144_up1emcc1hdjn1_rtrmadp_3_soccer-england-mci-che.jpg%3Fitok%3DLl5GZ-mb&q=75)
 
 曼彻斯特市队以3比3，踢和切尔西。（图：路透社）
 
@@ -1456,7 +1400,7 @@ English Premier League
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/soh_wooi_yik_xingzhouribao.png?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fsoh_wooi_yik_xingzhouribao.png%3Fitok%3DvVF4qqFK&q=75)
 
 苏伟译在今天（12日）的新闻发布会上宣布退役。（图：星洲日报）
 
@@ -1496,7 +1440,7 @@ English Premier League
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/2026-12-10t204517z_1587279961_up1emca1lngmq_rtrmadp_3_soccer-europa-bou-plz.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-10t204517z_1587279961_up1emca1lngmq_rtrmadp_3_soccer-europa-bou-plz.jpg%3Fitok%3DKaBQESjG&q=75)
 
 英格兰伯恩茅斯在第六轮比赛中爆冷，以2比3败给捷克比尔森胜利队，终结五连胜，从积分榜榜首滑落到第四位。（图：路透社）
 
@@ -1522,7 +1466,7 @@ English Premier League
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/screenshot_2026-12-10_232022.png?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fscreenshot_2026-12-10_232022.png%3Fitok%3D7qR8AYOB&q=75)
 
 男子单打B组印度的叻斯亚·森在先失一局的情况下，以18比21、21比19、21比13逆转战胜丹麦的安东森，取得二连胜，如无意外，可顺利晋级四强。
 
@@ -1550,7 +1494,7 @@ A组陈雨菲同样二连胜；王祉怡10日击败拉查诺，保住出线希�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/screenshot_2026-12-10_173431.png?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fscreenshot_2026-12-10_173431.png%3Fitok%3DPsUsZTNQ&q=75)
 
 女子单打B组世界排名第一的韩国好手安洗莹在第二场小组赛中，在先输掉一局的情况下，以16比21、21比19、21比3逆转战胜日本新秀宫崎友花，取得二连胜，晋级四强形势大好。
 
@@ -1570,7 +1514,7 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 *2026-12-10 06:41｜標籤：欧洲冠军杯足球联赛、足球*
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/real_madrid_at_champions_afp.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Freal_madrid_at_champions_afp.jpg%3Fitok%3DdoFHlAQ_&q=75)
 
 西班牙皇家马德里队在第六轮比赛中，以4比2击败英格兰阿申纳队。（图：法新社）
 
@@ -1584,7 +1528,7 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 *2026-12-10 06:33｜標籤：西甲、LaLiga*
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/01/14/istock-1417647975.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F14%2Fistock-1417647975.jpg%3Fitok%3Dz59WaTI0&q=75)
 
 西班牙甲组足球联赛消息：巴列卡诺以0比5，惨败给毕尔巴鄂。
 
@@ -1608,7 +1552,7 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/12/2025-10-12_20h10_24.png?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F12%2F2025-10-12_20h10_24.png%3Fitok%3DhZsk3tFO&q=75)
 
 男子单打头号种子的法国选手克里斯托·波波夫在第一场小组赛中出师不利，经过三局比赛后，以21比10、16比21、13比21，遭中华台北老将周天成逆转。
 
@@ -1640,7 +1584,7 @@ BWF World Tour Finals
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/2026-12-08t220519z_1210742366_up1emc81pcus3_rtrmadp_3_soccer-champions-bar-mci.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F2026-12-08t220519z_1210742366_up1emc81pcus3_rtrmadp_3_soccer-champions-bar-mci.jpg%3Fitok%3DH4KW3b7n&q=75)
 
 积分榜领头羊西班牙巴塞罗那队在第六轮比赛中，以2比1击败英格兰曼彻斯特市，继续暂居榜首。（图：路透社）
 
@@ -1676,7 +1620,7 @@ UEFA Champions League
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/s--5KOUp8ZU--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/07/13/w_11.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--5KOUp8ZU--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F07%2F13%2Fw_11.jpg%3Fitok%3DKOH6CA3o&q=75)
 
 国际足球联合会主席因凡蒂诺。（图：路透社/Dylan Martinez）
 
@@ -1700,7 +1644,7 @@ UEFA Champions League
 
 意大利甲组足球联赛消息：威尼斯以2比1，击败萨索洛。菲奥伦蒂那以3比1，击退卡利亚里。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/08/ap26341737028951.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fap26341737028951.jpg%3Fitok%3DBNnQOt__&q=75)
 
 菲奥伦蒂那队球员希门尼斯（Alex Jimenez）在对垒卡利亚里队的比赛中带球前进。照片摄于12月7日。（图：美联社）
 
@@ -1714,7 +1658,7 @@ UEFA Champions League
 
 西班牙甲组足球联赛消息：塞维利亚以6比1，轻取马拉加。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/01/14/istock-1417647975.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F14%2Fistock-1417647975.jpg%3Fitok%3Dz59WaTI0&q=75)
 
 > 原文出處：[西甲：塞维利亚轻取马拉加](https://www.8world.com/sports/laliga-3363266)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1742,15 +1686,13 @@ UEFA Champions League
 
 现年38岁的霍启仁与泰国建筑师太太Namfon拍拖多年，感情稳定，2025年二人在云南玉龙雪山举行浪漫婚礼，正式结为夫妇。婚后二人积极造人，如今成功怀上爱情结晶品，预产期更落在明年3月底。适逢二哥霍启山大婚，霍家在短短数月内连环迎来喜事，可谓喜上加喜。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/20261212_ent_na-ran-eric-fok_01.jpg?w=800&ssl=1&quality=75" alt="霍启山、娜然香港大婚！霍启刚盛装到贺"></div><p align="center"><em>霍启山、娜然香港大婚！霍启刚盛装到贺</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F20261212_ent_na-ran-eric-fok_01.jpg%3Fitok%3DyEfpbOpB&q=75" alt="霍启山、娜然香港大婚！霍启刚盛装到贺"></div><p align="center"><em>霍启山、娜然香港大婚！霍启刚盛装到贺</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/29/20261129_ent_eric-fok-narana-erdyneeva-1.jpg?w=800&ssl=1&quality=75" alt="霍启山获颁铜紫荆星章 晒全家福、娜然合照放闪，正式公开恋情登热搜"></div><p align="center"><em>霍启山获颁铜紫荆星章 晒全家福、娜然合照放闪，正式公开恋情登热搜</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F29%2F20261129_ent_eric-fok-narana-erdyneeva-1.jpg%3Fitok%3D_J945Myp&q=75" alt="霍启山获颁铜紫荆星章 晒全家福、娜然合照放闪，正式公开恋情登热搜"></div><p align="center"><em>霍启山获颁铜紫荆星章 晒全家福、娜然合照放闪，正式公开恋情登热搜</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/11/20261111_ent_naranaerdyneeva_ericfok.jpg?w=800&ssl=1&quality=75" alt="霍启山、娜然喜帖曝光，12月12日香港办婚宴"></div><p align="center"><em>霍启山、娜然喜帖曝光，12月12日香港办婚宴</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F11%2F20261111_ent_naranaerdyneeva_ericfok.jpg%3Fitok%3D7icOdhsR&q=75" alt="霍启山、娜然喜帖曝光，12月12日香港办婚宴"></div><p align="center"><em>霍启山、娜然喜帖曝光，12月12日香港办婚宴</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/18/20260618_ent_narana-erdyneeva-eric-fok-1.jpg?w=800&ssl=1&quality=75" alt="《封神》娜然爆嫁相差14岁霍启山，传海南办婚礼！曾陪霍震霆庆80大寿"></div><p align="center"><em>《封神》娜然爆嫁相差14岁霍启山，传海南办婚礼！曾陪霍震霆庆80大寿</em></p>
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F18%2F20260618_ent_narana-erdyneeva-eric-fok-1.jpg%3Fitok%3DhVcVjwXU&q=75" alt="《封神》娜然爆嫁相差14岁霍启山，传海南办婚礼！曾陪霍震霆庆80大寿"></div><p align="center"><em>《封神》娜然爆嫁相差14岁霍启山，传海南办婚礼！曾陪霍震霆庆80大寿</em></p>
 
 ---
 
@@ -1790,9 +1732,7 @@ NBA球星Max Strus 10日登上Podcast节目“Section Podcast”，主持人提�
 
 这段节目视频随后被分享到IG，结果Travis Kelce本人现身留言：“太真实了！！！”还附上4个哭笑不得及3个举手表情符号，但并未直接回应老婆的怀孕传闻。事实上，Taylor Swift本月2日出席“The Hollywood Reporter”于比佛利山庄举办的女性娱乐盛会时，就因当天的外型引发网友揣测。近日她又现身美国影艺学院与香奈儿（Chanel）共同举办的女性午宴，打扮同样掀起热议。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ent_taylor-swift-and-travis-kelce-1.jpg?w=800&ssl=1&quality=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ent_taylor-swift-and-travis-kelce-1.jpg%3Fitok%3DciM3rx41&q=75)
 
 ---
 

@@ -8,19 +8,19 @@ The Palace relayed information about ex-Prince Andrew's business associates to a
 
 
 ---
-### Watch: Volunteers give mattresses and food to those displaced by Serbian blast
+### Watch: Smoke rises from site of Serbia blast as cause remains unclear
 
-*2026-12-13 00:02*
+*2026-12-13 10:38*
 
-Thousands of people evacuated from the area around Barič were asked late on Saturday to stay away from their homes due to a potential risk of further explosions.
+The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.
 
-> 原文出處：[Watch: Volunteers give mattresses and food to those displaced by Serbian blast](https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Watch: Smoke rises from site of Serbia blast as cause remains unclear](https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### Burnham says plan will address 'social vandalism' of austerity
 
-*2026-12-13 03:07*
+*2026-12-13 10:53*
 
 Ahead of the release of his 10-year plan on Thursday, the prime minister gives some details in an opinion piece.
 
@@ -45,6 +45,16 @@ From roads and supermarkets to GPs and dentists, here's all you need to know abo
 The comedians starred in the successful Monty Python troupe, but in recent years reports have emerged of a falling out.
 
 > 原文出處：[Michael Palin 'not sure truce is possible' over John Cleese and Eric Idle feud](https://www.bbc.co.uk/news/articles/cj752gxznryxo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Lacey Turner forced to withdraw from Strictly after injury
+
+*2026-12-12 21:06*
+
+The EastEnders star and her professional dance partner Vito Coppola were due to appear in Saturday's semi-final show.
+
+> 原文出處：[Lacey Turner forced to withdraw from Strictly after injury](https://www.bbc.co.uk/news/articles/cm62p9gw82kyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -98,13 +108,13 @@ The BBC speaks to Karan Johar as his epic Bollywood family drama celebrates its 
 
 
 ---
-### Lacey Turner forced to withdraw from Strictly after injury
+### Folic acid's addition to white flour may now save lives, says dad of boy with spina bifida
 
-*2026-12-12 21:06*
+*2026-12-13 06:27*
 
-The EastEnders star and her professional dance partner Vito Coppola were due to appear in Saturday's semi-final show.
+Food producers must now add folic acid to non-wholemeal flour after experts recommended the move.
 
-> 原文出處：[Lacey Turner forced to withdraw from Strictly after injury](https://www.bbc.co.uk/news/articles/cm62p9gw82kyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Folic acid's addition to white flour may now save lives, says dad of boy with spina bifida](https://www.bbc.co.uk/news/articles/cqkg5xx2w82zo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -118,16 +128,6 @@ More than 100 rallies were held on Saturday in at least 84 cities as protesters 
 
 
 ---
-### 'My plan will reverse austerity' and 'Levy fears'
-
-*2026-12-13 06:07*
-
-Details of Andy Burnham's forthcoming 10-year plan and worries around potential methods of funding the BBC lead Sunday's papers.
-
-> 原文出處：['My plan will reverse austerity' and 'Levy fears'](https://www.bbc.co.uk/news/articles/cqkgm3p4y5lvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### How to keep your parcels safe from thieves ahead of Christmas
 
 *2026-12-13 01:30*
@@ -138,13 +138,23 @@ Experts share tips on how to prevent doorstep parcel theft and what to do if you
 
 
 ---
-### Beau Greaves becomes second woman in history to win match at PDC World Darts Championship
+### 500 applications and no luck: A top student's battle to find a job in China
+
+*2026-12-12 22:59*
+
+For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.
+
+> 原文出處：[500 applications and no luck: A top student's battle to find a job in China](https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Beau Greaves becomes second woman in history to win match at World Darts Championship
 
 *2026-12-12 23:25*
 
 Beau Greaves dominates James Wade 3-0 for her first World Darts Championship victory, while scratch golfer Jack Drayton makes a dream debut.
 
-> 原文出處：[Beau Greaves becomes second woman in history to win match at PDC World Darts Championship](https://www.bbc.co.uk/sport/darts/articles/crq5v600x54zo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Beau Greaves becomes second woman in history to win match at World Darts Championship](https://www.bbc.co.uk/sport/darts/articles/crq5v600x54zo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

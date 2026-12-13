@@ -1,3 +1,55 @@
+### 56岁男子下落不明 最后现身宏茂桥10道
+
+*2026-12-13 18:42｜標籤：失踪人口、missing person、宏茂桥、警方*
+
+一名56岁男子失踪，警方呼吁公众提供线索，协助寻找他的下落。警方今天（13日）发文告说，56岁的Rosli Bin Hakim最后一次被人看见，是在昨天（12日）晚上9点，地点是宏茂桥10道第406座组屋附近。他当时身穿黑色T恤和黑色裤子，脚穿黑色鞋子，头戴黑色帽子。知情人士可拨打警方热线1800-255-0000，或通过警方网站（www.police.gov.sg/i-witness）提供线索。所有信息将严格保密。
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Frosli_bin_hakim_missing_man.png%3Fitok%3D07dU4wfM&q=75)
+
+56岁的Rosli Bin Hakim最后一次被人看见，是在昨天（12日）晚上9点，地点是宏茂桥10道第406座组屋附近。（图：新加坡警察部队）
+
+一名56岁男子失踪，警方呼吁公众提供线索，协助寻找他的下落。
+
+警方今天（13日）发文告说，56岁的Rosli Bin Hakim最后一次被人看见，是在昨天（12日）晚上9点，地点是宏茂桥10道第406座组屋附近。
+
+他当时身穿黑色T恤和黑色裤子，脚穿黑色鞋子，头戴黑色帽子。
+
+知情人士可拨打警方热线1800-255-0000，或通过警方网站（www.police.gov.sg/i-witness）提供线索。所有信息将严格保密。
+
+> 原文出處：[56岁男子下落不明 最后现身宏茂桥10道](https://www.8world.com/singapore/missing-man-rosli-bin-hakim-ang-mo-kio-3368621)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 梁杰财11岁儿子抵美奔丧 CNN：他躲车内哭不停
+
+*2026-12-13 18:17｜標籤：华裔厨师遇袭、Chinese chef subway murder、梁杰财、Jacky Liang Jie Cai、地铁袭击、Subway Attack*
+
+摘要：中国厨师梁杰财在纽约布鲁克林地铁站被多名青少年打死。
+
+亲友和民众12日在案发地附近举行哀悼仪式，献花点烛并唱歌悼念。
+
+梁杰财11岁儿子及家人11日从中国抵美；儿子因悲伤和疲惫留在车内痛哭。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_181708.png%3Fitok%3Db9E66kWh&q=75)
+
+梁杰财的家人从中国抵达美国。（图：极目新闻）
+
+中国厨师梁杰财在美国纽约地铁站被多名青少年打死，他的11岁儿子已经抵达美国，一直在布鲁克林案发地点附近的车内哭不停。
+
+美国有线电视新闻网（CNN） 报道，梁杰财的亲友与家人星期六（12日）在布鲁克林地铁站附近举行哀悼仪式，现场挤满民众，手持鲜花、在梁杰财的黑白照片前点燃蜡烛，并唱歌悼念这名热爱歌唱的厨师与父亲。
+
+梁杰财的家人，包括11岁儿子及兄弟姐妹，星期五（11日）从中国抵达美国，部分亲友也前往他遭到攻击的地铁月台致意。
+
+根据报道，儿子因为悲伤、疲惫，加上长途飞行的时差影响，始终没有下车，而是留在车厢内悲伤哭泣。
+
+> 原文出處：[梁杰财11岁儿子抵美奔丧 CNN：他躲车内哭不停](https://www.8world.com/world/chinese-chef-subway-murder-3368611)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论
 
 *2026-12-13 12:28｜標籤：20国集团峰会、G20、总理黄循财、Lawrence Wong、美国、佛罗里达州、迈阿密、florida、miami*
@@ -12,29 +64,19 @@
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fwhatsapp_image_2026-12-13_at_11.57.28.jpeg%3Fitok%3DxvyRsgym&q=75)
 
 黄循财总理应邀出席今年在美国佛罗里达州迈阿密举行的20国集团峰会。（图：洪宝玲）
 
 黄循财总理应邀出席今年的20国集团峰会。总理公署表示，黄总理将从今天起出访美国迈阿密直到星期三。总理将在峰会上参与有关创新和新兴科技的讨论。 美国今年担任20国集团轮值主席国，聚焦的三大主题分别是通过减轻监管负担促进经济繁荣、确保能源供应链安全和能源价格合理，以及引领新兴科技创新。 我国总理公署发文告表示，总理兼财政部长黄循财应美国总统特朗普的邀请出席峰会。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28_1.jpeg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fwhatsapp_image_2026-12-13_at_11.57.28_1.jpeg%3Fitok%3D6g4Fck-B&q=75)
 
 今年的20国集团峰会将在美国总统特朗普名下的多拉尔高尔夫球度假村（Trump National Doral Miami）举行。（图：洪宝玲）
 
 黄总理将参与有关推进亲创新政策和新兴科技，以带动经济增长的讨论。 总理将在峰会场边同其他国家领导人进行双边会议。 随行的还包括总理夫人、外交部长维文医生，以及来自总理公署和外交部的官员。
 
 黄总理出国期间，副总理兼能源、贸易及工业部长 （贸易）颜金勇将在12月13日至15日担任代总理，国务资政兼国家安全统筹部长及内政部长尚穆根则会在12月16日代理总理职务。 新加坡虽然不是20国集团成员，但近20年来一直以受邀国身份积极参与集团事务，并作出建设性贡献，体现我国对多边主义的承诺。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/21/screenshot_2026-11-21_222552.png?w=1200&ssl=1&quality=75" alt="特朗普：普京预计不会出席20国集团峰会"></div><p align="center"><em>特朗普：普京预计不会出席20国集团峰会</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-11t170725z_505507514_rc2t5pag91v9_rtrmadp_3_russia-putin.jpg?w=1200&ssl=1&quality=75" alt="特朗普：普京将通过视频连线出席G20领导人峰会"></div><p align="center"><em>特朗普：普京将通过视频连线出席G20领导人峰会</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/2026-11-19t105447z_482010835_rc2xqoa0elpl_rtrmadp_3_apec-summit.jpg?w=1200&ssl=1&quality=75" alt="习近平将赴美出席20国集团领导人峰会"></div><p align="center"><em>习近平将赴美出席20国集团领导人峰会</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/01/screenshot_2026-11-01_193543.png?w=1200&ssl=1&quality=75" alt="G20外长会议闭幕 国际安全和俄乌问题分歧严重"></div><p align="center"><em>G20外长会议闭幕 国际安全和俄乌问题分歧严重</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/a82f801e-e56f-4180-ae6c-d48a3950e63a.jpg?w=1200&ssl=1&quality=75" alt="中国籍男子涉破门行窃 警方一个半小时内迅速破案"></div><p align="center"><em>中国籍男子涉破门行窃 警方一个半小时内迅速破案</em></p>
 
 > 原文出處：[黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论](https://www.8world.com/singapore/pm-lawrence-wong-attending-g20-summit-us-miami-3368426)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -56,7 +98,7 @@
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/a82f801e-e56f-4180-ae6c-d48a3950e63a.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fa82f801e-e56f-4180-ae6c-d48a3950e63a.jpg%3Fitok%3DX7BgDm2z&q=75)
 
 警方起获总值超过2800新元的现金和外币，以及多件首饰。
 
@@ -74,9 +116,9 @@
 
 男子将于明天（14日）被控破门行窃。一旦罪成，可被判监禁最长十年或罚款。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/47e19c98-6ba7-4da8-a6b2-b629d5f31638.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F47e19c98-6ba7-4da8-a6b2-b629d5f31638.jpg%3Fitok%3DiGJ5Ah-v&q=75)
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/c07cc8ad-c5a8-45ef-8a35-a5d1663a7817.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fc07cc8ad-c5a8-45ef-8a35-a5d1663a7817.jpg%3Fitok%3D8dw6G6ea&q=75)
 
 警方透露，一名女公众提供了关键的目击证词，协助警方迅速逮捕涉案男子。警方今天（13日）颁发感谢状给她，以表扬她协助警方打击罪案。
 
@@ -85,8 +127,6 @@
 如果发现有人闯入家中，居民应保持冷静，以自身和家人的安全为重，并在情况允许下大声呼喊，同时留意嫌犯的衣着、外貌特征和逃跑方向。如果嫌犯乘车逃离，也应记下车牌号码，并在安全的情况下报警。
 
 警方也提醒居民留意在住宅区徘徊的可疑人物，并拨打999通报警方。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
 
 > 原文出處：[中国籍男子涉破门行窃 警方一个半小时内迅速破案](https://www.8world.com/singapore/greenmead-ave-housebreaking-cases-3368606)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -108,7 +148,7 @@
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/appeal_for_info_ronald_htun.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fappeal_for_info_ronald_htun.png%3Fitok%3D-u-61vL8&q=75)
 
 20岁男子Ronald Htun失踪，最后一次被人看见是在昨天（12日）下午4点左右，地点是宏茂桥52街第588A座组屋附近。 (图：新加坡警察部队)
 
@@ -117,10 +157,6 @@
 警方今天（13日）发文告说，20岁的Ronald Htun最后一次被人看见，是在昨天（12日）下午4点左右，地点是宏茂桥52街第588A座组屋附近。
 
 知情人士可拨打警方热线1800-255-0000，或通过警方网站（www.police.gov.sg/i-witness）提供线索。所有信息将严格保密。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/a82f801e-e56f-4180-ae6c-d48a3950e63a.jpg?w=1200&ssl=1&quality=75" alt="中国籍男子涉破门行窃 警方一个半小时内迅速破案"></div><p align="center"><em>中国籍男子涉破门行窃 警方一个半小时内迅速破案</em></p>
 
 > 原文出處：[20岁男子下落不明 最后现身宏茂桥52街](https://www.8world.com/singapore/missing-man-ronald-htun-ang-mo-kio-3368546)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -140,7 +176,7 @@
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_171746.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_171746.png%3Fitok%3DKPfNAgsf&q=75)
 
 马来西亚柔佛州陆路交通局取缔非法赛车活动。（图：Facebook / JPJ Johor）
 
@@ -157,10 +193,6 @@
 祖卡奈因透露，当局在展开行动前，已进行长达一个月的监视和搜证工作。
 
 调查发现，非法赛车活动通常在晚上11点到凌晨3点之间进行，地点较为偏僻，也吸引不少人到场围观。当局目前也在监视其他涉嫌进行非法赛车活动的地点。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/a82f801e-e56f-4180-ae6c-d48a3950e63a.jpg?w=1200&ssl=1&quality=75" alt="中国籍男子涉破门行窃 警方一个半小时内迅速破案"></div><p align="center"><em>中国籍男子涉破门行窃 警方一个半小时内迅速破案</em></p>
 
 > 原文出處：[柔佛取缔非法赛车扣押四辆车 包括一辆狮城注册汽车](https://www.8world.com/southeast-asia/malaysia-illegal-racing-3368596)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -210,10 +242,6 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Ffe32d73c-4241-4509-b1fc-30247f8412a6.png%3Fitok%3Dg3y2FbXL&q=75" alt="马国单亲妈妈在狮城求职被骗 家人遭恐吓住家被泼漆"></div><p align="center"><em>马国单亲妈妈在狮城求职被骗 家人遭恐吓住家被泼漆</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/a82f801e-e56f-4180-ae6c-d48a3950e63a.jpg?w=1200&ssl=1&quality=75" alt="中国籍男子涉破门行窃 警方一个半小时内迅速破案"></div><p align="center"><em>中国籍男子涉破门行窃 警方一个半小时内迅速破案</em></p>
-
 > 原文出處：[网贷公司遭曝光后变本加厉 扬言烧屋叫嚣“准备新灭火器”](https://www.8world.com/southeast-asia/loan-sharks-step-up-threats-after-media-exposure-vow-to-burn-down-family-3368591)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
@@ -262,10 +290,6 @@
 
 配合国际客工日，希望工程联盟（Hope Initiative Alliance）和Advancer IFM公司今天（13日）也在加基武吉客工休闲中心的希望村（Hope Village）联合举办庆祝活动，邀请1000名客工齐聚共进晚餐，感谢他们为新加坡发展和国家建设所作出的贡献。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/a82f801e-e56f-4180-ae6c-d48a3950e63a.jpg?w=1200&ssl=1&quality=75" alt="中国籍男子涉破门行窃 警方一个半小时内迅速破案"></div><p align="center"><em>中国籍男子涉破门行窃 警方一个半小时内迅速破案</em></p>
-
 > 原文出處：[人力部试行增设十休闲活动空间 让客工和外籍女佣有更多休闲选择](https://www.8world.com/singapore/international-migrants-day-3368586)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
@@ -295,10 +319,6 @@
 新加坡中小企业商会会长洪煜指出，大型企业的高管一般有整个部门的人力和资源作为后盾，但中小企业的人手和资源有限，高管可能需要亲自寻找资源并落实计划。 “中小型企业他们需要的不只是能够计划，不只是有经验，同时也要能够去执行。” 他认为，聘请兼职高管的需求主要取决于企业的规模和发展阶段。已有稳定客户群和一定经营规模，并希望拓展市场或优化营运流程的企业，较可能考虑采用这种模式。
 
 由于兼职高管为不同企业工作，他们可能引发商业机密外泄和利益冲突等顾虑。 林彦敏指出，不少兼职高管靠的是个人声誉或名声，以获取下一个工作。因此，他们相当重视专业操守，以及所承接的项目是否存在利益冲突。 企业也须明确了解自身的业务问题、项目目标和时间表，并给予高管足够的决策自主权，否则可能影响项目成效。 洪煜则指出，无论聘请全职还是兼职员工，企业都有必要建立资料保护机制，包括签署保密协议。 他建议，企业可先从短期项目着手，在检视实际成效和建立互信后，再考虑长期合作。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/a82f801e-e56f-4180-ae6c-d48a3950e63a.jpg?w=1200&ssl=1&quality=75" alt="中国籍男子涉破门行窃 警方一个半小时内迅速破案"></div><p align="center"><em>中国籍男子涉破门行窃 警方一个半小时内迅速破案</em></p>
 
 > 原文出處：[高管不必全职聘 中小企业探索兼职高管模式](https://www.8world.com/singapore/fractional-employment-3368581)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -364,10 +384,6 @@
 
 警方正追查其他可能涉案的人员，并搜集证据，不排除以加重盗窃罪提控涉案人士。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/a82f801e-e56f-4180-ae6c-d48a3950e63a.jpg?w=1200&ssl=1&quality=75" alt="中国籍男子涉破门行窃 警方一个半小时内迅速破案"></div><p align="center"><em>中国籍男子涉破门行窃 警方一个半小时内迅速破案</em></p>
-
 > 原文出處：[菲律宾运钞车劫案疑监守自盗 四人证词漏洞百出反被查](https://www.8world.com/southeast-asia/philippines-p200-million-armored-van-robbery-3368566)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
@@ -410,10 +426,6 @@
 
 中部警区警察总监巴拉克里希南（V. Balakrishnan）说，高塔姆和维杰涉嫌性侵女童后将她杀害。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/a82f801e-e56f-4180-ae6c-d48a3950e63a.jpg?w=1200&ssl=1&quality=75" alt="中国籍男子涉破门行窃 警方一个半小时内迅速破案"></div><p align="center"><em>中国籍男子涉破门行窃 警方一个半小时内迅速破案</em></p>
-
 > 原文出處：[印度八岁女童惨遭奸杀 两嫌犯落网另一人被警方击毙](https://www.8world.com/world/8-year-old-girl-raped-and-murdered-in-tamil-nadu-accused-shot-dead-by-cops-3368561)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
@@ -439,10 +451,6 @@
 马来西亚雪兰莪州巴生一名男子开车在交通灯路口停车后，疑因疲劳不堪，竟直接在车内睡着，轿车迟迟没有移动，导致交通受阻，民众见状后报警，警方及消防员随后合力摇晃车辆，才把他唤醒。马国《中国报》报道，事件于昨天（12日）下午2点左右，在巴生中路镇的一处交通灯路口发生。巴生北区警区主任发文告指出，警方于当天下午约2点05分接获民众投报，有一辆轿车停在巴生中路镇的交通灯交界处，长时间没有移动，民众觉得情况不妥，于是报警。警方与消防及拯救队伍赶抵现场时，发现一名30多岁印裔男子在车内熟睡，随后合力摇晃轿车，唤醒男子。
 
 警方指出，经医疗人员检查后，证实男子意识清醒，身体状况无恙，也没有受到酒精影响，只是因疲劳而睡着。由于男子的行为已阻碍交通，警方援引《交通条例》向他开出罚单。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/a82f801e-e56f-4180-ae6c-d48a3950e63a.jpg?w=1200&ssl=1&quality=75" alt="中国籍男子涉破门行窃 警方一个半小时内迅速破案"></div><p align="center"><em>中国籍男子涉破门行窃 警方一个半小时内迅速破案</em></p>
 
 > 原文出處：[疑因太累交通灯前睡着 马国警消摇车唤醒司机](https://www.8world.com/southeast-asia/malaysia-klang-driver-falls-asleep-traffic-light-3368551)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -484,11 +492,153 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F07%2F5cc97074-0c34-404b-a60e-2e1e658ff0f2.jpg%3Fitok%3DyJbDCplz&q=75" alt="防诈视频吸睛 后港警队长：不介意被叫帅警官"></div><p align="center"><em>防诈视频吸睛 后港警队长：不介意被叫帅警官</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/a82f801e-e56f-4180-ae6c-d48a3950e63a.jpg?w=1200&ssl=1&quality=75" alt="中国籍男子涉破门行窃 警方一个半小时内迅速破案"></div><p align="center"><em>中国籍男子涉破门行窃 警方一个半小时内迅速破案</em></p>
-
 > 原文出處：[防诈视频爆红圈粉 “帅警官”谢福荣宣布订婚](https://www.8world.com/singapore/handsome-policemen-engaged-3368541)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 扎吉哈父亲逝世 享年78岁
+
+*2026-12-13 13:59｜標籤：主管回教事务代部长、扎吉哈、Zaqy bin Mohamad、丧事、回教社会发展理事会、mendaki*
+
+摘要：主管回教事务代部长扎吉哈的父亲、莫哈末阿末（Mohamad bin Ahmad）在星期四（10日）逝世，享年78岁。
+
+新传媒马来新闻网Berita报道，莫哈末阿末的遗体隔天在巴亚维回教堂（Masjid Ba'alwie）接受殡礼祈祷，接着在同天下午约2点30分入土为安。
+
+他自1985年起在回教社会发展理事会（MENDAKI）担任志工，通过回教社会发展理事会补习计划（MTP）辅导年轻人学习，提升马来、回教社群的教育水平。
+
+此外，他曾服务过的组织也包括新加坡马来教师联合会（Kesatuan Guru-Guru Melayu Singapura，简称KGMS）、全国学生军团（National Cadet Corps，简称NCC）和阿尔穆塔金回教堂（Masjid Al-Muttaqin）。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fdesign_untitled_19.png%3Fitok%3D07naAxsI&q=75)
+
+主管回教事务的代部长扎吉哈（左图白衣者）与家人在蔡厝港回教坟场和平墓地（Pusara Aman）送别父亲（右图右二）。（图：新传媒BERITA/Batrisyia Kamal Baharim、Facebook/扎吉哈）
+
+主管回教事务代部长兼国防部高级政务部长扎吉哈的父亲、莫哈末阿末（Mohamad bin Ahmad）在星期四（10日）逝世，享年78岁。 新传媒马来新闻网Berita报道，莫哈末阿末的遗体隔天在巴亚维回教堂（Masjid Ba'alwie）接受殡礼祈祷，接着在同天下午约2点30分入土为安。 莫哈末阿末一生持续在教育和社会工作领域奉献，退休后也不例外。 他自1985年起在回教社会发展理事会（MENDAKI）担任义工，通过回教社会发展理事会补习计划（MTP）辅导年轻人学习，提升马来、回教社群的教育水平。 此外，他曾服务过的组织也包括新加坡马来教师联合会（Kesatuan Guru-Guru Melayu Singapura，简称KGMS）、全国学生军团（National Cadet Corps，简称NCC）和阿尔穆塔金回教堂（Masjid Al-Muttaqin）。
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F202612_zaqy_family_pusara_aman.png%3Fitok%3Dy5gXOPkl&q=75)
+
+主管回教事务的代部长扎吉哈（白衣者）与家人雨中在蔡厝港回教坟场和平墓地（Pusara Aman）送别父亲。（图：新传媒BERITA/Batrisyia Kamal Baharim）
+
+也是马西岭-油池集选区国会议员的扎吉哈星期四在Facebook发布讣闻，表示父亲在回教具深厚教义的Rejab（七月份）伊始时回归真主的怀抱，在众亲的陪伴之下离世。 他说，父亲在过去一年与病魔搏斗，如今离世，令家人万分不舍。 但他很庆幸，父亲自小为他树立了好榜样。 “对很多人来说，他是莫哈末老师（Cikgu Mohamad）。他影响了无数人的生命，并深信终身学习和回馈社会的重要性。” “即使是退休之后，他依旧回馈社区。今天的我还有那想要服务他人的心志都是受他影响。”
+
+扎吉哈在1980年代在美华中学（Mayflower Secondary School）就读期间，也曾参加回教社会发展理事会的补习计划，当时他的父亲正是补习计划的导师之一。 这段经历后来促使扎吉哈追随父亲的脚步，在南洋理工大学求学期间成为回教社会发展理事会的导师。 目前，身为回教社会发展理事会主席的扎吉哈领导着父亲长期服务社群的组织，延续父亲灌输的奉献精神。
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F202612_prayer_zaqy_father.png%3Fitok%3DHzSUFEaN&q=75)
+
+星期五聚礼后，多个马来回教社区代表在巴亚维回教堂为莫哈末阿莫的遗体举行殡礼。（图：新传媒BERITA/Batrisyia Kamal Baharim）
+
+回教社会发展理事会副总裁诺拉斯琳达祖贝博士（Noraslinda Zuber），在安葬仪式结束后在蔡厝港回教坟场和平墓地（Pusara Aman）接受访问时，感谢莫哈末阿末为提升社群教育水平所作的一切贡献。 “他在回教社会发展理事会期间，传授知识，帮助我们的年轻人学习。 “已故者的贡献对回教社会发展理事会和整个社群意义重大。我希望他的一切贡献能激励回教社会发展理事会的年轻义工，也激励所有希望帮助我们社群的人士。” 前往回教堂向已故者致以最后敬意的包括：前主管回教事务部长雅国博士；文化、社区及青年部兼交通部政务部长马炎庆；碧山--大巴窑集选区国会议员安迪（Saktiandi Supaat）；白沙-樟宜集选区国会议员沙礼尔（Sharael Taha），以及东海岸集选区国会议员何礼娜（Hazlina Abdul Halim）。
+
+> 原文出處：[扎吉哈父亲逝世 享年78岁](https://www.8world.com/singapore/acting-minister-muslim-affairs-zaqy-mohamad-pays-tribute-to-father-3368466)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关
+
+*2026-12-13 11:35｜標籤：众筹平台、The Give Collection、善款、单亲爸爸*
+
+摘要：本地44岁单亲爸爸Desmond因健康问题失业，独力抚养两名年幼儿子的故事引起社会关注，并协助本地慈善机构Free Food For All筹得超过24万元善款。
+
+不少网民希望直接帮助这个家庭，众筹平台The Give Collective因此另设独立筹款渠道，目前已有208名善心人士捐款，共筹得超过1万8000元。
+
+平台表示，记录一家三口生活的视频，在两天内吸引超过380万次观看，但突如其来的关注也给他们带来压力。平台为保护幼童隐私已撤下视频，并呼吁公众不要重新上传视频或散播孩子的资料。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_113648.png%3Fitok%3DEwt0UmyC&q=75)
+
+众筹平台The Give Collective为父子一家三口另设独立众筹渠道，让善心人士直接提供经济援助。（图：The Give Collection）
+
+本地一名单亲爸爸因健康问题失业，并独立抚养两名年幼儿子的故事在网上引起关注。截止今天（13日）中午，不少善心人士伸出援手，协助本地慈善机构Free Food For All筹得超过24万元善款，以协助同类有需要家庭。另外，这名父亲也在众筹平台协助下，另设独立的筹款渠道，至今已筹得超过1万8000元。 《8视界新闻网》早前报道 ，44岁的单亲爸爸Desmond因心脏血管阻塞、哮喘和胃酸倒流等健康问题需要频繁赴医就诊，被公司解雇，如今没有工作，连购买食物和日常用品也成了负担。父子三人住在租赁组屋，共睡在一张床。由于屋内没有厨房，Desmond自己隔出一个小空间，充当厨房。他说，尽尽管生活拮据，但两个儿子都十分懂事，想要买东西时都会先问他有没有足够的钱。 众筹平台The Give Collective在社交媒体发布视频记录这个家庭的生活情况，在两天内已吸引超过380万次观看。不过，突如其来的关注也给一家人带来压力。为了保护两名幼童的隐私，众筹平台在同这家人沟通后，决定撤下视频。
+
+The Give Collective昨天在Facebook发文说，视频发布后有不少网民询问如何直接帮助这个家庭。众筹平台和Desmond商讨后，为一家三口另设独立众筹渠道，让善心人士直接提供经济援助。截至今天（13日）中午12点，已有208名善心人士捐款，善款超过1万8500元。 平台表示，Desmond过去从事赛车运动相关行业，曾担任卡丁车经销商和教练。他曾经破产，过后在2019年解除破产身份。后来，他因健康问题频频求医，最终失去工作，导致他难以应付日常生活开销。不过，他始终将孩子放在首位，希望他们能接受良好教育。 平台也呼吁公众尊重这个家庭的意愿，不要重新上传原本有关两名儿子的视频或散播有关他们的信息。 有意帮助这个家庭的公众，可浏览 The Give Collective Campaign 了解详情。
+
+> 原文出處：[单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关](https://www.8world.com/singapore/single-dad-fundraising-charity-exceeds-180k-3368401)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 涉跨境烟霾污染 环境局再向十家本地企业发通知索资料
+
+*2026-12-13 10:28｜標籤：haze、新加坡烟霾、烟霾、跨境烟霾、transboundary haze、跨境烟霾污染法令、烟霾卷土重来*
+
+摘要：疑似涉及印尼林火的十家本地注册企业，疑因没有交出相关文件和资料供我国政府进行跨境烟霾调查，国家环境局相隔近两个月，再次向这些公司发出资料索取通知。
+
+国家环境局10月时援引《跨境烟霾污染法令》，首次向十家在新加坡注册的企业发出通知，要求它们提供相关文件和资料，以调查跨境烟霾问题。到了这个月初，环境局再次向这十家企业发出通知，索取他们还未提供的文件和资料。
+
+根据《跨境烟霾污染法令》，无合理理由而不遵守通知要求，以及妨碍总监履行职责，均属违法行为。可被罚款最高5000元、监禁最长一个月，或两者兼施。环境局强调，将根据《跨境烟霾污染法令》，追究所有造成或加剧新加坡跨境烟霾问题企业的责任。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Ffirefighter_extinguishing_forest_fire_indonesia_20260905_kalimantan_ap_regina_safri.png%3Fitok%3DCUey_0Rx&q=75)
+
+资料画面：印尼消防员今年9月在加里曼丹尝试扑灭林火。（图：美联社/Regina Safri）
+
+疑似涉及印尼林火的十家本地注册企业，疑因未交出相关文件和资料供我国政府进行跨境烟霾调查，国家环境局相隔近两个月，再次向这些公司发出资料索取通知。
+
+《8视界新闻网》今年10月23日报道 ，国家环境局援引《跨境烟霾污染法令》，首次向十家在新加坡注册的企业发出通知，要求它们提供相关文件和资料，以调查跨境烟霾问题。 这十家公司主要从事棕油或林业业务，在印尼拥有土地特许经营权，或有关联企业在当地持有这类土地。 当局当时根据《跨境烟霾污染法令》第10条文首次发出通知，要求这些企业提供资料，交代与新加坡及印尼关联公司的关系、旗下土地特许经营区的位置，以及企业或其印尼关联公司在旱季所采取的防火和灭火措施。 不过，到了这个月初，环境局再次向这十家企业发出通知，索取他们还未提供的文件和资料。 接获通知的企业是：
+
+环境局强调，将根据《跨境烟霾污染法令》，追究所有造成或加剧新加坡跨境烟霾问题企业的责任。 《8视界新闻网》早前报道 ，根据《跨境烟霾污染法令》(THPA)，无合理理由而不遵守通知要求，以及妨碍总监履行职责，均属违法行为。可被罚款最高5000元、监禁最长一个月，或两者兼施。 不过，收到通知并不代表企业已被认定须为烟霾负责。 当局可通过所收集的资料，厘清在新加坡注册的企业与旗下印尼业务之间的关系，以及企业采取了哪些措施，预防和处理特许经营地内的火患。 若企业被认定造成或加剧跨境烟霾污染，每天可被罚款最高10万元，罚款总额以200万元为上限。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F26%2F20261026_indo_haze_firefighter.jpg%3Fitok%3Do62YZmWO&q=75" alt="两家棕榈油公司先后披露 接获环境局进一步调查通知"></div><p align="center"><em>两家棕榈油公司先后披露 接获环境局进一步调查通知</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F26%2F20261026_chinatown_haze.jpg%3Fitok%3DE8eX4g4X&q=75" alt="【一文看懂】因跨境烟霾接环境局通知 十家企业什么来历？"></div><p align="center"><em>【一文看懂】因跨境烟霾接环境局通知 十家企业什么来历？</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Flaw.jpg%3Fitok%3DMZBaXucc&q=75" alt="政府将追查造成烟霾的企业 成立专家小组跨境调查"></div><p align="center"><em>政府将追查造成烟霾的企业 成立专家小组跨境调查</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F04%2F120493.jpg%3Fitok%3D0MNfj99w&q=75" alt="国会提呈跨境烟霾污染法令修正案 涉事企业未定罪也可受商业限制"></div><p align="center"><em>国会提呈跨境烟霾污染法令修正案 涉事企业未定罪也可受商业限制</em></p>
+
+> 原文出處：[涉跨境烟霾污染 环境局再向十家本地企业发通知索资料](https://www.8world.com/singapore/nea-issues-fresh-notices-to-10-companies-haze-investigation-3368376)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 涉嫌伪造医疗账单骗取保险赔偿 39岁女子明天被控
+
+*2026-12-13 09:20｜標籤：保险索赔、欺骗、警方、伪造文件*
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F31%2Fistock-1435078862.jpg%3Fitok%3DLizIXSdA&q=75)
+
+The Police will be charging a 39-year-old woman on 14 December 2026 for her involvement in deceiving an insurance company through the submission of forged medical invoices and receipts.
+
+On 8 June 2026, the Police received a report that between 1 March 2019 and 25 February 2026, the woman submitted 15 fraudulent medical insurance claims from five medical providers which amounted to a total of $19,226.57 to an insurance company.
+
+The woman will be charged in court on 14 December 2026 with 15 counts of forgery for the purpose of cheating.
+
+一名女子涉嫌伪造医疗账单和收据，在七年内15次向保险公司提出近2万元的索赔。涉案女子将在明天（14日）被控上法庭。警方今天（13日）早上发表文告说，当局今年6月8日接获报案，指39岁的涉案女子在2019年3月1日到今年2月25日期间，利用五家医疗服务机构的虚假单据，向一家保险公司提出15次保险索赔，涉及总金额达1万9226.57元。调查显示，女子涉嫌伪造医疗账单和收据作为索赔的证明文件，并成功骗取6567.55元的保险赔偿。她将面对15项以欺骗为目的的伪造文件罪名。一旦罪成，可被判监禁最长十年和罚款。警方提醒公众，保险欺诈是严重罪行，有损保险制度的诚信。保险公司和有关当局密切合作，以侦测和调查虚假索赔案例。警方说，任何人如果提出虚假保险索赔、提交虚假或伪造的证明文件，或协助进行这类欺诈活动，都将受到法律制裁。
+
+> 原文出處：[涉嫌伪造医疗账单骗取保险赔偿 39岁女子明天被控](https://www.8world.com/singapore/forgery-for-purpose-of-cheating-an-insurance-company-3368361)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 下周34个小贩中心和巴刹关闭清洗 麦士威和忠忠熟食中心在列
+
+*2026-12-13 07:56｜標籤：小贩中心、hawker centre、清洗、维修*
+
+摘要：全岛34个小贩中心和巴刹将在12月14日至19日期间陆续关闭，进行例常清洗工作。
+
+受影响地点包括麦士威熟食中心、忠忠熟食中心、芽笼士乃巴刹、锦茂巴刹与熟食中心，以及淡滨尼圆巴刹等。
+
+勿洛南路第16座和后港1道第105座小贩中心关闭时间最长，将从12月14日至18日暂停营业，持续时间共五天。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F24%2Fwhatsapp_image_2026-07-24_at_7.52.32_pm_1.jpeg%3Fitok%3Ddqe8sJry&q=75)
+
+全岛未来一个星期（12月14日至20日）多达34个小贩中心和巴刹将陆续关闭进行例常清洗工作。其中，勿洛南路第16座和后港1道第105座小贩中心的关闭时间将持续五天。国家环境局在网站上公布的消息说，当局会定期在小贩中心展开清洗大扫除，以及维修和翻新工程，确保环境卫生。受影响的小贩中心和巴刹包括芽笼士乃巴刹（Geylang Serai Market）、锦茂巴刹与熟食中心(Ghim Moh）、麦士威熟食中心（Maxwell Food Centre）、忠忠熟食中心（Chomp Chomp Food Centre）以及淡滨尼圆巴刹（Tampines Round Market and Food Centre）等。
+
+黄埔通道第91/92座熟食中心/黄埔巴刹
+
+另外，目前因维修和重新粉刷工程而关闭的金文泰西2街第726座巴刹与小贩中心、金吉坊巴刹与熟食中心和直落布兰雅坡巴刹，工程预计分别于这个月27日、13日和31日完成。
+
+> 原文出處：[下周34个小贩中心和巴刹关闭清洗 麦士威和忠忠熟食中心在列](https://www.8world.com/singapore/hawkers-and-markets-closed-for-cleaning-3368331)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -534,215 +684,7 @@
 
 报道指出，男子接受警方盘问时言辞闪烁，拍摄嫌犯照片时甚至面带微笑。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/a82f801e-e56f-4180-ae6c-d48a3950e63a.jpg?w=1200&ssl=1&quality=75" alt="中国籍男子涉破门行窃 警方一个半小时内迅速破案"></div><p align="center"><em>中国籍男子涉破门行窃 警方一个半小时内迅速破案</em></p>
-
 > 原文出處：[芭堤雅公寓惊现腐烂女尸 韩籍通缉犯逃跑未果落网](https://www.8world.com/southeast-asia/korean-held-after-decaying-female-body-found-in-pattaya-condo-3368526)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 扎吉哈父亲逝世 享年78岁
-
-*2026-12-13 13:59｜標籤：主管回教事务代部长、扎吉哈、Zaqy bin Mohamad、丧事、回教社会发展理事会、mendaki*
-
-摘要：主管回教事务代部长扎吉哈的父亲、莫哈末阿末（Mohamad bin Ahmad）在星期四（10日）逝世，享年78岁。
-
-新传媒马来新闻网Berita报道，莫哈末阿末的遗体隔天在巴亚维回教堂（Masjid Ba'alwie）接受殡礼祈祷，接着在同天下午约2点30分入土为安。
-
-他自1985年起在回教社会发展理事会（MENDAKI）担任志工，通过回教社会发展理事会补习计划（MTP）辅导年轻人学习，提升马来、回教社群的教育水平。
-
-此外，他曾服务过的组织也包括新加坡马来教师联合会（Kesatuan Guru-Guru Melayu Singapura，简称KGMS）、全国学生军团（National Cadet Corps，简称NCC）和阿尔穆塔金回教堂（Masjid Al-Muttaqin）。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fdesign_untitled_19.png%3Fitok%3D07naAxsI&q=75)
-
-主管回教事务的代部长扎吉哈（左图白衣者）与家人在蔡厝港回教坟场和平墓地（Pusara Aman）送别父亲（右图右二）。（图：新传媒BERITA/Batrisyia Kamal Baharim、Facebook/扎吉哈）
-
-主管回教事务代部长兼国防部高级政务部长扎吉哈的父亲、莫哈末阿末（Mohamad bin Ahmad）在星期四（10日）逝世，享年78岁。 新传媒马来新闻网Berita报道，莫哈末阿末的遗体隔天在巴亚维回教堂（Masjid Ba'alwie）接受殡礼祈祷，接着在同天下午约2点30分入土为安。 莫哈末阿末一生持续在教育和社会工作领域奉献，退休后也不例外。 他自1985年起在回教社会发展理事会（MENDAKI）担任义工，通过回教社会发展理事会补习计划（MTP）辅导年轻人学习，提升马来、回教社群的教育水平。 此外，他曾服务过的组织也包括新加坡马来教师联合会（Kesatuan Guru-Guru Melayu Singapura，简称KGMS）、全国学生军团（National Cadet Corps，简称NCC）和阿尔穆塔金回教堂（Masjid Al-Muttaqin）。
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F202612_zaqy_family_pusara_aman.png%3Fitok%3Dy5gXOPkl&q=75)
-
-主管回教事务的代部长扎吉哈（白衣者）与家人雨中在蔡厝港回教坟场和平墓地（Pusara Aman）送别父亲。（图：新传媒BERITA/Batrisyia Kamal Baharim）
-
-也是马西岭-油池集选区国会议员的扎吉哈星期四在Facebook发布讣闻，表示父亲在回教具深厚教义的Rejab（七月份）伊始时回归真主的怀抱，在众亲的陪伴之下离世。 他说，父亲在过去一年与病魔搏斗，如今离世，令家人万分不舍。 但他很庆幸，父亲自小为他树立了好榜样。 “对很多人来说，他是莫哈末老师（Cikgu Mohamad）。他影响了无数人的生命，并深信终身学习和回馈社会的重要性。” “即使是退休之后，他依旧回馈社区。今天的我还有那想要服务他人的心志都是受他影响。”
-
-扎吉哈在1980年代在美华中学（Mayflower Secondary School）就读期间，也曾参加回教社会发展理事会的补习计划，当时他的父亲正是补习计划的导师之一。 这段经历后来促使扎吉哈追随父亲的脚步，在南洋理工大学求学期间成为回教社会发展理事会的导师。 目前，身为回教社会发展理事会主席的扎吉哈领导着父亲长期服务社群的组织，延续父亲灌输的奉献精神。
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F202612_prayer_zaqy_father.png%3Fitok%3DHzSUFEaN&q=75)
-
-星期五聚礼后，多个马来回教社区代表在巴亚维回教堂为莫哈末阿莫的遗体举行殡礼。（图：新传媒BERITA/Batrisyia Kamal Baharim）
-
-回教社会发展理事会副总裁诺拉斯琳达祖贝博士（Noraslinda Zuber），在安葬仪式结束后在蔡厝港回教坟场和平墓地（Pusara Aman）接受访问时，感谢莫哈末阿末为提升社群教育水平所作的一切贡献。 “他在回教社会发展理事会期间，传授知识，帮助我们的年轻人学习。 “已故者的贡献对回教社会发展理事会和整个社群意义重大。我希望他的一切贡献能激励回教社会发展理事会的年轻义工，也激励所有希望帮助我们社群的人士。” 前往回教堂向已故者致以最后敬意的包括：前主管回教事务部长雅国博士；文化、社区及青年部兼交通部政务部长马炎庆；碧山--大巴窑集选区国会议员安迪（Saktiandi Supaat）；白沙-樟宜集选区国会议员沙礼尔（Sharael Taha），以及东海岸集选区国会议员何礼娜（Hazlina Abdul Halim）。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/a82f801e-e56f-4180-ae6c-d48a3950e63a.jpg?w=1200&ssl=1&quality=75" alt="中国籍男子涉破门行窃 警方一个半小时内迅速破案"></div><p align="center"><em>中国籍男子涉破门行窃 警方一个半小时内迅速破案</em></p>
-
-> 原文出處：[扎吉哈父亲逝世 享年78岁](https://www.8world.com/singapore/acting-minister-muslim-affairs-zaqy-mohamad-pays-tribute-to-father-3368466)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关
-
-*2026-12-13 11:35｜標籤：众筹平台、The Give Collection、善款、单亲爸爸*
-
-摘要：本地44岁单亲爸爸Desmond因健康问题失业，独力抚养两名年幼儿子的故事引起社会关注，并协助本地慈善机构Free Food For All筹得超过24万元善款。
-
-不少网民希望直接帮助这个家庭，众筹平台The Give Collective因此另设独立筹款渠道，目前已有208名善心人士捐款，共筹得超过1万8000元。
-
-平台表示，记录一家三口生活的视频，在两天内吸引超过380万次观看，但突如其来的关注也给他们带来压力。平台为保护幼童隐私已撤下视频，并呼吁公众不要重新上传视频或散播孩子的资料。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_113648.png%3Fitok%3DEwt0UmyC&q=75)
-
-众筹平台The Give Collective为父子一家三口另设独立众筹渠道，让善心人士直接提供经济援助。（图：The Give Collection）
-
-本地一名单亲爸爸因健康问题失业，并独立抚养两名年幼儿子的故事在网上引起关注。截止今天（13日）中午，不少善心人士伸出援手，协助本地慈善机构Free Food For All筹得超过24万元善款，以协助同类有需要家庭。另外，这名父亲也在众筹平台协助下，另设独立的筹款渠道，至今已筹得超过1万8000元。 《8视界新闻网》早前报道 ，44岁的单亲爸爸Desmond因心脏血管阻塞、哮喘和胃酸倒流等健康问题需要频繁赴医就诊，被公司解雇，如今没有工作，连购买食物和日常用品也成了负担。父子三人住在租赁组屋，共睡在一张床。由于屋内没有厨房，Desmond自己隔出一个小空间，充当厨房。他说，尽尽管生活拮据，但两个儿子都十分懂事，想要买东西时都会先问他有没有足够的钱。 众筹平台The Give Collective在社交媒体发布视频记录这个家庭的生活情况，在两天内已吸引超过380万次观看。不过，突如其来的关注也给一家人带来压力。为了保护两名幼童的隐私，众筹平台在同这家人沟通后，决定撤下视频。
-
-The Give Collective昨天在Facebook发文说，视频发布后有不少网民询问如何直接帮助这个家庭。众筹平台和Desmond商讨后，为一家三口另设独立众筹渠道，让善心人士直接提供经济援助。截至今天（13日）中午12点，已有208名善心人士捐款，善款超过1万8500元。 平台表示，Desmond过去从事赛车运动相关行业，曾担任卡丁车经销商和教练。他曾经破产，过后在2019年解除破产身份。后来，他因健康问题频频求医，最终失去工作，导致他难以应付日常生活开销。不过，他始终将孩子放在首位，希望他们能接受良好教育。 平台也呼吁公众尊重这个家庭的意愿，不要重新上传原本有关两名儿子的视频或散播有关他们的信息。 有意帮助这个家庭的公众，可浏览 The Give Collective Campaign 了解详情。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/a82f801e-e56f-4180-ae6c-d48a3950e63a.jpg?w=1200&ssl=1&quality=75" alt="中国籍男子涉破门行窃 警方一个半小时内迅速破案"></div><p align="center"><em>中国籍男子涉破门行窃 警方一个半小时内迅速破案</em></p>
-
-> 原文出處：[单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关](https://www.8world.com/singapore/single-dad-fundraising-charity-exceeds-180k-3368401)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 涉跨境烟霾污染 环境局再向十家本地企业发通知索资料
-
-*2026-12-13 10:28｜標籤：haze、新加坡烟霾、烟霾、跨境烟霾、transboundary haze、跨境烟霾污染法令、烟霾卷土重来*
-
-摘要：疑似涉及印尼林火的十家本地注册企业，疑因没有交出相关文件和资料供我国政府进行跨境烟霾调查，国家环境局相隔近两个月，再次向这些公司发出资料索取通知。
-
-国家环境局10月时援引《跨境烟霾污染法令》，首次向十家在新加坡注册的企业发出通知，要求它们提供相关文件和资料，以调查跨境烟霾问题。到了这个月初，环境局再次向这十家企业发出通知，索取他们还未提供的文件和资料。
-
-根据《跨境烟霾污染法令》，无合理理由而不遵守通知要求，以及妨碍总监履行职责，均属违法行为。可被罚款最高5000元、监禁最长一个月，或两者兼施。环境局强调，将根据《跨境烟霾污染法令》，追究所有造成或加剧新加坡跨境烟霾问题企业的责任。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Ffirefighter_extinguishing_forest_fire_indonesia_20260905_kalimantan_ap_regina_safri.png%3Fitok%3DCUey_0Rx&q=75)
-
-资料画面：印尼消防员今年9月在加里曼丹尝试扑灭林火。（图：美联社/Regina Safri）
-
-疑似涉及印尼林火的十家本地注册企业，疑因未交出相关文件和资料供我国政府进行跨境烟霾调查，国家环境局相隔近两个月，再次向这些公司发出资料索取通知。
-
-《8视界新闻网》今年10月23日报道 ，国家环境局援引《跨境烟霾污染法令》，首次向十家在新加坡注册的企业发出通知，要求它们提供相关文件和资料，以调查跨境烟霾问题。 这十家公司主要从事棕油或林业业务，在印尼拥有土地特许经营权，或有关联企业在当地持有这类土地。 当局当时根据《跨境烟霾污染法令》第10条文首次发出通知，要求这些企业提供资料，交代与新加坡及印尼关联公司的关系、旗下土地特许经营区的位置，以及企业或其印尼关联公司在旱季所采取的防火和灭火措施。 不过，到了这个月初，环境局再次向这十家企业发出通知，索取他们还未提供的文件和资料。 接获通知的企业是：
-
-环境局强调，将根据《跨境烟霾污染法令》，追究所有造成或加剧新加坡跨境烟霾问题企业的责任。 《8视界新闻网》早前报道 ，根据《跨境烟霾污染法令》(THPA)，无合理理由而不遵守通知要求，以及妨碍总监履行职责，均属违法行为。可被罚款最高5000元、监禁最长一个月，或两者兼施。 不过，收到通知并不代表企业已被认定须为烟霾负责。 当局可通过所收集的资料，厘清在新加坡注册的企业与旗下印尼业务之间的关系，以及企业采取了哪些措施，预防和处理特许经营地内的火患。 若企业被认定造成或加剧跨境烟霾污染，每天可被罚款最高10万元，罚款总额以200万元为上限。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F26%2F20261026_indo_haze_firefighter.jpg%3Fitok%3Do62YZmWO&q=75" alt="两家棕榈油公司先后披露 接获环境局进一步调查通知"></div><p align="center"><em>两家棕榈油公司先后披露 接获环境局进一步调查通知</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F26%2F20261026_chinatown_haze.jpg%3Fitok%3DE8eX4g4X&q=75" alt="【一文看懂】因跨境烟霾接环境局通知 十家企业什么来历？"></div><p align="center"><em>【一文看懂】因跨境烟霾接环境局通知 十家企业什么来历？</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Flaw.jpg%3Fitok%3DMZBaXucc&q=75" alt="政府将追查造成烟霾的企业 成立专家小组跨境调查"></div><p align="center"><em>政府将追查造成烟霾的企业 成立专家小组跨境调查</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F04%2F120493.jpg%3Fitok%3D0MNfj99w&q=75" alt="国会提呈跨境烟霾污染法令修正案 涉事企业未定罪也可受商业限制"></div><p align="center"><em>国会提呈跨境烟霾污染法令修正案 涉事企业未定罪也可受商业限制</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/a82f801e-e56f-4180-ae6c-d48a3950e63a.jpg?w=1200&ssl=1&quality=75" alt="中国籍男子涉破门行窃 警方一个半小时内迅速破案"></div><p align="center"><em>中国籍男子涉破门行窃 警方一个半小时内迅速破案</em></p>
-
-> 原文出處：[涉跨境烟霾污染 环境局再向十家本地企业发通知索资料](https://www.8world.com/singapore/nea-issues-fresh-notices-to-10-companies-haze-investigation-3368376)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 涉嫌伪造医疗账单骗取保险赔偿 39岁女子明天被控
-
-*2026-12-13 09:20｜標籤：保险索赔、欺骗、警方、伪造文件*
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F31%2Fistock-1435078862.jpg%3Fitok%3DLizIXSdA&q=75)
-
-The Police will be charging a 39-year-old woman on 14 December 2026 for her involvement in deceiving an insurance company through the submission of forged medical invoices and receipts.
-
-On 8 June 2026, the Police received a report that between 1 March 2019 and 25 February 2026, the woman submitted 15 fraudulent medical insurance claims from five medical providers which amounted to a total of $19,226.57 to an insurance company.
-
-The woman will be charged in court on 14 December 2026 with 15 counts of forgery for the purpose of cheating.
-
-一名女子涉嫌伪造医疗账单和收据，在七年内15次向保险公司提出近2万元的索赔。涉案女子将在明天（14日）被控上法庭。警方今天（13日）早上发表文告说，当局今年6月8日接获报案，指39岁的涉案女子在2019年3月1日到今年2月25日期间，利用五家医疗服务机构的虚假单据，向一家保险公司提出15次保险索赔，涉及总金额达1万9226.57元。调查显示，女子涉嫌伪造医疗账单和收据作为索赔的证明文件，并成功骗取6567.55元的保险赔偿。她将面对15项以欺骗为目的的伪造文件罪名。一旦罪成，可被判监禁最长十年和罚款。警方提醒公众，保险欺诈是严重罪行，有损保险制度的诚信。保险公司和有关当局密切合作，以侦测和调查虚假索赔案例。警方说，任何人如果提出虚假保险索赔、提交虚假或伪造的证明文件，或协助进行这类欺诈活动，都将受到法律制裁。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/a82f801e-e56f-4180-ae6c-d48a3950e63a.jpg?w=1200&ssl=1&quality=75" alt="中国籍男子涉破门行窃 警方一个半小时内迅速破案"></div><p align="center"><em>中国籍男子涉破门行窃 警方一个半小时内迅速破案</em></p>
-
-> 原文出處：[涉嫌伪造医疗账单骗取保险赔偿 39岁女子明天被控](https://www.8world.com/singapore/forgery-for-purpose-of-cheating-an-insurance-company-3368361)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 下周34个小贩中心和巴刹关闭清洗 麦士威和忠忠熟食中心在列
-
-*2026-12-13 07:56｜標籤：小贩中心、hawker centre、清洗、维修*
-
-摘要：全岛34个小贩中心和巴刹将在12月14日至19日期间陆续关闭，进行例常清洗工作。
-
-受影响地点包括麦士威熟食中心、忠忠熟食中心、芽笼士乃巴刹、锦茂巴刹与熟食中心，以及淡滨尼圆巴刹等。
-
-勿洛南路第16座和后港1道第105座小贩中心关闭时间最长，将从12月14日至18日暂停营业，持续时间共五天。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F24%2Fwhatsapp_image_2026-07-24_at_7.52.32_pm_1.jpeg%3Fitok%3Ddqe8sJry&q=75)
-
-全岛未来一个星期（12月14日至20日）多达34个小贩中心和巴刹将陆续关闭进行例常清洗工作。其中，勿洛南路第16座和后港1道第105座小贩中心的关闭时间将持续五天。国家环境局在网站上公布的消息说，当局会定期在小贩中心展开清洗大扫除，以及维修和翻新工程，确保环境卫生。受影响的小贩中心和巴刹包括芽笼士乃巴刹（Geylang Serai Market）、锦茂巴刹与熟食中心(Ghim Moh）、麦士威熟食中心（Maxwell Food Centre）、忠忠熟食中心（Chomp Chomp Food Centre）以及淡滨尼圆巴刹（Tampines Round Market and Food Centre）等。
-
-黄埔通道第91/92座熟食中心/黄埔巴刹
-
-另外，目前因维修和重新粉刷工程而关闭的金文泰西2街第726座巴刹与小贩中心、金吉坊巴刹与熟食中心和直落布兰雅坡巴刹，工程预计分别于这个月27日、13日和31日完成。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/a82f801e-e56f-4180-ae6c-d48a3950e63a.jpg?w=1200&ssl=1&quality=75" alt="中国籍男子涉破门行窃 警方一个半小时内迅速破案"></div><p align="center"><em>中国籍男子涉破门行窃 警方一个半小时内迅速破案</em></p>
-
-> 原文出處：[下周34个小贩中心和巴刹关闭清洗 麦士威和忠忠熟食中心在列](https://www.8world.com/singapore/hawkers-and-markets-closed-for-cleaning-3368331)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 兀兰关卡附近早上一度有车抛锚 出境交通或延误
-
-*2026-12-13 08:15｜標籤：兀兰关卡、Woodlands checkpoint、BKE、breakdown、车子抛锚、武吉知马快速公路、出境、兀兰到新山*
-
-摘要：兀兰关卡附近今天（13日）上午有车辆抛锚，造成一条车道一度受阻，影响出境交通。
-
-移民与关卡局今天上午7点24分在Facebook发布消息，指武吉知马快速公路10B出口之后，在通往兀兰关卡方向的位置有汽车抛锚，占据三条车道的其中一条。
-
-到了上午7点55分，移民与关卡局在Facebook发布更新，指抛锚车子已被移除，所有通往兀兰关卡的出境车道皆能如常通行。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fdesign_untitled_15.png%3Fitok%3DTHqvnCXA&q=75)
-
-兀兰关卡附近今天（13日）上午有车辆抛锚，造成一条车道一度受阻，影响出境交通。（图：陆路交通管理局/Checkpoint.sg）
-
-兀兰关卡附近今天（13日）早上有车辆抛锚，一条车道一度受阻，影响出境交通。 移民与关卡局今天上午7点24分在Facebook发布消息，指武吉知马快速公路10B出口之后，在通往兀兰关卡方向的位置有汽车抛锚，占据三条车道的其中一条。 出境交通因此可能受到影响。 手机应用程序Checkpoint.sg的数据显示，截至上午7点36分，从兀兰关卡通往新山大约需要60到90分钟，从大士关卡往新山则需时约50到75分钟。 到了上午7点55分，移民与关卡局在Facebook发布更新，指抛锚车子已被移除，所有通往兀兰关卡的车道都能如常通行。 当局吁请想要从兀兰关卡出境的旅客通过当局的Facebook页面实时掌握关卡路况消息。
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_083457.png%3Fitok%3DAHLNpJDM&q=75)
-
-同天上午8点38分的交通摄影画面显示，从兀兰立交桥（Woodlands Flyover）通往兀兰关卡的路段通畅。（截图：陆交局OneMotoring网站）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F926872620_10164210471793597_3382845433076549051_n.jpg%3Fitok%3DmE_fssMF&q=75" alt="巴士兀兰通关区抛锚致交通堵塞 通关时间一度超过2小时"></div><p align="center"><em>巴士兀兰通关区抛锚致交通堵塞 通关时间一度超过2小时</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2Fdesign-untitled-10.png%3Fitok%3DKSUpIPYh&q=75" alt="车藏3000多包咀嚼烟草 21岁马国男涉走私被捕"></div><p align="center"><em>车藏3000多包咀嚼烟草 21岁马国男涉走私被捕</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2Fbke-accident.jpg%3Fitok%3DCJV3zzea&q=75" alt="轿车疑为插队车道中急停 摩托车追尾翻覆酿连环撞"></div><p align="center"><em>轿车疑为插队车道中急停 摩托车追尾翻覆酿连环撞</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/a82f801e-e56f-4180-ae6c-d48a3950e63a.jpg?w=1200&ssl=1&quality=75" alt="中国籍男子涉破门行窃 警方一个半小时内迅速破案"></div><p align="center"><em>中国籍男子涉破门行窃 警方一个半小时内迅速破案</em></p>
-
-> 原文出處：[兀兰关卡附近早上一度有车抛锚 出境交通或延误](https://www.8world.com/singapore/traffic-departing-sg-via-woodlands-checkpoint-met-delay-says-ica-3368321)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -776,10 +718,6 @@ The woman will be charged in court on 14 December 2026 with 15 counts of forgery
 
 柔佛新山—新加坡跨境德士协会主席莫哈末苏海米早前指出，不少乘客选择乘搭巴士或非法德士，导致德士司机在新山拉庆德士站等候载客的时间越来越长。他担心，增加配额会进一步延长司机的等候时间。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/a82f801e-e56f-4180-ae6c-d48a3950e63a.jpg?w=1200&ssl=1&quality=75" alt="中国籍男子涉破门行窃 警方一个半小时内迅速破案"></div><p align="center"><em>中国籍男子涉破门行窃 警方一个半小时内迅速破案</em></p>
-
 > 原文出處：[新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务](https://www.8world.com/southeast-asia/malaysia-cross-border-taxi-3368531)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
@@ -798,7 +736,7 @@ The woman will be charged in court on 14 December 2026 with 15 counts of forgery
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_154642.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_154642.png%3Fitok%3Dp3-XcFpi&q=75)
 
 泰国曼谷的空气污染预计加剧，曼谷市政府呼吁政府机构、私人企业和教育机构考虑在明天和后天（14日和15日）安排员工居家办公。
 
@@ -811,10 +749,6 @@ The woman will be charged in court on 14 December 2026 with 15 counts of forgery
 市政府也呼吁公众少开车，尽量乘搭公共交通工具，同时避免进行会产生烟雾和粉尘的活动。
 
 市政府也会继续加强取缔排放黑烟的车辆，并管制建筑工地扬尘，以减少空气污染。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/a82f801e-e56f-4180-ae6c-d48a3950e63a.jpg?w=1200&ssl=1&quality=75" alt="中国籍男子涉破门行窃 警方一个半小时内迅速破案"></div><p align="center"><em>中国籍男子涉破门行窃 警方一个半小时内迅速破案</em></p>
 
 > 原文出處：[泰国曼谷空气污染预计加剧 当局吁明后两天居家办公](https://www.8world.com/southeast-asia/thailand-bangkok-wfh-3368506)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -834,7 +768,7 @@ The woman will be charged in court on 14 December 2026 with 15 counts of forgery
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/934959453_1767890544692505_652798238495026321_n.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F934959453_1767890544692505_652798238495026321_n.jpg%3Fitok%3DamQqqLFQ&q=75)
 
 马来西亚东海岸铁路第一阶段昨天（12日）正式通车。（图：Facebook/Anwar Ibrahim）
 
@@ -864,7 +798,7 @@ The woman will be charged in court on 14 December 2026 with 15 counts of forgery
 
 因此，这条运输路线可能对制药原料、农产品和食品等对运输时间要求较高的货物更具吸引力。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_105741.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_105741.png%3Fitok%3D2RSM2YK1&q=75)
 
 2022年6月23日，马来西亚彭亨州文冬的东海岸铁路（ECRL）云顶隧道。（图：法新社）
 
@@ -908,7 +842,7 @@ The woman will be charged in court on 14 December 2026 with 15 counts of forgery
 
 从业界人士的分析来看，东铁有望改善马国东西海岸之间的物流衔接，并为国际货运提供替代路线，但要动摇新加坡作为国际中转枢纽的地位，并非易事。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2022/02/02/000_9ap4jg.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F02%2F000_9ap4jg.jpg%3Fitok%3DmH5p-_B2&q=75)
 
 丹戎巴葛集装箱码头。（图：法新社/ROSLAN RAHMAN）
 
@@ -925,10 +859,6 @@ The woman will be charged in court on 14 December 2026 with 15 counts of forgery
 随着连接关丹港与巴生港的东铁完整货运通道预计于2028年投入运作，区域货运业者将有更多运输选择。
 
 届时，东铁的实际运费、运输效率及吸引货源的能力，将成为衡量这条铁路能否改变区域货运格局，以及会否对新加坡港口构成竞争压力的重要指标。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/a82f801e-e56f-4180-ae6c-d48a3950e63a.jpg?w=1200&ssl=1&quality=75" alt="中国籍男子涉破门行窃 警方一个半小时内迅速破案"></div><p align="center"><em>中国籍男子涉破门行窃 警方一个半小时内迅速破案</em></p>
 
 > 原文出處：[【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？](https://www.8world.com/southeast-asia/could-malaysia-erl-threaten-singapores-status-as-a-global-shipping-hub-3368396)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -948,7 +878,7 @@ The woman will be charged in court on 14 December 2026 with 15 counts of forgery
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/5d22fe00-f624-4e2b-abf8-61620b66e805.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F5d22fe00-f624-4e2b-abf8-61620b66e805.png%3Fitok%3DjZM4dsL0&q=75)
 
 柔佛州务大臣翁哈菲兹亲自试乘新柔地铁。（图：星洲日报）
 
@@ -961,24 +891,6 @@ The woman will be charged in court on 14 December 2026 with 15 counts of forgery
 代表团在试乘过程中发现，部分细节仍有改善空间，包括增设更清晰的方向指示牌，以及在新山中央车站（JB Sentral）周边行人通道加建遮雨棚，让乘客免受日晒雨淋。
 
 报道指出，两国相关机构保持协调与合作，是确保新柔地铁系统顺利运作的关键。
-
-柔佛州务大臣试乘新柔地铁 建议改善指示牌和遮雨棚
-
-陆兆福：将确保新柔地铁及东铁顺利启用 解决列车服务中断问题
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/loke.jpg?w=1200&ssl=1&quality=75" alt="陆兆福：将确保新柔地铁及东铁顺利启用 解决列车服务中断问题"></div>
-
-新柔地铁通车在即 柔州拟推广平价美食中心
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/jb.jpg?w=1200&ssl=1&quality=75" alt="新柔地铁通车在即 柔州拟推广平价美食中心"></div>
-
-新柔地铁通车在即 跨境巴士业者不怕失客源反看好商机
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/08/bernama.jpg?w=1200&ssl=1&quality=75" alt="新柔地铁通车在即 跨境巴士业者不怕失客源反看好商机"></div>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/a82f801e-e56f-4180-ae6c-d48a3950e63a.jpg?w=1200&ssl=1&quality=75" alt="中国籍男子涉破门行窃 警方一个半小时内迅速破案"></div><p align="center"><em>中国籍男子涉破门行窃 警方一个半小时内迅速破案</em></p>
 
 > 原文出處：[柔佛州务大臣试乘新柔地铁 建议改善指示牌和遮雨棚](https://www.8world.com/southeast-asia/johor-singapore-rapid-transit-system-rts-link-in-final-preparation-stage-3368381)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -998,7 +910,7 @@ The woman will be charged in court on 14 December 2026 with 15 counts of forgery
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/fe32d73c-4241-4509-b1fc-30247f8412a6.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Ffe32d73c-4241-4509-b1fc-30247f8412a6.png%3Fitok%3DNej1hvlC&q=75)
 
 沈女士称已报警，李文彬（右）呼吁警察严正看待此案。（图：星洲日报）
 
@@ -1036,10 +948,6 @@ The woman will be charged in court on 14 December 2026 with 15 counts of forgery
 
 他也怀疑，诈骗集团可能通过马来西亚国民登记局的相关渠道取得受害者家属的照片及个人资料，不过这一说法仍有待当局调查证实。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/a82f801e-e56f-4180-ae6c-d48a3950e63a.jpg?w=1200&ssl=1&quality=75" alt="中国籍男子涉破门行窃 警方一个半小时内迅速破案"></div><p align="center"><em>中国籍男子涉破门行窃 警方一个半小时内迅速破案</em></p>
-
 > 原文出處：[马国单亲妈妈在狮城求职被骗 家人遭恐吓住家被泼漆](https://www.8world.com/southeast-asia/malaysian-single-mother-scammed-while-job-hunting-familys-personal-data-3368371)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
@@ -1058,7 +966,7 @@ The woman will be charged in court on 14 December 2026 with 15 counts of forgery
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/image-c93281a7.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fimage-c93281a7.jpg%3Fitok%3D4XZ2VDmn&q=75)
 
 阿邦佐哈里（中）抵达古晋婆罗洲会展中心，与其他砂盟领袖一同等待官方选举成绩出炉。（图：中国报）
 
@@ -1073,10 +981,6 @@ The woman will be charged in court on 14 December 2026 with 15 counts of forgery
 另外，《东方日报》报道，阿邦佐哈里透露，首相安华致电祝贺砂盟胜选，并表达希望联邦政府同砂州政府继续维持良好关系。
 
 Sarawak state election
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/a82f801e-e56f-4180-ae6c-d48a3950e63a.jpg?w=1200&ssl=1&quality=75" alt="中国籍男子涉破门行窃 警方一个半小时内迅速破案"></div><p align="center"><em>中国籍男子涉破门行窃 警方一个半小时内迅速破案</em></p>
 
 > 原文出處：[砂盟大胜夺77席 阿邦佐哈里承诺继续兑现竞选宣言](https://www.8world.com/southeast-asia/incumbent-gps-cements-sarawak-dominance-with-landslide-state-election-win-3368276)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1096,7 +1000,7 @@ Sarawak state election
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/bangkok_pollution_afp.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fbangkok_pollution_afp.jpg%3Fitok%3DqzBl188A&q=75)
 
 泰国曼谷PM2.5悬浮颗粒浓度数据达到可危害健康水平，全市平均浓度超过安全标准，以巴吞旺区（Pathum Wan）浓度最高。
 
@@ -1111,10 +1015,6 @@ Sarawak state election
 然而，随着白天大气扩散条件改善，PM2.5浓度有望下降。
 
 曼谷市政府建议居民外出时采取预防措施，包括佩戴防护口罩、减少剧烈户外运动，以及密切关注自身健康情况。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/a82f801e-e56f-4180-ae6c-d48a3950e63a.jpg?w=1200&ssl=1&quality=75" alt="中国籍男子涉破门行窃 警方一个半小时内迅速破案"></div><p align="center"><em>中国籍男子涉破门行窃 警方一个半小时内迅速破案</em></p>
 
 > 原文出處：[曼谷空气污染超标 巴吞旺区情况最严重](https://www.8world.com/southeast-asia/thailand-pollution-3368231)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1134,7 +1034,7 @@ Sarawak state election
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t141610z_2011314774_rc276paq9iwi_rtrmadp_3_serbia-blast.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-12t141610z_2011314774_rc276paq9iwi_rtrmadp_3_serbia-blast.jpg%3Fitok%3DaqX3iJb0&q=75)
 
 塞尔维亚首都贝尔格莱德的军工炸药厂发生猛烈爆炸。（图：路透社）
 
@@ -1145,10 +1045,6 @@ Sarawak state election
 看守政府国防部长加希奇（Bratislav Gasic）表示，不排除人为蓄意破坏的可能性。
 
 这座位于巴里奇镇（Baric）的军工炸药厂昨天（12日）凌晨发生连环爆炸，摧毁多栋房屋和建筑物。爆炸产生的火光照亮夜空，震动强度相当于2.8级地震。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/a82f801e-e56f-4180-ae6c-d48a3950e63a.jpg?w=1200&ssl=1&quality=75" alt="中国籍男子涉破门行窃 警方一个半小时内迅速破案"></div><p align="center"><em>中国籍男子涉破门行窃 警方一个半小时内迅速破案</em></p>
 
 > 原文出處：[塞尔维亚军工炸药厂爆炸酿严重死伤 全国哀悼三天](https://www.8world.com/world/serbia-in-mourning-after-deadly-explosion-at-weapons-factory-3368471)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1168,7 +1064,7 @@ Sarawak state election
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg%3Fitok%3Dy2RYwZYI&q=75)
 
 在纽约布鲁克林，数百名民众聚集在事发地铁站外；月台铁柱上插满了鲜花寄托哀思。（图：路透社）
 
@@ -1176,23 +1072,13 @@ Sarawak state election
 
 在纽约布鲁克林，数百名民众聚集在事发地铁站外，梁杰财的亲属及纽约州议员也到场悼念。月台铁柱上插满了鲜花寄托哀思。 现场搭起临时舞台，摆放梁杰财面带微笑的黑白遗照、蜡烛及多个白色花圈。不少民众手持写有“我们都是梁杰财”和“为梁杰财伸张正义”等字眼的标语，也有人在地铁站周围摆放鲜花、照片及食物，表达哀思。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-13t000607z_767394527_rc2l6pa2bcw8_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-13t000607z_767394527_rc2l6pa2bcw8_rtrmadp_3_usa-crime-new-york.jpg%3Fitok%3DHN8JI7Au&q=75)
 
 梁杰财的表弟吴继明（右）到场悼念，呼吁民众团结一致。（图：路透社）
 
 梁杰财的表弟吴继明（Jimmy Wu Jiming）在台上致辞时，以筷子为例，呼吁民众团结一致。 他说：“一根筷子很容易折断，但如果把20根筷子放在一起，就很难折断。” 他也感谢世界各地民众在事发后给予家属的支持，随后含泪献唱 香港歌手林子祥的经典名曲《每一个晚上》 ，表达对梁杰财的思念。 现场民众也合唱《海阔天空》《朋友》等梁杰财生前喜欢的歌曲。 一名到场悼念的女子说，虽然自己只是在新闻报道中认识梁杰财，但如今大家都认识了他。她特地带来面包和水，希望梁杰财在天堂不会挨饿。 傍晚时分，约300名民众陪同梁杰财的亲属，游行至梁杰财离世的医院，并高喊“修改法律”和“我们都是梁杰财”等口号。
 
 在首都华盛顿，数百名民众聚集在华盛顿纪念碑附近，有人高举美国国旗，也有人手持写有“亚裔生命同样重要”及“为梁杰财伸张正义”等字眼的标语。 一名带着父亲及两名年幼孩子出席集会的女子说，自己是移民的后代，父亲也曾在餐馆长时间工作，因此对梁杰财的遭遇特别有感触。 主办方也安排民众默哀42秒，纪念梁杰财42年的人生，以及他生前作为一名厨师辛勤工作的付出。 美国华人联合会全国董事会主席表示，除了为梁杰财伸张正义，主办方更希望保障所有人的安全，并探讨如何从根本上防止类似事件再次发生。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-12t222647z_172923502_rc2l6pay4vhd_rtrmadp_3_usa-crime-new-york.jpg%3Fitok%3Dg54kBcK1&q=75" alt="华裔厨师遇袭身亡 家属获逾1200万美元捐款"></div><p align="center"><em>华裔厨师遇袭身亡 家属获逾1200万美元捐款</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F1212china.jpeg%3Fitok%3DqIWdiSrt&q=75" alt="华裔厨师纽约遇害 美国中餐馆店主买防弹衣护员工"></div><p align="center"><em>华裔厨师纽约遇害 美国中餐馆店主买防弹衣护员工</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/f17b8c68-e852-412d-8b7e-d367824f54f0.png?w=1200&ssl=1&quality=75" alt="纽约13岁少年涉打死华裔厨师 首次表达歉意"></div><p align="center"><em>纽约13岁少年涉打死华裔厨师 首次表达歉意</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/a82f801e-e56f-4180-ae6c-d48a3950e63a.jpg?w=1200&ssl=1&quality=75" alt="中国籍男子涉破门行窃 警方一个半小时内迅速破案"></div><p align="center"><em>中国籍男子涉破门行窃 警方一个半小时内迅速破案</em></p>
 
 > 原文出處：[华裔厨师遇袭不治 美国逾百城市民众集会悼念](https://www.8world.com/world/thousands-gather-across-us-to-demand-justice-for-jacky-liang-3368461)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1212,7 +1098,7 @@ Sarawak state election
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-11t170725z_505507514_rc2t5pag91v9_rtrmadp_3_russia-putin.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-11t170725z_505507514_rc2t5pag91v9_rtrmadp_3_russia-putin.jpg%3Fitok%3D0vpYOQ5E&q=75)
 
 美国总统特朗普表示，俄罗斯总统普京将通过视频连线方式，参加二十国集团领导人峰会。
 
@@ -1223,10 +1109,6 @@ Sarawak state election
 当被问及乌克兰总统泽连斯基会否以线上方式参加峰会，特朗普说，俄罗斯是二十国集团成员国，而乌克兰不是。
 
 不过，美方已邀请多个非成员国，出席峰会。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/a82f801e-e56f-4180-ae6c-d48a3950e63a.jpg?w=1200&ssl=1&quality=75" alt="中国籍男子涉破门行窃 警方一个半小时内迅速破案"></div><p align="center"><em>中国籍男子涉破门行窃 警方一个半小时内迅速破案</em></p>
 
 > 原文出處：[特朗普：普京将通过视频连线出席G20领导人峰会](https://www.8world.com/world/putin-g20-3368451)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1246,7 +1128,7 @@ Sarawak state election
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/ap26346802405413.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fap26346802405413.jpg%3Fitok%3DEW-lF7QD&q=75)
 
 美国副总统万斯指全球主义时代已经结束，并敦促美国企业高管优先聘用国内工人，而不是外国劳工。
 
@@ -1261,10 +1143,6 @@ Sarawak state election
 万斯敦促企业高管在考虑将目光投向海外之前，先将利润重新投资于美国，并招聘和培训美国工人。
 
 他也指出，要实现人工智能带来生产力飞跃的愿景，企业领导人就必须同员工分享相关成果。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/a82f801e-e56f-4180-ae6c-d48a3950e63a.jpg?w=1200&ssl=1&quality=75" alt="中国籍男子涉破门行窃 警方一个半小时内迅速破案"></div><p align="center"><em>中国籍男子涉破门行窃 警方一个半小时内迅速破案</em></p>
 
 > 原文出處：[万斯称全球主义时代已结束 吁美企高管优先聘用本国工人](https://www.8world.com/world/era-of-globalism-is-over-vance-tells-ceos-as-he-warns-of-rising-worker-3368441)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1284,7 +1162,7 @@ Sarawak state election
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/image-92230bc9.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fimage-92230bc9.jpg%3Fitok%3D5FoplXXR&q=75)
 
 悉尼两名年轻男子出席音乐节时，疑似因为吸食过量毒品而丧命。（图：澳洲广播公司)
 
@@ -1301,10 +1179,6 @@ Sarawak state election
 报道也说，新南威尔士州卫生部门发言人表示，当局在Epik音乐节收集并分析了120份毒品样本，其中以摇头丸主要成分MDMA最常见。
 
 警方昨晚（12日）也在音乐节场外展开搜查行动，起获多种毒品，包括MDMA、大麻、可卡因等，并以持有毒品的罪名起诉11人，另有三人因涉嫌供应毒品而被控。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/a82f801e-e56f-4180-ae6c-d48a3950e63a.jpg?w=1200&ssl=1&quality=75" alt="中国籍男子涉破门行窃 警方一个半小时内迅速破案"></div><p align="center"><em>中国籍男子涉破门行窃 警方一个半小时内迅速破案</em></p>
 
 > 原文出處：[悉尼音乐节据报两人疑吸毒过量身亡 另三人命危](https://www.8world.com/world/two-dead-three-fighting-for-life-after-sydney-music-festival-3368436)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1324,7 +1198,7 @@ Sarawak state election
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/32bc7d11-b047-4e47-b506-ced253d33b93.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F32bc7d11-b047-4e47-b506-ced253d33b93.png%3Fitok%3D7vjgs5Ea&q=75)
 
 枪击案后，人们在密尔沃基伊斯兰宣教中心外的抗议活动中相互安慰。(图：美联社）
 
@@ -1354,10 +1228,6 @@ Sarawak state election
 
 美联社取得的一份文件显示，枪手疑因种族仇恨而蓄谋发动袭击。案件仍在调查中。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/a82f801e-e56f-4180-ae6c-d48a3950e63a.jpg?w=1200&ssl=1&quality=75" alt="中国籍男子涉破门行窃 警方一个半小时内迅速破案"></div><p align="center"><em>中国籍男子涉破门行窃 警方一个半小时内迅速破案</em></p>
-
 > 原文出處：[美国回教堂发生枪击事件 21岁志愿保安舍身救人身亡](https://www.8world.com/world/milwaukee-mosque-leaders-praise-sacrifice-of-man-killed-by-gunman-saying-3368416)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
@@ -1376,7 +1246,7 @@ Sarawak state election
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t112010z_95139585_rc2henav4llh_rtrmadp_3_belgium-government-de-wever.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-12t112010z_95139585_rc2henav4llh_rtrmadp_3_belgium-government-de-wever.jpg%3Fitok%3DAFMa9cny&q=75)
 
 比利时执政联盟就削减开支的财政预算谈判失败，比利时首相德韦弗（Bart De Wever）请辞，并获得国王接纳，令当地政局陷入不明朗。
 
@@ -1387,10 +1257,6 @@ Sarawak state election
 不过，联合政府的内部意见分歧，各方始终无法达成协议。
 
 德韦弗在上个月初也曾因为联合政府未能就新预算达成协议，而提出辞职，但被国王拒绝。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/a82f801e-e56f-4180-ae6c-d48a3950e63a.jpg?w=1200&ssl=1&quality=75" alt="中国籍男子涉破门行窃 警方一个半小时内迅速破案"></div><p align="center"><em>中国籍男子涉破门行窃 警方一个半小时内迅速破案</em></p>
 
 > 原文出處：[比利时执政联盟预算谈判破裂 首相德韦弗请辞获准](https://www.8world.com/world/belgiums-prime-minister-resigns-after-failed-budget-negotiations-3368391)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1410,7 +1276,7 @@ Sarawak state election
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t222647z_172923502_rc2l6pay4vhd_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-12t222647z_172923502_rc2l6pay4vhd_rtrmadp_3_usa-crime-new-york.jpg%3Fitok%3DGc_DfZUc&q=75)
 
 民众在纽约曼哈顿参加悼念活动，缅怀在地铁站遇袭身亡的42岁华裔厨师梁杰财。（图：路透社）
 
@@ -1423,22 +1289,6 @@ Sarawak state election
 GoFundMe告诉《华盛顿邮报》，这项筹款活动是平台历来筹款额最高的十个项目之一。
 
 另一方面，美国多座城市昨天（12日）举行了示威集会，要求为梁杰财讨回公道，并呼吁终止针对亚裔的歧视。
-
-Chinese chef subway murder
-
-华裔厨师遇袭身亡 家属获逾1200万美元捐款
-
-华裔厨师纽约遇害 美国中餐馆店主买防弹衣护员工
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/1212china.jpeg?w=1200&ssl=1&quality=75" alt="华裔厨师纽约遇害 美国中餐馆店主买防弹衣护员工"></div>
-
-纽约13岁少年涉打死华裔厨师 首次表达歉意
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/f17b8c68-e852-412d-8b7e-d367824f54f0.png?w=1200&ssl=1&quality=75" alt="纽约13岁少年涉打死华裔厨师 首次表达歉意"></div>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/a82f801e-e56f-4180-ae6c-d48a3950e63a.jpg?w=1200&ssl=1&quality=75" alt="中国籍男子涉破门行窃 警方一个半小时内迅速破案"></div><p align="center"><em>中国籍男子涉破门行窃 警方一个半小时内迅速破案</em></p>
 
 > 原文出處：[华裔厨师遇袭身亡 家属获逾1200万美元捐款](https://www.8world.com/world/fundraiser-for-family-of-chinese-chef-killed-on-nyc-subway-tops-us12-3368366)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1460,7 +1310,7 @@ Chinese chef subway murder
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/ap26347030795150.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fap26347030795150.jpg%3Fitok%3DnoRR3yXh&q=75)
 
 加拿大总理卡尼和印度总理莫迪。（图：美联社/加新社）
 
@@ -1480,10 +1330,6 @@ Chinese chef subway murder
 
 农产品、关键矿产及能源是双方重点合作的领域。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/a82f801e-e56f-4180-ae6c-d48a3950e63a.jpg?w=1200&ssl=1&quality=75" alt="中国籍男子涉破门行窃 警方一个半小时内迅速破案"></div><p align="center"><em>中国籍男子涉破门行窃 警方一个半小时内迅速破案</em></p>
-
 > 原文出處：[加拿大印度完成自贸协定谈判 逾95%贸易将下调或取消关税](https://www.8world.com/world/canada-india-agree-to-slash-or-eliminate-most-tariffs-carney-3368346)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
@@ -1502,7 +1348,7 @@ Chinese chef subway murder
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_085305.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_085305.png%3Fitok%3DW4b-AJ0_&q=75)
 
 根据航班追踪网站Flightradar24的资料，这趟SQ323航班于阿姆斯特丹当地时间星期五（11日）上午10点46分起飞。（图：Flightradar24）
 
@@ -1520,53 +1366,7 @@ Chinese chef subway murder
 
 新航发言人回复《8视界新闻网》询问时证实，这趟航班因客舱内发现烟雾而改道伊斯坦布尔，客机安全降落，所有乘客正常下机。 发言人说，新航对事件给受影响乘客造成的不便深表歉意，并表示已定时向乘客提供最新消息及必要的援助，包括茶点和酒店住宿，同时为有需要的乘客重新安排后续行程。 有关航班随后更改航班编号为SQ9391，于伊斯坦布尔当地时间昨天（12日）中午12点30分起飞，并于本地时间今天（13日）凌晨3点03分抵达我国。 新航正在调查客舱出现烟雾的原因，并强调乘客和员工的安全是公司的首要考量。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/a82f801e-e56f-4180-ae6c-d48a3950e63a.jpg?w=1200&ssl=1&quality=75" alt="中国籍男子涉破门行窃 警方一个半小时内迅速破案"></div><p align="center"><em>中国籍男子涉破门行窃 警方一个半小时内迅速破案</em></p>
-
 > 原文出處：[疑厨房咖啡机冒烟 新航客机紧急改道降落伊斯坦布尔](https://www.8world.com/world/singapore-airlines-plane-diverted-emergency-landing-in-istanbul-3368336)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 内坦亚胡支持者集会反对新政府 16人被捕
-
-*2026-12-13 08:25｜標籤：以色列、反政府示威、逮捕、Israel Protest*
-
-摘要：以色列前总理内坦亚胡号召支持者在特拉维夫举行集会，反对新任总理艾森科特领导的政府，并表示将继续领导支持者。
-
-数百名示威者封锁主要公路，部分人与警方发生冲突。警方出动水炮驱散人群，逮捕16人，另有四名警员受伤。
-
-与此同时，另一批民众也在附近的人质广场举行集会，庆祝内坦亚胡领导的政府下台。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t233028z_1438282276_rc2l6pa5qahr_rtrmadp_3_israel-politics-netanyahu-rally.jpg?w=1200&ssl=1&quality=75)
-
-部分示威者同警方发生冲突被逮捕。（图：路透社）
-
-以色列新任总理艾森科特领导的政府上台后，前总理内坦亚胡号召支持者举行集会，反对新政府。部分示威者同警方发生冲突，16人被逮捕。
-
-《法新社》报道，内坦亚胡号召支持者昨天（12日）到特拉维夫的卡普兰街，举行集会。这个地点具有特殊象征意义，因为2023年，以色列民众曾在这里爆发历来规模最大的反政府示威之一，抗议内坦亚胡削弱司法独立性的改革计划。
-
-内坦亚胡通过视频告诉支持者，会继续与他们站在一起，并继续领导他们。
-
-数百名示威者封锁了一条主要公路。极右翼的前国家安全部长本格维尔（Itamar Ben Gvir）也加入示威行列。警方则出动水炮，驱散示威者。
-
-法新社拍摄的画面显示，部分示威者与警方发生冲突。
-
-警方表示，因现场发生暴力骚乱、有人投掷石块及袭击警员，当局逮捕了16人。
-
-此外，有四名警员在冲突中受伤，需要接受治疗。
-
-与此同时，在附近的人质广场（Hostages Square），另一批民众挥舞以色列国旗，并举着标语，庆祝内坦亚胡领导的极右翼政府下台。现场播放着流行音乐，一些集会者敲打鼓乐，并通过扩音器高喊口号。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/a82f801e-e56f-4180-ae6c-d48a3950e63a.jpg?w=1200&ssl=1&quality=75" alt="中国籍男子涉破门行窃 警方一个半小时内迅速破案"></div><p align="center"><em>中国籍男子涉破门行窃 警方一个半小时内迅速破案</em></p>
-
-> 原文出處：[内坦亚胡支持者集会反对新政府 16人被捕](https://www.8world.com/world/protest-against-israels-new-government-leads-to-arrests-3368316)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1576,15 +1376,11 @@ Chinese chef subway murder
 
 英格兰超级足球联赛消息：曼彻斯特市队以3比3，踢和切尔西。利物浦和利兹联队互交白卷。富勒姆以0比2，不敌布伦特福德。伊普斯维奇以0比3，败给纽卡斯尔。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t200004z_365694144_up1emcc1hdjn1_rtrmadp_3_soccer-england-mci-che.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-12t200004z_365694144_up1emcc1hdjn1_rtrmadp_3_soccer-england-mci-che.jpg%3Fitok%3DLl5GZ-mb&q=75)
 
 曼彻斯特市队以3比3，踢和切尔西。（图：路透社）
 
 English Premier League
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/a82f801e-e56f-4180-ae6c-d48a3950e63a.jpg?w=1200&ssl=1&quality=75" alt="中国籍男子涉破门行窃 警方一个半小时内迅速破案"></div><p align="center"><em>中国籍男子涉破门行窃 警方一个半小时内迅速破案</em></p>
 
 > 原文出處：[英超：曼市以3比3踢和切尔西](https://www.8world.com/sports/english-premier-league-3368446)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1604,7 +1400,7 @@ English Premier League
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/soh_wooi_yik_xingzhouribao.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fsoh_wooi_yik_xingzhouribao.png%3Fitok%3DvVF4qqFK&q=75)
 
 苏伟译在今天（12日）的新闻发布会上宣布退役。（图：星洲日报）
 
@@ -1626,10 +1422,6 @@ English Premier League
 
 另外，马来西亚羽毛球总会长扎富睿也呼吁外界尊重苏伟译的隐私，避免过多追问细节。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/a82f801e-e56f-4180-ae6c-d48a3950e63a.jpg?w=1200&ssl=1&quality=75" alt="中国籍男子涉破门行窃 警方一个半小时内迅速破案"></div><p align="center"><em>中国籍男子涉破门行窃 警方一个半小时内迅速破案</em></p>
-
 > 原文出處：[遗憾未实现奥运金牌梦 马国羽球名将苏伟译宣布退役](https://www.8world.com/sports/soh-wooi-yik-retire-from-badminton-3368266)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
@@ -1648,15 +1440,11 @@ English Premier League
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/2026-12-10t204517z_1587279961_up1emca1lngmq_rtrmadp_3_soccer-europa-bou-plz.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-10t204517z_1587279961_up1emca1lngmq_rtrmadp_3_soccer-europa-bou-plz.jpg%3Fitok%3DKaBQESjG&q=75)
 
 英格兰伯恩茅斯在第六轮比赛中爆冷，以2比3败给捷克比尔森胜利队，终结五连胜，从积分榜榜首滑落到第四位。（图：路透社）
 
 欧洲杯足球联赛消息：英格兰伯恩茅斯在第六轮比赛中爆冷，以2比3败给捷克比尔森胜利队，终结五连胜，从积分榜榜首滑落到第四位。客场作战的意大利尤文图斯则以5比1，狂胜以色列贝尔谢巴工人队，跃升榜首。德国莱沃库森以4比0，气走土耳其贝西克塔斯。葡萄牙本菲卡以6比1，轻取希腊OFI克里特。意大利体育米兰以3比0，击败英格兰桑德兰。比利时安德莱赫特以1比4，不敌德国霍芬海姆。波兰比亚韦斯托克雅盖隆队以2比2，同英格兰水晶宫打成平手。法国马赛也以1比1，同西班牙塞尔塔握手言和。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/a82f801e-e56f-4180-ae6c-d48a3950e63a.jpg?w=1200&ssl=1&quality=75" alt="中国籍男子涉破门行窃 警方一个半小时内迅速破案"></div><p align="center"><em>中国籍男子涉破门行窃 警方一个半小时内迅速破案</em></p>
 
 > 原文出處：[欧联：伯恩茅斯2比3爆冷负比尔森胜利 五连胜终结跌至第四](https://www.8world.com/sports/europa-league-bournemouth-3366686)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1678,17 +1466,13 @@ English Premier League
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/screenshot_2026-12-10_232022.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fscreenshot_2026-12-10_232022.png%3Fitok%3D7qR8AYOB&q=75)
 
 男子单打B组印度的叻斯亚·森在先失一局的情况下，以18比21、21比19、21比13逆转战胜丹麦的安东森，取得二连胜，如无意外，可顺利晋级四强。
 
 泰国羽坛一哥昆拉武特以21比16、21比19，直落两局战胜法国的拉尼耶，和拉尼耶同样是一胜一负，能否晋级，还要看明天最后一场小组赛的战果。安东森两战皆负，基本上已经无望出线。
 
 女子单打方面，赛会头号种子、日本的山口茜以21比17、21比12，直落两局战胜印度的前世界冠军辛德胡，和同样取得二连胜的中国选手陈雨菲一起提前出线，两人明天将争夺小组盟主资格。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/a82f801e-e56f-4180-ae6c-d48a3950e63a.jpg?w=1200&ssl=1&quality=75" alt="中国籍男子涉破门行窃 警方一个半小时内迅速破案"></div><p align="center"><em>中国籍男子涉破门行窃 警方一个半小时内迅速破案</em></p>
 
 > 原文出處：[羽联年终总决赛：印度叻斯亚·森逆转击败安东森 有望晋级四强](https://www.8world.com/sports/bwf-world-tour-finals-lakshya-sen-3366636)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1710,7 +1494,7 @@ A组陈雨菲同样二连胜；王祉怡10日击败拉查诺，保住出线希�
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/screenshot_2026-12-10_173431.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fscreenshot_2026-12-10_173431.png%3Fitok%3DPsUsZTNQ&q=75)
 
 女子单打B组世界排名第一的韩国好手安洗莹在第二场小组赛中，在先输掉一局的情况下，以16比21、21比19、21比3逆转战胜日本新秀宫崎友花，取得二连胜，晋级四强形势大好。
 
@@ -1722,10 +1506,6 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 男子单打方面，印度尼西亚的法尔汉以21比12、21比16，直落两局打败中华台北的周天成，两人同样是二战一胜一负。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/a82f801e-e56f-4180-ae6c-d48a3950e63a.jpg?w=1200&ssl=1&quality=75" alt="中国籍男子涉破门行窃 警方一个半小时内迅速破案"></div><p align="center"><em>中国籍男子涉破门行窃 警方一个半小时内迅速破案</em></p>
-
 > 原文出處：[羽联年终总决赛：安洗莹豪取赛季57连胜 陈雨菲取得小组赛二连胜](https://www.8world.com/sports/bwf-world-tour-finals-3366301)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
@@ -1734,15 +1514,11 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 *2026-12-10 06:41｜標籤：欧洲冠军杯足球联赛、足球*
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/real_madrid_at_champions_afp.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Freal_madrid_at_champions_afp.jpg%3Fitok%3DdoFHlAQ_&q=75)
 
 西班牙皇家马德里队在第六轮比赛中，以4比2击败英格兰阿申纳队。（图：法新社）
 
 欧洲冠军杯足球联赛消息：客场作战的西班牙皇家马德里队在第六轮比赛中，以4比2击败英格兰阿申纳队，在积分榜上超越西班牙另一支球队巴塞罗那队，提前报到16强。斯洛伐克斯洛万布拉迪斯拉发以0比3，惨败给乌克兰顿涅茨克矿工队。西班牙贝迪斯和意大利科莫互交白卷。德国多特蒙德以2比1，险胜意大利国际米兰。奥地利林茨队以2比2，踢和土耳其费内尔巴赫切。法国朗斯队以4比0，轻取挪威博德闪耀队。英格兰利物浦以1比2，败给葡萄牙波尔图。荷兰艾恩德霍芬以1比1，逼和西班牙马德里竞技队。德国斯图加特以0比1，不敌法国里尔。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/a82f801e-e56f-4180-ae6c-d48a3950e63a.jpg?w=1200&ssl=1&quality=75" alt="中国籍男子涉破门行窃 警方一个半小时内迅速破案"></div><p align="center"><em>中国籍男子涉破门行窃 警方一个半小时内迅速破案</em></p>
 
 > 原文出處：[欧冠：西班牙皇家马德里队提前报到16强](https://www.8world.com/sports/champions-3365761)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1752,13 +1528,9 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 *2026-12-10 06:33｜標籤：西甲、LaLiga*
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/01/14/istock-1417647975.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F14%2Fistock-1417647975.jpg%3Fitok%3Dz59WaTI0&q=75)
 
 西班牙甲组足球联赛消息：巴列卡诺以0比5，惨败给毕尔巴鄂。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/a82f801e-e56f-4180-ae6c-d48a3950e63a.jpg?w=1200&ssl=1&quality=75" alt="中国籍男子涉破门行窃 警方一个半小时内迅速破案"></div><p align="center"><em>中国籍男子涉破门行窃 警方一个半小时内迅速破案</em></p>
 
 > 原文出處：[西甲： 巴列卡诺惨败毕尔巴鄂](https://www.8world.com/sports/laliga-3365756)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1780,7 +1552,7 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/12/2025-10-12_20h10_24.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F12%2F2025-10-12_20h10_24.png%3Fitok%3DhZsk3tFO&q=75)
 
 男子单打头号种子的法国选手克里斯托·波波夫在第一场小组赛中出师不利，经过三局比赛后，以21比10、16比21、13比21，遭中华台北老将周天成逆转。
 
@@ -1791,10 +1563,6 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 中国选手陈雨菲以21比19、21比18，力挫印度的辛德胡。另一名中国球员王祉怡则以17比21、18比21，败给日本新秀宫崎友花。
 
 BWF World Tour Finals
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/a82f801e-e56f-4180-ae6c-d48a3950e63a.jpg?w=1200&ssl=1&quality=75" alt="中国籍男子涉破门行窃 警方一个半小时内迅速破案"></div><p align="center"><em>中国籍男子涉破门行窃 警方一个半小时内迅速破案</em></p>
 
 > 原文出處：[羽联年终总决赛：周天成逆转击败男单头号种子波波夫](https://www.8world.com/sports/bwf-world-tour-finals-3365591)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1816,7 +1584,7 @@ BWF World Tour Finals
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/2026-12-08t220519z_1210742366_up1emc81pcus3_rtrmadp_3_soccer-champions-bar-mci.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F2026-12-08t220519z_1210742366_up1emc81pcus3_rtrmadp_3_soccer-champions-bar-mci.jpg%3Fitok%3DH4KW3b7n&q=75)
 
 积分榜领头羊西班牙巴塞罗那队在第六轮比赛中，以2比1击败英格兰曼彻斯特市，继续暂居榜首。（图：路透社）
 
@@ -1831,10 +1599,6 @@ BWF World Tour Finals
 西班牙比利亚雷亚尔以4比2，战胜阿塞拜疆萨巴赫。
 
 UEFA Champions League
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/a82f801e-e56f-4180-ae6c-d48a3950e63a.jpg?w=1200&ssl=1&quality=75" alt="中国籍男子涉破门行窃 警方一个半小时内迅速破案"></div><p align="center"><em>中国籍男子涉破门行窃 警方一个半小时内迅速破案</em></p>
 
 > 原文出處：[欧冠：巴塞罗那力挫曼城继续领跑 拜仁不敌布拉格斯拉维亚](https://www.8world.com/sports/champions-3363966)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1856,7 +1620,7 @@ UEFA Champions League
 
 ---
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/s--5KOUp8ZU--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/07/13/w_11.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--5KOUp8ZU--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F07%2F13%2Fw_11.jpg%3Fitok%3DKOH6CA3o&q=75)
 
 国际足球联合会主席因凡蒂诺。（图：路透社/Dylan Martinez）
 
@@ -1870,10 +1634,6 @@ UEFA Champions League
 
 因凡蒂诺早前曾提出允许私人资本投资 世界杯 足球赛的计划，但有关方案最终搁置，并引发强烈批评。尽管面对争议，因凡蒂诺仍获得不少足协支持。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/a82f801e-e56f-4180-ae6c-d48a3950e63a.jpg?w=1200&ssl=1&quality=75" alt="中国籍男子涉破门行窃 警方一个半小时内迅速破案"></div><p align="center"><em>中国籍男子涉破门行窃 警方一个半小时内迅速破案</em></p>
-
 > 原文出處：[东亚足联十成员中八个表态 支持国际足联主席因凡蒂诺寻求连任](https://www.8world.com/sports/china-north-korea-back-infantino-for-re-election-as-fifa-boss-3363596)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
@@ -1884,13 +1644,9 @@ UEFA Champions League
 
 意大利甲组足球联赛消息：威尼斯以2比1，击败萨索洛。菲奥伦蒂那以3比1，击退卡利亚里。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/08/ap26341737028951.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fap26341737028951.jpg%3Fitok%3DBNnQOt__&q=75)
 
 菲奥伦蒂那队球员希门尼斯（Alex Jimenez）在对垒卡利亚里队的比赛中带球前进。照片摄于12月7日。（图：美联社）
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/a82f801e-e56f-4180-ae6c-d48a3950e63a.jpg?w=1200&ssl=1&quality=75" alt="中国籍男子涉破门行窃 警方一个半小时内迅速破案"></div><p align="center"><em>中国籍男子涉破门行窃 警方一个半小时内迅速破案</em></p>
 
 > 原文出處：[意甲：菲奥伦蒂那击退卡利亚里](https://www.8world.com/sports/serie-a-3363276)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1902,11 +1658,7 @@ UEFA Champions League
 
 西班牙甲组足球联赛消息：塞维利亚以6比1，轻取马拉加。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/01/14/istock-1417647975.jpg?w=1200&ssl=1&quality=75)
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/whatsapp_image_2026-12-13_at_11.57.28.jpeg?w=1200&ssl=1&quality=75" alt="黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论"></div><p align="center"><em>黄总理应邀出席G20峰会 参与创新与新兴科技议题讨论</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/a82f801e-e56f-4180-ae6c-d48a3950e63a.jpg?w=1200&ssl=1&quality=75" alt="中国籍男子涉破门行窃 警方一个半小时内迅速破案"></div><p align="center"><em>中国籍男子涉破门行窃 警方一个半小时内迅速破案</em></p>
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F14%2Fistock-1417647975.jpg%3Fitok%3Dz59WaTI0&q=75)
 
 > 原文出處：[西甲：塞维利亚轻取马拉加](https://www.8world.com/sports/laliga-3363266)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1926,12 +1678,6 @@ UEFA Champions League
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ent_jeremy-fok-1.jpg?w=1200&ssl=1&quality=75" alt="一场婚宴两个喜讯！霍启山完婚 霍启仁同场报喜：老婆预产期3月尾"></div><p align="center"><em>一场婚宴两个喜讯！霍启山完婚 霍启仁同场报喜：老婆预产期3月尾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ent_taylor-swift-and-travis-kelce-2.jpg?w=1200&ssl=1&quality=75" alt="Taylor Swift新婚5个月爆怀孕？ 球星老公Travis Kelce一句“太真实了！！！”引遐想"></div><p align="center"><em>Taylor Swift新婚5个月爆怀孕？ 球星老公Travis Kelce一句“太真实了！！！”引遐想</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ent_punch-1.jpg?w=1200&ssl=1&quality=75" alt="日本小猴Punch病逝 园方还原最后抢救过程：饲育员替它暖身、在耳边哭喊“加油”"></div><p align="center"><em>日本小猴Punch病逝 园方还原最后抢救过程：饲育员替它暖身、在耳边哭喊“加油”</em></p>
-
 （综合讯）霍家这一天，喜事不止一桩。霍英东集团副主席、香港足球总会主席霍启山昨天（12日）与29岁俄蒙混血女星娜然，在香港湾仔君悦酒店 举行私人结婚酒会 。婚宴结束后，霍家三公子霍启仁陪同步履稳健、大腹便便的泰籍太太Namfon现身酒店大堂，大方让传媒拍照，还亲口证实太太预产期在2027年3月尾，一场婚宴，两个喜讯。
 
 婚宴结束后，霍启仁与怀孕多月的Namfon双双步出会场，站定让现场守候的传媒拍照。Namfon已明显腹大便便，但手脚依然纤幼，精神相当不错，霍启仁则全程在旁细心护航，尽显体贴。当在场记者纷纷上前恭喜即将荣升人父的霍启仁时，他随即展露灿烂笑容并礼貌回应：“Thank you”。
@@ -1940,25 +1686,13 @@ UEFA Champions League
 
 现年38岁的霍启仁与泰国建筑师太太Namfon拍拖多年，感情稳定，2025年二人在云南玉龙雪山举行浪漫婚礼，正式结为夫妇。婚后二人积极造人，如今成功怀上爱情结晶品，预产期更落在明年3月底。适逢二哥霍启山大婚，霍家在短短数月内连环迎来喜事，可谓喜上加喜。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/20261212_ent_na-ran-eric-fok_01.jpg?w=1200&ssl=1&quality=75" alt="霍启山、娜然香港大婚！霍启刚盛装到贺"></div><p align="center"><em>霍启山、娜然香港大婚！霍启刚盛装到贺</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F20261212_ent_na-ran-eric-fok_01.jpg%3Fitok%3DyEfpbOpB&q=75" alt="霍启山、娜然香港大婚！霍启刚盛装到贺"></div><p align="center"><em>霍启山、娜然香港大婚！霍启刚盛装到贺</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/29/20261129_ent_eric-fok-narana-erdyneeva-1.jpg?w=1200&ssl=1&quality=75" alt="霍启山获颁铜紫荆星章 晒全家福、娜然合照放闪，正式公开恋情登热搜"></div><p align="center"><em>霍启山获颁铜紫荆星章 晒全家福、娜然合照放闪，正式公开恋情登热搜</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F29%2F20261129_ent_eric-fok-narana-erdyneeva-1.jpg%3Fitok%3D_J945Myp&q=75" alt="霍启山获颁铜紫荆星章 晒全家福、娜然合照放闪，正式公开恋情登热搜"></div><p align="center"><em>霍启山获颁铜紫荆星章 晒全家福、娜然合照放闪，正式公开恋情登热搜</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/11/20261111_ent_naranaerdyneeva_ericfok.jpg?w=1200&ssl=1&quality=75" alt="霍启山、娜然喜帖曝光，12月12日香港办婚宴"></div><p align="center"><em>霍启山、娜然喜帖曝光，12月12日香港办婚宴</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F11%2F20261111_ent_naranaerdyneeva_ericfok.jpg%3Fitok%3D7icOdhsR&q=75" alt="霍启山、娜然喜帖曝光，12月12日香港办婚宴"></div><p align="center"><em>霍启山、娜然喜帖曝光，12月12日香港办婚宴</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/18/20260618_ent_narana-erdyneeva-eric-fok-1.jpg?w=1200&ssl=1&quality=75" alt="《封神》娜然爆嫁相差14岁霍启山，传海南办婚礼！曾陪霍震霆庆80大寿"></div><p align="center"><em>《封神》娜然爆嫁相差14岁霍启山，传海南办婚礼！曾陪霍震霆庆80大寿</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796979030-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ls_GOD_vod"></div><p align="center"><em>20261211_ls_GOD_vod</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796977256-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01"></div><p align="center"><em>20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796976058-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_localcitybuzz_google_search_2026"></div><p align="center"><em>20261211_LS_localcitybuzz_google_search_2026</em></p>
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F18%2F20260618_ent_narana-erdyneeva-eric-fok-1.jpg%3Fitok%3DhVcVjwXU&q=75" alt="《封神》娜然爆嫁相差14岁霍启山，传海南办婚礼！曾陪霍震霆庆80大寿"></div><p align="center"><em>《封神》娜然爆嫁相差14岁霍启山，传海南办婚礼！曾陪霍震霆庆80大寿</em></p>
 
 ---
 
@@ -1966,7 +1700,7 @@ UEFA Champions League
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
@@ -1990,12 +1724,6 @@ Max Strus在“Section Podcast”分享包厢趣事，称Taylor Swift刚好坐�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ent_jeremy-fok-1.jpg?w=1200&ssl=1&quality=75" alt="一场婚宴两个喜讯！霍启山完婚 霍启仁同场报喜：老婆预产期3月尾"></div><p align="center"><em>一场婚宴两个喜讯！霍启山完婚 霍启仁同场报喜：老婆预产期3月尾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ent_taylor-swift-and-travis-kelce-2.jpg?w=1200&ssl=1&quality=75" alt="Taylor Swift新婚5个月爆怀孕？ 球星老公Travis Kelce一句“太真实了！！！”引遐想"></div><p align="center"><em>Taylor Swift新婚5个月爆怀孕？ 球星老公Travis Kelce一句“太真实了！！！”引遐想</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ent_punch-1.jpg?w=1200&ssl=1&quality=75" alt="日本小猴Punch病逝 园方还原最后抢救过程：饲育员替它暖身、在耳边哭喊“加油”"></div><p align="center"><em>日本小猴Punch病逝 园方还原最后抢救过程：饲育员替它暖身、在耳边哭喊“加油”</em></p>
-
 （综合讯）美国流行天后Taylor Swift今年7月3日才在纽约麦迪逊广场花园与美式足球球星Travis Kelce 举行世纪婚礼 ，结婚约5个月， 怀孕传闻却已经烧了好几轮 ，她本人至今未出面回应。而这回，火苗是从一场球赛的贵宾包厢里烧出来的。
 
 本月3日，Taylor Swift现身洛杉矶SoFi体育场，看堪萨斯城酋长队对战洛杉矶公羊队。当天她穿白色酋长队毛衣，搭配招牌红唇，与好友、好莱坞女星Dakota Johnson，以及据传正与Dakota Johnson交往的饶舌歌手MGK一同坐在贵宾包厢内。画面曝光后，网友纷纷猜测她是否怀孕了。
@@ -2004,27 +1732,7 @@ NBA球星Max Strus 10日登上Podcast节目“Section Podcast”，主持人提�
 
 这段节目视频随后被分享到IG，结果Travis Kelce本人现身留言：“太真实了！！！”还附上4个哭笑不得及3个举手表情符号，但并未直接回应老婆的怀孕传闻。事实上，Taylor Swift本月2日出席“The Hollywood Reporter”于比佛利山庄举办的女性娱乐盛会时，就因当天的外型引发网友揣测。近日她又现身美国影艺学院与香奈儿（Chanel）共同举办的女性午宴，打扮同样掀起热议。
 
-![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ent_taylor-swift-and-travis-kelce-1.jpg?w=1200&ssl=1&quality=75)
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796979030-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ls_GOD_vod"></div><p align="center"><em>20261211_ls_GOD_vod</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796977256-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01"></div><p align="center"><em>20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796976058-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_LS_localcitybuzz_google_search_2026"></div><p align="center"><em>20261211_LS_localcitybuzz_google_search_2026</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/1796967651-image.jpg?w=1200&ssl=1&quality=75" alt="20261211_ent_jichangwook_aaa_voicecrack"></div><p align="center"><em>20261211_ent_jichangwook_aaa_voicecrack</em></p>
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75)
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/20261211_ls_ikea-christmas-vinterland_market2.jpg?w=1200&ssl=1&quality=75" alt="IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞"></div><p align="center"><em>IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_christmas_2026_buffet_listicle.gif?w=1200&ssl=1&quality=75" alt="佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！"></div><p align="center"><em>佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_prada-caffe-louisa-lim_01.jpg?w=1200&ssl=1&quality=75" alt="意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品"></div><p align="center"><em>意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品</em></p>
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ent_taylor-swift-and-travis-kelce-1.jpg%3Fitok%3DciM3rx41&q=75)
 
 ---
 

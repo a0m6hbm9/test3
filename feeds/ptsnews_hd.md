@@ -1,3 +1,41 @@
+### 一週大事梁傑財身亡引發抗議潮 雲林花蓮驗票結果出爐（2026.12.07-12.13） ｜ 公視新聞 PNN
+
+*2026-12-13 17:04｜更新：2026-12-13 19:04*
+
+《公視新聞網》為您精選一週國內外大事，關注焦點包括：梁傑財身亡引發抗議潮、雲林花蓮驗票結果出爐、中國仲介誘國人赴中辦身分證、2027年教召改1年1召、內政部擬修《政治獻金法》、以色列新總理艾森科特上任。
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304768%2Fconversions%2FjwVPHJemtkhGhmtHfCjVrhVLa9vMGcfSsnAuGNmf-cover_lg.webp&q=75)
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304762%2Fconversions%2F01M9QABK4063QCYM2X4X35DRBW-webp.webp&q=75" alt="（圖／募款平台GoFundMe ）"></div><p align="center"><em>（圖／募款平台GoFundMe ）</em></p>
+
+紐約華裔廚師梁傑財在11月底搭地鐵返家途中，遭3名未成年嫌犯圍毆，送醫後仍傷重不治，引發亞裔社群示威，要求司法究責外，也呼籲改善地鐵治安。
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304763%2Fconversions%2F01M9QABK88DHKPRHA9DQ37Q3K2-webp.webp&q=75)
+
+2026年九合一大選結束， 花蓮 與 雲林 等2地縣長選戰縣市的驗票結果出爐，均維持原本結果並未翻盤。雲林縣長候選人張嘉郡表示，坦然接受敗選結果，不會提出選舉無效訴訟。花蓮縣長候選人張峻則說，因驗票過程發現多項選務違法疏失，將提出選舉無效之訴。
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304764%2Fconversions%2F01M9QABKCERZPFWYMHDD9G24K4-webp.webp&q=75)
+
+近期有網紅以紀錄片形式，指控有台灣仲介聯手中國代辦業者，誘騙國人赴中辦身分證。陸委會指出，檢警已展開調查，並透露近2年來，已有132人因持有中國身分證，而被取消台灣身分。
+
+仲介如何誘台人到中國辦身分證？此舉違反哪些規範？
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304765%2Fconversions%2F01M9QABKGHWNQ0B1CCX98EB2MP-webp.webp&q=75)
+
+國防部宣布自2027起，將教召頻率由現行「2年1召」縮短為「1年1召」，每次天數維持14天、總次數維持4次不變。
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304766%2Fconversions%2F01M9QABKMRW8H6VFC1DENDVCEA-webp.webp&q=75)
+
+針對朝野立委在網路直播時，接受觀眾「抖內（贊助）」的情況，內政部表示，考量境外資金的疑慮及金流查核困難，擬朝禁止的方向修法。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304767%2Fconversions%2F01M9QABKRY36HZJGN2R1J7DQTZ-webp.webp&q=75" alt="（圖／以色列政府新聞辦公室）"></div><p align="center"><em>（圖／以色列政府新聞辦公室）</em></p>
+
+以色列前國防軍參謀總長艾森科特宣誓就任以色列新總理，終結納坦雅胡長達19年的執政。美國總統川普看好艾森科特表現，法國總統馬克宏也發文祝賀，但納坦雅胡痛批新政府欺騙選民，誓言全力推翻。
+
+> 原文出處：[一週大事梁傑財身亡引發抗議潮 雲林花蓮驗票結果出爐（2026.12.07-12.13） ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839829)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 未來一週連三波東北季風接力 明日北台灣驟降至10°C ｜ 公視新聞 PNN
 
 *2026-12-13 12:15｜更新：2026-12-13 13:38*
@@ -90,21 +128,29 @@
 ---
 ### 全美上百城市為梁傑財討公道 親屬預計12/18出席葬禮 ｜ 公視新聞 PNN
 
-*2026-12-13 13:00｜更新：2026-12-13 13:35*
+*2026-12-13 13:00｜更新：2026-12-13 18:05*
 
-42歲華裔移民廚師梁傑財，深夜下班後遭3名非裔青少年暴力攻擊致死，激起亞裔與社會集體憤慨。12日有上百個城市串聯，舉行全美梁傑財紀念日集會以及守夜活動，要求徹底究責伸張正義、族群團結，以及改善公共安全，梁傑財的十多名親友家屬，也在同一天抵達美國。
+42歲華裔移民廚師梁傑財，深夜下班後遭3名非裔青少年暴力攻擊致死，激起亞裔與社會集體憤慨，12日有上百個城市串聯，舉行全美梁傑財紀念日集會以及守夜活動，要求徹底究責伸張正義、族群團結，以及改善公共安全，梁傑財的十多名親友家屬，也已經在當天從抵達美國。
 
-示威群眾說，「為梁傑財伸張正義，停止仇視亞裔。」
+紐約市從曼哈頓到布魯克林，12號有數千名示威者走上街頭，聲援被3名惡少兇殘攻擊奪命的梁傑財，事發以來一直為梁傑財奔走的表弟吳繼明，現身表達感謝，呼籲亞裔團結力量大。
 
-12日的全美梁傑財紀念日集會，從東岸到西岸，有上百個城市社區共同響應，紐約市、華盛頓特區、舊金山與洛杉磯等亞裔群聚的大都市，都有數千人參與。他們不滿亞裔族群因為溫和守規矩，經常被視為搶劫或言語甚至暴力霸凌對象，高舉「亞洲人的命也是命」、「我們都是梁傑財」、「我們要平安回家」等標語，為遭惡少兇殘攻擊而斷送性命的梁傑財討公道。
+梁傑財表弟吳繼明表示，「當20根筷子粘在一起時，就很難折斷了，我們想要改變這種現狀。」
 
-紐約州眾議員李榮恩說，「我們今天站出來這裡，讓他們聽見我們的聲音，我們會反擊。」
+在中美兩國政府合力協助下，梁傑財的前妻、胞姊、11歲兒子等十多名親屬，12日已經從中國抵達布魯克林，參加在案發地鐵站附近舉行的守夜。
 
-紐約參與者范女士指出，「我希望我的孩子們學會保護自己，我希望他們能親眼看看亞裔社群經歷了些什麼。」
+美國總統川普率先推文證實家屬抵達，將能一起參加18日的葬禮。
 
-亞裔眾多的加拿大，有10多個城市舉行抗議與追悼活動，另外倫敦、柏林、巴黎等大城市也都有相關活動。
+美國總統川普說，「我給習近平主席打了電話，我們把被殘忍孩子殺害的廚師的14位中國親屬接了過來，殘暴的12歲孩子，他不應該被釋放，他們想在一年半後釋放他，這太荒謬了 他天生就是殺人犯。」
 
-12日梁傑財的姊姊、前妻、11歲兒子等14名家屬已經從中國抵達美國，參加了晚間布魯克林的守夜活動，並將出席18號的葬禮。多日為梁傑財奔走的表弟吳繼明，感謝全美與國際的關注，呼籲民眾團結。他為梁傑財家屬發起的網路募款，金額已經突破1220萬美元，成為Gofundme平台今年最大的募款案，梁傑財身後的法律訴訟費用，與親屬生活已經有所保障。
+美國華人聯盟12日發起的全美梁傑財紀念日活動，從東岸到西岸有近百個城市社區共同響應，紐約市、華府、舊金山與洛杉磯等大都市，都有數千人參與。
+
+加拿大，英國法國的大城市也有相關活動，示威者不滿亞裔族群安分守己，就常被視為搶劫，言語謾罵甚至暴力霸凌對象，高舉「亞洲人的命也是命」、「我們都是梁傑財」、「我們要平安回家」等標語，要求強化安全，加重未成年重罪犯究責，重視亞裔在美國社會面臨的族群壓力。
+
+紐約州眾議員李榮恩表示，「我們今天站出來這裡，讓他們看見我們在這裡，聽見我們的聲音，告訴他們，我們會反擊。」
+
+紐約參與者范女士說，「我希望我的孩子們學會保護自己，我希望他們能親眼看看，亞裔社群經歷了些什麼。」
+
+梁傑財表弟為身後家屬在網路平台Gofundme發起的募款，金額已經突破1220萬美元，成為平台今年最大的募款案，除了科技巨頭，影視巨星慷慨解囊，更多的捐款來自跨種族民眾數十數百美元的小額捐款，凸顯本案對整個社會的震撼。
 
 > 原文出處：[全美上百城市為梁傑財討公道 親屬預計12/18出席葬禮 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839821)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1207,47 +1253,3 @@ NGO「城市海洋研究所」創辦人兼總監戈梅斯表示，「在現今�
 這本手冊預計從劇場創作、舞台演出到觀眾觀賞等不同階段，整理聾人、聽障者參與劇場的相關需求與建議。李承叡表示，預計今年底完成初稿，之後將公開在社群網站，邀請更多人參與討論，再逐步修正。希望透過經驗分享與交流，讓更多劇團投入共融，也讓聾人和聽障者與劇場之間的距離，越來越近。
 
 > 原文出處：[聾聽合作打造共融劇場 共同參與攜手創作 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839664)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 24小時待命的背後：看護移工在台灣偏鄉照護中的孤獨與心理困境 ｜ 公視新聞 PNN
-
-*2026-12-11 18:02｜更新：2026-12-11 18:11*
-
-對許多台灣人而言，家是休息與放鬆的地方，但對多數來台工作的家庭看護工而言，雇主的家卻是沒有下班時間的職場。她們承擔全天候的照護責任，照顧癱瘓、失智，甚至仰賴呼吸器維生的重症長者，工作時間與生活空間幾乎完全重疊，卻往往缺乏明確的休假保障。
-
-這樣的處境對身在偏鄉的看護工來說、更加艱難。同為看護工的Marry，記錄了幾位在台中靠海的偏鄉、大安區的同鄉，他們的工作日常。其中一名看護工揚蒂（Yanti）獨自照顧一名全身癱瘓、需要定期抽痰的長者，沉重的醫療照護責任讓她經常無法充分休息。除了身體勞累，偏遠地區資訊取得不易、社交支持有限，也讓她承受更大的心理壓力。
-
-還有，語言隔閡對她們而言，更是難以跨越的障礙。即使來台前學習過中文，到了台灣偏鄉，長者往往使用台語溝通，讓看護工難以理解照護需求，也無法順利與雇主交流。當工作壓力、溝通困難與思鄉情緒交織，有人甚至萌生放棄工作、返回家鄉的念頭，但為了改善家庭經濟，仍只能咬牙堅持。
-
-面對移工日益沉重的心理負擔，Marry還訪問了台北印尼經濟貿易代表處（KDEI Taipei）如何處理有心理困擾的移工個案，也點出了部分移工因無法承受雇主的不合理對待，在求助無門時選擇自行離開雇主、陷入失聯或逾期居留的困境。
-
-如何讓家庭看護工獲得合理休息、有效溝通與心理支持，已是台灣面對高齡照護需求時，不容忽視的移工人權課題。因為，當家成為工作場所，當照顧別人成為沒有終點的責任，誰來照顧這些遠離家鄉的照顧者？
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304665%2Fphoto.jpg&q=75)
-
-Di Balik Pintu 24 Jam
-
-Bagi sebagian Masyarakat Taiwan rumah adalah tempat untuk beristirahat, namun bagi ratusan migran asal Indonesia, rumah majikan adalah ruang kerja tanpa batas tempat dimana mana waktu bergulir tanpa mengenal kata selesai bekerja 24 jam penuh tanpa kepastian hak libur memikul tanggung jawab berat merawat nyawa manusia namun dengan upah yang lebih kecil dengan puluh pabrik yang hanya bekerja di delapan jam sehari.
-
-Ini bukan cerita tentang lelahnya fisik, ini tentang isolasi berlapis, kendala bahasa, dan runtuhnya kesehatan mental yang bersembunyi rapat.Di dalam kamar berukuran 3X4 meter ini Yanti memikul tanggung jawab medis yang teramat berat. Ia merawat lansia dengan komplikasi kritis bergantung pada ventilator, dan membutuhkan sedot Dahak secara berkala.
-
-Mengapa lokasi pedesaan seperti Daan ini perlu disorot, karena wilayah pelosok informasi sangat terbatas membuat beban psikologis dua kali lipat lebih berat. Saya di sini menjaga pasien yang mempunyai penyakit komplikasi dan lumpuh total, kadang kurang istirahat. Untuk mencari rezeki terus untuk keluarga juga di rumah satu - satunya cara ya mental kita harus kuat fisik kita harus kuat.
-
-Lokasi pelosok seperti di Daan Taichung tersimpan realitas sunyi para perawat lansia.
-
-disini isolasi bukan sekedar jarak geografis melainkan rutinitas tanpa jeda kesehatan mental dan kestabilan emosi di sektor domestik ini berhadapan langsung dengan para pasien berkebutuhan khusus seperti lumpuh dan demensia krisis mental diperparah oleh pembatas bahasa.
-
-Di daerah pelosok bahasa mandarin yang dipelajari di indonesia seringkali tidak berlaku, lansia setempat umumnya berkomunikasi dengan bahasa daerah ( hokkien Taiwan ) .
-
-Di sini saya hanya tinggal dengan pasien yang menjaga nenek yang lumpuh total dan demensia kendalanya yang pasien bahasa Hokkien dan saya bahasa Mandarinnya kurangnya komunikasi dengan pasien dan majikan…pingin nyerah pingin, pingin pulang tapi tujuan awal ke Taiwan itu adalah membantu perekonomian keluarga.
-
-Merespons pergeseran pola peraduan dan tingginya beban psikologis sektor domestik informal otoritas perwakilan di Taiwan terus mengupayakan ruang perlindungan.
-
-KDEI Taipei sangat menghimbau kepada Teman-teman untuk menjaga kesehatan mental , kesehatan mental itu sangat penting teman-teman yang merasa mentalnya terganggu silahkan bisa mengadu ke 1955,kemudian nanti jika tidak di respon hubungi hotline KDEI Taipei jangan merasa sendiri di Taiwan .Silahkan Laporkan kepada kami jika ada oknum-oknum agensi yang memperlakukan teman-teman tidak manusiawi .
-
-Beban psikologis yang sangat berat di lingkungan kerja , tak jarang mendorong sebagian migran dengan mengambil mengambil langkah extrim dengan meninggalkan pemberi kerja status tanpa dokumen atau overstay pada akirnya menjadi realitas pahit untuk melepaskan diri dari tekanan .
-
-Mendapatkan bos yang tidak bagus tidak baik, kerja tidak ada istirahat kita putus asa sudah bicara dengan agen , yaaaa cuma bilang sabar - sabar ..untuk para PMI seburuk apapun keadaanmu di rumah majikan jangan pernah berfikir untuk kabur karena kabur hanya memperburuk keadaan dan tindakan tersebut jurstru akan menghilangkan status legal kalian.
-
-> 原文出處：[24小時待命的背後：看護移工在台灣偏鄉照護中的孤獨與心理困境 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839663)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準

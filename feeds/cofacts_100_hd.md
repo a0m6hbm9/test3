@@ -1,3 +1,47 @@
+### https://www.facebook.com/share/v/1A1ygG6PJi/
+
+*2026-12-13 10:50｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/1A1ygG6PJi/
+
+> 原文出處：[https://www.facebook.com/share/v/1A1ygG6PJi/](https://cofacts.tw/article/2k3s11rszb3gn)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 尊敬陳啟航您好：您的跨境匯款已出境，收款方境內未能聯繫，請確認是否被騙，如否，請收款人聯繫我們：http://line.me/ti/p/~135889 中華民國…
+
+*2026-12-13 10:31｜Cofacts 真的假的（社群查核資料）*
+
+尊敬陳啟航您好：您的跨境匯款已出境，收款方境內未能聯繫，請確認是否被騙，如否，請收款人聯繫我們：http://line.me/ti/p/~135889 中華民國中央銀行外匯部朱專員
+
+台灣中華民國中央銀行
+
+（溫馨提示：匯款需謹慎，防止詐騙）
+
+> 原文出處：[尊敬陳啟航您好：您的跨境匯款已出境，收款方境內未能聯繫，請確認是否被騙，如否，請收款人聯繫我們：http://line.me/ti/p/~135889 中華民國…](https://cofacts.tw/article/27mas6s30t2dm)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### https://health.tvbs.com.tw/life/367452?from=readmore&utm_medium=health_fb_cmttex…
+
+*2026-12-13 10:23｜Cofacts 真的假的（社群查核資料）*
+
+https://health.tvbs.com.tw/life/367452?from=readmore&utm_medium=health_fb_cmttext&fbclid=IwRlRTSAWLUUJleHRuA2FlbQIxMQBwZG9mBWZkaWQWUUCZhmacQzeYMLNNZ9NQR4FKwHDxnXNydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR8LKG-5GsGN0EIVQF6WDq9IQgkY68ht2pvVTk2q0jjOBSpzp-OGyi_kHV7lrQ_aem_qEvCNbdyon_Iq7l-mQvqlQ
+
+> 原文出處：[https://health.tvbs.com.tw/life/367452?from=readmore&utm_medium=health_fb_cmttex…](https://cofacts.tw/article/1pnesogq1m4f9)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### https://youtube.com/shorts/uD02SB1jwuo?si=MHV8L5vedNrBCSjv
+
+*2026-12-13 10:23｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/uD02SB1jwuo?si=MHV8L5vedNrBCSjv
+
+> 原文出處：[https://youtube.com/shorts/uD02SB1jwuo?si=MHV8L5vedNrBCSjv](https://cofacts.tw/article/2jh0muxqy5cuk)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 您好，我這邊是職人搬家貨運，因為希望能給大家更好的服務品質，以下為滿意度調查表，再麻煩不吝指教謝謝。 mitake.tw/QA0QBN
 
 *2026-12-13 09:41｜Cofacts 真的假的（社群查核資料）*
@@ -1773,191 +1817,3 @@ https://www.facebook.com/share/r/1A4yzhKpSF/
 这回喝完水，我一定把底下的果肉全嚼了。
 
 > 原文出處：[枸杞是男人的必备品吗？](https://cofacts.tw/article/tDn5aaIBEY7yIwhplZW1)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### https://www.vnfg.monster/ARIEL_TW?fbclid=IwdGRzaAWF2SpleHRuA2FlbQEwAHBkb2YFYWRpZ…
-
-*2026-12-12 11:02｜Cofacts 真的假的（社群查核資料）*
-
-https://www.vnfg.monster/ARIEL_TW?fbclid=IwdGRzaAWF2SpleHRuA2FlbQEwAHBkb2YFYWRpZAGrOR-0yb9gc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEftxPgugTeVpNZXwQBSqWggGHsEEzuMEbxpO86aqBTdeBncuHIMWWqQfZCp2E_aem_9Q8VHwQnRFHZ8Er6R6scQA&utm_medium=paid&utm_source=fb&utm_id=120252623194800128&utm_content=120252623381460128&utm_term=120252623381430128&utm_campaign=120252623194800128
-
-> 原文出處：[https://www.vnfg.monster/ARIEL_TW?fbclid=IwdGRzaAWF2SpleHRuA2FlbQEwAHBkb2YFYWRpZ…](https://cofacts.tw/article/10q6zg3sbhdko)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### 在日本，
-
-*2026-12-12 10:41｜Cofacts 真的假的（社群查核資料）*
-
-在日本，
-
-女性如果得子宮肌瘤，
-
-醫生不會馬上給她開藥治療，
-
-會建議她們
-
-回去換洗髮精沐浴乳，
-
-過半年再來複查，
-
-大多病情都會減至一半以上。
-
-因為日用品裡
-
-有一種叫經皮毒的東西
-
-使用40分鐘後
-
-直接抵達子宮和內臟”，
-
-所以洗護用品
-
-盡量選擇環保♻️安全的，
-
-很重要！
-
-遠離石化產品的危害 ‼️
-
-日本經皮毒有關報導
-
-https://youtu.be/yBp3sowZDhM
-
-可以傳給太太和女性友人看
-
-> 原文出處：[在日本，](https://cofacts.tw/article/12aa1jk2s8w80)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### 6:10
-
-*2026-12-12 10:38｜Cofacts 真的假的（社群查核資料）*
-
-6:10
-
-正常購買行為
-
-26/12/12 提
-
-禮品卡訂單被承。
-
-交易未
-
-ple
-
-timtheuerkauf@web.de
-
-交易詳情:
-
-項目:Nintendo eShop 禮
-
-物卡3000元(30張)
-
-總計金額:NT$ 90,000
-
-狀態:等待付款
-
-由於登入裝置異常且與消
-
-費習慣不符,為防止鎖定
-
-ID並保護帳號安全,請於
-
-2026/12/12 23:59前聯絡
-
-Apple 支援中心客服。
-
-注意:若為本人購買,請
-
-勿手動嘗試付款。系統將
-
-依綁定名下的所有「信用
-
-卡/簽帳金融卡」自動扣款
-
-並寄出。
-
-若未授權此交易,您的ID
-
-帳號密碼可能已外洩。請
-
-立即聯絡 Apple 支援中心
-
-Line:https://line.me/ti/p/
-
-~@615eyjvy
-
-支援中心 Line ID:
-
-@615eyjvy
-
-+ 訊息• SMS
-
-4G 64
-
-> 原文出處：[6:10](https://cofacts.tw/article/ZDnVaaIBEY7yIwhpOJUu)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### 6:10
-
-*2026-12-12 10:38｜Cofacts 真的假的（社群查核資料）*
-
-6:10
-
-ll 4G 64
-
-timtheuerkauf@web.de》
-
-【A Apple 帳號安全警
-
-您的 Apple ID 偵測到
-
-不正常購買行為。一筆
-
-2026/12/12 提交的 Apple
-
-禮品卡訂單被系統攔截,
-
-交易未能成功。
-
-交易詳情:
-
-項目:Nintendo Shop 禮
-
-物卡3000元(30張)
-
-總計金額:NT$ 90,000
-
-狀態:等待付款
-
-由於登入裝置異常且與消
-
-費習慣不符,為防止鎖定
-
-ID並保護帳號安全,請於
-
-2026/12/12 23:59前聯絡
-
-Apple 支援中心客服。
-
-注意:若為本人購買,請
-
-勿手動嘗試付款。系統將
-
-依綁定名下的所有「信用
-
-卡/簽帳金融卡」自動扣款
-
-並寄出。
-
-+
-
-訊息· SMS
-
-,你的ID
-
-帳號密碼可能已外洩。請
-
-> 原文出處：[6:10](https://cofacts.tw/article/ZTnVaaIBEY7yIwhpOJUu)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
