@@ -1,3 +1,13 @@
+### G20 summit: US downplays expectations for Trump-Xi dinner
+
+*2026-12-13 02:01*
+
+Donald Trump and Xi Jinping are set to meet for the fourth time this year on Tuesday after the G20 summit in Miami. Russia's Vladimir Putin is expected to join G20 talks virtually.
+
+> 原文出處：[G20 summit: US downplays expectations for Trump-Xi dinner](https://www.dw.com/en/g20-summit-us-downplays-expectations-for-trump-xi-dinner/a-80210928?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ### Rallies and recrimination in wake of brutal NY killing of Asian cook
 
 *2026-12-12 23:35*
@@ -185,16 +195,6 @@ The Iraqi man is believed to have ties to the "Islamic State" (IS) terror group,
 Police are treating the shooting as a "targeted attack on the Muslim community." Ballistic armor emblazoned with a swastika belonging to the suspect was recovered from the scene.
 
 > 原文出處：[Milwaukee shooting: Gunman kills 1, injures 1 outside mosque](https://www.dw.com/en/milwaukee-shooting-gunman-kills-1-injures-1-outside-mosque/a-80205992?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-### Ukraine: Zelenskyy backs holiday ceasefires announced by Trump
-
-*2026-12-11 21:22*
-
-Donald Trump had earlier said that Vladimir Putin had agreed to two end-of-year ceasefires. It comes after Ukraine blamed Russia for a car bomb in Kyiv that killed a commander and other military personnel.
-
-> 原文出處：[Ukraine: Zelenskyy backs holiday ceasefires announced by Trump](https://www.dw.com/en/ukraine-zelenskyy-backs-holiday-ceasefires-announced-by-trump/live-80204878?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

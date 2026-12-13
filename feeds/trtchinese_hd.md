@@ -1192,38 +1192,6 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 奇夫特奇强调，不会让犯罪及犯罪分子有可乘之机。他说：“无论犯罪分子逃往何处、藏身于世界上哪个国家，我都要说，那里已不再是他们的安全港。今后，我们将继续坚定不移地追捕他们，将他们从逃往的国家带回我国，让他们在我们的国旗和人民面前屈膝，并将他们绳之以法。”
 
-![部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75)
-
-![埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F25%2F6b06e80ee3c66f9d2584b997%2Foriginal%2F65bfb124-eaf1-43a3-855e-11cfb1defb75-1795614734257.webp&q=75)
-
-![土耳其表示美国对F-35和F-16的诉求给出了"积极回应"](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F09%2F17%2F6aabe70b0a8a4fe78a47e556%2Foriginal%2F2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg&q=75)
-
-![埃尔多安总统与叙利亚总统沙拉通电话](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F08%2F6a4e7315a50e00db295d41ba%2Foriginal%2F98953f5c-513a-48f5-8473-1ffb84c85774-1783526165954.jpg&q=75)
-
-![埃尔多安总统就博兹达逝世致哀](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F08%2F6b17b76abe91838f6fddaf34%2Foriginal%2F35de8bfc-b7b1-4131-aeb7-7e0970597969-1796716394171.jpg&q=75)
-
-![伊拉克总理扎伊迪与菲丹外长讨论双边关系及“发展之路”项目](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F07%2F6b16ba9d16a1426db9e5fa28%2Foriginal%2Fb437d24d-14a2-4c59-8017-211b9f439003-1796651677132.jpeg&q=75)
-
-![埃尔多安总统主持内阁会议](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b16b468c50a863289a5b910%2Foriginal%2Ff50a466a-27f9-4b2f-939c-f75bdb272e27-1796650088405.jpg&q=75)
-
-![土耳其就北塞选举发表声明](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b15f8adc50a863289a58c28%2Foriginal%2Fd78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg&q=75)
-
-![外交部长菲丹：我们正竭尽全力结束战争](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F05%2F6b13e1b0c50a863289a513a0%2Foriginal%2F41601c00-47e1-4184-805d-6cafbf31fd01-1796465072542.jpg&q=75)
-
-![土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b1529acbe91838f6fdda877%2Foriginal%2Fca74a32b-468e-44f8-b0b9-b184f4582c6d-1796549036328.webp&q=75)
-
-![外长菲丹就美伊核问题解决方案发表评论](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75)
-
-![外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F12%2F6a030f3cb0e29f3f0b93caf7%2Foriginal%2Fe1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg&q=75)
-
-![埃尔多安：我们正努力使我国成为全球经济的强大力量之一](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13b93216a1426db9e5f0c3%2Foriginal%2F6df214a4-0868-4c87-a2ac-626a04857ef4-1796454706394.jpg&q=75)
-
-![埃尔多安总统与阿塞拜疆总统阿利耶夫通电话](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8e829a577b9c7fe624aa9%2Foriginal%2F2a5c407d-bf09-456c-8d26-e5e9bdb906c1-1792600105466.jpg&q=75)
-
-![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ce83fbffb6012db4b845e6%2Foriginal%2F5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg&q=75)
-
-![土耳其就叙利亚军人在沙特事故中遇难表示哀悼](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F02%2F6b0fcca0f25e0d27a04803e1%2Foriginal%2Fd7a45eea-4af2-410c-bda4-f1edb3c21456-1796197536543.webp&q=75)
-
 > 原文出處：[土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制](https://www.trtzhongwen.com/article/ee2a809beb4a)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 

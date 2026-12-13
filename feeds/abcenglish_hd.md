@@ -1,3 +1,23 @@
+### Man charged over crash that left woman, 26, with critical injuries
+
+*2026-12-13 02:27｜Samantha Goerling*
+
+A 27-year-old man is due to face court today after he allegedly drove into the car of a woman who police say is known to him.
+
+> 原文出處：[Man charged over crash that left woman, 26, with critical injuries](https://www.abc.net.au/news/2026-12-13/man-charged-over-serious-crash-in-morley-that-injured-woman/107494028)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+### Beyond the Valley, the New Year's festival using legacy for leverage
+
+*2026-12-13 02:00｜Courtney Fry*
+
+Stretching over the New Year's period, the Victorian festival has become a place to celebrate not just the turn of the calendar, but community, creativity and music.
+
+> 原文出處：[Beyond the Valley, the New Year's festival using legacy for leverage](https://www.abc.net.au/news/2026-12-13/beyond-the-valley-primer-history-co-founder-interview/107484876)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ### Live: Aussies looking to extend lead as Perth Test goes down to wire
 
 *2026-12-13 01:52｜Chris De Silva and Henry Hanson*
@@ -225,23 +245,3 @@ Hundreds of objects and eyewitness testimonies will form part of a new exhibitio
 The BBL season opens in India, as the Scorchers overcome a shaky start to down the Renegades.
 
 > 原文出處：[Big Bash season launches in India as Scorchers down Renegades](https://www.abc.net.au/news/2026-12-13/bbl-season-starts-in-india-with-scorchers-beating-renegades/107493784)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-### Serbia mourns after 11 people die in explosives factory blasts
-
-*2026-12-12 20:26*
-
-Serbia has declared three days of mourning after a series of blasts at an explosives plant killed 11 people and injured 1,700 more.
-
-> 原文出處：[Serbia mourns after 11 people die in explosives factory blasts](https://www.abc.net.au/news/2026-12-13/serbia-mourns-explosives-factory-blasts-11-dead/107493680)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-### Gun owners hope new Victorian government will reduce licence wait-times
-
-*2026-12-12 20:14｜Coco Veldkamp*
-
-It takes on average more than four months to process a new firearm licence application in Victoria, on top of a mandatory 28-day waiting period that applies to new applications.
-
-> 原文出處：[Gun owners hope new Victorian government will reduce licence wait-times](https://www.abc.net.au/news/2026-12-13/gun-owners-hope-liberals-bring-down-licensing-wait-times/107479958)｜授權：版權屬澳洲廣播公司（ABC）及公眾

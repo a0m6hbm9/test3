@@ -1,20 +1,10 @@
 ### Blast at Serbia explosives factory devastates town, killing 11 and injuring more than 1,700
 
-*2026-12-12 21:08*
+*2026-12-13 02:09*
 
 The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.
 
 > 原文出處：[Blast at Serbia explosives factory devastates town, killing 11 and injuring more than 1,700](https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-### 'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast
-
-*2026-12-12 17:03*
-
-A massive blast at a Serbian explosives factory has killed 11 people and injured nearly 1,800 others, Serbia's PM says.
-
-> 原文出處：['Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast](https://www.bbc.co.uk/news/videos/cwm2jg4xlpmmo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -58,6 +48,16 @@ More than 100 rallies were held on Saturday in at least 84 cities as protesters 
 
 
 ---
+### Wife of The Killers guitarist says she jumped from a window carrying infant during burglary
+
+*2026-12-13 02:20*
+
+Los Angeles police confirmed a break-in at a Brentwood home but declined to identify the victims.
+
+> 原文出處：[Wife of The Killers guitarist says she jumped from a window carrying infant during burglary](https://www.bbc.co.uk/news/articles/cq23j55pjzryo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ### Michael Palin 'not sure truce is possible' over John Cleese and Eric Idle feud
 
 *2026-12-13 00:28*
@@ -88,6 +88,16 @@ For Chinese graduates, the belief that degrees will lead to a better life is cru
 
 
 ---
+### Pride and Prejudice fans fired-up over 'feminist' scene - how far is too far when reinventing a classic?
+
+*2026-12-13 02:21*
+
+"Wrong, wrong, wrong," says one Austen fan, as the new series faces backlash for rewriting some of the characters.
+
+> 原文出處：[Pride and Prejudice fans fired-up over 'feminist' scene - how far is too far when reinventing a classic?](https://www.bbc.co.uk/news/articles/cmr4gpre6pxxo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ### The hunt for missing flight MH370 is back on - but would finding it solve the mystery?
 
 *2026-12-13 00:27*
@@ -95,16 +105,6 @@ For Chinese graduates, the belief that degrees will lead to a better life is cru
 The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?
 
 > 原文出處：[The hunt for missing flight MH370 is back on - but would finding it solve the mystery?](https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-### Serbia explosion survivors describe waking to screams and blasts rocking homes
-
-*2026-12-12 19:36*
-
-Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.
-
-> 原文出處：[Serbia explosion survivors describe waking to screams and blasts rocking homes](https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -128,6 +128,26 @@ Former director general Lord Hall backed proposals for a household levy to fund 
 
 
 ---
+### Escaped tiger recaptured alive in India after a week on loose
+
+*2026-12-13 02:25*
+
+The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.
+
+> 原文出處：[Escaped tiger recaptured alive in India after a week on loose](https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+### 'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast
+
+*2026-12-12 17:03*
+
+A massive blast at a Serbian explosives factory has killed 11 people and injured nearly 1,800 others, Serbia's PM says.
+
+> 原文出處：['Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast](https://www.bbc.co.uk/news/videos/cwm2jg4xlpmmo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ### Nick Robinson: Burnham's big plan for Britain has been a lifetime in the making
 
 *2026-12-12 15:14*
@@ -138,13 +158,23 @@ Burnham's 10-year plan is due to be published next week - but will it be credibl
 
 
 ---
-### Rare baby rhino makes first public appearance
+### 'My plan will reverse austerity' and 'Levy fears'
 
-*2026-12-12 14:07*
+*2026-12-13 02:14*
 
-The one-month-old calf is exploring a bigger enclosure, and the public can help choose his name.
+Details of Andy Burnham's forthcoming 10-year plan and worries around potential methods of funding the BBC lead Sunday's papers.
 
-> 原文出處：[Rare baby rhino makes first public appearance](https://www.bbc.co.uk/news/articles/cx7v2g1y22meo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：['My plan will reverse austerity' and 'Levy fears'](https://www.bbc.co.uk/news/articles/cqkgm3p4y5lvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+### Teen arrested after two die in four-vehicle crash
+
+*2026-12-12 19:55*
+
+A 17-year-old boy is arrested on suspicion of causing death by dangerous driving, say police.
+
+> 原文出處：[Teen arrested after two die in four-vehicle crash](https://www.bbc.co.uk/news/articles/c6jd7494ynp8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -155,36 +185,6 @@ The one-month-old calf is exploring a bigger enclosure, and the public can help 
 Lancashire Police says a 38-year-old man, from Gravesend, Kent, has been arrested.
 
 > 原文出處：[Arrest made over Strictly Come Dancing lewd noises](https://www.bbc.co.uk/news/articles/cw33g0m0zmgeo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-### Belgium's prime minister resigns after failed budget negotiations
-
-*2026-12-12 19:03*
-
-Bart De Wever quits after months of failed negotiations over the country's budget.
-
-> 原文出處：[Belgium's prime minister resigns after failed budget negotiations](https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-### Ryanair and Jet2 hit by data breach on 575,000 passengers
-
-*2026-12-12 11:14*
-
-Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their "limited personal data" impacted
-
-> 原文出處：[Ryanair and Jet2 hit by data breach on 575,000 passengers](https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-### Boy, 17, arrested after two die in four-vehicle crash
-
-*2026-12-12 19:55*
-
-A 17-year-old boy is arrested on suspicion of causing death by dangerous driving, say police.
-
-> 原文出處：[Boy, 17, arrested after two die in four-vehicle crash](https://www.bbc.co.uk/news/articles/c6jd7494ynp8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

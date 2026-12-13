@@ -3008,6 +3008,12 @@ X (formerly Twitter)
 
 Stories from ABC News
 
+Heatwave to hit south-east Australia
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ff493e6c51f8e3a3cb30dd468f336439d&q=75)
+
+Has Video Duration: 10 seconds .
+
 Thursday Finance with David Chau
 
 Business, Economics and Finance
@@ -3037,12 +3043,6 @@ Three consecutive interest rate hikes forecast for US economy by Bank of America
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F675af5804a00fb0db33b1a2b4e31d9da&q=75)
 
 Has Video Duration: 6 minutes .
-
-Recession risks grow as RBA says rate hikes in 2027 are possible
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe2d1b58aa0ff661787809b43b212116c&q=75)
-
-Has Video Duration: 7 minutes 15 seconds .
 
 > 原文出處：[视频：尼泊尔致命山洪，巨石顺流而下](https://www.abc.net.au/chinese/2026-08-28/huge-boulder-rolls-down-river-in-deadly-nepal-flash-floods-/107089586)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
@@ -3620,6 +3620,12 @@ X (formerly Twitter)
 
 Stories from ABC News
 
+Heatwave to hit south-east Australia
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ff493e6c51f8e3a3cb30dd468f336439d&q=75)
+
+Has Video Duration: 10 seconds .
+
 Thursday Finance with David Chau
 
 Business, Economics and Finance
@@ -3649,12 +3655,6 @@ Three consecutive interest rate hikes forecast for US economy by Bank of America
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F675af5804a00fb0db33b1a2b4e31d9da&q=75)
 
 Has Video Duration: 6 minutes .
-
-Recession risks grow as RBA says rate hikes in 2027 are possible
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe2d1b58aa0ff661787809b43b212116c&q=75)
-
-Has Video Duration: 7 minutes 15 seconds .
 
 > 原文出處：[动画视频：“海洋赢家号”货船路径](https://www.abc.net.au/chinese/2026-08-24/%E5%8A%A8%E7%94%BB%E8%A7%86%E9%A2%91-%E6%B5%B7%E6%B4%8B%E8%B5%A2%E5%AE%B6%E5%8F%B7-%E8%B4%A7%E8%88%B9%E8%B7%AF%E5%BE%84/107071268)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 

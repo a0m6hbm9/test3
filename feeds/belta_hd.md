@@ -196,8 +196,6 @@ Saturday, 12 December 2026
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797059574_50015_medium.jpg&q=75)
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797012355_50009_medium.jpg&q=75)
-
 卢卡申科结束大型外访回国即主持召开对外经济活动专题会议
 
 卢卡申科预测：2026年白俄罗斯GDP将实现可观增长
@@ -276,6 +274,8 @@ noindex /noindex /noindex
 
 尼基塔・别连琴科总结说：“不应低估人文和教育维度。双方在高等教育、科学和医学领域发展协作有着良好的前提条件。微电子和宏观电子、信息技术、生物技术、医学科学、民用无人系统方面的联合项目都可能很有前景。”
 
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797059999_50018_medium.jpg&q=75)
+
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797013970_50012_medium.jpg&q=75)
 
 > 原文出處：[从互供贸易走向联合生产和技术交流：专家谈白俄罗斯与印度关系](https://chn.belta.by/society/view/-50024-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
@@ -348,6 +348,8 @@ Saturday, 12 December 2026
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797088051_50024_medium.jpg&q=75)
 
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797059999_50018_medium.jpg&q=75)
+
 卢卡申科结束大型外访回国即主持召开对外经济活动专题会议
 
 卢卡申科预测：2026年白俄罗斯GDP将实现可观增长
@@ -393,6 +395,8 @@ noindex /noindex /noindex
 叶夫根尼・斯皮岑指出：“必须考虑到，1987 年戈尔巴乔夫启动了规模最大的大赦行动，对象是那些被称为持不同政见者的人。数百名最猖狂的反俄分子、反苏分子实实在在地从监狱和精神病院被放了出来，他们回到各自的共和国，开始扮演最负面的角色。与此同时，无论是联盟一级还是共和国一级的部分克格勃领导层，恰恰把赌注押在了这些持不同政见者身上，天真地以为可以从内部掌控局势，仿佛能操纵这些人，而他们不会越过红线。但很快发现，他们大错特错了：这些公然的民族主义者和反俄分子很快就掌控了各自共和国的局势，首先是波罗的海沿岸地区。”
 
 历史学家补充说，正是在 1987 至 1988 年，米哈伊尔・戈尔巴乔夫对爱沙尼亚、拉脱维亚和立陶宛共产党中央委员会的领导班子进行了全面更换。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797059999_50018_medium.jpg&q=75)
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797013970_50012_medium.jpg&q=75)
 
@@ -466,6 +470,8 @@ Saturday, 12 December 2026
 
 返程途中，车厢内将举行互动动画节目，由铁路严冬老人主持。
 
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797059999_50018_medium.jpg&q=75)
+
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797013970_50012_medium.jpg&q=75)
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797013341_50011_medium.jpg&q=75)
@@ -498,43 +504,111 @@ noindex /noindex /noindex
 
 
 ---
-### 面向 2030 年的战略：第七届全白俄罗斯人民大会第二次会议代表为五年期确定了哪些优先事项
+### 卢卡申科祝贺加迪・艾森科特被批准为以色列总理
 
-*2026-12-12 12:32｜更新：2026-12-12 12:36*
+*2026-12-12 10:22｜更新：2026-12-12 10:23*
 
-面向 2030 年的战略：第七届全白俄罗斯人民大会第二次会议代表为五年期确定了哪些优先事项
+Saturday, 12 December 2026
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797068210_50020_big.jpg&q=75)
+卢卡申科祝贺加迪・艾森科特被批准为以色列总理
 
-事实 28：第七届全白俄罗斯人民大会第二次会议代表批准了白俄罗斯 2026—2030 年经济社会发展规划
+卢卡申科：白俄罗斯高度重视巩固与肯尼亚的关系
 
-规划确定了五年期的七个优先事项。第一是国家人口安全，即保持人口、增进民族健康和支持家庭；第二是发展人的潜力、高质量教育、培养全面发展且爱国的人；第三是打造优质便利的生活环境。
+卢卡申科祝贺以科兹洛夫命名的明斯克电工技术厂建厂 70 周年
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FPIV_4903_1.JPG&q=75)
+卢卡申科：白俄罗斯与土库曼斯坦的友好关系继续富有成效地发展
 
-规划中第四项优先事项是提高竞争力、加快技术发展和数字化转型；第五是建设强大的地区；第六是巩固国家国防能力和发展经济国防部门；第七是发挥旅游潜力。每个优先事项下都设定了具体任务。
+卢卡申科签署 2027 年主要预算税收文件
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2025%2F2025-12-01-Images%2FPIV_0564_result.jpg&q=75)
+国防部长说明白俄罗斯特种作战部队改组为空降突击部队的原因
 
-总理亚历山大・图尔钦在提请批准规划时指出，落实这些优先事项，将使公民在五年期内就能感受到生活质量改善的切实变化。规划有资金保障，资金来源是结合经济实际能力测算的。总理说：“这样就满足了关键要求 —— 规划所定任务的资金保障和可实现性。根据宪法，这些任务的完成情况将由总理每年向全白俄罗斯人民大会报告。如果国内局势或外部环境发生重大变化，经全白俄罗斯人民大会决定，还可以对规划进行修订和补充。”
+捷尔捷利：俄罗斯与乌克兰计划下周在白俄罗斯境内进行大规模交换
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2025%2F2025-12-01-Images%2FGOR_6476_02_result.jpg&q=75)
+卢卡申科批准与俄罗斯关于两国军队后勤和医疗保障的协定草案
 
-全白俄罗斯人民大会是白俄罗斯最高人民权力代表机关，确定社会和国家的战略发展方向，保障宪法制度稳固、世代传承和公民和谐。自 2024 年起，具有宪法地位的全白俄罗斯人民大会会议每年举行一次。第七届全白俄罗斯人民大会第三次会议将于 2026 年 12 月 17 日至 18 日在明斯克举行。
+白俄罗斯与乌兹别克斯坦准备发展航空和公路货运合作
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2025%2F2025-12-01-Images%2Fvns%2F5599_result.jpg&q=75)
+卢卡申科签署批准与朝鲜、俄罗斯、独联体和乌兹别克斯坦国际条约的法律
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797013970_50012_medium.jpg&q=75)
+联盟交通：白俄罗斯与俄罗斯如何发展地铁和铁路运输领域协作
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797013341_50011_medium.jpg&q=75)
+想用战争吓唬民众: 卢卡申科谈西方关于白俄罗斯和俄罗斯 “威胁” 的言论
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796994071_49996_medium.jpg&q=75)
+卢卡申科：欧盟可以给乌克兰输血，但战争不只是、也不主要是武器
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796993307_49994_medium.jpg&q=75)
+东方学家谈伊朗冲突中应顾及哪个“灰衣主教”
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796982338_49975_medium.jpg&q=75)
+美国想要和平吗？卢卡申科对此表示怀疑，但肯定了特朗普
 
-> 原文出處：[面向 2030 年的战略：第七届全白俄罗斯人民大会第二次会议代表为五年期确定了哪些优先事项](https://chn.belta.by/society/view/2030-50020-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
+我们的政策是同所有人对话：卢卡申科谈白俄罗斯与立陶宛外交部代表接触
+
+卢卡申科：明斯克外科、移植和血液学科学实用中心的成就闻名世界
+
+卢卡申科披露未来出访计划：非洲、印度等国在列
+
+卢卡申科谈是否满意“明斯克迪纳摩”本赛季表现
+
+国家安全专家：欧洲无意开展和平对话，手中另备“替代方案”
+
+中白工业园开发公司注册资本将增加5500万美元
+
+卢卡申科给民众的理财建议：千万别把钱藏起来
+
+卢卡申科评“马克龙-伯纳姆密谈”文本新意：“问题在于本质，其中有何新鲜内容？”
+
+卢卡申科谈粮食过境白俄罗斯的可能性：“只要不损害俄罗斯利益，我们会做”
+
+卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797060216_50019_big.jpg&q=75)
+
+白通社明斯克 12 月 12 日电 白通社从白俄罗斯领导人新闻处报道。白俄罗斯总统亚历山大・卢卡申科祝贺加迪・艾森科特被批准为以色列总理。
+
+贺词中说：“您是在国家和整个地区的艰难时期，开始履行这一负责任的使命。”
+
+国家元首表示相信，加迪・艾森科特的社会政治、军事和人生阅历，他的勇气和坚毅，将有助于以色列顺利完成面临的各项任务。
+
+总统强调：“我坚信，扩大政治、经贸和文化人文领域的合作，符合白俄罗斯和以色列的利益，并将增进两国人民的福祉。”
+
+亚历山大・卢卡申科祝加迪・艾森科特身体健康、精力充沛、有力量实现所有计划，祝以色列居民和平、繁荣。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797059802_50016_medium.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797059189_50014_medium.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797058983_50013_medium.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797059574_50015_medium.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797010171_50006_medium.png&q=75)
+
+卢卡申科结束大型外访回国即主持召开对外经济活动专题会议
+
+卢卡申科预测：2026年白俄罗斯GDP将实现可观增长
+
+独联体成员国决定：2027年举办“法律教育年”
+
+noindex /noindex /noindex
+
+卢卡申科总结大型外访成果：“此行收获百倍于投入”
+
+“强领袖为盾护民族，独路径作鉴启西方”西方学界重估白俄罗斯模式与卢卡申科角色
+
+卢卡申科称印度是南亚关键利益方向，最高层访问正在筹备
+
+白俄罗斯拟增加中白工业园“巨石”开发公司法定基金
+
+卢卡申科主持专题会议，讨论扩大外汇合同信息查询权限
+
+图尔钦：独联体国家共同文化密码为形成共同电影市场奠定基础
+
+欧亚经济联盟各国总理采取措施打击不诚信市场参与者
+
+普京：卢卡申科为调解乌克兰危机进程作出重大贡献
+
+莫霍尔在中国论坛发言：信息碎片化时代，媒体应助公众重拾方向感
+
+> 原文出處：[卢卡申科祝贺加迪・艾森科特被批准为以色列总理](https://chn.belta.by/president/view/-50019-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
 
 
 ---
@@ -612,8 +686,6 @@ Saturday, 12 December 2026
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797059574_50015_medium.jpg&q=75)
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797012355_50009_medium.jpg&q=75)
-
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797010171_50006_medium.png&q=75)
 
 卢卡申科结束大型外访回国即主持召开对外经济活动专题会议
@@ -647,128 +719,6 @@ noindex /noindex /noindex
 “八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪
 
 > 原文出處：[卢卡申科：白俄罗斯高度重视巩固与肯尼亚的关系](https://chn.belta.by/president/view/-50016-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-### 卢卡申科祝贺以科兹洛夫命名的明斯克电工技术厂建厂 70 周年
-
-*2026-12-12 09:20｜更新：2026-12-12 10:06*
-
-Saturday, 12 December 2026
-
-卢卡申科祝贺以科兹洛夫命名的明斯克电工技术厂建厂 70 周年
-
-卢卡申科：白俄罗斯与土库曼斯坦的友好关系继续富有成效地发展
-
-国防部长说明白俄罗斯特种作战部队改组为空降突击部队的原因
-
-捷尔捷利：俄罗斯与乌克兰计划下周在白俄罗斯境内进行大规模交换
-
-卢卡申科批准与俄罗斯关于两国军队后勤和医疗保障的协定草案
-
-白俄罗斯与乌兹别克斯坦准备发展航空和公路货运合作
-
-卢卡申科签署批准与朝鲜、俄罗斯、独联体和乌兹别克斯坦国际条约的法律
-
-联盟交通：白俄罗斯与俄罗斯如何发展地铁和铁路运输领域协作
-
-想用战争吓唬民众: 卢卡申科谈西方关于白俄罗斯和俄罗斯 “威胁” 的言论
-
-卢卡申科：欧盟可以给乌克兰输血，但战争不只是、也不主要是武器
-
-东方学家谈伊朗冲突中应顾及哪个“灰衣主教”
-
-美国想要和平吗？卢卡申科对此表示怀疑，但肯定了特朗普
-
-我们的政策是同所有人对话：卢卡申科谈白俄罗斯与立陶宛外交部代表接触
-
-卢卡申科：明斯克外科、移植和血液学科学实用中心的成就闻名世界
-
-卢卡申科披露未来出访计划：非洲、印度等国在列
-
-卢卡申科谈是否满意“明斯克迪纳摩”本赛季表现
-
-国家安全专家：欧洲无意开展和平对话，手中另备“替代方案”
-
-中白工业园开发公司注册资本将增加5500万美元
-
-卢卡申科给民众的理财建议：千万别把钱藏起来
-
-卢卡申科评“马克龙-伯纳姆密谈”文本新意：“问题在于本质，其中有何新鲜内容？”
-
-卢卡申科谈粮食过境白俄罗斯的可能性：“只要不损害俄罗斯利益，我们会做”
-
-卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
-
-卢卡申科谈对南方国家休假的看法：“我是冬天的人”
-
-政治学家格沃尔吉扬解析中东动荡策源地：南高加索局势“极度紧张”
-
-卢卡申科称关于其海外藏匿个人资产的报道“纯属胡扯”
-
-独联体政府首脑理事会批准约二十份文件一揽子方案
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797059189_50014_big.jpg&q=75)
-
-白通社明斯克 12 月 12 日电 白通社从白俄罗斯领导人新闻处报道。白俄罗斯总统亚历山大・卢卡申科祝贺以科兹洛夫命名的明斯克电工技术厂全体职工和老职工建厂 70 周年。
-
-国家元首指出，工厂的历史始于 1956 年生产第一台白俄罗斯电力变压器，这一事件是该国电力工业发展的一大进步。
-
-贺词中说：“今天，你们理所当然地是电工产品生产领域公认的质量标杆和创新者。你们当代成就的基础是几代员工的勤恳劳动和专业素养。”
-
-总统专门向老职工表达了谢意，他们的技艺和责任心为今天的成就奠定了坚实基础，是年轻专业人员值得学习的榜样。
-
-白俄罗斯领导人强调：“我坚信，积累的经验、独特的专业能力和多年的劳动传统，将保障企业进一步高效发展。”
-
-亚历山大・卢卡申科祝工厂全体职工身体健康、生活幸福、精力不竭，为造福祖国白俄罗斯再立新功。
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797058983_50013_medium.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797012355_50009_medium.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797010171_50006_medium.png&q=75)
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797010865_50008_medium.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797010620_50007_medium.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797005173_50004_medium.jpg&q=75)
-
-卢卡申科结束大型外访回国即主持召开对外经济活动专题会议
-
-卢卡申科预测：2026年白俄罗斯GDP将实现可观增长
-
-独联体成员国决定：2027年举办“法律教育年”
-
-在线调查：白俄罗斯人认为第七届全白俄罗斯人民大会第三次会议主要议题应是什么
-
-noindex /noindex /noindex
-
-卢卡申科总结大型外访成果：“此行收获百倍于投入”
-
-“强领袖为盾护民族，独路径作鉴启西方”西方学界重估白俄罗斯模式与卢卡申科角色
-
-卢卡申科称印度是南亚关键利益方向，最高层访问正在筹备
-
-白俄罗斯拟增加中白工业园“巨石”开发公司法定基金
-
-卢卡申科主持专题会议，讨论扩大外汇合同信息查询权限
-
-图尔钦：独联体国家共同文化密码为形成共同电影市场奠定基础
-
-欧亚经济联盟各国总理采取措施打击不诚信市场参与者
-
-普京：卢卡申科为调解乌克兰危机进程作出重大贡献
-
-莫霍尔在中国论坛发言：信息碎片化时代，媒体应助公众重拾方向感
-
-图尔钦：白俄罗斯致力于深化欧亚一体化方针
-
-“八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪
-
-卢卡申科：白罗斯愿推动加强全球水资源合作
-
-> 原文出處：[卢卡申科祝贺以科兹洛夫命名的明斯克电工技术厂建厂 70 周年](https://chn.belta.by/president/view/70-50014-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
 
 
 ---
@@ -840,8 +790,6 @@ Saturday, 12 December 2026
 
 亚历山大・卢卡申科祝谢尔达尔・别尔德穆哈梅多夫身体健康、国务活动再创新成就，祝土库曼斯坦人民幸福安康、繁荣昌盛。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797012355_50009_medium.jpg&q=75)
-
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797010171_50006_medium.png&q=75)
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797010865_50008_medium.jpg&q=75)
@@ -883,3 +831,39 @@ noindex /noindex /noindex
 卢卡申科：白罗斯愿推动加强全球水资源合作
 
 > 原文出處：[卢卡申科：白俄罗斯与土库曼斯坦的友好关系继续富有成效地发展](https://chn.belta.by/president/view/-50013-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
+
+
+---
+### 卢卡申科签署 2027 年主要预算税收文件
+
+*2026-12-11 22:00｜更新：2026-12-12 10:12*
+
+卢卡申科签署 2027 年主要预算税收文件
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797059574_50015_big.jpg&q=75)
+
+共和国预算收入核定为 589 亿卢布，比本年度增加 6.3%；支出安排为 608 亿卢布。共和国预算赤字计划为 19 亿卢布，占GDP的 0.5%，处于经济安全指标范围内。
+
+预算保持社会导向，医疗卫生、教育、社会保护、文化和体育安排了更多资金。优先事项包括可及的医疗和现代药品、高质量教育、对有子女家庭的关怀，以及对最需要帮助者的支持。
+
+2026—2030 年经济社会发展规划的其他优先事项也增加了资金，包括道路、住房、科学、农工综合体等。
+
+为形成预算收入基础，税法典修订规定，对以白俄罗斯卢布设定的税率，按预测通胀水平进行指数化。
+
+规定了更便利的个人所得税申报和缴纳期限，安排简化企业手续并发展数字服务。法律还结合实施实践明确了部分条款，并加强了对滥用行为的防范。
+
+国家居民社会保护预算外基金预算，是结合本年度基金预算执行趋势和国家 2027 年经济社会发展预测主要指标编制的。
+
+基金预算收入安排为 428 亿卢布，支出 423 亿卢布，盈余 5 亿卢布。支出主要用于公民养老金保障和补助金发放。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797059189_50014_medium.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797058983_50013_medium.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797010171_50006_medium.png&q=75)
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797010865_50008_medium.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797010620_50007_medium.jpg&q=75)
+
+> 原文出處：[卢卡申科签署 2027 年主要预算税收文件](https://chn.belta.by/president/view/2027-50015-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有

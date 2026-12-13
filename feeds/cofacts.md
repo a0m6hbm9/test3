@@ -1,3 +1,103 @@
+### 10:23
+
+*2026-12-13 02:32｜Cofacts 真的假的（社群查核資料）*
+
+10:23
+
+11
+
+⑤.玖玖/差1w
+
+不然你來處理我嘛
+
+我等你啦
+
+等你跟我輸贏歐
+
+智障該吃藥了
+
+對方回收一則訊息
+
+搞不清楚狀況回去找你那個把自
+
+己胸p很大的人
+
+你想幫你家小寶貝出頭歐 但是你
+
+的頭夠用嗎
+
+我建議你去看看腦子是不是裝屎
+
+10:15
+
+你們製圖師也可以換一個人你們
+
+用gpt真的很難看
+
+聊一聊...
+
+5G 100
+
+處關係
+
+Δί
+
+> 原文出處：[10:23](https://cofacts.tw/article/PTk-baIBEY7yIwhpiZvK)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+### 換侯，柯正侯副，是奪權的工具
+
+*2026-12-13 02:16｜Cofacts 真的假的（社群查核資料）*
+
+換侯，柯正侯副，是奪權的工具：
+
+在2026年九合一選舉前夕，鄭麗文接受了《鏡週刊》與鏡電視的專訪。由於鏡傳媒體系常被在野陣營視為立場偏綠，且鄭麗文在專訪中提及「國民黨不能靠別人、自立自強很重要」、「選後檢討與友黨合作模式」，甚至脫口說出「跟新潮流、民進黨比較熟」，引發藍白陣營內部對她破壞「藍白合」以及向綠營媒體遞橄欖枝的強烈不滿。
+
+> 原文出處：[換侯，柯正侯副，是奪權的工具](https://cofacts.tw/article/2ssylixalvpkr)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+### 解釋一下啊？！
+
+*2026-12-13 02:15｜Cofacts 真的假的（社群查核資料）*
+
+解釋一下啊？！
+
+說說看，鄭叛子是否想回培育牠的旻近黨懷抱？
+
+旻近黨大烙賽，黨工為了抵制旻近黨亂政亂為，卻因連署書的問題，被旻近黨司法左右手鏡檢每天加工，致多人被起訴被判刑，鄭叛子身為黨主席竟然跑去和這種黴體談心，她如何對得起這麼多的黨工？
+
+原來牠潛伏在國民黨，是來摧毀國民黨的？
+
+否則牠怎會上鏡檢這種黴體談心？
+
+你來解釋一下？
+
+> 原文出處：[解釋一下啊？！](https://cofacts.tw/article/1g3va3ru9bik5)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+### 支持鄭麗文的名嘴都去參加立委補選，但不要搶著選金門，如鄭麗文的選戰策略是對的，那麼這些名嘴都會選上，不要等著不分區，讓我們用實戰應證一下，支持鄭麗文的名嘴敢嗎？
+
+*2026-12-13 02:15｜Cofacts 真的假的（社群查核資料）*
+
+支持鄭麗文的名嘴都去參加立委補選，但不要搶著選金門，如鄭麗文的選戰策略是對的，那麼這些名嘴都會選上，不要等著不分區，讓我們用實戰應證一下，支持鄭麗文的名嘴敢嗎？
+
+> 原文出處：[支持鄭麗文的名嘴都去參加立委補選，但不要搶著選金門，如鄭麗文的選戰策略是對的，那麼這些名嘴都會選上，不要等著不分區，讓我們用實戰應證一下，支持鄭麗文的名嘴敢嗎？](https://cofacts.tw/article/322iujcgs1clz)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+### https://youtube.com/shorts/GH_GGKFgl0Y?si=rI8luON3ffuHnaCa
+
+*2026-12-13 01:57｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/GH_GGKFgl0Y?si=rI8luON3ffuHnaCa
+
+> 原文出處：[https://youtube.com/shorts/GH_GGKFgl0Y?si=rI8luON3ffuHnaCa](https://cofacts.tw/article/pwrxy68fh56y)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ### https://youtube.com/shorts/6mjGdUneWzg?si=Xq0JqPA6XSTAhsXQ
 
 *2026-12-13 01:20｜Cofacts 真的假的（社群查核資料）*
@@ -2295,185 +2395,3 @@ https://youtube.com/shorts/4DUNlRC9bO4?si=X_cAnbiSQ9Zud9q1
 https://orange.udn.com/orange/story/121415/9929982?utm_source=facebook&utm_medium=udnorange&utm_campaign=fbpost&fbclid=IwZnRzaAWJcGlleHRuA2FlbQIxMQBwZG9mBWZkaWQWUT5NpmQOvIkJeJO6ryYGGduk2XOUJXNydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR_o0WyT2fqd-sYwkOjMDsST6NJqyWgBu-41fPPYpDRl3Y6NAzc2C9OPV1_Fpw_aem_JmIuJNw4cjm9hLGnZo7LVQ#catalog-anchor_3
 
 > 原文出處：[https://orange.udn.com/orange/story/121415/9929982?utm_source=facebook&utm_mediu…](https://cofacts.tw/article/3h682jx962g5c)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-### https://www.msn.com/zh-tw/news/other/%E7%8E%8B%E9%B4%BB%E8%96%87%E8%AA%8D%E4%BA%…
-
-*2026-12-11 23:06｜Cofacts 真的假的（社群查核資料）*
-
-https://www.msn.com/zh-tw/news/other/%E7%8E%8B%E9%B4%BB%E8%96%87%E8%AA%8D%E4%BA%86%E4%B8%88%E5%A4%AB%E6%98%AF%E7%B5%B1%E6%88%B0%E9%AB%98%E5%B1%A4-%E5%BE%8B%E5%B8%AB%E6%9B%AC%E6%88%AA%E5%9C%96-%E7%B6%B2%E6%86%82-%E7%95%B6%E7%AB%8B%E5%A7%94%E6%9C%89%E5%9C%8B%E5%AE%89%E5%95%8F%E9%A1%8C/ar-AA2jjugH?ocid=msedgdhp&pc=U531&cvid=6b1bfeeb499c46bc9ea07619963eaa61&ei=12
-
-> 原文出處：[https://www.msn.com/zh-tw/news/other/%E7%8E%8B%E9%B4%BB%E8%96%87%E8%AA%8D%E4%BA%…](https://cofacts.tw/article/18igcykzp8x94)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-### https://youtube.com/shorts/1mNoFQPwOcQ?si=PyNeweE1O7BaBmrU
-
-*2026-12-11 23:01｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/1mNoFQPwOcQ?si=PyNeweE1O7BaBmrU
-
-> 原文出處：[https://youtube.com/shorts/1mNoFQPwOcQ?si=PyNeweE1O7BaBmrU](https://cofacts.tw/article/3kxguwdu0jj9m)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-### 18:45
-
-*2026-12-11 22:16｜Cofacts 真的假的（社群查核資料）*
-
-18:45
-
-Uber citi
-
-56100
-
-1 感覺是新的傳染性病毒 建議大家出門戴口罩,前....
-
-https://www.threads.com/share/BCSiMFWuUf
-
-登入
-
-開啟應用程式
-
-_blueba___ 16小時
-
-1感覺是新的傳染性病毒
-
-建議大家出門戴口罩,前幾天被莫名其妙的病毒擊落
-
-全身酸痛然後皮膚的感覺就像被燙傷,碰一下就痛!
-
-還會咳嗽咳到肺很痛外加上吐下瀉
-
-一下低燒一下高燒非常可怕!
-
-用盡最後的力氣打這篇文警告大家
-
-這病毒不是開玩笑的比Covid還痛苦 翻譯
-
-5.4萬 Q 525
-
-G 3,127
-
-4.0 萬
-
-已置頂
-
-_blueba___ 14小時.作者
-
-做了新冠快篩
-
-第一次快篩兩條(症狀慢慢出來的時候)
-
-第二次快篩一條(症狀徹底失控的時候)
-
-吃新冠的藥完全不會有用 越吃越痛苦
-
-真的完全不知道是什麼怪病毒
-
-有可能是變異新冠(也不是A流) 翻譯
-
-3,545
-
-9
-
-16
-
-204
-
-wash22222 11小時
-
-最近超多人在狂咳還都不戴口罩...有夠沒水準 翻譯
-
-4,781
-
-36 A 210
-
-+
-
-бо
-
-> 原文出處：[18:45](https://cofacts.tw/article/qTktZ6IBEY7yIwhp6Y-D)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-### 18:43 Uber citi
-
-*2026-12-11 22:16｜Cofacts 真的假的（社群查核資料）*
-
-18:43 Uber citi
-
-56100
-
-出門都開始戴口罩了 台灣首例!新冠PJ.2.1變異.....
-
-https://www.threads.com/share/BAYU6mA6jb
-
-登入
-
-開啟應用程式
-
-ssnina.ya 1小時
-
-出門都開始戴口罩了。
-
-台灣首例!新冠PJ.2.1變異株
-
-是30多歲男印尼入境確診
-
-我覺得很可怕
-
-因為有人稱他是新冠2.0
-
-比他還可怕兩倍 喉嚨痛兩倍
-
-祝大家與孩子們都平安健康康 翻譯
-
-4,831
-
-50 G 127
-
-white934252021分鐘
-
-4,732
-
-把關沒有 開放一堆廢物執政 翻譯
-
-13
-
-bigfoxmi1111 29分鐘
-
-居然還沒有結束 怎麼變得那麼可怕 希望台灣沒事! 翻譯
-
-13
-
-zoe..081012分鐘
-
-公司不讓戴口罩的
-
-+
-
-бо
-
-> 原文出處：[18:43 Uber citi](https://cofacts.tw/article/qDktZ6IBEY7yIwhp6Y-C)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-### https://m.mobile01.com/topicdetail.php?f=507&t=7233493
-
-*2026-12-11 18:49｜Cofacts 真的假的（社群查核資料）*
-
-https://m.mobile01.com/topicdetail.php?f=507&t=7233493
-
-> 原文出處：[https://m.mobile01.com/topicdetail.php?f=507&t=7233493](https://cofacts.tw/article/tw6eryqr58d5)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-### 又逮到機會賺錢囉……
-
-*2026-12-11 15:26｜Cofacts 真的假的（社群查核資料）*
-
-又逮到機會賺錢囉……
-
-> 原文出處：[又逮到機會賺錢囉……](https://cofacts.tw/article/1zn8q7pyh3r2k)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

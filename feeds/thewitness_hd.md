@@ -1,3 +1,61 @@
+### 《法庭線》焦點報道　2026.12.6-12.12
+
+*2026-12-13 02:36｜The Witness*
+
+宏福苑大火一年 哀傷的模樣
+
+47人案終極上訴許可申請 官押後頒決定
+
+![47人案 終極上訴許可 隧道（Nasha Chan 攝）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F16.png&q=75)
+
+![47人案 終極上訴許可 劉偉聰（Nasha Chan 攝）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0356_01_content_02-copy-1.jpg&q=75)
+
+![47人案 終極上訴許可 岑子杰 彤媽（Nasha Chan 攝）](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F18.png&q=75)
+
+警不展示編號被裁違人權法 政府上訴
+
+![防暴警 LINK](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-09-08-1.png&q=75)
+
+運輸署收緊傳媒查車牌 記協提司法覆核敗訴 官接納涉公眾利益豁免付訟費
+
+![運輸署收緊傳媒查車牌 記協提司法覆核敗訴 官接納涉公眾利益 豁免付政府一方訟費](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0353_02_link_01-copy.jpg&q=75)
+
+宏福苑業主周年大會 多名業主手持票紙離場 批合安未有列出業權份數
+
+![宏福苑業主周年大會 LINK](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-08-22.png&q=75)
+
+宏福大火一年專題 結語：怎樣面對哀傷？
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fimage.png&q=75)
+
+其他宏福苑相關報道
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fimage-1.png&q=75)
+
+內地生被控假冒公安串謀詐騙
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fimage-2.png&q=75)
+
+維園刺警案｜受襲警向施襲者索償 獲判逾66萬元賠償 官：被告惡毒、傷警自尊
+
+![維園刺警案｜受襲警向施襲者索償 獲判逾66萬元賠償 官：被告惡毒、傷警自尊](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0353_05_link_01-copy.jpg&q=75)
+
+總督察涉醫院醉酒行為不檢 上訴得直 官：警員不禮貌挑釁 上訴人反應可理解
+
+![總督察涉醫院醉酒行為不檢 上訴得直 官：警員不禮貌挑釁 上訴人反應可理解](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0353_06_link_01-copy.jpg&q=75)
+
+石牆花遭票控未交公司文件 代表指已申結業但未獲批 官接納非牟利性質罰6500元
+
+![石牆花](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F10%2F2026-10-28-04.png&q=75)
+
+為撞車傷者追認207天病假 外科醫生梁金豐被裁專業失當 罰停牌6月、暫緩兩年
+
+![醫委會 醫務委員會](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F02%2FIMG_4956-4.jpg&q=75)
+
+> 原文出處：[《法庭線》焦點報道　2026.12.6-12.12](https://thewitnesshk.com/%e3%80%8a%e6%b3%95%e5%ba%ad%e7%b7%9a%e3%80%8b%e7%84%a6%e9%bb%9e%e5%a0%b1%e9%81%9320261261212/)｜授權：CC BY 4.0
+
+
+---
 ### 【一周法庭線報】2026.12.6-12.12　47人案終極上訴；運輸署收緊傳媒查車牌；宏福苑業主大會
 
 *2026-12-12 12:10｜The Witness*
@@ -447,17 +505,3 @@
 訂閱／贊助／購物 ，支持《法庭線》 報道香港，記錄香港。
 
 > 原文出處：[警不展示編號被裁違人權法　政府上訴：踏浪者行動未結束　仍存「起底」憂慮](https://thewitnesshk.com/%e8%ad%a6%e4%b8%8d%e5%b1%95%e7%a4%ba%e7%b7%a8%e8%99%9f%e8%a2%ab%e8%a3%81%e9%81%95%e4%ba%ba%e6%ac%8a%e6%b3%95%e3%80%80%e6%94%bf%e5%ba%9c%e4%b8%8a%e8%a8%b4%ef%bc%9a%e8%b8%8f%e6%b5%aa%e8%80%85%e8%a1%8c/)｜授權：CC BY 4.0
-
-
----
-### 宏福苑五級火　3地盤工涉宏泰閣偷首飾現金　兩人擬認罪明年2月答辯
-
-*2026-12-10 08:26｜The Witness*
-
-宏福苑大火後需進行加固工程，3 名工人涉在宏泰閣一單位偷取價值約 9 萬元首飾，案件周四（10 日）在區域法院再訊。被告黃偉聲獲准以 1 萬元保釋，押至 2027 年 1 月 28 日再訊；余樣燦、張博凱擬認罪，押至 2027 年 2 月 25 日答辯，須繼續還押。
-
-被告余樣燦（32 歲）、黃偉聲（38 歲）及張博凱（32 歲），均報稱為地盤工人，被控一項盜竊罪，指他們於 2026 年 3 月 5 日，在宏福苑宏泰閣（E 座）某單位，偷竊一條頸鏈連吊墜、五隻戒指、一隻手鐲以及 22,730 元現金，而上述物品為他人的財產。
-
-第四年，我們仍在現場。 支持《法庭線》 ，讓我們走得更遠。
-
-> 原文出處：[宏福苑五級火　3地盤工涉宏泰閣偷首飾現金　兩人擬認罪明年2月答辯](https://thewitnesshk.com/%e5%ae%8f%e7%a6%8f%e8%8b%91%e4%ba%94%e7%b4%9a%e7%81%ab%e3%80%803%e5%9c%b0%e7%9b%a4%e5%b7%a5%e6%b6%89%e5%ae%8f%e6%b3%b0%e9%96%a3%e5%81%b7%e9%a6%96%e9%a3%be%e7%8f%be%e9%87%91%e3%80%80%e5%85%a9%e4%ba%ba/)｜授權：CC BY 4.0

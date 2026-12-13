@@ -1,26 +1,26 @@
-### 百萬行即將啓步 天雨無阻參與者善心
+### 特區政府公祭儀式悼念南京大屠殺死難者
 
-*2026-12-13 09:30｜澳廣視 TDM（澳門廣播電視）*
+*2026-12-13 10:07｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F417dbec62846b774e4ba5320ebf6226b.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9821e80f1a8b00a6d4eac7af08eefd82.jpg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F193618a0e202a3aab35e36528b0ac8ea.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4f29821f1c61268547a66bdacf2f39ea.jpg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb4f45109a040a585c5fbd4b32a086e02.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff2f5b092a1a0f8bec8ef1799c5155584.jpg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb5b938167f83a71a866e868bac8346cd.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8736f3623c59f5a87f4ae7f9f7d8074f.jpg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F79894ec1c337fbbad9b757e40cd92f86.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fbd6ea0eb85a40e75c03851761b812a8d.jpg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6ee5add3d599fc988820c317f5bf3414.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F18b3e6c6ddf3f59a18ef10e4a8e32650.jpg&q=75)
 
-(澳門電台消息) 第 43屆澳門公益金百萬行將於上午 10時在孫逸仙大馬路近觀音像舉行起步儀式。早上 8時許陸續有參加者到場準備。
+(澳門電台消息) 今日(13日)是南京大屠殺死難者國家公祭日，澳門特區政府早上在路環保安高校舉行公祭儀式。行政長官岑浩輝、全國政協副主席何厚鏵、澳門中聯辦主任鄭新聰、外交部駐澳特派員公署特派員卞立新、解放軍駐澳部隊司令員陳文勝，以及本澳主要官員和社會各界約 300人出席。
 
-受訪的大二學生稱，第 4年參加百萬行，行善盡一分力，認為做善事後心情更愉快，將繼續參與百萬行，並鼓勵身邊朋友加入；有組織學生參加百萬行的學校老師稱，將與學生行足全程，認為參與公益活動既能行善，也有益健康；有受訪的童軍稱，團隊約 400人參加百萬行，沿途將在道路兩側協助維持秩序，他又稱，雖然受天雨影響，無阻參與公益活動。
+儀式在早上 9時開始，全場默哀 1分鐘，儀仗隊手持花圈步操至獻花台，行政長官及公祭代表到獻花台前敬獻花圈，逐一整理花圈兩旁緞帶。
 
-今年百萬行路線將途經西灣湖大馬路，終點為媽閣廟前地，全程約 3公里。上午 8時至下午 2時半，孫逸仙大馬路、西灣湖廣場、媽閣上街等一帶道路實施臨時交通管制措施，多條巴士路線須改道行駛並調整停靠站點。 (黃偉昌 何嘉敏)
+儀式有約 170名勞校中學的師生參加。林同學表示，當看到儀仗隊手持花圈入場時，心情非常沉重，認為作為青少年應該要珍惜當下的幸福生活，明白今天的和平來之不易；黃同學稱感觸良多，在儀式上感受到大家凝聚的團結力量，共同表達銘記歷史、珍愛和平的心願，讓她深刻體會到這段歷史的重要性。(蔡宛凌 李芬艷)
 
-> 原文出處：[百萬行即將啓步 天雨無阻參與者善心](https://www.tdm.com.mo/zh-hant/news/1272207)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+> 原文出處：[特區政府公祭儀式悼念南京大屠殺死難者](https://www.tdm.com.mo/zh-hant/news/1272216)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
 
 
 ---
@@ -60,6 +60,50 @@
 
 
 ---
+### 廉署: 涉特別的士調查料明年上半年公布結果
+
+*2026-12-13 10:33｜澳廣視 TDM（澳門廣播電視）*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1d31dda0acbda761ec5ccd10631731d1.jpg&q=75)
+
+(澳門電台消息) 廉署表示，有關特別的士投訴的調查接近尾聲，預計明年 (2027年)上半年公佈調查結果。
+
+廉政專員歐陽湘受訪表示，關於特別的士的案件仍在調查當中，尚有少量措施須採取，整體調查已接近尾聲。她又稱，調查集中交通事務局在監管過程中是否存在行政違法、監管不當，相關制度是否存在漏洞，以及審計揭露事件後交通局的跟進情況。至於是否涉及公務人員失職等情況，歐陽湘稱需等全部調查完成後才有定論。
+
+審計報告去年 (2025年)揭發交通事務局未有嚴謹監察特別的士服務，影響公共利益。廉署其後表示接獲相關投訴個案，並開立案件調查。 (陳彩新 李芬艷)
+
+> 原文出處：[廉署: 涉特別的士調查料明年上半年公布結果](https://www.tdm.com.mo/zh-hant/news/1272225)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+
+
+---
+### 百萬行啟步 岑浩輝主持起步式
+
+*2026-12-13 10:17｜澳廣視 TDM（澳門廣播電視）*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4c97e7f30b06116866a7eb5494c24650.jpg&q=55)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb1de133133ee0e38f865cbfdc23baadc.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9a3f3f4e92b5bc675fe8461d65098a22.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2b0ba65ff642071f1e4452646e3e8d03.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2b45a4f7900aadb6f2246da115b1f33b.jpg&q=70)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc7b8613709a8b03d578e4c16403d9b87.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa60770f50073fcac24acdd351c4a1d08.jpg&q=65)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fec2c0f72c7b62a0ad769716f7f5662dc.jpg&q=75)
+
+(澳門電台消息) 第 43屆澳門公益金百萬行舉行，行政長官岑浩輝、全國政協副主席何厚鏵、澳門中聯辦副主任呂玉印，以及外交部駐澳特派員公署特派員卞立新等主持起步儀式。
+
+主辦百萬行的澳門日報讀者公益基金會會長賀定一稱，雖然今日 (13日) 有雨，但完全沒有影響市民熱心公益、慷慨解囊的善心，展現澳門小城充滿愛心、守望相助、和衷共濟的精神。她又預計今屆百萬行逾 4萬人參與，而至今籌得善款逾 1,600萬元，已達到預期目標，善款將用於緊急救援、扶助弱勢、教育資助及協助弱勢群體等，力求更精準地幫助社會上有需要的人，傳遞各界人士的關愛。 (郭錦冰 黃偉昌 梁婉琦)
+
+> 原文出處：[百萬行啟步 岑浩輝主持起步式](https://www.tdm.com.mo/zh-hant/news/1272222)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+
+
+---
 ### 南京大屠殺公祭日 紀念館下半旗悼死難者
 
 *2026-12-13 09:52｜澳廣視 TDM（澳門廣播電視）*
@@ -73,6 +117,32 @@
 紀念館上午 10時將舉行公祭儀式，館內並設有和平法會、燭光祭等活動。江蘇全省抗戰類愛國主義教育基地、南京市 17處南京大屠殺遇難同胞叢葬地，以及全球僑團、華文學校等同步舉行悼念活動。 (何嘉敏)
 
 > 原文出處：[南京大屠殺公祭日 紀念館下半旗悼死難者](https://www.tdm.com.mo/zh-hant/news/1272213)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+
+
+---
+### 百萬行即將啟步 天雨無阻參與者善心
+
+*2026-12-13 09:30｜澳廣視 TDM（澳門廣播電視）*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F417dbec62846b774e4ba5320ebf6226b.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F193618a0e202a3aab35e36528b0ac8ea.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb4f45109a040a585c5fbd4b32a086e02.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb5b938167f83a71a866e868bac8346cd.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F79894ec1c337fbbad9b757e40cd92f86.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6ee5add3d599fc988820c317f5bf3414.jpg&q=75)
+
+(澳門電台消息) 第 43屆澳門公益金百萬行將於上午 10時在孫逸仙大馬路近觀音像舉行起步儀式。早上 8時許陸續有參加者到場準備。
+
+受訪的大二學生稱，第 4年參加百萬行，行善盡一分力，認為做善事後心情更愉快，將繼續參與百萬行，並鼓勵身邊朋友加入；有組織學生參加百萬行的學校老師稱，將與學生行足全程，認為參與公益活動既能行善，也有益健康；有受訪的童軍稱，團隊約 400人參加百萬行，沿途將在道路兩側協助維持秩序，他又稱，雖然受天雨影響，無阻參與公益活動。
+
+今年百萬行路線將途經西灣湖大馬路，終點為媽閣廟前地，全程約 3公里。上午 8時至下午 2時半，孫逸仙大馬路、西灣湖廣場、媽閣上街等一帶道路實施臨時交通管制措施，多條巴士路線須改道行駛並調整停靠站點。 (黃偉昌 何嘉敏)
+
+> 原文出處：[百萬行即將啟步 天雨無阻參與者善心](https://www.tdm.com.mo/zh-hant/news/1272207)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
 
 
 ---
@@ -1765,55 +1835,3 @@ NBA盃，波士頓塞爾特人 94:84撃敗聖安東尼奧馬刺，首度奪得�
 中小企業發展聯盟舉辦澳門中小企十大光榮榜頒獎典禮，理事長胡達忠表示，今年累計超過350家企業報名參加，74家企業獲提名。他又指，過去一年面對複雜的經濟環境，越來越多企業主動進行數字化轉型，很多傳統老店大膽創新，而新生代企業家的新理念為經濟注入動能，這些改變正是企業家們為澳門經濟適度多元發展作出的努力。經濟及科技發展局局長邱潤華表示，特區政府一直高度重視中小企業的發展需求，會持續透過各項政策措施助力中小企業提質發展。
 
 > 原文出處：[中小企團體指企業主動轉型注新動能](https://www.tdm.com.mo/zh-hant/news/1271841)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
-
-
----
-### 三常會續審特定業務法案關注網吧監管
-
-*2026-12-11 23:15｜澳廣視 TDM（澳門廣播電視）*
-
-立法會第三常設委員會繼續細則性審議《特定業務及活動的規管制度》。委員會關注法案在網吧監管方面缺乏規範相關電子遊戲內容。
-
-立法會第三常設委員會主席梁孫旭：“政府針對這方面亦回應，對於網吧的一些電腦載有涉及到血腥、暴力或驚嚇的內容，又或禁止未滿16歲人士遊玩的電子遊戲的情況，亦考慮到參考第47/98/M號法令相關的條文，亦會調整法案的規定內容，以堵塞相關的漏洞。（政府）考慮到法案要求網吧附有安裝過濾軟件、禁止未成年人進入及逗留僅供成年人使用的電腦區域等義務，相信已達到監管及保護未成年人的目的，故此建議刪除保存未成年人曾瀏覽內容資訊三個月的相關規定。”
-
-> 原文出處：[三常會續審特定業務法案關注網吧監管](https://www.tdm.com.mo/zh-hant/news/1271844)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
-
-
----
-### “樂動濠江”澳門國際音樂文化嘉年華舉行
-
-*2026-12-11 23:15｜澳廣視 TDM（澳門廣播電視）*
-
-“樂動濠江”澳門國際音樂文化嘉年華一連兩天在戶外表演區舉行。有觀眾表示首晚音樂會氣氛良好，離場的交通安排亦不錯。主辦單位強調活動門票嚴禁轉售、倒賣或用作任何推廣或商業用途，如發現有違反的情況，該門票將被取消，持票人亦將被拒絕入場。
-
-一連兩天“樂動濠江”澳門國際音樂文化嘉年華以“海上絲綢之路的文化相遇”為主題，首日下午舉行的“樂動大道沉浸式文化體驗”，設市集和音樂表演等，吸引不少市民和旅客到場。
-
-旅客：“（有文化表演）會更好玩，一次可以體驗到不同的東西，所以我們是更喜有這種，可以一次體驗，不同事物的活動。＂
-
-商戶：“設有消費券吸引客人到這裡消費，以明星和活動吸引很多香港人、澳門人和內地人到場，帶動消費（生意額）增加差不多20%。＂
-
-首日晚上舉行的《揚帆遠航大灣區2027新年音樂會》吸引了大批觀眾到場，有觀眾認為音樂會氣氛良好，而活動散場後，大批觀眾離場，沿途有離場指引，設多個指示牌，亦有人員在現場指引，有觀眾稱離場時可乘搭免費接駁巴士或輕軌，認為安排不錯。
-
-觀眾：“可能對紓緩人流有很大幫助，因為現場的人還是很多的，如果能夠有免費的等待的公共交通，可盡快紓緩這邊的交通壓力。＂
-
-觀眾：“很清晰的，我從橫琴口岸出來的時候，也有很多紫色牌子指示入場內，因為我也看到澳門特區政府很不錯的是，可以拿著票根去免費乘輕軌，有很多種備用的方式，可以回到珠海或大灣區。＂
-
-嘉年華一連兩天，下午三時半至晚上九時在澳門戶外表演區舉行。
-
-> 原文出處：[“樂動濠江”澳門國際音樂文化嘉年華舉行](https://www.tdm.com.mo/zh-hant/news/1271847)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
-
-
----
-### 據報以軍空襲加沙3死8傷
-
-*2026-12-11 22:47｜澳廣視 TDM（澳門廣播電視）*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7c655156a14b8c0bb114388f357bb133.jpg&q=75)
-
-(澳門電台消息) 巴勒斯坦傳媒報道，以色列國防軍向加沙多地發動空襲，造成至少 3人死亡，8人受傷，今次是以色列新任總理艾森科特上任以來，以軍對加沙發動的首次襲擊。
-
-新華社引述加沙醫療部門消息稱，以軍當地週五 (11日)清晨空襲加沙城南部及汗尤尼斯，兩處安置難民的帳篷被擊中，造成死傷。
-
-艾森科特週四 (10日)就任以色列總理，他表示，新政府將瓦解哈馬斯在加沙的治理和軍事能力。(鄭婉英 李美琪)
-
-> 原文出處：[據報以軍空襲加沙3死8傷](https://www.tdm.com.mo/zh-hant/news/1271868)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾

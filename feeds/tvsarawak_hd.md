@@ -212,20 +212,22 @@ Selesai mengundi, kedua-duanya akan kembali ke tempat kerja masing-masing, denga
 
 
 ---
-### Charvee teruja mengundi kali pertama pada usia 18 tahun di Padungan - TVS
+### 峇旺阿山投票结束 投票率达64.48% - TVS
 
-*2026-12-12 02:21*
+*2026-12-12 08:50*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-6-3.png&q=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-12-at-2.44.18-PM-e1797058400726.jpeg&q=75)
 
-KUCHING, 12 Dis: Berpeluang mengundi buat kali pertama sebaik mencapai usia 18 tahun menjadi pengalaman bermakna buat Charvee Sim, pengundi muda bagi kerusi Dewan Undangan Negeri (DUN) Padungan.
+（诗巫12日讯）截至今天下午2时，峇旺阿山选区全部25个投票中心的9个已经关闭。投票率达到64.48%，共有1万4527名选民完成投票。
 
-Charvee yang hadir bersama ibu bapanya di pusat mengundi Sekolah Menengah Kebangsaan (SMK) Kuching High, di sini, pagi ini, mengakui teruja kerana tidak perlu menunggu lama untuk merasai pengalaman mengundi selepas mencapai usia kelayakan.
+其余16个投票中心将陆续关闭，整个投票程序预计于今天下午5时30分结束。
 
-“Saya berasa seperti dapat melakukan sesuatu untuk negara dengan menunaikan tanggungjawab sebagai pengundi. Saya berharap semuanya berjalan lancar,” katanya ketika ditemui TVS.
+由于部分投票中心的选民人数较少，尤其是位于内陆地区及长屋的投票中心，因此提早结束投票。
 
-Menurut Charvee, peluang itu cukup istimewa baginya memandangkan pilihan raya lazimnya diadakan lima tahun sekali.
+本届砂选举，峇旺阿山选区共有2万2832名注册选民，包括2万2776名普通选民及56名提前投票选民，其中1346人是首次投票。
 
-Beliau turut berbangga kerana pada usia semuda 18 tahun, beliau sudah berpeluang mengambil bahagian dalam proses demokrasi serta menentukan masa depan negara menerusi undiannya. – TVS
+从选民结构比例来看，伊班裔占45.7%，华裔则占45.3%。
 
-> 原文出處：[Charvee teruja mengundi kali pertama pada usia 18 tahun di Padungan - TVS](https://www.tvsarawak.my/2026/12/12/charvee-teruja-mengundi-kali-pertama-pada-usia-18-tahun-di-padungan/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+所有投票程序结束后，选票箱将送往诗巫室内体育馆计票中心，进行开票及计票工作。
+
+> 原文出處：[峇旺阿山投票结束 投票率达64.48% - TVS](https://www.tvsarawak.my/2026/12/12/%e5%b3%87%e6%97%ba%e9%98%bf%e5%b1%b1%e6%8a%95%e7%a5%a8%e7%bb%93%e6%9d%9f-%e6%8a%95%e7%a5%a8%e7%8e%87%e8%be%be64-48/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾

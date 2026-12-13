@@ -1,3 +1,23 @@
+### Thousands rally against AfD party's rise to power
+
+*2026-12-13 09:11*
+
+Thousands rally against AfD party's rise to power
+
+2026-12-13 HKT 09:11
+
+![Demonstrators at Brandenburg Gate in Berlin protest against the Alternative for Germany party. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881320_1_20261213091200.jpg&q=75)
+
+Demonstrators at Brandenburg Gate in Berlin protest against the Alternative for Germany party. Photo: Reuters
+
+Tens of thousands of Germans protested nationwide on Saturday against the far right, days after it took power for the first time since World War II by winning control of the Saxony-Anhalt state government. The anti-immigration Alternative for Germany (AfD) took charge on Tuesday in the small eastern state, with its rising star Ulrich Siegmund securing the premiership three months after the party won regional elections. At the Brandenburg Gate in Berlin, protester Anna-Katharina Heuschen said she had cried for her one-year-old son's future when Siegmund clinched power for the AfD by winning a state parliament vote to become premier. Her son "is going to grow up in this society... and I want him to have a future worth living", Heuschen told AFP. The far-right victory deals a blow to conservative Chancellor Friedrich Merz, and is a political earthquake for a country that has long sought to atone for the atrocities of the Nazi era. "Germany was never fully de-Nazified," Heuschen said. "Fascism remains deeply embedded in some people's minds." Police said more than 20,000 people had protested in Hamburg and 8,000 in Berlin. Organisers said 130,000 people had joined protests in more than 40 cities across the country, including massive demonstrations in Munich, Duesseldorf and Leipzig. Siegmund has vowed to wage a "remigration offensive", launch "citizen patrols" to back the police, revise the school history curriculum to de-emphasise the Third Reich era and end funding for public media. Protester Martina Gaffron, whose grandfather was sent to a concentration camp during the war, said she was "nauseated" by Siegmund's win. Clutching a poster with a quote from Hannah Arendt — the German-born philosopher who fled the Nazis and later analysed the workings of totalitarianism — demonstrator Martin Hanke called the political situation "very dangerous" and said he was "sad" there were not more protesters in Berlin. Protest organisers called on the government to ban the AfD. But Merz has voiced scepticism about such a measure, saying he is waiting for the outcome of an AfD court case challenging the domestic intelligence service's designation of the party in Saxony-Anhalt as a "right-wing extremist" organisation. (AFP)
+
+Edited by Tony Sabine
+
+> 原文出處：[Thousands rally against AfD party's rise to power](https://news.rthk.hk/rthk/en/component/k2/1881320-20261213.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
 ### Fundraising drive, rallies for family of slain chef
 
 *2026-12-13 07:56*
@@ -58,11 +78,11 @@ After a decade in the making, Malaysia's China-backed, US$18 billion railway beg
 
 
 ---
-### Death toll rises, injuries top 1600 after Serbia blast
+### Death toll rises, injuries top 1700 after Serbia blast
 
 *2026-12-12 21:14*
 
-Death toll rises, injuries top 1600 after Serbia blast
+Death toll rises, injuries top 1700 after Serbia blast
 
 2026-12-12 HKT 21:14
 
@@ -70,11 +90,11 @@ Death toll rises, injuries top 1600 after Serbia blast
 
 Smoke and fire rise from the site of the explosion at an area housing a chemical industrial compound in Baric, Belgrade, Serbia. Photo: Reuters
 
-A series of blasts ripped through an explosives manufacturer in a suburb of Serbia's capital Belgrade early on Saturday, killing at least 11 people and injuring more than 1,600 as nearby residential areas sustained widespread damage. The initial explosion occurred at around 3am local time (10am Hong Kong time) and was followed by several secondary blasts. More than 20 Chinese nationals were in hospital, Xinhua news agency reported, citing the Chinese embassy in Serbia. Images shared on social media showed a ball of flame and a mushroom cloud reaching high into the night sky. The blasts shattered windows and ripped the roofs off houses, according to witnesses. Local officials ordered evacuations of areas near the facility run by Prva Iskra-Namenska Proizvodnja, a state-owned Serbian defence and chemical manufacturing company, located in Baric, roughly 20 kilometres southwest of central Belgrade. A firefighter was among the seven people killed, Ivan Cvijovic, the deputy head of the Belgrade police department, told Serbia's parliamentary committees for defence and health. "There was a small explosion... A couple of minutes later, my wife and I went to the window to see what was going on and saw a red glow," said injured survivor Dusan Vasic. "Within about 10 seconds, a massive detonation hit and threw us across the room like ragdolls, completely wrecking the windows, doors, and everything else," he said. Serbian authorities said an investigation would establish whether the cause of the initial blast was an accident or sabotage. Established in 1938, the facility produces high explosives and defence materials for military and civilian use. "There are fatalities," Luka Causic, the head of the department for emergency situations at the interior ministry, told reporters, though he did not give a precise death toll. The blasts come at a complicated time for Serbia. A student-backed movement won a historic election to oust long-standing ruler Aleksandar Vucic in October, but it is yet to form a government. "We are not ruling out any possibility, including the possibility of sabotage," Bratislav Gasic, the outgoing defence minister, told Tanjug news agency. "The competent state authorities will thoroughly investigate all circumstances that led to this catastrophe." There has been an outpouring of condolences globally. Moscow expressed condolences to Serbia and said it stands ready to provide assistance. British Foreign Minister Ed Miliband said he was shocked and saddened by the development. (Reuters/Xinhua) _____________________________
+A series of blasts ripped through an explosives manufacturer in a suburb of Serbia's capital Belgrade early on Saturday, killing at least 11 people and injuring more than 1,700 as nearby residential areas sustained widespread damage. The initial explosion occurred at around 3am local time (10am Hong Kong time) and was followed by several secondary blasts. More than 20 Chinese nationals were in hospital, Xinhua news agency reported, citing the Chinese embassy in Serbia. Images shared on social media showed a ball of flame and a mushroom cloud reaching high into the night sky. The blasts shattered windows and ripped the roofs off houses, according to witnesses. Local officials ordered evacuations of areas near the facility run by Prva Iskra-Namenska Proizvodnja, a state-owned Serbian defence and chemical manufacturing company, located in Baric, roughly 20 kilometres southwest of central Belgrade. A firefighter was among the seven people killed, Ivan Cvijovic, the deputy head of the Belgrade police department, told Serbia's parliamentary committees for defence and health. "There was a small explosion... A couple of minutes later, my wife and I went to the window to see what was going on and saw a red glow," said injured survivor Dusan Vasic. "Within about 10 seconds, a massive detonation hit and threw us across the room like ragdolls, completely wrecking the windows, doors, and everything else," he said. Serbian authorities said an investigation would establish whether the cause of the initial blast was an accident or sabotage. Established in 1938, the facility produces high explosives and defence materials for military and civilian use. "There are fatalities," Luka Causic, the head of the department for emergency situations at the interior ministry, told reporters, though he did not give a precise death toll. The blasts come at a complicated time for Serbia. A student-backed movement won a historic election to oust long-standing ruler Aleksandar Vucic in October, but it is yet to form a government. "We are not ruling out any possibility, including the possibility of sabotage," Bratislav Gasic, the outgoing defence minister, told Tanjug news agency. "The competent state authorities will thoroughly investigate all circumstances that led to this catastrophe." There has been an outpouring of condolences globally. Moscow expressed condolences to Serbia and said it stands ready to provide assistance. British Foreign Minister Ed Miliband said he was shocked and saddened by the development. (Reuters/Xinhua) _____________________________
 
 Last updated: 2026-12-12 HKT 23:26
 
-> 原文出處：[Death toll rises, injuries top 1600 after Serbia blast](https://news.rthk.hk/rthk/en/component/k2/1881301-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[Death toll rises, injuries top 1700 after Serbia blast](https://news.rthk.hk/rthk/en/component/k2/1881301-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -1991,23 +2011,3 @@ Last updated: 2026-12-09 HKT 14:02
 Edited by Edmond Fong
 
 > 原文出處：[HKO issues first-ever December rainstorm warning](https://news.rthk.hk/rthk/en/component/k2/1880848-20261209.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-### HSI opens lower ahead of Fed rate decision
-
-*2026-12-09 10:51*
-
-HSI opens lower ahead of Fed rate decision
-
-2026-12-09 HKT 10:51
-
-![The Hang Seng Index opens 0.64 percent lower on Wednesday. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880845_1_20261209105148.jpg&q=75)
-
-The Hang Seng Index opens 0.64 percent lower on Wednesday. File photo: RTHK
-
-Local and regional markets mostly traded lower on Wednesday, as investors strapped in for the US Federal Reserve's last policy decision of the year. In Hong Kong, the Hang Seng Index lost 144 points, or 0.64 percent, to open at 22,408. Mainland financial markets also opened lower, with the benchmark Shanghai Composite Index down 0.26 percent at 3,630. The Shenzhen Component Index opened 0.77 percent lower at 10,685. The Fed is scheduled to announce its policy decision on Thursday morning Hong Kong time. Traders see a 95 percent chance of a 25-basis-point rate hike and a 5 percent chance of a larger 50-bp increase, according to CME Group's FedWatch Tool. The US central bank raised interest rates for the first time in three years in September, and Fed officials have said they remained focused on bringing inflation back under control. The stock market in New Zealand barely moved on Wednesday after the central bank raised interest rates for the third and final time this year, as widely expected, while Australian stocks fell as heavyweight miners and financials lost ground. New Zealand's benchmark S&P/NZX 50 index rose 0.3 per cent to 14,089 in early afternoon trading, holding broadly steady after the rate decision. The Reserve Bank of New Zealand raised its benchmark rate by 25 basis points to 3 percent to steer inflation back within its 1-3 percent target range, after pausing in October to cushion the impact of two consecutive rate hikes earlier this year. The central bank also signalled that further rate increases would likely be needed. (Xinhua/Reuters)
-
-Edited by Edmond Fong
-
-> 原文出處：[HSI opens lower ahead of Fed rate decision](https://news.rthk.hk/rthk/en/component/k2/1880845-20261209.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
