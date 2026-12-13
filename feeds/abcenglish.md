@@ -1,3 +1,63 @@
+### Live: Aussies looking to extend lead as Perth Test goes down to wire
+
+*2026-12-13 01:52｜Chris De Silva and Henry Hanson*
+
+The Black Caps begin day five hoping for the quick wickets that could set up a famous win in the first Test at Perth Stadium. Follow live.
+
+> 原文出處：[Live: Aussies looking to extend lead as Perth Test goes down to wire](https://www.abc.net.au/news/2026-12-13/live-updates-australia-vs-new-zealand-perth-test-day-five/107494002)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+### Matildas ace shines for Chelsea in Women's Super League
+
+*2026-12-13 01:50*
+
+Ellie Carpenter continues to demonstrate why she is among Australia's premier footballers with a brilliant performance in Chelsea's 5-1 win over London City Lionesses.
+
+> 原文出處：[Matildas ace shines for Chelsea in Women's Super League](https://www.abc.net.au/news/2026-12-13/football-womens-super-league-chelsea-ellie-carpenter-london-city/107494004)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+### Union claims workplace breaches at Mandurah Hospital site
+
+*2026-12-13 01:39｜Neve Brissenden*
+
+The Electrical Trades Union is taking court action over alleged safety failures at Mandurah Hospital site.
+
+> 原文出處：[Union claims workplace breaches at Mandurah Hospital site](https://www.abc.net.au/news/2026-12-13/court-action-over-alleged-safety-issues-at-mandurah-hospital/107493054)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+### PM demands AI companies help solve hacking wave ahead of G20
+
+*2026-12-13 01:20｜Jane Norman*
+
+Anthony Albanese has demanded US artificial intelligence companies "be a solution, not an accelerant" to the unprecedented wave of cyber attacks hitting governments and businesses globally, as he arrived in Miami for the G20 Leaders' Summit.
+
+> 原文出處：[PM demands AI companies help solve hacking wave ahead of G20](https://www.abc.net.au/news/2026-12-13/pm-demands-ai-companies-help-solve-hacking-wave-ahead-of-g20/107493938)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+### Push for birthing on country access in all Australian hospitals
+
+*2026-12-13 01:03｜Marina Trajkovich*
+
+Advocates and First Nations mums forced to birth off country due to doctor shortages are calling for Indigenous-led alternatives, with a new national road map hoped to improve health outcomes across the country.
+
+> 原文出處：[Push for birthing on country access in all Australian hospitals](https://www.abc.net.au/news/2026-12-13/new-roadmap-calls-for-birthing-on-country-model-indigenous-women/107422074)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+### Live: Tim Tszyu fights for world title against Erislandy Lara
+
+*2026-12-13 00:46｜Jon Healy*
+
+Tim Tszyu fights American Erislandy Lara in a middleweight bout on the Gold Coast for a chance to return to the ranks of world champions. Follow live.
+
+> 原文出處：[Live: Tim Tszyu fights for world title against Erislandy Lara](https://www.abc.net.au/news/2026-12-13/live-tim-tszyu-vs-erislandy-lara-boxing-fight/107492344)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ### Police seek e-scooter rider after hit-and-run crash injures pedestrian
 
 *2026-12-13 00:41｜Sian Johnson*
@@ -18,13 +78,13 @@ A Tasmanian shopkeeper says theft and antisocial behaviour is getting worse, as 
 
 
 ---
-### Zempilas taking inspiration from Labor's Victorian election drubbing
+### One Nation preferences on table as Zempilas plots 2029 election win
 
 *2026-12-13 00:17｜Keane Bourke*
 
-An historic result for his Liberal-National colleagues in Victoria has given WA Opposition Leader Basil Zempilas some wind in his sails, and its a success he's hoping to replicate in a little over two years time.
+An historic result for his Liberal-National colleagues in Victoria has given WA Opposition Leader Basil Zempilas some wind in his sails, and its a success he's hoping to replicate in a little over two years' time.
 
-> 原文出處：[Zempilas taking inspiration from Labor's Victorian election drubbing](https://www.abc.net.au/news/2026-12-13/basil-zempilas-wa-liberal-leader-takes-inspiration-from-victoria/107486814)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[One Nation preferences on table as Zempilas plots 2029 election win](https://www.abc.net.au/news/2026-12-13/basil-zempilas-wa-liberal-leader-takes-inspiration-from-victoria/107486814)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -150,7 +210,7 @@ Researchers have 18 months to prove a precision-fermentation process can halve t
 ---
 ### Mementos from Bondi embody 'hope and compassion' out of darkness
 
-*2026-12-12 20:59*
+*2026-12-12 20:59｜Jessica Kidd*
 
 Hundreds of objects and eyewitness testimonies will form part of a new exhibition which charts the rise in racism towards Jewish Australians and the Bondi Beach terror attack.
 
@@ -185,63 +245,3 @@ Serbia has declared three days of mourning after a series of blasts at an explos
 It takes on average more than four months to process a new firearm licence application in Victoria, on top of a mandatory 28-day waiting period that applies to new applications.
 
 > 原文出處：[Gun owners hope new Victorian government will reduce licence wait-times](https://www.abc.net.au/news/2026-12-13/gun-owners-hope-liberals-bring-down-licensing-wait-times/107479958)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-### Aussie athletics prodigy sets 2027 target ahead of LA Olympics
-
-*2026-12-12 20:05｜Luke Pentony*
-
-The Olympics may loom on the horizon, but Cameron Myers has unfinished business to take care of before turning his attention to the 2028 Games in Los Angeles.
-
-> 原文出處：[Aussie athletics prodigy sets 2027 target ahead of LA Olympics](https://www.abc.net.au/news/2026-12-13/athletics-cameron-myers-2027-world-championships-australia/107492930)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-### Brother of Bondi victim Matilda reflects on 'extremely difficult' year
-
-*2026-12-12 19:20｜Gavin Coote*
-
-Vadym Dellidis says he still struggles to comprehend the tragedy of losing his 10-year-old sister Matilda in the Bondi terror attack.
-
-> 原文出處：[Brother of Bondi victim Matilda reflects on 'extremely difficult' year](https://www.abc.net.au/news/2026-12-13/bondi-victim-matilda-bee-brother-vadym-dellidis-speaks/107487908)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-### Potoroo feared 'locally extinct' after Grampians fires but wallabies saved
-
-*2026-12-12 19:09｜Melissa Brown*
-
-There has been no sign of the vulnerable long-nosed potoroo in the Grampians (Gariwerd) National Park for more than a year.
-
-> 原文出處：[Potoroo feared 'locally extinct' after Grampians fires but wallabies saved](https://www.abc.net.au/news/2026-12-13/gariwerd-potoroos-extinct-after-fires-but-rock-wallabies-saved/107333634)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-### Why Malaysian influencers are filming and confronting refugees
-
-*2026-12-12 18:55｜Will Jackson*
-
-Amid growing resentment and hostility towards Malaysia's refugee population, "vigilante content" creators are posting videos of themselves confronting and scolding Rohingya.
-
-> 原文出處：[Why Malaysian influencers are filming and confronting refugees](https://www.abc.net.au/news/2026-12-13/anti-rohingya-vigilante-content-creators-malaysia/107436492)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-### Could Australia learn from Korea's approach to commercial data breaches?
-
-*2026-12-12 18:53｜Doug Dingwall and Libby Hogan*
-
-Australia can learn from measures other countries are taking against weak data protection as it looks to strengthen its cybersecurity, analysts say.
-
-> 原文出處：[Could Australia learn from Korea's approach to commercial data breaches?](https://www.abc.net.au/news/2026-12-13/data-security-around-the-world-cyber-attacks/107480056)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-### Western Sydney airport fire station understaffed during landing
-
-*2026-12-12 18:51｜Pat McGrath and Kirsten Robb*
-
-Australia's aviation safety authority is probing why staffing at Western Sydney airport's troubled fire station dropped below minimum standards during the arrival of a major passenger airliner last week.
-
-> 原文出處：[Western Sydney airport fire station understaffed during landing](https://www.abc.net.au/news/2026-12-13/casa-probes-western-sydney-airport-fire-station-understaffing/107491064)｜授權：版權屬澳洲廣播公司（ABC）及公眾

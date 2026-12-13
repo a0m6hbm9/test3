@@ -1,3 +1,21 @@
+### 涉嫌伪造医疗账单骗取保险赔偿 39岁女子明天被控
+
+*2026-12-13 09:20*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F31%2Fistock-1435078862.jpg%3Fitok%3DLizIXSdA&q=75)
+
+The Police will be charging a 39-year-old woman on 14 December 2026 for her involvement in deceiving an insurance company through the submission of forged medical invoices and receipts.
+
+On 8 June 2026, the Police received a report that between 1 March 2019 and 25 February 2026, the woman submitted 15 fraudulent medical insurance claims from five medical providers which amounted to a total of $19,226.57 to an insurance company.
+
+The woman will be charged in court on 14 December 2026 with 15 counts of forgery for the purpose of cheating.
+
+一名女子涉嫌伪造医疗账单和收据，在七年内15次向保险公司提出近2万元的索赔。涉案女子将在明天（14日）被控上法庭。警方今天（13日）早上发表文告说，当局今年6月8日接获报案，指39岁的涉案女子在2019年3月1日到今年2月25日期间，利用五家医疗服务机构的虚假单据，向一家保险公司提出15次保险索赔，涉及总金额达1万9226.57元。调查显示，女子涉嫌伪造医疗账单和收据作为索赔的证明文件，并成功骗取6567.55元的保险赔偿。她将面对15项以欺骗为目的的伪造文件罪名。一旦罪成，可被判监禁最长十年和罚款。警方提醒公众，保险欺诈是严重罪行，有损保险制度的诚信。保险公司和有关当局密切合作，以侦测和调查虚假索赔案例。警方说，任何人如果提出虚假保险索赔、提交虚假或伪造的证明文件，或协助进行这类欺诈活动，都将受到法律制裁。
+
+> 原文出處：[涉嫌伪造医疗账单骗取保险赔偿 39岁女子明天被控](https://www.8world.com/singapore/forgery-for-purpose-of-cheating-an-insurance-company-3368361)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ### 下周34个小贩中心和巴刹关闭清洗 麦士威和忠忠熟食中心在列
 
 *2026-12-13 07:56*
@@ -53,10 +71,6 @@
 ![车藏3000多包咀嚼烟草 21岁马国男涉走私被捕](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2Fdesign-untitled-10.png%3Fitok%3DKSUpIPYh&q=75)
 
 ![轿车疑为插队车道中急停 摩托车追尾翻覆酿连环撞](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2Fbke-accident.jpg%3Fitok%3DCJV3zzea&q=75)
-
-![小型电子垃圾回收更便利 居民可免费索取回收袋投进信箱](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fwhatsapp_image_2026-12-12_at_15.10.54_1.jpeg%3Fitok%3DS2jQmODj&q=75)
-
-![六次订外卖六次说餐食有错漏 烘焙店疑有顾客利用投诉骗钱](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fwhatsapp_image_2026-12-12_at_10.08.50_pm.jpeg%3Fitok%3DNG7KhyiR&q=75)
 
 > 原文出處：[兀兰关卡附近早上一度有车抛锚 出境交通或延误](https://www.8world.com/singapore/traffic-departing-sg-via-woodlands-checkpoint-met-delay-says-ica-3368321)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -180,10 +194,6 @@ Grab发言人答复《8视界新闻网》询问时表示，餐饮合作伙伴努
 
 新加坡华乐比赛每两年举办一次，前身是始于1980年代的全国华乐比赛，旨在发掘和培养本地华乐人才。
 
-![小型电子垃圾回收更便利 居民可免费索取回收袋投进信箱](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fwhatsapp_image_2026-12-12_at_15.10.54_1.jpeg%3Fitok%3DS2jQmODj&q=75)
-
-![六次订外卖六次说餐食有错漏 烘焙店疑有顾客利用投诉骗钱](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fwhatsapp_image_2026-12-12_at_10.08.50_pm.jpeg%3Fitok%3DNG7KhyiR&q=75)
-
 > 原文出處：[第四届新加坡华乐比赛落幕 386人参赛近半数独奏选手曾参加往届赛事](https://www.8world.com/singapore/sco-music-competition-3368216)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -229,10 +239,6 @@ Facebook专页SGRV ADMIN今天（12日）上传的视频显示，一辆新捷运
 陈贵珍指出，公司已经调查过此事，并会对涉事巴士车长采取纪律处分。
 
 “公司非常注重道路安全，我们严肃看待任何可能危及其他道路使用者安全的行为。”
-
-![小型电子垃圾回收更便利 居民可免费索取回收袋投进信箱](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fwhatsapp_image_2026-12-12_at_15.10.54_1.jpeg%3Fitok%3DS2jQmODj&q=75)
-
-![六次订外卖六次说餐食有错漏 烘焙店疑有顾客利用投诉骗钱](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fwhatsapp_image_2026-12-12_at_10.08.50_pm.jpeg%3Fitok%3DNG7KhyiR&q=75)
 
 > 原文出處：[巴士高速右转上演漂移 新捷运：将对涉事车长采取纪律处分](https://www.8world.com/singapore/sbs-bus-high-speed-turn-3368161)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -422,45 +428,125 @@ browse-n-borrow kiosk
 
 
 ---
-### 越捷航空正式开通 新加坡直飞越南芽庄航线
+### 华裔厨师遇袭身亡 家属获逾1200万美元捐款
 
-*2026-12-12 18:40*
+*2026-12-13 09:36*
 
-摘要：恰逢年底旅游旺季，越南廉价航空公司越捷航空（Vietjet）正式开通新加坡直飞越南芽庄（Nha Trang）的新航线，为旅客前往越南进行短途度假提供更多便利和选择，同时进一步加强两国之间的联系。
+摘要：为在美国纽约地铁站遭围殴身亡的中国籍厨师梁杰财家属发起的网上筹款活动，已收到近16万笔捐款，筹得1230万美元。
 
-越捷航空今天（12日）发文告表示，乘搭首趟新加坡直飞芽庄航班的旅客，在樟宜机场和越南金兰国际机场都受到热烈欢迎，还获赠首航纪念品。
+捐款人包括杨紫琼、谷爱凌和孙宇晨等知名人士。这也是众筹平台GoFundMe历来筹款额最高的十个项目之一。
 
-新航线每周将提供四趟往返航班，分别在星期一、三、五和星期天执飞。每趟航班的飞行时间约为2小时15分钟。
+美国多座城市昨天也举行示威集会，要求为梁杰财讨回公道，并呼吁终止针对亚裔的歧视。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fphoto_7.jpg%3Fitok%3D_G4LB2op&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-12t222647z_172923502_rc2l6pay4vhd_rtrmadp_3_usa-crime-new-york.jpg%3Fitok%3DGc_DfZUc&q=75)
 
-航班抵达越南金兰国际机场（Cam Ranh International Airport）后，机场则以“过水门（water salute）”的仪式，为首航旅客“接风洗尘”的同时，也标志着两地之间全新空中航线的正式开启。（图：越捷航空）
+民众在纽约曼哈顿参加悼念活动，缅怀在地铁站遇袭身亡的42岁华裔厨师梁杰财。（图：路透社）
 
-恰逢年底旅游旺季，越南廉价航空公司越捷航空（Vietjet）正式开通新加坡直飞越南芽庄（Nha Trang）的新航线，为旅客前往越南提供更多便利和选择，同时进一步加强两国之间的联系。
+为在美国纽约地铁站遭围殴身亡的中国籍厨师梁杰财家属发起的网上筹款活动，已筹得超过1200万美元。
 
-越捷航空今天（12日）发文告表示，乘搭首趟新加坡直飞芽庄航班的旅客，星期五（11日）在樟宜机场受到热烈欢迎，还获赠首航纪念品。
+《法新社》报道，截至星期六晚上，梁杰财的表弟吴继明在众筹平台GoFundMe发起的募款活动，已收到近16万笔捐款，筹款总额达到1230万美元。
 
-航班抵达越南金兰国际机场（Cam Ranh International Airport）后，机场则以“过水门（water salute）”的仪式，为首航旅客“接风洗尘”的同时，也标志着两地之间全新空中航线的正式开启。
+捐款人包括奥斯卡影后杨紫琼、滑雪名将谷爱凌、加密货币企业家孙宇晨等。
 
-《8视界新闻》早点曾报道 ，这条新航线每周将提供四趟往返航班，分别在星期一、三、五和星期天执飞。
+GoFundMe告诉《华盛顿邮报》，这项筹款活动是平台历来筹款额最高的十个项目之一。
 
-每趟航班的飞行时间约为2小时15分钟，为本地旅客前往越南进行周末短途游或长假旅行提供更多选择。
+另一方面，美国多座城市昨天（12日）举行了示威集会，要求为梁杰财讨回公道，并呼吁终止针对亚裔的歧视。
 
-根据订票网站的信息，目前除了越捷航空，新航以及新航旗下的廉价航空酷航，也提供我国直飞芽庄的航班。
+Chinese chef subway murder
 
-位于越南庆和省（Khanh Hoa Province）的芽庄，是越南著名海滨度假胜地，以优美的沙滩、丰富的水上活动、天然泥浆浴以及海鲜美食闻名，吸引不少游客前往休闲度假。
+华裔厨师纽约遇害 美国中餐馆店主买防弹衣护员工
 
-随着芽庄航线的正式开通，越捷航空从新加坡直飞越南的目的地，也增加到了五个，包括河内、胡志明市、岘港、富国岛和芽庄。
+![华裔厨师纽约遇害 美国中餐馆店主买防弹衣护员工](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F1212china.jpeg%3Fitok%3DqIWdiSrt&q=75)
 
-为庆祝新航线开通，越捷航空还推出特别促销活动。其中，经济舱（Eco）的单程票价从86新元起（含税费）；豪华舱（Deluxe）票价则可享25%折扣（不含税费）。
+纽约13岁少年涉打死华裔厨师 首次表达歉意
 
-优惠票价适用于新航线以及越捷航空网络的其他航线。旅客须在2026年12月12日结束前完成预订，并在指定旅游期间出行，才能享受相关优惠。
+![纽约13岁少年涉打死华裔厨师 首次表达歉意](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Ff17b8c68-e852-412d-8b7e-d367824f54f0.png%3Fitok%3D9Eu8MpRQ&q=75)
 
-> 原文出處：[越捷航空正式开通 新加坡直飞越南芽庄航线](https://www.8world.com/singapore/vietjet-launches-new-direct-route-from-singapore-to-nha-trang-3368031)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+梁杰财儿子及两名亲属抵纽约 葬礼预定18日举行
+
+![梁杰财儿子及两名亲属抵纽约 葬礼预定18日举行](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fimage_20261212093022_276_2.jpg%3Fitok%3DqHXCjez2&q=75)
+
+> 原文出處：[华裔厨师遇袭身亡 家属获逾1200万美元捐款](https://www.8world.com/world/fundraiser-for-family-of-chinese-chef-killed-on-nyc-subway-tops-us12-3368366)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+### 加拿大印度完成自贸协定谈判 逾95%贸易将下调或取消关税
+
+*2026-12-13 09:00*
+
+加拿大和印度完成全面自由贸易协定谈判，将削减或取消超过95%贸易项目的关税。加拿大总理卡尼接待到访的印度总理莫迪时，宣布这个消息。这也是加拿大推动贸易多元化、减少对美国的经济依赖的最新举措。卡尼形容，这是加拿大落实贸易伙伴多元化战略的最重要协定之一。莫迪则表示，协定标志着两国经济关系迈入历史性里程碑。双方也签署11项协议，涵盖技能合作、食品安全、国防合作及民航等领域。加拿大和印度去年的双边商品和服务贸易总额达303亿加元，约相等于210亿美元。双方承诺，争取在2030年之前，将双边贸易额增加一倍以上，达到700亿加元。农产品、关键矿产及能源是双方重点合作的领域。
+
+摘要：加拿大和印度完成全面自由贸易协定谈判，将削减或取消超过95%贸易项目的关税。这是加拿大推动贸易多元化、减少对美国经济依赖的最新举措。
+
+双方也签署11项协议，涵盖技能合作、食品安全、国防及民航等领域，并将重点加强农产品、关键矿产及能源合作。
+
+两国承诺在2030年前，将双边贸易额增加一倍以上，从去年的303亿加元增至700亿加元。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fap26347030795150.jpg%3Fitok%3DnoRR3yXh&q=75)
+
+加拿大总理卡尼和印度总理莫迪。（图：美联社/加新社）
+
+加拿大和印度完成全面自由贸易协定谈判，将削减或取消超过95%贸易项目的关税。
+
+加拿大总理卡尼接待到访的印度总理莫迪时，宣布这个消息。这也是加拿大推动贸易多元化、减少对美国的经济依赖的最新举措。
+
+卡尼形容，这是加拿大落实贸易伙伴多元化战略的最重要协定之一。
+
+莫迪则表示，协定标志着两国经济关系迈入历史性里程碑。
+
+双方也签署11项协议，涵盖技能合作、食品安全、国防合作及民航等领域。
+
+加拿大和印度去年的双边商品和服务贸易总额达303亿加元，约相等于210亿美元。
+
+双方承诺，争取在2030年之前，将双边贸易额增加一倍以上，达到700亿加元。
+
+农产品、关键矿产及能源是双方重点合作的领域。
+
+> 原文出處：[加拿大印度完成自贸协定谈判 逾95%贸易将下调或取消关税](https://www.8world.com/world/canada-india-agree-to-slash-or-eliminate-most-tariffs-carney-3368346)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+### 疑厨房咖啡机冒烟 新航客机紧急改道降落伊斯坦布尔
+
+*2026-12-13 08:53*
+
+摘要：新航SQ323航班11日从阿姆斯特丹飞往新加坡途中，疑因机上厨房咖啡机冒烟，紧急改道伊斯坦布尔。
+
+空服人员发现冒烟后通知机师；机师联系伊斯坦布尔机场空管，请求降落许可。
+
+机场救援和消防人员待命，客机飞行近5小时后于当地时间下午5点23分安全降落。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_085305.png%3Fitok%3DW4b-AJ0_&q=75)
+
+根据航班追踪网站Flightradar24的资料，这趟SQ323航班于阿姆斯特丹当地时间星期五（11日）上午10点46分起飞。（图：Flightradar24）
+
+新加坡航空一架从荷兰阿姆斯特丹飞往新加坡的客机，疑因机上厨房的咖啡机在飞行途中冒烟，紧急改道至土耳其伊斯坦布尔机场，所幸客机安全着陆。
+
+根据航班追踪网站Flightradar24的资料，这趟SQ323航班于阿姆斯特丹当地时间星期五（11日）上午10点46分起飞。
+
+综合土耳其媒体Habertürk和Haberler报道，空服人员在飞行途中发现机上厨房的咖啡机冒烟，立即通知机师，并迅速采取应对措施。
+
+机师随后决定改道，联系伊斯坦布尔机场的空中交通管制塔台，请求降落许可。
+
+机场方面也做好应急准备，安排机场救援及消防人员在客机降落前待命，以应对可能出现的紧急情况。
+
+客机最终在飞行了近五个小时后，于伊斯坦布尔当地时间下午5点23分，安全顺利地降落。
+
+《8视界新闻网》已就此事联系新航，以了解更多详情。
+
+> 原文出處：[疑厨房咖啡机冒烟 新航客机紧急改道降落伊斯坦布尔](https://www.8world.com/world/singapore-airlines-plane-diverted-emergency-landing-in-istanbul-3368336)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -621,8 +707,6 @@ browse-n-borrow kiosk
 ![纽约13岁少年涉打死华裔厨师 首次表达歉意](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Ff17b8c68-e852-412d-8b7e-d367824f54f0.png%3Fitok%3D9Eu8MpRQ&q=75)
 
 ![梁杰财儿子及两名亲属抵纽约 葬礼预定18日举行](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fimage_20261212093022_276_2.jpg%3Fitok%3DqHXCjez2&q=75)
-
-![网红到梁杰财老家拍摄打扰 村里派人24小时守护75岁梁母](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fweb_2.png%3Fitok%3D0lhyvu5b&q=75)
 
 > 原文出處：[华裔厨师纽约遇害 美国中餐馆店主买防弹衣护员工](https://www.8world.com/world/us-chinese-restaurant-workers-bulletproof-vests-3368256)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -805,108 +889,6 @@ Punch因被母猴遗弃后常抱着宜家猩猩玩偶、努力融入猴群的影
 他强调，科技企业作为人工智能技术的开发者，也有责任推动改变，并呼吁美国民主、共和两党凝聚共识，推动国会在明年上半年通过全面且具前瞻性的人工智能安全法案。
 
 > 原文出處：[【一文看懂】全球网安事故频发 人工智能是否成了黑客的帮凶？](https://www.8world.com/world/global-frequent-cyberattacks-explainer-3368106)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-### 防数码安全受威胁 美国对部分量子计算和半导体实施全球出口管制
-
-*2026-12-12 17:46*
-
-摘要：美国将对部分关键量子计算和半导体相关产品及技术实施全球出口管制。
-
-相关企业出口大型氦制冷系统、低温电子设计自动化软件等项目须取得许可证。
-
-美国称管制旨在应对量子计算未来可能破解现有加密技术、威胁数码安全的风险。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fscreenshot_2026-12-12_174624.png%3Fitok%3DUWW8Xqi4&q=75)
-
-美国将对部分关键量子计算和半导体相关产品及技术实施全球出口管制，以应对量子计算技术发展可能给数码安全带来的威胁。
-
-《路透社》报道，根据美国《联邦公报》发布的公告，美国商务部工业与安全局将要求出口大型氦制冷系统（Large helium refrigeration systems）、低温电子设计自动化软件（Cryo-ECAD）、超稳定谐振腔（Ultra-stable resonator cavities），以及背面供电相关软件和技术的企业，取得出口许可证。
-
-这些产品和技术对量子电脑的制造或运作至关重要。量子电脑未来的运算能力可能远超传统电脑，甚至能够轻易破解现有的加密技术，对个人数码隐私、金融体系和国家安全构成严重威胁。
-
-目前尚无公开信息显示量子电脑已具备构成这类威胁的能力。不过，随着人工智能技术迅速发展，先进的人工智能模型已展现出利用传统电脑发现加密算法漏洞的能力，使量子计算研究再次受到关注。
-
-> 原文出處：[防数码安全受威胁 美国对部分量子计算和半导体实施全球出口管制](https://www.8world.com/world/us-to-require-export-licenses-for-quantum-related-tech-amid-encryption-3368006)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-### 疑忧高层与黄乐有关 日本软银集团收购数据中心公司后火速出售
-
-*2026-12-12 17:24*
-
-摘要：据报软银收购数据中心公司SkyVault后不久即出售，因担忧其高管可能与Megaspeed前高管黄乐有关联。
-
-软银9月底完成收购，原计划通过SkyVault等为OpenAI建设数据中心；目前不清楚是否掌握关联证据。
-
-软银称已售清SkyVault股份且不再合作；SkyVault称收购前软银已做尽职调查。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F11%2Fscreenshot_2026-11-11_063433.png%3Fitok%3Dg2zeegr5&q=75)
-
-Megaspeed前高管黄乐。（图：路透社）
-
-据报道，日本软银集团因担忧一家数据中心公司的高管可能同Megaspeed前高管黄乐有关联，在完成收购后不久，就将公司出售。
-
-《华尔街日报》引述知情人士的话报道，软银集团（SoftBank）首席执行官孙正义早前听取好友、英伟达首席执行官黄仁勋对数据中心公司SkyVault发展潜力的高度评价后，决定投资这家公司，并在今年9月底完成收购。不过，软银随后将公司卖回给原有股东。
-
-目前还不清楚软银是否掌握有关关联的证据，还是出于防范风险的考虑而撤资。
-
-软银原本计划通过SkyVault等公司，为美国人工智能公司OpenAI建设数据中心。
-
-软银发言人证实，集团已悉数出售所持SkyVault股份，并指这家公司的业务活动已不再符合集团的目标，双方也不会再合作开展数据中心项目。
-
-SkyVault发言人则表示，无法就软银撤资的原因置评，但强调软银在收购前，已经对公司和高管的背景展开尽职调查。
-
-据报，SkyVault联合创办人兼首席技术官Dustin Cho过去曾同Megaspeed密切合作，也曾在黄乐和丈夫康伟创办的数据中心运营公司担任高管。
-
-Megaspeed和英伟达都没有对报道做出回应。
-
-![小型电子垃圾回收更便利 居民可免费索取回收袋投进信箱](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fwhatsapp_image_2026-12-12_at_15.10.54_1.jpeg%3Fitok%3DS2jQmODj&q=75)
-
-![六次订外卖六次说餐食有错漏 烘焙店疑有顾客利用投诉骗钱](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fwhatsapp_image_2026-12-12_at_10.08.50_pm.jpeg%3Fitok%3DNG7KhyiR&q=75)
-
-> 原文出處：[疑忧高层与黄乐有关 日本软银集团收购数据中心公司后火速出售](https://www.8world.com/world/softbank-sold-data-center-startup-skyvault-over-possible-alice-huang-link-3367996)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-### 塞尔维亚化工园区爆炸事故 伤者人数增至至少700人
-
-*2026-12-12 17:09*
-
-摘要：塞尔维亚首都贝尔格莱德一化工园区12日凌晨发生猛烈爆炸，至少700人受伤。
-
-当地大片区域受损；路透社报道有人员死亡的消息传出。
-
-当局派60名紧急救援人员到场控制火势，并呼吁巴里奇地区居民撤离、其他地区居民留在室内。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-塞尔维亚首都贝尔格莱德一个化工园区今天（12日）凌晨发生猛烈爆炸，造成至少700人受伤。
-
-《英国广播公司》引述当地电视台的报道说，第一批送来的伤者约有300人，伤者人数后来大幅增加到至少700人。
-
-《路透社》则报道，爆炸导致当地大片区域受损，并造成多人受伤，也有人员死亡的消息传出。
-
-主管紧急事务部门的塞尔维亚内政部助理部长察乌希奇（Luka Causic）表示，消防救援中心再当地时间凌晨3点14分接获爆炸通报。
-
-他表示，工厂发生首次爆炸后，接连发生多次猛烈爆炸。
-
-察乌希奇表示，当局已派遣60名紧急救援人员到场，来自贝尔格莱德和公共卫生研究所的人员也已抵达现场。救援人员正设法控制火势，防止大火蔓延。
-
-据当地电视台报道，由于担心发生进一步爆炸，市政当局呼吁巴里奇（Baric）地区的居民撤离，并要求其他地区的居民留在室内。
-
-> 原文出處：[塞尔维亚化工园区爆炸事故 伤者人数增至至少700人](https://www.8world.com/world/powerful-explosion-at-factory-in-belgrade-3367986)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---

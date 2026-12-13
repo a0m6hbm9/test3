@@ -1,20 +1,34 @@
-### 百萬行今舉行 多處道路臨時交管
+### 百萬行即將啓步 天雨無阻參與者善心
 
-*2026-12-13 06:10｜澳廣視 TDM（澳門廣播電視）*
+*2026-12-13 09:30｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1343bd10789dca72c8f16ce61bfce7d3.jpg&q=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F417dbec62846b774e4ba5320ebf6226b.jpg&q=75)
 
-(澳門電台消息) 第 43屆澳門公益金百萬行將於早上 10時舉行，從澳門孫逸仙大馬路近觀音像起步，途經西灣湖景大馬路，步行至媽閣廟前地，全程約 3公里。
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F193618a0e202a3aab35e36528b0ac8ea.jpg&q=75)
 
-本澳多處道路早上 8時至下午 2時半實施臨時交通管制，涉及孫逸仙大馬路、西灣湖廣場、西灣湖景大馬路、媽閣上街至媽閣廟前地一帶；多個巴士站臨時停用，多條巴士路線須改道行駛並調整停靠站點。交通事務局呼籲參與百萬行人士盡量使用公交，兩巴將增加媽閣周邊的巴士路線班次，輕軌亦會加密班次。 (何嘉敏)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb4f45109a040a585c5fbd4b32a086e02.jpg&q=75)
 
-> 原文出處：[百萬行今舉行 多處道路臨時交管](https://www.tdm.com.mo/zh-hant/news/1272189)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb5b938167f83a71a866e868bac8346cd.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F79894ec1c337fbbad9b757e40cd92f86.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6ee5add3d599fc988820c317f5bf3414.jpg&q=75)
+
+(澳門電台消息) 第 43屆澳門公益金百萬行將於上午 10時在孫逸仙大馬路近觀音像舉行起步儀式。早上 8時許陸續有參加者到場準備。
+
+受訪的大二學生稱，第 4年參加百萬行，行善盡一分力，認為做善事後心情更愉快，將繼續參與百萬行，並鼓勵身邊朋友加入；有組織學生參加百萬行的學校老師稱，將與學生行足全程，認為參與公益活動既能行善，也有益健康；有受訪的童軍稱，團隊約 400人參加百萬行，沿途將在道路兩側協助維持秩序，他又稱，雖然受天雨影響，無阻參與公益活動。
+
+今年百萬行路線將途經西灣湖大馬路，終點為媽閣廟前地，全程約 3公里。上午 8時至下午 2時半，孫逸仙大馬路、西灣湖廣場、媽閣上街等一帶道路實施臨時交通管制措施，多條巴士路線須改道行駛並調整停靠站點。 (黃偉昌 何嘉敏)
+
+> 原文出處：[百萬行即將啓步 天雨無阻參與者善心](https://www.tdm.com.mo/zh-hant/news/1272207)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
 
 
 ---
 ### 明起氣溫略降  週六料最低13℃
 
 *2026-12-13 07:55｜澳廣視 TDM（澳門廣播電視）*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F40c9da42a275d75c864e0f1df492e62c.jpg&q=75)
 
 ![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9c002be72af748baa2d7d4154202e2b4.jpg&q=75)
 
@@ -46,6 +60,46 @@
 
 
 ---
+### 南京大屠殺公祭日 紀念館下半旗悼死難者
+
+*2026-12-13 09:52｜澳廣視 TDM（澳門廣播電視）*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3cd7a3b82062f7b06c4128aff5c6e0dc.jpg&q=75)
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5d919129a753f726fb0e68e0c1136d39.jpg&q=75)
+
+(澳門電台消息) 今日 (13日) 是南京大屠殺死難者國家公祭日。在侵華日軍南京大屠殺遇難同胞紀念館，儀仗隊早上 8時在廣場升起國旗，短暫停留後緩緩下半旗，悼念緬懷在南京大屠殺及日本侵華期間所有死難者。
+
+紀念館上午 10時將舉行公祭儀式，館內並設有和平法會、燭光祭等活動。江蘇全省抗戰類愛國主義教育基地、南京市 17處南京大屠殺遇難同胞叢葬地，以及全球僑團、華文學校等同步舉行悼念活動。 (何嘉敏)
+
+> 原文出處：[南京大屠殺公祭日 紀念館下半旗悼死難者](https://www.tdm.com.mo/zh-hant/news/1272213)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+
+
+---
+### 警揭北區皇朝區3非法旅館截12人
+
+*2026-12-13 08:53｜澳廣視 TDM（澳門廣播電視）*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F535b9583881b955ae6f27144bb915854.jpeg&q=75)
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff3e7b3fb06eec618d1e628e39f71e5c6.jpeg&q=75)
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4a2c0b58bc9633392fd8718eb6b30c9f.jpeg&q=75)
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fed036425016b6ef8a0d4f0dfa2f8df43.jpeg&q=75)
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F69d176689941372def595d0887d26852.jpeg&q=75)
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1204d7d5f6633fdf1a03e3ebf1a79c9f.jpeg&q=75)
+
+(澳門電台消息) 治安警在北區和皇朝區查獲 3個非法旅館，旅遊局調查證實涉事大廈單位非法提供住宿，已即時查封。12名內地男女被警方截獲，其中 1人涉嫌違反外僱法，由勞工局跟進。
+
+治安警稱根據舉報到涉案單位調查，其中 11名住客均稱透過不知名人士介紹，分別以月租約 2,500至4,000港元，以及日租約 100至300港元不等入住。 (何嘉敏)
+
+> 原文出處：[警揭北區皇朝區3非法旅館截12人](https://www.tdm.com.mo/zh-hant/news/1272198)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+
+
+---
 ### 塞爾維亞軍工廠爆炸 全國哀悼3天
 
 *2026-12-13 07:20｜澳廣視 TDM（澳門廣播電視）*
@@ -59,6 +113,24 @@
 肇事軍工廠週六凌晨發生連環爆炸，廠房大面積坍塌，衝擊波摧毀周邊大量房屋，附近 2間中資企業亦受波及，20多名中方員工受傷，沒有生命危險。中國駐塞爾維亞使館呼籲巴里奇周邊市鎮的中國公民減少外出，暫勿飲用自來水。 (何嘉敏)
 
 > 原文出處：[塞爾維亞軍工廠爆炸 全國哀悼3天](https://www.tdm.com.mo/zh-hant/news/1272192)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+
+
+---
+### 百萬行今舉行 多處道路臨時交管
+
+*2026-12-13 06:10｜澳廣視 TDM（澳門廣播電視）*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fce55ed4c522e08101886543289098132.jpg&q=75)
+
+(澳門電台消息) 第 43屆澳門公益金百萬行將於早上 10時舉行，從澳門孫逸仙大馬路近觀音像起步，途經西灣湖景大馬路，步行至媽閣廟前地，全程約 3公里。
+
+本澳多處道路早上 8時至下午 2時半實施臨時交通管制，涉及孫逸仙大馬路、西灣湖廣場、西灣湖景大馬路、媽閣上街至媽閣廟前地一帶；多個巴士站臨時停用，多條巴士路線須改道行駛並調整停靠站點。交通事務局呼籲參與百萬行人士盡量使用公交，兩巴將增加媽閣周邊的巴士路線班次，輕軌亦會加密班次。
+
+早上近 9時，不少市民、企業機構代表、學生等提早到達起點集合，為步行籌款作準備，不少人身穿雨衣和帶備雨具，現場整體秩序順暢，多個路口有警員駐守，指揮交通。 (郭錦冰 何嘉敏)
+
+註: 此稿於09:00新增內容
+
+> 原文出處：[百萬行今舉行 多處道路臨時交管](https://www.tdm.com.mo/zh-hant/news/1272189)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
 
 
 ---
@@ -1745,69 +1817,3 @@ NBA盃，波士頓塞爾特人 94:84撃敗聖安東尼奧馬刺，首度奪得�
 艾森科特週四 (10日)就任以色列總理，他表示，新政府將瓦解哈馬斯在加沙的治理和軍事能力。(鄭婉英 李美琪)
 
 > 原文出處：[據報以軍空襲加沙3死8傷](https://www.tdm.com.mo/zh-hant/news/1271868)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
-
-
----
-### 6校34學生染流感樣疾病
-
-*2026-12-11 22:39｜澳廣視 TDM（澳門廣播電視）*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6a383f9b8db8cc172f8b92ccd63b00bc.jpg&q=75)
-
-(澳門電台消息) 6間學校共 34名學生集體感染流感樣疾病，部份患者已就醫，病情較輕，未見重症或其他嚴重併發症。
-
-衛生局表示，患者週二 (8日)起出現發熱及咳嗽等上呼吸道症狀，當中 15人甲流病毒陽性。患者分別是青洲中學 F1B班 8名學生，慈幼中學 P2A班、聖公會中學 P1C班、培道中學氹仔分校 P6A班各 6名學生，聖德蘭學校六禮班 5名學生，以及聖若瑟教區中學第六校 (英文部) F6A班 3名學生。有關場所已加強清潔消毒等感染控制措施。(鄭婉英 李美琪)
-
-> 原文出處：[6校34學生染流感樣疾病](https://www.tdm.com.mo/zh-hant/news/1271865)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
-
-
----
-### 國家金牌運動員體操大匯演 觀眾: 精彩震撼
-
-*2026-12-11 22:36｜澳廣視 TDM（澳門廣播電視）*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe4171fb4aa2704e942de62b7135f94d7.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Feb0d5cb12e1d3faf2ae6a68f338f4c0c.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F94f949482ee6d428a726a37bbcab196b.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe7d2548de44a44e265cac4afd2136384.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F15ce12f9bef1d3d50f926c8a768eb1b6.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8c1bab1a0f3ee3202984d36593a19cdf.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5340c5512bb1803e414bd09b6453b495.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F28b626f47b7f3f8f384ddc0557515b08.jpg&q=75)
-
-(澳門電台消息) 國家金牌運動員訪澳系列活動之一的“騰風展藝體操大匯演”，今晚 (11日) 在澳門綜藝館上演，由訪澳的中國體操代表團輪番獻技，社會文化司司長柯嵐等出席主禮。
-
-大匯演首先由本澳的體操代表隊揭開序幕，接著有中國藝術體操隊的表演，以及平衡木、吊環和自由體操等多個項目，吸引不少市民帶同子女到場觀賞。特意帶小朋友到場的家長曾先生認為表演精彩，形容超出預期，尤其最想看吊環和高低杠項目；市民吳先生亦認為表演吸引，希望運動員的精神能啟發練武術的子女進步；市民朱小姐稱，首次現場觀看國家金牌運動員的表演，感到震撼，亦讓小朋友擴闊眼界。(梁婉琦 李美琪)
-
-> 原文出處：[國家金牌運動員體操大匯演 觀眾: 精彩震撼](https://www.tdm.com.mo/zh-hant/news/1271862)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
-
-
----
-### 採訪團訪海南了解自貿港免稅及航空產業發展
-
-*2026-12-11 22:23｜澳廣視 TDM（澳門廣播電視）*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb1e0da9ebc14ff1f5e2ef11753f2c82a.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0ed2f8db3a72d9073f55f2e916b921af.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9a827f93e261d89bc9b3cd02b9659894.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F81196a82df089a0a7c927ef55d5c6460.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe75df749a0110c9e06960c3975353e3c.jpg&q=75)
-
-(澳門電台消息) 由內地、港澳和台灣地區組成的媒體採訪團到海南自貿港了解建設成果，包括到訪位於海口市西岸的海口國際免稅城，為全球最大的單體免稅店。
-
-海南離島旅客每年免稅購物額度為 10 萬元人民幣，目前離島免稅商品共 47類。有在內地工作的俄羅斯旅客表示，受相關免稅購物政策吸引，會特意到海南購物，並認為當地免簽入境政策便利外國旅客到訪觀光。福州旅客陳小姐認為，相關政策有助吸引遊客到海南購物。
-
-採訪團下午亦到海南自貿港一站式飛機維修產業基地，這個基地於 2022年投入營運，去年 (2025年) 營業收入約 55億元人民幣，依託海南自貿港相關政策，可讓飛機維修降低維修成本 10-15%。(特派記者袁錦揚於海南報道)
-
-> 原文出處：[採訪團訪海南了解自貿港免稅及航空產業發展](https://www.tdm.com.mo/zh-hant/news/1271859)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾

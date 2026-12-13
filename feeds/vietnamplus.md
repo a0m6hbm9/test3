@@ -1,3 +1,17 @@
+### 越南国会主席陈青敏见证越俄油气合作协议签署
+
+*2026-12-12 19:30｜更新：2026-12-12 19:35*
+
+据越通社特派记者报道，当地时间12日下午，在对俄罗斯进行正式访问期间，越南国会主席陈青敏在莫斯科见证了越南国家工业与能源集团旗下越南油气勘探开发总公司（PVEP）与俄罗斯ARCTIC股份公司签署合作协议。
+
+![河内市代表团和越南驻新西兰大使馆代表合影。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURl0oOk8whT4cQZZLh8ZEGnf5nd2IS8hdJ6Iw7Zbmqdps98-HdJwVdIhkoLnzzkE6RXMyJpeyILZQRNsqDb5ylRyNAusu1esiEAGPxPnGWffEWRq4_CuS7qnmhg4kmxfRvLpc15Tuziap_4zP6DaiV9PFrB33oIc4iXtFDcdG15yCly-FtA6RQBKUilY1G-mx2Cg%2Fvnanet_potal-doan-dai-bieu-thanh-pho-ha-noi-trao-doi-kinh-nghiem-hoat-dong-dan-cu-va-quan-tri-do-thi-tai-new-zealand-9215979-3.jpg.avif&q=75)
+
+12月10日至11日，在对澳大利亚和新西兰进行工作访问期间，由河内市委员、专职国会代表团副团长陈清河率领的河内市代表团分别与越南驻新西兰大使馆、新西兰创意总部（Creative HQ）和惠灵顿市议会举行工作会谈，就民选机构的组织与运作、数字化转型和城市治理等议题交流经验，并促进河内与惠灵顿两座首都的交流合作。
+
+> 原文出處：[越南国会主席陈青敏见证越俄油气合作协议签署](https://zh.vietnamplus.vn/article-post272521.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
 ### 越南国会主席陈青敏会见俄越友好组织代表
 
 *2026-12-12 19:03｜更新：2026-12-12 19:11*
@@ -28,17 +42,47 @@
 
 
 ---
-### 越南将进一步深化与古巴的特殊关系
+### 丁礼街——河内爱书人的书香天地
 
-*2026-12-12 16:59｜更新：2026-12-12 19:19*
+*2026-12-13 08:30*
 
-12月12日，越南政府总理黎明兴在政府驻地会见了来访并出席2026年越南国际防务展的古巴共产党中央政治局委员、革命武装力量部部长阿尔瓦罗·洛佩斯·米耶拉（Álvaro López Miera）。
+如今，随着河内城市生活节奏日益加快，丁礼街已不复往日的熙熙攘攘，但依然是爱书之人寻觅书香、驻足流连的好去处。
 
-![河内市代表团和越南驻新西兰大使馆代表合影。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURl0oOk8whT4cQZZLh8ZEGnf5nd2IS8hdJ6Iw7Zbmqdps98-HdJwVdIhkoLnzzkE6RXMyJpeyILZQRNsqDb5ylRyNAusu1esiEAGPxPnGWffEWRq4_CuS7qnmhg4kmxfRvLpc15Tuziap_4zP6DaiV9PFrB33oIc4iXtFDcdG15yCly-FtA6RQBKUilY1G-mx2Cg%2Fvnanet_potal-doan-dai-bieu-thanh-pho-ha-noi-trao-doi-kinh-nghiem-hoat-dong-dan-cu-va-quan-tri-do-thi-tai-new-zealand-9215979-3.jpg.avif&q=75)
+![2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_01-isom-apec.jpg.avif&q=75)
 
-12月10日至11日，在对澳大利亚和新西兰进行工作访问期间，由河内市委员、专职国会代表团副团长陈清河率领的河内市代表团分别与越南驻新西兰大使馆、新西兰创意总部（Creative HQ）和惠灵顿市议会举行工作会谈，就民选机构的组织与运作、数字化转型和城市治理等议题交流经验，并促进河内与惠灵顿两座首都的交流合作。
+2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
 
-> 原文出處：[越南将进一步深化与古巴的特殊关系](https://zh.vietnamplus.vn/article-post272514.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+> 原文出處：[丁礼街——河内爱书人的书香天地](https://zh.vietnamplus.vn/article-post272444.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+### “百花步行”：越南传统服饰在河内街头绽放异彩
+
+*2026-11-26 08:00*
+
+第九届“百花步行”活动汇聚约800名身着传统服饰的参与者，参加在还剑湖及河内古街一带举行的巡游，展现越南传统服饰的独特魅力。
+
+![2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_01-isom-apec.jpg.avif&q=75)
+
+2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
+
+> 原文出處：[“百花步行”：越南传统服饰在河内街头绽放异彩](https://zh.vietnamplus.vn/article-post271635.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+### 越南文化日：让传统文化在社区中焕发活力
+
+*2026-11-24 10:00*
+
+从热闹喜庆的节庆鼓乐、身着传统服饰的巡游队伍，到独具特色的民间艺术表演，越南丰富多彩的民族文化在河内还剑湖周边的开放式空间中得到生动展现，吸引众多民众和游客前来参与。
+
+![越老推动在CLMV和ACMECS框架下开展务实高效合作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fkq-r0hqTrT8ZUQM7fQ-9lDaJepTPIeRxAkJzL_yvPJR5CamPClzoznaFkAOKsrOEm8dplcZCB65tQYF8lleuIde7iOCBeVVy-PqWQJdsXsCicbBjAUEbm8Qvm7qsIQX7KC0DvYovuW-m7AyndehvKPhimoqlsIb28ULQZDmoca-RTaHk-KOBlaMXPUDCml9M%2Fts-sxtt-15691-viet-nam-lao-thuc-day-hop-tac-thuc-chat-hieu-qua-trong-clmv-va-acmecs-ottmp4-snapshot-0016670.jpg.avif&q=75)
+
+越老推动在CLMV和ACMECS框架下开展务实高效合作
+
+应越南政府总理黎明兴及夫人邀请，老挝人民民主共和国政府总理沙伦塞·贡马西（Saleumxay Kommasith）及夫人将于2026年11月27日至28日对越南进行正式访问，并出席第12届柬埔寨—老挝—缅甸—越南合作峰会（CLMV-12）和第11届伊洛瓦底江—湄南河—湄公河经济合作战略峰会（ACMECS-11）。值此之际，越通社记者就此访的意义、双方合作期待以及越南在推动湄公河次区域合作中的作用，对老挝驻越南大使坎葆·恩塔万（Khamphao Ernthavanh）进行了专访。
+
+> 原文出處：[越南文化日：让传统文化在社区中焕发活力](https://zh.vietnamplus.vn/article-post271610.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -58,38 +102,6 @@
 
 
 ---
-### 2026年前10个月越南货物进出口总额达约 10105.5亿美元创历史新高
-
-*2026-11-13 07:30*
-
-2026年前10个月，越南货物进出口总额初步统计达1010.55亿美元，同比增长32.3%。这是越南货物进出口总额首次突破1万亿美元大关，创历史新高，表明越南国际贸易规模持续快速扩大。
-
-![附图。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FkXxg3NkhI7-iLh4dF-P8AseHfqmAxbqrjbkml-CZJ4xcQiAZkKnJoG1qSWJRciiFDDOJw4xdqnXfA2RY76ECnCXE_zUeaddLFOn3TkcGEZkocj0ee1mNc79Wqzi9cFy57SagQqB6eoVLLqK60dlQ2jmvdtRoaRDsQ-Nqg8PFmq0%2Fvnanet_potal-hai-quan-day-manh-chuyen-doi-so-ho-tro-doanh-nghiep-xuat-nhap-khau-9086601.jpg.avif&q=75)
-
-越南10个月货物进出口额突破1万亿美元大关
-
-越南工贸部进出口局10月29日下午公布，2026年前10个月，越南货物进出口总额估计达1.0106万亿美元，同比增长32.3%，正式突破1万亿美元大关。其中，10月份进出口额估计达1222亿美元，同比增长47.6%。出口继续保持强劲增长势头，前10个月出口额估计达4990亿美元，增长27.4%，为实现并超越全年出口增长15%–16%的目标注入了积极动力。
-
-> 原文出處：[2026年前10个月越南货物进出口总额达约 10105.5亿美元创历史新高](https://zh.vietnamplus.vn/article-post270998.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-### 2026年前8个月：进出口总额增长28.7%
-
-*2026-09-10 07:30*
-
-2026年前8个月，货物进出口总额达7701.4亿美元，创历史新高，同比增长28.7%；其中出口增长22.4%；进口增长35.3%。
-
-![岘港入选全球十大圣诞与新年理想旅游目的地](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F3gKAfAVw-DtKLT3vQZxV-cHtbPmcuLmZaSzd8Eur1XjlGTLs4XmXrk5rZShaUEyuTm4PQUknumJGTy224W4iKyX9UiQNnoPaT6DNl2bXk-tutivicRVDk3mVIirxi-5PaNM6gI7GOlfbpmcszzPFQw%2F90a0-nbae18dt-top-10-91ibbc4e1bfn-lbd-tb0bbe1a5t-thbae19bi-dbbc3c3c4e19bi.png.avif&q=75)
-
-岘港入选全球十大圣诞与新年理想旅游目的地
-
-国际旅游杂志《孤独星球》（Lonely Planet）将岘港列为圣诞至新年前夕期间全球十大最佳旅游目的地之一，排名第四。该市凭借其海滨风光与山地景观的和谐交融、地道美食，以及邻近多处联合国教科文组织世界遗产的地理优势而备受推崇。岘港跻身《孤独星球》年终假期推荐目的地榜单第四位，进一步彰显了这座城市在国际旅游版图上日益增长的吸引力。
-
-> 原文出處：[2026年前8个月：进出口总额增长28.7%](https://zh.vietnamplus.vn/article-post267855.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
 ### 越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程
 
 *2026-12-13 06:00｜更新：2026-12-13 06:06*
@@ -106,17 +118,35 @@
 
 
 ---
-### 越南国会主席陈青敏见证越俄油气合作协议签署
+### 边境旅游的独特魅力
 
-*2026-12-12 19:30｜更新：2026-12-12 19:35*
+*2026-12-13 09:00*
 
-据越通社特派记者报道，当地时间12日下午，在对俄罗斯进行正式访问期间，越南国会主席陈青敏在莫斯科见证了越南国家工业与能源集团旗下越南油气勘探开发总公司（PVEP）与俄罗斯ARCTIC股份公司签署合作协议。
+老街省边境旅游不仅有助于增进民间友好交流、巩固对外关系，还能有效挖掘边境地区旅游潜力，推动当地经济社会高质量发展。
 
-![河内市代表团和越南驻新西兰大使馆代表合影。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURl0oOk8whT4cQZZLh8ZEGnf5nd2IS8hdJ6Iw7Zbmqdps98-HdJwVdIhkoLnzzkE6RXMyJpeyILZQRNsqDb5ylRyNAusu1esiEAGPxPnGWffEWRq4_CuS7qnmhg4kmxfRvLpc15Tuziap_4zP6DaiV9PFrB33oIc4iXtFDcdG15yCly-FtA6RQBKUilY1G-mx2Cg%2Fvnanet_potal-doan-dai-bieu-thanh-pho-ha-noi-trao-doi-kinh-nghiem-hoat-dong-dan-cu-va-quan-tri-do-thi-tai-new-zealand-9215979-3.jpg.avif&q=75)
+![在胡志明市参观旅游的国际游客。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FC7MMHZ450-pVN3JsF5JXil8Yt3if3Wcv5MQqenCko3H60tts6sPJ70KG8fK3sGi_e2LsYA1V4XL05av0q9lcI1Ovwim4sjQf-yBlITSFd-CwnxwMiW9t5uxFzuOkpodioXBcGclguDNzam-04wfvJw%2Fvnanet_potal-thanh-pho-ho-chi-minh-ruc-ro-dem-quoc-khanh-8998931.jpg.avif&q=75)
 
-12月10日至11日，在对澳大利亚和新西兰进行工作访问期间，由河内市委员、专职国会代表团副团长陈清河率领的河内市代表团分别与越南驻新西兰大使馆、新西兰创意总部（Creative HQ）和惠灵顿市议会举行工作会谈，就民选机构的组织与运作、数字化转型和城市治理等议题交流经验，并促进河内与惠灵顿两座首都的交流合作。
+胡志明市：串联客流 打造多元节庆体验空间
 
-> 原文出處：[越南国会主席陈青敏见证越俄油气合作协议签署](https://zh.vietnamplus.vn/article-post272521.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+步入年末旅游旺季，胡志明市推出系列文化、体育和商贸活动吸引客流，鼓励游客延长停留时间，体验美食、购物与休闲娱乐。其中尤为亮眼的是题为“不眠之城——触碰每一份体验”的2026年第六届胡志明市旅游周和“活跃之城——2026购物季”活动以及第十届全国体育运动会。这些活动从2026年11月底持续至2027年春节。
+
+> 原文出處：[边境旅游的独特魅力](https://zh.vietnamplus.vn/article-post272401.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+### 越南国会主席陈青敏及夫人圆满结束对俄罗斯联邦的正式访问
+
+*2026-12-13 08:39｜更新：2026-12-13 08:42*
+
+12月13日上午，越南国会主席陈青敏及夫人阮氏青娥率领越南高级代表团已回到首都河内，圆满结束对俄罗斯联邦进行的正式访问，并共同主持越南国会与俄罗斯联邦国家杜马议会合作委员会第五次会议。
+
+![俄罗斯专家：越共中央总书记、国家主席苏林此访彰显越俄关系始终具有战略性质](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F3PDnhs7iydJ9piojA2UN1VgXKo6u-YXdiYsuhX7jZl-ouj5KmmzvaCbOlu_MGtxdJ_HAwVmPdLSGbvL3umRH82RcQjKaNtFTm3FGCU2BarKOZeG4KJciGfWuTNpEJOo3-Sx3WeHh1BU5e17kmCK87GbBDQDm_Z3qz0QyhD4wQpNtzE8y1-NT73eJ5a95ObY0qmHXbLjluXYQnyYOcxaVIKFwXBnJYLgzc2pvtOMH7yc%2Fvnanet-potal-35-nam-quan-he-nga-asean-vai-tro-cua-viet-nam-va-hop-tac-chien-luoc-nga-asean-truoc-nhung-thach-thuc-toan-cau-8828179.jpg.avif&q=75)
+
+俄罗斯专家：越共中央总书记、国家主席苏林此访彰显越俄关系始终具有战略性质
+
+值此越共中央总书记、国家主席苏林对俄罗斯联邦进行国事访问之际，俄罗斯外交部莫斯科国际关系学院（MGIMO）东盟中心副主任瓦列里娅·韦尔希尼娜博士接受越通社驻俄记者采访，就双边合作前景、越南在地区安全架构中的战略地位以及推动双方经济、科技、教育和民间交流等领域的合作阐述看法。
+
+> 原文出處：[越南国会主席陈青敏及夫人圆满结束对俄罗斯联邦的正式访问](https://zh.vietnamplus.vn/article-post272527.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -166,36 +196,6 @@
 
 
 ---
-### 越南国会主席陈青敏会见俄罗斯联邦共产党主席久加诺夫
-
-*2026-12-12 20:10*
-
-当地时间12月12日上午，在对俄罗斯进行正式访问期间，越南国会主席陈青敏在莫斯科会见了俄罗斯联邦共产党主席根纳季·久加诺夫及该党领导人。
-
-![越共中央总书记、国家主席苏林会见俄罗斯副总理和阿尔及利亚国防部长](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FkuyHIcyJdluox96TkzGVHVJqVIIZcxFvYjtSLZnPB6Nhu4Ytg4LSqu1zWdJxPRxRy_pyCSANqtN2jz62whoOtP2eM3zW53z_jIHWxpVG-IIzQH0142jfc_h8e0L9md-NVzYuH9oVDQZFeFEvKeud5dYK009ATLHZ8zNZ4iAzsoSFxExX8qeR-S4GvCWDeuul%2Fvnanet_vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-pho-thu-tuong-chinh-phu-lien-bang-nga-9212803.jpg.avif&q=75)
-
-越共中央总书记、国家主席苏林会见俄罗斯副总理和阿尔及利亚国防部长
-
-12月10日下午，越共中央总书记、国家主席苏林在河内分别会见了正在对越南进行正式访问的俄罗斯联邦副总理德米特里·切尔内申科和阿尔及利亚国防部长级代表兼人民军总参谋长赛义德·谢赫里亚大将。
-
-> 原文出處：[越南国会主席陈青敏会见俄罗斯联邦共产党主席久加诺夫](https://zh.vietnamplus.vn/article-post272520.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-### 越南将进一步深化与古巴的特殊关系
-
-*2026-12-12 19:53*
-
-12月12日，越南政府总理黎明兴在政府驻地会见了来访并出席2026年越南国际防务展的古巴共产党中央政治局委员、革命武装力量部部长阿尔瓦罗·洛佩斯·米耶拉。
-
-![越通社发起“越古65年情谊”募捐活动](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FS9ruuLUhI27S2pwzUG3LJIXvtiSTKY8mk2jQPvYCDmcx12e_D-0pHp2F_iJH9-MCYBP-moncA2OkKgQGasA10BFbvYtXVRTzuYxqzyOE6ToLZW5Wr068EgY5qEavPquNR3FdkeX_vurVeHIgBl4ieNuTO03HG0JR_YDj2jAa_1GfXBPUc5G3T5R-GZy427qp%2Fvna-potal-thong-tan-xa-viet-nam-to-chuc-le-phat-dong-ung-ho-nhan-dan-cuba-trong-toan-nganh-8218605.jpg.avif&q=75)
-
-响应越南红十字会中央委员会关于支援古巴人民的号召以及“越古友好年”和两国建交65周年，8月18日，越南通讯社党委和领导班子在国家通讯中心总部举行“越南－古巴65年情谊”支援古巴人民募捐活动启动仪式。该活动进一步彰显了越南对古巴的始终如一和深情厚谊，传播了“越古并肩携手，患难与共”和“越南永远在这儿”的精神。
-
-> 原文出處：[越南将进一步深化与古巴的特殊关系](https://zh.vietnamplus.vn/article-post272519.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
 ### 📝时评 越共十四届四中全会：吸引人才战略——大格局中的专项战略
 
 *2026-10-14 09:20｜更新：2026-10-14 09:35*
@@ -237,6 +237,36 @@
 本周，极端高温天气导致越南全国用电量连续刷新纪录。据国家电力系统与市场调度运行公司消息， 5月26日国家电力系统及北部地区系统在最大功率和用电量上同步创下2026年新高。其中，国家系统最大功率达58,103兆瓦，较2025年纪录增长5.7%；日产量达12.12亿千瓦时，增长9.1%。北部系统最大功率达29,716兆瓦，增长5.4%；产量达6.29亿千瓦时，增长5.4%。
 
 > 原文出處：[一周要闻: 越南芒族“芒巫”正式被列入《UNESCO急需保护的非物质文化遗产名录》](https://zh.vietnamplus.vn/article-post272052.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+### 越南国会主席陈青敏会见俄罗斯联邦共产党主席久加诺夫
+
+*2026-12-12 20:10*
+
+当地时间12月12日上午，在对俄罗斯进行正式访问期间，越南国会主席陈青敏在莫斯科会见了俄罗斯联邦共产党主席根纳季·久加诺夫及该党领导人。
+
+![越共中央总书记、国家主席苏林会见俄罗斯副总理和阿尔及利亚国防部长](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FkuyHIcyJdluox96TkzGVHVJqVIIZcxFvYjtSLZnPB6Nhu4Ytg4LSqu1zWdJxPRxRy_pyCSANqtN2jz62whoOtP2eM3zW53z_jIHWxpVG-IIzQH0142jfc_h8e0L9md-NVzYuH9oVDQZFeFEvKeud5dYK009ATLHZ8zNZ4iAzsoSFxExX8qeR-S4GvCWDeuul%2Fvnanet_vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-pho-thu-tuong-chinh-phu-lien-bang-nga-9212803.jpg.avif&q=75)
+
+越共中央总书记、国家主席苏林会见俄罗斯副总理和阿尔及利亚国防部长
+
+12月10日下午，越共中央总书记、国家主席苏林在河内分别会见了正在对越南进行正式访问的俄罗斯联邦副总理德米特里·切尔内申科和阿尔及利亚国防部长级代表兼人民军总参谋长赛义德·谢赫里亚大将。
+
+> 原文出處：[越南国会主席陈青敏会见俄罗斯联邦共产党主席久加诺夫](https://zh.vietnamplus.vn/article-post272520.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+### 越南将进一步深化与古巴的特殊关系
+
+*2026-12-12 19:53*
+
+12月12日，越南政府总理黎明兴在政府驻地会见了来访并出席2026年越南国际防务展的古巴共产党中央政治局委员、革命武装力量部部长阿尔瓦罗·洛佩斯·米耶拉。
+
+![越通社发起“越古65年情谊”募捐活动](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FS9ruuLUhI27S2pwzUG3LJIXvtiSTKY8mk2jQPvYCDmcx12e_D-0pHp2F_iJH9-MCYBP-moncA2OkKgQGasA10BFbvYtXVRTzuYxqzyOE6ToLZW5Wr068EgY5qEavPquNR3FdkeX_vurVeHIgBl4ieNuTO03HG0JR_YDj2jAa_1GfXBPUc5G3T5R-GZy427qp%2Fvna-potal-thong-tan-xa-viet-nam-to-chuc-le-phat-dong-ung-ho-nhan-dan-cuba-trong-toan-nganh-8218605.jpg.avif&q=75)
+
+响应越南红十字会中央委员会关于支援古巴人民的号召以及“越古友好年”和两国建交65周年，8月18日，越南通讯社党委和领导班子在国家通讯中心总部举行“越南－古巴65年情谊”支援古巴人民募捐活动启动仪式。该活动进一步彰显了越南对古巴的始终如一和深情厚谊，传播了“越古并肩携手，患难与共”和“越南永远在这儿”的精神。
+
+> 原文出處：[越南将进一步深化与古巴的特殊关系](https://zh.vietnamplus.vn/article-post272519.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -331,38 +361,6 @@
 12月10日下午，越共中央总书记、国家主席苏林在河内分别会见了正在对越南进行正式访问的俄罗斯联邦副总理德米特里·切尔内申科和阿尔及利亚国防部长级代表兼人民军总参谋长赛义德·谢赫里亚大将。
 
 > 原文出處：[越南国会与俄罗斯国家杜马议会合作委员会第五次会议在莫斯科举行](https://zh.vietnamplus.vn/article-post272508.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-### 正确认识欠税暂缓出境规定 助力海外侨胞安心回国过年
-
-*2026-12-12 15:36｜更新：2026-12-12 15:47*
-
-2027年丁未年春节将至，海外越南人回国探亲、阖家团聚的需求日益增加。围绕欠税引发的相关问题，一些不准确甚至歪曲、误读法律规定的说法容易误导公众，使人误以为欠税人员将无法回国。事实上，暂缓出境与入境是两个不同的法律概念，适用范围必须明确区分；对有关部门正在采取的措施，也应客观看待，推动解决实际问题，切实保障民众的合法权益。
-
-![职能力量在乂安省东孝乡烈士陵园组织墓穴发掘和遗骸采样工作。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4Lvj68CbPBYpxJU7dfZ5PGKQwCvqdhvfvb9PvCPASWHkpb1xXdmEFN48bbnddDT0A-GcCRzWwqKkTUqJ-S7uB5pGHZsiKTfz3gQx8BiUdnadLlIHr1mMx5WEpHz16Gqmjl2mg%2Fvnanet_potal-nghe-an-hoan-thanh-vuot-tien-do-chien-dich-500-ngay-dem-9038426.jpg.avif&q=75)
-
-500个昼夜行动：接收近15.9万份烈士遗骸样本 提前9个月完成采样任务
-
-截至2026年10月10日，全国34个省市已全部完成烈士陵园烈士遗骸采样任务，比“500个昼夜行动”计划提前9个月完成。各鉴定单位已接收并保存了158916份烈士遗骸样本，其中已完成2510份样本的鉴定，并通过DNA方法确认了35名烈士的身份。
-
-> 原文出處：[正确认识欠税暂缓出境规定 助力海外侨胞安心回国过年](https://zh.vietnamplus.vn/article-post272511.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-### 岘港市借鉴国际经验推进遗产保护工作
-
-*2026-12-12 09:47｜更新：2026-12-12 12:33*
-
-从协调遗产保护与城市发展、旅游开发之间的关系，到发挥社区的主体作用，在岘港分享的国际经验为保护和弘扬遗产价值提供了多种有益借鉴，启发了新的思路。
-
-![在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75)
-
-国际合作在顺化遗产保护工作中发挥重要作用
-
-历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
-
-> 原文出處：[岘港市借鉴国际经验推进遗产保护工作](https://zh.vietnamplus.vn/article-post272503.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -616,20 +614,6 @@
 
 
 ---
-### 岘港：美山世界文化遗产古塔群焕发新生
-
-*2026-12-10 08:00*
-
-自1999年12月被联合国教科文组织列入世界文化遗产名录以来，历经27年修复保护，位于岘港市的美山塔庙遗迹群重焕生机，成为越南世界文化遗产可持续保护的典范。
-
-![2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_01-isom-apec.jpg.avif&q=75)
-
-2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
-
-> 原文出處：[岘港：美山世界文化遗产古塔群焕发新生](https://zh.vietnamplus.vn/article-post272287.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
 ### 在数字空间推广旅游 塑造旅游目的地形象
 
 *2026-12-12 14:00*
@@ -694,19 +678,19 @@
 
 
 ---
-### 胡志明市出台专项决议 激活夜间经济发展新活力
+### 正确认识欠税暂缓出境规定 助力海外侨胞安心回国过年
 
-*2026-12-10 09:41｜更新：2026-12-10 09:54*
+*2026-12-12 15:36｜更新：2026-12-12 15:47*
 
-12月9日，胡志明市人民议会通过了关于推动夜间经济与文化、体育和旅游深度融合发展的专项决议，为2027—2030年阶段胡志明市夜间经济发展建立统一的法律框架。
+2027年丁未年春节将至，海外越南人回国探亲、阖家团聚的需求日益增加。围绕欠税引发的相关问题，一些不准确甚至歪曲、误读法律规定的说法容易误导公众，使人误以为欠税人员将无法回国。事实上，暂缓出境与入境是两个不同的法律概念，适用范围必须明确区分；对有关部门正在采取的措施，也应客观看待，推动解决实际问题，切实保障民众的合法权益。
 
-![曼谷—岘港直达航线开通仪式。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjzNZaPPeQ7RJB57Ys0s4GmJMEDNYE0AaSGUAQ1dDzy5jdZeOjsSyFI9cvWArG3-khpKRp0x57fGPI1TTlaWATKQNLSYsk7JocW-DONG7p34EjssKMwaXJ7NmudqCCZRNkDMffOv2NmtBzuzwUpZL87o%2Fvnanet_potal-da-nang-tang-cuong-ket-noi-hang-khong-mo-rong-thi-truong-khach-duong-dai-9190683.jpg.avif&q=75)
+![职能力量在乂安省东孝乡烈士陵园组织墓穴发掘和遗骸采样工作。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4Lvj68CbPBYpxJU7dfZ5PGKQwCvqdhvfvb9PvCPASWHkpb1xXdmEFN48bbnddDT0A-GcCRzWwqKkTUqJ-S7uB5pGHZsiKTfz3gQx8BiUdnadLlIHr1mMx5WEpHz16Gqmjl2mg%2Fvnanet_potal-nghe-an-hoan-thanh-vuot-tien-do-chien-dich-500-ngay-dem-9038426.jpg.avif&q=75)
 
-泰国国家航空公司正式开通曼谷—岘港直达航线
+500个昼夜行动：接收近15.9万份烈士遗骸样本 提前9个月完成采样任务
 
-12月1日上午，泰国国家航空公司（Thai Airways）搭载160多名乘客从泰国曼谷起飞的TG558航班于9时45分降落在越南岘港国际机场，标志着该航空公司曼谷—岘港直达航线的正式开通。这条航线不仅提升岘港与泰国之间航空联通性，也为通过曼谷这一中转枢纽吸引来自欧洲、澳大利亚等远程市场的游客创造了机遇。
+截至2026年10月10日，全国34个省市已全部完成烈士陵园烈士遗骸采样任务，比“500个昼夜行动”计划提前9个月完成。各鉴定单位已接收并保存了158916份烈士遗骸样本，其中已完成2510份样本的鉴定，并通过DNA方法确认了35名烈士的身份。
 
-> 原文出處：[胡志明市出台专项决议 激活夜间经济发展新活力](https://zh.vietnamplus.vn/article-post272372.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+> 原文出處：[正确认识欠税暂缓出境规定 助力海外侨胞安心回国过年](https://zh.vietnamplus.vn/article-post272511.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -795,6 +779,22 @@
 10月30日至11月1日，在阿尔及利亚学习越南传统武术的学员参加了在布迈尔代斯省举行的比赛，角逐国家队入选资格。这不仅是一项体育赛事，更展现了越南文化在数千公里之外的阿尔及利亚所焕发的生命力和传播力。在这个越南侨民人数不多的国家，越南文化价值依然受到当地民众的欢迎和珍视，并得到传承。
 
 > 原文出處：[龙舟赛：将社区体育活动与传统文化保护相结合的平台](https://zh.vietnamplus.vn/article-post271648.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+### 岘港市借鉴国际经验推进遗产保护工作
+
+*2026-12-12 09:47｜更新：2026-12-12 12:33*
+
+从协调遗产保护与城市发展、旅游开发之间的关系，到发挥社区的主体作用，在岘港分享的国际经验为保护和弘扬遗产价值提供了多种有益借鉴，启发了新的思路。
+
+![在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75)
+
+国际合作在顺化遗产保护工作中发挥重要作用
+
+历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
+
+> 原文出處：[岘港市借鉴国际经验推进遗产保护工作](https://zh.vietnamplus.vn/article-post272503.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
