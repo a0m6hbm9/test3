@@ -884,7 +884,7 @@ MViSTA是一套连接越南、泰国、马来西亚和新加坡的国际海底�
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fdl1.jpg&q=75)
 
-![](https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/05/ct3.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fct3.jpg&q=75)
 
 標籤：2026年北宁水果节绚丽色彩
 
@@ -2168,7 +2168,7 @@ Viettel集团董事长兼总经理曹德胜在活动中发表讲话 。
 
 值此之际，美国疾控中心基金会专家团参观慈善坊和卯田坊无烟历史遗迹模式。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F07%2Fxh1.jpg&q=75)
+![](https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/07/xh1.jpg?w=800&ssl=1&quality=75)
 
 （北宁报网）为对接企业、扩大学生就业机会，北宁工业高等专科学校近日组织毕业班学生前往扬杰科技集团旗下的美微科半导体有限责任公司（MCC）生产线进行实地了解和学习。
 
@@ -2478,7 +2478,7 @@ TTDI是一套用于评估各项因素和政策的指标体系，旨在衡量这�
 
 新增全年探险线路不仅能丰富游客选择、缩短等待时间，也有助于缓解旅游业季节性经营问题，为当地居民创造稳定就业和收入。同时，此举将进一步挖掘世界自然遗产风芽-格邦国家公园的旅游潜力，推动遗产保护与旅游发展相协调，提升广治省旅游吸引力，为2027年国家旅游年增添新亮点。（完）
 
-![](https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/05/ct3.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fct3.jpg&q=75)
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fct.jpg&q=75)
 

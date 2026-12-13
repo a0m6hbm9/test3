@@ -1,3 +1,13 @@
+### SBS九點半新聞 (2026 年 12 月 14 日)
+
+*2026-12-14 09:31*
+
+2026 年 12 月 14 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[SBS九點半新聞 (2026 年 12 月 14 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-930news-14122026/zcyz036ye)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 【文化360】《廣州十三行》（二）
 
 *2026-12-13 10:00*
@@ -985,13 +995,3 @@ Learn everyday English for asking about accessibility and access needs at an eve
 旅遊需求持續復甦，澳洲旅遊市場正吸引更多亞太區旅客。旅遊服務平台 Trip.com 數據顯示，2026 年上半年，全球飛往澳洲的機票預訂量，按年錄得雙位數增長。平台最近與澳洲旅遊局及八個州及領地旅遊機構推動合作計劃，鼓勵旅客探索雪梨、墨爾本以外的地區景點。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[旅遊需求升溫 有平台聯同澳洲旅遊局拓展亞太客源及地區景點](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/trip-com-interview-travel-summit/1xgo6h5qt)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 【全國樓價急跌】40年最大跌幅 八個月蒸發8.1萬元
-
-*2026-12-01 11:41*
-
-房地產數據公司 Cotality 最新資料顯示，全國樓市跌勢進一步加劇。全國住宅價格 11 月跌1.7%。自今年 4 月樓價高位以來，全國住宅價格中位數累計下跌約 8.1 萬元，跌幅 8.5%，是 1980 年代中期有紀錄以來，最大樓市跌勢。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[【全國樓價急跌】40年最大跌幅 八個月蒸發8.1萬元](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/house-price-slide-biggest-in-40-years/62cgu5zcd)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準

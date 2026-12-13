@@ -514,7 +514,7 @@ SLP是东南亚工业和物流基础设施开发商，为现代生产业和供�
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fct4.jpg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fkt.jpg&q=75)
+![](https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/kt.jpg?w=1200&ssl=1&quality=75)
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Fkt.jpg&q=75)
 
@@ -964,7 +964,7 @@ SLP在北宁市开工建设一座占地12.7万平方米的双层厂房项目
 
 （北宁报网）2026年12月，SLP正式启动了位于北宁市安丰II-C工业园区的双层现成厂房（RBF）的SLP园区安丰2C建设项目。该项目标志着SLP在越南北部扩张战略的下一步，同时也为越南最具活力的工业中心之一增添了现代化、灵活且可立即投入运营的生产空间。
 
-![](https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/ct4.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fct4.jpg&q=75)
 
 外交部例行记者会：越共中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
 
@@ -1612,7 +1612,7 @@ SLP在北宁市开工建设一座占地12.7万平方米的双层厂房项目
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F08%2Fkt1-copy-1.jpg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F08%2Fdl-copy-1.jpg&q=75)
+![](https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/08/dl-copy-1.jpg?w=1200&ssl=1&quality=75)
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F08%2Fct-copy-1.jpg&q=75)
 

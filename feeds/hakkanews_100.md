@@ -54,7 +54,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-202950-1.webp&q=75" alt="信邦電子斥資45億苗栗銅科新廠動土 預計2029年產能增5成"></div><p align="center"><em>信邦電子斥資45億苗栗銅科新廠動土 預計2029年產能增5成</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-1-1.webp?w=800&ssl=1&quality=75" alt="【寫客文】好滋味肚个大學問"></div><p align="center"><em>【寫客文】好滋味肚个大學問</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-1-1.webp&q=75" alt="【寫客文】好滋味肚个大學問"></div><p align="center"><em>【寫客文】好滋味肚个大學問</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-1-2.webp&q=75" alt="【寫客文】𠊎个第一擺選務體驗"></div><p align="center"><em>【寫客文】𠊎个第一擺選務體驗</em></p>
 
@@ -76,7 +76,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-13-1-2.webp&q=75" alt="【寫客文】銀錠綺霞"></div><p align="center"><em>【寫客文】銀錠綺霞</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-16-file-1794797873.webp?w=800&ssl=1&quality=75" alt="【寫客文】語文競賽參加感想"></div><p align="center"><em>【寫客文】語文競賽參加感想</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-16-file-1794797873.webp&q=75" alt="【寫客文】語文競賽參加感想"></div><p align="center"><em>【寫客文】語文競賽參加感想</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-11-ke-feng-mian-2026-zhang-da-cai-zhi-ke-jia-gen-ban-qiao-shao.webp&q=75" alt="長大才知客家根！板橋少年騎車奔崙背學母語 投身師培救詔安"></div><p align="center"><em>長大才知客家根！板橋少年騎車奔崙背學母語 投身師培救詔安</em></p>
 
@@ -1188,7 +1188,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-2026-1.webp&q=75" alt="羅世宏／當母語走上大銀幕：語言復振影展的可貴"></div><p align="center"><em>羅世宏／當母語走上大銀幕：語言復振影展的可貴</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-hak-1.webp?w=800&ssl=1&quality=70" alt="向盛言／從「畫圈」到「破圈」：讓世界走進客庄"></div><p align="center"><em>向盛言／從「畫圈」到「破圈」：讓世界走進客庄</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-hak-1.webp&q=75" alt="向盛言／從「畫圈」到「破圈」：讓世界走進客庄"></div><p align="center"><em>向盛言／從「畫圈」到「破圈」：讓世界走進客庄</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-1-2.webp&q=75" alt="陳權欣／造福還是造孽？從客庄見聞談外來種的生態代價"></div><p align="center"><em>陳權欣／造福還是造孽？從客庄見聞談外來種的生態代價</em></p>
 
@@ -1806,15 +1806,15 @@ LINE – 相簿內容使用協議 同意提供相簿項目資訊後可以使用�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-fb.webp&q=75" alt="搶救腦中風就打119！醫師：觀望、自駕送醫都是NG行為"></div><p align="center"><em>搶救腦中風就打119！醫師：觀望、自駕送醫都是NG行為</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-bpyiua29nvpulxv.webp?w=800&ssl=1&quality=75" alt="高雄眷村齊點燈！醒村12公尺耶誕樹 黃埔新村推星空電影院"></div><p align="center"><em>高雄眷村齊點燈！醒村12公尺耶誕樹 黃埔新村推星空電影院</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-bpyiua29nvpulxv.webp&q=75" alt="高雄眷村齊點燈！醒村12公尺耶誕樹 黃埔新村推星空電影院"></div><p align="center"><em>高雄眷村齊點燈！醒村12公尺耶誕樹 黃埔新村推星空電影院</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-2026google.webp?w=800&ssl=1&quality=75" alt="2026台灣Google竄升搜尋榜 世足排第1、黃仁勳只排第9"></div><p align="center"><em>2026台灣Google竄升搜尋榜 世足排第1、黃仁勳只排第9</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-2026google.webp&q=75" alt="2026台灣Google竄升搜尋榜 世足排第1、黃仁勳只排第9"></div><p align="center"><em>2026台灣Google竄升搜尋榜 世足排第1、黃仁勳只排第9</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-n700st-1.webp&q=75" alt="明年7月載客！高鐵新車N700ST首次全線測試 南港站同框現役列車"></div><p align="center"><em>明年7月載客！高鐵新車N700ST首次全線測試 南港站同框現役列車</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-37f2ae61708946c7425d669cedb35d10m.webp&q=75" alt="2027年健康幣擴大兌換通路 有望納入旅宿業、連鎖店"></div><p align="center"><em>2027年健康幣擴大兌換通路 有望納入旅宿業、連鎖店</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-1-1.webp?w=800&ssl=1&quality=75" alt="12/16雙城論壇登場簽署時尚合作MOU 陸委會：同意上海副市長訪台"></div><p align="center"><em>12/16雙城論壇登場簽署時尚合作MOU 陸委會：同意上海副市長訪台</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-1-1.webp&q=75" alt="12/16雙城論壇登場簽署時尚合作MOU 陸委會：同意上海副市長訪台"></div><p align="center"><em>12/16雙城論壇登場簽署時尚合作MOU 陸委會：同意上海副市長訪台</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796729390050.webp&q=75" alt="【易誤解】網傳美民調僅11%支持出兵、不值得為台開戰的報導？去脈絡標題！77%受訪者支持不同形式援台"></div><p align="center"><em>【易誤解】網傳美民調僅11%支持出兵、不值得為台開戰的報導？去脈絡標題！77%受訪者支持不同形式援台</em></p>
 
@@ -1868,7 +1868,7 @@ LINE – 相簿內容使用協議 同意提供相簿項目資訊後可以使用�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-1-4.webp&q=75" alt="動漫神曲製造機來了！日本天團FLOW攜TRASH高雄跨年開唱"></div><p align="center"><em>動漫神曲製造機來了！日本天團FLOW攜TRASH高雄跨年開唱</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-bpyiua29nvpulxv.webp?w=800&ssl=1&quality=75" alt="高雄眷村齊點燈！醒村12公尺耶誕樹 黃埔新村推星空電影院"></div><p align="center"><em>高雄眷村齊點燈！醒村12公尺耶誕樹 黃埔新村推星空電影院</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-bpyiua29nvpulxv.webp&q=75" alt="高雄眷村齊點燈！醒村12公尺耶誕樹 黃埔新村推星空電影院"></div><p align="center"><em>高雄眷村齊點燈！醒村12公尺耶誕樹 黃埔新村推星空電影院</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796999789200.webp&q=75" alt="【易誤解】網傳9名移工吸毒撥打1955拒離境？吃住全民買單？時序、細節皆與事實不符"></div><p align="center"><em>【易誤解】網傳9名移工吸毒撥打1955拒離境？吃住全民買單？時序、細節皆與事實不符</em></p>
 
@@ -1896,13 +1896,13 @@ LINE – 相簿內容使用協議 同意提供相簿項目資訊後可以使用�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-fb.webp&q=75" alt="搶救腦中風就打119！醫師：觀望、自駕送醫都是NG行為"></div><p align="center"><em>搶救腦中風就打119！醫師：觀望、自駕送醫都是NG行為</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-2026google.webp?w=800&ssl=1&quality=75" alt="2026台灣Google竄升搜尋榜 世足排第1、黃仁勳只排第9"></div><p align="center"><em>2026台灣Google竄升搜尋榜 世足排第1、黃仁勳只排第9</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-2026google.webp&q=75" alt="2026台灣Google竄升搜尋榜 世足排第1、黃仁勳只排第9"></div><p align="center"><em>2026台灣Google竄升搜尋榜 世足排第1、黃仁勳只排第9</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-n700st-1.webp&q=75" alt="明年7月載客！高鐵新車N700ST首次全線測試 南港站同框現役列車"></div><p align="center"><em>明年7月載客！高鐵新車N700ST首次全線測試 南港站同框現役列車</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-37f2ae61708946c7425d669cedb35d10m.webp&q=75" alt="2027年健康幣擴大兌換通路 有望納入旅宿業、連鎖店"></div><p align="center"><em>2027年健康幣擴大兌換通路 有望納入旅宿業、連鎖店</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-1-1.webp?w=800&ssl=1&quality=75" alt="12/16雙城論壇登場簽署時尚合作MOU 陸委會：同意上海副市長訪台"></div><p align="center"><em>12/16雙城論壇登場簽署時尚合作MOU 陸委會：同意上海副市長訪台</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-1-1.webp&q=75" alt="12/16雙城論壇登場簽署時尚合作MOU 陸委會：同意上海副市長訪台"></div><p align="center"><em>12/16雙城論壇登場簽署時尚合作MOU 陸委會：同意上海副市長訪台</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796729390050.webp&q=75" alt="【易誤解】網傳美民調僅11%支持出兵、不值得為台開戰的報導？去脈絡標題！77%受訪者支持不同形式援台"></div><p align="center"><em>【易誤解】網傳美民調僅11%支持出兵、不值得為台開戰的報導？去脈絡標題！77%受訪者支持不同形式援台</em></p>
 
@@ -2460,7 +2460,7 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-02-a16-1.webp&q=75" alt="桃園跨年移師A16站！U:NUS、蕭煌奇、蘇慧倫嗨唱 機捷41HR不打烊"></div><p align="center"><em>桃園跨年移師A16站！U:NUS、蕭煌奇、蘇慧倫嗨唱 機捷41HR不打烊</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-1-2.webp&q=75" alt="高鐵明迎超尖峰人潮 南港、台北、板橋自由座將管制進站"></div><p align="center"><em>高鐵明迎超尖峰人潮 南港、台北、板橋自由座將管制進站</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-26-1-2.webp?w=800&ssl=1&quality=75" alt="高鐵明迎超尖峰人潮 南港、台北、板橋自由座將管制進站"></div><p align="center"><em>高鐵明迎超尖峰人潮 南港、台北、板橋自由座將管制進站</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-28-05012026-e1795602509141.webp&q=75" alt="「說自家的故事」音樂會12/20台北開唱 金曲歌后米莎、邱淑蟬獻聲演出"></div><p align="center"><em>「說自家的故事」音樂會12/20台北開唱 金曲歌后米莎、邱淑蟬獻聲演出</em></p>
 
@@ -3376,11 +3376,105 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-fb.webp&q=75" alt="搶救腦中風就打119！醫師：觀望、自駕送醫都是NG行為"></div><p align="center"><em>搶救腦中風就打119！醫師：觀望、自駕送醫都是NG行為</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-bpyiua29nvpulxv.webp?w=800&ssl=1&quality=75" alt="高雄眷村齊點燈！醒村12公尺耶誕樹 黃埔新村推星空電影院"></div><p align="center"><em>高雄眷村齊點燈！醒村12公尺耶誕樹 黃埔新村推星空電影院</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-bpyiua29nvpulxv.webp&q=75" alt="高雄眷村齊點燈！醒村12公尺耶誕樹 黃埔新村推星空電影院"></div><p align="center"><em>高雄眷村齊點燈！醒村12公尺耶誕樹 黃埔新村推星空電影院</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-2026google.webp?w=800&ssl=1&quality=75" alt="2026台灣Google竄升搜尋榜 世足排第1、黃仁勳只排第9"></div><p align="center"><em>2026台灣Google竄升搜尋榜 世足排第1、黃仁勳只排第9</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-2026google.webp&q=75" alt="2026台灣Google竄升搜尋榜 世足排第1、黃仁勳只排第9"></div><p align="center"><em>2026台灣Google竄升搜尋榜 世足排第1、黃仁勳只排第9</em></p>
 
 > 原文出處：[竹縣最長18公尺！竹北首座森林特色公園藏「樹屋溜滑梯」](https://hakkanews.tw/2026/12/07/316439/)｜授權：版權屬客家公共傳播基金會及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 淡江大橋通車後首場跨年　「20:27」施放13分14秒超廣角煙火
+
+*2026-12-07 17:42｜簡琬真*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-4.webp&q=65)
+
+【生活中心／綜合報導】迎接2027年，於31日跨年夜登場的「閃耀新北1314跨河煙火」，以淡江大橋為中心，特別選定20時27分施放長達13分14秒、展演範圍逾2公里的超廣角煙火，為淡江大橋通車以來的第一場跨年煙火，預計吸引大批民眾相爭卡位；當日淡水金色水岸廣場也將於16時起開張特色市集，並邀請紙風車劇團、歌手江美琪及范逸臣接力演出。
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-20251314.webp?w=800&ssl=1&quality=75" alt="新北市府指出，2025跨河煙火以淡江大橋為背景，淡水河為舞台施放13分14秒的煙火秀。新北市政府提供"></div><p align="center"><em>新北市府指出，2025跨河煙火以淡江大橋為背景，淡水河為舞台施放13分14秒的煙火秀。新北市政府提供</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-2026.webp?w=800&ssl=1&quality=75" alt="2026跨河煙火以淡江大橋為中心。新北市政府提供"></div><p align="center"><em>2026跨河煙火以淡江大橋為中心。新北市政府提供</em></p>
+
+新北市政府今（7）天舉辦第6屆「2027閃耀新北1314跨河煙火」記者會，並公布煙火模擬畫面，今年以3大篇章串聯，第一篇章「曙光初現・璀璨新北」以金、藍色系象徵城市新生與生命力；第二篇章「花開如願・映心河」以銀色煙火傳遞1314一生一世的美好祝福；第三篇章「乘風展翼・迎向美好未來」則以繽紛色彩展現新北多元蓬勃的城市氣象，迎向無限可能的美好未來。
+
+新北市長侯友宜表示，淡江大橋落成通車，不僅串聯淡水與八里兩岸，也為新北城市發展揭開嶄新篇章，今年煙火主題「仰望・河口的那道光」，既象徵淡江大橋落成後照亮新北未來的城市曙光，也承載著每一位市民對新年的美好期盼，以及心中最真摯、最純粹的希望。
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-aa.webp?w=800&ssl=1&quality=75" alt="新北市長侯友宜7日出席活動記者會，介紹今年煙火主題「仰望・河口的那道光」。新北市政府提供"></div><p align="center"><em>新北市長侯友宜7日出席活動記者會，介紹今年煙火主題「仰望・河口的那道光」。新北市政府提供</em></p>
+
+新北市府預告，今年預計在31日20時27分施放13分14秒煙火，特別規劃4大亮點，包含逾2公里超廣角煙火、金曲音樂人李百罡與金獎級藝人御用團隊「涵都盧弦樂製造所」打造原創音樂與劇場式煙火編排、創新圖像式煙火，以及多色系瀑布煙火。
+
+在煙火設計上，包含象徵生命孕育的「孕育之穗」以及展現乘風展翼意象的「展翅之花」，其中最值得期待的「彩雲千輪」煙火，更結合類16吋弧線型煙火與彩色千輪煙火兩種煙火效果，透過二階段綻放，如孔雀開屏般向天際層層舒展，呈現壯闊而細膩的視覺層次。
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-16.webp?w=800&ssl=1&quality=75" alt="新北市政府預告跨河煙火模擬圖，包括「彩雲千輪煙火」，以類16吋弧線型煙火加彩色千輪，如彩雲盛放。新北市政府提供"></div><p align="center"><em>新北市政府預告跨河煙火模擬圖，包括「彩雲千輪煙火」，以類16吋弧線型煙火加彩色千輪，如彩雲盛放。新北市政府提供</em></p>
+
+此外，現場也將施放多色系瀑布煙火，如星河般傾瀉而下，交織出壯闊的河口光影畫面，搭配李百罡老師融合弦樂與人聲的原創音樂，以旋律串聯煙火節奏，打造兼具故事性與情感張力的劇場式煙火盛宴。
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-file-1796631847.webp?w=800&ssl=1&quality=75" alt="銀色瀑布煙火「銀色光芒」模擬圖，將在夜空中留下柔美而連續的光之軌跡。新北市政府提供"></div><p align="center"><em>銀色瀑布煙火「銀色光芒」模擬圖，將在夜空中留下柔美而連續的光之軌跡。新北市政府提供</em></p>
+
+新北市府表示，31日下午16時起，將推出集結新北在地美食、特色文創及人氣餐車的市集，親子舞台與大舞台將接力開演，陣容包括深受大小朋友喜愛的紙風車劇團、新象創作劇團、YOYO家族、淡水在地八角塔男聲合唱團，以及富邦悍將啦啦隊Fubon Angels，並邀請療癒歌姬江美琪溫暖獻唱，煙火落幕後再由范逸臣率領樂團搖滾壓軸，陪伴民眾從午後一路歡樂到深夜。
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-20271314.webp?w=800&ssl=1&quality=75" alt="來自客庄的療癒歌姬江美琪也將於「2027閃耀新北1314跨河煙火」溫暖獻唱。新北市政府提供"></div>
+
+來自客庄的療癒歌姬江美琪也將於「2027閃耀新北1314跨河煙火」溫暖獻唱。新北市政府提供
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-20271314-1.webp?w=800&ssl=1&quality=75" alt="歌手范逸臣將於「2027閃耀新北1314跨河煙火」率領樂團搖滾壓軸。新北市政府提供"></div>
+
+歌手范逸臣將於「2027閃耀新北1314跨河煙火」率領樂團搖滾壓軸。新北市政府提供
+
+新北市府今年攜手淡水將捷金鬱金香酒店、福容大飯店淡水漁人碼頭、八里福朋喜來登酒店及水灣企業等在地旅宿及餐飲業者，規劃住宿、美食體驗券等系列抽獎活動，相關優惠及抽獎辦法將於活動官網、新北市文化局或新北市水利局新北水漾臉書陸續公布。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-file-1796897054.webp&q=75" alt="山邊媽祖12/12淡水老街遶境開放鑽轎腳 交通管制一次看"></div><p align="center"><em>山邊媽祖12/12淡水老街遶境開放鑽轎腳 交通管制一次看</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-1-4.webp&q=75" alt="動漫神曲製造機來了！日本天團FLOW攜TRASH高雄跨年開唱"></div><p align="center"><em>動漫神曲製造機來了！日本天團FLOW攜TRASH高雄跨年開唱</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-2027fb.webp&q=75" alt="台中跨年水湳登場 美秀集團「跨後第一唱」預告新年充滿搖滾"></div><p align="center"><em>台中跨年水湳登場 美秀集團「跨後第一唱」預告新年充滿搖滾</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-1796728479651.webp&q=75" alt="A-Lin獻聲台北101跨年煙火 賈永婕狂推「一定要聽」【影】"></div><p align="center"><em>A-Lin獻聲台北101跨年煙火 賈永婕狂推「一定要聽」【影】</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2027.webp&q=75" alt="迎2027第一道曙光 阿里山觀日列車12/10開放預約購票"></div><p align="center"><em>迎2027第一道曙光 阿里山觀日列車12/10開放預約購票</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-02-a16-1.webp&q=75" alt="桃園跨年移師A16站！U:NUS、蕭煌奇、蘇慧倫嗨唱 機捷41HR不打烊"></div><p align="center"><em>桃園跨年移師A16站！U:NUS、蕭煌奇、蘇慧倫嗨唱 機捷41HR不打烊</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-02-file-1796176644.webp&q=75" alt="鼻頭龍洞地質公園通過審議 新北擁3座地質公園全國居冠"></div><p align="center"><em>鼻頭龍洞地質公園通過審議 新北擁3座地質公園全國居冠</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-20-07-line-album-20261119-261119-8-0.webp?w=800&ssl=1&quality=75" alt="台北車站變身耶誕森林 77棵耶誕樹點亮「星願奇蹟之森」"></div><p align="center"><em>台北車站變身耶誕森林 77棵耶誕樹點亮「星願奇蹟之森」</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-16-1-4.webp?w=800&ssl=1&quality=75" alt="《中時》新北封關民調 蘇巧慧支持度33.4％、李四川37％"></div><p align="center"><em>《中時》新北封關民調 蘇巧慧支持度33.4％、李四川37％</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-13-802-17016.webp&q=75" alt="現沏茶、茶調酒品茗全臺風土！臺灣國際茶業博覽會即日起至16日南港登場"></div><p align="center"><em>現沏茶、茶調酒品茗全臺風土！臺灣國際茶業博覽會即日起至16日南港登場</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-11-file-1794393897.webp?w=800&ssl=1&quality=75" alt="黎明學院三系聯手 打造客語青春愛情片《𠊎个雙面情人》"></div><p align="center"><em>黎明學院三系聯手 打造客語青春愛情片《𠊎个雙面情人》</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-10-file-1794302935.webp?w=800&ssl=1&quality=75" alt="400年尋金航路解密！黃金博物館推特展 日本純金大判亮相"></div><p align="center"><em>400年尋金航路解密！黃金博物館推特展 日本純金大判亮相</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796999789200.webp&q=75" alt="【易誤解】網傳9名移工吸毒撥打1955拒離境？吃住全民買單？時序、細節皆與事實不符"></div><p align="center"><em>【易誤解】網傳9名移工吸毒撥打1955拒離境？吃住全民買單？時序、細節皆與事實不符</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-file-1796985308.webp&q=75" alt="「台灣全民安全包」橘黑雙款亮相 全家、全聯、萬家福18日起預購"></div><p align="center"><em>「台灣全民安全包」橘黑雙款亮相 全家、全聯、萬家福18日起預購</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-file-1796975292.webp&q=75" alt="產學聯手！客傳會攜手屏科大、台師大簽MOU 六堆錄音室成學生實作基地"></div><p align="center"><em>產學聯手！客傳會攜手屏科大、台師大簽MOU 六堆錄音室成學生實作基地</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-1-2.webp&q=75" alt="台灣紅龍果登上日本小學營養午餐 茨城縣590名師生讚清甜爽口"></div><p align="center"><em>台灣紅龍果登上日本小學營養午餐 茨城縣590名師生讚清甜爽口</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-1-1.webp&q=75" alt="稀有冬候鳥「白額雁」報到 成群現蹤高雄茄萣濕地"></div><p align="center"><em>稀有冬候鳥「白額雁」報到 成群現蹤高雄茄萣濕地</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-2026-1-1.webp&q=75" alt="網傳新病毒爆發？疾管署澄清「未偵測到」勿過度恐慌"></div><p align="center"><em>網傳新病毒爆發？疾管署澄清「未偵測到」勿過度恐慌</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796873922062.webp&q=75" alt="【查證】網傳LINE「相簿項目資訊」與「聊天室資訊」設定沒關個資外洩？比對官方條款與實際影響"></div><p align="center"><em>【查證】網傳LINE「相簿項目資訊」與「聊天室資訊」設定沒關個資外洩？比對官方條款與實際影響</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-932227878-1509337401392739-5894762367084048179-n.webp&q=75" alt="補水如廁免煩惱！高雄「友善跑步地圖」推薦路線一次看"></div><p align="center"><em>補水如廁免煩惱！高雄「友善跑步地圖」推薦路線一次看</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-2kobeshinrin.webp&q=30" alt="高雄直飛神戶明元旦開航 市民免費遊萌黃之館、風見雞之館等4景點"></div><p align="center"><em>高雄直飛神戶明元旦開航 市民免費遊萌黃之館、風見雞之館等4景點</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-led-1.webp&q=75" alt="北捷閘門新增紅綠通行燈 國父紀念館站、市政府站啟用"></div><p align="center"><em>北捷閘門新增紅綠通行燈 國父紀念館站、市政府站啟用</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F05%2F2025-05-09-errrrr-1496.webp&q=75" alt="北台灣濕涼有感！一週3波東北季風 僅13日、16日短暫回溫"></div><p align="center"><em>北台灣濕涼有感！一週3波東北季風 僅13日、16日短暫回溫</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796798864895.webp&q=75" alt="【錯誤】英法通聯紀錄曝光？密謀拖延烏俄戰事到2029年？網傳通聯紀錄日文錯誤百出"></div><p align="center"><em>【錯誤】英法通聯紀錄曝光？密謀拖延烏俄戰事到2029年？網傳通聯紀錄日文錯誤百出</em></p>
+
+標籤：新北、淡江大橋、煙火、跨年
+
+> 原文出處：[淡江大橋通車後首場跨年　「20:27」施放13分14秒超廣角煙火](https://hakkanews.tw/2026/12/07/316500/)｜授權：版權屬客家公共傳播基金會及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -3394,7 +3488,7 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 台灣腦中風學會今（9）天舉辦衛教記者會，公布「歲末10大腦中風急性誘發因子」包括劇烈溫差、低溫、少喝水、大喜大悲、激烈爭執、熬夜趕工、聚餐溫差與飲酒、掃除搬重物、輕忽心房顫動及連假斷藥，全都是地雷。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-91011945.webp&q=75" alt="台灣腦中風學會9日舉辦衛教記者會，公布「歲末10大腦中風急性誘發因子」。醫師提醒，一旦出現臉歪嘴斜、單側無力或口齒不清等症狀切勿輕忽，應立即撥打119，把握4.5小時黃金搶救時間。中央社"></div><p align="center"><em>台灣腦中風學會9日舉辦衛教記者會，公布「歲末10大腦中風急性誘發因子」。醫師提醒，一旦出現臉歪嘴斜、單側無力或口齒不清等症狀切勿輕忽，應立即撥打119，把握4.5小時黃金搶救時間。中央社</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-91011945.webp?w=800&ssl=1&quality=75" alt="台灣腦中風學會9日舉辦衛教記者會，公布「歲末10大腦中風急性誘發因子」。醫師提醒，一旦出現臉歪嘴斜、單側無力或口齒不清等症狀切勿輕忽，應立即撥打119，把握4.5小時黃金搶救時間。中央社"></div><p align="center"><em>台灣腦中風學會9日舉辦衛教記者會，公布「歲末10大腦中風急性誘發因子」。醫師提醒，一旦出現臉歪嘴斜、單側無力或口齒不清等症狀切勿輕忽，應立即撥打119，把握4.5小時黃金搶救時間。中央社</em></p>
 
 台大醫院腦中風加護病房主任湯頌君指出，心房顫動患者中風風險高出一般人3至5倍，糖尿病與高血壓近3倍、高血脂逾2倍，同樣是脆弱血管底子，但三高族群中每10人就有3人發病前渾然不覺，「很多人在倒下前，根本不知道自己早就排在危險名單上。」
 
@@ -3432,11 +3526,11 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-16-download-pta-202610160000-zhtw.webp&q=75" alt="秋老虎發威！高溫上看35度 薔琵恐成強颱「路徑尚未明確」"></div><p align="center"><em>秋老虎發威！高溫上看35度 薔琵恐成強颱「路徑尚未明確」</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-25-photo.webp&q=75" alt="雲林崙背民宅火警 2人OHCA送醫急救"></div><p align="center"><em>雲林崙背民宅火警 2人OHCA送醫急救</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/08/2026-08-25-photo.webp?w=800&ssl=1&quality=75" alt="雲林崙背民宅火警 2人OHCA送醫急救"></div><p align="center"><em>雲林崙背民宅火警 2人OHCA送醫急救</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-20-swift-over-earth-animation-2025.webp&q=75" alt="NASA宣告救援失敗 「雨燕天文台」衛星恐墜大氣層"></div><p align="center"><em>NASA宣告救援失敗 「雨燕天文台」衛星恐墜大氣層</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-15-1-1.webp&q=75" alt="林口長庚年賺37.26億！連9年坐穩「最賺醫院」寶座"></div><p align="center"><em>林口長庚年賺37.26億！連9年坐穩「最賺醫院」寶座</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/07/2026-07-15-1-1.webp?w=800&ssl=1&quality=75" alt="林口長庚年賺37.26億！連9年坐穩「最賺醫院」寶座"></div><p align="center"><em>林口長庚年賺37.26億！連9年坐穩「最賺醫院」寶座</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796999789200.webp&q=75" alt="【易誤解】網傳9名移工吸毒撥打1955拒離境？吃住全民買單？時序、細節皆與事實不符"></div><p align="center"><em>【易誤解】網傳9名移工吸毒撥打1955拒離境？吃住全民買單？時序、細節皆與事實不符</em></p>
 
@@ -3465,100 +3559,6 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 標籤：NG行為、低溫、冬季、台灣腦中風學會、寒冬、年末、急救、搶救、方式、腦中風
 
 > 原文出處：[搶救腦中風就打119！醫師：觀望、自駕送醫都是NG行為](https://hakkanews.tw/2026/12/09/317063/)｜授權：版權屬客家公共傳播基金會及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 淡江大橋通車後首場跨年　「20:27」施放13分14秒超廣角煙火
-
-*2026-12-07 17:42｜簡琬真*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-4.webp&q=65)
-
-【生活中心／綜合報導】迎接2027年，於31日跨年夜登場的「閃耀新北1314跨河煙火」，以淡江大橋為中心，特別選定20時27分施放長達13分14秒、展演範圍逾2公里的超廣角煙火，為淡江大橋通車以來的第一場跨年煙火，預計吸引大批民眾相爭卡位；當日淡水金色水岸廣場也將於16時起開張特色市集，並邀請紙風車劇團、歌手江美琪及范逸臣接力演出。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-20251314.webp&q=75" alt="新北市府指出，2025跨河煙火以淡江大橋為背景，淡水河為舞台施放13分14秒的煙火秀。新北市政府提供"></div><p align="center"><em>新北市府指出，2025跨河煙火以淡江大橋為背景，淡水河為舞台施放13分14秒的煙火秀。新北市政府提供</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026.webp&q=75" alt="2026跨河煙火以淡江大橋為中心。新北市政府提供"></div><p align="center"><em>2026跨河煙火以淡江大橋為中心。新北市政府提供</em></p>
-
-新北市政府今（7）天舉辦第6屆「2027閃耀新北1314跨河煙火」記者會，並公布煙火模擬畫面，今年以3大篇章串聯，第一篇章「曙光初現・璀璨新北」以金、藍色系象徵城市新生與生命力；第二篇章「花開如願・映心河」以銀色煙火傳遞1314一生一世的美好祝福；第三篇章「乘風展翼・迎向美好未來」則以繽紛色彩展現新北多元蓬勃的城市氣象，迎向無限可能的美好未來。
-
-新北市長侯友宜表示，淡江大橋落成通車，不僅串聯淡水與八里兩岸，也為新北城市發展揭開嶄新篇章，今年煙火主題「仰望・河口的那道光」，既象徵淡江大橋落成後照亮新北未來的城市曙光，也承載著每一位市民對新年的美好期盼，以及心中最真摯、最純粹的希望。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-aa.webp&q=75" alt="新北市長侯友宜7日出席活動記者會，介紹今年煙火主題「仰望・河口的那道光」。新北市政府提供"></div><p align="center"><em>新北市長侯友宜7日出席活動記者會，介紹今年煙火主題「仰望・河口的那道光」。新北市政府提供</em></p>
-
-新北市府預告，今年預計在31日20時27分施放13分14秒煙火，特別規劃4大亮點，包含逾2公里超廣角煙火、金曲音樂人李百罡與金獎級藝人御用團隊「涵都盧弦樂製造所」打造原創音樂與劇場式煙火編排、創新圖像式煙火，以及多色系瀑布煙火。
-
-在煙火設計上，包含象徵生命孕育的「孕育之穗」以及展現乘風展翼意象的「展翅之花」，其中最值得期待的「彩雲千輪」煙火，更結合類16吋弧線型煙火與彩色千輪煙火兩種煙火效果，透過二階段綻放，如孔雀開屏般向天際層層舒展，呈現壯闊而細膩的視覺層次。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-16.webp&q=75" alt="新北市政府預告跨河煙火模擬圖，包括「彩雲千輪煙火」，以類16吋弧線型煙火加彩色千輪，如彩雲盛放。新北市政府提供"></div><p align="center"><em>新北市政府預告跨河煙火模擬圖，包括「彩雲千輪煙火」，以類16吋弧線型煙火加彩色千輪，如彩雲盛放。新北市政府提供</em></p>
-
-此外，現場也將施放多色系瀑布煙火，如星河般傾瀉而下，交織出壯闊的河口光影畫面，搭配李百罡老師融合弦樂與人聲的原創音樂，以旋律串聯煙火節奏，打造兼具故事性與情感張力的劇場式煙火盛宴。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-file-1796631847.webp&q=75" alt="銀色瀑布煙火「銀色光芒」模擬圖，將在夜空中留下柔美而連續的光之軌跡。新北市政府提供"></div><p align="center"><em>銀色瀑布煙火「銀色光芒」模擬圖，將在夜空中留下柔美而連續的光之軌跡。新北市政府提供</em></p>
-
-新北市府表示，31日下午16時起，將推出集結新北在地美食、特色文創及人氣餐車的市集，親子舞台與大舞台將接力開演，陣容包括深受大小朋友喜愛的紙風車劇團、新象創作劇團、YOYO家族、淡水在地八角塔男聲合唱團，以及富邦悍將啦啦隊Fubon Angels，並邀請療癒歌姬江美琪溫暖獻唱，煙火落幕後再由范逸臣率領樂團搖滾壓軸，陪伴民眾從午後一路歡樂到深夜。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-20271314.webp&q=75" alt="來自客庄的療癒歌姬江美琪也將於「2027閃耀新北1314跨河煙火」溫暖獻唱。新北市政府提供"></div>
-
-來自客庄的療癒歌姬江美琪也將於「2027閃耀新北1314跨河煙火」溫暖獻唱。新北市政府提供
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-20271314-1.webp&q=75" alt="歌手范逸臣將於「2027閃耀新北1314跨河煙火」率領樂團搖滾壓軸。新北市政府提供"></div>
-
-歌手范逸臣將於「2027閃耀新北1314跨河煙火」率領樂團搖滾壓軸。新北市政府提供
-
-新北市府今年攜手淡水將捷金鬱金香酒店、福容大飯店淡水漁人碼頭、八里福朋喜來登酒店及水灣企業等在地旅宿及餐飲業者，規劃住宿、美食體驗券等系列抽獎活動，相關優惠及抽獎辦法將於活動官網、新北市文化局或新北市水利局新北水漾臉書陸續公布。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-file-1796897054.webp&q=75" alt="山邊媽祖12/12淡水老街遶境開放鑽轎腳 交通管制一次看"></div><p align="center"><em>山邊媽祖12/12淡水老街遶境開放鑽轎腳 交通管制一次看</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-1-4.webp&q=75" alt="動漫神曲製造機來了！日本天團FLOW攜TRASH高雄跨年開唱"></div><p align="center"><em>動漫神曲製造機來了！日本天團FLOW攜TRASH高雄跨年開唱</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-2027fb.webp&q=75" alt="台中跨年水湳登場 美秀集團「跨後第一唱」預告新年充滿搖滾"></div><p align="center"><em>台中跨年水湳登場 美秀集團「跨後第一唱」預告新年充滿搖滾</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-1796728479651.webp&q=75" alt="A-Lin獻聲台北101跨年煙火 賈永婕狂推「一定要聽」【影】"></div><p align="center"><em>A-Lin獻聲台北101跨年煙火 賈永婕狂推「一定要聽」【影】</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2027.webp&q=75" alt="迎2027第一道曙光 阿里山觀日列車12/10開放預約購票"></div><p align="center"><em>迎2027第一道曙光 阿里山觀日列車12/10開放預約購票</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-02-a16-1.webp&q=75" alt="桃園跨年移師A16站！U:NUS、蕭煌奇、蘇慧倫嗨唱 機捷41HR不打烊"></div><p align="center"><em>桃園跨年移師A16站！U:NUS、蕭煌奇、蘇慧倫嗨唱 機捷41HR不打烊</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-02-file-1796176644.webp&q=75" alt="鼻頭龍洞地質公園通過審議 新北擁3座地質公園全國居冠"></div><p align="center"><em>鼻頭龍洞地質公園通過審議 新北擁3座地質公園全國居冠</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-20-07-line-album-20261119-261119-8-0.webp&q=75" alt="台北車站變身耶誕森林 77棵耶誕樹點亮「星願奇蹟之森」"></div><p align="center"><em>台北車站變身耶誕森林 77棵耶誕樹點亮「星願奇蹟之森」</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-16-1-4.webp&q=75" alt="《中時》新北封關民調 蘇巧慧支持度33.4％、李四川37％"></div><p align="center"><em>《中時》新北封關民調 蘇巧慧支持度33.4％、李四川37％</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-13-802-17016.webp&q=75" alt="現沏茶、茶調酒品茗全臺風土！臺灣國際茶業博覽會即日起至16日南港登場"></div><p align="center"><em>現沏茶、茶調酒品茗全臺風土！臺灣國際茶業博覽會即日起至16日南港登場</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-11-file-1794393897.webp&q=75" alt="黎明學院三系聯手 打造客語青春愛情片《𠊎个雙面情人》"></div><p align="center"><em>黎明學院三系聯手 打造客語青春愛情片《𠊎个雙面情人》</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-10-file-1794302935.webp&q=75" alt="400年尋金航路解密！黃金博物館推特展 日本純金大判亮相"></div><p align="center"><em>400年尋金航路解密！黃金博物館推特展 日本純金大判亮相</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796999789200.webp&q=75" alt="【易誤解】網傳9名移工吸毒撥打1955拒離境？吃住全民買單？時序、細節皆與事實不符"></div><p align="center"><em>【易誤解】網傳9名移工吸毒撥打1955拒離境？吃住全民買單？時序、細節皆與事實不符</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-file-1796985308.webp&q=75" alt="「台灣全民安全包」橘黑雙款亮相 全家、全聯、萬家福18日起預購"></div><p align="center"><em>「台灣全民安全包」橘黑雙款亮相 全家、全聯、萬家福18日起預購</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-file-1796975292.webp&q=75" alt="產學聯手！客傳會攜手屏科大、台師大簽MOU 六堆錄音室成學生實作基地"></div><p align="center"><em>產學聯手！客傳會攜手屏科大、台師大簽MOU 六堆錄音室成學生實作基地</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-1-2.webp&q=75" alt="台灣紅龍果登上日本小學營養午餐 茨城縣590名師生讚清甜爽口"></div><p align="center"><em>台灣紅龍果登上日本小學營養午餐 茨城縣590名師生讚清甜爽口</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-1-1.webp&q=75" alt="稀有冬候鳥「白額雁」報到 成群現蹤高雄茄萣濕地"></div><p align="center"><em>稀有冬候鳥「白額雁」報到 成群現蹤高雄茄萣濕地</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-2026-1-1.webp&q=75" alt="網傳新病毒爆發？疾管署澄清「未偵測到」勿過度恐慌"></div><p align="center"><em>網傳新病毒爆發？疾管署澄清「未偵測到」勿過度恐慌</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796873922062.webp&q=75" alt="【查證】網傳LINE「相簿項目資訊」與「聊天室資訊」設定沒關個資外洩？比對官方條款與實際影響"></div><p align="center"><em>【查證】網傳LINE「相簿項目資訊」與「聊天室資訊」設定沒關個資外洩？比對官方條款與實際影響</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-932227878-1509337401392739-5894762367084048179-n.webp&q=75" alt="補水如廁免煩惱！高雄「友善跑步地圖」推薦路線一次看"></div><p align="center"><em>補水如廁免煩惱！高雄「友善跑步地圖」推薦路線一次看</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-2kobeshinrin.webp&q=30" alt="高雄直飛神戶明元旦開航 市民免費遊萌黃之館、風見雞之館等4景點"></div><p align="center"><em>高雄直飛神戶明元旦開航 市民免費遊萌黃之館、風見雞之館等4景點</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-led-1.webp&q=75" alt="北捷閘門新增紅綠通行燈 國父紀念館站、市政府站啟用"></div><p align="center"><em>北捷閘門新增紅綠通行燈 國父紀念館站、市政府站啟用</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F05%2F2025-05-09-errrrr-1496.webp&q=75" alt="北台灣濕涼有感！一週3波東北季風 僅13日、16日短暫回溫"></div><p align="center"><em>北台灣濕涼有感！一週3波東北季風 僅13日、16日短暫回溫</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796798864895.webp&q=75" alt="【錯誤】英法通聯紀錄曝光？密謀拖延烏俄戰事到2029年？網傳通聯紀錄日文錯誤百出"></div><p align="center"><em>【錯誤】英法通聯紀錄曝光？密謀拖延烏俄戰事到2029年？網傳通聯紀錄日文錯誤百出</em></p>
-
-標籤：新北、淡江大橋、煙火、跨年
-
-> 原文出處：[淡江大橋通車後首場跨年　「20:27」施放13分14秒超廣角煙火](https://hakkanews.tw/2026/12/07/316500/)｜授權：版權屬客家公共傳播基金會及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -3714,7 +3714,7 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-2.webp&q=65" alt="全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠"></div><p align="center"><em>全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-1-0.webp&q=75" alt="白色恐怖受難故事化作繪本 陳欽生：胸口石頭淬鍊成寶石"></div><p align="center"><em>白色恐怖受難故事化作繪本 陳欽生：胸口石頭淬鍊成寶石</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-2026-1-0.webp?w=800&ssl=1&quality=75" alt="白色恐怖受難故事化作繪本 陳欽生：胸口石頭淬鍊成寶石"></div><p align="center"><em>白色恐怖受難故事化作繪本 陳欽生：胸口石頭淬鍊成寶石</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-file-1796972130.webp&q=75" alt="你「中召」了嗎？國軍教召新制「1年1次連訓4年」明年上路"></div><p align="center"><em>你「中召」了嗎？國軍教召新制「1年1次連訓4年」明年上路</em></p>
 
@@ -3743,90 +3743,6 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 標籤：副主委、台中、大埔腔、客委會、客家委員會、客語、徐佩鈴、政務副主委、文化、東勢
 
 > 原文出處：[徐佩鈴任客委會副主委盼深耕文化觀光　「客家文化已刻入身體」](https://hakkanews.tw/2026/12/04/316082/)｜授權：版權屬客家公共傳播基金會及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 520新內閣／古秀妃投身客家逾30年　豐富實務歷練成出線關鍵
-
-*2024-04-19 11:56｜更新：2024-04-19 11:56｜要聞中心*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F04%2Fhakkanews.tw-2024-04-19_11-56-42_263823-jpg.webp&q=75)
-
-準客家委員會主委古秀妃歷任中央到地方客家事務，目前擔任台南市政府客家事務委員會主委，歷練完整，她自信、低調又簡樸，充分展現客家人氣質，丈夫是導演陳文彬。
-
-「半年來我一直以為你們主委是臨時人員」，台南市政府1名主管曾向台南市客委會幹部說。 古秀妃 2021年接掌台南市客委會，多襯衫、長褲打扮，相較於其他一級局處長外表光鮮亮麗，古秀妃穿著真的樸素，使得很多市府員工一睹廬山真面目後仍無法置信。
-
-1972年出生的古秀妃，出身高雄美濃客家庄，歷任客委會專門委員及主任秘書、台灣省政府參議、屏東縣政府客家事務處長、高雄市客委會主委，接任台南市客委會主委前是財團法人人本教育文教基金會南部辦公室主任。
-
-古秀妃就讀東海大學時期熱心客家事務，創立客家社，曾參與社運，投入反美濃水庫運動，並參與美濃愛鄉協進會推動社區事務，編纂美濃鎮誌，也曾任中央研究院研究助理。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F04%2Fhakkanews.tw-2024-04-19_11-49-57_538377-jpg.webp&q=75" alt="準行政院長卓榮泰（左）與準客委會主委古秀妃（右）。宋佩遙攝"></div><p align="center"><em>準行政院長卓榮泰（左）與準客委會主委古秀妃（右）。宋佩遙攝</em></p>
-
-看更多《客新聞》： https://hakkanews.tw/
-
-古秀妃任屏東縣政府客家事務處長期間，推動全台首創「幼兒客語沉浸式教學」，落實客語返鄉運動。她2011年從高雄市88風災重建會執行長轉任高雄市客委會主委，也是當時全台首名擔任客委會主委的女性（2018年底期滿卸任），大刀闊斧推行小學客華雙語教學、籌建美濃圖書館及文創園區、推動設立全台首座客家實驗學校等。
-
-她渾身上下充滿客家人氣息，為人自信、低調又簡樸，從中央到地方歷練完整，推廣客家文化復甦與傳承工作逾30年。
-
-當然，古秀妃還有一個身分，就是導演陳文彬的老婆，陳文彬是電影「不能沒有你」的男主角，也曾服務於副總統賴清德辦公室，古秀妃和陳文彬2004年合作拍攝紀錄片「家」，獲金馬獎最佳紀錄片入圍。但許多人聽到古秀妃，浮上腦海的名字反而是陳文彬，忽略她在客家事務的專業和歷練，從這裡也能看出古秀妃不想引人注目的個性。
-
-知情人士說，客委會主委職務多由「北客」出任、但也曾有「南客」接任，即使古秀妃事前否認，只是她身為「南客」、又熟悉台南、高雄及屏東客家事務，如今雀屏中選入閣，其實不會讓人太意外。
-
-賴清德選前曾提出「客家六箭」政策，承諾普及客語公共服務、強化青年與客家文化連結、推動客家文創工作、讓客家文化走進國際等。古秀妃長年投身客語復甦、推動客家文化，以及其完整豐富的實務歷練，都是出線重要關鍵。未來她將如何帶動客庄文化繁榮發展、增進台灣客家國際能見度，表現備受期待。（中央社）
-
-「語言」是重要政策 客委會準主委古秀妃：語言若存續，文化就存續
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2024%2F04%2Fhakkanews.tw-2024-04-19_10-36-22_368090-jpg.webp&q=75)
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-file-1796719009.webp&q=75" alt="客家老山歌與平埔歌謠共樂 〈山線尋客〉12/10國家音樂廳首演"></div><p align="center"><em>客家老山歌與平埔歌謠共樂 〈山線尋客〉12/10國家音樂廳首演</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-file-1796700539.webp&q=75" alt="客庄老屋修繕添新血！客委會培育15名人才傳承瓦作"></div><p align="center"><em>客庄老屋修繕添新血！客委會培育15名人才傳承瓦作</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-2.webp&q=65" alt="全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠"></div><p align="center"><em>全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-2026-1-0.webp?w=800&ssl=1&quality=75" alt="白色恐怖受難故事化作繪本 陳欽生：胸口石頭淬鍊成寶石"></div><p align="center"><em>白色恐怖受難故事化作繪本 陳欽生：胸口石頭淬鍊成寶石</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-27-2.webp&q=75" alt="27位客家後生海外實習 芎林青年蹲點馬來西亞「開發網路遊戲」"></div><p align="center"><em>27位客家後生海外實習 芎林青年蹲點馬來西亞「開發網路遊戲」</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796388761.webp&q=75" alt="陸弈靜苦練客語「醒著就一直聽」 吳奕蓉讚已能用客語聊天"></div><p align="center"><em>陸弈靜苦練客語「醒著就一直聽」 吳奕蓉讚已能用客語聊天</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796387843.webp&q=75" alt="語言復振9部電影全台巡迴16場 古秀妃：用影像打開母語新路"></div><p align="center"><em>語言復振9部電影全台巡迴16場 古秀妃：用影像打開母語新路</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796385697.webp&q=75" alt="徐佩鈴任客委會副主委盼深耕文化觀光 「客家文化已刻入身體」"></div><p align="center"><em>徐佩鈴任客委會副主委盼深耕文化觀光 「客家文化已刻入身體」</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-116-1.webp&q=75" alt="116年度客語認證12/1開放報名 全年多梯次應試、未滿19歲免費"></div><p align="center"><em>116年度客語認證12/1開放報名 全年多梯次應試、未滿19歲免費</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-8.webp&q=75" alt="客語通行語上路8年 古秀妃：檢討達標率並研議鼓勵措施"></div><p align="center"><em>客語通行語上路8年 古秀妃：檢討達標率並研議鼓勵措施</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-2026-1.webp&q=75" alt="立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧"></div><p align="center"><em>立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-file-1796984924.webp&q=75" alt="客語漸失、客家仍在！蕭新煌修正鍾老名言：台灣政策讓認同逆勢成長"></div><p align="center"><em>客語漸失、客家仍在！蕭新煌修正鍾老名言：台灣政策讓認同逆勢成長</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-file-1796972130.webp&q=75" alt="你「中召」了嗎？國軍教召新制「1年1次連訓4年」明年上路"></div><p align="center"><em>你「中召」了嗎？國軍教召新制「1年1次連訓4年」明年上路</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-47.webp&q=75" alt="美麗島47週年 蕭美琴：台灣人將自由民主抱更緊"></div><p align="center"><em>美麗島47週年 蕭美琴：台灣人將自由民主抱更緊</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-117923.webp&q=75" alt="台灣11月新生兒7923人 總人口連35個月負成長"></div><p align="center"><em>台灣11月新生兒7923人 總人口連35個月負成長</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-1.webp&q=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-11.webp&q=75" alt="卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯"></div><p align="center"><em>卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-35-160-0.webp&q=75" alt="雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐"></div><p align="center"><em>雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2-1.webp&q=75" alt="普發2萬行政院不副署 卓揆：違反權力分立、破壞財政紀律"></div><p align="center"><em>普發2萬行政院不副署 卓揆：違反權力分立、破壞財政紀律</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F03%2F2026-03-13-596ff2e4-cba1-4148-b67f-7850799f773d0.webp&q=75" alt="選後內閣小改組？張惇涵：任命權在總統、行政團隊不因此怠慢"></div><p align="center"><em>選後內閣小改組？張惇涵：任命權在總統、行政團隊不因此怠慢</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-03-ncc-3.webp&q=75" alt="來電拜票顯示境外恐有詐 打詐中心：不接不回、善用阻擋APP、撥打165"></div><p align="center"><em>來電拜票顯示境外恐有詐 打詐中心：不接不回、善用阻擋APP、撥打165</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-301-1.webp&q=75" alt="美公布301關稅我為最低級別「15%不疊加」 政院：有信心維持"></div><p align="center"><em>美公布301關稅我為最低級別「15%不疊加」 政院：有信心維持</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-20-1-6.webp&q=75" alt="台灣客社等20民團駁「兩岸和平倡議」 嚴正譴責：假和平，真統戰！"></div><p align="center"><em>台灣客社等20民團駁「兩岸和平倡議」 嚴正譴責：假和平，真統戰！</em></p>
-
-標籤：古秀妃、客家委員會
-
-> 原文出處：[520新內閣／古秀妃投身客家逾30年　豐富實務歷練成出線關鍵](https://hakkanews.tw/2024/04/19/113563/)｜授權：版權屬客家公共傳播基金會及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -3910,6 +3826,90 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 
 ---
+### 520新內閣／古秀妃投身客家逾30年　豐富實務歷練成出線關鍵
+
+*2024-04-19 11:56｜更新：2024-04-19 11:56｜要聞中心*
+
+![](https://i3.wp.com/gcs.hakkanews.tw/2024/04/hakkanews.tw-2024-04-19_11-56-42_263823-jpg.webp?w=800&ssl=1&quality=75)
+
+準客家委員會主委古秀妃歷任中央到地方客家事務，目前擔任台南市政府客家事務委員會主委，歷練完整，她自信、低調又簡樸，充分展現客家人氣質，丈夫是導演陳文彬。
+
+「半年來我一直以為你們主委是臨時人員」，台南市政府1名主管曾向台南市客委會幹部說。 古秀妃 2021年接掌台南市客委會，多襯衫、長褲打扮，相較於其他一級局處長外表光鮮亮麗，古秀妃穿著真的樸素，使得很多市府員工一睹廬山真面目後仍無法置信。
+
+1972年出生的古秀妃，出身高雄美濃客家庄，歷任客委會專門委員及主任秘書、台灣省政府參議、屏東縣政府客家事務處長、高雄市客委會主委，接任台南市客委會主委前是財團法人人本教育文教基金會南部辦公室主任。
+
+古秀妃就讀東海大學時期熱心客家事務，創立客家社，曾參與社運，投入反美濃水庫運動，並參與美濃愛鄉協進會推動社區事務，編纂美濃鎮誌，也曾任中央研究院研究助理。
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2024/04/hakkanews.tw-2024-04-19_11-49-57_538377-jpg.webp?w=800&ssl=1&quality=75" alt="準行政院長卓榮泰（左）與準客委會主委古秀妃（右）。宋佩遙攝"></div><p align="center"><em>準行政院長卓榮泰（左）與準客委會主委古秀妃（右）。宋佩遙攝</em></p>
+
+看更多《客新聞》： https://hakkanews.tw/
+
+古秀妃任屏東縣政府客家事務處長期間，推動全台首創「幼兒客語沉浸式教學」，落實客語返鄉運動。她2011年從高雄市88風災重建會執行長轉任高雄市客委會主委，也是當時全台首名擔任客委會主委的女性（2018年底期滿卸任），大刀闊斧推行小學客華雙語教學、籌建美濃圖書館及文創園區、推動設立全台首座客家實驗學校等。
+
+她渾身上下充滿客家人氣息，為人自信、低調又簡樸，從中央到地方歷練完整，推廣客家文化復甦與傳承工作逾30年。
+
+當然，古秀妃還有一個身分，就是導演陳文彬的老婆，陳文彬是電影「不能沒有你」的男主角，也曾服務於副總統賴清德辦公室，古秀妃和陳文彬2004年合作拍攝紀錄片「家」，獲金馬獎最佳紀錄片入圍。但許多人聽到古秀妃，浮上腦海的名字反而是陳文彬，忽略她在客家事務的專業和歷練，從這裡也能看出古秀妃不想引人注目的個性。
+
+知情人士說，客委會主委職務多由「北客」出任、但也曾有「南客」接任，即使古秀妃事前否認，只是她身為「南客」、又熟悉台南、高雄及屏東客家事務，如今雀屏中選入閣，其實不會讓人太意外。
+
+賴清德選前曾提出「客家六箭」政策，承諾普及客語公共服務、強化青年與客家文化連結、推動客家文創工作、讓客家文化走進國際等。古秀妃長年投身客語復甦、推動客家文化，以及其完整豐富的實務歷練，都是出線重要關鍵。未來她將如何帶動客庄文化繁榮發展、增進台灣客家國際能見度，表現備受期待。（中央社）
+
+「語言」是重要政策 客委會準主委古秀妃：語言若存續，文化就存續
+
+![](https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/04/hakkanews.tw-2024-04-19_10-36-22_368090-jpg.webp?w=800&ssl=1&quality=75)
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-file-1796719009.webp&q=75" alt="客家老山歌與平埔歌謠共樂 〈山線尋客〉12/10國家音樂廳首演"></div><p align="center"><em>客家老山歌與平埔歌謠共樂 〈山線尋客〉12/10國家音樂廳首演</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-file-1796700539.webp&q=75" alt="客庄老屋修繕添新血！客委會培育15名人才傳承瓦作"></div><p align="center"><em>客庄老屋修繕添新血！客委會培育15名人才傳承瓦作</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-2.webp&q=65" alt="全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠"></div><p align="center"><em>全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-2026-1-0.webp?w=800&ssl=1&quality=75" alt="白色恐怖受難故事化作繪本 陳欽生：胸口石頭淬鍊成寶石"></div><p align="center"><em>白色恐怖受難故事化作繪本 陳欽生：胸口石頭淬鍊成寶石</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-27-2.webp&q=75" alt="27位客家後生海外實習 芎林青年蹲點馬來西亞「開發網路遊戲」"></div><p align="center"><em>27位客家後生海外實習 芎林青年蹲點馬來西亞「開發網路遊戲」</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796388761.webp&q=75" alt="陸弈靜苦練客語「醒著就一直聽」 吳奕蓉讚已能用客語聊天"></div><p align="center"><em>陸弈靜苦練客語「醒著就一直聽」 吳奕蓉讚已能用客語聊天</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796387843.webp&q=75" alt="語言復振9部電影全台巡迴16場 古秀妃：用影像打開母語新路"></div><p align="center"><em>語言復振9部電影全台巡迴16場 古秀妃：用影像打開母語新路</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796385697.webp&q=75" alt="徐佩鈴任客委會副主委盼深耕文化觀光 「客家文化已刻入身體」"></div><p align="center"><em>徐佩鈴任客委會副主委盼深耕文化觀光 「客家文化已刻入身體」</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-30-116-1.webp?w=800&ssl=1&quality=75" alt="116年度客語認證12/1開放報名 全年多梯次應試、未滿19歲免費"></div><p align="center"><em>116年度客語認證12/1開放報名 全年多梯次應試、未滿19歲免費</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-8.webp&q=75" alt="客語通行語上路8年 古秀妃：檢討達標率並研議鼓勵措施"></div><p align="center"><em>客語通行語上路8年 古秀妃：檢討達標率並研議鼓勵措施</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-2026-1.webp&q=75" alt="立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧"></div><p align="center"><em>立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-file-1796984924.webp&q=75" alt="客語漸失、客家仍在！蕭新煌修正鍾老名言：台灣政策讓認同逆勢成長"></div><p align="center"><em>客語漸失、客家仍在！蕭新煌修正鍾老名言：台灣政策讓認同逆勢成長</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-file-1796972130.webp&q=75" alt="你「中召」了嗎？國軍教召新制「1年1次連訓4年」明年上路"></div><p align="center"><em>你「中召」了嗎？國軍教召新制「1年1次連訓4年」明年上路</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-47.webp&q=75" alt="美麗島47週年 蕭美琴：台灣人將自由民主抱更緊"></div><p align="center"><em>美麗島47週年 蕭美琴：台灣人將自由民主抱更緊</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-117923.webp&q=75" alt="台灣11月新生兒7923人 總人口連35個月負成長"></div><p align="center"><em>台灣11月新生兒7923人 總人口連35個月負成長</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-1.webp&q=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-11.webp&q=75" alt="卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯"></div><p align="center"><em>卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-35-160-0.webp&q=75" alt="雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐"></div><p align="center"><em>雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2-1.webp&q=75" alt="普發2萬行政院不副署 卓揆：違反權力分立、破壞財政紀律"></div><p align="center"><em>普發2萬行政院不副署 卓揆：違反權力分立、破壞財政紀律</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F03%2F2026-03-13-596ff2e4-cba1-4148-b67f-7850799f773d0.webp&q=75" alt="選後內閣小改組？張惇涵：任命權在總統、行政團隊不因此怠慢"></div><p align="center"><em>選後內閣小改組？張惇涵：任命權在總統、行政團隊不因此怠慢</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-03-ncc-3.webp&q=75" alt="來電拜票顯示境外恐有詐 打詐中心：不接不回、善用阻擋APP、撥打165"></div><p align="center"><em>來電拜票顯示境外恐有詐 打詐中心：不接不回、善用阻擋APP、撥打165</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-301-1.webp&q=75" alt="美公布301關稅我為最低級別「15%不疊加」 政院：有信心維持"></div><p align="center"><em>美公布301關稅我為最低級別「15%不疊加」 政院：有信心維持</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-20-1-6.webp&q=75" alt="台灣客社等20民團駁「兩岸和平倡議」 嚴正譴責：假和平，真統戰！"></div><p align="center"><em>台灣客社等20民團駁「兩岸和平倡議」 嚴正譴責：假和平，真統戰！</em></p>
+
+標籤：古秀妃、客家委員會
+
+> 原文出處：[520新內閣／古秀妃投身客家逾30年　豐富實務歷練成出線關鍵](https://hakkanews.tw/2024/04/19/113563/)｜授權：版權屬客家公共傳播基金會及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 宋廷棟出任客傳會董事長　喊話客家共同戰線「We Are One」
 
 *2026-01-12 18:31｜更新：2026-01-15 10:48｜李台源*
@@ -3962,7 +3962,7 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-2.webp&q=65" alt="全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠"></div><p align="center"><em>全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-2026-1-0.webp?w=800&ssl=1&quality=75" alt="白色恐怖受難故事化作繪本 陳欽生：胸口石頭淬鍊成寶石"></div><p align="center"><em>白色恐怖受難故事化作繪本 陳欽生：胸口石頭淬鍊成寶石</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-1-0.webp&q=75" alt="白色恐怖受難故事化作繪本 陳欽生：胸口石頭淬鍊成寶石"></div><p align="center"><em>白色恐怖受難故事化作繪本 陳欽生：胸口石頭淬鍊成寶石</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-1.webp&q=75" alt="當慶！國客兒六堆團全台首演 孩童不怯場：「團練交到新朋友」"></div><p align="center"><em>當慶！國客兒六堆團全台首演 孩童不怯場：「團練交到新朋友」</em></p>
 
@@ -3997,88 +3997,6 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 標籤：古秀妃、夏曉鵑、宋廷棟、宋文嶽、客傳會、客委會、客家公共傳播基金會、客家委員會、廖惠慶、廖永源
 
 > 原文出處：[宋廷棟出任客傳會董事長　喊話客家共同戰線「We Are One」](https://hakkanews.tw/2026/01/12/253501/)｜授權：版權屬客家公共傳播基金會及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 雲林縣長今驗票！查驗35萬張選票　160名警力戒備、估一週出爐
-
-*2026-12-07 14:07｜洪藝晅*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-35-160-0.webp&q=75)
-
-【生活中心／綜合報導】雲林地方法院今（7）天派出13組人力，展開雲林縣長選舉重新計票，總共638個票匭、逾35萬張選票，藍綠陣營也紛紛派出驗票小組輪班，確保過程公平公正公開，雲林縣警察局也派出逾160名警力戒備，以維護現場秩序；驗票須在法定20日期限內完成，最終雲林縣長「花落誰家」，預估結果出爐需一週的時間。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-754b9a9b4186bf8553f68de5e646de63m.webp&q=75" alt="雲林地方法院7日派出13組人力，展開雲林縣長選舉重新計票，總共638個票匭、逾35萬張選票，藍綠陣營也派出驗票小組輪班，確保過程公平公正公開，逐張確認選票；雲林縣警察局為維護現場秩序，派出警力戒備。中央社"></div><p align="center"><em>雲林地方法院7日派出13組人力，展開雲林縣長選舉重新計票，總共638個票匭、逾35萬張選票，藍綠陣營也派出驗票小組輪班，確保過程公平公正公開，逐張確認選票；雲林縣警察局為維護現場秩序，派出警力戒備。中央社</em></p>
-
-根據中央選舉委員會統計，雲林縣長候選人得票數分別為，吳炳輝（無黨）3103票、張嘉郡（國民黨）17萬8184票、劉建國（民進黨）17萬8357票、林佳瑜（無黨）2829票；張嘉郡以173票之差，敗給當選人劉建國，張嘉郡隨後依法向法院提出驗票聲請，主張全面重新驗票。
-
-雲林地方法院工作人員和藍綠陣營驗票小組成員今天早上依序進入雲林縣選委會，經身分查驗後，展開驗票作業。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-03-1-3.webp&q=75" alt="雲林縣長候選人得票數張嘉郡（國民黨）17萬8184票、劉建國（民進黨）17萬8357票；張嘉郡以173票之差，敗給當選人劉建國，張嘉郡隨後依法向法院提出驗票聲請驗票。范修語攝"></div><p align="center"><em>雲林縣長候選人得票數張嘉郡（國民黨）17萬8184票、劉建國（民進黨）17萬8357票；張嘉郡以173票之差，敗給當選人劉建國，張嘉郡隨後依法向法院提出驗票聲請驗票。范修語攝</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-24-913243609-29527406226863055-2881958744001621836-n.webp&q=75" alt="雲林縣長候選人得票數張嘉郡（國民黨）17萬8184票、劉建國（民進黨）17萬8357票；張嘉郡以173票之差，敗給當選人劉建國，張嘉郡隨後依法向法院提出驗票聲請驗票。資料照，翻攝自張嘉郡臉書"></div><p align="center"><em>雲林縣長候選人得票數張嘉郡（國民黨）17萬8184票、劉建國（民進黨）17萬8357票；張嘉郡以173票之差，敗給當選人劉建國，張嘉郡隨後依法向法院提出驗票聲請驗票。資料照，翻攝自張嘉郡臉書</em></p>
-
-雲林地方法院庭長兼發言人王子榮說，法院從今天起針對雲林縣長選舉啟動行政驗票作業，逾35萬張選票需逐一清點，因此規劃調配13組人力，由13名法官主責，各搭配2名法院人員協助，加上藍綠雙方可各派13名代表，每桌共5人核對。
-
-王子榮表示，驗票時程分為上、下午兩時段密集進行，整體作業將依選罷法規定，在20日法定期限內完成，預估作業時間至少需耗時一週，要求雙方理性平和、遵守法官裁示，並嚴禁使用手機側錄，且逐張確認選票。
-
-民進黨中央組織部主任劉厚承指出，由15名律師、30名熟悉選務的人員及5名黨部人員組成驗票小組，劉建國本人則全力專注於縣政規劃與發展，並期盼驗票迅速、公正、公開落幕，讓雲林縣大步向前。
-
-張嘉郡陣營驗票小組由20名律師、30名有經驗的非現職選務人員、服務處人員組成，張嘉郡委任律師朱啓人強調，張嘉郡提出行政驗票是法律賦予候選人正當權利，除了釐清最終正確投票結果外，更重要的是對支持張嘉郡的17萬多名選民負責，將全力配合法院，確保每張選票均獲正確計算。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-c351e340f67c541f72685d76c8168f4bm.webp&q=55" alt="雲林地方法院11月底進行雲林縣長選舉驗票前置作業，遺失的2本選舉人名冊、3袋用餘票未尋獲。法院3日針對遺失文件的相對應5處投開票所票袋啟封尋找，僅找到2袋用餘票，其他未果。圖為雲林縣警察局派近百名警力維護現場秩序。中央社"></div><p align="center"><em>雲林地方法院11月底進行雲林縣長選舉驗票前置作業，遺失的2本選舉人名冊、3袋用餘票未尋獲。法院3日針對遺失文件的相對應5處投開票所票袋啟封尋找，僅找到2袋用餘票，其他未果。圖為雲林縣警察局派近百名警力維護現場秩序。中央社</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-27-1-2.webp&q=75" alt="台東選戰倒數！吳秀華感性告白選民 陳瑩感謝蔡英文、沈伯洋相挺"></div><p align="center"><em>台東選戰倒數！吳秀華感性告白選民 陳瑩感謝蔡英文、沈伯洋相挺</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-1-2.webp&q=75" alt="高鐵明迎超尖峰人潮 南港、台北、板橋自由座將管制進站"></div><p align="center"><em>高鐵明迎超尖峰人潮 南港、台北、板橋自由座將管制進站</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-25-1-6.webp&q=75" alt="桃園最終戰！黃世杰26日中壢造勢 張善政27日觀音晚會"></div><p align="center"><em>桃園最終戰！黃世杰26日中壢造勢 張善政27日觀音晚會</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-25-2026-19576028-2000-1.webp&q=75" alt="選舉人數出爐 1957萬6028人可投縣市長、公投投票權人破2000萬"></div><p align="center"><em>選舉人數出爐 1957萬6028人可投縣市長、公投投票權人破2000萬</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-24-1795522376745.webp&q=75" alt="雲林選前衝刺！張嘉郡提再造崙背6大行動 劉建國推彰雲嘉藥草產業廊帶"></div><p align="center"><em>雲林選前衝刺！張嘉郡提再造崙背6大行動 劉建國推彰雲嘉藥草產業廊帶</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-24-1795522379050.webp&q=75" alt="北市選前之夜隔5.7公里尬場 沈伯洋攻仁愛路、蔣萬安登上凱道"></div><p align="center"><em>北市選前之夜隔5.7公里尬場 沈伯洋攻仁愛路、蔣萬安登上凱道</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-24-27-1.webp&q=75" alt="高鐵27日晚間對號座近全滿 返鄉投票台鐵、客運仍有空位"></div><p align="center"><em>高鐵27日晚間對號座近全滿 返鄉投票台鐵、客運仍有空位</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-23-1-7.webp&q=75" alt="選前之夜藍綠拚場！賴清德、蔡英文全台輔選 盧秀燕、韓國瑜分進合擊"></div><p align="center"><em>選前之夜藍綠拚場！賴清德、蔡英文全台輔選 盧秀燕、韓國瑜分進合擊</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-23-1-8.webp&q=75" alt="高雄選戰倒數！賴瑞隆喊加速捷運黃線 柯志恩提五區均衡發展"></div><p align="center"><em>高雄選戰倒數！賴瑞隆喊加速捷運黃線 柯志恩提五區均衡發展</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-19-20-1.webp&q=75" alt="返鄉投票倒數9天！離島航班加開20架次 20日上午9時開賣"></div><p align="center"><em>返鄉投票倒數9天！離島航班加開20架次 20日上午9時開賣</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-19-2026-1.webp&q=75" alt="竹北市長選舉政見會 藍綠白攻防交通與社福"></div><p align="center"><em>竹北市長選舉政見會 藍綠白攻防交通與社福</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-18-2026-12-1.webp&q=75" alt="台中對決！何欣純擘畫新交通路網拚首都規格 江啟臣端20分鐘生活圈推會展經濟"></div><p align="center"><em>台中對決！何欣純擘畫新交通路網拚首都規格 江啟臣端20分鐘生活圈推會展經濟</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-file-1796984924.webp&q=75" alt="客語漸失、客家仍在！蕭新煌修正鍾老名言：台灣政策讓認同逆勢成長"></div><p align="center"><em>客語漸失、客家仍在！蕭新煌修正鍾老名言：台灣政策讓認同逆勢成長</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-file-1796972130.webp&q=75" alt="你「中召」了嗎？國軍教召新制「1年1次連訓4年」明年上路"></div><p align="center"><em>你「中召」了嗎？國軍教召新制「1年1次連訓4年」明年上路</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-47.webp&q=75" alt="美麗島47週年 蕭美琴：台灣人將自由民主抱更緊"></div><p align="center"><em>美麗島47週年 蕭美琴：台灣人將自由民主抱更緊</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-117923.webp&q=75" alt="台灣11月新生兒7923人 總人口連35個月負成長"></div><p align="center"><em>台灣11月新生兒7923人 總人口連35個月負成長</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-1.webp&q=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-11.webp&q=75" alt="卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯"></div><p align="center"><em>卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796385697.webp&q=75" alt="徐佩鈴任客委會副主委盼深耕文化觀光 「客家文化已刻入身體」"></div><p align="center"><em>徐佩鈴任客委會副主委盼深耕文化觀光 「客家文化已刻入身體」</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2-1.webp&q=75" alt="普發2萬行政院不副署 卓揆：違反權力分立、破壞財政紀律"></div><p align="center"><em>普發2萬行政院不副署 卓揆：違反權力分立、破壞財政紀律</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-8.webp&q=75" alt="客語通行語上路8年 古秀妃：檢討達標率並研議鼓勵措施"></div><p align="center"><em>客語通行語上路8年 古秀妃：檢討達標率並研議鼓勵措施</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-2026-1.webp&q=75" alt="立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧"></div><p align="center"><em>立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F03%2F2026-03-13-596ff2e4-cba1-4148-b67f-7850799f773d0.webp&q=75" alt="選後內閣小改組？張惇涵：任命權在總統、行政團隊不因此怠慢"></div><p align="center"><em>選後內閣小改組？張惇涵：任命權在總統、行政團隊不因此怠慢</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-03-ncc-3.webp&q=75" alt="來電拜票顯示境外恐有詐 打詐中心：不接不回、善用阻擋APP、撥打165"></div><p align="center"><em>來電拜票顯示境外恐有詐 打詐中心：不接不回、善用阻擋APP、撥打165</em></p>
-
-標籤：中央選舉委員會、劉建國、吳炳輝、張嘉郡、得票、票匭、藍綠、警力、選票、選舉
-
-> 原文出處：[雲林縣長今驗票！查驗35萬張選票　160名警力戒備、估一週出爐](https://hakkanews.tw/2026/12/07/316366/)｜授權：版權屬客家公共傳播基金會及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -4156,115 +4074,85 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 
 ---
-### 六堆客家美食／不是豆腐的「花生豆腐」　只要銅板價
+### 雲林縣長今驗票！查驗35萬張選票　160名警力戒備、估一週出爐
 
-*2025-03-20 10:47｜更新：2025-03-20 11:00｜章倩萍*
+*2026-12-07 14:07｜洪藝晅*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F03%2F2025-03-19-1.webp&q=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-35-160-0.webp&q=75)
 
-【洪藝晅、蔡依璇、章倩萍／美濃報導】「花生豆腐」是台灣高屏地區客庄六堆相當知名的一道菜，但「花生豆腐」其實不是豆腐，是一種粄。
+【生活中心／綜合報導】雲林地方法院今（7）天派出13組人力，展開雲林縣長選舉重新計票，總共638個票匭、逾35萬張選票，藍綠陣營也紛紛派出驗票小組輪班，確保過程公平公正公開，雲林縣警察局也派出逾160名警力戒備，以維護現場秩序；驗票須在法定20日期限內完成，最終雲林縣長「花落誰家」，預估結果出爐需一週的時間。
 
-從高雄左營往美濃的車上，司機一聽《客新聞》記者是從北部來的，就開始不斷推薦南部客庄美食，美濃粄條就不用說了，幾乎每一家小吃店的粄條都好吃，但一聽到司機推薦「花生豆腐」，《客新聞》記者以為是一道甜品，躍躍欲試。晚餐在當地一家粄條店牆上的菜單上，看到司機大力推薦的「花生豆腐」，當然得來上一份。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-754b9a9b4186bf8553f68de5e646de63m.webp&q=75" alt="雲林地方法院7日派出13組人力，展開雲林縣長選舉重新計票，總共638個票匭、逾35萬張選票，藍綠陣營也派出驗票小組輪班，確保過程公平公正公開，逐張確認選票；雲林縣警察局為維護現場秩序，派出警力戒備。中央社"></div><p align="center"><em>雲林地方法院7日派出13組人力，展開雲林縣長選舉重新計票，總共638個票匭、逾35萬張選票，藍綠陣營也派出驗票小組輪班，確保過程公平公正公開，逐張確認選票；雲林縣警察局為維護現場秩序，派出警力戒備。中央社</em></p>
 
-「花生豆腐」上桌時，《客新聞》記者發現，它不是一般的豆腐。首先，顏色不是一般豆腐的白色，灰階色調的花生豆腐上，淋上了醬油膏、花生粉、香菜末；其次，筷子一戳下去，嗯，比豆腐硬得多，豆腐組織帶有相當的Q度；夾起一筷入口，花生香味瞬間散發開來，但就是沒有一點豆腐的黃豆味，這是有豆腐之名、但沒有豆腐之實的「花生豆腐」。
+根據中央選舉委員會統計，雲林縣長候選人得票數分別為，吳炳輝（無黨）3103票、張嘉郡（國民黨）17萬8184票、劉建國（民進黨）17萬8357票、林佳瑜（無黨）2829票；張嘉郡以173票之差，敗給當選人劉建國，張嘉郡隨後依法向法院提出驗票聲請，主張全面重新驗票。
 
-詢問美濃在地人、左營高鐵站司機，哪裡可以買到道地的「花生豆腐」？所有人的答案都一樣，饕客遙指美濃國中校門口斜對面，店門口掛著一塊寫著「花生豆腐」帆布的店家。
+雲林地方法院工作人員和藍綠陣營驗票小組成員今天早上依序進入雲林縣選委會，經身分查驗後，展開驗票作業。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F02%2F2025-02-19-errrrr-1116.webp&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-03-1-3.webp&q=75" alt="雲林縣長候選人得票數張嘉郡（國民黨）17萬8184票、劉建國（民進黨）17萬8357票；張嘉郡以173票之差，敗給當選人劉建國，張嘉郡隨後依法向法院提出驗票聲請驗票。范修語攝"></div><p align="center"><em>雲林縣長候選人得票數張嘉郡（國民黨）17萬8184票、劉建國（民進黨）17萬8357票；張嘉郡以173票之差，敗給當選人劉建國，張嘉郡隨後依法向法院提出驗票聲請驗票。范修語攝</em></p>
 
-高雄美濃一店面，就是專賣花生豆腐。洪藝晅攝
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-24-913243609-29527406226863055-2881958744001621836-n.webp&q=75" alt="雲林縣長候選人得票數張嘉郡（國民黨）17萬8184票、劉建國（民進黨）17萬8357票；張嘉郡以173票之差，敗給當選人劉建國，張嘉郡隨後依法向法院提出驗票聲請驗票。資料照，翻攝自張嘉郡臉書"></div><p align="center"><em>雲林縣長候選人得票數張嘉郡（國民黨）17萬8184票、劉建國（民進黨）17萬8357票；張嘉郡以173票之差，敗給當選人劉建國，張嘉郡隨後依法向法院提出驗票聲請驗票。資料照，翻攝自張嘉郡臉書</em></p>
 
-《客新聞》記者這天約早上11點左右抵達這家「花生豆腐」，店門口放著一疊製作「花生豆腐」的木棧板，這些木棧板就和一般傳統豆腐店製作擺放豆腐的棧板一樣。
+雲林地方法院庭長兼發言人王子榮說，法院從今天起針對雲林縣長選舉啟動行政驗票作業，逾35萬張選票需逐一清點，因此規劃調配13組人力，由13名法官主責，各搭配2名法院人員協助，加上藍綠雙方可各派13名代表，每桌共5人核對。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F02%2F2025-02-19-errrrr-1120.webp&q=75)
+王子榮表示，驗票時程分為上、下午兩時段密集進行，整體作業將依選罷法規定，在20日法定期限內完成，預估作業時間至少需耗時一週，要求雙方理性平和、遵守法官裁示，並嚴禁使用手機側錄，且逐張確認選票。
 
-花生豆腐的原料雖然簡單，但製作過程相當繁瑣。洪藝晅攝
+民進黨中央組織部主任劉厚承指出，由15名律師、30名熟悉選務的人員及5名黨部人員組成驗票小組，劉建國本人則全力專注於縣政規劃與發展，並期盼驗票迅速、公正、公開落幕，讓雲林縣大步向前。
 
-走進店裡的左手邊，有兩個深約1.5公尺的大鍋，其中一個鍋子裡面裝滿濃稠的花生米漿，有個機械攪拌棒正不停地攪拌，鍋底的瓦斯不斷加熱中。店裡面謙稱不是老闆的一位工作人員表示，「花生豆腐」是用花生和在來米磨成漿，再添加一些地瓜粉、糖、鹽，調和再一起煮，鍋子在大火煮開的狀況下，必須不停地攪拌，小火慢滾5、6個小時。
+張嘉郡陣營驗票小組由20名律師、30名有經驗的非現職選務人員、服務處人員組成，張嘉郡委任律師朱啓人強調，張嘉郡提出行政驗票是法律賦予候選人正當權利，除了釐清最終正確投票結果外，更重要的是對支持張嘉郡的17萬多名選民負責，將全力配合法院，確保每張選票均獲正確計算。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F02%2F2025-02-19-errrrr-1117.webp&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-c351e340f67c541f72685d76c8168f4bm.webp&q=55" alt="雲林地方法院11月底進行雲林縣長選舉驗票前置作業，遺失的2本選舉人名冊、3袋用餘票未尋獲。法院3日針對遺失文件的相對應5處投開票所票袋啟封尋找，僅找到2袋用餘票，其他未果。圖為雲林縣警察局派近百名警力維護現場秩序。中央社"></div><p align="center"><em>雲林地方法院11月底進行雲林縣長選舉驗票前置作業，遺失的2本選舉人名冊、3袋用餘票未尋獲。法院3日針對遺失文件的相對應5處投開票所票袋啟封尋找，僅找到2袋用餘票，其他未果。圖為雲林縣警察局派近百名警力維護現場秩序。中央社</em></p>
 
-花生豆腐流傳超過90年，主要集中在屏東縣六堆客家庄地區。洪藝晅攝
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-27-1-2.webp&q=75" alt="台東選戰倒數！吳秀華感性告白選民 陳瑩感謝蔡英文、沈伯洋相挺"></div><p align="center"><em>台東選戰倒數！吳秀華感性告白選民 陳瑩感謝蔡英文、沈伯洋相挺</em></p>
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F02%2F2025-02-19-errrrr-1119.webp&q=75)
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-26-1-2.webp?w=800&ssl=1&quality=75" alt="高鐵明迎超尖峰人潮 南港、台北、板橋自由座將管制進站"></div><p align="center"><em>高鐵明迎超尖峰人潮 南港、台北、板橋自由座將管制進站</em></p>
 
-店員表示，花生豆腐都是每天現做現賣，賣完為止。洪藝晅攝
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-25-1-6.webp&q=75" alt="桃園最終戰！黃世杰26日中壢造勢 張善政27日觀音晚會"></div><p align="center"><em>桃園最終戰！黃世杰26日中壢造勢 張善政27日觀音晚會</em></p>
 
-美濃花生豆腐店家表示，一大鍋的花生豆腐漿，約要用上60斤的去殼花生米、30斤的在來米，其中花生米要先浸泡3小時，浸泡接近完成時，在來米也要洗水，分別磨成花生漿、米漿，還要濾出花生渣，濾出來的花生渣，可以用做堆肥、飼料，免費供鎮上人家拿取。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-25-2026-19576028-2000-1.webp&q=75" alt="選舉人數出爐 1957萬6028人可投縣市長、公投投票權人破2000萬"></div><p align="center"><em>選舉人數出爐 1957萬6028人可投縣市長、公投投票權人破2000萬</em></p>
 
-不同於一般豆腐需要添加鹽滷之類成分，讓漿汁成型，花生豆腐添加一些地瓜粉、糖、鹽，調和好再加入大鍋裡攪煮。處於滾火的狀況，還必須不停地攪拌、慢滾5、6個小時，待煮至濃稠，舀出來放置在約莫5公分高的木模板裡，一板板的放好，靜置。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-24-1795522376745.webp&q=75" alt="雲林選前衝刺！張嘉郡提再造崙背6大行動 劉建國推彰雲嘉藥草產業廊帶"></div><p align="center"><em>雲林選前衝刺！張嘉郡提再造崙背6大行動 劉建國推彰雲嘉藥草產業廊帶</em></p>
 
-「一鍋可以做12、13板，一板可以切35塊，」店家表示，平日都只煮一鍋，賣完為止；假日因應觀光人潮煮兩鍋，同樣是賣完為止，價格是實惠的「一塊35元、三塊100元」。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-24-1795522379050.webp&q=75" alt="北市選前之夜隔5.7公里尬場 沈伯洋攻仁愛路、蔣萬安登上凱道"></div><p align="center"><em>北市選前之夜隔5.7公里尬場 沈伯洋攻仁愛路、蔣萬安登上凱道</em></p>
 
-平日凌晨3點、假日凌晨1點就要起床開始工作，這還不包括前一天的準備工作。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-24-27-1.webp&q=75" alt="高鐵27日晚間對號座近全滿 返鄉投票台鐵、客運仍有空位"></div><p align="center"><em>高鐵27日晚間對號座近全滿 返鄉投票台鐵、客運仍有空位</em></p>
 
-農業部農糧署指出，花生豆腐流傳90餘年，主要集中在屏東縣六堆客家庄地區，有別於一般豆腐以黃豆為原料，花生豆腐是以花生、地瓜粉及在來米粉製成的粄類，口感Q彈、扎實綿密，還帶有濃濃的花生香氣。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-23-1-7.webp&q=75" alt="選前之夜藍綠拚場！賴清德、蔡英文全台輔選 盧秀燕、韓國瑜分進合擊"></div><p align="center"><em>選前之夜藍綠拚場！賴清德、蔡英文全台輔選 盧秀燕、韓國瑜分進合擊</em></p>
 
-花生豆腐常選用香氣較足的臺農11號、臺農9號或黑金剛花生，製作過程中，因花生膜遇高溫會產生天然且獨特的紫色，色澤有別於一般白色的豆腐，食用時，可以醬油膏搭配香菜、花生粉，也有淋上蜂蜜食用的口味。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-23-1-8.webp&q=75" alt="高雄選戰倒數！賴瑞隆喊加速捷運黃線 柯志恩提五區均衡發展"></div><p align="center"><em>高雄選戰倒數！賴瑞隆喊加速捷運黃線 柯志恩提五區均衡發展</em></p>
 
-營養師則提醒，花生豆腐不是豆腐而是「粄」、「粿」，吃了就不能吃麵飯類，以免醣類和熱量過量！
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-19-20-1.webp&q=75" alt="返鄉投票倒數9天！離島航班加開20架次 20日上午9時開賣"></div><p align="center"><em>返鄉投票倒數9天！離島航班加開20架次 20日上午9時開賣</em></p>
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F03%2F2025-03-10-a0000786.webp&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-19-2026-1.webp&q=75" alt="竹北市長選舉政見會 藍綠白攻防交通與社福"></div><p align="center"><em>竹北市長選舉政見會 藍綠白攻防交通與社福</em></p>
 
-屏東內埔阿英麵店的花生豆腐相當有彈性。李台源攝
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-18-2026-12-1.webp&q=75" alt="台中對決！何欣純擘畫新交通路網拚首都規格 江啟臣端20分鐘生活圈推會展經濟"></div><p align="center"><em>台中對決！何欣純擘畫新交通路網拚首都規格 江啟臣端20分鐘生活圈推會展經濟</em></p>
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F03%2F2025-03-10-a0000691.webp&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-file-1796984924.webp&q=75" alt="客語漸失、客家仍在！蕭新煌修正鍾老名言：台灣政策讓認同逆勢成長"></div><p align="center"><em>客語漸失、客家仍在！蕭新煌修正鍾老名言：台灣政策讓認同逆勢成長</em></p>
 
-帶皮生花生仁2米杯、地瓜粉1米杯、在來米粉1米杯、水850c.c.
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-file-1796972130.webp&q=75" alt="你「中召」了嗎？國軍教召新制「1年1次連訓4年」明年上路"></div><p align="center"><em>你「中召」了嗎？國軍教召新制「1年1次連訓4年」明年上路</em></p>
 
-泡：花生仁泡5小時後取出、瀝乾。 打：把花生仁和850c.c.水加在一起，用果汁機打成漿後，用布把花生仁渣過濾掉，只留汁。 煮：把花生汁煮滾後，轉小火後慢慢加入地瓜粉和在來米粉後攪拌成糊狀。 裝：放入容器後放涼即可食用，不吃的要冰起來，沒有防腐劑很容易酸掉、壞掉。冷藏的花生豆腐也要盡快吃完，最多約可放2～3天。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-47.webp&q=75" alt="美麗島47週年 蕭美琴：台灣人將自由民主抱更緊"></div><p align="center"><em>美麗島47週年 蕭美琴：台灣人將自由民主抱更緊</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-file-1796630607.webp&q=75" alt="傳承逾85年傳統！屏東內埔福善堂入校園推「盤花與花包」文化"></div><p align="center"><em>傳承逾85年傳統！屏東內埔福善堂入校園推「盤花與花包」文化</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-117923.webp&q=75" alt="台灣11月新生兒7923人 總人口連35個月負成長"></div><p align="center"><em>台灣11月新生兒7923人 總人口連35個月負成長</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-hak-1.webp&q=65" alt="邱適珩／年輕人一直都在"></div><p align="center"><em>邱適珩／年輕人一直都在</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-1.webp&q=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-02-535f613a-810f-480d-bb73-38836fdc086f-e1796181424156.webp&q=75" alt="苗栗公館「銀養美食」千歲宴 70長輩樂享「質地調整」客家菜"></div><p align="center"><em>苗栗公館「銀養美食」千歲宴 70長輩樂享「質地調整」客家菜</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-11.webp&q=75" alt="卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯"></div><p align="center"><em>卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-1-2.webp&q=75" alt="米糧俱樂部展售臺北登場 互動遊戲認識臺灣花生標章拿好禮"></div><p align="center"><em>米糧俱樂部展售臺北登場 互動遊戲認識臺灣花生標章拿好禮</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796385697.webp&q=75" alt="徐佩鈴任客委會副主委盼深耕文化觀光 「客家文化已刻入身體」"></div><p align="center"><em>徐佩鈴任客委會副主委盼深耕文化觀光 「客家文化已刻入身體」</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-5654136-1-1.webp&q=75" alt="後龍甘藷花生節𤌍窯仔12/5登場 600組名額手刀開搶"></div><p align="center"><em>後龍甘藷花生節𤌍窯仔12/5登場 600組名額手刀開搶</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2-1.webp&q=75" alt="普發2萬行政院不副署 卓揆：違反權力分立、破壞財政紀律"></div><p align="center"><em>普發2萬行政院不副署 卓揆：違反權力分立、破壞財政紀律</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-23-0045079920261122202592276m.webp&q=75" alt="南庄橙氣泡飲、甘酒果物能量棒 客家飲食未來學端創意新味緒"></div><p align="center"><em>南庄橙氣泡飲、甘酒果物能量棒 客家飲食未來學端創意新味緒</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-8.webp&q=75" alt="客語通行語上路8年 古秀妃：檢討達標率並研議鼓勵措施"></div><p align="center"><em>客語通行語上路8年 古秀妃：檢討達標率並研議鼓勵措施</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-23-1.webp&q=75" alt="屏東客家總圖斥資3.28億拚2028完工 卓揆：支持客庄文化建設"></div><p align="center"><em>屏東客家總圖斥資3.28億拚2028完工 卓揆：支持客庄文化建設</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-2026-1.webp&q=75" alt="立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧"></div><p align="center"><em>立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-16-2026-11.webp&q=75" alt="賴瑞隆喊「市長當選、議員全壘打」 柯志恩推「這柯讓你好生活」"></div><p align="center"><em>賴瑞隆喊「市長當選、議員全壘打」 柯志恩推「這柯讓你好生活」</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F03%2F2026-03-13-596ff2e4-cba1-4148-b67f-7850799f773d0.webp&q=75" alt="選後內閣小改組？張惇涵：任命權在總統、行政團隊不因此怠慢"></div><p align="center"><em>選後內閣小改組？張惇涵：任命權在總統、行政團隊不因此怠慢</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-16-youbikeyoubike.webp&q=70" alt="鐵道轉鐵馬！YouBike進駐六堆園區 單車慢遊竹田、豐田老街"></div><p align="center"><em>鐵道轉鐵馬！YouBike進駐六堆園區 單車慢遊竹田、豐田老街</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-03-ncc-3.webp&q=75" alt="來電拜票顯示境外恐有詐 打詐中心：不接不回、善用阻擋APP、撥打165"></div><p align="center"><em>來電拜票顯示境外恐有詐 打詐中心：不接不回、善用阻擋APP、撥打165</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-13-1-4.webp&q=60" alt="老店翻轉客庄味！苗栗銅鑼杭菊化身限定發糕與護手霜 搶攻花季商機"></div><p align="center"><em>老店翻轉客庄味！苗栗銅鑼杭菊化身限定發糕與護手霜 搶攻花季商機</em></p>
+標籤：中央選舉委員會、劉建國、吳炳輝、張嘉郡、得票、票匭、藍綠、警力、選票、選舉
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-10-896199365-1133492902645568-9206467748738728482-n.webp&q=75" alt="屏東內埔母親河畔走讀闖關 龍頸溪串起客庄百年風華"></div><p align="center"><em>屏東內埔母親河畔走讀闖關 龍頸溪串起客庄百年風華</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-11-file-1794362737-e1794392591337.webp&q=75" alt="屏東六堆可可進軍連鎖通路 新品「香甜可可歐蕾」300門市上市"></div><p align="center"><em>屏東六堆可可進軍連鎖通路 新品「香甜可可歐蕾」300門市上市</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-2026-12-1-1-0.webp&q=75" alt="酒釀龍蝦、柿餅鵝湯上桌！煙波滿月樓頂級客家菜 12/1 開吃"></div><p align="center"><em>酒釀龍蝦、柿餅鵝湯上桌！煙波滿月樓頂級客家菜 12/1 開吃</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-23-2026-6bts.webp&q=75" alt="跟著愛豆吃！6間BTS高雄美食地圖：老江紅茶牛奶、銘邦港園、方師傅都上榜"></div><p align="center"><em>跟著愛豆吃！6間BTS高雄美食地圖：老江紅茶牛奶、銘邦港園、方師傅都上榜</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-06-0.webp&q=75" alt="旅展客家館藏小農故事 南投青農靠「人工授粉」種出奇特木鱉果"></div><p align="center"><em>旅展客家館藏小農故事 南投青農靠「人工授粉」種出奇特木鱉果</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-06-itf-1.webp&q=70" alt="ITF旅展客家館主打樟之細路、水與客庄 滿額折百再送盥洗包"></div><p align="center"><em>ITF旅展客家館主打樟之細路、水與客庄 滿額折百再送盥洗包</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-03-artpic150550-1920.webp&q=70" alt="季節限定！阿里山賞楓列車11/17開放訂票"></div><p align="center"><em>季節限定！阿里山賞楓列車11/17開放訂票</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-03-2026-1.webp&q=55" alt="尋找貓裏紅：從古圳到山城甜點的風味旅行"></div><p align="center"><em>尋找貓裏紅：從古圳到山城甜點的風味旅行</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-02-11-6.webp&q=75" alt="台灣國際旅展11/6登場 客委會推百條遊程、伴手禮、絹印體驗"></div><p align="center"><em>台灣國際旅展11/6登場 客委會推百條遊程、伴手禮、絹印體驗</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-2026-1-0-1.webp&q=70" alt="龍潭茶路行旅：跨越山城歲月，走讀市場與茶園的百味日常"></div><p align="center"><em>龍潭茶路行旅：跨越山城歲月，走讀市場與茶園的百味日常</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-2026-1-1.webp&q=70" alt="南國水路尋香去：美濃早市、柴燒麻油與百年水圳慢旅"></div><p align="center"><em>南國水路尋香去：美濃早市、柴燒麻油與百年水圳慢旅</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-20-file-1792482476.webp&q=75" alt="從異鄉到家鄉 屏東內埔「阿萍早餐店」屹立三十年的用心美味"></div><p align="center"><em>從異鄉到家鄉 屏東內埔「阿萍早餐店」屹立三十年的用心美味</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-15-file-1792074489.webp&q=75" alt="秋季黃澄澄風景正夯！北埔六塘石柿餅 迎九降風Q彈上市"></div><p align="center"><em>秋季黃澄澄風景正夯！北埔六塘石柿餅 迎九降風Q彈上市</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-08-file-1791452047.webp&q=75" alt="香山濕地藝術季開跑 趁退潮創造海上作品成打卡亮點"></div><p align="center"><em>香山濕地藝術季開跑 趁退潮創造海上作品成打卡亮點</em></p>
-
-標籤：先鋒堆、內埔、六堆、前堆、右堆、在來米、客家美食、左堆、後堆、粄
-
-> 原文出處：[六堆客家美食／不是豆腐的「花生豆腐」　只要銅板價](https://hakkanews.tw/2025/03/20/181691/)｜授權：版權屬客家公共傳播基金會及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[雲林縣長今驗票！查驗35萬張選票　160名警力戒備、估一週出爐](https://hakkanews.tw/2026/12/07/316366/)｜授權：版權屬客家公共傳播基金會及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -4413,6 +4301,118 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 標籤：乾粄條、大骨湯、客庄、家鄉味、手工粄條、東門、湯粄條、滷味、炒福菜、炒粄條
 
 > 原文出處：[從金曲歌王激推到唯一全手工　「美濃粄條地圖」帶你直攻在地人私藏名單](https://hakkanews.tw/2026/02/17/250974/)｜授權：版權屬客家公共傳播基金會及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 六堆客家美食／不是豆腐的「花生豆腐」　只要銅板價
+
+*2025-03-20 10:47｜更新：2025-03-20 11:00｜章倩萍*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F03%2F2025-03-19-1.webp&q=75)
+
+【洪藝晅、蔡依璇、章倩萍／美濃報導】「花生豆腐」是台灣高屏地區客庄六堆相當知名的一道菜，但「花生豆腐」其實不是豆腐，是一種粄。
+
+從高雄左營往美濃的車上，司機一聽《客新聞》記者是從北部來的，就開始不斷推薦南部客庄美食，美濃粄條就不用說了，幾乎每一家小吃店的粄條都好吃，但一聽到司機推薦「花生豆腐」，《客新聞》記者以為是一道甜品，躍躍欲試。晚餐在當地一家粄條店牆上的菜單上，看到司機大力推薦的「花生豆腐」，當然得來上一份。
+
+「花生豆腐」上桌時，《客新聞》記者發現，它不是一般的豆腐。首先，顏色不是一般豆腐的白色，灰階色調的花生豆腐上，淋上了醬油膏、花生粉、香菜末；其次，筷子一戳下去，嗯，比豆腐硬得多，豆腐組織帶有相當的Q度；夾起一筷入口，花生香味瞬間散發開來，但就是沒有一點豆腐的黃豆味，這是有豆腐之名、但沒有豆腐之實的「花生豆腐」。
+
+詢問美濃在地人、左營高鐵站司機，哪裡可以買到道地的「花生豆腐」？所有人的答案都一樣，饕客遙指美濃國中校門口斜對面，店門口掛著一塊寫著「花生豆腐」帆布的店家。
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F02%2F2025-02-19-errrrr-1116.webp&q=75)
+
+高雄美濃一店面，就是專賣花生豆腐。洪藝晅攝
+
+《客新聞》記者這天約早上11點左右抵達這家「花生豆腐」，店門口放著一疊製作「花生豆腐」的木棧板，這些木棧板就和一般傳統豆腐店製作擺放豆腐的棧板一樣。
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F02%2F2025-02-19-errrrr-1120.webp&q=75)
+
+花生豆腐的原料雖然簡單，但製作過程相當繁瑣。洪藝晅攝
+
+走進店裡的左手邊，有兩個深約1.5公尺的大鍋，其中一個鍋子裡面裝滿濃稠的花生米漿，有個機械攪拌棒正不停地攪拌，鍋底的瓦斯不斷加熱中。店裡面謙稱不是老闆的一位工作人員表示，「花生豆腐」是用花生和在來米磨成漿，再添加一些地瓜粉、糖、鹽，調和再一起煮，鍋子在大火煮開的狀況下，必須不停地攪拌，小火慢滾5、6個小時。
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F02%2F2025-02-19-errrrr-1117.webp&q=75)
+
+花生豆腐流傳超過90年，主要集中在屏東縣六堆客家庄地區。洪藝晅攝
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F02%2F2025-02-19-errrrr-1119.webp&q=75)
+
+店員表示，花生豆腐都是每天現做現賣，賣完為止。洪藝晅攝
+
+美濃花生豆腐店家表示，一大鍋的花生豆腐漿，約要用上60斤的去殼花生米、30斤的在來米，其中花生米要先浸泡3小時，浸泡接近完成時，在來米也要洗水，分別磨成花生漿、米漿，還要濾出花生渣，濾出來的花生渣，可以用做堆肥、飼料，免費供鎮上人家拿取。
+
+不同於一般豆腐需要添加鹽滷之類成分，讓漿汁成型，花生豆腐添加一些地瓜粉、糖、鹽，調和好再加入大鍋裡攪煮。處於滾火的狀況，還必須不停地攪拌、慢滾5、6個小時，待煮至濃稠，舀出來放置在約莫5公分高的木模板裡，一板板的放好，靜置。
+
+「一鍋可以做12、13板，一板可以切35塊，」店家表示，平日都只煮一鍋，賣完為止；假日因應觀光人潮煮兩鍋，同樣是賣完為止，價格是實惠的「一塊35元、三塊100元」。
+
+平日凌晨3點、假日凌晨1點就要起床開始工作，這還不包括前一天的準備工作。
+
+農業部農糧署指出，花生豆腐流傳90餘年，主要集中在屏東縣六堆客家庄地區，有別於一般豆腐以黃豆為原料，花生豆腐是以花生、地瓜粉及在來米粉製成的粄類，口感Q彈、扎實綿密，還帶有濃濃的花生香氣。
+
+花生豆腐常選用香氣較足的臺農11號、臺農9號或黑金剛花生，製作過程中，因花生膜遇高溫會產生天然且獨特的紫色，色澤有別於一般白色的豆腐，食用時，可以醬油膏搭配香菜、花生粉，也有淋上蜂蜜食用的口味。
+
+營養師則提醒，花生豆腐不是豆腐而是「粄」、「粿」，吃了就不能吃麵飯類，以免醣類和熱量過量！
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F03%2F2025-03-10-a0000786.webp&q=75)
+
+屏東內埔阿英麵店的花生豆腐相當有彈性。李台源攝
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F03%2F2025-03-10-a0000691.webp&q=75)
+
+帶皮生花生仁2米杯、地瓜粉1米杯、在來米粉1米杯、水850c.c.
+
+泡：花生仁泡5小時後取出、瀝乾。 打：把花生仁和850c.c.水加在一起，用果汁機打成漿後，用布把花生仁渣過濾掉，只留汁。 煮：把花生汁煮滾後，轉小火後慢慢加入地瓜粉和在來米粉後攪拌成糊狀。 裝：放入容器後放涼即可食用，不吃的要冰起來，沒有防腐劑很容易酸掉、壞掉。冷藏的花生豆腐也要盡快吃完，最多約可放2～3天。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-file-1796630607.webp&q=75" alt="傳承逾85年傳統！屏東內埔福善堂入校園推「盤花與花包」文化"></div><p align="center"><em>傳承逾85年傳統！屏東內埔福善堂入校園推「盤花與花包」文化</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-hak-1.webp&q=65" alt="邱適珩／年輕人一直都在"></div><p align="center"><em>邱適珩／年輕人一直都在</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-02-535f613a-810f-480d-bb73-38836fdc086f-e1796181424156.webp&q=75" alt="苗栗公館「銀養美食」千歲宴 70長輩樂享「質地調整」客家菜"></div><p align="center"><em>苗栗公館「銀養美食」千歲宴 70長輩樂享「質地調整」客家菜</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-1-2.webp&q=75" alt="米糧俱樂部展售臺北登場 互動遊戲認識臺灣花生標章拿好禮"></div><p align="center"><em>米糧俱樂部展售臺北登場 互動遊戲認識臺灣花生標章拿好禮</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-5654136-1-1.webp&q=75" alt="後龍甘藷花生節𤌍窯仔12/5登場 600組名額手刀開搶"></div><p align="center"><em>後龍甘藷花生節𤌍窯仔12/5登場 600組名額手刀開搶</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-23-0045079920261122202592276m.webp&q=75" alt="南庄橙氣泡飲、甘酒果物能量棒 客家飲食未來學端創意新味緒"></div><p align="center"><em>南庄橙氣泡飲、甘酒果物能量棒 客家飲食未來學端創意新味緒</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-23-1.webp&q=75" alt="屏東客家總圖斥資3.28億拚2028完工 卓揆：支持客庄文化建設"></div><p align="center"><em>屏東客家總圖斥資3.28億拚2028完工 卓揆：支持客庄文化建設</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-16-2026-11.webp&q=75" alt="賴瑞隆喊「市長當選、議員全壘打」 柯志恩推「這柯讓你好生活」"></div><p align="center"><em>賴瑞隆喊「市長當選、議員全壘打」 柯志恩推「這柯讓你好生活」</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-16-youbikeyoubike.webp&q=70" alt="鐵道轉鐵馬！YouBike進駐六堆園區 單車慢遊竹田、豐田老街"></div><p align="center"><em>鐵道轉鐵馬！YouBike進駐六堆園區 單車慢遊竹田、豐田老街</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-13-1-4.webp&q=60" alt="老店翻轉客庄味！苗栗銅鑼杭菊化身限定發糕與護手霜 搶攻花季商機"></div><p align="center"><em>老店翻轉客庄味！苗栗銅鑼杭菊化身限定發糕與護手霜 搶攻花季商機</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-10-896199365-1133492902645568-9206467748738728482-n.webp&q=75" alt="屏東內埔母親河畔走讀闖關 龍頸溪串起客庄百年風華"></div><p align="center"><em>屏東內埔母親河畔走讀闖關 龍頸溪串起客庄百年風華</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-11-file-1794362737-e1794392591337.webp&q=75" alt="屏東六堆可可進軍連鎖通路 新品「香甜可可歐蕾」300門市上市"></div><p align="center"><em>屏東六堆可可進軍連鎖通路 新品「香甜可可歐蕾」300門市上市</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-26-2026-12-1-1-0.webp?w=800&ssl=1&quality=70" alt="酒釀龍蝦、柿餅鵝湯上桌！煙波滿月樓頂級客家菜 12/1 開吃"></div><p align="center"><em>酒釀龍蝦、柿餅鵝湯上桌！煙波滿月樓頂級客家菜 12/1 開吃</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-23-2026-6bts.webp&q=75" alt="跟著愛豆吃！6間BTS高雄美食地圖：老江紅茶牛奶、銘邦港園、方師傅都上榜"></div><p align="center"><em>跟著愛豆吃！6間BTS高雄美食地圖：老江紅茶牛奶、銘邦港園、方師傅都上榜</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-06-0.webp&q=75" alt="旅展客家館藏小農故事 南投青農靠「人工授粉」種出奇特木鱉果"></div><p align="center"><em>旅展客家館藏小農故事 南投青農靠「人工授粉」種出奇特木鱉果</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-06-itf-1.webp&q=70" alt="ITF旅展客家館主打樟之細路、水與客庄 滿額折百再送盥洗包"></div><p align="center"><em>ITF旅展客家館主打樟之細路、水與客庄 滿額折百再送盥洗包</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-03-artpic150550-1920.webp&q=70" alt="季節限定！阿里山賞楓列車11/17開放訂票"></div><p align="center"><em>季節限定！阿里山賞楓列車11/17開放訂票</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-03-2026-1.webp&q=55" alt="尋找貓裏紅：從古圳到山城甜點的風味旅行"></div><p align="center"><em>尋找貓裏紅：從古圳到山城甜點的風味旅行</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-02-11-6.webp&q=75" alt="台灣國際旅展11/6登場 客委會推百條遊程、伴手禮、絹印體驗"></div><p align="center"><em>台灣國際旅展11/6登場 客委會推百條遊程、伴手禮、絹印體驗</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-2026-1-0-1.webp&q=70" alt="龍潭茶路行旅：跨越山城歲月，走讀市場與茶園的百味日常"></div><p align="center"><em>龍潭茶路行旅：跨越山城歲月，走讀市場與茶園的百味日常</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-2026-1-1.webp&q=70" alt="南國水路尋香去：美濃早市、柴燒麻油與百年水圳慢旅"></div><p align="center"><em>南國水路尋香去：美濃早市、柴燒麻油與百年水圳慢旅</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-20-file-1792482476.webp&q=75" alt="從異鄉到家鄉 屏東內埔「阿萍早餐店」屹立三十年的用心美味"></div><p align="center"><em>從異鄉到家鄉 屏東內埔「阿萍早餐店」屹立三十年的用心美味</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-15-file-1792074489.webp&q=75" alt="秋季黃澄澄風景正夯！北埔六塘石柿餅 迎九降風Q彈上市"></div><p align="center"><em>秋季黃澄澄風景正夯！北埔六塘石柿餅 迎九降風Q彈上市</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-08-file-1791452047.webp&q=75" alt="香山濕地藝術季開跑 趁退潮創造海上作品成打卡亮點"></div><p align="center"><em>香山濕地藝術季開跑 趁退潮創造海上作品成打卡亮點</em></p>
+
+標籤：先鋒堆、內埔、六堆、前堆、右堆、在來米、客家美食、左堆、後堆、粄
+
+> 原文出處：[六堆客家美食／不是豆腐的「花生豆腐」　只要銅板價](https://hakkanews.tw/2025/03/20/181691/)｜授權：版權屬客家公共傳播基金會及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -4820,188 +4820,6 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 
 ---
-### 吃喝台三線／香Ｑ滑！跨國客家菜系經典「算盤子」
-
-*2023-10-20 10:39｜客新聞*
-
-文／梁芸齊 坐落於新竹縣峨眉鄉的悅鄉田園，沿著台三線拐進赤柯山農路即可抵達，能在此邊遠眺新竹五峰山，邊吃著全系列的苦茶油料理。悅鄉田園創辦人黃守仁為人好客、風趣，就連主廚葉曼青也是朋友帶來用餐後才認識的，因理念契合，三不五時會來餐廳調整菜餚的風味、指導菜色。後來2位討論後，將經典料理調整成現代口味的《算盤子》，並融入這...
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F10%2F%25E5%25AE%25A2%25E5%25B0%2581%25E9%259D%25A2_%25E5%2590%2583%25E5%2596%259D%25E5%258F%25B0%25E4%25B8%2589%25E7%25B7%259A_%25E7%25AE%2597%25E7%259B%25A4%25E5%25AD%2590-jpg.webp&q=75)
-
-坐落於新竹縣峨眉鄉的悅鄉田園，沿著台三線拐進赤柯山農路即可抵達，能在此邊遠眺新竹五峰山，邊吃著全系列的苦茶油料理。悅鄉田園創辦人黃守仁為人好客、風趣，就連主廚葉曼青也是朋友帶來用餐後才認識的，因理念契合，三不五時會來餐廳調整菜餚的風味、指導菜色。後來2位討論後，將經典料理調整成現代口味的《算盤子》，並融入這次浪漫台三線藝術季的實驗廚房菜單裡。
-
-葉曼青將檳榔芯芋頭切片蒸熟、壓成泥後，加上少量的地瓜粉，再揉成小球狀捏扁煮熟，最後用煮客家湯圓的配料乾炒即成《算盤子》。這道料理取其形如算盤上面的珠子為名，在台灣的客家庄並不常見，反倒屬於東南亞國家的客家菜系的經典。但在葉曼青的味蕾記憶中，卻是兒時就品嘗過的料理。
-
-雖然葉曼青的母親是雲南人、父親是山東人，但自小跟著是客家人，亦是醫生的姨丈在新竹縣新埔鎮長大，姨丈經常帶她吃許多酒家菜與客家菜。葉曼青表示，當時的「酒家」指高級飯店，亦是文人雅士聚會的場所，嘗試多元料理的兒時經驗，也培養出她對於味覺的敏銳度，以及勇於將客家菜與現代飲食習慣結合，去改良客家菜「鹹、油、香」的傳統印象中。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F10%2F%25E7%25AE%2597%25E7%259B%25A4%25E5%25AD%2590%25E9%2580%2599%25E9%2581%2593%25E6%2596%2599%25E7%2590%2586%25E6%2598%25AF%25E4%25BB%25A5%25E8%258A%258B%25E9%25A0%25AD%25E6%2590%2593%25E6%2588%2590%25E7%259A%2584%25E7%2590%2583%25E7%258B%2580%25E5%25BD%25A2%25E5%25A6%2582%25E7%25AE%2597%25E7%259B%25A4%25E4%25B8%258A%25E7%259A%2584%25E5%25AD%2590%25E6%2589%2580%25E5%2591%25BD%25E5%2590%258D%25E7%259A%2584%25E3%2580%2582%25E9%25B4%25BB%25E6%25A2%2585%25E6%2596%2587%25E5%2589%25B5%25E5%25BF%2597%25E6%25A5%25AD%25E8%2582%25A1%25E4%25BB%25BD%25E6%259C%2589%25E9%2599%2590%25E5%2585%25AC%25E5%258F%25B8%25E6%258F%2590%25E4%25BE%259B-jpg.webp&q=75" alt="《算盤子》這道料理是以芋頭搓成的球狀形如算盤上的子所命名的。鴻梅文創志業股份有限公司提供"></div><p align="center"><em>《算盤子》這道料理是以芋頭搓成的球狀形如算盤上的子所命名的。鴻梅文創志業股份有限公司提供</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F10%2F%25E8%2580%2581%25E9%2597%2586%25E9%25BB%2583%25E5%25AE%2588%25E4%25BB%2581%25E8%2588%2587%25E4%25BE%2586%25E7%2594%25A8%25E9%25A4%2590%25E7%259A%2584%25E8%2591%2589%25E6%259B%25BC%25E9%259D%2592%25EF%25BC%258C%25E7%2590%2586%25E5%25BF%25B5%25E5%25A5%2591%25E5%2590%2588%25EF%25BC%258C%25E6%2588%2590%25E7%2582%25BA%25E5%25BE%258C%25E7%25BA%258C%25E9%2596%258B%25E7%2599%25BC%25E6%2596%2599%25E7%2590%2586%25E7%259A%2584%25E5%25A5%25BD%25E5%25A4%25A5%25E4%25BC%25B4%25E3%2580%2582%25E9%25B4%25BB%25E6%25A2%2585%25E6%2596%2587%25E5%2589%25B5%25E5%25BF%2597%25E6%25A5%25AD%25E8%2582%25A1%25E4%25BB%25BD%25E6%259C%2589%25E9%2599%2590%25E5%2585%25AC%25E5%258F%25B8%25E6%258F%2590%25E4%25BE%259B-jpg.webp&q=75" alt="老闆黃守仁與來用餐的葉曼青，理念契合，成為後續開發料理的好夥伴。鴻梅文創志業股份有限公司提供"></div><p align="center"><em>老闆黃守仁與來用餐的葉曼青，理念契合，成為後續開發料理的好夥伴。鴻梅文創志業股份有限公司提供</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F10%2F%25E9%2580%258F%25E9%2581%258E%25E5%25BA%2597%25E5%2585%25A7%25E7%259A%2584%25E7%25AA%2597%25E6%2588%25B6%25E5%25BE%2580%25E5%25A4%2596%25E6%259C%259B%25E5%258E%25BB%25E6%2598%25AF%25E4%25B8%2580%25E7%2589%2587%25E8%258D%2589%25E5%259C%25B0%25E3%2580%2582%25E9%25B4%25BB%25E6%25A2%2585%25E6%2596%2587%25E5%2589%25B5%25E5%25BF%2597%25E6%25A5%25AD%25E8%2582%25A1%25E4%25BB%25BD%25E6%259C%2589%25E9%2599%2590%25E5%2585%25AC%25E5%258F%25B8%25E6%258F%2590%25E4%25BE%259B-jpg.webp&q=75" alt="透過店內的窗戶往外望去是一片草地。鴻梅文創志業股份有限公司提供"></div><p align="center"><em>透過店內的窗戶往外望去是一片草地。鴻梅文創志業股份有限公司提供</em></p>
-
-「料理其實是一個方程式接一個方程式，解開就不難了。」葉曼青充滿自信地說。她強調客家菜的「香、滑順」，才有了這道養身的《算盤子》。現在她也運用冷鏈技術製作半成品，協助社區做老人共餐的料理。
-
-而黃守仁則自幼稚園就離開峨眉在城市長大，每逢寒暑假回來玩、探望長輩。當年的台灣積極從美國引進相關技術，來扶植半導體產業，科學園區跟著興起，他也進入相關產業工作直到退休。現在的他笑說自己是：「中年返鄉」。接著他面改嚴肅地表示，在退休前回來看到老家長滿芒草、雜木，深刻感受到四下無人的淒涼感，讓他追憶起以前種滿東方美人茶、柑橘、香蕉的昔日農田。
-
-黃守仁有感於農村環境的改變，於是號召居民，成立協會、申請計畫。從硬體環境的開始改善，就會在每周五晚上的社區聚會，討論社區發展、環境保育等議題。持續約半年後，就發生震驚當時社會的「地溝油事件」，大眾也在那之後開始對食品安全議題開始重視。因此他帶領社區種植茶樹，籌畫成立產銷班，在茶樹產量穩定後，更順勢募集資金，蓋茶油工坊、自產自銷。從悅鄉田園餐廳開發多道美味的苦茶油料理，能看見客家風味的轉型，並見證台三線農村的經濟，具備著重整與蛻變的創造潛力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F10%2F%25E8%2591%2589%25E6%259B%25BC%25E9%259D%2592%25E6%25AD%25A3%25E5%259C%25A8%25E6%25BA%2596%25E5%2582%2599%25E9%25A4%2590%25E9%25BB%259E%25E3%2580%2582%25E9%25B4%25BB%25E6%25A2%2585%25E6%2596%2587%25E5%2589%25B5%25E5%25BF%2597%25E6%25A5%25AD%25E8%2582%25A1%25E4%25BB%25BD%25E6%259C%2589%25E9%2599%2590%25E5%2585%25AC%25E5%258F%25B8%25E6%258F%2590%25E4%25BE%259B-jpg.webp&q=75" alt="葉曼青正在準備餐點。鴻梅文創志業股份有限公司提供"></div><p align="center"><em>葉曼青正在準備餐點。鴻梅文創志業股份有限公司提供</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F10%2F%25E6%2596%259C%25E5%259D%25A1%25E5%25BE%2580%25E4%25B8%258A%25E5%258D%25B3%25E5%258F%25AF%25E8%25A6%258B%25E6%2582%2585%25E9%2584%2589%25E7%2594%25B0%25E5%259C%2592%25E5%258F%258A%25E8%258C%25B6%25E6%25B2%25B9%25E5%25B7%25A5%25E5%259D%258A%25E6%2597%2581%25E7%259A%2584%25E8%258D%2589%25E5%259C%25B0%25E3%2580%2582%25E9%25B4%25BB%25E6%25A2%2585%25E6%2596%2587%25E5%2589%25B5%25E5%25BF%2597%25E6%25A5%25AD%25E8%2582%25A1%25E4%25BB%25BD%25E6%259C%2589%25E9%2599%2590%25E5%2585%25AC%25E5%258F%25B8%25E6%258F%2590%25E4%25BE%259B.jpg&q=65" alt="斜坡往上即可見悅鄉田園及茶油工坊旁的草地。鴻梅文創志業股份有限公司提供"></div><p align="center"><em>斜坡往上即可見悅鄉田園及茶油工坊旁的草地。鴻梅文創志業股份有限公司提供</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-1.webp&q=75" alt="芎林農會玩客語諧音！推「食檬柑夏」等2款冰棒 週末開逛農產市集"></div><p align="center"><em>芎林農會玩客語諧音！推「食檬柑夏」等2款冰棒 週末開逛農產市集</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-02-582918238-1272849958194158-2294045176482830785-n.webp&q=75" alt="近1.4萬跑友齊聚風城 2026新竹城市馬拉松週日登場"></div><p align="center"><em>近1.4萬跑友齊聚風城 2026新竹城市馬拉松週日登場</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-file-1796113133.webp&q=75" alt="竹縣東興圳光藝節12/5登場 9光影藝術裝置水光交織"></div><p align="center"><em>竹縣東興圳光藝節12/5登場 9光影藝術裝置水光交織</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-c6d1ba2a-d4bd-4dad-ac69-0af45f9e167b.webp&q=75" alt="新竹縣推4場客家藝文展演 客家方口獅、花鼓等週末接力登場"></div><p align="center"><em>新竹縣推4場客家藝文展演 客家方口獅、花鼓等週末接力登場</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-2026-12-1-1-0.webp&q=75" alt="酒釀龍蝦、柿餅鵝湯上桌！煙波滿月樓頂級客家菜 12/1 開吃"></div><p align="center"><em>酒釀龍蝦、柿餅鵝湯上桌！煙波滿月樓頂級客家菜 12/1 開吃</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-25-1-2.webp&q=75" alt="客委會補助4.6億！造價6.1億竹東大禾埕揭牌 建築師：最好的Live House"></div><p align="center"><em>客委會補助4.6億！造價6.1億竹東大禾埕揭牌 建築師：最好的Live House</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-25-81-1.webp&q=75" alt="台鐵12/29起微調81列次時刻 新竹六家站班次配合轉乘高鐵"></div><p align="center"><em>台鐵12/29起微調81列次時刻 新竹六家站班次配合轉乘高鐵</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-24-2026-1.webp&q=75" alt="楊國鑫／樵坪：芎林廣福宮前的薪柴市集與生活記憶"></div><p align="center"><em>楊國鑫／樵坪：芎林廣福宮前的薪柴市集與生活記憶</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-23-1-2.webp&q=75" alt="溪南客家新地標！竹東客家文化大禾埕11/25辦招商說明會"></div><p align="center"><em>溪南客家新地標！竹東客家文化大禾埕11/25辦招商說明會</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-23-20262026-1-0.webp&q=75" alt="2026吳濁流文學獎名單出爐！賴嘉騏〈半秒〉、〈心臼話〉成雙料得主"></div><p align="center"><em>2026吳濁流文學獎名單出爐！賴嘉騏〈半秒〉、〈心臼話〉成雙料得主</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-19-1-4.webp&q=75" alt="新竹縣政見發表 徐欣瑩拋從出生到安老、鄭朝方談複製竹北經驗"></div><p align="center"><em>新竹縣政見發表 徐欣瑩拋從出生到安老、鄭朝方談複製竹北經驗</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F10%2Fhakkanews.tw-2024-10-16_19-01-26_997399.jpg&q=75" alt="客家藝文耀眼世界 浪漫台三線藝術季奪美國繆思設計白金獎"></div><p align="center"><em>客家藝文耀眼世界 浪漫台三線藝術季奪美國繆思設計白金獎</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F05%2Fhakkanews.tw-2024-05-06_10-28-32_713672.jpg&q=40" alt="樟之細路嘉年華6月開跑 拓繪展現客庄古道紋路之美"></div><p align="center"><em>樟之細路嘉年華6月開跑 拓繪展現客庄古道紋路之美</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F12%2FDSC09240-jpg.webp&q=75" alt="當慶！台三線藝術季突破框架 獲BEST100設計兩大獎"></div><p align="center"><em>當慶！台三線藝術季突破框架 獲BEST100設計兩大獎</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F12%2F%25E5%25AE%25A2%25E5%25B0%2581%25E9%259D%25A2-%25E5%2585%25AC%25E6%25B0%2591%25E5%258F%2583%25E8%2588%2587%25E7%25BF%25BB%25E8%25BD%2589%25E8%25A8%25AD%25E8%25A8%2588%25E7%25AD%2596%25E5%25B1%2595%25E6%25A1%2586%25E6%259E%25B6-jpg.webp&q=75" alt="公民參與翻轉設計策展框架 浪漫台三線藝術季獲創意力100大獎"></div><p align="center"><em>公民參與翻轉設計策展框架 浪漫台三線藝術季獲創意力100大獎</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F11%2F%25E5%25AE%25A2%25E5%25B0%2581%25E9%259D%25A2_%25E5%25AE%25A2%25E5%25AE%25B6%25E5%259C%25A8%25E4%25BA%25AC%25E9%2583%25BD1_%25E6%2597%25A5%25E7%2595%25AB%25E5%25AE%25B6%25E4%25B8%25B9%25E7%25BE%25BD%25E5%2584%25AA%25E5%25A4%25AA_1-jpg.webp&q=75" alt="客家在京都3／日畫家丹羽優太描繪「焗腦」淺山生活 連結人與自然的共存"></div><p align="center"><em>客家在京都3／日畫家丹羽優太描繪「焗腦」淺山生活 連結人與自然的共存</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F11%2F%25E5%25AE%25A2%25E5%25B0%2581%25E9%259D%25A2_%25E5%25AE%25A2%25E5%25AE%25B6%25E5%259C%25A8%25E4%25BA%25AC%25E9%2583%25BD2_%25E8%2587%25BA%25E7%2581%25A3%25E8%2597%259D%25E8%25A1%2593%25E5%25AE%25B6_1-jpg.webp&q=75" alt="客家在京都2／日式台味融入日本禪園 臺灣藝術家觸動藝術辯證"></div><p align="center"><em>客家在京都2／日式台味融入日本禪園 臺灣藝術家觸動藝術辯證</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F10%2F%25E5%25AE%25A2%25E5%25B0%2581%25E9%259D%25A2_%25E5%2590%2583%25E5%2596%259D%25E5%258F%25B0%25E4%25B8%2589%25E7%25B7%259A_%25E4%25BB%2599%25E8%258D%2589%25E9%259B%259E%25E6%25B9%25AF%25E9%25A3%25AF_1-jpg.webp&q=75" alt="吃喝台三線／一碗暖胃又暖心的燉仙草雞湯飯"></div><p align="center"><em>吃喝台三線／一碗暖胃又暖心的燉仙草雞湯飯</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F10%2F%25E5%25AE%25A2%25E5%25B0%2581%25E9%259D%25A2_%25E5%2590%2583%25E5%2596%259D%25E5%258F%25B0%25E4%25B8%2589%25E7%25B7%259A_%25E7%25BE%25A9%25E5%25BC%258F%25E7%2583%2598%25E8%259B%258B_1-jpg.webp&q=75" alt="吃喝台三線／「爸爸牌」菜脯做義式烘蛋 征服義大利人味蕾的客家菜"></div><p align="center"><em>吃喝台三線／「爸爸牌」菜脯做義式烘蛋 征服義大利人味蕾的客家菜</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F10%2F%25E5%25AE%25A2%25E5%25B0%2581%25E9%259D%25A2_%25E5%2590%2583%25E5%2596%259D%25E5%258F%25B0%25E4%25B8%2589%25E7%25B7%259A_%25E5%259B%259E%25E5%2591%25B3%25E9%25AD%259A_1-1.jpg&q=75" alt="吃喝台三線／吃不到骨頭的「回味魚」 用辦桌延續山溪間的客家味"></div><p align="center"><em>吃喝台三線／吃不到骨頭的「回味魚」 用辦桌延續山溪間的客家味</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F09%2F%25E5%25AE%25A2%25E5%25B0%2581%25E9%259D%25A2-%25E8%2597%259D%25E8%25A1%2593%25E5%25AD%25A3%25E7%2599%25BB%25E9%2599%25B8%25E6%2597%25A5%25E6%259C%25ACTAIWAN-PLUS.jpg&q=75" alt="藝術季登陸日本TAIWAN PLUS 梅干客家小炒、飯糰擄獲日本人的心"></div><p align="center"><em>藝術季登陸日本TAIWAN PLUS 梅干客家小炒、飯糰擄獲日本人的心</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F08%2FDSC08073-jpg.webp&q=75" alt="浪漫台三線藝術季閉幕不結束 藝術扎根客庄成為生活風格"></div><p align="center"><em>浪漫台三線藝術季閉幕不結束 藝術扎根客庄成為生活風格</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F08%2F2025-08-12-2025-08-12-44926.webp&q=75" alt="吃喝台三線／「晌午粄食」傳承阿婆好手藝 粄食搭蜂巢蜜碰出新味緒"></div><p align="center"><em>吃喝台三線／「晌午粄食」傳承阿婆好手藝 粄食搭蜂巢蜜碰出新味緒</em></p>
-
-標籤：實驗廚房、峨嵋、悅鄉田園、新竹、檳榔芯芋、算盤子、苦茶油、葉曼青、藝術季廚房、飲食實驗計畫
-
-> 原文出處：[吃喝台三線／香Ｑ滑！跨國客家菜系經典「算盤子」](https://hakkanews.tw/2023/10/20/87433/)｜授權：版權屬客家公共傳播基金會及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 客家粽隊／端午吃什麼粽？米粽、粄粽、鹼粽風味特色一次看
-
-*2024-06-07 15:29｜更新：2026-06-03 14:27｜生活中心*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F06%2Fhakkanews.tw-2024-06-07_14-44-28_854086-jpg.webp&q=75)
-
-【特約記者王湘仁／桃園報導】端午佳節前夕，許多家庭動起來採買或是包粽子，龍潭客庄經營超過20年的客家米食專賣店負責人葉群芳指出，客家人在端午節最常包的粽子，不外乎就是米粽、粄粽和鹼粽3種，這3種粽子風味和特色各有不同：客家米粽在糯米的烹煮方法上有兩種，但都是講究粒粒分明；粄粽是由粄的外皮包裹配料，再包入粽葉。對客家人而言，米粽和粄粽都會包入靈魂配料「菜脯」；鹼粽則是由糯米和鹼油攪拌後，包入粽葉並水煮，有不包餡沾糖吃的原味，還有加入蜜紅豆等的變化口味。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F06%2Fhakkanews.tw-2024-06-07_15-21-30_101235-jpg.webp&q=75" alt="客家人在端午節最常包的粽子，不外乎就是米粽、粄粽和鹼粽3種。圖為米粽。朱愷元攝"></div><p align="center"><em>客家人在端午節最常包的粽子，不外乎就是米粽、粄粽和鹼粽3種。圖為米粽。朱愷元攝</em></p>
-
-每年這個時候網路上戰南北粽哪個比較好吃？已快變成一項習俗，但你知道客家人的米粽（四縣腔：miˋ zung，又稱糯飯粽「no fan zung」、鹹粽「hamˇzung」）對糯米烹煮方式也不太一樣嗎？
-
-第一種做法是類似油飯的做法，要先炒配料，客家經典的配料有菜脯、紅蔥頭、豬肉、香菇、蝦仁等爆香備用，糯米浸泡2至3小時攪拌，糯米飯若能用飯甑（四縣腔：fan zen，木製飯桶）來蒸，還會多一個香氣。糯米與配料攪拌完成後，用粽葉包裹起來，最後再蒸約30分鐘，客家米粽就大功告成。
-
-第二種做法同樣先把配料爆香後裝起來備用，接著把浸泡好的生米加入炒鍋中，並放入適量的清水，適度的拌炒讓糯米吸飽水份，把香料的美味帶入粽子裡面。糯米炒至七、八分熟，水份收乾後，便可以把糯米飯和香料依適當的比例包入粽葉中，再用粽索（四縣腔：zung sogˋ，粽繩）綁起來。可以用水煮或是蒸煮，兩者的差別在於水煮的速度會比用蒸的快一些，但用蒸的粽子比較不會軟爛，也比較能保存久一些。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F06%2Fhakkanews.tw-2024-06-07_15-26-38_611747.jpg&q=75" alt="米粽有不同做法，但同樣講求粒粒分明。洪俊傑攝"></div><p align="center"><em>米粽有不同做法，但同樣講求粒粒分明。洪俊傑攝</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F06%2Fhakkanews.tw-2024-06-07_15-26-43_908457.jpg&q=75" alt="米粽可用水煮或是蒸煮，水煮的速度比較快，但粽子用蒸的比較不會軟爛，也較能保存。洪俊傑攝"></div><p align="center"><em>米粽可用水煮或是蒸煮，水煮的速度比較快，但粽子用蒸的比較不會軟爛，也較能保存。洪俊傑攝</em></p>
-
-鹼粽，客語稱為焿粽（四縣腔：giˊ zung），吃起來口感Q彈，外觀呈現半透明，製作過程以糯米加上焿油（四縣腔：giˊ iuˇ，鹼油）攪拌，以粽葉包裹綁上粽繩之後，滾水烹煮4小時。傳統的鹼粽不加任何配料，煮好放涼後，可以放入冰箱冰鎮，再沾砂糖、黑糖或是蜂蜜等沾料品嘗。後也有加入蜜紅豆的口味，紅豆的香甜味搭配下，不用另外沾料就能夠享受軟Q好吃的鹼粽。
-
-多年打粄經驗的粄食師傅葉群芳說，鹼粽看似材料簡單，但卻是最不容易包的，因為糯米在水煮的時候會膨脹，所以粽葉裡面需要預留適當的空間，水煮的時候粽體才不會漏出來，也因為要預留空間，摺粽葉、包粽子有技巧，粽繩也不宜綁太緊。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F06%2Fhakkanews.tw-2024-06-07_15-20-59_782276-jpg.webp&q=75" alt="晶瑩剔透的鹼粽，備料容易，但包起來卻相當講究技巧。朱愷元攝"></div><p align="center"><em>晶瑩剔透的鹼粽，備料容易，但包起來卻相當講究技巧。朱愷元攝</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F06%2Fhakkanews.tw-2024-06-07_15-21-07_494368-jpg.webp&q=75" alt="鹼粽也可以包入紅豆等餡料增加風味。朱愷元攝"></div><p align="center"><em>鹼粽也可以包入紅豆等餡料增加風味。朱愷元攝</em></p>
-
-南粽、北粽哪種好吃，每年端午節網路總是掀起論戰。其實，大家忽略的板粽絕對有資格雄霸一方。粄粽和北部粽的粒粒分明，以及南部粽的軟嫩不同，粄的Q彈外皮配上好吃且香氣十足配料，加上粽葉香氣，一次滿足吃粄和吃粽的雙重享受。
-
-葉群芳師傅表示，粄粽相當費工的，從泡米、磨米、煮熟粄團、攪拌、炒配料，再到把粄包入粽葉，最後蒸熟、整好，工序繁多。此外，粽葉的清洗讓人相當容易忽略，若挑選粄粽的時，粽葉比較乾硬，就要懷疑粽葉是否有清洗，必須特別小心。
-
-粽葉的部分，不論哪一種粽子，都可以使用月桃葉、竹葉或是竹殼。採買時要留意粽葉顏色是否自然，要有天然粽葉香氣者，而非顏色過於鮮綠。一般粽葉可以合法使用添加物亞硫酸鹽類避免粽葉變色，但若添加過量可能會導致二氧化硫殘留。若有殘留疑慮，包粽子前記得將粽葉泡水、以刷子刷洗，再用滾水煮過，可以有效減少可能的二氧化硫殘留。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F06%2Fhakkanews.tw-2024-06-07_15-21-20_339114-jpg.webp&q=75" alt="粄粽是最富客家特色的粽子。朱愷元攝"></div><p align="center"><em>粄粽是最富客家特色的粽子。朱愷元攝</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F06%2Fhakkanews.tw-2024-06-07_15-21-14_307766-jpg.webp&q=75" alt="粄粽是最富客家特色的粽子。朱愷元攝"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F06%2Fhakkanews.tw-2024-06-07_11-56-58_870685-jpg.webp&q=75" alt="粄粽前置作業，將蓬萊米和糯米磨成汁。宋佩遙攝"></div><p align="center"><em>粄粽前置作業，將蓬萊米和糯米磨成汁。宋佩遙攝</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F06%2Fhakkanews.tw-2024-06-07_11-58-29_247924-jpg.webp&q=75" alt="把炒好的配料包入粄團之中。宋佩遙攝"></div><p align="center"><em>把炒好的配料包入粄團之中。宋佩遙攝</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F06%2Fhakkanews.tw-2024-06-07_11-58-23_748401-jpg.webp&q=75" alt="將餡料包入粄團內。宋佩遙攝"></div><p align="center"><em>將餡料包入粄團內。宋佩遙攝</em></p>
-
-看更多《客新聞》： https://hakkanews.tw/
-
-客家粽隊／25元超便宜 苗栗看守所用油蔥酥、菜脯打敗珍奇異「粽」
-
-客家粽隊／淡綠色的素粽、淋甜油蔥醬的南部粽？揭密崙背詔安客獨有「餡粽」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-2.webp&q=65" alt="全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠"></div><p align="center"><em>全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-27-2.webp&q=75" alt="27位客家後生海外實習 芎林青年蹲點馬來西亞「開發網路遊戲」"></div><p align="center"><em>27位客家後生海外實習 芎林青年蹲點馬來西亞「開發網路遊戲」</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2026-11.webp&q=75" alt="彰化永靖謝平安12/12封街登場 千人搓湯圓、《超級夜總會》陪過節"></div><p align="center"><em>彰化永靖謝平安12/12封街登場 千人搓湯圓、《超級夜總會》陪過節</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-2026-1.webp&q=75" alt="立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧"></div><p align="center"><em>立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-27-1-2.webp&q=75" alt="台東選戰倒數！吳秀華感性告白選民 陳瑩感謝蔡英文、沈伯洋相挺"></div><p align="center"><em>台東選戰倒數！吳秀華感性告白選民 陳瑩感謝蔡英文、沈伯洋相挺</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-25-1-6.webp&q=75" alt="桃園最終戰！黃世杰26日中壢造勢 張善政27日觀音晚會"></div><p align="center"><em>桃園最終戰！黃世杰26日中壢造勢 張善政27日觀音晚會</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-28-05012026-e1795602509141.webp&q=75" alt="「說自家的故事」音樂會12/20台北開唱 金曲歌后米莎、邱淑蟬獻聲演出"></div><p align="center"><em>「說自家的故事」音樂會12/20台北開唱 金曲歌后米莎、邱淑蟬獻聲演出</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-25-2026-19576028-2000-1.webp&q=75" alt="選舉人數出爐 1957萬6028人可投縣市長、公投投票權人破2000萬"></div><p align="center"><em>選舉人數出爐 1957萬6028人可投縣市長、公投投票權人破2000萬</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-23-1-10.webp&q=75" alt="陳欽生、張七郎、鍾浩東人物繪本問世 古秀妃：盼孩子們認識歷史"></div><p align="center"><em>陳欽生、張七郎、鍾浩東人物繪本問世 古秀妃：盼孩子們認識歷史</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-23-1-2.webp&q=75" alt="溪南客家新地標！竹東客家文化大禾埕11/25辦招商說明會"></div><p align="center"><em>溪南客家新地標！竹東客家文化大禾埕11/25辦招商說明會</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F06%2F2026-06-19-1781862333237.webp&q=75" alt="客家粽隊／頭份蘆竹湳「松阪肉粽」 紅燒干貝絲入餡吃出山海客家味"></div><p align="center"><em>客家粽隊／頭份蘆竹湳「松阪肉粽」 紅燒干貝絲入餡吃出山海客家味</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F06%2F2026-06-16-11.webp&q=75" alt="客家粽隊／北埔經典客家粽 傳承竹東軟橋阿婆好味道"></div><p align="center"><em>客家粽隊／北埔經典客家粽 傳承竹東軟橋阿婆好味道</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F05%2F2025-05-22-1-4.webp&q=75" alt="南北粽到客家粽 桃園市場人氣名粽推薦一次看"></div><p align="center"><em>南北粽到客家粽 桃園市場人氣名粽推薦一次看</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F06%2F2026-06-12-1-12.webp&q=75" alt="客家粽隊／邱寶郎家傳北部粽秘訣大公開 傳承媽媽手藝「只包5種料」"></div><p align="center"><em>客家粽隊／邱寶郎家傳北部粽秘訣大公開 傳承媽媽手藝「只包5種料」</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F06%2F2026-06-12-3d1.webp&q=75" alt="客家粽隊／北部粽是「3D立體油飯」？邱寶郎「北蒸南煮」大解析"></div><p align="center"><em>客家粽隊／北部粽是「3D立體油飯」？邱寶郎「北蒸南煮」大解析</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F06%2F2026-06-09-70zh-q.webp&q=75" alt="客家粽隊／70年老店萬巒豬腳包進客家粽 膠質、Q彈一次滿足"></div><p align="center"><em>客家粽隊／70年老店萬巒豬腳包進客家粽 膠質、Q彈一次滿足</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F06%2F2026-06-09-11.webp&q=75" alt="客家粽隊／吃粽好胖？型男主廚邱寶郎教你3招減負擔"></div><p align="center"><em>客家粽隊／吃粽好胖？型男主廚邱寶郎教你3招減負擔</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F06%2F2026-06-08-1.webp&q=75" alt="客家粽隊／三義鹹豬肉月桃粽套餐 大啖干貝、鹹蛋黃幸福滋味"></div><p align="center"><em>客家粽隊／三義鹹豬肉月桃粽套餐 大啖干貝、鹹蛋黃幸福滋味</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F06%2F2026-06-03-1-18.webp&q=75" alt="客家粽隊／苗栗看守所30元肉粽爆單 珍珠菜脯搭獨門香料熱銷7萬顆"></div><p align="center"><em>客家粽隊／苗栗看守所30元肉粽爆單 珍珠菜脯搭獨門香料熱銷7萬顆</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F06%2F2026-06-01-1-14.webp&q=75" alt="客家粽隊／深坑名店用豬油、蝦米爆香 經典客家粽60元吃得到"></div><p align="center"><em>客家粽隊／深坑名店用豬油、蝦米爆香 經典客家粽60元吃得到</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F06%2F2026-06-01-1-15.webp&q=75" alt="客家粽隊／黃金米包進雲林味 西螺農會肉粽40分鐘完售15萬顆"></div><p align="center"><em>客家粽隊／黃金米包進雲林味 西螺農會肉粽40分鐘完售15萬顆</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F05%2F2026-05-29-1-18.webp&q=75" alt="端午節包粽 在地糯米、國產香菇搭現採花生最對味"></div><p align="center"><em>端午節包粽 在地糯米、國產香菇搭現採花生最對味</em></p>
-
-標籤：五月節、客家、端午節、米粽、粄粽、鹼粽
-
-> 原文出處：[客家粽隊／端午吃什麼粽？米粽、粄粽、鹼粽風味特色一次看](https://hakkanews.tw/2024/06/07/122507/)｜授權：版權屬客家公共傳播基金會及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 台三線客家美食／堅守四代百年豆香　「豆腐只吃這家」
 
 *2025-03-18 14:56｜蔡依璇*
@@ -5148,25 +4966,25 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 【洪藝晅、鍾惠欣／屏東報導】「在台灣的時間，比在我的家鄉還更久。」一邊擀著麵團，一邊道出落地生根近三十年的南國歲月。54歲、來自中國廣東梅縣的丘瑞平是「阿萍早餐店」的老闆，來買早餐的顧客不分男女老少，總是熟悉地喊她一聲「阿萍」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-15-gma36-2142.webp&q=75" alt="54歲、來自中國廣東梅縣的丘瑞平是「阿萍早餐店」的老闆，來買早餐的顧客，不分男女老少，總是熟悉地喊她一聲「阿萍」。洪藝晅攝"></div><p align="center"><em>54歲、來自中國廣東梅縣的丘瑞平是「阿萍早餐店」的老闆，來買早餐的顧客，不分男女老少，總是熟悉地喊她一聲「阿萍」。洪藝晅攝</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-15-gma36-2142.webp?w=800&ssl=1&quality=75" alt="54歲、來自中國廣東梅縣的丘瑞平是「阿萍早餐店」的老闆，來買早餐的顧客，不分男女老少，總是熟悉地喊她一聲「阿萍」。洪藝晅攝"></div><p align="center"><em>54歲、來自中國廣東梅縣的丘瑞平是「阿萍早餐店」的老闆，來買早餐的顧客，不分男女老少，總是熟悉地喊她一聲「阿萍」。洪藝晅攝</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-15-gma36-2149.webp&q=75" alt="「在台灣的時間，比在我的家鄉還更久。」丘瑞平一邊擀著麵團，一邊道出落地生根近三十年的南國歲月。洪藝晅攝"></div><p align="center"><em>「在台灣的時間，比在我的家鄉還更久。」丘瑞平一邊擀著麵團，一邊道出落地生根近三十年的南國歲月。洪藝晅攝</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-15-gma36-2149.webp?w=800&ssl=1&quality=75" alt="「在台灣的時間，比在我的家鄉還更久。」丘瑞平一邊擀著麵團，一邊道出落地生根近三十年的南國歲月。洪藝晅攝"></div><p align="center"><em>「在台灣的時間，比在我的家鄉還更久。」丘瑞平一邊擀著麵團，一邊道出落地生根近三十年的南國歲月。洪藝晅攝</em></p>
 
 從屏東內埔的鬧區主街彎入小巷，一眼就能望見顯眼的黃紅招牌，這家專做中式早點的傳統味，在內埔數十家早餐店的激烈競爭下，依舊殺出一條血路，平日早晨店面停滿機車，點餐人潮也從未停歇。
 
 店內必吃招牌「蛋餅」一口咬下滿是酥脆，反覆咀嚼後帶出自然麵香，那是撒上翠綠蔥花後多次揉製的用心，至於餡料，阿萍姐豪邁地說：「想加什麼就加什麼」，玉米、肉鬆、培根、起司擇你所愛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-15-gma36-2151.webp&q=75" alt="這家專做中式早點的傳統味，在內埔數十家早餐店的激烈競爭下，依舊殺出一條血路，平日早晨店面停滿機車。洪藝晅攝"></div><p align="center"><em>這家專做中式早點的傳統味，在內埔數十家早餐店的激烈競爭下，依舊殺出一條血路，平日早晨店面停滿機車。洪藝晅攝</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-15-gma36-2151.webp?w=800&ssl=1&quality=75" alt="這家專做中式早點的傳統味，在內埔數十家早餐店的激烈競爭下，依舊殺出一條血路，平日早晨店面停滿機車。洪藝晅攝"></div><p align="center"><em>這家專做中式早點的傳統味，在內埔數十家早餐店的激烈競爭下，依舊殺出一條血路，平日早晨店面停滿機車。洪藝晅攝</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-15-gma36-2138.webp&q=75" alt="阿萍早餐店主打傳統中式早點，堅持各個品項新鮮現做。洪藝晅攝"></div><p align="center"><em>阿萍早餐店主打傳統中式早點，堅持各個品項新鮮現做。洪藝晅攝</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-15-gma36-2138.webp?w=800&ssl=1&quality=75" alt="阿萍早餐店主打傳統中式早點，堅持各個品項新鮮現做。洪藝晅攝"></div><p align="center"><em>阿萍早餐店主打傳統中式早點，堅持各個品項新鮮現做。洪藝晅攝</em></p>
 
 待客之道「賣早餐要有活力」 客語串起家的歸屬感
 
 打通兩棟透天厝的四公尺面寬，有別於傳統早餐店的悶熱與忙亂，阿萍姐的店面通透又開闊。包含阿萍姐在內，負責包料、出餐、結帳的娘子軍共有三位——兩位新住民、一位內埔在地人。穿著果綠色POLO排汗衫的她們，總是充滿活力、笑臉迎人，「我覺得精神很重要，客人上班已經很累，我們賣早餐的更要有活力。」這是阿萍姐一路走來堅持的待客之道。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-19-gma36-2157.webp&q=75" alt="打通兩棟透天厝的四公尺面寬，有別於傳統早餐店的悶熱與忙亂，阿萍姐的店面通透又開闊。洪藝晅攝"></div><p align="center"><em>打通兩棟透天厝的四公尺面寬，有別於傳統早餐店的悶熱與忙亂，阿萍姐的店面通透又開闊。洪藝晅攝</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-19-gma36-2157.webp?w=800&ssl=1&quality=75" alt="打通兩棟透天厝的四公尺面寬，有別於傳統早餐店的悶熱與忙亂，阿萍姐的店面通透又開闊。洪藝晅攝"></div><p align="center"><em>打通兩棟透天厝的四公尺面寬，有別於傳統早餐店的悶熱與忙亂，阿萍姐的店面通透又開闊。洪藝晅攝</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-15-gma36-2148.webp&q=75" alt="「我覺得精神很重要，客人上班已經很累，我們賣早餐的更要有活力。」這是阿萍姐一路走來堅持的待客之道。洪藝晅攝"></div><p align="center"><em>「我覺得精神很重要，客人上班已經很累，我們賣早餐的更要有活力。」這是阿萍姐一路走來堅持的待客之道。洪藝晅攝</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-15-gma36-2148.webp?w=800&ssl=1&quality=75" alt="「我覺得精神很重要，客人上班已經很累，我們賣早餐的更要有活力。」這是阿萍姐一路走來堅持的待客之道。洪藝晅攝"></div><p align="center"><em>「我覺得精神很重要，客人上班已經很累，我們賣早餐的更要有活力。」這是阿萍姐一路走來堅持的待客之道。洪藝晅攝</em></p>
 
 廣東梅縣到屏東內埔，直線距離480公里，兩地隔海相望。
 
@@ -5174,79 +4992,79 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 相似的母語，也讓她對內埔多了一層，如家一般的歸屬感。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-19-gma36-2165.webp&q=75" alt="在梅縣本就說著客家話的阿萍姐，來到屏東也能順利地和在地人溝通。鍾惠欣"></div><p align="center"><em>在梅縣本就說著客家話的阿萍姐，來到屏東也能順利地和在地人溝通。鍾惠欣</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-19-gma36-2165.webp?w=800&ssl=1&quality=75" alt="在梅縣本就說著客家話的阿萍姐，來到屏東也能順利地和在地人溝通。鍾惠欣"></div><p align="center"><em>在梅縣本就說著客家話的阿萍姐，來到屏東也能順利地和在地人溝通。鍾惠欣</em></p>
 
 從隻身一人到貴人相助 街坊、顧客成了堅實依靠
 
 「想過自己會來台灣嗎？」記者好奇問道，阿萍姐思索一番說了句：「就好像是緣分吧！好像命中注定就是要來台灣的，不過我很喜歡這邊。」點出溫暖的氣候、香甜的蓮霧，都是喜歡台灣的原因；但是除了這些，更重要的還有「人」，阿萍姐直言自己十分幸運，「在台灣遇到很多貴人。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-15-gma36-2134.webp&q=75" alt="現點現包的「韭菜盒子」也是熱門品項，新鮮的韭菜香氣撲鼻。洪藝晅攝"></div><p align="center"><em>現點現包的「韭菜盒子」也是熱門品項，新鮮的韭菜香氣撲鼻。洪藝晅攝</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-15-gma36-2134.webp?w=800&ssl=1&quality=75" alt="現點現包的「韭菜盒子」也是熱門品項，新鮮的韭菜香氣撲鼻。洪藝晅攝"></div><p align="center"><em>現點現包的「韭菜盒子」也是熱門品項，新鮮的韭菜香氣撲鼻。洪藝晅攝</em></p>
 
 當初隻身一人遠嫁來台，推著小餐車賣早餐，身邊沒有半個熟識的親友，阿萍姐說：「這是我自己選的啊，再苦我也不敢講，怕家人擔心。」每當遇到難過與挫折，也只能自己默默吞下，阿萍姐微笑緩緩道出昔日艱辛：「以前每天都哭啊，哭了快10年哦！ 」
 
 熬過無人熟知的艱辛、撐過了疫情寒冬，如今的「阿萍早餐店」已是在地人、觀光客必訪的巷口美食，透過一個個客人的好評與網路分享，更多人慕名前來；好心的房東主動提供更寬敞的店面，讓她無需再推著笨重的小攤車，有時客人的機車暫停到隔壁住家，鄰居們也都友善體諒，就連身旁的工作夥伴，也都是從熟客一路相挺成好友。「我好像跟這個地方很有緣。」語畢，阿萍姐默默地拿起衛生紙擦拭淚光，這一刻，滿是對這片土地和身邊貴人的深深感謝。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-19-gma36-2161.webp&q=75" alt="阿萍姐默默地拿起衛生紙擦拭淚光，這一刻，滿是對這片土地和身邊貴人的深深感謝。鍾惠欣攝"></div><p align="center"><em>阿萍姐默默地拿起衛生紙擦拭淚光，這一刻，滿是對這片土地和身邊貴人的深深感謝。鍾惠欣攝</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-19-gma36-2161.webp?w=800&ssl=1&quality=75" alt="阿萍姐默默地拿起衛生紙擦拭淚光，這一刻，滿是對這片土地和身邊貴人的深深感謝。鍾惠欣攝"></div><p align="center"><em>阿萍姐默默地拿起衛生紙擦拭淚光，這一刻，滿是對這片土地和身邊貴人的深深感謝。鍾惠欣攝</em></p>
 
 而常懷感恩、笑容滿盈的阿萍姐，也讓已離職的員工捨不得離開，除了兩位正職，現場還有兩位沒穿制服的大姐，同樣在內場忙進忙出，她們是住在附近的廖家姐妹，以前也是早餐店的員工，後來因身體因素離開，但和阿萍早已像家人一般，只要有空，還是會自發地來幫忙。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-15-gma36-2150.webp&q=75" alt="除了兩位正職，現場還有兩位沒穿制服的大姐，同樣在內場忙進忙出，幫忙包餃子。洪藝晅攝"></div><p align="center"><em>除了兩位正職，現場還有兩位沒穿制服的大姐，同樣在內場忙進忙出，幫忙包餃子。洪藝晅攝</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-15-gma36-2150.webp?w=800&ssl=1&quality=75" alt="除了兩位正職，現場還有兩位沒穿制服的大姐，同樣在內場忙進忙出，幫忙包餃子。洪藝晅攝"></div><p align="center"><em>除了兩位正職，現場還有兩位沒穿制服的大姐，同樣在內場忙進忙出，幫忙包餃子。洪藝晅攝</em></p>
 
 品項、口味逐漸擴充 最費工的「芝麻甜餅」展現真功夫
 
 隨著口碑逐漸累積，為了滿足顧客多元的味蕾，店內的品項也從原味蛋餅、蔥抓餅，逐漸增添新口味，像是肉鬆，就是與內埔市場專門店家配合，「我的肉鬆是有口感、一絲一絲的，不是市售粉粉的。」談起自家料理，阿萍姐總是自信地分享。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-15-gma36-2140.webp&q=75" alt="為了滿足顧客多元的味蕾，店內的品項也從原味蛋餅、蔥抓餅，逐漸增添新口味。洪藝晅攝"></div><p align="center"><em>為了滿足顧客多元的味蕾，店內的品項也從原味蛋餅、蔥抓餅，逐漸增添新口味。洪藝晅攝</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-15-gma36-2140.webp?w=800&ssl=1&quality=75" alt="為了滿足顧客多元的味蕾，店內的品項也從原味蛋餅、蔥抓餅，逐漸增添新口味。洪藝晅攝"></div><p align="center"><em>為了滿足顧客多元的味蕾，店內的品項也從原味蛋餅、蔥抓餅，逐漸增添新口味。洪藝晅攝</em></p>
 
 現點現包的「韭菜盒子」與「高麗菜盒子」是熱門品項，韭菜香氣撲鼻、高麗菜脆口清甜；金黃酥脆、肉汁滿溢的「煎餃」也是饕客必點；順應綠竹筍產季推出的「古早味鹹粥」則是季節限定，阿萍姐點出，鹹粥特別選美濃147號香米，才能熬出綿密黏稠感；就連用餐桌上擺放的「客家韭菜醬油」，也都是她用心調製的獨門配方。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-15-gma36-2154.webp&q=75" alt="店內必吃招牌「蛋餅」一口咬下滿是酥脆，反覆咀嚼後帶出自然麵香，那是撒上翠綠蔥花後多次揉製的用心。洪藝晅攝"></div><p align="center"><em>店內必吃招牌「蛋餅」一口咬下滿是酥脆，反覆咀嚼後帶出自然麵香，那是撒上翠綠蔥花後多次揉製的用心。洪藝晅攝</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-15-gma36-2154.webp?w=800&ssl=1&quality=75" alt="店內必吃招牌「蛋餅」一口咬下滿是酥脆，反覆咀嚼後帶出自然麵香，那是撒上翠綠蔥花後多次揉製的用心。洪藝晅攝"></div><p align="center"><em>店內必吃招牌「蛋餅」一口咬下滿是酥脆，反覆咀嚼後帶出自然麵香，那是撒上翠綠蔥花後多次揉製的用心。洪藝晅攝</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-15-gma36-2139.webp&q=75" alt="現點現包的「韭菜盒子」與「高麗菜盒子」是熱門品項，韭菜香氣撲鼻、高麗菜脆口清甜。洪藝晅攝"></div><p align="center"><em>現點現包的「韭菜盒子」與「高麗菜盒子」是熱門品項，韭菜香氣撲鼻、高麗菜脆口清甜。洪藝晅攝</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-15-gma36-2139.webp?w=800&ssl=1&quality=75" alt="現點現包的「韭菜盒子」與「高麗菜盒子」是熱門品項，韭菜香氣撲鼻、高麗菜脆口清甜。洪藝晅攝"></div><p align="center"><em>現點現包的「韭菜盒子」與「高麗菜盒子」是熱門品項，韭菜香氣撲鼻、高麗菜脆口清甜。洪藝晅攝</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-15-gma36-2147.webp&q=75" alt="現點現包的「韭菜盒子」與「高麗菜盒子」是熱門品項，韭菜香氣撲鼻、高麗菜脆口清甜。洪藝晅攝"></div>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-15-gma36-2147.webp?w=800&ssl=1&quality=75" alt="現點現包的「韭菜盒子」與「高麗菜盒子」是熱門品項，韭菜香氣撲鼻、高麗菜脆口清甜。洪藝晅攝"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-15-gma36-2135.webp&q=75" alt="用餐桌上擺放的「客家韭菜醬油」，也是阿萍姐用心調製的獨門配方。洪藝晅攝"></div><p align="center"><em>用餐桌上擺放的「客家韭菜醬油」，也是阿萍姐用心調製的獨門配方。洪藝晅攝</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-15-gma36-2135.webp?w=800&ssl=1&quality=75" alt="用餐桌上擺放的「客家韭菜醬油」，也是阿萍姐用心調製的獨門配方。洪藝晅攝"></div><p align="center"><em>用餐桌上擺放的「客家韭菜醬油」，也是阿萍姐用心調製的獨門配方。洪藝晅攝</em></p>
 
 而所有品項當中，最費工的竟是「芝麻甜餅」，外表看似樸實無華，卻蘊含著真功夫。阿萍姐強調，甜餅要事先打電話預約才能做，由於內餡是黑白芝麻粒、黑糖與二砂的混合糖漿，溫度必須控制得宜，包餡時則要精準，稍微不留神就容易破洞溢出，從擀皮、包餡到掌控煎檯火候，每一步驟都考驗著多年功力，而芝麻甜餅最厲害之處，就在於即便放了兩小時，依舊保有香脆口感。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-15-gma36-2137.webp&q=75" alt="而所有品項當中，最費工的竟是「芝麻甜餅」，外表看似樸實無華，卻蘊含著真功夫。洪藝晅攝"></div><p align="center"><em>而所有品項當中，最費工的竟是「芝麻甜餅」，外表看似樸實無華，卻蘊含著真功夫。洪藝晅攝</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-15-gma36-2137.webp?w=800&ssl=1&quality=75" alt="而所有品項當中，最費工的竟是「芝麻甜餅」，外表看似樸實無華，卻蘊含著真功夫。洪藝晅攝"></div><p align="center"><em>而所有品項當中，最費工的竟是「芝麻甜餅」，外表看似樸實無華，卻蘊含著真功夫。洪藝晅攝</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-15-gma36-2141.webp&q=75" alt="而所有品項當中，最費工的竟是「芝麻甜餅」，外表看似樸實無華，卻蘊含著真功夫。洪藝晅攝"></div>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-15-gma36-2141.webp?w=800&ssl=1&quality=75" alt="而所有品項當中，最費工的竟是「芝麻甜餅」，外表看似樸實無華，卻蘊含著真功夫。洪藝晅攝"></div>
 
 三十年屹立不搖的「用心」 每一口早點都是真誠
 
 這份手作的堅持，也讓每道美味成了每日限量。阿萍姐說：「平日的話（麵皮）大概固定的量是100張，到了假日可能會再多個30張。」一旁的大姐笑喊，如果提早賣完了，有些客人會開玩笑地說：「哇！無面無皮（諧音梗，無麵無皮）了。」這是專屬於客庄的鬧騰聲，也是印證美味最好的證明。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-19-gma36-2159.webp&q=75" alt="這份手作的堅持，也讓每道美味成了每日限量。平日（麵皮）大概固定的量是100張，售完即打烊。鍾惠欣攝"></div><p align="center"><em>這份手作的堅持，也讓每道美味成了每日限量。平日（麵皮）大概固定的量是100張，售完即打烊。鍾惠欣攝</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-19-gma36-2159.webp?w=800&ssl=1&quality=75" alt="這份手作的堅持，也讓每道美味成了每日限量。平日（麵皮）大概固定的量是100張，售完即打烊。鍾惠欣攝"></div><p align="center"><em>這份手作的堅持，也讓每道美味成了每日限量。平日（麵皮）大概固定的量是100張，售完即打烊。鍾惠欣攝</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-15-gma36-2143.webp&q=75" alt="阿萍早餐店主打傳統中式早點，堅持各個品項新鮮現做。洪藝晅攝"></div>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-15-gma36-2143.webp?w=800&ssl=1&quality=75" alt="阿萍早餐店主打傳統中式早點，堅持各個品項新鮮現做。洪藝晅攝"></div>
 
 「我從民國86年就開始做早餐了。」立足屏東內埔近30年，被問到至今屹立不搖的秘訣，阿萍姐露出招牌笑容說：「用心就好。」簡單四字，處處皆是細節，她強調，顧客都吃得出來，也都能感受到這份真誠，所以從不擔心受到大環境影響。
 
 一份份現點現煎的早點，不只包裹著實在好料，更揉進了阿萍姐遠赴來台三十年的堅韌，她堅信，憑藉真誠待人與對品質的堅持，能在異鄉闖出一片天，而當初的異鄉，其實也早已深化為最溫暖的家鄉。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-15-gma36-2133.webp&q=75" alt="一份份現點現煎的早點，不只包裹著實在好料，更揉進了阿萍姐遠赴來台三十年的堅韌。洪藝晅攝"></div><p align="center"><em>一份份現點現煎的早點，不只包裹著實在好料，更揉進了阿萍姐遠赴來台三十年的堅韌。洪藝晅攝</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-15-gma36-2133.webp?w=800&ssl=1&quality=75" alt="一份份現點現煎的早點，不只包裹著實在好料，更揉進了阿萍姐遠赴來台三十年的堅韌。洪藝晅攝"></div><p align="center"><em>一份份現點現煎的早點，不只包裹著實在好料，更揉進了阿萍姐遠赴來台三十年的堅韌。洪藝晅攝</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-15-gma36-2158.webp&q=75" alt="隨著口碑逐漸累積，為了滿足顧客多元的味蕾，店內的品項也從原味蛋餅、蔥抓餅，逐漸增添新口味。鍾惠欣攝"></div><p align="center"><em>隨著口碑逐漸累積，為了滿足顧客多元的味蕾，店內的品項也從原味蛋餅、蔥抓餅，逐漸增添新口味。鍾惠欣攝</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-15-gma36-2158.webp?w=800&ssl=1&quality=75" alt="隨著口碑逐漸累積，為了滿足顧客多元的味蕾，店內的品項也從原味蛋餅、蔥抓餅，逐漸增添新口味。鍾惠欣攝"></div><p align="center"><em>隨著口碑逐漸累積，為了滿足顧客多元的味蕾，店內的品項也從原味蛋餅、蔥抓餅，逐漸增添新口味。鍾惠欣攝</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-15-gma36-2164.webp&q=75" alt="「我從民國86年就開始做早餐了。」立足屏東內埔近30年，被問到至今屹立不搖的秘訣，阿萍姐露出招牌笑容說：「用心就好。」鍾惠欣攝"></div><p align="center"><em>「我從民國86年就開始做早餐了。」立足屏東內埔近30年，被問到至今屹立不搖的秘訣，阿萍姐露出招牌笑容說：「用心就好。」鍾惠欣攝</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-15-gma36-2164.webp?w=800&ssl=1&quality=75" alt="「我從民國86年就開始做早餐了。」立足屏東內埔近30年，被問到至今屹立不搖的秘訣，阿萍姐露出招牌笑容說：「用心就好。」鍾惠欣攝"></div><p align="center"><em>「我從民國86年就開始做早餐了。」立足屏東內埔近30年，被問到至今屹立不搖的秘訣，阿萍姐露出招牌笑容說：「用心就好。」鍾惠欣攝</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-2026-1.webp&q=75" alt="羅世宏／當母語走上大銀幕：語言復振影展的可貴"></div><p align="center"><em>羅世宏／當母語走上大銀幕：語言復振影展的可貴</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-file-1796630607.webp&q=75" alt="傳承逾85年傳統！屏東內埔福善堂入校園推「盤花與花包」文化"></div><p align="center"><em>傳承逾85年傳統！屏東內埔福善堂入校園推「盤花與花包」文化</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-02-file-1796178325.webp&q=75" alt="屏東盃曾紀恩全國棒球錦標賽2000人逐夢 國中、高中組12月接力迎戰"></div><p align="center"><em>屏東盃曾紀恩全國棒球錦標賽2000人逐夢 國中、高中組12月接力迎戰</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-02-file-1796178325.webp?w=800&ssl=1&quality=75" alt="屏東盃曾紀恩全國棒球錦標賽2000人逐夢 國中、高中組12月接力迎戰"></div><p align="center"><em>屏東盃曾紀恩全國棒球錦標賽2000人逐夢 國中、高中組12月接力迎戰</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-file-1796108930.webp&q=75" alt="落山風藝術季12/5屏東登場 籃球框成地景裝置、6公尺充氣狗超吸睛"></div><p align="center"><em>落山風藝術季12/5屏東登場 籃球框成地景裝置、6公尺充氣狗超吸睛</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-01-file-1796108930.webp?w=800&ssl=1&quality=75" alt="落山風藝術季12/5屏東登場 籃球框成地景裝置、6公尺充氣狗超吸睛"></div><p align="center"><em>落山風藝術季12/5屏東登場 籃球框成地景裝置、6公尺充氣狗超吸睛</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-23-1-3.webp&q=75" alt="客座教授安烈炫／愛玲的印度加爾各答客家研究"></div><p align="center"><em>客座教授安烈炫／愛玲的印度加爾各答客家研究</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-23-1-3.webp?w=800&ssl=1&quality=75" alt="客座教授安烈炫／愛玲的印度加爾各答客家研究"></div><p align="center"><em>客座教授安烈炫／愛玲的印度加爾各答客家研究</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-23-1.webp&q=75" alt="屏東客家總圖斥資3.28億拚2028完工 卓揆：支持客庄文化建設"></div><p align="center"><em>屏東客家總圖斥資3.28億拚2028完工 卓揆：支持客庄文化建設</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-16-youbikeyoubike.webp&q=70" alt="鐵道轉鐵馬！YouBike進駐六堆園區 單車慢遊竹田、豐田老街"></div><p align="center"><em>鐵道轉鐵馬！YouBike進駐六堆園區 單車慢遊竹田、豐田老街</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-16-2026-11-16-115437.webp&q=75" alt="後生學子田調屏東平原水文化 成果展六堆登場"></div><p align="center"><em>後生學子田調屏東平原水文化 成果展六堆登場</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-16-2026-11-16-115437.webp?w=800&ssl=1&quality=75" alt="後生學子田調屏東平原水文化 成果展六堆登場"></div><p align="center"><em>後生學子田調屏東平原水文化 成果展六堆登場</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-10-896199365-1133492902645568-9206467748738728482-n.webp&q=75" alt="屏東內埔母親河畔走讀闖關 龍頸溪串起客庄百年風華"></div><p align="center"><em>屏東內埔母親河畔走讀闖關 龍頸溪串起客庄百年風華</em></p>
 
@@ -5254,7 +5072,7 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-11-file-1794362737-e1794392591337.webp&q=75" alt="屏東六堆可可進軍連鎖通路 新品「香甜可可歐蕾」300門市上市"></div><p align="center"><em>屏東六堆可可進軍連鎖通路 新品「香甜可可歐蕾」300門市上市</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-2026-12-1-1-0.webp&q=75" alt="酒釀龍蝦、柿餅鵝湯上桌！煙波滿月樓頂級客家菜 12/1 開吃"></div><p align="center"><em>酒釀龍蝦、柿餅鵝湯上桌！煙波滿月樓頂級客家菜 12/1 開吃</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-26-2026-12-1-1-0.webp?w=800&ssl=1&quality=70" alt="酒釀龍蝦、柿餅鵝湯上桌！煙波滿月樓頂級客家菜 12/1 開吃"></div><p align="center"><em>酒釀龍蝦、柿餅鵝湯上桌！煙波滿月樓頂級客家菜 12/1 開吃</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-06-0.webp&q=75" alt="旅展客家館藏小農故事 南投青農靠「人工授粉」種出奇特木鱉果"></div><p align="center"><em>旅展客家館藏小農故事 南投青農靠「人工授粉」種出奇特木鱉果</em></p>
 
@@ -5265,6 +5083,188 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 標籤：丘瑞平、內埔、培根、客家話、客庄美食、屏東、屏東美食、廣東、手工、新住民
 
 > 原文出處：[從異鄉到家鄉　屏東內埔「阿萍早餐店」屹立三十年的用心美味](https://hakkanews.tw/2026/10/20/307180/)｜授權：版權屬客家公共傳播基金會及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 吃喝台三線／香Ｑ滑！跨國客家菜系經典「算盤子」
+
+*2023-10-20 10:39｜客新聞*
+
+文／梁芸齊 坐落於新竹縣峨眉鄉的悅鄉田園，沿著台三線拐進赤柯山農路即可抵達，能在此邊遠眺新竹五峰山，邊吃著全系列的苦茶油料理。悅鄉田園創辦人黃守仁為人好客、風趣，就連主廚葉曼青也是朋友帶來用餐後才認識的，因理念契合，三不五時會來餐廳調整菜餚的風味、指導菜色。後來2位討論後，將經典料理調整成現代口味的《算盤子》，並融入這...
+
+![](https://i3.wp.com/gcs.hakkanews.tw/2023/10/%E5%AE%A2%E5%B0%81%E9%9D%A2_%E5%90%83%E5%96%9D%E5%8F%B0%E4%B8%89%E7%B7%9A_%E7%AE%97%E7%9B%A4%E5%AD%90-jpg.webp?w=800&ssl=1&quality=75)
+
+坐落於新竹縣峨眉鄉的悅鄉田園，沿著台三線拐進赤柯山農路即可抵達，能在此邊遠眺新竹五峰山，邊吃著全系列的苦茶油料理。悅鄉田園創辦人黃守仁為人好客、風趣，就連主廚葉曼青也是朋友帶來用餐後才認識的，因理念契合，三不五時會來餐廳調整菜餚的風味、指導菜色。後來2位討論後，將經典料理調整成現代口味的《算盤子》，並融入這次浪漫台三線藝術季的實驗廚房菜單裡。
+
+葉曼青將檳榔芯芋頭切片蒸熟、壓成泥後，加上少量的地瓜粉，再揉成小球狀捏扁煮熟，最後用煮客家湯圓的配料乾炒即成《算盤子》。這道料理取其形如算盤上面的珠子為名，在台灣的客家庄並不常見，反倒屬於東南亞國家的客家菜系的經典。但在葉曼青的味蕾記憶中，卻是兒時就品嘗過的料理。
+
+雖然葉曼青的母親是雲南人、父親是山東人，但自小跟著是客家人，亦是醫生的姨丈在新竹縣新埔鎮長大，姨丈經常帶她吃許多酒家菜與客家菜。葉曼青表示，當時的「酒家」指高級飯店，亦是文人雅士聚會的場所，嘗試多元料理的兒時經驗，也培養出她對於味覺的敏銳度，以及勇於將客家菜與現代飲食習慣結合，去改良客家菜「鹹、油、香」的傳統印象中。
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2023/10/%E7%AE%97%E7%9B%A4%E5%AD%90%E9%80%99%E9%81%93%E6%96%99%E7%90%86%E6%98%AF%E4%BB%A5%E8%8A%8B%E9%A0%AD%E6%90%93%E6%88%90%E7%9A%84%E7%90%83%E7%8B%80%E5%BD%A2%E5%A6%82%E7%AE%97%E7%9B%A4%E4%B8%8A%E7%9A%84%E5%AD%90%E6%89%80%E5%91%BD%E5%90%8D%E7%9A%84%E3%80%82%E9%B4%BB%E6%A2%85%E6%96%87%E5%89%B5%E5%BF%97%E6%A5%AD%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E6%8F%90%E4%BE%9B-jpg.webp?w=800&ssl=1&quality=75" alt="《算盤子》這道料理是以芋頭搓成的球狀形如算盤上的子所命名的。鴻梅文創志業股份有限公司提供"></div><p align="center"><em>《算盤子》這道料理是以芋頭搓成的球狀形如算盤上的子所命名的。鴻梅文創志業股份有限公司提供</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2023/10/%E8%80%81%E9%97%86%E9%BB%83%E5%AE%88%E4%BB%81%E8%88%87%E4%BE%86%E7%94%A8%E9%A4%90%E7%9A%84%E8%91%89%E6%9B%BC%E9%9D%92%EF%BC%8C%E7%90%86%E5%BF%B5%E5%A5%91%E5%90%88%EF%BC%8C%E6%88%90%E7%82%BA%E5%BE%8C%E7%BA%8C%E9%96%8B%E7%99%BC%E6%96%99%E7%90%86%E7%9A%84%E5%A5%BD%E5%A4%A5%E4%BC%B4%E3%80%82%E9%B4%BB%E6%A2%85%E6%96%87%E5%89%B5%E5%BF%97%E6%A5%AD%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E6%8F%90%E4%BE%9B-jpg.webp?w=800&ssl=1&quality=75" alt="老闆黃守仁與來用餐的葉曼青，理念契合，成為後續開發料理的好夥伴。鴻梅文創志業股份有限公司提供"></div><p align="center"><em>老闆黃守仁與來用餐的葉曼青，理念契合，成為後續開發料理的好夥伴。鴻梅文創志業股份有限公司提供</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2023/10/%E9%80%8F%E9%81%8E%E5%BA%97%E5%85%A7%E7%9A%84%E7%AA%97%E6%88%B6%E5%BE%80%E5%A4%96%E6%9C%9B%E5%8E%BB%E6%98%AF%E4%B8%80%E7%89%87%E8%8D%89%E5%9C%B0%E3%80%82%E9%B4%BB%E6%A2%85%E6%96%87%E5%89%B5%E5%BF%97%E6%A5%AD%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E6%8F%90%E4%BE%9B-jpg.webp?w=800&ssl=1&quality=75" alt="透過店內的窗戶往外望去是一片草地。鴻梅文創志業股份有限公司提供"></div><p align="center"><em>透過店內的窗戶往外望去是一片草地。鴻梅文創志業股份有限公司提供</em></p>
+
+「料理其實是一個方程式接一個方程式，解開就不難了。」葉曼青充滿自信地說。她強調客家菜的「香、滑順」，才有了這道養身的《算盤子》。現在她也運用冷鏈技術製作半成品，協助社區做老人共餐的料理。
+
+而黃守仁則自幼稚園就離開峨眉在城市長大，每逢寒暑假回來玩、探望長輩。當年的台灣積極從美國引進相關技術，來扶植半導體產業，科學園區跟著興起，他也進入相關產業工作直到退休。現在的他笑說自己是：「中年返鄉」。接著他面改嚴肅地表示，在退休前回來看到老家長滿芒草、雜木，深刻感受到四下無人的淒涼感，讓他追憶起以前種滿東方美人茶、柑橘、香蕉的昔日農田。
+
+黃守仁有感於農村環境的改變，於是號召居民，成立協會、申請計畫。從硬體環境的開始改善，就會在每周五晚上的社區聚會，討論社區發展、環境保育等議題。持續約半年後，就發生震驚當時社會的「地溝油事件」，大眾也在那之後開始對食品安全議題開始重視。因此他帶領社區種植茶樹，籌畫成立產銷班，在茶樹產量穩定後，更順勢募集資金，蓋茶油工坊、自產自銷。從悅鄉田園餐廳開發多道美味的苦茶油料理，能看見客家風味的轉型，並見證台三線農村的經濟，具備著重整與蛻變的創造潛力。
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2023/10/%E8%91%89%E6%9B%BC%E9%9D%92%E6%AD%A3%E5%9C%A8%E6%BA%96%E5%82%99%E9%A4%90%E9%BB%9E%E3%80%82%E9%B4%BB%E6%A2%85%E6%96%87%E5%89%B5%E5%BF%97%E6%A5%AD%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E6%8F%90%E4%BE%9B-jpg.webp?w=800&ssl=1&quality=75" alt="葉曼青正在準備餐點。鴻梅文創志業股份有限公司提供"></div><p align="center"><em>葉曼青正在準備餐點。鴻梅文創志業股份有限公司提供</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2023/10/%E6%96%9C%E5%9D%A1%E5%BE%80%E4%B8%8A%E5%8D%B3%E5%8F%AF%E8%A6%8B%E6%82%85%E9%84%89%E7%94%B0%E5%9C%92%E5%8F%8A%E8%8C%B6%E6%B2%B9%E5%B7%A5%E5%9D%8A%E6%97%81%E7%9A%84%E8%8D%89%E5%9C%B0%E3%80%82%E9%B4%BB%E6%A2%85%E6%96%87%E5%89%B5%E5%BF%97%E6%A5%AD%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E6%8F%90%E4%BE%9B.jpg?w=800&ssl=1&quality=70" alt="斜坡往上即可見悅鄉田園及茶油工坊旁的草地。鴻梅文創志業股份有限公司提供"></div><p align="center"><em>斜坡往上即可見悅鄉田園及茶油工坊旁的草地。鴻梅文創志業股份有限公司提供</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-1.webp&q=75" alt="芎林農會玩客語諧音！推「食檬柑夏」等2款冰棒 週末開逛農產市集"></div><p align="center"><em>芎林農會玩客語諧音！推「食檬柑夏」等2款冰棒 週末開逛農產市集</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-02-582918238-1272849958194158-2294045176482830785-n.webp&q=75" alt="近1.4萬跑友齊聚風城 2026新竹城市馬拉松週日登場"></div><p align="center"><em>近1.4萬跑友齊聚風城 2026新竹城市馬拉松週日登場</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-file-1796113133.webp&q=75" alt="竹縣東興圳光藝節12/5登場 9光影藝術裝置水光交織"></div><p align="center"><em>竹縣東興圳光藝節12/5登場 9光影藝術裝置水光交織</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-01-c6d1ba2a-d4bd-4dad-ac69-0af45f9e167b.webp?w=800&ssl=1&quality=75" alt="新竹縣推4場客家藝文展演 客家方口獅、花鼓等週末接力登場"></div><p align="center"><em>新竹縣推4場客家藝文展演 客家方口獅、花鼓等週末接力登場</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-26-2026-12-1-1-0.webp?w=800&ssl=1&quality=70" alt="酒釀龍蝦、柿餅鵝湯上桌！煙波滿月樓頂級客家菜 12/1 開吃"></div><p align="center"><em>酒釀龍蝦、柿餅鵝湯上桌！煙波滿月樓頂級客家菜 12/1 開吃</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-25-1-2.webp&q=75" alt="客委會補助4.6億！造價6.1億竹東大禾埕揭牌 建築師：最好的Live House"></div><p align="center"><em>客委會補助4.6億！造價6.1億竹東大禾埕揭牌 建築師：最好的Live House</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-25-81-1.webp&q=75" alt="台鐵12/29起微調81列次時刻 新竹六家站班次配合轉乘高鐵"></div><p align="center"><em>台鐵12/29起微調81列次時刻 新竹六家站班次配合轉乘高鐵</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-24-2026-1.webp&q=75" alt="楊國鑫／樵坪：芎林廣福宮前的薪柴市集與生活記憶"></div><p align="center"><em>楊國鑫／樵坪：芎林廣福宮前的薪柴市集與生活記憶</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-23-1-2.webp&q=75" alt="溪南客家新地標！竹東客家文化大禾埕11/25辦招商說明會"></div><p align="center"><em>溪南客家新地標！竹東客家文化大禾埕11/25辦招商說明會</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-23-20262026-1-0.webp&q=75" alt="2026吳濁流文學獎名單出爐！賴嘉騏〈半秒〉、〈心臼話〉成雙料得主"></div><p align="center"><em>2026吳濁流文學獎名單出爐！賴嘉騏〈半秒〉、〈心臼話〉成雙料得主</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-19-1-4.webp&q=75" alt="新竹縣政見發表 徐欣瑩拋從出生到安老、鄭朝方談複製竹北經驗"></div><p align="center"><em>新竹縣政見發表 徐欣瑩拋從出生到安老、鄭朝方談複製竹北經驗</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2024/10/hakkanews.tw-2024-10-16_19-01-26_997399.jpg?w=800&ssl=1&quality=65" alt="客家藝文耀眼世界 浪漫台三線藝術季奪美國繆思設計白金獎"></div><p align="center"><em>客家藝文耀眼世界 浪漫台三線藝術季奪美國繆思設計白金獎</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2024/05/hakkanews.tw-2024-05-06_10-28-32_713672.jpg?w=800&ssl=1&quality=50" alt="樟之細路嘉年華6月開跑 拓繪展現客庄古道紋路之美"></div><p align="center"><em>樟之細路嘉年華6月開跑 拓繪展現客庄古道紋路之美</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2023/12/DSC09240-jpg.webp?w=800&ssl=1&quality=75" alt="當慶！台三線藝術季突破框架 獲BEST100設計兩大獎"></div><p align="center"><em>當慶！台三線藝術季突破框架 獲BEST100設計兩大獎</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2023/12/%E5%AE%A2%E5%B0%81%E9%9D%A2-%E5%85%AC%E6%B0%91%E5%8F%83%E8%88%87%E7%BF%BB%E8%BD%89%E8%A8%AD%E8%A8%88%E7%AD%96%E5%B1%95%E6%A1%86%E6%9E%B6-jpg.webp?w=800&ssl=1&quality=75" alt="公民參與翻轉設計策展框架 浪漫台三線藝術季獲創意力100大獎"></div><p align="center"><em>公民參與翻轉設計策展框架 浪漫台三線藝術季獲創意力100大獎</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2023/11/%E5%AE%A2%E5%B0%81%E9%9D%A2_%E5%AE%A2%E5%AE%B6%E5%9C%A8%E4%BA%AC%E9%83%BD1_%E6%97%A5%E7%95%AB%E5%AE%B6%E4%B8%B9%E7%BE%BD%E5%84%AA%E5%A4%AA_1-jpg.webp?w=800&ssl=1&quality=70" alt="客家在京都3／日畫家丹羽優太描繪「焗腦」淺山生活 連結人與自然的共存"></div><p align="center"><em>客家在京都3／日畫家丹羽優太描繪「焗腦」淺山生活 連結人與自然的共存</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2023/11/%E5%AE%A2%E5%B0%81%E9%9D%A2_%E5%AE%A2%E5%AE%B6%E5%9C%A8%E4%BA%AC%E9%83%BD2_%E8%87%BA%E7%81%A3%E8%97%9D%E8%A1%93%E5%AE%B6_1-jpg.webp?w=800&ssl=1&quality=70" alt="客家在京都2／日式台味融入日本禪園 臺灣藝術家觸動藝術辯證"></div><p align="center"><em>客家在京都2／日式台味融入日本禪園 臺灣藝術家觸動藝術辯證</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2023/10/%E5%AE%A2%E5%B0%81%E9%9D%A2_%E5%90%83%E5%96%9D%E5%8F%B0%E4%B8%89%E7%B7%9A_%E4%BB%99%E8%8D%89%E9%9B%9E%E6%B9%AF%E9%A3%AF_1-jpg.webp?w=800&ssl=1&quality=75" alt="吃喝台三線／一碗暖胃又暖心的燉仙草雞湯飯"></div><p align="center"><em>吃喝台三線／一碗暖胃又暖心的燉仙草雞湯飯</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2023/10/%E5%AE%A2%E5%B0%81%E9%9D%A2_%E5%90%83%E5%96%9D%E5%8F%B0%E4%B8%89%E7%B7%9A_%E7%BE%A9%E5%BC%8F%E7%83%98%E8%9B%8B_1-jpg.webp?w=800&ssl=1&quality=75" alt="吃喝台三線／「爸爸牌」菜脯做義式烘蛋 征服義大利人味蕾的客家菜"></div><p align="center"><em>吃喝台三線／「爸爸牌」菜脯做義式烘蛋 征服義大利人味蕾的客家菜</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2023/10/%E5%AE%A2%E5%B0%81%E9%9D%A2_%E5%90%83%E5%96%9D%E5%8F%B0%E4%B8%89%E7%B7%9A_%E5%9B%9E%E5%91%B3%E9%AD%9A_1-1.jpg?w=800&ssl=1&quality=75" alt="吃喝台三線／吃不到骨頭的「回味魚」 用辦桌延續山溪間的客家味"></div><p align="center"><em>吃喝台三線／吃不到骨頭的「回味魚」 用辦桌延續山溪間的客家味</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2023/09/%E5%AE%A2%E5%B0%81%E9%9D%A2-%E8%97%9D%E8%A1%93%E5%AD%A3%E7%99%BB%E9%99%B8%E6%97%A5%E6%9C%ACTAIWAN-PLUS.jpg?w=800&ssl=1&quality=70" alt="藝術季登陸日本TAIWAN PLUS 梅干客家小炒、飯糰擄獲日本人的心"></div><p align="center"><em>藝術季登陸日本TAIWAN PLUS 梅干客家小炒、飯糰擄獲日本人的心</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2023/08/DSC08073-jpg.webp?w=800&ssl=1&quality=75" alt="浪漫台三線藝術季閉幕不結束 藝術扎根客庄成為生活風格"></div><p align="center"><em>浪漫台三線藝術季閉幕不結束 藝術扎根客庄成為生活風格</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2023/08/2025-08-12-2025-08-12-44926.webp?w=800&ssl=1&quality=75" alt="吃喝台三線／「晌午粄食」傳承阿婆好手藝 粄食搭蜂巢蜜碰出新味緒"></div><p align="center"><em>吃喝台三線／「晌午粄食」傳承阿婆好手藝 粄食搭蜂巢蜜碰出新味緒</em></p>
+
+標籤：實驗廚房、峨嵋、悅鄉田園、新竹、檳榔芯芋、算盤子、苦茶油、葉曼青、藝術季廚房、飲食實驗計畫
+
+> 原文出處：[吃喝台三線／香Ｑ滑！跨國客家菜系經典「算盤子」](https://hakkanews.tw/2023/10/20/87433/)｜授權：版權屬客家公共傳播基金會及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 客家粽隊／端午吃什麼粽？米粽、粄粽、鹼粽風味特色一次看
+
+*2024-06-07 15:29｜更新：2026-06-03 14:27｜生活中心*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F06%2Fhakkanews.tw-2024-06-07_14-44-28_854086-jpg.webp&q=75)
+
+【特約記者王湘仁／桃園報導】端午佳節前夕，許多家庭動起來採買或是包粽子，龍潭客庄經營超過20年的客家米食專賣店負責人葉群芳指出，客家人在端午節最常包的粽子，不外乎就是米粽、粄粽和鹼粽3種，這3種粽子風味和特色各有不同：客家米粽在糯米的烹煮方法上有兩種，但都是講究粒粒分明；粄粽是由粄的外皮包裹配料，再包入粽葉。對客家人而言，米粽和粄粽都會包入靈魂配料「菜脯」；鹼粽則是由糯米和鹼油攪拌後，包入粽葉並水煮，有不包餡沾糖吃的原味，還有加入蜜紅豆等的變化口味。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F06%2Fhakkanews.tw-2024-06-07_15-21-30_101235-jpg.webp&q=75" alt="客家人在端午節最常包的粽子，不外乎就是米粽、粄粽和鹼粽3種。圖為米粽。朱愷元攝"></div><p align="center"><em>客家人在端午節最常包的粽子，不外乎就是米粽、粄粽和鹼粽3種。圖為米粽。朱愷元攝</em></p>
+
+每年這個時候網路上戰南北粽哪個比較好吃？已快變成一項習俗，但你知道客家人的米粽（四縣腔：miˋ zung，又稱糯飯粽「no fan zung」、鹹粽「hamˇzung」）對糯米烹煮方式也不太一樣嗎？
+
+第一種做法是類似油飯的做法，要先炒配料，客家經典的配料有菜脯、紅蔥頭、豬肉、香菇、蝦仁等爆香備用，糯米浸泡2至3小時攪拌，糯米飯若能用飯甑（四縣腔：fan zen，木製飯桶）來蒸，還會多一個香氣。糯米與配料攪拌完成後，用粽葉包裹起來，最後再蒸約30分鐘，客家米粽就大功告成。
+
+第二種做法同樣先把配料爆香後裝起來備用，接著把浸泡好的生米加入炒鍋中，並放入適量的清水，適度的拌炒讓糯米吸飽水份，把香料的美味帶入粽子裡面。糯米炒至七、八分熟，水份收乾後，便可以把糯米飯和香料依適當的比例包入粽葉中，再用粽索（四縣腔：zung sogˋ，粽繩）綁起來。可以用水煮或是蒸煮，兩者的差別在於水煮的速度會比用蒸的快一些，但用蒸的粽子比較不會軟爛，也比較能保存久一些。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F06%2Fhakkanews.tw-2024-06-07_15-26-38_611747.jpg&q=75" alt="米粽有不同做法，但同樣講求粒粒分明。洪俊傑攝"></div><p align="center"><em>米粽有不同做法，但同樣講求粒粒分明。洪俊傑攝</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F06%2Fhakkanews.tw-2024-06-07_15-26-43_908457.jpg&q=75" alt="米粽可用水煮或是蒸煮，水煮的速度比較快，但粽子用蒸的比較不會軟爛，也較能保存。洪俊傑攝"></div><p align="center"><em>米粽可用水煮或是蒸煮，水煮的速度比較快，但粽子用蒸的比較不會軟爛，也較能保存。洪俊傑攝</em></p>
+
+鹼粽，客語稱為焿粽（四縣腔：giˊ zung），吃起來口感Q彈，外觀呈現半透明，製作過程以糯米加上焿油（四縣腔：giˊ iuˇ，鹼油）攪拌，以粽葉包裹綁上粽繩之後，滾水烹煮4小時。傳統的鹼粽不加任何配料，煮好放涼後，可以放入冰箱冰鎮，再沾砂糖、黑糖或是蜂蜜等沾料品嘗。後也有加入蜜紅豆的口味，紅豆的香甜味搭配下，不用另外沾料就能夠享受軟Q好吃的鹼粽。
+
+多年打粄經驗的粄食師傅葉群芳說，鹼粽看似材料簡單，但卻是最不容易包的，因為糯米在水煮的時候會膨脹，所以粽葉裡面需要預留適當的空間，水煮的時候粽體才不會漏出來，也因為要預留空間，摺粽葉、包粽子有技巧，粽繩也不宜綁太緊。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F06%2Fhakkanews.tw-2024-06-07_15-20-59_782276-jpg.webp&q=75" alt="晶瑩剔透的鹼粽，備料容易，但包起來卻相當講究技巧。朱愷元攝"></div><p align="center"><em>晶瑩剔透的鹼粽，備料容易，但包起來卻相當講究技巧。朱愷元攝</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F06%2Fhakkanews.tw-2024-06-07_15-21-07_494368-jpg.webp&q=75" alt="鹼粽也可以包入紅豆等餡料增加風味。朱愷元攝"></div><p align="center"><em>鹼粽也可以包入紅豆等餡料增加風味。朱愷元攝</em></p>
+
+南粽、北粽哪種好吃，每年端午節網路總是掀起論戰。其實，大家忽略的板粽絕對有資格雄霸一方。粄粽和北部粽的粒粒分明，以及南部粽的軟嫩不同，粄的Q彈外皮配上好吃且香氣十足配料，加上粽葉香氣，一次滿足吃粄和吃粽的雙重享受。
+
+葉群芳師傅表示，粄粽相當費工的，從泡米、磨米、煮熟粄團、攪拌、炒配料，再到把粄包入粽葉，最後蒸熟、整好，工序繁多。此外，粽葉的清洗讓人相當容易忽略，若挑選粄粽的時，粽葉比較乾硬，就要懷疑粽葉是否有清洗，必須特別小心。
+
+粽葉的部分，不論哪一種粽子，都可以使用月桃葉、竹葉或是竹殼。採買時要留意粽葉顏色是否自然，要有天然粽葉香氣者，而非顏色過於鮮綠。一般粽葉可以合法使用添加物亞硫酸鹽類避免粽葉變色，但若添加過量可能會導致二氧化硫殘留。若有殘留疑慮，包粽子前記得將粽葉泡水、以刷子刷洗，再用滾水煮過，可以有效減少可能的二氧化硫殘留。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F06%2Fhakkanews.tw-2024-06-07_15-21-20_339114-jpg.webp&q=75" alt="粄粽是最富客家特色的粽子。朱愷元攝"></div><p align="center"><em>粄粽是最富客家特色的粽子。朱愷元攝</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F06%2Fhakkanews.tw-2024-06-07_15-21-14_307766-jpg.webp&q=75" alt="粄粽是最富客家特色的粽子。朱愷元攝"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F06%2Fhakkanews.tw-2024-06-07_11-56-58_870685-jpg.webp&q=75" alt="粄粽前置作業，將蓬萊米和糯米磨成汁。宋佩遙攝"></div><p align="center"><em>粄粽前置作業，將蓬萊米和糯米磨成汁。宋佩遙攝</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F06%2Fhakkanews.tw-2024-06-07_11-58-29_247924-jpg.webp&q=75" alt="把炒好的配料包入粄團之中。宋佩遙攝"></div><p align="center"><em>把炒好的配料包入粄團之中。宋佩遙攝</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F06%2Fhakkanews.tw-2024-06-07_11-58-23_748401-jpg.webp&q=75" alt="將餡料包入粄團內。宋佩遙攝"></div><p align="center"><em>將餡料包入粄團內。宋佩遙攝</em></p>
+
+看更多《客新聞》： https://hakkanews.tw/
+
+客家粽隊／25元超便宜 苗栗看守所用油蔥酥、菜脯打敗珍奇異「粽」
+
+客家粽隊／淡綠色的素粽、淋甜油蔥醬的南部粽？揭密崙背詔安客獨有「餡粽」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-2.webp&q=65" alt="全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠"></div><p align="center"><em>全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-27-2.webp&q=75" alt="27位客家後生海外實習 芎林青年蹲點馬來西亞「開發網路遊戲」"></div><p align="center"><em>27位客家後生海外實習 芎林青年蹲點馬來西亞「開發網路遊戲」</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2026-11.webp&q=75" alt="彰化永靖謝平安12/12封街登場 千人搓湯圓、《超級夜總會》陪過節"></div><p align="center"><em>彰化永靖謝平安12/12封街登場 千人搓湯圓、《超級夜總會》陪過節</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-2026-1.webp&q=75" alt="立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧"></div><p align="center"><em>立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-27-1-2.webp&q=75" alt="台東選戰倒數！吳秀華感性告白選民 陳瑩感謝蔡英文、沈伯洋相挺"></div><p align="center"><em>台東選戰倒數！吳秀華感性告白選民 陳瑩感謝蔡英文、沈伯洋相挺</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-25-1-6.webp&q=75" alt="桃園最終戰！黃世杰26日中壢造勢 張善政27日觀音晚會"></div><p align="center"><em>桃園最終戰！黃世杰26日中壢造勢 張善政27日觀音晚會</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-28-05012026-e1795602509141.webp&q=75" alt="「說自家的故事」音樂會12/20台北開唱 金曲歌后米莎、邱淑蟬獻聲演出"></div><p align="center"><em>「說自家的故事」音樂會12/20台北開唱 金曲歌后米莎、邱淑蟬獻聲演出</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-25-2026-19576028-2000-1.webp&q=75" alt="選舉人數出爐 1957萬6028人可投縣市長、公投投票權人破2000萬"></div><p align="center"><em>選舉人數出爐 1957萬6028人可投縣市長、公投投票權人破2000萬</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-23-1-10.webp&q=75" alt="陳欽生、張七郎、鍾浩東人物繪本問世 古秀妃：盼孩子們認識歷史"></div><p align="center"><em>陳欽生、張七郎、鍾浩東人物繪本問世 古秀妃：盼孩子們認識歷史</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-23-1-2.webp&q=75" alt="溪南客家新地標！竹東客家文化大禾埕11/25辦招商說明會"></div><p align="center"><em>溪南客家新地標！竹東客家文化大禾埕11/25辦招商說明會</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F06%2F2026-06-19-1781862333237.webp&q=75" alt="客家粽隊／頭份蘆竹湳「松阪肉粽」 紅燒干貝絲入餡吃出山海客家味"></div><p align="center"><em>客家粽隊／頭份蘆竹湳「松阪肉粽」 紅燒干貝絲入餡吃出山海客家味</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F06%2F2026-06-16-11.webp&q=75" alt="客家粽隊／北埔經典客家粽 傳承竹東軟橋阿婆好味道"></div><p align="center"><em>客家粽隊／北埔經典客家粽 傳承竹東軟橋阿婆好味道</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F05%2F2025-05-22-1-4.webp&q=75" alt="南北粽到客家粽 桃園市場人氣名粽推薦一次看"></div><p align="center"><em>南北粽到客家粽 桃園市場人氣名粽推薦一次看</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F06%2F2026-06-12-1-12.webp&q=75" alt="客家粽隊／邱寶郎家傳北部粽秘訣大公開 傳承媽媽手藝「只包5種料」"></div><p align="center"><em>客家粽隊／邱寶郎家傳北部粽秘訣大公開 傳承媽媽手藝「只包5種料」</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F06%2F2026-06-12-3d1.webp&q=75" alt="客家粽隊／北部粽是「3D立體油飯」？邱寶郎「北蒸南煮」大解析"></div><p align="center"><em>客家粽隊／北部粽是「3D立體油飯」？邱寶郎「北蒸南煮」大解析</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F06%2F2026-06-09-70zh-q.webp&q=75" alt="客家粽隊／70年老店萬巒豬腳包進客家粽 膠質、Q彈一次滿足"></div><p align="center"><em>客家粽隊／70年老店萬巒豬腳包進客家粽 膠質、Q彈一次滿足</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F06%2F2026-06-09-11.webp&q=75" alt="客家粽隊／吃粽好胖？型男主廚邱寶郎教你3招減負擔"></div><p align="center"><em>客家粽隊／吃粽好胖？型男主廚邱寶郎教你3招減負擔</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F06%2F2026-06-08-1.webp&q=75" alt="客家粽隊／三義鹹豬肉月桃粽套餐 大啖干貝、鹹蛋黃幸福滋味"></div><p align="center"><em>客家粽隊／三義鹹豬肉月桃粽套餐 大啖干貝、鹹蛋黃幸福滋味</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F06%2F2026-06-03-1-18.webp&q=75" alt="客家粽隊／苗栗看守所30元肉粽爆單 珍珠菜脯搭獨門香料熱銷7萬顆"></div><p align="center"><em>客家粽隊／苗栗看守所30元肉粽爆單 珍珠菜脯搭獨門香料熱銷7萬顆</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F06%2F2026-06-01-1-14.webp&q=75" alt="客家粽隊／深坑名店用豬油、蝦米爆香 經典客家粽60元吃得到"></div><p align="center"><em>客家粽隊／深坑名店用豬油、蝦米爆香 經典客家粽60元吃得到</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F06%2F2026-06-01-1-15.webp&q=75" alt="客家粽隊／黃金米包進雲林味 西螺農會肉粽40分鐘完售15萬顆"></div><p align="center"><em>客家粽隊／黃金米包進雲林味 西螺農會肉粽40分鐘完售15萬顆</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F05%2F2026-05-29-1-18.webp&q=75" alt="端午節包粽 在地糯米、國產香菇搭現採花生最對味"></div><p align="center"><em>端午節包粽 在地糯米、國產香菇搭現採花生最對味</em></p>
+
+標籤：五月節、客家、端午節、米粽、粄粽、鹼粽
+
+> 原文出處：[客家粽隊／端午吃什麼粽？米粽、粄粽、鹼粽風味特色一次看](https://hakkanews.tw/2024/06/07/122507/)｜授權：版權屬客家公共傳播基金會及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -6160,7 +6160,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-592343818-1174424794885108-3885639077690323458-n.webp&q=75" alt="桃園富岡鐵道藝術生活節 百年伯公廟中廟、楊梅仙草花田一日遊"></div><p align="center"><em>桃園富岡鐵道藝術生活節 百年伯公廟中廟、楊梅仙草花田一日遊</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-c6d1ba2a-d4bd-4dad-ac69-0af45f9e167b.webp&q=75" alt="新竹縣推4場客家藝文展演 客家方口獅、花鼓等週末接力登場"></div><p align="center"><em>新竹縣推4場客家藝文展演 客家方口獅、花鼓等週末接力登場</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-01-c6d1ba2a-d4bd-4dad-ac69-0af45f9e167b.webp?w=800&ssl=1&quality=75" alt="新竹縣推4場客家藝文展演 客家方口獅、花鼓等週末接力登場"></div><p align="center"><em>新竹縣推4場客家藝文展演 客家方口獅、花鼓等週末接力登場</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-file-1796023432.webp&q=75" alt="竹市推2兒童客語繪本 融入東門城與新竹機場客人城促母語扎根"></div><p align="center"><em>竹市推2兒童客語繪本 融入東門城與新竹機場客人城促母語扎根</em></p>
 
@@ -6526,7 +6526,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-fb.webp&q=75" alt="搶救腦中風就打119！醫師：觀望、自駕送醫都是NG行為"></div><p align="center"><em>搶救腦中風就打119！醫師：觀望、自駕送醫都是NG行為</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-c6d1ba2a-d4bd-4dad-ac69-0af45f9e167b.webp&q=75" alt="新竹縣推4場客家藝文展演 客家方口獅、花鼓等週末接力登場"></div><p align="center"><em>新竹縣推4場客家藝文展演 客家方口獅、花鼓等週末接力登場</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-01-c6d1ba2a-d4bd-4dad-ac69-0af45f9e167b.webp?w=800&ssl=1&quality=75" alt="新竹縣推4場客家藝文展演 客家方口獅、花鼓等週末接力登場"></div><p align="center"><em>新竹縣推4場客家藝文展演 客家方口獅、花鼓等週末接力登場</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-27-2026-1.webp&q=75" alt="超強聖嬰發威到明年春！台灣冬季偏濕暖、慎防極端天氣"></div><p align="center"><em>超強聖嬰發威到明年春！台灣冬季偏濕暖、慎防極端天氣</em></p>
 
@@ -7374,7 +7374,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-04-3-1.webp&q=75" alt="民眾分享老公煮菜時，小孩會把紅蘿蔔偷拿去吃。朱愷元攝"></div><p align="center"><em>民眾分享老公煮菜時，小孩會把紅蘿蔔偷拿去吃。朱愷元攝</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-1-2.webp&q=75" alt="高鐵明迎超尖峰人潮 南港、台北、板橋自由座將管制進站"></div><p align="center"><em>高鐵明迎超尖峰人潮 南港、台北、板橋自由座將管制進站</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-26-1-2.webp?w=800&ssl=1&quality=75" alt="高鐵明迎超尖峰人潮 南港、台北、板橋自由座將管制進站"></div><p align="center"><em>高鐵明迎超尖峰人潮 南港、台北、板橋自由座將管制進站</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-20-yt.webp&q=75" alt="不要怕說出來／天賦決定上限？努力才是關鍵？國體大學生說法大不同！"></div><p align="center"><em>不要怕說出來／天賦決定上限？努力才是關鍵？國體大學生說法大不同！</em></p>
 
@@ -7776,11 +7776,11 @@ Pokémon GO Tour明年重返高雄 異色毒貝比初登場
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-file-1796113133.webp&q=75" alt="竹縣東興圳光藝節12/5登場 9光影藝術裝置水光交織"></div><p align="center"><em>竹縣東興圳光藝節12/5登場 9光影藝術裝置水光交織</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-c6d1ba2a-d4bd-4dad-ac69-0af45f9e167b.webp&q=75" alt="新竹縣推4場客家藝文展演 客家方口獅、花鼓等週末接力登場"></div><p align="center"><em>新竹縣推4場客家藝文展演 客家方口獅、花鼓等週末接力登場</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-01-c6d1ba2a-d4bd-4dad-ac69-0af45f9e167b.webp?w=800&ssl=1&quality=75" alt="新竹縣推4場客家藝文展演 客家方口獅、花鼓等週末接力登場"></div><p align="center"><em>新竹縣推4場客家藝文展演 客家方口獅、花鼓等週末接力登場</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-file-1796023432.webp&q=75" alt="竹市推2兒童客語繪本 融入東門城與新竹機場客人城促母語扎根"></div><p align="center"><em>竹市推2兒童客語繪本 融入東門城與新竹機場客人城促母語扎根</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-2026-12-1-1-0.webp&q=75" alt="酒釀龍蝦、柿餅鵝湯上桌！煙波滿月樓頂級客家菜 12/1 開吃"></div><p align="center"><em>酒釀龍蝦、柿餅鵝湯上桌！煙波滿月樓頂級客家菜 12/1 開吃</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-26-2026-12-1-1-0.webp?w=800&ssl=1&quality=70" alt="酒釀龍蝦、柿餅鵝湯上桌！煙波滿月樓頂級客家菜 12/1 開吃"></div><p align="center"><em>酒釀龍蝦、柿餅鵝湯上桌！煙波滿月樓頂級客家菜 12/1 開吃</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-25-1-2.webp&q=75" alt="客委會補助4.6億！造價6.1億竹東大禾埕揭牌 建築師：最好的Live House"></div><p align="center"><em>客委會補助4.6億！造價6.1億竹東大禾埕揭牌 建築師：最好的Live House</em></p>
 
@@ -8056,7 +8056,7 @@ Pokémon GO Tour明年重返高雄 異色毒貝比初登場
 
 *2026-11-26 16:19｜更新：2026-11-26 16:19｜蔡依璇*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-2026-12-1-1-0.webp&q=75)
+![](https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-26-2026-12-1-1-0.webp?w=800&ssl=1&quality=70)
 
 【蔡依璇／綜合報導】煙波集團旗下頂級客家料理「滿月樓」將於12月1日推出冬季限定套餐「季藏獨饗宴・冬」，端出九降風烏魚子、手工冬筍餛飩、紅糟雞、胡椒客家臘肉及擂茶燒仙草等菜色。本季菜單由行政主廚蔡瑞郎操刀設計，並攜手國立陽明交通大學客家文化學院進行田調，從釀造、米食到山海食材呈現客家人順應節氣及歲末圍爐的飲食智慧。套餐每位3280元、另加10%服務費。
 
@@ -8110,7 +8110,7 @@ Pokémon GO Tour明年重返高雄 異色毒貝比初登場
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-23-20262026-1-0.webp&q=75" alt="2026吳濁流文學獎名單出爐！賴嘉騏〈半秒〉、〈心臼話〉成雙料得主"></div><p align="center"><em>2026吳濁流文學獎名單出爐！賴嘉騏〈半秒〉、〈心臼話〉成雙料得主</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-20-07-line-album-20261119-261119-8-0.webp&q=75" alt="台北車站變身耶誕森林 77棵耶誕樹點亮「星願奇蹟之森」"></div><p align="center"><em>台北車站變身耶誕森林 77棵耶誕樹點亮「星願奇蹟之森」</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-20-07-line-album-20261119-261119-8-0.webp?w=800&ssl=1&quality=75" alt="台北車站變身耶誕森林 77棵耶誕樹點亮「星願奇蹟之森」"></div><p align="center"><em>台北車站變身耶誕森林 77棵耶誕樹點亮「星願奇蹟之森」</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-19-1-4.webp&q=75" alt="新竹縣政見發表 徐欣瑩拋從出生到安老、鄭朝方談複製竹北經驗"></div><p align="center"><em>新竹縣政見發表 徐欣瑩拋從出生到安老、鄭朝方談複製竹北經驗</em></p>
 
@@ -8196,7 +8196,7 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-17-bts-0.webp&q=75" alt="全城紫燈！BTS開唱倒數 15萬ARMY將奔高雄朝聖"></div><p align="center"><em>全城紫燈！BTS開唱倒數 15萬ARMY將奔高雄朝聖</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-2026-12-1-1-0.webp&q=75" alt="酒釀龍蝦、柿餅鵝湯上桌！煙波滿月樓頂級客家菜 12/1 開吃"></div><p align="center"><em>酒釀龍蝦、柿餅鵝湯上桌！煙波滿月樓頂級客家菜 12/1 開吃</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-26-2026-12-1-1-0.webp?w=800&ssl=1&quality=70" alt="酒釀龍蝦、柿餅鵝湯上桌！煙波滿月樓頂級客家菜 12/1 開吃"></div><p align="center"><em>酒釀龍蝦、柿餅鵝湯上桌！煙波滿月樓頂級客家菜 12/1 開吃</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-06-0.webp&q=75" alt="旅展客家館藏小農故事 南投青農靠「人工授粉」種出奇特木鱉果"></div><p align="center"><em>旅展客家館藏小農故事 南投青農靠「人工授粉」種出奇特木鱉果</em></p>
 
@@ -8294,7 +8294,7 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-27-2.webp&q=75" alt="27位客家後生海外實習 芎林青年蹲點馬來西亞「開發網路遊戲」"></div><p align="center"><em>27位客家後生海外實習 芎林青年蹲點馬來西亞「開發網路遊戲」</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-2026-12-1-1-0.webp&q=75" alt="酒釀龍蝦、柿餅鵝湯上桌！煙波滿月樓頂級客家菜 12/1 開吃"></div><p align="center"><em>酒釀龍蝦、柿餅鵝湯上桌！煙波滿月樓頂級客家菜 12/1 開吃</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-26-2026-12-1-1-0.webp?w=800&ssl=1&quality=70" alt="酒釀龍蝦、柿餅鵝湯上桌！煙波滿月樓頂級客家菜 12/1 開吃"></div><p align="center"><em>酒釀龍蝦、柿餅鵝湯上桌！煙波滿月樓頂級客家菜 12/1 開吃</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-2026-1-1.webp&q=70" alt="南國水路尋香去：美濃早市、柴燒麻油與百年水圳慢旅"></div><p align="center"><em>南國水路尋香去：美濃早市、柴燒麻油與百年水圳慢旅</em></p>
 
@@ -8418,7 +8418,7 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-03-artpic150551-1920.webp&q=35" alt="對高岳木棧道楓紅。阿里山林業鐵路及文化資產管理處提供，黃源明攝"></div><p align="center"><em>對高岳木棧道楓紅。阿里山林業鐵路及文化資產管理處提供，黃源明攝</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-2026-12-1-1-0.webp&q=75" alt="酒釀龍蝦、柿餅鵝湯上桌！煙波滿月樓頂級客家菜 12/1 開吃"></div><p align="center"><em>酒釀龍蝦、柿餅鵝湯上桌！煙波滿月樓頂級客家菜 12/1 開吃</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-26-2026-12-1-1-0.webp?w=800&ssl=1&quality=70" alt="酒釀龍蝦、柿餅鵝湯上桌！煙波滿月樓頂級客家菜 12/1 開吃"></div><p align="center"><em>酒釀龍蝦、柿餅鵝湯上桌！煙波滿月樓頂級客家菜 12/1 開吃</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-23-2026-6bts.webp&q=75" alt="跟著愛豆吃！6間BTS高雄美食地圖：老江紅茶牛奶、銘邦港園、方師傅都上榜"></div><p align="center"><em>跟著愛豆吃！6間BTS高雄美食地圖：老江紅茶牛奶、銘邦港園、方師傅都上榜</em></p>
 
@@ -8914,9 +8914,9 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-02-file-1796178325.webp&q=75" alt="屏東盃曾紀恩全國棒球錦標賽2000人逐夢 國中、高中組12月接力迎戰"></div><p align="center"><em>屏東盃曾紀恩全國棒球錦標賽2000人逐夢 國中、高中組12月接力迎戰</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-28-1-9.webp&q=75" alt="客家幣2.0全台650店家適用 古秀妃：讓講客語的人有地方用"></div><p align="center"><em>客家幣2.0全台650店家適用 古秀妃：讓講客語的人有地方用</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-28-1-9.webp?w=800&ssl=1&quality=75" alt="客家幣2.0全台650店家適用 古秀妃：讓講客語的人有地方用"></div><p align="center"><em>客家幣2.0全台650店家適用 古秀妃：讓講客語的人有地方用</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-28-1-8.webp&q=75" alt="17萬份客家幣領取資格一次看 最高5000元、12月中陸續發放"></div><p align="center"><em>17萬份客家幣領取資格一次看 最高5000元、12月中陸續發放</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-28-1-8.webp?w=800&ssl=1&quality=75" alt="17萬份客家幣領取資格一次看 最高5000元、12月中陸續發放"></div><p align="center"><em>17萬份客家幣領取資格一次看 最高5000元、12月中陸續發放</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F06%2F2026-06-12-1-19.webp&q=75" alt="尋找客語家庭！客委會表揚報名至7/31止 每人可領千元客家幣"></div><p align="center"><em>尋找客語家庭！客委會表揚報名至7/31止 每人可領千元客家幣</em></p>
 

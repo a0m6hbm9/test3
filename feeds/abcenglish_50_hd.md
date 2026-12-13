@@ -1,3 +1,27 @@
+### Woolworths hack means slashed strawberries and 1,000km grocery run in WA
+
+*2026-12-13 21:57｜Alistair Bates, Mark Bennett, and Neve Brissenden*
+
+WA strawberry growers and pastoralists grapple with the fallout of the cyber attack that knocked Woolworths offline.
+
+標籤：Fruit Crops、Fruit Growing、Cyber Crime、Supermarkets
+
+> 原文出處：[Woolworths hack means slashed strawberries and 1,000km grocery run in WA](https://www.abc.net.au/news/2026-12-14/wa-farmers-losses-grocery-runs-woolworths-hack/107494318)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Tszyu cleared of brain damage as boxing world split on his future
+
+*2026-12-13 21:53*
+
+Tim Tszyu has been cleared of serious brain damage as the boxing world remains divided over whether Australia's fallen superstar should fight on.
+
+標籤：Boxing、Sport
+
+> 原文出處：[Tszyu cleared of brain damage as boxing world split on his future](https://www.abc.net.au/news/2026-12-14/tim-tszyu-knock-out-loss-leads-to-retirement-speculation/107495430)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### What is 'castle law' and what would it change in the NT?
 
 *2026-12-13 21:20｜James Elton*
@@ -94,15 +118,15 @@ Australia's newest boxing world champion has detailed the extent of his rough up
 
 
 ---
-### Live: ASX to edge higher after Wall Street pulls out of dive, oil prices sink on renewed peace hopes
+### Live: Woolworths flags $180 million hit to sales as cyber fallout continues
 
 *2026-12-13 20:00｜Stephen Letts*
 
-The ASX is set to follow Wall Street's lead higher after oil prices and global interest rates fall. Follow the day's events and insights from our business reporters on the ABC News live markets blog.
+Supply disruptions continue across Woolworths in the wake of a cyber attack. The ASX is set to follow Wall Street's lead higher after oil prices and global interest rates fall. Follow live.
 
 標籤：Stock Market、Financial Markets、Currency、Cryptocurrency、Economy、Company News
 
-> 原文出處：[Live: ASX to edge higher after Wall Street pulls out of dive, oil prices sink on renewed peace hopes](https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Live: Woolworths flags $180 million hit to sales as cyber fallout continues](https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -118,7 +142,7 @@ Anthony Albanese meets with OpenAI chief during the prime minister's visit to th
 
 
 ---
-### CSIRO reveals tick-induced meat allergy hotspots
+### CSIRO reveals tick-induced meat allergy hotspots as cases climb
 
 *2026-12-13 19:55｜Emma Johnson*
 
@@ -126,7 +150,7 @@ Research has flagged parts of NSW and Queensland as hotspots for mammalian meat 
 
 標籤：Public Health、Allergies
 
-> 原文出處：[CSIRO reveals tick-induced meat allergy hotspots](https://www.abc.net.au/news/2026-12-14/csiro-tick-induced-mammalian-meat-allergy-hotspots-qld-nsw/107487486)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[CSIRO reveals tick-induced meat allergy hotspots as cases climb](https://www.abc.net.au/news/2026-12-14/csiro-tick-induced-mammalian-meat-allergy-hotspots-qld-nsw/107487486)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -166,7 +190,7 @@ A Belgrade resident thought his country was under attack when a series of massiv
 
 
 ---
-### Tasmanian columnist quits after paper rejects stadium opinion piece
+### Columnist quits over rejected piece on Tasmania's $1.5b stadium
 
 *2026-12-13 19:32｜Josh Duggan*
 
@@ -174,7 +198,7 @@ A Hobart barrister ends his weekly column in The Mercury after 24 years, saying 
 
 標籤：Print Media、Media Industry、Media、State and Territory Government、Infrastructure、AFL
 
-> 原文出處：[Tasmanian columnist quits after paper rejects stadium opinion piece](https://www.abc.net.au/news/2026-12-14/greg-barns-quits-as-mercury-columnist-over-stadium-piece/107494202)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Columnist quits over rejected piece on Tasmania's $1.5b stadium](https://www.abc.net.au/news/2026-12-14/greg-barns-quits-as-mercury-columnist-over-stadium-piece/107494202)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -226,18 +250,6 @@ Are you up to date with your measles vaccine? We ask the experts about which vac
 
 
 ---
-### Lawyer for Amber Heard turns fight to defamation laws silencing women
-
-*2026-12-13 18:30｜Georgia Hitch*
-
-In a new documentary, internationally renowned human rights lawyer Jennifer Robinson examines how costly and public defamation court cases are used to silence women.
-
-標籤：Courts、Human Rights、Human Interest、Women、Journalism、Crime、Government and Politics
-
-> 原文出處：[Lawyer for Amber Heard turns fight to defamation laws silencing women](https://www.abc.net.au/news/2026-12-14/jennifer-robinson-silenced-defamation-laws-gendered-violence/107473390)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### Charging queues forecast as EV uptake collides with holiday season
 
 *2026-12-13 18:30｜James Purtill and Alex Lim*
@@ -262,6 +274,18 @@ Friction-maxxing is the act of deliberately introducing slower and less convenie
 
 
 ---
+### Lawyer for Amber Heard turns fight to defamation laws silencing women
+
+*2026-12-13 18:30｜Georgia Hitch*
+
+In a new documentary, internationally renowned human rights lawyer Jennifer Robinson examines how costly and public defamation court cases are used to silence women.
+
+標籤：Courts、Human Rights、Human Interest、Women、Journalism、Crime、Government and Politics、Documentaries、Movies
+
+> 原文出處：[Lawyer for Amber Heard turns fight to defamation laws silencing women](https://www.abc.net.au/news/2026-12-14/jennifer-robinson-silenced-defamation-laws-gendered-violence/107473390)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Hundreds of Tasmanian nurses miss out on graduate jobs
 
 *2026-12-13 18:23｜Ashleigh Barraclough and Josh Duggan*
@@ -271,27 +295,3 @@ There are concerns about shrinking opportunities for young Tasmanian workers, af
 標籤：Work、State and Territory Government、Nurses、Public Sector
 
 > 原文出處：[Hundreds of Tasmanian nurses miss out on graduate jobs](https://www.abc.net.au/news/2026-12-14/tasmanian-nurses-miss-out-graduate-jobs-state-service-cut/107473528)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Are higher interest rates really a bad thing?
-
-*2026-12-13 18:00｜Jessica Irvine*
-
-It's a commonly held view — among borrowers, at least — that higher interest rates are universally a bad thing.
-
-標籤：Interest Rates、Economy、Cost of Living
-
-> 原文出處：[Are higher interest rates really a bad thing?](https://www.abc.net.au/news/2026-12-14/are-higher-interest-rates-really-such-a-bad-thing/107492736)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### A new poll paints a stark picture of Australia's discontent
-
-*2026-12-13 18:00｜Patricia Karvelas*
-
-Australians are heading into this summer with confidence in the federal government at 26.3 per cent, lower than it was during the Black Summer fires.
-
-標籤：Federal Government、Federal Parliament、ALP、Community and Society
-
-> 原文出處：[A new poll paints a stark picture of Australia's discontent](https://www.abc.net.au/news/2026-12-14/anupoll-dissatisfaction-grows/107494582)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準

@@ -80,7 +80,7 @@ The PM says he has acted with "full transparency" in declaring the events he att
 ---
 ### Merit in BBC being funded by everyone but council tax idea not 'great', director general says
 
-*2026-12-13 17:44*
+*2026-12-13 22:00*
 
 The government is due to set out its preferred funding model in a white paper that could overhaul the £180-a year licence fee.
 
@@ -268,6 +268,16 @@ Happy homemaker or modern-day submission? Poppy Jay steps inside the world of tr
 
 
 ---
+### Match of the Day
+
+*2026-12-13 23:42*
+
+Leaders Arsenal face Bournemouth on a busy Sunday in the Premier League.
+
+> 原文出處：[Match of the Day](https://www.bbc.co.uk/iplayer/episode/m0035lq3?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Aston Martin ditch sponsor that supplies Israeli army
 
 *2026-12-13 21:14*
@@ -288,10 +298,10 @@ Why does Arsenal's Premier League title defence increasingly feel like a formali
 
 
 ---
-### Vonn has eyelid surgery to remove cancerous cells
+### England's Fitzpatrick and Woad win Grant Thornton Invitational
 
-*2026-12-13 20:17*
+*2026-12-13 22:33*
 
-American skiing great Lindsey Vonn has surgery on her eyelid after doctors discovered cancerous cells in a mole.
+English pair Alex Fitzpatrick and Lottie Woad finish 28 under to win the 2026 Grant Thornton Invitational.
 
-> 原文出處：[Vonn has eyelid surgery to remove cancerous cells](https://www.bbc.co.uk/sport/articles/cm0qjx1978wyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[England's Fitzpatrick and Woad win Grant Thornton Invitational](https://www.bbc.co.uk/sport/golf/articles/c8dx15nd75zko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準

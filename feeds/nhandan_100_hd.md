@@ -254,11 +254,9 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo3y58yYDKbxTSYpJEH9ruVgHkO3i02eaoDnB-9VyY4dbg%2F01-6243.jpg.webp&q=75)
 
-2026年12月13日星期日 16:24
+2026年12月12日星期六 07:43
 
-越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
-
-应美国总统唐纳德·特朗普（Donald J. Trump）邀请，越共中央总书记、国家主席苏林于12月12日至15日率领越南高级代表团赴美国出席2026年二十国集团（G20）峰会并开展双边活动。这是越南最高领导人首次出席这一重要多边论坛。
+当地时间12月11日晚，正在俄罗斯进行正式访问的越南国会主席陈青敏与夫人阮氏清娥率越南高级代表团会见了越南驻俄罗斯大使馆馆员及旅俄越南人代表。
 
 標籤：国防安全、立法经验、阮尹英上将、俄罗斯联邦会议国家杜马国防委员会主席、弗拉基米尔·卡萨托诺夫、立法机构、'国防安全、立法机构'
 
@@ -362,11 +360,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHNM5V0ahKRRzLle7uiseWD5OGsdYeYz0_wOHbP3d5kug%2Fonggiangsua.jpg.webp&q=75)
 
-2026年12月12日星期六 07:55
+2026年12月13日星期日 16:24
 
-2026年越南国际防务展：加强越南同古巴、布隆迪和阿塞拜疆防务合作
+越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
 
-12月11日晚，越共中央政治局委员、政府副总理、国防部部长潘文江大将在河内国防部总部同古共中央政治局委员、古巴革命武装力量部部长阿尔瓦罗•洛佩斯•米耶拉（Álvaro López Miera）上将举行双边会晤。
+应美国总统唐纳德·特朗普（Donald J. Trump）邀请，越共中央总书记、国家主席苏林于12月12日至15日率领越南高级代表团赴美国出席2026年二十国集团（G20）峰会并开展双边活动。这是越南最高领导人首次出席这一重要多边论坛。
 
 標籤：国际国防展、潘文江大将、国家利益、国防工业、'国际国防展、国防工业'
 
@@ -434,15 +432,11 @@
 
 *2026-12-13 14:40｜更新：2026-12-13 20:35｜Nhan Dan Online*
 
-贯彻落实越南共产党第十四次全国代表大会文件精神以及中央政治局2026年1月7日颁布的关于发展越南文化的第80-NQ/TW号决议，广宁将文化产业确定为重要增长动力，着力从单纯开发资源转向建设创意生态体系。
-
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo341SHYGC8qTs9Dqdi7Jr9XHkO3i02eaoDnB-9VyY4dbg%2F01-6659.jpg.webp&q=75)
 
-2026年12月09日星期三 15:50
+2026年12月13日星期日 14:40
 
-2026年前9个月全球国际游客人数增长1.3%
-
-根据联合国旅游组织（UN Tourism）最新公布的数据，尽管中东地区国际游客人数下降15%，但全球国际游客人数仍估计达12亿人次，同比增长1.3%。
+贯彻落实越南共产党第十四次全国代表大会文件精神以及中央政治局2026年1月7日颁布的关于发展越南文化的第80-NQ/TW号决议，广宁将文化产业确定为重要增长动力，着力从单纯开发资源转向建设创意生态体系。
 
 標籤：广宁市、遗产资源、旅游产品、越南文化、第80-NQ/TW号决议、文化产业、'广宁市、文化产业'
 
@@ -476,11 +470,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo29-2k-l8WzLJPV5JH-yIF4J_qCQ0WvAxDacU64z4HPug%2F01-579.jpg.webp&q=75)
 
-2026年12月10日星期四 09:10
+2026年12月13日星期日 15:19
 
-经老街国际口岸进出口货物总额超过26亿美元
+构建现代化、具备区域和国际贸易互联互通能力的口岸经济区
 
-据老街国际口岸海关报告，截至12月8日，经该口岸进出口货物总额达26.41亿美元，其中出口额达14.12亿美元，进口额达12.29亿美元。2026年，近800家企业通过该口岸开展进出口业务。
+位于越中边境线上的谅山省芝麻口岸多年来已成为重要的贸易枢纽之一，为促进进出口活动，边境贸易发展，为当地居民创造生计作出了积极贡献。随着发展需求不断提高，口岸地区的基础设施和功能空间仍存在一定局限，尚未充分发挥其潜力和优势。
 
 標籤：同塔省、海洋经济、第23-NQ/TU号决议、'同塔省、第23-NQ/TU号决议'
 
@@ -496,11 +490,9 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2hOYfon-2jwQKglQtx2X1AHkO3i02eaoDnB-9VyY4dbg%2F01-8342.jpg.webp&q=75)
 
-2026年12月09日星期三 15:50
+2026年12月13日星期日 14:40
 
-2026年前9个月全球国际游客人数增长1.3%
-
-根据联合国旅游组织（UN Tourism）最新公布的数据，尽管中东地区国际游客人数下降15%，但全球国际游客人数仍估计达12亿人次，同比增长1.3%。
+贯彻落实越南共产党第十四次全国代表大会文件精神以及中央政治局2026年1月7日颁布的关于发展越南文化的第80-NQ/TW号决议，广宁将文化产业确定为重要增长动力，着力从单纯开发资源转向建设创意生态体系。
 
 標籤：边境旅游、老街省、旅游、对外关系、跨境旅游、'边境旅游、跨境旅游'
 
@@ -530,13 +522,13 @@
 
 *2026-12-12 21:25｜更新：2026-12-12 23:24｜Nhan Dan Online*
 
-对作为2027年越南国家旅游年的承办地——广治省而言，该活动不仅是一项大型文化旅游活动，更是提升其在越南旅游版图中地位、促进招商引资、拓展市场和推动经济社会发展的重要机遇。
-
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEGDYiV2Of-LZbtnyd7iNCnsle3dHiRJ5wD6dqAdtiu9g%2F1000030190.jpg.webp&q=75)
 
-2026年11月12日星期四 11:43
+2026年12月12日星期六 21:25
 
-今年最后两个月，全国需接待约550万至750万人次国际游客，月均约275万至375万人次，明显高于今年前10个月195万人次的月均水平。这一目标能否实现，很大程度上取决于各地为完成政府下达的指标所作出的努力。
+广治省推广旅游目的地形象 与2027APEC越南年若干活动衔接
+
+对作为2027年越南国家旅游年的承办地——广治省而言，该活动不仅是一项大型文化旅游活动，更是提升其在越南旅游版图中地位、促进招商引资、拓展市场和推动经济社会发展的重要机遇。
 
 標籤：广治省、国家旅游年、重点市场、2027年APEC、'广治省、2027年APEC'
 
@@ -568,15 +560,13 @@
 
 *2026-12-12 19:05｜更新：2026-12-12 19:34｜Nhan Dan Online*
 
-12月12日，双语互动艺术书籍《祖国在我心中》（An Interactive Artbook of National Pride）正式在FAHASA连锁书店及全国各地书店上架，并通过MoMo平台在线发行。
-
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSPN788LZ2EcXWw_dajNbn_J_qCQ0WvAxDacU64z4HPug%2Fbnd.jpg.webp&q=75)
 
-2026年10月31日星期六 08:58
+2026年12月12日星期六 19:05
 
-岘港市：遗产与当代艺术潮流和谐共处【组图】
+《人民报》社特别版艺术书籍《祖国在我心中》在FAHASA连锁书店正式上架
 
-以“明天的历史”为主题的岘港创意艺术连接2026（DACC 2026）活动于10月30日拉开序幕，将提供一系列活动和赛事，将观众与过去的遗产和未来的创意联系起来。从现在起到11月8日，游客可以尽情享受节日气氛。
+12月12日，双语互动艺术书籍《祖国在我心中》（An Interactive Artbook of National Pride）正式在FAHASA连锁书店及全国各地书店上架，并通过MoMo平台在线发行。
 
 標籤：《人民报》社、《祖国在我心中》、特别版艺术书籍、正式上架、'《人民报》社、正式上架'
 
@@ -612,11 +602,9 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hMa_715hn0mPdmuIOvsiwo8XG8fCSmVKghKMP9LMzuzQ%2F311tauca.jpg.webp&q=75)
 
-2026年12月13日星期日 18:01
+2026年12月10日星期四 21:15
 
-河内市启动科学技术与创新发展基金 推出两个新数字平台
-
-12月12日晚，在河内创新倡议计划框架下，为响应2026年越南国家创新创业节（TECHFEST Vietnam 2026）、迎接2027 APEC越南年，河内市正式启动河内市科学技术与创新发展基金（HANSTIF），同时推出超级应用iHanoi（SuperApp iHanoi）和科学技术、创新与数字化转型政策支持门户HanoiNext两大数字平台。
+在前6个月内确定约10至15个潜在项目，选择3至5个领域开展试点，并在3年内扩大推广成效良好的项目。这是加拿大越南专家与科学家网络（CVSEA）主席武越兴副教授提出的越加科技合作路线图。他认为，每个项目都需要明确牵头单位、配套资源和具体成果，从而有助于提升国内科研能力、技术自主掌握能力和技术应用能力。
 
 標籤：解除IUU“黄牌”警告、IUU、海防市渔业、渔船数据标准化、渔船、'解除IUU“黄牌”警告、'
 
@@ -672,11 +660,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjU2S_t6OMOdMqnlofMmLvmZRkWG6mec37sRJ5zoWVM14cBW8wBE-_UIMHQNksFfZlMTcYhkWofmdHgLzN9TZtTl5ULFA0ElJwEL1KX0VZ6-Qu1ZChLCByNXtlotzlvZgyV950VHVGk03SzfQsixzcIWap_TVbv-66LFiFj0N90BCf6gkNFrwMQ2nFOuM-Bz7o%2Fviet-nam-len-tieng-ve-hoat-dong-cua-tau-de-ruyter-tai-khu-vuc-quan-dao-hoang-sa-20260604162750-17805675523391846284714.jpg.webp&q=75)
 
-2026年12月13日星期日 16:02
+2026年12月01日星期二 20:56
 
-巩固政治互信，深化越南与哈萨克斯坦及俄罗斯联邦的传统友谊
+中国专家：越南有望在2027年APEC会议上推动包容性增长与创新合作
 
-2026年12月8日至13日，越南国会主席陈青敏和夫人率领越南高级代表团对哈萨克斯坦共和国和俄罗斯联邦进行的正式访问取得了圆满成功。此访结束后，越南外交部副部长黎氏秋姮就此次访问取得的突出成果以及今后需要重点推进落实的工作方向接受了媒体记者采访。
+中国人民大学经济学院教授王孝松认为，越南在经济增长、吸引外资、自贸协定（FTA）网络、人力资源和地理位置等方面拥有诸多优势，能够为推动区域经济一体化进程作出积极贡献。
 
 標籤：越南、东海、航空、航海、自由、越南外交部发言人、'越南、越南外交部发言人'
 
@@ -692,11 +680,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhHLx67_oaYaJHxTg5e1zB2HkO3i02eaoDnB-9VyY4dbg%2Flaichau.jpg.webp&q=75)
 
-2026年12月13日星期日 12:54
+2026年12月08日星期二 14:08
 
-画家阮氏金德向韩国圆佛教宗法师赠送《未来之壳》画作印刷版
+越南河粉的故事：从一道美食到文化象征的漫长历程
 
-通过赠送《未来之壳》（Cover of Future））画作印刷版，画家阮氏金德希望进一步传播环保信息，助力世界各地开展植树活动。
+继2026年河粉节成功举办后，2027年3月底，该活动将继续在兴安省举行，并推出多项创新举措，既保留民族美食的独特风貌、核心风味和传统特色，又融入现代元素，旨在彰显河粉作为国家文化象征和当代“活态遗产”的价值。
 
 標籤：莱州省、贫困、特困乡、'莱州省、特困乡'
 
@@ -772,11 +760,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtaoUNIPx5TnSG1C5-m9ok4_-MHfEMfeTWunV1t9K85N-e%2F1080.jpg.avif&q=75)
 
-2026年06月01日星期一 22:21
+2026年05月13日星期三 10:56
 
-大群海豚现身广宁省盖旃岛近岸海域【视频】
+富国岛被誉为东南亚发展最快的海岛旅游目的地【视频】
 
-6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
+富国岛被誉为东南亚发展最快的热门旅游目的地。据泰国《Khaosod》报报道，得益于热带自然景观与现代旅游基础设施的结合，这座越南的"玉岛"正成为区域内引人注目的旅行地。
 
 標籤：基建、越南、联合国工业发展组织、可持续发展、'基建、可持续发展'
 
@@ -792,11 +780,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtamqqJqjXmt4dY13MdRlILpMonOYQBaKfZk5ODxk6Fa0s%2F1080.jpg.avif&q=75)
 
-2026年12月11日星期五 14:51
+2026年06月01日星期一 22:21
 
-2027年亚太经合组织标志彰显越南发展愿景【视频】
+大群海豚现身广宁省盖旃岛近岸海域【视频】
 
-越南外交部近日公布了2027年亚太经济合作组织（APEC）越南年视觉识别系统的标志。该标志与“携手共创自强、创新与共同繁荣的新纪元”这一主题紧密相连。
+6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
 
 標籤：河内市、地区生产总值、增长、经济、'河内市、经济'
 
@@ -920,11 +908,15 @@
 
 *2026-12-08 09:33｜更新：2026-12-08 11:12｜Nhan Dan Online*
 
+值此捷克共和国总理安德烈·巴比什对越南进行正式访问之际，双方就访问成果发表了联合声明。
+
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULk2DiuuApNCRkC3xwp9BOZ%2Fdsc.jpg.webp&q=75)
 
-2026年12月08日星期二 09:33
+2026年06月04日星期四 20:14
 
-值此捷克共和国总理安德烈·巴比什对越南进行正式访问之际，双方就访问成果发表了联合声明。
+越共中央总书记、国家主席苏林：致力于生态文明、绿色越南与和平、可持续的海洋
+
+值此世界环境日（5月5日）和世界海洋日（6月8日）之际，越共中央总书记、国家主席苏林已发表了题为“致力于生态文明、绿色越南与和平、可持续的海洋”的署名文章。《人民报》社谨向读者介绍文章全文。
 
 標籤：捷克共和国总理、安德烈·巴比什、正式访问、越南与捷克、联合声明、'捷克共和国总理、'
 
@@ -940,11 +932,9 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhMJG7jVUTaMlGUlSXKUdNJJ_qCQ0WvAxDacU64z4HPug%2Fthu-do.jpg.webp&q=75)
 
-2026年06月04日星期四 20:14
+2026年12月08日星期二 09:33
 
-越共中央总书记、国家主席苏林：致力于生态文明、绿色越南与和平、可持续的海洋
-
-值此世界环境日（5月5日）和世界海洋日（6月8日）之际，越共中央总书记、国家主席苏林已发表了题为“致力于生态文明、绿色越南与和平、可持续的海洋”的署名文章。《人民报》社谨向读者介绍文章全文。
+值此捷克共和国总理安德烈·巴比什对越南进行正式访问之际，双方就访问成果发表了联合声明。
 
 標籤：全国抗战、越南、抗战首都、外交宴会、'全国抗战、外交宴会'
 
@@ -960,11 +950,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULBCw_V0Otgf60VSmYUNBaD86kl8oG69pZRPYn6QLoLBK5nnvDd5GOIp4Bzfh0_U4lLbEPD7YE2EM3tdPeFIwEw5NtVXEO4ufmC09EjvJZplbEAehhcZ3-7MZfKb8AKi-dYsglQPrULzJtC7nEzmLx5%2Fvnanet-potal-le-don-tong-bi-thu-chu-tich-nuoc-to-lam-va-phu-nhan-tham-chinh-thuc-nhat-ban.jpg.webp&q=75)
 
-2026年06月01日星期一 17:02
+2026年06月04日星期四 20:14
 
-关于越南社会主义共和国与菲律宾共和国增强型战略伙伴关系的联合声明
+越共中央总书记、国家主席苏林：致力于生态文明、绿色越南与和平、可持续的海洋
 
-越共中央总书记、国家主席苏林偕夫人吴芳璃于2026年5月31日至6月1日对菲律宾进行国事访问期间，两国领导人发表了《关于越南与菲律宾增强型战略伙伴关系的联合声明》。
+值此世界环境日（5月5日）和世界海洋日（6月8日）之际，越共中央总书记、国家主席苏林已发表了题为“致力于生态文明、绿色越南与和平、可持续的海洋”的署名文章。《人民报》社谨向读者介绍文章全文。
 
 標籤：越南与日本、越日、共同愿景声明、'越南与日本、共同愿景声明'
 
@@ -1048,11 +1038,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIiMcbAqDtVZNP2YDqmojLJx8XG8fCSmVKghKMP9LMzuzQ%2Fmytel.jpg.webp&q=75)
 
-2026年12月13日星期日 08:25
+2026年12月02日星期三 15:28
 
-2026年前11个月货物进出口总额增长 35.2%【图表新闻】
+12月2日越南证券市场数据一览 【图表新闻】
 
-2026年前11个月，越南货物进出口总额达11371.7亿美元，同比增长35.2%；其中，出口同比增长31%，进口同比增长39.5%。
+当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1669.74点和225.36点。
 
 標籤：越南、对外投资、2026年前11个月、'越南、2026年前11个月'
 
@@ -1064,13 +1054,15 @@
 
 *2026-12-11 22:54｜Nhan Dan Online*
 
+当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1660.1点和226.83点。
+
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTqoMhmQUx3O0Yi6GPDOthZWnJJN6TZHDGJFtfbzr6bYEA%2Fchung-khoan.png.webp&q=75)
 
-2026年12月02日星期三 15:28
+2026年12月10日星期四 10:56
 
-12月2日越南证券市场数据一览 【图表新闻】
+越南外汇和黄金市场的相关信息【图表新闻】
 
-当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1669.74点和225.36点。
+2026年12月10日上午，越南国家银行所公布的越盾对美元的中心汇率为25692。
 
 標籤：''
 
@@ -1086,11 +1078,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnTO-mGSGvixZUThyNWNLMHyZ1nYUea9xGjWBM_UgFfklw%2Fdulich.jpg.webp&q=75)
 
-2026年12月12日星期六 21:25
+2026年11月17日星期二 22:27
 
-广治省推广旅游目的地形象 与2027APEC越南年若干活动衔接
+国际旅游指南《孤独星球》推荐前往岘港欢度圣诞和迎接新年
 
-对作为2027年越南国家旅游年的承办地——广治省而言，该活动不仅是一项大型文化旅游活动，更是提升其在越南旅游版图中地位、促进招商引资、拓展市场和推动经济社会发展的重要机遇。
+国际旅游指南《孤独星球》（Lonely Planet）近日将越南岘港列入圣诞节至2027新年假期全球十大理想度假目的地榜单。
 
 標籤：洞穴、自然景观、文化特色、广治省、金富乡、数字技术、旅游目的地、游客、人工智能、双语旅游网站
 
@@ -1106,9 +1098,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo3cWcK00u6sGiCz3EgTtys-HkO3i02eaoDnB-9VyY4dbg%2F03-6999.jpg.webp&q=75)
 
-2026年12月12日星期六 07:24
+2026年12月13日星期日 16:24
 
-普京总统欢迎国会主席陈青敏访俄，并请其转达对越共中央总书记、国家主席苏林的亲切问候和美好祝愿。普京总统表示，此前他在中国举行的亚太经合组织（APEC）领导人非正式会议期间与苏林总书记、国家主席举行双边会晤，双方就双边合作议程以及苏林总书记、国家主席今年9月访俄期间达成的协议落实情况深入交换了意见。
+越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
+
+应美国总统唐纳德·特朗普（Donald J. Trump）邀请，越共中央总书记、国家主席苏林于12月12日至15日率领越南高级代表团赴美国出席2026年二十国集团（G20）峰会并开展双边活动。这是越南最高领导人首次出席这一重要多边论坛。
 
 標籤：国会主席陈青敏、阮氏青娥、俄罗斯联邦、正式访问、越南国会与俄罗斯联邦国家杜马议会合作委员会第五次会议、'国会主席陈青敏、越南国会与俄罗斯联邦国家杜马议会合作委员会第五次会议'
 
@@ -1124,9 +1118,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQrVXmSoUA0mXVmXtxK5kNFMwipLTDNLjgFn4wvGrb5bQ%2Fdaukhi.jpg.webp&q=75)
 
-2026年12月12日星期六 07:43
+2026年12月13日星期日 16:24
 
-当地时间12月11日晚，正在俄罗斯进行正式访问的越南国会主席陈青敏与夫人阮氏清娥率越南高级代表团会见了越南驻俄罗斯大使馆馆员及旅俄越南人代表。
+越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
+
+应美国总统唐纳德·特朗普（Donald J. Trump）邀请，越共中央总书记、国家主席苏林于12月12日至15日率领越南高级代表团赴美国出席2026年二十国集团（G20）峰会并开展双边活动。这是越南最高领导人首次出席这一重要多边论坛。
 
 標籤：俄罗斯、越俄合作、陈青敏、PVEP、ARCTIC、油气合作、能源合作、油气勘探、油田开发、'俄罗斯
 
@@ -1200,11 +1196,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhON8YDv_eM012d1CgRMmWut7elYrtyrcPJj77ZZ1MLG0BeUdnaTRGwbYjrehS-24Nt-OE71dewb-7pUXhc9vWIddHfw0Ho6-rv8B2XgF7fr0nZ4CawVNN3F58yc9bRJk-kKTVE18J3N_2B3mAVTt3p%2Fpotal-apec-2026-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-hoa-ky-donald-trump.jpg.webp&q=75)
 
-2026年12月01日星期二 20:56
+2026年12月01日星期二 20:52
 
-中国专家：越南有望在2027年APEC会议上推动包容性增长与创新合作
+中国香港专家：越南拥有促进绿色金融与金融科技领域取得突破的独特优势
 
-中国人民大学经济学院教授王孝松认为，越南在经济增长、吸引外资、自贸协定（FTA）网络、人力资源和地理位置等方面拥有诸多优势，能够为推动区域经济一体化进程作出积极贡献。
+香港中文大学新亚书院副院长庄太量认为，越南完全具备地缘经济与基础设施优势，能够成功主办2027年亚太经合组织（APEC）领导人非正式会议，并推动与香港在教育、金融科技（Fintech）及绿色金融等领域的深入合作。
 
 標籤：越南、美国、越美关系、G20、'越南、G20'
 
@@ -1260,9 +1256,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSBgU_BTFxFJeeOgWEtUSrCJ_qCQ0WvAxDacU64z4HPug%2Fbun.jpg.webp&q=75)
 
-2026年12月12日星期六 07:43
+2026年12月13日星期日 16:24
 
-当地时间12月11日晚，正在俄罗斯进行正式访问的越南国会主席陈青敏与夫人阮氏清娥率越南高级代表团会见了越南驻俄罗斯大使馆馆员及旅俄越南人代表。
+越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
+
+应美国总统唐纳德·特朗普（Donald J. Trump）邀请，越共中央总书记、国家主席苏林于12月12日至15日率领越南高级代表团赴美国出席2026年二十国集团（G20）峰会并开展双边活动。这是越南最高领导人首次出席这一重要多边论坛。
 
 標籤：保加利亚、核电、灵活电力、核能、能源安全、电力、第70号决议、'保加利亚、第70号决议'
 
@@ -1296,9 +1294,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQHp86ynl2qynSSDI_8coNg8XG8fCSmVKghKMP9LMzuzQ%2Fhn.jpg.webp&q=75)
 
-2026年12月12日星期六 07:43
+2026年12月13日星期日 16:24
 
-当地时间12月11日晚，正在俄罗斯进行正式访问的越南国会主席陈青敏与夫人阮氏清娥率越南高级代表团会见了越南驻俄罗斯大使馆馆员及旅俄越南人代表。
+越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
+
+应美国总统唐纳德·特朗普（Donald J. Trump）邀请，越共中央总书记、国家主席苏林于12月12日至15日率领越南高级代表团赴美国出席2026年二十国集团（G20）峰会并开展双边活动。这是越南最高领导人首次出席这一重要多边论坛。
 
 標籤：澳大利亚、新西兰、工作访问、河内市、创意、议会、民选机构、数字化转型、城市治理、'澳大利亚
 
@@ -1412,11 +1412,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhYNPEwQm_Xc06FsgOwfEUJ-vUzBBiW_xLiEfcvh1oEG2xC5FO6h4Lb7d8crkdNOvh67mtOFO7H8Jl_wBq8Z5_cwcN4rD7nQiJQu1cnzOLwpchbyKUvFJy0kqS2rzgsjCI%2Fvna-potal-chu-tich-quoc-hoi-tran-thanh-man-hoi-kien-tong-thong-nga-vladimir-putin.jpg.webp&q=75)
 
-2026年12月13日星期日 16:24
+2026年12月12日星期六 07:34
 
-越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
+越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
 
-应美国总统唐纳德·特朗普（Donald J. Trump）邀请，越共中央总书记、国家主席苏林于12月12日至15日率领越南高级代表团赴美国出席2026年二十国集团（G20）峰会并开展双边活动。这是越南最高领导人首次出席这一重要多边论坛。
+俄罗斯联邦委员会主席瓦莲金娜·马特维延科强调，俄罗斯联邦议会上下两院均高度重视与越南国会的关系，相信越南国会主席陈青敏此次访问将为两国议会合作及双边关系注入新的强劲动力。
 
 標籤：俄罗斯、越南国会主席、陈青敏、俄罗斯总统、普京 越俄关系、'俄罗斯、普京 越俄关系'
 
@@ -1744,9 +1744,11 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQEj7zCwDzmhpnEohyEksPUHkO3i02eaoDnB-9VyY4dbg%2Fhat1.jpg.webp&q=75)
 
-2026年12月13日星期日 14:29
+2026年11月18日星期三 15:12
 
-越南驻中国大使馆12月12日在北京同创始成员共同举行“越南留华青年知识分子网络”（Vietnamese Young Scholars in China – VYSC）成立仪式。
+潭水乡（越南）与大新县（中国）同意共同建设界碑广场
+
+为打造特色景观空间、促进跨境旅游合作，越南高平省潭水乡与中国广西壮族自治区大新县将合作在越南板约瀑布—中国德天瀑布景区53号界碑、835号界碑和835/1号界碑区域共同建设一座界碑广场。
 
 標籤：2026年中文歌曲演唱比赛、越南全国总决赛、颁奖典礼、越中文化艺术交流、'2026年中文歌曲演唱比赛、越中文化艺术交流'
 
@@ -1880,11 +1882,9 @@
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEdYTmCKVbJCmcRLf9yi_7ZCyisqvfhFQvDp6lmSJOnJA%2Ftiengvietsua.jpg.webp&q=75)
 
-2026年12月13日星期日 19:36
+2026年12月11日星期五 12:04
 
-越南希望美国及国际友人继续在新时代新征程上给予支持
-
-越南常驻联合国代表团团长杜雄越大使11日晚在美国纽约主持见面会，答谢美国和国际友人，分享越南2026年突出成就和2027年发展方向。老挝、古巴和尼加拉瓜常驻联合国代表团的大使及外交官也出席了活动。
+12月10日，在对阿根廷进行工作访问期间，由越南国会经济与财政委员会副主任阮友全率领的越南国会代表团与阿根廷国会议员举行工作会谈，就立法、监督及经济财政政策决策等方面交流经验，探讨深化议会关系和经贸合作。
 
 標籤：越南语、瑞士、团结、越南文化日、'越南语、越南文化日'
 

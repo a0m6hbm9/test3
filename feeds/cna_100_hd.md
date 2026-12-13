@@ -362,19 +362,63 @@
 
 
 ---
-### 新北中和火警釀1死　平房全面燃燒起火原因待查
+### 川習會前夕　美貿易代表：不會因中國威脅對晶片管制讓步
 
-*2026-12-13 22:50｜更新：2026-12-13 23:01｜王鴻國*
+*2026-12-14 02:18｜更新：2026-12-14 06:43*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1356x900_wmky_0_C20261213003008.jpg&q=75" alt="新北市中和區13日晚間發生平房火警，警消全力搶救，仍在火場發現1具老人遺體。（翻攝照片）中央社記者王鴻國傳真 115年12月13日"></div><p align="center"><em>新北市中和區13日晚間發生平房火警，警消全力搶救，仍在火場發現1具老人遺體。（翻攝照片）中央社記者王鴻國傳真 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261214/2000x1325_wmkn_442527028566_0.jpg?w=1200&ssl=1&quality=75" alt="示意圖。（圖取自Unsplash圖庫）"></div><p align="center"><em>示意圖。（圖取自Unsplash圖庫）</em></p>
 
-（中央社記者 王鴻國 新北13日電）新北市中和區中和路上平房今晚8時許發生火警，疑因屋內堆置大量雜物增加搶救困難，警消獲報到場已完全燃燒，火勢猛烈，警消撲滅火勢後在火場發現1老人遺體，起火原因待查。
+（中央社華盛頓13日綜合外電報導）美國貿易代表葛里爾（Jamieson Greer）淡化中國揚言對美方晶片管制採取報復措施的威脅，強調美方即便尋求穩定的對中關係，也絕不犧牲國安。
 
-警消今晚8時17分獲報中和路民宅起火，消防人車迅速到場搶救，但因整間建築已陷入火海，並不斷竄出濃煙，經部署水線全力灌救，火勢直到8時36分控制，8時41分撲滅。
+彭博（Bloomberg News）報導，葛里爾接受美國廣播公司（ABC）節目「本週」（This Week）訪問，被問及中國反制美方出口管制的風險時，他表示：「每當任何國家做了中國不喜歡的事情，中國總是喜歡採取報復措施。」
 
-警消表示，根據鄰居反映，屋內疑有一名80多歲獨居老人受困。由於火場內雜物堆積，增加搜救困難，警消清除雜物並持續搜索，直到晚間10時許才發現老人遺體。
+葛里爾表示，中國是重要國家，美方希望與北京打交道，同時致力「盡量減少報復事件」。
 
-警消表示，這場火警共出動35車、80人前往搶救，初估燃燒面積約75平方公尺，起火原因待查。（編輯：李亨山）1151213
+他說：「但我們也必須保護國家安全。因此，針對人工智慧（AI）技術體系最核心的關鍵技術，我們已推進關於走私與遠端存取的規範，這麼做非常重要。」
+
+美國總統川普（Donald Trump）與中國國家主席習近平預計在邁阿密20國集團（G20）領袖峰會期間會晤，並於15日共進晚餐。
+
+美國官員表示，他們預期美國國會對出口管制措施的審查，不會對雙方會談造成任何影響。
+
+葛里爾指出，美中可在農產品等非敏感商品貿易領域找到適合的合作空間，同時避開較敏感的出口商品，以及存在對抗性競爭的領域。
+
+他說：「我們將把重點放在非敏感商品貿易上，而對於敏感商品，我們就會實施管制。」
+
+他還補充，技術管制能採取動態調整，隨著某些技術不再那麼尖端，且隨時間過去變得不那麼敏感，可以逐步放寬管制。（編輯：洪培英）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：葛里爾、美國廣播公司、人工智慧、彭博、習近平、川普、中國、20國集團
+
+> 原文出處：[川習會前夕　美貿易代表：不會因中國威脅對晶片管制讓步](https://www.cna.com.tw/news/aopl/202612143002.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 加拿大前總理馬丁逝世　享壽88歲
+
+*2026-12-14 06:24｜洪培英*
+
+（中央社渥太華13日綜合外電報導）加拿大政府今天宣布，加拿大前總理馬丁（Paul Martin）以88歲高齡逝世，他曾於2003年至2006年擔任總理。
+
+路透社報導，加拿大總理卡尼（Mark Carney）在聲明中表示：「今天，我與全體加拿大人民一同哀悼加拿大第21任總理馬丁逝世。」
+
+美聯社報導，馬丁擔任加拿大財政部長期間，成功消除聯邦政府的財政赤字，並協助促成20國集團（G20）的成立。
+
+他的3個兒子於今天晚間宣布他的死訊，未公布死因。（編譯：）1151214
 
 ---
 
@@ -392,9 +436,121 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：警消、新北市、火警、中和路、中和區
+標籤：卡尼、加拿大、20國集團
 
-> 原文出處：[新北中和火警釀1死　平房全面燃燒起火原因待查](https://www.cna.com.tw/news/asoc/202612130165.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[加拿大前總理馬丁逝世　享壽88歲](https://www.cna.com.tw/news/aopl/202612140009.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 以色列新總理擬赴美會川普　外長宣布與西班牙愛爾蘭修復關係
+
+*2026-12-14 06:05｜洪培英*
+
+（中央社耶路撒冷13日綜合外電報導）一名知情人士今天透露，以色列新任總理艾森科特正計劃下週前往佛羅里達州，與美國總統川普舉行首次會晤。同時，以色列新任外交部長宣布，將與愛爾蘭和西班牙恢復全面外交關係。
+
+這名消息人士向法新社透露，本月10日就任的艾森科特（Gadi Eisenkot）正安排於耶誕節前一週前往海湖俱樂部（Mar-a-Lago），和川普（Donald Trump）會面。
+
+美聯社則引述美國官員報導，川普可能於耶誕節當週接待艾森科特，且這場會晤讓兩人有機會討論伊朗、加薩走廊（Gaza Strip）情勢及其他議題。
+
+就外界所知，艾森科特近幾週已與川普通話兩次，儘管川普先前曾表態支持他的競爭對手、以色列前總理尼坦雅胡（Benjamin Netanyahu）。
+
+另一方面，以色列新外交部長拉皮德（Yair Lapid）宣布，新政府將重新開設以色列駐都柏林大使館，並重新向馬德里派駐大使，撤銷尼坦雅胡執政時期做出的決定。
+
+西班牙與愛爾蘭政府都曾指控以色列，在加薩走廊透過毀滅性攻勢實施種族滅絕，且兩國均於2024年承認巴勒斯坦國。
+
+歐盟執行委員會主席范德賴恩（Ursula von der Leyen）今天也向艾森科特表示，歐洲已準備好「重啟」雙邊關係，並讚揚以色列新政府正著手採取的措施。
+
+范德賴恩說：「歐洲也已準備好開啟新篇章，重啟歐盟與以色列的關係，目標是將雙邊關係提升至新高度。」
+
+此外，約旦外交部指出，約旦外長沙法迪（Ayman Safadi）今天與拉皮德通話，這是2023年以哈戰爭爆發以來兩國外長首次通話。
+
+根據約旦外交部的聲明，沙法迪在通話中說，約旦將積極回應任何旨在消除緊張關係與局勢升級根源、結束巴勒斯坦人民苦難的務實計畫。（編譯： 洪培英 ）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：艾森科特、以哈戰爭、約旦、西班牙、愛爾蘭、海湖俱樂部、范德賴恩、拉皮德、尼坦雅胡、川普
+
+> 原文出處：[以色列新總理擬赴美會川普　外長宣布與西班牙愛爾蘭修復關係](https://www.cna.com.tw/news/aopl/202612140008.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 德國地球科學研究中心：中國甘肅發生規模5.6地震
+
+*2026-12-14 05:48｜洪培英*
+
+德國地球科學研究中心：中國甘肅發生規模5.6地震
+
+（中央社北京14日綜合外電報導）德國地球科學研究中心（GFZ）表示，中國甘肅省今天發生規模5.6地震。
+
+根據GFZ的數據，這起地震的震源深度為10公里。（編譯：）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：德國地球科學研究中心、地震
+
+> 原文出處：[德國地球科學研究中心：中國甘肅發生規模5.6地震](https://www.cna.com.tw/news/acn/202612140007.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 塞爾維亞炸藥廠爆炸增至14死　當局加強國防設施維安
+
+*2026-12-14 05:35｜洪培英*
+
+（中央社巴瑞克13日綜合外電報導）塞爾維亞首都貝爾格勒郊區一座炸藥工廠發生連環爆炸，造成14人死亡、逾1700人受傷，並導致數百棟民宅嚴重受損後，當局今天宣布，加強重要國防設施的安全戒備。
+
+路透社報導，這座由國營軍火與化學製造企業經營的工廠發生爆炸，事故原因尚不明朗，但塞爾維亞當局並未排除人為蓄意破壞的可能性，目前已將調查工作移交組織犯罪檢察官辦公室。
+
+安全機構近幾個月來曾警告，提供烏克蘭武器彈藥、支援烏軍對抗俄羅斯的歐洲國防企業正面臨威脅；不過塞爾維亞否認直接向烏克蘭運送武器。
+
+塞爾維亞代理總統丘皮奇（Aleksandar Cupic）與政府、軍方、國安及情報機構的高層官員召開國家安全會議後表示：「其他國防工業設施與電力系統的安全令人感到擔憂。」
+
+他說：「我已下令提高維安層級。」（編譯： 洪培英 ）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：貝爾格勒、塞爾維亞、烏克蘭、俄羅斯
+
+> 原文出處：[塞爾維亞炸藥廠爆炸增至14死　當局加強國防設施維安](https://www.cna.com.tw/news/aopl/202612140006.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -517,162 +673,6 @@
 標籤：對台軍售案、唐偉康、習近平、金融時報、亞太經濟合作會議、川普
 
 > 原文出處：[美前外交官預期川習會提及對台軍售　看好川普兌現承諾](https://www.cna.com.tw/news/aipl/202612140004.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 金融時報：川習G20會晤前夕　美中AI對話陷入停滯
-
-*2026-12-14 03:00｜洪培英*
-
-（中央社華盛頓/北京14日綜合外電報導）英國「金融時報」報導，美國總統川普與中國國家主席習近平即將在邁阿密20國集團（G20）峰會再度會晤，然而美中人工智慧（AI）對話幾乎未取得任何進展，為貿易緊張局勢增添變數。
-
-根據金融時報（Financial Times），3名知情人士透露，美中政府原擬舉行AI對話作為邁阿密G20峰會一環，但相關計畫已陷入停滯。
-
-AI對話是川普（Donald Trump）與習近平在這一年的高風險外交角力中，雙方取得進展的領域之一。兩人本次在佛羅里達州會晤，將是他們於12個月內第4次親自會面，這在美中兩國元首交往史上尚屬首例。
-
-分析人士指出，習近平希望透過培養與川普的密切關係來穩定美中關係，並對美國國會日益升高的對中鷹派情緒築起一道防線。
-
-然而，美中雙方於9月建立的AI對話機制如今遭遇波折，其目的原本在於討論建立AI事件通報機制等議題。
-
-4名知情人士透露，上月在中國深圳舉行的亞太經濟合作會議（APEC）領袖峰會前，雙方未能按預期舉行AI對話會議。
-
-兩名知情人士表示，美國限制中國遠端存取最先進晶片的新規，以及輝達（NVIDIA）執行長黃仁勳醜聞等議題，使美中AI對話變得更複雜。
-
-美國商務部工業暨安全局（BIS）上月公布AI技術相關的遠端存取規範；一名知情人士指出，美方在宣布前並未通知中方，讓北京質疑AI對話機制的價值。
-
-北京AI安全治理顧問公司Concordia AI指出：「在領袖層級，雙方已強化由人類掌控AI的共同承諾，但在工作層級取得多少實質進展，目前尚不清楚。雙方於9月同意建立的AI事件雙邊溝通管道，至今仍沒有更新消息。」（編譯： 洪培英 ）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：美國商務部工業暨安全局、人工智慧、美國、輝達、黃仁勳、習近平、金融時報、亞太經濟合作會議、川普、中國
-
-> 原文出處：[金融時報：川習G20會晤前夕　美中AI對話陷入停滯](https://www.cna.com.tw/news/aopl/202612140003.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 川習會前夕　美貿易代表：不會因中國威脅對晶片管制讓步
-
-*2026-12-14 02:18*
-
-（中央社華盛頓13日綜合外電報導）美國貿易代表葛里爾（Jamieson Greer）淡化中國揚言對美方晶片管制採取報復措施的威脅，強調美方即便尋求穩定的對中關係，也絕不犧牲國安。
-
-彭博（Bloomberg News）報導，葛里爾接受美國廣播公司（ABC）節目「本週」（This Week）訪問，被問及中國反制美方出口管制的風險時，他表示：「每當任何國家做了中國不喜歡的事情，中國總是喜歡採取報復措施。」
-
-葛里爾表示，中國是重要國家，美方希望與北京打交道，同時致力「盡量減少報復事件」。
-
-他說：「但我們也必須保護國家安全。因此，針對人工智慧（AI）技術體系最核心的關鍵技術，我們已推進關於走私與遠端存取的規範，這麼做非常重要。」
-
-美國總統川普（Donald Trump）與中國國家主席習近平預計在邁阿密20國集團（G20）領袖峰會期間會晤，並於15日共進晚餐。
-
-美國官員表示，他們預期美國國會對出口管制措施的審查，不會對雙方會談造成任何影響。
-
-葛里爾指出，美中可在農產品等非敏感商品貿易領域找到適合的合作空間，同時避開較敏感的出口商品，以及存在對抗性競爭的領域。
-
-他說：「我們將把重點放在非敏感商品貿易上，而對於敏感商品，我們就會實施管制。」
-
-他還補充，技術管制能採取動態調整，隨著某些技術不再那麼尖端，且隨時間過去變得不那麼敏感，可以逐步放寬管制。（編輯：洪培英）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：葛里爾、美國廣播公司、人工智慧、彭博、習近平、川普、中國、20國集團
-
-> 原文出處：[川習會前夕　美貿易代表：不會因中國威脅對晶片管制讓步](https://www.cna.com.tw/news/aopl/202612143002.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 美民主黨眾議員：將索取盧比歐有關黃仁勳機密備忘錄
-
-*2026-12-14 01:37*
-
-（中央社華盛頓13日綜合外電報導）美國民主黨籍聯邦眾議員海姆斯表示，他將要求政府提供國務卿盧比歐先前傳閱的一份機密情報備忘錄，其內容曾就輝達執行長黃仁勳與中國女商人黃樂的關係提出警告。
-
-彭博（Bloomberg News）報導，海姆斯（Jim Himes）預計出任美國聯邦眾議院情報委員會主席，他是在接受美國哥倫比亞廣播公司（CBS）節目「面對全國」（Face the Nation）時做出上述發言。
-
-海姆斯強調：「我們將要求政府提供這份備忘錄，如果被拒絕，我們將發出傳票索取。」
-
-他說：「我們必須了解，今年3月盧比歐（Marco Rubio）就（黃仁勳與黃樂的）這段關係提出警告時，政府掌握了什麼情況。」（編譯：洪培英）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：黃樂、盧比歐、輝達、哥倫比亞廣播公司、黃仁勳、彭博
-
-> 原文出處：[美民主黨眾議員：將索取盧比歐有關黃仁勳機密備忘錄](https://www.cna.com.tw/news/aopl/202612143001.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 中國官媒：習近平抵達邁阿密　準備出席G20峰會
-
-*2026-12-14 00:58｜洪培英*
-
-中國官媒：習近平抵達邁阿密 準備出席G20峰會
-
-（中央社邁阿密13日綜合外電報導）中國中央電視台報導，中國國家主席習近平今天已抵達美國佛羅里達州，準備出席明後天將在邁阿密舉行的20國集團（G20）領袖峰會，並與美國總統川普（Donald Trump）會晤。
-
-全球兩大經濟體的領袖預計在G20峰會場邊舉行會談。中國官方媒體稍早報導，習近平本次出訪美國，是由外交部長王毅與國務院副總理何立峰等高層官員陪同。（編譯：）1151214
-
-G20峰會前夕 澤倫斯基籲盟友勿忽視俄軍攻擊
-
-日相高市啟程訪美 是否在G20與川普對話受矚目
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：美國、習近平、川普、王毅、中國、G20峰會、20國集團
-
-> 原文出處：[中國官媒：習近平抵達邁阿密　準備出席G20峰會](https://www.cna.com.tw/news/aopl/202612140002.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -910,65 +910,27 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 
 ---
-### 梁傑財兒子抵紐約才知父親遇害　追悼會上痛哭須人攙扶
+### 金融時報：川習G20會晤前夕　美中AI對話陷入停滯
 
-*2026-12-13 22:49｜更新：2026-12-13 22:59｜張正芊*
+*2026-12-14 03:00｜洪培英*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1024x682_wmkn_550051181103_0.jpg&q=75" alt="美國紐約布魯克林的漢密爾頓堡公園大道地鐵站12日晚間舉行中國移民廚師梁傑財的燭光悼念活動。（美聯社）"></div><p align="center"><em>美國紐約布魯克林的漢密爾頓堡公園大道地鐵站12日晚間舉行中國移民廚師梁傑財的燭光悼念活動。（美聯社）</em></p>
+（中央社華盛頓/北京14日綜合外電報導）英國「金融時報」報導，美國總統川普與中國國家主席習近平即將在邁阿密20國集團（G20）峰會再度會晤，然而美中人工智慧（AI）對話幾乎未取得任何進展，為貿易緊張局勢增添變數。
 
-（中央社紐約13日綜合外電報導）紐約市民昨天在中國移民廚師梁傑財遭致命攻擊的地鐵站附近舉行燭光集會，要求討回公道。他住在中國的兒子也現身，現場畫面可見這名11歲男孩痛哭到站不住，靠2名親屬攙扶。
+根據金融時報（Financial Times），3名知情人士透露，美中政府原擬舉行AI對話作為邁阿密G20峰會一環，但相關計畫已陷入停滯。
 
-梁傑財11月25日深夜在紐約布魯克林的漢密爾頓堡公園大道（Fort Hamilton Parkway）地鐵站遭3名青少年暴力攻擊，本月4日傷重不治，隔天紐約華裔僑社發起大遊行，事件震驚全美。
+AI對話是川普（Donald Trump）與習近平在這一年的高風險外交角力中，雙方取得進展的領域之一。兩人本次在佛羅里達州會晤，將是他們於12個月內第4次親自會面，這在美中兩國元首交往史上尚屬首例。
 
-香港「英文虎報」（The Standard）報導，事發後梁傑財的家屬帶著他的兒子從中國趕來處理他的後事，並出席昨天的燭光悼念活動。
+分析人士指出，習近平希望透過培養與川普的密切關係來穩定美中關係，並對美國國會日益升高的對中鷹派情緒築起一道防線。
 
-1名目擊者表示，梁傑財的家屬昨天下午4時20分左右抵達活動現場，在短暫停留後便將身穿黑衣、頭戴帽子的梁傑財兒子帶離。另1名悼念者回憶道，他目睹梁傑財的兒子回到1輛停在外面的廂型車上獨自哭泣。
+然而，美中雙方於9月建立的AI對話機制如今遭遇波折，其目的原本在於討論建立AI事件通報機制等議題。
 
-根據紐約州參議員陳學理的說法，梁傑財的兒子抵達美國後因時差而疲憊不堪，所以燭光集會期間大多時候待在車內休息。
+4名知情人士透露，上月在中國深圳舉行的亞太經濟合作會議（APEC）領袖峰會前，雙方未能按預期舉行AI對話會議。
 
-但美國華商會（U.S. Chinese Chamber of Commerce，USCCC）會長鄧龍今天告訴媒體記者，梁傑財的家屬起初未將他的死訊告訴他兒子，在男孩得知消息後便止不住哭泣，也不願上台發言。
+兩名知情人士表示，美國限制中國遠端存取最先進晶片的新規，以及輝達（NVIDIA）執行長黃仁勳醜聞等議題，使美中AI對話變得更複雜。
 
-此外，現場畫面也拍攝到梁傑財的1名姊妹跪在他倒下的地點哭得無法自已，離開時渾身顫抖，由梁傑財的表弟吳繼明及另1名女性親屬攙扶。（編譯：張正芊）1151213
+美國商務部工業暨安全局（BIS）上月公布AI技術相關的遠端存取規範；一名知情人士指出，美方在宣布前並未通知中方，讓北京質疑AI對話機制的價值。
 
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：梁傑財、密爾頓、紐約
-
-> 原文出處：[梁傑財兒子抵紐約才知父親遇害　追悼會上痛哭須人攙扶](https://www.cna.com.tw/news/aopl/202612130164.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 「天外奇蹟」真實版　600顆氣球載彩色小屋加州升空
-
-*2026-12-13 23:12｜陳正健*
-
-（中央社洛杉磯12日綜合外電報導）美國加州一棟仿照皮克斯動畫電影「天外奇蹟」打造、由600顆氦氣球懸吊的彩色小屋11日從加州升空，原計畫飛往亞利桑那州，挑戰世界紀錄，但飛行逾8小時後便提前降落。
-
-「時人雜誌」（People）引述Patch.com報導，這棟小巧繽紛的房子漆成綠色、黃色和粉紅色，並以藍色作為裝飾，懸掛在600顆充滿氦氣的鮮豔氣球下方，於11日升空。
-
-根據Patch.com，這次飛行由崔普（Jonathan Trappe）領航，他是美國聯邦航空總署（FAA）認證的氣球飛行員，也是金氏世界紀錄保持人。
-
-這棟房子的FAA註冊編號為N878UP，旨在向皮克斯（Pixar）動畫電影「天外奇蹟」（Up）致敬。崔普試圖飛往亞利桑那州，締造氦氣球最長飛行時間新紀錄。
-
-崔普也與數位創作者艾默斯（Benni Eimers），以及YouTube創作者兼特技表演者卡爾（Michelle Khare）同行。兩人都在社群媒體上記錄這趟獨特旅程。
-
-根據「洛杉磯時報」（Los Angeles Times），這棟房子飛行約82英里（約132公里）後安全降落，未能達成在4個州上空持續飛行24小時的目標。
-
-工作團隊沒有在貼文中解釋這趟飛行為何提前結束，對外界相關詢問則未予回應。（編譯： 陳正健 ）1151213
+北京AI安全治理顧問公司Concordia AI指出：「在領袖層級，雙方已強化由人類掌控AI的共同承諾，但在工作層級取得多少實質進展，目前尚不清楚。雙方於9月同意建立的AI事件雙邊溝通管道，至今仍沒有更新消息。」（編譯： 洪培英 ）1151214
 
 ---
 
@@ -986,23 +948,23 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：皮克斯、氣球、美國聯邦航空總署、洛杉磯時報、金氏世界紀錄、亞利桑那州、加州
+標籤：美國商務部工業暨安全局、人工智慧、美國、輝達、黃仁勳、習近平、金融時報、亞太經濟合作會議、川普、中國
 
-> 原文出處：[「天外奇蹟」真實版　600顆氣球載彩色小屋加州升空](https://www.cna.com.tw/news/aopl/202612130167.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[金融時報：川習G20會晤前夕　美中AI對話陷入停滯](https://www.cna.com.tw/news/aopl/202612140003.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
-### G20峰會前夕　澤倫斯基籲盟友勿忽視俄軍攻擊
+### 美民主黨眾議員：將索取盧比歐有關黃仁勳機密備忘錄
 
-*2026-12-13 20:42｜陳正健*
+*2026-12-14 01:37*
 
-（中央社基輔13日綜合外電報導）烏克蘭總統澤倫斯基今天表示，俄軍夜間對烏克蘭6個地區發動攻擊，破壞重要基礎設施。他呼籲烏克蘭的盟友在考慮與俄國展開任何外交接觸時，勿忽視俄方日益加劇的攻擊行動。
+（中央社華盛頓13日綜合外電報導）美國民主黨籍聯邦眾議員海姆斯表示，他將要求政府提供國務卿盧比歐先前傳閱的一份機密情報備忘錄，其內容曾就輝達執行長黃仁勳與中國女商人黃樂的關係提出警告。
 
-路透社報導，20國集團（G20）領袖峰會將於明天在美國邁阿密登場，預計俄羅斯總統普丁（Vladimir Putin）將透過視訊方式與會，未獲邀出席的澤倫斯基（Volodymyr Zelenskyy）已對俄烏戰爭在峰會議程中可能遭到邊緣化表達憂慮。
+彭博（Bloomberg News）報導，海姆斯（Jim Himes）預計出任美國聯邦眾議院情報委員會主席，他是在接受美國哥倫比亞廣播公司（CBS）節目「面對全國」（Face the Nation）時做出上述發言。
 
-澤倫斯基在加密通訊軟體Telegram發文，列舉俄羅斯近期一連串攻擊，並指控俄方破壞和平進程。他表示：「我們的夥伴在決定是否提供反彈道飛彈系統、協助烏克蘭抵禦俄羅斯的恐怖行徑時，不應忘記這個顯而易見的事實。」
+海姆斯強調：「我們將要求政府提供這份備忘錄，如果被拒絕，我們將發出傳票索取。」
 
-他指出：「當俄羅斯試圖在嚴寒天氣下讓烏克蘭陷入停電之際，他們（我們的夥伴）卻熱烈歡迎俄羅斯登上國際舞台，也不應忘記這一點。」（編譯： 陳正健 ）1151213
+他說：「我們必須了解，今年3月盧比歐（Marco Rubio）就（黃仁勳與黃樂的）這段關係提出警告時，政府掌握了什麼情況。」（編譯：洪培英）1151214
 
 ---
 
@@ -1020,9 +982,43 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：普丁、澤倫斯基、邁阿密、烏克蘭、俄羅斯、俄烏戰爭、20國集團
+標籤：黃樂、盧比歐、輝達、哥倫比亞廣播公司、黃仁勳、彭博
 
-> 原文出處：[G20峰會前夕　澤倫斯基籲盟友勿忽視俄軍攻擊](https://www.cna.com.tw/news/aopl/202612130155.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[美民主黨眾議員：將索取盧比歐有關黃仁勳機密備忘錄](https://www.cna.com.tw/news/aopl/202612143001.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 中國官媒：習近平抵達邁阿密　準備出席G20峰會
+
+*2026-12-14 00:58｜洪培英*
+
+中國官媒：習近平抵達邁阿密 準備出席G20峰會
+
+（中央社邁阿密13日綜合外電報導）中國中央電視台報導，中國國家主席習近平今天已抵達美國佛羅里達州，準備出席明後天將在邁阿密舉行的20國集團（G20）領袖峰會，並與美國總統川普（Donald Trump）會晤。
+
+全球兩大經濟體的領袖預計在G20峰會場邊舉行會談。中國官方媒體稍早報導，習近平本次出訪美國，是由外交部長王毅與國務院副總理何立峰等高層官員陪同。（編譯：）1151214
+
+G20峰會前夕 澤倫斯基籲盟友勿忽視俄軍攻擊
+
+日相高市啟程訪美 是否在G20與川普對話受矚目
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：美國、習近平、川普、王毅、中國、G20峰會、20國集團
+
+> 原文出處：[中國官媒：習近平抵達邁阿密　準備出席G20峰會](https://www.cna.com.tw/news/aopl/202612140002.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1347,36 +1343,6 @@ OpenAI在2025年5月宣布收購艾夫參與創立的硬體公司io Products，�
 標籤：行動電源、中國民用航空局
 
 > 原文出處：[中國民航局擬規定 不得在飛機上使用行動電源](https://www.cna.com.tw/news/acn/202612130042.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 習近平啟程赴美 將出席2026川習四會
-
-*2026-12-13 10:49｜呂佳蓉*
-
-（中央社台北13日電）中國國家主席習近平今天上午搭乘專機離開北京，前往美國邁阿密出席第21次20國集團（G20）峰會。習近平此次赴美，預料將與美國總統川普共同出席今年第4次「川習會」。
-
-新華社報導，陪同習近平赴美的黨政要員，有中共中央政治局常委、中央辦公廳主任蔡奇，中共中央政治局委員、中國外交部長王毅，中共中央政治局委員、中國國務院副總理何立峰等人。
-
-中國外交部11日已宣布，習近平預定13至16日前往美國，出席G20峰會。（編輯：/邱國強）1151213
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：川習會、蔡奇、美國、何立峰、邁阿密、習近平、中國外交部、川普、王毅、中國國務院
-
-> 原文出處：[習近平啟程赴美 將出席2026川習四會](https://www.cna.com.tw/news/acn/202612130041.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1782,7 +1748,7 @@ Vilnius Tech電子學院3年級學生耶非莫丘斯（Robertas Jefimovicius）�
 
 *2026-12-13 09:54｜更新：2026-12-13 11:12｜潘智義*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F2000x1333_wmky_6676524007935_202611240075000000.jpg&q=75" alt="台股上週下跌10.13%。由於美國費城半導體指數強彈逾4%、台積電ADR上漲2.07%，法人認為，台股短線有機會跌深反彈。（中央社檔案照片）"></div><p align="center"><em>台股上週下跌10.13%。由於美國費城半導體指數強彈逾4%、台積電ADR上漲2.07%，法人認為，台股短線有機會跌深反彈。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/2000x1333_wmky_6676524007935_202611240075000000.jpg?w=1200&ssl=1&quality=75" alt="台股上週下跌10.13%。由於美國費城半導體指數強彈逾4%、台積電ADR上漲2.07%，法人認為，台股短線有機會跌深反彈。（中央社檔案照片）"></div><p align="center"><em>台股上週下跌10.13%。由於美國費城半導體指數強彈逾4%、台積電ADR上漲2.07%，法人認為，台股短線有機會跌深反彈。（中央社檔案照片）</em></p>
 
 （中央社記者 潘智義 台北13日電）在美國聯準會（Fed）升息、人工智慧（AI）業者融資成本升高及美國加強出口管制力道下，台股上週下跌10.13%。由於美國費城半導體指數強彈逾4%、台積電ADR上漲2.07%，法人認為，台股短線有機會跌深反彈，仍待市場信心及量能回流助攻。
 
@@ -1826,7 +1792,7 @@ Vilnius Tech電子學院3年級學生耶非莫丘斯（Robertas Jefimovicius）�
 
 *2026-12-13 09:27｜更新：2026-12-13 10:35｜高華謙*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F2000x1436_wmky_58802910619340_202509010141000000.jpg&q=75" alt="台灣證券交易所招牌。（中央社檔案照片）"></div><p align="center"><em>台灣證券交易所招牌。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/2000x1436_wmky_58802910619340_202509010141000000.jpg?w=1200&ssl=1&quality=75" alt="台灣證券交易所招牌。（中央社檔案照片）"></div><p align="center"><em>台灣證券交易所招牌。（中央社檔案照片）</em></p>
 
 （中央社記者 高華謙 台北13日電）受惠於AI產業蓬勃發展，台股成為這波外國人投資關注市場之一，不過在台日韓港籍投資人反映，投資台股遇3痛點，包括開立證券戶程序繁瑣且須臨櫃辦理，其次為外語資訊不足，也無法使用定期定額服務，外國人投資台股形成一道道隱形關卡。
 
@@ -1882,7 +1848,7 @@ Vilnius Tech電子學院3年級學生耶非莫丘斯（Robertas Jefimovicius）�
 
 *2026-12-13 09:25｜更新：2026-12-13 12:31｜高華謙*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F2000x1501_wmky_05462574149736_202503050080000000.jpg&q=75" alt="北市信義區知名地標台北101。（中央社檔案照片）"></div><p align="center"><em>北市信義區知名地標台北101。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/2000x1501_wmky_05462574149736_202503050080000000.jpg?w=1200&ssl=1&quality=75" alt="北市信義區知名地標台北101。（中央社檔案照片）"></div><p align="center"><em>北市信義區知名地標台北101。（中央社檔案照片）</em></p>
 
 （中央社記者 高華謙 台北13日電）剛下班的香港人李先生身穿襯衫、難掩疲憊，但談起人工智慧（AI）、半導體產業及台股前景，眼神亮了起來，他拿起手機展示持股，只見港股、台股雙雙走跌，但台股持股仍有帳面獲利，「我看好台灣經濟，這波跌幅只是短期，5年、10年還是會漲上去」，他一派輕鬆地說。
 
@@ -2004,7 +1970,7 @@ Anthropic本月稍早已獲證實納入指數，可能為股價帶來新一波�
 
 *2026-12-12 13:46｜更新：2026-12-12 20:40｜張建中*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261212%2F2000x1243_wmky_2887493846657_202606250130000000.jpg&q=75" alt="圖為顯示台股指數的螢幕。（中央社檔案照片）"></div><p align="center"><em>圖為顯示台股指數的螢幕。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261212/2000x1243_wmky_2887493846657_202606250130000000.jpg?w=1200&ssl=1&quality=75" alt="圖為顯示台股指數的螢幕。（中央社檔案照片）"></div><p align="center"><em>圖為顯示台股指數的螢幕。（中央社檔案照片）</em></p>
 
 （中央社記者 張建中 台北12日電）台股本週下挫4149.07點，跌幅達10.13%，收在36814.39點。法人表示，隨著美國科技股反彈，費城半導體指數彈升逾4%，台指期夜盤上漲779點，台股下週一有機會反彈；其中美國商務部長盧特尼克預計17日出席參議院銀行委員會聽證會，將是市場關注重點。
 
@@ -2048,7 +2014,7 @@ Anthropic本月稍早已獲證實納入指數，可能為股價帶來新一波�
 
 *2026-12-12 06:23｜更新：2026-12-12 07:10｜徐睿承*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20250425%2F1200x800_wmky_705454703927_202209270004000000.jpg&q=75" alt="圖為美國華爾街路標。（中央社檔案照片）"></div><p align="center"><em>圖為美國華爾街路標。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20250425/1200x800_wmky_705454703927_202209270004000000.jpg?w=1200&ssl=1&quality=75" alt="圖為美國華爾街路標。（中央社檔案照片）"></div><p align="center"><em>圖為美國華爾街路標。（中央社檔案照片）</em></p>
 
 （中央社紐約11日綜合外電報導）華爾街科技股經歷一週動盪走勢後，跌深反彈，加上油價重挫影響，美股今天多數收紅。
 
@@ -2202,7 +2168,7 @@ Anthropic示警自動化研發風險 批科技巨頭不懂AI本質
 
 *2026-12-13 20:51｜更新：2026-12-13 21:12｜張正芊*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1280x853_wmkn_686019571919_0.jpg&q=75" alt="微軟創辦人比爾．蓋茲。（路透社）"></div><p align="center"><em>微軟創辦人比爾．蓋茲。（路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1280x853_wmkn_686019571919_0.jpg?w=1200&ssl=1&quality=75" alt="微軟創辦人比爾．蓋茲。（路透社）"></div><p align="center"><em>微軟創辦人比爾．蓋茲。（路透社）</em></p>
 
 （中央社舊金山13日綜合外電報導）微軟（Microsoft）創辦人之一比爾．蓋茲（Bill Gates）11日警告，隨著人工智慧（AI）模型日益複雜精密，在駭客利用下，未來1年恐怕每週都有網路攻擊事件。
 
@@ -2722,7 +2688,7 @@ Anthropic於11月底宣布，已刻意放慢一款新模型的開發速度，以
 
 *2026-12-13 16:56｜更新：2026-12-13 17:11｜陳婕翎*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1200x900_wmky_0_C20261213000115.jpg&q=75" alt="衛生福利部醫福會副執行長林名男（圖）13日指出，全台腹膜透析患者每年產生超過1000公噸廢棄物，建議給廢棄透析袋回程票，有部分具備回收再利用價值。 中央社記者陳婕翎攝 115年12月13日"></div><p align="center"><em>衛生福利部醫福會副執行長林名男（圖）13日指出，全台腹膜透析患者每年產生超過1000公噸廢棄物，建議給廢棄透析袋回程票，有部分具備回收再利用價值。 中央社記者陳婕翎攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1200x900_wmky_0_C20261213000115.jpg?w=1200&ssl=1&quality=75" alt="衛生福利部醫福會副執行長林名男（圖）13日指出，全台腹膜透析患者每年產生超過1000公噸廢棄物，建議給廢棄透析袋回程票，有部分具備回收再利用價值。 中央社記者陳婕翎攝 115年12月13日"></div><p align="center"><em>衛生福利部醫福會副執行長林名男（圖）13日指出，全台腹膜透析患者每年產生超過1000公噸廢棄物，建議給廢棄透析袋回程票，有部分具備回收再利用價值。 中央社記者陳婕翎攝 115年12月13日</em></p>
 
 （中央社記者 陳婕翎 台北13日電）全台腹膜透析患者每年產生超過1000公噸廢棄物，專家指出，廢棄透析袋現行全當一般垃圾焚燒傷地球，建議給廢棄透析袋回程票，建立有效回收管道，減少塑膠廢棄物焚化產生碳排放。
 
@@ -2770,13 +2736,13 @@ PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣�
 
 （中央社記者 陳婕翎 台北13日電）兩手腕都開過刀、膝蓋全是人工關節，91歲的陳月美不畏身體傷痛，挑戰「聖誕老人功能錦標賽」，當「舉重妖精」硬舉50公斤、推動20公斤雪橇、單側提起12公斤壺鈴並完成風扇車，成為今年最高齡挑戰成功者。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1228x900_wmky_0_C20261213000076.jpg&q=75" alt="第6屆LKK4聖誕老人功能錦標賽13日在台北世貿一館舉行，91歲的月美阿嬤（中）參加六角槓硬舉項目，雙手握住六角槓舉起，工作人員在旁協助。她曾接受人工關節置換，今年以硬舉45公斤為挑戰目標。中央社記者王飛華攝 115年12月13日"></div><p align="center"><em>第6屆LKK4聖誕老人功能錦標賽13日在台北世貿一館舉行，91歲的月美阿嬤（中）參加六角槓硬舉項目，雙手握住六角槓舉起，工作人員在旁協助。她曾接受人工關節置換，今年以硬舉45公斤為挑戰目標。中央社記者王飛華攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1228x900_wmky_0_C20261213000076.jpg?w=1200&ssl=1&quality=75" alt="第6屆LKK4聖誕老人功能錦標賽13日在台北世貿一館舉行，91歲的月美阿嬤（中）參加六角槓硬舉項目，雙手握住六角槓舉起，工作人員在旁協助。她曾接受人工關節置換，今年以硬舉45公斤為挑戰目標。中央社記者王飛華攝 115年12月13日"></div><p align="center"><em>第6屆LKK4聖誕老人功能錦標賽13日在台北世貿一館舉行，91歲的月美阿嬤（中）參加六角槓硬舉項目，雙手握住六角槓舉起，工作人員在旁協助。她曾接受人工關節置換，今年以硬舉45公斤為挑戰目標。中央社記者王飛華攝 115年12月13日</em></p>
 
 親友團加油聲此起彼落、場邊教練團緊盯「千歲團」，這是「第6屆聖誕老人功能錦標賽」現場。今年共有133名年滿60歲的選手報名，其中10人已年滿80歲。他們多數有三高問題，有人裝有心臟支架、脊椎開過刀或換過人工關節，也有選手與骨質疏鬆症、帕金森氏症、腎臟病或失智症共處。
 
 91歲的陳月美是今年最高齡挑戰者，比賽哨聲響起，她表情平靜深吸一口氣，雙手緩緩放在六角槓，接續硬舉30公斤、40公斤及50公斤，讓現場歡聲雷動。隨後她來回推動20公斤雪橇，並單側提起12公斤壺鈴。雖然過程中數度坐下休息，才得以繼續完成3公里風扇車項目，但在親友團賣力加油下，她最終成功完成挑戰。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F2000x1333_wmky_81396688987404_202612130074000000.jpg&q=75" alt="第6屆LKK4聖誕老人功能錦標賽13日在台北世貿一館舉行，91歲的月美阿嬤參加風扇車項目，雙手握住活動把手，配合雙腳踩踏。她曾接受人工關節置換，持續透過肌力訓練維持身體活動能力。中央社記者王飛華攝 115年12月13日"></div><p align="center"><em>第6屆LKK4聖誕老人功能錦標賽13日在台北世貿一館舉行，91歲的月美阿嬤參加風扇車項目，雙手握住活動把手，配合雙腳踩踏。她曾接受人工關節置換，持續透過肌力訓練維持身體活動能力。中央社記者王飛華攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/2000x1333_wmky_81396688987404_202612130074000000.jpg?w=1200&ssl=1&quality=75" alt="第6屆LKK4聖誕老人功能錦標賽13日在台北世貿一館舉行，91歲的月美阿嬤參加風扇車項目，雙手握住活動把手，配合雙腳踩踏。她曾接受人工關節置換，持續透過肌力訓練維持身體活動能力。中央社記者王飛華攝 115年12月13日"></div><p align="center"><em>第6屆LKK4聖誕老人功能錦標賽13日在台北世貿一館舉行，91歲的月美阿嬤參加風扇車項目，雙手握住活動把手，配合雙腳踩踏。她曾接受人工關節置換，持續透過肌力訓練維持身體活動能力。中央社記者王飛華攝 115年12月13日</em></p>
 
 陳月美人生大半時間都奉獻給家庭，她曾在自來水廠工作，但婚後便將重心轉向家庭，長年照顧丈夫與兒孫，丈夫因為一場車禍，極仰賴長期照顧生活。陳月美的身體累積不少傷痛，她曾接受雙腳人工關節置換手術，也動過脊椎手術，肩膀韌帶更因受傷斷裂，手部力量也受到影響。
 
@@ -2786,7 +2752,7 @@ PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣�
 
 陳月美提到，曾有「粉絲」因為在Instagram上看到她的運動分享，特別在活動中前來打招呼，甚至有「小粉絲」帶著媽媽來看她，希望媽媽也能開始運動。這些互動讓她相當開心，也感受到自己的經驗或許能帶給更多人勇氣。運動不是年輕人的專利，高齡者也能透過適合的訓練方式提升身體能力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1350x900_wmky_0_C20261213000072.jpg&q=75" alt="91歲的月美阿嬤曾接受人工關節置換，經過持續肌力訓練，13日參加在台北世貿一館舉行的第6屆LKK4聖誕老人功能錦標賽，完成風扇車比賽後旁坐著場邊擦汗。她目前每週固定上2堂教練課，維持運動習慣。中央社記者王飛華攝 115年12月13日"></div><p align="center"><em>91歲的月美阿嬤曾接受人工關節置換，經過持續肌力訓練，13日參加在台北世貿一館舉行的第6屆LKK4聖誕老人功能錦標賽，完成風扇車比賽後旁坐著場邊擦汗。她目前每週固定上2堂教練課，維持運動習慣。中央社記者王飛華攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1350x900_wmky_0_C20261213000072.jpg?w=1200&ssl=1&quality=75" alt="91歲的月美阿嬤曾接受人工關節置換，經過持續肌力訓練，13日參加在台北世貿一館舉行的第6屆LKK4聖誕老人功能錦標賽，完成風扇車比賽後旁坐著場邊擦汗。她目前每週固定上2堂教練課，維持運動習慣。中央社記者王飛華攝 115年12月13日"></div><p align="center"><em>91歲的月美阿嬤曾接受人工關節置換，經過持續肌力訓練，13日參加在台北世貿一館舉行的第6屆LKK4聖誕老人功能錦標賽，完成風扇車比賽後旁坐著場邊擦汗。她目前每週固定上2堂教練課，維持運動習慣。中央社記者王飛華攝 115年12月13日</em></p>
 
 今天男子組第二高齡的是被大家喚作「黃叔公」的85歲黃義彰，他穩穩舉起85公斤的六角槓，讓一旁的人忍不住驚呼，黃義彰提到，「我最高舉過95公斤。」已經第4度挑戰「聖誕老人功能錦標賽」的他，將每年12月這場比賽視為自己的「年終考試」，檢視一整年的訓練成果，今年以分組第二名完成全部關卡。
 
@@ -2794,7 +2760,7 @@ PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣�
 
 黃義彰的妻子曾因跌倒骨折中斷打球，今年在他的鼓勵下，也開始做肌力訓練。談起為什麼持續訓練，黃義彰認為，把身體顧好，不給孩子添麻煩，和太太一起照顧好自己，偶爾陪伴孫子，就足夠了。（編輯：張雅淨）1151213
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1115x900_wmky_0_C20261213000075.jpg&q=75" alt="第6屆LKK4聖誕老人功能錦標賽13日在台北世貿一館舉行，85歲的黃叔公參加六角槓硬舉項目，雙手握住六角槓舉起，工作人員在旁觀察。黃叔公退休後持續運動，過去曾硬舉95公斤，每週固定進行肌力訓練。中央社記者王飛華攝 115年12月13日"></div><p align="center"><em>第6屆LKK4聖誕老人功能錦標賽13日在台北世貿一館舉行，85歲的黃叔公參加六角槓硬舉項目，雙手握住六角槓舉起，工作人員在旁觀察。黃叔公退休後持續運動，過去曾硬舉95公斤，每週固定進行肌力訓練。中央社記者王飛華攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1115x900_wmky_0_C20261213000075.jpg?w=1200&ssl=1&quality=75" alt="第6屆LKK4聖誕老人功能錦標賽13日在台北世貿一館舉行，85歲的黃叔公參加六角槓硬舉項目，雙手握住六角槓舉起，工作人員在旁觀察。黃叔公退休後持續運動，過去曾硬舉95公斤，每週固定進行肌力訓練。中央社記者王飛華攝 115年12月13日"></div><p align="center"><em>第6屆LKK4聖誕老人功能錦標賽13日在台北世貿一館舉行，85歲的黃叔公參加六角槓硬舉項目，雙手握住六角槓舉起，工作人員在旁觀察。黃叔公退休後持續運動，過去曾硬舉95公斤，每週固定進行肌力訓練。中央社記者王飛華攝 115年12月13日</em></p>
 
 ---
 
@@ -2860,7 +2826,7 @@ PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣�
 
 *2026-12-13 13:19｜更新：2026-12-13 14:11｜陳婕翎*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F963x1200_wmkn_0_C20261213003001.jpg&q=75" alt="世界衛生組織發布《2026全民健康覆蓋青年夥伴關係政策指南》，台灣年輕病友協會提出建議獲採納，甚至台灣以「Taiwan」被寫入官方文件。（台灣年輕病友協會提供） 中央社記者陳婕翎傳真 115年12月13日"></div><p align="center"><em>世界衛生組織發布《2026全民健康覆蓋青年夥伴關係政策指南》，台灣年輕病友協會提出建議獲採納，甚至台灣以「Taiwan」被寫入官方文件。（台灣年輕病友協會提供） 中央社記者陳婕翎傳真 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/963x1200_wmkn_0_C20261213003001.jpg?w=1200&ssl=1&quality=75" alt="世界衛生組織發布《2026全民健康覆蓋青年夥伴關係政策指南》，台灣年輕病友協會提出建議獲採納，甚至台灣以「Taiwan」被寫入官方文件。（台灣年輕病友協會提供） 中央社記者陳婕翎傳真 115年12月13日"></div><p align="center"><em>世界衛生組織發布《2026全民健康覆蓋青年夥伴關係政策指南》，台灣年輕病友協會提出建議獲採納，甚至台灣以「Taiwan」被寫入官方文件。（台灣年輕病友協會提供） 中央社記者陳婕翎傳真 115年12月13日</em></p>
 
 （中央社記者 陳婕翎 台北13日電）世界衛生組織發布「2026全民健康覆蓋青年夥伴關係政策指南」，台灣年輕病友協會提出青年健康政策參與建議獲採納，甚至台灣以「Taiwan」寫入官方文件，沒有任何China字眼。
 
@@ -2904,7 +2870,7 @@ PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣�
 
 *2026-12-13 13:03｜更新：2026-12-13 13:16｜蔡孟妤*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1545x900_wmkn_0_C20261213000052.jpg&q=75" alt="高雄壽山動物園孟加拉虎「小虎」即將迎來一歲生日，園方推出小虎慶生系列活動。（高雄市觀光局提供）中央社記者蔡孟妤傳真 115年12月13日"></div><p align="center"><em>高雄壽山動物園孟加拉虎「小虎」即將迎來一歲生日，園方推出小虎慶生系列活動。（高雄市觀光局提供）中央社記者蔡孟妤傳真 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1545x900_wmkn_0_C20261213000052.jpg?w=1200&ssl=1&quality=75" alt="高雄壽山動物園孟加拉虎「小虎」即將迎來一歲生日，園方推出小虎慶生系列活動。（高雄市觀光局提供）中央社記者蔡孟妤傳真 115年12月13日"></div><p align="center"><em>高雄壽山動物園孟加拉虎「小虎」即將迎來一歲生日，園方推出小虎慶生系列活動。（高雄市觀光局提供）中央社記者蔡孟妤傳真 115年12月13日</em></p>
 
 （中央社記者 蔡孟妤 高雄13日電）高雄壽山動物園孟加拉虎「小虎」即將迎來1歲生日，園方推出小虎慶生系列活動，19日有「萌虎慶生派對」；另19、20日和25、26、27日連2週末「老虎變裝」可免費入園。
 
@@ -2946,7 +2912,7 @@ PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣�
 
 *2026-12-13 12:24｜更新：2026-12-13 13:46｜楊思瑞*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1350x900_wmky_0_C20261213000056.jpg&q=75" alt="二仁溪河道廢棄物清理第2期專案13日在台南舉行開工典禮，環境部長彭啓明（右）、台南市政府副秘書長葉澤山（中）、台南市長當選人陳亭妃（左）出席。中央社記者楊思瑞攝 115年12月13日"></div><p align="center"><em>二仁溪河道廢棄物清理第2期專案13日在台南舉行開工典禮，環境部長彭啓明（右）、台南市政府副秘書長葉澤山（中）、台南市長當選人陳亭妃（左）出席。中央社記者楊思瑞攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1350x900_wmky_0_C20261213000056.jpg?w=1200&ssl=1&quality=75" alt="二仁溪河道廢棄物清理第2期專案13日在台南舉行開工典禮，環境部長彭啓明（右）、台南市政府副秘書長葉澤山（中）、台南市長當選人陳亭妃（左）出席。中央社記者楊思瑞攝 115年12月13日"></div><p align="center"><em>二仁溪河道廢棄物清理第2期專案13日在台南舉行開工典禮，環境部長彭啓明（右）、台南市政府副秘書長葉澤山（中）、台南市長當選人陳亭妃（左）出席。中央社記者楊思瑞攝 115年12月13日</em></p>
 
 （中央社記者 楊思瑞 台南13日電）台南市政府與高雄市政府共同推動二仁溪河道廢棄物清理第二期專案，由環境部補助約13億元專案經費，預計清理2萬2088萬噸歷史廢棄物，今天舉行開工典禮，預計2028年底完成。
 
@@ -2962,7 +2928,7 @@ PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣�
 
 台南市長黃偉哲告訴中央社記者，二仁溪過去被金屬污染造成環境問題，感謝此次環境部對經費全力支持，市府將確保工程如期如質執行，讓二仁溪真正成為乾淨河川。（編輯：陳清芳）1151213
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1350x900_wmky_0_C20261213000055.jpg&q=75" alt="台南市政府與高雄市政府共同推動二仁溪河道廢棄物清理第2期專案，預計清理2萬2088公噸歷史廢棄物。圖為二仁溪南萣橋附近水域。中央社記者楊思瑞攝 115年12月13日"></div><p align="center"><em>台南市政府與高雄市政府共同推動二仁溪河道廢棄物清理第2期專案，預計清理2萬2088公噸歷史廢棄物。圖為二仁溪南萣橋附近水域。中央社記者楊思瑞攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1350x900_wmky_0_C20261213000055.jpg?w=1200&ssl=1&quality=75" alt="台南市政府與高雄市政府共同推動二仁溪河道廢棄物清理第2期專案，預計清理2萬2088公噸歷史廢棄物。圖為二仁溪南萣橋附近水域。中央社記者楊思瑞攝 115年12月13日"></div><p align="center"><em>台南市政府與高雄市政府共同推動二仁溪河道廢棄物清理第2期專案，預計清理2萬2088公噸歷史廢棄物。圖為二仁溪南萣橋附近水域。中央社記者楊思瑞攝 115年12月13日</em></p>
 
 ---
 
@@ -2983,6 +2949,42 @@ PETALS由澳洲格里菲斯大學推動、澳洲辦事處支持，協助台灣�
 標籤：彭啓明、環境部、陳亭妃、高雄市政府、黃偉哲、台南市政府、二仁溪
 
 > 原文出處：[二仁溪污染整治最後一哩路開工　將清逾2萬噸廢棄物](https://www.cna.com.tw/news/ahel/202612130067.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 新北中和火警釀1死　平房全面燃燒起火原因待查
+
+*2026-12-13 22:50｜更新：2026-12-13 23:01｜王鴻國*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1356x900_wmky_0_C20261213003008.jpg?w=1200&ssl=1&quality=75" alt="新北市中和區13日晚間發生平房火警，警消全力搶救，仍在火場發現1具老人遺體。（翻攝照片）中央社記者王鴻國傳真 115年12月13日"></div><p align="center"><em>新北市中和區13日晚間發生平房火警，警消全力搶救，仍在火場發現1具老人遺體。（翻攝照片）中央社記者王鴻國傳真 115年12月13日</em></p>
+
+（中央社記者 王鴻國 新北13日電）新北市中和區中和路上平房今晚8時許發生火警，疑因屋內堆置大量雜物增加搶救困難，警消獲報到場已完全燃燒，火勢猛烈，警消撲滅火勢後在火場發現1老人遺體，起火原因待查。
+
+警消今晚8時17分獲報中和路民宅起火，消防人車迅速到場搶救，但因整間建築已陷入火海，並不斷竄出濃煙，經部署水線全力灌救，火勢直到8時36分控制，8時41分撲滅。
+
+警消表示，根據鄰居反映，屋內疑有一名80多歲獨居老人受困。由於火場內雜物堆積，增加搜救困難，警消清除雜物並持續搜索，直到晚間10時許才發現老人遺體。
+
+警消表示，這場火警共出動35車、80人前往搶救，初估燃燒面積約75平方公尺，起火原因待查。（編輯：李亨山）1151213
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：警消、新北市、火警、中和路、中和區
+
+> 原文出處：[新北中和火警釀1死　平房全面燃燒起火原因待查](https://www.cna.com.tw/news/asoc/202612130165.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

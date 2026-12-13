@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title><![CDATA[ABC News English（澳洲廣播公司英文）]]></title>
-  <updated>2026-12-13T21:20:54+00:00</updated>
+  <updated>2026-12-13T21:57:25+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,41 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-14/wa-farmers-losses-grocery-runs-woolworths-hack/107494318</id>
+    <title><![CDATA[Woolworths hack means slashed strawberries and 1,000km grocery run in WA]]></title>
+    <updated>2026-12-13T21:57:25+00:00</updated>
+    <author>
+      <name>Alistair Bates, Mark Bennett, and Neve Brissenden</name>
+    </author>
+    <content type="html"><![CDATA[<p>WA strawberry growers and pastoralists grapple with the fallout of the cyber attack that knocked Woolworths offline.
+</p>
+<hr/>
+<p>原文出處：<a href="https://www.abc.net.au/news/2026-12-14/wa-farmers-losses-grocery-runs-woolworths-hack/107494318">ABC News English（澳洲廣播公司英文）</a><br/>授權條款：版權屬澳洲廣播公司（ABC）及公眾<br/>ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。<br/>公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-14/wa-farmers-losses-grocery-runs-woolworths-hack/107494318"/>
+    <summary><![CDATA[WA strawberry growers and pastoralists grapple with the fallout of the cyber attack that knocked Woolworths offline.]]></summary>
+    <category term="Fruit Crops"/>
+    <category term="Fruit Growing"/>
+    <category term="Cyber Crime"/>
+    <category term="Supermarkets"/>
+    <published>2026-12-13T21:57:25+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-14/tim-tszyu-knock-out-loss-leads-to-retirement-speculation/107495430</id>
+    <title><![CDATA[Tszyu cleared of brain damage as boxing world split on his future]]></title>
+    <updated>2026-12-13T21:53:26+00:00</updated>
+    <content type="html"><![CDATA[<p>Tim Tszyu has been cleared of serious brain damage as the boxing world remains divided over whether Australia's fallen superstar should fight on.
+</p>
+<hr/>
+<p>原文出處：<a href="https://www.abc.net.au/news/2026-12-14/tim-tszyu-knock-out-loss-leads-to-retirement-speculation/107495430">ABC News English（澳洲廣播公司英文）</a><br/>授權條款：版權屬澳洲廣播公司（ABC）及公眾<br/>ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。<br/>公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-14/tim-tszyu-knock-out-loss-leads-to-retirement-speculation/107495430"/>
+    <summary><![CDATA[Tim Tszyu has been cleared of serious brain damage as the boxing world remains divided over whether Australia's fallen superstar should fight on.]]></summary>
+    <category term="Boxing"/>
+    <category term="Sport"/>
+    <published>2026-12-13T21:53:26+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-14/what-is-castle-law-and-what-would-it-change-in-the-nt/107486128</id>
     <title><![CDATA[What is 'castle law' and what would it change in the NT?]]></title>
@@ -149,18 +184,18 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624</id>
-    <title><![CDATA[Live: ASX to edge higher after Wall Street pulls out of dive, oil prices sink on renewed peace hopes]]></title>
+    <title><![CDATA[Live: Woolworths flags $180 million hit to sales as cyber fallout continues]]></title>
     <updated>2026-12-13T20:00:23+00:00</updated>
     <author>
       <name>Stephen Letts</name>
     </author>
-    <content type="html"><![CDATA[<p>The ASX is set to follow Wall Street's lead higher after oil prices and global interest rates fall. Follow the day's events and insights from our business reporters on the ABC News live markets blog.
+    <content type="html"><![CDATA[<p>Supply disruptions continue across Woolworths in the wake of a cyber attack. The ASX is set to follow Wall Street's lead higher after oil prices and global interest rates fall. Follow live.
 </p>
 <hr/>
 <p>原文出處：<a href="https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624">ABC News English（澳洲廣播公司英文）</a><br/>授權條款：版權屬澳洲廣播公司（ABC）及公眾<br/>ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。<br/>公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"/>
-    <summary><![CDATA[The ASX is set to follow Wall Street's lead higher after oil prices and global interest rates fall. Follow the day's events and insights from our business reporters on the ABC News live markets blog.]]></summary>
+    <summary><![CDATA[Supply disruptions continue across Woolworths in the wake of a cyber attack. The ASX is set to follow Wall Street's lead higher after oil prices and global interest rates fall. Follow live.]]></summary>
     <category term="Stock Market"/>
     <category term="Financial Markets"/>
     <category term="Currency"/>
@@ -190,7 +225,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-14/csiro-tick-induced-mammalian-meat-allergy-hotspots-qld-nsw/107487486</id>
-    <title><![CDATA[CSIRO reveals tick-induced meat allergy hotspots]]></title>
+    <title><![CDATA[CSIRO reveals tick-induced meat allergy hotspots as cases climb]]></title>
     <updated>2026-12-13T19:55:27+00:00</updated>
     <author>
       <name>Emma Johnson</name>
@@ -261,7 +296,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-14/greg-barns-quits-as-mercury-columnist-over-stadium-piece/107494202</id>
-    <title><![CDATA[Tasmanian columnist quits after paper rejects stadium opinion piece]]></title>
+    <title><![CDATA[Columnist quits over rejected piece on Tasmania's $1.5b stadium]]></title>
     <updated>2026-12-13T19:32:54+00:00</updated>
     <author>
       <name>Josh Duggan</name>
@@ -354,29 +389,6 @@
     <published>2026-12-13T18:30:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.abc.net.au/news/2026-12-14/jennifer-robinson-silenced-defamation-laws-gendered-violence/107473390</id>
-    <title><![CDATA[Lawyer for Amber Heard turns fight to defamation laws silencing women]]></title>
-    <updated>2026-12-13T18:30:00+00:00</updated>
-    <author>
-      <name>Georgia Hitch</name>
-    </author>
-    <content type="html"><![CDATA[<p>In a new documentary, internationally renowned human rights lawyer Jennifer Robinson examines how costly and public defamation court cases are used to silence women.
-</p>
-<hr/>
-<p>原文出處：<a href="https://www.abc.net.au/news/2026-12-14/jennifer-robinson-silenced-defamation-laws-gendered-violence/107473390">ABC News English（澳洲廣播公司英文）</a><br/>授權條款：版權屬澳洲廣播公司（ABC）及公眾<br/>ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。<br/>公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-14/jennifer-robinson-silenced-defamation-laws-gendered-violence/107473390"/>
-    <summary><![CDATA[In a new documentary, internationally renowned human rights lawyer Jennifer Robinson examines how costly and public defamation court cases are used to silence women.]]></summary>
-    <category term="Courts"/>
-    <category term="Human Rights"/>
-    <category term="Human Interest"/>
-    <category term="Women"/>
-    <category term="Journalism"/>
-    <category term="Crime"/>
-    <category term="Government and Politics"/>
-    <published>2026-12-13T18:30:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.abc.net.au/news/science/2026-12-14/the-forecast-this-summer-is-ev-charging-queues/107462600</id>
     <title><![CDATA[Charging queues forecast as EV uptake collides with holiday season]]></title>
     <updated>2026-12-13T18:30:00+00:00</updated>
@@ -417,6 +429,31 @@
     <published>2026-12-13T18:30:00+00:00</published>
   </entry>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-14/jennifer-robinson-silenced-defamation-laws-gendered-violence/107473390</id>
+    <title><![CDATA[Lawyer for Amber Heard turns fight to defamation laws silencing women]]></title>
+    <updated>2026-12-13T18:30:00+00:00</updated>
+    <author>
+      <name>Georgia Hitch</name>
+    </author>
+    <content type="html"><![CDATA[<p>In a new documentary, internationally renowned human rights lawyer Jennifer Robinson examines how costly and public defamation court cases are used to silence women.
+</p>
+<hr/>
+<p>原文出處：<a href="https://www.abc.net.au/news/2026-12-14/jennifer-robinson-silenced-defamation-laws-gendered-violence/107473390">ABC News English（澳洲廣播公司英文）</a><br/>授權條款：版權屬澳洲廣播公司（ABC）及公眾<br/>ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。<br/>公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-14/jennifer-robinson-silenced-defamation-laws-gendered-violence/107473390"/>
+    <summary><![CDATA[In a new documentary, internationally renowned human rights lawyer Jennifer Robinson examines how costly and public defamation court cases are used to silence women.]]></summary>
+    <category term="Courts"/>
+    <category term="Human Rights"/>
+    <category term="Human Interest"/>
+    <category term="Women"/>
+    <category term="Journalism"/>
+    <category term="Crime"/>
+    <category term="Government and Politics"/>
+    <category term="Documentaries"/>
+    <category term="Movies"/>
+    <published>2026-12-13T18:30:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2026-12-14/tasmanian-nurses-miss-out-graduate-jobs-state-service-cut/107473528</id>
     <title><![CDATA[Hundreds of Tasmanian nurses miss out on graduate jobs]]></title>
     <updated>2026-12-13T18:23:04+00:00</updated>
@@ -435,44 +472,5 @@
     <category term="Nurses"/>
     <category term="Public Sector"/>
     <published>2026-12-13T18:23:04+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-14/are-higher-interest-rates-really-such-a-bad-thing/107492736</id>
-    <title><![CDATA[Are higher interest rates really a bad thing?]]></title>
-    <updated>2026-12-13T18:00:00+00:00</updated>
-    <author>
-      <name>Jessica Irvine</name>
-    </author>
-    <content type="html"><![CDATA[<p>It's a commonly held view — among borrowers, at least — that higher interest rates are universally a bad thing.
-</p>
-<hr/>
-<p>原文出處：<a href="https://www.abc.net.au/news/2026-12-14/are-higher-interest-rates-really-such-a-bad-thing/107492736">ABC News English（澳洲廣播公司英文）</a><br/>授權條款：版權屬澳洲廣播公司（ABC）及公眾<br/>ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。<br/>公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-14/are-higher-interest-rates-really-such-a-bad-thing/107492736"/>
-    <summary><![CDATA[It's a commonly held view — among borrowers, at least — that higher interest rates are universally a bad thing.]]></summary>
-    <category term="Interest Rates"/>
-    <category term="Economy"/>
-    <category term="Cost of Living"/>
-    <published>2026-12-13T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-14/anupoll-dissatisfaction-grows/107494582</id>
-    <title><![CDATA[A new poll paints a stark picture of Australia's discontent]]></title>
-    <updated>2026-12-13T18:00:00+00:00</updated>
-    <author>
-      <name>Patricia Karvelas</name>
-    </author>
-    <content type="html"><![CDATA[<p>Australians are heading into this summer with confidence in the federal government at 26.3 per cent, lower than it was during the Black Summer fires.
-</p>
-<hr/>
-<p>原文出處：<a href="https://www.abc.net.au/news/2026-12-14/anupoll-dissatisfaction-grows/107494582">ABC News English（澳洲廣播公司英文）</a><br/>授權條款：版權屬澳洲廣播公司（ABC）及公眾<br/>ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。<br/>公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-14/anupoll-dissatisfaction-grows/107494582"/>
-    <summary><![CDATA[Australians are heading into this summer with confidence in the federal government at 26.3 per cent, lower than it was during the Black Summer fires.]]></summary>
-    <category term="Federal Government"/>
-    <category term="Federal Parliament"/>
-    <category term="ALP"/>
-    <category term="Community and Society"/>
-    <published>2026-12-13T18:00:00+00:00</published>
   </entry>
 </feed>

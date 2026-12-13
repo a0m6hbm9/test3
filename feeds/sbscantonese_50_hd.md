@@ -1,3 +1,13 @@
+### SBS九點半新聞 (2026 年 12 月 14 日)
+
+*2026-12-14 09:31*
+
+2026 年 12 月 14 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[SBS九點半新聞 (2026 年 12 月 14 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-930news-14122026/zcyz036ye)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 【文化360】《廣州十三行》（二）
 
 *2026-12-13 10:00*
@@ -485,13 +495,3 @@ Practise speaking the dialogue from episode #124 Talking about accessibility - �
 明年 1 月 1 日起，部份福利金將上調，近百萬人受惠。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[多項福利金明年元旦起增加3.9%](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/payment-boost-for-students-young-job-seekers-and-carers/mom5y58i7)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 【重返邦廸海灘】走出悲痛慶祝光明節 譴責仇恨延續凝聚力
-
-*2026-12-07 12:01*
-
-12 月 6 日數以萬計民眾聚集邦迪海灘，參與光明節慶祝活動。距離去年造成多人死亡的恐怖襲擊，至今近一年。政界及社區領袖藉活動呼籲社會團結，並譴責仇恨。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[【重返邦廸海灘】走出悲痛慶祝光明節 譴責仇恨延續凝聚力](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/hanukkah-celebrations-return-to-bondi-beach/vsehnixij)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準

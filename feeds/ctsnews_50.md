@@ -100,7 +100,7 @@
 
 ![](https://www.cts.com.tw/data/images/86/91/eb/05/8691eb05ae7ce451b7152f7a624dff4c.webp)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111598.jpg&q=75)
+![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111598.jpg)
 
 標籤：護理長、湮滅證據、醫檢師
 

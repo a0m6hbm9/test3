@@ -50,11 +50,11 @@
 
 不只球迷有福氣，也是Team Taiwan的重要契機。備戰明年11月登場的12強賽，要力拚衛冕，更要爭奧運資格。最強假想敵提前送上眼前，不論前線作戰、後勤情蒐，都得好好把握。
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB-5dk1h7La0%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjixcTpf44to%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSUAm6pej7us%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=1200&ssl=1&quality=75)
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
 
@@ -100,7 +100,7 @@
 
 ![](https://www.cts.com.tw/data/images/86/91/eb/05/8691eb05ae7ce451b7152f7a624dff4c.webp)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111598.jpg&q=75)
+![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111598.jpg)
 
 標籤：護理長、湮滅證據、醫檢師
 
@@ -164,11 +164,11 @@ JTBC新聞台記者說：「南韓國家情報院表示，正在確認金主愛�
 
 另外賴清德19日，也預計在黨中央舉行策略營，將召集包括台中市新竹縣等，6個縣市的首長當選人，安排現任首長分享施政經驗之餘，也協助新科首長在就職前熟悉市政運作，並藉此強化中央地方的政策協調，九合一選戰落幕幾家歡樂幾家愁，綠營重整旗鼓蓄勢待發。
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB-5dk1h7La0%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjixcTpf44to%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSUAm6pej7us%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=1200&ssl=1&quality=75)
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
 
@@ -452,11 +452,11 @@ JTBC新聞台記者說：「南韓國家情報院表示，正在確認金主愛�
 
 隨著時代轉變，刺繡產業也走向機械化，即便機器刺繡逐漸取代人工，謝玉華沒有放下手中的針線，持續用雙手延續傳統老工藝。
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB-5dk1h7La0%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjixcTpf44to%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSUAm6pej7us%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=1200&ssl=1&quality=75)
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
 
@@ -506,11 +506,11 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 鈴木誠也披教士新戰袍 學長達比修有親眼見證
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB-5dk1h7La0%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjixcTpf44to%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSUAm6pej7us%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=1200&ssl=1&quality=75)
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
 
@@ -606,11 +606,11 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 從曾經的影子歌后，到如今唱出屬於自己的名字，歲月更迭歌聲依舊，林淑容始終懷抱對音樂的熱愛，唱著屬於自己的故事。
 
-![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB-5dk1h7La0%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjixcTpf44to%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSUAm6pej7us%2Fmaxresdefault.jpg&q=75)
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
 

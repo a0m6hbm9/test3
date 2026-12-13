@@ -1,3 +1,13 @@
+### https://tw.news.yahoo.com/%E8%B5%B7%E5%BA%8A%E5%88%A5%E6%80%A5%E8%91%97%E5%96%9D…
+
+*2026-12-13 22:07｜Cofacts 真的假的（社群查核資料）*
+
+https://tw.news.yahoo.com/%E8%B5%B7%E5%BA%8A%E5%88%A5%E6%80%A5%E8%91%97%E5%96%9D%E6%B0%B4-%E9%86%AB%E7%A4%BA%E8%AD%A6-%E5%8F%A3%E8%85%94%E7%B4%B0%E8%8F%8C%E9%87%8F-%E6%AF%94%E7%B3%9E%E4%BE%BF%E5%A4%9A10%E5%80%8D-100900431.html
+
+> 原文出處：[https://tw.news.yahoo.com/%E8%B5%B7%E5%BA%8A%E5%88%A5%E6%80%A5%E8%91%97%E5%96%9D…](https://cofacts.tw/article/1ygarb204sip6)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### https://www.facebook.com/share/r/18yoAZpLAb/?mibextid=wwXIfr
 
 *2026-12-13 19:57｜Cofacts 真的假的（社群查核資料）*
@@ -991,13 +1001,3 @@ https://news.tvbs.com.tw/life/4064261?utm_source=facebook&utm_medium=fbarticleco
 https://youtube.com/shorts/tJtaCznjIZo?si=-jXVpuPtfskWS75E
 
 > 原文出處：[https://youtube.com/shorts/tJtaCznjIZo?si=-jXVpuPtfskWS75E](https://cofacts.tw/article/1ogy19gnmqgtv)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### https://www.youtube.com/shorts/fAb6fCDunDQ?si=1GkFNhhijD8mBSDJ
-
-*2026-12-13 05:00｜Cofacts 真的假的（社群查核資料）*
-
-https://www.youtube.com/shorts/fAb6fCDunDQ?si=1GkFNhhijD8mBSDJ
-
-> 原文出處：[https://www.youtube.com/shorts/fAb6fCDunDQ?si=1GkFNhhijD8mBSDJ](https://cofacts.tw/article/2q6mlda7j60r9)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
