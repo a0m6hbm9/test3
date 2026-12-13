@@ -48,13 +48,13 @@ The comedians starred in the successful Monty Python troupe, but in recent years
 
 
 ---
-### Lacey Turner forced to withdraw from Strictly after injury
+### Republicans win last two House seats of midterms following Louisiana runoffs
 
-*2026-12-12 21:06*
+*2026-12-13 11:33*
 
-The EastEnders star and her professional dance partner Vito Coppola were due to appear in Saturday's semi-final show.
+Saturday's vote was triggered after no candidate won a majority in November's midterm elections.
 
-> 原文出處：[Lacey Turner forced to withdraw from Strictly after injury](https://www.bbc.co.uk/news/articles/cm62p9gw82kyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Republicans win last two House seats of midterms following Louisiana runoffs](https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -128,16 +128,6 @@ More than 100 rallies were held on Saturday in at least 84 cities as protesters 
 
 
 ---
-### How to keep your parcels safe from thieves ahead of Christmas
-
-*2026-12-13 01:30*
-
-Experts share tips on how to prevent doorstep parcel theft and what to do if your parcel is stolen.
-
-> 原文出處：[How to keep your parcels safe from thieves ahead of Christmas](https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 500 applications and no luck: A top student's battle to find a job in China
 
 *2026-12-12 22:59*
@@ -148,13 +138,23 @@ For Chinese graduates, the belief that degrees will lead to a better life is cru
 
 
 ---
-### Beau Greaves becomes second woman in history to win match at World Darts Championship
+### Lacey Turner forced to withdraw from Strictly after injury
 
-*2026-12-12 23:25*
+*2026-12-12 21:06*
 
-Beau Greaves dominates James Wade 3-0 for her first World Darts Championship victory, while scratch golfer Jack Drayton makes a dream debut.
+The EastEnders star and her professional dance partner Vito Coppola were due to appear in Saturday's semi-final show.
 
-> 原文出處：[Beau Greaves becomes second woman in history to win match at World Darts Championship](https://www.bbc.co.uk/sport/darts/articles/crq5v600x54zo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Lacey Turner forced to withdraw from Strictly after injury](https://www.bbc.co.uk/news/articles/cm62p9gw82kyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### The Chase star in hospital after falling ill before panto
+
+*2026-12-13 11:21*
+
+Merseyside's Theatre Royal says Mark Labbett, nicknamed The Beast, was "seriously unwell".
+
+> 原文出處：[The Chase star in hospital after falling ill before panto](https://www.bbc.co.uk/news/articles/c84gnwg5nzgxo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -168,13 +168,13 @@ The author behind the massively popular series will not be on the red carpet at 
 
 
 ---
-### Escaped tiger recaptured alive in India after a week on loose
+### How to keep your parcels safe from thieves ahead of Christmas
 
-*2026-12-13 02:25*
+*2026-12-13 01:30*
 
-The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.
+Experts share tips on how to prevent doorstep parcel theft and what to do if your parcel is stolen.
 
-> 原文出處：[Escaped tiger recaptured alive in India after a week on loose](https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[How to keep your parcels safe from thieves ahead of Christmas](https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -198,23 +198,23 @@ Packaging is becoming more elaborate as shoppers look for something to keep or t
 
 
 ---
-### Is it safe for teens to lift weights? What the evidence says
+### Grieving donkey in search of new best friend
 
-*2026-12-10 01:27*
+*2026-12-09 06:05*
 
-A look at why gyms impose restrictions on under 16s - and whether the rules are justified.
+The donkeys visited care homes, churches and community events together over many years.
 
-> 原文出處：[Is it safe for teens to lift weights? What the evidence says](https://www.bbc.co.uk/news/articles/c9772jz3rr1lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Grieving donkey in search of new best friend](https://www.bbc.co.uk/news/articles/cky862npddlpo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
-### Louise Minchin says she had toe amputations after Arctic challenge
+### A £17 foundation bought online left a burning rash. Here's how to spot fake make-up
 
-*2026-12-08 22:15*
+*2026-12-10 12:03*
 
-The broadcaster says the procedure due to frostbite meant for weeks she could not do simple things.
+Giorgia Aloi details the skin reaction her mother got from a counterfeit foundation and experts share tips on how to spot the fakes.
 
-> 原文出處：[Louise Minchin says she had toe amputations after Arctic challenge](https://www.bbc.co.uk/news/articles/cmpdwp4pgvxvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[A £17 foundation bought online left a burning rash. Here's how to spot fake make-up](https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -235,6 +235,16 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 Beauty dreams, missing machines and thousands of pounds lost. Nicola Goodwin investigates.
 
 > 原文出處：[Lasers and Lies: Exposing the Beauty Blaggers](https://www.bbc.co.uk/iplayer/episode/m0035bt3?at_mid=mmulHBkTmh&at_campaign=Lasers_and_Lies_Exposing_the_Beauty_Blaggers_news_rail&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035bt3&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Lasers_and_Lies_Exposing_the_Beauty_Blaggers_news_rail&at_bbc_team=BBC&at_creation=News)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Can Andy Burnham Take The “Big Decisions”?
+
+*2026-12-12 19:00*
+
+Paddy and Laura talk about what will be in Andy Burnham's ten-year plan next week.
+
+> 原文出處：[Can Andy Burnham Take The “Big Decisions”?](https://www.bbc.co.uk/sounds/play/p0pr11t3?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -278,6 +288,16 @@ The United States are powerhouses of women's football and head into the 2027 Wom
 
 
 ---
+### More glory for Greaves with dominant win over Wade
+
+*2026-12-12 23:25*
+
+Beau Greaves dominates James Wade 3-0 for her first World Darts Championship victory, while scratch golfer Jack Drayton makes a dream debut.
+
+> 原文出處：[More glory for Greaves with dominant win over Wade](https://www.bbc.co.uk/sport/darts/articles/crq5v600x54zo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Drama, chaos and uncertainty - a game to sum up Man City's season
 
 *2026-12-12 21:19*
@@ -285,23 +305,3 @@ The United States are powerhouses of women's football and head into the 2027 Wom
 Manchester City's dramatic 3-3 draw against Chelsea sums up Enzo Maresca's side's chaotic season and 101 minutes of action encapsulates the lack of control they possess both on and off the pitch.
 
 > 原文出處：[Drama, chaos and uncertainty - a game to sum up Man City's season](https://www.bbc.co.uk/sport/articles/cm782gl93d3yo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Liverpool's goalscoring problems prove costly for Iraola
-
-*2026-12-12 19:03*
-
-Liverpool failed to score at Anfield for the fourth time in the Premier League this season in the draw with Leeds. Do they have a goal problem?
-
-> 原文出處：[Liverpool's goalscoring problems prove costly for Iraola](https://www.bbc.co.uk/sport/football/articles/cx5y102nv08ro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Lopes knocks out Oliveira in 58 seconds to win BMF title
-
-*2026-12-13 06:56*
-
-Diego Lopes produces a career-best performance to knock out champion Charles Oliveira in 58 seconds and win the BMF title at UFC 335 in Las Vegas.
-
-> 原文出處：[Lopes knocks out Oliveira in 58 seconds to win BMF title](https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c5lyk8wg2w1jo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準

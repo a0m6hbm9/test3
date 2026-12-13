@@ -1,6 +1,6 @@
 ### 高市首相将在赴美出席G20峰会期间与欧盟委员会主席冯德莱恩举行会谈
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 高市首相将在赴美出席G20峰会期间与欧盟委员会主席冯德莱恩举行会谈
 
@@ -18,17 +18,21 @@
 
 日本政府希望通过磋商，敦促欧盟方面能使日本车获得与欧盟制造车辆相同的待遇。
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[高市首相将在赴美出席G20峰会期间与欧盟委员会主席冯德莱恩举行会谈](https://www3.nhk.or.jp/nhkworld/zh/news/20261213_RS10/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 白宫称美中首脑将于15日以共进晚餐的形式举行会谈
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 白宫称美中首脑将于15日以共进晚餐的形式举行会谈
 
 美国白宫公布，美国总统特朗普与中国国家主席习近平将于12月15日以共进晚餐的形式举行会谈。 白宫12日公布了将在美国南部佛罗里达州迈阿密举行的二十国集团（G20）峰会的日程安排。根据该日程安排，特朗普将于14日主持以经济增长和放宽管制为主题的会议，之后还将出席午餐会，并与土耳其总统埃尔多安举行会谈，参加与越南的贸易协定签字仪式。 15日将召开以能源和AI等为议题的会议。此外，作为二十国集团轮值主席国的首脑，特朗普还将举行记者会。 除此之外，特朗普与习近平还将于15日以共进晚餐的形式举行会谈。这将是两位领导人今年第四次面对面地举行会谈。 围绕关税和出口管制等问题的美中贸易摩擦的“休战”将于下个月到期。在此次会谈中，双方将围绕延长期限等以经济领域为主的问题进行什么样的磋商，备受关注。
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 > 原文出處：[白宫称美中首脑将于15日以共进晚餐的形式举行会谈](https://www3.nhk.or.jp/nhkworld/zh/news/20261213de90746/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -36,7 +40,7 @@
 ---
 ### 乌克兰能源设施遭袭击加剧 儿童生命今冬将遭到最严重威胁
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 乌克兰能源设施遭袭击加剧 儿童生命今冬将遭到最严重威胁
 
@@ -50,15 +54,19 @@
 
 此外，随着气温下降以及俄方对能源设施袭击的加剧，联合国儿童基金会敲响了警钟，指出“对乌克兰的儿童来说，这可能是自军事入侵开始以来，生命遭到最严重威胁的冬天”。
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[乌克兰能源设施遭袭击加剧 儿童生命今冬将遭到最严重威胁](https://www3.nhk.or.jp/nhkworld/zh/news/20261213de90732/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 塞尔维亚军工厂大爆炸已致11人身亡
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 在塞尔维亚首都贝尔格莱德市中心西南方向20多公里处的巴里奇镇，一家军工厂于12月12日发生了大爆炸，目前已有11人死亡，1700多人受伤。 这家工厂生产军方也使用的高性能爆炸物。目前，当地已宣布进入紧急状态，并疏散居民。 现场拍摄的视频显示，工厂附近许多住宅的屋顶被掀翻，窗户玻璃被震碎，可见爆炸产生的冲击波威力巨大。 在首都贝尔格莱德的医院，伤者接连不断地被送来接受救治。 一名受伤男子说：“巨大的爆炸把我们像玩偶一样炸飞。门窗等被彻底破坏。”
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 > 原文出處：[塞尔维亚军工厂大爆炸已致11人身亡](https://www3.nhk.or.jp/nhkworld/zh/news/20261213de90739/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -66,7 +74,7 @@
 ---
 ### 有报道称美国提议向伊朗提供援助但被伊方拒绝
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 有报道称美国提议向伊朗提供援助但被伊方拒绝
 
@@ -82,17 +90,21 @@
 
 在伊朗，燃料短缺和流感传播已带来严重的问题，为了减少能源消耗和防止流感蔓延，政府采取了临时措施，将属于平日的9日和12日改为了假日。
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[有报道称美国提议向伊朗提供援助但被伊方拒绝](https://www3.nhk.or.jp/nhkworld/zh/news/20261213de90729/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 北朝鲜绑架事件受害者家属指出不应放任异常状况持续下去
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 北朝鲜绑架事件受害者家属指出不应放任异常状况持续下去
 
 日本政府将每年12月10日至16日定为“北朝鲜人权问题宣传周”。12日，日本政府在东京都内举行了与北朝鲜绑架问题相关的研讨会。 研讨会上，绑架受害者家属会代表、初中一年级时遭到绑架的横田Megumi的弟弟横田拓也发表了讲话。他说：“绑架事件已过去49年，我们的家人至今仍日复一日地被迫过着漫长而痛苦的生活，甚至连逃离的自由都被剥夺。难道要任由这种不正常的状况持续下去吗？希望大家对此感到愤怒。” 横田拓也还谈到了美国总统特朗普11月在中国出席亚太经合组织领导人会议之际曾表示有意与朝鲜劳动党总书记金正恩举行会谈。他说：“虽然会谈最终未能实现，但期待以将于本月举行的二十国集团峰会为契机，美朝关系能够取得进展，并对日朝关系产生影响。”横田呼吁日本政府促成日朝首脑会谈，为绑架受害者回国创造条件。
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 > 原文出處：[北朝鲜绑架事件受害者家属指出不应放任异常状况持续下去](https://www3.nhk.or.jp/nhkworld/zh/news/20261212de90703/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -100,7 +112,7 @@
 ---
 ### 国际新闻团体等抗议俄延长《北海道新闻》记者拘留期限
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 国际新闻团体等抗议俄延长《北海道新闻》记者拘留期限
 
@@ -112,13 +124,15 @@
 
 在此之上，声明指出，“延长拘留期限是俄罗斯总统府持续打压外国媒体的又一例证”，并呼吁日本政府等通过所有外交手段向俄罗斯当局施压，促使这名记者获释。
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[国际新闻团体等抗议俄延长《北海道新闻》记者拘留期限](https://www3.nhk.or.jp/nhkworld/zh/news/20261212de90506/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 中国福建少年儿童访问那霸与当地同龄人开展交流
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 中国福建少年儿童访问那霸与当地同龄人开展交流
 
@@ -134,13 +148,15 @@
 
 冲绳的一位初中三年级学生表示：“虽然性别、年龄、国籍不同，语言也不通，但我感觉大家的心是相通的。”
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[中国福建少年儿童访问那霸与当地同龄人开展交流](https://www3.nhk.or.jp/nhkworld/zh/news/20261212_ML04/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 日本拟将2027财年起5年期间防卫费增至约66.3万亿日元
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 围绕修改安全保障相关三文件，日本首相高市早苗表明方针，拟将从2027财年起的5年期间的防卫费设定为约66.3万亿日元，在2031财年，使防卫费与安全保障相关经费的总额达到国内生产总值（GDP）的3%左右。
 
@@ -152,13 +168,15 @@
 
 鉴于防卫费的规模及财源已基本确定，日本政府和执政党决定，为在年内完成三文件的修改，加紧就如何对待无核三原则、是否应拥有核动力潜艇等问题展开探讨。
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[日本拟将2027财年起5年期间防卫费增至约66.3万亿日元](https://www3.nhk.or.jp/nhkworld/zh/news/20261211de90478/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 日本银行将在货币政策决策会议上讨论加息
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 日本央行日本银行将从12月17日起召开为期两天的货币政策决策会议。虽然日本银行在上次会议上判断，趋势性通货膨胀率已达到2%的目标，但鉴于金融环境依然宽松，物价面临上行压力，日本银行计划，围绕将政策利率从目前的约1.25%上调至约1.5%展开讨论。
 
@@ -170,13 +188,15 @@
 
 日本银行今年6月和9月也曾加息。如果此次决定加息，将是自1989年以来时隔37年首次在一年内加息3次。
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[日本银行将在货币政策决策会议上讨论加息](https://www3.nhk.or.jp/nhkworld/zh/news/20261211de90452/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 自民党有意见认为在安保三文件中明确无核三原则方针并无益处
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 自民党有意见认为在安保三文件中明确无核三原则方针并无益处
 
@@ -188,15 +208,19 @@
 
 另一方面，据悉，也有议员对在三文件中明确政府方针表明了积极看法，针对这一问题的讨论还将继续进行。
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[自民党有意见认为在安保三文件中明确无核三原则方针并无益处](https://www3.nhk.or.jp/nhkworld/zh/news/20261211_ML03/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 英伟达将加强半导体确认措施
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 针对美国半导体巨头英伟达公司的尖端半导体通过违规途径落入中国之手的嫌疑，该公司表示将加强有关应对措施，例如，保留提供给部分客户的半导体的所有权，从而确保能够随时掌握半导体所在位置及使用者信息。 英伟达CEO黄仁勋12月10日在参加美国国会众议院情报特别委员会的一场闭门听证会时所提交的声明中提到了上述应对措施。 声明称：“根据近期的报道，令人遗憾的是，英伟达的半导体似乎的确通过违规途径落入了中国之手。”声明表示，英伟达将采取的主要应对措施有：保留提供给云服务运营商的安装有半导体的系统的所有权，从而构建一个能够随时掌握半导体所在位置及使用者信息的机制；定期开展实地核查；构建能够确认半导体识别信息及安装地点的机制；要求云服务运营商披露最终用户信息。
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 > 原文出處：[英伟达将加强半导体确认措施](https://www3.nhk.or.jp/nhkworld/zh/news/20261211_ML02/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -204,7 +228,7 @@
 ---
 ### 生活问答 寒冬来临！防火基础知识②取暖器使用注意事项
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 生活问答 寒冬来临！防火基础知识②取暖器使用注意事项
 
@@ -218,13 +242,15 @@
 
 （以上是截至2026年12月8日的信息）
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[生活问答 寒冬来临！防火基础知识②取暖器使用注意事项](https://www3.nhk.or.jp/nhkworld/zh/news/20261211_ML01/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 以色列新政府获得议会信任 内塔尼亚胡卸任总理
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 以色列新政府获得议会信任 内塔尼亚胡卸任总理
 
@@ -238,13 +264,15 @@
 
 艾森科特新政府随即宣告成立，以色列政权时隔4年实现更迭，内塔尼亚胡卸任总理。内塔尼亚胡在信任投票前发表讲话称，艾森科特拟组建的是一个“由恐怖主义支持者操控的政府”，以此对其敌视的阿拉伯裔政党所支持的新政府予以了谴责，并强调了重掌政权的决心。
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[以色列新政府获得议会信任 内塔尼亚胡卸任总理](https://www3.nhk.or.jp/nhkworld/zh/news/20261211_RS01/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 普京称俄方有信心控制整个顿涅茨克州
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 俄罗斯总统普京12月10日在莫斯科举行记者会，并回答了来自公众的提问。关于进攻乌克兰，普京表示：“成果良好，俄军正在继续进军，对此充满信心。”
 
@@ -256,13 +284,15 @@
 
 另一方面，普京未提及《北海道新闻》记者被俄罗斯安全部门拘押的问题。
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[普京称俄方有信心控制整个顿涅茨克州](https://www3.nhk.or.jp/nhkworld/zh/news/20261211_RS08/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 被俄拘押北海道新闻记者的母亲呼吁早日释放其子
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 被俄拘押北海道新闻记者的母亲呼吁早日释放其子
 
@@ -274,13 +304,15 @@
 
 她最后呼吁道：“希望能早日见到我的儿子。如果能让他获释，哪怕是冒着生命危险，我也愿意去莫斯科静坐示威。我每天都在为他祈祷，希望他能早日获释。”
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[被俄拘押北海道新闻记者的母亲呼吁早日释放其子](https://www3.nhk.or.jp/nhkworld/zh/news/20261211_RS06/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 硖合宪三领取诺贝尔化学奖
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 今年的诺贝尔奖颁奖典礼于12月10日在瑞典斯德哥尔摩举行，诺贝尔化学奖获得者、东京理科大学荣誉教授硖合宪三接受了瑞典国王授予的纪念奖章和奖状。
 
@@ -290,13 +322,15 @@
 
 颁奖典礼结束后，硖合在会场接受了记者采访，他说：“能直接从瑞典国王手中接过诺贝尔纪念奖章，我深感荣幸。诺贝尔奖是科研界的最高荣誉，我深切感受到了此项殊荣的分量。”
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[硖合宪三领取诺贝尔化学奖](https://www3.nhk.or.jp/nhkworld/zh/news/20261211de89923/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 特朗普称有意延长美中贸易战“休战”期
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 美国总统特朗普已表示有意将即将于明年1月10日到期的美中贸易摩擦“休战”期予以延长。
 
@@ -308,13 +342,15 @@
 
 关于美中贸易摩擦，双方在去年10月的首脑会晤中同意“休战”，包括美国降低追加关税，而中国则暂停加强对稀土相关产品的出口限制等。在今年9月的会晤中，双方决定将“休战”期延长至明年的1月10日。
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[特朗普称有意延长美中贸易战“休战”期](https://www3.nhk.or.jp/nhkworld/zh/news/20261211_RS09/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 熊本縣苓北町 色彩鮮豔的「高貴海扇蛤」出貨旺季
 
-*2026-12-12 00:04｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-12 00:04*
 
 熊本縣苓北町 色彩鮮豔的「高貴海扇蛤」出貨旺季
 
@@ -328,13 +364,15 @@
 
 此公司將持續出貨至2027年3月左右，但佔整體8成的16萬顆，預計將在2026年內分送到九州為主的各個地區。
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[熊本縣苓北町 色彩鮮豔的「高貴海扇蛤」出貨旺季](https://www3.nhk.or.jp/nhkworld/zt/news/20261211_ML01/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 以色列议会将对新政府举行信任投票 内塔尼亚胡卸任可能性增大
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 以色列议会将于当地时间12月10日，对最大在野党党首艾森科特拟定组建的新政府举行信任投票。
 
@@ -348,13 +386,15 @@
 
 另一方面，内塔尼亚胡在8日发布的视频声明中表示：“必须竭尽全力阻止新政府成立。”外界预计，双方博弈将持续至信任投票前的最后一刻。
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[以色列议会将对新政府举行信任投票 内塔尼亚胡卸任可能性增大](https://www3.nhk.or.jp/nhkworld/zh/news/20261210de89357/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 英伟达公布称黄仁勋年度基本工资降至1美元
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 英伟达公布称黄仁勋年度基本工资降至1美元
 
@@ -368,13 +408,15 @@
 
 报告还指出，在2028财年结束前，公司也不会向黄仁勋发放任何现金绩效薪酬。
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[英伟达公布称黄仁勋年度基本工资降至1美元](https://www3.nhk.or.jp/nhkworld/zh/news/20261210de89524/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 台湾高铁将追加购买12列以新干线为基础的新型列车
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 台湾高铁将追加购买12列以新干线为基础的新型列车
 
@@ -388,13 +430,15 @@
 
 得益于半导体等产业的蓬勃发展，台湾经济发展势头良好，高铁时常满员，难以预订到对号座，运营公司希望通过引进新型列车等提升出行便利性。
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[台湾高铁将追加购买12列以新干线为基础的新型列车](https://www3.nhk.or.jp/nhkworld/zh/news/20261210_RS19/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 生活问答 寒冬来临！防火基础知识①取暖器的检查要点
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 生活问答 寒冬来临！防火基础知识①取暖器的检查要点
 
@@ -406,13 +450,15 @@
 
 （以上是截至2026年12月7日的信息）
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[生活问答 寒冬来临！防火基础知识①取暖器的检查要点](https://www3.nhk.or.jp/nhkworld/zh/news/20261210_ML04/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 俄法院决定将被拘日本记者的拘留期限延长至明年3月
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 俄法院决定将被拘日本记者的拘留期限延长至明年3月
 
@@ -428,17 +474,21 @@
 
 随后，他对相关人士的支持表达了感谢，并表示，“我是《北海道新闻》的一名记者，仅此而已”，从而否认了间谍指控。
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[俄法院决定将被拘日本记者的拘留期限延长至明年3月](https://www3.nhk.or.jp/nhkworld/zh/news/20261210de89352/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 鲁比奥称美中首脑会谈有助于管控双方分歧
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 12月9日，美国国务卿鲁比奥在国务院出席了年终记者会。鲁比奥在记者会上谈及美国总统特朗普与中国国家主席习近平预计下周在美国南部佛罗里达州举行的首脑会谈时表示，会谈至少有助于管控双方分歧，他以此强调举行会谈本身就具有积极意义。
 
 关于预计下周在佛罗里达州举行的二十国集团（G20）领导人峰会期间举行的今年第四次美中首脑会谈，鲁比奥表示，虽然会谈并不能保证双方在存在严重分歧的领域取得重大突破，但至少有助于管控分歧，从而防止在军事或经济领域发生意外事态。他以此强调，两国领导人直接开展对话本身就具有积极意义。
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 > 原文出處：[鲁比奥称美中首脑会谈有助于管控双方分歧](https://www3.nhk.or.jp/nhkworld/zh/news/20261210_ML01/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -446,11 +496,13 @@
 ---
 ### 美联储决定将政策利率上调0.25个百分点
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 美联储决定将政策利率上调0.25个百分点
 
 美国联邦储备委员会（FRB）12月8日起召开了为期两天的货币政策会议，宣布决定将政策利率上调0.25个百分点。这是美联储自今年9月启动加息以来，在最近两次会议中首次加息，政策利率区间由此调整为4.0%至4.25%。 与会者对政策利率的预测显示，2027年底的利率中位数为4.6%，较上次、即今年9月公布的预测值上调了0.5个百分点，预计明年还将进行两次加息。 美联储主席沃什在记者会上表示：“通胀率依然处于过高水平。这不仅会像经济学教科书中所述的那样，从宏观经济层面给经济带来负面影响，更严重的是，它还会侵蚀人们的幸福感，成为美国民众，尤其是低收入群体所承受的极为沉重且最不公平的负担之一。我们美联储正致力于解决这一问题。” 此外，沃什还表示：“美联储是真诚且稳健的，既要进行审慎的考量，也要在决策时展现出坚定的决心。”
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 > 原文出處：[美联储决定将政策利率上调0.25个百分点](https://www3.nhk.or.jp/nhkworld/zh/news/20261210de89349/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -458,7 +510,7 @@
 ---
 ### 日本政府已着手协调在安保三文件中明确写入有关无核三原则的立场
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 围绕安全保障相关三文件的修订，日本政府已着手协调，拟明确写入关于无核三原则的立场。
 
@@ -472,13 +524,15 @@
 
 另一方面，自民党内部也有人担心，此举可能会导致其他国家误以为日本改变了核政策。预计有关方面将就文件的最终措辞进行协调。
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[日本政府已着手协调在安保三文件中明确写入有关无核三原则的立场](https://www3.nhk.or.jp/nhkworld/zh/news/20261210_ML03/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 台灣高鐵將追加採購相當於1240億日圓的日系新幹線新型列車
 
-*2026-12-12 00:04｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-12 00:04*
 
 台灣高鐵將追加採購相當於1240億日圓的日系新幹線新型列車
 
@@ -494,13 +548,15 @@
 
 受惠於以半導體產業為首的強勁經濟表現等，台灣高鐵經常出現對號座一票難求的擁擠情況，未來將透過引進新型列車等方式持續提升搭乘便利性。
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[台灣高鐵將追加採購相當於1240億日圓的日系新幹線新型列車](https://www3.nhk.or.jp/nhkworld/zt/news/20261210_ML01/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 京都市計劃於2027年度內啟動公車票價「雙重價格」制度
 
-*2026-12-12 00:04｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-12 00:04*
 
 京都市計劃於2027年度內啟動公車票價「雙重價格」制度
 
@@ -512,13 +568,15 @@
 
 市政府計畫於2027年度內啟動「雙重價格」制度，這將是日本為因應過度旅遊問題首次引進大眾交通票價「雙重價格」的制度。
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[京都市計劃於2027年度內啟動公車票價「雙重價格」制度](https://www3.nhk.or.jp/nhkworld/zt/news/20261210_ML04/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 俄法院決定將被拘日本記者的拘留期限延長至明年3月
 
-*2026-12-12 00:04｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-12 00:04*
 
 俄法院決定將被拘日本記者的拘留期限延長至明年3月
 
@@ -534,13 +592,15 @@
 
 隨後，他對相關人士的支持表達了感謝，並表示，「我是《北海道新聞》的一名記者，僅此而已」，否認了間諜指控。
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[俄法院決定將被拘日本記者的拘留期限延長至明年3月](https://www3.nhk.or.jp/nhkworld/zt/news/20261210de89352/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 自民黨舉行幹部會議討論是否應擁有核動力潛艦
 
-*2026-12-12 00:04｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-12 00:04*
 
 自民黨舉行幹部會議討論是否應擁有核動力潛艦
 
@@ -554,13 +614,15 @@
 
 自民黨表示，將在黨內進一步展開討論，並與日本維新會進行協商，以推進修訂安全保障相關3文件的相關討論。
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[自民黨舉行幹部會議討論是否應擁有核動力潛艦](https://www3.nhk.or.jp/nhkworld/zt/news/20261210_ML05/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 東京地鐵進行自動駕駛技術測試
 
-*2026-12-12 00:04｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-12 00:04*
 
 東京地鐵（Tokyo Metro）正在致力於引進一種新型自動駕駛技術，即使只有未持有駕駛員執照的工作人員，列車也能正常運行。12月8日，該公司公開了這項技術的測試情況。
 
@@ -572,13 +634,15 @@
 
 東京地鐵計劃在2027年度結束前，在部分列車上引進該系統。
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[東京地鐵進行自動駕駛技術測試](https://www3.nhk.or.jp/nhkworld/zt/news/20261210_ML06/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 秋田縣大館市推出智慧型手機自動語音導覽服務
 
-*2026-12-12 00:04｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-12 00:04*
 
 秋田縣大館市推出智慧型手機自動語音導覽服務
 
@@ -594,13 +658,15 @@
 
 參與開發此服務的秋田大學情報數據科學部助教佐佐木一織表示：「這項服務能自動判斷觀光客所在位置並播放語音導覽，不需要複雜操作就能輕鬆上手是最大特色。希望大家能將目光放在沿途風景等，讓它成為漫步街頭時的好夥伴。」
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[秋田縣大館市推出智慧型手機自動語音導覽服務](https://www3.nhk.or.jp/nhkworld/zt/news/20261210_ML02/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 是木雕還是食物？ 福岡縣北九州市木雕展
 
-*2026-12-12 00:04｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-12 00:04*
 
 一場栩栩如生重現食物的木雕藝術作品展，正在福岡縣北九州市舉行。
 
@@ -608,13 +674,15 @@
 
 參觀者還可以在會場參加猜謎，將實際的食物和木雕作品進行比較，猜出哪個是藝術品。
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[是木雕還是食物？ 福岡縣北九州市木雕展](https://www3.nhk.or.jp/nhkworld/zt/news/20261210_ML03/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 水产厅就太平洋蓝鳍金枪鱼新增捕捞配额召开会议 谋求公平分配
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 鉴于不久前召开的国际会议敲定了日本对太平洋蓝鳍金枪鱼的新增捕捞配额，日本水产厅从12月9日开始召开相关会议，以便就新增配额的分配问题向各地渔业人员等听取意见。由于新增配额数量有限，在分配过程中，能否确保公平性、征得利益相关方的理解成为关注的焦点。
 
@@ -628,13 +696,15 @@
 
 鉴于新增配额数量有限，在分配过程中，能否确保不同地区和不同渔业种类之间的公平性，征得利益相关方的理解成为关注的焦点。
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[水产厅就太平洋蓝鳍金枪鱼新增捕捞配额召开会议 谋求公平分配](https://www3.nhk.or.jp/nhkworld/zh/news/20261209de89277/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 俄外交部：日本在北海道部署导弹“绝对不能容忍”
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 俄外交部：日本在北海道部署导弹“绝对不能容忍”
 
@@ -648,13 +718,15 @@
 
 声明还警告称：“如果这项计划得以实施，我们将别无选择，只能采取反制措施以抵消这种威胁。”
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[俄外交部：日本在北海道部署导弹“绝对不能容忍”](https://www3.nhk.or.jp/nhkworld/zh/news/20261209de89235/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 自民党举行干部会议讨论是否应拥有核动力潜艇
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 自民党举行干部会议讨论是否应拥有核动力潜艇
 
@@ -668,15 +740,19 @@
 
 自民党表示，将在党内进一步开展讨论，并与日本维新会进行协商，以推进修订安全保障相关三文件的相关讨论。
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[自民党举行干部会议讨论是否应拥有核动力潜艇](https://www3.nhk.or.jp/nhkworld/zh/news/20261209_ML06/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 静冈县政府制定富士山救险直升机收费标准
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 关于富士山封山期间出动防灾直升机救助遇险人员的收费标准，静冈县政府在12月8日的县议会会议上表示，计划根据燃油费等成本进行计算，每飞行5分钟收取1万1800日元。 静冈县政府此前表示，作为防止富士山封山期间发生登山遇险的应对措施，将与山梨县政府共同推行防灾直升机救援收费制度。 在已经实施防灾直升机救援收费制度的埼玉县，每飞行5分钟收取8000日元。静冈县政府参考了这一收费标准，同时考虑到燃油价格上涨以及富士山救援工作的难度，制定了上述收费方案。 此外，静冈县政府还表示，封山期间进入富士山六合目及以上区域的登山者，必须提前提交登山申报表；未提交申报表或提交虚假申报的人员，将被处以最高5万日元的罚款。 静冈县政府计划就上述内容与山梨县政府进一步协调，并于明年2月向县议会提交相关条例草案。
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 > 原文出處：[静冈县政府制定富士山救险直升机收费标准](https://www3.nhk.or.jp/nhkworld/zh/news/20261209_RS26/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -684,9 +760,11 @@
 ---
 ### 生活问答 预防雪地驾车事故⑦确认路况
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 在日本，冬季驾车时，为避免汽车打滑或车辆被困于风雪之中，有些地区的司机需要做好应对冰雪的准备。本期来谈一谈出发前确认路况的重要性。 岐阜县飞驒地区以古老的街道和独特的景观而闻名，是一个颇受欢迎的观光地。2025年2月，当地处于大雪警报发布期间，4名外国游客驾驶未安装冬季轮胎的租赁汽车，被困在路上，其后受到警方救助。 在积雪覆盖的道路上驾车，安装冬季轮胎是必不可少的。但是，即使安装了冬季轮胎，如果外出途中因发生交通事故或道路拥堵而导致通行受阻，也有可能被困在路上。 预计将出现大雪或暴风雪时，应避免非紧急不必要的外出。如果目的地或行驶路线有可能受到冰雪影响，出发前务必确认路况。 在日本国土交通省的日语网站“おしえて！雪ナビ”上，可以查到日本各地冬季的道路信息和气象信息。此外，还有一些网站通过地图标示出道路沿线监控摄像头的位置。点击摄像头图标，就可以近乎实时地了解当地的积雪等情况，确认路面和道路周边的状况。 如果确认上述信息后仍感到不放心，请重新考虑一下这次出行是否真的有必要。决定“不出门”，也是一种恰当的选择。 （以上是截至2026年12月4日的信息）
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 > 原文出處：[生活问答 预防雪地驾车事故⑦确认路况](https://www3.nhk.or.jp/nhkworld/zh/news/20261209_ML04/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -694,7 +772,7 @@
 ---
 ### 俄法院驳回被拘《北海道新闻》记者的律师提出的不服申诉
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 俄法院驳回被拘《北海道新闻》记者的律师提出的不服申诉
 
@@ -706,15 +784,19 @@
 
 今井的拘留期限即将于12日到期，据相关人士透露，莫斯科的另一家法院将于9日审理是否延长其拘留期限。
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[俄法院驳回被拘《北海道新闻》记者的律师提出的不服申诉](https://www3.nhk.or.jp/nhkworld/zh/news/20261209_RS16/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 德国极右翼政党州议员当选州长 二战后尚属首次
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 在德国东部的萨安州、即萨克森-安哈尔特州，德国选择党的一名州议会议员当选州长，该政党在德国部分州被认定为极右翼组织。德国在二战后基于对纳粹时代的反思，一直高度重视包容性与多样性，而被认定为极右翼组织的政党的州议员当选州长在二战后尚属首次。 在今年9月举行的萨安州州议会选举中，主张对移民和难民采取排斥性政策的德国选择党成为州议会第一大党。州议会12月8日举行州长选举投票，德国选择党议员乌尔里希·西格蒙德在第二轮投票中获得了过半数的44票，从而当选为州长。这一票数也超过了德国选择党在州议会的席位总数。 在萨安州州长选举结果出炉后，德国选择党联合领导人魏德尔在接受媒体采访时再次表示，该政党将力争在2029年的下届联邦议会选举中成为执政党，执掌政府。 一直拒绝与德国选择党合作的德国总理默茨则发表声明称，这一选举结果“对我国而言是一个重大转折点”。他强调指出：“今天有许多人感到不安、心怀恐惧，但我们的国家是强大的，我国自由民主主义的精神也是强大的。”
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 > 原文出處：[德国极右翼政党州议员当选州长 二战后尚属首次](https://www3.nhk.or.jp/nhkworld/zh/news/20261209_RS15/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -722,9 +804,11 @@
 ---
 ### 中俄高官一致认为要“坚决制止日本再武装图谋” 日方予以反驳
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 中国外交部长王毅12月8日在北京会见了到访的俄罗斯联邦安全会议秘书绍伊古。 据中国外交部消息，“双方一致认为要坚定捍卫二战成果和战后国际秩序，坚决制止日本再武装图谋，决不允许军国主义死灰复燃”。 此外，双方还就亚太及周边地区局势等问题协调了立场，达成了广泛共识。 另一方面，中国外交部发言人毛宁在8日的记者会上，回答中国媒体有关今年是太平洋战争爆发85周年，而原日军袭击美国珍珠港导致战争爆发一事的提问时表示：“中美都是联合国安理会常任理事国，维护战后国际秩序、防止军国主义复活，是两国的共同责任。” 对此，日本内阁官房长官木原稔在9日上午的记者会上表示：“我国在战后始终拥护自由、民主与法治，不仅为亚洲，也为世界的繁荣做出了贡献。” 在此之上，木原还反驳道：“日本专守防卫的基本方针始终没有改变，保持及行使的防卫力也控制在‘必要最小限度’，中方的相关言论完全站不住脚。日本今后也将继续坚持走和平国家道路。”此外，他还表示：“我们期待中俄两国能在国际社会中发挥建设性作用。”
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 > 原文出處：[中俄高官一致认为要“坚决制止日本再武装图谋” 日方予以反驳](https://www3.nhk.or.jp/nhkworld/zh/news/20261209_RS14/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -732,7 +816,7 @@
 ---
 ### 中俄一致認為要「堅決制止日本再武裝圖謀」 日方予以反駁
 
-*2026-12-12 00:04｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-12 00:04*
 
 中國外交部長王毅於12月8日在北京會見了到訪的俄羅斯聯邦安全會議秘書蕭伊古（Sergei Shoigu）。
 
@@ -746,13 +830,15 @@
 
 在此之上，木原還反駁道：「日本專守防衛的基本方針始終沒有改變，行使及保持的防衛力也控制在『必要最小限度』，中方的相關說法完全站不住腳。日本未來也將繼續堅持走和平國家的道路。」此外，他還表示：「我們期待中俄兩國能在國際社會中發揮建設性作用。」
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[中俄一致認為要「堅決制止日本再武裝圖謀」 日方予以反駁](https://www3.nhk.or.jp/nhkworld/zt/news/20261209_RS14/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 德島縣美波町 幫海龜清洗龜殼迎新年
 
-*2026-12-12 00:04｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-12 00:04*
 
 12月7日，在以赤蠵龜產卵地聞名的德島縣美波町，當地博物館在新年來臨之前舉辦了「除垢」活動，幫館中飼養的海龜清洗龜殼。
 
@@ -764,13 +850,15 @@
 
 這座博物館在新年將從元旦起開放，因此海龜也會立即上工。
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[德島縣美波町 幫海龜清洗龜殼迎新年](https://www3.nhk.or.jp/nhkworld/zt/news/20261209_ML01/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 大阪海遊館 4隻阿拉斯加州獲救海獺與民眾見面
 
-*2026-12-12 00:04｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-12 00:04*
 
 大阪海遊館 4隻阿拉斯加州獲救海獺與民眾見面
 
@@ -780,15 +868,19 @@
 
 在此之前，日本國內只有三重縣鳥羽水族館的一隻海獺；這也是海遊館自2017年以來，睽違9年再度有海獺與民眾見面。
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[大阪海遊館 4隻阿拉斯加州獲救海獺與民眾見面](https://www3.nhk.or.jp/nhkworld/zt/news/20261209_ML02/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 东京地铁公司进行自动驾驶技术测试
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 东京地铁公司（Tokyo Metro）正在致力于引进一种新型自动驾驶技术，以确保即使只有不持驾驶员执照的工作人员，列车也能正常运行。12月8日，该公司公开了这项技术的测试情况。 测试时，列车驾驶室内的工作人员无需操作操纵杆，列车便能自动驶向下一站。 东京地铁公司目前已实现由系统自动控制列车的加速、减速以及进站停车。如果引进这套自动驾驶技术，将不再需要操作操纵杆，紧急停车等操作也可以通过按下按钮等方式完成。 公司方表示，引进这套技术后，即使只有不持驾驶员执照的工作人员，列车也能正常运行，从而有助于应对今后因人口减少等因素导致的驾驶员短缺问题。 东京地铁公司计划在2027财年年底前，在部分列车上引进该系统。
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 > 原文出處：[东京地铁公司进行自动驾驶技术测试](https://www3.nhk.or.jp/nhkworld/zh/news/20261208de88550/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -796,7 +888,7 @@
 ---
 ### 京都市计划于2027财年内启动公交票价“双重定价”制度
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 京都市计划于2027财年内启动公交票价“双重定价”制度
 
@@ -808,13 +900,15 @@
 
 市政府计划于2027财年内启动“双重定价”制度，这将是日本为应对过度旅游问题首次引入公共交通票价“双重定价”的制度。
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[京都市计划于2027财年内启动公交票价“双重定价”制度](https://www3.nhk.or.jp/nhkworld/zh/news/20261208de88621/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 中国今年前11个月贸易顺差达1万1595亿美元
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 中国今年前11个月贸易顺差达1万1595亿美元
 
@@ -822,13 +916,15 @@
 
 受内需低迷的影响，中国企业纷纷加大产品的出口力度。对于中国贸易顺差不断扩大的情况，欧盟、美国等的不满之声也日益高涨。
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[中国今年前11个月贸易顺差达1万1595亿美元](https://www3.nhk.or.jp/nhkworld/zh/news/20261208de88623/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 珍珠港事件85周年悼念仪式举行 日本自卫队海上幕僚长首次出席
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 引发太平洋战争的原日军对珍珠港的袭击至今已过去85年，当地时间12月7日，一个悼念遇难者的仪式在俯瞰夏威夷珍珠港的纪念公园举行。
 
@@ -844,17 +940,21 @@
 
 仪式结束后，日本自卫队海上幕僚长斋藤聪表示：“能够首次参加此次活动，我感到意义重大。如今，美国已成为坚定的盟友和最亲密的朋友。海上自卫队将与美国海军一道履行职责，为本地区的和平、稳定和繁荣做出贡献。”
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[珍珠港事件85周年悼念仪式举行 日本自卫队海上幕僚长首次出席](https://www3.nhk.or.jp/nhkworld/zh/news/20261208_RS14/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### ICC缔约国大会决定成立与美国开展对话的联络小组
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 ICC缔约国大会决定成立与美国开展对话的联络小组
 
 国际刑事法院（ICC）缔约国大会12月7日在荷兰海牙闭幕。鉴于美国将国际刑事法院列入制裁名单，会议与会方达成共识，决定成立与美国开展对话的联络小组，要求美国撤销制裁。 国际刑事法院缔约方共有125个国家和地区，本次缔约国大会历时一周。 鉴于美国特朗普政府将国际刑事法院列入制裁名单，会议与会方就如何应对这一问题进行了讨论。与会方一致表示，将要求美国撤销制裁，指出“要把解除那些威胁到法院运转的措施作为首要工作”，并决定成立一个与美国开展对话的联络小组。 会议称，联络小组最多由11个国家和地区组成，成员将于今年年底前选定。联络小组成立后将立即着手与国际刑事法院非缔约国开展对话。 日本政府一直强调，国际刑事法院与美国等非缔约国开展对话至关重要。日方是否会加入上述联络小组，令人关注。
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 > 原文出處：[ICC缔约国大会决定成立与美国开展对话的联络小组](https://www3.nhk.or.jp/nhkworld/zh/news/20261208_RS12/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -862,11 +962,13 @@ ICC缔约国大会决定成立与美国开展对话的联络小组
 ---
 ### 高市首相位列2026年全球最具影响力女性榜首
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 高市首相位列2026年全球最具影响力女性榜首
 
 美国财经杂志《福布斯》12月7日公布2026年全球最具影响力女性榜单，日本首相高市早苗位列榜首。 《福布斯》每年都会基于国家和企业的规模、受关注程度等指标、以政治、经济等领域为范畴评选出100位全球最具影响力女性。 去年排名第三的高市在今年的榜单中升至榜首。就其理由，评选方认为，日本自民党在今年2月的众议院选举中取得压倒性胜利，这表明高市所秉持的强硬路线得到了信任。 评选方还指出：高市将AI和半导体置于国家发展战略的核心地位；高市拒绝撤回在国会就所谓“台湾有事”进行的答辩，此举引发日本与中国近年来最激烈的对立。 在今年的榜单中，排名第二的是欧盟委员会主席冯德莱恩，接下来依次是意大利总理梅洛尼、墨西哥总统辛鲍姆，排名前四位的都是政治领袖。另外，超过4成的上榜女性来自科技和金融领域。
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 > 原文出處：[高市首相位列2026年全球最具影响力女性榜首](https://www3.nhk.or.jp/nhkworld/zh/news/20261208_RS15/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -874,7 +976,7 @@ ICC缔约国大会决定成立与美国开展对话的联络小组
 ---
 ### 又有中国海警船在冲绳县尖阁诸岛附近侵入日本领海
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 又有中国海警船在冲绳县尖阁诸岛附近侵入日本领海
 
@@ -888,17 +990,21 @@ ICC缔约国大会决定成立与美国开展对话的联络小组
 
 在尖阁诸岛附近海域，中国海警船已多次侵入日本领海，本月5日至6日曾有两艘，7日曾有四艘中国海警船侵入日本领海。
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[又有中国海警船在冲绳县尖阁诸岛附近侵入日本领海](https://www3.nhk.or.jp/nhkworld/zh/news/20261208_ML04/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 生活问答 预防雪地驾车事故⑥出行前的准备
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 生活问答 预防雪地驾车事故⑥出行前的准备
 
 在日本，冬季驾车时，为避免汽车打滑或车辆被困于风雪之中，有些地区的司机需要做好应对冰雪的准备。本期来谈一谈驾车出行前的准备。 如果车上有积雪，出发前请务必将其清除。行驶中如果积雪滑落至挡风玻璃上，就会遮挡驾驶员视线，如果积雪落到车后，则可能对后方车辆造成危险。 如果挡风玻璃等车体部位因降雪或严寒而结霜，需要利用专用刮雪板或汽车所具备的吹暖风、电热等功能进行除霜，确保驾驶员视野无阻后再出发。 此外，鞋底沾附的积雪可能导致打滑，从而对踩油门及刹车踏板的操作造成影响，因此上车前请务必清除粘附在鞋底的积雪。 （以上是截至2026年12月3日的信息）
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 > 原文出處：[生活问答 预防雪地驾车事故⑥出行前的准备](https://www3.nhk.or.jp/nhkworld/zh/news/20261208_ML03/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -906,9 +1012,11 @@ ICC缔约国大会决定成立与美国开展对话的联络小组
 ---
 ### 中国国务院副总理张国清兼任上海市委书记
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 围绕中国上海市一把手、市委书记陈吉宁被报道因涉嫌严重违纪违法正接受调查一事，中国国营媒体新华社报道称，中国国务院副总理张国清兼任上海市委书记一职。 新华社11月曾报道，上海市委书记陈吉宁因涉嫌严重违纪违法，正在接受审查调查。陈吉宁身为在党内地位仅次于最高领导层的中央政治局委员，外界一度认为其未来有望进入最高领导层。 此后，官方未再发布有关陈吉宁的消息，在此情况下，12月7日，新华社报道称，国务院副总理张国清兼任上海市委书记一职。 据信，陈吉宁已被免职。 张国清现年62岁，与陈吉宁同龄，曾担任辽宁省委书记等职，后跻身中央政治局委员，2023年3月起担任国务院副总理。 上海市委书记是一个十分重要的职务，国家主席习近平、国务院总理李强，以及前国家主席江泽民等都曾担任过这一职务。张国清是否会在明年下半年召开的五年一度的中国共产党全国代表大会上进入最高领导层，成为外界关注的焦点。
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 > 原文出處：[中国国务院副总理张国清兼任上海市委书记](https://www3.nhk.or.jp/nhkworld/zh/news/20261208_ML01/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -916,11 +1024,13 @@ ICC缔约国大会决定成立与美国开展对话的联络小组
 ---
 ### 中国外交部就JR马喰町站杀人案表示遗憾 称中国没有仇日教育
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 中国外交部就JR马喰町站杀人案表示遗憾 称中国没有仇日教育
 
 关于一名中国籍男子涉嫌11月30日在日本东京都中央区JR马喰町站将一名日本女大学生推下站台致其身亡的事件，中国外交部发言人毛宁表示：“这是一起谁都不愿看到的悲剧，我们对此表示遗憾。”鉴于东京都知事小池百合子就事件表示“那个国家从早到晚都在播放抗日电影”，毛宁称，中国没有所谓的“仇日教育”。 关于小池知事的发言，有中国媒体的记者在中国外交部12月7日的例行记者会上询问发言人有何评论。 毛宁首先就事件表示：“这是一起谁都不愿看到的悲剧，我们对此表示遗憾，相信案件将依法依规得到处理。” 她接着指出：“中国没有所谓的‘仇日教育’。我们铭记历史，不是为了延续仇恨，而是为了让战争不再重演。”她进一步强调：“日方个别人以偏概全、操弄舆论、挑动仇恨，这才是真正值得担忧和警惕的。”
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 > 原文出處：[中国外交部就JR马喰町站杀人案表示遗憾 称中国没有仇日教育](https://www3.nhk.or.jp/nhkworld/zh/news/20261208de88081/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -928,11 +1038,13 @@ ICC缔约国大会决定成立与美国开展对话的联络小组
 ---
 ### 化学诺奖得主硖合宪三鼓励年轻一代创造新事物
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 化学诺奖得主硖合宪三鼓励年轻一代创造新事物
 
 为了出席诺贝尔奖颁奖典礼而到访瑞典斯德哥尔摩的东京理科大学荣誉教授硖合宪三，当地时间12月7日出席了由诺贝尔基金会主办的新闻发布会。 新闻发布会在位于斯德哥尔摩的瑞典皇家科学院举行，出席人士除了荣获诺贝尔化学奖的硖合之外，还有诺贝尔物理学奖和经济学奖的得主。 在新闻发布会上，当被问及对年轻一代的赠言时，硖合表示：“化学是一门非常有趣的学问，它能够创造出前所未有的化合物。对于那些渴望创造新事物的年轻一代来说，未来是光明的。我要为他们加油，希望能助一臂之力。” 关于今后希望探究的科学领域，硖合说是“生命的起源”。他指出：“解开这一谜题绝非易事，长期以来，它一直是个有待攻克的难关。为了探明生命的起源，就有必要弄清‘同手性’的起源，这也是我的研究领域。” 硖合计划于当地时间8日登上诺贝尔讲座的讲台进行纪念演讲。
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 > 原文出處：[化学诺奖得主硖合宪三鼓励年轻一代创造新事物](https://www3.nhk.or.jp/nhkworld/zh/news/20261208_RS04/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -940,7 +1052,7 @@ ICC缔约国大会决定成立与美国开展对话的联络小组
 ---
 ### 高市首相位列2026年《富比世》全球最具影響力女性榜首
 
-*2026-12-12 00:04｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-12 00:04*
 
 高市首相位列2026年《富比世》全球最具影響力女性榜首
 
@@ -954,13 +1066,15 @@ ICC缔约国大会决定成立与美国开展对话的联络小组
 
 在今年的榜單中，排名第2的是歐盟執委會主席范德賴恩（Ursula von der Leyen），接下來依次是義大利總理梅洛尼、墨西哥總統薛恩鮑姆（Claudia Sheinbaum），排名前4位的都是政治領袖。另外，超過4成的上榜女性來自科技和金融領域。
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[高市首相位列2026年《富比世》全球最具影響力女性榜首](https://www3.nhk.or.jp/nhkworld/zt/news/20261208_RS15/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 中国举办最大规模航展 或为彰显陆海空综合军事实力
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 中国举办最大规模航展 或为彰显陆海空综合军事实力
 
@@ -976,17 +1090,21 @@ ICC缔约国大会决定成立与美国开展对话的联络小组
 
 此外，航展还展出了军用的人形机器人和四足行走机器人以及中国海军实际运用的驱逐舰等舰艇，不仅有航空装备，陆上和海上装备也同台亮相。据观察，中国有意通过航展彰显其陆海空综合军事实力。
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[中国举办最大规模航展 或为彰显陆海空综合军事实力](https://www3.nhk.or.jp/nhkworld/zh/news/20261207de87966/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 进军海外的日本企业超6成认为印度最具发展前景 连续5年第一
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 进军海外的日本企业超6成认为印度最具发展前景 连续5年第一
 
 在一项以进军海外的日本企业为对象的调查中，在被问及哪些国家或地区今后最具发展前景时，超过六成的企业回答是“印度”，使其连续5年位居榜首。 日本国际协力银行（JBIC）每年以进军海外的日本制造业企业为对象实施调查，今年共得到524家企业的回答。 在调查中，关于“今后三年左右，哪些国家或地区最具发展前景”这一多选问题，回答“印度”的企业占比为61.3%，使其连续5年排名第一。 从行业来看，在“汽车”、 “化学”、“电机与电子”以及“一般机械”这四大主要行业中，印度均位居首位。 另一方面，在被问及海外机构的营业利润率情况时，在印度设有基地的企业中，仅有19.2%的企业认为营业利润率较高，占比不到两成。 相比之下，在中国、美国和泰国设有基地的企业中，认为当地营业利润率较高的占比分别为45.8%、43.4%和43.3％。可见，印度在盈利性方面仍面临课题。
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 > 原文出處：[进军海外的日本企业超6成认为印度最具发展前景 连续5年第一](https://www3.nhk.or.jp/nhkworld/zh/news/20261207de87978/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -994,7 +1112,7 @@ ICC缔约国大会决定成立与美国开展对话的联络小组
 ---
 ### 日本儿童家庭厅就儿童使用SNS问题汇总最终报告大纲
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 针对儿童使用社交媒体（SNS）的问题，日本儿童家庭厅在12月7日召开的有识之士会议上汇总了最终报告大纲。大纲提出暂不设置统一的年龄限制，但同时要求社交媒体平台对用户进行年龄核验等。在海外，由于担心儿童使用社交媒体可能会被卷入犯罪或对身心健康造成影响，已有越来越多的国家设置了年龄限制。
 
@@ -1006,17 +1124,21 @@ ICC缔约国大会决定成立与美国开展对话的联络小组
 
 儿童家庭厅打算在年内汇总出最终报告，并向明年召开的国会常会提交法律修正案。
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[日本儿童家庭厅就儿童使用SNS问题汇总最终报告大纲](https://www3.nhk.or.jp/nhkworld/zh/news/20261207de87963/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### YouTube宣布纯AI音乐不再参与付费订阅收益分成
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 YouTube宣布纯AI音乐不再参与付费订阅收益分成
 
 美国科技巨头“谷歌”旗下的“YouTube”宣布，完全由AI制作的音乐将被排除在付费订阅服务的收益分成范围之外。此举旨在通过采取相关措施来保障音乐人的收入。 随着利用AI制作音乐等现象日益普遍，YouTube于12月4日宣布，将推出新的应对措施。 其中，完全由AI制作的音乐将被排除在付费订阅服务的收益分成范围之外。 YouTube会根据播放量，将付费订阅服务获得的收入分配给内容创作者等。但如果AI制作的音乐播放量增加，音乐人和唱片公司的收入可能会因此减少。YouTube希望通过采取相关措施，保障音乐人等的收入。 此外，YouTube还将调整音乐推荐功能，优先推送人工创作的作品，以减少低质量AI音乐的传播。 另外，YouTube还将引入一套自动检测机制，识别利用AI模仿歌手声音制作的内容。歌手可以自行选择要求删除相关内容，或允许其继续保留。
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 > 原文出處：[YouTube宣布纯AI音乐不再参与付费订阅收益分成](https://www3.nhk.or.jp/nhkworld/zh/news/20261207de87684/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1024,7 +1146,7 @@ YouTube宣布纯AI音乐不再参与付费订阅收益分成
 ---
 ### Anthropic与OpenAI：部分加密技术有漏洞 加强对策
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 Anthropic与OpenAI：部分加密技术有漏洞 加强对策
 
@@ -1036,13 +1158,15 @@ Anthropic与OpenAI：部分加密技术有漏洞 加强对策
 
 另一方面，两家公司表示，不会公开发现漏洞的具体方法及时间；对于广泛用于各个领域的加密技术，为了防止AI模型被用于开发攻击加密技术的新型手段，目前正在加强安全措施。
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[Anthropic与OpenAI：部分加密技术有漏洞 加强对策](https://www3.nhk.or.jp/nhkworld/zh/news/20261207_RS14/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 生活问答 预防雪地驾车事故⑤及早更换轮胎
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 生活问答 预防雪地驾车事故⑤及早更换轮胎
 
@@ -1054,15 +1178,19 @@ Anthropic与OpenAI：部分加密技术有漏洞 加强对策
 
 （以上是截至2026年12月2日的信息）
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[生活问答 预防雪地驾车事故⑤及早更换轮胎](https://www3.nhk.or.jp/nhkworld/zh/news/20261207_ML03/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 以色列在野第一大党党魁向总统汇报称组建联合政府已成为可能
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 以色列在野第一大党“正直党”党魁艾森科特12月6日晚通过社交媒体平台发布视频声明称，自己向总统作了汇报，表示组建政府已成为可能。艾森科特应总统要求就组建下一届联合政府一直在与其他党派开展协商。 在就组建下一届联合政府进行的协商中，艾森科特与在此前的大选中并肩作战的其他在野党就联手组建政府达成了协议，在此基础上，艾森科特还与同内塔尼亚胡领导的政党联合执政的犹太教宗教政党不断进行协商，希望他们也能成为新的执政联盟一分子。 艾森科特在视频声明中表示：“必须尽快与现任政府实现政权更迭。我们现在要做的是组建新政府，踏上一条虽然艰难、但通往稳定的道路。”他以此强调，要在继续争取宗教政党加入执政联盟的同时，努力组建由自己领导的政府。 以色列议会近期将举行信任投票，如果能获得多数赞成，艾森科特将成为新一任总理、组建新一届政府，现任总理内塔尼亚胡则将卸任。 不过，如果未能成功争取到宗教政党的加入，艾森科特就有必要寻求“第三方势力”阿拉伯裔政党等的支持。由于艾森科特阵营内部有议会议员对此持反对态度，议会的信任投票前景如何，目前尚难预料。
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 > 原文出處：[以色列在野第一大党党魁向总统汇报称组建联合政府已成为可能](https://www3.nhk.or.jp/nhkworld/zh/news/20261207_RS08/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1070,11 +1198,13 @@ Anthropic与OpenAI：部分加密技术有漏洞 加强对策
 ---
 ### 内塔尼亚胡呼吁议会议员在信任投票中投反对票
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 内塔尼亚胡呼吁议会议员在信任投票中投反对票
 
 鉴于以色列在野第一大党“正直党”党魁艾森科特向总统汇报称组建政府已成为可能，现任总理内塔尼亚胡12月6日通过社交媒体发布了一份其领导的右翼政党“利库德集团”的声明。 声明指出，艾森科特正试图组建一个由支持恐怖主义的盟友支配的少数派执政党领导的政府。声明谴责称，艾森科特拟组建的政府依赖于内塔尼亚胡总理所敌视的阿拉伯裔政党。 关于议会近期将举行的信任投票，声明呼吁议员投下反对票。声明称：“凡是通过赞成或弃权等方式助力这一灾难性政权的人都将作为不光彩的存在留在历史记忆中，并终将受到历史的审判。” 声明指出，“在面临来自外部的巨大威胁之际，团结才是拯救以色列的唯一选择”，从而再次强调，新政府应当是一个包含利库德集团在内的“民族团结政府”。
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 > 原文出處：[内塔尼亚胡呼吁议会议员在信任投票中投反对票](https://www3.nhk.or.jp/nhkworld/zh/news/20261207_RS09/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1082,11 +1212,13 @@ Anthropic与OpenAI：部分加密技术有漏洞 加强对策
 ---
 ### 诺贝尔化学奖得主硖合宪三按惯例在诺贝尔博物馆留下签名
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 诺贝尔化学奖得主硖合宪三按惯例在诺贝尔博物馆留下签名
 
 为出席诺贝尔奖颁奖典礼到访瑞典首都斯德哥尔摩的东京理科大学荣誉教授硖合宪三，当地时间12月6日造访了诺贝尔博物馆，并参加了在馆内咖啡厅的椅子上签名的活动。 按照惯例，每年的诺贝尔奖得主都会造访位于斯德哥尔摩的诺贝尔博物馆，并在咖啡厅椅座背面留下纪念签名。 荣获2026年诺贝尔化学奖的硖合也于当地时间6日造访了该博物馆，在咖啡厅一把椅子的椅座背面写下了金色的英文签名，随后还配合进行了拍照。 此外，硖合还向博物馆捐赠了一些物品，其中包括通过被称为“硖合反应”的化学反应所生成的分子的模型和用于实验的水晶等。“硖合反应”为解开生命起源之谜提供了线索。 诺贝尔奖颁奖典礼计划于当地时间10日在斯德哥尔摩市中心的音乐厅举行。
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 > 原文出處：[诺贝尔化学奖得主硖合宪三按惯例在诺贝尔博物馆留下签名](https://www3.nhk.or.jp/nhkworld/zh/news/20261207de87457/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1094,7 +1226,7 @@ Anthropic与OpenAI：部分加密技术有漏洞 加强对策
 ---
 ### 广岛举办活动纪念原爆圆顶屋入选世界遗产名录30周年
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 广岛举办活动纪念原爆圆顶屋入选世界遗产名录30周年
 
@@ -1110,13 +1242,15 @@ Anthropic与OpenAI：部分加密技术有漏洞 加强对策
 
 当前，围绕核武器的国际形势日益严峻，作为向海内外讲述原爆悲剧的建筑，对原爆圆顶屋进行保护并传承给后代具有重要意义。
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[广岛举办活动纪念原爆圆顶屋入选世界遗产名录30周年](https://www3.nhk.or.jp/nhkworld/zh/news/20261207de87458/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 沖繩今歸仁村舉辦兒童「滑步車」國際大賽 台港等兒童參賽
 
-*2026-12-12 00:04｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-12 00:04*
 
 沖繩今歸仁村舉辦兒童「滑步車」國際大賽 台港等兒童參賽
 
@@ -1132,13 +1266,15 @@ Anthropic与OpenAI：部分加密技术有漏洞 加强对策
 
 執行委員會的具志堅興人表示：「這座場地相當寬廣，也獲得各方好評，希望今後也能在沖繩縣內舉辦大型賽事。」
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[沖繩今歸仁村舉辦兒童「滑步車」國際大賽 台港等兒童參賽](https://www3.nhk.or.jp/nhkworld/zt/news/20261207_ML03/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 高知縣夜來祭活動 熱情重回街道
 
-*2026-12-12 00:04｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-12 00:04*
 
 隨著冬天正式到來，在天氣越來越冷的時期，街上卻充滿「夜來祭」帶來的熱情。日前在高知縣高知市的商店街，舉辦了名為「Yosakoi Returns」的活動。
 
@@ -1148,17 +1284,21 @@ Anthropic与OpenAI：部分加密技术有漏洞 加强对策
 
 從台灣來旅行的女子說：「夜來祭很漂亮、很厲害。還想要夏天再來。」
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[高知縣夜來祭活動 熱情重回街道](https://www3.nhk.or.jp/nhkworld/zt/news/20261207_ML01/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 京都上京區京都仙洞御所 秋葉轉紅
 
-*2026-12-12 00:04｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-12 00:04*
 
 位於京都府京都市上京區的京都仙洞御所，是江戶時代初期為上皇所打造的住所，當中庭園裡的池塘四周種植的掌葉槭，隨著秋天轉紅，讓遊客欣賞到美麗景色。
 
 位於京都御所裡的京都仙洞御所，是1630年為後水尾上皇打造的住所，廣大的庭園是一大亮點。庭園池塘的四周種植的山紅葉和掌葉槭，顏色轉紅或轉黃，呈現繽紛的色彩，在晚秋的朝陽照射下，紅葉看起來彷彿正在閃耀。
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 > 原文出處：[京都上京區京都仙洞御所 秋葉轉紅](https://www3.nhk.or.jp/nhkworld/zt/news/20261207_ML02/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1166,7 +1306,7 @@ Anthropic与OpenAI：部分加密技术有漏洞 加强对策
 ---
 ### 美防长称日本作为当事国应增加防卫开支
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 美国国防部长赫格塞思12月5日在加利福尼亚州出席了一场国防论坛并发表演讲。他表示，日本作为当事国，应该结合当前所面临的严峻的安全环境，增加防卫开支。
 
@@ -1176,17 +1316,21 @@ Anthropic与OpenAI：部分加密技术有漏洞 加强对策
 
 日本正在着手修改安全保障相关三文件，同时也在酝酿调整防卫开支，据认为赫格塞思是针对上述情况做出此番发言的。
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[美防长称日本作为当事国应增加防卫开支](https://www3.nhk.or.jp/nhkworld/zh/news/20261206_RS22/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 国际会议正式决定金枪鱼大型鱼日本捕捞配额增加25%
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 国际会议正式决定金枪鱼大型鱼日本捕捞配额增加25%
 
 商讨太平洋蓝鳍金枪鱼等资源管理问题的国际会议自11月底在瓦努阿图召开，日本、美国等26个国家和地区参会，会议于日本时间12月5日落下帷幕。 据日本水产厅介绍，会议正式决定，日本的太平洋蓝鳍金枪鱼捕捞配额将有所调整，从2027年起的两年内，大型鱼较之前增加25%，小型鱼减少6%。 随着资源量逐渐恢复，日本等国家和地区支持增加大型鱼捕捞配额的方案，但墨西哥一度表示反对。此外，由于还需要与主张获得更多配额的韩国进行协商，在达成最终决定的过程中，各方进行了艰难的协调。 日本沿海地区的太平洋蓝鳍金枪鱼捕捞量近期持续增加，已接近规定的上限，部分地区甚至因此暂停捕捞作业。对此，捕鱼行业对增加捕捞配额寄予厚望。 水产厅计划在截至本月中旬的期间里听取日本各地渔业相关人士的意见，并在此基础上研究新增捕捞配额的分配方案。今后，如何将新增配额分配给各地渔业从业者将成为焦点。
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 > 原文出處：[国际会议正式决定金枪鱼大型鱼日本捕捞配额增加25%](https://www3.nhk.or.jp/nhkworld/zh/news/20261206de86917/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1194,11 +1338,13 @@ Anthropic与OpenAI：部分加密技术有漏洞 加强对策
 ---
 ### 中国高速公路一处隧道发生火灾 已致26人身亡
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 中国高速公路一处隧道发生火灾 已致26人身亡
 
 据中国官方媒体报道，日本时间12月5日凌晨1时左右，在福建省宁德一处高速公路的隧道内，一辆正在行驶的半挂货车轮胎起火，并导致车上货物着火。 据悉，火灾产生的大量浓烟充满整个隧道，造成其他车辆被困其中。中国中央电视台播出的现场画面显示，隧道内停有许多车辆。 消防部门和警方展开救援行动，但截至目前，事故已造成位于起火货车后方巴士上26名乘客死亡，另有10人受伤，目前正在医院接受治疗。 据报道，半挂货车司机已被当地有关部门控制。 发生火灾的高速公路连接中国东北和南部地区，有许多用于长途运输的货车和巴士在这条高速公路上行驶。
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 > 原文出處：[中国高速公路一处隧道发生火灾 已致26人身亡](https://www3.nhk.or.jp/nhkworld/zh/news/20261206de86916/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1206,7 +1352,7 @@ Anthropic与OpenAI：部分加密技术有漏洞 加强对策
 ---
 ### 黄仁勋承认与涉事女子一起时曾有将电子设备置于房内而离开等情况
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 美国众议院外交事务委员会和中国特设委员会12月4日公布了12月1日针对半导体巨头英伟达CEO黄仁勋举行的闭门问询的记录。
 
@@ -1220,17 +1366,21 @@ Anthropic与OpenAI：部分加密技术有漏洞 加强对策
 
 问询记录显示，当被问及与该女子在一起的过程中是否曾有将个人电脑或智能手机留在房间里离开房间或者睡着的情况时，黄仁勋回答说“有”，并承认这些电子设备里存有关于商务的非公开信息。
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[黄仁勋承认与涉事女子一起时曾有将电子设备置于房内而离开等情况](https://www3.nhk.or.jp/nhkworld/zh/news/20261206de86947/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 日驻俄大使离任前强调继续保持对话至关重要
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 日驻俄大使离任前强调继续保持对话至关重要
 
 日本驻俄罗斯大使武藤显12月4日在莫斯科举行离任记者招待会，强调了继续与俄罗斯保持对话的重要性。武藤自2023年12月起担任日本驻俄大使。 自俄罗斯军事入侵乌克兰以来，包括日本北方领土问题在内的日俄和平条约谈判处于搁置状态；曾经生活在北方领土的岛民等前往岛上进行的“北方扫墓”活动也一直处于停滞状态。记者会上，武藤在谈及这些事项未能重启时表示：“我曾尽力开展工作，但最终均未能实现，实在令人遗憾。” 在此之上，武藤指出：“无论国际局势如何，都有必要持续开展相关工作。这是防止领土谈判被淡忘的唯一方法。”他结合日俄领导人今年11月时隔7年再次面对面交换意见等情况，强调了继续与俄方保持对话的重要性。 此外，关于与被俄罗斯安全部门拘留的《北海道新闻》记者11月23日进行的“领事探视”，武藤说：“为了让他保持坚强，我向他表示，希望他继续挺住。”武藤同时表示，有必要在各个层级要求俄方立即将其释放。
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 > 原文出處：[日驻俄大使离任前强调继续保持对话至关重要](https://www3.nhk.or.jp/nhkworld/zh/news/20261205_RS22/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1238,7 +1388,7 @@ Anthropic与OpenAI：部分加密技术有漏洞 加强对策
 ---
 ### 《禁止核武器条约》审议会议通过政治宣言表示将加强条约实效性后闭幕
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 禁止研发、拥有和使用核武器的《禁止核武器条约》的首次审议会议在纽约联合国总部举行，为期五天。在最后一天的12月4日，会议采用鼓掌形式通过了一份政治宣言，该宣言称“在世界日益动荡、核武器风险和威胁不断上升​​的情况下，我们将加强该条约的实效性”。
 
@@ -1250,13 +1400,15 @@ Anthropic与OpenAI：部分加密技术有漏洞 加强对策
 
 包括以观察员身份参会的在内，共有107个国家和地区参加了已经闭幕的此次《禁止核武器条约》审议会议，但处于核保护伞之下的国家当中，只有澳大利亚一国参加，日本也没有以观察员身份参会。
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[《禁止核武器条约》审议会议通过政治宣言表示将加强条约实效性后闭幕](https://www3.nhk.or.jp/nhkworld/zh/news/20261205_RS03/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 美媒报道称CIA和FBI遭到网络攻击 中国系黑客组织可能与此有关
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 美媒报道称CIA和FBI遭到网络攻击 中国系黑客组织可能与此有关
 
@@ -1268,13 +1420,15 @@ Anthropic与OpenAI：部分加密技术有漏洞 加强对策
 
 《纽约时报》援引政府官员和专家的话报道称，如此多的不同地方同时遭到网络非法访问实属罕见，这表明AI的灵活运用使得中国系黑客组织的网络攻击变得较为容易。
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[美媒报道称CIA和FBI遭到网络攻击 中国系黑客组织可能与此有关](https://www3.nhk.or.jp/nhkworld/zh/news/20261205_ML04/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 特朗普称普京不会出席在美举行的G20峰会
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 特朗普称普京不会出席在美举行的G20峰会
 
@@ -1288,13 +1442,15 @@ Anthropic与OpenAI：部分加密技术有漏洞 加强对策
 
 继11月美国、中国、俄罗斯在中国深圳举行史上首次美中俄三国首脑会谈后，三国首脑是否会再次齐聚一堂曾备受关注，目前看来不会实现。
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[特朗普称普京不会出席在美举行的G20峰会](https://www3.nhk.or.jp/nhkworld/zh/news/20261205de86681/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 美国因来自东南亚的电诈损失严重 欲与日本等合作加强打击
 
-*2026-12-13 13:55｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-13 13:55*
 
 美国因来自东南亚的电诈损失严重 欲与日本等合作加强打击
 
@@ -1310,13 +1466,15 @@ Anthropic与OpenAI：部分加密技术有漏洞 加强对策
 
 皮戈特表示，美国有意与东南亚各国和日本等国合作，加强对电信诈骗的打击力度。
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[美国因来自东南亚的电诈损失严重 欲与日本等合作加强打击](https://www3.nhk.or.jp/nhkworld/zh/news/20261205_RS11/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 奈良公園的紅葉點綴晚秋
 
-*2026-12-12 00:04｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-12 00:04*
 
 隨著早晚氣溫變冷，秋意漸濃，奈良縣的奈良公園紅葉進入最佳觀賞期。
 
@@ -1328,13 +1486,15 @@ Anthropic与OpenAI：部分加密技术有漏洞 加强对策
 
 奈良公園的紅葉預估可維持到12月初左右。
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[奈良公園的紅葉點綴晚秋](https://www3.nhk.or.jp/nhkworld/zt/news/20261204_ML03/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 日美財長會談：對日圓走低保持警戒
 
-*2026-12-12 00:04｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-12 00:04*
 
 日本財務大臣片山Satsuki與美國財政部長貝森特從12月3日晚間11時左右，舉行了線上會談，雙方一致表示，兩國將對外匯等市場動向保持高度警戒、攜手應對。
 
@@ -1346,13 +1506,15 @@ Anthropic与OpenAI：部分加密技术有漏洞 加强对策
 
 有記者詢問，會談時是否就日本的防衛費交換了意見？對此，片山回應稱，「完全沒有」。
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[日美財長會談：對日圓走低保持警戒](https://www3.nhk.or.jp/nhkworld/zt/news/20261204de86029/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 《禁止核武器條約》再檢討會議主席稱 將對未加入國加強說服力道
 
-*2026-12-12 00:04｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-12 00:04*
 
 《禁止核武器條約》再檢討會議主席稱 將對未加入國加強說服力道
 
@@ -1362,13 +1524,15 @@ Anthropic与OpenAI：部分加密技术有漏洞 加强对策
 
 他還強調了條約的重要性，稱「當前核武持有國之間局勢緊張、存在對立的地緣政治形勢，對我們敲響了警鐘」。他還稱「核保護傘會帶來風險」，並表示打算對尚未加入條約的國家加強說服力道，其中也包括日本等認為核武嚇阻力不可或缺的國家。
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[《禁止核武器條約》再檢討會議主席稱 將對未加入國加強說服力道](https://www3.nhk.or.jp/nhkworld/zt/news/20261204_RS13/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 研究琉球王國時代的國際會議 於琉球大學舉辦
 
-*2026-12-12 00:04｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-12 00:04*
 
 日前在沖繩縣舉辦一場，研究琉球王國時代的國際會議，來自台灣及中國大陸的研究人員也參加。
 
@@ -1386,18 +1550,22 @@ Anthropic与OpenAI：部分加密技术有漏洞 加强对策
 
 琉球大學名譽教授赤嶺守說：「我們不是政治人物，最多就是個研究人員而已，我們只是跟過去一樣，一步步累積研究而已。」強調維持學術交流的重要性。
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 > 原文出處：[研究琉球王國時代的國際會議 於琉球大學舉辦](https://www3.nhk.or.jp/nhkworld/zt/news/20261204_ML01/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 三重縣紀北町日本庭園 楓葉正值觀賞期
 
-*2026-12-12 00:04｜標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster*
+*2026-12-12 00:04*
 
 在三重縣紀北町，日本庭園種植的楓葉已轉紅，進入最佳觀賞期。
 
 位於紀北町便之山，該町所屬的觀光設施「播種權兵衛之里」，有座廣達2萬平方公尺的日本庭園，栽種各種植物隨四季變換景色。
 
 這個庭園裡，有40棵「掌葉槭」從11月底開始轉紅，目前進入最佳觀賞期。
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 > 原文出處：[三重縣紀北町日本庭園 楓葉正值觀賞期](https://www3.nhk.or.jp/nhkworld/zt/news/20261204_ML04/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準

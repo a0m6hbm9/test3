@@ -1,6 +1,6 @@
 ### 联合国赞成成立新工作小组 查核禁止生物武器公约实行
 
-*2026-12-13 10:20｜更新：2026-12-13 10:35*
+*2026-12-13 10:20｜更新：2026-12-13 10:35｜SWI swissinfo.ch*
 
 ![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92534162.jpg?w=1200&ssl=1&quality=75)
 
@@ -30,15 +30,13 @@
 ---
 ### 共和党赢得最终补选　美国期中选举结果底定
 
-*2026-12-13 08:35｜更新：2026-12-13 09:05*
+*2026-12-13 08:35｜更新：2026-12-13 09:05｜SWI swissinfo.ch*
 
 ![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92533784.jpg?w=1200&ssl=1&quality=75)
 
 （法新社华盛顿13日综合外电报导）美国11月期中选举最后两场决选均由共和党籍候选人胜出，仍难以扭转美国总统川普所属的共和党遭遇的败局。
 
 民主党在这次期中选举赢得胜利后一阵子，路易斯安那州第5选区与第6选区的决选结果稍早才出炉。
-
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 由于路易斯安那州第5选区与第6选区，没有候选人在首轮取得过半票数，因此在今天举办第二轮决选投票。
 
@@ -62,7 +60,7 @@
 ---
 ### 世界经济论坛预测：2032年前全世界将新增8900万个工作岗位
 
-*2026-12-13 08:00*
+*2026-12-13 08:00｜SWI swissinfo.ch*
 
 世界经济论坛 预测，到2032年全球就业岗位将净增8900万个。人工智能将成为创造和淘汰岗位最重要的驱动力，科技、能源转型等领域增长最快，而收银员、行政助理等职业则面临萎缩。机遇与挑战并存，技能升级已刻不容缓。
 
@@ -86,8 +84,6 @@
 
 不过，一些数字化职业同样面临明显萎缩。世界经济论坛预测，直至2032年，网页开发人员数量将减少22%，软件测试人员数量将减少16%。
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
-
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
 <div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=1200&ssl=1&quality=75" alt="符合JTI标准"></div><p align="center"><em>符合JTI标准</em></p>
@@ -104,7 +100,7 @@
 ---
 ### 川普自家俱乐部办G20 晚宴将与习近平会晤
 
-*2026-12-13 06:35｜更新：2026-12-13 07:06*
+*2026-12-13 06:35｜更新：2026-12-13 07:06｜SWI swissinfo.ch*
 
 ![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92533534.jpg?w=1200&ssl=1&quality=75)
 
@@ -136,15 +132,13 @@
 ---
 ### 以色列新外长称欲修复与英关系 强调两国须强化情谊
 
-*2026-12-13 06:35｜更新：2026-12-13 07:05*
+*2026-12-13 06:35｜更新：2026-12-13 07:05｜SWI swissinfo.ch*
 
 ![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92533520.jpg?w=1200&ssl=1&quality=75)
 
 （法新社耶路撒冷12日电）以色列新任外交部长拉皮德（Yair Lapid）表示，他今天与英国外相米勒班（Ed Miliband）通话，并补充说，近几个月来陷入紧张的两国必须修复关系。
 
 以色列新任总理艾森科特（Gadi Eisenkot）在接替强硬的前任总理尼坦雅胡（Benjamin Netanyahu）后，已承诺将恢复以色列的国际地位列为初期施政优先要务。
-
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 由于加萨（Gaza）战争造成毁灭性打击，加上约旦河西岸屯垦者针对巴勒斯坦人的暴力攻击猖獗，以色列对外关系跌至新低，即便在主要盟友之间也是如此。
 
@@ -172,15 +166,13 @@
 ---
 ### 范斯向美企高层称全球主义时代结束 吁优先聘用本国劳工
 
-*2026-12-13 06:20｜更新：2026-12-13 06:35*
+*2026-12-13 06:20｜更新：2026-12-13 06:35｜SWI swissinfo.ch*
 
 ![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92533506.jpg?w=1200&ssl=1&quality=75)
 
 （法新社多罗12日电） 随着各国领袖齐聚迈阿密出席下周的20国集团（G20）峰会，美国副总统范斯（JD Vance）今天宣示「全球主义时代已经结束」，并敦促美国企业高层优先考量本国劳工而非外籍劳工。
 
 范斯在充满民粹「美国优先」修辞的演说中警告企业领袖，将工作机会与工厂外移至海外不再被视为「效率」，反而是种包袱。
-
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 42岁的范斯近期在多场演说中阐述经济政策主张，这些演说被视为角逐2028年共和党总统提名的起手式，这也是10多年来首场没有美国总统川普参与的提名之争。
 
@@ -196,7 +188,7 @@
 ---
 ### 支持与反对以色列新政府集会同日登场　数千人齐聚特拉维夫
 
-*2026-12-13 04:50｜更新：2026-12-13 05:10*
+*2026-12-13 04:50｜更新：2026-12-13 05:10｜SWI swissinfo.ch*
 
 ![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92533433.jpg?w=1200&ssl=1&quality=75)
 
@@ -228,15 +220,13 @@
 ---
 ### 古巴局势动荡　川普：暂无计划采取军事行动
 
-*2026-12-13 04:05｜更新：2026-12-13 04:35*
+*2026-12-13 04:05｜更新：2026-12-13 04:35｜SWI swissinfo.ch*
 
 ![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92533377.jpg?w=1200&ssl=1&quality=75)
 
 （法新社西棕榈滩12日电） 美国总统川普今天表示，华府并未计划对古巴采取迫在眉睫的军事行动。媒体先前报导，川普政府已敦促古巴共产党领导人在可能发生的军事入侵前流亡海外。
 
 记者询问他是否将做出对古巴采取军事行动的决定，川普表示，「我们还没考虑到这一步，古巴当前处境已相当艰难」。
-
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 不过，川普提到，在美国实施燃油禁运之际，古巴正面临能源危机。他说，「在不久的将来，古巴可能会有事情发生」，但没有进一步说明。
 
@@ -256,15 +246,13 @@
 ---
 ### 近1个月没公开现身 尼加拉瓜强人总统住院
 
-*2026-12-13 04:05｜更新：2026-12-13 04:36*
+*2026-12-13 04:05｜更新：2026-12-13 04:36｜SWI swissinfo.ch*
 
 ![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92533391.jpg?w=1200&ssl=1&quality=75)
 
 （法新社圣荷西12日电） 尼加拉瓜总统奥蒂嘉（Daniel Ortega）从2007年掌权至今。根据消息人士与流亡尼加拉瓜人所经营的媒体披露，这名81岁强人正面临健康危机。
 
 奥蒂嘉上一次出席公开场合是11月10日偕夫人、共同总统穆丽优（Rosario Murillo）参加一场活动。当时，奥蒂嘉就显得走路吃力，仅说了几句话，且似乎把手上的花束误认为麦克风。
-
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 在这场活动之前，他就超过两个月没出现在公众视野。这是他2007年重新掌权以来，未公开露面最长的一段时间。
 
@@ -290,15 +278,13 @@
 ---
 ### 力求明年局势稳定 川习G20场边会拟延长贸易休战
 
-*2026-12-13 03:50｜更新：2026-12-13 04:05*
+*2026-12-13 03:50｜更新：2026-12-13 04:05｜SWI swissinfo.ch*
 
 ![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92533362.jpg?w=1200&ssl=1&quality=75)
 
 （法新社多罗12日电） 美国总统川普准备在20国集团（G20）会谈期间，与中国国家主席习近平举行场边会晤之际，双方正寻求在明年局势可能更趋动荡之前，延长贸易休战。
 
 分析人士指出，这将是全球两大经济体领袖2026年第4次会晤，凸显双方努力维持停火状态，至少在名义上如此。
-
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 布鲁金斯研究所（Brookings Institution）资深研究员何瑞恩（Ryan Hass）表示：「这场第4次会晤是今年的期末考，贸易休战显然将是会谈的焦点。」
 
@@ -326,15 +312,13 @@
 ---
 ### 川普：普丁将透过Zoom参与G20峰会
 
-*2026-12-13 03:20｜更新：2026-12-13 03:35*
+*2026-12-13 03:20｜更新：2026-12-13 03:35｜SWI swissinfo.ch*
 
 ![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92533333.jpg?w=1200&ssl=1&quality=75)
 
 （法新社多罗12日电） 美国总统川普今天表示，俄罗斯总统普丁（Vladimir Putin）将透过视讯方式，参与下周举行的20国集团（G20）峰会。
 
 川普在佛罗里达州西棕榈滩（West Palm Beach）告诉记者：「普丁总统将透过视讯会议软体平台Zoom参与峰会。」
-
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 川普今天还说，他有信心俄罗斯总统蒲亭（Vladimir Putin）将停止让乌克兰战事升级。在此之前，俄军发动攻击击中两辆巴士，造成至少25名平民丧命。
 
@@ -358,15 +342,13 @@
 ---
 ### 雪梨音乐节传悲剧　2人身体不适死亡、3人情况危急
 
-*2026-12-13 03:20｜更新：2026-12-13 03:36*
+*2026-12-13 03:20｜更新：2026-12-13 03:36｜SWI swissinfo.ch*
 
 ![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92533347.jpg?w=1200&ssl=1&quality=75)
 
 （法新社雪梨13日电） 澳洲警方今天表示，有2名男子在雪梨参加音乐节后丧命，另有3人仍在医院接受治疗，情况危急。
 
 新南威尔斯州（New South Wales）警方在声明中指出，死者等人昨天都在雪梨奥林匹克公园（Sydney Olympic Park）参加音乐节活动。
-
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 声明指出，警方今天凌晨接获通报，有一名22岁男子在音乐节期间身体不适，送医抢救后宣告不治。
 
@@ -388,15 +370,13 @@
 ---
 ### 德国多地大规模示威　抗议极右翼势力崛起
 
-*2026-12-13 02:50｜更新：2026-12-13 03:05*
+*2026-12-13 02:50｜更新：2026-12-13 03:05｜SWI swissinfo.ch*
 
 ![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92533286.jpg?w=1200&ssl=1&quality=75)
 
 （法新社柏林13日电） 在德国极右翼另类选择党（AfD）取得邦级政权后，全德16个邦首府出现反极右示威，约13万人上街呼吁联手推动极右翼政党违宪审查。
 
 数千名民众冒着雨雪聚集在柏林布兰登堡门前，高喊「联邦参议院，提出审查声请」等口号。随着天色渐暗，群众纷纷点亮手机手电筒，在广场上汇聚成一片灯海，齐唱反法西斯歌曲。
-
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 另类选择党政治人物席格蒙德（Ulrich Siegmund）8日当选萨克森安哈特邦（Sachsen-Anhalt）邦长，成为二战结束以来德国首位极右翼邦长。
 
@@ -424,15 +404,13 @@ Campact执行长鲍茨（Christoph Bautz）在台上警告，另类选择党企�
 ---
 ### 降低对美依赖 加拿大与印度达成协议砍逾95%关税
 
-*2026-12-13 00:05｜更新：2026-12-13 00:35*
+*2026-12-13 00:05｜更新：2026-12-13 00:35｜SWI swissinfo.ch*
 
 ![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92533233.jpg?w=1200&ssl=1&quality=75)
 
 （法新社渥太华12日电） 加拿大总理卡尼今天接待印度总理莫迪时表示，加拿大与印度已达成协议，将调降或取消超过95%贸易项目的关税，这也是加拿大推动降低对美国经济依赖的一环。
 
 两国领袖并未立即公布协议细节。卡尼（Mark Carney）称这是印度有史以来谈判达成的「最全面协议之一」，对加拿大而言也是至关重要的协议。
-
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 莫迪（Narendra Modi）表示，这项协议「为两国经济关系立下历史性里程碑」。
 
@@ -456,7 +434,7 @@ Campact执行长鲍茨（Christoph Bautz）在台上警告，另类选择党企�
 ---
 ### 梁杰财纽约遇害募款逾千万美元　近16万笔捐款响应
 
-*2026-12-12 22:05｜更新：2026-12-12 22:35*
+*2026-12-12 22:05｜更新：2026-12-12 22:35｜SWI swissinfo.ch*
 
 ![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92533122.jpg?w=1200&ssl=1&quality=75)
 
@@ -486,7 +464,7 @@ GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名�
 ---
 ### 加萨孕妇遭空袭身亡　医师剖腹救出腹中婴孩
 
-*2026-12-12 18:20｜更新：2026-12-12 18:40*
+*2026-12-12 18:20｜更新：2026-12-12 18:40｜SWI swissinfo.ch*
 
 ![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92532801.jpg?w=1200&ssl=1&quality=75)
 
@@ -518,7 +496,7 @@ GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名�
 ---
 ### 日本部署长程武器　北韩拟列为主要军事目标
 
-*2026-12-12 17:05｜更新：2026-12-12 17:40*
+*2026-12-12 17:05｜更新：2026-12-12 17:40｜SWI swissinfo.ch*
 
 日本部署长程武器 北韩拟列为主要军事目标
 
@@ -548,7 +526,7 @@ GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名�
 ---
 ### 塞尔维亚炸药厂爆炸案　当局估增至11死逾1600伤
 
-*2026-12-12 14:20｜更新：2026-12-12 14:35*
+*2026-12-12 14:20｜更新：2026-12-12 14:35｜SWI swissinfo.ch*
 
 ![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92532305.jpg?w=1200&ssl=1&quality=75)
 
@@ -578,7 +556,7 @@ GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名�
 ---
 ### 俄乌新年假期有望停火　乌克兰巴士遇袭25人丧命
 
-*2026-12-12 14:05｜更新：2026-12-12 14:36*
+*2026-12-12 14:05｜更新：2026-12-12 14:36｜SWI swissinfo.ch*
 
 ![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92532319.jpg?w=1200&ssl=1&quality=75)
 
@@ -606,7 +584,7 @@ GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名�
 ---
 ### 塞尔维亚炸药厂爆炸　法国称准备援助
 
-*2026-12-12 13:05｜更新：2026-12-12 13:45*
+*2026-12-12 13:05｜更新：2026-12-12 13:45｜SWI swissinfo.ch*
 
 ![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92532192.jpg?w=1200&ssl=1&quality=75)
 
@@ -630,7 +608,7 @@ GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名�
 ---
 ### 近1500名缅甸移民遭马来西亚遣返　已抵达母国
 
-*2026-12-12 11:05｜更新：2026-12-12 11:35*
+*2026-12-12 11:05｜更新：2026-12-12 11:35｜SWI swissinfo.ch*
 
 ![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92531898.jpg?w=1200&ssl=1&quality=75)
 
@@ -658,7 +636,7 @@ GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名�
 ---
 ### 塞尔维亚炸药厂爆炸案　增至约700伤
 
-*2026-12-12 10:50｜更新：2026-12-12 11:05*
+*2026-12-12 10:50｜更新：2026-12-12 11:05｜SWI swissinfo.ch*
 
 ![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92531754.jpg?w=1200&ssl=1&quality=75)
 
@@ -686,7 +664,7 @@ GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名�
 ---
 ### 塞尔维亚炸药厂爆炸案　欧盟执委会主席称愿提供必要协助
 
-*2026-12-12 10:50｜更新：2026-12-12 11:06*
+*2026-12-12 10:50｜更新：2026-12-12 11:06｜SWI swissinfo.ch*
 
 ![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92531768.jpg?w=1200&ssl=1&quality=75)
 
@@ -712,7 +690,7 @@ GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名�
 ---
 ### 法新：加泰隆尼亚独立运动流亡领袖返抵西班牙
 
-*2026-12-12 10:20｜更新：2026-12-12 10:35*
+*2026-12-12 10:20｜更新：2026-12-12 10:35｜SWI swissinfo.ch*
 
 法新：加泰隆尼亚独立运动流亡领袖返抵西班牙
 
@@ -734,7 +712,7 @@ GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名�
 ---
 ### 美再延长塞尔维亚俄资石油公司制裁豁免
 
-*2026-12-12 10:20｜更新：2026-12-12 10:36*
+*2026-12-12 10:20｜更新：2026-12-12 10:36｜SWI swissinfo.ch*
 
 ![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92531679.jpg?w=1200&ssl=1&quality=75)
 
@@ -766,7 +744,7 @@ MOL集团策略长巴克萨（Gyorgy Bacsa）本周稍早向中欧媒体「维�
 ---
 ### 日本爆红猕猴宝宝Panchi猝逝　粉丝含泪哀悼
 
-*2026-12-12 09:05｜更新：2026-12-12 09:35*
+*2026-12-12 09:05｜更新：2026-12-12 09:35｜SWI swissinfo.ch*
 
 ![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92531472.jpg?w=1200&ssl=1&quality=75)
 
@@ -798,7 +776,7 @@ Panchi君出生后遭母亲遗弃，也不被其他同伴接纳，为寻求安�
 ---
 ### AI技术助长网攻风险　川普要求联邦机关盘点资安漏洞
 
-*2026-12-12 08:05｜更新：2026-12-12 08:35*
+*2026-12-12 08:05｜更新：2026-12-12 08:35｜SWI swissinfo.ch*
 
 ![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92531320.jpg?w=1200&ssl=1&quality=75)
 
@@ -830,7 +808,7 @@ Panchi君出生后遭母亲遗弃，也不被其他同伴接纳，为寻求安�
 ---
 ### 传川普政府施压古巴领导层 不排除年底前军事干预
 
-*2026-12-12 07:05｜更新：2026-12-12 07:40*
+*2026-12-12 07:05｜更新：2026-12-12 07:40｜SWI swissinfo.ch*
 
 ![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92531059.jpg?w=1200&ssl=1&quality=75)
 
@@ -864,7 +842,7 @@ Panchi君出生后遭母亲遗弃，也不被其他同伴接纳，为寻求安�
 ---
 ### 塞尔维亚炸药厂传爆炸 当局下令附近居民撤离
 
-*2026-12-12 07:05｜更新：2026-12-12 07:41*
+*2026-12-12 07:05｜更新：2026-12-12 07:41｜SWI swissinfo.ch*
 
 塞尔维亚炸药厂传爆炸 当局下令附近居民撤离
 
@@ -892,7 +870,7 @@ Panchi君出生后遭母亲遗弃，也不被其他同伴接纳，为寻求安�
 ---
 ### 美国会通过拨款法案　化解耶诞前政府停摆危机
 
-*2026-12-12 06:05｜更新：2026-12-12 06:35*
+*2026-12-12 06:05｜更新：2026-12-12 06:35｜SWI swissinfo.ch*
 
 （法新社华盛顿11日电） 经过连日针锋相对的艰难协商后，美国国会终于在12日零时午夜期限前数小时跨越最后一道立法障碍，通过一项临时拨款法案，成功化解耶诞与新年假期的政府停摆危机。
 
@@ -926,7 +904,7 @@ Panchi君出生后遭母亲遗弃，也不被其他同伴接纳，为寻求安�
 ---
 ### 约书亚击败富里　重量级拳王「英伦大战」美中不足
 
-*2026-12-12 06:05｜更新：2026-12-12 06:35*
+*2026-12-12 06:05｜更新：2026-12-12 06:35｜SWI swissinfo.ch*
 
 ![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92530892.jpg?w=1200&ssl=1&quality=75)
 
@@ -954,7 +932,7 @@ Panchi君出生后遭母亲遗弃，也不被其他同伴接纳，为寻求安�
 ---
 ### 川普自家球场办G20　白宫：不会获利
 
-*2026-12-12 03:20｜更新：2026-12-12 03:35*
+*2026-12-12 03:20｜更新：2026-12-12 03:35｜SWI swissinfo.ch*
 
 ![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92530803.jpg?w=1200&ssl=1&quality=75)
 
@@ -992,7 +970,7 @@ Panchi君出生后遭母亲遗弃，也不被其他同伴接纳，为寻求安�
 ---
 ### 密尔瓦基清真寺枪击2死1伤　警方：针对性攻击事件
 
-*2026-12-12 02:50｜更新：2026-12-12 03:10*
+*2026-12-12 02:50｜更新：2026-12-12 03:10｜SWI swissinfo.ch*
 
 ![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92530727.jpg?w=1200&ssl=1&quality=75)
 
@@ -1022,7 +1000,7 @@ Panchi君出生后遭母亲遗弃，也不被其他同伴接纳，为寻求安�
 ---
 ### 密尔瓦基清真寺枪击1死1伤　19岁犯嫌遭击毙
 
-*2026-12-12 00:05｜更新：2026-12-12 00:35*
+*2026-12-12 00:05｜更新：2026-12-12 00:35｜SWI swissinfo.ch*
 
 密尔瓦基清真寺枪击1死1伤 19岁犯嫌遭击毙
 
@@ -1044,7 +1022,7 @@ Panchi君出生后遭母亲遗弃，也不被其他同伴接纳，为寻求安�
 ---
 ### 美国密尔瓦基市伊斯兰中心传枪击　媒体：1死1伤
 
-*2026-12-11 21:35｜更新：2026-12-11 22:05*
+*2026-12-11 21:35｜更新：2026-12-11 22:05｜SWI swissinfo.ch*
 
 美国密尔瓦基市伊斯兰中心传枪击 媒体：1死1伤
 
@@ -1070,7 +1048,7 @@ ABC News报导，攻击者据信已经死亡。（编译：徐睿承）
 ---
 ### 美核辐射侦测机飞近俄北部军事管制区　华府未说明原因
 
-*2026-12-11 18:35｜更新：2026-12-11 19:05*
+*2026-12-11 18:35｜更新：2026-12-11 19:05｜SWI swissinfo.ch*
 
 ![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92530017.jpg?w=1200&ssl=1&quality=75)
 
@@ -1100,7 +1078,7 @@ ABC News报导，攻击者据信已经死亡。（编译：徐睿承）
 ---
 ### 基辅汽车爆炸案酿4死含军官　乌克兰指控俄罗斯策划
 
-*2026-12-11 14:35｜更新：2026-12-11 15:10*
+*2026-12-11 14:35｜更新：2026-12-11 15:10｜SWI swissinfo.ch*
 
 基辅汽车爆炸案酿4死含军官 乌克兰指控俄罗斯策划
 
@@ -1126,7 +1104,7 @@ ABC News报导，攻击者据信已经死亡。（编译：徐睿承）
 ---
 ### 高市早苗揭日本新5年国防支出计画　2032年前拚占GDP3%
 
-*2026-12-11 14:05｜更新：2026-12-11 14:41*
+*2026-12-11 14:05｜更新：2026-12-11 14:41｜SWI swissinfo.ch*
 
 高市早苗揭日本新5年国防支出计画 2032年前拚占GDP3%
 
@@ -1156,7 +1134,7 @@ ABC News报导，攻击者据信已经死亡。（编译：徐睿承）
 ---
 ### 6国系统疑遭骇　王室成员与世界领袖出入境文件被公布
 
-*2026-12-11 13:50｜更新：2026-12-11 14:10*
+*2026-12-11 13:50｜更新：2026-12-11 14:10｜SWI swissinfo.ch*
 
 ![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92528423.jpg?w=1200&ssl=1&quality=75)
 
@@ -1196,7 +1174,7 @@ ABC News报导，攻击者据信已经死亡。（编译：徐睿承）
 ---
 ### 巴黎法院外掌掴法国亿万富豪　80岁铁路专家称毫不后悔
 
-*2026-12-11 13:20｜更新：2026-12-11 13:36*
+*2026-12-11 13:20｜更新：2026-12-11 13:36｜SWI swissinfo.ch*
 
 ![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92528171.jpg?w=1200&ssl=1&quality=75)
 
@@ -1238,7 +1216,7 @@ ABC News报导，攻击者据信已经死亡。（编译：徐睿承）
 ---
 ### G20峰会下周登场　贸易、能源安全及战争成焦点
 
-*2026-12-11 12:35｜更新：2026-12-11 13:05*
+*2026-12-11 12:35｜更新：2026-12-11 13:05｜SWI swissinfo.ch*
 
 ![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92527928.jpg?w=1200&ssl=1&quality=75)
 
@@ -1294,7 +1272,7 @@ ABC News报导，攻击者据信已经死亡。（编译：徐睿承）
 ---
 ### 美伊战争加剧燃料短缺　伊朗再放国定假日节约能源
 
-*2026-12-11 11:50｜更新：2026-12-11 12:06*
+*2026-12-11 11:50｜更新：2026-12-11 12:06｜SWI swissinfo.ch*
 
 ![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92527434.jpg?w=1200&ssl=1&quality=75)
 

@@ -1,8 +1,32 @@
+### 4岁男童遭虐致死 继父延扣7天助查
+
+*2026-12-13 11:15｜Dawson*
+
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-13T101504.334.png?w=800&ssl=1&quality=75)
+
+（登嘉楼13日讯）乌鲁登嘉楼一名4岁男童疑遭继父虐待，导致肠道破裂，不幸身亡。警方已逮捕涉案的32岁男子，并从今日起将其延扣7天，以协助调查。
+
+乌鲁登嘉楼警区主任沙鲁丁阿都瓦哈警监表示，根据初步调查，男童于周六上午7时由姐姐送往医院，并于上午9时被医务人员证实死亡。
+
+医护人员在检查过程中，发现男童身体多处有受伤痕迹，怀疑涉及刑事成分，随后展开进一步调查。
+
+剖验结果显示，男童死于腹部遭受钝力创伤，导致肠道破裂。
+
+沙鲁丁指出，根据证人提供的证词，嫌犯涉嫌于上周五晚对男童施暴，导致其头部、腹部及背部等多个部位受伤。
+
+警方进一步调查发现，来自霹雳州的嫌犯曾涉及多宗毒品相关案件，其尿液检测结果也对冰毒呈阳性反应。
+
+嫌犯今早已被延扣7天，警方目前援引《刑事法典》第302条文（谋杀）调查此案。
+
+> 原文出處：[4岁男童遭虐致死 继父延扣7天助查](https://www.tvsarawak.my/2026/12/13/4%e5%b2%81%e7%94%b7%e7%ab%a5%e9%81%ad%e8%99%90%e8%87%b4%e6%ad%bb-%e7%bb%a7%e7%88%b6%e5%bb%b6%e6%89%a37%e5%a4%a9%e5%8a%a9%e6%9f%a5/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 法米：砂盟胜选稳定联邦政局
 
-*2026-12-13 09:58*
+*2026-12-13 09:58｜Bong Yi Sien*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F11%2FWATERMARK-TVS-DO-NOT-DELETE-2026-11-04T215153.383.jpg&q=75)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/11/WATERMARK-TVS-DO-NOT-DELETE-2026-11-04T215153.383.jpg?w=800&ssl=1&quality=75)
 
 （吉隆坡13日讯）砂盟在第13届砂选举中取得压倒性胜利，通讯部长拿督斯里法米认为，这有助于增强联邦政治稳定的信心，让现有政府能稳定执政至本届任期结束。
 
@@ -28,9 +52,9 @@
 ---
 ### 砂盟选举取大胜 安华祝贺阿邦佐
 
-*2026-12-13 09:39*
+*2026-12-13 09:39｜Dawson*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-15-3.png&q=75)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-15-3.png?w=800&ssl=1&quality=75)
 
 （吉隆坡13日讯）首相拿督斯里安华恭贺砂总理拿督巴丁宜丹斯里阿邦佐哈里，在昨日举行的第13届砂选举中，率领砂盟取得重大胜利。
 
@@ -50,9 +74,9 @@
 ---
 ### 砂河沿岸捕获3鳄鱼 SFC提醒勿掉以轻心
 
-*2026-12-13 09:32*
+*2026-12-13 09:32｜Bong Yi Sien*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-13T090713.964.png&q=75)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-13T090713.964.png?w=800&ssl=1&quality=75)
 
 （古晋13日讯）砂森林企业机构从12月7日起，在砂拉越河沿岸展开监测及捕捉行动，至今已成功捕获3跳鳄鱼，并将它们从河域移除。
 
@@ -76,9 +100,9 @@
 ---
 ### 黄鸿圣坦然接受败选 坚定延续服务承诺
 
-*2026-12-13 09:18*
+*2026-12-13 09:18｜Jeeridyne*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F938072622_1091688440607157_3256301379108712363_n.jpg&q=75)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/938072622_1091688440607157_3256301379108712363_n.jpg?w=800&ssl=1&quality=75)
 
 （古晋13日讯）砂盟朋岭区候选人拿督黄鸿圣尊重并接受第13届砂选举成绩，同时向成功守住朋岭议席的杨薇讳致以祝贺，并强调选举虽然结束，但为民服务的责任不会因此终止。
 
@@ -112,43 +136,11 @@
 
 
 ---
-### 钱进一连任再获委托 武吉阿瑟重建提速
-
-*2026-12-13 08:42*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-12-4.png&q=75)
-
-（诗巫13日讯）钱进一在第13届砂选举中获得选民更强有力的委托，成功连任武吉阿瑟区议员，而加快落实武吉阿瑟重建计划，将是他新一届任期的首要任务。
-
-他指出，本届选举的胜选多数票显著增加，不仅反映选民对其领导与服务肯定，也体现人民对加快落实武吉阿瑟重建计划的殷切期盼。
-
-他说，目前该重建计划第一阶段，包括第1.1期工程的实施地点已确定，接下来将继续与相关机构跟进工程进展。
-
-“加快落实武吉阿瑟重建计划是我的责任。在等待宣誓就职期间，我将继续与土地保管与发展局（LCDA）及砂土地与测量局保持联系，密切跟进计划落实情况。”
-
-钱进一今日走访中华路临时巴刹，向选民谢票时，接受媒体访问并发表上述谈话。
-
-他强调，相关工作不会因等待宣誓就职而有所延误，并将在近期前往古晋，与有关机构展开进一步磋商。
-
-他也相信，砂总理拿督巴丁宜丹斯里阿邦佐哈里将继续支持武吉阿瑟重建计划，而加快落实该计划，也是他向选民作出的承诺之一。
-
-另一方面，钱进一表示，他将继续监督尚在施工中的乡区转型计划（RTP）项目，包括红毛丹路拓宽工程及道路铺设工程，同时关注水患缓解措施。
-
-“我也已着手规划明年度的乡区转型计划项目，并将走访学校、教堂及长屋，深入了解各社区实际需求。”
-
-针对中华路附近的红毛丹路拓宽工程，钱进一指出，该工程涉及20万令吉拨款，全长约100公尺，预计可望在今年年底前竣工，以提升道路使用者安全。
-
-他解释，由于有关路段较为狭窄，加上出现地面沉降问题，因此有必要展开道路拓宽工程，确保双向通车，并进一步提升交通安全与通行效率。
-
-> 原文出處：[钱进一连任再获委托 武吉阿瑟重建提速](https://www.tvsarawak.my/2026/12/13/%e9%92%b1%e8%bf%9b%e4%b8%80%e8%bf%9e%e4%bb%bb%e5%86%8d%e8%8e%b7%e5%a7%94%e6%89%98-%e6%ad%a6%e5%90%89%e9%98%bf%e7%91%9f%e9%87%8d%e5%bb%ba%e6%8f%90%e9%80%9f/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 砂盟夺77席再获委托 阿邦佐矢言兑现承诺
 
-*2026-12-12 15:19｜更新：2026-12-13 04:21*
+*2026-12-12 15:19｜更新：2026-12-13 04:21｜Jeeridyne*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-12-at-23.15.42.jpeg&q=75)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-12-at-23.15.42.jpeg?w=800&ssl=1&quality=75)
 
 （古晋12日讯）砂盟在第13届砂选举中赢得77个议席，较2021年砂选举增加一席。砂盟主席拿督巴丁宜丹斯里阿邦佐哈里表示，这场胜利不仅彰显人民对砂盟的信任与支持，更意味着砂盟肩负着重大责任，必须切实履行人民所赋予的委托。
 
@@ -174,9 +166,9 @@
 ---
 ### 陈冠勋：未来5年为马拉端争取更多发展工程
 
-*2026-12-12 15:05*
+*2026-12-12 15:05｜Mui Chin Tay*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-8-3.png&q=75)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-8-3.png?w=800&ssl=1&quality=75)
 
 （民丹莪12日讯）成功连任马拉端区议员的拿督陈冠勋承诺，未来5年将继续为马拉端争取更多发展工程，让当地人民共享发展成果。
 
@@ -202,9 +194,9 @@
 ---
 ### Nicholas Kudi pertahan kerusi DUN Baleh bagi penggal kedua
 
-*2026-12-12 13:59*
+*2026-12-12 13:59｜Steward Dawi*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-39.png&q=75)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-39.png?w=800&ssl=1&quality=75)
 
 KAPIT, 12 Dis: Calon Gabungan Parti Sarawak (GPS) bagi kerusi Dewan Undangan Negeri (DUN) Baleh, Nicholas Kudi Jantai berjaya mengekalkan kemenangannya di kerusi itu dengan majoriti 4,217 undi pada Pilihan Raya Umum (PRU) DUN Sarawak ke-13.
 
@@ -226,9 +218,9 @@ Kemenangannya itu turut menjadi bukti bahawa kedudukan GPS di kawasan Baleh masi
 ---
 ### Keputusan Belaga ditangguh esok susulan satu peti undi belum tiba
 
-*2026-12-12 13:31｜更新：2026-12-12 13:32*
+*2026-12-12 13:31｜更新：2026-12-12 13:32｜Connie Grace*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FUnknown-42.jpg&q=75)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Unknown-42.jpg?w=800&ssl=1&quality=75)
 
 BELAGA, 12 Dis: Keputusan rasmi bagi kerusi Dewan Undangan Negeri (DUN) Belaga pada Pilihan Raya Umum (PRU) DUN Sarawak Ke-13 ditangguhkan esok, Ahad (13 Disember), berikutan sebuah daripada keseluruhan 49 peti undi masih belum tiba di Pusat Penjumlahan Rasmi Undi (PPRU).
 
@@ -252,9 +244,9 @@ Kerusi berkenaan menyaksikan pertandingan dua penjuru antara calon Gabungan Part
 ---
 ### 选战落幕回归服务 沈桂贤：续落实人民委托
 
-*2026-12-12 15:57｜更新：2026-12-13 04:20*
+*2026-12-12 15:57｜更新：2026-12-13 04:20｜Jeeridyne*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-12-at-23.53.54.jpeg&q=75)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-12-at-23.53.54.jpeg?w=800&ssl=1&quality=75)
 
 （古晋12日讯）砂人联党主席拿督阿玛沈桂贤表示，随着为期14天竞选活动落下帷幕，人民已作出选择，无论胜选或落败，各方都应重新投入工作，履行各自责任。
 

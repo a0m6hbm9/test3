@@ -1,6 +1,6 @@
 ### Video of man twirling with firecrackers filmed in south India, unrelated to Delhi fire
 
-*2026-12-03 05:43*
+*2026-12-03 05:43｜Hoshika Gupta*
 
 The string of lit firecrackers seen in the viral video did not cause the reported fire in Delhi. The footage was filmed in Bengaluru.
 
@@ -66,7 +66,7 @@ The Independent also reported firework-related incidents in other Indian states,
 ---
 ### Japanese speech contest winner’s remarks taken out of context, portrayed as provocative
 
-*2026-11-27 04:13｜更新：2026-11-27 04:14*
+*2026-11-27 04:13｜更新：2026-11-27 04:14｜Hyewon Lee*
 
 Viral posts suggested the winner condescendingly discussed Japan’s reliance on foreign workers, but his speech was a reflection on his regret over a past video and not about labor needs.
 
@@ -118,7 +118,7 @@ Nepali himself also posted on his TikTok page an excerpt from the contest and la
 ---
 ### Japan did not introduce visa-free entry for Chinese citizens 65 and older
 
-*2026-11-19 11:41｜更新：2026-11-19 11:48*
+*2026-11-19 11:41｜更新：2026-11-19 11:48｜Varvara Rodchenko*
 
 Japan proposed easing some visa application requirements for certain age group, but the proposed measures have not been implemented and did not provide visa-free entry.
 
@@ -170,7 +170,7 @@ Meanwhile, the embassy’s guidance lists pension certificates and other financi
 ---
 ### False: Video of Sara Duterte’s Hong Kong event altered with unrelated chanting
 
-*2026-11-17 10:55｜更新：2026-11-17 10:55*
+*2026-11-17 10:55｜更新：2026-11-17 10:55｜Sarah Jody Castañeto*
 
 The crowd did not chant against the vice president of the Philippines. The video was edited to include unrelated audio of protesters on Sara Duterte’s first day of impeachment trial.
 
@@ -230,7 +230,7 @@ Philippine media outlet Rappler also fact-checked the same claim and concluded t
 ---
 ### No evidence suggests French police joined Oct. 24 protest march
 
-*2026-11-13 22:34｜更新：2026-11-13 22:37*
+*2026-11-13 22:34｜更新：2026-11-13 22:37｜Sarah Jody Castañeto*
 
 Deploying officers at the front of a march is part of their duty to maintain public order and manage demonstrations.
 
@@ -314,7 +314,7 @@ Alliance Police Nationale posted a compilation of photographs on Facebook on Sep
 ---
 ### False: Images of Paris shops hanging ham outside are manipulated using AI
 
-*2026-11-04 11:18｜更新：2026-11-04 11:45*
+*2026-11-04 11:18｜更新：2026-11-04 11:45｜Grace Wai*
 
 Annie Lab traced the two images to photographs on a travel website. Comparisons with the originals, and also AI watermark detection results, indicate the ham was digitally added.
 
@@ -372,7 +372,7 @@ Full Fact examined several viral claims about the protests involving AI-generate
 ---
 ### 2024 Montreal demonstration clip misleadingly shown as recent unrest linked to France riots
 
-*2026-11-03 09:51｜更新：2026-11-03 11:07*
+*2026-11-03 09:51｜更新：2026-11-03 11:07｜Hoshika Gupta*
 
 The footage shows an anti-NATO, pro-Palestinian protest in Montreal, Canada, on Nov. 22, 2024. It is not recent and has nothing to do with the unrest in France.
 
@@ -410,7 +410,7 @@ AFP Canada recently fact-checked the same claim and added further information re
 ---
 ### Misleading: Idol immersion clip was filmed in India, not Lake Ontario; no threat to salmon
 
-*2026-10-22 05:02｜更新：2026-11-03 09:52*
+*2026-10-22 05:02｜更新：2026-11-03 09:52｜Hyewon Lee*
 
 The video shows Silver Beach in Cuddalore, Tamil Nadu, India. Canadian and U.S. fisheries records do not support claims of an imminent collapse in the lake’s salmon population.
 
@@ -484,7 +484,7 @@ Such immersions generally require permission from authorities. A member of a Hin
 ---
 ### Misleading: Most Irish visas granted to Indians are for short-term stays, not migration
 
-*2026-10-12 03:28｜更新：2026-10-12 06:10*
+*2026-10-12 03:28｜更新：2026-10-12 06:10｜Hoshika Gupta*
 
 Official data shows most visas granted to Indian nationals are for short-term stays. Available Irish data does not support the claim that Indian migration exceeded births to Irish mothers.
 
@@ -556,7 +556,7 @@ In February 2025, The Irish Times reported that Musk had engaged with and amplif
 ---
 ### Misleading: Dated protest video from Athens falsely shared as recent unrest
 
-*2026-10-12 06:14｜更新：2026-10-12 06:42*
+*2026-10-12 06:14｜更新：2026-10-12 06:42｜Grace Wai*
 
 The video compilation shows clashes during a February 2025 demonstration. It resurfaced with an unverified claim of a mass protest in the Greek capital.
 
@@ -602,7 +602,7 @@ Other clips from February 2025 protests have also been shared misleadingly as re
 ---
 ### Misleading: Old pro-Palestinian march video in Scotland presented as recent
 
-*2026-09-23 08:37｜更新：2026-09-29 06:30*
+*2026-09-23 08:37｜更新：2026-09-29 06:30｜Sarah Jody Castañeto*
 
 The footage dates back to Dec. 2, 2023. The clip has gone viral again as Scottish lawmakers debate tightening restrictions on companies linked to the Israeli military.
 
@@ -660,7 +660,7 @@ The STUC cited CAF’s role in expanding the Jerusalem Light Rail system into il
 ---
 ### Verified: Cairo billboard to welcome Xi Jinping initially omitted ‘People’s’ from China’s name
 
-*2026-09-07 10:27｜更新：2026-09-14 08:13*
+*2026-09-07 10:27｜更新：2026-09-14 08:13｜Annie Lab Team*
 
 The viral image associating Xi with the Republic of China (Taiwan) was a news photo taken and distributed by Agence France-Presse (AFP). The wording was subsequently amended to the full country nam…
 
@@ -704,7 +704,7 @@ Annie Lab reviewed Egyptian news reporting and formal communication material dis
 ---
 ### False: Video does not show a real plane crash in the US state of Georgia
 
-*2026-09-03 05:32*
+*2026-09-03 05:32｜Ednah Lee 李謙靜*
 
 Aviation records do not confirm a jetliner incident matching the video’s description. The clip was made using an AI tool.
 
@@ -780,7 +780,7 @@ The same video has also been fact-checked by Lead Stories and Polígrafo .
 ---
 ### 虚假：网传军服男子与李雪主自拍视频疑似AI生成
 
-*2026-08-25 03:44*
+*2026-08-25 03:44｜Syrena Jin 金琳沁*
 
 这段视频似乎是以朝鲜最高领导人金正恩和夫人李雪主2018年视察一個渔场的照片为基础制作的。
 
@@ -838,7 +838,7 @@ The same video has also been fact-checked by Lead Stories and Polígrafo .
 ---
 ### Dated AI video used to falsely claim Iran struck Israeli airport
 
-*2026-08-24 09:50｜更新：2026-10-22 05:04*
+*2026-08-24 09:50｜更新：2026-10-22 05:04｜Mustafa Awan*
 
 No verified information supports the claim that Iran recently struck Ben Gurion Airport. The video was posted before a later missile-related incident at the airport.
 
@@ -926,7 +926,7 @@ The Ben Gurion Airport website is accessible only from Israeli or U.S. IP addres
 ---
 ### Analysis: Video falsely links metal experiment to vaccine ingredients
 
-*2026-08-17 05:48｜更新：2026-08-19 02:52*
+*2026-08-17 05:48｜更新：2026-08-19 02:52｜Crystal Chow 周澄*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260804_mercuryinvaccine_cover.png&q=75" alt="The original educational video shows elemental mercury reacting with aluminum metal. Neither is present in vaccines."></div><p align="center"><em>The original educational video shows elemental mercury reacting with aluminum metal. Neither is present in vaccines.</em></p>
 
@@ -1022,7 +1022,7 @@ In October 2022, MyGoPen published a fact-check addressing claims about thimeros
 ---
 ### False: Video of man taking a selfie with Ri Sol Ju is manipulated, likely AI-generated
 
-*2026-08-14 09:21｜更新：2026-08-25 07:50*
+*2026-08-14 09:21｜更新：2026-08-25 07:50｜Syrena Jin 金琳沁*
 
 The digitally altered footage appears to be based on photographs from a 2018 event attended by North Korean leader Kim Jong Un and his wife Ri Sol Ju
 
@@ -1096,7 +1096,7 @@ The same man appeared in news photographs from each visit, although he was not i
 ---
 ### Viral cat photo ID guide is a meme, not a Japanese pet license requirement
 
-*2026-08-13 05:49*
+*2026-08-13 05:49｜Mustafa Awan*
 
 The image follows a social media trend and was created by AI tools. Japan’s microchip pet registration system does not require a photo of the animal.
 
@@ -1156,7 +1156,7 @@ Meanwhile, in Kanagawa prefecture (神奈川県), digital photo pet ID cards wer
 ---
 ### 誤導：網傳三峽大壩衛星圖現裂痕 實為樓梯
 
-*2026-08-07 05:33｜更新：2026-08-12 09:39*
+*2026-08-07 05:33｜更新：2026-08-12 09:39｜Ednah Lee 李謙靜*
 
 Annie Lab翻查歷年的衛星圖片、照片及工程學術文章，發現所謂「裂痕」實為一條存在至少20多年的樓梯，而非結構缺陷。
 
@@ -1216,7 +1216,7 @@ Annie Lab進一步分析抖音片段的畫面，相信該階梯可能與大壩�
 ---
 ### 没有证据表明杭州警方就“旺旺”大屏事件发布警情通报
 
-*2026-08-06 04:05*
+*2026-08-06 04:05｜Syrena Jin 金琳沁*
 
 经核查，西湖区公安分局的官方账号并未发布网传通报；通报中出现的商场实际位于上城区，而非该分局的辖区。
 
@@ -1254,7 +1254,7 @@ Annie Lab進一步分析抖音片段的畫面，相信該階梯可能與大壩�
 ---
 ### Misleading: Satellite image does not show crack in Three Gorges Dam
 
-*2026-08-05 05:00｜更新：2026-08-07 05:34*
+*2026-08-05 05:00｜更新：2026-08-07 05:34｜Anson Lam 林文旭*
 
 The dark strip in the satellite image is a staircase, not structural damage
 
@@ -1330,7 +1330,7 @@ Annie Lab previously debunked similar misleading claims in March and June 2020.
 ---
 ### 虛假：網傳陳穎欣立會蹲坐發言圖片實經AI篡改
 
-*2026-08-05 01:30*
+*2026-08-05 01:30｜Cherry Lai 黎芷欣*
 
 翻查立法會錄影發現，陳穎欣在會議提問期間一直坐於議員席上。該網傳圖片偵測出SynthID隱形水印，證明曾遭生成式人工智能模型修改。
 
@@ -1366,7 +1366,7 @@ SynthID是由Google DeepMind研發的AI生成內容標識技術。它能將肉�
 ---
 ### Old footage and CGI clips used to spread false claim of Iranian retaliation against Ukraine
 
-*2026-08-04 05:50｜更新：2026-08-05 04:31*
+*2026-08-04 05:50｜更新：2026-08-05 04:31｜Mustafa Awan*
 
 There has been no Iranian retaliatory strike against Ukraine after the Caspian Sea attack. The video shows March footage from Israel and digitally rendered hypothetical scenarios.
 
@@ -1412,7 +1412,7 @@ The footage was described as a digitally rendered hypothetical scenario showing 
 ---
 ### AI-generated image falsely shows Hong Kong lawmaker Joephy Chan crouching on desk
 
-*2026-08-03 08:21｜更新：2026-08-05 03:26*
+*2026-08-03 08:21｜更新：2026-08-05 03:26｜Cherry Lai 黎芷欣*
 
 A review of the July 16 House Committee video shows Chan was seated while speaking. SynthID markers were detected in the viral image, indicating that it was altered with an AI model.
 
@@ -1458,7 +1458,7 @@ In a statement, Chan denied the previously circulated fabricated quote and conde
 ---
 ### No evidence of Hangzhou police issuing notice linking Wang Wang billboard to ‘subversion’
 
-*2026-08-01 03:42｜更新：2026-08-06 06:27*
+*2026-08-01 03:42｜更新：2026-08-06 06:27｜Syrena Jin 金琳沁*
 
 The alleged notice does not appear on the Xihu branch’s official Weibo or WeChat accounts. The shopping mall named in the notice is in Shangcheng district, outside the branch’s jurisdiction.
 
@@ -1518,7 +1518,7 @@ Chinese platforms have since censored relevant keywords including “Jieyang Wan
 ---
 ### False: US Supreme Court did not strip Trump of immunity in Epstein-related case
 
-*2026-07-29 04:56*
+*2026-07-29 04:56｜Mustafa Awan*
 
 The court’s decision on presidential immunity came in 2024 concerning the 2020 election, not Epstein-related cases. There has been no new ruling this year on Trump’s immunity.
 
@@ -1576,7 +1576,7 @@ Its posts often use expressions like “BREAKING” or “JUST IN” in all capi
 ---
 ### Misleading: Viral Tehran strike video shows old footage and misidentifies man in image
 
-*2026-07-28 05:27｜更新：2026-07-28 08:21*
+*2026-07-28 05:27｜更新：2026-07-28 08:21｜Syrena Jin 金琳沁*
 
 The video shows an Iranian military adviser, not an IRGC official or a Hamas commander; it features a four-month-old Israeli strike in Tehran targeting Basij posts, not any known IRGC headquarters
 
@@ -1642,7 +1642,7 @@ Taiwanese media outlet NewTalk also used the image of the video in its report, m
 ---
 ### Misleading claim misuses US heat wave index to downplay worsening heat waves
 
-*2026-07-21 07:37｜更新：2026-08-17 05:50*
+*2026-07-21 07:37｜更新：2026-08-17 05:50｜Anson Lam 林文旭*
 
 A conservative commentator cites a single EPA chart to argue heat waves are not becoming more severe. Decades of data and broader scientific evidence show the opposite.
 
@@ -1736,7 +1736,7 @@ Climate change denier Justin Haskins is affiliated with the Heartland Institute,
 ---
 ### Misleading: Egypt’s football team did not curse ‘infidels’ in viral locker-room video
 
-*2026-07-17 13:21｜更新：2026-07-21 06:43*
+*2026-07-17 13:21｜更新：2026-07-21 06:43｜Mustafa Awan*
 
 Annie Lab traced the video to Egypt’s official Facebook page and found the routine pre-match recitation consisted of common Quranic prayers seeking Allah’s protection and blessings.
 
@@ -1816,7 +1816,7 @@ The news outlet found that they were based on a misrepresentation of a video sho
 ---
 ### Analysis: Viral post misleadingly links sunscreen use to higher cancer risk
 
-*2026-07-08 02:46｜更新：2026-07-08 03:08*
+*2026-07-08 02:46｜更新：2026-07-08 03:08｜Syrena Jin 金琳沁*
 
 Researchers tied the apparent link to behavioral factors, such as higher UV exposure and insufficient sunscreen use, not sunscreen itself
 
@@ -1910,7 +1910,7 @@ Some online posts recommended homemade or “natural” sunscreen. In a July 202
 ---
 ### Just in case: No, Harry Kane did not compare Mexico fans to UK closing-time pub crowds
 
-*2026-07-08 05:43｜更新：2026-11-23 10:04*
+*2026-07-08 05:43｜更新：2026-11-23 10:04｜Crystal Chow 周澄*
 
 The supposed remark by the England captain about Mexico fans making noises outside the team hotel originated from a satirical post. The accompanying image is AI-generated.
 
@@ -1968,7 +1968,7 @@ Since May of this year, OpenAI has incorporated Google DeepMind’s SynthID invi
 ---
 ### Misleading: Video does not show Suzhou dragon boat event blocking views to sell tickets
 
-*2026-07-02 07:51*
+*2026-07-02 07:51｜Syrena Jin 金琳沁*
 
 The barriers were temporary crowd-control measures, while other nearby viewing areas remained open. No admission fee for the parade was required.
 
@@ -2050,7 +2050,7 @@ Annie Lab found no evidence that authorities blocked views to force visitors to 
 ---
 ### Misleading: Sand sculpture vandalism video falsely linked to Israeli tourists in Hawaii
 
-*2026-06-26 00:45｜更新：2026-06-29 01:52*
+*2026-06-26 00:45｜更新：2026-06-29 01:52｜Mustafa Awan*
 
 The video shows a teen destroying a Hawaii-themed sand sculpture in a Honolulu hotel lobby in 2019, not an Israeli tourist attacking a symbol dedicated to Palestinian victims
 
@@ -2096,7 +2096,7 @@ Another incident was reported in Siargao, Philippines, in May 2026. Several medi
 ---
 ### Misleading: Viral WEF clip does not show proposal to ‘monetize’ air or breathing
 
-*2026-06-25 02:39｜更新：2026-07-02 08:07*
+*2026-06-25 02:39｜更新：2026-07-02 08:07｜Anson Lam 林文旭*
 
 A guest speaker’s remarks, not WEF executive’s, on natural capital accounting were distorted in the viral post with a made-up quote
 
@@ -2172,7 +2172,7 @@ If they take action and bear the costs of transition that their competitors aren
 ---
 ### Misleading: Viral video compilation largely unrelated to recent extreme weather in Harbin
 
-*2026-06-11 08:46*
+*2026-06-11 08:46｜Syrena Jin 金琳沁*
 
 Only two out of 10 clips in the video depict the Harbin sandstorm on May 31.
 
@@ -2264,7 +2264,7 @@ The advertisement is accessible only via WeChat. We obtained and reviewed a scre
 ---
 ### Misleading: Video of PLA soldiers pushing armored vehicles shows drill, not malfunction
 
-*2026-06-09 05:21｜更新：2026-06-09 05:21*
+*2026-06-09 05:21｜更新：2026-06-09 05:21｜Cherry Lai 黎芷欣*
 
 Other videos recorded by the visitors at the open day event in Macao shows the vehicles driving off normally after the demonstration and the competition ended.
 
@@ -2312,7 +2312,7 @@ This original report can only be viewed on WeChat, but Annie Lab obtained and re
 ---
 ### Analysis: Overlapping EU regulations fueled confusion over smartphone batteries
 
-*2026-06-08 03:42*
+*2026-06-08 03:42｜Cherry Lai 黎芷欣*
 
 The European Union does not require smartphones to return to a classic user-replaceable-battery design by 2027. Major models qualify for the professional-repairer-only exemption.
 
@@ -2370,7 +2370,7 @@ In its written response, Europe Direct said it cannot interpret EU law or assess
 ---
 ### Explainer: Viral posts misrepresent decades‑long hantavirus vaccine research
 
-*2026-05-27 09:46｜更新：2026-06-08 03:43*
+*2026-05-27 09:46｜更新：2026-06-08 03:43｜Crystal Chow 周澄*
 
 DNA vaccines are a form of immunization, not gene therapy. No hantavirus vaccines have been in widespread use, with most candidates still in early‑stage research and development.
 
@@ -2478,7 +2478,7 @@ Note : Perplexity’s Deep Research tool was used during the initial phase of th
 ---
 ### Misleading: Video of ‘fake shrimp’ in China shows food replicas, seafood processing
 
-*2026-04-28 09:54｜更新：2026-05-27 09:50*
+*2026-04-28 09:54｜更新：2026-05-27 09:50｜Melody Xue 薛凱晴*
 
 The viral video in multiple languages depicts replica-making, vegan shrimp molds, legit industrial shrimp processing, and stock footage for ads
 
@@ -2580,7 +2580,7 @@ We also debunked another video compilation falsely claiming that counterfeit sea
 ---
 ### Misleading: Viral video does not show scenes from recent earthquake in Japan
 
-*2026-04-27 03:39*
+*2026-04-27 03:39｜Seren Yinuo Chen*
 
 The four clips in the viral video all depict the 2024 Noto Peninsula earthquake in Ishikawa Prefecture, Japan
 
@@ -2618,7 +2618,7 @@ The final segment (from 1:06 to 2:05) shows prolonged shaking inside an office. 
 ---
 ### False: Old UK drink-spiking case resurfaces with misleading claims about suspect and injury
 
-*2026-04-24 01:30｜更新：2026-04-24 03:54*
+*2026-04-24 01:30｜更新：2026-04-24 03:54｜Shuai Zhang*
 
 The 18-year-old victim was hospitalized in August 2021. No record shows any suspect was arrested or identified by race or religion. She fully recovered after one day of hospitalization.
 
@@ -2652,7 +2652,7 @@ The segment of This Morning show in which she recounts the incident and confirms
 ---
 ### Explainer: China requires real-name registration online, but not public ‘face reveals’ for VTubers
 
-*2026-04-23 08:07｜更新：2026-04-27 03:32*
+*2026-04-23 08:07｜更新：2026-04-27 03:32｜Eleanor Jinxiu Hu*
 
 Online claims mischaracterized voluntary platform real-name measures and falsely said authorities released images showing virtual streamers’ “real faces”
 
@@ -2726,7 +2726,7 @@ Last November, Annie Lab investigated a viral claim about a “new law” requir
 ---
 ### 虚假：郑丽文在“中华民国”石碑前大笑合照为AI生成
 
-*2026-04-16 08:52*
+*2026-04-16 08:52｜Shuai Zhang*
 
 经查，郑丽文当日到访南京市中山陵祭堂，距离石碑约两公里远，且石碑置于高柱上，访客正常情況下难以跟字样以齐平高度合照。
 
@@ -2770,7 +2770,7 @@ AI图中郑丽文旁边的 石碑 虽然的确存在，但它距离郑丽文已�
 ---
 ### 虛假：網傳香港永久性居民申請設「加分制」說法不實
 
-*2026-04-14 02:43*
+*2026-04-14 02:43｜Chau King Hin 周璟軒*
 
 經查，《入境條例》和申請成為永久性居民的相關文件並無列出加分項目；入境處處理申請時會審視申請人離港原因、通常居所及工作等居留情況。
 
@@ -2812,7 +2812,7 @@ Annie Lab曾就上述傳聞向入境處查詢。處方僅引用公開資訊，�
 ---
 ### False: Image of Taiwan KMT leader at ‘1949’ monument in Nanjing is AI-made
 
-*2026-04-13 08:00｜更新：2026-04-16 08:53*
+*2026-04-13 08:00｜更新：2026-04-16 08:53｜Shuai Zhang*
 
 Viral image of Cheng Li-wun’s mainland trip seemingly taken at a politically sensitive stele was created with Google’s AI tools.
 
@@ -2864,7 +2864,7 @@ MyGoPen and Taiwan FactCheck Center , two Taiwanese fact-checking outlets, also 
 ---
 ### False: No recent data shows ‘half of Chinese men die before 68’
 
-*2026-04-10 08:08*
+*2026-04-10 08:08｜Shuai Zhang*
 
 The viral figure cannot be traced to any official or credible source. The available census-based figure from 2020 shows the median ages at death for men are around 73.
 
@@ -2918,7 +2918,7 @@ But this is a misuse of the term. In fact, “ excess mortality ” refers to de
 ---
 ### False: Video showing Iran’s capture of US and Israeli soldiers is AI-generated
 
-*2026-04-09 07:19*
+*2026-04-09 07:19｜Chau King Hin 周璟軒*
 
 Google SynthID watermarks indicate the footage was created or edited with a generative AI tool.
 
@@ -2970,7 +2970,7 @@ In early March , a senior Iranian security official claimed several U.S. soldier
 ---
 ### False: Viral ‘new car on fire’ video during firecrackers celebration is made by AI
 
-*2026-03-31 03:28*
+*2026-03-31 03:28｜Vishesh Singh*
 
 The clip shows many tell-tale signs of AI-generated video. The original Douyin creator explicitly labeled it as synthetic.
 
@@ -3022,7 +3022,7 @@ Newsmobile , an Indian fact-checking organization, also concluded that the same 
 ---
 ### Misleading: Viral video does not show US troops awaiting evacuation in UAE
 
-*2026-03-30 06:19｜更新：2026-03-30 06:33*
+*2026-03-30 06:19｜更新：2026-03-30 06:33｜Vishesh Singh*
 
 Footage of soldiers resting in a corridor was filmed at Fort Lee, Virginia. It originates from a TikTok post in December last year.
 
@@ -3062,7 +3062,7 @@ Versions of the clip circulating on social media omit the original location tag 
 ---
 ### False: Viral videos falsely claim Israeli nuclear facility attacked
 
-*2026-03-27 02:41｜更新：2026-03-27 02:45*
+*2026-03-27 02:41｜更新：2026-03-27 02:45｜Yining Chen*
 
 Previously debunked AI-generated videos resurfaced amid Iran-Israel tensions; Israel’s alert records show no strikes on nuclear research centers in recent weeks.
 

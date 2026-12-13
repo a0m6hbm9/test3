@@ -1,10 +1,10 @@
 ### 网络攻击日趋频繁，防御部门主管呼吁民众注意基本安全常识
 
-*2026-12-11 16:54*
+*2026-12-11 16:54｜RNZ | Te Reo Irirangi o Aotearoa*
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3167755
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Je9x_ftB--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JGBAY4_nine_to_noon_internal_cover_Jul_2026_png&q=75)
+![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Je9x_ftB--/w_32/f_auto/q_auto:eco/4JGBAY4_nine_to_noon_internal_cover_Jul_2026_png?w=1200&ssl=1&quality=75)
 
 <div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--gboJ3ZqQ--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4LUL087_copyright_image_289541?w=1200&ssl=1&quality=75" alt="cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack"></div><p align="center"><em>cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack</em></p>
 
@@ -20,7 +20,7 @@ NCSC主管Catriona Robinso对RNZ表示，这是一个很高的数量，自去年
 
 Robinson认为，本轮大规模袭击背后既有国家意志，也有网络犯罪分子，他们使用的是高效的人工智能工具，很难妥善防御。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--zHLImF0e--%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JHTTXJ_cat_robinson_jpg&q=75" alt="Head of the National Cyber Security Centre Catriona Robinson."></div><p align="center"><em>Head of the National Cyber Security Centre Catriona Robinson.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--zHLImF0e--/w_614/f_auto/q_auto:eco/4JHTTXJ_cat_robinson_jpg?w=1200&ssl=1&quality=75" alt="Head of the National Cyber Security Centre Catriona Robinson."></div><p align="center"><em>Head of the National Cyber Security Centre Catriona Robinson.</em></p>
 
 "由人工智能驱动的'agent'正进行撒网式嗅探，寻找一切可以利用的漏洞和薄弱环节。"她说，"虽然我们呼吁大家务必重视并落实那些广为人知的基础安全措施--这仍然很重要--但我们也应该明白，有时候，具备自主决策能力的AI工具可能会发现此前被人忽视的漏洞并加以利用。"
 
@@ -42,13 +42,13 @@ Robinson还建议人们不要点击钓鱼链接，使用身份验证程序以及
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--J3z1CUO---%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg&q=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--J3z1CUO---/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg?w=1200&ssl=1&quality=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--6fuHsgp0--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDTZT4_Image_8_jfif&q=75" alt="Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained."></div><p align="center"><em>Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--6fuHsgp0--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDTZT4_Image_8_jfif?w=1200&ssl=1&quality=75" alt="Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained."></div><p align="center"><em>Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg&q=75" alt="Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop."></div><p align="center"><em>Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg?w=1200&ssl=1&quality=75" alt="Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop."></div><p align="center"><em>Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--OD0MzJum--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDW455_c3d483b557f5d808553356f2ac28f93e_avif&q=75" alt="Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)"></div><p align="center"><em>Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--OD0MzJum--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDW455_c3d483b557f5d808553356f2ac28f93e_avif?w=1200&ssl=1&quality=75" alt="Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)"></div><p align="center"><em>Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3167755
 
@@ -58,11 +58,11 @@ Robinson还建议人们不要点击钓鱼链接，使用身份验证程序以及
 ---
 ### 【实时更新】风助火势引发多起次生灾害，南岛多地处于强风警报中
 
-*2026-12-11 09:13*
+*2026-12-11 09:13｜RNZ | Te Reo Irirangi o Aotearoa*
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3160651
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--PO5KSwyt--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JDTZT4_Image_8_jfif&q=75" alt="Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained."></div><p align="center"><em>Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--PO5KSwyt--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JDTZT4_Image_8_jfif?w=1200&ssl=1&quality=75" alt="Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained."></div><p align="center"><em>Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.</em></p>
 
 受野火肆虐影响，北坎特伯雷的Swannanoa地区已有四处民宅和两处商业设施被毁。
 
@@ -78,13 +78,13 @@ RNZ是新西兰法定的民防应急广播电台，当紧急情况发生时，RN
 
 国家应急管理局（National Emergency Management Agency，NEMA）建议，在发生危机或民防紧急情况时如果遭遇停电或其他形式的通讯中断的情况，应使用以电池供电的收音机或车载广播以保持了解和掌握紧急资讯。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1O9r-moI--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4LUL087_copyright_image_289541&q=75" alt="cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack"></div><p align="center"><em>cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--1O9r-moI--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4LUL087_copyright_image_289541?w=1200&ssl=1&quality=75" alt="cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack"></div><p align="center"><em>cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--J3z1CUO---%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg&q=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--J3z1CUO---/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg?w=1200&ssl=1&quality=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg&q=75" alt="Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop."></div><p align="center"><em>Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg?w=1200&ssl=1&quality=75" alt="Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop."></div><p align="center"><em>Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--OD0MzJum--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDW455_c3d483b557f5d808553356f2ac28f93e_avif&q=75" alt="Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)"></div><p align="center"><em>Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--OD0MzJum--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDW455_c3d483b557f5d808553356f2ac28f93e_avif?w=1200&ssl=1&quality=75" alt="Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)"></div><p align="center"><em>Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3160651
 
@@ -94,13 +94,13 @@ RNZ是新西兰法定的民防应急广播电台，当紧急情况发生时，RN
 ---
 ### 又到了孩子在海边玩沙的季节，家长请注意洗衣机维护
 
-*2026-12-11 10:48*
+*2026-12-11 10:48｜RNZ | Te Reo Irirangi o Aotearoa*
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3162744
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--soOurxfA--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JMUAYH_Serena_solomon_profile_tight_2026_png&q=75)
+![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--soOurxfA--/w_32/f_auto/q_auto:eco/4JMUAYH_Serena_solomon_profile_tight_2026_png?w=1200&ssl=1&quality=75)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--rZpER316--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg&q=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--rZpER316--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg?w=1200&ssl=1&quality=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
 
 当一个家住海边的客户请Daniel Jang修理洗衣机时，他相当确信问题出在哪里：沙子，大量的沙子。如果家里还有个小孩子，那"罪魁祸首"就更明确了--小魔丸们会把口袋里装满沙子带回家。
 
@@ -116,7 +116,7 @@ Jang表示，避免机器故障的最好方式就是一开始就不要让沙子�
 
 "如果洗衣机里已经有了沙子，用湿巾把洗衣机门的密封圈擦一下，然后用热水空转清洗，让机体和过滤装置得到充分冲洗。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--UHHiqHlH--%2Fw_292%2Ff_auto%2Fq_auto%3Aeco%2F4JE78HW_2beed442_c487_4747_864f_34155823d9cf_jfif&q=75" alt="Daniel Jang from Repair Mate in Christchurch."></div><p align="center"><em>Daniel Jang from Repair Mate in Christchurch.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--UHHiqHlH--/w_292/f_auto/q_auto:eco/4JE78HW_2beed442_c487_4747_864f_34155823d9cf_jfif?w=1200&ssl=1&quality=75" alt="Daniel Jang from Repair Mate in Christchurch."></div><p align="center"><em>Daniel Jang from Repair Mate in Christchurch.</em></p>
 
 基督城家电修理行业的Daniel Jang。
 
@@ -144,11 +144,11 @@ Jang建议保持过滤装置的清洁，清除棉絮和沙粒至关重要。无�
 
 <div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--1O9r-moI--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4LUL087_copyright_image_289541?w=1200&ssl=1&quality=75" alt="cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack"></div><p align="center"><em>cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--6fuHsgp0--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDTZT4_Image_8_jfif&q=75" alt="Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained."></div><p align="center"><em>Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--6fuHsgp0--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDTZT4_Image_8_jfif?w=1200&ssl=1&quality=75" alt="Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained."></div><p align="center"><em>Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg&q=75" alt="Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop."></div><p align="center"><em>Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg?w=1200&ssl=1&quality=75" alt="Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop."></div><p align="center"><em>Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--OD0MzJum--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDW455_c3d483b557f5d808553356f2ac28f93e_avif&q=75" alt="Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)"></div><p align="center"><em>Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--OD0MzJum--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDW455_c3d483b557f5d808553356f2ac28f93e_avif?w=1200&ssl=1&quality=75" alt="Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)"></div><p align="center"><em>Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3162744
 
@@ -158,7 +158,7 @@ Jang建议保持过滤装置的清洁，清除棉絮和沙粒至关重要。无�
 ---
 ### 奥克兰居民近5000纽元不翼而飞：购物旺季，警惕银行卡侧录盗刷
 
-*2026-12-10 11:41*
+*2026-12-10 11:41｜RNZ | Te Reo Irirangi o Aotearoa*
 
 RNZ / News / 中文 / 精选新闻
 
@@ -254,7 +254,7 @@ Beaumont鼓励消费者浏览新西兰银行业协会的网站，了解更多银
 ---
 ### Ellerslie谋杀案主犯被判终身监禁，至少监内服刑26年
 
-*2026-12-09 17:01*
+*2026-12-09 17:01｜RNZ | Te Reo Irirangi o Aotearoa*
 
 RNZ / News / 中文 / 精选新闻
 
@@ -344,13 +344,13 @@ Ricky对RNZ表示，他的父母善良体贴、广受欢迎，他希望人们记
 ---
 ### 政治学者呼吁接触机密信息的人远离社交媒体，避免外国势力干预
 
-*2026-12-09 12:37*
+*2026-12-09 12:37｜RNZ | Te Reo Irirangi o Aotearoa*
 
 RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3114760
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--fgaqBv7T--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4NZF3U9_copyright_image_141749&q=75" alt="Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail"></div><p align="center"><em>Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--fgaqBv7T--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749?w=1200&ssl=1&quality=75" alt="Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail"></div><p align="center"><em>Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail</em></p>
 
 一名中国涉外干预领域的新西兰专家日前指出，那些有机会接触到涉密信息的新西兰人应该考虑远离社交媒体。
 
@@ -394,7 +394,7 @@ RNZ已向外交部求证该案中是否有身在澳大利亚或新西兰本土�
 ---
 ### 奥克兰南区一商会前任会长或涉嫌职务犯罪，警方已立案调查
 
-*2026-12-08 16:40*
+*2026-12-08 16:40｜RNZ | Te Reo Irirangi o Aotearoa*
 
 RNZ / News / 中文 / 精选新闻
 
@@ -496,7 +496,7 @@ Lim曾在2022年11月至2025年10月间担任奥克兰Ōtara-Papatoetoe地方委
 ---
 ### 年假期间赶上生病，可以要求雇主年假改病假吗？
 
-*2026-12-08 10:46*
+*2026-12-08 10:46｜RNZ | Te Reo Irirangi o Aotearoa*
 
 年底大假近在眼前，但关于在"假期期间请假"的规定，你了解多少？
 
@@ -564,7 +564,7 @@ Maelzer、Sheehan表示，对于12个月以内固定期合同的员工来说，�
 ---
 ### 天气预报分级：新西兰的气象预警体系是如何运作的？
 
-*2025-05-01 14:19*
+*2025-05-01 14:19｜RNZ | Te Reo Irirangi o Aotearoa*
 
 上月初，气象服务部门MetService向惠灵顿发出了"红色"强风警报，称"破坏性"强风或将造成严重损失。
 
@@ -580,7 +580,7 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 世界气象组织（World Meteorological Organisation）建议在恶劣天气事件的预报中使用基于颜色编码系统。这个体系也在许多其他国家使用，包括英国和美国，新西兰也是这个组织的成员。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--eIdShvos--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4KRY8D1_MicrosoftTeams_image_10_png&q=75" alt="The Waiho River sitting above 8m as rain hits the West Coast."></div><p align="center"><em>The Waiho River sitting above 8m as rain hits the West Coast.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--eIdShvos--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4KRY8D1_MicrosoftTeams_image_10_png?w=1200&ssl=1&quality=75" alt="The Waiho River sitting above 8m as rain hits the West Coast."></div><p align="center"><em>The Waiho River sitting above 8m as rain hits the West Coast.</em></p>
 
 随着大雨侵袭Westland地区，世界气象组织工作人员对Waiho河的水情进行评估。
 
@@ -594,7 +594,7 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 降雨预报方面，橙色警报意味着6小时内降水量超过50毫米、或者24小时内超过100毫米，并且影响范围广泛（1000平方公里或以上）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--lA4e7tCz--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4KRY6M2_MicrosoftTeams_image_12_png&q=75" alt="The slip on State Highway 6 between Fox Glacier and Franz Josef as heavy rain hits the West Coast."></div><p align="center"><em>The slip on State Highway 6 between Fox Glacier and Franz Josef as heavy rain hits the West Coast.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--lA4e7tCz--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4KRY6M2_MicrosoftTeams_image_12_png?w=1200&ssl=1&quality=75" alt="The slip on State Highway 6 between Fox Glacier and Franz Josef as heavy rain hits the West Coast."></div><p align="center"><em>The slip on State Highway 6 between Fox Glacier and Franz Josef as heavy rain hits the West Coast.</em></p>
 
 Supplied/Stewart Glasson
 
@@ -616,7 +616,7 @@ MetService表示，红色警报意味着需要立即采取行动保护受天气�
 
 "公众也应该做好准备，听从官方机构和应急部门的建议。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--kRzPuNAb--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4KTOWST_IMG_4509_JPG&q=75" alt="A photo taken on 22 February 2023 shows Karekare homes destroyed by a slip during Cyclone Gabrielle."></div><p align="center"><em>A photo taken on 22 February 2023 shows Karekare homes destroyed by a slip during Cyclone Gabrielle.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--kRzPuNAb--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4KTOWST_IMG_4509_JPG?w=1200&ssl=1&quality=75" alt="A photo taken on 22 February 2023 shows Karekare homes destroyed by a slip during Cyclone Gabrielle."></div><p align="center"><em>A photo taken on 22 February 2023 shows Karekare homes destroyed by a slip during Cyclone Gabrielle.</em></p>
 
 在气象地图中，红色警报的图标用三角形表示。
 
@@ -642,13 +642,13 @@ RNZ（Radio New Zealand）是新西兰法定的民防应急广播电台，当紧
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1O9r-moI--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4LUL087_copyright_image_289541&q=75" alt="cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack"></div><p align="center"><em>cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--1O9r-moI--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4LUL087_copyright_image_289541?w=1200&ssl=1&quality=75" alt="cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack"></div><p align="center"><em>cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--J3z1CUO---%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg&q=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--J3z1CUO---/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg?w=1200&ssl=1&quality=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--6fuHsgp0--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDTZT4_Image_8_jfif&q=75" alt="Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained."></div><p align="center"><em>Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--6fuHsgp0--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDTZT4_Image_8_jfif?w=1200&ssl=1&quality=75" alt="Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained."></div><p align="center"><em>Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg&q=75" alt="Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop."></div><p align="center"><em>Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg?w=1200&ssl=1&quality=75" alt="Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop."></div><p align="center"><em>Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/559615
 
@@ -658,7 +658,7 @@ RNZ（Radio New Zealand）是新西兰法定的民防应急广播电台，当紧
 ---
 ### RNZ中文与印度版块已经上线，为新西兰亚裔社区提供新闻与相关资讯
 
-*2023-07-28 14:03*
+*2023-07-28 14:03｜RNZ | Te Reo Irirangi o Aotearoa*
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/494063%2Frnz
 
@@ -696,13 +696,13 @@ RNZ亚裔社区版块所发布的内容，也提供给新西兰全国各地和�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1O9r-moI--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4LUL087_copyright_image_289541&q=75" alt="cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack"></div><p align="center"><em>cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--1O9r-moI--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4LUL087_copyright_image_289541?w=1200&ssl=1&quality=75" alt="cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack"></div><p align="center"><em>cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--J3z1CUO---%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg&q=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--J3z1CUO---/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg?w=1200&ssl=1&quality=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--6fuHsgp0--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDTZT4_Image_8_jfif&q=75" alt="Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained."></div><p align="center"><em>Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--6fuHsgp0--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDTZT4_Image_8_jfif?w=1200&ssl=1&quality=75" alt="Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained."></div><p align="center"><em>Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg&q=75" alt="Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop."></div><p align="center"><em>Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg?w=1200&ssl=1&quality=75" alt="Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop."></div><p align="center"><em>Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/494063%2Frnz
 
@@ -712,11 +712,11 @@ RNZ亚裔社区版块所发布的内容，也提供给新西兰全国各地和�
 ---
 ### 机遇党与国家党已举行“多次”会谈，Wong对进展感到满意
 
-*2026-12-10 12:28*
+*2026-12-10 12:28｜RNZ | Te Reo Irirangi o Aotearoa*
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3139328%2Fwong
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg&q=75" alt="Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop."></div><p align="center"><em>Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg?w=1200&ssl=1&quality=75" alt="Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop."></div><p align="center"><em>Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.</em></p>
 
 机遇党党魁Qiulae Wong表示，该党的国会议员和工作人员本周已与国家党的相关人员多次会面，以期寻求共识、努力化解分歧。
 
@@ -746,11 +746,11 @@ Seymour昨天（周三）证实，自谈判开始以来，他只与国家党和�
 
 <div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--1O9r-moI--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4LUL087_copyright_image_289541?w=1200&ssl=1&quality=75" alt="cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack"></div><p align="center"><em>cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--J3z1CUO---%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg&q=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--J3z1CUO---/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg?w=1200&ssl=1&quality=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--6fuHsgp0--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDTZT4_Image_8_jfif&q=75" alt="Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained."></div><p align="center"><em>Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--6fuHsgp0--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDTZT4_Image_8_jfif?w=1200&ssl=1&quality=75" alt="Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained."></div><p align="center"><em>Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--OD0MzJum--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDW455_c3d483b557f5d808553356f2ac28f93e_avif&q=75" alt="Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)"></div><p align="center"><em>Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--OD0MzJum--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDW455_c3d483b557f5d808553356f2ac28f93e_avif?w=1200&ssl=1&quality=75" alt="Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)"></div><p align="center"><em>Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3139328%2Fwong
 
@@ -760,15 +760,15 @@ Seymour昨天（周三）证实，自谈判开始以来，他只与国家党和�
 ---
 ### Who is Shen Yixin, the alleged lone wolf spy for China charged with foreign interference?
 
-*2026-12-10 11:15*
+*2026-12-10 11:15｜RNZ | Te Reo Irirangi o Aotearoa*
 
 RNZ / News / 中文 / 英语新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_english/3136630%2Fwho-is-shen-yixin-the-alleged-lone-wolf-spy-for-china-charged-with-foreign-interference
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4KBFJML_partner_icon_abc_svg%3F_a%3DBAMAMikS0&q=75" alt="ABC News"></div><p align="center"><em>ABC News</em></p>
+<div align="center"><img src="https://kete-ta-rnz.vercel.app/_next/image?url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--wxIfdh1Z--%2F4KBFJML_partner_icon_abc_svg%3F_a%3DBAMAMikS0&w=3840&q=75" alt="ABC News"></div><p align="center"><em>ABC News</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--R-r1ZjeX--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JDW455_c3d483b557f5d808553356f2ac28f93e_avif&q=75" alt="Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)"></div><p align="center"><em>Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--R-r1ZjeX--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JDW455_c3d483b557f5d808553356f2ac28f93e_avif?w=1200&ssl=1&quality=75" alt="Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)"></div><p align="center"><em>Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)</em></p>
 
 Shen Yixin, the alleged lone-wolf spy for China charged with foreign interference, has spent years in Australia directing businesses and is also known as "Fernando", according to public records.
 
@@ -848,13 +848,13 @@ Deputy Commissioner Sirec suggested Shen was acting as a lone wolf rather than o
 ---
 ### 2027年拼假指南及公共假期提醒
 
-*2026-12-07 11:45*
+*2026-12-07 11:45｜RNZ | Te Reo Irirangi o Aotearoa*
 
 RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3062377%2F2027
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--6Sek4RuL--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75" alt="Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park"></div><p align="center"><em>Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--6Sek4RuL--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4M30NTL_copyright_image_276925?w=1200&ssl=1&quality=75" alt="Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park"></div><p align="center"><em>Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park</em></p>
 
 通过一些合理规划，你可以在最小化消耗年假的情况下把自己的实际假期最大化。
 
@@ -920,11 +920,11 @@ Westland 纪念日：11月29日周一；
 ---
 ### 央行加息25个基点，OCR升至3%；明年或将继续加息
 
-*2026-12-09 16:10*
+*2026-12-09 16:10｜RNZ | Te Reo Irirangi o Aotearoa*
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3118434%2F25-ocr-3-percent
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--QYAy01nw--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4K0H8Q7_anna_breman_bank_jpg&q=75" alt="Anna Breman and banknotes"></div><p align="center"><em>Anna Breman and banknotes</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--QYAy01nw--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4K0H8Q7_anna_breman_bank_jpg?w=1200&ssl=1&quality=75" alt="Anna Breman and banknotes"></div><p align="center"><em>Anna Breman and banknotes</em></p>
 
 与预期判断一致，央行上调了基准利率，并承认需要采取行动来控制通胀，同时暗示未来可能还会出台更多措施。
 
@@ -958,13 +958,13 @@ ANZ银行高级经济师Miles Workman认为，央行明年可能还会有两次�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1O9r-moI--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4LUL087_copyright_image_289541&q=75" alt="cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack"></div><p align="center"><em>cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--1O9r-moI--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4LUL087_copyright_image_289541?w=1200&ssl=1&quality=75" alt="cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack"></div><p align="center"><em>cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--J3z1CUO---%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg&q=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--J3z1CUO---/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg?w=1200&ssl=1&quality=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--6fuHsgp0--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDTZT4_Image_8_jfif&q=75" alt="Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained."></div><p align="center"><em>Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--6fuHsgp0--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDTZT4_Image_8_jfif?w=1200&ssl=1&quality=75" alt="Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained."></div><p align="center"><em>Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg&q=75" alt="Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop."></div><p align="center"><em>Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg?w=1200&ssl=1&quality=75" alt="Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop."></div><p align="center"><em>Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3118434%2F25-ocr-3-percent
 
@@ -974,11 +974,11 @@ ANZ银行高级经济师Miles Workman认为，央行明年可能还会有两次�
 ---
 ### 澳籍华人沈易欣被控为中国从事间谍活动 其在澳商业背景浮出水面
 
-*2026-12-10 11:17*
+*2026-12-10 11:17｜RNZ | Te Reo Irirangi o Aotearoa*
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3134461
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--R-r1ZjeX--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JDW455_c3d483b557f5d808553356f2ac28f93e_avif&q=75" alt="Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)"></div><p align="center"><em>Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--R-r1ZjeX--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JDW455_c3d483b557f5d808553356f2ac28f93e_avif?w=1200&ssl=1&quality=75" alt="Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)"></div><p align="center"><em>Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)</em></p>
 
 By Xiaoning Mo 和 Echo Hui
 
@@ -1046,11 +1046,11 @@ ABC了解到，沈易欣还涉嫌收钱监视澳大利亚高级政府官员、�
 
 <div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--1O9r-moI--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4LUL087_copyright_image_289541?w=1200&ssl=1&quality=75" alt="cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack"></div><p align="center"><em>cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--J3z1CUO---%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg&q=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--J3z1CUO---/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg?w=1200&ssl=1&quality=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--6fuHsgp0--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDTZT4_Image_8_jfif&q=75" alt="Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained."></div><p align="center"><em>Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--6fuHsgp0--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDTZT4_Image_8_jfif?w=1200&ssl=1&quality=75" alt="Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained."></div><p align="center"><em>Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg&q=75" alt="Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop."></div><p align="center"><em>Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg?w=1200&ssl=1&quality=75" alt="Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop."></div><p align="center"><em>Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3134461
 
@@ -1060,7 +1060,7 @@ ABC了解到，沈易欣还涉嫌收钱监视澳大利亚高级政府官员、�
 ---
 ### 移民局增补投资移民细则，黄金签证“卡住”许多中国投资者？
 
-*2026-12-07 14:39*
+*2026-12-07 14:39｜RNZ | Te Reo Irirangi o Aotearoa*
 
 新西兰移民局正在填补其黄金签证规则中的一个"小疏漏"，以确保面临国际制裁的人无法获得居留权。细则调整中包括严重刑事指控、或与倡导或实施严重犯罪的政府或政权有关联的任何人。
 
@@ -1162,7 +1162,7 @@ Cooper介绍，他们公司每周都会收到一些希望移民新西兰的高�
 ---
 ### 国家党、行动党党魁进行大选后首次正式会面
 
-*2026-12-07 16:41*
+*2026-12-07 16:41｜RNZ | Te Reo Irirangi o Aotearoa*
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3071141
 
@@ -1186,11 +1186,11 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 <div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--1O9r-moI--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4LUL087_copyright_image_289541?w=1200&ssl=1&quality=75" alt="cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack"></div><p align="center"><em>cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--J3z1CUO---%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg&q=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--J3z1CUO---/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg?w=1200&ssl=1&quality=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--6fuHsgp0--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDTZT4_Image_8_jfif&q=75" alt="Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained."></div><p align="center"><em>Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--6fuHsgp0--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDTZT4_Image_8_jfif?w=1200&ssl=1&quality=75" alt="Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained."></div><p align="center"><em>Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg&q=75" alt="Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop."></div><p align="center"><em>Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg?w=1200&ssl=1&quality=75" alt="Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop."></div><p align="center"><em>Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3071141
 
@@ -1200,7 +1200,7 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 ---
 ### 执政谈判进程预计本周加速
 
-*2026-12-07 14:24*
+*2026-12-07 14:24｜RNZ | Te Reo Irirangi o Aotearoa*
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3067225
 
@@ -1224,11 +1224,11 @@ Luxon本人将在谈判期间担任财政部长职务，并且其中大部分职
 
 <div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--1O9r-moI--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4LUL087_copyright_image_289541?w=1200&ssl=1&quality=75" alt="cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack"></div><p align="center"><em>cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--J3z1CUO---%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg&q=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--J3z1CUO---/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg?w=1200&ssl=1&quality=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--6fuHsgp0--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDTZT4_Image_8_jfif&q=75" alt="Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained."></div><p align="center"><em>Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--6fuHsgp0--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDTZT4_Image_8_jfif?w=1200&ssl=1&quality=75" alt="Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained."></div><p align="center"><em>Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg&q=75" alt="Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop."></div><p align="center"><em>Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg?w=1200&ssl=1&quality=75" alt="Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop."></div><p align="center"><em>Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3067225
 
@@ -1238,7 +1238,7 @@ Luxon本人将在谈判期间担任财政部长职务，并且其中大部分职
 ---
 ### 令状返回被推迟，更多时间意味着Luxon有更多选择吗？
 
-*2026-12-04 12:05*
+*2026-12-04 12:05｜RNZ | Te Reo Irirangi o Aotearoa*
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2995672%2Fluxon
 
@@ -1292,11 +1292,11 @@ Luxon现在争取到一些更多时间来考虑职务补缺问题，他可以让
 
 <div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--1O9r-moI--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4LUL087_copyright_image_289541?w=1200&ssl=1&quality=75" alt="cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack"></div><p align="center"><em>cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--J3z1CUO---%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg&q=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--J3z1CUO---/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg?w=1200&ssl=1&quality=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--6fuHsgp0--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDTZT4_Image_8_jfif&q=75" alt="Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained."></div><p align="center"><em>Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--6fuHsgp0--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDTZT4_Image_8_jfif?w=1200&ssl=1&quality=75" alt="Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained."></div><p align="center"><em>Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg&q=75" alt="Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop."></div><p align="center"><em>Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg?w=1200&ssl=1&quality=75" alt="Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop."></div><p align="center"><em>Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2995672%2Fluxon
 
@@ -1306,7 +1306,7 @@ Luxon现在争取到一些更多时间来考虑职务补缺问题，他可以让
 ---
 ### RNZ财务审计结果推迟至明年3月公布，新任财务主管招聘工作已启动
 
-*2026-12-04 16:55*
+*2026-12-04 16:55｜RNZ | Te Reo Irirangi o Aotearoa*
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3005283%2Frnz-3
 
@@ -1370,11 +1370,11 @@ RNZ发布在求职网站Seek上的招聘广告称，该电台的未来将取决�
 
 <div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--1O9r-moI--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4LUL087_copyright_image_289541?w=1200&ssl=1&quality=75" alt="cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack"></div><p align="center"><em>cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--J3z1CUO---%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg&q=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--J3z1CUO---/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg?w=1200&ssl=1&quality=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--6fuHsgp0--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDTZT4_Image_8_jfif&q=75" alt="Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained."></div><p align="center"><em>Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--6fuHsgp0--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDTZT4_Image_8_jfif?w=1200&ssl=1&quality=75" alt="Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained."></div><p align="center"><em>Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg&q=75" alt="Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop."></div><p align="center"><em>Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg?w=1200&ssl=1&quality=75" alt="Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop."></div><p align="center"><em>Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3005283%2Frnz-3
 
@@ -1384,7 +1384,7 @@ RNZ发布在求职网站Seek上的招聘广告称，该电台的未来将取决�
 ---
 ### 解释性报道：在新西兰旅行，如何才能避免吃停车罚单？
 
-*2026-12-03 17:26*
+*2026-12-03 17:26｜RNZ | Te Reo Irirangi o Aotearoa*
 
 RNZ / News / 中文 / 精选新闻
 
@@ -1496,7 +1496,7 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 ---
 ### Explainer: How to avoid parking fines when travelling in New Zealand?
 
-*2026-12-08 11:25*
+*2026-12-08 11:25｜RNZ | Te Reo Irirangi o Aotearoa*
 
 RNZ / News / 中文 / 英语新闻
 
@@ -1602,7 +1602,7 @@ If you believe a notice has been issued incorrectly, it's better to follow the r
 
 <div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s---tmT7lJJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NMTL7M_image_crop_67792?w=1200&ssl=1&quality=75" alt="Credit card payment EFTPOS"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--OD0MzJum--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDW455_c3d483b557f5d808553356f2ac28f93e_avif&q=75" alt="Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)"></div><p align="center"><em>Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--OD0MzJum--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDW455_c3d483b557f5d808553356f2ac28f93e_avif?w=1200&ssl=1&quality=75" alt="Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)"></div><p align="center"><em>Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)</em></p>
 
 <div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75" alt="Papatoetoe."></div><p align="center"><em>Papatoetoe.</em></p>
 
@@ -1616,7 +1616,7 @@ If you believe a notice has been issued incorrectly, it's better to follow the r
 ---
 ### 下届国会中华裔议员数量减少引发代表性不足担忧
 
-*2026-12-04 17:34*
+*2026-12-04 17:34｜RNZ | Te Reo Irirangi o Aotearoa*
 
 RNZ / News / 中文 / 精选新闻
 
@@ -1758,7 +1758,7 @@ Wong表示，自己在竞选期间与多个华人团体进行过接触，以深�
 ---
 ### Decline in Chinese MPs raises representation concerns
 
-*2026-12-04 18:11*
+*2026-12-04 18:11｜RNZ | Te Reo Irirangi o Aotearoa*
 
 RNZ / News / 中文 / 英语新闻
 
@@ -1926,7 +1926,7 @@ Wong said she had engaged with several Chinese community groups during her elect
 
 <div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s---tmT7lJJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NMTL7M_image_crop_67792?w=1200&ssl=1&quality=75" alt="Credit card payment EFTPOS"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--OD0MzJum--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDW455_c3d483b557f5d808553356f2ac28f93e_avif&q=75" alt="Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)"></div><p align="center"><em>Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--OD0MzJum--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDW455_c3d483b557f5d808553356f2ac28f93e_avif?w=1200&ssl=1&quality=75" alt="Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)"></div><p align="center"><em>Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)</em></p>
 
 ![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--s6dHURS3--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NJA642_gallery_image_55531?w=1200&ssl=1&quality=75)
 
@@ -1940,13 +1940,13 @@ Wong said she had engaged with several Chinese community groups during her elect
 ---
 ### 你会给孩子的老师送圣诞礼物吗？别有压力，它不是强制性的
 
-*2026-12-03 15:02*
+*2026-12-03 15:02｜RNZ | Te Reo Irirangi o Aotearoa*
 
 RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2979416
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--soOurxfA--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JMUAYH_Serena_solomon_profile_tight_2026_png&q=75)
+![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--soOurxfA--/w_32/f_auto/q_auto:eco/4JMUAYH_Serena_solomon_profile_tight_2026_png?w=1200&ssl=1&quality=75)
 
 <div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--ATe7aase--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JWML60_emma_leigh_JHzJcpVLgfA_unsplash_jpg?w=1200&ssl=1&quality=75" alt="Christmas cards from kids."></div><p align="center"><em>Christmas cards from kids.</em></p>
 
@@ -2028,7 +2028,7 @@ Bridget说，高中老师很少能受到礼物跟卡片，因为他们每周要�
 ---
 ### 中国对新西兰的30天免签政策再延长两年
 
-*2026-12-02 10:42*
+*2026-12-02 10:42｜RNZ | Te Reo Irirangi o Aotearoa*
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2942458%2F30
 
@@ -2050,11 +2050,11 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 <div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--1O9r-moI--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4LUL087_copyright_image_289541?w=1200&ssl=1&quality=75" alt="cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack"></div><p align="center"><em>cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--J3z1CUO---%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg&q=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--J3z1CUO---/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg?w=1200&ssl=1&quality=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--6fuHsgp0--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDTZT4_Image_8_jfif&q=75" alt="Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained."></div><p align="center"><em>Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--6fuHsgp0--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDTZT4_Image_8_jfif?w=1200&ssl=1&quality=75" alt="Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained."></div><p align="center"><em>Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg&q=75" alt="Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop."></div><p align="center"><em>Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg?w=1200&ssl=1&quality=75" alt="Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop."></div><p align="center"><em>Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2942458%2F30
 
@@ -2064,7 +2064,7 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 ---
 ### China extends 30-day visa-free policy for two years
 
-*2026-12-02 10:14*
+*2026-12-02 10:14｜RNZ | Te Reo Irirangi o Aotearoa*
 
 RNZ / News / 中文 / 英语新闻
 
@@ -2088,7 +2088,7 @@ People who do not meet the visa-free entry conditions will need to apply for a v
 
 <div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s---tmT7lJJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NMTL7M_image_crop_67792?w=1200&ssl=1&quality=75" alt="Credit card payment EFTPOS"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--OD0MzJum--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDW455_c3d483b557f5d808553356f2ac28f93e_avif&q=75" alt="Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)"></div><p align="center"><em>Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--OD0MzJum--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDW455_c3d483b557f5d808553356f2ac28f93e_avif?w=1200&ssl=1&quality=75" alt="Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)"></div><p align="center"><em>Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)</em></p>
 
 ![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--s6dHURS3--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NJA642_gallery_image_55531?w=1200&ssl=1&quality=75)
 
@@ -2102,7 +2102,7 @@ People who do not meet the visa-free entry conditions will need to apply for a v
 ---
 ### 每个党都有自己的重点政策，四党谈判会有阻力吗？
 
-*2026-12-02 10:18*
+*2026-12-02 10:18｜RNZ | Te Reo Irirangi o Aotearoa*
 
 RNZ / News / 中文 / 精选新闻
 
@@ -2210,7 +2210,7 @@ Luxon热衷于公共部门改革，并且不太可能遭到优先党的反对（
 ---
 ### 天气预报分级：新西兰的气象预警体系是如何运作的？
 
-*2025-05-01 14:19*
+*2025-05-01 14:19｜RNZ | Te Reo Irirangi o Aotearoa*
 
 上月初，气象服务部门MetService向惠灵顿发出了"红色"强风警报，称"破坏性"强风或将造成严重损失。
 
@@ -2226,7 +2226,7 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 世界气象组织（World Meteorological Organisation）建议在恶劣天气事件的预报中使用基于颜色编码系统。这个体系也在许多其他国家使用，包括英国和美国，新西兰也是这个组织的成员。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--eIdShvos--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4KRY8D1_MicrosoftTeams_image_10_png&q=75" alt="The Waiho River sitting above 8m as rain hits the West Coast."></div><p align="center"><em>The Waiho River sitting above 8m as rain hits the West Coast.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--eIdShvos--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4KRY8D1_MicrosoftTeams_image_10_png?w=1200&ssl=1&quality=75" alt="The Waiho River sitting above 8m as rain hits the West Coast."></div><p align="center"><em>The Waiho River sitting above 8m as rain hits the West Coast.</em></p>
 
 随着大雨侵袭Westland地区，世界气象组织工作人员对Waiho河的水情进行评估。
 
@@ -2240,7 +2240,7 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 降雨预报方面，橙色警报意味着6小时内降水量超过50毫米、或者24小时内超过100毫米，并且影响范围广泛（1000平方公里或以上）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--lA4e7tCz--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4KRY6M2_MicrosoftTeams_image_12_png&q=75" alt="The slip on State Highway 6 between Fox Glacier and Franz Josef as heavy rain hits the West Coast."></div><p align="center"><em>The slip on State Highway 6 between Fox Glacier and Franz Josef as heavy rain hits the West Coast.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--lA4e7tCz--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4KRY6M2_MicrosoftTeams_image_12_png?w=1200&ssl=1&quality=75" alt="The slip on State Highway 6 between Fox Glacier and Franz Josef as heavy rain hits the West Coast."></div><p align="center"><em>The slip on State Highway 6 between Fox Glacier and Franz Josef as heavy rain hits the West Coast.</em></p>
 
 Supplied/Stewart Glasson
 
@@ -2262,7 +2262,7 @@ MetService表示，红色警报意味着需要立即采取行动保护受天气�
 
 "公众也应该做好准备，听从官方机构和应急部门的建议。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--kRzPuNAb--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4KTOWST_IMG_4509_JPG&q=75" alt="A photo taken on 22 February 2023 shows Karekare homes destroyed by a slip during Cyclone Gabrielle."></div><p align="center"><em>A photo taken on 22 February 2023 shows Karekare homes destroyed by a slip during Cyclone Gabrielle.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--kRzPuNAb--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4KTOWST_IMG_4509_JPG?w=1200&ssl=1&quality=75" alt="A photo taken on 22 February 2023 shows Karekare homes destroyed by a slip during Cyclone Gabrielle."></div><p align="center"><em>A photo taken on 22 February 2023 shows Karekare homes destroyed by a slip during Cyclone Gabrielle.</em></p>
 
 在气象地图中，红色警报的图标用三角形表示。
 
@@ -2290,11 +2290,11 @@ RNZ（Radio New Zealand）是新西兰法定的民防应急广播电台，当紧
 
 <div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--1O9r-moI--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4LUL087_copyright_image_289541?w=1200&ssl=1&quality=75" alt="cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack"></div><p align="center"><em>cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--J3z1CUO---%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg&q=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--J3z1CUO---/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg?w=1200&ssl=1&quality=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--6fuHsgp0--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDTZT4_Image_8_jfif&q=75" alt="Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained."></div><p align="center"><em>Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--6fuHsgp0--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDTZT4_Image_8_jfif?w=1200&ssl=1&quality=75" alt="Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained."></div><p align="center"><em>Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg&q=75" alt="Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop."></div><p align="center"><em>Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg?w=1200&ssl=1&quality=75" alt="Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop."></div><p align="center"><em>Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/559615
 
@@ -2304,13 +2304,13 @@ RNZ（Radio New Zealand）是新西兰法定的民防应急广播电台，当紧
 ---
 ### 2027年拼假指南及公共假期提醒
 
-*2026-12-07 11:45*
+*2026-12-07 11:45｜RNZ | Te Reo Irirangi o Aotearoa*
 
 RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3062377%2F2027
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--6Sek4RuL--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75" alt="Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park"></div><p align="center"><em>Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--6Sek4RuL--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4M30NTL_copyright_image_276925?w=1200&ssl=1&quality=75" alt="Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park"></div><p align="center"><em>Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park</em></p>
 
 通过一些合理规划，你可以在最小化消耗年假的情况下把自己的实际假期最大化。
 
@@ -2376,7 +2376,7 @@ Westland 纪念日：11月29日周一；
 ---
 ### 移民局增补投资移民细则，黄金签证“卡住”许多中国投资者？
 
-*2026-12-07 14:39*
+*2026-12-07 14:39｜RNZ | Te Reo Irirangi o Aotearoa*
 
 新西兰移民局正在填补其黄金签证规则中的一个"小疏漏"，以确保面临国际制裁的人无法获得居留权。细则调整中包括严重刑事指控、或与倡导或实施严重犯罪的政府或政权有关联的任何人。
 
@@ -2478,7 +2478,7 @@ Cooper介绍，他们公司每周都会收到一些希望移民新西兰的高�
 ---
 ### 解释性报道：在新西兰旅行，如何才能避免吃停车罚单？
 
-*2026-12-03 17:26*
+*2026-12-03 17:26｜RNZ | Te Reo Irirangi o Aotearoa*
 
 RNZ / News / 中文 / 精选新闻
 
@@ -2590,7 +2590,7 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 ---
 ### 下届国会中华裔议员数量减少引发代表性不足担忧
 
-*2026-12-04 17:34*
+*2026-12-04 17:34｜RNZ | Te Reo Irirangi o Aotearoa*
 
 RNZ / News / 中文 / 精选新闻
 
@@ -2732,13 +2732,13 @@ Wong表示，自己在竞选期间与多个华人团体进行过接触，以深�
 ---
 ### 你会给孩子的老师送圣诞礼物吗？别有压力，它不是强制性的
 
-*2026-12-03 15:02*
+*2026-12-03 15:02｜RNZ | Te Reo Irirangi o Aotearoa*
 
 RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2979416
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--soOurxfA--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JMUAYH_Serena_solomon_profile_tight_2026_png&q=75)
+![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--soOurxfA--/w_32/f_auto/q_auto:eco/4JMUAYH_Serena_solomon_profile_tight_2026_png?w=1200&ssl=1&quality=75)
 
 <div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--ATe7aase--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JWML60_emma_leigh_JHzJcpVLgfA_unsplash_jpg?w=1200&ssl=1&quality=75" alt="Christmas cards from kids."></div><p align="center"><em>Christmas cards from kids.</em></p>
 
@@ -2820,7 +2820,7 @@ Bridget说，高中老师很少能受到礼物跟卡片，因为他们每周要�
 ---
 ### 每个党都有自己的重点政策，四党谈判会有阻力吗？
 
-*2026-12-02 10:18*
+*2026-12-02 10:18｜RNZ | Te Reo Irirangi o Aotearoa*
 
 RNZ / News / 中文 / 精选新闻
 
@@ -2928,7 +2928,7 @@ Luxon热衷于公共部门改革，并且不太可能遭到优先党的反对（
 ---
 ### 新政府、国会组建时间线：换届过渡期什么时候才算结束？
 
-*2026-12-01 09:57*
+*2026-12-01 09:57｜RNZ | Te Reo Irirangi o Aotearoa*
 
 RNZ / News / 中文 / 精选新闻
 
@@ -2998,7 +2998,7 @@ Luxon办公室表示，总理有意将相关职务交由现任其他部长担任
 ---
 ### 分析：优先党有可能倒向左翼阵营吗？这可能是Luxon和Seymour的噩梦
 
-*2026-12-01 12:38*
+*2026-12-01 12:38｜RNZ | Te Reo Irirangi o Aotearoa*
 
 RNZ / News / 中文 / 精选新闻
 
@@ -3096,7 +3096,7 @@ Peters应该会很想看到自己这两位执政联盟搭档如何回应部落�
 ---
 ### 财务危机持续发酵，RNZ Asia 、商业新闻及技术团队或面临裁员
 
-*2026-11-27 12:25*
+*2026-11-27 12:25｜RNZ | Te Reo Irirangi o Aotearoa*
 
 RNZ / News / 中文 / 精选新闻
 
@@ -3154,7 +3154,7 @@ RNZ进一步解释称："RNZ提议不再继续提供常规的新闻报道翻译�
 ---
 ### 遭肯德基反对，亚裔少年再次放弃注册“YFC”商标
 
-*2026-11-27 11:37*
+*2026-11-27 11:37｜RNZ | Te Reo Irirangi o Aotearoa*
 
 RNZ / News / 中文 / 精选新闻
 
@@ -3256,7 +3256,7 @@ Lai还表示，由于费用问题，小企业往往会放弃商标争议。
 ---
 ### Luxon的“办公室保卫战”：复杂的四党谈判是必经之路
 
-*2026-11-27 19:56*
+*2026-11-27 19:56｜RNZ | Te Reo Irirangi o Aotearoa*
 
 RNZ / News / 中文 / 精选新闻
 
@@ -3332,7 +3332,7 @@ RNZ / Samuel Rillstone
 ---
 ### 活到老学到老，华人长者通过学英语开启新生活
 
-*2026-11-26 16:21*
+*2026-11-26 16:21｜RNZ | Te Reo Irirangi o Aotearoa*
 
 RNZ / News / 中文 / 精选新闻
 
@@ -3476,7 +3476,7 @@ Dudgeon表示，自2025年初以来，已有超过1000名65岁及以上的华人
 ---
 ### 违规赶海处罚新规今起实施，违反者可处250纽元罚金
 
-*2026-11-26 12:25*
+*2026-11-26 12:25｜RNZ | Te Reo Irirangi o Aotearoa*
 
 RNZ / News / 中文 / 精选新闻
 
@@ -3520,7 +3520,7 @@ Shane Jones表示，作为一项广泛的宣传活动的一部分，渔政部门
 ---
 ### 坎特伯雷数百件碧玉珍宝前往中国参展
 
-*2026-11-27 11:25*
+*2026-11-27 11:25｜RNZ | Te Reo Irirangi o Aotearoa*
 
 RNZ / News / 中文 / 精选新闻
 
@@ -3586,7 +3586,7 @@ Murray表示，他们希望在完成博物馆主楼的重建后将展览带回�
 ---
 ### 是厌倦政治还是厌倦政客？时政专家：传统大党如不反思，选民将进一步流失
 
-*2026-11-25 16:55*
+*2026-11-25 16:55｜RNZ | Te Reo Irirangi o Aotearoa*
 
 RNZ / News / 中文 / 精选新闻
 
@@ -3752,7 +3752,7 @@ Tawhai认为，红蓝两党支持率下跌的主要原因在于短时思维和"�
 ---
 ### 解释性报道：老师碰触学生身体是否合法，新西兰法律有相应规定
 
-*2026-11-23 12:52*
+*2026-11-23 12:52｜RNZ | Te Reo Irirangi o Aotearoa*
 
 RNZ / News / 中文 / 精选新闻
 
@@ -3872,7 +3872,7 @@ Walsh说："教师委员会及其纪律机构审理的所有案件，都会根�
 ---
 ### 受雇工作，还是善意帮扶？华人在农场12年，被裁定雇佣关系不成立
 
-*2026-11-20 17:19*
+*2026-11-20 17:19｜RNZ | Te Reo Irirangi o Aotearoa*
 
 RNZ / News / 中文 / 精选新闻
 
@@ -3970,7 +3970,7 @@ Higgins还指出，Niu从未申请过允许他在新西兰合法从事有偿工�
 ---
 ### 奥克兰市长接受中国官媒专访：惠灵顿支持美国，但我们支持中国
 
-*2026-11-19 14:51*
+*2026-11-19 14:51｜RNZ | Te Reo Irirangi o Aotearoa*
 
 RNZ / News / 中文 / 精选新闻
 
@@ -4060,7 +4060,7 @@ Brown说，他此前试图游说中央政府放宽中国游客的签证要求。
 ---
 ### 数十名学者联名呼吁改革MMP制度：蓄意制造超额席位，已背离民主原则
 
-*2026-11-18 14:42*
+*2026-11-18 14:42｜RNZ | Te Reo Irirangi o Aotearoa*
 
 RNZ / News / 中文 / 精选新闻
 
@@ -4156,7 +4156,7 @@ Rashbrooke指出，1986年皇家委员会关于选举体制改革的调查中发
 ---
 ### “民主的辉煌时代已经过去”：奥克兰市长结束中国访问后呼吁新西兰重新审视MMP制度
 
-*2026-11-18 10:45*
+*2026-11-18 10:45｜RNZ | Te Reo Irirangi o Aotearoa*
 
 奥克兰市长Wayne Brown日前称，新西兰的MMP选举制度已经行不通，是时候"考虑新出路了"。
 
@@ -4226,7 +4226,7 @@ Brown此行前往中国主要目的是参加在上海举办的第九届中国国
 ---
 ### 公关专家分析黄仁勋婚外情风波：道德瑕疵或要为股东利益让步
 
-*2026-11-17 10:52*
+*2026-11-17 10:52｜RNZ | Te Reo Irirangi o Aotearoa*
 
 新西兰一位公关领域专家日前表示，全世界对成功人士"格外宽容"，这对于黄仁勋来说可能比较有利。
 
