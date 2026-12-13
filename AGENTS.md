@@ -384,4 +384,5 @@ python3 -m unittest discover -s code/tests -v  # 回歸測試（喺 code/tests/�
   `build_feed` 序列化嗰刻做（唔郁 `content_html`，entry hash 同 MD 都唔受影響、
   MD 唔會出兩次圖說），寫法同 MD 一致（跨 GitHub/GitLab/Codeberg/Forgejo/Bitbucket
   HTML：`<p align="center"><img alt></p>` 後跟 `<p align="center"><em>alt</em></p>`；
-  裸圖包 `<div align="center">`）。冇 alt／非 http(s) 圖唔加，唔 invent。
+  裸圖包 `<div align="center">`）。冇 alt／非 http(s) 圖唔加，唔 invent；
+  同文重複 alt（圖 alt=標題嗰種）圖說只出一次，XML 同 MD 兩邊同步去重。

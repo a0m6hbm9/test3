@@ -941,13 +941,15 @@ def _xml_img_captions(body):
     if not body or "<img" not in body:
         return body
     soup = BeautifulSoup(body, "lxml")
+    seen_alts = set()
     for img in list(soup.find_all("img")):
         src = (img.get("src") or "").strip()
         if not (src.startswith("http") or src.startswith("//")):
             continue
         alt = " ".join((img.get("alt") or "").split())
-        if not alt:
-            continue  # 冇 alt 唔 invent（同 MD 政策一致）
+        if not alt or alt in seen_alts:
+            continue  # 冇 alt 唔 invent；同文重複 alt（圖 alt=標題嗰種）圖說只出一次
+        seen_alts.add(alt)
         node = img
         if node.parent is not None and node.parent.name == "a":
             node = node.parent
@@ -1051,6 +1053,7 @@ def build_markdown(ctx, items, hd=False):
             body = "<p>" + it["summary"] + "</p>"
         if body:
             soup = BeautifulSoup(body, "lxml")
+            _seen_caption_alts = set()
             emitted = 0
             for el in soup.find_all(["p", "img", "hr"]):
                 emitted += 1
@@ -1069,8 +1072,10 @@ def build_markdown(ctx, items, hd=False):
                             # Ghost 嘅 figure/figcaption/class 會俾 GitHub 剝走，唔抄）
                             lines.append('<div align="center"><img src="' + md_url_encode(img_src)
                                          + '" alt="' + html_mod.escape(alt_txt, quote=True) + '"></div>')
-                            lines.append("")
-                            lines.append('<p align="center"><em>' + html_mod.escape(alt_txt) + "</em></p>")
+                            if alt_txt not in _seen_caption_alts:
+                                _seen_caption_alts.add(alt_txt)
+                                lines.append("")
+                                lines.append('<p align="center"><em>' + html_mod.escape(alt_txt) + "</em></p>")
                         else:
                             # 冇 alt 就唔好加字：出空 alt（![](url)），唔好invent「圖片」呢類假替代文字
                             lines.append("![](" + md_url_encode(img_src) + ")")

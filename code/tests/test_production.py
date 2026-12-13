@@ -1530,6 +1530,15 @@ class MdAltHtmlTests(unittest.TestCase):
         self.assertIn("圖片說明文字", md)
         self.assertNotIn("![圖片說明文字](", md)
 
+    def test_build_markdown_dedupes_repeated_alt_caption(self):
+        item = {"title": "T", "link": "https://e.com/1", "published": None, "author": "",
+                "content_html": '<p><img src="https://e.com/a.jpg" alt="重複圖說文字內容"></p>'
+                                '<p><img src="https://e.com/b.jpg" alt="重複圖說文字內容"></p>',
+                "summary": ""}
+        md = generated.build_markdown([item])
+        self.assertEqual(md.count("<em>重複圖說文字內容</em>"), 1)
+        self.assertEqual(md.count('<div align="center"><img'), 2)
+
     def test_build_markdown_no_alt_stays_empty_md_image(self):
         item = {"title": "T", "link": "https://e.com/1", "published": None, "author": "",
                 "content_html": '<p><img src="https://e.com/a.jpg"></p>',
@@ -1754,6 +1763,19 @@ class XmlImgCaptionTests(unittest.TestCase):
         self.assertIn('<div align="center">', out)
         self.assertIn("<em>裸圖說明</em>", out)
         self.assertIn("<em>連結圖說明</em>", out)
+
+    def test_xml_img_captions_dedupes_repeated_alt(self):
+        # 同一篇入面多張圖共用同一 alt（Armenpress 實例：alt=標題重複）只出一次圖說，
+        # 唔好製造重複段落
+        try:
+            import _engine
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        body = ('<p><img src="https://e.com/a.jpg" alt="重複嘅圖說文字，內容夠長用來測試去重。"/></p>'
+                '<p><img src="https://e.com/b.jpg" alt="重複嘅圖說文字，內容夠長用來測試去重。"/></p>')
+        out = _engine._xml_img_captions(body)
+        self.assertEqual(out.count("<em>重複嘅圖說文字，內容夠長用來測試去重。</em>"), 1)
+        self.assertEqual(out.count("<img"), 2)  # 圖本身兩張都保留
 
     def test_build_feed_content_contains_caption(self):
         try:
