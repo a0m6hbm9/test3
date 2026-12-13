@@ -66,25 +66,45 @@
 
 埃尔多安表示，土耳其正密切关注麦加防御联盟框架下开展的活动，并将继续加大支持力度。
 
-普京：阿库尤项目正在落实埃尔多安设定的目标
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div><p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
 
-部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75" alt="印度南部全力防范尼帕病毒传播"></div><p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
 
-土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/28/6a68ccbc83b21bebf05a0dd3/original/064f68d4-47e6-424c-8819-5ff86a1b5d6c-1785253052066.jpg?w=1200&ssl=1&quality=75" alt="泽连斯基称特朗普不希望乌克兰赢得战争"></div><p align="center"><em>泽连斯基称特朗普不希望乌克兰赢得战争</em></p>
 
-土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div>
 
-埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案
+日本各机场发生的系统故障导致航班延误和取消
 
-土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/09/6b18f65d12f7315ad49912ce/original/e33ab7eb-0922-40b6-8a16-96741251cea2-1796798045665.jpg?w=1200&ssl=1&quality=75" alt="伊朗外长表示伊拉克安全对整个地区安全具有重要意义"></div>
 
-俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
+伊朗外长表示伊拉克安全对整个地区安全具有重要意义
 
-埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F09%2F17%2F6aabbb5363e595ae5e7052c0%2Foriginal%2Fd9d55896-1b3c-4233-a3ba-4692cb56d471-1789639507092.jpg&q=75" alt="英国士兵在俄罗斯与爱沙尼亚边境挖掘战壕"></div><p align="center"><em>英国士兵在俄罗斯与爱沙尼亚边境挖掘战壕</em></p>
 
-哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/05/12/6a02fab818b32a8fa5e90935/original/0dea61c2-e227-41df-8019-37eff4796e1f-1778580152247.jpg?w=1200&ssl=1&quality=75" alt="《华盛顿邮报》：&quot;中央情报局与美国领先的人工智能公司共享情报&quot;"></div>
 
-特朗普：美国正“赢得对伊战争”，不会撤出该地区
+《华盛顿邮报》："中央情报局与美国领先的人工智能公司共享情报"
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/05/6b1443c2e3c66f9d2584de0e/original/309f1162-3b2f-424d-a9bc-6cb2a256ee2e-1796490178518.jpg?w=1200&ssl=1&quality=75" alt="逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响"></div>
+
+逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b17e44bd52c4d84bbfadf9c/original/6145726d-1d47-44a3-8074-b1f0bb37750a-1796727883179.jpg?w=1200&ssl=1&quality=75" alt="俄罗斯：“继续袭击乌克兰能源设施”"></div><p align="center"><em>俄罗斯：“继续袭击乌克兰能源设施”</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/11/16/6afab2dc1ee202ce1252aea5/original/ad37eb99-f3d4-49ba-91f1-1a5f0be98441-1794814684093.webp?w=1200&ssl=1&quality=75" alt="微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流"></div>
+
+微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/08/6a4e7315a50e00db295d41ba/original/98953f5c-513a-48f5-8473-1ffb84c85774-1783526165954.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统与叙利亚总统沙拉通电话"></div><p align="center"><em>埃尔多安总统与叙利亚总统沙拉通电话</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F05%2F19%2F6a0c6e69de488d07036c4c51%2Foriginal%2Fc5afd8c1-3793-4dff-a2b7-0a41c1cadf7a-1779199593894.jpg&q=75" alt="TRT合拍电影在金球奖中获得六项提名"></div><p align="center"><em>TRT合拍电影在金球奖中获得六项提名</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/14/6a569bfe4c0417825291f038/original/cd6fc931-f50f-443a-b715-4303353fddc8-1784060926132.jpg?w=1200&ssl=1&quality=75" alt="加拿大多伦多因猴痘病例增加而宣布进入疫情状态"></div>
+
+加拿大多伦多因猴痘病例增加而宣布进入疫情状态
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/12/6a536ff165f166511e8df916/original/d630f000-1f08-4cb2-a4b0-593191b7c160-1783853041939.webp?w=1200&ssl=1&quality=75" alt="卡塔尔：一艘液化天然气运输船遭伊朗袭击"></div><p align="center"><em>卡塔尔：一艘液化天然气运输船遭伊朗袭击</em></p>
 
 > 原文出處：[埃尔多安总统与沙特阿拉伯王储萨勒曼通电话](https://www.trtzhongwen.com/article/31a075cbaf2e)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 
@@ -1340,7 +1360,7 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 泽连斯基表示：“我认为，美国政府认为，给我们赢得这场战争的机会就意味着加剧紧张局势”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F28%2F6a68ccbc83b21bebf05a0dd3%2Foriginal%2F064f68d4-47e6-424c-8819-5ff86a1b5d6c-1785253052066.jpg&q=75" alt="泽连斯基称特朗普不希望乌克兰赢得战争"></div><p align="center"><em>泽连斯基称特朗普不希望乌克兰赢得战争</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/28/6a68ccbc83b21bebf05a0dd3/original/064f68d4-47e6-424c-8819-5ff86a1b5d6c-1785253052066.jpg?w=1200&ssl=1&quality=75" alt="泽连斯基称特朗普不希望乌克兰赢得战争"></div><p align="center"><em>泽连斯基称特朗普不希望乌克兰赢得战争</em></p>
 
 乌克兰总统弗拉基米尔·泽连斯基表示，美国总统唐纳德·特朗普不希望乌克兰政府赢得与俄罗斯的战争。
 
@@ -1370,7 +1390,7 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 伊朗外长阿巴斯·阿拉格齐与伊拉克议长海巴特·哈勒布西会面。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F09%2F6b18f65d12f7315ad49912ce%2Foriginal%2Fe33ab7eb-0922-40b6-8a16-96741251cea2-1796798045665.jpg&q=75" alt="伊朗外长表示伊拉克安全对整个地区安全具有重要意义"></div><p align="center"><em>伊朗外长表示伊拉克安全对整个地区安全具有重要意义</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/09/6b18f65d12f7315ad49912ce/original/e33ab7eb-0922-40b6-8a16-96741251cea2-1796798045665.jpg?w=1200&ssl=1&quality=75" alt="伊朗外长表示伊拉克安全对整个地区安全具有重要意义"></div><p align="center"><em>伊朗外长表示伊拉克安全对整个地区安全具有重要意义</em></p>
 
 伊朗外交部长阿巴斯·阿拉格齐表示，伊拉克的稳定与安全对整个地区的安全至关重要。
 
@@ -1697,6 +1717,26 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 他补充说：“土耳其将继续坚定地为受压迫者发声，坚守人类良知。”
 
 埃尔多安表示，希望世界人权日能为巴勒斯坦人以及所有基本权利持续受到侵犯的人开启新的篇章。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/09/6b18f65d12f7315ad49912ce/original/e33ab7eb-0922-40b6-8a16-96741251cea2-1796798045665.jpg?w=1200&ssl=1&quality=75" alt="伊朗外长表示伊拉克安全对整个地区安全具有重要意义"></div><p align="center"><em>伊朗外长表示伊拉克安全对整个地区安全具有重要意义</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F09%2F17%2F6aabbb5363e595ae5e7052c0%2Foriginal%2Fd9d55896-1b3c-4233-a3ba-4692cb56d471-1789639507092.jpg&q=75" alt="英国士兵在俄罗斯与爱沙尼亚边境挖掘战壕"></div><p align="center"><em>英国士兵在俄罗斯与爱沙尼亚边境挖掘战壕</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/05/12/6a02fab818b32a8fa5e90935/original/0dea61c2-e227-41df-8019-37eff4796e1f-1778580152247.jpg?w=1200&ssl=1&quality=75" alt="《华盛顿邮报》：&quot;中央情报局与美国领先的人工智能公司共享情报&quot;"></div><p align="center"><em>《华盛顿邮报》：&quot;中央情报局与美国领先的人工智能公司共享情报&quot;</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/05/6b1443c2e3c66f9d2584de0e/original/309f1162-3b2f-424d-a9bc-6cb2a256ee2e-1796490178518.jpg?w=1200&ssl=1&quality=75" alt="逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响"></div><p align="center"><em>逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b17e44bd52c4d84bbfadf9c/original/6145726d-1d47-44a3-8074-b1f0bb37750a-1796727883179.jpg?w=1200&ssl=1&quality=75" alt="俄罗斯：“继续袭击乌克兰能源设施”"></div><p align="center"><em>俄罗斯：“继续袭击乌克兰能源设施”</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/11/16/6afab2dc1ee202ce1252aea5/original/ad37eb99-f3d4-49ba-91f1-1a5f0be98441-1794814684093.webp?w=1200&ssl=1&quality=75" alt="微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流"></div><p align="center"><em>微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/08/6a4e7315a50e00db295d41ba/original/98953f5c-513a-48f5-8473-1ffb84c85774-1783526165954.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统与叙利亚总统沙拉通电话"></div><p align="center"><em>埃尔多安总统与叙利亚总统沙拉通电话</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F05%2F19%2F6a0c6e69de488d07036c4c51%2Foriginal%2Fc5afd8c1-3793-4dff-a2b7-0a41c1cadf7a-1779199593894.jpg&q=75" alt="TRT合拍电影在金球奖中获得六项提名"></div><p align="center"><em>TRT合拍电影在金球奖中获得六项提名</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/14/6a569bfe4c0417825291f038/original/cd6fc931-f50f-443a-b715-4303353fddc8-1784060926132.jpg?w=1200&ssl=1&quality=75" alt="加拿大多伦多因猴痘病例增加而宣布进入疫情状态"></div><p align="center"><em>加拿大多伦多因猴痘病例增加而宣布进入疫情状态</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/12/6a536ff165f166511e8df916/original/d630f000-1f08-4cb2-a4b0-593191b7c160-1783853041939.webp?w=1200&ssl=1&quality=75" alt="卡塔尔：一艘液化天然气运输船遭伊朗袭击"></div><p align="center"><em>卡塔尔：一艘液化天然气运输船遭伊朗袭击</em></p>
 
 > 原文出處：[埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案](https://www.trtzhongwen.com/article/35913866ecd4)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 

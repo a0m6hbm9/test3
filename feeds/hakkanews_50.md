@@ -1806,23 +1806,23 @@ LINE – 相簿內容使用協議 同意提供相簿項目資訊後可以使用�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-fb.webp&q=75" alt="搶救腦中風就打119！醫師：觀望、自駕送醫都是NG行為"></div><p align="center"><em>搶救腦中風就打119！醫師：觀望、自駕送醫都是NG行為</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-bpyiua29nvpulxv.webp&q=75" alt="高雄眷村齊點燈！醒村12公尺耶誕樹 黃埔新村推星空電影院"></div><p align="center"><em>高雄眷村齊點燈！醒村12公尺耶誕樹 黃埔新村推星空電影院</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-bpyiua29nvpulxv.webp?w=800&ssl=1&quality=75" alt="高雄眷村齊點燈！醒村12公尺耶誕樹 黃埔新村推星空電影院"></div><p align="center"><em>高雄眷村齊點燈！醒村12公尺耶誕樹 黃埔新村推星空電影院</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-2026google.webp&q=75" alt="2026台灣Google竄升搜尋榜 世足排第1、黃仁勳只排第9"></div><p align="center"><em>2026台灣Google竄升搜尋榜 世足排第1、黃仁勳只排第9</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-2026google.webp?w=800&ssl=1&quality=75" alt="2026台灣Google竄升搜尋榜 世足排第1、黃仁勳只排第9"></div><p align="center"><em>2026台灣Google竄升搜尋榜 世足排第1、黃仁勳只排第9</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-n700st-1.webp&q=75" alt="明年7月載客！高鐵新車N700ST首次全線測試 南港站同框現役列車"></div><p align="center"><em>明年7月載客！高鐵新車N700ST首次全線測試 南港站同框現役列車</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-37f2ae61708946c7425d669cedb35d10m.webp&q=75" alt="2027年健康幣擴大兌換通路 有望納入旅宿業、連鎖店"></div><p align="center"><em>2027年健康幣擴大兌換通路 有望納入旅宿業、連鎖店</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-1-1.webp&q=75" alt="12/16雙城論壇登場簽署時尚合作MOU 陸委會：同意上海副市長訪台"></div><p align="center"><em>12/16雙城論壇登場簽署時尚合作MOU 陸委會：同意上海副市長訪台</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-1-1.webp?w=800&ssl=1&quality=75" alt="12/16雙城論壇登場簽署時尚合作MOU 陸委會：同意上海副市長訪台"></div><p align="center"><em>12/16雙城論壇登場簽署時尚合作MOU 陸委會：同意上海副市長訪台</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796729390050.webp&q=75" alt="【易誤解】網傳美民調僅11%支持出兵、不值得為台開戰的報導？去脈絡標題！77%受訪者支持不同形式援台"></div><p align="center"><em>【易誤解】網傳美民調僅11%支持出兵、不值得為台開戰的報導？去脈絡標題！77%受訪者支持不同形式援台</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-54242452.webp&q=75" alt="桃園市民卡乘車碼可搭桃捷 轉乘公車享優惠"></div><p align="center"><em>桃園市民卡乘車碼可搭桃捷 轉乘公車享優惠</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-54242452.webp?w=800&ssl=1&quality=75" alt="桃園市民卡乘車碼可搭桃捷 轉乘公車享優惠"></div><p align="center"><em>桃園市民卡乘車碼可搭桃捷 轉乘公車享優惠</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-file-1796719009.webp&q=75" alt="客家老山歌與平埔歌謠共樂 〈山線尋客〉12/10國家音樂廳首演"></div><p align="center"><em>客家老山歌與平埔歌謠共樂 〈山線尋客〉12/10國家音樂廳首演</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F02%2F2025-02-05-smartphone-charging-with-power-bank-2023-11-27-05-17-12-utc.webp&q=75" alt="行動電源冒煙起火頻傳 修法大眾運輸「皆需通報運安會」"></div><p align="center"><em>行動電源冒煙起火頻傳 修法大眾運輸「皆需通報運安會」</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2025/02/2025-02-05-smartphone-charging-with-power-bank-2023-11-27-05-17-12-utc.webp?w=800&ssl=1&quality=75" alt="行動電源冒煙起火頻傳 修法大眾運輸「皆需通報運安會」"></div><p align="center"><em>行動電源冒煙起火頻傳 修法大眾運輸「皆需通報運安會」</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-1-2.webp&q=75" alt="漲！北北基計程車明年4月起跳價「100元」、夜間加收費「30元」"></div><p align="center"><em>漲！北北基計程車明年4月起跳價「100元」、夜間加收費「30元」</em></p>
 
@@ -1868,7 +1868,7 @@ LINE – 相簿內容使用協議 同意提供相簿項目資訊後可以使用�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-1-4.webp&q=75" alt="動漫神曲製造機來了！日本天團FLOW攜TRASH高雄跨年開唱"></div><p align="center"><em>動漫神曲製造機來了！日本天團FLOW攜TRASH高雄跨年開唱</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-bpyiua29nvpulxv.webp&q=75" alt="高雄眷村齊點燈！醒村12公尺耶誕樹 黃埔新村推星空電影院"></div><p align="center"><em>高雄眷村齊點燈！醒村12公尺耶誕樹 黃埔新村推星空電影院</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-bpyiua29nvpulxv.webp?w=800&ssl=1&quality=75" alt="高雄眷村齊點燈！醒村12公尺耶誕樹 黃埔新村推星空電影院"></div><p align="center"><em>高雄眷村齊點燈！醒村12公尺耶誕樹 黃埔新村推星空電影院</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796999789200.webp&q=75" alt="【易誤解】網傳9名移工吸毒撥打1955拒離境？吃住全民買單？時序、細節皆與事實不符"></div><p align="center"><em>【易誤解】網傳9名移工吸毒撥打1955拒離境？吃住全民買單？時序、細節皆與事實不符</em></p>
 
@@ -1896,13 +1896,13 @@ LINE – 相簿內容使用協議 同意提供相簿項目資訊後可以使用�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-fb.webp&q=75" alt="搶救腦中風就打119！醫師：觀望、自駕送醫都是NG行為"></div><p align="center"><em>搶救腦中風就打119！醫師：觀望、自駕送醫都是NG行為</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-2026google.webp&q=75" alt="2026台灣Google竄升搜尋榜 世足排第1、黃仁勳只排第9"></div><p align="center"><em>2026台灣Google竄升搜尋榜 世足排第1、黃仁勳只排第9</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-2026google.webp?w=800&ssl=1&quality=75" alt="2026台灣Google竄升搜尋榜 世足排第1、黃仁勳只排第9"></div><p align="center"><em>2026台灣Google竄升搜尋榜 世足排第1、黃仁勳只排第9</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-n700st-1.webp&q=75" alt="明年7月載客！高鐵新車N700ST首次全線測試 南港站同框現役列車"></div><p align="center"><em>明年7月載客！高鐵新車N700ST首次全線測試 南港站同框現役列車</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-37f2ae61708946c7425d669cedb35d10m.webp&q=75" alt="2027年健康幣擴大兌換通路 有望納入旅宿業、連鎖店"></div><p align="center"><em>2027年健康幣擴大兌換通路 有望納入旅宿業、連鎖店</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-1-1.webp&q=75" alt="12/16雙城論壇登場簽署時尚合作MOU 陸委會：同意上海副市長訪台"></div><p align="center"><em>12/16雙城論壇登場簽署時尚合作MOU 陸委會：同意上海副市長訪台</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-1-1.webp?w=800&ssl=1&quality=75" alt="12/16雙城論壇登場簽署時尚合作MOU 陸委會：同意上海副市長訪台"></div><p align="center"><em>12/16雙城論壇登場簽署時尚合作MOU 陸委會：同意上海副市長訪台</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796729390050.webp&q=75" alt="【易誤解】網傳美民調僅11%支持出兵、不值得為台開戰的報導？去脈絡標題！77%受訪者支持不同形式援台"></div><p align="center"><em>【易誤解】網傳美民調僅11%支持出兵、不值得為台開戰的報導？去脈絡標題！77%受訪者支持不同形式援台</em></p>
 
@@ -2094,7 +2094,7 @@ LINE – 相簿內容使用協議 同意提供相簿項目資訊後可以使用�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-fb.webp&q=75" alt="搶救腦中風就打119！醫師：觀望、自駕送醫都是NG行為"></div><p align="center"><em>搶救腦中風就打119！醫師：觀望、自駕送醫都是NG行為</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-54242452.webp&q=75" alt="桃園市民卡乘車碼可搭桃捷 轉乘公車享優惠"></div><p align="center"><em>桃園市民卡乘車碼可搭桃捷 轉乘公車享優惠</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-54242452.webp?w=800&ssl=1&quality=75" alt="桃園市民卡乘車碼可搭桃捷 轉乘公車享優惠"></div><p align="center"><em>桃園市民卡乘車碼可搭桃捷 轉乘公車享優惠</em></p>
 
 依中央氣象署預報，今日華南雲雨區東移影響，北部、東北部地區有短暫陣雨，並有局部較大雨勢發生的機率，基隆北海岸有局部大雨發生的機率，其他地區有局部短暫陣雨。
 
@@ -2594,7 +2594,7 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F02%2F2025-02-05-traveler-open-overhead-locker-on-airplane-hand-lu-2025-01-09-21-56-15-utc.webp&q=75" alt="航空公司公布的危險物品規定，電子煙、電熱式菸品及相關霧化裝置應置於手提行李，禁止放入託運行李。示意圖。資料來源envato"></div><p align="center"><em>航空公司公布的危險物品規定，電子煙、電熱式菸品及相關霧化裝置應置於手提行李，禁止放入託運行李。示意圖。資料來源envato</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F02%2F2025-02-05-smartphone-charging-with-power-bank-2023-11-27-05-17-12-utc.webp&q=75" alt="行動電源冒煙起火頻傳 修法大眾運輸「皆需通報運安會」"></div><p align="center"><em>行動電源冒煙起火頻傳 修法大眾運輸「皆需通報運安會」</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2025/02/2025-02-05-smartphone-charging-with-power-bank-2023-11-27-05-17-12-utc.webp?w=800&ssl=1&quality=75" alt="行動電源冒煙起火頻傳 修法大眾運輸「皆需通報運安會」"></div><p align="center"><em>行動電源冒煙起火頻傳 修法大眾運輸「皆需通報運安會」</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-2026-1.webp&q=75" alt="楊國鑫／竹塹城東的人，怎麼這麼愛打來打去"></div><p align="center"><em>楊國鑫／竹塹城東的人，怎麼這麼愛打來打去</em></p>
 
@@ -3376,9 +3376,9 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-fb.webp&q=75" alt="搶救腦中風就打119！醫師：觀望、自駕送醫都是NG行為"></div><p align="center"><em>搶救腦中風就打119！醫師：觀望、自駕送醫都是NG行為</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-bpyiua29nvpulxv.webp&q=75" alt="高雄眷村齊點燈！醒村12公尺耶誕樹 黃埔新村推星空電影院"></div><p align="center"><em>高雄眷村齊點燈！醒村12公尺耶誕樹 黃埔新村推星空電影院</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-bpyiua29nvpulxv.webp?w=800&ssl=1&quality=75" alt="高雄眷村齊點燈！醒村12公尺耶誕樹 黃埔新村推星空電影院"></div><p align="center"><em>高雄眷村齊點燈！醒村12公尺耶誕樹 黃埔新村推星空電影院</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-2026google.webp&q=75" alt="2026台灣Google竄升搜尋榜 世足排第1、黃仁勳只排第9"></div><p align="center"><em>2026台灣Google竄升搜尋榜 世足排第1、黃仁勳只排第9</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-2026google.webp?w=800&ssl=1&quality=75" alt="2026台灣Google竄升搜尋榜 世足排第1、黃仁勳只排第9"></div><p align="center"><em>2026台灣Google竄升搜尋榜 世足排第1、黃仁勳只排第9</em></p>
 
 > 原文出處：[竹縣最長18公尺！竹北首座森林特色公園藏「樹屋溜滑梯」](https://hakkanews.tw/2026/12/07/316439/)｜授權：版權屬客家公共傳播基金會及公眾｜自動轉載整理，如有出入以原文為準
 

@@ -1,4 +1,4 @@
-### Eisenkot government seeks reset of Israel's international relations
+### Foreign Minister Lapid says Israel will reset international relations
 
 *2026-12-13 20:51*
 
@@ -6,7 +6,7 @@ Israel's new government has begun reaching out to allies and neighbors in hopes 
 
 標籤：News
 
-> 原文出處：[Eisenkot government seeks reset of Israel's international relations](https://www.dw.com/en/eisenkot-government-seeks-reset-of-israel-s-international-relations/a-80213988?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Foreign Minister Lapid says Israel will reset international relations](https://www.dw.com/en/foreign-minister-lapid-says-israel-will-reset-international-relations/a-80213988?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

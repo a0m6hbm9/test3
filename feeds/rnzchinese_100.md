@@ -48,7 +48,7 @@ Robinson还建议人们不要点击钓鱼链接，使用身份验证程序以及
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg&q=75" alt="Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop."></div><p align="center"><em>Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--OD0MzJum--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDW455_c3d483b557f5d808553356f2ac28f93e_avif&q=75" alt="Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)"></div><p align="center"><em>Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--OD0MzJum--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDW455_c3d483b557f5d808553356f2ac28f93e_avif?w=800&ssl=1&quality=75" alt="Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)"></div><p align="center"><em>Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3167755
 
@@ -1658,7 +1658,7 @@ If you believe a notice has been issued incorrectly, it's better to follow the r
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4MAX985_copyright_image_262909&q=75)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--OD0MzJum--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDW455_c3d483b557f5d808553356f2ac28f93e_avif&q=75" alt="Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)"></div><p align="center"><em>Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--OD0MzJum--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDW455_c3d483b557f5d808553356f2ac28f93e_avif?w=800&ssl=1&quality=75" alt="Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)"></div><p align="center"><em>Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75" alt="Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term."></div><p align="center"><em>Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.</em></p>
 
@@ -1970,7 +1970,7 @@ Wong said she had engaged with several Chinese community groups during her elect
 
 "Most importantly I will advocate for the benefits that come from the diverse cultures and perspectives that make up modern New Zealand. I believe it is one of our country's greatest strengths."
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--OD0MzJum--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDW455_c3d483b557f5d808553356f2ac28f93e_avif&q=75" alt="Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)"></div><p align="center"><em>Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--OD0MzJum--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDW455_c3d483b557f5d808553356f2ac28f93e_avif?w=800&ssl=1&quality=75" alt="Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)"></div><p align="center"><em>Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)</em></p>
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
 
@@ -2266,7 +2266,7 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--4_7F3GUp--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JLQFOI_amy_williams_profile_tight_2026_png&q=75)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--jsExG5Kw--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75" alt="Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background."></div><p align="center"><em>Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--jsExG5Kw--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JHUHES_policy_guide_hero_immigration_png?w=800&ssl=1&quality=75" alt="Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background."></div><p align="center"><em>Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.</em></p>
 
 此外，移民局还对黄金签证申请人的资金来源方式进行收紧，严格限制"贷款投资"或成人娱乐业的利润作为资金来源。
 
@@ -3070,7 +3070,7 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2835604%2Fluxon
 
-![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--a8JwdH3_--/w_32/f_auto/q_auto:eco/4JM8EXH_Jo_Moir_2_profile_tight_2026_png?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--a8JwdH3_--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JM8EXH_Jo_Moir_2_profile_tight_2026_png&q=75)
 
 <div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--2Pw8G99s--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JEHYM8_Image_10_jfif?w=800&ssl=1&quality=75" alt="National leader Christopher Luxon speaks after the final results for the 2026 election were announced."></div><p align="center"><em>National leader Christopher Luxon speaks after the final results for the 2026 election were announced.</em></p>
 

@@ -2406,7 +2406,7 @@ One of your browser extensions seems to be blocking the video player from loadin
 
 *2026-12-08 15:30｜更新：2026-12-08 15:43｜娜塔莎*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6abca866-6fe8-11ed-aaee-005056bf30b7%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E5%2585%25AC%25E6%25B0%2591%25E8%25AE%25BA%25E5%259D%259B-forumcitoyen.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/6abca866-6fe8-11ed-aaee-005056bf30b7/w:480/p:1x1/carre-3000-%E5%85%AC%E6%B0%91%E8%AE%BA%E5%9D%9B-forumcitoyen.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 08/12/2026 - 16:30
 

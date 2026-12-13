@@ -20,6 +20,8 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 不過，卡內基國際和平基金會的分析認為，華盛頓在很大程度上把這次峰會當作「習特會」的背景板，特朗普想把成果做成展示他與習近平「良好個人關係」的舞台。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F25f3%2Flive%2Febcc2e90-f6d5-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="一個人坐在長椅上，望向大海。"></div><p align="center"><em>一個人坐在長椅上，望向大海。</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F548b%2Flive%2F3ae38450-f67d-11f1-a7ee-e9bb23496bbd.jpg.webp&q=75" alt="民眾參加集會，悼念42歲廚師梁傑財（暱稱Jacky）。他於11月25日在紐約市一個地鐵月台遭到襲擊，最終傷重不治。示威者身後豎立着一張梁傑財的照片，數名示威者手持標語牌，上面寫着「既然到了能殺人的年齡，就到了能坐牢的年齡」、「我們支持梁傑財」、「亞裔生命同樣重要」及「團結而非分裂」。"></div><p align="center"><em>民眾參加集會，悼念42歲廚師梁傑財（暱稱Jacky）。他於11月25日在紐約市一個地鐵月台遭到襲擊，最終傷重不治。示威者身後豎立着一張梁傑財的照片，數名示威者手持標語牌，上面寫着「既然到了能殺人的年齡，就到了能坐牢的年齡」、「我們支持梁傑財」、「亞裔生命同樣重要」及「團結而非分裂」。</em></p>
 
 比宣言更早到來的懸念，是在週日的邁阿密機場。
@@ -112,6 +114,8 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 梁傑財的家人表示，他們希望他的死亡能促進不同社群團結，而不是造成分裂。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F25f3%2Flive%2Febcc2e90-f6d5-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="一個人坐在長椅上，望向大海。"></div><p align="center"><em>一個人坐在長椅上，望向大海。</em></p>
+
 吳律師向BBC表示：「他們想傳達團結一致的訊息。」
 
 梁傑財的表弟吳繼明（音譯Jiming Wu）在布魯克林的悼念活動上發言，感謝現場及世界各地人士的支持。他引用一句中國俗語，呼籲大家團結。
@@ -191,6 +195,8 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd83e%2Flive%2Fa270fc10-f484-11f1-aca7-67635249aad1.png.webp&q=75" alt="一名身穿條紋上衣的年輕女子坐在咖啡店內，舉起手機，面帶笑容。桌上放着一杯冰凍飲品，旁邊有一個印有圖案的袋子。"></div><p align="center"><em>一名身穿條紋上衣的年輕女子坐在咖啡店內，舉起手機，面帶笑容。桌上放着一杯冰凍飲品，旁邊有一個印有圖案的袋子。</em></p>
 
 那年夏天，她是約1,200萬名爭取理想工作的應屆畢業生之一。截至8月，16至24歲青年失業率達到18.9%，創下自2023年調整統計方法、將全日制大學生排除在外以來的新高。網上隨處可見畢業生求職無果的故事。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F25f3%2Flive%2Febcc2e90-f6d5-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="一個人坐在長椅上，望向大海。"></div><p align="center"><em>一個人坐在長椅上，望向大海。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F548b%2Flive%2F3ae38450-f67d-11f1-a7ee-e9bb23496bbd.jpg.webp&q=75" alt="民眾參加集會，悼念42歲廚師梁傑財（暱稱Jacky）。他於11月25日在紐約市一個地鐵月台遭到襲擊，最終傷重不治。示威者身後豎立着一張梁傑財的照片，數名示威者手持標語牌，上面寫着「既然到了能殺人的年齡，就到了能坐牢的年齡」、「我們支持梁傑財」、「亞裔生命同樣重要」及「團結而非分裂」。"></div><p align="center"><em>民眾參加集會，悼念42歲廚師梁傑財（暱稱Jacky）。他於11月25日在紐約市一個地鐵月台遭到襲擊，最終傷重不治。示威者身後豎立着一張梁傑財的照片，數名示威者手持標語牌，上面寫着「既然到了能殺人的年齡，就到了能坐牢的年齡」、「我們支持梁傑財」、「亞裔生命同樣重要」及「團結而非分裂」。</em></p>
 
@@ -366,6 +372,8 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 中國乘聯會數據顯示，9月日系品牌在華零售17.2萬輛，同比下跌33.5%。產量的收縮更為劇烈：《日經中文網》統計，今年4至9月，日本四大車企在華產量約102萬輛，較2020年巔峰時期萎縮超過六成。到11月，日系零售份額進一步滑落至9.2%。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F25f3%2Flive%2Febcc2e90-f6d5-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="一個人坐在長椅上，望向大海。"></div><p align="center"><em>一個人坐在長椅上，望向大海。</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F548b%2Flive%2F3ae38450-f67d-11f1-a7ee-e9bb23496bbd.jpg.webp&q=75" alt="民眾參加集會，悼念42歲廚師梁傑財（暱稱Jacky）。他於11月25日在紐約市一個地鐵月台遭到襲擊，最終傷重不治。示威者身後豎立着一張梁傑財的照片，數名示威者手持標語牌，上面寫着「既然到了能殺人的年齡，就到了能坐牢的年齡」、「我們支持梁傑財」、「亞裔生命同樣重要」及「團結而非分裂」。"></div><p align="center"><em>民眾參加集會，悼念42歲廚師梁傑財（暱稱Jacky）。他於11月25日在紐約市一個地鐵月台遭到襲擊，最終傷重不治。示威者身後豎立着一張梁傑財的照片，數名示威者手持標語牌，上面寫着「既然到了能殺人的年齡，就到了能坐牢的年齡」、「我們支持梁傑財」、「亞裔生命同樣重要」及「團結而非分裂」。</em></p>
 
 東南亞是中國車滲透最快的區域。Mobility Global的數據顯示，在泰國，日系份額一年內下降8個百分點至56%，中國品牌上升11個百分點至32%；泰國的電動車市場，七成以上已被中國品牌佔據。印尼和菲律賓的中日份額差距，也分別收窄了16和7個百分點。
@@ -417,6 +425,8 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 ### 為何擁抱獨處有助改善心理健康
 
 *2026-12-13 10:07｜大衛·羅伯森（David Robson）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F25f3%2Flive%2Febcc2e90-f6d5-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="一個人坐在長椅上，望向大海。"></div><p align="center"><em>一個人坐在長椅上，望向大海。</em></p>
 
 「孤獨網紅」推崇獨處時與思緒相伴的時光。科學顯示，他們的觀點或許有其道理——前提是你抱持著正確的心態。
 
@@ -537,6 +547,8 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 圖像來源， BBC News Chinese
 
 事發後，不少日本民眾到車站外悼念和獻花，當中也有中國留學生和在日華人。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F25f3%2Flive%2Febcc2e90-f6d5-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="一個人坐在長椅上，望向大海。"></div><p align="center"><em>一個人坐在長椅上，望向大海。</em></p>
 
 在東京就讀語言學校的中國留學生小李是其中一位，他說看到新聞報導後他感到非常難過。「她跟我的年紀是一樣的，都是19歲。」小李告訴BBC中文。
 
@@ -740,6 +752,8 @@ Muse今年9月在美國率先推出，隨後10月底在英國推出，歐盟27�
 
 台灣和香港在12月10日開放使用。而中國大陸、澳門仍未開放使用。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F25f3%2Flive%2Febcc2e90-f6d5-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="一個人坐在長椅上，望向大海。"></div><p align="center"><em>一個人坐在長椅上，望向大海。</em></p>
+
 香港資訊科技商會榮譽會長方保僑向BBC中文表示，人工智能代理可以理解為「一位能夠代辦事情的數碼助手」，它與一般聊天機械人不同，不只回答問題或提供建議，更能在取得用戶同意後理解目標、拆解步驟、調用不同工具，並代為完成任務。
 
 「例如用戶只需說出想預訂餐廳、整理電郵或規劃行程，它便會在背後查資料、比較選擇、跟進進度，並在關鍵步驟向用戶確認。這種由『問答』走向『辦事』的轉變，正是AI變得更實用的重要一步。」
@@ -833,6 +847,8 @@ Muse並非首款人工智能代理，去年11月俗稱「龍蝦」的人工智�
 茲維爾在星期四（12月10日）發表的一篇網誌中表示，他發現六個不同國家，即尼日利亞、埃塞俄比亞、加納、贊比亞、斐濟和斯里蘭卡，「暴露了國家安全及邊境管制基礎設施」。
 
 他在BBC廣播電台第四台晨間新聞節目《今日》（Today, BBC Radio 4）中表示，他能夠利用這些漏洞存取資料，在某些情況下甚至能夠批准或拒絕簽證申請，而這類攻擊可能暴露出「對全球旅行更廣泛的影響」。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F25f3%2Flive%2Febcc2e90-f6d5-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="一個人坐在長椅上，望向大海。"></div><p align="center"><em>一個人坐在長椅上，望向大海。</em></p>
 
 他補充說，這項研究歷時數月，而且「完全是手動進行，使用傳統工具和技術」。
 
@@ -1138,6 +1154,8 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 中國就業市場低迷，求職競爭異常激烈。有些招募中介聲稱可以利用人脈關係，並幫求職者打通就業門路。對家長來說，這看起來就像是花錢託人辦事。小曬也以為自己找到了一條「捷徑」。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F25f3%2Flive%2Febcc2e90-f6d5-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="一個人坐在長椅上，望向大海。"></div><p align="center"><em>一個人坐在長椅上，望向大海。</em></p>
+
 經過一年的調查，BBC發現，小曬的經歷並非個別例子。數千名畢業生在類似的招募過程中蒙受了上億元的損失。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F52e3%2Flive%2Fee205f60-f3c2-11f1-aa6d-cfaee771ca81.jpg.webp&q=75" alt="一名男子頭戴寫有「生日快樂」的金色紙皇冠，坐在室內捧着一個插有點燃蠟燭的生日蛋糕，父母站在他兩旁。"></div><p align="center"><em>一名男子頭戴寫有「生日快樂」的金色紙皇冠，坐在室內捧着一個插有點燃蠟燭的生日蛋糕，父母站在他兩旁。</em></p>
@@ -1311,6 +1329,8 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 谷愛凌隨後向梁傑財家屬捐款11萬1111美元，同時發出一條貼文悼念梁傑財，並在文中表示「街頭暴力和文字暴力都是我們應該一起反抗的」。
 
 這條評論快速吸引使用簡體中文用戶的質詢。有人說，「你不是關心他，你只是被罵怕了」。谷愛凌則直接在評論區回覆這一條稱：「希望你也能進步」。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F25f3%2Flive%2Febcc2e90-f6d5-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="一個人坐在長椅上，望向大海。"></div><p align="center"><em>一個人坐在長椅上，望向大海。</em></p>
 
 這條來自谷愛凌本人的回應迅速引發新一輪批評，不少網民認為，她將矛頭指向要求發聲的人，而非施暴者。
 

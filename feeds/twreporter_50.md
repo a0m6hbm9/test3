@@ -4164,7 +4164,7 @@ KKBOX｜ https://bit.ly/3vHAeED
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20200213144235-848ab8178492ed6b18cf6869e4c66104-mobile.jpg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20200904151610-a67a5b009bdc4d85ea9fe993c2b59370-mobile.jpg&q=75)
+![](https://i3.wp.com/www.twreporter.org/images/20200904151610-a67a5b009bdc4d85ea9fe993c2b59370-mobile.jpg?w=800&ssl=1&quality=75)
 
 是真的，《報導者》可以用聽的了！由《報導者》製播的 Podcast頻道《The Real Story》by 報導者 正式開台，在各大Podcast平台搜尋「報導者」，就能聽到我們推出的所有節目。每個星期，記者和來賓將在節目上透過訪談、對話、第一人稱敘事，帶你一起走進現場，看見我們發現的故事、採訪的幕後、遇見的人物。
 

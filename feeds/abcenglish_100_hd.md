@@ -1,3 +1,15 @@
+### Man United loses to bottom-placed Palace as horror EPL season continues
+
+*2026-12-13 21:15｜Michael Doyle*
+
+Manchester United's horror English Premier League season has worsened, going down to bottom-placed Crystal Palace 2-1 at Selhurst Park.
+
+標籤：English Premier League、Sport
+
+> 原文出處：[Man United loses to bottom-placed Palace as horror EPL season continues](https://www.abc.net.au/news/2026-12-14/manchester-united-lose-crystal-palace-in-english-premier-league/107495318)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Lee Majors, star of Six Million Dollar Man, dies aged 87
 
 *2026-12-13 20:57*
@@ -130,7 +142,7 @@ Operators in the regions rely on summer tourism, but financial strain is leading
 
 
 ---
-### Belgrade explosives plant blast 'felt like an atom bomb', resident says
+### Residents tell of catastrophe after blasts at Serbian defence plant flatten towns
 
 *2026-12-13 19:32｜Elias Clure*
 
@@ -138,7 +150,7 @@ A Belgrade resident thought his country was under attack when a series of massiv
 
 標籤：Explosions
 
-> 原文出處：[Belgrade explosives plant blast 'felt like an atom bomb', resident says](https://www.abc.net.au/news/2026-12-14/belgrade-prva-iskra-explosives-factory-blast-aftermath/107494664)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Residents tell of catastrophe after blasts at Serbian defence plant flatten towns](https://www.abc.net.au/news/2026-12-14/belgrade-prva-iskra-explosives-factory-blast-aftermath/107494664)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -175,18 +187,6 @@ The offender is accused of robbery, assault and stealing a car while an 82-year-
 標籤：Crime、Police
 
 > 原文出處：[Man on the run after Melbourne crime spree](https://www.abc.net.au/news/2026-12-14/melbourne-crime-spree-suspect-on-run/107495166)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### The fight to stop defamation laws silencing women
-
-*2026-12-13 18:30｜Georgia Hitch*
-
-In a new documentary, internationally renowned human rights lawyer Jennifer Robinson examines how costly and public defamation court cases are used to silence women.
-
-標籤：Courts、Human Rights、Human Interest、Women、Journalism、Crime、Government and Politics
-
-> 原文出處：[The fight to stop defamation laws silencing women](https://www.abc.net.au/news/2026-12-14/jennifer-robinson-silenced-defamation-laws-gendered-violence/107473390)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -238,6 +238,18 @@ Are you up to date with your measles vaccine? We ask the experts about which vac
 
 
 ---
+### Lawyer for Amber Heard turns fight to defamation laws silencing women
+
+*2026-12-13 18:30｜Georgia Hitch*
+
+In a new documentary, internationally renowned human rights lawyer Jennifer Robinson examines how costly and public defamation court cases are used to silence women.
+
+標籤：Courts、Human Rights、Human Interest、Women、Journalism、Crime、Government and Politics
+
+> 原文出處：[Lawyer for Amber Heard turns fight to defamation laws silencing women](https://www.abc.net.au/news/2026-12-14/jennifer-robinson-silenced-defamation-laws-gendered-violence/107473390)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Hundreds of Tasmanian nurses miss out on graduate jobs
 
 *2026-12-13 18:23｜Ashleigh Barraclough and Josh Duggan*
@@ -262,7 +274,7 @@ It's a commonly held view — among borrowers, at least — that higher interest
 
 
 ---
-### Albanese contemplates a political reset as new poll paints stark picture
+### A new poll paints a stark picture of Australia's discontent
 
 *2026-12-13 18:00｜Patricia Karvelas*
 
@@ -270,11 +282,11 @@ Australians are heading into this summer with confidence in the federal governme
 
 標籤：Federal Government、Federal Parliament、ALP、Community and Society
 
-> 原文出處：[Albanese contemplates a political reset as new poll paints stark picture](https://www.abc.net.au/news/2026-12-14/anupoll-dissatisfaction-grows/107494582)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[A new poll paints a stark picture of Australia's discontent](https://www.abc.net.au/news/2026-12-14/anupoll-dissatisfaction-grows/107494582)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
-### Live: Bondi 'shattered some innocence' Minns says as Australia marks terror anniversary
+### Live: Silence for Bondi victims on beach as Australia marks terror attack anniversary
 
 *2026-12-13 17:56｜Georgie Hewson and Thomas Morgan*
 
@@ -282,16 +294,4 @@ Commemorations will be held throughout today as Australians and the local Jewish
 
 標籤：Terrorism、Terrorist Attacks、Anniversaries
 
-> 原文出處：[Live: Bondi 'shattered some innocence' Minns says as Australia marks terror anniversary](https://www.abc.net.au/news/2026-12-14/bondi-beach-anniversary-one-year-live-coverage/107495084)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 'Human suffering is not a weapon': Israel's new foreign minister wants a reset
-
-*2026-12-13 14:30｜Matthew Doran*
-
-Israel's new foreign minister is vowing the country's new government will reset its relationship with the world, insisting the "suffering" of Palestinians in Gaza does not make Israel any safer.
-
-標籤：World Politics、Foreign Affairs、Unrest, Conflict and War
-
-> 原文出處：['Human suffering is not a weapon': Israel's new foreign minister wants a reset](https://www.abc.net.au/news/2026-12-14/israel-foreign-minister-yair-lapid-speech-palestinian-suffering/107494684)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Live: Silence for Bondi victims on beach as Australia marks terror attack anniversary](https://www.abc.net.au/news/2026-12-14/bondi-beach-anniversary-one-year-live-coverage/107495084)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準

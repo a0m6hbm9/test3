@@ -2,7 +2,7 @@
 
 *2026-12-13 20:59*
 
-The cause of the blast in Barič, which injured more than 1,700 people, is still unclear and officials have warned against speculation.
+The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.
 
 > 原文出處：[Serbia explosion death toll rises to 14 as thousands still displaced](https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -38,13 +38,13 @@ England captain Harry Kane is named BBC Sports Personality of the Year and Men's
 
 
 ---
-### Buckingham Palace issued warning over Andrew bankers’ North Korea links
+### A year on from Bondi shooting, a divided Australia looks for hope
 
-*2026-12-13 06:01*
+*2026-12-13 19:02*
 
-The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.
+Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.
 
-> 原文出處：[Buckingham Palace issued warning over Andrew bankers’ North Korea links](https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[A year on from Bondi shooting, a divided Australia looks for hope](https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -68,6 +68,16 @@ Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy 
 
 
 ---
+### Burnham rejects claims his Man City dealings look 'dodgy'
+
+*2026-12-13 21:00*
+
+The PM says he has acted with "full transparency" in declaring the events he attended during his time as Mayor of Greater Manchester.
+
+> 原文出處：[Burnham rejects claims his Man City dealings look 'dodgy'](https://www.bbc.co.uk/news/articles/cry86zpj7vy5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Merit in BBC being funded by everyone but council tax idea not 'great', director general says
 
 *2026-12-13 17:44*
@@ -78,13 +88,13 @@ The government is due to set out its preferred funding model in a white paper th
 
 
 ---
-### A year on from Bondi shooting, a divided Australia looks for hope
+### Buckingham Palace issued warning over Andrew bankers’ North Korea links
 
-*2026-12-13 19:02*
+*2026-12-13 06:01*
 
-Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.
+The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.
 
-> 原文出處：[A year on from Bondi shooting, a divided Australia looks for hope](https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Buckingham Palace issued warning over Andrew bankers’ North Korea links](https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -95,16 +105,6 @@ Australia's image of itself - a harmonious, safe nation - remains shattered by t
 The EastEnders star and her professional dance partner Vito Coppola were due to appear in Saturday's semi-final show.
 
 > 原文出處：[Lacey Turner quit Strictly with suspected broken rib](https://www.bbc.co.uk/news/articles/cwe85exggxx3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Archbishop of Westminster Richard Moth to become Cardinal
-
-*2026-12-13 16:14*
-
-Richard Moth will be one of seven new cardinals spanning Europe, Africa and the US appointed by Pope Leo.
-
-> 原文出處：[Archbishop of Westminster Richard Moth to become Cardinal](https://www.bbc.co.uk/news/articles/cmx20zd9qxzlo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -188,6 +188,16 @@ The comedians starred in the successful Monty Python troupe, but in recent years
 
 
 ---
+### Archbishop of Westminster Richard Moth to become Cardinal
+
+*2026-12-13 16:14*
+
+Richard Moth will be one of seven new cardinals spanning Europe, Africa and the US appointed by Pope Leo.
+
+> 原文出處：[Archbishop of Westminster Richard Moth to become Cardinal](https://www.bbc.co.uk/news/articles/cmx20zd9qxzlo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### The Chase star in hospital after falling ill before panto
 
 *2026-12-13 11:21*
@@ -205,16 +215,6 @@ Merseyside's Theatre Royal says Mark Labbett, nicknamed The Beast, was "seriousl
 The police investigation relates to a video posted on social media platform TikTok.
 
 > 原文出處：[Man charged after allegedly spitting at statue of murdered MP, Sir David Amess](https://www.bbc.co.uk/news/articles/cqj6l420jlxko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Two found dead in static caravan which caught fire at holiday park
-
-*2026-12-13 16:44*
-
-Emergency services were called at 05:10 on Friday to Creebridge Caravan Park.
-
-> 原文出處：[Two found dead in static caravan which caught fire at holiday park](https://www.bbc.co.uk/news/articles/ckqx5vwed3dlo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -268,6 +268,16 @@ Happy homemaker or modern-day submission? Poppy Jay steps inside the world of tr
 
 
 ---
+### Aston Martin ditch sponsor that supplies Israeli army
+
+*2026-12-13 21:14*
+
+Aston Martin has ended its sponsorship contract with a company that makes drones for the Israeli army.
+
+> 原文出處：[Aston Martin ditch sponsor that supplies Israeli army](https://www.bbc.co.uk/sport/formula1/articles/c6zxvznrkvpko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Title feels like a formality for Arsenal side yet to hit top gear
 
 *2026-12-13 18:24*
@@ -285,13 +295,3 @@ Why does Arsenal's Premier League title defence increasingly feel like a formali
 American skiing great Lindsey Vonn has surgery on her eyelid after doctors discovered cancerous cells in a mole.
 
 > 原文出處：[Vonn has eyelid surgery to remove cancerous cells](https://www.bbc.co.uk/sport/articles/cm0qjx1978wyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Resilient Rangers end trophy famine - now they hope feast will follow
-
-*2026-12-13 19:35*
-
-It wasn't easy, but Rangers ended their three-year trophy drought by showing their personality, writes Tom English.
-
-> 原文出處：[Resilient Rangers end trophy famine - now they hope feast will follow](https://www.bbc.co.uk/sport/football/articles/c6n0l714y2evo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準

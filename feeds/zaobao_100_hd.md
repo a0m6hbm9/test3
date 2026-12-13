@@ -518,11 +518,33 @@ Sgcarmart说，公司的安全监测系统发现有人未经授权访问部分�
 
 
 ---
+### 戴庆成：亮丽数据背后的香港“K型经济”
+
+*2026-12-14 05:00｜戴庆成*
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c67b7da2fa8b9b7052c065f60a71efddf9574fa89a4a976b86179a713f5e3486?w=1200&ssl=1&quality=75" alt="香港今年首三季实际本地生产总值（GDP）同比增长5.1%，创五年来同期最快增速。图为位于香港中环的交易广场。 （彭博社）"></div>
+
+香港今年首三季实际本地生产总值（GDP）同比增长5.1%，创五年来同期最快增速。图为位于香港中环的交易广场。 （彭博社）
+
+每年年底都是香港政府及各大商会、金融机构、研究智库发表年度经济回顾与来年展望的高峰期。香港总商会上星期四（12月10日）就发布报告，预测香港今年实际经济增长为4.9%，明年则能取得3%的增速。
+
+香港行政长官李家超上星期二出席一场公开活动时，也向外界交出了一份颇为亮丽的年度经济成绩单。根据最新数据，香港今年首三季实际本地生产总值（GDP）同比增长5.1%，创五年来同期最快增速。基于经济表现超出预期，当局决定将今年全年的GDP增长预测上调至4.8%。
+
+按照常理，一个成熟的发达经济体能录得接近5%的实际增长，理应呈现市道兴旺、人人受惠的繁荣景象。但耐人寻味的是，这项亮眼的数据公布后，香港社会的反应相当冷淡，甚至有点疏离。在社交媒体上，网民最多的议论是“为何我完全感受不到好景？”
+
+习近平启程赴美出席G20 分析： “习特四会”难有实质突破 维持关系稳定即达预期
+
+標籤：香港、香港经济、中国早点、人工智能、投资
+
+> 原文出處：[戴庆成：亮丽数据背后的香港“K型经济”](https://www.zaobao.com.sg/news/china/story20261214-10148652)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 习近平启程赴美出席G20 分析： “习特四会”难有实质突破 维持关系稳定即达预期
 
 *2026-12-13 23:30｜刘柳*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6aecdea1ef5a5ba1279c786832a7d67897be0e73649efb5480206a2077834c8c%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国国家主席习近平星期天启程前往美国迈阿密出席二十国集团（G20）峰会。图为美国总统特朗普（左）上月抵达中国深圳出席亚太经合组织（APEC）峰会时，习近平在机场迎接。 （路透社档案照）"></div><p align="center"><em>中国国家主席习近平星期天启程前往美国迈阿密出席二十国集团（G20）峰会。图为美国总统特朗普（左）上月抵达中国深圳出席亚太经合组织（APEC）峰会时，习近平在机场迎接。 （路透社档案照）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6aecdea1ef5a5ba1279c786832a7d67897be0e73649efb5480206a2077834c8c?w=1200&ssl=1&quality=75" alt="中国国家主席习近平星期天启程前往美国迈阿密出席二十国集团（G20）峰会。图为美国总统特朗普（左）上月抵达中国深圳出席亚太经合组织（APEC）峰会时，习近平在机场迎接。 （路透社档案照）"></div><p align="center"><em>中国国家主席习近平星期天启程前往美国迈阿密出席二十国集团（G20）峰会。图为美国总统特朗普（左）上月抵达中国深圳出席亚太经合组织（APEC）峰会时，习近平在机场迎接。 （路透社档案照）</em></p>
 
 中国国家主席习近平启程前往美国迈阿密出席二十国集团（G20）峰会，并将与美国总统特朗普进行今年第四次会晤，两人预计将举行小范围晚宴。不过，白宫为“习特四会”降低外界预期，称双方不会发布任何声明。
 
@@ -534,7 +556,7 @@ Sgcarmart说，公司的安全监测系统发现有人未经授权访问部分�
 
 白宫副新闻秘书凯利说，这场晚宴是特朗普回请习近平，以答谢后者在深圳的友好招待。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5796c9648de4c5e9c9a10e0328d1fad6a984d3c0908690559c2c6c32e7bb1fc3&q=75" alt="中美元首会晤在即 两国AI对话据报陷入停滞"></div><p align="center"><em>中美元首会晤在即 两国AI对话据报陷入停滞</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5796c9648de4c5e9c9a10e0328d1fad6a984d3c0908690559c2c6c32e7bb1fc3?w=1200&ssl=1&quality=75" alt="中美元首会晤在即 两国AI对话据报陷入停滞"></div><p align="center"><em>中美元首会晤在即 两国AI对话据报陷入停滞</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbadcd63bf60f3fc64a8d3f33a505f547099fdd679d7c5749e8a4f4149ec34622&q=75" alt="“习特四会”前中美贸易休兵科技博弈加剧 学者：明年或开打新一轮科技战"></div><p align="center"><em>“习特四会”前中美贸易休兵科技博弈加剧 学者：明年或开打新一轮科技战</em></p>
 
@@ -572,7 +594,7 @@ Sgcarmart说，公司的安全监测系统发现有人未经授权访问部分�
 
 *2026-12-13 22:42｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcd90aa737cd64599d03425d869edbdd2de712c2a00264bd3b515396bd28970df%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中美元首即将在二十国集团（G20）迈阿密峰会期间再次会晤，但两国在人工智能领域的对话据报陷入停滞。图为美国总统特朗普（左）和中国国家主席习近平今年11月在深圳会晤时的画面。 （路透社档案照片）"></div><p align="center"><em>中美元首即将在二十国集团（G20）迈阿密峰会期间再次会晤，但两国在人工智能领域的对话据报陷入停滞。图为美国总统特朗普（左）和中国国家主席习近平今年11月在深圳会晤时的画面。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/cd90aa737cd64599d03425d869edbdd2de712c2a00264bd3b515396bd28970df?w=1200&ssl=1&quality=75" alt="中美元首即将在二十国集团（G20）迈阿密峰会期间再次会晤，但两国在人工智能领域的对话据报陷入停滞。图为美国总统特朗普（左）和中国国家主席习近平今年11月在深圳会晤时的画面。 （路透社档案照片）"></div><p align="center"><em>中美元首即将在二十国集团（G20）迈阿密峰会期间再次会晤，但两国在人工智能领域的对话据报陷入停滞。图为美国总统特朗普（左）和中国国家主席习近平今年11月在深圳会晤时的画面。 （路透社档案照片）</em></p>
 
 中美元首即将在二十国集团（G20）迈阿密峰会期间举行今年第四次面对面会晤，但两国在人工智能（AI）领域的对话据报进展甚微，原定在峰会期间举行的正式AI对话也陷入停滞。
 
@@ -584,7 +606,7 @@ Sgcarmart说，公司的安全监测系统发现有人未经授权访问部分�
 
 不过，知情人士称，美国限制中国远程使用先进晶片的新规，以及英伟达首席执行官黄仁勋卷入的争议，使两国AI对话面临更多阻碍。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbadcd63bf60f3fc64a8d3f33a505f547099fdd679d7c5749e8a4f4149ec34622&q=75" alt="“习特四会”前中美贸易休兵科技博弈加剧 学者：明年或开打新一轮科技战"></div><p align="center"><em>“习特四会”前中美贸易休兵科技博弈加剧 学者：明年或开打新一轮科技战</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/badcd63bf60f3fc64a8d3f33a505f547099fdd679d7c5749e8a4f4149ec34622?w=1200&ssl=1&quality=75" alt="“习特四会”前中美贸易休兵科技博弈加剧 学者：明年或开打新一轮科技战"></div><p align="center"><em>“习特四会”前中美贸易休兵科技博弈加剧 学者：明年或开打新一轮科技战</em></p>
 
 美国商务部工业与安全局上个月公布限制远程使用先进晶片的新规，但美方事前并未通知中方谈判团队，令北京质疑开展AI对话的价值。
 
@@ -608,9 +630,9 @@ Sgcarmart说，公司的安全监测系统发现有人未经授权访问部分�
 
 文章称：“日本右翼在网络空间的猖狂行径，是军国主义野心膨胀的又一缩影。”这种“数字军国主义”扩军备武，靠的是水军、算法、AI和众包，侵略的是国际社会的认知场域。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5b7ba81ac6cef36df8c53a1739029867c9f0ed00cd1208da3858a088d5a9d7a4&q=75" alt="中日韩文化部长会议重启无期 三国城市间交流仍持续"></div><p align="center"><em>中日韩文化部长会议重启无期 三国城市间交流仍持续</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5b7ba81ac6cef36df8c53a1739029867c9f0ed00cd1208da3858a088d5a9d7a4?w=1200&ssl=1&quality=75" alt="中日韩文化部长会议重启无期 三国城市间交流仍持续"></div><p align="center"><em>中日韩文化部长会议重启无期 三国城市间交流仍持续</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc8d4cfc881a2133ae88b0c90dd4eb4246150921ce31159382d85efd2c36451ea&q=75" alt="【视频】南京大屠杀公祭日 刘国中警告“军国主义余毒潜滋暗长”"></div><p align="center"><em>【视频】南京大屠杀公祭日 刘国中警告“军国主义余毒潜滋暗长”</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c8d4cfc881a2133ae88b0c90dd4eb4246150921ce31159382d85efd2c36451ea?w=1200&ssl=1&quality=75" alt="【视频】南京大屠杀公祭日 刘国中警告“军国主义余毒潜滋暗长”"></div><p align="center"><em>【视频】南京大屠杀公祭日 刘国中警告“军国主义余毒潜滋暗长”</em></p>
 
 文章也称，值得警惕的是“数字军国主义”与现实中“新型军国主义”的联动，指日本右翼企图通过制造舆论迷雾，为修改和平宪法、摆脱战后国际秩序束缚铺路。
 
@@ -626,7 +648,7 @@ Sgcarmart说，公司的安全监测系统发现有人未经授权访问部分�
 
 *2026-12-13 21:03｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4fb7d9b5b272bdf4ff110deb0dcf95dde7bb3530fdaff2b99abc34795ecd1ba4%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国互联网企业猎豹移动董事长傅盛星期六（12月12日）发文称，他借助OpenAI最新推出的GPT-6.3模型，用20分钟就生成一款类似《王者荣耀》的网页游戏。图为这款AI生成游戏的角色选择界面。 （傅盛微信公众号）"></div><p align="center"><em>中国互联网企业猎豹移动董事长傅盛星期六（12月12日）发文称，他借助OpenAI最新推出的GPT-6.3模型，用20分钟就生成一款类似《王者荣耀》的网页游戏。图为这款AI生成游戏的角色选择界面。 （傅盛微信公众号）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4fb7d9b5b272bdf4ff110deb0dcf95dde7bb3530fdaff2b99abc34795ecd1ba4?w=1200&ssl=1&quality=75" alt="中国互联网企业猎豹移动董事长傅盛星期六（12月12日）发文称，他借助OpenAI最新推出的GPT-6.3模型，用20分钟就生成一款类似《王者荣耀》的网页游戏。图为这款AI生成游戏的角色选择界面。 （傅盛微信公众号）"></div><p align="center"><em>中国互联网企业猎豹移动董事长傅盛星期六（12月12日）发文称，他借助OpenAI最新推出的GPT-6.3模型，用20分钟就生成一款类似《王者荣耀》的网页游戏。图为这款AI生成游戏的角色选择界面。 （傅盛微信公众号）</em></p>
 
 中国互联网企业猎豹移动董事长傅盛称，借助美国人工智能（AI）企业OpenAI最新推出的GPT-6.3模型，仅用20分钟就生成一款类似《王者荣耀》、具备基本战斗功能的网页游戏。但有游戏业界人士指出，这类游戏原型距离商业化成品仍有很大差距。
 
@@ -654,7 +676,7 @@ Sgcarmart说，公司的安全监测系统发现有人未经授权访问部分�
 
 冯骥还呼吁公众不要陷入AI焦虑，而应将AI节省下来的时间用于休息、娱乐及与人交往。他认为，当前最重要的问题仍在于人，即人数越来越少、却因AI掌握越来越大权力的人，将如何看待社会其他成员。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1e8abba4b274bec0fcb2437fd41f6d5a3dca4e71f83d9cbcbaa5b4f3c52994c5&q=75" alt="国产游戏《黑神话：悟空》制作人冯骥星期六（12月12日）在微博分享一段GPT-6.3耗时53分钟自主生成的动画短片，制作过程未经人工反馈或二次修改。图为动画短片的画面截图。（冯骥微博视频截图）"></div><p align="center"><em>国产游戏《黑神话：悟空》制作人冯骥星期六（12月12日）在微博分享一段GPT-6.3耗时53分钟自主生成的动画短片，制作过程未经人工反馈或二次修改。图为动画短片的画面截图。（冯骥微博视频截图）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1e8abba4b274bec0fcb2437fd41f6d5a3dca4e71f83d9cbcbaa5b4f3c52994c5?w=1200&ssl=1&quality=75" alt="国产游戏《黑神话：悟空》制作人冯骥星期六（12月12日）在微博分享一段GPT-6.3耗时53分钟自主生成的动画短片，制作过程未经人工反馈或二次修改。图为动画短片的画面截图。（冯骥微博视频截图）"></div><p align="center"><em>国产游戏《黑神话：悟空》制作人冯骥星期六（12月12日）在微博分享一段GPT-6.3耗时53分钟自主生成的动画短片，制作过程未经人工反馈或二次修改。图为动画短片的画面截图。（冯骥微博视频截图）</em></p>
 
 OpenAI于美国时间星期五（12月11日）发布GPT-6.3 Astra。新模型进一步提升编程、视觉设计及专业工作能力，也是Astra系列首款具备原生音视频理解能力的模型。
 
@@ -678,9 +700,9 @@ OpenAI于美国时间星期五（12月11日）发布GPT-6.3 Astra。新模型进
 
 邱毅认为，党内部分人士急于“倒郑”有四大原因：郑丽文不愿听命于这些人、不走亲美反共路线、访问中国大陆时获高规格接待令这些人嫉妒，以及他们担心郑丽文在党内站稳脚跟、掌握党机器后，有意角逐台湾总统大位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F498fd8f39901735b31f5f9cc1b6ea04cd0100440afed4e8ae004c2b3f8c4cf49&q=75" alt="郑丽文：国民党不能再和稀泥 不能败选后就怀忧丧志"></div><p align="center"><em>郑丽文：国民党不能再和稀泥 不能败选后就怀忧丧志</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/498fd8f39901735b31f5f9cc1b6ea04cd0100440afed4e8ae004c2b3f8c4cf49?w=1200&ssl=1&quality=75" alt="郑丽文：国民党不能再和稀泥 不能败选后就怀忧丧志"></div><p align="center"><em>郑丽文：国民党不能再和稀泥 不能败选后就怀忧丧志</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F51fc05915b454d075b6c4439062e0242e96a74be7bba5e385354b06685082782&q=75" alt="新闻人间：国民党火有了，锅呢？"></div><p align="center"><em>新闻人间：国民党火有了，锅呢？</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/51fc05915b454d075b6c4439062e0242e96a74be7bba5e385354b06685082782?w=1200&ssl=1&quality=75" alt="新闻人间：国民党火有了，锅呢？"></div><p align="center"><em>新闻人间：国民党火有了，锅呢？</em></p>
 
 邱毅称，对这些人而言，九合一选举的输赢并不重要。即使国民党胜选，他们也会因担心郑丽文进一步巩固党内地位而逼她下台；国民党败选，他们则要郑丽文承担败选责任。
 
@@ -712,7 +734,7 @@ OpenAI于美国时间星期五（12月11日）发布GPT-6.3 Astra。新模型进
 
 国民党立委：卢秀燕已拜会党内潜在总统人选
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff28a045d3612477f6453f7a4c828e4b7d13a15b13ec63caa97ef972a0149e649&q=75" alt="知情者：卢秀燕参选2028方向不变"></div><p align="center"><em>知情者：卢秀燕参选2028方向不变</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f28a045d3612477f6453f7a4c828e4b7d13a15b13ec63caa97ef972a0149e649?w=1200&ssl=1&quality=75" alt="知情者：卢秀燕参选2028方向不变"></div><p align="center"><em>知情者：卢秀燕参选2028方向不变</em></p>
 
 知情人士称，卢秀燕宣布参选的时间可能落在12月26日、明年元旦或农历新年。
 
@@ -734,7 +756,7 @@ OpenAI于美国时间星期五（12月11日）发布GPT-6.3 Astra。新模型进
 
 中国海警编队在黄岩岛海域公祭南京大屠杀死难者
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff327425d05fa2ecf5529fe554c152af2a59aebd8e5fd0bfe039aa1b4a273d8b4%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国海警达濠舰编队星期天（12月13日）在南中国海黄岩岛海域举行海上公祭活动。图为海警执法人员在舰艇甲板上脱帽肃立，为南京大屠杀死难者默哀。 （央视新闻视频截图）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f327425d05fa2ecf5529fe554c152af2a59aebd8e5fd0bfe039aa1b4a273d8b4?w=1200&ssl=1&quality=75" alt="中国海警达濠舰编队星期天（12月13日）在南中国海黄岩岛海域举行海上公祭活动。图为海警执法人员在舰艇甲板上脱帽肃立，为南京大屠杀死难者默哀。 （央视新闻视频截图）"></div>
 
 中国海警达濠舰编队星期天（12月13日）在南中国海黄岩岛海域举行海上公祭活动。图为海警执法人员在舰艇甲板上脱帽肃立，为南京大屠杀死难者默哀。 （央视新闻视频截图）
 
@@ -744,7 +766,7 @@ OpenAI于美国时间星期五（12月11日）发布GPT-6.3 Astra。新模型进
 
 【视频】南京大屠杀公祭日 刘国中警告“军国主义余毒潜滋暗长”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc8d4cfc881a2133ae88b0c90dd4eb4246150921ce31159382d85efd2c36451ea&q=75" alt="【视频】南京大屠杀公祭日 刘国中警告“军国主义余毒潜滋暗长”"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c8d4cfc881a2133ae88b0c90dd4eb4246150921ce31159382d85efd2c36451ea?w=1200&ssl=1&quality=75" alt="【视频】南京大屠杀公祭日 刘国中警告“军国主义余毒潜滋暗长”"></div>
 
 中国军方海警同日在黄岩岛开展战备警巡和执法巡查
 
@@ -762,7 +784,7 @@ OpenAI于美国时间星期五（12月11日）发布GPT-6.3 Astra。新模型进
 
 *2026-12-13 17:46｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0eb5bb948bb2ac20703454e3296090240e256f3dc91f9d8a9e5d758d0243d551%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国多地陆续推出“算力券”政策，借此培育数码经济并扶持国产算力。图为12月6日在广东汕头举行的“潮启词元·智算出海”大会上，多家算力领军企业和中国国内外投资人聚集。 （中新社）"></div><p align="center"><em>中国多地陆续推出“算力券”政策，借此培育数码经济并扶持国产算力。图为12月6日在广东汕头举行的“潮启词元·智算出海”大会上，多家算力领军企业和中国国内外投资人聚集。 （中新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0eb5bb948bb2ac20703454e3296090240e256f3dc91f9d8a9e5d758d0243d551?w=1200&ssl=1&quality=75" alt="中国多地陆续推出“算力券”政策，借此培育数码经济并扶持国产算力。图为12月6日在广东汕头举行的“潮启词元·智算出海”大会上，多家算力领军企业和中国国内外投资人聚集。 （中新社）"></div><p align="center"><em>中国多地陆续推出“算力券”政策，借此培育数码经济并扶持国产算力。图为12月6日在广东汕头举行的“潮启词元·智算出海”大会上，多家算力领军企业和中国国内外投资人聚集。 （中新社）</em></p>
 
 （北京综合讯）中国多地陆续推出“算力券”政策，通过财政补贴降低企业、高校和科研院所等机构使用人工智能（AI）算力的成本，借此培育数码经济并扶持国产算力。
 
@@ -774,7 +796,7 @@ OpenAI于美国时间星期五（12月11日）发布GPT-6.3 Astra。新模型进
 
 武汉市今年9月出台的算力券新政，则把年度补贴额从1000万元提高至1亿元，单个主体的年度补贴上限也从20万元提高至300万元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F527a890824347776138a3c34e1625ee628b62953ab44fe43d28b17f6aa7aa432&q=75" alt="陈婧：中国经济的老问题和新挑战"></div><p align="center"><em>陈婧：中国经济的老问题和新挑战</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/527a890824347776138a3c34e1625ee628b62953ab44fe43d28b17f6aa7aa432?w=1200&ssl=1&quality=75" alt="陈婧：中国经济的老问题和新挑战"></div><p align="center"><em>陈婧：中国经济的老问题和新挑战</em></p>
 
 各地的补贴范围也在拓宽。例如，武汉的算力券支持对象除了一般企业，也涵盖科研机构、高校、医疗机构和一人公司。一些地方也将模型券、语料券和算力券打包发放，量子计算、词元（token）服务等新兴领域都被纳入补贴范畴。
 
@@ -808,7 +830,7 @@ OpenAI于美国时间星期五（12月11日）发布GPT-6.3 Astra。新模型进
 
 日本首相高市早苗去年11月在国会应询时发表“台湾有事、日本有事”言论，引发北京强烈不满后，中日关系螺旋式下滑，一年多来仍未解冻。在此背景下，中共高层在公祭日上的讲话备受外界关注。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5b7ba81ac6cef36df8c53a1739029867c9f0ed00cd1208da3858a088d5a9d7a4&q=75" alt="中日韩文化部长会议重启无期 三国城市间交流仍持续"></div><p align="center"><em>中日韩文化部长会议重启无期 三国城市间交流仍持续</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5b7ba81ac6cef36df8c53a1739029867c9f0ed00cd1208da3858a088d5a9d7a4?w=1200&ssl=1&quality=75" alt="中日韩文化部长会议重启无期 三国城市间交流仍持续"></div><p align="center"><em>中日韩文化部长会议重启无期 三国城市间交流仍持续</em></p>
 
 与去年出席仪式的政治局委员、中央组织部部长石泰峰一样，刘国中今年并未直接点名批评高市早苗。他还引述习近平讲话强调，“牢记历史不是要延续仇恨，而是要唤起善良的人们对和平的向往和坚守”。
 
@@ -829,32 +851,6 @@ OpenAI于美国时间星期五（12月11日）发布GPT-6.3 Astra。新模型进
 標籤：中国、南京大屠杀、日本、中日关系
 
 > 原文出處：[【视频】南京大屠杀公祭日 刘国中警告“军国主义余毒潜滋暗长”](https://www.zaobao.com.sg/news/china/story20261213-10147299)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 香港与海南及三亚签合作备忘录 推一程多站旅游
-
-*2026-12-13 17:30｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6342307138eba22b81f36542e3f3bbe0b88abcde391a62e7d8e94dea812a4bf6%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="2026第十五届环海南岛国际大帆船赛12月7日在海南省三亚市扬帆开赛，开启约680海里环海南岛航程。 （中新社）"></div><p align="center"><em>2026第十五届环海南岛国际大帆船赛12月7日在海南省三亚市扬帆开赛，开启约680海里环海南岛航程。 （中新社）</em></p>
-
-香港特区旅游发展局上星期六（12月12日）分别与海南省旅游和文化广电体育厅、三亚市旅游发展局，以及香港中国旅行社签署合作备忘录，推动“香港＋海南／三亚”的“一程多站”旅游。
-
-综合香港《明报》、“星岛头条”等报道，香港旅发局主席林建岳称，琼港两地旅游合作，彰显香港与中国大陆及业界伙伴深化合作的成果，并指香港与海南及三亚各具独特旅游优势，透过进一步加强合作，不但能丰富旅客体验，更有助开拓更多国际客源市场。
-
-海南省旅游和文化广电体育厅厅长陈铁军说，签约标志着琼港旅游合作由专案对接转向机制化推进，既助海南借助香港“超级联系人”优势联通全球，也为港人及经港中转国际旅客提供新度假选择。
-
-香港中国旅行社总经理张克雄指出，将善用香港与海南免签便利及国家扩大免签范围等政策，在入境团、高端入境MICE（会议、会展与奖励旅游业）及旅游包机发力，并共同开拓俄语等地区市场。
-
-香港旅发局也从上星期六至星期一（14日）参与在海口市举行的中国国际旅游交易会，推广“只在香港”的活动体验等，并安排商务配对及洽谈，助业界拓展商机。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffd932bc4dc8fbedad3ef6e1d413c407ff1a73515c24d2a79439774c9ce86cab2&q=75" alt="李家超：香港和海南两个自贸港可以优势互补强强联手"></div><p align="center"><em>李家超：香港和海南两个自贸港可以优势互补强强联手</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa533e5f248e06a0e35b596edbccbc034379964c4783c4d740e1ff01f74dfadc8&q=75" alt="戴庆成：海南封关使香港面临挑战"></div><p align="center"><em>戴庆成：海南封关使香港面临挑战</em></p>
-
-標籤：香港、海南岛、旅游
-
-> 原文出處：[香港与海南及三亚签合作备忘录 推一程多站旅游](https://www.zaobao.com.sg/news/china/story20261213-10148159)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -996,7 +992,7 @@ RNA剪接是细胞将遗传信息转化为功能性蛋白质过程中的关键�
 
 内坦亚胡在集会上播放的预录视频中，站在三面以色列国旗前，指责艾森科特及其盟友违背了不与阿拉伯政党合作的竞选承诺。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F54d28e5a540d08dfb981b016ab24e1eead787f9ec36505be41b78ba9af113ed3&q=75" alt="以色列新政府上台引发两派示威 内坦亚胡号召支持者发声"></div><p align="center"><em>以色列新政府上台引发两派示威 内坦亚胡号召支持者发声</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/54d28e5a540d08dfb981b016ab24e1eead787f9ec36505be41b78ba9af113ed3?w=1200&ssl=1&quality=75" alt="以色列新政府上台引发两派示威 内坦亚胡号召支持者发声"></div><p align="center"><em>以色列新政府上台引发两派示威 内坦亚胡号召支持者发声</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9d924942ef0ef771aac2f856f898bbe4e57af1342fe77847e58e9b902987ec4b&q=75" alt="终结内坦亚胡强人执政 艾森科特任以色列总理"></div><p align="center"><em>终结内坦亚胡强人执政 艾森科特任以色列总理</em></p>
 
@@ -1108,7 +1104,7 @@ RNA剪接是细胞将遗传信息转化为功能性蛋白质过程中的关键�
 
 以色列新政府上台引发两派示威 内坦亚胡号召支持者发声
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F54d28e5a540d08dfb981b016ab24e1eead787f9ec36505be41b78ba9af113ed3&q=75" alt="以色列新政府上台引发两派示威 内坦亚胡号召支持者发声"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/54d28e5a540d08dfb981b016ab24e1eead787f9ec36505be41b78ba9af113ed3?w=1200&ssl=1&quality=75" alt="以色列新政府上台引发两派示威 内坦亚胡号召支持者发声"></div>
 
 以色列新政府加强遏制定居者暴力 欧盟期待改善关系
 
@@ -1500,13 +1496,35 @@ Anthropic获纳入纳斯达克100指数，有望为它的股价带来新的提�
 
 
 ---
+### 蓝云舟：阿姆兰怎么做到的？
+
+*2026-12-14 05:01｜蓝云舟*
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f1cc97c828f738ef4604d86dada0b6d1bea89ae4372f20a71605ce365bac9bb2?w=1200&ssl=1&quality=75" alt="印度尼西亚原农业部长阿姆兰星期五在人民协商会议的全体大会上，获各党派一致推选为印尼新任副总统。 （路透社）"></div>
+
+印度尼西亚原农业部长阿姆兰星期五在人民协商会议的全体大会上，获各党派一致推选为印尼新任副总统。 （路透社）
+
+印度尼西亚人类发展与文化统筹部长苏吉奥诺与总统普拉博沃关系密切，且与普拉博沃一同创立大印尼运动党，对普拉博沃十分忠诚，这些都是印尼人民协商会议星期五（12月11日）选出新副总统前，苏吉奥诺成为大热人选的原因。
+
+加上执政联盟政党先后对他参选表示支持，坊间一度认为苏吉奥诺胜局已定，普拉博沃和他领导的大印尼运动党的政治权力也会进一步巩固。
+
+这一切在选举前夕突然改变。执政联盟最大党戈尔卡党党魁巴赫里尔召集议会党团，传达隔天在议会全体会议上投选阿姆兰为副总统的指示。国民使命党和民主党星期五也对外表示，会支持阿姆兰。
+
+纳入宗教与慈善组织 马国扩大柴油补贴范围
+
+標籤：印度尼西亚、印尼政治、普拉博沃、早看世界、大雅之堂
+
+> 原文出處：[蓝云舟：阿姆兰怎么做到的？](https://www.zaobao.com.sg/news/sea/story20261214-10148533)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 纳入宗教与慈善组织 马国扩大柴油补贴范围
 
 *2026-12-13 23:12｜联合早报*
 
 纳入宗教与慈善组织 马国扩大柴油补贴范围
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb4e63c4feadca249d8e199805f3ff46126a57b8836c7541ab4036c5bb2cbffde%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="马国首相安华（右）星期天（12月13日）在沙巴出席活动时受到热烈欢迎。他当天也宣布将符合资格的宗教与慈善组织列入补贴燃油受惠名单。 （取自安华脸书）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b4e63c4feadca249d8e199805f3ff46126a57b8836c7541ab4036c5bb2cbffde?w=1200&ssl=1&quality=75" alt="马国首相安华（右）星期天（12月13日）在沙巴出席活动时受到热烈欢迎。他当天也宣布将符合资格的宗教与慈善组织列入补贴燃油受惠名单。 （取自安华脸书）"></div>
 
 马国首相安华（右）星期天（12月13日）在沙巴出席活动时受到热烈欢迎。他当天也宣布将符合资格的宗教与慈善组织列入补贴燃油受惠名单。 （取自安华脸书）
 
@@ -1522,11 +1540,11 @@ Anthropic获纳入纳斯达克100指数，有望为它的股价带来新的提�
 
 安华提前送出惠民“礼包” 意在拉抬民望提振希盟选情？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F848ca582f5ab79096aafe7a68ada1c9f08d32f078f0083ed7c20468262d1368e&q=75" alt="安华提前送出惠民“礼包” 意在拉抬民望提振希盟选情？"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/848ca582f5ab79096aafe7a68ada1c9f08d32f078f0083ed7c20468262d1368e?w=1200&ssl=1&quality=75" alt="安华提前送出惠民“礼包” 意在拉抬民望提振希盟选情？"></div>
 
 安华：政府重组柴油补贴机制 料每年节省约20亿令吉
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F29e6c44ca44e8477bdefec7629c0cab88e27f21fd4d97066aa1f2d18daa457e1&q=75" alt="安华：政府重组柴油补贴机制 料每年节省约20亿令吉"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/29e6c44ca44e8477bdefec7629c0cab88e27f21fd4d97066aa1f2d18daa457e1?w=1200&ssl=1&quality=75" alt="安华：政府重组柴油补贴机制 料每年节省约20亿令吉"></div>
 
 他说，受惠者包括约5000名陆路交通局人员、4000名移民局人员及2500名内贸部人员。“我要这些陆交局及移民局人员更严格执法，不要出现纰漏。”
 
@@ -1544,7 +1562,7 @@ Anthropic获纳入纳斯达克100指数，有望为它的股价带来新的提�
 
 美贸易代表：越南将对美工农产品实行零关税
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd798013134f3c37657b545687d1ed9ef5d1fcd486dcec2d1b3fcf8f6027768d1%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="美国贸易代表格里尔11月18日在中国深圳参加亚太经济合作组织（APEC）峰会。 （法新社档案照片）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d798013134f3c37657b545687d1ed9ef5d1fcd486dcec2d1b3fcf8f6027768d1?w=1200&ssl=1&quality=75" alt="美国贸易代表格里尔11月18日在中国深圳参加亚太经济合作组织（APEC）峰会。 （法新社档案照片）"></div>
 
 美国贸易代表格里尔11月18日在中国深圳参加亚太经济合作组织（APEC）峰会。 （法新社档案照片）
 
@@ -1558,11 +1576,11 @@ Anthropic获纳入纳斯达克100指数，有望为它的股价带来新的提�
 
 越南公布发展特朗普大厦项目次日 越美完成贸易谈判
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F93eb9315b2dfbd25ea05d5b2060a7b32800e3258d0dc9d2f320c0adcc86b451d&q=75" alt="越南公布发展特朗普大厦项目次日 越美完成贸易谈判"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/93eb9315b2dfbd25ea05d5b2060a7b32800e3258d0dc9d2f320c0adcc86b451d?w=1200&ssl=1&quality=75" alt="越南公布发展特朗普大厦项目次日 越美完成贸易谈判"></div>
 
 AI基建需求抵消关税影响 美10月贸易逆差扩大
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9d5184f8c88a4ec7b82b593245c8956216c9fdae9c882d3cfafbd66bd0524db8&q=75" alt="AI基建需求抵消关税影响 美10月贸易逆差扩大"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9d5184f8c88a4ec7b82b593245c8956216c9fdae9c882d3cfafbd66bd0524db8?w=1200&ssl=1&quality=75" alt="AI基建需求抵消关税影响 美10月贸易逆差扩大"></div>
 
 纳入宗教与慈善组织 马国扩大柴油补贴范围
 
@@ -1576,7 +1594,7 @@ AI基建需求抵消关税影响 美10月贸易逆差扩大
 
 *2026-12-13 22:08｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0678fa230c5bb86c57f967bc26d1f2deafd37eab7ba09ee3029bf88a59f10d29%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="泰国首都曼谷空气污染情况严重，全市笼罩在雾霾中，能见度大幅下降。 （法新社）"></div><p align="center"><em>泰国首都曼谷空气污染情况严重，全市笼罩在雾霾中，能见度大幅下降。 （法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0678fa230c5bb86c57f967bc26d1f2deafd37eab7ba09ee3029bf88a59f10d29?w=1200&ssl=1&quality=75" alt="泰国首都曼谷空气污染情况严重，全市笼罩在雾霾中，能见度大幅下降。 （法新社）"></div><p align="center"><em>泰国首都曼谷空气污染情况严重，全市笼罩在雾霾中，能见度大幅下降。 （法新社）</em></p>
 
 （曼谷讯）泰国首都曼谷的空气污染情况持续，全市有八个地区空气中的悬浮颗粒PM2.5浓度超过国家安全标准，市政府促请政府机构、私人企业及教育机构考虑允许员工下周居家办公，以减少出行和车辆排放。
 
@@ -1588,9 +1606,9 @@ AI基建需求抵消关税影响 美10月贸易逆差扩大
 
 曼谷市政府因此促请公共及私人机构，尽可能安排员工星期一和二（14日及15日）居家办公。市政府还呼吁民众避免焚烧垃圾或燃香，多乘搭公共交通工具，并定期检查车辆，确保黑烟排放量不超过规定标准等，从而协助减缓PM2.5的积聚并减轻对公众的影响。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F61dc0e86da59f4bb4bec83eed8ac52ba21dd43b78217ebb830303e88993bf87f&q=75" alt="泰国曼谷及40府空气污染超标 未来一周料将加剧"></div><p align="center"><em>泰国曼谷及40府空气污染超标 未来一周料将加剧</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/61dc0e86da59f4bb4bec83eed8ac52ba21dd43b78217ebb830303e88993bf87f?w=1200&ssl=1&quality=75" alt="泰国曼谷及40府空气污染超标 未来一周料将加剧"></div><p align="center"><em>泰国曼谷及40府空气污染超标 未来一周料将加剧</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F319904f4699afa9b2f0afe939945705bc85960af0efa4a268fb9fa8b1a9e80b4&q=75" alt="泰国烧芭烟雾面积大如曼谷 全国三分一地区空污亮红色预警"></div><p align="center"><em>泰国烧芭烟雾面积大如曼谷 全国三分一地区空污亮红色预警</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/319904f4699afa9b2f0afe939945705bc85960af0efa4a268fb9fa8b1a9e80b4?w=1200&ssl=1&quality=75" alt="泰国烧芭烟雾面积大如曼谷 全国三分一地区空污亮红色预警"></div><p align="center"><em>泰国烧芭烟雾面积大如曼谷 全国三分一地区空污亮红色预警</em></p>
 
 泰国多个地区的空气质量近期因进入旱季开始恶化，首相阿努廷已指示有关部门加快筹备“清洁空气管理办公室”，并推进实施泰国首部专门针对清洁空气的法律。
 
@@ -1606,7 +1624,7 @@ AI基建需求抵消关税影响 美10月贸易逆差扩大
 
 *2026-12-13 21:23｜联合早报*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75)
+![](https://i3.wp.com/www.zaobao.com.sg/_web2/assets/social-share.png?w=1200&ssl=1&quality=75)
 
 印度尼西亚一架军用直升机在爪哇岛进行演习时坠毁，造成六人死亡、一人受伤。
 
@@ -1813,56 +1831,6 @@ AI基建需求抵消关税影响 美10月贸易逆差扩大
 標籤：马来西亚、新加坡、印度尼西亚
 
 > 原文出處：[马通讯部长将访新 连同印尼共商区域网安](https://www.zaobao.com.sg/news/sea/story20261213-10148245)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 越南年轻人爱养宠物 猫狗肉买卖催生宠物盗窃
-
-*2026-12-13 16:53｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F65a8598d9c6bc7c2dbc4b28fe2ddffd81989fa58aa653ebe8dad66f89edf46c7%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="11月23日，在越南河内河东区的一家宠物市场，待售的狗被关在笼子里。它们的命运可能截然不同——幸运的会被人买走当宠物，不幸的则会被商贩买了当餐桌上的肉。 （路透社）"></div><p align="center"><em>11月23日，在越南河内河东区的一家宠物市场，待售的狗被关在笼子里。它们的命运可能截然不同——幸运的会被人买走当宠物，不幸的则会被商贩买了当餐桌上的肉。 （路透社）</em></p>
-
-（河内路透电）在越南首都河内郊外的一个路边巴刹，一名男子在几十个塞满猫、狗、兔子和斗鸡等动物的笼子间焦急地寻找他失踪一个多月的宠物猫。
-
-类似在巴刹或屠宰场寻找宠物的消息近来在越南社交媒体屡见不鲜，这些宠物据称大多是被人偷走，卖给肉类商贩宰杀。
-
-越南部分地区有吃狗肉和猫肉的传统，而这助长了宠物盗窃问题。越南警方今年通报拘捕数十名涉嫌盗窃宠物的人，他们被指偷走数以千计的猫狗，再转卖给屠宰场。
-
-偷窃宠物在越南属于财物盗窃罪，但买卖和食用猫狗肉都不犯法。越南目前没有全国性的宠物失窃数据库，警方不时会召开记者会披露相关案件。
-
-今年10月，胡志明市警方逮捕12人，他们涉嫌偷窃2700只猫卖给屠宰场。据警方说，活猫每公斤可卖5美元（约6.50新元），活狗则大约1.50美元。相比之下，越南最低时薪仅69美分至99美分，高额利润驱使盗窃团伙铤而走险。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F58aff205268cb6f7eee8b0629229b3b9ddc43931a090ab421aa033c739a9e6d9&q=75" alt="偷逾2700只猫卖给肉商 越南12男子被捕"></div><p align="center"><em>偷逾2700只猫卖给肉商 越南12男子被捕</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdc557e5918a2a803743d77603301fcbdfa6b23dcb867019080965db3be08396e&q=75" alt="胡志明市查获八吨未经检疫肉类 包括猫狗肉与动物内脏"></div><p align="center"><em>胡志明市查获八吨未经检疫肉类 包括猫狗肉与动物内脏</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4f66eb445bf56c4c80b3b8442a14b3219adf767deeb83a434a31c9b91590e89b&q=75" alt="今年11月，53岁的阮善昭在河内市河东区一家宠物市场寻找他失踪的腊肠犬。他还发了寻狗启事，上面写着提供相关线索会有奖励。（路透社）"></div><p align="center"><em>今年11月，53岁的阮善昭在河内市河东区一家宠物市场寻找他失踪的腊肠犬。他还发了寻狗启事，上面写着提供相关线索会有奖励。（路透社）</em></p>
-
-越南食用猫狗肉的历史悠久，有些人相信吃猫狗肉有助于增强活力或驱除厄运。目前，越南各地仍有餐馆卖猫狗肉，河内一些地区的街边摊位甚至能看到整只烤狗。
-
-随着越来越多越南年轻人养猫狗当宠物，盗窃团伙有了更多下手目标，并通过早已形成规模的猫狗肉交易市场销赃。
-
-根据国际动物福利组织“四爪”2020年发布的报告，越南每年估计有超过500万只狗和100万只猫遭宰杀。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff7dec8c0ce02c5e065ea1931a412f62f0c6a78649fb92fff8a11e32c90e28883&q=75" alt="越南每年有超过500万只狗和100万只猫遭宰杀。图为小狗被关在河内市一个街边巴刹的笼子里。（路透社）"></div><p align="center"><em>越南每年有超过500万只狗和100万只猫遭宰杀。图为小狗被关在河内市一个街边巴刹的笼子里。（路透社）</em></p>
-
-不过，由于人们转变观念，猫狗肉行业开始受到冲击，不少专卖猫狗肉的餐馆已关门。
-
-河内市政府2018年呼吁居民停止食用猫狗肉，指这种饮食习惯有损城市形象，也容易导致狂犬病传播。
-
-去年，河内市政府推出试点计划，通过提供职业培训，鼓励猫狗肉商贩转行。据越南财政部旗下的《越南投资评论》报道，计划实施一年来，已有28家商户成功转行。
-
-越南法律规定，商贩必须出示所售动物的来源证明，但河内居民说，当局执法不严，许多摊贩都不知道所售动物的出处。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F264d4a6e637606cd89ba2be25ba5b7b364a506336590be25fd5cbe2b9c9f5fd8&q=75" alt="24岁的经济学专业学生潘忠清是SNNC猫狗救助中心的志愿者。他说，工作人员在接到有动物被运往屠宰场的投报后，会以高于动物肉用价值的价格将它们买下。（路透社）"></div><p align="center"><em>24岁的经济学专业学生潘忠清是SNNC猫狗救助中心的志愿者。他说，工作人员在接到有动物被运往屠宰场的投报后，会以高于动物肉用价值的价格将它们买下。（路透社）</em></p>
-
-SNNC猫狗救助中心是河内规模最大的宠物收容机构，他们不时会接到民众通报，有动物正被运往屠宰场。
-
-中心志愿者潘忠清说，遇到这种情况，中心会以高于市价把它们买下。但由于资金不足，中心有时也爱莫能助。
-
-標籤：越南、狗、猫、宠物、偷窃
-
-> 原文出處：[越南年轻人爱养宠物 猫狗肉买卖催生宠物盗窃](https://www.zaobao.com.sg/news/sea/story20261213-10069265)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2846,11 +2814,37 @@ Star Learners总裁林丽美（48岁）受访时说：“我们认为这是个�
 
 
 ---
+### 香港与海南及三亚签合作备忘录 推一程多站旅游
+
+*2026-12-13 17:30｜联合早报*
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6342307138eba22b81f36542e3f3bbe0b88abcde391a62e7d8e94dea812a4bf6?w=1200&ssl=1&quality=75" alt="2026第十五届环海南岛国际大帆船赛12月7日在海南省三亚市扬帆开赛，开启约680海里环海南岛航程。 （中新社）"></div><p align="center"><em>2026第十五届环海南岛国际大帆船赛12月7日在海南省三亚市扬帆开赛，开启约680海里环海南岛航程。 （中新社）</em></p>
+
+香港特区旅游发展局上星期六（12月12日）分别与海南省旅游和文化广电体育厅、三亚市旅游发展局，以及香港中国旅行社签署合作备忘录，推动“香港＋海南／三亚”的“一程多站”旅游。
+
+综合香港《明报》、“星岛头条”等报道，香港旅发局主席林建岳称，琼港两地旅游合作，彰显香港与中国大陆及业界伙伴深化合作的成果，并指香港与海南及三亚各具独特旅游优势，透过进一步加强合作，不但能丰富旅客体验，更有助开拓更多国际客源市场。
+
+海南省旅游和文化广电体育厅厅长陈铁军说，签约标志着琼港旅游合作由专案对接转向机制化推进，既助海南借助香港“超级联系人”优势联通全球，也为港人及经港中转国际旅客提供新度假选择。
+
+香港中国旅行社总经理张克雄指出，将善用香港与海南免签便利及国家扩大免签范围等政策，在入境团、高端入境MICE（会议、会展与奖励旅游业）及旅游包机发力，并共同开拓俄语等地区市场。
+
+香港旅发局也从上星期六至星期一（14日）参与在海口市举行的中国国际旅游交易会，推广“只在香港”的活动体验等，并安排商务配对及洽谈，助业界拓展商机。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/fd932bc4dc8fbedad3ef6e1d413c407ff1a73515c24d2a79439774c9ce86cab2?w=1200&ssl=1&quality=75" alt="李家超：香港和海南两个自贸港可以优势互补强强联手"></div><p align="center"><em>李家超：香港和海南两个自贸港可以优势互补强强联手</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a533e5f248e06a0e35b596edbccbc034379964c4783c4d740e1ff01f74dfadc8?w=1200&ssl=1&quality=75" alt="戴庆成：海南封关使香港面临挑战"></div><p align="center"><em>戴庆成：海南封关使香港面临挑战</em></p>
+
+標籤：香港、海南岛、旅游
+
+> 原文出處：[香港与海南及三亚签合作备忘录 推一程多站旅游](https://www.zaobao.com.sg/news/china/story20261213-10148159)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 黄河进入封河关键期 较常年偏晚九天
 
 *2026-12-13 17:07｜联合早报*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75)
+![](https://i3.wp.com/www.zaobao.com.sg/_web2/assets/social-share.png?w=1200&ssl=1&quality=75)
 
 中国黄河内蒙古河段星期天（12月13日）出现本年度首次封河，标志着黄河进入封河关键期。今年首次封河的时间较常年平均时间推迟九天。
 
@@ -2880,7 +2874,7 @@ Star Learners总裁林丽美（48岁）受访时说：“我们认为这是个�
 
 塞尔维亚爆炸事故20余名中方伤者无生命危险
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F79fd197bd99d52bd614f303785a59f8335b25c47039b6b68071fd838dc641f67%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="位于贝尔格莱德附近巴里奇镇的第一火花（Prva Iskra）炸药厂星期六（12月12日）发生连环爆炸，造成11人死亡、近1800人受伤。航拍画面显示，爆炸将附近多处住宅和其他建筑夷为平地。 （法新社）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/79fd197bd99d52bd614f303785a59f8335b25c47039b6b68071fd838dc641f67?w=1200&ssl=1&quality=75" alt="位于贝尔格莱德附近巴里奇镇的第一火花（Prva Iskra）炸药厂星期六（12月12日）发生连环爆炸，造成11人死亡、近1800人受伤。航拍画面显示，爆炸将附近多处住宅和其他建筑夷为平地。 （法新社）"></div>
 
 位于贝尔格莱德附近巴里奇镇的第一火花（Prva Iskra）炸药厂星期六（12月12日）发生连环爆炸，造成11人死亡、近1800人受伤。航拍画面显示，爆炸将附近多处住宅和其他建筑夷为平地。 （法新社）
 
@@ -2896,11 +2890,11 @@ Star Learners总裁林丽美（48岁）受访时说：“我们认为这是个�
 
 中使馆：两中企20余名中方员工在塞国军工厂爆炸事故受伤
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbe92ce8f650523d972cc49d4ec312af691945ed93a15b2c659f11f050049cf8a&q=75" alt="中使馆：两中企20余名中方员工在塞国军工厂爆炸事故受伤"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/be92ce8f650523d972cc49d4ec312af691945ed93a15b2c659f11f050049cf8a?w=1200&ssl=1&quality=75" alt="中使馆：两中企20余名中方员工在塞国军工厂爆炸事故受伤"></div>
 
 塞尔维亚为大爆炸遇难者哀悼三天 当局不排除蓄意破坏可能
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbb54266697b861ec66d44909ec01c9a4d43da433068762f40b23b9d08ea98a52&q=75" alt="塞尔维亚为大爆炸遇难者哀悼三天 当局不排除蓄意破坏可能"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/bb54266697b861ec66d44909ec01c9a4d43da433068762f40b23b9d08ea98a52?w=1200&ssl=1&quality=75" alt="塞尔维亚为大爆炸遇难者哀悼三天 当局不排除蓄意破坏可能"></div>
 
 中国多地低温雨雪冰冻 三部门调拨救灾物资
 
@@ -2914,7 +2908,7 @@ Star Learners总裁林丽美（48岁）受访时说：“我们认为这是个�
 
 *2026-12-13 16:24｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2bdabf4d2aa6646af8aa1042ece3f60c21f0dd452260dbb1a3915a70264c3b10%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国气象部门预测，12月12日至15日，陕西南部、河南中南部、湖北、苏皖中北部等地部分地区有大到暴雪，河南中南部、湖北西部等地局地大暴雪，最强降雪时段为14日至15日。 （中新社档案照）"></div><p align="center"><em>中国气象部门预测，12月12日至15日，陕西南部、河南中南部、湖北、苏皖中北部等地部分地区有大到暴雪，河南中南部、湖北西部等地局地大暴雪，最强降雪时段为14日至15日。 （中新社档案照）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2bdabf4d2aa6646af8aa1042ece3f60c21f0dd452260dbb1a3915a70264c3b10?w=1200&ssl=1&quality=75" alt="中国气象部门预测，12月12日至15日，陕西南部、河南中南部、湖北、苏皖中北部等地部分地区有大到暴雪，河南中南部、湖北西部等地局地大暴雪，最强降雪时段为14日至15日。 （中新社档案照）"></div><p align="center"><em>中国气象部门预测，12月12日至15日，陕西南部、河南中南部、湖北、苏皖中北部等地部分地区有大到暴雪，河南中南部、湖北西部等地局地大暴雪，最强降雪时段为14日至15日。 （中新社档案照）</em></p>
 
 中国三部门调拨1.5万件中央救灾物资，支持豫鄂湘低温雨雪冰冻救灾救助。
 
@@ -2938,7 +2932,7 @@ Star Learners总裁林丽美（48岁）受访时说：“我们认为这是个�
 
 *2026-12-13 16:14｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcd90aa737cd64599d03425d869edbdd2de712c2a00264bd3b515396bd28970df%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国国家主席星期日（12月13日）离京赴美参加G20峰会，中共中央机关报《人民日报》同日刊登谢锋题为《不断推动中美建设性战略稳定关系取得新进展》的署名文章。图为11月19日，美国总统特朗普（左）赴深圳参加APEC峰会期间，与习近平在麒麟山庄步行前往参加午宴时，欣赏现场演奏的音乐。 （路透社）"></div><p align="center"><em>中国国家主席星期日（12月13日）离京赴美参加G20峰会，中共中央机关报《人民日报》同日刊登谢锋题为《不断推动中美建设性战略稳定关系取得新进展》的署名文章。图为11月19日，美国总统特朗普（左）赴深圳参加APEC峰会期间，与习近平在麒麟山庄步行前往参加午宴时，欣赏现场演奏的音乐。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/cd90aa737cd64599d03425d869edbdd2de712c2a00264bd3b515396bd28970df?w=1200&ssl=1&quality=75" alt="中国国家主席星期日（12月13日）离京赴美参加G20峰会，中共中央机关报《人民日报》同日刊登谢锋题为《不断推动中美建设性战略稳定关系取得新进展》的署名文章。图为11月19日，美国总统特朗普（左）赴深圳参加APEC峰会期间，与习近平在麒麟山庄步行前往参加午宴时，欣赏现场演奏的音乐。 （路透社）"></div><p align="center"><em>中国国家主席星期日（12月13日）离京赴美参加G20峰会，中共中央机关报《人民日报》同日刊登谢锋题为《不断推动中美建设性战略稳定关系取得新进展》的署名文章。图为11月19日，美国总统特朗普（左）赴深圳参加APEC峰会期间，与习近平在麒麟山庄步行前往参加午宴时，欣赏现场演奏的音乐。 （路透社）</em></p>
 
 中国国家主席习近平赴美出席二十国集团（G20）峰会并将与美国总统特朗普会晤之际，中国驻美国大使谢锋在官媒撰文，称习近平年内二度访美，实现中美关系历史性、标志性“大年”的圆满收官。
 
@@ -2950,7 +2944,7 @@ Star Learners总裁林丽美（48岁）受访时说：“我们认为这是个�
 
 他呼吁双方把尊重、公平、对等落到实处，坚持合作是主流，竞争有边界，分歧管得住，和平可预期，巩固中美关系稳定改善势头。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbadcd63bf60f3fc64a8d3f33a505f547099fdd679d7c5749e8a4f4149ec34622&q=75" alt="“习特四会”前中美贸易休兵科技博弈加剧 学者：明年或开打新一轮科技战"></div><p align="center"><em>“习特四会”前中美贸易休兵科技博弈加剧 学者：明年或开打新一轮科技战</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/badcd63bf60f3fc64a8d3f33a505f547099fdd679d7c5749e8a4f4149ec34622?w=1200&ssl=1&quality=75" alt="“习特四会”前中美贸易休兵科技博弈加剧 学者：明年或开打新一轮科技战"></div><p align="center"><em>“习特四会”前中美贸易休兵科技博弈加剧 学者：明年或开打新一轮科技战</em></p>
 
 谢锋也强调台湾问题是中国核心利益中的核心，美方务必慎之又慎，严格按照中美三个联合公报妥善处理。
 
@@ -2976,7 +2970,7 @@ Star Learners总裁林丽美（48岁）受访时说：“我们认为这是个�
 
 不敌巴西名将 王楚钦无缘WTT总决赛男单决赛
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe59134acc4cb91244bab5bdcadc7ab01b3e642646602820f41bc1d53194cc396%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="12月13日在香港举行的2026世界乒乓球职业大联盟（WTT）香港总决赛男单半决赛中，中国选手王楚钦3比4不敌巴西选手雨果·卡尔德拉诺，无缘决赛。 （新华社）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e59134acc4cb91244bab5bdcadc7ab01b3e642646602820f41bc1d53194cc396?w=1200&ssl=1&quality=75" alt="12月13日在香港举行的2026世界乒乓球职业大联盟（WTT）香港总决赛男单半决赛中，中国选手王楚钦3比4不敌巴西选手雨果·卡尔德拉诺，无缘决赛。 （新华社）"></div>
 
 12月13日在香港举行的2026世界乒乓球职业大联盟（WTT）香港总决赛男单半决赛中，中国选手王楚钦3比4不敌巴西选手雨果·卡尔德拉诺，无缘决赛。 （新华社）
 
@@ -2990,11 +2984,11 @@ Star Learners总裁林丽美（48岁）受访时说：“我们认为这是个�
 
 王楚钦曾三次获得WTT总决赛男单冠军。上届总决赛，王楚钦因伤退赛，中国男乒首次无缘决赛，如今中国选手连续两年无缘男单决赛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc1f49a615bc14424724d0f0596a5a215960a698c248c8aabeb3709aa361e8aca&q=75" alt="新华社：中国男乒新老交替阵痛客观存在"></div><p align="center"><em>新华社：中国男乒新老交替阵痛客观存在</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c1f49a615bc14424724d0f0596a5a215960a698c248c8aabeb3709aa361e8aca?w=1200&ssl=1&quality=75" alt="新华社：中国男乒新老交替阵痛客观存在"></div><p align="center"><em>新华社：中国男乒新老交替阵痛客观存在</em></p>
 
 中国国乒主帅遭围堵辱骂 《人民日报》吁斩断饭圈利益链
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F465cf61730c30a2f76b709fbb7c98e0500f5e37518d7f437545b88dd660ec447&q=75" alt="中国国乒主帅遭围堵辱骂 《人民日报》吁斩断饭圈利益链"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/465cf61730c30a2f76b709fbb7c98e0500f5e37518d7f437545b88dd660ec447?w=1200&ssl=1&quality=75" alt="中国国乒主帅遭围堵辱骂 《人民日报》吁斩断饭圈利益链"></div>
 
 南京大屠杀幸存者首次缺席国家公祭仪式 登记在册幸存者剩19人
 
@@ -3024,7 +3018,7 @@ Star Learners总裁林丽美（48岁）受访时说：“我们认为这是个�
 
 中国举行南京大屠杀公祭 刘国中警告日本军国主义死灰复燃
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F496db7cf994154c8c42342ba745f220cbeecef4c22163e067e384b3d5fd06d4c&q=75" alt="中国举行南京大屠杀公祭 刘国中警告日本军国主义死灰复燃"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/496db7cf994154c8c42342ba745f220cbeecef4c22163e067e384b3d5fd06d4c?w=1200&ssl=1&quality=75" alt="中国举行南京大屠杀公祭 刘国中警告日本军国主义死灰复燃"></div>
 
 不敌巴西名将 王楚钦无缘WTT总决赛男单决赛
 
@@ -3038,7 +3032,7 @@ Star Learners总裁林丽美（48岁）受访时说：“我们认为这是个�
 
 *2026-12-13 15:05｜联合早报*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75)
+![](https://i3.wp.com/www.zaobao.com.sg/_web2/assets/social-share.png?w=1200&ssl=1&quality=75)
 
 中国电影市场极度低迷，电影院推出观看电竞比赛、冥想颂钵等业务，力图自救。
 
@@ -3062,7 +3056,7 @@ Star Learners总裁林丽美（48岁）受访时说：“我们认为这是个�
 
 李嘉诚次子李泽楷携金发女伴赴霍启山结婚酒会
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4047377fc261304b9fe353b2309aa2808975d8c93b28bfc0ea0ac80f9cf735ab%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="香港首富李嘉诚的次子李泽楷星期六（12月12日）携一名金发女伴，出席霍英东集团副主席霍启山的结婚酒会。 （互联网）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4047377fc261304b9fe353b2309aa2808975d8c93b28bfc0ea0ac80f9cf735ab?w=1200&ssl=1&quality=75" alt="香港首富李嘉诚的次子李泽楷星期六（12月12日）携一名金发女伴，出席霍英东集团副主席霍启山的结婚酒会。 （互联网）"></div>
 
 香港首富李嘉诚的次子李泽楷星期六（12月12日）携一名金发女伴，出席霍英东集团副主席霍启山的结婚酒会。 （互联网）
 
@@ -3078,11 +3072,11 @@ Star Learners总裁林丽美（48岁）受访时说：“我们认为这是个�
 
 【图集】霍启山大婚 李家超梁振英林郑月娥等人到贺
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1a902a2f0fe9eab23ca392a5f8f283ab1e71d146ed487660d9d204dcd56c3ae1&q=75" alt="【图集】霍启山大婚 李家超梁振英林郑月娥等人到贺"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1a902a2f0fe9eab23ca392a5f8f283ab1e71d146ed487660d9d204dcd56c3ae1?w=1200&ssl=1&quality=75" alt="【图集】霍启山大婚 李家超梁振英林郑月娥等人到贺"></div>
 
 霍启山娜然婚宴细节曝光：新娘华语谢宾客 弟媳孕肚成焦点
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb3ccc46cee0586807bfae1f08f81861e52bc00982553ba2f8c15de3ebab51ad3&q=75" alt="霍启山娜然婚宴细节曝光：新娘华语谢宾客 弟媳孕肚成焦点"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b3ccc46cee0586807bfae1f08f81861e52bc00982553ba2f8c15de3ebab51ad3?w=1200&ssl=1&quality=75" alt="霍启山娜然婚宴细节曝光：新娘华语谢宾客 弟媳孕肚成焦点"></div>
 
 目前尚不清楚这名女子的身份、国籍，以及她与李泽楷的关系。
 
@@ -3106,7 +3100,7 @@ Star Learners总裁林丽美（48岁）受访时说：“我们认为这是个�
 
 徐致远说，尽管与会青年各自立场与路线主张不尽相同，但一致期盼国民党能确立稳定的核心论述，加速党内世代交替、让青年世代拥有更多发言权。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F51fc05915b454d075b6c4439062e0242e96a74be7bba5e385354b06685082782&q=75" alt="新闻人间：国民党火有了，锅呢？"></div><p align="center"><em>新闻人间：国民党火有了，锅呢？</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/51fc05915b454d075b6c4439062e0242e96a74be7bba5e385354b06685082782?w=1200&ssl=1&quality=75" alt="新闻人间：国民党火有了，锅呢？"></div><p align="center"><em>新闻人间：国民党火有了，锅呢？</em></p>
 
 青年团称，台北首场聚会后，12月23日将于桃园举办下一场次，未来也将结合公共议题讲座、模拟立法院及培力营队等多元形式，持续串联全台各地年轻世代，将青年的建言带进党内决策。
 
@@ -3134,11 +3128,11 @@ Star Learners总裁林丽美（48岁）受访时说：“我们认为这是个�
 
 中国媒体：娃哈哈董事长兼总经理许思敏辞职
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F32cec45dfeb4591421519b3d7f3b31b37d7e18c7bd12f559fc1ef2f6597bce50&q=75" alt="中国媒体：娃哈哈董事长兼总经理许思敏辞职"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/32cec45dfeb4591421519b3d7f3b31b37d7e18c7bd12f559fc1ef2f6597bce50?w=1200&ssl=1&quality=75" alt="中国媒体：娃哈哈董事长兼总经理许思敏辞职"></div>
 
 香港高院再驳回宗馥莉上诉申请 维持冻结18亿美元资产
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F35ffe042531fb58be1d050706ef1d3ab6b194ab92965f2e796c80e1119829532&q=75" alt="香港高院再驳回宗馥莉上诉申请 维持冻结18亿美元资产"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/35ffe042531fb58be1d050706ef1d3ab6b194ab92965f2e796c80e1119829532?w=1200&ssl=1&quality=75" alt="香港高院再驳回宗馥莉上诉申请 维持冻结18亿美元资产"></div>
 
 中国举行南京大屠杀公祭 刘国中警告日本军国主义死灰复燃
 
@@ -3152,7 +3146,7 @@ Star Learners总裁林丽美（48岁）受访时说：“我们认为这是个�
 
 *2026-12-13 13:44｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbddb4eb93d31a98472eae145c34ceeb020e571141e45dd309600c53158d50629%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="星期日（12月13日）是中国第13个南京大屠杀死难者国家公祭日。南京大屠杀死难者国家公祭仪式星期日上午在侵华日军南京大屠杀遇难同胞纪念馆举行。 （新华社）"></div><p align="center"><em>星期日（12月13日）是中国第13个南京大屠杀死难者国家公祭日。南京大屠杀死难者国家公祭仪式星期日上午在侵华日军南京大屠杀遇难同胞纪念馆举行。 （新华社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/bddb4eb93d31a98472eae145c34ceeb020e571141e45dd309600c53158d50629?w=1200&ssl=1&quality=75" alt="星期日（12月13日）是中国第13个南京大屠杀死难者国家公祭日。南京大屠杀死难者国家公祭仪式星期日上午在侵华日军南京大屠杀遇难同胞纪念馆举行。 （新华社）"></div><p align="center"><em>星期日（12月13日）是中国第13个南京大屠杀死难者国家公祭日。南京大屠杀死难者国家公祭仪式星期日上午在侵华日军南京大屠杀遇难同胞纪念馆举行。 （新华社）</em></p>
 
 中国举行南京大屠杀死难者国家公祭仪式，中共政治局委员、国务院副总理刘国中在讲话中强调，要坚持正确二战史观，绝不允许日本军国主义死灰复燃，坚决防止和遏制新型军国主义。
 
@@ -3164,13 +3158,13 @@ Star Learners总裁林丽美（48岁）受访时说：“我们认为这是个�
 
 约8000名各界代表出席公祭仪式。刘国中讲话后，89名南京市青少年代表宣读《和平宣言》。中国全国人大常委会副委员长彭清华主持公祭仪式，全国政协副主席周强出席。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4ba5f20b6c9bdf4b3cd94c0b12ca9e32c3fd04216ca39df1f3ddcaddc2e98bbb&q=75" alt="中国举行南京大屠杀公祭不点名警告日本"></div><p align="center"><em>中国举行南京大屠杀公祭不点名警告日本</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4ba5f20b6c9bdf4b3cd94c0b12ca9e32c3fd04216ca39df1f3ddcaddc2e98bbb?w=1200&ssl=1&quality=75" alt="中国举行南京大屠杀公祭不点名警告日本"></div><p align="center"><em>中国举行南京大屠杀公祭不点名警告日本</em></p>
 
 香港特区政府总部星期日早上也举行仪式纪念南京大屠杀89周年。
 
 综合“香港01”、香港无线新闻等报道，出席仪式的包括香港特首李家超、终审法院首席法官张举能、前特首曾荫权、林郑月娥、政务司司长陈国基、财政司司长陈茂波、署理律政司司长张国钧、中联办主任周霁、驻港国安公署署长董经纬、中国外交部驻港特派员公署特派员崔建春等。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1877343afc6445f0cd5f5d261ac5e3c30f789531ccd5fb3b642beafb528a80a4&q=75" alt="香港特区政府总部星期日（12月13日）早上举行仪式纪念南京大屠杀89周年。（取自李家超脸书）"></div><p align="center"><em>香港特区政府总部星期日（12月13日）早上举行仪式纪念南京大屠杀89周年。（取自李家超脸书）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1877343afc6445f0cd5f5d261ac5e3c30f789531ccd5fb3b642beafb528a80a4?w=1200&ssl=1&quality=75" alt="香港特区政府总部星期日（12月13日）早上举行仪式纪念南京大屠杀89周年。（取自李家超脸书）"></div><p align="center"><em>香港特区政府总部星期日（12月13日）早上举行仪式纪念南京大屠杀89周年。（取自李家超脸书）</em></p>
 
 李家超在脸书发文称，昭昭前事，惕惕后人。港府会继续推动爱国主义教育，让香港年轻一代牢记令人悲痛的历史，同时传承同胞在苦难时守望相助的民族精神，珍惜和守护来之不易的和平，为祖国和香港开创更美好的未来。
 
@@ -3186,7 +3180,7 @@ Star Learners总裁林丽美（48岁）受访时说：“我们认为这是个�
 
 *2026-12-13 13:30｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbc06cfd5349d5fd7cbb544e03307cbe88bd6e2458cf5ef9cf6a0fe3836851054%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国国家电网的考试被称为“央企第一考”。图为国家电网的青藏联网工程。 （中新社档案照）"></div><p align="center"><em>中国国家电网的考试被称为“央企第一考”。图为国家电网的青藏联网工程。 （中新社档案照）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/bc06cfd5349d5fd7cbb544e03307cbe88bd6e2458cf5ef9cf6a0fe3836851054?w=1200&ssl=1&quality=75" alt="中国国家电网的考试被称为“央企第一考”。图为国家电网的青藏联网工程。 （中新社档案照）"></div><p align="center"><em>中国国家电网的考试被称为“央企第一考”。图为国家电网的青藏联网工程。 （中新社档案照）</em></p>
 
 对于网传“某教育培训机构题库试题与国家电网招聘考试试题部分重合”，中国国家电网回应称，已报案，并将尽快重新组织电工类考试。
 
@@ -3212,7 +3206,7 @@ Star Learners总裁林丽美（48岁）受访时说：“我们认为这是个�
 
 *2026-12-13 12:37｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fac2e81b96011917ad926bd8c50b743c5318215ac495bbc1b6fc1bd3a35ed35af%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="香港最近接连发生多起大规模网络攻击事件，影响逾百万市民的个人资料。图为12月10日，香港警方直升机在城市天际线前飞行。 （法新社）"></div><p align="center"><em>香港最近接连发生多起大规模网络攻击事件，影响逾百万市民的个人资料。图为12月10日，香港警方直升机在城市天际线前飞行。 （法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ac2e81b96011917ad926bd8c50b743c5318215ac495bbc1b6fc1bd3a35ed35af?w=1200&ssl=1&quality=75" alt="香港最近接连发生多起大规模网络攻击事件，影响逾百万市民的个人资料。图为12月10日，香港警方直升机在城市天际线前飞行。 （法新社）"></div><p align="center"><em>香港最近接连发生多起大规模网络攻击事件，影响逾百万市民的个人资料。图为12月10日，香港警方直升机在城市天际线前飞行。 （法新社）</em></p>
 
 香港近期接连发生机构网络安全事故，特区政府推出人工智能（AI）保安扫描计划，截至星期六（12日）已接获约600家企业申请。港府也要求各政策局和部门建立加密资产清单，为日后过渡至后量子密码学作准备。
 
@@ -3224,41 +3218,13 @@ Star Learners总裁林丽美（48岁）受访时说：“我们认为这是个�
 
 美国国家标准与技术研究院（NIST）解释，后量子密码学（Post-Quantum Cryptography）是旨在抵御未来量子电脑攻击的密码算法，以保护电子信息安全。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe003df13c0496dd6f7706ee8366ce8be0e90ae95697bacedd45888dd363d3dde&q=75" alt="香港遭受前所未有网络攻击 港府推18项措施应对"></div><p align="center"><em>香港遭受前所未有网络攻击 港府推18项措施应对</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e003df13c0496dd6f7706ee8366ce8be0e90ae95697bacedd45888dd363d3dde?w=1200&ssl=1&quality=75" alt="香港遭受前所未有网络攻击 港府推18项措施应对"></div><p align="center"><em>香港遭受前所未有网络攻击 港府推18项措施应对</em></p>
 
 对于未来可能出现的网络攻击，孙东说，港府已要求各政策局和部门，为各自系统建立加密资产清单，盘点目前所用的加密技术依赖关系，并已开始考虑分阶段有序将系统过渡至后量子密码学。创科署将成立的“前沿科技专组”，会将相关问题作为最紧急的议题，推动技术发展。
 
 標籤：香港特区政府、网络安全
 
 > 原文出處：[香港接连发生网安事故 约600企业申请AI保安扫描](https://www.zaobao.com.sg/news/china/story20261213-10147091)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 英语四级考翻译中国传统文化用语 考生大呼吃力
-
-*2026-12-13 12:25｜联合早报*
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75)
-
-英语四级考翻译中国传统文化用语 考生大呼吃力
-
-今年的中国英语四级考试中，出现许多需要翻译的中国传统文化特色用语，令不少考生大呼吃力。
-
-据荆楚网报道，中国大学英语四级考试（CET-4）星期六（12月12日）结束后，“四级翻译”迅速登上社交平台热搜榜。
-
-有考生回忆，今年翻译题涉及多个具浓厚中国本土文化色彩的题目，包括“月老牵红线”、介绍中国算盘等，以及“一方有难，八方支援”。作文题目也涉及“三百六十行，行行出状元”“三个臭皮匠顶个诸葛亮”等俗语。
-
-令人啼笑皆非的是，有考生干脆将“红线”译作“red things”。至于“一方有难，八方支援”，更有人译成“one people in danger, eight people is coming”。
-
-考后有教育博主分享参考译法，指“月老”可译作“Matchmaker”，“三个臭皮匠，顶个诸葛亮”则可用“Two heads are better than one”对应。
-
-中日韩文化部长会议重启无期 三国城市间交流仍持续
-
-香港接连发生网安事故 约600企业申请AI保安扫描
-
-標籤：考试、翻译
-
-> 原文出處：[英语四级考翻译中国传统文化用语 考生大呼吃力](https://www.zaobao.com.sg/news/china/story20261213-10146794)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---

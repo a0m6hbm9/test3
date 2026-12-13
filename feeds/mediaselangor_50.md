@@ -950,7 +950,7 @@ MyDigital ID明年拓至金融电讯领域 遏制网络诈骗
 
 *2026-12-13 07:17｜马新社*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F291ce9e73312cd6c74752b47a5fbdc60.jpg&q=75" alt="联邦沙巴良好关系推动发展 安华：已批准15亿临时拨款"></div><p align="center"><em>联邦沙巴良好关系推动发展 安华：已批准15亿临时拨款</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/291ce9e73312cd6c74752b47a5fbdc60.jpg?w=800&ssl=1&quality=75" alt="联邦沙巴良好关系推动发展 安华：已批准15亿临时拨款"></div><p align="center"><em>联邦沙巴良好关系推动发展 安华：已批准15亿临时拨款</em></p>
 
 （吧巴13日讯）首相拿督斯里安华指出，联邦政府与沙巴州政府保持良好关系及紧密合作，不仅简化行政事务，也带动发展拨款增加及加快落实延误项目。
 
@@ -1444,11 +1444,11 @@ MBSA全体职员承诺与市长 齐心加强服务传递
 
 *2026-12-13 01:46｜Ufairah Tarmidzi*
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/e1d080c997fa8fade06aae530090945d.jpg?w=800&ssl=1&quality=75" alt="雪州圣诞节庆典吸引5000人参与 各族民众齐聚欢庆佳节"></div><p align="center"><em>雪州圣诞节庆典吸引5000人参与 各族民众齐聚欢庆佳节</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe1d080c997fa8fade06aae530090945d.jpg&q=75" alt="雪州圣诞节庆典吸引5000人参与 各族民众齐聚欢庆佳节"></div><p align="center"><em>雪州圣诞节庆典吸引5000人参与 各族民众齐聚欢庆佳节</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/d5417ecd407d2063cd1f023540adda12.jpg?w=800&ssl=1&quality=75" alt="雪州圣诞节庆典吸引5000人参与 各族民众齐聚欢庆佳节"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fd5417ecd407d2063cd1f023540adda12.jpg&q=75" alt="雪州圣诞节庆典吸引5000人参与 各族民众齐聚欢庆佳节"></div>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/1dd53697c0247bd139d11c62a61cdd84.jpg?w=800&ssl=1&quality=75" alt="雪州圣诞节庆典吸引5000人参与 各族民众齐聚欢庆佳节"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F1dd53697c0247bd139d11c62a61cdd84.jpg&q=75" alt="雪州圣诞节庆典吸引5000人参与 各族民众齐聚欢庆佳节"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F9d46d957dead8c30e148e1a7e64a81c3.jpg&q=75" alt="雪州圣诞节庆典吸引5000人参与 各族民众齐聚欢庆佳节"></div>
 
@@ -1630,7 +1630,7 @@ DUKE冼都巴刹休息站暂关闭 厕所及祈祷室提升至明年3月
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F11e58bd68b0cdbb6d27c013872df11c1.jpg&q=75" alt="武吉古布路墓地疑遭侵占 半年埋葬约30外籍遗体"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2Fa4e849300e1dbf3560e02428af742c0a.jpg&q=75" alt="加埔住家凌晨失火 一家五口烧伤"></div><p align="center"><em>加埔住家凌晨失火 一家五口烧伤</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/a4e849300e1dbf3560e02428af742c0a.jpg?w=800&ssl=1&quality=75" alt="加埔住家凌晨失火 一家五口烧伤"></div><p align="center"><em>加埔住家凌晨失火 一家五口烧伤</em></p>
 
 標籤：巴生、中路园、猴子、甘国泰
 

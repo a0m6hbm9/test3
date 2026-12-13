@@ -218,8 +218,6 @@
 
 * 捐款
 
-Back to top
-
 > 原文出處：[联合国官员：叙利亚政治过渡和重建仍面临重大挑战](https://news.un.org/zh/story/2026/12/1143347)｜授權：UN 新聞資料轉載豁免（須註明引自「聯合國網站」）及公眾｜自動轉載整理，如有出入以原文為準
 
 
@@ -470,8 +468,6 @@ Back to top
 
 搜索
 
-Video 3
-
 Play
 
 00:00
@@ -480,15 +476,13 @@ Seek 10 seconds backwards
 
 Seek 10 seconds forward
 
-00:00 / 19:24
+00:00 / 00:00
 
 Mute
 
 Volume control
 
 Press TAB to open volume control Use the arrows to control the volume
-
-Settings
 
 Turn on Picture in picture
 
@@ -501,10 +495,6 @@ Play video
 2026年12月11日 联合国事务
 
 纽约时间零点，北京时间13点，欢迎收看《联合国子午播报》。本期节目您将看到，古特雷斯表示，安理会“瘫痪”导致下一任秘书长人选久拖未决；八十年前的今天，联合国儿童基金会成立；二十美元，在联合国市集能淘到什么礼物？挑战开始！
-
-Video 4
-
-Share
 
 直接通过您的邮箱接收每日更新 点击此处订阅相关主题
 
@@ -776,6 +766,8 @@ United Nations 防止种族灭绝特别顾问查洛卡·贝亚尼向媒体通报
 
 Video 4
 
+Loading
+
 Play
 
 00:00
@@ -893,6 +885,8 @@ Copy debug info
 搜索
 
 Video 3
+
+Loading
 
 Play
 
@@ -1040,6 +1034,8 @@ Copy debug info
 
 * 捐款
 
+Back to top
+
 > 原文出處：[联合国机构警告：南苏丹870万人面临严重粮食不安全](https://news.un.org/zh/story/2026/12/1143339)｜授權：UN 新聞資料轉載豁免（須註明引自「聯合國網站」）及公眾｜自動轉載整理，如有出入以原文為準
 
 
@@ -1111,8 +1107,6 @@ Copy debug info
 * * * *
 
 * 捐款
-
-Back to top
 
 > 原文出處：[联合国水事会议闭幕，呼吁付诸行动而非空谈](https://news.un.org/zh/story/2026/12/1143338)｜授權：UN 新聞資料轉載豁免（須註明引自「聯合國網站」）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1187,8 +1181,6 @@ Back to top
 * * * *
 
 * 捐款
-
-Back to top
 
 > 原文出處：[安理会审议阿富汗问题：妇女权利受限，人道主义需求持续加剧](https://news.un.org/zh/story/2026/12/1143337)｜授權：UN 新聞資料轉載豁免（須註明引自「聯合國網站」）及公眾｜自動轉載整理，如有出入以原文為準
 

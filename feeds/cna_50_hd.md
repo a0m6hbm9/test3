@@ -398,6 +398,42 @@
 
 
 ---
+### 白宮：越南將取消多項美農工產品關稅　預計G20場邊簽協議
+
+*2026-12-14 04:48｜洪培英*
+
+白宮：越南將取消多項美農工產品關稅 預計G20場邊簽協議
+
+（中央社華盛頓13日綜合外電報導）美國貿易代表葛里爾今天宣布，根據一項美國與越南預計在20國集團（G20）峰會場邊簽署的協議，越南將取消對美國多項工業與農產品的關稅。
+
+葛里爾（Jamieson Greer）告訴福斯新聞（Fox News）：「越南對美國工業產品課徵的關稅將全部降至零，對農產品也將幾乎全部降為零關稅。」
+
+他表示，這項協議將為美國創造「一個龐大的新市場」，但並未具體說明華府將做出哪些讓步作為回報。
+
+美國總統川普（Donald Trump）預計明天在佛羅里達州多羅（Doral）主持G20峰會期間簽署這項協議。越南並非G20成員國，但受邀出席本次峰會。（編譯：）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：葛里爾、福斯新聞、美國、越南、川普、20國集團
+
+> 原文出處：[白宮：越南將取消多項美農工產品關稅　預計G20場邊簽協議](https://www.cna.com.tw/news/aopl/202612140005.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 泰晤士報：英國考慮看齊歐盟　大幅提高中國汽車進口關稅
 
 *2026-12-14 04:20*
@@ -637,46 +673,6 @@ G20峰會前夕 澤倫斯基籲盟友勿忽視俄軍攻擊
 標籤：美國、習近平、川普、王毅、中國、G20峰會、20國集團
 
 > 原文出處：[中國官媒：習近平抵達邁阿密　準備出席G20峰會](https://www.cna.com.tw/news/aopl/202612140002.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 「天外奇蹟」真實版　600顆氣球載彩色小屋加州升空
-
-*2026-12-13 23:12｜陳正健*
-
-（中央社洛杉磯12日綜合外電報導）美國加州一棟仿照皮克斯動畫電影「天外奇蹟」打造、由600顆氦氣球懸吊的彩色小屋11日從加州升空，原計畫飛往亞利桑那州，挑戰世界紀錄，但飛行逾8小時後便提前降落。
-
-「時人雜誌」（People）引述Patch.com報導，這棟小巧繽紛的房子漆成綠色、黃色和粉紅色，並以藍色作為裝飾，懸掛在600顆充滿氦氣的鮮豔氣球下方，於11日升空。
-
-根據Patch.com，這次飛行由崔普（Jonathan Trappe）領航，他是美國聯邦航空總署（FAA）認證的氣球飛行員，也是金氏世界紀錄保持人。
-
-這棟房子的FAA註冊編號為N878UP，旨在向皮克斯（Pixar）動畫電影「天外奇蹟」（Up）致敬。崔普試圖飛往亞利桑那州，締造氦氣球最長飛行時間新紀錄。
-
-崔普也與數位創作者艾默斯（Benni Eimers），以及YouTube創作者兼特技表演者卡爾（Michelle Khare）同行。兩人都在社群媒體上記錄這趟獨特旅程。
-
-根據「洛杉磯時報」（Los Angeles Times），這棟房子飛行約82英里（約132公里）後安全降落，未能達成在4個州上空持續飛行24小時的目標。
-
-工作團隊沒有在貼文中解釋這趟飛行為何提前結束，對外界相關詢問則未予回應。（編譯： 陳正健 ）1151213
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：皮克斯、氣球、美國聯邦航空總署、洛杉磯時報、金氏世界紀錄、亞利桑那州、加州
-
-> 原文出處：[「天外奇蹟」真實版　600顆氣球載彩色小屋加州升空](https://www.cna.com.tw/news/aopl/202612130167.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -956,6 +952,46 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 
 
 ---
+### 「天外奇蹟」真實版　600顆氣球載彩色小屋加州升空
+
+*2026-12-13 23:12｜陳正健*
+
+（中央社洛杉磯12日綜合外電報導）美國加州一棟仿照皮克斯動畫電影「天外奇蹟」打造、由600顆氦氣球懸吊的彩色小屋11日從加州升空，原計畫飛往亞利桑那州，挑戰世界紀錄，但飛行逾8小時後便提前降落。
+
+「時人雜誌」（People）引述Patch.com報導，這棟小巧繽紛的房子漆成綠色、黃色和粉紅色，並以藍色作為裝飾，懸掛在600顆充滿氦氣的鮮豔氣球下方，於11日升空。
+
+根據Patch.com，這次飛行由崔普（Jonathan Trappe）領航，他是美國聯邦航空總署（FAA）認證的氣球飛行員，也是金氏世界紀錄保持人。
+
+這棟房子的FAA註冊編號為N878UP，旨在向皮克斯（Pixar）動畫電影「天外奇蹟」（Up）致敬。崔普試圖飛往亞利桑那州，締造氦氣球最長飛行時間新紀錄。
+
+崔普也與數位創作者艾默斯（Benni Eimers），以及YouTube創作者兼特技表演者卡爾（Michelle Khare）同行。兩人都在社群媒體上記錄這趟獨特旅程。
+
+根據「洛杉磯時報」（Los Angeles Times），這棟房子飛行約82英里（約132公里）後安全降落，未能達成在4個州上空持續飛行24小時的目標。
+
+工作團隊沒有在貼文中解釋這趟飛行為何提前結束，對外界相關詢問則未予回應。（編譯： 陳正健 ）1151213
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：皮克斯、氣球、美國聯邦航空總署、洛杉磯時報、金氏世界紀錄、亞利桑那州、加州
+
+> 原文出處：[「天外奇蹟」真實版　600顆氣球載彩色小屋加州升空](https://www.cna.com.tw/news/aopl/202612130167.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### G20峰會前夕　澤倫斯基籲盟友勿忽視俄軍攻擊
 
 *2026-12-13 20:42｜陳正健*
@@ -987,42 +1023,6 @@ Rti中央廣播電台今天在國家兩廳院藝文廣場舉辦「Rti VIPT四語
 標籤：普丁、澤倫斯基、邁阿密、烏克蘭、俄羅斯、俄烏戰爭、20國集團
 
 > 原文出處：[G20峰會前夕　澤倫斯基籲盟友勿忽視俄軍攻擊](https://www.cna.com.tw/news/aopl/202612130155.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 以色列新政府將啟動調查　追究3年前哈瑪斯恐攻維安疏失
-
-*2026-12-13 19:43｜高照芬*
-
-以色列新政府將啟動調查 追究3年前哈瑪斯恐攻維安疏失
-
-（中央社耶路撒冷13日綜合外電報導）以色列總理艾森科特（Gadi Eisenkot）表示，新政府將於明天啟動調查，查明2023年10月7日巴勒斯坦伊斯蘭主義組織哈瑪斯（Hamas）對以色列發動攻擊事件背後的維安疏失。
-
-法新社報導，以色列總理辦公室今天發布聲明指出，艾森科特與最高法院院長艾米特（Isaac Amit）通電話時，告知對方「他有意在明天的內閣會議上，依法批准成立一個國家調查委員會，調查10月7日發生的大屠殺」。
-
-以色列前總理尼坦雅胡（Benjamin Netanyahu）之前長期反對調查此事。（譯者：/核稿：陳正健）1151213
-
-艾森科特接任以色列總理 各國盼中東迎和平新局
-
-以軍夜襲加薩 宣布哈瑪斯武裝部門首腦遭擊斃
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：艾森科特、以色列、哈瑪斯、尼坦雅胡
-
-> 原文出處：[以色列新政府將啟動調查　追究3年前哈瑪斯恐攻維安疏失](https://www.cna.com.tw/news/aopl/202612130150.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

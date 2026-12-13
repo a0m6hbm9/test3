@@ -1,46 +1,38 @@
-### 托卡耶夫总统会见空气化工产品公司副总裁
+### 托卡耶夫总统会见NASA负责人
 
-*2026-12-13 22:15*
+*2026-12-14 00:31*
 
-22:15, 13 12月 2026
+00:31, 14 12月 2026
 
-（哈萨克国际通讯社讯）据总统府新闻局消息，正在对美国进行访问的哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫13日会见美国空气化工产品公司（Air Products）副总裁瓦茨拉夫·哈兰特。
+（哈萨克国际通讯社讯）据总统府新闻局消息，正在对美国进行访问的哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫会见美国国家航空航天局（NASA）局长贾里德·艾萨克曼（Jared Isaacman）。
 
-国家元首回顾，今年6月他在阿斯塔纳与空气化工产品公司首席执行官爱德华多·梅内塞斯举行了富有成果的会晤。会晤期间，双方就一些具有发展前景的合作领域达成了重要协议。
+托卡耶夫总统在会谈中指出，哈萨克斯坦高度重视加强与美国在科学、先进技术和太空探索领域的伙伴关系。
 
-托卡耶夫指出，我国高度重视自然资源的深度开发和高附加值产品的扩大生产。
+托卡耶夫称，哈萨克斯坦加入《阿尔忒弥斯协定》是一项重要且及时的决定。该协定旨在探索月球、火星和其他天体，造福人类。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-13/3787d645-a2cf-491c-a89c-139ff2aa2f8c.webp?w=1200&ssl=1&quality=75" alt="Image 1: Kassym-Jomart Tokayev discusses gas processing and petrochemical project in Atyrau with Air Products Vice President"></div><p align="center"><em>Image 1: Kassym-Jomart Tokayev discusses gas processing and petrochemical project in Atyrau with Air Products Vice President</em></p>
-
-Photo credit: Akorda
-
-总统称，这些目标与美国担任二十国集团（G20）轮值主席国期间的优先事项相一致，例如刺激经济增长、提供能源资源和引入创新。
-
-会议期间，双方重点讨论了在阿特劳州建设天然气加工和石化产业集群的联合项目前景。新的生产基地将使用卡沙甘油田的原材料。
-
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-13/5cc4f1a9-ff89-4f8c-be7d-7fcb800dabe7.webp?w=1200&ssl=1&quality=75" alt="Image 2: Токаев принял вице-президента компании Air Products Вацлава Харанта"></div><p align="center"><em>Image 2: Токаев принял вице-президента компании Air Products Вацлава Харанта</em></p>
-
-Фото: Акорда
-
-国家元首强调了能源部、哈萨克斯坦天然气公司（QazaqGaz）和空气化工产品公司签署的《哈萨克斯坦共和国天然气加工和天然气化学项目合作框架协议》的重要性。
-
-总统称，哈萨克斯坦方面不仅将空气化工产品公司视为技术供应商和投资者，更视其为助力国家工业现代化的战略伙伴。
-
-瓦茨拉夫·哈兰特祝贺托卡耶夫总统出席G20峰会这一重要盛会，并指出这充分体现了哈萨克斯坦领导人和国家的高度威望。
-
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-13/64a1b755-be5d-4e0a-907a-086830129d80.webp?w=1200&ssl=1&quality=75" alt="Image 3: Мемлекет басшысы Air Products компаниясының вице-президенті Вацлав Харантты қабылдады"></div><p align="center"><em>Image 3: Мемлекет басшысы Air Products компаниясының вице-президенті Вацлав Харантты қабылдады</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-13/63613a90-bd64-4a20-8ebf-52761899d197.webp?w=1200&ssl=1&quality=75" alt="Image 1: Мемлекет басшысы NASA жетекшісі Джаред Айзекманмен кездесті"></div><p align="center"><em>Image 1: Мемлекет басшысы NASA жетекшісі Джаред Айзекманмен кездесті</em></p>
 
 Фото: Ақорда
 
-空气化工产品公司副总裁感谢托卡耶夫总统对联合项目实施的支持，并指出双方合作进展顺利，已与相关行业政府机构和哈萨克斯坦天然气公司签署了必要的协议。
+贾里德·艾萨克曼向哈萨克斯坦总统转达了美国总统的热情问候。会晤前，他与唐纳德·特朗普讨论了哈萨克斯坦加入“阿尔忒弥斯”计划相关协议的事宜。
 
-瓦茨拉夫·哈兰特还指出，商界代表密切关注哈萨克斯坦的繁荣发展，尤其是在认真阅读了总统的国情咨文和《国会山报》发表的文章之后。
+> - 我向总统介绍了这一事件的历史意义。我还提醒他，尤里·加加林正是从贵国领土发射升空的。这段著名的太空历史与哈萨克斯坦息息相关。-他说。
 
-美国企业家表示，这些举措清晰地表明，哈萨克斯坦正在打造一个安全合法、秩序井然的国家，这对于希望进入哈萨克斯坦市场的公司而言至关重要。
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-13/6002db38-dcbf-4e40-9c97-214b33cfed30.webp?w=1200&ssl=1&quality=75" alt="Image 2: President Tokayev meets NASA chief as Kazakhstan joins Artemis Accords"></div><p align="center"><em>Image 2: President Tokayev meets NASA chief as Kazakhstan joins Artemis Accords</em></p>
 
-他高度赞赏哈萨克斯坦良好的投资环境以及为企业家提供的可靠保障。
+Photo credit: Akorda
 
-> 原文出處：[托卡耶夫总统会见空气化工产品公司副总裁](https://cn.inform.kz/news/huigonggong-39255db1/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
+NASA负责人深情地回忆起今年夏天访问哈萨克斯坦的经历。当时，一枚载有美国宇航局宇航员的火箭从拜科努尔航天发射场发射升空。他还表示相信，两国在航天领域的合作将进一步加强。
+
+> - 如今，在“阿尔忒弥斯协议”的框架下，我们坚信，未来我们将携手探索月球表面，共同谱写辉煌历史。-他说。
+
+会谈期间，总统和NASA局长确认了双方有意加强在科学研究和技术开发领域的合作。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-13/30bb591b-d323-44b0-9b75-df62f1e3b856.webp?w=1200&ssl=1&quality=75" alt="Image 3: Мемлекет басшысы NASA жетекшісі Джаред Айзекманмен кездесті"></div><p align="center"><em>Image 3: Мемлекет басшысы NASA жетекшісі Джаред Айзекманмен кездесті</em></p>
+
+最后，哈萨克斯坦副总理兼人工智能与数字发展部部长加斯兰·马迪耶夫和NASA局长贾里德·艾萨克交换了《哈萨克斯坦加入阿尔忒弥斯协定》的文件。
+
+> 原文出處：[托卡耶夫总统会见NASA负责人](https://cn.inform.kz/news/huinasaren-4c3ba297/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -90,7 +82,107 @@ Photo credit: Akorda
 
 
 ---
-### 哈萨克斯坦加入阿尔忒弥斯协定国际太空探索计划
+### 托卡耶夫总统会见空气化工产品公司副总裁
+
+*2026-12-13 22:15*
+
+22:15, 13 12月 2026
+
+（哈萨克国际通讯社讯）据总统府新闻局消息，正在对美国进行访问的哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫13日会见美国空气化工产品公司（Air Products）副总裁瓦茨拉夫·哈兰特。
+
+国家元首回顾，今年6月他在阿斯塔纳与空气化工产品公司首席执行官爱德华多·梅内塞斯举行了富有成果的会晤。会晤期间，双方就一些具有发展前景的合作领域达成了重要协议。
+
+托卡耶夫指出，我国高度重视自然资源的深度开发和高附加值产品的扩大生产。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-13/3787d645-a2cf-491c-a89c-139ff2aa2f8c.webp?w=1200&ssl=1&quality=75" alt="Image 1: Kassym-Jomart Tokayev discusses gas processing and petrochemical project in Atyrau with Air Products Vice President"></div><p align="center"><em>Image 1: Kassym-Jomart Tokayev discusses gas processing and petrochemical project in Atyrau with Air Products Vice President</em></p>
+
+Photo credit: Akorda
+
+总统称，这些目标与美国担任二十国集团（G20）轮值主席国期间的优先事项相一致，例如刺激经济增长、提供能源资源和引入创新。
+
+会议期间，双方重点讨论了在阿特劳州建设天然气加工和石化产业集群的联合项目前景。新的生产基地将使用卡沙甘油田的原材料。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-13/5cc4f1a9-ff89-4f8c-be7d-7fcb800dabe7.webp?w=1200&ssl=1&quality=75" alt="Image 2: Токаев принял вице-президента компании Air Products Вацлава Харанта"></div><p align="center"><em>Image 2: Токаев принял вице-президента компании Air Products Вацлава Харанта</em></p>
+
+Фото: Акорда
+
+国家元首强调了能源部、哈萨克斯坦天然气公司（QazaqGaz）和空气化工产品公司签署的《哈萨克斯坦共和国天然气加工和天然气化学项目合作框架协议》的重要性。
+
+总统称，哈萨克斯坦方面不仅将空气化工产品公司视为技术供应商和投资者，更视其为助力国家工业现代化的战略伙伴。
+
+瓦茨拉夫·哈兰特祝贺托卡耶夫总统出席G20峰会这一重要盛会，并指出这充分体现了哈萨克斯坦领导人和国家的高度威望。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-13/64a1b755-be5d-4e0a-907a-086830129d80.webp?w=1200&ssl=1&quality=75" alt="Image 3: Мемлекет басшысы Air Products компаниясының вице-президенті Вацлав Харантты қабылдады"></div><p align="center"><em>Image 3: Мемлекет басшысы Air Products компаниясының вице-президенті Вацлав Харантты қабылдады</em></p>
+
+Фото: Ақорда
+
+空气化工产品公司副总裁感谢托卡耶夫总统对联合项目实施的支持，并指出双方合作进展顺利，已与相关行业政府机构和哈萨克斯坦天然气公司签署了必要的协议。
+
+瓦茨拉夫·哈兰特还指出，商界代表密切关注哈萨克斯坦的繁荣发展，尤其是在认真阅读了总统的国情咨文和《国会山报》发表的文章之后。
+
+美国企业家表示，这些举措清晰地表明，哈萨克斯坦正在打造一个安全合法、秩序井然的国家，这对于希望进入哈萨克斯坦市场的公司而言至关重要。
+
+他高度赞赏哈萨克斯坦良好的投资环境以及为企业家提供的可靠保障。
+
+> 原文出處：[托卡耶夫总统会见空气化工产品公司副总裁](https://cn.inform.kz/news/huigonggong-39255db1/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 哈萨克斯坦总统邀请富兰克林邓普顿投资重要项目
+
+*2026-12-14 01:48*
+
+中文
+
+* 分析
+
+<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 8: 35"></div><p align="center"><em>Image 8: 35</em></p>
+
+01:48, 14 12月 2026
+
+（哈萨克国际通讯社讯）据总统府新闻局消息，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫13日会见富兰克林邓普顿总裁兼首席执行官珍妮·约翰逊。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-13/6e13c9b7-7297-4464-b0e1-6fc05e618ae9.avif?w=1200&ssl=1&quality=75" alt="Image 10: Глава государства принял Главного исполнительного директора компании Franklin Templeton Дженни Джонсон"></div><p align="center"><em>Image 10: Глава государства принял Главного исполнительного директора компании Franklin Templeton Дженни Джонсон</em></p>
+
+Фото: Акорда
+
+会晤期间，托卡耶夫总统称富兰克林邓普顿是哈萨克斯坦在全球资产管理领域的重要合作伙伴之一。
+
+国家元首高度赞赏与该公司建立的良好关系，并确认有意扩大合作范围。
+
+托卡耶夫表示，哈萨克斯坦已启动“全民建设”大型基础设施项目和“数据处理中心谷”项目。
+
+总统呼吁该公司投资这些对哈萨克斯坦具有战略意义的项目。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-13/4b0336a8-e004-43a3-8266-168442d2c1a9.webp?w=1200&ssl=1&quality=75" alt="Image 11: Мемлекет басшысы Franklin Templeton компаниясының бас атқарушы директоры Дженни Джонсонды қабылдады"></div><p align="center"><em>Image 11: Мемлекет басшысы Franklin Templeton компаниясының бас атқарушы директоры Дженни Джонсонды қабылдады</em></p>
+
+Фото: Ақорда
+
+托卡耶夫总统称，扩大哈萨克斯坦进入国际私人资本市场的渠道，以及吸引机构投资者进入国民经济，是与富兰克林邓普顿合作最具前景的领域。
+
+珍妮·约翰逊指出，富兰克林邓普顿与哈萨克斯坦的合作已持续多年。
+
+其中包括与哈萨克斯坦国家银行建立的合作关系，该合作已持续近15年。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-13/068e0406-b47f-48e7-9819-0b6aa4632584.webp?w=1200&ssl=1&quality=75" alt="Image 12: Дженни Джонсон"></div><p align="center"><em>Image 12: Дженни Джонсон</em></p>
+
+富兰克林邓普顿首席执行官强调了利用公司在资产管理方面的国际经验、吸引外资以及在哈萨克斯坦开发投资产品的前景。
+
+珍妮·约翰逊指出，美国政府和唐纳德·特朗普总统高度重视中亚地区，并表示有意进一步扩大在哈萨克斯坦的投资活动。
+
+木合塔尔 哈力木拉 编译
+
+* * * * * * *
+
+<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=1200&ssl=1&quality=75" alt="Image 14: LiveInternet"></div><p align="center"><em>Image 14: LiveInternet</em></p>
+
+© 2026 哈萨克国际通讯社
+
+> 原文出處：[哈萨克斯坦总统邀请富兰克林邓普顿投资重要项目](https://cn.inform.kz/news/zhongyao-2b801809/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 哈萨克斯坦加入《阿尔忒弥斯协定》国际太空探索计划
 
 *2026-12-13 22:41*
 
@@ -110,17 +202,7 @@ Photo credit: Akorda
 
 加入《阿尔忒弥斯协定》为哈萨克斯坦拓展航天领域的国际合作开辟了新的机遇。具体而言：
 
-*参与旨在探索月球和深空的国际研究项目；
-
-*与美国国家航空航天局（NASA）及其他参与该倡议国家的航天机构开展合作；
-
-*研发用于未来月球任务的国产科学仪器、航天器和技术；
-
-*交流先进航天技术领域的科学数据、知识和经验；
-
-*为哈萨克斯坦科学家、工程师和学生在国际科学教育项目框架内创造新的机遇；
-
-*发展哈萨克斯坦企业与世界领先航天公司之间的伙伴关系。
+* 参与旨在探索月球和深空的国际研究项目； * 与美国国家航空航天局（NASA）及其他参与该倡议国家的航天机构开展合作； * 研发用于未来月球任务的国产科学仪器、航天器和技术； * 交流先进航天技术领域的科学数据、知识和经验； * 为哈萨克斯坦科学家、工程师和学生在国际科学教育项目框架内创造新的机遇； * 发展哈萨克斯坦企业与世界领先航天公司之间的伙伴关系。
 
 <div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-13/a6d7000f-315e-4c72-b431-50512c0ddc27.webp?w=1200&ssl=1&quality=75" alt="Image 2: Қазақстан ғарышты зерттеу жөніндегі Artemis Accords халықаралық бастамасына қосылды"></div><p align="center"><em>Image 2: Қазақстан ғарышты зерттеу жөніндегі Artemis Accords халықаралық бастамасына қосылды</em></p>
 
@@ -140,7 +222,7 @@ Photo credit: Akorda
 
 Фото: ҚР Жасанды интеллект және цифрлық даму министрлігі
 
-> 原文出處：[哈萨克斯坦加入阿尔忒弥斯协定国际太空探索计划](https://cn.inform.kz/news/dingguo-cfc48958/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[哈萨克斯坦加入《阿尔忒弥斯协定》国际太空探索计划](https://cn.inform.kz/news/dingguo-cfc48958/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -165,6 +247,8 @@ Photo credit: Akorda
 该帖子指出，两国双边投资额已超过1000亿美元。此外，哈萨克斯坦和美国正在能源、贸易、交通和数字技术领域实施联合项目。
 
 在托卡耶夫总统出席二十国集团峰会前夕，总统府公布一短视频，重点介绍了哈萨克斯坦和美国35年来卓有成效的合作所取得的几项重要成就。
+
+> Presidents @TokayevKZ and @realDonaldTrump are shaping a partnership built on mutual respect&shared interests. 💵 Over $100 billion bilateral investments. 🤝 Joint projects across energy, trade, transport, and digital technologies. Ahead of President Kassym-Jomart Tokayev’s participation in the @g20org Summit, we highlight some of the key achievements of 35 years of productive cooperation between 🇰🇿&🇺🇸 > > — Press Office of the President of Kazakhstan (@aqorda_press) December 13, 2026
 
 > -哈萨克斯坦与美国的关系务实且注重实效。哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫和美国总统唐纳德·特朗普将发展基于相互尊重和共同利益的伙伴关系作为优先事项。哈萨克斯坦是美国的重要合作伙伴。两国正在能源、贸易、交通运输和过境以及数字技术领域开展联合项目。哈萨克斯坦与美国之间的投资总额超过1000亿美元。超过600家美国公司在哈萨克斯坦开展业务，双边贸易额已达约170亿美元。-总统府写道。
 
@@ -213,88 +297,6 @@ ACM 专注于风险投资管理，致力于发展哈萨克斯坦的投资生态�
 其中包括专注于投资国际及区域性风险投资基金、并对科技公司进行直接联合投资的“Alem Ventures”基金，以及专门投资数字资产的“Alem Crypto”基金。
 
 > 原文出處：[哈萨克斯坦和丝路创新枢纽将设立一支规模为5000万美元的风险投资基金](https://cn.inform.kz/news/hejiangyiwei5000de-38f5c1c7/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 韦尔伯·巴拉尔评估哈萨克斯坦在G20框架内的机遇
-
-*2026-12-13 10:41*
-
-中文
-
-* 分析
-
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
-
-10:41, 13 12月 2026
-
-（哈萨克国际通讯社讯）BMJ咨询公司负责人、巴西前外贸局长韦尔伯·巴拉尔（Welber Barral）向哈通社记者表示，哈萨克斯坦参与即将举行的二十国集团（G20）会议具有特殊意义。当前关键的国际议题包括：关键矿产市场监管、减少贸易壁垒，以及促进国际投资与新兴技术领域的发展。
-
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-12/1ed03c3c-cbc6-47cb-a0cc-38ec65ce6c22.avif?w=1200&ssl=1&quality=75" alt="Image 8: Уэлбер Баррал"></div><p align="center"><em>Image 8: Уэлбер Баррал</em></p>
-
-Снимок экрана
-
-专家介绍，即将召开的G20峰会议程中，包含多项与哈萨克斯坦经济利益直接相关的问题。具体而言，鉴于哈萨克斯坦在油气及矿业领域拥有巨大潜力，此次会议的讨论议题将涵盖关键矿产市场相关的国际监管问题。
-
-> - 哈萨克斯坦在石油、天然气和矿产资源领域占据重要地位。从未来投资的角度来看，这些领域正变得愈发具有战略意义。-他说。
-
-巴拉尔指出的另一个重要方向是消除阻碍国际贸易及国家间经济联系发展的壁垒。他认为，探讨降低技术性和监管性限制的可能性对哈萨克斯坦也具有特别重要的意义。
-
-此外，G20议程将高度重视国际投资与新兴经济领域发展之间的相互联系。具体而言，这涉及全球数字基础设施，包括人工智能、数据处理中心以及互联网连接。
-
-巴西前外贸局长指出，哈萨克斯坦的地理位置及其在中亚地区所发挥的关键作用，为该国积极参与相关议题的讨论创造了额外的先决条件。
-
-据此前报道 ，国家元首哈斯穆-卓玛尔特·托卡耶夫将应美国总统唐纳德·特朗普的邀请前往美国，出席二十国集团（G20）峰会。
-
-木合塔尔 哈力木拉 编译
-
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=1200&ssl=1&quality=75" alt="Image 9: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 9: 木合塔尔 哈力木拉</em></p>
-
-* * * * * * *
-
-<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=1200&ssl=1&quality=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
-
-© 2026 哈萨克国际通讯社
-
-> 原文出處：[韦尔伯·巴拉尔评估哈萨克斯坦在G20框架内的机遇](https://cn.inform.kz/news/zaig20deji-ac7abf93/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 托卡耶夫总统飞抵美国 将出席G20峰会
-
-*2026-12-13 06:43*
-
-中文
-
-* 分析
-
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 7: 35"></div><p align="center"><em>Image 7: 35</em></p>
-
-06:43, 13 12月 2026
-
-（哈萨克国际通讯社讯）据总统府新闻局消息，为出席二十国集团（G20）峰会，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫13日飞抵美国。
-
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-13/4d59ae61-36a1-4a3a-a6a8-3fd3fb2119ac.avif?w=1200&ssl=1&quality=75" alt="Image 9: Тоқаев"></div><p align="center"><em>Image 9: Тоқаев</em></p>
-
-Фото: Ақорда
-
-在访问期间，国家元首将在经济增长、能源和创新领域专题会议上发表讲话。
-
-峰会期间，托卡耶夫将与多国国家元首及美国大型企业领导人举行会晤。
-
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-13/733c500f-ff51-4ef4-b243-ac6f0f3b1889.webp?w=1200&ssl=1&quality=75" alt="Image 10: Тоқаевни кутиб олиш маросими"></div><p align="center"><em>Image 10: Тоқаевни кутиб олиш маросими</em></p>
-
-据此前报道 ，国家元首哈斯穆-卓玛尔特·托卡耶夫将应美国总统唐纳德·特朗普的邀请前往美国，出席二十国集团（G20）峰会。
-
-木合塔尔 哈力木拉 编译
-
-* * * * * * *
-
-<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=1200&ssl=1&quality=75" alt="Image 12: LiveInternet"></div><p align="center"><em>Image 12: LiveInternet</em></p>
-
-© 2026 哈萨克国际通讯社
-
-> 原文出處：[托卡耶夫总统飞抵美国 将出席G20峰会](https://cn.inform.kz/news/guo-jiangchug20hui-6d42383a/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -458,6 +460,44 @@ G20峰会能为哈萨克斯坦带来什么？
 
 
 ---
+### 国家元首向塞尔维亚代理总统致慰问电
+
+*2026-12-13 21:26*
+
+中文
+
+* 分析
+
+<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+
+21:26, 13 12月 2026
+
+（哈萨克国际通讯社讯）据总统府新闻局消息，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫13日向塞尔维亚代理总统亚历山大·丘皮奇致慰问电。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-10-26/d9920a4e-c4ce-432a-80e1-66fe05253103.avif?w=1200&ssl=1&quality=75" alt="Image 8: Қол"></div><p align="center"><em>Image 8: Қол</em></p>
+
+فوتو: اقوردا
+
+托卡耶夫总统就巴里奇镇国防工厂发生的爆炸造成重大人员伤亡，向丘皮奇及全体塞尔维亚人民表示慰问。
+
+此外，哈萨克斯坦总统向失去亲人的家庭表示诚挚的慰问，并祝愿伤者早日康复。
+
+据此前 报道 ，12月12日凌晨，塞尔维亚首都贝尔格莱德西南郊区巴里奇镇一家军工厂发生严重连环爆炸，截至12月13日死亡人数已升至13人，另有逾1700人受伤。
+
+木合塔尔 哈力木拉 编译
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=1200&ssl=1&quality=75" alt="Image 9: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 9: 木合塔尔 哈力木拉</em></p>
+
+* * * * * * *
+
+<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=1200&ssl=1&quality=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
+
+© 2026 哈萨克国际通讯社
+
+> 原文出處：[国家元首向塞尔维亚代理总统致慰问电](https://cn.inform.kz/news/guojialiwen-0e3dd208/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 塞尔维亚军工厂爆炸已致13人死亡
 
 *2026-12-13 20:57*
@@ -482,6 +522,8 @@ G20峰会能为哈萨克斯坦带来什么？
 
 木合塔尔 哈力木拉 编译
 
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=1200&ssl=1&quality=75" alt="Image 10: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 10: 木合塔尔 哈力木拉</em></p>
+
 * * * * * * *
 
 <div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=1200&ssl=1&quality=75" alt="Image 11: LiveInternet"></div><p align="center"><em>Image 11: LiveInternet</em></p>
@@ -489,6 +531,206 @@ G20峰会能为哈萨克斯坦带来什么？
 © 2026 哈萨克国际通讯社
 
 > 原文出處：[塞尔维亚军工厂爆炸已致13人死亡](https://cn.inform.kz/news/jungongyi13ren-0959a517/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 哈萨克斯坦与Fortinet公司签署网络安全领域合作备忘录
+
+*2026-12-13 17:38*
+
+17:38, 13 12月 2026
+
+（哈萨克国际通讯社讯）哈萨克斯坦人工智能与数字发展部与美国Fortinet公司签署了旨在发展双边网络安全领域合作的谅解备忘录。
+
+据人工智能与数字发展部消息，该文件旨在为双方在网络安全、基于人工智能的系统以及关键数字基础设施保护等领域的知识交流与潜在合作探讨奠定基础。
+
+哈萨克斯坦人工智能与数字发展部副部长马里克·沃勒扎别科夫（Malik Olzhabekov）与Fortinet公司企业事务副总裁休·P·卡罗尔（Hugh P. Carroll）在迈阿密举行的二十国集团（G20）峰会期间签署了该备忘录。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-13/6f8234b5-80a3-4e10-8053-3318c7e2dd4c.webp?w=1200&ssl=1&quality=75" alt="Image 1: Қазақстан мен Fortinet киберқауіпсіздік саласындағы ынтымақтастық"></div><p align="center"><em>Image 1: Қазақстан мен Fortinet киберқауіпсіздік саласындағы ынтымақтастық</em></p>
+
+Фото: ҚР Жасанды интеллект және цияфрлық даму министрлігі
+
+Fortinet 是网络安全领域的全球领导者，致力于开发将网络技术与安全工具相融合的解决方案。
+
+据了解，该文件旨在促进信息安全领域的知识与经验交流。潜在的合作领域包括：探索新型网络防御解决方案、分享各类方法与最佳实践，以及探讨各类新兴威胁——例如由人工智能广泛应用所引发的威胁。
+
+双方还计划研究保护人工智能环境及数据处理中心基础设施的方法，这些设施对哈萨克斯坦的数字经济、技术创新以及核心公共服务的持续稳定运行具有重要意义。
+
+此外，该备忘录还探讨了网络安全和人工智能领域的研究计划，并研究了支持哈萨克斯坦相关初创企业的机遇。双方计划探讨开展各类培训项目、研讨会、网络演习及事件响应演练的可能性。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-13/7a012022-a5a6-48dc-9a8d-959c2c6bf902.webp?w=1200&ssl=1&quality=75" alt="Image 2: Қазақстан мен Fortinet киберқауіпсіздік саласындағы ынтымақтастық"></div><p align="center"><em>Image 2: Қазақстан мен Fortinet киберқауіпсіздік саласындағы ынтымақтастық</em></p>
+
+Фото: ҚР Жасанды интеллект және цифрлық даму министрлігі
+
+重点关注领域包括保护关键信息与通信基础设施，涵盖工业控制系统及运营技术。其他潜在的合作领域还包括打击网络诈骗、网络钓鱼、针对移动设备的攻击，以及防范社会工程学手段。
+
+值得一提的是，该备忘录不涉及任何财务义务。双方可另行就具体的合作举措与形式进行细化。
+
+> - 在 Fortinet，我们坚信，安全的数字环境是实现经济增长与国家稳定的必要前提。我们致力于支持哈萨克斯坦的数字化转型，通过分享我们在网络安全领域的国际专业经验，增强该国的网络韧性，并协助保护公民和企业所依赖的关键基础设施及数字服务。此次合作体现了双方共同的承诺，即携手为哈萨克斯坦构建一个安全且可持续的数字未来。- Fortinet代表说。
+
+> 原文出處：[哈萨克斯坦与Fortinet公司签署网络安全领域合作备忘录](https://cn.inform.kz/news/yufortinetgongquanzuo-9652a8d4/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### FIFA室内足球排名：哈萨克斯坦队跻身前十
+
+*2026-12-13 11:31*
+
+中文
+
+* 分析
+
+<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 7: 35"></div><p align="center"><em>Image 7: 35</em></p>
+
+11:31, 13 12月 2026
+
+（哈萨克国际通讯社讯）国际足联（FIFA）近日公布最新世界排名。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-09-26/7e5c7881-4737-4492-8a03-c8c0ff013774.webp?w=1200&ssl=1&quality=75" alt="Image 9: Kazakhstan defeats Portugal in last seconds at FIFA Futsal World Cup in Uzbekistan"></div><p align="center"><em>Image 9: Kazakhstan defeats Portugal in last seconds at FIFA Futsal World Cup in Uzbekistan</em></p>
+
+Photo credit: Olympic.kz
+
+根据最新排名，哈萨克斯坦队位居第十位。
+
+巴西、西班牙和葡萄牙位居前三。此外，阿根廷、摩洛哥、伊朗、俄罗斯、法国和乌克兰位居前十。
+
+据悉，哈萨克斯坦队目前在2028年国际足联室内五人制足球世界杯（2028 FIFA Futsal World Cup）欧洲区预选赛取得两胜一负，位居第六组第二位。
+
+木合塔尔 哈力木拉 编译
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=1200&ssl=1&quality=75" alt="Image 10: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 10: 木合塔尔 哈力木拉</em></p>
+
+* * * * * * *
+
+<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=1200&ssl=1&quality=75" alt="Image 11: LiveInternet"></div><p align="center"><em>Image 11: LiveInternet</em></p>
+
+© 2026 哈萨克国际通讯社
+
+> 原文出處：[FIFA室内足球排名：哈萨克斯坦队跻身前十](https://cn.inform.kz/news/fifaqianshi-bcb1c5fa/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 韦尔伯·巴拉尔评估哈萨克斯坦在G20框架内的机遇
+
+*2026-12-13 10:41*
+
+中文
+
+* 分析
+
+<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+
+10:41, 13 12月 2026
+
+（哈萨克国际通讯社讯）BMJ咨询公司负责人、巴西前外贸局长韦尔伯·巴拉尔（Welber Barral）向哈通社记者表示，哈萨克斯坦参与即将举行的二十国集团（G20）会议具有特殊意义。当前关键的国际议题包括：关键矿产市场监管、减少贸易壁垒，以及促进国际投资与新兴技术领域的发展。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-12/1ed03c3c-cbc6-47cb-a0cc-38ec65ce6c22.avif?w=1200&ssl=1&quality=75" alt="Image 8: Уэлбер Баррал"></div><p align="center"><em>Image 8: Уэлбер Баррал</em></p>
+
+Снимок экрана
+
+专家介绍，即将召开的G20峰会议程中，包含多项与哈萨克斯坦经济利益直接相关的问题。具体而言，鉴于哈萨克斯坦在油气及矿业领域拥有巨大潜力，此次会议的讨论议题将涵盖关键矿产市场相关的国际监管问题。
+
+> - 哈萨克斯坦在石油、天然气和矿产资源领域占据重要地位。从未来投资的角度来看，这些领域正变得愈发具有战略意义。-他说。
+
+巴拉尔指出的另一个重要方向是消除阻碍国际贸易及国家间经济联系发展的壁垒。他认为，探讨降低技术性和监管性限制的可能性对哈萨克斯坦也具有特别重要的意义。
+
+此外，G20议程将高度重视国际投资与新兴经济领域发展之间的相互联系。具体而言，这涉及全球数字基础设施，包括人工智能、数据处理中心以及互联网连接。
+
+巴西前外贸局长指出，哈萨克斯坦的地理位置及其在中亚地区所发挥的关键作用，为该国积极参与相关议题的讨论创造了额外的先决条件。
+
+据此前报道 ，国家元首哈斯穆-卓玛尔特·托卡耶夫将应美国总统唐纳德·特朗普的邀请前往美国，出席二十国集团（G20）峰会。
+
+木合塔尔 哈力木拉 编译
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=1200&ssl=1&quality=75" alt="Image 9: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 9: 木合塔尔 哈力木拉</em></p>
+
+* * * * * * *
+
+<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=1200&ssl=1&quality=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
+
+© 2026 哈萨克国际通讯社
+
+> 原文出處：[韦尔伯·巴拉尔评估哈萨克斯坦在G20框架内的机遇](https://cn.inform.kz/news/zaig20deji-ac7abf93/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 冰球世锦赛：哈萨克斯坦青年队获得亚军
+
+*2026-12-13 09:36*
+
+中文
+
+* 分析
+
+<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+
+09:36, 13 12月 2026
+
+（哈萨克国际通讯社讯）在匈牙利布达佩斯举行的2027年国际冰球联合会（IIHF）U20世界青年锦标赛甲级A组（Division I Group A）比赛落下帷幕。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-12/9822a5f6-3fad-44cf-8bb1-eccaee988eeb.avif?w=1200&ssl=1&quality=75" alt="Image 8: Молодежная сборная Казахстана по хоккею завоевала серебро ЧМ в первом дивизионе"></div><p align="center"><em>Image 8: Молодежная сборная Казахстана по хоккею завоевала серебро ЧМ в первом дивизионе</em></p>
+
+Фото: Sports.kz
+
+决赛中，哈萨克斯坦对阵丹麦。
+
+根据比赛结果，哈萨克斯坦队以3:6的比赛不敌对手，最终获得亚军。
+
+据悉，本届赛事一改往年6队单循环的赛制，首次采用分组循环加淘汰赛/保级系列赛的新赛制。共6支队伍，分别为哈萨克斯坦、丹麦、匈牙利、乌克兰、奥地利和斯洛文尼亚。
+
+最终获得冠军的球队将直接升入2028年世青赛顶级组，在保级系列赛中落败的球队将降入甲级B组。
+
+木合塔尔 哈力木拉 编译
+
+* * * * * * *
+
+<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=1200&ssl=1&quality=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
+
+© 2026 哈萨克国际通讯社
+
+> 原文出處：[冰球世锦赛：哈萨克斯坦青年队获得亚军](https://cn.inform.kz/news/niandejun-2ff716fc/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 意大利专家：哈萨克斯坦可在G20框架内充当西方与亚洲之间的桥梁
+
+*2026-12-13 08:33*
+
+中文
+
+* 分析
+
+<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+
+08:33, 13 12月 2026
+
+（哈萨克国际通讯社讯）意大利亚洲研究所（ISIA）秘书长多梅尼科·帕尔米耶里（Domenico Palmieri）表示，美国总统唐纳德·特朗普邀请哈萨克斯坦国家元首哈斯穆-卓玛尔特·托卡耶夫出席即将在迈阿密举行的二十国集团（G20）峰会，这充分印证了哈萨克斯坦在国际舞台上日益增长的作用。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-12/bfdb924e-d735-448d-9a15-22632caa7aca.avif?w=1200&ssl=1&quality=75" alt="Image 8: Доменико Пальмиери"></div><p align="center"><em>Image 8: Доменико Пальмиери</em></p>
+
+Снимок экрана
+
+专家指出，哈萨克斯坦作为原材料、能源和铀的供应国，在全球经济中发挥着重要作用。此外，通过参与G20峰会，哈萨克斯坦不仅能被视为资源合作伙伴，还能被认可为全球议题讨论的积极参与者。
+
+帕尔米耶里指出，哈萨克斯坦可以在塑造人工智能领域的国际议程方面做出贡献。
+
+> - 我认为，哈萨克斯坦完全有能力在即将举行的会议上脱颖而出，成为积极的参与者。据我所知，托卡耶夫总统目前正在制定一项关于人工智能全球治理的提案。-他说。
+
+他还指出，哈萨克斯坦在中亚地区的作用日益增强，并有潜力加强西方与亚洲之间的对话。
+
+意大利学者表示，哈萨克斯坦在中亚地位的提升，使其能够成为连接西方与亚洲的桥梁，从而为促进国际对话与巩固和平做出贡献。
+
+据此前报道 ，国家元首哈斯穆-卓玛尔特·托卡耶夫将应美国总统唐纳德·特朗普的邀请前往美国，出席二十国集团（G20）峰会。
+
+木合塔尔 哈力木拉 编译
+
+* * * * * * *
+
+<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=1200&ssl=1&quality=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
+
+© 2026 哈萨克国际通讯社
+
+> 原文出處：[意大利专家：哈萨克斯坦可在G20框架内充当西方与亚洲之间的桥梁](https://cn.inform.kz/news/yidajiakezaig20dangfangyuzhijiande-4a701255/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -528,9 +770,9 @@ G20峰会能为哈萨克斯坦带来什么？
 
 
 ---
-### 国家元首向塞尔维亚代理总统致慰问电
+### 马尔代夫遭遇百余年首个气旋风暴　进入灾害状态
 
-*2026-12-13 21:26*
+*2026-12-11 22:50*
 
 中文
 
@@ -538,19 +780,23 @@ G20峰会能为哈萨克斯坦带来什么？
 
 <div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
-21:26, 13 12月 2026
+22:50, 11 12月 2026
 
-（哈萨克国际通讯社讯）据总统府新闻局消息，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫13日向塞尔维亚代理总统亚历山大·丘皮奇致慰问电。
+（哈萨克国际通讯社讯）据新华社报道，印度洋岛国马尔代夫11日遭遇近150年来首个气旋风暴。前一天，马尔代夫总统穆罕默德·穆伊兹宣布全国进入灾害状态，下令学校停课、公务员居家办公，旅游部门叫停所有水上旅游项目。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-10-26/d9920a4e-c4ce-432a-80e1-66fe05253103.avif?w=1200&ssl=1&quality=75" alt="Image 8: Қол"></div><p align="center"><em>Image 8: Қол</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-11/12557e60-70d2-4a38-811e-b60d488eea1f.avif?w=1200&ssl=1&quality=75" alt="Image 8: Мальдив аралдарына 150 жылға жуық уақыттан бері алғаш рет жойқын циклон соқты"></div><p align="center"><em>Image 8: Мальдив аралдарына 150 жылға жуық уақыттан бері алғаш рет жойқын циклон соқты</em></p>
 
-فوتو: اقوردا
+Фото: BILD
 
-托卡耶夫总统就巴里奇镇国防工厂发生的爆炸造成重大人员伤亡，向丘皮奇及全体塞尔维亚人民表示慰问。
+马尔代夫气象局说，气旋风暴“卡尼”11日凌晨登陆马尔代夫，带来强风和降雨，风速一度达到每小时128公里。在该国中部，强风掀翻多座建筑的屋顶。法新社以马尔代夫政府官员为消息源报道，这一群岛国家中大约30个岛屿的约5000名居民在“卡尼”登陆前转移至安全地带。
 
-此外，哈萨克斯坦总统向失去亲人的家庭表示诚挚的慰问，并祝愿伤者早日康复。
+穆伊兹10日宣布国家进入灾害状态，该国灾害管理委员会和应急特别工作组已投入工作。马尔代夫政府说，一旦风速超过每小时64公里，连接首都马累与维拉纳国际机场所处岛屿的唯一桥梁将关闭；水上飞机全面停运，居民和游客应留在室内、非必要不出行。
 
-据此前 报道 ，12月12日凌晨，塞尔维亚首都贝尔格莱德西南郊区巴里奇镇一家军工厂发生严重连环爆炸，截至12月13日死亡人数已升至13人，另有逾1700人受伤。
+马累市政部门调拨沙袋以应对强风暴可能引发的洪水，其他岛礁也检查排水系统、加固建筑。马尔代夫官员说，已沿“卡尼”过境路径向多个岛礁发放医疗物资，电信运营商提供免费通话和移动数据流量服务。马尔代夫红新月会发布避险指南，提醒民众储备食品、饮用水及药品。
+
+气象记录显示，自1878年以来，还没有气旋系统直接登陆过境马尔代夫。“卡尼”在厄尔尼诺事件期间形成于印度洋赤道以北海域，海水升温不仅会加速气旋发展，较高气温还使风暴携带更多水汽，形成更强降雨。与此同时，赤道以南的印度洋海域形成热带气旋“贝尔特朗”。尽管两个气旋相距逾1000公里，却会互相作用。
+
+“卡尼”先前影响斯里兰卡，带来强降雨并引发泥石流。斯里兰卡4万余人被迫转移，原定9日和10日举行的全国学校考试被迫取消。
 
 木合塔尔 哈力木拉 编译
 
@@ -560,13 +806,13 @@ G20峰会能为哈萨克斯坦带来什么？
 
 © 2026 哈萨克国际通讯社
 
-> 原文出處：[国家元首向塞尔维亚代理总统致慰问电](https://cn.inform.kz/news/guojialiwen-0e3dd208/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[马尔代夫遭遇百余年首个气旋风暴　进入灾害状态](https://cn.inform.kz/news/niangejin-92e2fe7f/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
-### 意大利专家：哈萨克斯坦可在G20框架内充当西方与亚洲之间的桥梁
+### 塔吉克斯坦一燃料库爆炸致14人受伤
 
-*2026-12-13 08:33*
+*2026-12-10 22:58*
 
 中文
 
@@ -574,25 +820,21 @@ G20峰会能为哈萨克斯坦带来什么？
 
 <div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
-08:33, 13 12月 2026
+22:58, 10 12月 2026
 
-（哈萨克国际通讯社讯）意大利亚洲研究所（ISIA）秘书长多梅尼科·帕尔米耶里（Domenico Palmieri）表示，美国总统唐纳德·特朗普邀请哈萨克斯坦国家元首哈斯穆-卓玛尔特·托卡耶夫出席即将在迈阿密举行的二十国集团（G20）峰会，这充分印证了哈萨克斯坦在国际舞台上日益增长的作用。
+（ 哈萨克国际通讯社讯 ）据哈通社驻杜尚别记者报道，塔吉克斯坦一处燃料库发生爆炸并引发火灾，造成14人受伤。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-12/bfdb924e-d735-448d-9a15-22632caa7aca.avif?w=1200&ssl=1&quality=75" alt="Image 8: Доменико Пальмиери"></div><p align="center"><em>Image 8: Доменико Пальмиери</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-10/b30acbd5-01ec-4949-8ee9-4105df42838d.avif?w=1200&ssl=1&quality=75" alt="Image 8: Тәжікстанда жанар-жағармай қоймасы жарылып, 14 адам ауруханаға жатқызылды"></div><p align="center"><em>Image 8: Тәжікстанда жанар-жағармай қоймасы жарылып, 14 адам ауруханаға жатқызылды</em></p>
 
-Снимок экрана
+Фото: ҚР ТЖМ
 
-专家指出，哈萨克斯坦作为原材料、能源和铀的供应国，在全球经济中发挥着重要作用。此外，通过参与G20峰会，哈萨克斯坦不仅能被视为资源合作伙伴，还能被认可为全球议题讨论的积极参与者。
+据塔吉克斯坦内政部消息，12月10日晚，位于博赫塔尔市的“Aminjon”有限责任公司仓库发生火灾和爆炸。该仓库曾用作液化气运输卡车的停车场。
 
-帕尔米耶里指出，哈萨克斯坦可以在塑造人工智能领域的国际议程方面做出贡献。
+> - 当地时间凌晨1点29分左右接到火警警报。火灾过火面积约300平方米。国家消防总局出动11辆消防车参与灭火。消防员成功保护了附近的居民楼和学生宿舍免受火灾侵袭。-塔吉克斯坦内政部说。
 
-> - 我认为，哈萨克斯坦完全有能力在即将举行的会议上脱颖而出，成为积极的参与者。据我所知，托卡耶夫总统目前正在制定一项关于人工智能全球治理的提案。-他说。
+十名消防员和四名当地居民在灭火过程中不同程度烧伤，目前均已入院治疗。
 
-他还指出，哈萨克斯坦在中亚地区的作用日益增强，并有潜力加强西方与亚洲之间的对话。
-
-意大利学者表示，哈萨克斯坦在中亚地位的提升，使其能够成为连接西方与亚洲的桥梁，从而为促进国际对话与巩固和平做出贡献。
-
-据此前报道 ，国家元首哈斯穆-卓玛尔特·托卡耶夫将应美国总统唐纳德·特朗普的邀请前往美国，出席二十国集团（G20）峰会。
+据悉，此次火灾可能是违反消防安全规定所致，调查已经展开。
 
 木合塔尔 哈力木拉 编译
 
@@ -604,7 +846,83 @@ G20峰会能为哈萨克斯坦带来什么？
 
 © 2026 哈萨克国际通讯社
 
-> 原文出處：[意大利专家：哈萨克斯坦可在G20框架内充当西方与亚洲之间的桥梁](https://cn.inform.kz/news/yidajiakezaig20dangfangyuzhijiande-4a701255/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[塔吉克斯坦一燃料库爆炸致14人受伤](https://cn.inform.kz/news/yi14ren-19af70c8/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 学者：哈萨克斯坦通过参与G20峰会巩固其在全球经济中的地位
+
+*2026-12-12 21:26*
+
+21:26, 12 12月 2026
+
+（哈萨克国际通讯社讯）亚洲研究专家艾哈迈德·阿卜杜·塔拉比克表示，哈萨克斯坦受邀参加将于今年12月12日至15日在迈阿密举行的二十国集团（G20）峰会，这将是一个重要的里程碑——它将提升哈萨克斯坦的国际地位，并重申其作为欧亚地区重要新兴经济体的地位。
+
+专家指出，参与汇聚世界主要发达经济体和发展中经济体的G20平台，不仅是就全球热点问题交换意见，也是哈萨克斯坦就国际经济体系发展提出自身见解的契机。
+
+这为维护那些拥有战略资源，且在全球贸易、能源及跨洲通信领域占据重要地理位置的国家的利益，铺平了道路。
+
+国内的经济改革进一步凸显了这一举措的重要性。哈萨克斯坦一直在系统性地致力于实现经济多元化，减少对原材料出口的依赖，提升投资吸引力，并引进现代技术。
+
+在此方面，哈萨克斯坦确定了七个重点领域，并将其提交给G20领导人：
+
+* 能源安全与提升基础设施韧性； * 水安全及跨界水资源管理； * 关键矿产与加强全球供应链； * 人工智能、数字化转型与新经济； * 人力资本、就业及专业能力发展； * 贸易与全球供应链韧性； * 金融稳定、金融素养与数字支付。
+
+塔拉比克指出，这些领域之间存在着密切的相互联系。具体而言，能源安全影响着全球市场的稳定，而水安全则是一个至关重要的议题，直接关系到整个中亚地区的可持续发展。
+
+此外，关键矿产领域的发展将巩固哈萨克斯坦在全球产业链中的地位，特别是在向高科技产业和“绿色”能源转型的背景下。与此同时，对人工智能和人力资本的重视表明，仅靠自然资源并不能确保竞争力，这也凸显了同步发展科技潜力的必要性。
+
+贸易、金融稳定和数字支付等议题旨在加强该国作为连接亚欧市场的物流枢纽的作用。
+
+国际机遇与经济前景
+
+参与G20峰会有助于哈萨克斯坦拓展外交关系，并与各大经济体及国际金融机构的领导人建立直接对话。据专家分析，这将增强阿斯塔纳在国际组织谈判中的地位，并为其推行“多方位外交政策”提供助力。
+
+从经济角度来看，此次峰会为吸引能源、矿业、高科技和基础设施等领域的新投资铺平了道路。与全球大型企业的直接接触将加速技术转让，促进高附加值产业的发展，并推动国内产品进入新市场。
+
+> - 哈萨克斯坦的战略优势在其有效利用自身地理位置和自然资源来增强其在全球经济中地位的能力方面得到了充分体现。该国丰富的能源和矿产资源、位于中国、俄罗斯和欧洲之间的有利位置以及其运输和物流潜力，为哈萨克斯坦成为保障资源安全和实现国际贸易路线多元化的关键伙伴创造了必要条件。-他说。
+
+专家强调，将水资源、能源及关键矿产相关议题纳入全球议程具有重大意义。
+
+总而言之，二十国集团（G20）峰会对于哈萨克斯坦而言，不仅是一个外交平台，更是推动国家经济利益、扩大战略伙伴圈的有效工具。
+
+> 原文出處：[学者：哈萨克斯坦通过参与G20峰会巩固其在全球经济中的地位](https://cn.inform.kz/news/xuezheyug20huiqizaiquanjingzhongdedi-3eaddcf8/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 专家：哈萨克斯坦出席G20峰会将成为中亚的一个转折点
+
+*2026-12-12 20:40*
+
+20:40, 12 12月 2026
+
+（哈萨克国际通讯社讯）巴西“民主观察”（Monitor da Democracia）研究所及“政治之家”（Casa Política）分析中心主任马尔西奥·科英布拉（Marcio Coimbra）表示，哈萨克斯坦受邀参加将于今年12月在迈阿密举行的G20领导人峰会，这对整个中亚地区而言，既具有象征意义，也具有战略重要性。
+
+专家指出，作为2026年G20峰会的主席国，美国旨在让该集团重新聚焦于其核心使命：协调经济政策、促进增长以及减少监管壁垒。
+
+他指出，哈萨克斯坦能够在国际舞台上展现其作为欧亚地区主要发展中经济体的地位，并为有关全球供应链稳定性的讨论做出贡献。
+
+> - 哈萨克斯坦受邀参加将于今年12月在迈阿密举行的G20领导人峰会，这对贵国乃至整个中亚地区而言，都具有转折性意义。阿斯塔纳方面的参与，不仅具有象征意义，更蕴含着深远的现实意义与战略价值。-他说。
+
+克英布拉指出，在数字化和能源转型的背景下，全球产业既需要碳氢化合物，也需要关键矿产。凭借其雄厚的资源基础，哈萨克斯坦能够成为连接欧亚大陆与全球科技及产业枢纽的纽带。
+
+> - 哈萨克斯坦不仅主张开采原材料，还倡导在国内进行加工、推动技术转让，并确保跨国能源基础设施的实体安全。这些举措旨在保障供应路线的可预测性，使其免受地缘政治压力的影响。-他说。
+
+巴西专家表示，除了传统的能源和贸易领域外，哈萨克斯坦还在应对现代经济两大关键问题——水安全与人工智能——方面发挥着思想引领作用。
+
+> - 哈萨克斯坦约 40% 的水资源源自境外。因此，阿斯塔纳深知，跨界水资源的管理与粮食安全及经济安全息息相关。在G20经济对话框架下，哈萨克斯坦可以就解决水安全问题提出重要建议，特别是在加强国际合作和推广水循环利用技术方面。-他说。
+
+克英布拉还强调，在数字化和人工智能发展领域，哈萨克斯坦也可以与其他国家分享其经验。
+
+> - 贵国约90%的金融交易通过电子方式进行。凭借其完善的电子政务生态系统，哈萨克斯坦可以与其他新兴经济体分享宝贵经验，探讨如何在金融领域的快速数字化转型与消费者保护、网络安全以及金融素养提升之间取得平衡。-他说。
+
+巴西专家指出，哈萨克斯坦参与G20峰会凸显了开展广泛国际对话以克服全球经济挑战的必要性。
+
+> - 通过支持开放贸易、人力资本发展以及务实的国际合作，哈萨克斯坦正确保发展中国家及中亚各国能够参与到构建稳定全球经济的过程中。-他说。
+
+据此前报道 ，国家元首哈斯穆-卓玛尔特·托卡耶夫将应美国总统唐纳德·特朗普的邀请前往美国，出席二十国集团（G20）峰会。
+
+> 原文出處：[专家：哈萨克斯坦出席G20峰会将成为中亚的一个转折点](https://cn.inform.kz/news/jiachug20huijiangchengweizhongdeyigedian-c323b74f/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1258,80 +1576,6 @@ Photo credit: caclimate.fund
 
 
 ---
-### FIFA室内足球排名：哈萨克斯坦队跻身前十
-
-*2026-12-13 11:31*
-
-中文
-
-* 分析
-
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 7: 35"></div><p align="center"><em>Image 7: 35</em></p>
-
-11:31, 13 12月 2026
-
-（哈萨克国际通讯社讯）国际足联（FIFA）近日公布最新世界排名。
-
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-09-26/7e5c7881-4737-4492-8a03-c8c0ff013774.webp?w=1200&ssl=1&quality=75" alt="Image 9: Kazakhstan defeats Portugal in last seconds at FIFA Futsal World Cup in Uzbekistan"></div><p align="center"><em>Image 9: Kazakhstan defeats Portugal in last seconds at FIFA Futsal World Cup in Uzbekistan</em></p>
-
-Photo credit: Olympic.kz
-
-根据最新排名，哈萨克斯坦队位居第十位。
-
-巴西、西班牙和葡萄牙位居前三。此外，阿根廷、摩洛哥、伊朗、俄罗斯、法国和乌克兰位居前十。
-
-据悉，哈萨克斯坦队目前在2028年国际足联室内五人制足球世界杯（2028 FIFA Futsal World Cup）欧洲区预选赛取得两胜一负，位居第六组第二位。
-
-木合塔尔 哈力木拉 编译
-
-* * * * * * *
-
-<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=1200&ssl=1&quality=75" alt="Image 11: LiveInternet"></div><p align="center"><em>Image 11: LiveInternet</em></p>
-
-© 2026 哈萨克国际通讯社
-
-> 原文出處：[FIFA室内足球排名：哈萨克斯坦队跻身前十](https://cn.inform.kz/news/fifaqianshi-bcb1c5fa/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 冰球世锦赛：哈萨克斯坦青年队获得亚军
-
-*2026-12-13 09:36*
-
-中文
-
-* 分析
-
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
-
-09:36, 13 12月 2026
-
-（哈萨克国际通讯社讯）在匈牙利布达佩斯举行的2027年国际冰球联合会（IIHF）U20世界青年锦标赛甲级A组（Division I Group A）比赛落下帷幕。
-
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-12/9822a5f6-3fad-44cf-8bb1-eccaee988eeb.avif?w=1200&ssl=1&quality=75" alt="Image 8: Молодежная сборная Казахстана по хоккею завоевала серебро ЧМ в первом дивизионе"></div><p align="center"><em>Image 8: Молодежная сборная Казахстана по хоккею завоевала серебро ЧМ в первом дивизионе</em></p>
-
-Фото: Sports.kz
-
-决赛中，哈萨克斯坦对阵丹麦。
-
-根据比赛结果，哈萨克斯坦队以3:6的比赛不敌对手，最终获得亚军。
-
-据悉，本届赛事一改往年6队单循环的赛制，首次采用分组循环加淘汰赛/保级系列赛的新赛制。共6支队伍，分别为哈萨克斯坦、丹麦、匈牙利、乌克兰、奥地利和斯洛文尼亚。
-
-最终获得冠军的球队将直接升入2028年世青赛顶级组，在保级系列赛中落败的球队将降入甲级B组。
-
-木合塔尔 哈力木拉 编译
-
-* * * * * * *
-
-<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=1200&ssl=1&quality=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
-
-© 2026 哈萨克国际通讯社
-
-> 原文出處：[冰球世锦赛：哈萨克斯坦青年队获得亚军](https://cn.inform.kz/news/niandejun-2ff716fc/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 体育摄影师：我很荣幸能见证奥运冠军的历史性时刻
 
 *2026-12-12 15:55*
@@ -1396,39 +1640,43 @@ Photo credit: Olympic.kz
 
 
 ---
-### 国家元首致电普京 积极评价俄总统年度“直播连线”重要表态
+### 哈萨克斯坦与俄罗斯签署航天合作新协议 将携手开展月球与深空探测研究
 
-*2026-12-11 11:32*
+*2026-12-10 15:22*
 
 中文
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 7: 35"></div><p align="center"><em>Image 7: 35</em></p>
+<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
-11:32, 11 12月 2026
+15:22, 10 12月 2026
 
-（哈萨克国际通讯社讯）据哈萨克斯坦总统府新闻局官方社交平台X账号消息，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫近日向俄罗斯总统弗拉基米尔·普京致电，对俄方领导人在年度“直播连线”中所阐述的一系列重要观点给予积极评价。
+（哈萨克国际通讯社讯）哈萨克斯坦与俄罗斯计划围绕月球及深空探测开展联合科学研究，并共同推动航天技术发展。双方在阿斯塔纳举行的独联体成员国政府间航天理事会会议期间签署了相关谅解备忘录。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-11/a211672b-c6ac-4a50-8efd-01269bc4bd0b.avif?w=1200&ssl=1&quality=75" alt="Image 9: Тоқаев ва Путин"></div><p align="center"><em>Image 9: Тоқаев ва Путин</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-10/08930a6e-ff7f-495d-824c-868139e93274.avif?w=1200&ssl=1&quality=75" alt="Image 8: Kazakhstan, Russia agree to cooperate on lunar and deep space exploration"></div><p align="center"><em>Image 8: Kazakhstan, Russia agree to cooperate on lunar and deep space exploration</em></p>
 
-Фото: Ақорда
+Photo credit: Kazakh Ministry of Artificial Intelligence and Digital Development
 
-托卡耶夫表示，俄罗斯总统此次成功发表讲话，对于外界理解俄方在当前国际局势最紧迫问题上的立场具有重要意义，因此也引起了国际社会的特别关注。
+哈萨克斯坦副总理兼人工智能和数字发展部长扎苏兰·马迪耶夫（Жаслан Мәдиев）与俄罗斯国家航天集团总裁德米特里·巴卡诺夫（Дмитрий Баканов）共同签署了该文件。
 
-据塔斯社报道，俄罗斯总统普京日前举行的“年度盘点”大型记者会暨“直播连线”活动共持续了3小时57分钟。期间，俄总统从超过250万条民众提问和留言中回答了88个问题。
+备忘录旨在进一步巩固哈萨克斯坦与俄罗斯在航天领域的战略伙伴关系，推动联合科学研究和先进航天技术发展，并拓展双方在月球及深空探测项目框架下的合作空间。
 
-达娜 努尔巴克提 编译
+据哈萨克斯坦人工智能和数字发展部消息，双方确定的主要合作方向包括开展航天设备及技术领域的基础研究和应用研究，以及培养科研人才和提升专业人员的技术水平。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 10: 达娜 努尔巴克提"></div><p align="center"><em>Image 10: 达娜 努尔巴克提</em></p>
+对于哈萨克斯坦而言，此类合作将为发展本国科学研究、航天仪器设备制造以及培养高素质专业人才创造更多机遇。同时，提升本国在月球及深空探测领域的自主科研与技术能力，也将成为未来发展的重要优先方向之一。
+
+此次备忘录的签署，将为双方实施新的联合科技项目奠定基础，并进一步深化哈萨克斯坦与俄罗斯在太空探索及和平利用外层空间领域的合作。
+
+木合塔尔 木拉提 编译
 
 * * * * * * *
 
-<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=1200&ssl=1&quality=75" alt="Image 11: LiveInternet"></div><p align="center"><em>Image 11: LiveInternet</em></p>
+<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=1200&ssl=1&quality=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
 
 © 2026 哈萨克国际通讯社
 
-> 原文出處：[国家元首致电普京 积极评价俄总统年度“直播连线”重要表态](https://cn.inform.kz/news/guojia-nianzhongyao-9d09175d/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[哈萨克斯坦与俄罗斯签署航天合作新协议 将携手开展月球与深空探测研究](https://cn.inform.kz/news/yutianzuo-jiangkaiyueyu-0d9d42c8/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1474,6 +1722,38 @@ Photo credit: Olympic.kz
 
 
 ---
+### 库鲁尔泰主席阿伊别克·达德拜会见越南国会主席陈青敏
+
+*2026-12-09 08:58*
+
+08:58, 09 12月 2026
+
+（哈萨克国际通讯社讯）据哈萨克斯坦库鲁尔泰新闻处消息，哈萨克斯坦库鲁尔泰主席阿伊别克·达德拜8日在阿斯塔纳会见来访的越南国会主席陈青敏，向越方介绍了数字平台“AI-Quryltai”的推广应用情况，并透露借助该平台已起草出首部试点法律草案。此次会见是越南代表团对哈萨克斯坦进行正式访问期间的首项重要日程。
+
+会谈中，双方重点围绕进一步深化两国立法机构间合作以及全面落实两国高层达成的重要共识进行了深入交流。
+
+阿伊别克·达德拜在会谈中表示，国家元首哈斯穆-卓玛尔特·托卡耶夫高度重视发展同越南的关系，两国领导人之间建立了高度互信、内容丰富的对话机制。作为立法机构代表，双方的主要任务是全力推动高层共识高效落地。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-08/1acbe0a9-5a06-4307-940d-a075e18f7164.webp?w=1200&ssl=1&quality=75" alt="Image 1: Айбек Дәдебай"></div><p align="center"><em>Image 1: Айбек Дәдебай</em></p>
+
+Фото: пресс-служба Курултая
+
+达德拜向越南同行详细介绍了在托卡耶夫总统倡议下哈萨克斯坦正在推进的各项重大改革，特别是新宪法的通过以及向一院制库鲁尔泰的转型进程。
+
+双方还重点探讨了哈萨克斯坦在国家元首宣布的“数字化和人工智能年”框架下取得的一系列成果。达德拜介绍了库鲁尔泰在该领域的创新实践，重点推介了“AI-Quryltai”数字平台，并指出借助该人工智能平台已完成首部试点法律草案的起草工作。
+
+陈青敏高度评价哈萨克斯坦实施的体制机制改革，赞赏哈萨克斯坦在经济发展、金融机构建设以及数字化转型方面取得的显著成就。他表示，越方愿与哈方加强在人工智能、经济社会政策、环境保护以及“绿色”能源等领域的立法经验交流。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-08/7338500a-5445-4994-b639-ecce75e20040.webp?w=1200&ssl=1&quality=75" alt="Image 2: Чан Тхань Ман"></div><p align="center"><em>Image 2: Чан Тхань Ман</em></p>
+
+会谈期间，双方一致同意进一步密切两国议会专门委员会和友好小组之间的直接往来，同时拓展政党层面的交流合作。此外，双方还表示将继续加强在各国议会联盟（IPU）和东盟各国议会间大会（AIPA）等多边框架内的协作与相互支持。
+
+目前，越南国会主席对哈萨克斯坦的正式访问仍在继续。访问期间，越南代表团还将参观国际人工智能中心“Alem.ai”、阿斯塔纳国际科技创新园（Astana Hub）、阿斯塔纳国际金融中心（AIFC）等首都重点机构与项目。
+
+> 原文出處：[库鲁尔泰主席阿伊别克·达德拜会见越南国会主席陈青敏](https://cn.inform.kz/news/zhuhuiguohuizhu-f89d37d0/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 英国《i报》将阿克套推介为夏日度假优选目的地
 
 *2026-12-11 21:58*
@@ -1505,6 +1785,120 @@ Photo credit: Olympic.kz
 据悉，《i报》（The i Paper）创刊于2010年，是英国全国性日报，报道内容涵盖国际和国内新闻、政治、经济、文化、旅游及生活方式等领域。该报月均数字读者规模约为710万人。
 
 > 原文出處：[英国《i报》将阿克套推介为夏日度假优选目的地](https://cn.inform.kz/news/guoijiangweiridedi-298db8e4/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 阿拉湖与巴尔喀什湖接待游客230万人次 哈萨克斯坦国内游持续升温
+
+*2026-12-09 09:36*
+
+中文
+
+* 分析
+
+<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+
+09:36, 09 12月 2026
+
+（哈萨克国际通讯社讯）据哈萨克斯坦旅游和体育部消息，2026年哈萨克斯坦共完成15个旅游基础设施建设项目，总投资额达195亿坚戈。相关建设重点围绕海滩环境美化、通往自然景区公路修建、住宿客房规模扩容以及水上安全保障升级等方向推进。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-08/b1b43ef6-a767-4d79-bbc0-214d66445e73.webp?w=1200&ssl=1&quality=75" alt="Image 8: алаколь"></div><p align="center"><em>Image 8: алаколь</em></p>
+
+Фото: Айгерим Коппаева /Kazinform
+
+据该部统计，各地旅游数据充分反映出民众对国内旅游的兴趣持续升温。
+
+在杰特苏州，阿拉湖和巴尔喀什湖沿岸共接待游客230万人次，同比增长28%。其中，阿拉湖景区有偿服务总额增长近一倍，达到140亿坚戈。
+
+在阿拉木图州，卡普恰盖水库沿岸共接待度假游客200万人次；库纳耶夫市完成两处总面积超7.5公顷的海滩美化升级工程。
+
+在巴尔喀什地区，6个总投资达54亿坚戈的新建旅游设施正式投用，当地机场改扩建工程顺利竣工，并开通了政府补贴航线及增开客运列车。
+
+在阿拉木图市，依托民间社会资本新建成35家酒店，新增客房1473间。曼吉斯套州顺利落地3个总投资5.1亿坚戈的旅游项目，包括博兹吉拉峡谷综合服务中心和日之格勒甘洼地观景台。
+
+在休钦斯克—布拉拜度假区，当地新建了8处观景台和45个野餐休闲区，铺设10公里自行车道，并在布拉拜湖正式投入运营电动观光游船。
+
+此外，通往卡因迪湖、“游牧者之城”以及拉赫曼温泉的新建公路也已顺利建成通车。
+
+在阿拉湖、巴尔喀什湖和布赫塔尔马水库沿岸，有关部门新建了多座水上救援站，配备30座瞭望塔和7座码头栈桥，并安装了115台搭载人工智能技术的监控摄像头。同时，阿拉湖沿岸已有150多家度假基地接入高速互联网。
+
+目前，旅游和体育部正联合各地方政府持续推进各度假区建设，重点实施巴尔喀什—托兰加雷克输水管道铺设、阿拉湖沿岸电力保障及护岸加固等大型市政工程。
+
+达娜 努尔巴克提 编译
+
+* * * * * * *
+
+<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=1200&ssl=1&quality=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
+
+© 2026 哈萨克国际通讯社
+
+> 原文出處：[阿拉湖与巴尔喀什湖接待游客230万人次 哈萨克斯坦国内游持续升温](https://cn.inform.kz/news/yu230ren-guo-4f89fa4f/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 哈萨克斯坦还计划在哪些城市建设轻轨？
+
+*2026-12-11 20:14*
+
+20:14, 11 12月 2026
+
+（ 哈萨克国际通讯社讯 ）哈萨克斯坦计划进一步发展轻轨交通（LRT）和快速公交系统（BRT），扩大相关线路网络，并新建一批乘客换乘枢纽。
+
+相关项目已纳入经政府决议批准的《哈萨克斯坦国土空间组织总体规划纲要》基本条款。文件列出了阿拉木图、阿斯塔纳、奇姆肯特和阿克托别四座城市正在实施的项目，以及未来交通基础设施的发展方向。
+
+阿拉木图：快速公交、地铁与首条轻轨线路
+
+目前，阿拉木图“奥尔毕塔”住宅区至杰勒托克桑街之间的快速公交一期工程已建成，全长8.7公里的线路正式投入运营。连接东部客运站、全长11.6公里的二期工程，以及快速公交车辆段目前正在建设中。
+
+规划建议，到2030年前新建12个乘客换乘服务站，方便来自周边郊区居民点的乘客进入阿拉木图后换乘城市公共交通。
+
+下一步，阿拉木图计划完成地铁1号线从“拉伊穆别克”站至3号站的建设。双向线路总长约20.5公里。
+
+另一项重点工程是建设全长32.5公里的首条轻轨线路。根据规划，该线路将覆盖市中心，并向城市北部和西部延伸，未来还预留了再延长22公里的空间。
+
+总体而言，为提高公共交通出行效率，阿拉木图拟统筹发展LRT和BRT网络，并为大容量和超大容量公交车、无轨电车设置专用车道。通过各类交通系统的衔接，进一步加强城市偏远片区之间的公共交通联系。
+
+阿斯塔纳：轻轨线路将延伸至阔什市
+
+2026年5月16日，阿斯塔纳轻轨系统（Astana LRT）正式投入运营。该系统包括18座车站和一座现代化车辆段，每列列车可搭载600多名乘客。
+
+目前，轻轨二期工程正在建设中。新线路建成后，将把首都与阔什市直接连接起来。
+
+在城市群发展方面，总体规划纲要特别重视市郊铁路交通。文件指出，市郊铁路是连接中心城市与周边毗邻居民点的重要交通方式。
+
+奇姆肯特：城郊快速公交与两条轻轨线路
+
+规划建议，到2030年前在奇姆肯特城市群建设快速公交网络。线路将以规划中的“奇姆肯特”客运站为起点，沿四个方向连接城市群中心与周边县市的居民点。
+
+具体包括开通往返卡兹古尔特与萨热阿尕什、赛拉姆与卡拉姆热特、阿克苏肯特与卡拉布拉克，以及兰干方向的快速公交线路。
+
+此外，规划建议到2040年前在奇姆肯特建设两条轻轨线路。
+
+第一条线路从机场附近规划中的客运站出发，途经铁穆尔兰公路、热斯库洛夫街和丝绸之路大街，延伸至通往塔拉兹方向的客运站。
+
+第二条线路计划连接新建火车站与通往塔什干方向的规划客运站，沿拜德别克毕街、库纳耶夫大街和共和国大街敷设。
+
+与此同时，奇姆肯特还计划在机场、新建火车站及市内各客运站周边建设乘客换乘枢纽，并配套修建新的立交桥和人行通道。
+
+阿克托别：115公里快速公交及设18座车站的轻轨线路
+
+在阿克托别城市群，规划建议到2030年前先建设两条快速公交线路，后续再逐步升级为轻轨系统。两条线路总长115公里。其中，第一条长56公里，连接别斯塔玛克、阿克托别和库莱勒；第二条长59公里，沿“马尔詹布拉克—阿克托别—沃勒克”方向运行。
+
+为方便乘客换乘，规划拟在城市群主要交通干线上新建四个综合换乘枢纽，分别设在别斯塔玛克、沃勒克、马尔詹布拉克和库莱勒居民点附近。
+
+此外，根据哈萨克斯坦政府2024年6月12日第461号决议批准的阿克托别市总体规划，当地还将建设一条轻轨线路。
+
+该线路起点设在城市西部的库拉莎塞住宅区，依次途经叶德盖巴特尔大街、阿丽娅·莫勒达古洛娃大街、凯恩斯·诺金大街、库纳耶夫街、巴巴詹诺夫街和包尔詹·莫穆舍吾勒大街，随后穿过劳安住宅区，接入M-32公路，并越过阿克托别北环路交叉口继续延伸。
+
+全线计划设置18座车站，平均站间距约为1.5至2公里。双向线路总长101公里。轻轨车辆段拟建在别克库勒·巴巴住宅区附近，具体位于M-32与Р-50公路交叉口东南侧。
+
+除LRT和BRT线路外，阿克托别还计划发展综合换乘枢纽、完善城市道路网，并新建一批立交桥和快速干道。
+
+根据规划文件，上述项目旨在缩短居民通勤时间，提高出行安全性和舒适度，并推动公共交通成为私家车出行的替代选择。
+
+据悉，《哈萨克斯坦国土空间组织总体规划纲要》分三个阶段实施：中期阶段至2030年，规划计算期至2040年，远景预测期至2050年。文件预测，到2050年，哈萨克斯坦全国人口有望达到2770万人。
+
+> 原文出處：[哈萨克斯坦还计划在哪些城市建设轻轨？](https://cn.inform.kz/news/haizaixie-5a4af37f/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1628,8 +2022,6 @@ Photo credit: Olympic.kz
 
 叶尔兰 马赞 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-25/b28503d3-9817-47e7-9150-50b5187cdfc0.webp?w=1200&ssl=1&quality=75" alt="Image 9: 叶尔兰 马赞"></div><p align="center"><em>Image 9: 叶尔兰 马赞</em></p>
-
 * * * * * * *
 
 <div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=1200&ssl=1&quality=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
@@ -1637,6 +2029,40 @@ Photo credit: Olympic.kz
 © 2026 哈萨克国际通讯社
 
 > 原文出處：[卡拉干达—阿斯塔纳公路345辆汽车滞留，交通已开始分批恢复](https://cn.inform.kz/news/gong345yikaifen-8d3afeee/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 聚焦投资合作与合规经营 哈中企业交流研讨会在阿拉木图举行
+
+*2026-12-11 10:43*
+
+10:43, 11 12月 2026
+
+（哈萨克国际通讯社讯）12月10日，一场旨在深化哈中经贸与投资合作、帮助中国企业了解哈萨克斯坦法律法规及投资政策的专题研讨会在阿拉木图市举行。
+
+此次研讨会由“友谊之桥”国际企业家联盟在阿拉木图州政府支持下举办。中国驻阿拉木图总领事馆副总领事吕毅、阿拉木图州州长办公厅副主任艾巴尔·塔尔哈特吾勒（Айбар Талғатұлы）出席活动并致辞。政府部门代表、行业专家、法律及税务顾问、投资者和企业代表参加了研讨会。
+
+与会企业主要为已在哈萨克斯坦开展经营活动，以及有意在哈萨克斯坦实施新投资项目的中国企业。
+
+研讨会围绕企业合规经营、投资风险防范及政府扶持政策等议题展开，旨在帮助外国投资者准确了解哈萨克斯坦现行法律法规，加强政府部门与企业之间的沟通，为双边投资合作创造更加有利的条件。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-11/1a985e6e-d685-4e6b-935a-7d47cee0bfe5.webp?w=1200&ssl=1&quality=75" alt="Image 1: Алматыда Қазақстан мен Қытай арасындағы инвестициялық және іскерлік ынтымақтастықты нығайтуға арналған семинар өтті"></div><p align="center"><em>Image 1: Алматыда Қазақстан мен Қытай арасындағы инвестициялық және іскерлік ынтымақтастықты нығайтуға арналған семинар өтті</em></p>
+
+Фото: Kazinform
+
+活动期间，阿拉木图州国家收入局代表就外国投资者税务登记、税收政策、海关手续、关税及外汇业务等问题进行了说明。阿拉木图州警察局移民事务部门代表则介绍了签证办理、移民管理及外国公民合法居留等相关规定。
+
+针对外国企业普遍关注的用工问题，阿拉木图州就业协调与社会事务局副局长叶尔詹·迪尔丹吾勒·拜科尼斯（Ержан Ділданұлы Байқоныс）详细介绍了外国劳动力引进政策、配额管理、工作许可申请及延期手续，以及雇主应履行的法律义务。
+
+此外，劳动监察部门和税务顾问行业组织代表还就劳动安全保障及《税法典》中的新规定进行了说明。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-11/8f352691-7b61-47da-9276-327e92e6b288.webp?w=1200&ssl=1&quality=75" alt="Image 2: Алматыда Қазақстан мен Қытай арасындағы инвестициялық және іскерлік ынтымақтастықты нығайтуға арналған семинар өтті"></div><p align="center"><em>Image 2: Алматыда Қазақстан мен Қытай арасындағы инвестициялық және іскерлік ынтымақтастықты нығайтуға арналған семинар өтті</em></p>
+
+投资合作与企业扶持也是此次研讨会的重要议题。与会人员围绕阿拉木图州投资潜力、区域经济发展机遇、政府扶持政策及投资项目服务保障机制等展开交流，并就外国企业在哈萨克斯坦市场的发展机会和潜在经营风险进行了讨论。
+
+此次研讨会为中国企业直接了解哈萨克斯坦法律法规及投资政策搭建了交流平台，有助于企业防范经营风险、合理规划投资活动，同时为深化哈中经贸合作、推动投资项目落地和促进区域经济发展创造有利条件。
+
+> 原文出處：[聚焦投资合作与合规经营 哈中企业交流研讨会在阿拉木图举行](https://cn.inform.kz/news/zuoyujing-zhongyehuizaixing-9c075f1e/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1683,156 +2109,6 @@ Photo credit: Olympic.kz
 © 2026 哈萨克国际通讯社
 
 > 原文出處：[欧亚经济联盟批准农业产业领域联合项目融资规则](https://cn.inform.kz/news/jingyeye-74c5f3cf/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 专访丨阿克尔克·阿斯勒别科娃：译员的专业境界是让交流双方感受不到自己的存在
-
-*2026-12-07 07:57*
-
-掌握汉语、英语、哈萨克语和俄语的青年语言学者、专业译员阿克尔克·阿斯勒别科娃（Ақерке Асылбекова），正是选择这一职业的年轻人之一。曾就读于中国知名高校的她，如今活跃于国际论坛和商务会晤，为推动哈中经贸关系发展贡献着自己的力量。
-
-在多种语言之间自如切换，将发言者的思想准确、自然地传递给听众，是她的专业特长之一。
-
-在接受哈通社记者专访时，阿克尔克·阿斯勒别科娃分享了影响其职业选择的家庭价值观、海外求学经历、同声传译的专业技巧，以及对人工智能时代译员角色和报效祖国等问题的思考。
-
-哈通社记者： 阿克尔克，您是如何进入翻译行业的？是什么促使您选择了这一职业？
-
-阿克尔克·阿斯勒别科娃： 本科阶段，我以优异成绩毕业于复旦大学，所学专业为汉语与商务。获得学士学位后，在父亲的引导下，我进入上海外国语大学学习汉语、俄语和英语专业翻译，并获得翻译硕士学位（MTI）。
-
-刚开始学习时，我发现自己此前掌握的汉语水平与专业译员的要求还有很大差距。此外，我们班除了我之外，还有三名学生。他们都是中国人，而且本科阶段学习的都是翻译和语言学相关专业。
-
-当然，骨子里那股不服输的劲儿不允许我轻言放弃。坚韧本就是我们血液中的一种品质！遇到困难时，我有时会独自躲在角落里哭一场，然后继续学习，直到深夜。
-
-通常，一个专门培养某一语种专业译员的班级只招收四至五名学生。无论是通过考试进入这样的班级，还是顺利完成每一学年的学业，都不是一件容易的事。
-
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-05/8f9616a5-2c77-4331-be6f-1dcea7730d5e.webp?w=1200&ssl=1&quality=75" alt="Image 1: Ақерке Асылбекова"></div><p align="center"><em>Image 1: Ақерке Асылбекова</em></p>
-
-Фото Ақерке Асылбекованың жеке архивінен
-
-哈通社记者： 您提到，父亲对您的职业选择产生了重要影响。他身上的哪些品质给予了您力量？一些在海外接受教育的年轻人会选择留在当地发展，您是否也曾有过这样的想法？
-
-阿克尔克·阿斯勒别科娃： 我想把这两个问题放在一起回答。可以说，选择这一职业，在很大程度上是因为我希望追随父亲的脚步。他是哈萨克斯坦获得独立、成为主权国家之初掌握汉语的专业人才之一，至今仍在涉华领域辛勤工作。
-
-从小，我们就看到父亲和他的同事们不计较个人时间，全身心投入工作，忠诚履行自己的职责。在这样的家庭环境中，我们从小便切身体会到了公民责任和爱国担当的真正内涵。
-
-或许正因如此，我和兄弟姐妹们都在完成学业后选择回国工作。
-
-童年的大部分时光在国外度过，与不同民族的孩子一起成长，在完成高等教育、成为一名专业人才后回到祖国，为国家发展尽一份绵薄之力。在我看来，这是忠于自己的初心，也是对父母的尊重。
-
-哈通社记者： 能否分享一些您在职业翻译生涯中印象深刻的有趣经历？
-
-阿克尔克·阿斯勒别科娃： 第一次以专业译员的身份走进同声传译间，恰逢我的生日。我把那次经历视为一份特别的生日礼物。
-
-在上海外国语大学高级翻译学院成立20周年之际，学校举办了一场以人工智能时代的翻译职业为主题的国际会议，并委托我代表学校承担同声传译工作。
-
-在此之前，我只在课堂上使用过同声传译设备。对当时的我而言，同传间就像一个与外界隔绝的小小空间。因此，这项任务既是一份意外的惊喜，也是一次巨大的考验。
-
-无论接受过多少专业训练、进行了多少次练习，真正走上工作岗位时，身边已不再有老师帮助你纠正错误。独自承担责任的感受是完全不同的。
-
-看着面前的麦克风，一边聆听同传间外发言者的讲话，一边紧跟其表达节奏，在不曲解原意的前提下，将每一句话清晰、坚定地传递出去，难免会让人感到紧张。
-
-这种紧张其实很正常，因为它体现了一个人对自身职责的责任感。
-
-另一次令我印象深刻的经历发生在2024年国际大学翻译学院联合会（CIUTI）年会上。
-
-当天，我和同事负责汉语至俄语的同声传译工作，会议同时还提供另外五种语言的翻译服务。突然，我们的耳机里同时传来了汉语和法语两个声道的声音。
-
-我们立即意识到设备出现了技术故障。但由于会议仍在进行，翻译工作不能中断。
-
-起初，我努力排除法语声道的干扰，继续根据汉语内容进行翻译。随后，我切换至英语声道，通过英语进行翻译，直至技术故障得到排除。
-
-在这样的情况下，最重要的是保持冷静，迅速找到解决办法。最好能够做到让正在收听翻译的听众完全察觉不到技术故障的存在。
-
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-05/b98ad1fb-13e5-407a-a6b3-a2ea49e95163.webp?w=1200&ssl=1&quality=75" alt="Image 2: Ақерке Асылбекова"></div><p align="center"><em>Image 2: Ақерке Асылбекова</em></p>
-
-哈通社记者： 熟练掌握多种语言，是否就足以成为一名专业译员？同声传译有哪些独特之处？
-
-阿克尔克·阿斯勒别科娃： 总体而言，要想达到较高的外语水平，在使用这一语言的人群中生活一段时间，对译员而言是最理想的学习方式。
-
-因为你始终生活在两种不同的文化环境中。久而久之，你所理解的将不仅仅是词语本身，还包括语调、停顿，甚至尴尬的沉默背后所蕴含的情绪。
-
-在翻译过程中，发言者当时的身体和情绪状态，以及会议场所的技术设备条件，也都十分重要。
-
-有时，当你听到发言者一句话的开头，而尚不清楚后半句内容时，大脑已经不由自主地开始预测这句话的结尾。能否在不偏离发言者核心思想的前提下，将内容流畅地传递给听众，并在必要时及时对译文作出调整，也取决于译员对相关议题的熟悉程度。
-
-译员的音色和沉稳传递信息的能力，会直接影响现场听众对所讨论议题的兴趣。有时，即便议题本身十分有趣，不恰当的表达方式也可能让听众感到乏味。
-
-因此，翻译行业流传着一句玩笑话：“任何人都不可能比自己的译员更聪明。”
-
-事实上，无论何种层级的谈判，译员的专业素养都会在相当程度上影响谈判成效。
-
-例如，2026年11月12日，俄罗斯总统弗拉基米尔·普京在克里姆林宫会见美国代表史蒂夫·威特科夫和贾里德·库什纳时，俄罗斯译员阿列克谢·萨德科夫的表现就值得关注。
-
-从社交媒体上流传的视频中，可以观察到这名译员在传递信息时如何运用语调和肢体语言。
-
-从专业角度来看，这类案例说明，译员不仅要准确传递语言本身的含义，还要准确传达发言者的语调和情感色彩。在这一过程中，既不能曲解发言者的原意，也不能掺杂个人观点。
-
-交替传译则有其自身的特点。在翻译过程中，你可以使用只有自己能够理解的特殊符号，将信息中的关键内容记录在纸上。
-
-由于译员就坐或站在发言者身旁，无论是自身表现出的自信，还是声音中流露出的紧张情绪，交流双方都能够清楚地感受到。
-
-在这种情况下，译员不仅需要传递语言信息，还需要帮助双方准确理解彼此的意思。因为翻译过程中出现的误解，可能影响谈判结果。
-
-从这一角度而言，曼彻斯特大学教授莫娜·贝克有关翻译伦理和叙事理论的著作，已经成为我经常翻阅的专业书籍。
-
-译员必须深入理解所翻译的议题，同时充分考虑交流双方的文化和语言特点。在参与哈萨克斯坦与中国各领域合作谈判的翻译工作时，我对此有着尤为深刻的体会。
-
-即使是拥有数十年从业经验的资深译员，也坦言有时仍无法对自己的工作完全满意。我非常理解这种感受。
-
-因为每次完成翻译工作后，你都会不由自主地回想会议中提到的重要观点，反复琢磨哪些词句还可以表达得更加准确。有时甚至会在心里责备自己。
-
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-05/b64e3222-6add-472a-b52d-5139d30b77bf.webp?w=1200&ssl=1&quality=75" alt="Image 3: Ақерке Асылбекова"></div><p align="center"><em>Image 3: Ақерке Асылбекова</em></p>
-
-哈通社记者： 当前，人工智能技术正在迅速发展。未来，人工智能能否取代专业译员？
-
-阿克尔克·阿斯勒别科娃： 在翻译过程中，尤其是同声传译过程中，人类大脑需要同时完成多项任务，包括接收信息、记忆信息、分析其含义，并在保留发言者情感色彩的同时，用另一种语言准确地表达出来。
-
-同声传译是一项在心理和生理层面都需要投入大量精力的工作。专业译员必须清晰地听取发言者的讲话，并在尽可能不落后于其表达节奏的情况下完成翻译。
-
-如今，人工智能系统逐年完善，并开始广泛应用于翻译领域。
-
-然而，在理解人的情绪、不同民族的语言特点、固定表达和言外之意，以及准确传达发言者真正想要表达的思想等方面，人工智能仍可能面临一定困难。
-
-曾指导我学习翻译技巧的上海外国语大学教授、我的老师李磊荣（俄文名维克托）经常教导我们：
-
-> 在翻译过程中，听众应当感觉自己正在与发言者直接交流。译员的专业水平，体现在能否让交流双方感受不到自己的存在，同时将发言者的思想准确、自然地传递给听众。翻译过程中出现过长的停顿，会让听众感到不知所措，打乱交流节奏，进而削弱其与发言者交流的体验。
-
-每个行业都有自己的佼佼者，而真正的专业水平是多年实践积累的结果。
-
-当然，要成为一名优秀的专业人才，必须具备持之以恒的精神。你需要阅读不同领域的学术文章，持续关注每日资讯，不断充实和更新自己的知识储备。
-
-哈通社记者： 作为一名曾在海外求学并积累专业经验的人才，您希望向哈萨克斯坦青年提出哪些建议？
-
-阿克尔克·阿斯勒别科娃： 今年，我们迎来哈萨克斯坦独立35周年。
-
-在国家元首哈斯穆-卓玛尔特·托卡耶夫的倡议下，哈萨克斯坦青年如今有机会学习符合新时代需求的专业，并在国内接受世界一流高校教育项目提供的优质教育。
-
-国家所创造的这些条件，并非每个国家都能够做到。正是得益于独立，我们才能自由地接受教育，并根据自身能力充分利用这些机会。
-
-一个国家能否实现发展、走向强大和富裕，不仅取决于人口数量，更取决于国民接受教育的质量。一个受过良好教育的社会，始终能够营造文明、世俗的社会环境。
-
-老一辈人带领国家走过了诸多艰难时期，在维护社会团结和国家认同的同时，将祖国建设至今天的模样。
-
-我希望，未来能够有越来越多心系国家、勇于承担责任、忠诚服务祖国的年轻人，接过老一辈人肩上的重担。
-
-哈通社记者： 阿克尔克，翻译是您的主要职业吗？目前您还从事哪些方面的工作？未来是否有进入国家机关工作的计划？
-
-阿克尔克·阿斯勒别科娃： 翻译工作与我目前从事的职业密切相关。
-
-目前，我在中国国际贸易促进委员会（CCPIT）驻阿斯塔纳机构工作，担任负责对外联络与业务发展的经理。
-
-在日常工作中，我主要负责协调哈萨克斯坦与中国工商界之间的联系。围绕推动两国经贸及投资合作，我们与相关政府机构保持着密切合作。
-
-当然，目前我也收到了一些进入国家机关工作的邀请，并会对这些机会予以考虑。
-
-不过，通过现阶段的工作，我能够为推动哈中双边关系发展作出切实贡献。我希望继续在这一领域积累和提升自己的专业经验。
-
-一个人的职业生涯不一定局限于某一个领域。未来，如果国家机关能够提供与我的专业知识和工作经验相匹配的岗位，我也愿意予以考虑。
-
-哈通社记者： 感谢您接受采访！
-
-> 原文出處：[专访丨阿克尔克·阿斯勒别科娃：译员的专业境界是让交流双方感受不到自己的存在](https://cn.inform.kz/news/deyeshifangbudaozidezai-9b10e752/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1924,177 +2200,95 @@ Photo credit: Olympic.kz
 
 
 ---
-### 哈萨克斯坦与Fortinet公司签署网络安全领域合作备忘录
+### 哈萨克斯坦投资者协会董事长：加强市场制度建设对于改善投资环境至关重要
 
-*2026-12-13 17:38*
+*2026-11-10 20:14*
 
-17:38, 13 12月 2026
+20:14, 10 11月 2026
 
-（哈萨克国际通讯社讯）哈萨克斯坦人工智能与数字发展部与美国Fortinet公司签署了旨在发展双边网络安全领域合作的谅解备忘录。
+（ 哈萨克国际通讯社讯 ）哈萨克斯坦投资者协会董事会主席鲁斯塔姆·朱尔森诺夫10日在接受哈通社记者采访时表示，为提升哈萨克斯坦经济的投资吸引力，首要任务是降低公共部门在经济中的比重，强化市场机制，保护私有财产权，并确保法治。
 
-据人工智能与数字发展部消息，该文件旨在为双方在网络安全、基于人工智能的系统以及关键数字基础设施保护等领域的知识交流与潜在合作探讨奠定基础。
+据他介绍，该协会的代表从外部视角评估了哈萨克斯坦的投资环境，并分析了国家新经济模式的重点方向。
 
-哈萨克斯坦人工智能与数字发展部副部长马里克·沃勒扎别科夫（Malik Olzhabekov）与Fortinet公司企业事务副总裁休·P·卡罗尔（Hugh P. Carroll）在迈阿密举行的二十国集团（G20）峰会期间签署了该备忘录。
+> - 我们对国家元首就经济问题所发表的全部言论和声明进行了梳理与分析。由此，哈萨克斯坦经济发展的新基础及路径已清晰呈现。我们已将这些结论系统化，并形成了书面文件。-朱尔森诺夫说。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-13/6f8234b5-80a3-4e10-8053-3318c7e2dd4c.webp?w=1200&ssl=1&quality=75" alt="Image 1: Қазақстан мен Fortinet киберқауіпсіздік саласындағы ынтымақтастық"></div><p align="center"><em>Image 1: Қазақстан мен Fortinet киберқауіпсіздік саласындағы ынтымақтастық</em></p>
+他认为，哈萨克斯坦经济面临的主要风险之一是国家参与度过高。世界银行和欧洲复兴开发银行等主要国际机构也认为这是哈萨克斯坦经济面临的一项重大挑战。
 
-Фото: ҚР Жасанды интеллект және цияфрлық даму министрлігі
+> - 当前，我们面临着一个重要的抉择：是建立国家资本主义，还是发展市场经济？在我看来，国家元首在其关于经济自由化的法令中，已就这一问题给出了明确的回答。我们需要制定一项具体方案，旨在降低国家在经济中的参与比重。-他说。
 
-Fortinet 是网络安全领域的全球领导者，致力于开发将网络技术与安全工具相融合的解决方案。
+此外，投资者协会董事会主席还谈到了宏观经济形势。据他介绍，在参与调查的企业家中，78%的人表示，由于国家银行的紧缩货币政策，他们在获得银行融资方面面临诸多限制。
 
-据了解，该文件旨在促进信息安全领域的知识与经验交流。潜在的合作领域包括：探索新型网络防御解决方案、分享各类方法与最佳实践，以及探讨各类新兴威胁——例如由人工智能广泛应用所引发的威胁。
+在这方面，他还强调了最近几次会议中观察到的积极变化。此外，他指出，法律环境的质量和投资者对国家的信心水平在塑造投资环境方面起着决定性作用。
 
-双方还计划研究保护人工智能环境及数据处理中心基础设施的方法，这些设施对哈萨克斯坦的数字经济、技术创新以及核心公共服务的持续稳定运行具有重要意义。
+鲁斯塔姆·朱尔森诺夫表示，该协会的代表们构建了一个特殊的“投资金字塔”，旨在阐明投资环境的关键要素。在他看来，向投资者提供的税收优惠及各类特惠政策，不应成为投资政策的主要基石。
 
-此外，该备忘录还探讨了网络安全和人工智能领域的研究计划，并研究了支持哈萨克斯坦相关初创企业的机遇。双方计划探讨开展各类培训项目、研讨会、网络演习及事件响应演练的可能性。
+> - 每当讨论起投资环境，话题往往会迅速转向税收激励与优惠政策。然而，这些不过是一座房屋的屋顶和上层结构——显然，没有人会从屋顶开始盖房子。我们首先必须明确：我们要构建的是什么样的经济体系？那应当是一个拥有完善市场机制、具备坚实社会基础的强大国家。-他说。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-13/7a012022-a5a6-48dc-9a8d-959c2c6bf902.webp?w=1200&ssl=1&quality=75" alt="Image 2: Қазақстан мен Fortinet киберқауіпсіздік саласындағы ынтымақтастық"></div><p align="center"><em>Image 2: Қазақстан мен Fortinet киберқауіпсіздік саласындағы ынтымақтастық</em></p>
+投资者协会负责人指出，对于任何做出投资决策的投资者而言，首要考量因素在于能否在资本投入国（即投资所在司法管辖区）内安全地开展运营。
 
-Фото: ҚР Жасанды интеллект және цифрлық даму министрлігі
+从这一视角来看，制度环境包含三个基本条件：私有产权的保护、游戏规则的稳定性，以及纠纷的公平解决。
 
-重点关注领域包括保护关键信息与通信基础设施，涵盖工业控制系统及运营技术。其他潜在的合作领域还包括打击网络诈骗、网络钓鱼、针对移动设备的攻击，以及防范社会工程学手段。
+> - 对投资者而言，最关键的问题在于：其资产能否得到保护？相关规则是否保持稳定？一旦发生纠纷，能否得到公平的解决？在接受调查的企业中，有52%的企业指出，“游戏规则”变动频繁。此外，在解决纠纷时，若自身立场正确，就理应获得公平的结果——无论诉讼中的对方当事人是谁。这些都是任何投资者最核心的关切。-他说。
 
-值得一提的是，该备忘录不涉及任何财务义务。双方可另行就具体的合作举措与形式进行细化。
+他还指出，私营部门具备与国有部门竞争的能力。在他看来，公共部门在经济中所占份额过大，阻碍了私营企业的发展。
 
-> - 在 Fortinet，我们坚信，安全的数字环境是实现经济增长与国家稳定的必要前提。我们致力于支持哈萨克斯坦的数字化转型，通过分享我们在网络安全领域的国际专业经验，增强该国的网络韧性，并协助保护公民和企业所依赖的关键基础设施及数字服务。此次合作体现了双方共同的承诺，即携手为哈萨克斯坦构建一个安全且可持续的数字未来。- Fortinet代表说。
+> - 投资者关心的另一个关键问题是，国家是否会进入市场并产生“挤出效应”。因此，必须以严肃且果断的态度，着手降低国家在经济中的份额。在私营部门能够高效运作的领域，限制国家直接参与尤为重要，因为对于私营企业家而言，与国家竞争极其困难。-他说。
 
-> 原文出處：[哈萨克斯坦与Fortinet公司签署网络安全领域合作备忘录](https://cn.inform.kz/news/yufortinetgongquanzuo-9652a8d4/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
+此外，投资项目的成功实施需要将市场规模和销售机遇纳入考量。在此背景下，不仅要关注哈萨克斯坦，还应着眼于涵盖中亚及里海地区的更广阔市场。
 
+> - 如今，我们关注的不仅是哈萨克斯坦国内市场，还包括整个中亚及里海地区的市场。这是一个庞大且重要的市场，覆盖人口超过1亿。因此，这也为投资者带来了新的机遇。-朱尔森诺夫说。
 
----
-### 哈通社12月13日简报：哈萨克斯坦历史上的今天
+鲁斯塔姆·朱尔森诺夫认为，投资金字塔的下一层级应该关注项目融资和再融资的机会，以及项目实际实施所需的条件。
 
-*2026-12-13 07:00*
+具体而言，诸如投资者可获取的土地资源、基础设施的完备程度，以及生产要素的获取渠道等问题，都至关重要。在这方面，国家元首发布的相关法令将开展大规模基础设施建设列为优先事项。
 
-07:00, 13 12月 2026
+> - 必须能够为项目实施规划融资，并在必要时安排再融资。此外，还必须确保能够获取土地、基础设施和生产资源。在此背景下，国家元首关于将开展大规模建设工程作为经济发展举措之一的指示，具有重要意义。-他说。
 
-（ 哈萨克国际通讯社讯 ）哈通社为各位读者总结12月13日世界各地的节日、事件以及这一天在哈萨克斯坦历史上的重要事件纪录简报。
+在他看来，国家支持措施应占据“投资金字塔”的顶端——这意味着税收优惠和补贴不能替代投资环境的基础要素。首先，必须建立必要的法律、制度和经济条件。
 
-12月13日，星期日
+最后，哈萨克斯坦投资者协会董事会主席表示支持国家元首制定新民法典的任务。
 
-12月13日是阳历一年中的第347天，离全年的结束还有18（闰年则还有19）。
+> - 我们欢迎国家元首关于制定一部新《民法典》的指示。毕竟，《民法典》堪称国家的“经济宪法”。经济关系的基本原则、私有财产权的保护，以及与之相关的其他重大事项，都与这部法律文件直接相关。-他说。
 
-世界各国/地区节日
-
-马耳他共和国成立日 马耳他共和国，通称马耳他，位于南欧的共和制的一个微型国家，首都瓦莱塔。是一个位于地中海中心的岛国，有«地中海心脏»之称，被誉为“欧洲的乡村”。1964年9月21日宣布独立，并仍为英联邦成员国。1974年成为马耳他共和国。2004年加入欧盟。
-
-南京大屠杀死难者国家公祭日 每年12月13日为南京大屠杀死难者国家公祭日，该纪念日是2014年中华人民共和国第十二届全国人大常委会为南京大屠杀死难者设立的国家公祭日。
-
-这一天在哈萨克斯坦历史上
-
-1942年 巴弗洛达尔地区历史博物馆成立。
-
-1942年 阿拉木图基洛夫汽车制造厂成立。
-
-1991年 哈萨克斯坦与其他四个中亚国家总统在阿什哈巴德会晤，同意加入独联体，条件是确保平等参与和承认所有创始成员国地位。
-
-1993年 哈萨克斯坦政府通过加入《核武器不扩散条约》决议。
-
-1995年 哈萨克斯坦驻沙特阿拉伯大使馆举行开馆仪式。
-
-2004年 为纪念国内最古老的1922年产蒸汽机车，在阿斯塔纳火车站前广场竖立机车纪念碑。
-
-2010年 欧安组织执法问题圆桌会议在阿斯塔纳举行。
-
-2013年 在阿斯塔纳首次颁发“青年骏马奖”，表彰为哈萨克斯坦爱国主义和文化精神做出贡献的杰出青年。
-
-2013年 哈萨克斯坦首任总统基金会在阿拉木图市举行《神秘哈萨克斯坦》图片展。
-
-2013年 在东哈州别卢哈山脚下建成了海拔1760米的“圣洁”清真寺，是当时国内海拔最高的清真寺。
-
-2015年 哈萨克斯坦著名作家、诗人沃勒加斯•苏莱曼诺夫被授予突厥世界基金会“年度人物”称号。
-
-2016年 哈萨克斯坦职业拳手根纳季•戈洛夫金以高击倒率（91.3%）获得吉尼斯记录证书。
-
-2018年 阿拉木图举行《第二次世界大战中的哈萨克人：外国档案》历史档案文件集第一卷首发式。
-
-2019年，阿斯塔纳国际金融中心举行伊斯兰粮食安全组织总部揭牌仪式。
-
-2021年 卡拉干达州十月县被重新命名为阿里汗·博凯汗县，以纪念这位为哈萨克斯坦的统一和光明未来而奋斗一生的民族领袖。
-
-2021年 在日本最大的亚洲研究中心——东京东洋文库举行了摄影展，哈萨克斯坦大使馆向图书馆赠送了关于哈萨克斯坦历史文化的书籍。
-
-2022年 托卡耶夫总统与俄罗斯联邦鞑靼斯坦总统鲁斯塔姆·明尼哈诺夫举行会晤，双方就扩大经贸、工业和文化人文领域合作问题进行了讨论。
-
-2022年 哈萨克斯坦首家轮胎厂在卡拉干达州萨兰市正式投产，年产高达350万条轮胎。
-
-2024年 阿斯塔纳市成为中亚地区首个获得《可持续城市与社区——城市服务和生活品质指标》国际认证的城市。
-
-> 原文出處：[哈通社12月13日简报：哈萨克斯坦历史上的今天](https://cn.inform.kz/news/12yue13rishangdetian-8ba89dd8/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[哈萨克斯坦投资者协会董事长：加强市场制度建设对于改善投资环境至关重要](https://cn.inform.kz/news/zhehuishichangduiyuguanzhongyao-dae13b21/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
-### 学者：哈萨克斯坦通过参与G20峰会巩固其在全球经济中的地位
+### 托卡耶夫总统飞抵美国 将出席G20峰会
 
-*2026-12-12 21:26*
+*2026-12-13 06:43*
 
-21:26, 12 12月 2026
+中文
 
-（哈萨克国际通讯社讯）亚洲研究专家艾哈迈德·阿卜杜·塔拉比克表示，哈萨克斯坦受邀参加将于今年12月12日至15日在迈阿密举行的二十国集团（G20）峰会，这将是一个重要的里程碑——它将提升哈萨克斯坦的国际地位，并重申其作为欧亚地区重要新兴经济体的地位。
+* 分析
 
-专家指出，参与汇聚世界主要发达经济体和发展中经济体的G20平台，不仅是就全球热点问题交换意见，也是哈萨克斯坦就国际经济体系发展提出自身见解的契机。
+<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 7: 35"></div><p align="center"><em>Image 7: 35</em></p>
 
-这为维护那些拥有战略资源，且在全球贸易、能源及跨洲通信领域占据重要地理位置的国家的利益，铺平了道路。
+06:43, 13 12月 2026
 
-国内的经济改革进一步凸显了这一举措的重要性。哈萨克斯坦一直在系统性地致力于实现经济多元化，减少对原材料出口的依赖，提升投资吸引力，并引进现代技术。
+（哈萨克国际通讯社讯）据总统府新闻局消息，为出席二十国集团（G20）峰会，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫13日飞抵美国。
 
-在此方面，哈萨克斯坦确定了七个重点领域，并将其提交给G20领导人： *能源安全与提升基础设施韧性； *水安全及跨界水资源管理； *关键矿产与加强全球供应链； *人工智能、数字化转型与新经济； *人力资本、就业及专业能力发展； *贸易与全球供应链韧性； *金融稳定、金融素养与数字支付。
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-13/4d59ae61-36a1-4a3a-a6a8-3fd3fb2119ac.avif?w=1200&ssl=1&quality=75" alt="Image 9: Тоқаев"></div><p align="center"><em>Image 9: Тоқаев</em></p>
 
-塔拉比克指出，这些领域之间存在着密切的相互联系。具体而言，能源安全影响着全球市场的稳定，而水安全则是一个至关重要的议题，直接关系到整个中亚地区的可持续发展。
+Фото: Ақорда
 
-此外，关键矿产领域的发展将巩固哈萨克斯坦在全球产业链中的地位，特别是在向高科技产业和“绿色”能源转型的背景下。与此同时，对人工智能和人力资本的重视表明，仅靠自然资源并不能确保竞争力，这也凸显了同步发展科技潜力的必要性。
+在访问期间，国家元首将在经济增长、能源和创新领域专题会议上发表讲话。
 
-贸易、金融稳定和数字支付等议题旨在加强该国作为连接亚欧市场的物流枢纽的作用。
+峰会期间，托卡耶夫将与多国国家元首及美国大型企业领导人举行会晤。
 
-国际机遇与经济前景
-
-参与G20峰会有助于哈萨克斯坦拓展外交关系，并与各大经济体及国际金融机构的领导人建立直接对话。据专家分析，这将增强阿斯塔纳在国际组织谈判中的地位，并为其推行“多方位外交政策”提供助力。
-
-从经济角度来看，此次峰会为吸引能源、矿业、高科技和基础设施等领域的新投资铺平了道路。与全球大型企业的直接接触将加速技术转让，促进高附加值产业的发展，并推动国内产品进入新市场。
-
-> - 哈萨克斯坦的战略优势在其有效利用自身地理位置和自然资源来增强其在全球经济中地位的能力方面得到了充分体现。该国丰富的能源和矿产资源、位于中国、俄罗斯和欧洲之间的有利位置以及其运输和物流潜力，为哈萨克斯坦成为保障资源安全和实现国际贸易路线多元化的关键伙伴创造了必要条件。-他说。
-
-专家强调，将水资源、能源及关键矿产相关议题纳入全球议程具有重大意义。
-
-总而言之，二十国集团（G20）峰会对于哈萨克斯坦而言，不仅是一个外交平台，更是推动国家经济利益、扩大战略伙伴圈的有效工具。
-
-> 原文出處：[学者：哈萨克斯坦通过参与G20峰会巩固其在全球经济中的地位](https://cn.inform.kz/news/xuezheyug20huiqizaiquanjingzhongdedi-3eaddcf8/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 专家：哈萨克斯坦出席G20峰会将成为中亚的一个转折点
-
-*2026-12-12 20:40*
-
-20:40, 12 12月 2026
-
-（哈萨克国际通讯社讯）巴西“民主观察”（Monitor da Democracia）研究所及“政治之家”（Casa Política）分析中心主任马尔西奥·科英布拉（Marcio Coimbra）表示，哈萨克斯坦受邀参加将于今年12月在迈阿密举行的G20领导人峰会，这对整个中亚地区而言，既具有象征意义，也具有战略重要性。
-
-专家指出，作为2026年G20峰会的主席国，美国旨在让该集团重新聚焦于其核心使命：协调经济政策、促进增长以及减少监管壁垒。
-
-他指出，哈萨克斯坦能够在国际舞台上展现其作为欧亚地区主要发展中经济体的地位，并为有关全球供应链稳定性的讨论做出贡献。
-
-> - 哈萨克斯坦受邀参加将于今年12月在迈阿密举行的G20领导人峰会，这对贵国乃至整个中亚地区而言，都具有转折性意义。阿斯塔纳方面的参与，不仅具有象征意义，更蕴含着深远的现实意义与战略价值。-他说。
-
-克英布拉指出，在数字化和能源转型的背景下，全球产业既需要碳氢化合物，也需要关键矿产。凭借其雄厚的资源基础，哈萨克斯坦能够成为连接欧亚大陆与全球科技及产业枢纽的纽带。
-
-> - 哈萨克斯坦不仅主张开采原材料，还倡导在国内进行加工、推动技术转让，并确保跨国能源基础设施的实体安全。这些举措旨在保障供应路线的可预测性，使其免受地缘政治压力的影响。-他说。
-
-巴西专家表示，除了传统的能源和贸易领域外，哈萨克斯坦还在应对现代经济两大关键问题——水安全与人工智能——方面发挥着思想引领作用。
-
-> - 哈萨克斯坦约 40% 的水资源源自境外。因此，阿斯塔纳深知，跨界水资源的管理与粮食安全及经济安全息息相关。在G20经济对话框架下，哈萨克斯坦可以就解决水安全问题提出重要建议，特别是在加强国际合作和推广水循环利用技术方面。-他说。
-
-克英布拉还强调，在数字化和人工智能发展领域，哈萨克斯坦也可以与其他国家分享其经验。
-
-> - 贵国约90%的金融交易通过电子方式进行。凭借其完善的电子政务生态系统，哈萨克斯坦可以与其他新兴经济体分享宝贵经验，探讨如何在金融领域的快速数字化转型与消费者保护、网络安全以及金融素养提升之间取得平衡。-他说。
-
-巴西专家指出，哈萨克斯坦参与G20峰会凸显了开展广泛国际对话以克服全球经济挑战的必要性。
-
-> - 通过支持开放贸易、人力资本发展以及务实的国际合作，哈萨克斯坦正确保发展中国家及中亚各国能够参与到构建稳定全球经济的过程中。-他说。
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-13/733c500f-ff51-4ef4-b243-ac6f0f3b1889.webp?w=1200&ssl=1&quality=75" alt="Image 10: Тоқаевни кутиб олиш маросими"></div><p align="center"><em>Image 10: Тоқаевни кутиб олиш маросими</em></p>
 
 据此前报道 ，国家元首哈斯穆-卓玛尔特·托卡耶夫将应美国总统唐纳德·特朗普的邀请前往美国，出席二十国集团（G20）峰会。
 
-> 原文出處：[专家：哈萨克斯坦出席G20峰会将成为中亚的一个转折点](https://cn.inform.kz/news/jiachug20huijiangchengweizhongdeyigedian-c323b74f/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
+木合塔尔 哈力木拉 编译
+
+* * * * * * *
+
+<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=1200&ssl=1&quality=75" alt="Image 12: LiveInternet"></div><p align="center"><em>Image 12: LiveInternet</em></p>
+
+© 2026 哈萨克国际通讯社
+
+> 原文出處：[托卡耶夫总统飞抵美国 将出席G20峰会](https://cn.inform.kz/news/guo-jiangchug20hui-6d42383a/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2174,44 +2368,6 @@ Fortinet 是网络安全领域的全球领导者，致力于开发将网络技�
 
 
 ---
-### 国家元首向肯尼亚总统致贺电
-
-*2026-12-12 10:18*
-
-中文
-
-* 分析
-
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
-
-10:18, 12 12月 2026
-
-（哈萨克国际通讯社讯）哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫向肯尼亚总统威廉·鲁托致贺电。
-
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-12/758b44d3-1de1-4d7c-b01e-ad53e2c094dd.avif?w=1200&ssl=1&quality=75" alt="Image 8: Қасим-Жомарт Тоқаев Кения Президентини Мустақиллик куни билан табриклади"></div><p align="center"><em>Image 8: Қасим-Жомарт Тоқаев Кения Президентини Мустақиллик куни билан табриклади</em></p>
-
-Фото: Ақорда
-
-贺电中，哈萨克斯坦总统就肯尼亚共和国国庆日——独立日向该国总统表示祝贺。
-
-托卡耶夫总统在贺电中指出，这一节日彰显了肯尼亚人民的民族精神与团结，以及他们对民主和进步的坚定承诺。
-
-国家元首强调了肯尼亚总统今年5月访问哈萨克斯坦的重要意义，指出此次访问为双边合作注入了新的动力。
-
-最后，托卡耶夫总统祝愿威廉·鲁托工作顺利，友好的肯尼亚人民繁荣昌盛。
-
-木合塔尔 哈力木拉 编译
-
-* * * * * * *
-
-<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=1200&ssl=1&quality=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
-
-© 2026 哈萨克国际通讯社
-
-> 原文出處：[国家元首向肯尼亚总统致贺电](https://cn.inform.kz/news/guojia-c29514d6/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 研究：全球生育率首次跌破人口更替水平
 
 *2026-08-31 08:33｜达娜 努尔巴克提*
@@ -2250,21 +2406,11 @@ Fortinet 是网络安全领域的全球领导者，致力于开发将网络技�
 ---
 ### 2026年6月至7月西欧平均气温创历史新高
 
-*2026-08-10 14:45*
-
-中文
-
-* 分析
-
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
-
-14:45, 10 8月 2026
+*2026-08-10 14:45｜木合塔尔 木拉提*
 
 （哈萨克国际通讯社讯）据德国之声援引欧盟哥白尼气候变化服务局（Copernicus）数据报道，2026年6月至7月，西欧平均气温创有气象观测记录以来同期最高纪录。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-08-10/4a3585c0-ef62-4e78-aefd-95fde956314d.webp?w=1200&ssl=1&quality=75" alt="Image 8: Июнь и июль 2026 года побили рекорды температур в Западной Европе"></div><p align="center"><em>Image 8: Июнь и июль 2026 года побили рекорды температур в Западной Европе</em></p>
-
-Фото: People.com
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261007150535im_/https:/img.inform.kz/kazinform-photobank/media/2026-08-10/4a3585c0-ef62-4e78-aefd-95fde956314d.webp?w=1200&quality=75" alt="Июнь и июль 2026 года побили рекорды температур в Западной Европе"></div><p align="center"><em>Июнь и июль 2026 года побили рекорды температур в Западной Европе</em></p>
 
 数据显示，这一时期西欧平均气温达到21.62摄氏度，较1991—2020年同期平均水平高出2.79摄氏度。
 
@@ -2279,14 +2425,6 @@ Fortinet 是网络安全领域的全球领导者，致力于开发将网络技�
 数据显示，今年7月，在南纬60度至北纬60度之间的海域，平均海表温度达到20.96摄氏度，超过3年前同期创下的20.89摄氏度纪录。
 
 据此前报道，受持续高温天气影响，罗马尼亚已在全国范围内发布最高级别的红色高温预警。
-
-木合塔尔 木拉提 编译
-
-* * * * * * *
-
-<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=1200&ssl=1&quality=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
-
-© 2026 哈萨克国际通讯社
 
 > 原文出處：[2026年6月至7月西欧平均气温创历史新高](https://cn.inform.kz/news/2026nian6yue7yuegao-208bda58/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -2320,19 +2458,13 @@ Fortinet 是网络安全领域的全球领导者，致力于开发将网络技�
 ---
 ### 联合国秘书长呼吁以色列尊重叙利亚主权和领土完整
 
-*2026-07-27 08:54*
+*2026-07-27 08:54｜更新：2026-07-27 09:00｜木合塔尔 木拉提*
 
-中文
-
-* 分析
-
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
-
-08:54, 27 7月 2026
+联合国秘书长呼吁以色列尊重叙利亚主权和领土完整
 
 （哈萨克国际通讯社讯）联合国秘书长安东尼奥·古特雷斯谴责以色列违反1974年《部队脱离接触协议》的行为，并呼吁以方停止相关行动，全面尊重叙利亚的主权、独立、统一和领土完整。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-09-03/0b308b9c-9a7b-41a3-bdff-4772369bf781.webp?w=1200&ssl=1&quality=75" alt="Image 8: Генеральный секретарь ООН Антониу Гутерриш"></div><p align="center"><em>Image 8: Генеральный секретарь ООН Антониу Гутерриш</em></p>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261007154540im_/https:/img.inform.kz/kazinform-photobank/media/2024-09-03/0b308b9c-9a7b-41a3-bdff-4772369bf781.webp?w=1200&quality=75" alt="Генеральный секретарь ООН Антониу Гутерриш"></div><p align="center"><em>Генеральный секретарь ООН Антониу Гутерриш</em></p>
 
 Фото: ООН/Э. Шнайдер
 
@@ -2340,19 +2472,13 @@ Fortinet 是网络安全领域的全球领导者，致力于开发将网络技�
 
 古特雷斯表示，以色列违反1974年《部队脱离接触协议》的行为不可接受，并呼吁立即停止此类行动。
 
-> 他说：“必须充分尊重叙利亚的主权、独立、统一和领土完整。”
+他说：“必须充分尊重叙利亚的主权、独立、统一和领土完整。”
 
 此前有报道称，在巴沙尔·阿萨德政权倒台后，以色列军队违反1974年签署的《部队脱离接触协议》，并在叙利亚南部已被以色列控制的德拉省和库奈特拉省修建了10余处军事基地和设施。
 
-值得一提的是，联合国秘书长安东尼奥·古特雷斯日前对叙利亚进行了访问， 这也是他在阿萨德政权倒台后首次访问该国 。
+值得一提的是，联合国秘书长安东尼奥·古特雷斯日前对叙利亚进行了访问，。
 
-木合塔尔 木拉提 编译
-
-* * * * * * *
-
-<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=1200&ssl=1&quality=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
-
-© 2026 哈萨克国际通讯社
+Legacy multi-author rendering via news.Authors removed
 
 > 原文出處：[联合国秘书长呼吁以色列尊重叙利亚主权和领土完整](https://cn.inform.kz/news/guochangyizhongzhuhe-5aac8f9e/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -2360,21 +2486,11 @@ Fortinet 是网络安全领域的全球领导者，致力于开发将网络技�
 ---
 ### 古特雷斯在阿萨德政权倒台后首次访问叙利亚
 
-*2026-07-26 13:23*
-
-中文
-
-* 分析
-
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
-
-13:23, 26 7月 2026
+*2026-07-26 13:23｜木合塔尔 木拉提*
 
 （哈萨克国际通讯社讯）联合国秘书长安东尼奥·古特雷斯在阿萨德政权倒台后首次访问叙利亚时表示，叙利亚不仅有机会实现战后重建，更有望建设一个稳定、包容和繁荣的国家。据联合国新闻网站报道，古特雷斯是在访问期间作出上述表态的。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-26/ce1d8a2d-7481-4c71-83f9-6dd12b74c216.webp?w=1200&ssl=1&quality=75" alt="Image 8: Глава ООН находится с первым после падения режима Асада визитом в Сирии"></div><p align="center"><em>Image 8: Глава ООН находится с первым после падения режима Асада визитом в Сирии</em></p>
-
-Фото: служба новостей ООН
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261007125345im_/https:/img.inform.kz/kazinform-photobank/media/2026-07-26/ce1d8a2d-7481-4c71-83f9-6dd12b74c216.webp?w=1200&quality=75" alt="Глава ООН находится с первым после падения режима Асада визитом в Сирии"></div><p align="center"><em>Глава ООН находится с первым после падения режима Асада визитом в Сирии</em></p>
 
 古特雷斯在大马士革与叙利亚外交部长阿萨德·希巴尼共同举行的新闻发布会上表示，此次访问“意义重大”。他指出，自己曾担任联合国难民事务高级专员，之后又出任联合国秘书长，多年来一直与叙利亚人民保持密切联系。
 
@@ -2382,19 +2498,19 @@ Fortinet 是网络安全领域的全球领导者，致力于开发将网络技�
 
 他说，尽管叙利亚人民多年来经历了苦难、悲痛和不确定性，但依然展现出坚韧不拔的精神和巨大的发展潜力。
 
-> 古特雷斯表示：“今天，叙利亚迎来了新的历史机遇。这不仅是克服战争创伤的机会，更是建设一个稳定、包容、繁荣未来的重要契机。”
+古特雷斯表示：“今天，叙利亚迎来了新的历史机遇。这不仅是克服战争创伤的机会，更是建设一个稳定、包容、繁荣未来的重要契机。”
 
 他指出，要实现国家重建，每一位叙利亚民众都应当感受到自己是国家未来的一部分。叙利亚的未来应由叙利亚人民自主决定，并建立服务于后代的国家治理体系。
 
 古特雷斯同时表示，经历十多年冲突后，叙利亚无法在缺乏国际社会支持的情况下完成重建。
 
-> 他说：“现在是国际社会支持叙利亚的时候了。帮助叙利亚重建不仅是一项人道主义责任，也是对和平、发展和地区稳定的重要投资。”
+他说：“现在是国际社会支持叙利亚的时候了。帮助叙利亚重建不仅是一项人道主义责任，也是对和平、发展和地区稳定的重要投资。”
 
 古特雷斯呼吁国际金融机构和发展伙伴支持叙利亚恢复经济和基础设施建设，推动基本公共服务恢复运行，创造更多就业机会，并为难民返乡提供支持。
 
 古特雷斯重申，联合国坚定支持叙利亚的主权、独立和领土完整。
 
-> 他说：“任何侵犯叙利亚主权和领土完整的行为都是不可接受的，必须立即停止。”
+他说：“任何侵犯叙利亚主权和领土完整的行为都是不可接受的，必须立即停止。”
 
 谈及戈兰高地问题时，古特雷斯强调，戈兰高地属于叙利亚领土，当前当地局势令人无法接受。
 
@@ -2402,216 +2518,4 @@ Fortinet 是网络安全领域的全球领导者，致力于开发将网络技�
 
 此外，古特雷斯还将于周一在叙利亚新一届人民议会发表讲话，随后启程前往塞浦路斯。
 
-木合塔尔 木拉提 编译
-
-* * * * * * *
-
-<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=1200&ssl=1&quality=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
-
-© 2026 哈萨克国际通讯社
-
 > 原文出處：[古特雷斯在阿萨德政权倒台后首次访问叙利亚](https://cn.inform.kz/news/zaizhenghouwen-c6487c28/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 美国对部分巴西商品加征25%关税 巴美贸易争端升级
-
-*2026-07-23 12:55｜木合塔尔 木拉提*
-
-（哈萨克国际通讯社讯）美国与巴西之间的贸易争端进一步升级。自7月22日起，美国开始对部分巴西进口商品加征25%的关税。新关税措施预计将影响巴西每年约70亿至110亿美元的对美出口额，占巴西对美国出口总额的18%至26%。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261007125055im_/https:/img.inform.kz/kazinform-photobank/media/2026-07-23/2341ed0e-cd65-48b9-a0c2-2a2b2c480101.webp?w=1200&quality=75" alt="АҚШ Бразилия тауарларына 25% баж салығын енгізді"></div><p align="center"><em>АҚШ Бразилия тауарларына 25% баж салығын енгізді</em></p>
-
-此次加征关税涉及农业机械、木材制品、乙醇、服装、鞋类以及部分工业产品。不过，对于美国市场较为重要的咖啡、牛肉和飞机零部件等商品，目前暂未被纳入加征关税范围。
-
-新关税措施可能对高度依赖美国市场的巴西企业造成较大影响。例如，巴西鞋类制造商预计，今年鞋类产品出口量可能下降7.1%。巴西重要制鞋中心弗兰卡市的部分企业表示，如果来自美国的订单减少，不排除采取裁员措施。
-
-美国方面表示，此次加征关税的决定与巴西电子支付系统、美国乙醇进入巴西市场以及非法采伐森林等问题有关。巴西政府则认为相关指控缺乏依据，并表示将继续通过谈判寻求解决方案。
-
-为应对美国加征关税带来的影响，巴西政府宣布推出总额为36.6亿美元的优惠贷款支持计划，为受影响企业提供资金支持。相关资金将用于钢铁、铝、鞋类等出口导向型产业补充流动资金、扩大投资以及开拓新的海外市场。
-
-与此同时，美国正在就巴西商品涉及强迫劳动问题展开单独调查。若调查结果认定相关问题存在，美国未来还可能对部分巴西商品额外加征12.5%的关税，使相关产品的综合关税税率最高升至37.5%。
-
-分析人士指出，新关税措施不仅将影响巴西出口企业，也将增加美国进口商的采购成本。美国企业可能需要以更高价格采购巴西商品，或寻找新的供应来源。而对于巴西企业而言，如何维持美国市场份额并加快开拓其他国际市场，将成为当前面临的重要挑战。
-
-> 原文出處：[美国对部分巴西商品加征25%关税 巴美贸易争端升级](https://cn.inform.kz/news/guoduibufen25guan-761a9adf/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 委内瑞拉发生3例汉坦病毒死亡病例
-
-*2026-07-22 14:44*
-
-中文
-
-* 分析
-
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
-
-14:44, 22 7月 2026
-
-（哈萨克国际通讯社讯）委内瑞拉卫生部21日证实，该国东北部安索阿特吉州已有3人因感染汉坦病毒死亡，目前相关部门已就事件展开全面调查。
-
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-22/fb54241b-abec-4337-b5b7-9b731eaaf5d8.webp?w=1200&ssl=1&quality=75" alt="Image 8: 委内瑞拉发生3例汉坦病毒死亡病例"></div><p align="center"><em>Image 8: 委内瑞拉发生3例汉坦病毒死亡病例</em></p>
-
-Фото: Anadolu
-
-据委内瑞拉卫生部发布的声明，3名死者均被确诊感染汉坦病毒，但官方未公布其身份及年龄等信息。卫生部门表示，正在对事件具体情况进行深入调查，并将在调查结束后公布结果。
-
-此外，委内瑞拉西部巴里纳斯州近日还有两名医务人员死亡。目前，两起死亡病例的具体原因仍在调查中。
-
-委内瑞拉卫生部强调，巴里纳斯州两名医务人员死亡事件与安索阿特吉州已确认的汉坦病毒感染病例没有关联，属于两起独立事件。目前，没有证据表明该病毒在委内瑞拉存在人际传播。
-
-卫生部门指出，汉坦病毒主要通过接触受感染啮齿动物的尿液、粪便或唾液传播，尤其多见于农村和农业地区。
-
-达娜 努尔巴克提 编译
-
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 9: 达娜 努尔巴克提"></div><p align="center"><em>Image 9: 达娜 努尔巴克提</em></p>
-
-* * * * * * *
-
-<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=1200&ssl=1&quality=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
-
-© 2026 哈萨克国际通讯社
-
-> 原文出處：[委内瑞拉发生3例汉坦病毒死亡病例](https://cn.inform.kz/news/fasheng3-33209e39/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 伊朗称美军在巴林和科威特的军事设施被摧毁
-
-*2026-07-21 08:52*
-
-中文
-
-* 分析
-
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
-
-08:52, 21 7月 2026
-
-（哈萨克国际通讯社讯）据塔斯社报道，伊朗伊斯兰革命卫队称，美军位于巴林和科威特的多处军事基础设施已被摧毁。
-
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-21/983d2926-2fb2-4f64-a477-234df7352dc0.webp?w=1200&ssl=1&quality=75" alt="Image 8: 伊朗称美军在巴林和科威特的军事设施被摧毁"></div><p align="center"><em>Image 8: 伊朗称美军在巴林和科威特的军事设施被摧毁</em></p>
-
-Фото: Fars News
-
-据伊朗方面消息，伊朗伊斯兰革命卫队航空航天部队在“纳斯尔-2”行动第24阶段期间，使用导弹和无人机同时袭击了位于巴林境内的美军目标。
-
-伊朗方面声称，袭击摧毁了位于穆哈拉格市的美军雷达站，以及部署在里法的“爱国者”防空系统。
-
-此外，位于科威特境内的美军基础设施也遭到袭击。伊朗军方称，一座远程雷达站、一个通信中心、卫星通信系统以及一套反导雷达系统被摧毁。
-
-伊朗方面还表示，位于科威特阿里·萨利姆空军基地的一座用于停放美军MQ-9无人机的机库也被摧毁。
-
-截至消息发布时，美国、巴林和科威特官方尚未就伊朗方面的上述说法作出回应。
-
-达娜 努尔巴克提 编译
-
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 9: 达娜 努尔巴克提"></div><p align="center"><em>Image 9: 达娜 努尔巴克提</em></p>
-
-* * * * * * *
-
-<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=1200&ssl=1&quality=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
-
-© 2026 哈萨克国际通讯社
-
-> 原文出處：[伊朗称美军在巴林和科威特的军事设施被摧毁](https://cn.inform.kz/news/junzaihedejunshi-0fe99380/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 委内瑞拉地震死亡人数升至5208人
-
-*2026-07-20 15:21*
-
-中文
-
-* 分析
-
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
-
-15:21, 20 7月 2026
-
-（哈萨克国际通讯社讯）据塔斯社报道，委内瑞拉国民议会议长豪尔赫·罗德里格斯表示，该国强烈地震造成的死亡人数已升至5208人。
-
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-17/74a55e62-7ca3-41a9-8b2a-de92def4aaad.webp?w=1200&ssl=1&quality=75" alt="Image 8: Venezuela earthquake death toll climbs to 5,069"></div><p align="center"><em>Image 8: Venezuela earthquake death toll climbs to 5,069</em></p>
-
-Photo credit: Anadolu Agency
-
-罗德里格斯在社交平台Telegram发布声明称，地震还造成16740人受伤，17907人无家可归。
-
-根据政府发布的最新灾情通报，已有190栋建筑完全倒塌，另有856栋建筑严重受损。搜救人员已救出6462人，另有39935人接受医疗救助。
-
-目前，政府已向128324个家庭提供援助，并将23820人安置在107处临时避难所。受灾地区已累计发放10964.97吨食品。
-
-达娜 努尔巴克提 编译
-
-* * * * * * *
-
-<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=1200&ssl=1&quality=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
-
-© 2026 哈萨克国际通讯社
-
-> 原文出處：[委内瑞拉地震死亡人数升至5208人](https://cn.inform.kz/news/diren5208ren-81e199b6/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 美国连续第九晚对伊朗发动打击
-
-*2026-07-20 07:45｜达娜 努尔巴克提*
-
-（哈萨克国际通讯社讯）美国军方已开始对伊朗境内目标实施新一轮打击。美国中央司令部7月19日发布了相关消息。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261007171016im_/https:/img.inform.kz/kazinform-photobank/media/2026-07-13/c9e22b4e-470d-4be2-8e9f-08d8f3ea2e6a.webp?w=1200&quality=75" alt="США и Иран обменялись новыми ударами"></div><p align="center"><em>США и Иран обменялись новыми ударами</em></p>
-
-美国中央司令部在社交平台X上发表声明称：“美国东部时间今天19时，中央司令部开始对伊朗发动新一轮打击，这已是连续第九个夜晚。”
-
-声明称，美方希望通过此次行动进一步削弱伊朗用于袭击霍尔木兹海峡商船的军事能力。
-
-Legacy multi-author rendering via news.Authors removed
-
-> 原文出處：[美国连续第九晚对伊朗发动打击](https://cn.inform.kz/news/guodiduifadong-5eebe9ac/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 欧洲高温天气致逾1.2万人死亡
-
-*2026-07-17 09:55*
-
-中文
-
-* 分析
-
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
-
-09:55, 17 7月 2026
-
-（哈萨克国际通讯社讯）6月底席卷西欧的极端高温天气已造成超过1.2万人死亡。
-
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-16/c44f5ca9-3c10-441b-9b7e-ed58e34c3a58.webp?w=1200&ssl=1&quality=75" alt="Image 8: аптап ыстық"></div><p align="center"><em>Image 8: аптап ыстық</em></p>
-
-Фото: Magnific
-
-据德国之声报道，法新社在分析比利时、德国、西班牙、卢森堡、荷兰、法国和瑞士等7国数据后得出上述结论。
-
-报告显示，在高温达到峰值的6月22日至28日期间，上述7国死亡人数较往年同期平均水平多出约1万人。此外，据英国气象局数据，6月18日至28日期间，英格兰和威尔士还记录到约2200例超额死亡。此次研究未纳入东欧国家。
-
-世界卫生组织欧洲区域办事处主任汉斯·克鲁格表示，此类死亡事件中的大部分原本可以避免。
-
-> “许多国家政府仍将高温视为普通天气现象，而非公共卫生紧急事件。今年夏天已经清楚表明，这种认识可能带来怎样的后果。”他说。
-
-6月22日至28日期间，德国部分地区气温超过41摄氏度。同期，德国约有2.39万人死亡，较两周前增加7100人。
-
-研究显示，高温天气相关死亡者中，大多数为65岁以上老年人。持续高温可能引发中暑，并加重心血管系统和呼吸系统疾病。
-
-专家指出，随着气候变化加剧，极端高温天气可能更加频繁且持续时间更长。提前做好医疗卫生系统准备，并及时向公众发布预警，是减少人员伤亡的重要措施。
-
-木合塔尔 木拉提 编译
-
-* * * * * * *
-
-<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=1200&ssl=1&quality=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
-
-© 2026 哈萨克国际通讯社
-
-> 原文出處：[欧洲高温天气致逾1.2万人死亡](https://cn.inform.kz/news/gaotian12ren-13c2a570/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
