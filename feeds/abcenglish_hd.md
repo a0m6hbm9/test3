@@ -1,3 +1,73 @@
+### Outback cheerleader eyes NFL prestige with LA Rams
+
+*2026-12-13 04:00｜Kristina Rosengren and Sarah McConnell*
+
+Maxine Rose has been a cheerleader in the NRL for eight years, but now her sights are set on the NFL.
+
+> 原文出處：[Outback cheerleader eyes NFL prestige with LA Rams](https://www.abc.net.au/news/2026-12-13/outback-cheerleader-eyes-nfl-prestige-with-la-rams/107455460)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+### From aquabikes to 'Cuddle n Bubble' offers, selling Canberra over the years
+
+*2026-12-13 03:32｜Penny Travers and Lish  Fejer*
+
+Since the capital's beginnings, Canberra has been promoting itself to tourists as a unique destination.
+
+> 原文出處：[From aquabikes to 'Cuddle n Bubble' offers, selling Canberra over the years](https://www.abc.net.au/news/2026-12-13/history-of-canberra-tourism-exhibition/107492406)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+### US bird flu vaccine to be trialled in SA sea lions
+
+*2026-12-13 03:27｜Matthew Ward Agius and Peta Doherty*
+
+It is hoped a bird flu vaccine developed by a US company for cattle will see positive results in Australia's endemic endangered sea lions.
+
+> 原文出處：[US bird flu vaccine to be trialled in SA sea lions](https://www.abc.net.au/news/2026-12-13/us-bird-flu-vaccine-to-be-trialled-in-sa-sea-lions/107494100)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+### Protesters take to streets over new law banning Japanese princess from throne
+
+*2026-12-13 03:22*
+
+With popular Japanese Princess Aiko banned from becoming empress, her fans take to the streets in protest.
+
+> 原文出處：[Protesters take to streets over new law banning Japanese princess from throne](https://www.abc.net.au/news/2026-12-13/japan-princess-aiko-s-fans-protest-laws-that-prevent-her-rule/107494060)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+### Serbian government not ruling out sabotage after deadly explosion
+
+*2026-12-13 03:11*
+
+It is not clear what cause the huge multiple explosions at a TNT plant near Belgrade, but officials said that sabotage could not yet be ruled out.
+
+> 原文出處：[Serbian government not ruling out sabotage after deadly explosion](https://www.abc.net.au/news/2026-12-13/what-we-know-serbia-prva-iskra-explosion-why-it-matters/107493994)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+### How Kai went from sudden paralysis to world champ shredder
+
+*2026-12-13 03:08｜Annabelle Kablean and Fletcher Crowley*
+
+Emergency scans revealed a spinal condition so rare the doctors treating teen Kai Colless didn't recognise it. But he went from lying in a hospital bed unable to move to a world champion surfer just four months later.
+
+> 原文出處：[How Kai went from sudden paralysis to world champ shredder](https://www.abc.net.au/news/2026-12-13/kai-colless-para-surf-champion/107483446)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+### What happened when a cyber attack took major UK retailer offline for weeks?
+
+*2026-12-13 03:02*
+
+There are concerns Woolworths services could stay offline for weeks. That wouldn't be unprecedented.
+
+> 原文出處：[What happened when a cyber attack took major UK retailer offline for weeks?](https://www.abc.net.au/news/2026-12-13/marks-spencer-hack-downed-services-for-weeks/107483874)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ### Man charged over crash that left woman, 26, with critical injuries
 
 *2026-12-13 02:27｜Samantha Goerling*
@@ -8,23 +78,23 @@ A 27-year-old man is due to face court today after he allegedly drove into the c
 
 
 ---
-### Beyond the Valley, the New Year's festival using legacy for leverage
+### The Nelly Furtado gamble that changed Beyond The Valley
 
 *2026-12-13 02:00｜Courtney Fry*
 
 Stretching over the New Year's period, the Victorian festival has become a place to celebrate not just the turn of the calendar, but community, creativity and music.
 
-> 原文出處：[Beyond the Valley, the New Year's festival using legacy for leverage](https://www.abc.net.au/news/2026-12-13/beyond-the-valley-primer-history-co-founder-interview/107484876)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[The Nelly Furtado gamble that changed Beyond The Valley](https://www.abc.net.au/news/2026-12-13/beyond-the-valley-primer-history-co-founder-interview/107484876)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
-### Live: Aussies looking to extend lead as Perth Test goes down to wire
+### Live: Aussies survive run-out scare but lose Inglis early on day five
 
 *2026-12-13 01:52｜Chris De Silva and Henry Hanson*
 
-The Black Caps begin day five hoping for the quick wickets that could set up a famous win in the first Test at Perth Stadium. Follow live.
+Cam Green and Alex Carey narrowly avoid disaster but Josh Inglis falls to a questionable shot as New Zealand chases victory on a fascinating final day in Perth. Follow live.
 
-> 原文出處：[Live: Aussies looking to extend lead as Perth Test goes down to wire](https://www.abc.net.au/news/2026-12-13/live-updates-australia-vs-new-zealand-perth-test-day-five/107494002)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Live: Aussies survive run-out scare but lose Inglis early on day five](https://www.abc.net.au/news/2026-12-13/live-updates-australia-vs-new-zealand-perth-test-day-five/107494002)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -68,13 +138,13 @@ Advocates and First Nations mums forced to birth off country due to doctor short
 
 
 ---
-### Live: Tim Tszyu fights for world title against Erislandy Lara
+### Live: Aussie becomes world champion as Tszyu's title fight nears
 
 *2026-12-13 00:46｜Jon Healy*
 
 Tim Tszyu fights American Erislandy Lara in a middleweight bout on the Gold Coast for a chance to return to the ranks of world champions. Follow live.
 
-> 原文出處：[Live: Tim Tszyu fights for world title against Erislandy Lara](https://www.abc.net.au/news/2026-12-13/live-tim-tszyu-vs-erislandy-lara-boxing-fight/107492344)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Live: Aussie becomes world champion as Tszyu's title fight nears](https://www.abc.net.au/news/2026-12-13/live-tim-tszyu-vs-erislandy-lara-boxing-fight/107492344)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -175,73 +245,3 @@ First-time Queensland mango farmers say they have stumbled across a new crop wit
 Backup defibrillators are being placed in South Australian ambulances, as the Therapeutic Goods Administration continues to investigate issues with the current model used across the country.
 
 > 原文出處：[Backup ambulance defibrillators rolled out as paused model investigated](https://www.abc.net.au/news/2026-12-13/sa-ambulance-backup-defibrillators-roll-out-begins/107488552)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-### Donated gifts ensure aged care residents share the joy of Christmas
-
-*2026-12-12 21:20｜Kelsey Reid*
-
-Following its success at one aged care home last year, a gift-giving program that helps spread the joy of Christmas has been expanded.
-
-> 原文出處：[Donated gifts ensure aged care residents share the joy of Christmas](https://www.abc.net.au/news/2026-12-13/angel-trees-gifts-donated-for-aged-care-residents/107485308)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-### Logging contracts signed until 2040 to supply native forest wood
-
-*2026-12-12 21:17｜Adam Holmes*
-
-Tasmania's state-owned logging company has signed half of its contracts until 2040, arguing that incoming federal environmental law reforms are unlikely to have broad impacts on native forest log supply.
-
-> 原文出處：[Logging contracts signed until 2040 to supply native forest wood](https://www.abc.net.au/news/2026-12-13/tasmanian-native-log-supply-contracts-signed-until-2040/107489350)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-### State government again refuses to release taxpayer-funded market research
-
-*2026-12-12 21:12｜Alex Brewster*
-
-David Crisafulli has again refused to release the results of taxpayer-funded market research, after criticising former premier Annastacia Palaszczuk's decision to hide similar insights from voters.
-
-> 原文出處：[State government again refuses to release taxpayer-funded market research](https://www.abc.net.au/news/2026-12-13/qld-government-secret-market-research/107489996)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-### The tale of Brisbane's seedy, forgotten red-light district
-
-*2026-12-12 21:09｜Jordan Bissell*
-
-The area formerly known as Frog's Hollow is now home to trendy cafes, bookshops and office buildings, but it once had a seedy reputation and was associated with "moral decay".
-
-> 原文出處：[The tale of Brisbane's seedy, forgotten red-light district](https://www.abc.net.au/news/2026-12-13/qld-frogs-hollow-history-brisbane/107471188)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-### Researchers use beer-brewing technique to create fish-free omega-3
-
-*2026-12-12 21:00｜Lachie McLeod*
-
-Researchers have 18 months to prove a precision-fermentation process can halve the cost of omega-3 supplements.
-
-> 原文出處：[Researchers use beer-brewing technique to create fish-free omega-3](https://www.abc.net.au/news/2026-12-13/omega-3-scu-supplements-research/107403462)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-### Mementos from Bondi embody 'hope and compassion' out of darkness
-
-*2026-12-12 20:59｜Jessica Kidd*
-
-Hundreds of objects and eyewitness testimonies will form part of a new exhibition which charts the rise in racism towards Jewish Australians and the Bondi Beach terror attack.
-
-> 原文出處：[Mementos from Bondi embody 'hope and compassion' out of darkness](https://www.abc.net.au/news/2026-12-13/nsw-bondi-jewish-museum-flowers-objects-testimonies-exhibition/107487896)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-### Big Bash season launches in India as Scorchers down Renegades
-
-*2026-12-12 20:32*
-
-The BBL season opens in India, as the Scorchers overcome a shaky start to down the Renegades.
-
-> 原文出處：[Big Bash season launches in India as Scorchers down Renegades](https://www.abc.net.au/news/2026-12-13/bbl-season-starts-in-india-with-scorchers-beating-renegades/107493784)｜授權：版權屬澳洲廣播公司（ABC）及公眾

@@ -1,3 +1,19 @@
+### 越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程
+
+*2026-12-13 06:00｜更新：2026-12-13 06:06*
+
+据越通社特派记者报道，当地时间12月12日下午，越共中央总书记、国家主席苏林代表团一行抵达美国迈阿密，开始应美国总统唐纳德·J·特朗普的邀请出席2026年二十国集团（G20）峰会并开展双边活动。
+
+![越南外交部发言人范秋姮。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FkHpkfDs1HCUtht-DhR6j3Ln0nVqhVB_CThts4k7LkWfQwoj9qMUGSXA0R5hkKxNj%2Fvnanet-npn-3.jpg.avif&q=75)
+
+外交部例行记者会：越共中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
+
+12月10日下午，越南外交部发言人范秋姮在外交部例行记者会上表示，应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林将于12月12日至15日率领越南高级代表团赴美国出席二十国集团（G20）峰会并开展双边活动。
+
+> 原文出處：[越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程](https://zh.vietnamplus.vn/article-post272526.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
 ### 越南国会主席陈青敏见证越俄油气合作协议签署
 
 *2026-12-12 19:30｜更新：2026-12-12 19:35*
@@ -26,11 +42,43 @@
 
 
 ---
-### 越南2026年国际防务展赢得国际合作伙伴好评
+### 同塔省拓展海洋经济发展空间
 
-*2026-12-12 17:32｜更新：2026-12-12 17:41*
+*2026-12-13 09:58*
 
-出席2026年越南国际防务展的各国驻越大使、国际组织代表及外国代表团高度评价本届展会的规模和专业水平，认为展会为深化与越南在国防工业领域的合作提供了良好契机。
+落实同塔省委2026年9月23日颁布关于2026—2030年同塔省海洋经济发展及至2045年的愿景的第23-NQ/TU号决议，当地提出充分发挥海洋潜力和优势，打造快速、可持续发展的动力，并将海洋经济发展与环境保护、国防安全保障相结合的目标。
+
+![越南为海外侨胞知识分子掌握核心技术创造便利条件](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FC7MMHZ450-pVN3JsF5JXirecRdeThir4QC3m2vIi5CFhu4Ytg4LSqu1zWdJxPRxRy_pyCSANqtN2jz62whoOtP2eM3zW53z_jIHWxpVG-ILALNO_9XSehzRSM6WB28o7rDmR97CRYZbWgwWMysHs2Cb4aysxRyDP5fhan45hBvmBAlvG6rUjWCaDPI_KzR8n5giPAKJUMVL9BVaxJ2Y8lg%2Fvnanet_vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-nguoi-viet-nam-o-nuoc-ngoai-toan-the-gioi-lan-thu-5-9207100.jpg.avif&q=75)
+
+越南为海外侨胞知识分子掌握核心技术创造便利条件
+
+第五届全球海外越南人会议于12月9日下午正式闭幕，结束了12月8日至10日日程框架内的主要活动。众多海外侨胞知识分子建议从单纯联系转向务实科技合作，并与国家具体发展任务相结合；建立灵活的合作机制，加强全球越南裔专家队伍的联动，推动技术转让、技术自主以及高素质人才培养。
+
+> 原文出處：[同塔省拓展海洋经济发展空间](https://zh.vietnamplus.vn/article-post272525.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+### 同塔省新城边境乡发现44具烈士遗骸
+
+*2026-08-21 11:15｜更新：2026-08-21 14:39*
+
+8月21日上午，同塔省军事指挥部政治处K91队表示，经过14天的挖掘与搜寻，执行任务的力量在同塔省新城边境乡搜寻与归集了44具烈士遗骸。
+
+![2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk3Lt-bwn1cM1Bkps6pJiOXrieaxmkKVZmnGSi8h5dtkxD93KaYZ5EJC4g_82n_KhxBlFrWCUkH1V8ka0255THvVf_WV3N8nH_fe5Gv8ldzYAHtL-iFEjwAmfu6zCOmQuS3aJkkVhhLN7rfTgh2w32lpCdp6E30JmvkGCQ9PIZlnB%2Fvnanet_potal-cuc-thue-giai-dap-vuong-mac-cua-kieu-bao-ve-tam-hoan-xuat-canh-do-nghia-vu-thue-9212832.jpg.avif&q=75)
+
+正确认识欠税暂缓出境规定 助力海外侨胞安心回国过年
+
+2027年丁未年春节将至，海外越南人回国探亲、阖家团聚的需求日益增加。围绕欠税引发的相关问题，一些不准确甚至歪曲、误读法律规定的说法容易误导公众，使人误以为欠税人员将无法回国。事实上，暂缓出境与入境是两个不同的法律概念，适用范围必须明确区分；对有关部门正在采取的措施，也应客观看待，推动解决实际问题，切实保障民众的合法权益。
+
+> 原文出處：[同塔省新城边境乡发现44具烈士遗骸](https://zh.vietnamplus.vn/article-post267077.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+### 同塔省加快VNeID健康数据标准化进程
+
+*2026-08-01 16:18｜更新：2026-08-26 10:37*
+
+同塔省正加快推进健康数据标准化和互联互通的冲刺行动，力争实现90%以上居民在VNeID应用程序上建立电子健康档案。
 
 ![附图 图自越通社Vietnam+](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk9AkZpDDvUSEI7cCwgVlRGSsQHTTkWjAiS8zjEs4I8IsSV3GHBHeolrIznAaPAJVhA%2Fvnanet_thanh-pho-da-nang.jpg.avif&q=75)
 
@@ -38,7 +86,7 @@
 
 面对网络速度、传输容量、运行稳定性和数据安全等方面日益增长的需求，越南正从扩大数字服务覆盖范围转向提升基础设施自主掌控能力和服务质量，为新兴技术发展提供支撑，进一步提升其在地区数字生态系统中的地位，推动落实越共中央政治局2024年12月22日颁布的关于推动科技创新和国家数字化转型实现突破的第57-NQ/TW号决议。
 
-> 原文出處：[越南2026年国际防务展赢得国际合作伙伴好评](https://zh.vietnamplus.vn/article-post272515.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+> 原文出處：[同塔省加快VNeID健康数据标准化进程](https://zh.vietnamplus.vn/article-post267243.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -56,36 +104,6 @@
 
 
 ---
-### “百花步行”：越南传统服饰在河内街头绽放异彩
-
-*2026-11-26 08:00*
-
-第九届“百花步行”活动汇聚约800名身着传统服饰的参与者，参加在还剑湖及河内古街一带举行的巡游，展现越南传统服饰的独特魅力。
-
-![2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_01-isom-apec.jpg.avif&q=75)
-
-2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
-
-> 原文出處：[“百花步行”：越南传统服饰在河内街头绽放异彩](https://zh.vietnamplus.vn/article-post271635.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-### 越南文化日：让传统文化在社区中焕发活力
-
-*2026-11-24 10:00*
-
-从热闹喜庆的节庆鼓乐、身着传统服饰的巡游队伍，到独具特色的民间艺术表演，越南丰富多彩的民族文化在河内还剑湖周边的开放式空间中得到生动展现，吸引众多民众和游客前来参与。
-
-![越老推动在CLMV和ACMECS框架下开展务实高效合作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fkq-r0hqTrT8ZUQM7fQ-9lDaJepTPIeRxAkJzL_yvPJR5CamPClzoznaFkAOKsrOEm8dplcZCB65tQYF8lleuIde7iOCBeVVy-PqWQJdsXsCicbBjAUEbm8Qvm7qsIQX7KC0DvYovuW-m7AyndehvKPhimoqlsIb28ULQZDmoca-RTaHk-KOBlaMXPUDCml9M%2Fts-sxtt-15691-viet-nam-lao-thuc-day-hop-tac-thuc-chat-hieu-qua-trong-clmv-va-acmecs-ottmp4-snapshot-0016670.jpg.avif&q=75)
-
-越老推动在CLMV和ACMECS框架下开展务实高效合作
-
-应越南政府总理黎明兴及夫人邀请，老挝人民民主共和国政府总理沙伦塞·贡马西（Saleumxay Kommasith）及夫人将于2026年11月27日至28日对越南进行正式访问，并出席第12届柬埔寨—老挝—缅甸—越南合作峰会（CLMV-12）和第11届伊洛瓦底江—湄南河—湄公河经济合作战略峰会（ACMECS-11）。值此之际，越通社记者就此访的意义、双方合作期待以及越南在推动湄公河次区域合作中的作用，对老挝驻越南大使坎葆·恩塔万（Khamphao Ernthavanh）进行了专访。
-
-> 原文出處：[越南文化日：让传统文化在社区中焕发活力](https://zh.vietnamplus.vn/article-post271610.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
 ### 2026年前11个月货物进出口总额增长 35.2%
 
 *2026-12-13 07:30*
@@ -99,22 +117,6 @@
 国际旅游杂志《孤独星球》（Lonely Planet）将岘港列为圣诞至新年前夕期间全球十大最佳旅游目的地之一，排名第四。该市凭借其海滨风光与山地景观的和谐交融、地道美食，以及邻近多处联合国教科文组织世界遗产的地理优势而备受推崇。岘港跻身《孤独星球》年终假期推荐目的地榜单第四位，进一步彰显了这座城市在国际旅游版图上日益增长的吸引力。
 
 > 原文出處：[2026年前11个月货物进出口总额增长 35.2%](https://zh.vietnamplus.vn/article-post272195.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-### 越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程
-
-*2026-12-13 06:00｜更新：2026-12-13 06:06*
-
-据越通社特派记者报道，当地时间12月12日下午，越共中央总书记、国家主席苏林代表团一行抵达美国迈阿密，开始应美国总统唐纳德·J·特朗普的邀请出席2026年二十国集团（G20）峰会并开展双边活动。
-
-![越南外交部发言人范秋姮。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FkHpkfDs1HCUtht-DhR6j3Ln0nVqhVB_CThts4k7LkWfQwoj9qMUGSXA0R5hkKxNj%2Fvnanet-npn-3.jpg.avif&q=75)
-
-外交部例行记者会：越共中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
-
-12月10日下午，越南外交部发言人范秋姮在外交部例行记者会上表示，应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林将于12月12日至15日率领越南高级代表团赴美国出席二十国集团（G20）峰会并开展双边活动。
-
-> 原文出處：[越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程](https://zh.vietnamplus.vn/article-post272526.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -556,22 +558,6 @@
 
 
 ---
-### 越南年货礼品市场提前升温
-
-*2026-12-11 17:33｜更新：2026-12-11 18:06*
-
-尽管距离2027丁未年春节还有近两个月时间，但在各大零售商、生产企业及地方特产加工单位的积极参与下，越南年货礼品市场已提前热闹起来。在胡志明市全面促进消费计划的推动下，企业的主动布局正为提升购买力和拓宽越南商品销路创造空间。
-
-![优势出口商品，吸引了大量国际进口商和采购商的关注。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FkXxg3NkhI7-iLh4dF-P8AsgkpdnMwPpXYYSNmvmN60MK395Px3Ah_mbb7vKpuPLoRE4rKx0RjoRfTIZzZ_RSRmWTIjL1FIAnr5Sae16CBIlJ6iEBCrTxJKwrakirHuNIGp6h4IUEpwbbBqhIvzD9tuwdVtbAfL33vB1uKIIB_H6mjzQBy7JQ1BfhsrgzCq3R%2Fvnanet_vna-potal-san-pham-thu-cong-my-nghe-viet-nam-gay-an-tuong-tai-mega-show-hong-kong-2026-9101369.jpg.avif&q=75)
-
-越南手工艺品在2026香港 MEGA SHOW 展上令人瞩目
-
-10月20日，2026年香港玩具礼品展暨亚洲赠品及家居用品展一期（Mega Show Part 1）在中国香港特别行政区香港会议展览中心（HKCEC）开幕。展会将持续至10月23日，汇聚数千个国际展位，为越南企业推广产品、寻找合作伙伴和拓展出口市场创造机会。
-
-> 原文出處：[越南年货礼品市场提前升温](https://zh.vietnamplus.vn/article-post272480.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
 ### 琉璃瓦：顺化宫廷建筑的灵魂
 
 *2026-12-12 08:15｜更新：2026-12-12 08:22*
@@ -827,6 +813,22 @@
 历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
 
 > 原文出處：[2026年越南数字内容创作奖：弘扬数字内容创作中的正向价值](https://zh.vietnamplus.vn/article-post272506.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+### 越南2026年国际防务展赢得国际合作伙伴好评
+
+*2026-12-12 17:32｜更新：2026-12-12 17:41*
+
+出席2026年越南国际防务展的各国驻越大使、国际组织代表及外国代表团高度评价本届展会的规模和专业水平，认为展会为深化与越南在国防工业领域的合作提供了良好契机。
+
+![附图 图自越通社Vietnam+](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk9AkZpDDvUSEI7cCwgVlRGSsQHTTkWjAiS8zjEs4I8IsSV3GHBHeolrIznAaPAJVhA%2Fvnanet_thanh-pho-da-nang.jpg.avif&q=75)
+
+越南数字基础设施加快向现代化、一体化发展
+
+面对网络速度、传输容量、运行稳定性和数据安全等方面日益增长的需求，越南正从扩大数字服务覆盖范围转向提升基础设施自主掌控能力和服务质量，为新兴技术发展提供支撑，进一步提升其在地区数字生态系统中的地位，推动落实越共中央政治局2024年12月22日颁布的关于推动科技创新和国家数字化转型实现突破的第57-NQ/TW号决议。
+
+> 原文出處：[越南2026年国际防务展赢得国际合作伙伴好评](https://zh.vietnamplus.vn/article-post272515.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---

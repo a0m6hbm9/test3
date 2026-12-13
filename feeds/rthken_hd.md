@@ -1,3 +1,43 @@
+### Vance declares 'era of globalisation is over'
+
+*2026-12-13 11:30*
+
+Vance declares 'era of globalisation is over'
+
+2026-12-13 HKT 11:30
+
+![In a speech to US executives from some of America's biggest companies, JD Vance said the era of unfettered global trade was drawing to a close. Photo: Reuters](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881332_1_20261213113010.jpg&q=75)
+
+In a speech to US executives from some of America's biggest companies, JD Vance said the era of unfettered global trade was drawing to a close. Photo: Reuters
+
+US Vice President JD Vance proclaimed the end of globalism in an address to American industry executives in Florida on Saturday ahead of next week's G20 leaders summit, and said companies needed to better reward employees or face revolt. Vance, 42, who has sought to position himself as US President Donald Trump's successor, emphasised the need for a new brand of economic populism, urging companies to offer workers perks such as stock ownership as artificial intelligence encroaches on jobs. "So let me say it loud and clear today: The era of globalism is over," Vance told the G20 Business Roundtable event on the sidelines of a meeting of leaders from the world's biggest economies. Vance this month offered his clearest vision yet for a possible 2028 presidential campaign, while saying the Republican Party and administration have not done enough to address voters' economic frustrations, corporations also must do more on that front, he said on Saturday. "Either industry leaders, like all of you, will allow your countrymen to share in the prosperity they helped you create, or we're going to get socialism," Vance said. "I think that is really the path before us ... make sure the economy produces enough good jobs, enough steady hours, enough good benefits, and enough pay increases so that every American who works hard and plays by the rules can support a family." He urged executives to give employees a stake in their companies' success by offering them equity. "Make sure the executives aren't the only ones getting stock," he said. "Give ownership to the workers on the line, at the counter, to the guys driving the trucks." The Business Roundtable did not respond to a request for comment. During remarks at the event at Trump's golf club near Miami, Vance invoked former US president Ronald Reagan, whom Republicans revere for his stance against big government and espousal of conservative values, while drawing a line to Trump and himself. Even Democrats have moved closer to Reagan's vision, Vance said, citing former president Bill Clinton's 1996 statement that "the era of big government is over." The vice president pointed to some Democrats' support for moves to bring manufacturing back to the US. "And virtually no member of Congress will stand up and celebrate an offshored factory as the efficient relocation of capital that benefits us all," he said, adding that Trump's "Make America Great Again" initiatives have won the day. Immediately after last month's midterm elections in which Democrats made big gains, Vance identified war with Iran as the main cause of Republican losses. He has since shifted his messaging to focus on economic issues behind voter discontent. Vance has not said he will run for president in 2028, but polls indicate he is a frontrunner among possible Republican candidates, along with Secretary of State Marco Rubio, a Florida native who has strong support among Latinos. In recent remarks, and again on Saturday, Vance has seized on concern about unregulated AI and high healthcare costs. As technology continues to improve companies' output, employees must not be left behind, he said. "If that boom in productivity isn't accompanied by an increase in workers' wages, then we will have built the most productive economy in the history of the world, and the angriest population in the world to go along with it," he said. "That is a dangerous combination, my friends." (Reuters)
+
+Edited by Tony Sabine
+
+> 原文出處：[Vance declares 'era of globalisation is over'](https://news.rthk.hk/rthk/en/component/k2/1881332-20261213.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+### Canada, India agree to slash or eliminate most tariffs
+
+*2026-12-13 11:22*
+
+Canada, India agree to slash or eliminate most tariffs
+
+2026-12-13 HKT 11:22
+
+![Canadian Prime Minister Mark Carney hailed the agreement with India as one of the most significant ever for Canada. Photo: Reuters](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881331_1_20261213112240.jpg&q=75)
+
+Canadian Prime Minister Mark Carney hailed the agreement with India as one of the most significant ever for Canada. Photo: Reuters
+
+India has agreed to buy Canadian crops like lentils and yellow peas up to a certain volume without imposing tariffs, Canada's international trade minister said on Saturday, as the countries wrapped up talks on a major trade deal that would allow Ottawa to diversify away from the US. The deal, which must go through a legal review and be debated in Parliament before being ratified, will also include Canadian pension fund investments into Indian projects, Maninder Sidhu said in an interview. Earlier in the day, Prime Minister Mark Carney said the two sides have completed negotiations on the Comprehensive Economic Partnership Agreement that will eliminate or reduce tariffs on 95 percent of bilateral trade. Carney made the announcement as he hosted Indian Prime Minister Narendra Modi in Ottawa. "It will be among the most important agreements to Canada’s ambitious strategy to diversify our partners," he said. Canada has been trying to diversify away from its biggest trading partner, the US, after President Donald Trump's administration imposed tariffs on Canadian goods, hitting Canada's exports and slowing its economy. Indian High Commissioner Dinesh Patnaik told Reuters this week that India wanted Canada to commit to long-term investment potentially worth more than US$100 billion in return for greater access to its agriculture market. Sidhu did not confirm that amount but said: "There is an appetite to do more from our pension funds." He said the funds are keen to invest in India's nuclear sector and airports. He said the talks also involved bringing Indian investments into Canadian supply lines. "This will enable hundreds of billions of dollars of more investments both ways," he said. Carney said Canada has secured supply agreements with India on agricultural products. "What my farmers wanted was certainty, and we've got them certainty," he said, adding that India has promised tariff rate quotas, which allow a set volume of imports at no duty, for Canadian pulse crops. He declined to specify the volumes under the quota. Sidhu said tariffs on several other agricultural products have been reduced to zero as have tariffs on aerospace exports, which could benefit Canadian companies such as Bombardier and CAE. The two countries also signed 11 agreements on areas including skills, food safety, defence cooperation and civil aviation. The deal with India caps a tumultuous year in which Carney failed to secure a trade deal with the US, but improved diplomatic relations and struck deeper trading partnerships with China and India. Carney has vowed to double Canada's non-US exports by 2035, and has criss-crossed the world this year to boost trade and court billions in investments from Southeast Asia to Japan and the Middle East to Europe. "India believes that in the world of today we do not need new blocs, but new partnerships," Modi said, delivering his remarks in Hindi. He called the finalisation of the comprehensive trade deal a milestone in Canada-India relations. The agreement also marks a repair in ties that frayed in 2023, when then-Prime Minister Justin Trudeau said Canada was investigating credible allegations linking Indian government agents to the killing of Sikh separatist Hardeep Singh Nijjar in British Columbia. India denied the allegation. (Reuters)
+
+Edited by Tony Sabine
+
+> 原文出處：[Canada, India agree to slash or eliminate most tariffs](https://news.rthk.hk/rthk/en/component/k2/1881331-20261213.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
 ### Thousands rally against AfD party's rise to power
 
 *2026-12-13 09:11*
@@ -1969,45 +2009,3 @@ A Transport Department official on Wednesday said the government struck a balanc
 Edited by Edmond Fong
 
 > 原文出處：['Fare hike requests for buses carefully scrutinised'](https://news.rthk.hk/rthk/en/component/k2/1880861-20261209.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-### China CPI up 0.6pc last month
-
-*2026-12-09 12:07*
-
-China's consumer price index, a main gauge of inflation, rose 0.6 percent year on year in November, the National Bu...
-
-China CPI up 0.6pc last month
-
-2026-12-09 HKT 12:07
-
-China's consumer price index, a main gauge of inflation, rose 0.6 percent year on year in November, the National Bureau of Statistics said on Wednesday. That compared with a 0.7 percent rise the month before. On a monthly basis, the CPI was down 0.2 percent. In the first 11 months of the year, the index rose 0.9 percent year on year on average. In November, food prices fell 3.7 percent year on year, while non-food prices rose 1.6 percent. Prices of consumer goods increased 0.4 percent and service prices went up 1 percent. Analysts said a recent rally in stocks, sparked by Beijing's pledge to expand the role of state-backed investors in stabilising the market, has helped steady retail investor sentiment. Meanwhile, the producer price index, which measures costs for goods at the factory gate, went up 5.3 percent year on year in November. The index rose 5.7 percent in October. The moderation from a near 4-1/2-year high comes as price pressures eased due to lower oil prices. In November, crude posted its first monthly decline since June as Middle Eastern producers exported at a robust pace despite the US-Israeli war on Iran, easing a key source of imported inflation pressure in China. (Xinhua/Reuters)
-
-Edited by Edmond Fong
-
-> 原文出處：[China CPI up 0.6pc last month](https://news.rthk.hk/rthk/en/component/k2/1880860-20261209.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-### HKO issues first-ever December rainstorm warning
-
-*2026-12-09 11:23*
-
-HKO issues first-ever December rainstorm warning
-
-2026-12-09 HKT 11:23
-
-![Heavy rain lashes Hong Kong on Wednesday. Photo: RTHK](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880848_2_20261209113142.jpg&q=75)
-
-Heavy rain lashes Hong Kong on Wednesday. Photo: RTHK
-
-Benjamin Horton speaks to Raymond Yeung
-
-The Observatory on Wednesday issued its first-ever rainstorm warning in December since the warning system was established in 1998. The Amber Rainstorm Warning was issued at 7.50am. The signal was in effect for nearly four hours before it was cancelled at 11.45am. Thunderstorms were also recorded at the forecaster's headquarters in Tsim Sha Tsui, marking the first time they have been logged in December since full records began in 1947. The Observatory warned that there would be flooding in some low-lying and poorly drained areas, adding that heavy rain may bring about flash floods. According to the Observatory's database, the Amber Rainstorm Warning has been issued once in January, in 2016; twice in February, in 2019 and 2020; and three times in November, in 2006, 2022 and 2026. Benjamin Horton, the dean of the School of Energy and Environment at City University of Hong Kong, said the unseasonally wet conditions are caused by multiple factors. "It's resolving around some unusual weather conditions that are occurring in South China that are interacting with weather fronts to cause this warning regarding thunderstorms," he said. "The second aspect is that it's associated with El Niño. El Niño is causing it to be abnormally warm, it's a very, very strong El Niño. Hong Kong has just recorded its warmest day in December since records began. "And then thirdly we have climate change, which is making things or extremes much more frequent nowadays." _____________________________
-
-Last updated: 2026-12-09 HKT 14:02
-
-Edited by Edmond Fong
-
-> 原文出處：[HKO issues first-ever December rainstorm warning](https://news.rthk.hk/rthk/en/component/k2/1880848-20261209.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾

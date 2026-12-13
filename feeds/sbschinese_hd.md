@@ -88,7 +88,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 13 December 2026 10:33 am
 
-Updated 2 hrs ago, 11:43 am
+Updated 3 hrs ago, 11:43 am
 
 保持全球最長壽在世人士紀錄的英國人瑞卡特姆 (Ethel Caterham) 離世，享年 117 歲。
 
@@ -744,6 +744,36 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 
 
 ---
+### 我們的團隊 - Meet the Cantonese team
+
+*2014-09-26 14:09*
+
+我們的團隊 - Meet the Cantonese team
+
+SBS 廣東話節目報道澳洲各大城市、中、港、台及全球新聞，並在各地設有廣東話通訊員，搜羅當地人文時事與趣聞。
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvideocdn-sbs.akamaized.net%2Fu%2Fvideo%2FSBS%2Fmanaged%2Fimages%2F2025%2F06%2F16%2F2433461315812_06160406_image162505_full.jpg&q=75)
+
+SBS廣東話電台節目，每日上午9點透過SBS Radio 1收聽我們的廣東話節目。報道澳洲各大城市、中、港、台及國際新聞，並在全球各地設有廣東話通訊員，搜羅當地人文時事與趣聞。
+
+31 December 2024 11:23 am
+
+Skip to article content
+
+為加強澳洲廣東話社群的凝聚力，專題節目訪問來自社會各層面的專家與人物，探討澳洲生活、移民政策、中西醫療、親子教育等議題，亦會播出電影藝術、烹飪及創業等環節。
+
+廣東話節目周一至周日，早上 9 至 11 時；周二至周五早上 10 時半至 11 時，邀請嘉賓與聽眾及網上朋友互動交流。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+Share this with family and friends
+
+> 原文出處：[我們的團隊 - Meet the Cantonese team](https://www.sbs.com.au/language/chinese/zh-hant/article/meet-the-cantonese-team/zyzswxw37)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
 ### 阿尔巴尼斯赴美出席G20峰会 网络安全与AI成重点议题
 
 *2026-12-12 08:27*
@@ -785,33 +815,3 @@ Published 12 December 2026 8:27 am
 Share this with family and friends
 
 > 原文出處：[阿尔巴尼斯赴美出席G20峰会 网络安全与AI成重点议题](https://www.sbs.com.au/language/chinese/zh-hans/article/the-prime-minister-to-raise-cyber-security-and-artificial-intelligence-concerns-at-g20-summit-in-america/zuj6g5oqq)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-### 我們的團隊 - Meet the Cantonese team
-
-*2014-09-26 14:09*
-
-我們的團隊 - Meet the Cantonese team
-
-SBS 廣東話節目報道澳洲各大城市、中、港、台及全球新聞，並在各地設有廣東話通訊員，搜羅當地人文時事與趣聞。
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvideocdn-sbs.akamaized.net%2Fu%2Fvideo%2FSBS%2Fmanaged%2Fimages%2F2025%2F06%2F16%2F2433461315812_06160406_image162505_full.jpg&q=75)
-
-SBS廣東話電台節目，每日上午9點透過SBS Radio 1收聽我們的廣東話節目。報道澳洲各大城市、中、港、台及國際新聞，並在全球各地設有廣東話通訊員，搜羅當地人文時事與趣聞。
-
-31 December 2024 11:23 am
-
-Skip to article content
-
-為加強澳洲廣東話社群的凝聚力，專題節目訪問來自社會各層面的專家與人物，探討澳洲生活、移民政策、中西醫療、親子教育等議題，亦會播出電影藝術、烹飪及創業等環節。
-
-廣東話節目周一至周日，早上 9 至 11 時；周二至周五早上 10 時半至 11 時，邀請嘉賓與聽眾及網上朋友互動交流。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-> 原文出處：[我們的團隊 - Meet the Cantonese team](https://www.sbs.com.au/language/chinese/zh-hant/article/meet-the-cantonese-team/zyzswxw37)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾

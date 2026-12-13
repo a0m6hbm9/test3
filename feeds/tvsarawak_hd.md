@@ -126,6 +126,36 @@
 
 
 ---
+### Jarak bukan penghalang dua beradik pulang mengundi - TVS
+
+*2026-12-12 08:14｜更新：2026-12-12 08:16*
+
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-6-4.png&q=75)
+
+SRI AMAN, 12 Dis: Wajah seiras sehingga sering disangka kembar, dua beradik, Dayang Nur Ainina Abg Mohamad, 35, dan adiknya, Dayang Nur Fatima Abg Mohamad, 31, mencuri perhatian apabila hadir bersama menunaikan tanggungjawab sebagai pengundi pada Pilihan Raya Umum (PRU) Dewan Undangan Negeri (DUN) Sarawak ke-13.
+
+Walaupun menetap dan bekerja di luar Sri Aman, kedua-duanya sanggup pulang ke kampung halaman bagi menunaikan hak sebagai pengundi serta memilih wakil rakyat yang bakal menentukan hala tuju pembangunan kawasan berkenaan.
+
+Bagi Dayang Nur Fatima yang bekerja di Kuala Lumpur, kepulangannya kali ini cukup bermakna apabila beliau baru tiba dari ibu negara pada malam sebelum hari pengundian.
+
+Beliau berkata, ini merupakan kali kedua dirinya menunaikan tanggungjawab sebagai pengundi dan mengakui sedikit gementar menghadapi suasana pilihan raya kali ini.
+
+“Saya datang dari Kuala Lumpur. Saya bertugas di Kuala Lumpur dan baru sampai malam tadi. Saya pulang untuk menunaikan kewajipan PRN Sarawak kali ini.
+
+“Ini adalah kali kedua saya mengundi. Saya rasa agak gementar. Saya harapkan yang terbaik untuk Sarawak,” katanya ketika ditemui TVS di pusat mengundi SK St Luke, hari ini.
+
+Sementara itu, kakaknya, Dayang Nur Ainina yang bekerja di Kuching berkata, mereka berdua bertolak pulang ke Sri Aman bersama-sama pada malam sebelumnya bagi memastikan tidak terlepas peluang menunaikan tanggungjawab tersebut.
+
+Menurutnya, antara perkara utama yang dipertimbangkan sebelum membuat pilihan ialah keupayaan dan kewibawaan calon untuk membawa pembangunan terbaik kepada Sri Aman.
+
+“Persiapan sebelum mengundi ialah memilih pemimpin yang betul-betul berwibawa, siapa yang dapat mengangkat Sri Aman dengan sebaik-baiknya,” ujarnya.
+
+Selesai mengundi, kedua-duanya akan kembali ke tempat kerja masing-masing, dengan Dayang Nur Ainina menuju ke Kuching manakala adiknya kembali ke Kuala Lumpur.-TVS
+
+> 原文出處：[Jarak bukan penghalang dua beradik pulang mengundi - TVS](https://www.tvsarawak.my/2026/12/12/jarak-bukan-penghalang-dua-beradik-pulang-mengundi/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
 ### 法迪拉：冀砂选投票率突破60% - TVS
 
 *2026-12-12 09:02*
@@ -160,36 +190,6 @@
 
 
 ---
-### Jarak bukan penghalang dua beradik pulang mengundi - TVS
-
-*2026-12-12 08:14｜更新：2026-12-12 08:16*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-6-4.png&q=75)
-
-SRI AMAN, 12 Dis: Wajah seiras sehingga sering disangka kembar, dua beradik, Dayang Nur Ainina Abg Mohamad, 35, dan adiknya, Dayang Nur Fatima Abg Mohamad, 31, mencuri perhatian apabila hadir bersama menunaikan tanggungjawab sebagai pengundi pada Pilihan Raya Umum (PRU) Dewan Undangan Negeri (DUN) Sarawak ke-13.
-
-Walaupun menetap dan bekerja di luar Sri Aman, kedua-duanya sanggup pulang ke kampung halaman bagi menunaikan hak sebagai pengundi serta memilih wakil rakyat yang bakal menentukan hala tuju pembangunan kawasan berkenaan.
-
-Bagi Dayang Nur Fatima yang bekerja di Kuala Lumpur, kepulangannya kali ini cukup bermakna apabila beliau baru tiba dari ibu negara pada malam sebelum hari pengundian.
-
-Beliau berkata, ini merupakan kali kedua dirinya menunaikan tanggungjawab sebagai pengundi dan mengakui sedikit gementar menghadapi suasana pilihan raya kali ini.
-
-“Saya datang dari Kuala Lumpur. Saya bertugas di Kuala Lumpur dan baru sampai malam tadi. Saya pulang untuk menunaikan kewajipan PRN Sarawak kali ini.
-
-“Ini adalah kali kedua saya mengundi. Saya rasa agak gementar. Saya harapkan yang terbaik untuk Sarawak,” katanya ketika ditemui TVS di pusat mengundi SK St Luke, hari ini.
-
-Sementara itu, kakaknya, Dayang Nur Ainina yang bekerja di Kuching berkata, mereka berdua bertolak pulang ke Sri Aman bersama-sama pada malam sebelumnya bagi memastikan tidak terlepas peluang menunaikan tanggungjawab tersebut.
-
-Menurutnya, antara perkara utama yang dipertimbangkan sebelum membuat pilihan ialah keupayaan dan kewibawaan calon untuk membawa pembangunan terbaik kepada Sri Aman.
-
-“Persiapan sebelum mengundi ialah memilih pemimpin yang betul-betul berwibawa, siapa yang dapat mengangkat Sri Aman dengan sebaik-baiknya,” ujarnya.
-
-Selesai mengundi, kedua-duanya akan kembali ke tempat kerja masing-masing, dengan Dayang Nur Ainina menuju ke Kuching manakala adiknya kembali ke Kuala Lumpur.-TVS
-
-> 原文出處：[Jarak bukan penghalang dua beradik pulang mengundi - TVS](https://www.tvsarawak.my/2026/12/12/jarak-bukan-penghalang-dua-beradik-pulang-mengundi/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
 ### 峇卡拉兰国小选票箱 乘直升机运抵计票中心 - TVS
 
 *2026-12-12 08:58*
@@ -212,22 +212,26 @@ Selesai mengundi, kedua-duanya akan kembali ke tempat kerja masing-masing, denga
 
 
 ---
-### 峇旺阿山投票结束 投票率达64.48% - TVS
+### Keputusan Belaga ditangguh esok susulan satu peti undi belum tiba - TVS
 
-*2026-12-12 08:50*
+*2026-12-12 13:31｜更新：2026-12-12 13:32*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-12-at-2.44.18-PM-e1797058400726.jpeg&q=75)
+![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FUnknown-42.jpg&q=75)
 
-（诗巫12日讯）截至今天下午2时，峇旺阿山选区全部25个投票中心的9个已经关闭。投票率达到64.48%，共有1万4527名选民完成投票。
+BELAGA, 12 Dis: Keputusan rasmi bagi kerusi Dewan Undangan Negeri (DUN) Belaga pada Pilihan Raya Umum (PRU) DUN Sarawak Ke-13 ditangguhkan esok, Ahad (13 Disember), berikutan sebuah daripada keseluruhan 49 peti undi masih belum tiba di Pusat Penjumlahan Rasmi Undi (PPRU).
 
-其余16个投票中心将陆续关闭，整个投票程序预计于今天下午5时30分结束。
+Pegawai Pengurus Pilihan Raya bagi DUN Belaga, Bidah Lujah memaklumkan sebanyak 48 daripada keseluruhan 49 peti undi telah diterima di PPRU setakat pukul 9 malam ini.
 
-由于部分投票中心的选民人数较少，尤其是位于内陆地区及长屋的投票中心，因此提早结束投票。
+“Sehingga jam 9 malam, sebanyak 48 daripada 49 peti undi telah diterima oleh Pegawai Pengurus di Pusat Penjumlahan Rasmi Undi,” menurut kenyataan itu.
 
-本届砂选举，峇旺阿山选区共有2万2832名注册选民，包括2万2776名普通选民及56名提前投票选民，其中1346人是首次投票。
+Bagaimanapun, sebuah lagi peti undi dari Pusat Mengundi Rumah Gendang Sg Pila, Metah Merit masih belum dapat dibawa ke pusat penjumlahan berikutan faktor keselamatan petugas dan kekangan logistik.
 
-从选民结构比例来看，伊班裔占45.7%，华裔则占45.3%。
+“Peti undi berkenaan masih tidak dapat dibawa ke PPRU berikutan isu keselamatan petugas dan logistik, memandangkan tiada akses jalan darat yang boleh digunakan,” katanya semasa mengumumkan keputusan PRU DUN Belaga, pada Sabtu
 
-所有投票程序结束后，选票箱将送往诗巫室内体育馆计票中心，进行开票及计票工作。
+Sehubungan itu, keputusan keseluruhan bagi kerusi DUN Belaga hanya akan diumumkan pada Ahad, 13 Disember.
 
-> 原文出處：[峇旺阿山投票结束 投票率达64.48% - TVS](https://www.tvsarawak.my/2026/12/12/%e5%b3%87%e6%97%ba%e9%98%bf%e5%b1%b1%e6%8a%95%e7%a5%a8%e7%bb%93%e6%9d%9f-%e6%8a%95%e7%a5%a8%e7%8e%87%e8%be%be64-48/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+Penangguhan tersebut dibuat selaras dengan Peraturan 25A(3), Peraturan-Peraturan Pilihan Raya (Perjalanan Pilihan Raya) 1981.
+
+Kerusi berkenaan menyaksikan pertandingan dua penjuru antara calon Gabungan Parti Sarawak (GPS), Datuk Liwan Lagang dan calon Parti Bansa Dayak Sarawak (PBDS), Richard Saging. -TVS
+
+> 原文出處：[Keputusan Belaga ditangguh esok susulan satu peti undi belum tiba - TVS](https://www.tvsarawak.my/2026/12/12/keputusan-belaga-ditangguh-esok-susulan-satu-peti-undi-belum-tiba/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾

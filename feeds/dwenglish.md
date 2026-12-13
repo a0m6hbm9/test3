@@ -1,3 +1,13 @@
+### Haiti: Gang violence near capital city sees thousands evacuated
+
+*2026-12-13 03:19*
+
+Thousands of people caught in the violence between international security forces and local gangs in Carrefour were evacuated to safety. The city is right next to Haiti's capital.
+
+> 原文出處：[Haiti: Gang violence near capital city sees thousands evacuated](https://www.dw.com/en/haiti-gang-violence-near-capital-city-sees-thousands-evacuated/a-80210976?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ### G20 summit: US downplays expectations for Trump-Xi dinner
 
 *2026-12-13 02:01*
@@ -12,7 +22,7 @@ Donald Trump and Xi Jinping are set to meet for the fourth time this year on Tue
 
 *2026-12-12 23:35*
 
-"National Jacky Liang Day" rallies are underway in the US in the wake of a brutal murder in New York City. The killing has set off a political blame game, with President Donald Trump among the loudest voices.
+"National Jacky Liang Day" rallies are underway in the US in the wake of a brutal attack in New York City.
 
 > 原文出處：[Rallies and recrimination in wake of brutal NY killing of Asian cook](https://www.dw.com/en/rallies-and-recrimination-in-wake-of-brutal-ny-killing-of-asian-cook/a-80210725?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
@@ -185,16 +195,6 @@ A cyberattack on a third-party payment provider exposed the personal information
 The Iraqi man is believed to have ties to the "Islamic State" (IS) terror group, police said. Authorities also warned that the threat to Christmas markets across Germany remains "high."
 
 > 原文出處：[Man held over suspected Cologne Christmas market attack plot](https://www.dw.com/en/man-held-over-suspected-cologne-christmas-market-attack-plot/a-80206348?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-### Milwaukee shooting: Gunman kills 1, injures 1 outside mosque
-
-*2026-12-12 00:14*
-
-Police are treating the shooting as a "targeted attack on the Muslim community." Ballistic armor emblazoned with a swastika belonging to the suspect was recovered from the scene.
-
-> 原文出處：[Milwaukee shooting: Gunman kills 1, injures 1 outside mosque](https://www.dw.com/en/milwaukee-shooting-gunman-kills-1-injures-1-outside-mosque/a-80205992?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

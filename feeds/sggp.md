@@ -40,6 +40,20 @@
 
 
 ---
+### 越南国会主席陈青敏及夫人圆满结束对俄罗斯联邦的正式访问
+
+*2026-12-13 10:16*
+
+12月13日上午，越南国会主席陈青敏及夫人阮氏青娥率领越南高级代表团已回到首都河内，圆满结束对俄罗斯联邦进行的正式访问，并共同主持越南国会与俄罗斯联邦国家杜马议会合作委员会第五次会议。
+
+![美国“斯特赖克”M1256A1装甲车在室外展区公开展示。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fanh-dsc-9562-7432-9336-155-5143.jpg&q=75)
+
+2026年越南国际防务展多国的先进武器装备集中亮相，令观众大饱眼福
+
+> 原文出處：[越南国会主席陈青敏及夫人圆满结束对俄罗斯联邦的正式访问](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E5%9B%BD%E4%BC%9A%E4%B8%BB%E5%B8%AD%E9%99%88%E9%9D%92%E6%95%8F%E5%8F%8A%E5%A4%AB%E4%BA%BA%E5%9C%86%E6%BB%A1%E7%BB%93%E6%9D%9F%E5%AF%B9%E4%BF%84%E7%BD%97%E6%96%AF%E8%81%94%E9%82%A6%E7%9A%84%E6%AD%A3%E5%BC%8F%E8%AE%BF%E9%97%AE-post147634.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ### 越南国会主席陈青敏见证越俄油气合作协议签署
 
 *2026-12-12 21:20*
@@ -82,20 +96,6 @@
 
 
 ---
-### 越南国会主席陈青敏会见俄罗斯联邦共产党主席久加诺夫
-
-*2026-12-12 17:10*
-
-越通社特派记者报道，当地时间12月12日上午，在对俄罗斯进行正式访问期间，越南国会主席陈青敏在莫斯科会见了俄罗斯联邦共产党主席根纳季·久加诺夫及该党领导人。
-
-![美国“斯特赖克”M1256A1装甲车在室外展区公开展示。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fanh-dsc-9562-7432-9336-155-5143.jpg&q=75)
-
-2026年越南国际防务展多国的先进武器装备集中亮相，令观众大饱眼福
-
-> 原文出處：[越南国会主席陈青敏会见俄罗斯联邦共产党主席久加诺夫](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E5%9B%BD%E4%BC%9A%E4%B8%BB%E5%B8%AD%E9%99%88%E9%9D%92%E6%95%8F%E4%BC%9A%E8%A7%81%E4%BF%84%E7%BD%97%E6%96%AF%E8%81%94%E9%82%A6%E5%85%B1%E4%BA%A7%E5%85%9A%E4%B8%BB%E5%B8%AD%E4%B9%85%E5%8A%A0%E8%AF%BA%E5%A4%AB-post147619.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
 ### 左关坊与各华人会馆值建军节探访第四海军区
 
 *2026-12-12 19:47｜更新：2026-12-12 21:52*
@@ -107,6 +107,48 @@
 胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事
 
 > 原文出處：[左关坊与各华人会馆值建军节探访第四海军区](https://cn.sggp.org.vn/%E5%B7%A6%E5%85%B3%E5%9D%8A%E4%B8%8E%E5%90%84%E5%8D%8E%E4%BA%BA%E4%BC%9A%E9%A6%86%E5%80%BC%E5%BB%BA%E5%86%9B%E8%8A%82%E6%8E%A2%E8%AE%BF%E7%AC%AC%E5%9B%9B%E6%B5%B7%E5%86%9B%E5%8C%BA-post147627.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+### 慈裕医院启用400张医保服务病床
+
+*2026-12-13 11:04*
+
+12月13日上午，胡志明市慈裕医院经过改造升级后，正式启用400张医疗保险（医保）服务病床，有助于提高诊疗质量，为民众在宽敞、现代化的环境中享受医疗服务创造条件。
+
+![活动现场。图自VFT](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_09%2F7-panel-discussion-ai-and-digital-transformation-of-healthcare-7611-4761.jpeg&q=75)
+
+越南在医疗领域的人工智能拥有快速发展机遇，但必须从越南本土数据起步
+
+> 原文出處：[慈裕医院启用400张医保服务病床](https://cn.sggp.org.vn/%E6%85%88%E8%A3%95%E5%8C%BB%E9%99%A2%E5%90%AF%E7%94%A8400%E5%BC%A0%E5%8C%BB%E4%BF%9D%E6%9C%8D%E5%8A%A1%E7%97%85%E5%BA%8A-post147636.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+### 胡志明市员工人数最多公司拨出1万亿元关怀员工过春节
+
+*2026-12-13 10:45*
+
+由于订单稳定，越南宝元有限公司（胡志明市新造坊）拨出1万亿元，为4万650多名工人发放工资及2027丁未年春节奖金。
+
+![2026年10月，胡志明市国立大学所属人文与社会科学大学新闻与传播系师生到《西贡解放报》参观、学习和交流。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_10%2F2hgb6fibrkhcgqmketgkcyjazqlbn2bhqv16-1-1184-1309jpg-5669-5136-9800-2990.jpg&q=75)
+
+《西贡解放报》、《年轻人电子报》和胡志明市广播电视台获评2026年新闻数字化转型出色等级
+
+> 原文出處：[胡志明市员工人数最多公司拨出1万亿元关怀员工过春节](https://cn.sggp.org.vn/%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E5%91%98%E5%B7%A5%E4%BA%BA%E6%95%B0%E6%9C%80%E5%A4%9A%E5%85%AC%E5%8F%B8%E6%8B%A8%E5%87%BA1%E4%B8%87%E4%BA%BF%E5%85%83%E5%85%B3%E6%80%80%E5%91%98%E5%B7%A5%E8%BF%87%E6%98%A5%E8%8A%82-post147635.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+### 塞尔维亚军工厂爆炸致11死1772伤 全国哀悼三天
+
+*2026-12-13 09:54*
+
+军工厂爆炸致11死1772伤，爆炸时天空腾起巨大蘑菇云，塞尔维亚宣布全国哀悼三天，两地进入紧急状态，最新情况汇总
+
+![越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg&q=75)
+
+越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
+
+> 原文出處：[塞尔维亚军工厂爆炸致11死1772伤 全国哀悼三天](https://cn.sggp.org.vn/%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E5%86%9B%E5%B7%A5%E5%8E%82%E7%88%86%E7%82%B8%E8%87%B411%E6%AD%BB1772%E4%BC%A4-%E5%85%A8%E5%9B%BD%E5%93%80%E6%82%BC%E4%B8%89%E5%A4%A9-post147633.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -177,34 +219,6 @@
 党中央总书记、国家主席苏林出席2026年VinFuture全球科技奖颁奖典礼
 
 > 原文出處：[越南2026年国际防务展赢得国际合作伙伴好评](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%972026%E5%B9%B4%E5%9B%BD%E9%99%85%E9%98%B2%E5%8A%A1%E5%B1%95%E8%B5%A2%E5%BE%97%E5%9B%BD%E9%99%85%E5%90%88%E4%BD%9C%E4%BC%99%E4%BC%B4%E5%A5%BD%E8%AF%84-post147625.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-### 河内、岘港多家分校关闭后，胡志明市通报Ames英语中心运营情况
-
-*2026-12-12 19:17*
-
-12月12日，胡志明市教育与培训厅通报了元康外语中心的运营情况。
-
-![各参赛队根据年龄和水平分为5个组别展开角逐。图自《人民军队报》](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_11_30%2Fhs-8835-9184.jpg&q=75)
-
-2026年AIROC国际总决赛在富寿举行 6国200支队伍比拼AI与机器人
-
-> 原文出處：[河内、岘港多家分校关闭后，胡志明市通报Ames英语中心运营情况](https://cn.sggp.org.vn/%E6%B2%B3%E5%86%85%E5%B2%98%E6%B8%AF%E5%A4%9A%E5%AE%B6%E5%88%86%E6%A0%A1%E5%85%B3%E9%97%AD%E5%90%8E%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E9%80%9A%E6%8A%A5ames%E8%8B%B1%E8%AF%AD%E4%B8%AD%E5%BF%83%E8%BF%90%E8%90%A5%E6%83%85%E5%86%B5-post147626.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-### 越南将进一步深化与古巴的特殊关系
-
-*2026-12-12 19:01*
-
-12月12日，越南政府总理黎明兴在政府驻地会见了来访并出席2026年越南国际防务展的古巴共产党中央政治局委员、革命武装力量部部长阿尔瓦罗·洛佩斯·米耶拉（Álvaro López Miera）。
-
-![美国“斯特赖克”M1256A1装甲车在室外展区公开展示。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fanh-dsc-9562-7432-9336-155-5143.jpg&q=75)
-
-2026年越南国际防务展多国的先进武器装备集中亮相，令观众大饱眼福
-
-> 原文出處：[越南将进一步深化与古巴的特殊关系](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E5%B0%86%E8%BF%9B%E4%B8%80%E6%AD%A5%E6%B7%B1%E5%8C%96%E4%B8%8E%E5%8F%A4%E5%B7%B4%E7%9A%84%E7%89%B9%E6%AE%8A%E5%85%B3%E7%B3%BB-post147624.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -306,6 +320,34 @@
 
 
 ---
+### 河内、岘港多家分校关闭后，胡志明市通报Ames英语中心运营情况
+
+*2026-12-12 19:17*
+
+12月12日，胡志明市教育与培训厅通报了元康外语中心的运营情况。
+
+![各参赛队根据年龄和水平分为5个组别展开角逐。图自《人民军队报》](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_11_30%2Fhs-8835-9184.jpg&q=75)
+
+2026年AIROC国际总决赛在富寿举行 6国200支队伍比拼AI与机器人
+
+> 原文出處：[河内、岘港多家分校关闭后，胡志明市通报Ames英语中心运营情况](https://cn.sggp.org.vn/%E6%B2%B3%E5%86%85%E5%B2%98%E6%B8%AF%E5%A4%9A%E5%AE%B6%E5%88%86%E6%A0%A1%E5%85%B3%E9%97%AD%E5%90%8E%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E9%80%9A%E6%8A%A5ames%E8%8B%B1%E8%AF%AD%E4%B8%AD%E5%BF%83%E8%BF%90%E8%90%A5%E6%83%85%E5%86%B5-post147626.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+### 越南将进一步深化与古巴的特殊关系
+
+*2026-12-12 19:01*
+
+12月12日，越南政府总理黎明兴在政府驻地会见了来访并出席2026年越南国际防务展的古巴共产党中央政治局委员、革命武装力量部部长阿尔瓦罗·洛佩斯·米耶拉（Álvaro López Miera）。
+
+![美国“斯特赖克”M1256A1装甲车在室外展区公开展示。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fanh-dsc-9562-7432-9336-155-5143.jpg&q=75)
+
+2026年越南国际防务展多国的先进武器装备集中亮相，令观众大饱眼福
+
+> 原文出處：[越南将进一步深化与古巴的特殊关系](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E5%B0%86%E8%BF%9B%E4%B8%80%E6%AD%A5%E6%B7%B1%E5%8C%96%E4%B8%8E%E5%8F%A4%E5%B7%B4%E7%9A%84%E7%89%B9%E6%AE%8A%E5%85%B3%E7%B3%BB-post147624.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ### 携手清洁海岸，传播社区责任理念
 
 *2026-12-12 18:40*
@@ -362,45 +404,17 @@
 
 
 ---
-### 正确认识欠税暂缓出境规定 助力海外侨胞安心回国过年
+### 越南国会主席陈青敏会见俄罗斯联邦共产党主席久加诺夫
 
-*2026-12-12 16:21｜更新：2026-12-12 16:25*
+*2026-12-12 17:10*
 
-2027年丁未年春节将至，海外越南人回国探亲、阖家团聚的需求日益增加。围绕欠税引发的相关问题，一些不准确甚至歪曲、误读法律规定的说法容易误导公众，使人误以为欠税人员将无法回国。事实上，暂缓出境与入境是两个不同的法律概念，适用范围必须明确区分；对有关部门正在采取的措施，也应客观看待，推动解决实际问题，切实保障民众的合法权益。
+越通社特派记者报道，当地时间12月12日上午，在对俄罗斯进行正式访问期间，越南国会主席陈青敏在莫斯科会见了俄罗斯联邦共产党主席根纳季·久加诺夫及该党领导人。
 
-![2026年10月，胡志明市国立大学所属人文与社会科学大学新闻与传播系师生到《西贡解放报》参观、学习和交流。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_10%2F2hgb6fibrkhcgqmketgkcyjazqlbn2bhqv16-1-1184-1309jpg-5669-5136-9800-2990.jpg&q=75)
+![美国“斯特赖克”M1256A1装甲车在室外展区公开展示。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fanh-dsc-9562-7432-9336-155-5143.jpg&q=75)
 
-《西贡解放报》、《年轻人电子报》和胡志明市广播电视台获评2026年新闻数字化转型出色等级
+2026年越南国际防务展多国的先进武器装备集中亮相，令观众大饱眼福
 
-> 原文出處：[正确认识欠税暂缓出境规定 助力海外侨胞安心回国过年](https://cn.sggp.org.vn/%E6%AD%A3%E7%A1%AE%E8%AE%A4%E8%AF%86%E6%AC%A0%E7%A8%8E%E6%9A%82%E7%BC%93%E5%87%BA%E5%A2%83%E8%A7%84%E5%AE%9A-%E5%8A%A9%E5%8A%9B%E6%B5%B7%E5%A4%96%E4%BE%A8%E8%83%9E%E5%AE%89%E5%BF%83%E5%9B%9E%E5%9B%BD%E8%BF%87%E5%B9%B4-post147615.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-### 泽连斯基与特朗普通话 敦促美方持续援助
-
-*2026-12-12 16:24*
-
-据新华社报道，乌克兰总统泽连斯基12月11日晚说，他与美国总统特朗普进行了一次“重要通话”，乌方支持特朗普提出的“节日停火”，同时敦促美方持续对乌提供援助，尤其是“爱国者”防空系统。
-
-![越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg&q=75)
-
-越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
-
-> 原文出處：[泽连斯基与特朗普通话 敦促美方持续援助](https://cn.sggp.org.vn/%E6%B3%BD%E8%BF%9E%E6%96%AF%E5%9F%BA%E4%B8%8E%E7%89%B9%E6%9C%97%E6%99%AE%E9%80%9A%E8%AF%9D-%E6%95%A6%E4%BF%83%E7%BE%8E%E6%96%B9%E6%8C%81%E7%BB%AD%E6%8F%B4%E5%8A%A9-post147617.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-### 美国马里兰州因网络攻击进入紧急状态
-
-*2026-12-12 16:18*
-
-据新华社报道，美国多个州的政府网站近期遭到网络攻击，美国马里兰州州长韦斯·穆尔12月11日宣布该州进入紧急状态。
-
-![越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg&q=75)
-
-越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
-
-> 原文出處：[美国马里兰州因网络攻击进入紧急状态](https://cn.sggp.org.vn/%E7%BE%8E%E5%9B%BD%E9%A9%AC%E9%87%8C%E5%85%B0%E5%B7%9E%E5%9B%A0%E7%BD%91%E7%BB%9C%E6%94%BB%E5%87%BB%E8%BF%9B%E5%85%A5%E7%B4%A7%E6%80%A5%E7%8A%B6%E6%80%81-post147616.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+> 原文出處：[越南国会主席陈青敏会见俄罗斯联邦共产党主席久加诺夫](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E5%9B%BD%E4%BC%9A%E4%B8%BB%E5%B8%AD%E9%99%88%E9%9D%92%E6%95%8F%E4%BC%9A%E8%A7%81%E4%BF%84%E7%BD%97%E6%96%AF%E8%81%94%E9%82%A6%E5%85%B1%E4%BA%A7%E5%85%9A%E4%B8%BB%E5%B8%AD%E4%B9%85%E5%8A%A0%E8%AF%BA%E5%A4%AB-post147619.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -499,6 +513,20 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 西贡银庭承袭三十余载粤菜精髓 — “品鉴鲜萃顶级火锅” 焕新启幕
 
 > 原文出處：[TWOSIX COFFEE 推出纸袋咖啡 便捷冲泡新选择](https://cn.sggp.org.vn/twosix-coffee-%E6%8E%A8%E5%87%BA%E7%BA%B8%E8%A2%8B%E5%92%96%E5%95%A1-%E4%BE%BF%E6%8D%B7%E5%86%B2%E6%B3%A1%E6%96%B0%E9%80%89%E6%8B%A9-post146939.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+### 泽连斯基与特朗普通话 敦促美方持续援助
+
+*2026-12-12 16:24*
+
+据新华社报道，乌克兰总统泽连斯基12月11日晚说，他与美国总统特朗普进行了一次“重要通话”，乌方支持特朗普提出的“节日停火”，同时敦促美方持续对乌提供援助，尤其是“爱国者”防空系统。
+
+![越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg&q=75)
+
+越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
+
+> 原文出處：[泽连斯基与特朗普通话 敦促美方持续援助](https://cn.sggp.org.vn/%E6%B3%BD%E8%BF%9E%E6%96%AF%E5%9F%BA%E4%B8%8E%E7%89%B9%E6%9C%97%E6%99%AE%E9%80%9A%E8%AF%9D-%E6%95%A6%E4%BF%83%E7%BE%8E%E6%96%B9%E6%8C%81%E7%BB%AD%E6%8F%B4%E5%8A%A9-post147617.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -665,20 +693,6 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 Viettel启用两座AI专用数据中心，进一步完善数字基础设施
 
 > 原文出處：[越南在医疗领域的人工智能拥有快速发展机遇，但必须从越南本土数据起步](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E5%9C%A8%E5%8C%BB%E7%96%97%E9%A2%86%E5%9F%9F%E7%9A%84%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%8B%A5%E6%9C%89%E5%BF%AB%E9%80%9F%E5%8F%91%E5%B1%95%E6%9C%BA%E9%81%87%E4%BD%86%E5%BF%85%E9%A1%BB%E4%BB%8E%E8%B6%8A%E5%8D%97%E6%9C%AC%E5%9C%9F%E6%95%B0%E6%8D%AE%E8%B5%B7%E6%AD%A5-post147450.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-### 越南成为韩国医疗产业海外扩张的第二大目的地
-
-*2026-12-07 20:42*
-
-据越通社报道，2016年至2025年期间，越南以43起注册次数，位居韩国医疗机构海外扩张目的国第二位。这一成绩充分表明，越南市场在韩国医疗产业国际化战略中的地位正日益凸显。
-
-![示意图。图：越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fusd-15032025-01-7512-4956.jpg&q=75)
-
-12月11日美元汇率：Vietcombank银行、BIDV银行同步上调牌价
-
-> 原文出處：[越南成为韩国医疗产业海外扩张的第二大目的地](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E6%88%90%E4%B8%BA%E9%9F%A9%E5%9B%BD%E5%8C%BB%E7%96%97%E4%BA%A7%E4%B8%9A%E6%B5%B7%E5%A4%96%E6%89%A9%E5%BC%A0%E7%9A%84%E7%AC%AC%E4%BA%8C%E5%A4%A7%E7%9B%AE%E7%9A%84%E5%9C%B0-post147371.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---

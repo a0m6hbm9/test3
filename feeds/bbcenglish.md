@@ -8,6 +8,16 @@ The country's Seismological Survey says it recorded more than 10 detonations wit
 
 
 ---
+### Burnham says plan will address 'social vandalism' of austerity
+
+*2026-12-13 03:07*
+
+Ahead of the release of his 10-year plan on Thursday, the prime minister gives some details in an opinion piece.
+
+> 原文出處：[Burnham says plan will address 'social vandalism' of austerity](https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ### A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'
 
 *2026-12-13 00:03*
@@ -35,16 +45,6 @@ The EastEnders star and her professional dance partner Vito Coppola were due to 
 From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.
 
 > 原文出處：[Christmas rail travel and last day for post: Your essential guide to the festive period](https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-### Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US
-
-*2026-12-13 00:13*
-
-More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of "Jacky" and better public safety.
-
-> 原文出處：[Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US](https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -118,13 +118,13 @@ Experts share tips on how to prevent doorstep parcel theft and what to do if you
 
 
 ---
-### BBC's enemies 'very strong', says former boss as he urges 'reasoned debate' on funding
+### Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US
 
-*2026-12-12 18:40*
+*2026-12-13 00:13*
 
-Former director general Lord Hall backed proposals for a household levy to fund the corporation
+More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of "Jacky" and better public safety.
 
-> 原文出處：[BBC's enemies 'very strong', says former boss as he urges 'reasoned debate' on funding](https://www.bbc.co.uk/news/articles/cvwy0lxn91ljo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US](https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -138,6 +138,16 @@ The escaped tiger triggered an intensive search using elephants, armed commandos
 
 
 ---
+### BBC's enemies 'very strong', says former boss as he urges 'reasoned debate' on funding
+
+*2026-12-12 18:40*
+
+Former director general Lord Hall backed proposals for a household levy to fund the corporation
+
+> 原文出處：[BBC's enemies 'very strong', says former boss as he urges 'reasoned debate' on funding](https://www.bbc.co.uk/news/articles/cvwy0lxn91ljo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ### 'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast
 
 *2026-12-12 17:03*
@@ -145,16 +155,6 @@ The escaped tiger triggered an intensive search using elephants, armed commandos
 A massive blast at a Serbian explosives factory has killed 11 people and injured nearly 1,800 others, Serbia's PM says.
 
 > 原文出處：['Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast](https://www.bbc.co.uk/news/videos/cwm2jg4xlpmmo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-### Nick Robinson: Burnham's big plan for Britain has been a lifetime in the making
-
-*2026-12-12 15:14*
-
-Burnham's 10-year plan is due to be published next week - but will it be credible with pledges, dates and prices?
-
-> 原文出處：[Nick Robinson: Burnham's big plan for Britain has been a lifetime in the making](https://www.bbc.co.uk/news/articles/cwvg2mgzy88yo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -168,6 +168,16 @@ Details of Andy Burnham's forthcoming 10-year plan and worries around potential 
 
 
 ---
+### Nick Robinson: Burnham's big plan for Britain has been a lifetime in the making
+
+*2026-12-12 15:14*
+
+Burnham's 10-year plan is due to be published next week - but will it be credible with pledges, dates and prices?
+
+> 原文出處：[Nick Robinson: Burnham's big plan for Britain has been a lifetime in the making](https://www.bbc.co.uk/news/articles/cwvg2mgzy88yo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ### Teen arrested after two die in four-vehicle crash
 
 *2026-12-12 19:55*
@@ -175,16 +185,6 @@ Details of Andy Burnham's forthcoming 10-year plan and worries around potential 
 A 17-year-old boy is arrested on suspicion of causing death by dangerous driving, say police.
 
 > 原文出處：[Teen arrested after two die in four-vehicle crash](https://www.bbc.co.uk/news/articles/c6jd7494ynp8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-### Arrest made over Strictly Come Dancing lewd noises
-
-*2026-12-12 16:45*
-
-Lancashire Police says a 38-year-old man, from Gravesend, Kent, has been arrested.
-
-> 原文出處：[Arrest made over Strictly Come Dancing lewd noises](https://www.bbc.co.uk/news/articles/cw33g0m0zmgeo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
