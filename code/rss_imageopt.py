@@ -368,13 +368,24 @@ def base_label(wsrv_base):
 
 def modify_image_url(imageUrl, new_quality, q_param="q"):
     # 修改圖片 URL 中嘅質量參數（照抄 rthk.py）；Photon 直連用 quality 參數名
+    # 用 parse_qsl(keep_blank_values=True) 保返無值參數（如 wsrv 嘅 we「唔放大」旗，
+    # parse_qs 預設會丟走，舊碼靠 replace("n=-1&w=800") 補返、漏咗 w=1200 高清版）
     parsed_url = urllib.parse.urlparse(imageUrl)
-    query_params = urllib.parse.parse_qs(parsed_url.query)
-    query_params[q_param] = [str(new_quality)]
-    new_query = urllib.parse.urlencode(query_params, doseq=True)
-    new_url = urllib.parse.urlunparse(parsed_url._replace(query=new_query))
-    new_url = new_url.replace("n=-1&w=800", "n=-1&we&w=800")  # 修正特定參數
-    return new_url
+    pairs = urllib.parse.parse_qsl(parsed_url.query, keep_blank_values=True)
+    done = False
+    rebuilt = []
+    for k, v in pairs:
+        if k == q_param:
+            if not done:
+                rebuilt.append((k, str(new_quality)))
+                done = True
+        else:
+            rebuilt.append((k, v))
+    if not done:
+        rebuilt.append((q_param, str(new_quality)))
+    new_query = urllib.parse.urlencode(rebuilt, doseq=True)
+    new_query = re.sub(r"(^|&)we=(&|$)", r"\1we\2", new_query)  # we= 還原做裸旗 we
+    return urllib.parse.urlunparse(parsed_url._replace(query=new_query))
 
 
 def _safe_int(v):
@@ -433,7 +444,7 @@ async def _optimize_with_base(client, wsrv_base, article="", category="", failur
                 last_err = exc
                 if attempt < attempts:
                     _log("🔁", f"圖片重試（{base_label(wsrv_base)}，第 {attempt}/{attempts} 次失敗 {type(exc).__name__}）：{original_url or wsrv_base} → {url_fixed}")
-                await asyncio.sleep(attempt)
+                    await asyncio.sleep(attempt)
         if response is None or 400 <= response.status_code < 600:
             await _probe_error_body(client, url_fixed, base_label(wsrv_base))
             _log("⚠️", f"固定質素圖片失敗（{base_label(wsrv_base)}）：{original_url or '(未知)'} → {url_fixed}")
@@ -462,7 +473,7 @@ async def _optimize_with_base(client, wsrv_base, article="", category="", failur
                 last_err = exc
                 if attempt < attempts:
                     _log("🔁", f"圖片重試（{base_label(wsrv_base)}，第 {attempt}/{attempts} 次失敗 {type(exc).__name__}）：{original_url or wsrv_base} → {url_with_q}")
-                await asyncio.sleep(attempt)
+                    await asyncio.sleep(attempt)
 
         if response is None:
             _log("⚠️", f"圖片大小查詢失敗（{base_label(wsrv_base)}）─ {type(last_err).__name__}: {last_err} ─ 原圖：{original_url or '(未知)'} CDN：{url_with_q}")

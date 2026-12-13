@@ -15,7 +15,6 @@ import os
 import re
 import sqlite3
 import threading
-import time
 import xml.etree.ElementTree as ET
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta, timezone
@@ -27,9 +26,9 @@ from feedgen.feed import FeedGenerator
 from feed_clean import (absolutize_url, atomic_write_text, clean_article_html, clean_text_line,
                         clean_title, dedup_items, dedupe_by_link, filter_substance,
                         img_identity, md_url_encode, og_text, parse_date,
-                        unescape_feed_xml, unescape_text_deep)
+                        unescape_text_deep)
 from rss_imageopt import (favicon_url, normalize_original_url, optimize_image_quality,
-                          strip_image_transforms, wsrv_base_url, wsrv_base_url_raw)
+                          wsrv_base_url, wsrv_base_url_raw)
 from _concurrency import detect_cpu_cores, worker_count
 from _httpclient import fetch_with_retry as _http_fetch, jina_headers
 
@@ -91,7 +90,7 @@ _SITEKIT_TEXT_RE = re.compile(r"^\[?googlesitekit[-a-z0-9_]*\]?$", re.IGNORECASE
 
 
 def strip_title_suffix(ctx, t):
-    return clean_title(t, "ctx.slug", ctx.title_suffixes, ctx.site_name, ctx.source)
+    return clean_title(t, ctx.slug, ctx.title_suffixes, ctx.site_name, ctx.source)
 
 
 def is_junk_text(t):
@@ -668,7 +667,15 @@ async def process_item(ctx, client, item):
         page = await fetch_article_page(ctx, client, item["link"])
         if page:
             keep_pub = item.get("published")
-            item.update(page)
+            if page.get("content_html"):
+                item.update(page)
+            else:
+                # 文章頁抓到但抽唔到內文：唔好用空內容洗走列表內容，淨攞頁面標題／日期／作者／更新時間
+                if page.get("title") and page["title"] != item["link"]:
+                    item["title"] = page["title"]
+                for _k in ("author", "source_updated"):
+                    if page.get(_k):
+                        item[_k] = page[_k]
             if item.get("published") is None and keep_pub is not None:
                 item["published"] = keep_pub
         else:
@@ -780,11 +787,12 @@ async def optimize_item_images(ctx, client, item, width=800, fixed_q=None, recor
                         # 代理候選全部失敗：直接 HEAD 原圖，只有明確 404（原圖已下線）
                         # 先剔除張圖；403／連唔到／405 保留原圖（可能只係對機房 IP 唔友善）。
                         # 爆發式請求可能觸發來源限流回非 404，加 UA 同一次重試避開誤判。
+                        _uas = ctx.user_agents or ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36",)
                         for attempt in range(2):
                             try:
                                 resp = await client.head(
                                     original, timeout=15, follow_redirects=True,
-                                    headers={"User-Agent": ctx.user_agents[attempt % len(ctx.user_agents)]},
+                                    headers={"User-Agent": _uas[attempt % len(_uas)]},
                                 )
                                 if resp.status_code == 404:
                                     dead = True
@@ -805,7 +813,7 @@ async def optimize_item_images(ctx, client, item, width=800, fixed_q=None, recor
                 img["loading"] = "lazy"
                 ctx.log("✅", f"圖片成功：{original} → {chosen}（{'高清' if fixed_q else '省流'}）")
                 if record_stats:
-                    ctx.counters["changed"] += 1
+                    ctx.counters["changed"] = ctx.counters.get("changed", 0) + 1
             else:
                 ctx.log("⚠️", f"圖片所有候選失敗，保留原圖：{original}（{'高清' if fixed_q else '省流'}）")
             if not dead:
@@ -813,7 +821,7 @@ async def optimize_item_images(ctx, client, item, width=800, fixed_q=None, recor
                     if img.attrs and attr in img.attrs:
                         del img.attrs[attr]
             if record_stats:
-                ctx.counters["total"] += 1
+                ctx.counters["total"] = ctx.counters.get("total", 0) + 1
 
     for img in soup.find_all("img"):
         src = (img.get("src") or img.get("data-src") or "").strip()
@@ -1181,7 +1189,7 @@ def run(ctx, fetch_items_fn):
     if not items:
         ctx.log("❌", "全部文章都係空殼，不寫出檔案（保留上輪 feed）")
         return 2
-    ctx.log("🖼️", f"圖片優化完成：共 {ctx.counters['total']} 張，{ctx.counters['changed']} 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）")
+    ctx.log("🖼️", f"圖片優化完成：共 {ctx.counters.get('total', 0)} 張，{ctx.counters.get('changed', 0)} 張經 CDN 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）")
     if ctx.counters.get("dead_dropped"):
         ctx.log("🧹", f"剔除 {ctx.counters['dead_dropped']} 張原圖已下線（HEAD 404）嘅圖片")
     items = dedup_items(ctx.slug, items)
@@ -1211,9 +1219,9 @@ def run(ctx, fetch_items_fn):
     state_mark_processed(ctx, [(it["link"], it["title"]) for it in done_items])
     _save_entry_meta(ctx, entry_updates)
     ctx.log("🗂️", f"狀態 DB 已更新：{len(done_items)} 篇標記為已處理（失敗嘅留返下輪重試）")
-    ctx.log("♻️", f"HTTP 快取：條件式 revalidate {ctx.counters['http_revalidated']} 次（304 用返快取 body），直接命中 {ctx.counters['http_from_cache']} 次")
-    if ctx.counters["stale_served"]:
-        ctx.log("🧯", f"Stale 兜底：{ctx.counters['stale_served']} 次因 origin 掛咗／被拒／錯誤而用返過期快取：")
+    ctx.log("♻️", f"HTTP 快取：條件式 revalidate {ctx.counters.get('http_revalidated', 0)} 次（304 用返快取 body），直接命中 {ctx.counters.get('http_from_cache', 0)} 次")
+    if ctx.counters.get("stale_served"):
+        ctx.log("🧯", f"Stale 兜底：{ctx.counters.get('stale_served', 0)} 次因 origin 掛咗／被拒／錯誤而用返過期快取：")
         for su in ctx.stale_urls[:10]:
             ctx.log("🧯", "   " + su)
     ctx.log("🏁", f"完成：{len(items)} 篇文章，共用 {elapsed:.1f} 秒")
@@ -1553,6 +1561,9 @@ async def fetch_watchout(ctx, client, news_url):
             return make_item(ctx, title, url, published, "沃草 Watchout", body, description, extract_updated(ctx, soup, url))
 
     results = await asyncio.gather(*[detail(url) for url in links], return_exceptions=True)
+    for r in results:
+        if isinstance(r, Exception):
+            ctx.log("⚠️", f"watchout 文章處理異常（{type(r).__name__}: {r}）")
     return [item for item in results if isinstance(item, dict)]
 
 

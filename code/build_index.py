@@ -8,7 +8,7 @@ pubDate 取最大值，feed 未生成則標「未知」）、XML／MD 訂閱連�
 """
 import os
 import xml.etree.ElementTree as ET
-from datetime import timezone
+from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 
 import _gen
@@ -30,10 +30,15 @@ def latest_pub(slug):
     for node in root.iter():
         if node.tag.rsplit("}", 1)[-1] not in ("pubDate", "published"):
             continue
+        raw = (node.text or "").strip()
         try:
-            dt = parsedate_to_datetime((node.text or "").strip())
+            dt = parsedate_to_datetime(raw)
         except Exception:
-            continue
+            # Atom 嘅 ISO8601 日期 RFC2822 parser 解唔到，要 fallback fromisoformat（2026-12-13 審計揪出：全 61 源變「未知」）
+            try:
+                dt = datetime.fromisoformat(raw.replace("Z", "+00:00"))
+            except Exception:
+                continue
         if dt.tzinfo is None:
             dt = dt.replace(tzinfo=timezone.utc)
         if best is None or dt > best:

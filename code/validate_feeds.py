@@ -10,9 +10,11 @@
 revert 唔到（origin 版本身都壞）就照出警告，交人手跟。
 """
 import os
+import re
 import subprocess
 import sys
 import xml.etree.ElementTree as ET
+from collections import Counter
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 
@@ -52,7 +54,11 @@ def validate(feeds_dir):
             bad.add(base)
         # Atom（現行）同 RSS（過渡期舊檔）雙格式
         entries = []
-        if root.tag.rsplit("}", 1)[-1] == "feed":
+        is_atom = root.tag.rsplit("}", 1)[-1] == "feed"
+        if is_atom:
+            if not root.findtext("{http://www.w3.org/2005/Atom}icon"):
+                print(f"FAIL {stem}: Atom feed 缺 <icon> favicon")
+                bad.add(base)
             for entry in root:
                 if entry.tag.rsplit("}", 1)[-1] != "entry":
                     continue
@@ -66,6 +72,7 @@ def validate(feeds_dir):
                     entry_link.strip(),
                     (entry.findtext("{http://www.w3.org/2005/Atom}published") or "").strip(),
                     (entry.findtext("{http://www.w3.org/2005/Atom}updated") or "").strip(),
+                    (entry.findtext("{http://www.w3.org/2005/Atom}id") or "").strip(),
                 ))
         else:
             for item in root.iter("item"):
@@ -74,13 +81,33 @@ def validate(feeds_dir):
                     (item.findtext("link") or "").strip(),
                     (item.findtext("pubDate") or "").strip(),
                     "",
+                    "",
                 ))
+        # 重複連結／id：去重壞咗嗰陣 Atom 訂閱者會見到雙份文章，CI 閘門要即刻攔截
+        for _label, _vals in (("連結", [e[1] for e in entries if e[1]]),
+                              ("id", [e[4] for e in entries if e[4]])):
+            _dups = [v for v, c in Counter(_vals).items() if c > 1]
+            if _dups:
+                print(f"FAIL {stem}: 有重複{_label} {_dups[:2]}")
+                bad.add(base)
+        # MD 對等：Markdown 文章標題（###）數目要同 Atom 篇數一致（cofacts 曾經出現 XML/MD 不對稱）
+        if is_atom:
+            md_path = os.path.join(feeds_dir, stem + ".md")
+            if os.path.exists(md_path):
+                with open(md_path, encoding="utf-8", errors="replace") as fh:
+                    _md_heads = len(re.findall(r"^### ", fh.read(), re.M))
+                if _md_heads != len(entries):
+                    print(f"FAIL {stem}: MD 標題數 {_md_heads} ≠ Atom 篇數 {len(entries)}")
+                    bad.add(base)
         n_items = 0
-        for title, link, pub, upd in entries:
+        for title, link, pub, upd, entry_id in entries:
             n_items += 1
             stats["items"] += 1
             if not title or not link:
                 print(f"FAIL {stem}: 有文章缺標題或連結")
+                bad.add(base)
+            if is_atom and not entry_id:
+                print(f"FAIL {stem}: 有文章缺 Atom <id>（{link or title[:30]}）")
                 bad.add(base)
             if not pub:
                 print(f"FAIL {stem}: 有文章缺 pubDate（{link or title[:30]}）")

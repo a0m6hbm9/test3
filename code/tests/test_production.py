@@ -1190,10 +1190,12 @@ class ValidateFeedsTests(unittest.TestCase):
 
     def test_atom_pair_passes_and_missing_published_flagged(self):
         atom = ('<?xml version="1.0" encoding="UTF-8"?>'
-                '<feed xmlns="http://www.w3.org/2005/Atom"><title>T</title>'
+                '<feed xmlns="http://www.w3.org/2005/Atom"><title>T</title><id>https://e.com/</id>'
                 '<link href="https://e.com/"/><updated>2026-12-09T01:02:03+00:00</updated>'
-                '<entry><title>標題</title><link href="https://e.com/1"/>'
+                '<icon>https://external-content.duckduckgo.com/ip3/e.com.ico</icon>'
+                '<entry><id>https://e.com/1</id><title>標題</title><link href="https://e.com/1"/>'
                 '<published>2026-12-09T01:02:03+00:00</published>'
+                '<updated>2026-12-09T01:02:03+00:00</updated>'
                 '<content type="html">&lt;p&gt;x&lt;/p&gt;</content></entry></feed>')
 
         def write_atom(d, xml_text):
@@ -1201,7 +1203,7 @@ class ValidateFeedsTests(unittest.TestCase):
                 with open(os.path.join(d, stem + ".xml"), "w", encoding="utf-8") as fh:
                     fh.write(xml_text)
                 with open(os.path.join(d, stem + ".md"), "w", encoding="utf-8") as fh:
-                    fh.write("# demo\n")
+                    fh.write("### 標題\n")
 
         with tempfile.TemporaryDirectory() as d:
             write_atom(d, atom)
@@ -1221,6 +1223,296 @@ class ValidateFeedsTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             _write_pair(d)
             os.remove(os.path.join(d, "demo_hd.md"))
+            bad, _ = validate_feeds.validate(d)
+            self.assertEqual(bad, {"demo"})
+
+
+class TitleSlugRuleTests(unittest.TestCase):
+    def test_strip_title_suffix_uses_ctx_slug(self):
+        # _engine.strip_title_suffix 曾經傳字面 "ctx.slug"（引用錯誤），
+        # _TITLE_RULES 逐源規則（nhkenglish 前綴等）全部失效
+        try:
+            import _engine
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        ctx = _engine.Ctx(slug="nhkenglish", source="NHK WORLD JAPAN", site_name="",
+                          source_url="https://example.com", license="x")
+        self.assertEqual(
+            _engine.strip_title_suffix(ctx, "NHK WORLD RADIO JAPAN - English News at 04:30 (JST)"),
+            "English News at 04:30 (JST)")
+        ctx2 = _engine.Ctx(slug="trtchinese", source="TRT 中文", site_name="",
+                           source_url="https://example.com", license="x")
+        self.assertEqual(_engine.strip_title_suffix(ctx2, "TRT 中文 - 標題內容"), "標題內容")
+
+
+class StaleSelectionTests(unittest.TestCase):
+    def test_newest_entry_by_http_date_not_string_compare(self):
+        # HTTP Date 字串字典序 ≠ 時序（星期名開頭）：Wed 2025 > Mon 2026 字串上，
+        # 舊碼用字串 max 會揀錯舊快取
+        try:
+            import _httpclient
+        except Exception:
+            self.skipTest("_httpclient deps not installed")
+        from types import SimpleNamespace
+
+        def entry(date_hdr):
+            return SimpleNamespace(response=SimpleNamespace(headers={"date": date_hdr}),
+                                   request=SimpleNamespace(method="GET"))
+        old_e = entry("Wed, 10 Dec 2025 00:00:00 GMT")
+        new_e = entry("Mon, 12 Dec 2026 00:00:00 GMT")
+        nodate = entry("")
+        self.assertIs(_httpclient._newest_entry([old_e, new_e]), new_e)
+        self.assertIs(_httpclient._newest_entry([nodate, old_e]), old_e)
+        self.assertIsNone(_httpclient._newest_entry([]))
+
+
+class RetryBackoffTests(unittest.TestCase):
+    def test_no_sleep_after_final_attempt(self):
+        try:
+            import _httpclient
+        except Exception:
+            self.skipTest("_httpclient deps not installed")
+        import asyncio
+
+        class FakeC:
+            async def get(self, url, headers=None, **kw):
+                raise RuntimeError("down")
+
+        sleeps = []
+
+        async def fake_sleep(s):
+            sleeps.append(s)
+
+        async def go():
+            with mock.patch.object(_httpclient.asyncio, "sleep", fake_sleep):
+                with self.assertRaises(RuntimeError):
+                    await _httpclient.fetch_with_retry(
+                        FakeC(), "https://e.com/x", retries=3, max_retries=3,
+                        retry_backoff=0.01, log_fn=lambda i, m: None)
+
+        asyncio.run(go())
+        self.assertEqual(len(sleeps), 2)  # 3 次嘗試之間只有 2 次等待，最後一次失敗唔再瞓
+
+    def test_image_probe_no_sleep_after_final_attempt(self):
+        try:
+            import rss_imageopt
+        except Exception:
+            self.skipTest("rss_imageopt deps not installed")
+        import asyncio
+
+        class FakeC:
+            async def head(self, url, timeout=None, follow_redirects=None, headers=None):
+                raise RuntimeError("down")
+
+            async def get(self, url, timeout=None, follow_redirects=None):
+                raise RuntimeError("down")
+
+        sleeps = []
+
+        async def fake_sleep(s):
+            sleeps.append(s)
+
+        async def go():
+            with mock.patch.object(rss_imageopt.asyncio, "sleep", fake_sleep):
+                r = await rss_imageopt._optimize_with_base(
+                    FakeC(), "https://wsrv.nl/?url=https%3A%2F%2Fe.com%2Fa.jpg",
+                    attempts=2, fixed_q=75, original_url="https://e.com/a.jpg",
+                    failures=[])
+                return r
+
+        self.assertIsNone(asyncio.run(go()))
+        self.assertEqual(len(sleeps), 1)  # attempts=2 → 只有中間 1 次等待
+
+
+class ModifyImageUrlTests(unittest.TestCase):
+    def test_we_flag_preserved_for_hd_width(self):
+        # parse_qs 會丟 blank 參數 we；舊碼只修 w=800，HD(w=1200) URL 失去「唔放大」
+        import rss_imageopt
+        for w in (800, 1200):
+            base = rss_imageopt.wsrv_base_url("https://e.com/a.jpg", w)
+            out = rss_imageopt.modify_image_url(base, 75)
+            self.assertIn(f"we&w={w}", out)
+            self.assertIn("q=75", out)
+
+    def test_photon_quality_param_preserves_ssl_w(self):
+        import rss_imageopt
+        out = rss_imageopt.modify_image_url(
+            "https://i3.wp.com/e.com/a.jpg?w=1200&ssl=1", 75, q_param="quality")
+        self.assertIn("quality=75", out)
+        self.assertIn("w=1200", out)
+        self.assertIn("ssl=1", out)
+
+
+class SanitizerHoleTests(unittest.TestCase):
+    def test_unclosed_script_swallowed(self):
+        out = clean_article_html("demo", '<p>正文內容文字，夠長用來測試消毒層。</p>'
+                                         '<script src="https://evil.example/x.js">資料未完')
+        self.assertNotIn("<script", out)
+        self.assertNotIn("evil.example", out)
+
+    def test_unquoted_javascript_href_neutralised(self):
+        out = clean_article_html("demo", '<p><a href=javascript:alert(1)>連結文字內容夠長</a></p>')
+        self.assertNotIn("javascript:", out)
+        self.assertIn('href="#"', out)
+
+    def test_entity_and_tab_obfuscated_javascript_neutralised(self):
+        out = clean_article_html("demo", '<p><a href="&#106;avascript:alert(1)">甲連結文字內容</a></p>'
+                                         '<p><a href="java\tscript:alert(1)">乙連結文字內容</a></p>')
+        self.assertNotIn("avascript:", out)
+        self.assertEqual(out.count('href="#"'), 2)
+
+    def test_unclosed_svg_and_onload_removed(self):
+        out = clean_article_html("demo", '<p>正文內容文字，夠長用來測試消毒層。</p><svg onload=alert(1)>')
+        self.assertNotIn("<svg", out.lower())
+        self.assertNotIn("onload", out)
+
+    def test_nested_script_fully_removed(self):
+        out = clean_article_html("demo", '<p>甲正文內容文字，夠長用來測試。</p>'
+                                         '<script><script>alert(1)</script></script>'
+                                         '<p>乙正文內容文字，夠長用來測試。</p>')
+        self.assertNotIn("alert(1)", out)
+        self.assertNotIn("<script", out)
+        self.assertNotIn("</script>", out)
+
+    def test_legit_https_links_untouched(self):
+        out = clean_article_html("demo", '<p><a href="https://e.com/a?x=1&amp;y=2">正常連結文字內容</a></p>')
+        self.assertIn("https://e.com/a?x=1&amp;y=2", out)
+
+
+class BuildIndexLatestPubTests(unittest.TestCase):
+    def test_atom_iso_dates_parsed(self):
+        build_index = _load("build_index")
+        atom = ('<?xml version="1.0" encoding="UTF-8"?>'
+                '<feed xmlns="http://www.w3.org/2005/Atom"><title>T</title>'
+                '<entry><published>2026-12-12T15:12:56.892696+00:00</published></entry>'
+                '<entry><published>2026-12-09T01:02:03+08:00</published></entry></feed>')
+        with tempfile.TemporaryDirectory() as d:
+            with open(os.path.join(d, "demo.xml"), "w", encoding="utf-8") as fh:
+                fh.write(atom)
+            with mock.patch.object(build_index, "FEEDS_DIR", d):
+                dt = build_index.latest_pub("demo")
+        self.assertIsNotNone(dt)  # 舊碼淨用 RFC2822 parser，ISO 日期全部解唔到回 None
+        self.assertEqual(dt.year, 2026)
+        self.assertEqual((dt.month, dt.day, dt.hour), (12, 12, 15))
+
+
+class ProcessItemKeepContentTests(unittest.TestCase):
+    def test_empty_page_extraction_does_not_erase_list_content(self):
+        try:
+            import _engine
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        import asyncio
+
+        ctx = _engine.Ctx(slug="demo", source="S", site_name="", source_url="https://e.com",
+                          license="x", load_article_page=True, fetch_fulltext=False)
+        orig_content = "列表示範內容" * 40  # 240 字，觸發文章頁抓取（<400）但有實質內容
+        item = _engine.make_item(ctx, "原標題", "https://e.com/1", None, "作者",
+                                   orig_content, "")
+        empty_page = _engine.make_item(ctx, "頁標題", "https://e.com/1", None, "",
+                                        "", "")
+
+        async def fake_fetch_article_page(c, client, url):
+            return empty_page
+
+        old = _engine.fetch_article_page
+        _engine.fetch_article_page = fake_fetch_article_page
+        try:
+            asyncio.run(_engine.process_item(ctx, object(), item))
+        finally:
+            _engine.fetch_article_page = old
+        self.assertEqual(item["content_html"], orig_content)  # 唔好俾空頁面內容洗走
+        self.assertEqual(item["title"], "頁標題")  # 但頁面標題照樣採用
+
+
+class EmptyUserAgentsGuardTests(unittest.TestCase):
+    def test_head_fallback_with_empty_user_agents(self):
+        try:
+            import _engine
+            import rss_imageopt
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        import asyncio
+
+        class Resp:
+            def __init__(self, code):
+                self.status_code = code
+                self.headers = {}
+                self.text = ""
+
+        class FakeC:
+            async def head(self, url, timeout=None, follow_redirects=None, headers=None):
+                if "wsrv.nl" in url or "i3.wp.com" in url or "duckduckgo" in url:
+                    return Resp(404)
+                raise RuntimeError("origin down")
+
+            async def get(self, url, timeout=None, follow_redirects=None, headers=None):
+                return Resp(200)
+
+        logs = []
+        ctx = _engine.Ctx(slug="demo", source="S", site_name="", source_url="https://e.com",
+                          license="x", user_agents=(),
+                          log_fn=lambda i, m: logs.append(i + " " + m))
+        item = _engine.make_item(ctx, "標題", "https://e.com/1", None, "",
+                                   '<p><img src="https://e.com/a.jpg"></p>', "")
+
+        async def fake_sleep(s):
+            return None
+
+        async def go():
+            with mock.patch.object(rss_imageopt.asyncio, "sleep", fake_sleep):
+                await _engine.optimize_item_images(ctx, FakeC(), item)
+
+        asyncio.run(go())
+        joined = "\n".join(logs)
+        self.assertNotIn("圖片處理異常", joined)
+        self.assertIn("https://e.com/a.jpg", item["content_html"])  # 原圖保留，唔剔走
+
+
+class ValidateStrengthenedTests(unittest.TestCase):
+    def _atom(self, entries, icon=True):
+        icon_txt = "<icon>https://external-content.duckduckgo.com/ip3/e.com.ico</icon>" if icon else ""
+        return ('<?xml version="1.0" encoding="UTF-8"?>'
+                '<feed xmlns="http://www.w3.org/2005/Atom"><title>T</title><id>https://e.com/</id>'
+                '<link href="https://e.com/"/><updated>2026-12-09T01:02:03+00:00</updated>'
+                + icon_txt + entries + "</feed>")
+
+    def _entry(self, i, title="標題", link="https://e.com/1", eid=None):
+        return ("<entry><id>" + (eid or link) + "</id><title>" + title + "</title>"
+                '<link href="' + link + '"/>'
+                "<published>2026-12-09T01:02:03+00:00</published>"
+                "<updated>2026-12-09T01:02:03+00:00</updated>"
+                '<content type="html">&lt;p&gt;x&lt;/p&gt;</content></entry>')
+
+    def _write(self, d, xml_text, md_text="### 標題\n"):
+        for stem in ("demo", "demo_hd"):
+            with open(os.path.join(d, stem + ".xml"), "w", encoding="utf-8") as fh:
+                fh.write(xml_text)
+            with open(os.path.join(d, stem + ".md"), "w", encoding="utf-8") as fh:
+                fh.write(md_text)
+
+    def test_duplicate_links_flagged(self):
+        with tempfile.TemporaryDirectory() as d:
+            self._write(d, self._atom(self._entry(1) + self._entry(2)))
+            bad, _ = validate_feeds.validate(d)
+            self.assertEqual(bad, {"demo"})
+
+    def test_missing_icon_flagged(self):
+        with tempfile.TemporaryDirectory() as d:
+            self._write(d, self._atom(self._entry(1), icon=False))
+            bad, _ = validate_feeds.validate(d)
+            self.assertEqual(bad, {"demo"})
+
+    def test_missing_entry_id_flagged(self):
+        e = self._entry(1).replace("<id>https://e.com/1</id>", "")
+        with tempfile.TemporaryDirectory() as d:
+            self._write(d, self._atom(e))
+            bad, _ = validate_feeds.validate(d)
+            self.assertEqual(bad, {"demo"})
+
+    def test_md_count_mismatch_flagged(self):
+        with tempfile.TemporaryDirectory() as d:
+            self._write(d, self._atom(self._entry(1)), md_text="# 冇文章標題\n")
             bad, _ = validate_feeds.validate(d)
             self.assertEqual(bad, {"demo"})
 

@@ -10,7 +10,7 @@
 import html as html_mod
 import os
 import re
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 from urllib.parse import parse_qs, quote, unquote, urljoin, urlparse
 
@@ -458,16 +458,39 @@ _SANITIZE_VOID_RE = re.compile(r"<(embed|base|link|meta|input)\b[^>]*>", re.I)
 _SANITIZE_EVENT_ATTR_RE = re.compile(r"""\s+on\w+\s*=\s*("[^"]*"|'[^']*'|[^\s>]+)""", re.I)
 _SANITIZE_STYLE_ATTR_RE = re.compile(r"""\s+style\s*=\s*("[^"]*"|'[^']*'|[^\s>]+)""", re.I)
 _SANITIZE_JS_URL_RE = re.compile(r"\b(href|src)\s*=\s*([\"'])\s*(?:javascript|vbscript|data\s*:\s*text/html)[^\"']*\2", re.I)
+_SANITIZE_STRAY_RE = re.compile(r"</?(script|iframe|object|form|style|noscript|template|svg|math|ins)\b[^>]*>", re.I)
+_SANITIZE_UNCLOSED_RE = re.compile(r"<(script|style)\b[^>]*>.*$", re.I | re.S)
+_SANITIZE_ATTR_URL_RE = re.compile(r"\b(href|src|xlink:href)\s*=\s*(\"[^\"]*\"|'[^']*'|[^\s>]+)", re.I)
+
+
+def _neutralise_dangerous_url(m):
+    # 解碼 entities + 剝走 scheme 入面嘅空白/控制字元先檢測（瀏覽器會咁解），
+    # 企圖用 &#106;avascript:、java<TAB>script:、未加引號 href 撈亂嘅都中和
+    raw = m.group(2)
+    val = raw[1:-1] if raw[:1] in ("\"", "'") else raw
+    decoded = html_mod.unescape(val)
+    probe = "".join(ch for ch in decoded if ord(ch) > 0x20).lower()
+    if probe.startswith(("javascript:", "vbscript:", "data:text/html")):
+        return m.group(1) + '="#"'
+    return m.group(0)
 
 
 def _sanitize_body(body):
     # ammonia 等價嘅基本消毒（Python 版）：剝走可執行/廣告嵌入標籤、事件屬性、style 屬性，javascript: 連結中和
-    body = _SANITIZE_PAIRED_RE.sub("", body)
-    body = _SANITIZE_INS_RE.sub("", body)
+    # paired 標籤迭代剝到定點（巢狀 script 剩低孤兒 </script> 嗰種），
+    # 未閉合嘅 script/style 當截斷佐料成段吞到尾（跟瀏覽器 script-data 行為），
+    # 淨低嘅危險孤兒標籤（未閉合 svg/iframe 等）一併清走
+    for _ in range(3):
+        new_body = _SANITIZE_INS_RE.sub("", _SANITIZE_PAIRED_RE.sub("", body))
+        if new_body == body:
+            break
+        body = new_body
     body = _SANITIZE_VOID_RE.sub("", body)
+    body = _SANITIZE_UNCLOSED_RE.sub("", body)
+    body = _SANITIZE_STRAY_RE.sub("", body)
     body = _SANITIZE_EVENT_ATTR_RE.sub("", body)
     body = _SANITIZE_STYLE_ATTR_RE.sub("", body)
-    body = _SANITIZE_JS_URL_RE.sub(r'\1="#"', body)
+    body = _SANITIZE_ATTR_URL_RE.sub(_neutralise_dangerous_url, body)
     return body
 
 

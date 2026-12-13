@@ -176,8 +176,8 @@ def atomic_write(path, text):
 @@FETCH_ITEMS@@
 
 
-def _item(title, link, published=None, author="", content_html="", summary=""):
-    return _make_item_impl(CTX, title, link, published, author, content_html, summary)
+def _item(title, link, published=None, author="", content_html="", summary="", source_updated=None):
+    return _make_item_impl(CTX, title, link, published, author, content_html, summary, source_updated)
 
 
 def _strip_title_suffix(t):

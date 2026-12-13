@@ -11,6 +11,8 @@
 import asyncio
 import hashlib
 import os
+from datetime import timezone
+from email.utils import parsedate_to_datetime
 
 import httpx
 
@@ -42,6 +44,27 @@ class AlwaysRevalidateTransport(httpx.AsyncBaseTransport):
 STALE_FALLBACK_STATUS = (403, 429, 500, 502, 503, 504)
 
 
+def _http_date_ts(headers):
+    # HTTP Date 字串字典序 ≠ 時序（星期名開頭，字符串大細都錯），要解析做 timestamp 先比
+    try:
+        dt = parsedate_to_datetime(str(headers.get("date", "") or ""))
+    except Exception:
+        return 0.0
+    if dt is None:
+        return 0.0
+    try:
+        return dt.timestamp() if dt.tzinfo is not None else dt.replace(tzinfo=timezone.utc).timestamp()
+    except Exception:
+        return 0.0
+
+
+def _newest_entry(entries):
+    entries = list(entries or ())
+    if not entries:
+        return None
+    return max(entries, key=lambda e: _http_date_ts(e.response.headers))
+
+
 class StaleOnFailTransport(httpx.AsyncBaseTransport):
     """Serve the newest cached entry when the origin is down, refused, or erroring."""
 
@@ -56,7 +79,7 @@ class StaleOnFailTransport(httpx.AsyncBaseTransport):
             entries = [e for e in await self.storage.get_entries(key) if e.request.method == request.method]
             if not entries:
                 return None
-            entry = max(entries, key=lambda e: str(e.response.headers.get("date", "")))
+            entry = _newest_entry(entries)
             chunks = []
             async for chunk in entry.response.stream:
                 chunks.append(chunk)
@@ -190,9 +213,12 @@ async def fetch_with_retry(client, url, method="GET", retries=None, max_retries=
             return resp
         except Exception as exc:
             last_err = exc
-            wait = retry_backoff * attempt
-            log_fn("🔁", f"第 {attempt}/{total_attempts} 次重試 {url}（{type(exc).__name__}: {exc}），{wait:.0f} 秒後再試")
-            await asyncio.sleep(wait)
+            if attempt < total_attempts:
+                wait = retry_backoff * attempt
+                log_fn("🔁", f"第 {attempt}/{total_attempts} 次重試 {url}（{type(exc).__name__}: {exc}），{wait:.0f} 秒後再試")
+                await asyncio.sleep(wait)
+            else:
+                log_fn("🔁", f"第 {attempt}/{total_attempts} 次嘗試失敗，放棄 {url}（{type(exc).__name__}: {exc}）")
     raise last_err
 
 

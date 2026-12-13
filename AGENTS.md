@@ -301,3 +301,29 @@ python3 -m unittest discover -s code/tests -v  # 回歸測試（喺 code/tests/�
   剔單連結短段（導航殘留）同重複塊；`validate_feeds` 新增 `updated < published`
   即 FAIL 閘門。正文有圖就唔加縮圖嗰條（video thumbnail／og:image 淨係
   `"<img" not in body` 先入）維持不變，有回歸測試鎖實。
+
+## 全量審計修復（2026-12-13）
+
+- `_engine.strip_title_suffix` 傳咗字面 `"ctx.slug"`（第二階段抽取引用錯誤），
+  `feed_clean._TITLE_RULES` 逐源標題規則全部失效（`nhkenglish`／`trtchinese` 前綴殘留實證）；
+  已改 `ctx.slug`。改共用邏輯時注意呢類「引號包咗變數名」嘅假傳參。
+- `feed_clean._sanitize_body` 加固：paired 標籤迭代剝到定點；未閉合 script/style
+  吞到段尾；孤兒危險標籤（svg/iframe/object…）清走；href/src 經 entity 解碼＋
+  剝空白控制字元後先檢測 scheme，未加引號／`&#106;avascript:`／tab 撈亂版全部中和。
+- `process_item` 文章頁抽唔到內文嗰陣唔再用空內容洗走列表內容（淨攞標題／日期）；
+  `optimize_item_images` HEAD 後備 UA 空集合保護；counters 讀寫改防禦式 `.get`
+  （bare `Ctx` 唔再 KeyError 變「圖片處理異常」）。
+- `rss_imageopt.modify_image_url` 用 `parse_qsl(keep_blank_values=True)` 保返 wsrv
+  `we`（唔放大）旗；舊碼靠 `replace("n=-1&w=800")` 補，只補到省流版、HD `w=1200`
+  版本旗遺失（會放大細圖）。兩處探測重試唔再喺最後一次失敗後 sleep；
+  `_httpclient.fetch_with_retry` 同步（＋stale 揀最新條目改解析 HTTP Date，
+  唔好用字串字典序——星期名開頭嗰種比法係錯）。
+- `build_index.latest_pub` 加 ISO8601 fallback：Atom 日期 RFC2822 parser 解唔到，
+  曾令 `feeds/README.md` 61 個源全部「未知（尚未生成）」。
+- `validate_feeds` 新閘門：Atom 缺 `<icon>`、缺 entry `<id>`、重複連結／id、
+  MD `###` 標題數 ≠ Atom 篇數，全部 FAIL（現行 122 檔全過）。
+- Template `_item` 補返 `source_updated` 參數（同 `_engine.make_item` 簽名同步）＋ regen
+  （61 檔只改嗰兩行）；清走 4 個未用 import（`_engine` time／unescape_feed_xml／
+  strip_image_transforms、`feed_clean` timedelta）。
+- `asyncio.gather` 三處（圖片處理／worker／watchout）全部有 semaphore 限流，保留；
+  `fetch_watchout` 補返 exception log（之前靜默丟棄）。回歸測試 81 個（新增 19 個）。
