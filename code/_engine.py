@@ -524,9 +524,16 @@ def _jina_md_to_html(md_text):
             continue
 
         def _img_repl(mm):
+            # Jina 拎懶加載圖片嗰陣會出 blob:http://localhost/... 假 URL（RRI 實證 1878 張），
+            # data:/blob: 嗰啲入 feed 即爛圖，直接剔；protocol-relative 補 https:
+            url = mm.group(2)
+            if url.startswith("//"):
+                url = "https:" + url
+            if not url.startswith(("http://", "https://")):
+                return ""
             alt = html_mod.unescape(mm.group(1)).strip()
             alt_attr = (' alt="' + html_mod.escape(alt, quote=True) + '"') if alt else ""
-            return '<img src="' + mm.group(2) + '"' + alt_attr + ">"
+            return '<img src="' + url + '"' + alt_attr + ">"
 
         def _link_repl(mm):
             text, url = mm.group(1), mm.group(2)

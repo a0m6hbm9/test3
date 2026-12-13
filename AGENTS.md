@@ -366,3 +366,13 @@ python3 -m unittest discover -s code/tests -v  # 回歸測試（喺 code/tests/�
   嘅單一聚合端點本身包含全部分類文章；33 個 list/hybrid 源全部有 ≥1 條
   分類或聚合列表頁（單 URL 嗰批如 cna `aall`、belta `all_news`、dw/yna 首頁
   列表本身就係全分類聚合），冇空缺列表頁。
+
+## Jina blob 圖＋原生廣告 widget 段落（2026-12-13 追加三）
+
+- `_engine._jina_md_to_html` 圖片要驗 scheme：Jina 拎懶加載圖會出
+  `blob:http://localhost/...` 假 URL（RRI 全量審計實證 1878 張，入 feed 即爛圖兼
+  同文重複），而家 `blob:`／`data:` 直接剔，`//` 補 `https:`。
+- `feed_clean.clean_article_html` 新增 `_is_ad_widget_block`：段落連結全部指向
+  廣告網絡（taboola/outbrain/mgid/revcontent/content.ad）或單連結＋CTA 結尾
+  （Learn More/Shop Now）嘅原生廣告 widget 段落直接剔走（Zaobao 實證混入
+  Taboola/Blissy 段落）；唔搬文末（嗰啲係程式化廣告，唔係來源 house ad）。

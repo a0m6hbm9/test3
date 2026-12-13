@@ -475,6 +475,22 @@ def _neutralise_dangerous_url(m):
     return m.group(0)
 
 
+_HREF_ATTR_RE = re.compile(r"href\s*=\s*[\"']([^\"']+)[\"']", re.I)
+_AD_NETWORK_MARKERS = ("taboola", "outbrain", "mgid.", "revcontent", "content.ad")
+_AD_CTA_SUFFIXES = ("Learn More", "Shop Now")
+
+
+def _is_ad_widget_block(block, text):
+    # 原生廣告 widget 段落（Taboola/Outbrain 嗰類）：連結全部指向廣告網絡，
+    # 或者單連結段落以廣告 CTA（Learn More/Shop Now）結尾；正常新聞段落唔會中
+    hrefs = _HREF_ATTR_RE.findall(block)
+    if not hrefs:
+        return False
+    if all(any(mk in h.lower() for mk in _AD_NETWORK_MARKERS) for h in hrefs):
+        return True
+    return len(hrefs) == 1 and text.endswith(_AD_CTA_SUFFIXES)
+
+
 def _sanitize_body(body):
     # ammonia 等價嘅基本消毒（Python 版）：剝走可執行/廣告嵌入標籤、事件屬性、style 屬性，javascript: 連結中和
     # paired 標籤迭代剝到定點（巢狀 script 剩低孤兒 </script> 嗰種），
@@ -566,6 +582,9 @@ def clean_article_html(slug, html_text, drop_srcs=frozenset(), drop_texts=frozen
                     ads.append(block)
                 pos = m.end()
                 continue
+            if _is_ad_widget_block(block, text):
+                pos = m.end()
+                continue  # 程式化原生廣告 widget（Taboola 等）唔入 feed，唔使搬文末
             # 同一篇文章入面逐字重複嘅段落只留第一次（頁眉頁腳導航／重複抽取實例，全量審計揪出）
             _tkey = re.sub(r"\s+", " ", text).strip()
             if len(_tkey) >= 30:

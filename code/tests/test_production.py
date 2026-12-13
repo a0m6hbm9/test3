@@ -1656,6 +1656,51 @@ class AbcChineseFallbackTests(unittest.TestCase):
         self.assertEqual(pairs, [("https://e.com/article/9", "2026-12-12")])
 
 
+class JinaImgSchemeTests(unittest.TestCase):
+    def test_jina_md_drops_blob_and_non_http_images(self):
+        # Jina 拎 RRI 頁嗰陣出 blob:http://localhost/... 假圖（1878 張實證），
+        # 呢啲 URL 淨喺原 browser session 有效，入 feed 即係爛圖
+        try:
+            import _engine
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        md = ("段落文字內容，夠長用來測試圖片 scheme 檢查。\n\n"
+              "![圖一](blob:http://localhost/abc123)\n\n"
+              "![](data:image/png;base64,iVBORw0KGgo=)\n\n"
+              "![好圖](https://e.com/a.jpg)\n\n"
+              "![相對圖](//e.com/b.jpg)\n")
+        out = _engine._jina_md_to_html(md)
+        self.assertNotIn("blob:", out)
+        self.assertNotIn("data:image", out)
+        self.assertIn('<img src="https://e.com/a.jpg"', out)
+        self.assertIn('<img src="https://e.com/b.jpg"', out)
+
+
+class AdNetworkBlockTests(unittest.TestCase):
+    def test_taboola_widget_paragraphs_dropped(self):
+        # Zaobao 文章入面混入 Taboola 原生廣告段（blissy 連結＋廣告標題），要剔走；
+        # 正常外連段落保留
+        out = clean_article_html(
+            "zaobao",
+            '<p>正常新聞段落文字，內容夠長用來測試保留功能是否正常運作。</p>'
+            '<p><a href="https://in.blissy.com/skinhair-taboola">Ad</a>'
+            '<a href="https://in.blissy.com/skinhair-taboola">Dermatologist: Watch out</a></p>'
+            '<p>參考 <a href="https://example.com/story">另一篇報導</a> 嘅內容文字，夠長用來測試。</p>')
+        self.assertNotIn("taboola", out.lower())
+        self.assertNotIn("Dermatologist", out)
+        self.assertIn("正常新聞段落文字", out)
+        self.assertIn("example.com/story", out)
+
+    def test_single_link_cta_ad_paragraph_dropped(self):
+        out = clean_article_html(
+            "zaobao",
+            '<p><a href="https://www.grammarly.com/a">The One Thing Missing From Your '
+            'Important Emails Grammarly Learn More</a></p>'
+            '<p>正常新聞段落文字，內容夠長用來測試保留功能是否正常運作。</p>')
+        self.assertNotIn("Grammarly Learn More", out)
+        self.assertIn("正常新聞段落文字", out)
+
+
 class MaxItems50Tests(unittest.TestCase):
     def test_all_configs_default_50(self):
         import _gen
