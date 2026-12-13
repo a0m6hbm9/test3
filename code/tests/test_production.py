@@ -1539,6 +1539,16 @@ class MdAltHtmlTests(unittest.TestCase):
         self.assertEqual(md.count("<em>重複圖說文字內容</em>"), 1)
         self.assertEqual(md.count('<div align="center"><img'), 2)
 
+    def test_build_markdown_skips_caption_matching_body_paragraph(self):
+        title = "亞美尼亞總理與各國領袖一起參觀莫斯科電影公園開幕式"
+        item = {"title": "T", "link": "https://e.com/1", "published": None, "author": "",
+                "content_html": f"<p>{title}</p>"
+                                f'<p><img src="https://e.com/a.jpg" alt="{title}"></p>',
+                "summary": ""}
+        md = generated.build_markdown([item])
+        self.assertNotIn("<em>", md)
+        self.assertIn('<img src="https://e.com/a.jpg"', md)
+
     def test_build_markdown_no_alt_stays_empty_md_image(self):
         item = {"title": "T", "link": "https://e.com/1", "published": None, "author": "",
                 "content_html": '<p><img src="https://e.com/a.jpg"></p>',
@@ -1717,6 +1727,19 @@ class AdNetworkBlockTests(unittest.TestCase):
         self.assertIn("正常新聞段落文字", out)
         self.assertIn("example.com/story", out)
 
+    def test_nav_link_bar_paragraph_dropped(self):
+        # 8world 頁眉 Edition 導航連結列（8world/vibes/SO YOUNG）唔係文章內容，要剔；
+        # 帶正文文字嘅段落（即使有 vibes 連結）保留
+        out = clean_article_html(
+            "8world",
+            '<p>Edition: * <a href="https://www.8world.com/">8world</a> * '
+            '<a href="https://vibes.8world.com/">vibes</a> * '
+            '<a href="https://soyoung.8world.com/">SO YOUNG</a></p>'
+            '<p>睇更多內容可以去 <a href="https://www.8world.com/news/x-1">呢篇報導</a>，'
+            '裡面有更詳細嘅背景資料同埋訪問內容。</p>')
+        self.assertNotIn("vibes.8world.com", out)
+        self.assertIn("呢篇報導", out)
+
     def test_single_link_cta_ad_paragraph_dropped(self):
         out = clean_article_html(
             "zaobao",
@@ -1776,6 +1799,19 @@ class XmlImgCaptionTests(unittest.TestCase):
         out = _engine._xml_img_captions(body)
         self.assertEqual(out.count("<em>重複嘅圖說文字，內容夠長用來測試去重。</em>"), 1)
         self.assertEqual(out.count("<img"), 2)  # 圖本身兩張都保留
+
+    def test_xml_img_captions_skips_alt_matching_body_paragraph(self):
+        # 圖 alt 同正文已有段落逐字相同（Armenpress：alt=標題，正文首段又係標題）唔好再出圖說
+        try:
+            import _engine
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        title = "亞美尼亞總理與各國領袖一起參觀莫斯科電影公園開幕式"
+        body = (f"<p>{title}</p>"
+                f'<p><img src="https://e.com/a.jpg" alt="{title}"/></p>')
+        out = _engine._xml_img_captions(body)
+        self.assertNotIn("<em>", out)
+        self.assertIn("<img", out)
 
     def test_build_feed_content_contains_caption(self):
         try:

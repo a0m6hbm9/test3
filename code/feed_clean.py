@@ -480,6 +480,18 @@ _AD_NETWORK_MARKERS = ("taboola", "outbrain", "mgid.", "revcontent", "content.ad
 _AD_CTA_SUFFIXES = ("Learn More", "Shop Now")
 
 
+def _is_nav_link_block(block):
+    # 頁眉導航連結列（例如 8world 嘅 Edition: 8world/vibes/SO YOUNG）：
+    # 成段淨係兩個以上連結＋分隔符，頂多加個短標籤（Edition:），唔係文章內容
+    hrefs = _HREF_ATTR_RE.findall(block)
+    if len(hrefs) < 2:
+        return False
+    outside = re.sub(r"<a\b[^>]*>.*?</a\s*>", " ", block, flags=re.I | re.S)
+    outside = html_mod.unescape(_TAG_RE.sub(" ", outside))
+    core = "".join(ch for ch in outside if not ch.isspace() and ch not in "*|·•-–—/\\、，,:：;；()（）[]【】")
+    return len(core) <= 12
+
+
 def _is_ad_widget_block(block, text):
     # 原生廣告 widget 段落（Taboola/Outbrain 嗰類）：連結全部指向廣告網絡，
     # 或者單連結段落以廣告 CTA（Learn More/Shop Now）結尾；正常新聞段落唔會中
@@ -582,7 +594,7 @@ def clean_article_html(slug, html_text, drop_srcs=frozenset(), drop_texts=frozen
                     ads.append(block)
                 pos = m.end()
                 continue
-            if _is_ad_widget_block(block, text):
+            if _is_ad_widget_block(block, text) or _is_nav_link_block(block):
                 pos = m.end()
                 continue  # 程式化原生廣告 widget（Taboola 等）唔入 feed，唔使搬文末
             # 同一篇文章入面逐字重複嘅段落只留第一次（頁眉頁腳導航／重複抽取實例，全量審計揪出）

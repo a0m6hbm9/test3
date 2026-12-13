@@ -942,13 +942,14 @@ def _xml_img_captions(body):
         return body
     soup = BeautifulSoup(body, "lxml")
     seen_alts = set()
+    existing_texts = {" ".join(p.get_text(" ", strip=True).split()) for p in soup.find_all("p")}
     for img in list(soup.find_all("img")):
         src = (img.get("src") or "").strip()
         if not (src.startswith("http") or src.startswith("//")):
             continue
         alt = " ".join((img.get("alt") or "").split())
-        if not alt or alt in seen_alts:
-            continue  # 冇 alt 唔 invent；同文重複 alt（圖 alt=標題嗰種）圖說只出一次
+        if not alt or alt in seen_alts or alt in existing_texts:
+            continue  # 冇 alt 唔 invent；同文重複 alt／alt 同正文已有段落逐字相同 圖說只出一次／唔出
         seen_alts.add(alt)
         node = img
         if node.parent is not None and node.parent.name == "a":
@@ -1054,6 +1055,7 @@ def build_markdown(ctx, items, hd=False):
         if body:
             soup = BeautifulSoup(body, "lxml")
             _seen_caption_alts = set()
+            _body_para_texts = {" ".join(el.get_text(" ", strip=True).split()) for el in soup.find_all("p")}
             emitted = 0
             for el in soup.find_all(["p", "img", "hr"]):
                 emitted += 1
@@ -1072,7 +1074,7 @@ def build_markdown(ctx, items, hd=False):
                             # Ghost 嘅 figure/figcaption/class 會俾 GitHub 剝走，唔抄）
                             lines.append('<div align="center"><img src="' + md_url_encode(img_src)
                                          + '" alt="' + html_mod.escape(alt_txt, quote=True) + '"></div>')
-                            if alt_txt not in _seen_caption_alts:
+                            if alt_txt not in _seen_caption_alts and alt_txt not in _body_para_texts:
                                 _seen_caption_alts.add(alt_txt)
                                 lines.append("")
                                 lines.append('<p align="center"><em>' + html_mod.escape(alt_txt) + "</em></p>")

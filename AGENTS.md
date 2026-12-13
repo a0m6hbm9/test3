@@ -385,4 +385,12 @@ python3 -m unittest discover -s code/tests -v  # 回歸測試（喺 code/tests/�
   MD 唔會出兩次圖說），寫法同 MD 一致（跨 GitHub/GitLab/Codeberg/Forgejo/Bitbucket
   HTML：`<p align="center"><img alt></p>` 後跟 `<p align="center"><em>alt</em></p>`；
   裸圖包 `<div align="center">`）。冇 alt／非 http(s) 圖唔加，唔 invent；
-  同文重複 alt（圖 alt=標題嗰種）圖說只出一次，XML 同 MD 兩邊同步去重。
+  同文重複 alt（圖 alt=標題嗰種）圖說只出一次，XML 同 MD 兩邊同步去重；
+  alt 同正文已有段落逐字相同（圖 alt=標題而正文首段又係標題）嗰陣圖說唔出。
+
+## 導航連結列殘留（2026-12-13 追加五）
+
+- `feed_clean.clean_article_html` 新增 `_is_nav_link_block`：成段淨係兩個以上
+  連結＋分隔符（頂多加短標籤如 `Edition:`）嘅段落係頁眉導航殘留（8world 實證：
+  `8world/vibes/SO YOUNG` 連結列混入正文），直接剔走；帶正文文字嘅段落保留。
+  文章層面嘅 vibes 過濾係 `_engine._drop_vibes_items` 按 host 剔成篇文章，兩層分開。
