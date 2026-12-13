@@ -1,6 +1,156 @@
+### 疑因太累交通灯前睡着 马国警消摇车唤醒司机
+
+*2026-12-13 16:37｜標籤：睡着、阻碍交通、疲劳、开罚、巴生*
+
+摘要：雪兰莪巴生一名男子12日下午在交通灯路口停车后睡着，轿车久未移动导致交通受阻。
+
+民众报警后，警方和消防员到场合力摇晃车辆，才把车内30多岁男子唤醒。
+
+医疗人员确认男子清醒、身体无恙且未受酒精影响；警方因阻碍交通向他开罚单。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1312klang.jpeg?w=1200&ssl=1&quality=75)
+
+警员和消防员合力摇晃轿车，唤醒在车内熟睡的男子。（图：光华日报）
+
+马来西亚雪兰莪州巴生一名男子开车在交通灯路口停车后，疑因疲劳不堪，竟直接在车内睡着，轿车迟迟没有移动，导致交通受阻，民众见状后报警，警方及消防员随后合力摇晃车辆，才把他唤醒。马国《中国报》报道，事件于昨天（12日）下午2点左右，在巴生中路镇的一处交通灯路口发生。巴生北区警区主任发文告指出，警方于当天下午约2点05分接获民众投报，有一辆轿车停在巴生中路镇的交通灯交界处，长时间没有移动，民众觉得情况不妥，于是报警。警方与消防及拯救队伍赶抵现场时，发现一名30多岁印裔男子在车内熟睡，随后合力摇晃轿车，唤醒男子。
+
+警方指出，经医疗人员检查后，证实男子意识清醒，身体状况无恙，也没有受到酒精影响，只是因疲劳而睡着。由于男子的行为已阻碍交通，警方援引《交通条例》向他开出罚单。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797136520-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Punch the monkey mourning_vod1"></div><p align="center"><em>20261213_Punch the monkey mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797133519-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_SBSbushighspeedturn"></div><p align="center"><em>20261213_News_SBSbushighspeedturn</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/29/whatsapp_image_2026-08-28_at_11.30.52_pm_1.jpeg?w=1200&ssl=1&quality=75" alt="新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务"></div><p align="center"><em>新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭不治 美国逾百城市民众集会悼念"></div><p align="center"><em>华裔厨师遇袭不治 美国逾百城市民众集会悼念</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_154642.png?w=1200&ssl=1&quality=75" alt="泰国曼谷空气污染预计加剧 当局吁明后两天居家办公"></div><p align="center"><em>泰国曼谷空气污染预计加剧 当局吁明后两天居家办公</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_113648.png?w=1200&ssl=1&quality=75" alt="单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关"></div><p align="center"><em>单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/934959453_1767890544692505_652798238495026321_n.jpg?w=1200&ssl=1&quality=75" alt="【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？"></div><p align="center"><em>【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_111005_0.png?w=1200&ssl=1&quality=75" alt="前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工"></div><p align="center"><em>前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工</em></p>
+
+> 原文出處：[疑因太累交通灯前睡着 马国警消摇车唤醒司机](https://www.8world.com/southeast-asia/malaysia-klang-driver-falls-asleep-traffic-light-3368551)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 防诈视频爆红圈粉 “帅警官”谢福荣宣布订婚
+
+*2026-12-13 16:22｜標籤：帅警官、policemen、订婚、求婚、engaged*
+
+摘要：今年4月因防诈骗短视频在网络爆红的“帅警官”名草有主！警官谢福荣昨天（12日）在Facebook宣布订婚喜讯。
+
+求婚视频以郭富城的歌曲《对你爱不完》作为背景音乐，贴文标注的地点为东海岸公园。画面显示，谢福荣在精心布置的白色帐篷内向女友单膝跪地求婚，两人过后甜蜜相拥。
+
+谢福荣还在贴文中附上一首题为《常念卿》的诗，以“无力诺许富贵命，但可相敬待如宾”表达对未来婚姻生活的期许。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/handsome_policemen_engaged.jpg?w=1200&ssl=1&quality=75)
+
+“帅警官”谢福荣在社交媒体宣布订婚喜讯。（视频截图：Facebook/Benjamin Cheah）
+
+今年4月因防诈骗短视频在网络爆红的“帅警官”名草有主！警官谢福荣在社交媒体宣布订婚喜讯，除了分享浪漫求婚的画面，还附上一首题为《常念卿》的诗，向未婚妻诉衷情。 谢福荣昨天（12日）在Facebook发布求婚视频，并写道：“我们订婚了！我没有多少财富可以给你，只有一辈子的电子游戏、电影、歌曲、聊不完的话，以及对真理的追寻。”
+
+视频以香港天王 郭富城 的歌曲《对你爱不完》作为背景音乐，贴文标注的地点为东海岸公园。
+
+画面显示，身穿深蓝色上衣和白色长裤的谢福荣，在一片绿油油的草地上布置了白色帐篷，帐篷内除了有求婚字样的装饰，还挂着一张张照片，现场洋溢着浪漫气息。
+
+谢福荣在帐篷内向身穿蓝色连身裙的女友单膝跪地求婚。两人过后甜蜜相拥，女友也向镜头展示手上的戒指，脸上洋溢着幸福笑容。
+
+除了分享求婚视频，谢福荣也在贴文中附上一首题为《常念卿》的诗，字里行间流露出对另一半的情意，以及携手共度余生的期盼。
+
+他在诗中写道：“大落大起相陪伴，艰难困苦未曾叹。只求平坦时欢笑，长相厮守日夜盼。”
+
+他也以“无力诺许富贵命，但可相敬待如宾。平安喜乐常相随。促膝长谈说不尽”，表达对未来婚姻生活的期许。
+
+诗的最后，他写道：“虽知水月如幻镜，愿留红尘圆此情。世间当得双全法，不负真如不负卿。”
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/04/07/5cc97074-0c34-404b-a60e-2e1e658ff0f2.jpg?w=1200&ssl=1&quality=75" alt="防诈视频吸睛 后港警队长：不介意被叫帅警官"></div><p align="center"><em>防诈视频吸睛 后港警队长：不介意被叫帅警官</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797136520-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Punch the monkey mourning_vod1"></div><p align="center"><em>20261213_Punch the monkey mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797133519-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_SBSbushighspeedturn"></div><p align="center"><em>20261213_News_SBSbushighspeedturn</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/29/whatsapp_image_2026-08-28_at_11.30.52_pm_1.jpeg?w=1200&ssl=1&quality=75" alt="新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务"></div><p align="center"><em>新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭不治 美国逾百城市民众集会悼念"></div><p align="center"><em>华裔厨师遇袭不治 美国逾百城市民众集会悼念</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_154642.png?w=1200&ssl=1&quality=75" alt="泰国曼谷空气污染预计加剧 当局吁明后两天居家办公"></div><p align="center"><em>泰国曼谷空气污染预计加剧 当局吁明后两天居家办公</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_113648.png?w=1200&ssl=1&quality=75" alt="单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关"></div><p align="center"><em>单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/934959453_1767890544692505_652798238495026321_n.jpg?w=1200&ssl=1&quality=75" alt="【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？"></div><p align="center"><em>【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_111005_0.png?w=1200&ssl=1&quality=75" alt="前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工"></div><p align="center"><em>前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工</em></p>
+
+> 原文出處：[防诈视频爆红圈粉 “帅警官”谢福荣宣布订婚](https://www.8world.com/singapore/handsome-policemen-engaged-3368541)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 芭堤雅公寓惊现腐烂女尸 韩籍通缉犯逃跑未果落网
 
-*2026-12-13 15:27*
+*2026-12-13 15:27｜標籤：泰国芭堤雅、高级公寓、韩国女子遗体、红色通缉令、驾车逃跑、被警方逮捕*
 
 摘要：泰国芭堤雅一座高级公寓11日发现一具严重腐烂的韩国女子遗体，警方相信她已死亡至少两个星期。
 
@@ -12,7 +162,7 @@
 
 ---
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fc3ee420d-da26-4d54-9f6b-f93ee9cb4877.png%3Fitok%3D9DZsEsGI&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/c3ee420d-da26-4d54-9f6b-f93ee9cb4877.png?w=1200&ssl=1&quality=75)
 
 韩籍男子试图驾车逃跑，最终被警方追踪逮捕。（图：曼谷邮报）
 
@@ -40,33 +190,55 @@
 
 报道指出，男子接受警方盘问时言辞闪烁，拍摄嫌犯照片时甚至面带微笑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797129610-image.jpg%3Fitok%3DBLjv_hS3&q=75" alt="20261213_msia ecrl train_vod1"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<p align="center"><em>20261213_msia ecrl train_vod1</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F1796733036-image.jpg%3Fitok%3DLbcoaTNQ&q=75" alt="20260812_STT_Vert"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
-<p align="center"><em>20260812_STT_Vert</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F24%2Fwhatsapp_image_2026-07-24_at_7.52.32_pm_1.jpeg%3Fitok%3DcjfZ-GcT&q=75" alt="下周34个小贩中心和巴刹关闭清洗 麦士威和忠忠熟食中心在列"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
 
-<p align="center"><em>下周34个小贩中心和巴刹关闭清洗 麦士威和忠忠熟食中心在列</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797136520-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Punch the monkey mourning_vod1"></div><p align="center"><em>20261213_Punch the monkey mourning_vod1</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_085305.png%3Fitok%3DBLyOY_cV&q=75" alt="疑厨房咖啡机冒烟 新航客机紧急改道降落伊斯坦布尔"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797133519-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_SBSbushighspeedturn"></div><p align="center"><em>20261213_News_SBSbushighspeedturn</em></p>
 
-<p align="center"><em>疑厨房咖啡机冒烟 新航客机紧急改道降落伊斯坦布尔</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Ffirefighter_extinguishing_forest_fire_indonesia_20260905_kalimantan_ap_regina_safri.png%3Fitok%3Du3YRP3Kc&q=75" alt="涉跨境烟霾污染 环境局再向十家本地企业发通知索资料"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
 
-<p align="center"><em>涉跨境烟霾污染 环境局再向十家本地企业发通知索资料</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
-> 原文出處：[芭堤雅公寓惊现腐烂女尸 韩籍通缉犯逃跑未果落网](https://www.8world.com/southeast-asia/korean-held-after-decaying-female-body-found-in-pattaya-condo-3368526)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/29/whatsapp_image_2026-08-28_at_11.30.52_pm_1.jpeg?w=1200&ssl=1&quality=75" alt="新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务"></div><p align="center"><em>新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭不治 美国逾百城市民众集会悼念"></div><p align="center"><em>华裔厨师遇袭不治 美国逾百城市民众集会悼念</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_154642.png?w=1200&ssl=1&quality=75" alt="泰国曼谷空气污染预计加剧 当局吁明后两天居家办公"></div><p align="center"><em>泰国曼谷空气污染预计加剧 当局吁明后两天居家办公</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_113648.png?w=1200&ssl=1&quality=75" alt="单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关"></div><p align="center"><em>单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/934959453_1767890544692505_652798238495026321_n.jpg?w=1200&ssl=1&quality=75" alt="【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？"></div><p align="center"><em>【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_111005_0.png?w=1200&ssl=1&quality=75" alt="前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工"></div><p align="center"><em>前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工</em></p>
+
+> 原文出處：[芭堤雅公寓惊现腐烂女尸 韩籍通缉犯逃跑未果落网](https://www.8world.com/southeast-asia/korean-held-after-decaying-female-body-found-in-pattaya-condo-3368526)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务
 
-*2026-12-13 16:12*
+*2026-12-13 16:12｜標籤：跨境德士、cross border taxi、配额*
 
 摘要：新马跨境德士配额已从每国300辆增至500辆。
 
@@ -78,7 +250,7 @@
 
 ---
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F29%2Fwhatsapp_image_2026-08-28_at_11.30.52_pm_1.jpeg%3Fitok%3DTpi_5nOP&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/29/whatsapp_image_2026-08-28_at_11.30.52_pm_1.jpeg?w=1200&ssl=1&quality=75)
 
 马来西亚跨境德士在万山街德士站等候载客。（图：叶衍娴）
 
@@ -94,13 +266,53 @@
 
 柔佛新山—新加坡跨境德士协会主席莫哈末苏海米早前指出，不少乘客选择乘搭巴士或非法德士，导致德士司机在新山拉庆德士站等候载客的时间越来越长。他担心，增加配额会进一步延长司机的等候时间。
 
-> 原文出處：[新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务](https://www.8world.com/southeast-asia/malaysia-cross-border-taxi-3368531)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797136520-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Punch the monkey mourning_vod1"></div><p align="center"><em>20261213_Punch the monkey mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797133519-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_SBSbushighspeedturn"></div><p align="center"><em>20261213_News_SBSbushighspeedturn</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭不治 美国逾百城市民众集会悼念"></div><p align="center"><em>华裔厨师遇袭不治 美国逾百城市民众集会悼念</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_154642.png?w=1200&ssl=1&quality=75" alt="泰国曼谷空气污染预计加剧 当局吁明后两天居家办公"></div><p align="center"><em>泰国曼谷空气污染预计加剧 当局吁明后两天居家办公</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_113648.png?w=1200&ssl=1&quality=75" alt="单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关"></div><p align="center"><em>单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/934959453_1767890544692505_652798238495026321_n.jpg?w=1200&ssl=1&quality=75" alt="【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？"></div><p align="center"><em>【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_111005_0.png?w=1200&ssl=1&quality=75" alt="前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工"></div><p align="center"><em>前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工</em></p>
+
+> 原文出處：[新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务](https://www.8world.com/southeast-asia/malaysia-cross-border-taxi-3368531)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 新元兑澳元汇率创一年新高 一度逼近1.19水平
 
-*2026-12-13 15:19*
+*2026-12-13 15:19｜標籤：新元、澳元、澳大利亚、SGD、AUD、Australia*
 
 新元兑澳元汇率走强，创下一年来的新高，1新元一度可兑换近1.19澳元。根据谷歌财经（Google Finance）及外汇数据平台Twelve Data的数据，新元兑澳元汇率星期五（11日）一度升至1.1883。以这个汇率计算，1000新元可兑换约1188澳元。对于计划趁年底学校假期前往澳洲旅游的国人而言，同样数额的新元如今可兑换更多澳元。澳洲央行暂停加息 利率维持在18年高位美国消费者新闻与商业频道（CNBC）报道，澳洲储备银行上个星期二（8日）宣布，将基准利率维持在4.85%，处于18年来的最高水平。这是澳洲央行今年连续五次加息后，暂停加息。澳洲今年第三季经济同比增长1.9%，增速为一年多来最慢。当地失业率升幅也超出预期，预计还将进一步攀升，房地产市场则明显走弱。不过，澳洲10月份的通货膨胀率升至4.9%，远高于央行设定的2%至3%目标区间。澳洲央行表示，为抑制通胀，金融环境仍将在一段时间内维持紧缩。央行预计，明年大部分时间的通胀率仍将维持在3%以上，直到明年底才回落至目标区间的上限。澳元兑美元徘徊在近一年低位澳洲央行公布利率决定后，澳元兑美元汇率下跌0.25%，报1澳元兑0.6567美元。受国内经济增长放缓、利差扩大及市场避险情绪升温等因素影响，澳元兑美元汇率持续承压。根据外汇历史数据，截至星期五（11日），澳元兑美元汇率今年以来已累计下跌约2.3%，徘徊在近一年低位。经济研究机构凯投宏观（Capital Economics）亚太区高级经济师苏里亚（Abhijit Surya）认为，随着澳洲经济增长放缓及劳动力市场明显转弱，澳洲央行的加息周期可能已经结束。他预计，澳洲央行将在较长一段时间内维持利率不变，直到明年第四季才会启动降息。
 
@@ -114,7 +326,7 @@
 
 ---
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fistock-517749746.jpg%3Fitok%3D-i81nLWg&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/istock-517749746.jpg?w=1200&ssl=1&quality=75)
 
 新元兑澳元汇率走强，创下一年来的新高，1新元一度可兑换近1.19澳元。
 
@@ -142,13 +354,55 @@
 
 他预计，澳洲央行将在较长一段时间内维持利率不变，直到明年第四季才会启动降息。
 
-> 原文出處：[新元兑澳元汇率创一年新高 一度逼近1.19水平](https://www.8world.com/finance/aussie-dollar-sinks-3368491)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797136520-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Punch the monkey mourning_vod1"></div><p align="center"><em>20261213_Punch the monkey mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797133519-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_SBSbushighspeedturn"></div><p align="center"><em>20261213_News_SBSbushighspeedturn</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/29/whatsapp_image_2026-08-28_at_11.30.52_pm_1.jpeg?w=1200&ssl=1&quality=75" alt="新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务"></div><p align="center"><em>新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭不治 美国逾百城市民众集会悼念"></div><p align="center"><em>华裔厨师遇袭不治 美国逾百城市民众集会悼念</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_154642.png?w=1200&ssl=1&quality=75" alt="泰国曼谷空气污染预计加剧 当局吁明后两天居家办公"></div><p align="center"><em>泰国曼谷空气污染预计加剧 当局吁明后两天居家办公</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_113648.png?w=1200&ssl=1&quality=75" alt="单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关"></div><p align="center"><em>单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/934959453_1767890544692505_652798238495026321_n.jpg?w=1200&ssl=1&quality=75" alt="【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？"></div><p align="center"><em>【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_111005_0.png?w=1200&ssl=1&quality=75" alt="前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工"></div><p align="center"><em>前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工</em></p>
+
+> 原文出處：[新元兑澳元汇率创一年新高 一度逼近1.19水平](https://www.8world.com/finance/aussie-dollar-sinks-3368491)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 泰国曼谷空气污染预计加剧 当局吁明后两天居家办公
 
-*2026-12-13 15:30*
+*2026-12-13 15:30｜標籤：空气污染、居家办公、泰国曼谷、Bangkok、work from home*
 
 摘要：曼谷空气污染预计加剧，市政府呼吁机构14日和15日考虑安排员工居家办公。
 
@@ -160,7 +414,7 @@
 
 ---
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_154642.png%3Fitok%3Dp3-XcFpi&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_154642.png?w=1200&ssl=1&quality=75)
 
 泰国曼谷的空气污染预计加剧，曼谷市政府呼吁政府机构、私人企业和教育机构考虑在明天和后天（14日和15日）安排员工居家办公。
 
@@ -174,13 +428,53 @@
 
 市政府也会继续加强取缔排放黑烟的车辆，并管制建筑工地扬尘，以减少空气污染。
 
-> 原文出處：[泰国曼谷空气污染预计加剧 当局吁明后两天居家办公](https://www.8world.com/southeast-asia/thailand-bangkok-wfh-3368506)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797136520-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Punch the monkey mourning_vod1"></div><p align="center"><em>20261213_Punch the monkey mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797133519-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_SBSbushighspeedturn"></div><p align="center"><em>20261213_News_SBSbushighspeedturn</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/29/whatsapp_image_2026-08-28_at_11.30.52_pm_1.jpeg?w=1200&ssl=1&quality=75" alt="新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务"></div><p align="center"><em>新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭不治 美国逾百城市民众集会悼念"></div><p align="center"><em>华裔厨师遇袭不治 美国逾百城市民众集会悼念</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_113648.png?w=1200&ssl=1&quality=75" alt="单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关"></div><p align="center"><em>单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/934959453_1767890544692505_652798238495026321_n.jpg?w=1200&ssl=1&quality=75" alt="【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？"></div><p align="center"><em>【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_111005_0.png?w=1200&ssl=1&quality=75" alt="前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工"></div><p align="center"><em>前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工</em></p>
+
+> 原文出處：[泰国曼谷空气污染预计加剧 当局吁明后两天居家办公](https://www.8world.com/southeast-asia/thailand-bangkok-wfh-3368506)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 扎吉哈父亲逝世 享年78岁
 
-*2026-12-13 13:59*
+*2026-12-13 13:59｜標籤：主管回教事务代部长、扎吉哈、Zaqy bin Mohamad、丧事、回教社会发展理事会、mendaki*
 
 摘要：主管回教事务代部长扎吉哈的父亲、莫哈末阿末（Mohamad bin Ahmad）在星期四（10日）逝世，享年78岁。
 
@@ -194,13 +488,13 @@
 
 ---
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fdesign_untitled_19.png%3Fitok%3D07naAxsI&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/design_untitled_19.png?w=1200&ssl=1&quality=75)
 
 主管回教事务的代部长扎吉哈（左图白衣者）与家人在蔡厝港回教坟场和平墓地（Pusara Aman）送别父亲（右图右二）。（图：新传媒BERITA/Batrisyia Kamal Baharim、Facebook/扎吉哈）
 
 主管回教事务代部长兼国防部高级政务部长扎吉哈的父亲、莫哈末阿末（Mohamad bin Ahmad）在星期四（10日）逝世，享年78岁。 新传媒马来新闻网Berita报道，莫哈末阿末的遗体隔天在巴亚维回教堂（Masjid Ba'alwie）接受殡礼祈祷，接着在同天下午约2点30分入土为安。 莫哈末阿末一生持续在教育和社会工作领域奉献，退休后也不例外。 他自1985年起在回教社会发展理事会（MENDAKI）担任义工，通过回教社会发展理事会补习计划（MTP）辅导年轻人学习，提升马来、回教社群的教育水平。 此外，他曾服务过的组织也包括新加坡马来教师联合会（Kesatuan Guru-Guru Melayu Singapura，简称KGMS）、全国学生军团（National Cadet Corps，简称NCC）和阿尔穆塔金回教堂（Masjid Al-Muttaqin）。
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F202612_zaqy_family_pusara_aman.png%3Fitok%3Dy5gXOPkl&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/202612_zaqy_family_pusara_aman.png?w=1200&ssl=1&quality=75)
 
 主管回教事务的代部长扎吉哈（白衣者）与家人雨中在蔡厝港回教坟场和平墓地（Pusara Aman）送别父亲。（图：新传媒BERITA/Batrisyia Kamal Baharim）
 
@@ -208,19 +502,61 @@
 
 扎吉哈在1980年代在美华中学（Mayflower Secondary School）就读期间，也曾参加回教社会发展理事会的补习计划，当时他的父亲正是补习计划的导师之一。 这段经历后来促使扎吉哈追随父亲的脚步，在南洋理工大学求学期间成为回教社会发展理事会的导师。 目前，身为回教社会发展理事会主席的扎吉哈领导着父亲长期服务社群的组织，延续父亲灌输的奉献精神。
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F202612_prayer_zaqy_father.png%3Fitok%3DHzSUFEaN&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/202612_prayer_zaqy_father.png?w=1200&ssl=1&quality=75)
 
 星期五聚礼后，多个马来回教社区代表在巴亚维回教堂为莫哈末阿莫的遗体举行殡礼。（图：新传媒BERITA/Batrisyia Kamal Baharim）
 
 回教社会发展理事会副总裁诺拉斯琳达祖贝博士（Noraslinda Zuber），在安葬仪式结束后在蔡厝港回教坟场和平墓地（Pusara Aman）接受访问时，感谢莫哈末阿末为提升社群教育水平所作的一切贡献。 “他在回教社会发展理事会期间，传授知识，帮助我们的年轻人学习。 “已故者的贡献对回教社会发展理事会和整个社群意义重大。我希望他的一切贡献能激励回教社会发展理事会的年轻义工，也激励所有希望帮助我们社群的人士。” 前往回教堂向已故者致以最后敬意的包括：前主管回教事务部长雅国博士；文化、社区及青年部兼交通部政务部长马炎庆；碧山--大巴窑集选区国会议员安迪（Saktiandi Supaat）；白沙-樟宜集选区国会议员沙礼尔（Sharael Taha），以及东海岸集选区国会议员何礼娜（Hazlina Abdul Halim）。
 
-> 原文出處：[扎吉哈父亲逝世 享年78岁](https://www.8world.com/singapore/acting-minister-muslim-affairs-zaqy-mohamad-pays-tribute-to-father-3368466)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797136520-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Punch the monkey mourning_vod1"></div><p align="center"><em>20261213_Punch the monkey mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797133519-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_SBSbushighspeedturn"></div><p align="center"><em>20261213_News_SBSbushighspeedturn</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/29/whatsapp_image_2026-08-28_at_11.30.52_pm_1.jpeg?w=1200&ssl=1&quality=75" alt="新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务"></div><p align="center"><em>新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭不治 美国逾百城市民众集会悼念"></div><p align="center"><em>华裔厨师遇袭不治 美国逾百城市民众集会悼念</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_154642.png?w=1200&ssl=1&quality=75" alt="泰国曼谷空气污染预计加剧 当局吁明后两天居家办公"></div><p align="center"><em>泰国曼谷空气污染预计加剧 当局吁明后两天居家办公</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_113648.png?w=1200&ssl=1&quality=75" alt="单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关"></div><p align="center"><em>单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/934959453_1767890544692505_652798238495026321_n.jpg?w=1200&ssl=1&quality=75" alt="【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？"></div><p align="center"><em>【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_111005_0.png?w=1200&ssl=1&quality=75" alt="前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工"></div><p align="center"><em>前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工</em></p>
+
+> 原文出處：[扎吉哈父亲逝世 享年78岁](https://www.8world.com/singapore/acting-minister-muslim-affairs-zaqy-mohamad-pays-tribute-to-father-3368466)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 塞尔维亚军工炸药厂爆炸酿严重死伤 全国哀悼三天
 
-*2026-12-13 13:59*
+*2026-12-13 13:59｜標籤：大爆炸、军工炸药厂、塞尔维亚、explosion、Serbia*
 
 摘要：塞尔维亚首都贝尔格莱德一座军工炸药厂发生猛烈爆炸并引发大火，造成11人死亡、近1800人受伤。政府宣布全国哀悼三天。
 
@@ -232,7 +568,7 @@
 
 ---
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-12t141610z_2011314774_rc276paq9iwi_rtrmadp_3_serbia-blast.jpg%3Fitok%3DaqX3iJb0&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t141610z_2011314774_rc276paq9iwi_rtrmadp_3_serbia-blast.jpg?w=1200&ssl=1&quality=75)
 
 塞尔维亚首都贝尔格莱德的军工炸药厂发生猛烈爆炸。（图：路透社）
 
@@ -244,13 +580,55 @@
 
 这座位于巴里奇镇（Baric）的军工炸药厂昨天（12日）凌晨发生连环爆炸，摧毁多栋房屋和建筑物。爆炸产生的火光照亮夜空，震动强度相当于2.8级地震。
 
-> 原文出處：[塞尔维亚军工炸药厂爆炸酿严重死伤 全国哀悼三天](https://www.8world.com/world/serbia-in-mourning-after-deadly-explosion-at-weapons-factory-3368471)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797136520-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Punch the monkey mourning_vod1"></div><p align="center"><em>20261213_Punch the monkey mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797133519-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_SBSbushighspeedturn"></div><p align="center"><em>20261213_News_SBSbushighspeedturn</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/29/whatsapp_image_2026-08-28_at_11.30.52_pm_1.jpeg?w=1200&ssl=1&quality=75" alt="新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务"></div><p align="center"><em>新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭不治 美国逾百城市民众集会悼念"></div><p align="center"><em>华裔厨师遇袭不治 美国逾百城市民众集会悼念</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_154642.png?w=1200&ssl=1&quality=75" alt="泰国曼谷空气污染预计加剧 当局吁明后两天居家办公"></div><p align="center"><em>泰国曼谷空气污染预计加剧 当局吁明后两天居家办公</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_113648.png?w=1200&ssl=1&quality=75" alt="单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关"></div><p align="center"><em>单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/934959453_1767890544692505_652798238495026321_n.jpg?w=1200&ssl=1&quality=75" alt="【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？"></div><p align="center"><em>【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_111005_0.png?w=1200&ssl=1&quality=75" alt="前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工"></div><p align="center"><em>前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工</em></p>
+
+> 原文出處：[塞尔维亚军工炸药厂爆炸酿严重死伤 全国哀悼三天](https://www.8world.com/world/serbia-in-mourning-after-deadly-explosion-at-weapons-factory-3368471)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 华裔厨师遇袭不治 美国逾百城市民众集会悼念
 
-*2026-12-13 13:25*
+*2026-12-13 13:25｜標籤：华裔厨师遇袭、梁杰财、Jacky Liang Jie Cai、美国、United States、遇袭、悼念*
 
 摘要：纽约华裔厨师梁杰财地铁遇袭后伤重不治，全美逾100个城市12日举行集会悼念，要求伸张正义、加强公共安全。
 
@@ -262,7 +640,7 @@
 
 ---
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg%3Fitok%3Dy2RYwZYI&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75)
 
 在纽约布鲁克林，数百名民众聚集在事发地铁站外；月台铁柱上插满了鲜花寄托哀思。（图：路透社）
 
@@ -270,7 +648,7 @@
 
 在纽约布鲁克林，数百名民众聚集在事发地铁站外，梁杰财的亲属及纽约州议员也到场悼念。月台铁柱上插满了鲜花寄托哀思。 现场搭起临时舞台，摆放梁杰财面带微笑的黑白遗照、蜡烛及多个白色花圈。不少民众手持写有“我们都是梁杰财”和“为梁杰财伸张正义”等字眼的标语，也有人在地铁站周围摆放鲜花、照片及食物，表达哀思。
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-13t000607z_767394527_rc2l6pa2bcw8_rtrmadp_3_usa-crime-new-york.jpg%3Fitok%3DHN8JI7Au&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-13t000607z_767394527_rc2l6pa2bcw8_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75)
 
 梁杰财的表弟吴继明（右）到场悼念，呼吁民众团结一致。（图：路透社）
 
@@ -278,25 +656,59 @@
 
 在首都华盛顿，数百名民众聚集在华盛顿纪念碑附近，有人高举美国国旗，也有人手持写有“亚裔生命同样重要”及“为梁杰财伸张正义”等字眼的标语。 一名带着父亲及两名年幼孩子出席集会的女子说，自己是移民的后代，父亲也曾在餐馆长时间工作，因此对梁杰财的遭遇特别有感触。 主办方也安排民众默哀42秒，纪念梁杰财42年的人生，以及他生前作为一名厨师辛勤工作的付出。 美国华人联合会全国董事会主席表示，除了为梁杰财伸张正义，主办方更希望保障所有人的安全，并探讨如何从根本上防止类似事件再次发生。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-12t222647z_172923502_rc2l6pay4vhd_rtrmadp_3_usa-crime-new-york.jpg%3Fitok%3Dg54kBcK1&q=75" alt="华裔厨师遇袭身亡 家属获逾1200万美元捐款"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<p align="center"><em>华裔厨师遇袭身亡 家属获逾1200万美元捐款</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F1212china.jpeg%3Fitok%3DqIWdiSrt&q=75" alt="华裔厨师纽约遇害 美国中餐馆店主买防弹衣护员工"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
-<p align="center"><em>华裔厨师纽约遇害 美国中餐馆店主买防弹衣护员工</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t222647z_172923502_rc2l6pay4vhd_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭身亡 家属获逾1200万美元捐款"></div><p align="center"><em>华裔厨师遇袭身亡 家属获逾1200万美元捐款</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Ff17b8c68-e852-412d-8b7e-d367824f54f0.png%3Fitok%3D9Eu8MpRQ&q=75" alt="纽约13岁少年涉打死华裔厨师 首次表达歉意"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/1212china.jpeg?w=1200&ssl=1&quality=75" alt="华裔厨师纽约遇害 美国中餐馆店主买防弹衣护员工"></div><p align="center"><em>华裔厨师纽约遇害 美国中餐馆店主买防弹衣护员工</em></p>
 
-<p align="center"><em>纽约13岁少年涉打死华裔厨师 首次表达歉意</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/f17b8c68-e852-412d-8b7e-d367824f54f0.png?w=1200&ssl=1&quality=75" alt="纽约13岁少年涉打死华裔厨师 首次表达歉意"></div><p align="center"><em>纽约13岁少年涉打死华裔厨师 首次表达歉意</em></p>
 
-> 原文出處：[华裔厨师遇袭不治 美国逾百城市民众集会悼念](https://www.8world.com/world/thousands-gather-across-us-to-demand-justice-for-jacky-liang-3368461)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797136520-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Punch the monkey mourning_vod1"></div><p align="center"><em>20261213_Punch the monkey mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797133519-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_SBSbushighspeedturn"></div><p align="center"><em>20261213_News_SBSbushighspeedturn</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/29/whatsapp_image_2026-08-28_at_11.30.52_pm_1.jpeg?w=1200&ssl=1&quality=75" alt="新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务"></div><p align="center"><em>新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_154642.png?w=1200&ssl=1&quality=75" alt="泰国曼谷空气污染预计加剧 当局吁明后两天居家办公"></div><p align="center"><em>泰国曼谷空气污染预计加剧 当局吁明后两天居家办公</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_113648.png?w=1200&ssl=1&quality=75" alt="单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关"></div><p align="center"><em>单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/934959453_1767890544692505_652798238495026321_n.jpg?w=1200&ssl=1&quality=75" alt="【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？"></div><p align="center"><em>【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_111005_0.png?w=1200&ssl=1&quality=75" alt="前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工"></div><p align="center"><em>前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工</em></p>
+
+> 原文出處：[华裔厨师遇袭不治 美国逾百城市民众集会悼念](https://www.8world.com/world/thousands-gather-across-us-to-demand-justice-for-jacky-liang-3368461)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 特朗普：普京将通过视频连线出席G20领导人峰会
 
-*2026-12-13 13:25*
+*2026-12-13 13:25｜標籤：普京、二十国集团领导人峰会、G20 Leaders' Summit、Putin、视频连线*
 
 摘要：特朗普表示，普京将通过视频连线参加明、后两天在迈阿密举行的二十国集团领导人峰会，但具体安排尚未明确。
 
@@ -308,7 +720,7 @@
 
 ---
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-11t170725z_505507514_rc2t5pag91v9_rtrmadp_3_russia-putin.jpg%3Fitok%3D0vpYOQ5E&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-11t170725z_505507514_rc2t5pag91v9_rtrmadp_3_russia-putin.jpg?w=1200&ssl=1&quality=75)
 
 美国总统特朗普表示，俄罗斯总统普京将通过视频连线方式，参加二十国集团领导人峰会。
 
@@ -320,29 +732,113 @@
 
 不过，美方已邀请多个非成员国，出席峰会。
 
-> 原文出處：[特朗普：普京将通过视频连线出席G20领导人峰会](https://www.8world.com/world/putin-g20-3368451)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797136520-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Punch the monkey mourning_vod1"></div><p align="center"><em>20261213_Punch the monkey mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797133519-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_SBSbushighspeedturn"></div><p align="center"><em>20261213_News_SBSbushighspeedturn</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/29/whatsapp_image_2026-08-28_at_11.30.52_pm_1.jpeg?w=1200&ssl=1&quality=75" alt="新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务"></div><p align="center"><em>新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭不治 美国逾百城市民众集会悼念"></div><p align="center"><em>华裔厨师遇袭不治 美国逾百城市民众集会悼念</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_154642.png?w=1200&ssl=1&quality=75" alt="泰国曼谷空气污染预计加剧 当局吁明后两天居家办公"></div><p align="center"><em>泰国曼谷空气污染预计加剧 当局吁明后两天居家办公</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_113648.png?w=1200&ssl=1&quality=75" alt="单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关"></div><p align="center"><em>单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/934959453_1767890544692505_652798238495026321_n.jpg?w=1200&ssl=1&quality=75" alt="【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？"></div><p align="center"><em>【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_111005_0.png?w=1200&ssl=1&quality=75" alt="前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工"></div><p align="center"><em>前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工</em></p>
+
+> 原文出處：[特朗普：普京将通过视频连线出席G20领导人峰会](https://www.8world.com/world/putin-g20-3368451)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 英超：曼市以3比3踢和切尔西
 
-*2026-12-13 12:49*
+*2026-12-13 12:49｜標籤：英格兰超级足球联赛、EPL、English Premier League*
 
 英格兰超级足球联赛消息：曼彻斯特市队以3比3，踢和切尔西。利物浦和利兹联队互交白卷。富勒姆以0比2，不敌布伦特福德。伊普斯维奇以0比3，败给纽卡斯尔。
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-12t200004z_365694144_up1emcc1hdjn1_rtrmadp_3_soccer-england-mci-che.jpg%3Fitok%3DLl5GZ-mb&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t200004z_365694144_up1emcc1hdjn1_rtrmadp_3_soccer-england-mci-che.jpg?w=1200&ssl=1&quality=75)
 
 曼彻斯特市队以3比3，踢和切尔西。（图：路透社）
 
 English Premier League
 
-> 原文出處：[英超：曼市以3比3踢和切尔西](https://www.8world.com/sports/english-premier-league-3368446)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797136520-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Punch the monkey mourning_vod1"></div><p align="center"><em>20261213_Punch the monkey mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797133519-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_SBSbushighspeedturn"></div><p align="center"><em>20261213_News_SBSbushighspeedturn</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/29/whatsapp_image_2026-08-28_at_11.30.52_pm_1.jpeg?w=1200&ssl=1&quality=75" alt="新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务"></div><p align="center"><em>新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭不治 美国逾百城市民众集会悼念"></div><p align="center"><em>华裔厨师遇袭不治 美国逾百城市民众集会悼念</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_154642.png?w=1200&ssl=1&quality=75" alt="泰国曼谷空气污染预计加剧 当局吁明后两天居家办公"></div><p align="center"><em>泰国曼谷空气污染预计加剧 当局吁明后两天居家办公</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_113648.png?w=1200&ssl=1&quality=75" alt="单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关"></div><p align="center"><em>单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/934959453_1767890544692505_652798238495026321_n.jpg?w=1200&ssl=1&quality=75" alt="【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？"></div><p align="center"><em>【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_111005_0.png?w=1200&ssl=1&quality=75" alt="前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工"></div><p align="center"><em>前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工</em></p>
+
+> 原文出處：[英超：曼市以3比3踢和切尔西](https://www.8world.com/sports/english-premier-league-3368446)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 万斯称全球主义时代已结束 吁美企高管优先聘用本国工人
 
-*2026-12-13 12:45*
+*2026-12-13 12:45｜標籤：万斯、外国劳工、美国工人*
 
 摘要：美国副总统万斯指全球主义时代已经结束，敦促美国企业优先聘用国内工人，而非外国劳工，并警告将工作岗位和工厂转移海外将成为企业的负担。
 
@@ -354,7 +850,7 @@ English Premier League
 
 ---
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fap26346802405413.jpg%3Fitok%3DEW-lF7QD&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/ap26346802405413.jpg?w=1200&ssl=1&quality=75)
 
 美国副总统万斯指全球主义时代已经结束，并敦促美国企业高管优先聘用国内工人，而不是外国劳工。
 
@@ -370,97 +866,55 @@ English Premier League
 
 他也指出，要实现人工智能带来生产力飞跃的愿景，企业领导人就必须同员工分享相关成果。
 
-> 原文出處：[万斯称全球主义时代已结束 吁美企高管优先聘用本国工人](https://www.8world.com/world/era-of-globalism-is-over-vance-tells-ceos-as-he-warns-of-rising-worker-3368441)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
----
-### 悉尼音乐节据报两人疑吸毒过量身亡 另三人命危
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
-*2026-12-13 12:39*
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
 
-摘要：澳洲悉尼两名年轻男子参加电子音乐节后，疑似因吸食过量毒品身亡，另有三人情况危急。
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
 
-死者分别为22岁和27岁男子，三名情况危急者年龄介于18岁至22岁。警方正展开调查，尚未确认死因及入院原因。
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797136520-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Punch the monkey mourning_vod1"></div><p align="center"><em>20261213_Punch the monkey mourning_vod1</em></p>
 
-警方也在音乐节场外起获多种毒品，并以涉嫌持有或供应毒品的罪名提控14人。
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797133519-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_SBSbushighspeedturn"></div><p align="center"><em>20261213_News_SBSbushighspeedturn</em></p>
 
-本摘要由AI辅助生成，仅供参考
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
----
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fimage-92230bc9.jpg%3Fitok%3D5FoplXXR&q=75)
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
-悉尼两名年轻男子出席音乐节时，疑似因为吸食过量毒品而丧命。（图：澳洲广播公司)
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
-据报道，澳大利亚悉尼两名年轻男子出席音乐节时，疑似因为吸食过量毒品而丧命，另外有三人情况危急。
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
 
-新南威尔士州卫生部门发声明说，这五人昨天（12日）都参加了在悉尼奥林匹克公园举行的Epik电子音乐节。
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
 
-其中一名22岁男子在音乐节期间突然身体不适，送院后不治。另一名27岁男子则在会场附近倒下，送院不久后同样不治身亡。
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
 
-另外三名送院者分别是18岁和20岁的女子，以及一名22岁男子。三人的情况危急。
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/29/whatsapp_image_2026-08-28_at_11.30.52_pm_1.jpeg?w=1200&ssl=1&quality=75" alt="新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务"></div><p align="center"><em>新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务</em></p>
 
-不过，澳洲广播公司（ABC）报道，事件可能同吸食过量毒品有关，警方正着手展开调查。
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭不治 美国逾百城市民众集会悼念"></div><p align="center"><em>华裔厨师遇袭不治 美国逾百城市民众集会悼念</em></p>
 
-报道也说，新南威尔士州卫生部门发言人表示，当局在Epik音乐节收集并分析了120份毒品样本，其中以摇头丸主要成分MDMA最常见。
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_154642.png?w=1200&ssl=1&quality=75" alt="泰国曼谷空气污染预计加剧 当局吁明后两天居家办公"></div><p align="center"><em>泰国曼谷空气污染预计加剧 当局吁明后两天居家办公</em></p>
 
-警方昨晚（12日）也在音乐节场外展开搜查行动，起获多种毒品，包括MDMA、大麻、可卡因等，并以持有毒品的罪名起诉11人，另有三人因涉嫌供应毒品而被控。
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
-> 原文出處：[悉尼音乐节据报两人疑吸毒过量身亡 另三人命危](https://www.8world.com/world/two-dead-three-fighting-for-life-after-sydney-music-festival-3368436)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_113648.png?w=1200&ssl=1&quality=75" alt="单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关"></div><p align="center"><em>单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/934959453_1767890544692505_652798238495026321_n.jpg?w=1200&ssl=1&quality=75" alt="【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？"></div><p align="center"><em>【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？</em></p>
 
----
-### 美国回教堂发生枪击事件 21岁志愿保安舍身救人身亡
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_111005_0.png?w=1200&ssl=1&quality=75" alt="前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工"></div><p align="center"><em>前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工</em></p>
 
-*2026-12-13 12:05*
-
-摘要：美国威斯康星州密尔沃基一座回教堂11日发生枪击案，造成1死1伤；死者是21岁志愿保安奥尔斯顿。
-
-回教堂领袖赞扬奥尔斯顿保护准备祈祷的民众，指他的牺牲挽救多人性命，并促请将袭击定性为恐怖主义。
-
-当局确认枪手为19岁的菲特勒；文件显示他疑因种族仇恨蓄谋袭击，案件仍在调查中。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F32bc7d11-b047-4e47-b506-ced253d33b93.png%3Fitok%3D7vjgs5Ea&q=75)
-
-枪击案后，人们在密尔沃基伊斯兰宣教中心外的抗议活动中相互安慰。(图：美联社）
-
-美国威斯康星州一座回教堂发生枪击案，一名21岁志愿保安为数十名准备祈祷的民众，不幸中枪身亡。回教堂领袖赞扬他的英勇行为，指他的牺牲挽救了多人的性命。
-
-美联社报道，这起枪击案于星期五（11日）发生在威斯康星州密尔沃基（Milwaukee）的一座回教堂，造成一死一伤。
-
-死者是志愿保安戴维·奥尔斯顿（David Alston），回教名字为达伍德（Dawud）。
-
-回教宣教中心前执行主任威尔·佩里（Will Perry）昨天（12日）召开记者会，呼吁执法部门和民选官员将这起针对回教徒群体的袭击定性为恐怖主义行为，并加强对回教徒的保护。
-
-奥尔斯顿中枪后，佩里曾为他施行心肺复苏术。
-
-佩里（Will Perry）在记者会上哽咽地说，奥尔斯顿为了保护众人付出了一切，包括自己的生命。
-
-在枪击案中受伤的40岁男子安东尼奥·麦基（Antonio McGee）忆述，事发时听见枪声和尖叫声，一度担心自己性命不保。
-
-尽管医生嘱咐他休息，麦基仍在事发隔天带伤返回回教堂参加祈祷活动。
-
-从奥尔斯顿12岁时就认识他的麦基说，“英雄”一词也不足以形容对方。
-
-佩里也呼吁民众不要因恐惧而放弃祈祷和社区活动。枪击案发生隔天，回教堂仍如期举行食物派发活动。回教堂每年派发超过454公吨食物，并将继续为社区提供服务。
-
-袭击发生后，当地民众也举行示威活动，谴责种族主义。示威期间发生冲突，造成至少一人受伤。
-
-当局已确认枪手为19岁的凯登·菲特勒（Kaiden Fitterer）。
-
-美联社取得的一份文件显示，枪手疑因种族仇恨而蓄谋发动袭击。案件仍在调查中。
-
-> 原文出處：[美国回教堂发生枪击事件 21岁志愿保安舍身救人身亡](https://www.8world.com/world/milwaukee-mosque-leaders-praise-sacrifice-of-man-killed-by-gunman-saying-3368416)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[万斯称全球主义时代已结束 吁美企高管优先聘用本国工人](https://www.8world.com/world/era-of-globalism-is-over-vance-tells-ceos-as-he-warns-of-rising-worker-3368441)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关
 
-*2026-12-13 11:35*
+*2026-12-13 11:35｜標籤：众筹平台、The Give Collection、善款、单亲爸爸*
 
 摘要：本地44岁单亲爸爸Desmond因健康问题失业，独力抚养两名年幼儿子的故事引起社会关注，并协助本地慈善机构Free Food For All筹得超过24万元善款。
 
@@ -472,7 +926,7 @@ English Premier League
 
 ---
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_113648.png%3Fitok%3DEwt0UmyC&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_113648.png?w=1200&ssl=1&quality=75)
 
 众筹平台The Give Collective为父子一家三口另设独立众筹渠道，让善心人士直接提供经济援助。（图：The Give Collection）
 
@@ -480,13 +934,53 @@ English Premier League
 
 The Give Collective昨天在Facebook发文说，视频发布后有不少网民询问如何直接帮助这个家庭。众筹平台和Desmond商讨后，为一家三口另设独立众筹渠道，让善心人士直接提供经济援助。截至今天（13日）中午12点，已有208名善心人士捐款，善款超过1万8500元。 平台表示，Desmond过去从事赛车运动相关行业，曾担任卡丁车经销商和教练。他曾经破产，过后在2019年解除破产身份。后来，他因健康问题频频求医，最终失去工作，导致他难以应付日常生活开销。不过，他始终将孩子放在首位，希望他们能接受良好教育。 平台也呼吁公众尊重这个家庭的意愿，不要重新上传原本有关两名儿子的视频或散播有关他们的信息。 有意帮助这个家庭的公众，可浏览 The Give Collective Campaign 了解详情。
 
-> 原文出處：[单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关](https://www.8world.com/singapore/single-dad-fundraising-charity-exceeds-180k-3368401)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797136520-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Punch the monkey mourning_vod1"></div><p align="center"><em>20261213_Punch the monkey mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797133519-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_SBSbushighspeedturn"></div><p align="center"><em>20261213_News_SBSbushighspeedturn</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/29/whatsapp_image_2026-08-28_at_11.30.52_pm_1.jpeg?w=1200&ssl=1&quality=75" alt="新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务"></div><p align="center"><em>新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭不治 美国逾百城市民众集会悼念"></div><p align="center"><em>华裔厨师遇袭不治 美国逾百城市民众集会悼念</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_154642.png?w=1200&ssl=1&quality=75" alt="泰国曼谷空气污染预计加剧 当局吁明后两天居家办公"></div><p align="center"><em>泰国曼谷空气污染预计加剧 当局吁明后两天居家办公</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/934959453_1767890544692505_652798238495026321_n.jpg?w=1200&ssl=1&quality=75" alt="【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？"></div><p align="center"><em>【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_111005_0.png?w=1200&ssl=1&quality=75" alt="前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工"></div><p align="center"><em>前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工</em></p>
+
+> 原文出處：[单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关](https://www.8world.com/singapore/single-dad-fundraising-charity-exceeds-180k-3368401)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 涉跨境烟霾污染 环境局再向十家本地企业发通知索资料
 
-*2026-12-13 10:28*
+*2026-12-13 10:28｜標籤：haze、新加坡烟霾、烟霾、跨境烟霾、transboundary haze、跨境烟霾污染法令、烟霾卷土重来*
 
 摘要：疑似涉及印尼林火的十家本地注册企业，疑因没有交出相关文件和资料供我国政府进行跨境烟霾调查，国家环境局相隔近两个月，再次向这些公司发出资料索取通知。
 
@@ -498,7 +992,7 @@ The Give Collective昨天在Facebook发文说，视频发布后有不少网民�
 
 ---
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Ffirefighter_extinguishing_forest_fire_indonesia_20260905_kalimantan_ap_regina_safri.png%3Fitok%3DCUey_0Rx&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/firefighter_extinguishing_forest_fire_indonesia_20260905_kalimantan_ap_regina_safri.png?w=1200&ssl=1&quality=75)
 
 资料画面：印尼消防员今年9月在加里曼丹尝试扑灭林火。（图：美联社/Regina Safri）
 
@@ -508,31 +1002,65 @@ The Give Collective昨天在Facebook发文说，视频发布后有不少网民�
 
 环境局强调，将根据《跨境烟霾污染法令》，追究所有造成或加剧新加坡跨境烟霾问题企业的责任。 《8视界新闻网》早前报道 ，根据《跨境烟霾污染法令》(THPA)，无合理理由而不遵守通知要求，以及妨碍总监履行职责，均属违法行为。可被罚款最高5000元、监禁最长一个月，或两者兼施。 不过，收到通知并不代表企业已被认定须为烟霾负责。 当局可通过所收集的资料，厘清在新加坡注册的企业与旗下印尼业务之间的关系，以及企业采取了哪些措施，预防和处理特许经营地内的火患。 若企业被认定造成或加剧跨境烟霾污染，每天可被罚款最高10万元，罚款总额以200万元为上限。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F26%2F20261026_indo_haze_firefighter.jpg%3Fitok%3Do62YZmWO&q=75" alt="两家棕榈油公司先后披露 接获环境局进一步调查通知"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_indo_haze_firefighter.jpg?w=1200&ssl=1&quality=75" alt="两家棕榈油公司先后披露 接获环境局进一步调查通知"></div><p align="center"><em>两家棕榈油公司先后披露 接获环境局进一步调查通知</em></p>
 
-<p align="center"><em>两家棕榈油公司先后披露 接获环境局进一步调查通知</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=1200&ssl=1&quality=75" alt="【一文看懂】因跨境烟霾接环境局通知 十家企业什么来历？"></div><p align="center"><em>【一文看懂】因跨境烟霾接环境局通知 十家企业什么来历？</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F26%2F20261026_chinatown_haze.jpg%3Fitok%3DE8eX4g4X&q=75" alt="【一文看懂】因跨境烟霾接环境局通知 十家企业什么来历？"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/law.jpg?w=1200&ssl=1&quality=75" alt="政府将追查造成烟霾的企业 成立专家小组跨境调查"></div><p align="center"><em>政府将追查造成烟霾的企业 成立专家小组跨境调查</em></p>
 
-<p align="center"><em>【一文看懂】因跨境烟霾接环境局通知 十家企业什么来历？</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/04/120493.jpg?w=1200&ssl=1&quality=75" alt="国会提呈跨境烟霾污染法令修正案 涉事企业未定罪也可受商业限制"></div><p align="center"><em>国会提呈跨境烟霾污染法令修正案 涉事企业未定罪也可受商业限制</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Flaw.jpg%3Fitok%3DMZBaXucc&q=75" alt="政府将追查造成烟霾的企业 成立专家小组跨境调查"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<p align="center"><em>政府将追查造成烟霾的企业 成立专家小组跨境调查</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F04%2F120493.jpg%3Fitok%3D0MNfj99w&q=75" alt="国会提呈跨境烟霾污染法令修正案 涉事企业未定罪也可受商业限制"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
-<p align="center"><em>国会提呈跨境烟霾污染法令修正案 涉事企业未定罪也可受商业限制</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
 
-> 原文出處：[涉跨境烟霾污染 环境局再向十家本地企业发通知索资料](https://www.8world.com/singapore/nea-issues-fresh-notices-to-10-companies-haze-investigation-3368376)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797136520-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Punch the monkey mourning_vod1"></div><p align="center"><em>20261213_Punch the monkey mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797133519-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_SBSbushighspeedturn"></div><p align="center"><em>20261213_News_SBSbushighspeedturn</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/29/whatsapp_image_2026-08-28_at_11.30.52_pm_1.jpeg?w=1200&ssl=1&quality=75" alt="新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务"></div><p align="center"><em>新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭不治 美国逾百城市民众集会悼念"></div><p align="center"><em>华裔厨师遇袭不治 美国逾百城市民众集会悼念</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_154642.png?w=1200&ssl=1&quality=75" alt="泰国曼谷空气污染预计加剧 当局吁明后两天居家办公"></div><p align="center"><em>泰国曼谷空气污染预计加剧 当局吁明后两天居家办公</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_113648.png?w=1200&ssl=1&quality=75" alt="单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关"></div><p align="center"><em>单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/934959453_1767890544692505_652798238495026321_n.jpg?w=1200&ssl=1&quality=75" alt="【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？"></div><p align="center"><em>【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_111005_0.png?w=1200&ssl=1&quality=75" alt="前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工"></div><p align="center"><em>前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工</em></p>
+
+> 原文出處：[涉跨境烟霾污染 环境局再向十家本地企业发通知索资料](https://www.8world.com/singapore/nea-issues-fresh-notices-to-10-companies-haze-investigation-3368376)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 涉嫌伪造医疗账单骗取保险赔偿 39岁女子明天被控
 
-*2026-12-13 09:20*
+*2026-12-13 09:20｜標籤：保险索赔、欺骗、警方、伪造文件*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F31%2Fistock-1435078862.jpg%3Fitok%3DLizIXSdA&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/31/istock-1435078862.jpg?w=1200&ssl=1&quality=75)
 
 The Police will be charging a 39-year-old woman on 14 December 2026 for her involvement in deceiving an insurance company through the submission of forged medical invoices and receipts.
 
@@ -542,13 +1070,55 @@ The woman will be charged in court on 14 December 2026 with 15 counts of forgery
 
 一名女子涉嫌伪造医疗账单和收据，在七年内15次向保险公司提出近2万元的索赔。涉案女子将在明天（14日）被控上法庭。警方今天（13日）早上发表文告说，当局今年6月8日接获报案，指39岁的涉案女子在2019年3月1日到今年2月25日期间，利用五家医疗服务机构的虚假单据，向一家保险公司提出15次保险索赔，涉及总金额达1万9226.57元。调查显示，女子涉嫌伪造医疗账单和收据作为索赔的证明文件，并成功骗取6567.55元的保险赔偿。她将面对15项以欺骗为目的的伪造文件罪名。一旦罪成，可被判监禁最长十年和罚款。警方提醒公众，保险欺诈是严重罪行，有损保险制度的诚信。保险公司和有关当局密切合作，以侦测和调查虚假索赔案例。警方说，任何人如果提出虚假保险索赔、提交虚假或伪造的证明文件，或协助进行这类欺诈活动，都将受到法律制裁。
 
-> 原文出處：[涉嫌伪造医疗账单骗取保险赔偿 39岁女子明天被控](https://www.8world.com/singapore/forgery-for-purpose-of-cheating-an-insurance-company-3368361)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797136520-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Punch the monkey mourning_vod1"></div><p align="center"><em>20261213_Punch the monkey mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797133519-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_SBSbushighspeedturn"></div><p align="center"><em>20261213_News_SBSbushighspeedturn</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/29/whatsapp_image_2026-08-28_at_11.30.52_pm_1.jpeg?w=1200&ssl=1&quality=75" alt="新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务"></div><p align="center"><em>新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭不治 美国逾百城市民众集会悼念"></div><p align="center"><em>华裔厨师遇袭不治 美国逾百城市民众集会悼念</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_154642.png?w=1200&ssl=1&quality=75" alt="泰国曼谷空气污染预计加剧 当局吁明后两天居家办公"></div><p align="center"><em>泰国曼谷空气污染预计加剧 当局吁明后两天居家办公</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_113648.png?w=1200&ssl=1&quality=75" alt="单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关"></div><p align="center"><em>单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/934959453_1767890544692505_652798238495026321_n.jpg?w=1200&ssl=1&quality=75" alt="【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？"></div><p align="center"><em>【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_111005_0.png?w=1200&ssl=1&quality=75" alt="前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工"></div><p align="center"><em>前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工</em></p>
+
+> 原文出處：[涉嫌伪造医疗账单骗取保险赔偿 39岁女子明天被控](https://www.8world.com/singapore/forgery-for-purpose-of-cheating-an-insurance-company-3368361)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 下周34个小贩中心和巴刹关闭清洗 麦士威和忠忠熟食中心在列
 
-*2026-12-13 07:56*
+*2026-12-13 07:56｜標籤：小贩中心、hawker centre、清洗、维修*
 
 摘要：全岛34个小贩中心和巴刹将在12月14日至19日期间陆续关闭，进行例常清洗工作。
 
@@ -560,7 +1130,7 @@ The woman will be charged in court on 14 December 2026 with 15 counts of forgery
 
 ---
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F24%2Fwhatsapp_image_2026-07-24_at_7.52.32_pm_1.jpeg%3Fitok%3Ddqe8sJry&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/24/whatsapp_image_2026-07-24_at_7.52.32_pm_1.jpeg?w=1200&ssl=1&quality=75)
 
 全岛未来一个星期（12月14日至20日）多达34个小贩中心和巴刹将陆续关闭进行例常清洗工作。其中，勿洛南路第16座和后港1道第105座小贩中心的关闭时间将持续五天。国家环境局在网站上公布的消息说，当局会定期在小贩中心展开清洗大扫除，以及维修和翻新工程，确保环境卫生。受影响的小贩中心和巴刹包括芽笼士乃巴刹（Geylang Serai Market）、锦茂巴刹与熟食中心(Ghim Moh）、麦士威熟食中心（Maxwell Food Centre）、忠忠熟食中心（Chomp Chomp Food Centre）以及淡滨尼圆巴刹（Tampines Round Market and Food Centre）等。
 
@@ -568,13 +1138,55 @@ The woman will be charged in court on 14 December 2026 with 15 counts of forgery
 
 另外，目前因维修和重新粉刷工程而关闭的金文泰西2街第726座巴刹与小贩中心、金吉坊巴刹与熟食中心和直落布兰雅坡巴刹，工程预计分别于这个月27日、13日和31日完成。
 
-> 原文出處：[下周34个小贩中心和巴刹关闭清洗 麦士威和忠忠熟食中心在列](https://www.8world.com/singapore/hawkers-and-markets-closed-for-cleaning-3368331)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797136520-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Punch the monkey mourning_vod1"></div><p align="center"><em>20261213_Punch the monkey mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797133519-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_SBSbushighspeedturn"></div><p align="center"><em>20261213_News_SBSbushighspeedturn</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/29/whatsapp_image_2026-08-28_at_11.30.52_pm_1.jpeg?w=1200&ssl=1&quality=75" alt="新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务"></div><p align="center"><em>新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭不治 美国逾百城市民众集会悼念"></div><p align="center"><em>华裔厨师遇袭不治 美国逾百城市民众集会悼念</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_154642.png?w=1200&ssl=1&quality=75" alt="泰国曼谷空气污染预计加剧 当局吁明后两天居家办公"></div><p align="center"><em>泰国曼谷空气污染预计加剧 当局吁明后两天居家办公</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_113648.png?w=1200&ssl=1&quality=75" alt="单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关"></div><p align="center"><em>单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/934959453_1767890544692505_652798238495026321_n.jpg?w=1200&ssl=1&quality=75" alt="【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？"></div><p align="center"><em>【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_111005_0.png?w=1200&ssl=1&quality=75" alt="前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工"></div><p align="center"><em>前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工</em></p>
+
+> 原文出處：[下周34个小贩中心和巴刹关闭清洗 麦士威和忠忠熟食中心在列](https://www.8world.com/singapore/hawkers-and-markets-closed-for-cleaning-3368331)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 兀兰关卡附近早上一度有车抛锚 出境交通或延误
 
-*2026-12-13 08:15*
+*2026-12-13 08:15｜標籤：兀兰关卡、Woodlands checkpoint、BKE、breakdown、车子抛锚、武吉知马快速公路、出境、兀兰到新山*
 
 摘要：兀兰关卡附近今天（13日）上午有车辆抛锚，造成一条车道一度受阻，影响出境交通。
 
@@ -586,35 +1198,71 @@ The woman will be charged in court on 14 December 2026 with 15 counts of forgery
 
 ---
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fdesign_untitled_15.png%3Fitok%3DTHqvnCXA&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/design_untitled_15.png?w=1200&ssl=1&quality=75)
 
 兀兰关卡附近今天（13日）上午有车辆抛锚，造成一条车道一度受阻，影响出境交通。（图：陆路交通管理局/Checkpoint.sg）
 
 兀兰关卡附近今天（13日）早上有车辆抛锚，一条车道一度受阻，影响出境交通。 移民与关卡局今天上午7点24分在Facebook发布消息，指武吉知马快速公路10B出口之后，在通往兀兰关卡方向的位置有汽车抛锚，占据三条车道的其中一条。 出境交通因此可能受到影响。 手机应用程序Checkpoint.sg的数据显示，截至上午7点36分，从兀兰关卡通往新山大约需要60到90分钟，从大士关卡往新山则需时约50到75分钟。 到了上午7点55分，移民与关卡局在Facebook发布更新，指抛锚车子已被移除，所有通往兀兰关卡的车道都能如常通行。 当局吁请想要从兀兰关卡出境的旅客通过当局的Facebook页面实时掌握关卡路况消息。
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_083457.png%3Fitok%3DAHLNpJDM&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_083457.png?w=1200&ssl=1&quality=75)
 
 同天上午8点38分的交通摄影画面显示，从兀兰立交桥（Woodlands Flyover）通往兀兰关卡的路段通畅。（截图：陆交局OneMotoring网站）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F926872620_10164210471793597_3382845433076549051_n.jpg%3Fitok%3DmE_fssMF&q=75" alt="巴士兀兰通关区抛锚致交通堵塞 通关时间一度超过2小时"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<p align="center"><em>巴士兀兰通关区抛锚致交通堵塞 通关时间一度超过2小时</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2Fdesign-untitled-10.png%3Fitok%3DKSUpIPYh&q=75" alt="车藏3000多包咀嚼烟草 21岁马国男涉走私被捕"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
-<p align="center"><em>车藏3000多包咀嚼烟草 21岁马国男涉走私被捕</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/926872620_10164210471793597_3382845433076549051_n.jpg?w=1200&ssl=1&quality=75" alt="巴士兀兰通关区抛锚致交通堵塞 通关时间一度超过2小时"></div><p align="center"><em>巴士兀兰通关区抛锚致交通堵塞 通关时间一度超过2小时</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2Fbke-accident.jpg%3Fitok%3DCJV3zzea&q=75" alt="轿车疑为插队车道中急停 摩托车追尾翻覆酿连环撞"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/01/design-untitled-10.png?w=1200&ssl=1&quality=75" alt="车藏3000多包咀嚼烟草 21岁马国男涉走私被捕"></div><p align="center"><em>车藏3000多包咀嚼烟草 21岁马国男涉走私被捕</em></p>
 
-<p align="center"><em>轿车疑为插队车道中急停 摩托车追尾翻覆酿连环撞</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/bke-accident.jpg?w=1200&ssl=1&quality=75" alt="轿车疑为插队车道中急停 摩托车追尾翻覆酿连环撞"></div><p align="center"><em>轿车疑为插队车道中急停 摩托车追尾翻覆酿连环撞</em></p>
 
-> 原文出處：[兀兰关卡附近早上一度有车抛锚 出境交通或延误](https://www.8world.com/singapore/traffic-departing-sg-via-woodlands-checkpoint-met-delay-says-ica-3368321)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797136520-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Punch the monkey mourning_vod1"></div><p align="center"><em>20261213_Punch the monkey mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797133519-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_SBSbushighspeedturn"></div><p align="center"><em>20261213_News_SBSbushighspeedturn</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/29/whatsapp_image_2026-08-28_at_11.30.52_pm_1.jpeg?w=1200&ssl=1&quality=75" alt="新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务"></div><p align="center"><em>新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭不治 美国逾百城市民众集会悼念"></div><p align="center"><em>华裔厨师遇袭不治 美国逾百城市民众集会悼念</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_154642.png?w=1200&ssl=1&quality=75" alt="泰国曼谷空气污染预计加剧 当局吁明后两天居家办公"></div><p align="center"><em>泰国曼谷空气污染预计加剧 当局吁明后两天居家办公</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_113648.png?w=1200&ssl=1&quality=75" alt="单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关"></div><p align="center"><em>单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/934959453_1767890544692505_652798238495026321_n.jpg?w=1200&ssl=1&quality=75" alt="【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？"></div><p align="center"><em>【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_111005_0.png?w=1200&ssl=1&quality=75" alt="前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工"></div><p align="center"><em>前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工</em></p>
+
+> 原文出處：[兀兰关卡附近早上一度有车抛锚 出境交通或延误](https://www.8world.com/singapore/traffic-departing-sg-via-woodlands-checkpoint-met-delay-says-ica-3368321)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 八旬老妇下落不明 最后现身淡滨尼一带
 
-*2026-12-12 23:08*
+*2026-12-12 23:08｜標籤：寻人启事、missing appeal、淡滨尼、Tampines*
 
 一名八旬老妇失踪。警方呼吁知情人士提供线索，协助寻找她的下落。警方今天（12日）晚上发文告说，81岁的Ng Choy Lin，最后一次被看见是在今早10点05分左右，地点是淡滨尼9道第496E座组屋附近。她当时身穿印有花卉图案的深色上衣，以及深色裤子。警方呼吁知情公众拨打热线1800-255-0000，或通过警方网站www.police.gov.sg/i-witness提供线索。所有信息将严格保密。警方过后在13日凌晨约2点半发布消息说，这名老妇已经被寻获。
 
@@ -630,7 +1278,7 @@ The woman will be charged in court on 14 December 2026 with 15 counts of forgery
 
 ---
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fwhatsapp_image_2026-12-12_at_11.12.24_pm.jpeg%3Fitok%3D5U3nfV0_&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/whatsapp_image_2026-12-12_at_11.12.24_pm.jpeg?w=1200&ssl=1&quality=75)
 
 失踪老妇Ng Choy Lin。（图：新加坡警察部队）
 
@@ -644,13 +1292,55 @@ The woman will be charged in court on 14 December 2026 with 15 counts of forgery
 
 警方过后在13日凌晨约2点半发布消息说，这名老妇已经被寻获。
 
-> 原文出處：[八旬老妇下落不明 最后现身淡滨尼一带](https://www.8world.com/singapore/police-appeal-for-information-3368251)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797136520-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Punch the monkey mourning_vod1"></div><p align="center"><em>20261213_Punch the monkey mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797133519-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_SBSbushighspeedturn"></div><p align="center"><em>20261213_News_SBSbushighspeedturn</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/29/whatsapp_image_2026-08-28_at_11.30.52_pm_1.jpeg?w=1200&ssl=1&quality=75" alt="新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务"></div><p align="center"><em>新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭不治 美国逾百城市民众集会悼念"></div><p align="center"><em>华裔厨师遇袭不治 美国逾百城市民众集会悼念</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_154642.png?w=1200&ssl=1&quality=75" alt="泰国曼谷空气污染预计加剧 当局吁明后两天居家办公"></div><p align="center"><em>泰国曼谷空气污染预计加剧 当局吁明后两天居家办公</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_113648.png?w=1200&ssl=1&quality=75" alt="单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关"></div><p align="center"><em>单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/934959453_1767890544692505_652798238495026321_n.jpg?w=1200&ssl=1&quality=75" alt="【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？"></div><p align="center"><em>【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_111005_0.png?w=1200&ssl=1&quality=75" alt="前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工"></div><p align="center"><em>前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工</em></p>
+
+> 原文出處：[八旬老妇下落不明 最后现身淡滨尼一带](https://www.8world.com/singapore/police-appeal-for-information-3368251)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 六次订外卖六次说餐食有错漏 烘焙店疑有顾客利用投诉骗钱
 
-*2026-12-12 21:06*
+*2026-12-12 21:06｜標籤：Grabfood、退款、骗钱*
 
 摘要：同一名顾客在两个月的时间内，六次通过送餐平台GrabFood从烘焙业者Chicken Pie Kitchen & Don Signature Crab处订外卖，但是六次都说收到的餐食有错漏，然后向平台投诉获得退款。
 
@@ -662,7 +1352,7 @@ Grab发言人答复《8视界新闻网》询问时表示，餐饮合作伙伴理
 
 ---
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fwhatsapp_image_2026-12-12_at_10.08.50_pm.jpeg%3Fitok%3D8CoqISIE&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/whatsapp_image_2026-12-12_at_10.08.50_pm.jpeg?w=1200&ssl=1&quality=75)
 
 同一名顾客六次通过送餐平台GrabFood从一家烘焙业者处订外卖，但是六次都说收到的餐食有错漏，然后向平台投诉获得退款。（图：Instagram/@chickenpiekitchen）
 
@@ -692,13 +1382,55 @@ Grab发言人答复《8视界新闻网》询问时表示，餐饮合作伙伴努
 
 “任何被发现企图欺诈我们系统的账号都将被封禁。我们将持续加强反欺诈侦测系统，同时也鼓励商家继续向我们举报任何可疑的索赔申请。”
 
-> 原文出處：[六次订外卖六次说餐食有错漏 烘焙店疑有顾客利用投诉骗钱](https://www.8world.com/singapore/chicken-pie-kitchen-grabfood-scam-claims-3368136)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797136520-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Punch the monkey mourning_vod1"></div><p align="center"><em>20261213_Punch the monkey mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797133519-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_SBSbushighspeedturn"></div><p align="center"><em>20261213_News_SBSbushighspeedturn</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/29/whatsapp_image_2026-08-28_at_11.30.52_pm_1.jpeg?w=1200&ssl=1&quality=75" alt="新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务"></div><p align="center"><em>新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭不治 美国逾百城市民众集会悼念"></div><p align="center"><em>华裔厨师遇袭不治 美国逾百城市民众集会悼念</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_154642.png?w=1200&ssl=1&quality=75" alt="泰国曼谷空气污染预计加剧 当局吁明后两天居家办公"></div><p align="center"><em>泰国曼谷空气污染预计加剧 当局吁明后两天居家办公</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_113648.png?w=1200&ssl=1&quality=75" alt="单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关"></div><p align="center"><em>单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/934959453_1767890544692505_652798238495026321_n.jpg?w=1200&ssl=1&quality=75" alt="【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？"></div><p align="center"><em>【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_111005_0.png?w=1200&ssl=1&quality=75" alt="前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工"></div><p align="center"><em>前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工</em></p>
+
+> 原文出處：[六次订外卖六次说餐食有错漏 烘焙店疑有顾客利用投诉骗钱](https://www.8world.com/singapore/chicken-pie-kitchen-grabfood-scam-claims-3368136)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 第四届新加坡华乐比赛落幕 386人参赛近半数独奏选手曾参加往届赛事
 
-*2026-12-12 22:37*
+*2026-12-12 22:37｜標籤：第四届新加坡华乐比赛、二胡、新加坡华乐团、文化、社区及青年部长兼教育部第二部长梁振伟*
 
 摘要：第四届新加坡华乐比赛今天（12日）落幕，19岁二胡演奏者焦惠夺得卓越组大奖，赢得1万元现金奖。
 
@@ -732,13 +1464,55 @@ Grab发言人答复《8视界新闻网》询问时表示，餐饮合作伙伴努
 
 新加坡华乐比赛每两年举办一次，前身是始于1980年代的全国华乐比赛，旨在发掘和培养本地华乐人才。
 
-> 原文出處：[第四届新加坡华乐比赛落幕 386人参赛近半数独奏选手曾参加往届赛事](https://www.8world.com/singapore/sco-music-competition-3368216)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797136520-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Punch the monkey mourning_vod1"></div><p align="center"><em>20261213_Punch the monkey mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797133519-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_SBSbushighspeedturn"></div><p align="center"><em>20261213_News_SBSbushighspeedturn</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/29/whatsapp_image_2026-08-28_at_11.30.52_pm_1.jpeg?w=1200&ssl=1&quality=75" alt="新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务"></div><p align="center"><em>新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭不治 美国逾百城市民众集会悼念"></div><p align="center"><em>华裔厨师遇袭不治 美国逾百城市民众集会悼念</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_154642.png?w=1200&ssl=1&quality=75" alt="泰国曼谷空气污染预计加剧 当局吁明后两天居家办公"></div><p align="center"><em>泰国曼谷空气污染预计加剧 当局吁明后两天居家办公</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_113648.png?w=1200&ssl=1&quality=75" alt="单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关"></div><p align="center"><em>单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/934959453_1767890544692505_652798238495026321_n.jpg?w=1200&ssl=1&quality=75" alt="【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？"></div><p align="center"><em>【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_111005_0.png?w=1200&ssl=1&quality=75" alt="前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工"></div><p align="center"><em>前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工</em></p>
+
+> 原文出處：[第四届新加坡华乐比赛落幕 386人参赛近半数独奏选手曾参加往届赛事](https://www.8world.com/singapore/sco-music-competition-3368216)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 巴士高速右转上演漂移 新捷运：将对涉事车长采取纪律处分
 
-*2026-12-12 21:44*
+*2026-12-12 21:44｜標籤：新捷运、漂移、公共巴士、SBS transit、high speed*
 
 摘要：一辆新捷运巴士被网民拍到高速右转，上演漂移，引起网民热议。
 
@@ -750,7 +1524,7 @@ Grab发言人答复《8视界新闻网》询问时表示，餐饮合作伙伴努
 
 ---
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Funtitled_design_2.jpg%3Fitok%3DVfuvmYv7&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/untitled_design_2.jpg?w=1200&ssl=1&quality=75)
 
 一辆新捷运巴士被拍到以相当快的速度右转，引起网民热议。（图：Facebook/SGRV ADMIN)
 
@@ -778,13 +1552,55 @@ Facebook专页SGRV ADMIN今天（12日）上传的视频显示，一辆新捷运
 
 “公司非常注重道路安全，我们严肃看待任何可能危及其他道路使用者安全的行为。”
 
-> 原文出處：[巴士高速右转上演漂移 新捷运：将对涉事车长采取纪律处分](https://www.8world.com/singapore/sbs-bus-high-speed-turn-3368161)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797136520-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Punch the monkey mourning_vod1"></div><p align="center"><em>20261213_Punch the monkey mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797133519-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_SBSbushighspeedturn"></div><p align="center"><em>20261213_News_SBSbushighspeedturn</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/29/whatsapp_image_2026-08-28_at_11.30.52_pm_1.jpeg?w=1200&ssl=1&quality=75" alt="新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务"></div><p align="center"><em>新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭不治 美国逾百城市民众集会悼念"></div><p align="center"><em>华裔厨师遇袭不治 美国逾百城市民众集会悼念</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_154642.png?w=1200&ssl=1&quality=75" alt="泰国曼谷空气污染预计加剧 当局吁明后两天居家办公"></div><p align="center"><em>泰国曼谷空气污染预计加剧 当局吁明后两天居家办公</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_113648.png?w=1200&ssl=1&quality=75" alt="单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关"></div><p align="center"><em>单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/934959453_1767890544692505_652798238495026321_n.jpg?w=1200&ssl=1&quality=75" alt="【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？"></div><p align="center"><em>【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_111005_0.png?w=1200&ssl=1&quality=75" alt="前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工"></div><p align="center"><em>前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工</em></p>
+
+> 原文出處：[巴士高速右转上演漂移 新捷运：将对涉事车长采取纪律处分](https://www.8world.com/singapore/sbs-bus-high-speed-turn-3368161)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 蚊子也要冲KPI？ 伊蚊绝育计划推行十年惠及逾84万户家庭
 
-*2026-12-12 18:13*
+*2026-12-12 18:13｜標籤：Project Wolbachia、grace fu、mosquito、伊蚊、骨痛热症*
 
 摘要：我国伊蚊绝育计划今年迎来十周年，至今已惠及84万户家庭。
 
@@ -796,7 +1612,7 @@ Facebook专页SGRV ADMIN今天（12日）上传的视频显示，一辆新捷运
 
 ---
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Funtitled_design.jpg%3Fitok%3Dz0VvrQdy&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/untitled_design.jpg?w=1200&ssl=1&quality=75)
 
 永续发展与环境部长傅海燕回顾伊蚊绝育计划过去十年取得的成绩和发展历程。(图：Facebook/傅海燕）
 
@@ -834,49 +1650,57 @@ Facebook专页SGRV ADMIN今天（12日）上传的视频显示，一辆新捷运
 
 傅海燕也指出，展望未来，持续推动科研创新、加强合作及获得社区支持，仍是我国进一步加强骨痛热症防控工作的关键。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F14%2Fscreenshot_2026-07-14_130944.png%3Fitok%3DonjHyhPh&q=75" alt="伊蚊绝育计划十周年 覆盖逾84万户占全国过半"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/14/screenshot_2026-07-14_130944.png?w=1200&ssl=1&quality=75" alt="伊蚊绝育计划十周年 覆盖逾84万户占全国过半"></div><p align="center"><em>伊蚊绝育计划十周年 覆盖逾84万户占全国过半</em></p>
 
-<p align="center"><em>伊蚊绝育计划十周年 覆盖逾84万户占全国过半</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
 
-> 原文出處：[蚊子也要冲KPI？ 伊蚊绝育计划推行十年惠及逾84万户家庭](https://www.8world.com/singapore/grace-fu-on-project-wolbachia-3368011)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
----
-### 马林百列明年1月启用新借阅亭 现有借书机本月20日停用
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
 
-*2026-12-12 20:56*
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
 
-摘要：马林百列居民将在明年1月迎来崭新借阅亭。
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797136520-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Punch the monkey mourning_vod1"></div><p align="center"><em>20261213_Punch the monkey mourning_vod1</em></p>
 
-新部署的自助浏览与借阅亭将设在马林百列地铁站地下一层。
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797133519-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_SBSbushighspeedturn"></div><p align="center"><em>20261213_News_SBSbushighspeedturn</em></p>
 
-目前位于马林百列中路6号职总平价精品超市外的24小时自动借书机，将于今年12月20日结束服务。
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
-本摘要由AI辅助生成，仅供参考
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
 
----
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fwhatsapp_image_2026-12-12_at_8.59.29_pm_1.jpeg%3Fitok%3DNNwbBPcr&q=75)
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
-马林百列居民明年1月起，将能在新部署的自助浏览与借阅亭借书。（图：Facebook/Public Libraries Singapore）
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
 
-马林百列居民明年1月起，将能在当地新部署的自助浏览与借阅亭（Browse-n-Borrow kiosk）借书。
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
 
-国家图书馆星期五（11日）在Facebook宣布这项消息。
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
 
-新的自助浏览与借阅亭设在马林百列地铁站地下一层5至6号出口之间的The Anchor@Marine Parade。更多详情将在日后公布。
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/29/whatsapp_image_2026-08-28_at_11.30.52_pm_1.jpeg?w=1200&ssl=1&quality=75" alt="新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务"></div><p align="center"><em>新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务</em></p>
 
-在新借阅亭启用前，公众仍可继续使用位于马林百列中路6号的平价精品超市外的24小时自动借书机（Book Dispenser）借书。不过，这台借书机将在本月20日（星期日）结束服务。
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭不治 美国逾百城市民众集会悼念"></div><p align="center"><em>华裔厨师遇袭不治 美国逾百城市民众集会悼念</em></p>
 
-browse-n-borrow kiosk
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_154642.png?w=1200&ssl=1&quality=75" alt="泰国曼谷空气污染预计加剧 当局吁明后两天居家办公"></div><p align="center"><em>泰国曼谷空气污染预计加剧 当局吁明后两天居家办公</em></p>
 
-> 原文出處：[马林百列明年1月启用新借阅亭 现有借书机本月20日停用](https://www.8world.com/singapore/marine-parade-browse-n-borrow-kiosk-3368131)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_113648.png?w=1200&ssl=1&quality=75" alt="单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关"></div><p align="center"><em>单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/934959453_1767890544692505_652798238495026321_n.jpg?w=1200&ssl=1&quality=75" alt="【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？"></div><p align="center"><em>【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_111005_0.png?w=1200&ssl=1&quality=75" alt="前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工"></div><p align="center"><em>前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工</em></p>
+
+> 原文出處：[蚊子也要冲KPI？ 伊蚊绝育计划推行十年惠及逾84万户家庭](https://www.8world.com/singapore/grace-fu-on-project-wolbachia-3368011)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？
 
-*2026-12-13 10:51*
+*2026-12-13 10:51｜標籤：马来西亚、东海岸铁路、Malaysia、East Coast Railway Link、ECRL、一文看懂、港口*
 
 摘要：马来西亚东海岸铁路第一阶段12日通车，预计2028年1月全线贯通，连接关丹港与巴生港形成货运“陆桥”。
 
@@ -888,7 +1712,7 @@ browse-n-borrow kiosk
 
 ---
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F934959453_1767890544692505_652798238495026321_n.jpg%3Fitok%3DamQqqLFQ&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/934959453_1767890544692505_652798238495026321_n.jpg?w=1200&ssl=1&quality=75)
 
 马来西亚东海岸铁路第一阶段昨天（12日）正式通车。（图：Facebook/Anwar Ibrahim）
 
@@ -918,7 +1742,7 @@ browse-n-borrow kiosk
 
 因此，这条运输路线可能对制药原料、农产品和食品等对运输时间要求较高的货物更具吸引力。
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_105741.png%3Fitok%3D2RSM2YK1&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_105741.png?w=1200&ssl=1&quality=75)
 
 2022年6月23日，马来西亚彭亨州文冬的东海岸铁路（ECRL）云顶隧道。（图：法新社）
 
@@ -962,7 +1786,7 @@ browse-n-borrow kiosk
 
 从业界人士的分析来看，东铁有望改善马国东西海岸之间的物流衔接，并为国际货运提供替代路线，但要动摇新加坡作为国际中转枢纽的地位，并非易事。
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F02%2F000_9ap4jg.jpg%3Fitok%3DmH5p-_B2&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2022/02/02/000_9ap4jg.jpg?w=1200&ssl=1&quality=75)
 
 丹戎巴葛集装箱码头。（图：法新社/ROSLAN RAHMAN）
 
@@ -980,13 +1804,53 @@ browse-n-borrow kiosk
 
 届时，东铁的实际运费、运输效率及吸引货源的能力，将成为衡量这条铁路能否改变区域货运格局，以及会否对新加坡港口构成竞争压力的重要指标。
 
-> 原文出處：[【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？](https://www.8world.com/southeast-asia/could-malaysia-erl-threaten-singapores-status-as-a-global-shipping-hub-3368396)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797136520-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Punch the monkey mourning_vod1"></div><p align="center"><em>20261213_Punch the monkey mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797133519-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_SBSbushighspeedturn"></div><p align="center"><em>20261213_News_SBSbushighspeedturn</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/29/whatsapp_image_2026-08-28_at_11.30.52_pm_1.jpeg?w=1200&ssl=1&quality=75" alt="新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务"></div><p align="center"><em>新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭不治 美国逾百城市民众集会悼念"></div><p align="center"><em>华裔厨师遇袭不治 美国逾百城市民众集会悼念</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_154642.png?w=1200&ssl=1&quality=75" alt="泰国曼谷空气污染预计加剧 当局吁明后两天居家办公"></div><p align="center"><em>泰国曼谷空气污染预计加剧 当局吁明后两天居家办公</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_113648.png?w=1200&ssl=1&quality=75" alt="单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关"></div><p align="center"><em>单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_111005_0.png?w=1200&ssl=1&quality=75" alt="前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工"></div><p align="center"><em>前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工</em></p>
+
+> 原文出處：[【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？](https://www.8world.com/southeast-asia/could-malaysia-erl-threaten-singapores-status-as-a-global-shipping-hub-3368396)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 柔佛州务大臣试乘新柔地铁 建议改善指示牌和遮雨棚
 
-*2026-12-13 10:34*
+*2026-12-13 10:34｜標籤：新柔地铁系统、柔佛州务大臣、试乘、方向指示牌、增建遮雨棚、跨境通行体验、新柔地铁、RTS Link*
 
 摘要：新柔地铁进入最后准备阶段，柔佛州务大臣翁哈菲兹试乘往返新山武吉查卡站和新加坡兀兰北站。
 
@@ -998,7 +1862,7 @@ browse-n-borrow kiosk
 
 ---
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F5d22fe00-f624-4e2b-abf8-61620b66e805.png%3Fitok%3DjZM4dsL0&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/5d22fe00-f624-4e2b-abf8-61620b66e805.png?w=1200&ssl=1&quality=75)
 
 柔佛州务大臣翁哈菲兹亲自试乘新柔地铁。（图：星洲日报）
 
@@ -1012,27 +1876,69 @@ browse-n-borrow kiosk
 
 报道指出，两国相关机构保持协调与合作，是确保新柔地铁系统顺利运作的关键。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
 柔佛州务大臣试乘新柔地铁 建议改善指示牌和遮雨棚
 
 陆兆福：将确保新柔地铁及东铁顺利启用 解决列车服务中断问题
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2Floke.jpg%3Fitok%3DIZvuZfJ-&q=75" alt="陆兆福：将确保新柔地铁及东铁顺利启用 解决列车服务中断问题"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/loke.jpg?w=1200&ssl=1&quality=75" alt="陆兆福：将确保新柔地铁及东铁顺利启用 解决列车服务中断问题"></div>
 
 新柔地铁通车在即 柔州拟推广平价美食中心
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2Fjb.jpg%3Fitok%3DZe5Xe7GU&q=75" alt="新柔地铁通车在即 柔州拟推广平价美食中心"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/jb.jpg?w=1200&ssl=1&quality=75" alt="新柔地铁通车在即 柔州拟推广平价美食中心"></div>
 
 新柔地铁通车在即 跨境巴士业者不怕失客源反看好商机
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fbernama.jpg%3Fitok%3DOusbfcFy&q=75" alt="新柔地铁通车在即 跨境巴士业者不怕失客源反看好商机"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/08/bernama.jpg?w=1200&ssl=1&quality=75" alt="新柔地铁通车在即 跨境巴士业者不怕失客源反看好商机"></div>
 
-> 原文出處：[柔佛州务大臣试乘新柔地铁 建议改善指示牌和遮雨棚](https://www.8world.com/southeast-asia/johor-singapore-rapid-transit-system-rts-link-in-final-preparation-stage-3368381)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797136520-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Punch the monkey mourning_vod1"></div><p align="center"><em>20261213_Punch the monkey mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797133519-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_SBSbushighspeedturn"></div><p align="center"><em>20261213_News_SBSbushighspeedturn</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/29/whatsapp_image_2026-08-28_at_11.30.52_pm_1.jpeg?w=1200&ssl=1&quality=75" alt="新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务"></div><p align="center"><em>新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭不治 美国逾百城市民众集会悼念"></div><p align="center"><em>华裔厨师遇袭不治 美国逾百城市民众集会悼念</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_154642.png?w=1200&ssl=1&quality=75" alt="泰国曼谷空气污染预计加剧 当局吁明后两天居家办公"></div><p align="center"><em>泰国曼谷空气污染预计加剧 当局吁明后两天居家办公</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_113648.png?w=1200&ssl=1&quality=75" alt="单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关"></div><p align="center"><em>单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/934959453_1767890544692505_652798238495026321_n.jpg?w=1200&ssl=1&quality=75" alt="【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？"></div><p align="center"><em>【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_111005_0.png?w=1200&ssl=1&quality=75" alt="前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工"></div><p align="center"><em>前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工</em></p>
+
+> 原文出處：[柔佛州务大臣试乘新柔地铁 建议改善指示牌和遮雨棚](https://www.8world.com/southeast-asia/johor-singapore-rapid-transit-system-rts-link-in-final-preparation-stage-3368381)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 马国单亲妈妈在狮城求职被骗 家人遭恐吓住家被泼漆
 
-*2026-12-13 09:59*
+*2026-12-13 09:59｜標籤：马来西亚、单亲妈妈、误坠骗局、个人资料、资料被盗、恐吓、泼红漆、投弹*
 
 摘要：在新加坡工作的马国单亲妈妈求职遇骗局，汇款及申请网贷后损失2000新元。
 
@@ -1044,7 +1950,7 @@ browse-n-borrow kiosk
 
 ---
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Ffe32d73c-4241-4509-b1fc-30247f8412a6.png%3Fitok%3DNej1hvlC&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/fe32d73c-4241-4509-b1fc-30247f8412a6.png?w=1200&ssl=1&quality=75)
 
 沈女士称已报警，李文彬（右）呼吁警察严正看待此案。（图：星洲日报）
 
@@ -1082,13 +1988,55 @@ browse-n-borrow kiosk
 
 他也怀疑，诈骗集团可能通过马来西亚国民登记局的相关渠道取得受害者家属的照片及个人资料，不过这一说法仍有待当局调查证实。
 
-> 原文出處：[马国单亲妈妈在狮城求职被骗 家人遭恐吓住家被泼漆](https://www.8world.com/southeast-asia/malaysian-single-mother-scammed-while-job-hunting-familys-personal-data-3368371)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797136520-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Punch the monkey mourning_vod1"></div><p align="center"><em>20261213_Punch the monkey mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797133519-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_SBSbushighspeedturn"></div><p align="center"><em>20261213_News_SBSbushighspeedturn</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/29/whatsapp_image_2026-08-28_at_11.30.52_pm_1.jpeg?w=1200&ssl=1&quality=75" alt="新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务"></div><p align="center"><em>新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭不治 美国逾百城市民众集会悼念"></div><p align="center"><em>华裔厨师遇袭不治 美国逾百城市民众集会悼念</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_154642.png?w=1200&ssl=1&quality=75" alt="泰国曼谷空气污染预计加剧 当局吁明后两天居家办公"></div><p align="center"><em>泰国曼谷空气污染预计加剧 当局吁明后两天居家办公</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_113648.png?w=1200&ssl=1&quality=75" alt="单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关"></div><p align="center"><em>单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/934959453_1767890544692505_652798238495026321_n.jpg?w=1200&ssl=1&quality=75" alt="【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？"></div><p align="center"><em>【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_111005_0.png?w=1200&ssl=1&quality=75" alt="前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工"></div><p align="center"><em>前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工</em></p>
+
+> 原文出處：[马国单亲妈妈在狮城求职被骗 家人遭恐吓住家被泼漆](https://www.8world.com/southeast-asia/malaysian-single-mother-scammed-while-job-hunting-familys-personal-data-3368371)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 砂盟大胜夺77席 阿邦佐哈里承诺继续兑现竞选宣言
 
-*2026-12-13 06:42*
+*2026-12-13 06:42｜標籤：Sarawak state election、砂拉越州选举、砂拉越、砂盟*
 
 摘要：马国砂拉越政党联盟在州选举中取得压倒性胜利，拿下82个州议席中的77席，比上届多一席，以超过三分之二的多数优势继续执政。
 
@@ -1100,7 +2048,7 @@ browse-n-borrow kiosk
 
 ---
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fimage-c93281a7.jpg%3Fitok%3D4XZ2VDmn&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/image-c93281a7.jpg?w=1200&ssl=1&quality=75)
 
 阿邦佐哈里（中）抵达古晋婆罗洲会展中心，与其他砂盟领袖一同等待官方选举成绩出炉。（图：中国报）
 
@@ -1116,13 +2064,55 @@ browse-n-borrow kiosk
 
 Sarawak state election
 
-> 原文出處：[砂盟大胜夺77席 阿邦佐哈里承诺继续兑现竞选宣言](https://www.8world.com/southeast-asia/incumbent-gps-cements-sarawak-dominance-with-landslide-state-election-win-3368276)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797136520-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Punch the monkey mourning_vod1"></div><p align="center"><em>20261213_Punch the monkey mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797133519-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_SBSbushighspeedturn"></div><p align="center"><em>20261213_News_SBSbushighspeedturn</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/29/whatsapp_image_2026-08-28_at_11.30.52_pm_1.jpeg?w=1200&ssl=1&quality=75" alt="新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务"></div><p align="center"><em>新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭不治 美国逾百城市民众集会悼念"></div><p align="center"><em>华裔厨师遇袭不治 美国逾百城市民众集会悼念</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_154642.png?w=1200&ssl=1&quality=75" alt="泰国曼谷空气污染预计加剧 当局吁明后两天居家办公"></div><p align="center"><em>泰国曼谷空气污染预计加剧 当局吁明后两天居家办公</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_113648.png?w=1200&ssl=1&quality=75" alt="单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关"></div><p align="center"><em>单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/934959453_1767890544692505_652798238495026321_n.jpg?w=1200&ssl=1&quality=75" alt="【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？"></div><p align="center"><em>【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_111005_0.png?w=1200&ssl=1&quality=75" alt="前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工"></div><p align="center"><em>前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工</em></p>
+
+> 原文出處：[砂盟大胜夺77席 阿邦佐哈里承诺继续兑现竞选宣言](https://www.8world.com/southeast-asia/incumbent-gps-cements-sarawak-dominance-with-landslide-state-election-win-3368276)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 曼谷空气污染超标 巴吞旺区情况最严重
 
-*2026-12-12 21:52*
+*2026-12-12 21:52｜標籤：空气污染、Thailand、泰国、Air Pollution*
 
 摘要：曼谷PM2.5浓度升至可危害健康水平，全市平均浓度超过泰国安全标准。
 
@@ -1134,7 +2124,7 @@ Sarawak state election
 
 ---
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fbangkok_pollution_afp.jpg%3Fitok%3DqzBl188A&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/bangkok_pollution_afp.jpg?w=1200&ssl=1&quality=75)
 
 泰国曼谷PM2.5悬浮颗粒浓度数据达到可危害健康水平，全市平均浓度超过安全标准，以巴吞旺区（Pathum Wan）浓度最高。
 
@@ -1150,13 +2140,55 @@ Sarawak state election
 
 曼谷市政府建议居民外出时采取预防措施，包括佩戴防护口罩、减少剧烈户外运动，以及密切关注自身健康情况。
 
-> 原文出處：[曼谷空气污染超标 巴吞旺区情况最严重](https://www.8world.com/southeast-asia/thailand-pollution-3368231)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797136520-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Punch the monkey mourning_vod1"></div><p align="center"><em>20261213_Punch the monkey mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797133519-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_SBSbushighspeedturn"></div><p align="center"><em>20261213_News_SBSbushighspeedturn</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/29/whatsapp_image_2026-08-28_at_11.30.52_pm_1.jpeg?w=1200&ssl=1&quality=75" alt="新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务"></div><p align="center"><em>新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭不治 美国逾百城市民众集会悼念"></div><p align="center"><em>华裔厨师遇袭不治 美国逾百城市民众集会悼念</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_154642.png?w=1200&ssl=1&quality=75" alt="泰国曼谷空气污染预计加剧 当局吁明后两天居家办公"></div><p align="center"><em>泰国曼谷空气污染预计加剧 当局吁明后两天居家办公</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_113648.png?w=1200&ssl=1&quality=75" alt="单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关"></div><p align="center"><em>单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/934959453_1767890544692505_652798238495026321_n.jpg?w=1200&ssl=1&quality=75" alt="【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？"></div><p align="center"><em>【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_111005_0.png?w=1200&ssl=1&quality=75" alt="前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工"></div><p align="center"><em>前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工</em></p>
+
+> 原文出處：[曼谷空气污染超标 巴吞旺区情况最严重](https://www.8world.com/southeast-asia/thailand-pollution-3368231)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 越南办历来最大规模国防展 深化对外合作并加强武器自主研发
 
-*2026-12-12 22:29*
+*2026-12-12 22:29｜標籤：国际国防展、军事实力、合作伙伴、商机*
 
 摘要：越南举办历来最大规模国际国防展，吸引近40国约370家企业参展。
 
@@ -1182,13 +2214,55 @@ Sarawak state election
 
 越南今年也积极开展外交活动，苏林多次出访，河内也接待了多国领导人。在坚持不结盟外交政策的同时，越南也借助国防展，进一步拓展国际合作关系。
 
-> 原文出處：[越南办历来最大规模国防展 深化对外合作并加强武器自主研发](https://www.8world.com/southeast-asia/viet-defence-expo-3368206)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797136520-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Punch the monkey mourning_vod1"></div><p align="center"><em>20261213_Punch the monkey mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797133519-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_SBSbushighspeedturn"></div><p align="center"><em>20261213_News_SBSbushighspeedturn</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/29/whatsapp_image_2026-08-28_at_11.30.52_pm_1.jpeg?w=1200&ssl=1&quality=75" alt="新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务"></div><p align="center"><em>新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭不治 美国逾百城市民众集会悼念"></div><p align="center"><em>华裔厨师遇袭不治 美国逾百城市民众集会悼念</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_154642.png?w=1200&ssl=1&quality=75" alt="泰国曼谷空气污染预计加剧 当局吁明后两天居家办公"></div><p align="center"><em>泰国曼谷空气污染预计加剧 当局吁明后两天居家办公</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_113648.png?w=1200&ssl=1&quality=75" alt="单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关"></div><p align="center"><em>单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/934959453_1767890544692505_652798238495026321_n.jpg?w=1200&ssl=1&quality=75" alt="【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？"></div><p align="center"><em>【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_111005_0.png?w=1200&ssl=1&quality=75" alt="前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工"></div><p align="center"><em>前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工</em></p>
+
+> 原文出處：[越南办历来最大规模国防展 深化对外合作并加强武器自主研发](https://www.8world.com/southeast-asia/viet-defence-expo-3368206)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 砂拉越州选非正式成绩 砂盟斩获77席再度强势执政
 
-*2026-12-12 21:26*
+*2026-12-12 21:26｜標籤：Sarawak state election、砂拉越州选举、砂拉越*
 
 摘要：马来西亚砂拉越州选12日投票，非正式成绩显示砂政党联盟赢得82席中的77席，成功保住执政权。
 
@@ -1214,29 +2288,69 @@ Sarawak state election
 
 Sarawak state election
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
 砂盟大胜夺77席 阿邦佐哈里承诺继续兑现竞选宣言
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fimage-c93281a7.jpg%3Fitok%3DaIc0CHgs&q=75" alt="砂盟大胜夺77席 阿邦佐哈里承诺继续兑现竞选宣言"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/image-c93281a7.jpg?w=1200&ssl=1&quality=75" alt="砂盟大胜夺77席 阿邦佐哈里承诺继续兑现竞选宣言"></div>
 
 砂拉越州选非正式成绩 砂盟斩获77席再度强势执政
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fscreenshot_2026-12-12_214712.png%3Fitok%3DLycxNAB2&q=75" alt="砂拉越州选非正式成绩 砂盟斩获77席再度强势执政"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_214712.png?w=1200&ssl=1&quality=75" alt="砂拉越州选非正式成绩 砂盟斩获77席再度强势执政"></div>
 
 砂行动党议席增至三席 党主席张健仁败走旧选区
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fscreenshot_2026-12-12_204721.png%3Fitok%3DYMzm69ID&q=75" alt="砂行动党议席增至三席 党主席张健仁败走旧选区"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_204721.png?w=1200&ssl=1&quality=75" alt="砂行动党议席增至三席 党主席张健仁败走旧选区"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fscreenshot_2026-12-12_200109.png%3Fitok%3DYjW1MvXR&q=75" alt="砂盟已夺过半席位 继续执政砂劳越"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_200109.png?w=1200&ssl=1&quality=75" alt="砂盟已夺过半席位 继续执政砂劳越"></div><p align="center"><em>砂盟已夺过半席位 继续执政砂劳越</em></p>
 
-<p align="center"><em>砂盟已夺过半席位 继续执政砂劳越</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
 
-> 原文出處：[砂拉越州选非正式成绩 砂盟斩获77席再度强势执政](https://www.8world.com/southeast-asia/sarawak-election-official-results-3368151)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797136520-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Punch the monkey mourning_vod1"></div><p align="center"><em>20261213_Punch the monkey mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797133519-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_SBSbushighspeedturn"></div><p align="center"><em>20261213_News_SBSbushighspeedturn</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/29/whatsapp_image_2026-08-28_at_11.30.52_pm_1.jpeg?w=1200&ssl=1&quality=75" alt="新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务"></div><p align="center"><em>新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭不治 美国逾百城市民众集会悼念"></div><p align="center"><em>华裔厨师遇袭不治 美国逾百城市民众集会悼念</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_154642.png?w=1200&ssl=1&quality=75" alt="泰国曼谷空气污染预计加剧 当局吁明后两天居家办公"></div><p align="center"><em>泰国曼谷空气污染预计加剧 当局吁明后两天居家办公</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_113648.png?w=1200&ssl=1&quality=75" alt="单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关"></div><p align="center"><em>单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/934959453_1767890544692505_652798238495026321_n.jpg?w=1200&ssl=1&quality=75" alt="【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？"></div><p align="center"><em>【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_111005_0.png?w=1200&ssl=1&quality=75" alt="前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工"></div><p align="center"><em>前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工</em></p>
+
+> 原文出處：[砂拉越州选非正式成绩 砂盟斩获77席再度强势执政](https://www.8world.com/southeast-asia/sarawak-election-official-results-3368151)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 砂行动党议席增至三席 党主席张健仁败走旧选区
 
-*2026-12-12 20:47*
+*2026-12-12 20:47｜標籤：Sarawak state election、砂拉越州选举、民主行动党*
 
 摘要：砂劳越民主行动党本届州选攻打14席，赢得3席，比2021年多1席。
 
@@ -1248,7 +2362,7 @@ Sarawak state election
 
 ---
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fscreenshot_2026-12-12_204721.png%3Fitok%3Dqk15wQ_j&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_204721.png?w=1200&ssl=1&quality=75)
 
 砂劳越民主行动党党主席张健仁。（图：东方Online）
 
@@ -1262,45 +2376,223 @@ Sarawak state election
 
 身兼实旦宾国会议员的张健仁，自2006年首次当选哥打圣淘沙州议员以来，连续三届掌握该议席，并在2021年州选转战浮罗岸并胜出。
 
-> 原文出處：[砂行动党议席增至三席 党主席张健仁败走旧选区](https://www.8world.com/southeast-asia/sarawak-election-dap-3368121)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797136520-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Punch the monkey mourning_vod1"></div><p align="center"><em>20261213_Punch the monkey mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797133519-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_SBSbushighspeedturn"></div><p align="center"><em>20261213_News_SBSbushighspeedturn</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/29/whatsapp_image_2026-08-28_at_11.30.52_pm_1.jpeg?w=1200&ssl=1&quality=75" alt="新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务"></div><p align="center"><em>新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭不治 美国逾百城市民众集会悼念"></div><p align="center"><em>华裔厨师遇袭不治 美国逾百城市民众集会悼念</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_154642.png?w=1200&ssl=1&quality=75" alt="泰国曼谷空气污染预计加剧 当局吁明后两天居家办公"></div><p align="center"><em>泰国曼谷空气污染预计加剧 当局吁明后两天居家办公</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_113648.png?w=1200&ssl=1&quality=75" alt="单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关"></div><p align="center"><em>单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/934959453_1767890544692505_652798238495026321_n.jpg?w=1200&ssl=1&quality=75" alt="【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？"></div><p align="center"><em>【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_111005_0.png?w=1200&ssl=1&quality=75" alt="前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工"></div><p align="center"><em>前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工</em></p>
+
+> 原文出處：[砂行动党议席增至三席 党主席张健仁败走旧选区](https://www.8world.com/southeast-asia/sarawak-election-dap-3368121)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
-### 砂盟已夺过半席位 继续执政砂劳越
+### 悉尼音乐节据报两人疑吸毒过量身亡 另三人命危
 
-*2026-12-12 20:01*
+*2026-12-13 12:39｜標籤：音乐节、毒品、丧命、澳大利亚、drug overdose、music festival*
 
-摘要：非正式成绩显示，砂拉越政党联盟在已不战而胜29席后，再赢13席，取得过半议席继续执政。
+摘要：澳洲悉尼两名年轻男子参加电子音乐节后，疑似因吸食过量毒品身亡，另有三人情况危急。
 
-砂盟11月28日提名日无对手拿下29席，创下自1996年来最多不战而胜席位纪录。
+死者分别为22岁和27岁男子，三名情况危急者年龄介于18岁至22岁。警方正展开调查，尚未确认死因及入院原因。
 
-马国选委会统计，本次投票率50.55%，低于上届60.67%，创近几届砂选新低。
+警方也在音乐节场外起获多种毒品，并以涉嫌持有或供应毒品的罪名提控14人。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fscreenshot_2026-12-12_200109.png%3Fitok%3D35ggdOKV&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/image-92230bc9.jpg?w=1200&ssl=1&quality=75)
 
-投票站。（图：CNA/Fadza Ishak）
+悉尼两名年轻男子出席音乐节时，疑似因为吸食过量毒品而丧命。（图：澳洲广播公司)
 
-根据非正式成绩，提名当天就有29席不战而胜的砂政党联盟（砂盟），于傍晚6点多再夺下13席，以超过一半议席取得执政权。
+据报道，澳大利亚悉尼两名年轻男子出席音乐节时，疑似因为吸食过量毒品而丧命，另外有三人情况危急。
 
-星洲网报道，这些议席分别为南甲、都东、石联端口、峇当艾、 哲莫仁、布拉甲、打叻、玛占、曼旺、峇旺阿山、峇类、姆伦、峇都达瑙以及武吉哥打。11月28日提名时当天，砂盟在无对手的情况下夺下29席，创下自1996年来最多议席不战而胜的历史性纪录，其中27席归砂土保党、两席由砂人联党赢得。
+新南威尔士州卫生部门发声明说，这五人昨天（12日）都参加了在悉尼奥林匹克公园举行的Epik电子音乐节。
 
-根据马国选委会的统计，这次投票率达到50.55％，仅约一半选民出来投票，比上届60.67％还低，创下近几届砂选新低。
+其中一名22岁男子在音乐节期间突然身体不适，送院后不治。另一名27岁男子则在会场附近倒下，送院不久后同样不治身亡。
 
-在上一届也就是2021年12月的砂州选举，由砂拉越总理阿邦佐哈里领导的砂盟，在82个州议席中狂扫76席。砂拉越全民团结党拿下四席，民主行动党则赢得两席。
+另外三名送院者分别是18岁和20岁的女子，以及一名22岁男子。三人的情况危急。
 
-Sarawak state election
+不过，澳洲广播公司（ABC）报道，事件可能同吸食过量毒品有关，警方正着手展开调查。
 
-> 原文出處：[砂盟已夺过半席位 继续执政砂劳越](https://www.8world.com/southeast-asia/13th-sarawak-election-results-gps-3368101)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+报道也说，新南威尔士州卫生部门发言人表示，当局在Epik音乐节收集并分析了120份毒品样本，其中以摇头丸主要成分MDMA最常见。
+
+警方昨晚（12日）也在音乐节场外展开搜查行动，起获多种毒品，包括MDMA、大麻、可卡因等，并以持有毒品的罪名起诉11人，另有三人因涉嫌供应毒品而被控。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797136520-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Punch the monkey mourning_vod1"></div><p align="center"><em>20261213_Punch the monkey mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797133519-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_SBSbushighspeedturn"></div><p align="center"><em>20261213_News_SBSbushighspeedturn</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/29/whatsapp_image_2026-08-28_at_11.30.52_pm_1.jpeg?w=1200&ssl=1&quality=75" alt="新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务"></div><p align="center"><em>新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭不治 美国逾百城市民众集会悼念"></div><p align="center"><em>华裔厨师遇袭不治 美国逾百城市民众集会悼念</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_154642.png?w=1200&ssl=1&quality=75" alt="泰国曼谷空气污染预计加剧 当局吁明后两天居家办公"></div><p align="center"><em>泰国曼谷空气污染预计加剧 当局吁明后两天居家办公</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_113648.png?w=1200&ssl=1&quality=75" alt="单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关"></div><p align="center"><em>单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/934959453_1767890544692505_652798238495026321_n.jpg?w=1200&ssl=1&quality=75" alt="【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？"></div><p align="center"><em>【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_111005_0.png?w=1200&ssl=1&quality=75" alt="前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工"></div><p align="center"><em>前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工</em></p>
+
+> 原文出處：[悉尼音乐节据报两人疑吸毒过量身亡 另三人命危](https://www.8world.com/world/two-dead-three-fighting-for-life-after-sydney-music-festival-3368436)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 美国回教堂发生枪击事件 21岁志愿保安舍身救人身亡
+
+*2026-12-13 12:05｜標籤：美国威斯康星州、回教堂、枪击案、志愿保安、中枪身亡、恐怖主义行为、种族主义*
+
+摘要：美国威斯康星州密尔沃基一座回教堂11日发生枪击案，造成1死1伤；死者是21岁志愿保安奥尔斯顿。
+
+回教堂领袖赞扬奥尔斯顿保护准备祈祷的民众，指他的牺牲挽救多人性命，并促请将袭击定性为恐怖主义。
+
+当局确认枪手为19岁的菲特勒；文件显示他疑因种族仇恨蓄谋袭击，案件仍在调查中。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/32bc7d11-b047-4e47-b506-ced253d33b93.png?w=1200&ssl=1&quality=75)
+
+枪击案后，人们在密尔沃基伊斯兰宣教中心外的抗议活动中相互安慰。(图：美联社）
+
+美国威斯康星州一座回教堂发生枪击案，一名21岁志愿保安为数十名准备祈祷的民众，不幸中枪身亡。回教堂领袖赞扬他的英勇行为，指他的牺牲挽救了多人的性命。
+
+美联社报道，这起枪击案于星期五（11日）发生在威斯康星州密尔沃基（Milwaukee）的一座回教堂，造成一死一伤。
+
+死者是志愿保安戴维·奥尔斯顿（David Alston），回教名字为达伍德（Dawud）。
+
+回教宣教中心前执行主任威尔·佩里（Will Perry）昨天（12日）召开记者会，呼吁执法部门和民选官员将这起针对回教徒群体的袭击定性为恐怖主义行为，并加强对回教徒的保护。
+
+奥尔斯顿中枪后，佩里曾为他施行心肺复苏术。
+
+佩里（Will Perry）在记者会上哽咽地说，奥尔斯顿为了保护众人付出了一切，包括自己的生命。
+
+在枪击案中受伤的40岁男子安东尼奥·麦基（Antonio McGee）忆述，事发时听见枪声和尖叫声，一度担心自己性命不保。
+
+尽管医生嘱咐他休息，麦基仍在事发隔天带伤返回回教堂参加祈祷活动。
+
+从奥尔斯顿12岁时就认识他的麦基说，“英雄”一词也不足以形容对方。
+
+佩里也呼吁民众不要因恐惧而放弃祈祷和社区活动。枪击案发生隔天，回教堂仍如期举行食物派发活动。回教堂每年派发超过454公吨食物，并将继续为社区提供服务。
+
+袭击发生后，当地民众也举行示威活动，谴责种族主义。示威期间发生冲突，造成至少一人受伤。
+
+当局已确认枪手为19岁的凯登·菲特勒（Kaiden Fitterer）。
+
+美联社取得的一份文件显示，枪手疑因种族仇恨而蓄谋发动袭击。案件仍在调查中。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797136520-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Punch the monkey mourning_vod1"></div><p align="center"><em>20261213_Punch the monkey mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797133519-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_SBSbushighspeedturn"></div><p align="center"><em>20261213_News_SBSbushighspeedturn</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/29/whatsapp_image_2026-08-28_at_11.30.52_pm_1.jpeg?w=1200&ssl=1&quality=75" alt="新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务"></div><p align="center"><em>新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭不治 美国逾百城市民众集会悼念"></div><p align="center"><em>华裔厨师遇袭不治 美国逾百城市民众集会悼念</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_154642.png?w=1200&ssl=1&quality=75" alt="泰国曼谷空气污染预计加剧 当局吁明后两天居家办公"></div><p align="center"><em>泰国曼谷空气污染预计加剧 当局吁明后两天居家办公</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_113648.png?w=1200&ssl=1&quality=75" alt="单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关"></div><p align="center"><em>单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/934959453_1767890544692505_652798238495026321_n.jpg?w=1200&ssl=1&quality=75" alt="【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？"></div><p align="center"><em>【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_111005_0.png?w=1200&ssl=1&quality=75" alt="前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工"></div><p align="center"><em>前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工</em></p>
+
+> 原文出處：[美国回教堂发生枪击事件 21岁志愿保安舍身救人身亡](https://www.8world.com/world/milwaukee-mosque-leaders-praise-sacrifice-of-man-killed-by-gunman-saying-3368416)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 比利时执政联盟预算谈判破裂 首相德韦弗请辞获准
 
-*2026-12-13 10:53*
+*2026-12-13 10:53｜標籤：财政预算、比利时、请辞、首相*
 
 摘要：比利时执政联盟财政预算谈判破裂，首相德韦弗请辞并获国王接纳，政局陷入不明朗。
 
@@ -1312,7 +2604,7 @@ Sarawak state election
 
 ---
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-12t112010z_95139585_rc2henav4llh_rtrmadp_3_belgium-government-de-wever.jpg%3Fitok%3DAFMa9cny&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t112010z_95139585_rc2henav4llh_rtrmadp_3_belgium-government-de-wever.jpg?w=1200&ssl=1&quality=75)
 
 比利时执政联盟就削减开支的财政预算谈判失败，比利时首相德韦弗（Bart De Wever）请辞，并获得国王接纳，令当地政局陷入不明朗。
 
@@ -1324,13 +2616,55 @@ Sarawak state election
 
 德韦弗在上个月初也曾因为联合政府未能就新预算达成协议，而提出辞职，但被国王拒绝。
 
-> 原文出處：[比利时执政联盟预算谈判破裂 首相德韦弗请辞获准](https://www.8world.com/world/belgiums-prime-minister-resigns-after-failed-budget-negotiations-3368391)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797136520-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Punch the monkey mourning_vod1"></div><p align="center"><em>20261213_Punch the monkey mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797133519-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_SBSbushighspeedturn"></div><p align="center"><em>20261213_News_SBSbushighspeedturn</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/29/whatsapp_image_2026-08-28_at_11.30.52_pm_1.jpeg?w=1200&ssl=1&quality=75" alt="新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务"></div><p align="center"><em>新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭不治 美国逾百城市民众集会悼念"></div><p align="center"><em>华裔厨师遇袭不治 美国逾百城市民众集会悼念</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_154642.png?w=1200&ssl=1&quality=75" alt="泰国曼谷空气污染预计加剧 当局吁明后两天居家办公"></div><p align="center"><em>泰国曼谷空气污染预计加剧 当局吁明后两天居家办公</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_113648.png?w=1200&ssl=1&quality=75" alt="单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关"></div><p align="center"><em>单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/934959453_1767890544692505_652798238495026321_n.jpg?w=1200&ssl=1&quality=75" alt="【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？"></div><p align="center"><em>【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_111005_0.png?w=1200&ssl=1&quality=75" alt="前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工"></div><p align="center"><em>前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工</em></p>
+
+> 原文出處：[比利时执政联盟预算谈判破裂 首相德韦弗请辞获准](https://www.8world.com/world/belgiums-prime-minister-resigns-after-failed-budget-negotiations-3368391)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 华裔厨师遇袭身亡 家属获逾1200万美元捐款
 
-*2026-12-13 09:36*
+*2026-12-13 09:36｜標籤：华裔厨师遇袭、Chinese chef subway murder、梁杰财、Jacky Liang Jie Cai、募捐*
 
 摘要：为在美国纽约地铁站遭围殴身亡的中国籍厨师梁杰财家属发起的网上筹款活动，已收到近16万笔捐款，筹得1230万美元。
 
@@ -1342,7 +2676,7 @@ Sarawak state election
 
 ---
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-12t222647z_172923502_rc2l6pay4vhd_rtrmadp_3_usa-crime-new-york.jpg%3Fitok%3DGc_DfZUc&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t222647z_172923502_rc2l6pay4vhd_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75)
 
 民众在纽约曼哈顿参加悼念活动，缅怀在地铁站遇袭身亡的42岁华裔厨师梁杰财。（图：路透社）
 
@@ -1358,23 +2692,65 @@ GoFundMe告诉《华盛顿邮报》，这项筹款活动是平台历来筹款额
 
 Chinese chef subway murder
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭不治 美国逾百城市民众集会悼念"></div><p align="center"><em>华裔厨师遇袭不治 美国逾百城市民众集会悼念</em></p>
+
 华裔厨师遇袭身亡 家属获逾1200万美元捐款
 
 华裔厨师纽约遇害 美国中餐馆店主买防弹衣护员工
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F1212china.jpeg%3Fitok%3DqIWdiSrt&q=75" alt="华裔厨师纽约遇害 美国中餐馆店主买防弹衣护员工"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/1212china.jpeg?w=1200&ssl=1&quality=75" alt="华裔厨师纽约遇害 美国中餐馆店主买防弹衣护员工"></div>
 
 纽约13岁少年涉打死华裔厨师 首次表达歉意
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Ff17b8c68-e852-412d-8b7e-d367824f54f0.png%3Fitok%3D9Eu8MpRQ&q=75" alt="纽约13岁少年涉打死华裔厨师 首次表达歉意"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/f17b8c68-e852-412d-8b7e-d367824f54f0.png?w=1200&ssl=1&quality=75" alt="纽约13岁少年涉打死华裔厨师 首次表达歉意"></div>
 
-> 原文出處：[华裔厨师遇袭身亡 家属获逾1200万美元捐款](https://www.8world.com/world/fundraiser-for-family-of-chinese-chef-killed-on-nyc-subway-tops-us12-3368366)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797136520-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Punch the monkey mourning_vod1"></div><p align="center"><em>20261213_Punch the monkey mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797133519-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_SBSbushighspeedturn"></div><p align="center"><em>20261213_News_SBSbushighspeedturn</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/29/whatsapp_image_2026-08-28_at_11.30.52_pm_1.jpeg?w=1200&ssl=1&quality=75" alt="新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务"></div><p align="center"><em>新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_154642.png?w=1200&ssl=1&quality=75" alt="泰国曼谷空气污染预计加剧 当局吁明后两天居家办公"></div><p align="center"><em>泰国曼谷空气污染预计加剧 当局吁明后两天居家办公</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_113648.png?w=1200&ssl=1&quality=75" alt="单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关"></div><p align="center"><em>单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/934959453_1767890544692505_652798238495026321_n.jpg?w=1200&ssl=1&quality=75" alt="【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？"></div><p align="center"><em>【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_111005_0.png?w=1200&ssl=1&quality=75" alt="前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工"></div><p align="center"><em>前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工</em></p>
+
+> 原文出處：[华裔厨师遇袭身亡 家属获逾1200万美元捐款](https://www.8world.com/world/fundraiser-for-family-of-chinese-chef-killed-on-nyc-subway-tops-us12-3368366)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 加拿大印度完成自贸协定谈判 逾95%贸易将下调或取消关税
 
-*2026-12-13 09:00*
+*2026-12-13 09:00｜標籤：加拿大、印度、自由贸易协定谈判、关税、tariffs*
 
 加拿大和印度完成全面自由贸易协定谈判，将削减或取消超过95%贸易项目的关税。加拿大总理卡尼接待到访的印度总理莫迪时，宣布这个消息。这也是加拿大推动贸易多元化、减少对美国的经济依赖的最新举措。卡尼形容，这是加拿大落实贸易伙伴多元化战略的最重要协定之一。莫迪则表示，协定标志着两国经济关系迈入历史性里程碑。双方也签署11项协议，涵盖技能合作、食品安全、国防合作及民航等领域。加拿大和印度去年的双边商品和服务贸易总额达303亿加元，约相等于210亿美元。双方承诺，争取在2030年之前，将双边贸易额增加一倍以上，达到700亿加元。农产品、关键矿产及能源是双方重点合作的领域。
 
@@ -1388,7 +2764,7 @@ Chinese chef subway murder
 
 ---
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fap26347030795150.jpg%3Fitok%3DnoRR3yXh&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/ap26347030795150.jpg?w=1200&ssl=1&quality=75)
 
 加拿大总理卡尼和印度总理莫迪。（图：美联社/加新社）
 
@@ -1408,13 +2784,55 @@ Chinese chef subway murder
 
 农产品、关键矿产及能源是双方重点合作的领域。
 
-> 原文出處：[加拿大印度完成自贸协定谈判 逾95%贸易将下调或取消关税](https://www.8world.com/world/canada-india-agree-to-slash-or-eliminate-most-tariffs-carney-3368346)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797136520-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Punch the monkey mourning_vod1"></div><p align="center"><em>20261213_Punch the monkey mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797133519-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_SBSbushighspeedturn"></div><p align="center"><em>20261213_News_SBSbushighspeedturn</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/29/whatsapp_image_2026-08-28_at_11.30.52_pm_1.jpeg?w=1200&ssl=1&quality=75" alt="新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务"></div><p align="center"><em>新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭不治 美国逾百城市民众集会悼念"></div><p align="center"><em>华裔厨师遇袭不治 美国逾百城市民众集会悼念</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_154642.png?w=1200&ssl=1&quality=75" alt="泰国曼谷空气污染预计加剧 当局吁明后两天居家办公"></div><p align="center"><em>泰国曼谷空气污染预计加剧 当局吁明后两天居家办公</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_113648.png?w=1200&ssl=1&quality=75" alt="单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关"></div><p align="center"><em>单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/934959453_1767890544692505_652798238495026321_n.jpg?w=1200&ssl=1&quality=75" alt="【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？"></div><p align="center"><em>【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_111005_0.png?w=1200&ssl=1&quality=75" alt="前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工"></div><p align="center"><em>前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工</em></p>
+
+> 原文出處：[加拿大印度完成自贸协定谈判 逾95%贸易将下调或取消关税](https://www.8world.com/world/canada-india-agree-to-slash-or-eliminate-most-tariffs-carney-3368346)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 疑厨房咖啡机冒烟 新航客机紧急改道降落伊斯坦布尔
 
-*2026-12-13 08:53*
+*2026-12-13 08:53｜標籤：新加坡航空公司、Singapore Airlines、紧急降落、emergency landing、土耳其、Turkey、冒烟、改道*
 
 摘要：新航SQ323航班11日从阿姆斯特丹飞往新加坡途中，疑因机上厨房咖啡机冒烟，紧急改道伊斯坦布尔。
 
@@ -1426,7 +2844,7 @@ Chinese chef subway murder
 
 ---
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_085305.png%3Fitok%3DW4b-AJ0_&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_085305.png?w=1200&ssl=1&quality=75)
 
 根据航班追踪网站Flightradar24的资料，这趟SQ323航班于阿姆斯特丹当地时间星期五（11日）上午10点46分起飞。（图：Flightradar24）
 
@@ -1444,13 +2862,55 @@ Chinese chef subway murder
 
 新航发言人回复《8视界新闻网》询问时证实，这趟航班因客舱内发现烟雾而改道伊斯坦布尔，客机安全降落，所有乘客正常下机。 发言人说，新航对事件给受影响乘客造成的不便深表歉意，并表示已定时向乘客提供最新消息及必要的援助，包括茶点和酒店住宿，同时为有需要的乘客重新安排后续行程。 有关航班随后更改航班编号为SQ9391，于伊斯坦布尔当地时间昨天（12日）中午12点30分起飞，并于本地时间今天（13日）凌晨3点03分抵达我国。 新航正在调查客舱出现烟雾的原因，并强调乘客和员工的安全是公司的首要考量。
 
-> 原文出處：[疑厨房咖啡机冒烟 新航客机紧急改道降落伊斯坦布尔](https://www.8world.com/world/singapore-airlines-plane-diverted-emergency-landing-in-istanbul-3368336)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797136520-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Punch the monkey mourning_vod1"></div><p align="center"><em>20261213_Punch the monkey mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797133519-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_SBSbushighspeedturn"></div><p align="center"><em>20261213_News_SBSbushighspeedturn</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/29/whatsapp_image_2026-08-28_at_11.30.52_pm_1.jpeg?w=1200&ssl=1&quality=75" alt="新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务"></div><p align="center"><em>新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭不治 美国逾百城市民众集会悼念"></div><p align="center"><em>华裔厨师遇袭不治 美国逾百城市民众集会悼念</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_154642.png?w=1200&ssl=1&quality=75" alt="泰国曼谷空气污染预计加剧 当局吁明后两天居家办公"></div><p align="center"><em>泰国曼谷空气污染预计加剧 当局吁明后两天居家办公</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_113648.png?w=1200&ssl=1&quality=75" alt="单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关"></div><p align="center"><em>单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/934959453_1767890544692505_652798238495026321_n.jpg?w=1200&ssl=1&quality=75" alt="【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？"></div><p align="center"><em>【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_111005_0.png?w=1200&ssl=1&quality=75" alt="前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工"></div><p align="center"><em>前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工</em></p>
+
+> 原文出處：[疑厨房咖啡机冒烟 新航客机紧急改道降落伊斯坦布尔](https://www.8world.com/world/singapore-airlines-plane-diverted-emergency-landing-in-istanbul-3368336)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 内坦亚胡支持者集会反对新政府 16人被捕
 
-*2026-12-13 08:25*
+*2026-12-13 08:25｜標籤：以色列、反政府示威、逮捕、Israel Protest*
 
 摘要：以色列前总理内坦亚胡号召支持者在特拉维夫举行集会，反对新任总理艾森科特领导的政府，并表示将继续领导支持者。
 
@@ -1462,7 +2922,7 @@ Chinese chef subway murder
 
 ---
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-12t233028z_1438282276_rc2l6pa5qahr_rtrmadp_3_israel-politics-netanyahu-rally.jpg%3Fitok%3DreH0Z3ul&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t233028z_1438282276_rc2l6pa5qahr_rtrmadp_3_israel-politics-netanyahu-rally.jpg?w=1200&ssl=1&quality=75)
 
 部分示威者同警方发生冲突被逮捕。（图：路透社）
 
@@ -1482,13 +2942,55 @@ Chinese chef subway murder
 
 与此同时，在附近的人质广场（Hostages Square），另一批民众挥舞以色列国旗，并举着标语，庆祝内坦亚胡领导的极右翼政府下台。现场播放着流行音乐，一些集会者敲打鼓乐，并通过扩音器高喊口号。
 
-> 原文出處：[内坦亚胡支持者集会反对新政府 16人被捕](https://www.8world.com/world/protest-against-israels-new-government-leads-to-arrests-3368316)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797136520-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Punch the monkey mourning_vod1"></div><p align="center"><em>20261213_Punch the monkey mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797133519-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_SBSbushighspeedturn"></div><p align="center"><em>20261213_News_SBSbushighspeedturn</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/29/whatsapp_image_2026-08-28_at_11.30.52_pm_1.jpeg?w=1200&ssl=1&quality=75" alt="新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务"></div><p align="center"><em>新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭不治 美国逾百城市民众集会悼念"></div><p align="center"><em>华裔厨师遇袭不治 美国逾百城市民众集会悼念</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_154642.png?w=1200&ssl=1&quality=75" alt="泰国曼谷空气污染预计加剧 当局吁明后两天居家办公"></div><p align="center"><em>泰国曼谷空气污染预计加剧 当局吁明后两天居家办公</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_113648.png?w=1200&ssl=1&quality=75" alt="单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关"></div><p align="center"><em>单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/934959453_1767890544692505_652798238495026321_n.jpg?w=1200&ssl=1&quality=75" alt="【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？"></div><p align="center"><em>【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_111005_0.png?w=1200&ssl=1&quality=75" alt="前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工"></div><p align="center"><em>前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工</em></p>
+
+> 原文出處：[内坦亚胡支持者集会反对新政府 16人被捕](https://www.8world.com/world/protest-against-israels-new-government-leads-to-arrests-3368316)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 特朗普据报向泽连斯基施压 要求他赴莫斯科与普京谈判
 
-*2026-12-13 07:46*
+*2026-12-13 07:46｜標籤：乌克兰危机、和平协议、特朗普、施压、泽连斯基*
 
 摘要：据报道，特朗普向泽连斯基施压，要求他前往莫斯科直接同普京谈判，以尽快达成和平协议。
 
@@ -1500,7 +3002,7 @@ Chinese chef subway murder
 
 ---
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fmzmkobd25rl2znkfoynbjcxypi.jpg%3Fitok%3DtG0PjBag&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/mzmkobd25rl2znkfoynbjcxypi.jpg?w=1200&ssl=1&quality=75)
 
 乌克兰总统泽连斯基和美国总统特朗普。（图：路透社）
 
@@ -1514,13 +3016,55 @@ Chinese chef subway murder
 
 当被问及会否出访乌克兰时，特朗普表示，只要俄乌实现和平，他就会访问乌克兰。
 
-> 原文出處：[特朗普据报向泽连斯基施压 要求他赴莫斯科与普京谈判](https://www.8world.com/world/trump-raises-voice-at-zelenskyy-and-urges-trip-to-moscow-in-tense-phone-3368301)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797136520-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Punch the monkey mourning_vod1"></div><p align="center"><em>20261213_Punch the monkey mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797133519-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_SBSbushighspeedturn"></div><p align="center"><em>20261213_News_SBSbushighspeedturn</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/29/whatsapp_image_2026-08-28_at_11.30.52_pm_1.jpeg?w=1200&ssl=1&quality=75" alt="新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务"></div><p align="center"><em>新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭不治 美国逾百城市民众集会悼念"></div><p align="center"><em>华裔厨师遇袭不治 美国逾百城市民众集会悼念</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_154642.png?w=1200&ssl=1&quality=75" alt="泰国曼谷空气污染预计加剧 当局吁明后两天居家办公"></div><p align="center"><em>泰国曼谷空气污染预计加剧 当局吁明后两天居家办公</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_113648.png?w=1200&ssl=1&quality=75" alt="单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关"></div><p align="center"><em>单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/934959453_1767890544692505_652798238495026321_n.jpg?w=1200&ssl=1&quality=75" alt="【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？"></div><p align="center"><em>【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_111005_0.png?w=1200&ssl=1&quality=75" alt="前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工"></div><p align="center"><em>前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工</em></p>
+
+> 原文出處：[特朗普据报向泽连斯基施压 要求他赴莫斯科与普京谈判](https://www.8world.com/world/trump-raises-voice-at-zelenskyy-and-urges-trip-to-moscow-in-tense-phone-3368301)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 遗憾未实现奥运金牌梦 马国羽球名将苏伟译宣布退役
 
-*2026-12-12 23:15*
+*2026-12-12 23:15｜標籤：Soh Wooi Yik、苏伟译、退役、羽球、马来西亚、Malaysia*
 
 摘要：马来西亚男双主力苏伟译12日突然宣布退役，称身体已到极限，无法继续职业生涯。
 
@@ -1532,7 +3076,7 @@ Chinese chef subway murder
 
 ---
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fsoh_wooi_yik_xingzhouribao.png%3Fitok%3DvVF4qqFK&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/soh_wooi_yik_xingzhouribao.png?w=1200&ssl=1&quality=75)
 
 苏伟译在今天（12日）的新闻发布会上宣布退役。（图：星洲日报）
 
@@ -1554,13 +3098,55 @@ Chinese chef subway murder
 
 另外，马来西亚羽毛球总会长扎富睿也呼吁外界尊重苏伟译的隐私，避免过多追问细节。
 
-> 原文出處：[遗憾未实现奥运金牌梦 马国羽球名将苏伟译宣布退役](https://www.8world.com/sports/soh-wooi-yik-retire-from-badminton-3368266)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797136520-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Punch the monkey mourning_vod1"></div><p align="center"><em>20261213_Punch the monkey mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797133519-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_SBSbushighspeedturn"></div><p align="center"><em>20261213_News_SBSbushighspeedturn</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/29/whatsapp_image_2026-08-28_at_11.30.52_pm_1.jpeg?w=1200&ssl=1&quality=75" alt="新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务"></div><p align="center"><em>新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭不治 美国逾百城市民众集会悼念"></div><p align="center"><em>华裔厨师遇袭不治 美国逾百城市民众集会悼念</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_154642.png?w=1200&ssl=1&quality=75" alt="泰国曼谷空气污染预计加剧 当局吁明后两天居家办公"></div><p align="center"><em>泰国曼谷空气污染预计加剧 当局吁明后两天居家办公</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_113648.png?w=1200&ssl=1&quality=75" alt="单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关"></div><p align="center"><em>单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/934959453_1767890544692505_652798238495026321_n.jpg?w=1200&ssl=1&quality=75" alt="【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？"></div><p align="center"><em>【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_111005_0.png?w=1200&ssl=1&quality=75" alt="前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工"></div><p align="center"><em>前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工</em></p>
+
+> 原文出處：[遗憾未实现奥运金牌梦 马国羽球名将苏伟译宣布退役](https://www.8world.com/sports/soh-wooi-yik-retire-from-badminton-3368266)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 欧联：伯恩茅斯2比3爆冷负比尔森胜利 五连胜终结跌至第四
 
-*2026-12-11 06:59*
+*2026-12-11 06:59｜標籤：欧洲杯足球联赛、UEFA Europa League、伯恩茅斯、比尔森胜利*
 
 摘要：欧洲杯足球联赛第六轮，伯恩茅斯2比3爆冷不敌比尔森胜利，五连胜终结，排名从榜首跌至第四。
 
@@ -1572,19 +3158,61 @@ Chinese chef subway murder
 
 ---
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-10t204517z_1587279961_up1emca1lngmq_rtrmadp_3_soccer-europa-bou-plz.jpg%3Fitok%3DKaBQESjG&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/2026-12-10t204517z_1587279961_up1emca1lngmq_rtrmadp_3_soccer-europa-bou-plz.jpg?w=1200&ssl=1&quality=75)
 
 英格兰伯恩茅斯在第六轮比赛中爆冷，以2比3败给捷克比尔森胜利队，终结五连胜，从积分榜榜首滑落到第四位。（图：路透社）
 
 欧洲杯足球联赛消息：英格兰伯恩茅斯在第六轮比赛中爆冷，以2比3败给捷克比尔森胜利队，终结五连胜，从积分榜榜首滑落到第四位。客场作战的意大利尤文图斯则以5比1，狂胜以色列贝尔谢巴工人队，跃升榜首。德国莱沃库森以4比0，气走土耳其贝西克塔斯。葡萄牙本菲卡以6比1，轻取希腊OFI克里特。意大利体育米兰以3比0，击败英格兰桑德兰。比利时安德莱赫特以1比4，不敌德国霍芬海姆。波兰比亚韦斯托克雅盖隆队以2比2，同英格兰水晶宫打成平手。法国马赛也以1比1，同西班牙塞尔塔握手言和。
 
-> 原文出處：[欧联：伯恩茅斯2比3爆冷负比尔森胜利 五连胜终结跌至第四](https://www.8world.com/sports/europa-league-bournemouth-3366686)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797136520-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Punch the monkey mourning_vod1"></div><p align="center"><em>20261213_Punch the monkey mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797133519-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_SBSbushighspeedturn"></div><p align="center"><em>20261213_News_SBSbushighspeedturn</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/29/whatsapp_image_2026-08-28_at_11.30.52_pm_1.jpeg?w=1200&ssl=1&quality=75" alt="新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务"></div><p align="center"><em>新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭不治 美国逾百城市民众集会悼念"></div><p align="center"><em>华裔厨师遇袭不治 美国逾百城市民众集会悼念</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_154642.png?w=1200&ssl=1&quality=75" alt="泰国曼谷空气污染预计加剧 当局吁明后两天居家办公"></div><p align="center"><em>泰国曼谷空气污染预计加剧 当局吁明后两天居家办公</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_113648.png?w=1200&ssl=1&quality=75" alt="单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关"></div><p align="center"><em>单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/934959453_1767890544692505_652798238495026321_n.jpg?w=1200&ssl=1&quality=75" alt="【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？"></div><p align="center"><em>【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_111005_0.png?w=1200&ssl=1&quality=75" alt="前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工"></div><p align="center"><em>前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工</em></p>
+
+> 原文出處：[欧联：伯恩茅斯2比3爆冷负比尔森胜利 五连胜终结跌至第四](https://www.8world.com/sports/europa-league-bournemouth-3366686)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 羽联年终总决赛：印度叻斯亚·森逆转击败安东森 有望晋级四强
 
-*2026-12-10 23:20*
+*2026-12-10 23:20｜標籤：世界羽毛球联合会年终总决赛、叻斯亚·森、安东森、Lakshya Sen*
 
 世界羽毛球联合会年终总决赛消息：男子单打B组印度的叻斯亚·森在先失一局的情况下，以18比21、21比19、21比13逆转战胜丹麦的安东森，取得二连胜，如无意外，可顺利晋级四强。泰国羽坛一哥昆拉武特以21比16、21比19，直落两局战胜法国的拉尼耶，和拉尼耶同样是一胜一负，能否晋级，还要看明天最后一场小组赛的战果。安东森两战皆负，基本上已经无望出线。女子单打方面，赛会头号种子、日本的山口茜以21比17、21比12，直落两局战胜印度的前世界冠军辛德胡，和同样取得二连胜的中国选手陈雨菲一起提前出线，两人明天将争夺小组盟主资格。
 
@@ -1598,7 +3226,7 @@ Chinese chef subway murder
 
 ---
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fscreenshot_2026-12-10_232022.png%3Fitok%3D7qR8AYOB&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/screenshot_2026-12-10_232022.png?w=1200&ssl=1&quality=75)
 
 男子单打B组印度的叻斯亚·森在先失一局的情况下，以18比21、21比19、21比13逆转战胜丹麦的安东森，取得二连胜，如无意外，可顺利晋级四强。
 
@@ -1606,13 +3234,55 @@ Chinese chef subway murder
 
 女子单打方面，赛会头号种子、日本的山口茜以21比17、21比12，直落两局战胜印度的前世界冠军辛德胡，和同样取得二连胜的中国选手陈雨菲一起提前出线，两人明天将争夺小组盟主资格。
 
-> 原文出處：[羽联年终总决赛：印度叻斯亚·森逆转击败安东森 有望晋级四强](https://www.8world.com/sports/bwf-world-tour-finals-lakshya-sen-3366636)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797136520-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Punch the monkey mourning_vod1"></div><p align="center"><em>20261213_Punch the monkey mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797133519-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_SBSbushighspeedturn"></div><p align="center"><em>20261213_News_SBSbushighspeedturn</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/29/whatsapp_image_2026-08-28_at_11.30.52_pm_1.jpeg?w=1200&ssl=1&quality=75" alt="新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务"></div><p align="center"><em>新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭不治 美国逾百城市民众集会悼念"></div><p align="center"><em>华裔厨师遇袭不治 美国逾百城市民众集会悼念</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_154642.png?w=1200&ssl=1&quality=75" alt="泰国曼谷空气污染预计加剧 当局吁明后两天居家办公"></div><p align="center"><em>泰国曼谷空气污染预计加剧 当局吁明后两天居家办公</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_113648.png?w=1200&ssl=1&quality=75" alt="单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关"></div><p align="center"><em>单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/934959453_1767890544692505_652798238495026321_n.jpg?w=1200&ssl=1&quality=75" alt="【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？"></div><p align="center"><em>【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_111005_0.png?w=1200&ssl=1&quality=75" alt="前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工"></div><p align="center"><em>前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工</em></p>
+
+> 原文出處：[羽联年终总决赛：印度叻斯亚·森逆转击败安东森 有望晋级四强](https://www.8world.com/sports/bwf-world-tour-finals-lakshya-sen-3366636)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 羽联年终总决赛：安洗莹豪取赛季57连胜 陈雨菲取得小组赛二连胜
 
-*2026-12-10 17:34*
+*2026-12-10 17:34｜標籤：世界羽毛球联合会年终总决赛、安洗莹、陈雨菲、BWF*
 
 世界羽毛球联合会年终总决赛消息：女子单打B组世界排名第一的韩国好手安洗莹在第二场小组赛中，在先输掉一局的情况下，以16比21、21比19、21比3逆转战胜日本新秀宫崎友花，取得二连胜，晋级四强形势大好。这也是安洗莹本赛季取得的57连胜。她自今年3月全英公开赛决赛输给中国的王祉怡后，至今未尝败绩。A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻取泰国的李美妙。中国另一名球员王祉怡在B组第一场小组赛失利后，今天（10日）以21比17、16比21、21比19战胜泰国的拉查诺，保住出线希望。男子单打方面，印度尼西亚的法尔汉以21比12、21比16，直落两局打败中华台北的周天成，两人同样是二战一胜一负。
 
@@ -1626,7 +3296,7 @@ A组陈雨菲同样二连胜；王祉怡10日击败拉查诺，保住出线希�
 
 ---
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fscreenshot_2026-12-10_173431.png%3Fitok%3DPsUsZTNQ&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/screenshot_2026-12-10_173431.png?w=1200&ssl=1&quality=75)
 
 女子单打B组世界排名第一的韩国好手安洗莹在第二场小组赛中，在先输掉一局的情况下，以16比21、21比19、21比3逆转战胜日本新秀宫崎友花，取得二连胜，晋级四强形势大好。
 
@@ -1638,39 +3308,165 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 男子单打方面，印度尼西亚的法尔汉以21比12、21比16，直落两局打败中华台北的周天成，两人同样是二战一胜一负。
 
-> 原文出處：[羽联年终总决赛：安洗莹豪取赛季57连胜 陈雨菲取得小组赛二连胜](https://www.8world.com/sports/bwf-world-tour-finals-3366301)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797136520-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Punch the monkey mourning_vod1"></div><p align="center"><em>20261213_Punch the monkey mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797133519-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_SBSbushighspeedturn"></div><p align="center"><em>20261213_News_SBSbushighspeedturn</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/29/whatsapp_image_2026-08-28_at_11.30.52_pm_1.jpeg?w=1200&ssl=1&quality=75" alt="新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务"></div><p align="center"><em>新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭不治 美国逾百城市民众集会悼念"></div><p align="center"><em>华裔厨师遇袭不治 美国逾百城市民众集会悼念</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_154642.png?w=1200&ssl=1&quality=75" alt="泰国曼谷空气污染预计加剧 当局吁明后两天居家办公"></div><p align="center"><em>泰国曼谷空气污染预计加剧 当局吁明后两天居家办公</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_113648.png?w=1200&ssl=1&quality=75" alt="单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关"></div><p align="center"><em>单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/934959453_1767890544692505_652798238495026321_n.jpg?w=1200&ssl=1&quality=75" alt="【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？"></div><p align="center"><em>【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_111005_0.png?w=1200&ssl=1&quality=75" alt="前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工"></div><p align="center"><em>前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工</em></p>
+
+> 原文出處：[羽联年终总决赛：安洗莹豪取赛季57连胜 陈雨菲取得小组赛二连胜](https://www.8world.com/sports/bwf-world-tour-finals-3366301)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 欧冠：西班牙皇家马德里队提前报到16强
 
-*2026-12-10 06:41*
+*2026-12-10 06:41｜標籤：欧洲冠军杯足球联赛、足球*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Freal_madrid_at_champions_afp.jpg%3Fitok%3DdoFHlAQ_&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/real_madrid_at_champions_afp.jpg?w=1200&ssl=1&quality=75)
 
 西班牙皇家马德里队在第六轮比赛中，以4比2击败英格兰阿申纳队。（图：法新社）
 
 欧洲冠军杯足球联赛消息：客场作战的西班牙皇家马德里队在第六轮比赛中，以4比2击败英格兰阿申纳队，在积分榜上超越西班牙另一支球队巴塞罗那队，提前报到16强。斯洛伐克斯洛万布拉迪斯拉发以0比3，惨败给乌克兰顿涅茨克矿工队。西班牙贝迪斯和意大利科莫互交白卷。德国多特蒙德以2比1，险胜意大利国际米兰。奥地利林茨队以2比2，踢和土耳其费内尔巴赫切。法国朗斯队以4比0，轻取挪威博德闪耀队。英格兰利物浦以1比2，败给葡萄牙波尔图。荷兰艾恩德霍芬以1比1，逼和西班牙马德里竞技队。德国斯图加特以0比1，不敌法国里尔。
 
-> 原文出處：[欧冠：西班牙皇家马德里队提前报到16强](https://www.8world.com/sports/champions-3365761)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797136520-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Punch the monkey mourning_vod1"></div><p align="center"><em>20261213_Punch the monkey mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797133519-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_SBSbushighspeedturn"></div><p align="center"><em>20261213_News_SBSbushighspeedturn</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/29/whatsapp_image_2026-08-28_at_11.30.52_pm_1.jpeg?w=1200&ssl=1&quality=75" alt="新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务"></div><p align="center"><em>新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭不治 美国逾百城市民众集会悼念"></div><p align="center"><em>华裔厨师遇袭不治 美国逾百城市民众集会悼念</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_154642.png?w=1200&ssl=1&quality=75" alt="泰国曼谷空气污染预计加剧 当局吁明后两天居家办公"></div><p align="center"><em>泰国曼谷空气污染预计加剧 当局吁明后两天居家办公</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_113648.png?w=1200&ssl=1&quality=75" alt="单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关"></div><p align="center"><em>单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/934959453_1767890544692505_652798238495026321_n.jpg?w=1200&ssl=1&quality=75" alt="【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？"></div><p align="center"><em>【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_111005_0.png?w=1200&ssl=1&quality=75" alt="前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工"></div><p align="center"><em>前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工</em></p>
+
+> 原文出處：[欧冠：西班牙皇家马德里队提前报到16强](https://www.8world.com/sports/champions-3365761)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 西甲： 巴列卡诺惨败毕尔巴鄂
 
-*2026-12-10 06:33*
+*2026-12-10 06:33｜標籤：西甲、LaLiga*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F14%2Fistock-1417647975.jpg%3Fitok%3Dz59WaTI0&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/01/14/istock-1417647975.jpg?w=1200&ssl=1&quality=75)
 
 西班牙甲组足球联赛消息：巴列卡诺以0比5，惨败给毕尔巴鄂。
 
-> 原文出處：[西甲： 巴列卡诺惨败毕尔巴鄂](https://www.8world.com/sports/laliga-3365756)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797136520-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Punch the monkey mourning_vod1"></div><p align="center"><em>20261213_Punch the monkey mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797133519-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_SBSbushighspeedturn"></div><p align="center"><em>20261213_News_SBSbushighspeedturn</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/29/whatsapp_image_2026-08-28_at_11.30.52_pm_1.jpeg?w=1200&ssl=1&quality=75" alt="新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务"></div><p align="center"><em>新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭不治 美国逾百城市民众集会悼念"></div><p align="center"><em>华裔厨师遇袭不治 美国逾百城市民众集会悼念</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_154642.png?w=1200&ssl=1&quality=75" alt="泰国曼谷空气污染预计加剧 当局吁明后两天居家办公"></div><p align="center"><em>泰国曼谷空气污染预计加剧 当局吁明后两天居家办公</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_113648.png?w=1200&ssl=1&quality=75" alt="单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关"></div><p align="center"><em>单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/934959453_1767890544692505_652798238495026321_n.jpg?w=1200&ssl=1&quality=75" alt="【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？"></div><p align="center"><em>【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_111005_0.png?w=1200&ssl=1&quality=75" alt="前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工"></div><p align="center"><em>前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工</em></p>
+
+> 原文出處：[西甲： 巴列卡诺惨败毕尔巴鄂](https://www.8world.com/sports/laliga-3365756)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 羽联年终总决赛：周天成逆转击败男单头号种子波波夫
 
-*2026-12-09 20:59*
+*2026-12-09 20:59｜標籤：世界羽毛球联合会年终总决赛、BWF World Tour Finals*
 
 世界羽毛球联合会年终总决赛消息：男子单打头号种子的法国选手克里斯托·波波夫在第一场小组赛中出师不利，经过三局比赛后，以21比10、16比21、13比21，遭中华台北老将周天成逆转。泰国好手昆拉武特也以10比21、13比21，直落两局败给印度选手叻斯亚·森。女子单打方面，赛会头二号种子球员韩国的安洗莹和日本的山口茜取得开门红，分别直落两局战胜泰国的拉查诺和李美妙。中国选手陈雨菲以21比19、21比18，力挫印度的辛德胡。另一名中国球员王祉怡则以17比21、18比21，败给日本新秀宫崎友花。
 
@@ -1684,7 +3480,7 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 ---
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F12%2F2025-10-12_20h10_24.png%3Fitok%3DhZsk3tFO&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/12/2025-10-12_20h10_24.png?w=1200&ssl=1&quality=75)
 
 男子单打头号种子的法国选手克里斯托·波波夫在第一场小组赛中出师不利，经过三局比赛后，以21比10、16比21、13比21，遭中华台北老将周天成逆转。
 
@@ -1696,13 +3492,55 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 BWF World Tour Finals
 
-> 原文出處：[羽联年终总决赛：周天成逆转击败男单头号种子波波夫](https://www.8world.com/sports/bwf-world-tour-finals-3365591)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797136520-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Punch the monkey mourning_vod1"></div><p align="center"><em>20261213_Punch the monkey mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797133519-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_SBSbushighspeedturn"></div><p align="center"><em>20261213_News_SBSbushighspeedturn</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/29/whatsapp_image_2026-08-28_at_11.30.52_pm_1.jpeg?w=1200&ssl=1&quality=75" alt="新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务"></div><p align="center"><em>新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭不治 美国逾百城市民众集会悼念"></div><p align="center"><em>华裔厨师遇袭不治 美国逾百城市民众集会悼念</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_154642.png?w=1200&ssl=1&quality=75" alt="泰国曼谷空气污染预计加剧 当局吁明后两天居家办公"></div><p align="center"><em>泰国曼谷空气污染预计加剧 当局吁明后两天居家办公</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_113648.png?w=1200&ssl=1&quality=75" alt="单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关"></div><p align="center"><em>单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/934959453_1767890544692505_652798238495026321_n.jpg?w=1200&ssl=1&quality=75" alt="【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？"></div><p align="center"><em>【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_111005_0.png?w=1200&ssl=1&quality=75" alt="前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工"></div><p align="center"><em>前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工</em></p>
+
+> 原文出處：[羽联年终总决赛：周天成逆转击败男单头号种子波波夫](https://www.8world.com/sports/bwf-world-tour-finals-3365591)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 欧冠：巴塞罗那力挫曼城继续领跑 拜仁不敌布拉格斯拉维亚
 
-*2026-12-09 06:31*
+*2026-12-09 06:31｜標籤：欧洲冠军杯足球联赛、UEFA Champions League*
 
 欧洲冠军杯足球联赛消息：积分榜领头羊西班牙巴塞罗那队在第六轮比赛中，以2比1击败英格兰曼彻斯特市，继续暂居榜首。另一支英格兰球队阿斯顿维拉则同法国巴黎圣日尔曼，以1比1打成平手。德国拜仁慕尼黑以3比5，败给捷克布拉格斯拉维亚。英格兰曼彻斯特联队以1比1，同德国莱比锡握手言和。意大利罗马同葡萄牙体育俱乐部互交白卷。西班牙比利亚雷亚尔以4比2，战胜阿塞拜疆萨巴赫。
 
@@ -1716,7 +3554,7 @@ BWF World Tour Finals
 
 ---
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F2026-12-08t220519z_1210742366_up1emc81pcus3_rtrmadp_3_soccer-champions-bar-mci.jpg%3Fitok%3DH4KW3b7n&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/2026-12-08t220519z_1210742366_up1emc81pcus3_rtrmadp_3_soccer-champions-bar-mci.jpg?w=1200&ssl=1&quality=75)
 
 积分榜领头羊西班牙巴塞罗那队在第六轮比赛中，以2比1击败英格兰曼彻斯特市，继续暂居榜首。（图：路透社）
 
@@ -1732,13 +3570,55 @@ BWF World Tour Finals
 
 UEFA Champions League
 
-> 原文出處：[欧冠：巴塞罗那力挫曼城继续领跑 拜仁不敌布拉格斯拉维亚](https://www.8world.com/sports/champions-3363966)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797136520-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Punch the monkey mourning_vod1"></div><p align="center"><em>20261213_Punch the monkey mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797133519-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_SBSbushighspeedturn"></div><p align="center"><em>20261213_News_SBSbushighspeedturn</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/29/whatsapp_image_2026-08-28_at_11.30.52_pm_1.jpeg?w=1200&ssl=1&quality=75" alt="新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务"></div><p align="center"><em>新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭不治 美国逾百城市民众集会悼念"></div><p align="center"><em>华裔厨师遇袭不治 美国逾百城市民众集会悼念</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_154642.png?w=1200&ssl=1&quality=75" alt="泰国曼谷空气污染预计加剧 当局吁明后两天居家办公"></div><p align="center"><em>泰国曼谷空气污染预计加剧 当局吁明后两天居家办公</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_113648.png?w=1200&ssl=1&quality=75" alt="单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关"></div><p align="center"><em>单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/934959453_1767890544692505_652798238495026321_n.jpg?w=1200&ssl=1&quality=75" alt="【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？"></div><p align="center"><em>【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_111005_0.png?w=1200&ssl=1&quality=75" alt="前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工"></div><p align="center"><em>前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工</em></p>
+
+> 原文出處：[欧冠：巴塞罗那力挫曼城继续领跑 拜仁不敌布拉格斯拉维亚](https://www.8world.com/sports/champions-3363966)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 东亚足联十成员中八个表态 支持国际足联主席因凡蒂诺寻求连任
 
-*2026-12-08 17:28*
+*2026-12-08 17:28｜標籤：东亚足球联合会、国际足球联合会、FIFA、因凡蒂诺、Gianni Infantino、连任*
 
 体育消息：东亚足球联合会（The East Asian Football Federation）十个成员协会中，有八个支持国际足球联合会（FIFA）现任主席因凡蒂诺（Gianni Infantino）寻求连任。《法新社》报道，东亚足联昨天（7日）在中国召开执行委员会会议，因凡蒂诺也出席会议，争取各方支持。东亚足联随后发表声明宣布，除了日本和北马里亚纳群岛，另外八个国家和地区将支持因凡蒂诺连任国际足联主席，包括中国大陆、香港、澳门、朝鲜、韩国、中华台北、关岛和蒙古。国际足联主席选举预计在明年3月举行，角逐主席职位的除了因凡蒂诺外，还包括日本足协前主席田嶋幸三和法国足协主席迪亚洛（Philippe Diallo）。因凡蒂诺早前曾提出允许私人资本投资世界杯足球赛的计划，但有关方案最终搁置，并引发强烈批评。尽管面对争议，因凡蒂诺仍获得不少足协支持。
 
@@ -1752,7 +3632,7 @@ UEFA Champions League
 
 ---
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--5KOUp8ZU--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F07%2F13%2Fw_11.jpg%3Fitok%3DKOH6CA3o&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/s--5KOUp8ZU--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/07/13/w_11.jpg?w=1200&ssl=1&quality=75)
 
 国际足球联合会主席因凡蒂诺。（图：路透社/Dylan Martinez）
 
@@ -1766,134 +3646,156 @@ UEFA Champions League
 
 因凡蒂诺早前曾提出允许私人资本投资 世界杯 足球赛的计划，但有关方案最终搁置，并引发强烈批评。尽管面对争议，因凡蒂诺仍获得不少足协支持。
 
-> 原文出處：[东亚足联十成员中八个表态 支持国际足联主席因凡蒂诺寻求连任](https://www.8world.com/sports/china-north-korea-back-infantino-for-re-election-as-fifa-boss-3363596)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797136520-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Punch the monkey mourning_vod1"></div><p align="center"><em>20261213_Punch the monkey mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797133519-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_SBSbushighspeedturn"></div><p align="center"><em>20261213_News_SBSbushighspeedturn</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/29/whatsapp_image_2026-08-28_at_11.30.52_pm_1.jpeg?w=1200&ssl=1&quality=75" alt="新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务"></div><p align="center"><em>新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭不治 美国逾百城市民众集会悼念"></div><p align="center"><em>华裔厨师遇袭不治 美国逾百城市民众集会悼念</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_154642.png?w=1200&ssl=1&quality=75" alt="泰国曼谷空气污染预计加剧 当局吁明后两天居家办公"></div><p align="center"><em>泰国曼谷空气污染预计加剧 当局吁明后两天居家办公</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_113648.png?w=1200&ssl=1&quality=75" alt="单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关"></div><p align="center"><em>单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/934959453_1767890544692505_652798238495026321_n.jpg?w=1200&ssl=1&quality=75" alt="【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？"></div><p align="center"><em>【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_111005_0.png?w=1200&ssl=1&quality=75" alt="前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工"></div><p align="center"><em>前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工</em></p>
+
+> 原文出處：[东亚足联十成员中八个表态 支持国际足联主席因凡蒂诺寻求连任](https://www.8world.com/sports/china-north-korea-back-infantino-for-re-election-as-fifa-boss-3363596)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 意甲：菲奥伦蒂那击退卡利亚里
 
-*2026-12-08 10:15*
+*2026-12-08 10:15｜標籤：Italy Serie A、意甲*
 
 意大利甲组足球联赛消息：威尼斯以2比1，击败萨索洛。菲奥伦蒂那以3比1，击退卡利亚里。
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fap26341737028951.jpg%3Fitok%3DBNnQOt__&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/08/ap26341737028951.jpg?w=1200&ssl=1&quality=75)
 
 菲奥伦蒂那队球员希门尼斯（Alex Jimenez）在对垒卡利亚里队的比赛中带球前进。照片摄于12月7日。（图：美联社）
 
-> 原文出處：[意甲：菲奥伦蒂那击退卡利亚里](https://www.8world.com/sports/serie-a-3363276)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797136520-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Punch the monkey mourning_vod1"></div><p align="center"><em>20261213_Punch the monkey mourning_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797133519-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_SBSbushighspeedturn"></div><p align="center"><em>20261213_News_SBSbushighspeedturn</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/29/whatsapp_image_2026-08-28_at_11.30.52_pm_1.jpeg?w=1200&ssl=1&quality=75" alt="新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务"></div><p align="center"><em>新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭不治 美国逾百城市民众集会悼念"></div><p align="center"><em>华裔厨师遇袭不治 美国逾百城市民众集会悼念</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_154642.png?w=1200&ssl=1&quality=75" alt="泰国曼谷空气污染预计加剧 当局吁明后两天居家办公"></div><p align="center"><em>泰国曼谷空气污染预计加剧 当局吁明后两天居家办公</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_113648.png?w=1200&ssl=1&quality=75" alt="单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关"></div><p align="center"><em>单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/934959453_1767890544692505_652798238495026321_n.jpg?w=1200&ssl=1&quality=75" alt="【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？"></div><p align="center"><em>【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_111005_0.png?w=1200&ssl=1&quality=75" alt="前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工"></div><p align="center"><em>前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工</em></p>
+
+> 原文出處：[意甲：菲奥伦蒂那击退卡利亚里](https://www.8world.com/sports/serie-a-3363276)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 西甲：塞维利亚轻取马拉加
 
-*2026-12-08 10:10*
+*2026-12-08 10:10｜標籤：西甲、LaLiga*
 
 西班牙甲组足球联赛消息：塞维利亚以6比1，轻取马拉加。
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F14%2Fistock-1417647975.jpg%3Fitok%3Dz59WaTI0&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/01/14/istock-1417647975.jpg?w=1200&ssl=1&quality=75)
 
-> 原文出處：[西甲：塞维利亚轻取马拉加](https://www.8world.com/sports/laliga-3363266)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
----
-### 一场婚宴两个喜讯！霍启山完婚 霍启仁同场报喜：老婆预产期3月尾
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
-*2026-12-13 07:32*
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797146709-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_GracefuMozzie"></div><p align="center"><em>20261213_News_GracefuMozzie</em></p>
 
-摘要：霍启山12日在香港湾仔君悦酒店与娜然举行私人结婚酒会，霍家再添喜事。
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797144356-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_jacky liang mourning_vod1"></div><p align="center"><em>20261213_jacky liang mourning_vod1</em></p>
 
-婚宴结束后，霍启仁陪同怀孕中的泰籍太太Namfon现身，并亲口证实预产期在2027年3月尾。
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797136520-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_Punch the monkey mourning_vod1"></div><p align="center"><em>20261213_Punch the monkey mourning_vod1</em></p>
 
-38岁的霍启仁与建筑师Namfon拍拖多年，2025年在云南玉龙雪山完婚，如今即将迎来宝宝。
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1797133519-image.jpg?w=1200&ssl=1&quality=75" alt="20261213_News_SBSbushighspeedturn"></div><p align="center"><em>20261213_News_SBSbushighspeedturn</em></p>
 
-本摘要由AI辅助生成，仅供参考
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
----
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/261029-usme-us-midterms-election-800x275.png?w=1200&ssl=1&quality=75" alt="美国中期选举"></div><p align="center"><em>美国中期选举</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ent_jeremy-fok-1.jpg%3Fitok%3DZrUbmszO&q=75" alt="一场婚宴两个喜讯！霍启山完婚 霍启仁同场报喜：老婆预产期3月尾"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
-<p align="center"><em>一场婚宴两个喜讯！霍启山完婚 霍启仁同场报喜：老婆预产期3月尾</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-be-my-guest-banner-v2.png?w=1200&ssl=1&quality=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ent_taylor-swift-and-travis-kelce-2.jpg%3Fitok%3DcOmcVwUq&q=75" alt="Taylor Swift新婚5个月爆怀孕？ 球星老公Travis Kelce一句“太真实了！！！”引遐想"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
 
-<p align="center"><em>Taylor Swift新婚5个月爆怀孕？ 球星老公Travis Kelce一句“太真实了！！！”引遐想</em></p>
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ent_punch-1.jpg%3Fitok%3Dhq_2JqvU&q=75" alt="日本小猴Punch病逝 园方还原最后抢救过程：饲育员替它暖身、在耳边哭喊“加油”"></div>
+![](https://i3.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75)
 
-<p align="center"><em>日本小猴Punch病逝 园方还原最后抢救过程：饲育员替它暖身、在耳边哭喊“加油”</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/29/whatsapp_image_2026-08-28_at_11.30.52_pm_1.jpeg?w=1200&ssl=1&quality=75" alt="新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务"></div><p align="center"><em>新马跨境德士配额增至500辆 目前仅200辆马国德士投入服务</em></p>
 
-（综合讯）霍家这一天，喜事不止一桩。霍英东集团副主席、香港足球总会主席霍启山昨天（12日）与29岁俄蒙混血女星娜然，在香港湾仔君悦酒店 举行私人结婚酒会 。婚宴结束后，霍家三公子霍启仁陪同步履稳健、大腹便便的泰籍太太Namfon现身酒店大堂，大方让传媒拍照，还亲口证实太太预产期在2027年3月尾，一场婚宴，两个喜讯。
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg?w=1200&ssl=1&quality=75" alt="华裔厨师遇袭不治 美国逾百城市民众集会悼念"></div><p align="center"><em>华裔厨师遇袭不治 美国逾百城市民众集会悼念</em></p>
 
-婚宴结束后，霍启仁与怀孕多月的Namfon双双步出会场，站定让现场守候的传媒拍照。Namfon已明显腹大便便，但手脚依然纤幼，精神相当不错，霍启仁则全程在旁细心护航，尽显体贴。当在场记者纷纷上前恭喜即将荣升人父的霍启仁时，他随即展露灿烂笑容并礼貌回应：“Thank you”。
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_154642.png?w=1200&ssl=1&quality=75" alt="泰国曼谷空气污染预计加剧 当局吁明后两天居家办公"></div><p align="center"><em>泰国曼谷空气污染预计加剧 当局吁明后两天居家办公</em></p>
 
-被追问太太的预产期在何时，他亦大方报喜：“3月尾，好快。”至于问到腹中宝宝的性别，他则保持神秘未有回应，仅向传媒双手合十致谢，随即护送太太再次返回会场。
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/stt_8world_thumbnail.jpg?w=1200&ssl=1&quality=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
-现年38岁的霍启仁与泰国建筑师太太Namfon拍拖多年，感情稳定，2025年二人在云南玉龙雪山举行浪漫婚礼，正式结为夫妇。婚后二人积极造人，如今成功怀上爱情结晶品，预产期更落在明年3月底。适逢二哥霍启山大婚，霍家在短短数月内连环迎来喜事，可谓喜上加喜。
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_113648.png?w=1200&ssl=1&quality=75" alt="单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关"></div><p align="center"><em>单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F20261212_ent_na-ran-eric-fok_01.jpg%3Fitok%3DyEfpbOpB&q=75" alt="霍启山、娜然香港大婚！霍启刚盛装到贺"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/934959453_1767890544692505_652798238495026321_n.jpg?w=1200&ssl=1&quality=75" alt="【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？"></div><p align="center"><em>【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？</em></p>
 
-<p align="center"><em>霍启山、娜然香港大婚！霍启刚盛装到贺</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/screenshot_2026-12-12_111005_0.png?w=1200&ssl=1&quality=75" alt="前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工"></div><p align="center"><em>前线追踪 | 客工半工半读不忘助人 帮佣休息日当义工</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F29%2F20261129_ent_eric-fok-narana-erdyneeva-1.jpg%3Fitok%3D_J945Myp&q=75" alt="霍启山获颁铜紫荆星章 晒全家福、娜然合照放闪，正式公开恋情登热搜"></div>
-
-<p align="center"><em>霍启山获颁铜紫荆星章 晒全家福、娜然合照放闪，正式公开恋情登热搜</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F11%2F20261111_ent_naranaerdyneeva_ericfok.jpg%3Fitok%3D7icOdhsR&q=75" alt="霍启山、娜然喜帖曝光，12月12日香港办婚宴"></div>
-
-<p align="center"><em>霍启山、娜然喜帖曝光，12月12日香港办婚宴</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F18%2F20260618_ent_narana-erdyneeva-eric-fok-1.jpg%3Fitok%3DhVcVjwXU&q=75" alt="《封神》娜然爆嫁相差14岁霍启山，传海南办婚礼！曾陪霍震霆庆80大寿"></div>
-
-<p align="center"><em>《封神》娜然爆嫁相差14岁霍启山，传海南办婚礼！曾陪霍震霆庆80大寿</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796979030-image.jpg%3Fitok%3DrN4Qgyfs&q=75" alt="20261211_ls_GOD_vod"></div>
-
-<p align="center"><em>20261211_ls_GOD_vod</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796977256-image.jpg%3Fitok%3DeUP8epuw&q=75" alt="20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01"></div>
-
-<p align="center"><em>20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796976058-image.jpg%3Fitok%3Dhj_DupxW&q=75" alt="20261211_LS_localcitybuzz_google_search_2026"></div>
-
-<p align="center"><em>20261211_LS_localcitybuzz_google_search_2026</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796967651-image.jpg%3Fitok%3DYb13Qn6j&q=75" alt="20261211_ent_jichangwook_aaa_voicecrack"></div>
-
-<p align="center"><em>20261211_ent_jichangwook_aaa_voicecrack</em></p>
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75)
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_ikea-christmas-vinterland_market2.jpg%3Fitok%3DRkS_nuKx&q=75" alt="IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞"></div>
-
-<p align="center"><em>IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_christmas_2026_buffet_listicle.gif%3Fitok%3D5GZmHyqk&q=75" alt="佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！"></div>
-
-<p align="center"><em>佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_prada-caffe-louisa-lim_01.jpg%3Fitok%3Dw05XTF-Y&q=75" alt="意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品"></div>
-
-<p align="center"><em>意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品</em></p>
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div>
-
-<p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div>
-
-<p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div>
-
-<p align="center"><em>加入Telegram群组</em></p>
-
-> 原文出處：[一场婚宴两个喜讯！霍启山完婚 霍启仁同场报喜：老婆预产期3月尾](https://www.8world.com/e-news/jeremy-fok-3368296)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[西甲：塞维利亚轻取马拉加](https://www.8world.com/sports/laliga-3363266)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準

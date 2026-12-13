@@ -4,6 +4,8 @@
 
 发展中国家外债激增至9.4万亿美元再创新高
 
+![](https://i3.wp.com/www.shihang.org/default-meta-image.png?w=1200&ssl=1&quality=75)
+
 https://www.shihang.org/ext/zh/home
 
 https://www.shihang.org/ext/zh/en/news
@@ -28,13 +30,15 @@ https://www.shihang.org/ext/zh/en/news
 
 货币波动在所报告的债务增长中也起了一定作用。在增加的3030亿美元公共债务和公共担保债务中，有超过四分之一是由于美元贬值，推高了以其他货币计价的债务的美元价值。对于一些优惠贷款的最大借款国来说，这种货币波动的影响程度超过了他们在2025年的本金偿还额，因此尽管仍在继续还债但所报告的债务余额却不减反增。
 
-> 原文出處：[发展中国家外债激增至9.4万亿美元再创新高](https://www.shihang.org/zh/news/press-release/2026/11/05/developing-countries-external-debt-surges-to-record-9-4-trillion)｜授權：版權屬世界銀行集團（World Bank Group）所有；一般允許註明出處嘅非商業轉載
+> 原文出處：[发展中国家外债激增至9.4万亿美元再创新高](https://www.shihang.org/zh/news/press-release/2026/11/05/developing-countries-external-debt-surges-to-record-9-4-trillion)｜授權：版權屬世界銀行集團（World Bank Group）所有；一般允許註明出處嘅非商業轉載｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 因全球冲击加剧预计大宗商品价格2026年上涨23%
 
 *2026-10-28 09:30*
+
+![](https://i3.wp.com/www.shihang.org/default-meta-image.png?w=1200&ssl=1&quality=75)
 
 https://www.shihang.org/
 
@@ -58,13 +62,15 @@ https://www.shihang.org/ext/zh/news
 
 报告的 特别聚焦 探讨了大宗商品市场之间的相互关联性，即一种大宗商品的价格波动在多大程度上可以通过其他大宗商品价格冲击来解释。报告发现，在经济或市场承压时期，包括自当前中东冲突爆发以来，大宗商品价格波动之间的关联愈发明显。平均来看工业金属向其他大宗商品类别传递的波动性最大，尽管中东冲突爆发以来油价的作用显著上升。
 
-> 原文出處：[因全球冲击加剧预计大宗商品价格2026年上涨23%](https://www.shihang.org/zh/news/press-release/2026/10/28/commodity-markets-outlook-october-2026)｜授權：版權屬世界銀行集團（World Bank Group）所有；一般允許註明出處嘅非商業轉載
+> 原文出處：[因全球冲击加剧预计大宗商品价格2026年上涨23%](https://www.shihang.org/zh/news/press-release/2026/10/28/commodity-markets-outlook-october-2026)｜授權：版權屬世界銀行集團（World Bank Group）所有；一般允許註明出處嘅非商業轉載｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 世界银行集团行长彭安杰在世界银行集团和国际货币基金组织2026年年会全体会上的讲话
 
 *2026-10-16 23:06*
+
+![](https://i3.wp.com/www.shihang.org/default-meta-image.png?w=1200&ssl=1&quality=75)
 
 https://www.shihang.org/
 
@@ -220,7 +226,7 @@ https://www.shihang.org/zh/news/speech/2026/10/16/remarks-by-world-bank-group-pr
 
 我们已经开始展示这个模式能带来什么，现在我们必须给予它下一代人所需要的规模与速度。
 
-> 原文出處：[世界银行集团行长彭安杰在世界银行集团和国际货币基金组织2026年年会全体会上的讲话](https://www.shihang.org/zh/news/speech/2026/10/16/remarks-by-world-bank-group-president-ajay-banga-at-the-2026-annual-meetings-plena)｜授權：版權屬世界銀行集團（World Bank Group）所有；一般允許註明出處嘅非商業轉載
+> 原文出處：[世界银行集团行长彭安杰在世界银行集团和国际货币基金组织2026年年会全体会上的讲话](https://www.shihang.org/zh/news/speech/2026/10/16/remarks-by-world-bank-group-president-ajay-banga-at-the-2026-annual-meetings-plena)｜授權：版權屬世界銀行集團（World Bank Group）所有；一般允許註明出處嘅非商業轉載｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -229,6 +235,8 @@ https://www.shihang.org/zh/news/speech/2026/10/16/remarks-by-world-bank-group-pr
 *2026-08-04 09:00*
 
 Press release regarding the launch of the World Bank World Development Report 2026: The Promise of Artifical Intelligence.
+
+![](https://i3.wp.com/www.shihang.org/default-meta-image.png?w=1200&ssl=1&quality=75)
 
 https://www.shihang.org/ext/zh/home
 
@@ -264,13 +272,15 @@ https://www.shihang.org/zh/news/press-release/2026/08/04/ai-offers-lifeline-to-d
 
 世界银行集团有一个大胆的愿景：在宜居的星球上创造一个没有贫困的世界。在100多个国家，世界银行集团提供资金、咨询服务和创新解决方案，通过创造就业、加强经济增长和应对最紧迫的全球性发展挑战来改善人民生活。世界银行集团是发展中国家最大的资金和知识来源之一。它由以下机构组成：包括国际复兴开发银行（简称IBRD）和国际开发协会（简称IDA）在内的世界银行、国际金融公司（简称IFC）、多边投资担保机构（简称MIGA）和国际投资争端解决中心（简称ICSID）。欲了解更多信息，请访问 www.shihang.org 、 www.worldbank.org 和 www.ifc.org 。
 
-> 原文出處：[增长乏力时代人工智能为发展中经济体提供生命线](https://www.shihang.org/zh/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth)｜授權：版權屬世界銀行集團（World Bank Group）所有；一般允許註明出處嘅非商業轉載
+> 原文出處：[增长乏力时代人工智能为发展中经济体提供生命线](https://www.shihang.org/zh/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth)｜授權：版權屬世界銀行集團（World Bank Group）所有；一般允許註明出處嘅非商業轉載｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 世界银行集团启动慈善中心，为发展解锁资本、知识和网络资源
 
 *2026-10-12 18:13*
+
+![](https://i3.wp.com/www.shihang.org/default-meta-image.png?w=1200&ssl=1&quality=75)
 
 https://www.shihang.org/ext/zh/home
 
@@ -296,7 +306,7 @@ https://www.shihang.org/zh/news/press-release/2026/10/12/world-bank-group-launch
 
 知识是慈善中心的核心。知识伙伴网络不断壮大，将确保研究、数据和实践经验在世行集团开展工作的国家转化为切实成效。网络成员包括：莫·易卜拉欣基金会、Latimpacto、亚洲公益联盟、亚洲公益事业研究中心等具有广泛区域影响力的组织；波士顿咨询公司、Bridgespan、Dalberg、Coefficient Giving等战略与咨询伙伴；以及伦敦政治经济学院马歇尔研究所、印第安纳大学礼来家族慈善学院等学术与研究机构。
 
-> 原文出處：[世界银行集团启动慈善中心，为发展解锁资本、知识和网络资源](https://www.shihang.org/zh/news/press-release/2026/10/12/world-bank-group-launches-philanthropy-hub-to-unlock-capital-knowledge-and-network)｜授權：版權屬世界銀行集團（World Bank Group）所有；一般允許註明出處嘅非商業轉載
+> 原文出處：[世界银行集团启动慈善中心，为发展解锁资本、知识和网络资源](https://www.shihang.org/zh/news/press-release/2026/10/12/world-bank-group-launches-philanthropy-hub-to-unlock-capital-knowledge-and-network)｜授權：版權屬世界銀行集團（World Bank Group）所有；一般允許註明出處嘅非商業轉載｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -304,7 +314,7 @@ https://www.shihang.org/zh/news/press-release/2026/10/12/world-bank-group-launch
 
 *2026-10-12 15:01*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.shihang.org%2Fzh%2Fnews%2Fimmersive-story%2F2026%2F10%2F12%2Fmedia_113978fcb65ec3073bd4f60df3f08e1b6707ac719.avif%3Foptimize%3Dmedium&q=75)
+![](https://i3.wp.com/www.shihang.org/zh/news/immersive-story/2026/10/12/media_113978fcb65ec3073bd4f60df3f08e1b6707ac719.avif?w=1200&ssl=1&quality=75)
 
 https://www.shihang.org
 
@@ -318,7 +328,7 @@ https://www.shihang.org/zh/news/immersive-story/2026/10/12/new-pathways-to-jobs-
 
 /content/dam/theworldbankgroupasset/corporate/fragment/news/en/new-pathways-to-jobs-and-growth---chinese
 
-> 原文出處：[通往就业与增长的新路径](https://www.shihang.org/zh/news/immersive-story/2026/10/12/new-pathways-to-jobs-and-growth)｜授權：版權屬世界銀行集團（World Bank Group）所有；一般允許註明出處嘅非商業轉載
+> 原文出處：[通往就业与增长的新路径](https://www.shihang.org/zh/news/immersive-story/2026/10/12/new-pathways-to-jobs-and-growth)｜授權：版權屬世界銀行集團（World Bank Group）所有；一般允許註明出處嘅非商業轉載｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -328,7 +338,7 @@ https://www.shihang.org/zh/news/immersive-story/2026/10/12/new-pathways-to-jobs-
 
 从小型人工智能到1120亿美元私人资本，了解2026年年会如何为12亿年轻人解决就业缺口。阅读亮点点。
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.shihang.org%2Fzh%2Fnews%2Fimmersive-story%2F2026%2F10%2F18%2Fmedia_1fbcf035b611f6e37b529e7fb97a7156b01385528.avif%3Foptimize%3Dmedium&q=75)
+![](https://i3.wp.com/www.shihang.org/zh/news/immersive-story/2026/10/18/media_1fbcf035b611f6e37b529e7fb97a7156b01385528.avif?w=1200&ssl=1&quality=75)
 
 https://www.shihang.org
 
@@ -342,4 +352,4 @@ https://www.shihang.org/zh/news/immersive-story/2026/10/18/jobs-small-ai-private
 
 /content/dam/theworldbankgroupasset/corporate/fragment/news/zh/--------------
 
-> 原文出處：[就业、小型人工智能与私营资本](https://www.shihang.org/zh/news/immersive-story/2026/10/18/jobs-small-ai-private-capital-annual-meetings)｜授權：版權屬世界銀行集團（World Bank Group）所有；一般允許註明出處嘅非商業轉載
+> 原文出處：[就业、小型人工智能与私营资本](https://www.shihang.org/zh/news/immersive-story/2026/10/18/jobs-small-ai-private-capital-annual-meetings)｜授權：版權屬世界銀行集團（World Bank Group）所有；一般允許註明出處嘅非商業轉載｜自動轉載整理，如有出入以原文為準

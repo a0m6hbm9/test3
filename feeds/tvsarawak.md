@@ -1,8 +1,40 @@
+### 钱进一连任再获委托 武吉阿瑟重建提速
+
+*2026-12-13 08:42*
+
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-12-4.png?w=800&ssl=1&quality=75)
+
+（诗巫13日讯）钱进一在第13届砂选举中获得选民更强有力的委托，成功连任武吉阿瑟区议员，而加快落实武吉阿瑟重建计划，将是他新一届任期的首要任务。
+
+他指出，本届选举的胜选多数票显著增加，不仅反映选民对其领导与服务肯定，也体现人民对加快落实武吉阿瑟重建计划的殷切期盼。
+
+他说，目前该重建计划第一阶段，包括第1.1期工程的实施地点已确定，接下来将继续与相关机构跟进工程进展。
+
+“加快落实武吉阿瑟重建计划是我的责任。在等待宣誓就职期间，我将继续与土地保管与发展局（LCDA）及砂土地与测量局保持联系，密切跟进计划落实情况。”
+
+钱进一今日走访中华路临时巴刹，向选民谢票时，接受媒体访问并发表上述谈话。
+
+他强调，相关工作不会因等待宣誓就职而有所延误，并将在近期前往古晋，与有关机构展开进一步磋商。
+
+他也相信，砂总理拿督巴丁宜丹斯里阿邦佐哈里将继续支持武吉阿瑟重建计划，而加快落实该计划，也是他向选民作出的承诺之一。
+
+另一方面，钱进一表示，他将继续监督尚在施工中的乡区转型计划（RTP）项目，包括红毛丹路拓宽工程及道路铺设工程，同时关注水患缓解措施。
+
+“我也已着手规划明年度的乡区转型计划项目，并将走访学校、教堂及长屋，深入了解各社区实际需求。”
+
+针对中华路附近的红毛丹路拓宽工程，钱进一指出，该工程涉及20万令吉拨款，全长约100公尺，预计可望在今年年底前竣工，以提升道路使用者安全。
+
+他解释，由于有关路段较为狭窄，加上出现地面沉降问题，因此有必要展开道路拓宽工程，确保双向通车，并进一步提升交通安全与通行效率。
+
+> 原文出處：[钱进一连任再获委托 武吉阿瑟重建提速](https://www.tvsarawak.my/2026/12/13/%e9%92%b1%e8%bf%9b%e4%b8%80%e8%bf%9e%e4%bb%bb%e5%86%8d%e8%8e%b7%e5%a7%94%e6%89%98-%e6%ad%a6%e5%90%89%e9%98%bf%e7%91%9f%e9%87%8d%e5%bb%ba%e6%8f%90%e9%80%9f/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 紫卯阁扎根地方21载 弘扬德教广结善缘
 
 *2026-12-13 08:14*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-13-at-11.56.09-AM.jpeg&q=75)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-11.56.09-AM.jpeg?w=800&ssl=1&quality=75)
 
 （古晋13日讯）石隆门碧湖德教会紫卯阁昨日圆满举行创阁21周年庆典，吸引来自东马31个友阁及友社的同德参与，共襄盛举。
 
@@ -36,7 +68,7 @@
 
 李清泉强调，德教事业能持续发展，有赖全体同德团结一致、尊师重道，并秉持“德教一家亲”精神，以德树人、济世利民，让慈善精神与传统美德代代相传。
 
-> 原文出處：[紫卯阁扎根地方21载 弘扬德教广结善缘](https://www.tvsarawak.my/2026/12/13/%e7%b4%ab%e5%8d%af%e9%98%81%e6%89%8e%e6%a0%b9%e5%9c%b0%e6%96%b921%e8%bd%bd-%e5%bc%98%e6%89%ac%e5%be%b7%e6%95%99%e5%b9%bf%e7%bb%93%e5%96%84%e7%bc%98/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[紫卯阁扎根地方21载 弘扬德教广结善缘](https://www.tvsarawak.my/2026/12/13/%e7%b4%ab%e5%8d%af%e9%98%81%e6%89%8e%e6%a0%b9%e5%9c%b0%e6%96%b921%e8%bd%bd-%e5%bc%98%e6%89%ac%e5%be%b7%e6%95%99%e5%b9%bf%e7%bb%93%e5%96%84%e7%bc%98/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -44,7 +76,7 @@
 
 *2026-12-13 07:37*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2Fjolok-micheal.jpg.jpeg&q=75)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/jolok-micheal.jpg.jpeg?w=800&ssl=1&quality=75)
 
 （诗巫13日讯）砂政党联盟（GPS）柏拉旺区议席中选议员拿督程明智表示，未来5年将全力推动诗巫发展，并积极为选区争取更多发展资源，以回应选民给予的强大委托。
 
@@ -72,7 +104,7 @@
 
 他强调，未来将继续按照同样的方向努力，全力以赴服务人民，以实际行动回报选民的信任。
 
-> 原文出處：[程明智：坚持做事路线 不分背景服务全民](https://www.tvsarawak.my/2026/12/13/%e7%a8%8b%e6%98%8e%e6%99%ba%ef%bc%9a%e5%9d%9a%e6%8c%81%e5%81%9a%e4%ba%8b%e8%b7%af%e7%ba%bf-%e4%b8%8d%e5%88%86%e8%83%8c%e6%99%af%e6%9c%8d%e5%8a%a1%e5%85%a8%e6%b0%91/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[程明智：坚持做事路线 不分背景服务全民](https://www.tvsarawak.my/2026/12/13/%e7%a8%8b%e6%98%8e%e6%99%ba%ef%bc%9a%e5%9d%9a%e6%8c%81%e5%81%9a%e4%ba%8b%e8%b7%af%e7%ba%bf-%e4%b8%8d%e5%88%86%e8%83%8c%e6%99%af%e6%9c%8d%e5%8a%a1%e5%85%a8%e6%b0%91/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -80,7 +112,7 @@
 
 *2026-12-13 07:26*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FUnknown-47.jpg&q=75)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Unknown-47.jpg?w=800&ssl=1&quality=75)
 
 （伦乐13日讯）伦乐甘榜Jangkar一间住宅今早发生火灾，一名47岁妇女被发现时已不幸葬身火海。
 
@@ -96,7 +128,7 @@
 
 死者遗体随后交由警方及卫生部处理，以采取进一步行动。
 
-> 原文出處：[伦乐甘榜住宅失火 妇女逃生不及葬身火海](https://www.tvsarawak.my/2026/12/13/%e4%bc%a6%e4%b9%90%e7%94%98%e6%a6%9c%e4%bd%8f%e5%ae%85%e5%a4%b1%e7%81%ab-%e5%a6%87%e5%a5%b3%e9%80%83%e7%94%9f%e4%b8%8d%e5%8f%8a%e8%91%ac%e8%ba%ab%e7%81%ab%e6%b5%b7/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[伦乐甘榜住宅失火 妇女逃生不及葬身火海](https://www.tvsarawak.my/2026/12/13/%e4%bc%a6%e4%b9%90%e7%94%98%e6%a6%9c%e4%bd%8f%e5%ae%85%e5%a4%b1%e7%81%ab-%e5%a6%87%e5%a5%b3%e9%80%83%e7%94%9f%e4%b8%8d%e5%8f%8a%e8%91%ac%e8%ba%ab%e7%81%ab%e6%b5%b7/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -104,7 +136,7 @@
 
 *2026-12-13 05:17*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-45-1.jpg&q=75)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-45-1.jpg?w=800&ssl=1&quality=75)
 
 （古晋13日讯）第13届砂选举顺利落幕！砂盟成功获得人民授权，继续组成砂政府。砂盟主席拿督巴丁宜丹斯里阿邦佐哈里表示，砂政府将继续依据联邦宪法及《1963年大马建国契约》，争取和捍卫砂应有权益。
 
@@ -124,29 +156,7 @@
 
 随着砂盟在本届选举中大获全胜，该盟已获得人民赋予的新委托，将继续掌舵砂政权。
 
-> 原文出處：[阿邦佐：砂依法争取权益 携联邦寻求共赢](https://www.tvsarawak.my/2026/12/13/%e9%98%bf%e9%82%a6%e4%bd%90%ef%bc%9a%e7%a0%82%e4%be%9d%e6%b3%95%e4%ba%89%e5%8f%96%e6%9d%83%e7%9b%8a-%e6%90%ba%e8%81%94%e9%82%a6%e5%af%bb%e6%b1%82%e5%85%b1%e8%b5%a2/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-### 阿邦佐宣誓就任砂总理 开启第三执政任期
-
-*2026-12-13 04:51*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FUnknown-45.jpg&q=75)
-
-（古晋13日讯）砂盟主席拿督巴丁宜丹斯里阿邦佐哈里今日在砂元首敦旺朱乃迪见证下，正式宣誓就任砂总理，开启其第三个领导任期。
-
-现年76岁的阿邦佐哈里身穿黑色传统马来服装，头戴宋谷帽，于上午约10时40分宣誓就职，随后签署相关委任文件，完成就职程序。
-
-阿邦佐哈里在宣读誓词时，承诺将忠诚、公正地履行砂总理职务，竭尽所能为砂服务，并效忠砂及马来西亚。
-
-随着砂盟在第13届砂选举中赢得人民委托，阿邦佐哈里再次受委出任砂总理，继续领导砂政府，开启新一届执政任期。
-
-也是日廊区候任议员的阿邦佐哈里，于2017年1月13日，在时任砂首长已故丕显斯里阿德南逝世后接掌砂领导权，正式出任砂首长。
-
-此次宣誓就职，也标志着阿邦佐哈里正式迈入第三个领导任期。
-
-> 原文出處：[阿邦佐宣誓就任砂总理 开启第三执政任期](https://www.tvsarawak.my/2026/12/13/%e9%98%bf%e9%82%a6%e4%bd%90%e5%ae%a3%e8%aa%93%e5%b0%b1%e4%bb%bb%e7%a0%82%e6%80%bb%e7%90%86-%e5%bc%80%e5%90%af%e7%ac%ac%e4%b8%89%e6%89%a7%e6%94%bf%e4%bb%bb%e6%9c%9f/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[阿邦佐：砂依法争取权益 携联邦寻求共赢](https://www.tvsarawak.my/2026/12/13/%e9%98%bf%e9%82%a6%e4%bd%90%ef%bc%9a%e7%a0%82%e4%be%9d%e6%b3%95%e4%ba%89%e5%8f%96%e6%9d%83%e7%9b%8a-%e6%90%ba%e8%81%94%e9%82%a6%e5%af%bb%e6%b1%82%e5%85%b1%e8%b5%a2/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -154,7 +164,7 @@
 
 *2026-12-12 15:19｜更新：2026-12-13 04:21*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-12-at-23.15.42.jpeg&q=75)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-12-at-23.15.42.jpeg?w=800&ssl=1&quality=75)
 
 （古晋12日讯）砂盟在第13届砂选举中赢得77个议席，较2021年砂选举增加一席。砂盟主席拿督巴丁宜丹斯里阿邦佐哈里表示，这场胜利不仅彰显人民对砂盟的信任与支持，更意味着砂盟肩负着重大责任，必须切实履行人民所赋予的委托。
 
@@ -174,7 +184,7 @@
 
 阿邦佐哈里重申，选举胜利并非终点，而是履行人民委托的重要起点。砂盟将继续肩负执政责任，兑现竞选承诺，稳步推进砂各项发展议程，致力建设一个更加先进、繁荣的砂拉越。
 
-> 原文出處：[砂盟夺77席再获委托 阿邦佐矢言兑现承诺](https://www.tvsarawak.my/2026/12/12/%e7%a0%82%e7%9b%9f%e5%a4%ba77%e5%b8%ad%e5%86%8d%e8%8e%b7%e5%a7%94%e6%89%98-%e9%98%bf%e9%82%a6%e4%bd%90%e7%9f%a2%e8%a8%80%e5%85%91%e7%8e%b0%e6%89%bf%e8%af%ba/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[砂盟夺77席再获委托 阿邦佐矢言兑现承诺](https://www.tvsarawak.my/2026/12/12/%e7%a0%82%e7%9b%9f%e5%a4%ba77%e5%b8%ad%e5%86%8d%e8%8e%b7%e5%a7%94%e6%89%98-%e9%98%bf%e9%82%a6%e4%bd%90%e7%9f%a2%e8%a8%80%e5%85%91%e7%8e%b0%e6%89%bf%e8%af%ba/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -182,7 +192,7 @@
 
 *2026-12-12 15:05*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-8-3.png&q=75)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-8-3.png?w=800&ssl=1&quality=75)
 
 （民丹莪12日讯）成功连任马拉端区议员的拿督陈冠勋承诺，未来5年将继续为马拉端争取更多发展工程，让当地人民共享发展成果。
 
@@ -202,7 +212,7 @@
 
 陈冠勋在第13届砂选举中获得9952张选票，以5073张多数票击败获得4879张选票的行动党候选人黄秀励，成功捍卫马拉端区议席。
 
-> 原文出處：[陈冠勋：未来5年为马拉端争取更多发展工程](https://www.tvsarawak.my/2026/12/12/%e9%99%88%e5%86%a0%e5%8b%8b%ef%bc%9a%e6%9c%aa%e6%9d%a55%e5%b9%b4%e4%b8%ba%e9%a9%ac%e6%8b%89%e7%ab%af%e4%ba%89%e5%8f%96%e6%9b%b4%e5%a4%9a%e5%8f%91%e5%b1%95%e5%b7%a5%e7%a8%8b/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[陈冠勋：未来5年为马拉端争取更多发展工程](https://www.tvsarawak.my/2026/12/12/%e9%99%88%e5%86%a0%e5%8b%8b%ef%bc%9a%e6%9c%aa%e6%9d%a55%e5%b9%b4%e4%b8%ba%e9%a9%ac%e6%8b%89%e7%ab%af%e4%ba%89%e5%8f%96%e6%9b%b4%e5%a4%9a%e5%8f%91%e5%b1%95%e5%b7%a5%e7%a8%8b/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -212,7 +222,7 @@
 
 （哥打三马拉汉12日讯）副首相拿督阿玛法迪拉尤索夫希望，今天举行的第13届砂拉越选举投票率能达到至少60%或以上，以确保选民全面参与砂拉越的民主进程。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F937038612_1697158695391751_6642113841761986586_n-e1797050984701.jpeg&q=75)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/937038612_1697158695391751_6642113841761986586_n-e1797050984701.jpeg?w=800&ssl=1&quality=75)
 
 （哥打三马拉汉12日讯）副首相拿督阿玛法迪拉尤索夫希望，今天举行的第13届砂选举投票率能达到至少60%或以上，以确保选民能参与砂民主进程。
 
@@ -236,7 +246,31 @@
 
 此外，他也提到，为期14天的砂选举竞选活动整体上遵循法律程序，也展现良好的政治文化，让执政党与反对党领袖之间仍能保持交流和互动。
 
-> 原文出處：[法迪拉：冀砂选投票率突破60%](https://www.tvsarawak.my/2026/12/12/%e6%b3%95%e8%bf%aa%e6%8b%89%ef%bc%9a%e5%86%80%e7%a0%82%e9%80%89%e6%8a%95%e7%a5%a8%e7%8e%87%e7%aa%81%e7%a0%b460/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[法迪拉：冀砂选投票率突破60%](https://www.tvsarawak.my/2026/12/12/%e6%b3%95%e8%bf%aa%e6%8b%89%ef%bc%9a%e5%86%80%e7%a0%82%e9%80%89%e6%8a%95%e7%a5%a8%e7%8e%87%e7%aa%81%e7%a0%b460/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Nicholas Kudi pertahan kerusi DUN Baleh bagi penggal kedua
+
+*2026-12-12 13:59*
+
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-39.png?w=800&ssl=1&quality=75)
+
+KAPIT, 12 Dis: Calon Gabungan Parti Sarawak (GPS) bagi kerusi Dewan Undangan Negeri (DUN) Baleh, Nicholas Kudi Jantai berjaya mengekalkan kemenangannya di kerusi itu dengan majoriti 4,217 undi pada Pilihan Raya Umum (PRU) DUN Sarawak ke-13.
+
+Kudi meraih 5,410 undi, iaitu bersamaan dengan 81.9 peratus daripada keseluruhan undi, sekali gus menewaskan pencabar tunggalnya, Leighton Manjah daripada Parti Bansa Dayak Sarawak (PBDS).
+
+Kemenangan itu menjadikan beliau sekali lagi diberi mandat menjadi wakil rakyat tempatan di kawasan Baleh untuk penggal yang kedua.
+
+Untuk rekod, Kudi telah meraih kemenangan sulung pada PRU DUN Sarawak pada 2021 dengan majoriti 1,909 undi.
+
+Pada pilihan raya 2021, Nicholas memperoleh 3,541 undi, menewaskan Koh Kumbong daripada Parti Sarawak Bersatu (PSB) yang mendapat 1,632 undi, Kenneth Usang George Lagong daripada DAP dengan 470 undi, serta Irwan Iskandar Sukarno Abdullah daripada Parti Bumi Kenyalang (PBK) yang memperoleh 82 undi.
+
+Kudi juga merupakan anak saudara kepada mendiang Tan Sri Datuk Amar Dr James Jemut Masing, yang mewakili Baleh selama lapan penggal berturut-turut sebelum meninggal dunia pada Oktober 2021.
+
+Kemenangannya itu turut menjadi bukti bahawa kedudukan GPS di kawasan Baleh masih kukuh dan berakar.
+
+> 原文出處：[Nicholas Kudi pertahan kerusi DUN Baleh bagi penggal kedua](https://www.tvsarawak.my/2026/12/12/nicholas-kudi-pertahan-kerusi-dun-baleh-bagi-penggal-kedua/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -244,7 +278,7 @@
 
 *2026-12-12 13:31｜更新：2026-12-12 13:32*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FUnknown-42.jpg&q=75)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Unknown-42.jpg?w=800&ssl=1&quality=75)
 
 BELAGA, 12 Dis: Keputusan rasmi bagi kerusi Dewan Undangan Negeri (DUN) Belaga pada Pilihan Raya Umum (PRU) DUN Sarawak Ke-13 ditangguhkan esok, Ahad (13 Disember), berikutan sebuah daripada keseluruhan 49 peti undi masih belum tiba di Pusat Penjumlahan Rasmi Undi (PPRU).
 
@@ -262,28 +296,4 @@ Penangguhan tersebut dibuat selaras dengan Peraturan 25A(3), Peraturan-Peraturan
 
 Kerusi berkenaan menyaksikan pertandingan dua penjuru antara calon Gabungan Parti Sarawak (GPS), Datuk Liwan Lagang dan calon Parti Bansa Dayak Sarawak (PBDS), Richard Saging. -TVS
 
-> 原文出處：[Keputusan Belaga ditangguh esok susulan satu peti undi belum tiba](https://www.tvsarawak.my/2026/12/12/keputusan-belaga-ditangguh-esok-susulan-satu-peti-undi-belum-tiba/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-### Nicholas Kudi pertahan kerusi DUN Baleh bagi penggal kedua
-
-*2026-12-12 13:59*
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-39.png&q=75)
-
-KAPIT, 12 Dis: Calon Gabungan Parti Sarawak (GPS) bagi kerusi Dewan Undangan Negeri (DUN) Baleh, Nicholas Kudi Jantai berjaya mengekalkan kemenangannya di kerusi itu dengan majoriti 4,217 undi pada Pilihan Raya Umum (PRU) DUN Sarawak ke-13.
-
-Kudi meraih 5,410 undi, iaitu bersamaan dengan 81.9 peratus daripada keseluruhan undi, sekali gus menewaskan pencabar tunggalnya, Leighton Manjah daripada Parti Bansa Dayak Sarawak (PBDS).
-
-Kemenangan itu menjadikan beliau sekali lagi diberi mandat menjadi wakil rakyat tempatan di kawasan Baleh untuk penggal yang kedua.
-
-Untuk rekod, Kudi telah meraih kemenangan sulung pada PRU DUN Sarawak pada 2021 dengan majoriti 1,909 undi.
-
-Pada pilihan raya 2021, Nicholas memperoleh 3,541 undi, menewaskan Koh Kumbong daripada Parti Sarawak Bersatu (PSB) yang mendapat 1,632 undi, Kenneth Usang George Lagong daripada DAP dengan 470 undi, serta Irwan Iskandar Sukarno Abdullah daripada Parti Bumi Kenyalang (PBK) yang memperoleh 82 undi.
-
-Kudi juga merupakan anak saudara kepada mendiang Tan Sri Datuk Amar Dr James Jemut Masing, yang mewakili Baleh selama lapan penggal berturut-turut sebelum meninggal dunia pada Oktober 2021.
-
-Kemenangannya itu turut menjadi bukti bahawa kedudukan GPS di kawasan Baleh masih kukuh dan berakar.
-
-> 原文出處：[Nicholas Kudi pertahan kerusi DUN Baleh bagi penggal kedua](https://www.tvsarawak.my/2026/12/12/nicholas-kudi-pertahan-kerusi-dun-baleh-bagi-penggal-kedua/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[Keputusan Belaga ditangguh esok susulan satu peti undi belum tiba](https://www.tvsarawak.my/2026/12/12/keputusan-belaga-ditangguh-esok-susulan-satu-peti-undi-belum-tiba/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準

@@ -1,10 +1,36 @@
+### https://youtu.be/P8kYh0erJi4?si=UW0noU7_0C1iwMmz
+
+*2026-12-13 08:43｜Cofacts 真的假的（社群查核資料）*
+
+https://youtu.be/P8kYh0erJi4?si=UW0noU7_0C1iwMmz
+
+> 原文出處：[https://youtu.be/P8kYh0erJi4?si=UW0noU7_0C1iwMmz](https://cofacts.tw/article/3iytakiypeds2)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 政府在辦婦女在就業，上一天經絡課9-6點，可以領一萬元
+
+*2026-12-13 08:42｜Cofacts 真的假的（社群查核資料）*
+
+政府在辦婦女在就業，上一天經絡課9-6點，可以領一萬元
+
+地點：台北市忠孝東路四段53號6樓
+
+徠康養生會館
+
+條件要沒勞/勞健保沒工作者是給婦女在就業條款用
+
+> 原文出處：[政府在辦婦女在就業，上一天經絡課9-6點，可以領一萬元](https://cofacts.tw/article/1c5t6r0qt9eho)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### https://line.me/ti/g2/-3iXUi-Zv29BWK-olg15BrMXurpApBQI8r3K5Q?utm_source=invitati…
 
 *2026-12-13 08:21｜Cofacts 真的假的（社群查核資料）*
 
 https://line.me/ti/g2/-3iXUi-Zv29BWK-olg15BrMXurpApBQI8r3K5Q?utm_source=invitation&utm_medium=link_copy&utm_campaign=default
 
-> 原文出處：[https://line.me/ti/g2/-3iXUi-Zv29BWK-olg15BrMXurpApBQI8r3K5Q?utm_source=invitati…](https://cofacts.tw/article/33h96p6a8nn4s)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+> 原文出處：[https://line.me/ti/g2/-3iXUi-Zv29BWK-olg15BrMXurpApBQI8r3K5Q?utm_source=invitati…](https://cofacts.tw/article/33h96p6a8nn4s)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -18,7 +44,7 @@ https://line.me/ti/g2/-3iXUi-Zv29BWK-olg15BrMXurpApBQI8r3K5Q?utm_source=invitati
 
 所以冬天騎車戴手套，電話怎麼滑都接不起來，手套不導電，電根本吸不過去。下雨天螢幕自己亂點，也是同一個原因，每一滴水，對手機來說都像一根手指。所以螢幕從來沒感覺到你的手指，它只是發現，有一點電不見了。
 
-> 原文出處：[你知道為什麼手指輕輕一滑，螢幕就有反應；拿原子筆用力按，它卻完全不理你嗎？因為螢幕根本不在乎你多用力，它真正在量的，是你身上的電。](https://cofacts.tw/article/uDl0bqIBEY7yIwhpW531)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+> 原文出處：[你知道為什麼手指輕輕一滑，螢幕就有反應；拿原子筆用力按，它卻完全不理你嗎？因為螢幕根本不在乎你多用力，它真正在量的，是你身上的電。](https://cofacts.tw/article/uDl0bqIBEY7yIwhpW531)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -96,7 +122,7 @@ TVBS
 
 EBC 東森新聞
 
-> 原文出處：[國內](https://cofacts.tw/article/2g6rp2dboagtx)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+> 原文出處：[國內](https://cofacts.tw/article/2g6rp2dboagtx)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -106,7 +132,7 @@ EBC 東森新聞
 
 哈囉明志！我是Boba，你的LINE小幫手耶。我可以幫你查資料比價格、設提醒（像「明天早上九點提醒我繳費」）、看照片幫你讀內容或修圖畫貼圖，也能幫你規劃行程、找餐廳。也可以把我加進家人朋友的LINE群組，我在群裡一樣能幫大家喬事情、查資料喔。先傳個訊息或按下面的選單試試看吧！
 
-> 原文出處：[哈囉明志！我是Boba，你的LINE小幫手耶。我可以幫你查資料比價格、設提醒（像「明天早上九點提醒我繳費」）、看照片幫你讀內容或修圖畫貼圖，也能幫你規劃行程、找…](https://cofacts.tw/article/1i8b4a3obq3iz)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+> 原文出處：[哈囉明志！我是Boba，你的LINE小幫手耶。我可以幫你查資料比價格、設提醒（像「明天早上九點提醒我繳費」）、看照片幫你讀內容或修圖畫貼圖，也能幫你規劃行程、找…](https://cofacts.tw/article/1i8b4a3obq3iz)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -116,7 +142,7 @@ EBC 東森新聞
 
 https://myship.7-11.com.tw/general/detail/GM2608204962824
 
-> 原文出處：[https://myship.7-11.com.tw/general/detail/GM2608204962824](https://cofacts.tw/article/308barjllc0jt)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+> 原文出處：[https://myship.7-11.com.tw/general/detail/GM2608204962824](https://cofacts.tw/article/308barjllc0jt)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -126,7 +152,7 @@ https://myship.7-11.com.tw/general/detail/GM2608204962824
 
 https://www.chinatimes.com/realtimenews/20261125004839-260407
 
-> 原文出處：[https://www.chinatimes.com/realtimenews/20261125004839-260407](https://cofacts.tw/article/1yvnme943qo5y)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+> 原文出處：[https://www.chinatimes.com/realtimenews/20261125004839-260407](https://cofacts.tw/article/1yvnme943qo5y)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -144,7 +170,7 @@ https://www.chinatimes.com/realtimenews/20261125004839-260407
 
 狀態：扣款未成功，尚待付款
 
-> 原文出處：[【Apple 通知中心】安全通告：Apple ID 發現一筆尚待核實的可疑帳款](https://cofacts.tw/article/20hvetm3qhz6x)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+> 原文出處：[【Apple 通知中心】安全通告：Apple ID 發現一筆尚待核實的可疑帳款](https://cofacts.tw/article/20hvetm3qhz6x)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -154,7 +180,7 @@ https://www.chinatimes.com/realtimenews/20261125004839-260407
 
 https://www.facebook.com/share/v/1MrtP2KfXv/
 
-> 原文出處：[https://www.facebook.com/share/v/1MrtP2KfXv/](https://cofacts.tw/article/393o3fxr1rycf)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+> 原文出處：[https://www.facebook.com/share/v/1MrtP2KfXv/](https://cofacts.tw/article/393o3fxr1rycf)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -164,7 +190,7 @@ https://www.facebook.com/share/v/1MrtP2KfXv/
 
 https://news.cnyes.com/news/id/6691708
 
-> 原文出處：[https://news.cnyes.com/news/id/6691708](https://cofacts.tw/article/23h3an8uap28z)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+> 原文出處：[https://news.cnyes.com/news/id/6691708](https://cofacts.tw/article/23h3an8uap28z)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -182,7 +208,7 @@ https://news.cnyes.com/news/id/6691708
 
 其實這表示 中國對 NV Rack 算力的需求 還是非常大 。
 
-> 原文出處：[有錢能使鬼推磨，這個禮拜跟對岸的某雲端大公司的小兄弟吃飯。](https://cofacts.tw/article/211zpepbty0v)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+> 原文出處：[有錢能使鬼推磨，這個禮拜跟對岸的某雲端大公司的小兄弟吃飯。](https://cofacts.tw/article/211zpepbty0v)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -192,7 +218,7 @@ https://news.cnyes.com/news/id/6691708
 
 https://www.facebook.com/share/r/1GDvhGoLaW/?mibextid=wwXIfr
 
-> 原文出處：[https://www.facebook.com/share/r/1GDvhGoLaW/?mibextid=wwXIfr](https://cofacts.tw/article/37njela07675y)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+> 原文出處：[https://www.facebook.com/share/r/1GDvhGoLaW/?mibextid=wwXIfr](https://cofacts.tw/article/37njela07675y)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -202,7 +228,7 @@ https://www.facebook.com/share/r/1GDvhGoLaW/?mibextid=wwXIfr
 
 https://news.tvbs.com.tw/life/4064261?utm_source=facebook&utm_medium=fbarticlecomments&fbclid=IwZnRzaAWLDy9leHRuA2FlbQIxMQBwZG9mBWZkaWQWUUCAlN7UPRvZP-8o6h0WWh4G77UNynNydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR_tYR1alGXuiOdhhqPiTdusMLRCKpuy0PZLl0Tu6-NQCwGERhP-7Xn35f_hTQ_aem_43H2K2nWQuL_t0ZXHMuSww
 
-> 原文出處：[https://news.tvbs.com.tw/life/4064261?utm_source=facebook&utm_medium=fbarticleco…](https://cofacts.tw/article/ngwg0l0u989f)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+> 原文出處：[https://news.tvbs.com.tw/life/4064261?utm_source=facebook&utm_medium=fbarticleco…](https://cofacts.tw/article/ngwg0l0u989f)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -212,7 +238,7 @@ https://news.tvbs.com.tw/life/4064261?utm_source=facebook&utm_medium=fbarticleco
 
 https://youtube.com/shorts/tJtaCznjIZo?si=-jXVpuPtfskWS75E
 
-> 原文出處：[https://youtube.com/shorts/tJtaCznjIZo?si=-jXVpuPtfskWS75E](https://cofacts.tw/article/1ogy19gnmqgtv)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+> 原文出處：[https://youtube.com/shorts/tJtaCznjIZo?si=-jXVpuPtfskWS75E](https://cofacts.tw/article/1ogy19gnmqgtv)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -222,7 +248,7 @@ https://youtube.com/shorts/tJtaCznjIZo?si=-jXVpuPtfskWS75E
 
 https://www.youtube.com/shorts/fAb6fCDunDQ?si=1GkFNhhijD8mBSDJ
 
-> 原文出處：[https://www.youtube.com/shorts/fAb6fCDunDQ?si=1GkFNhhijD8mBSDJ](https://cofacts.tw/article/2q6mlda7j60r9)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+> 原文出處：[https://www.youtube.com/shorts/fAb6fCDunDQ?si=1GkFNhhijD8mBSDJ](https://cofacts.tw/article/2q6mlda7j60r9)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -232,7 +258,7 @@ https://www.youtube.com/shorts/fAb6fCDunDQ?si=1GkFNhhijD8mBSDJ
 
 https://www.facebook.com/share/r/19VyNLAXUf/
 
-> 原文出處：[https://www.facebook.com/share/r/19VyNLAXUf/](https://cofacts.tw/article/2ukmioxpcckpg)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+> 原文出處：[https://www.facebook.com/share/r/19VyNLAXUf/](https://cofacts.tw/article/2ukmioxpcckpg)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -278,7 +304,7 @@ https://www.facebook.com/share/r/19VyNLAXUf/
 
 \#Bloom小編
 
-> 原文出處：[這幾天在讀《左膠是如何煉成的》，看完之後我認真覺得，原名實在太客氣了，應該直接改名叫：《左膠煉金術：如何靠製造「霸權」與「歧視」實現充分就業》！](https://cofacts.tw/article/v54pixrqzz92)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+> 原文出處：[這幾天在讀《左膠是如何煉成的》，看完之後我認真覺得，原名實在太客氣了，應該直接改名叫：《左膠煉金術：如何靠製造「霸權」與「歧視」實現充分就業》！](https://cofacts.tw/article/v54pixrqzz92)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -288,7 +314,7 @@ https://www.facebook.com/share/r/19VyNLAXUf/
 
 https://www.facebook.com/share/r/1CipZJ8Nog/
 
-> 原文出處：[https://www.facebook.com/share/r/1CipZJ8Nog/](https://cofacts.tw/article/3fi9vw565wq5s)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+> 原文出處：[https://www.facebook.com/share/r/1CipZJ8Nog/](https://cofacts.tw/article/3fi9vw565wq5s)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -320,7 +346,7 @@ https://www.facebook.com/share/r/1CipZJ8Nog/
 
 我跟留台灣，國外客戶還是拿大陸印度全世界的價格來跟我比價，我說台灣價值高…..服務好….，客戶輕輕的回我一句……我要價格好（價值與服務能買到競爭力？ 這不是本來就應該的嗎？） 昨天又被客人洗臉，哈！ 台灣價值….？
 
-> 原文出處：[現在的政府在教我們](https://cofacts.tw/article/xvuxxpji6lh4)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+> 原文出處：[現在的政府在教我們](https://cofacts.tw/article/xvuxxpji6lh4)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -366,7 +392,7 @@ https://www.facebook.com/share/r/1CipZJ8Nog/
 
 接收驗證碼。
 
-> 原文出處：[· 新聞網](https://cofacts.tw/article/Pzm1baIBEY7yIwhpOJzs)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+> 原文出處：[· 新聞網](https://cofacts.tw/article/Pzm1baIBEY7yIwhpOJzs)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -390,7 +416,7 @@ AI「駭客末日」恐幾周內
 
 圖:shutterstock/達志)
 
-> 原文出處：[中時](https://cofacts.tw/article/Pjm1baIBEY7yIwhpNZy7)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+> 原文出處：[中時](https://cofacts.tw/article/Pjm1baIBEY7yIwhpNZy7)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -400,7 +426,7 @@ AI「駭客末日」恐幾周內
 
 https://www.facebook.com/share/r/1ChZEFfAJa/
 
-> 原文出處：[https://www.facebook.com/share/r/1ChZEFfAJa/](https://cofacts.tw/article/2gc3d6e6hz9bv)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+> 原文出處：[https://www.facebook.com/share/r/1ChZEFfAJa/](https://cofacts.tw/article/2gc3d6e6hz9bv)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -426,7 +452,7 @@ https://www.facebook.com/share/r/1ChZEFfAJa/
 
 • 避開同時大量吃補氣藥材：白蘿蔔與人參等補氣食材同食可能互相影響作用，若有在吃相關草本補品，建議錯開時間食用。
 
-> 原文出處：[純素食者在入冬寒季吃白蘿蔔很有幫助，特別適合搭配冬季常見的麻油、薑母、菇類或湯圓、年糕等澱粉料理，能助消化、解膩降燥並補充膳食纖維與維生素C。](https://cofacts.tw/article/2kg3byefo3gr0)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+> 原文出處：[純素食者在入冬寒季吃白蘿蔔很有幫助，特別適合搭配冬季常見的麻油、薑母、菇類或湯圓、年糕等澱粉料理，能助消化、解膩降燥並補充膳食纖維與維生素C。](https://cofacts.tw/article/2kg3byefo3gr0)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -436,7 +462,7 @@ https://www.facebook.com/share/r/1ChZEFfAJa/
 
 https://www.facebook.com/share/r/1FqjRbiYoV/?mibextid=wwXIfr
 
-> 原文出處：[https://www.facebook.com/share/r/1FqjRbiYoV/?mibextid=wwXIfr](https://cofacts.tw/article/3jroq5clh5z8a)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+> 原文出處：[https://www.facebook.com/share/r/1FqjRbiYoV/?mibextid=wwXIfr](https://cofacts.tw/article/3jroq5clh5z8a)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -446,7 +472,7 @@ https://www.facebook.com/share/r/1FqjRbiYoV/?mibextid=wwXIfr
 
 https://youtube.com/shorts/9SAB4uvXQdw?si=IZY8ru1-J4aIi8sA
 
-> 原文出處：[https://youtube.com/shorts/9SAB4uvXQdw?si=IZY8ru1-J4aIi8sA](https://cofacts.tw/article/8jmmsmw15bxr)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+> 原文出處：[https://youtube.com/shorts/9SAB4uvXQdw?si=IZY8ru1-J4aIi8sA](https://cofacts.tw/article/8jmmsmw15bxr)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -456,7 +482,7 @@ https://youtube.com/shorts/9SAB4uvXQdw?si=IZY8ru1-J4aIi8sA
 
 https://youtu.be/sALlDxlvcHU?si=Q7LdFzEjzaKxOMvi
 
-> 原文出處：[https://youtu.be/sALlDxlvcHU?si=Q7LdFzEjzaKxOMvi](https://cofacts.tw/article/3vyhmect8t9wb)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+> 原文出處：[https://youtu.be/sALlDxlvcHU?si=Q7LdFzEjzaKxOMvi](https://cofacts.tw/article/3vyhmect8t9wb)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -466,7 +492,7 @@ https://youtu.be/sALlDxlvcHU?si=Q7LdFzEjzaKxOMvi
 
 https://coupouwa.shop/aKQmbG?fbclid=IwdGRzaAWJ0TxleHRuA2FlbQEwAHBkb2YBYWRpZAGrOQUumcmVc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfc4aV1bdFRxuJ4yNPb1gFXevE4D_YiPYs974ZVV0vZJd7X8nN78tzhiG9nNs_aem_glzakW_uBdpS54rbqXkHrg&utm_medium=paid&utm_source=fb&utm_id=120252509470010373&utm_content=120252509471170373&utm_term=120252509470250373&utm_campaign=120252509470010373
 
-> 原文出處：[https://coupouwa.shop/aKQmbG?fbclid=IwdGRzaAWJ0TxleHRuA2FlbQEwAHBkb2YBYWRpZAGrOQ…](https://cofacts.tw/article/126aoedjzllux)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+> 原文出處：[https://coupouwa.shop/aKQmbG?fbclid=IwdGRzaAWJ0TxleHRuA2FlbQEwAHBkb2YBYWRpZAGrOQ…](https://cofacts.tw/article/126aoedjzllux)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -476,7 +502,7 @@ https://coupouwa.shop/aKQmbG?fbclid=IwdGRzaAWJ0TxleHRuA2FlbQEwAHBkb2YBYWRpZAGrOQ
 
 是呢，家裡養花主要也是因為媽媽喜歡啦，在我心裡媽媽能夠開心就是最好的事情(joy Cony)小時候爸爸媽媽感情破裂，然後我是跟著媽媽一起生活，基本是媽媽一個人把我拉扯長大，所以對我來說，沒什麼比讓媽媽開心更重要，你說是不是這樣呀(scream)
 
-> 原文出處：[是呢，家裡養花主要也是因為媽媽喜歡啦，在我心裡媽媽能夠開心就是最好的事情(joy Cony)小時候爸爸媽媽感情破裂，然後我是跟著媽媽一起生活，基本是媽媽一個人把…](https://cofacts.tw/article/3dnvkgkya9ecy)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+> 原文出處：[是呢，家裡養花主要也是因為媽媽喜歡啦，在我心裡媽媽能夠開心就是最好的事情(joy Cony)小時候爸爸媽媽感情破裂，然後我是跟著媽媽一起生活，基本是媽媽一個人把…](https://cofacts.tw/article/3dnvkgkya9ecy)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -486,7 +512,7 @@ https://coupouwa.shop/aKQmbG?fbclid=IwdGRzaAWJ0TxleHRuA2FlbQEwAHBkb2YBYWRpZAGrOQ
 
 生活里藏著許多沒被我們發現的美好，需要我們用心去看哦(wink Jessica)希望我們在往後的日子裡都是遇見對的人，做對的事哦(scream)媽媽最近打算跟朋友們出去旅遊，我先去幫媽媽一起規劃一下，稍後跟你道晚安哦(pleading)
 
-> 原文出處：[生活里藏著許多沒被我們發現的美好，需要我們用心去看哦(wink Jessica)希望我們在往後的日子裡都是遇見對的人，做對的事哦(scream)媽媽最近打算跟朋…](https://cofacts.tw/article/20ztrihfxbxws)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+> 原文出處：[生活里藏著許多沒被我們發現的美好，需要我們用心去看哦(wink Jessica)希望我們在往後的日子裡都是遇見對的人，做對的事哦(scream)媽媽最近打算跟朋…](https://cofacts.tw/article/20ztrihfxbxws)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -496,7 +522,7 @@ https://coupouwa.shop/aKQmbG?fbclid=IwdGRzaAWJ0TxleHRuA2FlbQEwAHBkb2YBYWRpZAGrOQ
 
 是的喔，我們都要珍惜身邊的人，時光真的很短暫，所以我們要把握當下，用更多的陪伴去對待最親近的人(red heart)我認為這是最實在的事情哦，你認同嗎
 
-> 原文出處：[是的喔，我們都要珍惜身邊的人，時光真的很短暫，所以我們要把握當下，用更多的陪伴去對待最親近的人(red heart)我認為這是最實在的事情哦，你認同嗎](https://cofacts.tw/article/3nv0nzsk4x136)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+> 原文出處：[是的喔，我們都要珍惜身邊的人，時光真的很短暫，所以我們要把握當下，用更多的陪伴去對待最親近的人(red heart)我認為這是最實在的事情哦，你認同嗎](https://cofacts.tw/article/3nv0nzsk4x136)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -544,7 +570,7 @@ https://coupouwa.shop/aKQmbG?fbclid=IwdGRzaAWJ0TxleHRuA2FlbQEwAHBkb2YBYWRpZAGrOQ
 
 Δί
 
-> 原文出處：[10:23](https://cofacts.tw/article/PTk-baIBEY7yIwhpiZvK)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+> 原文出處：[10:23](https://cofacts.tw/article/PTk-baIBEY7yIwhpiZvK)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -556,7 +582,7 @@ https://coupouwa.shop/aKQmbG?fbclid=IwdGRzaAWJ0TxleHRuA2FlbQEwAHBkb2YBYWRpZAGrOQ
 
 在2026年九合一選舉前夕，鄭麗文接受了《鏡週刊》與鏡電視的專訪。由於鏡傳媒體系常被在野陣營視為立場偏綠，且鄭麗文在專訪中提及「國民黨不能靠別人、自立自強很重要」、「選後檢討與友黨合作模式」，甚至脫口說出「跟新潮流、民進黨比較熟」，引發藍白陣營內部對她破壞「藍白合」以及向綠營媒體遞橄欖枝的強烈不滿。
 
-> 原文出處：[換侯，柯正侯副，是奪權的工具](https://cofacts.tw/article/2ssylixalvpkr)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+> 原文出處：[換侯，柯正侯副，是奪權的工具](https://cofacts.tw/article/2ssylixalvpkr)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -576,7 +602,7 @@ https://coupouwa.shop/aKQmbG?fbclid=IwdGRzaAWJ0TxleHRuA2FlbQEwAHBkb2YBYWRpZAGrOQ
 
 你來解釋一下？
 
-> 原文出處：[解釋一下啊？！](https://cofacts.tw/article/1g3va3ru9bik5)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+> 原文出處：[解釋一下啊？！](https://cofacts.tw/article/1g3va3ru9bik5)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -586,7 +612,7 @@ https://coupouwa.shop/aKQmbG?fbclid=IwdGRzaAWJ0TxleHRuA2FlbQEwAHBkb2YBYWRpZAGrOQ
 
 支持鄭麗文的名嘴都去參加立委補選，但不要搶著選金門，如鄭麗文的選戰策略是對的，那麼這些名嘴都會選上，不要等著不分區，讓我們用實戰應證一下，支持鄭麗文的名嘴敢嗎？
 
-> 原文出處：[支持鄭麗文的名嘴都去參加立委補選，但不要搶著選金門，如鄭麗文的選戰策略是對的，那麼這些名嘴都會選上，不要等著不分區，讓我們用實戰應證一下，支持鄭麗文的名嘴敢嗎？](https://cofacts.tw/article/322iujcgs1clz)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+> 原文出處：[支持鄭麗文的名嘴都去參加立委補選，但不要搶著選金門，如鄭麗文的選戰策略是對的，那麼這些名嘴都會選上，不要等著不分區，讓我們用實戰應證一下，支持鄭麗文的名嘴敢嗎？](https://cofacts.tw/article/322iujcgs1clz)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -596,7 +622,7 @@ https://coupouwa.shop/aKQmbG?fbclid=IwdGRzaAWJ0TxleHRuA2FlbQEwAHBkb2YBYWRpZAGrOQ
 
 https://youtube.com/shorts/GH_GGKFgl0Y?si=rI8luON3ffuHnaCa
 
-> 原文出處：[https://youtube.com/shorts/GH_GGKFgl0Y?si=rI8luON3ffuHnaCa](https://cofacts.tw/article/pwrxy68fh56y)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+> 原文出處：[https://youtube.com/shorts/GH_GGKFgl0Y?si=rI8luON3ffuHnaCa](https://cofacts.tw/article/pwrxy68fh56y)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -606,7 +632,7 @@ https://youtube.com/shorts/GH_GGKFgl0Y?si=rI8luON3ffuHnaCa
 
 https://youtube.com/shorts/6mjGdUneWzg?si=Xq0JqPA6XSTAhsXQ
 
-> 原文出處：[https://youtube.com/shorts/6mjGdUneWzg?si=Xq0JqPA6XSTAhsXQ](https://cofacts.tw/article/349ey7bbz7zed)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+> 原文出處：[https://youtube.com/shorts/6mjGdUneWzg?si=Xq0JqPA6XSTAhsXQ](https://cofacts.tw/article/349ey7bbz7zed)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -634,7 +660,7 @@ https://youtube.com/shorts/6mjGdUneWzg?si=Xq0JqPA6XSTAhsXQ
 
 我也不用考慮對方
 
-> 原文出處：[被有組織犯罪集團纏繞（背後由官方指使）](https://cofacts.tw/article/3s677423c345j)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+> 原文出處：[被有組織犯罪集團纏繞（背後由官方指使）](https://cofacts.tw/article/3s677423c345j)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -654,7 +680,7 @@ https://youtube.com/shorts/6mjGdUneWzg?si=Xq0JqPA6XSTAhsXQ
 
 落土時，八字命，人算不如天算，整個西康省建置，算挺可憐的，才建省16年又9個月，就蒙主寵召，年紀輕輕就早夭，不得見天日啊！西康省怎麼命運多舛？西康省怎麼戰亂紛爭不斷？民國3年，川藏地區迎來「川邊特別區」名號，西康建省八字才剛有一撇而已，沒過多久，就陸續迎來了三次戰爭，既然是戰爭，必然死傷枕藉，場面悲慘，痛不欲生，分別是：民國6年、民國9年-11年、民國19年-21年。以中國人的立場，家醜不可外揚，認定是自家的事，把它命名為「康藏糾紛」，也稱為「康藏戰爭」、「青藏戰爭」或「青康藏戰事」，把它淡化為中華民國之內戰，但國際社會上則稱之為「中藏戰爭」，認為是國與國戰爭。西藏是攻擊方，攻擊對象是川邊特別區，連帶地也波及了青海省。當年，西藏政教合一領袖第十三世達賴喇嘛，所領導的噶廈政府，野心勃勃地，想統治整個藏區，即所謂的大藏區，除了本身衛藏藏區外，還包括康巴藏區和安多藏區，康巴藏區以川邊特別區為主，安多藏區則以青海省為主，於是第十三世達賴喇嘛，趁著中原大戰亂的時刻，中華民國幾近崩潰的邊緣，根本自顧不暇，自身難保之當下，中原這些戰亂包括：二次革命、護國戰爭、護法運動、軍閥派系戰爭、國民革命軍北伐、國共內戰、中原大戰，以及日本全面侵華前奏的九一八事變、一二八事變等等（族繁不及備載），十三世達賴喇嘛指揮噶廈政府軍隊，對中華民國發動了三次邊境攻擊戰爭。這三場戰爭，以第十三世達賴喇嘛的想法來看，他自認為自己是西藏獨立國家的領袖，他有責任收復失地，恢復昔日吐蕃帝國的霸業，保障藏民生活安居樂業呢！很遺憾的，也很悲哀的，人的立場不同，想法也不同，做法自然也不同！命裡無時莫強求，很多事情強求不來的，一切都是命啊！（115年12月12日完稿）
 
-> 原文出處：[阿壩甘孜川西情：（九一）噶廈政府拼獨立](https://cofacts.tw/article/2sehjqnz3850w)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+> 原文出處：[阿壩甘孜川西情：（九一）噶廈政府拼獨立](https://cofacts.tw/article/2sehjqnz3850w)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -664,7 +690,7 @@ https://youtube.com/shorts/6mjGdUneWzg?si=Xq0JqPA6XSTAhsXQ
 
 https://360originai.com/trial
 
-> 原文出處：[https://360originai.com/trial](https://cofacts.tw/article/2cy5tp7pxuss6)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+> 原文出處：[https://360originai.com/trial](https://cofacts.tw/article/2cy5tp7pxuss6)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -674,7 +700,7 @@ https://360originai.com/trial
 
 https://youtube.com/shorts/AuCtjM1IqFk?si=dwgR3Ph0v1OrdpWK
 
-> 原文出處：[https://youtube.com/shorts/AuCtjM1IqFk?si=dwgR3Ph0v1OrdpWK](https://cofacts.tw/article/2smrq4gx7afgd)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+> 原文出處：[https://youtube.com/shorts/AuCtjM1IqFk?si=dwgR3Ph0v1OrdpWK](https://cofacts.tw/article/2smrq4gx7afgd)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -716,7 +742,7 @@ Apple 支援中心客服LINE ID：@224amtnj
 
 複製連接打開瀏覽器可直接跳轉聯絡
 
-> 原文出處：[【Apple 支援團隊】](https://cofacts.tw/article/1ucuzaq9zbvay)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+> 原文出處：[【Apple 支援團隊】](https://cofacts.tw/article/1ucuzaq9zbvay)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -796,7 +822,7 @@ Objective
 
 健康管理師 蘇福:服務電話 28 0912325962
 
-> 原文出處：[頂尖學府實證|守護健康的科學力量](https://cofacts.tw/article/zjmubKIBEY7yIwhp-pka)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+> 原文出處：[頂尖學府實證|守護健康的科學力量](https://cofacts.tw/article/zjmubKIBEY7yIwhp-pka)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -818,7 +844,7 @@ Objective
 
 健康管理師 蘇福：服務電話☎️0912325962
 
-> 原文出處：[【頂尖學府實證｜守護健康的科學力量 🔬】](https://cofacts.tw/article/35sijuysk5xf5)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+> 原文出處：[【頂尖學府實證｜守護健康的科學力量 🔬】](https://cofacts.tw/article/35sijuysk5xf5)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -840,7 +866,7 @@ Objective
 
 健康管理師 蘇福：服務電話☎️0912325962
 
-> 原文出處：[【強強聯手｜國立臺灣大學產學合作實證 🏆】](https://cofacts.tw/article/3a20fowq4bxth)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+> 原文出處：[【強強聯手｜國立臺灣大學產學合作實證 🏆】](https://cofacts.tw/article/3a20fowq4bxth)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -850,7 +876,7 @@ Objective
 
 https://youtu.be/C52WfWvpYhA?is=8dLxzNQnTZUBxslB
 
-> 原文出處：[https://youtu.be/C52WfWvpYhA?is=8dLxzNQnTZUBxslB](https://cofacts.tw/article/1rtxfm2r5zfku)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+> 原文出處：[https://youtu.be/C52WfWvpYhA?is=8dLxzNQnTZUBxslB](https://cofacts.tw/article/1rtxfm2r5zfku)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -926,7 +952,7 @@ LINE
 
 三
 
-> 原文出處：[07:39 66](https://cofacts.tw/article/szmhbKIBEY7yIwhpS5ln)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+> 原文出處：[07:39 66](https://cofacts.tw/article/szmhbKIBEY7yIwhpS5ln)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -936,7 +962,7 @@ LINE
 
 https://youtu.be/9By6r5-yW1A?is=0HPVU97qwy0EFLN4
 
-> 原文出處：[https://youtu.be/9By6r5-yW1A?is=0HPVU97qwy0EFLN4](https://cofacts.tw/article/3vjnjz4l43jsx)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+> 原文出處：[https://youtu.be/9By6r5-yW1A?is=0HPVU97qwy0EFLN4](https://cofacts.tw/article/3vjnjz4l43jsx)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -948,7 +974,7 @@ https://youtu.be/9By6r5-yW1A?is=0HPVU97qwy0EFLN4
 
 https://line.me/ti/g2/cKFPtZd8F_ZXsr3rKHAkcI9yANNXwL32st7j3Q?utm_source=invitation&utm_medium=link_copy&utm_campaign=default
 
-> 原文出處：[您已受邀加入“愛心以善為本計劃☁️”。請訪問以下鏈接，加入該OpenChat。](https://cofacts.tw/article/1t5qa1c5rqfxf)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+> 原文出處：[您已受邀加入“愛心以善為本計劃☁️”。請訪問以下鏈接，加入該OpenChat。](https://cofacts.tw/article/1t5qa1c5rqfxf)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -958,62 +984,4 @@ https://line.me/ti/g2/cKFPtZd8F_ZXsr3rKHAkcI9yANNXwL32st7j3Q?utm_source=invitati
 
 https://www.facebook.com/share/v/1EUUiC7KKp/
 
-> 原文出處：[https://www.facebook.com/share/v/1EUUiC7KKp/](https://cofacts.tw/article/2ywjuj0oo28jf)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-### AI直播解密 免費雙書
-
-*2026-12-12 21:43｜Cofacts 真的假的（社群查核資料）*
-
-AI直播解密 免費雙書
-
-12/12 今日截止
-
-CBOB
-
-AI
-
-CBOB
-
-知識
-
-煉金術
-
-用你的專業、經驗
-
-擦亮你的品牌,
-
-提煉一輩子的財富!
-
-電子手冊
-
-24小時手搓
-
-AI員工手冊
-
-1 Caro
-
-一條網線,一部電腦15天淨收入150萬
-
-一條線,一支手機8天淨收入103萬
-
-10分鐘專案訊售,花100萬,立即腺100萬
-
-一堂課,一天收單80萬
-
-a109s.com
-
-疫情期間,社群聚售,再創7天逾43萬、78萬、101萬、133萬、211萬!
-
-沒有資金,没有品牌,没有業務,一樣網路批量收錢
-
-12/15-12/17 三天直播解密
-
-一邊領書,一邊看 Caro 拆解電子手冊核心方法
-
-立即行動
-
-① 送書活動今天截止
-
-> 原文出處：[AI直播解密 免費雙書](https://cofacts.tw/article/Kjk2bKIBEY7yIwhpT5mz)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+> 原文出處：[https://www.facebook.com/share/v/1EUUiC7KKp/](https://cofacts.tw/article/2ywjuj0oo28jf)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準

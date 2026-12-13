@@ -2,6 +2,8 @@
 
 *2026-12-11*
 
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-41.jpg?w=1200&ssl=1&quality=75)
+
 据周五发布的新闻稿，此次会议由巴赫里亚大学伊斯兰堡校区人文与社会科学学院联合中国传媒大学共同未来研究院以及中国驻巴基斯坦大使馆共同举办。
 
 会议重点探讨中巴经济走廊2.0的新发展方向，包括科技创新、数字互联互通、创业、新兴技术、技能培训和青年赋权。
@@ -26,13 +28,31 @@
 
 发言嘉宾包括Muhammad Asim Khan Nyazee、Zarmina Baloch博士、Sidra Jalil、Junaid Ahmed、Kamran Khan以及巴赫里亚大学学生Laiba Farid。
 
-> 原文出處：[国际会议探讨中巴经济走廊2.0框架下青年机遇与数字化转型](https://chinese.app.com.pk/2026/12/11/35717/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-11-143953.png?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-10.51.13-AM-2048x1366-1.jpeg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Beijing-Shanghai-high.jpeg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/Flag_of_the_Peoples_Republic_of_China.svg_.png?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113717.png?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/asif-ali-zardari-1-1.webp?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113500.png?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Senate-Standing-Committee-on-Defence-Chairman-Mushahid-Hussain-Syed-768x432-1.jpg?w=1200&ssl=1&quality=75)
+
+> 原文出處：[国际会议探讨中巴经济走廊2.0框架下青年机遇与数字化转型](https://chinese.app.com.pk/2026/12/11/35717/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 技术部长与华为代表团探讨人工智能网络安全和数字基础设施领域的合作
 
 *2026-12-11*
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-11-143953.png?w=1200&ssl=1&quality=75)
 
 巴通社迪拜12月11日电 巴基斯坦技术和电信部长莎扎·法蒂玛·哈瓦贾(Shaza Fatima Khawaja)会见了由华为全球网络安全与隐私保护总裁王杰夫(Jeff Wang)率领的华为高级代表团，双方就人工智能(AI)、网络安全、数字基础设施、互联互通、创新和技能发展等领域的合作进行了探讨。
 
@@ -56,13 +76,31 @@
 
 双方探讨了与华为合作建立国家人工智能中心的可能性，旨在为初创企业、开发者、专业人士和学生提供价格合理的计算资源。双方还探讨了人工智能代币和本地人工智能基础设施投资的相关机遇。
 
-> 原文出處：[技术部长与华为代表团探讨人工智能网络安全和数字基础设施领域的合作](https://chinese.app.com.pk/2026/12/11/35714/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-41.jpg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-10.51.13-AM-2048x1366-1.jpeg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Beijing-Shanghai-high.jpeg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/Flag_of_the_Peoples_Republic_of_China.svg_.png?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113717.png?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/asif-ali-zardari-1-1.webp?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113500.png?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Senate-Standing-Committee-on-Defence-Chairman-Mushahid-Hussain-Syed-768x432-1.jpg?w=1200&ssl=1&quality=75)
+
+> 原文出處：[技术部长与华为代表团探讨人工智能网络安全和数字基础设施领域的合作](https://chinese.app.com.pk/2026/12/11/35714/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 总理向商界保证全力支持解决贸易壁垒
 
 *2026-12-11*
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-10.51.13-AM-2048x1366-1.jpeg?w=1200&ssl=1&quality=75)
 
 巴通社伊斯兰堡12月11日电巴基斯坦总理穆罕默德·夏巴兹·谢里夫周五向商界领袖保证，政府将全力支持他们应对贸易相关挑战，并指示有关部门在他们赴新加坡开展业务之前解决运输、认证和其他问题。
 
@@ -82,25 +120,43 @@
 
 技术部长与华为代表团探讨人工智能网络安全和数字基础设施领域的合作
 
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-41.jpg?w=1200&ssl=1&quality=75)
+
 国际会议探讨中巴经济走廊2.0框架下青年机遇与数字化转型
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-11-143953.png?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Beijing-Shanghai-high.jpeg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/Flag_of_the_Peoples_Republic_of_China.svg_.png?w=1200&ssl=1&quality=75)
 
 金砖国家论坛在厦门举行，聚焦合作与共同发展
 
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113717.png?w=1200&ssl=1&quality=75)
+
 巴基斯坦商务部长：巴基斯坦崛起为贸易枢纽和投资目的地
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/asif-ali-zardari-1-1.webp?w=1200&ssl=1&quality=75)
 
 总统在国际人权日重申巴基斯坦对人权的承诺
 
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113500.png?w=1200&ssl=1&quality=75)
+
 中国芯片设备行业蓄势待发，即将迎来强劲增长
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Senate-Standing-Committee-on-Defence-Chairman-Mushahid-Hussain-Syed-768x432-1.jpg?w=1200&ssl=1&quality=75)
 
 Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛起的关键
 
-> 原文出處：[总理向商界保证全力支持解决贸易壁垒](https://chinese.app.com.pk/2026/12/11/35711/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
+> 原文出處：[总理向商界保证全力支持解决贸易壁垒](https://chinese.app.com.pk/2026/12/11/35711/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 北京—上海高铁将再次提速，所有列车将采用时速350公里的“复兴号”动车组
 
 *2026-12-11*
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Beijing-Shanghai-high.jpeg?w=1200&ssl=1&quality=75)
 
 巴通社北京, : 中国国家铁路集团有限公司（China Railway）表示，中国将于12月28日起实施新的全国铁路列车运行图，届时，京沪高速铁路所有高铁列车将统一使用按照时速350公里标准运行的“复兴号”动车组。
 
@@ -120,13 +176,31 @@ Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛�
 
 此次运行图调整正值中国持续推进高速铁路技术创新之际。目前，中国正进一步朝着实现时速400公里高铁商业化运营的目标迈进。
 
-> 原文出處：[北京—上海高铁将再次提速，所有列车将采用时速350公里的“复兴号”动车组](https://chinese.app.com.pk/2026/12/11/35708/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-41.jpg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-11-143953.png?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-10.51.13-AM-2048x1366-1.jpeg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/Flag_of_the_Peoples_Republic_of_China.svg_.png?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113717.png?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/asif-ali-zardari-1-1.webp?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113500.png?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Senate-Standing-Committee-on-Defence-Chairman-Mushahid-Hussain-Syed-768x432-1.jpg?w=1200&ssl=1&quality=75)
+
+> 原文出處：[北京—上海高铁将再次提速，所有列车将采用时速350公里的“复兴号”动车组](https://chinese.app.com.pk/2026/12/11/35708/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 金砖国家论坛在厦门举行，聚焦合作与共同发展
 
 *2026-12-10*
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/Flag_of_the_Peoples_Republic_of_China.svg_.png?w=1200&ssl=1&quality=75)
 
 巴通社北京12月9日电 2026年金砖国家治理与文化交流研讨会于12月8日至9日在中国东南部福建省厦门市举行，与会者齐聚一堂，探讨金砖国家间的合作与发展。
 
@@ -142,13 +216,31 @@ Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛�
 
 他指出，金砖国家机制可以帮助各国共同应对人工智能、就业和青年发展等方面的挑战，并表示希望中国在即将担任轮值主席国期间能够提出更多富有启发性的想法。
 
-> 原文出處：[金砖国家论坛在厦门举行，聚焦合作与共同发展](https://chinese.app.com.pk/2026/12/10/35706/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-41.jpg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-11-143953.png?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-10.51.13-AM-2048x1366-1.jpeg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Beijing-Shanghai-high.jpeg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113717.png?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/asif-ali-zardari-1-1.webp?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113500.png?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Senate-Standing-Committee-on-Defence-Chairman-Mushahid-Hussain-Syed-768x432-1.jpg?w=1200&ssl=1&quality=75)
+
+> 原文出處：[金砖国家论坛在厦门举行，聚焦合作与共同发展](https://chinese.app.com.pk/2026/12/10/35706/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 巴基斯坦商务部长：巴基斯坦崛起为贸易枢纽和投资目的地
 
 *2026-12-10*
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113717.png?w=1200&ssl=1&quality=75)
 
 巴通社伦敦12月10日电 巴基斯坦联邦商务部长贾姆·卡迈勒·汗在巴基斯坦驻伦敦高级专员公署的商务厅与英国-巴基斯坦工商会（UKPCCI）举行了午餐会。
 
@@ -160,13 +252,31 @@ Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛�
 
 一些关注酒店业、培训技能和妇女经济赋权的商界人士也参加了会议。部长在开场白中感谢英国巴基斯坦工商会自1979年以来为促进英巴两国企业与两国政府之间的联系所做出的努力。他表示，巴基斯坦的地理位置、年轻且技术娴熟的劳动力以及正在进行的经济改革，使其成为英国企业拓展供应链、进军海湾地区、中亚和中国市场的天然合作伙伴。
 
-> 原文出處：[巴基斯坦商务部长：巴基斯坦崛起为贸易枢纽和投资目的地](https://chinese.app.com.pk/2026/12/10/35702/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-41.jpg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-11-143953.png?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-10.51.13-AM-2048x1366-1.jpeg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Beijing-Shanghai-high.jpeg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/Flag_of_the_Peoples_Republic_of_China.svg_.png?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/asif-ali-zardari-1-1.webp?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113500.png?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Senate-Standing-Committee-on-Defence-Chairman-Mushahid-Hussain-Syed-768x432-1.jpg?w=1200&ssl=1&quality=75)
+
+> 原文出處：[巴基斯坦商务部长：巴基斯坦崛起为贸易枢纽和投资目的地](https://chinese.app.com.pk/2026/12/10/35702/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 总统在国际人权日重申巴基斯坦对人权的承诺
 
 *2026-12-10*
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/asif-ali-zardari-1-1.webp?w=1200&ssl=1&quality=75)
 
 巴通社伊斯兰堡12月10日电 值此国际人权日之际，阿西夫·阿里·扎尔达里总统重申巴基斯坦致力于保护基本人权，确保所有公民无论信仰、种姓或信条，享有平等和正义。
 
@@ -182,13 +292,31 @@ Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛�
 
 他强调，任何权利受到侵犯的人都必须获得司法救济和公平对待。
 
-> 原文出處：[总统在国际人权日重申巴基斯坦对人权的承诺](https://chinese.app.com.pk/2026/12/10/35699/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-41.jpg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-11-143953.png?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-10.51.13-AM-2048x1366-1.jpeg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Beijing-Shanghai-high.jpeg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/Flag_of_the_Peoples_Republic_of_China.svg_.png?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113717.png?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113500.png?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Senate-Standing-Committee-on-Defence-Chairman-Mushahid-Hussain-Syed-768x432-1.jpg?w=1200&ssl=1&quality=75)
+
+> 原文出處：[总统在国际人权日重申巴基斯坦对人权的承诺](https://chinese.app.com.pk/2026/12/10/35699/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 中国芯片设备行业蓄势待发，即将迎来强劲增长
 
 *2026-12-10*
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113500.png?w=1200&ssl=1&quality=75)
 
 巴通社伊斯兰堡，12月10日电据野村证券评估，中国半导体设备行业正进入一个重要的增长周期。预计国内领先制造商2026年的新订单增长率将超过50%，且2027年的大部分产能已被预订。人工智能、存储芯片和先进半导体制造领域的投资不断增长，推动了市场需求。
 
@@ -218,4 +346,20 @@ HBM芯片产量的增长尤为重要，因为其复杂的制造工艺需要用�
 
 他表示，人工智能、数据中心、高性能计算和先进电子产品的快速发展，促使制造商投资于日益复杂的生产技术。
 
-> 原文出處：[中国芯片设备行业蓄势待发，即将迎来强劲增长](https://chinese.app.com.pk/2026/12/10/35695/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-41.jpg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-11-143953.png?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-10.51.13-AM-2048x1366-1.jpeg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Beijing-Shanghai-high.jpeg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/Flag_of_the_Peoples_Republic_of_China.svg_.png?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113717.png?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/asif-ali-zardari-1-1.webp?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Senate-Standing-Committee-on-Defence-Chairman-Mushahid-Hussain-Syed-768x432-1.jpg?w=1200&ssl=1&quality=75)
+
+> 原文出處：[中国芯片设备行业蓄势待发，即将迎来强劲增长](https://chinese.app.com.pk/2026/12/10/35695/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有｜自動轉載整理，如有出入以原文為準

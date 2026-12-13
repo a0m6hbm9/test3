@@ -4,7 +4,7 @@
 
 据吉尔吉斯斯坦国家边防局消息，吉乌国家边境标定工作仍在继续。 据该局数据，截至12月11日，吉方已安装19个界标，其中9个主界标和10个中间界标。 联合安装界标工作于2026年11月30日在贾拉拉巴德州阿拉-布卡区启动，依据吉乌政府间国家边界划定和标定委员会协议进行。 从塔什-阿雷克地区到基奇-阿杰克地区的界标安装由阿拉-布卡边防支队人员使用专用设备进行。尽管天气条件恶劣、气温较低，工作仍在...
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__BrEl5Vz.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__BrEl5Vz.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75)
 
 据吉尔吉斯斯坦国家边防局消息，吉乌国家边境标定工作仍在继续。
 
@@ -22,7 +22,7 @@
 
 卡瑟马利耶夫祝贺乌兹别克斯坦选手贾沃希尔·辛达罗夫夺得国际象棋世界冠军
 
-> 原文出處：[吉乌边境继续安装界标](https://cn.kabar.kg/news/92813750918375846325346/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有
+> 原文出處：[吉乌边境继续安装界标](https://cn.kabar.kg/news/92813750918375846325346/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -30,7 +30,7 @@
 
 *2026-12-12 15:20*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__Lf0zJUm.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__Lf0zJUm.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75)
 
 吉尔吉斯斯坦拟将“阿拉套度假区”纳入欧亚山地度假区联盟
 
@@ -52,7 +52,7 @@
 
 阿尔乔姆·诺维科夫：俄吉发展基金为“阿拉套度假区”集群内旅游设施提供融资
 
-> 原文出處：[吉尔吉斯斯坦拟将“阿拉套度假区”纳入欧亚山地度假区联盟](https://cn.kabar.kg/news/908127590872135095/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有
+> 原文出處：[吉尔吉斯斯坦拟将“阿拉套度假区”纳入欧亚山地度假区联盟](https://cn.kabar.kg/news/908127590872135095/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -60,7 +60,7 @@
 
 *2026-12-11 13:54*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__h3iJiBQ.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__h3iJiBQ.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75)
 
 据“玛纳斯”国家科学院院长纳齐拉·阿雷克孜向卡巴尔通讯社介绍，在“苏云丘库尔准”倡议框架内，该院提议为新生儿准备特别礼盒，并在产科医院发放。
 
@@ -74,7 +74,7 @@
 
 卡瑟马利耶夫祝贺乌兹别克斯坦选手贾沃希尔·辛达罗夫夺得国际象棋世界冠军
 
-> 原文出處：[吉尔吉斯斯坦提议为新生儿设立礼盒](https://cn.kabar.kg/news/901827498235/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有
+> 原文出處：[吉尔吉斯斯坦提议为新生儿设立礼盒](https://cn.kabar.kg/news/901827498235/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -82,7 +82,7 @@
 
 *2026-12-11 13:51*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__CCgan1O.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__CCgan1O.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75)
 
 总统队在“遗产”赛事中与“体育能手”队战平
 
@@ -100,7 +100,7 @@
 
 吉尔吉斯斯坦运动员在世界腰带摔跤锦标赛上斩获18枚奖牌
 
-> 原文出處：[总统队在“遗产”赛事中与“体育能手”队战平](https://cn.kabar.kg/news/98724098273509135/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有
+> 原文出處：[总统队在“遗产”赛事中与“体育能手”队战平](https://cn.kabar.kg/news/98724098273509135/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -108,7 +108,7 @@
 
 *2026-12-11 13:49*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__eqjoF25.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__eqjoF25.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75)
 
 据吉尔吉斯斯坦建设、建筑和住房公用事业部消息，12月10日，在对贾拉拉巴德州进行工作视察期间，建设、建筑和住房公用事业部副部长巴凯·图尔杜古洛夫与交通和通信部副部长达斯坦·乌苏巴库诺夫共同了解了中吉乌铁路项目施工进展情况。
 
@@ -124,7 +124,7 @@
 
 卡瑟马利耶夫祝贺乌兹别克斯坦选手贾沃希尔·辛达罗夫夺得国际象棋世界冠军
 
-> 原文出處：[中吉乌铁路项目工程质量接受检查](https://cn.kabar.kg/news/908724018923759/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有
+> 原文出處：[中吉乌铁路项目工程质量接受检查](https://cn.kabar.kg/news/908724018923759/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -132,7 +132,7 @@
 
 *2026-12-12 15:16*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__BtxCANa.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__BtxCANa.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75)
 
 （比什凯克，12月11日，卡巴尔通讯社） 据吉尔吉斯斯坦内阁消息，吉尔吉斯斯坦内阁总理阿德尔别克·卡瑟马利耶夫在莫斯科举行的独联体国家政府首脑理事会例行会议上表示，必须扩大独联体国家间贸易经济合作、发展工业协作并落实联合投资项目。
 
@@ -152,7 +152,7 @@
 
 据他数据，2025年访吉游客超过500万人次，直接投资额超过8700万美元。
 
-> 原文出處：[卡瑟马利耶夫主张在独联体框架内启动新工业项目](https://cn.kabar.kg/news/1749132578/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有
+> 原文出處：[卡瑟马利耶夫主张在独联体框架内启动新工业项目](https://cn.kabar.kg/news/1749132578/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -160,7 +160,7 @@
 
 *2026-12-11 14:37*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__mWWprqJ.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__mWWprqJ.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75)
 
 （比什凯克，12月11日，卡巴尔通讯社） 据俄罗斯国立赫尔岑师范大学新闻处消息，吉尔吉斯斯坦作家钦吉斯·艾特玛托夫中心在圣彼得堡俄罗斯国立赫尔岑师范大学揭幕。
 
@@ -176,7 +176,7 @@
 
 据悉，赫尔岑师范大学有41名吉尔吉斯斯坦籍学生就读。该校与吉尔吉斯斯坦7个组织合作，包括5所高等教育机构。此外，该校在比什凯克设有中亚代表处。
 
-> 原文出處：[圣彼得堡艾特玛托夫中心揭幕](https://cn.kabar.kg/news/908127498720395/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有
+> 原文出處：[圣彼得堡艾特玛托夫中心揭幕](https://cn.kabar.kg/news/908127498720395/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -184,7 +184,7 @@
 
 *2026-12-12 15:18*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__R5b96f2.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__R5b96f2.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75)
 
 卡瑟马利耶夫祝贺乌兹别克斯坦选手贾沃希尔·辛达罗夫夺得国际象棋世界冠军
 
@@ -196,7 +196,7 @@
 
 会议还审议了扩大独联体国家贸易经济和文化人文合作等问题。议程包括发展旅游业、为高科技行业生产前景材料、林业数字化以及加强创新和人文合作。
 
-> 原文出處：[卡瑟马利耶夫祝贺乌兹别克斯坦选手贾沃希尔·辛达罗夫夺得国际象棋世界冠军](https://cn.kabar.kg/news/29385703897406236/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有
+> 原文出處：[卡瑟马利耶夫祝贺乌兹别克斯坦选手贾沃希尔·辛达罗夫夺得国际象棋世界冠军](https://cn.kabar.kg/news/29385703897406236/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -204,7 +204,7 @@
 
 *2026-12-11 14:32*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__W3yAf5X.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__W3yAf5X.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75)
 
 （比什凯克，12月11日，卡巴尔通讯社） 据吉尔吉斯斯坦文化、信息和青年政策部消息，加帕尔·艾季耶夫吉尔吉斯国家造型艺术博物馆宣布举办“橱柜里的博物馆”在线展览竞赛，吉尔吉斯斯坦民众可借此讲述家中珍藏的独特物品。
 
@@ -220,7 +220,7 @@
 
 竞赛将持续至2027年1月底。获奖者将获得博物馆组织的讲座、大师班和游览活动通票。
 
-> 原文出處：[吉尔吉斯斯坦民众受邀参加“橱柜里的博物馆”竞赛展示传家宝](https://cn.kabar.kg/news/2980749803217593/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有
+> 原文出處：[吉尔吉斯斯坦民众受邀参加“橱柜里的博物馆”竞赛展示传家宝](https://cn.kabar.kg/news/2980749803217593/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -228,7 +228,7 @@
 
 *2026-12-11 13:44*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__beZ6YcR.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__beZ6YcR.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75)
 
 吉尔吉斯斯坦与葡萄牙外长讨论联合国安理会合作
 
@@ -248,7 +248,7 @@
 
 吉尔吉斯斯坦外长将赴瑞士出席欧安组织会议
 
-> 原文出處：[吉尔吉斯斯坦与葡萄牙外长讨论联合国安理会合作](https://cn.kabar.kg/news/908724092873583/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有
+> 原文出處：[吉尔吉斯斯坦与葡萄牙外长讨论联合国安理会合作](https://cn.kabar.kg/news/908724092873583/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -258,7 +258,7 @@
 
 吉尔吉斯斯坦水资源、农业和加工业部继续推进农产品储存、物流和加工基础设施发展。 据该部消息，2026年全国计划投用75个设施。截至目前，已投用51个设施，包括10个贸易物流中心、5个仓库和36家加工企业。其余24个设施计划于年底前投运。 需要指出的是，全国贸易物流基础设施数量也在增长。2025年全国有40个贸易物流中心，2026年已增至50个。此外，目前全国仓库总数为270个。 同时，已确定...
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__4jKVkyS.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__4jKVkyS.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75)
 
 吉尔吉斯斯坦2027年计划开设100家加工企业
 
@@ -272,7 +272,7 @@
 
 卡瑟马利耶夫祝贺乌兹别克斯坦选手贾沃希尔·辛达罗夫夺得国际象棋世界冠军
 
-> 原文出處：[吉尔吉斯斯坦2027年计划开设100家加工企业](https://cn.kabar.kg/news/2027100/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有
+> 原文出處：[吉尔吉斯斯坦2027年计划开设100家加工企业](https://cn.kabar.kg/news/2027100/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -280,7 +280,7 @@
 
 *2026-12-04 15:58*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__AjyYw4i.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__AjyYw4i.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75)
 
 （比什凯克，12月4日，卡巴尔通讯社） 比什凯克已开工建设25层商业中心“飞行员”，该中心将纳入“吉尔吉斯斯坦机场”股份公司架构。项目造价估计约2500万美元，建设周期为两年至两年半。
 
@@ -300,7 +300,7 @@
 
 他说：“航空业一直是国家技术和经济发展的指标。因此对我们而言，重要的是不仅符合国际标准，还要形成现代航空文化、引进新技术并为后代专业人员创造机会。作为国家民航局局长，我特别高兴看到我们的航空企业不仅限于解决当前任务，而是放眼未来数十年。我相信，总有一天我们会将今天的事件不仅视为一项单独成就，而是吉尔吉斯斯坦航空业宏大成功故事的一部分。”
 
-> 原文出處：[比什凯克将建设造价2500万美元的25层“飞行员”商业中心](https://cn.kabar.kg/news/250025/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有
+> 原文出處：[比什凯克将建设造价2500万美元的25层“飞行员”商业中心](https://cn.kabar.kg/news/250025/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -310,7 +310,7 @@
 
 吉尔吉斯斯坦将在高峰时段临时限制用电功率。 据吉尔吉斯斯坦国家电网消息，限制措施将在上午7:00至9:00和晚间18:00至22:00实施。 居民用户限额将从5千瓦降至3千瓦，无替代供暖来源的多层住宅居民将从7千瓦降至5千瓦。 但这不是拉闸限电。据解释，如果同时开启的电器总功率超过规定限额，电表将自动暂时停止向住宅或公寓供电。负荷降低后，供电将自动恢复。 一天中其他时段维持原有规定用电功率。...
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__fwodNhH.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__fwodNhH.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75)
 
 （比什凯克，12月4日，卡巴尔通讯社） 吉尔吉斯斯坦将在高峰时段临时限制用电功率。
 
@@ -328,7 +328,7 @@
 
 +996 702 00 12 09（WhatsApp）； 105——免费拨打； +996 772 00 12 09； +996 556 00 12 09； 0312 33 87 39。
 
-> 原文出處：[吉尔吉斯斯坦将在高峰时段限制用电功率](https://cn.kabar.kg/news/213589958046/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有
+> 原文出處：[吉尔吉斯斯坦将在高峰时段限制用电功率](https://cn.kabar.kg/news/213589958046/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -336,7 +336,7 @@
 
 *2026-12-08 17:13*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__oGxiyhT.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__oGxiyhT.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75)
 
 据吉尔吉斯斯坦国家海关总署消息，吉尔吉斯斯坦已启用一套系统，可实时追踪商品和车辆从过境海关边界到交付地点的全程移动。
 
@@ -352,7 +352,7 @@
 
 卡瑟马利耶夫祝贺乌兹别克斯坦选手贾沃希尔·辛达罗夫夺得国际象棋世界冠军
 
-> 原文出處：[吉尔吉斯斯坦启用商品和车辆运输追踪系统](https://cn.kabar.kg/news/90812375908135/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有
+> 原文出處：[吉尔吉斯斯坦启用商品和车辆运输追踪系统](https://cn.kabar.kg/news/90812375908135/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -362,7 +362,7 @@
 
 据比什凯克市政府消息，比什凯克主新年枞树的节日装饰工作仍在继续。 据该部数据，阿拉套广场主新年枞树的安装工作于11月9日开始。 枞树结构高32米，直径12.7米。 “塔扎雷克”市政企业员工已于11月25日完成枞树的全部安装工作。目前，“比什凯克照明”市政企业正在进行节日装饰和灯饰安装工作。 市政府指出，未来几天首都主广场将焕然一新，充满节日氛围，为比什凯克市民和宾客营造新年气氛。
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__aqbVUoP.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__aqbVUoP.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75)
 
 比什凯克主新年树节日装饰进展如何——图片
 
@@ -376,7 +376,7 @@
 
 卡瑟马利耶夫祝贺乌兹别克斯坦选手贾沃希尔·辛达罗夫夺得国际象棋世界冠军
 
-> 原文出處：[比什凯克主新年树节日装饰进展如何——图片](https://cn.kabar.kg/news/1923587894604/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有
+> 原文出處：[比什凯克主新年树节日装饰进展如何——图片](https://cn.kabar.kg/news/1923587894604/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -384,7 +384,7 @@
 
 *2026-12-04 15:38*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__nT2j05j.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__nT2j05j.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75)
 
 吉总理阿德尔别克·卡瑟马利耶夫抵达伊朗进行工作访问
 
@@ -406,7 +406,7 @@
 
 欧亚经济联盟农工综合体合作项目或获额外财政支持
 
-> 原文出處：[吉总理阿德尔别克·卡瑟马利耶夫抵达伊朗进行工作访问](https://cn.kabar.kg/news/913578360987/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有
+> 原文出處：[吉总理阿德尔别克·卡瑟马利耶夫抵达伊朗进行工作访问](https://cn.kabar.kg/news/913578360987/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -414,7 +414,7 @@
 
 *2026-12-11 13:39*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__URKHi23.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__URKHi23.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75)
 
 （比什凯克，12月11日，卡巴尔通讯社） 据吉尔吉斯斯坦总统办公厅消息，吉总统萨德尔·扎帕罗夫12月11日在出席有国家元首参加的第十届“遗产”迷你足球纪念赛时，呼吁各年龄段公民定期锻炼、积极生活。
 
@@ -436,7 +436,7 @@
 
 需要指出的是，第十届“遗产”传统五人制足球友谊赛正在比什凯克举行，总统萨德尔·扎帕罗夫参加。共有16支由全国各领域代表组成的队伍参赛。
 
-> 原文出處：[萨德尔·扎帕罗夫呼吁吉尔吉斯斯坦民众积极参加体育运动](https://cn.kabar.kg/news/9287198237509436/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有
+> 原文出處：[萨德尔·扎帕罗夫呼吁吉尔吉斯斯坦民众积极参加体育运动](https://cn.kabar.kg/news/9287198237509436/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -444,7 +444,7 @@
 
 *2026-12-08 10:14*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__Tib2Sm8.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__Tib2Sm8.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75)
 
 （比什凯克，12月8日，卡巴尔通讯社） 据吉尔吉斯斯坦内阁消息，吉尔吉斯共和国内阁总理兼总统办公厅主任阿德尔别克·卡瑟马利耶夫向电视和广播工作者祝贺职业节日。
 
@@ -464,7 +464,7 @@
 
 你们以不懈努力、专业精神和敬业奉献，为社会发展和增强人民团结作出巨大贡献。祝愿你们在这项艰巨而崇高的工作中取得成功，让吉尔吉斯斯坦民众每天都能获得最新新闻和精彩节目！”
 
-> 原文出處：[卡瑟马利耶夫向电视和广播工作者祝贺节日快乐](https://cn.kabar.kg/news/2897539462089/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有
+> 原文出處：[卡瑟马利耶夫向电视和广播工作者祝贺节日快乐](https://cn.kabar.kg/news/2897539462089/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -472,7 +472,7 @@
 
 *2026-12-07 22:05*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__9m3fTxX.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__9m3fTxX.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75)
 
 （比什凯克，2026年12月6日，卡巴尔通讯社） 吉尔吉斯斯坦总统萨德尔·扎帕罗夫12月6日与夫人艾古丽·扎帕罗娃一道，到“阿拉套度假区”滑雪。此消息由总统办公厅发布。
 
@@ -488,7 +488,7 @@
 
 以 250 公里的雪道总长，“阿拉套度假区”将跻身全球最大滑雪度假村之列，并在世界排名中位列第四。
 
-> 原文出處：[萨德尔·扎帕罗夫携夫人到“阿拉套度假区”滑雪](https://cn.kabar.kg/news/26120713/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有
+> 原文出處：[萨德尔·扎帕罗夫携夫人到“阿拉套度假区”滑雪](https://cn.kabar.kg/news/26120713/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -496,7 +496,7 @@
 
 *2026-12-03 12:21*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__ECs4war.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__ECs4war.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75)
 
 （比什凯克，12月3日，卡巴尔通讯社） 据吉尔吉斯斯坦最高议会新闻处消息，12月2日，最高议会议长马尔伦·马马塔利耶夫在莫斯科会见了俄罗斯联邦总统弗拉基米尔·普京。集体安全条约组织（集安组织）成员国议会议长也参加了会见。
 
@@ -516,69 +516,37 @@
 
 会见结束时，马尔伦·马马塔利耶夫感谢弗拉基米尔·普京在传统友好和建设性氛围中进行的富有内容和成效的交谈。
 
-> 原文出處：[吉尔吉斯斯坦议长马尔伦·马马塔利耶夫在莫斯科会见俄罗斯总统弗拉基米尔·普京](https://cn.kabar.kg/news/92835790368646/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有
+> 原文出處：[吉尔吉斯斯坦议长马尔伦·马马塔利耶夫在莫斯科会见俄罗斯总统弗拉基米尔·普京](https://cn.kabar.kg/news/92835790368646/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
-### 塔兰特·马梅托夫：“阿拉套度假区”将全年吸引游客到吉尔吉斯斯坦
+### 吉尔吉斯斯坦最高议会议员在广州会见同胞和律师
 
-*2026-12-02 15:17*
+*2026-11-27 12:04*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__qMMTZuU.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__INgeutN.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75)
 
-塔兰特·马梅托夫：“阿拉套度假区”将全年吸引游客到吉尔吉斯斯坦
+（比什凯克，11月27日，卡巴尔通讯社） 据吉尔吉斯斯坦议会新闻处消息，最高议会国际事务、国防、安全和移民委员会议员在赴华工作访问期间，会见了广东金桥百信律师事务所代表以及居住在吉尔吉斯斯坦驻广州总领事馆领区的同胞。
 
-吉尔吉斯斯坦最高议会议员塔兰特·马梅托夫在项目一期开业仪式上向卡巴尔通讯社表示，山地滑雪场“阿拉套度假区”将成为吸引外国游客、推广吉尔吉斯斯坦旅游潜力和发展国家经济的重要动力。
+11月26日，吉尔吉斯斯坦代表团与所长莫哲率领的律师事务所代表会晤，了解了该所主要业务方向、组织结构和法律服务经验。
 
-据他介绍，该综合体主要特点之一是规模大且能够四季运营。
+委员会主席埃尔维拉·苏拉巴尔迪耶娃指出，加强吉中战略伙伴关系、发展经贸联系、吸引投资和为企业创造有利条件十分重要。
 
-该议员表示：“‘阿拉套度假区’这样的旅游中心开业，我们深感自豪。我们坚信，未来它将吸引大量游客到吉尔吉斯斯坦，并在全世界推广我国。”
+她还强调，必须完善投资立法、确保国家程序透明度、加强对本国和外国投资者的法律保障。
 
-他强调，综合体滑雪道总长将达到250公里。同时，度假区不仅面向冬季休闲，还将在春、夏、秋三季接待游客。
+双方特别关注保护在华吉尔吉斯斯坦公民的权利，讨论了中国法律组织与吉尔吉斯斯坦外交代表机构合作，为同胞提供专业法律帮助和咨询的可能性。
 
-马梅托夫认为，这将增加全年旅游客流，让外国宾客了解吉尔吉斯斯坦自然风光，并为旅游业发展创造额外机会。
+在第二场会见中，议员们与居住在吉尔吉斯斯坦驻广州总领事馆领区的吉尔吉斯斯坦公民交流。与会者讨论了海外公民权利保护、劳动移民、领事服务和遵守中国移民法等问题。
 
-该议员还指出，旅游业是国家关键经济潜力之一，项目实施将对经济发展作出重要贡献。
+同胞们还提出了教育、就业、劳动移民家庭成员在华居留、医疗服务可及性和国家创业支持等问题。
 
-他最后说：“我相信，正在建设的‘阿拉套度假区’将达到国际标准和世界水平。祝贺大家这一盛事，祝愿项目取得成功！”
+埃尔维拉·苏拉巴尔迪耶娃指出，必须完善海外公民权利保护立法、提高国家机关互动效率、扩大电子政务和领事服务获取渠道。
 
-吉尔吉斯斯坦议长马尔伦·马马塔利耶夫在莫斯科会见俄罗斯总统弗拉基米尔·普京
+就提出的问题，委员会委员和吉尔吉斯斯坦驻广州总领事埃尔尼斯特·扎曼库洛夫向同胞提供了必要信息。
 
-朱马别科夫：“阿拉套度假区”将为各地区旅游业发展开辟新机遇
+会见结束后，双方表示有意进一步发展投资项目法律支持、专业经验交流和两国公民及企业家权利保护领域的合作。
 
-吉尔吉斯斯坦最高议会议员在广州会见同胞和律师
-
-> 原文出處：[塔兰特·马梅托夫：“阿拉套度假区”将全年吸引游客到吉尔吉斯斯坦](https://cn.kabar.kg/news/120937598476976/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有
-
-
----
-### 吉尔吉斯斯坦最高议会一读通过加强绿地保护法案
-
-*2026-11-17 12:45*
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__UMUODCq.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
-
-吉尔吉斯斯坦最高议会一读通过加强绿地保护法案
-
-据吉尔吉斯斯坦议会新闻中心消息，吉尔吉斯斯坦最高议会工业政策、交通、燃料能源综合体、建筑和建设委员会11月16日一读通过了旨在加强居民点绿地保护的法案。
-
-（比什凯克，11月16日，卡巴尔通讯社）
-
-该文件《关于修改吉尔吉斯共和国绿地保护领域部分法规》的发起人为议员达斯坦·别克舍夫、卡雷别克·乌鲁·乌卢克别克、扎内别克·阿比罗夫和翁别塔雷·克德拉利耶夫。
-
-达斯坦·别克舍夫指出，该法案规定禁止缩减公园和街心花园面积，采取措施防止非法砍伐树木，并加重对此类行为的责任。
-
-此外，文件要求每砍伐一棵树须补种五棵树苗，并养护三年。
-
-法案还提议引入绿地数字化清点，建立公开电子登记册，并确保灌溉管网得到保护。
-
-吉尔吉斯斯坦议长马尔伦·马马塔利耶夫在莫斯科会见俄罗斯总统弗拉基米尔·普京
-
-塔兰特·马梅托夫：“阿拉套度假区”将全年吸引游客到吉尔吉斯斯坦
-
-朱马别科夫：“阿拉套度假区”将为各地区旅游业发展开辟新机遇
-
-> 原文出處：[吉尔吉斯斯坦最高议会一读通过加强绿地保护法案](https://cn.kabar.kg/news/2301509879043/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有
+> 原文出處：[吉尔吉斯斯坦最高议会议员在广州会见同胞和律师](https://cn.kabar.kg/news/2391857789360970/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -586,7 +554,7 @@
 
 *2026-12-09 14:46*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__vugwZHi.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__vugwZHi.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75)
 
 （比什凯克，12月9日，卡巴尔通讯社） 据吉尔吉斯斯坦最高议会消息，议员塔莱别克·马萨比罗夫祝贺吉尔吉斯斯坦柔道选手达尼亚尔·梅利索夫在东京（日本）大满贯赛上夺冠，并指出其在国际赛场上的出色表现。
 
@@ -604,7 +572,7 @@
 
 议长表示：“我们始终共同支持我们的运动员。议员中也有从事体育运动、曾经训练并取得一定成绩的人。因此我们祝贺所有人，并感谢你们奏响我们的国歌、升起我们的国旗。也衷心祝贺柔道选手们。”
 
-> 原文出處：[吉尔吉斯斯坦柔道选手达尼亚尔·梅利索夫夺得东京大满贯赛金牌](https://cn.kabar.kg/news/9028371356675/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有
+> 原文出處：[吉尔吉斯斯坦柔道选手达尼亚尔·梅利索夫夺得东京大满贯赛金牌](https://cn.kabar.kg/news/9028371356675/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -612,7 +580,7 @@
 
 *2026-12-07 18:14*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__Oqn06ya.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__Oqn06ya.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75)
 
 吉尔吉斯斯坦文化部消息，2026年12月5日，俄罗斯莫斯科全俄展览中心（ВДНХ）园区内的吉尔吉斯斯坦展馆举行了《玛纳斯》史诗日纪念活动。
 
@@ -626,7 +594,7 @@
 
 吉尔吉斯斯坦批准与法国关于设立文化中心的协议
 
-> 原文出處：[莫斯科举办《玛纳斯》史诗日纪念活动](https://cn.kabar.kg/news/26120719/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有
+> 原文出處：[莫斯科举办《玛纳斯》史诗日纪念活动](https://cn.kabar.kg/news/26120719/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -634,7 +602,7 @@
 
 *2026-12-07 17:51*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__ly0dPKS.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__ly0dPKS.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75)
 
 吉尔吉斯斯坦桑搏选手在喀山赛事中斩获两枚金牌
 
@@ -652,7 +620,7 @@
 
 吉尔吉斯斯坦运动员在世界腰带摔跤锦标赛上斩获18枚奖牌
 
-> 原文出處：[吉尔吉斯斯坦桑搏选手在喀山赛事中斩获两枚金牌](https://cn.kabar.kg/news/261207-3/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有
+> 原文出處：[吉尔吉斯斯坦桑搏选手在喀山赛事中斩获两枚金牌](https://cn.kabar.kg/news/261207-3/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -660,7 +628,7 @@
 
 *2026-12-07 17:46*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__cMHCpuA.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__cMHCpuA.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75)
 
 吉尔吉斯斯坦批准与法国关于设立文化中心的协议
 
@@ -672,7 +640,7 @@
 
 吉尔吉斯斯坦民众受邀参加“橱柜里的博物馆”竞赛展示传家宝
 
-> 原文出處：[吉尔吉斯斯坦批准与法国关于设立文化中心的协议](https://cn.kabar.kg/news/261207-1/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有
+> 原文出處：[吉尔吉斯斯坦批准与法国关于设立文化中心的协议](https://cn.kabar.kg/news/261207-1/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -680,7 +648,7 @@
 
 *2026-12-04 15:36*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__kNt8N82.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__kNt8N82.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75)
 
 （比什凯克，12月4日，卡巴尔通讯社） 据吉尔吉斯斯坦国家体育运动局消息，11月28日至12月3日，世界腰带摔跤锦标赛在俄罗斯联邦喀山市举行。
 
@@ -718,7 +686,7 @@
 
 100公斤以上级： 伊斯拉马利·沙拉比迪诺夫——铜牌。
 
-> 原文出處：[吉尔吉斯斯坦运动员在世界腰带摔跤锦标赛上斩获18枚奖牌](https://cn.kabar.kg/news/1883759623898-/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有
+> 原文出處：[吉尔吉斯斯坦运动员在世界腰带摔跤锦标赛上斩获18枚奖牌](https://cn.kabar.kg/news/1883759623898-/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -726,7 +694,7 @@
 
 *2026-12-04 15:16*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__89YbBT9.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__89YbBT9.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75)
 
 （比什凯克，12月4日，卡巴尔通讯社） 吉尔吉斯共和国国务秘书阿尔斯兰·科伊奇耶夫在“玛纳斯史诗日”国家活动上表示，《玛纳斯》史诗反映了吉尔吉斯斯坦人民的历史记忆、精神价值观和争取维护独立的斗争。
 
@@ -742,7 +710,7 @@
 
 最后，他表示希望出现新一代杰出的玛纳斯奇，如萨亚克拜·卡拉拉耶夫和萨根拜·奥罗兹巴科夫，并强调科学家、作家、翻译家、艺术家、作曲家和导演对发展《玛纳斯》遗产所作贡献的重要性。
 
-> 原文出處：[科伊奇耶夫：《玛纳斯》史诗是古代游牧文明的遗产](https://cn.kabar.kg/news/38971098369/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有
+> 原文出處：[科伊奇耶夫：《玛纳斯》史诗是古代游牧文明的遗产](https://cn.kabar.kg/news/38971098369/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -750,7 +718,7 @@
 
 *2026-12-02 14:24*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__m9LuY6o.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__m9LuY6o.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75)
 
 吉尔吉斯斯坦推出废弃物数字登记册和生态枢纽建设构想
 
@@ -768,7 +736,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 吉尔吉斯斯坦计划建设年产300万株优质树苗的林业苗圃
 
-> 原文出處：[吉尔吉斯斯坦推出废弃物数字登记册和生态枢纽建设构想](https://cn.kabar.kg/news/091283578975/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有
+> 原文出處：[吉尔吉斯斯坦推出废弃物数字登记册和生态枢纽建设构想](https://cn.kabar.kg/news/091283578975/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -776,7 +744,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 *2026-12-10 07:36*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__ONNnqqN.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__ONNnqqN.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75)
 
 （比什凯克，12月9日，卡巴尔通讯社） 分析人士认为，卡姆巴拉塔1号水电站和卡拉-克钦火电厂在未来2至3年投运将使国家摆脱已持续30年的能源危机。预计在建的小水电站、光伏和风电设施也将推动局面转变并满足日益增长的需求。同时，能源部门请求公民理解早晚高峰时段临时限电的必要性：这一措施是为了保护能源系统免受过载、避免事故。
 
@@ -856,7 +824,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 最重要的是，吉尔吉斯斯坦应逐步从被迫进口电力并用限制抑制短缺的国家，转变为完全满足自身内需并在未来能够出口电力的国家。
 
-> 原文出處：[吉尔吉斯斯坦能源短缺是三十年积累问题的结果](https://cn.kabar.kg/news/90188743960437/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有
+> 原文出處：[吉尔吉斯斯坦能源短缺是三十年积累问题的结果](https://cn.kabar.kg/news/90188743960437/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -864,7 +832,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 *2026-12-07 17:56*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__ULYffUW.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__ULYffUW.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75)
 
 35年来，吉尔吉斯斯坦在完善选举进程方面走过了一段复杂的道路。在某些历史阶段，投票组织存在缺陷、计票透明度受到质疑以及选举结果缺乏公信力等问题，曾引发社会不满。自独立以来，吉尔吉斯斯坦历次重大社会政治危机，都或多或少与公众对选举结果的认知有关。
 
@@ -894,7 +862,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 专家指出，社会正在逐渐形成一种共识：当选举公开、自由，计票准确得到保障时，选举就会成为凝聚人民、巩固信任、规范各级权力运行，并为共和国稳定发展创造条件的重要因素。
 
-> 原文出處：[选举是巩固国家共识的重要途径](https://cn.kabar.kg/news/2612-75/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有
+> 原文出處：[选举是巩固国家共识的重要途径](https://cn.kabar.kg/news/2612-75/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -904,7 +872,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 卡巴尔通讯社新闻中心将于2026年10月1日举行新闻发布会。 10:00——“教育系统腐败预防” 参会人员： 杜伊申·阿卜德马纳波维奇·阿基姆扎诺夫，吉尔吉斯斯坦基础教育部法律保障处处长； 阿尔滕别克·埃尔基姆别科维奇·埃尔基姆别科夫，吉尔吉斯斯坦基础教育部教育及补充教育处处长； 古丽扎·努尔别科夫娜·科乔尔巴耶娃，数字化转型处首席专家。
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__R1rDY9g.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__R1rDY9g.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75)
 
 卡巴尔新闻发布会：10月1日10时“教育系统腐败预防”
 
@@ -920,7 +888,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 发布会预告：11月21日 14:00 – "中吉'护心2025'项目"
 
-> 原文出處：[卡巴尔新闻发布会：10月1日10时“教育系统腐败预防”](https://cn.kabar.kg/news/10110/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有
+> 原文出處：[卡巴尔新闻发布会：10月1日10时“教育系统腐败预防”](https://cn.kabar.kg/news/10110/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -930,7 +898,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 2026年1月15日，卡巴尔通讯社将举行新闻发布会。 时间：11:00，主题：“第六届世界游牧民族运动会的筹备工作及体育赛事安排” 出席嘉宾： 卡兹别克·伊利亚斯卡罗维奇·莫尔达日耶夫，吉尔吉斯共和国国家体育与体育文化署署长； 努尔苏尔坦·努尔兰诺维奇·阿德诺夫，世界游牧民族运动会国际秘书处负责人。
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__URRfsuy.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__URRfsuy.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75)
 
 发布会(1月15日11:00)预告：第六届世界游牧民族运动会筹备与赛事安排
 
@@ -946,7 +914,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 发布会预告：11月21日 14:00 – "中吉'护心2025'项目"
 
-> 原文出處：[发布会(1月15日11:00)预告：第六届世界游牧民族运动会筹备与赛事安排](https://cn.kabar.kg/news/1151100/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有
+> 原文出處：[发布会(1月15日11:00)预告：第六届世界游牧民族运动会筹备与赛事安排](https://cn.kabar.kg/news/1151100/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -956,7 +924,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 预告：卡巴尔通讯社新闻发布会 2025年11月21日 14:00 – "中吉'护心2025'项目（ «Защита сердца 2025» ）" 参会人员： 中方外科医生： Shao Rong, Liu Wei, Wang Lu, Miao Peng, Zou Yifang, Shu Ruo 艾布拉克·朱马克， "护心"慈善基金会主任。
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2F424_wO.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/424_wO.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75)
 
 发布会预告：11月21日 14:00 – "中吉'护心2025'项目"
 
@@ -972,7 +940,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 发布会(1月15日11:00)预告：第六届世界游牧民族运动会筹备与赛事安排
 
-> 原文出處：[发布会预告：11月21日 14:00 – "中吉'护心2025'项目"](https://cn.kabar.kg/news/1121-1400-2025/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有
+> 原文出處：[发布会预告：11月21日 14:00 – "中吉'护心2025'项目"](https://cn.kabar.kg/news/1121-1400-2025/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -980,7 +948,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 *2026-12-04 15:34*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__TTTuoVX.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__TTTuoVX.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75)
 
 （比什凯克，12月4日，卡巴尔通讯社） 吉尔吉斯斯坦中央选举委员会主席滕奇克·沙伊纳扎罗夫回答了有关总统选举组织、竞选宣传规则和候选人登记的问题。以下为发布在委员会网站上的专访全文。
 
@@ -1018,7 +986,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 中央选举委员会继续按照法律规定的期限和程序开展选举筹备和实施工作。
 
-> 原文出處：[选举筹备、竞选宣传与候选人登记——中央选举委员会主席专访](https://cn.kabar.kg/news/91283759086-63/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有
+> 原文出處：[选举筹备、竞选宣传与候选人登记——中央选举委员会主席专访](https://cn.kabar.kg/news/91283759086-63/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1026,7 +994,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 *2026-11-18 13:19*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__rLWWz7D.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__rLWWz7D.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75)
 
 （比什凯克，11月17日，卡巴尔通讯社） 许多吉尔吉斯斯坦年轻人正在国外学习、积累新经验。努尔苏丹和别克苏丹这对双胞胎兄弟就是其中之一。目前他们在位于中国克拉玛依市的中国石油大学学习。在接受卡巴尔通讯社采访时，这对双胞胎讲述了海外求学的特点、学生生活以及未来规划。
 
@@ -1072,7 +1040,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 别克苏丹：我建议大家不要害怕出国留学和困难。要相信自己，提前做好学业准备，并准备好适应新的文化和环境。海外生活能带来丰富经验，教会人独立。此外，这也是自我发展、发挥才能和开拓新前景的好机会。
 
-> 原文出處：[中国、新知识与远大计划：吉尔吉斯斯坦双胞胎兄弟在中国求学记](https://cn.kabar.kg/news/21987359439875905/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有
+> 原文出處：[中国、新知识与远大计划：吉尔吉斯斯坦双胞胎兄弟在中国求学记](https://cn.kabar.kg/news/21987359439875905/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1080,7 +1048,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 *2026-12-02 14:35｜更新：2026-12-07 18:02*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__VkTthG1.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__VkTthG1.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75)
 
 “阿拉套度假区”在日尔加兰举行盛大开业活动——图片报道
 
@@ -1094,7 +1062,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 阿尔乔姆·诺维科夫：俄吉发展基金为“阿拉套度假区”集群内旅游设施提供融资
 
-> 原文出處：[“阿拉套度假区”在日尔加兰举行盛大开业活动——图片报道](https://cn.kabar.kg/news/9283571093468347/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有
+> 原文出處：[“阿拉套度假区”在日尔加兰举行盛大开业活动——图片报道](https://cn.kabar.kg/news/9283571093468347/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1102,11 +1070,11 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 *2026-11-30 19:59*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2F27815.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/27815.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75)
 
 （比什凯克，11月30日，卡巴尔通讯社）中国知名博主陶陶爱马（Taotaoaima）近日抵达吉尔吉斯斯坦，准备参加伊塞克湖旅游综合体“阿拉套度假区”的开业活动。她在社交媒体上的账号拥有约300万粉丝。吉尔吉斯斯坦总统办公厅信息政策局局长戴尔别克·奥伦别科夫在社交媒体上发布了这一消息。 他表示，届时还将有多位知名外国嘉宾和博主前来参加开业活动，他们发布的内容在国际上具有较高关注度。 奥伦别科夫指出，陶陶爱马以拍摄骑马表演视频而闻名。此前，这位博主曾通过Instagram与他取得联系，并表示自己一直梦想着到吉尔吉斯斯坦旅行，在这里拍摄有趣的视频。 陶陶爱马本人表示，这是她第一次来到吉尔吉斯斯坦，她早就希望能够到访这个国家。她说，自己通过互联网了解了许多有关吉尔吉斯斯坦的信息，这里的自然风光和山脉一直令她十分向往。 她表示：“我在中国有很多吉尔吉斯斯坦朋友，我们相处得很好。这次我想拍摄吉尔吉斯斯坦的马匹、金雕和美丽的自然风光，然后将视频分享到社交媒体上，让更多人了解这个国家，并来到这里旅游。” 奥伦别科夫表示，预计将有数十名外国博主参加“阿拉套度假区”开业活动，并向各自的国际受众介绍这一旅游综合体。
 
-> 原文出處：[拥有300万粉丝的博主前来参加“阿拉套度假区”开业活动](https://cn.kabar.kg/news/3001130/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有
+> 原文出處：[拥有300万粉丝的博主前来参加“阿拉套度假区”开业活动](https://cn.kabar.kg/news/3001130/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1116,7 +1084,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 过去五年，纳伦州在住房建设、交通、能源和文化领域实施了一系列项目。 吉尔吉斯斯坦总统办公厅信息政策局局长达伊尔别克·奥伦别科夫在社交媒体发布的视频中介绍了近期大规模基础设施和社会改造情况。 据视频介绍，纳伦市中心新落成一座现代化文化中心，成为当地居民期盼已久的聚集场所。 此外，该地区住房建设蓬勃发展：纳伦市建成216套住房的住宅楼，科奇科尔建成217套住房的住宅楼，使数百个家庭改善了居住条件...
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__SpRcJ0h.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__SpRcJ0h.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75)
 
 过去五年，纳伦州在住房建设、交通、能源和文化领域实施了一系列项目。
 
@@ -1136,7 +1104,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 卡瑟马利耶夫祝贺乌兹别克斯坦选手贾沃希尔·辛达罗夫夺得国际象棋世界冠军
 
-> 原文出處：[纳伦州五年间实施一系列大型基础设施项目](https://cn.kabar.kg/news/98237596598734/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有
+> 原文出處：[纳伦州五年间实施一系列大型基础设施项目](https://cn.kabar.kg/news/98237596598734/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1154,7 +1122,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 卡瑟马利耶夫祝贺乌兹别克斯坦选手贾沃希尔·辛达罗夫夺得国际象棋世界冠军
 
-> 原文出處：[贾拉拉巴德州拍到一群野猪——视频](https://cn.kabar.kg/news/8937538460989/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有
+> 原文出處：[贾拉拉巴德州拍到一群野猪——视频](https://cn.kabar.kg/news/8937538460989/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1162,7 +1130,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 *2026-09-08 12:52*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__B8wSbAz.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__B8wSbAz.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75)
 
 据吉尔吉斯斯坦国家投资署发布的消息，俄罗斯投资者讨论了参与“阿斯曼”生态城项目实施的可能性。
 
@@ -1178,7 +1146,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 第六届世界游牧民族运动会：乔尔蓬阿塔举行闭幕式——图片报道
 
-> 原文出處：[俄罗斯投资者讨论参与“阿斯曼”项目](https://cn.kabar.kg/news/0987897676/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有
+> 原文出處：[俄罗斯投资者讨论参与“阿斯曼”项目](https://cn.kabar.kg/news/0987897676/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1186,7 +1154,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 *2026-09-08 12:25*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__OgYfuQQ.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__OgYfuQQ.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75)
 
 （比什凯克，9月8日，卡巴尔通讯社） 第六届世界游牧民族运动会在吉尔吉斯斯坦举办，预计经济效益将超过1亿美元。如果说往届运动会更多被视为形象工程，那么本届盛会则标志着吉尔吉斯斯坦经济的成熟，并为新的创收渠道开辟了道路。经济学家指出，本届运动会符合吉尔吉斯斯坦的战略目标，是旨在将国家打造为中亚主要旅游中心的长远举措。可以说，吉尔吉斯斯坦展示了将文化转化为旅游服务和出口商品的能力。
 
@@ -1218,7 +1186,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 然而，要准确衡量国家获得的净经济效益，必须计算组织成本、游客额外支出以及所建设施的后续利用情况。从长远来看，运动会可能为民族旅游、骑马旅游、手工艺和民族服装进入国际市场创造条件。吉尔吉斯斯坦展示了将文化转化为旅游服务和出口商品的能力。现在，要将这种兴趣转化为稳定收入，需要提供优质服务、便捷的旅游线路，并在运动会后与外国伙伴保持持续合作。”伊斯肯德尔·沙尔舍耶夫说。
 
-> 原文出處：[第六届世界游牧民族运动会为吉尔吉斯斯坦带来多少收入？](https://cn.kabar.kg/news/987685865/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有
+> 原文出處：[第六届世界游牧民族运动会为吉尔吉斯斯坦带来多少收入？](https://cn.kabar.kg/news/987685865/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1226,7 +1194,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 *2026-12-07 22:00*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__1ZBkPi4.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__1ZBkPi4.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75)
 
 在伊塞克湖州，大型山地集群“阿拉套度假区”一期已经开始运行。在日尔加兰山谷，目前已开放47公里的滑雪道和6条缆车。未来计划建设度假基础设施，使其能够每年接待多达200万游客，并为数千人提供就业岗位。
 
@@ -1306,7 +1274,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 如果这些目标都能实现，“阿拉套度假区”将不只是一个冬季休闲地，而会成为伊塞克湖州乃至整个国家经济发展的新引擎之一。
 
-> 原文出處：[阿拉套度假区：新山地集群将给吉尔吉斯斯坦带来什么](https://cn.kabar.kg/news/26120711/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有
+> 原文出處：[阿拉套度假区：新山地集群将给吉尔吉斯斯坦带来什么](https://cn.kabar.kg/news/26120711/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1314,7 +1282,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 *2026-12-08 08:41*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__574RW1l.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__574RW1l.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75)
 
 阿扎玛特·卡德拉利耶夫被免去总统办公厅副主任职务
 
@@ -1328,7 +1296,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 乌尔马特·托克托古洛夫出任吉尔吉斯斯坦驻日本大使
 
-> 原文出處：[阿扎玛特·卡德拉利耶夫被免去总统办公厅副主任职务](https://cn.kabar.kg/news/1932579801391235/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有
+> 原文出處：[阿扎玛特·卡德拉利耶夫被免去总统办公厅副主任职务](https://cn.kabar.kg/news/1932579801391235/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1336,7 +1304,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 *2026-11-23 11:05*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__gripNlc.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__gripNlc.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75)
 
 扎米尔别克·纳德尔别科夫被任命为紧急情况部副部长
 
@@ -1350,7 +1318,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 乌尔马特·托克托古洛夫出任吉尔吉斯斯坦驻日本大使
 
-> 原文出處：[扎米尔别克·纳德尔别科夫被任命为紧急情况部副部长](https://cn.kabar.kg/news/1235436565768678/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有
+> 原文出處：[扎米尔别克·纳德尔别科夫被任命为紧急情况部副部长](https://cn.kabar.kg/news/1235436565768678/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1358,7 +1326,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 *2026-11-20 13:30*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__A0Rsgsb.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__A0Rsgsb.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75)
 
 钦吉兹·埃森古尔·乌鲁被任命为文化部第一副部长
 
@@ -1380,7 +1348,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 乌尔马特·托克托古洛夫出任吉尔吉斯斯坦驻日本大使
 
-> 原文出處：[钦吉兹·埃森古尔·乌鲁被任命为文化部第一副部长](https://cn.kabar.kg/news/2918759878975980/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有
+> 原文出處：[钦吉兹·埃森古尔·乌鲁被任命为文化部第一副部长](https://cn.kabar.kg/news/2918759878975980/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1390,7 +1358,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 距离新年仅剩数周。莫斯科红场洋溢着节日临近的氛围。 卡巴尔通讯社记者米尔兰·扎内别科夫拍摄了俄罗斯首都最著名地点之一的氛围。 广场吸引着市民和游客，成为散步和拍照留念的场所。
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__hlIMSOl.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__hlIMSOl.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75)
 
 新年前夕的莫斯科红场——卡巴尔通讯社图片
 
@@ -1404,7 +1372,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 美国遭龙卷风袭击 200多栋建筑受损 数十人受伤
 
-> 原文出處：[新年前夕的莫斯科红场——卡巴尔通讯社图片](https://cn.kabar.kg/news/908247891023759035/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有
+> 原文出處：[新年前夕的莫斯科红场——卡巴尔通讯社图片](https://cn.kabar.kg/news/908247891023759035/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1412,7 +1380,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 *2026-12-09 14:01*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__2ja48ba.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75)
+![](https://i3.wp.com/cn.kabar.kg/media/images/image__2ja48ba.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75)
 
 （比什凯克，12月9日，卡巴尔通讯社） 据俄罗斯报援引《巴厘时报》报道，中国ARIDGE公司在巴厘岛首次公开展示飞行汽车。在2026年新亚洲论坛上，Land Aircraft Carrier（陆地航空母舰）进行了展示和首次飞行。
 
@@ -1424,7 +1392,7 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 此外，该公司正在研发更大的A868机型，可搭载六人——一名飞行员和五名乘客。预计该装置可用于最远500公里的城际飞行。
 
-> 原文出處：[中国飞行汽车在巴厘岛完成首次公开飞行](https://cn.kabar.kg/news/908783750983475/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有
+> 原文出處：[中国飞行汽车在巴厘岛完成首次公开飞行](https://cn.kabar.kg/news/908783750983475/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1448,4 +1416,4 @@ COP31：吉尔吉斯斯坦将加强气候问题区域合作
 
 美国遭龙卷风袭击 200多栋建筑受损 数十人受伤
 
-> 原文出處：[哈萨克斯坦培育并注册新马种](https://cn.kabar.kg/news/9028137560436/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有
+> 原文出處：[哈萨克斯坦培育并注册新马种](https://cn.kabar.kg/news/9028137560436/)｜授權：版權屬卡巴爾國家通訊社（Kabar）所有｜自動轉載整理，如有出入以原文為準

@@ -1,144 +1,14 @@
-### 世界经济论坛预测：2032年前全世界将新增8900万个工作岗位
-
-*2026-12-13 08:00*
-
-世界经济论坛 预测，到2032年全球就业岗位将净增8900万个。人工智能将成为创造和淘汰岗位最重要的驱动力，科技、能源转型等领域增长最快，而收银员、行政助理等职业则面临萎缩。机遇与挑战并存，技能升级已刻不容缓。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2F478bd59bcb3f143c00fceef46cfcb95ce3cc8fa6-92479649.jpg%3Fver%3D4a14e627&q=75" alt="到2032年，64%的劳动者将需要接受再培训或提升技能。"></div>
-
-<p align="center"><em>到2032年，64%的劳动者将需要接受再培训或提升技能。</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2024%2F11%2Fnewsletter_teaser_press_review_p.jpg%3Fver%3D427c3a6a&q=75" alt="電子報：瑞士媒體裡的中國"></div>
-
-<p align="center"><em>電子報：瑞士媒體裡的中國</em></p>
-
-如果你订阅了我们的《瑞士媒体里的中国》时事通讯，每周四你会在你注册的信箱中收到一封免费电子邮件，内容是过去一周瑞士主要媒体关于中国报道的摘要。如果你想了解瑞士媒体对中国大事件的解读，现在就点击订阅。
-
-世界经济论坛(WEF)发布的《未来就业报告》(Future of Jobs Report)指出，人工智能正在深刻重塑就业市场。到2032年，无论是创造新岗位还是取代现有岗位，人工智能带来的影响都将超过其他任何因素。与此同时，劳动者被就业市场边缘化的风险也在不断上升。
-
-根据报告预测，到2032年，全球就业市场将新增2.17亿个岗位，同时有1.28亿个岗位被淘汰，净增约8900万个岗位。面对这一转型，约64%的劳动者需要通过继续教育或职业培训更新技能，以满足新的市场需求。
-
-然而，仍将有约14%的劳动者难以跟上变化的步伐。与上一年度报告相比，这一比例上升了5个百分点，而需要接受培训的人群比例则增加了3个百分点。
-
-世界经济论坛专家斯里拉姆·古塔(Sriram Gutta)指出，受影响最大的往往是在需求下降行业工作的劳动者，他们获得转型机会的空间有限，“技能鸿沟正在不断扩大”，他强调：“雇主和政府必须立即扩大职业培训和继续教育的机会，因为技术正以前所未有的速度改变劳动力市场。”
-
-世界经济论坛预计，科技和能源转型相关行业将成为未来增长最快的领域。对劳动者而言，人工智能应用、自动化以及数据分析与利用，将成为最重要的技能。在这一趋势下，人工智能和机器学习专家，以及太阳能和环保领域的工程师有望成为最大的受益者。
-
-按绝对数量计算，新增岗位最多的却并非人工智能行业。世界经济论坛预计，农业领域将新增1200万个岗位，建筑业新增1000万个岗位，护理行业新增800万个岗位。与此同时，收银员岗位预计将减少1100万个，仓储管理人员和行政助理岗位则分别减少500万个。
-
-不过，一些数字化职业同样面临明显萎缩。世界经济论坛预测，直至2032年，网页开发人员数量将减少22%，软件测试人员数量将减少16%。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75" alt="符合JTI标准"></div>
-
-<p align="center"><em>符合JTI标准</em></p>
-
-相关内容: 瑞士资讯SWI swissinfo.ch得到新闻信任计划的认证
-
-您可以在这里找到读者与我们记者团队 正在讨论 交流的话题。
-
-请加入我们！如果您想就本文涉及的话题展开新的讨论，或者想向我们反映您发现的事实错误，请发邮件给我们： chinese@swissinfo.ch 。
-
-> 原文出處：[世界经济论坛预测：2032年前全世界将新增8900万个工作岗位](https://www.swissinfo.ch/chi/%e7%91%9e%e5%a3%ab%e7%bb%8f%e6%b5%8e/%e4%b8%96%e7%bb%8f%e8%ae%ba%e5%9d%9b%ef%bc%9a2032%e5%b9%b4%e5%89%8d%e5%85%a8%e7%90%83%e5%b0%86%e6%96%b0%e5%a2%9e8900%e4%b8%87%e4%b8%aa%e5%b2%97%e4%bd%8d/92507137)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-### 川普自家俱乐部办G20 晚宴将与习近平会晤
-
-*2026-12-13 06:35｜更新：2026-12-13 07:06*
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92533534.jpg%3Fver%3D9e893990&q=75)
-
-（法新社多罗12日电） 美国总统川普准备明天在迈阿密自家的高尔夫俱乐部接待20国集团（G20）领袖出席峰会，乌克兰问题、贸易紧张情势以及与中国领导人习近平共进晚餐，皆列在这位美国总统的议程上。
-
-民主党在美国期中选举重挫共和党，使川普在国内声势受挫，他将寻求在世界舞台展现自己仍是一股不容小觑的力量。
-
-川普在自家的多罗国家俱乐部（Doral National）主办G20峰会，来访领袖将能看到今年稍早为这位80岁领袖所安置的一尊超大型金色雕像。
-
-会场的选择引发外界指控，认为总统职位与亿万富豪川普的家族企业之间存在利益冲突。数个外国代表团已选择不入住该处。
-
-川普昨天白宫时对记者表示：「我们在迈阿密有个很棒的阵容。整件事都在顺利推进。许多不错的议题将获得讨论。」
-
-不过，美国官员淡化了川普在G20峰会结束后，与中国国家主席习近平进行「小型双边晚宴」取得任何突破的可能。
-
-白宫副发言人凯利（Anna Kelly）表示：「两位领袖将继续为公平、互惠的经济关系定调」，同时补充说：「我们预期不会有任何宣布出自这项活动。」
-
-这场两位领袖今年的第4度会晤，可能为全球两大经济体延长贸易休战铺路。
-
-但美国官员表示，包括人工智慧（AI）晶片巨擘辉达（Nvidia）深陷其中的中国间谍丑闻在内的具体议题，预料不会讨论。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[川普自家俱乐部办G20 晚宴将与习近平会晤](https://www.swissinfo.ch/chi/%e5%b7%9d%e6%99%ae%e8%87%aa%e5%ae%b6%e4%bf%b1%e4%b9%90%e9%83%a8%e5%8a%9eg20-%e6%99%9a%e5%ae%b4%e5%b0%86%e4%b8%8e%e4%b9%a0%e8%bf%91%e5%b9%b3%e4%bc%9a%e6%99%a4/92533547)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-### 以色列新外长称欲修复与英关系 强调两国须强化情谊
-
-*2026-12-13 06:35｜更新：2026-12-13 07:05*
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92533520.jpg%3Fver%3D5baf134a&q=75)
-
-（法新社耶路撒冷12日电）以色列新任外交部长拉皮德（Yair Lapid）表示，他今天与英国外相米勒班（Ed Miliband）通话，并补充说，近几个月来陷入紧张的两国必须修复关系。
-
-以色列新任总理艾森科特（Gadi Eisenkot）在接替强硬的前任总理尼坦雅胡（Benjamin Netanyahu）后，已承诺将恢复以色列的国际地位列为初期施政优先要务。
-
-由于加萨（Gaza）战争造成毁灭性打击，加上约旦河西岸屯垦者针对巴勒斯坦人的暴力攻击猖獗，以色列对外关系跌至新低，即便在主要盟友之间也是如此。
-
-拉皮德自10日深夜上任以来，已与多个国际伙伴进行一系列通话。
-
-他今天写道：「以色列与英国之间的伙伴关系具战略性质。」
-
-他补充说：「我们必须修复并强化两国之间的关系，促进共同利益，协助为这个区域形塑更美好的未来。」
-
-英国11月宣布制裁8家涉入占领的约旦河西岸屯垦区规划与兴建的以色列企业，引发尼坦雅胡政府严厉警告，称以色列将予反击。
-
-这些依国际法被视为非法的屯垦区扩张，英国11月的措施紧接在英国政府所称9月针对此议题调整政策方向之后。
-
-米勒班在宣布这些限制措施时曾表示，这是保护所谓「两国方案」努力的一环，该方案旨在解决以巴数十年的冲突。
-
-为回应9月的宣布，以色列下令关闭英国驻东耶路撒冷领事馆，并采取一连串其他报复措施。
-
-10月，该领事馆结束运作，但获准保留7名外交人员以有限职能留驻，英方表示该机构将以「英国驻耶路撒冷代表处」（UK Mission, Jerusalem）名义，持续提供「重要服务」。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[以色列新外长称欲修复与英关系 强调两国须强化情谊](https://www.swissinfo.ch/chi/%e4%bb%a5%e8%89%b2%e5%88%97%e6%96%b0%e5%a4%96%e9%95%bf%e7%a7%b0%e6%ac%b2%e4%bf%ae%e5%a4%8d%e4%b8%8e%e8%8b%b1%e5%85%b3%e7%b3%bb-%e5%bc%ba%e8%b0%83%e4%b8%a4%e5%9b%bd%e9%a1%bb%e5%bc%ba%e5%8c%96%e6%83%85%e8%b0%8a/92533533)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-### 范斯向美企高层称全球主义时代结束 吁优先聘用本国劳工
-
-*2026-12-13 06:20｜更新：2026-12-13 06:35*
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92533506.jpg%3Fver%3D5467bbae&q=75)
-
-（法新社多罗12日电） 随着各国领袖齐聚迈阿密出席下周的20国集团（G20）峰会，美国副总统范斯（JD Vance）今天宣示「全球主义时代已经结束」，并敦促美国企业高层优先考量本国劳工而非外籍劳工。
-
-范斯在充满民粹「美国优先」修辞的演说中警告企业领袖，将工作机会与工厂外移至海外不再被视为「效率」，反而是种包袱。
-
-42岁的范斯近期在多场演说中阐述经济政策主张，这些演说被视为角逐2028年共和党总统提名的起手式，这也是10多年来首场没有美国总统川普参与的提名之争。
-
-这场呼吁「经济爱国主义」的演说，向出席G20峰会的各国领袖传递强烈讯息，其中包括中国、墨西哥与印度领袖，这些国家都受到川普保护主义关税政策的影响。
-
-范斯说：「我们绝不会回到过去那种把关厂视为效率的时代…也不会回到告诉这个国家的创造者，说失去工作某种程度上是进步代价的时代。」
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[范斯向美企高层称全球主义时代结束 吁优先聘用本国劳工](https://www.swissinfo.ch/chi/%e8%8c%83%e6%96%af%e5%90%91%e7%be%8e%e4%bc%81%e9%ab%98%e5%b1%82%e7%a7%b0%e5%85%a8%e7%90%83%e4%b8%bb%e4%b9%89%e6%97%b6%e4%bb%a3%e7%bb%93%e6%9d%9f-%e5%90%81%e4%bc%98%e5%85%88%e8%81%98%e7%94%a8%e6%9c%ac%e5%9b%bd%e5%8a%b3%e5%b7%a5/92533519)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
 ### 支持与反对以色列新政府集会同日登场　数千人齐聚特拉维夫
 
 *2026-12-13 04:50｜更新：2026-12-13 05:10*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92533433.jpg%3Fver%3Dd1f7386c&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92533433.jpg?w=1200&ssl=1&quality=75)
 
 （法新社特拉维夫12日电） 数以千计以色列民众今天在特拉维夫（Tel Aviv）举行立场相左的集会，分别表达对新任总理艾森科特（Gadi Eisenkot）政府的支持与反对。前总理尼坦雅胡（Benjamin Netanyahu）则呼吁支持者站出来，「让你们的声音被听见」。
 
 法新社报导，尼坦雅胡先前号召支持者前往特拉维夫的凯普兰街（Kaplan Street）集会。这条街具有特殊政治意义，2023年，这里曾是民众反对尼坦雅胡削弱司法独立的大型示威活动主要场地之一。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 尼坦雅胡透过影片向支持者表示，「我要告诉你们，我与你们站在一起，我将继续与你们并肩，也会继续带领你们。」
 
@@ -156,7 +26,7 @@
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
-> 原文出處：[支持与反对以色列新政府集会同日登场　数千人齐聚特拉维夫](https://www.swissinfo.ch/chi/%e6%94%af%e6%8c%81%e4%b8%8e%e5%8f%8d%e5%af%b9%e4%bb%a5%e8%89%b2%e5%88%97%e6%96%b0%e6%94%bf%e5%ba%9c%e9%9b%86%e4%bc%9a%e5%90%8c%e6%97%a5%e7%99%bb%e5%9c%ba%e3%80%80%e6%95%b0%e5%8d%83%e4%ba%ba%e9%bd%90%e8%81%9a%e7%89%b9%e6%8b%89%e7%bb%b4%e5%a4%ab/92533446)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+> 原文出處：[支持与反对以色列新政府集会同日登场　数千人齐聚特拉维夫](https://www.swissinfo.ch/chi/%e6%94%af%e6%8c%81%e4%b8%8e%e5%8f%8d%e5%af%b9%e4%bb%a5%e8%89%b2%e5%88%97%e6%96%b0%e6%94%bf%e5%ba%9c%e9%9b%86%e4%bc%9a%e5%90%8c%e6%97%a5%e7%99%bb%e5%9c%ba%e3%80%80%e6%95%b0%e5%8d%83%e4%ba%ba%e9%bd%90%e8%81%9a%e7%89%b9%e6%8b%89%e7%bb%b4%e5%a4%ab/92533446)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -164,11 +34,13 @@
 
 *2026-12-13 04:05｜更新：2026-12-13 04:35*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92533377.jpg%3Fver%3D39c88ace&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92533377.jpg?w=1200&ssl=1&quality=75)
 
 （法新社西棕榈滩12日电） 美国总统川普今天表示，华府并未计划对古巴采取迫在眉睫的军事行动。媒体先前报导，川普政府已敦促古巴共产党领导人在可能发生的军事入侵前流亡海外。
 
 记者询问他是否将做出对古巴采取军事行动的决定，川普表示，「我们还没考虑到这一步，古巴当前处境已相当艰难」。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 不过，川普提到，在美国实施燃油禁运之际，古巴正面临能源危机。他说，「在不久的将来，古巴可能会有事情发生」，但没有进一步说明。
 
@@ -182,7 +54,7 @@
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
-> 原文出處：[古巴局势动荡　川普：暂无计划采取军事行动](https://www.swissinfo.ch/chi/%e5%8f%a4%e5%b7%b4%e5%b1%80%e5%8a%bf%e5%8a%a8%e8%8d%a1%e3%80%80%e5%b7%9d%e6%99%ae%ef%bc%9a%e6%9a%82%e6%97%a0%e8%ae%a1%e5%88%92%e9%87%87%e5%8f%96%e5%86%9b%e4%ba%8b%e8%a1%8c%e5%8a%a8/92533390)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+> 原文出處：[古巴局势动荡　川普：暂无计划采取军事行动](https://www.swissinfo.ch/chi/%e5%8f%a4%e5%b7%b4%e5%b1%80%e5%8a%bf%e5%8a%a8%e8%8d%a1%e3%80%80%e5%b7%9d%e6%99%ae%ef%bc%9a%e6%9a%82%e6%97%a0%e8%ae%a1%e5%88%92%e9%87%87%e5%8f%96%e5%86%9b%e4%ba%8b%e8%a1%8c%e5%8a%a8/92533390)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -190,11 +62,13 @@
 
 *2026-12-13 04:05｜更新：2026-12-13 04:36*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92533391.jpg%3Fver%3Dd6a575f6&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92533391.jpg?w=1200&ssl=1&quality=75)
 
 （法新社圣荷西12日电） 尼加拉瓜总统奥蒂嘉（Daniel Ortega）从2007年掌权至今。根据消息人士与流亡尼加拉瓜人所经营的媒体披露，这名81岁强人正面临健康危机。
 
 奥蒂嘉上一次出席公开场合是11月10日偕夫人、共同总统穆丽优（Rosario Murillo）参加一场活动。当时，奥蒂嘉就显得走路吃力，仅说了几句话，且似乎把手上的花束误认为麦克风。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 在这场活动之前，他就超过两个月没出现在公众视野。这是他2007年重新掌权以来，未公开露面最长的一段时间。
 
@@ -214,7 +88,7 @@
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
-> 原文出處：[近1个月没公开现身 尼加拉瓜强人总统住院](https://www.swissinfo.ch/chi/%e8%bf%911%e4%b8%aa%e6%9c%88%e6%b2%a1%e5%85%ac%e5%bc%80%e7%8e%b0%e8%ba%ab-%e5%b0%bc%e5%8a%a0%e6%8b%89%e7%93%9c%e5%bc%ba%e4%ba%ba%e6%80%bb%e7%bb%9f%e4%bd%8f%e9%99%a2/92533404)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+> 原文出處：[近1个月没公开现身 尼加拉瓜强人总统住院](https://www.swissinfo.ch/chi/%e8%bf%911%e4%b8%aa%e6%9c%88%e6%b2%a1%e5%85%ac%e5%bc%80%e7%8e%b0%e8%ba%ab-%e5%b0%bc%e5%8a%a0%e6%8b%89%e7%93%9c%e5%bc%ba%e4%ba%ba%e6%80%bb%e7%bb%9f%e4%bd%8f%e9%99%a2/92533404)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -222,11 +96,13 @@
 
 *2026-12-13 03:50｜更新：2026-12-13 04:05*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92533362.jpg%3Fver%3D26018e8d&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92533362.jpg?w=1200&ssl=1&quality=75)
 
 （法新社多罗12日电） 美国总统川普准备在20国集团（G20）会谈期间，与中国国家主席习近平举行场边会晤之际，双方正寻求在明年局势可能更趋动荡之前，延长贸易休战。
 
 分析人士指出，这将是全球两大经济体领袖2026年第4次会晤，凸显双方努力维持停火状态，至少在名义上如此。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 布鲁金斯研究所（Brookings Institution）资深研究员何瑞恩（Ryan Hass）表示：「这场第4次会晤是今年的期末考，贸易休战显然将是会谈的焦点。」
 
@@ -248,7 +124,7 @@
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
-> 原文出處：[力求明年局势稳定 川习G20场边会拟延长贸易休战](https://www.swissinfo.ch/chi/%e5%8a%9b%e6%b1%82%e6%98%8e%e5%b9%b4%e5%b1%80%e5%8a%bf%e7%a8%b3%e5%ae%9a-%e5%b7%9d%e4%b9%a0g20%e5%9c%ba%e8%be%b9%e4%bc%9a%e6%8b%9f%e5%bb%b6%e9%95%bf%e8%b4%b8%e6%98%93%e4%bc%91%e6%88%98/92533375)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+> 原文出處：[力求明年局势稳定 川习G20场边会拟延长贸易休战](https://www.swissinfo.ch/chi/%e5%8a%9b%e6%b1%82%e6%98%8e%e5%b9%b4%e5%b1%80%e5%8a%bf%e7%a8%b3%e5%ae%9a-%e5%b7%9d%e4%b9%a0g20%e5%9c%ba%e8%be%b9%e4%bc%9a%e6%8b%9f%e5%bb%b6%e9%95%bf%e8%b4%b8%e6%98%93%e4%bc%91%e6%88%98/92533375)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -256,11 +132,13 @@
 
 *2026-12-13 03:20｜更新：2026-12-13 03:35*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92533333.jpg%3Fver%3D9830d855&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92533333.jpg?w=1200&ssl=1&quality=75)
 
 （法新社多罗12日电） 美国总统川普今天表示，俄罗斯总统普丁（Vladimir Putin）将透过视讯方式，参与下周举行的20国集团（G20）峰会。
 
 川普在佛罗里达州西棕榈滩（West Palm Beach）告诉记者：「普丁总统将透过视讯会议软体平台Zoom参与峰会。」
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 川普今天还说，他有信心俄罗斯总统蒲亭（Vladimir Putin）将停止让乌克兰战事升级。在此之前，俄军发动攻击击中两辆巴士，造成至少25名平民丧命。
 
@@ -278,7 +156,7 @@
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
-> 原文出處：[川普：普丁将透过Zoom参与G20峰会](https://www.swissinfo.ch/chi/%e5%b7%9d%e6%99%ae%ef%bc%9a%e6%99%ae%e4%b8%81%e5%b0%86%e9%80%8f%e8%bf%87zoom%e5%8f%82%e4%b8%8eg20%e5%b3%b0%e4%bc%9a/92533346)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+> 原文出處：[川普：普丁将透过Zoom参与G20峰会](https://www.swissinfo.ch/chi/%e5%b7%9d%e6%99%ae%ef%bc%9a%e6%99%ae%e4%b8%81%e5%b0%86%e9%80%8f%e8%bf%87zoom%e5%8f%82%e4%b8%8eg20%e5%b3%b0%e4%bc%9a/92533346)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -286,11 +164,13 @@
 
 *2026-12-13 03:20｜更新：2026-12-13 03:36*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92533347.jpg%3Fver%3Dcbd9e1e2&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92533347.jpg?w=1200&ssl=1&quality=75)
 
 （法新社雪梨13日电） 澳洲警方今天表示，有2名男子在雪梨参加音乐节后丧命，另有3人仍在医院接受治疗，情况危急。
 
 新南威尔斯州（New South Wales）警方在声明中指出，死者等人昨天都在雪梨奥林匹克公园（Sydney Olympic Park）参加音乐节活动。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 声明指出，警方今天凌晨接获通报，有一名22岁男子在音乐节期间身体不适，送医抢救后宣告不治。
 
@@ -306,7 +186,7 @@
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
-> 原文出處：[雪梨音乐节传悲剧　2人身体不适死亡、3人情况危急](https://www.swissinfo.ch/chi/%e9%9b%aa%e6%a2%a8%e9%9f%b3%e4%b9%90%e8%8a%82%e4%bc%a0%e6%82%b2%e5%89%a7%e3%80%802%e4%ba%ba%e8%ba%ab%e4%bd%93%e4%b8%8d%e9%80%82%e6%ad%bb%e4%ba%a1%e3%80%813%e4%ba%ba%e6%83%85%e5%86%b5%e5%8d%b1%e6%80%a5/92533360)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+> 原文出處：[雪梨音乐节传悲剧　2人身体不适死亡、3人情况危急](https://www.swissinfo.ch/chi/%e9%9b%aa%e6%a2%a8%e9%9f%b3%e4%b9%90%e8%8a%82%e4%bc%a0%e6%82%b2%e5%89%a7%e3%80%802%e4%ba%ba%e8%ba%ab%e4%bd%93%e4%b8%8d%e9%80%82%e6%ad%bb%e4%ba%a1%e3%80%813%e4%ba%ba%e6%83%85%e5%86%b5%e5%8d%b1%e6%80%a5/92533360)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -314,11 +194,13 @@
 
 *2026-12-13 02:50｜更新：2026-12-13 03:05*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92533286.jpg%3Fver%3D9f75bd7e&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92533286.jpg?w=1200&ssl=1&quality=75)
 
 （法新社柏林13日电） 在德国极右翼另类选择党（AfD）取得邦级政权后，全德16个邦首府出现反极右示威，约13万人上街呼吁联手推动极右翼政党违宪审查。
 
 数千名民众冒着雨雪聚集在柏林布兰登堡门前，高喊「联邦参议院，提出审查声请」等口号。随着天色渐暗，群众纷纷点亮手机手电筒，在广场上汇聚成一片灯海，齐唱反法西斯歌曲。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 另类选择党政治人物席格蒙德（Ulrich Siegmund）8日当选萨克森安哈特邦（Sachsen-Anhalt）邦长，成为二战结束以来德国首位极右翼邦长。
 
@@ -340,7 +222,7 @@ Campact执行长鲍茨（Christoph Bautz）在台上警告，另类选择党企�
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
-> 原文出處：[德国多地大规模示威　抗议极右翼势力崛起](https://www.swissinfo.ch/chi/%e5%be%b7%e5%9b%bd%e5%a4%9a%e5%9c%b0%e5%a4%a7%e8%a7%84%e6%a8%a1%e7%a4%ba%e5%a8%81%e3%80%80%e6%8a%97%e8%ae%ae%e6%9e%81%e5%8f%b3%e7%bf%bc%e5%8a%bf%e5%8a%9b%e5%b4%9b%e8%b5%b7/92533299)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+> 原文出處：[德国多地大规模示威　抗议极右翼势力崛起](https://www.swissinfo.ch/chi/%e5%be%b7%e5%9b%bd%e5%a4%9a%e5%9c%b0%e5%a4%a7%e8%a7%84%e6%a8%a1%e7%a4%ba%e5%a8%81%e3%80%80%e6%8a%97%e8%ae%ae%e6%9e%81%e5%8f%b3%e7%bf%bc%e5%8a%bf%e5%8a%9b%e5%b4%9b%e8%b5%b7/92533299)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -348,11 +230,13 @@ Campact执行长鲍茨（Christoph Bautz）在台上警告，另类选择党企�
 
 *2026-12-13 00:05｜更新：2026-12-13 00:35*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92533233.jpg%3Fver%3D40324edf&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92533233.jpg?w=1200&ssl=1&quality=75)
 
 （法新社渥太华12日电） 加拿大总理卡尼今天接待印度总理莫迪时表示，加拿大与印度已达成协议，将调降或取消超过95%贸易项目的关税，这也是加拿大推动降低对美国经济依赖的一环。
 
 两国领袖并未立即公布协议细节。卡尼（Mark Carney）称这是印度有史以来谈判达成的「最全面协议之一」，对加拿大而言也是至关重要的协议。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 莫迪（Narendra Modi）表示，这项协议「为两国经济关系立下历史性里程碑」。
 
@@ -370,7 +254,7 @@ Campact执行长鲍茨（Christoph Bautz）在台上警告，另类选择党企�
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
-> 原文出處：[降低对美依赖 加拿大与印度达成协议砍逾95%关税](https://www.swissinfo.ch/chi/%e9%99%8d%e4%bd%8e%e5%af%b9%e7%be%8e%e4%be%9d%e8%b5%96-%e5%8a%a0%e6%8b%bf%e5%a4%a7%e4%b8%8e%e5%8d%b0%e5%ba%a6%e8%be%be%e6%88%90%e5%8d%8f%e8%ae%ae%e7%a0%8d%e9%80%be95%25%e5%85%b3%e7%a8%8e/92533246)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+> 原文出處：[降低对美依赖 加拿大与印度达成协议砍逾95%关税](https://www.swissinfo.ch/chi/%e9%99%8d%e4%bd%8e%e5%af%b9%e7%be%8e%e4%be%9d%e8%b5%96-%e5%8a%a0%e6%8b%bf%e5%a4%a7%e4%b8%8e%e5%8d%b0%e5%ba%a6%e8%be%be%e6%88%90%e5%8d%8f%e8%ae%ae%e7%a0%8d%e9%80%be95%25%e5%85%b3%e7%a8%8e/92533246)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -378,11 +262,13 @@ Campact执行长鲍茨（Christoph Bautz）在台上警告，另类选择党企�
 
 *2026-12-12 22:05｜更新：2026-12-12 22:35*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92533122.jpg%3Fver%3D9f299cd9&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92533122.jpg?w=1200&ssl=1&quality=75)
 
 （法新社纽约12日电） 中国移民厨师梁杰财在美国纽约地铁遭暴力杀害，引发抗议并激起国际社会愤慨。为梁杰财家属发起的网路募款，金额今天达1220万美元。
 
 42岁的梁杰财生前在纽约布鲁克林（Brooklyn）一家粤菜餐厅工作，11月25日晚间下班后搭乘地铁返家，途中遭几名青少年找上并痛殴。他头部重伤，逾一周后于12月4日不治。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 两名分别为13岁及17岁的少年已被控谋杀，另有一名15岁少女面临较轻罪名指控。
 
@@ -398,7 +284,7 @@ GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名�
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
-> 原文出處：[梁杰财纽约遇害募款逾千万美元　近16万笔捐款响应](https://www.swissinfo.ch/chi/%e6%a2%81%e6%9d%b0%e8%b4%a2%e7%ba%bd%e7%ba%a6%e9%81%87%e5%ae%b3%e5%8b%9f%e6%ac%be%e9%80%be%e5%8d%83%e4%b8%87%e7%be%8e%e5%85%83%e3%80%80%e8%bf%9116%e4%b8%87%e7%ac%94%e6%8d%90%e6%ac%be%e5%93%8d%e5%ba%94/92533135)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+> 原文出處：[梁杰财纽约遇害募款逾千万美元　近16万笔捐款响应](https://www.swissinfo.ch/chi/%e6%a2%81%e6%9d%b0%e8%b4%a2%e7%ba%bd%e7%ba%a6%e9%81%87%e5%ae%b3%e5%8b%9f%e6%ac%be%e9%80%be%e5%8d%83%e4%b8%87%e7%be%8e%e5%85%83%e3%80%80%e8%bf%9116%e4%b8%87%e7%ac%94%e6%8d%90%e6%ac%be%e5%93%8d%e5%ba%94/92533135)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -406,11 +292,13 @@ GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名�
 
 *2026-12-12 18:20｜更新：2026-12-12 18:40*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92532801.jpg%3Fver%3D090f80ee&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92532801.jpg?w=1200&ssl=1&quality=75)
 
 （法新社加萨市12日电） 加萨（Gaza）一名孕妇与丈夫在以色列空袭中丧生后，医师团队今天成功从一名已故孕妇腹中救出男婴。
 
 加萨民防机构表示，这对夫妻是今天以军空袭造成的5名死者中的两人。以色列军方表示，夜间空袭行动击中4名巴勒斯坦伊斯兰主义组织「哈玛斯」（Hamas）成员，今天稍后又攻击另一名「军事人员」。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 民防机构表示，今天凌晨，以军轰炸加萨南部汗尤尼斯（Khan Yunis）以西地区，造成一名男子和他怀孕妻子丧生，另有3人受伤。
 
@@ -428,7 +316,7 @@ GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名�
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
-> 原文出處：[加萨孕妇遭空袭身亡　医师剖腹救出腹中婴孩](https://www.swissinfo.ch/chi/%e5%8a%a0%e8%90%a8%e5%ad%95%e5%a6%87%e9%81%ad%e7%a9%ba%e8%a2%ad%e8%ba%ab%e4%ba%a1%e3%80%80%e5%8c%bb%e5%b8%88%e5%89%96%e8%85%b9%e6%95%91%e5%87%ba%e8%85%b9%e4%b8%ad%e5%a9%b4%e5%ad%a9/92532814)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+> 原文出處：[加萨孕妇遭空袭身亡　医师剖腹救出腹中婴孩](https://www.swissinfo.ch/chi/%e5%8a%a0%e8%90%a8%e5%ad%95%e5%a6%87%e9%81%ad%e7%a9%ba%e8%a2%ad%e8%ba%ab%e4%ba%a1%e3%80%80%e5%8c%bb%e5%b8%88%e5%89%96%e8%85%b9%e6%95%91%e5%87%ba%e8%85%b9%e4%b8%ad%e5%a9%b4%e5%ad%a9/92532814)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -438,11 +326,13 @@ GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名�
 
 日本部署长程武器 北韩拟列为主要军事目标
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92532687.jpg%3Fver%3D121c4336&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92532687.jpg?w=1200&ssl=1&quality=75)
 
 （法新社首尔12日电） 北韩今天表示，将把日本长程武器部署地点列为主要军事目标，并指控日方寻求扩大先制打击能力。
 
 日本昨天不顾莫斯科警告将采取「反制措施」，在邻近俄罗斯的北海道部署25式高速滑空弹（HVGP）；此外，日本当天也公布一项支出计画，目标在5年内将年度国防预算提高至国内生产毛额（GDP）的3%。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 身为俄罗斯重要盟友的北韩随后发声，指控日本正「为随时对邻国发动先制攻击做准备」。
 
@@ -456,7 +346,7 @@ GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名�
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。
 
-> 原文出處：[日本部署长程武器　北韩拟列为主要军事目标](https://www.swissinfo.ch/chi/%e6%97%a5%e6%9c%ac%e9%83%a8%e7%bd%b2%e9%95%bf%e7%a8%8b%e6%ad%a6%e5%99%a8%e3%80%80%e5%8c%97%e9%9f%a9%e6%8b%9f%e5%88%97%e4%b8%ba%e4%b8%bb%e8%a6%81%e5%86%9b%e4%ba%8b%e7%9b%ae%e6%a0%87/92532700)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+> 原文出處：[日本部署长程武器　北韩拟列为主要军事目标](https://www.swissinfo.ch/chi/%e6%97%a5%e6%9c%ac%e9%83%a8%e7%bd%b2%e9%95%bf%e7%a8%8b%e6%ad%a6%e5%99%a8%e3%80%80%e5%8c%97%e9%9f%a9%e6%8b%9f%e5%88%97%e4%b8%ba%e4%b8%bb%e8%a6%81%e5%86%9b%e4%ba%8b%e7%9b%ae%e6%a0%87/92532700)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -464,7 +354,7 @@ GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名�
 
 *2026-12-12 14:20｜更新：2026-12-12 14:35*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92532305.jpg%3Fver%3D9cdb1140&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92532305.jpg?w=1200&ssl=1&quality=75)
 
 （法新社巴瑞克12日电） 塞尔维亚首都贝尔格勒（Belgrade）近郊一座炸药制造厂今天凌晨发生连环爆炸，政府初步估计造成11人丧生、逾1600人受伤，工厂周围住宅与建物受到大规模损毁。
 
@@ -484,7 +374,7 @@ GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名�
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
-> 原文出處：[塞尔维亚炸药厂爆炸案　当局估增至11死逾1600伤](https://www.swissinfo.ch/chi/%e5%a1%9e%e5%b0%94%e7%bb%b4%e4%ba%9a%e7%82%b8%e8%8d%af%e5%8e%82%e7%88%86%e7%82%b8%e6%a1%88%e3%80%80%e5%bd%93%e5%b1%80%e4%bc%b0%e5%a2%9e%e8%87%b311%e6%ad%bb%e9%80%be1600%e4%bc%a4/92532318)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+> 原文出處：[塞尔维亚炸药厂爆炸案　当局估增至11死逾1600伤](https://www.swissinfo.ch/chi/%e5%a1%9e%e5%b0%94%e7%bb%b4%e4%ba%9a%e7%82%b8%e8%8d%af%e5%8e%82%e7%88%86%e7%82%b8%e6%a1%88%e3%80%80%e5%bd%93%e5%b1%80%e4%bc%b0%e5%a2%9e%e8%87%b311%e6%ad%bb%e9%80%be1600%e4%bc%a4/92532318)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -492,11 +382,13 @@ GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名�
 
 *2026-12-12 14:05｜更新：2026-12-12 14:36*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92532319.jpg%3Fver%3Df3d51af1&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92532319.jpg?w=1200&ssl=1&quality=75)
 
 （法新社札波罗热12日电） 俄军袭击乌克兰两辆巴士，造成25名平民丧命；基辅另发生汽车炸弹爆炸案，造成数名乌克兰高阶军官身亡。另一方面，乌克兰总统泽伦斯基表态支持在年末假期期间实施停火。
 
 美国总统川普（Donald Trump）与克里姆林宫（Kremlin）昨天分别宣布，俄罗斯总统普丁（Vladimir Putin）已同意于新年假期期间，在乌克兰「整条战线沿线」实施两次短期停火。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 不过，克里姆林宫提及的日期并未包括泽伦斯基（Volodymyr Zelenskyy）提议的12月24日至26日。泽伦斯基表示，这段期间的停火仍在「讨论中」。
 
@@ -510,7 +402,7 @@ GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名�
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
-> 原文出處：[俄乌新年假期有望停火　乌克兰巴士遇袭25人丧命](https://www.swissinfo.ch/chi/%e4%bf%84%e4%b9%8c%e6%96%b0%e5%b9%b4%e5%81%87%e6%9c%9f%e6%9c%89%e6%9c%9b%e5%81%9c%e7%81%ab%e3%80%80%e4%b9%8c%e5%85%8b%e5%85%b0%e5%b7%b4%e5%a3%ab%e9%81%87%e8%a2%ad25%e4%ba%ba%e4%b8%a7%e5%91%bd/92532332)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+> 原文出處：[俄乌新年假期有望停火　乌克兰巴士遇袭25人丧命](https://www.swissinfo.ch/chi/%e4%bf%84%e4%b9%8c%e6%96%b0%e5%b9%b4%e5%81%87%e6%9c%9f%e6%9c%89%e6%9c%9b%e5%81%9c%e7%81%ab%e3%80%80%e4%b9%8c%e5%85%8b%e5%85%b0%e5%b7%b4%e5%a3%ab%e9%81%87%e8%a2%ad25%e4%ba%ba%e4%b8%a7%e5%91%bd/92532332)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -518,11 +410,13 @@ GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名�
 
 *2026-12-12 13:05｜更新：2026-12-12 13:45*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92532192.jpg%3Fver%3D3a8dc7dd&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92532192.jpg?w=1200&ssl=1&quality=75)
 
 （法新社巴黎12日电） 塞尔维亚首都贝尔格勒近郊一座炸药厂今天凌晨发生爆炸，造成逾1000人受伤、数人丧生后，法国总统马克宏表示准备好提供援助，保加利亚总理拉德夫则提议收治爆炸案伤患。
 
 马克宏（Emmanuel Macron）在社群媒体X平台发文说：「塞尔维亚巴瑞克（Baric）一座弹药厂发生连环爆炸，造成惨重伤亡，使我深感悲痛。若有必要，法国…已准备好提供援助。」
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 保加利亚政府新闻办公室发布声明说，拉德夫（Rumen Radev）今天提议接收塞尔维亚工厂爆炸案的伤患前往保加利亚接受治疗。
 
@@ -532,7 +426,7 @@ GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名�
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。
 
-> 原文出處：[塞尔维亚炸药厂爆炸　法国称准备援助](https://www.swissinfo.ch/chi/%e5%a1%9e%e5%b0%94%e7%bb%b4%e4%ba%9a%e7%82%b8%e8%8d%af%e5%8e%82%e7%88%86%e7%82%b8%e3%80%80%e6%b3%95%e5%9b%bd%e7%a7%b0%e5%87%86%e5%a4%87%e6%8f%b4%e5%8a%a9/92532205)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+> 原文出處：[塞尔维亚炸药厂爆炸　法国称准备援助](https://www.swissinfo.ch/chi/%e5%a1%9e%e5%b0%94%e7%bb%b4%e4%ba%9a%e7%82%b8%e8%8d%af%e5%8e%82%e7%88%86%e7%82%b8%e3%80%80%e6%b3%95%e5%9b%bd%e7%a7%b0%e5%87%86%e5%a4%87%e6%8f%b4%e5%8a%a9/92532205)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -540,11 +434,13 @@ GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名�
 
 *2026-12-12 11:05｜更新：2026-12-12 11:35*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92531898.jpg%3Fver%3Db8520948&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92531898.jpg?w=1200&ssl=1&quality=75)
 
 （法新社丹林12日电） 法新社记者目击，遭马来西亚经海路遣返的第2批近1500名缅甸移民已抵达母国。外界忧心，他们回到饱受战火蹂躏的缅甸后恐遭遇危险。
 
 马来西亚政府表示，这支遣送移民船队本月7日晚间从大马西部红土坎海军基地（Lumut Naval Base）启航，船上载有1265名男子、152名女子，以及年龄介于13至17岁的26名男孩与7名女孩。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 一位不愿具名的海军军官透露，3艘载有1450名移民的缅甸海军船舰，已停泊在缅甸旧都仰光（Yangon）以南的丹林（Thanlyin）。
 
@@ -558,7 +454,7 @@ GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名�
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
-> 原文出處：[近1500名缅甸移民遭马来西亚遣返　已抵达母国](https://www.swissinfo.ch/chi/%e8%bf%911500%e5%90%8d%e7%bc%85%e7%94%b8%e7%a7%bb%e6%b0%91%e9%81%ad%e9%a9%ac%e6%9d%a5%e8%a5%bf%e4%ba%9a%e9%81%a3%e8%bf%94%e3%80%80%e5%b7%b2%e6%8a%b5%e8%be%be%e6%af%8d%e5%9b%bd/92531911)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+> 原文出處：[近1500名缅甸移民遭马来西亚遣返　已抵达母国](https://www.swissinfo.ch/chi/%e8%bf%911500%e5%90%8d%e7%bc%85%e7%94%b8%e7%a7%bb%e6%b0%91%e9%81%ad%e9%a9%ac%e6%9d%a5%e8%a5%bf%e4%ba%9a%e9%81%a3%e8%bf%94%e3%80%80%e5%b7%b2%e6%8a%b5%e8%be%be%e6%af%8d%e5%9b%bd/92531911)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -566,11 +462,13 @@ GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名�
 
 *2026-12-12 10:50｜更新：2026-12-12 11:05*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92531754.jpg%3Fver%3D88e43f9a&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92531754.jpg?w=1200&ssl=1&quality=75)
 
 （法新社贝尔格勒12日电） 塞尔维亚首都贝尔格勒（Belgrade）近郊一座炸药厂夜间发生强烈爆炸、造成大范围破坏，紧急救援部门今天通报「约700人受伤、数人丧生」，罹难者包含1名消防员。 塞尔维亚内政部紧急救援部门负责人乔西奇（Luka Causic）表示：「我可以证实有人员丧生，包含1名消防队员殉职。截至目前约700人受伤。」 乔西奇指出，这起爆炸案对炸药厂和周边住宅建筑造成严重损毁，但未说明具体爆炸原因。
 
 距离贝尔格勒西南方约28公里的炸药工厂在今天凌晨3时30分左右发生巨大爆炸。贝尔格勒紧急医疗中心医师阿尔塞尼耶维奇（Vladimir Arsenijevic）告诉国营的塞尔维亚广播电视台（RTS），该院迄今已收治至少300名伤患。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 贝尔格勒市政经理丘奇科维奇（Miroslav Cuckovic）表示，爆炸发生在塞尔维亚首都西南郊城镇巴瑞克（Baric）。他说，爆炸引发的大火吞噬另一座工厂和一处停放卡车的停车场。
 
@@ -584,7 +482,7 @@ GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名�
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
-> 原文出處：[塞尔维亚炸药厂爆炸案　增至约700伤](https://www.swissinfo.ch/chi/%e5%a1%9e%e5%b0%94%e7%bb%b4%e4%ba%9a%e7%82%b8%e8%8d%af%e5%8e%82%e7%88%86%e7%82%b8%e6%a1%88%e3%80%80%e5%a2%9e%e8%87%b3%e7%ba%a6700%e4%bc%a4/92531767)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+> 原文出處：[塞尔维亚炸药厂爆炸案　增至约700伤](https://www.swissinfo.ch/chi/%e5%a1%9e%e5%b0%94%e7%bb%b4%e4%ba%9a%e7%82%b8%e8%8d%af%e5%8e%82%e7%88%86%e7%82%b8%e6%a1%88%e3%80%80%e5%a2%9e%e8%87%b3%e7%ba%a6700%e4%bc%a4/92531767)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -592,11 +490,13 @@ GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名�
 
 *2026-12-12 10:50｜更新：2026-12-12 11:06*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92531768.jpg%3Fver%3Dc9a48301&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92531768.jpg?w=1200&ssl=1&quality=75)
 
 （法新社贝尔格勒12日电） 塞尔维亚首都贝尔格勒近郊一座炸药厂夜间发生强烈爆炸、造成大范围破坏，紧急救援部门今天通报「约700人受伤、数人丧生」。欧盟执委会主席范德赖恩表示愿向塞尔维亚提供「任何必要的协助」。
 
 法新社报导，塞尔维亚内政部紧急救援部门负责人乔西奇（Luka Causic）表示：「我可以证实有人员丧生，包含1名消防队员殉职。截至目前约700人受伤。」
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 乔西奇指出，这起爆炸案对炸药厂和周边住宅建筑造成严重损毁，但未说明具体爆炸原因。
 
@@ -608,7 +508,7 @@ GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名�
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
-> 原文出處：[塞尔维亚炸药厂爆炸案　欧盟执委会主席称愿提供必要协助](https://www.swissinfo.ch/chi/%e5%a1%9e%e5%b0%94%e7%bb%b4%e4%ba%9a%e7%82%b8%e8%8d%af%e5%8e%82%e7%88%86%e7%82%b8%e6%a1%88%e3%80%80%e6%ac%a7%e7%9b%9f%e6%89%a7%e5%a7%94%e4%bc%9a%e4%b8%bb%e5%b8%ad%e7%a7%b0%e6%84%bf%e6%8f%90%e4%be%9b%e5%bf%85%e8%a6%81%e5%8d%8f%e5%8a%a9/92531781)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+> 原文出處：[塞尔维亚炸药厂爆炸案　欧盟执委会主席称愿提供必要协助](https://www.swissinfo.ch/chi/%e5%a1%9e%e5%b0%94%e7%bb%b4%e4%ba%9a%e7%82%b8%e8%8d%af%e5%8e%82%e7%88%86%e7%82%b8%e6%a1%88%e3%80%80%e6%ac%a7%e7%9b%9f%e6%89%a7%e5%a7%94%e4%bc%9a%e4%b8%bb%e5%b8%ad%e7%a7%b0%e6%84%bf%e6%8f%90%e4%be%9b%e5%bf%85%e8%a6%81%e5%8d%8f%e5%8a%a9/92531781)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -618,17 +518,19 @@ GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名�
 
 法新：加泰隆尼亚独立运动流亡领袖返抵西班牙
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92531665.jpg%3Fver%3Dbbc81133&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92531665.jpg?w=1200&ssl=1&quality=75)
 
 （法新社巴塞隆纳12日电） 获得西班牙法院特赦后，加泰隆尼亚分离主义领袖普伊格蒙特今天搭机返抵巴塞隆纳。他在领导加泰隆尼亚独立行动失败后流亡，离开西班牙9年多后终于重返故土。
 
 普伊格蒙特（Carles Puigdemont）2017年为避免被逮捕而逃往比利时，他今天上午约10时（台湾时间12日下午5时）抵达加泰隆尼亚首府巴塞隆纳，随后前往加泰隆尼亚自治区议会，预计在那里接受支持者的正式欢迎。
 
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
 在 Google 上优先显示 Swissinfo
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。
 
-> 原文出處：[法新：加泰隆尼亚独立运动流亡领袖返抵西班牙](https://www.swissinfo.ch/chi/%e6%b3%95%e6%96%b0%ef%bc%9a%e5%8a%a0%e6%b3%b0%e9%9a%86%e5%b0%bc%e4%ba%9a%e7%8b%ac%e7%ab%8b%e8%bf%90%e5%8a%a8%e6%b5%81%e4%ba%a1%e9%a2%86%e8%a2%96%e8%bf%94%e6%8a%b5%e8%a5%bf%e7%8f%ad%e7%89%99/92531678)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+> 原文出處：[法新：加泰隆尼亚独立运动流亡领袖返抵西班牙](https://www.swissinfo.ch/chi/%e6%b3%95%e6%96%b0%ef%bc%9a%e5%8a%a0%e6%b3%b0%e9%9a%86%e5%b0%bc%e4%ba%9a%e7%8b%ac%e7%ab%8b%e8%bf%90%e5%8a%a8%e6%b5%81%e4%ba%a1%e9%a2%86%e8%a2%96%e8%bf%94%e6%8a%b5%e8%a5%bf%e7%8f%ad%e7%89%99/92531678)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -636,11 +538,13 @@ GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名�
 
 *2026-12-12 10:20｜更新：2026-12-12 10:36*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92531679.jpg%3Fver%3D939451b3&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92531679.jpg?w=1200&ssl=1&quality=75)
 
 （法新社贝尔格勒12日电） 塞尔维亚石油公司NIS表示，美国再次核发制裁豁免许可证，允许该公司继续营运。
 
 尽管NIS因多数股权由俄罗斯持有而遭美国制裁，但美国延长制裁豁免，允许该公司继续进口原油，并营运塞尔维亚唯一的炼油厂。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 美国财政部外国资产管制办公室（OFAC）核发的许可证原定昨天午夜到期，现已延长至明年1月15日。
 
@@ -658,7 +562,7 @@ MOL集团策略长巴克萨（Gyorgy Bacsa）本周稍早向中欧媒体「维�
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
-> 原文出處：[美再延长塞尔维亚俄资石油公司制裁豁免](https://www.swissinfo.ch/chi/%e7%be%8e%e5%86%8d%e5%bb%b6%e9%95%bf%e5%a1%9e%e5%b0%94%e7%bb%b4%e4%ba%9a%e4%bf%84%e8%b5%84%e7%9f%b3%e6%b2%b9%e5%85%ac%e5%8f%b8%e5%88%b6%e8%a3%81%e8%b1%81%e5%85%8d/92531692)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+> 原文出處：[美再延长塞尔维亚俄资石油公司制裁豁免](https://www.swissinfo.ch/chi/%e7%be%8e%e5%86%8d%e5%bb%b6%e9%95%bf%e5%a1%9e%e5%b0%94%e7%bb%b4%e4%ba%9a%e4%bf%84%e8%b5%84%e7%9f%b3%e6%b2%b9%e5%85%ac%e5%8f%b8%e5%88%b6%e8%a3%81%e8%b1%81%e5%85%8d/92531692)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -666,11 +570,13 @@ MOL集团策略长巴克萨（Gyorgy Bacsa）本周稍早向中欧媒体「维�
 
 *2026-12-12 09:05｜更新：2026-12-12 09:35*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92531472.jpg%3Fver%3Dc3345227&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92531472.jpg?w=1200&ssl=1&quality=75)
 
 （法新社市川12日电） 数以百计粉丝今天齐聚日本千叶县市川市动植物园，悼念突然离世的日本猕猴宝宝Panchi君。它生前紧抱绒毛玩偶寻求陪伴、试图融入猴群的故事，感动全球无数人的心。
 
 Panchi君年仅16个月便离世。动物园昨天公布它的死讯，消息传出后，社群媒体涌现大量震惊与惋惜的留言。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 Panchi君出生后遭母亲遗弃，也不被其他同伴接纳，为寻求安慰，它紧紧抱着一个来自宜家家居（IKEA）的红毛猩猩绒毛玩偶，并因此在网路上爆红。
 
@@ -688,7 +594,7 @@ Panchi君出生后遭母亲遗弃，也不被其他同伴接纳，为寻求安�
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
-> 原文出處：[日本爆红猕猴宝宝Panchi猝逝　粉丝含泪哀悼](https://www.swissinfo.ch/chi/%e6%97%a5%e6%9c%ac%e7%88%86%e7%ba%a2%e7%8c%95%e7%8c%b4%e5%ae%9d%e5%ae%9dpanchi%e7%8c%9d%e9%80%9d%e3%80%80%e7%b2%89%e4%b8%9d%e5%90%ab%e6%b3%aa%e5%93%80%e6%82%bc/92531485)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+> 原文出處：[日本爆红猕猴宝宝Panchi猝逝　粉丝含泪哀悼](https://www.swissinfo.ch/chi/%e6%97%a5%e6%9c%ac%e7%88%86%e7%ba%a2%e7%8c%95%e7%8c%b4%e5%ae%9d%e5%ae%9dpanchi%e7%8c%9d%e9%80%9d%e3%80%80%e7%b2%89%e4%b8%9d%e5%90%ab%e6%b3%aa%e5%93%80%e6%82%bc/92531485)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -696,11 +602,13 @@ Panchi君出生后遭母亲遗弃，也不被其他同伴接纳，为寻求安�
 
 *2026-12-12 08:05｜更新：2026-12-12 08:35*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92531320.jpg%3Fver%3D39822dd6&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92531320.jpg?w=1200&ssl=1&quality=75)
 
 （法新社华盛顿12日电） 根据美国白宫11日公布的备忘录，总统川普要求各个联邦政府非军事机关在90天内评估连网系统面临的资安风险。
 
 法新社报导，川普在备忘录中指出，美国关键基础设施的许多数位系统已经老旧，愈来愈容易遭受网路攻击。随着人工智慧（AI）技术快速发展，近几个月来网路威胁也日益升高。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 这份备忘录延续川普6月发布、要求运用AI强化资安的行政命令，但未提及自12月初以来，导致数个州失业保险服务中断的网攻事件。
 
@@ -718,7 +626,7 @@ Panchi君出生后遭母亲遗弃，也不被其他同伴接纳，为寻求安�
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
-> 原文出處：[AI技术助长网攻风险　川普要求联邦机关盘点资安漏洞](https://www.swissinfo.ch/chi/ai%e6%8a%80%e6%9c%af%e5%8a%a9%e9%95%bf%e7%bd%91%e6%94%bb%e9%a3%8e%e9%99%a9%e3%80%80%e5%b7%9d%e6%99%ae%e8%a6%81%e6%b1%82%e8%81%94%e9%82%a6%e6%9c%ba%e5%85%b3%e7%9b%98%e7%82%b9%e8%b5%84%e5%ae%89%e6%bc%8f%e6%b4%9e/92531333)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+> 原文出處：[AI技术助长网攻风险　川普要求联邦机关盘点资安漏洞](https://www.swissinfo.ch/chi/ai%e6%8a%80%e6%9c%af%e5%8a%a9%e9%95%bf%e7%bd%91%e6%94%bb%e9%a3%8e%e9%99%a9%e3%80%80%e5%b7%9d%e6%99%ae%e8%a6%81%e6%b1%82%e8%81%94%e9%82%a6%e6%9c%ba%e5%85%b3%e7%9b%98%e7%82%b9%e8%b5%84%e5%ae%89%e6%bc%8f%e6%b4%9e/92531333)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -726,11 +634,13 @@ Panchi君出生后遭母亲遗弃，也不被其他同伴接纳，为寻求安�
 
 *2026-12-12 07:05｜更新：2026-12-12 07:40*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92531059.jpg%3Fver%3Ddf8de84d&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92531059.jpg?w=1200&ssl=1&quality=75)
 
 （法新社华盛顿11日电） 「纽约时报」与「大西洋月刊」（The Atlantic）今天分别报导，美国总统川普政府以军事干预为威胁，呼吁古巴领导阶层流亡海外；大西洋月刊更指出，美军可能在今年底前采取行动。
 
 川普政府过去曾暗示可能推翻古巴共产党政权，美国国务卿一度还呼吁古巴民众与美国情报机构合作。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 大西洋月刊引述「6名熟悉相关规画的人士」报导：「旨在更迭古巴高层领导人的军事行动计画，目前正等待国务卿卢比欧（Marco Rubio）与川普总统批准。」
 
@@ -750,7 +660,7 @@ Panchi君出生后遭母亲遗弃，也不被其他同伴接纳，为寻求安�
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
-> 原文出處：[传川普政府施压古巴领导层 不排除年底前军事干预](https://www.swissinfo.ch/chi/%e4%bc%a0%e5%b7%9d%e6%99%ae%e6%94%bf%e5%ba%9c%e6%96%bd%e5%8e%8b%e5%8f%a4%e5%b7%b4%e9%a2%86%e5%af%bc%e5%b1%82-%e4%b8%8d%e6%8e%92%e9%99%a4%e5%b9%b4%e5%ba%95%e5%89%8d%e5%86%9b%e4%ba%8b%e5%b9%b2%e9%a2%84/92531072)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+> 原文出處：[传川普政府施压古巴领导层 不排除年底前军事干预](https://www.swissinfo.ch/chi/%e4%bc%a0%e5%b7%9d%e6%99%ae%e6%94%bf%e5%ba%9c%e6%96%bd%e5%8e%8b%e5%8f%a4%e5%b7%b4%e9%a2%86%e5%af%bc%e5%b1%82-%e4%b8%8d%e6%8e%92%e9%99%a4%e5%b9%b4%e5%ba%95%e5%89%8d%e5%86%9b%e4%ba%8b%e5%b9%b2%e9%a2%84/92531072)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -760,11 +670,13 @@ Panchi君出生后遭母亲遗弃，也不被其他同伴接纳，为寻求安�
 
 塞尔维亚炸药厂传爆炸 当局下令附近居民撤离
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92531073.jpg%3Fver%3D736401ef&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92531073.jpg?w=1200&ssl=1&quality=75)
 
 （法新社塞尔维亚贝尔格勒12日电） 塞尔维亚首都贝尔格勒西南方一座炸药工厂夜间传出多起爆炸声，地方政府今天表示，他们已宣布紧急状态并下令附近居民撤离。根据医护消息人士说法，大约300人受伤。
 
 欧布瑞诺瓦奇市（Obrenovac）宣布紧急状态，呼吁位于「第一火花」（Prva Iskra）炸药工厂附近的巴瑞克（Baric）聚落居民立即撤离。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 市府在社群媒体上表示：「鉴于目前情势，欧布瑞诺瓦奇市辖区已宣布紧急状态。」
 
@@ -776,7 +688,7 @@ Panchi君出生后遭母亲遗弃，也不被其他同伴接纳，为寻求安�
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。
 
-> 原文出處：[塞尔维亚炸药厂传爆炸 当局下令附近居民撤离](https://www.swissinfo.ch/chi/%e5%a1%9e%e5%b0%94%e7%bb%b4%e4%ba%9a%e7%82%b8%e8%8d%af%e5%8e%82%e4%bc%a0%e7%88%86%e7%82%b8-%e5%bd%93%e5%b1%80%e4%b8%8b%e4%bb%a4%e9%99%84%e8%bf%91%e5%b1%85%e6%b0%91%e6%92%a4%e7%a6%bb/92531086)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+> 原文出處：[塞尔维亚炸药厂传爆炸 当局下令附近居民撤离](https://www.swissinfo.ch/chi/%e5%a1%9e%e5%b0%94%e7%bb%b4%e4%ba%9a%e7%82%b8%e8%8d%af%e5%8e%82%e4%bc%a0%e7%88%86%e7%82%b8-%e5%bd%93%e5%b1%80%e4%b8%8b%e4%bb%a4%e9%99%84%e8%bf%91%e5%b1%85%e6%b0%91%e6%92%a4%e7%a6%bb/92531086)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -787,6 +699,8 @@ Panchi君出生后遭母亲遗弃，也不被其他同伴接纳，为寻求安�
 （法新社华盛顿11日电） 经过连日针锋相对的艰难协商后，美国国会终于在12日零时午夜期限前数小时跨越最后一道立法障碍，通过一项临时拨款法案，成功化解耶诞与新年假期的政府停摆危机。
 
 参议院正式批准这项先前已获众议院通过的法案，让大多数联邦机构的资金得以维持运作至明年3月19日。总统川普预计将在资金断炊前或截止后不久签署法案，确保任何资金空窗期都将十分短暂。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 距离上次创纪录长达43天、导致数十万联邦员工无薪可领并严重冲击公共服务的政府关门仅约一年之际，这场表决让华府在最后关头免于再次陷入混乱。川普在表决前数小时表态支持该案，大幅缓解外界对联邦服务及假期交通可能长时间受阻的担忧。
 
@@ -808,7 +722,7 @@ Panchi君出生后遭母亲遗弃，也不被其他同伴接纳，为寻求安�
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
-> 原文出處：[美国会通过拨款法案　化解耶诞前政府停摆危机](https://www.swissinfo.ch/chi/%e7%be%8e%e5%9b%bd%e4%bc%9a%e9%80%9a%e8%bf%87%e6%8b%a8%e6%ac%be%e6%b3%95%e6%a1%88%e3%80%80%e5%8c%96%e8%a7%a3%e8%80%b6%e8%af%9e%e5%89%8d%e6%94%bf%e5%ba%9c%e5%81%9c%e6%91%86%e5%8d%b1%e6%9c%ba/92530906)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+> 原文出處：[美国会通过拨款法案　化解耶诞前政府停摆危机](https://www.swissinfo.ch/chi/%e7%be%8e%e5%9b%bd%e4%bc%9a%e9%80%9a%e8%bf%87%e6%8b%a8%e6%ac%be%e6%b3%95%e6%a1%88%e3%80%80%e5%8c%96%e8%a7%a3%e8%80%b6%e8%af%9e%e5%89%8d%e6%94%bf%e5%ba%9c%e5%81%9c%e6%91%86%e5%8d%b1%e6%9c%ba/92530906)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -816,11 +730,13 @@ Panchi君出生后遭母亲遗弃，也不被其他同伴接纳，为寻求安�
 
 *2026-12-12 06:05｜更新：2026-12-12 06:35*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92530892.jpg%3Fver%3D4cb5008d&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92530892.jpg?w=1200&ssl=1&quality=75)
 
 （法新社英国卡地夫12日电） 12日凌晨在威尔斯首府卡地夫（Cardiff）举行的重量级拳王争霸战中，约书亚以多数决击败富里，夺下悬缺的世界拳击协会（WBA）超重量级拳王头衔；然而这场备受期待的「英伦内战」并未擦出预期中的精彩火花。
 
 3位裁判最终给出114-114、116-112、116-112的比分，让约书亚（Anthony Joshua）第3度登上世界拳王宝座。这场比赛过程沉闷，卡地夫千禧体育馆（Principality Stadium）座无虚席所营造的壮观氛围，与场上实际展开的对决形成鲜明对比。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 这场据报价值高达1.5亿英镑、堪称英国拳击史上最昂贵的对决，因双方频频搂抱缠斗而大失水准，12回合比赛中大部分时间都充斥着现场观众嘘声。
 
@@ -834,7 +750,7 @@ Panchi君出生后遭母亲遗弃，也不被其他同伴接纳，为寻求安�
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
-> 原文出處：[约书亚击败富里　重量级拳王「英伦大战」美中不足](https://www.swissinfo.ch/chi/%e7%ba%a6%e4%b9%a6%e4%ba%9a%e5%87%bb%e8%b4%a5%e5%af%8c%e9%87%8c%e3%80%80%e9%87%8d%e9%87%8f%e7%ba%a7%e6%8b%b3%e7%8e%8b%e3%80%8c%e8%8b%b1%e4%bc%a6%e5%a4%a7%e6%88%98%e3%80%8d%e7%be%8e%e4%b8%ad%e4%b8%8d%e8%b6%b3/92530905)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+> 原文出處：[约书亚击败富里　重量级拳王「英伦大战」美中不足](https://www.swissinfo.ch/chi/%e7%ba%a6%e4%b9%a6%e4%ba%9a%e5%87%bb%e8%b4%a5%e5%af%8c%e9%87%8c%e3%80%80%e9%87%8d%e9%87%8f%e7%ba%a7%e6%8b%b3%e7%8e%8b%e3%80%8c%e8%8b%b1%e4%bc%a6%e5%a4%a7%e6%88%98%e3%80%8d%e7%be%8e%e4%b8%ad%e4%b8%8d%e8%b6%b3/92530905)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -842,11 +758,13 @@ Panchi君出生后遭母亲遗弃，也不被其他同伴接纳，为寻求安�
 
 *2026-12-12 03:20｜更新：2026-12-12 03:35*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92530803.jpg%3Fver%3D978838f4&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92530803.jpg?w=1200&ssl=1&quality=75)
 
 （法新社华盛顿11日电） 白宫今天为川普决定在迈阿密的自家高尔夫俱乐部举办20国集团（G20）峰会辩护，表示这位美国总统不会从这场活动中获取任何私人利益。
 
 共和党籍的川普在第一任期内，也曾计划在川普国家多罗高尔夫度假村（Trump National Doral Miami）接待世界领袖，但在遭民主党人批评涉及利益冲突后作罢。他在第2任期则执意推动这项计画。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 一名白宫官员在发给法新社的声明中表示：「川普多罗高尔夫度假村将以成本价举办这场活动，不会从国务院或任何外国政府获取利润。」
 
@@ -870,7 +788,7 @@ Panchi君出生后遭母亲遗弃，也不被其他同伴接纳，为寻求安�
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
-> 原文出處：[川普自家球场办G20　白宫：不会获利](https://www.swissinfo.ch/chi/%e5%b7%9d%e6%99%ae%e8%87%aa%e5%ae%b6%e7%90%83%e5%9c%ba%e5%8a%9eg20%e3%80%80%e7%99%bd%e5%ae%ab%ef%bc%9a%e4%b8%8d%e4%bc%9a%e8%8e%b7%e5%88%a9/92530816)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+> 原文出處：[川普自家球场办G20　白宫：不会获利](https://www.swissinfo.ch/chi/%e5%b7%9d%e6%99%ae%e8%87%aa%e5%ae%b6%e7%90%83%e5%9c%ba%e5%8a%9eg20%e3%80%80%e7%99%bd%e5%ae%ab%ef%bc%9a%e4%b8%8d%e4%bc%9a%e8%8e%b7%e5%88%a9/92530816)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -878,11 +796,13 @@ Panchi君出生后遭母亲遗弃，也不被其他同伴接纳，为寻求安�
 
 *2026-12-12 02:50｜更新：2026-12-12 03:10*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92530727.jpg%3Fver%3D27a71f9d&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92530727.jpg?w=1200&ssl=1&quality=75)
 
 （法新社华盛顿11日电） 美国威斯康辛州密尔瓦基（Milwaukee）今天发生清真寺枪击案，警方表示犯嫌身上衣服有纳粹「?」字符号，犯嫌开火造成1人丧生、1人受伤，随后遭人还击身亡。
 
 这起事件发生于密尔瓦基伊斯兰宣教中心（Islamic Dawah Center）。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 密尔瓦基警察局长诺曼（Jeffrey Norman）表示，这名19岁枪手朝清真寺前方的人群开火，随后遭人拦阻，他送医后不治。
 
@@ -898,7 +818,7 @@ Panchi君出生后遭母亲遗弃，也不被其他同伴接纳，为寻求安�
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
-> 原文出處：[密尔瓦基清真寺枪击2死1伤　警方：针对性攻击事件](https://www.swissinfo.ch/chi/%e5%af%86%e5%b0%94%e7%93%a6%e5%9f%ba%e6%b8%85%e7%9c%9f%e5%af%ba%e6%9e%aa%e5%87%bb2%e6%ad%bb1%e4%bc%a4%e3%80%80%e8%ad%a6%e6%96%b9%ef%bc%9a%e9%92%88%e5%af%b9%e6%80%a7%e6%94%bb%e5%87%bb%e4%ba%8b%e4%bb%b6/92530740)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+> 原文出處：[密尔瓦基清真寺枪击2死1伤　警方：针对性攻击事件](https://www.swissinfo.ch/chi/%e5%af%86%e5%b0%94%e7%93%a6%e5%9f%ba%e6%b8%85%e7%9c%9f%e5%af%ba%e6%9e%aa%e5%87%bb2%e6%ad%bb1%e4%bc%a4%e3%80%80%e8%ad%a6%e6%96%b9%ef%bc%9a%e9%92%88%e5%af%b9%e6%80%a7%e6%94%bb%e5%87%bb%e4%ba%8b%e4%bb%b6/92530740)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -908,17 +828,19 @@ Panchi君出生后遭母亲遗弃，也不被其他同伴接纳，为寻求安�
 
 密尔瓦基清真寺枪击1死1伤 19岁犯嫌遭击毙
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92530619.jpg%3Fver%3Da945d8d5&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92530619.jpg?w=1200&ssl=1&quality=75)
 
 （法新社华盛顿11日电） 美国警方表示，一名男子今天在威斯康辛州密尔瓦基（Milwaukee）一座清真寺开枪，随后遭另一名持枪人士击毙，事后发现他身上的防弹衣有纳粹「卐」字符号。
 
 密尔瓦基警察局长诺曼（Jeffrey Norman）告诉媒体，这名19岁枪手造成一人丧生、一人受伤，之后遭人开枪制伏。
 
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
 在 Google 上优先显示 Swissinfo
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。
 
-> 原文出處：[密尔瓦基清真寺枪击1死1伤　19岁犯嫌遭击毙](https://www.swissinfo.ch/chi/%e5%af%86%e5%b0%94%e7%93%a6%e5%9f%ba%e6%b8%85%e7%9c%9f%e5%af%ba%e6%9e%aa%e5%87%bb1%e6%ad%bb1%e4%bc%a4%e3%80%8019%e5%b2%81%e7%8a%af%e5%ab%8c%e9%81%ad%e5%87%bb%e6%af%99/92530632)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+> 原文出處：[密尔瓦基清真寺枪击1死1伤　19岁犯嫌遭击毙](https://www.swissinfo.ch/chi/%e5%af%86%e5%b0%94%e7%93%a6%e5%9f%ba%e6%b8%85%e7%9c%9f%e5%af%ba%e6%9e%aa%e5%87%bb1%e6%ad%bb1%e4%bc%a4%e3%80%8019%e5%b2%81%e7%8a%af%e5%ab%8c%e9%81%ad%e5%87%bb%e6%af%99/92530632)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -928,11 +850,13 @@ Panchi君出生后遭母亲遗弃，也不被其他同伴接纳，为寻求安�
 
 美国密尔瓦基市伊斯兰中心传枪击 媒体：1死1伤
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92530495.jpg%3Fver%3D4ee86c84&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92530495.jpg?w=1200&ssl=1&quality=75)
 
 （法新社华盛顿11日电） 美国警方今天接获通报，指威斯康辛州密尔瓦基市（Milwaukee）一处伊斯兰中心发生枪击事件，随即派员前往处理。当地电视台WISN引述消息人士指出，有2人遭枪击，目击者表示，攻击者已经死亡。
 
 密尔瓦基伊斯兰协会（Islamic Society of Milwaukee）执行主任艾塔（Othman Atta）告诉WISN，他接获中心内人士通知，1名身穿迷彩服的男子试图闯入中心，但遭保全人员开枪击中。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 美国广播公司新闻网（ABC News）引述听取简报官员所提供的初步资讯报导，密尔瓦基市一处伊斯兰中心发生枪击案，造成1人死亡、1人受伤。
 
@@ -942,7 +866,7 @@ ABC News报导，攻击者据信已经死亡。（编译：徐睿承）
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。
 
-> 原文出處：[美国密尔瓦基市伊斯兰中心传枪击　媒体：1死1伤](https://www.swissinfo.ch/chi/%e7%be%8e%e5%9b%bd%e5%af%86%e5%b0%94%e7%93%a6%e5%9f%ba%e5%b8%82%e4%bc%8a%e6%96%af%e5%85%b0%e4%b8%ad%e5%bf%83%e4%bc%a0%e6%9e%aa%e5%87%bb%e3%80%80%e5%aa%92%e4%bd%93%ef%bc%9a1%e6%ad%bb1%e4%bc%a4/92530508)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+> 原文出處：[美国密尔瓦基市伊斯兰中心传枪击　媒体：1死1伤](https://www.swissinfo.ch/chi/%e7%be%8e%e5%9b%bd%e5%af%86%e5%b0%94%e7%93%a6%e5%9f%ba%e5%b8%82%e4%bc%8a%e6%96%af%e5%85%b0%e4%b8%ad%e5%bf%83%e4%bc%a0%e6%9e%aa%e5%87%bb%e3%80%80%e5%aa%92%e4%bd%93%ef%bc%9a1%e6%ad%bb1%e4%bc%a4/92530508)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -950,11 +874,13 @@ ABC News报导，攻击者据信已经死亡。（编译：徐睿承）
 
 *2026-12-11 18:35｜更新：2026-12-11 19:05*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92530017.jpg%3Fver%3De15fc6db&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92530017.jpg?w=1200&ssl=1&quality=75)
 
 （法新社巴黎11日电） 根据法新社分析飞行追踪资料，美国在俄罗斯一处核设施发生爆炸两天后，派遣一架用于侦测辐射的特殊飞机前往欧洲。
 
 这架波音WC-135「凤凰」核辐射侦测机（Boeing WC-135 Constant Phoenix）是美国3架专门收集空气中放射性微粒与气体的飞机之一，已于12月5日降落在英格兰东部的麦登豪空军基地（Mildenhall Airbase）。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 此后，这架核辐射侦测机飞往俄罗斯北部的新地岛（Novaya Zemlya）方向，至少已执行两次飞行任务。这个地区属于军事管制区，与核武器试验活动有关。
 
@@ -970,7 +896,7 @@ ABC News报导，攻击者据信已经死亡。（编译：徐睿承）
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
-> 原文出處：[美核辐射侦测机飞近俄北部军事管制区　华府未说明原因](https://www.swissinfo.ch/chi/%e7%be%8e%e6%a0%b8%e8%be%90%e5%b0%84%e4%be%a6%e6%b5%8b%e6%9c%ba%e9%a3%9e%e8%bf%91%e4%bf%84%e5%8c%97%e9%83%a8%e5%86%9b%e4%ba%8b%e7%ae%a1%e5%88%b6%e5%8c%ba%e3%80%80%e5%8d%8e%e5%ba%9c%e6%9c%aa%e8%af%b4%e6%98%8e%e5%8e%9f%e5%9b%a0/92530030)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+> 原文出處：[美核辐射侦测机飞近俄北部军事管制区　华府未说明原因](https://www.swissinfo.ch/chi/%e7%be%8e%e6%a0%b8%e8%be%90%e5%b0%84%e4%be%a6%e6%b5%8b%e6%9c%ba%e9%a3%9e%e8%bf%91%e4%bf%84%e5%8c%97%e9%83%a8%e5%86%9b%e4%ba%8b%e7%ae%a1%e5%88%b6%e5%8c%ba%e3%80%80%e5%8d%8e%e5%ba%9c%e6%9c%aa%e8%af%b4%e6%98%8e%e5%8e%9f%e5%9b%a0/92530030)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -980,11 +906,13 @@ ABC News报导，攻击者据信已经死亡。（编译：徐睿承）
 
 基辅汽车爆炸案酿4死含军官 乌克兰指控俄罗斯策划
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92528991.jpg%3Fver%3D73b789cb&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92528991.jpg?w=1200&ssl=1&quality=75)
 
 （法新社基辅11日电） 乌克兰首都基辅市中心今天发生一起汽车爆炸事件，造成4人丧生，死者包括军方高阶官员，乌克兰指控，俄罗斯是幕后黑手。
 
 法新社报导，这起爆炸事件发生于上午接近中午时分，地点在基辅热门地段维利卡・日托米尔斯卡街（Velyka Zhytomyrska Street），附近有多间大使馆及餐厅。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 法新社记者在现场目击两具遗体，尸身旁边是一辆遭火烧得焦黑的汽车残骸。多名官员表示，这起爆炸夺走4条人命。
 
@@ -994,7 +922,7 @@ ABC News报导，攻击者据信已经死亡。（编译：徐睿承）
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。
 
-> 原文出處：[基辅汽车爆炸案酿4死含军官　乌克兰指控俄罗斯策划](https://www.swissinfo.ch/chi/%e5%9f%ba%e8%be%85%e6%b1%bd%e8%bd%a6%e7%88%86%e7%82%b8%e6%a1%88%e9%85%bf4%e6%ad%bb%e5%90%ab%e5%86%9b%e5%ae%98%e3%80%80%e4%b9%8c%e5%85%8b%e5%85%b0%e6%8c%87%e6%8e%a7%e4%bf%84%e7%bd%97%e6%96%af%e7%ad%96%e5%88%92/92529004)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+> 原文出處：[基辅汽车爆炸案酿4死含军官　乌克兰指控俄罗斯策划](https://www.swissinfo.ch/chi/%e5%9f%ba%e8%be%85%e6%b1%bd%e8%bd%a6%e7%88%86%e7%82%b8%e6%a1%88%e9%85%bf4%e6%ad%bb%e5%90%ab%e5%86%9b%e5%ae%98%e3%80%80%e4%b9%8c%e5%85%8b%e5%85%b0%e6%8c%87%e6%8e%a7%e4%bf%84%e7%bd%97%e6%96%af%e7%ad%96%e5%88%92/92529004)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1004,11 +932,13 @@ ABC News报导，攻击者据信已经死亡。（编译：徐睿承）
 
 高市早苗揭日本新5年国防支出计画 2032年前拚占GDP3%
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92528639.jpg%3Fver%3De27e515f&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92528639.jpg?w=1200&ssl=1&quality=75)
 
 （法新社东京11日电） 日本首相高市早苗今天公布为期5年的国防支出计画，目标是在2032年3月前，将年度国家安全相关支出提高至国内生产毛额（GDP）的3%。
 
 法新社报导，在日本与中国、北韩及俄罗斯等邻国关系紧张之际，高市在办公室发表谈话时表示，她致力于增加国家安全投资，以确保日本防卫能力。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 高市指出，日本政府未来5年将投入66.3兆日圆（约4110亿美元）用于国防，较现行5年期计画编列的43兆日圆大幅增加。
 
@@ -1022,7 +952,7 @@ ABC News报导，攻击者据信已经死亡。（编译：徐睿承）
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。
 
-> 原文出處：[高市早苗揭日本新5年国防支出计画　2032年前拚占GDP3%](https://www.swissinfo.ch/chi/%e9%ab%98%e5%b8%82%e6%97%a9%e8%8b%97%e6%8f%ad%e6%97%a5%e6%9c%ac%e6%96%b05%e5%b9%b4%e5%9b%bd%e9%98%b2%e6%94%af%e5%87%ba%e8%ae%a1%e7%94%bb%e3%80%802032%e5%b9%b4%e5%89%8d%e6%8b%9a%e5%8d%a0gdp3%25/92528652)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+> 原文出處：[高市早苗揭日本新5年国防支出计画　2032年前拚占GDP3%](https://www.swissinfo.ch/chi/%e9%ab%98%e5%b8%82%e6%97%a9%e8%8b%97%e6%8f%ad%e6%97%a5%e6%9c%ac%e6%96%b05%e5%b9%b4%e5%9b%bd%e9%98%b2%e6%94%af%e5%87%ba%e8%ae%a1%e7%94%bb%e3%80%802032%e5%b9%b4%e5%89%8d%e6%8b%9a%e5%8d%a0gdp3%25/92528652)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1030,11 +960,13 @@ ABC News报导，攻击者据信已经死亡。（编译：徐睿承）
 
 *2026-12-11 13:50｜更新：2026-12-11 14:10*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92528423.jpg%3Fver%3D97643ca1&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92528423.jpg?w=1200&ssl=1&quality=75)
 
 （法新社伦敦11日电） 住在美国的资安研究员兹维尔表示，他骇入6个国家的线上边境管理系统，并公布他指称属于多位知名人士的护照资料和签证申请文件，包括OpenAI执行长阿特曼、英国哈利王子夫妇及法国总统马克宏。
 
 兹维尔（Eaton Zveare）近日在伦敦一场网路安全会议上发表他的发现。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 他的说法促使英国政府展开调查。一名政府发言人告诉法新社，当局正「紧急调查英国公民的资料可能从国际资料库外泄」一事。
 
@@ -1060,7 +992,7 @@ ABC News报导，攻击者据信已经死亡。（编译：徐睿承）
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
-> 原文出處：[6国系统疑遭骇　王室成员与世界领袖出入境文件被公布](https://www.swissinfo.ch/chi/6%e5%9b%bd%e7%b3%bb%e7%bb%9f%e7%96%91%e9%81%ad%e9%aa%87%e3%80%80%e7%8e%8b%e5%ae%a4%e6%88%90%e5%91%98%e4%b8%8e%e4%b8%96%e7%95%8c%e9%a2%86%e8%a2%96%e5%87%ba%e5%85%a5%e5%a2%83%e6%96%87%e4%bb%b6%e8%a2%ab%e5%85%ac%e5%b8%83/92528436)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+> 原文出處：[6国系统疑遭骇　王室成员与世界领袖出入境文件被公布](https://www.swissinfo.ch/chi/6%e5%9b%bd%e7%b3%bb%e7%bb%9f%e7%96%91%e9%81%ad%e9%aa%87%e3%80%80%e7%8e%8b%e5%ae%a4%e6%88%90%e5%91%98%e4%b8%8e%e4%b8%96%e7%95%8c%e9%a2%86%e8%a2%96%e5%87%ba%e5%85%a5%e5%a2%83%e6%96%87%e4%bb%b6%e8%a2%ab%e5%85%ac%e5%b8%83/92528436)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1068,11 +1000,13 @@ ABC News报导，攻击者据信已经死亡。（编译：徐睿承）
 
 *2026-12-11 13:20｜更新：2026-12-11 13:36*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92528171.jpg%3Fver%3D7d8dccf4&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92528171.jpg?w=1200&ssl=1&quality=75)
 
 （法新社巴黎11日电） 一名梦想在非洲兴建跨国铁路的铁路专家表示，他不后悔本周在巴黎一处法院外，出其不意地掴了法国亿万富豪波洛黑（Vincent Bollore）一巴掌。
 
 鲍希奥（Michel Bosio）告诉法新社：「这不是预谋的。」
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 这名80岁的工程师说：「但这是唯一能让这起陷入复杂司法程序的案件重新受到关注的方法，我毫不后悔。」
 
@@ -1100,7 +1034,7 @@ ABC News报导，攻击者据信已经死亡。（编译：徐睿承）
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
-> 原文出處：[巴黎法院外掌掴法国亿万富豪　80岁铁路专家称毫不后悔](https://www.swissinfo.ch/chi/%e5%b7%b4%e9%bb%8e%e6%b3%95%e9%99%a2%e5%a4%96%e6%8e%8c%e6%8e%b4%e6%b3%95%e5%9b%bd%e4%ba%bf%e4%b8%87%e5%af%8c%e8%b1%aa%e3%80%8080%e5%b2%81%e9%93%81%e8%b7%af%e4%b8%93%e5%ae%b6%e7%a7%b0%e6%af%ab%e4%b8%8d%e5%90%8e%e6%82%94/92528184)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+> 原文出處：[巴黎法院外掌掴法国亿万富豪　80岁铁路专家称毫不后悔](https://www.swissinfo.ch/chi/%e5%b7%b4%e9%bb%8e%e6%b3%95%e9%99%a2%e5%a4%96%e6%8e%8c%e6%8e%b4%e6%b3%95%e5%9b%bd%e4%ba%bf%e4%b8%87%e5%af%8c%e8%b1%aa%e3%80%8080%e5%b2%81%e9%93%81%e8%b7%af%e4%b8%93%e5%ae%b6%e7%a7%b0%e6%af%ab%e4%b8%8d%e5%90%8e%e6%82%94/92528184)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1108,11 +1042,13 @@ ABC News报导，攻击者据信已经死亡。（编译：徐睿承）
 
 *2026-12-11 12:35｜更新：2026-12-11 13:05*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92527928.jpg%3Fver%3D4ebd77f2&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92527928.jpg?w=1200&ssl=1&quality=75)
 
 （法新社华盛顿11日电） 随着美国总统川普下周在佛罗里达州主持20国集团（G20）领袖峰会，贸易紧张、能源安全，以及伊朗与乌克兰战争预料将成为峰会焦点。
 
 美国在担任G20轮值主席国期间，倡议「回归基本面」的作法，聚焦经济成长等议题，但这个平台迄今几未取得突破。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 除G20成员国外，川普还邀请包括越南与哈萨克在内的另外15个国家，并排除G20成员国南非，改邀波兰与会。以下是法新社检视这场峰会5大焦点。
 
@@ -1154,7 +1090,7 @@ ABC News报导，攻击者据信已经死亡。（编译：徐睿承）
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
-> 原文出處：[G20峰会下周登场　贸易、能源安全及战争成焦点](https://www.swissinfo.ch/chi/g20%e5%b3%b0%e4%bc%9a%e4%b8%8b%e5%91%a8%e7%99%bb%e5%9c%ba%e3%80%80%e8%b4%b8%e6%98%93%e3%80%81%e8%83%bd%e6%ba%90%e5%ae%89%e5%85%a8%e5%8f%8a%e6%88%98%e4%ba%89%e6%88%90%e7%84%a6%e7%82%b9/92527941)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+> 原文出處：[G20峰会下周登场　贸易、能源安全及战争成焦点](https://www.swissinfo.ch/chi/g20%e5%b3%b0%e4%bc%9a%e4%b8%8b%e5%91%a8%e7%99%bb%e5%9c%ba%e3%80%80%e8%b4%b8%e6%98%93%e3%80%81%e8%83%bd%e6%ba%90%e5%ae%89%e5%85%a8%e5%8f%8a%e6%88%98%e4%ba%89%e6%88%90%e7%84%a6%e7%82%b9/92527941)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1162,11 +1098,13 @@ ABC News报导，攻击者据信已经死亡。（编译：徐睿承）
 
 *2026-12-11 11:50｜更新：2026-12-11 12:06*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92527434.jpg%3Fver%3D959c7fb5&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92527434.jpg?w=1200&ssl=1&quality=75)
 
 （法新社德黑兰11日电） 在美伊战争加剧燃料短缺之际，伊朗今天宣布将本周六（12日）订为国定假日，以遏止流感疫情并节省燃料。在伊朗，周六是一周的首个工作日。
 
 法新社报导，伊朗先前已宣布本周三（9日）全国放假一天，以节省资源，当天政府机关及公共机构均停止办公。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 根据官媒伊朗通讯社（IRNA），伊朗政府发言人莫哈杰拉尼（Fatemeh Mohajerani）今天指出：「我们今天通过将周六列为国定假日的决定，以减少燃料使用并减缓流感传播，就像周三放假那样。」
 
@@ -1180,7 +1118,7 @@ ABC News报导，攻击者据信已经死亡。（编译：徐睿承）
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
-> 原文出處：[美伊战争加剧燃料短缺　伊朗再放国定假日节约能源](https://www.swissinfo.ch/chi/%e7%be%8e%e4%bc%8a%e6%88%98%e4%ba%89%e5%8a%a0%e5%89%a7%e7%87%83%e6%96%99%e7%9f%ad%e7%bc%ba%e3%80%80%e4%bc%8a%e6%9c%97%e5%86%8d%e6%94%be%e5%9b%bd%e5%ae%9a%e5%81%87%e6%97%a5%e8%8a%82%e7%ba%a6%e8%83%bd%e6%ba%90/92527447)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+> 原文出處：[美伊战争加剧燃料短缺　伊朗再放国定假日节约能源](https://www.swissinfo.ch/chi/%e7%be%8e%e4%bc%8a%e6%88%98%e4%ba%89%e5%8a%a0%e5%89%a7%e7%87%83%e6%96%99%e7%9f%ad%e7%bc%ba%e3%80%80%e4%bc%8a%e6%9c%97%e5%86%8d%e6%94%be%e5%9b%bd%e5%ae%9a%e5%81%87%e6%97%a5%e8%8a%82%e7%ba%a6%e8%83%bd%e6%ba%90/92527447)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1188,11 +1126,13 @@ ABC News报导，攻击者据信已经死亡。（编译：徐睿承）
 
 *2026-12-11 09:35｜更新：2026-12-11 10:05*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92526345.jpg%3Fver%3Dfaed6f7d&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92526345.jpg?w=1200&ssl=1&quality=75)
 
 （法新社华盛顿10日电） 美国司法部今天表示，前厄瓜多空军飞官库恩卡（Augusto Borys Reyes Cuenca）因未经授权，向中国军方飞行员提供战斗训练，已经遭到逮捕。
 
 法新社报导，库恩卡现年49岁，具有美国及厄瓜多双重国籍。美国司法部发表声明指出，基于美国提出的引渡要求，库恩卡已在厄瓜多遭到逮捕。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 库恩卡被控违反美国「武器出口管制法」（Arms Export Control Act，AECA），向中国提供国防相关服务。
 
@@ -1210,7 +1150,7 @@ ABC News报导，攻击者据信已经死亡。（编译：徐睿承）
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
-> 原文出處：[应美国引渡要求　厄瓜多逮捕涉训练中国空军前飞官](https://www.swissinfo.ch/chi/%e5%ba%94%e7%be%8e%e5%9b%bd%e5%bc%95%e6%b8%a1%e8%a6%81%e6%b1%82%e3%80%80%e5%8e%84%e7%93%9c%e5%a4%9a%e9%80%ae%e6%8d%95%e6%b6%89%e8%ae%ad%e7%bb%83%e4%b8%ad%e5%9b%bd%e7%a9%ba%e5%86%9b%e5%89%8d%e9%a3%9e%e5%ae%98/92526358)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+> 原文出處：[应美国引渡要求　厄瓜多逮捕涉训练中国空军前飞官](https://www.swissinfo.ch/chi/%e5%ba%94%e7%be%8e%e5%9b%bd%e5%bc%95%e6%b8%a1%e8%a6%81%e6%b1%82%e3%80%80%e5%8e%84%e7%93%9c%e5%a4%9a%e9%80%ae%e6%8d%95%e6%b6%89%e8%ae%ad%e7%bb%83%e4%b8%ad%e5%9b%bd%e7%a9%ba%e5%86%9b%e5%89%8d%e9%a3%9e%e5%ae%98/92526358)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1220,11 +1160,13 @@ ABC News报导，攻击者据信已经死亡。（编译：徐睿承）
 
 英国10月经济意外零成长 人工智慧热潮助力恐消退
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92525742.jpg%3Fver%3Da43d4a20&q=75)
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92525742.jpg?w=1200&ssl=1&quality=75)
 
 （法新社伦敦11日电） 英国今天公布的官方数据显示，英国10月经济意外零成长，表现不如分析师预期的0.1%成长率，也不如9月的0.2%增幅。
 
 法新社报导，英国经济今年大致展现韧性，受惠于人工智慧（AI）热潮带动的支出，得以抵御能源价格上涨及美伊战争造成的其他干扰。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 但分析师警告，随着通膨及借贷成本上升冲击家庭，这股助力恐在年底前逐渐消退。
 
@@ -1232,7 +1174,7 @@ ABC News报导，攻击者据信已经死亡。（编译：徐睿承）
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。
 
-> 原文出處：[英国10月经济意外零成长　人工智慧热潮助力恐消退](https://www.swissinfo.ch/chi/%e8%8b%b1%e5%9b%bd10%e6%9c%88%e7%bb%8f%e6%b5%8e%e6%84%8f%e5%a4%96%e9%9b%b6%e6%88%90%e9%95%bf%e3%80%80%e4%ba%ba%e5%b7%a5%e6%99%ba%e6%85%a7%e7%83%ad%e6%bd%ae%e5%8a%a9%e5%8a%9b%e6%81%90%e6%b6%88%e9%80%80/92525755)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+> 原文出處：[英国10月经济意外零成长　人工智慧热潮助力恐消退](https://www.swissinfo.ch/chi/%e8%8b%b1%e5%9b%bd10%e6%9c%88%e7%bb%8f%e6%b5%8e%e6%84%8f%e5%a4%96%e9%9b%b6%e6%88%90%e9%95%bf%e3%80%80%e4%ba%ba%e5%b7%a5%e6%99%ba%e6%85%a7%e7%83%ad%e6%bd%ae%e5%8a%a9%e5%8a%9b%e6%81%90%e6%b6%88%e9%80%80/92525755)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1242,9 +1184,7 @@ ABC News报导，攻击者据信已经死亡。（编译：徐睿承）
 
 瑞士国家银行再次将 基准利率 维持在0%不变，并表示必要时将干预 外汇 市场。尽管中期通胀压力仅略有上升，但央行已注意到通胀势头开始扩大，因此小幅上调了未来三年的 通胀 预期。央行同时预计，瑞士今年经济增长1.7%，2027年增长1.5%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2F578ae905f1d9909b81b596747c94a45699406f67-92517757.jpg%3Fver%3Dbc8e5776&q=75" alt="瑞士央行维持零利率不变"></div>
-
-<p align="center"><em>瑞士央行维持零利率不变</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/578ae905f1d9909b81b596747c94a45699406f67-92517757.jpg?w=1200&ssl=1&quality=75" alt="瑞士央行维持零利率不变"></div><p align="center"><em>瑞士央行维持零利率不变</em></p>
 
 12月10日，瑞士央行在季度货币政策评估中宣布，仍准备在“必要时”干预外汇市场。自9月上次货币政策会议以来，中期通胀压力仅略有上升。
 
@@ -1256,11 +1196,11 @@ ABC News报导，攻击者据信已经死亡。（编译：徐睿承）
 
 瑞士央行此次决定维持利率不变并不令人意外。此前，接受瑞士AWP财经通讯社调查的绝大多数经济学家都预计央行会作出这一决定。
 
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75" alt="符合JTI标准"></div>
-
-<p align="center"><em>符合JTI标准</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=1200&ssl=1&quality=75" alt="符合JTI标准"></div><p align="center"><em>符合JTI标准</em></p>
 
 相关内容: 瑞士资讯SWI swissinfo.ch得到新闻信任计划的认证
 
@@ -1268,7 +1208,7 @@ ABC News报导，攻击者据信已经死亡。（编译：徐睿承）
 
 请加入我们！如果您想就本文涉及的话题展开新的讨论，或者想向我们反映您发现的事实错误，请发邮件给我们： chinese@swissinfo.ch 。
 
-> 原文出處：[瑞士央行将基准利率维持在0%](https://www.swissinfo.ch/chi/%e7%91%9e%e5%a3%ab%e7%bb%8f%e6%b5%8e/%e7%91%9e%e5%a3%ab%e5%a4%ae%e8%a1%8c%e5%b0%86%e5%9f%ba%e5%87%86%e5%88%a9%e7%8e%87%e7%bb%b4%e6%8c%81%e5%9c%a80/92518999)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+> 原文出處：[瑞士央行将基准利率维持在0%](https://www.swissinfo.ch/chi/%e7%91%9e%e5%a3%ab%e7%bb%8f%e6%b5%8e/%e7%91%9e%e5%a3%ab%e5%a4%ae%e8%a1%8c%e5%b0%86%e5%9f%ba%e5%87%86%e5%88%a9%e7%8e%87%e7%bb%b4%e6%8c%81%e5%9c%a80/92518999)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1278,9 +1218,7 @@ ABC News报导，攻击者据信已经死亡。（编译：徐睿承）
 
 日内瓦大学医院推出 性健康 聊天机器人HUGme，面向年轻人提供快速、可靠且保密的咨询服务。该平台支持四种语言，并根据用户年龄提供有科学依据的信息，旨在应对网络性健康虚假信息、青少年 接触色情内容、性传播感染及 性暴力 等问题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2F2fd19f76413c37d081c9d50cd21e8da89bf59f1d-92505492.jpg%3Fver%3D3d0c906d&q=75" alt="日内瓦大学医院推出专为年轻人提供性健康咨询的聊天机器人"></div>
-
-<p align="center"><em>日内瓦大学医院推出专为年轻人提供性健康咨询的聊天机器人</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/2fd19f76413c37d081c9d50cd21e8da89bf59f1d-92505492.jpg?w=1200&ssl=1&quality=75" alt="日内瓦大学医院推出专为年轻人提供性健康咨询的聊天机器人"></div><p align="center"><em>日内瓦大学医院推出专为年轻人提供性健康咨询的聊天机器人</em></p>
 
 该平台名为HUGme，以聊天机器人的形式提供服务，旨在快速解答用户的疑问，并提供有科学依据的信息。
 
@@ -1294,9 +1232,9 @@ HUGme旨在帮助遏制网络虚假信息以及社交媒体上色情内容的传
 
 HUGme还提供丰富的视频内容，涵盖性同意、性别认同及相关健康问题等多个主题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75" alt="符合JTI标准"></div>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
-<p align="center"><em>符合JTI标准</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=1200&ssl=1&quality=75" alt="符合JTI标准"></div><p align="center"><em>符合JTI标准</em></p>
 
 相关内容: 瑞士资讯SWI swissinfo.ch得到新闻信任计划的认证
 
@@ -1304,4 +1242,272 @@ HUGme还提供丰富的视频内容，涵盖性同意、性别认同及相关健
 
 请加入我们！如果您想就本文涉及的话题展开新的讨论，或者想向我们反映您发现的事实错误，请发邮件给我们： chinese@swissinfo.ch 。
 
-> 原文出處：[瑞士推出面向年轻人的性健康聊天机器人](https://www.swissinfo.ch/chi/various/%e7%91%9e%e5%a3%ab%e5%8c%bb%e9%99%a2%e6%8e%a8%e5%87%ba%e9%9d%a2%e5%90%91%e5%b9%b4%e8%bd%bb%e4%ba%ba%e7%9a%84%e6%80%a7%e5%81%a5%e5%ba%b7%e8%81%8a%e5%a4%a9%e6%9c%ba%e5%99%a8%e4%ba%ba/92510707)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+> 原文出處：[瑞士推出面向年轻人的性健康聊天机器人](https://www.swissinfo.ch/chi/various/%e7%91%9e%e5%a3%ab%e5%8c%bb%e9%99%a2%e6%8e%a8%e5%87%ba%e9%9d%a2%e5%90%91%e5%b9%b4%e8%bd%bb%e4%ba%ba%e7%9a%84%e6%80%a7%e5%81%a5%e5%ba%b7%e8%81%8a%e5%a4%a9%e6%9c%ba%e5%99%a8%e4%ba%ba/92510707)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 北京：中国国家主席习近平将出席G20峰会
+
+*2026-12-11 08:05｜更新：2026-12-11 08:35*
+
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92525522.jpg?w=1200&ssl=1&quality=75)
+
+（法新社北京11日电） 中国外交部今天宣布，应美国总统川普（Donald Trump）邀请，中国国家主席习近平将赴美国迈阿密出席20国集团（G20）峰会。
+
+中国外交部宣布，习近平将于13至16日赴美国迈阿密出席G20峰会。这次G20峰会由美国主办，川普、习近平预计将于峰会期间进行今年第4次会晤，前三次会晤分别为5月北京、9月华盛顿、11月深圳。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
+中国外交部发言人毛宁11日下午在例行记者会上表示，当前百年变局加速演进，国际形势变乱交织，世界经济成长乏力，国际社会普遍期待G20发挥国际经济合作主要论坛作用，为促进世界成长注入动力、为完善全球经济治理作出贡献。
+
+毛宁指出，习近平将出席峰会与发表讲话，将围绕促进经济成长和繁荣的主题阐述中方立场，「中方愿同各方一道努力合作应对挑战，共谋全球治理，共商全球发展，推动迈阿密峰会取得积极成果」。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[北京：中国国家主席习近平将出席G20峰会](https://www.swissinfo.ch/chi/%e5%8c%97%e4%ba%ac%ef%bc%9a%e4%b8%ad%e5%9b%bd%e5%9b%bd%e5%ae%b6%e4%b8%bb%e5%b8%ad%e4%b9%a0%e8%bf%91%e5%b9%b3%e5%b0%86%e5%87%ba%e5%b8%adg20%e5%b3%b0%e4%bc%9a/92525535)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 低调务实对决高调强势 艾森科特拉下尼坦雅胡
+
+*2026-12-11 07:35｜更新：2026-12-11 08:05*
+
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92525337.jpg?w=1200&ssl=1&quality=75)
+
+（法新社耶路撒冷10日电） 今天就任以色列总理的艾森科特（Gadi Eisenkot）出身摩洛哥移民劳工家庭，这位作风低调的前参谋总长虽不具个人魅力光环，却反而凭藉务实稳健的特质，成功拉下作风高调却引发严重分裂的尼坦雅胡（Benjamin Netanyahu）。
+
+现年66岁的艾森科特个性严谨寡言，军旅生涯一路低调晋升，而他的儿子加尔（Gal）与两名侄甥在加萨战争中相继阵亡，使他格外深得民心。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
+艾森科特国际历练有限，说英语也带有口音，这与言词经常充满煽动性、总能在美国电视台上操着美式口音抛出吸睛金句的尼坦雅胡形成鲜明对比。
+
+艾森科特在2015年至2019年担任以色列国防军参谋总长，直到近年才踏入政坛，矢言在造成社会分裂、把国家大幅推向右倾的尼坦雅胡卸任后，重新团结以色列人民。
+
+不过，这位军人出身的领袖绝非鸽派人士。他反对建立巴勒斯坦国，并矢言延续尼坦雅胡在加萨走廊（Gaza Strip）歼灭巴勒斯坦武装组织「哈玛斯」（Hamas）的目标；哈玛斯于2023年10月7日发动以色列建国以来死伤最惨重的袭击。
+
+2006年以色列与黎巴嫩真主党（Hezbollah）交战期间，负责指挥军事行动的艾森科特制定所谓「达希耶准则」（Dahiyeh Doctrine）。这项准则以贝鲁特一处成为真主党据点的郊区命名，主张以色列应对伊朗支持的真主党控制地区民用基础设施造成大规模破坏。
+
+尼坦雅胡出身菁英世家，父亲是美国知名教授；相较之下，艾森科特则是在以色列地理边陲的南部城镇埃拉特（Eilat）长大。
+
+对许多以色列人而言，埃拉特是海滩度假的代名词，但艾森科特在摩洛哥出生的父亲当年在当地安家，是为了在附近的铜矿场工作。
+
+艾森科特后来搬到以色列科技产业重镇、富裕城市赫兹利亚（Herzliya），但仍维持一贯低调作风。他平时只穿素面黑衬衫配长裤，也曾坦言自己偏爱完全不加酱料、吃起来特别干的烟熏牛肉三明治。
+
+竞选期间，艾森科特积极争取以色列社会光谱两端的选民支持，一方面向自由派选民示好，承诺加强保障以色列LGBTQ族群权益，另一方面也向虔诚犹太教徒保证，将维持以色列对约旦河西岸（West Bank）占领区的控制。
+
+艾森科特曾承诺，将限缩最令以色列民众不满的犹太神学院学生兵役豁免权；然而，为了与极端正统派政党「联合律法犹太教党」（United Torah Judaism）达成协议以组建稳定的执政联盟，他最终仍被迫做出让步。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[低调务实对决高调强势 艾森科特拉下尼坦雅胡](https://www.swissinfo.ch/chi/%e4%bd%8e%e8%b0%83%e5%8a%a1%e5%ae%9e%e5%af%b9%e5%86%b3%e9%ab%98%e8%b0%83%e5%bc%ba%e5%8a%bf-%e8%89%be%e6%a3%ae%e7%a7%91%e7%89%b9%e6%8b%89%e4%b8%8b%e5%b0%bc%e5%9d%a6%e9%9b%85%e8%83%a1/92525350)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 艾森科特扳倒尼坦雅胡成总理 矢言修复以色列形象
+
+*2026-12-11 07:35｜更新：2026-12-11 08:05*
+
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92525351.jpg?w=1200&ssl=1&quality=75)
+
+（法新社耶路撒冷10日电） 以色列前参谋总长艾森科特（Gadi Eisenkot）今天推翻备受争议的总理尼坦雅胡（Benjamin Netanyahu），接任以色列总理，并矢言致力弥合国内分歧，同时修复因加萨战争及约旦河西岸屯垦者暴力事件而受损的国际形象。
+
+以色列国会今天晚间通过艾森科特组建的左右翼、各派混杂的执政联盟时，右翼议员高声喝倒采，嘲讽他必须仰赖以色列阿拉伯少数族裔议员的选票才能过关。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
+面对现场叫嚣，艾森科特不予理会，冷静宣读演说，痛陈以色列在执政最久的总理尼坦雅胡治下紧张情势不断加剧。
+
+现年77岁的尼坦雅胡任内最为人铭记的，莫过于巴勒斯坦武装组织「哈玛斯」（Hamas）2023年10月7日发动以色列建国以来最致命的袭击。
+
+艾森科特说：「以色列需要新的领导阶层，为10月7日事件以及撕裂与分歧画下句点，并开启以色列历史的新篇章。」
+
+他表示：「在这个新篇章中，我们将拨乱反正、抚平伤痛，并强化团结我们的连结。」
+
+在作风强硬的尼坦雅胡执政期间，以色列面临全球日益严厉的批评，就连长期力挺以色列的盟友美国也不例外；随着民主党将于下个月掌控美国国会，预料华府对以色列的态度将趋于强硬。
+
+以色列为报复2023年10月7日袭击事件发动无情攻势，已将加萨走廊（Gaza Strip）炸成一片废墟；极端犹太屯垦者在约旦河西岸（West Bank）占领区对巴勒斯坦人施暴猖獗，也引发欧洲各国愤怒并祭出制裁。
+
+艾森科特表示：「新政府将展开漫长而复杂的任务，致力恢复以色列的国际地位，尤其着重我们在民主国家社群及欧洲盟友之间的声望。」
+
+这位新任总理随即与美国总统川普通话。川普先前虽曾表态支持尼坦雅胡，但也称赞艾森科特将会表现「非常出色」。
+
+受到尼坦雅胡执政影响而不满的各国领袖，纷纷对重启双边关系表示欢迎。
+
+英国首相柏南（Andy Burnham）表示，他期盼这能成为「英以关系新阶段的开端」。以色列先前曾因伦敦当局批评屯垦者暴力事件，而关闭英国驻耶路撒冷领事馆。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[艾森科特扳倒尼坦雅胡成总理 矢言修复以色列形象](https://www.swissinfo.ch/chi/%e8%89%be%e6%a3%ae%e7%a7%91%e7%89%b9%e6%89%b3%e5%80%92%e5%b0%bc%e5%9d%a6%e9%9b%85%e8%83%a1%e6%88%90%e6%80%bb%e7%90%86-%e7%9f%a2%e8%a8%80%e4%bf%ae%e5%a4%8d%e4%bb%a5%e8%89%b2%e5%88%97%e5%bd%a2%e8%b1%a1/92525364)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 低调务实对决高调强势 艾森科特拉下尼坦雅胡
+
+*2026-12-11 07:35｜更新：2026-12-11 08:06*
+
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92525365.jpg?w=1200&ssl=1&quality=75)
+
+（法新社耶路撒冷10日电） 今天就任以色列总理的艾森科特（Gadi Eisenkot）出身摩洛哥移民劳工家庭，这位作风低调的前参谋总长虽不具个人魅力光环，却反而凭藉务实稳健的特质，成功拉下作风高调却引发严重分裂的尼坦雅胡（Benjamin Netanyahu）。
+
+现年66岁的艾森科特个性严谨寡言，军旅生涯一路低调晋升，而他的儿子加尔（Gal）与两名侄甥在加萨战争中相继阵亡，使他格外深得民心。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
+艾森科特国际历练有限，说英语也带有口音，这与言词经常充满煽动性、总能在美国电视台上操着美式口音抛出吸睛金句的尼坦雅胡形成鲜明对比。
+
+艾森科特在2015年至2019年担任以色列国防军参谋总长，直到近年才踏入政坛，矢言在造成社会分裂、把国家大幅推向右倾的尼坦雅胡卸任后，重新团结以色列人民。
+
+不过，这位军人出身的领袖绝非鸽派人士。他反对建立巴勒斯坦国，并矢言延续尼坦雅胡在加萨走廊（Gaza Strip）歼灭巴勒斯坦武装组织「哈玛斯」（Hamas）的目标；哈玛斯于2023年10月7日发动以色列建国以来死伤最惨重的袭击。
+
+2006年以色列与黎巴嫩真主党（Hezbollah）交战期间，负责指挥军事行动的艾森科特制定所谓「达希耶准则」（Dahiyeh Doctrine）。这项准则以贝鲁特一处成为真主党据点的郊区命名，主张以色列应对伊朗支持的真主党控制地区民用基础设施造成大规模破坏。
+
+尼坦雅胡出身菁英世家，父亲是美国知名教授；相较之下，艾森科特则是在以色列地理边陲的南部城镇埃拉特（Eilat）长大。
+
+对许多以色列人而言，埃拉特是海滩度假的代名词，但艾森科特在摩洛哥出生的父亲当年在当地安家，是为了在附近的铜矿场工作。
+
+艾森科特后来搬到以色列科技产业重镇、富裕城市赫兹利亚（Herzliya），但仍维持一贯低调作风。他平时只穿素面黑衬衫配长裤，也曾坦言自己偏爱完全不加酱料、吃起来特别干的烟熏牛肉三明治。
+
+竞选期间，艾森科特积极争取以色列社会光谱两端的选民支持，一方面向自由派选民示好，承诺加强保障以色列LGBTQ族群权益，另一方面也向虔诚犹太教徒保证，将维持以色列对约旦河西岸（West Bank）占领区的控制。
+
+艾森科特曾承诺，将限缩最令以色列民众不满的犹太神学院学生兵役豁免权；然而，为了与极端正统派政党「联合律法犹太教党」（United Torah Judaism）达成协议以组建稳定的执政联盟，他最终仍被迫做出让步。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[低调务实对决高调强势 艾森科特拉下尼坦雅胡](https://www.swissinfo.ch/chi/%e4%bd%8e%e8%b0%83%e5%8a%a1%e5%ae%9e%e5%af%b9%e5%86%b3%e9%ab%98%e8%b0%83%e5%bc%ba%e5%8a%bf-%e8%89%be%e6%a3%ae%e7%a7%91%e7%89%b9%e6%8b%89%e4%b8%8b%e5%b0%bc%e5%9d%a6%e9%9b%85%e8%83%a1/92525378)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 美众院通过决议 要求川普停止对伊朗军事行动
+
+*2026-12-11 07:20｜更新：2026-12-11 07:35*
+
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92525193.jpg?w=1200&ssl=1&quality=75)
+
+（法新社华盛顿10日电） 美国联邦众议院今天通过决议，要求总统川普停止对伊朗的战争；这是共和党在期中选举惨败后，国会首度针对这场冲突表态，对川普构成象徵意义浓厚的新一轮政治挫败。
+
+这项决议案以213票赞成、208票反对惊险过关，共有4名共和党籍议员倒戈加入民主党阵营，针对这场已迈入第10个月的战事挑战川普。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
+这项由共和党籍众议员马西（Thomas Massie）与民主党籍众议员肯纳（Ro Khanna）共同推动的跨党派决议案，要求川普撤出美军，不得再参与对伊朗的敌对行动，除非国会明确授权军事行动。
+
+不过，这项决议案仍允许美军采取必要军事行动，以防卫美国或盟友免于遭受迫在眉睫的攻击。
+
+由于这属于国会「共同决议案」（concurrent resolution），并不会送交川普签署，法律效力也仍存有争议。
+
+美国国会今年6月也曾作出类似表态，当时参众两院均通过决议，要求结束这场始于今年2月、由美国和以色列联手对伊朗发动攻击引起的战争。
+
+白宫方面则主张，这类决议违宪限制了总统身为三军统帅的职权。
+
+今天的表决是民主党在11月期中选举大获全胜、取得明年1月起参众两院控制权后，国会反对这场战争的首次考验。
+
+民主党籍众议员米克斯（Gregory Meeks）在为辩论准备的讲稿中表示：「这不是党派问题，而是宪法问题。」
+
+他说：「美国人民值得获得喘息，我们的部队值得回家。」
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[美众院通过决议 要求川普停止对伊朗军事行动](https://www.swissinfo.ch/chi/%e7%be%8e%e4%bc%97%e9%99%a2%e9%80%9a%e8%bf%87%e5%86%b3%e8%ae%ae-%e8%a6%81%e6%b1%82%e5%b7%9d%e6%99%ae%e5%81%9c%e6%ad%a2%e5%af%b9%e4%bc%8a%e6%9c%97%e5%86%9b%e4%ba%8b%e8%a1%8c%e5%8a%a8/92525206)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 梅根父亲出庭否认持儿少性虐影像 检方控多处藏匿
+
+*2026-12-11 06:50｜更新：2026-12-11 07:06*
+
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92525098.jpg?w=1200&ssl=1&quality=75)
+
+（法新社洛杉矶10日电） 英国哈利王子（Prince Harry）之妻梅根（Meghan Markle）的父亲马克尔（Thomas Markle），今天在加州法院出庭时，否认两项持有儿童色情影像的罪名。
+
+洛杉矶一名法官将82岁的马克尔还押，等待目前排定于明年2月2日举行的审判。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
+检方表示，昨天自佛罗里达州引渡至加州的马克尔，曾持有显示儿童性虐待的35毫米底片，其中包括至少1张涉及青春期前未成年人的影像。
+
+法院文件指控，马克尔在先前居住的菲律宾，以及洛杉矶两处承租的仓储设施内，都藏有非法照片。
+
+文件指出，联邦调查局（FBI）探员在幻灯片、底片与书籍中查扣数十张影像，其中包括2张看似描绘马克尔与全裸或衣衫不整孩童的画面。
+
+若罪名成立，马克尔每项罪名最高可能面临20年有期徒刑。
+
+梅根先前表示，对于父亲被控持有儿童性虐待影像感到「极度痛苦」。她说，基于先前的「令人困扰与不安」指控，已切断父亲与她孩子之间的联系。
+
+英王查尔斯三世（King Charles III）的次子哈利，2018年5月在温莎城堡（Windsor Castle）与前美国演员梅根结婚。
+
+这对夫妻于2020年离开英国并卸下王室职务，但于今年8月带着两名子女返回英国定居。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[梅根父亲出庭否认持儿少性虐影像 检方控多处藏匿](https://www.swissinfo.ch/chi/%e6%a2%85%e6%a0%b9%e7%88%b6%e4%ba%b2%e5%87%ba%e5%ba%ad%e5%90%a6%e8%ae%a4%e6%8c%81%e5%84%bf%e5%b0%91%e6%80%a7%e8%99%90%e5%bd%b1%e5%83%8f-%e6%a3%80%e6%96%b9%e6%8e%a7%e5%a4%9a%e5%a4%84%e8%97%8f%e5%8c%bf/92525111)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 泰总理阿努廷挺过不信任投票
+
+*2026-12-11 06:50｜更新：2026-12-11 07:06*
+
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92525084.jpg?w=1200&ssl=1&quality=75)
+
+（法新社曼谷11日电） 泰国总理阿努廷（Anutin Charnvirakul）今天挺过国会不信任投票。国会这4天来进行辩论，反对派议员指控他的政府贪腐、滥权及施政失当。
+
+2025年9月出任总理的阿努廷在众议院获得346张信任票，另有148票反对、5票弃权。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
+据报导，阿努廷领导的泰自豪党（Bhumjaithai Party）执政联盟在国会499席中掌握293席，拥有相当稳固的多数优势，因此今天的结果如外界所料，阿努廷成功保住总理职位，也抵挡反对派提出的多项指控。
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+> 原文出處：[泰总理阿努廷挺过不信任投票](https://www.swissinfo.ch/chi/%e6%b3%b0%e6%80%bb%e7%90%86%e9%98%bf%e5%8a%aa%e5%bb%b7%e6%8c%ba%e8%bf%87%e4%b8%8d%e4%bf%a1%e4%bb%bb%e6%8a%95%e7%a5%a8/92525097)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 川普获颁FBI荣誉探员头衔 演说大谈打击犯罪成果
+
+*2026-12-11 06:35｜更新：2026-12-11 07:06*
+
+川普获颁FBI荣誉探员头衔 演说大谈打击犯罪成果
+
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92525070.jpg?w=1200&ssl=1&quality=75)
+
+（法新社匡提科10日电） 美国总统川普今天再添一项头衔，获授予联邦调查局（FBI）荣誉探员身分。
+
+现年80岁的川普向来热衷于各种头衔与奖项。上个月共和党在国会期中选举中惨败后，川普目前已进入总统任期的跛脚鸭阶段。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
+FBI局长巴特尔（Kash Patel）在川普向维吉尼亚州匡提科（Quantico）FBI学院结业学员发表演说前，宣布授予川普「特别探员总统川普」头衔。
+
+川普开玩笑说，自己现在可以「卸下总统职务」，随后大谈犯罪率下降的成果，并表示他已经终结了「对警察的战争」。
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+> 原文出處：[川普获颁FBI荣誉探员头衔 演说大谈打击犯罪成果](https://www.swissinfo.ch/chi/%e5%b7%9d%e6%99%ae%e8%8e%b7%e9%a2%81fbi%e8%8d%a3%e8%aa%89%e6%8e%a2%e5%91%98%e5%a4%b4%e8%a1%94-%e6%bc%94%e8%af%b4%e5%a4%a7%e8%b0%88%e6%89%93%e5%87%bb%e7%8a%af%e7%bd%aa%e6%88%90%e6%9e%9c/92525083)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 尼坦雅胡下台　伊朗最高安全官员表乐见
+
+*2026-12-11 06:20｜更新：2026-12-11 06:40*
+
+![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92525023.jpg?w=1200&ssl=1&quality=75)
+
+（法新社德黑兰11日电） 伊朗国家媒体报导，伊朗最高国家安全委员会秘书长雷札伊（Mohsen Rezaei）今天表示乐见以色列总理尼坦雅胡（Benjamin Netanyahu）下台，并称他是「加萨屠夫」。
+
+国家媒体引述雷札伊声明报导：「败于伊朗之手代表他的梦想与犹太复国主义实体的扩张梦就此终结，也代表追究他们罪行的开端。」
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
+以色列前参谋总长艾森科特（Gadi Eisenkot）今天取代尼坦雅胡出任总理。
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+> 原文出處：[尼坦雅胡下台　伊朗最高安全官员表乐见](https://www.swissinfo.ch/chi/%e5%b0%bc%e5%9d%a6%e9%9b%85%e8%83%a1%e4%b8%8b%e5%8f%b0%e3%80%80%e4%bc%8a%e6%9c%97%e6%9c%80%e9%ab%98%e5%ae%89%e5%85%a8%e5%ae%98%e5%91%98%e8%a1%a8%e4%b9%90%e8%a7%81/92525036)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準

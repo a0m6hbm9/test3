@@ -16,7 +16,7 @@
 
 1937年12月13日，侵華日軍攻佔南京，展開超過四十天大屠殺，造成三十多萬人喪生。2014年全國人大通過將12月13日，定為南京大屠殺死難者國家公祭日。央視報道指，截至現時，登記在冊的南京大屠殺倖存者只剩十九人。
 
-> 原文出處：[南京國家公祭儀式悼念大屠殺死難者](https://www.tdm.com.mo/zh-hant/news/1272234)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+> 原文出處：[南京國家公祭儀式悼念大屠殺死難者](https://www.tdm.com.mo/zh-hant/news/1272234)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -36,7 +36,7 @@
 
 本澳主要官員和社會各界，約300人出席悼念儀式。
 
-> 原文出處：[特區政府公祭悼念南京大屠殺死難者](https://www.tdm.com.mo/zh-hant/news/1272237)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+> 原文出處：[特區政府公祭悼念南京大屠殺死難者](https://www.tdm.com.mo/zh-hant/news/1272237)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -68,7 +68,7 @@
 
 百萬行期間周邊實施臨時交通安排，多條巴士路線須改道行駛並調整停靠站點。
 
-> 原文出處：[【公益金百萬行】 風雨無阻行善最樂](https://www.tdm.com.mo/zh-hant/news/1272291)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+> 原文出處：[【公益金百萬行】 風雨無阻行善最樂](https://www.tdm.com.mo/zh-hant/news/1272291)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -76,17 +76,17 @@
 
 *2026-12-13 10:07｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9821e80f1a8b00a6d4eac7af08eefd82.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9821e80f1a8b00a6d4eac7af08eefd82.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4f29821f1c61268547a66bdacf2f39ea.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4f29821f1c61268547a66bdacf2f39ea.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff2f5b092a1a0f8bec8ef1799c5155584.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f2f5b092a1a0f8bec8ef1799c5155584.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8736f3623c59f5a87f4ae7f9f7d8074f.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8736f3623c59f5a87f4ae7f9f7d8074f.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fbd6ea0eb85a40e75c03851761b812a8d.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/bd6ea0eb85a40e75c03851761b812a8d.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F18b3e6c6ddf3f59a18ef10e4a8e32650.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/18b3e6c6ddf3f59a18ef10e4a8e32650.jpg?w=1200&ssl=1&quality=75)
 
 (澳門電台消息) 今日(13日)是南京大屠殺死難者國家公祭日，澳門特區政府早上在路環保安高校舉行公祭儀式。行政長官岑浩輝、全國政協副主席何厚鏵、澳門中聯辦主任鄭新聰、外交部駐澳特派員公署特派員卞立新、解放軍駐澳部隊司令員陳文勝，以及本澳主要官員和社會各界約 300人出席。
 
@@ -94,7 +94,7 @@
 
 儀式有約 170名勞校中學的師生參加。林同學表示，當看到儀仗隊手持花圈入場時，心情非常沉重，認為作為青少年應該要珍惜當下的幸福生活，明白今天的和平來之不易；黃同學稱感觸良多，在儀式上感受到大家凝聚的團結力量，共同表達銘記歷史、珍愛和平的心願，讓她深刻體會到這段歷史的重要性。(蔡宛凌 李芬艷)
 
-> 原文出處：[特區政府公祭儀式悼念南京大屠殺死難者](https://www.tdm.com.mo/zh-hant/news/1272216)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+> 原文出處：[特區政府公祭儀式悼念南京大屠殺死難者](https://www.tdm.com.mo/zh-hant/news/1272216)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -108,7 +108,7 @@
 
 賀定一又表示，善款會用於緊急救援、助學及扶助弱勢群體，並會調整模式，精準幫助有需要人士。
 
-> 原文出處：[賀定一：今屆百萬行善款精準扶助弱勢](https://www.tdm.com.mo/zh-hant/news/1272255)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+> 原文出處：[賀定一：今屆百萬行善款精準扶助弱勢](https://www.tdm.com.mo/zh-hant/news/1272255)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -116,7 +116,7 @@
 
 *2026-12-13 10:33｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1d31dda0acbda761ec5ccd10631731d1.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1d31dda0acbda761ec5ccd10631731d1.jpg?w=1200&ssl=1&quality=75)
 
 (澳門電台消息) 廉署表示，有關特別的士投訴的調查接近尾聲，預計明年 (2027年)上半年公佈調查結果。
 
@@ -124,7 +124,7 @@
 
 審計報告去年 (2025年)揭發交通事務局未有嚴謹監察特別的士服務，影響公共利益。廉署其後表示接獲相關投訴個案，並開立案件調查。 (陳彩新 李芬艷)
 
-> 原文出處：[廉署: 涉特別的士調查料明年上半年公布結果](https://www.tdm.com.mo/zh-hant/news/1272225)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+> 原文出處：[廉署: 涉特別的士調查料明年上半年公布結果](https://www.tdm.com.mo/zh-hant/news/1272225)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -138,7 +138,7 @@
 
 另外，歐陽湘表示，今年私營部門賄賂案件數字有所上升，至今共6宗相關案件移送檢察院。目前仍在檢視及研究《預防及遏止私營部門賄賂》法律，研究範圍包括在定罪與罪狀構成、刑幅及啟動程序的正當性等，同時亦要展開法律方面的對比等；由於修法需配合整體刑事法律制度的修改，目前尚未有具體立法時間表。
 
-> 原文出處：[廉署料明年上半年公布涉特別的士調查結果](https://www.tdm.com.mo/zh-hant/news/1272273)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+> 原文出處：[廉署料明年上半年公布涉特別的士調查結果](https://www.tdm.com.mo/zh-hant/news/1272273)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -146,7 +146,7 @@
 
 *2026-12-13 11:13｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F05d986b09a16be93515d87279d92ac45.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/05d986b09a16be93515d87279d92ac45.jpg?w=1200&ssl=1&quality=75)
 
 (澳門電台消息) 國家主席習近平乘坐專機離開北京，應美國總統特朗普邀請，前往邁阿密出席二十國集團 (G20) 峰會。中央辦公廳主任蔡奇、外長王毅、國務院副總理何立峰等陪同出訪。
 
@@ -154,7 +154,7 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 美國白宮表示，週二峰會結束後，美中元首將出席小型雙邊晚宴，繼續為兩國公平互惠的經濟關係定調，包括稀土供應鏈方面。預料雙方將討論延長下月 (2027年1月) 10日到期的貿易休戰協議。 (何嘉敏 鄭家賜)
 
-> 原文出處：[習近平啟程赴美出席G20峰會](https://www.tdm.com.mo/zh-hant/news/1272243)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+> 原文出處：[習近平啟程赴美出席G20峰會](https://www.tdm.com.mo/zh-hant/news/1272243)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -162,7 +162,7 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 *2026-12-07 14:50｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6fa3ccab5135d6732f361767b73adcd4.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6fa3ccab5135d6732f361767b73adcd4.jpg?w=1200&ssl=1&quality=75)
 
 【澳門再啟新程】世界冠軍朱雨玲的伯樂與傳承
 
@@ -172,7 +172,7 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 《澳門講場特派員》是由澳廣視中文電台新聞及資訊節目科製作的網上短視頻或圖文的節目。我們的特派員會跟進了解《澳門講場》聽眾反映的問題，採訪真情實況。歡迎大家透過澳廣視網站電台節目《澳門講場》網上重溫、澳廣視Facebook專頁、TDM 微信公眾號，以及訂閱TDM YouTube頻道收看短視頻節目。
 
-> 原文出處：[《澳門講場特派員》2026年12月7日](https://www.tdm.com.mo/zh-hant/news/1270134)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+> 原文出處：[《澳門講場特派員》2026年12月7日](https://www.tdm.com.mo/zh-hant/news/1270134)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -190,7 +190,55 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 今次將是中美元首今年內第四次會面，中國駐美大使謝鋒在《人民日報》撰文，指習近平今年內第二次訪問美國，將為中美關係穩定發展繼續注入強勁動能，他相信中美元首將在邁阿密書寫兩國交往的又一時代新篇，強調要落實元首共識，不斷推動中美建設性戰略穩定關係取得新進展，又指雙方要不斷拉長合作清單，壓縮問題清單，美方應公平對待中國企業，停止將經貿合作泛安全化、政治化，同時強調台灣問題是中國核心利益中的核心，美方務必慎之又慎，嚴格按照中美三個聯合公報妥善處理。
 
-> 原文出處：[習近平赴美出席G20 白宮:將安排晚宴](https://www.tdm.com.mo/zh-hant/news/1272231)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+> 原文出處：[習近平赴美出席G20 白宮:將安排晚宴](https://www.tdm.com.mo/zh-hant/news/1272231)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 傷健同行挑戰賽冀關注無障礙建設
+
+*2026-12-13 16:29｜澳廣視 TDM（澳門廣播電視）*
+
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1529d014c8406e189fdff49b93223ff6.jpg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5752f52992d49cb531573568b12727fa.jpg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a2880e52c1fb3a20ef38f977f5a39fd2.jpg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/54c78fdf86c0c392d1bd3cbbc80b3ced.jpg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b8f847624995a10284864edaf16bc798.jpg?w=1200&ssl=1&quality=75)
+
+(澳門電台消息) 有協會舉行“傷健同行”大灣區無障礙挑戰賽，邀請大灣區傷健人士與本澳參賽者組隊完成挑戰，希望喚起社會對無障礙環境建設的關注，鼓勵年輕人投身社會服務。
+
+活動由黑沙環青年義務工作者協會主辦，今屆吸引來自 10間學校、超過 25支隊伍參與，挑戰賽分為同行組和體驗組，其中同行組由傷健伙伴共同組建，均需要在限時內到本澳北區、中區和南區完成指定關卡。
+
+黑沙環青年義務工作者協會會長譚文健稱，相信透過遊戲中的路線與關卡，可以讓參加者親身感受城市環境中可能存在的障礙，促進社區建設更為友善；並期望透過活動配合特區政府的無障礙建設步伐，鼓勵更多青年投身社會服務、融入大灣區發展大局。(蔡宛凌 李芬艷)
+
+> 原文出處：[傷健同行挑戰賽冀關注無障礙建設](https://www.tdm.com.mo/zh-hant/news/1272333)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 耆青同台獻藝促進代際共融
+
+*2026-12-13 16:10｜澳廣視 TDM（澳門廣播電視）*
+
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f854405cb432c8ca839a4a20cdacfc66.jpg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/796a64078894b6b946b5a70f9822ce6c.jpg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e66a65cf0cababd2685e70ba9d28b3e0.jpg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ac88ab740c38281f9cd3b349a793b14d.jpg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/074e8661f53c2ffecc2a2f0889f537c8.jpg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b4c177175f8b3375bc7faf61789625e6.jpg?w=1200&ssl=1&quality=75)
+
+(澳門電台消息) 中華青年展志協進會主辦長者展才活動，今屆共有 12支隊伍參賽，節目涵蓋男聲小組唱、柔力球、太極及樂隊演奏等，由青年義工與長者同台演繹，實現跨代互動交流。
+
+協進會會長馬志容致辭時表示，活動舉辦至第 17屆，搭建起澳門跨代溝通的舞台，得到社會各界認同與支持，成為弘揚敬老愛老、推動代際共融的品牌活動。她期望透過活動，在全社會營造敬老、親老、助老的良好風氣，也期盼青年繼續懷抱熱誠，攜手長者，共同建設溫暖有愛的澳門社區。 (謝娜娜 梁婉琦)
+
+> 原文出處：[耆青同台獻藝促進代際共融](https://www.tdm.com.mo/zh-hant/news/1272330)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -198,9 +246,9 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 *2026-12-13 15:40｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F781f6854ac7ff67f3bca9f9ebf93084a.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/781f6854ac7ff67f3bca9f9ebf93084a.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe38f59de5aa409417a39f1fdcca73a1a.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e38f59de5aa409417a39f1fdcca73a1a.jpg?w=1200&ssl=1&quality=75)
 
 (澳門電台消息) 以色列總理艾森科特任命現任以色列駐德國大使普羅索爾為新任駐美國大使。以色列官員表示，有關任命由艾森科特和新任外長拉皮德共同決定。
 
@@ -208,7 +256,7 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 早前有分析指，以色列新任大使將重點處理以美關係從“援助”轉為“夥伴”的談判，以及在伊朗問題上的合作等。(鄭家賜 李美琪)
 
-> 原文出處：[以色列總理艾森科特任命新任駐美大使](https://www.tdm.com.mo/zh-hant/news/1272318)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+> 原文出處：[以色列總理艾森科特任命新任駐美大使](https://www.tdm.com.mo/zh-hant/news/1272318)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -222,7 +270,7 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 同組另一場，白衫的火鳥迎戰赤兔，只有在首節拉成均勢，鬥至13平手，分水嶺在第二節出現，同樣形成一面倒戰況，戴婉琪和勞美欣合力搶分，協助火鳥單這節領先21比5拉開距離，之後都能保持強勢，區藹瑩尾段更接連得手，射入全場最高18分，結果火鳥78比34大勝赤兔，暫時取得兩勝一負。
 
-> 原文出處：[女籃聯賽：大昌 38-75 昊青，火鳥 78-34 赤兔](https://www.tdm.com.mo/zh-hant/news/1272315)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+> 原文出處：[女籃聯賽：大昌 38-75 昊青，火鳥 78-34 赤兔](https://www.tdm.com.mo/zh-hant/news/1272315)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -242,7 +290,7 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 【此稿於15:30更新】
 
-> 原文出處：[塞國炸藥廠爆炸至少11死 全國哀悼三天](https://www.tdm.com.mo/zh-hant/news/1272276)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+> 原文出處：[塞國炸藥廠爆炸至少11死 全國哀悼三天](https://www.tdm.com.mo/zh-hant/news/1272276)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -250,17 +298,17 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 *2026-12-13 15:30｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F66d4a32f66537423f372327d123a7cb0.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/66d4a32f66537423f372327d123a7cb0.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff6831c6e35529b91534b034ed20c13ed.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f6831c6e35529b91534b034ed20c13ed.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa26211d2c8993eca861745cdc034bbd7.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a26211d2c8993eca861745cdc034bbd7.jpg?w=1200&ssl=1&quality=75)
 
 (澳門電台消息) 澳門國際科技產業發展協會舉辦面向在職人士的 AI應用課程，希望解決文職、行政、秘書及中小企員工在數碼辦公時代的痛點，提升辦公效率、管理能力及競爭力，約 30人參與。
 
 課程結合主流大模型工具及文件管理、知識檢索、簡報製作等應用方法，帶領學員從零開始建立個人 AI工作系統。協會會長李彩紅稱，協會近年持續推動 AI技術在澳門各界普及應用，希望讓更多市民認識和用好 AI，今次活動亦延伸至職場場景，推動在職人士嘗試 AI工具，逐步形成澳門特色的智能化辦公文化，為區域科技創新與產業升級注入活力，提升社會數字素養。 (潘幸暉 梁婉琦)
 
-> 原文出處：[團體辦AI應用課程推動智能辦公](https://www.tdm.com.mo/zh-hant/news/1272321)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+> 原文出處：[團體辦AI應用課程推動智能辦公](https://www.tdm.com.mo/zh-hant/news/1272321)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -268,7 +316,7 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 *2026-12-13 14:52｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F716e83b2fe6b534c6894a0bc7d286d91.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/716e83b2fe6b534c6894a0bc7d286d91.jpg?w=1200&ssl=1&quality=75)
 
 (澳門電台消息) 世界乒乓球職業大聯盟 (WTT) 香港總決賽男單賽事，國乒的王楚欽無緣決賽，在 4強對巴西的卡爾德拉諾，在打足 7局下，輸 3:4出局。
 
@@ -276,7 +324,7 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 卡爾德拉諾決賽對手將是日本的戶上隼輔對瑞典球手莫雷加德的勝方。(鄭家賜 黃偉昌)
 
-> 原文出處：[WTT香港總決賽 王楚欽無緣男單決賽](https://www.tdm.com.mo/zh-hant/news/1272312)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+> 原文出處：[WTT香港總決賽 王楚欽無緣男單決賽](https://www.tdm.com.mo/zh-hant/news/1272312)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -284,9 +332,9 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 *2026-12-13 14:28｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb5e4c8d27bd1313a9905fb5eb8c488ee.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b5e4c8d27bd1313a9905fb5eb8c488ee.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa340a41438a053c6011389cc8420db57.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a340a41438a053c6011389cc8420db57.jpg?w=1200&ssl=1&quality=75)
 
 (澳門電台消息) 第 43屆公益金百萬行接近尾聲，澳門日報讀者公益基金會理事長黃國勝受訪稱，今日 (13日) 天氣為活動帶來考驗，主辦方事前已制定備用方案，最終未有啟用，現場秩序井然。他稱，天氣無阻大眾參與百萬行的決心，共 4萬多人參與，並籌得 1,600多萬元善款，與去年 (2025年) 的 1,700多萬元的成績接近，形容非常滿意。
 
@@ -294,7 +342,7 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 基金會會長賀定一稱，百萬行不僅是步行活動，亦是凝聚社會愛心的平台，讓大眾為慈善出力，基金會將秉承“人人為我，我為人人”宗旨，做到善款善用，不辜負社會各界的信任與期望。 (陳彩新 梁婉琦)
 
-> 原文出處：[百萬行4萬人參與籌逾1600萬 未來增預案保安全](https://www.tdm.com.mo/zh-hant/news/1272309)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+> 原文出處：[百萬行4萬人參與籌逾1600萬 未來增預案保安全](https://www.tdm.com.mo/zh-hant/news/1272309)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -302,11 +350,11 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 *2026-12-13 13:33｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff17450768cc09c44a26124b6528fe702.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f17450768cc09c44a26124b6528fe702.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2c8f6ed028de4ef4cc1cc3840ae94da0.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2c8f6ed028de4ef4cc1cc3840ae94da0.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1b126045555d85c671e387d12917f19e.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1b126045555d85c671e387d12917f19e.jpg?w=1200&ssl=1&quality=75)
 
 (澳門電台消息) 世界乒乓球職業大聯盟 (WTT) 香港總決賽女單 4強，國乒的孫穎莎撃敗隊友蒯曼，晉級決賽，將與淘汰日本球手張本美和的王藝迪，爭奪冠軍。
 
@@ -314,7 +362,7 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 英超聯，曼城主場 3:3逼和車路士。 (鄭家賜 何嘉敏)
 
-> 原文出處：[WTT香港總決賽女單 孫穎莎王藝迪爭冠](https://www.tdm.com.mo/zh-hant/news/1272300)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+> 原文出處：[WTT香港總決賽女單 孫穎莎王藝迪爭冠](https://www.tdm.com.mo/zh-hant/news/1272300)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -326,7 +374,7 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 12月14日起增設19間學校及7間托兒所門口外兩側地面上劃定白色界線和禁止吸煙圖示，以區分禁煙與非禁煙範圍，相關機構門口外當眼處亦會張貼法定禁煙標誌，違者可被科處1,500澳門元罰款。屆時連同之前60間已實施有關禁煙措施的學校及托兒所，累計86間學校及托兒所的門口納入禁煙範圍。衛生局指將有序推進禁煙措施至全澳其他學校及托兒所門口，更好地保護未成年人的健康，構建無煙健康生活環境。
 
-> 原文出處：[明日增26學校及托兒所門口禁煙](https://www.tdm.com.mo/zh-hant/news/1272297)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+> 原文出處：[明日增26學校及托兒所門口禁煙](https://www.tdm.com.mo/zh-hant/news/1272297)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -342,7 +390,7 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 他又稱，針對學校的呼吸道感染及防範情況，衛生局與學校保持緊密聯繫，提供指引及通報最新情況。
 
-> 原文出處：[流感仍處中高流行水平 當局籲接種疫苗](https://www.tdm.com.mo/zh-hant/news/1272294)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+> 原文出處：[流感仍處中高流行水平 當局籲接種疫苗](https://www.tdm.com.mo/zh-hant/news/1272294)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -362,7 +410,7 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 梁傑財11底在紐約地鐵被三名青少年毆打，延至12月4日傷重不治，他的葬禮將於18日舉行。美國總統特朗普在社交平台發文，指梁傑財家屬已抵美國，感謝國家主席習近平促成此事，特朗普又再次就案件表態，指犯案時只有12歲的疑犯喪心病狂，是社會的計時炸彈，呼籲要依法嚴懲，他又建議盡快修訂有關未成年人犯罪的相關法例。
 
-> 原文出處：[全美逾一百城市有活動悼念梁傑財](https://www.tdm.com.mo/zh-hant/news/1272303)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+> 原文出處：[全美逾一百城市有活動悼念梁傑財](https://www.tdm.com.mo/zh-hant/news/1272303)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -378,7 +426,7 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 另一場八強，深色衫的英華半場領先四分下，以33比23擊敗青少年發展協會，晉身四強。
 
-> 原文出處：[手球銀牌賽：思源 30-24 青輝](https://www.tdm.com.mo/zh-hant/news/1272306)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+> 原文出處：[手球銀牌賽：思源 30-24 青輝](https://www.tdm.com.mo/zh-hant/news/1272306)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -394,7 +442,7 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 另一場，黃衫的維拉利爾主場迎戰華歷簡奴，尼古拉斯比比左腳射遠柱，17分鐘維拉利爾領先，華歷簡奴上一輪對畢爾包大敗五球，今場亦顆粒無收，完場前9分鐘，還有迪亞斯兩黃一紅被逐，維拉利爾補時階段，靠基爾建功奠定勝局，最終2比0淨勝華歷簡奴，升上積分榜第六位。
 
-> 原文出處：[西甲：馬拉加 0-6 巴塞羅那](https://www.tdm.com.mo/zh-hant/news/1272282)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+> 原文出處：[西甲：馬拉加 0-6 巴塞羅那](https://www.tdm.com.mo/zh-hant/news/1272282)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -402,13 +450,13 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 *2026-12-13 12:40｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb0e4700036ebbc05efbf25dd6fe1b1a4.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b0e4700036ebbc05efbf25dd6fe1b1a4.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F19c32bdba5667e1c24829ba735819610.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/19c32bdba5667e1c24829ba735819610.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F39032fe52158e96cf521bab1088b0295.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/39032fe52158e96cf521bab1088b0295.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6096b68c739fcd7ea2fff4302478a658.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6096b68c739fcd7ea2fff4302478a658.jpg?w=1200&ssl=1&quality=75)
 
 (澳門電台消息) 由內地、港澳和台灣地區組成的媒體採訪團繼續海南採訪行程，上午到訪疍家文旅區，參觀博物館了解疍家文化在海南的歷史，並到漁排考察疍家文化旅遊發展。
 
@@ -416,7 +464,7 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 疍家漁排海上民宿經理曾啟倫表示，漁排以往只靠捕魚維生，自 2022年起擴建至 22間客房，並增建垂釣中心及親子餵魚互動區等配套設施，旅客須乘船前往辦理入住。而依托自貿港政策，帶動境外客源，目前在非內地客源中，港澳台旅客佔比達 4成，其餘主要來自東南亞及歐美國家。旅遊業亦帶動周邊餐飲和住宿逾百個就業崗位。 (特派記者袁錦揚於海南報道)
 
-> 原文出處：[海南海上建民宿 體驗疍家文化興旅業](https://www.tdm.com.mo/zh-hant/news/1272279)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+> 原文出處：[海南海上建民宿 體驗疍家文化興旅業](https://www.tdm.com.mo/zh-hant/news/1272279)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -424,11 +472,11 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 *2026-12-13 12:19｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1a045cd370e825e2d086c3a83a68850f.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1a045cd370e825e2d086c3a83a68850f.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb66eed3eb396a79ee0220d611de185eb.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b66eed3eb396a79ee0220d611de185eb.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4c01fa6d2c755d2ceb7b300d2d0520ba.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4c01fa6d2c755d2ceb7b300d2d0520ba.jpg?w=1200&ssl=1&quality=75)
 
 (澳門電台消息) 南京大屠殺 89周年，位於南京的侵華日軍南京大屠殺遇難同胞紀念館上午舉行國家公祭儀式，現場鳴響防空警報，各界代表在雨中為 30多萬死難者默哀。儀仗隊其後向公祭台敬獻花圈，南京青少年代表朗讀和平宣言。
 
@@ -436,7 +484,7 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 央視報道，目前登記在冊的在世南京大屠殺倖存者僅剩 19人，平均年齡 96歲，部分長者出行困難，因此今年國家公祭儀式沒有倖存者到場。 (何嘉敏 鄭家賜)
 
-> 原文出處：[南京大屠殺死難者國家公祭儀式舉行](https://www.tdm.com.mo/zh-hant/news/1272267)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+> 原文出處：[南京大屠殺死難者國家公祭儀式舉行](https://www.tdm.com.mo/zh-hant/news/1272267)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -444,21 +492,21 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 *2026-12-13 12:11｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcb34ff48413e7c0ba0d400fb4ec52267.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/cb34ff48413e7c0ba0d400fb4ec52267.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F747932e302fc94966252cad8953406d1.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/747932e302fc94966252cad8953406d1.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F25a90c3b6dbb99e38e232fa5a065cded.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/25a90c3b6dbb99e38e232fa5a065cded.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F504339df5260471e4ff237b6cbd01e84.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/504339df5260471e4ff237b6cbd01e84.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F44004cd63bbfb7f160e5c55e0fd68568.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/44004cd63bbfb7f160e5c55e0fd68568.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb5bb4a48b494b30c0e9afa81b69e9c8b.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b5bb4a48b494b30c0e9afa81b69e9c8b.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F42d46a63436da20616fe72a524dedb2f.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/42d46a63436da20616fe72a524dedb2f.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F44c616c9a1ed0bdc26b28094ad0ca09e.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/44c616c9a1ed0bdc26b28094ad0ca09e.jpg?w=1200&ssl=1&quality=75)
 
 (澳門電台消息) 再多 26間學校及托兒所的門口明日 (14日) 起設為禁煙地點。衛生局稱，已於相關機構門口外兩側地面上劃定白色界線和禁止吸煙圖示，區分禁煙與非禁煙範圍，並在當眼處張貼法定禁煙標誌，違例吸煙者可被科處 1,500元罰款。
 
@@ -466,7 +514,7 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 註：新增的19間學校及7間托兒所，分別是培華中學、培正中學、母親會聖約翰托兒所（高士德）、澳門演藝學院、全能寶寶、全能寶寶2、濠江中學附屬小學、慈幼中學、聖若瑟教區中學第二校、教業托兒所（林茂塘）、福建學校、鄭觀應公立學校、明愛托兒所、培道中學（南灣分校）、聖安東尼幼兒院、聖羅撒女子中學中文部、聖若瑟教區中學第四校、海暉學校、鏡平學校（中學部）、聖公會中學（澳門）、培正中學 （路環校部）、傳承國際學校、石排灣公立學校、工聯童樂托兒所、九澳聖若瑟學校和雷鳴道主教紀念學校。
 
-> 原文出處：[新增26間學校及托兒所門口明起設為禁煙地點](https://www.tdm.com.mo/zh-hant/news/1272264)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+> 原文出處：[新增26間學校及托兒所門口明起設為禁煙地點](https://www.tdm.com.mo/zh-hant/news/1272264)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -474,29 +522,29 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 *2026-12-13 11:49｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F692f55be73f2bc3d5846c432ed622206.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/692f55be73f2bc3d5846c432ed622206.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc191f8afe95c286658227272d5f040e5.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c191f8afe95c286658227272d5f040e5.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd01eb2129d3c421326d495906177b6ee.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d01eb2129d3c421326d495906177b6ee.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5d1da5591cd0088882e8e7d6f98b6247.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5d1da5591cd0088882e8e7d6f98b6247.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fff0c3e90318af52e4c71121de8f14333.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ff0c3e90318af52e4c71121de8f14333.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F13a8e475058be681830274378897a8d3.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/13a8e475058be681830274378897a8d3.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F251b489b45a8910cbe1a1af8b1918366.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/251b489b45a8910cbe1a1af8b1918366.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F245d9ba1a33d728991b83f7b89dd083f.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/245d9ba1a33d728991b83f7b89dd083f.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F808ccdc42d78dc006d322f82cd0f0ef3.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/808ccdc42d78dc006d322f82cd0f0ef3.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F12c81b8ade4c0f7ae79e09443d482dac.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/12c81b8ade4c0f7ae79e09443d482dac.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9f16b73b3df3ce0f3019b916a56d0139.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9f16b73b3df3ce0f3019b916a56d0139.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb1d6f25375824820cc702fe9d324c622.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b1d6f25375824820cc702fe9d324c622.jpg?w=1200&ssl=1&quality=75)
 
 (澳門電台消息) 第43屆公益金百萬行正舉行，參與的隊伍陸續到達媽閣廟前地終點。
 
@@ -504,7 +552,7 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 童軍廖同學認為活動有意義，沿途亦有義賣攤位可以繼續捐款，又認為以童軍身份為參與隊伍保駕護航有多一重意義。家長劉小姐第 2年帶小朋友參加，她稱途中小朋友知道飲料攤檔是義賣捐款，都主動出一分力，認為小朋友透過參加活動可以逐步培養行善意識，亦對澳門傳統大型活動有認識，之後會繼續帶小朋友參加。 (陳彩新 李芬艷)
 
-> 原文出處：[百萬行隊伍陸續到達終點](https://www.tdm.com.mo/zh-hant/news/1272258)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+> 原文出處：[百萬行隊伍陸續到達終點](https://www.tdm.com.mo/zh-hant/news/1272258)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -520,7 +568,7 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 展會同期將圍繞通用航空、商務航空等應用場景舉辦專題研討活動，邀請監管機構、運營企業等代表，針對運行安全、空域協同、場景商業化等前沿議題展開交流，推動通航與無人系統在真實應用場景中深度融合，展現低空經濟多元路線協同發展的產業圖景。發布會上還舉行了戰略合作夥伴授牌儀式，多家企業與展會方現場完成合作簽約，將進一步助力展會打造成為亞太領先的通用航空與低空經濟專業展會平台。
 
-> 原文出處：[第三屆亞洲通航展明年11月珠海舉辦](https://www.tdm.com.mo/zh-hant/news/1272252)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+> 原文出處：[第三屆亞洲通航展明年11月珠海舉辦](https://www.tdm.com.mo/zh-hant/news/1272252)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -528,13 +576,13 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 *2026-12-13 11:19｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F55bcc38d84486e595292c3afe426ef45.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/55bcc38d84486e595292c3afe426ef45.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6b580ab738a5afca3319f60e84bd548e.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6b580ab738a5afca3319f60e84bd548e.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6df9174a4db03115e14b31e52416c2b1.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6df9174a4db03115e14b31e52416c2b1.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3b5778270a2a8fa7f6ea5edf635d9e51.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3b5778270a2a8fa7f6ea5edf635d9e51.jpg?w=1200&ssl=1&quality=75)
 
 (澳門電台消息) 美國有逾百場集會和遊行，悼念在紐約地鐵被圍毆致死的中國公民梁杰財，並要求改善公共安全，保護勞工及移民家庭。
 
@@ -542,7 +590,7 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 3名涉案青少年被提起訴訟，其中被控二級謀殺、誤殺和襲擊罪的 17歲少年將於週一 (14日) 出庭。至於作案時 12歲、現年 13歲的男童被改控二級謀殺，美國總統特朗普形容對方絕非善類，是“定時炸彈”，必須受到應有制裁，針對未成年人的法律必須迅速修改。 (鄭家賜 何嘉敏)
 
-> 原文出處：[全美逾百場集會遊行悼念梁杰財](https://www.tdm.com.mo/zh-hant/news/1272246)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+> 原文出處：[全美逾百場集會遊行悼念梁杰財](https://www.tdm.com.mo/zh-hant/news/1272246)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -550,13 +598,13 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 *2026-12-13 11:06｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa5ce866f1a2783a9446cfd5dd436ab32.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a5ce866f1a2783a9446cfd5dd436ab32.jpg?w=1200&ssl=1&quality=75)
 
 (澳門電台消息) 廉政專員歐陽湘表示，仍在檢視及研究《預防及遏止私營部門賄賂》法律，研究範圍包括在定罪方面罪狀的構成、刑幅及啟動程序的正當性等，同時亦要展開法律方面的對比等。她稱，今年 (2026年)有持續向不同領域業界收集意見，暫未有修法時間表，認為要結合整個刑事法律的修改去推出較為理想。
 
 歐陽湘表示，今年(2026年)私營部門賄賂案件數字有所上升，至今共 6宗相關案件移送檢察院，均涉及被禁止進入娛樂場的人士，企圖行賄保安或其他工作人員進入娛樂場；而相關僱主實體、保安公司都對相關行為表達零容忍態度，積極配合調查，她認為體現業界對澳門廉潔的態度，對共同營造廉潔澳門是正面啟示。(陳彩新 李芬艷)
 
-> 原文出處：[廉署: 今年6宗私營部門賄賂案移送檢院](https://www.tdm.com.mo/zh-hant/news/1272240)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+> 原文出處：[廉署: 今年6宗私營部門賄賂案移送檢院](https://www.tdm.com.mo/zh-hant/news/1272240)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -564,13 +612,13 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 *2026-12-13 10:50｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7646bd9063a0843a1a0fa1d06686dbf8.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7646bd9063a0843a1a0fa1d06686dbf8.jpg?w=1200&ssl=1&quality=75)
 
 (澳門電台消息) 衛生局局長羅奕龍受訪時表示，本澳近期因發燒或呼吸道感染的求診者中，約 2成半由流感引起，較 2週前的 3成半有所回落，但整體仍處於較高水平，他呼籲居民儘快接種流感疫苗。
 
 羅奕龍指出，新一季流感疫苗自上月 (11月) 中旬起，已全面開放予所有居民免費接種，至今整體接種情況理想，已有逾 16萬名居民接種，其中長者及學生的接種率均較為理想，院舍的長者接種率超過 9成。他又稱，針對學校的呼吸道感染及防範情況，衛生局與學校保持緊密聯繫，會提供指引及通報最新情況。 (郭錦冰 梁婉琦)
 
-> 原文出處：[流感仍處高位 衛生局籲接種疫苗](https://www.tdm.com.mo/zh-hant/news/1272228)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+> 原文出處：[流感仍處高位 衛生局籲接種疫苗](https://www.tdm.com.mo/zh-hant/news/1272228)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -592,7 +640,7 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 至於二十六個項目中，香港隊勝出二十三項，更在十個項目中，共十四次改寫大會紀錄，以總分202分蟬聯團體總冠軍，澳門隊總分為114分，取得總亞軍。
 
-> 原文出處：[港澳埠際游泳比賽澳門獲團體總亞軍](https://www.tdm.com.mo/zh-hant/news/1272219)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+> 原文出處：[港澳埠際游泳比賽澳門獲團體總亞軍](https://www.tdm.com.mo/zh-hant/news/1272219)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -600,31 +648,33 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 *2026-12-13 10:17｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4c97e7f30b06116866a7eb5494c24650.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4c97e7f30b06116866a7eb5494c24650.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa60770f50073fcac24acdd351c4a1d08.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a60770f50073fcac24acdd351c4a1d08.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4cde35c0165ed1a6a649d971742f4256.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4cde35c0165ed1a6a649d971742f4256.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fbdd1c5cea8ca3d373fcf6a0117fee810.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/bdd1c5cea8ca3d373fcf6a0117fee810.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb1de133133ee0e38f865cbfdc23baadc.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b1de133133ee0e38f865cbfdc23baadc.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2b0ba65ff642071f1e4452646e3e8d03.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2b0ba65ff642071f1e4452646e3e8d03.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9a3f3f4e92b5bc675fe8461d65098a22.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9a3f3f4e92b5bc675fe8461d65098a22.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc7b8613709a8b03d578e4c16403d9b87.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c7b8613709a8b03d578e4c16403d9b87.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2b45a4f7900aadb6f2246da115b1f33b.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2b45a4f7900aadb6f2246da115b1f33b.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F208cea64c30cdf328541d09ec1196712.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/208cea64c30cdf328541d09ec1196712.jpg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f4e49ebf8b3cfa5c5e39e1628930a848.jpg?w=1200&ssl=1&quality=75)
 
 (澳門電台消息) 第 43屆澳門公益金百萬行舉行，行政長官岑浩輝、全國政協副主席何厚鏵、澳門中聯辦副主任呂玉印，以及外交部駐澳特派員公署特派員卞立新等主持起步儀式。
 
 主辦百萬行的澳門日報讀者公益基金會會長賀定一稱，雖然今日 (13日) 有雨，但完全沒有影響市民熱心公益、慷慨解囊的善心，展現澳門小城充滿愛心、守望相助、和衷共濟的精神。她又預計今屆百萬行逾 4萬人參與，而至今籌得善款逾 1,600萬元，已達到預期目標，善款將用於緊急救援、扶助弱勢、教育資助及協助弱勢群體等，力求更精準地幫助社會上有需要的人，傳遞各界人士的關愛。 (郭錦冰 黃偉昌 梁婉琦)
 
-> 原文出處：[百萬行啟步 岑浩輝主持起步式](https://www.tdm.com.mo/zh-hant/news/1272222)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+> 原文出處：[百萬行啟步 岑浩輝主持起步式](https://www.tdm.com.mo/zh-hant/news/1272222)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -632,15 +682,15 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 *2026-12-13 09:52｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3cd7a3b82062f7b06c4128aff5c6e0dc.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3cd7a3b82062f7b06c4128aff5c6e0dc.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5d919129a753f726fb0e68e0c1136d39.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5d919129a753f726fb0e68e0c1136d39.jpg?w=1200&ssl=1&quality=75)
 
 (澳門電台消息) 今日 (13日) 是南京大屠殺死難者國家公祭日。在侵華日軍南京大屠殺遇難同胞紀念館，儀仗隊早上 8時在廣場升起國旗，短暫停留後緩緩下半旗，悼念緬懷在南京大屠殺及日本侵華期間所有死難者。
 
 紀念館上午 10時將舉行公祭儀式，館內並設有和平法會、燭光祭等活動。江蘇全省抗戰類愛國主義教育基地、南京市 17處南京大屠殺遇難同胞叢葬地，以及全球僑團、華文學校等同步舉行悼念活動。 (何嘉敏)
 
-> 原文出處：[南京大屠殺公祭日 紀念館下半旗悼死難者](https://www.tdm.com.mo/zh-hant/news/1272213)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+> 原文出處：[南京大屠殺公祭日 紀念館下半旗悼死難者](https://www.tdm.com.mo/zh-hant/news/1272213)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -648,17 +698,19 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 *2026-12-13 09:30｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F417dbec62846b774e4ba5320ebf6226b.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/417dbec62846b774e4ba5320ebf6226b.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F193618a0e202a3aab35e36528b0ac8ea.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/193618a0e202a3aab35e36528b0ac8ea.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb4f45109a040a585c5fbd4b32a086e02.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b4f45109a040a585c5fbd4b32a086e02.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb5b938167f83a71a866e868bac8346cd.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b5b938167f83a71a866e868bac8346cd.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F79894ec1c337fbbad9b757e40cd92f86.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d0421c1aa5dc173cb6345abdbbba204b.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6ee5add3d599fc988820c317f5bf3414.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/79894ec1c337fbbad9b757e40cd92f86.jpg?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6ee5add3d599fc988820c317f5bf3414.jpg?w=1200&ssl=1&quality=75)
 
 (澳門電台消息) 第 43屆澳門公益金百萬行將於上午 10時在孫逸仙大馬路近觀音像舉行起步儀式。早上 8時許陸續有參加者到場準備。
 
@@ -666,7 +718,7 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 今年百萬行路線將途經西灣湖景大馬路，終點為媽閣廟前地，全程約 3公里。上午 8時至下午 2時半，孫逸仙大馬路、西灣湖廣場、媽閣上街等一帶道路實施臨時交通管制措施，多條巴士路線須改道行駛並調整停靠站點。 (黃偉昌 何嘉敏)
 
-> 原文出處：[百萬行即將啟步 天雨無阻參與者善心](https://www.tdm.com.mo/zh-hant/news/1272207)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+> 原文出處：[百萬行即將啟步 天雨無阻參與者善心](https://www.tdm.com.mo/zh-hant/news/1272207)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -674,23 +726,23 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 *2026-12-13 08:53｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F535b9583881b955ae6f27144bb915854.jpeg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/535b9583881b955ae6f27144bb915854.jpeg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff3e7b3fb06eec618d1e628e39f71e5c6.jpeg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f3e7b3fb06eec618d1e628e39f71e5c6.jpeg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4a2c0b58bc9633392fd8718eb6b30c9f.jpeg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4a2c0b58bc9633392fd8718eb6b30c9f.jpeg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fed036425016b6ef8a0d4f0dfa2f8df43.jpeg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ed036425016b6ef8a0d4f0dfa2f8df43.jpeg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F69d176689941372def595d0887d26852.jpeg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/69d176689941372def595d0887d26852.jpeg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1204d7d5f6633fdf1a03e3ebf1a79c9f.jpeg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1204d7d5f6633fdf1a03e3ebf1a79c9f.jpeg?w=1200&ssl=1&quality=75)
 
 (澳門電台消息) 治安警在北區和皇朝區查獲 3個非法旅館，旅遊局調查證實涉事大廈單位非法提供住宿，已即時查封。12名內地男女被警方截獲，其中 1人涉嫌違反外僱法，由勞工局跟進。
 
 治安警稱根據舉報到涉案單位調查，其中 11名住客均稱透過不知名人士介紹，分別以月租約 2,500至4,000港元，以及日租約 100至300港元不等入住。 (何嘉敏)
 
-> 原文出處：[警揭北區皇朝區3非法旅館截12人](https://www.tdm.com.mo/zh-hant/news/1272198)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+> 原文出處：[警揭北區皇朝區3非法旅館截12人](https://www.tdm.com.mo/zh-hant/news/1272198)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -698,17 +750,17 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 *2026-12-13 07:55｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F40c9da42a275d75c864e0f1df492e62c.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/40c9da42a275d75c864e0f1df492e62c.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9c002be72af748baa2d7d4154202e2b4.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9c002be72af748baa2d7d4154202e2b4.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ffb01b21fded96d20d8f9ee22128d53fe.JPG&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/fb01b21fded96d20d8f9ee22128d53fe.JPG?w=1200&ssl=1&quality=75)
 
 (澳門電台消息) 受高空擾動影響，本澳早上雨勢頻密，氣象局一度發出黃色暴雨警告，維持近 1.5小時。實時監測顯示，至早上 7時半，路環市區氣象站累積雨量最高 28.6毫米，九澳站亦錄得 23.2毫米雨量。
 
 氣象局預測晚間氣溫下降至最低約 19℃，本週中期大致多雲，早晚天氣清涼及有幾陣雨；展望本週末期受另一股東北季風影響，氣溫再度下降。根據天氣預報，明日起氣溫略降，週四最低溫 15℃，週六進一步跌至 13℃。 (何嘉敏)
 
-> 原文出處：[明起氣溫略降  週六料最低13℃](https://www.tdm.com.mo/zh-hant/news/1272195)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+> 原文出處：[明起氣溫略降  週六料最低13℃](https://www.tdm.com.mo/zh-hant/news/1272195)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -716,11 +768,11 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 *2026-12-13 07:20｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe8e180517019b7ad46148662dd1704ed.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e8e180517019b7ad46148662dd1704ed.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F51076d04973bd929de27211d69b152e4.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/51076d04973bd929de27211d69b152e4.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb1744d431cd2d59bb817e500123ba186.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b1744d431cd2d59bb817e500123ba186.jpg?w=1200&ssl=1&quality=75)
 
 (澳門電台消息) 塞爾維亞首都郊區巴里奇的軍工廠強烈爆炸，至今造成 11人死亡，包括 1名消防員；另有 1,772人受傷，其中 41人為兒童，搜救工作持續。政府宣布週日 (13日) 起全國哀悼 3天。
 
@@ -728,7 +780,7 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 肇事軍工廠週六凌晨發生連環爆炸，廠房大面積坍塌，衝擊波摧毀周邊大量房屋，附近 2間中資企業亦受波及，20多名中方員工受傷，沒有生命危險。中國駐塞爾維亞使館呼籲巴里奇周邊市鎮的中國公民減少外出，暫勿飲用自來水。 (何嘉敏)
 
-> 原文出處：[塞爾維亞軍工廠爆炸 全國哀悼3天](https://www.tdm.com.mo/zh-hant/news/1272192)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+> 原文出處：[塞爾維亞軍工廠爆炸 全國哀悼3天](https://www.tdm.com.mo/zh-hant/news/1272192)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -736,7 +788,7 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 *2026-12-13 06:10｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fce55ed4c522e08101886543289098132.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ce55ed4c522e08101886543289098132.jpg?w=1200&ssl=1&quality=75)
 
 (澳門電台消息) 第 43屆澳門公益金百萬行將於早上 10時舉行，從澳門孫逸仙大馬路近觀音像起步，途經西灣湖景大馬路，步行至媽閣廟前地，全程約 3公里。
 
@@ -746,7 +798,7 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 註: 此稿於09:00新增內容
 
-> 原文出處：[百萬行今舉行 多處道路臨時交管](https://www.tdm.com.mo/zh-hant/news/1272189)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+> 原文出處：[百萬行今舉行 多處道路臨時交管](https://www.tdm.com.mo/zh-hant/news/1272189)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -754,11 +806,11 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 *2026-12-13 06:08｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F29ce20a71748b0b17acd7055a96f484b.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/29ce20a71748b0b17acd7055a96f484b.jpg?w=1200&ssl=1&quality=75)
 
 (澳門電台消息) 氣象局於早上6時05分發出黃色暴雨警告信號，預料雨勢將會維持，低窪地區有水浸。
 
-> 原文出處：[黃色暴雨警告06:05生效 (07:25取消)](https://www.tdm.com.mo/zh-hant/news/1272186)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+> 原文出處：[黃色暴雨警告06:05生效 (07:25取消)](https://www.tdm.com.mo/zh-hant/news/1272186)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -766,7 +818,7 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 *2026-12-12 23:52｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F66957b8e2d5fceb93b6363ac891607e4.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/66957b8e2d5fceb93b6363ac891607e4.jpg?w=1200&ssl=1&quality=75)
 
 (澳門電台消息) 馬來西亞東海岸鐵路項目首段工程，哥打巴魯至鵝嘜段在今日 (12日)正式開通營運。
 
@@ -774,7 +826,7 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 東海岸鐵路項目全線通車後，從哥打巴魯到首都吉隆坡的通行時間，將由原先的 8小時縮短至約 4小時。(黃彩嬋 李美琪)
 
-> 原文出處：[馬來西亞東海岸鐵路首段開通營運](https://www.tdm.com.mo/zh-hant/news/1272183)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+> 原文出處：[馬來西亞東海岸鐵路首段開通營運](https://www.tdm.com.mo/zh-hant/news/1272183)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -800,7 +852,7 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 而論壇已圓滿閉幕，主辦方稱期望藉此與多名專家學者共同探討，推進改良脊柱微創技術，並推動人工智能在相關領域的應用，同時讓更多澳門骨科醫生早日掌握技術。
 
-> 原文出處：[澳門與內地共研微創手術器械](https://www.tdm.com.mo/zh-hant/news/1271982)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+> 原文出處：[澳門與內地共研微創手術器械](https://www.tdm.com.mo/zh-hant/news/1271982)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -822,7 +874,7 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 國家金牌運動員完成分享會後，亦在運動員培訓及集訓中心合照留念。
 
-> 原文出處：[國家金牌運動員與本澳青年選手交流](https://www.tdm.com.mo/zh-hant/news/1272093)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+> 原文出處：[國家金牌運動員與本澳青年選手交流](https://www.tdm.com.mo/zh-hant/news/1272093)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -830,19 +882,19 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 *2026-12-12 23:24｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F91bcbd48e4720a717286eaa5754a4fc4.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/91bcbd48e4720a717286eaa5754a4fc4.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa6b61a90410363e5e7d0527fb86aa076.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a6b61a90410363e5e7d0527fb86aa076.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5ceca63449d2ad7645dd74d0139bf0c3.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5ceca63449d2ad7645dd74d0139bf0c3.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F494b0761a98b2d00dce9dfdcf7ee1d39.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/494b0761a98b2d00dce9dfdcf7ee1d39.jpg?w=1200&ssl=1&quality=75)
 
 (澳門電台消息) 海關在 5天內截獲 7宗不法販運個案，檢獲逾 4萬支香煙、2.2萬多支電子煙和 147件舊電子產品，總市值約 20萬元，涉案香煙的應繳稅款為 61,200元。
 
 海關於本月 (12日) 6日至10日截獲相關個案，其中在澳門國際機場查獲 2名內地旅客，試圖將大量香煙及電子煙藏匿隨身行李偷運入境；在關閘口岸則透過科技設備監測預警，查獲 3名內地居民及 2名澳門居民，試圖將舊電子產品藏匿身上偷運出境。海關表示，涉案 7人年齡介乎 27至 49歲，已按對外貿易法規定起訴；其中 1人涉嫌違反控煙法，轉交衛生局跟進處理。(謝娜娜 李美琪)
 
-> 原文出處：[海關截7宗不法販運 檢香煙等貨值20萬](https://www.tdm.com.mo/zh-hant/news/1272180)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+> 原文出處：[海關截7宗不法販運 檢香煙等貨值20萬](https://www.tdm.com.mo/zh-hant/news/1272180)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -854,7 +906,7 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 身處B組的澳門球隊昊駿賽前錄得三連敗，展開次循環，力爭走出困境，作客中華台北的富邦勇士，以一段5比0攻勢開局。本地球員楊軒和林霆朗今仗都有不俗表現，其中楊軒個人貢獻7分，這次硬闖籃底得手，協助昊駿拉開7分優勢。不過富邦勇士之後回勇，打出一波8比2攻勢反擊，追至落後1分完首節。雙方隨後一節打成均勢，昊駿首循環以14分之差不敵對手，今次當然想要不一樣的賽果，楊軒在三分線外命中，但面對六人得分上雙的富邦勇士強攻並不容易。即使射入三分球的賀特挺身而出，狂轟全場最高的27分，其中三分球七投四中。但另外只有崇貴和迪拿特取得雙位數得分，昊駿半場過後被反超前，落後4分。富邦勇士多點開花，單第三節領先32比16，擴大優勢，有賴於車侑城和麥巴耶分別都射入陣中最多的17分，穩住形勢，富邦勇士最後一節保持上風。結果昊駿85比113不敵富邦勇士，錄得四連敗，暫排B組榜尾，下一場會返到主場出擊韓國球隊釜山宙斯盾。
 
-> 原文出處：[東超聯：富邦勇士 113-85 昊駿](https://www.tdm.com.mo/zh-hant/news/1272177)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+> 原文出處：[東超聯：富邦勇士 113-85 昊駿](https://www.tdm.com.mo/zh-hant/news/1272177)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -872,7 +924,7 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 中國汽車工業協會亦發聲明，對相關法案表示嚴重關切及堅決反對，批評美方以國家安全為名，掩飾自身汽車產業競爭力不足及發展滯後的問題，為本國產業爭取緩衝時間。協會敦促美方停止推進相關立法進程，糾正針對中國的歧視性做法，為各國車企營造公平、透明及非歧視的市場環境。
 
-> 原文出處：[美擬限制華汽車 商務部約談美車企](https://www.tdm.com.mo/zh-hant/news/1272174)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+> 原文出處：[美擬限制華汽車 商務部約談美車企](https://www.tdm.com.mo/zh-hant/news/1272174)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -880,13 +932,13 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 *2026-12-12 23:08｜澳廣視 TDM（澳門廣播電視）*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9fc5c66a8e108f8901df89863a149da7.jpg&q=75)
+![](https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9fc5c66a8e108f8901df89863a149da7.jpg?w=1200&ssl=1&quality=75)
 
 (澳門電台消息) 比利時首相德韋弗當地今日 (12日)向國王菲利普提交辭呈，獲菲利普接受。
 
 德韋弗於當日稍早前向執政聯盟各黨派領導人表示，由於各方未能就未來幾年的預算達成基本共識，他認為已無法繼續推進工作，並決定向國王提交辭呈。(黃彩嬋 李美琪)
 
-> 原文出處：[比利時首相德韋弗辭職獲接納](https://www.tdm.com.mo/zh-hant/news/1272162)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+> 原文出處：[比利時首相德韋弗辭職獲接納](https://www.tdm.com.mo/zh-hant/news/1272162)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -898,7 +950,7 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 普伊格德蒙特周六與數十名支持者乘坐包機由比利時布魯塞爾飛往西班牙巴塞羅那。他在機上接受傳媒訪問，表示永不放棄、永不投降，會繼續為獨立而奮鬥。普伊格德蒙特2017年領導加泰羅尼亞獨立公投，公投被西班牙法院裁定違法，他為逃避拘捕流亡比利時。西班牙最高法院上月底裁定對他適用特赦法，終止餘下的刑事案件，令他得以回國。西班牙右翼政黨在上月大選中取得國會多數，並承諾廢除特赦法，但預料不影響已生效的特赦。普伊格德蒙特計劃本月17日公布推動獨立運動的新方案。
 
-> 原文出處：[加泰羅尼亞獨派領袖結束九年流亡](https://www.tdm.com.mo/zh-hant/news/1272171)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+> 原文出處：[加泰羅尼亞獨派領袖結束九年流亡](https://www.tdm.com.mo/zh-hant/news/1272171)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -910,42 +962,4 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 以“廟宇多點”為主題的活動打造傳統文化廟會，設有市集、懷舊美食、非遺技藝表演和“廟會文化盆菜體驗”等。文化體育局表示，康公廟與蓮溪新廟見證城市及社區發展，承載街坊生活記憶；保育廟宇文化不僅是修葺建築及保存器物，更要守護人情、信念和習俗。當局重視廟宇建築保育與傳承，持續開展修復、巡查、講座和導賞等。
 
-> 原文出處：[“廟宇多點”文化走進社區活動開幕](https://www.tdm.com.mo/zh-hant/news/1272165)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
-
-
----
-### 海南自貿港政策加持 助企業拓客源
-
-*2026-12-12 23:04｜澳廣視 TDM（澳門廣播電視）*
-
-海南自貿港封關運作以來，持續拓展文旅市場。有當地企業表示，受惠政策措施，市場和客源持續拓展。亦有企業負責人表示，在自貿港政策加持下，實現降低成本及增加產量，加速拓展海外市場。
-
-海南自貿港咖啡企業總經理葉劍表示，在自貿港政策加持下，年產量由以往約200噸升至現時約700噸，預計今年產值逾7,000萬人民幣，指自貿港政策有助降低進口原料成本，加速拓展海外市場。
-
-咖啡企業總經理葉劍：“如果我們用進口豆來自南美，可以省8%關稅，如果是越南的豆（可以省）5%關稅。”
-
-而巴厘村景區展現歸僑生活，亦種植了橡膠、斑斕等200種熱帶植物。景區負責人陳紹生反映，免簽入境政策便利外國旅客前來觀光，現時年均旅客接待量約60萬人次。
-
-而海南萬寧市濕地板運動公園為全國首個濱海戶外健身社群，運作模式與印尼峇里島健身社群模式相似。
-
-海南萬寧市濕地板運動公園負責人王晶：“海南自貿港封關後，我們這裡的外國遊客特別多。他們是來到海南，可能先去三亞再去海口，可能下一站就選擇萬寧。”
-
-隨著濕地板公園等市場主體帶動下，運動度假新業態正興起，旅客平均停留時長持續增加，帶動運動培訓、餐飲住宿、攝影裝備等消費上升。
-
-> 原文出處：[海南自貿港政策加持 助企業拓客源](https://www.tdm.com.mo/zh-hant/news/1272168)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
-
-
----
-### 塞爾維亞炸藥廠爆炸事故增至11死
-
-*2026-12-12 22:15｜澳廣視 TDM（澳門廣播電視）*
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb1e5fbd70eae4c65147766dd77b8c66e.jpg&q=75)
-
-(澳門電台消息) 塞爾維亞首都貝爾格萊德郊區炸藥廠爆炸事故，已增至 11人死亡，另有 1,600多人受傷就醫，搜救工作持續。中國駐塞爾維亞大使館證實，受事故波及，鄰近的 2間中資企業的 20多名中方員工受傷。
-
-塞爾維亞看守政府副總理兼內務部長達契奇宣布召開全國緊急情況指揮部會議，重點討論現場救援、傷員救治、居民安全保障及災後處置等工作。另外，塞爾維亞民航局宣布，即日起禁止民用無人機在巴里奇周邊10公里半徑範圍內飛行，直至另行通知。
-
-事發在當地今日 (12日)凌晨，涉事企業負責人表示，首次爆炸發生在處理炸藥乾燥工序的自動化生產車間。(黃彩嬋 李美琪) 註: 此稿於 23:09增加內容
-
-> 原文出處：[塞爾維亞炸藥廠爆炸事故增至11死](https://www.tdm.com.mo/zh-hant/news/1272159)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾
+> 原文出處：[“廟宇多點”文化走進社區活動開幕](https://www.tdm.com.mo/zh-hant/news/1272165)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準

@@ -44,7 +44,7 @@
 
 保森國際銷售主管陳小姐表示，今年是公司第三年參展，去年銷售額約數百萬元，預計今年銷情與去年相若。她相信，隨着新皇崗口岸開通，內地消費者人數有望增加；加上本港市民亦傾向於本地購買酒類產品，而今屆工展會的活動及場地佈置更具吸引力，預料今年展會氣氛將更好。
 
-> 原文出處：[工展會維園開鑼 廠商會料入場人次及銷售額與去年相若](https://www.inmediahk.net/node/%E6%94%BF%E7%B6%93/%E5%B7%A5%E5%B1%95%E6%9C%83%E7%B6%AD%E5%9C%92%E9%96%8B%E9%91%BC-%E5%BB%A0%E5%95%86%E6%9C%83%E6%96%99%E5%85%A5%E5%A0%B4%E4%BA%BA%E6%AC%A1%E5%8F%8A%E9%8A%B7%E5%94%AE%E9%A1%8D%E8%88%87%E5%8E%BB%E5%B9%B4%E7%9B%B8%E8%8B%A5%C2%A0)｜授權：未見公開授權條款（預設版權保留）
+> 原文出處：[工展會維園開鑼 廠商會料入場人次及銷售額與去年相若](https://www.inmediahk.net/node/%E6%94%BF%E7%B6%93/%E5%B7%A5%E5%B1%95%E6%9C%83%E7%B6%AD%E5%9C%92%E9%96%8B%E9%91%BC-%E5%BB%A0%E5%95%86%E6%9C%83%E6%96%99%E5%85%A5%E5%A0%B4%E4%BA%BA%E6%AC%A1%E5%8F%8A%E9%8A%B7%E5%94%AE%E9%A1%8D%E8%88%87%E5%8E%BB%E5%B9%B4%E7%9B%B8%E8%8B%A5%C2%A0)｜授權：未見公開授權條款（預設版權保留）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -90,7 +90,7 @@
 
 李慧琼回應稱，希望公眾、傳媒可以從整體立法會工作了解立法會工作成果，又呼籲應聚焦立法會、議員整體工作是否能夠更好為香港增值，包括增強香港發展動能。針對個別議員情況，她表示作為議員，應謙虛聆聽正面及負面等意見，以不斷改進自己：「呢個唔係單獨apply 邊一位議員，我希望大家可以整體咁去睇立法會工作。」
 
-> 原文出處：[被指「家長式管教」議員 李慧琼：有規矩好過無規矩](https://www.inmediahk.net/node/%E6%94%BF%E7%B6%93/%E8%A2%AB%E6%8C%87%E3%80%8C%E5%AE%B6%E9%95%B7%E5%BC%8F%E7%AE%A1%E6%95%99%E3%80%8D%E8%AD%B0%E5%93%A1-%E6%9D%8E%E6%85%A7%E7%90%BC%EF%BC%9A%E6%9C%89%E8%A6%8F%E7%9F%A9%E5%A5%BD%E9%81%8E%E7%84%A1%E8%A6%8F%E7%9F%A9)｜授權：未見公開授權條款（預設版權保留）
+> 原文出處：[被指「家長式管教」議員 李慧琼：有規矩好過無規矩](https://www.inmediahk.net/node/%E6%94%BF%E7%B6%93/%E8%A2%AB%E6%8C%87%E3%80%8C%E5%AE%B6%E9%95%B7%E5%BC%8F%E7%AE%A1%E6%95%99%E3%80%8D%E8%AD%B0%E5%93%A1-%E6%9D%8E%E6%85%A7%E7%90%BC%EF%BC%9A%E6%9C%89%E8%A6%8F%E7%9F%A9%E5%A5%BD%E9%81%8E%E7%84%A1%E8%A6%8F%E7%9F%A9)｜授權：未見公開授權條款（預設版權保留）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -124,7 +124,7 @@
 
 會後胡綽謙進入會議室後門，未從正門離開。
 
-> 原文出處：[【宏福苑五級火】民建聯關愛隊隊長疑涉偷拍 黨友胡綽謙：無回應](https://www.inmediahk.net/node/%E6%94%BF%E7%B6%93/%E3%80%90%E5%AE%8F%E7%A6%8F%E8%8B%91%E4%BA%94%E7%B4%9A%E7%81%AB%E3%80%91%E6%B0%91%E5%BB%BA%E8%81%AF%E9%97%9C%E6%84%9B%E9%9A%8A%E9%9A%8A%E9%95%B7%E7%96%91%E6%B6%89%E5%81%B7%E6%8B%8D-%E9%BB%A8%E5%8F%8B%E8%83%A1%E7%B6%BD%E8%AC%99%EF%BC%9A%E7%84%A1%E5%9B%9E%E6%87%89)｜授權：未見公開授權條款（預設版權保留）
+> 原文出處：[【宏福苑五級火】民建聯關愛隊隊長疑涉偷拍 黨友胡綽謙：無回應](https://www.inmediahk.net/node/%E6%94%BF%E7%B6%93/%E3%80%90%E5%AE%8F%E7%A6%8F%E8%8B%91%E4%BA%94%E7%B4%9A%E7%81%AB%E3%80%91%E6%B0%91%E5%BB%BA%E8%81%AF%E9%97%9C%E6%84%9B%E9%9A%8A%E9%9A%8A%E9%95%B7%E7%96%91%E6%B6%89%E5%81%B7%E6%8B%8D-%E9%BB%A8%E5%8F%8B%E8%83%A1%E7%B6%BD%E8%AC%99%EF%BC%9A%E7%84%A1%E5%9B%9E%E6%87%89)｜授權：未見公開授權條款（預設版權保留）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -150,7 +150,7 @@
 
 此外，陳振英稱自己在10年前剛上任時，對媒體亦會感到緊張，「有啲熟悉期」，希望記者能夠給予時間予他們與媒體打交道：「佢點樣履行佢嘅工作，我相信佢亦都會分配唔同時間同方式，大家去多啲去同佢做互動，我諗情況會越來越好 。」何君堯就未有回應，只表示認同陳振英的說法。
 
-> 原文出處：[江旻憓上任一年仍拒與記者面談 陳振英：已鼓勵多與媒體打交道](https://www.inmediahk.net/node/%E6%94%BF%E7%B6%93/%E6%B1%9F%E6%97%BB%E6%86%93%E4%B8%8A%E4%BB%BB%E4%B8%80%E5%B9%B4%E4%BB%8D%E6%8B%92%E8%88%87%E8%A8%98%E8%80%85%E9%9D%A2%E8%AB%87-%E9%99%B3%E6%8C%AF%E8%8B%B1%EF%BC%9A%E5%B7%B2%E9%BC%93%E5%8B%B5%E5%A4%9A%E8%88%87%E5%AA%92%E9%AB%94%E6%89%93%E4%BA%A4%E9%81%93)｜授權：未見公開授權條款（預設版權保留）
+> 原文出處：[江旻憓上任一年仍拒與記者面談 陳振英：已鼓勵多與媒體打交道](https://www.inmediahk.net/node/%E6%94%BF%E7%B6%93/%E6%B1%9F%E6%97%BB%E6%86%93%E4%B8%8A%E4%BB%BB%E4%B8%80%E5%B9%B4%E4%BB%8D%E6%8B%92%E8%88%87%E8%A8%98%E8%80%85%E9%9D%A2%E8%AB%87-%E9%99%B3%E6%8C%AF%E8%8B%B1%EF%BC%9A%E5%B7%B2%E9%BC%93%E5%8B%B5%E5%A4%9A%E8%88%87%E5%AA%92%E9%AB%94%E6%89%93%E4%BA%A4%E9%81%93)｜授權：未見公開授權條款（預設版權保留）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -238,7 +238,7 @@
 
 被問到會否擔心短期內會有下一波「媒體清洗」，鄭嘉如相信「媒體清洗」長期存在，惟不清楚會以何種形式發生，執行的人亦未必有明確時間線。記者工作時小心為上，但亦不應忘記本份。
 
-> 原文出處：[記協新聞自由指數公眾評分創新低 新聞工作者受滋擾評分錄最大跌幅](https://www.inmediahk.net/node/%E6%94%BF%E7%B6%93/%E8%A8%98%E5%8D%94%E6%96%B0%E8%81%9E%E8%87%AA%E7%94%B1%E6%8C%87%E6%95%B8%E5%85%AC%E7%9C%BE%E8%A9%95%E5%88%86%E5%89%B5%E6%96%B0%E4%BD%8E-%E6%96%B0%E8%81%9E%E5%B7%A5%E4%BD%9C%E8%80%85%E5%8F%97%E6%BB%8B%E6%93%BE%E8%A9%95%E5%88%86%E9%8C%84%E6%9C%80%E5%A4%A7%E8%B7%8C%E5%B9%85)｜授權：未見公開授權條款（預設版權保留）
+> 原文出處：[記協新聞自由指數公眾評分創新低 新聞工作者受滋擾評分錄最大跌幅](https://www.inmediahk.net/node/%E6%94%BF%E7%B6%93/%E8%A8%98%E5%8D%94%E6%96%B0%E8%81%9E%E8%87%AA%E7%94%B1%E6%8C%87%E6%95%B8%E5%85%AC%E7%9C%BE%E8%A9%95%E5%88%86%E5%89%B5%E6%96%B0%E4%BD%8E-%E6%96%B0%E8%81%9E%E5%B7%A5%E4%BD%9C%E8%80%85%E5%8F%97%E6%BB%8B%E6%93%BE%E8%A9%95%E5%88%86%E9%8C%84%E6%9C%80%E5%A4%A7%E8%B7%8C%E5%B9%85)｜授權：未見公開授權條款（預設版權保留）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -272,7 +272,7 @@
 
 《Pikmin Bloom》遊戲代表Lara Fernández Sánchez分享，梳士巴利花園草地有機會遇到「雪花飾品皮克敏」，指雪花飾品皮克敏通常與天氣連動，只有真實世界下雪才會出現，所以真的很難遇到，更可能是大家第一次有機會在香港拿到，並會遇到有些較常見飾品皮克敏，大家可以趁今次機會收藏。
 
-> 原文出處：[任天堂尖沙咀設冬日木屋 首辦《Pikmin Bloom》MINI WALK](https://www.inmediahk.net/node/%E7%94%9F%E6%B4%BB/%E4%BB%BB%E5%A4%A9%E5%A0%82%E5%B0%96%E6%B2%99%E5%92%80%E8%A8%AD%E5%86%AC%E6%97%A5%E6%9C%A8%E5%B1%8B-%E9%A6%96%E8%BE%A6%E3%80%8Apikmin-bloom%E3%80%8Bmini-walk)｜授權：未見公開授權條款（預設版權保留）
+> 原文出處：[任天堂尖沙咀設冬日木屋 首辦《Pikmin Bloom》MINI WALK](https://www.inmediahk.net/node/%E7%94%9F%E6%B4%BB/%E4%BB%BB%E5%A4%A9%E5%A0%82%E5%B0%96%E6%B2%99%E5%92%80%E8%A8%AD%E5%86%AC%E6%97%A5%E6%9C%A8%E5%B1%8B-%E9%A6%96%E8%BE%A6%E3%80%8Apikmin-bloom%E3%80%8Bmini-walk)｜授權：未見公開授權條款（預設版權保留）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -288,9 +288,7 @@
 
 龐建貽（資料圖片）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F54022570846_7bd09c4268_b.jpg&q=75" alt="龐建貽"></div>
-
-<p align="center"><em>龐建貽</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F54022570846_7bd09c4268_b.jpg&q=75" alt="龐建貽"></div><p align="center"><em>龐建貽</em></p>
 
 他重申海洋公園去年度以免費及福利門票入場人次約為92萬，而海洋公園在港人心中是「獨有的地方」，帶來不少歡樂，形容「呢啲價值好難用數字去估計」。他又引述政府經濟師估算，海洋公園對香港的附加經濟價值約18億。
 
@@ -304,17 +302,13 @@
 
 資料圖片
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55585796667_65592ac194_b.jpg&q=75" alt="Panda Exhibit_2"></div>
-
-<p align="center"><em>Panda Exhibit_2</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55585796667_65592ac194_b.jpg&q=75" alt="Panda Exhibit_2"></div><p align="center"><em>Panda Exhibit_2</em></p>
 
 此外，明年開放的海洋哺乳動物館，將展示布氏鯨骨骼標本，2028年亦有新歷險主題區。加上明年是海洋公園50周年，料對入場人次有幫助。
 
 資料圖片
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55585796647_3c9ccc0d0c_b.jpg&q=75" alt="Marine Mammal Conservation Centre_1"></div>
-
-<p align="center"><em>Marine Mammal Conservation Centre_1</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55585796647_3c9ccc0d0c_b.jpg&q=75" alt="Marine Mammal Conservation Centre_1"></div><p align="center"><em>Marine Mammal Conservation Centre_1</em></p>
 
 他又稱，Panda Friends 官方IP已與數十個品牌聯乘，令特權費在去年度有約一倍增長。未來盼與香港電影更多合作，今年萬聖節便與電影系列《陰陽路》聯乘。
 
@@ -322,9 +316,7 @@
 
 水上樂園持續虧蝕，不過由前一年度的1.48億元減少至1.46億元。收入則由8,530萬，減少近兩成至6,830萬。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55273468895_35c1f6ddd7_b.jpg&q=75" alt="DSC02644"></div>
-
-<p align="center"><em>DSC02644</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55273468895_35c1f6ddd7_b.jpg&q=75" alt="DSC02644"></div><p align="center"><em>DSC02644</em></p>
 
 去年龐建貽曾稱「唔敢完全否定」會否關閉水上樂園，他今年則指樂園2021年才開幕「想俾多少少機會佢」，會嘗試新模式及新策略，包括引入音樂、運動等項目，在不同月份及季節接觸不同觀眾，提供「新玩法」。今年冬天較熱，水上樂園亦會繼續開放，現時是「繼續嘗試嘅階段」。
 
@@ -346,7 +338,7 @@
 
 恒大市場學系助理教授鄺家麒在同一節目指，海洋公園定位上應更清晰，「究竟佢係主題樂園，定係一個以保育、教育為主嘅公營機構？」他指周邊地區的樂園性價比亦較高，認為海洋公園應定位保育，並著力發展中小學教學團或導賞團，加強保育及教育工作。
 
-> 原文出處：[龐建貽：盼續獲政府保育補助 水上樂園「俾多少少機會佢」](https://www.inmediahk.net/node/%E6%94%BF%E7%B6%93/%E9%BE%90%E5%BB%BA%E8%B2%BD%EF%BC%9A%E7%9B%BC%E7%BA%8C%E7%8D%B2%E6%94%BF%E5%BA%9C%E4%BF%9D%E8%82%B2%E8%A3%9C%E5%8A%A9-%E6%B0%B4%E4%B8%8A%E6%A8%82%E5%9C%92%E3%80%8C%E4%BF%BE%E5%A4%9A%E5%B0%91%E5%B0%91%E6%A9%9F%E6%9C%83%E4%BD%A2%E3%80%8D)｜授權：未見公開授權條款（預設版權保留）
+> 原文出處：[龐建貽：盼續獲政府保育補助 水上樂園「俾多少少機會佢」](https://www.inmediahk.net/node/%E6%94%BF%E7%B6%93/%E9%BE%90%E5%BB%BA%E8%B2%BD%EF%BC%9A%E7%9B%BC%E7%BA%8C%E7%8D%B2%E6%94%BF%E5%BA%9C%E4%BF%9D%E8%82%B2%E8%A3%9C%E5%8A%A9-%E6%B0%B4%E4%B8%8A%E6%A8%82%E5%9C%92%E3%80%8C%E4%BF%BE%E5%A4%9A%E5%B0%91%E5%B0%91%E6%A9%9F%E6%9C%83%E4%BD%A2%E3%80%8D)｜授權：未見公開授權條款（預設版權保留）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -408,7 +400,7 @@
 
 《獨媒》亦向民建聯查詢，至截稿前未獲回覆。
 
-> 原文出處：[【宏福苑五級火】民建聯關愛隊隊長疑偷拍居民 同黨胡綽謙：未搵到佢，無回應](https://www.inmediahk.net/node/%E6%94%BF%E7%B6%93/%E3%80%90%E5%AE%8F%E7%A6%8F%E8%8B%91%E4%BA%94%E7%B4%9A%E7%81%AB%E3%80%91%E6%B0%91%E5%BB%BA%E8%81%AF%E9%97%9C%E6%84%9B%E9%9A%8A%E9%9A%8A%E9%95%B7%E7%96%91%E5%81%B7%E6%8B%8D%E5%B1%85%E6%B0%91-%E5%90%8C%E9%BB%A8%E8%83%A1%E7%B6%BD%E8%AC%99%EF%BC%9A%E6%9C%AA%E6%90%B5%E5%88%B0%E4%BD%A2%EF%BC%8C%E7%84%A1%E5%9B%9E%E6%87%89)｜授權：未見公開授權條款（預設版權保留）
+> 原文出處：[【宏福苑五級火】民建聯關愛隊隊長疑偷拍居民 同黨胡綽謙：未搵到佢，無回應](https://www.inmediahk.net/node/%E6%94%BF%E7%B6%93/%E3%80%90%E5%AE%8F%E7%A6%8F%E8%8B%91%E4%BA%94%E7%B4%9A%E7%81%AB%E3%80%91%E6%B0%91%E5%BB%BA%E8%81%AF%E9%97%9C%E6%84%9B%E9%9A%8A%E9%9A%8A%E9%95%B7%E7%96%91%E5%81%B7%E6%8B%8D%E5%B1%85%E6%B0%91-%E5%90%8C%E9%BB%A8%E8%83%A1%E7%B6%BD%E8%AC%99%EF%BC%9A%E6%9C%AA%E6%90%B5%E5%88%B0%E4%BD%A2%EF%BC%8C%E7%84%A1%E5%9B%9E%E6%87%89)｜授權：未見公開授權條款（預設版權保留）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -422,17 +414,13 @@
 
 他又提到，近年學校面對「殺校」壓力，或多或少加劇學生壓力。學校為催谷學生成績及活動，「小學殺校壓力比中學更加大，校長及老師都好緊張要谷成績、谷嗰啲活動咩都好，即係有啲嘢俾人睇，等佢可以收到學生。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55698829260_3d1910a647_b.jpg&q=75" alt="Slide24"></div>
-
-<p align="center"><em>Slide24</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55698829260_3d1910a647_b.jpg&q=75" alt="Slide24"></div><p align="center"><em>Slide24</em></p>
 
 何濼生強調，不反對學生「操卷」，但如過度操練令運動及社交時間減少，屬本末倒置、犧牲下一代小朋友。
 
 嶺大STEAM教育及研究中心教授何濼生
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55697950967_4b396d7294_b.jpg&q=75" alt="無標題"></div>
-
-<p align="center"><em>無標題</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55697950967_4b396d7294_b.jpg&q=75" alt="無標題"></div><p align="center"><em>無標題</em></p>
 
 言語欺凌更普遍
 
@@ -478,7 +466,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55697950202_363aff9109_b.jpg&q=75" alt="中原地產創辦人施永青"></div>
 
-> 原文出處：[調查指學童活動壓力急升 指與追獎追排名及學校「殺校」壓力有關](https://www.inmediahk.net/node/%E6%94%BF%E7%B6%93/%E8%AA%BF%E6%9F%A5%E6%8C%87%E5%AD%B8%E7%AB%A5%E6%B4%BB%E5%8B%95%E5%A3%93%E5%8A%9B%E6%80%A5%E5%8D%87-%E6%8C%87%E8%88%87%E8%BF%BD%E7%8D%8E%E8%BF%BD%E6%8E%92%E5%90%8D%E5%8F%8A%E5%AD%B8%E6%A0%A1%E3%80%8C%E6%AE%BA%E6%A0%A1%E3%80%8D%E5%A3%93%E5%8A%9B%E6%9C%89%E9%97%9C)｜授權：未見公開授權條款（預設版權保留）
+> 原文出處：[調查指學童活動壓力急升 指與追獎追排名及學校「殺校」壓力有關](https://www.inmediahk.net/node/%E6%94%BF%E7%B6%93/%E8%AA%BF%E6%9F%A5%E6%8C%87%E5%AD%B8%E7%AB%A5%E6%B4%BB%E5%8B%95%E5%A3%93%E5%8A%9B%E6%80%A5%E5%8D%87-%E6%8C%87%E8%88%87%E8%BF%BD%E7%8D%8E%E8%BF%BD%E6%8E%92%E5%90%8D%E5%8F%8A%E5%AD%B8%E6%A0%A1%E3%80%8C%E6%AE%BA%E6%A0%A1%E3%80%8D%E5%A3%93%E5%8A%9B%E6%9C%89%E9%97%9C)｜授權：未見公開授權條款（預設版權保留）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -532,7 +520,7 @@
 
 她最後再次談到其曾經的「藝人」身份，認為在射燈下被千萬人解剖拆骨化驗，有許多不自覺的防護網是從那個身分下養成，而在該大前提下，在作品中自願地剖開自己，來一個最赤裸的觀照，確實需要「不少對自己的遊說」，及各種心理關口的跨越，「能跨越，就是對那些舊有身分的一個完全的告別。這次，盡力了，也做到了」。
 
-> 原文出處：[何韻詩下周出版新書 指是審視自己契機：對舊有「藝人」身份完全告別](https://www.inmediahk.net/node/%E6%96%87%E8%97%9D/%E4%BD%95%E9%9F%BB%E8%A9%A9%E4%B8%8B%E5%91%A8%E5%87%BA%E7%89%88%E6%96%B0%E6%9B%B8-%E6%8C%87%E6%98%AF%E5%AF%A9%E8%A6%96%E8%87%AA%E5%B7%B1%E5%A5%91%E6%A9%9F%EF%BC%9A%E5%B0%8D%E8%88%8A%E6%9C%89%E3%80%8C%E8%97%9D%E4%BA%BA%E3%80%8D%E8%BA%AB%E4%BB%BD%E5%AE%8C%E5%85%A8%E5%91%8A%E5%88%A5)｜授權：未見公開授權條款（預設版權保留）
+> 原文出處：[何韻詩下周出版新書 指是審視自己契機：對舊有「藝人」身份完全告別](https://www.inmediahk.net/node/%E6%96%87%E8%97%9D/%E4%BD%95%E9%9F%BB%E8%A9%A9%E4%B8%8B%E5%91%A8%E5%87%BA%E7%89%88%E6%96%B0%E6%9B%B8-%E6%8C%87%E6%98%AF%E5%AF%A9%E8%A6%96%E8%87%AA%E5%B7%B1%E5%A5%91%E6%A9%9F%EF%BC%9A%E5%B0%8D%E8%88%8A%E6%9C%89%E3%80%8C%E8%97%9D%E4%BA%BA%E3%80%8D%E8%BA%AB%E4%BB%BD%E5%AE%8C%E5%85%A8%E5%91%8A%E5%88%A5)｜授權：未見公開授權條款（預設版權保留）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -558,7 +546,7 @@
 
 此外，同一時間日本東京羽田、成田國際機場的國泰、日航亦出現系統故障，需要改用人手辦理登機。有網民張貼相片，顯示韓國仁川國際機場、印尼蘇加諾哈達國際機場亦出現同樣情況，外界關注今次事件涉及航空公司共用的系統 Amadeus。
 
-> 原文出處：[機場部分航空公司登記系統一度故障 機管局：下午起陸續恢復](https://www.inmediahk.net/node/%E6%94%BF%E7%B6%93/%E6%A9%9F%E5%A0%B4%E9%83%A8%E5%88%86%E8%88%AA%E7%A9%BA%E5%85%AC%E5%8F%B8%E7%99%BB%E8%A8%98%E7%B3%BB%E7%B5%B1%E4%B8%80%E5%BA%A6%E6%95%85%E9%9A%9C-%E6%A9%9F%E7%AE%A1%E5%B1%80%EF%BC%9A%E4%B8%8B%E5%8D%88%E8%B5%B7%E9%99%B8%E7%BA%8C%E6%81%A2%E5%BE%A9)｜授權：未見公開授權條款（預設版權保留）
+> 原文出處：[機場部分航空公司登記系統一度故障 機管局：下午起陸續恢復](https://www.inmediahk.net/node/%E6%94%BF%E7%B6%93/%E6%A9%9F%E5%A0%B4%E9%83%A8%E5%88%86%E8%88%AA%E7%A9%BA%E5%85%AC%E5%8F%B8%E7%99%BB%E8%A8%98%E7%B3%BB%E7%B5%B1%E4%B8%80%E5%BA%A6%E6%95%85%E9%9A%9C-%E6%A9%9F%E7%AE%A1%E5%B1%80%EF%BC%9A%E4%B8%8B%E5%8D%88%E8%B5%B7%E9%99%B8%E7%BA%8C%E6%81%A2%E5%BE%A9)｜授權：未見公開授權條款（預設版權保留）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -582,7 +570,7 @@
 
 民政及青年事務局局長麥美娟早前接受訪問時，被問到宏福苑援助基金已使用得「七七八八」，她表示要視乎社會資源及居民需要，是否再次向社會募捐，但強調基金未有停止接受捐款。
 
-> 原文出處：[宏福苑援助基金共收47億元 近33億預留援助及長遠居住安排方案](https://www.inmediahk.net/node/%E6%94%BF%E7%B6%93/%E5%AE%8F%E7%A6%8F%E8%8B%91%E6%8F%B4%E5%8A%A9%E5%9F%BA%E9%87%91%E5%85%B1%E6%94%B647%E5%84%84%E5%85%83-%E8%BF%9133%E5%84%84%E9%A0%90%E7%95%99%E6%8F%B4%E5%8A%A9%E5%8F%8A%E9%95%B7%E9%81%A0%E5%B1%85%E4%BD%8F%E5%AE%89%E6%8E%92%E6%96%B9%E6%A1%88)｜授權：未見公開授權條款（預設版權保留）
+> 原文出處：[宏福苑援助基金共收47億元 近33億預留援助及長遠居住安排方案](https://www.inmediahk.net/node/%E6%94%BF%E7%B6%93/%E5%AE%8F%E7%A6%8F%E8%8B%91%E6%8F%B4%E5%8A%A9%E5%9F%BA%E9%87%91%E5%85%B1%E6%94%B647%E5%84%84%E5%85%83-%E8%BF%9133%E5%84%84%E9%A0%90%E7%95%99%E6%8F%B4%E5%8A%A9%E5%8F%8A%E9%95%B7%E9%81%A0%E5%B1%85%E4%BD%8F%E5%AE%89%E6%8E%92%E6%96%B9%E6%A1%88)｜授權：未見公開授權條款（預設版權保留）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -620,7 +608,7 @@
 
 施俊輝回應指，學校和家長可以單獨再向出版社購買「啟動碼」，即使用二手書的學生，都可以取得一手「啟動碼」而登入網上學習資源。他又指早前有傳媒指稱，家長只能購買新書綑綁啟動碼的「套裝」，報導並非事實。
 
-> 原文出處：[教科書連續5年加價 教育局稱外圍不可測因素導致「溫和上升」](https://www.inmediahk.net/node/%E6%94%BF%E7%B6%93/%E6%95%99%E7%A7%91%E6%9B%B8%E9%80%A3%E7%BA%8C5%E5%B9%B4%E5%8A%A0%E5%83%B9-%E6%95%99%E8%82%B2%E5%B1%80%E7%A8%B1%E5%A4%96%E5%9C%8D%E4%B8%8D%E5%8F%AF%E6%B8%AC%E5%9B%A0%E7%B4%A0%E5%B0%8E%E8%87%B4%E3%80%8C%E6%BA%AB%E5%92%8C%E4%B8%8A%E5%8D%87%E3%80%8D)｜授權：未見公開授權條款（預設版權保留）
+> 原文出處：[教科書連續5年加價 教育局稱外圍不可測因素導致「溫和上升」](https://www.inmediahk.net/node/%E6%94%BF%E7%B6%93/%E6%95%99%E7%A7%91%E6%9B%B8%E9%80%A3%E7%BA%8C5%E5%B9%B4%E5%8A%A0%E5%83%B9-%E6%95%99%E8%82%B2%E5%B1%80%E7%A8%B1%E5%A4%96%E5%9C%8D%E4%B8%8D%E5%8F%AF%E6%B8%AC%E5%9B%A0%E7%B4%A0%E5%B0%8E%E8%87%B4%E3%80%8C%E6%BA%AB%E5%92%8C%E4%B8%8A%E5%8D%87%E3%80%8D)｜授權：未見公開授權條款（預設版權保留）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -664,7 +652,7 @@
 
 至於展望將來，大熊貓展館的擴建工程預計明年竣工，全新的歷險主題區則在2028年落成。主席龐建貽認為，該兩大里程均秉持同一信念，即「海洋公園敞開懷抱迎接各界訪客，為他們締造回味無窮的遊歷體驗，並在盡興而歸之時，於心中播下關愛大自然的種子」。
 
-> 原文出處：[海洋公園本地訪客入場人次下跌7.7% 稱反映市民前往內地或海外跨境消費](https://www.inmediahk.net/node/%E6%94%BF%E7%B6%93/%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9C%92%E6%9C%AC%E5%9C%B0%E8%A8%AA%E5%AE%A2%E5%85%A5%E5%A0%B4%E4%BA%BA%E6%AC%A1%E4%B8%8B%E8%B7%8C77-%E7%A8%B1%E5%8F%8D%E6%98%A0%E5%B8%82%E6%B0%91%E5%89%8D%E5%BE%80%E5%85%A7%E5%9C%B0%E6%88%96%E6%B5%B7%E5%A4%96%E8%B7%A8%E5%A2%83%E6%B6%88%E8%B2%BB)｜授權：未見公開授權條款（預設版權保留）
+> 原文出處：[海洋公園本地訪客入場人次下跌7.7% 稱反映市民前往內地或海外跨境消費](https://www.inmediahk.net/node/%E6%94%BF%E7%B6%93/%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9C%92%E6%9C%AC%E5%9C%B0%E8%A8%AA%E5%AE%A2%E5%85%A5%E5%A0%B4%E4%BA%BA%E6%AC%A1%E4%B8%8B%E8%B7%8C77-%E7%A8%B1%E5%8F%8D%E6%98%A0%E5%B8%82%E6%B0%91%E5%89%8D%E5%BE%80%E5%85%A7%E5%9C%B0%E6%88%96%E6%B5%B7%E5%A4%96%E8%B7%A8%E5%A2%83%E6%B6%88%E8%B2%BB)｜授權：未見公開授權條款（預設版權保留）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -686,9 +674,7 @@
 
 環生局在回覆中解釋廚餘回收計分制——不論回收次數或重量多少，每日回收廚餘只會獲得50分「綠綠賞」電子積分的安排，指目的旨在鼓勵市民養成回收習慣，避免市民為賺取積分而產生額外廚餘，或把當日廚餘分多次回收。在去年11月至今年10月期間，環保署處理「一人多戶」的個案涉約1,400個「綠綠賞」帳戶。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F53594976285_b4f16375cb_b.jpg&q=75" alt="744E41E82CCE45DBBE23A587B001506E_O"></div>
-
-<p align="center"><em>744E41E82CCE45DBBE23A587B001506E_O</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F53594976285_b4f16375cb_b.jpg&q=75" alt="744E41E82CCE45DBBE23A587B001506E_O"></div><p align="center"><em>744E41E82CCE45DBBE23A587B001506E_O</em></p>
 
 局方重申該「微調方案」，並非基於財政考慮，而是望減少少數人士刻意將廚餘分為多個小份獲取較多積分，亦回應其他熱心參與回收市民提出的爭議及投訴，對實施新措施後的情況亦感滿意。局方又指，新措施主要是避免「綠綠賞」變質成單純為累積最多積分的計劃「失去原意」，實施後整體回收量大致保持平穩，反映未有影響市民回收意欲。
 
@@ -698,8 +684,6 @@
 
 環生局重申，現時回收物較多的家庭，可選擇由其中一名成員負責回收，將積分集中到其「綠綠賞」帳戶，或是把全家所有成員手機上的「綠綠賞」應用程式均登入同一名家庭成員的帳戶，任何成員回收時的積分便可集中在同一帳戶。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F50702552327_0c1ce38979_b.jpg&q=75" alt="IMG_7167"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F50702552327_0c1ce38979_b.jpg&q=75" alt="IMG_7167"></div><p align="center"><em>IMG_7167</em></p>
 
-<p align="center"><em>IMG_7167</em></p>
-
-> 原文出處：[禁用二維碼截圖影響市民回收？「綠綠賞」研設家庭帳戶](https://www.inmediahk.net/node/%E4%BF%9D%E8%82%B2/%E7%A6%81%E7%94%A8%E4%BA%8C%E7%B6%AD%E7%A2%BC%E6%88%AA%E5%9C%96%E5%BD%B1%E9%9F%BF%E5%B8%82%E6%B0%91%E5%9B%9E%E6%94%B6%EF%BC%9F%E3%80%8C%E7%B6%A0%E7%B6%A0%E8%B3%9E%E3%80%8D%E7%A0%94%E8%A8%AD%E5%AE%B6%E5%BA%AD%E5%B8%B3%E6%88%B6)｜授權：未見公開授權條款（預設版權保留）
+> 原文出處：[禁用二維碼截圖影響市民回收？「綠綠賞」研設家庭帳戶](https://www.inmediahk.net/node/%E4%BF%9D%E8%82%B2/%E7%A6%81%E7%94%A8%E4%BA%8C%E7%B6%AD%E7%A2%BC%E6%88%AA%E5%9C%96%E5%BD%B1%E9%9F%BF%E5%B8%82%E6%B0%91%E5%9B%9E%E6%94%B6%EF%BC%9F%E3%80%8C%E7%B6%A0%E7%B6%A0%E8%B3%9E%E3%80%8D%E7%A0%94%E8%A8%AD%E5%AE%B6%E5%BA%AD%E5%B8%B3%E6%88%B6)｜授權：未見公開授權條款（預設版權保留）｜自動轉載整理，如有出入以原文為準

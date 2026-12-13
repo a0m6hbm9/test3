@@ -1,3 +1,39 @@
+### More space missions for HKers in future: tech chief
+
+*2026-12-13 16:33*
+
+More space missions for HKers in future: tech chief
+
+2026-12-13 HKT 16:33
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881352_1_20261213163323.jpg&q=75" alt="Sun Dong says Lai Ka-ying is currently undergoing quarantine medical checks and health recovery. File Photo: RTHK"></div>
+
+Sun Dong says Lai Ka-ying is currently undergoing quarantine medical checks and health recovery. File Photo: RTHK
+
+Technology minister Sun Dong on Sunday said more astronauts from the two SARs could have the opportunity to join the nation's space missions, as the aerospace industry advances and strengthens international cooperation. Sun's comments came after Hong Kong astronaut Lai Ka-ying completed her mission on the nation's Tiangong space station in late November. Speaking on a television programme, Sun said that Lai is currently undergoing quarantine medical checks and health recovery. He noted that authorities are maintaining close contact with the mainland, and did not rule out the possibility of Lai returning to Hong Kong next year. "I believe that in the future, as our nation's space programme continues to advance – especially as it becomes more open and places greater emphasis on international cooperation – there will definitely be opportunities for the nation to select astronauts from the Hong Kong and Macau regions again," he said. "I also hope that many of our young people in Hong Kong will get ready to join our nation's space industry in the future." Meanwhile, Sun pointed out on his online blog that two pilot production lines had successfully launched at the Hong Kong Microelectronics Research and Development Institute over the past week. He said the institute's pilot lines are expected to handle over 50 project trial production requests annually, covering research and development, small-scale trials, pilot runs, and low-volume production. Sun also said that prior to the launch of the pilot lines, the institute had already secured industry cooperation agreements worth tens of millions of dollars, demonstrating market demand for pilot services. He said that the launch of the pilot lines will enable a new collaborative model that leverages Hong Kong’s alignment with international markets and standards alongside the Greater Bay Area's comprehensive supply chain. The minister said this would allow the two regions to achieve coordinated development in the semiconductor sector.
+
+> 原文出處：[More space missions for HKers in future: tech chief](https://news.rthk.hk/rthk/en/component/k2/1881352-20261213.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### President Xi Jinping leaves for G20 summit in Miami
+
+*2026-12-13 16:18*
+
+President Xi Jinping leaves for G20 summit in Miami
+
+2026-12-13 HKT 16:18
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881354_1_20261213161821.jpg&q=75" alt="Xi Jinping will be meeting Donald Trump for a fourth time this year in Miami. File photo: Reuters"></div>
+
+Xi Jinping will be meeting Donald Trump for a fourth time this year in Miami. File photo: Reuters
+
+President Xi Jinping left Beijing on Sunday to attend the G20 summit in Miami and meet his US counterpart Donald Trump. It would be the fourth meeting in 2026 between the leaders of the world's two biggest economies. Xi's entourage includes Cai Qi, a member of the Standing Committee of the Political Bureau of the Communist Party of China Central Committee, Foreign Minister Wang Yi, and Vice Premier He Lifeng. The two leaders will have dinner together on Tuesday night. In an editorial published soon after Xi took off from the capital, Xinhua News Agency wrote that the upcoming Miami summit provides the leaders with a precious opportunity to reinvigorate the spirit of solidarity and cooperation. Trump, meanwhile, has said that Russian president Vladimir Putin would join the G20 summit via video link. "President Putin will be working, will be going through Zoom," Trump said. (Xinhua/AFP)
+
+> 原文出處：[President Xi Jinping leaves for G20 summit in Miami](https://news.rthk.hk/rthk/en/component/k2/1881354-20261213.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### FS vows financial support for blueprint policies
 
 *2026-12-13 15:32*
@@ -12,7 +48,7 @@ Paul Chan says Hong Kong must manage its finances prudently. Photo courtesy of P
 
 Financial Secretary Paul Chan on Sunday said the public consultation for the 2027-28 Budget has started. Writing in his weekly blog, Chan said the government would make sure that policies set out in the city's first five-year plan and the Policy Address are matched with corresponding financial resources. The Budget, to be delivered on February 24, would invest in infrastructure and industries to boost long-term competitiveness, while also addressing livelihood needs such as healthcare, education and social services, he said. Chan said technological change was driving industrial transformation, changing every aspect of life. The government would think about how to use public resources precisely and promote technological innovation to facilitate people’s daily lives and create better job opportunities, he said. The finance chief said the national 15th Five-Year Plan and the city’s five-year blueprint had offered important guidance to the preparation of the Budget. The Central Economic Work Conference held in Beijing earlier had also provided the city with the latest national-level development direction of boosting domestic demand and employment, which is of great significance to the SAR’s high-quality development, he added. Chan noted that Hong Kong’s economy had expanded by 5.1 percent year-on-year in the first three quarters, and growth for the year as a whole is expected to be the fastest in five years. However, he said the pace and extent of growth vary across sectors, with some industries facing rising costs and keener competition. He added that the rapid growth of AI had also brought new opportunities as well as challenges to the job market. Against this backdrop, authorities should consider how to assist various sectors in transforming and seizing business opportunities, enabling more small and medium-sized enterprises to make good use of AI and digital tools, and strengthening support for the working population, Chan said. He went on to say that Hong Kong must manage its finances prudently given a complex and volatile external environment.
 
-> 原文出處：[FS vows financial support for blueprint policies](https://news.rthk.hk/rthk/en/component/k2/1881349-20261213.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[FS vows financial support for blueprint policies](https://news.rthk.hk/rthk/en/component/k2/1881349-20261213.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -32,7 +68,7 @@ A worker was found dead after falling into a pit along with his co-worker at a c
 
 Last updated: 2026-12-13 HKT 15:11
 
-> 原文出處：[One dead, one rescued after construction accident](https://news.rthk.hk/rthk/en/component/k2/1881343-20261213.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[One dead, one rescued after construction accident](https://news.rthk.hk/rthk/en/component/k2/1881343-20261213.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -48,7 +84,7 @@ Chief Executive John Lee attended a ceremony on Sunday to commemorate the Nanjin
 
 Edited by Tony Sabine
 
-> 原文出處：[Officials pay tribute to Nanjing Massacre victims](https://news.rthk.hk/rthk/en/component/k2/1881335-20261213.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[Officials pay tribute to Nanjing Massacre victims](https://news.rthk.hk/rthk/en/component/k2/1881335-20261213.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -68,7 +104,7 @@ Secretary for Innovation, Technology and Industry Sun Dong on Sunday said the Ho
 
 Edited by Tony Sabine
 
-> 原文出處：[HKIRC to launch real-time cyber threat alerts](https://news.rthk.hk/rthk/en/component/k2/1881334-20261213.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[HKIRC to launch real-time cyber threat alerts](https://news.rthk.hk/rthk/en/component/k2/1881334-20261213.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -88,7 +124,7 @@ US Vice President JD Vance proclaimed the end of globalism in an address to Amer
 
 Edited by Tony Sabine
 
-> 原文出處：[Vance declares 'era of globalisation is over'](https://news.rthk.hk/rthk/en/component/k2/1881332-20261213.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[Vance declares 'era of globalisation is over'](https://news.rthk.hk/rthk/en/component/k2/1881332-20261213.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -108,7 +144,7 @@ India has agreed to buy Canadian crops like lentils and yellow peas up to a cert
 
 Edited by Tony Sabine
 
-> 原文出處：[Canada, India agree to slash or eliminate most tariffs](https://news.rthk.hk/rthk/en/component/k2/1881331-20261213.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[Canada, India agree to slash or eliminate most tariffs](https://news.rthk.hk/rthk/en/component/k2/1881331-20261213.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -128,7 +164,7 @@ Tens of thousands of Germans protested nationwide on Saturday against the far ri
 
 Edited by Tony Sabine
 
-> 原文出處：[Thousands rally against AfD party's rise to power](https://news.rthk.hk/rthk/en/component/k2/1881320-20261213.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[Thousands rally against AfD party's rise to power](https://news.rthk.hk/rthk/en/component/k2/1881320-20261213.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -148,7 +184,7 @@ An online fundraiser for the family of Chinese chef Liang "Jacky" Jiecai, whose 
 
 Edited by Tony Sabine
 
-> 原文出處：[Fundraising drive, rallies for family of slain chef](https://news.rthk.hk/rthk/en/component/k2/1881316-20261213.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[Fundraising drive, rallies for family of slain chef](https://news.rthk.hk/rthk/en/component/k2/1881316-20261213.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -168,7 +204,7 @@ Manchester City squandered a golden chance to crank up the pressure on Premier L
 
 Edited by Tony Sabine
 
-> 原文出處：[Man City, Liverpool stumble in pursuit of Arsenal](https://news.rthk.hk/rthk/en/component/k2/1881315-20261213.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[Man City, Liverpool stumble in pursuit of Arsenal](https://news.rthk.hk/rthk/en/component/k2/1881315-20261213.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -188,7 +224,7 @@ The East Coast Rail Link connects the east and west coasts of peninsula Malaysia
 
 After a decade in the making, Malaysia's China-backed, US$18 billion railway began operations on Saturday, in a milestone for Beijing's Belt and Road Initiative. The 665-kilometre East Coast Rail Link (ECRL) project, connecting northeastern Malaysia to the Strait of Malacca, was scrapped in 2018 by then-prime minister Mahathir Mohamad but was revived a year later. Malaysia estimates total costs of around 75 billion ringgit, including about 50 billion ringgit for construction. Prime Minister Anwar Ibrahim said on Saturday that the rail link is a significant project, not only for Malaysia but also for the Asean region and Asia. "We are not merely talking about a single project, the ECRL. We are talking about maintaining and further strengthening bilateral relations, particularly as we face an uncertain political environment and increasingly heated geopolitical tensions," he said. National People's Congress Standing Committee vice chairman Xiao Jie, said the rail link would create economic opportunities and improve the lives of residents. Built by China Communications Construction, the link connects Port Klang on the west coast with Kota Bharu in the northeastern state of Kelantan. Initial services will run between Gombak, near Kuala Lumpur, and Kota Bharu, cutting travel time between the cities to about four hours, compared to seven by road. The link is expected to carry 1.4 million passengers annually from 2027, according to project owner Malaysia Rail Link. In October, Anwar said Malaysia and China had agreed to extend the railway to the Thai border, potentially connecting it to other China-backed rail projects in the region. Premier Li Qiang said in 2024 the move could help realise a proposed pan-Asia railway from Kunming to Singapore. (Reuters)
 
-> 原文出處：[Malaysian railway rolls in new link for Belt and Road](https://news.rthk.hk/rthk/en/component/k2/1881280-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[Malaysian railway rolls in new link for Belt and Road](https://news.rthk.hk/rthk/en/component/k2/1881280-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -208,7 +244,7 @@ A series of blasts ripped through an explosives manufacturer in a suburb of Serb
 
 Last updated: 2026-12-12 HKT 23:26
 
-> 原文出處：[Death toll rises, injuries top 1700 after Serbia blast](https://news.rthk.hk/rthk/en/component/k2/1881301-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[Death toll rises, injuries top 1700 after Serbia blast](https://news.rthk.hk/rthk/en/component/k2/1881301-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -226,7 +262,7 @@ Evening News on TV32 - Dec 12
 
 Top stories for Saturday, Dec 12, 2026
 
-> 原文出處：[Evening News on TV32 - Dec 12](https://news.rthk.hk/rthk/en/component/k2/1881299-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[Evening News on TV32 - Dec 12](https://news.rthk.hk/rthk/en/component/k2/1881299-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -244,7 +280,7 @@ Palestinian boys stand on a front-end loader as Palestinians search for missing 
 
 Israeli strikes in Gaza on Saturday killed four people including a man and his pregnant wife, the territory's civil defence agency said. When asked by AFP, the Israeli military confirmed "strikes targeting military operatives" in both areas, without immediately providing further details. The strikes came on Gadi Eisenkot's second full day as Israel's new prime minister, with the former military chief promising changes from predecessor Benjamin Netanyahu, but vowing to keep up strikes on Gaza to destroy Hamas's capabilities. Israeli strikes on Friday killed 11 people including a young girl in the war-shattered Palestinian territory, according to the civil defence agency, which provides rescue services. In the early hours of Saturday, the civil defence said a man and his pregnant wife were killed and three people were injured in Israeli bombardment on a tent for displaced people west of Khan Yunis in southern Gaza. Nearby Nasser Hospital confirmed receiving the bodies of a man and his pregnant wife, both in their 30s. It said the deceased woman underwent surgery, after which her baby was placed in an incubator. Another Israeli airstrike near an intersection in central Gaza City killed two people and injured several others, the civil defence said. Civil defence spokesman Mahmoud Bassal said at least 15 people had been killed since dawn on Friday. "The escalation of Israeli aggression continues, despite expectations that it might subside particularly following the departure of Netanyahu and the formation of a new government," he said. More than 1,720 Palestinians have been killed in Gaza since the ceasefire, according to an AFP tally based on Gaza's health ministry, whose figures are considered reliable by the United Nations. The Israeli military said it had killed on Friday an Islamic Jihad commander "who was presented as a basketball player in the national Palestinian team". Musa's death brought the number of people killed from Palestinian sporting, youth and scouting movements in Gaza since the war began over three years ago to 1,023, the Palestine Olympic Committee said. (AFP/Reuters)
 
-> 原文出處：[Israel strikes in Gaza kill pregnant woman, 3 others](https://news.rthk.hk/rthk/en/component/k2/1881294-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[Israel strikes in Gaza kill pregnant woman, 3 others](https://news.rthk.hk/rthk/en/component/k2/1881294-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -262,7 +298,7 @@ Two data breaches hit retailer Pricerite while a third hit insurer AXA. Photo mo
 
 A fresh wave of data-breach cases has hit Hong Kong, with the city’s largest home-furnishing and homeware retailer reporting two breaches and insurer AXA disclosing another. The Office of the Privacy Commissioner for Personal Data (PCPD) said it received a data-breach notification from retailer Pricerite Group on November 18. The company said it had discovered on November 9 a suspected hacking incident in which member-account data had been changed without authorisation. Preliminary information indicates the incident may affect nearly 1.4 million members. The names, email addresses and membership numbers of about 1,339,650 members may have been affected, while another 18 members may also have had their phone numbers and addresses exposed. Pricerite Group said it had suspended all application programming interface services and shut down the relevant platform as a remedial measure, and had notified all affected individuals. Meanwhile, the PCPD said it had also received a data-breach notification from Pricerite Group's subsidiary, Pricerite Home, on November 9. In that incident, the number of affected individuals has not yet been determined, but preliminary information indicates the compromised data may include names, phone numbers, addresses, shopping dates, details of goods purchased and purchase amounts. The privacy commissioner's office said it had commenced investigations into both incidents in accordance with established mechanisms. Separately, AXA said it discovered on December 8 an information-security incident involving non-customers directly using its system, which led to unauthorised access to personal data belonging to some customers in Hong Kong and Macao and related financial advisers. The company apologised to affected individuals and said the incident had not affected its customer services, with all services operating normally. AXA said it has taken measures to control the situation, suspended the operation of affected functions, strengthened system security and monitoring, and reported the incident to the relevant regulators. It is notifying affected individuals and providing the necessary assistance.
 
-> 原文出處：[Pricerite and AXA hit in latest data-breach attacks](https://news.rthk.hk/rthk/en/component/k2/1881283-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[Pricerite and AXA hit in latest data-breach attacks](https://news.rthk.hk/rthk/en/component/k2/1881283-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -276,7 +312,7 @@ Man found dead in sports ground toilet days after jog
 
 The Leisure and Cultural Services Department has launched an investigation after a 45-year-old man was found dead inside a toilet cubicle in Cheung Sha Wan. The man, surnamed Au Yeung, is believed to have gone running at Sham Shui Po Sports Ground on Tuesday night before he was found dead in the cubicle about three days later. Police said uniformed officers were carrying out duties at the venue when they found him at around 2.30pm on Friday. He was suspected to have fainted or collapsed inside the cubicle. He was certified dead at the scene, and the cause of death is pending an autopsy. Officers said the man’s belongings were found in the sports ground’s changing room earlier this week and sent to police as lost property. In response to enquiries, the LCSD said it was deeply saddened by the incident and offered its deepest condolences to the man’s family. The department said it has launched an in-depth internal investigation and will seriously handle any violations or negligence that it finds. It said there are guidelines in place requiring venue staff to conduct regular, scheduled inspections of facilities under their management and to report any abnormalities to superiors immediately for follow-up action. The LCSD added that it is highly concerned about the incident, has immediately reviewed and strengthened inspections at the venue, and is fully cooperating with the police investigation.
 
-> 原文出處：[Man found dead in sports ground toilet days after jog](https://news.rthk.hk/rthk/en/component/k2/1881278-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[Man found dead in sports ground toilet days after jog](https://news.rthk.hk/rthk/en/component/k2/1881278-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -294,7 +330,7 @@ Christine Choi says universities with more diversified and stable funding plans 
 
 Secretary for Education Christine Choi said bids for the three sites in the Hung Shui Kiu University Town show strong interest from institutions. Speaking on Commercial Radio on Saturday, she said bids for the three campus sites at Hung Shui Kiu, the first of the Northern Metropolis university towns to be launched, would be closely evaluated by a vetting panel led by Chief Secretary Eric Chan. Choi said the panel would assess each institution's reputation as well as academic research track record, alongside its development phasing and how well its timeline aligns with local industrial development. She stressed that financing would be key and that institutions with more diversified and stable funding plans would score higher in assessments. "They cannot rely solely on government funding," Choi stressed. "We view our support as an encouragement, so in the long run, institutions really need to have diversified sources." The government is offering loans of up to HK$10 billion to help cover campus construction costs. Choi added that the vetting panel wants institutions to offer programmes tailored to the broader interests of the tech hub, supporting "industry-education integration and the alignment of industry, academia, and research". A total of around 26 hectares are up for grabs in the three Hung Shui Kiu University Town sites, with allocation results expected early next year.
 
-> 原文出處：[Hung Shui Kiu 'drawing strong interest from unis'](https://news.rthk.hk/rthk/en/component/k2/1881282-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[Hung Shui Kiu 'drawing strong interest from unis'](https://news.rthk.hk/rthk/en/component/k2/1881282-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -308,7 +344,7 @@ Brands and products expo opens with 'rich rewards' vow
 
 Crowds gathered at Victoria Park on Saturday for the opening of the annual Hong Kong Brands and Products Expo, a 24-day event featuring 11 themed zones and more than 900 booths. Organised by the Chinese Manufacturers’ Association of Hong Kong, this year’s expo includes zones dedicated to ginseng, dried seafood and soup packs; beauty and healthcare; and living and household goods. The first day featured the expo’s diamond jubilee lucky bag promotion, with limited HK$1 lucky bags – including abalone, lingzhi or hairy crab sets – going on sale in small quantities on a first-come, first-served basis. Among those waiting was a visitor, Wan, who said she had been queuing since Friday night in the hope of snagging one of the limited HK$1 lucky bags. "I only brought a small cart so I won't be able to buy too much," she said. Another visitor, Hung, said he arrived around 7am just for fun to see whether he could grab a lucky bag. "I also want to buy a gas water heater. It is the Brands and Products Expo so I decided to check it out," he said. "I checked the prices and it should be about HK$10,000." Speaking at the opening ceremony, association president Wingco Lo said exhibitors had prepared a wide range of discounts and special offers. "To give back to the public, exhibitors have prepared massive discounts and offers this year, and organisers have arranged rich rewards worth more than HK$4 million in total, using real offers to thank everyone for their support over the years," he said. Lo added that this year’s expo also introduces new technology, including three artificial intelligence robots that will interact with visitors. Chief Executive John Lee also officiated at the opening ceremony and later visited the stalls, buying more than HK$3,400 worth of goods. Lee said he had purchased items including noodles, dried shiitake mushrooms and meatballs at his wife’s request. He described his shopping trip as fruitful and said the expo marked the beginning of a series of festive events in the city, including WinterFest and the New Year countdown show. The expo is open daily from 11am to 9pm, with the final day on January 4 closing an hour earlier at 8pm.
 
-> 原文出處：[Brands and products expo opens with 'rich rewards' vow](https://news.rthk.hk/rthk/en/component/k2/1881267-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[Brands and products expo opens with 'rich rewards' vow](https://news.rthk.hk/rthk/en/component/k2/1881267-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -326,7 +362,7 @@ The Boston Celtics celebrate the win over the San Antonio Spurs in Indianapolis.
 
 Paul George scored 22 points to spark the Boston Celtics over San Antonio 94-84 in the NBA Cup final, delivering Spurs superstar Victor Wembanyama another heartbreaking defeat. George scored 15 points in the fourth quarter to deny a Spurs fightback while Derrick White added 19 and Boston's defensive work shined at Hinkle Fieldhouse in Indianapolis on Friday. Boston's Jayson Tatum, who was named the cup's most valuable player, added 14 points, 18 rebounds and seven assists while reserve Baylor Scheierman contributed 14 points and 10 rebounds for the Celtics. "It's just a unique opportunity," Tatum said. "We talk all the time about trying to simulate a playoff atmosphere, trick your mind in December to get ready for April, May and June, and that's what we did." Each Celtics player received US$604,985 in prize money plus early season bragging rights in the fight to June's NBA Finals. "What separated the guys was their competitive character and connection," Celtics coach Joe Mazzulla said. "They take great ownership. They care about the details. They care about each other." It was the third consecutive championship game loss for French star Wembanyama. The versatile 2.24-metre center and the Spurs lost last year's NBA Cup final and last season's NBA Finals to New York. Wembanyama scored 30 points on 12-of-22 shooting but hit only 2-of-9 from three-point range. He also added 14 rebounds in a losing cause and said the Spurs learned "a lot" from the loss. "They shot 35 percent from the field. Neither team shot well. Or both teams guarded well maybe. "But they got 17 offensive rebounds and we got five. They had 19 more shots than us and against a team that plays good basketball like them, that won't go. That won't cut it." (AFP)
 
-> 原文出處：[Celtics down Spurs to deny Wemby yet another NBA Cup](https://news.rthk.hk/rthk/en/component/k2/1881268-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[Celtics down Spurs to deny Wemby yet another NBA Cup](https://news.rthk.hk/rthk/en/component/k2/1881268-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -342,7 +378,7 @@ Overnight blasts at a Serbian military explosives factory near the country's cap
 
 Last updated: 2026-12-12 HKT 16:40
 
-> 原文出處：[At least 700 injured in blasts at Serbian factory](https://news.rthk.hk/rthk/en/component/k2/1881273-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[At least 700 injured in blasts at Serbian factory](https://news.rthk.hk/rthk/en/component/k2/1881273-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -360,7 +396,7 @@ OpenAI says its Shanghai unit has been set up to support supply-chain operations
 
 ChatGPT maker OpenAI has established its first subsidiary on the Chinese mainland as it expands into consumer electronics, an industry with supply chains heavily concentrated in the world's second-biggest economy. OpenAI acquired a hardware startup founded by former Apple design chief Jony Ive in a US$6.5 billion deal last year. It has also enlisted Chinese electronics manufacturer Luxshare to assemble a pocket AI device and approached Goertek, another Chinese supplier to Apple, for components, according to tech-focused publication The Information, which cited people familiar with the matter. An OpenAI spokesperson said the unit, Aolian (Shanghai) Supply Chain Management, was established to support supply-chain operations. The spokesperson said OpenAI needed to source some specialised components from Chinese suppliers, as did other US technology companies developing consumer hardware, including Apple, Google, Meta and Amazon. "We already have some manufacturing operations underway in the US and our goal is to expand domestic production over time, creating American jobs and strengthening American innovation," the spokesperson said. In January this year, OpenAI issued a public call for US manufacturers to submit proposals for everything from components to final assembly. Registered in Shanghai's free trade zone on October 12, its listed business activities include software development, industrial design and the sale of electronic products and machinery. (Reuters)
 
-> 原文出處：[OpenAI sets up first Chinese unit in electronics push](https://news.rthk.hk/rthk/en/component/k2/1881265-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[OpenAI sets up first Chinese unit in electronics push](https://news.rthk.hk/rthk/en/component/k2/1881265-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -378,7 +414,7 @@ Kowloon Motor Bus, Citybus and New Lantao Bus will raise fares starting January 
 
 Secretary for Transport and Logistics Mable Chan described the upcoming bus fare increases as a difficult but necessary step to keep operators financially viable and services stable. Kowloon Motor Bus, Citybus and New Lantao Bus will raise fares by 7.3 percent to nine percent starting January 3. Speaking on a television programme on Saturday, Chan said passenger numbers had not shown clear growth and that two years of wage increases and higher fuel costs had left bus companies under financial pressures. "If fares are not reasonably adjusted at an appropriate time, you will see them facing in the coming year or two a situation where they cannot make ends meet," she said. "This will also greatly affect bus companies’ investment in maintaining stable, reliable and efficient service performance in the future as well as affect the public’s riding experience." Chan said handling fare increase applications has always made for relatively difficult decisions. "When we consider them, especially looking ahead, we very much hope to have some changes and optimisation in a broader direction," she said. Regarding suggestions that a fuel fund be set up for bus companies, or that a fuel surcharge adjustable up or down be levied, Chan pointed out that the government had already implemented a Franchised Bus Toll Exemption Fund - a financial account maintained by each franchised bus operator to hold money saved from government tunnel and road toll waivers. "If bus companies’ routes pass through some tolled tunnels or trunk roads, the tunnel fees we collect are placed with their respective bus companies," she said. "In fact, in the past, when handling bus companies’ fare increase applications, when we approved an increase, we would first use this toll-exemption fund to provide relief and reduction, as well as play a role in stabilising fare increases." She also urged the companies to expand non-fare revenue, such as developing more sightseeing routes and subletting depot charging facilities to other commercial vehicles for daytime charging.
 
-> 原文出處：[Mable Chan says bus fare hikes 'difficult but needed'](https://news.rthk.hk/rthk/en/component/k2/1881271-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[Mable Chan says bus fare hikes 'difficult but needed'](https://news.rthk.hk/rthk/en/component/k2/1881271-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -394,7 +430,7 @@ A 19-year-old man armed with multiple weapons and wearing ballistic armour with 
 
 Edited by Robert Kemp
 
-> 原文出處：[Two die in 'targeted' gun attack at Milwaukee mosque](https://news.rthk.hk/rthk/en/component/k2/1881247-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[Two die in 'targeted' gun attack at Milwaukee mosque](https://news.rthk.hk/rthk/en/component/k2/1881247-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -412,7 +448,7 @@ The first approval under Hong Kong's primary evaluation system for drugs and med
 
 Edited by Robert Kemp
 
-> 原文出處：[New drug-approval system 'brings faster, cheaper care'](https://news.rthk.hk/rthk/en/component/k2/1881264-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[New drug-approval system 'brings faster, cheaper care'](https://news.rthk.hk/rthk/en/component/k2/1881264-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -432,7 +468,7 @@ The US senate has passed stopgap legislation to keep the government open, averti
 
 Edited by Robert Kemp
 
-> 原文出處：[US senate averts government shutdown just in time](https://news.rthk.hk/rthk/en/component/k2/1881258-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[US senate averts government shutdown just in time](https://news.rthk.hk/rthk/en/component/k2/1881258-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -452,7 +488,7 @@ Anthony Joshua beat Tyson Fury by a majority decision to win the vacant WBA "sup
 
 Edited by Robert Kemp
 
-> 原文出處：[Joshua beats Fury as 'Battle of Britain' falls flat](https://news.rthk.hk/rthk/en/component/k2/1881260-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[Joshua beats Fury as 'Battle of Britain' falls flat](https://news.rthk.hk/rthk/en/component/k2/1881260-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -472,7 +508,7 @@ Hong Kong will anchor its gold market development in internationally recognised 
 
 Edited by Robert Kemp
 
-> 原文出處：[HK to adopt London bullion market standards](https://news.rthk.hk/rthk/en/component/k2/1881255-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[HK to adopt London bullion market standards](https://news.rthk.hk/rthk/en/component/k2/1881255-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -492,7 +528,7 @@ Manchester City boss Enzo Maresca said that he could not give details about his 
 
 Edited by Robert Kemp
 
-> 原文出處：[Maresca tight-lipped ahead of return to Chelsea](https://news.rthk.hk/rthk/en/component/k2/1881239-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[Maresca tight-lipped ahead of return to Chelsea](https://news.rthk.hk/rthk/en/component/k2/1881239-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -512,7 +548,7 @@ The US stock market held firmer on Friday, following its sell-off from the day b
 
 Edited by Robert Kemp
 
-> 原文出處：[US markets end mixed, helped by fall in oil prices](https://news.rthk.hk/rthk/en/component/k2/1881237-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[US markets end mixed, helped by fall in oil prices](https://news.rthk.hk/rthk/en/component/k2/1881237-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -532,7 +568,7 @@ Iran said that Saturday - the first day of the working week, will be a public ho
 
 Edited by Robert Kemp
 
-> 原文出處：[Iran to have fresh public holiday to save energy](https://news.rthk.hk/rthk/en/component/k2/1881235-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[Iran to have fresh public holiday to save energy](https://news.rthk.hk/rthk/en/component/k2/1881235-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -552,7 +588,7 @@ Wai Yuen Tong Medicine Holdings said on Friday that its subsidiary identified un
 
 Edited by Edmond Fong
 
-> 原文出處：[Wai Yuen Tong database hit by unauthorised access](https://news.rthk.hk/rthk/en/component/k2/1881217-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[Wai Yuen Tong database hit by unauthorised access](https://news.rthk.hk/rthk/en/component/k2/1881217-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -574,7 +610,7 @@ Indonesia's parliament selected a businessman-turned-minister to serve as vice p
 
 Edited by Edmond Fong
 
-> 原文出處：[Farm minister Amran chosen as Indonesia vice president](https://news.rthk.hk/rthk/en/component/k2/1881196-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[Farm minister Amran chosen as Indonesia vice president](https://news.rthk.hk/rthk/en/component/k2/1881196-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -592,7 +628,7 @@ Evening News on TV32 - Dec 11
 
 Top stories for Friday, Dec 11, 2026
 
-> 原文出處：[Evening News on TV32 - Dec 11](https://news.rthk.hk/rthk/en/component/k2/1881213-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[Evening News on TV32 - Dec 11](https://news.rthk.hk/rthk/en/component/k2/1881213-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -604,7 +640,7 @@ Punch, a Japan zoo crowd favourite, dies
 
 2026-12-11 HKT 19:56
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881210_1_20261211195653.jpg&q=75" alt="The baby Japanese macaque Punch, next to a stuffed orangutan, was a global sensation. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881210_1_20261211195653.jpg?w=800&ssl=1&quality=75" alt="The baby Japanese macaque Punch, next to a stuffed orangutan, was a global sensation. File photo: Reuters"></div>
 
 The baby Japanese macaque Punch, next to a stuffed orangutan, was a global sensation. File photo: Reuters
 
@@ -612,7 +648,7 @@ Punch, the orphaned monkey at a Japanese zoo that clung to a stuffed orangutan t
 
 Edited by Edmond Fong
 
-> 原文出處：[Punch, a Japan zoo crowd favourite, dies](https://news.rthk.hk/rthk/en/component/k2/1881210-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[Punch, a Japan zoo crowd favourite, dies](https://news.rthk.hk/rthk/en/component/k2/1881210-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -632,7 +668,7 @@ A medical centre manager was arrested and unregistered injections were seized du
 
 Edited by Edmond Fong
 
-> 原文出處：[Unregistered injections seized, 1 arrested](https://news.rthk.hk/rthk/en/component/k2/1881201-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[Unregistered injections seized, 1 arrested](https://news.rthk.hk/rthk/en/component/k2/1881201-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -650,7 +686,7 @@ Rectification works, a pilot run and simulation tests for all 28 lifts at Queen 
 
 The Health Bureau announced that the Architectural Services Department plans to hand over Queen Mary Hospital's new clinical block by the end of this month following the completion of all remedial works and joint inspections. The bureau expects clinical services at the hospital's main block and some facilities at other blocks to be relocated to the new facility in phases starting next month. The entire relocation is expected to be completed after the Lunar New Year. During a steering committee meeting on Friday, the department said that rectification works, a pilot run and simulation tests for all 28 lifts at the 34-storey tower were completed earlier this month. The lifts – that were found to have defects – have been handed over to the Hospital Authority after an acceptance inspection. In a bid to step up oversight, the Electrical and Mechanical Services Department (EMSD) carried out 15 on-site safety re-inspections that covered critical elements, including safety devices and emergency braking functions, as well as spot checks to see if the bolts securing the lift's guide rails were tightened accordingly. It issued resumption permits after on-site re-inspection following an independent third-party check by the Guangdong Institute of Special Equipment Inspection and Research. The authority, for its part, also carried out two additional rounds of simulation tests to ensure the lifts have no operational issues. The lifts will gradually open for staff and public use, and its subcontractor will provide a round-the-clock, dedicated on-site maintenance team when clinical services begin. It will also be assigning personnel to operate the lifts, to ensure that technicians can promptly get to the site to provide support, checks and repair. The hospital, together with a team from EMSD stationed there, will monitor the maintenance team’s performance, and closely track the operations of the lifts via a centralised control and management system.
 
-> 原文出處：[QMH to move clinical service to new block starting Jan](https://news.rthk.hk/rthk/en/component/k2/1881190-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[QMH to move clinical service to new block starting Jan](https://news.rthk.hk/rthk/en/component/k2/1881190-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -662,13 +698,13 @@ HSI slips as US AI concerns fuel Asia selloff
 
 2026-12-11 HKT 17:02
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881179_1_20261211164037.jpg&q=75" alt="The Nikkei finished 2,249 points, or 3.8 percent, down at 57,564 in Tokyo on Friday. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881179_1_20261211164037.jpg?w=800&ssl=1&quality=75" alt="The Nikkei finished 2,249 points, or 3.8 percent, down at 57,564 in Tokyo on Friday. Photo: Reuters"></div>
 
 The Nikkei finished 2,249 points, or 3.8 percent, down at 57,564 in Tokyo on Friday. Photo: Reuters
 
 Mainland stocks fell on Friday as renewed financing concerns over the US AI sector fuelled a fresh selloff in Asia. In Hong Kong, the benchmark Hang Seng Index ended trading for the day down 197 points, or 0.9 percent, to 22,227 on turnover of HK$214.3 billion. The tech index rose 11 points, or 0.3 percent, to 3,560 while the China Enterprises Index inched seven points, or 0.1 percent, down to 7,533. On the mainland, the Shanghai Composite Index fell 37 points, or 1.02 percent, to 3,615 on turnover of 464.94 billion yuan. The Shenzhen Component Index fell 205 points, or 1.91 percent, to 10,589 on turnover of 510.27 billion yuan while the ChiNext Index fell 50 points, or 2.14 percent, to 2,289 on turnover of 223.14 billion yuan. The CSI AI Index slid 2.4 percent while the semiconductor industry index declined four percent. Shanghai's tech-focused Star50 index dropped 2.8 percent. "Markets are looking for signs that the fundamentals behind the AI trade remain intact," analysts at Founders Securities said in a note to clients. "Indicators to watch include cloud providers' capex guidance and whether their free cash flow is improving." Before that happens, the market will lack clear directions to trade on and investors will shift to companies with stronger cash flow, attractive valuations, and less crowded trades, they added. Meanwhile, mainland AI startup DeepSeek is seeking a valuation of around US$250 billion in an initial public offering, lending some support to sentiment. The startup aims to file documents for the planned Shanghai listing by early February, Reuters reported on Thursday. In Tokyo, the Nikkei share average finished just below its low for the day to be 2,249 points, or 3.8 percent, down at 57,564, with 207 of its 225 component shares declining and losses of 9.9 percent for semiconductor materials maker Resonac, 8.2 percent for chipmaker Kioxia and 4.1 percent for AI-focused startup investor SoftBank Group. The 225 benchmark ended the week down four percent. The broader Topix shed 115 points, or 2.96 percent, at 3,779. In Seoul, the Kospi plunged 286 points, or 5.36 percent, to end the day at 5,064 and the week down 3.8 percent, with falls of 5.89 percent for Samsung Electronics and 8.12 percent for SK hynix. (Agencies)
 
-> 原文出處：[HSI slips as US AI concerns fuel Asia selloff](https://news.rthk.hk/rthk/en/component/k2/1881179-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[HSI slips as US AI concerns fuel Asia selloff](https://news.rthk.hk/rthk/en/component/k2/1881179-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -680,13 +716,13 @@ US Senate in race to avoid government shutdown
 
 2026-12-11 HKT 15:55
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881176_1_20261211154750.jpg&q=75" alt="US senators will need to reach a unanimous agreement to speed up proceedings to vote on the House-passed bill to avert a shutdown. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881176_1_20261211154750.jpg?w=800&ssl=1&quality=75" alt="US senators will need to reach a unanimous agreement to speed up proceedings to vote on the House-passed bill to avert a shutdown. File photo: Reuters"></div>
 
 US senators will need to reach a unanimous agreement to speed up proceedings to vote on the House-passed bill to avert a shutdown. File photo: Reuters
 
 US senators scrambled on Friday to avert a holiday-season government shutdown, with a funding deal within reach but procedural hurdles threatening to push final approval past a midnight deadline. The Senate was preparing to vote on a House-passed bill to keep most federal agencies funded until March 19, after Republican leaders abandoned efforts to assemble a sweeping year-end spending package. But the first vote is only a procedural step, requiring 60 votes to advance the legislation. Even if successful, Senate rules allow up to 30 hours of further debate, potentially pushing final passage into the weekend unless lawmakers reach a unanimous agreement to speed up proceedings. The legislation must also receive President Donald Trump's signature before funding expires at midnight Friday to prevent a government shutdown beginning Saturday. Without a deal, hundreds of thousands of federal workers could be put on unpaid leave or required to work without pay, with airport security and other essential personnel particularly exposed during the busy holiday travel period. Public services could also be disrupted, although a brief funding lapse over the weekend would not necessarily trigger widespread closures. The White House budget office can delay ordering agencies to begin shutdown procedures if a funding agreement appears imminent. Senate Majority Leader John Thune turned on Thursday to the narrower House legislation after his own ambitions for a much larger package – which he said was backed by the White House – collapsed against a backdrop of Republican divisions and disagreements with Democrats. The House approved the bill on Wednesday by an overwhelming 344 votes to 74, with support from both parties. It includes full-year funding for veterans' programs, military construction and congressional operations, while extending most other government funding at existing levels through March 19. Democratic Senate leader Chuck Schumer urged colleagues to support the measure. "While far from perfect," he said, the House bill "is a viable solution to avert a shutdown." Trump also signaled his willingness to accept the legislation. "The House version is very simple," he said on Thursday. "It's an extension, and maybe that will have to be used." "I think we'll avert it," he added. (AFP)
 
-> 原文出處：[US Senate in race to avoid government shutdown](https://news.rthk.hk/rthk/en/component/k2/1881176-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[US Senate in race to avoid government shutdown](https://news.rthk.hk/rthk/en/component/k2/1881176-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -700,7 +736,7 @@ Xi to attend G20 summit and give important speech
 
 President Xi Jinping will travel to Miami from December 13 to 16 to attend the G20 summit at the invitation of his US counterpart, Donald Trump, the Ministry of Foreign Affairs said on Friday. Xi will give an important speech in Miami, it said. "President Xi Jinping will attend the summit and deliver an important speech, in which he will articulate China's positions and proposals on promoting economic growth and prosperity," spokeswoman Mao Ning said. "China stands ready to work with all parties to jointly address challenges, shape global governance, deliberate on global development," she said. Mao added that the international community expects the G20 to fulfil its role as the primary forum for international economic cooperation. Miami will see the two leaders meet for a fourth time this year, during which they are expected to discuss extending their trade truce, which expires on January 10. (Agencies)
 
-> 原文出處：[Xi to attend G20 summit and give important speech](https://news.rthk.hk/rthk/en/component/k2/1881174-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[Xi to attend G20 summit and give important speech](https://news.rthk.hk/rthk/en/component/k2/1881174-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -712,13 +748,13 @@ President Xi Jinping will travel to Miami from December 13 to 16 to attend the G
 
 2026-12-11 HKT 14:47
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881152_1_20261211125436.jpg&q=75" alt="Starry Lee summed up the session’s work as upholding integrity and innovation while taking responsibility for the people. Photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881152_1_20261211125436.jpg?w=800&ssl=1&quality=75" alt="Starry Lee summed up the session’s work as upholding integrity and innovation while taking responsibility for the people. Photo: RTHK"></div>
 
 Starry Lee summed up the session’s work as upholding integrity and innovation while taking responsibility for the people. Photo: RTHK
 
 Starry Lee said the biggest challenge in her first year as Legislative Council president was making a "united and action-oriented" legislature deliver tangible results for Hong Kong. At a press conference on Friday to mark the end of the Legco session, Lee said she had deliberately limited media interviews to mid-year and year-end so she could concentrate on her duties, prioritising communication with lawmakers and the secretariat. She said the council has added value by strengthening Hong Kong’s development momentum and tackling urgent issues that residents are anxious about. Pointing to her response to this week's burst main in To Kwa Wan that saw her visit the district and convene a Water Supplies Department meeting, Lee said much of that work goes unseen in the chamber but is carried out by many members through background work and networks. Over the session, she said Legco held 33 meetings that spanned almost 324 hours and resulted in the passage of 18 government bills. These included legislation reforming the Medical Council’s composition and complaints-handling mechanisms, as well as preferential tax regime legislation aimed at attracting funds and family offices to establish a presence in Hong Kong. Lawmakers also held an additional meeting to scrutinise and pass the Huanggang Port Hong Kong Port Area Bill, while the Northern Metropolis Development Bill cleared its third reading last month, creating a statutory framework that removes restrictions and improves efficiency for the project. Lee summed up the session’s work as upholding integrity and innovation while taking responsibility for the people. "Once the government submits bills to the Legislative Council, we will start as quickly as possible. Efficiency is only one thing. Quality is more important," she said. She noted that the government had introduced 35 bills this year, with 18 passed and others still under scrutiny. "I think we manage to have a very good balance in this regard because it is the government who decides the timing to present to the council and we, as far as we can, will cooperate and work on all these bills," Lee said. A positive relationship with the government that is built on strong communication is, she stressed, essential. "Apart from formal meetings, we do have informal meetings, and this explains why most of the bills presented to the council will get passed," Lee said. "Because the government will usually at the appropriate time seek views from members and the public on the potential bills proposed by them, they will get views from members at an early stage." On procedural reform, Lee said Legco must move with the times, but the key is adapting to Hong Kong’s needs under the executive-led system. About 40 percent of the government's amendments to bills originated from members' suggestions, she said, adding that her references included the National People’s Congress (NPC) and other legislatures such as Singapore’s – not any single model. Addressing her dual role as Hong Kong’s sole delegate to the NPC Standing Committee and as Legco president, Lee said the two are complementary, especially as Hong Kong integrates into and serves national development. The NPC platform also allows her to reflect public views directly, she said, while her participation record shows Legco work comes first.
 
-> 原文出處：['Legco has strengthened HK's development momentum'](https://news.rthk.hk/rthk/en/component/k2/1881152-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：['Legco has strengthened HK's development momentum'](https://news.rthk.hk/rthk/en/component/k2/1881152-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -736,7 +772,7 @@ The creators of "Phantom Blade Zero" gather for a photo on the sidelines of the 
 
 A Chinese mainland action role-playing game, rooted in wuxia worldbuilding and authentic martial-arts gameplay, landed a huge win on one of the industry's biggest stages. "Phantom Blade Zero", developed by Beijing-based S-Game, took home the best action game at The Game Awards 2026 in Los Angeles, becoming the nation's second AAA high production values title after "Black Myth: Wukong" to win the award. Beating a field of global contenders like Ace Combat 8, it ends the debate over whether Wukong's success was only a flash in the pan for the global push of China's AAA titles. Developed for over four years on a reported budget of 300 million to 400 million yuan, the game presents an original "kungfupunk" world where traditional Chinese kung fu meets a dark steampunk fantasy. Players control martial arts master "Soul" as he crosses blades with sorcery-altered swordsmen and monsters, wielding more than 30 weapons in action sequences co-developed with global martial arts icon Donnie Yen. The game sold over four million copies across all platforms within its first three days of release. It has also received a score of 88 from 60 global media outlets on the game review website Metacritic, the highest for a Chinese video game, and amassed over 250,000 reviews with 95 percent positive across all languages on Steam. Following "Black Myth: Wukong", "Phantom Blade Zero" also earned a TGA Game of the Year nomination, but ultimately lost to the industrial juggernaut "GTA VI". Still, a nomination in this highly-contested year placed it among the top releases in the global industry. In the first half of 2026, overseas revenue from Chinese homegrown video games stood at US$12.37 billion, up 30.22 percent year on year, according to a report released by Gamma Data, a Chinese research institute specialising in the gaming industry. Observers believe the latest achievement of S-Game marks another milestone for China's rapidly growing video game industry, highlighting the growing global reach of homegrown titles and the industry's ambitions to move up the value chain in game development. (Xinhua)
 
-> 原文出處：[Wuxia game Phantom Blade Zero wins best action title](https://news.rthk.hk/rthk/en/component/k2/1881154-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[Wuxia game Phantom Blade Zero wins best action title](https://news.rthk.hk/rthk/en/component/k2/1881154-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -748,13 +784,13 @@ Reckoning looms for Netanyahu on 2023 attack failures
 
 2026-12-11 HKT 14:10
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881149_1_20261211123022.jpg&q=75" alt="Benjamin Netanyahu could face a criminal probe if the inquiry finds he bears responsibility for security failures in the 2023 attack. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881149_1_20261211123022.jpg?w=800&ssl=1&quality=75" alt="Benjamin Netanyahu could face a criminal probe if the inquiry finds he bears responsibility for security failures in the 2023 attack. Photo: Reuters"></div>
 
 Benjamin Netanyahu could face a criminal probe if the inquiry finds he bears responsibility for security failures in the 2023 attack. Photo: Reuters
 
 Newly ousted from power in Israel, Benjamin Netanyahu could face a reckoning over the security failures leading to the October 7, 2023, Hamas attack as his successor moves to establish a state commission of inquiry that the former prime minister had sought to avoid. Both he and ex-military chief Gadi Eisenkot, who ousted Netanyahu from office on Thursday, could be called to testify at the commission, which legal experts said can make recommendations about individuals' responsibility for the attack, the deadliest day in Israel's history. Netanyahu has rejected blame and resisted calls from survivors and families of victims for an independent inquiry when he was in office, trying instead to establish a government-backed inquiry, which opposition lawmakers said at the time was an attempt to cover up the truth. Eisenkot, a former general who was an opposition lawmaker when Hamas attacked more than three years ago, has committed, in an agreement with coalition partners, to creating the commission within 14 days of forming government. The agreement says that the commission will examine the actions and policies of political, security and civilian authorities in the decade preceding the attack and throughout the subsequent war in Gaza. A state commission has "quasi-judicial powers" including compelling individuals and government bodies to testify and produce documents, according to Dana Blander, a research fellow at the non-partisan Israel Democracy Institute in Jerusalem. "It has legal powers to investigate," she said. While the government sets the subject and scope of any state commission, the president of the Supreme Court is responsible for selecting its members, including its chair. Eisenkot's coalition agreement suggests the state commission will examine a period of at least 13 years: the 10 years preceding the Hamas attack and the period of the Gaza war. That decade prior to October 7 means that Eisenkot himself could also be called to give evidence given that he was Israel's military chief of staff from 2015 to 2019. Mordechai Kremnitzer, a former dean of law at the Hebrew University of Jerusalem, said if the state inquiry found Netanyahu bore personal responsibility, it was possible it could recommend he be prohibited from serving in a position of power for a certain period of time – such as 10 years. Although the commission's findings and testimony cannot themselves be used as evidence in a criminal trial, he said they could prompt a criminal investigation. Eisenkot's coalition agreement said that his government would implement the commission's conclusions in full. (Reuters)
 
-> 原文出處：[Reckoning looms for Netanyahu on 2023 attack failures](https://news.rthk.hk/rthk/en/component/k2/1881149-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[Reckoning looms for Netanyahu on 2023 attack failures](https://news.rthk.hk/rthk/en/component/k2/1881149-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -772,7 +808,7 @@ John Lee unveils a plaque at the Hong Kong Microelectronics Research and Develop
 
 Chief Executive John Lee said on Friday that third-generation semiconductor pilot lines at Hong Kong Microelectronics Research and Development Institute will help bridge the gulf that lies between research and mass production. He said this in a speech marking the launch and plaque-unveiling ceremony of the institute's two pilot lines at the Microelectronics Centre in Yuen Long InnoPark. Since its establishment in 2024, the institute has been leading cooperative efforts in the research and development of third-generation semiconductor chips in such places as universities, enterprises and research institutions. Lee emphasised the utmost importance that pilot lines hold in helping innovative research projects make the jump to mass production. "With the launch of these two pilot lines today, the Microelectronics R&D Institute will offer strong support to the industry, providing key facilities for the process R&D equipment and materials validation that the sector needs," he said. Lee also thanked the central government for its support in developing the National Manufacturing Innovation Centre in Hong Kong, saying it facilitates the integration of the city into overall national development. He also laid out four expectations for the institute: helping assemble a public, neutral R&D platform for enterprises and universities; encouraging increased cooperation with corporates within the supply chain; promoting the development of talent in the high-tech industry; and expanding all-round connectivity, especially in the Greater Bay Area and with markets in the Belt and Road Initiative. Competition in the semiconductor industry is, Lee said, never a sprint but a marathon, and the launch of the pilot lines will help Hong Kong's determination to develop microelectronics take root.
 
-> 原文出處：[Chip pilot lines 'can help make mass production jump'](https://news.rthk.hk/rthk/en/component/k2/1881163-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[Chip pilot lines 'can help make mass production jump'](https://news.rthk.hk/rthk/en/component/k2/1881163-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -786,7 +822,7 @@ Chief Executive John Lee said on Friday that third-generation semiconductor pilo
 
 The ICAC has arrested 14 workers from the main contractor of the Tung Chung West station project for allegedly defrauding the MTR Corporation to cover up construction defects. The arrests came after the Buildings Department earlier found dozens of substandard concrete pillars with gaps at the top, failing to reach the ceiling and exposing reinforcement bars. The graft watchdog said the suspects allegedly used false documents to defraud the railway operator and carried out unauthorised repairs that failed to meet specifications in an attempt to conceal the defects. A total of 13 men and one woman, aged between 29 and 57, were arrested on Wednesday and Thursday. Those detained are seven project supervisors and seven frontline site staff. They were arrested on suspicion of conspiracy to offer an advantage to an agent, conspiracy to use documents with intent to deceive a principal, and conspiracy to defraud under the Prevention of Bribery Ordinance. According to the watchdog, 24 out of 32 concrete pillars at the station platform were found to have construction defects, with gaps below the ceiling ranging from 0.5 centimetres to more than 20 centimetres. Instead of reporting the issue to the MTR Corporation in a timely manner, the ICAC said supervisors and frontline workers allegedly stuffed the gaps with polystyrene foam, sand and gravel. The Buildings Department said the substandard pillars pose no immediate threat to structural safety because the station is supported by a temporary shoring system, which will only be removed once the project's registered structural engineering team confirms the works are properly completed. Wong Kong-yeung, a government engineer from the Highways Department, said the department would ensure the 2029 commissioning target remains unchanged. “The Highways Department will closely monitor the MTRC to ensure their remedial proposal would be accepted by the relevant department – the Buildings Department – and also after they get the necessary approval to carry out their remedial action, measure as soon as possible, so as to ensure the target commissioning of 2029 remains unchanged,” he said. Wong Wai-kit, director of investigation at the ICAC, said its probe is ongoing, including looking into how much money and how many people are involved, adding that more arrests could follow. He noted that there was no evidence indicating any MTR staff were involved, nor was there an issue with the quality of the concrete itself. Asked if the ICAC would proactively conduct random checks on other public infrastructure projects, Wong said there was an established work process involving tests at each stage.
 
-> 原文出處：[14 nabbed over substandard pillars at Tung Chung West](https://news.rthk.hk/rthk/en/component/k2/1881146-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[14 nabbed over substandard pillars at Tung Chung West](https://news.rthk.hk/rthk/en/component/k2/1881146-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -798,13 +834,13 @@ The ICAC has arrested 14 workers from the main contractor of the Tung Chung West
 
 2026-12-11 HKT 11:33
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881141_1_20261211111324.jpg&q=75" alt="The AI leap may see humans surpassed in fields such as math, biology, medicine, physics, robotics and chemistry. Photo illustration: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881141_1_20261211111324.jpg?w=800&ssl=1&quality=75" alt="The AI leap may see humans surpassed in fields such as math, biology, medicine, physics, robotics and chemistry. Photo illustration: Reuters"></div>
 
 The AI leap may see humans surpassed in fields such as math, biology, medicine, physics, robotics and chemistry. Photo illustration: Reuters
 
 Further development of advanced artificial intelligence models, increasingly carried out autonomously, could make the technology "vastly" more capable than humans by the end of 2028, according to economists at Anthropic. "Absent further efforts to pace AI progress, there is a better than even chance that by the end of 2028 – roughly two years from now – AI will be vastly more capable than the best humans at most cognitive tasks," the authors of the study, published on Thursday, said. Five Anthropic economists and a Stanford researcher collaborated on the report. They project that AI could surpass humans in fields such as programming, mathematics, biology, medicine, physics, materials science, chip design, robotics, chemistry and economics. The tech sector often uses the term superintelligence to describe a point beyond which AI would surpass humans in all areas, including interpersonal relations and creativity. AI could become superior at creative endeavours, financial management, mental health support and school tutoring by the end of 2028, as well, the researchers said. The two-year trajectory assumes the growing use of a technique known as recursive self-improvement (RSI), which tasks AI models with designing their own successors, a job previously reserved exclusively for human developers. Anthropic is already testing several new models, the report said, one of which has capabilities significantly superior to the most advanced AI the company currently offers commercially, Mythos 5.2, access to which is limited to a handful of clients who are vetted for cybersecurity reasons. "All our numbers are uncertain... Our model could be wrong in various ways. But after studying a wide range of potential scenarios, we find suggestive evidence that humanity could indeed be in the foothills of a dramatic acceleration in AI capabilities," the report said. Anthropic announced in late November that it had deliberately slowed the pace of development of a new model to allow more time to verify safety and compliance with safeguards. California lawmakers are considering a proposal that would limit the amount of computing power allocated to RSI, as a way of forcing major AI companies to slow down. (AFP)
 
-> 原文出處：['AI to vastly outstrip most capable humans by 2028'](https://news.rthk.hk/rthk/en/component/k2/1881141-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：['AI to vastly outstrip most capable humans by 2028'](https://news.rthk.hk/rthk/en/component/k2/1881141-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -818,7 +854,7 @@ Password-protected files 'may no longer be safe'
 
 A cybersecurity professor said on Friday that people should immediately stop assuming a password-protected file is completely safe, and rethink data privacy. Hong Kong University of Science and Technology Associate Provost Hui Kai-lung was speaking on RTHK as he warned about quantum computing, a new generation of computers that are much more powerful. He said these machines could one day break the encryption that protects everyday messages and stored data. The warning comes after the Hong Kong Monetary Authority said it would announce a dedicated expert group to deal with the issue within days. Hui said many companies and organisations have built up decades of sensitive data, scattered across different systems. That makes it very hard to work out exactly what they hold, and where, he added. He said they should take the issue seriously and start moving, step by step, to post-quantum encryption – a newer kind of protection designed to stand up to quantum computers. For the public, he said people are relatively passive, because they generally use the login and storage systems that institutions provide. What they need to know is whether those institutions protect the data well enough, he added. Hui said that with industry practice and the Monetary Authority’s regulation of banks, people probably do not need to worry too much. But he said everyone should start changing their mindset about data privacy now. “Many people have a habit of using Excel files to store customer data, or other confidential content, and then they put a password on the file,” he said. “That approach may have been acceptable in the past. But with quantum computing, and even as current methods of breaking codes improve, that approach may no longer be safe.”
 
-> 原文出處：[Password-protected files 'may no longer be safe'](https://news.rthk.hk/rthk/en/component/k2/1881140-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[Password-protected files 'may no longer be safe'](https://news.rthk.hk/rthk/en/component/k2/1881140-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -836,7 +872,7 @@ The Shanghai Composite Index opened trading down 36 points, or 0.99 percent, at 
 
 Asian stocks slumped on Friday as renewed financing concerns hit the AI sector, triggering a rout in technology shares and driving investors to the safety of bonds and the US dollar. In Hong Kong, the benchmark Hang Seng Index opened for trading down 380 points, or 1.7 percent, at 22,044. The China Enterprises Index was 113 points, or 1.51 percent, lower at 7,427 while the tech index fell 82 points, or 2.34 percent, to 3,466. Across the border, the Shanghai Composite Index opened down 36 points, or 0.99 percent, at 3,616. The Shenzhen Component Index fell 223 points, or 2.07 percent, to 10,571 while the ChiNext Index plunged 65 points, or 2.78 percent, to 2,274. In Tokyo, the Nikkei fell 997 points, or 1.67 percent, to open at 58,816 before its losses piled up to 1972 points at one stage before noon. In Seoul, the Kospi plunged 211 points, or 3.95 percent, at 5,139 and was 231 points down at one stage before lunch. The losses in Asia tracked US stocks, where the Nasdaq fell over three percent and the S&P 500 fell 2.9 percent. In Asian hours, Nasdaq futures were 0.6 percent lower while European stock futures fell one percent. "It does feel like there is a real fear in the market today that we could see further downside as the day progresses," said Nick Twidale, chief market analyst at ATFX in Sydney. The selloff erupted after Nvidia-backed Nscale said it was pausing work at its West Virginia data centre while it sought financing, worsening investor fears about the durability and profitability of the AI trade. Those concerns have dented sentiment, stoking bouts of steep selloffs in stock markets as investors fret about the massive debt-fuelled spending on AI infrastructure and when it will pay off. "The AI financing debate is moving beyond the cost of capital and towards the availability of capital itself," said Chris Weston, head of research at Pepperstone. "Demand for compute may remain incredibly strong, but demand alone doesn't finance a data centre. What starts as a financing problem for a neoscaler can quickly become a revenue growth problem for its suppliers." Investors are also weighing the Federal Reserve's quarter-percentage-point interest rate increase on Wednesday and its projection of two rate hikes in 2027. The rate hike wagers and safe-haven flows lifted the dollar against major currencies. (Agencies)
 
-> 原文出處：[Tech fears see HK and regional market losses scale up](https://news.rthk.hk/rthk/en/component/k2/1881133-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[Tech fears see HK and regional market losses scale up](https://news.rthk.hk/rthk/en/component/k2/1881133-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -848,13 +884,13 @@ Two injured in Mei Foo gas explosion
 
 2026-12-11 HKT 10:54
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881137_1_20261211105402.jpg&q=75" alt="Two injured in Mei Foo gas explosion"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881137_1_20261211105402.jpg?w=800&ssl=1&quality=75" alt="Two injured in Mei Foo gas explosion"></div>
 
 Two people were injured in what police say was a suspected liquefied petroleum gas explosion at a flat in Mei Foo Sun Chuen on Friday morning, prompting the evacuation of dozens of residents. The blast happened at around 6am in a unit in phase two of the estate. By the time firefighters arrived, a brief fire that broke out had already dissipated. A female resident suffered extensive burns while a man had burn injuries to his left hand and thigh. Both were taken to Princess Margaret Hospital. About 50 residents were evacuated during the incident.
 
 Edited by Cecil Wong
 
-> 原文出處：[Two injured in Mei Foo gas explosion](https://news.rthk.hk/rthk/en/component/k2/1881137-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[Two injured in Mei Foo gas explosion](https://news.rthk.hk/rthk/en/component/k2/1881137-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -866,7 +902,7 @@ Uzbekistan's Sindarov wins World Chess Championship
 
 2026-12-11 HKT 08:02
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881114_1_20261211074449.jpg&q=75" alt="Javokhir Sindarov, 21, is the 19th player to be crowned world champion and the first from Uzbekistan. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881114_1_20261211074449.jpg?w=800&ssl=1&quality=75" alt="Javokhir Sindarov, 21, is the 19th player to be crowned world champion and the first from Uzbekistan. Photo: Reuters"></div>
 
 Javokhir Sindarov, 21, is the 19th player to be crowned world champion and the first from Uzbekistan. Photo: Reuters
 
@@ -874,44 +910,4 @@ Uzbek challenger Javokhir Sindarov won the World Chess Championship on Thursday,
 
 Edited by Cecil Wong
 
-> 原文出處：[Uzbekistan's Sindarov wins World Chess Championship](https://news.rthk.hk/rthk/en/component/k2/1881114-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-### Rushdie attacker gets 10 more years in prison
-
-*2026-12-11 07:48*
-
-Rushdie attacker gets 10 more years in prison
-
-2026-12-11 HKT 07:48
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881115_1_20261211074857.jpg&q=75" alt="Hadi Matar&#x27;s 2022 attack on Salman Rushdie left the author blind in one eye. File photo: Reuters"></div>
-
-Hadi Matar's 2022 attack on Salman Rushdie left the author blind in one eye. File photo: Reuters
-
-The American-Lebanese man who attacked novelist Salman Rushdie with a knife in 2022 was sentenced on Thursday to an additional 10 years in prison on federal terror charges. Hadi Matar, 29, is already serving a 25-year sentence after he was convicted at the state level of attempted murder and assault for the stabbing, which left Rushdie blind in one eye. The assault at a New York cultural festival came three decades after Iran put a bounty on his head for his depiction of the Prophet Mohammed in his 1988 book "The Satanic Verses," deemed blasphemous by some Muslims. Prosecutors said that Matar had followed that fatwa calling for Rushdie's execution, first issued in 1989 by the late Iranian leader Ayatollah Ruhollah Khomeini. He was found guilty earlier this year of terror offences, including supporting the Lebanese militant group Hezbollah. Matar will spend a total of 35 years in prison following Thursday's sentencing, Barbara Burns, a spokesperson for the US Attorney's Office for the Western District of New York, told AFP. A federal judge sentenced him to 30 years for the terror charges, ten of which he will serve after his 25-year state sentence, Burns said. The rest of the prison-term will be served concurrently. "Today's sentence reflects the seriousness of his crimes and sends a clear message: those who commit acts of terrorism or provide support to terrorist organisations will be found, prosecuted, and held fully accountable," said US Attorney Michael DiGiacomo. He said that Matar "spent years embracing and promoting a terrorist cause before attempting to carry out a brutal act of violence in furtherance of a fatwa endorsed by Hezbollah." Rushdie, 79, told AFP in an interview in November that he was initially unable to write fiction after the stabbing, which he recounted in his 2024 memoir "Knife." "It became clear to me that in order to get back to my normal life, I had to deal with this abnormal event," said Rushdie, who wears a dark glasses lens to conceal the loss of a right eye. Over the years, Rushdie had defied a multitude of death threats that turned him into a global symbol of freedom of speech. He lived in seclusion in London for a decade after the 1989 fatwa, but for the past 20 years – until the attack – lived relatively normally in New York. (AFP)
-
-Edited by Cecil Wong
-
-> 原文出處：[Rushdie attacker gets 10 more years in prison](https://news.rthk.hk/rthk/en/component/k2/1881115-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-### US House demands end to Iran war in rebuke to Trump
-
-*2026-12-11 07:42*
-
-US House demands end to Iran war in rebuke to Trump
-
-2026-12-11 HKT 07:42
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881113_1_20261211074238.jpg&q=75" alt="The largely symbolic resolution says US President Donald Trump should withdraw US forces from hostilities against Iran unless he has congressional approval. File photo: Reuters"></div>
-
-The largely symbolic resolution says US President Donald Trump should withdraw US forces from hostilities against Iran unless he has congressional approval. File photo: Reuters
-
-The US House of Representatives voted on Thursday to demand an end to President Donald Trump's war with Iran, delivering a fresh, largely symbolic rebuke in the first congressional verdict on the conflict since his party's crushing midterm defeat. The resolution passed by 213 votes to 208, with four Republicans joining Democrats to challenge the president over a war now in its tenth month. The bipartisan measure, championed by Republican Thomas Massie and Democrat Ro Khanna, directs Trump to withdraw US forces from hostilities against Iran unless Congress explicitly authorises military action. It allows military operations necessary to defend the United States or its allies from imminent attack. But because it is a concurrent resolution, the measure does not go to Trump's desk for signature and its legal force remains disputed. Congress delivered a similar rebuke in June when both chambers adopted a resolution demanding an end to the war, which began with US and Israeli strikes against Iran in February. The White House has argued that such resolutions unconstitutionally restrict the president's authority as commander-in-chief. Thursday's vote was the first test of congressional opposition to the war since Democrats swept November's midterm elections, winning control of both chambers from January. "This is not a partisan question. It is a constitutional one," Democratic congressman Gregory Meeks said in remarks prepared for the debate. "The American people deserve relief. Our troops deserve to come home." Meeks accused Trump of prolonging an unauthorised conflict that has killed American service members and driven up living costs. The vote came as Democrats also pressed to restrict funding for offensive operations against Iran during negotiations to avert a US government shutdown. The war has disrupted global energy markets and plunged the wider Middle East into violence, with US and Iranian forces enforcing competing restrictions on shipping through the Strait of Hormuz. On Thursday, the International Monetary Fund said Iran's seaborne oil exports had effectively fallen to zero under a US naval blockade, while inflation in the country had exceeded 80 percent for seven months. Despite months of fighting and diplomatic efforts, no lasting settlement has been reached. (AFP)
-
-Edited by Cecil Wong
-
-> 原文出處：[US House demands end to Iran war in rebuke to Trump](https://news.rthk.hk/rthk/en/component/k2/1881113-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[Uzbekistan's Sindarov wins World Chess Championship](https://news.rthk.hk/rthk/en/component/k2/1881114-20261211.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準

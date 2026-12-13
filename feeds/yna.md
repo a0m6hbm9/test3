@@ -8,17 +8,17 @@
 
 “对位研究”预测，明年两家公司竞争将更为白热化。从明年起，HBM4在各家公司销售额中占比有望达到两位数，随着HBM4出货量增加，三星电子在全球市场所占比重有望持续升高。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F06%2F24%2F85%2FPCM20260624000085990_P4.jpg&q=75" alt="SK海力士和三星电子HBM4 韩联社/SK海力士和三星电子供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/cms/2026/06/24/85/PCM20260624000085990_P4.jpg?w=800&ssl=1&quality=75" alt="SK海力士和三星电子HBM4 韩联社/SK海力士和三星电子供图（图片严禁转载复制）"></div>
 
 SK海力士和三星电子HBM4 韩联社/SK海力士和三星电子供图（图片严禁转载复制）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F13%2FACK20261213000700881_01_i_P4.jpg&q=75" alt="2025年第三季度到2026年第三季度全球HBM市场份额，橙色为SK海力士，蓝色为三星电子。 “对位研究”供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/13/ACK20261213000700881_01_i_P4.jpg?w=800&ssl=1&quality=75" alt="2025年第三季度到2026年第三季度全球HBM市场份额，橙色为SK海力士，蓝色为三星电子。 “对位研究”供图（图片严禁转载复制）"></div>
 
 2025年第三季度到2026年第三季度全球HBM市场份额，橙色为SK海力士，蓝色为三星电子。 “对位研究”供图（图片严禁转载复制）
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-> 原文出處：[三星电子和SK海力士全球HBM市场份额差距大幅缩小 | 韩联社](https://cn.yna.co.kr/view/ACK20261213000700881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
+> 原文出處：[三星电子和SK海力士全球HBM市场份额差距大幅缩小 | 韩联社](https://cn.yna.co.kr/view/ACK20261213000700881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -34,13 +34,11 @@ SK海力士和三星电子HBM4 韩联社/SK海力士和三星电子供图（图�
 
 值得一提的是五分位拥有的房地产资产年均增幅6.3%，在五个分位中居首。相反，一、二分位的房地产资产增幅几乎为零。由此推测，房产价格上升对净资产差距扩大产生较大影响。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2019%2F08%2F22%2F77%2FPCM20190822000177990_P4.jpg&q=75" alt="资料图片 韩联社"></div>
-
-<p align="center"><em>资料图片 韩联社</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/cms/2019/08/22/77/PCM20190822000177990_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片 韩联社"></div><p align="center"><em>资料图片 韩联社</em></p>
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-> 原文出處：[韩贫富差距加剧 上游两成家庭拥有超六成净资产 | 韩联社](https://cn.yna.co.kr/view/ACK20261213000600881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
+> 原文出處：[韩贫富差距加剧 上游两成家庭拥有超六成净资产 | 韩联社](https://cn.yna.co.kr/view/ACK20261213000600881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -50,11 +48,11 @@ SK海力士和三星电子HBM4 韩联社/SK海力士和三星电子供图（图�
 
 韩联社河南12月13日电 由韩国联合通讯社（韩联社）、京畿道河南市政府、韩国体育大学共同主办的2026年韩联社河南国际越野跑嘉年华（YHITF）13日圆满落幕。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F13%2FPYH2026121301660006100_P4.jpg&q=75" alt="12月13日，在河南市举行的2026年韩联社河南国际越野跑嘉年华上，28公里越野跑参赛人员正冲出跑道。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/13/PYH2026121301660006100_P4.jpg?w=800&ssl=1&quality=70" alt="12月13日，在河南市举行的2026年韩联社河南国际越野跑嘉年华上，28公里越野跑参赛人员正冲出跑道。 韩联社"></div>
 
 12月13日，在河南市举行的2026年韩联社河南国际越野跑嘉年华上，28公里越野跑参赛人员正冲出跑道。 韩联社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F13%2FPYH2026121301720006100_P4.jpg&q=75" alt="12月13日，在河南市举行的2026年韩联社河南国际越野跑嘉年华上，28公里越野跑参赛人员正在出发。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/13/PYH2026121301720006100_P4.jpg?w=800&ssl=1&quality=75" alt="12月13日，在河南市举行的2026年韩联社河南国际越野跑嘉年华上，28公里越野跑参赛人员正在出发。 韩联社"></div>
 
 12月13日，在河南市举行的2026年韩联社河南国际越野跑嘉年华上，28公里越野跑参赛人员正在出发。 韩联社
 
@@ -64,15 +62,15 @@ SK海力士和三星电子HBM4 韩联社/SK海力士和三星电子供图（图�
 
 为保护自然环境并推动环保型越野跑文化的深入发展，主办方还开展了“生态跑”（Eco-Run）活动，来自河南市、国民体育振兴公团、河南市企业家协会等单位的相关人士对比赛路线进行了清理维护，并开展垃圾清理等环保活动。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F13%2FPYH2026121301800001300_P4.jpg&q=75" alt="12月13日，在河南市举行的2026年韩联社河南国际越野跑嘉年华上，28公里越野跑参赛人员正在出发。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/13/PYH2026121301800001300_P4.jpg?w=800&ssl=1&quality=75" alt="12月13日，在河南市举行的2026年韩联社河南国际越野跑嘉年华上，28公里越野跑参赛人员正在出发。 韩联社"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F13%2FPYH2026121301860001300_P4.jpg&q=75" alt="12月13日，在河南市举行的2026年韩联社河南国际越野跑嘉年华上，28公里越野跑参赛人员正在出发。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/13/PYH2026121301860001300_P4.jpg?w=800&ssl=1&quality=75" alt="12月13日，在河南市举行的2026年韩联社河南国际越野跑嘉年华上，28公里越野跑参赛人员正在出发。 韩联社"></div>
 
 zhanglili456@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-> 原文出處：[韩联社主办河南国际越野跑嘉年华圆满落幕 | 韩联社](https://cn.yna.co.kr/view/ACK20261213000500881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
+> 原文出處：[韩联社主办河南国际越野跑嘉年华圆满落幕 | 韩联社](https://cn.yna.co.kr/view/ACK20261213000500881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -88,15 +86,13 @@ zhanglili456@yna.co.kr
 
 另外，法务部将于15日前后召开假释审查委员会会议，敲定圣诞节假释对象。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F10%2F13%2FPYH2026101312300001300_P4.jpg&q=75" alt="资料图片：法务部大楼 韩联社"></div>
-
-<p align="center"><em>资料图片：法务部大楼 韩联社</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/10/13/PYH2026101312300001300_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：法务部大楼 韩联社"></div><p align="center"><em>资料图片：法务部大楼 韩联社</em></p>
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
 详讯：韩国光复节特赦84万人 含革新党前党首曹国
 
-> 原文出處：[韩政府或不在今年圣诞和元旦实施特赦 | 韩联社](https://cn.yna.co.kr/view/ACK20261213000400881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
+> 原文出處：[韩政府或不在今年圣诞和元旦实施特赦 | 韩联社](https://cn.yna.co.kr/view/ACK20261213000400881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -106,7 +102,7 @@ zhanglili456@yna.co.kr
 
 韩联社河南12月13日电 由韩国联合通讯社（韩联社）、京畿道河南市政府、韩国体育大学共同主办的2026年韩联社河南国际越野跑嘉年华（YHITF）12日隆重开幕。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F12%2FPYH2026121201920006100_P4.jpg&q=70" alt="12月12日，在河南市，2026年韩联社河南国际越野跑嘉年华开幕，图为参赛人员冲出跑道。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/12/PYH2026121201920006100_P4.jpg?w=800&ssl=1&quality=70" alt="12月12日，在河南市，2026年韩联社河南国际越野跑嘉年华开幕，图为参赛人员冲出跑道。 韩联社"></div>
 
 12月12日，在河南市，2026年韩联社河南国际越野跑嘉年华开幕，图为参赛人员冲出跑道。 韩联社
 
@@ -114,17 +110,17 @@ zhanglili456@yna.co.kr
 
 韩联社社长黄大一、河南市市长李贤在、文化体育观光部第二次官（副部长）金大显等人士出席开幕式。黄大一在开幕致辞中表示，此次活动是超越竞争，将文化和社区融为一体、实现团结和互惠共赢的全球性庆典，希望今日的参赛者都能收获完成比赛的成就感，并留下难忘而珍贵的回忆。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F12%2FPYH2026121202130001300_P4.jpg&q=75" alt="12月12日，在河南市举行的2026年韩联社河南国际越野跑嘉年华上，韩联社社长黄大一致开幕词。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/12/PYH2026121202130001300_P4.jpg?w=800&ssl=1&quality=75" alt="12月12日，在河南市举行的2026年韩联社河南国际越野跑嘉年华上，韩联社社长黄大一致开幕词。 韩联社"></div>
 
 12月12日，在河南市举行的2026年韩联社河南国际越野跑嘉年华上，韩联社社长黄大一致开幕词。 韩联社
 
 河南传统艺术团、国家代表啦啦队、女团ROSE QUEEN等在开幕式上献上了精彩表演。著名歌手仁顺伊也为大赛登台献艺。赛后，为保护自然环境并推动环保型越野跑文化的深入发展，主办方还开展了“生态跑”（Eco-Run）活动，来自河南市、国民体育振兴公团、河南市企业家协会等单位的相关人士对比赛路线进行了清理维护，并开展垃圾清理等环保活动。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F12%2FPYH2026121202020006100_P4.jpg&q=30" alt="12月12日，在河南市，2026年韩联社河南国际越野跑嘉年华开幕，图为参赛人员冲出跑道。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/12/PYH2026121202020006100_P4.jpg?w=800&ssl=1&quality=50" alt="12月12日，在河南市，2026年韩联社河南国际越野跑嘉年华开幕，图为参赛人员冲出跑道。 韩联社"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F12%2FPYH2026121201970006100_P4.jpg&q=65" alt="12月12日，在河南市，2026年韩联社河南国际越野跑嘉年华开幕，图为参赛人员冲出跑道。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/12/PYH2026121201970006100_P4.jpg?w=800&ssl=1&quality=65" alt="12月12日，在河南市，2026年韩联社河南国际越野跑嘉年华开幕，图为参赛人员冲出跑道。 韩联社"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F12%2FPYH2026121201930006100_P4.jpg&q=20" alt="12月12日，在河南市，2026年韩联社河南国际越野跑嘉年华开幕，图为参赛人员出发。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/12/PYH2026121201930006100_P4.jpg?w=800&ssl=1&quality=30" alt="12月12日，在河南市，2026年韩联社河南国际越野跑嘉年华开幕，图为参赛人员出发。 韩联社"></div>
 
 12月12日，在河南市，2026年韩联社河南国际越野跑嘉年华开幕，图为参赛人员出发。 韩联社
 
@@ -132,7 +128,7 @@ zhanglili456@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-> 原文出處：[韩联社主办河南国际越野跑嘉年华圆满举行 | 韩联社](https://cn.yna.co.kr/view/ACK20261213000300881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
+> 原文出處：[韩联社主办河南国际越野跑嘉年华圆满举行 | 韩联社](https://cn.yna.co.kr/view/ACK20261213000300881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -146,7 +142,7 @@ zhanglili456@yna.co.kr
 
 总统府青瓦台高级人士最近在记者会上表示，正在推进李在明借G20之机同主要国家领导人举行会谈。李在明是否将同特朗普举行会谈备受关注。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F07%2F24%2FPYH2026072408310001300_P4.jpg&q=75" alt="资料图片：7月24日，在首尔机场，李在明夫妇开启美国和南美之旅。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/07/24/PYH2026072408310001300_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：7月24日，在首尔机场，李在明夫妇开启美国和南美之旅。 韩联社"></div>
 
 资料图片：7月24日，在首尔机场，李在明夫妇开启美国和南美之旅。 韩联社
 
@@ -154,7 +150,7 @@ zhanglili456@yna.co.kr
 
 李在明13日起出访美国和秘鲁 将出席G20峰会
 
-> 原文出處：[李在明启程赴美 将出席G20领导人峰会 | 韩联社](https://cn.yna.co.kr/view/ACK20261213000200881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
+> 原文出處：[李在明启程赴美 将出席G20领导人峰会 | 韩联社](https://cn.yna.co.kr/view/ACK20261213000200881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -168,7 +164,7 @@ zhanglili456@yna.co.kr
 
 下周一线法院法官们将也先后召开会议。首尔中央地方法院部长法官将于14日开会，就弹劾案进行讨论。同一日下午，首尔高等法院也将召开全体法官会议，讨论审判独立相关事宜。其间，全国法官代表会议、全国法院院长会议、首尔中央地方法院法官会议等对推进弹劾表示反对或忧虑，因此首尔高等法院法官们将在会上作何表态令人关注。大邱地方法院、大邱高等法院将于同一日召开全体法官会议，首尔南部、北部、西部地方法院将于18日召开全体法官会议。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F10%2FPYH2026121024600001300_P4.jpg&q=75" alt="资料图片：12月10日，在韩国大法院，曹喜大发表立场。 韩联社/联合采访团"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121024600001300_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：12月10日，在韩国大法院，曹喜大发表立场。 韩联社/联合采访团"></div>
 
 资料图片：12月10日，在韩国大法院，曹喜大发表立场。 韩联社/联合采访团
 
@@ -176,7 +172,7 @@ zhanglili456@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-> 原文出處：[韩最高院长弹劾案审理下周启动 一线法官会否表态引关注 | 韩联社](https://cn.yna.co.kr/view/ACK20261213000100881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
+> 原文出處：[韩最高院长弹劾案审理下周启动 一线法官会否表态引关注 | 韩联社](https://cn.yna.co.kr/view/ACK20261213000100881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -214,7 +210,7 @@ zhanglili456@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-> 原文出處：[2026年12月13日韩国历史上的今天 | 韩联社](https://cn.yna.co.kr/view/ACK20261105004000881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
+> 原文出處：[2026年12月13日韩国历史上的今天 | 韩联社](https://cn.yna.co.kr/view/ACK20261105004000881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -224,9 +220,7 @@ zhanglili456@yna.co.kr
 
 韩联社首尔12月12日电 【要闻回顾】韩片《可能的爱》荣膺洛杉矶影评人协会奖三冠王；NewJeans谐潾惠仁明年上半年以两人组回归；BTS、JENNIE和NMIXX跻身公告牌年度歌曲榜；宋康昊与李敏镐将搭档出演新片《鬼影》。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F11%2FACK20261211000400881_01_i_P4.jpg&q=75" alt="资料图片 韩联社"></div>
-
-<p align="center"><em>资料图片 韩联社</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/11/ACK20261211000400881_01_i_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片 韩联社"></div><p align="center"><em>资料图片 韩联社</em></p>
 
 ▲韩片《可能的爱》荣膺洛杉矶影评人协会奖三冠王
 
@@ -234,7 +228,7 @@ zhanglili456@yna.co.kr
 
 这既是韩国作品时隔7年、史上第二次荣膺此奖，也是韩国演员第三次获得洛杉矶影评人协会奖最佳主角奖。《可能的爱》今年9月荣获第83届威尼斯国际电影节评审团大奖，并在美国影评界获得广泛好评。该片接连获得美国知名电影奖项，包括美国哥谭奖、纽约影评人协会奖、亚特兰大影评人协会奖等。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F11%2FACK20261211000400881_02_i_P4.jpg&q=75" alt="《可能的爱》主演全度妍 奈飞供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/11/ACK20261211000400881_02_i_P4.jpg?w=800&ssl=1&quality=75" alt="《可能的爱》主演全度妍 奈飞供图（图片严禁转载复制）"></div>
 
 《可能的爱》主演全度妍 奈飞供图（图片严禁转载复制）
 
@@ -244,7 +238,7 @@ zhanglili456@yna.co.kr
 
 ADOR表示，谐潾和惠仁明年将通过新辑回归，玟池将挑战演技，HANNI（范玉欣）将作为个人歌手开展活动。但ADOR表示，4名成员将在加强个人能力的同时，对今后作为NewJeans开展组合活动的可能性持开放态度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F11%2FACK20261211000400881_03_i_P4.jpg&q=75" alt="资料图片：NewJeans 韩联社/ADOR供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/11/ACK20261211000400881_03_i_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：NewJeans 韩联社/ADOR供图（图片严禁转载复制）"></div>
 
 资料图片：NewJeans 韩联社/ADOR供图（图片严禁转载复制）
 
@@ -254,7 +248,7 @@ ADOR表示，谐潾和惠仁明年将通过新辑回归，玟池将挑战演技�
 
 公告牌就防弹歌曲《SWIM》表示，他们推出这首歌，宣告其长达四年的空档期结束。与《Dynamite》《Butter》等热曲相比，《SWIM》少了一份轻快感和流行音乐元素，但富有节奏感和韵律感，从头到尾都能让人沉浸其中。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F11%2FACK20261211000400881_04_i_P4.jpg&q=75" alt="防弹少年团 BIGHIT MUSIC供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/11/ACK20261211000400881_04_i_P4.jpg?w=800&ssl=1&quality=75" alt="防弹少年团 BIGHIT MUSIC供图（图片严禁转载复制）"></div>
 
 防弹少年团 BIGHIT MUSIC供图（图片严禁转载复制）
 
@@ -262,13 +256,13 @@ ADOR表示，谐潾和惠仁明年将通过新辑回归，玟池将挑战演技�
 
 本片由《海盗》（2014年）、《喜马拉雅》（2015年）、《共助2：国际》（2022年）的导演李锡勋（音）执导。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F11%2FACK20261211000400881_05_i_P4.jpg&q=75" alt="资料图片：宋康昊（左）和李敏镐 Galaxy Corporation和MYM娱乐供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/11/ACK20261211000400881_05_i_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：宋康昊（左）和李敏镐 Galaxy Corporation和MYM娱乐供图（图片严禁转载复制）"></div>
 
 资料图片：宋康昊（左）和李敏镐 Galaxy Corporation和MYM娱乐供图（图片严禁转载复制）
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-> 原文出處：[一周韩娱：《可能的爱》北美狂揽三奖 NewJeans官宣二人组回归 | 韩联社](https://cn.yna.co.kr/view/ACK20261211000400881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
+> 原文出處：[一周韩娱：《可能的爱》北美狂揽三奖 NewJeans官宣二人组回归 | 韩联社](https://cn.yna.co.kr/view/ACK20261211000400881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -318,7 +312,7 @@ ADOR表示，谐潾和惠仁明年将通过新辑回归，玟池将挑战演技�
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-> 原文出處：[2026年12月12日韩国历史上的今天 | 韩联社](https://cn.yna.co.kr/view/ACK20261105003900881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
+> 原文出處：[2026年12月12日韩国历史上的今天 | 韩联社](https://cn.yna.co.kr/view/ACK20261105003900881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -332,17 +326,13 @@ ADOR表示，谐潾和惠仁明年将通过新辑回归，玟池将挑战演技�
 
 此外，政府将本轮最高限价适用期限从此前的四周缩短至两周，研究调整该制度的运行方式。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F11%2FPYH2026121112480001300_P4.jpg&q=75" alt="资料图片：首尔某加油站的油价牌，摄于12月11日。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/11/PYH2026121112480001300_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：首尔某加油站的油价牌，摄于12月11日。 韩联社"></div>
 
 资料图片：首尔某加油站的油价牌，摄于12月11日。 韩联社
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F13%2FMYH20261213007800038_P1.jpg&q=75" alt="韩最高院长弹劾案审理下周启动 一线法官会否表态引关注"></div>
-
-韩最高院长弹劾案审理下周启动 一线法官会否表态引关注
-
-> 原文出處：[韩政府时隔半年下调成品油最高限价 | 韩联社](https://cn.yna.co.kr/view/ACK20261211003300881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
+> 原文出處：[韩政府时隔半年下调成品油最高限价 | 韩联社](https://cn.yna.co.kr/view/ACK20261211003300881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -356,7 +346,7 @@ ADOR表示，谐潾和惠仁明年将通过新辑回归，玟池将挑战演技�
 
 公社广告振兴本部长梁洪善（音）表示，提高数据可信度是夯实广告产业基础的重要工作。公社方面将以韩中合作为基础，探索符合韩国市场实际情况的解决方案。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F11%2FACK20261211003400881_01_i_P4.jpg&q=75" alt="韩中数字广告数据可信度提升研讨会合照 韩国广播广告振兴公社供图"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/11/ACK20261211003400881_01_i_P4.jpg?w=800&ssl=1&quality=75" alt="韩中数字广告数据可信度提升研讨会合照 韩国广播广告振兴公社供图"></div>
 
 韩中数字广告数据可信度提升研讨会合照 韩国广播广告振兴公社供图
 
@@ -364,7 +354,7 @@ ADOR表示，谐潾和惠仁明年将通过新辑回归，玟池将挑战演技�
 
 韩中数字广告数据可信度提升研讨会在首尔举行
 
-> 原文出處：[韩中数字广告数据可信度提升研讨会在首尔举行 | 韩联社](https://cn.yna.co.kr/view/ACK20261211003400881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
+> 原文出處：[韩中数字广告数据可信度提升研讨会在首尔举行 | 韩联社](https://cn.yna.co.kr/view/ACK20261211003400881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -378,7 +368,7 @@ ADOR表示，谐潾和惠仁明年将通过新辑回归，玟池将挑战演技�
 
 姜由桢还表示，她若能就任文体部长官，将优先了解旅游业界的具体需求，包括在哪些方面需要放宽管制或加大支持力度。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F11%2FPYH2026121110050001300_P4.jpg&q=75" alt="12月11日，在韩国国会，姜由桢出席文化体育观光委员会人事听证会。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/11/PYH2026121110050001300_P4.jpg?w=800&ssl=1&quality=75" alt="12月11日，在韩国国会，姜由桢出席文化体育观光委员会人事听证会。 韩联社"></div>
 
 12月11日，在韩国国会，姜由桢出席文化体育观光委员会人事听证会。 韩联社
 
@@ -386,7 +376,7 @@ ADOR表示，谐潾和惠仁明年将通过新辑回归，玟池将挑战演技�
 
 韩文体部长官人选：将了解旅游业界对华业务需求
 
-> 原文出處：[韩文体部长官人选：将了解旅游业界对华业务需求 | 韩联社](https://cn.yna.co.kr/view/ACK20261211003100881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
+> 原文出處：[韩文体部长官人选：将了解旅游业界对华业务需求 | 韩联社](https://cn.yna.co.kr/view/ACK20261211003100881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -400,7 +390,7 @@ ADOR表示，谐潾和惠仁明年将通过新辑回归，玟池将挑战演技�
 
 此前，法官代表们曾在上月30日举行的例会上发表联合声明，强烈谴责执政阵营推动弹劾大法院院长。声明指出，法官代表反对借不当弹劾等政治手段动摇审判独立，并对弹劾制度恐沦为威胁法治与三权分立的工具深表忧虑。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F30%2FPYH2026113008480001300_P4.jpg&q=75" alt="资料图片：11月30日，在位于京畿道高阳市的司法研修院，韩国各级法院法官代表发表联合声明，反对执政阵营推动弹劾大法院院长曹喜大。 韩联社/联合采访团"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113008480001300_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：11月30日，在位于京畿道高阳市的司法研修院，韩国各级法院法官代表发表联合声明，反对执政阵营推动弹劾大法院院长曹喜大。 韩联社/联合采访团"></div>
 
 资料图片：11月30日，在位于京畿道高阳市的司法研修院，韩国各级法院法官代表发表联合声明，反对执政阵营推动弹劾大法院院长曹喜大。 韩联社/联合采访团
 
@@ -410,7 +400,7 @@ ADOR表示，谐潾和惠仁明年将通过新辑回归，玟池将挑战演技�
 
 韩法官代表21日开会就最高院院长弹劾案表态
 
-> 原文出處：[韩法官代表21日开会就最高院院长弹劾案表态 | 韩联社](https://cn.yna.co.kr/view/ACK20261211003200881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
+> 原文出處：[韩法官代表21日开会就最高院院长弹劾案表态 | 韩联社](https://cn.yna.co.kr/view/ACK20261211003200881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -426,17 +416,11 @@ ADOR表示，谐潾和惠仁明年将通过新辑回归，玟池将挑战演技�
 
 被问及宪院能否在曹喜大任期结束的明年6月5日之前作出裁决，千才玹表示，案件审理进度和具体审理安排完全由审判庭决定，现阶段难以给出明确答复，但宪院将迅速、公正地审理此案。她说，《宪法裁判所法》规定的180天审理期限属于无强制效力的训示性规定，按照《民法》关于期限计算的规定，审理期限截至明年6月8日24时。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F11%2FPYH2026121103560001300_P4.jpg&q=75" alt="资料图片：韩国宪法裁判所 韩联社"></div>
-
-<p align="center"><em>资料图片：韩国宪法裁判所 韩联社</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/11/PYH2026121103560001300_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：韩国宪法裁判所 韩联社"></div><p align="center"><em>资料图片：韩国宪法裁判所 韩联社</em></p>
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F13%2FMYH20261213007800038_P1.jpg&q=75" alt="韩最高院长弹劾案审理下周启动 一线法官会否表态引关注"></div>
-
-<p align="center"><em>韩最高院长弹劾案审理下周启动 一线法官会否表态引关注</em></p>
-
-> 原文出處：[韩宪院14日将就最高院院长弹劾案召开法官会议 | 韩联社](https://cn.yna.co.kr/view/ACK20261211002900881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
+> 原文出處：[韩宪院14日将就最高院院长弹劾案召开法官会议 | 韩联社](https://cn.yna.co.kr/view/ACK20261211002900881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -450,19 +434,15 @@ ADOR表示，谐潾和惠仁明年将通过新辑回归，玟池将挑战演技�
 
 她赛后接受记者采访时表示，今天对手发挥得非常出色，似乎对我的打法了如指掌。自己此前好不容易积累起来的各项纪录仿佛突然间全部崩塌。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F11%2FPYH2026121113830001300_P4.jpg&q=75" alt="12月11日，在中国杭州举行的世界羽联世界巡回赛总决赛女单小组赛B组最后一轮比赛上，安洗莹不敌王祉怡。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/11/PYH2026121113830001300_P4.jpg?w=800&ssl=1&quality=75" alt="12月11日，在中国杭州举行的世界羽联世界巡回赛总决赛女单小组赛B组最后一轮比赛上，安洗莹不敌王祉怡。 韩联社"></div>
 
 12月11日，在中国杭州举行的世界羽联世界巡回赛总决赛女单小组赛B组最后一轮比赛上，安洗莹不敌王祉怡。 韩联社
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F13%2FMYH20261213007800038_P1.jpg&q=75" alt="韩最高院长弹劾案审理下周启动 一线法官会否表态引关注"></div>
-
-韩最高院长弹劾案审理下周启动 一线法官会否表态引关注
-
 韩羽球名将安洗莹无缘年终总决赛四强 57连胜告破
 
-> 原文出處：[韩羽球名将安洗莹无缘年终总决赛四强 57连胜告破 | 韩联社](https://cn.yna.co.kr/view/ACK20261211003000881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
+> 原文出處：[韩羽球名将安洗莹无缘年终总决赛四强 57连胜告破 | 韩联社](https://cn.yna.co.kr/view/ACK20261211003000881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -486,13 +466,13 @@ ADOR表示，谐潾和惠仁明年将通过新辑回归，玟池将挑战演技�
 
 据朝中社11日报道，朝鲜外务省当天发表声明，抗议韩美核咨商小组（NCG）第七次会议重申“以朝鲜无核化为共同目标”，并谴责称谋求朝鲜无核化属于违宪之举，朝鲜将坚决应对敌国的违宪行为。声明称，此次会议公然侵犯朝鲜宪法地位，美韩在言辞和行动上都明显暴露出与朝鲜进行核对抗的企图，构成严重挑衅，朝鲜就此予以最强烈谴责。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F11%2FACK20261211002300881_02_i_P4.jpg&q=75" alt="12月11日，在国会，康锦实出席国会情报委员会的人事听证会。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/11/ACK20261211002300881_02_i_P4.jpg?w=800&ssl=1&quality=75" alt="12月11日，在国会，康锦实出席国会情报委员会的人事听证会。 韩联社"></div>
 
 12月11日，在国会，康锦实出席国会情报委员会的人事听证会。 韩联社
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-> 原文出處：[2026年12月11日韩联社要闻简报 | 韩联社](https://cn.yna.co.kr/view/ACK20261211002300881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
+> 原文出處：[2026年12月11日韩联社要闻简报 | 韩联社](https://cn.yna.co.kr/view/ACK20261211002300881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -506,7 +486,7 @@ ADOR表示，谐潾和惠仁明年将通过新辑回归，玟池将挑战演技�
 
 据悉，金秀贤曾服役于陆军第一师麾下搜索营，第一师与伤员所属的陆军第二十五师同属陆军第一军团。经纪公司表示，金秀贤此次捐款未事先告知公司，以个人名义进行。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F10%2F26%2F40%2FPCM20261026000040990_P4.jpg&q=75" alt="资料图片：金秀贤 韩联社/GOLDMEDALIST供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/cms/2026/10/26/40/PCM20261026000040990_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：金秀贤 韩联社/GOLDMEDALIST供图（图片严禁转载复制）"></div>
 
 资料图片：金秀贤 韩联社/GOLDMEDALIST供图（图片严禁转载复制）
 
@@ -522,7 +502,7 @@ ADOR表示，谐潾和惠仁明年将通过新辑回归，玟池将挑战演技�
 
 演员金秀贤为地雷爆炸事故伤员捐款150万元
 
-> 原文出處：[演员金秀贤为地雷爆炸事故伤员捐款150万元 | 韩联社](https://cn.yna.co.kr/view/ACK20261211002200881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
+> 原文出處：[演员金秀贤为地雷爆炸事故伤员捐款150万元 | 韩联社](https://cn.yna.co.kr/view/ACK20261211002200881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -536,9 +516,7 @@ ADOR表示，谐潾和惠仁明年将通过新辑回归，玟池将挑战演技�
 
 按行业来看，建筑业工作岗位减少11万个，创下2016年开始相关统计以来的最大降幅。卫生·社会福利业（13万个）、协会·维修·个人服务业（5万个）、金融·保险业（4万个）、制造业（1万个）的工作岗位均增加。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F09%2F09%2FPYH2026090912420001300_P4.jpg&q=75" alt="资料图片：求职者查看招聘公告。 韩联社"></div>
-
-<p align="center"><em>资料图片：求职者查看招聘公告。 韩联社</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/09/09/PYH2026090912420001300_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：求职者查看招聘公告。 韩联社"></div><p align="center"><em>资料图片：求职者查看招聘公告。 韩联社</em></p>
 
 按年龄来看，50～59岁人群的工作岗位数量以645万个居首，占比23.9%。其后依次是40～49岁（595万个，22.1%）、30～39岁（541万个，20.1%）等。20～29岁工作岗位同比减少13万个，为316万个，连续三年呈现减少趋势。相反，70岁以上人群和60～69岁人群的工作岗位同比分增19万个和14万个。
 
@@ -546,7 +524,7 @@ ADOR表示，谐潾和惠仁明年将通过新辑回归，玟池将挑战演技�
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-> 原文出處：[统计：韩2025年工作岗位同比增24万个 增幅仅0.9% | 韩联社](https://cn.yna.co.kr/view/ACK20261211001800881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
+> 原文出處：[统计：韩2025年工作岗位同比增24万个 增幅仅0.9% | 韩联社](https://cn.yna.co.kr/view/ACK20261211001800881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -558,8 +536,4 @@ KOSDAQ收盘报707.88点，较前一交易日下跌25.90点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F13%2FMYH20261213007800038_P1.jpg&q=75" alt="韩最高院长弹劾案审理下周启动 一线法官会否表态引关注"></div>
-
-韩最高院长弹劾案审理下周启动 一线法官会否表态引关注
-
-> 原文出處：[股市收盘:KOSDAQ▼25.90 | 韩联社](https://cn.yna.co.kr/view/ACK20261211002100881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
+> 原文出處：[股市收盘:KOSDAQ▼25.90 | 韩联社](https://cn.yna.co.kr/view/ACK20261211002100881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準

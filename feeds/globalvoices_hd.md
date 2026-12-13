@@ -4,9 +4,7 @@
 
 基礎設施受損、災民生計中斷、援助透明度飽受質疑，在在都讓重建災區、恢復公共服務，以及幫助災民重拾生計的工作變得更加艱困， ──對於近期遭遇洪災的尼泊爾社區來說，眼前的復原之路還很漫長。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FIMG_8663.webp&q=75" alt="塔迪河（Tadi River）沿岸的住宅／怒瓦闊特縣（Nuwakot）德維加特（Devighat）／攝於 2026 年 10 月 7 日（照片由作者提供）"></div>
-
-<p align="center"><em>塔迪河（Tadi River）沿岸的住宅／怒瓦闊特縣（Nuwakot）德維加特（Devighat）／攝於 2026 年 10 月 7 日（照片由作者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FIMG_8663.webp&q=75" alt="塔迪河（Tadi River）沿岸的住宅／怒瓦闊特縣（Nuwakot）德維加特（Devighat）／攝於 2026 年 10 月 7 日（照片由作者提供）"></div><p align="center"><em>塔迪河（Tadi River）沿岸的住宅／怒瓦闊特縣（Nuwakot）德維加特（Devighat）／攝於 2026 年 10 月 7 日（照片由作者提供）</em></p>
 
 圖為怒瓦闊特縣德維加特村，塔迪河畔的民宅／攝於 2026 年 10 月 7 日（照片由作者提供；經授權使用）
 
@@ -14,9 +12,7 @@
 
 這場 極端氣候所引發的天災 ，不但摧毀了怒瓦闊特這個風光一時的旅遊景點，也毀掉了當地的自然美景和經濟機會。房子成了瓦礫，馬路、橋梁和水力發電等 關鍵基礎設施 也 被沖毀，觸目所及在在令人心碎。至於確切的死亡人數，則有待官方證實。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FSurvivors-still-come.webp&q=75" alt="倖存者仍重返家園尋找財物／怒瓦闊特縣德維加特／攝於 2026 年 10 月 7 日（照片由作者提供）"></div>
-
-<p align="center"><em>倖存者仍重返家園尋找財物／怒瓦闊特縣德維加特／攝於 2026 年 10 月 7 日（照片由作者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FSurvivors-still-come.webp&q=75" alt="倖存者仍重返家園尋找財物／怒瓦闊特縣德維加特／攝於 2026 年 10 月 7 日（照片由作者提供）"></div><p align="center"><em>倖存者仍重返家園尋找財物／怒瓦闊特縣德維加特／攝於 2026 年 10 月 7 日（照片由作者提供）</em></p>
 
 怒瓦闊特縣的德維加特村──不時仍有村民會回到這裡，看看還能找到些什麼／攝於 2026 年 10 月 7 日（照片由作者提供；經授權使用）
 
@@ -24,9 +20,7 @@
 
 重建之路路迢迢──因為受損的不僅有房屋、道路和橋樑，還有農田和商家。 共同社 、 美聯社 的一篇聯合報導就 指出 ：〔八月份的那場洪災共造成〕7,500 棟房屋受損或是全毀，災後復原的費用更是高達 47.7 億美元（新臺幣 1,550 多億）。尼泊爾政府〔的救災重點〕現在已從急難救助 轉向修復 和重建；他們也意識到了 冰川湖潰決 以及其他天然災害可能對當地帶來的威脅。橋梁毀壞、交通阻斷，不但讓倖存下來的社區處境堪憂，也拖緩了重建的進度，讓災民遲遲無法脫離險境。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FBuildings-left-standing.webp&q=75" alt="僅存的建築，人去樓空／怒瓦闊特縣比德爾市（Bidur）／攝於 2026 年 10 月 7 日（照片由作者提供）"></div>
-
-<p align="center"><em>僅存的建築，人去樓空／怒瓦闊特縣比德爾市（Bidur）／攝於 2026 年 10 月 7 日（照片由作者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FBuildings-left-standing.webp&q=75" alt="僅存的建築，人去樓空／怒瓦闊特縣比德爾市（Bidur）／攝於 2026 年 10 月 7 日（照片由作者提供）"></div><p align="center"><em>僅存的建築，人去樓空／怒瓦闊特縣比德爾市（Bidur）／攝於 2026 年 10 月 7 日（照片由作者提供）</em></p>
 
 怒瓦闊特縣比德爾市僅存的建築，目前已人去樓空／攝於 2026 年 10 月 7 日（照片由作者提供；經授權使用）
 
@@ -34,9 +28,7 @@
 
 當局尚未對長期重建計畫的具體進度發布 更進一步的消息 。 大部分的外援目前仍然用於滿足醫療援助、食物和臨時住所（如帳篷）等緊急需求 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FWhat-are-the-houses.webp&q=75" alt="空無一人的房子還能叫做家嗎？圖中為記者 Susmita Aryal。怒瓦闊特縣比德爾市／攝於2026 年 10 月 7 日（照片由 Maya Devi Aryal 提供）"></div>
-
-<p align="center"><em>空無一人的房子還能叫做家嗎？圖中為記者 Susmita Aryal。怒瓦闊特縣比德爾市／攝於2026 年 10 月 7 日（照片由 Maya Devi Aryal 提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FWhat-are-the-houses.webp&q=75" alt="空無一人的房子還能叫做家嗎？圖中為記者 Susmita Aryal。怒瓦闊特縣比德爾市／攝於2026 年 10 月 7 日（照片由 Maya Devi Aryal 提供）"></div><p align="center"><em>空無一人的房子還能叫做家嗎？圖中為記者 Susmita Aryal。怒瓦闊特縣比德爾市／攝於2026 年 10 月 7 日（照片由 Maya Devi Aryal 提供）</em></p>
 
 空無一人的房子還能叫做家嗎？本文作者 Susmita Aryal 在 2026 年 10 月 7 日，於怒瓦闊特縣比德爾市的廢墟之中留下了身影（照片由 Maya Devi Aryal 提供；經授權使用）
 
@@ -44,49 +36,35 @@
 
 現在，全球之聲想邀請各位讀者，親眼來看看這場天災究竟對尼泊爾當地的居民帶來了什麼樣的影響。以下所有照片都是由作者本人 在 2026 年 10 月 7 日，拍攝於怒瓦闊特縣的 比德爾 市。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FTara-Devi-Tamang.webp&q=75" alt="Tara Devi Tamang 和其他人在怒瓦闊特縣比德爾市政府辦公室等待領取救濟物資和日用品（照片由作者提供）"></div>
-
-<p align="center"><em>Tara Devi Tamang 和其他人在怒瓦闊特縣比德爾市政府辦公室等待領取救濟物資和日用品（照片由作者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FTara-Devi-Tamang.webp&q=75" alt="Tara Devi Tamang 和其他人在怒瓦闊特縣比德爾市政府辦公室等待領取救濟物資和日用品（照片由作者提供）"></div><p align="center"><em>Tara Devi Tamang 和其他人在怒瓦闊特縣比德爾市政府辦公室等待領取救濟物資和日用品（照片由作者提供）</em></p>
 
 怒瓦闊特縣比德爾市／Tara Devi Tamang 和其他災民正在市政府的辦公室等待領取救濟物資和日常用品（照片由作者提供；經授權使用）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FDaily-essentials-scattered.webp&q=75" alt="散落一地的日用品／怒瓦闊特縣比德爾市（照片由作者提供）"></div>
-
-<p align="center"><em>散落一地的日用品／怒瓦闊特縣比德爾市（照片由作者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FDaily-essentials-scattered.webp&q=75" alt="散落一地的日用品／怒瓦闊特縣比德爾市（照片由作者提供）"></div><p align="center"><em>散落一地的日用品／怒瓦闊特縣比德爾市（照片由作者提供）</em></p>
 
 怒瓦闊特縣比德爾市／散落在災區的日常用品（照片由作者提供；經授權使用）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FA-half-torn-shelter.webp&q=75" alt="半毀的避難所，這裡曾是溫暖的家／怒瓦闊特縣比德爾市（照片由作者提供）"></div>
-
-<p align="center"><em>半毀的避難所，這裡曾是溫暖的家／怒瓦闊特縣比德爾市（照片由作者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FA-half-torn-shelter.webp&q=75" alt="半毀的避難所，這裡曾是溫暖的家／怒瓦闊特縣比德爾市（照片由作者提供）"></div><p align="center"><em>半毀的避難所，這裡曾是溫暖的家／怒瓦闊特縣比德爾市（照片由作者提供）</em></p>
 
 怒瓦闊特縣比德爾市／半毀的避難所，這裡曾是溫暖的家（照片由作者提供；經授權使用）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FOnce-a-whole-world-of-somebody.webp&q=75" alt="某人曾經的一切只剩下瓦礫堆／怒瓦闊特縣比德爾市（照片由作者提供）"></div>
-
-<p align="center"><em>某人曾經的一切只剩下瓦礫堆／怒瓦闊特縣比德爾市（照片由作者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FOnce-a-whole-world-of-somebody.webp&q=75" alt="某人曾經的一切只剩下瓦礫堆／怒瓦闊特縣比德爾市（照片由作者提供）"></div><p align="center"><em>某人曾經的一切只剩下瓦礫堆／怒瓦闊特縣比德爾市（照片由作者提供）</em></p>
 
 怒瓦闊特縣比德爾市／某人曾經的一切如今都成了瓦礫（照片由作者提供；經授權使用）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FA-viral-house-broken-window.webp&q=75" alt="破損的玻璃窗被用於緊急逃生，引發關注 / 怒瓦闊特縣比德爾市（照片由作者提供）"></div>
-
-<p align="center"><em>破損的玻璃窗被用於緊急逃生，引發關注 / 怒瓦闊特縣比德爾市（照片由作者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FA-viral-house-broken-window.webp&q=75" alt="破損的玻璃窗被用於緊急逃生，引發關注 / 怒瓦闊特縣比德爾市（照片由作者提供）"></div><p align="center"><em>破損的玻璃窗被用於緊急逃生，引發關注 / 怒瓦闊特縣比德爾市（照片由作者提供）</em></p>
 
 怒瓦闊特縣比德爾市／破損的玻璃窗被用於緊急逃生的這張照片，引發各界關注（照片由作者提供；經授權使用）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FNothing-is-literally-left-.webp&q=75" alt="蕩然無存／怒瓦闊特縣比德爾市（照片由作者提供）"></div>
-
-<p align="center"><em>蕩然無存／怒瓦闊特縣比德爾市（照片由作者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FNothing-is-literally-left-.webp&q=75" alt="蕩然無存／怒瓦闊特縣比德爾市（照片由作者提供）"></div><p align="center"><em>蕩然無存／怒瓦闊特縣比德爾市（照片由作者提供）</em></p>
 
 怒瓦闊特縣比德爾市／災區的一處河畔，房屋已蕩然無存（照片由作者提供；經授權使用）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FIMG_8586.webp&q=75" alt="一頂安全帽孤零零地留在原地，騎士再也不見蹤影 / 怒瓦闊特縣比德爾市（照片由作者提供）"></div>
-
-<p align="center"><em>一頂安全帽孤零零地留在原地，騎士再也不見蹤影 / 怒瓦闊特縣比德爾市（照片由作者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FIMG_8586.webp&q=75" alt="一頂安全帽孤零零地留在原地，騎士再也不見蹤影 / 怒瓦闊特縣比德爾市（照片由作者提供）"></div><p align="center"><em>一頂安全帽孤零零地留在原地，騎士再也不見蹤影 / 怒瓦闊特縣比德爾市（照片由作者提供）</em></p>
 
 怒瓦闊特縣比德爾市／一頂安全帽孤零零地留在原地，等待主人（照片由作者提供；經授權使用）
 
-> 原文出處：[尼泊爾：洪災之後的援助與重建](https://zht.globalvoices.org/2026/11/06/37348/)｜授權：CC BY 3.0
+> 原文出處：[尼泊爾：洪災之後的援助與重建](https://zht.globalvoices.org/2026/11/06/37348/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -96,9 +74,7 @@
 
 來自全球之聲的 Sangita Swechcha 在 2026 年倫敦書展期間，採訪了來自印度的文學經紀人 Ambar Sahil Chatterjee，雙方就文學經紀的角色與出版業的種種展開了對談。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F03%2FAmbar-Sahil-Chatterjee.webp&q=75" alt="印度作家經紀人Ambar Sahil Chatterjee於2026倫敦書展。圖片來源：原文作者"></div>
-
-<p align="center"><em>印度作家經紀人Ambar Sahil Chatterjee於2026倫敦書展。圖片來源：原文作者</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F03%2FAmbar-Sahil-Chatterjee.webp&q=75" alt="印度作家經紀人Ambar Sahil Chatterjee於2026倫敦書展。圖片來源：原文作者"></div><p align="center"><em>印度作家經紀人Ambar Sahil Chatterjee於2026倫敦書展。圖片來源：原文作者</em></p>
 
 來自印度的文學經紀人 Ambar Sahil Chatterjee／攝於 2026 倫敦書展（照片由作者提供；經授權使用）
 
@@ -130,9 +106,7 @@ ASC： 就我所知，出版商確實對來自南亞的作品很感興趣，因�
 
 個別的編輯也許能夠察覺箇中差異，但〔要不要出版一本書〕通常不是編輯可以自行決定的。銷售團隊、選書團隊都會參與其中，市場接受度、物流安排等現實考量也會被拿出來討論。所以即使南亞作品確實受到關注，我們還是有許多結構性的問題需要克服。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F03%2FLondon-Book-Fair.webp&q=75" alt="2026倫敦書展。圖片來源：Sangita Swechcha"></div>
-
-<p align="center"><em>2026倫敦書展。圖片來源：Sangita Swechcha</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F03%2FLondon-Book-Fair.webp&q=75" alt="2026倫敦書展。圖片來源：Sangita Swechcha"></div><p align="center"><em>2026倫敦書展。圖片來源：Sangita Swechcha</em></p>
 
 2026 倫敦書展（照片由作者提供；經授權使用）
 
@@ -176,9 +150,7 @@ ASC： 我不認為翻譯的價值有被低估。出版商和讀者其實都漸�
 
 整體上，大家對於翻譯的看法都還滿正面的。最大的挑戰其實是在為每部作品找到合適的譯者；一旦譯者與作品不夠契合，那些原本就存在的限制和難題，就很容易被放大。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F03%2Famber-saahil.webp&q=75" alt="Ambar Sahil Chatterjee於倫敦書展。 圖片來源：Sangita Swechcha"></div>
-
-<p align="center"><em>Ambar Sahil Chatterjee於倫敦書展。 圖片來源：Sangita Swechcha</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F03%2Famber-saahil.webp&q=75" alt="Ambar Sahil Chatterjee於倫敦書展。 圖片來源：Sangita Swechcha"></div><p align="center"><em>Ambar Sahil Chatterjee於倫敦書展。 圖片來源：Sangita Swechcha</em></p>
 
 Ambar Sahil Chatterjee 於倫敦書展（照片由作者提供；經授權使用）
 
@@ -202,7 +174,7 @@ ASC： 以翻譯作品來說，小說受到的關注確實比非小說要多；�
 
 偶爾也會有那種一切都很順的時候，但那並不是常態。寫書本來就是需要投入大量時間、心力的事情；而一本書的誕生，往往也需要投注相應的努力。耐心與毅力，都是不可或缺的。
 
-> 原文出處：[前進倫敦書展：讓世界看見南亞](https://zht.globalvoices.org/2026/05/15/37282/)｜授權：CC BY 3.0
+> 原文出處：[前進倫敦書展：讓世界看見南亞](https://zht.globalvoices.org/2026/05/15/37282/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -210,9 +182,7 @@ ASC： 以翻譯作品來說，小說受到的關注確實比非小說要多；�
 
 *2026-04-14 08:17｜更新：2026-05-14 08:29*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F03%2FThapya.webp&q=75" alt="Thapyay"></div>
-
-<p align="center"><em>Thapyay</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F03%2FThapya.webp&q=75" alt="Thapyay"></div><p align="center"><em>Thapyay</em></p>
 
 2022 年底，Thapyay 與家人一起跨越邊界，來到美索尋求庇護（照片來自全球之聲的內容合作夥伴 Exile Hub，經授權使用）
 
@@ -250,7 +220,7 @@ Thapyay 知道，有許多流亡中的女性也正面臨到相似的挑戰。她
 
 無論是 Thapyay 所學習到的技能、全心投入的工作，還是一點一滴打造出來的韌性，全都是這段歷程的一部分──就如同許多流亡在邊境的女性，她也在努力前行，一步一腳印。
 
-> 原文出處：[泰緬邊境：Thapyay 的重生之路](https://zht.globalvoices.org/2026/04/14/37270/)｜授權：CC BY 3.0
+> 原文出處：[泰緬邊境：Thapyay 的重生之路](https://zht.globalvoices.org/2026/04/14/37270/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -294,7 +264,7 @@ Thapyay 知道，有許多流亡中的女性也正面臨到相似的挑戰。她
 
 對於一個飽受摧殘的國家來說，砲聲隆隆也不過是另一種聲響，讓我們見識到了：暴力原來還可以這般令人膽寒。
 
-> 原文出處：[委內瑞拉：陌生而令人恐懼的聲響](https://zht.globalvoices.org/2026/01/19/37259/)｜授權：CC BY 3.0
+> 原文出處：[委內瑞拉：陌生而令人恐懼的聲響](https://zht.globalvoices.org/2026/01/19/37259/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -302,9 +272,7 @@ Thapyay 知道，有許多流亡中的女性也正面臨到相似的挑戰。她
 
 *2025-08-04 15:39*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2025%2F07%2FDSCF6810.jpg&q=75" alt="Members of the Global Voices community at the GV summit in Kathmandu, Nepal in December 2024."></div>
-
-<p align="center"><em>Members of the Global Voices community at the GV summit in Kathmandu, Nepal in December 2024.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2025%2F07%2FDSCF6810.jpg&q=75" alt="Members of the Global Voices community at the GV summit in Kathmandu, Nepal in December 2024."></div><p align="center"><em>Members of the Global Voices community at the GV summit in Kathmandu, Nepal in December 2024.</em></p>
 
 全球之聲社群成員（攝於 2024 年十二月／尼泊爾加德滿都／全球之聲高峰會）（照片來自：Jer Clarke／經許可使用）
 
@@ -320,7 +288,7 @@ Thapyay 知道，有許多流亡中的女性也正面臨到相似的挑戰。她
 
 我們誠摯地希望，您會願意考慮 贊助我們 ；如果您出於任何原因無法以捐款的方式進行贊助，我們也還是希望您能撥出時間、瀏覽一下我們的網站，然後把它推薦給您的親朋好友──因為全球之聲不僅僅是一個新聞網站，更是一個廣大的社群，我們也希望您能成為其中的一員。接下來，我們將會透過社群媒體和大家分享更多關於全球之聲、關於本次募款活動的內容；請您協助轉發，好讓大家有機會認識我們、贊助我們。衷心感謝您的支持！
 
-> 原文出處：[請多多支持全球之聲的募款活動！](https://zht.globalvoices.org/2025/08/04/37161/)｜授權：CC BY 3.0
+> 原文出處：[請多多支持全球之聲的募款活動！](https://zht.globalvoices.org/2025/08/04/37161/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -398,7 +366,7 @@ JC：你對太極 拳的 初學者，有何建議？
 
 最後，返璞歸真，進入忘我的境界，就是練成了。
 
-> 原文出處：[別再誤會太極拳了：孫佩強大師揭祕「以柔克剛」的真正意涵](https://zht.globalvoices.org/2025/07/29/37175/)｜授權：CC BY 3.0
+> 原文出處：[別再誤會太極拳了：孫佩強大師揭祕「以柔克剛」的真正意涵](https://zht.globalvoices.org/2025/07/29/37175/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -446,7 +414,7 @@ SP： 賽德克族維基百科借鑑了排灣族的 排灣經典 ， 採用短�
 
 我們會對本次的活動進行錄影；有興趣對這個主題進行了解卻錯過報名的朋友們，都可以到 這裡 自由觀看。
 
-> 原文出處：[賽德克族語數位工作者藍若水／Sayun Pihaw──要探討如何打開視角、擴大理解](https://zht.globalvoices.org/2025/06/25/37110/)｜授權：CC BY 3.0
+> 原文出處：[賽德克族語數位工作者藍若水／Sayun Pihaw──要探討如何打開視角、擴大理解](https://zht.globalvoices.org/2025/06/25/37110/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -504,7 +472,7 @@ TK： 我認為現在老中青三代都非常樂於接觸 Line 、 抖音 或 FB
 
 我們會對本次的活動進行錄影；有興趣對這個主題進行了解卻錯過報名的朋友們，都可以到 這裡 自由觀看。
 
-> 原文出處：[泰雅族語數位工作者楊宬律／Tapas Katu──使用族語是很正常的事](https://zht.globalvoices.org/2025/06/23/37049/)｜授權：CC BY 3.0
+> 原文出處：[泰雅族語數位工作者楊宬律／Tapas Katu──使用族語是很正常的事](https://zht.globalvoices.org/2025/06/23/37049/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -550,7 +518,7 @@ PT： 我認為可以從「語言+興趣」的結合開始做起， 像是開設
 
 我們會對本次的活動進行錄影；有興趣對這個主題進行了解卻錯過報名的朋友們，都可以到 這裡 自由觀看。
 
-> 原文出處：[泰雅族語數位工作者呂仲安／Pasang Teru──小而持續的努力才會累積成改變](https://zht.globalvoices.org/2025/06/21/37063/)｜授權：CC BY 3.0
+> 原文出處：[泰雅族語數位工作者呂仲安／Pasang Teru──小而持續的努力才會累積成改變](https://zht.globalvoices.org/2025/06/21/37063/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -590,7 +558,7 @@ OC： 強化社群媒體上的族語曝光，應該是最容易可以提升年�
 
 我們會對本次的活動進行錄影；有興趣對這個主題進行了解卻錯過報名的朋友們，都可以到 這裡 自由觀看。
 
-> 原文出處：[阿美族語數位工作者 Omah Canglah──族語也可以很現代！](https://zht.globalvoices.org/2025/06/18/37031/)｜授權：CC BY 3.0
+> 原文出處：[阿美族語數位工作者 Omah Canglah──族語也可以很現代！](https://zht.globalvoices.org/2025/06/18/37031/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -630,7 +598,7 @@ OC： 強化社群媒體上的族語曝光，應該是最容易可以提升年�
 
 這是一場線上、線下同步進行的混合式聚會。你可以在報名時告訴我們，你是希望來到破曉咖啡現場參與或者透過網路線上參與──由於場地的限制，想要現場參與的大家還請盡早報名！我們同時也會對這場活動進行錄影，讓無法即時參與的大家也有機會一起來了解當天所談論的主題，或者在會後將影片分享給其他有興趣的朋友。
 
-> 原文出處：[歡迎參加「臺灣原住民語言的數位推動」](https://zht.globalvoices.org/2025/05/13/36998/)｜授權：CC BY 3.0
+> 原文出處：[歡迎參加「臺灣原住民語言的數位推動」](https://zht.globalvoices.org/2025/05/13/36998/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -672,7 +640,7 @@ OC： 強化社群媒體上的族語曝光，應該是最容易可以提升年�
 
 很好的內文，但我在思考的是…以這種情況來看，在未來將會越來越可怕，因為從眾效應使得社會上的惡狼數量增長，甚至導致善狼受到惡狼群的霸凌，最後，善狼也變成惡狼。霸凌的習氣猶如病毒般擴散。
 
-> 原文出處：[防微杜漸談霸凌](https://zht.globalvoices.org/2025/04/19/36960/)｜授權：CC BY 3.0
+> 原文出處：[防微杜漸談霸凌](https://zht.globalvoices.org/2025/04/19/36960/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -724,7 +692,7 @@ OC： 強化社群媒體上的族語曝光，應該是最容易可以提升年�
 
 無論你對什麼有興趣，都能從這些加勒比播客中找到有趣的觀點。不妨試聽看看 —— 抑或者，開始自己的播客生涯！
 
-> 原文出處：[值得在國際播客日上收聽的加勒比播客](https://zht.globalvoices.org/2025/03/30/36827/)｜授權：CC BY 3.0
+> 原文出處：[值得在國際播客日上收聽的加勒比播客](https://zht.globalvoices.org/2025/03/30/36827/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -768,7 +736,7 @@ ANC總部。影像來源： Babak Fakhamzadeh. 授權條款：需標示原作者
 
 煤氣燈效應不只在政治圈中廣為使用，從南非、美國到巴西可見其蹤，也很可能妨礙重要的公共政策制定。政治人物透過扭曲輿論和不參與政策辯論等手段，一般大眾並沒辦法真正讓他們負責。人身攻擊、誤導資訊、錯誤資訊、操縱數據、誇大成就及自我吹捧都會 破壞 民眾為質疑掌權者決策所做的努力。正因如此， 重要的公共政策 經常不是被忽視，就是在國會中沒有經過嚴謹立法就倉促通過。
 
-> 原文出處：[政治煤氣燈效應如何敗壞公共政策？剖析南非、巴西和美國先例](https://zht.globalvoices.org/2025/01/11/35729/)｜授權：CC BY 3.0
+> 原文出處：[政治煤氣燈效應如何敗壞公共政策？剖析南非、巴西和美國先例](https://zht.globalvoices.org/2025/01/11/35729/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -820,7 +788,7 @@ To further enhance the regulation of the application of drones, the Transport an
 
 在中國，無人機已廣泛應用於娛樂及物流配送等領域。
 
-> 原文出處：[天眼巡航：港警欲使用AI無人機巡邏隊](https://zht.globalvoices.org/2024/12/22/36780/)｜授權：CC BY 3.0
+> 原文出處：[天眼巡航：港警欲使用AI無人機巡邏隊](https://zht.globalvoices.org/2024/12/22/36780/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -862,7 +830,7 @@ Elena 說：「我從 2005 年開始就一直嘗試給自己申請〔身分〕�
 
 由白羅斯反對派領袖 季哈諾夫斯卡婭 所組建的聯合過渡內閣已經承諾，將史無前例地著手發行「新白羅斯」護照。但在那之前，被迫滯留海外、卻在一夕之間發現自己失去了國籍的白羅斯人，只會越來越多。
 
-> 原文出處：[來自前蘇聯，一群沒有國家的人](https://zht.globalvoices.org/2024/11/21/36727/)｜授權：CC BY 3.0
+> 原文出處：[來自前蘇聯，一群沒有國家的人](https://zht.globalvoices.org/2024/11/21/36727/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -940,7 +908,7 @@ Tiktok 上的埃及用戶 @100._._6 也經常發布影片，一邊讚揚埃及�
 
 隨著網路不實訊息和國際現實衝突之間的距離越來越小，非洲之角為這場數位戰爭可能付出的代價，只會有增無減。
 
-> 原文出處：[非洲之角：社群媒體激化區域情勢](https://zht.globalvoices.org/2024/10/12/36637/)｜授權：CC BY 3.0
+> 原文出處：[非洲之角：社群媒體激化區域情勢](https://zht.globalvoices.org/2024/10/12/36637/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1000,7 +968,7 @@ RK： 《巡冬沒有假期 》首次在尼泊爾上映，是在 2023 年的尼�
 
 RK： 雖然在尼泊爾，以鄉村為題材的電影是不少，但這個國家還有許多你在一般的媒體和電影裡面看不到的地方。你在大部分電影裡面所看到的「鄉村」，描繪的不是加德滿都的鄰近地區，就是熱門的旅遊景點；但在尼泊爾，其實還有很多連政府、媒體、電影工作者都鮮少踏足的偏遠地區。到頭來，尼泊爾電影中所呈現出來的「鄉村」，多半都侷限在了一種關於「鄉村」的刻板印象裡；〔多數人〕只是不斷複製前人的套路，根本沒有好好去探索這片土地，好好去認識它的豐富多變以及細緻風貌。
 
-> 原文出處：[尼泊爾：服務小眾的紀錄片工作者──Rajan Kathet 專訪](https://zht.globalvoices.org/2024/10/07/36602/)｜授權：CC BY 3.0
+> 原文出處：[尼泊爾：服務小眾的紀錄片工作者──Rajan Kathet 專訪](https://zht.globalvoices.org/2024/10/07/36602/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1048,7 +1016,7 @@ RK： 雖然在尼泊爾，以鄉村為題材的電影是不少，但這個國�
 
 當我們探討（烏茲別克的）中資紡織工廠或棉花產業時，我們需要明白任何倡議工作都沒有辦法進行。當我們進行抵制烏茲別克棉花的運動時，西方公司紛紛響應，但中國公司豪不在意。他們繼續購買烏茲別克棉花，並且對人權侵犯或環境正義毫不關心。如果西方公司來到烏茲別克會好得多，因為他們在勞動和環境方面遵循非常嚴格的規定。我們在中國公司身上看不到這種情況。
 
-> 原文出處：[抵制新疆棉花，對中亞的環境和勞工權利影響有多大？](https://zht.globalvoices.org/2024/10/03/36657/)｜授權：CC BY 3.0
+> 原文出處：[抵制新疆棉花，對中亞的環境和勞工權利影響有多大？](https://zht.globalvoices.org/2024/10/03/36657/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1094,7 +1062,7 @@ RK： 雖然在尼泊爾，以鄉村為題材的電影是不少，但這個國�
 
 PNME 的研究顯示，電動車購買仍然集中在巴西東南部，該地區占2023年電動車總銷量的一半。相比之下，北部地區的銷量卻低於3%。 數據顯示 ，購買電動車較多的州大多是經濟較富裕的州，這凸顯了需要制定全國性政策，以確保所有人能平等獲得電動車。由於電動車的生產成本比燃油車高出10%至30%，這可能導致電動車僅對巴西的上層社會經濟階層可及。
 
-> 原文出處：[巴西電動車蓬勃發展背後的中國影響力](https://zht.globalvoices.org/2024/09/30/36630/)｜授權：CC BY 3.0
+> 原文出處：[巴西電動車蓬勃發展背後的中國影響力](https://zht.globalvoices.org/2024/09/30/36630/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1160,7 +1128,7 @@ Timber processing enterprises shall establish ledgers for the entry and exit of 
 
 然而，這項規定尚未明確涵蓋進口木材，也不要求企業對其木材採購進行盡職調查。中國自然資源部已經將 修改這項規定 列入其修法議程，何時實施，仍未可知。
 
-> 原文出處：[非洲米翁波林地遭破壞，中國是否需要負責？](https://zht.globalvoices.org/2024/07/11/36480/)｜授權：CC BY 3.0
+> 原文出處：[非洲米翁波林地遭破壞，中國是否需要負責？](https://zht.globalvoices.org/2024/07/11/36480/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1238,7 +1206,7 @@ Las empresas estadounidenses en Ecuador siempre han tenido declaraciones con int
 
 「他們已經延遲拆除（油田）的建設了，」希門尼斯說。
 
-> 原文出處：[歷史性公投之後，厄瓜多真的會停止在亞馬遜地區開採油田嗎？](https://zht.globalvoices.org/2024/07/11/36466/)｜授權：CC BY 3.0
+> 原文出處：[歷史性公投之後，厄瓜多真的會停止在亞馬遜地區開採油田嗎？](https://zht.globalvoices.org/2024/07/11/36466/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1300,7 +1268,7 @@ Las empresas estadounidenses en Ecuador siempre han tenido declaraciones con int
 
 用天然氣替代煤炭是中國實現氣候承諾的途徑之一，但改道從土庫曼去進口天然氣，這對改善全球氣候到底有何好處，值得懷疑。
 
-> 原文出處：[中國增加土庫曼天然氣進口，綠色轉型與甲烷洩露矛盾突顯](https://zht.globalvoices.org/2024/07/11/36497/)｜授權：CC BY 3.0
+> 原文出處：[中國增加土庫曼天然氣進口，綠色轉型與甲烷洩露矛盾突顯](https://zht.globalvoices.org/2024/07/11/36497/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1344,7 +1312,7 @@ The government aims to decarbonize the Amazon, to replace the diesel-based gener
 
 何繼江認為，最佳路徑是全球化的分工協作，各國發展不同的產業，作為中國在太陽能核心產業優勢的補充。他說，如果巴西參與上游產業將需要多年時間和大量資本投資，這將不可避免地延遲綠色能源轉型並增加其成本。
 
-> 原文出處：[對中國太陽能板重新徵稅，巴西希望發展本土產業](https://zht.globalvoices.org/2024/07/11/36459/)｜授權：CC BY 3.0
+> 原文出處：[對中國太陽能板重新徵稅，巴西希望發展本土產業](https://zht.globalvoices.org/2024/07/11/36459/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1374,7 +1342,7 @@ The government aims to decarbonize the Amazon, to replace the diesel-based gener
 
 「我們在政府大樓前抗議的目的，是為了吸引在這棟建築物裡的監察員還有家庭事務婦幼委員會的關注，他們有直接的責任打擊國家內的這些問題。」
 
-> 原文出處：[一宗謀殺案後，亞塞拜然女性聚集巴庫抗議](https://zht.globalvoices.org/2024/06/02/35028/)｜授權：CC BY 3.0
+> 原文出處：[一宗謀殺案後，亞塞拜然女性聚集巴庫抗議](https://zht.globalvoices.org/2024/06/02/35028/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1488,7 +1456,7 @@ Ao decretar emergência climática, você pode ter ações que sejam continuadas
 
 泡在水中的阿列格雷港。 照片 來源：Ricardo Stuckert/Presidency of the Republic，經許可使用。
 
-> 原文出處：[巴西南部暴雨致災](https://zht.globalvoices.org/2024/05/15/36441/)｜授權：CC BY 3.0
+> 原文出處：[巴西南部暴雨致災](https://zht.globalvoices.org/2024/05/15/36441/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1556,7 +1524,7 @@ Fesenko 認為，戰爭期間，對於〔個人〕權利和自由的限縮，都
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoicesonline.org%2Fwp-content%2Fuploads%2F2013%2F04%2Ftr.png&q=75)
 
-> 原文出處：[烏克蘭：房間裡的大象──役齡男性逃避動員](https://zht.globalvoices.org/2024/04/30/36424/)｜授權：CC BY 3.0
+> 原文出處：[烏克蘭：房間裡的大象──役齡男性逃避動員](https://zht.globalvoices.org/2024/04/30/36424/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1666,7 +1634,7 @@ DRC： 牙買加的農業活動是由化學公司負責的。幾乎每個星期�
 
 有機農業的實踐和世界蜜蜂日所要傳遞的訊息是一致的。不止是蜜蜂，所有授粉媒介都需要一個良好的農業環境，使牠們能夠在大自然中發揮其作用，為長期的永續發展做出貢獻。
 
-> 原文出處：[世界蜜蜂日：牙買加農民讚毛茸茸小夥伴授粉有功](https://zht.globalvoices.org/2024/04/27/35811/)｜授權：CC BY 3.0
+> 原文出處：[世界蜜蜂日：牙買加農民讚毛茸茸小夥伴授粉有功](https://zht.globalvoices.org/2024/04/27/35811/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1676,9 +1644,7 @@ DRC： 牙買加的農業活動是由化學公司負責的。幾乎每個星期�
 
 全球之聲東南亞編輯 Mong Palatino 談東南亞言論自由的現況、挑戰與前景
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F03%2FMyanmarFlashMob.jpg&q=75" alt="Myanmar Flash Mob"></div>
-
-<p align="center"><em>Myanmar Flash Mob</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F03%2FMyanmarFlashMob.jpg&q=75" alt="Myanmar Flash Mob"></div><p align="center"><em>Myanmar Flash Mob</em></p>
 
 不滿軍政府統治的年輕人發起快閃抗議（照片來自 Yangon Revolution Force ，經許可使用）
 
@@ -1696,9 +1662,7 @@ DRC： 牙買加的農業活動是由化學公司負責的。幾乎每個星期�
 
 在泰國，青年學生也發起了民主運動，決心不讓軍方繼續干政。回顧 2023 年在野陣營所取得的 勝利 ，在很大程度上要歸功於年輕人願意挺身而出，持續呼籲政府恢復公開選舉、重回民主法治；他們不但透過網路組織街頭抗議，也透過網路來放大要求改革的聲量。泰國政府仗著有軍方撐腰，打壓起批評的聲音是 毫不手軟 ，但由年輕人所主導的反抗運動也並未因此停歇。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F03%2FCambdia2.jpg&q=75" alt="Mong Palatino"></div>
-
-<p align="center"><em>Mong Palatino</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F03%2FCambdia2.jpg&q=75" alt="Mong Palatino"></div><p align="center"><em>Mong Palatino</em></p>
 
 2022 年二月，作者在一場於柬埔寨所舉行的和平會議中發表演說（照片來自 Karlos Manlupig，經許可使用）
 
@@ -1714,7 +1678,7 @@ DRC： 牙買加的農業活動是由化學公司負責的。幾乎每個星期�
 
 本文來自全球之聲倡議計畫 Advox ，以捍衛言論自由與對抗網路審查為宗旨。 所有文章
 
-> 原文出處：[東南亞十年回顧──數位威權與公民運動](https://zht.globalvoices.org/2024/04/14/36801/)｜授權：CC BY 3.0
+> 原文出處：[東南亞十年回顧──數位威權與公民運動](https://zht.globalvoices.org/2024/04/14/36801/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1780,7 +1744,7 @@ GV: 請問您 如何看待台灣政府處理香港事務。
 
 本來台灣對香港 事務 就有一套方法，但 目前 身分處理是一個問題，目前尚無制度化的管道 。不過 我不認為 現在的台灣 政府沒有意願去做， 只是台灣 政府必須考慮 若 給予香港人政治庇護是否 會在 與中國迴旋的有限空間中再增添變數。
 
-> 原文出處：[苗博雅訪問：太陽花世代從政者如何看待台灣「第三勢力」的發展](https://zht.globalvoices.org/2024/03/28/36384/)｜授權：CC BY 3.0
+> 原文出處：[苗博雅訪問：太陽花世代從政者如何看待台灣「第三勢力」的發展](https://zht.globalvoices.org/2024/03/28/36384/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1790,9 +1754,7 @@ GV: 請問您 如何看待台灣政府處理香港事務。
 
 跨領域藝術家 Firi Rahman 的作品，目前正在可倫坡的藝廊進行展出；Firi 希望透過這些作品，讓大家看見奴隸島居民在仕紳化的威脅面前，所經歷到的各種掙扎。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F01%2FDSC01080.jpg&q=75" alt="Photo of an art installation of Firi Rahman. Courtesy of Saskia Fernando Gallery via Groundviews. Used with permission."></div>
-
-<p align="center"><em>Photo of an art installation of Firi Rahman. Courtesy of Saskia Fernando Gallery via Groundviews. Used with permission.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F01%2FDSC01080.jpg&q=75" alt="Photo of an art installation of Firi Rahman. Courtesy of Saskia Fernando Gallery via Groundviews. Used with permission."></div><p align="center"><em>Photo of an art installation of Firi Rahman. Courtesy of Saskia Fernando Gallery via Groundviews. Used with permission.</em></p>
 
 Firi Rahman 的裝置藝術（照片來自 Groundviews ，由 Saskia Fernando 藝廊 提供／經授權使用）
 
@@ -1802,9 +1764,7 @@ Firi Rahman 生於可倫坡（斯里蘭卡首都），是位跨領域的藝術�
 
 Firi 的作品現今正於可倫坡的 Saskia Fernando 藝廊 進行展出，展覽名稱為《 如葉飄零 》。他在這一系列的作品之中，刻意選用了灰色調來呈現原本斑斕多彩的鸚鵡──這些鸚鵡有的困居籠中，有的卻成群結隊自由飛翔；有些木籠之中不見了鸚鵡，有些鸚鵡則丟失了翅膀或雙腳。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F01%2FDSC01165-copy-2.jpeg&q=75" alt="Photo of an installation of Firi Rahman. Courtesy of Saskia Fernando Gallery via Groundviews. Used with permission."></div>
-
-<p align="center"><em>Photo of an installation of Firi Rahman. Courtesy of Saskia Fernando Gallery via Groundviews. Used with permission.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F01%2FDSC01165-copy-2.jpeg&q=75" alt="Photo of an installation of Firi Rahman. Courtesy of Saskia Fernando Gallery via Groundviews. Used with permission."></div><p align="center"><em>Photo of an installation of Firi Rahman. Courtesy of Saskia Fernando Gallery via Groundviews. Used with permission.</em></p>
 
 Firi Rahman 的作品（圖片來自 Groundviews ，由 Saskia Fernando 藝廊提供／經授權使用）
 
@@ -1844,7 +1804,7 @@ Firi Rahman：我現在還住在奴隸島。這個專案已經停了一陣子，
 
 〔編按：奴隸島已經更名為 Kompagngna Veediya ，是當地新興的 商業區 〕
 
-> 原文出處：[在斯里蘭卡，探索遷徙、歸屬與家的意義](https://zht.globalvoices.org/2024/02/24/36349/)｜授權：CC BY 3.0
+> 原文出處：[在斯里蘭卡，探索遷徙、歸屬與家的意義](https://zht.globalvoices.org/2024/02/24/36349/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1854,9 +1814,7 @@ Firi Rahman：我現在還住在奴隸島。這個專案已經停了一陣子，
 
 你知道在美國廣受歡迎的墨西哥經典小吃「醃豬肉塔可餅」，其實和中東頗有淵源嗎？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoicesonline.org%2Fwp-content%2Fuploads%2F2015%2F05%2F5682149811_68db0db2dc_o.jpg&q=75" alt="Tacos al pastor from Carmela&#x27;s Mexican Restaurant in Beaumont, Texas. Credit: Randy Edwards/CC BY-NC-ND 2.0"></div>
-
-<p align="center"><em>Tacos al pastor from Carmela&#x27;s Mexican Restaurant in Beaumont, Texas. Credit: Randy Edwards/CC BY-NC-ND 2.0</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoicesonline.org%2Fwp-content%2Fuploads%2F2015%2F05%2F5682149811_68db0db2dc_o.jpg&q=75" alt="Tacos al pastor from Carmela&#x27;s Mexican Restaurant in Beaumont, Texas. Credit: Randy Edwards/CC BY-NC-ND 2.0"></div><p align="center"><em>Tacos al pastor from Carmela&#x27;s Mexican Restaurant in Beaumont, Texas. Credit: Randy Edwards/CC BY-NC-ND 2.0</em></p>
 
 德州 Carmela 墨西哥餐廳的醃豬肉塔可餅（圖片來自：Randy Edwards／CC BY-NC-ND 2.0）
 
@@ -1870,9 +1828,7 @@ Firi Rahman：我現在還住在奴隸島。這個專案已經停了一陣子，
 
 「沙威瑪是個非常、非常有趣的東西。」在這個名喚 Al Waary 的路邊小攤上，巴勒斯坦的人類學家 Ali Qleibo 這樣告訴我們。而說到「沙威瑪」這個詞呢，它原本是來自於土耳其語的 çevirme ，意思就是「轉動」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoicesonline.org%2Fwp-content%2Fuploads%2F2015%2F05%2F11.jpg&q=75" alt="Ali Qleibo, a Palestinian anthropologist, in front of Al Waary shawarma stand in Jerusalem. Credit: Daniel Estrin. Published with PRI&#x27;s permission"></div>
-
-<p align="center"><em>Ali Qleibo, a Palestinian anthropologist, in front of Al Waary shawarma stand in Jerusalem. Credit: Daniel Estrin. Published with PRI&#x27;s permission</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoicesonline.org%2Fwp-content%2Fuploads%2F2015%2F05%2F11.jpg&q=75" alt="Ali Qleibo, a Palestinian anthropologist, in front of Al Waary shawarma stand in Jerusalem. Credit: Daniel Estrin. Published with PRI&#x27;s permission"></div><p align="center"><em>Ali Qleibo, a Palestinian anthropologist, in front of Al Waary shawarma stand in Jerusalem. Credit: Daniel Estrin. Published with PRI&#x27;s permission</em></p>
 
 巴勒斯坦人類學家 Ali Qleibo（攝於耶路撒冷的 Al Waary 沙威瑪小攤）（照片來自：Daniel Estrin／經 PRI 授權使用）
 
@@ -1886,9 +1842,7 @@ Firi Rahman：我現在還住在奴隸島。這個專案已經停了一陣子，
 
 人口外移之所以會發生，不外乎是出於幾個原因：工作機會、躲避徵召以及 宗派 暴力；而中東移民來到〔墨西哥〕，也帶來了他們的食物。《 塔可星球 》一書的作者──歷史學家 Jeffrey Pilcher──告訴我們：「早在三〇年代，就已經有供應沙威瑪的餐廳了。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoicesonline.org%2Fwp-content%2Fuploads%2F2015%2F05%2FCROPshawarma.jpg&q=75" alt="A shawarma sandwich in Jerusalem. Swap in pork for lamb, and a tortilla for a pita, and you&#x27;ve got the Mexican classic, Taco al Pastor. Credit: Daniel Estrin. Published with PRI&#x27;s permission"></div>
-
-<p align="center"><em>A shawarma sandwich in Jerusalem. Swap in pork for lamb, and a tortilla for a pita, and you&#x27;ve got the Mexican classic, Taco al Pastor. Credit: Daniel Estrin. Published with PRI&#x27;s permission</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoicesonline.org%2Fwp-content%2Fuploads%2F2015%2F05%2FCROPshawarma.jpg&q=75" alt="A shawarma sandwich in Jerusalem. Swap in pork for lamb, and a tortilla for a pita, and you&#x27;ve got the Mexican classic, Taco al Pastor. Credit: Daniel Estrin. Published with PRI&#x27;s permission"></div><p align="center"><em>A shawarma sandwich in Jerusalem. Swap in pork for lamb, and a tortilla for a pita, and you&#x27;ve got the Mexican classic, Taco al Pastor. Credit: Daniel Estrin. Published with PRI&#x27;s permission</em></p>
 
 這是耶路撒冷的沙威瑪三明治──只消將羊肉換成豬肉、將皮塔餅換成玉米餅，就成了墨西哥經典美食──醃豬肉塔可餅（圖片來自：Daniel Estrin／經 PRI 授權使用）
 
@@ -1904,7 +1858,7 @@ Firi Rahman：我現在還住在奴隸島。這個專案已經停了一陣子，
 
 但話說回來，無論裡頭包的是羊肉還是豬肉，外面用的是玉米餅或皮塔餅，你又是在耶路撒冷或波特蘭遇上這道美食，它的基本要素是不會變的：脂肪和火、一把香料、一頓快餐，還有──傳統的味道。
 
-> 原文出處：[喜歡塔可餅？那就感謝鄂圖曼帝國吧！](https://zht.globalvoices.org/2024/02/14/29803/)｜授權：CC BY 3.0
+> 原文出處：[喜歡塔可餅？那就感謝鄂圖曼帝國吧！](https://zht.globalvoices.org/2024/02/14/29803/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1972,7 +1926,7 @@ The location and nature of the response cannot be determined because it is linke
 
 戰場上，牽一髮而動全身；下一步的發展，誰也無法預料。但顯然真主黨目前並沒有全力投入戰爭的打算──除非以色列採取了更進一步的侵略行動。
 
-> 原文出處：[黎巴嫩：戰爭在即？](https://zht.globalvoices.org/2024/01/31/36339/)｜授權：CC BY 3.0
+> 原文出處：[黎巴嫩：戰爭在即？](https://zht.globalvoices.org/2024/01/31/36339/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2054,7 +2008,7 @@ Ignacio/Ñasio was convinced that the language of his parents and grandparents w
 
 Ignacio 相信，無論是現在的人們或將來的世代，都應該要好好珍惜上一輩所留下來的語言，盡情地去使用它、去滋養它。對於他來說，Bésɨro 並不是什麼來自過去的有趣遺跡，而是他的日常生活裡不可或缺、理所當然的存在。無論是為人父、為人子，從事研究教學、翻譯寫作或者公開演講，他始終是這樣相信著；而他的信念也感染了他的親人、朋友、鄰居和同事，讓他們同樣相信：Bésɨro 是大家共有的〔文化〕資產，應該被滋養、被珍惜，而不是一股正在衰微、 急待悼念的力量。和他相處過的人，絕對不會忘記他所帶給他們的影響；相信就連那些和他素昧平生的人們──無論老幼──也都能持續透過 Ignacio 經年累月所留下的工作成果和各種書籍、音檔得到啟發，從而有同樣的信心〔去擁抱自己的語言〕。
 
-> 原文出處：[Ignacio Tomichá Chuvé 的永恆遺產：Besɨro 語的網路復振](https://zht.globalvoices.org/2023/10/24/35976/)｜授權：CC BY 3.0
+> 原文出處：[Ignacio Tomichá Chuvé 的永恆遺產：Besɨro 語的網路復振](https://zht.globalvoices.org/2023/10/24/35976/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2098,7 +2052,7 @@ Our favorite fossils for #FossilFriday ! The Fighting #dinosaurs , protoceratops
 
 對於相關追討行動最為積極的，要算是蒙古的古生物學家 Bolortsetseg Minjin 了──Minjin 是 蒙古恐龍研究中心 的負責人；而她成立這個研究中心，便是 為了 保護當地的恐龍化石，也希望能為培育蒙古未來的古生物學家盡一份力量。多虧有 Minjin 這樣的人，如今的蒙古才能夠以擁有恐龍化石這樣的文化遺產為傲；而對於古生物學的推廣，也讓這份文化遺產成了蒙古國家認同的一部分。蒙古當局已經 宣布 ，2023、2024 將是他們的「觀光旅遊年」，也對恐龍化石所能帶來的觀光效益寄予厚望；而蒙古的恐龍，或許確能讓他們美夢成真。
 
-> 原文出處：[蒙古：恐龍能否提振觀光？](https://zht.globalvoices.org/2023/08/28/36241/)｜授權：CC BY 3.0
+> 原文出處：[蒙古：恐龍能否提振觀光？](https://zht.globalvoices.org/2023/08/28/36241/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2108,9 +2062,7 @@ Our favorite fossils for #FossilFriday ! The Fighting #dinosaurs , protoceratops
 
 在 2022 年初，我們曾經試圖向那些俄羅斯的主戰派說明我們的立場，但我們的努力卻終告失敗；事到如今，「說俄語」帶給我們的不過是傷痛而已──那種全然不被理解、被狠狠否定的傷痛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F06%2FScreenshot-2023-06-06-104417-e1686041733888.png&q=75" alt="Palianytsia"></div>
-
-<p align="center"><em>Palianytsia</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F06%2FScreenshot-2023-06-06-104417-e1686041733888.png&q=75" alt="Palianytsia"></div><p align="center"><em>Palianytsia</em></p>
 
 在 2022 年初，親克里姆林宮的國家電視台主播 Olga Skabeyeva 曾經試圖為俄國觀眾解釋在烏克蘭人之間流行的一種網路新梗：讓來自俄羅斯的俄語使用者試著讀出烏克蘭語的 palianytsia 這個字──它是一種烏克蘭的傳統麵包，也是一個俄語使用者不容易唸對的字。Skabeyeva 自己也挑戰了一下，卻因為發音不行、翻譯也不對而以失敗告終，還招來了一波相關迷因。（ YouTube 截圖）
 
@@ -2136,9 +2088,7 @@ Our favorite fossils for #FossilFriday ! The Fighting #dinosaurs , protoceratops
 
 從 蒙古人佔領基輔 （1240）到 烏克蘭獨立 （1991），烏克蘭文化在幾個世紀的動盪之中（逐漸成形卻）從來不是哪個國家的專屬；一直到 1945 年、 二戰結束以前 ，這片土地都長期是處在一種四分五裂的狀態底下──而神奇的是，這片土地上的人們卻不曾停止相互交流。沙俄時期，當局對於烏克蘭語的重重打壓，導致印刷業者紛紛出走，轉往（對於多元文化相對寬容的） 哈布斯堡 領地；經歷過波蘭〔第二共和〕的 強力殖民 （ 1921-1939 ），烏西的知識分子對於 烏克蘭蘇維埃早期 所推行的文化（復興）運動也特別積極──只不過，這批知識分子並未得善終；他們多數都在三〇年代、於史達林所主導的〔 大清洗 〕之中，（因 政策逆轉 ）或自殺、或被殺；這就是（烏克蘭歷史上）所謂「 被處決的文藝復興 」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F06%2F2018-07-31-12.08.11-scaled-e1686048029161.jpg&q=75" alt="Zbruch"></div>
-
-<p align="center"><em>Zbruch</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F06%2F2018-07-31-12.08.11-scaled-e1686048029161.jpg&q=75" alt="Zbruch"></div><p align="center"><em>Zbruch</em></p>
 
 這條 茲布魯奇河 的兩側，分別坐落著烏克蘭的 帖爾諾匹爾 和 赫梅利尼茨基 兩州；但在 18 世紀晚期一直到 1939 年之間，它也曾是哈布斯堡與沙俄、以及後來的波蘭共和國與蘇聯之間的國界。從地圖上看來，這條分界線確實還頗有點戲劇性：至今在河的兩岸，仍有不少同名的村鎮──像這張照片，便是從赫梅利尼茨基一個名為 Husiatyn 的村莊所拍攝的；而照片中的，即是位於帖爾諾匹爾的同名城鎮。（攝影：Yulia Abibok／合理使用）
 
@@ -2150,7 +2100,7 @@ Our favorite fossils for #FossilFriday ! The Fighting #dinosaurs , protoceratops
 
 而烏克蘭語也終於在 2022 這年受到烏克蘭人的認同，被看作是門「豐富、靈活而迷人的語言」。這門長久以來備受壓抑的語言，總算在它的發源地找到了歸宿。
 
-> 原文出處：[我在烏克蘭，唾棄自己的母語](https://zht.globalvoices.org/2023/07/07/35925/)｜授權：CC BY 3.0
+> 原文出處：[我在烏克蘭，唾棄自己的母語](https://zht.globalvoices.org/2023/07/07/35925/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2212,7 +2162,7 @@ Ingelse 進一步指出：「仇外和歧視言論的存在，都是可以預見
 
 歐盟目前正就一項 AI 法案進行商議，希望能對上述情形加以規範；就在六月中旬， 歐洲議會 已將該項草案送交 歐盟理事會 進行進一步討論。截至目前為止，該法案的要點之一，便是 禁止〔利用 AI 技術來進行〕「社會評分」 ，以期避免由此衍生的差別待遇。
 
-> 原文出處：[《Undertones》想要津貼？那就學好荷文、當個男人](https://zht.globalvoices.org/2023/07/05/36329/)｜授權：CC BY 3.0
+> 原文出處：[《Undertones》想要津貼？那就學好荷文、當個男人](https://zht.globalvoices.org/2023/07/05/36329/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2292,7 +2242,7 @@ RNA: Besides the [Russian] racist Islamophobic government, which staged the geno
 
 RNA： 除了談論歧視又恐伊的俄羅斯政府是如何在九〇年代屠戮車臣人民、又是如何在千禧年前後假「全球反恐」之名大舉清算高加索的知識分子，這樣的話題只有在討論反恐行動的時候才會有人提起。再沒有人比俄羅斯官員、還有俄羅斯的自由派對於美國懷有更深的伊底帕斯情結了；連「為什麼〔美國〕可以轟炸伊拉克，就我們不行」這樣的話，他們也說得出口。
 
-> 原文出處：[「中亞文學仍是俄語的天下」──維吾爾作家 Ramil Niyazov-Adyldzhyan 專訪](https://zht.globalvoices.org/2023/07/04/35882/)｜授權：CC BY 3.0
+> 原文出處：[「中亞文學仍是俄語的天下」──維吾爾作家 Ramil Niyazov-Adyldzhyan 專訪](https://zht.globalvoices.org/2023/07/04/35882/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2344,7 +2294,7 @@ MKF ： 提升語言和文化的能見度，應該 可以算是鼓勵年輕人�
 
 〔此外〕 沉浸式課程 也能幫助 年輕人在自然的環境中學習 、使用 Gurene 語；這些沉浸式課程可以安排在不上課的日子，也可以當成是一種課後活動。
 
-> 原文出處：[迦納：推廣本土語言之路，絕不讓任何人掉隊](https://zht.globalvoices.org/2023/06/30/35864/)｜授權：CC BY 3.0
+> 原文出處：[迦納：推廣本土語言之路，絕不讓任何人掉隊](https://zht.globalvoices.org/2023/06/30/35864/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2444,7 +2394,7 @@ I have the impression a lot is required from African literature, which, by the w
 
 我自己是覺得，大家對非洲文學的要求還挺多，但別忘了，它可是連一百歲都還不到呢！也許我們應該靜靜地任它發展，過個三百年再回來看看。我認為，一旦我們能夠多多把注意力放在這些文學作品本身，我們對非洲及非洲文學的觀感，都將會大不相同。
 
-> 原文出處：[流動的文學風景：Fiston Mwanza Mujila 談文化認同與離散文學](https://zht.globalvoices.org/2023/04/28/34482/)｜授權：CC BY 3.0
+> 原文出處：[流動的文學風景：Fiston Mwanza Mujila 談文化認同與離散文學](https://zht.globalvoices.org/2023/04/28/34482/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2468,9 +2418,7 @@ I have the impression a lot is required from African literature, which, by the w
 
 而事實上，就像〔長途〕巴士需要停下來加油，途經 Mugling 的 旅客 也多半會在當地來點達八，先填飽肚子、再重新上路。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F04%2FDV2.jpg&q=75" alt="Photo by Jana Ašenbrennerová via Nepali Times. Used with permission."></div>
-
-<p align="center"><em>Photo by Jana Ašenbrennerová via Nepali Times. Used with permission.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F04%2FDV2.jpg&q=75" alt="Photo by Jana Ašenbrennerová via Nepali Times. Used with permission."></div><p align="center"><em>Photo by Jana Ašenbrennerová via Nepali Times. Used with permission.</em></p>
 
 攝影：Jana Ašenbrennerová／ 尼泊爾時報 ／經許可使用
 
@@ -2500,9 +2448,7 @@ Eikeland 現在回到挪威，當起了老師。但他在世界彼端的尼泊�
 
 教他烹調達八的是 Subhadra Bhusal；而 Subhadra 對於這個挪威學生，也可說是傾囊相授。 她先是帶著 Eikeland 來到 Tansen 鎮上的市集，就為了要買上好的石缽和研杵來磨細香料；對於哪道菜該搭配什麼佐料、該以什麼樣的順序來烹調各種食材，Subhadra 也都有她的堅持。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F04%2Fdv5.jpg&q=75" alt="Image by Kunda Dixit via Nepali Times. Used with permission."></div>
-
-<p align="center"><em>Image by Kunda Dixit via Nepali Times. Used with permission.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F04%2Fdv5.jpg&q=75" alt="Image by Kunda Dixit via Nepali Times. Used with permission."></div><p align="center"><em>Image by Kunda Dixit via Nepali Times. Used with permission.</em></p>
 
 攝影：Kunda Dixit／ 尼泊爾時報 ／經許可使用
 
@@ -2516,7 +2462,7 @@ Subhadra 還教導他，在進行餐前禱告的時候，要為神明獻上米�
 
 譯者：Anna Hsieh, Enya Wang, Riley Hung, Yi-Shr Hung
 
-> 原文出處：[尼泊爾：米飯、扁豆有益健康](https://zht.globalvoices.org/2023/04/28/36102/)｜授權：CC BY 3.0
+> 原文出處：[尼泊爾：米飯、扁豆有益健康](https://zht.globalvoices.org/2023/04/28/36102/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2556,7 +2502,7 @@ Omer Faruk 叔叔曾經在卡赫拉曼馬拉什這裡擔任過宗教領袖。我
 
 譯者：Frances Yang / Sylvia Liu / Jennifer Chiang / Belinda Kao
 
-> 原文出處：[土耳其震災：伊斯蘭宗教領袖以童謠撫慰人心](https://zht.globalvoices.org/2023/03/14/36064/)｜授權：CC BY 3.0
+> 原文出處：[土耳其震災：伊斯蘭宗教領袖以童謠撫慰人心](https://zht.globalvoices.org/2023/03/14/36064/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2622,7 +2568,7 @@ This guided tours remind us that we must be patient and should not become indiff
 
 油麻地有兩萬居民，他們最終都將以不同的方式死去；而我們相信，他們死後的靈魂，都將成為這個城市的一部分，繼續徘徊在大街小巷，時時提醒著人們「存在」的意義。我們希望藉著這樣的導覽，為這些幽魂提供一個舞台，讓他們能夠好好地說出自己的故事。
 
-> 原文出處：[香港故事：亡者之聲](https://zht.globalvoices.org/2023/01/05/28873/)｜授權：CC BY 3.0
+> 原文出處：[香港故事：亡者之聲](https://zht.globalvoices.org/2023/01/05/28873/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2632,9 +2578,7 @@ This guided tours remind us that we must be patient and should not become indiff
 
 台灣的賽德克族也曾有過一段為了自身權益、挺身對抗日本殖民政權的歷史。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2019%2F07%2FSeediq-House.png&q=75" alt="A traditional Seediq House. Image by Kaisanan Ahuan. Used with permission."></div>
-
-<p align="center"><em>A traditional Seediq House. Image by Kaisanan Ahuan. Used with permission.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2019%2F07%2FSeediq-House.png&q=75" alt="A traditional Seediq House. Image by Kaisanan Ahuan. Used with permission."></div><p align="center"><em>A traditional Seediq House. Image by Kaisanan Ahuan. Used with permission.</em></p>
 
 賽德克族的傳統建築（照片：Kaisanan Ahuan／經許可使用）
 
@@ -2684,7 +2628,7 @@ Betcha didn't know Taiwan has many indigenous tribes. Here is one, the Seediq �
 
 而今，如何以影音等數位的方式，為下一代將語言給保存下來，就成了當務之急。 湯愛玉 〔副教授〕就曾在自己的 相關論文 中，針對賽德克語的保存提出了一些具體方向；〔文中所提到的〕現存文獻，計有 1994 年所出版的《太魯閣聖詩》（台灣基督長老教會太魯閣中會）、2000 年所出版的《 賽德克語參考語法 》（張氏）及 2006 年所出版的《 太魯閣族語簡易字典 》（花蓮縣秀林鄉公所）等。在賽德克語的保存方面，夏威夷大學語言學系與夏威夷語言學會的語言文獻培訓中心也多有協助；只不過，要好好地將語言給傳承下去，還有更多的工作要做。
 
-> 原文出處：[台灣：賽德克簡史](https://zht.globalvoices.org/2022/12/28/30236/)｜授權：CC BY 3.0
+> 原文出處：[台灣：賽德克簡史](https://zht.globalvoices.org/2022/12/28/30236/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2762,7 +2706,7 @@ A post shared by upasna 🎙️ Comeback Minimalist (@comebackminimalist)
 
 在全世界，有越來越多的年輕女性試圖藉著書寫、繪畫及梗圖創作，來挑戰、甚至推翻傳統性別角色所加諸他們的期待。他們在做這些事的時候，多少帶著點幽默感和同理心；但網路酸民為了「捍衛」自己的男性特權所進行的惡意攻擊，卻是變本加厲、有增無減。而我們有責任透過談論、書寫，去挑戰這些性別框架，只希望有一天，不管是對穿裙子的小男孩、或是玩玩具兵的小女孩，都不會再有人「另眼相待」。
 
-> 原文出處：[印度古吉拉特邦：男生、女生該怎樣？](https://zht.globalvoices.org/2022/12/25/29789/)｜授權：CC BY 3.0
+> 原文出處：[印度古吉拉特邦：男生、女生該怎樣？](https://zht.globalvoices.org/2022/12/25/29789/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2834,7 +2778,7 @@ Yamado 聚落的 Baniwa 族人 Alcir Ricardo 告訴我們，這些都經由內�
 
 「原住民知道水位升高時該怎麼辦。」她繼續說道：「他們的看法應該受到重視。」
 
-> 原文出處：[巴西：氣候變遷對亞馬遜原住民的生計和文化造成威脅](https://zht.globalvoices.org/2022/10/22/35390/)｜授權：CC BY 3.0
+> 原文出處：[巴西：氣候變遷對亞馬遜原住民的生計和文化造成威脅](https://zht.globalvoices.org/2022/10/22/35390/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2844,9 +2788,7 @@ Yamado 聚落的 Baniwa 族人 Alcir Ricardo 告訴我們，這些都經由內�
 
 孟加拉的茶工們發動罷工，要求把每日最低工資調漲到 300 塔卡（3.16 美元）；而最終為自己爭取到每日 170 塔卡（1.80 美元）的微幅調漲。但這樣對他們來說，足夠了嗎？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F09%2FTufan-tea-workers.jpg&q=75" alt="Tea is the most popular drink in Bangladesh. Depicting the plights of the low wages of the tea-estate workers, young artist Tufan Chakma has raised the question of whether people are drinking workers&#x27; blood. Image from Facebook. Used with permission."></div>
-
-<p align="center"><em>Tea is the most popular drink in Bangladesh. Depicting the plights of the low wages of the tea-estate workers, young artist Tufan Chakma has raised the question of whether people are drinking workers&#x27; blood. Image from Facebook. Used with permission.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F09%2FTufan-tea-workers.jpg&q=75" alt="Tea is the most popular drink in Bangladesh. Depicting the plights of the low wages of the tea-estate workers, young artist Tufan Chakma has raised the question of whether people are drinking workers&#x27; blood. Image from Facebook. Used with permission."></div><p align="center"><em>Tea is the most popular drink in Bangladesh. Depicting the plights of the low wages of the tea-estate workers, young artist Tufan Chakma has raised the question of whether people are drinking workers&#x27; blood. Image from Facebook. Used with permission.</em></p>
 
 茶是孟加拉最受歡迎的飲品。年輕藝術家 Tufan Chakma 想透過這幅畫作讓大家看見低薪茶工的困境，也問問自己：你在啜飲的是茶、還是茶工的血汗？（圖片 取自臉書 ，經許可使用）
 
@@ -2880,9 +2822,7 @@ Why do we have to see this poster [Editor's note: the poster reads “we want br
 
 國家都已經發展到了如今這個階段，為什麼我們還會看到這樣的海報？（編按：海報上寫的是「每日工資三百塔卡，餐餐都有麵包米飯」）就算將 每日最低工資調漲到 170 塔卡（1.80 美元），茶工們每月也只能拿到 5100 塔卡（54 美元）。 一家子只有 這麼點錢，不要說肉和菜了， 只怕連米飯和麵包都不一定吃得上！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F09%2FTea_Garden_in_Malini_chora_Sylhet_Bangladesh_3.jpg&q=75" alt="Malinichara Tea Garden in Sylhet. Image via Wikipedia by Shahnoor Habib Munmun. CC BY 3.0."></div>
-
-<p align="center"><em>Malinichara Tea Garden in Sylhet. Image via Wikipedia by Shahnoor Habib Munmun. CC BY 3.0.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F09%2FTea_Garden_in_Malini_chora_Sylhet_Bangladesh_3.jpg&q=75" alt="Malinichara Tea Garden in Sylhet. Image via Wikipedia by Shahnoor Habib Munmun. CC BY 3.0."></div><p align="center"><em>Malinichara Tea Garden in Sylhet. Image via Wikipedia by Shahnoor Habib Munmun. CC BY 3.0.</em></p>
 
 孟加拉 錫爾赫特縣 的一處茶園（圖片： Shahnoor Habib Munmun ／維基百科／ CC BY 3.0 ）
 
@@ -2892,7 +2832,7 @@ Why do we have to see this poster [Editor's note: the poster reads “we want br
 
 即便到了二十一世紀，這些茶工的處境也沒有改善多少。由於近來的罷工事件，他們的工資之微薄、生活之困苦，還有他們所遭遇的不平等對待，才再次受到大眾的關注。
 
-> 原文出處：[孟加拉茶工：工資低微怎糊口？](https://zht.globalvoices.org/2022/10/05/35365/)｜授權：CC BY 3.0
+> 原文出處：[孟加拉茶工：工資低微怎糊口？](https://zht.globalvoices.org/2022/10/05/35365/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2958,7 +2898,7 @@ I would say that collecting mesoplastics is not only useful but also fun to do. 
 
 那麼，接下來呢？首先，我們可以把這個計畫繼續下去。如果你也想加入這個公民科學計畫，可以聯繫 格丁尼亞科學實驗中心 。
 
-> 原文出處：[波蘭：海鳥為何愛吃塑膠？你也想來追根究柢？](https://zht.globalvoices.org/2022/09/03/35711/)｜授權：CC BY 3.0
+> 原文出處：[波蘭：海鳥為何愛吃塑膠？你也想來追根究柢？](https://zht.globalvoices.org/2022/09/03/35711/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -3046,7 +2986,7 @@ Among innumerable setbacks, the manual foresees criminal investigation on abused
 
 巴西文化雜誌 Piauí 曾刊載過 一篇文章 ，指巴西公衛系統在 2019 年，共錄有 195,000 人次因墮胎／流產入院──也就是說，平均一天有 535 人；而這 195,000 人次中，每一百人裡、僅有一例是合法墮胎，其餘的九十九例皆為流產、或者不明原因的妊娠中止。
 
-> 原文出處：[巴西：兩起爭議事件，暴露了反墮胎人士的虛偽](https://zht.globalvoices.org/2022/08/26/35311/)｜授權：CC BY 3.0
+> 原文出處：[巴西：兩起爭議事件，暴露了反墮胎人士的虛偽](https://zht.globalvoices.org/2022/08/26/35311/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -3116,10 +3056,8 @@ African Development Bank President @akin_adesina addressing private sector opera
 
 誠如 2020 年疫情伊始，世界銀行拉美暨加勒比區副總裁 Carlos Felipe Jaramillo 所言 ：「加勒比的農業要能跟得上當地不斷增長的糧食需求⋯⋯同時也要避免危害到我們的環境。有了政策與科技的支持，這片土地的農糧體系不但將有助於區域發展，也能幫助我們擺脫貧困、同時滿足糧食安全以及營養方面的需求。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F04%2Fgv-covid-600.png&q=75" alt="COVID-19"></div>
-
-<p align="center"><em>COVID-19</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F04%2Fgv-covid-600.png&q=75" alt="COVID-19"></div><p align="center"><em>COVID-19</em></p>
 
 This story is part of Global Voices’ special coverage of COVID-19 and offers a view on the pandemic from the perspective of our global community of contributors. 所有文章
 
-> 原文出處：[加勒比地區：糧食風暴迫在眉睫](https://zht.globalvoices.org/2022/07/29/35212/)｜授權：CC BY 3.0
+> 原文出處：[加勒比地區：糧食風暴迫在眉睫](https://zht.globalvoices.org/2022/07/29/35212/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
