@@ -26,7 +26,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 官方網站 Official site：https://thecollectivehk.com/
 - 授權條款 License：CC BY（見官方版權聲明）
 - 轉載條件 Reuse terms：須標明出處《集誌社》；相片及影片版權可能屬第三方，本轉載 只轉載文字。
-- 最新文章時間 Latest article：2026-12-09 04:10 UTC
+- 最新文章時間 Latest article：2026-12-13 01:57 UTC
 - 訂閱 Subscribe：[XML](thecollectivehk.xml)｜[MD](thecollectivehk.md)｜[XML 高清 HD](thecollectivehk_hd.xml)｜[MD 高清 HD](thecollectivehk_hd.md)｜[XML 100篇](thecollectivehk_100.xml)｜[MD 100篇](thecollectivehk_100.md)｜[XML 100篇高清 HD](thecollectivehk_100_hd.xml)｜[MD 100篇高清 HD](thecollectivehk_100_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/www.factchecklab.org.ico" width="20" height="20"> Factcheck Lab 事實查核實驗室
@@ -50,7 +50,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 官方網站 Official site：https://cofacts.tw/
 - 授權條款 License：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
 - 轉載條件 Reuse terms：須署名並以相同方式分享（CC BY-SA 4.0）；資料由公民協作產生、真偽由社群查核，公開轉載前請自行到 cofacts.tw 確認最新授權條款。
-- 最新文章時間 Latest article：2026-12-13 09:07 UTC
+- 最新文章時間 Latest article：2026-12-13 09:25 UTC
 - 訂閱 Subscribe：[XML](cofacts.xml)｜[MD](cofacts.md)｜[XML 高清 HD](cofacts_hd.xml)｜[MD 高清 HD](cofacts_hd.md)｜[XML 100篇](cofacts_100.xml)｜[MD 100篇](cofacts_100.md)｜[XML 100篇高清 HD](cofacts_100_hd.xml)｜[MD 100篇高清 HD](cofacts_100_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/hkcitycreation.com.ico" width="20" height="20"> 大城誌
@@ -196,7 +196,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬中央通訊社（中央社 CNA）及公眾
 - 轉載條件 Reuse terms：中央社為台灣政府捐助成立的財團法人通訊社；須註明出處中央社並附原文連結。
 - 公帑資助聲明 Public-funding statement：中央社由台灣政府（公帑）捐助營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-13 16:58 UTC
+- 最新文章時間 Latest article：2026-12-13 17:09 UTC
 - 訂閱 Subscribe：[XML](cna.xml)｜[MD](cna.md)｜[XML 高清 HD](cna_hd.xml)｜[MD 高清 HD](cna_hd.md)｜[XML 100篇](cna_100.xml)｜[MD 100篇](cna_100.md)｜[XML 100篇高清 HD](cna_100_hd.xml)｜[MD 100篇高清 HD](cna_100_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/www.sbs.com.au.ico" width="20" height="20"> SBS 中文（澳洲特別廣播服務）
@@ -295,7 +295,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬德國之聲（Deutsche Welle）及公眾
 - 轉載條件 Reuse terms：DW 由德國聯邦政府及各州稅收資助；DW 條款原則上不允許全文轉載，本轉載註明出處並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：DW 由德國納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-13 08:44 UTC
+- 最新文章時間 Latest article：2026-12-13 09:19 UTC
 - 訂閱 Subscribe：[XML](dwenglish.xml)｜[MD](dwenglish.md)｜[XML 高清 HD](dwenglish_hd.xml)｜[MD 高清 HD](dwenglish_hd.md)｜[XML 100篇](dwenglish_100.xml)｜[MD 100篇](dwenglish_100.md)｜[XML 100篇高清 HD](dwenglish_100_hd.xml)｜[MD 100篇高清 HD](dwenglish_100_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/www.bbc.com.ico" width="20" height="20"> BBC News English（英國廣播公司英文）
@@ -313,7 +313,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬澳洲廣播公司（ABC）及公眾
 - 轉載條件 Reuse terms：ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。
 - 公帑資助聲明 Public-funding statement：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-13 09:11 UTC
+- 最新文章時間 Latest article：2026-12-13 09:26 UTC
 - 訂閱 Subscribe：[XML](abcenglish.xml)｜[MD](abcenglish.md)｜[XML 高清 HD](abcenglish_hd.xml)｜[MD 高清 HD](abcenglish_hd.md)｜[XML 100篇](abcenglish_100.xml)｜[MD 100篇](abcenglish_100.md)｜[XML 100篇高清 HD](abcenglish_100_hd.xml)｜[MD 100篇高清 HD](abcenglish_100_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/cn.yna.co.kr.ico" width="20" height="20"> 韓聯社中文網 Yonhap News（韓國國家通訊社）
@@ -349,7 +349,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬新報業媒體信託（SPH Media Trust）所有
 - 轉載條件 Reuse terms：聯合早報由新加坡政府資助之新報業媒體信託出版；須註明出處 聯合早報並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：聯合早報所屬新報業媒體信託獲新加坡政府公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-13 17:07 UTC
+- 最新文章時間 Latest article：2026-12-13 17:23 UTC
 - 訂閱 Subscribe：[XML](zaobao.xml)｜[MD](zaobao.md)｜[XML 高清 HD](zaobao_hd.xml)｜[MD 高清 HD](zaobao_hd.md)｜[XML 100篇](zaobao_100.xml)｜[MD 100篇](zaobao_100.md)｜[XML 100篇高清 HD](zaobao_100_hd.xml)｜[MD 100篇高清 HD](zaobao_100_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/www.redants.sg.ico" width="20" height="20"> 紅螞蟻 RedAnts（新報業媒體信託 SPH Media）
@@ -367,7 +367,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬馬來西亞國家新聞社（BERNAMA）所有
 - 轉載條件 Reuse terms：馬新社為馬來西亞政府公帑營運之國家通訊社；須註明出處 馬新社並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：馬新社（BERNAMA）由馬來西亞通訊部公帑營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-13 15:45 UTC
+- 最新文章時間 Latest article：2026-12-13 17:25 UTC
 - 訂閱 Subscribe：[XML](bernama.xml)｜[MD](bernama.md)｜[XML 高清 HD](bernama_hd.xml)｜[MD 高清 HD](bernama_hd.md)｜[XML 100篇](bernama_100.xml)｜[MD 100篇](bernama_100.md)｜[XML 100篇高清 HD](bernama_100_hd.xml)｜[MD 100篇高清 HD](bernama_100_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/www.tvsarawak.my.ico" width="20" height="20"> 砂拉越電視台 TVS 華語（Sarawak Media Group）
@@ -385,7 +385,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬越南通訊社（Vietnam News Agency）所有
 - 轉載條件 Reuse terms：VietnamPlus 屬越南國家通訊社（國家財政撥款）；須註明出處 VietnamPlus 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：VietnamPlus 由越南國家通訊社（國家財政撥款）營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-13 15:47 UTC
+- 最新文章時間 Latest article：2026-12-13 16:24 UTC
 - 訂閱 Subscribe：[XML](vietnamplus.xml)｜[MD](vietnamplus.md)｜[XML 高清 HD](vietnamplus_hd.xml)｜[MD 高清 HD](vietnamplus_hd.md)｜[XML 100篇](vietnamplus_100.xml)｜[MD 100篇](vietnamplus_100.md)｜[XML 100篇高清 HD](vietnamplus_100_hd.xml)｜[MD 100篇高清 HD](vietnamplus_100_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/cn.nhandan.vn.ico" width="20" height="20"> 越南人民報網中文 Nhan Dan（越共中央機關報）
@@ -403,7 +403,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 - 轉載條件 Reuse terms：西貢解放日報為胡志明市市委機關報（越南唯一華文日報）；須註明出處 西貢解放日報並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：西貢解放日報為胡志明市市委機關報（國有黨政媒體）；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-13 16:15 UTC
+- 最新文章時間 Latest article：2026-12-13 16:20 UTC
 - 訂閱 Subscribe：[XML](sggp.xml)｜[MD](sggp.md)｜[XML 高清 HD](sggp_hd.xml)｜[MD 高清 HD](sggp_hd.md)｜[XML 100篇](sggp_100.xml)｜[MD 100篇](sggp_100.md)｜[XML 100篇高清 HD](sggp_100_hd.xml)｜[MD 100篇高清 HD](sggp_100_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/cn.akp.gov.kh.ico" width="20" height="20"> 柬埔寨新聞社中文 AKP（Agence Kampuchea Presse）
@@ -413,7 +413,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 轉載條件 Reuse terms：AKP 為柬埔寨新聞部轄下國家通訊社；須註明出處 柬埔寨新聞社並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：柬埔寨新聞社（AKP）由柬埔寨新聞部公帑營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
 - 最新文章時間 Latest article：2026-12-11 00:00 UTC
-- 訂閱 Subscribe：[XML](akp.xml)｜[MD](akp.md)｜[XML 高清 HD](akp_hd.xml)｜[MD 高清 HD](akp_hd.md)
+- 訂閱 Subscribe：[XML](akp.xml)｜[MD](akp.md)｜[XML 高清 HD](akp_hd.xml)｜[MD 高清 HD](akp_hd.md)｜[XML 100篇](akp_100.xml)｜[MD 100篇](akp_100.md)｜[XML 100篇高清 HD](akp_100_hd.xml)｜[MD 100篇高清 HD](akp_100_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/chinese.app.com.pk.ico" width="20" height="20"> 巴基斯坦聯合通訊社中文 APP（Associated Press of Pakistan）
 
@@ -439,7 +439,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬蒙古國家通訊社（MONTSAME）所有
 - 轉載條件 Reuse terms：蒙通社為蒙古國家通訊社（政府公帑）；須註明出處 蒙通社並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：蒙通社（MONTSAME）由蒙古國政府公帑營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-13 08:25 UTC
+- 最新文章時間 Latest article：2026-12-12 04:37 UTC
 - 訂閱 Subscribe：[XML](montsame.xml)｜[MD](montsame.md)｜[XML 高清 HD](montsame_hd.xml)｜[MD 高清 HD](montsame_hd.md)｜[XML 100篇](montsame_100.xml)｜[MD 100篇](montsame_100.md)｜[XML 100篇高清 HD](montsame_100_hd.xml)｜[MD 100篇高清 HD](montsame_100_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/cn.kabar.kg.ico" width="20" height="20"> 卡巴爾國家通訊社中文 Kabar（吉爾吉斯）
@@ -475,7 +475,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬白俄羅斯國家通訊社（BelTA）所有
 - 轉載條件 Reuse terms：BelTA 為白俄羅斯國家通訊社（國有）；須註明出處 白通社並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：白通社（BelTA）為白俄羅斯國家通訊社（國有公帑營運）；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-13 11:00 UTC
+- 最新文章時間 Latest article：2026-12-13 12:01 UTC
 - 訂閱 Subscribe：[XML](belta.xml)｜[MD](belta.md)｜[XML 高清 HD](belta_hd.xml)｜[MD 高清 HD](belta_hd.md)｜[XML 100篇](belta_100.xml)｜[MD 100篇](belta_100.md)｜[XML 100篇高清 HD](belta_100_hd.xml)｜[MD 100篇高清 HD](belta_100_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/www.trtzhongwen.com.ico" width="20" height="20"> TRT 中文（土耳其國家公共廣播電視公司）
@@ -529,7 +529,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬瑞士廣播電視集團（SRG SSR）所有
 - 轉載條件 Reuse terms：swissinfo.ch 屬 SRG SSR（收視費及聯邦政府撥款）；須註明出處 swissinfo.ch 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：瑞士資訊（swissinfo.ch）由瑞士公帑（收視費＋聯邦撥款）資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-13 08:35 UTC
+- 最新文章時間 Latest article：2026-12-12 22:05 UTC
 - 訂閱 Subscribe：[XML](swissinfo.xml)｜[MD](swissinfo.md)｜[XML 高清 HD](swissinfo_hd.xml)｜[MD 高清 HD](swissinfo_hd.md)｜[XML 100篇](swissinfo_100.xml)｜[MD 100篇](swissinfo_100.md)｜[XML 100篇高清 HD](swissinfo_100_hd.xml)｜[MD 100篇高清 HD](swissinfo_100_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/www.deutschland.de.ico" width="20" height="20"> deutschland.de 中文版（德國聯邦外交部資助）

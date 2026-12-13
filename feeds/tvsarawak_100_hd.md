@@ -2,7 +2,7 @@
 
 *2026-12-13 08:42*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-12-4.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-12-4.png&q=75)
 
 （诗巫13日讯）钱进一在第13届砂选举中获得选民更强有力的委托，成功连任武吉阿瑟区议员，而加快落实武吉阿瑟重建计划，将是他新一届任期的首要任务。
 
@@ -34,7 +34,7 @@
 
 *2026-12-13 08:14*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-11.56.09-AM.jpeg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-13-at-11.56.09-AM.jpeg&q=75)
 
 （古晋13日讯）石隆门碧湖德教会紫卯阁昨日圆满举行创阁21周年庆典，吸引来自东马31个友阁及友社的同德参与，共襄盛举。
 
@@ -76,7 +76,7 @@
 
 *2026-12-13 07:37*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/jolok-micheal.jpg.jpeg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2Fjolok-micheal.jpg.jpeg&q=75)
 
 （诗巫13日讯）砂政党联盟（GPS）柏拉旺区议席中选议员拿督程明智表示，未来5年将全力推动诗巫发展，并积极为选区争取更多发展资源，以回应选民给予的强大委托。
 
@@ -112,7 +112,7 @@
 
 *2026-12-13 07:26*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Unknown-47.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FUnknown-47.jpg&q=75)
 
 （伦乐13日讯）伦乐甘榜Jangkar一间住宅今早发生火灾，一名47岁妇女被发现时已不幸葬身火海。
 
@@ -136,7 +136,7 @@
 
 *2026-12-13 05:17*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-45-1.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-45-1.jpg&q=75)
 
 （古晋13日讯）第13届砂选举顺利落幕！砂盟成功获得人民授权，继续组成砂政府。砂盟主席拿督巴丁宜丹斯里阿邦佐哈里表示，砂政府将继续依据联邦宪法及《1963年大马建国契约》，争取和捍卫砂应有权益。
 
@@ -164,7 +164,7 @@
 
 *2026-12-12 15:19｜更新：2026-12-13 04:21*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-12-at-23.15.42.jpeg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-12-at-23.15.42.jpeg&q=75)
 
 （古晋12日讯）砂盟在第13届砂选举中赢得77个议席，较2021年砂选举增加一席。砂盟主席拿督巴丁宜丹斯里阿邦佐哈里表示，这场胜利不仅彰显人民对砂盟的信任与支持，更意味着砂盟肩负着重大责任，必须切实履行人民所赋予的委托。
 
@@ -192,7 +192,7 @@
 
 *2026-12-12 15:05*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-8-3.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-8-3.png&q=75)
 
 （民丹莪12日讯）成功连任马拉端区议员的拿督陈冠勋承诺，未来5年将继续为马拉端争取更多发展工程，让当地人民共享发展成果。
 
@@ -220,7 +220,7 @@
 
 *2026-12-12 13:59*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-39.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-39.png&q=75)
 
 KAPIT, 12 Dis: Calon Gabungan Parti Sarawak (GPS) bagi kerusi Dewan Undangan Negeri (DUN) Baleh, Nicholas Kudi Jantai berjaya mengekalkan kemenangannya di kerusi itu dengan majoriti 4,217 undi pada Pilihan Raya Umum (PRU) DUN Sarawak ke-13.
 
@@ -244,7 +244,7 @@ Kemenangannya itu turut menjadi bukti bahawa kedudukan GPS di kawasan Baleh masi
 
 *2026-12-12 13:31｜更新：2026-12-12 13:32*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Unknown-42.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FUnknown-42.jpg&q=75)
 
 BELAGA, 12 Dis: Keputusan rasmi bagi kerusi Dewan Undangan Negeri (DUN) Belaga pada Pilihan Raya Umum (PRU) DUN Sarawak Ke-13 ditangguhkan esok, Ahad (13 Disember), berikutan sebuah daripada keseluruhan 49 peti undi masih belum tiba di Pusat Penjumlahan Rasmi Undi (PPRU).
 
@@ -270,7 +270,7 @@ Kerusi berkenaan menyaksikan pertandingan dua penjuru antara calon Gabungan Part
 
 *2026-12-12 15:57｜更新：2026-12-13 04:20*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-12-at-23.53.54.jpeg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-12-at-23.53.54.jpeg&q=75)
 
 （古晋12日讯）砂人联党主席拿督阿玛沈桂贤表示，随着为期14天竞选活动落下帷幕，人民已作出选择，无论胜选或落败，各方都应重新投入工作，履行各自责任。
 

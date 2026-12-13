@@ -1,3 +1,69 @@
+### 20岁男子下落不明 最后现身宏茂桥52街
+
+*2026-12-13 16:39｜標籤：失踪、missing person、宏茂桥、警方*
+
+一名20岁男子失踪，警方呼吁公众提供线索，协助寻找他的下落。警方今天（13日）发文告说，20岁的Ronald Htun最后一次被人看见，是在昨天（12日）下午4点左右，地点是宏茂桥52街第588A座组屋附近。他当时身穿绿色长袖外套和黑色裤子，脚穿黑色运动鞋，背着黑色背包。知情人士可拨打警方热线1800-255-0000，或通过警方网站（www.police.gov.sg/i-witness）提供线索。所有信息将严格保密。
+
+摘要：20岁男子Ronald Htun失踪，最后一次被人看见是在昨天（12日）下午4点左右，地点是宏茂桥52街第588A座组屋附近。
+
+他当时身穿绿色长袖外套和黑色裤子，脚穿黑色运动鞋，背着黑色背包。
+
+知情人士可拨打警方热线1800-255-0000或上网提供线索。所有信息将严格保密。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fappeal_for_info_ronald_htun.png%3Fitok%3D-u-61vL8&q=75)
+
+20岁男子Ronald Htun失踪，最后一次被人看见是在昨天（12日）下午4点左右，地点是宏茂桥52街第588A座组屋附近。 (图：新加坡警察部队)
+
+一名20岁男子失踪，警方呼吁公众提供线索，协助寻找他的下落。
+
+警方今天（13日）发文告说，20岁的Ronald Htun最后一次被人看见，是在昨天（12日）下午4点左右，地点是宏茂桥52街第588A座组屋附近。
+
+知情人士可拨打警方热线1800-255-0000，或通过警方网站（www.police.gov.sg/i-witness）提供线索。所有信息将严格保密。
+
+> 原文出處：[20岁男子下落不明 最后现身宏茂桥52街](https://www.8world.com/singapore/missing-man-ronald-htun-ang-mo-kio-3368546)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 柔佛取缔非法赛车扣押四辆车 包括一辆狮城注册汽车
+
+*2026-12-13 17:17｜標籤：非法赛车活动、illegal racing、柔佛州陆路交通局、JPJ*
+
+摘要：柔佛陆路交通局12日晚在依斯干达公主城美迪尼取缔非法赛车活动，扣押4辆车并发出263张违规通知书。
+
+执法人员检查90辆车，40辆被采取行动；其中一辆新加坡注册汽车被扣押，当局相信车内人员只是观赛。
+
+当局行动前已监视搜证1个月；部分司机逃离，车主将被传召协助调查。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_171746.png%3Fitok%3DKPfNAgsf&q=75)
+
+马来西亚柔佛州陆路交通局取缔非法赛车活动。（图：Facebook / JPJ Johor）
+
+马来西亚柔佛州陆路交通局取缔非法赛车活动，共扣押四辆车，包括一辆新加坡注册汽车，并发出263张违规通知书。
+
+马国《星报》报道，当局接到公众投诉后，昨晚（12日）在依斯干达公主城的美迪尼（Medini）展开执法行动。
+
+柔佛陆路交通局局长祖卡奈因（Zulkarnain Yasin）指出，执法人员检查了90辆车子，其中40辆被采取执法行动，并查获210项违规行为。
+
+一辆新加坡注册的汽车也被扣押，不过，当局相信车内人员只是到场观赛，并没有参与非法赛车活动。
+
+一些司机逃离现场，但执法人员已记下车牌号码，将传召车主协助调查。
+
+祖卡奈因透露，当局在展开行动前，已进行长达一个月的监视和搜证工作。
+
+调查发现，非法赛车活动通常在晚上11点到凌晨3点之间进行，地点较为偏僻，也吸引不少人到场围观。当局目前也在监视其他涉嫌进行非法赛车活动的地点。
+
+> 原文出處：[柔佛取缔非法赛车扣押四辆车 包括一辆狮城注册汽车](https://www.8world.com/southeast-asia/malaysia-illegal-racing-3368596)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 网贷公司遭曝光后变本加厉 扬言烧屋叫嚣“准备新灭火器”
 
 *2026-12-13 17:05｜標籤：网贷骗局、变本加厉、扬言烧屋、恐吓信、泼漆、人生安全威胁、投掷汽油弹*
@@ -424,38 +490,6 @@
 
 
 ---
-### 泰国曼谷空气污染预计加剧 当局吁明后两天居家办公
-
-*2026-12-13 15:30｜標籤：空气污染、居家办公、泰国曼谷、Bangkok、work from home*
-
-摘要：曼谷空气污染预计加剧，市政府呼吁机构14日和15日考虑安排员工居家办公。
-
-预测显示，曼谷至16日空气流通转差、风势微弱，PM2.5可能积聚；13日早上已有8个监测站达橙色警戒。
-
-居家办公非强制；市政府也呼吁公众少开车，并加强取缔黑烟车辆和管制工地扬尘。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_154642.png%3Fitok%3Dp3-XcFpi&q=75)
-
-泰国曼谷的空气污染预计加剧，曼谷市政府呼吁政府机构、私人企业和教育机构考虑在明天和后天（14日和15日）安排员工居家办公。
-
-泰国《民族报》报道，天气预测显示，曼谷从明天到星期三（16日）的空气流通情况将转差，加上风势微弱，可能导致PM2.5悬浮颗粒物积聚，影响公众健康。
-
-截至今天（13日）早上7点，曼谷有八个监测站的PM2.5浓度超出安全标准，达到可能影响健康的橙色警戒水平。
-
-曼谷市政府指出，居家办公并非强制性措施，各机构可根据实际运作情况自行决定。直接为公众提供服务，以及负责筹备王室火化仪式的政府部门则不受影响。
-
-市政府也呼吁公众少开车，尽量乘搭公共交通工具，同时避免进行会产生烟雾和粉尘的活动。
-
-市政府也会继续加强取缔排放黑烟的车辆，并管制建筑工地扬尘，以减少空气污染。
-
-> 原文出處：[泰国曼谷空气污染预计加剧 当局吁明后两天居家办公](https://www.8world.com/southeast-asia/thailand-bangkok-wfh-3368506)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 扎吉哈父亲逝世 享年78岁
 
 *2026-12-13 13:59｜標籤：主管回教事务代部长、扎吉哈、Zaqy bin Mohamad、丧事、回教社会发展理事会、mendaki*
@@ -760,29 +794,35 @@ Grab发言人答复《8视界新闻网》询问时表示，餐饮合作伙伴努
 
 
 ---
-### 柔佛取缔非法赛车扣押四辆车 包括一辆狮城注册汽车
+### 泰国曼谷空气污染预计加剧 当局吁明后两天居家办公
 
-*2026-12-13 17:17*
+*2026-12-13 15:30｜標籤：空气污染、居家办公、泰国曼谷、Bangkok、work from home*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_171746.png%3Fitok%3DKPfNAgsf&q=75)
+摘要：曼谷空气污染预计加剧，市政府呼吁机构14日和15日考虑安排员工居家办公。
 
-马来西亚柔佛州陆路交通局取缔非法赛车活动。（图：Facebook / JPJ Johor）
+预测显示，曼谷至16日空气流通转差、风势微弱，PM2.5可能积聚；13日早上已有8个监测站达橙色警戒。
 
-马来西亚柔佛州陆路交通局取缔非法赛车活动，共扣押四辆车，包括一辆新加坡注册汽车，并发出263张违规通知书。
+居家办公非强制；市政府也呼吁公众少开车，并加强取缔黑烟车辆和管制工地扬尘。
 
-马国《星报》报道，当局接到公众投诉后，昨晚（12日）在依斯干达公主城的美迪尼（Medini）展开执法行动。
+本摘要由AI辅助生成，仅供参考
 
-柔佛陆路交通局局长祖卡奈因（Zulkarnain Yasin）指出，执法人员检查了90辆车子，其中40辆被采取执法行动，并查获210项违规行为。
+---
 
-一辆新加坡注册的汽车也被扣押，不过，当局相信车内人员只是到场观赛，并没有参与非法赛车活动。
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_154642.png%3Fitok%3Dp3-XcFpi&q=75)
 
-一些司机逃离现场，但执法人员已记下车牌号码，将传召车主协助调查。
+泰国曼谷的空气污染预计加剧，曼谷市政府呼吁政府机构、私人企业和教育机构考虑在明天和后天（14日和15日）安排员工居家办公。
 
-祖卡奈因透露，当局在展开行动前，已进行长达一个月的监视和搜证工作。
+泰国《民族报》报道，天气预测显示，曼谷从明天到星期三（16日）的空气流通情况将转差，加上风势微弱，可能导致PM2.5悬浮颗粒物积聚，影响公众健康。
 
-调查发现，非法赛车活动通常在晚上11点到凌晨3点之间进行，地点较为偏僻，也吸引不少人到场围观。当局目前也在监视其他涉嫌进行非法赛车活动的地点。
+截至今天（13日）早上7点，曼谷有八个监测站的PM2.5浓度超出安全标准，达到可能影响健康的橙色警戒水平。
 
-> 原文出處：[柔佛取缔非法赛车扣押四辆车 包括一辆狮城注册汽车](https://www.8world.com/southeast-asia/malaysia-illegal-racing-3368596)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+曼谷市政府指出，居家办公并非强制性措施，各机构可根据实际运作情况自行决定。直接为公众提供服务，以及负责筹备王室火化仪式的政府部门则不受影响。
+
+市政府也呼吁公众少开车，尽量乘搭公共交通工具，同时避免进行会产生烟雾和粉尘的活动。
+
+市政府也会继续加强取缔排放黑烟的车辆，并管制建筑工地扬尘，以减少空气污染。
+
+> 原文出處：[泰国曼谷空气污染预计加剧 当局吁明后两天居家办公](https://www.8world.com/southeast-asia/thailand-bangkok-wfh-3368506)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2054,6 +2094,78 @@ Azealia Banks其后宣布纽约演唱会延期，但继续发文嘲讽。Carl Wi
 
 
 ---
+### 日本旅游别再花冤枉钱！9个省钱神招，药妆还能折上折
+
+*2026-12-13 17:14｜標籤：日本、旅游攻略*
+
+摘要：文章整理9个日本旅游省钱技巧，涵盖交通、购物、住宿和乐园玩法，提醒旅客别因买错Pass、忽略折扣或盲目跟风消费而超支。
+
+交通方面，JR Pass、地铁Pass和Green Car未必最划算，应先按行程比价；大阪、京都及东京近郊的一日优惠套票，适合跑多个景点时使用。
+
+购物时别只看爆款，药妆和电器可先比价，再查松本清、Bic Camera等游客优惠券；日本11月退税新制实施后，部分优惠仍可配合退税。
+
+住宿与玩乐方面，可考虑上野、人形町、滨松町等交通方便但房价较友善的地区；主题乐园则可先确认Single Rider，未必需要加买Fast Pass。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_japan_01.jpg%3Fitok%3DfMPMAXQi&q=75)
+
+日本好买好逛好玩，但钱包也特别容易失守。从买错交通Pass，到药妆店漏领优惠券，有些钱花得冤自己还蒙在鼓里。这9招帮你守住荷包，把旅费花在真正值得的地方！
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_japan_jr.jpg%3Fitok%3D_jrVQixa&q=75)
+
+（图：Japan Rail Pass官网）
+
+全国版JR Pass的7日普通车厢票价，官网购买¥50,000（约S$405），海外代理则要¥53,000（约S$430）。光在东京、大阪市区玩，通常很难回本。先用Google Maps估算车费，再比较单买车票或地区Pass，别为了回本硬把假期玩成铁路马拉松。
+
+想体验新干线，不必一上车就升级Green Car。普通车厢已有舒适座椅，省下的钱够多吃几顿好料。订票前还可上smartEX查询EX Hayatoku早鸟优惠，部分路线提前1至21天预订有折扣。
+
+东京Tokyo Subway Ticket有24、48及72小时版本，票价分别为¥1,000（约S$8）、¥1,500（约S$12）及¥2,000（约S$16）。以24小时券为例，搭6趟地铁肯定划算，但如果只搭两三趟，刷Suica或PASMO可能更省。注意，这款通票仅适用于东京Metro地铁及都营地铁，不包括JR线路，买之前先看行程。
+
+日本各地都有观光套票，买对了能省不少。例如大阪周游卡1日券¥3,500（约S$28），包含地铁及约40个景点入场；京都地铁巴士1日券¥1,100（约S$9），适合一天跑多个景点。东京近郊也有镰仓、箱根等优惠套票。不过先算好路线和搭乘次数，别为了省钱买Pass，结果反而亏了。
+
+看到小红书推荐就整篮扫货？先冷静！松本清、Sundrug、Welcia等连锁店，即使同款商品也可能有价差。热门药妆不一定比新加坡便宜，先比价再下手，免得囤了一堆还得扛回国，行李超重又多花一笔。
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_japan_coupon.jpg%3Fitok%3DdubOTtWs&q=75)
+
+这招超容易被忽略。松本清官方游客优惠券，消费满¥10,000（约S$81）享3%折扣、满¥30,000（约S$243）享5%、满¥50,000（约S$405）享7%，还能配合退税。Bic Camera也有最高7%额外折扣，部分百货公司如高岛屋、伊势丹也提供外国游客专属优惠。结账前搜店名加上游客优惠券，几秒钟可能就省下一笔！
+
+日本11月实施退税新制后，这些优惠券仍可配合退税使用，但须留意适用商品及使用条件。
+
+松本清优惠券： https://matsumotokiyoshi.net/coupon
+
+Bic Camera优惠券： https://livejapan.com/public/operation/coupon/biccamera/en.html
+
+以东京住宿为例，别只盯着新宿、涩谷这些热门地带，不仅房价贵，房间还可能小得怀疑人生。上野可搭Skyliner直达成田机场，而近来人气渐涨的人形町、滨松町也值得挖宝，邻近车站可搭直通列车往返羽田及成田机场。交通方便，房价也有机会更亲民，省钱不必牺牲便利。
+
+订日本酒店别只看Agoda、Booking.com，官网可能藏着更好的优惠！例如东横INN（Toyoko Inn）部分酒店推出连住优惠，第2、3晚各省¥1,000（约S$8）；连住7至29晚，最高还能享10%折扣。订房前搜搜“連泊プラン”（连住优惠），留意各项优惠的附带条件，再比较官网和订房平台价格，可能省下一笔。
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_japan_mariokart.jpg%3Fitok%3Dq0lQOZgG&q=75)
+
+（图：Universal Studios Japan）
+
+主题乐园的快速通关票动辄加价，难道不买就得排到天荒地老？其实有窍门！大阪环球影城的Mario Kart、Harry Potter等热门设施设有Single Rider单人通道。
+
+今年1月起，东京迪士尼也将这项服务扩大至“Beauty and the Beast”、“Frozen”、“Peter Pan”等3大热门设施。只要愿意跟同伴分开坐，就有机会免费缩短排队时间。不过单人通道不一定全天开放，建议先向现场工作人员查询，再决定要不要买快速通关票，把钱花在刀口上。
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+> 原文出處：[日本旅游别再花冤枉钱！9个省钱神招，药妆还能折上折](https://www.8world.com/travel/japan-thrifting-3368601)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### “Squid Game”李政宰要演边佑锡的爸？“Solo Leveling”选角消息炸开，官方证实接洽中
 
 *2026-12-13 16:56｜標籤：李政宰、Lee Jung Jae、边佑锡、Byeon Woo Seok、Solo Leveling、我独自升级*
@@ -2543,58 +2655,6 @@ IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 > 原文出處：[河正宇今娶小11岁车贞媛 喜帖曝光才知爱情长跑10年，婚礼阵容超狂](https://www.8world.com/jk-zone/ha-jung-woo-marries-cha-jeong-won-in-private-seoul-ceremony-3368481)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 62场、382万张票、10.6亿新元 BTS“ARIRANG”巡演单场平均收入称霸全球
-
-*2026-12-13 13:20｜標籤：BTS、防弹少年团、BTS THE CITY ARIRANG SINGAPORE*
-
-摘要：BTS凭“ARIRANG”世界巡演登上“Pollstar”2026年年终“全球顶尖巡演艺人”榜首，力压Bruno Mars、The Weeknd等国际歌手。
-
-巡演自4月启动，截至统计期共演出62场，卖出382万张门票，吸金7亿7146万美元，成绩亮眼。
-
-BTS单场平均收入达1244万美元、平均售出逾6万张门票，创下榜单前10名中最高单场均收表现。
-
-BTS此前也已登顶“Billboard”2026年年终巡演榜，接下来“ARIRANG”世界巡演将唱到新加坡。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ent_bts-1.jpg%3Fitok%3DMEF_J0Sv&q=75)
-
-（综合讯）韩国天团BTS（防弹少年团）这趟 “ARIRANG”世界巡演 ，跑到年终结算，直接站上全球第一。继登上美国“Billboard”年终巡演榜冠军后，BTS再被誉为演出行业“风向标”的“Pollstar”公布的2026年年终巡演榜单中称冠，力压火星人Bruno Mars、The Weeknd、Bad Bunny及Harry Styles等国际巨星。
-
-根据“Pollstar”前天（11日）公布的2026年年终总结，BTS在“全球顶尖巡演艺人”榜单中高居榜首。团体今年4月从韩国高阳综合运动场揭开“ARIRANG”世界巡演序幕后，截至统计期间共举行62场演出，累计售出382万张门票，巡演总收入高达7亿7146万美元（约10亿62万新元）。
-
-更惊人的是单场数字：每场演出平均收入达1244万美元（约1614万新元），平均售出逾6万张门票，不仅成为今年巡演收入前10名艺人中单场平均收入最高的歌手，平均每场演出的收入也超过“Pollstar”统计的今年体育场演出平均收入两倍。
-
-此次年终榜单是根据2025年11月13日至2026年11月11日期间提交的演出数据及估算成绩进行统计。BTS早前也在美国“Billboard”公布的2026年年终巡演榜中，成为首组登顶的韩国歌手，如今再下一城，写下新记录。
-
-另外， BTS “ARIRANG”世界巡演 接下来也将来到新加坡，本地场次同样备受关注；在区域巡演热度持续升温之际，这支天团能否再把新加坡站写进记录，也让本地歌迷格外期待。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_bts-official-lightsticks.png%3Fitok%3D4csXVvlf&q=75" alt="BTS狮城开唱倒数！官方荧光棒不用排队买，pandamart下单1小时送到手"></div><p align="center"><em>BTS狮城开唱倒数！官方荧光棒不用排队买，pandamart下单1小时送到手</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_ji-chang-wook.jpg%3Fitok%3DmvMvkOqf&q=75" alt="池昌旭主持AAA破音笑翻全网，连BTS柾国也转发！本尊高EQ回：大家开心就好"></div><p align="center"><em>池昌旭主持AAA破音笑翻全网，连BTS柾国也转发！本尊高EQ回：大家开心就好</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F19%2F20261019_ent_bts_01.jpg%3Fitok%3DDnNk6I4F&q=75" alt="全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动"></div><p align="center"><em>全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_03.jpg%3Fitok%3DAdP6hZIr&q=75" alt="BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地"></div><p align="center"><em>BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-> 原文出處：[62场、382万张票、10.6亿新元 BTS“ARIRANG”巡演单场平均收入称霸全球](https://www.8world.com/jk-zone/bts-has-topped-pollstars-year-end-tour-chart-3368456)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -3511,94 +3571,6 @@ I'm donut?由日本厨师平子良太（Ryota Hirako）创立。他在钻研不�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 > 原文出處：[3个少年围殴致死壮年男子 一起街头冲突背后的4种危险心理](https://www.8world.com/bodysos/three-teens-beat-a-man-to-death-revealing-four-dangerous-psychological-3366986)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞
-
-*2026-12-11 13:30｜標籤：圣诞2026、IKEA、圣诞市集*
-
-摘要：IKEA在新加坡推出Christmas Vinterland，首次办圣诞市集，12月11日至13日及18日至20日在淡滨尼集合20多家零售与餐饮商家。
-
-淡滨尼分店本周末有飘雪体验、圣诞电影和儿童贴纸探索活动，营造白色圣诞气氛。
-
-IKEA Alexandra及裕廊分店同步推出圣诞老人合照、BLÅHAJ圣诞造型、手作工作坊和姜饼装饰派对，部分活动名额有限。
-
-IKEA瑞典餐厅推出圣诞套餐与甜点，IKEA Family会员消费满$150购买家居用品，还可参加抽奖赢取瑞典双人机票。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75)
-
-想感受白色圣诞的浪漫，不必特地飞往欧洲！今年圣诞佳节期间，IKEA将北欧佳节风情带到新加坡，推出圣诞主题活动Christmas Vinterland，不仅首次举办圣诞市集，还带来飘雪体验、圣诞电影放映、亲子手作活动及瑞典节庆美食，让大小朋友吃喝玩乐，感受浓浓的佳节气氛。
-
-还没准备好圣诞礼物？不妨到淡滨尼的IKEA逛逛！
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_ikea-christmas-vinterland_market.jpg%3Fitok%3DbIuIj9zB&q=75)
-
-IKEA今年首次在本地举办圣诞市集，集合超过20家零售及餐饮商家，包括多个本土品牌。市集会在12月11日至13日及18日至20日举行，从童装、生活用品、玩具、花艺到个性化小物，应有尽有，为亲友挑选圣诞礼物之余，也能犒赏自己。
-
-参与品牌包括Sea Apple、Clean Folks Club、The Toy Folks、The Weekend Florist等。逛累了，还可品尝Le Matin Patisserie的烘焙甜点、老曾记小吃，或来杯咖啡及精酿啤酒，一边享用美食，一边感受圣诞市集的热闹氛围。
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_ikea-christmas-vinterland_snowfall.jpg%3Fitok%3DciuXFyxR&q=75)
-
-热带岛国也能体验飘雪的乐趣！12月11日至13日，每天6pm至8.45pm，IKEA淡滨尼底层户外入口处将迎来梦幻飘雪，不妨约上亲友，在巨型圣诞树前留下充满节庆气息的美照。
-
-家有小朋友的家长，也可带着5岁至12岁的孩子参与圣诞贴纸探索活动，在12月11日至13日及18日至20日期间，收集8款限定版贴纸。
-
-喜欢看电影的朋友，则可在12月12日、13日、19日及20日1pm至3.30pm到淡滨尼IKEA欣赏圣诞电影，度过温馨惬意的午后时光。
-
-除了淡滨尼，IKEA Alexandra及裕廊分店也有精彩的圣诞活动。
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_ikea-christmas-vinterland_shark.jpg%3Fitok%3DhlI7OENc&q=75)
-
-小朋友可到圣诞老人的小屋合照，还有机会获得美味小零食。深受欢迎的鲨鱼BLÅHAJ也将换上圣诞装扮，在店内与大家见面。
-
-想发挥创意，不妨参加圣诞手作工作坊，亲手制作雪花球、糖果罐或雪花装饰，也可参与姜饼装饰派对，用糖霜、糖果及果冻打造独一无二的圣诞姜饼。
-
-相关活动将在全岛3家分店的指定日期及时段举行，手作工作坊名额有限。
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_ikea-christmas-vinterland_christmas-dishes.jpg%3Fitok%3DJgPFuvPh&q=75)
-
-欢庆圣诞，当然少不了美食！即日起至2027年1月3日，IKEA瑞典餐厅推出圣诞特备餐点，包括迷迭香全鸡腿套餐及去骨猪肘套餐，两款套餐均搭配马铃薯泥、奶油酱汁、蘑菇汤及迷你圣诞树桐蛋糕，IKEA Family会员价分别为$15.90及$21.90。
-
-此外，还有圣诞冷盘（$7.90）及迷你圣诞树桐蛋糕（$4.90），为佳节增添美味。
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_ikea-christmas-vinterland_vinterfint-decoration.jpg%3Fitok%3Df6bvSOBT&q=75)
-
-想把北欧圣诞风情带回家？IKEA今年推出的VINTERFINT及STRÅLA圣诞系列，主打温馨怀旧的传统北欧风，以及色彩缤纷、充满童趣的欢乐嘉年华风格。从可爱的圣诞老人和驯鹿造型摆件、热狗造型圣诞树挂饰，到星星吊灯、节庆餐桌用品及礼品包装，轻松为居家空间增添佳节气息。
-
-添购圣诞装饰之余，还有机会赢取飞往瑞典的双人机票！即日起至12月20日，IKEA Family会员凡在实体店或网上单笔消费满$150购买家居用品，即可参加幸运抽奖，有机会飞往瑞典首都斯德哥尔摩，亲身感受北欧风情。活动须符合相关条款。
-
-IKEA圣诞活动详情，可浏览 IKEA.sg/Christmas 。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F29%2F20261129_ls_world-christmas-market-6.png%3Fitok%3D6hc7iVrD&q=75" alt="福康宁公园变身梦幻圣诞市集 约12m高圣诞树、巨型胡桃夹子、圣诞老人等你打卡"></div><p align="center"><em>福康宁公园变身梦幻圣诞市集 约12m高圣诞树、巨型胡桃夹子、圣诞老人等你打卡</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2F20261125_ls_rws-4.jpg%3Fitok%3DpYrvsflF&q=75" alt="圣淘沙名胜世界圣诞庆典11月27日登场！10m高糖果圣诞树、韩流派对、Hello Kitty和Kuromi陪你欢庆佳节"></div><p align="center"><em>圣淘沙名胜世界圣诞庆典11月27日登场！10m高糖果圣诞树、韩流派对、Hello Kitty和Kuromi陪你欢庆佳节</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2F20261125_ls_conrad-singapore-marina-bay-christmas-market.jpg%3Fitok%3DFa44GvZx&q=75" alt="Conrad Singapore Marina Bay大厅变身圣诞集市！还有真人大小姜饼屋、节庆美食迎佳节"></div><p align="center"><em>Conrad Singapore Marina Bay大厅变身圣诞集市！还有真人大小姜饼屋、节庆美食迎佳节</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2F20261125_ls_suntec-city-_5.jpg%3Fitok%3DaEWIvQ6s&q=75" alt="新达城圣诞变身游乐场！The Powerpuff Girls和We Bare Bears陪你玩到12月底"></div><p align="center"><em>新达城圣诞变身游乐场！The Powerpuff Girls和We Bare Bears陪你玩到12月底</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_christmas-paris-baguette-cakes.jpg%3Fitok%3DdU3B7uAv&q=75" alt="Paris Baguette圣诞蛋糕颜值吸睛！聚餐甜点、送礼好选择"></div><p align="center"><em>Paris Baguette圣诞蛋糕颜值吸睛！聚餐甜点、送礼好选择</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_re-s-14.jpg%3Fitok%3D-EOW21TL&q=75" alt="Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&amp;S集团节庆美食$28.90起"></div><p align="center"><em>Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&amp;S集团节庆美食$28.90起</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-> 原文出處：[IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞](https://www.8world.com/travel/ikea-singapore-first-christmas-market-3366991)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

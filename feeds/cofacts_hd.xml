@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title><![CDATA[Cofacts 真的假的]]></title>
-  <updated>2026-12-13T09:07:41.039000+00:00</updated>
+  <updated>2026-12-13T09:25:52.748000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,28 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/cofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/28y9myp3ral5t</id>
+    <title><![CDATA[【一卡通電支帳務中心】代扣協議生效提醒]]></title>
+    <updated>2026-12-13T09:25:52.748000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>【一卡通電支帳務中心】代扣協議生效提醒
+</p>
+<p>您已成功授權「iOS app store商城」開通「iPASS MONEY 免密自動扣款」服務，首期扣款金額 NT$2,490 將於 45 分鐘後自動從您的綁定銀行帳戶劃扣，後續每月 13 日將自動續費。
+</p>
+<p>如未曾授權此協議，請務必於扣款前聯繫線上專員解除代扣綁定：
+</p>
+<p>協議解除專員 Line  ID:@439sxetm
+</p>
+<hr/>
+<p>原文出處：<a href="https://cofacts.tw/article/28y9myp3ral5t">Cofacts 真的假的</a><br/>授權條款：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）<br/>須署名並以相同方式分享（CC BY-SA 4.0）；資料由公民協作產生、真偽由社群查核，公開轉載前請自行到 cofacts.tw 確認最新授權條款。<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
+</p>]]></content>
+    <link href="https://cofacts.tw/article/28y9myp3ral5t"/>
+    <summary><![CDATA[【一卡通電支帳務中心】代扣協議生效提醒]]></summary>
+    <published>2026-12-13T09:25:52.748000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/y27lt40d28au</id>
     <title><![CDATA[卓榮泰不副署11法案1兆元不等、請問1兆元跑去哪裏。]]></title>
@@ -1281,23 +1303,5 @@
     <link href="https://cofacts.tw/article/3vjnjz4l43jsx"/>
     <summary><![CDATA[https://youtu.be/9By6r5-yW1A?is=0HPVU97qwy0EFLN4]]></summary>
     <published>2026-12-12T23:20:07.241000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/1t5qa1c5rqfxf</id>
-    <title><![CDATA[您已受邀加入“愛心以善為本計劃☁️”。請訪問以下鏈接，加入該OpenChat。]]></title>
-    <updated>2026-12-12T22:54:47.146000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>您已受邀加入“愛心以善為本計劃☁️”。請訪問以下鏈接，加入該OpenChat。
-</p>
-<p>https://line.me/ti/g2/cKFPtZd8F_ZXsr3rKHAkcI9yANNXwL32st7j3Q?utm_source=invitation&utm_medium=link_copy&utm_campaign=default
-</p>
-<hr/>
-<p>原文出處：<a href="https://cofacts.tw/article/1t5qa1c5rqfxf">Cofacts 真的假的</a><br/>授權條款：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）<br/>須署名並以相同方式分享（CC BY-SA 4.0）；資料由公民協作產生、真偽由社群查核，公開轉載前請自行到 cofacts.tw 確認最新授權條款。<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
-</p>]]></content>
-    <link href="https://cofacts.tw/article/1t5qa1c5rqfxf"/>
-    <summary><![CDATA[您已受邀加入“愛心以善為本計劃☁️”。請訪問以下鏈接，加入該OpenChat。]]></summary>
-    <published>2026-12-12T22:54:47.146000+00:00</published>
   </entry>
 </feed>

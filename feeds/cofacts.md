@@ -1,3 +1,19 @@
+### 【一卡通電支帳務中心】代扣協議生效提醒
+
+*2026-12-13 09:25｜Cofacts 真的假的（社群查核資料）*
+
+【一卡通電支帳務中心】代扣協議生效提醒
+
+您已成功授權「iOS app store商城」開通「iPASS MONEY 免密自動扣款」服務，首期扣款金額 NT$2,490 將於 45 分鐘後自動從您的綁定銀行帳戶劃扣，後續每月 13 日將自動續費。
+
+如未曾授權此協議，請務必於扣款前聯繫線上專員解除代扣綁定：
+
+協議解除專員 Line ID:@439sxetm
+
+> 原文出處：[【一卡通電支帳務中心】代扣協議生效提醒](https://cofacts.tw/article/28y9myp3ral5t)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 卓榮泰不副署11法案1兆元不等、請問1兆元跑去哪裏。
 
 *2026-12-13 09:07｜Cofacts 真的假的（社群查核資料）*
@@ -973,15 +989,3 @@ LINE
 https://youtu.be/9By6r5-yW1A?is=0HPVU97qwy0EFLN4
 
 > 原文出處：[https://youtu.be/9By6r5-yW1A?is=0HPVU97qwy0EFLN4](https://cofacts.tw/article/3vjnjz4l43jsx)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### 您已受邀加入“愛心以善為本計劃☁️”。請訪問以下鏈接，加入該OpenChat。
-
-*2026-12-12 22:54｜Cofacts 真的假的（社群查核資料）*
-
-您已受邀加入“愛心以善為本計劃☁️”。請訪問以下鏈接，加入該OpenChat。
-
-https://line.me/ti/g2/cKFPtZd8F_ZXsr3rKHAkcI9yANNXwL32st7j3Q?utm_source=invitation&utm_medium=link_copy&utm_campaign=default
-
-> 原文出處：[您已受邀加入“愛心以善為本計劃☁️”。請訪問以下鏈接，加入該OpenChat。](https://cofacts.tw/article/1t5qa1c5rqfxf)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準

@@ -1,3 +1,69 @@
+### 20岁男子下落不明 最后现身宏茂桥52街
+
+*2026-12-13 16:39｜標籤：失踪、missing person、宏茂桥、警方*
+
+一名20岁男子失踪，警方呼吁公众提供线索，协助寻找他的下落。警方今天（13日）发文告说，20岁的Ronald Htun最后一次被人看见，是在昨天（12日）下午4点左右，地点是宏茂桥52街第588A座组屋附近。他当时身穿绿色长袖外套和黑色裤子，脚穿黑色运动鞋，背着黑色背包。知情人士可拨打警方热线1800-255-0000，或通过警方网站（www.police.gov.sg/i-witness）提供线索。所有信息将严格保密。
+
+摘要：20岁男子Ronald Htun失踪，最后一次被人看见是在昨天（12日）下午4点左右，地点是宏茂桥52街第588A座组屋附近。
+
+他当时身穿绿色长袖外套和黑色裤子，脚穿黑色运动鞋，背着黑色背包。
+
+知情人士可拨打警方热线1800-255-0000或上网提供线索。所有信息将严格保密。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fappeal_for_info_ronald_htun.png%3Fitok%3D-u-61vL8&q=75)
+
+20岁男子Ronald Htun失踪，最后一次被人看见是在昨天（12日）下午4点左右，地点是宏茂桥52街第588A座组屋附近。 (图：新加坡警察部队)
+
+一名20岁男子失踪，警方呼吁公众提供线索，协助寻找他的下落。
+
+警方今天（13日）发文告说，20岁的Ronald Htun最后一次被人看见，是在昨天（12日）下午4点左右，地点是宏茂桥52街第588A座组屋附近。
+
+知情人士可拨打警方热线1800-255-0000，或通过警方网站（www.police.gov.sg/i-witness）提供线索。所有信息将严格保密。
+
+> 原文出處：[20岁男子下落不明 最后现身宏茂桥52街](https://www.8world.com/singapore/missing-man-ronald-htun-ang-mo-kio-3368546)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 柔佛取缔非法赛车扣押四辆车 包括一辆狮城注册汽车
+
+*2026-12-13 17:17｜標籤：非法赛车活动、illegal racing、柔佛州陆路交通局、JPJ*
+
+摘要：柔佛陆路交通局12日晚在依斯干达公主城美迪尼取缔非法赛车活动，扣押4辆车并发出263张违规通知书。
+
+执法人员检查90辆车，40辆被采取行动；其中一辆新加坡注册汽车被扣押，当局相信车内人员只是观赛。
+
+当局行动前已监视搜证1个月；部分司机逃离，车主将被传召协助调查。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_171746.png%3Fitok%3DKPfNAgsf&q=75)
+
+马来西亚柔佛州陆路交通局取缔非法赛车活动。（图：Facebook / JPJ Johor）
+
+马来西亚柔佛州陆路交通局取缔非法赛车活动，共扣押四辆车，包括一辆新加坡注册汽车，并发出263张违规通知书。
+
+马国《星报》报道，当局接到公众投诉后，昨晚（12日）在依斯干达公主城的美迪尼（Medini）展开执法行动。
+
+柔佛陆路交通局局长祖卡奈因（Zulkarnain Yasin）指出，执法人员检查了90辆车子，其中40辆被采取执法行动，并查获210项违规行为。
+
+一辆新加坡注册的汽车也被扣押，不过，当局相信车内人员只是到场观赛，并没有参与非法赛车活动。
+
+一些司机逃离现场，但执法人员已记下车牌号码，将传召车主协助调查。
+
+祖卡奈因透露，当局在展开行动前，已进行长达一个月的监视和搜证工作。
+
+调查发现，非法赛车活动通常在晚上11点到凌晨3点之间进行，地点较为偏僻，也吸引不少人到场围观。当局目前也在监视其他涉嫌进行非法赛车活动的地点。
+
+> 原文出處：[柔佛取缔非法赛车扣押四辆车 包括一辆狮城注册汽车](https://www.8world.com/southeast-asia/malaysia-illegal-racing-3368596)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 网贷公司遭曝光后变本加厉 扬言烧屋叫嚣“准备新灭火器”
 
 *2026-12-13 17:05｜標籤：网贷骗局、变本加厉、扬言烧屋、恐吓信、泼漆、人生安全威胁、投掷汽油弹*
@@ -424,38 +490,6 @@
 
 
 ---
-### 泰国曼谷空气污染预计加剧 当局吁明后两天居家办公
-
-*2026-12-13 15:30｜標籤：空气污染、居家办公、泰国曼谷、Bangkok、work from home*
-
-摘要：曼谷空气污染预计加剧，市政府呼吁机构14日和15日考虑安排员工居家办公。
-
-预测显示，曼谷至16日空气流通转差、风势微弱，PM2.5可能积聚；13日早上已有8个监测站达橙色警戒。
-
-居家办公非强制；市政府也呼吁公众少开车，并加强取缔黑烟车辆和管制工地扬尘。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_154642.png%3Fitok%3Dp3-XcFpi&q=75)
-
-泰国曼谷的空气污染预计加剧，曼谷市政府呼吁政府机构、私人企业和教育机构考虑在明天和后天（14日和15日）安排员工居家办公。
-
-泰国《民族报》报道，天气预测显示，曼谷从明天到星期三（16日）的空气流通情况将转差，加上风势微弱，可能导致PM2.5悬浮颗粒物积聚，影响公众健康。
-
-截至今天（13日）早上7点，曼谷有八个监测站的PM2.5浓度超出安全标准，达到可能影响健康的橙色警戒水平。
-
-曼谷市政府指出，居家办公并非强制性措施，各机构可根据实际运作情况自行决定。直接为公众提供服务，以及负责筹备王室火化仪式的政府部门则不受影响。
-
-市政府也呼吁公众少开车，尽量乘搭公共交通工具，同时避免进行会产生烟雾和粉尘的活动。
-
-市政府也会继续加强取缔排放黑烟的车辆，并管制建筑工地扬尘，以减少空气污染。
-
-> 原文出處：[泰国曼谷空气污染预计加剧 当局吁明后两天居家办公](https://www.8world.com/southeast-asia/thailand-bangkok-wfh-3368506)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 扎吉哈父亲逝世 享年78岁
 
 *2026-12-13 13:59｜標籤：主管回教事务代部长、扎吉哈、Zaqy bin Mohamad、丧事、回教社会发展理事会、mendaki*
@@ -760,29 +794,35 @@ Grab发言人答复《8视界新闻网》询问时表示，餐饮合作伙伴努
 
 
 ---
-### 柔佛取缔非法赛车扣押四辆车 包括一辆狮城注册汽车
+### 泰国曼谷空气污染预计加剧 当局吁明后两天居家办公
 
-*2026-12-13 17:17*
+*2026-12-13 15:30｜標籤：空气污染、居家办公、泰国曼谷、Bangkok、work from home*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_171746.png%3Fitok%3DKPfNAgsf&q=75)
+摘要：曼谷空气污染预计加剧，市政府呼吁机构14日和15日考虑安排员工居家办公。
 
-马来西亚柔佛州陆路交通局取缔非法赛车活动。（图：Facebook / JPJ Johor）
+预测显示，曼谷至16日空气流通转差、风势微弱，PM2.5可能积聚；13日早上已有8个监测站达橙色警戒。
 
-马来西亚柔佛州陆路交通局取缔非法赛车活动，共扣押四辆车，包括一辆新加坡注册汽车，并发出263张违规通知书。
+居家办公非强制；市政府也呼吁公众少开车，并加强取缔黑烟车辆和管制工地扬尘。
 
-马国《星报》报道，当局接到公众投诉后，昨晚（12日）在依斯干达公主城的美迪尼（Medini）展开执法行动。
+本摘要由AI辅助生成，仅供参考
 
-柔佛陆路交通局局长祖卡奈因（Zulkarnain Yasin）指出，执法人员检查了90辆车子，其中40辆被采取执法行动，并查获210项违规行为。
+---
 
-一辆新加坡注册的汽车也被扣押，不过，当局相信车内人员只是到场观赛，并没有参与非法赛车活动。
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_154642.png%3Fitok%3Dp3-XcFpi&q=75)
 
-一些司机逃离现场，但执法人员已记下车牌号码，将传召车主协助调查。
+泰国曼谷的空气污染预计加剧，曼谷市政府呼吁政府机构、私人企业和教育机构考虑在明天和后天（14日和15日）安排员工居家办公。
 
-祖卡奈因透露，当局在展开行动前，已进行长达一个月的监视和搜证工作。
+泰国《民族报》报道，天气预测显示，曼谷从明天到星期三（16日）的空气流通情况将转差，加上风势微弱，可能导致PM2.5悬浮颗粒物积聚，影响公众健康。
 
-调查发现，非法赛车活动通常在晚上11点到凌晨3点之间进行，地点较为偏僻，也吸引不少人到场围观。当局目前也在监视其他涉嫌进行非法赛车活动的地点。
+截至今天（13日）早上7点，曼谷有八个监测站的PM2.5浓度超出安全标准，达到可能影响健康的橙色警戒水平。
 
-> 原文出處：[柔佛取缔非法赛车扣押四辆车 包括一辆狮城注册汽车](https://www.8world.com/southeast-asia/malaysia-illegal-racing-3368596)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+曼谷市政府指出，居家办公并非强制性措施，各机构可根据实际运作情况自行决定。直接为公众提供服务，以及负责筹备王室火化仪式的政府部门则不受影响。
+
+市政府也呼吁公众少开车，尽量乘搭公共交通工具，同时避免进行会产生烟雾和粉尘的活动。
+
+市政府也会继续加强取缔排放黑烟的车辆，并管制建筑工地扬尘，以减少空气污染。
+
+> 原文出處：[泰国曼谷空气污染预计加剧 当局吁明后两天居家办公](https://www.8world.com/southeast-asia/thailand-bangkok-wfh-3368506)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1763,49 +1803,3 @@ UEFA Champions League
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F14%2Fistock-1417647975.jpg%3Fitok%3Dz59WaTI0&q=75)
 
 > 原文出處：[西甲：塞维利亚轻取马拉加](https://www.8world.com/sports/laliga-3363266)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 一场婚宴两个喜讯！霍启山完婚 霍启仁同场报喜：老婆预产期3月尾
-
-*2026-12-13 07:32｜標籤：霍启山、Eric Fok、霍启仁、Jeremy Fok*
-
-摘要：霍启山12日在香港湾仔君悦酒店与娜然举行私人结婚酒会，霍家再添喜事。
-
-婚宴结束后，霍启仁陪同怀孕中的泰籍太太Namfon现身，并亲口证实预产期在2027年3月尾。
-
-38岁的霍启仁与建筑师Namfon拍拖多年，2025年在云南玉龙雪山完婚，如今即将迎来宝宝。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-（综合讯）霍家这一天，喜事不止一桩。霍英东集团副主席、香港足球总会主席霍启山昨天（12日）与29岁俄蒙混血女星娜然，在香港湾仔君悦酒店 举行私人结婚酒会 。婚宴结束后，霍家三公子霍启仁陪同步履稳健、大腹便便的泰籍太太Namfon现身酒店大堂，大方让传媒拍照，还亲口证实太太预产期在2027年3月尾，一场婚宴，两个喜讯。
-
-婚宴结束后，霍启仁与怀孕多月的Namfon双双步出会场，站定让现场守候的传媒拍照。Namfon已明显腹大便便，但手脚依然纤幼，精神相当不错，霍启仁则全程在旁细心护航，尽显体贴。当在场记者纷纷上前恭喜即将荣升人父的霍启仁时，他随即展露灿烂笑容并礼貌回应：“Thank you”。
-
-被追问太太的预产期在何时，他亦大方报喜：“3月尾，好快。”至于问到腹中宝宝的性别，他则保持神秘未有回应，仅向传媒双手合十致谢，随即护送太太再次返回会场。
-
-现年38岁的霍启仁与泰国建筑师太太Namfon拍拖多年，感情稳定，2025年二人在云南玉龙雪山举行浪漫婚礼，正式结为夫妇。婚后二人积极造人，如今成功怀上爱情结晶品，预产期更落在明年3月底。适逢二哥霍启山大婚，霍家在短短数月内连环迎来喜事，可谓喜上加喜。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F20261212_ent_na-ran-eric-fok_01.jpg%3Fitok%3DyEfpbOpB&q=75" alt="霍启山、娜然香港大婚！霍启刚盛装到贺"></div><p align="center"><em>霍启山、娜然香港大婚！霍启刚盛装到贺</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F29%2F20261129_ent_eric-fok-narana-erdyneeva-1.jpg%3Fitok%3D_J945Myp&q=75" alt="霍启山获颁铜紫荆星章 晒全家福、娜然合照放闪，正式公开恋情登热搜"></div><p align="center"><em>霍启山获颁铜紫荆星章 晒全家福、娜然合照放闪，正式公开恋情登热搜</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F11%2F20261111_ent_naranaerdyneeva_ericfok.jpg%3Fitok%3D7icOdhsR&q=75" alt="霍启山、娜然喜帖曝光，12月12日香港办婚宴"></div><p align="center"><em>霍启山、娜然喜帖曝光，12月12日香港办婚宴</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F18%2F20260618_ent_narana-erdyneeva-eric-fok-1.jpg%3Fitok%3DhVcVjwXU&q=75" alt="《封神》娜然爆嫁相差14岁霍启山，传海南办婚礼！曾陪霍震霆庆80大寿"></div><p align="center"><em>《封神》娜然爆嫁相差14岁霍启山，传海南办婚礼！曾陪霍震霆庆80大寿</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-> 原文出處：[一场婚宴两个喜讯！霍启山完婚 霍启仁同场报喜：老婆预产期3月尾](https://www.8world.com/e-news/jeremy-fok-3368296)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準

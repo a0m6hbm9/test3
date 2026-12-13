@@ -1,6 +1,6 @@
 ### “威士特丹号”邮轮载近2,000名国际游客抵达西哈努克港
 
-*2026-12-11*
+*2026-12-11｜標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website*
 
 “威士特丹号”邮轮载近2,000名国际游客抵达西哈努克港
 
@@ -28,13 +28,13 @@
 
 中文编译: 英淑萍（Im Sopheap）
 
-> 原文出處：[“威士特丹号”邮轮载近2,000名国际游客抵达西哈努克港](https://cn.akp.gov.kh/post/detail/376)｜授權：版權屬柬埔寨新聞社（AKP）所有
+> 原文出處：[“威士特丹号”邮轮载近2,000名国际游客抵达西哈努克港](https://cn.akp.gov.kh/post/detail/376)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 柬埔寨呼吁加强对平民的保护并尊重国际法
 
-*2026-12-11*
+*2026-12-11｜標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website*
 
 柬埔寨呼吁在武装冲突中进一步加强对平民及人道主义工作人员的保护，并敦促各方遵守国际人道主义法，通过和平方式解决争端。
 
@@ -52,13 +52,13 @@
 
 中文编译: 英淑萍（Im Sopheap）
 
-> 原文出處：[柬埔寨呼吁加强对平民的保护并尊重国际法](https://cn.akp.gov.kh/post/detail/375)｜授權：版權屬柬埔寨新聞社（AKP）所有
+> 原文出處：[柬埔寨呼吁加强对平民的保护并尊重国际法](https://cn.akp.gov.kh/post/detail/375)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 德崇国际机场入选“世界最美机场”榜单
 
-*2026-12-11*
+*2026-12-11｜標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website*
 
 柬埔寨驻法国大使吕大卫阁下在其Facebook个人主页上宣布，柬埔寨德崇国际机场（Techo International Airport）荣获凡尔赛奖（Prix Versailles）认可，入选“世界最美机场”榜单。
 
@@ -82,13 +82,13 @@
 
 中文编译: 英淑萍（Im Sopheap）
 
-> 原文出處：[德崇国际机场入选“世界最美机场”榜单](https://cn.akp.gov.kh/post/detail/374)｜授權：版權屬柬埔寨新聞社（AKP）所有
+> 原文出處：[德崇国际机场入选“世界最美机场”榜单](https://cn.akp.gov.kh/post/detail/374)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 柬埔寨2026年前11个月国际贸易额突破695亿美元
 
-*2026-12-10*
+*2026-12-10｜標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website*
 
 柬埔寨2026年前11个月国际贸易额突破695亿美元
 
@@ -118,13 +118,13 @@
 
 中文编译: 英淑萍（Im Sopheap）
 
-> 原文出處：[柬埔寨2026年前11个月国际贸易额突破695亿美元](https://cn.akp.gov.kh/post/detail/373)｜授權：版權屬柬埔寨新聞社（AKP）所有
+> 原文出處：[柬埔寨2026年前11个月国际贸易额突破695亿美元](https://cn.akp.gov.kh/post/detail/373)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 俄罗斯汽车制造商GAZ集团有意在柬埔寨设立汽车组装厂
 
-*2026-12-10*
+*2026-12-10｜標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website*
 
 俄罗斯汽车制造商GAZ集团有意在柬埔寨设立汽车组装厂
 
@@ -144,13 +144,13 @@
 
 中文编译: 英淑萍（Im Sopheap）
 
-> 原文出處：[俄罗斯汽车制造商GAZ集团有意在柬埔寨设立汽车组装厂](https://cn.akp.gov.kh/post/detail/372)｜授權：版權屬柬埔寨新聞社（AKP）所有
+> 原文出處：[俄罗斯汽车制造商GAZ集团有意在柬埔寨设立汽车组装厂](https://cn.akp.gov.kh/post/detail/372)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 汽车和电子产业将助力柬埔寨于2029年顺利脱离最不发达国家行列
 
-*2026-12-10*
+*2026-12-10｜標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website*
 
 汽车和电子产业将助力柬埔寨于2029年顺利脱离最不发达国家行列
 
@@ -176,13 +176,13 @@ TH Automotive Manufacturing Co., Ltd.是一家100%由柬埔寨资本拥有的汽
 
 中文编译: 英淑萍（Im Sopheap）
 
-> 原文出處：[汽车和电子产业将助力柬埔寨于2029年顺利脱离最不发达国家行列](https://cn.akp.gov.kh/post/detail/371)｜授權：版權屬柬埔寨新聞社（AKP）所有
+> 原文出處：[汽车和电子产业将助力柬埔寨于2029年顺利脱离最不发达国家行列](https://cn.akp.gov.kh/post/detail/371)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 柬埔寨发展理事会11月份批准价值约10亿美元的新投资项目
 
-*2026-12-10*
+*2026-12-10｜標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website*
 
 柬埔寨发展理事会11月份批准价值约10亿美元的新投资项目
 
@@ -204,13 +204,13 @@ TH Automotive Manufacturing Co., Ltd.是一家100%由柬埔寨资本拥有的汽
 
 中文编译 : 英淑萍 （ Im Sopheap ）
 
-> 原文出處：[柬埔寨发展理事会11月份批准价值约10亿美元的新投资项目](https://cn.akp.gov.kh/post/detail/370)｜授權：版權屬柬埔寨新聞社（AKP）所有
+> 原文出處：[柬埔寨发展理事会11月份批准价值约10亿美元的新投资项目](https://cn.akp.gov.kh/post/detail/370)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 洪玛奈总理：柬埔寨欢迎与友好国家开展军事合作
 
-*2026-12-10*
+*2026-12-10｜標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website*
 
 洪玛奈总理：柬埔寨欢迎与友好国家开展军事合作
 
@@ -236,13 +236,13 @@ TH Automotive Manufacturing Co., Ltd.是一家100%由柬埔寨资本拥有的汽
 
 中文编译: 英淑萍（Im Sopheap）
 
-> 原文出處：[洪玛奈总理：柬埔寨欢迎与友好国家开展军事合作](https://cn.akp.gov.kh/post/detail/369)｜授權：版權屬柬埔寨新聞社（AKP）所有
+> 原文出處：[洪玛奈总理：柬埔寨欢迎与友好国家开展军事合作](https://cn.akp.gov.kh/post/detail/369)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 柬中“金龙-2026”联合军事演习圆满结束
 
-*2026-12-10*
+*2026-12-10｜標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website*
 
 柬中“金龙-2026”联合军事演习圆满结束
 
@@ -266,13 +266,13 @@ TH Automotive Manufacturing Co., Ltd.是一家100%由柬埔寨资本拥有的汽
 
 中文编译 : 英淑萍 （ Im Sopheap ）
 
-> 原文出處：[柬中“金龙-2026”联合军事演习圆满结束](https://cn.akp.gov.kh/post/detail/368)｜授權：版權屬柬埔寨新聞社（AKP）所有
+> 原文出處：[柬中“金龙-2026”联合军事演习圆满结束](https://cn.akp.gov.kh/post/detail/368)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 首相鼓励柬埔寨人民自豪地穿着传统高棉服饰
 
-*2026-12-08*
+*2026-12-08｜標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website*
 
 首相鼓励柬埔寨人民自豪地穿着传统高棉服饰
 
@@ -280,13 +280,13 @@ TH Automotive Manufacturing Co., Ltd.是一家100%由柬埔寨资本拥有的汽
 
 中文编译：英淑萍 (IM SOPHEAP)
 
-> 原文出處：[首相鼓励柬埔寨人民自豪地穿着传统高棉服饰](https://cn.akp.gov.kh/post/detail/367)｜授權：版權屬柬埔寨新聞社（AKP）所有
+> 原文出處：[首相鼓励柬埔寨人民自豪地穿着传统高棉服饰](https://cn.akp.gov.kh/post/detail/367)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 柬中高度评价排雷合作成果 续深化民生与安全领域协作
 
-*2026-02-12*
+*2026-02-12｜標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website*
 
 柬中高度评价排雷合作成果 续深化民生与安全领域协作
 
@@ -304,13 +304,13 @@ TH Automotive Manufacturing Co., Ltd.是一家100%由柬埔寨资本拥有的汽
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F12%2F3.jpg&q=75)
 
-> 原文出處：[柬中高度评价排雷合作成果 续深化民生与安全领域协作](https://cn.akp.gov.kh/post/detail/1)｜授權：版權屬柬埔寨新聞社（AKP）所有
+> 原文出處：[柬中高度评价排雷合作成果 续深化民生与安全领域协作](https://cn.akp.gov.kh/post/detail/1)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 汪文斌大使向2108户流离失所家庭提供援助物资
 
-*2026-04-12*
+*2026-04-12｜標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website*
 
 Single Featured Post
 
@@ -324,13 +324,13 @@ Single Featured Post
 
 俄罗斯汽车制造商GAZ集团有意在柬埔寨设立汽车组装厂
 
-> 原文出處：[汪文斌大使向2108户流离失所家庭提供援助物资](https://cn.akp.gov.kh/post/detail/74)｜授權：版權屬柬埔寨新聞社（AKP）所有
+> 原文出處：[汪文斌大使向2108户流离失所家庭提供援助物资](https://cn.akp.gov.kh/post/detail/74)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 洪玛奈首相会见亚投行行长兼董事会主席
 
-*2026-04-01*
+*2026-04-01｜標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website*
 
 Single Featured Post
 
@@ -356,13 +356,13 @@ Single Featured Post
 
 俄罗斯汽车制造商GAZ集团有意在柬埔寨设立汽车组装厂
 
-> 原文出處：[洪玛奈首相会见亚投行行长兼董事会主席](https://cn.akp.gov.kh/post/detail/60)｜授權：版權屬柬埔寨新聞社（AKP）所有
+> 原文出處：[洪玛奈首相会见亚投行行长兼董事会主席](https://cn.akp.gov.kh/post/detail/60)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 驻柬外交使节及国际组织代表赴菩萨省实地视察泰军侵犯行为
 
-*2026-03-27*
+*2026-03-27｜標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website*
 
 Single Featured Post
 
@@ -394,13 +394,13 @@ Single Featured Post
 
 俄罗斯汽车制造商GAZ集团有意在柬埔寨设立汽车组装厂
 
-> 原文出處：[驻柬外交使节及国际组织代表赴菩萨省实地视察泰军侵犯行为](https://cn.akp.gov.kh/post/detail/58)｜授權：版權屬柬埔寨新聞社（AKP）所有
+> 原文出處：[驻柬外交使节及国际组织代表赴菩萨省实地视察泰军侵犯行为](https://cn.akp.gov.kh/post/detail/58)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 碧占莫妮夫人向磅清扬省烈士家属移交新居
 
-*2026-03-09*
+*2026-03-09｜標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website*
 
 Single Featured Post
 
@@ -412,13 +412,13 @@ Single Featured Post
 
 俄罗斯汽车制造商GAZ集团有意在柬埔寨设立汽车组装厂
 
-> 原文出處：[碧占莫妮夫人向磅清扬省烈士家属移交新居](https://cn.akp.gov.kh/post/detail/35)｜授權：版權屬柬埔寨新聞社（AKP）所有
+> 原文出處：[碧占莫妮夫人向磅清扬省烈士家属移交新居](https://cn.akp.gov.kh/post/detail/35)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 洪森亲王会见法语国家国际组织秘书长
 
-*2026-03-02*
+*2026-03-02｜標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website*
 
 Single Featured Post
 
@@ -444,13 +444,13 @@ Single Featured Post
 
 俄罗斯汽车制造商GAZ集团有意在柬埔寨设立汽车组装厂
 
-> 原文出處：[洪森亲王会见法语国家国际组织秘书长](https://cn.akp.gov.kh/post/detail/27)｜授權：版權屬柬埔寨新聞社（AKP）所有
+> 原文出處：[洪森亲王会见法语国家国际组织秘书长](https://cn.akp.gov.kh/post/detail/27)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 洪玛奈首相会见新任联合国驻柬协调员
 
-*2026-03-02*
+*2026-03-02｜標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website*
 
 Single Featured Post
 
@@ -474,13 +474,13 @@ Single Featured Post
 
 俄罗斯汽车制造商GAZ集团有意在柬埔寨设立汽车组装厂
 
-> 原文出處：[洪玛奈首相会见新任联合国驻柬协调员](https://cn.akp.gov.kh/post/detail/26)｜授權：版權屬柬埔寨新聞社（AKP）所有
+> 原文出處：[洪玛奈首相会见新任联合国驻柬协调员](https://cn.akp.gov.kh/post/detail/26)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 洪玛奈首相出席和平委员会会议
 
-*2026-02-20*
+*2026-02-20｜標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website*
 
 Single Featured Post
 
@@ -508,13 +508,13 @@ Single Featured Post
 
 俄罗斯汽车制造商GAZ集团有意在柬埔寨设立汽车组装厂
 
-> 原文出處：[洪玛奈首相出席和平委员会会议](https://cn.akp.gov.kh/post/detail/16)｜授權：版權屬柬埔寨新聞社（AKP）所有
+> 原文出處：[洪玛奈首相出席和平委员会会议](https://cn.akp.gov.kh/post/detail/16)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 外交部向外国使节通报打击网络犯罪行动情况
 
-*2026-02-18*
+*2026-02-18｜標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website*
 
 Single Featured Post
 
@@ -544,4 +544,4 @@ Single Featured Post
 
 俄罗斯汽车制造商GAZ集团有意在柬埔寨设立汽车组装厂
 
-> 原文出處：[外交部向外国使节通报打击网络犯罪行动情况](https://cn.akp.gov.kh/post/detail/15)｜授權：版權屬柬埔寨新聞社（AKP）所有
+> 原文出處：[外交部向外国使节通报打击网络犯罪行动情况](https://cn.akp.gov.kh/post/detail/15)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準

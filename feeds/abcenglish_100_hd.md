@@ -1,3 +1,13 @@
+### US rallies honour Chinese chef killed in NYC subway attack
+
+*2026-12-13 09:26｜Rex Siu｜標籤：Protests and Demonstrations、Crime、Immigration*
+
+Thousands of demonstrators have turned out to rallies, marches and vigils across the US to honour a Chinese immigrant killed in New York City in a crime that has sparked global outrage.
+
+> 原文出處：[US rallies honour Chinese chef killed in NYC subway attack](https://www.abc.net.au/news/2026-12-13/us-rallies-honour-immigrant-jie-cai-liang-nyc-subway-attack/107494450)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Spinner Rocchiccioli's Test summer ends in injury heartbreak
 
 *2026-12-13 09:11｜Tom Wildie｜標籤：Cricket、Sport*
@@ -235,13 +245,3 @@ Tim Tszyu cops another devastating knockout, sent to the canvas three times in h
 The husband of a woman injured in a hit-run collision with an e-scooter while walking has described the treatment of his wife as "inhuman" as police hunt for the rider believed to be responsible.
 
 > 原文出處：[Police seek e-scooter rider after hit-and-run crash injures pedestrian](https://www.abc.net.au/news/2026-12-13/appeal-after-escooter-hit-run-crash/107493814)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Tasmania Police increasing patrols to target shoplifting, damage
-
-*2026-12-13 00:36｜Bec Pridham and Kelsey Reid｜標籤：Crime Prevention、Crime、Shopping District and High Street、Shopping、Police、Youth Crime*
-
-A Tasmanian shopkeeper says theft and antisocial behaviour is getting worse, as police reveal reports of shoplifting have risen across the state.
-
-> 原文出處：[Tasmania Police increasing patrols to target shoplifting, damage](https://www.abc.net.au/news/2026-12-13/shoplifting-anti-social-behaviour-police-increase-patrols/107493690)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準

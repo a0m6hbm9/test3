@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title><![CDATA[ABC News English（澳洲廣播公司英文）]]></title>
-  <updated>2026-12-13T09:11:48+00:00</updated>
+  <updated>2026-12-13T09:26:21+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,25 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-13/us-rallies-honour-immigrant-jie-cai-liang-nyc-subway-attack/107494450</id>
+    <title><![CDATA[US rallies honour Chinese chef killed in NYC subway attack]]></title>
+    <updated>2026-12-13T09:26:21+00:00</updated>
+    <author>
+      <name>Rex Siu</name>
+    </author>
+    <content type="html"><![CDATA[<p>Thousands of demonstrators have turned out to rallies, marches and vigils across the US to honour a Chinese immigrant killed in New York City in a crime that has sparked global outrage.
+</p>
+<hr/>
+<p>原文出處：<a href="https://www.abc.net.au/news/2026-12-13/us-rallies-honour-immigrant-jie-cai-liang-nyc-subway-attack/107494450">ABC News English（澳洲廣播公司英文）</a><br/>授權條款：版權屬澳洲廣播公司（ABC）及公眾<br/>ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。<br/>公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-13/us-rallies-honour-immigrant-jie-cai-liang-nyc-subway-attack/107494450"/>
+    <summary><![CDATA[Thousands of demonstrators have turned out to rallies, marches and vigils across the US to honour a Chinese immigrant killed in New York City in a crime that has sparked global outrage.]]></summary>
+    <category term="Protests and Demonstrations"/>
+    <category term="Crime"/>
+    <category term="Immigration"/>
+    <published>2026-12-13T09:26:21+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-13/cricket-rocchiccioli-injury-out-of-test-series/107494548</id>
     <title><![CDATA[Spinner Rocchiccioli's Test summer ends in injury heartbreak]]></title>
@@ -442,27 +461,5 @@
     <summary><![CDATA[The husband of a woman injured in a hit-run collision with an e-scooter while walking has described the treatment of his wife as "inhuman" as police hunt for the rider believed to be responsible.]]></summary>
     <category term="Road Accidents and Incidents"/>
     <published>2026-12-13T00:41:27+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-13/shoplifting-anti-social-behaviour-police-increase-patrols/107493690</id>
-    <title><![CDATA[Tasmania Police increasing patrols to target shoplifting, damage]]></title>
-    <updated>2026-12-13T00:36:49+00:00</updated>
-    <author>
-      <name>Bec Pridham and Kelsey Reid</name>
-    </author>
-    <content type="html"><![CDATA[<p>A Tasmanian shopkeeper says theft and antisocial behaviour is getting worse, as police reveal reports of shoplifting have risen across the state.
-</p>
-<hr/>
-<p>原文出處：<a href="https://www.abc.net.au/news/2026-12-13/shoplifting-anti-social-behaviour-police-increase-patrols/107493690">ABC News English（澳洲廣播公司英文）</a><br/>授權條款：版權屬澳洲廣播公司（ABC）及公眾<br/>ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。<br/>公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-13/shoplifting-anti-social-behaviour-police-increase-patrols/107493690"/>
-    <summary><![CDATA[A Tasmanian shopkeeper says theft and antisocial behaviour is getting worse, as police reveal reports of shoplifting have risen across the state.]]></summary>
-    <category term="Crime Prevention"/>
-    <category term="Crime"/>
-    <category term="Shopping District and High Street"/>
-    <category term="Shopping"/>
-    <category term="Police"/>
-    <category term="Youth Crime"/>
-    <published>2026-12-13T00:36:49+00:00</published>
   </entry>
 </feed>

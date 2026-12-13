@@ -2,7 +2,7 @@
 
 *2026-12-13 15:45｜BERNAMA｜標籤：警方申请延扣7持枪械菲籍男子 赛夫丁：援引移民法令扩大调查、news malaysia*
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/c80d46cd2f58c1e7cb51eabc565c78e46b1e4d0aed37d?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc80d46cd2f58c1e7cb51eabc565c78e46b1e4d0aed37d&q=75)
 
 （打巴13日马新社讯）内政部长拿督斯里赛夫丁纳苏申指出，警方将申请延长7名在沙巴东海岸落网的菲律宾籍男子的扣留期限，有关期限于今日届满。
 
@@ -22,7 +22,7 @@
 
 军方起获多种枪械及装备，包括M16步枪、IWI Galil ACE-N 22步枪及M4型榴弹发射器、3把手枪、手枪弹匣、3件防弹衣及一把巴冷刀。
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/2a8beaef9ca78cb342afaed15e10b1c76b1e23ac7d627-medium?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F654486e25efc83f09f4daf61c608f35a6b1e38b0429a5-medium&q=75)
 
 > 原文出處：[警方申请延扣7持枪械菲籍男子 赛夫丁：援引移民法令扩大调查](https://bernama.com/man/news.php?id=2647567)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有｜自動轉載整理，如有出入以原文為準
 
@@ -32,7 +32,7 @@
 
 *2026-12-13 14:18｜BERNAMA｜標籤：扩大柴油补贴至慈善宗教组织·安华：执法津贴增至300令吉、news malaysia*
 
-![](https://web14.bernama.com/storage/photos/654486e25efc83f09f4daf61c608f35a6b1e38b0429a5)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F654486e25efc83f09f4daf61c608f35a6b1e38b0429a5&q=75)
 
 （吧巴13日马新社讯）首相拿督斯里安华指出，政府将柴油补贴管制系统（SKDS）的补贴范围扩大至慈善与福利组织，包括清真寺、教堂及非伊斯兰宗教场所等宗教团体。
 
@@ -56,8 +56,6 @@
 
 在会上，安华也宣布，昌明政府同意在吧巴兴建一座体育综合中心，为当地居民提供体育及休闲设施，因此他要求青年及体育部、经济部，以及绩效加速与协调单位（PACU）加快落实有关计划。
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/2a8beaef9ca78cb342afaed15e10b1c76b1e23ac7d627-medium?w=800&ssl=1&quality=75)
-
 > 原文出處：[扩大柴油补贴至慈善宗教组织·安华：执法津贴增至300令吉](https://bernama.com/man/news.php?id=2647531)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -66,7 +64,7 @@
 
 *2026-12-13 14:29｜BERNAMA｜標籤：法米：砂盟胜选增强联邦政局稳定·安华近期会晤砂总理加强双方合作、news malaysia*
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/84c44148e1fc38a8ad1741c5dbf3336e6b1e1f9708519?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F84c44148e1fc38a8ad1741c5dbf3336e6b1e1f9708519&q=75)
 
 （吉隆坡13日马新社讯）昌明政府发言人兼通讯部长拿督斯里法米指出，砂拉越政党联盟（GPS）在第13届砂拉越州选举大胜，让人们对联邦层面的政治稳定能够维持至本届任期结束充满信心。
 
@@ -102,7 +100,7 @@
 
 *2026-12-13 11:23｜BERNAMA｜標籤：阿邦佐哈里宣誓就任砂拉越总理、news malaysia*
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/34effbaa6f40f6c5bd718633b53bf7616b1e0fa78bac2?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F34effbaa6f40f6c5bd718633b53bf7616b1e0fa78bac2&q=75)
 
 （古晋13日马新社讯）随着砂拉越政党联盟（GPS）在第13届砂拉越州选举取得胜利，该联盟主席丹斯里阿邦佐哈里今日宣誓就任砂拉越总理。
 
@@ -122,11 +120,43 @@
 
 
 ---
+### 军机运毒案复杂且嫌犯众多·内长：援引SOSMA延长扣留期
+
+*2026-12-13 17:25｜BERNAMA｜標籤：军机运毒案复杂且嫌犯众多·内长：援引SOSMA延长扣留期、news malaysia*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F951719e6d020a76e35f4beb5577f60996b1e647f08bf7&q=75)
+
+（打巴13日马新社讯）内政部长拿督斯里赛夫丁纳苏申指出，警方在调查军机运毒案件中援引2012年国家安全罪行（特别措施）法令（SOSMA），主要是因为案件复杂，不仅涉及跨境毒品分销网络，也牵涉众多嫌犯。
+
+他说，在一般程序下，最长14天的延扣期限不足以让警方完成这宗备受关注案件的调查。
+
+他说，调查发现，该犯罪集团的毒品分销网络也涉及海外市场，因此警方必须进行跨境协调，耗费时间才能完成调查报告。
+
+“发生这类事件时，警方需要超过一般的14天延扣期限，即7天再延扣7天。
+
+“如果扣留期太短，警方难以取得最理想的调查成果。因此，我们必须援引SOSMA等其他法令条文，以获得更长的扣留期限，即28天。”
+
+他今日出席当地昌明领养村计划后，在记者会上这么说。
+
+针对被列为该犯罪集团幕后主谋的一对夫妇已潜逃海外，赛夫丁指出，警方已掌握两人的行踪，但为免影响调查，不便透露详情。
+
+“我们目前还不需要申请国际刑警组织的红色通缉令，因为他们的行踪仍在警方掌握之中。只要与邻国执法单位保持密切合作，例如在大卫乌丁案件中，与印尼警方分享他们的行踪情报，以追踪嫌犯，我有信心警方能够逮捕他们。”
+
+截至目前，警方已扣留27人，即9名空军军官及人员、2名监狱人员、1名关税局官员及15名公众人士，其中一人是外国公民，另包括幕后主谋大卫乌丁。
+
+另外两名主谋，即丈夫纳兹里费沙及妻子努鲁莱达，目前仍在追查中。
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F654486e25efc83f09f4daf61c608f35a6b1e38b0429a5-medium&q=75)
+
+> 原文出處：[军机运毒案复杂且嫌犯众多·内长：援引SOSMA延长扣留期](https://bernama.com/man/news.php?id=2647610)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 联邦沙巴良好关系推动发展·安华：已批准15亿临时拨款
 
 *2026-12-13 15:04｜BERNAMA｜標籤：联邦沙巴良好关系推动发展·安华：已批准15亿临时拨款、news malaysia*
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/38cbd4594ae64b35b730607532e7afdf6b1e436e214e8?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F38cbd4594ae64b35b730607532e7afdf6b1e436e214e8&q=75)
 
 （吧巴13日马新社讯）首相拿督斯里安华指出，联邦政府与沙巴州政府保持良好关系及紧密合作，不仅简化行政事务，也带动发展拨款增加及加快落实延误项目。
 
@@ -148,7 +178,7 @@
 
 他坦言，并非所有问题都能在短时间内解决，尽管目前持续采取措施应对这些问题。
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/2a8beaef9ca78cb342afaed15e10b1c76b1e23ac7d627-medium?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F654486e25efc83f09f4daf61c608f35a6b1e38b0429a5-medium&q=75)
 
 > 原文出處：[联邦沙巴良好关系推动发展·安华：已批准15亿临时拨款](https://bernama.com/man/news.php?id=2647535)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有｜自動轉載整理，如有出入以原文為準
 
@@ -160,7 +190,7 @@
 
 砂州内阁阵容尚未敲定·阿邦佐哈里：近期公布
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/2a8beaef9ca78cb342afaed15e10b1c76b1e23ac7d627?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2a8beaef9ca78cb342afaed15e10b1c76b1e23ac7d627&q=75)
 
 （古晋13日马新社讯）砂拉越总理丹斯里阿邦佐哈里指出，新一届砂拉越州内阁阵容尚未敲定，并会在近期内公布。
 
@@ -178,11 +208,11 @@
 
 RelatedNews Recommended
 
+军机运毒案复杂且嫌犯众多·内长：援引SOSMA延长扣留期
+
 警方申请延扣7持枪械菲籍男子 赛夫丁：援引移民法令扩大调查
 
 联邦沙巴良好关系推动发展·安华：已批准15亿临时拨款
-
-扩大柴油补贴至慈善宗教组织·安华：执法津贴增至300令吉
 
 > 原文出處：[砂州内阁阵容尚未敲定·阿邦佐哈里：近期公布](https://bernama.com/man/news.php?id=2647495)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有｜自動轉載整理，如有出入以原文為準
 
@@ -192,7 +222,7 @@ RelatedNews Recommended
 
 *2026-12-13 12:21｜BERNAMA｜標籤：倪可敏今考察北京雄安新区·推动马中城市规划交流合作、news malaysia*
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/bc4cf540ab8e4250d069766415bb15356b1e1d1e211c2?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fbc4cf540ab8e4250d069766415bb15356b1e1d1e211c2&q=75)
 
 （吉隆坡13日马新社讯）房屋及地方政府部长倪可敏今日抵达北京后，随即前往中国河北省雄安新区考察，深入了解当地在智慧城市、城市规划、公共交通导向型发展（TOD）及宜居社区建设方面的经验，以推动马中两国在城市规划领域的专业交流与合作。
 
@@ -224,7 +254,7 @@ RelatedNews Recommended
 
 *2026-12-13 11:54｜BERNAMA｜標籤：法米明日访新加坡商讨网络安全·马新印探讨社媒平台不配合挑战、news malaysia*
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/1b655e90b15bb0d9f026b55a24e991cb6b02bc4b641dd?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F1b655e90b15bb0d9f026b55a24e991cb6b02bc4b641dd&q=75)
 
 （吉隆坡13日马新社讯）昌明政府发言人兼通讯部长拿督斯里法米明日将前往新加坡进行为期一天的访问，与新加坡及印尼同僚会面，探讨如何加强区域社会的互联网安全。
 
@@ -262,7 +292,7 @@ RelatedNews Recommended
 
 布拉甲州席成绩今揭晓·砂盟原任议员成功守土
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/42f83dd5464eb6a9a3901c0cad57d0415f1fb0f929b46?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F42f83dd5464eb6a9a3901c0cad57d0415f1fb0f929b46&q=75)
 
 （古晋13日马新社讯）根据选举委员会资料，砂拉越政党联盟（GPS）在第13届砂拉越州选举中赢得布拉甲州议席。
 
@@ -276,47 +306,13 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
+军机运毒案复杂且嫌犯众多·内长：援引SOSMA延长扣留期
+
 警方申请延扣7持枪械菲籍男子 赛夫丁：援引移民法令扩大调查
 
 联邦沙巴良好关系推动发展·安华：已批准15亿临时拨款
-
-扩大柴油补贴至慈善宗教组织·安华：执法津贴增至300令吉
 
 > 原文出處：[布拉甲州席成绩今揭晓·砂盟原任议员成功守土](https://bernama.com/man/news.php?id=2647465)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 张健仁接受败选暂别州议会 · 继续政治斗争发挥制衡作用
-
-*2026-12-12 22:50｜BERNAMA｜標籤：张健仁接受败选暂别州议会 · 继续政治斗争发挥制衡作用、news malaysia*
-
-张健仁接受败选暂别州议会 · 继续政治斗争发挥制衡作用
-
-![](https://i3.wp.com/web14.bernama.com/storage/photos/38d7d7fd8aaf79be394139037f3175696b1d5e1eb946b?w=800&ssl=1&quality=75)
-
-（古晋12日马新社讯）砂拉越民主行动党主席张健仁坦然接受在第13届砂州选举攻打哥打圣淘沙州议席落败的结果，并指担任人民代议士约20年后，如今是时候暂时告别州议会舞台。
-
-他说：“我尊重人民的决定，并将暂时告别州议会舞台，但仍将继续政治斗争，我将专注于在国会的角色。”
-
-他今晚在砂行动党总部观看非正式成绩后，对媒体这么说。
-
-张健仁说，本次败选不会阻碍他继续扮演制衡州政府的角色。
-
-他说：“尽管我无法在州议会发言，但我们拥有方式表达意见，我仍可在外扮演制衡角色。”
-
-代表砂拉越政党联盟（砂盟）出战哥打圣淘沙州席的人联党候选人叶耀星获得1万1925票，以875张多数票击败张健仁（1万1050票）及肯雅兰全民党候选人吕增兴（315票），在三角战中成功守土。
-
-哥打圣淘沙州议席自2006年设立以来，一直由张健仁担任州议员，直至他在上届州选转战浮罗岸，行动党改派江峰年上阵，惟不敌叶耀星。
-
-RelatedNews Recommended
-
-警方申请延扣7持枪械菲籍男子 赛夫丁：援引移民法令扩大调查
-
-联邦沙巴良好关系推动发展·安华：已批准15亿临时拨款
-
-扩大柴油补贴至慈善宗教组织·安华：执法津贴增至300令吉
-
-> 原文出處：[张健仁接受败选暂别州议会 · 继续政治斗争发挥制衡作用](https://bernama.com/man/news.php?id=2647365)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -326,7 +322,7 @@ RelatedNews Recommended
 
 安华致电阿邦佐恭贺胜选 · 联邦与砂政府保持良好关系
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/41db7278d8a98b4ed533ee116b716dab6b1d6d7634d25?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F41db7278d8a98b4ed533ee116b716dab6b1d6d7634d25&q=75)
 
 （古晋12日马新社讯）砂拉越看守总理丹斯里阿邦佐哈里接获首相拿督斯里安华的来电，祝贺其领导的砂拉越政党联盟（砂盟）在第13届砂拉越州选举中胜出。
 
@@ -344,11 +340,11 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
+军机运毒案复杂且嫌犯众多·内长：援引SOSMA延长扣留期
+
 警方申请延扣7持枪械菲籍男子 赛夫丁：援引移民法令扩大调查
 
 联邦沙巴良好关系推动发展·安华：已批准15亿临时拨款
-
-扩大柴油补贴至慈善宗教组织·安华：执法津贴增至300令吉
 
 > 原文出處：[安华致电阿邦佐恭贺胜选 · 联邦与砂政府保持良好关系](https://bernama.com/man/news.php?id=2647388)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有｜自動轉載整理，如有出入以原文為準
 
@@ -360,7 +356,7 @@ RelatedNews Recommended
 
 安全后勤问题致票箱未能运出·选委会：布拉甲成绩延迟公布
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/69fc28315be8e52c0892bb1a4b9e9e0c6b1d5efd8bc7f?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F69fc28315be8e52c0892bb1a4b9e9e0c6b1d5efd8bc7f&q=75)
 
 （古晋12日马新社讯）选举委员会主席拿督斯里南兰哈伦说，第13届砂拉越州选举布拉甲（Belaga）州议席的成绩今晚未能公布，是由于选举工作人员的安全和后勤问题，影响票箱运送至计票中心所致。
 
@@ -376,45 +372,47 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
+军机运毒案复杂且嫌犯众多·内长：援引SOSMA延长扣留期
+
 警方申请延扣7持枪械菲籍男子 赛夫丁：援引移民法令扩大调查
 
 联邦沙巴良好关系推动发展·安华：已批准15亿临时拨款
-
-扩大柴油补贴至慈善宗教组织·安华：执法津贴增至300令吉
 
 > 原文出處：[安全后勤问题致票箱未能运出·选委会：布拉甲成绩延迟公布](https://bernama.com/man/news.php?id=2647368)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
-### 联邦火箭代表续加强与砂政府合作·陆兆福：维护民利推动砂州发展
+### 张健仁接受败选暂别州议会 · 继续政治斗争发挥制衡作用
 
-*2026-12-12 23:04｜BERNAMA｜標籤：联邦火箭代表续加强与砂政府合作·陆兆福：维护民利推动砂州发展、news malaysia*
+*2026-12-12 22:50｜BERNAMA｜標籤：张健仁接受败选暂别州议会 · 继续政治斗争发挥制衡作用、news malaysia*
 
-联邦火箭代表续加强与砂政府合作·陆兆福：维护民利推动砂州发展
+张健仁接受败选暂别州议会 · 继续政治斗争发挥制衡作用
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/03e4125413606ebcab0ebfdc7b32c389692af2149c315?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F38d7d7fd8aaf79be394139037f3175696b1d5e1eb946b&q=75)
 
-（古晋12日马新社讯）民主行动党秘书长陆兆福说，在联邦政府的行动党代表致力继续加强与砂拉越州政府的合作，以维护人民利益及推动砂州发展。
+（古晋12日马新社讯）砂拉越民主行动党主席张健仁坦然接受在第13届砂州选举攻打哥打圣淘沙州议席落败的结果，并指担任人民代议士约20年后，如今是时候暂时告别州议会舞台。
 
-他发文告说，联邦政府和砂州政府之间的关系，将继续以联邦主义精神及相互尊重为基础。
+他说：“我尊重人民的决定，并将暂时告别州议会舞台，但仍将继续政治斗争，我将专注于在国会的角色。”
 
-“这项承诺将得以延续，并以过去4年来建立的联邦主义精神和相互尊重为基础。”
+他今晚在砂行动党总部观看非正式成绩后，对媒体这么说。
 
-兼任交通部长的陆兆福也恭贺砂拉越看守总理丹斯里阿邦佐哈里，获得人民赋予重大委托，继续领导州政府。
+张健仁说，本次败选不会阻碍他继续扮演制衡州政府的角色。
 
-他也感谢选民对3名行动党候选人，即俞利文（峇都林当）、江峰年（浮罗岸）及杨薇讳（朋岭）予以信任，以在砂州议会代表选民的利益。
+他说：“尽管我无法在州议会发言，但我们拥有方式表达意见，我仍可在外扮演制衡角色。”
 
-也是芙蓉区国会议员的陆兆福希望这3名中选的候选人，能传达各自选区选民的心声，确保人民利益持续获得关注，并相信他们将尽责履行人民赋予的委托，以及以建设性的方式扮演制衡角色，维护人民利益。
+代表砂拉越政党联盟（砂盟）出战哥打圣淘沙州席的人联党候选人叶耀星获得1万1925票，以875张多数票击败张健仁（1万1050票）及肯雅兰全民党候选人吕增兴（315票），在三角战中成功守土。
+
+哥打圣淘沙州议席自2006年设立以来，一直由张健仁担任州议员，直至他在上届州选转战浮罗岸，行动党改派江峰年上阵，惟不敌叶耀星。
 
 RelatedNews Recommended
+
+军机运毒案复杂且嫌犯众多·内长：援引SOSMA延长扣留期
 
 警方申请延扣7持枪械菲籍男子 赛夫丁：援引移民法令扩大调查
 
 联邦沙巴良好关系推动发展·安华：已批准15亿临时拨款
 
-扩大柴油补贴至慈善宗教组织·安华：执法津贴增至300令吉
-
-> 原文出處：[联邦火箭代表续加强与砂政府合作·陆兆福：维护民利推动砂州发展](https://bernama.com/man/news.php?id=2647362)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有｜自動轉載整理，如有出入以原文為準
+> 原文出處：[张健仁接受败选暂别州议会 · 继续政治斗争发挥制衡作用](https://bernama.com/man/news.php?id=2647365)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -422,7 +420,7 @@ RelatedNews Recommended
 
 *2026-12-12 12:13｜BERNAMA｜標籤：拉赫蒙结束访问离马、news malaysia*
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/5f815765956867a5f5c05508e026d7276b1cc9c1e4dc3?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5f815765956867a5f5c05508e026d7276b1cc9c1e4dc3&q=75)
 
 （雪邦12日马新社讯）塔吉克斯坦总统拉赫蒙结束对马来西亚为期3天的正式访问，今日乘专机离马。
 
@@ -452,7 +450,7 @@ RelatedNews Recommended
 
 *2026-12-11 18:07｜BERNAMA｜標籤：安华：大马支持塔吉克提议·参与工业园及贸易物流枢纽、news malaysia*
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/57860f39b70a24208234dd8ec3af7f746b1b9eaa0d750?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57860f39b70a24208234dd8ec3af7f746b1b9eaa0d750&q=75)
 
 （布城11日马新社讯）马来西亚同意支持塔吉克斯坦的提议，以参与开发该国自由经济区内的工业园及贸易物流枢纽，并在杜尚别设立贸易商行，从而加强双边经济合作。
 
@@ -492,7 +490,7 @@ RelatedNews Recommended
 
 *2026-12-12 09:14｜BERNAMA｜標籤：马塔加强穆斯林世界合作 · 安华：齐推动阿富汗和平【视频】、news malaysia*
 
-![](https://web14.bernama.com/storage/photos/27f7537133035338c831683bb0f420276b1b805098f92)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F27f7537133035338c831683bb0f420276b1b805098f92&q=75)
 
 （布城11日马新社讯）马来西亚与塔吉克斯坦秉持坚定且有原则的共同立场，谴责以色列每日在加沙和巴勒斯坦的暴行。
 
@@ -518,7 +516,7 @@ RelatedNews Recommended
 
 *2026-12-11 12:54｜BERNAMA｜標籤：安华拉赫蒙敲定合作方向 · 冀明上半年落实议定事项、news malaysia*
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/2337327f5e27e3ecae231eed3d7793ad6b1b7f5df3ee1?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2337327f5e27e3ecae231eed3d7793ad6b1b7f5df3ee1&q=75)
 
 （布城11日马新社讯）塔吉克斯坦有意在伊斯兰金融、数码经济、互联互通、培训及高等教育交流方面，扩大与马来西亚的合作。
 
@@ -548,7 +546,7 @@ RelatedNews Recommended
 
 *2026-12-11 10:28｜BERNAMA｜標籤：安华与塔总统拉赫蒙四眼会谈 · 探讨能源矿产及数码领域合作、news malaysia*
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/63f74ae6740f97943f10fe2be5f9f3d96b1b5fc004477?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F63f74ae6740f97943f10fe2be5f9f3d96b1b5fc004477&q=75)
 
 （布城11日马新社讯）首相拿督斯里安华今日在首相署，与塔吉克斯坦总统拉赫蒙举行四眼会谈。
 

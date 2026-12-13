@@ -1,3 +1,13 @@
+### Trump plays down reports of possible US military action against Cuba
+
+*2026-12-13 09:19｜標籤：News*
+
+Trump says the US is not considering immediate military action against Cuba, as President Miguel Diaz-Canel warns of a growing threat and says the island is strengthening its defenses.
+
+> 原文出處：[Trump plays down reports of possible US military action against Cuba](https://www.dw.com/en/trump-plays-down-reports-of-possible-us-military-action-against-cuba/a-80211462?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Serbian prosecutors probe deadly blast at explosives factory
 
 *2026-12-13 08:44｜標籤：News*
@@ -185,16 +195,6 @@ Migrants and refugees have long been targets of the far-right Alternative for Ge
 The number of homeless people continues to rise in Germany’s two biggest cities, Hamburg and Berlin. Migrants from EU states are disproportionately represented among those living rough.
 
 > 原文出處：[Homeless EU citizens in Germany face deportation push](https://www.dw.com/en/homeless-eu-citizens-in-germany-face-deportation-push/a-80204424?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### India, Canada seek to rebuild ties after 2023 killing, diplomatic spat
-
-*2026-12-12 14:06｜標籤：World*
-
-Indian Prime Minister Narendra Modi's visit to Canada signals an effort to reset ties between the two governments. But tensions remain after the 2023 killing of a Sikh separatist sparked security concerns in Canada.
-
-> 原文出處：[India, Canada seek to rebuild ties after 2023 killing, diplomatic spat](https://www.dw.com/en/india-canada-seek-to-rebuild-ties-after-2023-killing-diplomatic-spat/a-80208203?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

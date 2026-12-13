@@ -28,13 +28,13 @@ Ahead of the release of his 10-year plan on Thursday, the prime minister gives s
 
 
 ---
-### Christmas rail travel and last day for post: Your essential guide to the festive period
+### Christmas travel and last day for post: Your essential guide to the festive period
 
 *2026-12-13 00:10*
 
 From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.
 
-> 原文出處：[Christmas rail travel and last day for post: Your essential guide to the festive period](https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Christmas travel and last day for post: Your essential guide to the festive period](https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

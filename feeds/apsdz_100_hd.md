@@ -2,7 +2,7 @@
 
 *2026-12-12*
 
-![](https://i3.wp.com/www.aps.dz/cn/assets/article/aff7d89d6b9e9e3ce52269809676cb0a.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Faff7d89d6b9e9e3ce52269809676cb0a.webp&q=75)
 
 2026年十二月12日 周六 18:09
 
@@ -16,7 +16,7 @@
 
 *2026-12-10*
 
-![](https://i3.wp.com/www.aps.dz/cn/assets/article/6097b8ad0421fa3ac4cb3ffca61c7b96.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F6097b8ad0421fa3ac4cb3ffca61c7b96.webp&q=75)
 
 1960年12月11日示威游行：对殖民者荒谬论调的有力回击
 
@@ -32,7 +32,7 @@
 
 *2026-12-10*
 
-![](https://i3.wp.com/www.aps.dz/cn/assets/article/6097b8ad0421fa3ac4cb3ffca61c7b96.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F6097b8ad0421fa3ac4cb3ffca61c7b96.webp&q=75)
 
 共和国总统纪念1960年12月11日示威游行66周年致辞
 
@@ -74,7 +74,7 @@
 
 *2026-12-12*
 
-![](https://i3.wp.com/www.aps.dz/cn/assets/article/6f8adefd2bbe0572e9daf3ddcd08a2d4.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F6f8adefd2bbe0572e9daf3ddcd08a2d4.webp&q=75)
 
 阿尔及利亚在环境保护方面的经验获得联合国、非洲联盟和阿拉伯国家联盟的赞扬
 
@@ -90,7 +90,7 @@
 
 *2026-12-12*
 
-![](https://i3.wp.com/www.aps.dz/cn/assets/article/53b8a396c80901c86f957c25bc11ec3d.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F53b8a396c80901c86f957c25bc11ec3d.webp&q=75)
 
 马赫福德·奥格巴被任命为阿尔及利亚投资促进局代理总局长，负责该机构的日常管理工作
 
@@ -106,7 +106,7 @@
 
 *2026-12-12*
 
-![](https://i3.wp.com/www.aps.dz/cn/assets/article/20d2d73cc4a3807189d14d6052bceb51.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F20d2d73cc4a3807189d14d6052bceb51.webp&q=75)
 
 阿尔及利亚参加非洲联盟常驻代表委员会第53届常规会议的工作
 
@@ -122,7 +122,7 @@
 
 *2026-12-12*
 
-![](https://i3.wp.com/www.aps.dz/cn/assets/article/dac801d2e985d94cb884e67535112279.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fdac801d2e985d94cb884e67535112279.webp&q=75)
 
 在阿尔及尔，“阿尔及利亚与非洲关系的文明与精神层面”国际会议正式开幕
 
@@ -138,7 +138,7 @@
 
 *2026-12-10*
 
-![](https://i3.wp.com/www.aps.dz/cn/assets/article/29dba6d1c0c29cebfe32d2c67b4c7721.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F29dba6d1c0c29cebfe32d2c67b4c7721.webp&q=75)
 
 阿尔及利亚在日内瓦强调其移民方针基于亲身经历与实地经验
 
