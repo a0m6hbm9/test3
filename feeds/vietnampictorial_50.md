@@ -1714,19 +1714,19 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 回顾历史，1946年，胡志明主席曾号召全民参加体育锻炼，并坚信“民强则国盛”。80年后，胡伯伯的号召正得到越南国内外民众的热情响应。随着越南传统武术俱乐部在世界各地不断建立，越南传统武术不仅帮助人们增强体质，也真正成为连接越南与世界的文化桥梁。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F02%2Fmm112-10-19-9.jpg&q=75" alt="芒族芒巫：越南第18项列入联合国教科文组织名录的文化遗产"></div><p align="center"><em>芒族芒巫：越南第18项列入联合国教科文组织名录的文化遗产</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/02/mm112-10-19-9.jpg?w=800&ssl=1&quality=75" alt="芒族芒巫：越南第18项列入联合国教科文组织名录的文化遗产"></div><p align="center"><em>芒族芒巫：越南第18项列入联合国教科文组织名录的文化遗产</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F04%2Fvna-potal-dac-sac-le-hoi-xuan-xu-kinh-bac-86211864-10-20-23.jpg&q=75" alt="拔河——连接多元文化的遗产"></div><p align="center"><em>拔河——连接多元文化的遗产</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F06%2F16-8-59-4.jpg&q=75" alt="2027 APEC年：越南为塑造区域议程作出贡献"></div><p align="center"><em>2027 APEC年：越南为塑造区域议程作出贡献</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F10%2F26%2Fwww26-12-41-19.jpg&q=75" alt="烟火气里的无界课堂"></div><p align="center"><em>烟火气里的无界课堂</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/10/26/www26-12-41-19.jpg?w=800&ssl=1&quality=75" alt="烟火气里的无界课堂"></div><p align="center"><em>烟火气里的无界课堂</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F24%2Ftbt24-15-39-53.jpg&q=75" alt="越南文化日：构筑越南价值"></div><p align="center"><em>越南文化日：构筑越南价值</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/10/29/1429-15-29-13.jpg?w=800&ssl=1&quality=75" alt="南部高棉族的史诗舞蹈与神话面具"></div><p align="center"><em>南部高棉族的史诗舞蹈与神话面具</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/14/114-7-54-55.jpg?w=800&ssl=1&quality=75" alt="国子监950周年：弘扬尊贤重才文化，助力国家 稳步迈入新纪元"></div><p align="center"><em>国子监950周年：弘扬尊贤重才文化，助力国家 稳步迈入新纪元</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F14%2F114-7-54-55.jpg&q=75" alt="国子监950周年：弘扬尊贤重才文化，助力国家 稳步迈入新纪元"></div><p align="center"><em>国子监950周年：弘扬尊贤重才文化，助力国家 稳步迈入新纪元</em></p>
 
 標籤：传统武术——连接越南与世界的新桥梁
 
@@ -2112,13 +2112,13 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F06%2F36-9-1-35.png&q=75" alt="河内发挥老年人资源优势 发展银发经济"></div><p align="center"><em>河内发挥老年人资源优势 发展银发经济</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/04/94-0-6-26.jpg?w=800&ssl=1&quality=75" alt="2026年越南一乡一品节首次在胡志明市举办"></div><p align="center"><em>2026年越南一乡一品节首次在胡志明市举办</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F04%2F94-0-6-26.jpg&q=75" alt="2026年越南一乡一品节首次在胡志明市举办"></div><p align="center"><em>2026年越南一乡一品节首次在胡志明市举办</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F03%2F93-0-26-40.png&q=75" alt="真云-陵姑经济区吸引多个工业和港口基础设施大型项目"></div><p align="center"><em>真云-陵姑经济区吸引多个工业和港口基础设施大型项目</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F01%2F71-7-50-52.jpg&q=75" alt="越南速溶咖啡位居全球第一 加工果蔬出口强劲增长"></div><p align="center"><em>越南速溶咖啡位居全球第一 加工果蔬出口强劲增长</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/23/vna-potal-can-tho-trinh-dien-cong-nghe-tien-tien-trong-san-xuat-lua-chat-luong-cao-phat-thai-thap-917246623-8-58-6.jpg?w=800&ssl=1&quality=75" alt="第二届越南国际稻米产业节开幕"></div><p align="center"><em>第二届越南国际稻米产业节开幕</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F23%2Fvna-potal-can-tho-trinh-dien-cong-nghe-tien-tien-trong-san-xuat-lua-chat-luong-cao-phat-thai-thap-917246623-8-58-6.jpg&q=75" alt="第二届越南国际稻米产业节开幕"></div><p align="center"><em>第二届越南国际稻米产业节开幕</em></p>
 
 標籤：2026年越南OCOP产品节吸引逾30万人次 成交额近4000亿越盾
 
@@ -2252,7 +2252,7 @@ Saigon Co.op 副总经理阮玉胜表示，企业应将礼品市场作为提升�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F01%2F71-7-50-52.jpg&q=75" alt="越南速溶咖啡位居全球第一 加工果蔬出口强劲增长"></div><p align="center"><em>越南速溶咖啡位居全球第一 加工果蔬出口强劲增长</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/23/vna-potal-can-tho-trinh-dien-cong-nghe-tien-tien-trong-san-xuat-lua-chat-luong-cao-phat-thai-thap-917246623-8-58-6.jpg?w=800&ssl=1&quality=75" alt="第二届越南国际稻米产业节开幕"></div><p align="center"><em>第二届越南国际稻米产业节开幕</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F23%2Fvna-potal-can-tho-trinh-dien-cong-nghe-tien-tien-trong-san-xuat-lua-chat-luong-cao-phat-thai-thap-917246623-8-58-6.jpg&q=75" alt="第二届越南国际稻米产业节开幕"></div><p align="center"><em>第二届越南国际稻米产业节开幕</em></p>
 
 標籤：河内发挥老年人资源优势 发展银发经济
 
@@ -2288,7 +2288,7 @@ Saigon Co.op 副总经理阮玉胜表示，企业应将礼品市场作为提升�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F01%2F71-7-50-52.jpg&q=75" alt="越南速溶咖啡位居全球第一 加工果蔬出口强劲增长"></div><p align="center"><em>越南速溶咖啡位居全球第一 加工果蔬出口强劲增长</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/23/vna-potal-can-tho-trinh-dien-cong-nghe-tien-tien-trong-san-xuat-lua-chat-luong-cao-phat-thai-thap-917246623-8-58-6.jpg?w=800&ssl=1&quality=75" alt="第二届越南国际稻米产业节开幕"></div><p align="center"><em>第二届越南国际稻米产业节开幕</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F23%2Fvna-potal-can-tho-trinh-dien-cong-nghe-tien-tien-trong-san-xuat-lua-chat-luong-cao-phat-thai-thap-917246623-8-58-6.jpg&q=75" alt="第二届越南国际稻米产业节开幕"></div><p align="center"><em>第二届越南国际稻米产业节开幕</em></p>
 
 標籤：2026年越南“一乡一品”节首次在胡志明市举办
 

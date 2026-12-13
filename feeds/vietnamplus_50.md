@@ -768,7 +768,7 @@
 
 当地时间1月7日晚，越南文化体育与旅游部国家旅游局在印度西部马哈拉施特拉邦首府孟买市举办“越南旅游推介会”。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/C7MMHZ450-pVN3JsF5JXil8Yt3if3Wcv5MQqenCko3H60tts6sPJ70KG8fK3sGi_e2LsYA1V4XL05av0q9lcI1Ovwim4sjQf-yBlITSFd-CwnxwMiW9t5uxFzuOkpodioXBcGclguDNzam-04wfvJw/vnanet_potal-thanh-pho-ho-chi-minh-ruc-ro-dem-quoc-khanh-8998931.jpg.avif?w=800&ssl=1&quality=75" alt="在胡志明市参观旅游的国际游客。图自越通社"></div><p align="center"><em>在胡志明市参观旅游的国际游客。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FC7MMHZ450-pVN3JsF5JXil8Yt3if3Wcv5MQqenCko3H60tts6sPJ70KG8fK3sGi_e2LsYA1V4XL05av0q9lcI1Ovwim4sjQf-yBlITSFd-CwnxwMiW9t5uxFzuOkpodioXBcGclguDNzam-04wfvJw%2Fvnanet_potal-thanh-pho-ho-chi-minh-ruc-ro-dem-quoc-khanh-8998931.jpg.avif&q=75" alt="在胡志明市参观旅游的国际游客。图自越通社"></div><p align="center"><em>在胡志明市参观旅游的国际游客。图自越通社</em></p>
 
 胡志明市：串联客流 打造多元节庆体验空间
 

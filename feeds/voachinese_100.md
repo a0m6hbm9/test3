@@ -2,7 +2,7 @@
 
 *2026-12-13 12:46｜郑裕文*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261213151213im_/https:/gdb.voanews.com/7efc5759-a014-4eb6-f017-08df3efe22be_w250_r1_s.jpg?w=800&quality=75" alt="资料照片：美国总统唐纳德·特朗普抵达中国深圳，中国国家主席习近平前往机场迎接。(2026年11月18日)"></div><p align="center"><em>资料照片：美国总统唐纳德·特朗普抵达中国深圳，中国国家主席习近平前往机场迎接。(2026年11月18日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261213151213im_%2Fhttps%3A%2Fgdb.voanews.com%2F7efc5759-a014-4eb6-f017-08df3efe22be_w250_r1_s.jpg&q=75" alt="资料照片：美国总统唐纳德·特朗普抵达中国深圳，中国国家主席习近平前往机场迎接。(2026年11月18日)"></div><p align="center"><em>资料照片：美国总统唐纳德·特朗普抵达中国深圳，中国国家主席习近平前往机场迎接。(2026年11月18日)</em></p>
 
 美国总统唐纳德·特朗普(Donald Trump)将在迈阿密举行的二十国集团(G20)峰会间隙与中国国家主席习近平举行会谈，超级智能(通常称人工智能或AI)和先进芯片预计将成焦点之一。会谈前许多专家表示，美中可能寻求管控风险，但在如何监管、是否限制技术发展和芯片出口等问题上仍存在分歧，峰会不太可能达成任何协议或重大突破。
 
@@ -78,11 +78,69 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 
 ---
+### 贝森特财长：美国对伊朗的封锁切断了其对最大客户中国的石油出口
+
+*2026-12-12 21:40｜美国之音*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261213151457im_%2Fhttps%3A%2Fgdb.voanews.com%2F6d0d6406-4cdf-4260-bd97-78a3805207fe_w250_r1_s.jpg&q=75" alt="资料照片：美国财政部长斯科特·贝森特(Scott Bessent)在财政部举行的记者会上发表讲话。(2026年12月8日)"></div><p align="center"><em>资料照片：美国财政部长斯科特·贝森特(Scott Bessent)在财政部举行的记者会上发表讲话。(2026年12月8日)</em></p>
+
+美国财政部长斯科特·贝森特(Scott Bessent)星期六(12月12日)高度评价美国军方在霍尔木兹海峡周边海域对伊朗的封锁行动，认为这一封锁行动已经有效切断伊朗对其最大客户中国的石油出口。
+
+贝森特是在社媒X平台上贴文作上述表示的。
+
+“这一成功的封锁行动已有效切断了伊朗对中国--其曾经最大客户--的石油出口，”贝森特在X平台上的贴文说。
+
+贝森特在贴文中还指出，中国的石油进口仍在增加，但是供应商已经不再是伊朗。
+
+“11月份中国原油进口量激增20%，达到今年以来的最高水平，”贝森特说。“(伊朗)政权正在发现它的石油真的是多么容易就被取代。”
+
+路透社援引中国官方海关数据报道说，11月份中国原油进口量达到5031万公吨，相当于每天1224万桶。这一数字较10月份增长了24%，也是自2月以来的最高日均进口水平。
+
+引人注目的是中国11月份进口的5031万公吨原油中，没有一桶来自伊朗。
+
+美伊冲突始于今年2月28日，美国和以色列当天开始对伊朗军事设施和军政领导层发动大规模的空袭，打死包括伊朗最高领袖阿里·哈梅内伊(Ali Khamenei)在内的多位军政要人。
+
+伊朗则以导弹和无人机展开反击，目标包括以色列本土、美国在中东的军事基地以及多个海湾国家的民用设施。伊朗还封锁霍尔木兹海峡，袭击航经该海峡的商船和油轮，严重影响地区航运和全球能源供应。
+
+美伊今年4月曾达成临时停火协议，但是不久又重燃战火。双方6月曾签署结束战争与封锁的停火备忘录，但是7月在伊朗袭击航经霍尔木兹海峡的商船后停火协议破裂。
+
+美国中央司令部随后主导了对伊朗航运和码头的全面封锁，严禁伊朗对外出口或运输石油。而伊朗则在霍尔木兹海峡布雷并袭击未向其报备的商船和油轮。
+
+今年8月，美国更对伊朗实施被称为“经济孤立行动”(Operation Economic Outcast)的全面经济封锁和制裁，目的是掐断伊朗对外经济交往、切断其对外石油出口以及依靠石油出口获取的收入。
+
+由于中国是世界上最大的石油进口国，而且也曾经是伊朗石油最大的买家，每年进口的石油超过5亿吨，因此美国对伊朗实施“经济孤立行动”后，中伊石油交易发展和演变便引起各界的高度关注。
+
+贝森特12月8日在美国对伊朗发起“经济孤立行动”100天之际举行的一场记者会上表示，美国对伊朗的制裁和经济孤立措施在未来100天内将“精准”加剧，且不会公开进行。
+
+“这场行动的最初100天，非凡地展现了美国经济实力；接下来的百日将是一场清算--一场针对那些自以为能置身其影响之外的人的清算，”他说。“伊朗领导层应准备应对其强度。”
+
+面对美国持续的经济压力，伊朗宣布星期六再次关闭政府办公机构及公共设施，以管控燃料消耗和防止流感蔓延。这是伊朗本星期第二次宣布停摆。
+
+伊朗政府发言人法蒂玛·穆哈杰拉尼(Fatemeh Mohajerani)表示，当局计划将能源消耗量削减20%，以便“度过一年中的寒冷月份”。
+
+美国政府誓言要加强对伊朗的制裁和经济孤立，直至该政权重新开放霍尔木兹海峡，并就其核计划展开谈判。
+
+“德黑兰已失去对财政的掌控，这个政权的收入已崩塌。自20世纪初伊朗开始出口原油以来，这是首次出现海上没有伊朗石油的情况，”贝森特在12月8日举行的记者会上说。“我们无需轰炸他们的工厂；通过压缩其营运资金和物资供应，我们已经让这些工厂停了工。”
+
+贝森特在记者会上还谈及中国与伊朗之间的石油贸易，并被问及美国是否要因此对中国实施制裁。
+
+“中国一直是个非常好的合作伙伴，我们为什么要制裁中国呢？目前海上根本没有可供他们购买的伊朗石油，”贝森特回应说。
+
+他指出，美国官员已与中方同行进行了沟通，而且中方就他们的银行体系给予了配合。
+
+“很多事情最好还是在私下里处理，”贝森特说。
+
+標籤：中东、美中关系、每日要闻
+
+> 原文出處：[贝森特财长：美国对伊朗的封锁切断了其对最大客户中国的石油出口](https://www.voachinese.com/a/bessent-says-us-blockade-has-effectively-cut-off-iran-s-oil-export-to-china-20261212/8234315.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 全美各地举行大规模集会纪念华人厨师梁杰财；特朗普说梁的家人已抵达美国
 
 *2026-12-12 21:21｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261213151543im_%2Fhttps%3A%2Fgdb.voanews.com%2Fa3f2e577-e744-4a1e-8f4f-14e0bfb3528f_w250_r1_s.jpg&q=75" alt="2026年12月12日，在华盛顿特区美国国会大厦附近的抗议活动中，人们举着悼念华人厨师梁杰财的标语。"></div><p align="center"><em>2026年12月12日，在华盛顿特区美国国会大厦附近的抗议活动中，人们举着悼念华人厨师梁杰财的标语。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261213151543im_%2Fhttps%3A%2Fgdb.voanews.com%2Fa3f2e577-e744-4a1e-8f4f-14e0bfb3528f_w250_r1_s.jpg&q=75" alt="2026年12月12日，在华盛顿特区美国国会大厦附近的抗议活动中，人们举着悼念华人厨师梁杰财的标语。"></div><p align="center"><em>2026年12月12日，在华盛顿特区美国国会大厦附近的抗议活动中，人们举着悼念华人厨师梁杰财的标语。</em></p>
 
 全美各地星期六(12月12日)举行声势浩大的集会和游行活动，纪念在纽约市地铁内遭年轻人残忍殴打致死的华人厨师梁杰财，并要求严惩杀害梁杰财的凶手。 美联社援引协调此次活动的倡导组织之一“全美华人协会”(United Chinese Americans)的数字称，从阿拉斯加州的安克雷奇到纽约市的布鲁克林，从西海岸的洛杉矶到美国首都华盛顿，各地社区共计划举办100多场活动。 在华盛顿、芝加哥、休斯顿以及其他数十个城市举行的示威活动也呼吁进行司法改革，以改善公共安全，并保护劳动者家庭及移民家庭。 在纽约曼哈顿下城的一场大型示威活动中，人们举着印有梁杰财照片的标语，呼吁停止暴力。他们在前往市政厅的游行途中，高呼“为梁杰财伸张正义”、“没有正义就没有和平”等口号。 纽约州参议员刘醇逸(John Liu)表示，梁杰财的离世戳到了纽约市亚裔美国人社区中许多人的痛处。 这位来自皇后区的民主党人对美联社说：“我们仿佛能设身处地地想象到，如果自己深夜乘坐地铁，也可能陷入梁杰财当时所遭遇的那种境地。这就是为什么这件事让人如此心痛。” 11月25日深夜，42岁的梁杰财在一家中餐馆做完厨师工作后乘地铁回家，在车厢里遭到几个少年的挑衅和侮辱。 旁观者拍摄的视频显示，梁杰财逃下列车后，两名少年紧追不舍，并在他无助地倒在站台上时对他进行猛烈殴打。其中一名较年幼的少年甚至跳到空中，猛力踩踏已经失去知觉的梁杰财。 他在医院接受了超过一周的救治，但由于伤势过重，最终于12月4日不幸离世。 此次袭击背后的动机仍在调查中。三名年轻嫌疑人目前仍被拘留。 其中年龄最大的一名嫌疑人(17岁)已被控谋杀罪，并将于星期一出庭受审。 年龄最小的一名嫌疑人在袭击发生时为12岁，现已年满13岁；他将在纽约市专门审理未成年人犯罪案件的家庭法院面临指控。 此外，还有一名来自康涅狄格州的15岁女孩。据纽约市检察官称，她加剧了冲突，但并未被指控参与殴打；她也将在家庭法院面临轻罪指控。 特朗普：梁的家人已抵达美国，并将参加他的葬礼 美国总统唐纳德·特朗普(Donald Trump)星期六表示，梁杰财的家人已抵达美国，并将参加定于下星期举行的葬礼。 特朗普在社交媒体“真实社交”(Truth Social)上发文称：“我非常荣幸能促成梁杰财(Jacky Liang)的家人来到美国。他是一位厨师，却被一名12岁的暴徒残忍杀害。他的家人刚刚抵达，并将参加星期五举行的葬礼。”特朗普还写道：“感谢中国国家主席习近平，是他促成了这一切。”
 
@@ -152,7 +210,7 @@ Artex是一款基于人工智能的进攻性安全框架，能够在极少人工
 
 *2026-12-11 23:39｜魏之*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261212144319im_/https:/gdb.voanews.com/4de788bf-bf69-4408-f24d-08df3efe22be_w250_r1_s.jpg?w=800&quality=75" alt="美国空军准将塔德·克拉克等美军代表2026年12月7日出席在珠海举行的中国国际航空航天博览会的开幕式，一名中国空军人员站在他们身边。克拉克任美国空军部负责国际事务的副部长帮办的地区事务主任，常驻办公地点在五角大楼。"></div><p align="center"><em>美国空军准将塔德·克拉克等美军代表2026年12月7日出席在珠海举行的中国国际航空航天博览会的开幕式，一名中国空军人员站在他们身边。克拉克任美国空军部负责国际事务的副部长帮办的地区事务主任，常驻办公地点在五角大楼。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261212144319im_%2Fhttps%3A%2Fgdb.voanews.com%2F4de788bf-bf69-4408-f24d-08df3efe22be_w250_r1_s.jpg&q=75" alt="美国空军准将塔德·克拉克等美军代表2026年12月7日出席在珠海举行的中国国际航空航天博览会的开幕式，一名中国空军人员站在他们身边。克拉克任美国空军部负责国际事务的副部长帮办的地区事务主任，常驻办公地点在五角大楼。"></div><p align="center"><em>美国空军准将塔德·克拉克等美军代表2026年12月7日出席在珠海举行的中国国际航空航天博览会的开幕式，一名中国空军人员站在他们身边。克拉克任美国空军部负责国际事务的副部长帮办的地区事务主任，常驻办公地点在五角大楼。</em></p>
 
 本星期，中国在其规模最大的珠海航空展上展示了从机器人士兵、自主无人机到隐形战机等一系列全新的军事能力。美国太平洋司令部星期五(12月11日)对媒体表示，中国研发的先进武器对美国国家安全和地区稳定构成了“不断演变的挑战”。
 
@@ -170,7 +228,7 @@ Artex是一款基于人工智能的进攻性安全框架，能够在极少人工
 
 中国航空工业集团研发的两款无人机--“云影-200”(CS-200)和“云影-500”(CS-500)于12月7日在珠海航展首次公开亮相。这些无人机与伊朗的“见证者”(Shahed)系列机型相似，既可用于自杀攻击式的集群攻击，也可用于加强监视和战场态势感知。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261212144319im_/https:/gdb.voanews.com/f9c75f40-942f-4c45-b065-4d31d851824e_w250_r0_s.jpg?w=800&quality=75" alt="资料照片：在中国广东省珠海市举行的中国国际航空航天博览会上，一名男子正在观看展出的云影-500无人机。(2026年12月8日)"></div><p align="center"><em>资料照片：在中国广东省珠海市举行的中国国际航空航天博览会上，一名男子正在观看展出的云影-500无人机。(2026年12月8日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261212144319im_%2Fhttps%3A%2Fgdb.voanews.com%2Ff9c75f40-942f-4c45-b065-4d31d851824e_w250_r0_s.jpg&q=75" alt="资料照片：在中国广东省珠海市举行的中国国际航空航天博览会上，一名男子正在观看展出的云影-500无人机。(2026年12月8日)"></div><p align="center"><em>资料照片：在中国广东省珠海市举行的中国国际航空航天博览会上，一名男子正在观看展出的云影-500无人机。(2026年12月8日)</em></p>
 
 制造商计划初期实现年产1万架的产能，并声称其最大产能可达10万架。中国航空工业集团还为这些无人机配备了自主飞行和智能协同能力。
 
@@ -288,7 +346,7 @@ Artex是一款基于人工智能的进攻性安全框架，能够在极少人工
 
 *2026-12-11 21:39｜林枫*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261212144445im_/https:/gdb.voanews.com/ffbf3ba3-a358-49d6-c106-08df3efe370f_cx0_cy3_cw0_w250_r1_s.jpg?w=800&quality=75" alt="唐纳德·特朗普总统和中国国家主席习近平抵达中国深圳市的深圳国际交流中心，出席亚太经合组织(APEC)经济领导人会议的欢迎晚宴。(2026年11月18日)"></div><p align="center"><em>唐纳德·特朗普总统和中国国家主席习近平抵达中国深圳市的深圳国际交流中心，出席亚太经合组织(APEC)经济领导人会议的欢迎晚宴。(2026年11月18日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261212144445im_%2Fhttps%3A%2Fgdb.voanews.com%2Fffbf3ba3-a358-49d6-c106-08df3efe370f_cx0_cy3_cw0_w250_r1_s.jpg&q=75" alt="唐纳德·特朗普总统和中国国家主席习近平抵达中国深圳市的深圳国际交流中心，出席亚太经合组织(APEC)经济领导人会议的欢迎晚宴。(2026年11月18日)"></div><p align="center"><em>唐纳德·特朗普总统和中国国家主席习近平抵达中国深圳市的深圳国际交流中心，出席亚太经合组织(APEC)经济领导人会议的欢迎晚宴。(2026年11月18日)</em></p>
 
 唐纳德·特朗普(Donald Trump)总统表示，美国和中国将延长贸易休战。中国外交部星期五(12月11日)证实，中国国家主席习近平将前来美国佛罗里达州出席二十国集团(G20)峰会，但没有确认双方已就延期达成协议。两大经济体的贸易休战即将在明年1月10日到期，休战能否延长、延长多久以及附带哪些条件，都还有待双方敲定。
 
@@ -360,7 +418,7 @@ Artex是一款基于人工智能的进攻性安全框架，能够在极少人工
 
 *2026-12-11 21:18｜锺辰芳*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261212144537im_/https:/gdb.voanews.com/1dce92ba-5416-40bd-10e5-08df3f223b28_cx0_cy5_cw0_w250_r1_s.jpg?w=800&quality=75" alt="台湾副总统萧美琴(左7)在台北总统府会晤美国国务院太空产业伙伴机会考察团。左6为美国在台协会处长谷立言。(台湾总统府12月9日发布照片)"></div><p align="center"><em>台湾副总统萧美琴(左7)在台北总统府会晤美国国务院太空产业伙伴机会考察团。左6为美国在台协会处长谷立言。(台湾总统府12月9日发布照片)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261212144537im_%2Fhttps%3A%2Fgdb.voanews.com%2F1dce92ba-5416-40bd-10e5-08df3f223b28_cx0_cy5_cw0_w250_r1_s.jpg&q=75" alt="台湾副总统萧美琴(左7)在台北总统府会晤美国国务院太空产业伙伴机会考察团。左6为美国在台协会处长谷立言。(台湾总统府12月9日发布照片)"></div><p align="center"><em>台湾副总统萧美琴(左7)在台北总统府会晤美国国务院太空产业伙伴机会考察团。左6为美国在台协会处长谷立言。(台湾总统府12月9日发布照片)</em></p>
 
 由美国国务院组织的一个太空产业考察团本星期访问了台湾，与台湾政府和产业界领袖会晤，探讨如何强化美台商业太空领域的合作。台湾副总统萧美琴在会晤代表团时表示，太空领域对台湾安全至关重要，尤其是台湾对外连结的海底电缆经常遭到“蓄意破坏”，太空通讯对台湾强化韧性通讯与备援能力更是关键一环。
 
@@ -387,42 +445,6 @@ AIT指出，美台在开创性太空科技领域携手合作，是从1990年代�
 標籤：印太、科技、台湾、每日要闻
 
 > 原文出處：[美国务院太空产业考察团访台寻商机，萧美琴：太空领域攸关台湾安全与韧性通讯](https://www.voachinese.com/a/us-commercial-space-delegation-visited-taiwan-as-island-viewed-space-as-critical-to-its-national-security-20261211/8234061.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 特朗普总统: 普京同意在节日期间实现停火，并交换逾3400名俄乌被囚人员
-
-*2026-12-11 21:11｜美国之音*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261212085828im_%2Fhttps%3A%2Fgdb.voanews.com%2Ff4c8839e-1756-4d14-8819-fb460e6079e1_w250_r1_s.jpg&q=75" alt="资料照片：唐纳德·特朗普总统在佛罗里达州多拉尔市的特朗普多拉尔迈阿密国家度假村举行的共和党议员议题研讨会上发表讲话。(2026年3月9日)"></div><p align="center"><em>资料照片：唐纳德·特朗普总统在佛罗里达州多拉尔市的特朗普多拉尔迈阿密国家度假村举行的共和党议员议题研讨会上发表讲话。(2026年3月9日)</em></p>
-
-美国总统唐纳德·特朗普(Donald Trump)星期五(12月11日)宣布，俄罗斯总统弗拉基米尔·普京(Vladimir Putin)已同意在俄乌冲突中实施两次节日期间的临时停火，双方还将大规模交换被囚人员。
-
-特朗普表示，停火期将设在12月31日至1月2日，以及1月6日至1月8日。他是在星期五与普京通电话后宣布这一消息的。
-
-“我与俄罗斯总统弗拉基米尔·普京进行了一次富有成效的交谈。他同意在12月31日至1月2日期间，以及1月6日至1月8日期间实行‘节日停火’。每次停火均从午夜过一分钟开始，”他在真相社交(Truth Social)平台上贴文说。
-
-“我希望俄罗斯和乌克兰人民能够在和平中迎接新年、并庆祝东正教圣诞节，”他写道。
-
-特朗普还宣布了一项据称是自俄乌冲突爆发以来规模最大的换囚行动，共涉及3404名被囚人员--双方各1702人。此次换囚是11月10日至11日在阿布扎比举行的、由美国斡旋的俄乌双方代表会谈所促成的结果。这是自今年早些时候以来，交战双方首次进行此类换囚。
-
-特朗普将此举形容为“给这些饱受恐惧与悲痛折磨的家庭的一份美好礼物”。
-
-乌克兰和俄罗斯方面尚未对此作出回应，不过双方官员此前已承认，有关交换被囚人员的谈判正在进行中。
-
-特朗普作出这一宣布之前，乌克兰星期五稍早报告说，俄罗斯对扎波罗热发动了新一轮袭击。乌克兰总统弗拉基米尔·泽连斯基(Volodymyr Zelenskyy)在社交平台X上发文称，这些袭击造成“多人”丧生。泽连斯基还对欧盟针对俄罗斯实施的新一轮制裁措施表示了赞赏。
-
-与此同时，俄罗斯塔斯社星期五援引俄国防部消息报道称，俄军防空系统夜间在多个州以及黑海和亚速海上空拦截并摧毁了482架乌克兰无人机。
-
-特朗普誓言要结束乌克兰战争。他表示，这场战争估计每月导致约2.5万至3万人死亡，其中绝大多数是战斗人员。
-
-围绕领土控制权、乌克兰安全保障以及和平条款的争议，是阻碍达成突破的关键症结。特朗普还表示，普京与泽连斯基之间相互仇视，这也是达成和平协议的一大障碍。
-
-“我们的目标是让所有被囚人员回家，最重要的是，尽快结束这场荒谬且沾满鲜血的战争！”特朗普说。“我希望我们能在新的一年里乘着这个势头，为俄罗斯、乌克兰、欧洲乃至全世界开启一个和平、稳定与繁荣的新时代。”
-
-標籤：欧洲、军事、乌克兰局势、每日要闻
-
-> 原文出處：[特朗普总统: 普京同意在节日期间实现停火，并交换逾3400名俄乌被囚人员](https://www.voachinese.com/a/president-trump-says-putin-agrees-to-holiday-ceasefire-swap-of-over-3-400-russia-ukraine-prisoners-20261211/8234060.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -682,7 +704,7 @@ VOA快讯
 
 2026年12月12日 03:48
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/d24bbe3e-2b51-47c1-88f0-e64570fda321_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 资料照片：在伊朗霍尔木兹海峡沿岸港口城市阿巴斯港的一处传统集市上，一名鱼贩正与一位顾客交谈。(2026年12月8日)"></div><p align="center"><em>Image 9: 资料照片：在伊朗霍尔木兹海峡沿岸港口城市阿巴斯港的一处传统集市上，一名鱼贩正与一位顾客交谈。(2026年12月8日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd24bbe3e-2b51-47c1-88f0-e64570fda321_w1023_r1_s.jpg&q=75" alt="Image 9: 资料照片：在伊朗霍尔木兹海峡沿岸港口城市阿巴斯港的一处传统集市上，一名鱼贩正与一位顾客交谈。(2026年12月8日)"></div><p align="center"><em>Image 9: 资料照片：在伊朗霍尔木兹海峡沿岸港口城市阿巴斯港的一处传统集市上，一名鱼贩正与一位顾客交谈。(2026年12月8日)</em></p>
 
 资料照片：在伊朗霍尔木兹海峡沿岸港口城市阿巴斯港的一处传统集市上，一名鱼贩正与一位顾客交谈。(2026年12月8日)
 
@@ -3440,7 +3462,7 @@ VOA快讯
 
 2026年12月1日 22:31
 
-<div align="center"><img src="https://gdb.voanews.com/662d2002-0c12-4b65-0fa8-08df3f223b28_cx0_cy3_cw0_w1023_r1_s.jpg" alt="Image 9: 在韩国首尔火车站一个电视屏幕上的画面显示，中国国家主席习近平与朝鲜领导人金正恩在北京人民大会堂合影。(2026年12月1日)"></div><p align="center"><em>Image 9: 在韩国首尔火车站一个电视屏幕上的画面显示，中国国家主席习近平与朝鲜领导人金正恩在北京人民大会堂合影。(2026年12月1日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F662d2002-0c12-4b65-0fa8-08df3f223b28_cx0_cy3_cw0_w1023_r1_s.jpg&q=75" alt="Image 9: 在韩国首尔火车站一个电视屏幕上的画面显示，中国国家主席习近平与朝鲜领导人金正恩在北京人民大会堂合影。(2026年12月1日)"></div><p align="center"><em>Image 9: 在韩国首尔火车站一个电视屏幕上的画面显示，中国国家主席习近平与朝鲜领导人金正恩在北京人民大会堂合影。(2026年12月1日)</em></p>
 
 在韩国首尔火车站一个电视屏幕上的画面显示，中国国家主席习近平与朝鲜领导人金正恩在北京人民大会堂合影。(2026年12月1日)
 
@@ -5310,13 +5332,133 @@ Your feedback will be used to help improve Google Translate
 ---
 ### COP31联合国气候峰会结束，未能达成协议
 
-*2026-11-23 22:07｜美国之音*
+*2026-11-23 22:07*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261124102345im_%2Fhttps%3A%2Fgdb.voanews.com%2F07b770c2-6895-4e56-e4af-08df3f2283ee_w250_r1_s.jpg&q=75" alt="在土耳其安塔利亚举行的2026年联合国气候变化框架公约缔约方会议第31届会议(COP31)上，COP31主席穆拉特·库鲁姆(Murat Kurum)在闭幕全体会议上讲话。（2026年11月22日）"></div><p align="center"><em>在土耳其安塔利亚举行的2026年联合国气候变化框架公约缔约方会议第31届会议(COP31)上，COP31主席穆拉特·库鲁姆(Murat Kurum)在闭幕全体会议上讲话。（2026年11月22日）</em></p>
+Powered by Translate
 
-在土耳其举行的联合国气候谈判星期日(11月22日)结束，历时两个多星期的磋商未能达成协议；各国在化石燃料和气候融资等问题上未能克服严重分歧。 作为共同东道国的土耳其和澳大利亚提交了最终草案，但草案未明确提及化石燃料，遭到了欧盟及一些小岛国的拒绝。 爱尔兰气候部长达拉·奥布莱恩(Darragh O’Brien)代表欧盟发言时说，这份拟议协议“甚至未提及化石燃料”，“根本无法应对我们所面临的气候紧急状况”。 他说，“我们竟然会有一部完全未提及化石燃料的气候法案，这简直令人无法接受。” 据接受路透社采访的谈判代表透露，沙特阿拉伯是反对在相关表述中加入减少对石油、天然气和煤炭的依赖这些措辞的国家之一。 美国前副总统阿尔·戈尔(Al Gore)在他的气候现实项目(Climate Reality Project)组织星期日发布的一份声明中也谴责这一结果。 戈尔在声明中说：“COP31(缔约方会议第31届会议)的失败令人愤慨——少数几个石油国家竟然拥有否决权，能够阻止在任何议题中提及化石燃料，这令人愤慨。” 戈尔呼吁对联合国气候谈判进程进行重大改革，并指出大多数参与国都支持采取更有力的行动。 在美国总统唐纳德·特朗普(Donald Trump)退出《巴黎气候协定》并着手退出联合国气候条约之后，美国未向COP31派出官方代表团。但由美国各州及地方领导人组成的一个联盟以非官方身份出席了会议。 美国政府一直主张，国际气候协定给美国施加了不公平的财政和经济负担，同时却未能让其他主要排放方承担相应责任。特朗普总统将《巴黎气候协定》斥为“一项不公平、片面且坑人的协议”，并表示，“美国绝不会在自身工业遭受损害的同时，任由中国肆无忌惮地进行污染。” 在题为《在国际环境协定中将美国置于首位》的第14162号行政命令中，特朗普写道，多边气候协定“将美国纳税人的资金输送给了那些并不需要、也不应获得财政援助的国家，这不符合美国人民的利益。” 行政令进一步指示，美国未来签署的任何能源或环境协议“不得给美国造成不当或不公平的负担”，也不得阻碍美国经济增长。 近200个国家参加了此次会议；会议11月9日在安塔利亚(Antalya)开幕，持续时间超出了原定星期五结束的计划。 拟议文本须在近200个国家达成共识后才能获得通过。 此次失败标志着2009年哥本哈根峰会以来，各国首次未能在联合国年度气候大会上达成一项统领性的政治协议。 尽管谈判破裂，此前做出的国际气候承诺依然有效。 此次峰会11月9日在安塔利亚开幕，原定星期五结束，但谈判超出了预定时间，使其成为有记录以来持续时间最长的联合国气候峰会。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
-標籤：美国、生态环境、欧洲、中东、联合国事务、全球议题、每日要闻
+下一页
+
+关闭 上一页 下一页
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/cop31-un-climate-summit-ends-without-agreement-20261123/8227105.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+
+COP31联合国气候峰会结束，未能达成协议
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+VOA快讯
+
+中国时间 5:37 2026年12月14日 星期一
+
+* 美国之音
+
+2026年11月24日 06:07
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F07b770c2-6895-4e56-e4af-08df3f2283ee_w1023_r1_s.jpg&q=75" alt="Image 9: 在土耳其安塔利亚举行的2026年联合国气候变化框架公约缔约方会议第31届会议(COP31)上，COP31主席穆拉特·库鲁姆(Murat Kurum)在闭幕全体会议上讲话。（2026年11月22日）"></div><p align="center"><em>Image 9: 在土耳其安塔利亚举行的2026年联合国气候变化框架公约缔约方会议第31届会议(COP31)上，COP31主席穆拉特·库鲁姆(Murat Kurum)在闭幕全体会议上讲话。（2026年11月22日）</em></p>
+
+在土耳其安塔利亚举行的2026年联合国气候变化框架公约缔约方会议第31届会议(COP31)上，COP31主席穆拉特·库鲁姆(Murat Kurum)在闭幕全体会议上讲话。（2026年11月22日）
+
+在土耳其举行的联合国气候谈判星期日(11月22日)结束，历时两个多星期的磋商未能达成协议；各国在化石燃料和气候融资等问题上未能克服严重分歧。
+
+作为共同东道国的土耳其和澳大利亚提交了最终草案，但草案未明确提及化石燃料，遭到了欧盟及一些小岛国的拒绝。
+
+爱尔兰气候部长达拉·奥布莱恩(Darragh O’Brien)代表欧盟发言时说，这份拟议协议“甚至未提及化石燃料”，“根本无法应对我们所面临的气候紧急状况”。
+
+他说，“我们竟然会有一部完全未提及化石燃料的气候法案，这简直令人无法接受。”
+
+据接受路透社采访的谈判代表透露，沙特阿拉伯是反对在相关表述中加入减少对石油、天然气和煤炭的依赖这些措辞的国家之一。
+
+美国前副总统阿尔·戈尔(Al Gore)在他的气候现实项目(Climate Reality Project)组织星期日发布的一份声明中也谴责这一结果。
+
+戈尔在声明中说：“COP31(缔约方会议第31届会议)的失败令人愤慨——少数几个石油国家竟然拥有否决权，能够阻止在任何议题中提及化石燃料，这令人愤慨。”
+
+戈尔呼吁对联合国气候谈判进程进行重大改革，并指出大多数参与国都支持采取更有力的行动。
+
+在美国总统唐纳德·特朗普(Donald Trump)退出《巴黎气候协定》并着手退出联合国气候条约之后，美国未向COP31派出官方代表团。但由美国各州及地方领导人组成的一个联盟以非官方身份出席了会议。
+
+美国政府一直主张，国际气候协定给美国施加了不公平的财政和经济负担，同时却未能让其他主要排放方承担相应责任。特朗普总统将《巴黎气候协定》斥为“一项不公平、片面且坑人的协议”，并表示，“美国绝不会在自身工业遭受损害的同时，任由中国肆无忌惮地进行污染。”
+
+在题为《在国际环境协定中将美国置于首位》的第14162号行政命令中，特朗普写道，多边气候协定“将美国纳税人的资金输送给了那些并不需要、也不应获得财政援助的国家，这不符合美国人民的利益。” 行政令进一步指示，美国未来签署的任何能源或环境协议“不得给美国造成不当或不公平的负担”，也不得阻碍美国经济增长。
+
+近200个国家参加了此次会议；会议11月9日在安塔利亚(Antalya)开幕，持续时间超出了原定星期五结束的计划。
+
+拟议文本须在近200个国家达成共识后才能获得通过。
+
+此次失败标志着2009年哥本哈根峰会以来，各国首次未能在联合国年度气候大会上达成一项统领性的政治协议。
+
+尽管谈判破裂，此前做出的国际气候承诺依然有效。
+
+此次峰会11月9日在安塔利亚开幕，原定星期五结束，但谈判超出了预定时间，使其成为有记录以来持续时间最长的联合国气候峰会。
+
+打印
+
+This item is part of
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D671c30fb-61f5-468f-b0aa-9f48d2ce8c15%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D956b8e3e-d63b-4b24-a6af-1637d0c7c2a3%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211%252F8234046.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797191818988-15517023%26tw_session_start%3D1%26twpid%3Dtw.1797191818988.510591389232493344%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D671c30fb-61f5-468f-b0aa-9f48d2ce8c15%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D956b8e3e-d63b-4b24-a6af-1637d0c7c2a3%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211%252F8234046.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797191818988-15517023%26tw_session_start%3D1%26twpid%3Dtw.1797191818988.510591389232493344%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
 
 > 原文出處：[COP31联合国气候峰会结束，未能达成协议](https://www.voachinese.com/a/cop31-un-climate-summit-ends-without-agreement-20261123/8227105.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -5612,6 +5754,62 @@ Your feedback will be used to help improve Google Translate
 
 *2026-11-10 16:47*
 
+Powered by Translate
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+
+下一页
+
+关闭 上一页 下一页
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/ukraine-russia-and-us-open-first-three-way-talks-since-february-in-abu-dhabi-20261110/8220987.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+
+美国、乌克兰、俄罗斯在阿布扎比开启今年2月以来的首次三方会谈
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+VOA快讯
+
+中国时间 5:37 2026年12月14日 星期一
+
+* 美国之音
+
+2026年11月11日 00:47
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0cfac005-8c75-4e85-0ab6-08df3efe32e2_cx0_cy10_cw0_w1023_r1_s.jpg&q=75" alt="Image 9: 由美国主导的乌克兰与俄罗斯谈判星期二(2026年11月10日)在阿布扎比展开。"></div><p align="center"><em>Image 9: 由美国主导的乌克兰与俄罗斯谈判星期二(2026年11月10日)在阿布扎比展开。</em></p>
+
+由美国主导的乌克兰与俄罗斯谈判星期二(2026年11月10日)在阿布扎比展开。
+
 来自俄罗斯、乌克兰和美国的代表团星期二(11月10日)在阿布扎比举行了自从今年2月以来的首次三方和平谈判。美国一名特使表示，过去几个星期与双方的接触已“缩小了分歧”。
 
 美国特使、唐纳德·特朗普(Donald Trump)总统的女婿贾里德·库什纳(Jared Kush)在宣布会议开始时表示，美方对弥合剩下的分歧有“一些好主意”。
@@ -5623,8 +5821,6 @@ Your feedback will be used to help improve Google Translate
 美国阐述其做法
 
 库什纳星期一在X平台上写道：“这个过程的重要部分是鼓励各方开始认真思考战争结束后的情况。”他说，俄罗斯和欧洲方面最终需要就影响他们的安全安排进行直接对话。
-
-> Statement on Meeting Between the United States, Ukraine, and European Partners: Ahead of the upcoming trilateral discussions with Russia, representatives of the United States, Ukraine, and European partners met to continue their close coordination on efforts to end the war in Ukraine and establish the conditions for a durable peace, including support for robust security guarantees as part of any settlement. Discussions took place collaboratively between the United States, Ukraine, and European partners, reflecting their shared objectives, ongoing consultations, and commitment to Euro-Atlantic security. Participants emphasized that any future arrangements must respect sovereignty, territorial integrity, independent decision-making, and provide credible security guarantees for Ukraine. The shared objective is to develop a practical and mutually reinforcing security framework that strengthens Ukraine’s long-term security and builds the confidence necessary to reach a negotiated settlement. Alongside a central focus on a lasting peace, the discussion covered how to build upon existing European security institutions and agreements following the conclusion of the war in Ukraine. Participants further recognized that addressing post-war security concerns and reducing the risk of conflict are essential. They discussed how to ensure strong mechanisms for managing risk and avoiding dangerous escalation. The participants reaffirmed their shared commitment to a strong post-war European security architecture and arrangements, and were clear that a strong NATO will remain central to Euro-Atlantic collective defense. The United States, Ukraine, and European partners will continue working in close partnership throughout the negotiating process, with the shared objective of moving toward broader multilateral discussions involving European partners and achieving a comprehensive and lasting peace. > > — Jared Kushner (@jaredkushner) November 10, 2026
 
 星期一在与记者的电话会议上，一名美国高级官员表示，华盛顿已要求莫斯科接受一项以北约共同防御承诺为模型的美国对乌克兰的安全保障。这位官员说，双方私下里对领土问题都有“一点灵活性”，但在了解战后安全状况之前，双方不太可能就边界问题达成共识。
 
@@ -5658,7 +5854,45 @@ Your feedback will be used to help improve Google Translate
 
 另一方面，莫斯科表示其防空系统拦截了155架乌克兰无人机。
 
+打印
+
 This item is part of
+
+* #### 美乌俄三方会谈在阿布扎比举行，卢比奥称美方是唯一能促成俄乌谈判的国家 * #### 在阿布扎比会谈前，美国寻求为乌克兰提供北约式的安全保障 * #### 七国集团外长聚首巴黎，首要议题包括伊朗与乌克兰 * #### 美国特使:阿布扎比会谈目标是促使俄罗斯和乌克兰讨论战后安全 * #### 俄罗斯在乌克兰南部向救援人员发动袭击，泽连斯基称其是“彻头彻尾的冷酷与残暴” * #### 俄罗斯袭击乌克兰援助点造成的死亡人数升至53人
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D671c30fb-61f5-468f-b0aa-9f48d2ce8c15%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D956b8e3e-d63b-4b24-a6af-1637d0c7c2a3%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211%252F8234046.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797191818988-15517023%26tw_session_start%3D1%26twpid%3Dtw.1797191818988.510591389232493344%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D671c30fb-61f5-468f-b0aa-9f48d2ce8c15%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D956b8e3e-d63b-4b24-a6af-1637d0c7c2a3%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211%252F8234046.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797191818988-15517023%26tw_session_start%3D1%26twpid%3Dtw.1797191818988.510591389232493344%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
 
 > 原文出處：[美国、乌克兰、俄罗斯在阿布扎比开启今年2月以来的首次三方会谈](https://www.voachinese.com/a/ukraine-russia-and-us-open-first-three-way-talks-since-february-in-abu-dhabi-20261110/8220987.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -6216,7 +6450,7 @@ Link has been copied to clipboard
 
 VOA快讯
 
-中国时间 3:56 2026年12月14日 星期一
+中国时间 5:38 2026年12月14日 星期一
 
 * 美国之音
 
@@ -6233,6 +6467,8 @@ VOA快讯
 促进经济增长
 
 格奥尔基耶娃表示，人工智能投资热潮已经带来了“需求冲击和投资冲击”，这可能使发达亚洲经济体的经济增长提高0.5到1个百分点，而新兴亚洲经济体的经济增长提高0.2到0.8个百分点。
+
+> 国际货币基金组织总裁克里斯塔利娜·格奥尔基耶娃10月12日在曼谷举行的国际货币基金组织与世界银行年会上表示，人工智能基础设施投资热潮支撑全球经济维持约3%的增长，尤其惠及提供相关硬件的亚洲经济体。但她警告，全球约40%的工作岗位可能受到影响。 https://t.co/wxvi3WEtfv > > — 美国之音中文网 (@VOAChinese) October 12, 2026
 
 “正是这种加速增长的趋势，使得世界经济在能源供应冲击的拖累下，仍能保持3%左右的增长。”她说。国际货币基金组织(IMF)7月份预测2026年全球经济增长率为3%。该组织将于星期二发布更新后的展望报告。
 
@@ -6294,15 +6530,15 @@ LG
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D671c30fb-61f5-468f-b0aa-9f48d2ce8c15%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D956b8e3e-d63b-4b24-a6af-1637d0c7c2a3%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211%252F8234046.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797191818988-15517023%26tw_session_start%3D1%26twpid%3Dtw.1797191818988.510591389232493344%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D671c30fb-61f5-468f-b0aa-9f48d2ce8c15%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D956b8e3e-d63b-4b24-a6af-1637d0c7c2a3%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211%252F8234046.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797191818988-15517023%26tw_session_start%3D1%26twpid%3Dtw.1797191818988.510591389232493344%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
 Original text
 
 Rate this translation
 
 Your feedback will be used to help improve Google Translate
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D671c30fb-61f5-468f-b0aa-9f48d2ce8c15%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D956b8e3e-d63b-4b24-a6af-1637d0c7c2a3%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211%252F8234046.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797191818988-15517023%26tw_session_start%3D1%26twpid%3Dtw.1797191818988.510591389232493344%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 > 原文出處：[国际货币基金组织：AI给全球经济带来增长，也给就业市场带来巨大冲击](https://www.voachinese.com/a/ai-investment-is-keeping-global-growth-up-but-also-impact-job-market-20261012/8210428.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -7172,19 +7408,19 @@ Video Player is loading.
 
 暂停
 
-Current Time 0:00
+Current Time 0:01
 
-Loaded: 0%
+Loaded: 0.66%
 
-0:00
+0:00:01
 
-Duration 0:00
+Duration 1:25:31
 
 Stream Type直播
 
 音量
 
-* 更换播放源
+* 更换播放源 * 240p * 360p * 480p * 720p * 1080p * Auto, selected
 
 更换播放源Fullscreen
 
@@ -7364,7 +7600,7 @@ Link has been copied to clipboard
 
 VOA快讯
 
-中国时间 3:57 2026年12月14日 星期一
+中国时间 5:37 2026年12月14日 星期一
 
 * 美国之音
 
@@ -7446,15 +7682,15 @@ LG
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D671c30fb-61f5-468f-b0aa-9f48d2ce8c15%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D956b8e3e-d63b-4b24-a6af-1637d0c7c2a3%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211%252F8234046.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797191818988-15517023%26tw_session_start%3D1%26twpid%3Dtw.1797191818988.510591389232493344%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D671c30fb-61f5-468f-b0aa-9f48d2ce8c15%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D956b8e3e-d63b-4b24-a6af-1637d0c7c2a3%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211%252F8234046.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797191818988-15517023%26tw_session_start%3D1%26twpid%3Dtw.1797191818988.510591389232493344%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
 Original text
 
 Rate this translation
 
 Your feedback will be used to help improve Google Translate
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D671c30fb-61f5-468f-b0aa-9f48d2ce8c15%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D956b8e3e-d63b-4b24-a6af-1637d0c7c2a3%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211%252F8234046.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797191818988-15517023%26tw_session_start%3D1%26twpid%3Dtw.1797191818988.510591389232493344%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 > 原文出處：[世界各国领导人齐聚纽约，共同应对全球紧张局势、冲突、海上袭击和人口流离](https://www.voachinese.com/a/world-leaders-gather-in-new-york-amid-global-tension-conflicts-maritime-attacks-and-displacement-20260918/8201607.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -8170,7 +8406,7 @@ Your feedback will be used to help improve Google Translate
 
 *2026-12-09 22:39｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261210025019im_%2Fhttps%3A%2Fgdb.voanews.com%2F4fbc145d-adc6-419a-109f-08df3f223b28_w250_r1_s.jpg&q=75" alt="美联储主席凯文·沃什宣布将利率上调0.25个百分点。(2026年12月9日)"></div><p align="center"><em>美联储主席凯文·沃什宣布将利率上调0.25个百分点。(2026年12月9日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261210025019im_%2Fhttps%3A%2Fgdb.voanews.com%2F4fbc145d-adc6-419a-109f-08df3f223b28_w250_r1_s.jpg&q=75" alt="美联储主席凯文·沃什宣布将利率上调0.25个百分点。(2026年12月9日)"></div><p align="center"><em>美联储主席凯文·沃什宣布将利率上调0.25个百分点。(2026年12月9日)</em></p>
 
 美国联邦储备委员会星期三(12月9日)宣布今年第二次加息，并暗示2027年可能还会进一步加息。在此之前，美国总统唐纳德·特朗普(Donald Trump)曾敦促美联储理事会降息。
 
@@ -8890,7 +9126,7 @@ Your feedback will be used to help improve Google Translate
 
 *2026-12-04 13:01｜郑裕文*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261205034330im_%2Fhttps%3A%2Fgdb.voanews.com%2F4906a0fa-1050-4c75-a0fa-f6ca0ddffaa4_cx0_cy10_cw0_w250_r1_s.jpg&q=75" alt="资料照片：美国总统唐纳德·特朗普在与超级智能公司高管会面后，在白宫聆听英伟达首席执行官黄仁勋(右)对记者发表讲话。(2026年9月29日)"></div><p align="center"><em>资料照片：美国总统唐纳德·特朗普在与超级智能公司高管会面后，在白宫聆听英伟达首席执行官黄仁勋(右)对记者发表讲话。(2026年9月29日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261205034330im_%2Fhttps%3A%2Fgdb.voanews.com%2F4906a0fa-1050-4c75-a0fa-f6ca0ddffaa4_cx0_cy10_cw0_w250_r1_s.jpg&q=75" alt="资料照片：美国总统唐纳德·特朗普在与超级智能公司高管会面后，在白宫聆听英伟达首席执行官黄仁勋(右)对记者发表讲话。(2026年9月29日)"></div><p align="center"><em>资料照片：美国总统唐纳德·特朗普在与超级智能公司高管会面后，在白宫聆听英伟达首席执行官黄仁勋(右)对记者发表讲话。(2026年9月29日)</em></p>
 
 在英伟达首席执行官黄仁勋本周两度在国会接受议员严厉质询后，美国总统唐纳德·特朗普(Donald Trump)表示，国会共和党人可以放手调查黄仁勋，如果出现新信息，他保留撤回对黄仁勋支持的权利。星期五(12月4日)特朗普出席台积电凤凰城厂动土仪式，黄仁勋是否会同台亮相备受关注。
 
@@ -9134,7 +9370,7 @@ Your feedback will be used to help improve Google Translate
 
 众议院美国与中国共产党战略竞争特设委员会主席穆勒纳尔与丁格尔众议员今年5月跨党推出了该法案的众议院版本。
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/588d0e5c-c121-47ba-848b-08de3bec8ac7_w250_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 1: 合成资料照片：两位来自密歇根州的联邦众议员：共和党籍的穆勒纳尔(左)与民主党籍的丁格尔"></div><p align="center"><em>Image 1: 合成资料照片：两位来自密歇根州的联邦众议员：共和党籍的穆勒纳尔(左)与民主党籍的丁格尔</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F588d0e5c-c121-47ba-848b-08de3bec8ac7_w250_r1_s.jpg&q=75" alt="Image 1: 合成资料照片：两位来自密歇根州的联邦众议员：共和党籍的穆勒纳尔(左)与民主党籍的丁格尔"></div><p align="center"><em>Image 1: 合成资料照片：两位来自密歇根州的联邦众议员：共和党籍的穆勒纳尔(左)与民主党籍的丁格尔</em></p>
 
 合成资料照片：两位来自密歇根州的联邦众议员：共和党籍的穆勒纳尔(左)与民主党籍的丁格尔
 
@@ -9176,7 +9412,7 @@ Your feedback will be used to help improve Google Translate
 
 民主党众议员丁格尔在声明中说：“中国共产党利用巨额政府补贴、不公平贸易行为、货币操纵以及奴工，获取不公平优势，并损害美国工人的利益。中国汽车制造商正咄咄逼人地向全球市场扩张，通过这些手段压低价格、抢占市场份额，并导致其他制造商破产。我们绝不能允许他们在美国故技重施。”
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/d9cfa24a-1e09-423d-3169-08de3c9a2615_w250_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 2: 合成资料照片：来自俄亥俄州的共和党参议员莫雷诺(左)与来自密歇根州的民主党参议员斯洛特金"></div><p align="center"><em>Image 2: 合成资料照片：来自俄亥俄州的共和党参议员莫雷诺(左)与来自密歇根州的民主党参议员斯洛特金</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd9cfa24a-1e09-423d-3169-08de3c9a2615_w250_r1_s.jpg&q=75" alt="Image 2: 合成资料照片：来自俄亥俄州的共和党参议员莫雷诺(左)与来自密歇根州的民主党参议员斯洛特金"></div><p align="center"><em>Image 2: 合成资料照片：来自俄亥俄州的共和党参议员莫雷诺(左)与来自密歇根州的民主党参议员斯洛特金</em></p>
 
 合成资料照片：来自俄亥俄州的共和党参议员莫雷诺(左)与来自密歇根州的民主党参议员斯洛特金
 
@@ -9352,7 +9588,7 @@ Your feedback will be used to help improve Google Translate
 
 *2026-12-02 20:59｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261206110753im_%2Fhttps%3A%2Fgdb.voanews.com%2F78718a7e-3395-4b82-80dc-4aab0ed0977c_w250_r1_s.jpg&q=75" alt="资料照片：美国财政部长斯科特·贝森特(Scott Bessent)抵达白宫，出席一年一度的感恩节火鸡赦免仪式。(2026年11月24日)"></div><p align="center"><em>资料照片：美国财政部长斯科特·贝森特(Scott Bessent)抵达白宫，出席一年一度的感恩节火鸡赦免仪式。(2026年11月24日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261206110753im_%2Fhttps%3A%2Fgdb.voanews.com%2F78718a7e-3395-4b82-80dc-4aab0ed0977c_w250_r1_s.jpg&q=75" alt="资料照片：美国财政部长斯科特·贝森特(Scott Bessent)抵达白宫，出席一年一度的感恩节火鸡赦免仪式。(2026年11月24日)"></div><p align="center"><em>资料照片：美国财政部长斯科特·贝森特(Scott Bessent)抵达白宫，出席一年一度的感恩节火鸡赦免仪式。(2026年11月24日)</em></p>
 
 美国财政部星期三(12月2日)指责巴基斯坦最大银行之一在阿拉伯联合酋长国的分支机构协助伊朗的影子银行系统规避美国制裁，并计划切断该机构获取美元的渠道。
 

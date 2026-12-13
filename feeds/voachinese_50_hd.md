@@ -2,7 +2,7 @@
 
 *2026-12-13 12:46｜郑裕文*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261213151213im_/https:/gdb.voanews.com/7efc5759-a014-4eb6-f017-08df3efe22be_w250_r1_s.jpg?w=1200&quality=75" alt="资料照片：美国总统唐纳德·特朗普抵达中国深圳，中国国家主席习近平前往机场迎接。(2026年11月18日)"></div><p align="center"><em>资料照片：美国总统唐纳德·特朗普抵达中国深圳，中国国家主席习近平前往机场迎接。(2026年11月18日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261213151213im_%2Fhttps%3A%2Fgdb.voanews.com%2F7efc5759-a014-4eb6-f017-08df3efe22be_w250_r1_s.jpg&q=75" alt="资料照片：美国总统唐纳德·特朗普抵达中国深圳，中国国家主席习近平前往机场迎接。(2026年11月18日)"></div><p align="center"><em>资料照片：美国总统唐纳德·特朗普抵达中国深圳，中国国家主席习近平前往机场迎接。(2026年11月18日)</em></p>
 
 美国总统唐纳德·特朗普(Donald Trump)将在迈阿密举行的二十国集团(G20)峰会间隙与中国国家主席习近平举行会谈，超级智能(通常称人工智能或AI)和先进芯片预计将成焦点之一。会谈前许多专家表示，美中可能寻求管控风险，但在如何监管、是否限制技术发展和芯片出口等问题上仍存在分歧，峰会不太可能达成任何协议或重大突破。
 
@@ -75,6 +75,64 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 標籤：美国、经济·金融·贸易、中国、科技、美中关系、编辑推荐、G20峰会、美中峰会、每日要闻、20国集团
 
 > 原文出處：[迈阿密特习会前瞻：AI与芯片角力僵局难突破](https://www.voachinese.com/a/ahead-of-trump-xi-miami-summit-ai-and-chip-deadlock-unlikely-to-break-20261213/8233530.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 贝森特财长：美国对伊朗的封锁切断了其对最大客户中国的石油出口
+
+*2026-12-12 21:40｜美国之音*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261213151457im_%2Fhttps%3A%2Fgdb.voanews.com%2F6d0d6406-4cdf-4260-bd97-78a3805207fe_w250_r1_s.jpg&q=75" alt="资料照片：美国财政部长斯科特·贝森特(Scott Bessent)在财政部举行的记者会上发表讲话。(2026年12月8日)"></div><p align="center"><em>资料照片：美国财政部长斯科特·贝森特(Scott Bessent)在财政部举行的记者会上发表讲话。(2026年12月8日)</em></p>
+
+美国财政部长斯科特·贝森特(Scott Bessent)星期六(12月12日)高度评价美国军方在霍尔木兹海峡周边海域对伊朗的封锁行动，认为这一封锁行动已经有效切断伊朗对其最大客户中国的石油出口。
+
+贝森特是在社媒X平台上贴文作上述表示的。
+
+“这一成功的封锁行动已有效切断了伊朗对中国--其曾经最大客户--的石油出口，”贝森特在X平台上的贴文说。
+
+贝森特在贴文中还指出，中国的石油进口仍在增加，但是供应商已经不再是伊朗。
+
+“11月份中国原油进口量激增20%，达到今年以来的最高水平，”贝森特说。“(伊朗)政权正在发现它的石油真的是多么容易就被取代。”
+
+路透社援引中国官方海关数据报道说，11月份中国原油进口量达到5031万公吨，相当于每天1224万桶。这一数字较10月份增长了24%，也是自2月以来的最高日均进口水平。
+
+引人注目的是中国11月份进口的5031万公吨原油中，没有一桶来自伊朗。
+
+美伊冲突始于今年2月28日，美国和以色列当天开始对伊朗军事设施和军政领导层发动大规模的空袭，打死包括伊朗最高领袖阿里·哈梅内伊(Ali Khamenei)在内的多位军政要人。
+
+伊朗则以导弹和无人机展开反击，目标包括以色列本土、美国在中东的军事基地以及多个海湾国家的民用设施。伊朗还封锁霍尔木兹海峡，袭击航经该海峡的商船和油轮，严重影响地区航运和全球能源供应。
+
+美伊今年4月曾达成临时停火协议，但是不久又重燃战火。双方6月曾签署结束战争与封锁的停火备忘录，但是7月在伊朗袭击航经霍尔木兹海峡的商船后停火协议破裂。
+
+美国中央司令部随后主导了对伊朗航运和码头的全面封锁，严禁伊朗对外出口或运输石油。而伊朗则在霍尔木兹海峡布雷并袭击未向其报备的商船和油轮。
+
+今年8月，美国更对伊朗实施被称为“经济孤立行动”(Operation Economic Outcast)的全面经济封锁和制裁，目的是掐断伊朗对外经济交往、切断其对外石油出口以及依靠石油出口获取的收入。
+
+由于中国是世界上最大的石油进口国，而且也曾经是伊朗石油最大的买家，每年进口的石油超过5亿吨，因此美国对伊朗实施“经济孤立行动”后，中伊石油交易发展和演变便引起各界的高度关注。
+
+贝森特12月8日在美国对伊朗发起“经济孤立行动”100天之际举行的一场记者会上表示，美国对伊朗的制裁和经济孤立措施在未来100天内将“精准”加剧，且不会公开进行。
+
+“这场行动的最初100天，非凡地展现了美国经济实力；接下来的百日将是一场清算--一场针对那些自以为能置身其影响之外的人的清算，”他说。“伊朗领导层应准备应对其强度。”
+
+面对美国持续的经济压力，伊朗宣布星期六再次关闭政府办公机构及公共设施，以管控燃料消耗和防止流感蔓延。这是伊朗本星期第二次宣布停摆。
+
+伊朗政府发言人法蒂玛·穆哈杰拉尼(Fatemeh Mohajerani)表示，当局计划将能源消耗量削减20%，以便“度过一年中的寒冷月份”。
+
+美国政府誓言要加强对伊朗的制裁和经济孤立，直至该政权重新开放霍尔木兹海峡，并就其核计划展开谈判。
+
+“德黑兰已失去对财政的掌控，这个政权的收入已崩塌。自20世纪初伊朗开始出口原油以来，这是首次出现海上没有伊朗石油的情况，”贝森特在12月8日举行的记者会上说。“我们无需轰炸他们的工厂；通过压缩其营运资金和物资供应，我们已经让这些工厂停了工。”
+
+贝森特在记者会上还谈及中国与伊朗之间的石油贸易，并被问及美国是否要因此对中国实施制裁。
+
+“中国一直是个非常好的合作伙伴，我们为什么要制裁中国呢？目前海上根本没有可供他们购买的伊朗石油，”贝森特回应说。
+
+他指出，美国官员已与中方同行进行了沟通，而且中方就他们的银行体系给予了配合。
+
+“很多事情最好还是在私下里处理，”贝森特说。
+
+標籤：中东、美中关系、每日要闻
+
+> 原文出處：[贝森特财长：美国对伊朗的封锁切断了其对最大客户中国的石油出口](https://www.voachinese.com/a/bessent-says-us-blockade-has-effectively-cut-off-iran-s-oil-export-to-china-20261212/8234315.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -152,7 +210,7 @@ Artex是一款基于人工智能的进攻性安全框架，能够在极少人工
 
 *2026-12-11 23:39｜魏之*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261212144319im_/https:/gdb.voanews.com/4de788bf-bf69-4408-f24d-08df3efe22be_w250_r1_s.jpg?w=1200&quality=75" alt="美国空军准将塔德·克拉克等美军代表2026年12月7日出席在珠海举行的中国国际航空航天博览会的开幕式，一名中国空军人员站在他们身边。克拉克任美国空军部负责国际事务的副部长帮办的地区事务主任，常驻办公地点在五角大楼。"></div><p align="center"><em>美国空军准将塔德·克拉克等美军代表2026年12月7日出席在珠海举行的中国国际航空航天博览会的开幕式，一名中国空军人员站在他们身边。克拉克任美国空军部负责国际事务的副部长帮办的地区事务主任，常驻办公地点在五角大楼。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261212144319im_%2Fhttps%3A%2Fgdb.voanews.com%2F4de788bf-bf69-4408-f24d-08df3efe22be_w250_r1_s.jpg&q=75" alt="美国空军准将塔德·克拉克等美军代表2026年12月7日出席在珠海举行的中国国际航空航天博览会的开幕式，一名中国空军人员站在他们身边。克拉克任美国空军部负责国际事务的副部长帮办的地区事务主任，常驻办公地点在五角大楼。"></div><p align="center"><em>美国空军准将塔德·克拉克等美军代表2026年12月7日出席在珠海举行的中国国际航空航天博览会的开幕式，一名中国空军人员站在他们身边。克拉克任美国空军部负责国际事务的副部长帮办的地区事务主任，常驻办公地点在五角大楼。</em></p>
 
 本星期，中国在其规模最大的珠海航空展上展示了从机器人士兵、自主无人机到隐形战机等一系列全新的军事能力。美国太平洋司令部星期五(12月11日)对媒体表示，中国研发的先进武器对美国国家安全和地区稳定构成了“不断演变的挑战”。
 
@@ -170,7 +228,7 @@ Artex是一款基于人工智能的进攻性安全框架，能够在极少人工
 
 中国航空工业集团研发的两款无人机--“云影-200”(CS-200)和“云影-500”(CS-500)于12月7日在珠海航展首次公开亮相。这些无人机与伊朗的“见证者”(Shahed)系列机型相似，既可用于自杀攻击式的集群攻击，也可用于加强监视和战场态势感知。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261212144319im_/https:/gdb.voanews.com/f9c75f40-942f-4c45-b065-4d31d851824e_w250_r0_s.jpg?w=1200&quality=75" alt="资料照片：在中国广东省珠海市举行的中国国际航空航天博览会上，一名男子正在观看展出的云影-500无人机。(2026年12月8日)"></div><p align="center"><em>资料照片：在中国广东省珠海市举行的中国国际航空航天博览会上，一名男子正在观看展出的云影-500无人机。(2026年12月8日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261212144319im_%2Fhttps%3A%2Fgdb.voanews.com%2Ff9c75f40-942f-4c45-b065-4d31d851824e_w250_r0_s.jpg&q=75" alt="资料照片：在中国广东省珠海市举行的中国国际航空航天博览会上，一名男子正在观看展出的云影-500无人机。(2026年12月8日)"></div><p align="center"><em>资料照片：在中国广东省珠海市举行的中国国际航空航天博览会上，一名男子正在观看展出的云影-500无人机。(2026年12月8日)</em></p>
 
 制造商计划初期实现年产1万架的产能，并声称其最大产能可达10万架。中国航空工业集团还为这些无人机配备了自主飞行和智能协同能力。
 
@@ -288,7 +346,7 @@ Artex是一款基于人工智能的进攻性安全框架，能够在极少人工
 
 *2026-12-11 21:39｜林枫*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261212144445im_/https:/gdb.voanews.com/ffbf3ba3-a358-49d6-c106-08df3efe370f_cx0_cy3_cw0_w250_r1_s.jpg?w=1200&quality=75" alt="唐纳德·特朗普总统和中国国家主席习近平抵达中国深圳市的深圳国际交流中心，出席亚太经合组织(APEC)经济领导人会议的欢迎晚宴。(2026年11月18日)"></div><p align="center"><em>唐纳德·特朗普总统和中国国家主席习近平抵达中国深圳市的深圳国际交流中心，出席亚太经合组织(APEC)经济领导人会议的欢迎晚宴。(2026年11月18日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261212144445im_%2Fhttps%3A%2Fgdb.voanews.com%2Fffbf3ba3-a358-49d6-c106-08df3efe370f_cx0_cy3_cw0_w250_r1_s.jpg&q=75" alt="唐纳德·特朗普总统和中国国家主席习近平抵达中国深圳市的深圳国际交流中心，出席亚太经合组织(APEC)经济领导人会议的欢迎晚宴。(2026年11月18日)"></div><p align="center"><em>唐纳德·特朗普总统和中国国家主席习近平抵达中国深圳市的深圳国际交流中心，出席亚太经合组织(APEC)经济领导人会议的欢迎晚宴。(2026年11月18日)</em></p>
 
 唐纳德·特朗普(Donald Trump)总统表示，美国和中国将延长贸易休战。中国外交部星期五(12月11日)证实，中国国家主席习近平将前来美国佛罗里达州出席二十国集团(G20)峰会，但没有确认双方已就延期达成协议。两大经济体的贸易休战即将在明年1月10日到期，休战能否延长、延长多久以及附带哪些条件，都还有待双方敲定。
 
@@ -360,7 +418,7 @@ Artex是一款基于人工智能的进攻性安全框架，能够在极少人工
 
 *2026-12-11 21:18｜锺辰芳*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261212144537im_/https:/gdb.voanews.com/1dce92ba-5416-40bd-10e5-08df3f223b28_cx0_cy5_cw0_w250_r1_s.jpg?w=1200&quality=75" alt="台湾副总统萧美琴(左7)在台北总统府会晤美国国务院太空产业伙伴机会考察团。左6为美国在台协会处长谷立言。(台湾总统府12月9日发布照片)"></div><p align="center"><em>台湾副总统萧美琴(左7)在台北总统府会晤美国国务院太空产业伙伴机会考察团。左6为美国在台协会处长谷立言。(台湾总统府12月9日发布照片)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261212144537im_%2Fhttps%3A%2Fgdb.voanews.com%2F1dce92ba-5416-40bd-10e5-08df3f223b28_cx0_cy5_cw0_w250_r1_s.jpg&q=75" alt="台湾副总统萧美琴(左7)在台北总统府会晤美国国务院太空产业伙伴机会考察团。左6为美国在台协会处长谷立言。(台湾总统府12月9日发布照片)"></div><p align="center"><em>台湾副总统萧美琴(左7)在台北总统府会晤美国国务院太空产业伙伴机会考察团。左6为美国在台协会处长谷立言。(台湾总统府12月9日发布照片)</em></p>
 
 由美国国务院组织的一个太空产业考察团本星期访问了台湾，与台湾政府和产业界领袖会晤，探讨如何强化美台商业太空领域的合作。台湾副总统萧美琴在会晤代表团时表示，太空领域对台湾安全至关重要，尤其是台湾对外连结的海底电缆经常遭到“蓄意破坏”，太空通讯对台湾强化韧性通讯与备援能力更是关键一环。
 
@@ -387,42 +445,6 @@ AIT指出，美台在开创性太空科技领域携手合作，是从1990年代�
 標籤：印太、科技、台湾、每日要闻
 
 > 原文出處：[美国务院太空产业考察团访台寻商机，萧美琴：太空领域攸关台湾安全与韧性通讯](https://www.voachinese.com/a/us-commercial-space-delegation-visited-taiwan-as-island-viewed-space-as-critical-to-its-national-security-20261211/8234061.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 特朗普总统: 普京同意在节日期间实现停火，并交换逾3400名俄乌被囚人员
-
-*2026-12-11 21:11｜美国之音*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261212085828im_%2Fhttps%3A%2Fgdb.voanews.com%2Ff4c8839e-1756-4d14-8819-fb460e6079e1_w250_r1_s.jpg&q=75" alt="资料照片：唐纳德·特朗普总统在佛罗里达州多拉尔市的特朗普多拉尔迈阿密国家度假村举行的共和党议员议题研讨会上发表讲话。(2026年3月9日)"></div><p align="center"><em>资料照片：唐纳德·特朗普总统在佛罗里达州多拉尔市的特朗普多拉尔迈阿密国家度假村举行的共和党议员议题研讨会上发表讲话。(2026年3月9日)</em></p>
-
-美国总统唐纳德·特朗普(Donald Trump)星期五(12月11日)宣布，俄罗斯总统弗拉基米尔·普京(Vladimir Putin)已同意在俄乌冲突中实施两次节日期间的临时停火，双方还将大规模交换被囚人员。
-
-特朗普表示，停火期将设在12月31日至1月2日，以及1月6日至1月8日。他是在星期五与普京通电话后宣布这一消息的。
-
-“我与俄罗斯总统弗拉基米尔·普京进行了一次富有成效的交谈。他同意在12月31日至1月2日期间，以及1月6日至1月8日期间实行‘节日停火’。每次停火均从午夜过一分钟开始，”他在真相社交(Truth Social)平台上贴文说。
-
-“我希望俄罗斯和乌克兰人民能够在和平中迎接新年、并庆祝东正教圣诞节，”他写道。
-
-特朗普还宣布了一项据称是自俄乌冲突爆发以来规模最大的换囚行动，共涉及3404名被囚人员--双方各1702人。此次换囚是11月10日至11日在阿布扎比举行的、由美国斡旋的俄乌双方代表会谈所促成的结果。这是自今年早些时候以来，交战双方首次进行此类换囚。
-
-特朗普将此举形容为“给这些饱受恐惧与悲痛折磨的家庭的一份美好礼物”。
-
-乌克兰和俄罗斯方面尚未对此作出回应，不过双方官员此前已承认，有关交换被囚人员的谈判正在进行中。
-
-特朗普作出这一宣布之前，乌克兰星期五稍早报告说，俄罗斯对扎波罗热发动了新一轮袭击。乌克兰总统弗拉基米尔·泽连斯基(Volodymyr Zelenskyy)在社交平台X上发文称，这些袭击造成“多人”丧生。泽连斯基还对欧盟针对俄罗斯实施的新一轮制裁措施表示了赞赏。
-
-与此同时，俄罗斯塔斯社星期五援引俄国防部消息报道称，俄军防空系统夜间在多个州以及黑海和亚速海上空拦截并摧毁了482架乌克兰无人机。
-
-特朗普誓言要结束乌克兰战争。他表示，这场战争估计每月导致约2.5万至3万人死亡，其中绝大多数是战斗人员。
-
-围绕领土控制权、乌克兰安全保障以及和平条款的争议，是阻碍达成突破的关键症结。特朗普还表示，普京与泽连斯基之间相互仇视，这也是达成和平协议的一大障碍。
-
-“我们的目标是让所有被囚人员回家，最重要的是，尽快结束这场荒谬且沾满鲜血的战争！”特朗普说。“我希望我们能在新的一年里乘着这个势头，为俄罗斯、乌克兰、欧洲乃至全世界开启一个和平、稳定与繁荣的新时代。”
-
-標籤：欧洲、军事、乌克兰局势、每日要闻
-
-> 原文出處：[特朗普总统: 普京同意在节日期间实现停火，并交换逾3400名俄乌被囚人员](https://www.voachinese.com/a/president-trump-says-putin-agrees-to-holiday-ceasefire-swap-of-over-3-400-russia-ukraine-prisoners-20261211/8234060.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -484,7 +506,7 @@ AIT指出，美台在开创性太空科技领域携手合作，是从1990年代�
 
 Powered by Translate
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=1200&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
 下一页
 
@@ -510,15 +532,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=1200&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
 
 英伟达CEO黄仁勋就安全疏漏致歉，承诺遏制超级智能芯片违规流向中国
 
@@ -614,7 +636,7 @@ LG
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D671c30fb-61f5-468f-b0aa-9f48d2ce8c15%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D956b8e3e-d63b-4b24-a6af-1637d0c7c2a3%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211%252F8234046.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797191818988-15517023%26tw_session_start%3D1%26twpid%3Dtw.1797191818988.510591389232493344%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 Original text
 
@@ -632,7 +654,7 @@ Your feedback will be used to help improve Google Translate
 
 Powered by Translate
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=1200&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
 下一页
 
@@ -658,15 +680,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=1200&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
 
 面对美国经济压力，伊朗宣布再次实施全国范围停摆
 
@@ -682,7 +704,7 @@ VOA快讯
 
 2026年12月12日 03:48
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/d24bbe3e-2b51-47c1-88f0-e64570fda321_w1023_r1_s.jpg?w=1200&ssl=1&quality=75" alt="Image 9: 资料照片：在伊朗霍尔木兹海峡沿岸港口城市阿巴斯港的一处传统集市上，一名鱼贩正与一位顾客交谈。(2026年12月8日)"></div><p align="center"><em>Image 9: 资料照片：在伊朗霍尔木兹海峡沿岸港口城市阿巴斯港的一处传统集市上，一名鱼贩正与一位顾客交谈。(2026年12月8日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd24bbe3e-2b51-47c1-88f0-e64570fda321_w1023_r1_s.jpg&q=75" alt="Image 9: 资料照片：在伊朗霍尔木兹海峡沿岸港口城市阿巴斯港的一处传统集市上，一名鱼贩正与一位顾客交谈。(2026年12月8日)"></div><p align="center"><em>Image 9: 资料照片：在伊朗霍尔木兹海峡沿岸港口城市阿巴斯港的一处传统集市上，一名鱼贩正与一位顾客交谈。(2026年12月8日)</em></p>
 
 资料照片：在伊朗霍尔木兹海峡沿岸港口城市阿巴斯港的一处传统集市上，一名鱼贩正与一位顾客交谈。(2026年12月8日)
 
@@ -756,9 +778,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D671c30fb-61f5-468f-b0aa-9f48d2ce8c15%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D956b8e3e-d63b-4b24-a6af-1637d0c7c2a3%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211%252F8234046.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797191818988-15517023%26tw_session_start%3D1%26twpid%3Dtw.1797191818988.510591389232493344%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dc7d855b3-5cd3-4116-a479-ba6372edbb8a%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db9cd5265-f3f3-4a8e-9fa2-927b01fe7bdf%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Finterview-g20-john-kirton-20261210%252F8233617.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797195445890-603861489%26tw_session_start%3D1%26twpid%3Dtw.1797195445890.655798052463257164%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=1200&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
 Original text
 
@@ -866,7 +888,7 @@ Your feedback will be used to help improve Google Translate
 
 Powered by Translate
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=1200&ssl=1&quality=75" alt="Image 3: Google Translate"></div><p align="center"><em>Image 3: Google Translate</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 3: Google Translate"></div><p align="center"><em>Image 3: Google Translate</em></p>
 
 下一页
 
@@ -892,15 +914,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=1200&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75" alt="Image 9: site logo"></div><p align="center"><em>Image 9: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 9: site logo"></div><p align="center"><em>Image 9: site logo</em></p>
 
 一名前美陆军士兵因串谋获取并向中国传输国防信息被判70个月监禁
 
@@ -978,11 +1000,11 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D671c30fb-61f5-468f-b0aa-9f48d2ce8c15%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D956b8e3e-d63b-4b24-a6af-1637d0c7c2a3%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211%252F8234046.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797191818988-15517023%26tw_session_start%3D1%26twpid%3Dtw.1797191818988.510591389232493344%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dc7d855b3-5cd3-4116-a479-ba6372edbb8a%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db9cd5265-f3f3-4a8e-9fa2-927b01fe7bdf%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Finterview-g20-john-kirton-20261210%252F8233617.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797195445890-603861489%26tw_session_start%3D1%26twpid%3Dtw.1797195445890.655798052463257164%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D671c30fb-61f5-468f-b0aa-9f48d2ce8c15%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D956b8e3e-d63b-4b24-a6af-1637d0c7c2a3%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211%252F8234046.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797191818988-15517023%26tw_session_start%3D1%26twpid%3Dtw.1797191818988.510591389232493344%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=1200&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
 Original text
 
@@ -1058,7 +1080,7 @@ Your feedback will be used to help improve Google Translate
 
 Powered by Translate
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=1200&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
 下一页
 
@@ -1084,15 +1106,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=1200&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
 
 “结束一党专政，中国值得民主” 国际人权日示威者在伦敦中国使馆前抗议
 
@@ -1186,11 +1208,11 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D671c30fb-61f5-468f-b0aa-9f48d2ce8c15%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D956b8e3e-d63b-4b24-a6af-1637d0c7c2a3%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211%252F8234046.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797191818988-15517023%26tw_session_start%3D1%26twpid%3Dtw.1797191818988.510591389232493344%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dc7d855b3-5cd3-4116-a479-ba6372edbb8a%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db9cd5265-f3f3-4a8e-9fa2-927b01fe7bdf%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Finterview-g20-john-kirton-20261210%252F8233617.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797195445890-603861489%26tw_session_start%3D1%26twpid%3Dtw.1797195445890.655798052463257164%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D671c30fb-61f5-468f-b0aa-9f48d2ce8c15%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D956b8e3e-d63b-4b24-a6af-1637d0c7c2a3%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211%252F8234046.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797191818988-15517023%26tw_session_start%3D1%26twpid%3Dtw.1797191818988.510591389232493344%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 Original text
 
@@ -1268,15 +1290,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=1200&ssl=1&quality=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
 VOA快讯
 
@@ -1456,15 +1478,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=1200&ssl=1&quality=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
 特朗普总统将在迈阿密主持二十国集团峰会，并与习近平会谈，力求缓解美中贸易争端
 
@@ -1554,7 +1576,7 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D671c30fb-61f5-468f-b0aa-9f48d2ce8c15%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D956b8e3e-d63b-4b24-a6af-1637d0c7c2a3%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211%252F8234046.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797191818988-15517023%26tw_session_start%3D1%26twpid%3Dtw.1797191818988.510591389232493344%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dc7d855b3-5cd3-4116-a479-ba6372edbb8a%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db9cd5265-f3f3-4a8e-9fa2-927b01fe7bdf%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Finterview-g20-john-kirton-20261210%252F8233617.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797195445890-603861489%26tw_session_start%3D1%26twpid%3Dtw.1797195445890.655798052463257164%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D671c30fb-61f5-468f-b0aa-9f48d2ce8c15%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D956b8e3e-d63b-4b24-a6af-1637d0c7c2a3%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211%252F8234046.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797191818988-15517023%26tw_session_start%3D1%26twpid%3Dtw.1797191818988.510591389232493344%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
@@ -1568,7 +1590,7 @@ LG
 
 Powered by Translate
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=1200&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
 Link has been copied to clipboard
 
@@ -1576,15 +1598,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 3: site logo"></div><p align="center"><em>Image 3: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 3: site logo"></div><p align="center"><em>Image 3: site logo</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=1200&ssl=1&quality=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 VOA快讯
 
@@ -1698,11 +1720,11 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D671c30fb-61f5-468f-b0aa-9f48d2ce8c15%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D956b8e3e-d63b-4b24-a6af-1637d0c7c2a3%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211%252F8234046.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797191818988-15517023%26tw_session_start%3D1%26twpid%3Dtw.1797191818988.510591389232493344%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dc7d855b3-5cd3-4116-a479-ba6372edbb8a%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db9cd5265-f3f3-4a8e-9fa2-927b01fe7bdf%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Finterview-g20-john-kirton-20261210%252F8233617.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797195445890-603861489%26tw_session_start%3D1%26twpid%3Dtw.1797195445890.655798052463257164%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D671c30fb-61f5-468f-b0aa-9f48d2ce8c15%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D956b8e3e-d63b-4b24-a6af-1637d0c7c2a3%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211%252F8234046.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797191818988-15517023%26tw_session_start%3D1%26twpid%3Dtw.1797191818988.510591389232493344%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=1200&ssl=1&quality=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
 
 Original text
 
@@ -1720,7 +1742,7 @@ Your feedback will be used to help improve Google Translate
 
 Powered by Translate
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=1200&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
 Link has been copied to clipboard
 
@@ -1728,15 +1750,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 3: site logo"></div><p align="center"><em>Image 3: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 3: site logo"></div><p align="center"><em>Image 3: site logo</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=1200&ssl=1&quality=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 VOA快讯
 
@@ -1834,9 +1856,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D671c30fb-61f5-468f-b0aa-9f48d2ce8c15%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D956b8e3e-d63b-4b24-a6af-1637d0c7c2a3%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211%252F8234046.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797191818988-15517023%26tw_session_start%3D1%26twpid%3Dtw.1797191818988.510591389232493344%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dc7d855b3-5cd3-4116-a479-ba6372edbb8a%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db9cd5265-f3f3-4a8e-9fa2-927b01fe7bdf%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Finterview-g20-john-kirton-20261210%252F8233617.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797195445890-603861489%26tw_session_start%3D1%26twpid%3Dtw.1797195445890.655798052463257164%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=1200&ssl=1&quality=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
 
 Original text
 
@@ -1856,7 +1878,7 @@ Your feedback will be used to help improve Google Translate
 
 Powered by Translate
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=1200&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
 Link has been copied to clipboard
 
@@ -1864,15 +1886,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 3: site logo"></div><p align="center"><em>Image 3: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 3: site logo"></div><p align="center"><em>Image 3: site logo</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=1200&ssl=1&quality=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 VOA快讯
 
@@ -1974,11 +1996,11 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D671c30fb-61f5-468f-b0aa-9f48d2ce8c15%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D956b8e3e-d63b-4b24-a6af-1637d0c7c2a3%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211%252F8234046.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797191818988-15517023%26tw_session_start%3D1%26twpid%3Dtw.1797191818988.510591389232493344%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dc7d855b3-5cd3-4116-a479-ba6372edbb8a%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db9cd5265-f3f3-4a8e-9fa2-927b01fe7bdf%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Finterview-g20-john-kirton-20261210%252F8233617.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797195445890-603861489%26tw_session_start%3D1%26twpid%3Dtw.1797195445890.655798052463257164%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D671c30fb-61f5-468f-b0aa-9f48d2ce8c15%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D956b8e3e-d63b-4b24-a6af-1637d0c7c2a3%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211%252F8234046.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797191818988-15517023%26tw_session_start%3D1%26twpid%3Dtw.1797191818988.510591389232493344%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=1200&ssl=1&quality=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
 
 Original text
 
@@ -1996,7 +2018,7 @@ Your feedback will be used to help improve Google Translate
 
 Powered by Translate
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=1200&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
 Link has been copied to clipboard
 
@@ -2004,15 +2026,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 3: site logo"></div><p align="center"><em>Image 3: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 3: site logo"></div><p align="center"><em>Image 3: site logo</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=1200&ssl=1&quality=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 VOA快讯
 
@@ -2112,9 +2134,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D671c30fb-61f5-468f-b0aa-9f48d2ce8c15%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D956b8e3e-d63b-4b24-a6af-1637d0c7c2a3%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211%252F8234046.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797191818988-15517023%26tw_session_start%3D1%26twpid%3Dtw.1797191818988.510591389232493344%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dc7d855b3-5cd3-4116-a479-ba6372edbb8a%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db9cd5265-f3f3-4a8e-9fa2-927b01fe7bdf%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Finterview-g20-john-kirton-20261210%252F8233617.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797195445890-603861489%26tw_session_start%3D1%26twpid%3Dtw.1797195445890.655798052463257164%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=1200&ssl=1&quality=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
 
 Original text
 
@@ -2134,7 +2156,7 @@ Your feedback will be used to help improve Google Translate
 
 Powered by Translate
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=1200&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
 Link has been copied to clipboard
 
@@ -2142,15 +2164,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 3: site logo"></div><p align="center"><em>Image 3: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 3: site logo"></div><p align="center"><em>Image 3: site logo</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=1200&ssl=1&quality=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 VOA快讯
 
@@ -2250,11 +2272,11 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D671c30fb-61f5-468f-b0aa-9f48d2ce8c15%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D956b8e3e-d63b-4b24-a6af-1637d0c7c2a3%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211%252F8234046.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797191818988-15517023%26tw_session_start%3D1%26twpid%3Dtw.1797191818988.510591389232493344%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dc7d855b3-5cd3-4116-a479-ba6372edbb8a%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db9cd5265-f3f3-4a8e-9fa2-927b01fe7bdf%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Finterview-g20-john-kirton-20261210%252F8233617.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797195445890-603861489%26tw_session_start%3D1%26twpid%3Dtw.1797195445890.655798052463257164%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D671c30fb-61f5-468f-b0aa-9f48d2ce8c15%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D956b8e3e-d63b-4b24-a6af-1637d0c7c2a3%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211%252F8234046.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797191818988-15517023%26tw_session_start%3D1%26twpid%3Dtw.1797191818988.510591389232493344%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=1200&ssl=1&quality=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
 
 Original text
 
@@ -2276,15 +2298,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 2: site logo"></div><p align="center"><em>Image 2: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 2: site logo"></div><p align="center"><em>Image 2: site logo</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 3: site logo"></div><p align="center"><em>Image 3: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 3: site logo"></div><p align="center"><em>Image 3: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=1200&ssl=1&quality=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
 VOA快讯
 
@@ -2382,7 +2404,7 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D671c30fb-61f5-468f-b0aa-9f48d2ce8c15%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D956b8e3e-d63b-4b24-a6af-1637d0c7c2a3%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211%252F8234046.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797191818988-15517023%26tw_session_start%3D1%26twpid%3Dtw.1797191818988.510591389232493344%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dc7d855b3-5cd3-4116-a479-ba6372edbb8a%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db9cd5265-f3f3-4a8e-9fa2-927b01fe7bdf%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Finterview-g20-john-kirton-20261210%252F8233617.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797195445890-603861489%26tw_session_start%3D1%26twpid%3Dtw.1797195445890.655798052463257164%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D671c30fb-61f5-468f-b0aa-9f48d2ce8c15%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D956b8e3e-d63b-4b24-a6af-1637d0c7c2a3%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211%252F8234046.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797191818988-15517023%26tw_session_start%3D1%26twpid%3Dtw.1797191818988.510591389232493344%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
 
@@ -2396,7 +2418,7 @@ LG
 
 Powered by Translate
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=1200&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
 下一页
 
@@ -2422,15 +2444,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=1200&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
 
 美太平洋司令部：注意到朝鲜发射导弹，不会对美国或盟友“构成迫在眉睫的威胁”
 
@@ -2498,11 +2520,11 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D671c30fb-61f5-468f-b0aa-9f48d2ce8c15%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D956b8e3e-d63b-4b24-a6af-1637d0c7c2a3%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211%252F8234046.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797191818988-15517023%26tw_session_start%3D1%26twpid%3Dtw.1797191818988.510591389232493344%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dc7d855b3-5cd3-4116-a479-ba6372edbb8a%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db9cd5265-f3f3-4a8e-9fa2-927b01fe7bdf%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Finterview-g20-john-kirton-20261210%252F8233617.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797195445890-603861489%26tw_session_start%3D1%26twpid%3Dtw.1797195445890.655798052463257164%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D671c30fb-61f5-468f-b0aa-9f48d2ce8c15%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D956b8e3e-d63b-4b24-a6af-1637d0c7c2a3%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211%252F8234046.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797191818988-15517023%26tw_session_start%3D1%26twpid%3Dtw.1797191818988.510591389232493344%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 Original text
 
@@ -2520,7 +2542,7 @@ Your feedback will be used to help improve Google Translate
 
 Powered by Translate
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=1200&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
 下一页
 
@@ -2546,15 +2568,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=1200&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
 
 美国纪念使美国卷入第二次世界大战的珍珠港事件85周年
 
@@ -2620,11 +2642,11 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D671c30fb-61f5-468f-b0aa-9f48d2ce8c15%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D956b8e3e-d63b-4b24-a6af-1637d0c7c2a3%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211%252F8234046.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797191818988-15517023%26tw_session_start%3D1%26twpid%3Dtw.1797191818988.510591389232493344%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dc7d855b3-5cd3-4116-a479-ba6372edbb8a%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db9cd5265-f3f3-4a8e-9fa2-927b01fe7bdf%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Finterview-g20-john-kirton-20261210%252F8233617.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797195445890-603861489%26tw_session_start%3D1%26twpid%3Dtw.1797195445890.655798052463257164%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D671c30fb-61f5-468f-b0aa-9f48d2ce8c15%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D956b8e3e-d63b-4b24-a6af-1637d0c7c2a3%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211%252F8234046.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797191818988-15517023%26tw_session_start%3D1%26twpid%3Dtw.1797191818988.510591389232493344%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 Original text
 
@@ -2706,7 +2728,7 @@ Your feedback will be used to help improve Google Translate
 
 Powered by Translate
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=1200&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
 下一页
 
@@ -2732,15 +2754,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=1200&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
 
 德外长访华前夕，德驻台代表强调德台关系不受中国左右
 
@@ -2822,11 +2844,11 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D671c30fb-61f5-468f-b0aa-9f48d2ce8c15%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D956b8e3e-d63b-4b24-a6af-1637d0c7c2a3%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211%252F8234046.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797191818988-15517023%26tw_session_start%3D1%26twpid%3Dtw.1797191818988.510591389232493344%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dc7d855b3-5cd3-4116-a479-ba6372edbb8a%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db9cd5265-f3f3-4a8e-9fa2-927b01fe7bdf%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Finterview-g20-john-kirton-20261210%252F8233617.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797195445890-603861489%26tw_session_start%3D1%26twpid%3Dtw.1797195445890.655798052463257164%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D671c30fb-61f5-468f-b0aa-9f48d2ce8c15%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D956b8e3e-d63b-4b24-a6af-1637d0c7c2a3%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211%252F8234046.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797191818988-15517023%26tw_session_start%3D1%26twpid%3Dtw.1797191818988.510591389232493344%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=1200&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
 Original text
 
@@ -2844,7 +2866,7 @@ Your feedback will be used to help improve Google Translate
 
 Powered by Translate
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=1200&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
 下一页
 
@@ -2870,15 +2892,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=1200&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
 
 金正恩结束访华，中朝借此向美国传达什么信息？
 
@@ -2978,11 +3000,11 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D671c30fb-61f5-468f-b0aa-9f48d2ce8c15%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D956b8e3e-d63b-4b24-a6af-1637d0c7c2a3%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211%252F8234046.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797191818988-15517023%26tw_session_start%3D1%26twpid%3Dtw.1797191818988.510591389232493344%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dc7d855b3-5cd3-4116-a479-ba6372edbb8a%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db9cd5265-f3f3-4a8e-9fa2-927b01fe7bdf%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Finterview-g20-john-kirton-20261210%252F8233617.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797195445890-603861489%26tw_session_start%3D1%26twpid%3Dtw.1797195445890.655798052463257164%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D671c30fb-61f5-468f-b0aa-9f48d2ce8c15%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D956b8e3e-d63b-4b24-a6af-1637d0c7c2a3%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211%252F8234046.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797191818988-15517023%26tw_session_start%3D1%26twpid%3Dtw.1797191818988.510591389232493344%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=1200&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
 Original text
 
@@ -3000,7 +3022,7 @@ Your feedback will be used to help improve Google Translate
 
 Powered by Translate
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=1200&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
 下一页
 
@@ -3026,15 +3048,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=1200&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
 
 东京月台命案激起日本民愤，专家：日中关系或已无改善可能
 
@@ -3132,11 +3154,11 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D671c30fb-61f5-468f-b0aa-9f48d2ce8c15%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D956b8e3e-d63b-4b24-a6af-1637d0c7c2a3%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211%252F8234046.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797191818988-15517023%26tw_session_start%3D1%26twpid%3Dtw.1797191818988.510591389232493344%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dc7d855b3-5cd3-4116-a479-ba6372edbb8a%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db9cd5265-f3f3-4a8e-9fa2-927b01fe7bdf%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Finterview-g20-john-kirton-20261210%252F8233617.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797195445890-603861489%26tw_session_start%3D1%26twpid%3Dtw.1797195445890.655798052463257164%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D671c30fb-61f5-468f-b0aa-9f48d2ce8c15%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D956b8e3e-d63b-4b24-a6af-1637d0c7c2a3%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211%252F8234046.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797191818988-15517023%26tw_session_start%3D1%26twpid%3Dtw.1797191818988.510591389232493344%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=1200&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
 Original text
 
@@ -3176,15 +3198,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=1200&ssl=1&quality=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
 VOA快讯
 
@@ -3390,7 +3412,7 @@ LG
 
 Powered by Translate
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=1200&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
 下一页
 
@@ -3416,15 +3438,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=1200&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
 
 金正恩会晤习近平，是否谈及朝鲜无核化受关注
 
@@ -3440,7 +3462,7 @@ VOA快讯
 
 2026年12月1日 22:31
 
-<div align="center"><img src="https://gdb.voanews.com/662d2002-0c12-4b65-0fa8-08df3f223b28_cx0_cy3_cw0_w1023_r1_s.jpg" alt="Image 9: 在韩国首尔火车站一个电视屏幕上的画面显示，中国国家主席习近平与朝鲜领导人金正恩在北京人民大会堂合影。(2026年12月1日)"></div><p align="center"><em>Image 9: 在韩国首尔火车站一个电视屏幕上的画面显示，中国国家主席习近平与朝鲜领导人金正恩在北京人民大会堂合影。(2026年12月1日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F662d2002-0c12-4b65-0fa8-08df3f223b28_cx0_cy3_cw0_w1023_r1_s.jpg&q=75" alt="Image 9: 在韩国首尔火车站一个电视屏幕上的画面显示，中国国家主席习近平与朝鲜领导人金正恩在北京人民大会堂合影。(2026年12月1日)"></div><p align="center"><em>Image 9: 在韩国首尔火车站一个电视屏幕上的画面显示，中国国家主席习近平与朝鲜领导人金正恩在北京人民大会堂合影。(2026年12月1日)</em></p>
 
 在韩国首尔火车站一个电视屏幕上的画面显示，中国国家主席习近平与朝鲜领导人金正恩在北京人民大会堂合影。(2026年12月1日)
 
@@ -3508,9 +3530,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D671c30fb-61f5-468f-b0aa-9f48d2ce8c15%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D956b8e3e-d63b-4b24-a6af-1637d0c7c2a3%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211%252F8234046.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797191818988-15517023%26tw_session_start%3D1%26twpid%3Dtw.1797191818988.510591389232493344%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dc7d855b3-5cd3-4116-a479-ba6372edbb8a%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db9cd5265-f3f3-4a8e-9fa2-927b01fe7bdf%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Finterview-g20-john-kirton-20261210%252F8233617.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797195445890-603861489%26tw_session_start%3D1%26twpid%3Dtw.1797195445890.655798052463257164%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=1200&ssl=1&quality=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
 Original text
 
@@ -3530,7 +3552,7 @@ Your feedback will be used to help improve Google Translate
 
 Powered by Translate
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=1200&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
 下一页
 
@@ -3556,15 +3578,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=1200&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
 
 金正恩将对中国进行国事访问，专家：习近平或在G20峰会上向特朗普传话
 
@@ -3640,11 +3662,11 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D671c30fb-61f5-468f-b0aa-9f48d2ce8c15%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D956b8e3e-d63b-4b24-a6af-1637d0c7c2a3%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211%252F8234046.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797191818988-15517023%26tw_session_start%3D1%26twpid%3Dtw.1797191818988.510591389232493344%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dc7d855b3-5cd3-4116-a479-ba6372edbb8a%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db9cd5265-f3f3-4a8e-9fa2-927b01fe7bdf%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Finterview-g20-john-kirton-20261210%252F8233617.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797195445890-603861489%26tw_session_start%3D1%26twpid%3Dtw.1797195445890.655798052463257164%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D671c30fb-61f5-468f-b0aa-9f48d2ce8c15%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D956b8e3e-d63b-4b24-a6af-1637d0c7c2a3%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211%252F8234046.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797191818988-15517023%26tw_session_start%3D1%26twpid%3Dtw.1797191818988.510591389232493344%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=1200&ssl=1&quality=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 
 Original text
 
@@ -3662,7 +3684,7 @@ Your feedback will be used to help improve Google Translate
 
 Powered by Translate
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=1200&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
 下一页
 
@@ -3688,15 +3710,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=1200&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
 
 菲律宾前总统杜特尔特在国际刑事法院的庭审中拒绝认罪
 
@@ -3758,11 +3780,11 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D671c30fb-61f5-468f-b0aa-9f48d2ce8c15%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D956b8e3e-d63b-4b24-a6af-1637d0c7c2a3%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211%252F8234046.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797191818988-15517023%26tw_session_start%3D1%26twpid%3Dtw.1797191818988.510591389232493344%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dc7d855b3-5cd3-4116-a479-ba6372edbb8a%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db9cd5265-f3f3-4a8e-9fa2-927b01fe7bdf%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Finterview-g20-john-kirton-20261210%252F8233617.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797195445890-603861489%26tw_session_start%3D1%26twpid%3Dtw.1797195445890.655798052463257164%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D671c30fb-61f5-468f-b0aa-9f48d2ce8c15%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D956b8e3e-d63b-4b24-a6af-1637d0c7c2a3%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211%252F8234046.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797191818988-15517023%26tw_session_start%3D1%26twpid%3Dtw.1797191818988.510591389232493344%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 Original text
 
@@ -3830,7 +3852,7 @@ Your feedback will be used to help improve Google Translate
 
 Powered by Translate
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=1200&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
 下一页
 
@@ -3856,15 +3878,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=1200&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
 
 菲律宾：中国“无权也无道德基础”指使菲律宾如何选择防务伙伴
 
@@ -3938,11 +3960,11 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D671c30fb-61f5-468f-b0aa-9f48d2ce8c15%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D956b8e3e-d63b-4b24-a6af-1637d0c7c2a3%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211%252F8234046.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797191818988-15517023%26tw_session_start%3D1%26twpid%3Dtw.1797191818988.510591389232493344%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dc7d855b3-5cd3-4116-a479-ba6372edbb8a%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db9cd5265-f3f3-4a8e-9fa2-927b01fe7bdf%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Finterview-g20-john-kirton-20261210%252F8233617.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797195445890-603861489%26tw_session_start%3D1%26twpid%3Dtw.1797195445890.655798052463257164%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D671c30fb-61f5-468f-b0aa-9f48d2ce8c15%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D956b8e3e-d63b-4b24-a6af-1637d0c7c2a3%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211%252F8234046.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797191818988-15517023%26tw_session_start%3D1%26twpid%3Dtw.1797191818988.510591389232493344%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 Original text
 
@@ -3986,7 +4008,7 @@ Your feedback will be used to help improve Google Translate
 
 Powered by Translate
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=1200&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
 下一页
 
@@ -4012,15 +4034,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=1200&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
 
 国际法院裁决缅甸针对罗兴亚人犯下种族灭绝罪
 
@@ -4104,9 +4126,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D671c30fb-61f5-468f-b0aa-9f48d2ce8c15%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D956b8e3e-d63b-4b24-a6af-1637d0c7c2a3%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211%252F8234046.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797191818988-15517023%26tw_session_start%3D1%26twpid%3Dtw.1797191818988.510591389232493344%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dc7d855b3-5cd3-4116-a479-ba6372edbb8a%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db9cd5265-f3f3-4a8e-9fa2-927b01fe7bdf%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Finterview-g20-john-kirton-20261210%252F8233617.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797195445890-603861489%26tw_session_start%3D1%26twpid%3Dtw.1797195445890.655798052463257164%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=1200&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
 Original text
 
@@ -4126,7 +4148,7 @@ Your feedback will be used to help improve Google Translate
 
 Powered by Translate
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=1200&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
 下一页
 
@@ -4152,15 +4174,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=1200&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
 
 美众议院通过旨在瓦解与中国有关联的诈骗集团的法案
 
@@ -4236,11 +4258,11 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D671c30fb-61f5-468f-b0aa-9f48d2ce8c15%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D956b8e3e-d63b-4b24-a6af-1637d0c7c2a3%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211%252F8234046.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797191818988-15517023%26tw_session_start%3D1%26twpid%3Dtw.1797191818988.510591389232493344%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dc7d855b3-5cd3-4116-a479-ba6372edbb8a%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db9cd5265-f3f3-4a8e-9fa2-927b01fe7bdf%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Finterview-g20-john-kirton-20261210%252F8233617.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797195445890-603861489%26tw_session_start%3D1%26twpid%3Dtw.1797195445890.655798052463257164%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D671c30fb-61f5-468f-b0aa-9f48d2ce8c15%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D956b8e3e-d63b-4b24-a6af-1637d0c7c2a3%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211%252F8234046.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797191818988-15517023%26tw_session_start%3D1%26twpid%3Dtw.1797191818988.510591389232493344%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 Original text
 
@@ -4258,7 +4280,7 @@ Your feedback will be used to help improve Google Translate
 
 Powered by Translate
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=1200&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
 下一页
 
@@ -4284,15 +4306,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=1200&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
 
 美中俄三方会谈后，美日领导人通话 分析：消除盟友疑虑
 
@@ -4380,11 +4402,11 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D671c30fb-61f5-468f-b0aa-9f48d2ce8c15%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D956b8e3e-d63b-4b24-a6af-1637d0c7c2a3%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211%252F8234046.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797191818988-15517023%26tw_session_start%3D1%26twpid%3Dtw.1797191818988.510591389232493344%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dc7d855b3-5cd3-4116-a479-ba6372edbb8a%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db9cd5265-f3f3-4a8e-9fa2-927b01fe7bdf%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Finterview-g20-john-kirton-20261210%252F8233617.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797195445890-603861489%26tw_session_start%3D1%26twpid%3Dtw.1797195445890.655798052463257164%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D671c30fb-61f5-468f-b0aa-9f48d2ce8c15%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D956b8e3e-d63b-4b24-a6af-1637d0c7c2a3%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211%252F8234046.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797191818988-15517023%26tw_session_start%3D1%26twpid%3Dtw.1797191818988.510591389232493344%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 Original text
 
@@ -4486,7 +4508,7 @@ Your feedback will be used to help improve Google Translate
 
 Powered by Translate
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=1200&ssl=1&quality=75" alt="Image 3: Google Translate"></div><p align="center"><em>Image 3: Google Translate</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 3: Google Translate"></div><p align="center"><em>Image 3: Google Translate</em></p>
 
 下一页
 
@@ -4512,15 +4534,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=1200&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75" alt="Image 9: site logo"></div><p align="center"><em>Image 9: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 9: site logo"></div><p align="center"><em>Image 9: site logo</em></p>
 
 特朗普总统抵达深圳 中国国家主席习近平机场迎接
 
@@ -4614,11 +4636,11 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D671c30fb-61f5-468f-b0aa-9f48d2ce8c15%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D956b8e3e-d63b-4b24-a6af-1637d0c7c2a3%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211%252F8234046.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797191818988-15517023%26tw_session_start%3D1%26twpid%3Dtw.1797191818988.510591389232493344%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dc7d855b3-5cd3-4116-a479-ba6372edbb8a%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db9cd5265-f3f3-4a8e-9fa2-927b01fe7bdf%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Finterview-g20-john-kirton-20261210%252F8233617.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797195445890-603861489%26tw_session_start%3D1%26twpid%3Dtw.1797195445890.655798052463257164%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D671c30fb-61f5-468f-b0aa-9f48d2ce8c15%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D956b8e3e-d63b-4b24-a6af-1637d0c7c2a3%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211%252F8234046.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797191818988-15517023%26tw_session_start%3D1%26twpid%3Dtw.1797191818988.510591389232493344%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=1200&ssl=1&quality=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 
 Original text
 
@@ -4886,7 +4908,7 @@ Your feedback will be used to help improve Google Translate
 
 Powered by Translate
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=1200&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
 下一页
 
@@ -4912,15 +4934,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=1200&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
 
 联合国人权事务高级专员“人权日”警告：我们的权利正面临前所未有的挑战
 
@@ -5006,9 +5028,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D671c30fb-61f5-468f-b0aa-9f48d2ce8c15%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D956b8e3e-d63b-4b24-a6af-1637d0c7c2a3%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211%252F8234046.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797191818988-15517023%26tw_session_start%3D1%26twpid%3Dtw.1797191818988.510591389232493344%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FChicago%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dc7d855b3-5cd3-4116-a479-ba6372edbb8a%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db9cd5265-f3f3-4a8e-9fa2-927b01fe7bdf%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Finterview-g20-john-kirton-20261210%252F8233617.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797195445890-603861489%26tw_session_start%3D1%26twpid%3Dtw.1797195445890.655798052463257164%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=1200&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
 Original text
 

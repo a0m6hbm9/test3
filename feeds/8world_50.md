@@ -1454,7 +1454,7 @@ English Premier League
 
 ---
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fsoh_wooi_yik_xingzhouribao.png%3Fitok%3DvVF4qqFK&q=75)
+![](https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/soh_wooi_yik_xingzhouribao.png?w=800&ssl=1&quality=75)
 
 苏伟译在今天（12日）的新闻发布会上宣布退役。（图：星洲日报）
 

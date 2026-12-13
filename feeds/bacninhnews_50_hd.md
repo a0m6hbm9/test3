@@ -512,7 +512,7 @@ SLP园区安丰2C是按照双层现成厂房模式发展，旨在优化同一地
 
 SLP是东南亚工业和物流基础设施开发商，为现代生产业和供应链提供现成厂房（RBF）和现成仓库（RBW）解决方案。SLP园区安丰2C的开发进一步拓展了SLP在北宁市和越南北部地区的专业化工业基础设施网络，巩固其对在越南投资和发展的企业长期并肩同行的承诺。（完）
 
-![](https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/ct4.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fct4.jpg&q=75)
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fkt.jpg&q=75)
 
@@ -532,7 +532,7 @@ SLP是东南亚工业和物流基础设施开发商，为现代生产业和供�
 
 (北宁报网）面对网络速度、传输容量、运行稳定性和数据安全等方面日益增长的需求，越南正从扩大数字服务覆盖范围转向提升基础设施自主掌控能力和服务质量，为新兴技术发展提供支撑，进一步提升其在地区数字生态系统中的地位，推动落实越共中央政治局2024年12月22日颁布的关于推动科技创新和国家数字化转型实现突破的第57-NQ/TW号决议。
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fkt.jpg&q=75)
+![](https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/kt.jpg?w=1200&ssl=1&quality=75)
 
 面对网络速度、传输容量、运行稳定性和数据安全等方面日益增长的需求，越南正从扩大数字服务覆盖范围转向提升基础设施自主掌控能力和服务质量，为新兴技术发展提供支撑，进一步提升其在地区数字生态系统中的地位，推动落实越共中央政治局2024年12月22日颁布的关于推动科技创新和国家数字化转型实现突破的第57-NQ/TW号决议。
 
@@ -1576,7 +1576,7 @@ SLP在北宁市开工建设一座占地12.7万平方米的双层厂房项目
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fkt.jpg&q=75)
 
-![](https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/ct.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fct.jpg&q=75)
 
 標籤：新加坡国会议长谢健平访问北宁
 
@@ -1592,7 +1592,7 @@ SLP在北宁市开工建设一座占地12.7万平方米的双层厂房项目
 
 (北宁报网）12月8日上午，越南海警在河内举行2026年第三届“越南海警与朋友们”交流活动开幕式。来自10个国家的海上执法力量及多个国际组织代表出席活动，旨在增进互信、分享经验并推动海上安全保障合作。 ​
 
-![](https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/ct.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fct.jpg&q=75)
 
 来自10个国家的海上执法力量代表团、国际机构和组织代表，以及越南海警首长、职能机构代表出席开幕式。
 
@@ -1612,7 +1612,7 @@ SLP在北宁市开工建设一座占地12.7万平方米的双层厂房项目
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F08%2Fkt1-copy-1.jpg&q=75)
 
-![](https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/08/dl-copy-1.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F08%2Fdl-copy-1.jpg&q=75)
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F08%2Fct-copy-1.jpg&q=75)
 

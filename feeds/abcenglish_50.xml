@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title><![CDATA[ABC News English（澳洲廣播公司英文）]]></title>
-  <updated>2026-12-13T21:15:37+00:00</updated>
+  <updated>2026-12-13T21:20:54+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,25 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-14/what-is-castle-law-and-what-would-it-change-in-the-nt/107486128</id>
+    <title><![CDATA[What is 'castle law' and what would it change in the NT?]]></title>
+    <updated>2026-12-13T21:20:54+00:00</updated>
+    <author>
+      <name>James Elton</name>
+    </author>
+    <content type="html"><![CDATA[<p>"Castle law" has been a focus of public debate in the NT since minister Jo Hersey announced the government was "working on it". But what is castle law, and what would it change if introduced?
+</p>
+<hr/>
+<p>原文出處：<a href="https://www.abc.net.au/news/2026-12-14/what-is-castle-law-and-what-would-it-change-in-the-nt/107486128">ABC News English（澳洲廣播公司英文）</a><br/>授權條款：版權屬澳洲廣播公司（ABC）及公眾<br/>ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。<br/>公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-14/what-is-castle-law-and-what-would-it-change-in-the-nt/107486128"/>
+    <summary><![CDATA["Castle law" has been a focus of public debate in the NT since minister Jo Hersey announced the government was "working on it". But what is castle law, and what would it change if introduced?]]></summary>
+    <category term="Crime"/>
+    <category term="Laws"/>
+    <category term="State and Territory Government"/>
+    <published>2026-12-13T21:20:54+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-14/manchester-united-lose-crystal-palace-in-english-premier-league/107495318</id>
     <title><![CDATA[Man United loses to bottom-placed Palace as horror EPL season continues]]></title>
@@ -315,46 +334,6 @@
     <published>2026-12-13T18:30:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.abc.net.au/news/2026-12-14/friction-maxxing-and-how-it-improves-brain-health-explained/107425712</id>
-    <title><![CDATA[Friction-maxxing makes life harder. Here's why people are adopting it]]></title>
-    <updated>2026-12-13T18:30:00+00:00</updated>
-    <author>
-      <name>Kellie Scott</name>
-    </author>
-    <content type="html"><![CDATA[<p>Friction-maxxing is the act of deliberately introducing slower and less convenient options to your everyday life. A neuroscientist explains why that's good for our brain.
-</p>
-<hr/>
-<p>原文出處：<a href="https://www.abc.net.au/news/2026-12-14/friction-maxxing-and-how-it-improves-brain-health-explained/107425712">ABC News English（澳洲廣播公司英文）</a><br/>授權條款：版權屬澳洲廣播公司（ABC）及公眾<br/>ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。<br/>公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-14/friction-maxxing-and-how-it-improves-brain-health-explained/107425712"/>
-    <summary><![CDATA[Friction-maxxing is the act of deliberately introducing slower and less convenient options to your everyday life. A neuroscientist explains why that's good for our brain.]]></summary>
-    <category term="Technology"/>
-    <category term="Wellbeing"/>
-    <published>2026-12-13T18:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/science/2026-12-14/the-forecast-this-summer-is-ev-charging-queues/107462600</id>
-    <title><![CDATA[Charging queues forecast as EV uptake collides with holiday season]]></title>
-    <updated>2026-12-13T18:30:00+00:00</updated>
-    <author>
-      <name>James Purtill and Alex Lim</name>
-    </author>
-    <content type="html"><![CDATA[<p>EV ownership is outstripping public charging infrastructure; here's what it means for summer road trips.
-</p>
-<hr/>
-<p>原文出處：<a href="https://www.abc.net.au/news/science/2026-12-14/the-forecast-this-summer-is-ev-charging-queues/107462600">ABC News English（澳洲廣播公司英文）</a><br/>授權條款：版權屬澳洲廣播公司（ABC）及公眾<br/>ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。<br/>公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/science/2026-12-14/the-forecast-this-summer-is-ev-charging-queues/107462600"/>
-    <summary><![CDATA[EV ownership is outstripping public charging infrastructure; here's what it means for summer road trips.]]></summary>
-    <category term="Electric Vehicles"/>
-    <category term="Science and Technology"/>
-    <category term="Road Trips"/>
-    <category term="Roads"/>
-    <category term="Technology"/>
-    <category term="Science"/>
-    <published>2026-12-13T18:30:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.abc.net.au/news/health/2026-12-14/vaccines-before-you-travel-christmas/107468984</id>
     <title><![CDATA[Jetting off on your summer holiday? Here's how to stay healthy]]></title>
     <updated>2026-12-13T18:30:00+00:00</updated>
@@ -395,6 +374,46 @@
     <category term="Journalism"/>
     <category term="Crime"/>
     <category term="Government and Politics"/>
+    <published>2026-12-13T18:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/science/2026-12-14/the-forecast-this-summer-is-ev-charging-queues/107462600</id>
+    <title><![CDATA[Charging queues forecast as EV uptake collides with holiday season]]></title>
+    <updated>2026-12-13T18:30:00+00:00</updated>
+    <author>
+      <name>James Purtill and Alex Lim</name>
+    </author>
+    <content type="html"><![CDATA[<p>EV ownership is outstripping public charging infrastructure; here's what it means for summer road trips.
+</p>
+<hr/>
+<p>原文出處：<a href="https://www.abc.net.au/news/science/2026-12-14/the-forecast-this-summer-is-ev-charging-queues/107462600">ABC News English（澳洲廣播公司英文）</a><br/>授權條款：版權屬澳洲廣播公司（ABC）及公眾<br/>ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。<br/>公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/science/2026-12-14/the-forecast-this-summer-is-ev-charging-queues/107462600"/>
+    <summary><![CDATA[EV ownership is outstripping public charging infrastructure; here's what it means for summer road trips.]]></summary>
+    <category term="Electric Vehicles"/>
+    <category term="Science and Technology"/>
+    <category term="Road Trips"/>
+    <category term="Roads"/>
+    <category term="Technology"/>
+    <category term="Science"/>
+    <published>2026-12-13T18:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-14/friction-maxxing-and-how-it-improves-brain-health-explained/107425712</id>
+    <title><![CDATA[A neuroscientist explains friction-maxxing and why it's good for our brains]]></title>
+    <updated>2026-12-13T18:30:00+00:00</updated>
+    <author>
+      <name>Kellie Scott</name>
+    </author>
+    <content type="html"><![CDATA[<p>Friction-maxxing is the act of deliberately introducing slower and less convenient options to your everyday life. A neuroscientist explains why that's good for our brain.
+</p>
+<hr/>
+<p>原文出處：<a href="https://www.abc.net.au/news/2026-12-14/friction-maxxing-and-how-it-improves-brain-health-explained/107425712">ABC News English（澳洲廣播公司英文）</a><br/>授權條款：版權屬澳洲廣播公司（ABC）及公眾<br/>ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。<br/>公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-14/friction-maxxing-and-how-it-improves-brain-health-explained/107425712"/>
+    <summary><![CDATA[Friction-maxxing is the act of deliberately introducing slower and less convenient options to your everyday life. A neuroscientist explains why that's good for our brain.]]></summary>
+    <category term="Technology"/>
+    <category term="Wellbeing"/>
     <published>2026-12-13T18:30:00+00:00</published>
   </entry>
   <entry>
@@ -455,24 +474,5 @@
     <category term="ALP"/>
     <category term="Community and Society"/>
     <published>2026-12-13T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-14/bondi-beach-anniversary-one-year-live-coverage/107495084</id>
-    <title><![CDATA[Live: Silence for Bondi victims on beach as Australia marks terror attack anniversary]]></title>
-    <updated>2026-12-13T17:56:29+00:00</updated>
-    <author>
-      <name>Georgie Hewson and Thomas Morgan</name>
-    </author>
-    <content type="html"><![CDATA[<p>Commemorations will be held throughout today as Australians and the local Jewish community come together to remember those who lost their lives or were injured in last year's attack.
-</p>
-<hr/>
-<p>原文出處：<a href="https://www.abc.net.au/news/2026-12-14/bondi-beach-anniversary-one-year-live-coverage/107495084">ABC News English（澳洲廣播公司英文）</a><br/>授權條款：版權屬澳洲廣播公司（ABC）及公眾<br/>ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。<br/>公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-14/bondi-beach-anniversary-one-year-live-coverage/107495084"/>
-    <summary><![CDATA[Commemorations will be held throughout today as Australians and the local Jewish community come together to remember those who lost their lives or were injured in last year's attack.]]></summary>
-    <category term="Terrorism"/>
-    <category term="Terrorist Attacks"/>
-    <category term="Anniversaries"/>
-    <published>2026-12-13T17:56:29+00:00</published>
   </entry>
 </feed>

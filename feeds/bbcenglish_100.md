@@ -20,7 +20,7 @@ Europe correspondent Nick Beake reports from inside Baric a day after a deadly b
 ---
 ### Burnham won't walk out if Putin joins G20 via video
 
-*2026-12-13 20:01*
+*2026-12-13 21:36*
 
 The prime minister tells reporters he will stay in meetings to "call out" Russia's invasion of Ukraine.
 

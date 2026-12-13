@@ -1,3 +1,15 @@
+### What is 'castle law' and what would it change in the NT?
+
+*2026-12-13 21:20｜James Elton*
+
+"Castle law" has been a focus of public debate in the NT since minister Jo Hersey announced the government was "working on it". But what is castle law, and what would it change if introduced?
+
+標籤：Crime、Laws、State and Territory Government
+
+> 原文出處：[What is 'castle law' and what would it change in the NT?](https://www.abc.net.au/news/2026-12-14/what-is-castle-law-and-what-would-it-change-in-the-nt/107486128)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Man United loses to bottom-placed Palace as horror EPL season continues
 
 *2026-12-13 21:15｜Michael Doyle*
@@ -202,30 +214,6 @@ Set on subantarctic Macquarie Island, this new Australian film uses a time-loop 
 
 
 ---
-### Friction-maxxing makes life harder. Here's why people are adopting it
-
-*2026-12-13 18:30｜Kellie Scott*
-
-Friction-maxxing is the act of deliberately introducing slower and less convenient options to your everyday life. A neuroscientist explains why that's good for our brain.
-
-標籤：Technology、Wellbeing
-
-> 原文出處：[Friction-maxxing makes life harder. Here's why people are adopting it](https://www.abc.net.au/news/2026-12-14/friction-maxxing-and-how-it-improves-brain-health-explained/107425712)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Charging queues forecast as EV uptake collides with holiday season
-
-*2026-12-13 18:30｜James Purtill and Alex Lim*
-
-EV ownership is outstripping public charging infrastructure; here's what it means for summer road trips.
-
-標籤：Electric Vehicles、Science and Technology、Road Trips、Roads、Technology、Science
-
-> 原文出處：[Charging queues forecast as EV uptake collides with holiday season](https://www.abc.net.au/news/science/2026-12-14/the-forecast-this-summer-is-ev-charging-queues/107462600)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### Jetting off on your summer holiday? Here's how to stay healthy
 
 *2026-12-13 18:30｜Lauren Roberts*
@@ -247,6 +235,30 @@ In a new documentary, internationally renowned human rights lawyer Jennifer Robi
 標籤：Courts、Human Rights、Human Interest、Women、Journalism、Crime、Government and Politics
 
 > 原文出處：[Lawyer for Amber Heard turns fight to defamation laws silencing women](https://www.abc.net.au/news/2026-12-14/jennifer-robinson-silenced-defamation-laws-gendered-violence/107473390)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Charging queues forecast as EV uptake collides with holiday season
+
+*2026-12-13 18:30｜James Purtill and Alex Lim*
+
+EV ownership is outstripping public charging infrastructure; here's what it means for summer road trips.
+
+標籤：Electric Vehicles、Science and Technology、Road Trips、Roads、Technology、Science
+
+> 原文出處：[Charging queues forecast as EV uptake collides with holiday season](https://www.abc.net.au/news/science/2026-12-14/the-forecast-this-summer-is-ev-charging-queues/107462600)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### A neuroscientist explains friction-maxxing and why it's good for our brains
+
+*2026-12-13 18:30｜Kellie Scott*
+
+Friction-maxxing is the act of deliberately introducing slower and less convenient options to your everyday life. A neuroscientist explains why that's good for our brain.
+
+標籤：Technology、Wellbeing
+
+> 原文出處：[A neuroscientist explains friction-maxxing and why it's good for our brains](https://www.abc.net.au/news/2026-12-14/friction-maxxing-and-how-it-improves-brain-health-explained/107425712)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -283,15 +295,3 @@ Australians are heading into this summer with confidence in the federal governme
 標籤：Federal Government、Federal Parliament、ALP、Community and Society
 
 > 原文出處：[A new poll paints a stark picture of Australia's discontent](https://www.abc.net.au/news/2026-12-14/anupoll-dissatisfaction-grows/107494582)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Live: Silence for Bondi victims on beach as Australia marks terror attack anniversary
-
-*2026-12-13 17:56｜Georgie Hewson and Thomas Morgan*
-
-Commemorations will be held throughout today as Australians and the local Jewish community come together to remember those who lost their lives or were injured in last year's attack.
-
-標籤：Terrorism、Terrorist Attacks、Anniversaries
-
-> 原文出處：[Live: Silence for Bondi victims on beach as Australia marks terror attack anniversary](https://www.abc.net.au/news/2026-12-14/bondi-beach-anniversary-one-year-live-coverage/107495084)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準

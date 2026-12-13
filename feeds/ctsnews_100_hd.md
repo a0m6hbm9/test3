@@ -22,9 +22,9 @@
 
 ![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111601.jpg)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111599.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111599.jpg&q=75)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111598.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111598.jpg&q=75)
 
 標籤：高麗菜、價跌、自採
 
@@ -100,7 +100,7 @@
 
 ![](https://www.cts.com.tw/data/images/86/91/eb/05/8691eb05ae7ce451b7152f7a624dff4c.webp)
 
-![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111598.jpg)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111598.jpg&q=75)
 
 標籤：護理長、湮滅證據、醫檢師
 
@@ -164,11 +164,11 @@ JTBC新聞台記者說：「南韓國家情報院表示，正在確認金主愛�
 
 另外賴清德19日，也預計在黨中央舉行策略營，將召集包括台中市新竹縣等，6個縣市的首長當選人，安排現任首長分享施政經驗之餘，也協助新科首長在就職前熟悉市政運作，並藉此強化中央地方的政策協調，九合一選戰落幕幾家歡樂幾家愁，綠營重整旗鼓蓄勢待發。
 
-![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB-5dk1h7La0%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjixcTpf44to%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSUAm6pej7us%2Fmaxresdefault.jpg&q=75)
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
 
@@ -198,11 +198,11 @@ JTBC新聞台記者說：「南韓國家情報院表示，正在確認金主愛�
 
 吉貝嶼三心石滬，外垵軍事碉堡遺跡西嶼燈塔，都是澎湖代表景點，觀光業者希望能藉此，讓更多美景被看見，澎湖縣旅遊發展協會理事長陳仁和說：「對於地方的觀光，它還是會有一定的助益，就是有一些小眾的這個景點(會被發現)啊。」，影集帶動話題，透過鏡頭走進島嶼生活，感受在地澎湖風情，。
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB-5dk1h7La0%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjixcTpf44to%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSUAm6pej7us%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=1200&ssl=1&quality=75)
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
 
@@ -234,7 +234,7 @@ JTBC新聞台記者說：「南韓國家情報院表示，正在確認金主愛�
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjixcTpf44to%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSUAm6pej7us%2Fmaxresdefault.jpg&q=75)
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
 
@@ -310,7 +310,7 @@ JTBC新聞台記者說：「南韓國家情報院表示，正在確認金主愛�
 
 ![](https://www.cts.com.tw/data/news/photo/cts/202612/202612133111601.jpg)
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111599.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111599.jpg&q=75)
 
 標籤：南投、玄天上帝麥克風、登塔
 
@@ -336,11 +336,11 @@ JTBC新聞台記者說：「南韓國家情報院表示，正在確認金主愛�
 
 雖然撿到門票的女子，最終沒能夠僥倖入場，但這樣的行為已經觸法，戴小姐事後也經到派出所提告侵占，除了幫自己出口氣，也希望撿票賊能記取教訓。
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB-5dk1h7La0%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjixcTpf44to%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=1200&ssl=1&quality=75)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSUAm6pej7us%2Fmaxresdefault.jpg&q=75)
+![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=1200&ssl=1&quality=75)
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
 
@@ -452,11 +452,11 @@ JTBC新聞台記者說：「南韓國家情報院表示，正在確認金主愛�
 
 隨著時代轉變，刺繡產業也走向機械化，即便機器刺繡逐漸取代人工，謝玉華沒有放下手中的針線，持續用雙手延續傳統老工藝。
 
-![](https://i3.wp.com/i.ytimg.com/vi/B-5dk1h7La0/maxresdefault.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB-5dk1h7La0%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/jixcTpf44to/maxresdefault.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjixcTpf44to%2Fmaxresdefault.jpg&q=75)
 
-![](https://i3.wp.com/i.ytimg.com/vi/SUAm6pej7us/maxresdefault.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSUAm6pej7us%2Fmaxresdefault.jpg&q=75)
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrfrqrJy2KAw%2Fmaxresdefault.jpg&q=75)
 
