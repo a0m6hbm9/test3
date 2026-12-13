@@ -22,11 +22,11 @@
 ---
 ### 北市推「雙軌快篩補助」 疑似食物中毒篩檢最高補助2千 ｜ 公視新聞 PNN
 
-*2026-12-13 12:38*
+*2026-12-13 12:38｜更新：2026-12-13 13:30*
 
 近來校園食安事件頻傳，北市推出雙軌快篩補助，未來學生吃完營養午餐，如果出現疑似食物中毒等不適症狀，經醫師診斷並完成指定檢驗，符合資格者，每人每起事件最高可獲得2千元補助，包括掛號費及4項指定檢驗費用，採實支實付。
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304744%2Fconversions%2FS4ciXwQNx8cHxzglvkUnaC2iqRy8IfxAx3MHo8oP-cover_lg.webp&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304752%2Fconversions%2FNZc1h3340zPuwgn0sD2cKXUjJzTPsntK1coGEoFB-cover_lg.webp&q=75)
 
 台北市營養午餐食安問題持續引發關注，包括北市某國小的營養午餐供應商廠區疑似出現鼠蹤，引發熱議。另間國小近日也發生多名學生腸胃不適症狀，讓家長十分擔憂。針對校園午餐吃出不適，北市推「雙軌快篩補助」每人最高2千元、7日內可申請。
 

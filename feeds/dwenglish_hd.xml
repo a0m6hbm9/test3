@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title><![CDATA[Deutsche Welle English（德國之聲英文）]]></title>
-  <updated>2026-12-13T03:19:00+00:00</updated>
+  <updated>2026-12-13T05:15:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,15 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/australia-two-dead-three-critical-after-sydney-music-festival/a-80211046?maca=en-rss-en-all-1573-rdf</id>
+    <title><![CDATA[Australia: Two dead, three critical after Sydney music festival]]></title>
+    <updated>2026-12-13T05:15:00+00:00</updated>
+    <content type="html"><![CDATA[<p>All five had attended the Epik music festival in Sydney, where police seized MDMA, cocaine and other illicit drugs outside the venue.</p><hr/><p>📄 原文出處：<a href="https://www.dw.com/en/australia-two-dead-three-critical-after-sydney-music-festival/a-80211046?maca=en-rss-en-all-1573-rdf">Deutsche Welle English（德國之聲英文）</a><br/>⚖️ 授權條款：版權屬德國之聲（Deutsche Welle）及公眾<br/>DW 由德國聯邦政府及各州稅收資助；DW 條款原則上不允許全文轉載，本轉載註明出處並附原文連結，僅作資訊傳遞。<br/>🏛️ 公帑資助聲明：DW 由德國納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由程式自動整理轉載，如有出入一律以原文為準。</p>]]></content>
+    <link href="https://www.dw.com/en/australia-two-dead-three-critical-after-sydney-music-festival/a-80211046?maca=en-rss-en-all-1573-rdf"/>
+    <summary><![CDATA[All five had attended the Epik music festival in Sydney, where police seized MDMA, cocaine and other illicit drugs outside the venue.]]></summary>
+    <published>2026-12-13T05:15:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/haiti-gang-violence-near-capital-city-sees-thousands-evacuated/a-80210976?maca=en-rss-en-all-1573-rdf</id>
     <title><![CDATA[Haiti: Gang violence near capital city sees thousands evacuated]]></title>
@@ -180,15 +189,6 @@
     <link href="https://www.dw.com/en/ryanair-data-breach-exposes-personal-details-of-500-000-passengers/a-80206375?maca=en-rss-en-all-1573-rdf"/>
     <summary><![CDATA[A cyberattack on a third-party payment provider exposed the personal information of hundreds of thousands of Ryanair customers. Two other European airlines also reported data breaches.]]></summary>
     <published>2026-12-12T03:45:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/man-held-over-suspected-cologne-christmas-market-attack-plot/a-80206348?maca=en-rss-en-all-1573-rdf</id>
-    <title><![CDATA[Man held over suspected Cologne Christmas market attack plot]]></title>
-    <updated>2026-12-12T03:30:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The Iraqi man is believed to have ties to the "Islamic State" (IS) terror group, police said. Authorities also warned that the threat to Christmas markets across Germany remains "high."</p><hr/><p>📄 原文出處：<a href="https://www.dw.com/en/man-held-over-suspected-cologne-christmas-market-attack-plot/a-80206348?maca=en-rss-en-all-1573-rdf">Deutsche Welle English（德國之聲英文）</a><br/>⚖️ 授權條款：版權屬德國之聲（Deutsche Welle）及公眾<br/>DW 由德國聯邦政府及各州稅收資助；DW 條款原則上不允許全文轉載，本轉載註明出處並附原文連結，僅作資訊傳遞。<br/>🏛️ 公帑資助聲明：DW 由德國納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由程式自動整理轉載，如有出入一律以原文為準。</p>]]></content>
-    <link href="https://www.dw.com/en/man-held-over-suspected-cologne-christmas-market-attack-plot/a-80206348?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[The Iraqi man is believed to have ties to the "Islamic State" (IS) terror group, police said. Authorities also warned that the threat to Christmas markets across Germany remains "high."]]></summary>
-    <published>2026-12-12T03:30:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/fifa-women-s-world-cup-draw-usa-face-sweden-rematch/a-80205098?maca=en-rss-en-all-1573-rdf</id>

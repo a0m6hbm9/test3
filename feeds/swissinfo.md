@@ -1,66 +1,8 @@
-### 降低对美依赖 加拿大与印度达成协议砍逾95%关税
-
-*2026-12-13 00:05｜更新：2026-12-13 00:35*
-
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92533233.jpg?w=800&ssl=1&quality=75)
-
-（法新社渥太华12日电） 加拿大总理卡尼今天接待印度总理莫迪时表示，加拿大与印度已达成协议，将调降或取消超过95%贸易项目的关税，这也是加拿大推动降低对美国经济依赖的一环。
-
-两国领袖并未立即公布协议细节。卡尼（Mark Carney）称这是印度有史以来谈判达成的「最全面协议之一」，对加拿大而言也是至关重要的协议。
-
-莫迪（Narendra Modi）表示，这项协议「为两国经济关系立下历史性里程碑」。
-
-卡尼表示，这项协议将「调降或取消」超过95%贸易项目的关税。
-
-这场气氛融洽的会晤，发生在两国外交关系破裂之后。2023年，锡克教分离主义人士尼贾尔（Hardeep Singh Nijjar）在温哥华附近遭杀害，加拿大指控莫迪政府与这起命案有关。
-
-但自去年上任以来，卡尼一直致力于修复两国关系。他主张加拿大必须与这个全球人口最多的国家进行贸易，以实现经济多元化，降低对美国的依赖，尤其美国总统川普领导下的美国已不再是可靠的贸易伙伴。
-
-去年加拿大与印度商品与服务双边贸易额达到303亿加元（约新台币6960亿元）。
-
-两国已承诺努力在2030年前将双边贸易额提高至700亿加币，较目前规模增加一倍以上。农产品、关键矿产与能源是主要重点领域。
-
-卡尼已在欧洲、中东及亚洲国家洽谈新的贸易协议，并表示，加拿大亟需新的贸易伙伴，以降低过度依赖美国市场所带来的脆弱性。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[降低对美依赖 加拿大与印度达成协议砍逾95%关税](https://www.swissinfo.ch/chi/%e9%99%8d%e4%bd%8e%e5%af%b9%e7%be%8e%e4%be%9d%e8%b5%96-%e5%8a%a0%e6%8b%bf%e5%a4%a7%e4%b8%8e%e5%8d%b0%e5%ba%a6%e8%be%be%e6%88%90%e5%8d%8f%e8%ae%ae%e7%a0%8d%e9%80%be95%25%e5%85%b3%e7%a8%8e/92533246)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-### 梁杰财纽约遇害募款逾千万美元　近16万笔捐款响应
-
-*2026-12-12 22:05｜更新：2026-12-12 22:35*
-
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92533122.jpg?w=800&ssl=1&quality=75)
-
-（法新社纽约12日电） 中国移民厨师梁杰财在美国纽约地铁遭暴力杀害，引发抗议并激起国际社会愤慨。为梁杰财家属发起的网路募款，金额今天达1220万美元。
-
-42岁的梁杰财生前在纽约布鲁克林（Brooklyn）一家粤菜餐厅工作，11月25日晚间下班后搭乘地铁返家，途中遭几名青少年找上并痛殴。他头部重伤，逾一周后于12月4日不治。
-
-两名分别为13岁及17岁的少年已被控谋杀，另有一名15岁少女面临较轻罪名指控。
-
-一名自称是梁杰财表亲的男子在GoFundMe平台发起募款，希望支付梁杰财生前的医疗费用、协助照顾家人，并帮助他们从中国前往纽约参加丧礼。
-
-截至今天下午，这项募款已收到近16万笔捐款，总额达1220万美元，反映这起命案引发的广泛震惊。
-
-已公开身分的捐款人包括滑雪选手谷爱凌（Eileen Gu）及加密货币企业家孙宇晨（Justin Sun）。
-
-GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名列平台历来金额前10大。
-
-被控谋杀梁杰财的两名少年中，年纪较小者在案发时为12岁，已透过律师否认指控。若被判有罪，考量他的年龄，可能先被拘留18个月，但市府可申请延长拘留期限。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[梁杰财纽约遇害募款逾千万美元　近16万笔捐款响应](https://www.swissinfo.ch/chi/%e6%a2%81%e6%9d%b0%e8%b4%a2%e7%ba%bd%e7%ba%a6%e9%81%87%e5%ae%b3%e5%8b%9f%e6%ac%be%e9%80%be%e5%8d%83%e4%b8%87%e7%be%8e%e5%85%83%e3%80%80%e8%bf%9116%e4%b8%87%e7%ac%94%e6%8d%90%e6%ac%be%e5%93%8d%e5%ba%94/92533135)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
 ### 加萨孕妇遭空袭身亡　医师剖腹救出腹中婴孩
 
 *2026-12-12 18:20｜更新：2026-12-12 18:40*
 
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92532801.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92532801.jpg%3Fver%3D090f80ee&q=75)
 
 （法新社加萨市12日电） 加萨（Gaza）一名孕妇与丈夫在以色列空袭中丧生后，医师团队今天成功从一名已故孕妇腹中救出男婴。
 
@@ -92,7 +34,7 @@ GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名�
 
 日本部署长程武器 北韩拟列为主要军事目标
 
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92532687.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92532687.jpg%3Fver%3D121c4336&q=75)
 
 （法新社首尔12日电） 北韩今天表示，将把日本长程武器部署地点列为主要军事目标，并指控日方寻求扩大先制打击能力。
 
@@ -118,7 +60,7 @@ GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名�
 
 *2026-12-12 14:20｜更新：2026-12-12 14:35*
 
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92532305.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92532305.jpg%3Fver%3D9cdb1140&q=75)
 
 （法新社巴瑞克12日电） 塞尔维亚首都贝尔格勒（Belgrade）近郊一座炸药制造厂今天凌晨发生连环爆炸，政府初步估计造成11人丧生、逾1600人受伤，工厂周围住宅与建物受到大规模损毁。
 
@@ -146,7 +88,7 @@ GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名�
 
 *2026-12-12 14:05｜更新：2026-12-12 14:36*
 
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92532319.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92532319.jpg%3Fver%3Df3d51af1&q=75)
 
 （法新社札波罗热12日电） 俄军袭击乌克兰两辆巴士，造成25名平民丧命；基辅另发生汽车炸弹爆炸案，造成数名乌克兰高阶军官身亡。另一方面，乌克兰总统泽伦斯基表态支持在年末假期期间实施停火。
 
@@ -172,7 +114,7 @@ GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名�
 
 *2026-12-12 13:05｜更新：2026-12-12 13:45*
 
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92532192.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92532192.jpg%3Fver%3D3a8dc7dd&q=75)
 
 （法新社巴黎12日电） 塞尔维亚首都贝尔格勒近郊一座炸药厂今天凌晨发生爆炸，造成逾1000人受伤、数人丧生后，法国总统马克宏表示准备好提供援助，保加利亚总理拉德夫则提议收治爆炸案伤患。
 
@@ -194,7 +136,7 @@ GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名�
 
 *2026-12-12 11:05｜更新：2026-12-12 11:35*
 
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92531898.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92531898.jpg%3Fver%3Db8520948&q=75)
 
 （法新社丹林12日电） 法新社记者目击，遭马来西亚经海路遣返的第2批近1500名缅甸移民已抵达母国。外界忧心，他们回到饱受战火蹂躏的缅甸后恐遭遇危险。
 
@@ -220,7 +162,7 @@ GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名�
 
 *2026-12-12 10:50｜更新：2026-12-12 11:05*
 
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92531754.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92531754.jpg%3Fver%3D88e43f9a&q=75)
 
 （法新社贝尔格勒12日电） 塞尔维亚首都贝尔格勒（Belgrade）近郊一座炸药厂夜间发生强烈爆炸、造成大范围破坏，紧急救援部门今天通报「约700人受伤、数人丧生」，罹难者包含1名消防员。 塞尔维亚内政部紧急救援部门负责人乔西奇（Luka Causic）表示：「我可以证实有人员丧生，包含1名消防队员殉职。截至目前约700人受伤。」 乔西奇指出，这起爆炸案对炸药厂和周边住宅建筑造成严重损毁，但未说明具体爆炸原因。
 
@@ -246,7 +188,7 @@ GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名�
 
 *2026-12-12 10:50｜更新：2026-12-12 11:06*
 
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92531768.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92531768.jpg%3Fver%3Dc9a48301&q=75)
 
 （法新社贝尔格勒12日电） 塞尔维亚首都贝尔格勒近郊一座炸药厂夜间发生强烈爆炸、造成大范围破坏，紧急救援部门今天通报「约700人受伤、数人丧生」。欧盟执委会主席范德赖恩表示愿向塞尔维亚提供「任何必要的协助」。
 
@@ -272,7 +214,7 @@ GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名�
 
 法新：加泰隆尼亚独立运动流亡领袖返抵西班牙
 
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92531665.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92531665.jpg%3Fver%3Dbbc81133&q=75)
 
 （法新社巴塞隆纳12日电） 获得西班牙法院特赦后，加泰隆尼亚分离主义领袖普伊格蒙特今天搭机返抵巴塞隆纳。他在领导加泰隆尼亚独立行动失败后流亡，离开西班牙9年多后终于重返故土。
 
@@ -290,7 +232,7 @@ GoFundMe告诉「华盛顿邮报」（The Washington Post），这项募款名�
 
 *2026-12-12 10:20｜更新：2026-12-12 10:36*
 
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92531679.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92531679.jpg%3Fver%3D939451b3&q=75)
 
 （法新社贝尔格勒12日电） 塞尔维亚石油公司NIS表示，美国再次核发制裁豁免许可证，允许该公司继续营运。
 
@@ -320,7 +262,7 @@ MOL集团策略长巴克萨（Gyorgy Bacsa）本周稍早向中欧媒体「维�
 
 *2026-12-12 09:05｜更新：2026-12-12 09:35*
 
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92531472.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92531472.jpg%3Fver%3Dc3345227&q=75)
 
 （法新社市川12日电） 数以百计粉丝今天齐聚日本千叶县市川市动植物园，悼念突然离世的日本猕猴宝宝Panchi君。它生前紧抱绒毛玩偶寻求陪伴、试图融入猴群的故事，感动全球无数人的心。
 
@@ -350,7 +292,7 @@ Panchi君出生后遭母亲遗弃，也不被其他同伴接纳，为寻求安�
 
 *2026-12-12 08:05｜更新：2026-12-12 08:35*
 
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92531320.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92531320.jpg%3Fver%3D39822dd6&q=75)
 
 （法新社华盛顿12日电） 根据美国白宫11日公布的备忘录，总统川普要求各个联邦政府非军事机关在90天内评估连网系统面临的资安风险。
 
@@ -380,7 +322,7 @@ Panchi君出生后遭母亲遗弃，也不被其他同伴接纳，为寻求安�
 
 *2026-12-12 07:05｜更新：2026-12-12 07:40*
 
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92531059.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92531059.jpg%3Fver%3Ddf8de84d&q=75)
 
 （法新社华盛顿11日电） 「纽约时报」与「大西洋月刊」（The Atlantic）今天分别报导，美国总统川普政府以军事干预为威胁，呼吁古巴领导阶层流亡海外；大西洋月刊更指出，美军可能在今年底前采取行动。
 
@@ -414,7 +356,7 @@ Panchi君出生后遭母亲遗弃，也不被其他同伴接纳，为寻求安�
 
 塞尔维亚炸药厂传爆炸 当局下令附近居民撤离
 
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92531073.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92531073.jpg%3Fver%3D736401ef&q=75)
 
 （法新社塞尔维亚贝尔格勒12日电） 塞尔维亚首都贝尔格勒西南方一座炸药工厂夜间传出多起爆炸声，地方政府今天表示，他们已宣布紧急状态并下令附近居民撤离。根据医护消息人士说法，大约300人受伤。
 
@@ -470,7 +412,7 @@ Panchi君出生后遭母亲遗弃，也不被其他同伴接纳，为寻求安�
 
 *2026-12-12 06:05｜更新：2026-12-12 06:35*
 
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92530892.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92530892.jpg%3Fver%3D4cb5008d&q=75)
 
 （法新社英国卡地夫12日电） 12日凌晨在威尔斯首府卡地夫（Cardiff）举行的重量级拳王争霸战中，约书亚以多数决击败富里，夺下悬缺的世界拳击协会（WBA）超重量级拳王头衔；然而这场备受期待的「英伦内战」并未擦出预期中的精彩火花。
 
@@ -496,7 +438,7 @@ Panchi君出生后遭母亲遗弃，也不被其他同伴接纳，为寻求安�
 
 *2026-12-12 03:20｜更新：2026-12-12 03:35*
 
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92530803.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92530803.jpg%3Fver%3D978838f4&q=75)
 
 （法新社华盛顿11日电） 白宫今天为川普决定在迈阿密的自家高尔夫俱乐部举办20国集团（G20）峰会辩护，表示这位美国总统不会从这场活动中获取任何私人利益。
 
@@ -532,7 +474,7 @@ Panchi君出生后遭母亲遗弃，也不被其他同伴接纳，为寻求安�
 
 *2026-12-12 02:50｜更新：2026-12-12 03:10*
 
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92530727.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92530727.jpg%3Fver%3D27a71f9d&q=75)
 
 （法新社华盛顿11日电） 美国威斯康辛州密尔瓦基（Milwaukee）今天发生清真寺枪击案，警方表示犯嫌身上衣服有纳粹「?」字符号，犯嫌开火造成1人丧生、1人受伤，随后遭人还击身亡。
 
@@ -562,7 +504,7 @@ Panchi君出生后遭母亲遗弃，也不被其他同伴接纳，为寻求安�
 
 密尔瓦基清真寺枪击1死1伤 19岁犯嫌遭击毙
 
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92530619.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92530619.jpg%3Fver%3Da945d8d5&q=75)
 
 （法新社华盛顿11日电） 美国警方表示，一名男子今天在威斯康辛州密尔瓦基（Milwaukee）一座清真寺开枪，随后遭另一名持枪人士击毙，事后发现他身上的防弹衣有纳粹「卐」字符号。
 
@@ -582,7 +524,7 @@ Panchi君出生后遭母亲遗弃，也不被其他同伴接纳，为寻求安�
 
 美国密尔瓦基市伊斯兰中心传枪击 媒体：1死1伤
 
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92530495.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92530495.jpg%3Fver%3D4ee86c84&q=75)
 
 （法新社华盛顿11日电） 美国警方今天接获通报，指威斯康辛州密尔瓦基市（Milwaukee）一处伊斯兰中心发生枪击事件，随即派员前往处理。当地电视台WISN引述消息人士指出，有2人遭枪击，目击者表示，攻击者已经死亡。
 
@@ -604,7 +546,7 @@ ABC News报导，攻击者据信已经死亡。（编译：徐睿承）
 
 *2026-12-11 18:35｜更新：2026-12-11 19:05*
 
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92530017.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92530017.jpg%3Fver%3De15fc6db&q=75)
 
 （法新社巴黎11日电） 根据法新社分析飞行追踪资料，美国在俄罗斯一处核设施发生爆炸两天后，派遣一架用于侦测辐射的特殊飞机前往欧洲。
 
@@ -634,7 +576,7 @@ ABC News报导，攻击者据信已经死亡。（编译：徐睿承）
 
 基辅汽车爆炸案酿4死含军官 乌克兰指控俄罗斯策划
 
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92528991.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92528991.jpg%3Fver%3D73b789cb&q=75)
 
 （法新社基辅11日电） 乌克兰首都基辅市中心今天发生一起汽车爆炸事件，造成4人丧生，死者包括军方高阶官员，乌克兰指控，俄罗斯是幕后黑手。
 
@@ -658,7 +600,7 @@ ABC News报导，攻击者据信已经死亡。（编译：徐睿承）
 
 高市早苗揭日本新5年国防支出计画 2032年前拚占GDP3%
 
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92528639.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92528639.jpg%3Fver%3De27e515f&q=75)
 
 （法新社东京11日电） 日本首相高市早苗今天公布为期5年的国防支出计画，目标是在2032年3月前，将年度国家安全相关支出提高至国内生产毛额（GDP）的3%。
 
@@ -684,7 +626,7 @@ ABC News报导，攻击者据信已经死亡。（编译：徐睿承）
 
 *2026-12-11 13:50｜更新：2026-12-11 14:10*
 
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92528423.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92528423.jpg%3Fver%3D97643ca1&q=75)
 
 （法新社伦敦11日电） 住在美国的资安研究员兹维尔表示，他骇入6个国家的线上边境管理系统，并公布他指称属于多位知名人士的护照资料和签证申请文件，包括OpenAI执行长阿特曼、英国哈利王子夫妇及法国总统马克宏。
 
@@ -722,7 +664,7 @@ ABC News报导，攻击者据信已经死亡。（编译：徐睿承）
 
 *2026-12-11 13:20｜更新：2026-12-11 13:36*
 
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92528171.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92528171.jpg%3Fver%3D7d8dccf4&q=75)
 
 （法新社巴黎11日电） 一名梦想在非洲兴建跨国铁路的铁路专家表示，他不后悔本周在巴黎一处法院外，出其不意地掴了法国亿万富豪波洛黑（Vincent Bollore）一巴掌。
 
@@ -762,7 +704,7 @@ ABC News报导，攻击者据信已经死亡。（编译：徐睿承）
 
 *2026-12-11 12:35｜更新：2026-12-11 13:05*
 
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92527928.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92527928.jpg%3Fver%3D4ebd77f2&q=75)
 
 （法新社华盛顿11日电） 随着美国总统川普下周在佛罗里达州主持20国集团（G20）领袖峰会，贸易紧张、能源安全，以及伊朗与乌克兰战争预料将成为峰会焦点。
 
@@ -816,7 +758,7 @@ ABC News报导，攻击者据信已经死亡。（编译：徐睿承）
 
 *2026-12-11 11:50｜更新：2026-12-11 12:06*
 
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92527434.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92527434.jpg%3Fver%3D959c7fb5&q=75)
 
 （法新社德黑兰11日电） 在美伊战争加剧燃料短缺之际，伊朗今天宣布将本周六（12日）订为国定假日，以遏止流感疫情并节省燃料。在伊朗，周六是一周的首个工作日。
 
@@ -842,7 +784,7 @@ ABC News报导，攻击者据信已经死亡。（编译：徐睿承）
 
 *2026-12-11 09:35｜更新：2026-12-11 10:05*
 
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92526345.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92526345.jpg%3Fver%3Dfaed6f7d&q=75)
 
 （法新社华盛顿10日电） 美国司法部今天表示，前厄瓜多空军飞官库恩卡（Augusto Borys Reyes Cuenca）因未经授权，向中国军方飞行员提供战斗训练，已经遭到逮捕。
 
@@ -874,7 +816,7 @@ ABC News报导，攻击者据信已经死亡。（编译：徐睿承）
 
 英国10月经济意外零成长 人工智慧热潮助力恐消退
 
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92525742.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92525742.jpg%3Fver%3Da43d4a20&q=75)
 
 （法新社伦敦11日电） 英国今天公布的官方数据显示，英国10月经济意外零成长，表现不如分析师预期的0.1%成长率，也不如9月的0.2%增幅。
 
@@ -896,7 +838,7 @@ ABC News报导，攻击者据信已经死亡。（编译：徐睿承）
 
 瑞士国家银行再次将 基准利率 维持在0%不变，并表示必要时将干预 外汇 市场。尽管中期通胀压力仅略有上升，但央行已注意到通胀势头开始扩大，因此小幅上调了未来三年的 通胀 预期。央行同时预计，瑞士今年经济增长1.7%，2027年增长1.5%。
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/578ae905f1d9909b81b596747c94a45699406f67-92517757.jpg?w=800&ssl=1&quality=75" alt="瑞士央行维持零利率不变"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2F578ae905f1d9909b81b596747c94a45699406f67-92517757.jpg%3Fver%3Dbc8e5776&q=75" alt="瑞士央行维持零利率不变"></div>
 
 <p align="center"><em>瑞士央行维持零利率不变</em></p>
 
@@ -912,7 +854,7 @@ ABC News报导，攻击者据信已经死亡。（编译：徐睿承）
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=800&ssl=1&quality=75" alt="符合JTI标准"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75" alt="符合JTI标准"></div>
 
 <p align="center"><em>符合JTI标准</em></p>
 
@@ -932,7 +874,7 @@ ABC News报导，攻击者据信已经死亡。（编译：徐睿承）
 
 日内瓦大学医院推出 性健康 聊天机器人HUGme，面向年轻人提供快速、可靠且保密的咨询服务。该平台支持四种语言，并根据用户年龄提供有科学依据的信息，旨在应对网络性健康虚假信息、青少年 接触色情内容、性传播感染及 性暴力 等问题。
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/2fd19f76413c37d081c9d50cd21e8da89bf59f1d-92505492.jpg?w=800&ssl=1&quality=75" alt="日内瓦大学医院推出专为年轻人提供性健康咨询的聊天机器人"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2F2fd19f76413c37d081c9d50cd21e8da89bf59f1d-92505492.jpg%3Fver%3D3d0c906d&q=75" alt="日内瓦大学医院推出专为年轻人提供性健康咨询的聊天机器人"></div>
 
 <p align="center"><em>日内瓦大学医院推出专为年轻人提供性健康咨询的聊天机器人</em></p>
 
@@ -948,7 +890,7 @@ HUGme旨在帮助遏制网络虚假信息以及社交媒体上色情内容的传
 
 HUGme还提供丰富的视频内容，涵盖性同意、性别认同及相关健康问题等多个主题。
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=800&ssl=1&quality=75" alt="符合JTI标准"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75" alt="符合JTI标准"></div>
 
 <p align="center"><em>符合JTI标准</em></p>
 
@@ -966,7 +908,7 @@ HUGme还提供丰富的视频内容，涵盖性同意、性别认同及相关健
 
 *2026-12-11 08:05｜更新：2026-12-11 08:35*
 
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92525522.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92525522.jpg%3Fver%3D95eef856&q=75)
 
 （法新社北京11日电） 中国外交部今天宣布，应美国总统川普（Donald Trump）邀请，中国国家主席习近平将赴美国迈阿密出席20国集团（G20）峰会。
 
@@ -986,7 +928,7 @@ HUGme还提供丰富的视频内容，涵盖性同意、性别认同及相关健
 
 *2026-12-11 07:35｜更新：2026-12-11 08:05*
 
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92525337.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92525337.jpg%3Fver%3D007089dd&q=75)
 
 （法新社耶路撒冷10日电） 今天就任以色列总理的艾森科特（Gadi Eisenkot）出身摩洛哥移民劳工家庭，这位作风低调的前参谋总长虽不具个人魅力光环，却反而凭藉务实稳健的特质，成功拉下作风高调却引发严重分裂的尼坦雅胡（Benjamin Netanyahu）。
 
@@ -1020,7 +962,7 @@ HUGme还提供丰富的视频内容，涵盖性同意、性别认同及相关健
 
 *2026-12-11 07:35｜更新：2026-12-11 08:05*
 
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92525351.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92525351.jpg%3Fver%3D0513114f&q=75)
 
 （法新社耶路撒冷10日电） 以色列前参谋总长艾森科特（Gadi Eisenkot）今天推翻备受争议的总理尼坦雅胡（Benjamin Netanyahu），接任以色列总理，并矢言致力弥合国内分歧，同时修复因加萨战争及约旦河西岸屯垦者暴力事件而受损的国际形象。
 
@@ -1056,7 +998,7 @@ HUGme还提供丰富的视频内容，涵盖性同意、性别认同及相关健
 
 *2026-12-11 07:35｜更新：2026-12-11 08:06*
 
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92525365.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92525365.jpg%3Fver%3D6e132411&q=75)
 
 （法新社耶路撒冷10日电） 今天就任以色列总理的艾森科特（Gadi Eisenkot）出身摩洛哥移民劳工家庭，这位作风低调的前参谋总长虽不具个人魅力光环，却反而凭藉务实稳健的特质，成功拉下作风高调却引发严重分裂的尼坦雅胡（Benjamin Netanyahu）。
 
@@ -1090,7 +1032,7 @@ HUGme还提供丰富的视频内容，涵盖性同意、性别认同及相关健
 
 *2026-12-11 07:20｜更新：2026-12-11 07:35*
 
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92525193.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92525193.jpg%3Fver%3D58e4a2f8&q=75)
 
 （法新社华盛顿10日电） 美国联邦众议院今天通过决议，要求总统川普停止对伊朗的战争；这是共和党在期中选举惨败后，国会首度针对这场冲突表态，对川普构成象徵意义浓厚的新一轮政治挫败。
 
@@ -1122,7 +1064,7 @@ HUGme还提供丰富的视频内容，涵盖性同意、性别认同及相关健
 
 *2026-12-11 06:50｜更新：2026-12-11 07:06*
 
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92525098.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92525098.jpg%3Fver%3Db4be23c9&q=75)
 
 （法新社洛杉矶10日电） 英国哈利王子（Prince Harry）之妻梅根（Meghan Markle）的父亲马克尔（Thomas Markle），今天在加州法院出庭时，否认两项持有儿童色情影像的罪名。
 
@@ -1152,7 +1094,7 @@ HUGme还提供丰富的视频内容，涵盖性同意、性别认同及相关健
 
 *2026-12-11 06:50｜更新：2026-12-11 07:06*
 
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92525084.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92525084.jpg%3Fver%3D463e36b0&q=75)
 
 （法新社曼谷11日电） 泰国总理阿努廷（Anutin Charnvirakul）今天挺过国会不信任投票。国会这4天来进行辩论，反对派议员指控他的政府贪腐、滥权及施政失当。
 
@@ -1174,7 +1116,7 @@ HUGme还提供丰富的视频内容，涵盖性同意、性别认同及相关健
 
 川普获颁FBI荣誉探员头衔 演说大谈打击犯罪成果
 
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92525070.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92525070.jpg%3Fver%3Dc0a2e294&q=75)
 
 （法新社匡提科10日电） 美国总统川普今天再添一项头衔，获授予联邦调查局（FBI）荣誉探员身分。
 
@@ -1196,7 +1138,7 @@ FBI局长巴特尔（Kash Patel）在川普向维吉尼亚州匡提科（Quantic
 
 *2026-12-11 06:20｜更新：2026-12-11 06:40*
 
-![](https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92525023.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92525023.jpg%3Fver%3D889f085a&q=75)
 
 （法新社德黑兰11日电） 伊朗国家媒体报导，伊朗最高国家安全委员会秘书长雷札伊（Mohsen Rezaei）今天表示乐见以色列总理尼坦雅胡（Benjamin Netanyahu）下台，并称他是「加萨屠夫」。
 
@@ -1209,3 +1151,211 @@ FBI局长巴特尔（Kash Patel）在川普向维吉尼亚州匡提科（Quantic
 在 Google 搜索结果中查看更多 Swissinfo 报道。
 
 > 原文出處：[尼坦雅胡下台　伊朗最高安全官员表乐见](https://www.swissinfo.ch/chi/%e5%b0%bc%e5%9d%a6%e9%9b%85%e8%83%a1%e4%b8%8b%e5%8f%b0%e3%80%80%e4%bc%8a%e6%9c%97%e6%9c%80%e9%ab%98%e5%ae%89%e5%85%a8%e5%ae%98%e5%91%98%e8%a1%a8%e4%b9%90%e8%a7%81/92525036)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+### 各国祝贺艾森科特出任以色列总理 盼开启和平新局
+
+*2026-12-11 02:20｜更新：2026-12-11 02:35*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92524759.jpg%3Fver%3Ddfa43996&q=75)
+
+（法新社耶路撒冷10日电） 以色列新任总理艾森科特今天将以色列在位最久的总理尼坦雅胡（Benjamin Netanyahu）拉下马，承诺弥合国内分歧，并为2023年10月7日哈玛斯发动的攻击「画下句点」。
+
+美国国务卿卢比欧（Marco Rubio）在社群平台X发文表示：「美国对以色列的安全有着坚定不移的承诺。」 他向将出任艾森科特（Gadi Eisenkot）政府外交部长的拉皮德（Yair Lapid）表达祝贺，并表示期待「就共同优先事项加强美以合作」。
+
+美国驻以色列大使馆稍早也向艾森科特致贺，并鼓励推进加萨停火计画。
+
+巴勒斯坦自治政府表示，希望艾森科特能成为以色列与巴勒斯坦实现和平的「真正伙伴」，并以两国方案为基础推动和平。
+
+巴勒斯坦自治政府副主席谢赫（Hussein al-Sheikh）在社群平台X发文表示：「我们期待以色列能出现一位真正的伙伴，让我们能以两国方案为基础，共同缔造『勇者的和平』。」
+
+伊斯兰主义组织哈玛斯（Hamas）表示，在右翼总理尼坦雅胡下台后，巴勒斯坦人民仍将持续「抵抗」。 哈玛斯在声明中指出：「我们巴勒斯坦人民将持续抵抗，坚定捍卫自身完整的民族权利。」
+
+欧盟理事会主席柯斯塔（Antonio Costa）祝贺艾森科特出任以色列总理，表示期待与这位前将领讨论区域安全议题。
+
+欧洲联盟执行委员会主席范德赖恩（Ursula von der Leyen）也向艾森科特道贺，并表示他的当选是「重启欧洲与以色列关系」的契机。 ● 英国
+
+英国首相柏南（Andy Burnham）今天祝贺艾森科特就任以色列新任总理，并表示，希望在经历加萨战争引发的紧张局势后，双方关系能迈入「新阶段」。
+
+法国总统马克宏（Emmanuel Macron）向艾森科特表达「诚挚祝贺」，并表示希望法国与以色列双边关系能「开启新篇章」。 ● 德国
+
+德国总理梅尔茨（Friedrich Merz）表示，期待与艾森科特合作，重启两国盟友关系。 ● 印度 印度总理莫迪（Narendra Modi）向艾森科特表达祝贺，并强调两国之间的「深厚友谊」。 ● 澳洲 澳洲总理艾班尼斯（Anthony Albanese）祝贺艾森科特就任，并在社群平台X表示：「我期待与他及其新政府合作。」 ● 纽西兰
+
+纽西兰外交部长皮特斯（Winston Peters）向艾森科特道贺，并表示希望这位即将上任的领袖能推动中东和平。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[各国祝贺艾森科特出任以色列总理 盼开启和平新局](https://www.swissinfo.ch/chi/%e5%90%84%e5%9b%bd%e7%a5%9d%e8%b4%ba%e8%89%be%e6%a3%ae%e7%a7%91%e7%89%b9%e5%87%ba%e4%bb%bb%e4%bb%a5%e8%89%b2%e5%88%97%e6%80%bb%e7%90%86-%e7%9b%bc%e5%bc%80%e5%90%af%e5%92%8c%e5%b9%b3%e6%96%b0%e5%b1%80/92524772)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+### 以色列新总理艾森科特与川普通话　承诺加强合作
+
+*2026-12-11 00:35｜更新：2026-12-11 01:05*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92524644.jpg%3Fver%3D2f9975e1&q=75)
+
+（法新社耶路撒冷10日电） 以色列新任总理艾森科特（Gadi Eisenkot）今天晚间与美国总统川普通话，承诺持续加强两国合作。艾森科特稍早就任，接替长年执政、与川普关系友好的尼坦雅胡（Benjamin Netanyahu）掌权。
+
+艾森科特办公室在声明中表示，艾森科特和川普「在电话中强调以色列与美国战略同盟及深厚友谊重要性，并且承诺持续加强两国合作」。声明未提及两位领袖近期是否互相邀访或安排会面。
+
+这是艾森科特上任后已知首度与外国领袖通话，不过他曾表示上周已至少与川普通话一次。
+
+以色列新政府宣誓就职后不久，以色列新任外交部长拉皮德（Yair Lapid）便与美国国务卿卢比欧（Marco Rubio）通话。
+
+再度出任外长的拉皮德在社群平台X写道：「我们对话气氛友好，期待携手合作应对区域各项挑战并把握机会。」他还说：「我们同意很快会面。」
+
+川普今天稍早表示，艾森科特将成为一位「出色的」以色列总理。川普在华府告诉媒体：「我认为他会做得很好…我和他谈过很多次。我认为他会表现出色。」
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[以色列新总理艾森科特与川普通话　承诺加强合作](https://www.swissinfo.ch/chi/%e4%bb%a5%e8%89%b2%e5%88%97%e6%96%b0%e6%80%bb%e7%90%86%e8%89%be%e6%a3%ae%e7%a7%91%e7%89%b9%e4%b8%8e%e5%b7%9d%e6%99%ae%e9%80%9a%e8%af%9d%e3%80%80%e6%89%bf%e8%af%ba%e5%8a%a0%e5%bc%ba%e5%90%88%e4%bd%9c/92524657)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+### 辉达执行长婚外情疑涉共谍案　美议员：反情报工作重大失败
+
+*2026-12-10 23:05｜更新：2026-12-10 23:35*
+
+辉达执行长婚外情疑涉共谍案 美议员：反情报工作重大失败
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92524510.jpg%3Fver%3Dd78c7f22&q=75)
+
+（法新社华盛顿10日电） 美国联邦众议院情报委员会民主党首席议员海姆斯今天表示，辉达（Nvidia）执行长黄仁勋与一名疑似与中国情报机关有关联的女子有婚外情，是反情报工作的重大失败。
+
+黄仁勋今天出席情报委员会闭门听证会，这是他在10天内，第3度前往国会说明辉达晶片流向、国安疑虑与内部管控等问题，两党议员继续提出尖锐质问。
+
+根据预先备妥的证词，黄仁勋向国会议员表示，他与中国女商人黄乐（Alice Huang）发生婚外情，在安全问题上判断失当。
+
+综合路透社与法新社报导，在这场历时近3小时的闭门听证会结束后，海姆斯（Jim Himes）不满地表示：「我们至今仍不清楚黄乐究竟是什么人。她被称为间谍，似乎曾与中国国家安全部接触。」
+
+部分美国官员指称黄乐与中国情报机关有关联，北京否认相关指控。
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+> 原文出處：[辉达执行长婚外情疑涉共谍案　美议员：反情报工作重大失败](https://www.swissinfo.ch/chi/%e8%be%89%e8%be%be%e6%89%a7%e8%a1%8c%e9%95%bf%e5%a9%9a%e5%a4%96%e6%83%85%e7%96%91%e6%b6%89%e5%85%b1%e8%b0%8d%e6%a1%88%e3%80%80%e7%be%8e%e8%ae%ae%e5%91%98%ef%bc%9a%e5%8f%8d%e6%83%85%e6%8a%a5%e5%b7%a5%e4%bd%9c%e9%87%8d%e5%a4%a7%e5%a4%b1%e8%b4%a5/92524523)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+### 美国防授权法案闯关失败　1.15兆美元军事计画受阻
+
+*2026-12-10 22:50｜更新：2026-12-10 23:05*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92524447.jpg%3Fver%3D2a889d66&q=75)
+
+（法新社华盛顿10日电） 美国联邦众议院今天否决一项总额达1.15兆美元的大规模军事政策法案。民主党议员要求对总统川普的伊朗战争设下限制，加上部分共和党议员倒戈加入反对行列，导致法案在关键程序性表决中遭到否决。
+
+众议院以224票反对、197票赞成，否决了允许就年度「国防授权法案」（National Defense Authorization Act，NDAA）展开辩论的程序性议案，其中有14名共和党议员与民主党联手，阻止法案进入审议程序。
+
+民主党表示反对，主要是因这项法案庞大的支出规模，以及未能限制将资金用于对伊朗发动进攻性军事行动。
+
+众议院军事委员会首席民主党议员史密斯（Adam Smith）指出：「最低限度而言，具有实质意义的条文必须纳入法案，以结束川普这场自行选择发动的伊朗战争。」
+
+「国防授权法案」制定具约束力的军事管理规范，并核准国防计画及支出额度，但法案本身并不直接拨款，实际资金仍须透过另一项独立的拨款法案取得。
+
+这份长达4110页法案草案的内容，包括调高军人薪资、推动新武器计画，以及加强对中国出口先进微晶片的管制。
+
+这次表决失利，发生在众议院与参议院共和党议员连日协商、试图整合彼此不同版本法案之后。参议院方面希望将国防法案纳入一项规模庞大的年终支出方案中。
+
+然而，这项努力也在昨天受阻，民主党议员否决了参议院初步针对相关程序的表决。
+
+众议院领导人可能会尝试修改程序规则，重新推动法案；参议院则可能继续推进自己的版本。不过，最终两院仍须通过内容完全一致的法案，才能将法案送交川普总统签署。
+
+如果美国国会未能在年底前通过「国防授权法案」，将打破1961年以来年年通过这项法案的纪录，也会使重大国防决策悬而未决，留待明年1月由民主党掌控的新一届国会处理。
+
+众议院今天表决失利，也连带阻挡另一项提案，使政府备受争议的监控权力无法获得延长。这项提案同样包含在程序性议案之中。
+
+「外国情报监听法」（Foreign Intelligence Surveillance Act）第702条，允许美国情报机构在没有个别搜查令下，监控身处海外的外国人士，但在监控过程中，也可能搜集到美国公民的通讯内容。
+
+这项授权是否延长，已造成跨党派议员分歧。隐私权倡议者要求加强保障措施，而情报官员则警告，一旦失去这项权力将危及国家安全。
+
+这项法律授权已于今年6月到期，但根据现有法院核准的监控许可，相关行动可持续至2027年3月17日，因此美国国会仍有时间重新考虑这项议题。（编译：徐睿承）
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[美国防授权法案闯关失败　1.15兆美元军事计画受阻](https://www.swissinfo.ch/chi/%e7%be%8e%e5%9b%bd%e9%98%b2%e6%8e%88%e6%9d%83%e6%b3%95%e6%a1%88%e9%97%af%e5%85%b3%e5%a4%b1%e8%b4%a5%e3%80%801%2e15%e5%85%86%e7%be%8e%e5%85%83%e5%86%9b%e4%ba%8b%e8%ae%a1%e7%94%bb%e5%8f%97%e9%98%bb/92524460)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+### 泽伦斯基：俄军射16枚弹道飞弹攻击基辅与第聂伯罗
+
+*2026-12-10 22:35｜更新：2026-12-10 23:06*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92524461.jpg%3Fver%3Dd638cbc3&q=75)
+
+（法新社基辅10日电） 乌克兰总统泽伦斯基今天表示，在俄罗斯总统普丁（Vladimir Putin）的年度记者会结束数小时后，俄军以16枚弹道飞弹攻击乌国首都基辅与第聂伯罗市，并袭击乌克兰其他城市。
+
+泽伦斯基（Volodymyr Zelenskyy）说：「俄罗斯人以弹道飞弹攻击基辅（Kyiv）与第聂伯罗（Dnipro），锁定这些城市的民用基础设施，根本就是冲着民众的性命而来。」
+
+他还说，札波罗热（Zaporizhzhia）遭受「极其残暴的攻击」，另有4个州遇袭。
+
+基辅市政府稍早表示，俄罗斯发动弹道飞弹攻击，击中基辅一座主要桥梁南桥（Southern Bridge），并造成首都地铁设施受损。
+
+另一方面，乌克兰昨天袭击俄国南部罗斯托夫州（Rostov）人口约25万的港口城市塔根罗格（Taganrog），据报已增至14死，是数月来死伤最惨重的同类攻击之一。
+
+当局表示，乌克兰昨天以飞弹和无人机攻击塔根罗格市，造成一所学校、多栋公寓大楼及工厂厂房受损。
+
+罗斯托夫州州长史柳萨（Yuri Slyusar）表示：「令人遗憾的是，昨天敌方攻击造成的死亡人数已增至14人。」他说搜救作业将于明天恢复，并称仍有9人下落不明。
+
+乌克兰否认锁定平民发动攻击，但过去曾多次袭击塔根罗格市并造成人员丧生，包括11月及7月的攻击。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[泽伦斯基：俄军射16枚弹道飞弹攻击基辅与第聂伯罗](https://www.swissinfo.ch/chi/%e6%b3%bd%e4%bc%a6%e6%96%af%e5%9f%ba%ef%bc%9a%e4%bf%84%e5%86%9b%e5%b0%8416%e6%9e%9a%e5%bc%b9%e9%81%93%e9%a3%9e%e5%bc%b9%e6%94%bb%e5%87%bb%e5%9f%ba%e8%be%85%e4%b8%8e%e7%ac%ac%e8%81%82%e4%bc%af%e7%bd%97/92524474)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+### 以国会通过艾森科特内阁
+
+*2026-12-10 20:35｜更新：2026-12-10 21:06*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92524207.jpg%3Fver%3D6e08f05f&q=75)
+
+（法新社耶路撒冷10日电） 以色列国会今天表决通过前将领艾森科特（Gadi Eisenkot）领导的政府，他将接替长期执政的尼坦雅胡（Benjamin Netanyahu），出任以色列下一任总理。
+
+艾森科特领导的政府获得58名议员投票支持、50人反对，另有12人弃权或缺席。
+
+艾森科特承诺弭平以色列内部分歧，并重建国际形象。
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+> 原文出處：[以国会通过艾森科特内阁](https://www.swissinfo.ch/chi/%e4%bb%a5%e5%9b%bd%e4%bc%9a%e9%80%9a%e8%bf%87%e8%89%be%e6%a3%ae%e7%a7%91%e7%89%b9%e5%86%85%e9%98%81/92524220)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+### 国际货币基金：伊朗海运石油出口已归零
+
+*2026-12-10 20:05｜更新：2026-12-10 20:35*
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92524094.jpg%3Fver%3D8529e90b&q=75)
+
+（法新社华盛顿10日电） 国际货币基金（IMF）今天表示，美国与以色列对伊朗发动的战争，已对伊朗经济造成「沉重打击」。在美国海军封锁下，伊朗目前已无石油经海运出口。
+
+IMF首席发言人科萨克（Julie Kozack）谈到伊朗海运石油出口时表示：「据我们评估，已经归零，实际上已经停止。」她并指出，之前出口量已从战前每日约180万桶，降至5至8月间的每日约30万桶。
+
+科萨克表示，过去7个月，伊朗民众面临超过80%的「极高」通膨率，伊朗货币兑美元也在过去一年贬值60%。
+
+今年2月，美国联手以色列对伊朗开战，使中东陷入战火，伊朗承受的经济压力也日益加重。
+
+伊朗的报复行动锁定美国在中东的盟友，并实质封锁能源贸易要道荷莫兹海峡（Strait of Hormuz）。
+
+该海峡的控制权仍存在争议，双方均宣称正实施封锁。
+
+美国海军经常使试图进出伊朗港口的油轮失去航行能力，伊朗则持续向行经未获其核准航线的船舶开火。不过，美国海军仍成功护送部分船舶通过海峡。
+
+美国8月启动计画，拟运用制裁及其他措施，让伊朗「经济窒息」。这些制裁旨在压缩伊朗的经济命脉，包括关键的能源出口产业。
+
+经济困境已开始重创伊朗民众的生活。伊朗国营电视台今天报导，为节约能源，全国半数地区的中小学及大学将停课一周以上。
+
+伊朗为节省资源，宣布昨天是国定假日，政府机关及公立机构当天均关闭。
+
+该国虽然资源丰富，却长期面临天然气短缺问题，而天然气是当地供暖系统不可或缺的能源。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[国际货币基金：伊朗海运石油出口已归零](https://www.swissinfo.ch/chi/%e5%9b%bd%e9%99%85%e8%b4%a7%e5%b8%81%e5%9f%ba%e9%87%91%ef%bc%9a%e4%bc%8a%e6%9c%97%e6%b5%b7%e8%bf%90%e7%9f%b3%e6%b2%b9%e5%87%ba%e5%8f%a3%e5%b7%b2%e5%bd%92%e9%9b%b6/92524107)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有

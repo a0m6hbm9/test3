@@ -1,3 +1,79 @@
+### 华裔厨师遇袭不治 美国逾百城市民众集会悼念
+
+*2026-12-13 13:25*
+
+摘要：纽约华裔厨师梁杰财地铁遇袭后伤重不治，全美逾100个城市12日举行集会悼念，要求伸张正义、加强公共安全。
+
+美国华人联合会将12日定为“全国梁杰财纪念日”，全美共103场集会；加拿大、台湾、丹麦及英国等地也计划悼念。
+
+纽约布鲁克林数百人到事发地铁站外悼念，约300人游行至梁杰财离世医院，高喊“修改法律”等口号。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-12t172432z_557929917_rc2h6pa8kog0_rtrmadp_3_usa-crime-new-york.jpg%3Fitok%3Dy2RYwZYI&q=75)
+
+在纽约布鲁克林，数百名民众聚集在事发地铁站外；月台铁柱上插满了鲜花寄托哀思。（图：路透社）
+
+美国纽约华裔厨师梁杰财早前在乘搭地铁回家途中遭青少年袭击，最终伤重不治。全美超过100个城市昨天（12日）举行集会及悼念活动，数千名民众走上街头，要求为死者伸张正义，并呼吁当局加强公共安全。 综合美国全国公共广播电台（NPR）和《纽约邮报》报道，非营利组织美国华人联合会（United Chinese Americans）将昨天定为“全国梁杰财纪念日”（National Jacky Liang Day），缅怀这名42岁的华裔厨师。 主办方指出，全美昨天共举行103场集会，地点包括纽约、洛杉矶、费城、波士顿及旧金山等城市。加拿大、台湾、丹麦及英国等地也计划举办悼念活动。
+
+在纽约布鲁克林，数百名民众聚集在事发地铁站外，梁杰财的亲属及纽约州议员也到场悼念。月台铁柱上插满了鲜花寄托哀思。 现场搭起临时舞台，摆放梁杰财面带微笑的黑白遗照、蜡烛及多个白色花圈。不少民众手持写有“我们都是梁杰财”和“为梁杰财伸张正义”等字眼的标语，也有人在地铁站周围摆放鲜花、照片及食物，表达哀思。
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-13t000607z_767394527_rc2l6pa2bcw8_rtrmadp_3_usa-crime-new-york.jpg%3Fitok%3DHN8JI7Au&q=75)
+
+梁杰财的表弟吴继明（右）到场悼念，呼吁民众团结一致。（图：路透社）
+
+梁杰财的表弟吴继明（Jimmy Wu Jiming）在台上致辞时，以筷子为例，呼吁民众团结一致。 他说：“一根筷子很容易折断，但如果把20根筷子放在一起，就很难折断。” 他也感谢世界各地民众在事发后给予家属的支持，随后含泪献唱 香港歌手林子祥的经典名曲《每一个晚上》 ，表达对梁杰财的思念。 现场民众也合唱《海阔天空》《朋友》等梁杰财生前喜欢的歌曲。 一名到场悼念的女子说，虽然自己只是在新闻报道中认识梁杰财，但如今大家都认识了他。她特地带来面包和水，希望梁杰财在天堂不会挨饿。 傍晚时分，约300名民众陪同梁杰财的亲属，游行至梁杰财离世的医院，并高喊“修改法律”和“我们都是梁杰财”等口号。
+
+在首都华盛顿，数百名民众聚集在华盛顿纪念碑附近，有人高举美国国旗，也有人手持写有“亚裔生命同样重要”及“为梁杰财伸张正义”等字眼的标语。 一名带着父亲及两名年幼孩子出席集会的女子说，自己是移民的后代，父亲也曾在餐馆长时间工作，因此对梁杰财的遭遇特别有感触。 主办方也安排民众默哀42秒，纪念梁杰财42年的人生，以及他生前作为一名厨师辛勤工作的付出。 美国华人联合会全国董事会主席表示，除了为梁杰财伸张正义，主办方更希望保障所有人的安全，并探讨如何从根本上防止类似事件再次发生。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-12t222647z_172923502_rc2l6pay4vhd_rtrmadp_3_usa-crime-new-york.jpg%3Fitok%3Dg54kBcK1&q=75" alt="华裔厨师遇袭身亡 家属获逾1200万美元捐款"></div>
+
+<p align="center"><em>华裔厨师遇袭身亡 家属获逾1200万美元捐款</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F1212china.jpeg%3Fitok%3DqIWdiSrt&q=75" alt="华裔厨师纽约遇害 美国中餐馆店主买防弹衣护员工"></div>
+
+<p align="center"><em>华裔厨师纽约遇害 美国中餐馆店主买防弹衣护员工</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Ff17b8c68-e852-412d-8b7e-d367824f54f0.png%3Fitok%3D9Eu8MpRQ&q=75" alt="纽约13岁少年涉打死华裔厨师 首次表达歉意"></div>
+
+<p align="center"><em>纽约13岁少年涉打死华裔厨师 首次表达歉意</em></p>
+
+> 原文出處：[华裔厨师遇袭不治 美国逾百城市民众集会悼念](https://www.8world.com/world/thousands-gather-across-us-to-demand-justice-for-jacky-liang-3368461)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+### 特朗普：普京将通过视频连线出席G20领导人峰会
+
+*2026-12-13 13:25*
+
+摘要：特朗普表示，普京将通过视频连线参加明、后两天在迈阿密举行的二十国集团领导人峰会，但具体安排尚未明确。
+
+克里姆林宫早前表示，普京不会亲自出席峰会，将由俄罗斯外长拉夫罗夫代表出席。
+
+至于泽连斯基会否线上参会，特朗普指出，乌克兰并非二十国集团成员国。不过，美方已邀请多个非成员国出席峰会。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-11t170725z_505507514_rc2t5pag91v9_rtrmadp_3_russia-putin.jpg%3Fitok%3D0vpYOQ5E&q=75)
+
+美国总统特朗普表示，俄罗斯总统普京将通过视频连线方式，参加二十国集团领导人峰会。
+
+较早前，克里姆林宫表示，普京不会出席明、后两天（14日至15日）在迈阿密举行的二十国集团峰会，由外交部长拉夫罗夫代表出席。
+
+特朗普昨天（12日）抵达佛罗里达州时告诉记者，普京将以线上方式，参加会议。由于当前局势复杂，他还不清楚具体的安排。
+
+当被问及乌克兰总统泽连斯基会否以线上方式参加峰会，特朗普说，俄罗斯是二十国集团成员国，而乌克兰不是。
+
+不过，美方已邀请多个非成员国，出席峰会。
+
+> 原文出處：[特朗普：普京将通过视频连线出席G20领导人峰会](https://www.8world.com/world/putin-g20-3368451)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ### 英超：曼市以3比3踢和切尔西
 
 *2026-12-13 12:49*
@@ -216,9 +292,9 @@ The Give Collective昨天在Facebook发文说，视频发布后有不少网民�
 
 ---
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_105538.png%3Fitok%3DGCdW1KQP&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F934959453_1767890544692505_652798238495026321_n.jpg%3Fitok%3DamQqqLFQ&q=75)
 
-马来西亚彭亨州关丹的东海岸铁路（ECRL）主要车站鸟瞰图。（图：亚洲新闻台CNA）
+马来西亚东海岸铁路第一阶段昨天（12日）正式通车。（图：Facebook/Anwar Ibrahim）
 
 马来西亚东海岸铁路（East Coast Rail Link，简称ECRL）第一阶段昨天（12日）正式通车。这条横跨马来半岛的铁路预计于2028年1月全线投入运作，届时将连接东海岸的关丹港与西海岸的巴生港，形成一条衔接南中国海与马六甲海峡的货运“陆桥”。
 
@@ -447,60 +523,6 @@ The Give Collective昨天在Facebook发文说，视频发布后有不少网民�
 他也怀疑，诈骗集团可能通过马来西亚国民登记局的相关渠道取得受害者家属的照片及个人资料，不过这一说法仍有待当局调查证实。
 
 > 原文出處：[马国单亲妈妈在狮城求职被骗 家人遭恐吓住家被泼漆](https://www.8world.com/southeast-asia/malaysian-single-mother-scammed-while-job-hunting-familys-personal-data-3368371)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-### 华裔厨师遇袭身亡 家属获逾1200万美元捐款
-
-*2026-12-13 09:36*
-
-摘要：为在美国纽约地铁站遭围殴身亡的中国籍厨师梁杰财家属发起的网上筹款活动，已收到近16万笔捐款，筹得1230万美元。
-
-捐款人包括杨紫琼、谷爱凌和孙宇晨等知名人士。这也是众筹平台GoFundMe历来筹款额最高的十个项目之一。
-
-美国多座城市昨天也举行示威集会，要求为梁杰财讨回公道，并呼吁终止针对亚裔的歧视。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-12t222647z_172923502_rc2l6pay4vhd_rtrmadp_3_usa-crime-new-york.jpg%3Fitok%3DGc_DfZUc&q=75)
-
-民众在纽约曼哈顿参加悼念活动，缅怀在地铁站遇袭身亡的42岁华裔厨师梁杰财。（图：路透社）
-
-为在美国纽约地铁站遭围殴身亡的中国籍厨师梁杰财家属发起的网上筹款活动，已筹得超过1200万美元。
-
-《法新社》报道，截至星期六晚上，梁杰财的表弟吴继明在众筹平台GoFundMe发起的募款活动，已收到近16万笔捐款，筹款总额达到1230万美元。
-
-捐款人包括奥斯卡影后杨紫琼、滑雪名将谷爱凌、加密货币企业家孙宇晨等。
-
-GoFundMe告诉《华盛顿邮报》，这项筹款活动是平台历来筹款额最高的十个项目之一。
-
-另一方面，美国多座城市昨天（12日）举行了示威集会，要求为梁杰财讨回公道，并呼吁终止针对亚裔的歧视。
-
-Chinese chef subway murder
-
-华裔厨师遇袭身亡 家属获逾1200万美元捐款
-
-华裔厨师纽约遇害 美国中餐馆店主买防弹衣护员工
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F1212china.jpeg%3Fitok%3DqIWdiSrt&q=75" alt="华裔厨师纽约遇害 美国中餐馆店主买防弹衣护员工"></div>
-
-<p align="center"><em>华裔厨师纽约遇害 美国中餐馆店主买防弹衣护员工</em></p>
-
-纽约13岁少年涉打死华裔厨师 首次表达歉意
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Ff17b8c68-e852-412d-8b7e-d367824f54f0.png%3Fitok%3D9Eu8MpRQ&q=75" alt="纽约13岁少年涉打死华裔厨师 首次表达歉意"></div>
-
-<p align="center"><em>纽约13岁少年涉打死华裔厨师 首次表达歉意</em></p>
-
-梁杰财儿子及两名亲属抵纽约 葬礼预定18日举行
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fimage_20261212093022_276_2.jpg%3Fitok%3DqHXCjez2&q=75" alt="梁杰财儿子及两名亲属抵纽约 葬礼预定18日举行"></div>
-
-<p align="center"><em>梁杰财儿子及两名亲属抵纽约 葬礼预定18日举行</em></p>
-
-> 原文出處：[华裔厨师遇袭身亡 家属获逾1200万美元捐款](https://www.8world.com/world/fundraiser-for-family-of-chinese-chef-killed-on-nyc-subway-tops-us12-3368366)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1204,6 +1226,60 @@ Sarawak state election
 
 
 ---
+### 华裔厨师遇袭身亡 家属获逾1200万美元捐款
+
+*2026-12-13 09:36*
+
+摘要：为在美国纽约地铁站遭围殴身亡的中国籍厨师梁杰财家属发起的网上筹款活动，已收到近16万笔捐款，筹得1230万美元。
+
+捐款人包括杨紫琼、谷爱凌和孙宇晨等知名人士。这也是众筹平台GoFundMe历来筹款额最高的十个项目之一。
+
+美国多座城市昨天也举行示威集会，要求为梁杰财讨回公道，并呼吁终止针对亚裔的歧视。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-12t222647z_172923502_rc2l6pay4vhd_rtrmadp_3_usa-crime-new-york.jpg%3Fitok%3DGc_DfZUc&q=75)
+
+民众在纽约曼哈顿参加悼念活动，缅怀在地铁站遇袭身亡的42岁华裔厨师梁杰财。（图：路透社）
+
+为在美国纽约地铁站遭围殴身亡的中国籍厨师梁杰财家属发起的网上筹款活动，已筹得超过1200万美元。
+
+《法新社》报道，截至星期六晚上，梁杰财的表弟吴继明在众筹平台GoFundMe发起的募款活动，已收到近16万笔捐款，筹款总额达到1230万美元。
+
+捐款人包括奥斯卡影后杨紫琼、滑雪名将谷爱凌、加密货币企业家孙宇晨等。
+
+GoFundMe告诉《华盛顿邮报》，这项筹款活动是平台历来筹款额最高的十个项目之一。
+
+另一方面，美国多座城市昨天（12日）举行了示威集会，要求为梁杰财讨回公道，并呼吁终止针对亚裔的歧视。
+
+Chinese chef subway murder
+
+华裔厨师遇袭身亡 家属获逾1200万美元捐款
+
+华裔厨师纽约遇害 美国中餐馆店主买防弹衣护员工
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F1212china.jpeg%3Fitok%3DqIWdiSrt&q=75" alt="华裔厨师纽约遇害 美国中餐馆店主买防弹衣护员工"></div>
+
+<p align="center"><em>华裔厨师纽约遇害 美国中餐馆店主买防弹衣护员工</em></p>
+
+纽约13岁少年涉打死华裔厨师 首次表达歉意
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Ff17b8c68-e852-412d-8b7e-d367824f54f0.png%3Fitok%3D9Eu8MpRQ&q=75" alt="纽约13岁少年涉打死华裔厨师 首次表达歉意"></div>
+
+<p align="center"><em>纽约13岁少年涉打死华裔厨师 首次表达歉意</em></p>
+
+梁杰财儿子及两名亲属抵纽约 葬礼预定18日举行
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fimage_20261212093022_276_2.jpg%3Fitok%3DqHXCjez2&q=75" alt="梁杰财儿子及两名亲属抵纽约 葬礼预定18日举行"></div>
+
+<p align="center"><em>梁杰财儿子及两名亲属抵纽约 葬礼预定18日举行</em></p>
+
+> 原文出處：[华裔厨师遇袭身亡 家属获逾1200万美元捐款](https://www.8world.com/world/fundraiser-for-family-of-chinese-chef-killed-on-nyc-subway-tops-us12-3368366)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ### 加拿大印度完成自贸协定谈判 逾95%贸易将下调或取消关税
 
 *2026-12-13 09:00*
@@ -1381,72 +1457,6 @@ Sarawak state election
 另外，特朗普明晚（14日）将在位于佛罗里达州棕榈滩的私人住所海湖庄园，设宴款待与会的二十国集团领导人。
 
 > 原文出處：[白宫：特朗普后天将设晚宴款待习近平](https://www.8world.com/world/trump-to-host-xi-for-dinner-at-end-of-g20-summit-3368281)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-### 接替遇害女儿参选市长 墨西哥候选人遭枪杀
-
-*2026-12-12 23:58*
-
-摘要：[x] 简体 繁体
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F1212mexico2.jpeg%3Fitok%3D3TCRpLxK&q=75)
-
-纳瓦雷特（右）与女儿已先后遇害。（图：墨西哥环球报/CBS）
-
-墨西哥一名反对党市长候选人在一家咖啡馆内遭枪杀身亡，这名67岁男子原计划接替今年9月遇害的女儿参选，如今同样死于枪击事件。综合美国哥伦比亚广播公司（CBS）和法新社报道，死者恩里克·纳瓦雷特（Enrique Navarrete）代表保守派政党——国家行动党（National Action Party）竞选瓦哈卡州（Oaxaca）小镇马蒂亚斯罗梅罗（Matías Romero）市长。他原定明年1月正式登记参选，竞选活动则将在明年6月大选前展开。在女儿艾米·纳瓦雷特（Amy Navarrete）今年9月遇害后，纳瓦雷特决定接下女儿的参选位置，没料到如今也遇害。国家行动党发表声明，对纳瓦雷特的死表示哀悼，并形容这起事件是“对瓦哈卡州民主的直接打击“，也凸显当地严峻的治安危机。该党强调，社会不应将政治暴力视为常态，也不容许民众受到恐吓，并要求当局伸张正义。**已至少三名候选人遇害据报道，墨西哥长期受到贩毒团伙活动困扰，近年来政治暴力事件日益加剧，尤其在小型社区及选举期间。当地媒体报道，截至目前，至少已有三名欲参与明年选举的候选人遇害。
-
-墨西哥一名反对党市长候选人在一家咖啡馆内遭枪杀身亡，这名67岁男子原计划接替今年9月遇害的女儿参选，如今同样死于枪击事件。 综合美国哥伦比亚广播公司（CBS）和法新社报道，死者恩里克·纳瓦雷特（Enrique Navarrete）代表保守派政党——国家行动党（National Action Party）竞选瓦哈卡州（Oaxaca）小镇马蒂亚斯罗梅罗（Matías Romero）市长。 他原定明年1月正式登记参选，竞选活动则将在明年6月大选前展开。 在女儿艾米·纳瓦雷特（Amy Navarrete）今年9月遇害后，纳瓦雷特决定接下女儿的参选位置，没料到如今也遇害。 国家行动党发表声明，对纳瓦雷特的死表示哀悼，并形容这起事件是“对瓦哈卡州民主的直接打击“，也凸显当地严峻的治安危机。 该党强调，社会不应将政治暴力视为常态，也不容许民众受到恐吓，并要求当局伸张正义。 **已至少三名候选人遇害 据报道，墨西哥长期受到贩毒团伙活动困扰，近年来政治暴力事件日益加剧，尤其在小型社区及选举期间。 当地媒体报道，截至目前，至少已有三名欲参与明年选举的候选人遇害。
-
-墨西哥一名反对党市长候选人在一家咖啡馆内遭枪杀身亡，这名67岁男子原计划接替今年9月遇害的女儿参选，如今同样死于枪击事件。 综合美国哥伦比亚广播公司（CBS）和法新社报道，死者恩里克·纳瓦雷特（Enrique Navarrete）代表保守派政党——国家行动党（National Action Party）竞选瓦哈卡州（Oaxaca）小镇马蒂亚斯罗梅罗（Matías Romero）市长。 他原定明年1月正式登记参选，竞选活动则将在明年6月大选前展开。 在女儿艾米·纳瓦雷特（Amy Navarrete）今年9月遇害后，纳瓦雷特决定接下女儿的参选位置，没料到如今也遇害。 国家行动党发表声明，对纳瓦雷特的死表示哀悼，并形容这起事件是“对瓦哈卡州民主的直接打击“，也凸显当地严峻的治安危机。 该党强调，社会不应将政治暴力视为常态，也不容许民众受到恐吓，并要求当局伸张正义。
-
-据报道，墨西哥长期受到贩毒团伙活动困扰，近年来政治暴力事件日益加剧，尤其在小型社区及选举期间。 当地媒体报道，截至目前，至少已有三名欲参与明年选举的候选人遇害。
-
-> 原文出處：[接替遇害女儿参选市长 墨西哥候选人遭枪杀](https://www.8world.com/world/mexico-gun-shoot-politician-3368271)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-### 华裔厨师纽约遇害 美国中餐馆店主买防弹衣护员工
-
-*2026-12-12 23:07*
-
-摘要：纽约华裔厨师梁杰财遇害后，蒙大拿州一名华人中餐馆店主购买防弹衣供员工防身。
-
-店主称当地持枪普遍，亚洲人士有时遭挑衅和歧视，担心员工成为攻击目标。
-
-网传厨师穿防弹衣、背枪炒菜画面是为拍摄效果；装备平时放在厨房附近供紧急使用。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F1212china.jpeg%3Fitok%3Dj8O1fnBW&q=75)
-
-纽约发生华裔厨师遇袭死亡事故后，蒙大拿州一名中餐馆店主买避弹衣给员工。（图：红星新闻）
-
-华裔厨师梁杰财在纽约遇害后，一名在美国蒙大拿州经营中餐馆的华人店主因担忧员工安全，特地购买防弹衣供员工使用。他还拍摄了厨师穿着防弹衣、背着枪支炒菜的画面，引起网民关注。 综合中国《澎湃新闻》、《红星新闻》及《工人日报》报道，这位来自福建的林先生在美国西北部蒙大拿州经营中餐馆已有七年。梁杰财遇害事件发生后，林先生赶紧购买两件防弹衣放在店内，供员工使用，并表示其他防身装备几年前已经购置。
-
-他说，当地持枪情况普遍，加上亚洲人士有时会遭遇挑衅及歧视，他担心员工可能成为攻击目标。 他透露，自己在当地经常遇到一些疑似吸毒者，对方会说华人不属于当地、不应该待在那里。 “绝大部分人都有枪，如果别人有枪而你没有，担心到时候会吃亏，而且这边的华人也很少。”
-
-对于网上流传厨师背着枪支、穿着防弹衣在厨房工作的画面，林先生承认，这是为了拍摄效果，不过，相关装备平时就放在厨房附近，供员工在紧急情况防身使用。 他强调，购买这些装备纯粹是为了保护自己和员工，从不主动招惹是非。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-12t222647z_172923502_rc2l6pay4vhd_rtrmadp_3_usa-crime-new-york.jpg%3Fitok%3Dg54kBcK1&q=75" alt="华裔厨师遇袭身亡 家属获逾1200万美元捐款"></div>
-
-<p align="center"><em>华裔厨师遇袭身亡 家属获逾1200万美元捐款</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Ff17b8c68-e852-412d-8b7e-d367824f54f0.png%3Fitok%3D9Eu8MpRQ&q=75" alt="纽约13岁少年涉打死华裔厨师 首次表达歉意"></div>
-
-<p align="center"><em>纽约13岁少年涉打死华裔厨师 首次表达歉意</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fimage_20261212093022_276_2.jpg%3Fitok%3DqHXCjez2&q=75" alt="梁杰财儿子及两名亲属抵纽约 葬礼预定18日举行"></div>
-
-<p align="center"><em>梁杰财儿子及两名亲属抵纽约 葬礼预定18日举行</em></p>
-
-> 原文出處：[华裔厨师纽约遇害 美国中餐馆店主买防弹衣护员工](https://www.8world.com/world/us-chinese-restaurant-workers-bulletproof-vests-3368256)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1725,3 +1735,197 @@ UEFA Champions League
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F14%2Fistock-1417647975.jpg%3Fitok%3Dz59WaTI0&q=75)
 
 > 原文出處：[西甲：塞维利亚轻取马拉加](https://www.8world.com/sports/laliga-3363266)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+### 一场婚宴两个喜讯！霍启山完婚 霍启仁同场报喜：老婆预产期3月尾
+
+*2026-12-13 07:32*
+
+摘要：霍启山12日在香港湾仔君悦酒店与娜然举行私人结婚酒会，霍家再添喜事。
+
+婚宴结束后，霍启仁陪同怀孕中的泰籍太太Namfon现身，并亲口证实预产期在2027年3月尾。
+
+38岁的霍启仁与建筑师Namfon拍拖多年，2025年在云南玉龙雪山完婚，如今即将迎来宝宝。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ent_jeremy-fok-1.jpg%3Fitok%3DZrUbmszO&q=75" alt="一场婚宴两个喜讯！霍启山完婚 霍启仁同场报喜：老婆预产期3月尾"></div>
+
+<p align="center"><em>一场婚宴两个喜讯！霍启山完婚 霍启仁同场报喜：老婆预产期3月尾</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ent_taylor-swift-and-travis-kelce-2.jpg%3Fitok%3DcOmcVwUq&q=75" alt="Taylor Swift新婚5个月爆怀孕？ 球星老公Travis Kelce一句“太真实了！！！”引遐想"></div>
+
+<p align="center"><em>Taylor Swift新婚5个月爆怀孕？ 球星老公Travis Kelce一句“太真实了！！！”引遐想</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ent_punch-1.jpg%3Fitok%3Dhq_2JqvU&q=75" alt="日本小猴Punch病逝 园方还原最后抢救过程：饲育员替它暖身、在耳边哭喊“加油”"></div>
+
+<p align="center"><em>日本小猴Punch病逝 园方还原最后抢救过程：饲育员替它暖身、在耳边哭喊“加油”</em></p>
+
+（综合讯）霍家这一天，喜事不止一桩。霍英东集团副主席、香港足球总会主席霍启山昨天（12日）与29岁俄蒙混血女星娜然，在香港湾仔君悦酒店 举行私人结婚酒会 。婚宴结束后，霍家三公子霍启仁陪同步履稳健、大腹便便的泰籍太太Namfon现身酒店大堂，大方让传媒拍照，还亲口证实太太预产期在2027年3月尾，一场婚宴，两个喜讯。
+
+婚宴结束后，霍启仁与怀孕多月的Namfon双双步出会场，站定让现场守候的传媒拍照。Namfon已明显腹大便便，但手脚依然纤幼，精神相当不错，霍启仁则全程在旁细心护航，尽显体贴。当在场记者纷纷上前恭喜即将荣升人父的霍启仁时，他随即展露灿烂笑容并礼貌回应：“Thank you”。
+
+被追问太太的预产期在何时，他亦大方报喜：“3月尾，好快。”至于问到腹中宝宝的性别，他则保持神秘未有回应，仅向传媒双手合十致谢，随即护送太太再次返回会场。
+
+现年38岁的霍启仁与泰国建筑师太太Namfon拍拖多年，感情稳定，2025年二人在云南玉龙雪山举行浪漫婚礼，正式结为夫妇。婚后二人积极造人，如今成功怀上爱情结晶品，预产期更落在明年3月底。适逢二哥霍启山大婚，霍家在短短数月内连环迎来喜事，可谓喜上加喜。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F20261212_ent_na-ran-eric-fok_01.jpg%3Fitok%3DyEfpbOpB&q=75" alt="霍启山、娜然香港大婚！霍启刚盛装到贺"></div>
+
+<p align="center"><em>霍启山、娜然香港大婚！霍启刚盛装到贺</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F29%2F20261129_ent_eric-fok-narana-erdyneeva-1.jpg%3Fitok%3D_J945Myp&q=75" alt="霍启山获颁铜紫荆星章 晒全家福、娜然合照放闪，正式公开恋情登热搜"></div>
+
+<p align="center"><em>霍启山获颁铜紫荆星章 晒全家福、娜然合照放闪，正式公开恋情登热搜</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F11%2F20261111_ent_naranaerdyneeva_ericfok.jpg%3Fitok%3D7icOdhsR&q=75" alt="霍启山、娜然喜帖曝光，12月12日香港办婚宴"></div>
+
+<p align="center"><em>霍启山、娜然喜帖曝光，12月12日香港办婚宴</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F18%2F20260618_ent_narana-erdyneeva-eric-fok-1.jpg%3Fitok%3DhVcVjwXU&q=75" alt="《封神》娜然爆嫁相差14岁霍启山，传海南办婚礼！曾陪霍震霆庆80大寿"></div>
+
+<p align="center"><em>《封神》娜然爆嫁相差14岁霍启山，传海南办婚礼！曾陪霍震霆庆80大寿</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796979030-image.jpg%3Fitok%3DrN4Qgyfs&q=75" alt="20261211_ls_GOD_vod"></div>
+
+<p align="center"><em>20261211_ls_GOD_vod</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796977256-image.jpg%3Fitok%3DeUP8epuw&q=75" alt="20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01"></div>
+
+<p align="center"><em>20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796976058-image.jpg%3Fitok%3Dhj_DupxW&q=75" alt="20261211_LS_localcitybuzz_google_search_2026"></div>
+
+<p align="center"><em>20261211_LS_localcitybuzz_google_search_2026</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796967651-image.jpg%3Fitok%3DYb13Qn6j&q=75" alt="20261211_ent_jichangwook_aaa_voicecrack"></div>
+
+<p align="center"><em>20261211_ent_jichangwook_aaa_voicecrack</em></p>
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75)
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_ikea-christmas-vinterland_market2.jpg%3Fitok%3DRkS_nuKx&q=75" alt="IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞"></div>
+
+<p align="center"><em>IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_christmas_2026_buffet_listicle.gif%3Fitok%3D5GZmHyqk&q=75" alt="佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！"></div>
+
+<p align="center"><em>佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_prada-caffe-louisa-lim_01.jpg%3Fitok%3Dw05XTF-Y&q=75" alt="意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品"></div>
+
+<p align="center"><em>意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品</em></p>
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div>
+
+<p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div>
+
+<p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div>
+
+<p align="center"><em>加入Telegram群组</em></p>
+
+> 原文出處：[一场婚宴两个喜讯！霍启山完婚 霍启仁同场报喜：老婆预产期3月尾](https://www.8world.com/e-news/jeremy-fok-3368296)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+### Taylor Swift新婚5个月爆怀孕？ 球星老公Travis Kelce一句“太真实了！！！”引遐想
+
+*2026-12-13 07:49*
+
+摘要：Taylor Swift本月3日现身洛杉矶SoFi体育场，观看堪萨斯城酋长队对战洛杉矶公羊队，与Dakota Johnson及MGK同坐贵宾包厢。
+
+现场画面曝光后，网友再度猜测Taylor Swift怀孕；她此前出席“The Hollywood Reporter”与美国影艺学院、Chanel活动时，造型也曾引发类似讨论。
+
+Max Strus在“Section Podcast”分享包厢趣事，称Taylor Swift刚好坐在自己前方；Travis Kelce随后现身IG留言互动，但未正面回应怀孕传闻。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ent_jeremy-fok-1.jpg%3Fitok%3DZrUbmszO&q=75" alt="一场婚宴两个喜讯！霍启山完婚 霍启仁同场报喜：老婆预产期3月尾"></div>
+
+<p align="center"><em>一场婚宴两个喜讯！霍启山完婚 霍启仁同场报喜：老婆预产期3月尾</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ent_taylor-swift-and-travis-kelce-2.jpg%3Fitok%3DcOmcVwUq&q=75" alt="Taylor Swift新婚5个月爆怀孕？ 球星老公Travis Kelce一句“太真实了！！！”引遐想"></div>
+
+<p align="center"><em>Taylor Swift新婚5个月爆怀孕？ 球星老公Travis Kelce一句“太真实了！！！”引遐想</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ent_punch-1.jpg%3Fitok%3Dhq_2JqvU&q=75" alt="日本小猴Punch病逝 园方还原最后抢救过程：饲育员替它暖身、在耳边哭喊“加油”"></div>
+
+<p align="center"><em>日本小猴Punch病逝 园方还原最后抢救过程：饲育员替它暖身、在耳边哭喊“加油”</em></p>
+
+（综合讯）美国流行天后Taylor Swift今年7月3日才在纽约麦迪逊广场花园与美式足球球星Travis Kelce 举行世纪婚礼 ，结婚约5个月， 怀孕传闻却已经烧了好几轮 ，她本人至今未出面回应。而这回，火苗是从一场球赛的贵宾包厢里烧出来的。
+
+本月3日，Taylor Swift现身洛杉矶SoFi体育场，看堪萨斯城酋长队对战洛杉矶公羊队。当天她穿白色酋长队毛衣，搭配招牌红唇，与好友、好莱坞女星Dakota Johnson，以及据传正与Dakota Johnson交往的饶舌歌手MGK一同坐在贵宾包厢内。画面曝光后，网友纷纷猜测她是否怀孕了。
+
+NBA球星Max Strus 10日登上Podcast节目“Section Podcast”，主持人提到当时网上热议的话题，不外乎是Taylor Swift的怀孕传闻，以及Max Strus怎么也出现在球赛现场。Max Strus笑说，他因为准时赴约，是第一个抵达包厢的人，考量自己是客人，不想占用别人的座位，就选择站在后方，没想到Taylor Swift进场后，就坐在他正前方，让他当下心想：“这下要疯狂了！”他还开玩笑说，如今包厢里的所有人都是他的“好朋友”。
+
+这段节目视频随后被分享到IG，结果Travis Kelce本人现身留言：“太真实了！！！”还附上4个哭笑不得及3个举手表情符号，但并未直接回应老婆的怀孕传闻。事实上，Taylor Swift本月2日出席“The Hollywood Reporter”于比佛利山庄举办的女性娱乐盛会时，就因当天的外型引发网友揣测。近日她又现身美国影艺学院与香奈儿（Chanel）共同举办的女性午宴，打扮同样掀起热议。
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ent_taylor-swift-and-travis-kelce-1.jpg%3Fitok%3DciM3rx41&q=75)
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796979030-image.jpg%3Fitok%3DrN4Qgyfs&q=75" alt="20261211_ls_GOD_vod"></div>
+
+<p align="center"><em>20261211_ls_GOD_vod</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796977256-image.jpg%3Fitok%3DeUP8epuw&q=75" alt="20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01"></div>
+
+<p align="center"><em>20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796976058-image.jpg%3Fitok%3Dhj_DupxW&q=75" alt="20261211_LS_localcitybuzz_google_search_2026"></div>
+
+<p align="center"><em>20261211_LS_localcitybuzz_google_search_2026</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796967651-image.jpg%3Fitok%3DYb13Qn6j&q=75" alt="20261211_ent_jichangwook_aaa_voicecrack"></div>
+
+<p align="center"><em>20261211_ent_jichangwook_aaa_voicecrack</em></p>
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75)
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_ikea-christmas-vinterland_market2.jpg%3Fitok%3DRkS_nuKx&q=75" alt="IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞"></div>
+
+<p align="center"><em>IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_christmas_2026_buffet_listicle.gif%3Fitok%3D5GZmHyqk&q=75" alt="佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！"></div>
+
+<p align="center"><em>佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_prada-caffe-louisa-lim_01.jpg%3Fitok%3Dw05XTF-Y&q=75" alt="意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品"></div>
+
+<p align="center"><em>意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品</em></p>
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div>
+
+<p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div>
+
+<p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div>
+
+<p align="center"><em>加入Telegram群组</em></p>
+
+> 原文出處：[Taylor Swift新婚5个月爆怀孕？ 球星老公Travis Kelce一句“太真实了！！！”引遐想](https://www.8world.com/e-news/travis-kelce-comments-on-instagram-post-about-taylor-swift-pregnancy-3368306)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾

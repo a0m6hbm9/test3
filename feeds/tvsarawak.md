@@ -2,7 +2,7 @@
 
 *2026-12-13 04:51*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Unknown-45.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FUnknown-45.jpg&q=75)
 
 （古晋13日讯）砂盟主席拿督巴丁宜丹斯里阿邦佐哈里今日在砂元首敦旺朱乃迪见证下，正式宣誓就任砂总理，开启其第三个领导任期。
 
@@ -24,7 +24,7 @@
 
 *2026-12-13 04:45*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-12.17.55-PM.jpeg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-13-at-12.17.55-PM.jpeg&q=75)
 
 （美里13日讯）砂盟史纳汀区候任议员拿督斯里李景胜在第13届砂选举中，以1万1274张多数票击败三名对手，成功捍卫史纳汀议席，迎来第七届议员任期。
 
@@ -48,7 +48,7 @@
 
 *2026-12-13 04:34*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-13T075253.178.png?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-13T075253.178.png&q=75)
 
 （古晋13日讯）副首相拿督阿玛法迪拉尤索夫指出，砂政府与联邦政府保持紧密合作，是推动《1963年大马建国契约》所赋予砂权益得以归还及落实的关键。
 
@@ -72,7 +72,7 @@
 
 *2026-12-13 04:26*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-13T075544.105.png?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-13T075544.105.png&q=75)
 
 （古晋13日讯）砂盟在第13届砂选举中赢得77个议席，较2021年砂选举增加一席。砂土保党宣传主任拿督斯里阿都卡林指出，砂盟不仅扩大整体议席优势，在部分城市选区的得票表现也显著提升，反映城市选民，尤其是华裔选民，对砂盟支持进一步增强。
 
@@ -92,7 +92,7 @@
 
 *2026-12-13 04:16*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-12.06.45-PM.jpeg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-13-at-12.06.45-PM.jpeg&q=75)
 
 （古晋13日讯）砂人联党主席拿督阿玛沈桂贤指出，在本届砂选举竞选期间，部分人士涉嫌利用社交媒体散播虚假信息，试图影响选民判断及左右选情。
 
@@ -114,7 +114,7 @@
 
 *2026-12-12 15:19｜更新：2026-12-13 04:21*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-12-at-23.15.42.jpeg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-12-at-23.15.42.jpeg&q=75)
 
 （古晋12日讯）砂盟在第13届砂选举中赢得77个议席，较2021年砂选举增加一席。砂盟主席拿督巴丁宜丹斯里阿邦佐哈里表示，这场胜利不仅彰显人民对砂盟的信任与支持，更意味着砂盟肩负着重大责任，必须切实履行人民所赋予的委托。
 
@@ -142,7 +142,7 @@
 
 *2026-12-12 08:14｜更新：2026-12-12 08:16*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-6-4.png?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-6-4.png&q=75)
 
 SRI AMAN, 12 Dis: Wajah seiras sehingga sering disangka kembar, dua beradik, Dayang Nur Ainina Abg Mohamad, 35, dan adiknya, Dayang Nur Fatima Abg Mohamad, 31, mencuri perhatian apabila hadir bersama menunaikan tanggungjawab sebagai pengundi pada Pilihan Raya Umum (PRU) Dewan Undangan Negeri (DUN) Sarawak ke-13.
 
@@ -174,7 +174,7 @@ Selesai mengundi, kedua-duanya akan kembali ke tempat kerja masing-masing, denga
 
 （哥打三马拉汉12日讯）副首相拿督阿玛法迪拉尤索夫希望，今天举行的第13届砂拉越选举投票率能达到至少60%或以上，以确保选民全面参与砂拉越的民主进程。
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/937038612_1697158695391751_6642113841761986586_n-e1797050984701.jpeg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F937038612_1697158695391751_6642113841761986586_n-e1797050984701.jpeg&q=75)
 
 （哥打三马拉汉12日讯）副首相拿督阿玛法迪拉尤索夫希望，今天举行的第13届砂选举投票率能达到至少60%或以上，以确保选民能参与砂民主进程。
 
@@ -206,7 +206,7 @@ Selesai mengundi, kedua-duanya akan kembali ke tempat kerja masing-masing, denga
 
 *2026-12-12 08:58*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/heli.sarawak.jpg-e1797062848634.jpeg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2Fheli.sarawak.jpg-e1797062848634.jpeg&q=75)
 
 （老越12日讯）峇卡拉兰国民小学的选票箱，今天下午率先乘坐直升机，运抵老越室内体育馆的峇卡拉兰议席计票中心。
 
@@ -228,7 +228,7 @@ Selesai mengundi, kedua-duanya akan kembali ke tempat kerja masing-masing, denga
 
 *2026-12-12 15:05*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-8-3.png?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-8-3.png&q=75)
 
 （民丹莪12日讯）成功连任马拉端区议员的拿督陈冠勋承诺，未来5年将继续为马拉端争取更多发展工程，让当地人民共享发展成果。
 

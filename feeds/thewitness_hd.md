@@ -14,7 +14,7 @@
 
 <p align="center"><em>47人案 終極上訴許可 劉偉聰（Nasha Chan 攝）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F18.png&q=75" alt="47人案 終極上訴許可 岑子杰 彤媽（Nasha Chan 攝）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F18.png&q=75" alt="47人案 終極上訴許可 岑子杰 彤媽（Nasha Chan 攝）"></div>
 
 <p align="center"><em>47人案 終極上訴許可 岑子杰 彤媽（Nasha Chan 攝）</em></p>
 
@@ -328,7 +328,7 @@
 
 <p align="center"><em>47人案 終極上訴許可 隧道（Nasha Chan 攝）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F15.png&q=75" alt="47人案 終極上訴許可 隧道"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F15.png&q=75" alt="47人案 終極上訴許可 隧道"></div>
 
 <p align="center"><em>47人案 終極上訴許可 隧道</em></p>
 
@@ -480,7 +480,7 @@
 
 <p align="center"><em>47人案 終極上訴許可 劉慧卿 陳寶瑩 陳皓桓（Nasha Chan 攝）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F18.png&q=75" alt="47人案 終極上訴許可 岑子杰 彤媽（Nasha Chan 攝）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F18.png&q=75" alt="47人案 終極上訴許可 岑子杰 彤媽（Nasha Chan 攝）"></div>
 
 <p align="center"><em>47人案 終極上訴許可 岑子杰 彤媽（Nasha Chan 攝）</em></p>
 
@@ -494,7 +494,7 @@
 
 阿輝又說旁聽心情複雜，「隔咗咁耐，仍然繼續審緊、都未完，好多人話 19 年到依家都隔咗咁耐，都完咗啦，都要繼續 move on 啦，但其實喺某啲方面嚟講，47 人（案）仍然審緊，其實件事都未完結嘅，所以好似好多嘢都 move on 緊，但有啲嘢好似繼續停留緊喺度。」
 
-<div align="center"><img src="https://i3.wp.com/thewitnesshk.com/wp-content/uploads/2026/12/2026-12-10-12.png?w=1200&ssl=1&quality=75" alt="47人案 終極上訴許可 囚車（Nasha Chan 攝）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-10-12.png&q=75" alt="47人案 終極上訴許可 囚車（Nasha Chan 攝）"></div>
 
 <p align="center"><em>47人案 終極上訴許可 囚車（Nasha Chan 攝）</em></p>
 

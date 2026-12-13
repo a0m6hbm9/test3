@@ -1,3 +1,13 @@
+### Australia: Two dead, three critical after Sydney music festival
+
+*2026-12-13 05:15*
+
+All five had attended the Epik music festival in Sydney, where police seized MDMA, cocaine and other illicit drugs outside the venue.
+
+> 原文出處：[Australia: Two dead, three critical after Sydney music festival](https://www.dw.com/en/australia-two-dead-three-critical-after-sydney-music-festival/a-80211046?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ### Haiti: Gang violence near capital city sees thousands evacuated
 
 *2026-12-13 03:19*
@@ -185,16 +195,6 @@ As El Niño persists, its impacts multiply. Some of the latest include flooding 
 A cyberattack on a third-party payment provider exposed the personal information of hundreds of thousands of Ryanair customers. Two other European airlines also reported data breaches.
 
 > 原文出處：[Ryanair data breach exposes personal details of 500,000 passengers](https://www.dw.com/en/ryanair-data-breach-exposes-personal-details-of-500-000-passengers/a-80206375?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-### Man held over suspected Cologne Christmas market attack plot
-
-*2026-12-12 03:30*
-
-The Iraqi man is believed to have ties to the "Islamic State" (IS) terror group, police said. Authorities also warned that the threat to Christmas markets across Germany remains "high."
-
-> 原文出處：[Man held over suspected Cologne Christmas market attack plot](https://www.dw.com/en/man-held-over-suspected-cologne-christmas-market-attack-plot/a-80206348?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

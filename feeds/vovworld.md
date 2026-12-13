@@ -2,7 +2,7 @@
 
 *2026-12-12*
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/12.12_fms_1.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F12.12_fms_1.jpg&q=75)
 
 苏林启程出席G20峰会并在美国开展双边活动
 
@@ -30,7 +30,7 @@ Audio Player Latest Section Popular Section
 
 *2026-12-12*
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_12.12_fms_2_anh_1.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_12.12_fms_2_anh_1.jpg&q=75)
 
 推动越俄全面战略伙伴关系日益务实、高效、可持续发展
 
@@ -60,7 +60,7 @@ Audio Player Latest Section Popular Section
 
 *2026-12-12*
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/12.12_am_20_anh_2.png?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F12.12_am_20_anh_2.png&q=75)
 
 2026年越南国际防务展：拓展全球交流与合作
 
@@ -86,7 +86,7 @@ Audio Player Latest Section Popular Section
 
 [VOVWORLD] - G20为越美合作迈出新步伐提供机会
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/12.12_am_16_0.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F12.12_am_16_0.jpg&q=75)
 
 应美国总统特朗普的邀请，越共中央总书记、国家主席苏林12月12日至15日率领越南高级代表团出席2026年二十国集团峰会并在美国进行双边工作访问。 美国-东盟商务理事会（USABC）主席兼首席执行官布莱恩·麦克菲特斯大使表示，美国作为20国集团峰会东道国，邀请越共中央总书记、国家主席苏林出席20国集团峰会，肯定了越南在战略、经济和外交方面日益提升的重要地位，同时也反映了两国关系的稳固。尽管越南并非20国集团成员国，但受邀参会体现了国际社会对越南作为全球增长最快经济体之一、日益重要的制造与贸易中心以及印太地区关键合作伙伴所发挥的日益重要作用的高度认可。 麦克菲特斯明确指出，此次访美也具有特殊意义，因为这是越共中央总书记、国家主席苏林今年第三次访问美国，这表明两国高层接触的频率不断增加，也体现了双方对双边关系的日益重视。此访的时机同样重要，因为越南正准备主办2027年亚太经合组织领导人非正式会议。刚刚接任APEC主席一职，苏林可以借助20国集团峰会平台与各主要经济体展开接触，协调全球和区域经济优先事项，同时为2027APEC年积蓄势能。
 
@@ -100,7 +100,7 @@ Audio Player Latest Section Popular Section
 
 [VOVWORLD] - 应美国总统特朗普邀请，越共中央总书记、国家主席苏林将于本月12日至15日出席2026年二十国集团（G20）峰会并在美国开展双边活动。此访不仅体现越南在国际舞台上日益提升的作用和地位，也为越南参与全球议题、加强与主要伙伴关系、争取服务国家发展的资源开辟机会。
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/12.12%20tsct%20am%20anh%201.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F12.12%2520tsct%2520am%2520anh%25201.jpg&q=75)
 
 这是越南自2010年以来第七次受邀出席二十国集团峰会，表明国际社会对越南发展成就、信誉以及日益积极贡献的认可。
 
@@ -132,7 +132,7 @@ Audio Player Latest Section Popular Section
 
 [VOVWORLD] - 12月8日上午在河内，越南海警举行2026年第三届“越南海警与朋友们”交流活动。10个国家的海上执法力量和国际组织参加，旨在增进互信、分享经验和推动保障海上安全合作。
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/12.12_biendao_bdvn_2.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F12.12_biendao_bdvn_2.jpg&q=75)
 
 越南海警司令黎廷强中将表示，交流活动是海上执法力量会面、分享经验、增进相互了解的平台。海上执法经验，尤其是搜救经验，需要更经常交流，转化为更切实的协调活动。
 
@@ -154,7 +154,7 @@ Audio Player Latest Section Popular Section
 
 *2026-12-11*
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/11.12_am_22_anh_1.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F11.12_am_22_anh_1.jpg&q=75)
 
 星期五, 18:52, 11/12/2026
 
@@ -174,7 +174,7 @@ Audio Player Latest Section Popular Section
 
 [VOVWORLD] - 越共中央总书记、国家主席苏林同党、国家领导人以及来自44个国家的约80个代表团出席开幕式。
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_10.12_tin_tieu_diem_anh_1.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_10.12_tin_tieu_diem_anh_1.jpg&q=75)
 
 苏林在开幕式上致辞表示，和平、稳定与发展日益成为每个国家的迫切需求。这要求国际社会巩固战略信任、加强对话与合作；依据规则、准则、机制和国际法及《联合国宪章》共同协商、解决共同问题。
 
@@ -228,7 +228,7 @@ APEC 2027：共同构建共同繁荣的新合作阶段
 
 美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景
 
-VOV加快数字化转型，提升多媒体新闻报道水平
+2026年越南国际防务展开幕式第二次彩排
 
 > 原文出處：[2026/12/12](https://vovworld.vn/zh-CN/yizhouyinpin/20261212-2487566.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
 
@@ -254,17 +254,17 @@ Latest Tab Most Popular Tab
 
 2027年APEC非正式高官会（ISOM）：从首场活动便留下印记
 
-2026年越南国际防务展开幕：和平、友谊、合作、共同发展
-
 国际社会要求胡塞武装开放通往塔伊兹市的援助通道
+
+2026年越南国际防务展开幕：和平、友谊、合作、共同发展
 
 美联储面临持续加息以遏制通胀的压力美联储面临持续加息以遏制通胀的压力
 
 APEC 2027：共同构建共同繁荣的新合作阶段
 
-美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景
+2026年越南国际防务展开幕式第二次彩排
 
-VOV加快数字化转型，提升多媒体新闻报道水平
+美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景
 
 > 原文出處：[2026/12/11](https://vovworld.vn/zh-CN/yizhouyinpin/20261211-2487300.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
 
@@ -290,17 +290,17 @@ Latest Tab Most Popular Tab
 
 2027年APEC非正式高官会（ISOM）：从首场活动便留下印记
 
-2026年越南国际防务展开幕：和平、友谊、合作、共同发展
-
 国际社会要求胡塞武装开放通往塔伊兹市的援助通道
 
-美联储面临持续加息以遏制通胀的压力美联储面临持续加息以遏制通胀的压力
+2026年越南国际防务展开幕：和平、友谊、合作、共同发展
 
 APEC 2027：共同构建共同繁荣的新合作阶段
 
+美联储面临持续加息以遏制通胀的压力美联储面临持续加息以遏制通胀的压力
+
 美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景
 
-VOV加快数字化转型，提升多媒体新闻报道水平
+2026年越南国际防务展开幕式第二次彩排
 
 > 原文出處：[2026/12/10](https://vovworld.vn/zh-CN/yizhouyinpin/20261210-2487012.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
 
@@ -310,7 +310,7 @@ VOV加快数字化转型，提升多媒体新闻报道水平
 
 *2026-12-13*
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/tri%E1%BB%83n%20l%C3%A3m%20qu%E1%BB%91c%20ph%C3%B2ng.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Ftri%25E1%25BB%2583n%2520l%25C3%25A3m%2520qu%25E1%25BB%2591c%2520ph%25C3%25B2ng.jpg&q=75)
 
 星期日, 11:30, 13/12/2026
 
@@ -328,7 +328,7 @@ Audio Player Latest Section Popular Section
 
 [VOVWORLD] - 随着城市脉搏的跳动，胡志明市，这座持续转型、活力十足的都市，正逐步确立其在国际电影版图上的地位。凭借丰富的文化历史底蕴和不断创新的精神，该市正致力于打造越南及区域的“电影之城”。
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/30.11-6.12-nsdt-anh_3.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F30.11-6.12-nsdt-anh_3.jpg&q=75)
 
 胡志明市不仅是全国最活跃的经济中心，也是热爱艺术的心灵汇聚之地。在这里，电影不仅是一个产业，更是反映生活、传播文化价值、讲述越南故事的舞台。正因如此，在2030年文化产业发展战略中，电影被确定为八大重点领域之一。该市已提出战略性举措，以推动电影产业全面发展。
 
@@ -364,7 +364,7 @@ Audio Player Latest Section Popular Section
 
 [VOVWORLD] - 赋予一座城市灵魂的，不仅是高楼大厦，更是居住其中的人，是那些默默守护记忆、将技艺精髓代代相传的艺人们。在今天的“胡志明市——人民之城”广播节目中，我们将带您探访拥有数百年历史的手工艺村，感受越南南部人民对行业的热爱和奉献精神。
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-10/bq-ccl-19.10-25.10-anh_4.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2Fbq-ccl-19.10-25.10-anh_4.jpg&q=75)
 
 在胡志明市富林坊觉海寺附近，翁邦桥旁一条僻静的小巷里，坐落着一个拥有近百年历史的佛像雕刻村，它静静地掩藏在繁华的西贡城中。在这个宁静的角落里，工匠们一丝不苟地雕刻、塑形、雕琢、上色，制作出栩栩如生的水泥和石膏雕像，并远销世界各地。村里年头最久作坊的老板，70多岁的巴进伯伯，悠闲地讲述着自己的故事。巴进伯伯表示： “我从事这行已经六十多年了。以前，我跟着父亲学艺。这间作坊是他的。那时候，佛像不像现在用水泥做，而是用木头做的。后来，父亲改用黏土，再后来才开始用水泥。”
 
@@ -406,7 +406,7 @@ Audio Player Latest Section Popular Section
 
 *2026-12-12*
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/12.12_am_24_anh_1.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F12.12_am_24_anh_1.jpg&q=75)
 
 星期六, 21:49, 12/12/2026
 
@@ -430,7 +430,7 @@ Audio Player Latest Section Popular Section
 
 [VOVWORLD] - 有听众提问：“作为一名在科技创业领域工作的年轻人，我非常关心胡志明市支持产品输出的政策。关注2026年胡志明市创新、科技和创业周，我得知胡志明市面向成为科技产品的‘首位客户’。你们能否更具体介绍这一发展方向？”
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_qb_tphcm_2_anh_1.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_qb_tphcm_2_anh_1.jpg&q=75)
 
 这是一个具有时事性的问题。正如大家所知，在12月2日举行的2026年胡志明市创新、科技和创业周（WISE HCMC+ 2026）开幕式上，胡志明市人民委员会副主席张明辉武介绍了一个非常值得注意的发展方向：胡志明市将做科技、创新产品的首位客户和大客户。这一主张旨在为企业创造实质产出，同时通过各个论坛、展会加强与科技产品出品单位的连接。
 
@@ -450,7 +450,7 @@ Audio Player Latest Section Popular Section
 
 [VOVWORLD] - 越南之声对外部最近收到一位听众的来信提问，说：“我近日看到胡志明市被评为2026年世界最佳购物目的地之一的信息。你们能否更详细分享相关信息，以及国际游客在这座越南南部最大城市购物时的实际感受？”
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_qb_tphcm_1_anh_1.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_qb_tphcm_1_anh_1.jpg&q=75)
 
 感谢这位朋友有趣的问题。正如你所说，据国际旅游媒体《旅行与旅游世界》（Travel and Tour world）称，胡志明市在2026年世界50个最佳旅游购物目的地中排名第16。
 
@@ -478,7 +478,7 @@ Audio Player Latest Section Popular Section
 
 [VOVWORLD] - 胡志明市不仅以充满活力的生活节奏著称，更凭借深厚的文化底蕴和引人入胜的体验，深深吸引每一位游客。
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_qb_tphcm_6_anh_1.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_qb_tphcm_6_anh_1.jpg&q=75)
 
 唤醒文化遗产，转化为智力资产：为胡志明市塑造文化产业特色
 
@@ -522,7 +522,7 @@ Audio Player Latest Section Popular Section
 
 [VOVWORLD] - 12月9日上午在胡志明市，前身为武阿丁助学基金会的“山区和海岛青年助学基金会”举行2026年“上山下海春季之旅”活动新闻发布会。
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/12.12_biendao_bdvn_3.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F12.12_biendao_bdvn_3.jpg&q=75)
 
 过去一年，基金会和“为了亲爱的黄沙和长沙”俱乐部共同筹集资金和实物，总计近420亿越南盾（约170万美元）。
 
@@ -546,7 +546,7 @@ Audio Player Latest Section Popular Section
 
 [VOVWORLD] - 2026年是中东地区数十年来地缘政治最动荡的一年。美国和以色列与伊朗之间的冲突于2026年2月底爆发，给该地区造成严重后果，并对全球能源安全产生了重大影响。
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/4.12_tsqt_am_anh_1.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F4.12_tsqt_am_anh_1.jpg&q=75)
 
 2026年2月28日，美国和以色列对伊朗发动大规模军事进攻。作为回应，伊朗将冲突扩大到整个中东地区，包括封锁具有战略意义的霍尔木兹海峡，造成历史上最严重的能源运输中断。
 
@@ -596,17 +596,17 @@ Latest Tab Most Popular Tab
 
 2027年APEC非正式高官会（ISOM）：从首场活动便留下印记
 
-2026年越南国际防务展开幕：和平、友谊、合作、共同发展
-
 国际社会要求胡塞武装开放通往塔伊兹市的援助通道
 
-美联储面临持续加息以遏制通胀的压力美联储面临持续加息以遏制通胀的压力
+2026年越南国际防务展开幕：和平、友谊、合作、共同发展
 
 APEC 2027：共同构建共同繁荣的新合作阶段
 
+美联储面临持续加息以遏制通胀的压力美联储面临持续加息以遏制通胀的压力
+
 美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景
 
-VOV加快数字化转型，提升多媒体新闻报道水平
+2026年越南国际防务展开幕式第二次彩排
 
 > 原文出處：[2026/12/03](https://vovworld.vn/zh-CN/yizhouyinpin/20261203-2485189.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
 
@@ -618,7 +618,7 @@ VOV加快数字化转型，提升多媒体新闻报道水平
 
 [VOVWORLD] - 越南政府总理黎明兴和新加坡总理黄循财12月3日下午在胡志明市共同主持两国总理第三次年度会议，并出席越新工业园区联营责任有限公司成立30周年纪念典礼。
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq-3.12-am_toi-23-viet_nam-anh_1.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq-3.12-am_toi-23-viet_nam-anh_1.jpg&q=75)
 
 会议上，黎明兴建议双方继续增强传统增长动力，同时推进数字经济、绿色经济、能源转型、基础设施互联互通等新领域合作，以及朝着智慧、可持续方向发展新一代越新工业园区。黎明兴表示，两国将加强在各多边论坛上的密切协调，尤其是在2027年越南担任亚太经合组织主席国和新加坡担任东盟轮值主席的背景下。
 
@@ -642,7 +642,7 @@ VOV加快数字化转型，提升多媒体新闻报道水平
 
 *2026-12-07*
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/07.12_amc_15.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F07.12_amc_15.jpg&q=75)
 
 星期一, 19:26, 07/12/2026
 
@@ -674,17 +674,17 @@ Latest Tab Most Popular Tab
 
 2027年APEC非正式高官会（ISOM）：从首场活动便留下印记
 
-2026年越南国际防务展开幕：和平、友谊、合作、共同发展
-
 国际社会要求胡塞武装开放通往塔伊兹市的援助通道
 
-美联储面临持续加息以遏制通胀的压力美联储面临持续加息以遏制通胀的压力
+2026年越南国际防务展开幕：和平、友谊、合作、共同发展
 
 APEC 2027：共同构建共同繁荣的新合作阶段
 
+美联储面临持续加息以遏制通胀的压力美联储面临持续加息以遏制通胀的压力
+
 美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景
 
-VOV加快数字化转型，提升多媒体新闻报道水平
+2026年越南国际防务展开幕式第二次彩排
 
 > 原文出處：[2026/12/04](https://vovworld.vn/zh-CN/yizhouyinpin/20261204-2485417.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
 
@@ -696,7 +696,7 @@ VOV加快数字化转型，提升多媒体新闻报道水平
 
 [VOVWORLD] - 连日来，在河内春梅乡的一处训练场上，战士们正热气腾腾的进行训练。每一个武术动作、每一套编排好的战术动作，以及每一项集体表演，都在精益求精的打磨。特种作战部队的干部战士正倾注全力，为将于12月10日至13日在河内嘉林机场举办的2026年越南国际防务展做准备。
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/bq-28.11-pst7-anh_3.jpg?w=800&ssl=1&quality=70)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fbq-28.11-pst7-anh_3.jpg&q=65)
 
 晚上8点，尽管河内气温仅有17摄氏度，特种作战军官学校的训练场上依然回荡着清脆响亮的口令声。经过艰苦的白天，夜间的训练热情依然高昂。平日里习惯操纵枪械的战士们，此刻挥舞着旗帜，动作优雅自如；而女军人则比划着刚劲有力的武术招式。与日常的战备训练不同，大家正全力以赴，力求打造一场既深植于民族特色，又能给国际宾客留下深刻印象的开幕式表演。
 
@@ -724,7 +724,7 @@ VOV加快数字化转型，提升多媒体新闻报道水平
 
 *2026-12-08*
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/8.12_fms_10.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F8.12_fms_10.jpg&q=75)
 
 星期二, 11:38, 08/12/2026
 
@@ -735,6 +735,30 @@ VOV加快数字化转型，提升多媒体新闻报道水平
 Audio Player Latest Section Popular Section
 
 > 原文出處：[伊朗愿重新开放霍尔木兹海峡](https://vovworld.vn/zh-CN/xinwen/yilangyuanzhongxinkaifanghuoermuzihaixia-2486201.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
+
+
+---
+### 声入人心•唱响中越情
+
+*2026-12-09*
+
+[VOVWORLD] - 越南音乐家协会与河内中国文化中心12月8日晚在河内妪姬剧院联合举办“声入人心•唱响中越情”的2026年中文歌曲大赛越南全国总决赛暨颁奖典礼。
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F09.12_fms_7.jpg&q=75)
+
+越南文学艺术联合会主席杜红军在决赛致辞中强调，越中两国是“山连山，水连水”的近邻，拥有悠久的传统文化。两国在历史和文化上的深度相似有利于两国人民、青年和学生的交流与相互了解。
+
+中国驻越南大使何炜表示，近年来，许多越南流行歌曲在中国社交媒体上引起轰动，越南歌手，如芝芙、庄法，也通过中国电视节目吸引了大量粉丝。
+
+2026年中文歌曲大赛吸引350多名选手参加。评委们从中选出17名选手进入总决赛。2026年比赛圆满落幕，为两国文化交流搭建了平台。从这个舞台脱颖而出的选手将继续成为“文化大使”，用歌声进一步加强越中友谊。
+
+[VOVWORLD] - 2027年，越南将主办2027年APEC峰会。越南一直在积极推进各项筹备工作，为峰会做好充分准备。目前，越南已获得地区众多国家和地区的关注与合作。作为人工智能发展强劲的国家，中国越来越多的企业希望与越南合作，共同建设数据中心、计算基础设施，并开发基于人工智能的应用场景。他们对越南市场以及2027年APEC峰会和人工智能带来的机遇充满信心。
+
+[VOVWORLD] - 音乐是一种独特的语言，它能够跨越语言的藩篱，通过共同的旋律与情感，将人们紧密地联结在一起。当越南与中国的艺术家同台献艺，传统的音韵相互交织，熟悉的旋律在新的演绎下焕发出别样的神采；在这一刻，两国之间的友谊通过“音乐”这一独特的纽带，愈发深厚与蓬勃。
+
+[VOVWORLD] - 应中共中央委员会的邀请，由越共中央政治局委员、中央书记处书记、中央政策与战略部部长阮青毅率领的越南共产党代表团自11月1日至5日对中国进行工作访问。2日，阮青毅在中国分别会见了中共中央政治局常委、全国政协主席王沪宁；与中共中央政治局委员、国务院副总理、财经委员会办公室主任何立峰举行会谈；并与中共中央委员、国务院发展研究中心主任陆昊举行工作会晤。
+
+> 原文出處：[声入人心•唱响中越情](https://vovworld.vn/zh-CN/xinwen/shengrurenxinchangxiangzhongyueqing-2486476.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
 
 
 ---
@@ -758,17 +782,17 @@ Latest Tab Most Popular Tab
 
 2027年APEC非正式高官会（ISOM）：从首场活动便留下印记
 
-2026年越南国际防务展开幕：和平、友谊、合作、共同发展
-
 国际社会要求胡塞武装开放通往塔伊兹市的援助通道
 
-美联储面临持续加息以遏制通胀的压力美联储面临持续加息以遏制通胀的压力
+2026年越南国际防务展开幕：和平、友谊、合作、共同发展
 
 APEC 2027：共同构建共同繁荣的新合作阶段
 
+美联储面临持续加息以遏制通胀的压力美联储面临持续加息以遏制通胀的压力
+
 美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景
 
-VOV加快数字化转型，提升多媒体新闻报道水平
+2026年越南国际防务展开幕式第二次彩排
 
 > 原文出處：[2026/12/05](https://vovworld.vn/zh-CN/yizhouyinpin/20261205-2485647.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
 
@@ -794,43 +818,19 @@ Latest Tab Most Popular Tab
 
 2027年APEC非正式高官会（ISOM）：从首场活动便留下印记
 
-2026年越南国际防务展开幕：和平、友谊、合作、共同发展
-
 国际社会要求胡塞武装开放通往塔伊兹市的援助通道
 
-美联储面临持续加息以遏制通胀的压力美联储面临持续加息以遏制通胀的压力
+2026年越南国际防务展开幕：和平、友谊、合作、共同发展
 
 APEC 2027：共同构建共同繁荣的新合作阶段
 
+美联储面临持续加息以遏制通胀的压力美联储面临持续加息以遏制通胀的压力
+
 美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景
 
-VOV加快数字化转型，提升多媒体新闻报道水平
+2026年越南国际防务展开幕式第二次彩排
 
 > 原文出處：[2026/12/08](https://vovworld.vn/zh-CN/yizhouyinpin/20261208-2486422.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
-
-
----
-### 声入人心•唱响中越情
-
-*2026-12-09*
-
-[VOVWORLD] - 越南音乐家协会与河内中国文化中心12月8日晚在河内妪姬剧院联合举办“声入人心•唱响中越情”的2026年中文歌曲大赛越南全国总决赛暨颁奖典礼。
-
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/09.12_fms_7.jpg?w=800&ssl=1&quality=75)
-
-越南文学艺术联合会主席杜红军在决赛致辞中强调，越中两国是“山连山，水连水”的近邻，拥有悠久的传统文化。两国在历史和文化上的深度相似有利于两国人民、青年和学生的交流与相互了解。
-
-中国驻越南大使何炜表示，近年来，许多越南流行歌曲在中国社交媒体上引起轰动，越南歌手，如芝芙、庄法，也通过中国电视节目吸引了大量粉丝。
-
-2026年中文歌曲大赛吸引350多名选手参加。评委们从中选出17名选手进入总决赛。2026年比赛圆满落幕，为两国文化交流搭建了平台。从这个舞台脱颖而出的选手将继续成为“文化大使”，用歌声进一步加强越中友谊。
-
-[VOVWORLD] - 2027年，越南将主办2027年APEC峰会。越南一直在积极推进各项筹备工作，为峰会做好充分准备。目前，越南已获得地区众多国家和地区的关注与合作。作为人工智能发展强劲的国家，中国越来越多的企业希望与越南合作，共同建设数据中心、计算基础设施，并开发基于人工智能的应用场景。他们对越南市场以及2027年APEC峰会和人工智能带来的机遇充满信心。
-
-[VOVWORLD] - 音乐是一种独特的语言，它能够跨越语言的藩篱，通过共同的旋律与情感，将人们紧密地联结在一起。当越南与中国的艺术家同台献艺，传统的音韵相互交织，熟悉的旋律在新的演绎下焕发出别样的神采；在这一刻，两国之间的友谊通过“音乐”这一独特的纽带，愈发深厚与蓬勃。
-
-[VOVWORLD] - 应中共中央委员会的邀请，由越共中央政治局委员、中央书记处书记、中央政策与战略部部长阮青毅率领的越南共产党代表团自11月1日至5日对中国进行工作访问。2日，阮青毅在中国分别会见了中共中央政治局常委、全国政协主席王沪宁；与中共中央政治局委员、国务院副总理、财经委员会办公室主任何立峰举行会谈；并与中共中央委员、国务院发展研究中心主任陆昊举行工作会晤。
-
-> 原文出處：[声入人心•唱响中越情](https://vovworld.vn/zh-CN/xinwen/shengrurenxinchangxiangzhongyueqing-2486476.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
 
 
 ---
@@ -840,7 +840,7 @@ VOV加快数字化转型，提升多媒体新闻报道水平
 
 [VOVWORLD] - 2027年亚太经合组织（APEC）非正式高官会（ISOM）于12月7日至9日在归仁坊举行。作为2027APEC年系列活动的揭幕，此次会议不仅启动21个成员经济体的合作进程，也是越南展现主动、负责任作用以及为亚太合作未来贡献方向的契机。
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/05.12_tsct_am_anh1.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F05.12_tsct_am_anh1.jpg&q=75)
 
 这是越南继2006年和2017年后第三次主办APEC会议。在国家进入新发展阶段，以快速可持续发展为要求，以科学技术、创新创意和数字化转型为动力的背景下，主办2027年APEC不仅是提升国际地位的机会，还能帮助越南通过区域合作推动发展优先事项。 ISOM塑造合作优先方向 预计有近400名代表参加，包括21个成员经济体高官、APEC秘书处代表、企业界、国际组织和专家，本次会议是越南就东道主年的主题、优先方向和合作方向与各伙伴进行磋商、交流的论坛。 越南为2027APEC年提出的三大合作优先方向包括：提升经济生产率；促进区域贸易和投资；增强经济自主性和活力，并与改善人民生活相结合。 通过这些优先方向，越南希望推动合作进入具体领域，为成员经济体创造长期价值。外交部常务副部长阮明武强调： “通过这三大优先方向，越南作为2027年APEC东道主希望与APEC成员深入探讨切实的合作问题和内容、具体倡议和合作，创造长期价值。从而，为实现《2040年亚太经合组织布特拉加亚愿景》作出直接贡献。” 越南不仅着眼于具有方向性的议程，还注重推动有能力实施并产生实际效果的倡议。
 
@@ -856,7 +856,7 @@ VOV加快数字化转型，提升多媒体新闻报道水平
 
 [VOVWORLD] - 12月3日，42个国家和组织发表联合声明，呼吁联合国安理会介入，解除对塔伊兹市的限制，并重新开放人员和人道主义援助通道。
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/4.12_fms_9.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F4.12_fms_9.jpg&q=75)
 
 该声明是在也门常驻联合国代表团于安理会总部外举办的新闻发布会上发表的。出席发布会的有沙特阿拉伯、美国、英国、法国、德国、日本、阿拉伯联盟、海湾合作委员会和伊斯兰合作组织。
 
@@ -878,7 +878,7 @@ VOV加快数字化转型，提升多媒体新闻报道水平
 
 [VOVWORLD] - 据联合国开发计划署（UNDP）于2026年12月1日发布，主题为“携手共进：在人与自然的共同旅程中促进人类发展”的《人类发展报告》（HDR），越南的人类发展指数（HDI）在2025年达到0.769，较35年前增长55%，在193个国家和地区中排名第96位，。这一结果反映了越南在提高人民生活质量方面取得的进步，并肯定了越南坚持以人为本的发展方向。
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/3.12-tsct_am.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F3.12-tsct_am.jpg&q=75)
 
 人类发展指数由联合国开发计划署根据健康、教育和收入三个维度构建。越南的人类发展指数为0.769，继续处在人类发展水平高的国家行列。同时，越南的指数在过去35年中增长了55%。
 
@@ -906,7 +906,7 @@ VOV加快数字化转型，提升多媒体新闻报道水平
 
 *2026-12-03*
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/3.12-fm_sang-7-fed.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F3.12-fm_sang-7-fed.jpg&q=75)
 
 美联储面临持续加息以遏制通胀的压力美联储面临持续加息以遏制通胀的压力
 
@@ -958,20 +958,6 @@ Audio Player Latest Section Popular Section
 
 
 ---
-### 2026年越南国际防务展揭幕
-
-*2026-12-10*
-
-[VOVWORLD] - 2026年越南国际防务展揭幕
-
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_10.12_fms_1_anh_2.jpg?w=800&ssl=1&quality=75)
-
-12月10日上午，2026年越南国际防务展在河内嘉林机场开幕。以“和平、友谊、合作促发展”为主题的本届展会是重要的防务外交活动，旨在彰显越南和平、以自卫为导向的国防政策，同时增进与国际伙伴之间的相互了解和信任。 2026年越南国际防务展总占地面积近12.4万平方米，较2024年增加约2.4万平方米。来自44个国家的80个国际代表团报名参会，其中包括9个由部长级官员率领的代表团。这是越南第三次举办国际防务展。越南人民军总政治局宣训局副局长阮春水少将表示：“本届展会在规模、内容及组织形式上均有诸多创新。除了展示越南及其他国家先进的国防技术与装备外，展会还将举办丰富多彩的活动，包括研讨会、专题讨论、实地演练、现场演示以及企业商务交流对接会。从而促进专业经验交流、深化合作、推动技术交流，并为国内外国防机构、相关单位及企业拓展合作伙伴关系创造机遇”。 2026年越南国际防务展于12月10日至13日在河内嘉林机场举行。其中，12月12日和13日将向公众开放。
-
-> 原文出處：[2026年越南国际防务展揭幕](https://vovworld.vn/zh-CN/xinwen/2026nianyuenanguojifangwuzhanjiemu-2486756.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
-
-
----
 ### 2026/12/07
 
 *2026-12-07*
@@ -992,17 +978,17 @@ Latest Tab Most Popular Tab
 
 2027年APEC非正式高官会（ISOM）：从首场活动便留下印记
 
-2026年越南国际防务展开幕：和平、友谊、合作、共同发展
-
 国际社会要求胡塞武装开放通往塔伊兹市的援助通道
 
-美联储面临持续加息以遏制通胀的压力美联储面临持续加息以遏制通胀的压力
+2026年越南国际防务展开幕：和平、友谊、合作、共同发展
 
 APEC 2027：共同构建共同繁荣的新合作阶段
 
+美联储面临持续加息以遏制通胀的压力美联储面临持续加息以遏制通胀的压力
+
 美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景
 
-VOV加快数字化转型，提升多媒体新闻报道水平
+2026年越南国际防务展开幕式第二次彩排
 
 > 原文出處：[2026/12/07](https://vovworld.vn/zh-CN/yizhouyinpin/20261207-2486153.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
 
@@ -1012,7 +998,7 @@ VOV加快数字化转型，提升多媒体新闻报道水平
 
 *2026-12-08*
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/8.12_ams_12.jpeg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F8.12_ams_12.jpeg&q=75)
 
 美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景
 
@@ -1032,19 +1018,43 @@ Audio Player Latest Section Popular Section
 
 
 ---
-### VOV加快数字化转型，提升多媒体新闻报道水平
+### 2026年越南国际防务展揭幕
 
-*2026-12-04*
+*2026-12-10*
 
-[VOVWORLD] - VOV加快数字化转型，提升多媒体新闻报道水平
+[VOVWORLD] - 2026年越南国际防务展揭幕
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/4.12_am_23_anh_1.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_10.12_fms_1_anh_2.jpg&q=75)
 
-2026年，越南之声广播电台在履行政治使命、内容创新、组织架构重组以及推进数字化转型等方面取得了显著成就。2027年，本台确立多项发展目标，包括构建国家级数字广播平台，提升多媒体新闻报道质量，并在数字媒体领域实现全面发展。 12月4日上午，本台召开会议，总结2026年工作，部署2027年任务。
+12月10日上午，2026年越南国际防务展在河内嘉林机场开幕。以“和平、友谊、合作促发展”为主题的本届展会是重要的防务外交活动，旨在彰显越南和平、以自卫为导向的国防政策，同时增进与国际伙伴之间的相互了解和信任。 2026年越南国际防务展总占地面积近12.4万平方米，较2024年增加约2.4万平方米。来自44个国家的80个国际代表团报名参会，其中包括9个由部长级官员率领的代表团。这是越南第三次举办国际防务展。越南人民军总政治局宣训局副局长阮春水少将表示：“本届展会在规模、内容及组织形式上均有诸多创新。除了展示越南及其他国家先进的国防技术与装备外，展会还将举办丰富多彩的活动，包括研讨会、专题讨论、实地演练、现场演示以及企业商务交流对接会。从而促进专业经验交流、深化合作、推动技术交流，并为国内外国防机构、相关单位及企业拓展合作伙伴关系创造机遇”。 2026年越南国际防务展于12月10日至13日在河内嘉林机场举行。其中，12月12日和13日将向公众开放。
 
-2026年是本台发展历程中的关键转折点；自2026年4月1日起，本台由政府所属机构转型为直接隶属于越南共产党中央委员会的事业单位。在内容方面，一大亮点是对越南共产党第十四次全国代表大会，以及第十六届国会和各级人民议会代表选举进行了全面报道。本台副台长武海光在会上强调：“2026年，宣传工作得到配套开展，良好完成重心政治任务。工作重点实现了显著转变：从单纯的信息报道，转向侧重于解读、分析及对话交流。5个广播频道、2张电子报以及各类数字平台，开展了100多项重大和专项传播活动。越南之声广播电台在数字平台发布的新闻内容，累计浏览、收听、阅读及访问量超过了48亿次”。 2026年，本台成功举办多场重大活动，产生了显著影响，并进一步提升了越南之声的品牌形象；其中，第17届全国广播节尤为引人注目。本台还推进频道重组，使其向更加专业化的方向发展，并推出音乐频道“VOV SONATA”（FM 89）。今年，本台共荣获29项国内新闻奖，其中包括11项一等奖，以及3项国际奖，其中包括来自亚太广播联盟和亚太广播发展学会的两项最高荣誉。为表彰这些成就，本台被授予三等劳动勋章，并获得了3张政府总理授予的奖状。
+> 原文出處：[2026年越南国际防务展揭幕](https://vovworld.vn/zh-CN/xinwen/2026nianyuenanguojifangwuzhanjiemu-2486756.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
 
-> 原文出處：[VOV加快数字化转型，提升多媒体新闻报道水平](https://vovworld.vn/zh-CN/xinwen/vovjiakuaishuzihuazhuanxingtishengduomeitixinwenbaodaoshuiping-2485372.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
+
+---
+### 苏林总书记、国家主席出席“山河誓言”政论艺术晚会
+
+*2026-12-06*
+
+![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/6.12_am_1_anh_2.jpg?w=800&ssl=1&quality=75)
+
+苏林总书记、国家主席出席“山河誓言”政论艺术晚会
+
+星期日, 11:23, 06/12/2026
+
+[VOVWORLD] - 值此越南全国抗战日80周年、越南人民军建军82周年暨全民国防日37周年之际，12月5日晚，《山河誓言》特别文艺晚会在河内美亭国家体育场举行。越共中央总书记、国家主席、中央军委书记苏林出席活动。
+
+苏林总书记、国家主席及各位政治局委员出席活动 图自：TTXVN
+
+《山河誓言》是一部歌颂越南民族坚强不屈精神的艺术史诗，灵感源自全民抗战初期首都军民“决死为祖国决生”的历史誓言。历经越南人民军82年建设、战斗与成长，这句山河誓言通过一代代军人对党、对祖国、对人民的忠诚薪火相传。
+
+《山河誓言》特别文艺晚会在河内美亭国家体育场举行
+
+艺术晚会分为三个篇章，讴歌越南民族的爱国传统，激发捍卫祖国的顽强意志。《山河誓言》汇聚近2000名艺术家和指战员，以国家级音乐会的形式精心编排，将政论内涵与现代艺术语言相结合，拉近了历史与公众和年轻人之间的距离。
+
+Audio Player Latest Section Popular Section
+
+> 原文出處：[苏林总书记、国家主席出席“山河誓言”政论艺术晚会](https://vovworld.vn/zh-CN/xinwen/sulinzongshujiguojiazhuxichuxishanheshiyanzhenglunyishuwanhui-2485672.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
 
 
 ---
@@ -1054,7 +1064,7 @@ Audio Player Latest Section Popular Section
 
 [VOVWORLD] - 中东冲突引发的能源冲击，以及人工智能（AI）技术投资浪潮是2026年主导全球经济的主要因素，与此同时，主要经济体之间的贸易冲突和关税问题得到了一定程度的控制。
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/11.12%20tsqt%20am%20anh%201.JPG?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F11.12%2520tsqt%2520am%2520anh%25201.JPG&q=75)
 
 在2026年全球经济展望年终报告中，主要经济和金融机构预测2026年全球经济增长率为3.1%至3.2%，低于2025年，但可以避免衰退风险。
 
@@ -1086,7 +1096,7 @@ Audio Player Latest Section Popular Section
 
 [VOVWORLD] - 12月10日至13日在首都河内嘉林机场举行的第三届越南国际防务展吸引数百家国防工业企业和国际代表团参加。展会不仅介绍越南国防工业成就，还为越南扩大合作关系，推介国内研发生产能力，重申对地区和世界和平、稳定的责任创造机会。
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/10.12_tsct_am_anh_1.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F10.12_tsct_am_anh_1.jpg&q=75)
 
 以“和平·友好·合作共促发展”为主题，2026年越南国际防务展不仅展示军事成就，还为各伙伴对话和对接搭建平台。
 
@@ -1124,7 +1134,7 @@ Audio Player Latest Section Popular Section
 
 [VOVWORLD] - 2026年12月，越南将全力以赴实现既定目标，其中核心任务是加快公共投资资金到位，刺激国内消费。在时间紧迫的情况下，各部委、行业和各地方政府正竭尽所能，挖掘一切机遇和发展潜力，以实现既定的增长目标。
 
-![](https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/09.12_tsct_am_anh_1.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F09.12_tsct_am_anh_1.jpg&q=75)
 
 政府总理黎明兴要求重点促进那些仍有发展潜能或增长未达标的行业、领域和地区的增长；并具体化与资源有效调动、配置和利用相关的增长目标。
 

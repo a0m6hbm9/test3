@@ -1,3 +1,13 @@
+### https://youtube.com/shorts/tJtaCznjIZo?si=-jXVpuPtfskWS75E
+
+*2026-12-13 05:25｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/tJtaCznjIZo?si=-jXVpuPtfskWS75E
+
+> 原文出處：[https://youtube.com/shorts/tJtaCznjIZo?si=-jXVpuPtfskWS75E](https://cofacts.tw/article/1ogy19gnmqgtv)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ### https://www.youtube.com/shorts/fAb6fCDunDQ?si=1GkFNhhijD8mBSDJ
 
 *2026-12-13 05:00｜Cofacts 真的假的（社群查核資料）*
@@ -1025,13 +1035,3 @@ https://youtube.com/shorts/q8arDiM5X2k?si=2-LzG-uylecsJZP8
 https://m.youtube.com/shorts/abAVjfo6M14?ra=m
 
 > 原文出處：[沒有錯❌外籍移工生育❗️勞動部補助給［移工母嬰］安置費每月3.9萬元‼️四個月共計15.6萬元‼️](https://cofacts.tw/article/bhcwuypqxvog)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-### https://www.facebook.com/share/v/1Dr9rovQao/?mibextid=wwXIfr
-
-*2026-12-12 15:29｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/1Dr9rovQao/?mibextid=wwXIfr
-
-> 原文出處：[https://www.facebook.com/share/v/1Dr9rovQao/?mibextid=wwXIfr](https://cofacts.tw/article/22nqt7980ejfw)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
