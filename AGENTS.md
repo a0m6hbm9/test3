@@ -394,6 +394,9 @@ python3 -m unittest discover -s code/tests -v  # 回歸測試（喺 code/tests/�
   連結＋分隔符（頂多加短標籤如 `Edition:`）嘅段落係頁眉導航殘留（8world 實證：
   `8world/vibes/SO YOUNG` 連結列混入正文），直接剔走；帶正文文字嘅段落保留。
   文章層面嘅 vibes 過濾係 `_engine._drop_vibes_items` 按 host 剔成篇文章，兩層分開。
+- 8world 文末相關新聞標題群剔除（`clean_article_html`，淨 8world）：正文後接
+  連續 ≥3 行「短（≤45 字）＋無句號收尾」段落（純標題文字段或純圖段且 alt 即標題），
+  成群剔走；得一兩行、完整句子段、alt 係完整句子嘅結尾相唔郁。
 
 ## 雙版本 50/100＋XML 展開／MD 一行＋tags＋頁尾（2026-12-13 追加六）
 

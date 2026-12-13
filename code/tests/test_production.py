@@ -2033,6 +2033,73 @@ class ArchiveFallbackTests(unittest.TestCase):
         self.assertIsNotNone(item["published"])
 
 
+class RelatedHeadlineTrimTests(unittest.TestCase):
+    _BODY = ("<p>新加坡虽然不是20国集团成员，但近20年来一直以受邀国身份积极参与集团事务，并作出建设性贡献，体现我国对多边主义的承诺。</p>"
+             "<p>特朗普：普京预计不会出席20国集团峰会</p>"
+             "<p>特朗普：普京将通过视频连线出席G20领导人峰会</p>"
+             "<p>习近平将赴美出席20国集团领导人峰会</p>"
+             "<p>G20外长会议闭幕 国际安全和俄乌问题分歧严重</p>")
+
+    def test_8world_trailing_related_headlines_trimmed(self):
+        out = clean_article_html("8world", self._BODY)
+        self.assertIn("新加坡虽然不是20国集团成员", out)
+        self.assertNotIn("普京预计不会出席", out)
+        self.assertNotIn("习近平将赴美出席", out)
+        self.assertNotIn("G20外长会议闭幕", out)
+
+    def test_8world_two_trailing_short_paras_kept(self):
+        body = ("<p>正文段落文字，內容夠長用來測試保留功能是否正常運作，繼續寫多啲。</p>"
+                "<p>短結尾第一行標題樣</p><p>短結尾第二行標題樣</p>")
+        out = clean_article_html("8world", body)
+        self.assertIn("短結尾第一行標題樣", out)
+        self.assertIn("短結尾第二行標題樣", out)
+
+    def test_8world_trailing_sentence_paras_kept(self):
+        body = ("<p>正文段落文字，內容夠長用來測試保留功能是否正常運作，繼續寫多啲。</p>"
+                "<p>第一句完整嘅結尾句子。</p><p>第二句完整嘅結尾句子。</p><p>第三句完整嘅結尾句子。</p>")
+        out = clean_article_html("8world", body)
+        self.assertIn("第三句完整嘅結尾句子", out)
+
+    def test_8world_trailing_image_headline_pairs_trimmed(self):
+        # 相關 rail 實測形態：縮圖段＋標題段交錯（圖 alt 就係標題），成組剔走連縮圖
+        body = ("<p>新加坡虽然不是20国集团成员，但近20年来一直以受邀国身份积极参与集团事务，并作出建设性贡献，体现我国对多边主义的承诺。</p>"
+                '<p><img src="https://e.com/r1.jpg" alt="特朗普：普京预计不会出席20国集团峰会"></p>'
+                "<p>特朗普：普京预计不会出席20国集团峰会</p>"
+                '<p><img src="https://e.com/r2.jpg" alt="习近平将赴美出席20国集团领导人峰会"></p>'
+                "<p>习近平将赴美出席20国集团领导人峰会</p>"
+                '<p><img src="https://e.com/r3.jpg" alt="G20外长会议闭幕 国际安全和俄乌问题分歧严重"></p>'
+                "<p>G20外长会议闭幕 国际安全和俄乌问题分歧严重</p>")
+        out = clean_article_html("8world", body)
+        self.assertIn("新加坡虽然不是20国集团成员", out)
+        self.assertNotIn("普京预计不会出席", out)
+        self.assertNotIn("r1.jpg", out)
+        self.assertNotIn("r3.jpg", out)
+
+    def test_8world_trailing_img_only_headline_alts_trimmed(self):
+        # 實測形態：相關 rail 抽出嚟係連續純圖段（alt 即標題），冇文字段
+        body = ("<p>新加坡虽然不是20国集团成员，但近20年来一直以受邀国身份积极参与集团事务，并作出建设性贡献，体现我国对多边主义的承诺。</p>"
+                '<p><img src="https://e.com/r1.jpg" alt="特朗普：普京预计不会出席20国集团峰会"></p>'
+                '<p><img src="https://e.com/r2.jpg" alt="习近平将赴美出席20国集团领导人峰会"></p>'
+                '<p><img src="https://e.com/r3.jpg" alt="G20外长会议闭幕 国际安全和俄乌问题分歧严重"></p>')
+        out = clean_article_html("8world", body)
+        self.assertIn("新加坡虽然不是20国集团成员", out)
+        self.assertNotIn("r1.jpg", out)
+        self.assertNotIn("r3.jpg", out)
+
+    def test_8world_trailing_photos_with_sentence_alts_kept(self):
+        body = ("<p>正文段落文字，內容夠長用來測試保留功能是否正常運作，繼續寫多啲。</p>"
+                '<p><img src="https://e.com/p1.jpg" alt="這是一張說明現場情況的照片，拍攝於活動當天。"></p>'
+                '<p><img src="https://e.com/p2.jpg" alt="這是另一張說明現場情況的照片，拍攝於活動當天。"></p>'
+                '<p><img src="https://e.com/p3.jpg" alt="這是第三張說明現場情況的照片，拍攝於活動當天。"></p>')
+        out = clean_article_html("8world", body)
+        self.assertIn("p1.jpg", out)
+        self.assertIn("p3.jpg", out)
+
+    def test_other_slug_not_trimmed(self):
+        out = clean_article_html("demo", self._BODY)
+        self.assertIn("普京预计不会出席", out)
+
+
 class MaxItems50Tests(unittest.TestCase):
     def test_all_configs_default_100(self):
         # 雙版本：生成上限 100（主版寫頭 50 篇 + _100 版寫全 100 篇，見 DualVersionTests）

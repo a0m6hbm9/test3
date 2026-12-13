@@ -522,6 +522,36 @@ def _sanitize_body(body):
     return body
 
 
+def _is_headline_like(text):
+    return 8 <= len(text) <= 45 and text[-1] not in "。！？；"
+
+
+def _trim_trailing_headlines(body):
+    # 由文末逐段數（_BLOCK_RE 已識分段；唔好用 regex $ 錨：lazy 會由第一個 <p> 食到尾）。
+    # 相關 rail 兩種形態都認：純標題文字段、純圖段（alt 即標題）；圖段 alt 係完整句子嗰陣唔剔
+    matches = [m for m in _BLOCK_RE.finditer(body) if m.group(0).startswith("<p")]
+    removed = 0
+    cut = len(body)
+    for m in reversed(matches):
+        if body[m.end():cut].strip():
+            break  # 段落之間夾住非空白內容就唔係連續文末標題群
+        block = m.group(0)
+        text = re.sub(r"\s+", " ", _text_of(block)).strip()
+        if _is_headline_like(text):
+            cut = m.start()
+            removed += 1
+            continue
+        if not text and "<img" in block:
+            _am = re.search(r'alt="([^"]*)"', block)
+            _alt = re.sub(r"\s+", " ", html_mod.unescape(_am.group(1))).strip() if _am else ""
+            if _is_headline_like(_alt):
+                cut = m.start()
+                removed += 1
+                continue
+        break
+    return body[:cut].rstrip(), removed
+
+
 def clean_article_html(slug, html_text, drop_srcs=frozenset(), drop_texts=frozenset()):
     """清理單篇文章 HTML：<p>／<img> 逐塊分類；廣告搬文末；雜訊剔除。"""
     if not html_text:
@@ -642,6 +672,12 @@ def clean_article_html(slug, html_text, drop_srcs=frozenset(), drop_texts=frozen
         body,
         flags=re.S,
     )
+    if slug == "8world":
+        # 文末相關新聞標題群（實證：正文後接 3+ 行純標題短段，係 8world 相關文章 rail 抽落嚟）：
+        # 連續 ≥3 行「短（≤45字）＋無句號收尾」段落喺文末嗰陣成群剔走；得一兩行唔郁
+        _trimmed, _removed = _trim_trailing_headlines(body)
+        if _removed >= 3:
+            body = _trimmed
     if ads:
         divider = "" if AD_DIVIDER in body else AD_DIVIDER + "\n"
         body = body.rstrip() + "\n" + divider + "\n".join(ads) + "\n"
