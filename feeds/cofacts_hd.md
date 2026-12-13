@@ -1,3 +1,31 @@
+### 有錢能使鬼推磨，這個禮拜跟對岸的某雲端大公司的小兄弟吃飯。
+
+*2026-12-13 05:59｜Cofacts 真的假的（社群查核資料）*
+
+有錢能使鬼推磨，這個禮拜跟對岸的某雲端大公司的小兄弟吃飯。
+
+原來Nvidia GB300 一個Rack 出廠價300萬美金、在10月之前 賣到中國黑市價大約1000萬美金，在黃樂事件與BIS 新禁令之後，現在走私報價1600-2000萬美金，轉賣一個機櫃賺超過1000萬美金，而且沒有任何財務風險，都是先收現金，賣一個機櫃，就賺超過3億台幣，100個就300億台幣。這種暴利，只要是常人，都會想，黃樂也一樣。
+
+以前mtk 晶片抄貨價 10K的MT6577 缺貨，從20 美金漲到40美金，代理商轉賣10K 也只能賺20萬美金。 這一個機櫃就是1000萬美金。
+
+如果你能 搞2個rack 賣到中國，你就可以退休躺平了。
+
+其實這表示 中國對 NV Rack 算力的需求 還是非常大 。
+
+> 原文出處：[有錢能使鬼推磨，這個禮拜跟對岸的某雲端大公司的小兄弟吃飯。](https://cofacts.tw/article/211zpepbty0v)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+### https://www.facebook.com/share/r/1GDvhGoLaW/?mibextid=wwXIfr
+
+*2026-12-13 05:55｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/1GDvhGoLaW/?mibextid=wwXIfr
+
+> 原文出處：[https://www.facebook.com/share/r/1GDvhGoLaW/?mibextid=wwXIfr](https://cofacts.tw/article/37njela07675y)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ### https://news.tvbs.com.tw/life/4064261?utm_source=facebook&utm_medium=fbarticleco…
 
 *2026-12-13 05:41｜Cofacts 真的假的（社群查核資料）*
@@ -1005,27 +1033,3 @@ LINE
 聯絡線上客服
 
 > 原文出處：[12:16](https://cofacts.tw/article/CTkLa6IBEY7yIwhpvZjF)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-### 👇🏻請點選以下連結加入捐贈社
-
-*2026-12-12 15:53｜Cofacts 真的假的（社群查核資料）*
-
-👇🏻請點選以下連結加入捐贈社
-
-https://line.me/ti/g2/oxXS7JV5iL62qLcVx5BIcTHbvKQ51rBt-m8d1w?utm_source=invitation&utm_medium=link_copy&utm_campaign=default
-
-⚠️隨意取一個名稱，就可以加入👆🏻
-
-> 原文出處：[👇🏻請點選以下連結加入捐贈社](https://cofacts.tw/article/3a0wn399ylkcx)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-### https://youtube.com/shorts/q8arDiM5X2k?si=2-LzG-uylecsJZP8
-
-*2026-12-12 15:35｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/q8arDiM5X2k?si=2-LzG-uylecsJZP8
-
-> 原文出處：[https://youtube.com/shorts/q8arDiM5X2k?si=2-LzG-uylecsJZP8](https://cofacts.tw/article/7peznuj2jdme)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

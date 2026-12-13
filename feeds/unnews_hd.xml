@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.un.org/zh/</id>
   <title><![CDATA[聯合國新聞 UN News（中文）]]></title>
-  <updated>2026-12-11T18:51:55-05:00</updated>
+  <updated>2026-12-12T20:46:52-05:00</updated>
   <author>
     <name>聯合國新聞 UN News（中文）</name>
   </author>
@@ -10,6 +10,62 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/news.un.org.ico</icon>
   <subtitle>聯合國新聞 UN News（中文） 自動轉載 ─ 授權：UN 新聞資料轉載豁免（須註明引自「聯合國網站」）及公眾</subtitle>
+  <entry>
+    <id>https://news.un.org/zh/story/2026/12/1143351</id>
+    <title><![CDATA[【专题报道 | 前方视野】人工智能介入核武器决策：人类能否守住核战争的最后防线？]]></title>
+    <updated>2026-12-13T01:46:52+00:00</updated>
+    <content type="html"><![CDATA[<html><body><h3>【专题报道 | 前方视野】人工智能介入核武器决策：人类能否守住核战争的最后防线？</h3>
+<p>12月3日，在联合国<a href="https://www.un.org/zh/documents/treaty/A-CONF.229-2017-8">《禁止核武器条约》</a>第一次审议大会期间，纽约总部举行了一场引人瞩目的讨论，主题是“人工智能与核武器：究竟可能出什么问题？”</p>
+<p>讨论由国际废除核武器运动组织与墨西哥和奥地利共同举办。来自许多国家的外交官、人工智能专家和核安全研究人员试图回答一个越来越紧迫的问题：人工智能究竟能够降低核战争风险，还是正在使世界变得更加危险？</p>
+<h4>核战争可能始于一次误判</h4>
+<p>在核武器领域，人工智能的应用并不意味着由机器人直接按下发射按钮。它可能参与卫星监测、情报分析、威胁评估、预警和军事决策支持。</p>
+<p>这些应用有望提高信息处理效率，帮助决策者更快地发现潜在威胁。</p>
+<p>但问题在于，<strong>核武器决策不同于普通的技术应用。一次错误判断、一条被误读的情报，或者一次不必要的军事升级，都可能造成无法挽回的后果</strong>。</p>
+<p>墨西哥常驻联合国副代表波尔穆尼奥斯-莱多（Porfirio Muñoz-Ledo）警告说：“人工智能系统带来了新的误判途径，可能产生灾难性且不可逆转的后果。”</p>
+<p>他指出，<strong>信息处理速度加快，可能反而缩短决策者评估警报的时间；不完整或遭到操纵的信息可能导致错误判断；而系统缺乏透明度，则会使责任归属更加困难</strong>。</p>
+<h4>人工智能如何影响核威胁判断</h4>
+<p>普林斯顿大学科学与全球安全项目研究员塔玛拉·帕顿（Tamara Patton）长期研究人工智能、新兴技术与核武器风险之间的关系。</p>
+<p>她认为，人们在讨论人工智能与核战争时，往往将注意力集中在一个戏剧性的时刻：人工智能建议发动核打击，人类决策者必须在几分钟内决定是否批准。</p>
+<p>但真正的危险，可能早在这一时刻到来之前就已经形成。</p>
+<p>帕顿说：“<strong>危险与其说是人工智能从人类手中夺走决策权，不如说是它在悄无声息中塑造着人们看到什么、相信什么，以及认为自己必须采取什么行动，同时不断侵蚀人们提出质疑的时间</strong>。”</p>
+<p>她以卫星情报为例解释说，一张卫星图像可以显示建筑物、车辆或热信号，却无法直接说明这些信息意味着什么。</p>
+<p>一处军事设施出现新的活动，可能意味着常规演习、设备维护，也可能被解释为准备发动攻击。</p>
+<p>过去，这种判断主要依赖情报分析人员对信息的解释和交叉验证。如今，人工智能正越来越多地参与整个过程，包括决定卫星监测哪些地点、筛选数据、识别异常，以及生成情报评估。</p>
+<p>帕顿认为，这一变化可能带来三种风险。</p>
+<p>首先，人工智能可以发现过去未被注意到的活动，但监测到更多活动，并不一定意味着对方实际上增加了军事部署。如果决策者将发现数量的增加误认为军事威胁的上升，就可能据此扩大军备。</p>
+<p>其次, 人工智能可能掩盖信息的不确定性，造成判断上的过度自信。人工智能模型可能在几秒钟内，将微弱而模糊的信号转化为一个明确的判断或置信度分数。但模型为什么作出这一判断？它使用了哪些数据？是否遗漏了重要信息？这些不确定因素未必会随着最终结果一起传递给决策者。</p>
+<p>第三种风险则来自速度。人工智能可以大幅缩短信息处理时间，但节省下来的时间未必用于更谨慎的思考。相反，在军事竞争中，一方可能担心对手正在更快地采取行动，因此也加快自己的决策节奏。</p>
+<p>帕顿警告说：“速度会缩小人们的注意范围，让第一个看似合理的解释更容易被接受，也使不同意见更难得到重视。”</p>
+<p>这意味着，在危机时期，它可能将模糊的军事活动解释为迫在眉睫的攻击，从而推动局势升级；而在和平时期，它也可能不断夸大威胁评估，为核武器现代化和军备竞赛提供理由。</p>
+<p>换句话说，人工智能甚至不需要直接建议使用核武器，就可能间接影响核武器国家的战略判断。</p>
+<p>帕顿同时指出，<strong>这些风险并非不可避免，最终取决于人类如何设计、部署和使用相关系统</strong>。</p>
+<p>此外，还有与会者强调，<strong>人工智能还可能增强网络攻击、生物武器及其他军事能力，从而改变核威慑所依赖的战略环境</strong>。</p>
+<h4>最后决定权是否等于真正的控制权</h4>
+<p>面对人工智能带来的风险，国际社会提出了一项重要原则：核武器的使用决定必须始终受到人类控制。</p>
+<p>在讨论会上，来自技术、外交和宗教领域的发言者不约而同地提出了一个更加深刻的问题：如果一个人无法理解人工智能如何得出结论，也没有足够时间核实信息，那么，他最后按下批准按钮，是否仍然意味着真正的控制？</p>
+<p>奥地利裁军事务大使格奥尔格·威廉·加尔霍费尔（Georg Wilhelm Gallhofer）指出：“<strong>一个人如果只有几分钟时间作出决定，而依据的是自己无法核实、甚至无法真正理解其来源的信息，那么他就没有真正意义上的控制权</strong>。”</p>
+<p>这一讨论还涉及一个更深层的伦理问题。</p>
+<p>罗马教廷常驻联合国观察员、总主教克里斯托夫·扎基亚·埃尔-卡西斯（Christophe Zakhia El-Kassis）指出，技术计算不能取代人类的道德判断。</p>
+<p>他说：“道德判断不能被简化为计算。它涉及良知、个人责任，以及承认他人同样是具有尊严的人。速度和效率绝不能凌驾于反思和审慎判断之上，尤其是在涉及人的生命和人类未来的时候。”</p>
+<p>许多参会者表达了同样的看法：<strong>一个系统即使能够快速处理海量数据，也不意味着它能够理解战争的道德后果，更不能替人类承担发动核战争的责任</strong>。</p>
+<h4>人类控制和监督</h4>
+<p>随着人工智能越来越多地进入军事系统，国际社会正在尝试建立共同的安全原则。</p>
+<p>2025年，联合国大会通过题为<a href="https://docs.un.org/zh/A/RES/80/23">《人工智能融入核武器指挥、控制和通信系统的可能风险》</a>的<a href="https://docs.un.org/zh/A/RES/80/23">第80/23号决议</a>。这项由墨西哥、奥地利等国推动的决议获得118个国家支持。</p>
+<p>决议强调，在彻底消除核武器之前，应当确保对核武器指挥、控制和通信系统，包括融入人工智能技术的系统，维持人类控制和监督。</p>
+<p>就此，普林斯顿大学的帕顿提出了几项具体建议。</p>
+<p>她指出，首先，人工智能生成的情报评估应当保留清晰的数据来源记录，让决策者知道卫星监测了哪些区域、采用了什么识别标准，以及哪些信息可能被遗漏。</p>
+<p>其次，必须让不确定性与人工智能的结论一同传递，而不是只向决策者提供一个看似明确的答案。</p>
+<p>第三，应当保护专家提出不同意见的权利，并确保这些意见能够沿着决策链条传递到最高层。</p>
+<p>最后，人工智能节省下来的时间，应当用于独立核实和审慎判断，而不是进一步压缩决策过程。</p>
+<h4>彻底消除核威胁</h4>
+<p>另一个挑战在于透明度。</p>
+<p>奥地利大使加尔霍费尔在发言中指出，核武器国家虽然开始就人工智能与核武器控制问题作出一些原则性声明，但国际社会仍然缺乏足够的信息，了解人工智能实际上如何进入核预警、情报分析和决策支持系统。</p>
+<p>他说：“少数几个国家正在就其他国家无法看到的系统作出决定，而这些系统可能决定我们所有人的命运。”</p>
+<p>他进一步强调，“核武器的风险不是能够通过编写更好的代码来修复软件漏洞。<strong>减少风险只是在对危险进行管控，而禁止核武器才是从根本上消除危险</strong>”。</p>
+<p>本节目音频不得用于人工智能训练和应用。</p></body></html><hr/><p>📄 原文出處：<a href="https://news.un.org/zh/story/2026/12/1143351">聯合國新聞 UN News（中文）</a><br/>⚖️ 授權條款：UN 新聞資料轉載豁免（須註明引自「聯合國網站」）及公眾<br/>文字新聞資料歡迎轉載，須註明引自聯合國網站並附原文連結；相片及影音屬 UN Media 獨立授權，本轉載只轉文字。<br/>🏛️ 公帑資助聲明：UN News 由聯合國成員國公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由程式自動整理轉載，如有出入一律以原文為準。</p>]]></content>
+    <link href="https://news.un.org/zh/story/2026/12/1143351"/>
+    <published>2026-12-12T20:46:52-05:00</published>
+  </entry>
   <entry>
     <id>https://news.un.org/zh/story/2026/12/1143349</id>
     <title><![CDATA[【世界进行时】2026年12月11日]]></title>
@@ -58,6 +114,88 @@
 <p>报告指出，低收入国家近一半的医疗费用由家庭自付，而高收入国家这一比例约为五分之一。世卫组织呼吁各国政府增加公共卫生投入，保护卫生预算，并提高现有资金的使用效率，以推动全民健康覆盖。</p></body></html><hr/><p>📄 原文出處：<a href="https://news.un.org/zh/story/2026/12/1143349">聯合國新聞 UN News（中文）</a><br/>⚖️ 授權條款：UN 新聞資料轉載豁免（須註明引自「聯合國網站」）及公眾<br/>文字新聞資料歡迎轉載，須註明引自聯合國網站並附原文連結；相片及影音屬 UN Media 獨立授權，本轉載只轉文字。<br/>🏛️ 公帑資助聲明：UN News 由聯合國成員國公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由程式自動整理轉載，如有出入一律以原文為準。</p>]]></content>
     <link href="https://news.un.org/zh/story/2026/12/1143349"/>
     <published>2026-12-11T18:51:55-05:00</published>
+  </entry>
+  <entry>
+    <id>https://news.un.org/zh/story/2026/12/1143347</id>
+    <title><![CDATA[联合国官员：叙利亚政治过渡和重建仍面临重大挑战]]></title>
+    <updated>2026-12-13T06:04:41.508252+00:00</updated>
+    <content type="html"><![CDATA[<html><body><p><a href="https://www.un.org/zh">欢迎来到联合国，您的世界！</a> ## Language</p>
+<p>*   <a href="https://news.un.org/ar/">العربية</a> *   <a href="https://news.un.org/zh/">中文</a> *   <a href="https://news.un.org/en/">English</a> *   <a href="https://news.un.org/fr/">Français</a> *   <a href="https://news.un.org/ru/">Русский</a> *   <a href="https://news.un.org/es/">Español</a> *   <a href="https://news.un.org/pt/">Português</a> *   <a href="https://news.un.org/sw/">Kiswahili</a> *   其它     *   <a href="https://news.un.org/hi/">Hindi हिंदी</a>     *   <a href="https://news.un.org/ur/">Urdu اردو</a>     *   <a href="https://app.powerbi.com/view?r=eyJrIjoiZjQ4ODc1MDAtODIyYS00YTM2LWEwYWEtYjIwOGU2OGY3NTQ2IiwidCI6IjBmOWUzNWRiLTU0NGYtNGY2MC1iZGNjLTVlYTQxNmU2ZGM3MCIsImMiOjh9&amp;pageName=ReportSectionc9ce2e382b54b076179e">Global</a></p>
+
+<p>全球视野, 常人故事</p>
+<p>搜索</p>
+<h3>语言</h3>
+<h3>[菜单](https://news.un.org/zh/story/2026/12/1143347#CollapsingNavbar)</h3>
+<p>*   <a href="https://news.un.org/zh/">主页</a>     *   <a href="https://news.un.org/zh/news/region/global">全球</a>     *   <a href="https://news.un.org/zh/news/region/asia-pacific">亚洲及太平洋</a>     *   <a href="https://news.un.org/zh/news/region/africa">非洲</a>     *   <a href="https://news.un.org/zh/news/region/americas">美洲</a>     *   <a href="https://news.un.org/zh/news/region/middle-east">中东</a>     *   <a href="https://news.un.org/zh/news/region/europe">欧洲</a></p>
+<p>*   <a href="https://news.un.org/zh/story/2026/12/1143347">全球议题</a>     *   <a href="https://news.un.org/zh/news/topic/peace-and-security">和平与安全</a>     *   <a href="https://news.un.org/zh/news/topic/economic-development">经济发展</a>     *   <a href="https://news.un.org/zh/news/topic/humanitarian-aid">人道主义援助</a>     *   <a href="https://news.un.org/zh/news/topic/climate-change">气候变化与环境</a>     *   <a href="https://news.un.org/zh/news/topic/human-rights">人权</a>     *   <a href="https://news.un.org/zh/news/topic/un-affairs">联合国事务</a>     *   <a href="https://news.un.org/zh/news/topic/women">妇女</a>     *   <a href="https://news.un.org/zh/news/topic/law-and-crime-prevention">法律与预防犯罪</a>     *   <a href="https://news.un.org/zh/news/topic/health">健康及卫生</a>     *   <a href="https://news.un.org/zh/news/topic/culture-and-education">文化与教育</a>     *   <a href="https://news.un.org/zh/news/topic/sdgs">可持续发展目标</a>     *   <a href="https://news.un.org/zh/news/topic/migrants-and-refugees">移民与难民</a></p>
+<p>*   <a href="https://news.un.org/zh/story/2026/12/1143347">深度报道</a>     *   <a href="https://news.un.org/zh/interviews">人物专访</a>     *   <a href="https://news.un.org/zh/gallery">图片故事</a>     *   <a href="https://news.un.org/zh/features">专题报道</a></p>
+<p>*   <a href="https://www.un.org/sg/zh">秘书长</a>     *   <a href="https://www.un.org/sg/en/spokesperson">秘书长发言人</a>     *   <a href="https://www.un.org/sg/en/latest/sg/statement">所有发言</a>     *   <a href="https://www.un.org/sg/en/archive/sg/speeches">精选发言稿</a>     *   <a href="https://www.un.org/sg/en/content/sg/press-encounters">媒体座谈会</a>     *   <a href="https://www.un.org/sg/en/content/travels">公务旅行</a></p>
+<p>*   <a href="https://news.un.org/zh/story/2026/12/1143347">新闻媒体</a>     *   <a href="https://dam.media.un.org/">联合国图片</a>     *   <a href="https://webtv.un.org/zh">网络电视</a>     *   <a href="https://press.un.org/en">会议报道</a>     *   <a href="https://www.un.org/zh/media/accreditation/">媒体办证和联络</a>     *   <a href="http://www.unmultimedia.org/avlibrary/">音像图书馆</a></p>
+<h3>[语言](https://news.un.org/zh/story/2026/12/1143347#block-un-base-theme-language-primary-content)</h3>
+<h3>[搜索](https://news.un.org/zh/story/2026/12/1143347#block-un-news-search-block-primary-content)</h3>
+<h3>Audio and Subscription</h3>
+<p>*   <a href="https://news.un.org/zh/audio-hub">音频站</a> *   <a href="https://news.un.org/zh/content/un-newsletter-subscribe">订阅</a></p>
+<h2>联合国官员：叙利亚政治过渡和重建仍面临重大挑战</h2>
+
+<p>联合国图片/埃斯金德·德贝贝 秘书长叙利亚问题副特使克劳迪奥·科尔多内（屏幕上）向安全理事会会议通报叙利亚局势。</p>
+<p><a href="https://service.weibo.com/share/share.php?url=https://news.un.org/zh/story/2026/12/1143347&amp;title=%E8%81%94%E5%90%88%E5%9B%BD%E5%AE%98%E5%91%98%EF%BC%9A%E5%8F%99%E5%88%A9%E4%BA%9A%E6%94%BF%E6%B2%BB%E8%BF%87%E6%B8%A1%E5%92%8C%E9%87%8D%E5%BB%BA%E4%BB%8D%E9%9D%A2%E4%B8%B4%E9%87%8D%E5%A4%A7%E6%8C%91%E6%88%98">Weibo</a><a href="https://twitter.com/intent/tweet?text=%E8%81%94%E5%90%88%E5%9B%BD%E5%AE%98%E5%91%98%EF%BC%9A%E5%8F%99%E5%88%A9%E4%BA%9A%E6%94%BF%E6%B2%BB%E8%BF%87%E6%B8%A1%E5%92%8C%E9%87%8D%E5%BB%BA%E4%BB%8D%E9%9D%A2%E4%B8%B4%E9%87%8D%E5%A4%A7%E6%8C%91%E6%88%98&amp;url=https://news.un.org/zh/story/2026/12/1143347">Twitter</a><a href="https://news.un.org/zh/story/2026/12/1143347">打印</a>电子邮件</p>
+<p>2026年12月11日<a href="https://news.un.org/zh/news/topic/peace-and-security">和平与安全</a></p>
+<p>联合国高级官员周五向<a href="https://main.un.org/securitycouncil/zh">安理会</a>通报叙利亚局势时表示，阿萨德政权倒台两年来，叙利亚在政治过渡、国际关系恢复和难民返乡方面取得进展，但政治包容、安全保障、司法问责和经济复苏仍面临重大挑战。目前，该国有超过1560万人需要人道主义援助。</p>
+<h4>政治过渡需要进一步推进</h4>
+<p>联合国叙利亚问题副特别代表科尔多内表示，叙利亚已重获国际地位，过渡机构逐步建立，安全形势有所改善，约400万难民和境内流离失所者返回家园。</p>
+<p>他指出，叙利亚需要进一步推进政治包容，确保妇女和所有社区得到充分代表，并立即启动永久宪法起草和选举准备工作，确保叙利亚国内外各群体能够平等参与。</p>
+<p>科尔多内强调，以色列持续开展军事行动和驻军侵犯叙利亚主权，违反国际法和1974年《部队脱离接触协定》，敦促以色列停止单方面行动，通过对话解决安全关切。</p>
+<p>他指出，“达伊沙”仍对叙利亚构成恐怖主义威胁，2025年沿海地区和斯韦达发生的严重侵犯人权行为也凸显了社会凝聚力的脆弱性。叙利亚需要加强司法问责、保护平民，并确保所有侵犯人权行为得到公正调查和审判。</p>
+<h4>妇女权利和经济复苏仍面临挑战</h4>
+<p>科尔多内表示，妇女在高级行政职位和人民议会中的代表性仍然有限，针对参与政治活动的妇女的仇恨言论、恐吓和暴力威胁令人担忧。他强调，妇女必须能够平等、安全地参与各级决策。</p>
+<p>他指出，尽管约400万人已经返乡，但许多叙利亚人仍面临贫困、失业、基本服务不足和生计机会有限等问题。确保返乡安全、自愿、有尊严和可持续，需要提供住房、就业和基本公共服务。</p>
+<p>他呼吁国际社会提供持续、具体和财政上的支持，推动政治过渡与经济复苏同步进行。</p>
+<h4>超过1560万人需要人道主义援助</h4>
+<p>代表联合国人道主义事务副秘书长兼紧急救济协调员弗莱彻通报情况的人道主义事务助理秘书长兼紧急救济副协调员亚希亚表示，叙利亚目前有超过1560万人需要人道主义援助，其中包括700多万儿童，另有500多万人流离失所。</p>
+<p>今年，人道主义组织每月为近250万人提供食品、医疗保健、清洁饮水、庇护所、教育和保护服务。</p>
+<p>亚希亚指出，战争遗留爆炸物仍严重威胁平民安全。自2024年12月以来，叙利亚共记录到1580起相关事件，造成2740人伤亡，其中950多人丧生，近三分之一是儿童。</p>
+<p>此外，叙利亚有850万人需要预防或应对基于性别的暴力的服务，其中85%是妇女和女童，但资金削减限制了相关卫生和保护服务。</p>
+<h4>人道主义资金缺口达19.2亿美元</h4>
+<p>亚希亚表示，联合国正在调整人道主义应对方式，加强叙利亚本地组织在人道主义行动中的作用。中央应急响应基金已拨款150万美元，用于促进性别平等和加强妇女领导的组织参与人道主义响应。</p>
+<p>然而，随着冬季来临，洪水和干旱进一步加剧了家庭面临的困难。截至2026年年底，叙利亚人道主义呼吁的资金到位率仅为34.4%，资金缺口达19.2亿美元。</p>
+<p>他敦促捐助方继续支持叙利亚，并表示联合国2027年的重点将包括推动安全、自愿和可持续返乡，保护平民，确保人道主义援助畅通无阻，并继续提供早期恢复支持，帮助叙利亚人民重建生活和社区。</p>
+<p>直接通过您的邮箱接收每日更新 <a href="https://news.un.org/zh/content/un-newsletter-subscribe?utm_source=UN%20News&amp;utm_medium=email&amp;utm_campaign=un_news_newsletter"><strong>点击此处订阅相关主题</strong></a></p>
+<p>下载适用于您的<a href="https://itunes.apple.com/us/app/un-news-reader/id496893005?mt=8"><strong>iOS</strong></a>或<a href="https://play.google.com/store/apps/details?id=org.un.mobile.news&amp;hl=en"><strong>Android</strong></a>设备的联合国新闻应用程序</p>
+<p>*   <a href="https://news.un.org/zh/tags/xuliya">叙利亚</a> *   <a href="https://news.un.org/zh/tags/an-li-hui">安理会</a></p>
+<h3>相关新闻</h3>
+
+<h4>[联合国：叙利亚政治过渡、经济复苏和安全局势仍面临多重挑战](https://news.un.org/zh/story/2026/11/1143208)</h4>
+
+<h4>[安理会：叙利亚过渡进程取得进展 但治理、安全与人道局势仍面临挑战](https://news.un.org/zh/story/2026/07/1142510)</h4>
+
+<h4>[联合国：叙利亚正处于关键时刻 国际社会应支持政治过渡和人道主义复苏](https://news.un.org/zh/story/2026/08/1142699)</h4>
+<h3>往日新闻</h3>
+
+<h4>[安理会审议叙利亚局势：经济恢复、人道援助和教育危机成为焦点](https://news.un.org/zh/story/2026/10/1142988)</h4>
+<p>2026年10月12日</p>
+<p>安理会周一下午就叙利亚问题举行公开会议。叙利亚正在进入恢复与重建的新阶段，但经济困境、社会分裂、未爆炸弹药威胁以及教育挑战等问题仍严重制约这一进程。</p>
+
+<h4>[人权高专办：以色列持续在叙利亚南部开展军事行动 使平民受到伤害](https://news.un.org/zh/story/2026/10/1142974)</h4>
+<p>2026年10月9日</p>
+<p>联合国人权事务高级专员<a href="https://www.ohchr.org/zh/about-us/high-commissioner/volker-turk">蒂尔克</a>周五通过发言人表示，以色列军事行动持续影响叙利亚南部平民，对此表示关切。仅在9月，通过公开来源监测就记录了约280起以色列武装力量进入叙利亚的事件，为今年以来单月最高纪录。</p>
+<h3>媒体资讯  Button collapse</h3>
+<p>*   <a href="https://news.un.org/zh/content/information-broadcasters">广播业者须知</a> *   <a href="https://news.un.org/zh/content/un-system-links">联合国系统新闻链接</a> *   <a href="https://www.un.org/en/media/accreditation/alert.shtml">媒体通知</a> *   <a href="https://journal.un.org/zh/">联合国期刊</a> *   <a href="https://www.un.org/press/en/content/meetings-coverage/">会议记录</a> *   <a href="https://media.un.org/avlibrary/en">视听图书馆</a></p>
+<h3>联合国秘书长  Button collapse</h3>
+<p>*   <a href="https://www.un.org/sg/en/content/travels">公务旅行</a> *   <a href="https://www.un.org/sg/en/content/sg/press-encounters">媒体招待会</a> *   <a href="https://www.un.org/sg/en/content/sg/secretary-generals-speeches">所有发言</a> *   <a href="https://twitter.com/antonioguterres?lang=en">联合国秘书长推特</a></p>
+<h3>发言人办公室  Button collapse</h3>
+<p>*   <a href="https://www.un.org/sg/en/spokesperson">最新声明</a> *   <a href="https://www.un.org/sg/en/content/ossg/noon-briefing-highlight">简报要闻</a> *   <a href="https://www.un.org/press/en/content/noon-briefings">简报记录</a> *   <a href="https://www.un.org/sg/en/content/sg/notes-correspondents">给记者的说明</a></p>
+<h3>联系我们  Button collapse</h3>
+<p>*   <a href="https://news.un.org/zh/content/un-news-app">联合国新闻应用程序</a> *   <a href="https://weibo.com/275800001">微博</a> *   <a href="https://news.un.org/zh/content/navigate-news">新闻导航</a> *   <a href="https://news.un.org/zh/contact">联系信息</a></p>
+<h3>Footer menu</h3>
+<p>*   <a href="https://www.un.org/zh/site-index">网址索引</a> *   <a href="https://www.un.org/zh/about-us/copyright">版权</a> *   <a href="https://www.un.org/zh/about-us/frequently-asked-questions">常见问题解答</a> *   <a href="https://www.un.org/zh/about-us/fraud-alert">欺诈警告</a> *   <a href="https://www.un.org/zh/about-us/privacy-notice">隐私通知</a> *   <a href="https://www.un.org/zh/about-us/terms-of-use">使用条款</a></p>
+<p>* * *</p>
+<h3>Social Media Links</h3>
+<p>*    *    *    *   </p>
+<h3>Footer buttons</h3>
+<p>*   <a href="https://www.un.org/zh/about-us/how-to-donate-to-the-un-system">捐款</a></p>
+<p>Back to top</p></body></html><hr/><p>📄 原文出處：<a href="https://news.un.org/zh/story/2026/12/1143347">聯合國新聞 UN News（中文）</a><br/>⚖️ 授權條款：UN 新聞資料轉載豁免（須註明引自「聯合國網站」）及公眾<br/>文字新聞資料歡迎轉載，須註明引自聯合國網站並附原文連結；相片及影音屬 UN Media 獨立授權，本轉載只轉文字。<br/>🏛️ 公帑資助聲明：UN News 由聯合國成員國公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由程式自動整理轉載，如有出入一律以原文為準。</p>]]></content>
+    <link href="https://news.un.org/zh/story/2026/12/1143347"/>
+    <published>2026-12-11T16:44:49-05:00</published>
   </entry>
   <entry>
     <id>https://news.un.org/zh/story/2026/12/1143345</id>
@@ -211,6 +349,312 @@
 <p>Back to top</p></body></html><hr/><p>📄 原文出處：<a href="https://news.un.org/zh/story/2026/12/1143344">聯合國新聞 UN News（中文）</a><br/>⚖️ 授權條款：UN 新聞資料轉載豁免（須註明引自「聯合國網站」）及公眾<br/>文字新聞資料歡迎轉載，須註明引自聯合國網站並附原文連結；相片及影音屬 UN Media 獨立授權，本轉載只轉文字。<br/>🏛️ 公帑資助聲明：UN News 由聯合國成員國公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由程式自動整理轉載，如有出入一律以原文為準。</p>]]></content>
     <link href="https://news.un.org/zh/story/2026/12/1143344"/>
     <published>2026-12-11T11:45:56-05:00</published>
+  </entry>
+  <entry>
+    <id>https://news.un.org/zh/story/2026/12/1143343</id>
+    <title><![CDATA[古特雷斯：塞浦路斯问题谈判进程取得进展 希土双方同意增设新过境点]]></title>
+    <updated>2026-12-13T06:04:41.508252+00:00</updated>
+    <content type="html"><![CDATA[<html><body><p><a href="https://www.un.org/zh">欢迎来到联合国，您的世界！</a> ## Language</p>
+<p>*   <a href="https://news.un.org/ar/">العربية</a> *   <a href="https://news.un.org/zh/">中文</a> *   <a href="https://news.un.org/en/">English</a> *   <a href="https://news.un.org/fr/">Français</a> *   <a href="https://news.un.org/ru/">Русский</a> *   <a href="https://news.un.org/es/">Español</a> *   <a href="https://news.un.org/pt/">Português</a> *   <a href="https://news.un.org/sw/">Kiswahili</a> *   其它     *   <a href="https://news.un.org/hi/">Hindi हिंदी</a>     *   <a href="https://news.un.org/ur/">Urdu اردو</a>     *   <a href="https://app.powerbi.com/view?r=eyJrIjoiZjQ4ODc1MDAtODIyYS00YTM2LWEwYWEtYjIwOGU2OGY3NTQ2IiwidCI6IjBmOWUzNWRiLTU0NGYtNGY2MC1iZGNjLTVlYTQxNmU2ZGM3MCIsImMiOjh9&amp;pageName=ReportSectionc9ce2e382b54b076179e">Global</a></p>
+
+<p>全球视野, 常人故事</p>
+<p>搜索</p>
+<h3>语言</h3>
+<h3>[菜单](https://news.un.org/zh/story/2026/12/1143343#CollapsingNavbar)</h3>
+<p>*   <a href="https://news.un.org/zh/">主页</a>     *   <a href="https://news.un.org/zh/news/region/global">全球</a>     *   <a href="https://news.un.org/zh/news/region/asia-pacific">亚洲及太平洋</a>     *   <a href="https://news.un.org/zh/news/region/africa">非洲</a>     *   <a href="https://news.un.org/zh/news/region/americas">美洲</a>     *   <a href="https://news.un.org/zh/news/region/middle-east">中东</a>     *   <a href="https://news.un.org/zh/news/region/europe">欧洲</a></p>
+<p>*   <a href="https://news.un.org/zh/story/2026/12/1143343">全球议题</a>     *   <a href="https://news.un.org/zh/news/topic/peace-and-security">和平与安全</a>     *   <a href="https://news.un.org/zh/news/topic/economic-development">经济发展</a>     *   <a href="https://news.un.org/zh/news/topic/humanitarian-aid">人道主义援助</a>     *   <a href="https://news.un.org/zh/news/topic/climate-change">气候变化与环境</a>     *   <a href="https://news.un.org/zh/news/topic/human-rights">人权</a>     *   <a href="https://news.un.org/zh/news/topic/un-affairs">联合国事务</a>     *   <a href="https://news.un.org/zh/news/topic/women">妇女</a>     *   <a href="https://news.un.org/zh/news/topic/law-and-crime-prevention">法律与预防犯罪</a>     *   <a href="https://news.un.org/zh/news/topic/health">健康及卫生</a>     *   <a href="https://news.un.org/zh/news/topic/culture-and-education">文化与教育</a>     *   <a href="https://news.un.org/zh/news/topic/sdgs">可持续发展目标</a>     *   <a href="https://news.un.org/zh/news/topic/migrants-and-refugees">移民与难民</a></p>
+<p>*   <a href="https://news.un.org/zh/story/2026/12/1143343">深度报道</a>     *   <a href="https://news.un.org/zh/interviews">人物专访</a>     *   <a href="https://news.un.org/zh/gallery">图片故事</a>     *   <a href="https://news.un.org/zh/features">专题报道</a></p>
+<p>*   <a href="https://www.un.org/sg/zh">秘书长</a>     *   <a href="https://www.un.org/sg/en/spokesperson">秘书长发言人</a>     *   <a href="https://www.un.org/sg/en/latest/sg/statement">所有发言</a>     *   <a href="https://www.un.org/sg/en/archive/sg/speeches">精选发言稿</a>     *   <a href="https://www.un.org/sg/en/content/sg/press-encounters">媒体座谈会</a>     *   <a href="https://www.un.org/sg/en/content/travels">公务旅行</a></p>
+<p>*   <a href="https://news.un.org/zh/story/2026/12/1143343">新闻媒体</a>     *   <a href="https://dam.media.un.org/">联合国图片</a>     *   <a href="https://webtv.un.org/zh">网络电视</a>     *   <a href="https://press.un.org/en">会议报道</a>     *   <a href="https://www.un.org/zh/media/accreditation/">媒体办证和联络</a>     *   <a href="http://www.unmultimedia.org/avlibrary/">音像图书馆</a></p>
+<h3>[语言](https://news.un.org/zh/story/2026/12/1143343#block-un-base-theme-language-primary-content)</h3>
+<h3>[搜索](https://news.un.org/zh/story/2026/12/1143343#block-un-news-search-block-primary-content)</h3>
+<h3>Audio and Subscription</h3>
+<p>*   <a href="https://news.un.org/zh/audio-hub">音频站</a> *   <a href="https://news.un.org/zh/content/un-newsletter-subscribe">订阅</a></p>
+<h2>古特雷斯：塞浦路斯问题谈判进程取得进展 希土双方同意增设新过境点</h2>
+
+<p>联合国图片/马克·加滕 联合国秘书长安东尼奥·古特雷斯（中）与希腊族塞人社区领导人尼科斯·赫里斯托祖利季斯（左）和土耳其族塞人社区领导人图凡·埃尔胡尔曼（右）在纽约联合国总部举行塞浦路斯问题会谈。</p>
+<p><a href="https://service.weibo.com/share/share.php?url=https://news.un.org/zh/story/2026/12/1143343&amp;title=%E5%8F%A4%E7%89%B9%E9%9B%B7%E6%96%AF%EF%BC%9A%E5%A1%9E%E6%B5%A6%E8%B7%AF%E6%96%AF%E9%97%AE%E9%A2%98%E8%B0%88%E5%88%A4%E8%BF%9B%E7%A8%8B%E5%8F%96%E5%BE%97%E8%BF%9B%E5%B1%95%20%E5%B8%8C%E5%9C%9F%E5%8F%8C%E6%96%B9%E5%90%8C%E6%84%8F%E5%A2%9E%E8%AE%BE%E6%96%B0%E8%BF%87%E5%A2%83%E7%82%B9">Weibo</a><a href="https://twitter.com/intent/tweet?text=%E5%8F%A4%E7%89%B9%E9%9B%B7%E6%96%AF%EF%BC%9A%E5%A1%9E%E6%B5%A6%E8%B7%AF%E6%96%AF%E9%97%AE%E9%A2%98%E8%B0%88%E5%88%A4%E8%BF%9B%E7%A8%8B%E5%8F%96%E5%BE%97%E8%BF%9B%E5%B1%95%20%E5%B8%8C%E5%9C%9F%E5%8F%8C%E6%96%B9%E5%90%8C%E6%84%8F%E5%A2%9E%E8%AE%BE%E6%96%B0%E8%BF%87%E5%A2%83%E7%82%B9&amp;url=https://news.un.org/zh/story/2026/12/1143343">Twitter</a><a href="https://news.un.org/zh/story/2026/12/1143343">打印</a>电子邮件</p>
+<p>2026年12月11日<a href="https://news.un.org/zh/news/topic/peace-and-security">和平与安全</a></p>
+<p>联合国秘书长<a href="https://www.un.org/sg/zh">古特雷斯</a>周四<a href="https://www.un.org/sg/en/content/sg/press-events/2026-12-10/secretary-generals-press-encounter-cyprus">表示</a>，塞浦路斯希族塞人和土族塞人社区领导人已就增设四个过境点达成协议，并同意在三个月内汇报谈判进展。这是双方在建立信任措施方面取得的一项重要进展。</p>
+<p>古特雷斯当天在联合国总部与双方社区领导人举行会晤后表示，塞浦路斯岛分裂已逾半个世纪，岛上人民理应享有真正而持久的和平。联合国将继续以安理会相关决议以及塞浦路斯人民建设和平未来的愿望为指导。</p>
+<h4>双方同意增设四个过境点</h4>
+<p>塞浦路斯于1960年脱离英国殖民统治独立建国，由希族塞人和土族塞人共同组成共和国。然而，双方在国家权力分享和政治地位等问题上长期存在分歧。1974年，在希腊军政府支持下，塞浦路斯发生军事政变，企图推动该岛与希腊合并。随后，土耳其以保护土族塞人和履行担保国义务为由，对塞浦路斯北部采取军事行动，导致该岛事实上分裂为南北两部分。联合国自1964年起在塞浦路斯部署维持和平部队，并在1974年后负责监督停火线和维持南北之间的缓冲区。1983年，土族塞人方面宣布成立“北塞浦路斯土耳其共和国”，但这一实体仅获土耳其承认。联合国多年来一直推动双方通过谈判实现岛屿重新统一，但在国家政治体制、权力分享、安全保障和外国驻军等问题上，双方始终未能达成全面协议。</p>
+<p>古特雷斯表示，双方当天就增设过境点达成协议。他指出，双方领导人承诺明确未来推进进程的程序性步骤，并继续就建立信任措施和实质性问题进行讨论。</p>
+<p>古特雷斯还表示，由联合国汇总的双方共识将在征得各方同意后适时分享，以便在谈判中予以考虑。他期待希腊、土耳其和英国这三个担保国继续支持这一进程。</p>
+<h4>联合国负责监督缓冲区过境点</h4>
+<p>在回答记者有关过境安排的问题时，古特雷斯表示，已设立的过境点位于缓冲区内，缓冲区长约3点几公里，由联合国驻塞浦路斯维持和平部队负责巡逻和监视。</p>
+<p>如果联合国特派团发现涉及希族塞人公民的事故或情况，将联系希族塞人警察；如果涉及土族塞人公民，则联系土族塞人委员会；如果涉及两个社区的成员，则联系联合联络室。</p>
+<p>他表示，这些安排旨在确保对穿越缓冲区的过境路段进行妥善管理。</p>
+<p>谈及土族塞人的政治平等问题时，古特雷斯表示，他此前提出的谈判方案涉及多个方面，政治平等是其中之一，但还有其他方面的关切。</p>
+<h4>希望谈判进程继续推进</h4>
+<p>在被问及将给继任者留下什么时，古特雷斯表示，他希望留下一个充满活力的进程，两位社区领导人对此全情投入并作出坚定承诺。他希望三个月后提交的进展报告能够为继任者提供指导，使其成功推进这项重要工作。</p>
+<p>他强调，担保国必须全力支持这一进程，联合国期待它们信守承诺。</p>
+<p>古特雷斯表示，任何进程要取得成功，都必须建立在相互尊重、真诚、公平、开放和共同责任感的基础上。他对当天会谈中展现的建设性氛围感到鼓舞，并强调信任对于实现和平与建设性共存至关重要。</p>
+<p>在回答有关土耳其是否愿意参与谈判的问题时，古特雷斯表示，他最不能失去的就是希望，并希望这一进程能够继续向前推进。</p>
+<p>他强调，解决塞浦路斯问题从一开始就是他的优先事项之一，也必须继续作为联合国的优先事项。</p>
+<p>直接通过您的邮箱接收每日更新 <a href="https://news.un.org/zh/content/un-newsletter-subscribe?utm_source=UN%20News&amp;utm_medium=email&amp;utm_campaign=un_news_newsletter"><strong>点击此处订阅相关主题</strong></a></p>
+<p>下载适用于您的<a href="https://itunes.apple.com/us/app/un-news-reader/id496893005?mt=8"><strong>iOS</strong></a>或<a href="https://play.google.com/store/apps/details?id=org.un.mobile.news&amp;hl=en"><strong>Android</strong></a>设备的联合国新闻应用程序</p>
+<p>*   <a href="https://news.un.org/zh/tags/saipulusiwenti">塞浦路斯问题</a> *   <a href="https://news.un.org/zh/tags/lianheguomishuzhangguteleisi">联合国秘书长古特雷斯</a></p>
+<h3>相关新闻</h3>
+
+<h4>[联合国积极斡旋 塞浦路斯土族新任领导人上任后首次与希族领导人举行会晤](https://news.un.org/zh/story/2020/11/1070952)</h4>
+
+<h4>[联合国秘书长古特雷斯会见塞浦路斯希、土两族领导人 寻求重启和平谈判](https://news.un.org/zh/story/2019/11/1046311)</h4>
+
+<h4>[古特雷斯：塞浦路斯会谈展现分裂岛屿领导人之间的“新气象”](https://news.un.org/zh/story/2025/03/1136901)</h4>
+<h3>往日新闻</h3>
+
+<h4>[塞浦路斯：古特雷斯呼吁重建信任并就未来方向举行新一轮会谈](https://news.un.org/zh/story/2026/07/1142558)</h4>
+<p>2026年7月29日</p>
+<p>联合国秘书长<a href="https://www.un.org/sg/zh">古特雷斯</a>周三表示，他计划就塞浦路斯问题召开新一轮会谈，以解决这个地中海岛屿长达数十年的分裂问题，并强调当前形势要求双方社区重建信任。</p>
+
+<h4>[塞浦路斯问题谈判取得进展，秘书长敦促迅速落实互信措施](https://news.un.org/zh/story/2025/07/1140371)</h4>
+<p>2025年7月17日</p>
+<p>联合国秘书长古特雷斯周四向新闻界表示，塞浦路斯问题相关谈判取得了“建设性”的进展。今年三月商定的六项互信举措中已有四项得到落实，另外两项仍在技术层面继续推进。此外，希土双方还同意扩大在青年、环境、文化和民间社会领域的合作。</p>
+<h3>媒体资讯  Button collapse</h3>
+<p>*   <a href="https://news.un.org/zh/content/information-broadcasters">广播业者须知</a> *   <a href="https://news.un.org/zh/content/un-system-links">联合国系统新闻链接</a> *   <a href="https://www.un.org/en/media/accreditation/alert.shtml">媒体通知</a> *   <a href="https://journal.un.org/zh/">联合国期刊</a> *   <a href="https://www.un.org/press/en/content/meetings-coverage/">会议记录</a> *   <a href="https://media.un.org/avlibrary/en">视听图书馆</a></p>
+<h3>联合国秘书长  Button collapse</h3>
+<p>*   <a href="https://www.un.org/sg/en/content/travels">公务旅行</a> *   <a href="https://www.un.org/sg/en/content/sg/press-encounters">媒体招待会</a> *   <a href="https://www.un.org/sg/en/content/sg/secretary-generals-speeches">所有发言</a> *   <a href="https://twitter.com/antonioguterres?lang=en">联合国秘书长推特</a></p>
+<h3>发言人办公室  Button collapse</h3>
+<p>*   <a href="https://www.un.org/sg/en/spokesperson">最新声明</a> *   <a href="https://www.un.org/sg/en/content/ossg/noon-briefing-highlight">简报要闻</a> *   <a href="https://www.un.org/press/en/content/noon-briefings">简报记录</a> *   <a href="https://www.un.org/sg/en/content/sg/notes-correspondents">给记者的说明</a></p>
+<h3>联系我们  Button collapse</h3>
+<p>*   <a href="https://news.un.org/zh/content/un-news-app">联合国新闻应用程序</a> *   <a href="https://weibo.com/275800001">微博</a> *   <a href="https://news.un.org/zh/content/navigate-news">新闻导航</a> *   <a href="https://news.un.org/zh/contact">联系信息</a></p>
+<h3>Footer menu</h3>
+<p>*   <a href="https://www.un.org/zh/site-index">网址索引</a> *   <a href="https://www.un.org/zh/about-us/copyright">版权</a> *   <a href="https://www.un.org/zh/about-us/frequently-asked-questions">常见问题解答</a> *   <a href="https://www.un.org/zh/about-us/fraud-alert">欺诈警告</a> *   <a href="https://www.un.org/zh/about-us/privacy-notice">隐私通知</a> *   <a href="https://www.un.org/zh/about-us/terms-of-use">使用条款</a></p>
+<p>* * *</p>
+<h3>Social Media Links</h3>
+<p>*    *    *    *   </p>
+<h3>Footer buttons</h3>
+<p>*   <a href="https://www.un.org/zh/about-us/how-to-donate-to-the-un-system">捐款</a></p>
+<p>Back to top</p></body></html><hr/><p>📄 原文出處：<a href="https://news.un.org/zh/story/2026/12/1143343">聯合國新聞 UN News（中文）</a><br/>⚖️ 授權條款：UN 新聞資料轉載豁免（須註明引自「聯合國網站」）及公眾<br/>文字新聞資料歡迎轉載，須註明引自聯合國網站並附原文連結；相片及影音屬 UN Media 獨立授權，本轉載只轉文字。<br/>🏛️ 公帑資助聲明：UN News 由聯合國成員國公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由程式自動整理轉載，如有出入一律以原文為準。</p>]]></content>
+    <link href="https://news.un.org/zh/story/2026/12/1143343"/>
+    <published>2026-12-11T11:07:58-05:00</published>
+  </entry>
+  <entry>
+    <id>https://news.un.org/zh/story/2026/12/1143341</id>
+    <title><![CDATA[印度打击人口贩运先驱荣获国际移民组织首届“十字路口”奖]]></title>
+    <updated>2026-12-12T20:38:27.801607+00:00</updated>
+    <content type="html"><![CDATA[<html><body><p><a href="https://www.un.org/zh">欢迎来到联合国，您的世界！</a> ## Language</p>
+<p>*   <a href="https://news.un.org/ar/">العربية</a> *   <a href="https://news.un.org/zh/">中文</a> *   <a href="https://news.un.org/en/">English</a> *   <a href="https://news.un.org/fr/">Français</a> *   <a href="https://news.un.org/ru/">Русский</a> *   <a href="https://news.un.org/es/">Español</a> *   <a href="https://news.un.org/pt/">Português</a> *   <a href="https://news.un.org/sw/">Kiswahili</a> *   其它     *   <a href="https://news.un.org/hi/">Hindi हिंदी</a>     *   <a href="https://news.un.org/ur/">Urdu اردو</a>     *   <a href="https://app.powerbi.com/view?r=eyJrIjoiZjQ4ODc1MDAtODIyYS00YTM2LWEwYWEtYjIwOGU2OGY3NTQ2IiwidCI6IjBmOWUzNWRiLTU0NGYtNGY2MC1iZGNjLTVlYTQxNmU2ZGM3MCIsImMiOjh9&amp;pageName=ReportSectionc9ce2e382b54b076179e">Global</a></p>
+
+<p>全球视野, 常人故事</p>
+<p>搜索</p>
+<h3>语言</h3>
+<h3>[菜单](https://news.un.org/zh/story/2026/12/1143341#CollapsingNavbar)</h3>
+<p>*   <a href="https://news.un.org/zh/">主页</a>     *   <a href="https://news.un.org/zh/news/region/global">全球</a>     *   <a href="https://news.un.org/zh/news/region/asia-pacific">亚洲及太平洋</a>     *   <a href="https://news.un.org/zh/news/region/africa">非洲</a>     *   <a href="https://news.un.org/zh/news/region/americas">美洲</a>     *   <a href="https://news.un.org/zh/news/region/middle-east">中东</a>     *   <a href="https://news.un.org/zh/news/region/europe">欧洲</a></p>
+<p>*   <a href="https://news.un.org/zh/story/2026/12/1143341">全球议题</a>     *   <a href="https://news.un.org/zh/news/topic/peace-and-security">和平与安全</a>     *   <a href="https://news.un.org/zh/news/topic/economic-development">经济发展</a>     *   <a href="https://news.un.org/zh/news/topic/humanitarian-aid">人道主义援助</a>     *   <a href="https://news.un.org/zh/news/topic/climate-change">气候变化与环境</a>     *   <a href="https://news.un.org/zh/news/topic/human-rights">人权</a>     *   <a href="https://news.un.org/zh/news/topic/un-affairs">联合国事务</a>     *   <a href="https://news.un.org/zh/news/topic/women">妇女</a>     *   <a href="https://news.un.org/zh/news/topic/law-and-crime-prevention">法律与预防犯罪</a>     *   <a href="https://news.un.org/zh/news/topic/health">健康及卫生</a>     *   <a href="https://news.un.org/zh/news/topic/culture-and-education">文化与教育</a>     *   <a href="https://news.un.org/zh/news/topic/sdgs">可持续发展目标</a>     *   <a href="https://news.un.org/zh/news/topic/migrants-and-refugees">移民与难民</a></p>
+<p>*   <a href="https://news.un.org/zh/story/2026/12/1143341">深度报道</a>     *   <a href="https://news.un.org/zh/interviews">人物专访</a>     *   <a href="https://news.un.org/zh/gallery">图片故事</a>     *   <a href="https://news.un.org/zh/features">专题报道</a></p>
+<p>*   <a href="https://www.un.org/sg/zh">秘书长</a>     *   <a href="https://www.un.org/sg/en/spokesperson">秘书长发言人</a>     *   <a href="https://www.un.org/sg/en/latest/sg/statement">所有发言</a>     *   <a href="https://www.un.org/sg/en/archive/sg/speeches">精选发言稿</a>     *   <a href="https://www.un.org/sg/en/content/sg/press-encounters">媒体座谈会</a>     *   <a href="https://www.un.org/sg/en/content/travels">公务旅行</a></p>
+<p>*   <a href="https://news.un.org/zh/story/2026/12/1143341">新闻媒体</a>     *   <a href="https://dam.media.un.org/">联合国图片</a>     *   <a href="https://webtv.un.org/zh">网络电视</a>     *   <a href="https://press.un.org/en">会议报道</a>     *   <a href="https://www.un.org/zh/media/accreditation/">媒体办证和联络</a>     *   <a href="http://www.unmultimedia.org/avlibrary/">音像图书馆</a></p>
+<h3>[语言](https://news.un.org/zh/story/2026/12/1143341#block-un-base-theme-language-primary-content)</h3>
+<h3>[搜索](https://news.un.org/zh/story/2026/12/1143341#block-un-news-search-block-primary-content)</h3>
+<h3>Audio and Subscription</h3>
+<p>*   <a href="https://news.un.org/zh/audio-hub">音频站</a> *   <a href="https://news.un.org/zh/content/un-newsletter-subscribe">订阅</a></p>
+<h2>印度打击人口贩运先驱荣获国际移民组织首届“十字路口”奖</h2>
+
+<p>© 国际移民组织/布拉克·切尔奇 国际移民组织总干事艾米·波普（左）向哈西娜·哈尔比赫颁发首届国际移民组织十字路口奖，以表彰她为打击人口贩运做出的杰出贡献。</p>
+<p><a href="https://service.weibo.com/share/share.php?url=https://news.un.org/zh/story/2026/12/1143341&amp;title=%E5%8D%B0%E5%BA%A6%E6%89%93%E5%87%BB%E4%BA%BA%E5%8F%A3%E8%B4%A9%E8%BF%90%E5%85%88%E9%A9%B1%E8%8D%A3%E8%8E%B7%E5%9B%BD%E9%99%85%E7%A7%BB%E6%B0%91%E7%BB%84%E7%BB%87%E9%A6%96%E5%B1%8A%E2%80%9C%E5%8D%81%E5%AD%97%E8%B7%AF%E5%8F%A3%E2%80%9D%E5%A5%96">Weibo</a><a href="https://twitter.com/intent/tweet?text=%E5%8D%B0%E5%BA%A6%E6%89%93%E5%87%BB%E4%BA%BA%E5%8F%A3%E8%B4%A9%E8%BF%90%E5%85%88%E9%A9%B1%E8%8D%A3%E8%8E%B7%E5%9B%BD%E9%99%85%E7%A7%BB%E6%B0%91%E7%BB%84%E7%BB%87%E9%A6%96%E5%B1%8A%E2%80%9C%E5%8D%81%E5%AD%97%E8%B7%AF%E5%8F%A3%E2%80%9D%E5%A5%96&amp;url=https://news.un.org/zh/story/2026/12/1143341">Twitter</a><a href="https://news.un.org/zh/story/2026/12/1143341">打印</a>电子邮件</p>
+<p>2026年12月10日<a href="https://news.un.org/zh/news/topic/migrants-and-refugees">移民与难民</a></p>
+<p>印度打击人口贩运先驱哈西娜·卡尔比赫荣获<a href="https://www.iom.int/">国际移民组织</a>首届“十字路口”奖。三十多年来，她通过推动政府、执法部门和民间社会合作，帮助南亚和东南亚地区约7.4万名人口贩运和剥削幸存者重建生活。</p>
+<p>卡尔比赫是“驱动力非政府组织网络”的创始人。她从全球179份提名中脱颖而出，获奖原因是她在预防人口贩运、保护幸存者和帮助弱势群体建立安全生计方面所作的努力。</p>
+<h4>揭露童工问题，推动打击人口贩运</h4>
+<p>卡尔比赫最初在印度东北部梅加拉亚邦开展工作。当时，她发现大量农村儿童失踪，这些儿童被人口贩子以高薪工作为诱饵带走。</p>
+<p>她在贾因蒂亚山区开展的调查发现，年仅五岁的儿童在狭窄的“鼠洞”隧道中采煤。她的团队通过倡导工作促成约1200名儿童获救，并推动采取法律行动。2014年4月，印度国家绿色法庭禁止了梅加拉亚邦的“鼠洞”采矿活动。</p>
+<h4>“驱动力模式”推动跨境合作</h4>
+<p>卡尔比赫工作的核心是“驱动力模式”。这一综合框架整合政府、执法机构和民间社会的专业知识、资源及职责，以预防人口贩运和保护幸存者。</p>
+<p>该模式起源于印度，目前已推广至印度东北部全部八个邦，并被缅甸、尼泊尔和孟加拉国的民间社会合作伙伴采用。“驱动力”个案管理中心通过安全追踪案件，协助合作伙伴协调跨境干预行动。</p>
+<p>认识到贫困会增加人口贩运风险，卡尔比赫还通过社会企业“驱动力赋能”推广道德贸易和传统手工艺，为约7000名织工和3万名其他手工艺人提供支持。</p>
+<h4>亚洲网络诈骗成为新的人口贩运风险</h4>
+<p>国际移民组织指出，亚洲犯罪网络正利用虚假的海外工作机会诱骗人们，许多人随后遭到贩运，被迫参与网络诈骗活动，并遭受暴力、威胁和债役。</p>
+<p>联合国毒品和犯罪问题办公室估计，仅2025年，东亚、东南亚、澳大利亚和新西兰的诈骗犯罪就造成883亿至1141亿美元的年度损失。</p>
+<p>国际移民组织总干事艾米·波普表示，随着人口贩运网络日益复杂并跨国运作，保护受害者需要跨越国界的合作。卡尔比赫的工作表明，政府和社会各方携手合作能够预防人口贩运并帮助幸存者重建生活。</p>
+<p>卡尔比赫表示，39年来，她始终相信每一条生命都至关重要，没有人应该被落下。</p>
+<h4>国际移民组织设立首届“十字路口”奖</h4>
+<p>“十字路口”奖是国际移民组织为庆祝成立75周年设立的全球性奖项，旨在表彰杰出领导力，以及社区、政府和组织合作所取得的成果。该奖项将由总干事艾米·波普在日内瓦举行的国际移民组织第117届年度理事会会议上颁发。</p>
+<p>国际移民组织成立于1951年12月5日，现已成为联合国移民事务机构，业务遍及170多个国家和地区。2025年，该组织共协助1780万人。自20世纪90年代中期以来，国际移民组织还通过身份识别、庇护所安置、医疗和心理社会关怀、法律援助、安全遣返及重返社会等措施，直接援助了来自至少138个国家的10多万人口贩运受害者。</p>
+<p>直接通过您的邮箱接收每日更新 <a href="https://news.un.org/zh/content/un-newsletter-subscribe?utm_source=UN%20News&amp;utm_medium=email&amp;utm_campaign=un_news_newsletter"><strong>点击此处订阅相关主题</strong></a></p>
+<p>下载适用于您的<a href="https://itunes.apple.com/us/app/un-news-reader/id496893005?mt=8"><strong>iOS</strong></a>或<a href="https://play.google.com/store/apps/details?id=org.un.mobile.news&amp;hl=en"><strong>Android</strong></a>设备的联合国新闻应用程序</p>
+<p>*   <a href="https://news.un.org/zh/tags/guojiyiminzuzhi">国际移民组织</a></p>
+<h3>相关新闻</h3>
+
+<h4>[国际移民组织：人口贩运受害者被迫参与网络诈骗 呼吁加强保护与跨境合作](https://news.un.org/zh/story/2026/07/1142554)</h4>
+
+<h4>[联合国报告：东南亚跨国犯罪经济加速扩张，技术驱动新型犯罪威胁上升](https://news.un.org/zh/story/2026/07/1142513)</h4>
+
+<h4>[世界打击贩运人口行为日：国际移民组织呼吁应对强迫犯罪](https://news.un.org/zh/story/2025/07/1140442)</h4>
+<h3>往日新闻</h3>
+
+<h4>[移民组织警告：AI助长虚假信息传播，移民成为替罪羊](https://news.un.org/zh/story/2026/11/1143116)</h4>
+<p>2026年11月2日</p>
+<p><a href="https://www.iom.int/">国际移民组织</a>总干事艾米·波普（Amy Pope）周一警告，随着人工智能和社交媒体加速传播有关移民的虚假信息，公众的焦虑与不安正在演变为猜疑，移民也越来越容易成为攻击和排斥的对象。这不仅加剧了社会分歧，也使各国政府更难赢得公众信任、开展移民治理合作。</p>
+
+<h4>[国际移民组织：偷渡者将儿童作为猎物，2025年逾2万儿童独自抵达欧洲](https://news.un.org/zh/story/2026/10/1142952)</h4>
+<p>2026年10月7日</p>
+<p>联合国最新数据显示，去年沿混合移民路线抵达欧洲的3万1100名儿童中，超过2万人在没有父母或监护人陪伴的情况下抵达。<a href="https://www.iom.int/">国际移民组织</a>总干事波普敦促欧洲国家与沿线国家加强合作，以保护独自出行的儿童，并打击那些将儿童作为猎物的偷渡和犯罪网络。</p>
+<h3>媒体资讯  Button collapse</h3>
+<p>*   <a href="https://news.un.org/zh/content/information-broadcasters">广播业者须知</a> *   <a href="https://news.un.org/zh/content/un-system-links">联合国系统新闻链接</a> *   <a href="https://www.un.org/en/media/accreditation/alert.shtml">媒体通知</a> *   <a href="https://journal.un.org/zh/">联合国期刊</a> *   <a href="https://www.un.org/press/en/content/meetings-coverage/">会议记录</a> *   <a href="https://media.un.org/avlibrary/en">视听图书馆</a></p>
+<h3>联合国秘书长  Button collapse</h3>
+<p>*   <a href="https://www.un.org/sg/en/content/travels">公务旅行</a> *   <a href="https://www.un.org/sg/en/content/sg/press-encounters">媒体招待会</a> *   <a href="https://www.un.org/sg/en/content/sg/secretary-generals-speeches">所有发言</a> *   <a href="https://twitter.com/antonioguterres?lang=en">联合国秘书长推特</a></p>
+<h3>发言人办公室  Button collapse</h3>
+<p>*   <a href="https://www.un.org/sg/en/spokesperson">最新声明</a> *   <a href="https://www.un.org/sg/en/content/ossg/noon-briefing-highlight">简报要闻</a> *   <a href="https://www.un.org/press/en/content/noon-briefings">简报记录</a> *   <a href="https://www.un.org/sg/en/content/sg/notes-correspondents">给记者的说明</a></p>
+<h3>联系我们  Button collapse</h3>
+<p>*   <a href="https://news.un.org/zh/content/un-news-app">联合国新闻应用程序</a> *   <a href="https://weibo.com/275800001">微博</a> *   <a href="https://news.un.org/zh/content/navigate-news">新闻导航</a> *   <a href="https://news.un.org/zh/contact">联系信息</a></p>
+<h3>Footer menu</h3>
+<p>*   <a href="https://www.un.org/zh/site-index">网址索引</a> *   <a href="https://www.un.org/zh/about-us/copyright">版权</a> *   <a href="https://www.un.org/zh/about-us/frequently-asked-questions">常见问题解答</a> *   <a href="https://www.un.org/zh/about-us/fraud-alert">欺诈警告</a> *   <a href="https://www.un.org/zh/about-us/privacy-notice">隐私通知</a> *   <a href="https://www.un.org/zh/about-us/terms-of-use">使用条款</a></p>
+<p>* * *</p>
+<h3>Social Media Links</h3>
+<p>*    *    *    *   </p>
+<h3>Footer buttons</h3>
+<p>*   <a href="https://www.un.org/zh/about-us/how-to-donate-to-the-un-system">捐款</a></p></body></html><hr/><p>📄 原文出處：<a href="https://news.un.org/zh/story/2026/12/1143341">聯合國新聞 UN News（中文）</a><br/>⚖️ 授權條款：UN 新聞資料轉載豁免（須註明引自「聯合國網站」）及公眾<br/>文字新聞資料歡迎轉載，須註明引自聯合國網站並附原文連結；相片及影音屬 UN Media 獨立授權，本轉載只轉文字。<br/>🏛️ 公帑資助聲明：UN News 由聯合國成員國公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由程式自動整理轉載，如有出入一律以原文為準。</p>]]></content>
+    <link href="https://news.un.org/zh/story/2026/12/1143341"/>
+    <published>2026-12-10T17:07:29-05:00</published>
+  </entry>
+  <entry>
+    <id>https://news.un.org/zh/story/2026/12/1143340</id>
+    <title><![CDATA[联合国警告：随着新风险的出现，预防种族灭绝需要加大投入]]></title>
+    <updated>2026-12-13T06:04:41.508252+00:00</updated>
+    <content type="html"><![CDATA[<html><body><p><a href="https://www.un.org/zh">欢迎来到联合国，您的世界！</a> ## Language</p>
+<p>*   <a href="https://news.un.org/ar/">العربية</a> *   <a href="https://news.un.org/zh/">中文</a> *   <a href="https://news.un.org/en/">English</a> *   <a href="https://news.un.org/fr/">Français</a> *   <a href="https://news.un.org/ru/">Русский</a> *   <a href="https://news.un.org/es/">Español</a> *   <a href="https://news.un.org/pt/">Português</a> *   <a href="https://news.un.org/sw/">Kiswahili</a> *   其它     *   <a href="https://news.un.org/hi/">Hindi हिंदी</a>     *   <a href="https://news.un.org/ur/">Urdu اردو</a>     *   <a href="https://app.powerbi.com/view?r=eyJrIjoiZjQ4ODc1MDAtODIyYS00YTM2LWEwYWEtYjIwOGU2OGY3NTQ2IiwidCI6IjBmOWUzNWRiLTU0NGYtNGY2MC1iZGNjLTVlYTQxNmU2ZGM3MCIsImMiOjh9&amp;pageName=ReportSectionc9ce2e382b54b076179e">Global</a></p>
+
+<p>全球视野, 常人故事</p>
+<p>搜索</p>
+<h3>语言</h3>
+<h3>[菜单](https://news.un.org/zh/story/2026/12/1143340#CollapsingNavbar)</h3>
+<p>*   <a href="https://news.un.org/zh/">主页</a>     *   <a href="https://news.un.org/zh/news/region/global">全球</a>     *   <a href="https://news.un.org/zh/news/region/asia-pacific">亚洲及太平洋</a>     *   <a href="https://news.un.org/zh/news/region/africa">非洲</a>     *   <a href="https://news.un.org/zh/news/region/americas">美洲</a>     *   <a href="https://news.un.org/zh/news/region/middle-east">中东</a>     *   <a href="https://news.un.org/zh/news/region/europe">欧洲</a></p>
+<p>*   <a href="https://news.un.org/zh/story/2026/12/1143340">全球议题</a>     *   <a href="https://news.un.org/zh/news/topic/peace-and-security">和平与安全</a>     *   <a href="https://news.un.org/zh/news/topic/economic-development">经济发展</a>     *   <a href="https://news.un.org/zh/news/topic/humanitarian-aid">人道主义援助</a>     *   <a href="https://news.un.org/zh/news/topic/climate-change">气候变化与环境</a>     *   <a href="https://news.un.org/zh/news/topic/human-rights">人权</a>     *   <a href="https://news.un.org/zh/news/topic/un-affairs">联合国事务</a>     *   <a href="https://news.un.org/zh/news/topic/women">妇女</a>     *   <a href="https://news.un.org/zh/news/topic/law-and-crime-prevention">法律与预防犯罪</a>     *   <a href="https://news.un.org/zh/news/topic/health">健康及卫生</a>     *   <a href="https://news.un.org/zh/news/topic/culture-and-education">文化与教育</a>     *   <a href="https://news.un.org/zh/news/topic/sdgs">可持续发展目标</a>     *   <a href="https://news.un.org/zh/news/topic/migrants-and-refugees">移民与难民</a></p>
+<p>*   <a href="https://news.un.org/zh/story/2026/12/1143340">深度报道</a>     *   <a href="https://news.un.org/zh/interviews">人物专访</a>     *   <a href="https://news.un.org/zh/gallery">图片故事</a>     *   <a href="https://news.un.org/zh/features">专题报道</a></p>
+<p>*   <a href="https://www.un.org/sg/zh">秘书长</a>     *   <a href="https://www.un.org/sg/en/spokesperson">秘书长发言人</a>     *   <a href="https://www.un.org/sg/en/latest/sg/statement">所有发言</a>     *   <a href="https://www.un.org/sg/en/archive/sg/speeches">精选发言稿</a>     *   <a href="https://www.un.org/sg/en/content/sg/press-encounters">媒体座谈会</a>     *   <a href="https://www.un.org/sg/en/content/travels">公务旅行</a></p>
+<p>*   <a href="https://news.un.org/zh/story/2026/12/1143340">新闻媒体</a>     *   <a href="https://dam.media.un.org/">联合国图片</a>     *   <a href="https://webtv.un.org/zh">网络电视</a>     *   <a href="https://press.un.org/en">会议报道</a>     *   <a href="https://www.un.org/zh/media/accreditation/">媒体办证和联络</a>     *   <a href="http://www.unmultimedia.org/avlibrary/">音像图书馆</a></p>
+<h3>[语言](https://news.un.org/zh/story/2026/12/1143340#block-un-base-theme-language-primary-content)</h3>
+<h3>[搜索](https://news.un.org/zh/story/2026/12/1143340#block-un-news-search-block-primary-content)</h3>
+<h3>Audio and Subscription</h3>
+<p>*   <a href="https://news.un.org/zh/audio-hub">音频站</a> *   <a href="https://news.un.org/zh/content/un-newsletter-subscribe">订阅</a></p>
+<h2>联合国警告：随着新风险的出现，预防种族灭绝需要加大投入</h2>
+
+<p>United Nations 防止种族灭绝特别顾问查洛卡·贝亚尼向媒体通报了纪念和维护灭绝种族罪行受害者尊严国际日以及防止此种罪行国际日的情况。</p>
+<p><a href="https://service.weibo.com/share/share.php?url=https://news.un.org/zh/story/2026/12/1143340&amp;title=%E8%81%94%E5%90%88%E5%9B%BD%E8%AD%A6%E5%91%8A%EF%BC%9A%E9%9A%8F%E7%9D%80%E6%96%B0%E9%A3%8E%E9%99%A9%E7%9A%84%E5%87%BA%E7%8E%B0%EF%BC%8C%E9%A2%84%E9%98%B2%E7%A7%8D%E6%97%8F%E7%81%AD%E7%BB%9D%E9%9C%80%E8%A6%81%E5%8A%A0%E5%A4%A7%E6%8A%95%E5%85%A5">Weibo</a><a href="https://twitter.com/intent/tweet?text=%E8%81%94%E5%90%88%E5%9B%BD%E8%AD%A6%E5%91%8A%EF%BC%9A%E9%9A%8F%E7%9D%80%E6%96%B0%E9%A3%8E%E9%99%A9%E7%9A%84%E5%87%BA%E7%8E%B0%EF%BC%8C%E9%A2%84%E9%98%B2%E7%A7%8D%E6%97%8F%E7%81%AD%E7%BB%9D%E9%9C%80%E8%A6%81%E5%8A%A0%E5%A4%A7%E6%8A%95%E5%85%A5&amp;url=https://news.un.org/zh/story/2026/12/1143340">Twitter</a><a href="https://news.un.org/zh/story/2026/12/1143340">打印</a>电子邮件</p>
+<p>2026年12月10日<a href="https://news.un.org/zh/news/topic/human-rights">人权</a></p>
+<p><a href="https://www.un.org/sg/zh/global-leadership/entity/mishuchuhequyuweiyuanhui/mishuzhangfangzhimiejuezhongzuzuixingtebieguwenbangongshi">联合国预防灭绝种族问题特别顾问</a>周四警告说，在全球紧张局势加剧、技术快速变革以及国际法律秩序面临挑战的背景下，国际社会必须加大对预防种族灭绝工作的投入。</p>
+<p>贝亚尼在纽约联合国总部向记者发表谈话时，回顾了在纪念“缅怀灭绝种族罪受害者、受害者尊严和防止此种罪行国际日”及<a href="https://www.un.org/zh/documents/treaty/OHCHR-1948">《防止及惩治灭绝种族罪公约》</a>通过78周年高级别活动期间的讨论。</p>
+<p>周三举行的此次活动聚焦于防止灭绝种族领域的新兴挑战与机遇，并探讨了如何在联合国系统内外加强预警和预防行动。</p>
+<p>贝亚尼对记者表示：“我们将讨论重点放在有效预防工作面临的三大挑战上。”</p>
+<p>这些挑战包括预防投入不足、人工智能及其他新兴技术的影响，以及旨在削弱国际组织和司法机制的日益加剧的企图。</p>
+<h4>预防优先于军备</h4>
+<p>这位特别顾问强调，他所描述的军事能力开支与预防措施投资之间存在严重失衡。</p>
+<p>他呼吁各会员国加强预警系统，加深对灭绝种族根源和风险因素的理解，并实施有助于在暴行发生前加以制止的战略。</p>
+<p>贝亚尼还指出，新兴技术既带来风险，也蕴含机遇。</p>
+<p>他表示，尽管人们对人工智能驱动的武器和自主系统仍存担忧，但人工智能等技术也能帮助识别仇恨言论趋势、加强分析并提升预警能力。</p>
+<p>他强调了支持国家和国际问责机制的重要性，认为司法努力能强化各国在《防止及惩治灭绝种族罪公约》下的承诺。</p>
+<h4>缅甸案的里程碑式裁决</h4>
+<p>贝亚尼谈话的一个重要焦点是国际法院近期就冈比亚针对缅甸罗兴亚人待遇问题提起的诉讼作出的判决。</p>
+<p>他将该裁决称为具有历史意义的裁决，并指出这是国际法院首次认定一国因实施灭绝种族行为而负有责任，而非仅因未能预防或惩处该行为而负有责任。</p>
+<p>根据法院的调查结果，缅甸在2017年若开邦北部的军事行动中针对罗兴亚人实施的行为，违反了其根据《防止及惩治灭绝种族罪公约》所承担的义务。</p>
+<p>贝亚尼表示，该裁决还强调了长期歧视与限制措施的结合如何会造成导致灭绝种族罪发生的条件。</p>
+<p>法院指出的因素包括：剥夺公民身份、限制行动自由、限制该群体内部生育、强制流离失所以及针对罗兴亚人的广泛歧视性措施。</p>
+<h4>仇恨言论被认定为关键预警信号</h4>
+<p>该判决还强调了反罗兴亚仇恨言论（包括通过社交媒体传播的宣传活动）在确立灭绝种族意图方面的作用。</p>
+<p>贝亚尼指出，仇恨言论仍是联合国用于评估种族灭绝风险的框架中的核心风险指标。</p>
+<p>他说：“法院阐明了种族灭绝中的特定意图，并指出这可从针对罗兴亚人所实施行为的具体情境中推断出来。”</p>
+<p>法院还指出，数十年的歧视、2017年前针对罗兴亚人的军事行动、强制流离失所、性暴力以及针对儿童的袭击，均是支持其结论的证据。</p>
+<h4>呼吁遵守裁决并追究责任</h4>
+<p>贝亚尼敦促缅甸全面遵守法院的裁决，包括停止正在发生的违反《防止及惩治灭绝种族罪公约》的行为，确保追究肇事者的责任，并向受害者和幸存者提供赔偿。</p>
+<p>他呼吁各会员国支持执行该判决。</p>
+<p>他说：“预防和惩治灭绝种族罪是所有国家的义务。”</p>
+<p>这位特别顾问表示，该裁决有力地提醒人们，必须对早期预警信号采取行动，并在暴行发生前化解风险。</p>
+<p>他说：“这再次印证了在任何时候都将预防置于首位至关重要”。他警告说，忽视预警信号可能带来严重后果。</p>
+<p>他补充道，随着全球挑战不断演变，加强预防工作对于保护弱势群体和维护《防止及惩治灭绝种族罪公约》的原则依然至关重要。</p>
+<p>直接通过您的邮箱接收每日更新 <a href="https://news.un.org/zh/content/un-newsletter-subscribe?utm_source=UN%20News&amp;utm_medium=email&amp;utm_campaign=un_news_newsletter"><strong>点击此处订阅相关主题</strong></a></p>
+<p>下载适用于您的<a href="https://itunes.apple.com/us/app/un-news-reader/id496893005?mt=8"><strong>iOS</strong></a>或<a href="https://play.google.com/store/apps/details?id=org.un.mobile.news&amp;hl=en"><strong>Android</strong></a>设备的联合国新闻应用程序</p>
+<p>*   <a href="https://news.un.org/zh/tags/lianheguofangzhimiejuezhongzuwentitebieguwen">联合国防止灭绝种族问题特别顾问</a> *   <a href="https://news.un.org/zh/tags/mianhuaimiejuezhongzuzuishouhaizheshouhaizhezunyanhefangzhicizhongzuixingguojiri">缅怀灭绝种族罪受害者、受害者尊严和防止此种罪行国际日</a></p>
+<h3>相关新闻</h3>
+
+<h4>[国际法院认定缅甸对罗兴亚人实施种族灭绝](https://news.un.org/zh/story/2026/11/1143228)</h4>
+
+<h4>[联合国人权事务负责人：种族灭绝在21世纪仍然是一种现实威胁](https://news.un.org/zh/story/2018/09/1017662)</h4>
+
+<h4>[联合国敦促缅甸落实国际法院裁决 追究针对罗兴亚人种族灭绝责任](https://news.un.org/zh/story/2026/12/1143320)</h4>
+<h3>往日新闻</h3>
+
+<p>2026年12月7日</p>
+<p>联合国人权事务高级专员<a href="https://www.ohchr.org/zh/about-us/high-commissioner/volker-turk">蒂尔克</a>和联合国秘书长缅甸问题特使毕晓普周一分别在联合国人<a href="https://www.ohchr.org/zh/hrbodies/hrc/home">权理事会</a>和<a href="https://main.un.org/securitycouncil/zh">安理会</a>有关缅甸问题的会议上表示，国际法院认定缅甸违反《防止及惩治灭绝种族罪公约》的判决是迈向正义与问责的重要一步。他们敦促缅甸全面执行法院裁决，追究相关罪行责任，并呼吁国际社会采取行动，保护罗兴亚人及其他缅甸平民。</p>
+
+<p>2026年11月19日</p>
+<p><a href="https://www.icj-cij.org/home">国际法院</a>周四就冈比亚诉缅甸案作出<a href="https://www.icj-cij.org/sites/default/files/case-related/178/178-20261119-jud-01-00-en.pdf">判决</a>，认定缅甸在2017年若开邦北部的军事清剿行动中，对罗兴亚人实施了种族灭绝。这是该院首次认定一个国家须为实施种族灭绝承担责任。</p>
+<h3>媒体资讯  Button collapse</h3>
+<p>*   <a href="https://news.un.org/zh/content/information-broadcasters">广播业者须知</a> *   <a href="https://news.un.org/zh/content/un-system-links">联合国系统新闻链接</a> *   <a href="https://www.un.org/en/media/accreditation/alert.shtml">媒体通知</a> *   <a href="https://journal.un.org/zh/">联合国期刊</a> *   <a href="https://www.un.org/press/en/content/meetings-coverage/">会议记录</a> *   <a href="https://media.un.org/avlibrary/en">视听图书馆</a></p>
+<h3>联合国秘书长  Button collapse</h3>
+<p>*   <a href="https://www.un.org/sg/en/content/travels">公务旅行</a> *   <a href="https://www.un.org/sg/en/content/sg/press-encounters">媒体招待会</a> *   <a href="https://www.un.org/sg/en/content/sg/secretary-generals-speeches">所有发言</a> *   <a href="https://twitter.com/antonioguterres?lang=en">联合国秘书长推特</a></p>
+<h3>发言人办公室  Button collapse</h3>
+<p>*   <a href="https://www.un.org/sg/en/spokesperson">最新声明</a> *   <a href="https://www.un.org/sg/en/content/ossg/noon-briefing-highlight">简报要闻</a> *   <a href="https://www.un.org/press/en/content/noon-briefings">简报记录</a> *   <a href="https://www.un.org/sg/en/content/sg/notes-correspondents">给记者的说明</a></p>
+<h3>联系我们  Button collapse</h3>
+<p>*   <a href="https://news.un.org/zh/content/un-news-app">联合国新闻应用程序</a> *   <a href="https://weibo.com/275800001">微博</a> *   <a href="https://news.un.org/zh/content/navigate-news">新闻导航</a> *   <a href="https://news.un.org/zh/contact">联系信息</a></p>
+<h3>Footer menu</h3>
+<p>*   <a href="https://www.un.org/zh/site-index">网址索引</a> *   <a href="https://www.un.org/zh/about-us/copyright">版权</a> *   <a href="https://www.un.org/zh/about-us/frequently-asked-questions">常见问题解答</a> *   <a href="https://www.un.org/zh/about-us/fraud-alert">欺诈警告</a> *   <a href="https://www.un.org/zh/about-us/privacy-notice">隐私通知</a> *   <a href="https://www.un.org/zh/about-us/terms-of-use">使用条款</a></p>
+<p>* * *</p>
+<h3>Social Media Links</h3>
+<p>*    *    *    *   </p>
+<h3>Footer buttons</h3>
+<p>*   <a href="https://www.un.org/zh/about-us/how-to-donate-to-the-un-system">捐款</a></p>
+<p>Back to top</p></body></html><hr/><p>📄 原文出處：<a href="https://news.un.org/zh/story/2026/12/1143340">聯合國新聞 UN News（中文）</a><br/>⚖️ 授權條款：UN 新聞資料轉載豁免（須註明引自「聯合國網站」）及公眾<br/>文字新聞資料歡迎轉載，須註明引自聯合國網站並附原文連結；相片及影音屬 UN Media 獨立授權，本轉載只轉文字。<br/>🏛️ 公帑資助聲明：UN News 由聯合國成員國公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由程式自動整理轉載，如有出入一律以原文為準。</p>]]></content>
+    <link href="https://news.un.org/zh/story/2026/12/1143340"/>
+    <published>2026-12-10T16:06:52-05:00</published>
+  </entry>
+  <entry>
+    <id>https://news.un.org/zh/story/2026/08/1142655</id>
+    <title><![CDATA[世界人道主义日 | 【特写】伊线：她在埃博拉疫情风暴中心 帮助流离失所者重建生活]]></title>
+    <updated>2026-12-12T11:26:56.345535+00:00</updated>
+    <content type="html"><![CDATA[<html><body><h3>世界人道主义日 | 【特写】伊线：她在埃博拉疫情风暴中心 帮助流离失所者重建生活</h3>
+<p>联合国人道协调厅 在刚果民主共和国东部伊图里省的一条乡村公路上，竖立着一张埃博拉疫情防范宣传海报。</p>
+<h4>疫情风暴中的布尼亚</h4>
+<p>2026年5月，第17轮埃博拉疫情在刚果民主共和国（刚果（金））东北部的伊图里省暴发，并迅速出现跨境传播。5月17日，世界卫生组织宣布，这轮由本迪布焦病毒引发的埃博拉疫情构成国际关注的突发公共卫生事件。到8月中旬，刚果（金）已报告近5000例确诊病例，超过2000人死亡，病死率逼近50%。伊图里省始终处在疫情最深的阴影之中，全国超过八成的确诊和死亡病例集中于此，省会布尼亚更是成为全国病例最多的卫生区。</p>
+<p>袁希程的工作，就发生在这样的现场。</p>
+<h4>从总部回到一线</h4>
+<p>袁希程是联合国难民署刚果（金）布尼亚驻地办公室的助理外勤官。来到布尼亚之前，她曾在难民署日内瓦总部担任助理庇护官，也曾在联合国人居署、国际移民组织等联合国机构的国家办公室工作。袁希程说，总部与一线的工作内容有不少差异，她非常怀念那些能够接触项目、走进社区、直接面对需求的时刻。</p>
+<p>难民署 袁希程在伊图里省的一个村子里对流离失所者进行调研和物资登记。</p>
+<p>这条通向人道一线的路，其实并不是她最初设定好的职业轨迹。从小就喜欢艺术的她本科时选择了建筑作为自己的专业。后来在法国巴黎攻读大都市管理硕士期间，一次在巴黎为寻求庇护者服务的志愿经历，让她第一次真正接触到难民和人道主义工作。毕业后，她进入联合国人居署内罗毕总部实习，在内罗毕参观贫民窟的经历让她意识到，自己希望从事能够帮助弱势群体、改善生活条件的工作。也正是从那时起，她开始认真转向人道主义领域。</p>
+<p>难民署/ 袁希程 袁希程在人居署实习期间参观内罗毕的一处难民营。</p>
+<h4>从总部到最高艰苦等级驻地</h4>
+<p>2025年9月，袁希程从日内瓦来到刚果（金）东部的布尼亚。这里长期受到武装冲突和大规模流离失所影响，是联合国人道行动的最前线之一。在联合国艰苦等级分类制度中，布尼亚办公室被列为最高艰苦级别，E级——极端艰苦。</p>
+<p>难民署/袁希程 伊图里省的道路状况给人道工作带来了极大的挑战。</p>
+<p>她曾经想象过艰苦地区的生活：没有热水、交通不便、物资有限。但真正抵达之后，布尼亚仍然以另一种方式超出了她的想象。这里的安全局势复杂，出行需要提前规划，夜间行动受到限制，医疗条件薄弱，办公室里来自中西非区域以外的国际职员也很少。她第一次如此清晰地感受到，外来者身份在一个深野驻地中意味着什么。</p>
+<p>比文化差异更直接的，作为女性面对的安全风险。外勤外来者身份叠加性别因素，她即使只是坐在车里，也可能引来本地人乃至武装分子的围观和询问。日常生活中，她也遭遇过言语骚扰和尾随跟踪，而这种类似的经历并非个例。</p>
+<h4>流离失所，不总是以国境为界</h4>
+<p>在布尼亚，困难从来不止于人身安全本身。真正的工作，始于理解这片土地上不断发生的离散。有人越过国境成为难民，逃离本国冲突；也有人身处自己的祖国，却已经无家可归。如何让这些因战争与暴力失去家园的人重新获得保护、安置与继续生活的条件，是联合国难民署工作的核心。</p>
+<p>难民署/袁希程 在刚果（金）与南苏丹交界处的一处难民聚集点，部落首领和村长与难民署的工作人员讨论难民安置。</p>
+<p>2025年，南苏丹冲突再度升级，大批难民越境进入刚果（金）。当一批南苏丹难民聚集到边境地区后，刚果（金）政府决定设立难民聚集点。难民署随后部署人员，协调营地搭建、身份登记和后续转移安置。跨过边境并不意味着一个人自动获得难民身份。寻求庇护者需要接受身份甄别，说明自己来自哪里、为什么逃离、家庭情况如何、受到何种威胁，并登记瞳色、指纹等身份信息。完成程序后，他们才会获得相应身份证明，并被转移到安置点。</p>
+<p>难民署 在刚果（金）与南苏丹交界处的一处营地，袁希程正在为难民进行登记。</p>
+<p>那是袁希程第一次如此近距离地参与一批新抵达难民的安置工作。她看到临时房屋一间间搭起：木结构支撑，竹子作墙，外面覆盖紧急塑料布；附近溪流被引出，经过简单处理后接入取水点。那些看似简陋的结构，构成了一个家庭重新安顿的最初条件。</p>
+<h4>60多个流离失所者安置点之外</h4>
+<p>布尼亚办公室更庞大的服务对象，是境内流离失所者。由于长期反复的武装冲突和武装团体袭击，刚果（金）东部成为全球境内流离失所最严重的地区之一。与被迫跨越国境的难民不同，境内流离失所者则是在自己国家内部被迫离开家园的人。在布尼亚周边，类似的流离失所者安置点有60多个。</p>
+<p>难民署/袁希程 在刚果（金）伊图里省坎帕拉，一位流离失所者母亲正在等待调研员进行调研。</p>
+<p>要抵达这些社区，本身就是一道难题。外勤常常从清晨开始，一路驶向地图上难以辨认的村落。道路没有铺设，车轮卷起的黄尘足以遮住视线；到达目的地后，手机可能完全没有信号，不同运营商的手机卡轮流尝试也无法连接。没有电话和网络，工作人员只能回到最原始的协调方式：约定时间地点，向路人打听目标人物的去向，在村子里一遍遍寻找。一次任务中，光是沟通和找人，就可能耗去一两个小时。</p>
+<p>一线工作要求人不断接受计划之外的变化。前往偏远地区时，工作人员不能停留太久，下午三四点之后安全风险会升高；调研员可能少走访一个村子，也可能多走访一个完全不在计划中的村子。每一次外勤，都是在有限信息、有限时间和不断变化的现实中重新判断。</p>
+<p>难民署/袁希程 袁希程正在对调研员进行培训。</p>
+<h4>当资金短缺改变人道工作的边界</h4>
+<p>在这些看得见的困难之外，更深层的压力正在改变人道工作的方式：资金短缺。袁希程感受到的，并不只是人员减少后工作量增加，而是很多时候，缺乏资源让人道工作者甚至无法轻易前往社区。因为每一次抵达，都可能带来期待；如果没有提供援助的能力，贸然进入营地，反而可能让已经承受多年等待的人再次失望。</p>
+<p>难民署/袁希程 在刚果（金）伊图里省坎帕拉，调研员正在对一位流离失所者进行情况记录。</p>
+<p>资金短缺影响的，最终不是机构本身，而是那些依赖援助维持基本生活的人。袁希程记得，在法拉杰地区一个已经存在十多年的难民营里，许多医疗服务突然停止。过去由难民署资助的看病报销和药品供应不再稳定，很多人因此无法就医、无法获得药物。她的同事曾直言，这一次打击，可能是无法挽回的。即使机构能够挺过当下，人道主义工作也未必能恢复到几年前那样相对容易开展的状态。</p>
+<p>难民署/袁希程 在刚果（金）与南苏丹交界处的一处难民聚集点，一个3岁的孩子因为吃了没有处理好的木薯而去世。</p>
+<h4>埃博拉疫情风暴下的人道工作者</h4>
+<p>就在这套本已承压的人道体系不断收缩之时，埃博拉再次压向这片早已不堪重负的土地。病毒威胁着当地社区，也逼近每一个在这里生活和工作的人道工作者。袁希程说，这次疫情最让人担心的地方，在于病毒类型不同于以往，现阶段没有对应疫苗。她所在的办公室仍然正常运转，但防疫海报、手套、消毒工具和居家办公安排，已经成为日常的一部分。</p>
+<p>难民署/袁希程 在布尼亚，医务人员正在对防疫工具进行清洁晾晒。</p>
+<p>疫情改变的不只是人道工作者的生活，也重新划定了援助能够抵达的边界。现金援助需要避免人员聚集；商业航班因疫情无法起降布尼亚，联合国航班也会优先保障与疫情应对相关的任务；原本计划乘飞机完成的外勤，可能临时改为陆路。登记注册、按手印、采集身份信息这些原本常规的保护工作，在出现埃博拉病例的地区，也变成了直接接触带来的风险。</p>
+<p>©UNFPA/ Junior Mayindu 一名医务人员走过刚果民主共和国东部伊图里省的布尼亚综合医院。</p>
+<h4>信任，是另一条看不见的前线</h4>
+<p>比病毒传播更难处理的，是谣言和信任危机。当地许多人认为，埃博拉是世界卫生组织或人道主义机构带来的。对隔离、接触者追踪和安全葬礼的抵触，甚至导致医务人员和医疗设施遭到袭击。在一些流离失所者营地，人们会质问：为什么他们多年没有获得足够援助，而疫情一来，国际组织才突然出现？为什么亲人去世后，不能按照自己的习俗告别？</p>
+<p>当误解、愤怒和长期缺乏援助的记忆叠加在一起，公共卫生应对便不再只是医学问题，也成为一场关于信任的危机。</p>
+<p>难民署 袁希程在刚果（金）伊图里省坎帕拉的一个村子里进行有关现金援助的调研。</p>
+<h4>一间临时小屋里的答案</h4>
+<p>风险、资源和现实不断提醒着人道工作的边界，也一次次叩问最初的理想与情怀。驻守一线的人道工作者或许无法彻底解开现实困境的症结，但一些具体的瞬间，会给出属于他们自己的答案。</p>
+<p>对于袁希程而言，最难忘的一次经历是在刚果（金）与南苏丹交界处的一次外勤任务。南苏丹难民抵达后，被转移到新建的安置点。难民署的团队常常要工作到晚上八九点，天完全黑下来后才能结束。对于在刚果（金）这种没有路灯、存在极高安全风险的驻地，这种加班也增加了他们的人身安全风险。</p>
+<p>最初，一些难民对她和同事充满不满，质问为什么被安置到一个“什么都没有”的地方。那时，她也曾怀疑，自己所做的工作到底有什么意义。</p>
+<p>难民署/袁希程 在刚果（金）与南苏丹交界处，一家南苏丹难民在难民署搭建的庇护所重新开始了他们的生活。</p>
+<p>但几天之后，她白天再次走进那个安置点。她看到一些先到的家庭已经在临时搭建的小屋里开始生活：有人把绳子从树上牵到屋檐下，用来晾衣服；有人在旁边生火煮饭；孩子们围坐在柴火边聊天；大人们开始到附近田里摘菜。那一刻，她意识到，自己和同事确实为他们提供了一个可以生存下去的地方。</p>
+<p>她说，从小生长于安全、便捷的社会中的自己，或许永远无法真正理解那些从小生活在冲突中的人，或许也永远无法完全理解他们经历过的流离失所。但她看见了难民身上的韧性：在被迫中断的生活里，他们仍然选择努力把生活继续过下去。她为生命的坚韧所感动，更真切地理解：“援助”不再只是流程、数字或项目，而是一个个具体的家庭重新开始生活的起点。</p>
+<p>难民署/袁希程 在刚果（金）与南苏丹交界处的一处难民临时聚集点，孩子们正在洗手。</p>
+<p>这是她所在的一线。不是远方的苦难与宏大叙事，而是尘土、道路、登记表、临时住所和一个个仍在等待回应的人。人道工作或许无法替一个时代给出答案。但在世界最破碎的地方，它仍然一次次把具体的人带回生活本身。人道工作者在破碎的现实里，为每一个具体的人，守住一点重新生活的可能。</p></body></html><hr/><p>📄 原文出處：<a href="https://news.un.org/zh/story/2026/08/1142655">聯合國新聞 UN News（中文）</a><br/>⚖️ 授權條款：UN 新聞資料轉載豁免（須註明引自「聯合國網站」）及公眾<br/>文字新聞資料歡迎轉載，須註明引自聯合國網站並附原文連結；相片及影音屬 UN Media 獨立授權，本轉載只轉文字。<br/>🏛️ 公帑資助聲明：UN News 由聯合國成員國公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由程式自動整理轉載，如有出入一律以原文為準。</p>]]></content>
+    <link href="https://news.un.org/zh/story/2026/08/1142655"/>
+    <published>2026-08-19T11:52:02-04:00</published>
   </entry>
   <entry>
     <id>https://news.un.org/zh/story/2025/09/1140723</id>

@@ -80,12 +80,6 @@ Link has been copied to clipboard
 
 <p align="center"><em>Image 7: site logo</em></p>
 
-G7外長聲明涉台措辭不再提 “一個中國” 中方批評干涉內政
-
-分享
-
-* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
-
 後退 前進
 
 突發新聞
@@ -94,7 +88,13 @@ G7外長聲明涉台措辭不再提 “一個中國” 中方批評干涉內政
 
 2025年3月15日
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0ac2973a-4180-4a3f-bdb7-a87072a16380_w1023_r1_s.jpg&q=75" alt="Image 8: G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)"></div>
+G7外長聲明涉台措辭不再提 “一個中國” 中方批評干涉內政
+
+分享
+
+* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0ac2973a-4180-4a3f-bdb7-a87072a16380_w250_r1_s.jpg&q=75" alt="Image 8: G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)"></div>
 
 <p align="center"><em>Image 8: G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)</em></p>
 
@@ -340,6 +340,12 @@ Link has been copied to clipboard
 
 <p align="center"><em>Image 7: site logo</em></p>
 
+為維護國家安全 特朗普政府考慮對40多國實施簽證禁限制措施
+
+分享
+
+* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
+
 後退 前進
 
 突發新聞
@@ -348,13 +354,7 @@ Link has been copied to clipboard
 
 2025年3月15日
 
-為維護國家安全 特朗普政府考慮對40多國實施簽證禁限制措施
-
-分享
-
-* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F597CAD29-E1CA-4855-B805-69E437D28B51_w250_r1_s.jpg&q=75" alt="Image 8: 美國國務院(資料圖片)"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F597CAD29-E1CA-4855-B805-69E437D28B51_w1023_r1_s.jpg&q=75" alt="Image 8: 美國國務院(資料圖片)"></div>
 
 <p align="center"><em>Image 8: 美國國務院(資料圖片)</em></p>
 
@@ -550,6 +550,12 @@ Link has been copied to clipboard
 
 <p align="center"><em>Image 7: site logo</em></p>
 
+路透：美國在台協會政治組長獲任命駐北京大使館臨時代辦
+
+分享
+
+* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
+
 後退 前進
 
 突發新聞
@@ -558,13 +564,7 @@ Link has been copied to clipboard
 
 2025年3月15日
 
-路透：美國在台協會政治組長獲任命駐北京大使館臨時代辦
-
-分享
-
-* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fba90d11b-6543-4af9-10c4-08dd5c8d307c_cx0_cy30_cw97_w250_r1_s.jpg&q=75" alt="Image 8: 武安妮(Anny Vu)"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fba90d11b-6543-4af9-10c4-08dd5c8d307c_cx0_cy30_cw97_w1023_r1_s.jpg&q=75" alt="Image 8: 武安妮(Anny Vu)"></div>
 
 <p align="center"><em>Image 8: 武安妮(Anny Vu)</em></p>
 
@@ -648,68 +648,6 @@ LG
 
 
 ---
-### G7促俄國接受停火協議 否則面臨進一步制裁
-
-*2025-03-15 12:48*
-
-加拿大魁北克夏洛瓦 —
-
-七個主要民主國家的首席外交官星期五(3月14日)敦促莫斯科接受美國提出的俄烏戰爭停火建議，否則將可能面臨新的制裁。
-
-“我們呼籲俄羅斯作出回應，以平等條件同意停火並全面執行停火協議，” 外交官在加拿大會議現場發布的一份聯合聲明中說。“我們討論了如果不能達成停火協議，俄羅斯將承擔更多代價，包括通過進一步制裁、設定油價上限以及向烏克蘭提供額外支持等方式。”
-
-聲明稱，七國集團重申他們 “堅定支持烏克蘭捍衛其領土完整和生存權，以及其自由、主權和獨立”。
-
-與此同時，克里姆林宮表示，在烏克蘭停火協議問題上仍有許多工作要做，這表明其並不情願完全支持美國的提議。
-
-白宮說，美國總統唐納德·特朗普(Donald Trump)的特使史蒂夫·威特科夫(Steve Witkoff)星期四同俄羅斯總統弗拉基米爾·普京(Vladimir Putin)舉行了交談。
-
-美國國務卿馬爾科·盧比奧(Marco Rubio)星期五告訴記者，美國官員將在威特科夫返回華盛頓後於本周末召開會議，仔細審議俄羅斯的立場並確定下一步行動。
-
-“可以說，我認為有理由保持謹慎樂觀。但同樣，我們繼續認識到一個困難而複雜的局勢，” 盧比奧在與同行會晤後告訴記者。
-
-加拿大外交部長梅拉尼·喬利(Mélanie Joly)星期五說，“七國集團所有外長都同意美國提出的、烏克蘭人支持的停火建議，” 目前的關注點集中在俄羅斯將如何反應。
-
-她補充說，“在烏克蘭問題上，現在球在俄羅斯一邊。”
-
-英國外交大臣戴維·拉米(David Lammy)在接受媒體採訪時表達了相同的看法，他說，“有一致的意見認為，現在是無條件停火的時候了。烏克蘭已經明確表態。現在就看俄羅斯是否接受。”
-
-拉米還表示，一個“自願聯盟”正在形成，為烏克蘭提供必要的“安全架構”和監測機制，以支持停火。
-
-克里姆林宮發言人德米特裡·佩斯科夫(Dmitry Peskov)說，在提出了幾個有關落實停火的問題後，普京仍在等待回答。
-
-與此同時，烏克蘭總統弗拉基米爾·澤連斯基(Volodymyr Zelenskyy)駁斥了普京的反應，稱這是“故意”設置條件，使問題複雜化，“拖延進程”。
-
-“無條件的30天臨時停火是第一個關鍵步驟，可以使我們更接近公正和持久的和平，” 澤連斯基星期三在社交媒體平台X上的帖文中說。
-
-七國集團會議在加拿大魁北克省的夏洛瓦舉行，英國、加拿大、法國、德國、意大利、日本和美國的首席外交官參加這次會議。
-
-有關中國的立場
-
-除了烏克蘭問題以外，七國集團外長還閉門討論了中國在全球安全中的作用，印太地區的穩定以及海上安全等。
-
-星期五，七國集團外長舉行會議，著重討論了中國、北韓、伊朗和俄羅斯構成的戰略挑戰。很多外交政策的分析人士和軍事官員將這四個國家稱為 “混亂軸心” (Axis of Upheaval)，以此來指他們越來越反西方的合作。
-
-七國集團的聯合聲明說，該集團仍然 “關切中國的軍力發展，以及持續和迅速增加的中國核武庫。他們呼籲中國參與減少戰略風險的磋商，通過透明促進穩定。”
-
-外長還重申他們對東中國海和南中國海局勢的嚴重關切，強烈反對任何單方面改變現狀的企圖，尤其是通過武力或脅迫。
-
-七國集團成員國還強調跨台灣海峽和平和平與穩定的重要性，重申他們反對任何單方面通過武力或脅迫改變現狀的企圖。
-
-盧比奧國務卿星期五在新聞發布會上對美國之音(VOA)表示，他相信美國和中國領導人將在某個時候會面。
-
-“無論他們是否就某些事情達成一致，他們都應該為了世界的安全和福祉進行溝通，” 盧比奧在結束與七國集團外長會議後說道。
-
-俄烏戰爭可能的停火將影響美國在印太地區的存在，正如官員和分析人士所說的，結束衝突能夠讓華盛頓將其資源轉向應對印太地區的挑戰。
-
-“我並不認為，歐洲或烏克蘭的無休止的、正在進行的衝突對印太地區有益。它分散了世界對威脅不斷增加的地區的大量注意力、時間和資源，” 盧比奧國務卿本星期早些時候在一架空軍飛機上對記者說。
-
-“在很多方面，如果我們能給歐洲大陸帶來和平，我們就能將甚至更多的時間投入印太地區，” 這位首席美國外交官說。
-
-> 原文出處：[G7促俄國接受停火協議 否則面臨進一步制裁](https://www.voacantonese.com/a/g7-urges-russia-to-accept-ceasefire-or-face-further-sanctions-20250314/8011613.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾
-
-
----
 ### 克里姆林宮：有理由對停火協議感到樂觀
 
 *2025-03-15 13:00*
@@ -764,12 +702,6 @@ Link has been copied to clipboard
 
 <p align="center"><em>Image 7: site logo</em></p>
 
-克里姆林宮：有理由對停火協議感到樂觀
-
-分享
-
-* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
-
 後退 前進
 
 突發新聞
@@ -778,7 +710,13 @@ Link has been copied to clipboard
 
 2025年3月15日
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4db52748-a7a7-49aa-8f44-f2e30ba596b8_w1023_r1_s.jpg&q=75" alt="Image 8: 烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)"></div>
+克里姆林宮：有理由對停火協議感到樂觀
+
+分享
+
+* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4db52748-a7a7-49aa-8f44-f2e30ba596b8_w250_r1_s.jpg&q=75" alt="Image 8: 烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)"></div>
 
 <p align="center"><em>Image 8: 烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)</em></p>
 
