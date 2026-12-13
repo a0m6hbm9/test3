@@ -1718,6 +1718,62 @@ class AdNetworkBlockTests(unittest.TestCase):
         self.assertIn("正常新聞段落文字", out)
 
 
+class XmlImgCaptionTests(unittest.TestCase):
+    def test_xml_img_captions_add_visible_caption(self):
+        # Atom content 都要見到圖說（唔淨係 alt 屬性）：同 MD 一樣用跨平台 HTML
+        try:
+            import _engine
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        body = ('<p><img src="https://e.com/a.jpg" alt="圖片說明文字"/></p>'
+                '<p>正文內容文字，夠長用來測試圖說插入。</p>')
+        out = _engine._xml_img_captions(body)
+        self.assertIn('alt="圖片說明文字"', out)
+        self.assertIn('<p align="center"><em>圖片說明文字</em></p>', out)
+        self.assertIn("正文內容文字", out)
+
+    def test_xml_img_captions_skip_no_alt_and_non_http(self):
+        try:
+            import _engine
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        body = ('<p><img src="https://e.com/a.jpg"/></p>'
+                '<p><img src="blob:http://localhost/x" alt="唔應該出caption"/></p>')
+        out = _engine._xml_img_captions(body)
+        self.assertNotIn("<em>", out)
+        self.assertNotIn("唔應該出caption</em>", out)
+
+    def test_xml_img_captions_bare_and_linked_images(self):
+        try:
+            import _engine
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        body = ('<img src="https://e.com/a.jpg" alt="裸圖說明">'
+                '<p><a href="https://e.com/story"><img src="https://e.com/b.jpg" alt="連結圖說明"/></a></p>')
+        out = _engine._xml_img_captions(body)
+        self.assertIn('<div align="center">', out)
+        self.assertIn("<em>裸圖說明</em>", out)
+        self.assertIn("<em>連結圖說明</em>", out)
+
+    def test_build_feed_content_contains_caption(self):
+        try:
+            import _engine
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        from datetime import datetime, timezone
+        ctx = _engine.Ctx(slug="demo", source="S", site_name="", source_url="https://e.com",
+                          license="x")
+        item = _engine.make_item(
+            ctx, "標題", "https://e.com/1",
+            datetime(2026, 12, 9, 1, 2, 3, tzinfo=timezone.utc), "",
+            '<p><img src="https://e.com/a.jpg" alt="圖片說明文字"></p><p>正文內容。</p>', "")
+        fg = _engine.build_feed(ctx, [item])
+        xml = _engine._atom_cdata(fg.atom_str(pretty=True).decode("utf-8"))
+        self.assertIn("<em>圖片說明文字</em>", xml)
+        # MD 嗰邊唔好重複出圖說（caption 淨喺 XML 序列化嗰陣加，content_html 本身不變）
+        self.assertNotIn("<em>", item["content_html"])
+
+
 class MaxItems50Tests(unittest.TestCase):
     def test_all_configs_default_50(self):
         import _gen

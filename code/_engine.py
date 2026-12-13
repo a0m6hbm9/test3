@@ -935,6 +935,39 @@ def _atom_cdata(xml_text):
     return _ATOM_TEXT_ELEM_RE.sub(_repl, xml_text)
 
 
+def _xml_img_captions(body):
+    # Atom content 入面嘅圖有 alt 嗰陣加可見圖說行（同 MD build_markdown 同一跨平台 HTML 寫法）；
+    # 淨喺 build_feed 序列化嗰刻做，content_html 本身唔變（MD 唔會出兩次圖說、entry hash 唔變）
+    if not body or "<img" not in body:
+        return body
+    soup = BeautifulSoup(body, "lxml")
+    for img in list(soup.find_all("img")):
+        src = (img.get("src") or "").strip()
+        if not (src.startswith("http") or src.startswith("//")):
+            continue
+        alt = " ".join((img.get("alt") or "").split())
+        if not alt:
+            continue  # 冇 alt 唔 invent（同 MD 政策一致）
+        node = img
+        if node.parent is not None and node.parent.name == "a":
+            node = node.parent
+        if node.parent is not None and node.parent.name == "p":
+            node.parent["align"] = "center"
+            host = node.parent
+        else:
+            div = soup.new_tag("div")
+            div["align"] = "center"
+            node.wrap(div)
+            host = div
+        cap = soup.new_tag("p")
+        cap["align"] = "center"
+        em = soup.new_tag("em")
+        em.string = alt
+        cap.append(em)
+        host.insert_after(cap)
+    return str(soup)
+
+
 def _drop_vibes_items(ctx, items):
     # 8world 只做 www.8world.com：vibes.8world.com 內容唔入我哋 feeds（雙重保險：
     # list 模式 exclude_keywords 已有 'vibes'，呢度再按 host 硬剔，來源改版都穿唔過）
@@ -981,7 +1014,7 @@ def build_feed(ctx, items, hd=False):
             body = "<p>" + it["summary"] + "</p>"
         if not body:
             body = "<p>請到原文閱讀全文。</p>"
-        fe.content(body + attribution_footer(ctx, it["link"]), type="html")
+        fe.content(_xml_img_captions(body) + attribution_footer(ctx, it["link"]), type="html")
         if it["summary"]:
             fe.summary(it["summary"])
     return fg

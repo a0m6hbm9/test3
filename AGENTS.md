@@ -377,3 +377,11 @@ python3 -m unittest discover -s code/tests -v  # 回歸測試（喺 code/tests/�
   廣告網絡（taboola/outbrain/mgid/revcontent/content.ad）或單連結＋CTA 結尾
   （Learn More/Shop Now）嘅原生廣告 widget 段落直接剔走（Zaobao 實證混入
   Taboola/Blissy 段落）；唔搬文末（嗰啲係程式化廣告，唔係來源 house ad）。
+
+## XML 圖說（2026-12-13 追加四）
+
+- Atom `content` 入面有 alt 嘅圖都加可見圖說：`_engine._xml_img_captions` 喺
+  `build_feed` 序列化嗰刻做（唔郁 `content_html`，entry hash 同 MD 都唔受影響、
+  MD 唔會出兩次圖說），寫法同 MD 一致（跨 GitHub/GitLab/Codeberg/Forgejo/Bitbucket
+  HTML：`<p align="center"><img alt></p>` 後跟 `<p align="center"><em>alt</em></p>`；
+  裸圖包 `<div align="center">`）。冇 alt／非 http(s) 圖唔加，唔 invent。
