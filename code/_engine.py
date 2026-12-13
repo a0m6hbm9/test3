@@ -18,7 +18,7 @@ import threading
 import xml.etree.ElementTree as ET
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta, timezone
-from urllib.parse import urljoin, urlsplit
+from urllib.parse import quote as urlquote, urljoin, urlsplit
 
 from bs4 import BeautifulSoup
 from feedgen.feed import FeedGenerator
@@ -513,7 +513,10 @@ async def _fetch_article_page_direct(ctx, client, url):
     except Exception as exc:
         ctx.log("⚠️", f"抓取文章頁失敗 {url}（{type(exc).__name__}: {exc}）")
         return None
-    soup = BeautifulSoup(resp.content, "lxml")
+    return _parse_article_soup(ctx, BeautifulSoup(resp.content, "lxml"), url)
+
+
+def _parse_article_soup(ctx, soup, url):
     title = og_text(soup, "og:title")
     if not title:
         h1_tag = soup.find("h1")
@@ -541,6 +544,53 @@ async def _fetch_article_page_direct(ctx, client, url):
         if summary_probe and summary_probe not in re.sub(r"\s+", "", body):
             body = "<p>" + html_mod.escape(summary) + "</p>" + body
     return make_item(ctx, title, url, published, author, body, description, extract_updated(ctx, soup, url), tags=extract_tags(ctx, soup))
+
+
+def _archive_enabled():
+    return os.environ.get("ARCHIVE_FALLBACK", "1") != "0"
+
+
+async def _fetch_archive_snapshot(ctx, client, url):
+    # Wayback（archive.org）最接近快照：直連＋Jina 都死嗰陣嘅最後後備（列表頁同文章頁共用）；
+    # 冇快照／拎唔到就回 None，唔好假裝成功
+    if not _archive_enabled():
+        return None
+    try:
+        resp = await _fetch(ctx, client, "https://archive.org/wayback/available?url=" + urlquote(url, safe=""), retries=2)
+        resp.raise_for_status()
+        closest = ((resp.json() or {}).get("archived_snapshots") or {}).get("closest") or {}
+        snap_url = closest.get("url") or ""
+        if not snap_url.startswith("http"):
+            return None
+        resp = await _fetch(ctx, client, snap_url, retries=2)
+        resp.raise_for_status()
+        ctx.log("🔁", f"經 Wayback 後備取得：{url}")
+        return resp
+    except Exception as exc:
+        ctx.log("⚠️", f"Wayback 後備亦失敗 {url}（{type(exc).__name__}: {exc}）")
+        return None
+
+
+async def _archive_hrefs(ctx, client, page_url):
+    resp = await _fetch_archive_snapshot(ctx, client, page_url)
+    if resp is None:
+        return []
+    return [a["href"].strip() for a in BeautifulSoup(resp.content, "lxml").find_all("a", href=True)]
+
+
+async def _fetch_archive_soup(ctx, client, url):
+    resp = await _fetch_archive_snapshot(ctx, client, url)
+    if resp is None:
+        return None
+    return BeautifulSoup(resp.content, "lxml")
+
+
+async def _fetch_article_via_archive(ctx, client, url):
+    soup = await _fetch_archive_soup(ctx, client, url)
+    if soup is None:
+        return None
+    item = _parse_article_soup(ctx, soup, url)
+    return item if item.get("content_html") else None
 
 
 def _jina_md_to_html(md_text):
@@ -632,7 +682,7 @@ async def _fetch_article_via_jina(ctx, client, url):
     if os.environ.get("JINA_FALLBACK", "1") == "0":
         return None
     try:
-        resp = await _fetch(ctx, client, "https://r.jina.ai/" + url, retries=1, headers=jina_headers())
+        resp = await _fetch(ctx, client, "https://r.jina.ai/" + url, retries=2, headers=jina_headers())
         resp.raise_for_status()
         text = resp.text or ""
     except Exception as exc:
@@ -696,8 +746,14 @@ async def _8world_jina_summary_html(ctx, client, url):
 async def fetch_article_page(ctx, client, url):
     host = urlsplit(url).netloc
     if ctx.direct_fail_counts.get(host, 0) >= 3 and os.environ.get("JINA_FALLBACK", "1") != "0":
-        # 同一主機直連連續失敗三次：唔好每篇再燒 3 次重試（CI 600 秒上限），直行 Jina
-        return await _fetch_article_via_jina(ctx, client, url)
+        # 同一主機直連連續失敗三次：唔好每篇再燒 3 次重試（CI 600 秒上限），直行 Jina；
+        # Jina 都死（401 實證）嗰陣行 Wayback 快照，仲死先落直連試多次（唔好直接放棄成批）
+        jina_item = await _fetch_article_via_jina(ctx, client, url)
+        if jina_item is not None and jina_item.get("content_html"):
+            return jina_item
+        arch_item = await _fetch_article_via_archive(ctx, client, url)
+        if arch_item is not None:
+            return arch_item
     item = await _fetch_article_page_direct(ctx, client, url)
     if item is not None and item["content_html"]:
         if ctx.slug == "8world" and "本摘要由AI辅助生成，仅供参考" not in item["content_html"]:
@@ -709,6 +765,11 @@ async def fetch_article_page(ctx, client, url):
         return item
     ctx.direct_fail_counts[host] = ctx.direct_fail_counts.get(host, 0) + 1
     jina_item = await _fetch_article_via_jina(ctx, client, url)
+    if jina_item is not None and jina_item.get("content_html"):
+        return jina_item
+    arch_item = await _fetch_article_via_archive(ctx, client, url)
+    if arch_item is not None:
+        return arch_item
     return jina_item if jina_item is not None else item
 
 
@@ -1582,7 +1643,7 @@ async def _load_sitemap(ctx, client, url):
         if os.environ.get("JINA_FALLBACK", "1") == "0":
             raise
         try:
-            resp = await _fetch(ctx, client, "https://r.jina.ai/" + url, retries=1, headers=jina_headers())
+            resp = await _fetch(ctx, client, "https://r.jina.ai/" + url, retries=2, headers=jina_headers())
             resp.raise_for_status()
             entries = _extract_sitemap_entries(resp.text or "")
         except Exception:
@@ -1746,6 +1807,13 @@ async def fetch_hybrid(ctx, client, list_urls, link_pattern, exclude_keywords):
                 fresh = []
         else:
             fresh = [link for link in links if link not in seen]
+        if not links and _archive_enabled():
+            _asoup = await _fetch_archive_soup(ctx, client, page_url)
+            if _asoup is not None:
+                links = _collect_list_links(_asoup, page_url, link_pattern, exclude_keywords)
+                fresh = [link for link in links if link not in seen]
+                if fresh:
+                    ctx.log("🔁", f"列表頁經 Wayback 後備取得連結：{page_url}")
         for link in fresh:
             seen.add(link)
             items.append(make_item(ctx, "", link, None))
@@ -1822,7 +1890,7 @@ async def _jina_links(ctx, client, page_url):
     if os.environ.get("JINA_FALLBACK", "1") == "0":
         return []
     try:
-        resp = await _fetch(ctx, client, "https://r.jina.ai/" + page_url, retries=1, headers=jina_headers())
+        resp = await _fetch(ctx, client, "https://r.jina.ai/" + page_url, retries=2, headers=jina_headers())
         resp.raise_for_status()
         text = resp.text or ""
     except Exception as exc:
@@ -1876,14 +1944,25 @@ async def fetch_list(ctx, client, list_urls, link_pattern, exclude_keywords):
                 if hrefs:
                     _via_jina = True
                     ctx.log("🔁", f"列表頁經 Jina 後備取得連結：{page_url}")
+        _got_hrefs = bool(hrefs)
+        _jina_empty = False
         links = _filter_hrefs(hrefs or [], page_url, link_pattern, exclude_keywords, seen)
         if not links and not _via_jina and os.environ.get("JINA_FALLBACK", "1") != "0":
             # 直連回 200 但零命中（Cloudflare 挑戰頁實例：AKP 全站俾挑戰頁，連 anchor 都冇）：
             # 唔好當成功，行 Jina 後備重抽
             _jh = await _jina_links(ctx, client, page_url)
             if _jh:
+                _got_hrefs = True
                 ctx.log("🔁", f"列表頁直連零命中，經 Jina 後備取得連結：{page_url}")
                 links = _filter_hrefs(_jh, page_url, link_pattern, exclude_keywords, seen)
+            else:
+                _jina_empty = True
+        if not links and _archive_enabled() and (not _got_hrefs or _jina_empty):
+            # Jina 都死（401 實證：CI 出口匿名配額）嗰陣行 Wayback 快照列表頁
+            _ah = await _archive_hrefs(ctx, client, page_url)
+            if _ah:
+                ctx.log("🔁", f"列表頁經 Wayback 後備取得連結：{page_url}")
+                links = _filter_hrefs(_ah, page_url, link_pattern, exclude_keywords, seen)
         items.extend(make_item(ctx, "", link, None) for link in links)
         ctx.log("📄", f"{page_url} → {len(links)} 條連結（累計 {len(seen)}）")
     return items[:ctx.max_items]

@@ -1911,6 +1911,128 @@ class ListZeroHitJinaTests(unittest.TestCase):
                          (2026, 12, 11))
 
 
+class ArchiveFallbackTests(unittest.TestCase):
+    def _resp(self, body="", data=None):
+        class Resp:
+            def __init__(self):
+                self.content = body.encode()
+                self.text = body
+                self.status_code = 200
+                self.extensions = {}
+                self.headers = {}
+
+            def raise_for_status(self):
+                pass
+
+            def json(self):
+                return data
+
+        return Resp()
+
+    def test_fetch_list_archive_rescue(self):
+        # 直連挑戰頁零命中 + Jina 401（CI 出口實證）嗰陣行 Wayback 快照救列表頁
+        try:
+            import _engine
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        import asyncio
+
+        snap = "https://web.archive.org/web/20261024045920/https://e.com/category/1"
+        avail = {"archived_snapshots": {"closest": {"status": "200", "available": True, "url": snap}}}
+        snap_html = ('<html><body><article>'
+                     '<a href="https://e.com/article/1">一</a>'
+                     '<a href="https://e.com/article/2">二</a>'
+                     '</article></body></html>')
+
+        class FakeC:
+            async def get(self, url, headers=None, **kw):
+                if url.startswith("https://r.jina.ai/"):
+                    raise RuntimeError("401 Unauthorized simulated")
+                if "archive.org/wayback/available" in url:
+                    return self._r("", data=avail)
+                if url.startswith("https://web.archive.org/"):
+                    return self._r(snap_html)
+                return self._r('<html><body>checking browser</body></html>')
+
+            def _r(self, body="", data=None):
+                outer = self
+
+                class Resp:
+                    def __init__(self):
+                        self.content = body.encode()
+                        self.text = body
+                        self.status_code = 200
+                        self.extensions = {}
+                        self.headers = {}
+
+                    def raise_for_status(self):
+                        pass
+
+                    def json(self):
+                        return data
+                return Resp()
+
+        ctx = _engine.Ctx(slug="demo", source="S", site_name="", source_url="https://e.com",
+                          license="x", max_items=10, max_retries=1, retry_backoff=0.01,
+                          log_fn=lambda i, m: None)
+        items = asyncio.run(_engine.fetch_list(
+            ctx, FakeC(), ["https://e.com/category/1"], r"e\.com/article/\d+", []))
+        self.assertEqual([i["link"] for i in items],
+                         ["https://e.com/article/1", "https://e.com/article/2"])
+
+    def test_fetch_article_archive_rescue(self):
+        # 文章頁直連失敗 + Jina 401 嗰陣行 Wayback 快照，解析同直連共用
+        try:
+            import _engine
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        import asyncio
+
+        snap = "https://web.archive.org/web/20261024045920/https://e.com/a/1"
+        avail = {"archived_snapshots": {"closest": {"status": "200", "available": True, "url": snap}}}
+        art_html = ("<html><head><meta property='og:title' content='快照文章標題'>"
+                    "<meta property='article:published_time' content='2026-12-11T09:30:00+00:00'>"
+                    "</head><body><article>"
+                    "<p>快照正文第一段，內容夠長用來通過抽取檢查，繼續寫多啲字湊長度。</p>"
+                    "<p><img src='https://e.com/photo.jpg'></p>"
+                    "</article></body></html>")
+
+        class FakeC:
+            async def get(self, url, headers=None, **kw):
+                if url.startswith("https://r.jina.ai/"):
+                    raise RuntimeError("401 Unauthorized simulated")
+                if "archive.org/wayback/available" in url:
+                    return self._r(data=avail)
+                if url.startswith("https://web.archive.org/"):
+                    return self._r(art_html)
+                raise RuntimeError("403 simulated")
+
+            def _r(self, body="", data=None):
+                class Resp:
+                    def __init__(self):
+                        self.content = body.encode()
+                        self.text = body
+                        self.status_code = 200
+                        self.extensions = {}
+                        self.headers = {}
+
+                    def raise_for_status(self):
+                        pass
+
+                    def json(self):
+                        return data
+                return Resp()
+
+        ctx = _engine.Ctx(slug="demo", source="S", site_name="", source_url="https://e.com",
+                          license="x", max_retries=1, retry_backoff=0.01,
+                          log_fn=lambda i, m: None)
+        item = asyncio.run(_engine.fetch_article_page(ctx, FakeC(), "https://e.com/a/1"))
+        self.assertIsNotNone(item)
+        self.assertEqual(item["title"], "快照文章標題")
+        self.assertIn("快照正文第一段", item["content_html"])
+        self.assertIsNotNone(item["published"])
+
+
 class MaxItems50Tests(unittest.TestCase):
     def test_all_configs_default_100(self):
         # 雙版本：生成上限 100（主版寫頭 50 篇 + _100 版寫全 100 篇，見 DualVersionTests）

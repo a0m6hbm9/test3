@@ -427,3 +427,14 @@ python3 -m unittest discover -s code/tests -v  # 回歸測試（喺 code/tests/�
 - `_fetch_article_via_jina` 冇 Published Time 嗰陣用 `extract_published` 喺正文
   日期線回推發布日期（VOA 經 Jina 文章常態冇日期，之前會出冇 published 嘅文章，
   俾 validator 成批 revert 連 `_100` 檔一齊刪走）。
+
+## Wayback 第三層後備＋Jina 重試（2026-12-13 追加八）
+
+- 直連＋Jina 都死嗰陣（CI 出口匿名打 Jina 撞 401 實證，AKP/VOA 兩源連續靠舊檔）：
+  `fetch_list`／`fetch_hybrid` 列表頁行 Wayback（archive.org）最接近快照抽連結，
+  `fetch_article_page` 行 Wayback 文章快照（解析同直連共用 `_parse_article_soup`）；
+  `ARCHIVE_FALLBACK=0` 可停用。列表零命中後備觸發條件收緊：淨係任何來源都零 href
+  先行 Wayback（Jina 只回重複連結嗰陣唔行，費事嘥時間）。
+- Jina 呼叫重試由 1 次加到 2 次（列表連結／文章／sitemap 三處；8world 摘要嗰次
+  有 25 秒硬上限維持 1 次）。長遠最穩係喺 CI repo secret 加 `JINA_API_KEY`
+  （程式碼已支援，`_httpclient.jina_headers`），唔使同匿名配額搏鬥。
