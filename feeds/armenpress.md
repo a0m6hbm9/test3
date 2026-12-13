@@ -4,7 +4,9 @@
 
 亚美尼亚总理与独联体成员国政府首脑一起参观了《莫斯科电影公园》
 
-![亚美尼亚总理与独联体成员国政府首脑一起参观了《莫斯科电影公园》](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F11%2FyCHvmopUMnVM3wk2aHQ4j4Jz3x4F9DUwkuNVf08X.webp&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F11%2FyCHvmopUMnVM3wk2aHQ4j4Jz3x4F9DUwkuNVf08X.webp&q=75" alt="亚美尼亚总理与独联体成员国政府首脑一起参观了《莫斯科电影公园》"></div>
+
+<p align="center"><em>亚美尼亚总理与独联体成员国政府首脑一起参观了《莫斯科电影公园》</em></p>
 
 亚美尼亚总理尼科尔.帕什尼扬与独联体成员国政府首脑一起参观了莫斯科电影公园。俄罗斯总理米哈伊尔.米舒斯京迎接了独联体伙伴们。
 
@@ -22,7 +24,9 @@
 
 立陶宛一直是推动亚美尼亚靠近欧盟的最坚定支持者之一：阿拉拉特.米尔佐扬
 
-![立陶宛一直是推动亚美尼亚靠近欧盟的最坚定支持者之一：阿拉拉特.米尔佐扬](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F11%2FvJpjELFgQFwlToREhWXIDDtRR37EwbiqNHDjMdbO.webp&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F11%2FvJpjELFgQFwlToREhWXIDDtRR37EwbiqNHDjMdbO.webp&q=75" alt="立陶宛一直是推动亚美尼亚靠近欧盟的最坚定支持者之一：阿拉拉特.米尔佐扬"></div>
+
+<p align="center"><em>立陶宛一直是推动亚美尼亚靠近欧盟的最坚定支持者之一：阿拉拉特.米尔佐扬</em></p>
 
 亚美尼亚外交与国际贸易部长阿拉拉特.米尔佐扬在总结亚美尼亚-立陶宛欧洲一体化部长级会议时表示，立陶宛一直是推动亚美尼亚靠近欧盟的最坚定支持者之一。
 
@@ -40,7 +44,9 @@
 
 立陶宛有兴趣支持亚美尼亚的欧洲道路：立陶宛外长
 
-![立陶宛有兴趣支持亚美尼亚的欧洲道路：立陶宛外长](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F11%2FW2TKzFbsjIwkI0tIdXo1wgUHFmMX4sSs2nbKQcIP.webp&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F11%2FW2TKzFbsjIwkI0tIdXo1wgUHFmMX4sSs2nbKQcIP.webp&q=75" alt="立陶宛有兴趣支持亚美尼亚的欧洲道路：立陶宛外长"></div>
+
+<p align="center"><em>立陶宛有兴趣支持亚美尼亚的欧洲道路：立陶宛外长</em></p>
 
 立陶宛外交部长克斯图蒂斯.布德里斯在亚美尼亚-立陶宛欧洲一体化部长级会议后重申支持亚美尼亚的欧洲道路。
 
@@ -56,7 +62,9 @@
 
 *2026-12-11 13:37*
 
-![亚美尼亚与立陶宛举行欧洲一体化部长级会议](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F10%2Ftug6KAxoVFoIEjbFh2UbVbk6g39EtoeJZFx5vEjs.webp&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F10%2Ftug6KAxoVFoIEjbFh2UbVbk6g39EtoeJZFx5vEjs.webp&q=75" alt="亚美尼亚与立陶宛举行欧洲一体化部长级会议"></div>
+
+<p align="center"><em>亚美尼亚与立陶宛举行欧洲一体化部长级会议</em></p>
 
 亚美尼亚外交与国际贸易部长阿拉拉特.米尔佐扬与立陶宛外交部长克斯图蒂斯.布德里斯共同主持了亚美尼亚-立陶宛欧洲一体化部长级会议。
 
@@ -74,7 +82,9 @@
 
 *2026-12-11 13:37*
 
-![亚美尼亚在集安组织框架内以及与俄罗斯的双边形式中都保有自身的安全保障：加卢津](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F06%2F29%2FlImmD9e9gtya5rsJBeI9UaWcIYM8X1rauvRAHW0p.webp&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F06%2F29%2FlImmD9e9gtya5rsJBeI9UaWcIYM8X1rauvRAHW0p.webp&q=75" alt="亚美尼亚在集安组织框架内以及与俄罗斯的双边形式中都保有自身的安全保障：加卢津"></div>
+
+<p align="center"><em>亚美尼亚在集安组织框架内以及与俄罗斯的双边形式中都保有自身的安全保障：加卢津</em></p>
 
 俄罗斯外交部副部长米哈伊尔.加卢津表示，莫斯科希望看到亚美尼亚恢复其在集体安全条约组织的全面参与。
 
@@ -102,7 +112,9 @@
 
 据俄罗斯外交副部长称，帕什尼扬-普京谈判是在建设性氛围中进行的
 
-![据俄罗斯外交副部长称，帕什尼扬-普京谈判是在建设性氛围中进行的](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F11%2FySofLD15WVyhV0AvJCvHsxpa3HH3NFC6VSbQmktF.webp&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F11%2FySofLD15WVyhV0AvJCvHsxpa3HH3NFC6VSbQmktF.webp&q=75" alt="据俄罗斯外交副部长称，帕什尼扬-普京谈判是在建设性氛围中进行的"></div>
+
+<p align="center"><em>据俄罗斯外交副部长称，帕什尼扬-普京谈判是在建设性氛围中进行的</em></p>
 
 俄罗斯外交部副部长米哈伊尔.加卢津表示，亚美尼亚总理尼科尔.帕什尼扬与俄罗斯总统弗拉基米尔.普京12月初在莫斯科的会谈是在建设性氛围中进行的。
 
@@ -124,7 +136,9 @@
 
 俄罗斯表示准备在必要时支持亚美尼亚和阿塞拜疆实现关系正常化
 
-![俄罗斯表示准备在必要时支持亚美尼亚和阿塞拜疆实现关系正常化](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F11%2Fsyc4AsEsPgosmst8E8OM8ulfO66Ra0UJAFWucMP0.webp&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F11%2Fsyc4AsEsPgosmst8E8OM8ulfO66Ra0UJAFWucMP0.webp&q=75" alt="俄罗斯表示准备在必要时支持亚美尼亚和阿塞拜疆实现关系正常化"></div>
+
+<p align="center"><em>俄罗斯表示准备在必要时支持亚美尼亚和阿塞拜疆实现关系正常化</em></p>
 
 俄罗斯外交部副部长米哈伊尔.加卢津表示，莫斯科真正关心南高加索地区的稳定，并准备在必要时支持亚美尼亚和阿塞拜疆实现关系正常化。
 
@@ -146,7 +160,9 @@
 
 尼科尔.帕什尼扬已启程对俄罗斯进行为期两天的工作访问
 
-![尼科尔.帕什尼扬已启程对俄罗斯进行为期两天的工作访问](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F10%2FpIbb9nGlZQAhNIIpFww0O5DePwExQXm9OVn6hMaO.webp&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F10%2FpIbb9nGlZQAhNIIpFww0O5DePwExQXm9OVn6hMaO.webp&q=75" alt="尼科尔.帕什尼扬已启程对俄罗斯进行为期两天的工作访问"></div>
+
+<p align="center"><em>尼科尔.帕什尼扬已启程对俄罗斯进行为期两天的工作访问</em></p>
 
 总理尼科尔.帕什尼扬已启程对俄罗斯进行为期两天的访问，参加在莫斯科举行的欧亚经济联盟和独联体总理级会议。
 
@@ -162,7 +178,9 @@
 
 帕什尼扬总理将出席在莫斯科举行的欧亚经济联盟和独联体总理级会议
 
-![帕什尼扬总理将出席在莫斯科举行的欧亚经济联盟和独联体总理级会议](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F10%2F3zJUcnI7SWwx1EIrVnrMwlCwzKd4Ziy7sRUpSgnx.webp&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F10%2F3zJUcnI7SWwx1EIrVnrMwlCwzKd4Ziy7sRUpSgnx.webp&q=75" alt="帕什尼扬总理将出席在莫斯科举行的欧亚经济联盟和独联体总理级会议"></div>
+
+<p align="center"><em>帕什尼扬总理将出席在莫斯科举行的欧亚经济联盟和独联体总理级会议</em></p>
 
 亚美尼亚总理尼科尔.帕什尼扬将于12月10日前往俄罗斯首都莫斯科，参加欧亚经济联盟和独立国家联合体政府首脑理事会会议。
 
@@ -180,7 +198,9 @@
 
 亚美尼亚与立陶宛将举行欧洲一体化部长级会议
 
-![亚美尼亚与立陶宛将举行欧洲一体化部长级会议](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F10%2Fnw5LVGeiIZs7AjcQsm39EYn6skjjV8tS87w9Jsuh.webp&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F10%2Fnw5LVGeiIZs7AjcQsm39EYn6skjjV8tS87w9Jsuh.webp&q=75" alt="亚美尼亚与立陶宛将举行欧洲一体化部长级会议"></div>
+
+<p align="center"><em>亚美尼亚与立陶宛将举行欧洲一体化部长级会议</em></p>
 
 亚美尼亚外交与国际贸易部长阿拉拉特.米尔佐扬将于12月10日对立陶宛共和国进行工作访问。
 
@@ -212,7 +232,9 @@
 
 就飞地和外飞地问题已在政治层面达成协议：总理
 
-![就飞地和外飞地问题已在政治层面达成协议：总理](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F10%2F69NTnKzj0MZ7eyuQ2La4oZ3EWk4HZhMtyWdy4eLU.webp&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F10%2F69NTnKzj0MZ7eyuQ2La4oZ3EWk4HZhMtyWdy4eLU.webp&q=75" alt="就飞地和外飞地问题已在政治层面达成协议：总理"></div>
+
+<p align="center"><em>就飞地和外飞地问题已在政治层面达成协议：总理</em></p>
 
 总理尼科尔.帕什尼扬表示，关于飞地和外飞地问题已在政治层面达成协议，而各方正朝着最终协议的方向推进。
 
@@ -234,7 +256,9 @@
 
 帕什尼扬总理称多家公司有兴趣为TRIPP融资
 
-![帕什尼扬总理称多家公司有兴趣为TRIPP融资](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F10%2FEqulMMluFcY7h5vhtOyLCdrpBm5yrbMCfNeQhjw4.webp&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F10%2FEqulMMluFcY7h5vhtOyLCdrpBm5yrbMCfNeQhjw4.webp&q=75" alt="帕什尼扬总理称多家公司有兴趣为TRIPP融资"></div>
+
+<p align="center"><em>帕什尼扬总理称多家公司有兴趣为TRIPP融资</em></p>
 
 总理尼科尔.帕什尼扬表示，“特朗普国际和平与繁荣之路”（TRIPP）项目的建设预计将于2027年开始。
 
@@ -258,7 +282,9 @@
 
 亚行预测亚美尼亚2027年实际GDP增长5.5%
 
-![亚行预测亚美尼亚2027年实际GDP增长5.5%](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F10%2FomJb3hsBFxQ6BngUIykyWVO8S2utB3obV5lnp14f.webp&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F10%2FomJb3hsBFxQ6BngUIykyWVO8S2utB3obV5lnp14f.webp&q=75" alt="亚行预测亚美尼亚2027年实际GDP增长5.5%"></div>
+
+<p align="center"><em>亚行预测亚美尼亚2027年实际GDP增长5.5%</em></p>
 
 亚洲开发银行（ADB）发布了《亚洲发展展望》报告，预测亚美尼亚实际GDP在2026年和2027年均增长5.5%。
 
@@ -282,7 +308,9 @@
 
 亚美尼亚公民入境亚美尼亚的人数比出境人数多出4.4万人：总理
 
-![亚美尼亚公民入境亚美尼亚的人数比出境人数多出4.4万人：总理](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F08%2F17%2FkyVliuFDgDQ00oFGlVz2pj703GfXPt5J7rB4OPRG.webp&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F08%2F17%2FkyVliuFDgDQ00oFGlVz2pj703GfXPt5J7rB4OPRG.webp&q=75" alt="亚美尼亚公民入境亚美尼亚的人数比出境人数多出4.4万人：总理"></div>
+
+<p align="center"><em>亚美尼亚公民入境亚美尼亚的人数比出境人数多出4.4万人：总理</em></p>
 
 亚美尼亚总理尼科尔.帕什尼扬表示，截至2026年12月9日，亚美尼亚公民入境人数比出境人数多出44，000人。他是在议会政府质询环节回答“强大亚美尼亚”党团议员阿努什.米尔佐扬的提问时作出上述表述的。
 
@@ -320,7 +348,9 @@
 
 总理打算在同一天举行宪法和欧盟成员国问题的全民公投
 
-![总理打算在同一天举行宪法和欧盟成员国问题的全民公投](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F09%2FtPhrbwii3ldSTuvJGTIZl5lEvoowEfzsoXs0XFYL.webp&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F09%2FtPhrbwii3ldSTuvJGTIZl5lEvoowEfzsoXs0XFYL.webp&q=75" alt="总理打算在同一天举行宪法和欧盟成员国问题的全民公投"></div>
+
+<p align="center"><em>总理打算在同一天举行宪法和欧盟成员国问题的全民公投</em></p>
 
 总理表示，计划在同一天举行关于通过新宪法和关于亚美尼亚加入欧盟的全民公投。据亚美尼亚通讯社报道，总理尼科尔.帕什尼扬于12月9日在政府质询环节回答议员阿图尔.霍夫汉尼斯扬的提问时宣布了这一意向。
 
@@ -340,7 +370,9 @@
 
 总理尼科尔·帕什尼扬表示，应对所谓“西阿塞拜疆”言论的策略是签署并批准亚美尼亚与阿塞拜疆之间的和平协议。据亚美尼亚通讯社报道，总理于12月9日在国民议会政府质询环节回答“强大亚美尼亚”党团议员玛丽安娜·加赫拉马尼扬的提问时发表了上述言论。该议员援引外交情报局的年度报告，询问亚美尼亚正在采取哪些政治和国际法律步骤来
 
-![总理在关于“西阿塞拜疆”的声明中看到了破坏和平的目的](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F09%2FQfVnWeId6wqAbrIJ85ttbGyy5wY9WUjTno1t7anT.webp&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F09%2FQfVnWeId6wqAbrIJ85ttbGyy5wY9WUjTno1t7anT.webp&q=75" alt="总理在关于“西阿塞拜疆”的声明中看到了破坏和平的目的"></div>
+
+<p align="center"><em>总理在关于“西阿塞拜疆”的声明中看到了破坏和平的目的</em></p>
 
 总理尼科尔·帕什尼扬表示，应对所谓“西阿塞拜疆”言论的策略是签署并批准亚美尼亚与阿塞拜疆之间的和平协议。据亚美尼亚通讯社报道，总理于12月9日在国民议会政府质询环节回答“强大亚美尼亚”党团议员玛丽安娜·加赫拉马尼扬的提问时发表了上述言论。
 
@@ -366,7 +398,9 @@
 
 亚美尼亚外交与国际贸易副部长与瑞典外交部国务秘书讨论了两国扩大经济合作的可能性
 
-![亚美尼亚外交与国际贸易副部长与瑞典外交部国务秘书讨论了两国扩大经济合作的可能性](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F09%2FB4zMfXalqOL3hFLLYrrlUM8Hf1Je2zxM44rUPfKg.webp&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F09%2FB4zMfXalqOL3hFLLYrrlUM8Hf1Je2zxM44rUPfKg.webp&q=75" alt="亚美尼亚外交与国际贸易副部长与瑞典外交部国务秘书讨论了两国扩大经济合作的可能性"></div>
+
+<p align="center"><em>亚美尼亚外交与国际贸易副部长与瑞典外交部国务秘书讨论了两国扩大经济合作的可能性</em></p>
 
 在访问斯德哥尔摩期间，亚美尼亚外交与国际贸易副部长瓦汉.科斯塔尼扬会见了瑞典新任外交国务秘书卡琳.奥洛夫斯多特。
 
@@ -390,7 +424,9 @@
 
 2026年上半年，亚美尼亚外国投资净流入额增长两倍，达到21.86亿美元
 
-![2026年上半年，亚美尼亚外国投资净流入额增长两倍，达到21.86亿美元](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F09%2FIKrqr7iasIrw4VpEAmWSn6cgSn0khpqAx2r602zC.webp&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F09%2FIKrqr7iasIrw4VpEAmWSn6cgSn0khpqAx2r602zC.webp&q=75" alt="2026年上半年，亚美尼亚外国投资净流入额增长两倍，达到21.86亿美元"></div>
+
+<p align="center"><em>2026年上半年，亚美尼亚外国投资净流入额增长两倍，达到21.86亿美元</em></p>
 
 亚美尼亚经济部长格沃尔格·帕波扬表示，2026年前六个月亚美尼亚外国投资净流入额为21.86亿美元。
 
@@ -410,7 +446,9 @@
 
 鲁比奥与菲丹讨论了推动南高加索和平的努力
 
-![鲁比奥与菲丹讨论了推动南高加索和平的努力](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F09%2FQErhlA7JWIm6tuEAV6sdHXNxtdSqtv0RvsPTuNx8.webp&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F09%2FQErhlA7JWIm6tuEAV6sdHXNxtdSqtv0RvsPTuNx8.webp&q=75" alt="鲁比奥与菲丹讨论了推动南高加索和平的努力"></div>
+
+<p align="center"><em>鲁比奥与菲丹讨论了推动南高加索和平的努力</em></p>
 
 美国国务卿马尔科.鲁比奥与土耳其外交部长哈坎.菲丹通了电话。
 
@@ -430,7 +468,9 @@
 
 亚美尼亚总统出席2026年阿布扎比金融周
 
-![亚美尼亚总统出席2026年阿布扎比金融周](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F09%2FRmNBR7xxfGETxv2S2oG0zYsnLUqevtQaR29fQ0Xj.webp&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F09%2FRmNBR7xxfGETxv2S2oG0zYsnLUqevtQaR29fQ0Xj.webp&q=75" alt="亚美尼亚总统出席2026年阿布扎比金融周"></div>
+
+<p align="center"><em>亚美尼亚总统出席2026年阿布扎比金融周</em></p>
 
 亚美尼亚总统瓦哈根·哈恰图良在访问阿拉伯联合酋长国期间出席了2026年阿布扎比金融周（ADFW 2026）。
 
@@ -450,7 +490,9 @@
 
 米尔佐扬与哈提卜扎德讨论了亚美尼亚-伊朗贸易和经济合作
 
-![米尔佐扬与哈提卜扎德讨论了亚美尼亚-伊朗贸易和经济合作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F09%2FmCul1q0E39cfdYp9eGHi2dg2Qcj0r7C1QrGKqw1h.webp&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F09%2FmCul1q0E39cfdYp9eGHi2dg2Qcj0r7C1QrGKqw1h.webp&q=75" alt="米尔佐扬与哈提卜扎德讨论了亚美尼亚-伊朗贸易和经济合作"></div>
+
+<p align="center"><em>米尔佐扬与哈提卜扎德讨论了亚美尼亚-伊朗贸易和经济合作</em></p>
 
 亚美尼亚外交与国际贸易部长阿拉拉特.米尔佐扬接见了伊朗副外长兼政治与国际问题研究所所长赛义德.哈提卜扎德。
 
@@ -468,7 +510,9 @@
 
 *2026-12-08 15:57*
 
-![我们准备好尽快与阿塞拜疆签署并批准和平协议：阿拉拉特.米尔佐扬](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F08%2FLSYACPetqMAGA4dl9myu29pURNORnAEkC1TlVRH0.webp&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F08%2FLSYACPetqMAGA4dl9myu29pURNORnAEkC1TlVRH0.webp&q=75" alt="我们准备好尽快与阿塞拜疆签署并批准和平协议：阿拉拉特.米尔佐扬"></div>
+
+<p align="center"><em>我们准备好尽快与阿塞拜疆签署并批准和平协议：阿拉拉特.米尔佐扬</em></p>
 
 亚美尼亚外交与国际贸易部长阿拉拉特.米尔佐扬表示，通信基础设施的存在、项目讨论以及贸易和过境流动显著加强了南高加索地区的安全。
 
@@ -488,7 +532,9 @@
 
 *2026-12-08 13:16*
 
-![安全委员会秘书向阿塞拜疆方面转交了1254封写给被关押在阿塞拜疆的亚美尼亚被拘留者的信件](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F07%2FzEnTHEciS6uRCtTnq3LYIRNwDUBPvuGol9rDBskl.webp&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F07%2FzEnTHEciS6uRCtTnq3LYIRNwDUBPvuGol9rDBskl.webp&q=75" alt="安全委员会秘书向阿塞拜疆方面转交了1254封写给被关押在阿塞拜疆的亚美尼亚被拘留者的信件"></div>
+
+<p align="center"><em>安全委员会秘书向阿塞拜疆方面转交了1254封写给被关押在阿塞拜疆的亚美尼亚被拘留者的信件</em></p>
 
 亚美尼亚安全委员会秘书阿伦.西蒙尼扬在访问阿塞拜疆期间，向阿塞拜疆方面转交了1254封写给被关押在巴库的亚美尼亚人的信件。他是在接受“自由”广播电台采访时通报这一消息的。
 
@@ -510,7 +556,9 @@
 
 *2026-12-08 13:15*
 
-![总理参观了位于约旦河畔的耶稣基督受洗处](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F07%2FLywxh5N6kS83WSplFWtMNYv6QduYvL06S6JdZ9kI.webp&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F07%2FLywxh5N6kS83WSplFWtMNYv6QduYvL06S6JdZ9kI.webp&q=75" alt="总理参观了位于约旦河畔的耶稣基督受洗处"></div>
+
+<p align="center"><em>总理参观了位于约旦河畔的耶稣基督受洗处</em></p>
 
 正在约旦哈希姆王国进行工作访问的亚美尼亚共和国总理尼科尔.帕什尼扬参观了位于约旦河畔的耶稣基督受洗处。
 
@@ -530,7 +578,9 @@
 
 帕皮基扬在《2026中国航展》展馆中了解了军事装备的先进样品
 
-![帕皮基扬在《2026中国航展》展馆中了解了军事装备的先进样品](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F08%2FCfIAGkHQfvojWPbHN4o77h32w024clNtdaOlle5t.webp&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F08%2FCfIAGkHQfvojWPbHN4o77h32w024clNtdaOlle5t.webp&q=75" alt="帕皮基扬在《2026中国航展》展馆中了解了军事装备的先进样品"></div>
+
+<p align="center"><em>帕皮基扬在《2026中国航展》展馆中了解了军事装备的先进样品</em></p>
 
 亚美尼亚国防部长苏伦.帕皮基扬在中国“2026中国航展”国际展览的展馆中参观了军事装备和武器的先进样品。
 
@@ -548,7 +598,9 @@
 
 帕什尼扬谈及亚美尼亚-土耳其边境开放的可能性
 
-![帕什尼扬谈及亚美尼亚-土耳其边境开放的可能性](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F08%2FJapxba7vrfcZJPm6jZgwvoiVnSehR8eO7lPR04YR.webp&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F08%2FJapxba7vrfcZJPm6jZgwvoiVnSehR8eO7lPR04YR.webp&q=75" alt="帕什尼扬谈及亚美尼亚-土耳其边境开放的可能性"></div>
+
+<p align="center"><em>帕什尼扬谈及亚美尼亚-土耳其边境开放的可能性</em></p>
 
 亚美尼亚总理尼科尔.帕什尼扬表示，他相信亚美尼亚-土耳其边境将在不久的将来开放。
 
@@ -566,7 +618,9 @@
 
 帕什尼扬谈到了亚美尼亚、阿塞拜疆和土耳其输电线路的连接
 
-![帕什尼扬谈到了亚美尼亚、阿塞拜疆和土耳其输电线路的连接](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F08%2FBCQyqBdKgI02cf6jCcafvuuHp5j2qqCRuEI2fZt7.webp&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F08%2FBCQyqBdKgI02cf6jCcafvuuHp5j2qqCRuEI2fZt7.webp&q=75" alt="帕什尼扬谈到了亚美尼亚、阿塞拜疆和土耳其输电线路的连接"></div>
+
+<p align="center"><em>帕什尼扬谈到了亚美尼亚、阿塞拜疆和土耳其输电线路的连接</em></p>
 
 亚美尼亚总理尼科尔·帕什尼扬在《和平十字路口：全球转型中的亚美尼亚提议》论坛上表示，亚美尼亚正与阿塞拜疆就电力合作进行积极谈判。
 
@@ -586,7 +640,9 @@
 
 伊朗正密切关注TRIPP项目相关事态发展：埃斯梅尔.巴加伊
 
-![伊朗正密切关注TRIPP项目相关事态发展：埃斯梅尔.巴加伊](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F07%2Fa4FdN4KBCICRrrMtMTNzcEZDLnY8jUrSdjMSya8w.webp&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F07%2Fa4FdN4KBCICRrrMtMTNzcEZDLnY8jUrSdjMSya8w.webp&q=75" alt="伊朗正密切关注TRIPP项目相关事态发展：埃斯梅尔.巴加伊"></div>
+
+<p align="center"><em>伊朗正密切关注TRIPP项目相关事态发展：埃斯梅尔.巴加伊</em></p>
 
 伊朗外交部官方人埃斯梅尔.巴加伊表示，德黑兰正在密切关注TRIPP项目相关事态发展。
 
@@ -602,7 +658,9 @@
 
 亚美尼亚-伊朗战略伙伴关系文件预计将于明年签署
 
-![亚美尼亚-伊朗战略伙伴关系文件预计将于明年签署](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F07%2Ffaem4WqRSkUFEatmEtYzaT31UC8lf3rWKcJp93i0.webp&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F07%2Ffaem4WqRSkUFEatmEtYzaT31UC8lf3rWKcJp93i0.webp&q=75" alt="亚美尼亚-伊朗战略伙伴关系文件预计将于明年签署"></div>
+
+<p align="center"><em>亚美尼亚-伊朗战略伙伴关系文件预计将于明年签署</em></p>
 
 亚美尼亚外交与国际贸易部副部长瓦汉.科斯塔尼扬表示，希望亚美尼亚与伊朗明年能最终敲定并签署战略伙伴关系文件。
 
@@ -620,7 +678,9 @@
 
 *2026-12-07 13:22*
 
-![亚美尼亚外交与国际贸易副部称伊朗对TRIPP项目的关切已消除](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F07%2FrPOkphQTCpgifluIoDi0vdjxsJZvdMPpU6iBOhJ7.webp&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F07%2FrPOkphQTCpgifluIoDi0vdjxsJZvdMPpU6iBOhJ7.webp&q=75" alt="亚美尼亚外交与国际贸易副部称伊朗对TRIPP项目的关切已消除"></div>
+
+<p align="center"><em>亚美尼亚外交与国际贸易副部称伊朗对TRIPP项目的关切已消除</em></p>
 
 亚美尼亚外交与国际贸易副部长瓦汉.科斯塔尼扬表示，伊朗对TRIPP项目实施的所有关切已消除。
 
@@ -648,7 +708,9 @@
 
 莫斯科期待帕什尼扬出席欧亚经济联盟总理级会议
 
-![莫斯科期待帕什尼扬出席欧亚经济联盟总理级会议](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F07%2FOznfqWHzmZCrbio6QCTyxtAGd4F1P85RzqH65HtB.webp&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F07%2FOznfqWHzmZCrbio6QCTyxtAGd4F1P85RzqH65HtB.webp&q=75" alt="莫斯科期待帕什尼扬出席欧亚经济联盟总理级会议"></div>
+
+<p align="center"><em>莫斯科期待帕什尼扬出席欧亚经济联盟总理级会议</em></p>
 
 俄罗斯副总理阿列克谢.奥韦尔丘克预计亚美尼亚总理尼科尔.帕什尼扬将出席下周在莫斯科举行的有欧亚经济联盟成员国政府首脑参加的理事会会议。
 
@@ -666,7 +728,9 @@
 
 据国防部发言人阿拉姆·托罗相介绍，亚美尼亚国防部长苏伦.帕皮基扬于12月7日出席了在珠海举行的2026年中国国际航空航天博览会（«Airshow China 2026»）开幕式。苏伦.帕皮基扬于12月6日抵达中国进行工作访问。
 
-![亚美尼亚国防部长出席2026年中国航展](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F07%2FgDdgsbRTe0uvcxLUjZDsrAvko5hcYkYe49SP4pTx.webp&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F07%2FgDdgsbRTe0uvcxLUjZDsrAvko5hcYkYe49SP4pTx.webp&q=75" alt="亚美尼亚国防部长出席2026年中国航展"></div>
+
+<p align="center"><em>亚美尼亚国防部长出席2026年中国航展</em></p>
 
 据国防部发言人阿拉姆·托罗相介绍，亚美尼亚国防部长苏伦.帕皮基扬于12月7日出席了在珠海举行的2026年中国国际航空航天博览会（«Airshow China 2026»）开幕式。
 
@@ -682,7 +746,9 @@
 
 亚美尼亚总理尼科尔.帕什尼扬已对约旦哈希姆王国进行工作访问。据亚美尼亚通讯社报道，亚美尼亚政府发布了这一消息。约旦司法国务部长南希.纳姆鲁卡在安曼国际机场迎接了亚美尼亚总理。总理将于12月7日参加“战争条件下的人道主义”高级别国际会议。
 
-![尼科尔.帕什尼扬已抵达约旦](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F07%2FYnFRoA9SZZi0EmLu7qsQOi04kKAPJ8tce1XoNpL3.webp&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F07%2FYnFRoA9SZZi0EmLu7qsQOi04kKAPJ8tce1XoNpL3.webp&q=75" alt="尼科尔.帕什尼扬已抵达约旦"></div>
+
+<p align="center"><em>尼科尔.帕什尼扬已抵达约旦</em></p>
 
 亚美尼亚总理尼科尔.帕什尼扬已对约旦哈希姆王国进行工作访问。
 
@@ -702,7 +768,9 @@
 
 特朗普在与阿利耶夫的会晤中谈及了TRIPP项目
 
-![特朗普在与阿利耶夫的会晤中谈及了TRIPP项目](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F01%2F0OK8MzgwTg7Vjj7SxG2rO7qWEgdTa3pTY1DDTwUJ.webp&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F01%2F0OK8MzgwTg7Vjj7SxG2rO7qWEgdTa3pTY1DDTwUJ.webp&q=75" alt="特朗普在与阿利耶夫的会晤中谈及了TRIPP项目"></div>
+
+<p align="center"><em>特朗普在与阿利耶夫的会晤中谈及了TRIPP项目</em></p>
 
 美国总统唐纳德.特朗普在白宫会见阿塞拜疆总统伊利哈姆.阿利耶夫时提到了“特朗普国际和平与繁荣之路”（TRIPP）项目。
 
@@ -730,7 +798,9 @@ TRIPP是一个过境和基础设施项目，旨在通过亚美尼亚领土确保
 
 亚美尼亚侨民事务高级专员扎雷·西纳尼扬表示，2025年亚美尼亚的归国侨民趋势处于正常水平。他指出，去年因“热点地区”局势影响，未出现大规模归国，但人员流动也未显著减少。"近年来，最大的增长发生在2022至2023年，这与俄乌冲突有关。去年，大多数归国者来自俄罗斯。这很自然，因为当地居住着大量亚美尼亚人。此外，他们在地理、心理和文化渊源上都与我们很接近
 
-![2025年，大多数返回亚美尼亚的归国者来自俄罗斯](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F01%2F12%2FJSUBFsjJxOtojRDyDUmbPsb0bAQ0eRrrgl7pVHd2.webp&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F01%2F12%2FJSUBFsjJxOtojRDyDUmbPsb0bAQ0eRrrgl7pVHd2.webp&q=75" alt="2025年，大多数返回亚美尼亚的归国者来自俄罗斯"></div>
+
+<p align="center"><em>2025年，大多数返回亚美尼亚的归国者来自俄罗斯</em></p>
 
 亚美尼亚侨民事务高级专员扎雷·西纳尼扬表示，2025年亚美尼亚的归国侨民趋势处于正常水平。他指出，去年因“热点地区”局势影响，未出现大规模归国，但人员流动也未显著减少。
 
@@ -748,7 +818,9 @@ TRIPP是一个过境和基础设施项目，旨在通过亚美尼亚领土确保
 
 *2024-04-08 15:28*
 
-![勒姆金研究所所长敦促将阿塞拜疆在卡拉巴赫的行动称为种族灭绝，并适用相关公约](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstatic%2Fnews%2Fb%2F2024%2F04%2F1134238.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstatic%2Fnews%2Fb%2F2024%2F04%2F1134238.jpg&q=75" alt="勒姆金研究所所长敦促将阿塞拜疆在卡拉巴赫的行动称为种族灭绝，并适用相关公约"></div>
+
+<p align="center"><em>勒姆金研究所所长敦促将阿塞拜疆在卡拉巴赫的行动称为种族灭绝，并适用相关公约</em></p>
 
 埃里温，4月08日，阿尔门新闻媒体: 国际社会有必要采取明确的步骤对阿塞拜疆采取行动，因为像其总统阿里耶夫这样犯下种族灭绝罪行的独裁者，只有在有人强迫他们停止时才会停下来。
 
@@ -764,7 +836,9 @@ TRIPP是一个过境和基础设施项目，旨在通过亚美尼亚领土确保
 
 然后是2023年4月哈卡里检查站的建设，他一直在推动，一直在推动，每次他都在推动，国际社会继续通过继续干预他来安抚他，其结果总是种族灭绝，当你面对一个种族灭绝的独裁者时，他们应该看到这一点。
 
-![MXO_1050.JPG (702 KB)](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstatic%2Falinn%2F01%2F10%2FNewFolder%2FNewFolder%2FNewFolder%2FNewFolder%2Frush%2FMXO_1050.JPG&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstatic%2Falinn%2F01%2F10%2FNewFolder%2FNewFolder%2FNewFolder%2FNewFolder%2Frush%2FMXO_1050.JPG&q=75" alt="MXO_1050.JPG (702 KB)"></div>
+
+<p align="center"><em>MXO_1050.JPG (702 KB)</em></p>
 
 -你认为纳戈尔诺-卡拉巴赫的亚美尼亚人有没有可能在得到明确和强有力的国际保障的情况下返回家园？你认为，国际社会在这个问题上能够或应该做些什么？
 
@@ -776,7 +850,9 @@ TRIPP是一个过境和基础设施项目，旨在通过亚美尼亚领土确保
 
 这是阿尔查赫人长期以来提出的要求，世界需要认真对待这些要求。我们不再处于殖民时期。政府可以简单地迁移人民，因为他们想要土地。在基于规则的秩序中，事情不是这样运行的。如果西方世界希望生活在基于规则的秩序中，他们也必须找到实施该基于规则的秩序的方法。同样，自从2023年9月19日之前以及现在相同的事情都适用，那就是，阿塞拜疆必须以真诚的方式被带到谈判桌上，与阿尔查赫的亚美尼亚人一起找到某种解决方案，让他们可以在和平与安全中以自治的方式生活在自己祖居地上。因此，我认为国际社会需要压力以促进对阿尔查赫人民的自决问题。
 
-![MXO_1038.JPG (834 KB)](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstatic%2Falinn%2F01%2F10%2FNewFolder%2FNewFolder%2FNewFolder%2FNewFolder%2Frush%2FMXO_1038.JPG&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstatic%2Falinn%2F01%2F10%2FNewFolder%2FNewFolder%2FNewFolder%2FNewFolder%2Frush%2FMXO_1038.JPG&q=75" alt="MXO_1038.JPG (834 KB)"></div>
+
+<p align="center"><em>MXO_1038.JPG (834 KB)</em></p>
 
 - 在2023年9月亚美尼亚人被驱逐之后，勒姆金研究所也对纳戈尔诺-卡拉巴赫前领导人的非法拘留表示关切，并警告他们生命受到危险。在这方面，国际社会应采取哪些步骤来释放他们，可以采取哪些方法？
 
@@ -784,7 +860,9 @@ TRIPP是一个过境和基础设施项目，旨在通过亚美尼亚领土确保
 
 他们中的大多数人是阿尔查赫的民选政治人物，他们在自由之家的这个地区有一个非常好的民主评级，有着真正良好的自由评级，好得多。我认为有30分的差距，就像阿塞拜疆只有9分。这确实与民主有关，因为这也与自决、民族解放、去殖民化等问题有关。我们必须改变言论，并让阿塞拜疆知道，这些人不是合法的囚犯，他们是人质，他们是俘虏，他们甚至没有被指控犯有任何实际的罪行，他们被指控想要自决。那算是什么罪行？所有这一切都是对亚美尼亚人想要主权的惩罚。
 
-![MXO_1046.JPG (730 KB)](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstatic%2Falinn%2F01%2F10%2FNewFolder%2FNewFolder%2FNewFolder%2FNewFolder%2Frush%2FMXO_1046.JPG&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstatic%2Falinn%2F01%2F10%2FNewFolder%2FNewFolder%2FNewFolder%2FNewFolder%2Frush%2FMXO_1046.JPG&q=75" alt="MXO_1046.JPG (730 KB)"></div>
+
+<p align="center"><em>MXO_1046.JPG (730 KB)</em></p>
 
 - 阿塞拜疆当局继续摧毁和破坏纳戈尔诺-卡拉巴赫的亚美尼亚历史遗产。阿塞拜疆士兵亵渎和毁坏亚美尼亚的历史和文化遗迹，甚至是亚美尼亚的墓地。最近的破坏行为是破坏纳戈尔诺-卡拉巴赫国民议会大厦。埃莉莎博士，国际社会应该采取什么样的步骤来制止阿塞拜疆的这种侵犯和破坏行为？因为我们看到这是一场文化灭绝。
 
@@ -794,7 +872,9 @@ TRIPP是一个过境和基础设施项目，旨在通过亚美尼亚领土确保
 
 国际刑事法院可能会介入。对亚美尼亚来说是困难的时期，但第三国也可以将阿塞拜疆带到国际法院(ICJ)面前。我很希望能看到这样的事情。必须采取一些重大行动来阻止阿塞拜疆的行动，因为这不符合阿塞拜疆人民的利益，我可以这样说。而且，阿里耶夫确实依赖于这种对亚美尼亚的恐惧和对亚美尼亚敌人的不断胜利来维持自己在阿塞拜疆的地位和权力。这只是一个可怕的局面。我认为亚美尼亚正在尽最大努力应对这一问题。但我认为西方世界需要明白，像阿里耶夫这样的种族灭绝者除非有人制止他们，否则不会停止。
 
-![MXO_1071.JPG (681 KB)](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstatic%2Falinn%2F01%2F10%2FNewFolder%2FNewFolder%2FNewFolder%2FNewFolder%2Frush%2FMXO_1071.JPG&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstatic%2Falinn%2F01%2F10%2FNewFolder%2FNewFolder%2FNewFolder%2FNewFolder%2Frush%2FMXO_1071.JPG&q=75" alt="MXO_1071.JPG (681 KB)"></div>
+
+<p align="center"><em>MXO_1071.JPG (681 KB)</em></p>
 
 - 考虑到一般情况下，种族灭绝是由国家及其领导人实施的，同时考虑到存在不允许干涉国家内部事务的必然原则，我们如何预防种族灭绝或追究其罪犯的犯罪责任，我们在这种情况下有哪些工具？
 
@@ -814,7 +894,9 @@ TRIPP是一个过境和基础设施项目，旨在通过亚美尼亚领土确保
 
 独家报道：前国际刑事法院首席检察官路易斯•莫雷诺•奥坎波表示，纳戈尔诺-卡拉巴赫的逃亡是种族灭绝
 
-![独家报道：前国际刑事法院首席检察官路易斯•莫雷诺•奥坎波表示，纳戈尔诺-卡拉巴赫的逃亡是种族灭绝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstatic%2Fnews%2Fb%2F2023%2F11%2F1123809.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstatic%2Fnews%2Fb%2F2023%2F11%2F1123809.jpg&q=75" alt="独家报道：前国际刑事法院首席检察官路易斯•莫雷诺•奥坎波表示，纳戈尔诺-卡拉巴赫的逃亡是种族灭绝"></div>
+
+<p align="center"><em>独家报道：前国际刑事法院首席检察官路易斯•莫雷诺•奥坎波表示，纳戈尔诺-卡拉巴赫的逃亡是种族灭绝</em></p>
 
 布鲁塞尔，11月9日，阿尔门新闻媒体。国际刑事法院（ICC）前首席检察官路易斯•莫雷诺•奥坎波表示，各国故意忽视种族灭绝的风险，以逃避防止种族灭绝的义务。 奥坎波在接受“阿尔门新闻媒体”通诉社驻布鲁塞尔的记者采访时表示，阿塞拜疆袭击后，亚美尼亚人在纳戈尔诺-卡拉巴赫被迫流离失所，构成种族灭绝。 "奥坎波先生，8月7日，你向阿尔察赫共和国总统提供并发表了你的专业意见，认为封锁和完全围困阿尔察赫是种族灭绝。当时可以启动什么程序来防止即将到来的灾难？" "这份报告很重要，因为我们在公众舆论中提出了一个观点。然而，各国正在做一些令人着迷的事情，他们故意忽视种族灭绝的风险，以逃避防止种族灭绝的义务。我们基本上发现，各国都在努力避免使用种族灭绝这个词。甚至因为当美国国会收到这份报告并开始活动时，当时的美国国务院在没有提及种族灭绝的情况下表示，他们将在国际上保护纳戈尔诺-卡拉巴赫。但为时已晚。他们说，三天后阿利耶夫发动了袭击。" "你如何解读9月19日之后在纳戈尔诺-卡拉巴赫发生的事情？看起来，当许多人说种族灭绝时，他们只是想象一场大屠杀。但在几天内，超过十万人被迫离开了他们的家园，留下了一切。" "根据 《灭绝种族罪公约》 第2B条，这也是一种种族灭绝。 胡安•门德斯（Juan Mendes）的一份新报告称，10万人的离开表明了精神上的伤害。因此，这是另一种形式的种族灭绝，而不仅仅是杀戮。" "有哪些法律机制可以保障阿尔扎赫人民的权利？您认为根据国际规范恢复这些人民的权利有多现实？" "我认为目前重要的是法国正在推动这一点。我们应该争取尊重人民的权利，即使人民已经离开那个地区，他们仍然是土地和地方的所有者，因此他们的权利必须得到尊重。我认为另一个优先事项是恢复，释放人质。阿塞拜疆有53人在监狱里。问题是，国际法并不是说，如果有人偷了你的自行车，你可以去警察局和法院。不，没有这样的事。我们有国际法院，大概是为国家服务的，还有国际刑事法院，负责起诉个人。 释放这些人的法律程序尚不清楚，但我们应该在政治上发展这一程序。这就是为什么这次会议很重要。" "您如何评价国际社会的行为？哪些事情是国际社会本来可以做却没有做的，以及无为就导致了这样的结果？" "好的，这是一个问题，一个设计上的失败。因为世界上没有全球性的机构。基本上，唯一的全球性独立机构是国际刑事法院，仅此而已。这还不够。想象一下，一个国家只有一个法院，没有政府，没有政治制度。因此，亚美尼亚应该参与解决这个问题。这就是为什么这样的会议，与政治领导人讨论他们能做什么，并与欧盟和国际刑事法院阐明这是我们需要做的。亚美尼亚正在表明，不仅亚美尼亚面临风险，文明也面临风险，这就是为什么亚美尼亚人并不孤单。但亚美尼亚至关重要。亚美尼亚在世界各地有一个非常重要的社区，所以你们在那里拥有令人难以置信的力量，我们可以利用它。" "有些冲突比其他冲突更受关注，就好像所有的孩子都不是孩子，所有的女人都不是女人。你对这种二元性的解释是什么？" "媒体的关注时间只有6秒。这很正常。达尔富尔种族灭绝是媒体关注的焦点，然后是阿拉伯之春，然后是利比亚，叙利亚，俄罗斯，耶兹迪人，然后是罗兴亚人。总有一场新的冲突掩盖了前一场冲突的失败。这就是为什么今年我们谈论的话题是在2023年发生五次种族灭绝。现在是时候解决这个问题了。亚美尼亚社区和犹太社区如此广泛，这确实有助于改变这种情况。我理解这对亚美尼亚社区来说是一个非常困难的时刻，甚至有可能袭击亚美尼亚，但你必须明白，如果你停止战斗，你永远不会赢。所以，你必须继续战斗，你并不孤单。" 莉莉特•加斯帕里安
 
@@ -830,7 +912,9 @@ TRIPP是一个过境和基础设施项目，旨在通过亚美尼亚领土确保
 
 亚美尼亚对在哈萨克斯坦实施的核电站建设模式感兴趣
 
-![亚美尼亚对在哈萨克斯坦实施的核电站建设模式感兴趣](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F03%2F7jF2ze2t1pIP8XOx2OpyClZ4H79uTq4zhJoRqcF8.webp&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F03%2F7jF2ze2t1pIP8XOx2OpyClZ4H79uTq4zhJoRqcF8.webp&q=75" alt="亚美尼亚对在哈萨克斯坦实施的核电站建设模式感兴趣"></div>
+
+<p align="center"><em>亚美尼亚对在哈萨克斯坦实施的核电站建设模式感兴趣</em></p>
 
 亚美尼亚对哈萨克斯坦的新核电站建设模式感兴趣。
 
@@ -1050,7 +1134,9 @@ TRIPP是一个过境和基础设施项目，旨在通过亚美尼亚领土确保
 
 在2026年世界机器人奥林匹克（WRO）国际公开锦标赛中，“久姆里”发展实验室（GDL）团队夺得欧洲和世界冠军头衔。亚美尼亚青年创新者在“未来创新者”（Future Innovators）类别高年龄组中凭借一款促进无障碍和教育的新颖机器人取得了这一成功。教育类非政府组织Contests Lab联合创始人兼赛事经理安吉拉·巴尔塔
 
-![亚美尼亚在世界机器人奥林匹克公开赛中斩获两项冠军](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F22%2FFTdQ3KCeldVt66WJFNrmoY65BS6VT616Khi4cnvG.webp&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F22%2FFTdQ3KCeldVt66WJFNrmoY65BS6VT616Khi4cnvG.webp&q=75" alt="亚美尼亚在世界机器人奥林匹克公开赛中斩获两项冠军"></div>
+
+<p align="center"><em>亚美尼亚在世界机器人奥林匹克公开赛中斩获两项冠军</em></p>
 
 在2026年世界机器人奥林匹克（WRO）国际公开锦标赛中，“久姆里”发展实验室（GDL）团队夺得欧洲和世界冠军头衔。亚美尼亚青年创新者在“未来创新者”（Future Innovators）类别高年龄组中凭借一款促进无障碍和教育的新颖机器人取得了这一成功。
 
@@ -1080,7 +1166,9 @@ TRIPP是一个过境和基础设施项目，旨在通过亚美尼亚领土确保
 
 *2026-10-22 10:22*
 
-![英伟达创始人将亚美尼亚公司Firebird视为中亚地区新型云计算平台的建设者](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F22%2Fka3TVtHoDC6oAdQasOskgOmpx1mrxNnAPk58Ho8y.webp&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F22%2Fka3TVtHoDC6oAdQasOskgOmpx1mrxNnAPk58Ho8y.webp&q=75" alt="英伟达创始人将亚美尼亚公司Firebird视为中亚地区新型云计算平台的建设者"></div>
+
+<p align="center"><em>英伟达创始人将亚美尼亚公司Firebird视为中亚地区新型云计算平台的建设者</em></p>
 
 英伟达创始人兼首席执行官黄仁勋在柏林举行的英伟达GTC（GPU Technology Conference）上发表演讲，讨论了人工智能基础设施的扩展以及新型云公司在这一进程中的作用。Firebird代表团也出席了会议。
 
@@ -1102,7 +1190,9 @@ Firebird正在发展人工智能工厂的国际网络。其在亚美尼亚的第
 
 *2026-08-13 12:43*
 
-![《阿耳忒弥斯二号》登月任务的宇航员将在第八届斯塔尔慕斯节日期间发表演讲](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F08%2F13%2F3ls6pdA91wmwhxQaHTCacx4bEQYJwp08xFIESgUD.webp&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F08%2F13%2F3ls6pdA91wmwhxQaHTCacx4bEQYJwp08xFIESgUD.webp&q=75" alt="《阿耳忒弥斯二号》登月任务的宇航员将在第八届斯塔尔慕斯节日期间发表演讲"></div>
+
+<p align="center"><em>《阿耳忒弥斯二号》登月任务的宇航员将在第八届斯塔尔慕斯节日期间发表演讲</em></p>
 
 美国宇航局最新月球任务，历史性的《阿耳忒弥斯二号》任务的两名成员美国宇航员维克多.格洛弗和加拿大宇航员杰里米.汉森将作为演讲嘉宾出席第八届斯塔尔慕斯（Starmus）节日。
 
@@ -1115,351 +1205,3 @@ Firebird正在发展人工智能工厂的国际网络。其在亚美尼亚的第
 节日联合创始人加里克·伊斯拉埃良在12月16日举行的新闻发布会上宣布，将设立一枚以珍·古道尔命名的新奖章，名为“Jane Goodall Earth Medal。”
 
 > 原文出處：[《阿耳忒弥斯二号》登月任务的宇航员将在第八届斯塔尔慕斯节日期间发表演讲](https://armenpress.am/zh/article/1257896)｜授權：版權屬亞美尼亞通訊社（ARMENPRESS）所有
-
-
----
-### 亚美尼亚冻结成员资格后称重返集安组织已无可能
-
-*2026-08-11 14:17*
-
-亚美尼亚冻结其在集体安全条约组织的参与已有数年，且看不到回返之路。公民协议党议员萨尔吉斯.汉达尼扬在新闻发布会上发表上述言论，评论了俄罗斯副外长米哈伊尔.加卢津关于集安组织可能在11月11日的峰会上讨论暂停亚美尼亚投票权的声明。汉达尼扬表示：“没有任何理由或情况能迫使我们重新激活在集安组织的参与。你们知道是哪些问题导致亚美尼亚冻结了成员资格，而这些问题至今仍未得到解决。我们甚
-
-亚美尼亚冻结成员资格后称重返集安组织已无可能
-
-![亚美尼亚冻结成员资格后称重返集安组织已无可能](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F08%2F11%2FqoRRh18DxqmE61Zw6s6vzM1kXI64Bd5g3tXU8rPK.webp&q=75)
-
-亚美尼亚冻结其在集体安全条约组织的参与已有数年，且看不到回返之路。
-
-公民协议党议员萨尔吉斯.汉达尼扬在新闻发布会上发表上述言论，评论了俄罗斯副外长米哈伊尔.加卢津关于集安组织可能在11月11日的峰会上讨论暂停亚美尼亚投票权的声明。
-
-汉达尼扬表示：“没有任何理由或情况能迫使我们重新激活在集安组织的参与。你们知道是哪些问题导致亚美尼亚冻结了成员资格，而这些问题至今仍未得到解决。我们甚至没有看到任何政治层级的声明，谴责2022-2023年亚美尼亚主权领土所遭受的事件。”他指的是该时期阿塞拜疆对亚美尼亚主权领土的多次攻击。
-
-亚美尼亚自2024年2月起冻结了在集安组织的活动参与。总理尼科尔.帕什尼扬表示，集安组织未能履行对亚美尼亚的安全承诺。
-
-> 原文出處：[亚美尼亚冻结成员资格后称重返集安组织已无可能](https://armenpress.am/zh/article/1257697)｜授權：版權屬亞美尼亞通訊社（ARMENPRESS）所有
-
-
----
-### 研究表明，女性每周投入44至49小时用于家庭照料，工作时间多于男性
-
-*2026-07-27 13:07*
-
-![研究表明，女性每周投入44至49小时用于家庭照料，工作时间多于男性](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F07%2F27%2FFI7WdI5QluOG2pbnQfMjYD22VuRaZdvwXMvTSE5e.webp&q=75)
-
-在亚美尼亚，女性每周用于工作的时间多于男性。女性因承担家务劳动，在体力上比男性负担更重。由《亚美尼亚》咨询公司受联合国人口基金亚美尼亚办事处委托、英国资助进行的研究显示，女性平均每周花费15.3小时用于家务劳动，如做饭、打扫、洗衣，并花费8.6小时用于照看子女、老一辈人等。
-
-在“亚美尼亚通讯社”新闻厅举行的记者会上，《亚美尼亚》封闭式股份公司管理咨询部门负责人提格兰·德尔巴希扬在介绍研究结果时表示，这一工作负荷的高峰期落在30至35岁的女性身上，每周达到44至49小时。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F07%2F27%2F27lw811HiqCc1fAdl4wV5DIssobAZPLkUs7Lcy7q.webp&q=75)
-
-“男性平均每周花费3.6小时用于家务劳动，2.2小时用于照料事务，其负担峰值仅在30至40岁之间达到每周8至11小时。研究表明，处于工作年龄段的女性所做的工作量约为男性的4至5倍。这是非货币化的工作，即没有报酬，但女性在从事这类劳动时创造了成果，这一成果非常重要，应当得到重视，”提格兰·德尔巴希扬解释。
-
-提格兰·德尔巴希扬在分析研究结果时指出，女性所做的工作中有78%是无偿劳动。换句话说，这是女性在家中用于照料家庭所付出的工作量占比。实际上，女性所做的工作中仅有22%获得报酬。而就男性而言，约11%的工作为无偿劳动，89%为有偿劳动。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F07%2F27%2FIS5IOubZ7xpxtpZeYNdeUy7uRmYxiJJaTlWq79C3.webp&q=75)
-
-发言者指出，女性在社会中的生产力要高得多，因为她们受教育程度更高。因此，发言者认为，应当为女性提供工作的机会，以免经济失去创造更高附加值的机会。
-
-发言者还强调，问题并不在于女性一定要有正式工作，也不在于家务劳动应当获得报酬，而在具备必要条件和采取差异化策略的情况下，应当让女性和家庭有权选择如何安排工作与家庭照料，这对于国家、经济、雇主和家庭都将具有重要意义。
-
-> 原文出處：[研究表明，女性每周投入44至49小时用于家庭照料，工作时间多于男性](https://armenpress.am/zh/article/1256487)｜授權：版權屬亞美尼亞通訊社（ARMENPRESS）所有
-
-
----
-### 重启区域互联互通需要开展极其周密且细致的工作——专家
-
-*2025-11-19 12:13*
-
-![重启区域互联互通需要开展极其周密且细致的工作——专家](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2025%2F11%2F19%2FlcBFZ21PAy9aKPbphc60L85fS3Uq03OcbrzEMBEC.webp&q=75)
-
-重启南高加索地区的互联互通并协调所有区域国家的利益，需要开展极其周密且细致的工作。
-
-高加索研究所所长亚历山大·伊斯坎达良在接受亚美尼亚通讯社采访时，就亚美尼亚政府提出的"和平十字路口"与TRIPP项目前景发表看法。
-
-伊斯坎达良表示："通过开通道路与通信线路，现任亚美尼亚当局旨在确保区域局势更加稳定，并降低可能来自阿塞拜疆的风险。若论及前景，这完全是另一个层面的议题。毕竟当前进展远非终点，而仅仅是开端。华盛顿签署的文件是一份宣言——这份宣言标志着亚美尼亚与阿塞拜疆共同承认开放通信线路的必要性。"
-
-政治分析家强调："TRIPP项目的实施确实面临政治与技术层面的障碍，这些都需要通过谈判解决。我们必须认识到局势的复杂性：阿拉斯河对岸是伊朗边防部队，亚美尼亚一侧驻守着俄罗斯与亚美尼亚边防军，欧洲观察员就近部署，阿塞拜疆力量分布于左右两翼，土耳其势力则稍远相望。与此同时，伊朗正在向北亚美尼亚方向修筑道路，卡潘市设有伊朗领事馆，戈里斯市设有法国领事馆，俄罗斯也计划在卡潘开市设领事馆。若将美国因素纳入考量，如何协调伊朗、美国、俄罗斯、土耳其、阿塞拜疆和亚美尼亚等多方利益将极具挑战。但这并非不可实现，只是意味着需要开展极其严谨细致的工作。我们仍需走过漫长的发展道路。"
-
-伊斯坎达良将这一进程描述为复杂且长期的，并指出全球范围内存在许多类似情况。
-
-"我经常举从白俄罗斯通往俄罗斯加里宁格勒地区的路线为例。这条路线经过立陶宛——须知立陶宛是北约和欧盟成员国；然而各方仍达成协议，允许俄罗斯公民免签证甚至无需护照即可前往加里宁格勒地区。由此可见，此类安排是可能实现的，但需要开展极其精细的协调工作。"亚历山大·伊斯坎达良如是说。
-
-> 原文出處：[重启区域互联互通需要开展极其周密且细致的工作——专家](https://armenpress.am/zh/article/1235389)｜授權：版權屬亞美尼亞通訊社（ARMENPRESS）所有
-
-
----
-### 专家表示，亚美尼亚需要为“和平十字路口”倡议争取更大的国际认可
-
-*2024-12-24 09:00*
-
-![专家表示，亚美尼亚需要为“和平十字路口”倡议争取更大的国际认可](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2024%2F12%2F23%2FLEsLzaYllFCVIIeKUA0O61uY2aHcyZl4J9VilupU.webp&q=75)
-
-埃里温，12月24日，阿尔门新闻媒体: 2024年，南高加索地区的局势始终存在某种程度的不确定性。这种不确定性仍然存在，甚至在某些方面可能有所增加。这主要与亚美尼亚和阿塞拜疆关系正常化的现实以及格鲁吉亚正在发生的进程有关。
-
-政治分析家阿尔门·彼得罗相在接受《阿尔门新闻媒体》采访时表达了这一观点。他谈到了南高加索地区当前的地缘政治局势、可能的发展，以及在这种背景下，亚美尼亚共和国总理提出的“和平十字路口”倡议的可行性。
-
-“我们地区的两种平行局势继续制造不确定性，不仅为南高加索地区竞争，也为地缘政治竞争提供了基础。格鲁吉亚当前的局势以及亚美尼亚-阿塞拜疆关系正常化的进程中蕴含着地缘政治层面和全球竞争的因素，这自然对我们地区的整体风险产生了负面影响并进一步加剧了这种风险，”彼得罗相说道。
-
-他认为，阿塞拜疆以各种人为理由继续拒绝与亚美尼亚实现关系正常化，这为外部势力提供了机会，使其能够在区域内外对这一进程施加影响。
-
-“值得注意的是，俄罗斯联邦最近将2020年11月9日的格式重新提上了政治和宣传议程，同时也可以看到土耳其的一些活动，土耳其也在努力为正常化进程创造条件。在推进阿塞拜疆的利益的同时，土耳其也试图影响区域进程。此外，对美国新政府的活动也抱有一定期望，”这位政治分析家指出。
-
-在谈到亚美尼亚总理“和平十字路口”倡议在当前进程中的可行性问题时，彼得罗相强调，南高加索地区最具风险的问题是解封区域通道的进程，而这与上述倡议直接相关。
-
-“除了阿塞拜疆与亚美尼亚关系正常化的进程外，关于特定路线解封的问题，区域内外利益的冲突趋向愈发明显。亚美尼亚表示愿意基于四个已知原则进行解封，而阿塞拜疆则希望以走廊逻辑推动解封。土耳其希望推动与阿塞拜疆利益一致的解封进程，旨在建立一个稳定的通道，将自己与突厥世界连接，换句话说，就是通向中亚国家的出路。伊朗希望该走廊通过其领土，而俄罗斯则希望通过亚美尼亚的路段由其控制，美国则寻求确保没有俄罗斯控制，并且伊朗的领土不被使用。”
-
-他补充道，总的来说，解封进程具有不同的特点。阿塞拜疆称之为“赞吉兹尔走廊”，伊朗称之为阿拉克斯走廊，而亚美尼亚则称之为“和平十字路口”。这意味着，只要我们地区最敏感的道路解封问题尚未解决，竞争和各种项目的推进自然会继续列在议程上。
-
-“通过亚美尼亚赋予‘和平十字路口’更大的认可度，并获得更广泛的国际支持，自然将有助于最大限度地推动符合亚美尼亚利益的解封进程目标，”政治分析家总结道。
-
-> 原文出處：[专家表示，亚美尼亚需要为“和平十字路口”倡议争取更大的国际认可](https://armenpress.am/zh/article/1208174)｜授權：版權屬亞美尼亞通訊社（ARMENPRESS）所有
-
-
----
-### 我们仍然是集体安全条约组织的成员，但我们不想成为一个不起作用的机制的一部分——阿拉拉特·米尔佐扬
-
-*2024-04-30 18:34*
-
-埃里温，4月30日，阿尔门新闻媒体: 亚美尼亚外交部长阿拉拉特·米尔佐扬强调，集体安全条约组织的机制必须运作，亚美尼亚不想成为一个不起作用的机制的一部分。据阿尔门新闻媒体报道，米尔佐扬在接受半岛电视台采访时发表了这番讲话。“你们应该知道，在过去几年里，亚美尼亚共和国的主权领土遭受了数次侵犯，我们是集体安全条约组织的成员，其使命是保护成员国的主权领土和边界。因此，
-
-我们仍然是集体安全条约组织的成员，但我们不想成为一个不起作用的机制的一部分——阿拉拉特·米尔佐扬
-
-![我们仍然是集体安全条约组织的成员，但我们不想成为一个不起作用的机制的一部分——阿拉拉特·米尔佐扬](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstatic%2Fnews%2Fb%2F2024%2F04%2F1136070.jpg&q=75)
-
-埃里温，4月30日，阿尔门新闻媒体: 亚美尼亚外交部长阿拉拉特·米尔佐扬强调，集体安全条约组织的机制必须运作，亚美尼亚不想成为一个不起作用的机制的一部分。据阿尔门新闻媒体报道，米尔佐扬在接受半岛电视台采访时发表了这番讲话。
-
-“你们应该知道，在过去几年里，亚美尼亚共和国的主权领土遭受了数次侵犯，我们是集体安全条约组织的成员，其使命是保护成员国的主权领土和边界。因此，当这些入侵发生时，我们没有看到我们所属的组织采取适当的行动。还应该记住，集体安全条约组织是一个军事政治联盟，其目的是保护成员国的边界。缺乏适当的回应引起了亚美尼亚社会的质疑，我们不想成为一个功能失调的机制的一部分。我们仍然是集体安全条约组织的成员，但我们必须确保所有既定的机制运作良好，并且有这方面的需求，”阿拉拉特·米尔佐扬表示。
-
-> 原文出處：[我们仍然是集体安全条约组织的成员，但我们不想成为一个不起作用的机制的一部分——阿拉拉特·米尔佐扬](https://armenpress.am/zh/article/1136070)｜授權：版權屬亞美尼亞通訊社（ARMENPRESS）所有
-
-
----
-### 阿雷尼的酿酒传统和瓦尔达瓦尔已被列入联合国教科文组织非物质文化遗产名录
-
-*2026-12-02 13:24*
-
-![阿雷尼的酿酒传统和瓦尔达瓦尔已被列入联合国教科文组织非物质文化遗产名录](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F02%2FjzVDWSHtfH2oSgXTn4GxnKycqdxmNcZ7Oqks1i9Y.webp&q=65)
-
-亚美尼亚提交的两项提名被列入联合国教科文组织人类非物质文化遗产代表作名录。它们是《阿雷尼社区酿酒传统》和《敬水与敬雨传统，蒂尔甘/瓦尔达瓦尔》。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F02%2FYCHg0DV1skeICIug8Izx5luj9XvMv0b0PyVj6VIv.webp&q=75)
-
-据亚美尼亚教育、科学、文化和体育部称，列入名录的正式确认于12月2日在中国厦门举行的联合国教科文组织保护非物质文化遗产政府间委员会第21届会议上进行，该会议于11月30日至12月5日举行。
-
-值得注意的是，两项新列入名录的遗产之一《敬水与敬雨传统，蒂尔甘/瓦尔达瓦尔》是与伊朗伊斯兰共和国联合提交的多国提名。它反映了两个民族的文化中所保留传统之间的共性和联系。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F02%2Fw7Dyy1YWpBk4iEoTPxBAYQzeX9MjQYVChj0HMp3t.webp&q=75)
-
-这些提名由亚美尼亚教育、科学、文化和体育部在相关社区、文化遗产传承人、专家和有关组织的参与下编制。
-
-“这两项新列入名录都是亚美尼亚非物质文化遗产获得国际认可和推广的重要里程碑。它们有助于提高亚美尼亚非物质文化遗产的国际知名度和推广，认可各社区的文化认同、其传统及传承人的作用，并确保传统知识、技能和实践的活力及其代代相传。提名列入对于提高年轻一代对自身文化遗产的兴趣、加强文化多样性、跨文化对话和各国人民之间的相互理解尤为重要。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F02%2FIhNwvzgqGRNB6o5oPR0sVx6tKiQ6Il8RmTbudEiA.webp&q=75)
-
-同时，列入联合国教科文组织名录不仅是国际认可方面的重要里程碑，也是确保这些传统持续活力的长期责任。社区和遗产传承人的积极参与对这一进程至关重要，因为非物质文化遗产的真正价值在于其持续实践、传承以及在社会生活中的意义，”该部表示。
-
-随着亚美尼亚两项新遗产的列入，亚美尼亚在联合国教科文组织人类非物质文化遗产代表作名录上的元素数量达到10项。这是亚美尼亚文化政策和国际文化合作的一项重要成就，再次凸显了亚美尼亚对保护和丰富全球文化多样性的贡献。
-
-迄今为止列入联合国教科文组织人类非物质文化遗产代表作名录的亚美尼亚元素：
-
-2）《亚美尼亚十字石艺术——哈奇卡尔的象征意义与工艺》（2010年）
-
-3）《亚美尼亚史诗《萨松的勇士》或《萨松的大卫》的表演》（2012年）
-
-4）《亚美尼亚拉瓦什薄饼的制作、意义及其文化表现形式》（2014年）
-
-6）《亚美尼亚字母艺术及其文化表达》（2019年）
-
-7）《前往圣达陡宗徒修道院的朝圣》（2020年），与伊朗伊斯兰共和国联合列入
-
-9）《阿雷尼社区酿酒传统》（2026年）
-
-10）《敬水与敬雨传统，蒂尔甘/瓦尔达瓦尔》（2026年），与伊朗伊斯兰共和国联合列入。
-
-> 原文出處：[阿雷尼的酿酒传统和瓦尔达瓦尔已被列入联合国教科文组织非物质文化遗产名录](https://armenpress.am/zh/article/1267172)｜授權：版權屬亞美尼亞通訊社（ARMENPRESS）所有
-
-
----
-### 亚美尼亚赢得2026年少年欧洲歌唱大赛
-
-*2026-10-25 18:37*
-
-在10月24日于马耳他举行的“2026年少年欧洲歌唱大赛”国际歌曲比赛中，亚美尼亚代表娜蕾凭借歌曲《BOO!》夺冠。据“亚美尼亚通讯社”报道，西班牙获得第二名，法国获得第三名。观众通过在JESC.tv上在线投票帮助决定获胜者，最多可为三首歌曲投票。在评审团投票中，亚美尼亚分别获得塞浦路斯和阿尔巴尼亚各12分，荷兰和圣马力诺各10分，葡萄牙3
-
-![亚美尼亚赢得2026年少年欧洲歌唱大赛](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F25%2Fenr8dgji2YmLqbsA7HgFRN1npFPXbAEGpZXJLZG0.webp&q=75)
-
-在10月24日于马耳他举行的“2026年少年欧洲歌唱大赛”国际歌曲比赛中，亚美尼亚代表娜蕾凭借歌曲《BOO!》夺冠。
-
-据“亚美尼亚通讯社”报道，西班牙获得第二名，法国获得第三名。
-
-观众通过在JESC.tv上在线投票帮助决定获胜者，最多可为三首歌曲投票。在评审团投票中，亚美尼亚分别获得塞浦路斯和阿尔巴尼亚各12分，荷兰和圣马力诺各10分，葡萄牙3分，法国、马耳他和乌克兰各8分，波兰、意大利和西班牙各6分，北马其顿7分，爱尔兰2分，格鲁吉亚5分。
-
-娜蕾在评审团投票中获得103分。在观众投票中，亚美尼亚获得99分。综合观众和评审团投票，亚美尼亚选手共获得202分。
-
-> 原文出處：[亚美尼亚赢得2026年少年欧洲歌唱大赛](https://armenpress.am/zh/article/1263739)｜授權：版權屬亞美尼亞通訊社（ARMENPRESS）所有
-
-
----
-### 亚美尼亚总理与联合国教科文组织总干事举行了会晤
-
-*2026-10-17 12:20*
-
-亚美尼亚总理尼科尔.帕什尼扬会见了联合国教科文组织总干事哈立德.阿纳尼。据通报，双方讨论了正在举行的生物多样性领导人峰会，并表示相信讨论将富有意义且富有成效。总理强调了与联合国教科文组织在保存和保护文化和历史遗产方面合作的重要性。双方同意继续积极对话与合作，加强亚美尼亚与联合国教科文组织在教育、科学和文化领域的互动。
-
-亚美尼亚总理与联合国教科文组织总干事举行了会晤
-
-![亚美尼亚总理与联合国教科文组织总干事举行了会晤](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F16%2Feueyw5c0SgO6zB6Uaxr40B1SgE8hNuAGnX9HneYC.webp&q=75)
-
-亚美尼亚总理尼科尔.帕什尼扬会见了联合国教科文组织总干事哈立德.阿纳尼。
-
-据通报，双方讨论了正在举行的生物多样性领导人峰会，并表示相信讨论将富有意义且富有成效。
-
-总理强调了与联合国教科文组织在保存和保护文化和历史遗产方面合作的重要性。双方同意继续积极对话与合作，加强亚美尼亚与联合国教科文组织在教育、科学和文化领域的互动。
-
-> 原文出處：[亚美尼亚总理与联合国教科文组织总干事举行了会晤](https://armenpress.am/zh/article/1263047)｜授權：版權屬亞美尼亞通訊社（ARMENPRESS）所有
-
-
----
-### 总理与独联体国家元首一起参观民族文化和美食节
-
-*2026-10-09 09:23*
-
-总理尼科尔.帕什尼扬与独联体国家领导人一起参观了土库曼斯坦的阿瓦扎国家旅游区。据亚美尼亚总理办公室消息，各国领导人参观了为独联体国家文化和民族美食节设立的展馆，了解了各国的美食和文化。亚美尼亚也以自己的展馆参加了此次美食节。随后，为独联体国家元首举行了正式招待会。
-
-总理与独联体国家元首一起参观民族文化和美食节
-
-![总理与独联体国家元首一起参观民族文化和美食节](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F08%2FVMMfWfyfUt7zQdoK5ZEwVRBOv7gw3Gf7djkOmNI1.webp&q=75)
-
-总理尼科尔.帕什尼扬与独联体国家领导人一起参观了土库曼斯坦的阿瓦扎国家旅游区。
-
-据亚美尼亚总理办公室消息，各国领导人参观了为独联体国家文化和民族美食节设立的展馆，了解了各国的美食和文化。
-
-亚美尼亚也以自己的展馆参加了此次美食节。
-
-随后，为独联体国家元首举行了正式招待会。
-
-> 原文出處：[总理与独联体国家元首一起参观民族文化和美食节](https://armenpress.am/zh/article/1262362)｜授權：版權屬亞美尼亞通訊社（ARMENPRESS）所有
-
-
----
-### 体操运动员亚瑟.达夫特扬成为世界锦标赛双料冠军
-
-*2026-10-25 18:36*
-
-亚美尼亚体操队成员亚瑟.达夫特扬成为世界锦标赛双料冠军。据“亚美尼亚通讯社”报道，在荷兰鹿特丹举行的世界竞技体操锦标赛单项跳马决赛中，亚瑟.达夫特扬获得14.850分，职业生涯第二次成为世界冠军。此前，哈姆莱特.马努基扬（鞍马）已夺得世界锦标赛冠军，马米孔.哈恰特良（鞍马）和亚瑟.阿韦季相（吊环）获得铜牌。
-
-体操运动员亚瑟.达夫特扬成为世界锦标赛双料冠军
-
-![体操运动员亚瑟.达夫特扬成为世界锦标赛双料冠军](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F25%2FgS44XiYFFExHPqDeGQ6oshG8cy8stqfOaqW000o4.webp&q=75)
-
-亚美尼亚体操队成员亚瑟.达夫特扬成为世界锦标赛双料冠军。
-
-据“亚美尼亚通讯社”报道，在荷兰鹿特丹举行的世界竞技体操锦标赛单项跳马决赛中，亚瑟.达夫特扬获得14.850分，职业生涯第二次成为世界冠军。
-
-此前，哈姆莱特.马努基扬（鞍马）已夺得世界锦标赛冠军，马米孔.哈恰特良（鞍马）和亚瑟.阿韦季相（吊环）获得铜牌。
-
-> 原文出處：[体操运动员亚瑟.达夫特扬成为世界锦标赛双料冠军](https://armenpress.am/zh/article/1263752)｜授權：版權屬亞美尼亞通訊社（ARMENPRESS）所有
-
-
----
-### 亚美尼亚选手哈姆莱特.马努基扬在世界艺术体操锦标赛上夺金
-
-*2026-10-25 18:37*
-
-亚美尼亚选手哈姆莱特.马努基扬在世界艺术体操锦标赛上夺金
-
-![亚美尼亚选手哈姆莱特.马努基扬在世界艺术体操锦标赛上夺金](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F24%2FO3rU1xx7ItdggcH4PUaoBiTK19PiEsiAUkYc4T4e.webp&q=75)
-
-亚美尼亚国家体操队运动员哈姆莱特.马努基扬在荷兰鹿特丹举行的世界艺术体操锦标赛鞍马决赛中夺得金牌。
-
-马努基扬以15.300分成为历史上首次世界冠军。他是首位在世界锦标赛鞍马项目中夺得金牌的亚美尼亚体操运动员。
-
-同样代表亚美尼亚参加决赛的马米孔·哈恰特良以15.000分获得铜牌。
-
-> 原文出處：[亚美尼亚选手哈姆莱特.马努基扬在世界艺术体操锦标赛上夺金](https://armenpress.am/zh/article/1263733)｜授權：版權屬亞美尼亞通訊社（ARMENPRESS）所有
-
-
----
-### 亚美尼亚体操运动员在巴黎“世界挑战杯”上夺得金牌和银牌
-
-*2026-09-28 11:59*
-
-亚美尼亚国家体操队队员在“世界挑战杯”下一阶段比赛中夺得金牌和银牌。据“亚美尼亚通讯社”报道，亚美尼亚体操联合会发布了这一消息。在法国首都巴黎举行的“世界挑战杯”下一阶段比赛中，哈姆莱特·马努基扬在鞍马项目中成为金牌得主，而阿尔图尔·阿韦季相在吊环项目中获得银牌。
-
-亚美尼亚体操运动员在巴黎“世界挑战杯”上夺得金牌和银牌
-
-![亚美尼亚体操运动员在巴黎“世界挑战杯”上夺得金牌和银牌](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F09%2F28%2FPW4a8J3Ugb1RL9QKWTs90xQdxOJkhqq3qGQLl11M.webp&q=75)
-
-亚美尼亚国家体操队队员在“世界挑战杯”下一阶段比赛中夺得金牌和银牌。
-
-据“亚美尼亚通讯社”报道，亚美尼亚体操联合会发布了这一消息。
-
-在法国首都巴黎举行的“世界挑战杯”下一阶段比赛中，哈姆莱特·马努基扬在鞍马项目中成为金牌得主，而阿尔图尔·阿韦季相在吊环项目中获得银牌。
-
-> 原文出處：[亚美尼亚体操运动员在巴黎“世界挑战杯”上夺得金牌和银牌](https://armenpress.am/zh/article/1261441)｜授權：版權屬亞美尼亞通訊社（ARMENPRESS）所有
-
-
----
-### 14岁的亚美尼亚棋手在“Titled Tuesday”网络锦标赛中击败了马格努斯.卡尔森
-
-*2026-08-19 10:36*
-
-14岁的亚美尼亚棋手在“Titled Tuesday”网络锦标赛中击败了马格努斯.卡尔森
-
-![14岁的亚美尼亚棋手在“Titled Tuesday”网络锦标赛中击败了马格努斯.卡尔森](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F08%2F19%2FxW9sfF16zo3SOQ4LPmcAOP4Vr604ndshERIanwTQ.webp&q=75)
-
-亚美尼亚国际象棋联合会在一份新闻稿中表示，14岁的国际棋联大师、亚美尼亚棋手蒂格兰.汉巴尔祖米扬在8月18日举行的“Titled Tuesday”网络国际象棋锦标赛中击败了世界排名第一的棋手马格努斯.卡尔森。
-
-“Titled Tuesday”是由Chess.com举办的网络快棋锦标赛，参赛者均为拥有国际棋联或国家象棋称号的棋手。比赛采用11轮瑞士制，每方5分钟，无加秒。
-
-> 原文出處：[14岁的亚美尼亚棋手在“Titled Tuesday”网络锦标赛中击败了马格努斯.卡尔森](https://armenpress.am/zh/article/1258315)｜授權：版權屬亞美尼亞通訊社（ARMENPRESS）所有
-
-
----
-### 中国南方航空公司在埃里温-乌鲁木齐航线上推出国际通程中转服务
-
-*2026-12-02 15:33*
-
-中国南方航空公司在埃里温-乌鲁木齐航线上推出国际通程中转服务
-
-![中国南方航空公司在埃里温-乌鲁木齐航线上推出国际通程中转服务](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F02%2FJgBoTPnhAI1aENQ207orOBp12f3rmz9Lrn2sNGxq.webp&q=75)
-
-中国南方航空公司在埃里温-乌鲁木齐航线上正式推出国际通程中转服务，使亚美尼亚与中国主要城市之间的出行更加便捷高效。
-
-南航埃里温办事处总经理岑嘉铭告诉亚美尼亚通讯社，新服务简化了乌鲁木齐机场国际与国内航班之间的中转手续，减轻了行李处理的负担，为旅客节省了旅途时间。
-
-“这标志着在改善亚美尼亚与中国之间旅客出行体验方面又迈出了重要一步。自2024年开通以来，埃里温-乌鲁木齐航线的旅客需求稳步增长，已成为亚美尼亚与中国之间的重要空中桥梁，”他说。
-
-> 原文出處：[中国南方航空公司在埃里温-乌鲁木齐航线上推出国际通程中转服务](https://armenpress.am/zh/article/1267186)｜授權：版權屬亞美尼亞通訊社（ARMENPRESS）所有
-
-
----
-### 中国驻亚美尼亚大使馆举办“汉语学习暨教学奖”颁奖仪式
-
-*2026-11-26 10:28*
-
-![中国驻亚美尼亚大使馆举办“汉语学习暨教学奖”颁奖仪式](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F25%2FSCPZCHpuKZc5O8Yyz9aC07WYjl38daLJDcQNIs3c.webp&q=75)
-
-在学习中文和中文教学方面取得突出进步和成绩的中小学生、大学生、教师和讲师获得了助学金和荣誉证书。
-
-据亚美尼亚通讯社报道，中文学习和教学竞赛获奖者颁奖仪式在中国大使馆隆重举行。仪式上，对为汉语在亚美尼亚的推广和教学作出重要贡献的人员予以表彰。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F25%2FpJoMgdREpW3YjqyrIPyCxOvQZKYZ6nAl21sHKZgh.webp&q=75)
-
-中华人民共和国驻亚美尼亚共和国特命全权大使李鑫炜祝贺竞赛参与者和获奖者，并强调中文是世界上最古老、最难的语言之一，学习中文需要付出巨大努力、持之以恒和多年的工夫。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F25%2FYcT364blXXF1lLR7rhQFjg8u2PbJvwj0bsuMU50O.webp&q=75)
-
-“我为你们所有人感到骄傲和钦佩，因为如果我是你们，我可能没有勇气选择中文来学习或教授。我感谢亚美尼亚共和国政府和教育文化部多年来对亚美尼亚中文学习的支持。我希望在不久的将来会创造更多学习中文的平台。而这只有通过我们的共同努力才有可能，”大使指出。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F25%2FfiBJ4Z2vSkjaQqNqyrCyrrSN9COAGDorVA0SdbBY.webp&q=75)
-
-据“布留索夫”国立大学孔子学院亚美尼亚方院长戈尔·萨尔基相介绍，此类活动不仅是对工作的认可，也是继续和发展已开始工作的重要激励。他指出，亚美尼亚对中国语言、历史和中国文化的兴趣逐年增长。汉语教学在普通教育和高等教育体系中的不断拓展，也是这种兴趣日益增长的一个体现。
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F25%2FLzEfPm1MZnl0aSWpZrp1ydGFZzK6QtxAAbNofpN3.webp&q=75)
-
-“一个鲜明的例证是，目前亚美尼亚有7所学校将汉语作为主要课程进行教学。另有2所学校申请加入该项目。中文教学在高等教育体系中也在积极发展。亚美尼亚有3所大学将中文作为第一附加外语学习，”萨尔基相说。
-
-据他介绍，此类活动让参与者有机会感受到自己的工作受到关注和认可，同时为亚美尼亚中文学习的发展注入新动力。
-
-> 原文出處：[中国驻亚美尼亚大使馆举办“汉语学习暨教学奖”颁奖仪式](https://armenpress.am/zh/article/1266630)｜授權：版權屬亞美尼亞通訊社（ARMENPRESS）所有

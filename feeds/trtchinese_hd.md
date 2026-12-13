@@ -6,7 +6,9 @@
 
 土耳其共和国外交部强烈谴责针对美国密尔沃基市伊斯兰中心发动的袭击事件，该中心同时也作为清真寺开展活动。
 
-![土耳其强烈谴责针对美国伊斯兰中心的袭击事件](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F12%2F6b1cf6eafc627b401b30d408%2Foriginal%2Fe1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F12%2F6b1cf6eafc627b401b30d408%2Foriginal%2Fe1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg&q=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div>
+
+<p align="center"><em>土耳其强烈谴责针对美国伊斯兰中心的袭击事件</em></p>
 
 土耳其共和国外交部。（TRT新闻） / TRT Haber
 
@@ -24,19 +26,63 @@
 
 土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/09/6a4f78a7538f29a7c493561f/original/67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG?w=1200&ssl=1&quality=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div>
+
+<p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
+
 俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/30/6b0d7b115a5bfe531fbe64ac/original/98ec23ee-72c3-4d3a-b3e5-55ff43efda67-1796045585757.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛"></div>
+
+<p align="center"><em>埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛</em></p>
 
 埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b19f6601b0363c0a29eae54/original/984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg?w=1200&ssl=1&quality=75" alt="哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤"></div>
+
+<p align="center"><em>哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤</em></p>
+
 哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/04/02/69ce89b7b0b4d4dbd18d7ebc/original/d0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg?w=1200&ssl=1&quality=75" alt="法国将研发射程达2500公里的弹道导弹"></div>
+
+<p align="center"><em>法国将研发射程达2500公里的弹道导弹</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/05/69fa2902de488d07035ef595/original/87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg?w=1200&ssl=1&quality=75" alt="特朗普：美国正“赢得对伊战争”，不会撤出该地区"></div>
+
+<p align="center"><em>特朗普：美国正“赢得对伊战争”，不会撤出该地区</em></p>
 
 特朗普：美国正“赢得对伊战争”，不会撤出该地区
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75" alt="土阿格三国内政部长将在伊斯坦布尔举行会晤"></div>
+
+<p align="center"><em>土阿格三国内政部长将在伊斯坦布尔举行会晤</em></p>
+
 土阿格三国内政部长将在伊斯坦布尔举行会晤
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div>
+
+<p align="center"><em>以军对加沙北部一难民营发动袭击 致2人死亡</em></p>
 
 以军对加沙北部一难民营发动袭击 致2人死亡
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div>
+
+<p align="center"><em>以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人</em></p>
+
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div>
+
+<p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div>
+
+<p align="center"><em>日本各机场发生的系统故障导致航班延误和取消</em></p>
 
 日本各机场发生的系统故障导致航班延误和取消
 
@@ -48,7 +94,9 @@
 
 *2026-12-12 06:46*
 
-![中国一工厂发生火灾](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F12%2F11%2F6b1ba0a0c4302c599946ee93%2Foriginal%2F3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F12%2F11%2F6b1ba0a0c4302c599946ee93%2Foriginal%2F3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg&q=75" alt="中国一工厂发生火灾"></div>
+
+<p align="center"><em>中国一工厂发生火灾</em></p>
 
 中国一工厂发生火灾，致3人死亡、33人受伤 / Reuters (Wire)
 
@@ -62,65 +110,67 @@
 
 消防人员扑灭了火灾。火灾造成3人死亡，33名伤者被送往医院。
 
-![台湾地方选举投票正式开始](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F11%2F27%2F6b096279c3abba7ebd8b2964%2Foriginal%2F3d1a561f-1805-4e48-be6c-54c6b1a90453-1795777145828.jpg&q=75)
+土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
 
-![中国发射神舟二十四号载人飞船，搭载巴基斯坦首位宇航员](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F25%2F6b062d6de3c66f9d2584b809%2Foriginal%2F7b9f9cdf-a86c-4e03-a29c-b1d625ca1b9f-1795566957639.JPG&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/09/6a4f78a7538f29a7c493561f/original/67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG?w=1200&ssl=1&quality=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div>
 
-中国发射神舟二十四号载人飞船，搭载巴基斯坦首位宇航员
+<p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
 
-![美国陪审团裁定中国科技巨头华为窃取商业机密](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F03%2F31%2F69cbb416b6c02d6e408969cc%2Foriginal%2F660dcfdf-6462-49f2-9407-7d137440661f-1774957590786.jpg&q=75)
+俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
 
-美国陪审团裁定中国科技巨头华为窃取商业机密
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/30/6b0d7b115a5bfe531fbe64ac/original/98ec23ee-72c3-4d3a-b3e5-55ff43efda67-1796045585757.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛"></div>
 
-![习近平反对以色列在约旦河西岸强占土地](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F18%2F6afd348282b670fa7c7adc05%2Foriginal%2F63ac7405-4363-44b2-aec2-527b16bc348f-1794978946903.jpg&q=75)
+<p align="center"><em>埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛</em></p>
 
-![中国要求美国撤回电信限制](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F09%2F21%2F6ab135cd7ab4176013d08e6e%2Foriginal%2F82ed3b02-36fb-4072-ab70-cfd389e1e564-1789998541895.jpg&q=75)
+埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛
 
-![欧盟重申对国际刑事法院的支持](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F08%2F10%2F6a797e547f9988124151cde4%2Foriginal%2F12ac69d0-0ca8-4409-9610-a92a0e91d224-1786347092109.jpg&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b19f6601b0363c0a29eae54/original/984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg?w=1200&ssl=1&quality=75" alt="哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤"></div>
 
-![土耳其与中国在可再生能源领域签署约150亿美元的投资协议](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F12%2F6af5a8db4c70a8358bc85ae1%2Foriginal%2F81c263a3-aa85-4dd4-a4b7-1f83a5cf1ec0-1794484443024.jpg&q=75)
+<p align="center"><em>哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤</em></p>
 
-土耳其与中国在可再生能源领域签署约150亿美元的投资协议
+哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤
 
-![中国：美国以间谍指控为借口限制技术](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F13%2F6ace106f920a34a369b9ccb9%2Foriginal%2F4a5ce077-9dca-4b61-9f83-7773117c8a47-1791889519820.JPG&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/04/02/69ce89b7b0b4d4dbd18d7ebc/original/d0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg?w=1200&ssl=1&quality=75" alt="法国将研发射程达2500公里的弹道导弹"></div>
 
-![中国将暂停对美加征关税措施再延长两个月](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F09%2F6af17c45b300cd1cf71794ee%2Foriginal%2Fef133ff9-d3ac-4f17-b3cd-253c5d31b2b0-1794210885459.webp&q=75)
+<p align="center"><em>法国将研发射程达2500公里的弹道导弹</em></p>
 
-![中国北部一栋公寓发生火灾：致14人死](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F11%2F09%2F6af1648b4e38c5525a017ea4%2Foriginal%2Fb2c060e1-1347-46f6-adb9-482ffbea05c3-1794204811365.jpg&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/05/69fa2902de488d07035ef595/original/87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg?w=1200&ssl=1&quality=75" alt="特朗普：美国正“赢得对伊战争”，不会撤出该地区"></div>
 
-![中国在美国中期选举后释放愿与美国合作信号](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F02%2F6ae8791732b417df4c7517ad%2Foriginal%2F7a063be7-da20-4b82-8d22-e8749a878eb5-1793620247416.webp&q=75)
+<p align="center"><em>特朗普：美国正“赢得对伊战争”，不会撤出该地区</em></p>
 
-中国在美国中期选举后释放愿与美国合作信号
+特朗普：美国正“赢得对伊战争”，不会撤出该地区
 
-![台湾：中国军机在台湾岛周围飞行19次](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F08%2F05%2F6a730f43bc2d17664ff38f91%2Foriginal%2Ff4f7e7a7-2b13-4ab4-8bcb-3002b606dc32-1785925443844.jpg&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75" alt="土阿格三国内政部长将在伊斯坦布尔举行会晤"></div>
 
-![中国品牌因姆巴佩被指发表影射毛泽东的言论而终止与其合作](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F22%2F6a399a9b90d7c0920a7babc2%2Foriginal%2Fee259abf-119d-46bf-ae99-36e0f679ccc2-1782160027531.jpg&q=75)
+<p align="center"><em>土阿格三国内政部长将在伊斯坦布尔举行会晤</em></p>
 
-中国品牌因姆巴佩被指发表影射毛泽东的言论而终止与其合作
+土阿格三国内政部长将在伊斯坦布尔举行会晤
 
-![台风蔷琵导致台湾超过14.6万户家庭停电](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F22%2F6ad9c12da577b9c7fe624d76%2Foriginal%2F2702a395-52f0-4527-a225-4839be81d36c-1792655661683.jpg&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div>
 
-台风蔷琵导致台湾超过14.6万户家庭停电
+<p align="center"><em>以军对加沙北部一难民营发动袭击 致2人死亡</em></p>
 
-![中国以“再军事化”担忧为由而对日本实施稀土限制](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F07%2F20%2F6a5dc4c0f81a6326605bb1b1%2Foriginal%2F4876fb60-1f1c-4965-9294-9728a18af100-1784530112229.jpg&q=75)
+以军对加沙北部一难民营发动袭击 致2人死亡
 
-中国以“再军事化”担忧为由而对日本实施稀土限制
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div>
 
-![中国表示，以色列应停止在约旦河西岸“强迫建立”非法定居点](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F16%2F6ad19554aec7084b937d2cd6%2Foriginal%2F16b2d0ed-f055-40e5-b7f9-a0b0fa708bd5-1792120148223.JPG&q=75)
+<p align="center"><em>以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人</em></p>
 
-中国表示，以色列应停止在约旦河西岸“强迫建立”非法定居点
+以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
 
-![中国成功将10颗卫星送入轨道](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F08%2F05%2F6a72eaf44f01aaf1576786a3%2Foriginal%2F72356ce0-220f-41c7-b9cc-ce8707589e6e-1785916148492.jpg&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div>
 
-![习近平：非洲资源“属于非洲”](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F13%2F6ace78dafc108253ed5df2f5%2Foriginal%2F6302b5bb-ef39-44a4-8df9-5c5c53ab98f8-1791916250884.jpg&q=75)
+<p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
 
-![国际货币基金组织将中国增长预测下调至4.5%](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F13%2F6acd9f74aec7084b937d209e%2Foriginal%2Fab45d85f-d1fd-467f-a41a-75b4891b199a-1791860596747.JPG&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75" alt="印度南部全力防范尼帕病毒传播"></div>
 
-国际货币基金组织将中国增长预测下调至4.5%
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
 
-![中国AI工具Artex因遭滥用将转为闭源](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F15%2F69df53cd262382b12f5a306f%2Foriginal%2F3241763b-ce19-4d6e-b51a-cad9be3a8779-1776243661079.jpg&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div>
 
-中国AI工具Artex因遭滥用将转为闭源
+<p align="center"><em>日本各机场发生的系统故障导致航班延误和取消</em></p>
+
+日本各机场发生的系统故障导致航班延误和取消
 
 > 原文出處：[中国一工厂发生火灾](https://www.trtzhongwen.com/article/75c52deef9eb)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -132,7 +182,9 @@
 
 分析人士认为，一些国家似乎决心将外层空间变成战场，这可能会动摇1967年《外层空间条约》的基础。
 
-![新一轮太空竞赛：目标是轨道军事优势](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F03%2F30%2F69ca6d9b8af26256386e2e87%2Foriginal%2F52ae185a-9ce6-433f-b29f-2e86a2be08ff-1774874011063.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F03%2F30%2F69ca6d9b8af26256386e2e87%2Foriginal%2F52ae185a-9ce6-433f-b29f-2e86a2be08ff-1774874011063.jpg&q=75" alt="新一轮太空竞赛：目标是轨道军事优势"></div>
+
+<p align="center"><em>新一轮太空竞赛：目标是轨道军事优势</em></p>
 
 1967年签署的《外层空间条约》近60年来一直是国际空间治理体系的基础。
 
@@ -224,6 +276,50 @@
 
 桑达尔补充道：“我拒绝这种观点，相反，我呼吁政策制定者采取更强有力的措施，将这个‘恶魔’重新装回瓶中。”
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/09/6a4f78a7538f29a7c493561f/original/67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG?w=1200&ssl=1&quality=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div>
+
+<p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/30/6b0d7b115a5bfe531fbe64ac/original/98ec23ee-72c3-4d3a-b3e5-55ff43efda67-1796045585757.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛"></div>
+
+<p align="center"><em>埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b19f6601b0363c0a29eae54/original/984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg?w=1200&ssl=1&quality=75" alt="哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤"></div>
+
+<p align="center"><em>哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/04/02/69ce89b7b0b4d4dbd18d7ebc/original/d0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg?w=1200&ssl=1&quality=75" alt="法国将研发射程达2500公里的弹道导弹"></div>
+
+<p align="center"><em>法国将研发射程达2500公里的弹道导弹</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/05/69fa2902de488d07035ef595/original/87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg?w=1200&ssl=1&quality=75" alt="特朗普：美国正“赢得对伊战争”，不会撤出该地区"></div>
+
+<p align="center"><em>特朗普：美国正“赢得对伊战争”，不会撤出该地区</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75" alt="土阿格三国内政部长将在伊斯坦布尔举行会晤"></div>
+
+<p align="center"><em>土阿格三国内政部长将在伊斯坦布尔举行会晤</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div>
+
+<p align="center"><em>以军对加沙北部一难民营发动袭击 致2人死亡</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div>
+
+<p align="center"><em>以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div>
+
+<p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div>
+
+<p align="center"><em>日本各机场发生的系统故障导致航班延误和取消</em></p>
+
 > 原文出處：[新一轮太空竞赛：目标是轨道军事优势](https://www.trtzhongwen.com/article/a3063b9d864a)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -234,7 +330,9 @@
 
 在本期播客中，我们将探讨太空正逐渐变成一个危险的垃圾场，而目前尚无任何具有约束力的国际机制来规范这一现状。从埃隆·马斯克的太空版特斯拉到凯斯勒综合征，从SpaceX旗下每年需进行355,000次避撞操作的Starlink卫星，再到2009年的铱星-科斯莫斯卫星碰撞事件，我们通过具体数据探讨这一话题， 我们同时倾听了布法罗大学的约翰·克拉西迪斯教授和哈佛-史密森尼中心的乔纳森·麦克道威尔等专家的警示。
 
-![太空中的无声威胁：54,000个物体，零规则](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F07%2F6b168ec97331dc7bbccbbb13%2Foriginal%2Ff7466815-d970-4a36-a0a5-14df9dfc8124-1796640457539.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F07%2F6b168ec97331dc7bbccbbb13%2Foriginal%2Ff7466815-d970-4a36-a0a5-14df9dfc8124-1796640457539.jpg&q=75" alt="太空中的无声威胁：54,000个物体，零规则"></div>
+
+<p align="center"><em>太空中的无声威胁：54,000个物体，零规则</em></p>
 
 一辆特斯拉汽车正在太空中滑行。驾驶座上坐着一个身穿宇航服的模特。车载音响里正播放着大卫·鲍伊的歌曲。
 
@@ -334,6 +432,50 @@
 
 那么，我们面临的问题是：人类能否在为时已晚之前，找到一个共同利用太空的解决方案？
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/09/6a4f78a7538f29a7c493561f/original/67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG?w=1200&ssl=1&quality=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div>
+
+<p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/30/6b0d7b115a5bfe531fbe64ac/original/98ec23ee-72c3-4d3a-b3e5-55ff43efda67-1796045585757.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛"></div>
+
+<p align="center"><em>埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b19f6601b0363c0a29eae54/original/984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg?w=1200&ssl=1&quality=75" alt="哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤"></div>
+
+<p align="center"><em>哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/04/02/69ce89b7b0b4d4dbd18d7ebc/original/d0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg?w=1200&ssl=1&quality=75" alt="法国将研发射程达2500公里的弹道导弹"></div>
+
+<p align="center"><em>法国将研发射程达2500公里的弹道导弹</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/05/69fa2902de488d07035ef595/original/87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg?w=1200&ssl=1&quality=75" alt="特朗普：美国正“赢得对伊战争”，不会撤出该地区"></div>
+
+<p align="center"><em>特朗普：美国正“赢得对伊战争”，不会撤出该地区</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75" alt="土阿格三国内政部长将在伊斯坦布尔举行会晤"></div>
+
+<p align="center"><em>土阿格三国内政部长将在伊斯坦布尔举行会晤</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div>
+
+<p align="center"><em>以军对加沙北部一难民营发动袭击 致2人死亡</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div>
+
+<p align="center"><em>以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div>
+
+<p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div>
+
+<p align="center"><em>日本各机场发生的系统故障导致航班延误和取消</em></p>
+
 > 原文出處：[太空中的无声威胁：54,000个物体，零规则](https://www.trtzhongwen.com/article/e0e5236e4958)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -344,7 +486,9 @@
 
 土耳其总统雷杰普·塔伊普·埃尔多安将于周一启程前往美国，出席第21届二十国集团（G20）领导人峰会。
 
-![埃尔多安总统将前往美国](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F06%2F69d3e30f8c273a09abbdc23a%2Foriginal%2F8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F06%2F69d3e30f8c273a09abbdc23a%2Foriginal%2F8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg&q=75" alt="埃尔多安总统将前往美国"></div>
+
+<p align="center"><em>埃尔多安总统将前往美国</em></p>
 
 总统雷杰普·塔伊普·埃尔多安 / Anadolu Agency (Wire)
 
@@ -362,19 +506,63 @@
 
 土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/09/6a4f78a7538f29a7c493561f/original/67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG?w=1200&ssl=1&quality=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div>
+
+<p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
+
 俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/30/6b0d7b115a5bfe531fbe64ac/original/98ec23ee-72c3-4d3a-b3e5-55ff43efda67-1796045585757.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛"></div>
+
+<p align="center"><em>埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛</em></p>
 
 埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b19f6601b0363c0a29eae54/original/984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg?w=1200&ssl=1&quality=75" alt="哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤"></div>
+
+<p align="center"><em>哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤</em></p>
+
 哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/04/02/69ce89b7b0b4d4dbd18d7ebc/original/d0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg?w=1200&ssl=1&quality=75" alt="法国将研发射程达2500公里的弹道导弹"></div>
+
+<p align="center"><em>法国将研发射程达2500公里的弹道导弹</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/05/69fa2902de488d07035ef595/original/87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg?w=1200&ssl=1&quality=75" alt="特朗普：美国正“赢得对伊战争”，不会撤出该地区"></div>
+
+<p align="center"><em>特朗普：美国正“赢得对伊战争”，不会撤出该地区</em></p>
 
 特朗普：美国正“赢得对伊战争”，不会撤出该地区
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75" alt="土阿格三国内政部长将在伊斯坦布尔举行会晤"></div>
+
+<p align="center"><em>土阿格三国内政部长将在伊斯坦布尔举行会晤</em></p>
+
 土阿格三国内政部长将在伊斯坦布尔举行会晤
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div>
+
+<p align="center"><em>以军对加沙北部一难民营发动袭击 致2人死亡</em></p>
 
 以军对加沙北部一难民营发动袭击 致2人死亡
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div>
+
+<p align="center"><em>以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人</em></p>
+
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div>
+
+<p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div>
+
+<p align="center"><em>日本各机场发生的系统故障导致航班延误和取消</em></p>
 
 日本各机场发生的系统故障导致航班延误和取消
 
@@ -388,7 +576,9 @@
 
 城市被毁，生命被埋在废墟之下，儿童失去父母，数百万人流离失所……
 
-![从加沙到地区战争：内塔尼亚胡的毁灭遗产](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F20%2F6a36497f746ac0031055ed14%2Foriginal%2F3a91d873-94d3-40e1-8b52-259b1e4d6ade-1781942655485.webp&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F20%2F6a36497f746ac0031055ed14%2Foriginal%2F3a91d873-94d3-40e1-8b52-259b1e4d6ade-1781942655485.webp&q=75" alt="从加沙到地区战争：内塔尼亚胡的毁灭遗产"></div>
+
+<p align="center"><em>从加沙到地区战争：内塔尼亚胡的毁灭遗产</em></p>
 
 自2023年10月7日以来，巴勒斯坦领土上发生的一切，被记录为人类历史上最严重的悲剧之一。以色列对加沙的袭击不仅持续三年多夺走了无数生命，更摧毁了当地人民的家园、他们的过去和未来。
 
@@ -468,6 +658,50 @@
 
 现在，所有人的目光都集中在即将组建的以色列新政府上。
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/09/6a4f78a7538f29a7c493561f/original/67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG?w=1200&ssl=1&quality=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div>
+
+<p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/30/6b0d7b115a5bfe531fbe64ac/original/98ec23ee-72c3-4d3a-b3e5-55ff43efda67-1796045585757.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛"></div>
+
+<p align="center"><em>埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b19f6601b0363c0a29eae54/original/984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg?w=1200&ssl=1&quality=75" alt="哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤"></div>
+
+<p align="center"><em>哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/04/02/69ce89b7b0b4d4dbd18d7ebc/original/d0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg?w=1200&ssl=1&quality=75" alt="法国将研发射程达2500公里的弹道导弹"></div>
+
+<p align="center"><em>法国将研发射程达2500公里的弹道导弹</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/05/69fa2902de488d07035ef595/original/87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg?w=1200&ssl=1&quality=75" alt="特朗普：美国正“赢得对伊战争”，不会撤出该地区"></div>
+
+<p align="center"><em>特朗普：美国正“赢得对伊战争”，不会撤出该地区</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75" alt="土阿格三国内政部长将在伊斯坦布尔举行会晤"></div>
+
+<p align="center"><em>土阿格三国内政部长将在伊斯坦布尔举行会晤</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div>
+
+<p align="center"><em>以军对加沙北部一难民营发动袭击 致2人死亡</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div>
+
+<p align="center"><em>以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div>
+
+<p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div>
+
+<p align="center"><em>日本各机场发生的系统故障导致航班延误和取消</em></p>
+
 > 原文出處：[从加沙到地区战争：内塔尼亚胡的毁灭遗产](https://www.trtzhongwen.com/article/56947010642d)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -478,7 +712,9 @@
 
 利比亚批准该海洋管辖权协议，一方面巩固了安卡拉在东地中海的地位，另一方面也动摇了希腊的外交战略。
 
-![利比亚批准与土耳其签署的海洋管辖权协议对希腊构成挑战](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8b02dea3042a685f51a42%2Foriginal%2F1acbec18-e32b-49a2-afe6-9e6403f2f9e8-1792585773751.webp&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8b02dea3042a685f51a42%2Foriginal%2F1acbec18-e32b-49a2-afe6-9e6403f2f9e8-1792585773751.webp&q=75" alt="利比亚批准与土耳其签署的海洋管辖权协议对希腊构成挑战"></div>
+
+<p align="center"><em>利比亚批准与土耳其签署的海洋管辖权协议对希腊构成挑战</em></p>
 
 从雅典的角度来看，使一项协议失效的途径，就是反复将其宣布为“无效”。
 
@@ -572,6 +808,50 @@
 
 在缺乏针对相互竞争的海洋主权主张的谈判的情况下，该争端有陷入外交抗议僵局的风险，而土耳其和利比亚则继续在东地中海巩固其地位。
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/09/6a4f78a7538f29a7c493561f/original/67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG?w=1200&ssl=1&quality=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div>
+
+<p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/30/6b0d7b115a5bfe531fbe64ac/original/98ec23ee-72c3-4d3a-b3e5-55ff43efda67-1796045585757.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛"></div>
+
+<p align="center"><em>埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b19f6601b0363c0a29eae54/original/984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg?w=1200&ssl=1&quality=75" alt="哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤"></div>
+
+<p align="center"><em>哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/04/02/69ce89b7b0b4d4dbd18d7ebc/original/d0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg?w=1200&ssl=1&quality=75" alt="法国将研发射程达2500公里的弹道导弹"></div>
+
+<p align="center"><em>法国将研发射程达2500公里的弹道导弹</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/05/69fa2902de488d07035ef595/original/87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg?w=1200&ssl=1&quality=75" alt="特朗普：美国正“赢得对伊战争”，不会撤出该地区"></div>
+
+<p align="center"><em>特朗普：美国正“赢得对伊战争”，不会撤出该地区</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75" alt="土阿格三国内政部长将在伊斯坦布尔举行会晤"></div>
+
+<p align="center"><em>土阿格三国内政部长将在伊斯坦布尔举行会晤</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div>
+
+<p align="center"><em>以军对加沙北部一难民营发动袭击 致2人死亡</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div>
+
+<p align="center"><em>以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div>
+
+<p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div>
+
+<p align="center"><em>日本各机场发生的系统故障导致航班延误和取消</em></p>
+
 > 原文出處：[利比亚批准与土耳其签署的海洋管辖权协议对希腊构成挑战](https://www.trtzhongwen.com/article/fcc6414f3cf5)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -582,7 +862,9 @@
 
 今年将在土耳其以“COP31”之名举行的《联合国气候变化框架公约》缔约方大会，在其31年的历史中，见证了全球气候斗争中的诸多转折点、未能兑现的承诺，以及许多亟待解决的气候问题。
 
-![从柏林到安塔利亚：全球气候外交31年的历程](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F10%2F23%2F6adafe29b784819b951035a9%2Foriginal%2F21af4498-32b1-4156-bbf3-935627d918cd-1792736809064.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F10%2F23%2F6adafe29b784819b951035a9%2Foriginal%2F21af4498-32b1-4156-bbf3-935627d918cd-1792736809064.jpg&q=75" alt="从柏林到安塔利亚：全球气候外交31年的历程"></div>
+
+<p align="center"><em>从柏林到安塔利亚：全球气候外交31年的历程</em></p>
 
 作为应对气候变化框架下每年在不同国家举行的《联合国气候变化框架公约》缔约方大会（COP），其第31届会议将于11月9日至20日在安塔利亚举行。
 
@@ -660,6 +942,50 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 峰会期间，亚马逊雨林的保护以及作为受气候危机影响最严重的群体之一的土著人民所面临的问题成为焦点。在此背景下，土著人民在包括获得融资在内的多个领域所面临的困难屡屡被提及。
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/09/6a4f78a7538f29a7c493561f/original/67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG?w=1200&ssl=1&quality=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div>
+
+<p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/30/6b0d7b115a5bfe531fbe64ac/original/98ec23ee-72c3-4d3a-b3e5-55ff43efda67-1796045585757.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛"></div>
+
+<p align="center"><em>埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b19f6601b0363c0a29eae54/original/984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg?w=1200&ssl=1&quality=75" alt="哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤"></div>
+
+<p align="center"><em>哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/04/02/69ce89b7b0b4d4dbd18d7ebc/original/d0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg?w=1200&ssl=1&quality=75" alt="法国将研发射程达2500公里的弹道导弹"></div>
+
+<p align="center"><em>法国将研发射程达2500公里的弹道导弹</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/05/69fa2902de488d07035ef595/original/87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg?w=1200&ssl=1&quality=75" alt="特朗普：美国正“赢得对伊战争”，不会撤出该地区"></div>
+
+<p align="center"><em>特朗普：美国正“赢得对伊战争”，不会撤出该地区</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75" alt="土阿格三国内政部长将在伊斯坦布尔举行会晤"></div>
+
+<p align="center"><em>土阿格三国内政部长将在伊斯坦布尔举行会晤</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div>
+
+<p align="center"><em>以军对加沙北部一难民营发动袭击 致2人死亡</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div>
+
+<p align="center"><em>以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div>
+
+<p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div>
+
+<p align="center"><em>日本各机场发生的系统故障导致航班延误和取消</em></p>
+
 > 原文出處：[从柏林到安塔利亚：全球气候外交31年的历程](https://www.trtzhongwen.com/article/a4c18c5dc8f2)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -668,7 +994,9 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 *2026-10-30 07:34*
 
-![土耳其与利比亚的海上管辖权协议为何重要？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F08%2F12%2F6a7cbb554f01aaf157679d56%2Foriginal%2F053bacd5-05c8-4b6a-8ca6-61d1002b4faf-1786559317422.PNG&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F08%2F12%2F6a7cbb554f01aaf157679d56%2Foriginal%2F053bacd5-05c8-4b6a-8ca6-61d1002b4faf-1786559317422.PNG&q=75" alt="土耳其与利比亚的海上管辖权协议为何重要？"></div>
+
+<p align="center"><em>土耳其与利比亚的海上管辖权协议为何重要？</em></p>
 
 东地中海的海上管辖权问题，多年来一直是该地区国家间外交博弈的核心。
 
@@ -730,6 +1058,50 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 塔什奇表示，土耳其在开展外交接触的同时保持实地存在，这对发展与利比亚各派系的关系起到了积极作用。预计未来双方的合作将围绕维护利比亚的统一、保护其资源以及捍卫其在东地中海的权益而推进。
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/09/6a4f78a7538f29a7c493561f/original/67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG?w=1200&ssl=1&quality=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div>
+
+<p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/30/6b0d7b115a5bfe531fbe64ac/original/98ec23ee-72c3-4d3a-b3e5-55ff43efda67-1796045585757.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛"></div>
+
+<p align="center"><em>埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b19f6601b0363c0a29eae54/original/984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg?w=1200&ssl=1&quality=75" alt="哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤"></div>
+
+<p align="center"><em>哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/04/02/69ce89b7b0b4d4dbd18d7ebc/original/d0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg?w=1200&ssl=1&quality=75" alt="法国将研发射程达2500公里的弹道导弹"></div>
+
+<p align="center"><em>法国将研发射程达2500公里的弹道导弹</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/05/69fa2902de488d07035ef595/original/87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg?w=1200&ssl=1&quality=75" alt="特朗普：美国正“赢得对伊战争”，不会撤出该地区"></div>
+
+<p align="center"><em>特朗普：美国正“赢得对伊战争”，不会撤出该地区</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75" alt="土阿格三国内政部长将在伊斯坦布尔举行会晤"></div>
+
+<p align="center"><em>土阿格三国内政部长将在伊斯坦布尔举行会晤</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div>
+
+<p align="center"><em>以军对加沙北部一难民营发动袭击 致2人死亡</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div>
+
+<p align="center"><em>以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div>
+
+<p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div>
+
+<p align="center"><em>日本各机场发生的系统故障导致航班延误和取消</em></p>
+
 > 原文出處：[土耳其与利比亚的海上管辖权协议为何重要？](https://www.trtzhongwen.com/article/fa12b6b08065)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -740,7 +1112,9 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 人工智能有望为医疗保健带来速度和准确性，但它也会自行决定哪些症状才是重要的。而这样做的代价可能是患者对自身身体的信心下降。
 
-![算法性的“煽动”：人工智能在医疗保健中的隐藏危害](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F10%2F19%2F6ad606c02022323970b7fc3d%2Foriginal%2F55e750d8-4474-4e32-ba33-1c0927b566f7-1792411328664.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F10%2F19%2F6ad606c02022323970b7fc3d%2Foriginal%2F55e750d8-4474-4e32-ba33-1c0927b566f7-1792411328664.jpg&q=75" alt="算法性的“煽动”：人工智能在医疗保健中的隐藏危害"></div>
+
+<p align="center"><em>算法性的“煽动”：人工智能在医疗保健中的隐藏危害</em></p>
 
 想象一下，你向医生描述自己的疼痛，而她的目光从你移向屏幕。屏幕上显示你是低风险。你的身体却在发出相反的信号。在两者之间，总得有人被相信。
 
@@ -808,6 +1182,54 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 问题在于，这种介导会拓宽还是狭窄病人被倾听的空间。一个无法相信面前这个人的卫生体系，就不再是一个真正的卫生体系。医学以信任为运行基础，无论多么准确的模型，都无法替代病人的声音。
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/06/28/6a40da0f178b887e2db52853/original/45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg?w=1200&ssl=1&quality=75" alt="德国约有2.8万人露宿街头"></div>
+
+<p align="center"><em>德国约有2.8万人露宿街头</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/09/6a4f78a7538f29a7c493561f/original/67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG?w=1200&ssl=1&quality=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div>
+
+<p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/30/6b0d7b115a5bfe531fbe64ac/original/98ec23ee-72c3-4d3a-b3e5-55ff43efda67-1796045585757.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛"></div>
+
+<p align="center"><em>埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b19f6601b0363c0a29eae54/original/984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg?w=1200&ssl=1&quality=75" alt="哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤"></div>
+
+<p align="center"><em>哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/04/02/69ce89b7b0b4d4dbd18d7ebc/original/d0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg?w=1200&ssl=1&quality=75" alt="法国将研发射程达2500公里的弹道导弹"></div>
+
+<p align="center"><em>法国将研发射程达2500公里的弹道导弹</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/05/69fa2902de488d07035ef595/original/87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg?w=1200&ssl=1&quality=75" alt="特朗普：美国正“赢得对伊战争”，不会撤出该地区"></div>
+
+<p align="center"><em>特朗普：美国正“赢得对伊战争”，不会撤出该地区</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75" alt="土阿格三国内政部长将在伊斯坦布尔举行会晤"></div>
+
+<p align="center"><em>土阿格三国内政部长将在伊斯坦布尔举行会晤</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div>
+
+<p align="center"><em>以军对加沙北部一难民营发动袭击 致2人死亡</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div>
+
+<p align="center"><em>以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div>
+
+<p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div>
+
+<p align="center"><em>日本各机场发生的系统故障导致航班延误和取消</em></p>
+
 > 原文出處：[算法性的“煽动”：人工智能在医疗保健中的隐藏危害](https://www.trtzhongwen.com/article/3c5dc52f3ff6)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -818,7 +1240,9 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 塞尔维亚首都贝尔格莱德以西约30公里的巴里奇镇，一家名为“Prva Iskra”的国防工业工厂凌晨发生剧烈爆炸。
 
-![塞尔维亚一家国防工厂发生剧烈爆炸](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F12%2F6b1cf2035fb7c92fdd7e6c20%2Foriginal%2Fbe0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F12%2F6b1cf2035fb7c92fdd7e6c20%2Foriginal%2Fbe0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg&q=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div>
+
+<p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
 
 塞尔维亚发生爆炸。(AFP) / AFP (Wire)
 
@@ -836,19 +1260,63 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/09/6a4f78a7538f29a7c493561f/original/67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG?w=1200&ssl=1&quality=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div>
+
+<p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
+
 俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/30/6b0d7b115a5bfe531fbe64ac/original/98ec23ee-72c3-4d3a-b3e5-55ff43efda67-1796045585757.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛"></div>
+
+<p align="center"><em>埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛</em></p>
 
 埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b19f6601b0363c0a29eae54/original/984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg?w=1200&ssl=1&quality=75" alt="哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤"></div>
+
+<p align="center"><em>哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤</em></p>
+
 哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/04/02/69ce89b7b0b4d4dbd18d7ebc/original/d0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg?w=1200&ssl=1&quality=75" alt="法国将研发射程达2500公里的弹道导弹"></div>
+
+<p align="center"><em>法国将研发射程达2500公里的弹道导弹</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/05/69fa2902de488d07035ef595/original/87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg?w=1200&ssl=1&quality=75" alt="特朗普：美国正“赢得对伊战争”，不会撤出该地区"></div>
+
+<p align="center"><em>特朗普：美国正“赢得对伊战争”，不会撤出该地区</em></p>
 
 特朗普：美国正“赢得对伊战争”，不会撤出该地区
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75" alt="土阿格三国内政部长将在伊斯坦布尔举行会晤"></div>
+
+<p align="center"><em>土阿格三国内政部长将在伊斯坦布尔举行会晤</em></p>
+
 土阿格三国内政部长将在伊斯坦布尔举行会晤
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div>
+
+<p align="center"><em>以军对加沙北部一难民营发动袭击 致2人死亡</em></p>
 
 以军对加沙北部一难民营发动袭击 致2人死亡
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div>
+
+<p align="center"><em>以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人</em></p>
+
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div>
+
+<p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div>
+
+<p align="center"><em>日本各机场发生的系统故障导致航班延误和取消</em></p>
 
 日本各机场发生的系统故障导致航班延误和取消
 
@@ -862,7 +1330,9 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 土耳其外交部发表声明称：“对于今天索马里国民军一架直升机在瓦尔奇绍地区坠毁并造成人员伤亡，我们深感悲痛。”
 
-![土耳其向索马里表示慰问](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F12%2F6b1cf6eafc627b401b30d408%2Foriginal%2Fe1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F12%2F6b1cf6eafc627b401b30d408%2Foriginal%2Fe1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg&q=75" alt="土耳其向索马里表示慰问"></div>
+
+<p align="center"><em>土耳其向索马里表示慰问</em></p>
 
 土耳其共和国外交部。（TRT新闻） / TRT Haber
 
@@ -876,61 +1346,67 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 “我们对索马里国民军一架直升机在瓦尔奇绍地区坠毁造成的人员死亡深感悲痛。愿真主慈悯遇难者，向索马里政府和人民表示慰问。”
 
-![埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F25%2F6b06e80ee3c66f9d2584b997%2Foriginal%2F65bfb124-eaf1-43a3-855e-11cfb1defb75-1795614734257.webp&q=75)
-
-埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案
-
-![土耳其表示美国对F-35和F-16的诉求给出了"积极回应"](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F09%2F17%2F6aabe70b0a8a4fe78a47e556%2Foriginal%2F2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg&q=75)
-
-土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
-
-![土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F10%2F6b1a7baf13dfd59a645e80ad%2Foriginal%2F6acae3a0-6a58-4d3e-8669-360f36c57896-1796897711003.jpg&q=75)
-
-土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制
-
 土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/09/6a4f78a7538f29a7c493561f/original/67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG?w=1200&ssl=1&quality=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div>
+
+<p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
+
+俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/30/6b0d7b115a5bfe531fbe64ac/original/98ec23ee-72c3-4d3a-b3e5-55ff43efda67-1796045585757.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛"></div>
+
+<p align="center"><em>埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛</em></p>
 
 埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b19f6601b0363c0a29eae54/original/984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg?w=1200&ssl=1&quality=75" alt="哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤"></div>
+
+<p align="center"><em>哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤</em></p>
+
+哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/04/02/69ce89b7b0b4d4dbd18d7ebc/original/d0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg?w=1200&ssl=1&quality=75" alt="法国将研发射程达2500公里的弹道导弹"></div>
+
+<p align="center"><em>法国将研发射程达2500公里的弹道导弹</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/05/69fa2902de488d07035ef595/original/87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg?w=1200&ssl=1&quality=75" alt="特朗普：美国正“赢得对伊战争”，不会撤出该地区"></div>
+
+<p align="center"><em>特朗普：美国正“赢得对伊战争”，不会撤出该地区</em></p>
+
+特朗普：美国正“赢得对伊战争”，不会撤出该地区
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75" alt="土阿格三国内政部长将在伊斯坦布尔举行会晤"></div>
+
+<p align="center"><em>土阿格三国内政部长将在伊斯坦布尔举行会晤</em></p>
+
 土阿格三国内政部长将在伊斯坦布尔举行会晤
 
-![埃尔多安总统与叙利亚总统沙拉通电话](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F08%2F6a4e7315a50e00db295d41ba%2Foriginal%2F98953f5c-513a-48f5-8473-1ffb84c85774-1783526165954.jpg&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div>
 
-![埃尔多安总统就博兹达逝世致哀](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F08%2F6b17b76abe91838f6fddaf34%2Foriginal%2F35de8bfc-b7b1-4131-aeb7-7e0970597969-1796716394171.jpg&q=75)
+<p align="center"><em>以军对加沙北部一难民营发动袭击 致2人死亡</em></p>
 
-![伊拉克总理扎伊迪与菲丹外长讨论双边关系及“发展之路”项目](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F07%2F6b16ba9d16a1426db9e5fa28%2Foriginal%2Fb437d24d-14a2-4c59-8017-211b9f439003-1796651677132.jpeg&q=75)
+以军对加沙北部一难民营发动袭击 致2人死亡
 
-伊拉克总理扎伊迪与菲丹外长讨论双边关系及“发展之路”项目
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div>
 
-![埃尔多安总统主持内阁会议](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b16b468c50a863289a5b910%2Foriginal%2Ff50a466a-27f9-4b2f-939c-f75bdb272e27-1796650088405.jpg&q=75)
+<p align="center"><em>以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人</em></p>
 
-![土耳其就北塞选举发表声明](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b15f8adc50a863289a58c28%2Foriginal%2Fd78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg&q=75)
+以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
 
-![外交部长菲丹：我们正竭尽全力结束战争](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F05%2F6b13e1b0c50a863289a513a0%2Foriginal%2F41601c00-47e1-4184-805d-6cafbf31fd01-1796465072542.jpg&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div>
 
-![土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b1529acbe91838f6fdda877%2Foriginal%2Fca74a32b-468e-44f8-b0b9-b184f4582c6d-1796549036328.webp&q=75)
+<p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
 
-土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75" alt="印度南部全力防范尼帕病毒传播"></div>
 
-![外长菲丹就美伊核问题解决方案发表评论](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75)
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
 
-![外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F12%2F6a030f3cb0e29f3f0b93caf7%2Foriginal%2Fe1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div>
 
-外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"
+<p align="center"><em>日本各机场发生的系统故障导致航班延误和取消</em></p>
 
-![埃尔多安：我们正努力使我国成为全球经济的强大力量之一](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13b93216a1426db9e5f0c3%2Foriginal%2F6df214a4-0868-4c87-a2ac-626a04857ef4-1796454706394.jpg&q=75)
-
-埃尔多安：我们正努力使我国成为全球经济的强大力量之一
-
-![埃尔多安总统与阿塞拜疆总统阿利耶夫通电话](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8e829a577b9c7fe624aa9%2Foriginal%2F2a5c407d-bf09-456c-8d26-e5e9bdb906c1-1792600105466.jpg&q=75)
-
-埃尔多安总统与阿塞拜疆总统阿利耶夫通电话
-
-![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ce83fbffb6012db4b845e6%2Foriginal%2F5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg&q=75)
-
-![土耳其就叙利亚军人在沙特事故中遇难表示哀悼](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F02%2F6b0fcca0f25e0d27a04803e1%2Foriginal%2Fd7a45eea-4af2-410c-bda4-f1edb3c21456-1796197536543.webp&q=75)
-
-土耳其就叙利亚军人在沙特事故中遇难表示哀悼
+日本各机场发生的系统故障导致航班延误和取消
 
 > 原文出處：[土耳其向索马里表示慰问](https://www.trtzhongwen.com/article/2a57175f8c40)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -942,7 +1418,9 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 这款开放权重的土耳其语大语言模型，在支持本土开发者开发人工智能产品的同时，也能确保敏感数据保留在安全的本地系统中。
 
-![土耳其推出国产人工智能模型BİLGE](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F10%2F6b1a6b185fb7c92fdd7e5b81%2Foriginal%2Fabbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F10%2F6b1a6b185fb7c92fdd7e5b81%2Foriginal%2Fabbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp&q=75" alt="土耳其推出国产人工智能模型BİLGE"></div>
+
+<p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
 
 土耳其工业和技术部长梅赫梅特·法提赫·卡哲尔周五表示，他们已正式推出国产大语言模型BİLGE，该模型将为开发安全、独立的人工智能解决方案提供基础设施支持。
 
@@ -964,45 +1442,49 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 他说，该模型在土耳其语人工智能应用中的表现将更好。他补充道：“更重要的是，它将属于我们，属于土耳其，而且值得信赖。”
 
-![卡哲尔：力争2027年前建成新的芯片生产基础设施](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F30%2F6a6b7cbfcdeb3c271e88a8d2%2Foriginal%2F9fd440b4-84a6-45f0-aa8e-d793b28b5f4a-1785429183752.jpg&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/09/6a4f78a7538f29a7c493561f/original/67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG?w=1200&ssl=1&quality=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div>
 
-![太空中的无声威胁：54,000个物体，零规则](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F07%2F6b168ec97331dc7bbccbbb13%2Foriginal%2Ff7466815-d970-4a36-a0a5-14df9dfc8124-1796640457539.jpg&q=75)
+<p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
 
-![LG新能源遭网络攻击暂停全球生产](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F15%2F69df63bc918f093128e80819%2Foriginal%2Fc3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/30/6b0d7b115a5bfe531fbe64ac/original/98ec23ee-72c3-4d3a-b3e5-55ff43efda67-1796045585757.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛"></div>
 
-![人形AI机器人沿纽约第五大道行走，吸引大批围观人群](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F03%2F6b11f8fb929359140e1f8be3%2Foriginal%2Fd9ff5b62-3b75-44d8-8e05-43de411861d9-1796339963033.jpg&q=75)
+<p align="center"><em>埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛</em></p>
 
-![11个月国防工业出口收入达93亿美元](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F07%2F6a4cc7b777ae194ae6330284%2Foriginal%2F8f22e123-ccb3-4407-b8a7-c5ba0df47b46-1783416759464.jpg&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b19f6601b0363c0a29eae54/original/984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg?w=1200&ssl=1&quality=75" alt="哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤"></div>
 
-![间歇性禁食：从科学角度来看真的有益吗？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F01%2F6b0e66d1e3c66f9d2584cce1%2Foriginal%2F2eec66cb-8f10-4e63-8c69-6f506ce9ccf6-1796105937083.jpg&q=75)
+<p align="center"><em>哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤</em></p>
 
-![土耳其今年前10个半月鸡蛋出口额达4.69亿美元](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F06%2F13%2F6a2d10d8f0d756597bc1bbde%2Foriginal%2F907e3fe7-bc2e-4c6f-9661-4f1dd66e994a-1781338328437.jpg&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/04/02/69ce89b7b0b4d4dbd18d7ebc/original/d0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg?w=1200&ssl=1&quality=75" alt="法国将研发射程达2500公里的弹道导弹"></div>
 
-![福特就在土耳其制造的车辆政策警告欧盟](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F04%2F02%2F69ceb89965be6c270301a5d5%2Foriginal%2F690ed7f2-7ded-4a8f-845c-4e74f608e200-1775155353105.jpg&q=75)
+<p align="center"><em>法国将研发射程达2500公里的弹道导弹</em></p>
 
-![Gazprom对华新增天然气供应线路建设进入收尾阶段](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F06%2F6ac4fb6cba5734bc36337db3%2Foriginal%2F874f223a-4145-48de-b9e1-27a821e3329a-1791294316461.JPG&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/05/69fa2902de488d07035ef595/original/87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg?w=1200&ssl=1&quality=75" alt="特朗普：美国正“赢得对伊战争”，不会撤出该地区"></div>
 
-![音乐如何改变我们的大脑？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F23%2F6b03f49f82b670fa7c7af3a9%2Foriginal%2F83655085-78b2-4d9f-9415-91083a78b08c-1795421343410.jpg&q=75)
+<p align="center"><em>特朗普：美国正“赢得对伊战争”，不会撤出该地区</em></p>
 
-![贸易部长博拉特：过去六个月打破所有月度出口纪录](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F08%2F19%2F6a8578b2e623456a97628ddd%2Foriginal%2F0c487399-6e33-4652-a1f5-750d49ab96c4-1787132082800.jpg&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75" alt="土阿格三国内政部长将在伊斯坦布尔举行会晤"></div>
 
-![Anthropic公司斥资数十亿美元进军人工智能市场，寄希望于人工智能的未来前景](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F06%2F11%2F6a2ac75cdfc13daf3615ac4d%2Foriginal%2F5ab86f31-b89d-4126-99de-ff9498d411ae-1781188444752.jpg&q=75)
+<p align="center"><em>土阿格三国内政部长将在伊斯坦布尔举行会晤</em></p>
 
-![IMF宣布与乌克兰的16亿美元协议取得进展](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F07%2F09%2F6a4fc964e1320003caf0e9c2%2Foriginal%2Fe67d3a8c-6bfe-4de6-990a-89572b8c0ee8-1783613796239.jpg&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div>
 
-![为什么1小时是60分钟？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F16%2F6afab9537a357088dedf733e%2Foriginal%2F4b4a1c76-82d3-4674-861f-0d94309575e0-1794816339814.jpg&q=75)
+<p align="center"><em>以军对加沙北部一难民营发动袭击 致2人死亡</em></p>
 
-![加密货币平台币安遭遇网络攻击；逾25亿美元资产被冻结](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F06%2F10%2F6a28af915654cfa958a80e2d%2Foriginal%2F5b11cf24-b508-415a-8348-562385536826-1781051281419.jpg&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div>
 
-![我们该如何预防阿尔茨海默病？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F27%2F6ae03fd422ab3d39aba8500d%2Foriginal%2F1d490626-098c-42f5-84be-686875e95708-1793081300976.jpg&q=75)
+<p align="center"><em>以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人</em></p>
 
-![黄金走弱 石油和天然气价格上涨](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F03%2F31%2F69cbddce670994e193ce6133%2Foriginal%2F39263439-a8c5-4505-8925-ad2555bd2334-1774968270963.jpg&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div>
 
-![算法性的“煽动”：人工智能在医疗保健中的隐藏危害](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F10%2F19%2F6ad606c02022323970b7fc3d%2Foriginal%2F55e750d8-4474-4e32-ba33-1c0927b566f7-1792411328664.jpg&q=75)
+<p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
 
-![好病毒|](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F15%2F6ad0a4b5aec7084b937d2a3a%2Foriginal%2F908ff19f-e6de-4984-9226-a78d227d7628-1792058549889.jpg&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75" alt="印度南部全力防范尼帕病毒传播"></div>
 
-![一种在抗击癌症方面具有革命性意义的疫苗](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F20%2F6ad723737cd993a97f44ed24%2Foriginal%2Ff9188ab7-8df0-4a1e-b6cc-1998e9273916-1792484211441.jpg&q=75)
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div>
+
+<p align="center"><em>日本各机场发生的系统故障导致航班延误和取消</em></p>
 
 > 原文出處：[土耳其推出国产人工智能模型BİLGE](https://www.trtzhongwen.com/article/34a0506ad99f)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -1014,7 +1496,9 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 土耳其外交部长呼吁地区国家承担起安全责任，并警告称，冲突与大国竞争正在加深全球分歧。
 
-![菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F11%2F6b1bbf7138c8735c14c5fd9d%2Foriginal%2Fb7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F11%2F6b1bbf7138c8735c14c5fd9d%2Foriginal%2Fb7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg&q=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div>
+
+<p align="center"><em>菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”</em></p>
 
 土耳其外交部长哈坎·菲丹表示，只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能在中东实现持久、公正的和平。
 
@@ -1046,6 +1530,50 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 菲丹表示，埃尔多安的外交政策理念优先考虑和平而非冲突、共同点而非分歧。他补充说，在中东地区运用这一理念，有助于为地区和全球的持久稳定奠定基础。
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/09/6a4f78a7538f29a7c493561f/original/67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG?w=1200&ssl=1&quality=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div>
+
+<p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/30/6b0d7b115a5bfe531fbe64ac/original/98ec23ee-72c3-4d3a-b3e5-55ff43efda67-1796045585757.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛"></div>
+
+<p align="center"><em>埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b19f6601b0363c0a29eae54/original/984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg?w=1200&ssl=1&quality=75" alt="哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤"></div>
+
+<p align="center"><em>哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/04/02/69ce89b7b0b4d4dbd18d7ebc/original/d0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg?w=1200&ssl=1&quality=75" alt="法国将研发射程达2500公里的弹道导弹"></div>
+
+<p align="center"><em>法国将研发射程达2500公里的弹道导弹</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/05/69fa2902de488d07035ef595/original/87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg?w=1200&ssl=1&quality=75" alt="特朗普：美国正“赢得对伊战争”，不会撤出该地区"></div>
+
+<p align="center"><em>特朗普：美国正“赢得对伊战争”，不会撤出该地区</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75" alt="土阿格三国内政部长将在伊斯坦布尔举行会晤"></div>
+
+<p align="center"><em>土阿格三国内政部长将在伊斯坦布尔举行会晤</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div>
+
+<p align="center"><em>以军对加沙北部一难民营发动袭击 致2人死亡</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div>
+
+<p align="center"><em>以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div>
+
+<p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div>
+
+<p align="center"><em>日本各机场发生的系统故障导致航班延误和取消</em></p>
+
 > 原文出處：[菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”](https://www.trtzhongwen.com/article/e20abec409bb)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -1056,7 +1584,9 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 Anthropic首席执行官达里奥·阿莫代伊（Dario Amodei）据报道表示，英伟达首席执行官黄仁勋（Jensen Huang）和Meta首席执行官马克·扎克伯格（Mark Zuckerberg）等科技领袖并不理解"这些系统的本质"。
 
-![Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F07%2F24%2F6a6313c6c8eeb1c13d6bbead%2Foriginal%2Faa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F07%2F24%2F6a6313c6c8eeb1c13d6bbead%2Foriginal%2Faa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg&q=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div>
+
+<p align="center"><em>Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管</em></p>
 
 Anthropic上调了对人工智能研究自动化所带来的灾难性风险的评估。该公司首席执行官还表示，马克·扎克伯格和黄仁勋等科技行业领导者并不了解这项技术不可预测的性质。
 
@@ -1086,6 +1616,50 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 阿莫代伊说：“我认为他们（行业领导者）看待这个问题的角度是，如果我们正在开发的东西不安全，那就可以停下来，或者认为这只是一个工程问题。比如，你只需查看系统内部，如果发现漏洞，就把它修复。”
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/09/6a4f78a7538f29a7c493561f/original/67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG?w=1200&ssl=1&quality=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div>
+
+<p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/30/6b0d7b115a5bfe531fbe64ac/original/98ec23ee-72c3-4d3a-b3e5-55ff43efda67-1796045585757.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛"></div>
+
+<p align="center"><em>埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b19f6601b0363c0a29eae54/original/984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg?w=1200&ssl=1&quality=75" alt="哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤"></div>
+
+<p align="center"><em>哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/04/02/69ce89b7b0b4d4dbd18d7ebc/original/d0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg?w=1200&ssl=1&quality=75" alt="法国将研发射程达2500公里的弹道导弹"></div>
+
+<p align="center"><em>法国将研发射程达2500公里的弹道导弹</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/05/69fa2902de488d07035ef595/original/87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg?w=1200&ssl=1&quality=75" alt="特朗普：美国正“赢得对伊战争”，不会撤出该地区"></div>
+
+<p align="center"><em>特朗普：美国正“赢得对伊战争”，不会撤出该地区</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75" alt="土阿格三国内政部长将在伊斯坦布尔举行会晤"></div>
+
+<p align="center"><em>土阿格三国内政部长将在伊斯坦布尔举行会晤</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div>
+
+<p align="center"><em>以军对加沙北部一难民营发动袭击 致2人死亡</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div>
+
+<p align="center"><em>以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div>
+
+<p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div>
+
+<p align="center"><em>日本各机场发生的系统故障导致航班延误和取消</em></p>
+
 > 原文出處：[Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管](https://www.trtzhongwen.com/article/0c364d4338c1)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -1096,7 +1670,9 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 此次部署正值东京与莫斯科之间因领土争端和安全担忧而紧张局势不断升级之际。
 
-![日本在紧张局势升级之际于俄附近部署远程导弹](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F11%2F6b1b9448a24536f02a706135%2Foriginal%2F5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F11%2F6b1b9448a24536f02a706135%2Foriginal%2F5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG&q=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div>
+
+<p align="center"><em>日本在紧张局势升级之际于俄附近部署远程导弹</em></p>
 
 日本防卫省表示，日本周五在靠近俄罗斯的北部岛屿北海道部署了远程导弹，此举可能进一步加剧与莫斯科的紧张关系。
 
@@ -1122,6 +1698,50 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 今年3月，日本在西南部九州地区的熊本部署了25式高速滑翔弹。这是一种陆基机动打击导弹系统，部署地点靠近中国。日本与北京的关系也处于极度低迷的状态。
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/09/6a4f78a7538f29a7c493561f/original/67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG?w=1200&ssl=1&quality=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div>
+
+<p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/30/6b0d7b115a5bfe531fbe64ac/original/98ec23ee-72c3-4d3a-b3e5-55ff43efda67-1796045585757.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛"></div>
+
+<p align="center"><em>埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b19f6601b0363c0a29eae54/original/984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg?w=1200&ssl=1&quality=75" alt="哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤"></div>
+
+<p align="center"><em>哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/04/02/69ce89b7b0b4d4dbd18d7ebc/original/d0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg?w=1200&ssl=1&quality=75" alt="法国将研发射程达2500公里的弹道导弹"></div>
+
+<p align="center"><em>法国将研发射程达2500公里的弹道导弹</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/05/69fa2902de488d07035ef595/original/87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg?w=1200&ssl=1&quality=75" alt="特朗普：美国正“赢得对伊战争”，不会撤出该地区"></div>
+
+<p align="center"><em>特朗普：美国正“赢得对伊战争”，不会撤出该地区</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75" alt="土阿格三国内政部长将在伊斯坦布尔举行会晤"></div>
+
+<p align="center"><em>土阿格三国内政部长将在伊斯坦布尔举行会晤</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div>
+
+<p align="center"><em>以军对加沙北部一难民营发动袭击 致2人死亡</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div>
+
+<p align="center"><em>以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div>
+
+<p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div>
+
+<p align="center"><em>日本各机场发生的系统故障导致航班延误和取消</em></p>
+
 > 原文出處：[日本在紧张局势升级之际于俄附近部署远程导弹](https://www.trtzhongwen.com/article/385cd34f179c)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -1134,7 +1754,9 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 土耳其农业和林业部宣布，中国已解除对土耳其禽肉及禽制品出口的限制。
 
-![中国已解除对土耳其禽肉及禽制品出口的限制](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F10%2F6b1a5e87a24536f02a705872%2Foriginal%2Fbb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a5e87a24536f02a705872/original/bb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG?w=1200&ssl=1&quality=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div>
+
+<p align="center"><em>中国已解除对土耳其禽肉及禽制品出口的限制</em></p>
 
 【资料图】在10月双方代表团互访及设施检查后，中国解除了禁令。 / Reuters (Wire)
 
@@ -1152,19 +1774,63 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/09/6a4f78a7538f29a7c493561f/original/67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG?w=1200&ssl=1&quality=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div>
+
+<p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
+
 俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/30/6b0d7b115a5bfe531fbe64ac/original/98ec23ee-72c3-4d3a-b3e5-55ff43efda67-1796045585757.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛"></div>
+
+<p align="center"><em>埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛</em></p>
 
 埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b19f6601b0363c0a29eae54/original/984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg?w=1200&ssl=1&quality=75" alt="哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤"></div>
+
+<p align="center"><em>哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤</em></p>
+
 哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/04/02/69ce89b7b0b4d4dbd18d7ebc/original/d0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg?w=1200&ssl=1&quality=75" alt="法国将研发射程达2500公里的弹道导弹"></div>
+
+<p align="center"><em>法国将研发射程达2500公里的弹道导弹</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/05/69fa2902de488d07035ef595/original/87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg?w=1200&ssl=1&quality=75" alt="特朗普：美国正“赢得对伊战争”，不会撤出该地区"></div>
+
+<p align="center"><em>特朗普：美国正“赢得对伊战争”，不会撤出该地区</em></p>
 
 特朗普：美国正“赢得对伊战争”，不会撤出该地区
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75" alt="土阿格三国内政部长将在伊斯坦布尔举行会晤"></div>
+
+<p align="center"><em>土阿格三国内政部长将在伊斯坦布尔举行会晤</em></p>
+
 土阿格三国内政部长将在伊斯坦布尔举行会晤
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div>
+
+<p align="center"><em>以军对加沙北部一难民营发动袭击 致2人死亡</em></p>
 
 以军对加沙北部一难民营发动袭击 致2人死亡
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div>
+
+<p align="center"><em>以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人</em></p>
+
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div>
+
+<p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div>
+
+<p align="center"><em>日本各机场发生的系统故障导致航班延误和取消</em></p>
 
 日本各机场发生的系统故障导致航班延误和取消
 
@@ -1178,7 +1844,9 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 俄罗斯总统弗拉基米尔·普京表示，土耳其总统埃尔多安为阿库尤核电站（NGS）建设设定的目标正在逐步实现。
 
-![普京：阿库尤项目正在落实埃尔多安设定的目标](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F09%2F01%2F6a96de2ab11f8f4adba0f59e%2Foriginal%2F66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/01/6a96de2ab11f8f4adba0f59e/original/66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg?w=1200&ssl=1&quality=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div>
+
+<p align="center"><em>普京：阿库尤项目正在落实埃尔多安设定的目标</em></p>
 
 在莫斯科“戈斯蒂尼·德沃尔”中心举行的“年度成果”活动上，普京举行了年度新闻发布会和公众问答环节。期间，他回答了阿纳多卢通讯社记者关于阿库尤核电站投产以及与土耳其在核能领域合作的问题。
 
@@ -1198,6 +1866,50 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 普京说，俄罗斯计划提高核能在本国能源结构中的占比。他预计，随着人工智能技术推动电力需求增长，全球核能行业将迎来发展。
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/09/6a4f78a7538f29a7c493561f/original/67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG?w=1200&ssl=1&quality=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div>
+
+<p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/30/6b0d7b115a5bfe531fbe64ac/original/98ec23ee-72c3-4d3a-b3e5-55ff43efda67-1796045585757.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛"></div>
+
+<p align="center"><em>埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b19f6601b0363c0a29eae54/original/984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg?w=1200&ssl=1&quality=75" alt="哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤"></div>
+
+<p align="center"><em>哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/04/02/69ce89b7b0b4d4dbd18d7ebc/original/d0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg?w=1200&ssl=1&quality=75" alt="法国将研发射程达2500公里的弹道导弹"></div>
+
+<p align="center"><em>法国将研发射程达2500公里的弹道导弹</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/05/69fa2902de488d07035ef595/original/87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg?w=1200&ssl=1&quality=75" alt="特朗普：美国正“赢得对伊战争”，不会撤出该地区"></div>
+
+<p align="center"><em>特朗普：美国正“赢得对伊战争”，不会撤出该地区</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75" alt="土阿格三国内政部长将在伊斯坦布尔举行会晤"></div>
+
+<p align="center"><em>土阿格三国内政部长将在伊斯坦布尔举行会晤</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div>
+
+<p align="center"><em>以军对加沙北部一难民营发动袭击 致2人死亡</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div>
+
+<p align="center"><em>以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div>
+
+<p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div>
+
+<p align="center"><em>日本各机场发生的系统故障导致航班延误和取消</em></p>
+
 > 原文出處：[普京：阿库尤项目正在落实埃尔多安设定的目标](https://www.trtzhongwen.com/article/d7b743e4a985)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -1210,7 +1922,9 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 能源和自然资源部长阿尔帕斯兰·拜拉克塔尔表示，尼日尔的生产将作为土耳其在国外由政府主导实施的首个黄金生产项目载入史册。
 
-![部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/09/6a4fb6131ab706f758ff8642/original/f20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg?w=1200&ssl=1&quality=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div>
+
+<p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
 
 （资料图）巴伊拉克塔尔部长：“土耳其由官方在海外开展的首次黄金生产位于尼日尔” / Anadolu Agency (Wire)
 
@@ -1226,19 +1940,63 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/09/6a4f78a7538f29a7c493561f/original/67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG?w=1200&ssl=1&quality=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div>
+
+<p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
+
 俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/30/6b0d7b115a5bfe531fbe64ac/original/98ec23ee-72c3-4d3a-b3e5-55ff43efda67-1796045585757.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛"></div>
+
+<p align="center"><em>埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛</em></p>
 
 埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b19f6601b0363c0a29eae54/original/984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg?w=1200&ssl=1&quality=75" alt="哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤"></div>
+
+<p align="center"><em>哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤</em></p>
+
 哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/04/02/69ce89b7b0b4d4dbd18d7ebc/original/d0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg?w=1200&ssl=1&quality=75" alt="法国将研发射程达2500公里的弹道导弹"></div>
+
+<p align="center"><em>法国将研发射程达2500公里的弹道导弹</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/05/69fa2902de488d07035ef595/original/87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg?w=1200&ssl=1&quality=75" alt="特朗普：美国正“赢得对伊战争”，不会撤出该地区"></div>
+
+<p align="center"><em>特朗普：美国正“赢得对伊战争”，不会撤出该地区</em></p>
 
 特朗普：美国正“赢得对伊战争”，不会撤出该地区
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75" alt="土阿格三国内政部长将在伊斯坦布尔举行会晤"></div>
+
+<p align="center"><em>土阿格三国内政部长将在伊斯坦布尔举行会晤</em></p>
+
 土阿格三国内政部长将在伊斯坦布尔举行会晤
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div>
+
+<p align="center"><em>以军对加沙北部一难民营发动袭击 致2人死亡</em></p>
 
 以军对加沙北部一难民营发动袭击 致2人死亡
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div>
+
+<p align="center"><em>以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人</em></p>
+
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div>
+
+<p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div>
+
+<p align="center"><em>日本各机场发生的系统故障导致航班延误和取消</em></p>
 
 日本各机场发生的系统故障导致航班延误和取消
 
@@ -1254,7 +2012,9 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 土耳其方面表示，在国防部长雅尔恰·谷莱尔访问华盛顿期间，土方已向美方传达了在战斗机采购、《以制裁对抗美国敌人法》（CAATSA）制裁以及S-400问题上取得进展的期望。
 
-![土耳其表示美国对F-35和F-16的诉求给出了"积极回应"](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F09%2F17%2F6aabe70b0a8a4fe78a47e556%2Foriginal%2F2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/17/6aabe70b0a8a4fe78a47e556/original/2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg?w=1200&ssl=1&quality=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div>
+
+<p align="center"><em>土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;</em></p>
 
 （资料图）国防部发言人泽基·阿克图尔克表示，美国对土耳其的诉求作出了“积极回应”。 / Anadolu Agency
 
@@ -1274,19 +2034,63 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/09/6a4f78a7538f29a7c493561f/original/67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG?w=1200&ssl=1&quality=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div>
+
+<p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
+
 俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/30/6b0d7b115a5bfe531fbe64ac/original/98ec23ee-72c3-4d3a-b3e5-55ff43efda67-1796045585757.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛"></div>
+
+<p align="center"><em>埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛</em></p>
 
 埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b19f6601b0363c0a29eae54/original/984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg?w=1200&ssl=1&quality=75" alt="哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤"></div>
+
+<p align="center"><em>哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤</em></p>
+
 哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/04/02/69ce89b7b0b4d4dbd18d7ebc/original/d0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg?w=1200&ssl=1&quality=75" alt="法国将研发射程达2500公里的弹道导弹"></div>
+
+<p align="center"><em>法国将研发射程达2500公里的弹道导弹</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/05/69fa2902de488d07035ef595/original/87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg?w=1200&ssl=1&quality=75" alt="特朗普：美国正“赢得对伊战争”，不会撤出该地区"></div>
+
+<p align="center"><em>特朗普：美国正“赢得对伊战争”，不会撤出该地区</em></p>
 
 特朗普：美国正“赢得对伊战争”，不会撤出该地区
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75" alt="土阿格三国内政部长将在伊斯坦布尔举行会晤"></div>
+
+<p align="center"><em>土阿格三国内政部长将在伊斯坦布尔举行会晤</em></p>
+
 土阿格三国内政部长将在伊斯坦布尔举行会晤
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div>
+
+<p align="center"><em>以军对加沙北部一难民营发动袭击 致2人死亡</em></p>
 
 以军对加沙北部一难民营发动袭击 致2人死亡
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div>
+
+<p align="center"><em>以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人</em></p>
+
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div>
+
+<p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div>
+
+<p align="center"><em>日本各机场发生的系统故障导致航班延误和取消</em></p>
 
 日本各机场发生的系统故障导致航班延误和取消
 
@@ -1300,7 +2104,9 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 内政部长穆斯塔法·奇夫奇：“我们认为，建立这样一个机制，可能会在打击犯罪和犯罪分子方面发挥更有效的作用。今天，我们也已将这一机制付诸实施。”
 
-![土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F10%2F6b1a7baf13dfd59a645e80ad%2Foriginal%2F6acae3a0-6a58-4d3e-8669-360f36c57896-1796897711003.jpg&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/10/6b1a7baf13dfd59a645e80ad/original/6acae3a0-6a58-4d3e-8669-360f36c57896-1796897711003.jpg?w=1200&ssl=1&quality=75" alt="土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制"></div>
+
+<p align="center"><em>土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制</em></p>
 
 土耳其内政部长穆斯塔法·奇夫特奇表示，他已与阿塞拜疆和格鲁吉亚内政部长就建立类似土耳其、希腊和保加利亚之间三方机制的合作机制进行磋商。为更有效地打击犯罪及犯罪分子，三国于当天启动了这一机制。
 
@@ -1312,6 +2118,50 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 奇夫特奇强调，不会让犯罪及犯罪分子有可乘之机。他说：“无论犯罪分子逃往何处、藏身于世界上哪个国家，我都要说，那里已不再是他们的安全港。今后，我们将继续坚定不移地追捕他们，将他们从逃往的国家带回我国，让他们在我们的国旗和人民面前屈膝，并将他们绳之以法。”
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/09/6a4f78a7538f29a7c493561f/original/67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG?w=1200&ssl=1&quality=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div>
+
+<p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/30/6b0d7b115a5bfe531fbe64ac/original/98ec23ee-72c3-4d3a-b3e5-55ff43efda67-1796045585757.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛"></div>
+
+<p align="center"><em>埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b19f6601b0363c0a29eae54/original/984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg?w=1200&ssl=1&quality=75" alt="哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤"></div>
+
+<p align="center"><em>哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/04/02/69ce89b7b0b4d4dbd18d7ebc/original/d0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg?w=1200&ssl=1&quality=75" alt="法国将研发射程达2500公里的弹道导弹"></div>
+
+<p align="center"><em>法国将研发射程达2500公里的弹道导弹</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/05/69fa2902de488d07035ef595/original/87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg?w=1200&ssl=1&quality=75" alt="特朗普：美国正“赢得对伊战争”，不会撤出该地区"></div>
+
+<p align="center"><em>特朗普：美国正“赢得对伊战争”，不会撤出该地区</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75" alt="土阿格三国内政部长将在伊斯坦布尔举行会晤"></div>
+
+<p align="center"><em>土阿格三国内政部长将在伊斯坦布尔举行会晤</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div>
+
+<p align="center"><em>以军对加沙北部一难民营发动袭击 致2人死亡</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div>
+
+<p align="center"><em>以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div>
+
+<p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div>
+
+<p align="center"><em>日本各机场发生的系统故障导致航班延误和取消</em></p>
+
 > 原文出處：[土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制](https://www.trtzhongwen.com/article/ee2a809beb4a)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -1322,7 +2172,9 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 土耳其高等教育委员会（YÖK）宣布，在AD Scientific Index 2027发布的“2027年全球女性科学家百强榜单”中，土耳其共有4位女性物理学家跻身全球前100名。
 
-![四位土耳其物理学家跻身全球百强榜单](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F10%2F6b1a8abba24536f02a705959%2Foriginal%2F0d428883-ad2a-4715-95a7-8c70ef581b42-1796901563187.jpg&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a8abba24536f02a705959/original/0d428883-ad2a-4715-95a7-8c70ef581b42-1796901563187.jpg?w=1200&ssl=1&quality=75" alt="四位土耳其物理学家跻身全球百强榜单"></div>
+
+<p align="center"><em>四位土耳其物理学家跻身全球百强榜单</em></p>
 
 据土耳其高等教育委员会（YÖK）发布的声明，这份基于11月12日数据的榜单对来自221个国家的6343643名科学家进行了评估。前100名来自28个国家的76家机构；在国家排名中，土耳其有4名学者上榜，与巴西并列第六。
 
@@ -1352,6 +2204,50 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 托帕克苏寄语年轻人：“不要失去好奇心，多提问，勤学习。”切尔奇则呼吁年轻人：“追随自己的好奇心，永不放弃，始终保持提问并寻找答案。”
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/09/6a4f78a7538f29a7c493561f/original/67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG?w=1200&ssl=1&quality=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div>
+
+<p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/30/6b0d7b115a5bfe531fbe64ac/original/98ec23ee-72c3-4d3a-b3e5-55ff43efda67-1796045585757.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛"></div>
+
+<p align="center"><em>埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b19f6601b0363c0a29eae54/original/984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg?w=1200&ssl=1&quality=75" alt="哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤"></div>
+
+<p align="center"><em>哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/04/02/69ce89b7b0b4d4dbd18d7ebc/original/d0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg?w=1200&ssl=1&quality=75" alt="法国将研发射程达2500公里的弹道导弹"></div>
+
+<p align="center"><em>法国将研发射程达2500公里的弹道导弹</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/05/69fa2902de488d07035ef595/original/87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg?w=1200&ssl=1&quality=75" alt="特朗普：美国正“赢得对伊战争”，不会撤出该地区"></div>
+
+<p align="center"><em>特朗普：美国正“赢得对伊战争”，不会撤出该地区</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75" alt="土阿格三国内政部长将在伊斯坦布尔举行会晤"></div>
+
+<p align="center"><em>土阿格三国内政部长将在伊斯坦布尔举行会晤</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div>
+
+<p align="center"><em>以军对加沙北部一难民营发动袭击 致2人死亡</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div>
+
+<p align="center"><em>以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div>
+
+<p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div>
+
+<p align="center"><em>日本各机场发生的系统故障导致航班延误和取消</em></p>
+
 > 原文出處：[四位土耳其物理学家跻身全球百强榜单](https://www.trtzhongwen.com/article/1e53ecdb0726)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -1362,7 +2258,9 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 教师们抗议了拒绝接受其诉求的、持右翼立场的人民党（PP）领导的马德里自治区政府。
 
-![马德里教师罢工进入第二个月](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F10%2F16%2F6ad26b875076801b57407ff5%2Foriginal%2F54934bcf-d4eb-49ec-be39-2e9440a42c65-1792174983671.jpg&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/10/16/6ad26b875076801b57407ff5/original/54934bcf-d4eb-49ec-be39-2e9440a42c65-1792174983671.jpg?w=1200&ssl=1&quality=75" alt="马德里教师罢工进入第二个月"></div>
+
+<p align="center"><em>马德里教师罢工进入第二个月</em></p>
 
 （资料图）西班牙首都马德里教师罢工仍在继续 / Anadolu Agency (Wire)
 
@@ -1380,19 +2278,63 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/09/6a4f78a7538f29a7c493561f/original/67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG?w=1200&ssl=1&quality=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div>
+
+<p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
+
 俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/30/6b0d7b115a5bfe531fbe64ac/original/98ec23ee-72c3-4d3a-b3e5-55ff43efda67-1796045585757.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛"></div>
+
+<p align="center"><em>埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛</em></p>
 
 埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b19f6601b0363c0a29eae54/original/984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg?w=1200&ssl=1&quality=75" alt="哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤"></div>
+
+<p align="center"><em>哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤</em></p>
+
 哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/04/02/69ce89b7b0b4d4dbd18d7ebc/original/d0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg?w=1200&ssl=1&quality=75" alt="法国将研发射程达2500公里的弹道导弹"></div>
+
+<p align="center"><em>法国将研发射程达2500公里的弹道导弹</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/05/69fa2902de488d07035ef595/original/87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg?w=1200&ssl=1&quality=75" alt="特朗普：美国正“赢得对伊战争”，不会撤出该地区"></div>
+
+<p align="center"><em>特朗普：美国正“赢得对伊战争”，不会撤出该地区</em></p>
 
 特朗普：美国正“赢得对伊战争”，不会撤出该地区
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75" alt="土阿格三国内政部长将在伊斯坦布尔举行会晤"></div>
+
+<p align="center"><em>土阿格三国内政部长将在伊斯坦布尔举行会晤</em></p>
+
 土阿格三国内政部长将在伊斯坦布尔举行会晤
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div>
+
+<p align="center"><em>以军对加沙北部一难民营发动袭击 致2人死亡</em></p>
 
 以军对加沙北部一难民营发动袭击 致2人死亡
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div>
+
+<p align="center"><em>以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人</em></p>
+
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div>
+
+<p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div>
+
+<p align="center"><em>日本各机场发生的系统故障导致航班延误和取消</em></p>
 
 日本各机场发生的系统故障导致航班延误和取消
 
@@ -1406,7 +2348,9 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 泽连斯基表示：“我认为，美国政府认为，给我们赢得这场战争的机会就意味着加剧紧张局势”。
 
-![泽连斯基称特朗普不希望乌克兰赢得战争](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F28%2F6a68ccbc83b21bebf05a0dd3%2Foriginal%2F064f68d4-47e6-424c-8819-5ff86a1b5d6c-1785253052066.jpg&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/28/6a68ccbc83b21bebf05a0dd3/original/064f68d4-47e6-424c-8819-5ff86a1b5d6c-1785253052066.jpg?w=1200&ssl=1&quality=75" alt="泽连斯基称特朗普不希望乌克兰赢得战争"></div>
+
+<p align="center"><em>泽连斯基称特朗普不希望乌克兰赢得战争</em></p>
 
 乌克兰总统弗拉基米尔·泽连斯基表示，美国总统唐纳德·特朗普不希望乌克兰政府赢得与俄罗斯的战争。
 
@@ -1426,45 +2370,49 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 泽连斯基说：“有些时候，我们两三个月都没有从美国获得导弹。遗憾的是，我们只能在没有这些导弹的情况下生活，也因此失去生命。”
 
-![英国和乌克兰呼吁俄罗斯认真参与和平谈判](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b16c0d7c50a863289a5bce0%2Foriginal%2Fd20fb148-d64b-419e-b927-1a1cfd58a8ac-1796653271899.jpg&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/09/6a4f78a7538f29a7c493561f/original/67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG?w=1200&ssl=1&quality=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div>
 
-![以色列：艾森科特宣布已组建结束内塔尼亚胡时代的联合政府](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F03%2F6ae94f8ba1f364824caf5b2c%2Foriginal%2F118c1c04-d8be-46bd-918c-5a3af34c4f14-1793675147683.JPG&q=75)
+<p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
 
-![中情局局长称伊朗的石油出口将于12月底停止](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F05%2F14%2F6a063f34c1036c76a3352934%2Foriginal%2F9bb14eb0-46b9-48a5-9300-5e35e4ae9501-1778794292048.jpg&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/30/6b0d7b115a5bfe531fbe64ac/original/98ec23ee-72c3-4d3a-b3e5-55ff43efda67-1796045585757.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛"></div>
 
-![沙拉：联合国中支持戈兰高地为叙利亚领土的国家数量增至138个](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F03%2F31%2F69cb959fee9d5514906dc876%2Foriginal%2Fddcab1de-ad91-4746-bbf4-54a20f40d58d-1774949791605.jpg&q=75)
+<p align="center"><em>埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛</em></p>
 
-![泽连斯基表示乌克兰与俄罗斯核设施火灾无关](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F07%2F15%2F6a572e43f326b018019f8553%2Foriginal%2F04b05860-9cd1-409f-a890-26cd197e1741-1784098371572.JPG&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b19f6601b0363c0a29eae54/original/984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg?w=1200&ssl=1&quality=75" alt="哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤"></div>
 
-![英国、法国、德国官员与美国就俄乌战争举行“富有成效”的会谈](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F07%2F01%2F6a44e740d3598b9956e9ebaf%2Foriginal%2F370367b1-b1f0-49d4-ba02-0307bafd861a-1782900544245.jpg&q=75)
+<p align="center"><em>哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤</em></p>
 
-![以色列在叙利亚的代理人游戏：安卡拉将如何回应？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F25%2F6b06ce247331dc7bbccb8ef6%2Foriginal%2Fb5acf2fb-5f15-4882-9333-957694f728cc-1795608100971.webp&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/04/02/69ce89b7b0b4d4dbd18d7ebc/original/d0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg?w=1200&ssl=1&quality=75" alt="法国将研发射程达2500公里的弹道导弹"></div>
 
-![泽连斯基：“为结束战争，我们将扩大对俄罗斯本土纵深目标的打击”](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F02%2F6b0fdd57929359140e1f84b7%2Foriginal%2F4f03bfbb-7266-4b74-83bd-77e8de4cb5ba-1796201815107.webp&q=75)
+<p align="center"><em>法国将研发射程达2500公里的弹道导弹</em></p>
 
-![联合国大会以151票赞成通过要求和平解决巴勒斯坦问题的决议](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F08%2F26%2F6a8f60e152231eda9c1c6fb0%2Foriginal%2F96e76b94-77eb-4baa-aa6d-d77224337ca9-1787781345738.jpg&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/05/69fa2902de488d07035ef595/original/87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg?w=1200&ssl=1&quality=75" alt="特朗普：美国正“赢得对伊战争”，不会撤出该地区"></div>
 
-![数千人在巴黎示威要求增加教育经费预算](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F26%2F6b0846063cee95fa80d09683%2Foriginal%2Fc1a65b48-0972-423a-8407-64205c5c6c88-1795704326147.jpg&q=75)
+<p align="center"><em>特朗普：美国正“赢得对伊战争”，不会撤出该地区</em></p>
 
-![阿根廷和巴拉圭领导人就"深化"双边关系达成一致](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F11%2F26%2F6b083c1b3cee95fa80d091ad%2Foriginal%2F33eac7e4-165f-4428-a4cf-4a55dac52c78-1795701787353.jpg&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75" alt="土阿格三国内政部长将在伊斯坦布尔举行会晤"></div>
 
-![北塞浦路斯土耳其人的斗争：北塞浦路斯土耳其共和国迎来43周年](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F15%2F6af9a0c52b4a62392e76a3b4%2Foriginal%2Fda43fe67-5a0d-4024-994a-a8c465162763-1794744517714.jpg&q=75)
+<p align="center"><em>土阿格三国内政部长将在伊斯坦布尔举行会晤</em></p>
 
-![特朗普表示，他们不会向中国或俄罗斯寻求帮助以结束与伊朗的战争：](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F19%2F6afe9b82d5fa73b50961e574%2Foriginal%2F0ce6a3c1-6ff4-476f-a503-a2995dd6b555-1795070850605.jpg&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div>
 
-![特朗普访华出席亚太经合组织峰会，并与习近平和普京举行“全球和平”会谈](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F11%2F18%2F6afd94acacf0f04047617507%2Foriginal%2F294dfe4c-a10c-4ac8-a1f1-c05c8ee0019f-1795003564087.jpg&q=75)
+<p align="center"><em>以军对加沙北部一难民营发动袭击 致2人死亡</em></p>
 
-![外长菲丹：土耳其的核心作用受到各方赞赏](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F16%2F6afb5fd5f182b2e1d0238afd%2Foriginal%2F4a2df13d-359c-41c1-a41b-1709fddf1077-1794858965783.jpg&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div>
 
-![埃尔多安总统：我们将在任何平台上以最强有力的方式捍卫巴勒斯坦事业](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F05%2F16%2F6a08776ede488d070369835f%2Foriginal%2Fd01e11ab-3a9c-44dc-a3fe-dca44d376059-1778939758321.webp&q=75)
+<p align="center"><em>以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人</em></p>
 
-![德国将向乌克兰提供2亿欧元冬季援助](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F09%2F29%2F6abbf422981d92d6127f8e56%2Foriginal%2Fd8879923-81ab-4a59-90d4-f41017b66efe-1790702626439.jpg&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div>
 
-![利比亚批准与土耳其签署的海洋管辖权协议对希腊构成挑战](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8b02dea3042a685f51a42%2Foriginal%2F1acbec18-e32b-49a2-afe6-9e6403f2f9e8-1792585773751.webp&q=75)
+<p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
 
-![欧盟称“显而易见，我们的自身安全取决于乌克兰的安全”](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F12%2F6af5a52b82b670fa7c7ac1bd%2Foriginal%2F8647dcff-1d08-4ff6-8928-145032620b13-1794483499512.jpg&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75" alt="印度南部全力防范尼帕病毒传播"></div>
 
-![美国代表在都柏林与泽连斯基举行会谈](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F11%2F12%2F6af62620bf73f4a78c8ec47c%2Foriginal%2Fd0deccad-b47b-4926-bdeb-9b2f41257e81-1794516512049.jpg&q=75)
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div>
+
+<p align="center"><em>日本各机场发生的系统故障导致航班延误和取消</em></p>
 
 > 原文出處：[泽连斯基称特朗普不希望乌克兰赢得战争](https://www.trtzhongwen.com/article/405fb0d2be92)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -1476,7 +2424,9 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 伊朗外长阿巴斯·阿拉格齐与伊拉克议长海巴特·哈勒布西会面。
 
-![伊朗外长表示伊拉克安全对整个地区安全具有重要意义](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F09%2F6b18f65d12f7315ad49912ce%2Foriginal%2Fe33ab7eb-0922-40b6-8a16-96741251cea2-1796798045665.jpg&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/09/6b18f65d12f7315ad49912ce/original/e33ab7eb-0922-40b6-8a16-96741251cea2-1796798045665.jpg?w=1200&ssl=1&quality=75" alt="伊朗外长表示伊拉克安全对整个地区安全具有重要意义"></div>
+
+<p align="center"><em>伊朗外长表示伊拉克安全对整个地区安全具有重要意义</em></p>
 
 伊朗外交部长阿巴斯·阿拉格齐表示，伊拉克的稳定与安全对整个地区的安全至关重要。
 
@@ -1494,6 +2444,50 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 阿拉格齐表示，伊朗无意干预伊拉克中央政府与伊拉克库尔德地区政府之间现有的问题，但“如果为实现更大的团结而请求帮助，伊朗愿意提供协助”。
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/09/6a4f78a7538f29a7c493561f/original/67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG?w=1200&ssl=1&quality=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div>
+
+<p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/30/6b0d7b115a5bfe531fbe64ac/original/98ec23ee-72c3-4d3a-b3e5-55ff43efda67-1796045585757.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛"></div>
+
+<p align="center"><em>埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b19f6601b0363c0a29eae54/original/984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg?w=1200&ssl=1&quality=75" alt="哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤"></div>
+
+<p align="center"><em>哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/04/02/69ce89b7b0b4d4dbd18d7ebc/original/d0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg?w=1200&ssl=1&quality=75" alt="法国将研发射程达2500公里的弹道导弹"></div>
+
+<p align="center"><em>法国将研发射程达2500公里的弹道导弹</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/05/69fa2902de488d07035ef595/original/87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg?w=1200&ssl=1&quality=75" alt="特朗普：美国正“赢得对伊战争”，不会撤出该地区"></div>
+
+<p align="center"><em>特朗普：美国正“赢得对伊战争”，不会撤出该地区</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75" alt="土阿格三国内政部长将在伊斯坦布尔举行会晤"></div>
+
+<p align="center"><em>土阿格三国内政部长将在伊斯坦布尔举行会晤</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div>
+
+<p align="center"><em>以军对加沙北部一难民营发动袭击 致2人死亡</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div>
+
+<p align="center"><em>以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div>
+
+<p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div>
+
+<p align="center"><em>日本各机场发生的系统故障导致航班延误和取消</em></p>
+
 > 原文出處：[伊朗外长表示伊拉克安全对整个地区安全具有重要意义](https://www.trtzhongwen.com/article/5dc8f2905939)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -1504,7 +2498,9 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 爱沙尼亚国防部长马丁·黑雷姆表示，为了延缓可能发生的俄罗斯进攻，约100名英国士兵在该国与俄罗斯接壤的边境地区挖掘了战壕。
 
-![英国士兵在俄罗斯与爱沙尼亚边境挖掘战壕](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F09%2F17%2F6aabbb5363e595ae5e7052c0%2Foriginal%2Fd9d55896-1b3c-4233-a3ba-4692cb56d471-1789639507092.jpg&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/09/17/6aabbb5363e595ae5e7052c0/original/d9d55896-1b3c-4233-a3ba-4692cb56d471-1789639507092.jpg?w=1200&ssl=1&quality=75" alt="英国士兵在俄罗斯与爱沙尼亚边境挖掘战壕"></div>
+
+<p align="center"><em>英国士兵在俄罗斯与爱沙尼亚边境挖掘战壕</em></p>
 
 英国士兵在俄罗斯与爱沙尼亚边境挖掘战壕，以防备可能发生的俄罗斯袭击（资料图） / Reuters (Wire)
 
@@ -1524,19 +2520,63 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/09/6a4f78a7538f29a7c493561f/original/67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG?w=1200&ssl=1&quality=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div>
+
+<p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
+
 俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/30/6b0d7b115a5bfe531fbe64ac/original/98ec23ee-72c3-4d3a-b3e5-55ff43efda67-1796045585757.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛"></div>
+
+<p align="center"><em>埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛</em></p>
 
 埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b19f6601b0363c0a29eae54/original/984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg?w=1200&ssl=1&quality=75" alt="哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤"></div>
+
+<p align="center"><em>哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤</em></p>
+
 哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/04/02/69ce89b7b0b4d4dbd18d7ebc/original/d0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg?w=1200&ssl=1&quality=75" alt="法国将研发射程达2500公里的弹道导弹"></div>
+
+<p align="center"><em>法国将研发射程达2500公里的弹道导弹</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/05/69fa2902de488d07035ef595/original/87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg?w=1200&ssl=1&quality=75" alt="特朗普：美国正“赢得对伊战争”，不会撤出该地区"></div>
+
+<p align="center"><em>特朗普：美国正“赢得对伊战争”，不会撤出该地区</em></p>
 
 特朗普：美国正“赢得对伊战争”，不会撤出该地区
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75" alt="土阿格三国内政部长将在伊斯坦布尔举行会晤"></div>
+
+<p align="center"><em>土阿格三国内政部长将在伊斯坦布尔举行会晤</em></p>
+
 土阿格三国内政部长将在伊斯坦布尔举行会晤
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div>
+
+<p align="center"><em>以军对加沙北部一难民营发动袭击 致2人死亡</em></p>
 
 以军对加沙北部一难民营发动袭击 致2人死亡
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div>
+
+<p align="center"><em>以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人</em></p>
+
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div>
+
+<p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div>
+
+<p align="center"><em>日本各机场发生的系统故障导致航班延误和取消</em></p>
 
 日本各机场发生的系统故障导致航班延误和取消
 
@@ -1550,7 +2590,9 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 埃尔多安总统表示：“我呼吁国际社会加大努力，以落实两国方案为基础，制止该地区的人道主义悲剧、实现和平，尤其要确保人道主义援助畅通无阻地进入加沙地带。”
 
-![埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F25%2F6b06e80ee3c66f9d2584b997%2Foriginal%2F65bfb124-eaf1-43a3-855e-11cfb1defb75-1795614734257.webp&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/11/25/6b06e80ee3c66f9d2584b997/original/65bfb124-eaf1-43a3-855e-11cfb1defb75-1795614734257.webp?w=1200&ssl=1&quality=75" alt="埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案"></div>
+
+<p align="center"><em>埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案</em></p>
 
 土耳其总统雷杰普·塔伊普·埃尔多安呼吁国际社会加大力度，应对世界各地侵犯人权的行为，确保人道主义援助不间断地运抵加沙，并推动在两国方案基础上实现持久和平。
 
@@ -1578,6 +2620,50 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 埃尔多安表示，希望世界人权日能为巴勒斯坦人以及所有基本权利持续受到侵犯的人开启新的篇章。
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/09/6a4f78a7538f29a7c493561f/original/67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG?w=1200&ssl=1&quality=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div>
+
+<p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/30/6b0d7b115a5bfe531fbe64ac/original/98ec23ee-72c3-4d3a-b3e5-55ff43efda67-1796045585757.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛"></div>
+
+<p align="center"><em>埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b19f6601b0363c0a29eae54/original/984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg?w=1200&ssl=1&quality=75" alt="哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤"></div>
+
+<p align="center"><em>哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/04/02/69ce89b7b0b4d4dbd18d7ebc/original/d0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg?w=1200&ssl=1&quality=75" alt="法国将研发射程达2500公里的弹道导弹"></div>
+
+<p align="center"><em>法国将研发射程达2500公里的弹道导弹</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/05/69fa2902de488d07035ef595/original/87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg?w=1200&ssl=1&quality=75" alt="特朗普：美国正“赢得对伊战争”，不会撤出该地区"></div>
+
+<p align="center"><em>特朗普：美国正“赢得对伊战争”，不会撤出该地区</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75" alt="土阿格三国内政部长将在伊斯坦布尔举行会晤"></div>
+
+<p align="center"><em>土阿格三国内政部长将在伊斯坦布尔举行会晤</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div>
+
+<p align="center"><em>以军对加沙北部一难民营发动袭击 致2人死亡</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div>
+
+<p align="center"><em>以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div>
+
+<p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div>
+
+<p align="center"><em>日本各机场发生的系统故障导致航班延误和取消</em></p>
+
 > 原文出處：[埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案](https://www.trtzhongwen.com/article/35913866ecd4)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -1604,6 +2690,50 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 我希望这个有意义的日子能为包括巴勒斯坦兄弟在内、所有基本权利遭到肆意践踏的人们开启一个新时期；我衷心祝贺我国人民和全人类的人权日。”
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/09/6a4f78a7538f29a7c493561f/original/67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG?w=1200&ssl=1&quality=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div>
+
+<p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/30/6b0d7b115a5bfe531fbe64ac/original/98ec23ee-72c3-4d3a-b3e5-55ff43efda67-1796045585757.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛"></div>
+
+<p align="center"><em>埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b19f6601b0363c0a29eae54/original/984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg?w=1200&ssl=1&quality=75" alt="哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤"></div>
+
+<p align="center"><em>哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/04/02/69ce89b7b0b4d4dbd18d7ebc/original/d0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg?w=1200&ssl=1&quality=75" alt="法国将研发射程达2500公里的弹道导弹"></div>
+
+<p align="center"><em>法国将研发射程达2500公里的弹道导弹</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/05/69fa2902de488d07035ef595/original/87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg?w=1200&ssl=1&quality=75" alt="特朗普：美国正“赢得对伊战争”，不会撤出该地区"></div>
+
+<p align="center"><em>特朗普：美国正“赢得对伊战争”，不会撤出该地区</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75" alt="土阿格三国内政部长将在伊斯坦布尔举行会晤"></div>
+
+<p align="center"><em>土阿格三国内政部长将在伊斯坦布尔举行会晤</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div>
+
+<p align="center"><em>以军对加沙北部一难民营发动袭击 致2人死亡</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div>
+
+<p align="center"><em>以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div>
+
+<p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div>
+
+<p align="center"><em>日本各机场发生的系统故障导致航班延误和取消</em></p>
+
 > 原文出處：[埃尔多安总统发表10月12日人权日致辞](https://www.trtzhongwen.com/article/b6c3c71740d6)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -1626,19 +2756,63 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 “今天，人类比以往任何时候都更需要一种以公平和正义为基础、以尊重人的尊严为基本原则、认为人生而平等的理念。土耳其将继续毫不妥协地捍卫人权，并带头推动建设一个更加公正的世界。我希望12月10日世界人权日能为建立这样一个世界创造契机：包括巴勒斯坦人民在内的所有受压迫者都能获得自己的权利和自由，正义与和平得以实现。”
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/09/6a4f78a7538f29a7c493561f/original/67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG?w=1200&ssl=1&quality=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div>
+
+<p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
+
 俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/30/6b0d7b115a5bfe531fbe64ac/original/98ec23ee-72c3-4d3a-b3e5-55ff43efda67-1796045585757.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛"></div>
+
+<p align="center"><em>埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛</em></p>
 
 埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b19f6601b0363c0a29eae54/original/984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg?w=1200&ssl=1&quality=75" alt="哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤"></div>
+
+<p align="center"><em>哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤</em></p>
+
 哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/04/02/69ce89b7b0b4d4dbd18d7ebc/original/d0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg?w=1200&ssl=1&quality=75" alt="法国将研发射程达2500公里的弹道导弹"></div>
+
+<p align="center"><em>法国将研发射程达2500公里的弹道导弹</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/05/69fa2902de488d07035ef595/original/87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg?w=1200&ssl=1&quality=75" alt="特朗普：美国正“赢得对伊战争”，不会撤出该地区"></div>
+
+<p align="center"><em>特朗普：美国正“赢得对伊战争”，不会撤出该地区</em></p>
 
 特朗普：美国正“赢得对伊战争”，不会撤出该地区
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75" alt="土阿格三国内政部长将在伊斯坦布尔举行会晤"></div>
+
+<p align="center"><em>土阿格三国内政部长将在伊斯坦布尔举行会晤</em></p>
+
 土阿格三国内政部长将在伊斯坦布尔举行会晤
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div>
+
+<p align="center"><em>以军对加沙北部一难民营发动袭击 致2人死亡</em></p>
 
 以军对加沙北部一难民营发动袭击 致2人死亡
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div>
+
+<p align="center"><em>以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人</em></p>
+
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div>
+
+<p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div>
+
+<p align="center"><em>日本各机场发生的系统故障导致航班延误和取消</em></p>
 
 日本各机场发生的系统故障导致航班延误和取消
 
@@ -1664,23 +2838,109 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 韩国昨天也曾通报，朝鲜向东部海域发射了数枚短程弹道导弹。
 
-土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/09/6a4f78a7538f29a7c493561f/original/67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG?w=1200&ssl=1&quality=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div>
+
+<p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
 
 俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
 
-埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/04/02/69ce89b7b0b4d4dbd18d7ebc/original/d0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg?w=1200&ssl=1&quality=75" alt="法国将研发射程达2500公里的弹道导弹"></div>
 
-哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤
+<p align="center"><em>法国将研发射程达2500公里的弹道导弹</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/05/69fa2902de488d07035ef595/original/87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg?w=1200&ssl=1&quality=75" alt="特朗普：美国正“赢得对伊战争”，不会撤出该地区"></div>
+
+<p align="center"><em>特朗普：美国正“赢得对伊战争”，不会撤出该地区</em></p>
 
 特朗普：美国正“赢得对伊战争”，不会撤出该地区
 
-土阿格三国内政部长将在伊斯坦布尔举行会晤
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b19f6601b0363c0a29eae54/original/984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg?w=1200&ssl=1&quality=75" alt="哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤"></div>
+
+<p align="center"><em>哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤</em></p>
+
+哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F20%2F6a36497f746ac0031055ed14%2Foriginal%2F3a91d873-94d3-40e1-8b52-259b1e4d6ade-1781942655485.webp&q=75" alt="从加沙到地区战争：内塔尼亚胡的毁灭遗产"></div>
+
+<p align="center"><em>从加沙到地区战争：内塔尼亚胡的毁灭遗产</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div>
+
+<p align="center"><em>以军对加沙北部一难民营发动袭击 致2人死亡</em></p>
 
 以军对加沙北部一难民营发动袭击 致2人死亡
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div>
+
+<p align="center"><em>以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人</em></p>
+
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div>
+
+<p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div>
+
+<p align="center"><em>日本各机场发生的系统故障导致航班延误和取消</em></p>
+
 日本各机场发生的系统故障导致航班延误和取消
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/05/12/6a02fab818b32a8fa5e90935/original/0dea61c2-e227-41df-8019-37eff4796e1f-1778580152247.jpg?w=1200&ssl=1&quality=75" alt="《华盛顿邮报》：&quot;中央情报局与美国领先的人工智能公司共享情报&quot;"></div>
+
+<p align="center"><em>《华盛顿邮报》：&quot;中央情报局与美国领先的人工智能公司共享情报&quot;</em></p>
+
+《华盛顿邮报》："中央情报局与美国领先的人工智能公司共享情报"
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/05/6b1443c2e3c66f9d2584de0e/original/309f1162-3b2f-424d-a9bc-6cb2a256ee2e-1796490178518.jpg?w=1200&ssl=1&quality=75" alt="逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响"></div>
+
+<p align="center"><em>逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响</em></p>
+
+逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/11/16/6afab2dc1ee202ce1252aea5/original/ad37eb99-f3d4-49ba-91f1-1a5f0be98441-1794814684093.webp?w=1200&ssl=1&quality=75" alt="微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流"></div>
+
+<p align="center"><em>微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流</em></p>
+
+微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b17e44bd52c4d84bbfadf9c/original/6145726d-1d47-44a3-8074-b1f0bb37750a-1796727883179.jpg?w=1200&ssl=1&quality=75" alt="俄罗斯：“继续袭击乌克兰能源设施”"></div>
+
+<p align="center"><em>俄罗斯：“继续袭击乌克兰能源设施”</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/14/6a569bfe4c0417825291f038/original/cd6fc931-f50f-443a-b715-4303353fddc8-1784060926132.jpg?w=1200&ssl=1&quality=75" alt="加拿大多伦多因猴痘病例增加而宣布进入疫情状态"></div>
+
+<p align="center"><em>加拿大多伦多因猴痘病例增加而宣布进入疫情状态</em></p>
+
+加拿大多伦多因猴痘病例增加而宣布进入疫情状态
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/12/6a536ff165f166511e8df916/original/d630f000-1f08-4cb2-a4b0-593191b7c160-1783853041939.webp?w=1200&ssl=1&quality=75" alt="卡塔尔：一艘液化天然气运输船遭伊朗袭击"></div>
+
+<p align="center"><em>卡塔尔：一艘液化天然气运输船遭伊朗袭击</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b1796ee929359140e1f9b8c/original/3ea3fe79-a28b-492b-a4d7-1fafa3a9f7ab-1796708078344.JPG?w=1200&ssl=1&quality=75" alt="联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击"></div>
+
+<p align="center"><em>联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击</em></p>
+
+联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/07/6b1683c3d316702fbae7429c/original/cc16bf2a-6ad7-4865-9fc3-76552f4862b9-1796637635572.jpg?w=1200&ssl=1&quality=75" alt="拿破仑的战剑灵感源自奥斯曼弯刀，将于巴黎拍卖"></div>
+
+<p align="center"><em>拿破仑的战剑灵感源自奥斯曼弯刀，将于巴黎拍卖</em></p>
+
+拿破仑的战剑灵感源自奥斯曼弯刀，将于巴黎拍卖
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/06/02/6a1e890ebd795d6ca6ccfe7a/original/6f281af0-ad2f-4898-a572-96a7f23f38a6-1780386062433.jpg?w=1200&ssl=1&quality=75" alt="日本发生熊袭人事件：2人受伤"></div>
+
+<p align="center"><em>日本发生熊袭人事件：2人受伤</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/10/04/6ac1ec2854d01395e0a79dfc/original/c4ec268e-b282-448e-bf90-405e3c48c6d6-1791093800448.jpg?w=1200&ssl=1&quality=75" alt="马来西亚将遣返约1500名缅甸公民"></div>
+
+<p align="center"><em>马来西亚将遣返约1500名缅甸公民</em></p>
 
 > 原文出處：[韩国和日本称：朝鲜向东海发射导弹](https://www.trtzhongwen.com/article/2212e48fb19a)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -1720,19 +2980,63 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/09/6a4f78a7538f29a7c493561f/original/67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG?w=1200&ssl=1&quality=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div>
+
+<p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
+
 俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/30/6b0d7b115a5bfe531fbe64ac/original/98ec23ee-72c3-4d3a-b3e5-55ff43efda67-1796045585757.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛"></div>
+
+<p align="center"><em>埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛</em></p>
 
 埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b19f6601b0363c0a29eae54/original/984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg?w=1200&ssl=1&quality=75" alt="哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤"></div>
+
+<p align="center"><em>哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤</em></p>
+
 哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/04/02/69ce89b7b0b4d4dbd18d7ebc/original/d0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg?w=1200&ssl=1&quality=75" alt="法国将研发射程达2500公里的弹道导弹"></div>
+
+<p align="center"><em>法国将研发射程达2500公里的弹道导弹</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/05/69fa2902de488d07035ef595/original/87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg?w=1200&ssl=1&quality=75" alt="特朗普：美国正“赢得对伊战争”，不会撤出该地区"></div>
+
+<p align="center"><em>特朗普：美国正“赢得对伊战争”，不会撤出该地区</em></p>
 
 特朗普：美国正“赢得对伊战争”，不会撤出该地区
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75" alt="土阿格三国内政部长将在伊斯坦布尔举行会晤"></div>
+
+<p align="center"><em>土阿格三国内政部长将在伊斯坦布尔举行会晤</em></p>
+
 土阿格三国内政部长将在伊斯坦布尔举行会晤
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div>
+
+<p align="center"><em>以军对加沙北部一难民营发动袭击 致2人死亡</em></p>
 
 以军对加沙北部一难民营发动袭击 致2人死亡
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div>
+
+<p align="center"><em>以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人</em></p>
+
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div>
+
+<p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div>
+
+<p align="center"><em>日本各机场发生的系统故障导致航班延误和取消</em></p>
 
 日本各机场发生的系统故障导致航班延误和取消
 
@@ -1745,6 +3049,10 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 *2026-12-10 08:34*
 
 俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/09/6a4f78a7538f29a7c493561f/original/67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG?w=1200&ssl=1&quality=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div>
+
+<p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
 
 （资料图）俄罗斯：“乌克兰对塔甘罗格市的袭击造成8人死亡” / reuters
 
@@ -1760,49 +3068,103 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 斯柳萨尔表示，塔甘罗格发生了一场重大悲剧：“袭击造成8人死亡，78人受伤。”
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/04/02/69ce89b7b0b4d4dbd18d7ebc/original/d0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg?w=1200&ssl=1&quality=75" alt="法国将研发射程达2500公里的弹道导弹"></div>
+
+<p align="center"><em>法国将研发射程达2500公里的弹道导弹</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/05/69fa2902de488d07035ef595/original/87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg?w=1200&ssl=1&quality=75" alt="特朗普：美国正“赢得对伊战争”，不会撤出该地区"></div>
+
+<p align="center"><em>特朗普：美国正“赢得对伊战争”，不会撤出该地区</em></p>
+
 特朗普：美国正“赢得对伊战争”，不会撤出该地区
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b19f6601b0363c0a29eae54/original/984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg?w=1200&ssl=1&quality=75" alt="哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤"></div>
+
+<p align="center"><em>哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤</em></p>
 
 哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤
 
-![从加沙到地区战争：内塔尼亚胡的毁灭遗产](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F20%2F6a36497f746ac0031055ed14%2Foriginal%2F3a91d873-94d3-40e1-8b52-259b1e4d6ade-1781942655485.webp&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F20%2F6a36497f746ac0031055ed14%2Foriginal%2F3a91d873-94d3-40e1-8b52-259b1e4d6ade-1781942655485.webp&q=75" alt="从加沙到地区战争：内塔尼亚胡的毁灭遗产"></div>
+
+<p align="center"><em>从加沙到地区战争：内塔尼亚胡的毁灭遗产</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div>
+
+<p align="center"><em>以军对加沙北部一难民营发动袭击 致2人死亡</em></p>
 
 以军对加沙北部一难民营发动袭击 致2人死亡
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div>
+
+<p align="center"><em>以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人</em></p>
+
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div>
+
+<p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div>
+
+<p align="center"><em>日本各机场发生的系统故障导致航班延误和取消</em></p>
 
 日本各机场发生的系统故障导致航班延误和取消
 
-![《华盛顿邮报》："中央情报局与美国领先的人工智能公司共享情报"](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F05%2F12%2F6a02fab818b32a8fa5e90935%2Foriginal%2F0dea61c2-e227-41df-8019-37eff4796e1f-1778580152247.jpg&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/05/12/6a02fab818b32a8fa5e90935/original/0dea61c2-e227-41df-8019-37eff4796e1f-1778580152247.jpg?w=1200&ssl=1&quality=75" alt="《华盛顿邮报》：&quot;中央情报局与美国领先的人工智能公司共享情报&quot;"></div>
+
+<p align="center"><em>《华盛顿邮报》：&quot;中央情报局与美国领先的人工智能公司共享情报&quot;</em></p>
 
 《华盛顿邮报》："中央情报局与美国领先的人工智能公司共享情报"
 
-![逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b1443c2e3c66f9d2584de0e%2Foriginal%2F309f1162-3b2f-424d-a9bc-6cb2a256ee2e-1796490178518.jpg&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/05/6b1443c2e3c66f9d2584de0e/original/309f1162-3b2f-424d-a9bc-6cb2a256ee2e-1796490178518.jpg?w=1200&ssl=1&quality=75" alt="逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响"></div>
+
+<p align="center"><em>逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响</em></p>
 
 逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响
 
-![微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F16%2F6afab2dc1ee202ce1252aea5%2Foriginal%2Fad37eb99-f3d4-49ba-91f1-1a5f0be98441-1794814684093.webp&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/11/16/6afab2dc1ee202ce1252aea5/original/ad37eb99-f3d4-49ba-91f1-1a5f0be98441-1794814684093.webp?w=1200&ssl=1&quality=75" alt="微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流"></div>
+
+<p align="center"><em>微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流</em></p>
 
 微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流
 
-![俄罗斯：“继续袭击乌克兰能源设施”](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F08%2F6b17e44bd52c4d84bbfadf9c%2Foriginal%2F6145726d-1d47-44a3-8074-b1f0bb37750a-1796727883179.jpg&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b17e44bd52c4d84bbfadf9c/original/6145726d-1d47-44a3-8074-b1f0bb37750a-1796727883179.jpg?w=1200&ssl=1&quality=75" alt="俄罗斯：“继续袭击乌克兰能源设施”"></div>
 
-![加拿大多伦多因猴痘病例增加而宣布进入疫情状态](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F14%2F6a569bfe4c0417825291f038%2Foriginal%2Fcd6fc931-f50f-443a-b715-4303353fddc8-1784060926132.jpg&q=75)
+<p align="center"><em>俄罗斯：“继续袭击乌克兰能源设施”</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/14/6a569bfe4c0417825291f038/original/cd6fc931-f50f-443a-b715-4303353fddc8-1784060926132.jpg?w=1200&ssl=1&quality=75" alt="加拿大多伦多因猴痘病例增加而宣布进入疫情状态"></div>
+
+<p align="center"><em>加拿大多伦多因猴痘病例增加而宣布进入疫情状态</em></p>
 
 加拿大多伦多因猴痘病例增加而宣布进入疫情状态
 
-![卡塔尔：一艘液化天然气运输船遭伊朗袭击](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F07%2F12%2F6a536ff165f166511e8df916%2Foriginal%2Fd630f000-1f08-4cb2-a4b0-593191b7c160-1783853041939.webp&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/12/6a536ff165f166511e8df916/original/d630f000-1f08-4cb2-a4b0-593191b7c160-1783853041939.webp?w=1200&ssl=1&quality=75" alt="卡塔尔：一艘液化天然气运输船遭伊朗袭击"></div>
 
-![联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F08%2F6b1796ee929359140e1f9b8c%2Foriginal%2F3ea3fe79-a28b-492b-a4d7-1fafa3a9f7ab-1796708078344.JPG&q=75)
+<p align="center"><em>卡塔尔：一艘液化天然气运输船遭伊朗袭击</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/08/6b1796ee929359140e1f9b8c/original/3ea3fe79-a28b-492b-a4d7-1fafa3a9f7ab-1796708078344.JPG?w=1200&ssl=1&quality=75" alt="联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击"></div>
+
+<p align="center"><em>联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击</em></p>
 
 联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击
 
-![拿破仑的战剑灵感源自奥斯曼弯刀，将于巴黎拍卖](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F07%2F6b1683c3d316702fbae7429c%2Foriginal%2Fcc16bf2a-6ad7-4865-9fc3-76552f4862b9-1796637635572.jpg&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/07/6b1683c3d316702fbae7429c/original/cc16bf2a-6ad7-4865-9fc3-76552f4862b9-1796637635572.jpg?w=1200&ssl=1&quality=75" alt="拿破仑的战剑灵感源自奥斯曼弯刀，将于巴黎拍卖"></div>
+
+<p align="center"><em>拿破仑的战剑灵感源自奥斯曼弯刀，将于巴黎拍卖</em></p>
 
 拿破仑的战剑灵感源自奥斯曼弯刀，将于巴黎拍卖
 
-![日本发生熊袭人事件：2人受伤](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F06%2F02%2F6a1e890ebd795d6ca6ccfe7a%2Foriginal%2F6f281af0-ad2f-4898-a572-96a7f23f38a6-1780386062433.jpg&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/06/02/6a1e890ebd795d6ca6ccfe7a/original/6f281af0-ad2f-4898-a572-96a7f23f38a6-1780386062433.jpg?w=1200&ssl=1&quality=75" alt="日本发生熊袭人事件：2人受伤"></div>
 
-![马来西亚将遣返约1500名缅甸公民](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F04%2F6ac1ec2854d01395e0a79dfc%2Foriginal%2Fc4ec268e-b282-448e-bf90-405e3c48c6d6-1791093800448.jpg&q=75)
+<p align="center"><em>日本发生熊袭人事件：2人受伤</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/10/04/6ac1ec2854d01395e0a79dfc/original/c4ec268e-b282-448e-bf90-405e3c48c6d6-1791093800448.jpg?w=1200&ssl=1&quality=75" alt="马来西亚将遣返约1500名缅甸公民"></div>
+
+<p align="center"><em>马来西亚将遣返约1500名缅甸公民</em></p>
 
 > 原文出處：[俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"](https://www.trtzhongwen.com/article/e947a08eac5c)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -1815,6 +3177,10 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛
 
 加告兹自治区于11月15日举行的主席选举第二轮投票于11月29日进行。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/30/6b0d7b115a5bfe531fbe64ac/original/98ec23ee-72c3-4d3a-b3e5-55ff43efda67-1796045585757.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛"></div>
+
+<p align="center"><em>埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛</em></p>
 
 埃尔多安总统祝贺赢得加告兹自治区主席选举的斯托亚诺格洛 / AP (Wire)
 
@@ -1830,17 +3196,57 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/09/6a4f78a7538f29a7c493561f/original/67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG?w=1200&ssl=1&quality=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div>
+
+<p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
+
 俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b19f6601b0363c0a29eae54/original/984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg?w=1200&ssl=1&quality=75" alt="哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤"></div>
+
+<p align="center"><em>哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤</em></p>
 
 哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/04/02/69ce89b7b0b4d4dbd18d7ebc/original/d0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg?w=1200&ssl=1&quality=75" alt="法国将研发射程达2500公里的弹道导弹"></div>
+
+<p align="center"><em>法国将研发射程达2500公里的弹道导弹</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/05/69fa2902de488d07035ef595/original/87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg?w=1200&ssl=1&quality=75" alt="特朗普：美国正“赢得对伊战争”，不会撤出该地区"></div>
+
+<p align="center"><em>特朗普：美国正“赢得对伊战争”，不会撤出该地区</em></p>
+
 特朗普：美国正“赢得对伊战争”，不会撤出该地区
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75" alt="土阿格三国内政部长将在伊斯坦布尔举行会晤"></div>
+
+<p align="center"><em>土阿格三国内政部长将在伊斯坦布尔举行会晤</em></p>
 
 土阿格三国内政部长将在伊斯坦布尔举行会晤
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div>
+
+<p align="center"><em>以军对加沙北部一难民营发动袭击 致2人死亡</em></p>
+
 以军对加沙北部一难民营发动袭击 致2人死亡
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div>
+
+<p align="center"><em>以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人</em></p>
+
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div>
+
+<p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div>
+
+<p align="center"><em>日本各机场发生的系统故障导致航班延误和取消</em></p>
 
 日本各机场发生的系统故障导致航班延误和取消
 
@@ -1853,6 +3259,10 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 *2026-12-10 07:09*
 
 哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b19f6601b0363c0a29eae54/original/984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg?w=1200&ssl=1&quality=75" alt="哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤"></div>
+
+<p align="center"><em>哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤</em></p>
 
 哥伦比亚卡塔通博地区无人机袭击致3人死亡 / AFP (Wire)
 
@@ -1874,17 +3284,57 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/09/6a4f78a7538f29a7c493561f/original/67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG?w=1200&ssl=1&quality=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div>
+
+<p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
+
 俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/30/6b0d7b115a5bfe531fbe64ac/original/98ec23ee-72c3-4d3a-b3e5-55ff43efda67-1796045585757.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛"></div>
+
+<p align="center"><em>埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛</em></p>
 
 埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/04/02/69ce89b7b0b4d4dbd18d7ebc/original/d0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg?w=1200&ssl=1&quality=75" alt="法国将研发射程达2500公里的弹道导弹"></div>
+
+<p align="center"><em>法国将研发射程达2500公里的弹道导弹</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/05/69fa2902de488d07035ef595/original/87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg?w=1200&ssl=1&quality=75" alt="特朗普：美国正“赢得对伊战争”，不会撤出该地区"></div>
+
+<p align="center"><em>特朗普：美国正“赢得对伊战争”，不会撤出该地区</em></p>
+
 特朗普：美国正“赢得对伊战争”，不会撤出该地区
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75" alt="土阿格三国内政部长将在伊斯坦布尔举行会晤"></div>
+
+<p align="center"><em>土阿格三国内政部长将在伊斯坦布尔举行会晤</em></p>
 
 土阿格三国内政部长将在伊斯坦布尔举行会晤
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div>
+
+<p align="center"><em>以军对加沙北部一难民营发动袭击 致2人死亡</em></p>
+
 以军对加沙北部一难民营发动袭击 致2人死亡
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div>
+
+<p align="center"><em>以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人</em></p>
+
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div>
+
+<p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div>
+
+<p align="center"><em>日本各机场发生的系统故障导致航班延误和取消</em></p>
 
 日本各机场发生的系统故障导致航班延误和取消
 
@@ -1897,6 +3347,10 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 *2026-12-10 07:05*
 
 法国国防部已与阿丽亚娜集团（ArianeGroup）达成协议，计划于2035年前交付该型导弹。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/04/02/69ce89b7b0b4d4dbd18d7ebc/original/d0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg?w=1200&ssl=1&quality=75" alt="法国将研发射程达2500公里的弹道导弹"></div>
+
+<p align="center"><em>法国将研发射程达2500公里的弹道导弹</em></p>
 
 （资料图）法国将研发射程达2500公里的弹道导弹 / Reuters (Wire)
 
@@ -1914,19 +3368,59 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/09/6a4f78a7538f29a7c493561f/original/67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG?w=1200&ssl=1&quality=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div>
+
+<p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
+
 俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/30/6b0d7b115a5bfe531fbe64ac/original/98ec23ee-72c3-4d3a-b3e5-55ff43efda67-1796045585757.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛"></div>
+
+<p align="center"><em>埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛</em></p>
 
 埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b19f6601b0363c0a29eae54/original/984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg?w=1200&ssl=1&quality=75" alt="哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤"></div>
+
+<p align="center"><em>哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤</em></p>
+
 哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/05/69fa2902de488d07035ef595/original/87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg?w=1200&ssl=1&quality=75" alt="特朗普：美国正“赢得对伊战争”，不会撤出该地区"></div>
+
+<p align="center"><em>特朗普：美国正“赢得对伊战争”，不会撤出该地区</em></p>
 
 特朗普：美国正“赢得对伊战争”，不会撤出该地区
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75" alt="土阿格三国内政部长将在伊斯坦布尔举行会晤"></div>
+
+<p align="center"><em>土阿格三国内政部长将在伊斯坦布尔举行会晤</em></p>
+
 土阿格三国内政部长将在伊斯坦布尔举行会晤
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div>
+
+<p align="center"><em>以军对加沙北部一难民营发动袭击 致2人死亡</em></p>
 
 以军对加沙北部一难民营发动袭击 致2人死亡
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div>
+
+<p align="center"><em>以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人</em></p>
+
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div>
+
+<p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div>
+
+<p align="center"><em>日本各机场发生的系统故障导致航班延误和取消</em></p>
 
 日本各机场发生的系统故障导致航班延误和取消
 
@@ -1942,6 +3436,10 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 美国总统表示，民主党人要求他撤出驻扎在该地区的美军，并放弃战争。
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/05/69fa2902de488d07035ef595/original/87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg?w=1200&ssl=1&quality=75" alt="特朗普：美国正“赢得对伊战争”，不会撤出该地区"></div>
+
+<p align="center"><em>特朗普：美国正“赢得对伊战争”，不会撤出该地区</em></p>
+
 （资料图）特朗普表示，他们“正处于赢得”伊朗战争的“过程中”，且不会从该地区撤军。 / AP
 
 美国总统唐纳德·特朗普声称，他们正在赢得对伊战争。
@@ -1956,17 +3454,57 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/09/6a4f78a7538f29a7c493561f/original/67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG?w=1200&ssl=1&quality=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div>
+
+<p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
+
 俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/30/6b0d7b115a5bfe531fbe64ac/original/98ec23ee-72c3-4d3a-b3e5-55ff43efda67-1796045585757.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛"></div>
+
+<p align="center"><em>埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛</em></p>
 
 埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b19f6601b0363c0a29eae54/original/984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg?w=1200&ssl=1&quality=75" alt="哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤"></div>
+
+<p align="center"><em>哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤</em></p>
+
 哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/04/02/69ce89b7b0b4d4dbd18d7ebc/original/d0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg?w=1200&ssl=1&quality=75" alt="法国将研发射程达2500公里的弹道导弹"></div>
+
+<p align="center"><em>法国将研发射程达2500公里的弹道导弹</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75" alt="土阿格三国内政部长将在伊斯坦布尔举行会晤"></div>
+
+<p align="center"><em>土阿格三国内政部长将在伊斯坦布尔举行会晤</em></p>
 
 土阿格三国内政部长将在伊斯坦布尔举行会晤
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div>
+
+<p align="center"><em>以军对加沙北部一难民营发动袭击 致2人死亡</em></p>
+
 以军对加沙北部一难民营发动袭击 致2人死亡
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div>
+
+<p align="center"><em>以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人</em></p>
+
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div>
+
+<p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div>
+
+<p align="center"><em>日本各机场发生的系统故障导致航班延误和取消</em></p>
 
 日本各机场发生的系统故障导致航班延误和取消
 
@@ -1979,6 +3517,10 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 *2026-12-09 13:35*
 
 会晤将讨论共同打击新型犯罪组织，以及继续开展“跨境围捕”行动。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75" alt="土阿格三国内政部长将在伊斯坦布尔举行会晤"></div>
+
+<p align="center"><em>土阿格三国内政部长将在伊斯坦布尔举行会晤</em></p>
 
 土耳其、阿塞拜疆和格鲁吉亚内政部长将于明天在伊斯坦布尔举行会晤，讨论打击跨境犯罪及安全领域的合作。
 
@@ -1998,6 +3540,46 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 会上，土耳其与保加利亚签署了开设新边境口岸的协议，三国还决定加强在打击跨境犯罪方面的联系。
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/09/6a4f78a7538f29a7c493561f/original/67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG?w=1200&ssl=1&quality=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div>
+
+<p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/30/6b0d7b115a5bfe531fbe64ac/original/98ec23ee-72c3-4d3a-b3e5-55ff43efda67-1796045585757.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛"></div>
+
+<p align="center"><em>埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b19f6601b0363c0a29eae54/original/984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg?w=1200&ssl=1&quality=75" alt="哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤"></div>
+
+<p align="center"><em>哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/04/02/69ce89b7b0b4d4dbd18d7ebc/original/d0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg?w=1200&ssl=1&quality=75" alt="法国将研发射程达2500公里的弹道导弹"></div>
+
+<p align="center"><em>法国将研发射程达2500公里的弹道导弹</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/05/69fa2902de488d07035ef595/original/87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg?w=1200&ssl=1&quality=75" alt="特朗普：美国正“赢得对伊战争”，不会撤出该地区"></div>
+
+<p align="center"><em>特朗普：美国正“赢得对伊战争”，不会撤出该地区</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div>
+
+<p align="center"><em>以军对加沙北部一难民营发动袭击 致2人死亡</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div>
+
+<p align="center"><em>以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div>
+
+<p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div>
+
+<p align="center"><em>日本各机场发生的系统故障导致航班延误和取消</em></p>
+
 > 原文出處：[土阿格三国内政部长将在伊斯坦布尔举行会晤](https://www.trtzhongwen.com/article/a79c4dc31937)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -2009,6 +3591,10 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 以军对加沙北部一难民营发动袭击 致2人死亡
 
 袭击事件另外造成7人受伤，其中2人重伤。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div>
+
+<p align="center"><em>以军对加沙北部一难民营发动袭击 致2人死亡</em></p>
 
 以军袭击加沙北部一处营地，造成包括一名儿童在内的2人死亡。 / َAA
 
@@ -2024,49 +3610,61 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 根据加沙地带卫生部门的最新声明，自2025年10月10日停火生效以来，以色列的袭击已造成1747人死亡、6316人受伤。自2023年10月以来，以色列对加沙地带发动的袭击已累计造成74820人死亡、176457人受伤。
 
+土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/09/6a4f78a7538f29a7c493561f/original/67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG?w=1200&ssl=1&quality=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div>
+
+<p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
+
 俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
 
-特朗普：美国正“赢得对伊战争”，不会撤出该地区
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/30/6b0d7b115a5bfe531fbe64ac/original/98ec23ee-72c3-4d3a-b3e5-55ff43efda67-1796045585757.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛"></div>
+
+<p align="center"><em>埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛</em></p>
+
+埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b19f6601b0363c0a29eae54/original/984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg?w=1200&ssl=1&quality=75" alt="哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤"></div>
+
+<p align="center"><em>哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤</em></p>
 
 哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤
 
-![从加沙到地区战争：内塔尼亚胡的毁灭遗产](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F20%2F6a36497f746ac0031055ed14%2Foriginal%2F3a91d873-94d3-40e1-8b52-259b1e4d6ade-1781942655485.webp&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/04/02/69ce89b7b0b4d4dbd18d7ebc/original/d0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg?w=1200&ssl=1&quality=75" alt="法国将研发射程达2500公里的弹道导弹"></div>
+
+<p align="center"><em>法国将研发射程达2500公里的弹道导弹</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/05/69fa2902de488d07035ef595/original/87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg?w=1200&ssl=1&quality=75" alt="特朗普：美国正“赢得对伊战争”，不会撤出该地区"></div>
+
+<p align="center"><em>特朗普：美国正“赢得对伊战争”，不会撤出该地区</em></p>
+
+特朗普：美国正“赢得对伊战争”，不会撤出该地区
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75" alt="土阿格三国内政部长将在伊斯坦布尔举行会晤"></div>
+
+<p align="center"><em>土阿格三国内政部长将在伊斯坦布尔举行会晤</em></p>
+
+土阿格三国内政部长将在伊斯坦布尔举行会晤
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div>
+
+<p align="center"><em>以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人</em></p>
 
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div>
+
+<p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div>
+
+<p align="center"><em>日本各机场发生的系统故障导致航班延误和取消</em></p>
+
 日本各机场发生的系统故障导致航班延误和取消
-
-![《华盛顿邮报》："中央情报局与美国领先的人工智能公司共享情报"](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F05%2F12%2F6a02fab818b32a8fa5e90935%2Foriginal%2F0dea61c2-e227-41df-8019-37eff4796e1f-1778580152247.jpg&q=75)
-
-《华盛顿邮报》："中央情报局与美国领先的人工智能公司共享情报"
-
-![逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b1443c2e3c66f9d2584de0e%2Foriginal%2F309f1162-3b2f-424d-a9bc-6cb2a256ee2e-1796490178518.jpg&q=75)
-
-逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响
-
-![微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F16%2F6afab2dc1ee202ce1252aea5%2Foriginal%2Fad37eb99-f3d4-49ba-91f1-1a5f0be98441-1794814684093.webp&q=75)
-
-微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流
-
-![俄罗斯：“继续袭击乌克兰能源设施”](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F08%2F6b17e44bd52c4d84bbfadf9c%2Foriginal%2F6145726d-1d47-44a3-8074-b1f0bb37750a-1796727883179.jpg&q=75)
-
-![加拿大多伦多因猴痘病例增加而宣布进入疫情状态](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F14%2F6a569bfe4c0417825291f038%2Foriginal%2Fcd6fc931-f50f-443a-b715-4303353fddc8-1784060926132.jpg&q=75)
-
-加拿大多伦多因猴痘病例增加而宣布进入疫情状态
-
-![卡塔尔：一艘液化天然气运输船遭伊朗袭击](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F07%2F12%2F6a536ff165f166511e8df916%2Foriginal%2Fd630f000-1f08-4cb2-a4b0-593191b7c160-1783853041939.webp&q=75)
-
-![联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F08%2F6b1796ee929359140e1f9b8c%2Foriginal%2F3ea3fe79-a28b-492b-a4d7-1fafa3a9f7ab-1796708078344.JPG&q=75)
-
-联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击
-
-![拿破仑的战剑灵感源自奥斯曼弯刀，将于巴黎拍卖](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F07%2F6b1683c3d316702fbae7429c%2Foriginal%2Fcc16bf2a-6ad7-4865-9fc3-76552f4862b9-1796637635572.jpg&q=75)
-
-拿破仑的战剑灵感源自奥斯曼弯刀，将于巴黎拍卖
-
-![日本发生熊袭人事件：2人受伤](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F06%2F02%2F6a1e890ebd795d6ca6ccfe7a%2Foriginal%2F6f281af0-ad2f-4898-a572-96a7f23f38a6-1780386062433.jpg&q=75)
-
-![马来西亚将遣返约1500名缅甸公民](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F04%2F6ac1ec2854d01395e0a79dfc%2Foriginal%2Fc4ec268e-b282-448e-bf90-405e3c48c6d6-1791093800448.jpg&q=75)
 
 > 原文出處：[以军对加沙北部一难民营发动袭击 致2人死亡](https://www.trtzhongwen.com/article/ea4eba55dfa7)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -2077,6 +3675,10 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 *2026-12-09 12:32*
 
 据巴勒斯坦政府下属机构称，被捕人员中包括巴勒斯坦人民解放阵线高级官员哈利达·贾拉尔以及一些前囚犯。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div>
+
+<p align="center"><em>以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人</em></p>
 
 巴勒斯坦一政府机构表示，以色列军队周三在被占领的约旦河西岸各地进行突袭，拘捕了至少41名巴勒斯坦人，其中包括解放巴勒斯坦人民阵线高级成员哈立达·贾拉尔和曾被关押的人员。
 
@@ -2094,6 +3696,46 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 根据巴勒斯坦方面的数据，在此期间，已有超过1220名巴勒斯坦人死亡、约14230人受伤，拘捕人次超过26000。
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/09/6a4f78a7538f29a7c493561f/original/67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG?w=1200&ssl=1&quality=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div>
+
+<p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/30/6b0d7b115a5bfe531fbe64ac/original/98ec23ee-72c3-4d3a-b3e5-55ff43efda67-1796045585757.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛"></div>
+
+<p align="center"><em>埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b19f6601b0363c0a29eae54/original/984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg?w=1200&ssl=1&quality=75" alt="哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤"></div>
+
+<p align="center"><em>哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/04/02/69ce89b7b0b4d4dbd18d7ebc/original/d0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg?w=1200&ssl=1&quality=75" alt="法国将研发射程达2500公里的弹道导弹"></div>
+
+<p align="center"><em>法国将研发射程达2500公里的弹道导弹</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/05/69fa2902de488d07035ef595/original/87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg?w=1200&ssl=1&quality=75" alt="特朗普：美国正“赢得对伊战争”，不会撤出该地区"></div>
+
+<p align="center"><em>特朗普：美国正“赢得对伊战争”，不会撤出该地区</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75" alt="土阿格三国内政部长将在伊斯坦布尔举行会晤"></div>
+
+<p align="center"><em>土阿格三国内政部长将在伊斯坦布尔举行会晤</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div>
+
+<p align="center"><em>以军对加沙北部一难民营发动袭击 致2人死亡</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div>
+
+<p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div>
+
+<p align="center"><em>日本各机场发生的系统故障导致航班延误和取消</em></p>
+
 > 原文出處：[以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人](https://www.trtzhongwen.com/article/9fa1fff7b631)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -2103,6 +3745,10 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 *2026-12-09 12:21*
 
 韩国军方此前曾表示，朝鲜向东海方向发射了一枚类型不明的导弹。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div>
+
+<p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
 
 （资料图）朝鲜此前宣布进行了远程战略巡航导弹打击演习。 / Reuters
 
@@ -2122,19 +3768,59 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/09/6a4f78a7538f29a7c493561f/original/67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG?w=1200&ssl=1&quality=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div>
+
+<p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
+
 俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/30/6b0d7b115a5bfe531fbe64ac/original/98ec23ee-72c3-4d3a-b3e5-55ff43efda67-1796045585757.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛"></div>
+
+<p align="center"><em>埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛</em></p>
 
 埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b19f6601b0363c0a29eae54/original/984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg?w=1200&ssl=1&quality=75" alt="哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤"></div>
+
+<p align="center"><em>哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤</em></p>
+
 哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/04/02/69ce89b7b0b4d4dbd18d7ebc/original/d0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg?w=1200&ssl=1&quality=75" alt="法国将研发射程达2500公里的弹道导弹"></div>
+
+<p align="center"><em>法国将研发射程达2500公里的弹道导弹</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/05/69fa2902de488d07035ef595/original/87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg?w=1200&ssl=1&quality=75" alt="特朗普：美国正“赢得对伊战争”，不会撤出该地区"></div>
+
+<p align="center"><em>特朗普：美国正“赢得对伊战争”，不会撤出该地区</em></p>
 
 特朗普：美国正“赢得对伊战争”，不会撤出该地区
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75" alt="土阿格三国内政部长将在伊斯坦布尔举行会晤"></div>
+
+<p align="center"><em>土阿格三国内政部长将在伊斯坦布尔举行会晤</em></p>
+
 土阿格三国内政部长将在伊斯坦布尔举行会晤
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div>
+
+<p align="center"><em>以军对加沙北部一难民营发动袭击 致2人死亡</em></p>
 
 以军对加沙北部一难民营发动袭击 致2人死亡
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div>
+
+<p align="center"><em>以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人</em></p>
+
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div>
+
+<p align="center"><em>日本各机场发生的系统故障导致航班延误和取消</em></p>
 
 日本各机场发生的系统故障导致航班延误和取消
 
@@ -2147,6 +3833,10 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 *2026-12-09 12:19*
 
 印度南部有关部门在特伦甘纳邦暴发尼帕病毒疫情、造成两人死亡后，已将约350人实施隔离，并加大病毒检测力度。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
 
 印度南部一个地区暴发尼帕病毒疫情，至少两人死于这种致命感染。为遏制病毒传播，当局已隔离300多人，并开展环境卫生整治，加强检测。
 
@@ -2164,6 +3854,46 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 印度时常报告尼帕病毒疫情。南部喀拉拉邦被认为是全球感染该病毒风险最高的地区之一，但当地媒体称，这次疫情是特伦甘纳邦报告的首起尼帕病毒疫情。
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/09/6a4f78a7538f29a7c493561f/original/67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG?w=1200&ssl=1&quality=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div>
+
+<p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/30/6b0d7b115a5bfe531fbe64ac/original/98ec23ee-72c3-4d3a-b3e5-55ff43efda67-1796045585757.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛"></div>
+
+<p align="center"><em>埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b19f6601b0363c0a29eae54/original/984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg?w=1200&ssl=1&quality=75" alt="哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤"></div>
+
+<p align="center"><em>哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/04/02/69ce89b7b0b4d4dbd18d7ebc/original/d0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg?w=1200&ssl=1&quality=75" alt="法国将研发射程达2500公里的弹道导弹"></div>
+
+<p align="center"><em>法国将研发射程达2500公里的弹道导弹</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/05/69fa2902de488d07035ef595/original/87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg?w=1200&ssl=1&quality=75" alt="特朗普：美国正“赢得对伊战争”，不会撤出该地区"></div>
+
+<p align="center"><em>特朗普：美国正“赢得对伊战争”，不会撤出该地区</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75" alt="土阿格三国内政部长将在伊斯坦布尔举行会晤"></div>
+
+<p align="center"><em>土阿格三国内政部长将在伊斯坦布尔举行会晤</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div>
+
+<p align="center"><em>以军对加沙北部一难民营发动袭击 致2人死亡</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div>
+
+<p align="center"><em>以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div>
+
+<p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div>
+
+<p align="center"><em>日本各机场发生的系统故障导致航班延误和取消</em></p>
+
 > 原文出處：[印度南部全力防范尼帕病毒传播](https://www.trtzhongwen.com/article/095ace743572)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -2173,6 +3903,10 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 *2026-12-09 10:30*
 
 日本各机场发生的系统故障导致航班延误和取消
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div>
+
+<p align="center"><em>日本各机场发生的系统故障导致航班延误和取消</em></p>
 
 （资料图）日本机场系统故障导致航班延误和取消 / Reuters (Wire)
 
@@ -2190,19 +3924,59 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/09/6a4f78a7538f29a7c493561f/original/67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG?w=1200&ssl=1&quality=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div>
+
+<p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
+
 俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/30/6b0d7b115a5bfe531fbe64ac/original/98ec23ee-72c3-4d3a-b3e5-55ff43efda67-1796045585757.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛"></div>
+
+<p align="center"><em>埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛</em></p>
 
 埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b19f6601b0363c0a29eae54/original/984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg?w=1200&ssl=1&quality=75" alt="哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤"></div>
+
+<p align="center"><em>哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤</em></p>
+
 哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/04/02/69ce89b7b0b4d4dbd18d7ebc/original/d0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg?w=1200&ssl=1&quality=75" alt="法国将研发射程达2500公里的弹道导弹"></div>
+
+<p align="center"><em>法国将研发射程达2500公里的弹道导弹</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/05/69fa2902de488d07035ef595/original/87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg?w=1200&ssl=1&quality=75" alt="特朗普：美国正“赢得对伊战争”，不会撤出该地区"></div>
+
+<p align="center"><em>特朗普：美国正“赢得对伊战争”，不会撤出该地区</em></p>
 
 特朗普：美国正“赢得对伊战争”，不会撤出该地区
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75" alt="土阿格三国内政部长将在伊斯坦布尔举行会晤"></div>
+
+<p align="center"><em>土阿格三国内政部长将在伊斯坦布尔举行会晤</em></p>
+
 土阿格三国内政部长将在伊斯坦布尔举行会晤
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div>
+
+<p align="center"><em>以军对加沙北部一难民营发动袭击 致2人死亡</em></p>
 
 以军对加沙北部一难民营发动袭击 致2人死亡
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div>
+
+<p align="center"><em>以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人</em></p>
+
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div>
+
+<p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
 
 > 原文出處：[日本各机场发生的系统故障导致航班延误和取消](https://www.trtzhongwen.com/article/097f72a52a3f)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -2214,7 +3988,9 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 英国首相安迪·伯纳姆与乌克兰总统弗拉基米尔·泽连斯基强调，乌克兰将实现的和平必须以具体、明确的安全保障作为支撑。
 
-![英国和乌克兰呼吁俄罗斯认真参与和平谈判](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b16c0d7c50a863289a5bce0%2Foriginal%2Fd20fb148-d64b-419e-b927-1a1cfd58a8ac-1796653271899.jpg&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16c0d7c50a863289a5bce0/original/d20fb148-d64b-419e-b927-1a1cfd58a8ac-1796653271899.jpg?w=1200&ssl=1&quality=75" alt="英国和乌克兰呼吁俄罗斯认真参与和平谈判"></div>
+
+<p align="center"><em>英国和乌克兰呼吁俄罗斯认真参与和平谈判</em></p>
 
 英国首相安迪·伯纳姆与乌克兰总统弗拉基米尔·泽连斯基在伦敦举行会晤 / Anadolu Agency (Wire)
 
@@ -2236,19 +4012,63 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/09/6a4f78a7538f29a7c493561f/original/67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG?w=1200&ssl=1&quality=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div>
+
+<p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
+
 俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/30/6b0d7b115a5bfe531fbe64ac/original/98ec23ee-72c3-4d3a-b3e5-55ff43efda67-1796045585757.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛"></div>
+
+<p align="center"><em>埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛</em></p>
 
 埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b19f6601b0363c0a29eae54/original/984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg?w=1200&ssl=1&quality=75" alt="哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤"></div>
+
+<p align="center"><em>哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤</em></p>
+
 哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/04/02/69ce89b7b0b4d4dbd18d7ebc/original/d0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg?w=1200&ssl=1&quality=75" alt="法国将研发射程达2500公里的弹道导弹"></div>
+
+<p align="center"><em>法国将研发射程达2500公里的弹道导弹</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/05/69fa2902de488d07035ef595/original/87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg?w=1200&ssl=1&quality=75" alt="特朗普：美国正“赢得对伊战争”，不会撤出该地区"></div>
+
+<p align="center"><em>特朗普：美国正“赢得对伊战争”，不会撤出该地区</em></p>
 
 特朗普：美国正“赢得对伊战争”，不会撤出该地区
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75" alt="土阿格三国内政部长将在伊斯坦布尔举行会晤"></div>
+
+<p align="center"><em>土阿格三国内政部长将在伊斯坦布尔举行会晤</em></p>
+
 土阿格三国内政部长将在伊斯坦布尔举行会晤
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div>
+
+<p align="center"><em>以军对加沙北部一难民营发动袭击 致2人死亡</em></p>
 
 以军对加沙北部一难民营发动袭击 致2人死亡
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div>
+
+<p align="center"><em>以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人</em></p>
+
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div>
+
+<p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div>
+
+<p align="center"><em>日本各机场发生的系统故障导致航班延误和取消</em></p>
 
 日本各机场发生的系统故障导致航班延误和取消
 
@@ -2262,7 +4082,9 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 "变革阵营"与Yashar党领袖艾森科特："我们将组建紧急政府，将内塔尼亚胡赶下台"
 
-![以色列：艾森科特宣布已组建结束内塔尼亚胡时代的联合政府](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F03%2F6ae94f8ba1f364824caf5b2c%2Foriginal%2F118c1c04-d8be-46bd-918c-5a3af34c4f14-1793675147683.JPG&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/11/03/6ae94f8ba1f364824caf5b2c/original/118c1c04-d8be-46bd-918c-5a3af34c4f14-1793675147683.JPG?w=1200&ssl=1&quality=75" alt="以色列：艾森科特宣布已组建结束内塔尼亚胡时代的联合政府"></div>
+
+<p align="center"><em>以色列：艾森科特宣布已组建结束内塔尼亚胡时代的联合政府</em></p>
 
 以色列“变革阵营”及亚沙尔党领导人加迪·艾森科特宣布，他已组建联合政府，将结束现任总理本雅明·内塔尼亚胡的执政。
 
@@ -2284,6 +4106,50 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 以色列媒体报道称，亚沙尔党预计将在组阁后继续就联合托拉犹太教党加入联盟一事进行谈判。
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/09/6a4f78a7538f29a7c493561f/original/67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG?w=1200&ssl=1&quality=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div>
+
+<p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/30/6b0d7b115a5bfe531fbe64ac/original/98ec23ee-72c3-4d3a-b3e5-55ff43efda67-1796045585757.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛"></div>
+
+<p align="center"><em>埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b19f6601b0363c0a29eae54/original/984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg?w=1200&ssl=1&quality=75" alt="哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤"></div>
+
+<p align="center"><em>哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/04/02/69ce89b7b0b4d4dbd18d7ebc/original/d0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg?w=1200&ssl=1&quality=75" alt="法国将研发射程达2500公里的弹道导弹"></div>
+
+<p align="center"><em>法国将研发射程达2500公里的弹道导弹</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/05/69fa2902de488d07035ef595/original/87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg?w=1200&ssl=1&quality=75" alt="特朗普：美国正“赢得对伊战争”，不会撤出该地区"></div>
+
+<p align="center"><em>特朗普：美国正“赢得对伊战争”，不会撤出该地区</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75" alt="土阿格三国内政部长将在伊斯坦布尔举行会晤"></div>
+
+<p align="center"><em>土阿格三国内政部长将在伊斯坦布尔举行会晤</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div>
+
+<p align="center"><em>以军对加沙北部一难民营发动袭击 致2人死亡</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div>
+
+<p align="center"><em>以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div>
+
+<p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div>
+
+<p align="center"><em>日本各机场发生的系统故障导致航班延误和取消</em></p>
+
 > 原文出處：[以色列：艾森科特宣布已组建结束内塔尼亚胡时代的联合政府](https://www.trtzhongwen.com/article/39db67a2db45)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -2294,7 +4160,9 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 美国中情局局长在加利福尼亚州举办的里根国家国防论坛上就该议题发表了看法。
 
-![中情局局长称伊朗的石油出口将于12月底停止](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F05%2F14%2F6a063f34c1036c76a3352934%2Foriginal%2F9bb14eb0-46b9-48a5-9300-5e35e4ae9501-1778794292048.jpg&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/05/14/6a063f34c1036c76a3352934/original/9bb14eb0-46b9-48a5-9300-5e35e4ae9501-1778794292048.jpg?w=1200&ssl=1&quality=75" alt="中情局局长称伊朗的石油出口将于12月底停止"></div>
+
+<p align="center"><em>中情局局长称伊朗的石油出口将于12月底停止</em></p>
 
 美国中央情报局（CIA）局长约翰·拉特克利夫称，由于美国的海上封锁，伊朗石油出口将在12月底完全停止，德黑兰当局将被迫在经济压力下作出让步。
 
@@ -2308,6 +4176,50 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 拉特克利夫说：“我们在这方面的情报能力极强，清楚地知道伊朗在化学、生物、放射性和核领域究竟在做什么。总统也会获悉相关情况，以便在适当的时候作出正确决定。”
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/09/6a4f78a7538f29a7c493561f/original/67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG?w=1200&ssl=1&quality=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div>
+
+<p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/30/6b0d7b115a5bfe531fbe64ac/original/98ec23ee-72c3-4d3a-b3e5-55ff43efda67-1796045585757.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛"></div>
+
+<p align="center"><em>埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b19f6601b0363c0a29eae54/original/984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg?w=1200&ssl=1&quality=75" alt="哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤"></div>
+
+<p align="center"><em>哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/04/02/69ce89b7b0b4d4dbd18d7ebc/original/d0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg?w=1200&ssl=1&quality=75" alt="法国将研发射程达2500公里的弹道导弹"></div>
+
+<p align="center"><em>法国将研发射程达2500公里的弹道导弹</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/05/69fa2902de488d07035ef595/original/87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg?w=1200&ssl=1&quality=75" alt="特朗普：美国正“赢得对伊战争”，不会撤出该地区"></div>
+
+<p align="center"><em>特朗普：美国正“赢得对伊战争”，不会撤出该地区</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75" alt="土阿格三国内政部长将在伊斯坦布尔举行会晤"></div>
+
+<p align="center"><em>土阿格三国内政部长将在伊斯坦布尔举行会晤</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div>
+
+<p align="center"><em>以军对加沙北部一难民营发动袭击 致2人死亡</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div>
+
+<p align="center"><em>以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div>
+
+<p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div>
+
+<p align="center"><em>日本各机场发生的系统故障导致航班延误和取消</em></p>
+
 > 原文出處：[中情局局长称伊朗的石油出口将于12月底停止](https://www.trtzhongwen.com/article/9b13601e7591)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -2318,7 +4230,9 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 叙利亚总统艾哈迈德·沙拉在联合国大会的表决中表示，支持戈兰高地属于叙利亚领土的国家数量已增至138个。戈兰高地目前被以色列占领。
 
-![沙拉：联合国中支持戈兰高地为叙利亚领土的国家数量增至138个](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F03%2F31%2F69cb959fee9d5514906dc876%2Foriginal%2Fddcab1de-ad91-4746-bbf4-54a20f40d58d-1774949791605.jpg&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/03/31/69cb959fee9d5514906dc876/original/ddcab1de-ad91-4746-bbf4-54a20f40d58d-1774949791605.jpg?w=1200&ssl=1&quality=75" alt="沙拉：联合国中支持戈兰高地为叙利亚领土的国家数量增至138个"></div>
+
+<p align="center"><em>沙拉：联合国中支持戈兰高地为叙利亚领土的国家数量增至138个</em></p>
 
 总统沙拉在卡塔尔首都多哈举行的2026年多哈论坛上表示，叙利亚解放前，约有80多个国家在有关戈兰问题正当性的投票中投票支持，如今这一数字已增至138个国家，其中包括英国等大国。
 
@@ -2329,6 +4243,50 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 沙拉强调，过去被当作危机讨论的叙利亚问题，如今在国际上被视为一个机遇。他说：“几天前传出了唐纳德·特朗普总统解除针对叙利亚禁令的消息，这是所能达到的最高成果之一。”
 
 沙拉还谈到了与卡塔尔埃米尔谢赫塔米姆·本·哈马德·阿勒萨尼、沙特阿拉伯王储穆罕默德·本·萨勒曼、阿联酋总统穆罕默德·本·扎耶德、土耳其总统雷杰普·塔伊普·埃尔多安和约旦国王阿卜杜拉建立的关系。他表示，叙利亚也有能力在俄罗斯、美国和法国之间的关系平衡中发挥作用。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/09/6a4f78a7538f29a7c493561f/original/67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG?w=1200&ssl=1&quality=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div>
+
+<p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/30/6b0d7b115a5bfe531fbe64ac/original/98ec23ee-72c3-4d3a-b3e5-55ff43efda67-1796045585757.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛"></div>
+
+<p align="center"><em>埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b19f6601b0363c0a29eae54/original/984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg?w=1200&ssl=1&quality=75" alt="哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤"></div>
+
+<p align="center"><em>哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/04/02/69ce89b7b0b4d4dbd18d7ebc/original/d0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg?w=1200&ssl=1&quality=75" alt="法国将研发射程达2500公里的弹道导弹"></div>
+
+<p align="center"><em>法国将研发射程达2500公里的弹道导弹</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/05/69fa2902de488d07035ef595/original/87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg?w=1200&ssl=1&quality=75" alt="特朗普：美国正“赢得对伊战争”，不会撤出该地区"></div>
+
+<p align="center"><em>特朗普：美国正“赢得对伊战争”，不会撤出该地区</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75" alt="土阿格三国内政部长将在伊斯坦布尔举行会晤"></div>
+
+<p align="center"><em>土阿格三国内政部长将在伊斯坦布尔举行会晤</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div>
+
+<p align="center"><em>以军对加沙北部一难民营发动袭击 致2人死亡</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div>
+
+<p align="center"><em>以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div>
+
+<p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div>
+
+<p align="center"><em>日本各机场发生的系统故障导致航班延误和取消</em></p>
 
 > 原文出處：[沙拉：联合国中支持戈兰高地为叙利亚领土的国家数量增至138个](https://www.trtzhongwen.com/article/5bf0b02d9650)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -2342,7 +4300,9 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 乌克兰总统弗拉基米尔·泽连斯基表示，乌方袭击了俄罗斯在下诺夫哥罗德州的军事目标，但乌方与该州所属萨罗夫市核设施发生的火灾无关。
 
-![泽连斯基表示乌克兰与俄罗斯核设施火灾无关](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F07%2F15%2F6a572e43f326b018019f8553%2Foriginal%2F04b05860-9cd1-409f-a890-26cd197e1741-1784098371572.JPG&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/15/6a572e43f326b018019f8553/original/04b05860-9cd1-409f-a890-26cd197e1741-1784098371572.JPG?w=1200&ssl=1&quality=75" alt="泽连斯基表示乌克兰与俄罗斯核设施火灾无关"></div>
+
+<p align="center"><em>泽连斯基表示乌克兰与俄罗斯核设施火灾无关</em></p>
 
 乌克兰总统弗拉基米尔·泽连斯基 / reuters
 
@@ -2364,19 +4324,63 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/09/6a4f78a7538f29a7c493561f/original/67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG?w=1200&ssl=1&quality=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div>
+
+<p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
+
 俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/30/6b0d7b115a5bfe531fbe64ac/original/98ec23ee-72c3-4d3a-b3e5-55ff43efda67-1796045585757.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛"></div>
+
+<p align="center"><em>埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛</em></p>
 
 埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b19f6601b0363c0a29eae54/original/984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg?w=1200&ssl=1&quality=75" alt="哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤"></div>
+
+<p align="center"><em>哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤</em></p>
+
 哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/04/02/69ce89b7b0b4d4dbd18d7ebc/original/d0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg?w=1200&ssl=1&quality=75" alt="法国将研发射程达2500公里的弹道导弹"></div>
+
+<p align="center"><em>法国将研发射程达2500公里的弹道导弹</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/05/69fa2902de488d07035ef595/original/87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg?w=1200&ssl=1&quality=75" alt="特朗普：美国正“赢得对伊战争”，不会撤出该地区"></div>
+
+<p align="center"><em>特朗普：美国正“赢得对伊战争”，不会撤出该地区</em></p>
 
 特朗普：美国正“赢得对伊战争”，不会撤出该地区
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75" alt="土阿格三国内政部长将在伊斯坦布尔举行会晤"></div>
+
+<p align="center"><em>土阿格三国内政部长将在伊斯坦布尔举行会晤</em></p>
+
 土阿格三国内政部长将在伊斯坦布尔举行会晤
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div>
+
+<p align="center"><em>以军对加沙北部一难民营发动袭击 致2人死亡</em></p>
 
 以军对加沙北部一难民营发动袭击 致2人死亡
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div>
+
+<p align="center"><em>以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人</em></p>
+
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div>
+
+<p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div>
+
+<p align="center"><em>日本各机场发生的系统故障导致航班延误和取消</em></p>
 
 日本各机场发生的系统故障导致航班延误和取消
 
@@ -2390,7 +4394,9 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 由“杀人犯”内塔尼亚胡支持的、旨在推进美以防务合作的计划已被从美国2027财年国防预算法案中删除。特朗普政府原本希望将这一旨在整合美以防务产业并加强情报共享的计划纳入国防法案。众所周知，内塔尼亚胡曾对此法案坚持不懈地施压。
 
-![美国国会给以色列一记重击](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F04%2F6aeb75ebd5d418d86d0c2b27%2Foriginal%2Ff738a64d-747c-434f-bfac-3e941eac37fd-1793816043577.jpg&q=75)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/04/6aeb75ebd5d418d86d0c2b27/original/f738a64d-747c-434f-bfac-3e941eac37fd-1793816043577.jpg?w=1200&ssl=1&quality=75" alt="美国国会给以色列一记重击"></div>
+
+<p align="center"><em>美国国会给以色列一记重击</em></p>
 
 由“杀人犯”以色列的种族灭绝总理本雅明·内塔尼亚胡支持的、旨在推进美以防务合作的计划，已被从美国2027财年国防预算法案中剔除。
 
@@ -2411,5 +4417,49 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 该法案在批准特朗普为军舰项目申请的10亿美元预算的同时，也对向中国出口先进人工智能芯片施加了新的限制。
 
 虽然文本中未包含任何关于伊朗战争的限制条款，但五角大楼必须在2027年4月1日之前向公众披露该战争的成本。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/09/6a4f78a7538f29a7c493561f/original/67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG?w=1200&ssl=1&quality=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div>
+
+<p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/30/6b0d7b115a5bfe531fbe64ac/original/98ec23ee-72c3-4d3a-b3e5-55ff43efda67-1796045585757.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛"></div>
+
+<p align="center"><em>埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b19f6601b0363c0a29eae54/original/984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg?w=1200&ssl=1&quality=75" alt="哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤"></div>
+
+<p align="center"><em>哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/04/02/69ce89b7b0b4d4dbd18d7ebc/original/d0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg?w=1200&ssl=1&quality=75" alt="法国将研发射程达2500公里的弹道导弹"></div>
+
+<p align="center"><em>法国将研发射程达2500公里的弹道导弹</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/05/69fa2902de488d07035ef595/original/87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg?w=1200&ssl=1&quality=75" alt="特朗普：美国正“赢得对伊战争”，不会撤出该地区"></div>
+
+<p align="center"><em>特朗普：美国正“赢得对伊战争”，不会撤出该地区</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75" alt="土阿格三国内政部长将在伊斯坦布尔举行会晤"></div>
+
+<p align="center"><em>土阿格三国内政部长将在伊斯坦布尔举行会晤</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div>
+
+<p align="center"><em>以军对加沙北部一难民营发动袭击 致2人死亡</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div>
+
+<p align="center"><em>以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div>
+
+<p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75" alt="印度南部全力防范尼帕病毒传播"></div>
+
+<p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/14/6a7edf848d43cef76fafdf98/original/1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg?w=1200&ssl=1&quality=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div>
+
+<p align="center"><em>日本各机场发生的系统故障导致航班延误和取消</em></p>
 
 > 原文出處：[美国国会给以色列一记重击](https://www.trtzhongwen.com/article/1afe2c93ce9b)｜授權：版權屬土耳其廣播電視公司（TRT）所有

@@ -1,8 +1,74 @@
-### 选战落幕回归服务 沈桂贤：续落实人民委托 - TVS
+### 法迪拉：凝聚联砂合作力量 加快落实MA63权益
 
-*2026-12-12 15:57*
+*2026-12-13 04:34*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-12-at-23.53.54.jpeg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-13T075253.178.png&q=75)
+
+（古晋13日讯）副首相拿督阿玛法迪拉尤索夫指出，砂政府与联邦政府保持紧密合作，是推动《1963年大马建国契约》所赋予砂权益得以归还及落实的关键。
+
+他表示，凡是原本属于砂、理应享有却至今尚未落实的权益，都应归还砂。不过，争取权益并非最终目标，如何有效落实相关权益，同样是双方必须深入探讨的重要课题。
+
+法迪拉昨晚在古晋婆罗洲会展中心，与砂盟领袖观看砂选举官方成绩后，接受媒体访问时，如是指出。
+
+他续称，即使相关权益成功归还，砂政府与联邦政府仍须保持密切沟通与协调，进一步完善执行机制，尤其是部分课题涉及国际法律层面，需要双方共同研究并寻求可行的解决方案。
+
+“目前部分权益诉求已陆续获得落实，双方将继续通过协商与合作，推动其余尚未解决的权益课题取得实质性进展。”
+
+另一方面，法迪拉表示，取回砂应有权益，也是砂人民的共同期盼。
+
+他指出，砂人民意识到，砂在部分领域发展相对落后，一些原有权益也逐渐被削弱，因此希望通过落实《1963年大马建国契约》，缩小发展差距，保障砂长远利益。
+
+> 原文出處：[法迪拉：凝聚联砂合作力量 加快落实MA63权益](https://www.tvsarawak.my/2026/12/13/%e6%b3%95%e8%bf%aa%e6%8b%89%ef%bc%9a%e5%87%9d%e8%81%9a%e8%81%94%e7%a0%82%e5%90%88%e4%bd%9c%e5%8a%9b%e9%87%8f-%e5%8a%a0%e5%bf%ab%e8%90%bd%e5%ae%9ema63%e6%9d%83%e7%9b%8a/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+### 卡林：砂盟扩大议席优势 城市选区支持攀升
+
+*2026-12-13 04:26*
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-13T075544.105.png&q=75)
+
+（古晋13日讯）砂盟在第13届砂选举中赢得77个议席，较2021年砂选举增加一席。砂土保党宣传主任拿督斯里阿都卡林指出，砂盟不仅扩大整体议席优势，在部分城市选区的得票表现也显著提升，反映城市选民，尤其是华裔选民，对砂盟支持进一步增强。
+
+阿都卡林表示，砂盟在本届选举中的表现优于上届选举，从五年前赢得76席增至如今的77席，显示砂盟依然获得广大人民信任与支持，也反映选民对砂总理领导及砂盟施政方向的肯定。
+
+“本届选举另一值得关注的现象，是砂盟在多个华裔选民占多数的城市选区取得亮眼成绩，包括峇旺阿山、柏拉旺及武吉阿瑟。”
+
+他以柏拉旺选区为例指出，砂盟在2021年砂选举中仅以约100张多数票险胜，而本届选举的多数票则大幅攀升至6805张，选情出现明显变化。
+
+阿都卡林认为，这一选举成绩反映城市选区的政治支持格局有所转变，尤其是华裔选民对砂盟支持度明显提升。
+
+> 原文出處：[卡林：砂盟扩大议席优势 城市选区支持攀升](https://www.tvsarawak.my/2026/12/13/%e5%8d%a1%e6%9e%97%ef%bc%9a%e7%a0%82%e7%9b%9f%e6%89%a9%e5%a4%a7%e8%ae%ae%e5%b8%ad%e4%bc%98%e5%8a%bf-%e5%9f%8e%e5%b8%82%e9%80%89%e5%8c%ba%e6%94%af%e6%8c%81%e6%94%80%e5%8d%87/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+### 沈桂贤：尊重人民最终裁决 选战落幕实干为先
+
+*2026-12-13 04:16*
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-13-at-12.06.45-PM.jpeg&q=75)
+
+（古晋13日讯）砂人联党主席拿督阿玛沈桂贤指出，在本届砂选举竞选期间，部分人士涉嫌利用社交媒体散播虚假信息，试图影响选民判断及左右选情。
+
+不过，他相信，砂人民具备足够政治智慧与民主素养，能明辨是非，理性分析各方信息，并自主作出政治抉择。
+
+针对砂盟峇都林当区候选人施志豪及哥打圣淘沙选区的选举成绩，沈桂贤强调，无论选战胜负，砂人联党始终尊重民主制度，坦然接受选民的最终裁决。
+
+也是砂盟石角区候任议员的沈桂贤昨晚在古晋婆罗洲会展中心，与砂盟领袖观看砂选举官方成绩后，接受媒体访问时，如是指出。
+
+他也肯定哥打圣淘沙选民在本届选举中所作出的选择，并形容这是正确的政治抉择。
+
+沈桂贤强调，随着选举尘埃落定，政治角力与竞选交锋也应告一段落。如今，各方应重返工作岗位，切实履行人民赋予的政治委托，将重心重新转向民生、经济建设及砂长远发展。
+
+> 原文出處：[沈桂贤：尊重人民最终裁决 选战落幕实干为先](https://www.tvsarawak.my/2026/12/13/%e6%b2%88%e6%a1%82%e8%b4%a4%ef%bc%9a%e5%b0%8a%e9%87%8d%e4%ba%ba%e6%b0%91%e6%9c%80%e7%bb%88%e8%a3%81%e5%86%b3-%e9%80%89%e6%88%98%e8%90%bd%e5%b9%95%e5%ae%9e%e5%b9%b2%e4%b8%ba%e5%85%88/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+### 选战落幕回归服务 沈桂贤：续落实人民委托
+
+*2026-12-12 15:57｜更新：2026-12-13 04:20*
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-12-at-23.53.54.jpeg&q=75)
 
 （古晋12日讯）砂人联党主席拿督阿玛沈桂贤表示，随着为期14天竞选活动落下帷幕，人民已作出选择，无论胜选或落败，各方都应重新投入工作，履行各自责任。
 
@@ -20,15 +86,15 @@
 
 沈桂贤重申，选举已结束，各方应尊重人民选择，将重心重新放在履行承诺、服务人民及推动砂发展。
 
-> 原文出處：[选战落幕回归服务 沈桂贤：续落实人民委托 - TVS](https://www.tvsarawak.my/2026/12/12/%e9%80%89%e6%88%98%e8%90%bd%e5%b9%95%e5%9b%9e%e5%bd%92%e6%9c%8d%e5%8a%a1-%e6%b2%88%e6%a1%82%e8%b4%a4%ef%bc%9a%e7%bb%ad%e8%90%bd%e5%ae%9e%e4%ba%ba%e6%b0%91%e5%a7%94%e6%89%98/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[选战落幕回归服务 沈桂贤：续落实人民委托](https://www.tvsarawak.my/2026/12/12/%e9%80%89%e6%88%98%e8%90%bd%e5%b9%95%e5%9b%9e%e5%bd%92%e6%9c%8d%e5%8a%a1-%e6%b2%88%e6%a1%82%e8%b4%a4%ef%bc%9a%e7%bb%ad%e8%90%bd%e5%ae%9e%e4%ba%ba%e6%b0%91%e5%a7%94%e6%89%98/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
-### 罗克强获1万3316票 强势守住峇都吉当 - TVS
+### 罗克强获1万3316票 强势守住峇都吉当
 
 *2026-12-12 15:46*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-12-at-23.38.50.jpeg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-12-at-23.38.50.jpeg&q=75)
 
 （古晋12日讯）砂政党联盟（GPS）峇都吉当区议席候选人拿督罗克强成功守土，以7159张多数票击败行动党候选人苏天仁，第三度蝉联该议席。
 
@@ -42,15 +108,15 @@
 
 “我会善用砂盟的平台为人民服务，把峇都吉当建设得更好。我们也会继续积极推动相关发展议程，并尽最大努力落实。”
 
-> 原文出處：[罗克强获1万3316票 强势守住峇都吉当 - TVS](https://www.tvsarawak.my/2026/12/12/%e7%bd%97%e5%85%8b%e5%bc%ba%e8%8e%b71%e4%b8%873316%e7%a5%a8-%e5%bc%ba%e5%8a%bf%e5%ae%88%e4%bd%8f%e5%b3%87%e9%83%bd%e5%90%89%e5%bd%93/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[罗克强获1万3316票 强势守住峇都吉当](https://www.tvsarawak.my/2026/12/12/%e7%bd%97%e5%85%8b%e5%bc%ba%e8%8e%b71%e4%b8%873316%e7%a5%a8-%e5%bc%ba%e5%8a%bf%e5%ae%88%e4%bd%8f%e5%b3%87%e9%83%bd%e5%90%89%e5%bd%93/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
-### 砂盟夺77席再获委托 阿邦佐矢言兑现承诺 - TVS
+### 砂盟夺77席再获委托 阿邦佐矢言兑现承诺
 
-*2026-12-12 15:19*
+*2026-12-12 15:19｜更新：2026-12-13 04:21*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-12-at-23.15.42.jpeg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-12-at-23.15.42.jpeg&q=75)
 
 （古晋12日讯）砂盟在第13届砂选举中赢得77个议席，较2021年砂选举增加一席。砂盟主席拿督巴丁宜丹斯里阿邦佐哈里表示，这场胜利不仅彰显人民对砂盟的信任与支持，更意味着砂盟肩负着重大责任，必须切实履行人民所赋予的委托。
 
@@ -70,67 +136,15 @@
 
 阿邦佐哈里重申，选举胜利并非终点，而是履行人民委托的重要起点。砂盟将继续肩负执政责任，兑现竞选承诺，稳步推进砂各项发展议程，致力建设一个更加先进、繁荣的砂拉越。
 
-> 原文出處：[砂盟夺77席再获委托 阿邦佐矢言兑现承诺 - TVS](https://www.tvsarawak.my/2026/12/12/%e7%a0%82%e7%9b%9f%e5%a4%ba77%e5%b8%ad%e5%86%8d%e8%8e%b7%e5%a7%94%e6%89%98-%e9%98%bf%e9%82%a6%e4%bd%90%e7%9f%a2%e8%a8%80%e5%85%91%e7%8e%b0%e6%89%bf%e8%af%ba/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[砂盟夺77席再获委托 阿邦佐矢言兑现承诺](https://www.tvsarawak.my/2026/12/12/%e7%a0%82%e7%9b%9f%e5%a4%ba77%e5%b8%ad%e5%86%8d%e8%8e%b7%e5%a7%94%e6%89%98-%e9%98%bf%e9%82%a6%e4%bd%90%e7%9f%a2%e8%a8%80%e5%85%91%e7%8e%b0%e6%89%bf%e8%af%ba/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
-### 行动党杨薇讳守住朋岭议席 - TVS
-
-*2026-12-12 15:12*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F935832133_122304972698036806_3238158744869476295_n.jpg&q=75)
-
-（古晋12日讯）砂盟朋岭候选人拿督黄鸿圣在第13届砂选举中获得8852张选票，惟最终不敌行动党原任议员杨薇讳，未能成功攻下朋岭议席。
-
-杨薇讳以1万零3张选票胜出，成功以1151张多数票第五度守住朋岭议席。
-
-此次朋岭议席共有3名候选人角逐，除了黄鸿圣和杨薇讳，另一名候选人为砂肯雅兰全民党的张詠能，他获得462张选票。
-
-选举成绩由选举官莫哈末道菲于今晚9时38分，在设于古晋南市市政局冷气讲堂的朋岭议席计票中心上，作出以上宣布。
-
-杨薇讳亲自到场聆听成绩宣布，至于另外两名候选人则未出现在计票中心。
-
-根据官方数据，朋岭议席的3万8029名注册选民中，共有1万9317名选民进行投票，投票率为51.16%，另有115张废票。
-
-据了解，朋岭议席此次共有77个票箱，包括军警提前投票、邮寄选票，以及今日来自73个普通投票中心的选票。
-
-> 原文出處：[行动党杨薇讳守住朋岭议席 - TVS](https://www.tvsarawak.my/2026/12/12/%e8%a1%8c%e5%8a%a8%e5%85%9a%e6%9d%a8%e8%96%87%e8%ae%b3%e5%ae%88%e4%bd%8f%e6%9c%8b%e5%b2%ad%e8%ae%ae%e5%b8%ad/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-### 陈冠勋：未来5年为马拉端争取更多发展工程 - TVS
-
-*2026-12-12 15:05*
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-8-3.png&q=75)
-
-（民丹莪12日讯）成功连任马拉端区议员的拿督陈冠勋承诺，未来5年将继续为马拉端争取更多发展工程，让当地人民共享发展成果。
-
-他称，此次选举充满挑战，对于成功连任感到高兴，而多数票较上届选举大幅增加，也让他感到有些意外。
-
-“这次的胜利不是我个人的胜利，而是全体马拉端人民的胜利。我要向所有选民说声谢谢。”
-
-陈冠勋今晚在民丹莪民众会堂获宣布胜选后，接受媒体访问时如是表示。
-
-他希望，拉让三角洲发展机构（RADDA）旗下尚未启动的工程，能够在未来数个月内陆续启动，同时也期待未来5年能有新一轮的发展工程惠及马拉端。
-
-“我将一如既往地努力工作，确保马拉端每一名人民都受到照顾，不让任何人掉队。”
-
-与此同时，陈冠勋也感谢砂总理拿督巴丁宜丹斯里阿邦佐哈里及党领袖给予信任，让他有机会再次披甲上阵。
-
-他也感谢砂人联党马拉端支部全体党员在过去两周竞选期间的辛勤付出，以及选举委员会、警方和相关部门为确保选举顺利进行所作出的努力，同时向媒体工作者表达谢意。
-
-陈冠勋在第13届砂选举中获得9952张选票，以5073张多数票击败获得4879张选票的行动党候选人黄秀励，成功捍卫马拉端区议席。
-
-> 原文出處：[陈冠勋：未来5年为马拉端争取更多发展工程 - TVS](https://www.tvsarawak.my/2026/12/12/%e9%99%88%e5%86%a0%e5%8b%8b%ef%bc%9a%e6%9c%aa%e6%9d%a55%e5%b9%b4%e4%b8%ba%e9%a9%ac%e6%8b%89%e7%ab%af%e4%ba%89%e5%8f%96%e6%9b%b4%e5%a4%9a%e5%8f%91%e5%b1%95%e5%b7%a5%e7%a8%8b/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-### Jarak bukan penghalang dua beradik pulang mengundi - TVS
+### Jarak bukan penghalang dua beradik pulang mengundi
 
 *2026-12-12 08:14｜更新：2026-12-12 08:16*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-6-4.png&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-6-4.png&q=75)
 
 SRI AMAN, 12 Dis: Wajah seiras sehingga sering disangka kembar, dua beradik, Dayang Nur Ainina Abg Mohamad, 35, dan adiknya, Dayang Nur Fatima Abg Mohamad, 31, mencuri perhatian apabila hadir bersama menunaikan tanggungjawab sebagai pengundi pada Pilihan Raya Umum (PRU) Dewan Undangan Negeri (DUN) Sarawak ke-13.
 
@@ -152,17 +166,17 @@ Menurutnya, antara perkara utama yang dipertimbangkan sebelum membuat pilihan ia
 
 Selesai mengundi, kedua-duanya akan kembali ke tempat kerja masing-masing, dengan Dayang Nur Ainina menuju ke Kuching manakala adiknya kembali ke Kuala Lumpur.-TVS
 
-> 原文出處：[Jarak bukan penghalang dua beradik pulang mengundi - TVS](https://www.tvsarawak.my/2026/12/12/jarak-bukan-penghalang-dua-beradik-pulang-mengundi/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[Jarak bukan penghalang dua beradik pulang mengundi](https://www.tvsarawak.my/2026/12/12/jarak-bukan-penghalang-dua-beradik-pulang-mengundi/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
-### 法迪拉：冀砂选投票率突破60% - TVS
+### 法迪拉：冀砂选投票率突破60%
 
 *2026-12-12 09:02*
 
 （哥打三马拉汉12日讯）副首相拿督阿玛法迪拉尤索夫希望，今天举行的第13届砂拉越选举投票率能达到至少60%或以上，以确保选民全面参与砂拉越的民主进程。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F937038612_1697158695391751_6642113841761986586_n-e1797050984701.jpeg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F937038612_1697158695391751_6642113841761986586_n-e1797050984701.jpeg&q=75)
 
 （哥打三马拉汉12日讯）副首相拿督阿玛法迪拉尤索夫希望，今天举行的第13届砂选举投票率能达到至少60%或以上，以确保选民能参与砂民主进程。
 
@@ -186,15 +200,15 @@ Selesai mengundi, kedua-duanya akan kembali ke tempat kerja masing-masing, denga
 
 此外，他也提到，为期14天的砂选举竞选活动整体上遵循法律程序，也展现良好的政治文化，让执政党与反对党领袖之间仍能保持交流和互动。
 
-> 原文出處：[法迪拉：冀砂选投票率突破60% - TVS](https://www.tvsarawak.my/2026/12/12/%e6%b3%95%e8%bf%aa%e6%8b%89%ef%bc%9a%e5%86%80%e7%a0%82%e9%80%89%e6%8a%95%e7%a5%a8%e7%8e%87%e7%aa%81%e7%a0%b460/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[法迪拉：冀砂选投票率突破60%](https://www.tvsarawak.my/2026/12/12/%e6%b3%95%e8%bf%aa%e6%8b%89%ef%bc%9a%e5%86%80%e7%a0%82%e9%80%89%e6%8a%95%e7%a5%a8%e7%8e%87%e7%aa%81%e7%a0%b460/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
-### 峇卡拉兰国小选票箱 乘直升机运抵计票中心 - TVS
+### 峇卡拉兰国小选票箱 乘直升机运抵计票中心
 
 *2026-12-12 08:58*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2Fheli.sarawak.jpg-e1797062848634.jpeg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2Fheli.sarawak.jpg-e1797062848634.jpeg&q=75)
 
 （老越12日讯）峇卡拉兰国民小学的选票箱，今天下午率先乘坐直升机，运抵老越室内体育馆的峇卡拉兰议席计票中心。
 
@@ -208,15 +222,15 @@ Selesai mengundi, kedua-duanya akan kembali ke tempat kerja masing-masing, denga
 
 峇卡拉兰议席本届共有1万4743名注册选民。截至下午3时53分，已有6306名选民完成投票，投票率为35.03%。
 
-> 原文出處：[峇卡拉兰国小选票箱 乘直升机运抵计票中心 - TVS](https://www.tvsarawak.my/2026/12/12/%e5%b3%87%e5%8d%a1%e6%8b%89%e5%85%b0%e5%9b%bd%e5%b0%8f%e9%80%89%e7%a5%a8%e7%ae%b1-%e4%b9%98%e7%9b%b4%e5%8d%87%e6%9c%ba%e8%bf%90%e6%8a%b5%e8%ae%a1%e7%a5%a8%e4%b8%ad%e5%bf%83/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[峇卡拉兰国小选票箱 乘直升机运抵计票中心](https://www.tvsarawak.my/2026/12/12/%e5%b3%87%e5%8d%a1%e6%8b%89%e5%85%b0%e5%9b%bd%e5%b0%8f%e9%80%89%e7%a5%a8%e7%ae%b1-%e4%b9%98%e7%9b%b4%e5%8d%87%e6%9c%ba%e8%bf%90%e6%8a%b5%e8%ae%a1%e7%a5%a8%e4%b8%ad%e5%bf%83/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
-### Keputusan Belaga ditangguh esok susulan satu peti undi belum tiba - TVS
+### Keputusan Belaga ditangguh esok susulan satu peti undi belum tiba
 
 *2026-12-12 13:31｜更新：2026-12-12 13:32*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FUnknown-42.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FUnknown-42.jpg&q=75)
 
 BELAGA, 12 Dis: Keputusan rasmi bagi kerusi Dewan Undangan Negeri (DUN) Belaga pada Pilihan Raya Umum (PRU) DUN Sarawak Ke-13 ditangguhkan esok, Ahad (13 Disember), berikutan sebuah daripada keseluruhan 49 peti undi masih belum tiba di Pusat Penjumlahan Rasmi Undi (PPRU).
 
@@ -234,4 +248,4 @@ Penangguhan tersebut dibuat selaras dengan Peraturan 25A(3), Peraturan-Peraturan
 
 Kerusi berkenaan menyaksikan pertandingan dua penjuru antara calon Gabungan Parti Sarawak (GPS), Datuk Liwan Lagang dan calon Parti Bansa Dayak Sarawak (PBDS), Richard Saging. -TVS
 
-> 原文出處：[Keputusan Belaga ditangguh esok susulan satu peti undi belum tiba - TVS](https://www.tvsarawak.my/2026/12/12/keputusan-belaga-ditangguh-esok-susulan-satu-peti-undi-belum-tiba/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[Keputusan Belaga ditangguh esok susulan satu peti undi belum tiba](https://www.tvsarawak.my/2026/12/12/keputusan-belaga-ditangguh-esok-susulan-satu-peti-undi-belum-tiba/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾

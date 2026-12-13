@@ -1,3 +1,87 @@
+### 悉尼音乐节据报两人疑吸毒过量身亡 另三人命危
+
+*2026-12-13 12:39*
+
+摘要：澳洲悉尼两名年轻男子参加电子音乐节后，疑似因吸食过量毒品身亡，另有三人情况危急。
+
+死者分别为22岁和27岁男子，三名情况危急者年龄介于18岁至22岁。警方正展开调查，尚未确认死因及入院原因。
+
+警方也在音乐节场外起获多种毒品，并以涉嫌持有或供应毒品的罪名提控14人。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fimage-92230bc9.jpg%3Fitok%3D5FoplXXR&q=75)
+
+悉尼两名年轻男子出席音乐节时，疑似因为吸食过量毒品而丧命。（图：澳洲广播公司)
+
+据报道，澳大利亚悉尼两名年轻男子出席音乐节时，疑似因为吸食过量毒品而丧命，另外有三人情况危急。
+
+新南威尔士州卫生部门发声明说，这五人昨天（12日）都参加了在悉尼奥林匹克公园举行的Epik电子音乐节。
+
+其中一名22岁男子在音乐节期间突然身体不适，送院后不治。另一名27岁男子则在会场附近倒下，送院不久后同样不治身亡。
+
+另外三名送院者分别是18岁和20岁的女子，以及一名22岁男子。三人的情况危急。
+
+不过，澳洲广播公司（ABC）报道，事件可能同吸食过量毒品有关，警方正着手展开调查。
+
+报道也说，新南威尔士州卫生部门发言人表示，当局在Epik音乐节收集并分析了120份毒品样本，其中以摇头丸主要成分MDMA最常见。
+
+警方昨晚（12日）也在音乐节场外展开搜查行动，起获多种毒品，包括MDMA、大麻、可卡因等，并以持有毒品的罪名起诉11人，另有三人因涉嫌供应毒品而被控。
+
+> 原文出處：[悉尼音乐节据报两人疑吸毒过量身亡 另三人命危](https://www.8world.com/world/two-dead-three-fighting-for-life-after-sydney-music-festival-3368436)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+### 美国回教堂发生枪击事件 21岁志愿保安舍身救人身亡
+
+*2026-12-13 12:05*
+
+摘要：美国威斯康星州密尔沃基一座回教堂11日发生枪击案，造成1死1伤；死者是21岁志愿保安奥尔斯顿。
+
+回教堂领袖赞扬奥尔斯顿保护准备祈祷的民众，指他的牺牲挽救多人性命，并促请将袭击定性为恐怖主义。
+
+当局确认枪手为19岁的菲特勒；文件显示他疑因种族仇恨蓄谋袭击，案件仍在调查中。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F32bc7d11-b047-4e47-b506-ced253d33b93.png%3Fitok%3D7vjgs5Ea&q=75)
+
+枪击案后，人们在密尔沃基伊斯兰宣教中心外的抗议活动中相互安慰。(图：美联社）
+
+美国威斯康星州一座回教堂发生枪击案，一名21岁志愿保安为数十名准备祈祷的民众，不幸中枪身亡。回教堂领袖赞扬他的英勇行为，指他的牺牲挽救了多人的性命。
+
+美联社报道，这起枪击案于星期五（11日）发生在威斯康星州密尔沃基（Milwaukee）的一座回教堂，造成一死一伤。
+
+死者是志愿保安戴维·奥尔斯顿（David Alston），回教名字为达伍德（Dawud）。
+
+回教宣教中心前执行主任威尔·佩里（Will Perry）昨天（12日）召开记者会，呼吁执法部门和民选官员将这起针对回教徒群体的袭击定性为恐怖主义行为，并加强对回教徒的保护。
+
+奥尔斯顿中枪后，佩里曾为他施行心肺复苏术。
+
+佩里（Will Perry）在记者会上哽咽地说，奥尔斯顿为了保护众人付出了一切，包括自己的生命。
+
+在枪击案中受伤的40岁男子安东尼奥·麦基（Antonio McGee）忆述，事发时听见枪声和尖叫声，一度担心自己性命不保。
+
+尽管医生嘱咐他休息，麦基仍在事发隔天带伤返回回教堂参加祈祷活动。
+
+从奥尔斯顿12岁时就认识他的麦基说，“英雄”一词也不足以形容对方。
+
+佩里也呼吁民众不要因恐惧而放弃祈祷和社区活动。枪击案发生隔天，回教堂仍如期举行食物派发活动。回教堂每年派发超过454公吨食物，并将继续为社区提供服务。
+
+袭击发生后，当地民众也举行示威活动，谴责种族主义。示威期间发生冲突，造成至少一人受伤。
+
+当局已确认枪手为19岁的凯登·菲特勒（Kaiden Fitterer）。
+
+美联社取得的一份文件显示，枪手疑因种族仇恨而蓄谋发动袭击。案件仍在调查中。
+
+> 原文出處：[美国回教堂发生枪击事件 21岁志愿保安舍身救人身亡](https://www.8world.com/world/milwaukee-mosque-leaders-praise-sacrifice-of-man-killed-by-gunman-saying-3368416)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ### 单亲爸爸患病失业独力养两子 善心人士捐逾1万8000元助渡难关
 
 *2026-12-13 11:35*
@@ -12,7 +96,7 @@
 
 ---
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_113648.png%3Fitok%3DEwt0UmyC&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_113648.png%3Fitok%3DEwt0UmyC&q=75)
 
 众筹平台The Give Collective为父子一家三口另设独立众筹渠道，让善心人士直接提供经济援助。（图：The Give Collection）
 
@@ -38,7 +122,7 @@ The Give Collective昨天在Facebook发文说，视频发布后有不少网民�
 
 ---
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Ffirefighter_extinguishing_forest_fire_indonesia_20260905_kalimantan_ap_regina_safri.png%3Fitok%3DCUey_0Rx&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Ffirefighter_extinguishing_forest_fire_indonesia_20260905_kalimantan_ap_regina_safri.png%3Fitok%3DCUey_0Rx&q=75)
 
 资料画面：印尼消防员今年9月在加里曼丹尝试扑灭林火。（图：美联社/Regina Safri）
 
@@ -48,15 +132,325 @@ The Give Collective昨天在Facebook发文说，视频发布后有不少网民�
 
 环境局强调，将根据《跨境烟霾污染法令》，追究所有造成或加剧新加坡跨境烟霾问题企业的责任。 《8视界新闻网》早前报道 ，根据《跨境烟霾污染法令》(THPA)，无合理理由而不遵守通知要求，以及妨碍总监履行职责，均属违法行为。可被罚款最高5000元、监禁最长一个月，或两者兼施。 不过，收到通知并不代表企业已被认定须为烟霾负责。 当局可通过所收集的资料，厘清在新加坡注册的企业与旗下印尼业务之间的关系，以及企业采取了哪些措施，预防和处理特许经营地内的火患。 若企业被认定造成或加剧跨境烟霾污染，每天可被罚款最高10万元，罚款总额以200万元为上限。
 
-![两家棕榈油公司先后披露 接获环境局进一步调查通知](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F26%2F20261026_indo_haze_firefighter.jpg%3Fitok%3Do62YZmWO&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F26%2F20261026_indo_haze_firefighter.jpg%3Fitok%3Do62YZmWO&q=75" alt="两家棕榈油公司先后披露 接获环境局进一步调查通知"></div>
 
-![【一文看懂】因跨境烟霾接环境局通知 十家企业什么来历？](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F26%2F20261026_chinatown_haze.jpg%3Fitok%3DE8eX4g4X&q=75)
+<p align="center"><em>两家棕榈油公司先后披露 接获环境局进一步调查通知</em></p>
 
-![政府将追查造成烟霾的企业 成立专家小组跨境调查](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Flaw.jpg%3Fitok%3DMZBaXucc&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F26%2F20261026_chinatown_haze.jpg%3Fitok%3DE8eX4g4X&q=75" alt="【一文看懂】因跨境烟霾接环境局通知 十家企业什么来历？"></div>
 
-![国会提呈跨境烟霾污染法令修正案 涉事企业未定罪也可受商业限制](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F04%2F120493.jpg%3Fitok%3D0MNfj99w&q=75)
+<p align="center"><em>【一文看懂】因跨境烟霾接环境局通知 十家企业什么来历？</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Flaw.jpg%3Fitok%3DMZBaXucc&q=75" alt="政府将追查造成烟霾的企业 成立专家小组跨境调查"></div>
+
+<p align="center"><em>政府将追查造成烟霾的企业 成立专家小组跨境调查</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F04%2F120493.jpg%3Fitok%3D0MNfj99w&q=75" alt="国会提呈跨境烟霾污染法令修正案 涉事企业未定罪也可受商业限制"></div>
+
+<p align="center"><em>国会提呈跨境烟霾污染法令修正案 涉事企业未定罪也可受商业限制</em></p>
 
 > 原文出處：[涉跨境烟霾污染 环境局再向十家本地企业发通知索资料](https://www.8world.com/singapore/nea-issues-fresh-notices-to-10-companies-haze-investigation-3368376)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+### 【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？
+
+*2026-12-13 10:51*
+
+摘要：马来西亚东海岸铁路第一阶段12日通车，预计2028年1月全线贯通，连接关丹港与巴生港形成货运“陆桥”。
+
+东铁可缩短部分货物运输时间，但成本、港口衔接、装卸程序及单轨客货共用，仍是吸引国际货源的关键挑战。
+
+业界普遍认为，东铁可提供替代路线但难撼动新加坡中转枢纽地位；新加坡港口仍面对区域港口竞争，并推进大士港提升能力。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_105538.png%3Fitok%3DGCdW1KQP&q=75)
+
+马来西亚彭亨州关丹的东海岸铁路（ECRL）主要车站鸟瞰图。（图：亚洲新闻台CNA）
+
+马来西亚东海岸铁路（East Coast Rail Link，简称ECRL）第一阶段昨天（12日）正式通车。这条横跨马来半岛的铁路预计于2028年1月全线投入运作，届时将连接东海岸的关丹港与西海岸的巴生港，形成一条衔接南中国海与马六甲海峡的货运“陆桥”。
+
+虽然部分货物未来或可绕过马来半岛南端运输，但航运及物流业人士认为，东铁能否吸引国际货源，仍取决于运输成本、效率及港口衔接能力。
+
+马国东铁将如何改变区域货运格局？新加坡作为全球重要集装箱中转枢纽的地位会否受到冲击？《8视界新闻网》带你一文看懂。
+
+亚洲新闻台CNA报道，东铁是马国与中国合作建设的大型基础设施项目，全长665公里，项目总成本估计约为750亿令吉（约234亿新元）。
+
+率先通车的第一阶段全长523公里，连接吉兰丹州哥打峇鲁与雪兰莪州鹅唛。
+
+东铁开通后，两地之间的交通时间将从原本约八小时的车程，缩短至约四小时。
+
+从鹅唛延伸至巴生港的剩余路段预计于2028年1月投入运作，届时东铁将实现全线贯通。
+
+除了载客，货运也是东铁的重要业务。马国当局早前预计，铁路营运收入的七成将来自货运，其余三成则来自客运。
+
+东铁全线通车后，将在马来半岛东西两岸的关丹港和巴生港之间形成一条“陆桥”（Land Bridge），为货运业者提供传统海运以外的另一种运输选择。
+
+以从马六甲海峡运往南中国海方向的货物为例，部分原本须绕行马来半岛南端、途经新加坡附近水域的货物，未来可在巴生港卸货，通过东铁运往关丹港，再装船运往中国等目的地。反方向运输的货物也可采用类似模式。
+
+这种海铁联运模式有望缩短部分货物的运输时间，但未必能降低运输成本。
+
+马国战略与国际研究所分析员卡雷姆（Qarrem Kassim）于2024年撰文指出，以从巴生港运往中国深圳的货物为例，采用东铁运输路线，预计可缩短约18%的运输时间，最多节省30小时，但运输成本预计比全程采用海运高出约12%。
+
+因此，这条运输路线可能对制药原料、农产品和食品等对运输时间要求较高的货物更具吸引力。
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_105741.png%3Fitok%3D2RSM2YK1&q=75)
+
+2022年6月23日，马来西亚彭亨州文冬的东海岸铁路（ECRL）云顶隧道。（图：法新社）
+
+除了运输成本，铁路与港口之间的衔接效率也是货运业者关注的问题。
+
+马国货运代理协会联合总会（FMFF）总会长谢汉廷去年接受CNA访问时指出，他指出，当时东铁货运服务的具体细节尚未明朗，包括运费、列车班次、运输时间、装卸费用，以及铁路与货物起运地和目的地之间的运输衔接安排，因此难以判断物流业者是否会选择使用东铁。
+
+但他强调，由于东铁的铁轨并未直接延伸至码头泊位，货物在铁路与船舶之间转运时，须经过集装箱堆场等环节，涉及额外的装卸程序。
+
+这意味着，即使铁路运输能够节省时间，额外的装卸及转运程序也可能削弱其时间优势，并推高整体运输成本。
+
+此外，东铁采用单轨设计，客运和货运列车须共用轨道，如何安排班次及确保运输效率，也是铁路营运面对的挑战。
+
+为改善货运衔接效率，东铁项目业主马国铁道衔接公司（Malaysia Rail Link）早前已与关丹港及巴生港北港签署谅解备忘录，探讨如何实现船舶与货运列车之间的直接装卸，减少重复装卸货物的程序。
+
+新加坡是全球最大的集装箱中转枢纽。若以集装箱总吞吐量计算，我国港口去年位居全球第二，仅次于中国上海。
+
+亚洲新闻台CNA今年2月的专题报道指出，我国港口去年处理4466万个标准箱（TEU），同比增长8.6%，创下历史新高。
+
+相比之下，马国巴生港和丹绒帕拉帕斯港去年分别处理1514万个和1403万个标准箱。
+
+除了庞大的货运规模，新加坡港口的竞争优势还包括优越的地理位置、完善的国际航运网络、高效可靠的港口营运，以及船舶燃料供应、融资和保险等综合海事服务。
+
+海事与物流咨询公司PortsWorld董事经理杜莱拉杰（Durairaj Govindasamy）早前接受CNA访问时指出，外界认为通过新加坡港口运输货物的成本较高，其实是一种误解。
+
+他解释，新加坡港口凭借庞大的货运量所带来的规模效益，能够提供比马国港口更低的中转价格，甚至还有进一步下调价格的空间。
+
+换言之，运输距离较短，并不意味着东铁一定能够提供更具竞争力的价格。
+
+供应链战略咨询公司LBB International总裁蒂曼（Marco Tieman）早前受访时说，东铁有助物流业者分散运输风险，减少对途经新加坡及马六甲海峡航运路线的依赖。
+
+当马六甲海峡出现拥堵或航运受阻时，东铁也可为货运业者提供另一种运输选择。
+
+不过，杜莱拉杰认为，凭借新加坡港口高效的货物装卸能力及综合海事服务优势，他预计东铁不会导致新加坡港口流失业务。
+
+他也指出，东铁面对的一大挑战是能否吸引足够的货源。
+
+马国东海岸经济区发展理事会首席营运官桑帕西瓦姆（Ragu Sampasivam）则淡化东铁分流新加坡中转货物的可能性，强调东铁的主要目标是让铁路沿线企业能够使用巴生港和关丹港。
+
+他指出，企业选择哪条运输路线，取决于货物种类及目的地，而新加坡与全球各地港口的连通性仍具有优势。
+
+从业界人士的分析来看，东铁有望改善马国东西海岸之间的物流衔接，并为国际货运提供替代路线，但要动摇新加坡作为国际中转枢纽的地位，并非易事。
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F02%2F000_9ap4jg.jpg%3Fitok%3DmH5p-_B2&q=75)
+
+丹戎巴葛集装箱码头。（图：法新社/ROSLAN RAHMAN）
+
+尽管东铁未必会对新加坡港口构成直接威胁，但我国港口仍面对日益激烈的区域竞争。
+
+马国巴生港及丹绒帕拉帕斯港都是新加坡在集装箱中转业务方面的竞争对手。
+
+以丹绒帕拉帕斯港为例，航运巨头马士基（Maersk）和赫伯罗特（Hapag-Lloyd）去年展开双子星合作联盟（Gemini Cooperation）后，该港从中受益，去年集装箱吞吐量同比增长14%。
+
+由于新加坡高度依赖集装箱中转业务，国际航运公司调整航线及港口布局，也可能影响我国港口的货运量。
+
+为进一步提升港口竞争力，我国也正分阶段发展大士港。大士港全面竣工后，每年可处理6500万个标准箱。
+
+随着连接关丹港与巴生港的东铁完整货运通道预计于2028年投入运作，区域货运业者将有更多运输选择。
+
+届时，东铁的实际运费、运输效率及吸引货源的能力，将成为衡量这条铁路能否改变区域货运格局，以及会否对新加坡港口构成竞争压力的重要指标。
+
+> 原文出處：[【一文看懂】马国东铁首阶段通车 是否会冲击新加坡港口？](https://www.8world.com/southeast-asia/could-malaysia-erl-threaten-singapores-status-as-a-global-shipping-hub-3368396)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+### 比利时执政联盟预算谈判破裂 首相德韦弗请辞获准
+
+*2026-12-13 10:53*
+
+摘要：比利时执政联盟财政预算谈判破裂，首相德韦弗请辞并获国王接纳，政局陷入不明朗。
+
+由五个政党组成的联合政府原计划在2029年前削减100亿欧元开支，以控制财政赤字，但因内部意见分歧，始终无法达成协议。
+
+国王已指示政府继续处理日常政务，目前尚不清楚比利时会否提前举行选举。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-12t112010z_95139585_rc2henav4llh_rtrmadp_3_belgium-government-de-wever.jpg%3Fitok%3DAFMa9cny&q=75)
+
+比利时执政联盟就削减开支的财政预算谈判失败，比利时首相德韦弗（Bart De Wever）请辞，并获得国王接纳，令当地政局陷入不明朗。
+
+国王指示政府继续处理日常政务，目前不清楚比利时会否提前举行选举。
+
+德韦弗领导的联合政府由五个政党组成。执政联盟过去数个月来，一直就紧缩预算案展开艰难谈判，希望在2029年前削减100亿欧元的开支，以控制不断扩大的财政赤字。
+
+不过，联合政府的内部意见分歧，各方始终无法达成协议。
+
+德韦弗在上个月初也曾因为联合政府未能就新预算达成协议，而提出辞职，但被国王拒绝。
+
+> 原文出處：[比利时执政联盟预算谈判破裂 首相德韦弗请辞获准](https://www.8world.com/world/belgiums-prime-minister-resigns-after-failed-budget-negotiations-3368391)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+### 柔佛州务大臣试乘新柔地铁 建议改善指示牌和遮雨棚
+
+*2026-12-13 10:34*
+
+摘要：新柔地铁进入最后准备阶段，柔佛州务大臣翁哈菲兹试乘往返新山武吉查卡站和新加坡兀兰北站。
+
+代表团建议改善方向指示牌，并在新山中央车站周边行人通道增建遮雨棚，提升跨境乘客体验。
+
+报道指出，两国相关机构协调合作，是确保新柔地铁系统顺利运作的关键。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F5d22fe00-f624-4e2b-abf8-61620b66e805.png%3Fitok%3DjZM4dsL0&q=75)
+
+柔佛州务大臣翁哈菲兹亲自试乘新柔地铁。（图：星洲日报）
+
+新柔地铁系统进入最后准备阶段，柔佛州务大臣翁哈菲兹亲自试乘后，提出改善方向指示牌及增建遮雨棚等建议，以提升乘客的跨境通行体验。
+
+《星洲日报》报道，翁哈菲兹日前率领代表团搭乘新柔地铁，往返从新山武吉查卡站和新加坡兀兰北站，了解系统运作及通关流程。
+
+随行者包括马来西亚驻新加坡最高专员阿妮占，以及柔州公共工程、交通、基础设施及通讯委员会主席莫哈末法兹里等。
+
+代表团在试乘过程中发现，部分细节仍有改善空间，包括增设更清晰的方向指示牌，以及在新山中央车站（JB Sentral）周边行人通道加建遮雨棚，让乘客免受日晒雨淋。
+
+报道指出，两国相关机构保持协调与合作，是确保新柔地铁系统顺利运作的关键。
+
+柔佛州务大臣试乘新柔地铁 建议改善指示牌和遮雨棚
+
+陆兆福：将确保新柔地铁及东铁顺利启用 解决列车服务中断问题
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2Floke.jpg%3Fitok%3DIZvuZfJ-&q=75" alt="陆兆福：将确保新柔地铁及东铁顺利启用 解决列车服务中断问题"></div>
+
+<p align="center"><em>陆兆福：将确保新柔地铁及东铁顺利启用 解决列车服务中断问题</em></p>
+
+新柔地铁通车在即 柔州拟推广平价美食中心
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2Fjb.jpg%3Fitok%3DZe5Xe7GU&q=75" alt="新柔地铁通车在即 柔州拟推广平价美食中心"></div>
+
+<p align="center"><em>新柔地铁通车在即 柔州拟推广平价美食中心</em></p>
+
+新柔地铁通车在即 跨境巴士业者不怕失客源反看好商机
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fbernama.jpg%3Fitok%3DOusbfcFy&q=75" alt="新柔地铁通车在即 跨境巴士业者不怕失客源反看好商机"></div>
+
+<p align="center"><em>新柔地铁通车在即 跨境巴士业者不怕失客源反看好商机</em></p>
+
+> 原文出處：[柔佛州务大臣试乘新柔地铁 建议改善指示牌和遮雨棚](https://www.8world.com/southeast-asia/johor-singapore-rapid-transit-system-rts-link-in-final-preparation-stage-3368381)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+### 马国单亲妈妈在狮城求职被骗 家人遭恐吓住家被泼漆
+
+*2026-12-13 09:59*
+
+摘要：在新加坡工作的马国单亲妈妈求职遇骗局，汇款及申请网贷后损失2000新元。
+
+她在马国的8名家人疑遭盗用个人资料，3个月来接恐吓信息，住家两度被泼红漆。
+
+家属称本月8日有人疑企图投掷汽油弹纵火；马新警方已接获报案，闭路电视画面交警方调查。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Ffe32d73c-4241-4509-b1fc-30247f8412a6.png%3Fitok%3DNej1hvlC&q=75)
+
+沈女士称已报警，李文彬（右）呼吁警察严正看待此案。（图：星洲日报）
+
+一名在本地工作的马来西亚单亲妈妈，求职时误坠骗局，不仅损失2000新元，身在马国的家人也受到牵连。全家八口的个人资料疑遭盗用，还收到灵堂遗照及恐吓信息，住家两度遭人泼红漆，甚至险些被投掷汽油弹纵火。
+
+根据《星洲日报》报道，受害女子66岁的母亲沈女士昨天（12日）举行记者会表示，在狮城工作的长女因任职的公司倒闭急于求职，早前通过Facebook寻找工作，接触到一家自称是猎头公司的机构。
+
+对方声称求职者必须预先支付手续费，女儿信以为真，分多次汇款，每次支付数百新元，以为是申请工作的费用。
+
+沈女士说，女儿还向朋友借钱，之后也上网申请3000新元的贷款，并提交个人资料及相关文件，非但一分钱也没借到，还损失2000新元。
+
+沈女士说，家人目前不清楚网上贷款与有关招聘公司是否存在关联。
+
+她表示，家人从今年9月起陆续接到恐吓信息，至今已四度向当地警方报案。
+
+沈女士及其丈夫、其他子女、外孙及前女婿从9月起陆续接到陌生来电，以及通过社交媒体和通讯应用程序发送的恐吓信息。
+
+她说，嫌犯疑掌握家人的个人资料，包括头像照片、身份证号码、马来文全名及手机号码，甚至将家人的照片制成灵堂遗照，再发送给他们进行恐吓。
+
+家人察觉事有蹊跷，没有理会对方，不料对方变本加厉，不仅上门泼红漆、张贴催债大字报，还发信息扬言纵火烧屋。
+
+女儿得知身在马国的家人遭到恐吓追债后，也已向新加坡警方报案。
+
+沈女士恳请警方严正看待案件，并加强住家附近的巡逻，保障家人的安全。
+
+为了保障家人安全，他们已在住家安装闭路电视，并购买灭火器，以防万一。
+
+沈女士说透露，最近一次事件发生在本月8日凌晨，当时一男一女在他们位于巴生的住家外徘徊，疑企图投掷汽油弹纵火。
+
+所幸邻居及时发现并出声喝止，两人随后逃离现场，留下疑似犯案工具。
+
+民主行动党雪州社青团团长李文彬指出，近期类似案件有增加的趋势，他的服务中心仅在本周就接获超过10起相关求助个案，其中较严重的涉及汽油弹恐吓。
+
+他呼吁警方严正看待这类案件，不应仅将事件视为一般追债或借贷纠纷，而应深入调查幕后人士及犯案动机，避免事态进一步恶化，甚至酿成人员伤亡。
+
+他也怀疑，诈骗集团可能通过马来西亚国民登记局的相关渠道取得受害者家属的照片及个人资料，不过这一说法仍有待当局调查证实。
+
+> 原文出處：[马国单亲妈妈在狮城求职被骗 家人遭恐吓住家被泼漆](https://www.8world.com/southeast-asia/malaysian-single-mother-scammed-while-job-hunting-familys-personal-data-3368371)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+### 华裔厨师遇袭身亡 家属获逾1200万美元捐款
+
+*2026-12-13 09:36*
+
+摘要：为在美国纽约地铁站遭围殴身亡的中国籍厨师梁杰财家属发起的网上筹款活动，已收到近16万笔捐款，筹得1230万美元。
+
+捐款人包括杨紫琼、谷爱凌和孙宇晨等知名人士。这也是众筹平台GoFundMe历来筹款额最高的十个项目之一。
+
+美国多座城市昨天也举行示威集会，要求为梁杰财讨回公道，并呼吁终止针对亚裔的歧视。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-12t222647z_172923502_rc2l6pay4vhd_rtrmadp_3_usa-crime-new-york.jpg%3Fitok%3DGc_DfZUc&q=75)
+
+民众在纽约曼哈顿参加悼念活动，缅怀在地铁站遇袭身亡的42岁华裔厨师梁杰财。（图：路透社）
+
+为在美国纽约地铁站遭围殴身亡的中国籍厨师梁杰财家属发起的网上筹款活动，已筹得超过1200万美元。
+
+《法新社》报道，截至星期六晚上，梁杰财的表弟吴继明在众筹平台GoFundMe发起的募款活动，已收到近16万笔捐款，筹款总额达到1230万美元。
+
+捐款人包括奥斯卡影后杨紫琼、滑雪名将谷爱凌、加密货币企业家孙宇晨等。
+
+GoFundMe告诉《华盛顿邮报》，这项筹款活动是平台历来筹款额最高的十个项目之一。
+
+另一方面，美国多座城市昨天（12日）举行了示威集会，要求为梁杰财讨回公道，并呼吁终止针对亚裔的歧视。
+
+Chinese chef subway murder
+
+华裔厨师遇袭身亡 家属获逾1200万美元捐款
+
+华裔厨师纽约遇害 美国中餐馆店主买防弹衣护员工
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F1212china.jpeg%3Fitok%3DqIWdiSrt&q=75" alt="华裔厨师纽约遇害 美国中餐馆店主买防弹衣护员工"></div>
+
+<p align="center"><em>华裔厨师纽约遇害 美国中餐馆店主买防弹衣护员工</em></p>
+
+纽约13岁少年涉打死华裔厨师 首次表达歉意
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Ff17b8c68-e852-412d-8b7e-d367824f54f0.png%3Fitok%3D9Eu8MpRQ&q=75" alt="纽约13岁少年涉打死华裔厨师 首次表达歉意"></div>
+
+<p align="center"><em>纽约13岁少年涉打死华裔厨师 首次表达歉意</em></p>
+
+梁杰财儿子及两名亲属抵纽约 葬礼预定18日举行
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fimage_20261212093022_276_2.jpg%3Fitok%3DqHXCjez2&q=75" alt="梁杰财儿子及两名亲属抵纽约 葬礼预定18日举行"></div>
+
+<p align="center"><em>梁杰财儿子及两名亲属抵纽约 葬礼预定18日举行</em></p>
+
+> 原文出處：[华裔厨师遇袭身亡 家属获逾1200万美元捐款](https://www.8world.com/world/fundraiser-for-family-of-chinese-chef-killed-on-nyc-subway-tops-us12-3368366)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -64,7 +458,7 @@ The Give Collective昨天在Facebook发文说，视频发布后有不少网民�
 
 *2026-12-13 09:20*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F31%2Fistock-1435078862.jpg%3Fitok%3DLizIXSdA&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F31%2Fistock-1435078862.jpg%3Fitok%3DLizIXSdA&q=75)
 
 The Police will be charging a 39-year-old woman on 14 December 2026 for her involvement in deceiving an insurance company through the submission of forged medical invoices and receipts.
 
@@ -75,6 +469,46 @@ The woman will be charged in court on 14 December 2026 with 15 counts of forgery
 一名女子涉嫌伪造医疗账单和收据，在七年内15次向保险公司提出近2万元的索赔。涉案女子将在明天（14日）被控上法庭。警方今天（13日）早上发表文告说，当局今年6月8日接获报案，指39岁的涉案女子在2019年3月1日到今年2月25日期间，利用五家医疗服务机构的虚假单据，向一家保险公司提出15次保险索赔，涉及总金额达1万9226.57元。调查显示，女子涉嫌伪造医疗账单和收据作为索赔的证明文件，并成功骗取6567.55元的保险赔偿。她将面对15项以欺骗为目的的伪造文件罪名。一旦罪成，可被判监禁最长十年和罚款。警方提醒公众，保险欺诈是严重罪行，有损保险制度的诚信。保险公司和有关当局密切合作，以侦测和调查虚假索赔案例。警方说，任何人如果提出虚假保险索赔、提交虚假或伪造的证明文件，或协助进行这类欺诈活动，都将受到法律制裁。
 
 > 原文出處：[涉嫌伪造医疗账单骗取保险赔偿 39岁女子明天被控](https://www.8world.com/singapore/forgery-for-purpose-of-cheating-an-insurance-company-3368361)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+### 加拿大印度完成自贸协定谈判 逾95%贸易将下调或取消关税
+
+*2026-12-13 09:00*
+
+加拿大和印度完成全面自由贸易协定谈判，将削减或取消超过95%贸易项目的关税。加拿大总理卡尼接待到访的印度总理莫迪时，宣布这个消息。这也是加拿大推动贸易多元化、减少对美国的经济依赖的最新举措。卡尼形容，这是加拿大落实贸易伙伴多元化战略的最重要协定之一。莫迪则表示，协定标志着两国经济关系迈入历史性里程碑。双方也签署11项协议，涵盖技能合作、食品安全、国防合作及民航等领域。加拿大和印度去年的双边商品和服务贸易总额达303亿加元，约相等于210亿美元。双方承诺，争取在2030年之前，将双边贸易额增加一倍以上，达到700亿加元。农产品、关键矿产及能源是双方重点合作的领域。
+
+摘要：加拿大和印度完成全面自由贸易协定谈判，将削减或取消超过95%贸易项目的关税。这是加拿大推动贸易多元化、减少对美国经济依赖的最新举措。
+
+双方也签署11项协议，涵盖技能合作、食品安全、国防及民航等领域，并将重点加强农产品、关键矿产及能源合作。
+
+两国承诺在2030年前，将双边贸易额增加一倍以上，从去年的303亿加元增至700亿加元。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fap26347030795150.jpg%3Fitok%3DnoRR3yXh&q=75)
+
+加拿大总理卡尼和印度总理莫迪。（图：美联社/加新社）
+
+加拿大和印度完成全面自由贸易协定谈判，将削减或取消超过95%贸易项目的关税。
+
+加拿大总理卡尼接待到访的印度总理莫迪时，宣布这个消息。这也是加拿大推动贸易多元化、减少对美国的经济依赖的最新举措。
+
+卡尼形容，这是加拿大落实贸易伙伴多元化战略的最重要协定之一。
+
+莫迪则表示，协定标志着两国经济关系迈入历史性里程碑。
+
+双方也签署11项协议，涵盖技能合作、食品安全、国防合作及民航等领域。
+
+加拿大和印度去年的双边商品和服务贸易总额达303亿加元，约相等于210亿美元。
+
+双方承诺，争取在2030年之前，将双边贸易额增加一倍以上，达到700亿加元。
+
+农产品、关键矿产及能源是双方重点合作的领域。
+
+> 原文出處：[加拿大印度完成自贸协定谈判 逾95%贸易将下调或取消关税](https://www.8world.com/world/canada-india-agree-to-slash-or-eliminate-most-tariffs-carney-3368346)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -92,7 +526,7 @@ The woman will be charged in court on 14 December 2026 with 15 counts of forgery
 
 ---
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F24%2Fwhatsapp_image_2026-07-24_at_7.52.32_pm_1.jpeg%3Fitok%3Ddqe8sJry&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F24%2Fwhatsapp_image_2026-07-24_at_7.52.32_pm_1.jpeg%3Fitok%3Ddqe8sJry&q=75)
 
 全岛未来一个星期（12月14日至20日）多达34个小贩中心和巴刹将陆续关闭进行例常清洗工作。其中，勿洛南路第16座和后港1道第105座小贩中心的关闭时间将持续五天。国家环境局在网站上公布的消息说，当局会定期在小贩中心展开清洗大扫除，以及维修和翻新工程，确保环境卫生。受影响的小贩中心和巴刹包括芽笼士乃巴刹（Geylang Serai Market）、锦茂巴刹与熟食中心(Ghim Moh）、麦士威熟食中心（Maxwell Food Centre）、忠忠熟食中心（Chomp Chomp Food Centre）以及淡滨尼圆巴刹（Tampines Round Market and Food Centre）等。
 
@@ -118,21 +552,27 @@ The woman will be charged in court on 14 December 2026 with 15 counts of forgery
 
 ---
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fdesign_untitled_15.png%3Fitok%3DTHqvnCXA&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fdesign_untitled_15.png%3Fitok%3DTHqvnCXA&q=75)
 
 兀兰关卡附近今天（13日）上午有车辆抛锚，造成一条车道一度受阻，影响出境交通。（图：陆路交通管理局/Checkpoint.sg）
 
 兀兰关卡附近今天（13日）早上有车辆抛锚，一条车道一度受阻，影响出境交通。 移民与关卡局今天上午7点24分在Facebook发布消息，指武吉知马快速公路10B出口之后，在通往兀兰关卡方向的位置有汽车抛锚，占据三条车道的其中一条。 出境交通因此可能受到影响。 手机应用程序Checkpoint.sg的数据显示，截至上午7点36分，从兀兰关卡通往新山大约需要60到90分钟，从大士关卡往新山则需时约50到75分钟。 到了上午7点55分，移民与关卡局在Facebook发布更新，指抛锚车子已被移除，所有通往兀兰关卡的车道都能如常通行。 当局吁请想要从兀兰关卡出境的旅客通过当局的Facebook页面实时掌握关卡路况消息。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_083457.png%3Fitok%3DAHLNpJDM&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_083457.png%3Fitok%3DAHLNpJDM&q=75)
 
 同天上午8点38分的交通摄影画面显示，从兀兰立交桥（Woodlands Flyover）通往兀兰关卡的路段通畅。（截图：陆交局OneMotoring网站）
 
-![巴士兀兰通关区抛锚致交通堵塞 通关时间一度超过2小时](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F926872620_10164210471793597_3382845433076549051_n.jpg%3Fitok%3DmE_fssMF&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F926872620_10164210471793597_3382845433076549051_n.jpg%3Fitok%3DmE_fssMF&q=75" alt="巴士兀兰通关区抛锚致交通堵塞 通关时间一度超过2小时"></div>
 
-![车藏3000多包咀嚼烟草 21岁马国男涉走私被捕](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2Fdesign-untitled-10.png%3Fitok%3DKSUpIPYh&q=75)
+<p align="center"><em>巴士兀兰通关区抛锚致交通堵塞 通关时间一度超过2小时</em></p>
 
-![轿车疑为插队车道中急停 摩托车追尾翻覆酿连环撞](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2Fbke-accident.jpg%3Fitok%3DCJV3zzea&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2Fdesign-untitled-10.png%3Fitok%3DKSUpIPYh&q=75" alt="车藏3000多包咀嚼烟草 21岁马国男涉走私被捕"></div>
+
+<p align="center"><em>车藏3000多包咀嚼烟草 21岁马国男涉走私被捕</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2Fbke-accident.jpg%3Fitok%3DCJV3zzea&q=75" alt="轿车疑为插队车道中急停 摩托车追尾翻覆酿连环撞"></div>
+
+<p align="center"><em>轿车疑为插队车道中急停 摩托车追尾翻覆酿连环撞</em></p>
 
 > 原文出處：[兀兰关卡附近早上一度有车抛锚 出境交通或延误](https://www.8world.com/singapore/traffic-departing-sg-via-woodlands-checkpoint-met-delay-says-ica-3368321)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -156,7 +596,7 @@ The woman will be charged in court on 14 December 2026 with 15 counts of forgery
 
 ---
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fwhatsapp_image_2026-12-12_at_11.12.24_pm.jpeg%3Fitok%3D5U3nfV0_&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fwhatsapp_image_2026-12-12_at_11.12.24_pm.jpeg%3Fitok%3D5U3nfV0_&q=75)
 
 失踪老妇Ng Choy Lin。（图：新加坡警察部队）
 
@@ -188,7 +628,7 @@ Grab发言人答复《8视界新闻网》询问时表示，餐饮合作伙伴理
 
 ---
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fwhatsapp_image_2026-12-12_at_10.08.50_pm.jpeg%3Fitok%3D8CoqISIE&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fwhatsapp_image_2026-12-12_at_10.08.50_pm.jpeg%3Fitok%3D8CoqISIE&q=75)
 
 同一名顾客六次通过送餐平台GrabFood从一家烘焙业者处订外卖，但是六次都说收到的餐食有错漏，然后向平台投诉获得退款。（图：Instagram/@chickenpiekitchen）
 
@@ -276,7 +716,7 @@ Grab发言人答复《8视界新闻网》询问时表示，餐饮合作伙伴努
 
 ---
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Funtitled_design_2.jpg%3Fitok%3DVfuvmYv7&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Funtitled_design_2.jpg%3Fitok%3DVfuvmYv7&q=75)
 
 一辆新捷运巴士被拍到以相当快的速度右转，引起网民热议。（图：Facebook/SGRV ADMIN)
 
@@ -322,7 +762,7 @@ Facebook专页SGRV ADMIN今天（12日）上传的视频显示，一辆新捷运
 
 ---
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Funtitled_design.jpg%3Fitok%3Dz0VvrQdy&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Funtitled_design.jpg%3Fitok%3Dz0VvrQdy&q=75)
 
 永续发展与环境部长傅海燕回顾伊蚊绝育计划过去十年取得的成绩和发展历程。(图：Facebook/傅海燕）
 
@@ -360,7 +800,9 @@ Facebook专页SGRV ADMIN今天（12日）上传的视频显示，一辆新捷运
 
 傅海燕也指出，展望未来，持续推动科研创新、加强合作及获得社区支持，仍是我国进一步加强骨痛热症防控工作的关键。
 
-![伊蚊绝育计划十周年 覆盖逾84万户占全国过半](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F14%2Fscreenshot_2026-07-14_130944.png%3Fitok%3DonjHyhPh&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F14%2Fscreenshot_2026-07-14_130944.png%3Fitok%3DonjHyhPh&q=75" alt="伊蚊绝育计划十周年 覆盖逾84万户占全国过半"></div>
+
+<p align="center"><em>伊蚊绝育计划十周年 覆盖逾84万户占全国过半</em></p>
 
 > 原文出處：[蚊子也要冲KPI？ 伊蚊绝育计划推行十年惠及逾84万户家庭](https://www.8world.com/singapore/grace-fu-on-project-wolbachia-3368011)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -380,7 +822,7 @@ Facebook专页SGRV ADMIN今天（12日）上传的视频显示，一辆新捷运
 
 ---
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fwhatsapp_image_2026-12-12_at_8.59.29_pm_1.jpeg%3Fitok%3DNNwbBPcr&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fwhatsapp_image_2026-12-12_at_8.59.29_pm_1.jpeg%3Fitok%3DNNwbBPcr&q=75)
 
 马林百列居民明年1月起，将能在新部署的自助浏览与借阅亭借书。（图：Facebook/Public Libraries Singapore）
 
@@ -434,121 +876,321 @@ browse-n-borrow kiosk
 
 
 ---
-### 比利时执政联盟预算谈判破裂 首相德韦弗请辞获准
+### 砂盟大胜夺77席 阿邦佐哈里承诺继续兑现竞选宣言
 
-*2026-12-13 10:53*
+*2026-12-13 06:42*
 
-摘要：比利时执政联盟财政预算谈判破裂，首相德韦弗请辞并获国王接纳，政局陷入不明朗。
+摘要：马国砂拉越政党联盟在州选举中取得压倒性胜利，拿下82个州议席中的77席，比上届多一席，以超过三分之二的多数优势继续执政。
 
-由五个政党组成的联合政府原计划在2029年前削减100亿欧元开支，以控制财政赤字，但因内部意见分歧，始终无法达成协议。
+砂盟主席阿邦佐哈里承诺兑现竞选宣言，包括争取1963年建国契约权益、推动经济发展、改善城乡基础设施及落实教育政策。
 
-国王已指示政府继续处理日常政务，目前尚不清楚比利时会否提前举行选举。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-12t112010z_95139585_rc2henav4llh_rtrmadp_3_belgium-government-de-wever.jpg%3Fitok%3DAFMa9cny&q=75)
-
-比利时执政联盟就削减开支的财政预算谈判失败，比利时首相德韦弗（Bart De Wever）请辞，并获得国王接纳，令当地政局陷入不明朗。
-
-国王指示政府继续处理日常政务，目前不清楚比利时会否提前举行选举。
-
-德韦弗领导的联合政府由五个政党组成。执政联盟过去数个月来，一直就紧缩预算案展开艰难谈判，希望在2029年前削减100亿欧元的开支，以控制不断扩大的财政赤字。
-
-不过，联合政府的内部意见分歧，各方始终无法达成协议。
-
-德韦弗在上个月初也曾因为联合政府未能就新预算达成协议，而提出辞职，但被国王拒绝。
-
-> 原文出處：[比利时执政联盟预算谈判破裂 首相德韦弗请辞获准](https://www.8world.com/world/belgiums-prime-minister-resigns-after-failed-budget-negotiations-3368391)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-### 华裔厨师遇袭身亡 家属获逾1200万美元捐款
-
-*2026-12-13 09:36*
-
-摘要：为在美国纽约地铁站遭围殴身亡的中国籍厨师梁杰财家属发起的网上筹款活动，已收到近16万笔捐款，筹得1230万美元。
-
-捐款人包括杨紫琼、谷爱凌和孙宇晨等知名人士。这也是众筹平台GoFundMe历来筹款额最高的十个项目之一。
-
-美国多座城市昨天也举行示威集会，要求为梁杰财讨回公道，并呼吁终止针对亚裔的歧视。
+马国首相安华也致电祝贺砂盟胜选，并希望联邦政府与砂州政府继续维持良好关系。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-12t222647z_172923502_rc2l6pay4vhd_rtrmadp_3_usa-crime-new-york.jpg%3Fitok%3DGc_DfZUc&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fimage-c93281a7.jpg%3Fitok%3D4XZ2VDmn&q=75)
 
-民众在纽约曼哈顿参加悼念活动，缅怀在地铁站遇袭身亡的42岁华裔厨师梁杰财。（图：路透社）
+阿邦佐哈里（中）抵达古晋婆罗洲会展中心，与其他砂盟领袖一同等待官方选举成绩出炉。（图：中国报）
 
-为在美国纽约地铁站遭围殴身亡的中国籍厨师梁杰财家属发起的网上筹款活动，已筹得超过1200万美元。
+马来西亚砂拉越政党联盟在昨天（12日）举行的州选举中取得压倒性胜利，以超过三分之二的多数优势继续执政。看守总理兼砂盟主席阿邦佐哈里强调，砂盟将继续兑现竞选宣言，确保砂拉越州持续繁荣进步。
 
-《法新社》报道，截至星期六晚上，梁杰财的表弟吴继明在众筹平台GoFundMe发起的募款活动，已收到近16万笔捐款，筹款总额达到1230万美元。
+砂盟在82个州议席中，斩获77席，比上届州选还多出一席。
 
-捐款人包括奥斯卡影后杨紫琼、滑雪名将谷爱凌、加密货币企业家孙宇晨等。
+《星洲网》报道，阿邦佐哈里发表胜选感言时说，这场胜利不仅是选民给予砂盟的信任，更是一份必须履行的重大责任。
 
-GoFundMe告诉《华盛顿邮报》，这项筹款活动是平台历来筹款额最高的十个项目之一。
+他强调，砂盟将继续兑现竞选宣言，包括争取1963年建国契约权益、推动经济发展、改善城乡基础设施及落实教育政策。
 
-另一方面，美国多座城市昨天（12日）举行了示威集会，要求为梁杰财讨回公道，并呼吁终止针对亚裔的歧视。
+另外，《东方日报》报道，阿邦佐哈里透露，首相安华致电祝贺砂盟胜选，并表达希望联邦政府同砂州政府继续维持良好关系。
 
-Chinese chef subway murder
+Sarawak state election
 
-华裔厨师遇袭身亡 家属获逾1200万美元捐款
-
-华裔厨师纽约遇害 美国中餐馆店主买防弹衣护员工
-
-![华裔厨师纽约遇害 美国中餐馆店主买防弹衣护员工](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F1212china.jpeg%3Fitok%3DqIWdiSrt&q=75)
-
-纽约13岁少年涉打死华裔厨师 首次表达歉意
-
-![纽约13岁少年涉打死华裔厨师 首次表达歉意](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Ff17b8c68-e852-412d-8b7e-d367824f54f0.png%3Fitok%3D9Eu8MpRQ&q=75)
-
-梁杰财儿子及两名亲属抵纽约 葬礼预定18日举行
-
-![梁杰财儿子及两名亲属抵纽约 葬礼预定18日举行](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fimage_20261212093022_276_2.jpg%3Fitok%3DqHXCjez2&q=75)
-
-> 原文出處：[华裔厨师遇袭身亡 家属获逾1200万美元捐款](https://www.8world.com/world/fundraiser-for-family-of-chinese-chef-killed-on-nyc-subway-tops-us12-3368366)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[砂盟大胜夺77席 阿邦佐哈里承诺继续兑现竞选宣言](https://www.8world.com/southeast-asia/incumbent-gps-cements-sarawak-dominance-with-landslide-state-election-win-3368276)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
-### 加拿大印度完成自贸协定谈判 逾95%贸易将下调或取消关税
+### 曼谷空气污染超标 巴吞旺区情况最严重
 
-*2026-12-13 09:00*
+*2026-12-12 21:52*
 
-加拿大和印度完成全面自由贸易协定谈判，将削减或取消超过95%贸易项目的关税。加拿大总理卡尼接待到访的印度总理莫迪时，宣布这个消息。这也是加拿大推动贸易多元化、减少对美国的经济依赖的最新举措。卡尼形容，这是加拿大落实贸易伙伴多元化战略的最重要协定之一。莫迪则表示，协定标志着两国经济关系迈入历史性里程碑。双方也签署11项协议，涵盖技能合作、食品安全、国防合作及民航等领域。加拿大和印度去年的双边商品和服务贸易总额达303亿加元，约相等于210亿美元。双方承诺，争取在2030年之前，将双边贸易额增加一倍以上，达到700亿加元。农产品、关键矿产及能源是双方重点合作的领域。
+摘要：曼谷PM2.5浓度升至可危害健康水平，全市平均浓度超过泰国安全标准。
 
-摘要：加拿大和印度完成全面自由贸易协定谈判，将削减或取消超过95%贸易项目的关税。这是加拿大推动贸易多元化、减少对美国经济依赖的最新举措。
+截至今早7点，全市平均PM2.5为每立方米41.4微克；巴吞旺区最高达56.4微克。
 
-双方也签署11项协议，涵盖技能合作、食品安全、国防及民航等领域，并将重点加强农产品、关键矿产及能源合作。
-
-两国承诺在2030年前，将双边贸易额增加一倍以上，从去年的303亿加元增至700亿加元。
+空气质量为橙色级别；市政府建议居民外出戴口罩、减少剧烈户外运动。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fap26347030795150.jpg%3Fitok%3DnoRR3yXh&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fbangkok_pollution_afp.jpg%3Fitok%3DqzBl188A&q=75)
 
-加拿大总理卡尼和印度总理莫迪。（图：美联社/加新社）
+泰国曼谷PM2.5悬浮颗粒浓度数据达到可危害健康水平，全市平均浓度超过安全标准，以巴吞旺区（Pathum Wan）浓度最高。
 
-加拿大和印度完成全面自由贸易协定谈判，将削减或取消超过95%贸易项目的关税。
+泰国《民族报》（The Nation）报道，曼谷空气质量信息中心通报，巴吞旺最高PM2.5浓度达每立方米56.4微克。曼谷截至今早7点的PM2.5平均浓度为每立方米41.4微克，两者都远高于泰国24小时每立方米37.5微克的安全标准。
 
-加拿大总理卡尼接待到访的印度总理莫迪时，宣布这个消息。这也是加拿大推动贸易多元化、减少对美国的经济依赖的最新举措。
+整体空气质量被评为橙色级别，即空气污染程度已开始影响人体健康。曼谷南部和吞武里（Thon Buri）部分地区也是污染浓度最高的地区之一。
 
-卡尼形容，这是加拿大落实贸易伙伴多元化战略的最重要协定之一。
+监测数据显示，空气污染程度偏高的情况已波及曼谷各地的商业区和住宅区。
 
-莫迪则表示，协定标志着两国经济关系迈入历史性里程碑。
+曼谷空气质量信息中心指出，微弱的风力和清晨较冷的空气使得污染物在近地面的空气中积聚，尤其是在人口密集的城市地区。
 
-双方也签署11项协议，涵盖技能合作、食品安全、国防合作及民航等领域。
+然而，随着白天大气扩散条件改善，PM2.5浓度有望下降。
 
-加拿大和印度去年的双边商品和服务贸易总额达303亿加元，约相等于210亿美元。
+曼谷市政府建议居民外出时采取预防措施，包括佩戴防护口罩、减少剧烈户外运动，以及密切关注自身健康情况。
 
-双方承诺，争取在2030年之前，将双边贸易额增加一倍以上，达到700亿加元。
+> 原文出處：[曼谷空气污染超标 巴吞旺区情况最严重](https://www.8world.com/southeast-asia/thailand-pollution-3368231)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
-农产品、关键矿产及能源是双方重点合作的领域。
 
-> 原文出處：[加拿大印度完成自贸协定谈判 逾95%贸易将下调或取消关税](https://www.8world.com/world/canada-india-agree-to-slash-or-eliminate-most-tariffs-carney-3368346)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+---
+### 越南办历来最大规模国防展 深化对外合作并加强武器自主研发
+
+*2026-12-12 22:29*
+
+摘要：越南举办历来最大规模国际国防展，吸引近40国约370家企业参展。
+
+河内借展会拓展多元国防伙伴；无人机作战和反无人机技术是重点。
+
+越南同时推动本土国防工业，减少对外国武器供应商依赖，追求自力更生和战略自主。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+越南积极拓展国防合作伙伴关系，同时加强自主研发武器的能力，以提升国防实力。越南历来最大规模的国防展，也为河内深化对外关系提供平台。
+
+越南军人以精湛的武术，展现部队的军事实力。越南今年的国际国防展，吸引来自近40个国家的约370家企业参展。
+
+随着越南寻求多元化的国防合作伙伴，外国军工企业也积极寻找商机。无人机作战以及反无人机技术，是这次展览的重点之一。我国的反无人机系统供应商TRD也是参展商之一。
+
+反无人机系统供应商王顺发说：“我们有机会直接向终端用户和决策者展示反无人机解决方案。无人机技术发展迅速，应对技术也必须迅速推出，因此加快研发进程非常重要。”
+
+除了拓展国际合作，越南也致力于开发本土国防工业，减少对外国武器供应商的依赖。越南国家主席苏林上任后进一步推动这方面的发展。
+
+尤索夫伊萨东南亚研究院高级研究员黎洪协博士说：“他积极推动国产武器的生产以及越南军用电信集团等领先科技企业的发展，以实现自力更生和战略自主的目标。”
+
+越南今年也积极开展外交活动，苏林多次出访，河内也接待了多国领导人。在坚持不结盟外交政策的同时，越南也借助国防展，进一步拓展国际合作关系。
+
+> 原文出處：[越南办历来最大规模国防展 深化对外合作并加强武器自主研发](https://www.8world.com/southeast-asia/viet-defence-expo-3368206)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+### 砂拉越州选非正式成绩 砂盟斩获77席再度强势执政
+
+*2026-12-12 21:26*
+
+摘要：马来西亚砂拉越州选12日投票，非正式成绩显示砂政党联盟赢得82席中的77席，成功保住执政权。
+
+砂盟席位比上届多1席；看守总理阿邦佐哈里预料将继续领航。
+
+本次投票率为50.55%，创近几届选举新低。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+今天（12日）是马来西亚砂拉越州选投票日。根据非正式成绩，砂政党联盟在82个州议席中可斩获77席，成功守住执政权。
+
+《东方日报》报道，砂盟拿下的席位比上一届州选多出一席。
+
+砂拉越看守总理阿邦佐哈里预料将继续领航，延续强势执政。
+
+砂政盟在上个月28日提名日当天，在29个选区因没有对手挑战不战而胜，未开票便已掌握超过三分之一的议席，创下砂州选举史上的最高纪录。
+
+在这同时，《星洲网》报道，砂劳越民主行动党这次州选出战14席，最终赢下三席，也比上届州选增加一席。
+
+根据马国选委会的统计，这次投票率达到50.55%，创下近几届选举的新低。
+
+Sarawak state election
+
+砂盟大胜夺77席 阿邦佐哈里承诺继续兑现竞选宣言
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fimage-c93281a7.jpg%3Fitok%3DaIc0CHgs&q=75" alt="砂盟大胜夺77席 阿邦佐哈里承诺继续兑现竞选宣言"></div>
+
+<p align="center"><em>砂盟大胜夺77席 阿邦佐哈里承诺继续兑现竞选宣言</em></p>
+
+砂拉越州选非正式成绩 砂盟斩获77席再度强势执政
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fscreenshot_2026-12-12_214712.png%3Fitok%3DLycxNAB2&q=75" alt="砂拉越州选非正式成绩 砂盟斩获77席再度强势执政"></div>
+
+<p align="center"><em>砂拉越州选非正式成绩 砂盟斩获77席再度强势执政</em></p>
+
+砂行动党议席增至三席 党主席张健仁败走旧选区
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fscreenshot_2026-12-12_204721.png%3Fitok%3DYMzm69ID&q=75" alt="砂行动党议席增至三席 党主席张健仁败走旧选区"></div>
+
+<p align="center"><em>砂行动党议席增至三席 党主席张健仁败走旧选区</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fscreenshot_2026-12-12_200109.png%3Fitok%3DYjW1MvXR&q=75" alt="砂盟已夺过半席位 继续执政砂劳越"></div>
+
+<p align="center"><em>砂盟已夺过半席位 继续执政砂劳越</em></p>
+
+> 原文出處：[砂拉越州选非正式成绩 砂盟斩获77席再度强势执政](https://www.8world.com/southeast-asia/sarawak-election-official-results-3368151)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+### 砂行动党议席增至三席 党主席张健仁败走旧选区
+
+*2026-12-12 20:47*
+
+摘要：砂劳越民主行动党本届州选攻打14席，赢得3席，比2021年多1席。
+
+该党守住浮罗岸和朋岭，并夺回15年前曾持有的峇都林当；杨薇讳第五次连任朋岭州议员。
+
+党主席张健仁重返哥打圣淘沙失利，以874票差输给砂盟人联党叶耀星，未能重返砂州议会。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fscreenshot_2026-12-12_204721.png%3Fitok%3Dqk15wQ_j&q=75)
+
+砂劳越民主行动党党主席张健仁。（图：东方Online）
+
+砂劳越民主行动党今届砂州选举出战14席，最终赢下三席，比2021年上届增加一席。不过，党主席张健仁重返哥打圣淘沙州议席竞选失利，未能重夺他曾持有三届的旧选区。
+
+星洲网报道，砂民行党除了保住浮罗岸及朋岭之外，也成功夺回15年前曾持有的峇都林当。其中，杨薇讳第五次担任朋岭区议员，为目前砂民行党的最长记录。
+
+江峰年与张健仁交换出战选区，最终在张健仁的牺牲下，成全了江峰年在浮罗岸的胜利。古晋市国会议员俞利文则一洗上届挑战石角失利，成功为砂民行党收回峇都林当。
+
+东方Online报道，根据截至今晚8时02分的非官方成绩，张建仁以874票之差，不敌砂盟人联党候选人叶耀星，无缘重返砂拉越州议会，得票分别为叶耀星1万1925票，张健仁1万1051票。
+
+身兼实旦宾国会议员的张健仁，自2006年首次当选哥打圣淘沙州议员以来，连续三届掌握该议席，并在2021年州选转战浮罗岸并胜出。
+
+> 原文出處：[砂行动党议席增至三席 党主席张健仁败走旧选区](https://www.8world.com/southeast-asia/sarawak-election-dap-3368121)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+### 砂盟已夺过半席位 继续执政砂劳越
+
+*2026-12-12 20:01*
+
+摘要：非正式成绩显示，砂拉越政党联盟在已不战而胜29席后，再赢13席，取得过半议席继续执政。
+
+砂盟11月28日提名日无对手拿下29席，创下自1996年来最多不战而胜席位纪录。
+
+马国选委会统计，本次投票率50.55%，低于上届60.67%，创近几届砂选新低。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fscreenshot_2026-12-12_200109.png%3Fitok%3D35ggdOKV&q=75)
+
+投票站。（图：CNA/Fadza Ishak）
+
+根据非正式成绩，提名当天就有29席不战而胜的砂政党联盟（砂盟），于傍晚6点多再夺下13席，以超过一半议席取得执政权。
+
+星洲网报道，这些议席分别为南甲、都东、石联端口、峇当艾、 哲莫仁、布拉甲、打叻、玛占、曼旺、峇旺阿山、峇类、姆伦、峇都达瑙以及武吉哥打。11月28日提名时当天，砂盟在无对手的情况下夺下29席，创下自1996年来最多议席不战而胜的历史性纪录，其中27席归砂土保党、两席由砂人联党赢得。
+
+根据马国选委会的统计，这次投票率达到50.55％，仅约一半选民出来投票，比上届60.67％还低，创下近几届砂选新低。
+
+在上一届也就是2021年12月的砂州选举，由砂拉越总理阿邦佐哈里领导的砂盟，在82个州议席中狂扫76席。砂拉越全民团结党拿下四席，民主行动党则赢得两席。
+
+Sarawak state election
+
+> 原文出處：[砂盟已夺过半席位 继续执政砂劳越](https://www.8world.com/southeast-asia/13th-sarawak-election-results-gps-3368101)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+### 马国东海岸铁路首阶段路线正式通车 安华主持通车仪式
+
+*2026-12-12 19:05*
+
+马来西亚东海岸铁路首阶段路线正式通车，首相安华主持了通车仪式。《东方日报》报道，安华和交通部长陆兆福共同见证首趟东铁列车在烟花和鸣笛声中，从鹅唛综合交通终站顺利驶出。安华随后和一众贵宾一同试搭东铁列车。东铁是马国政府和中国在“一带一路”倡议下，合作推动的重大国家基建计划。东铁全长665公里，途经雪兰莪、彭亨、登嘉楼和吉兰丹四个州属，总造价超过749亿令吉。今天（12日）通车的是首阶段路线，全长523公里，从吉兰丹州的哥打峇鲁车站延伸到雪兰莪州的鹅唛车站，将原本需时8小时的车程减半到4小时。东铁每星期一到星期四每天提供12个班次，两个方向各有6趟；星期五到星期天则增加到每天16个班次，两个方向各有8趟，运营时间从早上6时到午夜12点。
+
+摘要：马来西亚东海岸铁路首阶段路线12日正式通车，首相安华主持仪式。
+
+首阶段路线全长523公里，连接吉兰丹哥打峇鲁和雪兰莪鹅唛，车程由8小时减至4小时。
+
+东铁是马中“一带一路”合作基建项目，全长665公里，总造价逾749亿令吉。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+马来西亚东海岸铁路首阶段路线正式通车，首相安华主持了通车仪式。
+
+《东方日报》报道，安华和交通部长陆兆福共同见证首趟东铁列车在烟花和鸣笛声中，从鹅唛综合交通终站顺利驶出。安华随后和一众贵宾一同试搭东铁列车。
+
+东铁是马国政府和中国在“一带一路”倡议下，合作推动的重大国家基建计划。
+
+东铁全长665公里，途经雪兰莪、彭亨、登嘉楼和吉兰丹四个州属，总造价超过749亿令吉。
+
+今天（12日）通车的是首阶段路线，全长523公里，从吉兰丹州的哥打峇鲁车站延伸到雪兰莪州的鹅唛车站，将原本需时8小时的车程减半到4小时。
+
+东铁每星期一到星期四每天提供12个班次，两个方向各有6趟；星期五到星期天则增加到每天16个班次，两个方向各有8趟，运营时间从早上6时到午夜12点。
+
+> 原文出處：[马国东海岸铁路首阶段路线正式通车 安华主持通车仪式](https://www.8world.com/southeast-asia/ecrl-anwar-ibrahim-3368041)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+### 露营学会生火 马国小四男童回家在床上“实践”险酿大祸
+
+*2026-12-12 16:20*
+
+摘要：马来西亚一名小四男童参加露营后，在家中床上尝试生火，不慎引燃床铺。
+
+家人及时发现并求助，消防员到场扑灭火势，避免火势蔓延；警方事后向男童问话并训诫。
+
+男童姐姐澄清并非蓄意纵火，而是缺乏成人监督下出于好奇尝试新技能，提醒家长加强安全教导和陪伴。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fwhatsapp_image_2026-12-12_at_4.19.53_pm.jpeg%3Fitok%3DQhBKNVZg&q=75)
+
+马国一名小四男童在家尝试露营时学到的生火技巧，不慎引燃床铺，惊动消防员到场灭火。（图：星洲日报）
+
+马来西亚一名小学四年级男童，在参加学校露营活动后，回家迫不及待想尝试刚学会的生火技巧，竟在床上点燃纸巾，结果不慎引燃床铺，惊动消防员到场灭火。
+
+马国媒体《星洲日报》报道，男童的姐姐莎碧娜在社交平台Threads发文分享，弟弟趁着学校假期，参加了为期三天两夜的露营活动。
+
+报道指出，莎碧娜原以为弟弟能从露营活动中学到不少新知识，没想到他回家后，竟兴致勃勃地在自己的卧室里尝试生火。
+
+男童在床上铺了纸巾，模仿露营时学到的生火技巧，不料却意外引燃床铺。
+
+所幸家人及时发现异常并求助，消防员赶抵现场扑灭火势，避免火势进一步蔓延。
+
+莎碧娜还在帖文中打趣道，若弟弟已达到法定年龄，母亲恐怕早已将他送进警察训练中心。
+
+莎碧娜澄清，弟弟并非蓄意纵火，只是出于好奇，想尝试刚学会的生火技巧，却因年纪尚小，加上缺乏成人监督，最终意外闯祸，自己也受到不小的惊吓。
+
+她感谢网民的关心和善意提醒，并表示一家人都会从中吸取教训。
+
+她认为，这起事故也给所有成年人敲响警钟。小学生对新事物充满好奇，家长在教导孩子新技能的同时，也应确保孩子了解潜在危险。
+
+她建议大人们需给予适当的陪伴和监督，以免因一时好奇酿成无法挽回的意外。
+
+> 原文出處：[露营学会生火 马国小四男童回家在床上“实践”险酿大祸](https://www.8world.com/southeast-asia/learns-how-to-start-a-fire-at-camp-3367976)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+### 至少11头牛失踪或死亡 麻坡垦殖区发现虎踪
+
+*2026-12-12 16:14*
+
+摘要：柔佛麻坡岭嘉首次发现老虎踪迹，马国野生动物局已设陷阱笼和陷阱相机展开捕捉。
+
+当地近几个月至少11头牛失踪或死亡，闭路电视拍到老虎后引发居民担忧。
+
+柔佛州议员促居民提高警惕，勿独自进入园丘或农业区，发现野生动物迹象应通报。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F1212tiger.jpg%3Fitok%3DX6xtDxYh&q=75)
+
+野生动物保护及国家公园局人员设置陷阱笼，以捕抓老虎。（图：Facebook/ Ling Tian Soon）
+
+马来西亚柔佛州麻坡岭嘉（Lenga）一带发现老虎踪迹，马国野生动物保护及国家公园局（PERHILITAN）已在当地设置陷阱笼，并通过陷阱相机监测老虎的活动，以展开捕捉行动。 综合马国《东方日报》及《星报》报道，柔佛州卫生及环境行政议员林添顺今天（12日）在社媒Facebook发文说，当局接获老虎出没的投报后，已派员到当地安装陷阱相机，并成功拍摄到老虎的画面。
+
+林添顺提醒当地居民，尤其是垦殖民及园丘工友提高警惕，避免独自进入园丘或农业区活动，尽量结伴同行，以降低遇到野生动物的风险。 他也呼吁居民远离发现野生动物活动迹象的区域，若发现动物脚印、牲畜遭袭击的痕迹或其他野生动物出没迹象，应立即向相关管理单位投报。 据报道，柔佛州今年较早时也曾发生老虎疑似袭击牲畜事件。当局今年2月曾在哥打丁宜的联邦土地发展局东彭格里垦殖区（Felda Penggeli Timur），尝试捕捉一只相信曾袭击牛只的老虎。
+
+> 原文出處：[至少11头牛失踪或死亡 麻坡垦殖区发现虎踪](https://www.8world.com/southeast-asia/tiger-spotted-lenga-muar-perhilitan-traps-3367941)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -566,7 +1208,7 @@ Chinese chef subway murder
 
 ---
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_085305.png%3Fitok%3DW4b-AJ0_&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_085305.png%3Fitok%3DW4b-AJ0_&q=75)
 
 根据航班追踪网站Flightradar24的资料，这趟SQ323航班于阿姆斯特丹当地时间星期五（11日）上午10点46分起飞。（图：Flightradar24）
 
@@ -582,7 +1224,7 @@ Chinese chef subway murder
 
 客机最终在飞行了近五个小时后，于伊斯坦布尔当地时间下午5点23分，安全顺利地降落。
 
-《8视界新闻网》已就此事联系新航，以了解更多详情。
+新航发言人回复《8视界新闻网》询问时证实，这趟航班因客舱内发现烟雾而改道伊斯坦布尔，客机安全降落，所有乘客正常下机。 发言人说，新航对事件给受影响乘客造成的不便深表歉意，并表示已定时向乘客提供最新消息及必要的援助，包括茶点和酒店住宿，同时为有需要的乘客重新安排后续行程。 有关航班随后更改航班编号为SQ9391，于伊斯坦布尔当地时间昨天（12日）中午12点30分起飞，并于本地时间今天（13日）凌晨3点03分抵达我国。 新航正在调查客舱出现烟雾的原因，并强调乘客和员工的安全是公司的首要考量。
 
 > 原文出處：[疑厨房咖啡机冒烟 新航客机紧急改道降落伊斯坦布尔](https://www.8world.com/world/singapore-airlines-plane-diverted-emergency-landing-in-istanbul-3368336)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -602,7 +1244,7 @@ Chinese chef subway murder
 
 ---
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-12t233028z_1438282276_rc2l6pa5qahr_rtrmadp_3_israel-politics-netanyahu-rally.jpg%3Fitok%3DreH0Z3ul&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-12t233028z_1438282276_rc2l6pa5qahr_rtrmadp_3_israel-politics-netanyahu-rally.jpg%3Fitok%3DreH0Z3ul&q=75)
 
 部分示威者同警方发生冲突被逮捕。（图：路透社）
 
@@ -640,7 +1282,7 @@ Chinese chef subway murder
 
 ---
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fmzmkobd25rl2znkfoynbjcxypi.jpg%3Fitok%3DtG0PjBag&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fmzmkobd25rl2znkfoynbjcxypi.jpg%3Fitok%3DtG0PjBag&q=75)
 
 乌克兰总统泽连斯基和美国总统特朗普。（图：路透社）
 
@@ -672,7 +1314,7 @@ Chinese chef subway murder
 
 ---
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-03t151432z_735647153_rc22roav7it4_rtrmadp_3_tech-ai-usa-china.jpg%3Fitok%3DumE-3Qwk&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-03t151432z_735647153_rc22roav7it4_rtrmadp_3_tech-ai-usa-china.jpg%3Fitok%3DumE-3Qwk&q=75)
 
 美国总统特朗普和中国国家主席习近平。（图：路透社）
 
@@ -696,13 +1338,7 @@ Chinese chef subway murder
 
 *2026-12-12 23:58*
 
-摘要：[x] 简体 繁体
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F1212mexico2.jpeg%3Fitok%3D3TCRpLxK&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F1212mexico2.jpeg%3Fitok%3D3TCRpLxK&q=75)
 
 纳瓦雷特（右）与女儿已先后遇害。（图：墨西哥环球报/CBS）
 
@@ -732,7 +1368,7 @@ Chinese chef subway murder
 
 ---
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F1212china.jpeg%3Fitok%3Dj8O1fnBW&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F1212china.jpeg%3Fitok%3Dj8O1fnBW&q=75)
 
 纽约发生华裔厨师遇袭死亡事故后，蒙大拿州一名中餐馆店主买避弹衣给员工。（图：红星新闻）
 
@@ -742,11 +1378,17 @@ Chinese chef subway murder
 
 对于网上流传厨师背着枪支、穿着防弹衣在厨房工作的画面，林先生承认，这是为了拍摄效果，不过，相关装备平时就放在厨房附近，供员工在紧急情况防身使用。 他强调，购买这些装备纯粹是为了保护自己和员工，从不主动招惹是非。
 
-![华裔厨师遇袭身亡 家属获逾1200万美元捐款](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-12t222647z_172923502_rc2l6pay4vhd_rtrmadp_3_usa-crime-new-york.jpg%3Fitok%3Dg54kBcK1&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-12t222647z_172923502_rc2l6pay4vhd_rtrmadp_3_usa-crime-new-york.jpg%3Fitok%3Dg54kBcK1&q=75" alt="华裔厨师遇袭身亡 家属获逾1200万美元捐款"></div>
 
-![纽约13岁少年涉打死华裔厨师 首次表达歉意](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Ff17b8c68-e852-412d-8b7e-d367824f54f0.png%3Fitok%3D9Eu8MpRQ&q=75)
+<p align="center"><em>华裔厨师遇袭身亡 家属获逾1200万美元捐款</em></p>
 
-![梁杰财儿子及两名亲属抵纽约 葬礼预定18日举行](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fimage_20261212093022_276_2.jpg%3Fitok%3DqHXCjez2&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Ff17b8c68-e852-412d-8b7e-d367824f54f0.png%3Fitok%3D9Eu8MpRQ&q=75" alt="纽约13岁少年涉打死华裔厨师 首次表达歉意"></div>
+
+<p align="center"><em>纽约13岁少年涉打死华裔厨师 首次表达歉意</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fimage_20261212093022_276_2.jpg%3Fitok%3DqHXCjez2&q=75" alt="梁杰财儿子及两名亲属抵纽约 葬礼预定18日举行"></div>
+
+<p align="center"><em>梁杰财儿子及两名亲属抵纽约 葬礼预定18日举行</em></p>
 
 > 原文出處：[华裔厨师纽约遇害 美国中餐馆店主买防弹衣护员工](https://www.8world.com/world/us-chinese-restaurant-workers-bulletproof-vests-3368256)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -776,84 +1418,6 @@ Chinese chef subway murder
 
 
 ---
-### 日本人气小猴Punch离世 粉丝献花送果含泪送别
-
-*2026-12-12 20:46*
-
-因抱着猩猩玩偶走红的日本人气小猴Punch离世后，数百名粉丝今天（12日）聚集动物园，含泪向这只年仅一岁的小猴告别，并献上鲜花及水果悼念。日本千叶县市川市动植物园昨天（11日）宣布Punch离世，消息传出后引起大批网民不舍。法新社报道，首次到访动物园的60多岁横滨居民柴崎步美（Ayumi Shibazaki）说，看到Punch离世的消息时，她简直不敢相信。她说，自己一直希望Punch能够健康长大，因此得知它离世后感到非常心痛。她也说，Punch多次遭遇挫折，仍努力融入猴群的模样，让她深深感动。动物园今天出现长长的人龙，不少访客含泪在Punch的围栏前献上鲜花、苹果及香蕉等等，表达对它的哀思。来自台湾的55岁访客Chang Yahui当场泪崩。她说，Punch毕竟还是一只小猴，她原希望它能够逐渐康复，没想到最终还是离世，令她难以置信。
-
-摘要：日本人气小猴Punch离世后，数百名粉丝12日到千叶县市川市动植物园献花和水果悼念。
-
-园方仍在调查确切死因；Punch从9日起食欲不振，粪便检验显示感染结肠小袋虫病。
-
-Punch因被母猴遗弃后常抱着宜家猩猩玩偶、努力融入猴群的影片走红全球。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F1212japan1a.jpg%3Fitok%3DlafJJyy0&q=75)
-
-粉丝们坦言，无法相信小猴Punch离世，纷纷感到痛心。（图：法新社）
-
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F1212japan2.jpg%3Fitok%3DWCRrk_Rr&q=75)
-
-数百名粉丝到动物园悼念Punch。（图：法新社）
-
-动物园表示，目前仍在调查Punch的确切死因，并提及它从星期三（9日）便开始食欲不振。 粪便检验显示，Punch感染了结肠小袋虫病（Balantidiasis），这是一种肠道感染疾病。园方随后为它进行药物治疗，但它最终仍无法康复。 市川市市长田中甲星期五也通过网上影片表达哀悼，并透露园方已将Punch生前一直抱着的猩猩玩偶，轻轻的放在它的遗体旁。 此外，市政府也将安排告别活动，让民众向Punch道别。 Punch今年2月开始受到全球关注。当时，市川市动植物园陆续在社媒发布影片，记录它笨拙地尝试融入猴群的过程。 由于Punch遭母猴遗弃，也不获其他猴子接纳，因此它经常紧抱着一个宜家（IKEA）的猩猩毛绒玩偶寻求安慰，可爱的模样迅速俘获全球网民的心，并吸引大批粉丝以“#HangInTherePunch”标签为它打气。
-
-![抱猩猩玩偶萌翻全球 日本人气小猴Punch离世](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-11t091735z_1_lynxmpemba0ql_rtroptp_4_japan-punch-monkey.jpg%3Fitok%3DEfsygKjK&q=75)
-
-![全网心碎！日本网红小猴Punch病逝，心爱玩偶伴遗体惹鼻酸](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_punch.png%3Fitok%3DPNGBxU8a&q=75)
-
-![日本网红猕猴Punch满一岁 全球粉丝寄2500张生日卡](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--qKwGhYLN--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F07%2F25%2Fw_0.jpg%3Fitok%3D1OZcbAM_&q=75)
-
-![网红猕猴Punch住得更舒适 有空调 活动空间增加](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F08%2Fimage_-_2026-06-08t234256.101.png%3Fitok%3Ds893kg2b&q=75)
-
-> 原文出處：[日本人气小猴Punch离世 粉丝献花送果含泪送别](https://www.8world.com/world/japan-monkey-punch-fans-mourn-death-3368126)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-### 塞尔维亚化工厂猛烈爆炸引发大火 逾千人伤11人丧命
-
-*2026-12-12 19:39*
-
-摘要：塞尔维亚首都贝尔格莱德一家化工厂12日凌晨发生爆炸并起火，造成7人死亡、1300人受伤。
-
-逾600人在贝尔格莱德医院治疗，伤者包括60名儿童；工厂附近多栋民宅严重受损。
-
-塞尔维亚当局将调查首次爆炸是意外还是人为破坏；欧盟和保加利亚表示愿提供援助。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-塞尔维亚首都贝尔格莱德一家化工厂发生猛烈爆炸，并引发大火，死亡人数增加到11人，另外超过1600人受伤。
-
-综合外电报道， 第一批送来的伤者约有300人 ， 伤者人数后来大幅增加到超过1000人。
-
-主管紧急事务部门的塞尔维亚内政部助理部长察乌希奇（Luka Causic）表示，消防救援中心再当地时间今天（12日）凌晨3点14分接获爆炸通报。
-
-他表示，工厂发生首次爆炸后，接连发生多次猛烈爆炸。工厂主要生产供军用和民用的爆炸药和国防物资。
-
-塞尔维亚卫生部发表声明说，超过600人在贝尔格莱德的医院接受治疗，院方已增派医护人员应对大批伤者。伤者包括60名儿童，其中24人需要住院治疗，一名儿童伤势严重。
-
-塞尔维亚内政部公布的画面显示，工厂附近多栋民宅严重受损，消防员和警员穿行在满是瓦砾的街道上，多辆紧急救援车辆停靠在被摧毁的房屋和受损汽车附近。
-
-欧洲委员会主席冯德莱恩在社交媒体平台X发文，对这起事件深感痛心。她表示，欧洲联盟同塞尔维亚站在一起，并准备提供任何所需的援助。
-
-保加利亚总理拉德夫（Rumen Radev）也表示，当局愿意派遣军机运送伤者到保加利亚接受治疗。
-
-塞尔维亚当局表示，将展开调查，以确定首次爆炸是意外事故还是人为蓄意破坏所致。
-
-![塞尔维亚首都化工园区发生猛烈爆炸 约300人受伤](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fscreenshot_2026-12-12_160429.png%3Fitok%3DB2oSyO-4&q=75)
-
-![塞尔维亚化工园区爆炸事故 伤者人数增至至少700人](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fscreenshot_2026-12-12_160901.png%3Fitok%3D18iXi8zk&q=75)
-
-> 原文出處：[塞尔维亚化工厂猛烈爆炸引发大火 逾千人伤11人丧命](https://www.8world.com/world/serbia-explosion-3368116)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
 ### 遗憾未实现奥运金牌梦 马国羽球名将苏伟译宣布退役
 
 *2026-12-12 23:15*
@@ -868,7 +1432,7 @@ Punch因被母猴遗弃后常抱着宜家猩猩玩偶、努力融入猴群的影
 
 ---
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fsoh_wooi_yik_xingzhouribao.png%3Fitok%3DvVF4qqFK&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fsoh_wooi_yik_xingzhouribao.png%3Fitok%3DvVF4qqFK&q=75)
 
 苏伟译在今天（12日）的新闻发布会上宣布退役。（图：星洲日报）
 
@@ -908,7 +1472,7 @@ Punch因被母猴遗弃后常抱着宜家猩猩玩偶、努力融入猴群的影
 
 ---
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-10t204517z_1587279961_up1emca1lngmq_rtrmadp_3_soccer-europa-bou-plz.jpg%3Fitok%3DKaBQESjG&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F2026-12-10t204517z_1587279961_up1emca1lngmq_rtrmadp_3_soccer-europa-bou-plz.jpg%3Fitok%3DKaBQESjG&q=75)
 
 英格兰伯恩茅斯在第六轮比赛中爆冷，以2比3败给捷克比尔森胜利队，终结五连胜，从积分榜榜首滑落到第四位。（图：路透社）
 
@@ -934,7 +1498,7 @@ Punch因被母猴遗弃后常抱着宜家猩猩玩偶、努力融入猴群的影
 
 ---
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fscreenshot_2026-12-10_232022.png%3Fitok%3D7qR8AYOB&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fscreenshot_2026-12-10_232022.png%3Fitok%3D7qR8AYOB&q=75)
 
 男子单打B组印度的叻斯亚·森在先失一局的情况下，以18比21、21比19、21比13逆转战胜丹麦的安东森，取得二连胜，如无意外，可顺利晋级四强。
 
@@ -962,7 +1526,7 @@ A组陈雨菲同样二连胜；王祉怡10日击败拉查诺，保住出线希�
 
 ---
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fscreenshot_2026-12-10_173431.png%3Fitok%3DPsUsZTNQ&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fscreenshot_2026-12-10_173431.png%3Fitok%3DPsUsZTNQ&q=75)
 
 女子单打B组世界排名第一的韩国好手安洗莹在第二场小组赛中，在先输掉一局的情况下，以16比21、21比19、21比3逆转战胜日本新秀宫崎友花，取得二连胜，晋级四强形势大好。
 
@@ -982,7 +1546,7 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 *2026-12-10 06:41*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Freal_madrid_at_champions_afp.jpg%3Fitok%3DdoFHlAQ_&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Freal_madrid_at_champions_afp.jpg%3Fitok%3DdoFHlAQ_&q=75)
 
 西班牙皇家马德里队在第六轮比赛中，以4比2击败英格兰阿申纳队。（图：法新社）
 
@@ -996,7 +1560,7 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 *2026-12-10 06:33*
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F14%2Fistock-1417647975.jpg%3Fitok%3Dz59WaTI0&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F14%2Fistock-1417647975.jpg%3Fitok%3Dz59WaTI0&q=75)
 
 西班牙甲组足球联赛消息：巴列卡诺以0比5，惨败给毕尔巴鄂。
 
@@ -1020,7 +1584,7 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 ---
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F12%2F2025-10-12_20h10_24.png%3Fitok%3DhZsk3tFO&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F12%2F2025-10-12_20h10_24.png%3Fitok%3DhZsk3tFO&q=75)
 
 男子单打头号种子的法国选手克里斯托·波波夫在第一场小组赛中出师不利，经过三局比赛后，以21比10、16比21、13比21，遭中华台北老将周天成逆转。
 
@@ -1052,7 +1616,7 @@ BWF World Tour Finals
 
 ---
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F2026-12-08t220519z_1210742366_up1emc81pcus3_rtrmadp_3_soccer-champions-bar-mci.jpg%3Fitok%3DH4KW3b7n&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F2026-12-08t220519z_1210742366_up1emc81pcus3_rtrmadp_3_soccer-champions-bar-mci.jpg%3Fitok%3DH4KW3b7n&q=75)
 
 积分榜领头羊西班牙巴塞罗那队在第六轮比赛中，以2比1击败英格兰曼彻斯特市，继续暂居榜首。（图：路透社）
 
@@ -1088,7 +1652,7 @@ UEFA Champions League
 
 ---
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--5KOUp8ZU--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F07%2F13%2Fw_11.jpg%3Fitok%3DKOH6CA3o&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--5KOUp8ZU--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F07%2F13%2Fw_11.jpg%3Fitok%3DKOH6CA3o&q=75)
 
 国际足球联合会主席因凡蒂诺。（图：路透社/Dylan Martinez）
 
@@ -1112,7 +1676,7 @@ UEFA Champions League
 
 意大利甲组足球联赛消息：威尼斯以2比1，击败萨索洛。菲奥伦蒂那以3比1，击退卡利亚里。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fap26341737028951.jpg%3Fitok%3DBNnQOt__&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fap26341737028951.jpg%3Fitok%3DBNnQOt__&q=75)
 
 菲奥伦蒂那队球员希门尼斯（Alex Jimenez）在对垒卡利亚里队的比赛中带球前进。照片摄于12月7日。（图：美联社）
 
@@ -1126,7 +1690,7 @@ UEFA Champions League
 
 西班牙甲组足球联赛消息：塞维利亚以6比1，轻取马拉加。
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F14%2Fistock-1417647975.jpg%3Fitok%3Dz59WaTI0&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F14%2Fistock-1417647975.jpg%3Fitok%3Dz59WaTI0&q=75)
 
 > 原文出處：[西甲：塞维利亚轻取马拉加](https://www.8world.com/sports/laliga-3363266)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1148,7 +1712,7 @@ UEFA Champions League
 
 ---
 
-![](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fscreenshot_2026-12-07_233009.png%3Fitok%3DgJUmDR1p&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fscreenshot_2026-12-07_233009.png%3Fitok%3DgJUmDR1p&q=75)
 
 世界羽毛球联合会巡回赛总决赛颁奖礼消息：
 
@@ -1161,3 +1725,197 @@ UEFA Champions League
 马来西亚男子双打选手戴伟钦获颁年度新秀奖。
 
 > 原文出處：[世界羽联年度颁奖礼 法国波波夫与韩国安洗莹膺最佳男女单打](https://www.8world.com/sports/hsbc-bwf-world-tour-finals-2026-gala-dinner-player-of-the-year-awards-3363131)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+### 一场婚宴两个喜讯！霍启山完婚 霍启仁同场报喜：老婆预产期3月尾
+
+*2026-12-13 07:32*
+
+摘要：霍启山12日在香港湾仔君悦酒店与娜然举行私人结婚酒会，霍家再添喜事。
+
+婚宴结束后，霍启仁陪同怀孕中的泰籍太太Namfon现身，并亲口证实预产期在2027年3月尾。
+
+38岁的霍启仁与建筑师Namfon拍拖多年，2025年在云南玉龙雪山完婚，如今即将迎来宝宝。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ent_jeremy-fok-1.jpg%3Fitok%3DZrUbmszO&q=75" alt="一场婚宴两个喜讯！霍启山完婚 霍启仁同场报喜：老婆预产期3月尾"></div>
+
+<p align="center"><em>一场婚宴两个喜讯！霍启山完婚 霍启仁同场报喜：老婆预产期3月尾</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ent_taylor-swift-and-travis-kelce-2.jpg%3Fitok%3DcOmcVwUq&q=75" alt="Taylor Swift新婚5个月爆怀孕？ 球星老公Travis Kelce一句“太真实了！！！”引遐想"></div>
+
+<p align="center"><em>Taylor Swift新婚5个月爆怀孕？ 球星老公Travis Kelce一句“太真实了！！！”引遐想</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ent_punch-1.jpg%3Fitok%3Dhq_2JqvU&q=75" alt="日本小猴Punch病逝 园方还原最后抢救过程：饲育员替它暖身、在耳边哭喊“加油”"></div>
+
+<p align="center"><em>日本小猴Punch病逝 园方还原最后抢救过程：饲育员替它暖身、在耳边哭喊“加油”</em></p>
+
+（综合讯）霍家这一天，喜事不止一桩。霍英东集团副主席、香港足球总会主席霍启山昨天（12日）与29岁俄蒙混血女星娜然，在香港湾仔君悦酒店 举行私人结婚酒会 。婚宴结束后，霍家三公子霍启仁陪同步履稳健、大腹便便的泰籍太太Namfon现身酒店大堂，大方让传媒拍照，还亲口证实太太预产期在2027年3月尾，一场婚宴，两个喜讯。
+
+婚宴结束后，霍启仁与怀孕多月的Namfon双双步出会场，站定让现场守候的传媒拍照。Namfon已明显腹大便便，但手脚依然纤幼，精神相当不错，霍启仁则全程在旁细心护航，尽显体贴。当在场记者纷纷上前恭喜即将荣升人父的霍启仁时，他随即展露灿烂笑容并礼貌回应：“Thank you”。
+
+被追问太太的预产期在何时，他亦大方报喜：“3月尾，好快。”至于问到腹中宝宝的性别，他则保持神秘未有回应，仅向传媒双手合十致谢，随即护送太太再次返回会场。
+
+现年38岁的霍启仁与泰国建筑师太太Namfon拍拖多年，感情稳定，2025年二人在云南玉龙雪山举行浪漫婚礼，正式结为夫妇。婚后二人积极造人，如今成功怀上爱情结晶品，预产期更落在明年3月底。适逢二哥霍启山大婚，霍家在短短数月内连环迎来喜事，可谓喜上加喜。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F20261212_ent_na-ran-eric-fok_01.jpg%3Fitok%3DyEfpbOpB&q=75" alt="霍启山、娜然香港大婚！霍启刚盛装到贺"></div>
+
+<p align="center"><em>霍启山、娜然香港大婚！霍启刚盛装到贺</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F29%2F20261129_ent_eric-fok-narana-erdyneeva-1.jpg%3Fitok%3D_J945Myp&q=75" alt="霍启山获颁铜紫荆星章 晒全家福、娜然合照放闪，正式公开恋情登热搜"></div>
+
+<p align="center"><em>霍启山获颁铜紫荆星章 晒全家福、娜然合照放闪，正式公开恋情登热搜</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F11%2F20261111_ent_naranaerdyneeva_ericfok.jpg%3Fitok%3D7icOdhsR&q=75" alt="霍启山、娜然喜帖曝光，12月12日香港办婚宴"></div>
+
+<p align="center"><em>霍启山、娜然喜帖曝光，12月12日香港办婚宴</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F18%2F20260618_ent_narana-erdyneeva-eric-fok-1.jpg%3Fitok%3DhVcVjwXU&q=75" alt="《封神》娜然爆嫁相差14岁霍启山，传海南办婚礼！曾陪霍震霆庆80大寿"></div>
+
+<p align="center"><em>《封神》娜然爆嫁相差14岁霍启山，传海南办婚礼！曾陪霍震霆庆80大寿</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796979030-image.jpg%3Fitok%3DrN4Qgyfs&q=75" alt="20261211_ls_GOD_vod"></div>
+
+<p align="center"><em>20261211_ls_GOD_vod</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796977256-image.jpg%3Fitok%3DeUP8epuw&q=75" alt="20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01"></div>
+
+<p align="center"><em>20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796976058-image.jpg%3Fitok%3Dhj_DupxW&q=75" alt="20261211_LS_localcitybuzz_google_search_2026"></div>
+
+<p align="center"><em>20261211_LS_localcitybuzz_google_search_2026</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796967651-image.jpg%3Fitok%3DYb13Qn6j&q=75" alt="20261211_ent_jichangwook_aaa_voicecrack"></div>
+
+<p align="center"><em>20261211_ent_jichangwook_aaa_voicecrack</em></p>
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75)
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_ikea-christmas-vinterland_market2.jpg%3Fitok%3DRkS_nuKx&q=75" alt="IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞"></div>
+
+<p align="center"><em>IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_christmas_2026_buffet_listicle.gif%3Fitok%3D5GZmHyqk&q=75" alt="佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！"></div>
+
+<p align="center"><em>佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_prada-caffe-louisa-lim_01.jpg%3Fitok%3Dw05XTF-Y&q=75" alt="意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品"></div>
+
+<p align="center"><em>意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品</em></p>
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div>
+
+<p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div>
+
+<p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div>
+
+<p align="center"><em>加入Telegram群组</em></p>
+
+> 原文出處：[一场婚宴两个喜讯！霍启山完婚 霍启仁同场报喜：老婆预产期3月尾](https://www.8world.com/e-news/jeremy-fok-3368296)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+### Taylor Swift新婚5个月爆怀孕？ 球星老公Travis Kelce一句“太真实了！！！”引遐想
+
+*2026-12-13 07:49*
+
+摘要：Taylor Swift本月3日现身洛杉矶SoFi体育场，观看堪萨斯城酋长队对战洛杉矶公羊队，与Dakota Johnson及MGK同坐贵宾包厢。
+
+现场画面曝光后，网友再度猜测Taylor Swift怀孕；她此前出席“The Hollywood Reporter”与美国影艺学院、Chanel活动时，造型也曾引发类似讨论。
+
+Max Strus在“Section Podcast”分享包厢趣事，称Taylor Swift刚好坐在自己前方；Travis Kelce随后现身IG留言互动，但未正面回应怀孕传闻。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ent_jeremy-fok-1.jpg%3Fitok%3DZrUbmszO&q=75" alt="一场婚宴两个喜讯！霍启山完婚 霍启仁同场报喜：老婆预产期3月尾"></div>
+
+<p align="center"><em>一场婚宴两个喜讯！霍启山完婚 霍启仁同场报喜：老婆预产期3月尾</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ent_taylor-swift-and-travis-kelce-2.jpg%3Fitok%3DcOmcVwUq&q=75" alt="Taylor Swift新婚5个月爆怀孕？ 球星老公Travis Kelce一句“太真实了！！！”引遐想"></div>
+
+<p align="center"><em>Taylor Swift新婚5个月爆怀孕？ 球星老公Travis Kelce一句“太真实了！！！”引遐想</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ent_punch-1.jpg%3Fitok%3Dhq_2JqvU&q=75" alt="日本小猴Punch病逝 园方还原最后抢救过程：饲育员替它暖身、在耳边哭喊“加油”"></div>
+
+<p align="center"><em>日本小猴Punch病逝 园方还原最后抢救过程：饲育员替它暖身、在耳边哭喊“加油”</em></p>
+
+（综合讯）美国流行天后Taylor Swift今年7月3日才在纽约麦迪逊广场花园与美式足球球星Travis Kelce 举行世纪婚礼 ，结婚约5个月， 怀孕传闻却已经烧了好几轮 ，她本人至今未出面回应。而这回，火苗是从一场球赛的贵宾包厢里烧出来的。
+
+本月3日，Taylor Swift现身洛杉矶SoFi体育场，看堪萨斯城酋长队对战洛杉矶公羊队。当天她穿白色酋长队毛衣，搭配招牌红唇，与好友、好莱坞女星Dakota Johnson，以及据传正与Dakota Johnson交往的饶舌歌手MGK一同坐在贵宾包厢内。画面曝光后，网友纷纷猜测她是否怀孕了。
+
+NBA球星Max Strus 10日登上Podcast节目“Section Podcast”，主持人提到当时网上热议的话题，不外乎是Taylor Swift的怀孕传闻，以及Max Strus怎么也出现在球赛现场。Max Strus笑说，他因为准时赴约，是第一个抵达包厢的人，考量自己是客人，不想占用别人的座位，就选择站在后方，没想到Taylor Swift进场后，就坐在他正前方，让他当下心想：“这下要疯狂了！”他还开玩笑说，如今包厢里的所有人都是他的“好朋友”。
+
+这段节目视频随后被分享到IG，结果Travis Kelce本人现身留言：“太真实了！！！”还附上4个哭笑不得及3个举手表情符号，但并未直接回应老婆的怀孕传闻。事实上，Taylor Swift本月2日出席“The Hollywood Reporter”于比佛利山庄举办的女性娱乐盛会时，就因当天的外型引发网友揣测。近日她又现身美国影艺学院与香奈儿（Chanel）共同举办的女性午宴，打扮同样掀起热议。
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ent_taylor-swift-and-travis-kelce-1.jpg%3Fitok%3DciM3rx41&q=75)
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796979030-image.jpg%3Fitok%3DrN4Qgyfs&q=75" alt="20261211_ls_GOD_vod"></div>
+
+<p align="center"><em>20261211_ls_GOD_vod</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796977256-image.jpg%3Fitok%3DeUP8epuw&q=75" alt="20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01"></div>
+
+<p align="center"><em>20261211_LS_Chrsitmas-at-Fort-Canning-Park_vod_01</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796976058-image.jpg%3Fitok%3Dhj_DupxW&q=75" alt="20261211_LS_localcitybuzz_google_search_2026"></div>
+
+<p align="center"><em>20261211_LS_localcitybuzz_google_search_2026</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F1796967651-image.jpg%3Fitok%3DYb13Qn6j&q=75" alt="20261211_ent_jichangwook_aaa_voicecrack"></div>
+
+<p align="center"><em>20261211_ent_jichangwook_aaa_voicecrack</em></p>
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75)
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_ikea-christmas-vinterland_market2.jpg%3Fitok%3DRkS_nuKx&q=75" alt="IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞"></div>
+
+<p align="center"><em>IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_christmas_2026_buffet_listicle.gif%3Fitok%3D5GZmHyqk&q=75" alt="佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！"></div>
+
+<p align="center"><em>佳节吃到饱攻略这里看 10家节庆自助餐各展“食”力，由$23.90起！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_prada-caffe-louisa-lim_01.jpg%3Fitok%3Dw05XTF-Y&q=75" alt="意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品"></div>
+
+<p align="center"><em>意式甜点邂逅亚洲茶香 Prada Caffè携手甜点师Louisa Lim推限定新品</em></p>
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div>
+
+<p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div>
+
+<p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div>
+
+<p align="center"><em>加入Telegram群组</em></p>
+
+> 原文出處：[Taylor Swift新婚5个月爆怀孕？ 球星老公Travis Kelce一句“太真实了！！！”引遐想](https://www.8world.com/e-news/travis-kelce-comments-on-instagram-post-about-taylor-swift-pregnancy-3368306)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾

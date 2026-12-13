@@ -4,7 +4,9 @@
 
 中共領導人習近平連任幾乎已成定局。隨著黨內人事調整臨近，持續不斷的清洗行動也讓一個問題愈發突出：在絕對忠誠與治國能力之間，習近平將如何取捨？
 
-![習近平在中共二十屆中央委員會第五次全體會議上講話。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79799572_605.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79799572_605.jpg&q=75" alt="習近平在中共二十屆中央委員會第五次全體會議上講話。"></div>
+
+<p align="center"><em>習近平在中共二十屆中央委員會第五次全體會議上講話。</em></p>
 
 （德國之聲中文網）中共二十一大將於2027年下半年在北京召開，習近平的第四個任期幾乎已無懸念。這名中國領導人目前的政治聲望正處高位。他頂住了 美國關稅 的壓力，中國今年出口大幅增長， 前10個月貿易順差再創新高 ；伊朗戰爭也進一步凸顯了他所推行的自力更生戰略的意義：相比其他國家，中國充足的能源儲備緩沖了生活成本上漲對消費者的衝擊。
 
@@ -30,7 +32,9 @@
 
 唐志學指出，這段經歷至今仍影響著習近平的世界觀。這名中國問題專家補充道，習近平似乎不信任年輕一代的改革派技術官僚。而日前落馬的上海市委書記 陳吉寧 就屬於這一群體。
 
-![習近平的畫像與毛澤東的雕像](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F63392383_605.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F63392383_605.jpg&q=75" alt="習近平的畫像與毛澤東的雕像"></div>
+
+<p align="center"><em>習近平的畫像與毛澤東的雕像</em></p>
 
 但習近平不可能永遠依賴那些政治身份在早年間就已成形的幹部。現任政治局常委中，除習近平之外的六名成員，有五人到明年召開黨代會時將超過黨內非正式的退休年齡。
 
@@ -72,7 +76,9 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 《時代報》評論認為，通過罷免上海市委書記陳吉寧，習近平向黨內發出了一個明確訊號，政治忠誠已經成了決定官員去留的關鍵。《經濟周刊》報導稱，截至今年十月，中國電動車品牌比亞迪在德銷量同比增長了190%，銷量已同特斯拉持平。
 
-![2023年宣誓就職的中央軍委七名成員中，目前已有五人落馬。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F70905002_605.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F70905002_605.jpg&q=75" alt="2023年宣誓就職的中央軍委七名成員中，目前已有五人落馬。"></div>
+
+<p align="center"><em>2023年宣誓就職的中央軍委七名成員中，目前已有五人落馬。</em></p>
 
 （德國之聲中文網）《時代報》評論寫道，深圳峰會的畫面很容易給人營造一種假象：中國是一個制度優越、政局穩定的超級大國。但事實上，中國的實際情況卻會讓很多西方仰慕者感到失望。這篇題為《人人自危是習近平的治國之道》的評論寫道：
 
@@ -92,7 +98,9 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 「德國汽車市場上從未有過如此之快的挺進速度，而這還僅僅是比亞迪的階段性勝利。這一切都同傳統車企眼下的處境形成了鮮明對比。比亞迪宣佈創紀錄銷量的同一天， 福特 宣佈了關閉科隆百年老廠的消息。關廠理由是，在德國造車的高昂成本已經無法同新車企競爭，而首當其沖的就是比亞迪。
 
-![圖為煙台港等待出口的比亞迪汽車。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80032504_605.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80032504_605.jpg&q=75" alt="圖為煙台港等待出口的比亞迪汽車。"></div>
+
+<p align="center"><em>圖為煙台港等待出口的比亞迪汽車。</em></p>
 
 短短三年之內，比亞迪就已一躍成為中檔車型最強勁的競爭對手。比亞迪德國總裁畢爾科夫斯基（ Lars Bialkowski）表示，比亞迪在德國的實際銷量其實要比統計數據更高，因為部分車輛要到2027年初才正式交付。他表示，儘管歐盟在想方設法限制來自中國的進口車，但預計明年比亞迪的銷量仍將『明顯超過』今年的銷量。歐盟已經對 電動車 進口做出了明確的限制，12月開始，混動車進口也將面臨更嚴格的規定。
 
@@ -118,7 +126,9 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 上海市委書記陳吉寧在任被查，成為中共二十屆政治局24名委員中第四個出事的人。有評論指出，在習近平主導的中共高層，具備接班條件本身已經成為政治風險；而無論這些官員是升遷前就貪腐，還是升遷後才貪腐，責任都落在習近平身上。
 
-![上海市委書記陳吉寧](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80034136_605.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80034136_605.jpg&q=75" alt="上海市委書記陳吉寧"></div>
+
+<p align="center"><em>上海市委書記陳吉寧</em></p>
 
 （德國之聲中文網）中共中央紀委國家監委11月24日宣佈， 上海市委書記陳吉寧涉嫌嚴重違紀違法 ，正接受審查調查。台灣網路媒體《新頭殼》本周刊出評論《當接班資格成為政治風險》，作者洪浦釗是台北市立大學全球戰略與民主韌性研究中心主任。
 
@@ -160,7 +170,9 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese ，看更多深入淺出的圖
 
 中國官媒宣佈，國務院副總理、政治局委員張國清兼任上海市委書記。張國清現年62歲，長期主管工業、國資及安全生產事務，履歷深厚。此任命距上任書記陳吉寧被中紀委立案調查僅約兩周。上海市委書記歷來是晉升最高領導層的重要跳板，張國清的接任填補了政治局梯隊的罕見空缺。
 
-![張國清和陳吉寧在會場相鄰就坐交談](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80159763_605.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80159763_605.jpg&q=75" alt="張國清和陳吉寧在會場相鄰就坐交談"></div>
+
+<p align="center"><em>張國清和陳吉寧在會場相鄰就坐交談</em></p>
 
 （德國之聲中文網）據新華社報導，中共中央決定，由國務院副總理張國清兼任上海市委委員、常委、書記。
 
@@ -168,7 +180,9 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese ，看更多深入淺出的圖
 
 路透社指出，此人事決定宣佈於 習近平 反腐行動中最出人意料的人事清洗發生之後大約兩周。11月24日，根據中國官方媒體的報導， 中央政治局委員、上海市委書記陳吉寧涉嫌嚴重違紀違法 ，目前正接受中央紀委國家監委審查調查。
 
-![張國清和陳吉寧在主席台相鄰就坐](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80159747_605.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80159747_605.jpg&q=75" alt="張國清和陳吉寧在主席台相鄰就坐"></div>
+
+<p align="center"><em>張國清和陳吉寧在主席台相鄰就坐</em></p>
 
 上海市委書記是中國最重要的省部級領導崗位之一，歷來被視為通往最高領導層的重要跳板。國家主席習近平曾於2007年短暫擔任上海市委書記，隨後進入由7人組成的中央政治局常委會，即中國最高決策機構。
 
@@ -200,7 +214,9 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 塞爾維亞首都貝爾格萊德西南約30公里的巴裡奇鎮一家炸藥廠周六凌晨發生連環爆炸，至少11人死亡、1600多人受傷，死者包括一名消防員。有14名中國公民留院治療。當局宣佈緊急狀態，疏散全鎮居民。歐盟、法國和保加利亞表示願提供援助。
 
-![2026年12月12日，塞爾維亞貝爾格萊德巴裡奇（Baric）一處化工園區發生爆炸後，受損建築濃煙滾滾，火光沖天。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80206928_605.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80206928_605.jpg&q=75" alt="2026年12月12日，塞爾維亞貝爾格萊德巴裡奇（Baric）一處化工園區發生爆炸後，受損建築濃煙滾滾，火光沖天。"></div>
+
+<p align="center"><em>2026年12月12日，塞爾維亞貝爾格萊德巴裡奇（Baric）一處化工園區發生爆炸後，受損建築濃煙滾滾，火光沖天。</em></p>
 
 （德國之聲中文網）塞爾維亞首都貝爾格萊德附近一家炸藥廠周六（12月12日）凌晨發生連環爆炸。根據初步統計，爆炸已造成至少11人死亡、1600多人受傷。內政部緊急情況部門負責人喬希奇（Luka Causic）說，死者中有一名消防員。衞生部說，傷者中有41名兒童，其中一人在重症監護室。
 
@@ -214,7 +230,9 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 國防部長加希奇（Bratislav Gasic）說，爆炸發生時，工廠內只有「少數」員工。公司負責人比奧恰寧（Stanoje Biocanin）說，爆炸發生在「用自動化工藝乾燥炸藥的廠房裡，這一工藝本應是絕對安全的」，首次爆炸拋射出的設備碎片可能引爆了其他廠房。
 
-![2026年12月12日，塞爾維亞貝爾格萊德巴裡奇（Baric）一處化工園區發生爆炸](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80208980_605.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80208980_605.jpg&q=75" alt="2026年12月12日，塞爾維亞貝爾格萊德巴裡奇（Baric）一處化工園區發生爆炸"></div>
+
+<p align="center"><em>2026年12月12日，塞爾維亞貝爾格萊德巴裡奇（Baric）一處化工園區發生爆炸</em></p>
 
 奧佈雷諾瓦茨（Obrenovac）市轄區已宣佈進入緊急狀態，當局決定疏散巴裡奇全體居民。居民們乘公共汽車被轉移到附近奧佈雷諾瓦茨鎮的學校。其他居民被建議留在室內、關好窗戶，以防煙霧和燃燒殘留物。初步檢測顯示空氣安全，但當地的水不能飲用。
 
@@ -222,7 +240,9 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 貝爾格萊德各地醫院收治了數百名傷員。貝爾格萊德急救中心醫生阿爾塞尼耶維奇（Vladimir Arsenijevic）對塞爾維亞國家廣播電視台說：「第一波大約有300名患者。我從業30年，第一次遇到這麼多患者。」
 
-![2026年12月12日，塞爾維亞內政部提供的影片截圖顯示，位於貝爾格萊德西南約30公里處巴裡奇（Baric）的"第一火花"（Prva Iskra）炸藥廠接連發生數起劇烈爆炸後，現場一片狼藉。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80207435_605.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80207435_605.jpg&q=75" alt="2026年12月12日，塞爾維亞內政部提供的影片截圖顯示，位於貝爾格萊德西南約30公里處巴裡奇（Baric）的&quot;第一火花&quot;（Prva Iskra）炸藥廠接連發生數起劇烈爆炸後，現場一片狼藉。"></div>
+
+<p align="center"><em>2026年12月12日，塞爾維亞內政部提供的影片截圖顯示，位於貝爾格萊德西南約30公里處巴裡奇（Baric）的&quot;第一火花&quot;（Prva Iskra）炸藥廠接連發生數起劇烈爆炸後，現場一片狼藉。</em></p>
 
 歐盟委員會主席馮德萊恩說，這次爆炸「造成了毀滅性後果」，歐盟隨時準備向塞爾維亞提供幫助。法國總統馬克宏在X平台上說，法國「準備在必要時提供援助」。保加利亞總理拉德夫在與 塞爾維亞 議長、代總統丘皮奇（Aleksandar Cupic）通電話時，提出可以接收傷員到保加利亞治療。
 
@@ -242,7 +262,9 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 美國學者敏辛在中國遭羈押已有半年之久。他的妻子表示，十分擔心丈夫的處境，但仍抱有一線希望，盼下周美中領導人會晤時會提及此案。
 
-![2026年9月，習近平對華盛頓進行國事訪問](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79422636_605.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79422636_605.jpg&q=75" alt="2026年9月，習近平對華盛頓進行國事訪問"></div>
+
+<p align="center"><em>2026年9月，習近平對華盛頓進行國事訪問</em></p>
 
 （德國之聲中文網）美籍緬甸裔學者敏辛（Min Zin）在中國遭羈押數月，至今未被起訴。他的妻子西爾維婭‧辛（Sylvia Zin）周六（12月12日）接受法新社採訪時表示，美國官員告訴她，北京和華盛頓正在「最高層級」就此案進行溝通。
 
@@ -258,7 +280,9 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 川普与習近平將於12月14日至15日在邁阿密峰會期間會面，這將是兩人今年第四次會晤。西爾維婭援引與美國國務院官員的溝通內容稱：「我被告知，這件事已列入他的談話要點。」不過她也表示，無法保證川普一定會提出此事。
 
-![西爾維婭‧辛出席國會關於在華被囚人員的聽證會（2026年9月16日）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80208851_605.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80208851_605.jpg&q=75" alt="西爾維婭‧辛出席國會關於在華被囚人員的聽證會（2026年9月16日）"></div>
+
+<p align="center"><em>西爾維婭‧辛出席國會關於在華被囚人員的聽證會（2026年9月16日）</em></p>
 
 北京方面已證實，敏辛因「涉嫌從事危害中國國家安全的間諜活動」被羈押，並 駁斥了華盛頓有關羈押不合法的指控 。
 
@@ -288,7 +312,9 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 川普与普丁通話後宣佈，俄方同意在12月31日至1月2日、1月6日至8日兩度停火，雙方還將交換3404名戰俘。澤倫斯基表示支持。同一天，基輔汽車炸彈炸死一名將軍，扎波羅熱公車遇襲至少25人死亡。
 
-![2026年8月24日烏克蘭獨立日當天，烏克蘭總統澤倫斯基與歐洲多國領導人在基輔出席"志願者聯盟"（Coalition of the Willing）會議。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79006083_605.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79006083_605.jpg&q=75" alt="2026年8月24日烏克蘭獨立日當天，烏克蘭總統澤倫斯基與歐洲多國領導人在基輔出席&quot;志願者聯盟&quot;（Coalition of the Willing）會議。"></div>
+
+<p align="center"><em>2026年8月24日烏克蘭獨立日當天，烏克蘭總統澤倫斯基與歐洲多國領導人在基輔出席&quot;志願者聯盟&quot;（Coalition of the Willing）會議。</em></p>
 
 （德國之聲中文網）美國總統川普周五（12月11日）表示，他與俄羅斯總統普丁進行了 「非常富有成效的通話」 ，普丁同意在烏克蘭實行兩段「節日停火」：12月31日至1月2日，涵蓋新年；1月6日至8日，涵蓋東正教聖誕節。雙方還在考慮12月24日至26日停火。烏克蘭總統澤倫斯基隨後表示支持。
 
@@ -302,7 +328,9 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 停火消息傳出前，基輔周五發生汽車炸彈爆炸，炸死四人。美聯社援引匿名消息人士報導，死者包括烏克蘭准將瑟爾琴科（Serhii Sirchenko），另有兩人也是軍人。
 
-![烏克蘭國家緊急情況局扎波羅熱（Zaporizhzhia）分局新聞處12月11日發布的圖片顯示，一輛市內公車在俄軍空襲中被擊中，救援人員正在現場處置。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80203515_605.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80203515_605.jpg&q=75" alt="烏克蘭國家緊急情況局扎波羅熱（Zaporizhzhia）分局新聞處12月11日發布的圖片顯示，一輛市內公車在俄軍空襲中被擊中，救援人員正在現場處置。"></div>
+
+<p align="center"><em>烏克蘭國家緊急情況局扎波羅熱（Zaporizhzhia）分局新聞處12月11日發布的圖片顯示，一輛市內公車在俄軍空襲中被擊中，救援人員正在現場處置。</em></p>
 
 烏克蘭指責俄羅斯策劃了這次襲擊。澤倫斯基說，主要嫌疑人是一名與俄羅斯「有大量聯繫」的退役軍人，爆炸發生時已越境進入波蘭，隨後被帶到白俄羅斯。他警告說：「烏克蘭安全局有權對這次襲擊作出回應。」
 
@@ -324,7 +352,9 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 二十國集團峰會下周將在美國佛羅里達州多勒爾的川普多拉高爾夫俱樂部舉行。川普和習近平預計將在峰會期間舉行今年第四次會晤。儘管受到邀請，俄羅斯總統普丁將再次缺席。
 
-![寫有G20邁亞密峰會的牌子](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F77965446_605.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F77965446_605.jpg&q=75" alt="寫有G20邁亞密峰會的牌子"></div>
+
+<p align="center"><em>寫有G20邁亞密峰會的牌子</em></p>
 
 （德國之聲中文網）中國外交部發言人本周五（12月11日）宣佈，應美國總統川普邀請，中國國家主席習近平將於12月13日至16日赴邁阿密出席二十國集團領導人第二十一次峰會併發表講話，主題圍繞「促進經濟增長和繁榮」。外交部發言人毛寧表示，「當前，百年變局加速演進，國際形勢變亂交織，世界經濟增長乏力。國際社會普遍期待二十國集團發揮國際經濟合作主要論壇作用，為促進世界增長注入動力，為完善全球經濟治理作出貢獻。」她還表示，中方願同各方一道努力，合作應對挑戰，共謀全球治理，共商全球發展，推動邁阿密峰會取得積極成果。
 
@@ -332,7 +362,9 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 外界普遍預計，二十國集團峰會期間， 川普 將與 習近平 將於今年第四次會晤。本周四，（12月10日），川普被記者問及他和習近平是否會延長將於1月10日到期的貿易「休戰」期。對此，川普说：「我們會延長的，沒錯，而且我們會做得更好。他們將購買更多的大豆以及其他產品。」
 
-![川普和習近平](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79987742_605.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79987742_605.jpg&q=75" alt="川普和習近平"></div>
+
+<p align="center"><em>川普和習近平</em></p>
 
 今年9月，習近平訪問美國期間，雙方同意將中美2025年10月達成的、今年11月10日到期的貿易戰「暫停」期延長兩個月，這意味著該「休戰」協議將於明年1月10日到期。 作為協議的一部分，中方同意增加對美國大豆及其他農產品的採購，並暫時取消對稀土的出口限制。 美方則表示，此次短期延期使其能夠監測中方是否履行承諾；此前，美方曾對中方未能完全兌現承諾表示擔憂。
 
@@ -346,7 +378,9 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 儘管川普发出邀請，俄羅斯總統 普丁 預計仍將缺席峰會。俄羅斯外交部長拉夫羅夫將率領莫斯科代表團與會。不過，普丁仍將是會談圍繞的中心之一。 烏克蘭 總統澤倫斯基本人並未受邀。他強烈批評美國向克里姆林宮領導人發出的邀請。「誰才是老大——川普还是普丁？」澤倫斯基在一次採訪中質問道。對此，美國國務卿盧比奧譴責這些言論「忘恩負義」。
 
-![美國總統川普、中國國家主席習近平和俄羅斯總統普丁](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79991902_605.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79991902_605.jpg&q=75" alt="美國總統川普、中國國家主席習近平和俄羅斯總統普丁"></div>
+
+<p align="center"><em>美國總統川普、中國國家主席習近平和俄羅斯總統普丁</em></p>
 
 懸而未決的 伊朗 戰爭持續令德國和日本等國擔憂。儘管近十個月來幾乎沒有發生重大戰役，但由於伊朗持續襲擊霍爾木茲海峽的油輪，這場衝突仍然威脅著能源安全和全球貿易。日本和韓國等二十國集團成員國嚴重依賴中東石油。
 
@@ -374,7 +408,9 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 美國科技巨頭英偉達表示，計畫將保留提供給海外的部分AI系統的所有權，以便追蹤誰在使用這些系統。美國國會議員則表示，必須先查清該公司先進晶片如何已經被轉運到中國。
 
-![圖為2026年12月6日黃仁勳接受美國國會參院銀行委員會質詢](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80148184_605.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80148184_605.jpg&q=75" alt="圖為2026年12月6日黃仁勳接受美國國會參院銀行委員會質詢"></div>
+
+<p align="center"><em>圖為2026年12月6日黃仁勳接受美國國會參院銀行委員會質詢</em></p>
 
 （德國之聲中文網）周四（12月10日），英偉達總裁黃仁勳（Jensen Huang）公佈避免該公司現金晶片被轉運中國的措施計畫。他向美國國會議員表示，英偉達將保留供應海外的部分系統的所有權。
 
@@ -420,7 +456,9 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 90後的中國導演周子傑最近發表紀錄片《對不起我錄音了》，公開自己因拍攝「白紙運動」而遭國保警察威脅的過程。因為這部片，他的父母也被警方請去「喝茶」。身在美國的他接受DW專訪，談這些心路歷程。
 
-![圖為周子傑《對不起我錄音了》紀錄片中的畫面。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80198003_605.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80198003_605.jpg&q=75" alt="圖為周子傑《對不起我錄音了》紀錄片中的畫面。"></div>
+
+<p align="center"><em>圖為周子傑《對不起我錄音了》紀錄片中的畫面。</em></p>
 
 （德國之聲中文網）2025年8月21日，中國青年導演周子傑在四川成都的租屋處，響起了敲門聲。惡夢從此開始——十多個「國保」一個接一個闖入；手機、電腦、硬碟等各種設備被拿走，護照被扣，人也被帶去盤問，做了三天筆錄。此後三不五時，國保就會來電威脅或查問，周子傑開始偷偷錄下這些通話。
 
@@ -440,7 +478,9 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 從周子傑被國保上門搜查到案件結案，歷時大約3個月。他的影片被官方鑑定為「具有嚴重政治不良傾向、具意識形態反動的紀錄片」，不過由於當時沒有公開發表，他「與監獄擦肩而過」，雖然面臨被罰款等行政處分，但沒被判刑。儘管如此，將近一年的時間內，他仍處於被監控狀態，每隔半個月都要跟國保交代行蹤。
 
-![圖為周子傑（左）與國保的飯局在監視器上顯示的模樣。他的紀錄片口白這麼描述：「這個畫面看起來就像朋友在聚餐，但卻是你們的回訪工作。」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80198324_605.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80198324_605.jpg&q=75" alt="圖為周子傑（左）與國保的飯局在監視器上顯示的模樣。他的紀錄片口白這麼描述：「這個畫面看起來就像朋友在聚餐，但卻是你們的回訪工作。」"></div>
+
+<p align="center"><em>圖為周子傑（左）與國保的飯局在監視器上顯示的模樣。他的紀錄片口白這麼描述：「這個畫面看起來就像朋友在聚餐，但卻是你們的回訪工作。」</em></p>
 
 案件之初、在周子傑還不知道自己會不會進監獄的時候，他感覺自己有很嚴重的斯德哥爾摩症候群，希望成為國保的「朋友」。
 
@@ -518,7 +558,9 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 「出來以後我有很強烈的使命感，我不能夠讓這個苦白受了。」華裔澳洲記者成蕾近日出版回憶錄，詳述她從官媒主播淪為階下囚，在中國被關押1154天的經歷。她接受DW專訪，細談她對女性、身體與自由的獄中覺察。
 
-![成蕾2026年11月底在台北宣傳新書時接受DW專訪。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80186134_605.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80186134_605.jpg&q=75" alt="成蕾2026年11月底在台北宣傳新書時接受DW專訪。"></div>
+
+<p align="center"><em>成蕾2026年11月底在台北宣傳新書時接受DW專訪。</em></p>
 
 （德國之聲中文網）「No growth target. GDP. 9 Mln jobs target（沒有增長目標。GDP。900萬就業目標）」——一條8個英文字詞的手機短訊，成為成蕾被中國指控「為境外非法提供國家秘密」的「罪證」之一。
 
@@ -548,7 +590,9 @@ DW：人怎麼介紹自己是很有意思的觀察。你在國安看守所沒有
 
 當你能夠一點、一點用你找到的這個自我來充實生活的時候，你就找到了與痛苦並存，並帶有悲憫的一種平靜。
 
-![1984年成蕾父親即將前往澳洲做訪問學者，成蕾與父親、奶奶合照。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80195986_605.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80195986_605.jpg&q=75" alt="1984年成蕾父親即將前往澳洲做訪問學者，成蕾與父親、奶奶合照。"></div>
+
+<p align="center"><em>1984年成蕾父親即將前往澳洲做訪問學者，成蕾與父親、奶奶合照。</em></p>
 
 DW：可不可以解釋一下「指居」的時候，你的作息是什麼？
 
@@ -562,7 +606,9 @@ DW：可不可以解釋一下「指居」的時候，你的作息是什麼？
 
 還有一個我記得眉毛長得很好看的警衛，她說：「我看過你節目。」我說：「那現在你可以看我直播，上廁所睡覺了」（笑）。
 
-![2022年3月31日，澳洲駐華大使館人員走過北京市第二中級人民法院，澳籍華裔記者成蕾的案件將於當日在此閉門審理。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F61312332_605.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F61312332_605.jpg&q=75" alt="2022年3月31日，澳洲駐華大使館人員走過北京市第二中級人民法院，澳籍華裔記者成蕾的案件將於當日在此閉門審理。"></div>
+
+<p align="center"><em>2022年3月31日，澳洲駐華大使館人員走過北京市第二中級人民法院，澳籍華裔記者成蕾的案件將於當日在此閉門審理。</em></p>
 
 DW：看完你的中文自傳就可以知道為什麼叫《如果牆能說話》。你在裡面沒有辦法跟人有很正常的互動，你們是透過牆來對話的對嗎？
 
@@ -610,7 +656,9 @@ DW：他們一個班是4個小時，24小時在輪值？
 
 成蕾： 對。他們一天要看我需要6組人，還有攝像頭。所以國安的錢真的很多，我們也是在創造就業（笑）。
 
-![成蕾與女兒合照。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80195999_605.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80195999_605.jpg&q=75" alt="成蕾與女兒合照。"></div>
+
+<p align="center"><em>成蕾與女兒合照。</em></p>
 
 DW：你有兩個孩子，在監獄是常常想著他們，還是為了避免太過思念而克制？有沒有什麼時刻是你真的覺得逼近臨界線？
 
@@ -630,7 +678,9 @@ DW：你長期在中國做新聞，CGTN事實上是中國的官媒，你提到�
 
 我所感受到的，更多的是因為貿易戰導致財經領域被政治化。以前我覺得中國企業、外國企業、中國業績、外國業績，經濟數據基本上是客觀的，因為你經濟增長了10%，你說他經濟增長不好嗎？或者是反的也是一樣的。
 
-![這張由澳洲外交貿易部提供的照片攝於2023年10月11日，成蕾（右）與澳洲外交部長黃英賢（Penny Wong）在墨爾本機場合影。成蕾在中國遭關押三年後返回澳洲。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F67073836_605.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F67073836_605.jpg&q=75" alt="這張由澳洲外交貿易部提供的照片攝於2023年10月11日，成蕾（右）與澳洲外交部長黃英賢（Penny Wong）在墨爾本機場合影。成蕾在中國遭關押三年後返回澳洲。"></div>
+
+<p align="center"><em>這張由澳洲外交貿易部提供的照片攝於2023年10月11日，成蕾（右）與澳洲外交部長黃英賢（Penny Wong）在墨爾本機場合影。成蕾在中國遭關押三年後返回澳洲。</em></p>
 
 DW：你當時在裡面想著「恨死一切，恨死新聞業」，為什麼重獲自由之後，回到澳洲又做起了老本行？
 
@@ -672,7 +722,9 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 從銷售到薩克森-安哈爾特州州長——烏爾裡希‧西格蒙德現已成為「德國選擇黨」（AfD）中首位掌握實權的政治人物。他是如何精心包裝自己的公眾形象？又將如何著手改變該州的發展方向？
 
-![烏爾裡希‧西格蒙德（Ulrich Siegmund）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80160932_605.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80160932_605.jpg&q=75" alt="烏爾裡希‧西格蒙德（Ulrich Siegmund）"></div>
+
+<p align="center"><em>烏爾裡希‧西格蒙德（Ulrich Siegmund）</em></p>
 
 （德國之聲中文網）看看他在 社群網站 上發布的數不清的短影片，就不難理解為什麼烏爾裡希‧西格蒙德（Ulrich Siegmund）能成為德國戰後最成功的極右翼政治人物之一，並成為 「德國選擇黨」中首位真正進入政府體系之人 。
 
@@ -692,7 +744,9 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 二十歲出頭時，西格蒙德看上去將走上一條從商之路。他接受過批發商培訓，在一家眼科診所擔任了三年客戶經理，並在創辦自己的公司之前獲得了「商業心理學和管理」學士學位。求學期間，他曾自費前往中國參加管理培訓。今年9月，他在接受鳳凰衛視記者的採訪時表示，他對中國文化和經濟發展印象深刻；"若當選州長，願在相互尊重平等前提下，推進對華經貿合作"。他還批評德國現政府對華政策，稱不應向外輸出自身政治理念。
 
-![薩安州州長西格蒙德和他任命的內政部長](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80177168_605.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80177168_605.jpg&q=75" alt="薩安州州長西格蒙德和他任命的內政部長"></div>
+
+<p align="center"><em>薩安州州長西格蒙德和他任命的內政部長</em></p>
 
 西格蒙德23歲時，多家全國性報紙報導了他的一個奇特的商業想法：在柏林的火車站裡噴灑不同的香味，以應對破壞公物和其他反社會行為。其靈感來自於紐約的類似計畫，當時，紐約將香草的氣味灌入地鐵站。 西格蒙德對柏林的建議是用薰衣草的香氣。
 
@@ -732,7 +786,9 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 路透社引述據兩位知情人士的消息稱，大眾汽車高層在是否將中國開發的低成本軟體引入歐洲的問題上存在分歧。這凸顯了該公司在竭力削減成本之際，其技術戰略在內部所出現的裂痕。
 
-![大眾上海](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F65368230_605.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F65368230_605.jpg&q=75" alt="大眾上海"></div>
+
+<p align="center"><em>大眾上海</em></p>
 
 （德國之聲中文網）這場爭論也考驗著首席執行官奧博穆（Oliver Blume）此前的一項重大決策——斥資58億美元投資美國電動汽車製造商Rivian。
 
@@ -744,7 +800,9 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 這場爭論發生之際，這家全球第二大汽車製造商正競相追趕以技術見長的中國競爭對手，同時還在歐洲推進大規模裁員及其他削減成本的措施。軟體是大眾汽車降低下一代電動汽車成本的關鍵所在。
 
-![施泰因邁爾訪華](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79775093_605.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79775093_605.jpg&q=75" alt="施泰因邁爾訪華"></div>
+
+<p align="center"><em>施泰因邁爾訪華</em></p>
 
 這場爭論的核心在於 成本 。據大眾汽車內部另外兩位知情人士透露，Rivian的軟體開發成本約為每小時280美元。相比之下，在中國進行軟體開發的成本約為每小時55至77美元，而且Rivian軟體的開發成本至少是德國的兩倍。
 
@@ -778,7 +836,9 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 在結束對伊斯蘭堡的訪問後，德國外長瓦德富爾本周一對北京進行為期一天的訪問，並與中聯部部長瀏海星、商務部長王文濤、中國外交部長王毅先後舉行會談。他呼籲更好地平衡兩國貿易關係，並敦促中國履行其在解決當前戰爭和衝突方面的責任。
 
-![德國外長瓦德富爾等會見中聯部部長瀏海星](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80155006_605.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80155006_605.jpg&q=75" alt="德國外長瓦德富爾等會見中聯部部長瀏海星"></div>
+
+<p align="center"><em>德國外長瓦德富爾等會見中聯部部長瀏海星</em></p>
 
 （德國之聲中文網）此次對中國的訪問是德國外長瓦德富爾以外交部長的身份 第二次訪問中國 ，行程只有一天，包括與中共中央對外聯絡部部長瀏海星、商務部長王文濤、外交部長王毅會談以及參加第九輪中德戰略對話。
 
@@ -822,7 +882,9 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 對在華德企而言，在中國的意義早已遠超那裡的市場份額。德企希望從中國的科技創新中受益，以便保持國際競爭力。德國在華商會發布了一份最新商業氛圍調查。
 
-![圖為德國在華商會的標誌](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F70936866_605.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F70936866_605.jpg&q=75" alt="圖為德國在華商會的標誌"></div>
+
+<p align="center"><em>圖為德國在華商會的標誌</em></p>
 
 （德國之聲中文網）德國在華企業仍面臨 價格內卷 、需求疲弱的局面。但德國在華商會的年度商業氛圍調查顯示，在華德企的氛圍比去年有所改善。儘管困難持續存在，仍有六成受訪企業計畫在未來兩年內增加在華投資。去年的這一比例為53%。
 
@@ -856,7 +918,9 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 德國外長瓦德富爾時隔一年再次訪華，稀土供應與俄烏戰爭再度成為核心議題，與此同時，歐盟正醞釀出台應對中歐貿易失衡的新工具。柏林此行能取得多大進展？
 
-![2025年12月8日，德國外長瓦德富爾訪華](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F75056621_605.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F75056621_605.jpg&q=75" alt="2025年12月8日，德國外長瓦德富爾訪華"></div>
+
+<p align="center"><em>2025年12月8日，德國外長瓦德富爾訪華</em></p>
 
 （德國之聲中文網）一年前，德國外長瓦德富爾（Johann Wadephul）的訪華行程 一波三折 。如今，他再次到訪北京，於周一（12月7日）和中國外長王毅舉行第九輪中德外交與安全戰略對話，還計畫會見中國商務部長王文濤和中共中央對外聯絡部部長瀏海星。
 
@@ -868,7 +932,9 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 作為世界第二、第三大經濟體，中德貿易關係對雙方都具有重要意義。2025年，中國時隔一年再次成為德國最大的貿易夥伴。在2016年至2023年期間，中國一直是德國最大的貿易夥伴，但這一地位於2024年被美國取代。但是，中德雙邊貿易額的增長主要由德國自華進口激增所拉動，德國對華出口則出現明顯下滑。
 
-![2025年12月8日，德國外長瓦德富爾訪華](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F75072365_605.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F75072365_605.jpg&q=75" alt="2025年12月8日，德國外長瓦德富爾訪華"></div>
+
+<p align="center"><em>2025年12月8日，德國外長瓦德富爾訪華</em></p>
 
 貝塔斯曼基金會（Bertelsmann Stiftung）資深中國問題專家容愷樺（Cora Jungbluth）對德國之聲表示，就整個歐盟而言，中歐貿易關係正處於關鍵節點。
 
@@ -932,7 +998,9 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 華人廚師梁傑財在紐約地鐵遇襲身亡。川普称為此給習近平打了電話，中方不予確認；他罵少年嫌疑人是「禽獸」，北京則操弄此類案件的輿論宣傳。時事評論作家長平指出，兩種反應都是對移民尊嚴的又一次冒犯，同在紐約遇害的按摩女工黃少玲則幾乎無人提起。
 
-![2026年12月5日，示威者在紐約布魯克林卡德曼廣場（Cadman Plaza）集會，隨後遊行穿過布魯克林大橋前往市政廳，聲援在該市街頭和地鐵中遭受暴力侵害的受害者。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80152330_605.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80152330_605.jpg&q=75" alt="2026年12月5日，示威者在紐約布魯克林卡德曼廣場（Cadman Plaza）集會，隨後遊行穿過布魯克林大橋前往市政廳，聲援在該市街頭和地鐵中遭受暴力侵害的受害者。"></div>
+
+<p align="center"><em>2026年12月5日，示威者在紐約布魯克林卡德曼廣場（Cadman Plaza）集會，隨後遊行穿過布魯克林大橋前往市政廳，聲援在該市街頭和地鐵中遭受暴力侵害的受害者。</em></p>
 
 （德國之聲中文網）11月25日是美國感恩節前夜。42歲的中國廚師梁傑財下班回家，在紐約布魯克林一個地鐵站台上被幾名少年打倒，倒地後頭部仍遭踩踏， 12月4日在醫院去世 。悲傷與憤怒籠罩著美國的亞裔社群，集會和遊行此起彼伏。
 
@@ -986,7 +1054,9 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 11月30日， 一名20歲的中國留學生在東京JR馬喰町站把一名素不相識的19歲女大學生推下站台 ，致其被列車撞死。日本檢方考慮作精神鑑定。東京都知事小池百合子表示，「那個國家從早到晚都在播放抗日電影」。12月7日，外交部發言人毛寧回應：日方個別人「以偏概全、操弄輿論、挑動仇恨」。
 
-![11月30日晚7時前不久，東京中央區JR馬喰町站站台上，一名女子被站在身後的男子推下軌道。警視廳以涉嫌殺人未遂為由，當場逮捕了一名就讀於日本語言學校的20歲中國籍男子。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80125254_605.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80125254_605.jpg&q=75" alt="11月30日晚7時前不久，東京中央區JR馬喰町站站台上，一名女子被站在身後的男子推下軌道。警視廳以涉嫌殺人未遂為由，當場逮捕了一名就讀於日本語言學校的20歲中國籍男子。"></div>
+
+<p align="center"><em>11月30日晚7時前不久，東京中央區JR馬喰町站站台上，一名女子被站在身後的男子推下軌道。警視廳以涉嫌殺人未遂為由，當場逮捕了一名就讀於日本語言學校的20歲中國籍男子。</em></p>
 
 就在同一場記者會上，談到梁傑財案，毛寧要美方「防止歧視性的暴力行為」。
 
@@ -1026,7 +1096,9 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 歐盟委員會周三出台了一系列政策工具，以應對中美兩大貿易夥伴隨時可能採取的霸凌行動。《南德意志報》評論稱，為了生存，歐洲必須為同中美展開貿易戰做好準備。《商報》評論稱，布魯塞爾必須證明，即使面對習近平和川普，歐盟也有能力進行自衛。
 
-![歐盟建議設立「緊急開關」 應對經濟霸凌](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F62238357_605.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F62238357_605.jpg&q=75" alt="歐盟建議設立「緊急開關」 應對經濟霸凌"></div>
+
+<p align="center"><em>歐盟建議設立「緊急開關」 應對經濟霸凌</em></p>
 
 （德國之聲中文網）《南德意志報》評論寫道，面對美國總統肆意揮舞的 關稅大棒 ，歐洲選擇卑躬屈膝。面對中國的經濟強權，歐洲總是忍氣吞聲。但隨著本周三，歐盟委員會出台首份令人信服的貿易政策方案，歐洲人顯然已經不再天真和幼稚。 這篇題為《面對中美 歐洲必須回擊》的評論寫道：
 
@@ -1046,7 +1118,9 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 「歐洲一體化進程的最初宗旨是：團結起來力量大。但過去幾年當中，歐洲的現實卻恰恰相反。歐盟27個成員國未能將各自的經濟實力匯聚起來，反倒成了相互的羈絆。有鑑於此，歐盟設立『緊急開關』（ Kill Switch）的建議來的恰到好處：利用這一工具，歐盟可以在數小時之內採取關稅和其他貿易限制措施，而不需事先徵得所有成員國政府的同意。
 
-![布魯塞爾歐盟委員會總部](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79398755_605.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79398755_605.jpg&q=75" alt="布魯塞爾歐盟委員會總部"></div>
+
+<p align="center"><em>布魯塞爾歐盟委員會總部</em></p>
 
 迄今為止，川普和習近平一直堅信一點，即歐盟27個成員國當中，總會有一些國家不願正面交鋒。但從今往後，他們就要面對歐洲發出的共同聲音了。相關建議的精明之處還在於，歐盟在設置貿易工具時並沒有效仿美國模式。同美國301法案不同的是，歐盟並不會主動出擊，向其他國家強加關稅。 歐盟 的貿易工具純屬防禦性質。
 
@@ -1070,7 +1144,9 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 新聞平台《Table.Briefings》分析文章認為，深受習近平信任的國務院副總理張國清接替上海市委書記一職，可能是為其盡快進入權力核心的一個過渡和鋪墊。《法蘭克福匯報》評論稱，加入世貿組織的25年，成就了中國的快速崛起，也加劇了中美地緣政治的爭奪。
 
-![2025年3月政協會議開幕式上，陳吉寧同張國清在一起。（資料圖）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80159763_605.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80159763_605.jpg&q=75" alt="2025年3月政協會議開幕式上，陳吉寧同張國清在一起。（資料圖）"></div>
+
+<p align="center"><em>2025年3月政協會議開幕式上，陳吉寧同張國清在一起。（資料圖）</em></p>
 
 （德國之聲中文網）新聞平台《Table.Briefings》分析文章指出，前任陳吉寧落馬後，張國清擔負起了穩定上海局勢、推進上海產業政策的艱巨任務。不過，在觀察人士看來，這位新任上海市委書記更值得關注的身份，則是他可能成為接替中國最高領導層的 潛在人選 。這篇題為《張國清 – 從上海走向權力中心？》的文章寫道：
 
@@ -1088,7 +1164,9 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 《法蘭克福匯報》評論寫道，2001年12月11日，中國正式加入世界貿易組織。在隨後的25年當中，中國實現了快速崛起，已經成為同美國平起平坐的世界強國。因此，12月11日是一個極具歷史意義的日子：
 
-![瑞士日內瓦的世界貿易組織總部](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79415923_605.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79415923_605.jpg&q=75" alt="瑞士日內瓦的世界貿易組織總部"></div>
+
+<p align="center"><em>瑞士日內瓦的世界貿易組織總部</em></p>
 
 「自由貿易的理念已經死了。貿易已經不再被視為國與國之間建立在自願和互信基礎之上的商品交換，反而演變成了減少依賴的抗爭。地緣經濟博弈的工具箱裡，充滿了出口限制、進口禁令、關稅及其他一系列整治手段。人們本以為已經一去不復返的重商主義，現在又回來了。
 
@@ -1116,7 +1194,9 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 《日報》評論寫道，2027年是解放軍建軍100周年，按照習近平的意願，屆時中國將擁有世界上最現代化的軍隊。《商報》稱，目前正在進行的珠海航空展，就是瞭解中國軍隊現代化進程的重要窗口。
 
-![珠海航展期間的飛行表演。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80159720_605.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80159720_605.jpg&q=75" alt="珠海航展期間的飛行表演。"></div>
+
+<p align="center"><em>珠海航展期間的飛行表演。</em></p>
 
 （德國之聲中文網）《日報》評論寫道，珠海航空展向世界發出了一個明確的訊號：中國已經擁有一支高度現代化的軍隊，而且仍在大規模擴充軍備。這篇題為《更快、更廉價、更大規模》的評論寫道：
 
@@ -1124,7 +1204,9 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 這樣的生產規模也充分說明，中國在工業領域的霸主地位也同樣影響著軍事領域。目前，全球貿易中流通的商品三分之一是由中國生產的。一旦發生戰爭，中國那些原本生產消費電子產品的工廠可以在極短時間內就投入武器生產。可以想像的是，中國在無人機生產方面也可能會對准盟友俄羅斯提供支援。維持 普丁戰爭機器 運轉的軍民兩用物資，現在就有很大一部分來自中國。其中包括熱成像感測器、用於製造炸藥的化工原料以及無人機發動機等等。
 
-![珠海航展上的俄羅斯展台](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80159628_605.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80159628_605.jpg&q=75" alt="珠海航展上的俄羅斯展台"></div>
+
+<p align="center"><em>珠海航展上的俄羅斯展台</em></p>
 
 目前正在中國訪問的德國外長瓦德富爾在X上寫道：『中國對俄羅斯具有影響力，中國也必須運用這種影響力促進和平。』然而，迄今為止，中國領導層在俄烏戰爭問題上的立場從未出現過變化。早在2025年，中國外長王毅同歐盟外交與安全政策高級代表卡拉斯的一次談話中就闡明了中方的立場。事後外洩的談話內容顯示，王毅表示，中國承受不了俄羅斯戰敗的後果，因為這樣一來，美國就將可以集中精力對付中國。
 
@@ -1138,7 +1220,9 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 「多年來，中國一直在推動軍隊的現代化進程，而重點則是海軍和空軍。來自美國國防部的數據顯示，中國海軍目前擁有350艘軍艦和潛艇，艦艇數量之多居全球首位。不過，美國海軍的艦艇總噸位仍遠遠超過中國。美國擁有11艘航空母艦，中國則只擁有三艘。據美國海軍學會的消息，2025年11月投入現役的『福建』號航母目前尚不具備完全的作戰能力。
 
-![中國製造的 Z-10直升機。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80159614_605.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80159614_605.jpg&q=75" alt="中國製造的 Z-10直升機。"></div>
+
+<p align="center"><em>中國製造的 Z-10直升機。</em></p>
 
 北京正在快速擴展其艦隊規模，主要目的是取得在南中國海以及針對日本和 台灣 的軍事優勢。一段時間以來，相關海域的摩擦越來越頻繁。上周六，菲律賓指責中國海警船為掩護一艘中國科研船隻，而向菲律賓船隻發射水炮，並以危險方式靠近相關船隻。中國方面承認動用了水炮，但稱中方的行動正當且克制，並表示，事發當時，科研船處在中國水域之內。
 
@@ -1164,7 +1248,9 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 《新蘇黎世報》分析文章寫道，英偉達醜聞曝光之後，華盛頓的對華鷹派正在重新佔據上風，美國的對華政策有可能整體趨於強硬。《法蘭克福匯報》評論稱，賓士下調8%薪水成本的決定遠遠不足以應對來自中國的競爭壓力，更痛苦的削減恐怕還在後頭。
 
-![12月3日，英偉達總裁黃仁勳在國會接受質詢。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80148121_605.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80148121_605.jpg&q=75" alt="12月3日，英偉達總裁黃仁勳在國會接受質詢。"></div>
+
+<p align="center"><em>12月3日，英偉達總裁黃仁勳在國會接受質詢。</em></p>
 
 （德國之聲中文網）《新蘇黎世報》分析文章寫道，英偉達醜聞給了華盛頓對華鷹派一個千載難逢的好機會，他們將借此向川普总統施壓，要求他採取更強硬的對華路線。這篇題為《英偉達醜聞壯大了國會的對華鷹派》的文章寫道：
 
@@ -1176,7 +1262,9 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 《新蘇黎世報》分析文章指出，美國可能從明年1月起明顯收緊對科技行業的監管力度，例如要求企業通報中國AI模型的使用情況，限制數據中心使用中國設備等等：
 
-![深圳亞太經合組織峰會期間，中美領導人舉行會晤。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79987742_605.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79987742_605.jpg&q=75" alt="深圳亞太經合組織峰會期間，中美領導人舉行會晤。"></div>
+
+<p align="center"><em>深圳亞太經合組織峰會期間，中美領導人舉行會晤。</em></p>
 
 「在晶片出口管制的執行力度方面，政府有極大的決策空間。在此問題上，商務部長盧特尼克一直受到廣泛批評，並將在12月17日前往國會出席聽證。白宮還釋放出訊號，表示將支持國防預算草案中的一些最新舉措，例如要求美國 晶片公司 追蹤自家晶片的實際使用地點等等。美國還計畫向荷蘭、日本等國施壓，要求他們停止向中國出口晶片製造設備。這項提案想必會在國外引發批評浪潮。
 
@@ -1208,7 +1296,9 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 台灣九合一選舉後，國民黨守住雙北，卻丟掉台中、彰化、雲林等六個縣市。有評論指出，北京透過國共高層會晤牽動台灣選情的傳統劇本已徹底失靈，甚至引發反噬；更實際的損失在基層——它過去二十年在濁水溪以南賴以運作的地方協力網路，已經難以為繼。
 
-![圖為10月26日選戰中的蔣萬安](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79954086_605.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79954086_605.jpg&q=75" alt="圖為10月26日選戰中的蔣萬安"></div>
+
+<p align="center"><em>圖為10月26日選戰中的蔣萬安</em></p>
 
 （德國之聲中文網）台灣11月28日舉行 九合一選舉 ，國民黨守住雙北，卻丟掉台中、彰化、雲林等六個縣市，民進黨縣市長席次從五席翻倍至十席。台灣《鏡報》論壇本周刊出東京大學研究員林泉忠的評論《「保鄭」卻失中台灣──九合一選後北京對台工作的四大難題》。
 
@@ -1246,7 +1336,9 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese ，看更多深入淺出的圖
 
 因緊抱紅毛猩猩玩偶而萌翻全球的日本小獼猴Punch，12月11日不幸病逝，年僅1歲多。從出生後遭母猴遺棄，到逐漸融入猴群，Punchi的成長故事牽動著無數網友的心。如今，曾給予它溫暖與安全感的玩偶「媽媽」，也陪伴它走完了生命的最後一程。
 
-![日本小獼猴Punch與猩猩玩偶](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80199086_605.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80199086_605.jpg&q=75" alt="日本小獼猴Punch與猩猩玩偶"></div>
+
+<p align="center"><em>日本小獼猴Punch與猩猩玩偶</em></p>
 
 (德國之聲中文網）因緊抱紅毛猩猩玩偶而走紅全球的 日本 小獼猴Punch，周五（12月11日）在千葉縣市川市動植物園的動物醫院病逝，年僅1歲多。消息傳出後，各國網友紛紛留言悼念。
 
@@ -1256,13 +1348,17 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese ，看更多深入淺出的圖
 
 田中甲表示：「那個一直扮演Punch母親角色的絨毛玩偶，被輕輕地放在它的遺體旁。」
 
-![飼育員與Punch](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80199219_605.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80199219_605.jpg&q=75" alt="飼育員與Punch"></div>
+
+<p align="center"><em>飼育員與Punch</em></p>
 
 Punch於2025年7月出生後遭母親遺棄，由園方人工照料。為了訓練它的抓握能力，飼育員給了它一隻來自IKEA的紅毛猩猩玩偶，代替母猴讓它依附。Punch從此與這只玩偶幾乎形影不離。隨著Punch逐漸長大，它也開始適應猴群生活。今年3月起，它逐步減少對玩偶的依賴。
 
 今年2月，園方開始在社群網站發布Punchi努力融入猴群的影片。它緊抱玩偶的模樣及成長故事打動全球無數網友，也吸引大批海內外遊客前往動物園。
 
-![大批遊客參觀動物園](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80199100_605.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80199100_605.jpg&q=75" alt="大批遊客參觀動物園"></div>
+
+<p align="center"><em>大批遊客參觀動物園</em></p>
 
 今年7月Punch滿一歲時，園方展出了來自世界各地約2500張生日賀卡。當時園方表示，Punch健康狀況良好，已逐漸克服早期遭猴群孤立的困境，能與其他猴子一起玩耍。
 

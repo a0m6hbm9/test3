@@ -6,23 +6,35 @@
 
 47人案終極上訴許可申請 官押後頒決定
 
-![47人案 終極上訴許可 隧道（Nasha Chan 攝）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F16.png&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F16.png&q=75" alt="47人案 終極上訴許可 隧道（Nasha Chan 攝）"></div>
 
-![47人案 終極上訴許可 劉偉聰（Nasha Chan 攝）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0356_01_content_02-copy-1.jpg&q=75)
+<p align="center"><em>47人案 終極上訴許可 隧道（Nasha Chan 攝）</em></p>
 
-![47人案 終極上訴許可 岑子杰 彤媽（Nasha Chan 攝）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F18.png&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0356_01_content_02-copy-1.jpg&q=75" alt="47人案 終極上訴許可 劉偉聰（Nasha Chan 攝）"></div>
+
+<p align="center"><em>47人案 終極上訴許可 劉偉聰（Nasha Chan 攝）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F18.png&q=75" alt="47人案 終極上訴許可 岑子杰 彤媽（Nasha Chan 攝）"></div>
+
+<p align="center"><em>47人案 終極上訴許可 岑子杰 彤媽（Nasha Chan 攝）</em></p>
 
 警不展示編號被裁違人權法 政府上訴
 
-![防暴警 LINK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-09-08-1.png&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-09-08-1.png&q=75" alt="防暴警 LINK"></div>
+
+<p align="center"><em>防暴警 LINK</em></p>
 
 運輸署收緊傳媒查車牌 記協提司法覆核敗訴 官接納涉公眾利益豁免付訟費
 
-![運輸署收緊傳媒查車牌 記協提司法覆核敗訴 官接納涉公眾利益 豁免付政府一方訟費](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0353_02_link_01-copy.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0353_02_link_01-copy.jpg&q=75" alt="運輸署收緊傳媒查車牌 記協提司法覆核敗訴 官接納涉公眾利益 豁免付政府一方訟費"></div>
+
+<p align="center"><em>運輸署收緊傳媒查車牌 記協提司法覆核敗訴 官接納涉公眾利益 豁免付政府一方訟費</em></p>
 
 宏福苑業主周年大會 多名業主手持票紙離場 批合安未有列出業權份數
 
-![宏福苑業主周年大會 LINK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-08-22.png&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-08-22.png&q=75" alt="宏福苑業主周年大會 LINK"></div>
+
+<p align="center"><em>宏福苑業主周年大會 LINK</em></p>
 
 宏福大火一年專題 結語：怎樣面對哀傷？
 
@@ -38,19 +50,27 @@
 
 維園刺警案｜受襲警向施襲者索償 獲判逾66萬元賠償 官：被告惡毒、傷警自尊
 
-![維園刺警案｜受襲警向施襲者索償 獲判逾66萬元賠償 官：被告惡毒、傷警自尊](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0353_05_link_01-copy.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0353_05_link_01-copy.jpg&q=75" alt="維園刺警案｜受襲警向施襲者索償 獲判逾66萬元賠償 官：被告惡毒、傷警自尊"></div>
+
+<p align="center"><em>維園刺警案｜受襲警向施襲者索償 獲判逾66萬元賠償 官：被告惡毒、傷警自尊</em></p>
 
 總督察涉醫院醉酒行為不檢 上訴得直 官：警員不禮貌挑釁 上訴人反應可理解
 
-![總督察涉醫院醉酒行為不檢 上訴得直 官：警員不禮貌挑釁 上訴人反應可理解](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0353_06_link_01-copy.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0353_06_link_01-copy.jpg&q=75" alt="總督察涉醫院醉酒行為不檢 上訴得直 官：警員不禮貌挑釁 上訴人反應可理解"></div>
+
+<p align="center"><em>總督察涉醫院醉酒行為不檢 上訴得直 官：警員不禮貌挑釁 上訴人反應可理解</em></p>
 
 石牆花遭票控未交公司文件 代表指已申結業但未獲批 官接納非牟利性質罰6500元
 
-![石牆花](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F10%2F2026-10-28-04.png&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F10%2F2026-10-28-04.png&q=75" alt="石牆花"></div>
+
+<p align="center"><em>石牆花</em></p>
 
 為撞車傷者追認207天病假 外科醫生梁金豐被裁專業失當 罰停牌6月、暫緩兩年
 
-![醫委會 醫務委員會](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F02%2FIMG_4956-4.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F02%2FIMG_4956-4.jpg&q=75" alt="醫委會 醫務委員會"></div>
+
+<p align="center"><em>醫委會 醫務委員會</em></p>
 
 > 原文出處：[《法庭線》焦點報道　2026.12.6-12.12](https://thewitnesshk.com/%e3%80%8a%e6%b3%95%e5%ba%ad%e7%b7%9a%e3%80%8b%e7%84%a6%e9%bb%9e%e5%a0%b1%e9%81%9320261261212/)｜授權：CC BY 4.0
 
@@ -116,7 +136,9 @@
 
 就讀城大的內地男子涉假冒內地「雲浮市公安局」警務人員行騙，被控串謀詐騙案，周五（11 日）踏入第四天審訊，被告完成作供。官押後至明年 1 月 22 日作結案陳詞。 控方質疑被告口供有兩個版本，兩版本皆不實，被告否認，指「香港警察對我進行了相當長時間的勸說，我才醒悟過來」，並反問「你能不能想像一個人被欺騙了 3 個月，心中那種巨大的落差感還有失落」。控方指他偽裝受害人，實際知悉並參與詐騙。被告否認。
 
-![被告梁貴和（右）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0354_01_content_01-copy.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0354_01_content_01-copy.jpg&q=75" alt="被告梁貴和（右）"></div>
+
+<p align="center"><em>被告梁貴和（右）</em></p>
 
 被告梁貴和周五繼續作供，庭上續有普通話傳譯。控方盤問他時指出，他口供有兩個版本，引述梁昨供稱 2025 年 7 月 14 日接獲「香港入境事務處」來電，對方稱他涉及詐騙案，再轉駁電話至「雲浮市公安局」錄口供，自此每天 5 次經 Microsoft Teams 向對方報到。
 
@@ -132,7 +154,9 @@
 
 控方向梁指出案情，提出 2025 年 7 月 14 日，他根本沒收到任何入境處電話，他在 VRI 和庭上的說法都並非事實。梁答，「我不同意。我剛剛說的就是那通電話不是入境事務處，我是從一個事後回顧去看，如果你問我從當時的視角，我覺得是（入境處來電）。」
 
-![梁貴和](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-11-01.png&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-11-01.png&q=75" alt="梁貴和"></div>
+
+<p align="center"><em>梁貴和</em></p>
 
 梁貴和在控方盤問下確認，Microsoft Teams 是他和「雲浮市公安局」人士，由 2025 年 7 月初接觸，至他被捕期間的唯一聯絡方式，且他的 Teams 帳戶在他的手機、電腦同步，只有他一人使用。
 
@@ -254,7 +278,9 @@
 
 梁今日供稱，9 月 30 日有警員前往城市大學與梁見面，當時他感到害怕，因「雲浮市公安局」說「有勤務人員被香港警察非法拘禁」。梁確認，「雲浮市公安局」曾提醒他對香港警察保持警惕，又稱有命案發生切忌洩露身份。
 
-![被告梁貴和（右）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0354_01_content_01-copy.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0354_01_content_01-copy.jpg&q=75" alt="被告梁貴和（右）"></div>
+
+<p align="center"><em>被告梁貴和（右）</em></p>
 
 對於被「雲浮市公安局」指控涉詐騙案，梁供稱他為了「戴罪立功」而按指示派發文件，不知道派發文件後收件人需支付金錢，他亦從未向事主或「雲浮市公安局」索取金錢。
 
@@ -298,9 +324,13 @@
 
 47 人案 11 名被告申請終極上訴許可，周四（10 日）在終院聆訊，律政司一方主張，被告方提出的議題皆非合理可辯，署理首席法官李義不同意，指傾向就 4 項法律議題批出許可，押後頒決定。8 個被告方另各自陳詞，指下級法院判決造成實質及嚴重不公。 鄭達鴻一方指，法庭不應臆測亦無權判斷，政府必不會回應「五大訴求」，從而裁斷眾人有顛覆意圖；黃碧雲、林卓廷一方指不應以政黨為基礎，裁斷兩人會無差別否決預算案；吳政亨與楊雪盈亦指下級法院就證據作出錯誤裁斷。 何桂藍一方指，《國安法》實施後，從沒任何跡象指「非法手段」意指違反《基本法》，法律不清晰造成不公。鄒家成與陳志全則分別提出下級法院未恰當考慮「謀劃」不可能性及被告真誠錯信不違法。
 
-![47人案 終極上訴許可 隧道（Nasha Chan 攝）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F16.png&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F16.png&q=75" alt="47人案 終極上訴許可 隧道（Nasha Chan 攝）"></div>
 
-![47人案 終極上訴許可 隧道](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F15.png&q=75)
+<p align="center"><em>47人案 終極上訴許可 隧道（Nasha Chan 攝）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F15.png&q=75" alt="47人案 終極上訴許可 隧道"></div>
+
+<p align="center"><em>47人案 終極上訴許可 隧道</em></p>
 
 11 名被告分別為楊雪盈、黃碧雲、鄒家成、余慧明、何桂藍、林卓廷、吳政亨、鄭達鴻、何啟明、陳志全、梁國雄。他們皆正在服刑，周四由懲教署押解到庭應訊。
 
@@ -308,7 +338,9 @@
 
 何啟明站起探頭望向律師席的劉偉聰，劉亦站起，兩人對望笑着揮手。何在終極上訴改由劉代表，兩人初選時一同參選九西。劉為同案被告，原審獲裁無罪，律政司上訴失敗後，未再就其無罪裁決提出上訴。
 
-![47人案 終極上訴許可 劉偉聰（Nasha Chan 攝）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0356_01_content_02-copy-1.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0356_01_content_02-copy-1.jpg&q=75" alt="47人案 終極上訴許可 劉偉聰（Nasha Chan 攝）"></div>
+
+<p align="center"><em>47人案 終極上訴許可 劉偉聰（Nasha Chan 攝）</em></p>
 
 ![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0356_01_sq_01-copy.jpg&q=75)
 
@@ -320,7 +352,9 @@
 
 李義即指，關引述的「梁國雄案」出自 2014 年，論述的是上訴庭和特首之間的關係，但本案是刑事檢控和立法會內務事務，且是串謀控罪。關回應指，《國安法》沒列明會把刑事控罪延展至立法會內務事務。
 
-![47人案 終極上訴許可 關文渭（Nasha Chan 攝）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0356_01_content_02-copy-5.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0356_01_content_02-copy-5.jpg&q=75" alt="47人案 終極上訴許可 關文渭（Nasha Chan 攝）"></div>
+
+<p align="center"><em>47人案 終極上訴許可 關文渭（Nasha Chan 攝）</em></p>
 
 律政司代表、高級助理刑事檢控專員劉德偉其後一併回應 5 個議題，主張全部都不是合理可辯。
 
@@ -334,7 +368,9 @@
 
 至於第五個議題，劉說當被告一方計劃執行謀劃時，便已違《基本法》，事實上已是有顛覆意圖，重申下級法院的事實裁斷正確。
 
-![47人案 終極上訴許可 劉德偉 羅天瑋（Nasha Chan 攝）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0356_01_content_03-copy-3.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0356_01_content_03-copy-3.jpg&q=75" alt="47人案 終極上訴許可 劉德偉 羅天瑋（Nasha Chan 攝）"></div>
+
+<p align="center"><em>47人案 終極上訴許可 劉德偉 羅天瑋（Nasha Chan 攝）</em></p>
 
 李義與身旁的常任法官林文瀚稍商討，約一分鐘後，李義表示，「我們認為那 4 個議題都是可供爭辯」。
 
@@ -350,7 +386,9 @@
 
 潘熙引鄭當年回應選舉主任的信件，又指鄭曾研究有關法律、讀過姬鵬飛，真誠相信啟動《基本法》機制的手段合法、只為解決紛爭，鄭既沒有意圖違法，也沒顛覆意圖，應裁定他無罪。
 
-![47人案 終極上訴許可 潘熙（Nasha Chan 攝）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0356_01_content_01-copy-2.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0356_01_content_01-copy-2.jpg&q=75" alt="47人案 終極上訴許可 潘熙（Nasha Chan 攝）"></div>
+
+<p align="center"><em>47人案 終極上訴許可 潘熙（Nasha Chan 攝）</em></p>
 
 潘熙續指，上訴庭亦錯誤基於「政府不可能同意」，而裁定爭取「五大訴求」構成顛覆意圖。本案構成「實質及嚴重的不公平情況」之處是，上訴庭認為鄭必知道政府不會同意「五大訴求」，但上訴庭的判斷涉臆測政府如何回應，不符邏輯。
 
@@ -362,7 +400,9 @@
 
 沈士文表示，初選的初心是達至「35+」、取得大多數議席，並不涉顛覆，應與法庭認為構成顛覆之處，即戴耀廷倡議的無差別否決預算案有所區分。沈又說，借用控方證人區諾軒口供，區亦認為初選被「騎劫」，因此退出。
 
-![47人案 終極上訴許可 沈士文（Nasha Chan 攝）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0356_01_content_01-copy-3.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0356_01_content_01-copy-3.jpg&q=75" alt="47人案 終極上訴許可 沈士文（Nasha Chan 攝）"></div>
+
+<p align="center"><em>47人案 終極上訴許可 沈士文（Nasha Chan 攝）</em></p>
 
 常任法官林文瀚質疑，「初選遭騎劫」是否被列為事實裁斷？沈稱沒有。
 
@@ -390,7 +430,9 @@
 
 李義質疑，關援引的案例都是早期的民事案件，例如牽涉破產，與本案非常不同。關同意，但指「有關事實原則」同時適用於民事和刑事案件。
 
-![47人案 終極上訴許可 張耀良（Nasha Chan 攝）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0356_01_content_02-copy-4.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0356_01_content_02-copy-4.jpg&q=75" alt="47人案 終極上訴許可 張耀良（Nasha Chan 攝）"></div>
+
+<p align="center"><em>47人案 終極上訴許可 張耀良（Nasha Chan 攝）</em></p>
 
 代表楊雪盈的大狀張耀良指，主要爭議原審法官定罪時，違反傳聞證供原則，因大部分針對楊的證據都只是文件，而在電子世代下，不能隨便找一份文件便得出某人有罪結論。
 
@@ -406,7 +448,9 @@
 
 林文瀚問，是否指當時法例不清晰（uncertain）？Beel 答，「不止不清楚，直頭不知」（It’s not just uncertain. It’s unknown），又指若果法例不清晰，就錯在起草人，舉例指案中花了很多時間釐清甚麼是「非法手段」，正正顯示法例的內容不清晰。
 
-![47人案 終極上訴許可 Trevor Beels（Nasha Chan 攝）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0356_01_content_03-copy-1.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0356_01_content_03-copy-1.jpg&q=75" alt="47人案 終極上訴許可 Trevor Beels（Nasha Chan 攝）"></div>
+
+<p align="center"><em>47人案 終極上訴許可 Trevor Beels（Nasha Chan 攝）</em></p>
 
 鄒家成一方：未恰當考慮不可能性
 
@@ -418,7 +462,9 @@
 
 李義一度說，這是已被上訴庭拒絕的說法，「你預期終院會怎樣說？」關答「不多」（Not much.）後，林卓廷等大笑。關緊接指，在鄒主問作供時，約有 53% 的問題是由原審法官提出，數據是以他們的筆記計算，或未必準確，但可見原審法官介入的程度。
 
-![47人案 終極上訴許可 馬維騉（Nasha Chan 攝）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0356_01_content_02-copy-2.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0356_01_content_02-copy-2.jpg&q=75" alt="47人案 終極上訴許可 馬維騉（Nasha Chan 攝）"></div>
+
+<p align="center"><em>47人案 終極上訴許可 馬維騉（Nasha Chan 攝）</em></p>
 
 陳志全由大狀馬維騉代表。馬指，陳案發時真誠錯信，他並沒有做任何受禁行為或不合法行為。
 
@@ -430,9 +476,13 @@
 
 梁國雄與妻子陳寶瑩對望，雙手做心形手勢及飛吻。何桂藍與律師說話，對媽媽單眼微笑。余慧明與律師說話，對丈夫揮手說拜拜。黃碧雲也與丈夫笑着揮手拜拜，鄭達鴻對旁聽揮手，楊雪盈向親友甜笑。何啟明與陳志全亦隨懲教人員指示離開。
 
-![47人案 終極上訴許可 劉慧卿 陳寶瑩 陳皓桓（Nasha Chan 攝）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0356_01_content_01-copy-1.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0356_01_content_01-copy-1.jpg&q=75" alt="47人案 終極上訴許可 劉慧卿 陳寶瑩 陳皓桓（Nasha Chan 攝）"></div>
 
-![47人案 終極上訴許可 岑子杰 彤媽（Nasha Chan 攝）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F18.png&q=75)
+<p align="center"><em>47人案 終極上訴許可 劉慧卿 陳寶瑩 陳皓桓（Nasha Chan 攝）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F18.png&q=75" alt="47人案 終極上訴許可 岑子杰 彤媽（Nasha Chan 攝）"></div>
+
+<p align="center"><em>47人案 終極上訴許可 岑子杰 彤媽（Nasha Chan 攝）</em></p>
 
 案件約 50 人到庭旁聽，除被告的親屬外，亦有同案已出獄的被告岑子杰、鄒幸彤母親、前民主黨主席劉慧卿、前中委莊榮輝、前支聯會常委鄧岳君等。
 
@@ -444,7 +494,9 @@
 
 阿輝又說旁聽心情複雜，「隔咗咁耐，仍然繼續審緊、都未完，好多人話 19 年到依家都隔咗咁耐，都完咗啦，都要繼續 move on 啦，但其實喺某啲方面嚟講，47 人（案）仍然審緊，其實件事都未完結嘅，所以好似好多嘢都 move on 緊，但有啲嘢好似繼續停留緊喺度。」
 
-![47人案 終極上訴許可 囚車（Nasha Chan 攝）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-10-12.png&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-10-12.png&q=75" alt="47人案 終極上訴許可 囚車（Nasha Chan 攝）"></div>
+
+<p align="center"><em>47人案 終極上訴許可 囚車（Nasha Chan 攝）</em></p>
 
 > 原文出處：[47人案終極上訴　官指傾向批許可押後頒決定　被告方力陳下級法院判決嚴重不公](https://thewitnesshk.com/47%e4%ba%ba%e6%a1%88%e7%b5%82%e6%a5%b5%e4%b8%8a%e8%a8%b4-%e5%ae%98%e6%8c%87%e5%82%be%e5%90%91%e6%89%b9%e8%a8%b1%e5%8f%af%e6%8a%bc%e5%be%8c%e9%a0%92%e6%b1%ba%e5%ae%9a-%e8%a2%ab%e5%91%8a/)｜授權：CC BY 4.0
 
@@ -462,7 +514,9 @@
 
 白天賜續指，記協提出的個案之中，最嚴重的是一名記者遭警方發射的海綿彈擊中右眼，致其右眼視力永久受損，不論法庭採納甚麼標準評估，這均達致「最低嚴重程度」，觸發當局《人權法》第 3 條下的義務；另外亦有記者遭警棍打中致指骨斷裂，這些例子顯示記者在採訪暴力示威期間，警方執勤時至少無意造成了記者受傷，雖然有記者認為這些施襲是故意，但法庭在審視個案時，毋須考慮警方的意圖。
 
-![速龍小隊](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-09-03.png&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-09-03.png&q=75" alt="速龍小隊"></div>
+
+<p align="center"><em>速龍小隊</em></p>
 
 對於上訴方指，《人權法》沒有對當局施加維持獨立調查機制的絕對義務。白天賜同意調查機制是否獨立（independent），並非一個絕對的標準，但維持有效（effective）的調查機制則是當局的義務，而根據海外案例，要達致有效的調查機制，調查機構需要獨立於受查對象，且不只是在架構上獨立，而是要實際上獨立於受查對象，在合理時間內調查、受害者有充分機會接觸調查機構等，亦是有效調查的因素。
 
@@ -474,7 +528,9 @@
 
 首席法官潘兆初再次關注，申請方認為原審法官的裁決，是否針對在 2019 年 11 月尾生效的行動呼號及「Alpha ID」系統？白天賜指接納判詞沒有列明涵蓋行動呼號生效前的時段，但相信原審在裁決時，清楚知道申請方要求法庭宣告（declaration）的範圍，涵蓋行動呼號生效前警員沒有展示警員編號的時段。
 
-![防暴警](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-09-07.png&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-09-07.png&q=75" alt="防暴警"></div>
+
+<p align="center"><em>防暴警</em></p>
 
 余若海回應陳詞時則指，記協一方力陳傳媒在示威活動上有監察角色，並不會有助記協申述其案情，因為本案牽涉的《人權法》第 3 條權利，與相關對象是否記者無關，《人權法》不會針對該對象是記者或普通人，而設有不同標準。
 

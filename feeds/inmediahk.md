@@ -288,7 +288,9 @@
 
 龐建貽（資料圖片）
 
-![龐建貽](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F54022570846_7bd09c4268_b.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F54022570846_7bd09c4268_b.jpg&q=75" alt="龐建貽"></div>
+
+<p align="center"><em>龐建貽</em></p>
 
 他重申海洋公園去年度以免費及福利門票入場人次約為92萬，而海洋公園在港人心中是「獨有的地方」，帶來不少歡樂，形容「呢啲價值好難用數字去估計」。他又引述政府經濟師估算，海洋公園對香港的附加經濟價值約18億。
 
@@ -302,13 +304,17 @@
 
 資料圖片
 
-![Panda Exhibit_2](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55585796667_65592ac194_b.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55585796667_65592ac194_b.jpg&q=75" alt="Panda Exhibit_2"></div>
+
+<p align="center"><em>Panda Exhibit_2</em></p>
 
 此外，明年開放的海洋哺乳動物館，將展示布氏鯨骨骼標本，2028年亦有新歷險主題區。加上明年是海洋公園50周年，料對入場人次有幫助。
 
 資料圖片
 
-![Marine Mammal Conservation Centre_1](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55585796647_3c9ccc0d0c_b.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55585796647_3c9ccc0d0c_b.jpg&q=75" alt="Marine Mammal Conservation Centre_1"></div>
+
+<p align="center"><em>Marine Mammal Conservation Centre_1</em></p>
 
 他又稱，Panda Friends 官方IP已與數十個品牌聯乘，令特權費在去年度有約一倍增長。未來盼與香港電影更多合作，今年萬聖節便與電影系列《陰陽路》聯乘。
 
@@ -316,7 +322,9 @@
 
 水上樂園持續虧蝕，不過由前一年度的1.48億元減少至1.46億元。收入則由8,530萬，減少近兩成至6,830萬。
 
-![DSC02644](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55273468895_35c1f6ddd7_b.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55273468895_35c1f6ddd7_b.jpg&q=75" alt="DSC02644"></div>
+
+<p align="center"><em>DSC02644</em></p>
 
 去年龐建貽曾稱「唔敢完全否定」會否關閉水上樂園，他今年則指樂園2021年才開幕「想俾多少少機會佢」，會嘗試新模式及新策略，包括引入音樂、運動等項目，在不同月份及季節接觸不同觀眾，提供「新玩法」。今年冬天較熱，水上樂園亦會繼續開放，現時是「繼續嘗試嘅階段」。
 
@@ -414,13 +422,17 @@
 
 他又提到，近年學校面對「殺校」壓力，或多或少加劇學生壓力。學校為催谷學生成績及活動，「小學殺校壓力比中學更加大，校長及老師都好緊張要谷成績、谷嗰啲活動咩都好，即係有啲嘢俾人睇，等佢可以收到學生。」
 
-![Slide24](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55698829260_3d1910a647_b.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55698829260_3d1910a647_b.jpg&q=75" alt="Slide24"></div>
+
+<p align="center"><em>Slide24</em></p>
 
 何濼生強調，不反對學生「操卷」，但如過度操練令運動及社交時間減少，屬本末倒置、犧牲下一代小朋友。
 
 嶺大STEAM教育及研究中心教授何濼生
 
-![無標題](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55697950967_4b396d7294_b.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55697950967_4b396d7294_b.jpg&q=75" alt="無標題"></div>
+
+<p align="center"><em>無標題</em></p>
 
 言語欺凌更普遍
 
@@ -428,17 +440,23 @@
 
 嶺大提供圖片
 
-![嶺大提供圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55698592129_8378f8b4d7_b.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55698592129_8378f8b4d7_b.jpg&q=75" alt="嶺大提供圖片"></div>
+
+<p align="center"><em>嶺大提供圖片</em></p>
 
 嶺大提供圖片
 
-![嶺大提供圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55698521938_a4b52e2f60_b.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55698521938_a4b52e2f60_b.jpg&q=75" alt="嶺大提供圖片"></div>
+
+<p align="center"><em>嶺大提供圖片</em></p>
 
 「校園無欺凌指數」則按年下跌1.34%，由3.72跌至3.67，小學欺凌情況普遍比中學嚴重，相比肢體欺凌，言語欺凌更為普遍。
 
 嶺大提供圖片
 
-![嶺大提供圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55697424082_817f17b596_b.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55697424082_817f17b596_b.jpg&q=75" alt="嶺大提供圖片"></div>
+
+<p align="center"><em>嶺大提供圖片</em></p>
 
 何濼生表示，壓力增加皆會令欺凌數字上升或下跌，一受不住壓力、較脆弱學生，如未能應付個人情緒，一旦讓其他人同學看見，便容易成為受欺凌對象。他籲家長教導小朋友管理個人情緒，受欺凌時採取「唔理咁多」、「唔係咁著意」，欺凌者便會放棄，「如果遇到啲蝦你嘅人，你唔好理咁多，亦都唔好驚，盡量你當冇到，咁樣其實係最好嘅方法減少欺凌」。
 
@@ -446,17 +464,23 @@
 
 此外，學童對「活在世上很有價值」認同感較去年升3.48%，由6.90微升至7.14，惟學生年級愈高，認同感則愈低。調查又指學童活動壓力急升，由去年的2.51上升至2.93，升幅達16.73%，同時學業壓力亦明顯上升，當中小四壓力較去年急升11.07%。
 
-![嶺大提供圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55698522153_cdb73c34da_b.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55698522153_cdb73c34da_b.jpg&q=75" alt="嶺大提供圖片"></div>
+
+<p align="center"><em>嶺大提供圖片</em></p>
 
 嶺大提供圖片
 
-![嶺大提供圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55698592529_528bb7b103_b.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55698592529_528bb7b103_b.jpg&q=75" alt="嶺大提供圖片"></div>
+
+<p align="center"><em>嶺大提供圖片</em></p>
 
 港大臨床醫學院兒童及青少年科學系臨床教授葉柏強指，香港學校之間的競爭加劇，認為小朋友快樂成長、全方位發展至為重要，如過於著重學術表現，反過來影響學生睡眠質素及身心健康，籲社會更重視全人培育，給予小朋友一個開心環境成長。
 
 港大臨床醫學院兒童及青少年科學系臨床教授葉柏強
 
-![港大臨床醫學院兒童及青少年科學系臨床教授葉柏強](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55699342380_16e80c90cf_b.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55699342380_16e80c90cf_b.jpg&q=75" alt="港大臨床醫學院兒童及青少年科學系臨床教授葉柏強"></div>
+
+<p align="center"><em>港大臨床醫學院兒童及青少年科學系臨床教授葉柏強</em></p>
 
 施永青指年輕員工不善與人相處
 
@@ -464,7 +488,9 @@
 
 中原地產創辦人施永青
 
-![中原地產創辦人施永青](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55697950202_363aff9109_b.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55697950202_363aff9109_b.jpg&q=75" alt="中原地產創辦人施永青"></div>
+
+<p align="center"><em>中原地產創辦人施永青</em></p>
 
 > 原文出處：[調查指學童活動壓力急升 指與追獎追排名及學校「殺校」壓力有關](https://www.inmediahk.net/node/%E6%94%BF%E7%B6%93/%E8%AA%BF%E6%9F%A5%E6%8C%87%E5%AD%B8%E7%AB%A5%E6%B4%BB%E5%8B%95%E5%A3%93%E5%8A%9B%E6%80%A5%E5%8D%87-%E6%8C%87%E8%88%87%E8%BF%BD%E7%8D%8E%E8%BF%BD%E6%8E%92%E5%90%8D%E5%8F%8A%E5%AD%B8%E6%A0%A1%E3%80%8C%E6%AE%BA%E6%A0%A1%E3%80%8D%E5%A3%93%E5%8A%9B%E6%9C%89%E9%97%9C)｜授權：未見公開授權條款（預設版權保留）
 
@@ -674,7 +700,9 @@
 
 環生局在回覆中解釋廚餘回收計分制——不論回收次數或重量多少，每日回收廚餘只會獲得50分「綠綠賞」電子積分的安排，指目的旨在鼓勵市民養成回收習慣，避免市民為賺取積分而產生額外廚餘，或把當日廚餘分多次回收。在去年11月至今年10月期間，環保署處理「一人多戶」的個案涉約1,400個「綠綠賞」帳戶。
 
-![744E41E82CCE45DBBE23A587B001506E_O](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F53594976285_b4f16375cb_b.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F53594976285_b4f16375cb_b.jpg&q=75" alt="744E41E82CCE45DBBE23A587B001506E_O"></div>
+
+<p align="center"><em>744E41E82CCE45DBBE23A587B001506E_O</em></p>
 
 局方重申該「微調方案」，並非基於財政考慮，而是望減少少數人士刻意將廚餘分為多個小份獲取較多積分，亦回應其他熱心參與回收市民提出的爭議及投訴，對實施新措施後的情況亦感滿意。局方又指，新措施主要是避免「綠綠賞」變質成單純為累積最多積分的計劃「失去原意」，實施後整體回收量大致保持平穩，反映未有影響市民回收意欲。
 
@@ -684,6 +712,8 @@
 
 環生局重申，現時回收物較多的家庭，可選擇由其中一名成員負責回收，將積分集中到其「綠綠賞」帳戶，或是把全家所有成員手機上的「綠綠賞」應用程式均登入同一名家庭成員的帳戶，任何成員回收時的積分便可集中在同一帳戶。
 
-![IMG_7167](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F50702552327_0c1ce38979_b.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F50702552327_0c1ce38979_b.jpg&q=75" alt="IMG_7167"></div>
+
+<p align="center"><em>IMG_7167</em></p>
 
 > 原文出處：[禁用二維碼截圖影響市民回收？「綠綠賞」研設家庭帳戶](https://www.inmediahk.net/node/%E4%BF%9D%E8%82%B2/%E7%A6%81%E7%94%A8%E4%BA%8C%E7%B6%AD%E7%A2%BC%E6%88%AA%E5%9C%96%E5%BD%B1%E9%9F%BF%E5%B8%82%E6%B0%91%E5%9B%9E%E6%94%B6%EF%BC%9F%E3%80%8C%E7%B6%A0%E7%B6%A0%E8%B3%9E%E3%80%8D%E7%A0%94%E8%A8%AD%E5%AE%B6%E5%BA%AD%E5%B8%B3%E6%88%B6)｜授權：未見公開授權條款（預設版權保留）

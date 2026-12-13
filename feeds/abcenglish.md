@@ -1,3 +1,23 @@
+### 'We belong': Australia's youngest MP promises to be a voice for youth
+
+*2026-12-13 04:34｜Melissa Brown and Natasha Schapova*
+
+From Pakistan to her parents' pizza shop in Melbourne's northern suburbs, new Broadmeadows MP 19-year-old Maryam Nasim says she won't take any day in Victoria's parliament for granted.
+
+> 原文出處：['We belong': Australia's youngest MP promises to be a voice for youth](https://www.abc.net.au/news/2026-12-13/maryam-nasim-broadmeadows-youngest-mp-elected-in-australia/107493900)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+### Tiger that escaped Indian zoo caught after massive search
+
+*2026-12-13 04:30*
+
+A tiger that escaped from an Indian zoo and sparked a massive search operation involving commandos, drones and elephants was caught early on Sunday, officials said.
+
+> 原文出處：[Tiger that escaped Indian zoo caught after massive search](https://www.abc.net.au/news/2026-12-13/indian-authorities-say-escaped-tiger-captured-drones-deployed/107494220)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ### Outback cheerleader eyes NFL prestige with LA Rams
 
 *2026-12-13 04:00｜Kristina Rosengren and Sarah McConnell*
@@ -88,13 +108,13 @@ Stretching over the New Year's period, the Victorian festival has become a place
 
 
 ---
-### Live: Aussies survive run-out scare but lose Inglis early on day five
+### Live: Green falls in the shadows of lunch as Black Caps dream of famous win
 
 *2026-12-13 01:52｜Chris De Silva and Henry Hanson*
 
-Cam Green and Alex Carey narrowly avoid disaster but Josh Inglis falls to a questionable shot as New Zealand chases victory on a fascinating final day in Perth. Follow live.
+Cam Green and Josh Inglis both fall in the first session as Australia looks to dig in with New Zealand chasing victory on day five in Perth. Follow live.
 
-> 原文出處：[Live: Aussies survive run-out scare but lose Inglis early on day five](https://www.abc.net.au/news/2026-12-13/live-updates-australia-vs-new-zealand-perth-test-day-five/107494002)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Live: Green falls in the shadows of lunch as Black Caps dream of famous win](https://www.abc.net.au/news/2026-12-13/live-updates-australia-vs-new-zealand-perth-test-day-five/107494002)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -138,13 +158,13 @@ Advocates and First Nations mums forced to birth off country due to doctor short
 
 
 ---
-### Live: Aussie becomes world champion as Tszyu's title fight nears
+### Live: Tszyu and Lara set to enter ring as world title goes on the line
 
 *2026-12-13 00:46｜Jon Healy*
 
 Tim Tszyu fights American Erislandy Lara in a middleweight bout on the Gold Coast for a chance to return to the ranks of world champions. Follow live.
 
-> 原文出處：[Live: Aussie becomes world champion as Tszyu's title fight nears](https://www.abc.net.au/news/2026-12-13/live-tim-tszyu-vs-erislandy-lara-boxing-fight/107492344)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Live: Tszyu and Lara set to enter ring as world title goes on the line](https://www.abc.net.au/news/2026-12-13/live-tim-tszyu-vs-erislandy-lara-boxing-fight/107492344)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -225,23 +245,3 @@ Many teens would have an e-scooter or e-bike at the top of their Christmas wish 
 Two men are dead and three people are in critical condition after attending Epik music festival last night.
 
 > 原文出處：[Two people dead, three critical after Sydney music festival](https://www.abc.net.au/news/2026-12-13/nsw-two-die-three-critically-ill-epik-music-festival-/107493830)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-### Basil variant emerges as potential holy grail weed control
-
-*2026-12-12 21:59｜Tayla Larsen*
-
-First-time Queensland mango farmers say they have stumbled across a new crop with a surprising potential use.
-
-> 原文出處：[Basil variant emerges as potential holy grail weed control](https://www.abc.net.au/news/rural/2026-12-13/holy-basil-potential-weed-control-giant-rat-tail-grass-qld/107471016)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-### Backup ambulance defibrillators rolled out as paused model investigated
-
-*2026-12-12 21:35｜Rachael Merritt*
-
-Backup defibrillators are being placed in South Australian ambulances, as the Therapeutic Goods Administration continues to investigate issues with the current model used across the country.
-
-> 原文出處：[Backup ambulance defibrillators rolled out as paused model investigated](https://www.abc.net.au/news/2026-12-13/sa-ambulance-backup-defibrillators-roll-out-begins/107488552)｜授權：版權屬澳洲廣播公司（ABC）及公眾
