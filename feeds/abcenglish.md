@@ -1,3 +1,13 @@
+### Israelis hold rival rallies over Eisenkot’s government, 30 arrested in Tel Aviv
+
+*2026-12-13 06:57｜Rex Siu*
+
+Israeli police arrest 30 people blocking Tel Aviv's main highway as they protest against the new government of Gadi Eisenkot, while a pro-government rally expresses relief at the end of Benjamin Netanyahu's time in office.
+
+> 原文出處：[Israelis hold rival rallies over Eisenkot’s government, 30 arrested in Tel Aviv](https://www.abc.net.au/news/2026-12-13/israel-reallies-eisenkot-netanyahu-tel-aviv-arrests/107494256)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ### 'We belong': Australia's youngest MP promises to be a voice for youth
 
 *2026-12-13 04:34｜Melissa Brown and Natasha Schapova*
@@ -38,13 +48,13 @@ Since the capital's beginnings, Canberra has been promoting itself to tourists a
 
 
 ---
-### US bird flu vaccine to be trialled in SA sea lions
+### New hope for sea lions threatened by bird flu, hookworm and feral cats
 
 *2026-12-13 03:27｜Matthew Ward Agius and Peta Doherty*
 
 It is hoped a bird flu vaccine developed by a US company for cattle will see positive results in Australia's endemic endangered sea lions.
 
-> 原文出處：[US bird flu vaccine to be trialled in SA sea lions](https://www.abc.net.au/news/2026-12-13/us-bird-flu-vaccine-to-be-trialled-in-sa-sea-lions/107494100)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[New hope for sea lions threatened by bird flu, hookworm and feral cats](https://www.abc.net.au/news/2026-12-13/us-bird-flu-vaccine-to-be-trialled-in-sa-sea-lions/107494100)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -88,13 +98,13 @@ There are concerns Woolworths services could stay offline for weeks. That wouldn
 
 
 ---
-### Man charged over crash that left woman, 26, with critical injuries
+### Woman, 26, in critical condition after crash, accused man faces court
 
 *2026-12-13 02:27｜Samantha Goerling*
 
 A 27-year-old man faces court after he allegedly drives into the car of a woman who police say is known to him.
 
-> 原文出處：[Man charged over crash that left woman, 26, with critical injuries](https://www.abc.net.au/news/2026-12-13/man-charged-over-serious-crash-in-morley-that-injured-woman/107494028)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Woman, 26, in critical condition after crash, accused man faces court](https://www.abc.net.au/news/2026-12-13/man-charged-over-serious-crash-in-morley-that-injured-woman/107494028)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -235,13 +245,3 @@ When Mark Tabone made a post about fire extinguishers in a Kombi lovers' Faceboo
 Many teens would have an e-scooter or e-bike at the top of their Christmas wish list. Experts say they can be dangerous and are, in many cases, illegal.
 
 > 原文出處：[Parents urged to avoid dangerous e-bikes and e-scooters as Christmas gifts](https://www.abc.net.au/news/2026-12-13/parents-urged-to-avoid-dangerous-illegal-ebikes-and-escooters/107487922)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-### Two people dead, three critical after Sydney music festival
-
-*2026-12-12 22:20*
-
-Two men are dead and three people are in critical condition after attending Epik music festival last night.
-
-> 原文出處：[Two people dead, three critical after Sydney music festival](https://www.abc.net.au/news/2026-12-13/nsw-two-die-three-critically-ill-epik-music-festival-/107493830)｜授權：版權屬澳洲廣播公司（ABC）及公眾

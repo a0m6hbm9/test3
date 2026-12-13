@@ -102,8 +102,6 @@ Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛�
 
 *2026-12-11*
 
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Beijing-Shanghai-high.jpeg?w=800&ssl=1&quality=75)
-
 巴通社北京, : 中国国家铁路集团有限公司（China Railway）表示，中国将于12月28日起实施新的全国铁路列车运行图，届时，京沪高速铁路所有高铁列车将统一使用按照时速350公里标准运行的“复兴号”动车组。
 
 根据新运行图，京沪高铁全线平均旅行速度将提高3.6%，全线旅客座席能力将增加13%。
@@ -121,12 +119,6 @@ Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛�
 新运行图还将新增80趟连接全国主要经济区域的高铁动卧列车，覆盖京津冀、长三角、粤港澳大湾区以及成渝地区，较现行运行图增加26趟。
 
 此次运行图调整正值中国持续推进高速铁路技术创新之际。目前，中国正进一步朝着实现时速400公里高铁商业化运营的目标迈进。
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-41.jpg?w=800&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-11-143953.png?w=800&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-10.51.13-AM-2048x1366-1.jpeg?w=800&ssl=1&quality=75)
 
 > 原文出處：[北京—上海高铁将再次提速，所有列车将采用时速350公里的“复兴号”动车组](https://chinese.app.com.pk/2026/12/11/35708/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
 
@@ -189,14 +181,6 @@ Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛�
 扎尔达里总统强调人权的切实落实，指出衡量承诺的真正标准在于确保遭受暴力的妇女得到保护，儿童享有不受歧视的受教育权，残疾人享有公共服务，以及所有信仰的人享有宗教自由。
 
 他强调，任何权利受到侵犯的人都必须获得司法救济和公平对待。
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-41.jpg?w=800&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-11-143953.png?w=800&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-10.51.13-AM-2048x1366-1.jpeg?w=800&ssl=1&quality=75)
-
-![](https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Beijing-Shanghai-high.jpeg?w=800&ssl=1&quality=75)
 
 > 原文出處：[总统在国际人权日重申巴基斯坦对人权的承诺](https://chinese.app.com.pk/2026/12/10/35699/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
 

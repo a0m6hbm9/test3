@@ -132,17 +132,89 @@
 
 
 ---
-### Robot Challenge Screen
+### 主教山清場｜地政總署職員、軍裝警到場　工人搬走乒乓球桌
 
-*2026-08-12 08:30*
+*2026-08-12 16:29*
 
-Checking the site connection security
+今日（12日）早上約六時半，多名地政總署職員、軍裝警圍封主教山，隨即搬運工到場搬走多年放置深水埗主教山（又稱窩仔山）的雜物，包括健身設備、單車、乒乓球桌等。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcaptcha.mysitearea.com%2Floader.svg&q=75" alt="Image 1: CDN icon"></div>
+兩天前（10日），民政署公佈「窩仔山優化計劃」，將分階段清除長年放置在深水埗主教山的違法構築物，首階段為棠蔭街山邊休憩處的山腳至山頂，次階段為近巴域街的山腳至山頂圍封。
 
-<p align="center"><em>Image 1: CDN icon</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/CW_2807-1024x683.jpeg" alt="Image 1"></div>
 
-> 原文出處：[Robot Challenge Screen](https://thecollectivehk.com/%e4%b8%bb%e6%95%99%e5%b1%b1%e6%b8%85%e5%a0%b4%ef%bd%9c%e5%9c%b0%e6%94%bf%e7%b8%bd%e7%bd%b2%e8%81%b7%e5%93%a1%e3%80%81%e8%bb%8d%e8%a3%9d%e8%ad%a6%e5%88%b0%e5%a0%b4%e3%80%80%e5%b7%a5%e4%ba%ba%e6%90%ac/)｜授權：CC BY（見官方版權聲明）
+<p align="center"><em>Image 1</em></p>
+
+目前，次階段範圍仍保留不少健身設備及神像，現場也有街坊踢毽、打乒乓波、使用健身設備等，至於棠蔭街山邊休憩處一帶，昨晚已有鐵絲網和圍板圍封，今早有保安駐守，禁止街坊進入。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/CW_2834-1024x683.jpeg" alt="Image 2"></div>
+
+<p align="center"><em>Image 2</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/CW_3017-1024x683.jpeg" alt="Image 3"></div>
+
+<p align="center"><em>Image 3</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/CW_2999-1024x683.jpeg" alt="Image 4"></div>
+
+<p align="center"><em>Image 4</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/CW_2938-1024x683.jpeg" alt="Image 5"></div>
+
+<p align="center"><em>Image 5</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/CW_2637-1024x683.jpeg" alt="Image 6"></div>
+
+<p align="center"><em>Image 6</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/CW_2292-1024x683.jpeg" alt="Image 7"></div>
+
+<p align="center"><em>Image 7</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/CW_2304-1024x683.jpeg" alt="Image 8"></div>
+
+<p align="center"><em>Image 8</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/CW_2303-1024x683.jpeg" alt="Image 9"></div>
+
+<p align="center"><em>Image 9</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/CW_2572-1024x683.jpeg" alt="Image 10"></div>
+
+<p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/CW_2651-1024x683.jpeg" alt="Image 11"></div>
+
+<p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/CW_2567-1024x683.jpeg" alt="Image 12"></div>
+
+<p align="center"><em>Image 12</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/CW_2671-1024x683.jpeg" alt="Image 13"></div>
+
+<p align="center"><em>Image 13</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/CW_2667-1024x683.jpeg" alt="Image 14"></div>
+
+<p align="center"><em>Image 14</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/CW_2495-1024x683.jpeg" alt="Image 15"></div>
+
+<p align="center"><em>Image 15</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/CW_2508-1024x683.jpeg" alt="Image 16"></div>
+
+<p align="center"><em>Image 16</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/CW_2465-1024x683.jpeg" alt="Image 17"></div>
+
+<p align="center"><em>Image 17</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2023/08/Payme-500x237.png" alt="Image 18"></div>
+
+<p align="center"><em>Image 18</em></p>
+
+> 原文出處：[主教山清場｜地政總署職員、軍裝警到場　工人搬走乒乓球桌](https://thecollectivehk.com/%e4%b8%bb%e6%95%99%e5%b1%b1%e6%b8%85%e5%a0%b4%ef%bd%9c%e5%9c%b0%e6%94%bf%e7%b8%bd%e7%bd%b2%e8%81%b7%e5%93%a1%e3%80%81%e8%bb%8d%e8%a3%9d%e8%ad%a6%e5%88%b0%e5%a0%b4%e3%80%80%e5%b7%a5%e4%ba%ba%e6%90%ac/)｜授權：CC BY（見官方版權聲明）
 
 
 ---

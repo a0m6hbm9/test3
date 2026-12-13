@@ -46,6 +46,22 @@
 
 
 ---
+### 政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀
+
+*2026-12-13 14:02*
+
+民族与宗教部12日晚在河内同越南祖国阵线中央委员会、教育与培训部联合举行2026年优秀、模范少数民族学生、大学生和青年表彰大会。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fanh-dsc-9562-7432-9336-155-5143.jpg&q=75" alt="美国“斯特赖克”M1256A1装甲车在室外展区公开展示。"></div>
+
+<p align="center"><em>美国“斯特赖克”M1256A1装甲车在室外展区公开展示。</em></p>
+
+2026年越南国际防务展多国的先进武器装备集中亮相，令观众大饱眼福
+
+> 原文出處：[政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀](https://cn.sggp.org.vn/%E6%94%BF%E5%BA%9C%E5%89%AF%E6%80%BB%E7%90%86%E8%83%A1%E5%9B%BD%E5%8B%87%E4%B8%BA%E5%90%84%E6%B0%91%E6%97%8F%E5%B9%B4%E8%BD%BB%E4%B8%80%E4%BB%A3%E5%A5%8B%E5%8F%91%E5%90%91%E4%B8%8A%E6%8F%92%E4%B8%8A%E7%BF%85%E8%86%80-post147641.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ### 越南出席二十国集团协调人会议
 
 *2026-12-13 12:13*
@@ -68,7 +84,7 @@
 
 12月13日上午，1000人及5辆装饰得五彩缤纷的花车在林同省大勒春香湖周边巡游。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fusd-15032025-01-7512-4956.jpg&q=75" alt="示意图。图：越通社"></div>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_11/usd-15032025-01-7512-4956.jpg?w=1200&ssl=1&quality=75" alt="示意图。图：越通社"></div>
 
 <p align="center"><em>示意图。图：越通社</em></p>
 
@@ -94,22 +110,6 @@
 
 
 ---
-### 越南国会主席陈青敏见证越俄油气合作协议签署
-
-*2026-12-12 21:20*
-
-据越通社特派记者报道，当地时间12日下午，在对俄罗斯进行正式访问期间，越南国会主席陈青敏在莫斯科见证了越南国家工业与能源集团旗下越南油气勘探开发总公司（PVEP）与俄罗斯ARCTIC股份公司签署合作协议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fanh-dsc-9562-7432-9336-155-5143.jpg&q=75" alt="美国“斯特赖克”M1256A1装甲车在室外展区公开展示。"></div>
-
-<p align="center"><em>美国“斯特赖克”M1256A1装甲车在室外展区公开展示。</em></p>
-
-2026年越南国际防务展多国的先进武器装备集中亮相，令观众大饱眼福
-
-> 原文出處：[越南国会主席陈青敏见证越俄油气合作协议签署](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E5%9B%BD%E4%BC%9A%E4%B8%BB%E5%B8%AD%E9%99%88%E9%9D%92%E6%95%8F%E8%A7%81%E8%AF%81%E8%B6%8A%E4%BF%84%E6%B2%B9%E6%B0%94%E5%90%88%E4%BD%9C%E5%8D%8F%E8%AE%AE%E7%AD%BE%E7%BD%B2-post147629.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
 ### 左关坊与各华人会馆值建军节探访第四海军区
 
 *2026-12-12 19:47｜更新：2026-12-12 21:52*
@@ -123,6 +123,38 @@
 胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事
 
 > 原文出處：[左关坊与各华人会馆值建军节探访第四海军区](https://cn.sggp.org.vn/%E5%B7%A6%E5%85%B3%E5%9D%8A%E4%B8%8E%E5%90%84%E5%8D%8E%E4%BA%BA%E4%BC%9A%E9%A6%86%E5%80%BC%E5%BB%BA%E5%86%9B%E8%8A%82%E6%8E%A2%E8%AE%BF%E7%AC%AC%E5%9B%9B%E6%B5%B7%E5%86%9B%E5%8C%BA-post147627.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+### 越南留华青年知识分子网络正式成立
+
+*2026-12-13 14:30*
+
+越南驻中国大使馆12月12日在北京同创始成员共同举行“越南留华青年知识分子网络”（Vietnamese Young Scholars in China – VYSC）成立仪式。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_05%2Fa0c68e1e008080ded991-4282-5714-340-8962.jpg&q=75" alt="党中央总书记、国家主席苏林与2026年VinFuture奖领奖者合影。"></div>
+
+<p align="center"><em>党中央总书记、国家主席苏林与2026年VinFuture奖领奖者合影。</em></p>
+
+党中央总书记、国家主席苏林出席2026年VinFuture全球科技奖颁奖典礼
+
+> 原文出處：[越南留华青年知识分子网络正式成立](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E7%95%99%E5%8D%8E%E9%9D%92%E5%B9%B4%E7%9F%A5%E8%AF%86%E5%88%86%E5%AD%90%E7%BD%91%E7%BB%9C%E6%AD%A3%E5%BC%8F%E6%88%90%E7%AB%8B-post147643.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+### SIU大学第三届“东方之行”文化节精彩纷呈
+
+*2026-12-13 14:08｜更新：2026-12-13 14:20*
+
+西贡国际大学（SIU）日前举行第三届“东方之行”文化节（Journey to the East），通过丰富多彩的文化体验与艺术展演，带领师生领略东方文化的独特魅力，感受不同文化的深厚底蕴。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_11_30%2Fhs-8835-9184.jpg&q=75" alt="各参赛队根据年龄和水平分为5个组别展开角逐。图自《人民军队报》"></div>
+
+<p align="center"><em>各参赛队根据年龄和水平分为5个组别展开角逐。图自《人民军队报》</em></p>
+
+2026年AIROC国际总决赛在富寿举行 6国200支队伍比拼AI与机器人
+
+> 原文出處：[SIU大学第三届“东方之行”文化节精彩纷呈](https://cn.sggp.org.vn/siu%E5%A4%A7%E5%AD%A6%E7%AC%AC%E4%B8%89%E5%B1%8A%E4%B8%9C%E6%96%B9%E4%B9%8B%E8%A1%8C%E6%96%87%E5%8C%96%E8%8A%82%E7%B2%BE%E5%BD%A9%E7%BA%B7%E5%91%88-post147642.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -212,7 +244,7 @@
 
 2026 年第11届大勒花卉节尚未正式开幕，但已有大量游客涌向大勒，享受年末的清新凉爽空气。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fusd-15032025-01-7512-4956.jpg&q=75" alt="示意图。图：越通社"></div>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_11/usd-15032025-01-7512-4956.jpg?w=1200&ssl=1&quality=75" alt="示意图。图：越通社"></div>
 
 <p align="center"><em>示意图。图：越通社</em></p>
 
@@ -238,22 +270,6 @@
 
 
 ---
-### 越南与新西兰促进城市治理与发展合作
-
-*2026-12-13 07:02*
-
-12月10日至11日，在对澳大利亚和新西兰进行工作访问期间，由河内市委员、专职国会代表团副团长陈清河率领的河内市代表团分别与越南驻新西兰大使馆、新西兰创意总部（Creative HQ）和惠灵顿市议会举行工作会谈，就民选机构的组织与运作、数字化转型和城市治理等议题交流经验，并促进河内与惠灵顿两座首都的交流合作。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fanh-dsc-9562-7432-9336-155-5143.jpg&q=75" alt="美国“斯特赖克”M1256A1装甲车在室外展区公开展示。"></div>
-
-<p align="center"><em>美国“斯特赖克”M1256A1装甲车在室外展区公开展示。</em></p>
-
-2026年越南国际防务展多国的先进武器装备集中亮相，令观众大饱眼福
-
-> 原文出處：[越南与新西兰促进城市治理与发展合作](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E4%B8%8E%E6%96%B0%E8%A5%BF%E5%85%B0%E4%BF%83%E8%BF%9B%E5%9F%8E%E5%B8%82%E6%B2%BB%E7%90%86%E4%B8%8E%E5%8F%91%E5%B1%95%E5%90%88%E4%BD%9C-post147623.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
 ### 胡志明市举行“全民建设强大、现代化国防”运动启动仪式预演
 
 *2026-12-12 15:59｜更新：2026-12-12 17:42*
@@ -276,7 +292,7 @@
 
 12月12日上午，越南政府常务副总理范家足出席了位于同奈市明兴坊的明兴工业区动工仪式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_08_04%2Fpotal-tp-ho-chi-minh-dinh-vi-doi-tac-dau-tu-fdi-the-he-moi-8887976-5065-5234.jpeg&q=75" alt="位于胡志明市新福坊的韩国晓星（Hyosung）化工厂一角 。"></div>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cqjwqcadl/2026_08_04/potal-tp-ho-chi-minh-dinh-vi-doi-tac-dau-tu-fdi-the-he-moi-8887976-5065-5234.jpeg?w=1200&ssl=1&quality=75" alt="位于胡志明市新福坊的韩国晓星（Hyosung）化工厂一角 。"></div>
 
 <p align="center"><em>位于胡志明市新福坊的韩国晓星（Hyosung）化工厂一角 。</em></p>
 
@@ -308,7 +324,7 @@
 
 除了国内国防单位展示的现代化武器装备外，2026年越南国际防务展上由各国带来的先进设备、军用车辆及武器装备阵容同样吸引了大批参观者驻足。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-len-duong-tham-du-hoi-nghi-thuong-dinh-g20-tai-hoa-ky-3547-5595.jpg&q=75" alt="越南党中央总书记、国家主席苏林启程赴美出席二十国集团峰会并在美国开展双边活动"></div>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_12/potal-tong-bi-thu-chu-tich-nuoc-to-lam-len-duong-tham-du-hoi-nghi-thuong-dinh-g20-tai-hoa-ky-3547-5595.jpg?w=1200&ssl=1&quality=75" alt="越南党中央总书记、国家主席苏林启程赴美出席二十国集团峰会并在美国开展双边活动"></div>
 
 <p align="center"><em>越南党中央总书记、国家主席苏林启程赴美出席二十国集团峰会并在美国开展双边活动</em></p>
 
@@ -350,6 +366,22 @@
 
 
 ---
+### 越南与新西兰促进城市治理与发展合作
+
+*2026-12-13 07:02*
+
+12月10日至11日，在对澳大利亚和新西兰进行工作访问期间，由河内市委员、专职国会代表团副团长陈清河率领的河内市代表团分别与越南驻新西兰大使馆、新西兰创意总部（Creative HQ）和惠灵顿市议会举行工作会谈，就民选机构的组织与运作、数字化转型和城市治理等议题交流经验，并促进河内与惠灵顿两座首都的交流合作。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fanh-dsc-9562-7432-9336-155-5143.jpg&q=75" alt="美国“斯特赖克”M1256A1装甲车在室外展区公开展示。"></div>
+
+<p align="center"><em>美国“斯特赖克”M1256A1装甲车在室外展区公开展示。</em></p>
+
+2026年越南国际防务展多国的先进武器装备集中亮相，令观众大饱眼福
+
+> 原文出處：[越南与新西兰促进城市治理与发展合作](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E4%B8%8E%E6%96%B0%E8%A5%BF%E5%85%B0%E4%BF%83%E8%BF%9B%E5%9F%8E%E5%B8%82%E6%B2%BB%E7%90%86%E4%B8%8E%E5%8F%91%E5%B1%95%E5%90%88%E4%BD%9C-post147623.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ### 越美全面战略伙伴关系持续深化 合作迎来新机遇
 
 *2026-12-13 06:33*
@@ -382,6 +414,22 @@
 
 
 ---
+### 越南国会主席陈青敏见证越俄油气合作协议签署
+
+*2026-12-12 21:20*
+
+据越通社特派记者报道，当地时间12日下午，在对俄罗斯进行正式访问期间，越南国会主席陈青敏在莫斯科见证了越南国家工业与能源集团旗下越南油气勘探开发总公司（PVEP）与俄罗斯ARCTIC股份公司签署合作协议。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fanh-dsc-9562-7432-9336-155-5143.jpg&q=75" alt="美国“斯特赖克”M1256A1装甲车在室外展区公开展示。"></div>
+
+<p align="center"><em>美国“斯特赖克”M1256A1装甲车在室外展区公开展示。</em></p>
+
+2026年越南国际防务展多国的先进武器装备集中亮相，令观众大饱眼福
+
+> 原文出處：[越南国会主席陈青敏见证越俄油气合作协议签署](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E5%9B%BD%E4%BC%9A%E4%B8%BB%E5%B8%AD%E9%99%88%E9%9D%92%E6%95%8F%E8%A7%81%E8%AF%81%E8%B6%8A%E4%BF%84%E6%B2%B9%E6%B0%94%E5%90%88%E4%BD%9C%E5%8D%8F%E8%AE%AE%E7%AD%BE%E7%BD%B2-post147629.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ### 越南2026年国际防务展赢得国际合作伙伴好评
 
 *2026-12-12 20:30*
@@ -411,38 +459,6 @@
 2026年越南国际防务展多国的先进武器装备集中亮相，令观众大饱眼福
 
 > 原文出處：[越南国会主席陈青敏会见俄越友好组织代表](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E5%9B%BD%E4%BC%9A%E4%B8%BB%E5%B8%AD%E9%99%88%E9%9D%92%E6%95%8F%E4%BC%9A%E8%A7%81%E4%BF%84%E8%B6%8A%E5%8F%8B%E5%A5%BD%E7%BB%84%E7%BB%87%E4%BB%A3%E8%A1%A8-post147628.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-### 河内、岘港多家分校关闭后，胡志明市通报Ames英语中心运营情况
-
-*2026-12-12 19:17*
-
-12月12日，胡志明市教育与培训厅通报了元康外语中心的运营情况。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_11_30/hs-8835-9184.jpg?w=1200&ssl=1&quality=75" alt="各参赛队根据年龄和水平分为5个组别展开角逐。图自《人民军队报》"></div>
-
-<p align="center"><em>各参赛队根据年龄和水平分为5个组别展开角逐。图自《人民军队报》</em></p>
-
-2026年AIROC国际总决赛在富寿举行 6国200支队伍比拼AI与机器人
-
-> 原文出處：[河内、岘港多家分校关闭后，胡志明市通报Ames英语中心运营情况](https://cn.sggp.org.vn/%E6%B2%B3%E5%86%85%E5%B2%98%E6%B8%AF%E5%A4%9A%E5%AE%B6%E5%88%86%E6%A0%A1%E5%85%B3%E9%97%AD%E5%90%8E%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E9%80%9A%E6%8A%A5ames%E8%8B%B1%E8%AF%AD%E4%B8%AD%E5%BF%83%E8%BF%90%E8%90%A5%E6%83%85%E5%86%B5-post147626.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-### 越南将进一步深化与古巴的特殊关系
-
-*2026-12-12 19:01*
-
-12月12日，越南政府总理黎明兴在政府驻地会见了来访并出席2026年越南国际防务展的古巴共产党中央政治局委员、革命武装力量部部长阿尔瓦罗·洛佩斯·米耶拉（Álvaro López Miera）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fanh-dsc-9562-7432-9336-155-5143.jpg&q=75" alt="美国“斯特赖克”M1256A1装甲车在室外展区公开展示。"></div>
-
-<p align="center"><em>美国“斯特赖克”M1256A1装甲车在室外展区公开展示。</em></p>
-
-2026年越南国际防务展多国的先进武器装备集中亮相，令观众大饱眼福
-
-> 原文出處：[越南将进一步深化与古巴的特殊关系](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E5%B0%86%E8%BF%9B%E4%B8%80%E6%AD%A5%E6%B7%B1%E5%8C%96%E4%B8%8E%E5%8F%A4%E5%B7%B4%E7%9A%84%E7%89%B9%E6%AE%8A%E5%85%B3%E7%B3%BB-post147624.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -532,7 +548,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 敬请读者关注招聘信息，欢迎有意者查询及应征。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_09_28%2Fscreenshot-2026-09-28-083207-9676-564.png&q=75" alt="西贡三十载 粤菜精髓传"></div>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/zlhnwurwq/2026_09_28/screenshot-2026-09-28-083207-9676-564.png?w=1200&ssl=1&quality=75" alt="西贡三十载 粤菜精髓传"></div>
 
 <p align="center"><em>西贡三十载 粤菜精髓传</em></p>
 
@@ -548,7 +564,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 对于喜爱越南传统滴漏咖啡的人而言，浓郁醇厚的咖啡香始终令人回味。TWOSIX COFFEE 推出纸袋滤泡咖啡，以轻巧便捷的设计，让传统咖啡融入现代生活，满足办公室、居家及旅行等不同场景的饮用需求。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_09_28%2Fscreenshot-2026-09-28-083207-9676-564.png&q=75" alt="西贡三十载 粤菜精髓传"></div>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/zlhnwurwq/2026_09_28/screenshot-2026-09-28-083207-9676-564.png?w=1200&ssl=1&quality=75" alt="西贡三十载 粤菜精髓传"></div>
 
 <p align="center"><em>西贡三十载 粤菜精髓传</em></p>
 
@@ -588,19 +604,19 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 
 ---
-### 模范少数民族青年绽放光彩
+### 河内、岘港多家分校关闭后，胡志明市通报Ames英语中心运营情况
 
-*2026-12-12 12:45｜更新：2026-12-12 12:45*
+*2026-12-12 19:17*
 
-12月12日上午，由2026年133名优秀且具代表性的少数民族大中学生及青年组成的代表团出席了向胡志明主席报功仪式、瞻仰胡志明主席陵，并在文庙—国子监举行了留名金榜仪式。表彰大会则于同日晚上在河内隆重举行。
+12月12日，胡志明市教育与培训厅通报了元康外语中心的运营情况。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_10%2F2hgb6fibrkhcgqmketgkcyjazqlbn2bhqv16-1-1184-1309jpg-5669-5136-9800-2990.jpg&q=75" alt="2026年10月，胡志明市国立大学所属人文与社会科学大学新闻与传播系师生到《西贡解放报》参观、学习和交流。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_11_30%2Fhs-8835-9184.jpg&q=75" alt="各参赛队根据年龄和水平分为5个组别展开角逐。图自《人民军队报》"></div>
 
-<p align="center"><em>2026年10月，胡志明市国立大学所属人文与社会科学大学新闻与传播系师生到《西贡解放报》参观、学习和交流。</em></p>
+<p align="center"><em>各参赛队根据年龄和水平分为5个组别展开角逐。图自《人民军队报》</em></p>
 
-《西贡解放报》、《年轻人电子报》和胡志明市广播电视台获评2026年新闻数字化转型出色等级
+2026年AIROC国际总决赛在富寿举行 6国200支队伍比拼AI与机器人
 
-> 原文出處：[模范少数民族青年绽放光彩](https://cn.sggp.org.vn/%E6%A8%A1%E8%8C%83%E5%B0%91%E6%95%B0%E6%B0%91%E6%97%8F%E9%9D%92%E5%B9%B4%E7%BB%BD%E6%94%BE%E5%85%89%E5%BD%A9-post147603.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+> 原文出處：[河内、岘港多家分校关闭后，胡志明市通报Ames英语中心运营情况](https://cn.sggp.org.vn/%E6%B2%B3%E5%86%85%E5%B2%98%E6%B8%AF%E5%A4%9A%E5%AE%B6%E5%88%86%E6%A0%A1%E5%85%B3%E9%97%AD%E5%90%8E%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E9%80%9A%E6%8A%A5ames%E8%8B%B1%E8%AF%AD%E4%B8%AD%E5%BF%83%E8%BF%90%E8%90%A5%E6%83%85%E5%86%B5-post147626.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -626,7 +642,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 据越通社报道，国际足联（FIFA）主席吉安尼·因凡蒂诺（Gianni Infantino）重申将继续陪伴并支持越南足球发展，同时同意研究关于在越南南部地区投资建设一座青少年足球学院的提议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_11%2Fpotal-hon-400-van-dong-vien-tham-du-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-9212599-2439-3430.jpg&q=75" alt="老街省文体旅游厅关于2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛的新闻发布会。图自越通社"></div>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/aoboplu/2026_12_11/potal-hon-400-van-dong-vien-tham-du-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-9212599-2439-3430.jpg?w=1200&ssl=1&quality=75" alt="老街省文体旅游厅关于2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛的新闻发布会。图自越通社"></div>
 
 <p align="center"><em>老街省文体旅游厅关于2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛的新闻发布会。图自越通社</em></p>
 
@@ -700,22 +716,6 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 
 ---
-### 越南为海外侨胞知识分子掌握核心技术创造便利条件
-
-*2026-12-10 20:27*
-
-据越通社报道，第五届全球海外越南人会议于12月9日下午正式闭幕，结束了12月8日至10日日程框架内的主要活动。众多海外侨胞知识分子建议从单纯联系转向务实科技合作，并与国家具体发展任务相结合；建立灵活的合作机制，加强全球越南裔专家队伍的联动，推动技术转让、技术自主以及高素质人才培养。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_05%2Fa0c68e1e008080ded991-4282-5714-340-8962.jpg&q=75" alt="党中央总书记、国家主席苏林与2026年VinFuture奖领奖者合影。"></div>
-
-<p align="center"><em>党中央总书记、国家主席苏林与2026年VinFuture奖领奖者合影。</em></p>
-
-党中央总书记、国家主席苏林出席2026年VinFuture全球科技奖颁奖典礼
-
-> 原文出處：[越南为海外侨胞知识分子掌握核心技术创造便利条件](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E4%B8%BA%E6%B5%B7%E5%A4%96%E4%BE%A8%E8%83%9E%E7%9F%A5%E8%AF%86%E5%88%86%E5%AD%90%E6%8E%8C%E6%8F%A1%E6%A0%B8%E5%BF%83%E6%8A%80%E6%9C%AF%E5%88%9B%E9%80%A0%E4%BE%BF%E5%88%A9%E6%9D%A1%E4%BB%B6-post147528.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
 ### 2026年越南近9000万人接受健康检查
 
 *2026-12-10 19:36*
@@ -754,7 +754,7 @@ Viettel启用两座AI专用数据中心，进一步完善数字基础设施
 
 据越通社報道，12月11日晚，以“活出精彩”为主题的2026年越南数字内容创作奖（Vietnam iContent Awards 2026）颁奖典礼在胡志明市举行，旨在表彰在数字内容创作领域表现突出、积极履行社会责任，并为传播越南文化、展现越南风土人情作出积极贡献的个人和组织。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_11_26%2Fpotal-khong-co-vung-cam-trong-quan-ly-xay-dung-giu-gin-ban-sac-lo-lo-chai-4931-5026.jpg&q=75" alt="国内外游客纷纷前来探访宣光省龙鼓乡倮倮寨的建筑风貌、自然景观与传统文化之美。图自越通社"></div>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_11_26/potal-khong-co-vung-cam-trong-quan-ly-xay-dung-giu-gin-ban-sac-lo-lo-chai-4931-5026.jpg?w=1200&ssl=1&quality=75" alt="国内外游客纷纷前来探访宣光省龙鼓乡倮倮寨的建筑风貌、自然景观与传统文化之美。图自越通社"></div>
 
 <p align="center"><em>国内外游客纷纷前来探访宣光省龙鼓乡倮倮寨的建筑风貌、自然景观与传统文化之美。图自越通社</em></p>
 
@@ -770,7 +770,7 @@ Viettel启用两座AI专用数据中心，进一步完善数字基础设施
 
 据越通社报道，为让越南文化更加贴近年轻一代，兴安省各幼儿园积极将嘲剧、民歌等传统艺术形式融入教育活动。这一做法不仅为孩子们创造了有益的活动空间，而且从幼儿时期开启了文化教育的新途径，为保护和弘扬地方文化特色作出贡献。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_11_26%2Fpotal-khong-co-vung-cam-trong-quan-ly-xay-dung-giu-gin-ban-sac-lo-lo-chai-4931-5026.jpg&q=75" alt="国内外游客纷纷前来探访宣光省龙鼓乡倮倮寨的建筑风貌、自然景观与传统文化之美。图自越通社"></div>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_11_26/potal-khong-co-vung-cam-trong-quan-ly-xay-dung-giu-gin-ban-sac-lo-lo-chai-4931-5026.jpg?w=1200&ssl=1&quality=75" alt="国内外游客纷纷前来探访宣光省龙鼓乡倮倮寨的建筑风貌、自然景观与传统文化之美。图自越通社"></div>
 
 <p align="center"><em>国内外游客纷纷前来探访宣光省龙鼓乡倮倮寨的建筑风貌、自然景观与传统文化之美。图自越通社</em></p>
 

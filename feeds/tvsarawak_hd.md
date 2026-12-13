@@ -1,8 +1,68 @@
+### 程明智：坚持做事路线 不分背景服务全民
+
+*2026-12-13 07:37*
+
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/jolok-micheal.jpg.jpeg?w=1200&ssl=1&quality=75)
+
+（诗巫13日讯）砂政党联盟（GPS）柏拉旺区议席中选议员拿督程明智表示，未来5年将全力推动诗巫发展，并积极为选区争取更多发展资源，以回应选民给予的强大委托。
+
+他指出，竞选期间一直强调，诗巫人民拥有共同目标，就是希望诗巫能够有所改变，发展得更好，成为一个更理想的城市。
+
+他说，昨晚公布的选举成绩显示，诗巫选民给予砂盟五名候选人强力支持，让他感到非常欣喜，也让团队更有信心在未来5年为诗巫作出更好的规划。
+
+程明智今早在柏拉旺选区谢票时，接受TVS记者访问时表示，砂拥有丰富资源，未来将积极争取把更多资源带到诗巫，推动当地发展，而不仅局限于柏拉旺选区。
+
+他也透露，此次柏拉旺选区的选举成绩令他相当惊讶，在106个票箱中，他成功赢下105个，唯一未能胜出的票箱也仅以3票之差落败。
+
+他认为，这反映选民对他过去5年服务表现的肯定，同时也代表人民对未来5年的发展抱有更大期待。
+
+“这是一份很大的使命，未来5年将是充满使命感的五年。选民已经表达了他们对大型发展项目的期待，而我也必须把这份强烈的民意传达给砂盟及砂政府，争取为柏拉旺分配更多、更好的发展资源，以解决当地面对的各种问题。”
+
+此外，程明智认为，此次选举成绩也反映选民不认同负面政治手段，包括污蔑、人身攻击及谩骂等口水战，更希望看到政治人物专注做事，为人民解决日常生活面对的问题。
+
+他说，未来将继续坚持以服务人民为核心的政治路线，积极与各阶层选民交流，不论对方是否曾经投票支持他，都会一视同仁。
+
+“没有所谓的政党背景或政治立场区分，所有人都可以来找我，因为我现在是柏拉旺人民的代议士，代表的是整个选区的人民。”
+
+谈及此次多数票从上届约百张增加至6805张，是否会带来更大压力时，程明智表示，自己首度参选时并没有政绩可以向选民交代，但仍获得选民支持，以约百张多数票胜出。
+
+他说，过去5年是他证明自己服务理念的机会，而此次选民给予的成绩，清楚显示人民认可他过去坚持的服务及做事路线。
+
+他强调，未来将继续按照同样的方向努力，全力以赴服务人民，以实际行动回报选民的信任。
+
+> 原文出處：[程明智：坚持做事路线 不分背景服务全民](https://www.tvsarawak.my/2026/12/13/%e7%a8%8b%e6%98%8e%e6%99%ba%ef%bc%9a%e5%9d%9a%e6%8c%81%e5%81%9a%e4%ba%8b%e8%b7%af%e7%ba%bf-%e4%b8%8d%e5%88%86%e8%83%8c%e6%99%af%e6%9c%8d%e5%8a%a1%e5%85%a8%e6%b0%91/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+### 伦乐甘榜住宅失火 妇女逃生不及葬身火海
+
+*2026-12-13 07:26*
+
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Unknown-47.jpg?w=1200&ssl=1&quality=75)
+
+（伦乐13日讯）伦乐甘榜Jangkar一间住宅今早发生火灾，一名47岁妇女被发现时已不幸葬身火海。
+
+死者为诺拉姆西雅，消拯员在展开灭火行动期间，发现她已被烧成焦尸。
+
+根据砂消拯局行动中心文告，当局于今早8时接获火灾投报，随后派遣伦乐消拯局队伍赶往现场，并于22分钟后抵达。
+
+起火单位是一间单层永久结构住宅，约有50%房屋结构被大火烧毁。
+
+文告指出，事发时屋内共有4人，其中3人及时逃生，惟女死者不幸受困火场。
+
+灭火行动期间，消拯员动用一条辅助水管及两条各长200英尺水管展开灌救。火势于上午8时45分受控，并在上午9时45分全面扑灭。
+
+死者遗体随后交由警方及卫生部处理，以采取进一步行动。
+
+> 原文出處：[伦乐甘榜住宅失火 妇女逃生不及葬身火海](https://www.tvsarawak.my/2026/12/13/%e4%bc%a6%e4%b9%90%e7%94%98%e6%a6%9c%e4%bd%8f%e5%ae%85%e5%a4%b1%e7%81%ab-%e5%a6%87%e5%a5%b3%e9%80%83%e7%94%9f%e4%b8%8d%e5%8f%8a%e8%91%ac%e8%ba%ab%e7%81%ab%e6%b5%b7/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
 ### 阿邦佐：砂依法争取权益 携联邦寻求共赢
 
 *2026-12-13 05:17*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-45-1.jpg&q=75)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-45-1.jpg?w=1200&ssl=1&quality=75)
 
 （古晋13日讯）第13届砂选举顺利落幕！砂盟成功获得人民授权，继续组成砂政府。砂盟主席拿督巴丁宜丹斯里阿邦佐哈里表示，砂政府将继续依据联邦宪法及《1963年大马建国契约》，争取和捍卫砂应有权益。
 
@@ -30,7 +90,7 @@
 
 *2026-12-13 04:51*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FUnknown-45.jpg&q=75)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Unknown-45.jpg?w=1200&ssl=1&quality=75)
 
 （古晋13日讯）砂盟主席拿督巴丁宜丹斯里阿邦佐哈里今日在砂元首敦旺朱乃迪见证下，正式宣誓就任砂总理，开启其第三个领导任期。
 
@@ -52,7 +112,7 @@
 
 *2026-12-13 04:45*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-13-at-12.17.55-PM.jpeg&q=75)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-12.17.55-PM.jpeg?w=1200&ssl=1&quality=75)
 
 （美里13日讯）砂盟史纳汀区候任议员拿督斯里李景胜在第13届砂选举中，以1万1274张多数票击败三名对手，成功捍卫史纳汀议席，迎来第七届议员任期。
 
@@ -69,50 +129,6 @@
 在本届砂选举中，李景胜共获得2万零451张选票，得票率达65.74%，其胜选多数票也从2021年砂选举的7591张，增加至本届的1万1274张，增幅达48.52%。
 
 > 原文出處：[李景胜高票实现七连任 美里史纳汀续谋发展](https://www.tvsarawak.my/2026/12/13/%e6%9d%8e%e6%99%af%e8%83%9c%e9%ab%98%e7%a5%a8%e5%ae%9e%e7%8e%b0%e4%b8%83%e8%bf%9e%e4%bb%bb-%e7%be%8e%e9%87%8c%e5%8f%b2%e7%ba%b3%e6%b1%80%e7%bb%ad%e8%b0%8b%e5%8f%91%e5%b1%95/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-### 法迪拉：凝聚联砂合作力量 加快落实MA63权益
-
-*2026-12-13 04:34*
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-13T075253.178.png&q=75)
-
-（古晋13日讯）副首相拿督阿玛法迪拉尤索夫指出，砂政府与联邦政府保持紧密合作，是推动《1963年大马建国契约》所赋予砂权益得以归还及落实的关键。
-
-他表示，凡是原本属于砂、理应享有却至今尚未落实的权益，都应归还砂。不过，争取权益并非最终目标，如何有效落实相关权益，同样是双方必须深入探讨的重要课题。
-
-法迪拉昨晚在古晋婆罗洲会展中心，与砂盟领袖观看砂选举官方成绩后，接受媒体访问时，如是指出。
-
-他续称，即使相关权益成功归还，砂政府与联邦政府仍须保持密切沟通与协调，进一步完善执行机制，尤其是部分课题涉及国际法律层面，需要双方共同研究并寻求可行的解决方案。
-
-“目前部分权益诉求已陆续获得落实，双方将继续通过协商与合作，推动其余尚未解决的权益课题取得实质性进展。”
-
-另一方面，法迪拉表示，取回砂应有权益，也是砂人民的共同期盼。
-
-他指出，砂人民意识到，砂在部分领域发展相对落后，一些原有权益也逐渐被削弱，因此希望通过落实《1963年大马建国契约》，缩小发展差距，保障砂长远利益。
-
-> 原文出處：[法迪拉：凝聚联砂合作力量 加快落实MA63权益](https://www.tvsarawak.my/2026/12/13/%e6%b3%95%e8%bf%aa%e6%8b%89%ef%bc%9a%e5%87%9d%e8%81%9a%e8%81%94%e7%a0%82%e5%90%88%e4%bd%9c%e5%8a%9b%e9%87%8f-%e5%8a%a0%e5%bf%ab%e8%90%bd%e5%ae%9ema63%e6%9d%83%e7%9b%8a/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-### 卡林：砂盟扩大议席优势 城市选区支持攀升
-
-*2026-12-13 04:26*
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-13T075544.105.png&q=75)
-
-（古晋13日讯）砂盟在第13届砂选举中赢得77个议席，较2021年砂选举增加一席。砂土保党宣传主任拿督斯里阿都卡林指出，砂盟不仅扩大整体议席优势，在部分城市选区的得票表现也显著提升，反映城市选民，尤其是华裔选民，对砂盟支持进一步增强。
-
-阿都卡林表示，砂盟在本届选举中的表现优于上届选举，从五年前赢得76席增至如今的77席，显示砂盟依然获得广大人民信任与支持，也反映选民对砂总理领导及砂盟施政方向的肯定。
-
-“本届选举另一值得关注的现象，是砂盟在多个华裔选民占多数的城市选区取得亮眼成绩，包括峇旺阿山、柏拉旺及武吉阿瑟。”
-
-他以柏拉旺选区为例指出，砂盟在2021年砂选举中仅以约100张多数票险胜，而本届选举的多数票则大幅攀升至6805张，选情出现明显变化。
-
-阿都卡林认为，这一选举成绩反映城市选区的政治支持格局有所转变，尤其是华裔选民对砂盟支持度明显提升。
-
-> 原文出處：[卡林：砂盟扩大议席优势 城市选区支持攀升](https://www.tvsarawak.my/2026/12/13/%e5%8d%a1%e6%9e%97%ef%bc%9a%e7%a0%82%e7%9b%9f%e6%89%a9%e5%a4%a7%e8%ae%ae%e5%b8%ad%e4%bc%98%e5%8a%bf-%e5%9f%8e%e5%b8%82%e9%80%89%e5%8c%ba%e6%94%af%e6%8c%81%e6%94%80%e5%8d%87/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
@@ -236,22 +252,26 @@ Selesai mengundi, kedua-duanya akan kembali ke tempat kerja masing-masing, denga
 
 
 ---
-### 峇卡拉兰国小选票箱 乘直升机运抵计票中心
+### Keputusan Belaga ditangguh esok susulan satu peti undi belum tiba
 
-*2026-12-12 08:58*
+*2026-12-12 13:31｜更新：2026-12-12 13:32*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/heli.sarawak.jpg-e1797062848634.jpeg?w=1200&ssl=1&quality=75)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Unknown-42.jpg?w=1200&ssl=1&quality=75)
 
-（老越12日讯）峇卡拉兰国民小学的选票箱，今天下午率先乘坐直升机，运抵老越室内体育馆的峇卡拉兰议席计票中心。
+BELAGA, 12 Dis: Keputusan rasmi bagi kerusi Dewan Undangan Negeri (DUN) Belaga pada Pilihan Raya Umum (PRU) DUN Sarawak Ke-13 ditangguhkan esok, Ahad (13 Disember), berikutan sebuah daripada keseluruhan 49 peti undi masih belum tiba di Pusat Penjumlahan Rasmi Undi (PPRU).
 
-选票箱由3名选举委员会工作人员及1名警员随行护送，于下午3时16分降落在体育馆足球场，这也是该选区首个抵达的票箱。
+Pegawai Pengurus Pilihan Raya bagi DUN Belaga, Bidah Lujah memaklumkan sebanyak 48 daripada keseluruhan 49 peti undi telah diterima di PPRU setakat pukul 9 malam ini.
 
-据了解，另一架直升机也将负责运送来自弄瑟玛都国小的投票箱，预计于下午4时10分抵达。
+“Sehingga jam 9 malam, sebanyak 48 daripada 49 peti undi telah diterima oleh Pegawai Pengurus di Pusat Penjumlahan Rasmi Undi,” menurut kenyataan itu.
 
-这两个投票中心是本届砂选举唯一采用空运方式运送选票的地点，其余19个投票中心则通过陆路运送。
+Bagaimanapun, sebuah lagi peti undi dari Pusat Mengundi Rumah Gendang Sg Pila, Metah Merit masih belum dapat dibawa ke pusat penjumlahan berikutan faktor keselamatan petugas dan kekangan logistik.
 
-另一方面，来自马来西亚伊斯兰培训学院老越分院（ILIM）的投票箱，于下午3时44分抵达官方计票中心，成为第二个送抵的选票箱。
+“Peti undi berkenaan masih tidak dapat dibawa ke PPRU berikutan isu keselamatan petugas dan logistik, memandangkan tiada akses jalan darat yang boleh digunakan,” katanya semasa mengumumkan keputusan PRU DUN Belaga, pada Sabtu
 
-峇卡拉兰议席本届共有1万4743名注册选民。截至下午3时53分，已有6306名选民完成投票，投票率为35.03%。
+Sehubungan itu, keputusan keseluruhan bagi kerusi DUN Belaga hanya akan diumumkan pada Ahad, 13 Disember.
 
-> 原文出處：[峇卡拉兰国小选票箱 乘直升机运抵计票中心](https://www.tvsarawak.my/2026/12/12/%e5%b3%87%e5%8d%a1%e6%8b%89%e5%85%b0%e5%9b%bd%e5%b0%8f%e9%80%89%e7%a5%a8%e7%ae%b1-%e4%b9%98%e7%9b%b4%e5%8d%87%e6%9c%ba%e8%bf%90%e6%8a%b5%e8%ae%a1%e7%a5%a8%e4%b8%ad%e5%bf%83/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+Penangguhan tersebut dibuat selaras dengan Peraturan 25A(3), Peraturan-Peraturan Pilihan Raya (Perjalanan Pilihan Raya) 1981.
+
+Kerusi berkenaan menyaksikan pertandingan dua penjuru antara calon Gabungan Parti Sarawak (GPS), Datuk Liwan Lagang dan calon Parti Bansa Dayak Sarawak (PBDS), Richard Saging. -TVS
+
+> 原文出處：[Keputusan Belaga ditangguh esok susulan satu peti undi belum tiba](https://www.tvsarawak.my/2026/12/12/keputusan-belaga-ditangguh-esok-susulan-satu-peti-undi-belum-tiba/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾

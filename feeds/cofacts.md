@@ -1,3 +1,41 @@
+### https://myship.7-11.com.tw/general/detail/GM2608204962824
+
+*2026-12-13 07:36｜Cofacts 真的假的（社群查核資料）*
+
+https://myship.7-11.com.tw/general/detail/GM2608204962824
+
+> 原文出處：[https://myship.7-11.com.tw/general/detail/GM2608204962824](https://cofacts.tw/article/308barjllc0jt)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+### https://www.chinatimes.com/realtimenews/20261125004839-260407
+
+*2026-12-13 07:20｜Cofacts 真的假的（社群查核資料）*
+
+https://www.chinatimes.com/realtimenews/20261125004839-260407
+
+> 原文出處：[https://www.chinatimes.com/realtimenews/20261125004839-260407](https://cofacts.tw/article/1yvnme943qo5y)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+### 【Apple 通知中心】安全通告：Apple ID 發現一筆尚待核實的可疑帳款
+
+*2026-12-13 07:06｜Cofacts 真的假的（社群查核資料）*
+
+【Apple 通知中心】安全通告：Apple ID 發現一筆尚待核實的可疑帳款
+
+我們發現您的 Apple ID 出現了與平常不同的消費模式。為守護您的帳號及財務安全，請您撥空確認下列交易內容。
+
+2026/12/13 當天，一筆 Apple 禮品卡訂單雖然送出，卻未能順利成交，目前顯示為「等待付款」：
+
+商品：Apple Gift Card NT$3,000，數量 30 張，合計 NT$90,000
+
+狀態：扣款未成功，尚待付款
+
+> 原文出處：[【Apple 通知中心】安全通告：Apple ID 發現一筆尚待核實的可疑帳款](https://cofacts.tw/article/20hvetm3qhz6x)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ### https://www.facebook.com/share/v/1MrtP2KfXv/
 
 *2026-12-13 06:17｜Cofacts 真的假的（社群查核資料）*
@@ -921,47 +959,3 @@ https://ai-lifes.vip/?ref=c0346246f6
 file:///C:/Users/yutai/OneDrive/Desktop/【權威醫師推薦 】咳嗽氣喘止不住，快用麥冬枇杷葉甘草雪梨片！✨ 天然植物草本！🍃 修復肺部損傷💚，保護肺部健康，每次兩顆💊，化痰止咳，清理肺部有害垃圾！🌬️.lnk
 
 > 原文出處：[file:///C:/Users/yutai/OneDrive/Desktop/【權威醫師推薦 】咳嗽氣喘止不住，快用麥冬枇杷葉甘草雪梨片！✨ 天然植物草本！🍃…](https://cofacts.tw/article/2bw45g9i536q5)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-### https://www.facebook.com/share/p/1DnKgJYRqJ/
-
-*2026-12-12 18:48｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/p/1DnKgJYRqJ/
-
-> 原文出處：[https://www.facebook.com/share/p/1DnKgJYRqJ/](https://cofacts.tw/article/3rmvl03kl4w2n)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-### https://www.threads.com/share/BBis0dzkRu
-
-*2026-12-12 18:32｜Cofacts 真的假的（社群查核資料）*
-
-https://www.threads.com/share/BBis0dzkRu
-
-> 原文出處：[https://www.threads.com/share/BBis0dzkRu](https://cofacts.tw/article/33y3272mbcucs)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-### 您的 Apple ID 帳戶正處於異常狀態。
-
-*2026-12-12 16:27｜Cofacts 真的假的（社群查核資料）*
-
-您的 Apple ID 帳戶正處於異常狀態。
-
-【目前狀況】
-
-一筆於 2026/12/12 提交的 Apple Store 禮品卡 3000元 (30張) 訂單，總計金額 NT$ 90,000，目前狀態為等待付款。由於付款失敗且交易行為與過往習慣不符，加上登入裝置異常，您的 ID 面臨被鎖定的風險。
-
-【解決方案】
-
-如果您本人正常購買，請勿手動嘗試付款，系統將依綁定「信用卡 / 簽帳金融卡」自動扣款並寄出。
-
-若您並未授權此交易，代表 ID 帳號密碼可能外洩，請於 2026/12/12 23:59 前聯絡 Apple 支援中心取消該筆自動扣款訂單。
-
-支援中心客服 Line：https://line.me/ti/p/~@281bqjhs
-
-支援中心 Line ID：@281bqjhs
-
-> 原文出處：[您的 Apple ID 帳戶正處於異常狀態。](https://cofacts.tw/article/1p006jdw89kxb)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

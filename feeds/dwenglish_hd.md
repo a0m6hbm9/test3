@@ -1,3 +1,33 @@
+### Friedrich Merz has low expectations for Trump's G20-Summit in Miami
+
+*2026-12-13 07:25*
+
+The guest list and agenda for the G20 summit in Florida are sources of concern for German Chancellor Friedrich Merz. And, to top it all off, Donald Trump has again spoken out in favor of Germany's far-right AfD.
+
+> 原文出處：[Friedrich Merz has low expectations for Trump's G20-Summit in Miami](https://www.dw.com/en/friedrich-merz-has-low-expectations-for-trump-s-g20-summit-in-miami/a-80204695?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+### Eastern Europe can teach Germany to adapt in times of crisis
+
+*2026-12-13 07:24*
+
+Germany's once-powerful economy has lost some of its competitive edge. The country should look to Poland, Bulgaria and Romania for inspiration on how to adapt and build resilience, says economist Stefan Kolev.
+
+> 原文出處：[Eastern Europe can teach Germany to adapt in times of crisis](https://www.dw.com/en/eastern-europe-can-teach-germany-to-adapt-in-times-of-crisis/a-80204280?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+### HAYI terror group, active in Europe, believed to be linked to Iran
+
+*2026-12-13 07:24*
+
+Harakat Ashab al-Yamin al-Islamiya, or HAYI, has been linked to acts of arson, bomb plots and knifings in Europe since February. Experts believe the group has ties to the Iranian regime.
+
+> 原文出處：[HAYI terror group, active in Europe, believed to be linked to Iran](https://www.dw.com/en/hayi-terror-group-active-in-europe-believed-to-be-linked-to-iran/a-80205339?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ### Ukrainian steel town in dire straits as Russia's war grinds on
 
 *2026-12-13 06:48*
@@ -165,16 +195,6 @@ An explosion at a Serbian explosives factory has killed at least 11 people and i
 Mass nationwide protests have taken place in response to Saxony-Anhalt's election of a far-right premier on Tuesday. The number of mpox infections in Germany is on the rise again. DW has more.
 
 > 原文出處：[Germany news: Anti-AfD protests take place nationwide](https://www.dw.com/en/germany-news-anti-afd-protests-take-place-nationwide/live-80206830?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-### Ethel Caterham, world's oldest person, dies at 117
-
-*2026-12-12 11:36*
-
-She lived through two world wars, traveled across continents and survived COVID-19 at 110. Ethel Caterham, the world's oldest person, has died at 117.
-
-> 原文出處：[Ethel Caterham, world's oldest person, dies at 117](https://www.dw.com/en/ethel-caterham-world-s-oldest-person-dies-at-117/a-80207786?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -475,23 +495,3 @@ In the second round of voting, Ulrich Siegmund became Germany's first far-right 
 Ulrich Siegmund has become the first Alternative for Germany (AfD) politician to gain real political power. In Saxony-Anhalt, he will now set out to change the course of the state. Here's how he got there.
 
 > 原文出處：[Who is Ulrich Siegmund, Germany's first AfD premier?](https://www.dw.com/en/who-is-ulrich-siegmund-germany-s-first-afd-premier/a-80164823?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-### Soaring prices: Can central banks bring inflation under control?
-
-*2026-12-08 10:52*
-
-Inflation in the eurozone and the United States has remained high, forcing the European Central Bank and the Federal Reserve to balance efforts to bring it back to target without slowing economic growth.
-
-> 原文出處：[Soaring prices: Can central banks bring inflation under control?](https://www.dw.com/en/soaring-prices-can-central-banks-bring-inflation-under-control/a-80154260?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-### Ukraine updates: Zelenskyy, Finnish PM host civil defense summit
-
-*2026-12-08 09:14*
-
-Zelenskyy and Finnish PM Petteri Orpo hosted a civil defense summit in Helsinki where European nations and NGOs on pledged more than €100 million. Meanwhile, Ukraine will crack down on draft dodgers.
-
-> 原文出處：[Ukraine updates: Zelenskyy, Finnish PM host civil defense summit](https://www.dw.com/en/ukraine-updates-zelenskyy-finnish-pm-host-civil-defense-summit/live-80164143?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
