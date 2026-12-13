@@ -92,7 +92,7 @@ There are concerns Woolworths services could stay offline for weeks. That wouldn
 
 *2026-12-13 02:27｜Samantha Goerling*
 
-A 27-year-old man is due to face court today after he allegedly drove into the car of a woman who police say is known to him.
+A 27-year-old man faces court after he allegedly drives into the car of a woman who police say is known to him.
 
 > 原文出處：[Man charged over crash that left woman, 26, with critical injuries](https://www.abc.net.au/news/2026-12-13/man-charged-over-serious-crash-in-morley-that-injured-woman/107494028)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 

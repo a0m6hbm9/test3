@@ -1,3 +1,13 @@
+### https://news.cnyes.com/news/id/6691708
+
+*2026-12-13 06:14｜Cofacts 真的假的（社群查核資料）*
+
+https://news.cnyes.com/news/id/6691708
+
+> 原文出處：[https://news.cnyes.com/news/id/6691708](https://cofacts.tw/article/23h3an8uap28z)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ### 有錢能使鬼推磨，這個禮拜跟對岸的某雲端大公司的小兄弟吃飯。
 
 *2026-12-13 05:59｜Cofacts 真的假的（社群查核資料）*
@@ -985,51 +995,3 @@ GM5504580694
 25
 
 > 原文出處：[12:10](https://cofacts.tw/article/CjkLa6IBEY7yIwhpvZjO)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-### 12:16
-
-*2026-12-12 16:17｜Cofacts 真的假的（社群查核資料）*
-
-12:16
-
-goods.famiport.com.nsdbvr.top
-
-Threads
-
-24
-
-FamilyMart 全家便利商店
-
-訂單鎖定提示
-
-系統偵測到異常,訂單已被暫時鎖定
-
-結帳失敗!
-
-系統偵測到買家未通過【實名認證】導致訂單被鎖定。
-
-請點擊聯繫線上客服進行解除,超時將視為風險交易做
-
-永久凍結。
-
-訂單資訊
-
-訂單編號
-
-GM5504580694
-
-訂單時間
-
-2026-12-13 00:09:40
-
-商品名稱
-
-取貨付款60
-
-LINE
-
-聯絡線上客服
-
-> 原文出處：[12:16](https://cofacts.tw/article/CTkLa6IBEY7yIwhpvZjF)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

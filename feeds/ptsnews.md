@@ -88,108 +88,6 @@
 
 
 ---
-### 全美上百城市為梁傑財討公道 親屬預計12/18出席葬禮 ｜ 公視新聞 PNN
-
-*2026-12-13 13:00｜更新：2026-12-13 13:35*
-
-42歲華裔移民廚師梁傑財，深夜下班後遭3名非裔青少年暴力攻擊致死，激起亞裔與社會集體憤慨。12日有上百個城市串聯，舉行全美梁傑財紀念日集會以及守夜活動，要求徹底究責伸張正義、族群團結，以及改善公共安全，梁傑財的十多名親友家屬，也在同一天抵達美國。
-
-示威群眾說，「為梁傑財伸張正義，停止仇視亞裔。」
-
-12日的全美梁傑財紀念日集會，從東岸到西岸，有上百個城市社區共同響應，紐約市、華盛頓特區、舊金山與洛杉磯等亞裔群聚的大都市，都有數千人參與。他們不滿亞裔族群因為溫和守規矩，經常被視為搶劫或言語甚至暴力霸凌對象，高舉「亞洲人的命也是命」、「我們都是梁傑財」、「我們要平安回家」等標語，為遭惡少兇殘攻擊而斷送性命的梁傑財討公道。
-
-紐約州眾議員李榮恩說，「我們今天站出來這裡，讓他們聽見我們的聲音，我們會反擊。」
-
-紐約參與者范女士指出，「我希望我的孩子們學會保護自己，我希望他們能親眼看看亞裔社群經歷了些什麼。」
-
-亞裔眾多的加拿大，有10多個城市舉行抗議與追悼活動，另外倫敦、柏林、巴黎等大城市也都有相關活動。
-
-12日梁傑財的姊姊、前妻、11歲兒子等14名家屬已經從中國抵達美國，參加了晚間布魯克林的守夜活動，並將出席18號的葬禮。多日為梁傑財奔走的表弟吳繼明，感謝全美與國際的關注，呼籲民眾團結。他為梁傑財家屬發起的網路募款，金額已經突破1220萬美元，成為Gofundme平台今年最大的募款案，梁傑財身後的法律訴訟費用，與親屬生活已經有所保障。
-
-> 原文出處：[全美上百城市為梁傑財討公道 親屬預計12/18出席葬禮 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839821)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-### 台中2男開車撞民宅討債釀火警 屋內3女逃生其中1人墜樓骨折 ｜ 公視新聞 PNN
-
-*2026-12-13 12:09｜更新：2026-12-13 13:35*
-
-台中市南屯區發生暴力討債案件，2名男子因債務糾紛，10日晚間開車衝撞債務人女友住處，還點燃鞭炮引發火警。屋內3名女子急忙逃生，其中1人不慎墜樓骨折，目前仍住院治療。警方12日將2名嫌犯查緝到案，依殺人未遂、恐嚇，及公共危險等罪嫌送辦。
-
-民眾手機拍下，民宅一樓突然竄出猛烈火煙，受困在二樓陽台的女子一時心急，爬上遮雨棚往外逃生，沒想到卻在慌亂中失足重重跌落地面，讓目擊鄰居嚇一大跳。
-
-「唉唷不要跳啦，你們不要跳，我報警了。」
-
-這起事故中，墜樓的王姓女子因為粉碎性骨折及臉部撕裂傷，目前還在醫院治療觀察，另外2名女子則分別受到多處擦挫傷。
-
-警方調查，吳姓男子與蔡姓男子，因為與郭姓男子有債務糾紛，10日凌晨開車前往郭男的女友，位在南屯區東興路的住處尋人，先是倒車衝撞一樓鐵捲門，接著下車潑灑油漆，還點燃鞭炮，結果引燃門口堆放的廢紙箱，民宅一樓陷入大火，兩人隨後駕車逃逸。
-
-附近鄰居指出，「都很大聲，看到火花後趕快跑下來，看到之後就報警，報警然後看到有火。」
-
-附近鄰居說，「（嫌犯開車）撞鐵門然後發出聲響，對呀，應該是有潑汽油吧。」
-
-警方隨即成立專案小組，並報請檢察官指揮偵辦，透過調閱周邊路口監視器一路追查，迅速鎖定吳姓與蔡姓2名嫌犯身分，隨即循線將兩人查緝到案，並查扣涉案車輛。
-
-台中市警局第四分局南屯派出所副所長黃冠瑋說表示，「立即調閱監視器追查，於案發當日晚間迅速查緝吳、蔡2名犯嫌到案，並查扣涉案車輛。」
-
-2名嫌犯在警方偵訊後，依殺人未遂、恐嚇及公共危險等罪嫌，移送台中地檢署偵辦，並建請檢方聲請羈押，是否還有其他共犯，警方也持續調查釐清。
-
-> 原文出處：[台中2男開車撞民宅討債釀火警 屋內3女逃生其中1人墜樓骨折 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839819)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-### 四語共響美食音樂祭兩廳院登場 促進東南亞文化交流 ｜ 公視新聞 PNN
-
-*2026-12-13 13:21｜更新：2026-12-13 13:35*
-
-目前在台移工已超過92萬人，如何讓移工更融入台灣社會。今（13）日在兩廳院廣場舉辦「四語共響」美食音樂祭，集結東南亞等4國移工及外籍生，透過美食和音樂，拉近彼此距離。
-
-泰式奶茶、鮮綠色的香蘭糕，還有印尼傳統小吃，以及東南亞的傳統服飾攤位，「四語共響」美食音樂祭13日在兩廳院廣場登場，匯聚越南、印尼、菲律賓、泰國的移民、移工與外籍生社群，也吸引遊客駐足。參與會的移工社群也都希望借這個機會，促進文化交流，讓台灣人更認識東南亞移工，減少隔閡。
-
-越南冷凍空調製造人員梅國康指出，「外國技術人力的時候要透過（工作滿）5年，然後再加了一些的薪水或是那個證照，才可以申請成永久居留證，所以我希望的話是條件可以比較早有一個好的方案。」
-
-從越南來台就業的國康，一待就是12年。台灣因為人口老化和少子女化，缺工問題加劇，國康指出，政府有逐步放寬對外籍移工的限制，在台的外籍工作者發展協會等單位，也持續提供中文教學、文化溝通的相關課程，希望讓移工更融入台灣社會。截至10月，在台移工已經有約92萬，如何進一步讓不同族群的文化被台灣人認識、促進族群間的交流，也成為重要課題。
-
-中華民國外籍人士關懷服務協會人員Nana分享，「這個App給外籍朋友使用，因為有一些他們都不知道從哪裡找一些新聞，或是有一些地方好玩的，有什麼活動在台灣的。」
-
-服務協會表示，數位工具可以讓來台的外籍學生更方便找到合適、合格的工作機會，也可以協助台灣雇主有效媒合人力，同時了解不同背景的移工有哪些生活習慣。
-
-總統賴清德表示，「政府會透過制度化保障，進一步完善新住民們在生活、就業文化，以及公共參與等各面向的權益。」
-
-總統賴清德也提到，政府將新住民父母的探視期限，從半年延長到一年，希望提供新住民更好的勞動條件。
-
-而目前移工在台累計工作年限最長是12年，看護工則可以向勞動部申請評點機制，符合條件的看護工，就能將累計工作期間延長至14年，以此搭配留才久用政策，鼓勵長期發展。
-
-> 原文出處：[四語共響美食音樂祭兩廳院登場 促進東南亞文化交流 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839818)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-### 壽山動物園孟加拉虎寶寶滿周歲 遊客「扮老虎」可免費入園 ｜ 公視新聞 PNN
-
-*2026-12-13 13:14｜更新：2026-12-13 13:34*
-
-高雄壽山動物園一對孟加拉虎，去年生下幼虎「小虎」，即將在19日迎來1歲生日。園方特別舉辦一系列慶生活動，希望讓民眾更了解孟加拉虎的生活習性，也加深野生動物保育觀念。
-
-可愛的小虎一有動靜，小朋友就很興奮，想要多看幾眼認識牠。「小虎」是園區內2隻孟加拉虎交配後，在去（2026）年12月19日誕生。自從「小虎」在今年11月公開亮相後，就吸引很多虎迷探訪，園方人員表示，有些遊客一開園，就直接衝往小虎活動的區域。
-
-國小五年級生傅同學說，「牠有點像我媽媽家的小貓，睡得很可愛。」
-
-國中二年級生孫同學表示，「很可愛的保育類動物，能生出第二代在這個動物園，非常的高興能看到。」
-
-小虎是壽山動物園時隔十多年後，有大型貓科動物復育成功，當時園方採24小時輪班照顧，讓小虎穩定成長。
-
-高雄壽山動物園主任莊絢智說，「小虎牠其實是我們人工帶大的，所以其實牠對於我們人是相對非常的比較友善且好奇，那我們也輪流提供不同的一些行為豐富化環境的一些玩具，讓牠可以去嘗試。」
-
-園方增設棲架平台，鼓勵小虎平時多攀爬探索，目前只安排小虎在上午時段和遊客見面。園區也為小虎舉辦「慶生派對」系列活動，從12月19日開始的連續兩週末，只要遊客變裝老虎，就可免費入園。
-
-遊客孫先生說，「就是媽媽有Google說有一隻小老虎，所以也是特別來這邊，大家一起為牠祝福生日快樂。」
-
-「小虎」是壽山動物園保育團隊悉心照養的成果，園方期待民眾在親近小虎的過程中，認識孟加拉虎生活習性和相關保育議題，把對動物的喜愛轉為關懷保育的實際行動，也讓動物園成為生命教育的重要場所。
-
-> 原文出處：[壽山動物園孟加拉虎寶寶滿周歲 遊客「扮老虎」可免費入園 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839817)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
 ### 塞爾維亞炸藥廠連環爆 釀11死逾1700傷 ｜ 公視新聞 PNN
 
 *2026-12-13 11:08｜更新：2026-12-13 11:20*
@@ -1251,3 +1149,83 @@ Beban psikologis yang sangat berat di lingkungan kerja , tak jarang mendorong se
 Mendapatkan bos yang tidak bagus tidak baik, kerja tidak ada istirahat kita putus asa sudah bicara dengan agen , yaaaa cuma bilang sabar - sabar ..untuk para PMI seburuk apapun keadaanmu di rumah majikan jangan pernah berfikir untuk kabur karena kabur hanya memperburuk keadaan dan tindakan tersebut jurstru akan menghilangkan status legal kalian.
 
 > 原文出處：[24小時待命的背後：看護移工在台灣偏鄉照護中的孤獨與心理困境 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839663)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+### 以船為家的漁工：把生活留在海上，把希望寄回印尼 ｜ 公視新聞 PNN
+
+*2026-12-11 17:39｜更新：2026-12-11 17:52*
+
+離鄉背井的在台印尼漁工，除了必須承受高強度的海上作業，居住環境同樣是一大考驗。由於陸地上缺乏專屬的住宿空間，部分漁工的日常便直接緊繫在船艙裡。這種「以船為家」的生活型態，是多數遠洋漁業的常態。根據同為來台打拚的移工Amini的觀察，對許多漁工而言，這不僅是妥協，也是一種務實的抉擇——相較於在岸上額外租屋，留宿船上能省下可觀開銷，也能在隨時出海的節奏中迅速上工。透過壓縮自己的生活空間，他們得以將有限的血汗錢留給遠方，一肩扛起印尼家人的生活重擔。
+
+台灣是印尼移工重要的海外工作目的地，其中遠洋漁業更有大量印尼籍船員投入。然而，對許多印尼漁工而言，來台工作除了面對勞動條件與收入問題，還有一個經常被忽略的處境：當漁船沒有出海時，他們究竟住在哪裡？
+
+由於缺乏固定的陸上宿舍，不少印尼漁工只能長期以漁船作為生活空間。船艙不僅是工作場所，也必須兼作設備存放、睡眠與休息的地方。部分船員表示，從招募階段就已經知道來台工作必須住在船上，對他們而言，這似乎已成為工作的一部分。加上住在船上不必負擔房租，還能節省開銷、方便隨時出海，因此有人認為這樣的生活並無不妥。
+
+然而，海員援助組織「海星聖母」（Stella Maris）指出，漁工接受船上生活，未必代表他們真正擁有選擇。當工作場所同時成為居住空間，魚腥味、有限的生活環境，以及工作與休息難以區隔等問題，都可能影響身心健康。尤其遇到颱風或海象惡劣時，長期停留在船上的漁工，更可能面臨安全風險。
+
+根據台灣農業部漁業署統計，截至2025年底，台灣共有15,926名印尼籍船員，約占外籍船員總數的67.5%。面對龐大的漁工人口，印尼駐台北經濟貿易辦事處（KDEI）表示，早在2015、2016年便曾呼籲雇主提供船外住宿空間，但當時部分船員認為住在船上較自由，也不必支付住宿費用，因此未能進一步推動。
+
+如今，印尼駐台代表處正與台灣相關單位持續討論船員宿舍問題。當省下房租成為漁工選擇住在船上的理由，這究竟是個人意願，還是現實條件下不得不接受的安排？如何在尊重船員選擇的同時，提供安全、舒適且有尊嚴的居住環境，已成為台灣漁業勞動權益不容忽視的課題。
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304653%2Fphoto.jpg&q=75)
+
+Kehidupan ABK Indonesia di Taiwan tidak hanya dihadapkan pada tuntutan pekerjaan, tetapi juga persoalan tempat tinggal. Sebagian ABK menjalani keseharian di atas kapal karena tidak memiliki tempat tinggal khusus di darat. Kondisi ini sudah diketahui sejak proses perekrutan dan dianggap sebagai hal yang biasa. Meski demikian, sebagian ABK tidak mempermasalahkannya karena tinggal di kapal dinilai lebih hemat dibandingkan harus menyewa tempat tinggal. Selain itu, mereka juga lebih mudah bersiap dan segera bekerja ketika harus melaut. Dengan demikian, penghasilan yang diperoleh dapat lebih banyak digunakan untuk memenuhi kebutuhan pribadi dan keluarga di Indonesia.
+
+> 原文出處：[以船為家的漁工：把生活留在海上，把希望寄回印尼 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839662)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+### 明道、吳克群出席中國文聯大會 卓榮泰：會形成錯誤示範 ｜ 公視新聞 PNN
+
+*2026-12-11 17:10｜更新：2026-12-11 17:20*
+
+台灣藝人明道、吳克群等23位台灣文藝工作者及作家，8日現身參加中國文聯大會、中國作協全國代表大會，中國國台辦稱相關人員是以「正式代表」身分出席。行政院長卓榮泰今（11）日回應，藝人及文藝團體若參與中共統戰會議，甚至發表不利於中華民國台灣的言論，會形成錯誤示範。綠委邱議瑩質疑現行罰款太輕，應修法加入撤銷國籍罰則。
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304636%2Fconversions%2FeunWBslNaIUlqJ9ZmbXDagWq0lANxcUWkt3y25H1-cover_lg.webp&q=75)
+
+台灣藝人明道、吳克群等人，8日現身中國文學藝術界聯合會第12次全國代表大會、中國作家協會第11次全國代表大會。國台辦發言人朱鳳蓮表示，此次共有18位台灣文藝工作者、5位台灣作家以「正式代表」身分與會。
+
+行政院長卓榮泰11日赴立院備詢時回應，藝人及文藝團體若參與中共統戰會議，甚至發表不利於中華民國台灣的言論，會形成錯誤示範，政府支持兩岸在對等尊嚴原則下正常交流，也鼓勵民間團體多接觸、增進了解，但強調交流必須以台灣為主體，秉持國家立場。卓榮泰也強調，國安會議中有提到中共在文化方面「未統先治」等統戰行為，會對此詳加防範。
+
+陸委會副主委梁文傑則在昨（10）日針對此事表示，中國文聯與中國作協均已被公告列入禁止任職或擔任成員的具政治性團體名單，正在釐清吳克群、明道等人「正式代表」的實際性質與定位，若確認違規可依《兩岸人民關係條例》第33條第2項與第90條規定，處最高50萬元罰鍰。
+
+民進黨立委邱議瑩質詢時表示，中國文聯及中國作協均是由習近平親自主持，明道、吳克群等人以正式代表身分出席，是把自己變成統戰樣本；而吳克群面對可能觸法情況，甚至說出「罰再多都願意」，認為現行《兩岸人民關係條例》罰款太輕，加上嚴重涉及國安議題，應該修法將罰則加入撤銷台灣國籍。
+
+> 原文出處：[明道、吳克群出席中國文聯大會 卓榮泰：會形成錯誤示範 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839661)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+### 7.923 trẻ sơ sinh trong tháng 11, Cơ Long có tỷ suất sinh thấp nhất ｜ 公視新聞 PNN
+
+*2026-12-11 17:29*
+
+Dân số Đài Loan đã 35 tháng liên tiếp ghi nhận mức độ tăng trưởng âm. Theo thống kê của Bộ Nội chính, tháng 11 năm nay Đài Loan chỉ có trên 7.900 trẻ sơ sinh chào đời, trong đó Cơ Long có tỷ suất sinh thấp nhất, đứng kế tiếp là Gia Nghĩa và Đài Nam. Theo học giả nhận định, mặc dù các chính sách hỗ trợ phần nào giúp giảm bớt gánh nặng nuôi con cho các gia đình, nhưng quan niệm sinh con của thế hệ trẻ hiện đã thay đổi, vì vậy chính phủ cần đưa ra các giải pháp toàn diện hơn.
+
+==Ông Tạ // Người dân thành phố Cơ Long== Do vấn đề kinh tế nên mọi người không thể sinh con. Đúng vậy, nuôi không nổi.
+
+Một ông bố hai con tại Cơ Long chia sẻ, áp lực kinh tế và chăm sóc con nhỏ hiện rất lớn, khiến nhiều bạn bè xung quanh anh đều quyết định không sinh con để tránh gánh nặng. Theo số liệu thống kê của Bộ Nội chính, số trẻ sơ sinh trong tháng 11 chỉ ghi nhận 7.923 trẻ, giảm 112 trẻ so với tháng 10 và giảm 23 trẻ so với cùng kỳ năm ngoái; tỷ suất sinh thô toàn Đài Loan đạt 4,15 phần nghìn, trong đó Đài Đông, Bành Hồ và Vân Lâm dẫn đầu, còn Cơ Long, Gia Nghĩa và Đài Nam ở mức thấp nhất.
+
+==Giám đốc Lã Khánh Vĩ // Phòng Dân chính Thành phố Cơ Long== Xét cho cùng thì toàn Đài Loan đều đang sụt giảm tỷ lệ sinh nên thực ra mức độ tác động nhờ chính sách chính phủ có lẽ cũng chỉ có hạn, nhưng chúng tôi vẫn hy vọng rằng đóng góp thêm được bao nhiêu thì cố gắng bấy nhiêu.
+
+Thống kê mới nhất cho thấy tổng dân số Đài Loan hiện ở mức 23.197.511 người, giảm 6.489 người so với tháng trước và giảm 108.574 người so với cùng kỳ năm ngoái, đánh dấu 35 tháng liên tiếp tăng trưởng âm. Học giả nhận định, dù chính quyền trung ương lẫn địa phương đã tung ra nhiều chính sách khuyến sinh, nhưng quan niệm sống của giới trẻ đã thay đổi, hiện nay việc sinh con nối dõi không còn là lựa chọn bắt buộc hay ưu tiên hàng đầu như trước.
+
+==Phó Giáo sư Quách Trinh Lan // Khoa Xã hội học, Đại học Quốc lập Đài Loan== Nhóm đối tượng chịu tác động bởi những chính sách này hẳn phải là những người vốn đã có ý định sinh con. chính sách sẽ giúp giảm nhẹ gánh nặng cho họ.
+
+Giới học giả nhận định các chính sách khuyến sinh hiện nay sẽ phát huy hiệu quả với những người vốn đã có ý định sinh con. Tuy nhiên, không phải ai cũng có nhu cầu sinh con, vì vậy để nâng cao tỷ lệ sinh, bài toán đặt ra là cần những hướng tiếp cận đa chiều hơn.
+
+> 原文出處：[7.923 trẻ sơ sinh trong tháng 11, Cơ Long có tỷ suất sinh thấp nhất ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839660)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+### Bắc bộ và Đông bộ trời lạnh ẩm do ảnh hưởng gió mùa Đông Bắc ｜ 公視新聞 PNN
+
+*2026-12-11 17:28*
+
+Do ảnh hưởng bởi gió mùa Đông Bắc, thời tiết tại Bắc bộ và Đông bộ vào 11/12 trở nên lạnh và ẩm, theo Sở Khí tượng Trung ương cho biết, hệ thống mây vùng Hoa Nam tiếp tục dịch chuyển theo hướng Đông, vì vậy khu vực Bắc bộ và Đông Bắc bộ có khả năng xảy ra mưa lớn cục bộ, đồng thời đã ban hành dự báo mưa lớn đối với thành phố Cơ Long và khu vực bờ biển phía Bắc.
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304644%2Fconversions%2Fcover-cover_lg.webp&q=75)
+
+Sở Khí tượng cho biết cuối tuần này, hệ thống mây Hoa Nam sẽ dịch chuyển ra xa Đài Loan, khiến mưa giảm nhẹ ở khu vực từ Đào Viên trở xuống phía nam. Trong khi đó, mưa tại Đài Bắc và miền Đông có thể tăng, đến Chủ nhật ngày 13/12 mới giảm bớt, thời tiết cũng sẽ ấm dần lên. Từ đêm Chủ nhật đến rạng sáng thứ Hai , một đợt gió mùa Đông Bắc mới sẽ tràn về, khiến miền Bắc và miền Đông chuyển lạnh và ẩm. Đến thứ Tư tuần tới, đợt không khí lạnh bắt đầu suy yếu, nhiệt độ nhích lên và mưa giảm, tuy nhiên đến thứ Năm, độ ẩm sẽ tăng trở lại. Nhắc nhở người dân nên theo dõi diễn biến thời tiết và chuẩn bị áo ấm phù hợp.
+
+> 原文出處：[Bắc bộ và Đông bộ trời lạnh ẩm do ảnh hưởng gió mùa Đông Bắc ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839659)｜授權：版權屬公共電視文化事業基金會（公視）及公眾

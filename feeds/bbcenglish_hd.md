@@ -1,13 +1,3 @@
-### Burnham says plan will address 'social vandalism' of austerity
-
-*2026-12-13 03:07*
-
-Ahead of the release of his 10-year plan on Thursday, the prime minister gives some details in an opinion piece.
-
-> 原文出處：[Burnham says plan will address 'social vandalism' of austerity](https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ### Palace warning over Andrew bankers' North Korea links
 
 *2026-12-13 06:01*
@@ -25,6 +15,16 @@ Buckingham Palace relayed information about ex-Prince Andrew's business associat
 Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences.
 
 > 原文出處：[A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'](https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+### Burnham says plan will address 'social vandalism' of austerity
+
+*2026-12-13 03:07*
+
+Ahead of the release of his 10-year plan on Thursday, the prime minister gives some details in an opinion piece.
+
+> 原文出處：[Burnham says plan will address 'social vandalism' of austerity](https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -160,7 +160,7 @@ A massive blast at a Serbian explosives factory has killed 11 people and injured
 ---
 ### 'My plan will reverse austerity' and 'Levy fears'
 
-*2026-12-13 02:14*
+*2026-12-13 06:07*
 
 Details of Andy Burnham's forthcoming 10-year plan and worries around potential methods of funding the BBC lead Sunday's papers.
 
@@ -305,13 +305,3 @@ Sale Sharks produce a superb performance to stun Leinster and hand the Irish pro
 Callum Smith's dream of becoming a two-weight world champion looks over after he is comfortably outpointed by Dmitry Bivol.
 
 > 原文出處：[Britain's Smith beaten by Bivol as two-weight world title dream dashed](https://www.bbc.co.uk/sport/boxing/articles/cj3vg0en3d2qo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-### Chelsea hammer rivals Lionesses as London remains royal blue
-
-*2026-12-12 16:36*
-
-Chelsea teach London City Lionesses a bruising lesson about the top of the Women's Super League to keep bragging rights in the capital.
-
-> 原文出處：[Chelsea hammer rivals Lionesses as London remains royal blue](https://www.bbc.co.uk/sport/football/articles/c6wy0rp0levvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾

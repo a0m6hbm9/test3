@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title><![CDATA[BBC News English（英國廣播公司英文）]]></title>
-  <updated>2026-12-13T06:01:25+00:00</updated>
+  <updated>2026-12-13T06:07:44+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -10,15 +10,6 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.bbc.com.ico</icon>
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Burnham says plan will address 'social vandalism' of austerity]]></title>
-    <updated>2026-12-13T03:07:27+00:00</updated>
-    <content type="html"><![CDATA[<p>Ahead of the release of his 10-year plan on Thursday, the prime minister gives some details in an opinion piece.</p><hr/><p>📄 原文出處：<a href="https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&amp;at_campaign=rss">BBC News English（英國廣播公司英文）</a><br/>⚖️ 授權條款：版權屬英國廣播公司（BBC）及公眾<br/>BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。<br/>🏛️ 公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由程式自動整理轉載，如有出入一律以原文為準。</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Ahead of the release of his 10-year plan on Thursday, the prime minister gives some details in an opinion piece.]]></summary>
-    <published>2026-12-13T03:07:27+00:00</published>
-  </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Palace warning over Andrew bankers' North Korea links]]></title>
@@ -36,6 +27,15 @@
     <link href="https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences.]]></summary>
     <published>2026-12-13T00:03:30+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Burnham says plan will address 'social vandalism' of austerity]]></title>
+    <updated>2026-12-13T03:07:27+00:00</updated>
+    <content type="html"><![CDATA[<p>Ahead of the release of his 10-year plan on Thursday, the prime minister gives some details in an opinion piece.</p><hr/><p>📄 原文出處：<a href="https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&amp;at_campaign=rss">BBC News English（英國廣播公司英文）</a><br/>⚖️ 授權條款：版權屬英國廣播公司（BBC）及公眾<br/>BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。<br/>🏛️ 公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由程式自動整理轉載，如有出入一律以原文為準。</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Ahead of the release of his 10-year plan on Thursday, the prime minister gives some details in an opinion piece.]]></summary>
+    <published>2026-12-13T03:07:27+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm62p9gw82kyo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -157,11 +157,11 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqkgm3p4y5lvo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA['My plan will reverse austerity' and 'Levy fears']]></title>
-    <updated>2026-12-13T02:14:33+00:00</updated>
+    <updated>2026-12-13T06:07:44+00:00</updated>
     <content type="html"><![CDATA[<p>Details of Andy Burnham's forthcoming 10-year plan and worries around potential methods of funding the BBC lead Sunday's papers.</p><hr/><p>📄 原文出處：<a href="https://www.bbc.co.uk/news/articles/cqkgm3p4y5lvo?at_medium=RSS&amp;at_campaign=rss">BBC News English（英國廣播公司英文）</a><br/>⚖️ 授權條款：版權屬英國廣播公司（BBC）及公眾<br/>BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。<br/>🏛️ 公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由程式自動整理轉載，如有出入一律以原文為準。</p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cqkgm3p4y5lvo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[Details of Andy Burnham's forthcoming 10-year plan and worries around potential methods of funding the BBC lead Sunday's papers.]]></summary>
-    <published>2026-12-13T02:14:33+00:00</published>
+    <published>2026-12-13T06:07:44+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cwvg2mgzy88yo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -288,14 +288,5 @@
     <link href="https://www.bbc.co.uk/sport/boxing/articles/cj3vg0en3d2qo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[Callum Smith's dream of becoming a two-weight world champion looks over after he is comfortably outpointed by Dmitry Bivol.]]></summary>
     <published>2026-12-12T18:06:22+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/c6wy0rp0levvo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Chelsea hammer rivals Lionesses as London remains royal blue]]></title>
-    <updated>2026-12-12T16:36:17+00:00</updated>
-    <content type="html"><![CDATA[<p>Chelsea teach London City Lionesses a bruising lesson about the top of the Women's Super League to keep bragging rights in the capital.</p><hr/><p>📄 原文出處：<a href="https://www.bbc.co.uk/sport/football/articles/c6wy0rp0levvo?at_medium=RSS&amp;at_campaign=rss">BBC News English（英國廣播公司英文）</a><br/>⚖️ 授權條款：版權屬英國廣播公司（BBC）及公眾<br/>BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。<br/>🏛️ 公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由程式自動整理轉載，如有出入一律以原文為準。</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/c6wy0rp0levvo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Chelsea teach London City Lionesses a bruising lesson about the top of the Women's Super League to keep bragging rights in the capital.]]></summary>
-    <published>2026-12-12T16:36:17+00:00</published>
   </entry>
 </feed>

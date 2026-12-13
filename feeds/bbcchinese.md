@@ -116,13 +116,9 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 家屬代表律師Jennifer Wu（珍妮弗·吳）證實，梁傑財的姊姊、兒子及前妻均已抵達美國。
 
-她告訴當地媒體，他的親友們很慶幸能聚在一起共同哀悼，並親自向他致意。
+她告訴當地媒體，他的親友們很慶幸能聚在一起共同哀悼，並親自向他致敬。
 
 梁傑財的家人表示，他們希望他的死亡能促進不同社群團結，而不是造成分裂。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F102b%2Flive%2F83c86530-f477-11f1-a84a-317f12e8f123.jpg.webp&q=75" alt="谷愛凌在人群裡。"></div>
-
-<p align="center"><em>谷愛凌在人群裡。</em></p>
 
 吳律師向BBC表示：「他們想傳達團結一致的訊息。」
 
@@ -199,10 +195,6 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 一邊是市場份額的歷史性易位，一邊是愈加密集的政策壁壘。中國車企會複製日本的成功路徑嗎？
 
 中國乘聯會數據顯示，9月日系品牌在華零售17.2萬輛，同比下跌33.5%。產量的收縮更為劇烈：《日經中文網》統計，今年4至9月，日本四大車企在華產量約102萬輛，較2020年巔峰時期萎縮超過六成。到11月，日系零售份額進一步滑落至9.2%。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F102b%2Flive%2F83c86530-f477-11f1-a84a-317f12e8f123.jpg.webp&q=75" alt="谷愛凌在人群裡。"></div>
-
-<p align="center"><em>谷愛凌在人群裡。</em></p>
 
 東南亞是中國車滲透最快的區域。Mobility Global的數據顯示，在泰國，日系份額一年內下降8個百分點至56%，中國品牌上升11個百分點至32%；泰國的電動車市場，七成以上已被中國品牌佔據。印尼和菲律賓的中日份額差距，也分別收窄了16和7個百分點。
 
@@ -504,10 +496,6 @@ Muse今年9月在美國率先推出，隨後10月底在英國推出，歐盟27�
 
 <p align="center"><em>谷愛凌在人群裡。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe7e5%2Flive%2F2c361ab0-f553-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="北京某連鎖服裝店店員整理打折促銷的夾克（18/10/2026）"></div>
-
-<p align="center"><em>北京某連鎖服裝店店員整理打折促銷的夾克（18/10/2026）</em></p>
-
 香港資訊科技商會榮譽會長方保僑向BBC中文表示，人工智能代理可以理解為「一位能夠代辦事情的數碼助手」，它與一般聊天機械人不同，不只回答問題或提供建議，更能在取得用戶同意後理解目標、拆解步驟、調用不同工具，並代為完成任務。
 
 「例如用戶只需說出想預訂餐廳、整理電郵或規劃行程，它便會在背後查資料、比較選擇、跟進進度，並在關鍵步驟向用戶確認。這種由『問答』走向『辦事』的轉變，正是AI變得更實用的重要一步。」
@@ -611,10 +599,6 @@ Muse並非首款人工智能代理，去年11月俗稱「龍蝦」的人工智�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F102b%2Flive%2F83c86530-f477-11f1-a84a-317f12e8f123.jpg.webp&q=75" alt="谷愛凌在人群裡。"></div>
 
 <p align="center"><em>谷愛凌在人群裡。</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe7e5%2Flive%2F2c361ab0-f553-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="北京某連鎖服裝店店員整理打折促銷的夾克（18/10/2026）"></div>
-
-<p align="center"><em>北京某連鎖服裝店店員整理打折促銷的夾克（18/10/2026）</em></p>
 
 他補充說，這項研究歷時數月，而且「完全是手動進行，使用傳統工具和技術」。
 

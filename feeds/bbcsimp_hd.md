@@ -20,9 +20,9 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 不過，卡內基國際和平基金會的分析認為，華盛頓在很大程度上把這次峰會當作「習特會」的背景板，特朗普想把成果做成展示他與習近平「良好個人關係」的舞台。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F102b%2Flive%2F83c86530-f477-11f1-a84a-317f12e8f123.jpg.webp&q=75" alt="谷愛凌在人群裡。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe7e5%2Flive%2F2c361ab0-f553-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="北京某連鎖服裝店店員整理打折促銷的夾克（18/10/2026）"></div>
 
-<p align="center"><em>谷愛凌在人群裡。</em></p>
+<p align="center"><em>北京某連鎖服裝店店員整理打折促銷的夾克（18/10/2026）</em></p>
 
 比宣言更早到來的懸念，是在週日的邁阿密機場。
 
@@ -492,9 +492,9 @@ Muse今年9月在美國率先推出，隨後10月底在英國推出，歐盟27�
 
 台灣和香港在12月10日開放使用。而中國大陸、澳門仍未開放使用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F102b%2Flive%2F83c86530-f477-11f1-a84a-317f12e8f123.jpg.webp&q=75" alt="谷愛凌在人群裡。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe7e5%2Flive%2F2c361ab0-f553-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="北京某連鎖服裝店店員整理打折促銷的夾克（18/10/2026）"></div>
 
-<p align="center"><em>谷愛凌在人群裡。</em></p>
+<p align="center"><em>北京某連鎖服裝店店員整理打折促銷的夾克（18/10/2026）</em></p>
 
 香港資訊科技商會榮譽會長方保僑向BBC中文表示，人工智能代理可以理解為「一位能夠代辦事情的數碼助手」，它與一般聊天機械人不同，不只回答問題或提供建議，更能在取得用戶同意後理解目標、拆解步驟、調用不同工具，並代為完成任務。
 

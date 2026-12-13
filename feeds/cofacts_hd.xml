@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title><![CDATA[Cofacts 真的假的]]></title>
-  <updated>2026-12-13T05:59:36.458000+00:00</updated>
+  <updated>2026-12-13T06:14:43.661000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,18 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/cofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/23h3an8uap28z</id>
+    <title><![CDATA[https://news.cnyes.com/news/id/6691708]]></title>
+    <updated>2026-12-13T06:14:43.661000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://news.cnyes.com/news/id/6691708</p><hr/><p>📄 原文出處：<a href="https://cofacts.tw/article/23h3an8uap28z">Cofacts 真的假的</a><br/>⚖️ 授權條款：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）<br/>須署名並以相同方式分享（CC BY-SA 4.0）；資料由公民協作產生、真偽由社群查核，公開轉載前請自行到 cofacts.tw 確認最新授權條款。<br/>本文由程式自動整理轉載，如有出入一律以原文為準。</p>]]></content>
+    <link href="https://cofacts.tw/article/23h3an8uap28z"/>
+    <summary><![CDATA[https://news.cnyes.com/news/id/6691708]]></summary>
+    <published>2026-12-13T06:14:43.661000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/211zpepbty0v</id>
     <title><![CDATA[有錢能使鬼推磨，這個禮拜跟對岸的某雲端大公司的小兄弟吃飯。]]></title>
@@ -840,36 +852,5 @@
     <link href="https://cofacts.tw/article/CjkLa6IBEY7yIwhpvZjO"/>
     <summary><![CDATA[12:10]]></summary>
     <published>2026-12-12T16:17:41.313000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/CTkLa6IBEY7yIwhpvZjF</id>
-    <title><![CDATA[12:16]]></title>
-    <updated>2026-12-12T16:17:41.299000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>12:16</p>
-<p>goods.famiport.com.nsdbvr.top</p>
-<p>Threads</p>
-<p>24</p>
-<p>FamilyMart 全家便利商店</p>
-<p>訂單鎖定提示</p>
-<p>系統偵測到異常,訂單已被暫時鎖定</p>
-<p>結帳失敗!</p>
-<p>系統偵測到買家未通過【實名認證】導致訂單被鎖定。</p>
-<p>請點擊聯繫線上客服進行解除,超時將視為風險交易做</p>
-<p>永久凍結。</p>
-<p>訂單資訊</p>
-<p>訂單編號</p>
-<p>GM5504580694</p>
-<p>訂單時間</p>
-<p>2026-12-13 00:09:40</p>
-<p>商品名稱</p>
-<p>取貨付款60</p>
-<p>LINE</p>
-<p>聯絡線上客服</p><hr/><p>📄 原文出處：<a href="https://cofacts.tw/article/CTkLa6IBEY7yIwhpvZjF">Cofacts 真的假的</a><br/>⚖️ 授權條款：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）<br/>須署名並以相同方式分享（CC BY-SA 4.0）；資料由公民協作產生、真偽由社群查核，公開轉載前請自行到 cofacts.tw 確認最新授權條款。<br/>本文由程式自動整理轉載，如有出入一律以原文為準。</p>]]></content>
-    <link href="https://cofacts.tw/article/CTkLa6IBEY7yIwhpvZjF"/>
-    <summary><![CDATA[12:16]]></summary>
-    <published>2026-12-12T16:17:41.299000+00:00</published>
   </entry>
 </feed>
