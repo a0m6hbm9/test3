@@ -420,6 +420,45 @@ def extract_published(ctx, soup, url):
     return None
 
 
+def _clean_author(raw):
+    t = re.sub(r"\s+", " ", _CTRL_CHARS_RE.sub("", str(raw or ""))).strip()
+    t = re.sub(r"^(by|作者|記者|撰文)[:：\- ]+", "", t, flags=re.I).strip()
+    t = t[:60].strip()
+    return "" if (not t or len(t) < 2 or t.startswith("http")) else t
+
+
+def extract_author(ctx, soup):
+    # 作者：來源有俾先用（og/meta → JSON-LD Person → itemprop author），冇就回 "" 唔 invent；
+    # JSON-LD author 係 Organization（BBC 嗰種）唔當個人作者
+    _a = _clean_author(og_text(soup, "article:author") or og_text(soup, "author"))
+    if _a:
+        return _a
+    for script in soup.find_all("script", attrs={"type": re.compile(r"ld\+json", re.I)}):
+        try:
+            data = json_mod.loads(script.string or "")
+        except Exception:
+            continue
+        for val in _ldjson_values(data, "author"):
+            for cand in (val if isinstance(val, list) else [val]):
+                if isinstance(cand, dict):
+                    _typ = str(cand.get("@type") or "")
+                    if "person" in _typ.lower() or not _typ:
+                        _nm = _clean_author(cand.get("name"))
+                        if _nm:
+                            return _nm
+                elif isinstance(cand, str):
+                    _nm = _clean_author(cand)
+                    if _nm:
+                        return _nm
+    el = soup.find(attrs={"itemprop": re.compile(r"author", re.I)})
+    if el is not None:
+        _nm_el = el.find(attrs={"itemprop": re.compile(r"name", re.I)})
+        _nm = _clean_author(_nm_el.get_text(" ", strip=True) if _nm_el is not None else el.get_text(" ", strip=True))
+        if _nm:
+            return _nm
+    return ""
+
+
 def extract_tags(ctx, soup):
     # 文章頁有俾標籤嗰陣拎：meta keywords / article:tag + JSON-LD keywords；冇就回 []（唔 invent）
     raw = []
@@ -526,7 +565,7 @@ def _parse_article_soup(ctx, soup, url):
         title = strip_title_suffix(ctx, soup.title.get_text(strip=True))
     title = title or url
     description = og_text(soup, "og:description")
-    author = og_text(soup, "article:author")
+    author = extract_author(ctx, soup)
     published = extract_published(ctx, soup, url)
     vt_html = "" if ctx.no_images else video_thumbnail_html(ctx, soup, url)
     body = _extract_content_html(ctx, soup)
@@ -693,6 +732,8 @@ async def _fetch_article_via_jina(ctx, client, url):
     else:
         head, body_md = text, text
     body_md = re.sub(r"^((Title|URL Source|Final URL|Published Time):[^\n]*\n)+", "", body_md)
+    m_auth = re.search(r"^Author:\s*(.+)$", head, re.M)
+    author = _clean_author(m_auth.group(1)) if m_auth else ""
     m_title = re.search(r"^Title:\s*(.+)$", head, re.M)
     m_pub = re.search(r"^Published Time:\s*(.+)$", head, re.M)
     m_mod = re.search(r"^(?:Modified Time|Last Modified|Updated Time):\s*(.+)$", head, re.M)
@@ -711,7 +752,7 @@ async def _fetch_article_via_jina(ctx, client, url):
         # Jina 頭資訊冇 Published Time（VOA 常態）嗰陣由正文日期線回推（extract_published 嘅日期線邏輯）
         published = extract_published(ctx, BeautifulSoup(body, "lxml"), url)
     ctx.log("🔁", f"文章頁經 Jina 後備取得：{url}")
-    return make_item(ctx, title, url, published, "", body, "", source_updated)
+    return make_item(ctx, title, url, published, author, body, "", source_updated)
 
 
 _JINA_SUMMARY_LOCK = threading.Lock()
@@ -1186,8 +1227,6 @@ def build_markdown(ctx, items, hd=False):
                 meta.append("更新：" + _src_upd.strftime("%Y-%m-%d"))
         if it["author"]:
             meta.append(it["author"])
-        if it.get("tags"):
-            meta.append("標籤：" + "、".join(it["tags"]))
         lines.append("### " + it["title"])
         if meta:
             lines.append("")
@@ -1238,6 +1277,10 @@ def build_markdown(ctx, items, hd=False):
                 if bare and not is_junk_text(bare):
                     lines.append("")
                     lines.append(bare)
+        if it.get("tags"):
+            # 標籤放文章尾（頁尾行之前），唔再喺頂部 meta
+            lines.append("")
+            lines.append("標籤：" + "、".join(it["tags"]))
         lines.append("")
         lines.append("> 原文出處：[" + re.sub(r"[\[\]]", "", it["title"]) + "](" + md_url_encode(it["link"]) + ")｜授權：" + ctx.license + "｜自動轉載整理，如有出入以原文為準")
         lines.append("")
@@ -1881,7 +1924,7 @@ async def fetch_watchout(ctx, client, news_url):
                     if og_image:
                         body = '<p><img src="' + html_mod.escape(og_image, quote=True) + '" /></p>' + body
             published = extract_published(ctx, soup, url)
-            return make_item(ctx, title, url, published, "沃草 Watchout", body, description, extract_updated(ctx, soup, url), tags=extract_tags(ctx, soup))
+            return make_item(ctx, title, url, published, extract_author(ctx, soup) or "沃草 Watchout", body, description, extract_updated(ctx, soup, url), tags=extract_tags(ctx, soup))
 
     results = await asyncio.gather(*[detail(url) for url in links], return_exceptions=True)
     for r in results:

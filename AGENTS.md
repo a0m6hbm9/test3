@@ -448,3 +448,15 @@ python3 -m unittest discover -s code/tests -v  # 回歸測試（喺 code/tests/�
   唔 mark processed 留返下輪重試；全部都冇日期就 exit 2 保留舊 feed。
   之前係出無 `published` 嘅 entry 再俾 validator 成批 revert（連 `_100` 檔一齊刪），
   剔一兩篇好過成個源唔更新（VOA 經 Jina 數字 URL 短訊實例）。
+
+## 作者抽取＋標籤尾置＋`_50` 命名（2026-12-13 追加十）
+
+- 作者（`_engine.extract_author`）：og/meta author → JSON-LD Person 作者
+  （Organization 跳過）→ itemprop author；Jina 標頭 `Author:` 都讀。
+  直連同 Watchout 文章頁共用；冇資料就留空，唔 invent（RTHK 頁面冇結構化作者）。
+- MD 標籤移到文章尾（頁尾行之前），唔再喺頂部 meta；`clean_feeds` 遷移舊檔
+  嗰陣會將 meta 入面嘅 `標籤：` 段抽出搬去尾。
+- 主版檔名改 `_50`：`<slug>_50.xml/.md`（＋`_hd`）= 50 篇版，`<slug>_100*` = 100 篇版，
+  244 個主版檔已 `git mv` 改名；template 輸出路徑、`build_index` 訂閱連結、
+  `latest_pub`（先揾 `_50` 檔）同步。舊 `<slug>.xml` 訂閱 URL 會轉址到 `_50`
+  （新檔名），注意通知訂閱者更新連結。

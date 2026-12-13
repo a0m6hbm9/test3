@@ -19,7 +19,9 @@ FEEDS_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file_
 
 
 def latest_pub(slug):
-    path = os.path.join(FEEDS_DIR, slug + ".xml")
+    path = os.path.join(FEEDS_DIR, slug + "_50.xml")
+    if not os.path.exists(path):
+        path = os.path.join(FEEDS_DIR, slug + ".xml")
     if not os.path.exists(path):
         return None
     try:
@@ -69,10 +71,10 @@ def main():
             lines.append("- 公帑資助聲明 Public-funding statement：" + cfg["public_fund_note"])
         dt = latest_pub(slug)
         lines.append("- 最新文章時間 Latest article：" + (dt.strftime("%Y-%m-%d %H:%M UTC") if dt else "未知（尚未生成）unknown (not generated yet)"))
-        if os.path.exists(os.path.join(FEEDS_DIR, slug + ".xml")):
-            sub = "- 訂閱 Subscribe：[XML](" + slug + ".xml)｜[MD](" + slug + ".md)"
-            if os.path.exists(os.path.join(FEEDS_DIR, slug + "_hd.xml")):
-                sub += "｜[XML 高清 HD](" + slug + "_hd.xml)｜[MD 高清 HD](" + slug + "_hd.md)"
+        if os.path.exists(os.path.join(FEEDS_DIR, slug + "_50.xml")):
+            sub = "- 訂閱 Subscribe：[XML 50篇](" + slug + "_50.xml)｜[MD 50篇](" + slug + "_50.md)"
+            if os.path.exists(os.path.join(FEEDS_DIR, slug + "_50_hd.xml")):
+                sub += "｜[XML 50篇高清 HD](" + slug + "_50_hd.xml)｜[MD 50篇高清 HD](" + slug + "_50_hd.md)"
             if os.path.exists(os.path.join(FEEDS_DIR, slug + "_100.xml")):
                 sub += "｜[XML 100篇](" + slug + "_100.xml)｜[MD 100篇](" + slug + "_100.md)"
             if os.path.exists(os.path.join(FEEDS_DIR, slug + "_100_hd.xml")):

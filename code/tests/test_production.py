@@ -2100,6 +2100,108 @@ class RelatedHeadlineTrimTests(unittest.TestCase):
         self.assertIn("普京预计不会出席", out)
 
 
+class AuthorExtractTests(unittest.TestCase):
+    def _ctx(self):
+        import _engine
+        return _engine.Ctx(slug="demo", source="S", site_name="", source_url="https://e.com",
+                           license="x")
+
+    def test_jsonld_person_author_extracted_org_skipped(self):
+        try:
+            import _engine
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        from bs4 import BeautifulSoup
+        soup = BeautifulSoup(
+            '<html><head><script type="application/ld+json">'
+            '{"@type":"NewsArticle","author":{"@type":"Person","name":"楊堯茹"}}'
+            '</script></head><body></body></html>', "lxml")
+        self.assertEqual(_engine.extract_author(self._ctx(), soup), "楊堯茹")
+        soup2 = BeautifulSoup(
+            '<html><head><script type="application/ld+json">'
+            '{"@type":"NewsArticle","author":{"@type":"NewsMediaOrganization","name":"BBC News"}}'
+            '</script></head><body></body></html>', "lxml")
+        self.assertEqual(_engine.extract_author(self._ctx(), soup2), "")
+
+    def test_itemprop_author_extracted(self):
+        try:
+            import _engine
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        from bs4 import BeautifulSoup
+        soup = BeautifulSoup(
+            '<html><body><span itemprop="author"><span itemprop="name">陳小明</span></span>'
+            '</body></html>', "lxml")
+        self.assertEqual(_engine.extract_author(self._ctx(), soup), "陳小明")
+
+    def test_jina_author_header(self):
+        try:
+            import _engine
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        import asyncio
+
+        class Resp:
+            def __init__(self, text):
+                self.text = text
+                self.content = text.encode()
+                self.status_code = 200
+                self.extensions = {}
+                self.headers = {}
+
+            def raise_for_status(self):
+                pass
+
+        jina_text = ("Title: 標題\nAuthor: Jane Doe\nPublished Time: 2026-12-11 10:00:00\n\n"
+                     "Markdown Content:\n正文第一段內容，夠長用來測試作者標頭解析是否正常，繼續寫。\n")
+
+        class FakeC:
+            async def get(self, url, headers=None, **kw):
+                return Resp(jina_text)
+
+        ctx = self._ctx()
+        ctx.max_retries, ctx.retry_backoff = 1, 0.01
+        item = asyncio.run(_engine._fetch_article_via_jina(ctx, FakeC(), "https://e.com/a/1"))
+        self.assertEqual(item["author"], "Jane Doe")
+
+
+class TagsAtEndTests(unittest.TestCase):
+    def test_build_markdown_tags_at_article_end(self):
+        # tags 去返文章尾（頁尾行之前），唔好再喺頂部 meta 行
+        item = {"title": "T", "link": "https://e.com/1", "published": None, "author": "阿明",
+                "content_html": "<p>正文內容文字，夠長用來測試標籤位置是否正確。</p>",
+                "summary": "", "tags": ["甲", "乙"]}
+        md = generated.build_markdown([item])
+        self.assertIn("標籤：甲、乙", md)
+        self.assertLess(md.index("正文內容文字"), md.index("標籤：甲、乙"))
+        self.assertLess(md.index("標籤：甲、乙"), md.index("原文出處"))
+        first_line = md.splitlines()[2] if len(md.splitlines()) > 2 else ""
+        self.assertNotIn("標籤", first_line)
+
+    def test_clean_feeds_moves_tags_from_meta_to_end(self):
+        try:
+            import clean_feeds
+        except Exception:
+            self.skipTest("clean_feeds import failed")
+        lines = ["### T", "", "*2026-12-09 01:02｜阿明｜標籤：甲、乙*", "",
+                 "正文內容文字，夠長用來測試遷移流程是否正常運作。", "",
+                 "> 原文出處：[T](https://e.com/1)｜授權：CC"]
+        out = clean_feeds._clean_article_lines("demo", lines, frozenset())
+        joined = "\n".join(out)
+        self.assertIn("標籤：甲、乙", joined)
+        self.assertLess(joined.index("正文內容文字"), joined.index("標籤：甲、乙"))
+        self.assertLess(joined.index("標籤：甲、乙"), joined.index("原文出處"))
+        self.assertNotIn("｜標籤：", joined.split("正文內容文字")[0])
+
+
+class Naming50Tests(unittest.TestCase):
+    def test_generated_output_paths_named_50_and_100(self):
+        self.assertTrue(generated.OUTPUT_FILE.endswith("_50.xml"))
+        self.assertTrue(generated.OUTPUT_HD_FILE.endswith("_50_hd.xml"))
+        self.assertTrue(generated.OUTPUT100_FILE.endswith("_100.xml"))
+        self.assertTrue(generated.OUTPUT100_HD_FILE.endswith("_100_hd.xml"))
+
+
 class MaxItems50Tests(unittest.TestCase):
     def test_all_configs_default_100(self):
         # 雙版本：生成上限 100（主版寫頭 50 篇 + _100 版寫全 100 篇，見 DualVersionTests）
@@ -2175,8 +2277,8 @@ class DualVersionTests(unittest.TestCase):
                 slug="demo", source="S", site_name="", source_url="https://e.com",
                 license="x", max_items=100, load_article_page=False, fetch_fulltext=False,
                 state_db=os.path.join(d, "s.sqlite3"),
-                output_file=os.path.join(d, "demo.xml"), output_md=os.path.join(d, "demo.md"),
-                output_hd_file=os.path.join(d, "demo_hd.xml"), output_md_hd=os.path.join(d, "demo_hd.md"),
+                output_file=os.path.join(d, "demo_50.xml"), output_md=os.path.join(d, "demo_50.md"),
+                output_hd_file=os.path.join(d, "demo_50_hd.xml"), output_md_hd=os.path.join(d, "demo_50_hd.md"),
                 output100_file=os.path.join(d, "demo_100.xml"), output_md100=os.path.join(d, "demo_100.md"),
                 output100_hd_file=os.path.join(d, "demo_100_hd.xml"), output_md100_hd=os.path.join(d, "demo_100_hd.md"),
                 log_fn=lambda i, m: None)
@@ -2199,11 +2301,11 @@ class DualVersionTests(unittest.TestCase):
             def n_titles(p):
                 return len(re.findall(r"^### ", open(p, encoding="utf-8").read(), re.M))
 
-            self.assertEqual(n_entries(os.path.join(d, "demo.xml")), 50)
+            self.assertEqual(n_entries(os.path.join(d, "demo_50.xml")), 50)
             self.assertEqual(n_entries(os.path.join(d, "demo_100.xml")), 60)
-            self.assertEqual(n_entries(os.path.join(d, "demo_hd.xml")), 50)
+            self.assertEqual(n_entries(os.path.join(d, "demo_50_hd.xml")), 50)
             self.assertEqual(n_entries(os.path.join(d, "demo_100_hd.xml")), 60)
-            self.assertEqual(n_titles(os.path.join(d, "demo.md")), 50)
+            self.assertEqual(n_titles(os.path.join(d, "demo_50.md")), 50)
             self.assertEqual(n_titles(os.path.join(d, "demo_100_hd.md")), 60)
 
 

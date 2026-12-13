@@ -143,6 +143,7 @@ def _clean_article_lines(slug, lines, drop_srcs, drop_texts=frozenset()):
     tail = lines[body_end:]
     out = []
     ads = []
+    _pending_tags = None
     seen_img_ids = set()
     for line in body:
         if not line.strip():
@@ -215,7 +216,17 @@ def _clean_article_lines(slug, lines, drop_srcs, drop_texts=frozenset()):
                 continue
             if META_LINE_RE.match(stripped):
                 fixed = unescape_text_deep(stripped)
-                out.append(fixed if fixed != stripped else line)
+                _mm = META_LINE_RE.match(fixed)
+                _parts = _mm.group(1).split("｜") if _mm else []
+                _tag_parts = [p.strip() for p in _parts if p.strip().startswith("標籤：")]
+                if _tag_parts:
+                    # 標籤由頂部 meta 搬去文末（頁尾行之前），同生成器新格式一致
+                    _pending_tags = _tag_parts[0]
+                    _rest = [p for p in _parts if not p.strip().startswith("標籤：")]
+                    if _rest:
+                        out.append("*" + "｜".join(_rest) + "*")
+                else:
+                    out.append(fixed if fixed != stripped else line)
                 continue
             fixed = clean_text_line(line)
             if not fixed:
@@ -245,6 +256,8 @@ def _clean_article_lines(slug, lines, drop_srcs, drop_texts=frozenset()):
         for ad in ads:
             result = result + [ad, ""]
     result = result + [""]
+    if _pending_tags:
+        result = result + [_pending_tags, ""]
     def _encode_attr_url(line):
         # URL 含未編碼括號嗰陣，[^)] 會截斷；用「)｜」做終止符先啱
         m = re.match(r"^(> 原文出處：\[.*?\]\()(.+?)(\)｜.*)$", line)
