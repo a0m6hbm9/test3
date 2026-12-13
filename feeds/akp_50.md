@@ -26,11 +26,11 @@
 
 “威士特丹号”上一次到访西哈努克港是在2026年12月1日，当时该邮轮载着1,877名游客抵达柬埔寨，进行为期一天的访问。
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/11/N_107.jpg?w=800&ssl=1&quality=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F11%2FN_107.jpg&q=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/11/N_108.jpg?w=800&ssl=1&quality=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F11%2FN_108.jpg&q=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/11/N_109.jpg?w=800&ssl=1&quality=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F11%2FN_109.jpg&q=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
 
 中文编译: 英淑萍（Im Sopheap）
 
@@ -58,9 +58,9 @@
 
 他还重申，柬埔寨坚定支持《国际人道主义法全球倡议》（Global Initiative on International Humanitarian Law），并愿意分享相关实践经验。同时，他敦促各方保护平民、尊重国际法，并通过和平方式解决争端。
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/11/N_105.jpg?w=800&ssl=1&quality=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F11%2FN_105.jpg&q=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/11/N_106.jpg?w=800&ssl=1&quality=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F11%2FN_106.jpg&q=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
 
 中文编译: 英淑萍（Im Sopheap）
 
@@ -94,15 +94,15 @@
 
 该机场按照国际民航标准被评定为4F级国际机场，这是全球机场等级中的最高级别，能够接纳各类航空器，包括空中客车A380和波音747等世界上最大的客运飞机。
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/11/N_100.jpg?w=800&ssl=1&quality=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F11%2FN_100.jpg&q=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/11/N_101.jpg?w=800&ssl=1&quality=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F11%2FN_101.jpg&q=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/11/N_102.jpg?w=800&ssl=1&quality=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F11%2FN_102.jpg&q=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/11/N_103.jpg?w=800&ssl=1&quality=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F11%2FN_103.jpg&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/11/N_104.jpg?w=800&ssl=1&quality=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F11%2FN_104.jpg&q=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
 
 中文编译: 英淑萍（Im Sopheap）
 
@@ -140,7 +140,7 @@
 
 根据柬埔寨商务部的数据，2025年柬埔寨国际贸易总额达到652.5亿美元，较2024年增长18%。
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/11/5.jpg?w=800&ssl=1&quality=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F11%2F5.jpg&q=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
 
 中文编译: 英淑萍（Im Sopheap）
 
@@ -170,11 +170,49 @@ Share to ៖​
 
 他还指出，皇家政府已完成对《2015—2025年柬埔寨工业发展政策》的评估，并正在制定2026—2035年新的工业发展政策。根据即将出台的新政策，针对汽车组装项目的投资优惠措施将进一步完善，以使相关政策更加有力、明确并具有竞争力。
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/11/4.jpg?w=800&ssl=1&quality=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F11%2F4.jpg&q=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
 
 中文编译: 英淑萍（Im Sopheap）
 
 > 原文出處：[俄罗斯汽车制造商GAZ集团有意在柬埔寨设立汽车组装厂](https://cn.akp.gov.kh/post/detail/372)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 汽车和电子产业将助力柬埔寨于2029年顺利脱离最不发达国家行列
+
+*2026-12-10*
+
+柬新社 金边，2026年12月10日
+
+柬埔寨首相洪玛奈亲王表示，柬埔寨不断发展的汽车和电子产业正在经济转型过程中发挥日益重要的作用，将有助于确保柬埔寨于2029年顺利、可持续地脱离最不发达国家（LDC）行列，同时支持实现国家2050年长期发展愿景。
+
+洪玛奈亲王于周四在磅清扬省磅特拉拉县TH Automotive Manufacturing Co., Ltd.汽车制造与组装厂的雪佛兰（Chevrolet）生产线正式启用仪式上发表讲话时表示，目前柬埔寨共有15家汽车组装厂，其中10家已投入运营，2家尚未开始运营，另有3家正在建设中。
+
+他指出：“这些工厂的总投资额接近2.48亿美元，其中约28%来自国内投资者，72%来自外国投资者。”
+
+他补充说，汽车组装产业还为柬埔寨创造了超过2,741个就业岗位，充分体现了该产业在促进就业和推动国家工业发展方面日益增长的贡献。
+
+洪玛奈亲王将汽车和电子产业取得的进展归功于皇家政府为实现经济基础多元化和工业结构转型所作出的努力。
+
+他指出，柬埔寨正逐步从劳动密集型制造业转向以技能、科学和先进技术为驱动力的产业，从而建立更加多元化、更具竞争力的工业基础。
+
+首相强调，近年来柬埔寨在工业发展方面取得的成就，已成为确保国家于2029年顺利、安全脱离最不发达国家行列的重要保障和推动力量。
+
+他补充说，加强这些新兴产业将提升柬埔寨的经济韧性和竞争力，同时为实现国家2050年长期发展愿景作出贡献。
+
+他表示，汽车组装和电子制造业的扩张，也充分展现了柬埔寨在为下一阶段经济发展作准备的过程中，积极吸引投资、创造就业机会，并推动工业生产向更高附加值领域转型的努力。
+
+TH Automotive Manufacturing Co., Ltd.是一家100%由柬埔寨资本拥有的汽车组装企业，在该工厂投资近2,000万美元。工厂占地11公顷，位于磅清扬省磅特拉拉县Saeb乡Khnay Korkoh村的5号国道沿线。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F11%2F1.jpg&q=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F11%2F2.jpg&q=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F11%2F3.jpg&q=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+
+中文编译: 英淑萍（Im Sopheap）
+
+> 原文出處：[汽车和电子产业将助力柬埔寨于2029年顺利脱离最不发达国家行列](https://cn.akp.gov.kh/post/detail/371)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -200,7 +238,7 @@ Share to ៖​
 
 投资资本额的增长表明，柬埔寨持续吸引大型投资项目，尤其是在农业和农工业领域。与此同时，工业领域仍然是推动投资活动和创造就业机会的主要动力。
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/10/65.jpg?w=800&ssl=1&quality=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F10%2F65.jpg&q=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
 
 中文编译 : 英淑萍 （ Im Sopheap ）
 
@@ -238,11 +276,11 @@ Share to ៖​
 
 通过此类合作，柬埔寨希望进一步增强自身国防能力，同时为维护地区及国际和平与安全作出建设性贡献。
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/10/62.jpg?w=800&ssl=1&quality=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F10%2F62.jpg&q=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/10/63.jpg?w=800&ssl=1&quality=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F10%2F63.jpg&q=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/10/64.jpg?w=800&ssl=1&quality=70" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F10%2F64.jpg&q=60" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
 
 中文编译: 英淑萍（Im Sopheap）
 
@@ -274,11 +312,11 @@ Share to ៖​
 
 此次大规模联合演习涵盖海上、空中和陆地行动，并动用了多种军事装备，包括军舰、直升机、装甲车辆、火炮、指挥与控制系统以及无人机（UAV）。
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/10/59.jpg?w=800&ssl=1&quality=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F10%2F59.jpg&q=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/10/60.jpg?w=800&ssl=1&quality=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F10%2F60.jpg&q=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/10/61.jpg?w=800&ssl=1&quality=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F10%2F61.jpg&q=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
 
 中文编译 : 英淑萍 （ Im Sopheap ）
 
@@ -290,7 +328,7 @@ Share to ៖​
 
 *2026-12-08*
 
-<div align="center"><img src="https://i3.wp.com/akp.gov.kh/fronts/img/akp-english.png?w=800&ssl=1&quality=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fakp.gov.kh%2Ffronts%2Fimg%2Fakp-english.png&q=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
 
 Share to ៖​
 
@@ -310,11 +348,11 @@ Share to ៖​
 
 柬埔寨传统婚礼成功列入联合国教科文组织《人类非物质文化遗产代表作名录》，标志着柬埔寨在国际上推广本国文化认同以及加强保护和传承祖先文化遗产、使其延续至后代的努力迈出了重要一步。
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/8/A_04.jpg?w=800&ssl=1&quality=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F8%2FA_04.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/8/A_05.jpg?w=800&ssl=1&quality=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F8%2FA_05.jpg&q=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/8/A_06.jpg?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F8%2FA_06.jpg&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 中文编译：英淑萍 (IM SOPHEAP)
 
@@ -510,7 +548,7 @@ Share to ៖​
 
 *2026-03-02*
 
-<div align="center"><img src="https://i3.wp.com/akp.gov.kh/fronts/img/akp-english.png?w=800&ssl=1&quality=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fakp.gov.kh%2Ffronts%2Fimg%2Fakp-english.png&q=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
 
 Share to ៖​
 
@@ -556,7 +594,7 @@ Share to ៖​
 
 *2026-03-02*
 
-<div align="center"><img src="https://i3.wp.com/akp.gov.kh/fronts/img/akp-english.png?w=800&ssl=1&quality=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fakp.gov.kh%2Ffronts%2Fimg%2Fakp-english.png&q=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
 
 Share to ៖​
 
@@ -642,44 +680,32 @@ Share to ៖​
 ---
 ### 外交部向外国使节通报打击网络犯罪行动情况
 
-*2026-02-18｜Agence Kampuchea Presse - AKP*
+*2026-02-18*
 
-Single Featured Post
+Share to ៖​
 
-外交部向外国使节通报打击网络犯罪行动情况
+柬新社金边，2026年2月18日
 
-![](http://web.archive.org/web/20260809161722im_/https://cloud.vdootech.com/cn/February/18/v2.jpg)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv2.jpg&q=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
 
-![](http://web.archive.org/web/20260809161722im_/https://cloud.vdootech.com/cn/February/18/v4.jpg)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv4.jpg&q=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
 
-![](http://web.archive.org/web/20260809161722im_/https://cloud.vdootech.com/cn/February/18/v6.jpg)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv6.jpg&q=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
 
-![](http://web.archive.org/web/20260809161722im_/https://cloud.vdootech.com/cn/February/18/v8.jpg)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv7.jpg&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
-![](http://web.archive.org/web/20260809161722im_/https://cloud.vdootech.com/cn/February/18/v9.jpg)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv8.jpg&q=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv9.jpg&q=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv10.jpg&q=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv3.jpg&q=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
 
 2月18日上午，柬埔寨外交与国际合作部代理部长Eat Sophea，以及国务部长兼打击网络诈骗委员会秘书长Chhay Sinarith，在金边外交与国际合作部共同主持召开专题通报会，向各国驻柬使节介绍柬埔寨政府近期开展打击网络犯罪行动的有关情况。
 
-柬埔寨部长呼吁确保流离失所平民安全返乡，称仍有逾2万人无法返...
+图片来源：Suos Savy
 
-![](http://web.archive.org/web/20260809161722im_/https://cn.akp.gov.kh/uploads/posts/2026/08/07/8XO7chdVPT0NFaz09k7FBndyRm8bEpQTI94SORdo.jpg)
-
-柬埔寨首相鼓励各大学注重教育质量，呼吁学生恪守纪律、秉持诚信
-
-![](http://web.archive.org/web/20260809161722im_/https://cn.akp.gov.kh/uploads/posts/2026/08/06/BtkIVcSEsSr87Z1OCWVcbAa1YxN1sTKE0YCPdYfS.jpg)
-
-第三届柬埔寨公私部门早餐交流会举办，聚焦供应链与产业转型
-
-![](http://web.archive.org/web/20260809161722im_/https://cn.akp.gov.kh/uploads/posts/2026/08/05/LuqxojpcoFrcwu42KPT7dTVIqtKI6L0E7k2h9qLP.jpg)
-
-第23届东盟公务员事务合作会议（ACCSM）暨第8届东盟与中日韩公务...
-
-![](http://web.archive.org/web/20260809161722im_/https://cn.akp.gov.kh/uploads/posts/2026/08/04/zVZCkIEJ5l8QUI45h5s3X5YbPbfDwj3Fe9lYBt4o.jpg)
-
-专题：金边在第二届国际议会大会（ISC-2）召开前崛起为议会外交...
-
-![](https://i3.wp.com/web.archive.org/web/20260809161722im_/https:/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=800&quality=75)
-
-標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+中文编译：金华良
 
 > 原文出處：[外交部向外国使节通报打击网络犯罪行动情况](https://cn.akp.gov.kh/post/detail/15)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準

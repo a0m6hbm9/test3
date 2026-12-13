@@ -136,67 +136,11 @@
 
 
 ---
-### 砂盟夺77席再获委托 阿邦佐矢言兑现承诺
-
-*2026-12-12 15:19｜更新：2026-12-13 04:21｜Jeeridyne*
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-12-at-23.15.42.jpeg&q=75)
-
-（古晋12日讯）砂盟在第13届砂选举中赢得77个议席，较2021年砂选举增加一席。砂盟主席拿督巴丁宜丹斯里阿邦佐哈里表示，这场胜利不仅彰显人民对砂盟的信任与支持，更意味着砂盟肩负着重大责任，必须切实履行人民所赋予的委托。
-
-也是砂总理的阿邦佐哈里今晚发表胜选演说时，代表砂盟全体领导层向砂人民表达谢意，感谢人民再次给予砂盟信任与委托。
-
-他强调，随着选举尘埃落定，砂盟将着重落实竞选宣言中所列明的各项政策与承诺，其中首要任务包括继续争取《1963年大马建国契约》下尚未落实的砂权益、进一步强化经济发展，以及加快城乡基础设施建设。
-
-“教育发展同样是砂盟未来施政重点之一。砂政府将持续完善教育政策，为砂年轻一代创造更多发展机会，确保他们拥有更加光明未来。”
-
-阿邦佐哈里表示，稳健的经济基础是推动砂持续发展的重要支柱。随着经济实力进一步增强，砂政府将有能力加大各领域发展力度，包括完善全砂水电供应设施，尤其是改善乡区基本民生设施。
-
-他也呼吁砂盟全体领导层继续团结一致、凝聚力量，以实际行动履行人民赋予的使命，共同推动砂迈向先进与繁荣，朝着成为马来西亚最先进区域的目标迈进。
-
-同时，阿邦佐哈里也向选举委员会及安全部队致谢，感谢各方努力与配合，确保本届砂选举在和平、有序及顺利情况下进行。
-
-他亦肯定媒体在选举期间所扮演的重要角色，感谢媒体工作者秉持公平与公正原则进行报道，让人民进一步了解砂政府所推行的政策、施政理念及未来发展方向。
-
-阿邦佐哈里重申，选举胜利并非终点，而是履行人民委托的重要起点。砂盟将继续肩负执政责任，兑现竞选承诺，稳步推进砂各项发展议程，致力建设一个更加先进、繁荣的砂拉越。
-
-> 原文出處：[砂盟夺77席再获委托 阿邦佐矢言兑现承诺](https://www.tvsarawak.my/2026/12/12/%e7%a0%82%e7%9b%9f%e5%a4%ba77%e5%b8%ad%e5%86%8d%e8%8e%b7%e5%a7%94%e6%89%98-%e9%98%bf%e9%82%a6%e4%bd%90%e7%9f%a2%e8%a8%80%e5%85%91%e7%8e%b0%e6%89%bf%e8%af%ba/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 陈冠勋：未来5年为马拉端争取更多发展工程
-
-*2026-12-12 15:05｜Mui Chin Tay*
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-8-3.png&q=75)
-
-（民丹莪12日讯）成功连任马拉端区议员的拿督陈冠勋承诺，未来5年将继续为马拉端争取更多发展工程，让当地人民共享发展成果。
-
-他称，此次选举充满挑战，对于成功连任感到高兴，而多数票较上届选举大幅增加，也让他感到有些意外。
-
-“这次的胜利不是我个人的胜利，而是全体马拉端人民的胜利。我要向所有选民说声谢谢。”
-
-陈冠勋今晚在民丹莪民众会堂获宣布胜选后，接受媒体访问时如是表示。
-
-他希望，拉让三角洲发展机构（RADDA）旗下尚未启动的工程，能够在未来数个月内陆续启动，同时也期待未来5年能有新一轮的发展工程惠及马拉端。
-
-“我将一如既往地努力工作，确保马拉端每一名人民都受到照顾，不让任何人掉队。”
-
-与此同时，陈冠勋也感谢砂总理拿督巴丁宜丹斯里阿邦佐哈里及党领袖给予信任，让他有机会再次披甲上阵。
-
-他也感谢砂人联党马拉端支部全体党员在过去两周竞选期间的辛勤付出，以及选举委员会、警方和相关部门为确保选举顺利进行所作出的努力，同时向媒体工作者表达谢意。
-
-陈冠勋在第13届砂选举中获得9952张选票，以5073张多数票击败获得4879张选票的行动党候选人黄秀励，成功捍卫马拉端区议席。
-
-> 原文出處：[陈冠勋：未来5年为马拉端争取更多发展工程](https://www.tvsarawak.my/2026/12/12/%e9%99%88%e5%86%a0%e5%8b%8b%ef%bc%9a%e6%9c%aa%e6%9d%a55%e5%b9%b4%e4%b8%ba%e9%a9%ac%e6%8b%89%e7%ab%af%e4%ba%89%e5%8f%96%e6%9b%b4%e5%a4%9a%e5%8f%91%e5%b1%95%e5%b7%a5%e7%a8%8b/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 选战落幕回归服务 沈桂贤：续落实人民委托
 
 *2026-12-12 15:57｜更新：2026-12-13 04:20｜Jeeridyne*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-12-at-23.53.54.jpeg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-12-at-23.53.54.jpeg&q=75)
 
 （古晋12日讯）砂人联党主席拿督阿玛沈桂贤表示，随着为期14天竞选活动落下帷幕，人民已作出选择，无论胜选或落败，各方都应重新投入工作，履行各自责任。
 
@@ -218,61 +162,109 @@
 
 
 ---
-### Tiong pertahan Dudong, majoriti melonjak kepada 13,369 undi
+### 罗克强获1万3316票 强势守住峇都吉当
 
-*2026-12-12 15:16｜Regina Lee*
+*2026-12-12 15:46｜Wee Sing Chia*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-12-at-22.56.22.jpeg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-12-at-23.38.50.jpeg&q=75)
 
-SIBU, 12 Dis: Calon Gabungan Parti Sarawak (GPS), Datuk Seri Tiong King Sing berjaya mempertahankan kerusi Dewan Undangan Negeri (DUN) Dudong dengan majoriti 13,369 undi, lebih dua kali ganda berbanding 5,806 undi pada pilihan raya negeri 2021.
+（古晋12日讯）砂政党联盟（GPS）峇都吉当区议席候选人拿督罗克强成功守土，以7159张多数票击败行动党候选人苏天仁，第三度蝉联该议席。
 
-Berdasarkan keputusan rasmi yang diumumkan Pegawai Pengurus Pilihan Raya DUN Dudong, Sait Enggang, Tiong memperoleh 19,563 undi, menewaskan calon Parti Bansa Dayak Sarawak (PBDS), Stanley Pua Api @ Japang yang meraih 6,194 undi dalam pertandingan satu lawan satu.
+选举官今晚9时16分宣布选举成绩时指出，罗克强获得1万3316张选票，远超苏天仁的6157张选票，以逾7千张多数票胜出。
 
-Mengulas kemenangan itu, Tiong melahirkan rasa gembira dengan peningkatan majoriti berkenaan, selain merakamkan penghargaan kepada pengundi atas kepercayaan mereka terhadap GPS.
+本次选举投票率为49.6%，共有171张废票。
 
-“Saya ingin mengucapkan terima kasih kepada rakyat yang menaruh keyakinan kepada GPS. Kita akan terus berusaha memajukan serta mencari peluang perkembangan ekonomi di kawasan Dudong ini,” katanya ketika ditemui selepas keputusan rasmi diumumkan, malam ini.
+这是罗克强第三度成功捍卫峇都吉当议席。他在成绩公布后接受媒体访问时表示，对于能够再次获得选民支持，感到荣幸与高兴，并感谢选民给予的信任。
 
-Peratusan keluar mengundi di DUN Dudong pula mencatatkan 45.33 peratus dengan 351 kertas undi ditolak, manakala 92 lagi tidak dikembalikan.
+他说，未来将继续做好本分，善用砂盟的平台为人民服务，进一步推动峇都吉当的发展。
 
-Pada pilihan raya negeri 2021, Tiong memenangi kerusi Dudong selepas memperoleh 9,390 undi dengan majoriti 5,806 undi dalam pertandingan lapan penjuru.
+“我会善用砂盟的平台为人民服务，把峇都吉当建设得更好。我们也会继续积极推动相关发展议程，并尽最大努力落实。”
 
-Kemenangan kali ini menyaksikan majoriti beliau meningkat sebanyak 7,563 undi, manakala jumlah undi diperoleh bertambah sebanyak 10,173 undi.
-
-> 原文出處：[Tiong pertahan Dudong, majoriti melonjak kepada 13,369 undi](https://www.tvsarawak.my/2026/12/12/tiong-pertahan-dudong-majoriti-melonjak-kepada-13369-undi/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[罗克强获1万3316票 强势守住峇都吉当](https://www.tvsarawak.my/2026/12/12/%e7%bd%97%e5%85%8b%e5%bc%ba%e8%8e%b71%e4%b8%873316%e7%a5%a8-%e5%bc%ba%e5%8a%bf%e5%ae%88%e4%bd%8f%e5%b3%87%e9%83%bd%e5%90%89%e5%bd%93/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
-### Mandat 77 kerusi bukti kepercayaan rakyat terhadap GPS
+### PM Anwar hubungi Abang Johari, zahir tahniah atas kemenangan GPS
 
-*2026-12-12 14:57｜更新：2026-12-12 17:01｜Jeeridyne*
+*2026-12-12 15:26｜更新：2026-12-12 17:02｜Luqman Muhammad*
 
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Watermark-25.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-45-1.jpg&q=75)
 
-KUCHING, 12 Dis: Kemenangan Gabungan Parti Sarawak (GPS) dengan memperoleh 77 kerusi pada Pilihan Raya Umum (PRU) DUN Sarawak Ke-13 mencerminkan kepercayaan rakyat terhadap gabungan itu untuk terus menerajui pentadbiran negeri.
+KUCHING, 12 Dis: Perdana Menteri, Datuk Seri Anwar Ibrahim menghubungi Pengerusi Gabungan Parti Sarawak (GPS), Datuk Patinggi Tan Sri Abang Johari Tun Openg bagi menzahirkan ucapan tahniah atas kemenangan gabungan itu pada Pilihan Raya DUN Sarawak Ke-13.
 
-Pengerusi GPS merangkap Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, pencapaian itu merupakan satu amanah dan tanggungjawab besar yang perlu digalas bagi meneruskan agenda pembangunan serta menjamin kesejahteraan rakyat.
+Abang Johari mengesahkan menerima panggilan daripada Anwar ketika sidang media selepas Majlis Memantau Keputusan PRU DUN Sarawak Ke-13 di Borneo Convention Centre Kuching (BCCK), malam ini.
 
-GPS berjaya menambah satu kerusi berbanding 76 kerusi yang dimenangi pada Pilihan Raya Sarawak 2021.
+Menurut beliau, hubungan baik antara Kerajaan Persekutuan dan kerajaan Sarawak perlu terus diperkukuh bagi memastikan kerjasama antara kedua-dua pihak dapat diteruskan.
 
-Beliau turut merakamkan penghargaan kepada seluruh rakyat Sarawak atas kepercayaan dan keyakinan yang terus diberikan kepada GPS untuk menerajui pentadbiran negeri.
+“Saya mendapat panggilan daripada Perdana Menteri dan Perdana Menteri mengucapkan selamat kepada kami dalam kemenangan kami.
 
-Abang Johari menegaskan bahawa mandat yang diberikan akan diterjemahkan menerusi pelaksanaan dasar dan komitmen yang telah digariskan dalam manifesto GPS.
+“Dan kami ingin mempunyai hubungan yang baik, hubungan antara kerajaan Perdana Menteri dan kerajaan Sarawak untuk teruskan hubungan antara Perdana Menteri dan kami,” kata beliau.
 
-“Antara keutamaan utama ialah meneruskan usaha mendapatkan kembali hak-hak Sarawak yang masih tertunggak di bawah Perjanjian Malaysia 1963 (MA63), memperkukuh ekonomi serta mempergiat pembangunan infrastruktur di kawasan bandar dan luar bandar,” kata beliau dalam ucapan pengumuman keputusan rasmi PRU DUN Sarawak Ke-13 di BCCK sebentar tadi.
+GPS memperoleh 77 daripada 82 kerusi Dewan Undangan Negeri (DUN) yang dipertandingkan pada PRU DUN Sarawak Ke-13.
 
-Beliau menyifatkan sektor pendidikan turut menjadi antara fokus utama bagi memastikan generasi muda Sarawak mempunyai masa depan yang lebih cerah.
+Kemenangan itu membolehkan gabungan berkenaan meneruskan pentadbiran negeri dengan mandat baharu daripada rakyat.
 
-Menurut Abang Johari, kedudukan ekonomi yang kukuh akan membolehkan kerajaan mempertingkatkan pembangunan dalam pelbagai sektor, termasuk memperluas kemudahan bekalan air dan elektrik di seluruh Sarawak, khususnya di kawasan luar bandar.
+> 原文出處：[PM Anwar hubungi Abang Johari, zahir tahniah atas kemenangan GPS](https://www.tvsarawak.my/2026/12/12/pm-anwar-hubungi-abang-johari-zahir-tahniah-atas-kemenangan-gps/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
 
-Abang Johari turut menyeru seluruh kepimpinan GPS agar terus merapatkan barisan dan memperkukuh kerjasama dalam merealisasikan aspirasi menjadikan Sarawak sebuah wilayah yang maju dan makmur.
 
-Dalam pada itu, beliau merakamkan penghargaan kepada Suruhanjaya Pilihan Raya (SPR) serta pasukan keselamatan atas komitmen mereka dalam memastikan proses pilihan raya berlangsung dengan aman, lancar dan teratur.
+---
+### Peti undi terakhir selamat tiba, DUN Belaga dimenangi Liwan Lagang
 
-Beliau turut menghargai peranan pengamal media dalam menyampaikan laporan secara adil dan saksama, sekali gus membantu rakyat memahami dasar serta agenda pembangunan yang dilaksanakan oleh kerajaan.
+*2026-12-13 04:51｜Connie Grace*
 
-Abang Johari menegaskan bahawa GPS akan terus komited melaksanakan amanah yang diberikan rakyat serta meneruskan usaha menjadikan Sarawak antara wilayah termaju di Malaysia. – TVS
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-13T123304.226.png&q=75)
 
-> 原文出處：[Mandat 77 kerusi bukti kepercayaan rakyat terhadap GPS](https://www.tvsarawak.my/2026/12/12/mandat-77-kerusi-bukti-kepercayaan-rakyat-terhadap-gps/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
+BELAGA, 13 Dis: Keputusan Pilihan Raya Umum (PRU) Dewan Undangan Negeri (DUN) Sarawak bagi kawasan DUN Belaga yang ditangguhkan malam tadi akhirnya berjaya diisytiharkan hari ini selepas peti undi terakhir yang sebelum ini terkandas akibat faktor lokasi dan keselamatan petugas Suruhanjaya Pilihan Raya (SPR) selamat tiba di Belaga.
+
+Pegawai Pengurus Pilihan Raya DUN Belaga, Bidah Lujah berkata, ketibaan peti undi berkenaan membolehkan proses pengisytiharan keputusan dilaksanakan selepas tidak dapat diselesaikan pada hari sebelumnya.
+
+Menurut beliau, faktor muka bumi, lokasi geografi serta jarak antara pusat mengundi menjadi antara cabaran utama dalam menguruskan proses pilihan raya di kawasan berkenaan.
+
+“Belaga menjadi DUN yang terakhir mengumumkan atau mengisytiharkan keputusannya memandangkan kita tidak dapat mengumumkan semalam disebabkan satu daripada peti undi kita tidak dapat dibawa keluar dari pusat mengundi disebabkan bentuk muka bumi dan geografi yang berbeza serta faktir keselamatan petugas SPR.
+
+“Bagaimanapun, pagi ini pasukan kita telah berjaya sampai di sini dengan selamat dan kita telah memperoleh keputusannya,” katanya ketika ditemui media selepas mengumumkan keputusan PRU DUN Belaga, pada Ahad.
+
+Datuk Liwan Lagang dari Gabungan Parti Sarawak (GPS) berjaya mempertahankan kerusi DUN Belaga selepas memperoleh kemenangan dengan majoriti 3,413 undi.
+
+Liwan memperoleh sebanyak 4,724 undi, manakala pencabarnya, Richard Saging daripada Parti Bansa Dayak Sarawak (PBDS) meraih 1,311 undi, sebanyak 93 undi ditolak, manakala peratusan keluar mengundi direkodkan sebanyak 47.31 peratus.
+
+Pada masa sama, Bidah menzahirkan penghargaan kepada petugas Polis Diraja Malaysia (PDRM), petugas Suruhanjaya Pilihan Raya (SPR) dalam membantu memastikan kelancaran pengurusan pilihan raya di Belaga.
+
+“Dari segi kerja berpasukan, Belaga sangat bagus. Semua pihak agensi yang terlibat dengan kita, Pejabat Daerah, PDRM, SPR dan juga agensi-agensi lain memberikan kerjasama yang sangat baik.
+
+“Ini sangat memudahkan kita dalam pelaksanaan tugas,” katanya.-TVS
+
+> 原文出處：[Peti undi terakhir selamat tiba, DUN Belaga dimenangi Liwan Lagang](https://www.tvsarawak.my/2026/12/13/peti-undi-terakhir-selamat-tiba-dun-belaga-dimenangi-liwan-lagang/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Tiga ekor buaya berjaya ditangkap di Tebingan Sungai Sarawak
+
+*2026-12-13 02:33｜TVS*
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-13T090713.964.png&q=75)
+
+KUCHING, 13 Dis: Tiga ekor buaya berjaya ditangkap dan dikeluarkan dari Sungai Sarawak menerusi operasi pemantauan dan penangkapan yang dijalankan Sarawak Forestry Corporation (SFC) sejak 7 Disember lalu.
+
+Dalam operasi terbaharu kelmarin pasukan Swift Wildlife Action Team (SWAT) SFC dengan kerjasama pemburu buaya berlesen, Sarawak CROCTER, berjaya menangkap dua ekor buaya masing-masing berukuran lima dan lapan kaki.
+
+Operasi berkenaan dilaksanakan susulan beberapa laporan penampakan buaya di sekitar Tebingan Sungai Sarawak khususnya di kawasan tumpuan orang ramai.
+
+SFC dalam kenyataannya memaklumkan operasi pemantauan dan penangkapan masih diteruskan bagi mengesan buaya lain, terutama yang bersaiz besar dan dilaporkan berada di sekitar kawasan berkenaan.
+
+“Orang ramai bagaimanapun diingatkan supaya tidak menganggap kawasan Tebingan Sungai Sarawak sudah bebas daripada ancaman buaya walaupun tiga reptilia itu berjaya ditangkap.
+
+“Mereka turut dinasihatkan supaya sentiasa berwaspada ketika berada berhampiran sungai serta mengelakkan diri daripada berada terlalu dekat dengan gigi air,” kata kenyataan itu.
+
+Orang ramai juga diminta tidak memberi makanan kepada buaya atau membuang sisa makanan ke dalam sungai kerana tindakan itu boleh menarik kehadiran reptilia berkenaan.
+
+Sebarang penampakan buaya hendaklah dilaporkan segera menerusi aplikasi Sarawak Croc Watch, talian hotline atau pejabat SFC berhampiran.
+
+SFC merakamkan penghargaan kepada orang ramai yang menyalurkan maklumat serta semua pihak yang membantu menjayakan operasi berkenaan.
+
+SFC menegaskan komitmennya untuk terus mengurus konflik manusia-buaya dengan mengutamakan keselamatan komuniti.-TVS
+
+> 原文出處：[Tiga ekor buaya berjaya ditangkap di Tebingan Sungai Sarawak](https://www.tvsarawak.my/2026/12/13/tiga-ekor-buaya-berjaya-ditangkap-di-tebingan-sungai-sarawak/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -435,6 +427,26 @@ Abang Johari menegaskan bahawa GPS akan terus komited melaksanakan amanah yang d
 随着砂盟在本届选举中大获全胜，该盟已获得人民赋予的新委托，将继续掌舵砂政权。
 
 > 原文出處：[阿邦佐：砂依法争取权益 携联邦寻求共赢](https://www.tvsarawak.my/2026/12/13/%e9%98%bf%e9%82%a6%e4%bd%90%ef%bc%9a%e7%a0%82%e4%be%9d%e6%b3%95%e4%ba%89%e5%8f%96%e6%9d%83%e7%9b%8a-%e6%90%ba%e8%81%94%e9%82%a6%e5%af%bb%e6%b1%82%e5%85%b1%e8%b5%a2/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Datu Jack akui gembira, gugup raih kemenangan Batu Danau
+
+*2026-12-13 00:58｜Yazid Ibrahim*
+
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWatermark-14-1.png&q=75)
+
+LIMBANG, 13 Dis: Gembira bercampur gugup mewarnai kemenangan Ahli Dewan Undangan Negeri (ADUN) Batu Danau, Datu Jack Liam selepas diberi kepercayaan pengundi untuk mewakili DUN Batu Danau pada Pilihan Raya Umum (PRU) Dewan Undangan Negeri (DUN) Sarawak Ke-13.
+
+Beliau berkata, kemenangan itu cukup bermakna kerana ia merupakan pengalaman pertama beliau menyertai arena politik dan bertanding dalam pilihan raya.
+
+“Saya sangat gembira, walaupun ada rasa gementar dan gugup kerana ini kali pertama dan pengalaman baharu bagi saya dalam arena politik.Terima kasih kepercayaan yang diberikan pengundi di Batu Danau,” katanya.
+
+Jack turut merakamkan penghargaan kepada pengundi serta menegaskan kerjasama semua pihak penting bagi merealisasikan agenda pembangunan di kawasan berkenaan.
+
+Dalam keputusan rasmi PRU DUN Sarawak Ke-13, Datu Jack yang mewakili Gabungan Parti Sarawak (GPS) memperoleh 7,044 undi untuk menang dengan majoriti 6,277 undi, manakala calon Parti Bansa Dayak Sarawak (PBDS), Peri Lusong, memperoleh 767 undi. -TVS
+
+> 原文出處：[Datu Jack akui gembira, gugup raih kemenangan Batu Danau](https://www.tvsarawak.my/2026/12/13/datu-jack-akui-gembira-gugup-raih-kemenangan-batu-danau/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

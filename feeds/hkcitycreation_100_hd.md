@@ -3502,7 +3502,7 @@ A post shared by 你好，我來自香港，我叫阿強 (@iam_error505)
 
 就在戰爭爆發翌日，導演奧哈莎爾芭（Olha Zhurba）已經拿起相機，拍下學生在地庫製作燃燒彈、民眾塞滿火車站逃亡的畫面，決心留守，只因「將來一切都可能會被清洗，這些片段就是見證。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F05%2FP1082097-2.jpg&q=75" alt="P1082097 2"></div><p align="center"><em>P1082097 2</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F05%2FP1082097-2.jpg&q=75" alt="P1082097 2"></div><p align="center"><em>P1082097 2</em></p>
 
 一切要由三年前那個清晨說起。奧哈莎爾芭和丈夫住在基輔近郊小鎮布查（Bucha），因為爆炸聲，那夜（2月24日）他們在清晨四五時已經醒來，當時社交媒體充斥著不同訊息，媒體形容俄羅斯大舉入侵，儘管不願相信，但他們似乎意識到戰爭的來臨。當時的她望向大廈外方，看見一片恐慌，民眾紛紛在停車場收拾行李，帶同小孩和狗隻準備疏散到其他地方。
 
@@ -4170,7 +4170,7 @@ Hair: Lupus Chui @Orient4
 
 他說：「在員工面前，其實我甚麼都不識，他們無需要聽我說話，反而是我向他們學習，我要去聽他們說話，做到我識，這份感受好好。你不去做多點事，學多點事，憑甚麼跟他們說話？所以我會執枱、抹枱，連洗廁所都做過。」餐廳裏的一件一物，就在無意間留下感情。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F03%2FP1081855.jpg&q=75" alt="P1081855"></div><p align="center"><em>P1081855</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F03%2FP1081855.jpg&q=75" alt="P1081855"></div><p align="center"><em>P1081855</em></p>
 
 他沒有經歷餐廳過去五十年的高高低低，若要說最困難的時候，他會形容是近年剛剛合併那段日子，廚房縮小一半，爐具器皿不合用，令他們的食物味道改變不少。他足足花了一年時間，更換裝備、尋覓昔日的師傅回來，渴望保留從前最原始的味道。「一個老字號，有些東西變了就會不同了，不再是從前的那碗麵，我和客人都很想找回以前那份味道。」
 
@@ -4412,7 +4412,7 @@ Hair: Lupus Chui @Orient4
 
 但這一次讀得更加辛苦，要拿著幾張紙巾讀，一邊讀一邊喊。「我的同學，年紀少我一半，很多都是港大法律系畢業，甚至是牛津、劍橋畢業回來，全部都是叻人。我走近他們，我只是一個師奶，這個師奶讀得很辛苦。」她就在淚水中捱過那一年，再找到師傅，走進大律師名列。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F02%2FP1081462.jpg&q=75" alt="P1081462"></div><p align="center"><em>P1081462</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F02%2FP1081462.jpg&q=75" alt="P1081462"></div><p align="center"><em>P1081462</em></p>
 
 跟以前打工不同，大律師的工作，就像自己經營一間公司，要自己找案件，又是需要重新適應的階段。她坦言：「我只懂得跑，不懂得做人。不過最初讀法律的目標，不是為了賺錢，而是希望可以幫到這個地方。如果有人找不到律師、請不起律師，我希望我可以有所發揮。」
 

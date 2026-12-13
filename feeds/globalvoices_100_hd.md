@@ -3876,7 +3876,7 @@ Nigina 目前正在對同樣逃離家鄉、來到伊斯坦堡的俄羅斯人進�
 
 而在卡德柯伊、反戰音樂會的現場──三月上旬才到伊斯坦堡的 Evgeniy 一個人站在場外，呼籲大家團結反戰；他手中的告示這樣寫道：「我們自顧不暇，竟讓戰爭發生。」Evgeniy 受訪時說，在 2014 年、俄羅斯 併吞了克里米亞 的時候，俄羅斯人都忙著自己的事、無暇他顧。「沒有人預見得到，居然會發生今天這樣的事情。而在我看來，即便是現在、在伊斯坦堡這裡，俄羅斯人多還是各有各忙──忙著 到銀行開戶 、忙著申請居留許可；可是在烏克蘭，戰火正在蔓延。雖然我也理解，大家都有自己的問題要面對，但再怎麼說，現在沒有什麼比烏克蘭正在經歷的一切來得更為迫切、更需要大家關注了。」
 
-![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2022/03/IMG_1625.jpeg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F03%2FIMG_1625.jpeg&q=75)
 
 音樂會場外，舉著告示的 Evgeniy（照片由作者提供）
 
@@ -3960,7 +3960,7 @@ Today they destroyed the building of the main department of the State Emergency 
 
 *2022-02-22 06:00｜更新：2022-05-31 20:57｜Chaikhana.media*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F09%2FScreen-Shot-2021-09-20-at-8.37.00-AM.png&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F09%2FScreen-Shot-2021-09-20-at-8.37.00-AM.png&q=75)
 
 （攝影：Artem Mikryukov；經 Chaikhana Media 授權使用）
 
@@ -4786,7 +4786,7 @@ The FCCC is concerned and saddened to learn that John Sudworth, the BBC’s awar
 
 因應這種情況，非政府組織和原住民組織 組成 聯盟，要求秘魯政府確保原住民能有 參與諮詢的權利 ，向相關企業問責。
 
-![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2021/04/DAR.jpeg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F04%2FDAR.jpeg&q=75)
 
 柲魯亞馬遜森林，靠近58號區塊。照片來自DAR。授權使用。
 
@@ -4808,7 +4808,7 @@ The FCCC is concerned and saddened to learn that John Sudworth, the BBC’s awar
 
 根據亞馬遜環境保育組織「亞馬遜前線」的 報告 ：亞馬遜原住民從數千年的觀察中，累積了大量關於森林的知識，包括如何維護本地生態系統的再生。
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F04%2FDAR.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F04%2FDAR.jpg&q=75)
 
 Photo from DAR activists showing maps of Block 58, used with permission
 
@@ -5426,7 +5426,7 @@ In the image: “The world says it already misses you. Come back!”.
 
 詩人Valzhyna Mort表示：過去幾個月來我們看到最大的弱點是，政府對其人民所知甚少。
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F08%2FValzhynaMort2019Kapitonava.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F08%2FValzhynaMort2019Kapitonava.jpg&q=75)
 
 圖為白俄羅斯詩人Valzhyna Mort。照片由Tanya Kapitonova提供，經授權使用。
 
@@ -5834,7 +5834,7 @@ This story is part of Global Voices’ special coverage of COVID-19 and offers a
 
 在新冠肺炎的疫情中，世界各地的民眾利用敲擊鍋碗瓢盆的方式，吸引政治人物和決測者的注意力......
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F04%2FBolsonaro_%C3%A9_alvo_de_panela%C3%A7o_durante_pronunciamento_sobre_coronav%C3%ADrus_-_YouTube_-_2020-04-13_19.22.34.png&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F04%2FBolsonaro_%C3%A9_alvo_de_panela%C3%A7o_durante_pronunciamento_sobre_coronav%C3%ADrus_-_YouTube_-_2020-04-13_19.22.34.png&q=75)
 
 3月24日，巴西總統在電視上舉行全國性演說時，巴西民眾在自家陽台上抗議的畫面。 圖片:德國之聲(Deutsche Welle)在Youtube頻道上的新聞截圖。
 
@@ -6184,7 +6184,7 @@ ADN-Balkans的創始成員包含兩個全球之聲的內容夥伴，分別是來
 
 阿根廷自上月三十日進入強制居家隔離後，因遭受性暴力而撥打求助專線的女性增加了六成之多。
 
-![](https://i3.wp.com/es.globalvoices.org/wp-content/uploads/2020/03/ruidazo.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fes.globalvoices.org%2Fwp-content%2Fuploads%2F2020%2F03%2Fruidazo.png&q=75)
 
 阿根廷公共新聞電視台(Televisión Pública Noticias)在 Youtube 頻道上的截圖。
 
@@ -6550,7 +6550,7 @@ RM： 以我們1965年的經歷來看，有各種原因造成了多個後果。�
 
 Filip Noubel：你是一名尼泊爾裔印度籍作家，成長於錫金，以英語書寫；2020年3月，你以代表印度文學的身份被邀請參加巴黎 書展 。你如何看待這種文化及語言聯繫的混合？
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F02%2FEC_PARAJULY_FUIR_300RVB.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F02%2FEC_PARAJULY_FUIR_300RVB.jpg&q=75)
 
 圖為Parajuly小說《我所逃離的土地》(暫譯，Land Where I Flee)的法語版本書封。圖片經授權使用。
 

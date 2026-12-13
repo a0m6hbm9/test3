@@ -1,3 +1,15 @@
+### 'Human suffering is not a weapon': Israel's new foreign minsiter wants a reset
+
+*2026-12-13 14:30｜Matthew Doran*
+
+Israel's new foreign minister is vowing the country's new government will reset its relationship with the world, insisting the "suffering" of Palestinians in Gaza does not make Israel any safer.
+
+標籤：World Politics、Foreign Affairs、Unrest, Conflict and War
+
+> 原文出處：['Human suffering is not a weapon': Israel's new foreign minsiter wants a reset](https://www.abc.net.au/news/2026-12-14/israel-foreign-minister-yair-lapid-speech-palestinian-suffering/107494684)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### US rallies honour Chinese chef killed in NYC subway attack
 
 *2026-12-13 09:26｜Rex Siu*
@@ -283,15 +295,3 @@ Tim Tszyu cops another devastating knockout, sent to the canvas three times in h
 標籤：Boxing、Sport
 
 > 原文出處：[Tszyu's boxing future questioned again after another brutal knockout in title fight](https://www.abc.net.au/news/2026-12-13/live-tim-tszyu-vs-erislandy-lara-boxing-fight/107492344)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Police seek e-scooter rider after hit-and-run crash injures pedestrian
-
-*2026-12-13 00:41｜Sian Johnson*
-
-The husband of a woman injured in a hit-run collision with an e-scooter while walking has described the treatment of his wife as "inhuman" as police hunt for the rider believed to be responsible.
-
-標籤：Road Accidents and Incidents
-
-> 原文出處：[Police seek e-scooter rider after hit-and-run crash injures pedestrian](https://www.abc.net.au/news/2026-12-13/appeal-after-escooter-hit-run-crash/107493814)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準

@@ -1,3 +1,23 @@
+### New Israel FM vows to address Palestinian suffering
+
+*2026-12-13 22:31*
+
+Israel's new foreign minister vowed on Sunday to turn around "catastrophic" handling of international rel...
+
+New Israel FM vows to address Palestinian suffering
+
+2026-12-13 HKT 22:31
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881373_1_20261213223119.jpg&q=75" alt="Yair Lapid has denounced Netanyahu for casting all criticism of Israel&#x27;s actions as antisemitism following the unprecedented October 7, 2023 attack. File photo: Reuters"></div>
+
+Yair Lapid has denounced Netanyahu for casting all criticism of Israel's actions as antisemitism following the unprecedented October 7, 2023 attack. File photo: Reuters
+
+Israel's new foreign minister vowed on Sunday to turn around "catastrophic" handling of international relations by ousted prime minister Benjamin Netanyahu and promised not to treat Palestinian suffering as a "weapon". Hours after sometimes violent right-wing demonstrations called by Netanyahu against the new government of Prime Minister Gadi Eisenkot, new top diplomat Yair Lapid said Israel needed to listen to its foreign critics and repair its standing within the West. Lapid, an urbane former television journalist turned politician who is starting his second stint as foreign minister, denounced Netanyahu for casting all criticism of Israel's actions as antisemitism following the unprecedented October 7, 2023 attack by Hamas. "After October 7th, the greatest disaster to befall the Jewish people since the Holocaust, when the entire world sought only to support us, a catastrophic mismanagement and persistent irresponsibility caused the most severe diplomatic crisis in Israel's history," Lapid said at a handover ceremony days after taking office. "Not everything will change in two weeks. But we will be a normal government, with a very normal prime minister, Gadi Eisenkot. He is a decent, wise and moderate man who has no desire to fight with the entire world." Addressing a key issue that has sullied Israel's reputation, Lapid voiced sympathy for the suffering of Palestinian civilians in Gaza, which the Israeli military has reduced to rubble since the October 7 attacks. He made clear that Israel would still attack Hamas, saying it was "inconceivable" that the group remained armed and in charge in Gaza. "We will have to address this. On the other hand, the suffering of the residents of Gaza – 1.4 million people living in tents without electricity, heating or sewage systems – is a human tragedy and contributes nothing to Israel's security," he said. "Human suffering is not a weapon." Lapid also vowed Israel would crack down on rampant violence by extremist settlers, politically supported by Netanyahu's allies, in the occupied West Bank. "Anyone who attacks Palestinians in Judea and Samaria, burns down houses and desecrates mosques and churches, is a criminal and a terrorist and a source of shame for every one of us. We will put an end to this," he said, using a biblical name for the West Bank. Israel's critics will likely judge the new government by its actions, with strikes in Gaza unabated since Eisenkot took office late Thursday. Lapid also made clear that the new government was not rushing into a peace process with the Palestinians, as demanded by much of the world. "A Palestinian state will not be established in the coming years. It is not feasible from a security standpoint, and following October 7, it also lacks majority support within Israel," he said. In another break with Netanyahu, Eisenkot said his cabinet on Monday would establish a state commission of inquiry into the October 7 attack. The commission, widely backed in polls by the Israeli public, would investigate security lapses that allowed Hamas to carry out the attack. (AFP)
+
+> 原文出處：[New Israel FM vows to address Palestinian suffering](https://news.rthk.hk/rthk/en/component/k2/1881373-20261213.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Elusive tiger caught in India after frustrating search
 
 *2026-12-13 20:42*
@@ -1977,21 +1997,3 @@ The seminar will be held at Central Government Offices in Tamar. File photo: RTH
 A seminar hosted by two members of the central government's publicity delegation will take place next Monday to promote the spirit of the Fifth Plenary Session of the 20th Communist Party of China (CPC) Central Committee. Xie Chuntao, the executive vice president of the Party School of the CPC Central Committee (National Academy of Governance), and Zhang Yuzhuo, president of the Chinese Academy of Engineering, will lead the seminar. Senior SAR officials, as well as people from various sectors of the community, will attend the seminar either at government headquarters or a satellite venue at Sheung Wan Civic Centre. "The Resolution of the Central Committee of the Communist Party of China on Certain Major Issues concerning Persevering with Full and Rigorous Party Self-Governance adopted at the Fifth Plenary Session of the 20th CPC Central Committee is of great positive impact to the implementation of 'one country, two systems' and Hong Kong's development," a government spokesman said. "Members of the public should actively seek to understand the spirit of the Fifth Plenary Session." RTHK will broadcast the seminar live from 9:30am on its TV 31 and website. Alternatively, people can tune in by going onto the Facebook page of the Constitutional and Mainland Affairs Bureau.
 
 > 原文出處：[Seminar to promote spirit of Fifth Plenary Session](https://news.rthk.hk/rthk/en/component/k2/1880922-20261209.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### CM hospital to roll out 24-hour inpatient services
-
-*2026-12-09 19:24*
-
-CM hospital to roll out 24-hour inpatient services
-
-2026-12-09 HKT 19:24
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880925_1_20261209192410.jpg&q=75" alt="The government-subsidised inpatient package at the Chinese Medicine Hospital will be priced at HK$980 per day. Photo courtesy of Chinese Medicine Hospital of Hong Kong"></div>
-
-The government-subsidised inpatient package at the Chinese Medicine Hospital will be priced at HK$980 per day. Photo courtesy of Chinese Medicine Hospital of Hong Kong
-
-The Chinese Medicine Hospital will begin 24-hour inpatient services on Friday, extending its services beyond those for outpatient and day care. The hospital located in Tseung Kwan O will start off with 32 beds on the first day of a phased roll-out that will reach a first-phase complement of 93 inpatient beds, the Health Bureau said on Wednesday. The hospital is also boosting its radiological diagnostics capacity with CT, MRI and ultrasound scanning technology coming on stream to support the inpatient launch. However, it will not have an intensive care unit or an accident and emergency department. Speaking at a press conference, the hospital's chair Wong Kwai-huen said the hospital plans to expand its services and training further, while promoting traditional Chinese medicine across the territory. "To continue increasing outpatient and day-patient service volumes and the number of special disease programmes as planned, we will also further expand training programmes for Chinese medicine students, Chinese medicine practitioners, and cross-disciplinary healthcare professionals, actively advance research work, build the Clinical Trial and Research Centre, and continue promoting research on herb-drug interactions." Wong noted that public demand had consistently exceeded the original forecast. "As at November 30 this year, the outpatient service volume of the hospital has already exceeded 140,000 patients in less than a year since commencing services, more than double the original target of 60,000," he said. Secretary for Health Lo Chung-mau described the the launch of 24-hour inpatient services as a "major breakthrough in Hong Kong's healthcare development". The government-subsidised inpatient package at the Chinese Medicine Hospital will be priced at HK$980 per day. It will cover accommodation, visits by both Chinese and Western medicine doctors, Chinese medicine treatments as well as routine lab and X-ray tests. CT and MRI scans will be charged separately.
-
-> 原文出處：[CM hospital to roll out 24-hour inpatient services](https://news.rthk.hk/rthk/en/component/k2/1880925-20261209.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準

@@ -754,7 +754,7 @@
 
 在第三届乌兹别克斯坦—俄罗斯媒体论坛上，俄罗斯塔斯社社长安德烈·孔德拉绍夫谈到了大众媒体在加强两国合作中的作用、现代媒体面临的任务以及联合项目前景。
 
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/11/09/13/00/H6mazx1OOUU4a4Re6Vt0P5u2L8z3MXVl_low.jpg?w=1200&ssl=1&quality=75" alt="乌兹别克斯坦与俄罗斯媒体合作：新项目、共同目标和可信信息空间"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F09%2F13%2F00%2FH6mazx1OOUU4a4Re6Vt0P5u2L8z3MXVl_low.jpg&q=75" alt="乌兹别克斯坦与俄罗斯媒体合作：新项目、共同目标和可信信息空间"></div>
 
 乌兹别克斯坦与俄罗斯媒体合作：新项目、共同目标和可信信息空间
 
@@ -768,7 +768,7 @@
 
 目前，第三届乌兹别克斯坦—俄罗斯媒体论坛在我国首都“希尔顿”酒店启动。
 
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/11/09/13/00/H6mazx1OOUU4a4Re6Vt0P5u2L8z3MXVl_low.jpg?w=1200&ssl=1&quality=75" alt="乌兹别克斯坦与俄罗斯媒体合作：新项目、共同目标和可信信息空间"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F09%2F13%2F00%2FH6mazx1OOUU4a4Re6Vt0P5u2L8z3MXVl_low.jpg&q=75" alt="乌兹别克斯坦与俄罗斯媒体合作：新项目、共同目标和可信信息空间"></div>
 
 乌兹别克斯坦与俄罗斯媒体合作：新项目、共同目标和可信信息空间
 
@@ -1066,7 +1066,7 @@ FlyArystan将开通阿拉木图至乌尔根奇的直飞航班
 
 双方特别重视进一步扩大乌兹别克斯坦和中国在交通运输和物流领域的务实合作，发展现代化物流基础设施，并实施联合项目。
 
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2022/01/19/08/14/idnB63lSjMRklDfumjQ5Dw0PYKBjdur1_low.png?w=1200&ssl=1&quality=75" alt="乌兹别克斯坦与中国讨论加强货物运输的问题"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2022%2F01%2F19%2F08%2F14%2FidnB63lSjMRklDfumjQ5Dw0PYKBjdur1_low.png&q=75" alt="乌兹别克斯坦与中国讨论加强货物运输的问题"></div>
 
 乌兹别克斯坦与中国讨论加强货物运输的问题
 
@@ -1190,7 +1190,7 @@ FlyArystan将开通阿拉木图至乌尔根奇的直飞航班
 
 金价上涨显著增加了乌兹别克斯坦的国际储备。然而，贵金属价格的急剧下跌可能会对该国的储备和出口收入产生负面影响。惠誉评级已将乌兹别克斯坦列为最易受金价波动影响的国家之一。
 
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/08/05/17/10/iCPQ29UnI3AzZZC9efFdEZPSrqxrJs53_low.jpg?w=1200&ssl=1&quality=75" alt="来自合作伙伴——新乌兹别克斯坦的信息"></div><p align="center"><em>来自合作伙伴——新乌兹别克斯坦的信息</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F05%2F17%2F10%2FiCPQ29UnI3AzZZC9efFdEZPSrqxrJs53_low.jpg&q=75" alt="来自合作伙伴——新乌兹别克斯坦的信息"></div><p align="center"><em>来自合作伙伴——新乌兹别克斯坦的信息</em></p>
 
 > 原文出處：[乌兹别克斯坦黄金储量占世界比例第一](https://uza.uz/cn/posts/_898715)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
 
@@ -1216,7 +1216,7 @@ FlyArystan将开通阿拉木图至乌尔根奇的直飞航班
 
 乌兹别克斯坦的数字服务、市场服务出口以及信息技术领域的投资正在稳步增长。
 
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/07/07/14/44/iSMWm7hiISMRXifwVKOPsrJwZ8LN9aJK_low.jpg?w=1200&ssl=1&quality=75" alt="考虑了在公共行政领域引入单一数字平台的措施"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F07%2F07%2F14%2F44%2FiSMWm7hiISMRXifwVKOPsrJwZ8LN9aJK_low.jpg&q=75" alt="考虑了在公共行政领域引入单一数字平台的措施"></div>
 
 考虑了在公共行政领域引入单一数字平台的措施
 
@@ -1244,7 +1244,7 @@ FlyArystan将开通阿拉木图至乌尔根奇的直飞航班
 
 越南社会主义共和国驻乌兹别克斯坦特命全权大使丹明魁访问了乌兹别克斯坦最高会议参议院。
 
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2022/10/13/12/30/JVzoSPIf86qR5xPk7RxJ9HyDclTlJCSA_low.jpg?w=1200&ssl=1&quality=75" alt="乌兹别克斯坦总统强调要从根本上扩大与越南的互利合作"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2022%2F10%2F13%2F12%2F30%2FJVzoSPIf86qR5xPk7RxJ9HyDclTlJCSA_low.jpg&q=75" alt="乌兹别克斯坦总统强调要从根本上扩大与越南的互利合作"></div>
 
 乌兹别克斯坦总统强调要从根本上扩大与越南的互利合作
 
@@ -1270,7 +1270,7 @@ FlyArystan将开通阿拉木图至乌尔根奇的直飞航班
 
 今年1月，作为总统访华的一部分，纳曼干州州长沙夫卡特·阿卜杜拉佐科夫率领的代表团与中矿（山西）能源集团有限公司达成了价值2亿美元的重大经济协议。 根据该协议，拟在楚斯特地区实施铜矿开采项目。
 
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/08/12/16/07/fjqvsDQDvDpC8Dw5F1wEGuRTfVtQXShV_low.jpg?w=1200&ssl=1&quality=75" alt="与中国的伙伴关系进入新阶段"></div><p align="center"><em>与中国的伙伴关系进入新阶段</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F12%2F16%2F07%2FfjqvsDQDvDpC8Dw5F1wEGuRTfVtQXShV_low.jpg&q=75" alt="与中国的伙伴关系进入新阶段"></div><p align="center"><em>与中国的伙伴关系进入新阶段</em></p>
 
 > 原文出處：[与此同时，中国投资规模不断加大](https://uza.uz/cn/posts/_579611)｜授權：版權屬烏茲別克國家通訊社（UzA）所有｜自動轉載整理，如有出入以原文為準
 
@@ -1296,7 +1296,7 @@ FlyArystan将开通阿拉木图至乌尔根奇的直飞航班
 
 据乌兹别克斯坦水力能源股份公司新闻处报道，第30届白俄罗斯能源与生态论坛暨“2026能源博览会”于10月27日至30日在明斯克举行。
 
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2025/09/08/15/33/JxJi7tGC8XPjFyR6voc8uV7K33s6sBJ6_low.jpg?w=1200&ssl=1&quality=75" alt="乌兹别克斯坦、哈萨克斯坦和吉尔吉斯斯坦加强水利和能源领域合作"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F09%2F08%2F15%2F33%2FJxJi7tGC8XPjFyR6voc8uV7K33s6sBJ6_low.jpg&q=75" alt="乌兹别克斯坦、哈萨克斯坦和吉尔吉斯斯坦加强水利和能源领域合作"></div>
 
 乌兹别克斯坦、哈萨克斯坦和吉尔吉斯斯坦加强水利和能源领域合作
 
@@ -1310,7 +1310,7 @@ FlyArystan将开通阿拉木图至乌尔根奇的直飞航班
 
 如今，新出现的环境问题正对土壤成分和植被覆盖范围产生巨大影响。气候变化和水资源短缺等问题导致现有植被减少，并加速荒漠化进程。
 
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/09/23/10/28/HVeY0ZWYATW0QNDLOyIFgtXyCJ6IMwbH_low.jpg?w=1200&ssl=1&quality=75" alt="绿地：其有效性并非取决于种植的幼苗数量，而是取决于其后续状况"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F23%2F10%2F28%2FHVeY0ZWYATW0QNDLOyIFgtXyCJ6IMwbH_low.jpg&q=75" alt="绿地：其有效性并非取决于种植的幼苗数量，而是取决于其后续状况"></div>
 
 绿地：其有效性并非取决于种植的幼苗数量，而是取决于其后续状况
 
@@ -1324,7 +1324,7 @@ FlyArystan将开通阿拉木图至乌尔根奇的直飞航班
 
 乌兹别克斯坦-中国专家委员会第二次会议在塔什干举行，会议主题为“数字伙伴关系：人工智能与新一代信息经济”。
 
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/10/13/09/08/YvWNvjPXTYv1y1OJOwc0qUEpnAaVk6OC_low.jpg?w=1200&ssl=1&quality=75" alt="乌兹别克斯坦与中国：在人工智能、信息技术和教育领域的合作正在扩大"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F10%2F13%2F09%2F08%2FYvWNvjPXTYv1y1OJOwc0qUEpnAaVk6OC_low.jpg&q=75" alt="乌兹别克斯坦与中国：在人工智能、信息技术和教育领域的合作正在扩大"></div>
 
 乌兹别克斯坦与中国：在人工智能、信息技术和教育领域的合作正在扩大
 

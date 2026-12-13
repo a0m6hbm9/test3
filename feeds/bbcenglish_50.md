@@ -8,23 +8,23 @@ The Palace relayed information about ex-Prince Andrew's business associates to a
 
 
 ---
-### Serbian town of Baric shows widespread damage after factory explosion
+### Widespread damage seen in town of Baric after factory explosion
 
 *2026-12-13 12:57*
 
 Europe correspondent Nick Beake reports from inside Baric a day after a deadly blast killed 13 people.
 
-> 原文出處：[Serbian town of Baric shows widespread damage after factory explosion](https://www.bbc.co.uk/news/videos/crz9dzpv5d8qo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Widespread damage seen in town of Baric after factory explosion](https://www.bbc.co.uk/news/videos/crz9dzpv5d8qo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
-### Sensible that BBC is funded by 'everyone', director general says
+### Merit in BBC being funded by everyone, director general says
 
-*2026-12-13 14:28*
+*2026-12-13 15:13*
 
 The government is due to set out its preferred funding model in a white paper that could overhaul the £180-a year licence fee.
 
-> 原文出處：[Sensible that BBC is funded by 'everyone', director general says](https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Merit in BBC being funded by everyone, director general says](https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -58,16 +58,6 @@ The comedians starred in the successful Monty Python troupe, but in recent years
 
 
 ---
-### 'We called it our morning coffee': The deadly rise of cocaine in everyday life
-
-*2026-12-13 01:08*
-
-Cocaine deaths now outstrip those related to heroin, with drug charities warning people are underestimating the risks.
-
-> 原文出處：['We called it our morning coffee': The deadly rise of cocaine in everyday life](https://www.bbc.co.uk/news/articles/cqde1jzkkw5wo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### The hunt for missing flight MH370 is back on but will finding it solve the mystery?
 
 *2026-12-13 00:27*
@@ -75,6 +65,16 @@ Cocaine deaths now outstrip those related to heroin, with drug charities warning
 The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?
 
 > 原文出處：[The hunt for missing flight MH370 is back on but will finding it solve the mystery?](https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Cocaine has never been cheaper, purer, more available - or more deadly
+
+*2026-12-13 01:08*
+
+Cocaine deaths now outstrip those related to heroin, with drug charities warning people are underestimating the risks.
+
+> 原文出處：[Cocaine has never been cheaper, purer, more available - or more deadly](https://www.bbc.co.uk/news/articles/cqde1jzkkw5wo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -118,13 +118,13 @@ Saturday's vote was triggered after no candidate won a majority in November's mi
 
 
 ---
-### Burnham says plan will address 'social vandalism' of austerity
+### Ten-year plan will repair 'social vandalism' of austerity, says PM
 
-*2026-12-13 10:53*
+*2026-12-13 15:10*
 
-Ahead of the release of his 10-year plan on Thursday, the prime minister gives some details in an opinion piece.
+No 10 says next week's blueprint will detail new powers for councils to tax empty shops, and plans for more libraries.
 
-> 原文出處：[Burnham says plan will address 'social vandalism' of austerity](https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Ten-year plan will repair 'social vandalism' of austerity, says PM](https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -228,13 +228,13 @@ Beauty dreams, missing machines and thousands of pounds lost. Nicola Goodwin inv
 
 
 ---
-### Can Andy Burnham Take The “Big Decisions”?
+### Should Everyone Pay For The BBC?
 
-*2026-12-12 19:00*
+*2026-12-13 14:41*
 
-Paddy and Laura talk about what will be in Andy Burnham's ten-year plan next week.
+Director-General Matt Brittin argues for the BBC’s future.
 
-> 原文出處：[Can Andy Burnham Take The “Big Decisions”?](https://www.bbc.co.uk/sounds/play/p0pr11t3?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Should Everyone Pay For The BBC?](https://www.bbc.co.uk/sounds/play/p0pr11cf?at_mid=HjCXVEggxc&at_campaign=Newscast_The_Week_Funding_The_BBC_Adult_Social_Care_And_The_Ten_Year_Plan_news_rail&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=sounds&at_brand=p05299nl&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Newscast_The_Week_Funding_The_BBC_Adult_Social_Care_And_The_Ten_Year_Plan_news_rail&at_bbc_team=BBC&at_creation=News)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -248,10 +248,10 @@ Happy homemaker or modern-day submission? Poppy Jay steps inside the world of tr
 
 
 ---
-### GB's Keith seals European cross country silver
+### Hansen stars as Connacht battle past Exeter
 
-*2026-12-13 13:21*
+*2026-12-13 15:08*
 
-Great Britain's Megan Keith takes silver behind Italy's Nadia Battocletti in the women's senior race at the European Cross Country Championships for the second successive year.
+Connacht hold on to secure back-to-back Champions Cup wins and leave Exeter without a victory in Pool Two.
 
-> 原文出處：[GB's Keith seals European cross country silver](https://www.bbc.co.uk/sport/athletics/articles/cw20xvmpjvm6o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Hansen stars as Connacht battle past Exeter](https://www.bbc.co.uk/sport/rugby-union/articles/crwy4z92gdj5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準

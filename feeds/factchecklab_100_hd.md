@@ -4058,7 +4058,7 @@ Wayback Machine備份網頁在Google搜尋「Neighbors Not Enemies Act」，並�
 
 相同影片亦於Threads傳播。Threads用戶「Lynnwu」於2026年4月21日發佈相同事件片段，片段右上角顯示俄羅斯國營電視台《RT》的標誌，左上方顯示白底黑字「ВІДЕО: ОП」，畫面較上述兩段影片為多。該帖文獲得93個讚好、21個留言、7次分享及1,881次瀏覽。 [4]
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F1.png&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F1.png&q=75)
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F2.png&q=75)
 
@@ -4070,7 +4070,7 @@ Wayback Machine備份網頁在Google搜尋「Neighbors Not Enemies Act」，並�
 
 由於Threads用戶「Lynnwu」影片右上角有《RT》的標誌，使用關鍵詞「RT Zelensky handshake」在Google搜尋，可發現《RT》2026年4月18日於X（前稱Twitter）發佈的相同影片，配文同樣聲稱瑞典國王拒絕與澤連斯基握手。[5]《RT》是俄羅斯國營媒體，曾因操縱和散播虛假信息被歐盟實施制裁，暫停其在歐盟境內或面向歐盟的活動。 [6]
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F5.png&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F5.png&q=75)
 
 使用Google逆向搜尋網傳片段截圖，可發現卡爾十六世會晤澤連斯基的完整影片，由烏克蘭公共廣播電視台《Suspilne》新聞頻道「Suspilne News」（Суспільне Новини）的YouTube發佈。 [7,8] 經比對，《RT》影片第3至19秒與《Suspilne》影片第6至22秒畫面一致，二人期間並未握手。然而從完整影片可見，數秒後兩人開始握手（見《Suspilne》影片第25至32秒），《RT》影片則在兩人握手前結束，故未有顯示握手畫面。
 
@@ -4402,7 +4402,7 @@ Facebook專頁「台灣人不當中國人」於4月19日發佈帖文作類似宣
 
 影片第8秒顯示一名額頭有血跡的黑衣男子，從旁白可判斷為片中宣稱拯救了嬰兒的米勒。逆向搜尋截圖可發現Yahoo轉載美國康乃狄格州媒體《CT Insider》的報導，當中的相片顯示相似畫面，包括該黑衣男子及旁邊身穿西裝的男子，兩人外貌及衣著均與影片吻合（見圖11）。然而根據報導及照片簡介，黑衣男子為一宗兇殺案疑犯，旁邊的西裝男子為其辯護律師，照片攝於2025年10月14日，地點為該州城市托靈頓（Torrington）的法院。 [13]
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww-cdn.factchecklab.org%2F2026%2F04%2Fvideo-0008.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2Fvideo-0008.jpg&q=75)
 
 ![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FYahoo-CT-Insider.png&q=75)
 

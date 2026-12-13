@@ -1,3 +1,15 @@
+### Can India's rare earth industry challenge China's dominance?
+
+*2026-12-13 14:33*
+
+India has the mineral resources but lacks China's processing capacity. New Delhi is looking abroad to form partnerships while developing rare earths at home.
+
+標籤：World
+
+> 原文出處：[Can India's rare earth industry challenge China's dominance?](https://www.dw.com/en/can-india-s-rare-earth-industry-challenge-china-s-dominance/a-80191198?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Zelenskyy urges allies not to embrace Russia as attacks continue
 
 *2026-12-13 13:55*
@@ -110,7 +122,7 @@ Harakat Ashab al-Yamin al-Islamiya, or HAYI, has been linked to acts of arson, b
 
 *2026-12-13 06:48*
 
-Kryvyi Rih was once an industrial powerhouse, but key production sites are shutting down amid Russia's relentless attacks. What does this mean for the city's residents?
+Kryvyi Rih was once an industrial powerhouse, but key production sites are shutting down as Russia's attacks continue. What does this mean for the city's residents?
 
 標籤：World
 
@@ -223,18 +235,6 @@ PM Bart de Wever has stepped down over a budget impasse, tendering his governmen
 標籤：News
 
 > 原文出處：[Belgium: Prime Minister Bart de Wever resigns over budget impasse](https://www.dw.com/en/belgium-prime-minister-bart-de-wever-resigns-over-budget-impasse/a-80209316?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Why Indian men and women migrate to different places
-
-*2026-12-12 16:33*
-
-Indian men tend to migrate to Gulf countries, while women often choose the West, data analyzed by DW shows. What explains the difference?
-
-標籤：World
-
-> 原文出處：[Why Indian men and women migrate to different places](https://www.dw.com/en/why-indian-men-and-women-migrate-to-different-places/a-80202034?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

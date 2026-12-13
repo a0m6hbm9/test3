@@ -20,9 +20,9 @@
 
 苏林总书记、国家主席在会见阿尔及利亚国防部长级代表兼人民军总参谋长赛义德·谢赫里亚时高度评价近年来两国合作取得的丰硕成果，建议双方继续有效落实已达成的各项协议，研究制定具体举措，进一步深化能源、贸易、农业、旅游及民间交流等重要领域的专业合作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fanh-dsc-9562-7432-9336-155-5143.jpg&q=75" alt="美国“斯特赖克”M1256A1装甲车在室外展区公开展示。"></div><p align="center"><em>美国“斯特赖克”M1256A1装甲车在室外展区公开展示。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_12%2F1797054575671-5089444651203917330-5089444651203917330-337e633bdbbe7c3e2b14b46d8468e09d-3318-4626-461-5555.jpg&q=75" alt="出席预演活动的代表。"></div><p align="center"><em>出席预演活动的代表。</em></p>
 
-2026年越南国际防务展多国的先进武器装备集中亮相，令观众大饱眼福
+胡志明市举行“全民建设强大、现代化国防”运动启动仪式预演
 
 標籤：越南、党中央总书记、国家主席、苏林、河內、2026年越南国际防务展、阿尔及利亚、国防部、赛义德·谢赫里亚（Said Chanegriha）大将、越阿战略伙伴关系
 
@@ -36,13 +36,45 @@
 
 12月9日上午，胡志明市人委会主席黎国峰在第十一届胡志明市人民议会第八次会议上发表讲话时表示，本市确定提高管理和调度能力，发挥体制优势，在可持续增长方面实现突破，并加快科技发展和数字化转型。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fanh-dsc-9562-7432-9336-155-5143.jpg&q=75" alt="美国“斯特赖克”M1256A1装甲车在室外展区公开展示。"></div><p align="center"><em>美国“斯特赖克”M1256A1装甲车在室外展区公开展示。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_12%2F1797054575671-5089444651203917330-5089444651203917330-337e633bdbbe7c3e2b14b46d8468e09d-3318-4626-461-5555.jpg&q=75" alt="出席预演活动的代表。"></div><p align="center"><em>出席预演活动的代表。</em></p>
 
-2026年越南国际防务展多国的先进武器装备集中亮相，令观众大饱眼福
+胡志明市举行“全民建设强大、现代化国防”运动启动仪式预演
 
 標籤：重点任务、管理能力、体制优势、可持续增长、数字化转型、机制政策、公共投资、中小企业、战略基础设施、社会住房
 
 > 原文出處：[胡志明市人委会主席黎国峰提出2027年实现突破的五项任务](https://cn.sggp.org.vn/%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E4%BA%BA%E5%A7%94%E4%BC%9A%E4%B8%BB%E5%B8%AD%E9%BB%8E%E5%9B%BD%E5%B3%B0%E6%8F%90%E5%87%BA2027%E5%B9%B4%E5%AE%9E%E7%8E%B0%E7%AA%81%E7%A0%B4%E7%9A%84%E4%BA%94%E9%A1%B9%E4%BB%BB%E5%8A%A1-post147464.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 巩固政治互信，深化越南与哈萨克斯坦及俄罗斯联邦的传统友谊
+
+*2026-12-13 22:00*
+
+据越通社报道，2026年12月8日至13日，越南国会主席陈青敏和夫人率领越南高级代表团对哈萨克斯坦共和国和俄罗斯联邦进行的正式访问取得了圆满成功。此访结束后，越南外交部副部长黎氏秋姮就此次访问取得的突出成果以及今后需要重点推进落实的工作方向接受了媒体记者采访。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fanh-dsc-9562-7432-9336-155-5143.jpg&q=75" alt="美国“斯特赖克”M1256A1装甲车在室外展区公开展示。"></div><p align="center"><em>美国“斯特赖克”M1256A1装甲车在室外展区公开展示。</em></p>
+
+2026年越南国际防务展多国的先进武器装备集中亮相，令观众大饱眼福
+
+標籤：越南、外交部、黎氏秋姮、陈青敏、国会主席、哈萨克斯坦、俄罗斯
+
+> 原文出處：[巩固政治互信，深化越南与哈萨克斯坦及俄罗斯联邦的传统友谊](https://cn.sggp.org.vn/%E5%B7%A9%E5%9B%BA%E6%94%BF%E6%B2%BB%E4%BA%92%E4%BF%A1%E6%B7%B1%E5%8C%96%E8%B6%8A%E5%8D%97%E4%B8%8E%E5%93%88%E8%90%A8%E5%85%8B%E6%96%AF%E5%9D%A6%E5%8F%8A%E4%BF%84%E7%BD%97%E6%96%AF%E8%81%94%E9%82%A6%E7%9A%84%E4%BC%A0%E7%BB%9F%E5%8F%8B%E8%B0%8A-post147648.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 2026年越南国际防务展：系列研讨会搭建国防工业国际合作新桥梁
+
+*2026-12-13 21:10*
+
+据越通社报道，在2026年越南国际防务展框架下，越南与英国、美国、韩国、加拿大、日本等合作伙伴联合举办了系列国防工业合作研讨会，为双方管理机构、科研院所及国防工业企业搭建了面对面直接交流的平台。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fanh-dsc-9562-7432-9336-155-5143.jpg&q=75" alt="美国“斯特赖克”M1256A1装甲车在室外展区公开展示。"></div><p align="center"><em>美国“斯特赖克”M1256A1装甲车在室外展区公开展示。</em></p>
+
+2026年越南国际防务展多国的先进武器装备集中亮相，令观众大饱眼福
+
+標籤：越南、韩国、加拿大、日本、2026年越南国际防务展、英国、美国、越美全面战略伙伴关系、越英全面战略伙伴关系、越加全面战略伙伴关系
+
+> 原文出處：[2026年越南国际防务展：系列研讨会搭建国防工业国际合作新桥梁](https://cn.sggp.org.vn/2026%E5%B9%B4%E8%B6%8A%E5%8D%97%E5%9B%BD%E9%99%85%E9%98%B2%E5%8A%A1%E5%B1%95%E7%B3%BB%E5%88%97%E7%A0%94%E8%AE%A8%E4%BC%9A%E6%90%AD%E5%BB%BA%E5%9B%BD%E9%98%B2%E5%B7%A5%E4%B8%9A%E5%9B%BD%E9%99%85%E5%90%88%E4%BD%9C%E6%96%B0%E6%A1%A5%E6%A2%81-post147658.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -91,22 +123,6 @@
 標籤：越南、无人航行器技术、国防部、国防工业总局下、军用船舶设计院、军队电信工业集团（Viettel）、Viettel航空航天总公司、越南飞行传奇公司（Flying Legend Vietnam）、意大利、2026年第三届越南国际防务展
 
 > 原文出處：[2026年越南国际防务展：越南科技闪耀海陆空](https://cn.sggp.org.vn/2026%E5%B9%B4%E8%B6%8A%E5%8D%97%E5%9B%BD%E9%99%85%E9%98%B2%E5%8A%A1%E5%B1%95%E8%B6%8A%E5%8D%97%E7%A7%91%E6%8A%80%E9%97%AA%E8%80%80%E6%B5%B7%E9%99%86%E7%A9%BA-post147650.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀
-
-*2026-12-13 14:02*
-
-民族与宗教部12日晚在河内同越南祖国阵线中央委员会、教育与培训部联合举行2026年优秀、模范少数民族学生、大学生和青年表彰大会。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fanh-dsc-9562-7432-9336-155-5143.jpg&q=75" alt="美国“斯特赖克”M1256A1装甲车在室外展区公开展示。"></div><p align="center"><em>美国“斯特赖克”M1256A1装甲车在室外展区公开展示。</em></p>
-
-2026年越南国际防务展多国的先进武器装备集中亮相，令观众大饱眼福
-
-標籤：政府副总理、胡国勇、越南民族与宗教部、越南祖国阵线中央委员会、教育与培训部、优秀、模范少数民族学生、大学生和青年表彰大会、河内、少数民族学生
-
-> 原文出處：[政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀](https://cn.sggp.org.vn/%E6%94%BF%E5%BA%9C%E5%89%AF%E6%80%BB%E7%90%86%E8%83%A1%E5%9B%BD%E5%8B%87%E4%B8%BA%E5%90%84%E6%B0%91%E6%97%8F%E5%B9%B4%E8%BD%BB%E4%B8%80%E4%BB%A3%E5%A5%8B%E5%8F%91%E5%90%91%E4%B8%8A%E6%8F%92%E4%B8%8A%E7%BF%85%E8%86%80-post147641.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -196,7 +212,7 @@
 
 手机在充电过程中突然爆炸，导致一名男童双眼及双手严重受伤。患儿被迫接受右眼球摘除手术，一节手指断离，其余手指亦遭受重创。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cqjwqcadl/2026_12_09/7-panel-discussion-ai-and-digital-transformation-of-healthcare-7611-4761.jpeg?w=1200&ssl=1&quality=75" alt="活动现场。图自VFT"></div><p align="center"><em>活动现场。图自VFT</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_09%2F7-panel-discussion-ai-and-digital-transformation-of-healthcare-7611-4761.jpeg&q=75" alt="活动现场。图自VFT"></div><p align="center"><em>活动现场。图自VFT</em></p>
 
 越南在医疗领域的人工智能拥有快速发展机遇，但必须从越南本土数据起步
 
@@ -244,7 +260,7 @@
 
 12月13日上午，胡志明市慈裕医院经过改造升级后，正式启用400张医疗保险（医保）服务病床，有助于提高诊疗质量，为民众在宽敞、现代化的环境中享受医疗服务创造条件。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cqjwqcadl/2026_12_09/7-panel-discussion-ai-and-digital-transformation-of-healthcare-7611-4761.jpeg?w=1200&ssl=1&quality=75" alt="活动现场。图自VFT"></div><p align="center"><em>活动现场。图自VFT</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_09%2F7-panel-discussion-ai-and-digital-transformation-of-healthcare-7611-4761.jpeg&q=75" alt="活动现场。图自VFT"></div><p align="center"><em>活动现场。图自VFT</em></p>
 
 越南在医疗领域的人工智能拥有快速发展机遇，但必须从越南本土数据起步
 
@@ -414,6 +430,22 @@
 
 
 ---
+### 政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀
+
+*2026-12-13 14:02*
+
+民族与宗教部12日晚在河内同越南祖国阵线中央委员会、教育与培训部联合举行2026年优秀、模范少数民族学生、大学生和青年表彰大会。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fanh-dsc-9562-7432-9336-155-5143.jpg&q=75" alt="美国“斯特赖克”M1256A1装甲车在室外展区公开展示。"></div><p align="center"><em>美国“斯特赖克”M1256A1装甲车在室外展区公开展示。</em></p>
+
+2026年越南国际防务展多国的先进武器装备集中亮相，令观众大饱眼福
+
+標籤：政府副总理、胡国勇、越南民族与宗教部、越南祖国阵线中央委员会、教育与培训部、优秀、模范少数民族学生、大学生和青年表彰大会、河内、少数民族学生
+
+> 原文出處：[政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀](https://cn.sggp.org.vn/%E6%94%BF%E5%BA%9C%E5%89%AF%E6%80%BB%E7%90%86%E8%83%A1%E5%9B%BD%E5%8B%87%E4%B8%BA%E5%90%84%E6%B0%91%E6%97%8F%E5%B9%B4%E8%BD%BB%E4%B8%80%E4%BB%A3%E5%A5%8B%E5%8F%91%E5%90%91%E4%B8%8A%E6%8F%92%E4%B8%8A%E7%BF%85%E8%86%80-post147641.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 越南出席二十国集团协调人会议
 
 *2026-12-13 12:13*
@@ -427,38 +459,6 @@
 標籤：二十国集团协调人会议、G20、美国迈阿密、二十国集团、G20领导人峰会、阮明姮、APEC
 
 > 原文出處：[越南出席二十国集团协调人会议](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E5%87%BA%E5%B8%AD%E4%BA%8C%E5%8D%81%E5%9B%BD%E9%9B%86%E5%9B%A2%E5%8D%8F%E8%B0%83%E4%BA%BA%E4%BC%9A%E8%AE%AE-post147639.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 缤纷绚丽花车巡游大勒春香湖周边
-
-*2026-12-13 11:51｜段坚*
-
-12月13日上午，1000人及5辆装饰得五彩缤纷的花车在林同省大勒春香湖周边巡游。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fusd-15032025-01-7512-4956.jpg&q=75" alt="示意图。图：越通社"></div><p align="center"><em>示意图。图：越通社</em></p>
-
-12月11日美元汇率：Vietcombank银行、BIDV银行同步上调牌价
-
-標籤：大勒、2026 年第11届大勒花卉嘉年、花车巡游、春香湖、林同、文化色彩
-
-> 原文出處：[缤纷绚丽花车巡游大勒春香湖周边](https://cn.sggp.org.vn/%E7%BC%A4%E7%BA%B7%E7%BB%9A%E4%B8%BD%E8%8A%B1%E8%BD%A6%E5%B7%A1%E6%B8%B8%E5%A4%A7%E5%8B%92%E6%98%A5%E9%A6%99%E6%B9%96%E5%91%A8%E8%BE%B9-post147637.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 2026年越南国际防务展：系列研讨会搭建国防工业国际合作新桥梁
-
-*2026-12-13 21:10*
-
-据越通社报道，在2026年越南国际防务展框架下，越南与英国、美国、韩国、加拿大、日本等合作伙伴联合举办了系列国防工业合作研讨会，为双方管理机构、科研院所及国防工业企业搭建了面对面直接交流的平台。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fanh-dsc-9562-7432-9336-155-5143.jpg&q=75" alt="美国“斯特赖克”M1256A1装甲车在室外展区公开展示。"></div><p align="center"><em>美国“斯特赖克”M1256A1装甲车在室外展区公开展示。</em></p>
-
-2026年越南国际防务展多国的先进武器装备集中亮相，令观众大饱眼福
-
-標籤：越南、韩国、加拿大、日本、2026年越南国际防务展、英国、美国、越美全面战略伙伴关系、越英全面战略伙伴关系、越加全面战略伙伴关系
-
-> 原文出處：[2026年越南国际防务展：系列研讨会搭建国防工业国际合作新桥梁](https://cn.sggp.org.vn/2026%E5%B9%B4%E8%B6%8A%E5%8D%97%E5%9B%BD%E9%99%85%E9%98%B2%E5%8A%A1%E5%B1%95%E7%B3%BB%E5%88%97%E7%A0%94%E8%AE%A8%E4%BC%9A%E6%90%AD%E5%BB%BA%E5%9B%BD%E9%98%B2%E5%B7%A5%E4%B8%9A%E5%9B%BD%E9%99%85%E5%90%88%E4%BD%9C%E6%96%B0%E6%A1%A5%E6%A2%81-post147658.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -507,6 +507,22 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 標籤：胡志明市、公安机关、嘉定坊、绑架事件、学生、人身安全、市公安厅、刑警科
 
 > 原文出處：[胡志明市公安机关通报关于社交网站上传“疑似绑架学生”事件调查结果](https://cn.sggp.org.vn/%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E5%85%AC%E5%AE%89%E6%9C%BA%E5%85%B3%E9%80%9A%E6%8A%A5%E5%85%B3%E4%BA%8E%E7%A4%BE%E4%BA%A4%E7%BD%91%E7%AB%99%E4%B8%8A%E4%BC%A0%E7%96%91%E4%BC%BC%E7%BB%91%E6%9E%B6%E5%AD%A6%E7%94%9F%E4%BA%8B%E4%BB%B6%E8%B0%83%E6%9F%A5%E7%BB%93%E6%9E%9C-post147544.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 缤纷绚丽花车巡游大勒春香湖周边
+
+*2026-12-13 11:51｜段坚*
+
+12月13日上午，1000人及5辆装饰得五彩缤纷的花车在林同省大勒春香湖周边巡游。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fusd-15032025-01-7512-4956.jpg&q=75" alt="示意图。图：越通社"></div><p align="center"><em>示意图。图：越通社</em></p>
+
+12月11日美元汇率：Vietcombank银行、BIDV银行同步上调牌价
+
+標籤：大勒、2026 年第11届大勒花卉嘉年、花车巡游、春香湖、林同、文化色彩
+
+> 原文出處：[缤纷绚丽花车巡游大勒春香湖周边](https://cn.sggp.org.vn/%E7%BC%A4%E7%BA%B7%E7%BB%9A%E4%B8%BD%E8%8A%B1%E8%BD%A6%E5%B7%A1%E6%B8%B8%E5%A4%A7%E5%8B%92%E6%98%A5%E9%A6%99%E6%B9%96%E5%91%A8%E8%BE%B9-post147637.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -644,7 +660,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 老街省文化、体育和旅游厅10日表示，截至目前，已有400多名越南和中国运动员报名参加2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛。其中，越方有来自全国多个省市的23个代表团200多名运动员报名参赛。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/trncmxjwq/2026_12_13/dai-hoi-the-thao-6515-871.jpg?w=1200&ssl=1&quality=75" alt="本届运动会成绩优异的10个代表团及3个山区体育代表团接受文化、体育与旅游部颁发的奖励旗帜。图：黄潮"></div><p align="center"><em>本届运动会成绩优异的10个代表团及3个山区体育代表团接受文化、体育与旅游部颁发的奖励旗帜。图：黄潮</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_13%2Fdai-hoi-the-thao-6515-871.jpg&q=75" alt="本届运动会成绩优异的10个代表团及3个山区体育代表团接受文化、体育与旅游部颁发的奖励旗帜。图：黄潮"></div><p align="center"><em>本届运动会成绩优异的10个代表团及3个山区体育代表团接受文化、体育与旅游部颁发的奖励旗帜。图：黄潮</em></p>
 
 2026年第十届全国体育运动会闭幕：胡志明市体育代表团荣获团体总成绩第一
 
@@ -660,9 +676,9 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 值越南荣军烈士节79周年（1947.7.27－2026.7.27）之际，全国人民共同缅怀和深切追思为捍卫革命成果、建设和平、独立、民主、繁荣、文明、幸福的越南而奉献青春、英勇战斗、壮烈牺牲的优秀儿女。当前，全国正如火如荼地开展“500昼夜加快推进烈士遗骸搜寻、归集和身份确认行动”。这是一项发自内心的使命，是在和平年代寻找和平缔造者的特殊征程，也是越南民族“饮水思源”、“报恩答义”优良传统的延续。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fanh-dsc-9562-7432-9336-155-5143.jpg&q=75" alt="美国“斯特赖克”M1256A1装甲车在室外展区公开展示。"></div><p align="center"><em>美国“斯特赖克”M1256A1装甲车在室外展区公开展示。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_12%2F1797054575671-5089444651203917330-5089444651203917330-337e633bdbbe7c3e2b14b46d8468e09d-3318-4626-461-5555.jpg&q=75" alt="出席预演活动的代表。"></div><p align="center"><em>出席预演活动的代表。</em></p>
 
-2026年越南国际防务展多国的先进武器装备集中亮相，令观众大饱眼福
+胡志明市举行“全民建设强大、现代化国防”运动启动仪式预演
 
 標籤：烈士亲属、DNA生物样本、广治古城、500昼夜行动、知恩图报、饮水思源、范氏青茶、香溪乡、胡志明市黎氏莲文化公园
 
@@ -779,17 +795,3 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 標籤：胡志明市、市委常务副书记、阮文得、张美华、原国家副主席、“为了山区和海洋海岛青少年”基金、“为了亲爱的黄沙—长沙”俱乐部、范正直、苏氏碧珠、黄原营
 
 > 原文出處：[筹集逾540亿元助力山区与海岛青少年成长](https://cn.sggp.org.vn/%E7%AD%B9%E9%9B%86%E9%80%BE540%E4%BA%BF%E5%85%83%E5%8A%A9%E5%8A%9B%E5%B1%B1%E5%8C%BA%E4%B8%8E%E6%B5%B7%E5%B2%9B%E9%9D%92%E5%B0%91%E5%B9%B4%E6%88%90%E9%95%BF-post147610.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 龙华寺、常光寺前往西宁省为“环球桥”“美通桥”落成剪彩
-
-*2026-12-10 10:44｜更新：2026-12-10 15:03｜海岩*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_02%2Fscreenshot-2026-12-02-143948-9100-7047.png&q=75" alt="胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事"></div>
-
-胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事
-
-標籤：龙华寺常光寺、龙华寺、常光寺、环球桥、美通桥、常光寺院主释真静和尚、常光寺院主、院主释真静和尚、释真静和尚、倪耀茂
-
-> 原文出處：[龙华寺、常光寺前往西宁省为“环球桥”“美通桥”落成剪彩](https://cn.sggp.org.vn/%E9%BE%99%E5%8D%8E%E5%AF%BA%E5%B8%B8%E5%85%89%E5%AF%BA%E5%89%8D%E5%BE%80%E8%A5%BF%E5%AE%81%E7%9C%81%E4%B8%BA%E7%8E%AF%E7%90%83%E6%A1%A5%E7%BE%8E%E9%80%9A%E6%A1%A5%E8%90%BD%E6%88%90%E5%89%AA%E5%BD%A9-post147498.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準

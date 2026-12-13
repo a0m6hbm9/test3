@@ -1,5 +1,17 @@
 ### Just a moment...
 
+*2026-12-13 15:11*
+
+<div align="center"><img src="https://thecollectivehk.com/favicon.ico" alt="Image 1: Icon for thecollectivehk.com"></div><p align="center"><em>Image 1: Icon for thecollectivehk.com</em></p>
+
+This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.
+
+> 原文出處：[Just a moment...](https://thecollectivehk.com/%e5%9c%96%e8%bc%af%ef%bd%9c%e5%9c%b0%e7%9b%a4%e5%a4%96%e7%9a%84%e8%a1%99%e5%89%8d%e5%9c%8d%e4%b8%83%e7%b4%84%e5%a4%aa%e5%b9%b3%e6%b8%85%e9%86%ae/)｜授權：CC BY（見官方版權聲明）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Just a moment...
+
 *2026-12-13 01:57*
 
 Enable JavaScript and cookies to continue
@@ -85,13 +97,3 @@ Enable JavaScript and cookies to continue
 Enable JavaScript and cookies to continue
 
 > 原文出處：[Just a moment...](https://thecollectivehk.com/%e8%a8%98%e5%8d%94-%e6%96%b0%e8%81%9e%e8%87%aa%e7%94%b1%e6%8c%87%e6%95%b8-%e5%85%ac%e7%9c%be%e8%a9%95%e5%88%86%e4%b8%8b%e8%b7%8c%e5%89%b5%e6%96%b0%e4%bd%8e/)｜授權：CC BY（見官方版權聲明）｜自動轉載整理，如有出入以原文為準
-
-
----
-### Just a moment...
-
-*2026-12-10 01:31*
-
-Enable JavaScript and cookies to continue
-
-> 原文出處：[Just a moment...](https://thecollectivehk.com/47%e4%ba%ba%e6%a1%88-11%e8%a2%ab%e5%91%8a-%e7%b5%82%e6%a5%b5%e4%b8%8a%e8%a8%b4%e8%a8%b1%e5%8f%af/)｜授權：CC BY（見官方版權聲明）｜自動轉載整理，如有出入以原文為準

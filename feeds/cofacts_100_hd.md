@@ -1,3 +1,47 @@
+### 屋頂恐成共軍導航基地！境外業者年祭500美元誘架屋頂基準站 全台已47處 | 自由電子報 | LINE TODAY
+
+*2026-12-13 14:56｜Cofacts 真的假的（社群查核資料）*
+
+屋頂恐成共軍導航基地！境外業者年祭500美元誘架屋頂基準站 全台已47處 | 自由電子報 | LINE TODAY
+
+https://liff.line.me/1454987169-1WAXAP3K/v3/article/aG7EzqO?utm_source=lineshare
+
+> 原文出處：[屋頂恐成共軍導航基地！境外業者年祭500美元誘架屋頂基準站 全台已47處 | 自由電子報 | LINE TODAY](https://cofacts.tw/article/1slcy1giyb5xa)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 【Apple ID 安全通知】
+
+*2026-12-13 14:30｜Cofacts 真的假的（社群查核資料）*
+
+【Apple ID 安全通知】
+
+您的帳號近期出現了一次異常的購買嘗試，系統偵測到這筆交易與您平時的消費模式不符，且登入裝置有異常情況，疑似有未經授權的行為，因此交易已被攔截。
+
+詳細訂單資訊如下：
+
+日期：2026/12/13
+
+項目：Nintendo eShop 禮物卡 3000 元（30 張）
+
+金額：NT$ 90,000
+
+狀態：等待付款
+
+為了保障您的帳號ID安全並避免被鎖定，請在 2026/12/13 23:59 前與 Apple 支援中心聯繫處理。
+
+⚠️ 如果這筆購買確實由您本人操作，請不要再次手動嘗試付款，系統將會自動從您綁定的簽帳金融卡或信用卡扣款並寄出禮物卡。
+
+⚠️ 如果這並非您的授權，這意味著您的 Apple ID 帳密可能已經外洩，請立即聯絡 Apple 支援中心Line。
+
+https://line.me/ti/p/~@973nvncf
+
+支援中心Line ID：@973nvncf
+
+> 原文出處：[【Apple ID 安全通知】](https://cofacts.tw/article/1f9otjkag3xmh)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### https://youtube.com/shorts/0eF_zXYj8y8?si=xCo5cu2nViRRKahj
 
 *2026-12-13 13:54｜Cofacts 真的假的（社群查核資料）*
@@ -1803,23 +1847,3 @@ https://youtube.com/shorts/q8arDiM5X2k?si=2-LzG-uylecsJZP8
 https://m.youtube.com/shorts/abAVjfo6M14?ra=m
 
 > 原文出處：[沒有錯❌外籍移工生育❗️勞動部補助給［移工母嬰］安置費每月3.9萬元‼️四個月共計15.6萬元‼️](https://cofacts.tw/article/bhcwuypqxvog)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### https://www.facebook.com/share/v/1Dr9rovQao/?mibextid=wwXIfr
-
-*2026-12-12 15:29｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/1Dr9rovQao/?mibextid=wwXIfr
-
-> 原文出處：[https://www.facebook.com/share/v/1Dr9rovQao/?mibextid=wwXIfr](https://cofacts.tw/article/22nqt7980ejfw)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### 🎁$77禮券快到期！雙12快結帳💨20W急速雙孔充電器：券後$202免運費，myfone網路門市👉 twm5g.co/5trtmh
-
-*2026-12-12 14:58｜Cofacts 真的假的（社群查核資料）*
-
-🎁$77禮券快到期！雙12快結帳💨20W急速雙孔充電器：券後$202免運費，myfone網路門市👉 twm5g.co/5trtmh
-
-> 原文出處：[🎁$77禮券快到期！雙12快結帳💨20W急速雙孔充電器：券後$202免運費，myfone網路門市👉 twm5g.co/5trtmh](https://cofacts.tw/article/1a3ubsvco1z9w)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
