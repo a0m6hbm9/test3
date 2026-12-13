@@ -1,3 +1,101 @@
+### 未來一週連三波東北季風接力 明日北台灣驟降至10°C ｜ 公視新聞 PNN
+
+*2026-12-13 12:15*
+
+今（13）日白天還是溫暖的好天氣，不過入夜後就要變天了！各地白天多雲到晴，高溫上看30°C ，晚間隨著鋒面接近，中部以北將陸續轉雨。明（14）日東北季風增強，北台灣氣溫驟降近10°C 。氣象專家預估，下週（20）日起，還有一波冷空氣南下，有機會成為入冬首波大陸冷氣團。
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304743%2Fconversions%2FHTtqCgV4yGKBtuamH11rfe3xCXDfJoXTYXcSs3Gv-cover_lg.webp&q=75)
+
+公園裡有人散步、乘涼，還有人抓緊光影外拍，週日白天各地多雲到晴，高溫27到30°C ，不過好天氣只剩半天，從晚間起鋒面接近，中部以北陸續轉雨，14日開始東北季風增強，北台灣高溫一口氣掉到18到20°C ，溫差將近10°C 。
+
+氣象預報員賴欣國說，「明天跟後天這兩天，就是受到東北季風的影響，所以在北台灣可以看到這個紅色曲線，溫度上都有比較明顯下降的情形，一整天的高溫大概就是介在18到20度之間，而在中南部地區上來說，整體的溫度上，會略會有些微下降的情況，不過整體在白天的高溫，都還是會有來到26到28°C 左右。」
+
+氣象專家也指出，最新歐洲模式模擬顯示，未來一週連三波東北季風接力，14、15日東北季風南下，北台灣明顯轉涼，16日短暫回暖，17、18日有一波較弱的冷空氣短暫影響，接著20、21日又一波鋒面和東北季風南下，有機會挑戰入冬首波大陸冷氣團。
+
+中央大學大氣系兼任副教授吳德榮指出，「20號、21號這兩天這一波就比較強，目前電腦模擬的強度，大約可以達到大陸冷氣團的標準，也就是台北氣象站會降到14°C 左右。那在比較空曠一點的平地，它就很可能就會降到10°C 左右，甚至10°C 以下。」
+
+吳德榮表示，這波冷氣團屬後期模擬，強度與時間仍會調整，需持續觀察，提醒未來一週氣溫起伏大，14日起沿海風浪增強，民眾外出記得注意安全，也要做好保暖。
+
+> 原文出處：[未來一週連三波東北季風接力 明日北台灣驟降至10°C ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839826)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+### 北市推「雙軌快篩補助」 疑似食物中毒篩檢最高補助2千 ｜ 公視新聞 PNN
+
+*2026-12-13 12:38*
+
+近來校園食安事件頻傳，北市推出雙軌快篩補助，未來學生吃完營養午餐，如果出現疑似食物中毒等不適症狀，經醫師診斷並完成指定檢驗，符合資格者，每人每起事件最高可獲得2千元補助，包括掛號費及4項指定檢驗費用，採實支實付。
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304744%2Fconversions%2FS4ciXwQNx8cHxzglvkUnaC2iqRy8IfxAx3MHo8oP-cover_lg.webp&q=75)
+
+台北市營養午餐食安問題持續引發關注，包括北市某國小的營養午餐供應商廠區疑似出現鼠蹤，引發熱議。另間國小近日也發生多名學生腸胃不適症狀，讓家長十分擔憂。針對校園午餐吃出不適，北市推「雙軌快篩補助」每人最高2千元、7日內可申請。
+
+台北市教育局主任秘書鍾德馨說，「就讀本市公私立高級中等以下學校學生，於校內食用營養午餐後出現發燒、腹瀉、嘔吐等疑似食物中毒或不適症狀，經醫師診斷建議篩檢，並完成指定檢驗者即可申請，單一事件每人最高補助2000元，涵蓋掛號費及諾羅病毒抗原快篩、流感抗原快篩等4項檢驗費用，家長或學生不限就醫縣市。」
+
+教育局強調，推動快篩補助初衷，在於彌補午餐留樣送驗等待期間的應變空窗，透過「流行病篩檢」與「餐食送驗」雙軌並行，在第一時間科學分流傳染病與食安問題，協助臨床醫師對症下藥並讓學校迅速作出防疫或預防性停餐決策。
+
+民進黨台北市議員當選人劉品妡指出，「但事後的篩檢呢？既不能取代事前的食品安全把關，更不能取代事後的醫療程序以及實驗室檢驗的結果，學校應該要從食材的源頭，團膳廠商的衛生管理，甚至是跨校通報的機制以及稽查的方式，都應該要提出具體的改善以及完成期限。」
+
+國民黨台北市議員楊植斗說，「免費營養午餐的政策是正確的喔，可是台北市的市政是被盯得最緊的喔，我們沒有任何的藉口就必須要做到最好，如果未來再次爆發食安風險的話，市府應該要有人可以下台負責。」
+
+教育局也指出，快篩補助並非單一措施，而是與整體校園午餐食安防護網緊密相扣，同步推動「北市營養午餐六大精進作為」，也將成立「府級學校營養午餐督導委員會」，透過跨局處統籌督導並持續列管追蹤午餐的安全與品質。
+
+> 原文出處：[北市推「雙軌快篩補助」 疑似食物中毒篩檢最高補助2千 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839825)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+### 三班護病比明年5月起分階實施 衛福部：考量不同層級人力差異 ｜ 公視新聞 PNN
+
+*2026-12-13 12:44*
+
+「三班護病比」入法再掀爭議！衛福部長石崇良原先承諾，2027年底前全面實施，但11日發布的修正規定，醫學中心2027年5月率先上路，區域及地區醫院卻延至2028年。護理團體批評承諾跳票，也質疑「全院平均」的計算方式，無法反映人力缺口。衛福部回應，考量各醫院人力差異，才分階段上路。
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304746%2Fconversions%2FzLCVu1F2eslqKnYYTaKPmK39UTxE0aZ3L73p2pqe-cover_lg.webp&q=75)
+
+三班護病比入法議題爭議再起，衛福部長石崇良先前接見護理團體，承諾三班護病比將在2027年12月底前全面實施，不過，11日衛福部發布修正「醫療機構設置標準」，明訂醫學中心、區域醫院及地區醫院，三班護病比上路時間，分別為2027年5月1日、2028年1月1日、及5月1日，遭批評承諾跳票。
+
+台灣護師醫療產業工會顧問陳玉鳳指出，「我們講的都是三個層級的醫院，一起執行這個三班護病比，我們從來沒有說要分階分段，造成護理人員很大的一個痛苦。」
+
+台灣護理產業工會理事長羅運生表示，「（先前）感受到衛福部很強硬的態度，希望用它原始的版本，那當然我們期待中間的比如說蒐集意見，或者是中間的公文往返能獲得一些改善，但很顯然在剛公告的這個條文裡面是看不到的。」
+
+護理界表示遺憾，希望衛福部說明，全面實施的時程與先前同意期限有所落差的原因，也點出新版標準對於護病比是否達標，以急性一般病床「全院平均」計算，難以看出各科別人力缺口。
+
+另外，在精神科病房，目前仍未納入三班護病比規範，採取全日平均計算，無法充分反映不同班別照護負荷，也認為不符合護病比規定者，90日內補正，期限過於寬鬆。
+
+中華民國護理師護士公會全國聯合會理事長陳麗琴指出，「覺得比較遺憾的就是那個日期，現在你看達標率都很高了，其實達到9成，那醫學中心只有3家，然後區域醫院只有18家，然後地區醫院只有12家，還沒有達到三班護病比，其實這麼少的情況之下，那為什麼不能夠現在就實施？」
+
+針對護理界意見，衛福部表示，考量不同層級醫院及不同地理區域，人力資源差異，將採分階段方式實施，以利各地完成護理人力配置及相關配套準備，統計截至10月，全國整體達標率90.1%，將持續監測各醫院三班護病比達標。
+
+> 原文出處：[三班護病比明年5月起分階實施 衛福部：考量不同層級人力差異 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839823)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+### 華航擬停售機上免稅品 最快明年1月實施 ｜ 公視新聞 PNN
+
+*2026-12-13 12:50*
+
+因應消費者購物習慣改變，華航證實，不再提供免稅品服務，近期將正式公告。旅遊部落客分析，尤其機上的免稅品，會增加飛機載重及燃油消耗，停售也符合航空業降低成本及減碳需求。至於長榮、星宇及台灣虎航，目前都沒有停售規劃。
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304747%2Fconversions%2FF6nwivDmnaDmzI8WbCVLqxnaDknmWExLtiXEKm5r-cover_lg.webp&q=75)
+
+搭飛機選購機上免稅品，是不少旅客的搭機的「儀式感」之一，不過隨購物習慣改變，各地機場免稅商品選擇也越來越多元，華航表示，消費者習慣及購物模式正在轉變，公司正規畫不再提供免稅品服務，最快明年1月起停賣。
+
+旅客說，「減少一些他們的工作量，我覺得還算不錯，反正機上可以買到的東西，大致上在機場都還可以買得到。」
+
+旅客表示，「我機場買比較多，就是早一點到，然後就順便逛一逛這樣。」
+
+對此，桃園市空服員職業工會給予肯定，認為機上賣免稅品，增加空服員工作量，但分潤比例非常低，且一旦有旅客使用現金交易，空服員還要先幫公司「代找零」，還可能因為匯差，導致虧損得自掏腰包。若是網路預購，遇上短航程、預訂量多，徒增業務量。
+
+空服員培訓機構業者陳瑞秋表示，「免稅品對於航空公司，如果銷售不是很好的時候，也會變成是一個庫存上面的壓力。」
+
+旅遊部落客傑西大叔指出，「飛機上會有2到3台推車，加起來大約是60到100公斤的重量，那以過去一年華航大約是5萬7千個航班的營運狀態來講，減少載重對於高油價時代的營運有明顯的降本增益的效果。」
+
+不過，目前其他國籍航空，都沒有停售免稅品計畫。長榮航空表示，未來會陸續推出多元化獨家商品滿足需求；星宇航空回應，將持續依旅客需求優化商品選擇與購物體驗。台灣虎航也表示免稅品業務仍會正常銷售供應。
+
+> 原文出處：[華航擬停售機上免稅品 最快明年1月實施 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839822)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
 ### 塞爾維亞炸藥廠連環爆 釀11死逾1700傷 ｜ 公視新聞 PNN
 
 *2026-12-13 11:08｜更新：2026-12-13 11:20*
@@ -1139,85 +1237,3 @@ Do ảnh hưởng bởi gió mùa Đông Bắc, thời tiết tại Bắc bộ v
 Sở Khí tượng cho biết cuối tuần này, hệ thống mây Hoa Nam sẽ dịch chuyển ra xa Đài Loan, khiến mưa giảm nhẹ ở khu vực từ Đào Viên trở xuống phía nam. Trong khi đó, mưa tại Đài Bắc và miền Đông có thể tăng, đến Chủ nhật ngày 13/12 mới giảm bớt, thời tiết cũng sẽ ấm dần lên. Từ đêm Chủ nhật đến rạng sáng thứ Hai , một đợt gió mùa Đông Bắc mới sẽ tràn về, khiến miền Bắc và miền Đông chuyển lạnh và ẩm. Đến thứ Tư tuần tới, đợt không khí lạnh bắt đầu suy yếu, nhiệt độ nhích lên và mưa giảm, tuy nhiên đến thứ Năm, độ ẩm sẽ tăng trở lại. Nhắc nhở người dân nên theo dõi diễn biến thời tiết và chuẩn bị áo ấm phù hợp.
 
 > 原文出處：[Bắc bộ và Đông bộ trời lạnh ẩm do ảnh hưởng gió mùa Đông Bắc ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839659)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-### Vụ bé trai tử vong ở Cao Hùng, phát hiện phản ứng với ma túy ｜ 公視新聞 PNN
-
-*2026-12-11 17:27*
-
-Tại Cao Hùng vào tháng 2 năm nay xảy ra vụ việc một bé trai chưa đến 3 tháng tuổi tử vong do ngủ nằm sấp, nhưng kết quả kiểm tra mẫu tóc của bé lại phát hiện có phản ứng với ma túy. Qua điều tra phát hiện, cha mẹ cháu bé đã nhiều lần hút thuốc lá điện tử có chứa ma túy trước mặt các con nhỏ, vì vậy đã khởi tố hai người theo tội danh vô ý gây chết người, đồng thời giao cho Cục Xã hội sắp xếp việc chăm sóc thay thế đối với hai người con khác.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304643%2Fconversions%2Fcover-cover_lg.webp&q=75)
-
-Chiếc nôi nhỏ vẫn đặt trong phòng trọ, hộp sữa còn nguyên trên bàn trang điểm, song bé trai chưa đầy 3 tháng tuổi đã vĩnh viễn ra đi. Tháng 2 năm nay, bé tử vong sau khi được đưa đi cấp cứu vì ngủ nằm sấp dẫn đến ngạt thở. Quá trình điều tra, phát hiện cha mẹ bé có tiền án ma túy, nên đã lấy mẫu tóc của nạn nhân đi xét nghiệm kết quả dương tính với ma túy. Mở rộng điều tra, cơ quan chức năng xác định cặp vợ chồng có 3 con nhỏ này đã nhiều lần hút thuốc lá điện tử chứa tinh dầu pha trộn với ma túy etomidate và ketamine ngay trước mặt các con, trong khoảng thời gian từ tháng 12 năm ngoái đến tháng 2 năm nay.
-
-==Kiểm sát trưởng Ngụy Hào Dũng // Sở Kiểm sát Địa phương Cao Hùng== Cặp vợ chồng họ Hứa và họ Lý nhiều lần ở chung một phòng với trẻ nhỏ và hút ở cự ly gần thuốc lá điện tử chứa tinh dầu có pha trộn ketamine và etomidate dẫn đến cả 3 đứa trẻ đều có phản ứng dương tính với ma túy.
-
-Bác sĩ cảnh báo, cả etomidate và ketamine đều là hoạt chất ức chế thần kinh trung ương. Với trẻ dưới 3 tuổi, việc hít phải khói ma túy có thể gây suy hô hấp, làm tổn hại đến sự phát triển của mô não và để lại những di chứng lâu dài.
-
-==Bác sĩ Nhan Tông Hải // Khoa Thận, Bệnh viện Chang Gung Linkou== Thực ra điều đáng lo ngại nhất vẫn là nó sẽ lập tức gây ra những ảnh hưởng tức thời ví dụ như đầu óc lơ mơ, suy hô hấp điều này rất có khả năng xảy ra.
-
-Hai người con còn lại của cặp vợ chồng này hiện đã được Cục Xã hội bố trí nơi chăm sóc thay thế. Phía cảnh sát cho biết sẽ kích hoạt cơ chế bảo vệ trẻ em và thanh thiếu niên để rà soát toàn bộ các trường hợp vi phạm ma túy có con nhỏ dưới 12 tuổi, kịp thời can thiệp và chỉ dỡ bỏ giám sát sau khi đối tượng chấp hành xong bản án. Chính quyền thành phố cũng nhấn mạnh sẽ thẩm định thận trọng trước khi xem xét cho các em quay về nhà, và việc chăm sóc thay thế hiện không ấn định thời hạn.
-
-> 原文出處：[Vụ bé trai tử vong ở Cao Hùng, phát hiện phản ứng với ma túy ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839658)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-### Ra mắt trợ lý cá nhân Muse, có thể thực hiện các tác vụ được giao ｜ 公視新聞 PNN
-
-*2026-12-11 17:27*
-
-Từ chỗ có thể trò chuyện và trả lời câu hỏi, AI tạo sinh nay đã có thể thực hiện những nhiệm vụ được người dùng giao phó. Ngày 10/12, Meta - Công ty mẹ của Facebook, chính thức cho ra mắt trợ lý AI Muse tại Đài Loan. Trợ lý ảo này có thể cung cấp thông tin và thực hiện các tác vụ theo yêu cầu. Khi AI tham gia sâu hơn vào sinh hoạt hằng ngày, những lo ngại về bảo mật thông tin và quyền riêng tư cũng gia tăng.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304642%2Fconversions%2Fcover-cover_lg.webp&q=75)
-
-Chỉ cần nhập lệnh, AI có thể hỗ trợ người dùng so sánh giá trên nhiều nền tảng, lên kế hoạch du lịch, thậm chí AI vẫn có thể tiếp tục thực hiện nhiệm vụ ngay cả khi người dùng đã tắt ứng dụng. Lần này, Meta hợp tác với 11 đối tác tại Đài Loan, sự hợp tác này có thể làm thay đổi thói quen tiêu dùng của người dân. Tuy nhiên, việc cấp cho AI quyền truy cập email và tài khoản mạng xã hội có thể làm tăng nguy cơ rò rỉ dữ liệu cá nhân. Nếu AI mua nhầm hàng hoặc đặt nhầm vé máy bay, ai sẽ là người chịu trách nhiệm? Meta nhấn mạnh rằng, các thao tác nhạy cảm phải được người dùng đồng ý. Các chuyên gia cũng khuyến cáo người dùng chỉ cấp quyền cần thiết cho AI và tự xác nhận các giao dịch quan trọng như thanh toán.
-
-> 原文出處：[Ra mắt trợ lý cá nhân Muse, có thể thực hiện các tác vụ được giao ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839657)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-### Phẫn nộ vụ đầu bếp gốc Hoa bị đánh tử vong ở New York ｜ 公視新聞 PNN
-
-*2026-12-11 17:26*
-
-Vụ án 3 thiếu hiên hành hung dã man dẫn đến cái chết thương tâm của đầu bếp người Mỹ gốc Hoa tại New York đã gây rúng động dư luận toàn thế giới. Nhưng trong phiên tòa vào ngày 10/12, việc Thẩm Phán cho phép bị cáo dưới 13 tuổi không cần hầu hòa và bác yêu cầu giam giữ tại cơ sở khép kín, đã làm châm ngòi cuộc biểu tình của hàng trăm người. Tổng thống Mỹ Donald Trump cũng kêu gọi sửa đổi luật để nghiêm trị người chưa thành niên phạm tội nghiêm trọng.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304641%2Fconversions%2Fcover-cover_lg.webp&q=75)
-
-Ngày 8/12, Hạ viện Mỹ đã dành một phút mặc niệm cho đầu bếp gốc Hoa Lương Kiệt Tài, nạn nhân bị hành hung tử vong trên tàu điện ngầm New York. Trước đó, vào đêm trước Lễ Tạ ơn, trên đường tan ca về nhà, nạn nhân 42 tuổi đã bị 3 thiếu niên gốc Phi vô cớ gây sự, tấn công và đạp mạnh vào đầu trên tàu điện ngầm, dẫn đến chấn thương quá nặng và không qua khỏi.
-
-Ba nghi phạm đều là trẻ vị thành niên; riêng nghi phạm nhỏ tuổi nhất mới 13 tuổi, bị truy tố theo các tội danh giết người cấp độ hai và ngộ sát cấp độ một. Tuy nhiên, thẩm phán đã chấp thuận cho bị cáo vắng mặt tại tòa, đồng thời bác kiến nghị giam giữ tại cơ sở khép kín từ phía công tố để giữ nguyên hình thức quản thúc mở như ban đầu. Phán quyết đã châm ngòi cho sự phẫn nộ của đám đông người biểu tình bên ngoài tòa án.
-
-==Người biểu tình== Đối với tôi, việc cậu ta (bị cáo 13 tuổi) bị kết tội mới được coi là công lý. Bất kể cậu ta bao nhiêu tuổi , tôi cho rằng những kẻ đã sát hại Lương Kiệt Tài đều phải bị kết tội. Chúng tôi cần công lý.
-
-Vào ngày 10/12, Tổng thống Mỹ Donald Trump cho biết ông đã có cuộc điện đàm với Chủ tịch Trung Quốc Tập Cận Bình về vụ án này, hai bên sẽ phối hợp thu xếp để gia đình nạn nhân tại Trung Quốc sớm sang Mỹ. Đề cập đến tình tiết vụ án qua dữ liệu camera giám sát, ông Trump bày tỏ thái độ phẫn nộ, gọi bị cáo 13 tuổi là kẻ bệnh hoạn và nhấn mạnh cần phải bị trừng phạt nghiêm khắc.
-
-==Tổng thống Mỹ Donald Trump== Tôi không quan tâm cậu ta 12 tuổi hay 100 tuổi. Cậu ta là một đứa trẻ bệnh hoạn, vô cùng bệnh hoạn, và cậu ta cũng sẽ không bao giờ thay đổi đâu.
-
-Phê phán gay gắt hệ thống tư pháp bang New York, ông Trump nhấn mạnh sự bất hợp lý khi một bị cáo 13 tuổi phạm tội giết người lại chỉ chịu mức án cao nhất là 18 tháng tại cơ sở giáo dưỡng, đồng thời gọi quy định này là một nỗi sỉ nhục. Ông tuyên bố sẽ ký sắc lệnh hành pháp buộc những kẻ vị thành niên gây án bạo lực nghiêm trọng phải hầu tòa như người trưởng thành và có thể nhận án chung thân, nhằm chấm dứt tình trạng lấy mác chưa thành niên làm "lá chắn" để trốn tránh hình phạt.
-
-> 原文出處：[Phẫn nộ vụ đầu bếp gốc Hoa bị đánh tử vong ở New York ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839656)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-### ทารกเกิดใหม่พ.ย.นี้ 7,923 คน จีหลงอัตราเกิดต่ำสุด ｜ 公視新聞 PNN
-
-*2026-12-11 17:24*
-
-กระทรวงมหาดไทยไต้หวันเผยสถิติทารกแรกเกิดเดือนพฤศจิกายนปีนี้ 7,923 คน จีหลงอัตราการเกิดต่ำสุด รองลงมาคือเจียอี้และไถหนาน ขณะที่ประชากรลดลงต่อเนื่องเป็นเดือนที่ 35 นักวิชาการชี้ว่าแม้มาตรการสนับสนุนการเลี้ยงดูบุตรช่วยแบ่งเบาภาระได้บางส่วน แต่ค่านิยมการมีบุตรของคนรุ่นใหม่เปลี่ยนไป รัฐจึงต้องเร่งหามาตรการรองรับอย่างรอบด้าน
-
-==คุณเซี่ย // ประชาชนเมืองจีหลง== ด้วยปัจจัยทางเศรษฐกิจ หลายคนไม่สามารถมีลูกได้ ใช่ เลี้ยงไม่ไหว
-
-คุณพ่อลูกสองรายหนึ่งในจีหลงเผยว่า การเลี้ยงลูกต้องเผชิญกับแรงกดดันไม่น้อย ขณะที่เพื่อนบางคนก็ตัดสินใจไม่มีลูก เพราะกังวลว่าจะรับภาระไม่ไหว ข้อมูลจากกระทรวงมหาดไทยเผยว่า เดือน พ.ย. มีเด็กเกิดใหม่เพียง 7,923 คน ลดลงจากเดือนต.ค. 112 คน และลดลงจากช่วงเดียวกันของปีก่อน 23 คน อัตราการเกิดทั่วไต้หวันอยู่ที่ 4.15 ต่อประชากร 1,000 คน โดยไถตง เผิงหู และหยุนหลินมีอัตราการเกิดสูงสุด ขณะที่จีหลง เจียอี้ และไถหนานมีอัตราการเกิดต่ำสุด
-
-==ลวี่ ชิ่งเหว่ย // ผอ.กิจการพลเรือนจีหลง== จากปัญหาอัตราการเกิดลดลงทั่วไต้หวัน ด้วยเหตุนี้ นโยบายของภาครัฐ อาจมีขีดจำกัดในการเข้าไปแก้ไขปัญหา อย่างไรก็ตาม เรายังคงหวังว่า จะพยายามทำทุกอย่างเท่าที่สามารถทำได้
-
-จากข้อมูลสถิติล่าสุดพบว่า ไต้หวันมีประชากร 23,197,511 คน ลดลงจากเดือนก่อน 6,489 คน และจากช่วงเดียวกันของปีก่อน 108,574 คน ถือเป็นการลดลงติดต่อกัน 35 เดือน นักวิชาการชี้ว่า แม้รัฐบาลกลางและท้องถิ่นจะออกนโยบายกระตุ้นการเกิดหลายด้าน แต่ด้วยค่านิยมของคนรุ่นใหม่ที่เปลี่ยนไป การมีลูกจึงไม่ใช่เรื่องจำเป็นหรือเป้าหมายอันดับแรกของชีวิตอีกต่อไป
-
-==กัวเจินหลาน // รศ.ภาควิชาสังคมวิทยา ม.แห่งชาติไต้หวัน== นโยบายเหล่านี้จะส่งผลกับกลุ่ม คนที่มีความตั้งใจจะมีบุตร เป็นการแบ่งเบาภาระให้พวกเขา
-
-นักวิชาการมองว่า นโยบายเหล่านี้จะได้ผลกับกลุ่มคนที่มีความตั้งใจจะมีลูกอยู่แล้ว อย่างไรก็ตาม ไม่ใช่ทุกคนที่ต้องการมีลูก ดังนั้น การหาแนวทางเพิ่มอัตราการเกิด อาจจำเป็นต้องพิจารณาปัจจัยในหลายมิติมากขึ้น
-
-> 原文出處：[ทารกเกิดใหม่พ.ย.นี้ 7,923 คน จีหลงอัตราเกิดต่ำสุด ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839655)｜授權：版權屬公共電視文化事業基金會（公視）及公眾

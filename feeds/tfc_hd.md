@@ -1970,7 +1970,7 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 黃兆徽進一步強調，這份公約並非具備罰則的法律，也不是要求政黨因噎廢食、停止使用 AI 輔助選務；自律公約更無意限制政治嘲諷、漫畫、梗圖或明顯可知為虛構的創意表達。「民主政治本就容許辛辣的諷刺，我們反對的，是用AI深偽技術來以假亂真、捏造對手言行、客觀上足以使選民誤認為真，進而干擾選舉公平的『惡意欺騙性深偽造假』。」此外，考量選戰攻防可能出現善意誤傳，公約也透過「二要原則」建立負責任的除錯機制：簽署者若不慎誤信而轉傳，關鍵不在於永不犯錯，而是得知錯誤後，是否願意立即移除原內容，並讓曾接觸錯誤資訊的受眾看見同等醒目的更正。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F155951_1.jpg&q=75" alt="台灣事實查核教育基金會董事長黃兆徽"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F155951_1.jpg&q=75" alt="台灣事實查核教育基金會董事長黃兆徽"></div>
 
 <p align="center"><em>台灣事實查核教育基金會董事長黃兆徽</em></p>
 

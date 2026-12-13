@@ -46,7 +46,7 @@
 
 河南传统艺术团、国家代表啦啦队、女团ROSE QUEEN等在开幕式上献上了精彩表演。著名歌手仁顺伊也为大赛登台献艺。赛后，为保护自然环境并推动环保型越野跑文化的深入发展，主办方还开展了“生态跑”（Eco-Run）活动，来自河南市、国民体育振兴公团、河南市企业家协会等单位的相关人士对比赛路线进行了清理维护，并开展垃圾清理等环保活动。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F12%2FPYH2026121202020006100_P4.jpg&q=30" alt="12月12日，在河南市，2026年韩联社河南国际越野跑嘉年华开幕，图为参赛人员冲出跑道。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/12/PYH2026121202020006100_P4.jpg?w=800&ssl=1&quality=50" alt="12月12日，在河南市，2026年韩联社河南国际越野跑嘉年华开幕，图为参赛人员冲出跑道。 韩联社"></div>
 
 <p align="center"><em>12月12日，在河南市，2026年韩联社河南国际越野跑嘉年华开幕，图为参赛人员冲出跑道。 韩联社</em></p>
 
@@ -54,7 +54,7 @@
 
 <p align="center"><em>12月12日，在河南市，2026年韩联社河南国际越野跑嘉年华开幕，图为参赛人员冲出跑道。 韩联社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F12%2FPYH2026121201930006100_P4.jpg&q=20" alt="12月12日，在河南市，2026年韩联社河南国际越野跑嘉年华开幕，图为参赛人员出发。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/12/PYH2026121201930006100_P4.jpg?w=800&ssl=1&quality=30" alt="12月12日，在河南市，2026年韩联社河南国际越野跑嘉年华开幕，图为参赛人员出发。 韩联社"></div>
 
 <p align="center"><em>12月12日，在河南市，2026年韩联社河南国际越野跑嘉年华开幕，图为参赛人员出发。 韩联社</em></p>
 
@@ -78,7 +78,7 @@ zhanglili456@yna.co.kr
 
 总统府青瓦台高级人士最近在记者会上表示，正在推进李在明借G20之机同主要国家领导人举行会谈。李在明是否将同特朗普举行会谈备受关注。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F07%2F24%2FPYH2026072408310001300_P4.jpg&q=75" alt="资料图片：7月24日，在首尔机场，李在明夫妇开启美国和南美之旅。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F07%2F24%2FPYH2026072408310001300_P4.jpg&q=1" alt="资料图片：7月24日，在首尔机场，李在明夫妇开启美国和南美之旅。 韩联社"></div>
 
 <p align="center"><em>资料图片：7月24日，在首尔机场，李在明夫妇开启美国和南美之旅。 韩联社</em></p>
 

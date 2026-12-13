@@ -2,7 +2,7 @@
 
 *2026-12-13 12:31｜BERNAMA*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F84c44148e1fc38a8ad1741c5dbf3336e6b1e1f9708519&q=75)
+![](https://i3.wp.com/web14.bernama.com/storage/photos/84c44148e1fc38a8ad1741c5dbf3336e6b1e1f9708519?w=800&ssl=1&quality=75)
 
 （吉隆坡13日马新社讯）昌明政府发言人兼通讯部长拿督斯里法米指出，砂拉越政党联盟（GPS）在第13届砂拉越州选举大胜，让人们对联邦层面的政治稳定能够维持至本届任期结束充满信心。
 
@@ -18,7 +18,7 @@
 
 他也祝贺阿邦佐哈里及砂盟在州选举中取得大胜。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F1b655e90b15bb0d9f026b55a24e991cb6b02bc4b641dd-medium&q=75)
+![](https://i3.wp.com/web14.bernama.com/storage/photos/1b655e90b15bb0d9f026b55a24e991cb6b02bc4b641dd-medium?w=800&ssl=1&quality=75)
 
 > 原文出處：[阿邦佐哈里承诺维持良好联邦关系·法米：砂盟胜选增强联邦政局稳定](https://bernama.com/man/news.php?id=2647487)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -28,7 +28,7 @@
 
 *2026-12-13 11:23｜BERNAMA*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F34effbaa6f40f6c5bd718633b53bf7616b1e0fa78bac2&q=75)
+![](https://i3.wp.com/web14.bernama.com/storage/photos/34effbaa6f40f6c5bd718633b53bf7616b1e0fa78bac2?w=800&ssl=1&quality=75)
 
 （古晋13日马新社讯）随着砂拉越政党联盟（GPS）在第13届砂拉越州选举取得胜利，该联盟主席丹斯里阿邦佐哈里今日宣誓就任砂拉越总理。
 
@@ -54,7 +54,7 @@
 
 砂州选：砂盟77席扩大逾9成强势执政
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd3970ca85c4f2d8118fa57a3b1095d9a6b1d719ce3db7&q=75)
+![](https://web14.bernama.com/storage/photos/d3970ca85c4f2d8118fa57a3b1095d9a6b1d719ce3db7)
 
 （吉隆坡12日马新社讯）砂拉越政党联盟（GPS）在第13届砂拉越州选举赢得82个州议席的77席，比上届多出1席，进一步扩大逾9成的强势执政地位。
 
@@ -100,7 +100,7 @@
 
 *2026-12-12 23:26｜BERNAMA*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57db8dacc0c24375bf3f4a5ec9307b646b1d64bc2d2a1&q=75)
+![](https://i3.wp.com/web14.bernama.com/storage/photos/57db8dacc0c24375bf3f4a5ec9307b646b1d64bc2d2a1?w=800&ssl=1&quality=75)
 
 （古晋12日马新社讯）砂拉越政党联盟（GPS）主席兼看守砂总理丹斯里阿邦佐哈里说，砂盟在第13届砂拉越州选举赢得82席中的77席，肩负兑现竞选承诺的重任。
 
@@ -140,7 +140,7 @@
 
 砂州内阁阵容尚未敲定·阿邦佐哈里：近期公布
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2a8beaef9ca78cb342afaed15e10b1c76b1e23ac7d627&q=75)
+![](https://i3.wp.com/web14.bernama.com/storage/photos/2a8beaef9ca78cb342afaed15e10b1c76b1e23ac7d627?w=800&ssl=1&quality=75)
 
 （古晋13日马新社讯）砂拉越总理丹斯里阿邦佐哈里指出，新一届砂拉越州内阁阵容尚未敲定，并会在近期内公布。
 
@@ -162,7 +162,7 @@ RelatedNews Recommended
 
 倪可敏今考察北京雄安新区·推动马中城市规划交流合作
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F1b655e90b15bb0d9f026b55a24e991cb6b02bc4b641dd-medium&q=75)
+![](https://i3.wp.com/web14.bernama.com/storage/photos/1b655e90b15bb0d9f026b55a24e991cb6b02bc4b641dd-medium?w=800&ssl=1&quality=75)
 
 法米明日访新加坡商讨网络安全·马新印探讨社媒平台不配合挑战
 
@@ -174,7 +174,7 @@ RelatedNews Recommended
 
 *2026-12-13 12:21｜BERNAMA*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fbc4cf540ab8e4250d069766415bb15356b1e1d1e211c2&q=75)
+![](https://i3.wp.com/web14.bernama.com/storage/photos/bc4cf540ab8e4250d069766415bb15356b1e1d1e211c2?w=800&ssl=1&quality=75)
 
 （吉隆坡13日马新社讯）房屋及地方政府部长倪可敏今日抵达北京后，随即前往中国河北省雄安新区考察，深入了解当地在智慧城市、城市规划、公共交通导向型发展（TOD）及宜居社区建设方面的经验，以推动马中两国在城市规划领域的专业交流与合作。
 
@@ -198,7 +198,7 @@ RelatedNews Recommended
 
 他强调，良好的城市规划不仅关乎城市未来的发展，更直接影响人民的生活品质，房地部将持续加强国际交流与合作，为下一代打造更绿色、更智慧及更宜居的城市。
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F1b655e90b15bb0d9f026b55a24e991cb6b02bc4b641dd-medium&q=75)
+![](https://i3.wp.com/web14.bernama.com/storage/photos/1b655e90b15bb0d9f026b55a24e991cb6b02bc4b641dd-medium?w=800&ssl=1&quality=75)
 
 > 原文出處：[倪可敏今考察北京雄安新区·推动马中城市规划交流合作](https://bernama.com/man/news.php?id=2647483)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -208,7 +208,7 @@ RelatedNews Recommended
 
 *2026-12-13 11:54｜BERNAMA*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F1b655e90b15bb0d9f026b55a24e991cb6b02bc4b641dd&q=75)
+![](https://i3.wp.com/web14.bernama.com/storage/photos/1b655e90b15bb0d9f026b55a24e991cb6b02bc4b641dd?w=800&ssl=1&quality=75)
 
 （吉隆坡13日马新社讯）昌明政府发言人兼通讯部长拿督斯里法米明日将前往新加坡进行为期一天的访问，与新加坡及印尼同僚会面，探讨如何加强区域社会的互联网安全。
 
@@ -246,7 +246,7 @@ RelatedNews Recommended
 
 布拉甲州席成绩今揭晓·砂盟原任议员成功守土
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F42f83dd5464eb6a9a3901c0cad57d0415f1fb0f929b46&q=75)
+![](https://i3.wp.com/web14.bernama.com/storage/photos/42f83dd5464eb6a9a3901c0cad57d0415f1fb0f929b46?w=800&ssl=1&quality=75)
 
 （古晋13日马新社讯）根据选举委员会资料，砂拉越政党联盟（GPS）在第13届砂拉越州选举中赢得布拉甲州议席。
 
@@ -276,7 +276,7 @@ RelatedNews Recommended
 
 张健仁接受败选暂别州议会 · 继续政治斗争发挥制衡作用
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F38d7d7fd8aaf79be394139037f3175696b1d5e1eb946b&q=75)
+![](https://i3.wp.com/web14.bernama.com/storage/photos/38d7d7fd8aaf79be394139037f3175696b1d5e1eb946b?w=800&ssl=1&quality=75)
 
 （古晋12日马新社讯）砂拉越民主行动党主席张健仁坦然接受在第13届砂州选举攻打哥打圣淘沙州议席落败的结果，并指担任人民代议士约20年后，如今是时候暂时告别州议会舞台。
 
@@ -310,7 +310,7 @@ RelatedNews Recommended
 
 联邦火箭代表续加强与砂政府合作·陆兆福：维护民利推动砂州发展
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F03e4125413606ebcab0ebfdc7b32c389692af2149c315&q=75)
+![](https://i3.wp.com/web14.bernama.com/storage/photos/03e4125413606ebcab0ebfdc7b32c389692af2149c315?w=800&ssl=1&quality=75)
 
 （古晋12日马新社讯）民主行动党秘书长陆兆福说，在联邦政府的行动党代表致力继续加强与砂拉越州政府的合作，以维护人民利益及推动砂州发展。
 
@@ -342,7 +342,7 @@ RelatedNews Recommended
 
 安华致电阿邦佐恭贺胜选 · 联邦与砂政府保持良好关系
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F41db7278d8a98b4ed533ee116b716dab6b1d6d7634d25&q=75)
+![](https://i3.wp.com/web14.bernama.com/storage/photos/41db7278d8a98b4ed533ee116b716dab6b1d6d7634d25?w=800&ssl=1&quality=75)
 
 （古晋12日马新社讯）砂拉越看守总理丹斯里阿邦佐哈里接获首相拿督斯里安华的来电，祝贺其领导的砂拉越政党联盟（砂盟）在第13届砂拉越州选举中胜出。
 
@@ -376,7 +376,7 @@ RelatedNews Recommended
 
 安全后勤问题致票箱未能运出·选委会：布拉甲成绩延迟公布
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F69fc28315be8e52c0892bb1a4b9e9e0c6b1d5efd8bc7f&q=75)
+![](https://i3.wp.com/web14.bernama.com/storage/photos/69fc28315be8e52c0892bb1a4b9e9e0c6b1d5efd8bc7f?w=800&ssl=1&quality=75)
 
 （古晋12日马新社讯）选举委员会主席拿督斯里南兰哈伦说，第13届砂拉越州选举布拉甲（Belaga）州议席的成绩今晚未能公布，是由于选举工作人员的安全和后勤问题，影响票箱运送至计票中心所致。
 
@@ -406,7 +406,7 @@ RelatedNews Recommended
 
 *2026-12-12 23:55｜BERNAMA*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F318f52f2c5fb1f2a721c154233eb60296b1d641ec4d39&q=75)
+![](https://i3.wp.com/web14.bernama.com/storage/photos/318f52f2c5fb1f2a721c154233eb60296b1d641ec4d39?w=800&ssl=1&quality=75)
 
 （吉隆坡12日马新社讯）根据非正式消息，截至今天傍晚7时35分，砂拉越政党联盟（GPS）在第13届砂拉越州选举已达到三分之二多数执政门槛。
 
@@ -432,7 +432,7 @@ RelatedNews Recommended
 
 *2026-12-12 12:13｜BERNAMA*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5f815765956867a5f5c05508e026d7276b1cc9c1e4dc3&q=75)
+![](https://i3.wp.com/web14.bernama.com/storage/photos/5f815765956867a5f5c05508e026d7276b1cc9c1e4dc3?w=800&ssl=1&quality=75)
 
 （雪邦12日马新社讯）塔吉克斯坦总统拉赫蒙结束对马来西亚为期3天的正式访问，今日乘专机离马。
 
@@ -462,7 +462,7 @@ RelatedNews Recommended
 
 *2026-12-11 18:07｜BERNAMA*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57860f39b70a24208234dd8ec3af7f746b1b9eaa0d750&q=75)
+![](https://i3.wp.com/web14.bernama.com/storage/photos/57860f39b70a24208234dd8ec3af7f746b1b9eaa0d750?w=800&ssl=1&quality=75)
 
 （布城11日马新社讯）马来西亚同意支持塔吉克斯坦的提议，以参与开发该国自由经济区内的工业园及贸易物流枢纽，并在杜尚别设立贸易商行，从而加强双边经济合作。
 
@@ -502,7 +502,7 @@ RelatedNews Recommended
 
 *2026-12-12 09:14｜BERNAMA*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F27f7537133035338c831683bb0f420276b1b805098f92&q=75)
+![](https://i3.wp.com/web14.bernama.com/storage/photos/27f7537133035338c831683bb0f420276b1b805098f92?w=800&ssl=1&quality=75)
 
 （布城11日马新社讯）马来西亚与塔吉克斯坦秉持坚定且有原则的共同立场，谴责以色列每日在加沙和巴勒斯坦的暴行。
 
@@ -528,7 +528,7 @@ RelatedNews Recommended
 
 *2026-12-11 12:54｜BERNAMA*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2337327f5e27e3ecae231eed3d7793ad6b1b7f5df3ee1&q=75)
+![](https://i3.wp.com/web14.bernama.com/storage/photos/2337327f5e27e3ecae231eed3d7793ad6b1b7f5df3ee1?w=800&ssl=1&quality=75)
 
 （布城11日马新社讯）塔吉克斯坦有意在伊斯兰金融、数码经济、互联互通、培训及高等教育交流方面，扩大与马来西亚的合作。
 
@@ -558,7 +558,7 @@ RelatedNews Recommended
 
 *2026-12-11 10:28｜BERNAMA*
 
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F63f74ae6740f97943f10fe2be5f9f3d96b1b5fc004477&q=75)
+![](https://i3.wp.com/web14.bernama.com/storage/photos/63f74ae6740f97943f10fe2be5f9f3d96b1b5fc004477?w=800&ssl=1&quality=75)
 
 （布城11日马新社讯）首相拿督斯里安华今日在首相署，与塔吉克斯坦总统拉赫蒙举行四眼会谈。
 

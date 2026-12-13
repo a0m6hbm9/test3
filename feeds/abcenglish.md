@@ -8,13 +8,13 @@ From Pakistan to her parents' pizza shop in Melbourne's northern suburbs, new Br
 
 
 ---
-### Tiger that escaped Indian zoo caught after massive search
+### Escaped tiger from Indian zoo caught after massive search
 
 *2026-12-13 04:30*
 
 A tiger that escaped from an Indian zoo and sparked a massive search operation involving commandos, drones and elephants was caught early on Sunday, officials said.
 
-> 原文出處：[Tiger that escaped Indian zoo caught after massive search](https://www.abc.net.au/news/2026-12-13/indian-authorities-say-escaped-tiger-captured-drones-deployed/107494220)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Escaped tiger from Indian zoo caught after massive search](https://www.abc.net.au/news/2026-12-13/indian-authorities-say-escaped-tiger-captured-drones-deployed/107494220)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -158,13 +158,13 @@ Advocates and First Nations mums forced to birth off country due to doctor short
 
 
 ---
-### Live: Tszyu enters ring to face Lara as world title goes on the line
+### Live: Tszyu makes cautious start against Lara in world title bout
 
 *2026-12-13 00:46｜Jon Healy*
 
 Tim Tszyu fights American Erislandy Lara in a middleweight bout on the Gold Coast for a chance to return to the ranks of world champions. Follow live.
 
-> 原文出處：[Live: Tszyu enters ring to face Lara as world title goes on the line](https://www.abc.net.au/news/2026-12-13/live-tim-tszyu-vs-erislandy-lara-boxing-fight/107492344)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Live: Tszyu makes cautious start against Lara in world title bout](https://www.abc.net.au/news/2026-12-13/live-tim-tszyu-vs-erislandy-lara-boxing-fight/107492344)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---

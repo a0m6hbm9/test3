@@ -2,9 +2,73 @@
 
 *2026-12-13 13:00*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fad8e26e7ab939791eff88ce0be7a8e72547d043ae3e77751f620991a5c60eadd%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="本届“字述一年”经过两个多星期的投选活动，吸引了来自全球123个国家和地区的逾23万名读者参与，累计收到超过52万张选票。“熬”最终以超过一半的票数获选为2026年度汉字，反映出本地和海外读者面对大环境变数和压力时的共同心声。 （联合早报）"></div>
+简
 
-<p align="center"><em>本届“字述一年”经过两个多星期的投选活动，吸引了来自全球123个国家和地区的逾23万名读者参与，累计收到超过52万张选票。“熬”最终以超过一半的票数获选为2026年度汉字，反映出本地和海外读者面对大环境变数和压力时的共同心声。 （联合早报）</em></p>
+繁
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=1200&ssl=1&quality=75" alt="Image 2: Zaobao"></div>
+
+<p align="center"><em>Image 2: Zaobao</em></p>
+
+早报俱乐部 电子报
+
+订阅
+
+* * *
+
+新加坡股市 新加坡财经 全球财经 中国财经 投资理财 房产 美国股市 中小企业 起步创新 财经人物
+
+社论 评论 交流站 漫画
+
+明星 影视 音乐 韩流 送礼
+
+壮龄go! 特写 美食 旅行 文化艺术 人文史地 专栏 @世代 生态与环保 时尚与美容 设计与家居 光影 科玩 科普 汽车 心事家事 精选 特辑 早报校园 热门 生活贴士 星座与生肖
+
+新闻 娱乐 生活 系列节目 直播
+
+特朗普
+
+发布/2026年12月13日 13:00
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/facebook-icon-Dq4ktqSN.webp?w=1200&ssl=1&quality=75" alt="Image 5: facebook"></div>
+
+<p align="center"><em>Image 5: facebook</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/twitter-icon-CNMwrHKe.webp?w=1200&ssl=1&quality=75" alt="Image 6: twitter"></div>
+
+<p align="center"><em>Image 6: twitter</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/telegram-icon-hsOK1GJu.webp?w=1200&ssl=1&quality=75" alt="Image 9: telegram"></div>
+
+<p align="center"><em>Image 9: telegram</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/email-icon-DyB-xr1c.webp?w=1200&ssl=1&quality=75" alt="Image 10: email"></div>
+
+<p align="center"><em>Image 10: email</em></p>
+
+小 标准 中 大
+
+设为谷歌新闻首选来源
+
+“字述一年”投选 “烧”“熬”“弈”本地票数领先
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e69acc9be24d6c0ce623336d77d6f750741dd3f700a3749d9f6c893751d8ddbe?w=1200&ssl=1&quality=75" alt="Image 12: “字述一年”投选 “烧”“熬”“弈”本地票数领先"></div>
+
+<p align="center"><em>Image 12: “字述一年”投选 “烧”“熬”“弈”本地票数领先</em></p>
+
+“字述一年”开跑 10大候选字看尽年度风云
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d0cbed5b21b28d6077aebc8a5513d81d6fc5e15941183e9384f4f33391ac7c4a?w=1200&ssl=1&quality=75" alt="Image 13: “字述一年”开跑 10大候选字看尽年度风云"></div>
+
+<p align="center"><em>Image 13: “字述一年”开跑 10大候选字看尽年度风云</em></p>
+
+- 《联合早报》“字述一年”投选结果12月13日揭晓，“熬”高票当选2026年年度汉字。 - 活动吸引全球123个国家和地区逾23万名读者参与，累计收到超过52万票。 - “熬”在新加坡读者中以1万4664票居首，“烧”以1万3953票紧随其后。 - 新加坡以外读者投出约45万票，超半数投给“熬”，“弈”以6万多票排第二。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ad8e26e7ab939791eff88ce0be7a8e72547d043ae3e77751f620991a5c60eadd?w=1200&ssl=1&quality=75" alt="Image 14: 本届“字述一年”经过两个多星期的投选活动，吸引来自全球123个国家和地区的逾23万名读者参与，累计收到超过52万张选票。“熬”最终以超过一半的票数获选为2026年度汉字，反映出本地和海外读者面对大环境变数和压力时的共同心声。 （联合早报）"></div>
+
+<p align="center"><em>Image 14: 本届“字述一年”经过两个多星期的投选活动，吸引来自全球123个国家和地区的逾23万名读者参与，累计收到超过52万张选票。“熬”最终以超过一半的票数获选为2026年度汉字，反映出本地和海外读者面对大环境变数和压力时的共同心声。 （联合早报）</em></p>
+
+本届“字述一年”经过两个多星期的投选活动，吸引来自全球123个国家和地区的逾23万名读者参与，累计收到超过52万张选票。“熬”最终以超过一半的票数获选为2026年度汉字，反映出本地和海外读者面对大环境变数和压力时的共同心声。 （联合早报）
 
 战火未息、大国博弈持续、人工智能重塑职场，极端天气与天灾接踵而至。这一年，种种冲击给人们的生活和工作带来重重压力，一个“熬”字道出了海内外读者的共同心声。《联合早报》“ 字述一年 ”投选结果星期天（12月13日）揭晓，“熬”高票当选2026年年度汉字。
 
@@ -12,25 +76,21 @@
 
 “熬”在新加坡读者中引起最大共鸣，以1万4664票居首，“烧”以1万3953票紧随其后，“弈”则以1万1344票排名第三。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F20fd166469e22f2dc977a181ec3f29313c96bbcd8a0b3cc1b06a6faa6ab40596&q=75" alt="灾难降临后，幸存者在煎熬中等待生机与重建。尼泊尔与中国西藏接壤地区今年8月发生特大洪灾，国际社会纷纷伸出援手，支持当地民众共同熬过漫长的灾后重建期。（路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/20fd166469e22f2dc977a181ec3f29313c96bbcd8a0b3cc1b06a6faa6ab40596?w=1200&ssl=1&quality=75" alt="Image 16: 灾难降临后，幸存者在煎熬中等待生机与重建。尼泊尔与中国西藏接壤地区今年8月发生特大洪灾，国际社会纷纷伸出援手，支持当地民众共同熬过漫长的灾后重建期。（路透社）"></div>
 
-<p align="center"><em>灾难降临后，幸存者在煎熬中等待生机与重建。尼泊尔与中国西藏接壤地区今年8月发生特大洪灾，国际社会纷纷伸出援手，支持当地民众共同熬过漫长的灾后重建期。（路透社）</em></p>
+<p align="center"><em>Image 16: 灾难降临后，幸存者在煎熬中等待生机与重建。尼泊尔与中国西藏接壤地区今年8月发生特大洪灾，国际社会纷纷伸出援手，支持当地民众共同熬过漫长的灾后重建期。（路透社）</em></p>
+
+灾难降临后，幸存者在煎熬中等待生机与重建。尼泊尔与中国西藏接壤地区今年8月发生特大洪灾，国际社会纷纷伸出援手，支持当地民众共同熬过漫长的灾后重建期。（路透社）
 
 今年，区域林火引发的跨境 烟霾 再次影响本地民众的日常生活与健康。“烧”字在本地读者中获得相当高的票数，或也反映出人们对气候变化和人为破坏环境的忧虑。
 
 相比之下，“熬”在新加坡以外的读者中以显著优势领先。这些读者投出的约45万票中，超过一半投给了“熬”；“弈”以6万多票排名第二，“惑”则以5万多票位居第三。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe69acc9be24d6c0ce623336d77d6f750741dd3f700a3749d9f6c893751d8ddbe&q=75" alt="“字述一年”投选 “烧”“熬”“弈”本地票数领先"></div>
-
-<p align="center"><em>“字述一年”投选 “烧”“熬”“弈”本地票数领先</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd0cbed5b21b28d6077aebc8a5513d81d6fc5e15941183e9384f4f33391ac7c4a&q=75" alt="“字述一年”开跑 10大候选字看尽年度风云"></div>
-
-<p align="center"><em>“字述一年”开跑 10大候选字看尽年度风云</em></p>
+“字述一年”投选 “烧”“熬”“弈”本地票数领先 “字述一年”开跑 10大候选字看尽年度风云
 
 《联合早报》总编辑洪奕婷说， 俄乌 、 以哈 、 美伊 三场看不到尽头的烽火及后续影响，外加中美各种明争暗斗、人工智能带来的变革，以及气候变化与一度烟锁南洋之苦，无疑都让身处这个时代、这个乱世、这个困局的人备受折腾。
 
-“因此，不难理解为何‘熬’会在本地乃至海外读者群中都引起最大共鸣。来到送旧迎新之际，我想大家最大的期盼是，2027年我们早日‘熬过去’，‘熬出头’。”
+“因此，不难理解为何‘熬’会在本地乃至海外读者群中都引起最大共鸣。来到送旧迎新之际，我想大家最大的期盼是，2027年我们早日‘熬过去’‘熬出头’。”
 
 早报读者何玮琳（58岁，文字工作者）今年首次参与“字述一年”投选，自己和父亲都选择了“熬”字。她受访时说，今年的10个候选字中，不少都让她深有感触，但“熬”字最能概括她这一年的感受。
 
@@ -38,11 +98,291 @@
 
 “字述一年”今年迈入第16个年头，一年一字，既记录了时代的变迁，也承载着早报与读者的共同记忆。
 
-从2011年至今，读者选出的年度汉字依次为：涨（2011）、色（2012）、霾（2013）、乱（2014）、耀（2015）、变（2016）、恐（2017）、马（2018）、港（2019）、罩（2020）、盼（2021）、涨（2022）、诈（2023）、灾（2024）、荡（2025）、熬（2026）。
+从2011年至今，读者选出的年度汉字依次为：涨（2011）、色（2012）、霾（2013）、乱（2014）、耀（2015）、变（2016）、恐（2017）、马（2018）、港（2019）、罩（2020）、 盼（2021） 、 涨（2022） 、 诈（2023） 、 灾（2024） 、 荡（2025） 、熬（2026）。
 
 为感谢读者的支持，《联合早报》将从投选“熬”字的符合资格读者中，抽出两名幸运儿，各送出价值1000元的新加坡石油公司（SPC）礼券；另从所有参与投选的读者中抽出10人，各送出价值300元的SPC礼券。
 
 本届“字述一年”投选活动由《联合早报》主办，SPC与中国建设银行鼎力支持。
+
+订户登录后，即可阅读全文
+
+用户最爱
+
+*第一年$59.40，第二年起每年$118.80
+
+立即解锁
+
+可随时退订
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/tag-icon-DBg1OUV_.webp?w=1200&ssl=1&quality=75" alt="Image 19: tag icon"></div>
+
+<p align="center"><em>Image 19: tag icon</em></p>
+
+字述一年 字述一年2026 联合早报
+
+上一篇 昔日师生如今成同事 工教院校友返母校传承育人精神
+
+购买此文章
+
+<div align="center"><img src="https://www.zaobao.com.sg/assets/newspost-DRpGSKjh.svg" alt="Image 20"></div>
+
+<p align="center"><em>Image 20</em></p>
+
+热文推荐
+
+Ad [That "mucus" stuck in your throat may not be mucus at all Short of Breath Lately?](https://healthnationmonitor.com/us-adv-aff-01 "That \"mucus\" stuck in your throat may not be mucus at all")
+
+Undo
+
+Ad 3 Materials Oregon Officials Are Banning From Kitchens Kitchen Story Time Learn More
+
+Ad Men can't get enough of these westmontys Shop Now
+
+Ad Custom portfolios just launched. Here's what makes it different Betterment
+
+Ad [I Added This High‑Risk Biotech To My Watchlist [See my reasoning]VolitionRx Learn More](https://biotechcatalystreport.com/ "I Added This High‑Risk Biotech To My Watchlist [See my reasoning]")
+
+Ad Jewellery in The Dalles is Basically Given Away For Free (See Why)Maggie Jewelry Learn More
+
+Ad Looking for a Gift Mom Will Show Her Friends? Give Her a Memoir Harmony Corner
+
+Ad The One Thing Missing From Your Important Emails Grammarly Learn More
+
+Ad The Money Move Most People Skip (It's Not a Budget)Dow Janes Learn More
+
+Ad How Lottery Number Frequency Trackers Work: What to Know Before You Play Lotto Money
+
+Ad Everything Must Go At Temu Now TEMU Shop Now
+
+Ad Tired of Heavy Lead-Acid? Upgrade to LiTime LiFePO4!LiTime Read More
+
+推荐购买
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3a485db831466582f8a0b73cc5caee581c2372067d5d54143c88b659f425d5c6/7e1c3ddd-a4f2-4cfb-a3b0-cceb0652811f.jpg?w=1200&ssl=1&quality=75" alt="Image 23: 2027 Tabletop Calendar"></div>
+
+<p align="center"><em>Image 23: 2027 Tabletop Calendar</em></p>
+
+Midori
+
+$15.08
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/4c620b2d72dc39f4077ef4bf5a22fabb092179caeff28e62999d168659b06b05/c6dce8eb-56d1-42f9-9d60-41d54ccc39cd.jpg?w=1200&ssl=1&quality=75" alt="Image 24: Switch 2 The Legend of Zelda 40th Anniversary Edition"></div>
+
+<p align="center"><em>Image 24: Switch 2 The Legend of Zelda 40th Anniversary Edition</em></p>
+
+Nintendo
+
+Switch 2 The Legend of Zelda 40th Anniversary Edition
+
+$829.00
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3a0c0e0cf2aa01fe7442f998cface717f7b3934ccf7ebefe0cf1f324e2f5ab36/6b51c360-e93b-4266-8452-30fb68799a8c.jpg?w=1200&ssl=1&quality=75" alt="Image 25: UNO Rocket Shape Wireless Charger 25W"></div>
+
+<p align="center"><em>Image 25: UNO Rocket Shape Wireless Charger 25W</em></p>
+
+Ugreen
+
+UNO Rocket Shape Wireless Charger 25W
+
+$71.99
+
+$81.00 11% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/4b097e4e783bd35a5e017c7b9e9a5ce40097206542aa77d354c1d3e584182beb/6928afad-d190-419a-b805-60821db61dff.jpg?w=1200&ssl=1&quality=75" alt="Image 26: PartyBox Wireless Mic, Pack of 2"></div>
+
+<p align="center"><em>Image 26: PartyBox Wireless Mic, Pack of 2</em></p>
+
+JBL
+
+PartyBox Wireless Mic, Pack of 2
+
+$199.00
+
+$249.00 20% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/f2792e19c607b7afc8fbf0f212771c96b8be0d0841a8d06f4ea52c9005d10477/cd083071-db49-44cc-8077-2d6be783066c.jpg?w=1200&ssl=1&quality=75" alt="Image 27: Plush Bluetooth Speaker"></div>
+
+<p align="center"><em>Image 27: Plush Bluetooth Speaker</em></p>
+
+Thecoopidea
+
+$39.90
+
+$59.90 33% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/011f8900ad29e8be3fd37a5b8a3d70dc38baf6b814bccc77c8cf8c08f5ac0a34/e318c574-abfa-4630-8656-ed410a455b4d.jpg?w=1200&ssl=1&quality=75" alt="Image 28: Noise-Cancelling Earbuds WF-C710N"></div>
+
+<p align="center"><em>Image 28: Noise-Cancelling Earbuds WF-C710N</em></p>
+
+Sony
+
+Noise-Cancelling Earbuds WF-C710N
+
+$109.00
+
+$199.00 45% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/c99230cd95d711a7fc92f5f7961f3c1e30d6d27310511b9a029c8c336de10647/cc6b7326-c466-4b1a-9bc2-635e2a8a9693.png?w=1200&ssl=1&quality=75" alt="Image 29: Steam Mop"></div>
+
+<p align="center"><em>Image 29: Steam Mop</em></p>
+
+Shark
+
+$99.00
+
+$208.00 52% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/54c7ce3bb4b3f3e6098e3a9ed0248285984b161a6e2278a8f5795c1a4787e68d/03f623fd-9ede-4755-a007-9970cb726c55.jpg?w=1200&ssl=1&quality=75" alt="Image 30: Mini Food Processor"></div>
+
+<p align="center"><em>Image 30: Mini Food Processor</em></p>
+
+KitchenAid
+
+$154.00
+
+$179.00 14% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3ac0fef904a8cc1ca3f3da88fccf94aa919f2bdcdc708e536933b54c49634665/ed9e300d-5860-4008-a88b-ceb7dfb50ad2.jpg?w=1200&ssl=1&quality=75" alt="Image 31: Galaxy Watch Ultra 2"></div>
+
+<p align="center"><em>Image 31: Galaxy Watch Ultra 2</em></p>
+
+Samsung
+
+$741.00
+
+$988.00 25% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/ea7fd18b9330531777a655c317472e0d3f11e7756509c2335f65923a6835c3c6/03f847ce-9505-4ece-8861-8aca37e15d65.jpg?w=1200&ssl=1&quality=75" alt="Image 32: Heat Retention Mug with Lid"></div>
+
+<p align="center"><em>Image 32: Heat Retention Mug with Lid</em></p>
+
+Hario
+
+Heat Retention Mug with Lid
+
+$18.22
+
+$35.90 49% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/177cfe33a40629e40cc5371840d92f44bcb59c072936495f4692d1504e878ae8/abd82252-209f-4274-81c3-d03eb77888ae.jpg?w=1200&ssl=1&quality=75" alt="Image 33: Roasted Rosemary Turkey"></div>
+
+<p align="center"><em>Image 33: Roasted Rosemary Turkey</em></p>
+
+RedMart
+
+$69.25
+
+$76.95 10% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/c2488e93ccb1a0db98412a38ca293a23db0be1dd94f5e33f501a5a281b54b311/b969e1ca-5487-4410-99b7-5fa0d11213a1.jpg?w=1200&ssl=1&quality=75" alt="Image 34: Creami Ice Cream Maker"></div>
+
+<p align="center"><em>Image 34: Creami Ice Cream Maker</em></p>
+
+Ninja
+
+$299.00
+
+$408.00 27% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/9e9653314c743b319fd7fbedeb19d50b273aa2bfab5777277a35d080a4042ec1/d47b7377-8d20-4eeb-931c-536253055e5c.jpg?w=1200&ssl=1&quality=75" alt="Image 35: Dune: Exposures"></div>
+
+<p align="center"><em>Image 35: Dune: Exposures</em></p>
+
+Greig Fraser
+
+$61.24
+
+$107.95 43% off
+
+所有商品均由新报业媒体购物团队严选。若您通过我们的链接购买，我们可能会获得佣金收益。
+
+* 18分钟前 ## 一年风雨几多煎熬 “熬”当选2026年年度汉字 * 41分钟前 ## 香港接连发生网安事故 约600企业申请AI保安扫描 * 52分钟前 ## 美国清真寺枪击案后再爆冲突 右翼活动人士被拘留 * 53分钟前 ## 英语四级考翻译中国传统文化用语 考生大呼吃力 * 1小时前 ## 日中韩文化部长会议重启无期 城市间交流仍持续 * 1小时前 ## 【图集】霍启山大婚 李家超梁振英林郑月娥等人到贺
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/zbsg_banner/2026/11/e09208e9.gif?w=1200&ssl=1&quality=75" alt="Image 37: Subscription Promo"></div>
+
+<p align="center"><em>Image 37: Subscription Promo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/s3fs-public/2024-10/zaobao-active-aging-720x240.png?w=1200&ssl=1&quality=75" alt="Image 38: 壮龄go!"></div>
+
+<p align="center"><em>Image 38: 壮龄go!</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/s3fs-public/2024-06/lianhe-zaobao-club-720x240.png?w=1200&ssl=1&quality=75" alt="Image 39: Lianhe Zaobao Club"></div>
+
+<p align="center"><em>Image 39: Lianhe Zaobao Club</em></p>
+
+* 最新 * 新加坡 * 东南亚 * 国际 * 中国
+
+* 财经 * * 新加坡股市 * 新加坡财经 * 全球财经 * 中国财经 * 投资理财 * 房产 * 美国股市 * 中小企业 * 起步创新 * 财经人物
+
+* 言论 * * 社论 * 评论 * 交流站 * 漫画
+
+* 娱乐 * * 明星 * 影视 * 音乐 * 韩流 * 送礼
+
+* 生活 * * 壮龄go! * 特写 * 美食 * 旅行 * 文化艺术 * 人文史地 * 专栏 * @世代 * 生态与环保 * 时尚与美容 * 设计与家居 * 光影 * 科玩 * 科普 * 汽车 * 心事家事 * 精选 * 特辑 * 早报校园 * 热门 * 生活贴士 * 星座与生肖
+
+* 体育 * 视频 * * 新闻 * 娱乐 * 生活 * 系列节目 * 直播
+
+* 播客 * 互动新闻 * 专题 * 保健
+
+* 新明日报 * 早报俱乐部 * 电子报 * 国际版 * 中国版 * ENGLISH
+
+* 关于我们 * 关注我们 * 广告联络 * 加入我们 * 常见问题 * 联络我们 * 投函/投稿
+
+热线
+
+新报业媒体总机
+
+63196319
+
+订阅热线
+
+63883838
+
+早报广告联系
+
+新闻热线
+
+1800-7416388 或92288736
+
+* 新报业媒体网站 * 网络条款 * 个人资料保护声明 * 全检索 * ZShop集品店 * 海峡时报 * 商业时报
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/FooterLogo-DITbEuhX.webp?w=1200&ssl=1&quality=75" alt="Image 42: footer-logo"></div>
+
+<p align="center"><em>Image 42: footer-logo</em></p>
+
+MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com
+
+提醒：新加坡网络业者若未经许可，擅自引用本网内容将面对法律行动。
+
+第三方公司可能在早报网站宣传他们的产品或服务。不过您跟第三方公司的任何交易与早报网站无关，早报将不会对可能引起的任何损失负责。
+
+2.1.32
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/gift-close-Inroj-LA.webp?w=1200&ssl=1&quality=75" alt="Image 43: Close gift modal"></div>
+
+<p align="center"><em>Image 43: Close gift modal</em></p>
+
+订户专享 赠阅文章
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/gift-gray-S7WvrpKV.webp?w=1200&ssl=1&quality=75" alt="Image 44: Gift subscribe icon"></div>
+
+<p align="center"><em>Image 44: Gift subscribe icon</em></p>
+
+早报VIP会员登录后，即可使用此功能。
+
+登录
+
+立即订阅
+
+早报VIP会员每月可赠阅 5 篇订户专享文章。 了解更多
+
+<div align="center"><img src="https://i3.wp.com/t.co/1/i/adsct?w=1200&ssl=1&quality=75" alt="Image 46"></div>
+
+<p align="center"><em>Image 46</em></p>
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/1/i/adsct?w=1200&ssl=1&quality=75" alt="Image 47"></div>
+
+<p align="center"><em>Image 47</em></p>
 
 > 原文出處：[一年风雨几多煎熬 “熬”当选2026年年度汉字](https://www.zaobao.com.sg/news/singapore/story20261213-10146962)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
 
@@ -52,9 +392,71 @@
 
 *2026-12-13 11:36*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3e437b16d3e75bc6bbcdf9c95856c80d17e5e7ab1ec1e2dada123692567a6f82%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="黄素玮从小热爱体育，在大学考获体育科学与管理学士学位后，选择回母校工艺教育西区学院执教。她希望通过分享她的求学经历，鼓励学生不因一时的挫折而气馁，勇敢追求梦想。 （工艺教育学院提供）"></div>
+简
 
-<p align="center"><em>黄素玮从小热爱体育，在大学考获体育科学与管理学士学位后，选择回母校工艺教育西区学院执教。她希望通过分享她的求学经历，鼓励学生不因一时的挫折而气馁，勇敢追求梦想。 （工艺教育学院提供）</em></p>
+繁
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=1200&ssl=1&quality=75" alt="Image 2: Zaobao"></div>
+
+<p align="center"><em>Image 2: Zaobao</em></p>
+
+早报俱乐部 电子报
+
+订阅
+
+* * *
+
+新加坡股市 新加坡财经 全球财经 中国财经 投资理财 房产 美国股市 中小企业 起步创新 财经人物
+
+社论 评论 交流站 漫画
+
+明星 影视 音乐 韩流 送礼
+
+壮龄go! 特写 美食 旅行 文化艺术 人文史地 专栏 @世代 生态与环保 时尚与美容 设计与家居 光影 科玩 科普 汽车 心事家事 精选 特辑 早报校园 热门 生活贴士 星座与生肖
+
+新闻 娱乐 生活 系列节目 直播
+
+特朗普
+
+发布/2026年12月13日 11:36
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/facebook-icon-Dq4ktqSN.webp?w=1200&ssl=1&quality=75" alt="Image 5: facebook"></div>
+
+<p align="center"><em>Image 5: facebook</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/twitter-icon-CNMwrHKe.webp?w=1200&ssl=1&quality=75" alt="Image 6: twitter"></div>
+
+<p align="center"><em>Image 6: twitter</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/telegram-icon-hsOK1GJu.webp?w=1200&ssl=1&quality=75" alt="Image 9: telegram"></div>
+
+<p align="center"><em>Image 9: telegram</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/email-icon-DyB-xr1c.webp?w=1200&ssl=1&quality=75" alt="Image 10: email"></div>
+
+<p align="center"><em>Image 10: email</em></p>
+
+小 标准 中 大
+
+设为谷歌新闻首选来源
+
+出国留学走进核电厂 她要给核能被理解的机会
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/060b85bdbf34677700ddbc20c7fef14166f58d5a91ce1ba2704c22def4fd2d86?w=1200&ssl=1&quality=75" alt="Image 12: 出国留学走进核电厂 她要给核能被理解的机会"></div>
+
+<p align="center"><em>Image 12: 出国留学走进核电厂 她要给核能被理解的机会</em></p>
+
+从球场新手到千人俱乐部领头人 她带动街坊挥拍同乐
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6f88574645a943e0d869163a6faf23c926af7b113b3930444cd3f7869a6d6cb8?w=1200&ssl=1&quality=75" alt="Image 13: 从球场新手到千人俱乐部领头人 她带动街坊挥拍同乐"></div>
+
+<p align="center"><em>Image 13: 从球场新手到千人俱乐部领头人 她带动街坊挥拍同乐</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/3e437b16d3e75bc6bbcdf9c95856c80d17e5e7ab1ec1e2dada123692567a6f82?w=1200&ssl=1&quality=75" alt="Image 14: 黄素玮从小热爱体育，在大学考获体育科学与管理学士学位后，选择回母校工艺教育西区学院执教。她希望通过分享她的求学经历，鼓励学生不因一时的挫折而气馁，勇敢追求梦想。 （工艺教育学院提供）"></div>
+
+<p align="center"><em>Image 14: 黄素玮从小热爱体育，在大学考获体育科学与管理学士学位后，选择回母校工艺教育西区学院执教。她希望通过分享她的求学经历，鼓励学生不因一时的挫折而气馁，勇敢追求梦想。 （工艺教育学院提供）</em></p>
+
+黄素玮从小热爱体育，在大学考获体育科学与管理学士学位后，选择回母校工艺教育西区学院执教。她希望通过分享她的求学经历，鼓励学生不因一时的挫折而气馁，勇敢追求梦想。 （工艺教育学院提供）
 
 当年因O水准成绩不理想而进入 工艺教育学院 求学，在教师的悉心指导下重拾学习动力；如今，黄素玮回到母校执教，与昔日恩师成为同事，希望把她曾获得的关怀和鼓励传递给学生。
 
@@ -66,17 +468,13 @@
 
 从工教院毕业后，她升读南洋理工学院，考获体育与保健管理文凭，之后在南洋理工大学取得体育科学与管理学士学位。求学期间，她始终没有放下对篮球的热爱，当起兼职篮球教练，也回到母校裕廊西中学指导篮球队。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F060b85bdbf34677700ddbc20c7fef14166f58d5a91ce1ba2704c22def4fd2d86&q=75" alt="出国留学走进核电厂 她要给核能被理解的机会"></div>
+出国留学走进核电厂 她要给核能被理解的机会 从球场新手到千人俱乐部领头人 她带动街坊挥拍同乐
 
-<p align="center"><em>出国留学走进核电厂 她要给核能被理解的机会</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2e34b5475e76839d9d546c2b8e5023b96028fa43f2774221e234cf3cdfe1edd0?w=1200&ssl=1&quality=75" alt="Image 18: 黄素玮（左）感念工教院班主任穆迪亚当年帮她补课，助她跟上学习进度。图为两人在黄素玮的工教院毕业典礼上合影留念。（受访者提供）"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6f88574645a943e0d869163a6faf23c926af7b113b3930444cd3f7869a6d6cb8&q=75" alt="从球场新手到千人俱乐部领头人 她带动街坊挥拍同乐"></div>
+<p align="center"><em>Image 18: 黄素玮（左）感念工教院班主任穆迪亚当年帮她补课，助她跟上学习进度。图为两人在黄素玮的工教院毕业典礼上合影留念。（受访者提供）</em></p>
 
-<p align="center"><em>从球场新手到千人俱乐部领头人 她带动街坊挥拍同乐</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2e34b5475e76839d9d546c2b8e5023b96028fa43f2774221e234cf3cdfe1edd0&q=75" alt="黄素玮（左）感念工教院班主任穆迪亚当年帮她补课，助她跟上学习进度。图为两人在黄素玮的工教院毕业典礼上合影留念。（受访者提供）"></div>
-
-<p align="center"><em>黄素玮（左）感念工教院班主任穆迪亚当年帮她补课，助她跟上学习进度。图为两人在黄素玮的工教院毕业典礼上合影留念。（受访者提供）</em></p>
+黄素玮（左）感念工教院班主任穆迪亚当年帮她补课，助她跟上学习进度。图为两人在黄素玮的工教院毕业典礼上合影留念。（受访者提供）
 
 感念工教院老师当年的教诲与支持，黄素玮大学毕业后选择回到工艺教育西区学院执教。如今，她负责教授体育与保健这门必修课，为学生策划各类体育活动，希望他们通过运动强身健体。
 
@@ -84,9 +482,291 @@
 
 她说：“我要以老师为榜样，去鼓励并影响我的学生，希望通过分享我的求学经历，让他们明白学习不怕慢，只要朝着目标努力，每个人都可以有光明的未来。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F93e8dd4a1b238c1b1d0c675c8a5e3cd1ae44c54eb5672f98669128a0dcb01f39&q=75" alt="如今，黄素玮（左）与昔日恩师穆迪亚成为同事。她希望以恩师为榜样，鼓励学生克服困难，朝自己的目标努力。（工艺教育学院提供）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/93e8dd4a1b238c1b1d0c675c8a5e3cd1ae44c54eb5672f98669128a0dcb01f39?w=1200&ssl=1&quality=75" alt="Image 19: 如今，黄素玮（左）与昔日恩师穆迪亚成为同事。她希望以恩师为榜样，鼓励学生克服困难，朝自己的目标努力。（工艺教育学院提供）"></div>
 
-<p align="center"><em>如今，黄素玮（左）与昔日恩师穆迪亚成为同事。她希望以恩师为榜样，鼓励学生克服困难，朝自己的目标努力。（工艺教育学院提供）</em></p>
+<p align="center"><em>Image 19: 如今，黄素玮（左）与昔日恩师穆迪亚成为同事。她希望以恩师为榜样，鼓励学生克服困难，朝自己的目标努力。（工艺教育学院提供）</em></p>
+
+如今，黄素玮（左）与昔日恩师穆迪亚成为同事。她希望以恩师为榜样，鼓励学生克服困难，朝自己的目标努力。（工艺教育学院提供）
+
+订户登录后，即可阅读全文
+
+用户最爱
+
+*第一年$59.40，第二年起每年$118.80
+
+立即解锁
+
+可随时退订
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/tag-icon-DBg1OUV_.webp?w=1200&ssl=1&quality=75" alt="Image 20: tag icon"></div>
+
+<p align="center"><em>Image 20: tag icon</em></p>
+
+街访街坊 工艺教育学院 教师 学生
+
+上一篇 早人物：整形外科医生冯宝兴：深入山区非赏景 仁心义诊只为民 下一篇 一年风雨几多煎熬 “熬”当选2026年年度汉字
+
+购买此文章
+
+<div align="center"><img src="https://www.zaobao.com.sg/assets/newspost-DRpGSKjh.svg" alt="Image 21"></div>
+
+<p align="center"><em>Image 21</em></p>
+
+热文推荐
+
+Ad [That "mucus" stuck in your throat may not be mucus at all Short of Breath Lately?](https://healthnationmonitor.com/us-adv-aff-01 "That \"mucus\" stuck in your throat may not be mucus at all")
+
+Undo
+
+Ad Men can't get enough of these westmontys Shop Now
+
+Ad 3 Materials Oregon Officials Are Banning From Kitchens Kitchen Story Time Learn More
+
+Ad Custom portfolios just launched. Here's what makes it different Betterment
+
+Ad Everything Must Go At Temu Now TEMU Shop Now
+
+Ad [I Added This High‑Risk Biotech To My Watchlist [See my reasoning]VolitionRx Learn More](https://biotechcatalystreport.com/ "I Added This High‑Risk Biotech To My Watchlist [See my reasoning]")
+
+Ad She Mixed Yogurt With This - Now She Can't Stop Losing Weight Women's Wellness Learn More
+
+Ad The First Trillionaire's Reading List: 5 Books He Says Everyone Should Know Blinkist Magazine
+
+Ad Looking for a Gift Mom Will Show Her Friends? Give Her a Memoir Harmony Corner
+
+Ad The Money Move Most People Skip (It's Not a Budget)Dow Janes Learn More
+
+Ad Experience Premium Travel with La Compagnie La Compagnie Book Now
+
+Ad How Lottery Number Frequency Trackers Work: What to Know Before You Play Lotto Money
+
+推荐购买
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3a485db831466582f8a0b73cc5caee581c2372067d5d54143c88b659f425d5c6/7e1c3ddd-a4f2-4cfb-a3b0-cceb0652811f.jpg?w=1200&ssl=1&quality=75" alt="Image 24: 2027 Tabletop Calendar"></div>
+
+<p align="center"><em>Image 24: 2027 Tabletop Calendar</em></p>
+
+Midori
+
+$15.08
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/4c620b2d72dc39f4077ef4bf5a22fabb092179caeff28e62999d168659b06b05/c6dce8eb-56d1-42f9-9d60-41d54ccc39cd.jpg?w=1200&ssl=1&quality=75" alt="Image 25: Switch 2 The Legend of Zelda 40th Anniversary Edition"></div>
+
+<p align="center"><em>Image 25: Switch 2 The Legend of Zelda 40th Anniversary Edition</em></p>
+
+Nintendo
+
+Switch 2 The Legend of Zelda 40th Anniversary Edition
+
+$829.00
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3a0c0e0cf2aa01fe7442f998cface717f7b3934ccf7ebefe0cf1f324e2f5ab36/6b51c360-e93b-4266-8452-30fb68799a8c.jpg?w=1200&ssl=1&quality=75" alt="Image 26: UNO Rocket Shape Wireless Charger 25W"></div>
+
+<p align="center"><em>Image 26: UNO Rocket Shape Wireless Charger 25W</em></p>
+
+Ugreen
+
+UNO Rocket Shape Wireless Charger 25W
+
+$71.99
+
+$81.00 11% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/4b097e4e783bd35a5e017c7b9e9a5ce40097206542aa77d354c1d3e584182beb/6928afad-d190-419a-b805-60821db61dff.jpg?w=1200&ssl=1&quality=75" alt="Image 27: PartyBox Wireless Mic, Pack of 2"></div>
+
+<p align="center"><em>Image 27: PartyBox Wireless Mic, Pack of 2</em></p>
+
+JBL
+
+PartyBox Wireless Mic, Pack of 2
+
+$199.00
+
+$249.00 20% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/f2792e19c607b7afc8fbf0f212771c96b8be0d0841a8d06f4ea52c9005d10477/cd083071-db49-44cc-8077-2d6be783066c.jpg?w=1200&ssl=1&quality=75" alt="Image 28: Plush Bluetooth Speaker"></div>
+
+<p align="center"><em>Image 28: Plush Bluetooth Speaker</em></p>
+
+Thecoopidea
+
+$39.90
+
+$59.90 33% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/011f8900ad29e8be3fd37a5b8a3d70dc38baf6b814bccc77c8cf8c08f5ac0a34/e318c574-abfa-4630-8656-ed410a455b4d.jpg?w=1200&ssl=1&quality=75" alt="Image 29: Noise-Cancelling Earbuds WF-C710N"></div>
+
+<p align="center"><em>Image 29: Noise-Cancelling Earbuds WF-C710N</em></p>
+
+Sony
+
+Noise-Cancelling Earbuds WF-C710N
+
+$109.00
+
+$199.00 45% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/c99230cd95d711a7fc92f5f7961f3c1e30d6d27310511b9a029c8c336de10647/cc6b7326-c466-4b1a-9bc2-635e2a8a9693.png?w=1200&ssl=1&quality=75" alt="Image 30: Steam Mop"></div>
+
+<p align="center"><em>Image 30: Steam Mop</em></p>
+
+Shark
+
+$99.00
+
+$208.00 52% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/54c7ce3bb4b3f3e6098e3a9ed0248285984b161a6e2278a8f5795c1a4787e68d/03f623fd-9ede-4755-a007-9970cb726c55.jpg?w=1200&ssl=1&quality=75" alt="Image 31: Mini Food Processor"></div>
+
+<p align="center"><em>Image 31: Mini Food Processor</em></p>
+
+KitchenAid
+
+$154.00
+
+$179.00 14% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3ac0fef904a8cc1ca3f3da88fccf94aa919f2bdcdc708e536933b54c49634665/ed9e300d-5860-4008-a88b-ceb7dfb50ad2.jpg?w=1200&ssl=1&quality=75" alt="Image 32: Galaxy Watch Ultra 2"></div>
+
+<p align="center"><em>Image 32: Galaxy Watch Ultra 2</em></p>
+
+Samsung
+
+$741.00
+
+$988.00 25% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/ea7fd18b9330531777a655c317472e0d3f11e7756509c2335f65923a6835c3c6/03f847ce-9505-4ece-8861-8aca37e15d65.jpg?w=1200&ssl=1&quality=75" alt="Image 33: Heat Retention Mug with Lid"></div>
+
+<p align="center"><em>Image 33: Heat Retention Mug with Lid</em></p>
+
+Hario
+
+Heat Retention Mug with Lid
+
+$18.22
+
+$35.90 49% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/177cfe33a40629e40cc5371840d92f44bcb59c072936495f4692d1504e878ae8/abd82252-209f-4274-81c3-d03eb77888ae.jpg?w=1200&ssl=1&quality=75" alt="Image 34: Roasted Rosemary Turkey"></div>
+
+<p align="center"><em>Image 34: Roasted Rosemary Turkey</em></p>
+
+RedMart
+
+$69.25
+
+$76.95 10% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/c2488e93ccb1a0db98412a38ca293a23db0be1dd94f5e33f501a5a281b54b311/b969e1ca-5487-4410-99b7-5fa0d11213a1.jpg?w=1200&ssl=1&quality=75" alt="Image 35: Creami Ice Cream Maker"></div>
+
+<p align="center"><em>Image 35: Creami Ice Cream Maker</em></p>
+
+Ninja
+
+$299.00
+
+$408.00 27% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/9e9653314c743b319fd7fbedeb19d50b273aa2bfab5777277a35d080a4042ec1/d47b7377-8d20-4eeb-931c-536253055e5c.jpg?w=1200&ssl=1&quality=75" alt="Image 36: Dune: Exposures"></div>
+
+<p align="center"><em>Image 36: Dune: Exposures</em></p>
+
+Greig Fraser
+
+$61.24
+
+$107.95 43% off
+
+所有商品均由新报业媒体购物团队严选。若您通过我们的链接购买，我们可能会获得佣金收益。
+
+* 18分钟前 ## 一年风雨几多煎熬 “熬”当选2026年年度汉字 * 41分钟前 ## 香港接连发生网安事故 约600企业申请AI保安扫描 * 52分钟前 ## 美国清真寺枪击案后再爆冲突 右翼活动人士被拘留 * 53分钟前 ## 英语四级考翻译中国传统文化用语 考生大呼吃力 * 1小时前 ## 日中韩文化部长会议重启无期 城市间交流仍持续 * 1小时前 ## 【图集】霍启山大婚 李家超梁振英林郑月娥等人到贺
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/zbsg_banner/2026/11/e09208e9.gif?w=1200&ssl=1&quality=75" alt="Image 38: Subscription Promo"></div>
+
+<p align="center"><em>Image 38: Subscription Promo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/s3fs-public/2024-10/zaobao-active-aging-720x240.png?w=1200&ssl=1&quality=75" alt="Image 39: 壮龄go!"></div>
+
+<p align="center"><em>Image 39: 壮龄go!</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/s3fs-public/2024-06/lianhe-zaobao-club-720x240.png?w=1200&ssl=1&quality=75" alt="Image 40: Lianhe Zaobao Club"></div>
+
+<p align="center"><em>Image 40: Lianhe Zaobao Club</em></p>
+
+* 最新 * 新加坡 * 东南亚 * 国际 * 中国
+
+* 财经 * * 新加坡股市 * 新加坡财经 * 全球财经 * 中国财经 * 投资理财 * 房产 * 美国股市 * 中小企业 * 起步创新 * 财经人物
+
+* 言论 * * 社论 * 评论 * 交流站 * 漫画
+
+* 娱乐 * * 明星 * 影视 * 音乐 * 韩流 * 送礼
+
+* 生活 * * 壮龄go! * 特写 * 美食 * 旅行 * 文化艺术 * 人文史地 * 专栏 * @世代 * 生态与环保 * 时尚与美容 * 设计与家居 * 光影 * 科玩 * 科普 * 汽车 * 心事家事 * 精选 * 特辑 * 早报校园 * 热门 * 生活贴士 * 星座与生肖
+
+* 体育 * 视频 * * 新闻 * 娱乐 * 生活 * 系列节目 * 直播
+
+* 播客 * 互动新闻 * 专题 * 保健
+
+* 新明日报 * 早报俱乐部 * 电子报 * 国际版 * 中国版 * ENGLISH
+
+* 关于我们 * 关注我们 * 广告联络 * 加入我们 * 常见问题 * 联络我们 * 投函/投稿
+
+热线
+
+新报业媒体总机
+
+63196319
+
+订阅热线
+
+63883838
+
+早报广告联系
+
+新闻热线
+
+1800-7416388 或92288736
+
+* 新报业媒体网站 * 网络条款 * 个人资料保护声明 * 全检索 * ZShop集品店 * 海峡时报 * 商业时报
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/FooterLogo-DITbEuhX.webp?w=1200&ssl=1&quality=75" alt="Image 43: footer-logo"></div>
+
+<p align="center"><em>Image 43: footer-logo</em></p>
+
+MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com
+
+提醒：新加坡网络业者若未经许可，擅自引用本网内容将面对法律行动。
+
+第三方公司可能在早报网站宣传他们的产品或服务。不过您跟第三方公司的任何交易与早报网站无关，早报将不会对可能引起的任何损失负责。
+
+2.1.32
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/gift-close-Inroj-LA.webp?w=1200&ssl=1&quality=75" alt="Image 44: Close gift modal"></div>
+
+<p align="center"><em>Image 44: Close gift modal</em></p>
+
+订户专享 赠阅文章
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/gift-gray-S7WvrpKV.webp?w=1200&ssl=1&quality=75" alt="Image 45: Gift subscribe icon"></div>
+
+<p align="center"><em>Image 45: Gift subscribe icon</em></p>
+
+早报VIP会员登录后，即可使用此功能。
+
+登录
+
+立即订阅
+
+早报VIP会员每月可赠阅 5 篇订户专享文章。 了解更多
+
+<div align="center"><img src="https://i3.wp.com/t.co/1/i/adsct?w=1200&ssl=1&quality=75" alt="Image 47"></div>
+
+<p align="center"><em>Image 47</em></p>
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/1/i/adsct?w=1200&ssl=1&quality=75" alt="Image 48"></div>
+
+<p align="center"><em>Image 48</em></p>
 
 > 原文出處：[昔日师生如今成同事 工教院校友返母校传承育人精神](https://www.zaobao.com.sg/news/singapore/story20261213-10115692)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
 
@@ -96,13 +776,85 @@
 
 *2026-12-13 05:00*
 
-早人物：整形外科医生冯宝兴：深入山区非赏景 仁心义诊只为民
+简
+
+繁
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=1200&ssl=1&quality=75" alt="Image 5: Zaobao"></div>
+
+<p align="center"><em>Image 5: Zaobao</em></p>
+
+早报俱乐部 电子报
+
+订阅
+
+* * *
+
+新加坡股市 新加坡财经 全球财经 中国财经 投资理财 房产 美国股市 中小企业 起步创新 财经人物
+
+社论 评论 交流站 漫画
+
+明星 影视 音乐 韩流 送礼
+
+壮龄go! 特写 美食 旅行 文化艺术 人文史地 专栏 @世代 生态与环保 时尚与美容 设计与家居 光影 科玩 科普 汽车 心事家事 精选 特辑 早报校园 热门 生活贴士 星座与生肖
+
+新闻 娱乐 生活 系列节目 直播
+
+特朗普
+
+发布/2026年12月13日 05:00
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/facebook-icon-Dq4ktqSN.webp?w=1200&ssl=1&quality=75" alt="Image 8: facebook"></div>
+
+<p align="center"><em>Image 8: facebook</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/twitter-icon-CNMwrHKe.webp?w=1200&ssl=1&quality=75" alt="Image 9: twitter"></div>
+
+<p align="center"><em>Image 9: twitter</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/telegram-icon-hsOK1GJu.webp?w=1200&ssl=1&quality=75" alt="Image 12: telegram"></div>
+
+<p align="center"><em>Image 12: telegram</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/email-icon-DyB-xr1c.webp?w=1200&ssl=1&quality=75" alt="Image 13: email"></div>
+
+<p align="center"><em>Image 13: email</em></p>
+
+小 标准 中 大
+
+设为谷歌新闻首选来源
+
+IRVINS创办人汤中白：一场关于咸蛋黄的商业押注 | 早人物
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c2f192e7810d7fd1822279f0b4e1b51f4d34f5b0edfd909e3ca3efc9243489d6?w=1200&ssl=1&quality=75" alt="Image 15: 10123485"></div>
+
+<p align="center"><em>Image 15: 10123485</em></p>
+
+早人物：安国酒店第四代张晓琳——酒店虽是儿时游乐场 继承看专业不看姓氏
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a1df5ca45718b9a6070abca7f549a4a78010c8f005a5853f95bff7498723efa7?w=1200&ssl=1&quality=75" alt="Image 17: 10013123"></div>
+
+<p align="center"><em>Image 17: 10013123</em></p>
+
+订户
+
+赠阅文章
+
+订户专享 赠阅文章
+
+早报新添“赠阅文章”功能！凡早报VIP会员，每月可赠送 5 篇订户专享文章。 了解更多
+
+知道了
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/gift-popover-circle-D8qW5ZuG.webp?w=1200&ssl=1&quality=75" alt="Image 19"></div>
+
+<p align="center"><em>Image 19</em></p>
 
 20多年来，整形外科医生冯宝兴每年都会出五至十多趟国，不为游山玩水，而是到偏远山区或村落免费看诊，每次几千元的医药品，也是自掏腰包。随行义诊团队，从最初几名医生朋友和护士，到后来因口耳相传，加入的人甚至互不相识的义工渐渐增多。是什么力量推动他，不求名利，越做越起劲？这期《早人物》，听他娓娓道来。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8723126e8ee80b76b88fd9c0eb98b7f42eecfc00145aee19c35bb64be9ff40e5%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="冯宝兴医生常对已经退休的医生朋友们说，大家花几千元、甚至几万元去南极洲、去爬山或去看樱花，除了自己看了一场风景、花掉一笔钱回来，谁又真正受益了呢？但花同样的钱，拿出同样的时间，跟他一起去义诊，既能体验到冒险，又能让三四百人受益，何乐而不为。 （周国威摄）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8723126e8ee80b76b88fd9c0eb98b7f42eecfc00145aee19c35bb64be9ff40e5?w=1200&ssl=1&quality=75" alt="Image 20: 冯宝兴医生常对已经退休的医生朋友们说，大家花几千元、甚至几万元去南极洲、去爬山或去看樱花，除了自己看了一场风景、花掉一笔钱回来，谁又真正受益了呢？但花同样的钱，拿出同样的时间，跟他一起去义诊，既能体验到冒险，又能让三四百人受益，何乐而不为。 （周国威摄）"></div>
 
-<p align="center"><em>冯宝兴医生常对已经退休的医生朋友们说，大家花几千元、甚至几万元去南极洲、去爬山或去看樱花，除了自己看了一场风景、花掉一笔钱回来，谁又真正受益了呢？但花同样的钱，拿出同样的时间，跟他一起去义诊，既能体验到冒险，又能让三四百人受益，何乐而不为。 （周国威摄）</em></p>
+<p align="center"><em>Image 20: 冯宝兴医生常对已经退休的医生朋友们说，大家花几千元、甚至几万元去南极洲、去爬山或去看樱花，除了自己看了一场风景、花掉一笔钱回来，谁又真正受益了呢？但花同样的钱，拿出同样的时间，跟他一起去义诊，既能体验到冒险，又能让三四百人受益，何乐而不为。 （周国威摄）</em></p>
 
 冯宝兴医生常对已经退休的医生朋友们说，大家花几千元、甚至几万元去南极洲、去爬山或去看樱花，除了自己看了一场风景、花掉一笔钱回来，谁又真正受益了呢？但花同样的钱，拿出同样的时间，跟他一起去义诊，既能体验到冒险，又能让三四百人受益，何乐而不为。 （周国威摄）
 
@@ -112,9 +864,285 @@
 
 冯宝兴说，新加坡拥有先进的医疗设施，许多本地的医生常受邀到海外举办讲座或做教育培训，这是他们最初接触到海外医疗相关事务的机会。他也不例外。
 
-饮食失调青少年增加 全国心理健康研究首次纳入调查了解
+订户登录后，即可阅读全文
 
-昔日师生如今成同事 工教院校友返母校传承育人精神
+用户最爱
+
+*第一年$59.40，第二年起每年$118.80
+
+立即解锁
+
+可随时退订
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/tag-icon-DBg1OUV_.webp?w=1200&ssl=1&quality=75" alt="Image 22: tag icon"></div>
+
+<p align="center"><em>Image 22: tag icon</em></p>
+
+义工 医生 早人物 尼泊尔 缅甸
+
+上一篇 饮食失调青少年增加 全国心理健康研究首次纳入调查了解 下一篇 昔日师生如今成同事 工教院校友返母校传承育人精神
+
+购买此文章
+
+<div align="center"><img src="https://www.zaobao.com.sg/assets/newspost-DRpGSKjh.svg" alt="Image 23"></div>
+
+<p align="center"><em>Image 23</em></p>
+
+热文推荐
+
+Ad 3 Materials Oregon Officials Are Banning From Kitchens Kitchen Story Time Learn More
+
+Undo
+
+Ad It's Not About Smoking! US Top Pulmonologist Ties Shortness Of Breath To 1 Thing You'd Never Guess Short of Breath Lately?
+
+Ad Some Timeshare Resorts Quietly Refunding Owners - Is Yours On the List?SilverPenny Learn More
+
+Ad Everything Must Go At Temu Now TEMU Shop Now
+
+Ad Women Over 60 Who Hold Their Purse on Their Lap at Lunch Are Turning to a 10-Minute Routine SculptHer
+
+Ad Dad Slept 9 Hours in a Hotel Bed. Then I Read the Pillowcase Tag.Brand New Sheets Learn More
+
+Ad Facing Dentures? There's a 3rd Option Nobody Mentions Oralux Learn More
+
+Ad No Monthly Payments - The New Way To Tap Home Equity - Way Easier Than HELOC Top Loans Today Learn More
+
+Ad Don't Combine Yogurt With This (Unless You Want to Drop Pounds Fast)Women's Wellness Learn More
+
+Ad The Money Move Most People Skip (It's Not a Budget)Dow Janes Learn More
+
+Ad The Ultra-Soft Waffle Sweatshirt Loved by Thousands of Men Harrison & Brooks Shop Now
+
+Ad The Dalles: Plan Will Install Solar For $0 Cost If You Live In These Zip Codes Energy Bill Cruncher
+
+推荐购买
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3a485db831466582f8a0b73cc5caee581c2372067d5d54143c88b659f425d5c6/7e1c3ddd-a4f2-4cfb-a3b0-cceb0652811f.jpg?w=1200&ssl=1&quality=75" alt="Image 26: 2027 Tabletop Calendar"></div>
+
+<p align="center"><em>Image 26: 2027 Tabletop Calendar</em></p>
+
+Midori
+
+$15.08
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/4c620b2d72dc39f4077ef4bf5a22fabb092179caeff28e62999d168659b06b05/c6dce8eb-56d1-42f9-9d60-41d54ccc39cd.jpg?w=1200&ssl=1&quality=75" alt="Image 27: Switch 2 The Legend of Zelda 40th Anniversary Edition"></div>
+
+<p align="center"><em>Image 27: Switch 2 The Legend of Zelda 40th Anniversary Edition</em></p>
+
+Nintendo
+
+Switch 2 The Legend of Zelda 40th Anniversary Edition
+
+$829.00
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3a0c0e0cf2aa01fe7442f998cface717f7b3934ccf7ebefe0cf1f324e2f5ab36/6b51c360-e93b-4266-8452-30fb68799a8c.jpg?w=1200&ssl=1&quality=75" alt="Image 28: UNO Rocket Shape Wireless Charger 25W"></div>
+
+<p align="center"><em>Image 28: UNO Rocket Shape Wireless Charger 25W</em></p>
+
+Ugreen
+
+UNO Rocket Shape Wireless Charger 25W
+
+$71.99
+
+$81.00 11% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/4b097e4e783bd35a5e017c7b9e9a5ce40097206542aa77d354c1d3e584182beb/6928afad-d190-419a-b805-60821db61dff.jpg?w=1200&ssl=1&quality=75" alt="Image 29: PartyBox Wireless Mic, Pack of 2"></div>
+
+<p align="center"><em>Image 29: PartyBox Wireless Mic, Pack of 2</em></p>
+
+JBL
+
+PartyBox Wireless Mic, Pack of 2
+
+$199.00
+
+$249.00 20% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/f2792e19c607b7afc8fbf0f212771c96b8be0d0841a8d06f4ea52c9005d10477/cd083071-db49-44cc-8077-2d6be783066c.jpg?w=1200&ssl=1&quality=75" alt="Image 30: Plush Bluetooth Speaker"></div>
+
+<p align="center"><em>Image 30: Plush Bluetooth Speaker</em></p>
+
+Thecoopidea
+
+$39.90
+
+$59.90 33% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/011f8900ad29e8be3fd37a5b8a3d70dc38baf6b814bccc77c8cf8c08f5ac0a34/e318c574-abfa-4630-8656-ed410a455b4d.jpg?w=1200&ssl=1&quality=75" alt="Image 31: Noise-Cancelling Earbuds WF-C710N"></div>
+
+<p align="center"><em>Image 31: Noise-Cancelling Earbuds WF-C710N</em></p>
+
+Sony
+
+Noise-Cancelling Earbuds WF-C710N
+
+$109.00
+
+$199.00 45% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/c99230cd95d711a7fc92f5f7961f3c1e30d6d27310511b9a029c8c336de10647/cc6b7326-c466-4b1a-9bc2-635e2a8a9693.png?w=1200&ssl=1&quality=75" alt="Image 32: Steam Mop"></div>
+
+<p align="center"><em>Image 32: Steam Mop</em></p>
+
+Shark
+
+$99.00
+
+$208.00 52% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/54c7ce3bb4b3f3e6098e3a9ed0248285984b161a6e2278a8f5795c1a4787e68d/03f623fd-9ede-4755-a007-9970cb726c55.jpg?w=1200&ssl=1&quality=75" alt="Image 33: Mini Food Processor"></div>
+
+<p align="center"><em>Image 33: Mini Food Processor</em></p>
+
+KitchenAid
+
+$154.00
+
+$179.00 14% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3ac0fef904a8cc1ca3f3da88fccf94aa919f2bdcdc708e536933b54c49634665/ed9e300d-5860-4008-a88b-ceb7dfb50ad2.jpg?w=1200&ssl=1&quality=75" alt="Image 34: Galaxy Watch Ultra 2"></div>
+
+<p align="center"><em>Image 34: Galaxy Watch Ultra 2</em></p>
+
+Samsung
+
+$741.00
+
+$988.00 25% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/ea7fd18b9330531777a655c317472e0d3f11e7756509c2335f65923a6835c3c6/03f847ce-9505-4ece-8861-8aca37e15d65.jpg?w=1200&ssl=1&quality=75" alt="Image 35: Heat Retention Mug with Lid"></div>
+
+<p align="center"><em>Image 35: Heat Retention Mug with Lid</em></p>
+
+Hario
+
+Heat Retention Mug with Lid
+
+$18.22
+
+$35.90 49% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/177cfe33a40629e40cc5371840d92f44bcb59c072936495f4692d1504e878ae8/abd82252-209f-4274-81c3-d03eb77888ae.jpg?w=1200&ssl=1&quality=75" alt="Image 36: Roasted Rosemary Turkey"></div>
+
+<p align="center"><em>Image 36: Roasted Rosemary Turkey</em></p>
+
+RedMart
+
+$69.25
+
+$76.95 10% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/c2488e93ccb1a0db98412a38ca293a23db0be1dd94f5e33f501a5a281b54b311/b969e1ca-5487-4410-99b7-5fa0d11213a1.jpg?w=1200&ssl=1&quality=75" alt="Image 37: Creami Ice Cream Maker"></div>
+
+<p align="center"><em>Image 37: Creami Ice Cream Maker</em></p>
+
+Ninja
+
+$299.00
+
+$408.00 27% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/9e9653314c743b319fd7fbedeb19d50b273aa2bfab5777277a35d080a4042ec1/d47b7377-8d20-4eeb-931c-536253055e5c.jpg?w=1200&ssl=1&quality=75" alt="Image 38: Dune: Exposures"></div>
+
+<p align="center"><em>Image 38: Dune: Exposures</em></p>
+
+Greig Fraser
+
+$61.24
+
+$107.95 43% off
+
+所有商品均由新报业媒体购物团队严选。若您通过我们的链接购买，我们可能会获得佣金收益。
+
+* 18分钟前 ## 一年风雨几多煎熬 “熬”当选2026年年度汉字 * 41分钟前 ## 香港接连发生网安事故 约600企业申请AI保安扫描 * 52分钟前 ## 美国清真寺枪击案后再爆冲突 右翼活动人士被拘留 * 53分钟前 ## 英语四级考翻译中国传统文化用语 考生大呼吃力 * 1小时前 ## 日中韩文化部长会议重启无期 城市间交流仍持续 * 1小时前 ## 【图集】霍启山大婚 李家超梁振英林郑月娥等人到贺
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/zbsg_banner/2026/11/e09208e9.gif?w=1200&ssl=1&quality=75" alt="Image 40: Subscription Promo"></div>
+
+<p align="center"><em>Image 40: Subscription Promo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/s3fs-public/2024-10/zaobao-active-aging-720x240.png?w=1200&ssl=1&quality=75" alt="Image 41: 壮龄go!"></div>
+
+<p align="center"><em>Image 41: 壮龄go!</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/s3fs-public/2024-06/lianhe-zaobao-club-720x240.png?w=1200&ssl=1&quality=75" alt="Image 42: Lianhe Zaobao Club"></div>
+
+<p align="center"><em>Image 42: Lianhe Zaobao Club</em></p>
+
+* 最新 * 新加坡 * 东南亚 * 国际 * 中国
+
+* 财经 * * 新加坡股市 * 新加坡财经 * 全球财经 * 中国财经 * 投资理财 * 房产 * 美国股市 * 中小企业 * 起步创新 * 财经人物
+
+* 言论 * * 社论 * 评论 * 交流站 * 漫画
+
+* 娱乐 * * 明星 * 影视 * 音乐 * 韩流 * 送礼
+
+* 生活 * * 壮龄go! * 特写 * 美食 * 旅行 * 文化艺术 * 人文史地 * 专栏 * @世代 * 生态与环保 * 时尚与美容 * 设计与家居 * 光影 * 科玩 * 科普 * 汽车 * 心事家事 * 精选 * 特辑 * 早报校园 * 热门 * 生活贴士 * 星座与生肖
+
+* 体育 * 视频 * * 新闻 * 娱乐 * 生活 * 系列节目 * 直播
+
+* 播客 * 互动新闻 * 专题 * 保健
+
+* 新明日报 * 早报俱乐部 * 电子报 * 国际版 * 中国版 * ENGLISH
+
+* 关于我们 * 关注我们 * 广告联络 * 加入我们 * 常见问题 * 联络我们 * 投函/投稿
+
+热线
+
+新报业媒体总机
+
+63196319
+
+订阅热线
+
+63883838
+
+早报广告联系
+
+新闻热线
+
+1800-7416388 或92288736
+
+* 新报业媒体网站 * 网络条款 * 个人资料保护声明 * 全检索 * ZShop集品店 * 海峡时报 * 商业时报
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/FooterLogo-DITbEuhX.webp?w=1200&ssl=1&quality=75" alt="Image 45: footer-logo"></div>
+
+<p align="center"><em>Image 45: footer-logo</em></p>
+
+MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com
+
+提醒：新加坡网络业者若未经许可，擅自引用本网内容将面对法律行动。
+
+第三方公司可能在早报网站宣传他们的产品或服务。不过您跟第三方公司的任何交易与早报网站无关，早报将不会对可能引起的任何损失负责。
+
+2.1.32
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/gift-close-Inroj-LA.webp?w=1200&ssl=1&quality=75" alt="Image 46: Close gift modal"></div>
+
+<p align="center"><em>Image 46: Close gift modal</em></p>
+
+订户专享 赠阅文章
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/gift-gray-S7WvrpKV.webp?w=1200&ssl=1&quality=75" alt="Image 47: Gift subscribe icon"></div>
+
+<p align="center"><em>Image 47: Gift subscribe icon</em></p>
+
+早报VIP会员登录后，即可使用此功能。
+
+登录
+
+立即订阅
+
+早报VIP会员每月可赠阅 5 篇订户专享文章。 了解更多
+
+<div align="center"><img src="https://i3.wp.com/t.co/1/i/adsct?w=1200&ssl=1&quality=75" alt="Image 49"></div>
+
+<p align="center"><em>Image 49</em></p>
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/1/i/adsct?w=1200&ssl=1&quality=75" alt="Image 50"></div>
+
+<p align="center"><em>Image 50</em></p>
 
 > 原文出處：[早人物：整形外科医生冯宝兴：深入山区非赏景 仁心义诊只为民](https://www.zaobao.com.sg/news/singapore/story20261213-10137123)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
 
@@ -124,9 +1152,73 @@
 
 *2026-12-13*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F17eceeda4ca99d504cf60267f88d65070176eee0a978a8dbdb582a958f078eb5%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="饮食失调可在任何年龄段发病，但青春期是发病高峰期，也不仅限于女生。过去三年，每年到竹脚妇幼医院求诊的新病例介于120起至140起，患者以中学低年级学生居多，当中不乏小学生。 （档案照片）"></div>
+简
 
-<p align="center"><em>饮食失调可在任何年龄段发病，但青春期是发病高峰期，也不仅限于女生。过去三年，每年到竹脚妇幼医院求诊的新病例介于120起至140起，患者以中学低年级学生居多，当中不乏小学生。 （档案照片）</em></p>
+繁
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=1200&ssl=1&quality=75" alt="Image 2: Zaobao"></div>
+
+<p align="center"><em>Image 2: Zaobao</em></p>
+
+早报俱乐部 电子报
+
+订阅
+
+* * *
+
+新加坡股市 新加坡财经 全球财经 中国财经 投资理财 房产 美国股市 中小企业 起步创新 财经人物
+
+社论 评论 交流站 漫画
+
+明星 影视 音乐 韩流 送礼
+
+壮龄go! 特写 美食 旅行 文化艺术 人文史地 专栏 @世代 生态与环保 时尚与美容 设计与家居 光影 科玩 科普 汽车 心事家事 精选 特辑 早报校园 热门 生活贴士 星座与生肖
+
+新闻 娱乐 生活 系列节目 直播
+
+特朗普
+
+发布/2026年12月13日 00:00
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/facebook-icon-Dq4ktqSN.webp?w=1200&ssl=1&quality=75" alt="Image 5: facebook"></div>
+
+<p align="center"><em>Image 5: facebook</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/twitter-icon-CNMwrHKe.webp?w=1200&ssl=1&quality=75" alt="Image 6: twitter"></div>
+
+<p align="center"><em>Image 6: twitter</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/telegram-icon-hsOK1GJu.webp?w=1200&ssl=1&quality=75" alt="Image 9: telegram"></div>
+
+<p align="center"><em>Image 9: telegram</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/email-icon-DyB-xr1c.webp?w=1200&ssl=1&quality=75" alt="Image 10: email"></div>
+
+<p align="center"><em>Image 10: email</em></p>
+
+小 标准 中 大
+
+设为谷歌新闻首选来源
+
+第三次全国精神健康调查启动 首次纳入15至17岁青少年
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/3ff9d6a1ac522b95862b9c12d9dabe7b3b5291f568f4536714daa5f237101093?w=1200&ssl=1&quality=75" alt="Image 12: 第三次全国精神健康调查启动 首次纳入15至17岁青少年"></div>
+
+<p align="center"><em>Image 12: 第三次全国精神健康调查启动 首次纳入15至17岁青少年</em></p>
+
+过去四年年均400人因饮食失调症就医 其中一成为男性
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4cdb58c17f0c8409085a2280ede2626ccf7724d64ab4956950cbd705159f300c?w=1200&ssl=1&quality=75" alt="Image 13: 过去四年年均400人因饮食失调症就医 其中一成为男性"></div>
+
+<p align="center"><em>Image 13: 过去四年年均400人因饮食失调症就医 其中一成为男性</em></p>
+
+- 竹脚妇幼医院饮食失调新病例2018年至2024年从60起倍增至逾百起，年均增幅达14%。 - 第三次新加坡心理健康研究首次纳入饮食失调调查，受访者最低年龄从18岁下调至15岁。 - 戴维斯医生指出，青春期是饮食失调发病高峰期，多数年轻患者呈限制性症状，以厌食症最常见。 - 苏巴玛宁副教授提醒，解读后疫情数据须谨慎，不能将调查所见变化都简单归咎于疫情。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/17eceeda4ca99d504cf60267f88d65070176eee0a978a8dbdb582a958f078eb5?w=1200&ssl=1&quality=75" alt="Image 14: 饮食失调可在任何年龄段发病，但青春期是发病高峰期，也不仅限于女生。过去三年，每年到竹脚妇幼医院求诊的新病例介于120起至140起，患者以中学低年级学生居多，当中不乏小学生。 （档案照片）"></div>
+
+<p align="center"><em>Image 14: 饮食失调可在任何年龄段发病，但青春期是发病高峰期，也不仅限于女生。过去三年，每年到竹脚妇幼医院求诊的新病例介于120起至140起，患者以中学低年级学生居多，当中不乏小学生。 （档案照片）</em></p>
+
+饮食失调可在任何年龄段发病，但青春期是发病高峰期，也不仅限于女生。过去三年，每年到竹脚妇幼医院求诊的新病例介于120起至140起，患者以中学低年级学生居多，当中不乏小学生。 （档案照片）
 
 本地因饮食失调而求医的儿童与青少年有日益增多的趋势。为更全面了解情况并协助制定及早介入措施，新加坡 心理健康 研究首次将饮食失调列入调查范围。
 
@@ -138,13 +1230,7 @@
 
 限制性饮食失调患者会通过减少食量或偏挑食物来控制摄入，部分厌食症患者还极度害怕体重增加或过度运动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3ff9d6a1ac522b95862b9c12d9dabe7b3b5291f568f4536714daa5f237101093&q=75" alt="第三次全国精神健康调查启动 首次纳入15至17岁青少年"></div>
-
-<p align="center"><em>第三次全国精神健康调查启动 首次纳入15至17岁青少年</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4cdb58c17f0c8409085a2280ede2626ccf7724d64ab4956950cbd705159f300c&q=75" alt="过去四年年均400人因饮食失调症就医 其中一成为男性"></div>
-
-<p align="center"><em>过去四年年均400人因饮食失调症就医 其中一成为男性</em></p>
+第三次全国精神健康调查启动 首次纳入15至17岁青少年 过去四年年均400人因饮食失调症就医 其中一成为男性
 
 暴食症同样属于饮食失调，多于青春期后期或成年早期出现；症状表现为反复摄入异常大量的食物，伴有失控感，虽然事后会感到内疚或羞愧，但不会采取催吐等方法。
 
@@ -180,6 +1266,286 @@
 
 第三次心理健康研究将历时三年，由 保健卫生部 出资。调研方随机选出大约6000名调查对象，从今年5月至明年8月间进行面对面和线上评估。
 
+订户登录后，即可阅读全文
+
+用户最爱
+
+*第一年$59.40，第二年起每年$118.80
+
+立即解锁
+
+可随时退订
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/tag-icon-DBg1OUV_.webp?w=1200&ssl=1&quality=75" alt="Image 18: tag icon"></div>
+
+<p align="center"><em>Image 18: tag icon</em></p>
+
+青少年 儿童 心理健康 饮食 竹脚妇幼医院 厌食症 心理卫生学院 调查 保健卫生部
+
+上一篇 第四届新加坡华乐比赛落幕 19岁二胡选手焦惠夺卓越大奖 下一篇 早人物：整形外科医生冯宝兴：深入山区非赏景 仁心义诊只为民
+
+购买此文章
+
+<div align="center"><img src="https://www.zaobao.com.sg/assets/newspost-DRpGSKjh.svg" alt="Image 19"></div>
+
+<p align="center"><em>Image 19</em></p>
+
+热文推荐
+
+Ad [That "mucus" stuck in your throat may not be mucus at all Short of Breath Lately?](https://healthnationmonitor.com/us-adv-aff-01 "That \"mucus\" stuck in your throat may not be mucus at all")
+
+Undo
+
+Ad 3 Materials Oregon Officials Are Banning From Kitchens Kitchen Story Time Learn More
+
+Ad Everything Must Go At Temu Now TEMU Shop Now
+
+Ad The First Trillionaire's Reading List: 5 Books He Says Everyone Should Know Blinkist Magazine
+
+Ad Men can't get enough of these westmontys Shop Now
+
+Ad Seniors Born Before 1970 Get Benefits This Month (only if You Ask)Senior Discount Club Learn More
+
+Ad See Who's on eharmony in The Dalles eharmony Sign Up
+
+Ad She Mixed Yogurt With This - Now She Can't Stop Losing Weight Women's Wellness Learn More
+
+Ad Custom portfolios just launched. Here's what makes it different Betterment
+
+Ad $250,000 Life Insurance, No Medical Exam, Starts at $33/Mo Policy Bull Learn More
+
+Ad Knee Braces Work From the Outside. This Works Inside DailyHealthDigital Learn More
+
+Ad Renew Your Passport From Home - Here's How.EaseGov Learn More
+
+推荐购买
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3a485db831466582f8a0b73cc5caee581c2372067d5d54143c88b659f425d5c6/7e1c3ddd-a4f2-4cfb-a3b0-cceb0652811f.jpg?w=1200&ssl=1&quality=75" alt="Image 22: 2027 Tabletop Calendar"></div>
+
+<p align="center"><em>Image 22: 2027 Tabletop Calendar</em></p>
+
+Midori
+
+$15.08
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/4c620b2d72dc39f4077ef4bf5a22fabb092179caeff28e62999d168659b06b05/c6dce8eb-56d1-42f9-9d60-41d54ccc39cd.jpg?w=1200&ssl=1&quality=75" alt="Image 23: Switch 2 The Legend of Zelda 40th Anniversary Edition"></div>
+
+<p align="center"><em>Image 23: Switch 2 The Legend of Zelda 40th Anniversary Edition</em></p>
+
+Nintendo
+
+Switch 2 The Legend of Zelda 40th Anniversary Edition
+
+$829.00
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3a0c0e0cf2aa01fe7442f998cface717f7b3934ccf7ebefe0cf1f324e2f5ab36/6b51c360-e93b-4266-8452-30fb68799a8c.jpg?w=1200&ssl=1&quality=75" alt="Image 24: UNO Rocket Shape Wireless Charger 25W"></div>
+
+<p align="center"><em>Image 24: UNO Rocket Shape Wireless Charger 25W</em></p>
+
+Ugreen
+
+UNO Rocket Shape Wireless Charger 25W
+
+$71.99
+
+$81.00 11% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/4b097e4e783bd35a5e017c7b9e9a5ce40097206542aa77d354c1d3e584182beb/6928afad-d190-419a-b805-60821db61dff.jpg?w=1200&ssl=1&quality=75" alt="Image 25: PartyBox Wireless Mic, Pack of 2"></div>
+
+<p align="center"><em>Image 25: PartyBox Wireless Mic, Pack of 2</em></p>
+
+JBL
+
+PartyBox Wireless Mic, Pack of 2
+
+$199.00
+
+$249.00 20% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/f2792e19c607b7afc8fbf0f212771c96b8be0d0841a8d06f4ea52c9005d10477/cd083071-db49-44cc-8077-2d6be783066c.jpg?w=1200&ssl=1&quality=75" alt="Image 26: Plush Bluetooth Speaker"></div>
+
+<p align="center"><em>Image 26: Plush Bluetooth Speaker</em></p>
+
+Thecoopidea
+
+$39.90
+
+$59.90 33% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/011f8900ad29e8be3fd37a5b8a3d70dc38baf6b814bccc77c8cf8c08f5ac0a34/e318c574-abfa-4630-8656-ed410a455b4d.jpg?w=1200&ssl=1&quality=75" alt="Image 27: Noise-Cancelling Earbuds WF-C710N"></div>
+
+<p align="center"><em>Image 27: Noise-Cancelling Earbuds WF-C710N</em></p>
+
+Sony
+
+Noise-Cancelling Earbuds WF-C710N
+
+$109.00
+
+$199.00 45% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/c99230cd95d711a7fc92f5f7961f3c1e30d6d27310511b9a029c8c336de10647/cc6b7326-c466-4b1a-9bc2-635e2a8a9693.png?w=1200&ssl=1&quality=75" alt="Image 28: Steam Mop"></div>
+
+<p align="center"><em>Image 28: Steam Mop</em></p>
+
+Shark
+
+$99.00
+
+$208.00 52% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/54c7ce3bb4b3f3e6098e3a9ed0248285984b161a6e2278a8f5795c1a4787e68d/03f623fd-9ede-4755-a007-9970cb726c55.jpg?w=1200&ssl=1&quality=75" alt="Image 29: Mini Food Processor"></div>
+
+<p align="center"><em>Image 29: Mini Food Processor</em></p>
+
+KitchenAid
+
+$154.00
+
+$179.00 14% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3ac0fef904a8cc1ca3f3da88fccf94aa919f2bdcdc708e536933b54c49634665/ed9e300d-5860-4008-a88b-ceb7dfb50ad2.jpg?w=1200&ssl=1&quality=75" alt="Image 30: Galaxy Watch Ultra 2"></div>
+
+<p align="center"><em>Image 30: Galaxy Watch Ultra 2</em></p>
+
+Samsung
+
+$741.00
+
+$988.00 25% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/ea7fd18b9330531777a655c317472e0d3f11e7756509c2335f65923a6835c3c6/03f847ce-9505-4ece-8861-8aca37e15d65.jpg?w=1200&ssl=1&quality=75" alt="Image 31: Heat Retention Mug with Lid"></div>
+
+<p align="center"><em>Image 31: Heat Retention Mug with Lid</em></p>
+
+Hario
+
+Heat Retention Mug with Lid
+
+$18.22
+
+$35.90 49% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/177cfe33a40629e40cc5371840d92f44bcb59c072936495f4692d1504e878ae8/abd82252-209f-4274-81c3-d03eb77888ae.jpg?w=1200&ssl=1&quality=75" alt="Image 32: Roasted Rosemary Turkey"></div>
+
+<p align="center"><em>Image 32: Roasted Rosemary Turkey</em></p>
+
+RedMart
+
+$69.25
+
+$76.95 10% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/c2488e93ccb1a0db98412a38ca293a23db0be1dd94f5e33f501a5a281b54b311/b969e1ca-5487-4410-99b7-5fa0d11213a1.jpg?w=1200&ssl=1&quality=75" alt="Image 33: Creami Ice Cream Maker"></div>
+
+<p align="center"><em>Image 33: Creami Ice Cream Maker</em></p>
+
+Ninja
+
+$299.00
+
+$408.00 27% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/9e9653314c743b319fd7fbedeb19d50b273aa2bfab5777277a35d080a4042ec1/d47b7377-8d20-4eeb-931c-536253055e5c.jpg?w=1200&ssl=1&quality=75" alt="Image 34: Dune: Exposures"></div>
+
+<p align="center"><em>Image 34: Dune: Exposures</em></p>
+
+Greig Fraser
+
+$61.24
+
+$107.95 43% off
+
+所有商品均由新报业媒体购物团队严选。若您通过我们的链接购买，我们可能会获得佣金收益。
+
+* 18分钟前 ## 一年风雨几多煎熬 “熬”当选2026年年度汉字 * 41分钟前 ## 香港接连发生网安事故 约600企业申请AI保安扫描 * 52分钟前 ## 美国清真寺枪击案后再爆冲突 右翼活动人士被拘留 * 53分钟前 ## 英语四级考翻译中国传统文化用语 考生大呼吃力 * 1小时前 ## 日中韩文化部长会议重启无期 城市间交流仍持续 * 1小时前 ## 【图集】霍启山大婚 李家超梁振英林郑月娥等人到贺
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/zbsg_banner/2026/11/e09208e9.gif?w=1200&ssl=1&quality=75" alt="Image 36: Subscription Promo"></div>
+
+<p align="center"><em>Image 36: Subscription Promo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/s3fs-public/2024-10/zaobao-active-aging-720x240.png?w=1200&ssl=1&quality=75" alt="Image 37: 壮龄go!"></div>
+
+<p align="center"><em>Image 37: 壮龄go!</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/s3fs-public/2024-06/lianhe-zaobao-club-720x240.png?w=1200&ssl=1&quality=75" alt="Image 38: Lianhe Zaobao Club"></div>
+
+<p align="center"><em>Image 38: Lianhe Zaobao Club</em></p>
+
+* 最新 * 新加坡 * 东南亚 * 国际 * 中国
+
+* 财经 * * 新加坡股市 * 新加坡财经 * 全球财经 * 中国财经 * 投资理财 * 房产 * 美国股市 * 中小企业 * 起步创新 * 财经人物
+
+* 言论 * * 社论 * 评论 * 交流站 * 漫画
+
+* 娱乐 * * 明星 * 影视 * 音乐 * 韩流 * 送礼
+
+* 生活 * * 壮龄go! * 特写 * 美食 * 旅行 * 文化艺术 * 人文史地 * 专栏 * @世代 * 生态与环保 * 时尚与美容 * 设计与家居 * 光影 * 科玩 * 科普 * 汽车 * 心事家事 * 精选 * 特辑 * 早报校园 * 热门 * 生活贴士 * 星座与生肖
+
+* 体育 * 视频 * * 新闻 * 娱乐 * 生活 * 系列节目 * 直播
+
+* 播客 * 互动新闻 * 专题 * 保健
+
+* 新明日报 * 早报俱乐部 * 电子报 * 国际版 * 中国版 * ENGLISH
+
+* 关于我们 * 关注我们 * 广告联络 * 加入我们 * 常见问题 * 联络我们 * 投函/投稿
+
+热线
+
+新报业媒体总机
+
+63196319
+
+订阅热线
+
+63883838
+
+早报广告联系
+
+新闻热线
+
+1800-7416388 或92288736
+
+* 新报业媒体网站 * 网络条款 * 个人资料保护声明 * 全检索 * ZShop集品店 * 海峡时报 * 商业时报
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/FooterLogo-DITbEuhX.webp?w=1200&ssl=1&quality=75" alt="Image 41: footer-logo"></div>
+
+<p align="center"><em>Image 41: footer-logo</em></p>
+
+MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com
+
+提醒：新加坡网络业者若未经许可，擅自引用本网内容将面对法律行动。
+
+第三方公司可能在早报网站宣传他们的产品或服务。不过您跟第三方公司的任何交易与早报网站无关，早报将不会对可能引起的任何损失负责。
+
+2.1.32
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/gift-close-Inroj-LA.webp?w=1200&ssl=1&quality=75" alt="Image 42: Close gift modal"></div>
+
+<p align="center"><em>Image 42: Close gift modal</em></p>
+
+订户专享 赠阅文章
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/gift-gray-S7WvrpKV.webp?w=1200&ssl=1&quality=75" alt="Image 43: Gift subscribe icon"></div>
+
+<p align="center"><em>Image 43: Gift subscribe icon</em></p>
+
+早报VIP会员登录后，即可使用此功能。
+
+登录
+
+立即订阅
+
+早报VIP会员每月可赠阅 5 篇订户专享文章。 了解更多
+
+<div align="center"><img src="https://i3.wp.com/t.co/1/i/adsct?w=1200&ssl=1&quality=75" alt="Image 45"></div>
+
+<p align="center"><em>Image 45</em></p>
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/1/i/adsct?w=1200&ssl=1&quality=75" alt="Image 46"></div>
+
+<p align="center"><em>Image 46</em></p>
+
 > 原文出處：[饮食失调青少年增加 全国心理健康研究首次纳入调查了解](https://www.zaobao.com.sg/news/singapore/story20261213-10094897)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
 
 
@@ -188,15 +1554,83 @@
 
 *2026-12-12 23:19*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6564232fda72fba7a661d5ca7c3eb368803c4432465aacec7ef3c6f057ee78d3%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="19岁的二胡选手焦惠在新加坡华乐团协奏下演奏《第二二胡狂想曲》，夺得第四届新加坡华乐比赛卓越大奖。 （龙国雄摄）"></div>
+简
 
-<p align="center"><em>19岁的二胡选手焦惠在新加坡华乐团协奏下演奏《第二二胡狂想曲》，夺得第四届新加坡华乐比赛卓越大奖。 （龙国雄摄）</em></p>
+繁
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=1200&ssl=1&quality=75" alt="Image 2: Zaobao"></div>
+
+<p align="center"><em>Image 2: Zaobao</em></p>
+
+早报俱乐部 电子报
+
+订阅
+
+* * *
+
+新加坡股市 新加坡财经 全球财经 中国财经 投资理财 房产 美国股市 中小企业 起步创新 财经人物
+
+社论 评论 交流站 漫画
+
+明星 影视 音乐 韩流 送礼
+
+壮龄go! 特写 美食 旅行 文化艺术 人文史地 专栏 @世代 生态与环保 时尚与美容 设计与家居 光影 科玩 科普 汽车 心事家事 精选 特辑 早报校园 热门 生活贴士 星座与生肖
+
+新闻 娱乐 生活 系列节目 直播
+
+特朗普
+
+贺倩茹 特约报道
+
+发布/2026年12月12日 23:19
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/facebook-icon-Dq4ktqSN.webp?w=1200&ssl=1&quality=75" alt="Image 5: facebook"></div>
+
+<p align="center"><em>Image 5: facebook</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/twitter-icon-CNMwrHKe.webp?w=1200&ssl=1&quality=75" alt="Image 6: twitter"></div>
+
+<p align="center"><em>Image 6: twitter</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/telegram-icon-hsOK1GJu.webp?w=1200&ssl=1&quality=75" alt="Image 9: telegram"></div>
+
+<p align="center"><em>Image 9: telegram</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/email-icon-DyB-xr1c.webp?w=1200&ssl=1&quality=75" alt="Image 10: email"></div>
+
+<p align="center"><em>Image 10: email</em></p>
+
+小 标准 中 大
+
+设为谷歌新闻首选来源
+
+“阿德”阔别八年再登台 华乐穿越古早牛车水话中秋
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9b080f88c0415ed1d09db3b0602fe0ca2b6f02058c789591bb6cae9711035d3e?w=1200&ssl=1&quality=75" alt="Image 12: “阿德”阔别八年再登台 华乐穿越古早牛车水话中秋"></div>
+
+<p align="center"><em>Image 12: “阿德”阔别八年再登台 华乐穿越古早牛车水话中秋</em></p>
+
+回顾30载来时路 新加坡华乐团答谢晚宴以音乐回馈各界
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/38caba9339857845358f4e04a81f178b7ba2592d5bc6cc97b7c564f6b3d80330?w=1200&ssl=1&quality=75" alt="Image 13: 回顾30载来时路 新加坡华乐团答谢晚宴以音乐回馈各界"></div>
+
+<p align="center"><em>Image 13: 回顾30载来时路 新加坡华乐团答谢晚宴以音乐回馈各界</em></p>
+
+- 第四届新加坡华乐比赛12月12日晚在华乐团音乐厅落幕，历时近三周，共吸引386名7岁至38岁选手参赛。 - 19岁二胡选手焦惠凭《第二二胡狂想曲》获卓越组大奖及1万元奖金，她现为南洋艺术学院二胡主修三年级生。 - 21岁板胡选手林祐辰凭《花梆子》获观众投选奖，奖金1000元；他与焦惠同师从黄晨达，2025年加入国家青年华乐团。 - 本届共有67名独奏参赛者及六个组合获奖；六名教师获育苗奖，该奖表彰指导至少五名独奏学生进入决赛者。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6564232fda72fba7a661d5ca7c3eb368803c4432465aacec7ef3c6f057ee78d3?w=1200&ssl=1&quality=75" alt="Image 14: 19岁的二胡选手焦惠在新加坡华乐团协奏下演奏《第二二胡狂想曲》，夺得第四届新加坡华乐比赛卓越大奖。 （龙国雄摄）"></div>
+
+<p align="center"><em>Image 14: 19岁的二胡选手焦惠在新加坡华乐团协奏下演奏《第二二胡狂想曲》，夺得第四届新加坡华乐比赛卓越大奖。 （龙国雄摄）</em></p>
+
+19岁的二胡选手焦惠在新加坡华乐团协奏下演奏《第二二胡狂想曲》，夺得第四届新加坡华乐比赛卓越大奖。 （龙国雄摄）
 
 历经近三周的角逐，第四届新加坡华乐比赛于星期六（12月12日）晚上在 新加坡华乐团 音乐厅圆满落幕。19岁的二胡选手焦惠荣获本届比赛卓越组大奖。21岁的板胡选手林祐辰则凭借《花梆子》获得观众投选奖。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F82f2310fd2dcdf226d035b11f168865e1ac1d8df6dafafb379b8a60bf26b7c4c&q=75" alt="21岁的板胡选手林祐辰凭借《花梆子》获得观众投选奖。（龙国雄摄）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/82f2310fd2dcdf226d035b11f168865e1ac1d8df6dafafb379b8a60bf26b7c4c?w=1200&ssl=1&quality=75" alt="Image 16: 21岁的板胡选手林祐辰凭借《花梆子》获得观众投选奖。（龙国雄摄）"></div>
 
-<p align="center"><em>21岁的板胡选手林祐辰凭借《花梆子》获得观众投选奖。（龙国雄摄）</em></p>
+<p align="center"><em>Image 16: 21岁的板胡选手林祐辰凭借《花梆子》获得观众投选奖。（龙国雄摄）</em></p>
+
+21岁的板胡选手林祐辰凭借《花梆子》获得观众投选奖。（龙国雄摄）
 
 文化、社区及青年部长兼教育部第二部长 梁振伟 担任当晚卓越组决赛暨颁奖典礼的主宾。
 
@@ -206,17 +1640,13 @@
 
 赛后接受《联合早报》采访时，焦惠说：“这次的奖项对我来说意义非凡，它不仅肯定了我这段时间的努力，也体现了黄晨达老师对我的悉心指导。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9b080f88c0415ed1d09db3b0602fe0ca2b6f02058c789591bb6cae9711035d3e&q=75" alt="“阿德”阔别八年再登台 华乐穿越古早牛车水话中秋"></div>
+“阿德”阔别八年再登台 华乐穿越古早牛车水话中秋 回顾30载来时路 新加坡华乐团答谢晚宴以音乐回馈各界
 
-<p align="center"><em>“阿德”阔别八年再登台 华乐穿越古早牛车水话中秋</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a96e2e6040aaa106f7db597c9996dd7b8d54ce9a7fb2c62875c361b3cbc86837?w=1200&ssl=1&quality=75" alt="Image 19: 本届比赛卓越组大奖得主焦惠是南洋艺术学院音乐文凭三年级二胡主修生，担任该校华乐团二胡首席，并于2026年10月加入新加坡国家青年华乐团。（龙国雄摄）"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F38caba9339857845358f4e04a81f178b7ba2592d5bc6cc97b7c564f6b3d80330&q=75" alt="回顾30载来时路 新加坡华乐团答谢晚宴以音乐回馈各界"></div>
+<p align="center"><em>Image 19: 本届比赛卓越组大奖得主焦惠是南洋艺术学院音乐文凭三年级二胡主修生，担任该校华乐团二胡首席，并于2026年10月加入新加坡国家青年华乐团。（龙国雄摄）</em></p>
 
-<p align="center"><em>回顾30载来时路 新加坡华乐团答谢晚宴以音乐回馈各界</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa96e2e6040aaa106f7db597c9996dd7b8d54ce9a7fb2c62875c361b3cbc86837&q=75" alt="本届比赛卓越组大奖得主焦惠是南洋艺术学院音乐文凭三年级二胡主修生，担任该校华乐团二胡首席，并于2026年10月加入新加坡国家青年华乐团。（龙国雄摄）"></div>
-
-<p align="center"><em>本届比赛卓越组大奖得主焦惠是南洋艺术学院音乐文凭三年级二胡主修生，担任该校华乐团二胡首席，并于2026年10月加入新加坡国家青年华乐团。（龙国雄摄）</em></p>
+本届比赛卓越组大奖得主焦惠是南洋艺术学院音乐文凭三年级二胡主修生，担任该校华乐团二胡首席，并于2026年10月加入新加坡国家青年华乐团。（龙国雄摄）
 
 焦惠曾就读于中国深圳艺术学校及上海音乐学院附中。谈及在不同地方的学习，她说：“这些经历帮助我逐渐形成自己的音乐理解和演奏习惯，在音乐诠释上也变得更开放和多元。”
 
@@ -232,6 +1662,286 @@
 
 新加坡华乐团行政总监何伟山说，适逢乐团成立30周年，希望通过赛事、专业交流及本地创作推广，为年轻音乐家提供持续学习与成长的机会，让新加坡华乐艺术薪火相传、蓬勃发展。
 
+订户登录后，即可阅读全文
+
+用户最爱
+
+*第一年$59.40，第二年起每年$118.80
+
+立即解锁
+
+可随时退订
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/tag-icon-DBg1OUV_.webp?w=1200&ssl=1&quality=75" alt="Image 20: tag icon"></div>
+
+<p align="center"><em>Image 20: tag icon</em></p>
+
+华乐 新加坡华乐团 梁振伟
+
+上一篇 用实惠食材做地中海式健康餐 国大研究团队拟推食谱让家庭照着做 下一篇 饮食失调青少年增加 全国心理健康研究首次纳入调查了解
+
+购买此文章
+
+<div align="center"><img src="https://www.zaobao.com.sg/assets/newspost-DRpGSKjh.svg" alt="Image 21"></div>
+
+<p align="center"><em>Image 21</em></p>
+
+热文推荐
+
+Ad Invest with all the control and none of the busywork Betterment
+
+Undo
+
+Ad [That "mucus" stuck in your throat may not be mucus at all Short of Breath Lately?](https://healthnationmonitor.com/us-adv-aff-01 "That \"mucus\" stuck in your throat may not be mucus at all")
+
+Ad Jewellery in The Dalles is Basically Given Away For Free (See Why)Maggie Jewelry Learn More
+
+Ad How Lottery Number Frequency Trackers Work: What to Know Before You Play Lotto Money
+
+Ad 3 Materials Oregon Officials Are Banning From Kitchens Kitchen Story Time Learn More
+
+Ad Men can't get enough of these westmontys Shop Now
+
+Ad Top US Pulmonologist Ties Shortness Of Breath To One Thing You’d Never Guess Lungs Wellness Support Learn More
+
+Ad The Breakfast Swap Men Over 40 Are Making for Better Blood Flow Men's Health Daily Learn More
+
+Ad Dog Pauses At The Stairs? It May Not Be Just Age PawOrigins Learn More
+
+Ad She Mixed Yogurt With This - Now She Can't Stop Losing Weight Women's Wellness Learn More
+
+Ad Looking for a Gift Mom Will Show Her Friends? Give Her a Memoir Harmony Corner
+
+Ad Buffett Grabbed a Cheap Breakfast on His Way to Work. I Copied His Other Habit Blinkist Magazine
+
+推荐购买
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3a485db831466582f8a0b73cc5caee581c2372067d5d54143c88b659f425d5c6/7e1c3ddd-a4f2-4cfb-a3b0-cceb0652811f.jpg?w=1200&ssl=1&quality=75" alt="Image 24: 2027 Tabletop Calendar"></div>
+
+<p align="center"><em>Image 24: 2027 Tabletop Calendar</em></p>
+
+Midori
+
+$15.08
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/4c620b2d72dc39f4077ef4bf5a22fabb092179caeff28e62999d168659b06b05/c6dce8eb-56d1-42f9-9d60-41d54ccc39cd.jpg?w=1200&ssl=1&quality=75" alt="Image 25: Switch 2 The Legend of Zelda 40th Anniversary Edition"></div>
+
+<p align="center"><em>Image 25: Switch 2 The Legend of Zelda 40th Anniversary Edition</em></p>
+
+Nintendo
+
+Switch 2 The Legend of Zelda 40th Anniversary Edition
+
+$829.00
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3a0c0e0cf2aa01fe7442f998cface717f7b3934ccf7ebefe0cf1f324e2f5ab36/6b51c360-e93b-4266-8452-30fb68799a8c.jpg?w=1200&ssl=1&quality=75" alt="Image 26: UNO Rocket Shape Wireless Charger 25W"></div>
+
+<p align="center"><em>Image 26: UNO Rocket Shape Wireless Charger 25W</em></p>
+
+Ugreen
+
+UNO Rocket Shape Wireless Charger 25W
+
+$71.99
+
+$81.00 11% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/4b097e4e783bd35a5e017c7b9e9a5ce40097206542aa77d354c1d3e584182beb/6928afad-d190-419a-b805-60821db61dff.jpg?w=1200&ssl=1&quality=75" alt="Image 27: PartyBox Wireless Mic, Pack of 2"></div>
+
+<p align="center"><em>Image 27: PartyBox Wireless Mic, Pack of 2</em></p>
+
+JBL
+
+PartyBox Wireless Mic, Pack of 2
+
+$199.00
+
+$249.00 20% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/f2792e19c607b7afc8fbf0f212771c96b8be0d0841a8d06f4ea52c9005d10477/cd083071-db49-44cc-8077-2d6be783066c.jpg?w=1200&ssl=1&quality=75" alt="Image 28: Plush Bluetooth Speaker"></div>
+
+<p align="center"><em>Image 28: Plush Bluetooth Speaker</em></p>
+
+Thecoopidea
+
+$39.90
+
+$59.90 33% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/011f8900ad29e8be3fd37a5b8a3d70dc38baf6b814bccc77c8cf8c08f5ac0a34/e318c574-abfa-4630-8656-ed410a455b4d.jpg?w=1200&ssl=1&quality=75" alt="Image 29: Noise-Cancelling Earbuds WF-C710N"></div>
+
+<p align="center"><em>Image 29: Noise-Cancelling Earbuds WF-C710N</em></p>
+
+Sony
+
+Noise-Cancelling Earbuds WF-C710N
+
+$109.00
+
+$199.00 45% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/c99230cd95d711a7fc92f5f7961f3c1e30d6d27310511b9a029c8c336de10647/cc6b7326-c466-4b1a-9bc2-635e2a8a9693.png?w=1200&ssl=1&quality=75" alt="Image 30: Steam Mop"></div>
+
+<p align="center"><em>Image 30: Steam Mop</em></p>
+
+Shark
+
+$99.00
+
+$208.00 52% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/54c7ce3bb4b3f3e6098e3a9ed0248285984b161a6e2278a8f5795c1a4787e68d/03f623fd-9ede-4755-a007-9970cb726c55.jpg?w=1200&ssl=1&quality=75" alt="Image 31: Mini Food Processor"></div>
+
+<p align="center"><em>Image 31: Mini Food Processor</em></p>
+
+KitchenAid
+
+$154.00
+
+$179.00 14% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3ac0fef904a8cc1ca3f3da88fccf94aa919f2bdcdc708e536933b54c49634665/ed9e300d-5860-4008-a88b-ceb7dfb50ad2.jpg?w=1200&ssl=1&quality=75" alt="Image 32: Galaxy Watch Ultra 2"></div>
+
+<p align="center"><em>Image 32: Galaxy Watch Ultra 2</em></p>
+
+Samsung
+
+$741.00
+
+$988.00 25% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/ea7fd18b9330531777a655c317472e0d3f11e7756509c2335f65923a6835c3c6/03f847ce-9505-4ece-8861-8aca37e15d65.jpg?w=1200&ssl=1&quality=75" alt="Image 33: Heat Retention Mug with Lid"></div>
+
+<p align="center"><em>Image 33: Heat Retention Mug with Lid</em></p>
+
+Hario
+
+Heat Retention Mug with Lid
+
+$18.22
+
+$35.90 49% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/177cfe33a40629e40cc5371840d92f44bcb59c072936495f4692d1504e878ae8/abd82252-209f-4274-81c3-d03eb77888ae.jpg?w=1200&ssl=1&quality=75" alt="Image 34: Roasted Rosemary Turkey"></div>
+
+<p align="center"><em>Image 34: Roasted Rosemary Turkey</em></p>
+
+RedMart
+
+$69.25
+
+$76.95 10% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/c2488e93ccb1a0db98412a38ca293a23db0be1dd94f5e33f501a5a281b54b311/b969e1ca-5487-4410-99b7-5fa0d11213a1.jpg?w=1200&ssl=1&quality=75" alt="Image 35: Creami Ice Cream Maker"></div>
+
+<p align="center"><em>Image 35: Creami Ice Cream Maker</em></p>
+
+Ninja
+
+$299.00
+
+$408.00 27% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/9e9653314c743b319fd7fbedeb19d50b273aa2bfab5777277a35d080a4042ec1/d47b7377-8d20-4eeb-931c-536253055e5c.jpg?w=1200&ssl=1&quality=75" alt="Image 36: Dune: Exposures"></div>
+
+<p align="center"><em>Image 36: Dune: Exposures</em></p>
+
+Greig Fraser
+
+$61.24
+
+$107.95 43% off
+
+所有商品均由新报业媒体购物团队严选。若您通过我们的链接购买，我们可能会获得佣金收益。
+
+* 18分钟前 ## 一年风雨几多煎熬 “熬”当选2026年年度汉字 * 41分钟前 ## 香港接连发生网安事故 约600企业申请AI保安扫描 * 52分钟前 ## 美国清真寺枪击案后再爆冲突 右翼活动人士被拘留 * 53分钟前 ## 英语四级考翻译中国传统文化用语 考生大呼吃力 * 1小时前 ## 日中韩文化部长会议重启无期 城市间交流仍持续 * 1小时前 ## 【图集】霍启山大婚 李家超梁振英林郑月娥等人到贺
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/zbsg_banner/2026/11/e09208e9.gif?w=1200&ssl=1&quality=75" alt="Image 38: Subscription Promo"></div>
+
+<p align="center"><em>Image 38: Subscription Promo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/s3fs-public/2024-10/zaobao-active-aging-720x240.png?w=1200&ssl=1&quality=75" alt="Image 39: 壮龄go!"></div>
+
+<p align="center"><em>Image 39: 壮龄go!</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/s3fs-public/2024-06/lianhe-zaobao-club-720x240.png?w=1200&ssl=1&quality=75" alt="Image 40: Lianhe Zaobao Club"></div>
+
+<p align="center"><em>Image 40: Lianhe Zaobao Club</em></p>
+
+* 最新 * 新加坡 * 东南亚 * 国际 * 中国
+
+* 财经 * * 新加坡股市 * 新加坡财经 * 全球财经 * 中国财经 * 投资理财 * 房产 * 美国股市 * 中小企业 * 起步创新 * 财经人物
+
+* 言论 * * 社论 * 评论 * 交流站 * 漫画
+
+* 娱乐 * * 明星 * 影视 * 音乐 * 韩流 * 送礼
+
+* 生活 * * 壮龄go! * 特写 * 美食 * 旅行 * 文化艺术 * 人文史地 * 专栏 * @世代 * 生态与环保 * 时尚与美容 * 设计与家居 * 光影 * 科玩 * 科普 * 汽车 * 心事家事 * 精选 * 特辑 * 早报校园 * 热门 * 生活贴士 * 星座与生肖
+
+* 体育 * 视频 * * 新闻 * 娱乐 * 生活 * 系列节目 * 直播
+
+* 播客 * 互动新闻 * 专题 * 保健
+
+* 新明日报 * 早报俱乐部 * 电子报 * 国际版 * 中国版 * ENGLISH
+
+* 关于我们 * 关注我们 * 广告联络 * 加入我们 * 常见问题 * 联络我们 * 投函/投稿
+
+热线
+
+新报业媒体总机
+
+63196319
+
+订阅热线
+
+63883838
+
+早报广告联系
+
+新闻热线
+
+1800-7416388 或92288736
+
+* 新报业媒体网站 * 网络条款 * 个人资料保护声明 * 全检索 * ZShop集品店 * 海峡时报 * 商业时报
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/FooterLogo-DITbEuhX.webp?w=1200&ssl=1&quality=75" alt="Image 43: footer-logo"></div>
+
+<p align="center"><em>Image 43: footer-logo</em></p>
+
+MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com
+
+提醒：新加坡网络业者若未经许可，擅自引用本网内容将面对法律行动。
+
+第三方公司可能在早报网站宣传他们的产品或服务。不过您跟第三方公司的任何交易与早报网站无关，早报将不会对可能引起的任何损失负责。
+
+2.1.32
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/gift-close-Inroj-LA.webp?w=1200&ssl=1&quality=75" alt="Image 44: Close gift modal"></div>
+
+<p align="center"><em>Image 44: Close gift modal</em></p>
+
+订户专享 赠阅文章
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/gift-gray-S7WvrpKV.webp?w=1200&ssl=1&quality=75" alt="Image 45: Gift subscribe icon"></div>
+
+<p align="center"><em>Image 45: Gift subscribe icon</em></p>
+
+早报VIP会员登录后，即可使用此功能。
+
+登录
+
+立即订阅
+
+早报VIP会员每月可赠阅 5 篇订户专享文章。 了解更多
+
+<div align="center"><img src="https://i3.wp.com/t.co/1/i/adsct?w=1200&ssl=1&quality=75" alt="Image 47"></div>
+
+<p align="center"><em>Image 47</em></p>
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/1/i/adsct?w=1200&ssl=1&quality=75" alt="Image 48"></div>
+
+<p align="center"><em>Image 48</em></p>
+
 > 原文出處：[第四届新加坡华乐比赛落幕 19岁二胡选手焦惠夺卓越大奖](https://www.zaobao.com.sg/news/singapore/story20261212-10145636)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
 
 
@@ -240,9 +1950,73 @@
 
 *2026-12-12 22:43*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F91954274be083f8dab5c5881e6514115dac16052f8b21f7a8a8eb46309e81ffe%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="由国际健康、幸福与长寿组织、新加坡国立大学杨潞龄医学院与中国清华大学医学院联合主办的首届国际健康、幸福与长寿大会，汇聚健康生活方式、幸福心理学，以及生命科学与技术领域的前沿研究成果，构建国际合作平台，推动全生命周期健康体系的发展。H2L创始人童之磊星期六在大会开幕式致辞。 （张俊杰摄）"></div>
+简
 
-<p align="center"><em>由国际健康、幸福与长寿组织、新加坡国立大学杨潞龄医学院与中国清华大学医学院联合主办的首届国际健康、幸福与长寿大会，汇聚健康生活方式、幸福心理学，以及生命科学与技术领域的前沿研究成果，构建国际合作平台，推动全生命周期健康体系的发展。H2L创始人童之磊星期六在大会开幕式致辞。 （张俊杰摄）</em></p>
+繁
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=1200&ssl=1&quality=75" alt="Image 2: Zaobao"></div>
+
+<p align="center"><em>Image 2: Zaobao</em></p>
+
+早报俱乐部 电子报
+
+订阅
+
+* * *
+
+新加坡股市 新加坡财经 全球财经 中国财经 投资理财 房产 美国股市 中小企业 起步创新 财经人物
+
+社论 评论 交流站 漫画
+
+明星 影视 音乐 韩流 送礼
+
+壮龄go! 特写 美食 旅行 文化艺术 人文史地 专栏 @世代 生态与环保 时尚与美容 设计与家居 光影 科玩 科普 汽车 心事家事 精选 特辑 早报校园 热门 生活贴士 星座与生肖
+
+新闻 娱乐 生活 系列节目 直播
+
+特朗普
+
+发布/2026年12月12日 22:43
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/facebook-icon-Dq4ktqSN.webp?w=1200&ssl=1&quality=75" alt="Image 5: facebook"></div>
+
+<p align="center"><em>Image 5: facebook</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/twitter-icon-CNMwrHKe.webp?w=1200&ssl=1&quality=75" alt="Image 6: twitter"></div>
+
+<p align="center"><em>Image 6: twitter</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/telegram-icon-hsOK1GJu.webp?w=1200&ssl=1&quality=75" alt="Image 9: telegram"></div>
+
+<p align="center"><em>Image 9: telegram</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/email-icon-DyB-xr1c.webp?w=1200&ssl=1&quality=75" alt="Image 10: email"></div>
+
+<p align="center"><em>Image 10: email</em></p>
+
+小 标准 中 大
+
+设为谷歌新闻首选来源
+
+专家：多数人日常蛋白质摄入足够 不需高蛋白饮料补充
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1d94f5954540697a6a54e40fe9ac09ace6ddec373371e86627054daeeacbda47?w=1200&ssl=1&quality=75" alt="Image 12: 专家：多数人日常蛋白质摄入足够 不需高蛋白饮料补充"></div>
+
+<p align="center"><em>Image 12: 专家：多数人日常蛋白质摄入足够 不需高蛋白饮料补充</em></p>
+
+一盘杂菜饭钠也超标？营养专家支招如何吃出健康
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/74efb70821be84d07e26267d1db4f570a64bbdbba02920f16fe42fb3059fe8b3?w=1200&ssl=1&quality=75" alt="Image 13: 一盘杂菜饭钠也超标？营养专家支招如何吃出健康"></div>
+
+<p align="center"><em>Image 13: 一盘杂菜饭钠也超标？营养专家支招如何吃出健康</em></p>
+
+- H2L与国大杨潞龄医学院合作开展A++MEAL研究，探索用亚洲本地食材实现地中海饮食的健康效果。 - 研究由此前针对女性的地中海饮食研究扩展至男性，团队正调整食谱以满足男性参与者的营养需求。 - H2L创始人童之磊说，团队可能推出健康食谱供家庭照着做，让实惠的本地食材也能吃出健康。 - 首届国际健康幸福与长寿大会在本地举办，孙雪玲致辞呼吁加强跨领域合作，缩小预期寿命与健康寿命差距。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/91954274be083f8dab5c5881e6514115dac16052f8b21f7a8a8eb46309e81ffe?w=1200&ssl=1&quality=75" alt="Image 14: 由国际健康、幸福与长寿组织、新加坡国立大学杨潞龄医学院与中国清华大学医学院联合主办的首届国际健康、幸福与长寿大会，汇聚健康生活方式、幸福心理学，以及生命科学与技术领域的前沿研究成果，构建国际合作平台，推动全生命周期健康体系的发展。H2L创始人童之磊星期六在大会开幕式致辞。 （张俊杰摄）"></div>
+
+<p align="center"><em>Image 14: 由国际健康、幸福与长寿组织、新加坡国立大学杨潞龄医学院与中国清华大学医学院联合主办的首届国际健康、幸福与长寿大会，汇聚健康生活方式、幸福心理学，以及生命科学与技术领域的前沿研究成果，构建国际合作平台，推动全生命周期健康体系的发展。H2L创始人童之磊星期六在大会开幕式致辞。 （张俊杰摄）</em></p>
+
+由国际健康、幸福与长寿组织、新加坡国立大学杨潞龄医学院与中国清华大学医学院联合主办的首届国际健康、幸福与长寿大会，汇聚健康生活方式、幸福心理学，以及生命科学与技术领域的前沿研究成果，构建国际合作平台，推动全生命周期健康体系的发展。H2L创始人童之磊星期六在大会开幕式致辞。 （张俊杰摄）
 
 本地家庭今后有望用熟悉又实惠的本地食材，做出既符合地中海式健康饮食原则、又合自家口味的餐食。一项本地研究正在探索适合亚洲华人的 健康饮食 方案，有望把研究成果转化为家庭可以照着做的食谱。
 
@@ -254,13 +2028,7 @@
 
 H2L创始人童之磊星期六（12月12日）在国际健康、幸福与长寿大会上接受《联合早报》采访时说，亚洲人与地中海地区居民的饮食习惯不同。研究团队希望了解，用亚洲本地食材设计的饮食方案，能否达到与地中海饮食相近的健康效果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1d94f5954540697a6a54e40fe9ac09ace6ddec373371e86627054daeeacbda47&q=75" alt="专家：多数人日常蛋白质摄入足够 不需高蛋白饮料补充"></div>
-
-<p align="center"><em>专家：多数人日常蛋白质摄入足够 不需高蛋白饮料补充</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F74efb70821be84d07e26267d1db4f570a64bbdbba02920f16fe42fb3059fe8b3&q=75" alt="一盘杂菜饭钠也超标？营养专家支招如何吃出健康"></div>
-
-<p align="center"><em>一盘杂菜饭钠也超标？营养专家支招如何吃出健康</em></p>
+专家：多数人日常蛋白质摄入足够 不需高蛋白饮料补充 一盘杂菜饭钠也超标？营养专家支招如何吃出健康
 
 “最后，我们可能会推出一套健康食谱，让大家照着做，吃得更健康，也有助于长寿。”
 
@@ -274,9 +2042,11 @@ H2L创始人童之磊星期六（12月12日）在国际健康、幸福与长寿�
 
 为期三天的大会以“从预期寿命到健康寿命—全球视角下的健康、幸福与长寿创新”为题，汇聚约300名政界、产业界和学术界人士，交流健康生活方式、幸福心理学及生命科学与技术领域的最新研究，推动全生命周期健康领域的国际合作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F41d85d7c94a947051020f878cf356e91a582f0f5eb06bb7372c9481623cd3e47&q=75" alt="首届国际健康、幸福与长寿大会星期六开幕，出席者包括主宾国家发展部兼交通部高级政务部长孙雪玲（前排右二）、国际健康、幸福与长寿组织创始人童之磊（右一）、新加坡国立大学杨潞龄医学院院长钟业成（左一）、新加坡国立大学校长陈永财（左二）。（张俊杰摄）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/41d85d7c94a947051020f878cf356e91a582f0f5eb06bb7372c9481623cd3e47?w=1200&ssl=1&quality=75" alt="Image 18: 首届国际健康、幸福与长寿大会星期六开幕，出席者包括主宾国家发展部兼交通部高级政务部长孙雪玲（前排右二）、国际健康、幸福与长寿组织创始人童之磊（右一）、新加坡国立大学杨潞龄医学院院长钟业成（左一）、新加坡国立大学校长陈永财（左二）。（张俊杰摄）"></div>
 
-<p align="center"><em>首届国际健康、幸福与长寿大会星期六开幕，出席者包括主宾国家发展部兼交通部高级政务部长孙雪玲（前排右二）、国际健康、幸福与长寿组织创始人童之磊（右一）、新加坡国立大学杨潞龄医学院院长钟业成（左一）、新加坡国立大学校长陈永财（左二）。（张俊杰摄）</em></p>
+<p align="center"><em>Image 18: 首届国际健康、幸福与长寿大会星期六开幕，出席者包括主宾国家发展部兼交通部高级政务部长孙雪玲（前排右二）、国际健康、幸福与长寿组织创始人童之磊（右一）、新加坡国立大学杨潞龄医学院院长钟业成（左一）、新加坡国立大学校长陈永财（左二）。（张俊杰摄）</em></p>
+
+首届国际健康、幸福与长寿大会星期六开幕，出席者包括主宾国家发展部兼交通部高级政务部长孙雪玲（前排右二）、国际健康、幸福与长寿组织创始人童之磊（右一）、新加坡国立大学杨潞龄医学院院长钟业成（左一）、新加坡国立大学校长陈永财（左二）。（张俊杰摄）
 
 新加坡人的预期寿命已达85.4岁，但健康寿命与预期寿命之间仍相差11.3年。
 
@@ -284,9 +2054,291 @@ H2L创始人童之磊星期六（12月12日）在国际健康、幸福与长寿�
 
 对此，孙雪玲提出三项合作重点：推动跨学科研究；及早听取长者、照护者和一线工作人员的意见，共同设计切合社区实际的方案；以及负责任地运用数码科技与人工智能。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F79f7bfc5a4419d7fa1ca4cc541c180b308da7d9e610bcbf824107f4ec282f6c8&q=75" alt="首届国际健康、幸福与长寿大会主宾，国家发展部兼交通部高级政务部长孙雪玲，星期六在大会开幕式上致辞时，呼吁我国加强跨领域与社区合作，缩小预期寿命与健康寿命的差距。（张俊杰摄）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/79f7bfc5a4419d7fa1ca4cc541c180b308da7d9e610bcbf824107f4ec282f6c8?w=1200&ssl=1&quality=75" alt="Image 19: 首届国际健康、幸福与长寿大会主宾，国家发展部兼交通部高级政务部长孙雪玲，星期六在大会开幕式上致辞时，呼吁我国加强跨领域与社区合作，缩小预期寿命与健康寿命的差距。（张俊杰摄）"></div>
 
-<p align="center"><em>首届国际健康、幸福与长寿大会主宾，国家发展部兼交通部高级政务部长孙雪玲，星期六在大会开幕式上致辞时，呼吁我国加强跨领域与社区合作，缩小预期寿命与健康寿命的差距。（张俊杰摄）</em></p>
+<p align="center"><em>Image 19: 首届国际健康、幸福与长寿大会主宾，国家发展部兼交通部高级政务部长孙雪玲，星期六在大会开幕式上致辞时，呼吁我国加强跨领域与社区合作，缩小预期寿命与健康寿命的差距。（张俊杰摄）</em></p>
+
+首届国际健康、幸福与长寿大会主宾，国家发展部兼交通部高级政务部长孙雪玲，星期六在大会开幕式上致辞时，呼吁我国加强跨领域与社区合作，缩小预期寿命与健康寿命的差距。（张俊杰摄）
+
+订户登录后，即可阅读全文
+
+用户最爱
+
+*第一年$59.40，第二年起每年$118.80
+
+立即解锁
+
+可随时退订
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/tag-icon-DBg1OUV_.webp?w=1200&ssl=1&quality=75" alt="Image 20: tag icon"></div>
+
+<p align="center"><em>Image 20: tag icon</em></p>
+
+健康饮食 长寿 国大杨潞龄医学院 孙雪玲
+
+上一篇 政府拨款助民间公益 政民合作提案今年增近四成达2200份 下一篇 第四届新加坡华乐比赛落幕 19岁二胡选手焦惠夺卓越大奖
+
+购买此文章
+
+<div align="center"><img src="https://www.zaobao.com.sg/assets/newspost-DRpGSKjh.svg" alt="Image 21"></div>
+
+<p align="center"><em>Image 21</em></p>
+
+热文推荐
+
+Ad [That "mucus" stuck in your throat may not be mucus at all Short of Breath Lately?](https://healthnationmonitor.com/us-adv-aff-01 "That \"mucus\" stuck in your throat may not be mucus at all")
+
+Undo
+
+Ad 3 Materials Oregon Officials Are Banning From Kitchens Kitchen Story Time Learn More
+
+Ad Men can't get enough of these westmontys Shop Now
+
+Ad Women Over 60 Who Hold Their Purse on Their Lap at Lunch Are Turning to a 10-Minute Routine SculptHer
+
+Ad Custom portfolios just launched. Here's what makes it different Betterment
+
+Ad [I Added This High‑Risk Biotech To My Watchlist [See my reasoning]VolitionRx Learn More](https://biotechcatalystreport.com/ "I Added This High‑Risk Biotech To My Watchlist [See my reasoning]")
+
+Ad If you have a mouse, this game will keep you up all night.Combat Siege Play Now
+
+Ad Looking for a Gift Mom Will Show Her Friends? Give Her a Memoir Harmony Corner
+
+Ad Everything Must Go At Temu Now TEMU Shop Now
+
+Ad The Money Move Most People Skip (It's Not a Budget)Dow Janes Learn More
+
+Ad How Lottery Number Frequency Trackers Work: What to Know Before You Play Lotto Money
+
+Ad Smoker Or Not, Respected Pulmonologist Ties Shortness Of Breath To One Thing You’d Never Guess Lungs Wellness Support Learn More
+
+推荐购买
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3a485db831466582f8a0b73cc5caee581c2372067d5d54143c88b659f425d5c6/7e1c3ddd-a4f2-4cfb-a3b0-cceb0652811f.jpg?w=1200&ssl=1&quality=75" alt="Image 24: 2027 Tabletop Calendar"></div>
+
+<p align="center"><em>Image 24: 2027 Tabletop Calendar</em></p>
+
+Midori
+
+$15.08
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/4c620b2d72dc39f4077ef4bf5a22fabb092179caeff28e62999d168659b06b05/c6dce8eb-56d1-42f9-9d60-41d54ccc39cd.jpg?w=1200&ssl=1&quality=75" alt="Image 25: Switch 2 The Legend of Zelda 40th Anniversary Edition"></div>
+
+<p align="center"><em>Image 25: Switch 2 The Legend of Zelda 40th Anniversary Edition</em></p>
+
+Nintendo
+
+Switch 2 The Legend of Zelda 40th Anniversary Edition
+
+$829.00
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3a0c0e0cf2aa01fe7442f998cface717f7b3934ccf7ebefe0cf1f324e2f5ab36/6b51c360-e93b-4266-8452-30fb68799a8c.jpg?w=1200&ssl=1&quality=75" alt="Image 26: UNO Rocket Shape Wireless Charger 25W"></div>
+
+<p align="center"><em>Image 26: UNO Rocket Shape Wireless Charger 25W</em></p>
+
+Ugreen
+
+UNO Rocket Shape Wireless Charger 25W
+
+$71.99
+
+$81.00 11% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/4b097e4e783bd35a5e017c7b9e9a5ce40097206542aa77d354c1d3e584182beb/6928afad-d190-419a-b805-60821db61dff.jpg?w=1200&ssl=1&quality=75" alt="Image 27: PartyBox Wireless Mic, Pack of 2"></div>
+
+<p align="center"><em>Image 27: PartyBox Wireless Mic, Pack of 2</em></p>
+
+JBL
+
+PartyBox Wireless Mic, Pack of 2
+
+$199.00
+
+$249.00 20% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/f2792e19c607b7afc8fbf0f212771c96b8be0d0841a8d06f4ea52c9005d10477/cd083071-db49-44cc-8077-2d6be783066c.jpg?w=1200&ssl=1&quality=75" alt="Image 28: Plush Bluetooth Speaker"></div>
+
+<p align="center"><em>Image 28: Plush Bluetooth Speaker</em></p>
+
+Thecoopidea
+
+$39.90
+
+$59.90 33% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/011f8900ad29e8be3fd37a5b8a3d70dc38baf6b814bccc77c8cf8c08f5ac0a34/e318c574-abfa-4630-8656-ed410a455b4d.jpg?w=1200&ssl=1&quality=75" alt="Image 29: Noise-Cancelling Earbuds WF-C710N"></div>
+
+<p align="center"><em>Image 29: Noise-Cancelling Earbuds WF-C710N</em></p>
+
+Sony
+
+Noise-Cancelling Earbuds WF-C710N
+
+$109.00
+
+$199.00 45% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/c99230cd95d711a7fc92f5f7961f3c1e30d6d27310511b9a029c8c336de10647/cc6b7326-c466-4b1a-9bc2-635e2a8a9693.png?w=1200&ssl=1&quality=75" alt="Image 30: Steam Mop"></div>
+
+<p align="center"><em>Image 30: Steam Mop</em></p>
+
+Shark
+
+$99.00
+
+$208.00 52% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/54c7ce3bb4b3f3e6098e3a9ed0248285984b161a6e2278a8f5795c1a4787e68d/03f623fd-9ede-4755-a007-9970cb726c55.jpg?w=1200&ssl=1&quality=75" alt="Image 31: Mini Food Processor"></div>
+
+<p align="center"><em>Image 31: Mini Food Processor</em></p>
+
+KitchenAid
+
+$154.00
+
+$179.00 14% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3ac0fef904a8cc1ca3f3da88fccf94aa919f2bdcdc708e536933b54c49634665/ed9e300d-5860-4008-a88b-ceb7dfb50ad2.jpg?w=1200&ssl=1&quality=75" alt="Image 32: Galaxy Watch Ultra 2"></div>
+
+<p align="center"><em>Image 32: Galaxy Watch Ultra 2</em></p>
+
+Samsung
+
+$741.00
+
+$988.00 25% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/ea7fd18b9330531777a655c317472e0d3f11e7756509c2335f65923a6835c3c6/03f847ce-9505-4ece-8861-8aca37e15d65.jpg?w=1200&ssl=1&quality=75" alt="Image 33: Heat Retention Mug with Lid"></div>
+
+<p align="center"><em>Image 33: Heat Retention Mug with Lid</em></p>
+
+Hario
+
+Heat Retention Mug with Lid
+
+$18.22
+
+$35.90 49% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/177cfe33a40629e40cc5371840d92f44bcb59c072936495f4692d1504e878ae8/abd82252-209f-4274-81c3-d03eb77888ae.jpg?w=1200&ssl=1&quality=75" alt="Image 34: Roasted Rosemary Turkey"></div>
+
+<p align="center"><em>Image 34: Roasted Rosemary Turkey</em></p>
+
+RedMart
+
+$69.25
+
+$76.95 10% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/c2488e93ccb1a0db98412a38ca293a23db0be1dd94f5e33f501a5a281b54b311/b969e1ca-5487-4410-99b7-5fa0d11213a1.jpg?w=1200&ssl=1&quality=75" alt="Image 35: Creami Ice Cream Maker"></div>
+
+<p align="center"><em>Image 35: Creami Ice Cream Maker</em></p>
+
+Ninja
+
+$299.00
+
+$408.00 27% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/9e9653314c743b319fd7fbedeb19d50b273aa2bfab5777277a35d080a4042ec1/d47b7377-8d20-4eeb-931c-536253055e5c.jpg?w=1200&ssl=1&quality=75" alt="Image 36: Dune: Exposures"></div>
+
+<p align="center"><em>Image 36: Dune: Exposures</em></p>
+
+Greig Fraser
+
+$61.24
+
+$107.95 43% off
+
+所有商品均由新报业媒体购物团队严选。若您通过我们的链接购买，我们可能会获得佣金收益。
+
+* 18分钟前 ## 一年风雨几多煎熬 “熬”当选2026年年度汉字 * 41分钟前 ## 香港接连发生网安事故 约600企业申请AI保安扫描 * 52分钟前 ## 美国清真寺枪击案后再爆冲突 右翼活动人士被拘留 * 53分钟前 ## 英语四级考翻译中国传统文化用语 考生大呼吃力 * 1小时前 ## 日中韩文化部长会议重启无期 城市间交流仍持续 * 1小时前 ## 【图集】霍启山大婚 李家超梁振英林郑月娥等人到贺
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/zbsg_banner/2026/11/e09208e9.gif?w=1200&ssl=1&quality=75" alt="Image 38: Subscription Promo"></div>
+
+<p align="center"><em>Image 38: Subscription Promo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/s3fs-public/2024-10/zaobao-active-aging-720x240.png?w=1200&ssl=1&quality=75" alt="Image 39: 壮龄go!"></div>
+
+<p align="center"><em>Image 39: 壮龄go!</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/s3fs-public/2024-06/lianhe-zaobao-club-720x240.png?w=1200&ssl=1&quality=75" alt="Image 40: Lianhe Zaobao Club"></div>
+
+<p align="center"><em>Image 40: Lianhe Zaobao Club</em></p>
+
+* 最新 * 新加坡 * 东南亚 * 国际 * 中国
+
+* 财经 * * 新加坡股市 * 新加坡财经 * 全球财经 * 中国财经 * 投资理财 * 房产 * 美国股市 * 中小企业 * 起步创新 * 财经人物
+
+* 言论 * * 社论 * 评论 * 交流站 * 漫画
+
+* 娱乐 * * 明星 * 影视 * 音乐 * 韩流 * 送礼
+
+* 生活 * * 壮龄go! * 特写 * 美食 * 旅行 * 文化艺术 * 人文史地 * 专栏 * @世代 * 生态与环保 * 时尚与美容 * 设计与家居 * 光影 * 科玩 * 科普 * 汽车 * 心事家事 * 精选 * 特辑 * 早报校园 * 热门 * 生活贴士 * 星座与生肖
+
+* 体育 * 视频 * * 新闻 * 娱乐 * 生活 * 系列节目 * 直播
+
+* 播客 * 互动新闻 * 专题 * 保健
+
+* 新明日报 * 早报俱乐部 * 电子报 * 国际版 * 中国版 * ENGLISH
+
+* 关于我们 * 关注我们 * 广告联络 * 加入我们 * 常见问题 * 联络我们 * 投函/投稿
+
+热线
+
+新报业媒体总机
+
+63196319
+
+订阅热线
+
+63883838
+
+早报广告联系
+
+新闻热线
+
+1800-7416388 或92288736
+
+* 新报业媒体网站 * 网络条款 * 个人资料保护声明 * 全检索 * ZShop集品店 * 海峡时报 * 商业时报
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/FooterLogo-DITbEuhX.webp?w=1200&ssl=1&quality=75" alt="Image 43: footer-logo"></div>
+
+<p align="center"><em>Image 43: footer-logo</em></p>
+
+MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com
+
+提醒：新加坡网络业者若未经许可，擅自引用本网内容将面对法律行动。
+
+第三方公司可能在早报网站宣传他们的产品或服务。不过您跟第三方公司的任何交易与早报网站无关，早报将不会对可能引起的任何损失负责。
+
+2.1.32
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/gift-close-Inroj-LA.webp?w=1200&ssl=1&quality=75" alt="Image 44: Close gift modal"></div>
+
+<p align="center"><em>Image 44: Close gift modal</em></p>
+
+订户专享 赠阅文章
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/gift-gray-S7WvrpKV.webp?w=1200&ssl=1&quality=75" alt="Image 45: Gift subscribe icon"></div>
+
+<p align="center"><em>Image 45: Gift subscribe icon</em></p>
+
+早报VIP会员登录后，即可使用此功能。
+
+登录
+
+立即订阅
+
+早报VIP会员每月可赠阅 5 篇订户专享文章。 了解更多
+
+<div align="center"><img src="https://i3.wp.com/t.co/1/i/adsct?w=1200&ssl=1&quality=75" alt="Image 47"></div>
+
+<p align="center"><em>Image 47</em></p>
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/1/i/adsct?w=1200&ssl=1&quality=75" alt="Image 48"></div>
+
+<p align="center"><em>Image 48</em></p>
 
 > 原文出處：[用实惠食材做地中海式健康餐 国大研究团队拟推食谱让家庭照着做](https://www.zaobao.com.sg/news/singapore/story20261212-10145392)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
 
@@ -296,9 +2348,73 @@ H2L创始人童之磊星期六（12月12日）在国际健康、幸福与长寿�
 
 *2026-12-12 22:10*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3293aab6ae7c3a78707d16bcd1442660b817694649ef6c7f8dd9955f4dccbebb%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="惜食助人创办人江伟强星期六在文庆路的社会企业厨尊举办圣诞聚餐，招待约50名年长者。图为江伟强展示为午餐会准备的娘惹豆酱焖鸡，后方坐着正在享用餐食的年长者。圣诞聚餐以娘惹美食为主题，菜单还包括咸菜鸭汤和咖喱番薯叶等。 （吴先邦摄）"></div>
+简
 
-<p align="center"><em>惜食助人创办人江伟强星期六在文庆路的社会企业厨尊举办圣诞聚餐，招待约50名年长者。图为江伟强展示为午餐会准备的娘惹豆酱焖鸡，后方坐着正在享用餐食的年长者。圣诞聚餐以娘惹美食为主题，菜单还包括咸菜鸭汤和咖喱番薯叶等。 （吴先邦摄）</em></p>
+繁
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=1200&ssl=1&quality=75" alt="Image 2: Zaobao"></div>
+
+<p align="center"><em>Image 2: Zaobao</em></p>
+
+早报俱乐部 电子报
+
+订阅
+
+* * *
+
+新加坡股市 新加坡财经 全球财经 中国财经 投资理财 房产 美国股市 中小企业 起步创新 财经人物
+
+社论 评论 交流站 漫画
+
+明星 影视 音乐 韩流 送礼
+
+壮龄go! 特写 美食 旅行 文化艺术 人文史地 专栏 @世代 生态与环保 时尚与美容 设计与家居 光影 科玩 科普 汽车 心事家事 精选 特辑 早报校园 热门 生活贴士 星座与生肖
+
+新闻 娱乐 生活 系列节目 直播
+
+特朗普
+
+发布/2026年12月12日 22:10
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/facebook-icon-Dq4ktqSN.webp?w=1200&ssl=1&quality=75" alt="Image 5: facebook"></div>
+
+<p align="center"><em>Image 5: facebook</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/twitter-icon-CNMwrHKe.webp?w=1200&ssl=1&quality=75" alt="Image 6: twitter"></div>
+
+<p align="center"><em>Image 6: twitter</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/telegram-icon-hsOK1GJu.webp?w=1200&ssl=1&quality=75" alt="Image 9: telegram"></div>
+
+<p align="center"><em>Image 9: telegram</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/email-icon-DyB-xr1c.webp?w=1200&ssl=1&quality=75" alt="Image 10: email"></div>
+
+<p align="center"><em>Image 10: email</em></p>
+
+小 标准 中 大
+
+设为谷歌新闻首选来源
+
+政民合作基金推出三个月 收逾200申请催生民间公益点子
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/09b9d2365e9355e5a2f6bfa674ac511dc9c9b8487b049a29b61bdb49612fbaeb?w=1200&ssl=1&quality=75" alt="Image 12: 政民合作基金推出三个月 收逾200申请催生民间公益点子"></div>
+
+<p align="center"><em>Image 12: 政民合作基金推出三个月 收逾200申请催生民间公益点子</em></p>
+
+政府设新加坡政民合作基金 个别项目可获高达100万元资助
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4382290127d80077a532ddfeb47760b2e45ad945e2564de0187fca809861bde7?w=1200&ssl=1&quality=75" alt="Image 13: 政府设新加坡政民合作基金 个别项目可获高达100万元资助"></div>
+
+<p align="center"><em>Image 13: 政府设新加坡政民合作基金 个别项目可获高达100万元资助</em></p>
+
+- 新加坡政民合作署文告称，各政府机构截至今年10月收到约2200份合作提案，比2025年全年约1600份增近40%。 - 其中逾500份申请针对今年4月推出的政民合作基金；该基金由政府在今年财政预算案中拨款5000万元设立。 - 基金分播种、萌芽、成长三级，分别最高资助5000元、5万元和100万元；据了解播种级申请与获批最多。 - 获资助项目包括江伟强发起的惜食助人，回收过剩或卖相不佳食材制餐，星期六办圣诞聚餐招待约50名年长者。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/3293aab6ae7c3a78707d16bcd1442660b817694649ef6c7f8dd9955f4dccbebb?w=1200&ssl=1&quality=75" alt="Image 14: 惜食助人创办人江伟强星期六在文庆路的社会企业厨尊举办圣诞聚餐，招待约50名年长者。图为江伟强展示为午餐会准备的娘惹豆酱焖鸡，后方坐着正在享用餐食的年长者。圣诞聚餐以娘惹美食为主题，菜单还包括咸菜鸭汤和咖喱番薯叶等。 （吴先邦摄）"></div>
+
+<p align="center"><em>Image 14: 惜食助人创办人江伟强星期六在文庆路的社会企业厨尊举办圣诞聚餐，招待约50名年长者。图为江伟强展示为午餐会准备的娘惹豆酱焖鸡，后方坐着正在享用餐食的年长者。圣诞聚餐以娘惹美食为主题，菜单还包括咸菜鸭汤和咖喱番薯叶等。 （吴先邦摄）</em></p>
+
+惜食助人创办人江伟强星期六在文庆路的社会企业厨尊举办圣诞聚餐，招待约50名年长者。图为江伟强展示为午餐会准备的娘惹豆酱焖鸡，后方坐着正在享用餐食的年长者。圣诞聚餐以娘惹美食为主题，菜单还包括咸菜鸭汤和咖喱番薯叶等。 （吴先邦摄）
 
 回收卖相不佳或过剩的食材，制成餐食招待有需要的人。民间组织“惜食助人”星期六（12月12日）举办圣诞聚餐，招待约50名 年长者 。
 
@@ -310,13 +2426,7 @@ H2L创始人童之磊星期六（12月12日）在国际健康、幸福与长寿�
 
 据了解，在这三个资助级别中，“播种”级别收到的申请和获批数目都最多。当局没有透露各级别具体的申请和获批数字。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F09b9d2365e9355e5a2f6bfa674ac511dc9c9b8487b049a29b61bdb49612fbaeb&q=75" alt="政民合作基金推出三个月 收逾200申请催生民间公益点子"></div>
-
-<p align="center"><em>政民合作基金推出三个月 收逾200申请催生民间公益点子</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4382290127d80077a532ddfeb47760b2e45ad945e2564de0187fca809861bde7&q=75" alt="政府设新加坡政民合作基金 个别项目可获高达100万元资助"></div>
-
-<p align="center"><em>政府设新加坡政民合作基金 个别项目可获高达100万元资助</em></p>
+政民合作基金推出三个月 收逾200申请催生民间公益点子 政府设新加坡政民合作基金 个别项目可获高达100万元资助
 
 政府在 今年 财政预算案 中宣布拨款5000万元设立新加坡政民合作基金，支持国人自主发起社区公益项目。文告指出，在公共服务领域，各机构正积极寻找与公民合作的机会，共同制定解决方案，并支持他们发起民间项目。
 
@@ -332,15 +2442,297 @@ H2L创始人童之磊星期六（12月12日）在国际健康、幸福与长寿�
 
 他希望未来吸引更多厨师和餐饮业者加入，目前计划每年举办一次活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7ff8912e0556d62c0ebbb3c82a6a843b41238e24aaddd63724339c00dedb68c3&q=75" alt="就读拉萨尔艺术学院的陆卉颐（白色上衣）发起“小小心愿”，通过数码平台让公众共同认捐礼物，帮助低收入家庭的儿童实现圣诞心愿。图为她星期六与团队成员在组屋楼下包装礼物，准备在下星期天的圣诞派对派发。（谢智扬摄）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7ff8912e0556d62c0ebbb3c82a6a843b41238e24aaddd63724339c00dedb68c3?w=1200&ssl=1&quality=75" alt="Image 18: 就读拉萨尔艺术学院的陆卉颐（白色上衣）发起“小小心愿”，通过数码平台让公众共同认捐礼物，帮助低收入家庭的儿童实现圣诞心愿。图为她星期六与团队成员在组屋楼下包装礼物，准备在下星期天的圣诞派对派发。（谢智扬摄）"></div>
 
-<p align="center"><em>就读拉萨尔艺术学院的陆卉颐（白色上衣）发起“小小心愿”，通过数码平台让公众共同认捐礼物，帮助低收入家庭的儿童实现圣诞心愿。图为她星期六与团队成员在组屋楼下包装礼物，准备在下星期天的圣诞派对派发。（谢智扬摄）</em></p>
+<p align="center"><em>Image 18: 就读拉萨尔艺术学院的陆卉颐（白色上衣）发起“小小心愿”，通过数码平台让公众共同认捐礼物，帮助低收入家庭的儿童实现圣诞心愿。图为她星期六与团队成员在组屋楼下包装礼物，准备在下星期天的圣诞派对派发。（谢智扬摄）</em></p>
+
+就读拉萨尔艺术学院的陆卉颐（白色上衣）发起“小小心愿”，通过数码平台让公众共同认捐礼物，帮助低收入家庭的儿童实现圣诞心愿。图为她星期六与团队成员在组屋楼下包装礼物，准备在下星期天的圣诞派对派发。（谢智扬摄）
 
 另一项由政民合作基金资助的项目——“小小心愿”（Little Wishes），通过数码平台让公众携手认捐礼物，帮助 低收入家庭 儿童实现圣诞心愿。此计划由就读拉萨尔艺术学院的陆卉颐（21岁）发起，目前团队有13名成员。
 
 她说：“考虑到生活成本不低，有些想回馈社会的人未必负担得起整份礼物，因此我们让公众根据自己的能力捐款，不必独自承担购买整份礼物的费用。”
 
 计划针对7岁至12岁的低收入家庭儿童，收集他们的心愿，已有超过60名儿童参与。孩子们许愿想获得的礼物包括书包、玩具、故事书和水壶等。团队将在下星期天（20日）举行圣诞派对，派发礼物。
+
+订户登录后，即可阅读全文
+
+用户最爱
+
+*第一年$59.40，第二年起每年$118.80
+
+立即解锁
+
+可随时退订
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/tag-icon-DBg1OUV_.webp?w=1200&ssl=1&quality=75" alt="Image 19: tag icon"></div>
+
+<p align="center"><em>Image 19: tag icon</em></p>
+
+文化、社区及青年部 圣诞节 低收入家庭 儿童 年长者
+
+上一篇 环保更便捷 预订免费邮袋 全国逾2万信箱星期一起可回收电子垃圾 下一篇 用实惠食材做地中海式健康餐 国大研究团队拟推食谱让家庭照着做
+
+购买此文章
+
+<div align="center"><img src="https://www.zaobao.com.sg/assets/newspost-DRpGSKjh.svg" alt="Image 20"></div>
+
+<p align="center"><em>Image 20</em></p>
+
+热文推荐
+
+Ad [That "mucus" stuck in your throat may not be mucus at all Short of Breath Lately?](https://healthnationmonitor.com/us-adv-aff-01 "That \"mucus\" stuck in your throat may not be mucus at all")
+
+Undo
+
+Ad Men can't get enough of these westmontys Shop Now
+
+Ad 3 Materials Oregon Officials Are Banning From Kitchens Kitchen Story Time Learn More
+
+Ad Custom portfolios just launched. Here's what makes it different Betterment
+
+Ad Everything Must Go At Temu Now TEMU Shop Now
+
+Ad The First Trillionaire's Reading List: 5 Books He Says Everyone Should Know Blinkist Magazine
+
+Ad Looking for a Gift Mom Will Show Her Friends? Give Her a Memoir Harmony Corner
+
+Ad She Mixed Yogurt With This - Now She Can't Stop Losing Weight Women's Wellness Learn More
+
+Ad The Money Move Most People Skip (It's Not a Budget)Dow Janes Learn More
+
+Ad Experience Premium Travel with La Compagnie La Compagnie Book Now
+
+Ad The One Thing Missing From Your Important Emails Grammarly Learn More
+
+Ad Women Over 60 Who Hold Their Purse on Their Lap at Lunch Are Turning to a 10-Minute Routine SculptHer
+
+推荐购买
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3a485db831466582f8a0b73cc5caee581c2372067d5d54143c88b659f425d5c6/7e1c3ddd-a4f2-4cfb-a3b0-cceb0652811f.jpg?w=1200&ssl=1&quality=75" alt="Image 23: 2027 Tabletop Calendar"></div>
+
+<p align="center"><em>Image 23: 2027 Tabletop Calendar</em></p>
+
+Midori
+
+$15.08
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/4c620b2d72dc39f4077ef4bf5a22fabb092179caeff28e62999d168659b06b05/c6dce8eb-56d1-42f9-9d60-41d54ccc39cd.jpg?w=1200&ssl=1&quality=75" alt="Image 24: Switch 2 The Legend of Zelda 40th Anniversary Edition"></div>
+
+<p align="center"><em>Image 24: Switch 2 The Legend of Zelda 40th Anniversary Edition</em></p>
+
+Nintendo
+
+Switch 2 The Legend of Zelda 40th Anniversary Edition
+
+$829.00
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3a0c0e0cf2aa01fe7442f998cface717f7b3934ccf7ebefe0cf1f324e2f5ab36/6b51c360-e93b-4266-8452-30fb68799a8c.jpg?w=1200&ssl=1&quality=75" alt="Image 25: UNO Rocket Shape Wireless Charger 25W"></div>
+
+<p align="center"><em>Image 25: UNO Rocket Shape Wireless Charger 25W</em></p>
+
+Ugreen
+
+UNO Rocket Shape Wireless Charger 25W
+
+$71.99
+
+$81.00 11% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/4b097e4e783bd35a5e017c7b9e9a5ce40097206542aa77d354c1d3e584182beb/6928afad-d190-419a-b805-60821db61dff.jpg?w=1200&ssl=1&quality=75" alt="Image 26: PartyBox Wireless Mic, Pack of 2"></div>
+
+<p align="center"><em>Image 26: PartyBox Wireless Mic, Pack of 2</em></p>
+
+JBL
+
+PartyBox Wireless Mic, Pack of 2
+
+$199.00
+
+$249.00 20% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/f2792e19c607b7afc8fbf0f212771c96b8be0d0841a8d06f4ea52c9005d10477/cd083071-db49-44cc-8077-2d6be783066c.jpg?w=1200&ssl=1&quality=75" alt="Image 27: Plush Bluetooth Speaker"></div>
+
+<p align="center"><em>Image 27: Plush Bluetooth Speaker</em></p>
+
+Thecoopidea
+
+$39.90
+
+$59.90 33% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/011f8900ad29e8be3fd37a5b8a3d70dc38baf6b814bccc77c8cf8c08f5ac0a34/e318c574-abfa-4630-8656-ed410a455b4d.jpg?w=1200&ssl=1&quality=75" alt="Image 28: Noise-Cancelling Earbuds WF-C710N"></div>
+
+<p align="center"><em>Image 28: Noise-Cancelling Earbuds WF-C710N</em></p>
+
+Sony
+
+Noise-Cancelling Earbuds WF-C710N
+
+$109.00
+
+$199.00 45% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/c99230cd95d711a7fc92f5f7961f3c1e30d6d27310511b9a029c8c336de10647/cc6b7326-c466-4b1a-9bc2-635e2a8a9693.png?w=1200&ssl=1&quality=75" alt="Image 29: Steam Mop"></div>
+
+<p align="center"><em>Image 29: Steam Mop</em></p>
+
+Shark
+
+$99.00
+
+$208.00 52% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/54c7ce3bb4b3f3e6098e3a9ed0248285984b161a6e2278a8f5795c1a4787e68d/03f623fd-9ede-4755-a007-9970cb726c55.jpg?w=1200&ssl=1&quality=75" alt="Image 30: Mini Food Processor"></div>
+
+<p align="center"><em>Image 30: Mini Food Processor</em></p>
+
+KitchenAid
+
+$154.00
+
+$179.00 14% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3ac0fef904a8cc1ca3f3da88fccf94aa919f2bdcdc708e536933b54c49634665/ed9e300d-5860-4008-a88b-ceb7dfb50ad2.jpg?w=1200&ssl=1&quality=75" alt="Image 31: Galaxy Watch Ultra 2"></div>
+
+<p align="center"><em>Image 31: Galaxy Watch Ultra 2</em></p>
+
+Samsung
+
+$741.00
+
+$988.00 25% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/ea7fd18b9330531777a655c317472e0d3f11e7756509c2335f65923a6835c3c6/03f847ce-9505-4ece-8861-8aca37e15d65.jpg?w=1200&ssl=1&quality=75" alt="Image 32: Heat Retention Mug with Lid"></div>
+
+<p align="center"><em>Image 32: Heat Retention Mug with Lid</em></p>
+
+Hario
+
+Heat Retention Mug with Lid
+
+$18.22
+
+$35.90 49% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/177cfe33a40629e40cc5371840d92f44bcb59c072936495f4692d1504e878ae8/abd82252-209f-4274-81c3-d03eb77888ae.jpg?w=1200&ssl=1&quality=75" alt="Image 33: Roasted Rosemary Turkey"></div>
+
+<p align="center"><em>Image 33: Roasted Rosemary Turkey</em></p>
+
+RedMart
+
+$69.25
+
+$76.95 10% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/c2488e93ccb1a0db98412a38ca293a23db0be1dd94f5e33f501a5a281b54b311/b969e1ca-5487-4410-99b7-5fa0d11213a1.jpg?w=1200&ssl=1&quality=75" alt="Image 34: Creami Ice Cream Maker"></div>
+
+<p align="center"><em>Image 34: Creami Ice Cream Maker</em></p>
+
+Ninja
+
+$299.00
+
+$408.00 27% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/9e9653314c743b319fd7fbedeb19d50b273aa2bfab5777277a35d080a4042ec1/d47b7377-8d20-4eeb-931c-536253055e5c.jpg?w=1200&ssl=1&quality=75" alt="Image 35: Dune: Exposures"></div>
+
+<p align="center"><em>Image 35: Dune: Exposures</em></p>
+
+Greig Fraser
+
+$61.24
+
+$107.95 43% off
+
+所有商品均由新报业媒体购物团队严选。若您通过我们的链接购买，我们可能会获得佣金收益。
+
+* 18分钟前 ## 一年风雨几多煎熬 “熬”当选2026年年度汉字 * 41分钟前 ## 香港接连发生网安事故 约600企业申请AI保安扫描 * 52分钟前 ## 美国清真寺枪击案后再爆冲突 右翼活动人士被拘留 * 53分钟前 ## 英语四级考翻译中国传统文化用语 考生大呼吃力 * 1小时前 ## 日中韩文化部长会议重启无期 城市间交流仍持续 * 1小时前 ## 【图集】霍启山大婚 李家超梁振英林郑月娥等人到贺
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/zbsg_banner/2026/11/e09208e9.gif?w=1200&ssl=1&quality=75" alt="Image 37: Subscription Promo"></div>
+
+<p align="center"><em>Image 37: Subscription Promo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/s3fs-public/2024-10/zaobao-active-aging-720x240.png?w=1200&ssl=1&quality=75" alt="Image 38: 壮龄go!"></div>
+
+<p align="center"><em>Image 38: 壮龄go!</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/s3fs-public/2024-06/lianhe-zaobao-club-720x240.png?w=1200&ssl=1&quality=75" alt="Image 39: Lianhe Zaobao Club"></div>
+
+<p align="center"><em>Image 39: Lianhe Zaobao Club</em></p>
+
+* 最新 * 新加坡 * 东南亚 * 国际 * 中国
+
+* 财经 * * 新加坡股市 * 新加坡财经 * 全球财经 * 中国财经 * 投资理财 * 房产 * 美国股市 * 中小企业 * 起步创新 * 财经人物
+
+* 言论 * * 社论 * 评论 * 交流站 * 漫画
+
+* 娱乐 * * 明星 * 影视 * 音乐 * 韩流 * 送礼
+
+* 生活 * * 壮龄go! * 特写 * 美食 * 旅行 * 文化艺术 * 人文史地 * 专栏 * @世代 * 生态与环保 * 时尚与美容 * 设计与家居 * 光影 * 科玩 * 科普 * 汽车 * 心事家事 * 精选 * 特辑 * 早报校园 * 热门 * 生活贴士 * 星座与生肖
+
+* 体育 * 视频 * * 新闻 * 娱乐 * 生活 * 系列节目 * 直播
+
+* 播客 * 互动新闻 * 专题 * 保健
+
+* 新明日报 * 早报俱乐部 * 电子报 * 国际版 * 中国版 * ENGLISH
+
+* 关于我们 * 关注我们 * 广告联络 * 加入我们 * 常见问题 * 联络我们 * 投函/投稿
+
+热线
+
+新报业媒体总机
+
+63196319
+
+订阅热线
+
+63883838
+
+早报广告联系
+
+新闻热线
+
+1800-7416388 或92288736
+
+* 新报业媒体网站 * 网络条款 * 个人资料保护声明 * 全检索 * ZShop集品店 * 海峡时报 * 商业时报
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/FooterLogo-DITbEuhX.webp?w=1200&ssl=1&quality=75" alt="Image 42: footer-logo"></div>
+
+<p align="center"><em>Image 42: footer-logo</em></p>
+
+MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com
+
+提醒：新加坡网络业者若未经许可，擅自引用本网内容将面对法律行动。
+
+第三方公司可能在早报网站宣传他们的产品或服务。不过您跟第三方公司的任何交易与早报网站无关，早报将不会对可能引起的任何损失负责。
+
+2.1.32
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/gift-close-Inroj-LA.webp?w=1200&ssl=1&quality=75" alt="Image 43: Close gift modal"></div>
+
+<p align="center"><em>Image 43: Close gift modal</em></p>
+
+订户专享 赠阅文章
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/gift-gray-S7WvrpKV.webp?w=1200&ssl=1&quality=75" alt="Image 44: Gift subscribe icon"></div>
+
+<p align="center"><em>Image 44: Gift subscribe icon</em></p>
+
+早报VIP会员登录后，即可使用此功能。
+
+登录
+
+立即订阅
+
+早报VIP会员每月可赠阅 5 篇订户专享文章。 了解更多
+
+<div align="center"><img src="https://i3.wp.com/t.co/1/i/adsct?w=1200&ssl=1&quality=75" alt="Image 46"></div>
+
+<p align="center"><em>Image 46</em></p>
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/1/i/adsct?w=1200&ssl=1&quality=75" alt="Image 47"></div>
+
+<p align="center"><em>Image 47</em></p>
 
 > 原文出處：[政府拨款助民间公益 政民合作提案今年增近四成达2200份](https://www.zaobao.com.sg/news/singapore/story20261212-10134242)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
 
@@ -350,9 +2742,73 @@ H2L创始人童之磊星期六（12月12日）在国际健康、幸福与长寿�
 
 *2026-12-12 21:22*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Feabd8677e2c88d4768da2b4d8d613055f98a937f324fb78fca388eb9dc7e66a4%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="电子垃圾回收商KGS星期六（12月12日）在榜鹅第274A座底层展示，如何使用免费的小型邮袋TakeBag Mini投递电子垃圾，包裹将由新邮政寄往回收厂，公众无须自行填写收件地址。 （邬福梁摄）"></div>
+简
 
-<p align="center"><em>电子垃圾回收商KGS星期六（12月12日）在榜鹅第274A座底层展示，如何使用免费的小型邮袋TakeBag Mini投递电子垃圾，包裹将由新邮政寄往回收厂，公众无须自行填写收件地址。 （邬福梁摄）</em></p>
+繁
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=1200&ssl=1&quality=75" alt="Image 2: Zaobao"></div>
+
+<p align="center"><em>Image 2: Zaobao</em></p>
+
+早报俱乐部 电子报
+
+订阅
+
+* * *
+
+新加坡股市 新加坡财经 全球财经 中国财经 投资理财 房产 美国股市 中小企业 起步创新 财经人物
+
+社论 评论 交流站 漫画
+
+明星 影视 音乐 韩流 送礼
+
+壮龄go! 特写 美食 旅行 文化艺术 人文史地 专栏 @世代 生态与环保 时尚与美容 设计与家居 光影 科玩 科普 汽车 心事家事 精选 特辑 早报校园 热门 生活贴士 星座与生肖
+
+新闻 娱乐 生活 系列节目 直播
+
+特朗普
+
+发布/2026年12月12日 21:22
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/facebook-icon-Dq4ktqSN.webp?w=1200&ssl=1&quality=75" alt="Image 5: facebook"></div>
+
+<p align="center"><em>Image 5: facebook</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/twitter-icon-CNMwrHKe.webp?w=1200&ssl=1&quality=75" alt="Image 6: twitter"></div>
+
+<p align="center"><em>Image 6: twitter</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/telegram-icon-hsOK1GJu.webp?w=1200&ssl=1&quality=75" alt="Image 9: telegram"></div>
+
+<p align="center"><em>Image 9: telegram</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/email-icon-DyB-xr1c.webp?w=1200&ssl=1&quality=75" alt="Image 10: email"></div>
+
+<p align="center"><em>Image 10: email</em></p>
+
+小 标准 中 大
+
+设为谷歌新闻首选来源
+
+回收商与伙伴推出试点 公众可用电子垃圾换甘榜鸡蛋
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6f4c892116bae0b49aaac9c6667eed25c6687baa3474f335a9efd37ad107cc86?w=1200&ssl=1&quality=75" alt="Image 12: 回收商与伙伴推出试点 公众可用电子垃圾换甘榜鸡蛋"></div>
+
+<p align="center"><em>Image 12: 回收商与伙伴推出试点 公众可用电子垃圾换甘榜鸡蛋</em></p>
+
+旧手机电脑回收更安全 可全程追踪获销毁证书
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e06d682bf66da727604c2fd6875f7aeac06aab4df83275a1c63db7280198663a?w=1200&ssl=1&quality=75" alt="Image 13: 旧手机电脑回收更安全 可全程追踪获销毁证书"></div>
+
+<p align="center"><em>Image 13: 旧手机电脑回收更安全 可全程追踪获销毁证书</em></p>
+
+- KGS携手新邮政扩大回收计划，公众12月14日起可将电子垃圾装入免费邮袋投入信箱。 - 全岛逾2万个组屋和公寓底层设专属信箱格，公众可上网免费预订大小两种尺寸的专用邮袋。 - 普杰立说小型邮袋让回收走入日常，并指回收商应提供数据已彻底销毁的验证以保障隐私。 - 新邮政逾700个邮筒本月起陆续增设较大投递口，可邮寄鞋盒大小的小型包裹。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/eabd8677e2c88d4768da2b4d8d613055f98a937f324fb78fca388eb9dc7e66a4?w=1200&ssl=1&quality=75" alt="Image 14: 电子垃圾回收商KGS星期六（12月12日）在榜鹅第274A座底层展示，如何使用免费的小型邮袋TakeBag Mini投递电子垃圾，包裹将由新邮政寄往回收厂，公众无须自行填写收件地址。 （邬福梁摄）"></div>
+
+<p align="center"><em>Image 14: 电子垃圾回收商KGS星期六（12月12日）在榜鹅第274A座底层展示，如何使用免费的小型邮袋TakeBag Mini投递电子垃圾，包裹将由新邮政寄往回收厂，公众无须自行填写收件地址。 （邬福梁摄）</em></p>
+
+电子垃圾回收商KGS星期六（12月12日）在榜鹅第274A座底层展示，如何使用免费的小型邮袋TakeBag Mini投递电子垃圾，包裹将由新邮政寄往回收厂，公众无须自行填写收件地址。 （邬福梁摄）
 
 专用邮袋免费送到家楼下的信箱，回收 电子垃圾 现在也可以是一件顺手的小事。家里有旧手机或废弃电池的居民，可利用全岛超过2万个组屋和公寓底层的专属信箱格，将小型电子垃圾寄往回收厂，为环保尽一分力。
 
@@ -364,19 +2820,15 @@ H2L创始人童之磊星期六（12月12日）在国际健康、幸福与长寿�
 
 可回收的物品包括废弃手机、平板电脑、U盘和充电线等小型设备。符合标准的充电宝和废弃电池也可回收。至于会否出现安全隐患，KGS联合创办人郑琪铭（38岁）告诉《联合早报》，只要未出现膨胀或鼓胀，都可安全回收。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6f4c892116bae0b49aaac9c6667eed25c6687baa3474f335a9efd37ad107cc86&q=75" alt="回收商与伙伴推出试点 公众可用电子垃圾换甘榜鸡蛋"></div>
-
-<p align="center"><em>回收商与伙伴推出试点 公众可用电子垃圾换甘榜鸡蛋</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe06d682bf66da727604c2fd6875f7aeac06aab4df83275a1c63db7280198663a&q=75" alt="旧手机电脑回收更安全 可全程追踪获销毁证书"></div>
-
-<p align="center"><em>旧手机电脑回收更安全 可全程追踪获销毁证书</em></p>
+回收商与伙伴推出试点 公众可用电子垃圾换甘榜鸡蛋 旧手机电脑回收更安全 可全程追踪获销毁证书
 
 “一般来说，只要电池还在设备里且看不出异常，便没有问题。若把电量消耗完才回收，就会更加安全。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1e690ccb334eedc29f920615d0c0e235fb0462ddaf57a2009f0a41e3160cb035&q=75" alt="电子垃圾必须装入KGS的专用邮袋才可能回收。目前，所有组屋底层和部分公寓底层已有一个用于寄件的信箱格，这些信箱格贴有新邮政的蓝色标签。（邬福梁摄）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1e690ccb334eedc29f920615d0c0e235fb0462ddaf57a2009f0a41e3160cb035?w=1200&ssl=1&quality=75" alt="Image 18: 电子垃圾必须装入KGS的专用邮袋才可能回收。目前，所有组屋底层和部分公寓底层已有一个用于寄件的信箱格，这些信箱格贴有新邮政的蓝色标签。（邬福梁摄）"></div>
 
-<p align="center"><em>电子垃圾必须装入KGS的专用邮袋才可能回收。目前，所有组屋底层和部分公寓底层已有一个用于寄件的信箱格，这些信箱格贴有新邮政的蓝色标签。（邬福梁摄）</em></p>
+<p align="center"><em>Image 18: 电子垃圾必须装入KGS的专用邮袋才可能回收。目前，所有组屋底层和部分公寓底层已有一个用于寄件的信箱格，这些信箱格贴有新邮政的蓝色标签。（邬福梁摄）</em></p>
+
+电子垃圾必须装入KGS的专用邮袋才可能回收。目前，所有组屋底层和部分公寓底层已有一个用于寄件的信箱格，这些信箱格贴有新邮政的蓝色标签。（邬福梁摄）
 
 教育部兼永续发展与环境部高级政务部长 普杰立 医生星期六（12日）在榜鹅第274A座组屋底层了解这项新计划，体验将电子垃圾投入信箱。普杰立也是榜鹅集选区议员。
 
@@ -388,9 +2840,11 @@ H2L创始人童之磊星期六（12月12日）在国际健康、幸福与长寿�
 
 此外，一些电子设备包含晶片和硬盘，公众会担心数据安全问题。普杰立说，回收商应提供数据已彻底销毁的验证，保障回收者的个人隐私。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F639cbd5922967d512f3f6ad11088baf1cb1ea33cd4f220ae21a337919cf8e288&q=75" alt="教育部兼永续发展与环境部高级政务部长普杰立医生（右）12月12日在榜鹅第274A座组屋底层，尝试将11英寸的苹果iPad Pro放入KGS公司推出的回收专用邮袋TakeBag Mini，通过信箱回收电子垃圾。（邬福梁摄）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/639cbd5922967d512f3f6ad11088baf1cb1ea33cd4f220ae21a337919cf8e288?w=1200&ssl=1&quality=75" alt="Image 19: 教育部兼永续发展与环境部高级政务部长普杰立医生（右）12月12日在榜鹅第274A座组屋底层，尝试将11英寸的苹果iPad Pro放入KGS公司推出的回收专用邮袋TakeBag Mini，通过信箱回收电子垃圾。（邬福梁摄）"></div>
 
-<p align="center"><em>教育部兼永续发展与环境部高级政务部长普杰立医生（右）12月12日在榜鹅第274A座组屋底层，尝试将11英寸的苹果iPad Pro放入KGS公司推出的回收专用邮袋TakeBag Mini，通过信箱回收电子垃圾。（邬福梁摄）</em></p>
+<p align="center"><em>Image 19: 教育部兼永续发展与环境部高级政务部长普杰立医生（右）12月12日在榜鹅第274A座组屋底层，尝试将11英寸的苹果iPad Pro放入KGS公司推出的回收专用邮袋TakeBag Mini，通过信箱回收电子垃圾。（邬福梁摄）</em></p>
+
+教育部兼永续发展与环境部高级政务部长普杰立医生（右）12月12日在榜鹅第274A座组屋底层，尝试将11英寸的苹果iPad Pro放入KGS公司推出的回收专用邮袋TakeBag Mini，通过信箱回收电子垃圾。（邬福梁摄）
 
 郑琪铭说，KGS通过TakeBag回收的电子垃圾多数是废弃手机。在收到存储数据的电子设备后，回收厂会负责进行数据销毁，但他鼓励公众在寄出设备前，先备份文件和清除个人信息。
 
@@ -406,9 +2860,11 @@ KGS市场主管涂骏杰（35岁）说，榜鹅是全岛电子垃圾回收重量
 
 自这项计划启动以来，电子垃圾回收量从2021年的约6000公吨，增至去年的约1万2000公吨。截至今年8月底，本地累计回收超过4万5000公吨电子垃圾。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F64ea4d8349a60ddae76c6450eeccc36eb638932ec9fa31b87b84d51103eee796&q=75" alt="新邮政翻新后的邮筒，增设鞋盒大小的投递口，用于邮寄小型包裹。配合与电子垃圾回收公司KGS的新合作计划，公众从12月14日起也可使用升级版邮筒投递装有电子垃圾的专属TakeBag邮袋。（邬福梁摄）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/64ea4d8349a60ddae76c6450eeccc36eb638932ec9fa31b87b84d51103eee796?w=1200&ssl=1&quality=75" alt="Image 20: 新邮政翻新后的邮筒，增设鞋盒大小的投递口，用于邮寄小型包裹。配合与电子垃圾回收公司KGS的新合作计划，公众从12月14日起也可使用升级版邮筒投递装有电子垃圾的专属TakeBag邮袋。（邬福梁摄）"></div>
 
-<p align="center"><em>新邮政翻新后的邮筒，增设鞋盒大小的投递口，用于邮寄小型包裹。配合与电子垃圾回收公司KGS的新合作计划，公众从12月14日起也可使用升级版邮筒投递装有电子垃圾的专属TakeBag邮袋。（邬福梁摄）</em></p>
+<p align="center"><em>Image 20: 新邮政翻新后的邮筒，增设鞋盒大小的投递口，用于邮寄小型包裹。配合与电子垃圾回收公司KGS的新合作计划，公众从12月14日起也可使用升级版邮筒投递装有电子垃圾的专属TakeBag邮袋。（邬福梁摄）</em></p>
+
+新邮政翻新后的邮筒，增设鞋盒大小的投递口，用于邮寄小型包裹。配合与电子垃圾回收公司KGS的新合作计划，公众从12月14日起也可使用升级版邮筒投递装有电子垃圾的专属TakeBag邮袋。（邬福梁摄）
 
 全岛超过700个路边邮筒，12月起陆续增设较大的投递口，可用于邮寄小型包裹。
 
@@ -422,6 +2878,286 @@ KGS市场主管涂骏杰（35岁）说，榜鹅是全岛电子垃圾回收重量
 
 配合与电子垃圾回收公司KGS的新合作计划，公众从下星期一起也可使用升级版邮筒投递装有电子垃圾的专属TakeBag邮袋。
 
+订户登录后，即可阅读全文
+
+用户最爱
+
+*第一年$59.40，第二年起每年$118.80
+
+立即解锁
+
+可随时退订
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/tag-icon-DBg1OUV_.webp?w=1200&ssl=1&quality=75" alt="Image 21: tag icon"></div>
+
+<p align="center"><em>Image 21: tag icon</em></p>
+
+电子垃圾 回收 新加坡邮政 普杰立医生 榜鹅 环保
+
+上一篇 西南区7000户弱势家庭将获赠价值120元佳节礼包 下一篇 政府拨款助民间公益 政民合作提案今年增近四成达2200份
+
+购买此文章
+
+<div align="center"><img src="https://www.zaobao.com.sg/assets/newspost-DRpGSKjh.svg" alt="Image 22"></div>
+
+<p align="center"><em>Image 22</em></p>
+
+热文推荐
+
+Ad [That "mucus" stuck in your throat may not be mucus at all Short of Breath Lately?](https://healthnationmonitor.com/us-adv-aff-01 "That \"mucus\" stuck in your throat may not be mucus at all")
+
+Undo
+
+Ad 3 Materials Oregon Officials Are Banning From Kitchens Kitchen Story Time Learn More
+
+Ad The First Trillionaire's Reading List: 5 Books He Says Everyone Should Know Blinkist Magazine
+
+Ad Invest with all the control and none of the busywork Betterment
+
+Ad [The Dalles: Unsold Copper Rings Are Almost Given Away [Closing Sale]Rose Jewelry Learn More](https://tracking.maggie-jewelry.com/cf/r/6b0450ef74fb0c5364b235a8 "The Dalles: Unsold Copper Rings Are Almost Given Away [Closing Sale]")
+
+Ad Smoker Or Not, Respected Pulmonologist Ties Shortness Of Breath To One Thing You’d Never Guess Lungs Wellness Support Learn More
+
+Ad Retirees on SS Are Due a Large Surprise This Sunday SeniorDiscountClub Learn More
+
+Ad Save on home security you can count on with ADT ADT Shop Now
+
+Ad Don't Combine Yogurt With This (Unless You Want to Drop Pounds Fast)Women's Wellness Learn More
+
+Ad The Cushion Drain Behind Your Dog's Shorter Walks PawOrigins Learn More
+
+Ad Oregon Retirees on SS Are Due a Large Surprise This Week PlentySide.com
+
+Ad Many Countries Won't Accept Passports With Under 6 Months Left EaseGov Learn More
+
+推荐购买
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3a485db831466582f8a0b73cc5caee581c2372067d5d54143c88b659f425d5c6/7e1c3ddd-a4f2-4cfb-a3b0-cceb0652811f.jpg?w=1200&ssl=1&quality=75" alt="Image 25: 2027 Tabletop Calendar"></div>
+
+<p align="center"><em>Image 25: 2027 Tabletop Calendar</em></p>
+
+Midori
+
+$15.08
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/4c620b2d72dc39f4077ef4bf5a22fabb092179caeff28e62999d168659b06b05/c6dce8eb-56d1-42f9-9d60-41d54ccc39cd.jpg?w=1200&ssl=1&quality=75" alt="Image 26: Switch 2 The Legend of Zelda 40th Anniversary Edition"></div>
+
+<p align="center"><em>Image 26: Switch 2 The Legend of Zelda 40th Anniversary Edition</em></p>
+
+Nintendo
+
+Switch 2 The Legend of Zelda 40th Anniversary Edition
+
+$829.00
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3a0c0e0cf2aa01fe7442f998cface717f7b3934ccf7ebefe0cf1f324e2f5ab36/6b51c360-e93b-4266-8452-30fb68799a8c.jpg?w=1200&ssl=1&quality=75" alt="Image 27: UNO Rocket Shape Wireless Charger 25W"></div>
+
+<p align="center"><em>Image 27: UNO Rocket Shape Wireless Charger 25W</em></p>
+
+Ugreen
+
+UNO Rocket Shape Wireless Charger 25W
+
+$71.99
+
+$81.00 11% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/4b097e4e783bd35a5e017c7b9e9a5ce40097206542aa77d354c1d3e584182beb/6928afad-d190-419a-b805-60821db61dff.jpg?w=1200&ssl=1&quality=75" alt="Image 28: PartyBox Wireless Mic, Pack of 2"></div>
+
+<p align="center"><em>Image 28: PartyBox Wireless Mic, Pack of 2</em></p>
+
+JBL
+
+PartyBox Wireless Mic, Pack of 2
+
+$199.00
+
+$249.00 20% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/f2792e19c607b7afc8fbf0f212771c96b8be0d0841a8d06f4ea52c9005d10477/cd083071-db49-44cc-8077-2d6be783066c.jpg?w=1200&ssl=1&quality=75" alt="Image 29: Plush Bluetooth Speaker"></div>
+
+<p align="center"><em>Image 29: Plush Bluetooth Speaker</em></p>
+
+Thecoopidea
+
+$39.90
+
+$59.90 33% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/011f8900ad29e8be3fd37a5b8a3d70dc38baf6b814bccc77c8cf8c08f5ac0a34/e318c574-abfa-4630-8656-ed410a455b4d.jpg?w=1200&ssl=1&quality=75" alt="Image 30: Noise-Cancelling Earbuds WF-C710N"></div>
+
+<p align="center"><em>Image 30: Noise-Cancelling Earbuds WF-C710N</em></p>
+
+Sony
+
+Noise-Cancelling Earbuds WF-C710N
+
+$109.00
+
+$199.00 45% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/c99230cd95d711a7fc92f5f7961f3c1e30d6d27310511b9a029c8c336de10647/cc6b7326-c466-4b1a-9bc2-635e2a8a9693.png?w=1200&ssl=1&quality=75" alt="Image 31: Steam Mop"></div>
+
+<p align="center"><em>Image 31: Steam Mop</em></p>
+
+Shark
+
+$99.00
+
+$208.00 52% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/54c7ce3bb4b3f3e6098e3a9ed0248285984b161a6e2278a8f5795c1a4787e68d/03f623fd-9ede-4755-a007-9970cb726c55.jpg?w=1200&ssl=1&quality=75" alt="Image 32: Mini Food Processor"></div>
+
+<p align="center"><em>Image 32: Mini Food Processor</em></p>
+
+KitchenAid
+
+$154.00
+
+$179.00 14% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3ac0fef904a8cc1ca3f3da88fccf94aa919f2bdcdc708e536933b54c49634665/ed9e300d-5860-4008-a88b-ceb7dfb50ad2.jpg?w=1200&ssl=1&quality=75" alt="Image 33: Galaxy Watch Ultra 2"></div>
+
+<p align="center"><em>Image 33: Galaxy Watch Ultra 2</em></p>
+
+Samsung
+
+$741.00
+
+$988.00 25% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/ea7fd18b9330531777a655c317472e0d3f11e7756509c2335f65923a6835c3c6/03f847ce-9505-4ece-8861-8aca37e15d65.jpg?w=1200&ssl=1&quality=75" alt="Image 34: Heat Retention Mug with Lid"></div>
+
+<p align="center"><em>Image 34: Heat Retention Mug with Lid</em></p>
+
+Hario
+
+Heat Retention Mug with Lid
+
+$18.22
+
+$35.90 49% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/177cfe33a40629e40cc5371840d92f44bcb59c072936495f4692d1504e878ae8/abd82252-209f-4274-81c3-d03eb77888ae.jpg?w=1200&ssl=1&quality=75" alt="Image 35: Roasted Rosemary Turkey"></div>
+
+<p align="center"><em>Image 35: Roasted Rosemary Turkey</em></p>
+
+RedMart
+
+$69.25
+
+$76.95 10% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/c2488e93ccb1a0db98412a38ca293a23db0be1dd94f5e33f501a5a281b54b311/b969e1ca-5487-4410-99b7-5fa0d11213a1.jpg?w=1200&ssl=1&quality=75" alt="Image 36: Creami Ice Cream Maker"></div>
+
+<p align="center"><em>Image 36: Creami Ice Cream Maker</em></p>
+
+Ninja
+
+$299.00
+
+$408.00 27% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/9e9653314c743b319fd7fbedeb19d50b273aa2bfab5777277a35d080a4042ec1/d47b7377-8d20-4eeb-931c-536253055e5c.jpg?w=1200&ssl=1&quality=75" alt="Image 37: Dune: Exposures"></div>
+
+<p align="center"><em>Image 37: Dune: Exposures</em></p>
+
+Greig Fraser
+
+$61.24
+
+$107.95 43% off
+
+所有商品均由新报业媒体购物团队严选。若您通过我们的链接购买，我们可能会获得佣金收益。
+
+* 18分钟前 ## 一年风雨几多煎熬 “熬”当选2026年年度汉字 * 41分钟前 ## 香港接连发生网安事故 约600企业申请AI保安扫描 * 52分钟前 ## 美国清真寺枪击案后再爆冲突 右翼活动人士被拘留 * 53分钟前 ## 英语四级考翻译中国传统文化用语 考生大呼吃力 * 1小时前 ## 日中韩文化部长会议重启无期 城市间交流仍持续 * 1小时前 ## 【图集】霍启山大婚 李家超梁振英林郑月娥等人到贺
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/zbsg_banner/2026/11/e09208e9.gif?w=1200&ssl=1&quality=75" alt="Image 39: Subscription Promo"></div>
+
+<p align="center"><em>Image 39: Subscription Promo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/s3fs-public/2024-10/zaobao-active-aging-720x240.png?w=1200&ssl=1&quality=75" alt="Image 40: 壮龄go!"></div>
+
+<p align="center"><em>Image 40: 壮龄go!</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/s3fs-public/2024-06/lianhe-zaobao-club-720x240.png?w=1200&ssl=1&quality=75" alt="Image 41: Lianhe Zaobao Club"></div>
+
+<p align="center"><em>Image 41: Lianhe Zaobao Club</em></p>
+
+* 最新 * 新加坡 * 东南亚 * 国际 * 中国
+
+* 财经 * * 新加坡股市 * 新加坡财经 * 全球财经 * 中国财经 * 投资理财 * 房产 * 美国股市 * 中小企业 * 起步创新 * 财经人物
+
+* 言论 * * 社论 * 评论 * 交流站 * 漫画
+
+* 娱乐 * * 明星 * 影视 * 音乐 * 韩流 * 送礼
+
+* 生活 * * 壮龄go! * 特写 * 美食 * 旅行 * 文化艺术 * 人文史地 * 专栏 * @世代 * 生态与环保 * 时尚与美容 * 设计与家居 * 光影 * 科玩 * 科普 * 汽车 * 心事家事 * 精选 * 特辑 * 早报校园 * 热门 * 生活贴士 * 星座与生肖
+
+* 体育 * 视频 * * 新闻 * 娱乐 * 生活 * 系列节目 * 直播
+
+* 播客 * 互动新闻 * 专题 * 保健
+
+* 新明日报 * 早报俱乐部 * 电子报 * 国际版 * 中国版 * ENGLISH
+
+* 关于我们 * 关注我们 * 广告联络 * 加入我们 * 常见问题 * 联络我们 * 投函/投稿
+
+热线
+
+新报业媒体总机
+
+63196319
+
+订阅热线
+
+63883838
+
+早报广告联系
+
+新闻热线
+
+1800-7416388 或92288736
+
+* 新报业媒体网站 * 网络条款 * 个人资料保护声明 * 全检索 * ZShop集品店 * 海峡时报 * 商业时报
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/FooterLogo-DITbEuhX.webp?w=1200&ssl=1&quality=75" alt="Image 44: footer-logo"></div>
+
+<p align="center"><em>Image 44: footer-logo</em></p>
+
+MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com
+
+提醒：新加坡网络业者若未经许可，擅自引用本网内容将面对法律行动。
+
+第三方公司可能在早报网站宣传他们的产品或服务。不过您跟第三方公司的任何交易与早报网站无关，早报将不会对可能引起的任何损失负责。
+
+2.1.32
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/gift-close-Inroj-LA.webp?w=1200&ssl=1&quality=75" alt="Image 45: Close gift modal"></div>
+
+<p align="center"><em>Image 45: Close gift modal</em></p>
+
+订户专享 赠阅文章
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/gift-gray-S7WvrpKV.webp?w=1200&ssl=1&quality=75" alt="Image 46: Gift subscribe icon"></div>
+
+<p align="center"><em>Image 46: Gift subscribe icon</em></p>
+
+早报VIP会员登录后，即可使用此功能。
+
+登录
+
+立即订阅
+
+早报VIP会员每月可赠阅 5 篇订户专享文章。 了解更多
+
+<div align="center"><img src="https://i3.wp.com/t.co/1/i/adsct?w=1200&ssl=1&quality=75" alt="Image 48"></div>
+
+<p align="center"><em>Image 48</em></p>
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/1/i/adsct?w=1200&ssl=1&quality=75" alt="Image 49"></div>
+
+<p align="center"><em>Image 49</em></p>
+
 > 原文出處：[环保更便捷 预订免费邮袋 全国逾2万信箱星期一起可回收电子垃圾](https://www.zaobao.com.sg/news/singapore/story20261212-10144368)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
 
 
@@ -430,9 +3166,71 @@ KGS市场主管涂骏杰（35岁）说，榜鹅是全岛电子垃圾回收重量
 
 *2026-12-12 20:10*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff6f140d0b88947de24f8875a105ee0f6e68badc911645916ca784a535dd8b90f%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="除了发放佳节礼包给弱势家庭，宝洁公司也准备礼物给低收入家庭的250名儿童。右起是宝洁公司政府关系专员高明颖、西南区市长刘燕玲，以及永续发展与环境部长傅海燕。 （张俊杰摄）"></div>
+简
 
-<p align="center"><em>除了发放佳节礼包给弱势家庭，宝洁公司也准备礼物给低收入家庭的250名儿童。右起是宝洁公司政府关系专员高明颖、西南区市长刘燕玲，以及永续发展与环境部长傅海燕。 （张俊杰摄）</em></p>
+繁
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=1200&ssl=1&quality=75" alt="Image 2: Zaobao"></div>
+
+<p align="center"><em>Image 2: Zaobao</em></p>
+
+早报俱乐部 电子报
+
+订阅
+
+* * *
+
+新加坡股市 新加坡财经 全球财经 中国财经 投资理财 房产 美国股市 中小企业 起步创新 财经人物
+
+社论 评论 交流站 漫画
+
+明星 影视 音乐 韩流 送礼
+
+壮龄go! 特写 美食 旅行 文化艺术 人文史地 专栏 @世代 生态与环保 时尚与美容 设计与家居 光影 科玩 科普 汽车 心事家事 精选 特辑 早报校园 热门 生活贴士 星座与生肖
+
+新闻 娱乐 生活 系列节目 直播
+
+特朗普
+
+发布/2026年12月12日 20:10
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/facebook-icon-Dq4ktqSN.webp?w=1200&ssl=1&quality=75" alt="Image 5: facebook"></div>
+
+<p align="center"><em>Image 5: facebook</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/twitter-icon-CNMwrHKe.webp?w=1200&ssl=1&quality=75" alt="Image 6: twitter"></div>
+
+<p align="center"><em>Image 6: twitter</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/telegram-icon-hsOK1GJu.webp?w=1200&ssl=1&quality=75" alt="Image 9: telegram"></div>
+
+<p align="center"><em>Image 9: telegram</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/email-icon-DyB-xr1c.webp?w=1200&ssl=1&quality=75" alt="Image 10: email"></div>
+
+<p align="center"><em>Image 10: email</em></p>
+
+小 标准 中 大
+
+设为谷歌新闻首选来源
+
+平价课本分享计划44周年 助家庭减轻负担也助环保
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2f79e59eb9fbf3fbcb9fd0a0000bee9aadaf4c901acd277890f434cb43d961b2?w=1200&ssl=1&quality=75" alt="Image 12: 平价课本分享计划44周年 助家庭减轻负担也助环保"></div>
+
+<p align="center"><em>Image 12: 平价课本分享计划44周年 助家庭减轻负担也助环保</em></p>
+
+政府拟改变家庭服务模式 为有需要家庭协调全面支援
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/045f7e83d7bfe3d64c4fb428d17abb7321faa10e0044436076ddb41194a8ef47?w=1200&ssl=1&quality=75" alt="Image 13: 政府拟改变家庭服务模式 为有需要家庭协调全面支援"></div>
+
+<p align="center"><em>Image 13: 政府拟改变家庭服务模式 为有需要家庭协调全面支援</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f6f140d0b88947de24f8875a105ee0f6e68badc911645916ca784a535dd8b90f?w=1200&ssl=1&quality=75" alt="Image 14: 除了发放佳节礼包给弱势家庭，宝洁公司也准备礼物给低收入家庭的250名儿童。右起是宝洁公司政府关系专员高明颖、西南区市长刘燕玲，以及永续发展与环境部长傅海燕。 （张俊杰摄）"></div>
+
+<p align="center"><em>Image 14: 除了发放佳节礼包给弱势家庭，宝洁公司也准备礼物给低收入家庭的250名儿童。右起是宝洁公司政府关系专员高明颖、西南区市长刘燕玲，以及永续发展与环境部长傅海燕。 （张俊杰摄）</em></p>
+
+除了发放佳节礼包给弱势家庭，宝洁公司也准备礼物给低收入家庭的250名儿童。右起是宝洁公司政府关系专员高明颖、西南区市长刘燕玲，以及永续发展与环境部长傅海燕。 （张俊杰摄）
 
 西南区约7000户 弱势家庭 ，将各收到价值120元的佳节礼包，金额比去年增加逾35%。礼包内装有保健和生活必需品，让他们在圣诞和新年佳节期间感受关怀，减少生活开销。
 
@@ -444,13 +3242,7 @@ KGS市场主管涂骏杰（35岁）说，榜鹅是全岛电子垃圾回收重量
 
 每份礼包内装有食品和生活必需品，例如糙米、牙膏、洗发精、花生酱、午餐肉罐头和奶油饼干等，并新增抗菌湿纸巾和止痛贴。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2f79e59eb9fbf3fbcb9fd0a0000bee9aadaf4c901acd277890f434cb43d961b2&q=75" alt="平价课本分享计划44周年 助家庭减轻负担也助环保"></div>
-
-<p align="center"><em>平价课本分享计划44周年 助家庭减轻负担也助环保</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F045f7e83d7bfe3d64c4fb428d17abb7321faa10e0044436076ddb41194a8ef47&q=75" alt="政府拟改变家庭服务模式 为有需要家庭协调全面支援"></div>
-
-<p align="center"><em>政府拟改变家庭服务模式 为有需要家庭协调全面支援</em></p>
+平价课本分享计划44周年 助家庭减轻负担也助环保 政府拟改变家庭服务模式 为有需要家庭协调全面支援
 
 约600名义工参与活动。其中100人来自新加坡国立大学协会和国大，包括校友、家属和在籍学生，协助包装和分发佳节礼包。
 
@@ -460,6 +3252,286 @@ KGS市场主管涂骏杰（35岁）说，榜鹅是全岛电子垃圾回收重量
 
 西南区市长 刘燕玲 为活动主持推介仪式。刘燕玲也是文化、社区及青年部兼能源、贸易及工业部高级政务部长。她致辞时说：“‘欢庆佳节在西南’体现社区互相关怀的精神，看到来自国大不同世代的学生与青年制服团体合作服务社区，令人感到欣慰。无论年龄或背景，每个人都能为提升社会福祉作出贡献。”
 
+订户登录后，即可阅读全文
+
+用户最爱
+
+*第一年$59.40，第二年起每年$118.80
+
+立即解锁
+
+可随时退订
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/tag-icon-DBg1OUV_.webp?w=1200&ssl=1&quality=75" alt="Image 18: tag icon"></div>
+
+<p align="center"><em>Image 18: tag icon</em></p>
+
+弱势家庭 孩童 圣诞节 西南社理会 刘燕玲 傅海燕
+
+上一篇 亚细安偶戏协会成立20周年 新加坡举办研讨会与偶戏表演 下一篇 环保更便捷 预订免费邮袋 全国逾2万信箱星期一起可回收电子垃圾
+
+购买此文章
+
+<div align="center"><img src="https://www.zaobao.com.sg/assets/newspost-DRpGSKjh.svg" alt="Image 19"></div>
+
+<p align="center"><em>Image 19</em></p>
+
+热文推荐
+
+Ad [That "mucus" stuck in your throat may not be mucus at all Short of Breath Lately?](https://healthnationmonitor.com/us-adv-aff-01 "That \"mucus\" stuck in your throat may not be mucus at all")
+
+Undo
+
+Ad 3 Materials Oregon Officials Are Banning From Kitchens Kitchen Story Time Learn More
+
+Ad Custom portfolios just launched. Here's what makes it different Betterment
+
+Ad She Mixed Yogurt With This - Now She Can't Stop Losing Weight Women's Wellness Learn More
+
+Ad The Money Move Most People Skip (It's Not a Budget)Dow Janes Learn More
+
+Ad Black Friday Finds: Unbeatable Value on Temu TEMU Shop Now
+
+Ad Knee Braces Work From the Outside. This Works Inside DailyHealthDigital Learn More
+
+Ad Most People Refrigerate Bread. Bakers Do This Instead EverLoaf Shop Now
+
+Ad The First Trillionaire's Reading List: 5 Books He Says Everyone Should Know Blinkist Magazine
+
+Ad The Dalles: Plan Will Install Solar For $0 Cost If You Live In These Zip Codes Energy Bill Cruncher
+
+Ad What Happens When You Put Oil on Damp Skin Instead of Lotion naturalskinhealth
+
+Ad Blood Sugar Too High? This Biblical Drink Targets The Organ Most People Ignore Healthier Life Learn More
+
+推荐购买
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3a485db831466582f8a0b73cc5caee581c2372067d5d54143c88b659f425d5c6/7e1c3ddd-a4f2-4cfb-a3b0-cceb0652811f.jpg?w=1200&ssl=1&quality=75" alt="Image 22: 2027 Tabletop Calendar"></div>
+
+<p align="center"><em>Image 22: 2027 Tabletop Calendar</em></p>
+
+Midori
+
+$15.08
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/4c620b2d72dc39f4077ef4bf5a22fabb092179caeff28e62999d168659b06b05/c6dce8eb-56d1-42f9-9d60-41d54ccc39cd.jpg?w=1200&ssl=1&quality=75" alt="Image 23: Switch 2 The Legend of Zelda 40th Anniversary Edition"></div>
+
+<p align="center"><em>Image 23: Switch 2 The Legend of Zelda 40th Anniversary Edition</em></p>
+
+Nintendo
+
+Switch 2 The Legend of Zelda 40th Anniversary Edition
+
+$829.00
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3a0c0e0cf2aa01fe7442f998cface717f7b3934ccf7ebefe0cf1f324e2f5ab36/6b51c360-e93b-4266-8452-30fb68799a8c.jpg?w=1200&ssl=1&quality=75" alt="Image 24: UNO Rocket Shape Wireless Charger 25W"></div>
+
+<p align="center"><em>Image 24: UNO Rocket Shape Wireless Charger 25W</em></p>
+
+Ugreen
+
+UNO Rocket Shape Wireless Charger 25W
+
+$71.99
+
+$81.00 11% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/4b097e4e783bd35a5e017c7b9e9a5ce40097206542aa77d354c1d3e584182beb/6928afad-d190-419a-b805-60821db61dff.jpg?w=1200&ssl=1&quality=75" alt="Image 25: PartyBox Wireless Mic, Pack of 2"></div>
+
+<p align="center"><em>Image 25: PartyBox Wireless Mic, Pack of 2</em></p>
+
+JBL
+
+PartyBox Wireless Mic, Pack of 2
+
+$199.00
+
+$249.00 20% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/f2792e19c607b7afc8fbf0f212771c96b8be0d0841a8d06f4ea52c9005d10477/cd083071-db49-44cc-8077-2d6be783066c.jpg?w=1200&ssl=1&quality=75" alt="Image 26: Plush Bluetooth Speaker"></div>
+
+<p align="center"><em>Image 26: Plush Bluetooth Speaker</em></p>
+
+Thecoopidea
+
+$39.90
+
+$59.90 33% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/011f8900ad29e8be3fd37a5b8a3d70dc38baf6b814bccc77c8cf8c08f5ac0a34/e318c574-abfa-4630-8656-ed410a455b4d.jpg?w=1200&ssl=1&quality=75" alt="Image 27: Noise-Cancelling Earbuds WF-C710N"></div>
+
+<p align="center"><em>Image 27: Noise-Cancelling Earbuds WF-C710N</em></p>
+
+Sony
+
+Noise-Cancelling Earbuds WF-C710N
+
+$109.00
+
+$199.00 45% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/c99230cd95d711a7fc92f5f7961f3c1e30d6d27310511b9a029c8c336de10647/cc6b7326-c466-4b1a-9bc2-635e2a8a9693.png?w=1200&ssl=1&quality=75" alt="Image 28: Steam Mop"></div>
+
+<p align="center"><em>Image 28: Steam Mop</em></p>
+
+Shark
+
+$99.00
+
+$208.00 52% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/54c7ce3bb4b3f3e6098e3a9ed0248285984b161a6e2278a8f5795c1a4787e68d/03f623fd-9ede-4755-a007-9970cb726c55.jpg?w=1200&ssl=1&quality=75" alt="Image 29: Mini Food Processor"></div>
+
+<p align="center"><em>Image 29: Mini Food Processor</em></p>
+
+KitchenAid
+
+$154.00
+
+$179.00 14% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3ac0fef904a8cc1ca3f3da88fccf94aa919f2bdcdc708e536933b54c49634665/ed9e300d-5860-4008-a88b-ceb7dfb50ad2.jpg?w=1200&ssl=1&quality=75" alt="Image 30: Galaxy Watch Ultra 2"></div>
+
+<p align="center"><em>Image 30: Galaxy Watch Ultra 2</em></p>
+
+Samsung
+
+$741.00
+
+$988.00 25% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/ea7fd18b9330531777a655c317472e0d3f11e7756509c2335f65923a6835c3c6/03f847ce-9505-4ece-8861-8aca37e15d65.jpg?w=1200&ssl=1&quality=75" alt="Image 31: Heat Retention Mug with Lid"></div>
+
+<p align="center"><em>Image 31: Heat Retention Mug with Lid</em></p>
+
+Hario
+
+Heat Retention Mug with Lid
+
+$18.22
+
+$35.90 49% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/177cfe33a40629e40cc5371840d92f44bcb59c072936495f4692d1504e878ae8/abd82252-209f-4274-81c3-d03eb77888ae.jpg?w=1200&ssl=1&quality=75" alt="Image 32: Roasted Rosemary Turkey"></div>
+
+<p align="center"><em>Image 32: Roasted Rosemary Turkey</em></p>
+
+RedMart
+
+$69.25
+
+$76.95 10% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/c2488e93ccb1a0db98412a38ca293a23db0be1dd94f5e33f501a5a281b54b311/b969e1ca-5487-4410-99b7-5fa0d11213a1.jpg?w=1200&ssl=1&quality=75" alt="Image 33: Creami Ice Cream Maker"></div>
+
+<p align="center"><em>Image 33: Creami Ice Cream Maker</em></p>
+
+Ninja
+
+$299.00
+
+$408.00 27% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/9e9653314c743b319fd7fbedeb19d50b273aa2bfab5777277a35d080a4042ec1/d47b7377-8d20-4eeb-931c-536253055e5c.jpg?w=1200&ssl=1&quality=75" alt="Image 34: Dune: Exposures"></div>
+
+<p align="center"><em>Image 34: Dune: Exposures</em></p>
+
+Greig Fraser
+
+$61.24
+
+$107.95 43% off
+
+所有商品均由新报业媒体购物团队严选。若您通过我们的链接购买，我们可能会获得佣金收益。
+
+* 18分钟前 ## 一年风雨几多煎熬 “熬”当选2026年年度汉字 * 41分钟前 ## 香港接连发生网安事故 约600企业申请AI保安扫描 * 52分钟前 ## 美国清真寺枪击案后再爆冲突 右翼活动人士被拘留 * 53分钟前 ## 英语四级考翻译中国传统文化用语 考生大呼吃力 * 1小时前 ## 日中韩文化部长会议重启无期 城市间交流仍持续 * 1小时前 ## 【图集】霍启山大婚 李家超梁振英林郑月娥等人到贺
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/zbsg_banner/2026/11/e09208e9.gif?w=1200&ssl=1&quality=75" alt="Image 36: Subscription Promo"></div>
+
+<p align="center"><em>Image 36: Subscription Promo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/s3fs-public/2024-10/zaobao-active-aging-720x240.png?w=1200&ssl=1&quality=75" alt="Image 37: 壮龄go!"></div>
+
+<p align="center"><em>Image 37: 壮龄go!</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/s3fs-public/2024-06/lianhe-zaobao-club-720x240.png?w=1200&ssl=1&quality=75" alt="Image 38: Lianhe Zaobao Club"></div>
+
+<p align="center"><em>Image 38: Lianhe Zaobao Club</em></p>
+
+* 最新 * 新加坡 * 东南亚 * 国际 * 中国
+
+* 财经 * * 新加坡股市 * 新加坡财经 * 全球财经 * 中国财经 * 投资理财 * 房产 * 美国股市 * 中小企业 * 起步创新 * 财经人物
+
+* 言论 * * 社论 * 评论 * 交流站 * 漫画
+
+* 娱乐 * * 明星 * 影视 * 音乐 * 韩流 * 送礼
+
+* 生活 * * 壮龄go! * 特写 * 美食 * 旅行 * 文化艺术 * 人文史地 * 专栏 * @世代 * 生态与环保 * 时尚与美容 * 设计与家居 * 光影 * 科玩 * 科普 * 汽车 * 心事家事 * 精选 * 特辑 * 早报校园 * 热门 * 生活贴士 * 星座与生肖
+
+* 体育 * 视频 * * 新闻 * 娱乐 * 生活 * 系列节目 * 直播
+
+* 播客 * 互动新闻 * 专题 * 保健
+
+* 新明日报 * 早报俱乐部 * 电子报 * 国际版 * 中国版 * ENGLISH
+
+* 关于我们 * 关注我们 * 广告联络 * 加入我们 * 常见问题 * 联络我们 * 投函/投稿
+
+热线
+
+新报业媒体总机
+
+63196319
+
+订阅热线
+
+63883838
+
+早报广告联系
+
+新闻热线
+
+1800-7416388 或92288736
+
+* 新报业媒体网站 * 网络条款 * 个人资料保护声明 * 全检索 * ZShop集品店 * 海峡时报 * 商业时报
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/FooterLogo-DITbEuhX.webp?w=1200&ssl=1&quality=75" alt="Image 41: footer-logo"></div>
+
+<p align="center"><em>Image 41: footer-logo</em></p>
+
+MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com
+
+提醒：新加坡网络业者若未经许可，擅自引用本网内容将面对法律行动。
+
+第三方公司可能在早报网站宣传他们的产品或服务。不过您跟第三方公司的任何交易与早报网站无关，早报将不会对可能引起的任何损失负责。
+
+2.1.32
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/gift-close-Inroj-LA.webp?w=1200&ssl=1&quality=75" alt="Image 42: Close gift modal"></div>
+
+<p align="center"><em>Image 42: Close gift modal</em></p>
+
+订户专享 赠阅文章
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/gift-gray-S7WvrpKV.webp?w=1200&ssl=1&quality=75" alt="Image 43: Gift subscribe icon"></div>
+
+<p align="center"><em>Image 43: Gift subscribe icon</em></p>
+
+早报VIP会员登录后，即可使用此功能。
+
+登录
+
+立即订阅
+
+早报VIP会员每月可赠阅 5 篇订户专享文章。 了解更多
+
+<div align="center"><img src="https://i3.wp.com/t.co/1/i/adsct?w=1200&ssl=1&quality=75" alt="Image 45"></div>
+
+<p align="center"><em>Image 45</em></p>
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/1/i/adsct?w=1200&ssl=1&quality=75" alt="Image 46"></div>
+
+<p align="center"><em>Image 46</em></p>
+
 > 原文出處：[西南区7000户弱势家庭将获赠价值120元佳节礼包](https://www.zaobao.com.sg/news/singapore/story20261212-10143388)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
 
 
@@ -468,9 +3540,71 @@ KGS市场主管涂骏杰（35岁）说，榜鹅是全岛电子垃圾回收重量
 
 *2026-12-12 20:08*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdb1120e42c96b9fcb98acbaf8b0dfcb0ae3a2b97f90a08fa208ef4e815263f07%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="亚细安戏偶艺术研讨会星期六在新加坡华族文化中心举行，亚细安各国代表分享与探讨了不同形式传统偶戏的发展与趋势。图为公众参与尝试操纵木偶。 （邬福梁摄）"></div>
+简
 
-<p align="center"><em>亚细安戏偶艺术研讨会星期六在新加坡华族文化中心举行，亚细安各国代表分享与探讨了不同形式传统偶戏的发展与趋势。图为公众参与尝试操纵木偶。 （邬福梁摄）</em></p>
+繁
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=1200&ssl=1&quality=75" alt="Image 2: Zaobao"></div>
+
+<p align="center"><em>Image 2: Zaobao</em></p>
+
+早报俱乐部 电子报
+
+订阅
+
+* * *
+
+新加坡股市 新加坡财经 全球财经 中国财经 投资理财 房产 美国股市 中小企业 起步创新 财经人物
+
+社论 评论 交流站 漫画
+
+明星 影视 音乐 韩流 送礼
+
+壮龄go! 特写 美食 旅行 文化艺术 人文史地 专栏 @世代 生态与环保 时尚与美容 设计与家居 光影 科玩 科普 汽车 心事家事 精选 特辑 早报校园 热门 生活贴士 星座与生肖
+
+新闻 娱乐 生活 系列节目 直播
+
+特朗普
+
+发布/2026年12月12日 20:08
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/facebook-icon-Dq4ktqSN.webp?w=1200&ssl=1&quality=75" alt="Image 5: facebook"></div>
+
+<p align="center"><em>Image 5: facebook</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/twitter-icon-CNMwrHKe.webp?w=1200&ssl=1&quality=75" alt="Image 6: twitter"></div>
+
+<p align="center"><em>Image 6: twitter</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/telegram-icon-hsOK1GJu.webp?w=1200&ssl=1&quality=75" alt="Image 9: telegram"></div>
+
+<p align="center"><em>Image 9: telegram</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/email-icon-DyB-xr1c.webp?w=1200&ssl=1&quality=75" alt="Image 10: email"></div>
+
+<p align="center"><em>Image 10: email</em></p>
+
+小 标准 中 大
+
+设为谷歌新闻首选来源
+
+当旋转木马不再快乐 本地青少年偶剧探讨校园霸凌
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/3fa2133bbf74d78dc6ac2f96385b8066a66fca89898c413b3135bbf724d64246?w=1200&ssl=1&quality=75" alt="Image 12: 当旋转木马不再快乐 本地青少年偶剧探讨校园霸凌"></div>
+
+<p align="center"><em>Image 12: 当旋转木马不再快乐 本地青少年偶剧探讨校园霸凌</em></p>
+
+无线空间国际偶戏节10周年 《孟婆·汤》重塑经典叩问人生选择
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/cc7503e03a9dc11951362b9dbbc94b94692c5ca732276a793b79cc562f98e176?w=1200&ssl=1&quality=75" alt="Image 13: 无线空间国际偶戏节10周年 《孟婆·汤》重塑经典叩问人生选择"></div>
+
+<p align="center"><em>Image 13: 无线空间国际偶戏节10周年 《孟婆·汤》重塑经典叩问人生选择</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/db1120e42c96b9fcb98acbaf8b0dfcb0ae3a2b97f90a08fa208ef4e815263f07?w=1200&ssl=1&quality=75" alt="Image 14: 亚细安戏偶艺术研讨会星期六在新加坡华族文化中心举行，亚细安各国代表分享与探讨了不同形式传统偶戏的发展与趋势。图为公众参与尝试操纵木偶。 （邬福梁摄）"></div>
+
+<p align="center"><em>Image 14: 亚细安戏偶艺术研讨会星期六在新加坡华族文化中心举行，亚细安各国代表分享与探讨了不同形式传统偶戏的发展与趋势。图为公众参与尝试操纵木偶。 （邬福梁摄）</em></p>
+
+亚细安戏偶艺术研讨会星期六在新加坡华族文化中心举行，亚细安各国代表分享与探讨了不同形式传统偶戏的发展与趋势。图为公众参与尝试操纵木偶。 （邬福梁摄）
 
 从布袋戏、皮影戏，到杖头木偶、提线木偶，亚细安各国的专家、学者及从业者齐聚新加坡，呈献不同形式的传统偶戏，让公众欣赏各国独特的民间艺术，也有机会亲自尝试操作木偶，体验这门传统艺术的魅力。
 
@@ -482,19 +3616,293 @@ KGS市场主管涂骏杰（35岁）说，榜鹅是全岛电子垃圾回收重量
 
 亚细安国家的偶戏种类极为丰富，有皮影戏、杖头木偶、铁枝木偶、水木偶、现代木偶；印尼的哇央偶戏（wayang）则涵盖皮影戏、布袋戏等。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3fa2133bbf74d78dc6ac2f96385b8066a66fca89898c413b3135bbf724d64246&q=75" alt="当旋转木马不再快乐 本地青少年偶剧探讨校园霸凌"></div>
-
-<p align="center"><em>当旋转木马不再快乐 本地青少年偶剧探讨校园霸凌</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcc7503e03a9dc11951362b9dbbc94b94692c5ca732276a793b79cc562f98e176&q=75" alt="无线空间国际偶戏节10周年 《孟婆·汤》重塑经典叩问人生选择"></div>
-
-<p align="center"><em>无线空间国际偶戏节10周年 《孟婆·汤》重塑经典叩问人生选择</em></p>
+当旋转木马不再快乐 本地青少年偶剧探讨校园霸凌 无线空间国际偶戏节10周年 《孟婆·汤》重塑经典叩问人生选择
 
 新加坡除了闽南语、潮州语、琼州语的传统木偶外，还有提线木偶团、猴纸剧坊、十指班、福建提线木偶戏等等。
 
 蔡曙鹏强调：“传统艺术要有未来，不能只依靠怀旧与保护，更需要创新与发展；不能只停留在前人的成就，更需要年轻一代的参与和创造。我们既要珍惜祖辈留下来的文化瑰宝，也要勇于探索新的表现形式、创作语言与传播方式，让传统与现代相互对话，让古老的艺术在新时代焕发新的光彩。”
 
 他希望，这次研讨会能成为区域合作的新起点，为各国偶戏艺术家、研究人员、文化机构及年轻一代创造更多交流机会，让偶戏继续成为连接各国人民，促进文化理解的重要桥梁。
+
+订户登录后，即可阅读全文
+
+用户最爱
+
+*第一年$59.40，第二年起每年$118.80
+
+立即解锁
+
+可随时退订
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/tag-icon-DBg1OUV_.webp?w=1200&ssl=1&quality=75" alt="Image 18: tag icon"></div>
+
+<p align="center"><em>Image 18: tag icon</em></p>
+
+艺术 传统艺术 新加坡华族文化中心 亚细安 文化、社区及青年部
+
+上一篇 本地废料管理公司推全员分红 50名客工人人有份 下一篇 西南区7000户弱势家庭将获赠价值120元佳节礼包
+
+购买此文章
+
+<div align="center"><img src="https://www.zaobao.com.sg/assets/newspost-DRpGSKjh.svg" alt="Image 19"></div>
+
+<p align="center"><em>Image 19</em></p>
+
+热文推荐
+
+Ad 3 Materials Oregon Officials Are Banning From Kitchens Kitchen Story Time Learn More
+
+Undo
+
+Ad It's Not About Smoking! US Top Pulmonologist Ties Shortness Of Breath To 1 Thing You'd Never Guess Short of Breath Lately?
+
+Ad Everything Must Go At Temu Now TEMU Shop Now
+
+Ad Some Timeshare Resorts Quietly Refunding Owners - Is Yours On the List?SilverPenny Learn More
+
+Ad Women Over 60 Who Hold Their Purse on Their Lap at Lunch Are Turning to a 10-Minute Routine SculptHer
+
+Ad Dad Slept 9 Hours in a Hotel Bed. Then I Read the Pillowcase Tag.Brand New Sheets Learn More
+
+Ad Facing Dentures? There's a 3rd Option Nobody Mentions Oralux Learn More
+
+Ad No Monthly Payments - The New Way To Tap Home Equity - Way Easier Than HELOC Top Loans Today Learn More
+
+Ad Don't Combine Yogurt With This (Unless You Want to Drop Pounds Fast)Women's Wellness Learn More
+
+Ad The Money Move Most People Skip (It's Not a Budget)Dow Janes Learn More
+
+Ad The Dalles: Plan Will Install Solar For $0 Cost If You Live In These Zip Codes Energy Bill Cruncher
+
+Ad The Ultra-Soft Waffle Sweatshirt Loved by Thousands of Men Harrison & Brooks Shop Now
+
+推荐购买
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3a485db831466582f8a0b73cc5caee581c2372067d5d54143c88b659f425d5c6/7e1c3ddd-a4f2-4cfb-a3b0-cceb0652811f.jpg?w=1200&ssl=1&quality=75" alt="Image 22: 2027 Tabletop Calendar"></div>
+
+<p align="center"><em>Image 22: 2027 Tabletop Calendar</em></p>
+
+Midori
+
+$15.08
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/4c620b2d72dc39f4077ef4bf5a22fabb092179caeff28e62999d168659b06b05/c6dce8eb-56d1-42f9-9d60-41d54ccc39cd.jpg?w=1200&ssl=1&quality=75" alt="Image 23: Switch 2 The Legend of Zelda 40th Anniversary Edition"></div>
+
+<p align="center"><em>Image 23: Switch 2 The Legend of Zelda 40th Anniversary Edition</em></p>
+
+Nintendo
+
+Switch 2 The Legend of Zelda 40th Anniversary Edition
+
+$829.00
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3a0c0e0cf2aa01fe7442f998cface717f7b3934ccf7ebefe0cf1f324e2f5ab36/6b51c360-e93b-4266-8452-30fb68799a8c.jpg?w=1200&ssl=1&quality=75" alt="Image 24: UNO Rocket Shape Wireless Charger 25W"></div>
+
+<p align="center"><em>Image 24: UNO Rocket Shape Wireless Charger 25W</em></p>
+
+Ugreen
+
+UNO Rocket Shape Wireless Charger 25W
+
+$71.99
+
+$81.00 11% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/4b097e4e783bd35a5e017c7b9e9a5ce40097206542aa77d354c1d3e584182beb/6928afad-d190-419a-b805-60821db61dff.jpg?w=1200&ssl=1&quality=75" alt="Image 25: PartyBox Wireless Mic, Pack of 2"></div>
+
+<p align="center"><em>Image 25: PartyBox Wireless Mic, Pack of 2</em></p>
+
+JBL
+
+PartyBox Wireless Mic, Pack of 2
+
+$199.00
+
+$249.00 20% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/f2792e19c607b7afc8fbf0f212771c96b8be0d0841a8d06f4ea52c9005d10477/cd083071-db49-44cc-8077-2d6be783066c.jpg?w=1200&ssl=1&quality=75" alt="Image 26: Plush Bluetooth Speaker"></div>
+
+<p align="center"><em>Image 26: Plush Bluetooth Speaker</em></p>
+
+Thecoopidea
+
+$39.90
+
+$59.90 33% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/011f8900ad29e8be3fd37a5b8a3d70dc38baf6b814bccc77c8cf8c08f5ac0a34/e318c574-abfa-4630-8656-ed410a455b4d.jpg?w=1200&ssl=1&quality=75" alt="Image 27: Noise-Cancelling Earbuds WF-C710N"></div>
+
+<p align="center"><em>Image 27: Noise-Cancelling Earbuds WF-C710N</em></p>
+
+Sony
+
+Noise-Cancelling Earbuds WF-C710N
+
+$109.00
+
+$199.00 45% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/c99230cd95d711a7fc92f5f7961f3c1e30d6d27310511b9a029c8c336de10647/cc6b7326-c466-4b1a-9bc2-635e2a8a9693.png?w=1200&ssl=1&quality=75" alt="Image 28: Steam Mop"></div>
+
+<p align="center"><em>Image 28: Steam Mop</em></p>
+
+Shark
+
+$99.00
+
+$208.00 52% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/54c7ce3bb4b3f3e6098e3a9ed0248285984b161a6e2278a8f5795c1a4787e68d/03f623fd-9ede-4755-a007-9970cb726c55.jpg?w=1200&ssl=1&quality=75" alt="Image 29: Mini Food Processor"></div>
+
+<p align="center"><em>Image 29: Mini Food Processor</em></p>
+
+KitchenAid
+
+$154.00
+
+$179.00 14% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3ac0fef904a8cc1ca3f3da88fccf94aa919f2bdcdc708e536933b54c49634665/ed9e300d-5860-4008-a88b-ceb7dfb50ad2.jpg?w=1200&ssl=1&quality=75" alt="Image 30: Galaxy Watch Ultra 2"></div>
+
+<p align="center"><em>Image 30: Galaxy Watch Ultra 2</em></p>
+
+Samsung
+
+$741.00
+
+$988.00 25% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/ea7fd18b9330531777a655c317472e0d3f11e7756509c2335f65923a6835c3c6/03f847ce-9505-4ece-8861-8aca37e15d65.jpg?w=1200&ssl=1&quality=75" alt="Image 31: Heat Retention Mug with Lid"></div>
+
+<p align="center"><em>Image 31: Heat Retention Mug with Lid</em></p>
+
+Hario
+
+Heat Retention Mug with Lid
+
+$18.22
+
+$35.90 49% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/177cfe33a40629e40cc5371840d92f44bcb59c072936495f4692d1504e878ae8/abd82252-209f-4274-81c3-d03eb77888ae.jpg?w=1200&ssl=1&quality=75" alt="Image 32: Roasted Rosemary Turkey"></div>
+
+<p align="center"><em>Image 32: Roasted Rosemary Turkey</em></p>
+
+RedMart
+
+$69.25
+
+$76.95 10% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/c2488e93ccb1a0db98412a38ca293a23db0be1dd94f5e33f501a5a281b54b311/b969e1ca-5487-4410-99b7-5fa0d11213a1.jpg?w=1200&ssl=1&quality=75" alt="Image 33: Creami Ice Cream Maker"></div>
+
+<p align="center"><em>Image 33: Creami Ice Cream Maker</em></p>
+
+Ninja
+
+$299.00
+
+$408.00 27% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/9e9653314c743b319fd7fbedeb19d50b273aa2bfab5777277a35d080a4042ec1/d47b7377-8d20-4eeb-931c-536253055e5c.jpg?w=1200&ssl=1&quality=75" alt="Image 34: Dune: Exposures"></div>
+
+<p align="center"><em>Image 34: Dune: Exposures</em></p>
+
+Greig Fraser
+
+$61.24
+
+$107.95 43% off
+
+所有商品均由新报业媒体购物团队严选。若您通过我们的链接购买，我们可能会获得佣金收益。
+
+* 18分钟前 ## 一年风雨几多煎熬 “熬”当选2026年年度汉字 * 41分钟前 ## 香港接连发生网安事故 约600企业申请AI保安扫描 * 52分钟前 ## 美国清真寺枪击案后再爆冲突 右翼活动人士被拘留 * 53分钟前 ## 英语四级考翻译中国传统文化用语 考生大呼吃力 * 1小时前 ## 日中韩文化部长会议重启无期 城市间交流仍持续 * 1小时前 ## 【图集】霍启山大婚 李家超梁振英林郑月娥等人到贺
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/zbsg_banner/2026/11/e09208e9.gif?w=1200&ssl=1&quality=75" alt="Image 36: Subscription Promo"></div>
+
+<p align="center"><em>Image 36: Subscription Promo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/s3fs-public/2024-10/zaobao-active-aging-720x240.png?w=1200&ssl=1&quality=75" alt="Image 37: 壮龄go!"></div>
+
+<p align="center"><em>Image 37: 壮龄go!</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/s3fs-public/2024-06/lianhe-zaobao-club-720x240.png?w=1200&ssl=1&quality=75" alt="Image 38: Lianhe Zaobao Club"></div>
+
+<p align="center"><em>Image 38: Lianhe Zaobao Club</em></p>
+
+* 最新 * 新加坡 * 东南亚 * 国际 * 中国
+
+* 财经 * * 新加坡股市 * 新加坡财经 * 全球财经 * 中国财经 * 投资理财 * 房产 * 美国股市 * 中小企业 * 起步创新 * 财经人物
+
+* 言论 * * 社论 * 评论 * 交流站 * 漫画
+
+* 娱乐 * * 明星 * 影视 * 音乐 * 韩流 * 送礼
+
+* 生活 * * 壮龄go! * 特写 * 美食 * 旅行 * 文化艺术 * 人文史地 * 专栏 * @世代 * 生态与环保 * 时尚与美容 * 设计与家居 * 光影 * 科玩 * 科普 * 汽车 * 心事家事 * 精选 * 特辑 * 早报校园 * 热门 * 生活贴士 * 星座与生肖
+
+* 体育 * 视频 * * 新闻 * 娱乐 * 生活 * 系列节目 * 直播
+
+* 播客 * 互动新闻 * 专题 * 保健
+
+* 新明日报 * 早报俱乐部 * 电子报 * 国际版 * 中国版 * ENGLISH
+
+* 关于我们 * 关注我们 * 广告联络 * 加入我们 * 常见问题 * 联络我们 * 投函/投稿
+
+热线
+
+新报业媒体总机
+
+63196319
+
+订阅热线
+
+63883838
+
+早报广告联系
+
+新闻热线
+
+1800-7416388 或92288736
+
+* 新报业媒体网站 * 网络条款 * 个人资料保护声明 * 全检索 * ZShop集品店 * 海峡时报 * 商业时报
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/FooterLogo-DITbEuhX.webp?w=1200&ssl=1&quality=75" alt="Image 41: footer-logo"></div>
+
+<p align="center"><em>Image 41: footer-logo</em></p>
+
+MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com
+
+提醒：新加坡网络业者若未经许可，擅自引用本网内容将面对法律行动。
+
+第三方公司可能在早报网站宣传他们的产品或服务。不过您跟第三方公司的任何交易与早报网站无关，早报将不会对可能引起的任何损失负责。
+
+2.1.32
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/gift-close-Inroj-LA.webp?w=1200&ssl=1&quality=75" alt="Image 42: Close gift modal"></div>
+
+<p align="center"><em>Image 42: Close gift modal</em></p>
+
+订户专享 赠阅文章
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/gift-gray-S7WvrpKV.webp?w=1200&ssl=1&quality=75" alt="Image 43: Gift subscribe icon"></div>
+
+<p align="center"><em>Image 43: Gift subscribe icon</em></p>
+
+早报VIP会员登录后，即可使用此功能。
+
+登录
+
+立即订阅
+
+早报VIP会员每月可赠阅 5 篇订户专享文章。 了解更多
+
+<div align="center"><img src="https://i3.wp.com/t.co/1/i/adsct?w=1200&ssl=1&quality=75" alt="Image 45"></div>
+
+<p align="center"><em>Image 45</em></p>
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/1/i/adsct?w=1200&ssl=1&quality=75" alt="Image 46"></div>
+
+<p align="center"><em>Image 46</em></p>
 
 > 原文出處：[亚细安偶戏协会成立20周年 新加坡举办研讨会与偶戏表演](https://www.zaobao.com.sg/news/singapore/story20261212-10145250)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
 
@@ -504,9 +3912,65 @@ KGS市场主管涂骏杰（35岁）说，榜鹅是全岛电子垃圾回收重量
 
 *2026-12-13 12:37*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fac2e81b96011917ad926bd8c50b743c5318215ac495bbc1b6fc1bd3a35ed35af%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="香港最近接连发生多起大规模网络攻击事件，影响逾百万市民的个人资料。图为12月10日，香港警方直升机在城市天际线前飞行。 （法新社）"></div>
+简
 
-<p align="center"><em>香港最近接连发生多起大规模网络攻击事件，影响逾百万市民的个人资料。图为12月10日，香港警方直升机在城市天际线前飞行。 （法新社）</em></p>
+繁
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=1200&ssl=1&quality=75" alt="Image 2: Zaobao"></div>
+
+<p align="center"><em>Image 2: Zaobao</em></p>
+
+早报俱乐部 电子报
+
+订阅
+
+* * *
+
+新加坡股市 新加坡财经 全球财经 中国财经 投资理财 房产 美国股市 中小企业 起步创新 财经人物
+
+社论 评论 交流站 漫画
+
+明星 影视 音乐 韩流 送礼
+
+壮龄go! 特写 美食 旅行 文化艺术 人文史地 专栏 @世代 生态与环保 时尚与美容 设计与家居 光影 科玩 科普 汽车 心事家事 精选 特辑 早报校园 热门 生活贴士 星座与生肖
+
+新闻 娱乐 生活 系列节目 直播
+
+民生民声
+
+发布/2026年12月13日 12:37
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/facebook-icon-Dq4ktqSN.webp?w=1200&ssl=1&quality=75" alt="Image 5: facebook"></div>
+
+<p align="center"><em>Image 5: facebook</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/twitter-icon-CNMwrHKe.webp?w=1200&ssl=1&quality=75" alt="Image 6: twitter"></div>
+
+<p align="center"><em>Image 6: twitter</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/telegram-icon-hsOK1GJu.webp?w=1200&ssl=1&quality=75" alt="Image 9: telegram"></div>
+
+<p align="center"><em>Image 9: telegram</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/email-icon-DyB-xr1c.webp?w=1200&ssl=1&quality=75" alt="Image 10: email"></div>
+
+<p align="center"><em>Image 10: email</em></p>
+
+小 标准 中 大
+
+设为谷歌新闻首选来源
+
+香港遭受前所未有网络攻击 港府推18项措施应对
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e003df13c0496dd6f7706ee8366ce8be0e90ae95697bacedd45888dd363d3dde?w=1200&ssl=1&quality=75" alt="Image 12: 香港遭受前所未有网络攻击 港府推18项措施应对"></div>
+
+<p align="center"><em>Image 12: 香港遭受前所未有网络攻击 港府推18项措施应对</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ac2e81b96011917ad926bd8c50b743c5318215ac495bbc1b6fc1bd3a35ed35af?w=1200&ssl=1&quality=75" alt="Image 13: 香港最近接连发生多起大规模网络攻击事件，影响逾百万市民的个人资料。图为12月10日，香港警方直升机在城市天际线前飞行。 （法新社）"></div>
+
+<p align="center"><em>Image 13: 香港最近接连发生多起大规模网络攻击事件，影响逾百万市民的个人资料。图为12月10日，香港警方直升机在城市天际线前飞行。 （法新社）</em></p>
+
+香港最近接连发生多起大规模网络攻击事件，影响逾百万市民的个人资料。图为12月10日，香港警方直升机在城市天际线前飞行。 （法新社）
 
 香港近期接连发生机构网络安全事故，特区政府推出人工智能（AI）保安扫描计划，截至星期六（12日）已接获约600家企业申请。港府也要求各政策局和部门建立加密资产清单，为日后过渡至后量子密码学作准备。
 
@@ -518,11 +3982,289 @@ KGS市场主管涂骏杰（35岁）说，榜鹅是全岛电子垃圾回收重量
 
 美国国家标准与技术研究院（NIST）解释，后量子密码学（Post-Quantum Cryptography）是旨在抵御未来量子电脑攻击的密码算法，以保护电子信息安全。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe003df13c0496dd6f7706ee8366ce8be0e90ae95697bacedd45888dd363d3dde&q=75" alt="香港遭受前所未有网络攻击 港府推18项措施应对"></div>
-
-<p align="center"><em>香港遭受前所未有网络攻击 港府推18项措施应对</em></p>
+香港遭受前所未有网络攻击 港府推18项措施应对
 
 对于未来可能出现的网络攻击，孙东说，港府已要求各政策局和部门，为各自系统建立加密资产清单，盘点目前所用的加密技术依赖关系，并已开始考虑分阶段有序将系统过渡至后量子密码学。创科署将成立的“前沿科技专组”，会将相关问题作为最紧急的议题，推动技术发展。
+
+订户登录后，即可阅读全文
+
+用户最爱
+
+*第一年$59.40，第二年起每年$118.80
+
+立即解锁
+
+可随时退订
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/tag-icon-DBg1OUV_.webp?w=1200&ssl=1&quality=75" alt="Image 16: tag icon"></div>
+
+<p align="center"><em>Image 16: tag icon</em></p>
+
+香港特区政府 网络安全
+
+上一篇 英语四级考翻译中国传统文化用语 考生大呼吃力
+
+购买此文章
+
+<div align="center"><img src="https://www.zaobao.com.sg/assets/newspost-DRpGSKjh.svg" alt="Image 17"></div>
+
+<p align="center"><em>Image 17</em></p>
+
+热文推荐
+
+Ad Never Smoked? Pulmonologist Ties Breath Trouble To One Odd Cause.Lung Health Today
+
+Undo
+
+Ad The One Emergency Item Every Outdoor Enthusiast Should Carry Zekear Shop Now
+
+Ad Stacking Pillows to Read in Bed? Try One With Armrests TopGadgetlife Learn More
+
+Ad Ultra-Soft Cashmere Sweatshirt Loved by Thousands of Men Harrison & Brooks Shop Now
+
+Ad Most People Refrigerate Bread. Bakers Do This Instead EverLoaf Shop Now
+
+Ad The Real Reason This Knife Maker Is Closing After 55 Years (It's Not His Age)Sakura Knives Learn More
+
+Ad Women Over 60 Who Hold Their Purse on Their Lap at Lunch Are Turning to a 10-Minute Routine SculptHer
+
+Ad [That "mucus" stuck in your throat may not be mucus at all Lungs Feeling Heavy?](https://dailyhealthperspective.com/dailynotes-l01 "That \"mucus\" stuck in your throat may not be mucus at all")
+
+Ad Men can't get enough of these westmontys Shop Now
+
+Ad Ultra-Soft Cashmere Polo Sweatshirt Loved by Thousands of Men Pacrata Shop Now
+
+Ad Neuropathy is not from Low Vitamin B. Meet the Real Enemy of Neuropathy FootRenew Learn More
+
+Ad Americans Over 45 Are Retiring Their Piles of Reading Glasses for This One Multi-Focus Pair BlueLume Glasses Learn More
+
+推荐购买
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3a485db831466582f8a0b73cc5caee581c2372067d5d54143c88b659f425d5c6/7e1c3ddd-a4f2-4cfb-a3b0-cceb0652811f.jpg?w=1200&ssl=1&quality=75" alt="Image 20: 2027 Tabletop Calendar"></div>
+
+<p align="center"><em>Image 20: 2027 Tabletop Calendar</em></p>
+
+Midori
+
+$15.08
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/4c620b2d72dc39f4077ef4bf5a22fabb092179caeff28e62999d168659b06b05/c6dce8eb-56d1-42f9-9d60-41d54ccc39cd.jpg?w=1200&ssl=1&quality=75" alt="Image 21: Switch 2 The Legend of Zelda 40th Anniversary Edition"></div>
+
+<p align="center"><em>Image 21: Switch 2 The Legend of Zelda 40th Anniversary Edition</em></p>
+
+Nintendo
+
+Switch 2 The Legend of Zelda 40th Anniversary Edition
+
+$829.00
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3a0c0e0cf2aa01fe7442f998cface717f7b3934ccf7ebefe0cf1f324e2f5ab36/6b51c360-e93b-4266-8452-30fb68799a8c.jpg?w=1200&ssl=1&quality=75" alt="Image 22: UNO Rocket Shape Wireless Charger 25W"></div>
+
+<p align="center"><em>Image 22: UNO Rocket Shape Wireless Charger 25W</em></p>
+
+Ugreen
+
+UNO Rocket Shape Wireless Charger 25W
+
+$71.99
+
+$81.00 11% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/4b097e4e783bd35a5e017c7b9e9a5ce40097206542aa77d354c1d3e584182beb/6928afad-d190-419a-b805-60821db61dff.jpg?w=1200&ssl=1&quality=75" alt="Image 23: PartyBox Wireless Mic, Pack of 2"></div>
+
+<p align="center"><em>Image 23: PartyBox Wireless Mic, Pack of 2</em></p>
+
+JBL
+
+PartyBox Wireless Mic, Pack of 2
+
+$199.00
+
+$249.00 20% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/f2792e19c607b7afc8fbf0f212771c96b8be0d0841a8d06f4ea52c9005d10477/cd083071-db49-44cc-8077-2d6be783066c.jpg?w=1200&ssl=1&quality=75" alt="Image 24: Plush Bluetooth Speaker"></div>
+
+<p align="center"><em>Image 24: Plush Bluetooth Speaker</em></p>
+
+Thecoopidea
+
+$39.90
+
+$59.90 33% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/011f8900ad29e8be3fd37a5b8a3d70dc38baf6b814bccc77c8cf8c08f5ac0a34/e318c574-abfa-4630-8656-ed410a455b4d.jpg?w=1200&ssl=1&quality=75" alt="Image 25: Noise-Cancelling Earbuds WF-C710N"></div>
+
+<p align="center"><em>Image 25: Noise-Cancelling Earbuds WF-C710N</em></p>
+
+Sony
+
+Noise-Cancelling Earbuds WF-C710N
+
+$109.00
+
+$199.00 45% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/c99230cd95d711a7fc92f5f7961f3c1e30d6d27310511b9a029c8c336de10647/cc6b7326-c466-4b1a-9bc2-635e2a8a9693.png?w=1200&ssl=1&quality=75" alt="Image 26: Steam Mop"></div>
+
+<p align="center"><em>Image 26: Steam Mop</em></p>
+
+Shark
+
+$99.00
+
+$208.00 52% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/54c7ce3bb4b3f3e6098e3a9ed0248285984b161a6e2278a8f5795c1a4787e68d/03f623fd-9ede-4755-a007-9970cb726c55.jpg?w=1200&ssl=1&quality=75" alt="Image 27: Mini Food Processor"></div>
+
+<p align="center"><em>Image 27: Mini Food Processor</em></p>
+
+KitchenAid
+
+$154.00
+
+$179.00 14% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3ac0fef904a8cc1ca3f3da88fccf94aa919f2bdcdc708e536933b54c49634665/ed9e300d-5860-4008-a88b-ceb7dfb50ad2.jpg?w=1200&ssl=1&quality=75" alt="Image 28: Galaxy Watch Ultra 2"></div>
+
+<p align="center"><em>Image 28: Galaxy Watch Ultra 2</em></p>
+
+Samsung
+
+$741.00
+
+$988.00 25% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/ea7fd18b9330531777a655c317472e0d3f11e7756509c2335f65923a6835c3c6/03f847ce-9505-4ece-8861-8aca37e15d65.jpg?w=1200&ssl=1&quality=75" alt="Image 29: Heat Retention Mug with Lid"></div>
+
+<p align="center"><em>Image 29: Heat Retention Mug with Lid</em></p>
+
+Hario
+
+Heat Retention Mug with Lid
+
+$18.22
+
+$35.90 49% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/177cfe33a40629e40cc5371840d92f44bcb59c072936495f4692d1504e878ae8/abd82252-209f-4274-81c3-d03eb77888ae.jpg?w=1200&ssl=1&quality=75" alt="Image 30: Roasted Rosemary Turkey"></div>
+
+<p align="center"><em>Image 30: Roasted Rosemary Turkey</em></p>
+
+RedMart
+
+$69.25
+
+$76.95 10% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/c2488e93ccb1a0db98412a38ca293a23db0be1dd94f5e33f501a5a281b54b311/b969e1ca-5487-4410-99b7-5fa0d11213a1.jpg?w=1200&ssl=1&quality=75" alt="Image 31: Creami Ice Cream Maker"></div>
+
+<p align="center"><em>Image 31: Creami Ice Cream Maker</em></p>
+
+Ninja
+
+$299.00
+
+$408.00 27% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/9e9653314c743b319fd7fbedeb19d50b273aa2bfab5777277a35d080a4042ec1/d47b7377-8d20-4eeb-931c-536253055e5c.jpg?w=1200&ssl=1&quality=75" alt="Image 32: Dune: Exposures"></div>
+
+<p align="center"><em>Image 32: Dune: Exposures</em></p>
+
+Greig Fraser
+
+$61.24
+
+$107.95 43% off
+
+所有商品均由新报业媒体购物团队严选。若您通过我们的链接购买，我们可能会获得佣金收益。
+
+* 13分钟前 ## 香港接连发生网安事故 约600企业申请AI保安扫描 * 23分钟前 ## 美国清真寺枪击案后再爆冲突 右翼活动人士被拘留 * 25分钟前 ## 英语四级考翻译中国传统文化用语 考生大呼吃力 * 40分钟前 ## 日中韩文化部长会议重启无期 城市间交流仍持续 * 44分钟前 ## 【图集】霍启山大婚 李家超梁振英林郑月娥等人到贺 * 1小时前 ## 昔日师生如今成同事 工教院校友返母校传承育人精神
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/zbsg_banner/2026/11/e09208e9.gif?w=1200&ssl=1&quality=75" alt="Image 34: Subscription Promo"></div>
+
+<p align="center"><em>Image 34: Subscription Promo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/s3fs-public/2024-10/zaobao-active-aging-720x240.png?w=1200&ssl=1&quality=75" alt="Image 35: 壮龄go!"></div>
+
+<p align="center"><em>Image 35: 壮龄go!</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/s3fs-public/2024-06/lianhe-zaobao-club-720x240.png?w=1200&ssl=1&quality=75" alt="Image 36: Lianhe Zaobao Club"></div>
+
+<p align="center"><em>Image 36: Lianhe Zaobao Club</em></p>
+
+* 最新 * 新加坡 * 东南亚 * 国际 * 中国
+
+* 财经 * * 新加坡股市 * 新加坡财经 * 全球财经 * 中国财经 * 投资理财 * 房产 * 美国股市 * 中小企业 * 起步创新 * 财经人物
+
+* 言论 * * 社论 * 评论 * 交流站 * 漫画
+
+* 娱乐 * * 明星 * 影视 * 音乐 * 韩流 * 送礼
+
+* 生活 * * 壮龄go! * 特写 * 美食 * 旅行 * 文化艺术 * 人文史地 * 专栏 * @世代 * 生态与环保 * 时尚与美容 * 设计与家居 * 光影 * 科玩 * 科普 * 汽车 * 心事家事 * 精选 * 特辑 * 早报校园 * 热门 * 生活贴士 * 星座与生肖
+
+* 体育 * 视频 * * 新闻 * 娱乐 * 生活 * 系列节目 * 直播
+
+* 播客 * 互动新闻 * 专题 * 保健
+
+* 新明日报 * 早报俱乐部 * 电子报 * 国际版 * 中国版 * ENGLISH
+
+* 关于我们 * 关注我们 * 广告联络 * 加入我们 * 常见问题 * 联络我们 * 投函/投稿
+
+热线
+
+新报业媒体总机
+
+63196319
+
+订阅热线
+
+63883838
+
+早报广告联系
+
+新闻热线
+
+1800-7416388 或92288736
+
+* 新报业媒体网站 * 网络条款 * 个人资料保护声明 * 全检索 * ZShop集品店 * 海峡时报 * 商业时报
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/FooterLogo-DITbEuhX.webp?w=1200&ssl=1&quality=75" alt="Image 39: footer-logo"></div>
+
+<p align="center"><em>Image 39: footer-logo</em></p>
+
+MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com
+
+提醒：新加坡网络业者若未经许可，擅自引用本网内容将面对法律行动。
+
+第三方公司可能在早报网站宣传他们的产品或服务。不过您跟第三方公司的任何交易与早报网站无关，早报将不会对可能引起的任何损失负责。
+
+2.1.32
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/gift-close-Inroj-LA.webp?w=1200&ssl=1&quality=75" alt="Image 40: Close gift modal"></div>
+
+<p align="center"><em>Image 40: Close gift modal</em></p>
+
+订户专享 赠阅文章
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/gift-gray-S7WvrpKV.webp?w=1200&ssl=1&quality=75" alt="Image 41: Gift subscribe icon"></div>
+
+<p align="center"><em>Image 41: Gift subscribe icon</em></p>
+
+早报VIP会员登录后，即可使用此功能。
+
+登录
+
+立即订阅
+
+早报VIP会员每月可赠阅 5 篇订户专享文章。 了解更多
+
+<div align="center"><img src="https://i3.wp.com/t.co/1/i/adsct?w=1200&ssl=1&quality=75" alt="Image 43"></div>
+
+<p align="center"><em>Image 43</em></p>
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/1/i/adsct?w=1200&ssl=1&quality=75" alt="Image 44"></div>
+
+<p align="center"><em>Image 44</em></p>
 
 > 原文出處：[香港接连发生网安事故 约600企业申请AI保安扫描](https://www.zaobao.com.sg/news/china/story20261213-10147091)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
 
@@ -532,9 +4274,53 @@ KGS市场主管涂骏杰（35岁）说，榜鹅是全岛电子垃圾回收重量
 
 *2026-12-13 12:25*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75)
+简
 
-英语四级考翻译中国传统文化用语 考生大呼吃力
+繁
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=1200&ssl=1&quality=75" alt="Image 1: Zaobao"></div>
+
+<p align="center"><em>Image 1: Zaobao</em></p>
+
+早报俱乐部 电子报
+
+订阅
+
+* * *
+
+新加坡股市 新加坡财经 全球财经 中国财经 投资理财 房产 美国股市 中小企业 起步创新 财经人物
+
+社论 评论 交流站 漫画
+
+明星 影视 音乐 韩流 送礼
+
+壮龄go! 特写 美食 旅行 文化艺术 人文史地 专栏 @世代 生态与环保 时尚与美容 设计与家居 光影 科玩 科普 汽车 心事家事 精选 特辑 早报校园 热门 生活贴士 星座与生肖
+
+新闻 娱乐 生活 系列节目 直播
+
+以色列大选
+
+发布/2026年12月13日 12:25
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/facebook-icon-Dq4ktqSN.webp?w=1200&ssl=1&quality=75" alt="Image 4: facebook"></div>
+
+<p align="center"><em>Image 4: facebook</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/twitter-icon-CNMwrHKe.webp?w=1200&ssl=1&quality=75" alt="Image 5: twitter"></div>
+
+<p align="center"><em>Image 5: twitter</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/telegram-icon-hsOK1GJu.webp?w=1200&ssl=1&quality=75" alt="Image 8: telegram"></div>
+
+<p align="center"><em>Image 8: telegram</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/email-icon-DyB-xr1c.webp?w=1200&ssl=1&quality=75" alt="Image 9: email"></div>
+
+<p align="center"><em>Image 9: email</em></p>
+
+小 标准 中 大
+
+设为谷歌新闻首选来源
 
 今年的中国英语四级考试中，出现许多需要翻译的中国传统文化特色用语，令不少考生大呼吃力。
 
@@ -546,9 +4332,299 @@ KGS市场主管涂骏杰（35岁）说，榜鹅是全岛电子垃圾回收重量
 
 考后有教育博主分享参考译法，指“月老”可译作“Matchmaker”，“三个臭皮匠，顶个诸葛亮”则可用“Two heads are better than one”对应。
 
-日中韩文化部长会议重启无期 城市间交流仍持续
+订户登录后，即可阅读全文
 
-香港接连发生网安事故 约600企业申请AI保安扫描
+用户最爱
+
+*第一年$59.40，第二年起每年$118.80
+
+立即解锁
+
+可随时退订
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/tag-icon-DBg1OUV_.webp?w=1200&ssl=1&quality=75" alt="Image 11: tag icon"></div>
+
+<p align="center"><em>Image 11: tag icon</em></p>
+
+考试 翻译
+
+上一篇 日中韩文化部长会议重启无期 城市间交流仍持续
+
+购买此文章
+
+<div align="center"><img src="https://www.zaobao.com.sg/assets/newspost-DRpGSKjh.svg" alt="Image 12"></div>
+
+<p align="center"><em>Image 12</em></p>
+
+热文推荐
+
+Ad Timeshare Resorts Forced To Refund Owners - Is Yours On the List?SilverPenny Learn More
+
+Undo
+
+Ad No Monthly Payments - The New Way To Tap Home Equity - Way Easier Than HELOC Top Loans Today Learn More
+
+Ad South Carolina Is Cracking Down On Toxic Cookware - Here's The Safe Alternative Kitchen Story Time Learn More
+
+Ad It's Not About Smoking! US Top Pulmonologist Ties Shortness Of Breath To 1 Thing You'd Never Guess Short of Breath Lately?
+
+Ad Doctor reveals one tasty food that “forces” fat into energy Fresh Clay Logic
+
+Ad Everything Must Go At Temu Now TEMU Shop Now
+
+Ad [North Charleston: Unsold Rings Are Almost Given Away [Closing Sale]Maggie Jewelry Learn More](https://tracking.maggie-jewelry.com/cf/r/6af2f4f312ec2fe437b7c153 "North Charleston: Unsold Rings Are Almost Given Away [Closing Sale]")
+
+Ad The Real Reason This Knife Maker Is Closing After 55 Years (It's Not His Age)Sakura Knives Learn More
+
+Ad South Carolina: Program Gives New Roofs For $0 Out of Pocket in These Zip Codes Fetchapro Read More
+
+Ad Neurologists Studied Sharp-Minded Seniors Over 73. They All Do 1 Thing in Common Pure Alder Labs
+
+Ad Buffett's Real Edge Isn't Money. It's His 5-Hour Rule.Blinkist Magazine
+
+Ad Pay Off Credit Card Debt Without a Loan Weekly Financial Solutions Learn More
+
+推荐购买
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3a485db831466582f8a0b73cc5caee581c2372067d5d54143c88b659f425d5c6/7e1c3ddd-a4f2-4cfb-a3b0-cceb0652811f.jpg?w=1200&ssl=1&quality=75" alt="Image 15: 2027 Tabletop Calendar"></div>
+
+<p align="center"><em>Image 15: 2027 Tabletop Calendar</em></p>
+
+Midori
+
+$15.08
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/4c620b2d72dc39f4077ef4bf5a22fabb092179caeff28e62999d168659b06b05/c6dce8eb-56d1-42f9-9d60-41d54ccc39cd.jpg?w=1200&ssl=1&quality=75" alt="Image 16: Switch 2 The Legend of Zelda 40th Anniversary Edition"></div>
+
+<p align="center"><em>Image 16: Switch 2 The Legend of Zelda 40th Anniversary Edition</em></p>
+
+Nintendo
+
+Switch 2 The Legend of Zelda 40th Anniversary Edition
+
+$829.00
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3a0c0e0cf2aa01fe7442f998cface717f7b3934ccf7ebefe0cf1f324e2f5ab36/6b51c360-e93b-4266-8452-30fb68799a8c.jpg?w=1200&ssl=1&quality=75" alt="Image 17: UNO Rocket Shape Wireless Charger 25W"></div>
+
+<p align="center"><em>Image 17: UNO Rocket Shape Wireless Charger 25W</em></p>
+
+Ugreen
+
+UNO Rocket Shape Wireless Charger 25W
+
+$71.99
+
+$81.00 11% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/4b097e4e783bd35a5e017c7b9e9a5ce40097206542aa77d354c1d3e584182beb/6928afad-d190-419a-b805-60821db61dff.jpg?w=1200&ssl=1&quality=75" alt="Image 18: PartyBox Wireless Mic, Pack of 2"></div>
+
+<p align="center"><em>Image 18: PartyBox Wireless Mic, Pack of 2</em></p>
+
+JBL
+
+PartyBox Wireless Mic, Pack of 2
+
+$199.00
+
+$249.00 20% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/f2792e19c607b7afc8fbf0f212771c96b8be0d0841a8d06f4ea52c9005d10477/cd083071-db49-44cc-8077-2d6be783066c.jpg?w=1200&ssl=1&quality=75" alt="Image 19: Plush Bluetooth Speaker"></div>
+
+<p align="center"><em>Image 19: Plush Bluetooth Speaker</em></p>
+
+Thecoopidea
+
+$39.90
+
+$59.90 33% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/011f8900ad29e8be3fd37a5b8a3d70dc38baf6b814bccc77c8cf8c08f5ac0a34/e318c574-abfa-4630-8656-ed410a455b4d.jpg?w=1200&ssl=1&quality=75" alt="Image 20: Noise-Cancelling Earbuds WF-C710N"></div>
+
+<p align="center"><em>Image 20: Noise-Cancelling Earbuds WF-C710N</em></p>
+
+Sony
+
+Noise-Cancelling Earbuds WF-C710N
+
+$109.00
+
+$199.00 45% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/c99230cd95d711a7fc92f5f7961f3c1e30d6d27310511b9a029c8c336de10647/cc6b7326-c466-4b1a-9bc2-635e2a8a9693.png?w=1200&ssl=1&quality=75" alt="Image 21: Steam Mop"></div>
+
+<p align="center"><em>Image 21: Steam Mop</em></p>
+
+Shark
+
+$99.00
+
+$208.00 52% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/54c7ce3bb4b3f3e6098e3a9ed0248285984b161a6e2278a8f5795c1a4787e68d/03f623fd-9ede-4755-a007-9970cb726c55.jpg?w=1200&ssl=1&quality=75" alt="Image 22: Mini Food Processor"></div>
+
+<p align="center"><em>Image 22: Mini Food Processor</em></p>
+
+KitchenAid
+
+$154.00
+
+$179.00 14% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3ac0fef904a8cc1ca3f3da88fccf94aa919f2bdcdc708e536933b54c49634665/ed9e300d-5860-4008-a88b-ceb7dfb50ad2.jpg?w=1200&ssl=1&quality=75" alt="Image 23: Galaxy Watch Ultra 2"></div>
+
+<p align="center"><em>Image 23: Galaxy Watch Ultra 2</em></p>
+
+Samsung
+
+$741.00
+
+$988.00 25% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/ea7fd18b9330531777a655c317472e0d3f11e7756509c2335f65923a6835c3c6/03f847ce-9505-4ece-8861-8aca37e15d65.jpg?w=1200&ssl=1&quality=75" alt="Image 24: Heat Retention Mug with Lid"></div>
+
+<p align="center"><em>Image 24: Heat Retention Mug with Lid</em></p>
+
+Hario
+
+Heat Retention Mug with Lid
+
+$18.22
+
+$35.90 49% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/177cfe33a40629e40cc5371840d92f44bcb59c072936495f4692d1504e878ae8/abd82252-209f-4274-81c3-d03eb77888ae.jpg?w=1200&ssl=1&quality=75" alt="Image 25: Roasted Rosemary Turkey"></div>
+
+<p align="center"><em>Image 25: Roasted Rosemary Turkey</em></p>
+
+RedMart
+
+$69.25
+
+$76.95 10% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/c2488e93ccb1a0db98412a38ca293a23db0be1dd94f5e33f501a5a281b54b311/b969e1ca-5487-4410-99b7-5fa0d11213a1.jpg?w=1200&ssl=1&quality=75" alt="Image 26: Creami Ice Cream Maker"></div>
+
+<p align="center"><em>Image 26: Creami Ice Cream Maker</em></p>
+
+Ninja
+
+$299.00
+
+$408.00 27% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/9e9653314c743b319fd7fbedeb19d50b273aa2bfab5777277a35d080a4042ec1/d47b7377-8d20-4eeb-931c-536253055e5c.jpg?w=1200&ssl=1&quality=75" alt="Image 27: Dune: Exposures"></div>
+
+<p align="center"><em>Image 27: Dune: Exposures</em></p>
+
+Greig Fraser
+
+$61.24
+
+$107.95 43% off
+
+所有商品均由新报业媒体购物团队严选。若您通过我们的链接购买，我们可能会获得佣金收益。
+
+* 13分钟前 ## 香港接连发生网安事故 约600企业申请AI保安扫描 * 23分钟前 ## 美国清真寺枪击案后再爆冲突 右翼活动人士被拘留 * 25分钟前 ## 英语四级考翻译中国传统文化用语 考生大呼吃力 * 40分钟前 ## 日中韩文化部长会议重启无期 城市间交流仍持续 * 44分钟前 ## 【图集】霍启山大婚 李家超梁振英林郑月娥等人到贺 * 1小时前 ## 昔日师生如今成同事 工教院校友返母校传承育人精神
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/zbsg_banner/2026/11/e09208e9.gif?w=1200&ssl=1&quality=75" alt="Image 29: Subscription Promo"></div>
+
+<p align="center"><em>Image 29: Subscription Promo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/s3fs-public/2024-10/zaobao-active-aging-720x240.png?w=1200&ssl=1&quality=75" alt="Image 30: 壮龄go!"></div>
+
+<p align="center"><em>Image 30: 壮龄go!</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/s3fs-public/2024-06/lianhe-zaobao-club-720x240.png?w=1200&ssl=1&quality=75" alt="Image 31: Lianhe Zaobao Club"></div>
+
+<p align="center"><em>Image 31: Lianhe Zaobao Club</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/footer-img-C6PSrYaS.webp?w=1200&ssl=1&quality=75" alt="Image 32: footer-subscribe"></div>
+
+<p align="center"><em>Image 32: footer-subscribe</em></p>
+
+解锁全网内容、 电子报及专享福利
+
+* 最新 * 新加坡 * 东南亚 * 国际 * 中国
+
+* 财经 * * 新加坡股市 * 新加坡财经 * 全球财经 * 中国财经 * 投资理财 * 房产 * 美国股市 * 中小企业 * 起步创新 * 财经人物
+
+* 言论 * * 社论 * 评论 * 交流站 * 漫画
+
+* 娱乐 * * 明星 * 影视 * 音乐 * 韩流 * 送礼
+
+* 生活 * * 壮龄go! * 特写 * 美食 * 旅行 * 文化艺术 * 人文史地 * 专栏 * @世代 * 生态与环保 * 时尚与美容 * 设计与家居 * 光影 * 科玩 * 科普 * 汽车 * 心事家事 * 精选 * 特辑 * 早报校园 * 热门 * 生活贴士 * 星座与生肖
+
+* 体育 * 视频 * * 新闻 * 娱乐 * 生活 * 系列节目 * 直播
+
+* 播客 * 互动新闻 * 专题 * 保健
+
+* 新明日报 * 早报俱乐部 * 电子报 * 国际版 * 中国版 * ENGLISH
+
+* 关于我们 * 关注我们 * 广告联络 * 加入我们 * 常见问题 * 联络我们 * 投函/投稿
+
+热线
+
+新报业媒体总机
+
+63196319
+
+订阅热线
+
+63883838
+
+早报广告联系
+
+新闻热线
+
+1800-7416388 或92288736
+
+* 新报业媒体网站 * 网络条款 * 个人资料保护声明 * 全检索 * ZShop集品店 * 海峡时报 * 商业时报
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/FooterLogo-DITbEuhX.webp?w=1200&ssl=1&quality=75" alt="Image 35: footer-logo"></div>
+
+<p align="center"><em>Image 35: footer-logo</em></p>
+
+MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com
+
+提醒：新加坡网络业者若未经许可，擅自引用本网内容将面对法律行动。
+
+第三方公司可能在早报网站宣传他们的产品或服务。不过您跟第三方公司的任何交易与早报网站无关，早报将不会对可能引起的任何损失负责。
+
+2.1.32
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/gift-close-Inroj-LA.webp?w=1200&ssl=1&quality=75" alt="Image 36: Close gift modal"></div>
+
+<p align="center"><em>Image 36: Close gift modal</em></p>
+
+订户专享 赠阅文章
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/gift-gray-S7WvrpKV.webp?w=1200&ssl=1&quality=75" alt="Image 37: Gift subscribe icon"></div>
+
+<p align="center"><em>Image 37: Gift subscribe icon</em></p>
+
+早报VIP会员登录后，即可使用此功能。
+
+登录
+
+立即订阅
+
+早报VIP会员每月可赠阅 5 篇订户专享文章。 了解更多
+
+<div align="center"><img src="https://i3.wp.com/t.co/1/i/adsct?w=1200&ssl=1&quality=75" alt="Image 39"></div>
+
+<p align="center"><em>Image 39</em></p>
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/1/i/adsct?w=1200&ssl=1&quality=75" alt="Image 40"></div>
+
+<p align="center"><em>Image 40</em></p>
+
+<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=1200&ssl=1&quality=75" alt="Image 43"></div>
+
+<p align="center"><em>Image 43</em></p>
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=1200&ssl=1&quality=75" alt="Image 44"></div>
+
+<p align="center"><em>Image 44</em></p>
 
 > 原文出處：[英语四级考翻译中国传统文化用语 考生大呼吃力](https://www.zaobao.com.sg/news/china/story20261213-10146794)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
 
@@ -558,9 +4634,59 @@ KGS市场主管涂骏杰（35岁）说，榜鹅是全岛电子垃圾回收重量
 
 *2026-12-13 12:09*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe4c6132cbaa8bd5cc2712011e806667f4ceba7e8684db5790473341e3154fee3%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="日中韩文化部长会议中断至今之际，三国城市间交流框架“东亚文化之都”活动仍得以持续。图为曾获选“东亚文化之都”的泉城山东济南，游客10月5日在济南大明湖景区超然楼前拍摄亮灯瞬间。 （新华社）"></div>
+简
 
-<p align="center"><em>日中韩文化部长会议中断至今之际，三国城市间交流框架“东亚文化之都”活动仍得以持续。图为曾获选“东亚文化之都”的泉城山东济南，游客10月5日在济南大明湖景区超然楼前拍摄亮灯瞬间。 （新华社）</em></p>
+繁
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=1200&ssl=1&quality=75" alt="Image 2: Zaobao"></div>
+
+<p align="center"><em>Image 2: Zaobao</em></p>
+
+早报俱乐部 电子报
+
+订阅
+
+* * *
+
+新加坡股市 新加坡财经 全球财经 中国财经 投资理财 房产 美国股市 中小企业 起步创新 财经人物
+
+社论 评论 交流站 漫画
+
+明星 影视 音乐 韩流 送礼
+
+壮龄go! 特写 美食 旅行 文化艺术 人文史地 专栏 @世代 生态与环保 时尚与美容 设计与家居 光影 科玩 科普 汽车 心事家事 精选 特辑 早报校园 热门 生活贴士 星座与生肖
+
+新闻 娱乐 生活 系列节目 直播
+
+以色列大选
+
+发布/2026年12月13日 12:09
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/facebook-icon-Dq4ktqSN.webp?w=1200&ssl=1&quality=75" alt="Image 5: facebook"></div>
+
+<p align="center"><em>Image 5: facebook</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/twitter-icon-CNMwrHKe.webp?w=1200&ssl=1&quality=75" alt="Image 6: twitter"></div>
+
+<p align="center"><em>Image 6: twitter</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/telegram-icon-hsOK1GJu.webp?w=1200&ssl=1&quality=75" alt="Image 9: telegram"></div>
+
+<p align="center"><em>Image 9: telegram</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/email-icon-DyB-xr1c.webp?w=1200&ssl=1&quality=75" alt="Image 10: email"></div>
+
+<p align="center"><em>Image 10: email</em></p>
+
+小 标准 中 大
+
+设为谷歌新闻首选来源
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e4c6132cbaa8bd5cc2712011e806667f4ceba7e8684db5790473341e3154fee3?w=1200&ssl=1&quality=75" alt="Image 12: 日中韩文化部长会议中断至今之际，三国城市间交流框架“东亚文化之都”活动仍得以持续。图为曾获选“东亚文化之都”的泉城山东济南，游客10月5日在济南大明湖景区超然楼前拍摄亮灯瞬间。 （新华社）"></div>
+
+<p align="center"><em>Image 12: 日中韩文化部长会议中断至今之际，三国城市间交流框架“东亚文化之都”活动仍得以持续。图为曾获选“东亚文化之都”的泉城山东济南，游客10月5日在济南大明湖景区超然楼前拍摄亮灯瞬间。 （新华社）</em></p>
+
+日中韩文化部长会议中断至今之际，三国城市间交流框架“东亚文化之都”活动仍得以持续。图为曾获选“东亚文化之都”的泉城山东济南，游客10月5日在济南大明湖景区超然楼前拍摄亮灯瞬间。 （新华社）
 
 日中韩文化部长会议自2024年后中断至今，重启时间仍不明朗。日媒引述日本文化厅相关人士称，围绕会议的讨论目前处于冻结状态。与此同时，三国城市间的文化交流项目仍在继续。
 
@@ -582,6 +4708,294 @@ KGS市场主管涂骏杰（35岁）说，榜鹅是全岛电子垃圾回收重量
 
 报道指出，松本市继2026年之后再次入选，计划在一整年中参加日中韩城市间的交流活动。
 
+订户登录后，即可阅读全文
+
+用户最爱
+
+*第一年$59.40，第二年起每年$118.80
+
+立即解锁
+
+可随时退订
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/tag-icon-DBg1OUV_.webp?w=1200&ssl=1&quality=75" alt="Image 14: tag icon"></div>
+
+<p align="center"><em>Image 14: tag icon</em></p>
+
+日本 中国 韩国
+
+上一篇 【图集】霍启山大婚 李家超梁振英林郑月娥等人到贺 下一篇 英语四级考翻译中国传统文化用语 考生大呼吃力
+
+购买此文章
+
+<div align="center"><img src="https://www.zaobao.com.sg/assets/newspost-DRpGSKjh.svg" alt="Image 15"></div>
+
+<p align="center"><em>Image 15</em></p>
+
+热文推荐
+
+Ad [That "mucus" stuck in your throat may not be mucus at all Short of Breath Lately?](https://healthnationmonitor.com/us-adv-aff-01 "That \"mucus\" stuck in your throat may not be mucus at all")
+
+Undo
+
+Ad 3 Materials South Carolina Officials Are Banning From Kitchens Kitchen Story Time Learn More
+
+Ad Neurologists Studied Sharp-Minded Seniors Over 73. They All Do 1 Thing in Common Pure Alder Labs
+
+Ad The Money Move Most People Skip (It's Not a Budget)Dow Janes Learn More
+
+Ad America's Greatest Investor Lived by One Daily Rule. It Took 5 Hours Blinkist Magazine
+
+Ad Custom portfolios just launched. Here's what makes it different Betterment
+
+Ad Blood Sugar Too High? This Biblical Drink Targets The Organ Most People Ignore Healthier Life Learn More
+
+Ad [North Charleston: Unsold Jewelry Is Now Almost Given Away [Closing Sale]Maggie Jewelry Learn More](https://tracking.maggie-jewelry.com/cf/r/6af2f4f312ec2fe437b7c153 "North Charleston: Unsold Jewelry Is Now Almost Given Away [Closing Sale]")
+
+Ad Men can't get enough of these westmontys Shop Now
+
+Ad Over 50? You May Be Surprised How Low Life Insurance Rates Are Ethos Life Insurance Learn More
+
+Ad The One Thing Missing From Your Important Emails Grammarly Learn More
+
+Ad Dermatologist: Watch out for this Household Item Blissy Learn More
+
+推荐购买
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3a485db831466582f8a0b73cc5caee581c2372067d5d54143c88b659f425d5c6/7e1c3ddd-a4f2-4cfb-a3b0-cceb0652811f.jpg?w=1200&ssl=1&quality=75" alt="Image 18: 2027 Tabletop Calendar"></div>
+
+<p align="center"><em>Image 18: 2027 Tabletop Calendar</em></p>
+
+Midori
+
+$15.08
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/4c620b2d72dc39f4077ef4bf5a22fabb092179caeff28e62999d168659b06b05/c6dce8eb-56d1-42f9-9d60-41d54ccc39cd.jpg?w=1200&ssl=1&quality=75" alt="Image 19: Switch 2 The Legend of Zelda 40th Anniversary Edition"></div>
+
+<p align="center"><em>Image 19: Switch 2 The Legend of Zelda 40th Anniversary Edition</em></p>
+
+Nintendo
+
+Switch 2 The Legend of Zelda 40th Anniversary Edition
+
+$829.00
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3a0c0e0cf2aa01fe7442f998cface717f7b3934ccf7ebefe0cf1f324e2f5ab36/6b51c360-e93b-4266-8452-30fb68799a8c.jpg?w=1200&ssl=1&quality=75" alt="Image 20: UNO Rocket Shape Wireless Charger 25W"></div>
+
+<p align="center"><em>Image 20: UNO Rocket Shape Wireless Charger 25W</em></p>
+
+Ugreen
+
+UNO Rocket Shape Wireless Charger 25W
+
+$71.99
+
+$81.00 11% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/4b097e4e783bd35a5e017c7b9e9a5ce40097206542aa77d354c1d3e584182beb/6928afad-d190-419a-b805-60821db61dff.jpg?w=1200&ssl=1&quality=75" alt="Image 21: PartyBox Wireless Mic, Pack of 2"></div>
+
+<p align="center"><em>Image 21: PartyBox Wireless Mic, Pack of 2</em></p>
+
+JBL
+
+PartyBox Wireless Mic, Pack of 2
+
+$199.00
+
+$249.00 20% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/f2792e19c607b7afc8fbf0f212771c96b8be0d0841a8d06f4ea52c9005d10477/cd083071-db49-44cc-8077-2d6be783066c.jpg?w=1200&ssl=1&quality=75" alt="Image 22: Plush Bluetooth Speaker"></div>
+
+<p align="center"><em>Image 22: Plush Bluetooth Speaker</em></p>
+
+Thecoopidea
+
+$39.90
+
+$59.90 33% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/011f8900ad29e8be3fd37a5b8a3d70dc38baf6b814bccc77c8cf8c08f5ac0a34/e318c574-abfa-4630-8656-ed410a455b4d.jpg?w=1200&ssl=1&quality=75" alt="Image 23: Noise-Cancelling Earbuds WF-C710N"></div>
+
+<p align="center"><em>Image 23: Noise-Cancelling Earbuds WF-C710N</em></p>
+
+Sony
+
+Noise-Cancelling Earbuds WF-C710N
+
+$109.00
+
+$199.00 45% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/c99230cd95d711a7fc92f5f7961f3c1e30d6d27310511b9a029c8c336de10647/cc6b7326-c466-4b1a-9bc2-635e2a8a9693.png?w=1200&ssl=1&quality=75" alt="Image 24: Steam Mop"></div>
+
+<p align="center"><em>Image 24: Steam Mop</em></p>
+
+Shark
+
+$99.00
+
+$208.00 52% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/54c7ce3bb4b3f3e6098e3a9ed0248285984b161a6e2278a8f5795c1a4787e68d/03f623fd-9ede-4755-a007-9970cb726c55.jpg?w=1200&ssl=1&quality=75" alt="Image 25: Mini Food Processor"></div>
+
+<p align="center"><em>Image 25: Mini Food Processor</em></p>
+
+KitchenAid
+
+$154.00
+
+$179.00 14% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3ac0fef904a8cc1ca3f3da88fccf94aa919f2bdcdc708e536933b54c49634665/ed9e300d-5860-4008-a88b-ceb7dfb50ad2.jpg?w=1200&ssl=1&quality=75" alt="Image 26: Galaxy Watch Ultra 2"></div>
+
+<p align="center"><em>Image 26: Galaxy Watch Ultra 2</em></p>
+
+Samsung
+
+$741.00
+
+$988.00 25% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/ea7fd18b9330531777a655c317472e0d3f11e7756509c2335f65923a6835c3c6/03f847ce-9505-4ece-8861-8aca37e15d65.jpg?w=1200&ssl=1&quality=75" alt="Image 27: Heat Retention Mug with Lid"></div>
+
+<p align="center"><em>Image 27: Heat Retention Mug with Lid</em></p>
+
+Hario
+
+Heat Retention Mug with Lid
+
+$18.22
+
+$35.90 49% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/177cfe33a40629e40cc5371840d92f44bcb59c072936495f4692d1504e878ae8/abd82252-209f-4274-81c3-d03eb77888ae.jpg?w=1200&ssl=1&quality=75" alt="Image 28: Roasted Rosemary Turkey"></div>
+
+<p align="center"><em>Image 28: Roasted Rosemary Turkey</em></p>
+
+RedMart
+
+$69.25
+
+$76.95 10% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/c2488e93ccb1a0db98412a38ca293a23db0be1dd94f5e33f501a5a281b54b311/b969e1ca-5487-4410-99b7-5fa0d11213a1.jpg?w=1200&ssl=1&quality=75" alt="Image 29: Creami Ice Cream Maker"></div>
+
+<p align="center"><em>Image 29: Creami Ice Cream Maker</em></p>
+
+Ninja
+
+$299.00
+
+$408.00 27% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/9e9653314c743b319fd7fbedeb19d50b273aa2bfab5777277a35d080a4042ec1/d47b7377-8d20-4eeb-931c-536253055e5c.jpg?w=1200&ssl=1&quality=75" alt="Image 30: Dune: Exposures"></div>
+
+<p align="center"><em>Image 30: Dune: Exposures</em></p>
+
+Greig Fraser
+
+$61.24
+
+$107.95 43% off
+
+所有商品均由新报业媒体购物团队严选。若您通过我们的链接购买，我们可能会获得佣金收益。
+
+* 13分钟前 ## 香港接连发生网安事故 约600企业申请AI保安扫描 * 23分钟前 ## 美国清真寺枪击案后再爆冲突 右翼活动人士被拘留 * 25分钟前 ## 英语四级考翻译中国传统文化用语 考生大呼吃力 * 40分钟前 ## 日中韩文化部长会议重启无期 城市间交流仍持续 * 44分钟前 ## 【图集】霍启山大婚 李家超梁振英林郑月娥等人到贺 * 1小时前 ## 昔日师生如今成同事 工教院校友返母校传承育人精神
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/zbsg_banner/2026/11/e09208e9.gif?w=1200&ssl=1&quality=75" alt="Image 32: Subscription Promo"></div>
+
+<p align="center"><em>Image 32: Subscription Promo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/s3fs-public/2024-10/zaobao-active-aging-720x240.png?w=1200&ssl=1&quality=75" alt="Image 33: 壮龄go!"></div>
+
+<p align="center"><em>Image 33: 壮龄go!</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/s3fs-public/2024-06/lianhe-zaobao-club-720x240.png?w=1200&ssl=1&quality=75" alt="Image 34: Lianhe Zaobao Club"></div>
+
+<p align="center"><em>Image 34: Lianhe Zaobao Club</em></p>
+
+* 最新 * 新加坡 * 东南亚 * 国际 * 中国
+
+* 财经 * * 新加坡股市 * 新加坡财经 * 全球财经 * 中国财经 * 投资理财 * 房产 * 美国股市 * 中小企业 * 起步创新 * 财经人物
+
+* 言论 * * 社论 * 评论 * 交流站 * 漫画
+
+* 娱乐 * * 明星 * 影视 * 音乐 * 韩流 * 送礼
+
+* 生活 * * 壮龄go! * 特写 * 美食 * 旅行 * 文化艺术 * 人文史地 * 专栏 * @世代 * 生态与环保 * 时尚与美容 * 设计与家居 * 光影 * 科玩 * 科普 * 汽车 * 心事家事 * 精选 * 特辑 * 早报校园 * 热门 * 生活贴士 * 星座与生肖
+
+* 体育 * 视频 * * 新闻 * 娱乐 * 生活 * 系列节目 * 直播
+
+* 播客 * 互动新闻 * 专题 * 保健
+
+* 新明日报 * 早报俱乐部 * 电子报 * 国际版 * 中国版 * ENGLISH
+
+* 关于我们 * 关注我们 * 广告联络 * 加入我们 * 常见问题 * 联络我们 * 投函/投稿
+
+热线
+
+新报业媒体总机
+
+63196319
+
+订阅热线
+
+63883838
+
+早报广告联系
+
+新闻热线
+
+1800-7416388 或92288736
+
+* 新报业媒体网站 * 网络条款 * 个人资料保护声明 * 全检索 * ZShop集品店 * 海峡时报 * 商业时报
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/FooterLogo-DITbEuhX.webp?w=1200&ssl=1&quality=75" alt="Image 37: footer-logo"></div>
+
+<p align="center"><em>Image 37: footer-logo</em></p>
+
+MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com
+
+提醒：新加坡网络业者若未经许可，擅自引用本网内容将面对法律行动。
+
+第三方公司可能在早报网站宣传他们的产品或服务。不过您跟第三方公司的任何交易与早报网站无关，早报将不会对可能引起的任何损失负责。
+
+2.1.32
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/gift-close-Inroj-LA.webp?w=1200&ssl=1&quality=75" alt="Image 38: Close gift modal"></div>
+
+<p align="center"><em>Image 38: Close gift modal</em></p>
+
+订户专享 赠阅文章
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/gift-gray-S7WvrpKV.webp?w=1200&ssl=1&quality=75" alt="Image 39: Gift subscribe icon"></div>
+
+<p align="center"><em>Image 39: Gift subscribe icon</em></p>
+
+早报VIP会员登录后，即可使用此功能。
+
+登录
+
+立即订阅
+
+早报VIP会员每月可赠阅 5 篇订户专享文章。 了解更多
+
+<div align="center"><img src="https://i3.wp.com/t.co/1/i/adsct?w=1200&ssl=1&quality=75" alt="Image 41"></div>
+
+<p align="center"><em>Image 41</em></p>
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/1/i/adsct?w=1200&ssl=1&quality=75" alt="Image 42"></div>
+
+<p align="center"><em>Image 42</em></p>
+
+<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=1200&ssl=1&quality=75" alt="Image 45"></div>
+
+<p align="center"><em>Image 45</em></p>
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=1200&ssl=1&quality=75" alt="Image 46"></div>
+
+<p align="center"><em>Image 46</em></p>
+
 > 原文出處：[日中韩文化部长会议重启无期 城市间交流仍持续](https://www.zaobao.com.sg/news/china/story20261213-10147032)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
 
 
@@ -590,9 +5004,71 @@ KGS市场主管涂骏杰（35岁）说，榜鹅是全岛电子垃圾回收重量
 
 *2026-12-13 12:05*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8ea978005f103128e12b238aaa7e4b6853065ebde9299ebbb5711efede822807%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="已故香港爱国商人霍英东的孙子、霍英东集团副主席霍启山与演员娜然星期六（12月12日）在香港君悦酒店举行结婚酒会。多位政商界及娱乐圈人士到场道贺。图为霍启山父亲霍震霆（左七起）、澳门前特首何厚铧、霍启山、娜然、香港前特首梁振英、不丹王子吉格耶尔·乌颜·旺楚克，以及香港前特首林郑月娥等。 （中通社）"></div>
+简
 
-<p align="center"><em>已故香港爱国商人霍英东的孙子、霍英东集团副主席霍启山与演员娜然星期六（12月12日）在香港君悦酒店举行结婚酒会。多位政商界及娱乐圈人士到场道贺。图为霍启山父亲霍震霆（左七起）、澳门前特首何厚铧、霍启山、娜然、香港前特首梁振英、不丹王子吉格耶尔·乌颜·旺楚克，以及香港前特首林郑月娥等。 （中通社）</em></p>
+繁
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=1200&ssl=1&quality=75" alt="Image 2: Zaobao"></div>
+
+<p align="center"><em>Image 2: Zaobao</em></p>
+
+早报俱乐部 电子报
+
+订阅
+
+* * *
+
+新加坡股市 新加坡财经 全球财经 中国财经 投资理财 房产 美国股市 中小企业 起步创新 财经人物
+
+社论 评论 交流站 漫画
+
+明星 影视 音乐 韩流 送礼
+
+壮龄go! 特写 美食 旅行 文化艺术 人文史地 专栏 @世代 生态与环保 时尚与美容 设计与家居 光影 科玩 科普 汽车 心事家事 精选 特辑 早报校园 热门 生活贴士 星座与生肖
+
+新闻 娱乐 生活 系列节目 直播
+
+以色列大选
+
+发布/2026年12月13日 12:05
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/facebook-icon-Dq4ktqSN.webp?w=1200&ssl=1&quality=75" alt="Image 5: facebook"></div>
+
+<p align="center"><em>Image 5: facebook</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/twitter-icon-CNMwrHKe.webp?w=1200&ssl=1&quality=75" alt="Image 6: twitter"></div>
+
+<p align="center"><em>Image 6: twitter</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/telegram-icon-hsOK1GJu.webp?w=1200&ssl=1&quality=75" alt="Image 9: telegram"></div>
+
+<p align="center"><em>Image 9: telegram</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/email-icon-DyB-xr1c.webp?w=1200&ssl=1&quality=75" alt="Image 10: email"></div>
+
+<p align="center"><em>Image 10: email</em></p>
+
+小 标准 中 大
+
+设为谷歌新闻首选来源
+
+霍启山娜然婚宴细节曝光：新娘华语谢宾客 弟媳孕肚成焦点
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b3ccc46cee0586807bfae1f08f81861e52bc00982553ba2f8c15de3ebab51ad3?w=1200&ssl=1&quality=75" alt="Image 12: 霍启山娜然婚宴细节曝光：新娘华语谢宾客 弟媳孕肚成焦点"></div>
+
+<p align="center"><em>Image 12: 霍启山娜然婚宴细节曝光：新娘华语谢宾客 弟媳孕肚成焦点</em></p>
+
+【娱乐吃瓜】8点认识豪门新媳娜然 她曾踩过时尚脚步来新加坡
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/3bb3d0b9d555f4c9d9dc544e972d5e251a5e91b5ff63960da54b2ca3c811dec8?w=1200&ssl=1&quality=75" alt="Image 13: 【娱乐吃瓜】8点认识豪门新媳娜然 她曾踩过时尚脚步来新加坡"></div>
+
+<p align="center"><em>Image 13: 【娱乐吃瓜】8点认识豪门新媳娜然 她曾踩过时尚脚步来新加坡</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8ea978005f103128e12b238aaa7e4b6853065ebde9299ebbb5711efede822807?w=1200&ssl=1&quality=75" alt="Image 14: 已故香港爱国商人霍英东的孙子、霍英东集团副主席霍启山与演员娜然星期六（12月12日）在香港君悦酒店举行结婚酒会。多位政商界及娱乐圈人士到场道贺。图为霍启山父亲霍震霆（左七起）、澳门前特首何厚铧、霍启山、娜然、香港前特首梁振英、不丹王子吉格耶尔·乌颜·旺楚克，以及香港前特首林郑月娥等。 （中通社）"></div>
+
+<p align="center"><em>Image 14: 已故香港爱国商人霍英东的孙子、霍英东集团副主席霍启山与演员娜然星期六（12月12日）在香港君悦酒店举行结婚酒会。多位政商界及娱乐圈人士到场道贺。图为霍启山父亲霍震霆（左七起）、澳门前特首何厚铧、霍启山、娜然、香港前特首梁振英、不丹王子吉格耶尔·乌颜·旺楚克，以及香港前特首林郑月娥等。 （中通社）</em></p>
+
+已故香港爱国商人霍英东的孙子、霍英东集团副主席霍启山与演员娜然星期六（12月12日）在香港君悦酒店举行结婚酒会。多位政商界及娱乐圈人士到场道贺。图为霍启山父亲霍震霆（左七起）、澳门前特首何厚铧、霍启山、娜然、香港前特首梁振英、不丹王子吉格耶尔·乌颜·旺楚克，以及香港前特首林郑月娥等。 （中通社）
 
 已故香港爱国商人霍英东的孙子、霍英东集团副主席霍启山星期六（12月12日）在香港举行结婚酒会，香港现任特首李家超及三名前特首曾荫权、梁振英和林郑月娥均到场道贺，全国政协副主席、澳门前特首何厚铧也出席酒会。
 
@@ -600,25 +5076,311 @@ KGS市场主管涂骏杰（35岁）说，榜鹅是全岛电子垃圾回收重量
 
 婚礼采用中西合璧的仪式，霍启山与娜然在香港特区政府前律政司司长梁爱诗的见证下，签署婚书及交换结婚戒指。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2105df47f1ba7476c9d522d47d52c7af76983eef19941ac76817f63eb28bb78b&q=75" alt="霍启山与娜然星期六（12月12日）在香港君悦酒店举行结婚酒会。图为香港特首李家超与这对新人合照。（中通社）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2105df47f1ba7476c9d522d47d52c7af76983eef19941ac76817f63eb28bb78b?w=1200&ssl=1&quality=75" alt="Image 16: 霍启山与娜然星期六（12月12日）在香港君悦酒店举行结婚酒会。图为香港特首李家超与这对新人合照。（中通社）"></div>
 
-<p align="center"><em>霍启山与娜然星期六（12月12日）在香港君悦酒店举行结婚酒会。图为香港特首李家超与这对新人合照。（中通社）</em></p>
+<p align="center"><em>Image 16: 霍启山与娜然星期六（12月12日）在香港君悦酒店举行结婚酒会。图为香港特首李家超与这对新人合照。（中通社）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6b106dd3cf0964ea3f63799b66c0a4d669e336a1ad23144f51647cfa47d5b453&q=75" alt="霍启山与娜然星期六（12月12日）在香港君悦酒店举行结婚酒会。图为两人一同切蛋糕。（中通社）"></div>
+霍启山与娜然星期六（12月12日）在香港君悦酒店举行结婚酒会。图为香港特首李家超与这对新人合照。（中通社）
 
-<p align="center"><em>霍启山与娜然星期六（12月12日）在香港君悦酒店举行结婚酒会。图为两人一同切蛋糕。（中通社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6b106dd3cf0964ea3f63799b66c0a4d669e336a1ad23144f51647cfa47d5b453?w=1200&ssl=1&quality=75" alt="Image 17: 霍启山与娜然星期六（12月12日）在香港君悦酒店举行结婚酒会。图为两人一同切蛋糕。（中通社）"></div>
+
+<p align="center"><em>Image 17: 霍启山与娜然星期六（12月12日）在香港君悦酒店举行结婚酒会。图为两人一同切蛋糕。（中通社）</em></p>
+
+霍启山与娜然星期六（12月12日）在香港君悦酒店举行结婚酒会。图为两人一同切蛋糕。（中通社）
 
 当天下午举行的结婚酒会有逾800名嘉宾出席，云集政商界及娱乐圈人士。除了港澳现任及前任特首，出席酒会的嘉宾还包括香港立法会主席李慧琼、澳门“赌王”何鸿燊之女何超琼，以及香港首富李嘉诚的次子李泽楷等。不丹王子、沙特阿拉伯和卡塔尔王室成员也到场道贺。
 
 霍启山的爷爷是曾任中国全国政协副主席、全国人大常委的霍英东。霍启山的哥哥是香港立法会议员霍启刚，嫂嫂是有“跳水皇后”之称的郭晶晶。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb3ccc46cee0586807bfae1f08f81861e52bc00982553ba2f8c15de3ebab51ad3&q=75" alt="霍启山娜然婚宴细节曝光：新娘华语谢宾客 弟媳孕肚成焦点"></div>
+霍启山娜然婚宴细节曝光：新娘华语谢宾客 弟媳孕肚成焦点 【娱乐吃瓜】8点认识豪门新媳娜然 她曾踩过时尚脚步来新加坡
 
-<p align="center"><em>霍启山娜然婚宴细节曝光：新娘华语谢宾客 弟媳孕肚成焦点</em></p>
+订户登录后，即可阅读全文
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3bb3d0b9d555f4c9d9dc544e972d5e251a5e91b5ff63960da54b2ca3c811dec8&q=75" alt="【娱乐吃瓜】8点认识豪门新媳娜然 她曾踩过时尚脚步来新加坡"></div>
+用户最爱
 
-<p align="center"><em>【娱乐吃瓜】8点认识豪门新媳娜然 她曾踩过时尚脚步来新加坡</em></p>
+*第一年$59.40，第二年起每年$118.80
+
+立即解锁
+
+可随时退订
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/tag-icon-DBg1OUV_.webp?w=1200&ssl=1&quality=75" alt="Image 20: tag icon"></div>
+
+<p align="center"><em>Image 20: tag icon</em></p>
+
+香港 结婚 李家超
+
+上一篇 中国驻朝鲜大使赴上甘岭附近祭扫志愿军烈士陵园 下一篇 日中韩文化部长会议重启无期 城市间交流仍持续
+
+购买此文章
+
+<div align="center"><img src="https://www.zaobao.com.sg/assets/newspost-DRpGSKjh.svg" alt="Image 21"></div>
+
+<p align="center"><em>Image 21</em></p>
+
+热文推荐
+
+Ad 3 Materials South Carolina Officials Are Banning From Kitchens Kitchen Story Time Learn More
+
+Undo
+
+Ad [That "mucus" stuck in your throat may not be mucus at all Short of Breath Lately?](https://healthnationmonitor.com/us-adv-aff-01 "That \"mucus\" stuck in your throat may not be mucus at all")
+
+Ad Custom portfolios just launched. Here's what makes it different Betterment
+
+Ad Neurologists Studied Sharp-Minded Seniors Over 73. They All Do 1 Thing in Common Pure Alder Labs
+
+Ad America's Greatest Investor Lived by One Daily Rule. It Took 5 Hours Blinkist Magazine
+
+Ad Blood Sugar Too High? This Biblical Drink Targets The Organ Most People Ignore Healthier Life Learn More
+
+Ad [North Charleston: Unsold Jewelry Is Now Almost Given Away [Closing Sale]Maggie Jewelry Learn More](https://tracking.maggie-jewelry.com/cf/r/6af2f4f312ec2fe437b7c153 "North Charleston: Unsold Jewelry Is Now Almost Given Away [Closing Sale]")
+
+Ad Here Are 23 Christmas Gifts for 2026 You'll Regret Not Getting Before They Sell Out Top Consumer Guide Shop Now
+
+Ad Dermatologist: Watch out for this Household Item Blissy Learn More
+
+Ad Men can't get enough of these westmontys Shop Now
+
+Ad Skip the Eye Cream And Patches. Use This Household Item Instead Health Report
+
+Ad Ultra-Soft Cashmere Sweatshirt Loved by Thousands of Men Walkergrey Shop Now
+
+推荐购买
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3a485db831466582f8a0b73cc5caee581c2372067d5d54143c88b659f425d5c6/7e1c3ddd-a4f2-4cfb-a3b0-cceb0652811f.jpg?w=1200&ssl=1&quality=75" alt="Image 24: 2027 Tabletop Calendar"></div>
+
+<p align="center"><em>Image 24: 2027 Tabletop Calendar</em></p>
+
+Midori
+
+$15.08
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/4c620b2d72dc39f4077ef4bf5a22fabb092179caeff28e62999d168659b06b05/c6dce8eb-56d1-42f9-9d60-41d54ccc39cd.jpg?w=1200&ssl=1&quality=75" alt="Image 25: Switch 2 The Legend of Zelda 40th Anniversary Edition"></div>
+
+<p align="center"><em>Image 25: Switch 2 The Legend of Zelda 40th Anniversary Edition</em></p>
+
+Nintendo
+
+Switch 2 The Legend of Zelda 40th Anniversary Edition
+
+$829.00
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3a0c0e0cf2aa01fe7442f998cface717f7b3934ccf7ebefe0cf1f324e2f5ab36/6b51c360-e93b-4266-8452-30fb68799a8c.jpg?w=1200&ssl=1&quality=75" alt="Image 26: UNO Rocket Shape Wireless Charger 25W"></div>
+
+<p align="center"><em>Image 26: UNO Rocket Shape Wireless Charger 25W</em></p>
+
+Ugreen
+
+UNO Rocket Shape Wireless Charger 25W
+
+$71.99
+
+$81.00 11% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/4b097e4e783bd35a5e017c7b9e9a5ce40097206542aa77d354c1d3e584182beb/6928afad-d190-419a-b805-60821db61dff.jpg?w=1200&ssl=1&quality=75" alt="Image 27: PartyBox Wireless Mic, Pack of 2"></div>
+
+<p align="center"><em>Image 27: PartyBox Wireless Mic, Pack of 2</em></p>
+
+JBL
+
+PartyBox Wireless Mic, Pack of 2
+
+$199.00
+
+$249.00 20% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/f2792e19c607b7afc8fbf0f212771c96b8be0d0841a8d06f4ea52c9005d10477/cd083071-db49-44cc-8077-2d6be783066c.jpg?w=1200&ssl=1&quality=75" alt="Image 28: Plush Bluetooth Speaker"></div>
+
+<p align="center"><em>Image 28: Plush Bluetooth Speaker</em></p>
+
+Thecoopidea
+
+$39.90
+
+$59.90 33% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/011f8900ad29e8be3fd37a5b8a3d70dc38baf6b814bccc77c8cf8c08f5ac0a34/e318c574-abfa-4630-8656-ed410a455b4d.jpg?w=1200&ssl=1&quality=75" alt="Image 29: Noise-Cancelling Earbuds WF-C710N"></div>
+
+<p align="center"><em>Image 29: Noise-Cancelling Earbuds WF-C710N</em></p>
+
+Sony
+
+Noise-Cancelling Earbuds WF-C710N
+
+$109.00
+
+$199.00 45% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/c99230cd95d711a7fc92f5f7961f3c1e30d6d27310511b9a029c8c336de10647/cc6b7326-c466-4b1a-9bc2-635e2a8a9693.png?w=1200&ssl=1&quality=75" alt="Image 30: Steam Mop"></div>
+
+<p align="center"><em>Image 30: Steam Mop</em></p>
+
+Shark
+
+$99.00
+
+$208.00 52% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/54c7ce3bb4b3f3e6098e3a9ed0248285984b161a6e2278a8f5795c1a4787e68d/03f623fd-9ede-4755-a007-9970cb726c55.jpg?w=1200&ssl=1&quality=75" alt="Image 31: Mini Food Processor"></div>
+
+<p align="center"><em>Image 31: Mini Food Processor</em></p>
+
+KitchenAid
+
+$154.00
+
+$179.00 14% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3ac0fef904a8cc1ca3f3da88fccf94aa919f2bdcdc708e536933b54c49634665/ed9e300d-5860-4008-a88b-ceb7dfb50ad2.jpg?w=1200&ssl=1&quality=75" alt="Image 32: Galaxy Watch Ultra 2"></div>
+
+<p align="center"><em>Image 32: Galaxy Watch Ultra 2</em></p>
+
+Samsung
+
+$741.00
+
+$988.00 25% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/ea7fd18b9330531777a655c317472e0d3f11e7756509c2335f65923a6835c3c6/03f847ce-9505-4ece-8861-8aca37e15d65.jpg?w=1200&ssl=1&quality=75" alt="Image 33: Heat Retention Mug with Lid"></div>
+
+<p align="center"><em>Image 33: Heat Retention Mug with Lid</em></p>
+
+Hario
+
+Heat Retention Mug with Lid
+
+$18.22
+
+$35.90 49% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/177cfe33a40629e40cc5371840d92f44bcb59c072936495f4692d1504e878ae8/abd82252-209f-4274-81c3-d03eb77888ae.jpg?w=1200&ssl=1&quality=75" alt="Image 34: Roasted Rosemary Turkey"></div>
+
+<p align="center"><em>Image 34: Roasted Rosemary Turkey</em></p>
+
+RedMart
+
+$69.25
+
+$76.95 10% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/c2488e93ccb1a0db98412a38ca293a23db0be1dd94f5e33f501a5a281b54b311/b969e1ca-5487-4410-99b7-5fa0d11213a1.jpg?w=1200&ssl=1&quality=75" alt="Image 35: Creami Ice Cream Maker"></div>
+
+<p align="center"><em>Image 35: Creami Ice Cream Maker</em></p>
+
+Ninja
+
+$299.00
+
+$408.00 27% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/9e9653314c743b319fd7fbedeb19d50b273aa2bfab5777277a35d080a4042ec1/d47b7377-8d20-4eeb-931c-536253055e5c.jpg?w=1200&ssl=1&quality=75" alt="Image 36: Dune: Exposures"></div>
+
+<p align="center"><em>Image 36: Dune: Exposures</em></p>
+
+Greig Fraser
+
+$61.24
+
+$107.95 43% off
+
+所有商品均由新报业媒体购物团队严选。若您通过我们的链接购买，我们可能会获得佣金收益。
+
+* 13分钟前 ## 香港接连发生网安事故 约600企业申请AI保安扫描 * 23分钟前 ## 美国清真寺枪击案后再爆冲突 右翼活动人士被拘留 * 25分钟前 ## 英语四级考翻译中国传统文化用语 考生大呼吃力 * 40分钟前 ## 日中韩文化部长会议重启无期 城市间交流仍持续 * 44分钟前 ## 【图集】霍启山大婚 李家超梁振英林郑月娥等人到贺 * 1小时前 ## 昔日师生如今成同事 工教院校友返母校传承育人精神
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/zbsg_banner/2026/11/e09208e9.gif?w=1200&ssl=1&quality=75" alt="Image 38: Subscription Promo"></div>
+
+<p align="center"><em>Image 38: Subscription Promo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/s3fs-public/2024-10/zaobao-active-aging-720x240.png?w=1200&ssl=1&quality=75" alt="Image 39: 壮龄go!"></div>
+
+<p align="center"><em>Image 39: 壮龄go!</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/s3fs-public/2024-06/lianhe-zaobao-club-720x240.png?w=1200&ssl=1&quality=75" alt="Image 40: Lianhe Zaobao Club"></div>
+
+<p align="center"><em>Image 40: Lianhe Zaobao Club</em></p>
+
+* 最新 * 新加坡 * 东南亚 * 国际 * 中国
+
+* 财经 * * 新加坡股市 * 新加坡财经 * 全球财经 * 中国财经 * 投资理财 * 房产 * 美国股市 * 中小企业 * 起步创新 * 财经人物
+
+* 言论 * * 社论 * 评论 * 交流站 * 漫画
+
+* 娱乐 * * 明星 * 影视 * 音乐 * 韩流 * 送礼
+
+* 生活 * * 壮龄go! * 特写 * 美食 * 旅行 * 文化艺术 * 人文史地 * 专栏 * @世代 * 生态与环保 * 时尚与美容 * 设计与家居 * 光影 * 科玩 * 科普 * 汽车 * 心事家事 * 精选 * 特辑 * 早报校园 * 热门 * 生活贴士 * 星座与生肖
+
+* 体育 * 视频 * * 新闻 * 娱乐 * 生活 * 系列节目 * 直播
+
+* 播客 * 互动新闻 * 专题 * 保健
+
+* 新明日报 * 早报俱乐部 * 电子报 * 国际版 * 中国版 * ENGLISH
+
+* 关于我们 * 关注我们 * 广告联络 * 加入我们 * 常见问题 * 联络我们 * 投函/投稿
+
+热线
+
+新报业媒体总机
+
+63196319
+
+订阅热线
+
+63883838
+
+早报广告联系
+
+新闻热线
+
+1800-7416388 或92288736
+
+* 新报业媒体网站 * 网络条款 * 个人资料保护声明 * 全检索 * ZShop集品店 * 海峡时报 * 商业时报
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/FooterLogo-DITbEuhX.webp?w=1200&ssl=1&quality=75" alt="Image 43: footer-logo"></div>
+
+<p align="center"><em>Image 43: footer-logo</em></p>
+
+MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com
+
+提醒：新加坡网络业者若未经许可，擅自引用本网内容将面对法律行动。
+
+第三方公司可能在早报网站宣传他们的产品或服务。不过您跟第三方公司的任何交易与早报网站无关，早报将不会对可能引起的任何损失负责。
+
+2.1.32
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/gift-close-Inroj-LA.webp?w=1200&ssl=1&quality=75" alt="Image 44: Close gift modal"></div>
+
+<p align="center"><em>Image 44: Close gift modal</em></p>
+
+订户专享 赠阅文章
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/gift-gray-S7WvrpKV.webp?w=1200&ssl=1&quality=75" alt="Image 45: Gift subscribe icon"></div>
+
+<p align="center"><em>Image 45: Gift subscribe icon</em></p>
+
+早报VIP会员登录后，即可使用此功能。
+
+登录
+
+立即订阅
+
+早报VIP会员每月可赠阅 5 篇订户专享文章。 了解更多
+
+<div align="center"><img src="https://i3.wp.com/t.co/1/i/adsct?w=1200&ssl=1&quality=75" alt="Image 47"></div>
+
+<p align="center"><em>Image 47</em></p>
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/1/i/adsct?w=1200&ssl=1&quality=75" alt="Image 48"></div>
+
+<p align="center"><em>Image 48</em></p>
+
+<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=1200&ssl=1&quality=75" alt="Image 51"></div>
+
+<p align="center"><em>Image 51</em></p>
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=1200&ssl=1&quality=75" alt="Image 52"></div>
+
+<p align="center"><em>Image 52</em></p>
 
 > 原文出處：[【图集】霍启山大婚 李家超梁振英林郑月娥等人到贺](https://www.zaobao.com.sg/news/china/story20261213-10146998)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
 
@@ -628,7 +5390,65 @@ KGS市场主管涂骏杰（35岁）说，榜鹅是全岛电子垃圾回收重量
 
 *2026-12-13 11:01*
 
-中国驻朝鲜大使赴上甘岭附近祭扫志愿军烈士陵园
+简
+
+繁
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=1200&ssl=1&quality=75" alt="Image 3: Zaobao"></div>
+
+<p align="center"><em>Image 3: Zaobao</em></p>
+
+早报俱乐部 电子报
+
+订阅
+
+* * *
+
+新加坡股市 新加坡财经 全球财经 中国财经 投资理财 房产 美国股市 中小企业 起步创新 财经人物
+
+社论 评论 交流站 漫画
+
+明星 影视 音乐 韩流 送礼
+
+壮龄go! 特写 美食 旅行 文化艺术 人文史地 专栏 @世代 生态与环保 时尚与美容 设计与家居 光影 科玩 科普 汽车 心事家事 精选 特辑 早报校园 热门 生活贴士 星座与生肖
+
+新闻 娱乐 生活 系列节目 直播
+
+黄仁勋
+
+发布/2026年12月13日 11:01
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/facebook-icon-Dq4ktqSN.webp?w=1200&ssl=1&quality=75" alt="Image 6: facebook"></div>
+
+<p align="center"><em>Image 6: facebook</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/twitter-icon-CNMwrHKe.webp?w=1200&ssl=1&quality=75" alt="Image 7: twitter"></div>
+
+<p align="center"><em>Image 7: twitter</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/telegram-icon-hsOK1GJu.webp?w=1200&ssl=1&quality=75" alt="Image 10: telegram"></div>
+
+<p align="center"><em>Image 10: telegram</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/email-icon-DyB-xr1c.webp?w=1200&ssl=1&quality=75" alt="Image 11: email"></div>
+
+<p align="center"><em>Image 11: email</em></p>
+
+小 标准 中 大
+
+设为谷歌新闻首选来源
+
+韩咏红：金正恩国事访华的标志意义
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/46232c431ce52a15ea778c648e67f475d2663a585a738fb2a0d545b86a68b271?w=1200&ssl=1&quality=75" alt="Image 13: 韩咏红：金正恩国事访华的标志意义"></div>
+
+<p align="center"><em>Image 13: 韩咏红：金正恩国事访华的标志意义</em></p>
+
+朝鲜官媒：金正恩访华深化两国友谊与战略合作
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ab898b7c74e7aa83197ec82baf43bf8b3ce3145babb7aee836a5c59b584171ab?w=1200&ssl=1&quality=75" alt="Image 14: 朝鲜官媒：金正恩访华深化两国友谊与战略合作"></div>
+
+<p align="center"><em>Image 14: 朝鲜官媒：金正恩访华深化两国友谊与战略合作</em></p>
 
 中国驻朝鲜大使王亚军率使馆部分外交官等人赴紧邻上甘岭的九峰里中国人民志愿军烈士陵园祭扫，并称此次祭扫旨在传承伟大抗美援朝精神，弘扬中朝传统友谊。
 
@@ -640,21 +5460,287 @@ KGS市场主管涂骏杰（35岁）说，榜鹅是全岛电子垃圾回收重量
 
 王亚军表示，中国愿同朝鲜一道，继续落实好两党两国最高领导人达成的重要共识，进一步保护好、管理好志愿军烈士纪念设施。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F46232c431ce52a15ea778c648e67f475d2663a585a738fb2a0d545b86a68b271&q=75" alt="韩咏红：金正恩国事访华的标志意义"></div>
-
-<p align="center"><em>韩咏红：金正恩国事访华的标志意义</em></p>
-
-朝鲜官媒：金正恩访华深化两国友谊与战略合作
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fab898b7c74e7aa83197ec82baf43bf8b3ce3145babb7aee836a5c59b584171ab&q=75" alt="朝鲜官媒：金正恩访华深化两国友谊与战略合作"></div>
-
-<p align="center"><em>朝鲜官媒：金正恩访华深化两国友谊与战略合作</em></p>
+韩咏红：金正恩国事访华的标志意义 朝鲜官媒：金正恩访华深化两国友谊与战略合作
 
 王亚军一行上星期四和星期五（11日）还先后赴江原道洗浦郡、黄海北道新坪郡，祭扫新修缮的中国人民志愿军烈士陵园。
 
-中国电影《狂徒末路》涉伪造公章调用警力 将被追责
+订户登录后，即可阅读全文
 
-【图集】霍启山大婚 李家超梁振英林郑月娥等人到贺
+用户最爱
+
+*第一年$59.40，第二年起每年$118.80
+
+立即解锁
+
+可随时退订
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/tag-icon-DBg1OUV_.webp?w=1200&ssl=1&quality=75" alt="Image 17: tag icon"></div>
+
+<p align="center"><em>Image 17: tag icon</em></p>
+
+上一篇 中国电影《狂徒末路》涉伪造公章调用警力 将被追责 下一篇 【图集】霍启山大婚 李家超梁振英林郑月娥等人到贺
+
+购买此文章
+
+<div align="center"><img src="https://www.zaobao.com.sg/assets/newspost-DRpGSKjh.svg" alt="Image 18"></div>
+
+<p align="center"><em>Image 18</em></p>
+
+热文推荐
+
+Ad Custom portfolios just launched. Here's what makes it different Betterment
+
+Undo
+
+Ad 3 Everyday Foods That May Affect Circulation in Men Over 40 (See The List)Men's Health Daily Learn More
+
+Ad Neurologists Studied Sharp-Minded Seniors Over 73. They All Do 1 Thing in Common Green Mesa Blends
+
+Ad Save on home security you can count on with ADT ADT Shop Now
+
+Ad Brain Specialists Studied the Sharpest Minds Over 85. They All Say These 5 Words. Do You?Clear Onyx Core
+
+Ad Smoker Or Not, Respected Pulmonologist Ties Shortness Of Breath To One Thing You’d Never Guess Lungs Wellness Support Learn More
+
+Ad See where your glucose has been and where it’s headed.Dexcom
+
+Ad An Emergency Radio Simple Enough for Grandparents to Use TheGreatProject Learn More
+
+Ad Costco Members Tested Bladder Leak Products for Men. Only One Held All Day Prime Men's Health Learn More
+
+Ad This Tiny Blower Is Replacing Gas Models Across America Daily Living Trends Buy Now
+
+Ad 24/7 glucose tracking that makes sense Stelo
+
+Ad Your Health Matters: Get Involved!WeConnect Learn More
+
+推荐购买
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3a485db831466582f8a0b73cc5caee581c2372067d5d54143c88b659f425d5c6/7e1c3ddd-a4f2-4cfb-a3b0-cceb0652811f.jpg?w=1200&ssl=1&quality=75" alt="Image 21: 2027 Tabletop Calendar"></div>
+
+<p align="center"><em>Image 21: 2027 Tabletop Calendar</em></p>
+
+Midori
+
+$15.08
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/4c620b2d72dc39f4077ef4bf5a22fabb092179caeff28e62999d168659b06b05/c6dce8eb-56d1-42f9-9d60-41d54ccc39cd.jpg?w=1200&ssl=1&quality=75" alt="Image 22: Switch 2 The Legend of Zelda 40th Anniversary Edition"></div>
+
+<p align="center"><em>Image 22: Switch 2 The Legend of Zelda 40th Anniversary Edition</em></p>
+
+Nintendo
+
+Switch 2 The Legend of Zelda 40th Anniversary Edition
+
+$829.00
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3a0c0e0cf2aa01fe7442f998cface717f7b3934ccf7ebefe0cf1f324e2f5ab36/6b51c360-e93b-4266-8452-30fb68799a8c.jpg?w=1200&ssl=1&quality=75" alt="Image 23: UNO Rocket Shape Wireless Charger 25W"></div>
+
+<p align="center"><em>Image 23: UNO Rocket Shape Wireless Charger 25W</em></p>
+
+Ugreen
+
+UNO Rocket Shape Wireless Charger 25W
+
+$71.99
+
+$81.00 11% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/4b097e4e783bd35a5e017c7b9e9a5ce40097206542aa77d354c1d3e584182beb/6928afad-d190-419a-b805-60821db61dff.jpg?w=1200&ssl=1&quality=75" alt="Image 24: PartyBox Wireless Mic, Pack of 2"></div>
+
+<p align="center"><em>Image 24: PartyBox Wireless Mic, Pack of 2</em></p>
+
+JBL
+
+PartyBox Wireless Mic, Pack of 2
+
+$199.00
+
+$249.00 20% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/f2792e19c607b7afc8fbf0f212771c96b8be0d0841a8d06f4ea52c9005d10477/cd083071-db49-44cc-8077-2d6be783066c.jpg?w=1200&ssl=1&quality=75" alt="Image 25: Plush Bluetooth Speaker"></div>
+
+<p align="center"><em>Image 25: Plush Bluetooth Speaker</em></p>
+
+Thecoopidea
+
+$39.90
+
+$59.90 33% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/011f8900ad29e8be3fd37a5b8a3d70dc38baf6b814bccc77c8cf8c08f5ac0a34/e318c574-abfa-4630-8656-ed410a455b4d.jpg?w=1200&ssl=1&quality=75" alt="Image 26: Noise-Cancelling Earbuds WF-C710N"></div>
+
+<p align="center"><em>Image 26: Noise-Cancelling Earbuds WF-C710N</em></p>
+
+Sony
+
+Noise-Cancelling Earbuds WF-C710N
+
+$109.00
+
+$199.00 45% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/c99230cd95d711a7fc92f5f7961f3c1e30d6d27310511b9a029c8c336de10647/cc6b7326-c466-4b1a-9bc2-635e2a8a9693.png?w=1200&ssl=1&quality=75" alt="Image 27: Steam Mop"></div>
+
+<p align="center"><em>Image 27: Steam Mop</em></p>
+
+Shark
+
+$99.00
+
+$208.00 52% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/54c7ce3bb4b3f3e6098e3a9ed0248285984b161a6e2278a8f5795c1a4787e68d/03f623fd-9ede-4755-a007-9970cb726c55.jpg?w=1200&ssl=1&quality=75" alt="Image 28: Mini Food Processor"></div>
+
+<p align="center"><em>Image 28: Mini Food Processor</em></p>
+
+KitchenAid
+
+$154.00
+
+$179.00 14% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3ac0fef904a8cc1ca3f3da88fccf94aa919f2bdcdc708e536933b54c49634665/ed9e300d-5860-4008-a88b-ceb7dfb50ad2.jpg?w=1200&ssl=1&quality=75" alt="Image 29: Galaxy Watch Ultra 2"></div>
+
+<p align="center"><em>Image 29: Galaxy Watch Ultra 2</em></p>
+
+Samsung
+
+$741.00
+
+$988.00 25% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/ea7fd18b9330531777a655c317472e0d3f11e7756509c2335f65923a6835c3c6/03f847ce-9505-4ece-8861-8aca37e15d65.jpg?w=1200&ssl=1&quality=75" alt="Image 30: Heat Retention Mug with Lid"></div>
+
+<p align="center"><em>Image 30: Heat Retention Mug with Lid</em></p>
+
+Hario
+
+Heat Retention Mug with Lid
+
+$18.22
+
+$35.90 49% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/177cfe33a40629e40cc5371840d92f44bcb59c072936495f4692d1504e878ae8/abd82252-209f-4274-81c3-d03eb77888ae.jpg?w=1200&ssl=1&quality=75" alt="Image 31: Roasted Rosemary Turkey"></div>
+
+<p align="center"><em>Image 31: Roasted Rosemary Turkey</em></p>
+
+RedMart
+
+$69.25
+
+$76.95 10% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/c2488e93ccb1a0db98412a38ca293a23db0be1dd94f5e33f501a5a281b54b311/b969e1ca-5487-4410-99b7-5fa0d11213a1.jpg?w=1200&ssl=1&quality=75" alt="Image 32: Creami Ice Cream Maker"></div>
+
+<p align="center"><em>Image 32: Creami Ice Cream Maker</em></p>
+
+Ninja
+
+$299.00
+
+$408.00 27% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/9e9653314c743b319fd7fbedeb19d50b273aa2bfab5777277a35d080a4042ec1/d47b7377-8d20-4eeb-931c-536253055e5c.jpg?w=1200&ssl=1&quality=75" alt="Image 33: Dune: Exposures"></div>
+
+<p align="center"><em>Image 33: Dune: Exposures</em></p>
+
+Greig Fraser
+
+$61.24
+
+$107.95 43% off
+
+所有商品均由新报业媒体购物团队严选。若您通过我们的链接购买，我们可能会获得佣金收益。
+
+* 18分钟前 ## 一年风雨几多煎熬 “熬”当选2026年年度汉字 * 41分钟前 ## 香港接连发生网安事故 约600企业申请AI保安扫描 * 52分钟前 ## 美国清真寺枪击案后再爆冲突 右翼活动人士被拘留 * 53分钟前 ## 英语四级考翻译中国传统文化用语 考生大呼吃力 * 1小时前 ## 日中韩文化部长会议重启无期 城市间交流仍持续 * 1小时前 ## 【图集】霍启山大婚 李家超梁振英林郑月娥等人到贺
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/zbsg_banner/2026/11/e09208e9.gif?w=1200&ssl=1&quality=75" alt="Image 35: Subscription Promo"></div>
+
+<p align="center"><em>Image 35: Subscription Promo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/s3fs-public/2024-10/zaobao-active-aging-720x240.png?w=1200&ssl=1&quality=75" alt="Image 36: 壮龄go!"></div>
+
+<p align="center"><em>Image 36: 壮龄go!</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/s3fs-public/2024-06/lianhe-zaobao-club-720x240.png?w=1200&ssl=1&quality=75" alt="Image 37: Lianhe Zaobao Club"></div>
+
+<p align="center"><em>Image 37: Lianhe Zaobao Club</em></p>
+
+* 最新 * 新加坡 * 东南亚 * 国际 * 中国
+
+* 财经 * * 新加坡股市 * 新加坡财经 * 全球财经 * 中国财经 * 投资理财 * 房产 * 美国股市 * 中小企业 * 起步创新 * 财经人物
+
+* 言论 * * 社论 * 评论 * 交流站 * 漫画
+
+* 娱乐 * * 明星 * 影视 * 音乐 * 韩流 * 送礼
+
+* 生活 * * 壮龄go! * 特写 * 美食 * 旅行 * 文化艺术 * 人文史地 * 专栏 * @世代 * 生态与环保 * 时尚与美容 * 设计与家居 * 光影 * 科玩 * 科普 * 汽车 * 心事家事 * 精选 * 特辑 * 早报校园 * 热门 * 生活贴士 * 星座与生肖
+
+* 体育 * 视频 * * 新闻 * 娱乐 * 生活 * 系列节目 * 直播
+
+* 播客 * 互动新闻 * 专题 * 保健
+
+* 新明日报 * 早报俱乐部 * 电子报 * 国际版 * 中国版 * ENGLISH
+
+* 关于我们 * 关注我们 * 广告联络 * 加入我们 * 常见问题 * 联络我们 * 投函/投稿
+
+热线
+
+新报业媒体总机
+
+63196319
+
+订阅热线
+
+63883838
+
+早报广告联系
+
+新闻热线
+
+1800-7416388 或92288736
+
+* 新报业媒体网站 * 网络条款 * 个人资料保护声明 * 全检索 * ZShop集品店 * 海峡时报 * 商业时报
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/FooterLogo-DITbEuhX.webp?w=1200&ssl=1&quality=75" alt="Image 40: footer-logo"></div>
+
+<p align="center"><em>Image 40: footer-logo</em></p>
+
+MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com
+
+提醒：新加坡网络业者若未经许可，擅自引用本网内容将面对法律行动。
+
+第三方公司可能在早报网站宣传他们的产品或服务。不过您跟第三方公司的任何交易与早报网站无关，早报将不会对可能引起的任何损失负责。
+
+2.1.32
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/gift-close-Inroj-LA.webp?w=1200&ssl=1&quality=75" alt="Image 41: Close gift modal"></div>
+
+<p align="center"><em>Image 41: Close gift modal</em></p>
+
+订户专享 赠阅文章
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/gift-gray-S7WvrpKV.webp?w=1200&ssl=1&quality=75" alt="Image 42: Gift subscribe icon"></div>
+
+<p align="center"><em>Image 42: Gift subscribe icon</em></p>
+
+早报VIP会员登录后，即可使用此功能。
+
+登录
+
+立即订阅
+
+早报VIP会员每月可赠阅 5 篇订户专享文章。 了解更多
+
+<div align="center"><img src="https://i3.wp.com/t.co/1/i/adsct?w=1200&ssl=1&quality=75" alt="Image 44"></div>
+
+<p align="center"><em>Image 44</em></p>
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/1/i/adsct?w=1200&ssl=1&quality=75" alt="Image 45"></div>
+
+<p align="center"><em>Image 45</em></p>
 
 > 原文出處：[中国驻朝鲜大使赴上甘岭附近祭扫志愿军烈士陵园](https://www.zaobao.com.sg/news/china/story20261213-10146810)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
 
@@ -664,9 +5750,59 @@ KGS市场主管涂骏杰（35岁）说，榜鹅是全岛电子垃圾回收重量
 
 *2026-12-13 10:49*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fafcd42465d9e1108bce3c086b8c2aa1b7be744a9ca9506884125f326e5882deb%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国法治教育题材电影《狂徒末路》涉伪造公章违规调用警力，将被中国公安部追究法律责任。 （互联网）"></div>
+简
 
-<p align="center"><em>中国法治教育题材电影《狂徒末路》涉伪造公章违规调用警力，将被中国公安部追究法律责任。 （互联网）</em></p>
+繁
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=1200&ssl=1&quality=75" alt="Image 2: Zaobao"></div>
+
+<p align="center"><em>Image 2: Zaobao</em></p>
+
+早报俱乐部 电子报
+
+订阅
+
+* * *
+
+新加坡股市 新加坡财经 全球财经 中国财经 投资理财 房产 美国股市 中小企业 起步创新 财经人物
+
+社论 评论 交流站 漫画
+
+明星 影视 音乐 韩流 送礼
+
+壮龄go! 特写 美食 旅行 文化艺术 人文史地 专栏 @世代 生态与环保 时尚与美容 设计与家居 光影 科玩 科普 汽车 心事家事 精选 特辑 早报校园 热门 生活贴士 星座与生肖
+
+新闻 娱乐 生活 系列节目 直播
+
+字述一年2026
+
+发布/2026年12月13日 10:49
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/facebook-icon-Dq4ktqSN.webp?w=1200&ssl=1&quality=75" alt="Image 5: facebook"></div>
+
+<p align="center"><em>Image 5: facebook</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/twitter-icon-CNMwrHKe.webp?w=1200&ssl=1&quality=75" alt="Image 6: twitter"></div>
+
+<p align="center"><em>Image 6: twitter</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/telegram-icon-hsOK1GJu.webp?w=1200&ssl=1&quality=75" alt="Image 9: telegram"></div>
+
+<p align="center"><em>Image 9: telegram</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/email-icon-DyB-xr1c.webp?w=1200&ssl=1&quality=75" alt="Image 10: email"></div>
+
+<p align="center"><em>Image 10: email</em></p>
+
+小 标准 中 大
+
+设为谷歌新闻首选来源
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/afcd42465d9e1108bce3c086b8c2aa1b7be744a9ca9506884125f326e5882deb?w=1200&ssl=1&quality=75" alt="Image 12: 中国法治教育题材电影《狂徒末路》涉伪造公章违规调用警力，将被中国公安部追究法律责任。 （互联网）"></div>
+
+<p align="center"><em>Image 12: 中国法治教育题材电影《狂徒末路》涉伪造公章违规调用警力，将被中国公安部追究法律责任。 （互联网）</em></p>
+
+中国法治教育题材电影《狂徒末路》涉伪造公章违规调用警力，将被中国公安部追究法律责任。 （互联网）
 
 中国法治教育题材电影《狂徒末路》涉伪造公章，冒名发出虚假文件违规调用警力，将被中国公安部追究法律责任。
 
@@ -682,6 +5818,286 @@ KGS市场主管涂骏杰（35岁）说，榜鹅是全岛电子垃圾回收重量
 
 据芝罘区政府新闻办公室官方微博“芝罘发布”此前消息，《狂徒末路》导演姚亮接受采访时称，拍摄遇到了种种困难，“但芝罘宣传部、文旅及烟台市的公安，一一帮我们保障得特别好，保障了整个剧组在烟台的拍摄顺利完成。”
 
+订户登录后，即可阅读全文
+
+用户最爱
+
+*第一年$59.40，第二年起每年$118.80
+
+立即解锁
+
+可随时退订
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/tag-icon-DBg1OUV_.webp?w=1200&ssl=1&quality=75" alt="Image 14: tag icon"></div>
+
+<p align="center"><em>Image 14: tag icon</em></p>
+
+中国公安部 电影
+
+上一篇 习近平离京赴美出席G20峰会 蔡奇王毅何立峰等人陪同 下一篇 中国驻朝鲜大使赴上甘岭附近祭扫志愿军烈士陵园
+
+购买此文章
+
+<div align="center"><img src="https://www.zaobao.com.sg/assets/newspost-DRpGSKjh.svg" alt="Image 15"></div>
+
+<p align="center"><em>Image 15</em></p>
+
+热文推荐
+
+Ad [That "mucus" stuck in your throat may not be mucus at all Short of Breath Lately?](https://healthnationmonitor.com/us-adv-aff-01 "That \"mucus\" stuck in your throat may not be mucus at all")
+
+Undo
+
+Ad Men can't get enough of these westmontys Shop Now
+
+Ad 3 Materials Oregon Officials Are Banning From Kitchens Kitchen Story Time Learn More
+
+Ad Custom portfolios just launched. Here's what makes it different Betterment
+
+Ad Everything Must Go At Temu Now TEMU Shop Now
+
+Ad [I Added This High‑Risk Biotech To My Watchlist [See my reasoning]VolitionRx Learn More](https://biotechcatalystreport.com/ "I Added This High‑Risk Biotech To My Watchlist [See my reasoning]")
+
+Ad The First Trillionaire's Reading List: 5 Books He Says Everyone Should Know Blinkist Magazine
+
+Ad The One Thing Missing From Your Important Emails Grammarly Learn More
+
+Ad Looking for a Gift Mom Will Show Her Friends? Give Her a Memoir Harmony Corner
+
+Ad The Money Move Most People Skip (It's Not a Budget)Dow Janes Learn More
+
+Ad Experience Premium Travel with La Compagnie La Compagnie Book Now
+
+Ad She Mixed Yogurt With This - Now She Can't Stop Losing Weight Women's Wellness Learn More
+
+推荐购买
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3a485db831466582f8a0b73cc5caee581c2372067d5d54143c88b659f425d5c6/7e1c3ddd-a4f2-4cfb-a3b0-cceb0652811f.jpg?w=1200&ssl=1&quality=75" alt="Image 18: 2027 Tabletop Calendar"></div>
+
+<p align="center"><em>Image 18: 2027 Tabletop Calendar</em></p>
+
+Midori
+
+$15.08
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/4c620b2d72dc39f4077ef4bf5a22fabb092179caeff28e62999d168659b06b05/c6dce8eb-56d1-42f9-9d60-41d54ccc39cd.jpg?w=1200&ssl=1&quality=75" alt="Image 19: Switch 2 The Legend of Zelda 40th Anniversary Edition"></div>
+
+<p align="center"><em>Image 19: Switch 2 The Legend of Zelda 40th Anniversary Edition</em></p>
+
+Nintendo
+
+Switch 2 The Legend of Zelda 40th Anniversary Edition
+
+$829.00
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3a0c0e0cf2aa01fe7442f998cface717f7b3934ccf7ebefe0cf1f324e2f5ab36/6b51c360-e93b-4266-8452-30fb68799a8c.jpg?w=1200&ssl=1&quality=75" alt="Image 20: UNO Rocket Shape Wireless Charger 25W"></div>
+
+<p align="center"><em>Image 20: UNO Rocket Shape Wireless Charger 25W</em></p>
+
+Ugreen
+
+UNO Rocket Shape Wireless Charger 25W
+
+$71.99
+
+$81.00 11% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/4b097e4e783bd35a5e017c7b9e9a5ce40097206542aa77d354c1d3e584182beb/6928afad-d190-419a-b805-60821db61dff.jpg?w=1200&ssl=1&quality=75" alt="Image 21: PartyBox Wireless Mic, Pack of 2"></div>
+
+<p align="center"><em>Image 21: PartyBox Wireless Mic, Pack of 2</em></p>
+
+JBL
+
+PartyBox Wireless Mic, Pack of 2
+
+$199.00
+
+$249.00 20% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/f2792e19c607b7afc8fbf0f212771c96b8be0d0841a8d06f4ea52c9005d10477/cd083071-db49-44cc-8077-2d6be783066c.jpg?w=1200&ssl=1&quality=75" alt="Image 22: Plush Bluetooth Speaker"></div>
+
+<p align="center"><em>Image 22: Plush Bluetooth Speaker</em></p>
+
+Thecoopidea
+
+$39.90
+
+$59.90 33% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/011f8900ad29e8be3fd37a5b8a3d70dc38baf6b814bccc77c8cf8c08f5ac0a34/e318c574-abfa-4630-8656-ed410a455b4d.jpg?w=1200&ssl=1&quality=75" alt="Image 23: Noise-Cancelling Earbuds WF-C710N"></div>
+
+<p align="center"><em>Image 23: Noise-Cancelling Earbuds WF-C710N</em></p>
+
+Sony
+
+Noise-Cancelling Earbuds WF-C710N
+
+$109.00
+
+$199.00 45% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/c99230cd95d711a7fc92f5f7961f3c1e30d6d27310511b9a029c8c336de10647/cc6b7326-c466-4b1a-9bc2-635e2a8a9693.png?w=1200&ssl=1&quality=75" alt="Image 24: Steam Mop"></div>
+
+<p align="center"><em>Image 24: Steam Mop</em></p>
+
+Shark
+
+$99.00
+
+$208.00 52% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/54c7ce3bb4b3f3e6098e3a9ed0248285984b161a6e2278a8f5795c1a4787e68d/03f623fd-9ede-4755-a007-9970cb726c55.jpg?w=1200&ssl=1&quality=75" alt="Image 25: Mini Food Processor"></div>
+
+<p align="center"><em>Image 25: Mini Food Processor</em></p>
+
+KitchenAid
+
+$154.00
+
+$179.00 14% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3ac0fef904a8cc1ca3f3da88fccf94aa919f2bdcdc708e536933b54c49634665/ed9e300d-5860-4008-a88b-ceb7dfb50ad2.jpg?w=1200&ssl=1&quality=75" alt="Image 26: Galaxy Watch Ultra 2"></div>
+
+<p align="center"><em>Image 26: Galaxy Watch Ultra 2</em></p>
+
+Samsung
+
+$741.00
+
+$988.00 25% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/ea7fd18b9330531777a655c317472e0d3f11e7756509c2335f65923a6835c3c6/03f847ce-9505-4ece-8861-8aca37e15d65.jpg?w=1200&ssl=1&quality=75" alt="Image 27: Heat Retention Mug with Lid"></div>
+
+<p align="center"><em>Image 27: Heat Retention Mug with Lid</em></p>
+
+Hario
+
+Heat Retention Mug with Lid
+
+$18.22
+
+$35.90 49% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/177cfe33a40629e40cc5371840d92f44bcb59c072936495f4692d1504e878ae8/abd82252-209f-4274-81c3-d03eb77888ae.jpg?w=1200&ssl=1&quality=75" alt="Image 28: Roasted Rosemary Turkey"></div>
+
+<p align="center"><em>Image 28: Roasted Rosemary Turkey</em></p>
+
+RedMart
+
+$69.25
+
+$76.95 10% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/c2488e93ccb1a0db98412a38ca293a23db0be1dd94f5e33f501a5a281b54b311/b969e1ca-5487-4410-99b7-5fa0d11213a1.jpg?w=1200&ssl=1&quality=75" alt="Image 29: Creami Ice Cream Maker"></div>
+
+<p align="center"><em>Image 29: Creami Ice Cream Maker</em></p>
+
+Ninja
+
+$299.00
+
+$408.00 27% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/9e9653314c743b319fd7fbedeb19d50b273aa2bfab5777277a35d080a4042ec1/d47b7377-8d20-4eeb-931c-536253055e5c.jpg?w=1200&ssl=1&quality=75" alt="Image 30: Dune: Exposures"></div>
+
+<p align="center"><em>Image 30: Dune: Exposures</em></p>
+
+Greig Fraser
+
+$61.24
+
+$107.95 43% off
+
+所有商品均由新报业媒体购物团队严选。若您通过我们的链接购买，我们可能会获得佣金收益。
+
+* 18分钟前 ## 一年风雨几多煎熬 “熬”当选2026年年度汉字 * 41分钟前 ## 香港接连发生网安事故 约600企业申请AI保安扫描 * 52分钟前 ## 美国清真寺枪击案后再爆冲突 右翼活动人士被拘留 * 53分钟前 ## 英语四级考翻译中国传统文化用语 考生大呼吃力 * 1小时前 ## 日中韩文化部长会议重启无期 城市间交流仍持续 * 1小时前 ## 【图集】霍启山大婚 李家超梁振英林郑月娥等人到贺
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/zbsg_banner/2026/11/e09208e9.gif?w=1200&ssl=1&quality=75" alt="Image 32: Subscription Promo"></div>
+
+<p align="center"><em>Image 32: Subscription Promo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/s3fs-public/2024-10/zaobao-active-aging-720x240.png?w=1200&ssl=1&quality=75" alt="Image 33: 壮龄go!"></div>
+
+<p align="center"><em>Image 33: 壮龄go!</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/s3fs-public/2024-06/lianhe-zaobao-club-720x240.png?w=1200&ssl=1&quality=75" alt="Image 34: Lianhe Zaobao Club"></div>
+
+<p align="center"><em>Image 34: Lianhe Zaobao Club</em></p>
+
+* 最新 * 新加坡 * 东南亚 * 国际 * 中国
+
+* 财经 * * 新加坡股市 * 新加坡财经 * 全球财经 * 中国财经 * 投资理财 * 房产 * 美国股市 * 中小企业 * 起步创新 * 财经人物
+
+* 言论 * * 社论 * 评论 * 交流站 * 漫画
+
+* 娱乐 * * 明星 * 影视 * 音乐 * 韩流 * 送礼
+
+* 生活 * * 壮龄go! * 特写 * 美食 * 旅行 * 文化艺术 * 人文史地 * 专栏 * @世代 * 生态与环保 * 时尚与美容 * 设计与家居 * 光影 * 科玩 * 科普 * 汽车 * 心事家事 * 精选 * 特辑 * 早报校园 * 热门 * 生活贴士 * 星座与生肖
+
+* 体育 * 视频 * * 新闻 * 娱乐 * 生活 * 系列节目 * 直播
+
+* 播客 * 互动新闻 * 专题 * 保健
+
+* 新明日报 * 早报俱乐部 * 电子报 * 国际版 * 中国版 * ENGLISH
+
+* 关于我们 * 关注我们 * 广告联络 * 加入我们 * 常见问题 * 联络我们 * 投函/投稿
+
+热线
+
+新报业媒体总机
+
+63196319
+
+订阅热线
+
+63883838
+
+早报广告联系
+
+新闻热线
+
+1800-7416388 或92288736
+
+* 新报业媒体网站 * 网络条款 * 个人资料保护声明 * 全检索 * ZShop集品店 * 海峡时报 * 商业时报
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/FooterLogo-DITbEuhX.webp?w=1200&ssl=1&quality=75" alt="Image 37: footer-logo"></div>
+
+<p align="center"><em>Image 37: footer-logo</em></p>
+
+MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com
+
+提醒：新加坡网络业者若未经许可，擅自引用本网内容将面对法律行动。
+
+第三方公司可能在早报网站宣传他们的产品或服务。不过您跟第三方公司的任何交易与早报网站无关，早报将不会对可能引起的任何损失负责。
+
+2.1.32
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/gift-close-Inroj-LA.webp?w=1200&ssl=1&quality=75" alt="Image 38: Close gift modal"></div>
+
+<p align="center"><em>Image 38: Close gift modal</em></p>
+
+订户专享 赠阅文章
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/gift-gray-S7WvrpKV.webp?w=1200&ssl=1&quality=75" alt="Image 39: Gift subscribe icon"></div>
+
+<p align="center"><em>Image 39: Gift subscribe icon</em></p>
+
+早报VIP会员登录后，即可使用此功能。
+
+登录
+
+立即订阅
+
+早报VIP会员每月可赠阅 5 篇订户专享文章。 了解更多
+
+<div align="center"><img src="https://i3.wp.com/t.co/1/i/adsct?w=1200&ssl=1&quality=75" alt="Image 41"></div>
+
+<p align="center"><em>Image 41</em></p>
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/1/i/adsct?w=1200&ssl=1&quality=75" alt="Image 42"></div>
+
+<p align="center"><em>Image 42</em></p>
+
 > 原文出處：[中国电影《狂徒末路》涉伪造公章调用警力 将被追责](https://www.zaobao.com.sg/news/china/story20261213-10146775)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
 
 
@@ -690,7 +6106,65 @@ KGS市场主管涂骏杰（35岁）说，榜鹅是全岛电子垃圾回收重量
 
 *2026-12-13 10:36*
 
-习近平离京赴美出席G20峰会 蔡奇王毅何立峰等人陪同
+简
+
+繁
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=1200&ssl=1&quality=75" alt="Image 3: Zaobao"></div>
+
+<p align="center"><em>Image 3: Zaobao</em></p>
+
+早报俱乐部 电子报
+
+订阅
+
+* * *
+
+新加坡股市 新加坡财经 全球财经 中国财经 投资理财 房产 美国股市 中小企业 起步创新 财经人物
+
+社论 评论 交流站 漫画
+
+明星 影视 音乐 韩流 送礼
+
+壮龄go! 特写 美食 旅行 文化艺术 人文史地 专栏 @世代 生态与环保 时尚与美容 设计与家居 光影 科玩 科普 汽车 心事家事 精选 特辑 早报校园 热门 生活贴士 星座与生肖
+
+新闻 娱乐 生活 系列节目 直播
+
+以色列大选
+
+发布/2026年12月13日 10:36
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/facebook-icon-Dq4ktqSN.webp?w=1200&ssl=1&quality=75" alt="Image 6: facebook"></div>
+
+<p align="center"><em>Image 6: facebook</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/twitter-icon-CNMwrHKe.webp?w=1200&ssl=1&quality=75" alt="Image 7: twitter"></div>
+
+<p align="center"><em>Image 7: twitter</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/telegram-icon-hsOK1GJu.webp?w=1200&ssl=1&quality=75" alt="Image 10: telegram"></div>
+
+<p align="center"><em>Image 10: telegram</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/email-icon-DyB-xr1c.webp?w=1200&ssl=1&quality=75" alt="Image 11: email"></div>
+
+<p align="center"><em>Image 11: email</em></p>
+
+小 标准 中 大
+
+设为谷歌新闻首选来源
+
+习特将共进晚宴 美方淡化会晤成果预期
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c351e6a0d1ba5ce917e2a191b1cc8ae4b2b2fd7719adaa7ea6f3d41e595c0a8f?w=1200&ssl=1&quality=75" alt="Image 13: 习特将共进晚宴 美方淡化会晤成果预期"></div>
+
+<p align="center"><em>Image 13: 习特将共进晚宴 美方淡化会晤成果预期</em></p>
+
+“习特四会”前中美贸易休兵科技博弈加剧 学者：明年或开打新一轮科技战
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/badcd63bf60f3fc64a8d3f33a505f547099fdd679d7c5749e8a4f4149ec34622?w=1200&ssl=1&quality=75" alt="Image 14: “习特四会”前中美贸易休兵科技博弈加剧 学者：明年或开打新一轮科技战"></div>
+
+<p align="center"><em>Image 14: “习特四会”前中美贸易休兵科技博弈加剧 学者：明年或开打新一轮科技战</em></p>
 
 中国国家主席习近平星期天（12月13日）乘专机离开北京，赴美国出席二十国集团（G20）峰会。陪同习近平出访的人员包括中共政治局常委、中央办公厅主任蔡奇等人。
 
@@ -702,21 +6176,243 @@ G20峰会星期一至星期二（12月14日至15日）在美国佛罗里达州�
 
 据法新社报道，白宫称，特朗普将于星期二在峰会结束后，设晚宴款待习近平，但预计届时不会发布重大声明。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc351e6a0d1ba5ce917e2a191b1cc8ae4b2b2fd7719adaa7ea6f3d41e595c0a8f&q=75" alt="习特将共进晚宴 美方淡化会晤成果预期"></div>
-
-<p align="center"><em>习特将共进晚宴 美方淡化会晤成果预期</em></p>
-
-“习特四会”前中美贸易休兵科技博弈加剧 学者：明年或开打新一轮科技战
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbadcd63bf60f3fc64a8d3f33a505f547099fdd679d7c5749e8a4f4149ec34622&q=75" alt="“习特四会”前中美贸易休兵科技博弈加剧 学者：明年或开打新一轮科技战"></div>
-
-<p align="center"><em>“习特四会”前中美贸易休兵科技博弈加剧 学者：明年或开打新一轮科技战</em></p>
+习特将共进晚宴 美方淡化会晤成果预期 “习特四会”前中美贸易休兵科技博弈加剧 学者：明年或开打新一轮科技战
 
 特朗普上星期四（10日）在白宫预告，美中可能延长明年1月10日到期的贸易休战。美国农业部隔天（11日）证实，中国订购35万1000公吨美国高粱，采购规模为至少11个月来最大，被视为北京在中美元首会晤前释放善意。
 
-郑丽文：国民党不能再和稀泥 不能败选后就怀忧丧志
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/tag-icon-DBg1OUV_.webp?w=1200&ssl=1&quality=75" alt="Image 17: tag icon"></div>
 
-中国电影《狂徒末路》涉伪造公章调用警力 将被追责
+<p align="center"><em>Image 17: tag icon</em></p>
+
+习特会 G20 中美关系
+
+上一篇 郑丽文：国民党不能再和稀泥 不能败选后就怀忧丧志 下一篇 中国电影《狂徒末路》涉伪造公章调用警力 将被追责
+
+购买此文章
+
+<div align="center"><img src="https://www.zaobao.com.sg/assets/newspost-DRpGSKjh.svg" alt="Image 18"></div>
+
+<p align="center"><em>Image 18</em></p>
+
+推荐购买
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3a485db831466582f8a0b73cc5caee581c2372067d5d54143c88b659f425d5c6/7e1c3ddd-a4f2-4cfb-a3b0-cceb0652811f.jpg?w=1200&ssl=1&quality=75" alt="Image 21: 2027 Tabletop Calendar"></div>
+
+<p align="center"><em>Image 21: 2027 Tabletop Calendar</em></p>
+
+Midori
+
+$15.08
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/4c620b2d72dc39f4077ef4bf5a22fabb092179caeff28e62999d168659b06b05/c6dce8eb-56d1-42f9-9d60-41d54ccc39cd.jpg?w=1200&ssl=1&quality=75" alt="Image 22: Switch 2 The Legend of Zelda 40th Anniversary Edition"></div>
+
+<p align="center"><em>Image 22: Switch 2 The Legend of Zelda 40th Anniversary Edition</em></p>
+
+Nintendo
+
+Switch 2 The Legend of Zelda 40th Anniversary Edition
+
+$829.00
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3a0c0e0cf2aa01fe7442f998cface717f7b3934ccf7ebefe0cf1f324e2f5ab36/6b51c360-e93b-4266-8452-30fb68799a8c.jpg?w=1200&ssl=1&quality=75" alt="Image 23: UNO Rocket Shape Wireless Charger 25W"></div>
+
+<p align="center"><em>Image 23: UNO Rocket Shape Wireless Charger 25W</em></p>
+
+Ugreen
+
+UNO Rocket Shape Wireless Charger 25W
+
+$71.99
+
+$81.00 11% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/4b097e4e783bd35a5e017c7b9e9a5ce40097206542aa77d354c1d3e584182beb/6928afad-d190-419a-b805-60821db61dff.jpg?w=1200&ssl=1&quality=75" alt="Image 24: PartyBox Wireless Mic, Pack of 2"></div>
+
+<p align="center"><em>Image 24: PartyBox Wireless Mic, Pack of 2</em></p>
+
+JBL
+
+PartyBox Wireless Mic, Pack of 2
+
+$199.00
+
+$249.00 20% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/f2792e19c607b7afc8fbf0f212771c96b8be0d0841a8d06f4ea52c9005d10477/cd083071-db49-44cc-8077-2d6be783066c.jpg?w=1200&ssl=1&quality=75" alt="Image 25: Plush Bluetooth Speaker"></div>
+
+<p align="center"><em>Image 25: Plush Bluetooth Speaker</em></p>
+
+Thecoopidea
+
+$39.90
+
+$59.90 33% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/011f8900ad29e8be3fd37a5b8a3d70dc38baf6b814bccc77c8cf8c08f5ac0a34/e318c574-abfa-4630-8656-ed410a455b4d.jpg?w=1200&ssl=1&quality=75" alt="Image 26: Noise-Cancelling Earbuds WF-C710N"></div>
+
+<p align="center"><em>Image 26: Noise-Cancelling Earbuds WF-C710N</em></p>
+
+Sony
+
+Noise-Cancelling Earbuds WF-C710N
+
+$109.00
+
+$199.00 45% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/c99230cd95d711a7fc92f5f7961f3c1e30d6d27310511b9a029c8c336de10647/cc6b7326-c466-4b1a-9bc2-635e2a8a9693.png?w=1200&ssl=1&quality=75" alt="Image 27: Steam Mop"></div>
+
+<p align="center"><em>Image 27: Steam Mop</em></p>
+
+Shark
+
+$99.00
+
+$208.00 52% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/54c7ce3bb4b3f3e6098e3a9ed0248285984b161a6e2278a8f5795c1a4787e68d/03f623fd-9ede-4755-a007-9970cb726c55.jpg?w=1200&ssl=1&quality=75" alt="Image 28: Mini Food Processor"></div>
+
+<p align="center"><em>Image 28: Mini Food Processor</em></p>
+
+KitchenAid
+
+$154.00
+
+$179.00 14% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3ac0fef904a8cc1ca3f3da88fccf94aa919f2bdcdc708e536933b54c49634665/ed9e300d-5860-4008-a88b-ceb7dfb50ad2.jpg?w=1200&ssl=1&quality=75" alt="Image 29: Galaxy Watch Ultra 2"></div>
+
+<p align="center"><em>Image 29: Galaxy Watch Ultra 2</em></p>
+
+Samsung
+
+$741.00
+
+$988.00 25% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/ea7fd18b9330531777a655c317472e0d3f11e7756509c2335f65923a6835c3c6/03f847ce-9505-4ece-8861-8aca37e15d65.jpg?w=1200&ssl=1&quality=75" alt="Image 30: Heat Retention Mug with Lid"></div>
+
+<p align="center"><em>Image 30: Heat Retention Mug with Lid</em></p>
+
+Hario
+
+Heat Retention Mug with Lid
+
+$18.22
+
+$35.90 49% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/177cfe33a40629e40cc5371840d92f44bcb59c072936495f4692d1504e878ae8/abd82252-209f-4274-81c3-d03eb77888ae.jpg?w=1200&ssl=1&quality=75" alt="Image 31: Roasted Rosemary Turkey"></div>
+
+<p align="center"><em>Image 31: Roasted Rosemary Turkey</em></p>
+
+RedMart
+
+$69.25
+
+$76.95 10% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/c2488e93ccb1a0db98412a38ca293a23db0be1dd94f5e33f501a5a281b54b311/b969e1ca-5487-4410-99b7-5fa0d11213a1.jpg?w=1200&ssl=1&quality=75" alt="Image 32: Creami Ice Cream Maker"></div>
+
+<p align="center"><em>Image 32: Creami Ice Cream Maker</em></p>
+
+Ninja
+
+$299.00
+
+$408.00 27% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/9e9653314c743b319fd7fbedeb19d50b273aa2bfab5777277a35d080a4042ec1/d47b7377-8d20-4eeb-931c-536253055e5c.jpg?w=1200&ssl=1&quality=75" alt="Image 33: Dune: Exposures"></div>
+
+<p align="center"><em>Image 33: Dune: Exposures</em></p>
+
+Greig Fraser
+
+$61.24
+
+$107.95 43% off
+
+所有商品均由新报业媒体购物团队严选。若您通过我们的链接购买，我们可能会获得佣金收益。
+
+* 19分钟前 ## 一年风雨几多煎熬 “熬”当选2026年年度汉字 * 41分钟前 ## 香港接连发生网安事故 约600企业申请AI保安扫描 * 52分钟前 ## 美国清真寺枪击案后再爆冲突 右翼活动人士被拘留 * 54分钟前 ## 英语四级考翻译中国传统文化用语 考生大呼吃力 * 1小时前 ## 日中韩文化部长会议重启无期 城市间交流仍持续 * 1小时前 ## 【图集】霍启山大婚 李家超梁振英林郑月娥等人到贺
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/zbsg_banner/2026/11/e09208e9.gif?w=1200&ssl=1&quality=75" alt="Image 35: Subscription Promo"></div>
+
+<p align="center"><em>Image 35: Subscription Promo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/s3fs-public/2024-10/zaobao-active-aging-720x240.png?w=1200&ssl=1&quality=75" alt="Image 36: 壮龄go!"></div>
+
+<p align="center"><em>Image 36: 壮龄go!</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/s3fs-public/2024-06/lianhe-zaobao-club-720x240.png?w=1200&ssl=1&quality=75" alt="Image 37: Lianhe Zaobao Club"></div>
+
+<p align="center"><em>Image 37: Lianhe Zaobao Club</em></p>
+
+* 最新 * 新加坡 * 东南亚 * 国际 * 中国
+
+* 财经 * * 新加坡股市 * 新加坡财经 * 全球财经 * 中国财经 * 投资理财 * 房产 * 美国股市 * 中小企业 * 起步创新 * 财经人物
+
+* 言论 * * 社论 * 评论 * 交流站 * 漫画
+
+* 娱乐 * * 明星 * 影视 * 音乐 * 韩流 * 送礼
+
+* 生活 * * 壮龄go! * 特写 * 美食 * 旅行 * 文化艺术 * 人文史地 * 专栏 * @世代 * 生态与环保 * 时尚与美容 * 设计与家居 * 光影 * 科玩 * 科普 * 汽车 * 心事家事 * 精选 * 特辑 * 早报校园 * 热门 * 生活贴士 * 星座与生肖
+
+* 体育 * 视频 * * 新闻 * 娱乐 * 生活 * 系列节目 * 直播
+
+* 播客 * 互动新闻 * 专题 * 保健
+
+* 新明日报 * 早报俱乐部 * 电子报 * 国际版 * 中国版 * ENGLISH
+
+* 关于我们 * 关注我们 * 广告联络 * 加入我们 * 常见问题 * 联络我们 * 投函/投稿
+
+热线
+
+新报业媒体总机
+
+63196319
+
+订阅热线
+
+63883838
+
+早报广告联系
+
+新闻热线
+
+1800-7416388 或92288736
+
+* 新报业媒体网站 * 网络条款 * 个人资料保护声明 * 全检索 * ZShop集品店 * 海峡时报 * 商业时报
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/FooterLogo-DITbEuhX.webp?w=1200&ssl=1&quality=75" alt="Image 40: footer-logo"></div>
+
+<p align="center"><em>Image 40: footer-logo</em></p>
+
+MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com
+
+提醒：新加坡网络业者若未经许可，擅自引用本网内容将面对法律行动。
+
+第三方公司可能在早报网站宣传他们的产品或服务。不过您跟第三方公司的任何交易与早报网站无关，早报将不会对可能引起的任何损失负责。
+
+2.1.32
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/gift-close-Inroj-LA.webp?w=1200&ssl=1&quality=75" alt="Image 41: Close gift modal"></div>
+
+<p align="center"><em>Image 41: Close gift modal</em></p>
+
+订户专享 赠阅文章
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/gift-gray-S7WvrpKV.webp?w=1200&ssl=1&quality=75" alt="Image 42: Gift subscribe icon"></div>
+
+<p align="center"><em>Image 42: Gift subscribe icon</em></p>
+
+早报VIP会员登录后，即可使用此功能。
+
+登录
+
+立即订阅
+
+早报VIP会员每月可赠阅 5 篇订户专享文章。 了解更多
 
 > 原文出處：[习近平离京赴美出席G20峰会 蔡奇王毅何立峰等人陪同](https://www.zaobao.com.sg/news/china/story20261213-10146719)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
 
@@ -726,9 +6422,67 @@ G20峰会星期一至星期二（12月14日至15日）在美国佛罗里达州�
 
 *2026-12-13 10:18*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fee29536dbbdabef732205c1fcde80de8617c292d847503500f2d502bf91f5443%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="国民党主席郑丽文指出，国民党不能再和稀泥，“不能赢了就岁月静好，也不能输了以后就怀忧丧志”。 （郑丽文脸书）"></div>
+简
 
-<p align="center"><em>国民党主席郑丽文指出，国民党不能再和稀泥，“不能赢了就岁月静好，也不能输了以后就怀忧丧志”。 （郑丽文脸书）</em></p>
+繁
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=1200&ssl=1&quality=75" alt="Image 2: Zaobao"></div>
+
+<p align="center"><em>Image 2: Zaobao</em></p>
+
+早报俱乐部 电子报
+
+订阅
+
+* * *
+
+新加坡股市 新加坡财经 全球财经 中国财经 投资理财 房产 美国股市 中小企业 起步创新 财经人物
+
+社论 评论 交流站 漫画
+
+明星 影视 音乐 韩流 送礼
+
+壮龄go! 特写 美食 旅行 文化艺术 人文史地 专栏 @世代 生态与环保 时尚与美容 设计与家居 光影 科玩 科普 汽车 心事家事 精选 特辑 早报校园 热门 生活贴士 星座与生肖
+
+新闻 娱乐 生活 系列节目 直播
+
+特朗普
+
+发布/2026年12月13日 10:18
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/facebook-icon-Dq4ktqSN.webp?w=1200&ssl=1&quality=75" alt="Image 5: facebook"></div>
+
+<p align="center"><em>Image 5: facebook</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/twitter-icon-CNMwrHKe.webp?w=1200&ssl=1&quality=75" alt="Image 6: twitter"></div>
+
+<p align="center"><em>Image 6: twitter</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/telegram-icon-hsOK1GJu.webp?w=1200&ssl=1&quality=75" alt="Image 9: telegram"></div>
+
+<p align="center"><em>Image 9: telegram</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/email-icon-DyB-xr1c.webp?w=1200&ssl=1&quality=75" alt="Image 10: email"></div>
+
+<p align="center"><em>Image 10: email</em></p>
+
+小 标准 中 大
+
+设为谷歌新闻首选来源
+
+徐巧芯示警2028蓝委恐不足20席 卢秀燕认同须有危机意识
+
+新闻人间：国民党火有了，锅呢？
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/51fc05915b454d075b6c4439062e0242e96a74be7bba5e385354b06685082782?w=1200&ssl=1&quality=75" alt="Image 12: 新闻人间：国民党火有了，锅呢？"></div>
+
+<p align="center"><em>Image 12: 新闻人间：国民党火有了，锅呢？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ee29536dbbdabef732205c1fcde80de8617c292d847503500f2d502bf91f5443?w=1200&ssl=1&quality=75" alt="Image 13: 国民党主席郑丽文指出，国民党不能再和稀泥，“不能赢了就岁月静好，也不能输了以后就怀忧丧志”。 （郑丽文脸书）"></div>
+
+<p align="center"><em>Image 13: 国民党主席郑丽文指出，国民党不能再和稀泥，“不能赢了就岁月静好，也不能输了以后就怀忧丧志”。 （郑丽文脸书）</em></p>
+
+国民党主席郑丽文指出，国民党不能再和稀泥，“不能赢了就岁月静好，也不能输了以后就怀忧丧志”。 （郑丽文脸书）
 
 台湾在野国民党在“九合一”地方选举中失利后，党主席郑丽文呼吁党内加强团结，并强调国民党不能再和稀泥，“不能赢了就岁月静好，也不能输了以后就怀忧丧志”。
 
@@ -740,15 +6494,293 @@ G20峰会星期一至星期二（12月14日至15日）在美国佛罗里达州�
 
 郑丽文称，地方辅选团队将选举过程中遇到的问题一一提出，她也记下了十大要点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F51fc05915b454d075b6c4439062e0242e96a74be7bba5e385354b06685082782&q=75" alt="新闻人间：国民党火有了，锅呢？"></div>
-
-<p align="center"><em>新闻人间：国民党火有了，锅呢？</em></p>
+徐巧芯示警2028蓝委恐不足20席 卢秀燕认同须有危机意识 新闻人间：国民党火有了，锅呢？
 
 郑丽文说：“国民党不能再和稀泥，不能赢了就岁月静好，也不能输了以后就怀忧丧志，失败主义……党内如何团结更团结。不要再网内互打。”
 
 郑丽文也指出，如果国民党再不团结，如何面对当前如此艰困的局面，又如何真正完成2028年政党轮替的重大任务？她并说，国民党接下来将加快步伐，为未来选战做好调整和准备，也将彻底检讨，不会只是纸上谈兵。
 
 国民党在11月28日举行的“九合一”地方选举中接连失守台中、新竹县、彰化等原有执政县市，重挫党内士气，郑丽文也面临党内要求她下台的声浪。
+
+订户登录后，即可阅读全文
+
+用户最爱
+
+*第一年$59.40，第二年起每年$118.80
+
+立即解锁
+
+可随时退订
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/tag-icon-DBg1OUV_.webp?w=1200&ssl=1&quality=75" alt="Image 16: tag icon"></div>
+
+<p align="center"><em>Image 16: tag icon</em></p>
+
+郑丽文 国民党 2026台湾九合一选举
+
+上一篇 小米SU7辅助驾驶变道撞货车 车主质疑责任认定 下一篇 习近平离京赴美出席G20峰会 蔡奇王毅何立峰等人陪同
+
+购买此文章
+
+<div align="center"><img src="https://www.zaobao.com.sg/assets/newspost-DRpGSKjh.svg" alt="Image 17"></div>
+
+<p align="center"><em>Image 17</em></p>
+
+热文推荐
+
+Ad Women Over 60 Who Hold Their Purse on Their Lap at Lunch Are Turning to a 10-Minute Routine SculptHer
+
+Undo
+
+Ad Don't Combine Yogurt With This (Unless You Want to Drop Pounds Fast)Women's Wellness Learn More
+
+Ad [That "mucus" stuck in your throat may not be mucus at all Lungs Feeling Heavy?](https://dailyhealthperspective.com/dailynotes-l01 "That \"mucus\" stuck in your throat may not be mucus at all")
+
+Ad Ultra-Soft Cotton Sweatshirt Loved by Men Pacrata Shop Now
+
+Ad Men Can’t Get Enough of This Cozy Cashmere Sweatshirt Sawyer & Bennett Shop Now
+
+Ad Most People Refrigerate Bread. Bakers Do This Instead EverLoaf Shop Now
+
+Ad The Hoodie Every Man Wants This Season Elovard Shop Now
+
+Ad Can't Fully Empty Your Bladder? This Morning Trick Helps Purely Nutrient Learn More
+
+Ad The Real Reason This Knife Maker Is Closing After 55 Years (It's Not His Age)Sakura Knives Learn More
+
+Ad After 60, Knee Health Comes Down to 1 Nutrient Most Folks Miss DailyHealthDigital Learn More
+
+Ad The One Emergency Item Every Outdoor Enthusiast Should Carry Zekear Shop Now
+
+Ad Trouble Standing Up From the Couch? Do This Once Daily Reviews Daily
+
+推荐购买
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3a485db831466582f8a0b73cc5caee581c2372067d5d54143c88b659f425d5c6/7e1c3ddd-a4f2-4cfb-a3b0-cceb0652811f.jpg?w=1200&ssl=1&quality=75" alt="Image 20: 2027 Tabletop Calendar"></div>
+
+<p align="center"><em>Image 20: 2027 Tabletop Calendar</em></p>
+
+Midori
+
+$15.08
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/4c620b2d72dc39f4077ef4bf5a22fabb092179caeff28e62999d168659b06b05/c6dce8eb-56d1-42f9-9d60-41d54ccc39cd.jpg?w=1200&ssl=1&quality=75" alt="Image 21: Switch 2 The Legend of Zelda 40th Anniversary Edition"></div>
+
+<p align="center"><em>Image 21: Switch 2 The Legend of Zelda 40th Anniversary Edition</em></p>
+
+Nintendo
+
+Switch 2 The Legend of Zelda 40th Anniversary Edition
+
+$829.00
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3a0c0e0cf2aa01fe7442f998cface717f7b3934ccf7ebefe0cf1f324e2f5ab36/6b51c360-e93b-4266-8452-30fb68799a8c.jpg?w=1200&ssl=1&quality=75" alt="Image 22: UNO Rocket Shape Wireless Charger 25W"></div>
+
+<p align="center"><em>Image 22: UNO Rocket Shape Wireless Charger 25W</em></p>
+
+Ugreen
+
+UNO Rocket Shape Wireless Charger 25W
+
+$71.99
+
+$81.00 11% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/4b097e4e783bd35a5e017c7b9e9a5ce40097206542aa77d354c1d3e584182beb/6928afad-d190-419a-b805-60821db61dff.jpg?w=1200&ssl=1&quality=75" alt="Image 23: PartyBox Wireless Mic, Pack of 2"></div>
+
+<p align="center"><em>Image 23: PartyBox Wireless Mic, Pack of 2</em></p>
+
+JBL
+
+PartyBox Wireless Mic, Pack of 2
+
+$199.00
+
+$249.00 20% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/f2792e19c607b7afc8fbf0f212771c96b8be0d0841a8d06f4ea52c9005d10477/cd083071-db49-44cc-8077-2d6be783066c.jpg?w=1200&ssl=1&quality=75" alt="Image 24: Plush Bluetooth Speaker"></div>
+
+<p align="center"><em>Image 24: Plush Bluetooth Speaker</em></p>
+
+Thecoopidea
+
+$39.90
+
+$59.90 33% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/011f8900ad29e8be3fd37a5b8a3d70dc38baf6b814bccc77c8cf8c08f5ac0a34/e318c574-abfa-4630-8656-ed410a455b4d.jpg?w=1200&ssl=1&quality=75" alt="Image 25: Noise-Cancelling Earbuds WF-C710N"></div>
+
+<p align="center"><em>Image 25: Noise-Cancelling Earbuds WF-C710N</em></p>
+
+Sony
+
+Noise-Cancelling Earbuds WF-C710N
+
+$109.00
+
+$199.00 45% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/c99230cd95d711a7fc92f5f7961f3c1e30d6d27310511b9a029c8c336de10647/cc6b7326-c466-4b1a-9bc2-635e2a8a9693.png?w=1200&ssl=1&quality=75" alt="Image 26: Steam Mop"></div>
+
+<p align="center"><em>Image 26: Steam Mop</em></p>
+
+Shark
+
+$99.00
+
+$208.00 52% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/54c7ce3bb4b3f3e6098e3a9ed0248285984b161a6e2278a8f5795c1a4787e68d/03f623fd-9ede-4755-a007-9970cb726c55.jpg?w=1200&ssl=1&quality=75" alt="Image 27: Mini Food Processor"></div>
+
+<p align="center"><em>Image 27: Mini Food Processor</em></p>
+
+KitchenAid
+
+$154.00
+
+$179.00 14% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3ac0fef904a8cc1ca3f3da88fccf94aa919f2bdcdc708e536933b54c49634665/ed9e300d-5860-4008-a88b-ceb7dfb50ad2.jpg?w=1200&ssl=1&quality=75" alt="Image 28: Galaxy Watch Ultra 2"></div>
+
+<p align="center"><em>Image 28: Galaxy Watch Ultra 2</em></p>
+
+Samsung
+
+$741.00
+
+$988.00 25% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/ea7fd18b9330531777a655c317472e0d3f11e7756509c2335f65923a6835c3c6/03f847ce-9505-4ece-8861-8aca37e15d65.jpg?w=1200&ssl=1&quality=75" alt="Image 29: Heat Retention Mug with Lid"></div>
+
+<p align="center"><em>Image 29: Heat Retention Mug with Lid</em></p>
+
+Hario
+
+Heat Retention Mug with Lid
+
+$18.22
+
+$35.90 49% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/177cfe33a40629e40cc5371840d92f44bcb59c072936495f4692d1504e878ae8/abd82252-209f-4274-81c3-d03eb77888ae.jpg?w=1200&ssl=1&quality=75" alt="Image 30: Roasted Rosemary Turkey"></div>
+
+<p align="center"><em>Image 30: Roasted Rosemary Turkey</em></p>
+
+RedMart
+
+$69.25
+
+$76.95 10% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/c2488e93ccb1a0db98412a38ca293a23db0be1dd94f5e33f501a5a281b54b311/b969e1ca-5487-4410-99b7-5fa0d11213a1.jpg?w=1200&ssl=1&quality=75" alt="Image 31: Creami Ice Cream Maker"></div>
+
+<p align="center"><em>Image 31: Creami Ice Cream Maker</em></p>
+
+Ninja
+
+$299.00
+
+$408.00 27% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/9e9653314c743b319fd7fbedeb19d50b273aa2bfab5777277a35d080a4042ec1/d47b7377-8d20-4eeb-931c-536253055e5c.jpg?w=1200&ssl=1&quality=75" alt="Image 32: Dune: Exposures"></div>
+
+<p align="center"><em>Image 32: Dune: Exposures</em></p>
+
+Greig Fraser
+
+$61.24
+
+$107.95 43% off
+
+所有商品均由新报业媒体购物团队严选。若您通过我们的链接购买，我们可能会获得佣金收益。
+
+* 19分钟前 ## 一年风雨几多煎熬 “熬”当选2026年年度汉字 * 41分钟前 ## 香港接连发生网安事故 约600企业申请AI保安扫描 * 52分钟前 ## 美国清真寺枪击案后再爆冲突 右翼活动人士被拘留 * 54分钟前 ## 英语四级考翻译中国传统文化用语 考生大呼吃力 * 1小时前 ## 日中韩文化部长会议重启无期 城市间交流仍持续 * 1小时前 ## 【图集】霍启山大婚 李家超梁振英林郑月娥等人到贺
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/zbsg_banner/2026/11/e09208e9.gif?w=1200&ssl=1&quality=75" alt="Image 34: Subscription Promo"></div>
+
+<p align="center"><em>Image 34: Subscription Promo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/s3fs-public/2024-10/zaobao-active-aging-720x240.png?w=1200&ssl=1&quality=75" alt="Image 35: 壮龄go!"></div>
+
+<p align="center"><em>Image 35: 壮龄go!</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/s3fs-public/2024-06/lianhe-zaobao-club-720x240.png?w=1200&ssl=1&quality=75" alt="Image 36: Lianhe Zaobao Club"></div>
+
+<p align="center"><em>Image 36: Lianhe Zaobao Club</em></p>
+
+* 最新 * 新加坡 * 东南亚 * 国际 * 中国
+
+* 财经 * * 新加坡股市 * 新加坡财经 * 全球财经 * 中国财经 * 投资理财 * 房产 * 美国股市 * 中小企业 * 起步创新 * 财经人物
+
+* 言论 * * 社论 * 评论 * 交流站 * 漫画
+
+* 娱乐 * * 明星 * 影视 * 音乐 * 韩流 * 送礼
+
+* 生活 * * 壮龄go! * 特写 * 美食 * 旅行 * 文化艺术 * 人文史地 * 专栏 * @世代 * 生态与环保 * 时尚与美容 * 设计与家居 * 光影 * 科玩 * 科普 * 汽车 * 心事家事 * 精选 * 特辑 * 早报校园 * 热门 * 生活贴士 * 星座与生肖
+
+* 体育 * 视频 * * 新闻 * 娱乐 * 生活 * 系列节目 * 直播
+
+* 播客 * 互动新闻 * 专题 * 保健
+
+* 新明日报 * 早报俱乐部 * 电子报 * 国际版 * 中国版 * ENGLISH
+
+* 关于我们 * 关注我们 * 广告联络 * 加入我们 * 常见问题 * 联络我们 * 投函/投稿
+
+热线
+
+新报业媒体总机
+
+63196319
+
+订阅热线
+
+63883838
+
+早报广告联系
+
+新闻热线
+
+1800-7416388 或92288736
+
+* 新报业媒体网站 * 网络条款 * 个人资料保护声明 * 全检索 * ZShop集品店 * 海峡时报 * 商业时报
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/FooterLogo-DITbEuhX.webp?w=1200&ssl=1&quality=75" alt="Image 39: footer-logo"></div>
+
+<p align="center"><em>Image 39: footer-logo</em></p>
+
+MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com
+
+提醒：新加坡网络业者若未经许可，擅自引用本网内容将面对法律行动。
+
+第三方公司可能在早报网站宣传他们的产品或服务。不过您跟第三方公司的任何交易与早报网站无关，早报将不会对可能引起的任何损失负责。
+
+2.1.32
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/gift-close-Inroj-LA.webp?w=1200&ssl=1&quality=75" alt="Image 40: Close gift modal"></div>
+
+<p align="center"><em>Image 40: Close gift modal</em></p>
+
+订户专享 赠阅文章
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/gift-gray-S7WvrpKV.webp?w=1200&ssl=1&quality=75" alt="Image 41: Gift subscribe icon"></div>
+
+<p align="center"><em>Image 41: Gift subscribe icon</em></p>
+
+早报VIP会员登录后，即可使用此功能。
+
+登录
+
+立即订阅
+
+早报VIP会员每月可赠阅 5 篇订户专享文章。 了解更多
+
+<div align="center"><img src="https://i3.wp.com/t.co/1/i/adsct?w=1200&ssl=1&quality=75" alt="Image 43"></div>
+
+<p align="center"><em>Image 43</em></p>
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/1/i/adsct?w=1200&ssl=1&quality=75" alt="Image 44"></div>
+
+<p align="center"><em>Image 44</em></p>
 
 > 原文出處：[郑丽文：国民党不能再和稀泥 不能败选后就怀忧丧志](https://www.zaobao.com.sg/news/china/story20261213-10146659)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
 
@@ -758,9 +6790,71 @@ G20峰会星期一至星期二（12月14日至15日）在美国佛罗里达州�
 
 *2026-12-13 10:04*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5d2b15cb64fa05889ea08c9b7084130bc1a255ede9cb0468b7faf1e86a178715%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国小米SU7电动车开启辅助驾驶时，突然在道路实线段变道撞上货车。车主质疑车辆存在重大安全隐患，门店则认为事故责任应由驾驶员承担。 （小米汽车官网）"></div>
+简
 
-<p align="center"><em>中国小米SU7电动车开启辅助驾驶时，突然在道路实线段变道撞上货车。车主质疑车辆存在重大安全隐患，门店则认为事故责任应由驾驶员承担。 （小米汽车官网）</em></p>
+繁
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=1200&ssl=1&quality=75" alt="Image 2: Zaobao"></div>
+
+<p align="center"><em>Image 2: Zaobao</em></p>
+
+早报俱乐部 电子报
+
+订阅
+
+* * *
+
+新加坡股市 新加坡财经 全球财经 中国财经 投资理财 房产 美国股市 中小企业 起步创新 财经人物
+
+社论 评论 交流站 漫画
+
+明星 影视 音乐 韩流 送礼
+
+壮龄go! 特写 美食 旅行 文化艺术 人文史地 专栏 @世代 生态与环保 时尚与美容 设计与家居 光影 科玩 科普 汽车 心事家事 精选 特辑 早报校园 热门 生活贴士 星座与生肖
+
+新闻 娱乐 生活 系列节目 直播
+
+特朗普
+
+发布/2026年12月13日 10:04
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/facebook-icon-Dq4ktqSN.webp?w=1200&ssl=1&quality=75" alt="Image 5: facebook"></div>
+
+<p align="center"><em>Image 5: facebook</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/twitter-icon-CNMwrHKe.webp?w=1200&ssl=1&quality=75" alt="Image 6: twitter"></div>
+
+<p align="center"><em>Image 6: twitter</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/telegram-icon-hsOK1GJu.webp?w=1200&ssl=1&quality=75" alt="Image 9: telegram"></div>
+
+<p align="center"><em>Image 9: telegram</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/email-icon-DyB-xr1c.webp?w=1200&ssl=1&quality=75" alt="Image 10: email"></div>
+
+<p align="center"><em>Image 10: email</em></p>
+
+小 标准 中 大
+
+设为谷歌新闻首选来源
+
+中国拟修法 设自驾车道路交通安全制度
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0243d0f826ab0fab1b72ff2d2456883a9be6e3ffc3d4f609eff423bfcf63a1c9?w=1200&ssl=1&quality=75" alt="Image 12: 中国拟修法 设自驾车道路交通安全制度"></div>
+
+<p align="center"><em>Image 12: 中国拟修法 设自驾车道路交通安全制度</em></p>
+
+辅助驾驶存在安全隐患 小米召回逾11万辆SU7
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6bcfe991ced381ce8ae3a545b7bbd692700d05031a6c893ca6af5f005d2b5cc7?w=1200&ssl=1&quality=75" alt="Image 13: 辅助驾驶存在安全隐患 小米召回逾11万辆SU7"></div>
+
+<p align="center"><em>Image 13: 辅助驾驶存在安全隐患 小米召回逾11万辆SU7</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5d2b15cb64fa05889ea08c9b7084130bc1a255ede9cb0468b7faf1e86a178715?w=1200&ssl=1&quality=75" alt="Image 14: 中国小米SU7电动车开启辅助驾驶时，突然在道路实线段变道撞上货车。车主质疑车辆存在重大安全隐患，门店则认为事故责任应由驾驶员承担。 （小米汽车官网）"></div>
+
+<p align="center"><em>Image 14: 中国小米SU7电动车开启辅助驾驶时，突然在道路实线段变道撞上货车。车主质疑车辆存在重大安全隐患，门店则认为事故责任应由驾驶员承担。 （小米汽车官网）</em></p>
+
+中国小米SU7电动车开启辅助驾驶时，突然在道路实线段变道撞上货车。车主质疑车辆存在重大安全隐患，门店则认为事故责任应由驾驶员承担。 （小米汽车官网）
 
 中国小米SU7电动车开启辅助驾驶时，突然在道路实线段变道，与大货车发生碰撞。车主质疑车辆存在重大安全隐患，要求换车或按全损处理，门店则认为事故责任应由驾驶员承担。
 
@@ -772,19 +6866,293 @@ G20峰会星期一至星期二（12月14日至15日）在美国佛罗里达州�
 
 不过，赵先生认为，实线不能变道是常识，他认为这属于重大安全隐患，要求换车或按全损处理。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0243d0f826ab0fab1b72ff2d2456883a9be6e3ffc3d4f609eff423bfcf63a1c9&q=75" alt="中国拟修法 设自驾车道路交通安全制度"></div>
-
-<p align="center"><em>中国拟修法 设自驾车道路交通安全制度</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6bcfe991ced381ce8ae3a545b7bbd692700d05031a6c893ca6af5f005d2b5cc7&q=75" alt="辅助驾驶存在安全隐患 小米召回逾11万辆SU7"></div>
-
-<p align="center"><em>辅助驾驶存在安全隐患 小米召回逾11万辆SU7</em></p>
+中国拟修法 设自驾车道路交通安全制度 辅助驾驶存在安全隐患 小米召回逾11万辆SU7
 
 小米门店则称，L2级辅助驾驶事故应由驾驶员承担全部责任，并建议赵先生通过法律途径解决。门店已将事件上报厂家，但无权调取车辆后台数据或出具技术报告。目前，小米厂家未正式回应。
 
 中国现有国家标准将汽车驾驶自动化分成L0至L5六个等级。
 
 新华社今年9月报道，目前，市场上销售的车型基本都属于L2级范畴，即组合驾驶辅助，系统只能承担一些基本的驾驶操作任务，例如控制车速、车道保持等，所谓“智驾”并不具备自动驾驶功能，驾驶员依旧是最终责任主体。
+
+订户登录后，即可阅读全文
+
+用户最爱
+
+*第一年$59.40，第二年起每年$118.80
+
+立即解锁
+
+可随时退订
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/tag-icon-DBg1OUV_.webp?w=1200&ssl=1&quality=75" alt="Image 18: tag icon"></div>
+
+<p align="center"><em>Image 18: tag icon</em></p>
+
+小米 新能源汽车
+
+上一篇 惠英红等12名港人当选中国文联委员 成龙因年龄因素未连任 下一篇 郑丽文：国民党不能再和稀泥 不能败选后就怀忧丧志
+
+购买此文章
+
+<div align="center"><img src="https://www.zaobao.com.sg/assets/newspost-DRpGSKjh.svg" alt="Image 19"></div>
+
+<p align="center"><em>Image 19</em></p>
+
+热文推荐
+
+Ad 3 Materials Oregon Officials Are Banning From Kitchens Kitchen Story Time Learn More
+
+Undo
+
+Ad [That "mucus" stuck in your throat may not be mucus at all Short of Breath Lately?](https://healthnationmonitor.com/us-adv-aff-01 "That \"mucus\" stuck in your throat may not be mucus at all")
+
+Ad Some Timeshare Resorts Quietly Refunding Owners - Is Yours On the List?SilverPenny Learn More
+
+Ad Everything Must Go At Temu Now TEMU Shop Now
+
+Ad Women Over 60 Who Hold Their Purse on Their Lap at Lunch Are Turning to a 10-Minute Routine SculptHer
+
+Ad Facing Dentures? There's a 3rd Option Nobody Mentions Oralux Learn More
+
+Ad Dad Slept 9 Hours in a Hotel Bed. Then I Read the Pillowcase Tag.Brand New Sheets Learn More
+
+Ad No Monthly Payments - The New Way To Tap Home Equity - Way Easier Than HELOC Top Loans Today Learn More
+
+Ad The Money Move Most People Skip (It's Not a Budget)Dow Janes Learn More
+
+Ad The Ultra-Soft Waffle Sweatshirt Loved by Thousands of Men Harrison & Brooks Shop Now
+
+Ad The Dalles: Plan Will Install Solar For $0 Cost If You Live In These Zip Codes Energy Bill Cruncher
+
+Ad The Real Reason This Knife Maker Is Closing After 55 Years (It's Not His Age)Sakura Knives Learn More
+
+推荐购买
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3a485db831466582f8a0b73cc5caee581c2372067d5d54143c88b659f425d5c6/7e1c3ddd-a4f2-4cfb-a3b0-cceb0652811f.jpg?w=1200&ssl=1&quality=75" alt="Image 22: 2027 Tabletop Calendar"></div>
+
+<p align="center"><em>Image 22: 2027 Tabletop Calendar</em></p>
+
+Midori
+
+$15.08
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/4c620b2d72dc39f4077ef4bf5a22fabb092179caeff28e62999d168659b06b05/c6dce8eb-56d1-42f9-9d60-41d54ccc39cd.jpg?w=1200&ssl=1&quality=75" alt="Image 23: Switch 2 The Legend of Zelda 40th Anniversary Edition"></div>
+
+<p align="center"><em>Image 23: Switch 2 The Legend of Zelda 40th Anniversary Edition</em></p>
+
+Nintendo
+
+Switch 2 The Legend of Zelda 40th Anniversary Edition
+
+$829.00
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3a0c0e0cf2aa01fe7442f998cface717f7b3934ccf7ebefe0cf1f324e2f5ab36/6b51c360-e93b-4266-8452-30fb68799a8c.jpg?w=1200&ssl=1&quality=75" alt="Image 24: UNO Rocket Shape Wireless Charger 25W"></div>
+
+<p align="center"><em>Image 24: UNO Rocket Shape Wireless Charger 25W</em></p>
+
+Ugreen
+
+UNO Rocket Shape Wireless Charger 25W
+
+$71.99
+
+$81.00 11% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/4b097e4e783bd35a5e017c7b9e9a5ce40097206542aa77d354c1d3e584182beb/6928afad-d190-419a-b805-60821db61dff.jpg?w=1200&ssl=1&quality=75" alt="Image 25: PartyBox Wireless Mic, Pack of 2"></div>
+
+<p align="center"><em>Image 25: PartyBox Wireless Mic, Pack of 2</em></p>
+
+JBL
+
+PartyBox Wireless Mic, Pack of 2
+
+$199.00
+
+$249.00 20% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/f2792e19c607b7afc8fbf0f212771c96b8be0d0841a8d06f4ea52c9005d10477/cd083071-db49-44cc-8077-2d6be783066c.jpg?w=1200&ssl=1&quality=75" alt="Image 26: Plush Bluetooth Speaker"></div>
+
+<p align="center"><em>Image 26: Plush Bluetooth Speaker</em></p>
+
+Thecoopidea
+
+$39.90
+
+$59.90 33% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/011f8900ad29e8be3fd37a5b8a3d70dc38baf6b814bccc77c8cf8c08f5ac0a34/e318c574-abfa-4630-8656-ed410a455b4d.jpg?w=1200&ssl=1&quality=75" alt="Image 27: Noise-Cancelling Earbuds WF-C710N"></div>
+
+<p align="center"><em>Image 27: Noise-Cancelling Earbuds WF-C710N</em></p>
+
+Sony
+
+Noise-Cancelling Earbuds WF-C710N
+
+$109.00
+
+$199.00 45% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/c99230cd95d711a7fc92f5f7961f3c1e30d6d27310511b9a029c8c336de10647/cc6b7326-c466-4b1a-9bc2-635e2a8a9693.png?w=1200&ssl=1&quality=75" alt="Image 28: Steam Mop"></div>
+
+<p align="center"><em>Image 28: Steam Mop</em></p>
+
+Shark
+
+$99.00
+
+$208.00 52% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/54c7ce3bb4b3f3e6098e3a9ed0248285984b161a6e2278a8f5795c1a4787e68d/03f623fd-9ede-4755-a007-9970cb726c55.jpg?w=1200&ssl=1&quality=75" alt="Image 29: Mini Food Processor"></div>
+
+<p align="center"><em>Image 29: Mini Food Processor</em></p>
+
+KitchenAid
+
+$154.00
+
+$179.00 14% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3ac0fef904a8cc1ca3f3da88fccf94aa919f2bdcdc708e536933b54c49634665/ed9e300d-5860-4008-a88b-ceb7dfb50ad2.jpg?w=1200&ssl=1&quality=75" alt="Image 30: Galaxy Watch Ultra 2"></div>
+
+<p align="center"><em>Image 30: Galaxy Watch Ultra 2</em></p>
+
+Samsung
+
+$741.00
+
+$988.00 25% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/ea7fd18b9330531777a655c317472e0d3f11e7756509c2335f65923a6835c3c6/03f847ce-9505-4ece-8861-8aca37e15d65.jpg?w=1200&ssl=1&quality=75" alt="Image 31: Heat Retention Mug with Lid"></div>
+
+<p align="center"><em>Image 31: Heat Retention Mug with Lid</em></p>
+
+Hario
+
+Heat Retention Mug with Lid
+
+$18.22
+
+$35.90 49% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/177cfe33a40629e40cc5371840d92f44bcb59c072936495f4692d1504e878ae8/abd82252-209f-4274-81c3-d03eb77888ae.jpg?w=1200&ssl=1&quality=75" alt="Image 32: Roasted Rosemary Turkey"></div>
+
+<p align="center"><em>Image 32: Roasted Rosemary Turkey</em></p>
+
+RedMart
+
+$69.25
+
+$76.95 10% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/c2488e93ccb1a0db98412a38ca293a23db0be1dd94f5e33f501a5a281b54b311/b969e1ca-5487-4410-99b7-5fa0d11213a1.jpg?w=1200&ssl=1&quality=75" alt="Image 33: Creami Ice Cream Maker"></div>
+
+<p align="center"><em>Image 33: Creami Ice Cream Maker</em></p>
+
+Ninja
+
+$299.00
+
+$408.00 27% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/9e9653314c743b319fd7fbedeb19d50b273aa2bfab5777277a35d080a4042ec1/d47b7377-8d20-4eeb-931c-536253055e5c.jpg?w=1200&ssl=1&quality=75" alt="Image 34: Dune: Exposures"></div>
+
+<p align="center"><em>Image 34: Dune: Exposures</em></p>
+
+Greig Fraser
+
+$61.24
+
+$107.95 43% off
+
+所有商品均由新报业媒体购物团队严选。若您通过我们的链接购买，我们可能会获得佣金收益。
+
+* 19分钟前 ## 一年风雨几多煎熬 “熬”当选2026年年度汉字 * 41分钟前 ## 香港接连发生网安事故 约600企业申请AI保安扫描 * 52分钟前 ## 美国清真寺枪击案后再爆冲突 右翼活动人士被拘留 * 54分钟前 ## 英语四级考翻译中国传统文化用语 考生大呼吃力 * 1小时前 ## 日中韩文化部长会议重启无期 城市间交流仍持续 * 1小时前 ## 【图集】霍启山大婚 李家超梁振英林郑月娥等人到贺
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/zbsg_banner/2026/11/e09208e9.gif?w=1200&ssl=1&quality=75" alt="Image 36: Subscription Promo"></div>
+
+<p align="center"><em>Image 36: Subscription Promo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/s3fs-public/2024-10/zaobao-active-aging-720x240.png?w=1200&ssl=1&quality=75" alt="Image 37: 壮龄go!"></div>
+
+<p align="center"><em>Image 37: 壮龄go!</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/s3fs-public/2024-06/lianhe-zaobao-club-720x240.png?w=1200&ssl=1&quality=75" alt="Image 38: Lianhe Zaobao Club"></div>
+
+<p align="center"><em>Image 38: Lianhe Zaobao Club</em></p>
+
+* 最新 * 新加坡 * 东南亚 * 国际 * 中国
+
+* 财经 * * 新加坡股市 * 新加坡财经 * 全球财经 * 中国财经 * 投资理财 * 房产 * 美国股市 * 中小企业 * 起步创新 * 财经人物
+
+* 言论 * * 社论 * 评论 * 交流站 * 漫画
+
+* 娱乐 * * 明星 * 影视 * 音乐 * 韩流 * 送礼
+
+* 生活 * * 壮龄go! * 特写 * 美食 * 旅行 * 文化艺术 * 人文史地 * 专栏 * @世代 * 生态与环保 * 时尚与美容 * 设计与家居 * 光影 * 科玩 * 科普 * 汽车 * 心事家事 * 精选 * 特辑 * 早报校园 * 热门 * 生活贴士 * 星座与生肖
+
+* 体育 * 视频 * * 新闻 * 娱乐 * 生活 * 系列节目 * 直播
+
+* 播客 * 互动新闻 * 专题 * 保健
+
+* 新明日报 * 早报俱乐部 * 电子报 * 国际版 * 中国版 * ENGLISH
+
+* 关于我们 * 关注我们 * 广告联络 * 加入我们 * 常见问题 * 联络我们 * 投函/投稿
+
+热线
+
+新报业媒体总机
+
+63196319
+
+订阅热线
+
+63883838
+
+早报广告联系
+
+新闻热线
+
+1800-7416388 或92288736
+
+* 新报业媒体网站 * 网络条款 * 个人资料保护声明 * 全检索 * ZShop集品店 * 海峡时报 * 商业时报
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/FooterLogo-DITbEuhX.webp?w=1200&ssl=1&quality=75" alt="Image 41: footer-logo"></div>
+
+<p align="center"><em>Image 41: footer-logo</em></p>
+
+MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com
+
+提醒：新加坡网络业者若未经许可，擅自引用本网内容将面对法律行动。
+
+第三方公司可能在早报网站宣传他们的产品或服务。不过您跟第三方公司的任何交易与早报网站无关，早报将不会对可能引起的任何损失负责。
+
+2.1.32
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/gift-close-Inroj-LA.webp?w=1200&ssl=1&quality=75" alt="Image 42: Close gift modal"></div>
+
+<p align="center"><em>Image 42: Close gift modal</em></p>
+
+订户专享 赠阅文章
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/gift-gray-S7WvrpKV.webp?w=1200&ssl=1&quality=75" alt="Image 43: Gift subscribe icon"></div>
+
+<p align="center"><em>Image 43: Gift subscribe icon</em></p>
+
+早报VIP会员登录后，即可使用此功能。
+
+登录
+
+立即订阅
+
+早报VIP会员每月可赠阅 5 篇订户专享文章。 了解更多
+
+<div align="center"><img src="https://i3.wp.com/t.co/1/i/adsct?w=1200&ssl=1&quality=75" alt="Image 45"></div>
+
+<p align="center"><em>Image 45</em></p>
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/1/i/adsct?w=1200&ssl=1&quality=75" alt="Image 46"></div>
+
+<p align="center"><em>Image 46</em></p>
 
 > 原文出處：[小米SU7辅助驾驶变道撞货车 车主质疑责任认定](https://www.zaobao.com.sg/news/china/story20261213-10146632)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
 
@@ -794,9 +7162,65 @@ G20峰会星期一至星期二（12月14日至15日）在美国佛罗里达州�
 
 *2026-12-13 09:41*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0ae64f212d34a5e8cdfb5735da3a271f46619a8d0933fbfc22c8340f6b9df157%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="香港演员惠英红上星期五（12月11日）在微博发文表示，很荣幸能够参加中国文联第十二次全国代表大会。据港媒报道，她当选了中国文联全国委员会委员。惠英红曾三度夺得香港电影金像奖最佳女主角。 （惠英红微博）"></div>
+简
 
-<p align="center"><em>香港演员惠英红上星期五（12月11日）在微博发文表示，很荣幸能够参加中国文联第十二次全国代表大会。据港媒报道，她当选了中国文联全国委员会委员。惠英红曾三度夺得香港电影金像奖最佳女主角。 （惠英红微博）</em></p>
+繁
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=1200&ssl=1&quality=75" alt="Image 2: Zaobao"></div>
+
+<p align="center"><em>Image 2: Zaobao</em></p>
+
+早报俱乐部 电子报
+
+订阅
+
+* * *
+
+新加坡股市 新加坡财经 全球财经 中国财经 投资理财 房产 美国股市 中小企业 起步创新 财经人物
+
+社论 评论 交流站 漫画
+
+明星 影视 音乐 韩流 送礼
+
+壮龄go! 特写 美食 旅行 文化艺术 人文史地 专栏 @世代 生态与环保 时尚与美容 设计与家居 光影 科玩 科普 汽车 心事家事 精选 特辑 早报校园 热门 生活贴士 星座与生肖
+
+新闻 娱乐 生活 系列节目 直播
+
+特朗普
+
+发布/2026年12月13日 09:41
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/facebook-icon-Dq4ktqSN.webp?w=1200&ssl=1&quality=75" alt="Image 5: facebook"></div>
+
+<p align="center"><em>Image 5: facebook</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/twitter-icon-CNMwrHKe.webp?w=1200&ssl=1&quality=75" alt="Image 6: twitter"></div>
+
+<p align="center"><em>Image 6: twitter</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/telegram-icon-hsOK1GJu.webp?w=1200&ssl=1&quality=75" alt="Image 9: telegram"></div>
+
+<p align="center"><em>Image 9: telegram</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/email-icon-DyB-xr1c.webp?w=1200&ssl=1&quality=75" alt="Image 10: email"></div>
+
+<p align="center"><em>Image 10: email</em></p>
+
+小 标准 中 大
+
+设为谷歌新闻首选来源
+
+出席中国文联大会或被罚 吴克群：罚再多都愿意
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1beedf04d23511eb261fdfc0d9e93859d9eaffa5e73ad96ecc826965e4ef0ff2?w=1200&ssl=1&quality=75" alt="Image 12: 出席中国文联大会或被罚 吴克群：罚再多都愿意"></div>
+
+<p align="center"><em>Image 12: 出席中国文联大会或被罚 吴克群：罚再多都愿意</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0ae64f212d34a5e8cdfb5735da3a271f46619a8d0933fbfc22c8340f6b9df157?w=1200&ssl=1&quality=75" alt="Image 13: 香港演员惠英红上星期五（12月11日）在微博发文表示，很荣幸能够参加中国文联第十二次全国代表大会。据港媒报道，她当选了中国文联全国委员会委员。惠英红曾三度夺得香港电影金像奖最佳女主角。 （惠英红微博）"></div>
+
+<p align="center"><em>Image 13: 香港演员惠英红上星期五（12月11日）在微博发文表示，很荣幸能够参加中国文联第十二次全国代表大会。据港媒报道，她当选了中国文联全国委员会委员。惠英红曾三度夺得香港电影金像奖最佳女主角。 （惠英红微博）</em></p>
+
+香港演员惠英红上星期五（12月11日）在微博发文表示，很荣幸能够参加中国文联第十二次全国代表大会。据港媒报道，她当选了中国文联全国委员会委员。惠英红曾三度夺得香港电影金像奖最佳女主角。 （惠英红微博）
 
 中国文学艺术界联合会（简称中国文联）第十二次全国代表大会上周在北京闭幕，香港知名艺人惠英红、王祖蓝等12名港人当选中国文联全国委员会委员，上届委员成龙、曾志伟因年龄因素未再连任。
 
@@ -808,197 +7232,293 @@ G20峰会星期一至星期二（12月14日至15日）在美国佛罗里达州�
 
 据新华社报道，中国文联第十二届全国委员会第一次会议上星期四（12月10日）在北京举行，会议选举产生新一届领导机构，铁凝连任中国文联主席。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1beedf04d23511eb261fdfc0d9e93859d9eaffa5e73ad96ecc826965e4ef0ff2&q=75" alt="出席中国文联大会或被罚 吴克群：罚再多都愿意"></div>
-
-<p align="center"><em>出席中国文联大会或被罚 吴克群：罚再多都愿意</em></p>
+彭丽媛连任中国文联副主席 出席中国文联大会或被罚 吴克群：罚再多都愿意
 
 中国国家主席习近平的夫人彭丽媛连任中国文联副主席。这是彭丽媛自2011年以来，连续第四届当选中国文联副主席。
 
 霍启刚等七人当选主席团委员。《明报》报道称，据悉这是首次有港人获安排为文联主席团委员。
 
+订户登录后，即可阅读全文
+
+用户最爱
+
+*第一年$59.40，第二年起每年$118.80
+
+立即解锁
+
+可随时退订
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/tag-icon-DBg1OUV_.webp?w=1200&ssl=1&quality=75" alt="Image 16: tag icon"></div>
+
+<p align="center"><em>Image 16: tag icon</em></p>
+
+惠英红 王祖蓝 成龙 彭丽媛
+
+上一篇 中科院撤下两院士简历 下一篇 小米SU7辅助驾驶变道撞货车 车主质疑责任认定
+
+购买此文章
+
+<div align="center"><img src="https://www.zaobao.com.sg/assets/newspost-DRpGSKjh.svg" alt="Image 17"></div>
+
+<p align="center"><em>Image 17</em></p>
+
+热文推荐
+
+Ad 3 Materials Oregon Officials Are Banning From Kitchens Kitchen Story Time Learn More
+
+Undo
+
+Ad [That "mucus" stuck in your throat may not be mucus at all Short of Breath Lately?](https://healthnationmonitor.com/us-adv-aff-01 "That \"mucus\" stuck in your throat may not be mucus at all")
+
+Ad Some Timeshare Resorts Quietly Refunding Owners - Is Yours On the List?SilverPenny Learn More
+
+Ad Everything Must Go At Temu Now TEMU Shop Now
+
+Ad Women Over 60 Who Hold Their Purse on Their Lap at Lunch Are Turning to a 10-Minute Routine SculptHer
+
+Ad Dad Slept 9 Hours in a Hotel Bed. Then I Read the Pillowcase Tag.Brand New Sheets Learn More
+
+Ad Periodontists Amazed: No longer just dentures or implants, there's a 3rd option Oralux Learn More
+
+Ad No Monthly Payments - The New Way To Tap Home Equity - Way Easier Than HELOC Top Loans Today Learn More
+
+Ad The Money Move Most People Skip (It's Not a Budget)Dow Janes Learn More
+
+Ad The Ultra-Soft Waffle Sweatshirt Loved by Thousands of Men Harrison & Brooks Shop Now
+
+Ad The Dalles: Plan Will Install Solar For $0 Cost If You Live In These Zip Codes Energy Bill Cruncher
+
+Ad She Mixed Yogurt With This - Now She Can't Stop Losing Weight Women's Wellness Learn More
+
+推荐购买
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3a485db831466582f8a0b73cc5caee581c2372067d5d54143c88b659f425d5c6/7e1c3ddd-a4f2-4cfb-a3b0-cceb0652811f.jpg?w=1200&ssl=1&quality=75" alt="Image 20: 2027 Tabletop Calendar"></div>
+
+<p align="center"><em>Image 20: 2027 Tabletop Calendar</em></p>
+
+Midori
+
+$15.08
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/4c620b2d72dc39f4077ef4bf5a22fabb092179caeff28e62999d168659b06b05/c6dce8eb-56d1-42f9-9d60-41d54ccc39cd.jpg?w=1200&ssl=1&quality=75" alt="Image 21: Switch 2 The Legend of Zelda 40th Anniversary Edition"></div>
+
+<p align="center"><em>Image 21: Switch 2 The Legend of Zelda 40th Anniversary Edition</em></p>
+
+Nintendo
+
+Switch 2 The Legend of Zelda 40th Anniversary Edition
+
+$829.00
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3a0c0e0cf2aa01fe7442f998cface717f7b3934ccf7ebefe0cf1f324e2f5ab36/6b51c360-e93b-4266-8452-30fb68799a8c.jpg?w=1200&ssl=1&quality=75" alt="Image 22: UNO Rocket Shape Wireless Charger 25W"></div>
+
+<p align="center"><em>Image 22: UNO Rocket Shape Wireless Charger 25W</em></p>
+
+Ugreen
+
+UNO Rocket Shape Wireless Charger 25W
+
+$71.99
+
+$81.00 11% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/4b097e4e783bd35a5e017c7b9e9a5ce40097206542aa77d354c1d3e584182beb/6928afad-d190-419a-b805-60821db61dff.jpg?w=1200&ssl=1&quality=75" alt="Image 23: PartyBox Wireless Mic, Pack of 2"></div>
+
+<p align="center"><em>Image 23: PartyBox Wireless Mic, Pack of 2</em></p>
+
+JBL
+
+PartyBox Wireless Mic, Pack of 2
+
+$199.00
+
+$249.00 20% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/f2792e19c607b7afc8fbf0f212771c96b8be0d0841a8d06f4ea52c9005d10477/cd083071-db49-44cc-8077-2d6be783066c.jpg?w=1200&ssl=1&quality=75" alt="Image 24: Plush Bluetooth Speaker"></div>
+
+<p align="center"><em>Image 24: Plush Bluetooth Speaker</em></p>
+
+Thecoopidea
+
+$39.90
+
+$59.90 33% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/011f8900ad29e8be3fd37a5b8a3d70dc38baf6b814bccc77c8cf8c08f5ac0a34/e318c574-abfa-4630-8656-ed410a455b4d.jpg?w=1200&ssl=1&quality=75" alt="Image 25: Noise-Cancelling Earbuds WF-C710N"></div>
+
+<p align="center"><em>Image 25: Noise-Cancelling Earbuds WF-C710N</em></p>
+
+Sony
+
+Noise-Cancelling Earbuds WF-C710N
+
+$109.00
+
+$199.00 45% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/c99230cd95d711a7fc92f5f7961f3c1e30d6d27310511b9a029c8c336de10647/cc6b7326-c466-4b1a-9bc2-635e2a8a9693.png?w=1200&ssl=1&quality=75" alt="Image 26: Steam Mop"></div>
+
+<p align="center"><em>Image 26: Steam Mop</em></p>
+
+Shark
+
+$99.00
+
+$208.00 52% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/54c7ce3bb4b3f3e6098e3a9ed0248285984b161a6e2278a8f5795c1a4787e68d/03f623fd-9ede-4755-a007-9970cb726c55.jpg?w=1200&ssl=1&quality=75" alt="Image 27: Mini Food Processor"></div>
+
+<p align="center"><em>Image 27: Mini Food Processor</em></p>
+
+KitchenAid
+
+$154.00
+
+$179.00 14% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3ac0fef904a8cc1ca3f3da88fccf94aa919f2bdcdc708e536933b54c49634665/ed9e300d-5860-4008-a88b-ceb7dfb50ad2.jpg?w=1200&ssl=1&quality=75" alt="Image 28: Galaxy Watch Ultra 2"></div>
+
+<p align="center"><em>Image 28: Galaxy Watch Ultra 2</em></p>
+
+Samsung
+
+$741.00
+
+$988.00 25% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/ea7fd18b9330531777a655c317472e0d3f11e7756509c2335f65923a6835c3c6/03f847ce-9505-4ece-8861-8aca37e15d65.jpg?w=1200&ssl=1&quality=75" alt="Image 29: Heat Retention Mug with Lid"></div>
+
+<p align="center"><em>Image 29: Heat Retention Mug with Lid</em></p>
+
+Hario
+
+Heat Retention Mug with Lid
+
+$18.22
+
+$35.90 49% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/177cfe33a40629e40cc5371840d92f44bcb59c072936495f4692d1504e878ae8/abd82252-209f-4274-81c3-d03eb77888ae.jpg?w=1200&ssl=1&quality=75" alt="Image 30: Roasted Rosemary Turkey"></div>
+
+<p align="center"><em>Image 30: Roasted Rosemary Turkey</em></p>
+
+RedMart
+
+$69.25
+
+$76.95 10% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/c2488e93ccb1a0db98412a38ca293a23db0be1dd94f5e33f501a5a281b54b311/b969e1ca-5487-4410-99b7-5fa0d11213a1.jpg?w=1200&ssl=1&quality=75" alt="Image 31: Creami Ice Cream Maker"></div>
+
+<p align="center"><em>Image 31: Creami Ice Cream Maker</em></p>
+
+Ninja
+
+$299.00
+
+$408.00 27% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/9e9653314c743b319fd7fbedeb19d50b273aa2bfab5777277a35d080a4042ec1/d47b7377-8d20-4eeb-931c-536253055e5c.jpg?w=1200&ssl=1&quality=75" alt="Image 32: Dune: Exposures"></div>
+
+<p align="center"><em>Image 32: Dune: Exposures</em></p>
+
+Greig Fraser
+
+$61.24
+
+$107.95 43% off
+
+所有商品均由新报业媒体购物团队严选。若您通过我们的链接购买，我们可能会获得佣金收益。
+
+* 19分钟前 ## 一年风雨几多煎熬 “熬”当选2026年年度汉字 * 41分钟前 ## 香港接连发生网安事故 约600企业申请AI保安扫描 * 52分钟前 ## 美国清真寺枪击案后再爆冲突 右翼活动人士被拘留 * 54分钟前 ## 英语四级考翻译中国传统文化用语 考生大呼吃力 * 1小时前 ## 日中韩文化部长会议重启无期 城市间交流仍持续 * 1小时前 ## 【图集】霍启山大婚 李家超梁振英林郑月娥等人到贺
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/zbsg_banner/2026/11/e09208e9.gif?w=1200&ssl=1&quality=75" alt="Image 34: Subscription Promo"></div>
+
+<p align="center"><em>Image 34: Subscription Promo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/s3fs-public/2024-10/zaobao-active-aging-720x240.png?w=1200&ssl=1&quality=75" alt="Image 35: 壮龄go!"></div>
+
+<p align="center"><em>Image 35: 壮龄go!</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/s3fs-public/2024-06/lianhe-zaobao-club-720x240.png?w=1200&ssl=1&quality=75" alt="Image 36: Lianhe Zaobao Club"></div>
+
+<p align="center"><em>Image 36: Lianhe Zaobao Club</em></p>
+
+* 最新 * 新加坡 * 东南亚 * 国际 * 中国
+
+* 财经 * * 新加坡股市 * 新加坡财经 * 全球财经 * 中国财经 * 投资理财 * 房产 * 美国股市 * 中小企业 * 起步创新 * 财经人物
+
+* 言论 * * 社论 * 评论 * 交流站 * 漫画
+
+* 娱乐 * * 明星 * 影视 * 音乐 * 韩流 * 送礼
+
+* 生活 * * 壮龄go! * 特写 * 美食 * 旅行 * 文化艺术 * 人文史地 * 专栏 * @世代 * 生态与环保 * 时尚与美容 * 设计与家居 * 光影 * 科玩 * 科普 * 汽车 * 心事家事 * 精选 * 特辑 * 早报校园 * 热门 * 生活贴士 * 星座与生肖
+
+* 体育 * 视频 * * 新闻 * 娱乐 * 生活 * 系列节目 * 直播
+
+* 播客 * 互动新闻 * 专题 * 保健
+
+* 新明日报 * 早报俱乐部 * 电子报 * 国际版 * 中国版 * ENGLISH
+
+* 关于我们 * 关注我们 * 广告联络 * 加入我们 * 常见问题 * 联络我们 * 投函/投稿
+
+热线
+
+新报业媒体总机
+
+63196319
+
+订阅热线
+
+63883838
+
+早报广告联系
+
+新闻热线
+
+1800-7416388 或92288736
+
+* 新报业媒体网站 * 网络条款 * 个人资料保护声明 * 全检索 * ZShop集品店 * 海峡时报 * 商业时报
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/FooterLogo-DITbEuhX.webp?w=1200&ssl=1&quality=75" alt="Image 39: footer-logo"></div>
+
+<p align="center"><em>Image 39: footer-logo</em></p>
+
+MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com
+
+提醒：新加坡网络业者若未经许可，擅自引用本网内容将面对法律行动。
+
+第三方公司可能在早报网站宣传他们的产品或服务。不过您跟第三方公司的任何交易与早报网站无关，早报将不会对可能引起的任何损失负责。
+
+2.1.32
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/gift-close-Inroj-LA.webp?w=1200&ssl=1&quality=75" alt="Image 40: Close gift modal"></div>
+
+<p align="center"><em>Image 40: Close gift modal</em></p>
+
+订户专享 赠阅文章
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/gift-gray-S7WvrpKV.webp?w=1200&ssl=1&quality=75" alt="Image 41: Gift subscribe icon"></div>
+
+<p align="center"><em>Image 41: Gift subscribe icon</em></p>
+
+早报VIP会员登录后，即可使用此功能。
+
+登录
+
+立即订阅
+
+早报VIP会员每月可赠阅 5 篇订户专享文章。 了解更多
+
+<div align="center"><img src="https://i3.wp.com/t.co/1/i/adsct?w=1200&ssl=1&quality=75" alt="Image 43"></div>
+
+<p align="center"><em>Image 43</em></p>
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/1/i/adsct?w=1200&ssl=1&quality=75" alt="Image 44"></div>
+
+<p align="center"><em>Image 44</em></p>
+
 > 原文出處：[惠英红等12名港人当选中国文联委员 成龙因年龄因素未连任](https://www.zaobao.com.sg/news/china/story20261213-10146576)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
-
-
----
-### 美国清真寺枪击案后再爆冲突 右翼活动人士被拘留
-
-*2026-12-13 12:26*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F05ce456fc0b20b16a3684311cfb333f63f0091f0a38724542b691d029228b1bb%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="12月12日，美国威斯康星州密尔沃基市民众聚集在前一天发生致命枪击事件的伊斯兰中心附近，声援当地穆斯林社群。极右翼活动人士杰克·朗（中）到场后，与反对他的示威者发生对峙。 （路透社）"></div>
-
-<p align="center"><em>12月12日，美国威斯康星州密尔沃基市民众聚集在前一天发生致命枪击事件的伊斯兰中心附近，声援当地穆斯林社群。极右翼活动人士杰克·朗（中）到场后，与反对他的示威者发生对峙。 （路透社）</em></p>
-
-美国 威斯康星州密尔沃基市一座清真寺星期五发生致命枪击案后，右翼活动人士杰克·朗等人隔日到当地与聚集在清真寺外的民众对峙，随后遭警方拘留。
-
-威斯康星州格伦代尔警方星期六（12月12日）发声明说，警方截查一辆据报正逃离骚乱现场的皮卡车，并拘留车上六人，其中一人自称是杰克·朗（Jake Lang）。随后，多达150人聚集在警方截查车辆的现场，导致局势变得不安全。
-
-密尔沃基警方说，这辆皮卡车撞到一名警员。截至星期六晚间，警方尚未宣布对杰克·朗等人提出任何控罪。
-
-密尔沃基一座伊斯兰宣教中心星期五（12月11日） 发生枪击事件 ，造成一人死亡、一人受伤，枪手也被击毙。警方确认，19岁枪手菲特勒（Kaiden Fitterer）以穆斯林为袭击目标。
-
-杰克·朗事后公开赞扬枪手，并称计划为枪手家属筹款。他隔日（12月12日）前往清真寺与当地民众对峙，并在网上进行直播。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3ba3e914f9a7c385f9b1013788c64f8e54345756d02b56913af037440e186005&q=75" alt="美密尔沃基爆针对穆斯林枪击案酿一死 19岁枪手遭击毙"></div>
-
-<p align="center"><em>美密尔沃基爆针对穆斯林枪击案酿一死 19岁枪手遭击毙</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1e0cae92760a182039cc69fa8927411a66fe81cc381c0313ac5b212f4367284e&q=75" alt="特朗普赦免两只火鸡 延续白宫感恩节传统"></div>
-
-<p align="center"><em>特朗普赦免两只火鸡 延续白宫感恩节传统</em></p>
-
-密尔沃基市长约翰逊批评美国总统 特朗普 赦免杰克·朗。特朗普此前对涉及2021年1月6日国会山骚乱案的罪犯实施赦免，杰克·朗则是其中一人。约翰逊在社媒发文说，密尔沃基不欢迎煽动白人至上主义、纳粹思想鼓动及仇恨对立的人。
-
-特朗普星期六被问及清真寺枪击案时，形容事件十分可怕，并赞扬制止枪手的民众。
-
-杰克·朗今年3月也曾在纽约领导示威活动，抗议信奉伊斯兰教的纽约市长马姆达尼，并声称纽约正遭伊斯兰势力“接管”。
-
-> 原文出處：[美国清真寺枪击案后再爆冲突 右翼活动人士被拘留](https://www.zaobao.com.sg/news/world/story20261213-10146970)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
-
-
----
-### 普京将以视频方式出席G20峰会 泽连斯基接受节日停火提议
-
-*2026-12-13 11:25*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe129c03813dcbe347f803b9da926510c7d6b84177d46be9d46714f0934e971b9%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="美国总统特朗普星期六（12月12日）透露，俄罗斯总统普京将通过视频连线方式出席下周举行的二十国集团（G20）领导人峰会。 （法新社）"></div>
-
-<p align="center"><em>美国总统特朗普星期六（12月12日）透露，俄罗斯总统普京将通过视频连线方式出席下周举行的二十国集团（G20）领导人峰会。 （法新社）</em></p>
-
-美国 总统 特朗普 透露， 俄罗斯 总统 普京 将通过视频连线方式出席下周举行的 二十国集团（G20） 领导人峰会。 乌克兰 总统 泽连斯基 则证实，他已接受特朗普提出的节日期间停火建议。
-
-综合路透社和法新社报道，特朗普星期六（12月12日）抵达佛罗里达州西棕榈滩后告诉记者，普京将通过视频会议平台Zoom参与峰会。
-
-特朗普当天也证实，他前一天与泽连斯基通电话，双方谈话气氛良好，但他对俄乌迟迟未能达成和平协议感到不满。
-
-他说：“我告诉他，你们必须达成协议、签署协议，结束这一切。你们必须结束这场每月造成2万5000人死亡的战争。”
-
-泽连斯基在社媒发文说，他与特朗普通话50分钟，并已接受特朗普提出的节日期间停火建议。经过美国主导的谈判， 俄乌也正筹备战争 持续近六年来最大规模的战俘交换行动，预计很快就会落实。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd1c8dd9515f8b4b6b01d6c27ca8d53e89a1175e4f5a20298bf1c3729d17a78b5&q=75" alt="乌克兰明年国防开支创新高 占国内生产总值43.5%"></div>
-
-<p align="center"><em>乌克兰明年国防开支创新高 占国内生产总值43.5%</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fab9a7fda20287d022a02e71d0ccb913b83327d6544400b62c92250990557bd4e&q=75" alt="特朗普据报促泽连斯基赴莫斯科与普京直接谈判"></div>
-
-<p align="center"><em>特朗普据报促泽连斯基赴莫斯科与普京直接谈判</em></p>
-
-泽连斯基指出，节日期间停火将有助于增强各方对外交斡旋的信心，并为结束战争及通过谈判实现持久和平创造机会。
-
-美国官员透露，特朗普预计将与各国领导人讨论俄乌战争。
-
-> 原文出處：[普京将以视频方式出席G20峰会 泽连斯基接受节日停火提议](https://www.zaobao.com.sg/news/world/story20261213-10146863)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
-
-
----
-### 塞尔维亚炸药厂爆炸致11死近1800伤 全国哀悼三天
-
-*2026-12-13 10:39*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6e3ef6906606aee90e1bec278a2d60adc4cfd76637acbe6d9449d059dd653522%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="塞尔维亚首都贝尔格莱德附近巴里奇镇一处化工园区星期六（12月12日）发生猛烈爆炸，无人机航拍画面显示，爆炸现场冒出滚滚浓烟。 （路透社）"></div>
-
-<p align="center"><em>塞尔维亚首都贝尔格莱德附近巴里奇镇一处化工园区星期六（12月12日）发生猛烈爆炸，无人机航拍画面显示，爆炸现场冒出滚滚浓烟。 （路透社）</em></p>
-
-塞尔维亚首都贝尔格莱德附近 一家炸药厂发生猛烈爆炸 ，造成11人死亡、近1800人受伤，塞尔维亚星期天起举行为期三天的全国哀悼。
-
-综合法新社和路透社报道，位于贝尔格莱德附近巴里奇镇的第一火花（Prva Iskra）炸药厂星期六（12月12日）发生连环爆炸，摧毁多栋房屋及建筑，爆炸威力相当于2.8级 地震 。
-
-当局说，死者包括一名警察及一名消防员，搜救工作仍在进行。截止星期六，伤者人数达到1772人。
-
-由于担心再次发生爆炸，当局下令疏散巴里奇镇居民，并宣布当地所属的奥布雷诺瓦茨区（Obrenovac）进入紧急状态。
-
-红十字会与红新月会国际联合会说，当地约6000名居民已撤离。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbe92ce8f650523d972cc49d4ec312af691945ed93a15b2c659f11f050049cf8a&q=75" alt="中使馆：两中企20余名中方员工在塞国军工厂爆炸事故受伤"></div>
-
-<p align="center"><em>中使馆：两中企20余名中方员工在塞国军工厂爆炸事故受伤</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd5dee08694e1fb808458cb048b3c663640ce368da1a09c62a2d93e128c0a0f2c&q=75" alt="塞尔维亚炸药厂大爆炸引发2.8级地震 至少11死1600余伤"></div>
-
-<p align="center"><em>塞尔维亚炸药厂大爆炸引发2.8级地震 至少11死1600余伤</em></p>
-
-奥布雷诺瓦茨市长说，巴里奇镇中心的建筑遭到全面破坏。一名74岁居民含泪告诉法新社，她家所有门窗均遭震毁，屋顶瓦片也全部脱落。
-
-中国驻塞尔维亚大使馆说，爆炸波及附近两家中资企业，造成20多名中国工人受伤，但无人伤势严重。
-
-发生爆炸的工厂专门生产军用及民用高威力炸药，塞尔维亚政府持有这家公司超过45%的股份。
-
-爆炸原因尚未查明，负责打击有组织犯罪的检察机关已接手调查。看守国防部长加希奇说，目前不能排除人为破坏的可能性。
-
-塞尔维亚军事安全局局长内绍维奇说，现阶段无法确定爆炸是蓄意破坏、技术故障引发的意外，还是人为失误所致。
-
-> 原文出處：[塞尔维亚炸药厂爆炸致11死近1800伤 全国哀悼三天](https://www.zaobao.com.sg/news/world/story20261213-10146713)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
-
-
----
-### 悉尼音乐节两人死亡三人危殆
-
-*2026-12-13 10:25*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb683e5efa6d807ac6c1f11cac046612d328031f1f51543f5de2d4cfb22ca3d8e%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="澳大利亚悉尼一场音乐节发生死亡事件，两名年轻男子身体不适送院后不治。当地警方星期六（12月12日）也在音乐节场地外展开执法行动，查获摇头丸、大麻等毒品，14人因毒品相关罪名被控。 （示意图/档案照）"></div>
-
-<p align="center"><em>澳大利亚悉尼一场音乐节发生死亡事件，两名年轻男子身体不适送院后不治。当地警方星期六（12月12日）也在音乐节场地外展开执法行动，查获摇头丸、大麻等毒品，14人因毒品相关罪名被控。 （示意图/档案照）</em></p>
-
-澳大利 亚悉尼一场音乐节发生死亡事件，两名年轻男子身体不适送院后不治，另有三人情况危殆。有关当局正调查死因。
-
-法新社报道，新南威尔士州卫生部门星期天（12月13日）发声明说，五人此前都参加了星期六（12日）在悉尼奥林匹克公园举行的Epik电子音乐节。
-
-警方说，死者分别是22岁和27岁的男子，另外三名送院者分别是18岁和20岁的女子，以及一名22岁男子。据悉，这三人目前仍在医院接受治疗。
-
-新南威尔士州卫生部门指出，当局在音乐节现场提供毒品成分检测服务，但这并不能保证安全，也“并非所有在音乐节上吸食非法毒品的人都会选择使用这项服务”。
-
-卫生部门发言人说，当局当天检测了超过120份样本，最常检出的成分是摇头丸的主要成分MDMA。两名男子的死亡原因及性质将由验尸官调查确定。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc9f8c59d41dc7ff61bfc69e043784c6cf81c7112d12ac73420d92ceb2c9c1eba&q=75" alt="安华谈军机运毒案：不向毒品走私妥协 执法不应偏袒"></div>
-
-<p align="center"><em>安华谈军机运毒案：不向毒品走私妥协 执法不应偏袒</em></p>
-
-新南威尔士州政府经过为期一年的试行后，今年9月正式在大型音乐节提供药丸检测服务，让参与者将少量药丸样本交由专业人员现场化验。
-
-警方星期六也在音乐节场地外展开执法行动，查获摇头丸、大麻、迷幻药及可卡因等违禁药物，11人因涉嫌持有毒品被控，另有三人因涉嫌供应毒品被控。
-
-> 原文出處：[悉尼音乐节两人死亡三人危殆](https://www.zaobao.com.sg/news/world/story20261213-10146653)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
-
-
----
-### 朝鲜警告将日本远程武器部署地点列为打击目标
-
-*2026-12-13 09:47*
-
-朝鲜警告将日本远程武器部署地点列为打击目标
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff975e4787214bd91978271bac8598196d8c475857571bcb263aa435fb6997a8e%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="朝鲜警告，日本部署远程攻击武器的军事设施将成为朝鲜战略武器的打击目标，并指责东京推行危险的军事扩张政策，威胁区域安全。 （路透社/示意图）"></div>
-
-<p align="center"><em>朝鲜警告，日本部署远程攻击武器的军事设施将成为朝鲜战略武器的打击目标，并指责东京推行危险的军事扩张政策，威胁区域安全。 （路透社/示意图）</em></p>
-
-朝鲜警告，日本部署远程攻击武器的军事设施将成为朝鲜战略武器的打击目标，并指责东京推行危险的军事扩张政策，威胁区域安全。 （路透社/示意图）
-
-朝鲜警告，部署远程攻击武器的军事设施将成为战略武器的打击目标，并指责东京推行危险的军事扩张政策，威胁区域安全。
-
-据朝中社报道，朝鲜劳动党高级官员金正植（译音）星期六（12月12日）发表声明，，对区域安全构成威胁，也表明日本自卫队正转向发展先发制人的攻击能力。
-
-金正植说：“我们别无选择，只能将日本自卫队部署远程攻击武器的地点。”
-
-他说，朝鲜将把这些地点纳入战略武器的目标坐标，并赋予战略武器新的任务，相关措施将在今年晚些时候举行的重要会议上通过。
-
-据日本时事通讯社引述日本防卫部门官员报道，日本星期五（11日）在北海道部署25式高速滑翔弹系统。这款武器射程达数百公里，旨在增强日本的威慑能力。
-
-日本在北海道部署远程导弹 北京批以防卫为名行军事扩张之实
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa4c6b614fc40659664d7c9e67e12cd85611e70fb27f59c5082fdbf4de52b82e2&q=75" alt="日本在北海道部署远程导弹 北京批以防卫为名行军事扩张之实"></div>
-
-<p align="center"><em>日本在北海道部署远程导弹 北京批以防卫为名行军事扩张之实</em></p>
-
-高市赴美前夕军费增至66万亿日元 为访美送大礼
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd9b3ef2c1f21714a260448f59212db465b63419488edccd9af9b7bb22d656725&q=75" alt="高市赴美前夕军费增至66万亿日元 为访美送大礼"></div>
-
-<p align="center"><em>高市赴美前夕军费增至66万亿日元 为访美送大礼</em></p>
-
-朝鲜今年以来多次谴责日本的军事活动，并抨击日本、韩国和美国日益密切的安全合作及联合军事演习，指三国为发动侵略行动做准备。
-
-万斯宣告全球主义时代结束 吁企业与工人共享繁荣成果
-
-> 原文出處：[朝鲜警告将日本远程武器部署地点列为打击目标](https://www.zaobao.com.sg/news/world/story20261213-10146561)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
 
 
 ---
@@ -1006,9 +7526,71 @@ G20峰会星期一至星期二（12月14日至15日）在美国佛罗里达州�
 
 *2026-12-13 08:48*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F700cec419290c3645b5df0c1b00951455ea2d51eebad824c0ceaf3f952ebcbd9%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="美国副总统万斯星期六（12月12日）在佛罗里达州迈阿密出席G20商业圆桌会议，向美国商界领袖发表讲话。 （法新社）"></div>
+简
 
-<p align="center"><em>美国副总统万斯星期六（12月12日）在佛罗里达州迈阿密出席G20商业圆桌会议，向美国商界领袖发表讲话。 （法新社）</em></p>
+繁
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=1200&ssl=1&quality=75" alt="Image 2: Zaobao"></div>
+
+<p align="center"><em>Image 2: Zaobao</em></p>
+
+早报俱乐部 电子报
+
+订阅
+
+* * *
+
+新加坡股市 新加坡财经 全球财经 中国财经 投资理财 房产 美国股市 中小企业 起步创新 财经人物
+
+社论 评论 交流站 漫画
+
+明星 影视 音乐 韩流 送礼
+
+壮龄go! 特写 美食 旅行 文化艺术 人文史地 专栏 @世代 生态与环保 时尚与美容 设计与家居 光影 科玩 科普 汽车 心事家事 精选 特辑 早报校园 热门 生活贴士 星座与生肖
+
+新闻 娱乐 生活 系列节目 直播
+
+特朗普
+
+发布/2026年12月13日 08:48
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/facebook-icon-Dq4ktqSN.webp?w=1200&ssl=1&quality=75" alt="Image 5: facebook"></div>
+
+<p align="center"><em>Image 5: facebook</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/twitter-icon-CNMwrHKe.webp?w=1200&ssl=1&quality=75" alt="Image 6: twitter"></div>
+
+<p align="center"><em>Image 6: twitter</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/telegram-icon-hsOK1GJu.webp?w=1200&ssl=1&quality=75" alt="Image 9: telegram"></div>
+
+<p align="center"><em>Image 9: telegram</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/email-icon-DyB-xr1c.webp?w=1200&ssl=1&quality=75" alt="Image 10: email"></div>
+
+<p align="center"><em>Image 10: email</em></p>
+
+小 标准 中 大
+
+设为谷歌新闻首选来源
+
+特朗普私人俱乐部举行G20峰会 学者料形式大于实质
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ba08ce09cfafe66c3d04bdbe5155908206890c02a9122fb675c033a7c5335382?w=1200&ssl=1&quality=75" alt="Image 12: 特朗普私人俱乐部举行G20峰会 学者料形式大于实质"></div>
+
+<p align="center"><em>Image 12: 特朗普私人俱乐部举行G20峰会 学者料形式大于实质</em></p>
+
+特朗普私产承办G20峰会 白宫称特朗普不会从中获利
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/959617b3a7ed1a4a8dca065fabf6d2f9e1a61a51af8be19250bff64b057e1d95?w=1200&ssl=1&quality=75" alt="Image 13: 特朗普私产承办G20峰会 白宫称特朗普不会从中获利"></div>
+
+<p align="center"><em>Image 13: 特朗普私产承办G20峰会 白宫称特朗普不会从中获利</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/700cec419290c3645b5df0c1b00951455ea2d51eebad824c0ceaf3f952ebcbd9?w=1200&ssl=1&quality=75" alt="Image 14: 美国副总统万斯星期六（12月12日）在佛罗里达州迈阿密出席G20商业圆桌会议，向美国商界领袖发表讲话。 （法新社）"></div>
+
+<p align="center"><em>Image 14: 美国副总统万斯星期六（12月12日）在佛罗里达州迈阿密出席G20商业圆桌会议，向美国商界领袖发表讲话。 （法新社）</em></p>
+
+美国副总统万斯星期六（12月12日）在佛罗里达州迈阿密出席G20商业圆桌会议，向美国商界领袖发表讲话。 （法新社）
 
 美国副总统万斯在 二十国集团（G20） 领导人峰会召开前夕发表演讲，宣告全球主义时代结束，并称美国优先政策已获得跨党派支持。
 
@@ -1020,13 +7602,7 @@ G20峰会星期一至星期二（12月14日至15日）在美国佛罗里达州�
 
 万斯星期六进一步阐述他的民粹主义主张，警告企业领袖若不让美国民众分享他们协助创造的繁荣成果，美国就会走向社会主义。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fba08ce09cfafe66c3d04bdbe5155908206890c02a9122fb675c033a7c5335382&q=75" alt="特朗普私人俱乐部举行G20峰会 学者料形式大于实质"></div>
-
-<p align="center"><em>特朗普私人俱乐部举行G20峰会 学者料形式大于实质</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F959617b3a7ed1a4a8dca065fabf6d2f9e1a61a51af8be19250bff64b057e1d95&q=75" alt="特朗普私产承办G20峰会 白宫称特朗普不会从中获利"></div>
-
-<p align="center"><em>特朗普私产承办G20峰会 白宫称特朗普不会从中获利</em></p>
+特朗普私人俱乐部举行G20峰会 学者料形式大于实质 特朗普私产承办G20峰会 白宫称特朗普不会从中获利
 
 他说，必须确保经济创造足够的优质就业岗位，提供稳定的工时、良好的福利及足够的薪资涨幅，让每一个勤奋工作、循规蹈矩的美国人都能养家糊口。
 
@@ -1034,910 +7610,284 @@ G20峰会星期一至星期二（12月14日至15日）在美国佛罗里达州�
 
 万斯指出，如今部分民主党人也支持推动制造业回流美国，几乎没有国会议员会公开赞扬工厂外迁，称之为惠及全民的高效资本配置。这说明特朗普的“让美国再次伟大”政策已占据上风。
 
+订户登录后，即可阅读全文
+
+用户最爱
+
+*第一年$59.40，第二年起每年$118.80
+
+立即解锁
+
+可随时退订
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/tag-icon-DBg1OUV_.webp?w=1200&ssl=1&quality=75" alt="Image 18: tag icon"></div>
+
+<p align="center"><em>Image 18: tag icon</em></p>
+
+美国 万斯 二十国集团 特朗普 共和党 经济
+
+上一篇 特朗普据报促泽连斯基赴莫斯科与普京直接谈判 下一篇 朝鲜警告将日本远程武器部署地点列为打击目标
+
+购买此文章
+
+<div align="center"><img src="https://www.zaobao.com.sg/assets/newspost-DRpGSKjh.svg" alt="Image 19"></div>
+
+<p align="center"><em>Image 19</em></p>
+
+热文推荐
+
+Ad [That "mucus" stuck in your throat may not be mucus at all Short of Breath Lately?](https://healthnationmonitor.com/us-adv-aff-01 "That \"mucus\" stuck in your throat may not be mucus at all")
+
+Undo
+
+Ad Custom portfolios just launched. Here's what makes it different Betterment
+
+Ad 3 Materials Oregon Officials Are Banning From Kitchens Kitchen Story Time Learn More
+
+Ad She Mixed Yogurt With This - Now She Can't Stop Losing Weight Women's Wellness Learn More
+
+Ad Everything Must Go At Temu Now TEMU Shop Now
+
+Ad The Money Move Most People Skip (It's Not a Budget)Dow Janes Learn More
+
+Ad Knee Braces Work From the Outside. This Works Inside DailyHealthDigital Learn More
+
+Ad Most People Refrigerate Bread. Bakers Do This Instead EverLoaf Shop Now
+
+Ad The First Trillionaire's Reading List: 5 Books He Says Everyone Should Know Blinkist Magazine
+
+Ad The Dalles: Plan Will Install Solar For $0 Cost If You Live In These Zip Codes Energy Bill Cruncher
+
+Ad What Happens When You Put Oil on Damp Skin Instead of Lotion naturalskinhealth
+
+Ad Blood Sugar Too High? This Biblical Drink Targets The Organ Most People Ignore Healthier Life Learn More
+
+推荐购买
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3a485db831466582f8a0b73cc5caee581c2372067d5d54143c88b659f425d5c6/7e1c3ddd-a4f2-4cfb-a3b0-cceb0652811f.jpg?w=1200&ssl=1&quality=75" alt="Image 22: 2027 Tabletop Calendar"></div>
+
+<p align="center"><em>Image 22: 2027 Tabletop Calendar</em></p>
+
+Midori
+
+$15.08
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/4c620b2d72dc39f4077ef4bf5a22fabb092179caeff28e62999d168659b06b05/c6dce8eb-56d1-42f9-9d60-41d54ccc39cd.jpg?w=1200&ssl=1&quality=75" alt="Image 23: Switch 2 The Legend of Zelda 40th Anniversary Edition"></div>
+
+<p align="center"><em>Image 23: Switch 2 The Legend of Zelda 40th Anniversary Edition</em></p>
+
+Nintendo
+
+Switch 2 The Legend of Zelda 40th Anniversary Edition
+
+$829.00
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3a0c0e0cf2aa01fe7442f998cface717f7b3934ccf7ebefe0cf1f324e2f5ab36/6b51c360-e93b-4266-8452-30fb68799a8c.jpg?w=1200&ssl=1&quality=75" alt="Image 24: UNO Rocket Shape Wireless Charger 25W"></div>
+
+<p align="center"><em>Image 24: UNO Rocket Shape Wireless Charger 25W</em></p>
+
+Ugreen
+
+UNO Rocket Shape Wireless Charger 25W
+
+$71.99
+
+$81.00 11% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/4b097e4e783bd35a5e017c7b9e9a5ce40097206542aa77d354c1d3e584182beb/6928afad-d190-419a-b805-60821db61dff.jpg?w=1200&ssl=1&quality=75" alt="Image 25: PartyBox Wireless Mic, Pack of 2"></div>
+
+<p align="center"><em>Image 25: PartyBox Wireless Mic, Pack of 2</em></p>
+
+JBL
+
+PartyBox Wireless Mic, Pack of 2
+
+$199.00
+
+$249.00 20% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/f2792e19c607b7afc8fbf0f212771c96b8be0d0841a8d06f4ea52c9005d10477/cd083071-db49-44cc-8077-2d6be783066c.jpg?w=1200&ssl=1&quality=75" alt="Image 26: Plush Bluetooth Speaker"></div>
+
+<p align="center"><em>Image 26: Plush Bluetooth Speaker</em></p>
+
+Thecoopidea
+
+$39.90
+
+$59.90 33% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/011f8900ad29e8be3fd37a5b8a3d70dc38baf6b814bccc77c8cf8c08f5ac0a34/e318c574-abfa-4630-8656-ed410a455b4d.jpg?w=1200&ssl=1&quality=75" alt="Image 27: Noise-Cancelling Earbuds WF-C710N"></div>
+
+<p align="center"><em>Image 27: Noise-Cancelling Earbuds WF-C710N</em></p>
+
+Sony
+
+Noise-Cancelling Earbuds WF-C710N
+
+$109.00
+
+$199.00 45% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/c99230cd95d711a7fc92f5f7961f3c1e30d6d27310511b9a029c8c336de10647/cc6b7326-c466-4b1a-9bc2-635e2a8a9693.png?w=1200&ssl=1&quality=75" alt="Image 28: Steam Mop"></div>
+
+<p align="center"><em>Image 28: Steam Mop</em></p>
+
+Shark
+
+$99.00
+
+$208.00 52% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/54c7ce3bb4b3f3e6098e3a9ed0248285984b161a6e2278a8f5795c1a4787e68d/03f623fd-9ede-4755-a007-9970cb726c55.jpg?w=1200&ssl=1&quality=75" alt="Image 29: Mini Food Processor"></div>
+
+<p align="center"><em>Image 29: Mini Food Processor</em></p>
+
+KitchenAid
+
+$154.00
+
+$179.00 14% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/3ac0fef904a8cc1ca3f3da88fccf94aa919f2bdcdc708e536933b54c49634665/ed9e300d-5860-4008-a88b-ceb7dfb50ad2.jpg?w=1200&ssl=1&quality=75" alt="Image 30: Galaxy Watch Ultra 2"></div>
+
+<p align="center"><em>Image 30: Galaxy Watch Ultra 2</em></p>
+
+Samsung
+
+$741.00
+
+$988.00 25% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/ea7fd18b9330531777a655c317472e0d3f11e7756509c2335f65923a6835c3c6/03f847ce-9505-4ece-8861-8aca37e15d65.jpg?w=1200&ssl=1&quality=75" alt="Image 31: Heat Retention Mug with Lid"></div>
+
+<p align="center"><em>Image 31: Heat Retention Mug with Lid</em></p>
+
+Hario
+
+Heat Retention Mug with Lid
+
+$18.22
+
+$35.90 49% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/177cfe33a40629e40cc5371840d92f44bcb59c072936495f4692d1504e878ae8/abd82252-209f-4274-81c3-d03eb77888ae.jpg?w=1200&ssl=1&quality=75" alt="Image 32: Roasted Rosemary Turkey"></div>
+
+<p align="center"><em>Image 32: Roasted Rosemary Turkey</em></p>
+
+RedMart
+
+$69.25
+
+$76.95 10% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/c2488e93ccb1a0db98412a38ca293a23db0be1dd94f5e33f501a5a281b54b311/b969e1ca-5487-4410-99b7-5fa0d11213a1.jpg?w=1200&ssl=1&quality=75" alt="Image 33: Creami Ice Cream Maker"></div>
+
+<p align="center"><em>Image 33: Creami Ice Cream Maker</em></p>
+
+Ninja
+
+$299.00
+
+$408.00 27% off
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/am/9e9653314c743b319fd7fbedeb19d50b273aa2bfab5777277a35d080a4042ec1/d47b7377-8d20-4eeb-931c-536253055e5c.jpg?w=1200&ssl=1&quality=75" alt="Image 34: Dune: Exposures"></div>
+
+<p align="center"><em>Image 34: Dune: Exposures</em></p>
+
+Greig Fraser
+
+$61.24
+
+$107.95 43% off
+
+所有商品均由新报业媒体购物团队严选。若您通过我们的链接购买，我们可能会获得佣金收益。
+
+* 19分钟前 ## 一年风雨几多煎熬 “熬”当选2026年年度汉字 * 41分钟前 ## 香港接连发生网安事故 约600企业申请AI保安扫描 * 52分钟前 ## 美国清真寺枪击案后再爆冲突 右翼活动人士被拘留 * 54分钟前 ## 英语四级考翻译中国传统文化用语 考生大呼吃力 * 1小时前 ## 日中韩文化部长会议重启无期 城市间交流仍持续 * 1小时前 ## 【图集】霍启山大婚 李家超梁振英林郑月娥等人到贺
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/zbsg_banner/2026/11/e09208e9.gif?w=1200&ssl=1&quality=75" alt="Image 36: Subscription Promo"></div>
+
+<p align="center"><em>Image 36: Subscription Promo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/s3fs-public/2024-10/zaobao-active-aging-720x240.png?w=1200&ssl=1&quality=75" alt="Image 37: 壮龄go!"></div>
+
+<p align="center"><em>Image 37: 壮龄go!</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dss0.zbstatic5.com/s3fs-public/2024-06/lianhe-zaobao-club-720x240.png?w=1200&ssl=1&quality=75" alt="Image 38: Lianhe Zaobao Club"></div>
+
+<p align="center"><em>Image 38: Lianhe Zaobao Club</em></p>
+
+* 最新 * 新加坡 * 东南亚 * 国际 * 中国
+
+* 财经 * * 新加坡股市 * 新加坡财经 * 全球财经 * 中国财经 * 投资理财 * 房产 * 美国股市 * 中小企业 * 起步创新 * 财经人物
+
+* 言论 * * 社论 * 评论 * 交流站 * 漫画
+
+* 娱乐 * * 明星 * 影视 * 音乐 * 韩流 * 送礼
+
+* 生活 * * 壮龄go! * 特写 * 美食 * 旅行 * 文化艺术 * 人文史地 * 专栏 * @世代 * 生态与环保 * 时尚与美容 * 设计与家居 * 光影 * 科玩 * 科普 * 汽车 * 心事家事 * 精选 * 特辑 * 早报校园 * 热门 * 生活贴士 * 星座与生肖
+
+* 体育 * 视频 * * 新闻 * 娱乐 * 生活 * 系列节目 * 直播
+
+* 播客 * 互动新闻 * 专题 * 保健
+
+* 新明日报 * 早报俱乐部 * 电子报 * 国际版 * 中国版 * ENGLISH
+
+* 关于我们 * 关注我们 * 广告联络 * 加入我们 * 常见问题 * 联络我们 * 投函/投稿
+
+热线
+
+新报业媒体总机
+
+63196319
+
+订阅热线
+
+63883838
+
+早报广告联系
+
+新闻热线
+
+1800-7416388 或92288736
+
+* 新报业媒体网站 * 网络条款 * 个人资料保护声明 * 全检索 * ZShop集品店 * 海峡时报 * 商业时报
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/FooterLogo-DITbEuhX.webp?w=1200&ssl=1&quality=75" alt="Image 41: footer-logo"></div>
+
+<p align="center"><em>Image 41: footer-logo</em></p>
+
+MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com
+
+提醒：新加坡网络业者若未经许可，擅自引用本网内容将面对法律行动。
+
+第三方公司可能在早报网站宣传他们的产品或服务。不过您跟第三方公司的任何交易与早报网站无关，早报将不会对可能引起的任何损失负责。
+
+2.1.32
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/gift-close-Inroj-LA.webp?w=1200&ssl=1&quality=75" alt="Image 42: Close gift modal"></div>
+
+<p align="center"><em>Image 42: Close gift modal</em></p>
+
+订户专享 赠阅文章
+
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/assets/gift-gray-S7WvrpKV.webp?w=1200&ssl=1&quality=75" alt="Image 43: Gift subscribe icon"></div>
+
+<p align="center"><em>Image 43: Gift subscribe icon</em></p>
+
+早报VIP会员登录后，即可使用此功能。
+
+登录
+
+立即订阅
+
+早报VIP会员每月可赠阅 5 篇订户专享文章。 了解更多
+
+<div align="center"><img src="https://i3.wp.com/t.co/1/i/adsct?w=1200&ssl=1&quality=75" alt="Image 45"></div>
+
+<p align="center"><em>Image 45</em></p>
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/1/i/adsct?w=1200&ssl=1&quality=75" alt="Image 46"></div>
+
+<p align="center"><em>Image 46</em></p>
+
 > 原文出處：[万斯宣告全球主义时代结束 吁企业与工人共享繁荣成果](https://www.zaobao.com.sg/news/world/story20261213-10146411)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
-
-
----
-### 特朗普据报促泽连斯基赴莫斯科与普京直接谈判
-
-*2026-12-13 08:22*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F918e903097eaf3bafe412362e87fd338c007a653b00f5e5452f40a5a5ad76aa7%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="据报，美国总统特朗普（右）敦促乌克兰总统泽连斯基（左）前往莫斯科，与俄罗斯总统普京直接谈判。9月22日，特朗普与泽连斯基在纽约出席第81届联合国大会期间进行会晤。 （路透社）"></div>
-
-<p align="center"><em>据报，美国总统特朗普（右）敦促乌克兰总统泽连斯基（左）前往莫斯科，与俄罗斯总统普京直接谈判。9月22日，特朗普与泽连斯基在纽约出席第81届联合国大会期间进行会晤。 （路透社）</em></p>
-
-美国 总统 特朗普 证实，他与 乌克兰 总统泽连斯基通电话，双方谈话气氛良好，但他对 俄乌 迟迟未能达成和平协议感到不满。据报， 特朗普敦促泽连斯基前往莫斯科 ，与俄罗斯总统普京直接谈判。
-
-路透社报道，特朗普星期六（12月12日）向记者证实，他前一天与泽连斯基通电话。
-
-他说：“谈话气氛非常好。我告诉他，你们必须达成协议、签署协议，结束这一切。你们必须结束这场每月造成2万5000人死亡的战争。”
-
-不过，英国《金融时报》星期六率先报道两人通话的消息，并指这场长达50分钟的通话气氛紧张。特朗普据报指责泽连斯基阻碍和平进程，质疑基辅是否真心寻求和平，并敦促他赴莫斯科与普京直接谈判，尽快达成协议。
-
-美国总统特使威特科夫近两年来致力于推动结束俄乌战争，但进展甚微。普京本周誓言继续作战，扩大俄罗斯在乌克兰控制的领土范围。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa0ec16402b87c0d05582bbe28fc26200ce5bbe258f367c56465d8f3a2ae9459c&q=75" alt="特朗普威胁削减对乌援助 泽连斯基促美国向俄施压"></div>
-
-<p align="center"><em>特朗普威胁削减对乌援助 泽连斯基促美国向俄施压</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd120a48af0730f8d39d015a6d9e6628b06536ca0beee0ecb797ee71ab1339571&q=75" alt="泽连斯基：俄在战场上处于多年来最弱状态"></div>
-
-<p align="center"><em>泽连斯基：俄在战场上处于多年来最弱状态</em></p>
-
-另一方面，泽连斯基在英国天空新闻台星期六播出的专访中，对未获邀出席下星期一（14日）在美国佛罗里达州揭幕的 二十国集团（G20）峰会 表示失望。
-
-他指出，俄军星期五（11日）袭击乌克兰东南部两辆巴士，造成27人死亡，乌克兰迫切需要国际社会发出强有力的信号。
-
-他说：“如果他们不邀请乌克兰，就意味着乌克兰不是他们议程的核心，也不是全球议程的核心。”
-
-泽连斯基透露，美方主办单位以峰会主要讨论全球经济为由，未邀请乌克兰出席。
-
-他说：“他们说经济是首要任务。不，人民才是首要任务。对我们来说，乌克兰能够出席峰会很重要，这不是关乎我个人的事。”
-
-> 原文出處：[特朗普据报促泽连斯基赴莫斯科与普京直接谈判](https://www.zaobao.com.sg/news/world/story20261213-10146393)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
-
-
----
-### 纽约地铁华裔厨师遇害 家属获逾1500万新元捐款
-
-*2026-12-13 07:43*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fec2a703edb1df792aa83ab870f6af161a0f3db9d50070fff9d16aad47b78c8de%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="12月12日，美国民众在首都华盛顿的国会大厦附近举行集会，悼念在纽约地铁站遭殴打致死的42岁华裔厨师梁杰财。 （法新社）"></div>
-
-<p align="center"><em>12月12日，美国民众在首都华盛顿的国会大厦附近举行集会，悼念在纽约地铁站遭殴打致死的42岁华裔厨师梁杰财。 （法新社）</em></p>
-
-美国 纽约华裔厨师梁杰财在地铁站遭殴打致死， 引发美国多地示威 及国际社会关注。为死者家属发起的网上筹款活动已筹得超过1200万美元。
-
-42岁的梁杰财11月25日下班乘纽约地铁回家途中遭三名未成年人围殴，12月4日不治身亡。两名现年13岁和17岁的少年被控谋杀，一名 15岁少女则面临较轻的控罪 。
-
-法新社报道，一名自称死者表亲的男子通过众筹平台GoFundMe发起筹款活动，以支付死者的医疗费用、资助家属生活，以及协助亲属从中国赴纽约出席葬礼。
-
-截至星期六（12月12日）下午，筹款活动已收到近16万笔捐款，总额达1220万美元（约1582万新元）。 捐款者 包括滑雪名将谷爱凌及加密货币企业家孙宇晨。这是该平台历来筹款额最高的10项活动之一。
-
-自上周末以来，美国多地民众举行集会，要求为死者讨回公道，并 谴责针对亚裔的暴力行为 。美国和加拿大数十座城市也计划举行游行。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F500c1cc928514a368b4e8a207c860e2c8db67d95c719078aa8894b3d565a9ee9&q=75" alt="纽约法院拒绝立即释放梁杰财案15岁涉事女孩"></div>
-
-<p align="center"><em>纽约法院拒绝立即释放梁杰财案15岁涉事女孩</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6e6e3cab93ca3f1971e45c8eac99aeda5af7687d661da3f4d19f9b4bf93dbe7b&q=75" alt="梁杰财案舆论争议延烧 谷爱凌遭代言品牌撤下宣传内容"></div>
-
-<p align="center"><em>梁杰财案舆论争议延烧 谷爱凌遭代言品牌撤下宣传内容</em></p>
-
-美国总统特朗普星期六在社媒发文说，死者部分家属已抵达美国，将出席下星期五（18日）的葬礼。他也感谢中国国家主席习近平促成此事。
-
-涉案年龄最小的少年案发时年仅12岁，已通过律师否认控罪。由于年龄限制，他若罪名成立，初步拘留期限可能仅为18个月，但纽约市当局可申请延长拘留期限。
-
-特朗普多次抨击相关量刑规定，星期六再次呼吁修改规定，并称这名少年将始终是危害公共安全的“定时炸弹”。
-
-> 原文出處：[纽约地铁华裔厨师遇害 家属获逾1500万新元捐款](https://www.zaobao.com.sg/news/world/story20261213-10146364)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
-
-
----
-### 加拿大印度达成贸易协议 逾95%双边贸易将减免关税
-
-*2026-12-13 07:25*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F999f28ae0dbdd6144f9a1dccd4e45608cdc65938080ee505fb971024a9a31d9d%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="加拿大总理卡尼（右）星期六（12月12日）在首都渥太华国会山庄的办公室会见到访的印度总理莫迪（左）。 （路透社）"></div>
-
-<p align="center"><em>加拿大总理卡尼（右）星期六（12月12日）在首都渥太华国会山庄的办公室会见到访的印度总理莫迪（左）。 （路透社）</em></p>
-
-加拿大与印度完成全面自由贸易协定谈判，超过95%的双边贸易将获减免关税。这是加拿大推动贸易多元化、降低对美国经济依赖的又一重大举措。
-
-综合路透社和法新社报道，加拿大总理卡尼星期六（12月12日）在首都渥太华接待到访的印度总理莫迪时，宣布两国完成自贸协定谈判。这是 莫迪10多年来首次对加拿大进行双边访问 。
-
-卡尼说，这是印度历来谈判达成的最全面贸易协定之一，也将是加拿大落实贸易伙伴多元化战略的最重要协定之一。莫迪则形容，这是两国经贸关系的历史性里程碑。
-
-卡尼也说，随着谈判的完成，加拿大与印度之间95%的双边贸易关税将被降低或取消。
-
-双方也签署11项协议，涵盖技能合作、食品安全、国防合作及民航等领域。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbbf6d49bb7637f65bc546956bf4d63d54bb7e6055f6a78bedceddb4853980ad3&q=75" alt="莫迪十余年来首次正式访加拿大 修复双边关系"></div>
-
-<p align="center"><em>莫迪十余年来首次正式访加拿大 修复双边关系</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F222a8193f8714644f23288be2a89d1620615930fce185d9408237ce11f62c9d7&q=75" alt="印尼与加拿大全面经济伙伴关系12月生效 数千税目取消关税"></div>
-
-<p align="center"><em>印尼与加拿大全面经济伙伴关系12月生效 数千税目取消关税</em></p>
-
-加拿大与印度去年商品及服务贸易总额达303亿加元（约273亿新元），双方力争在2030年将双边贸易额提高至700亿加元，重点合作领域包括农产品、关键矿产及能源。
-
-美国是加拿大最大的贸易伙伴，但美国总统特朗普去年对加拿大商品加征关税，冲击加拿大出口及经济增长。卡尼今年未能与美国达成贸易协议，却成功改善与中国和印度的外交关系，并深化经贸合作。
-
-卡尼已承诺到2035年将加拿大对美国以外市场的出口额翻倍。今年以来，他频频出访亚洲、中东及欧洲国家，拓展贸易关系及争取投资，以减少加拿大过度依赖美国市场所带来的风险。
-
-> 原文出處：[加拿大印度达成贸易协议 逾95%双边贸易将减免关税](https://www.zaobao.com.sg/news/world/story20261213-10146336)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
-
-
----
-### 以色列新政府上台引发两派示威 内坦亚胡号召支持者发声
-
-*2026-12-13 07:12*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff8770e9646d01c958ba63f46978d89bbd0f84ed33232d7da3c61133e50d5b77a%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="刚下台的以色列前总理内坦亚胡号召支持者挺身发声，以色列右翼人士星期六（12月12日）在特拉维夫组织集会，抗议新政府上台。反政府示威者与警方爆发冲突，16人被捕，四名警员受伤。 （法新社）"></div>
-
-<p align="center"><em>刚下台的以色列前总理内坦亚胡号召支持者挺身发声，以色列右翼人士星期六（12月12日）在特拉维夫组织集会，抗议新政府上台。反政府示威者与警方爆发冲突，16人被捕，四名警员受伤。 （法新社）</em></p>
-
-以色列新政府上台后，数千名民众星期六在特拉维夫举行两场立场对立的集会，分别支持和反对新政府。刚下台的前总理内坦亚胡号召支持者挺身发声，反政府示威者与警方爆发冲突，16人被捕。
-
-法新社报道，内坦亚胡号召支持者星期六（12月12日）到特拉维夫的卡普兰街集会。2023年，以色列民众曾在这里举行以色列史上规模最大的抗议活动之一，反对内坦亚胡削弱司法独立性的改革计划。
-
-内坦亚胡在视频声明中告诉支持者：“我与你们同在，我会继续与你们站在一起，并继续领导你们。”
-
-他抨击新政府是“欺骗性的政府”，并称当天的集会证明民众不会保持沉默。“对所有此刻正在聆听我的以色列公民，我要说：站起来，让你们的声音被听见。”
-
-数百名反政府示威者堵塞一条主要公路，极右翼前国家安全部长本格维尔也加入示威行列。警方出动水炮驱散人群，并以暴力骚乱、投掷石块及袭警等为由逮捕16人，另有四名警员受伤并接受治疗。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9d924942ef0ef771aac2f856f898bbe4e57af1342fe77847e58e9b902987ec4b&q=75" alt="终结内坦亚胡强人执政 艾森科特任以色列总理"></div>
-
-<p align="center"><em>终结内坦亚胡强人执政 艾森科特任以色列总理</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F337a23744752f511b7582d14efe24624d70df01f8c267310b8fe57f41b1887f0&q=75" alt="支持以色列新政府的民众星期六（12月12日）在特拉维夫举行集会，纷纷亮起手机灯光表达支持。（法新社）"></div>
-
-<p align="center"><em>支持以色列新政府的民众星期六（12月12日）在特拉维夫举行集会，纷纷亮起手机灯光表达支持。（法新社）</em></p>
-
-与此同时，支持新政府的民众聚集在附近的人质广场，挥舞以色列国旗，庆祝内坦亚胡领导的强硬右翼政府下台。
-
-两场集会凸显以色列社会的深刻分歧。新任总理艾森科特领导的执政联盟横跨左右翼，各党主要因寻求拉内坦亚胡下台而走到一起。艾森科特已承诺弥合国内分歧，并优先修复以色列受损的国际声誉。
-
-以色列新任国家安全部长戈兰强调，示威自由是以色列民主制度的基本价值，但不意味着可以煽动暴力。他说，诸如“阿拉伯人去死”的口号及威胁民选官员的行为，已触及红线。
-
-> 原文出處：[以色列新政府上台引发两派示威 内坦亚胡号召支持者发声](https://www.zaobao.com.sg/news/world/story20261213-10146313)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
-
-
----
-### 沈越：把未来切成五分钟一局 算不死的明天如何定价？
-
-*2026-12-13 05:01*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F188afac383603f054846cdae8512fd24ab73e5a22c6378f709759609fff0c615%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="今年10月27日，纽约市街头一块广告荧幕屏上，展示预测平台Kalshi有关美国参议院控制权押注的广告。 （路透社）"></div>
-
-<p align="center"><em>今年10月27日，纽约市街头一块广告荧幕屏上，展示预测平台Kalshi有关美国参议院控制权押注的广告。 （路透社）</em></p>
-
-每到年关，各大金融机构总会发出新一年的展望报告，有些还会借用传统风水或五行来占卜开年可投资的领域，博君一笑。人类对预测未来的执迷古已有之，从星象、龟甲到塔罗牌，总想着提前推演吉凶做出判断。今年，站在2026年的尾声回望，市场预测未来或早已演变成真实的牌桌：周期越来越短，波动越来越大。
-
-在美国，随着监管当局对新型金融衍生品的态度日趋开放，华尔街正掀起一波高杠杆与事件驱动的投机热潮。譬如，芝加哥期权交易所（Cboe）近期推出了与企业关键绩效指标挂钩的二元期权（Binary Options），让投资者针对个别企业的获利或销售额等指标押注“是”或“否”，押对赔付，否则归零。
-
-各家机构亦竞相布局体育预测关联基金，并加速筹备个股永续期货（Equity Perps），后者让投资者以少量保证金建立数倍于本金的杠杆仓位，成倍放大短线波动的损益。市面上，甚至出现押注五分钟后加密货币涨跌、或股指盘中特定区间的超短线合约，玩法形同吃角子老虎机，交易所恨不得每天24小时营业。
-
-> 原文出處：[沈越：把未来切成五分钟一局 算不死的明天如何定价？](https://www.zaobao.com.sg/finance/singapore/story20261213-10141067)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
-
-
----
-### 悉看大势：助中企拓人脉寻商机 乡缘商会狮城萌新芽
-
-*2026-12-13 05:00*
-
-悉看大势：助中企拓人脉寻商机 乡缘商会狮城萌新芽
-
-近年来，随着新一波中资企业涌入新加坡，以中国省市为纽带的地方商团也在新加坡越开越多。不仅商团地域划分越来越细，同一地区还出现多个名字相似商团并存的现象。本期《悉看大势》探讨已有一批老牌商会的新加坡，为何迎来一批新商会？这些规模不大、靠人脉牵线的地方商团，如何找到生态位？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa25f2d91b94a04bbf585d1b9f187aa3068767f98ad6e8e8962f3d6be795d97b1%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="（插图／陈伟朝）"></div>
-
-<p align="center"><em>（插图／陈伟朝）</em></p>
-
-近年来，新一波中资企业进军新加坡，催生出一批以中国省市为纽带的新商团。单是过去三年，就至少有八家新成立并开展活动，总计会员超过700人。
-
-新加坡官方没有按国家和地区统计这类商团。《联合早报》梳理公开资料及广泛了解信息发现，2023年以来新成立的中国地方商团，有江苏商会、贵州商会、北京商会等由商人自发组织的，也有中国官方背景的全球商会联盟在新加坡所设分会，比如南通通商总会新加坡商会、新加坡莞商联合会等。
-
-新加坡中华总商会会长高泉庆接受《联合早报》访问时透露，新加坡中华总商会约150家商团会员中，近年活跃以及新加入的地方商团有八家。新加坡工商联合总会官网名单中，则没有中国地方商团。
-
-丰益国际中国子公司旗下益海广州粮油工业破产重整申请获法院受理
-
-沈越：把未来切成五分钟一局 算不死的明天如何定价？
-
-> 原文出處：[悉看大势：助中企拓人脉寻商机 乡缘商会狮城萌新芽](https://www.zaobao.com.sg/finance/singapore/story20261213-9936392)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
-
-
----
-### 布局2027年 七招打造高韧性投资组合
-
-*2026-12-13 05:00*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcdd45135e6491ad97d3651c86d898bedeb545c497046a9c3615aa68c47d2a55b%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="2027年投资回报可能较为温和，投资者必须构建具韧性的投资组合，以应对不同的市场情景、实现长期目标。 （林明顺摄）"></div>
-
-<p align="center"><em>2027年投资回报可能较为温和，投资者必须构建具韧性的投资组合，以应对不同的市场情景、实现长期目标。 （林明顺摄）</em></p>
-
-2027年，投资者面临更为多样的市场结果。倘若通胀放缓，且大举投资数据中心的企业开始获得预期中的回报，本轮股票涨势还有上行空间。但如果通胀居高不下， 人工智能 （AI）相关收入又不如预期，市场可能面临融资成本上升、企业盈利走弱的双重压力。必须注意的一项风险是，看似分散的投资组合，背后的驱动因素可能仍高度相关。
-
-假设将100美元投入追踪标普500指数的基金，其中约37美元实际流向了 科技股 。为分散风险，投资者又买入一只亚洲股票基金。在MSCI亚洲（日本除外）指数成份股中，台积电、三星电子和SK海力士三家公司就占到近三分之一。
-
-表面上，资金配置已从美国分散至亚太区，但实际上，投资者同时持有美国的数据中心建设者和亚洲的晶片供应商。倘若同一笔订单延迟，上述两项投资可能同时受到影响。
-
-这一点尤为重要，因为2027年经济表现可能良好，而投资回报可能较为温和。全球经济增速预计将维持在3.5%左右。企业盈利有望增长约15%，增速约为2026年的一半。 美国联邦储备局 可能再加息两次，随后通胀放缓，紧缩周期暂停。而股市连续多年上涨后，不少利好已反映在价格中。
-
-投资者必须构建具韧性的投资组合，以应对不同的市场情景、实现长期目标。以下七项措施值得考虑 。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffc669557c346f75030868452ae2ef2cc7211b4a182437eeaab0e21bba37e729f&q=75" alt="美股下周开启“全天候模式” 新加坡散户该怎么买？"></div>
-
-<p align="center"><em>美股下周开启“全天候模式” 新加坡散户该怎么买？</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F620ce4eeb8b312ad57181f3b7ec4aa9bb06427fcc4ff7d93a954d548457e6e87&q=75" alt="摩根大通：亚细安股市明年上半年震荡 新加坡股市有望冲上6000点"></div>
-
-<p align="center"><em>摩根大通：亚细安股市明年上半年震荡 新加坡股市有望冲上6000点</em></p>
-
-1）将股票权重调回既定目标水平。假设2024年初，在全球股票和全球债券分别投入100美元。到2026年11月中，股票价值升至约160美元，而债券为105美元。这使得股票占比从原本的50%升至约60%，投资组合对市场下跌的敏感度也随之上升。
-
-若50%的股票仓位符合个人目标，不妨恢复至该水平，既参与后续上行空间，也锁定部分利润。这就是将全球股票仓位调回中性水平。
-
-2）保持AI投资，但将科技股控制在全球股票持仓的三分之一以内。2027年全球AI投资预计将从2026年的1万亿美元（1.29万亿新元）增加至1.4万亿美元。但要注意的是：若AI相关收入比预期晚一年兑现，哪些企业仍有能力继续投资？我们看好现金流充裕的领头云服务商，即使数据中心投资的回报周期拉长，它们仍有能力持续投入。
-
-同时，以盈利稳健的防御性科技股加以平衡，比如全球支付网络，以及具坚实用户基础和付费服务收入的企业。这些业务提供了额外盈利来源，对人工智能变现步伐的依赖不高。
-
-3）放眼欧洲市场以及医疗保健板块的增长机会。我们预计，2027年欧元区和美国企业盈利都有望增长约15%。但欧洲股票估值较美股低约15%。欧洲银行和工业企业的客户结构也较为多元。
-
-此外，美国医疗保健企业盈利继2026年预估下降约1%后，2027年有望大增22%。用于治疗糖尿病和减重的GLP-1类药物，以及创新抗癌疗法，销售更多取决于治疗效果、适用患者群体和保险覆盖范围，而不是云计算企业是否推迟建设下一座数据中心。
-
-4）亚洲市场存在分散回报来源的机会。2027年，亚洲（日本除外）企业盈利预计将增长约20%。剔除台积电、三星电子和SK海力士，其他企业盈利仍有望增长，只是速度相对较慢。因此，我们对亚洲市场总体持“中性”观点。人工智能前景的不确定性可能限制日本股票的上行空间，而经济增长偏弱或令澳大利亚股市承压。
-
-印度和新加坡市场仍具吸引力。印度经济预计将增长约7%，庞大的内需提供支撑。新加坡银行则受益于区域贷款和财富管理业务等。两者对晶片热潮的依赖度都较低。
-
-5）债券在投资组合中发挥更大作用。美国和亚洲投资级公司债的到期收益率约为5.8%。对美国投资级债而言，这是近20年来最具吸引力的水平。假设投资组合的年回报目标是7%，若将三分之二配置于收益率5.8%的债券，就能贡献近四个百分点的年度回报，已达成逾一半的回报目标。
-
-美国高收益公司债也应占一席之地。目前收益率约为8.4%，意味投资者在承担更高信用风险的同时，较投资级债多获得约2.6个百分点的收益。以优质债券作为核心，适当配置高收益债券，有助提升总体收入。通过买入不同到期日期的债券，投资者可定期获得现金以应对支出需求，在股票市场下跌时不必仓促套现。
-
-6）部署大宗商品增强韧性。黄金、铜和能源的驱动因素各不相同。当投资者对政府财政状况的信心下降时，黄金可望获得青睐；电网扩建以及新工厂、数据中心建设，提振对铜的需求；石油和天然气价格则在供应中断时上涨，帮助缓和能源成本上升、企业利润承压的影响。
-
-投资者应先审视现有持仓。倘若对矿业、晶片和电气设备企业的配置已较高，加仓铜可能会进一步放大对建设热潮的依赖。在此情况下，黄金和能源有助于拓宽回报来源，提升投资组合韧性。
-
-7）利用另类资产提升多元化。传统资产表现不佳时，另类资产仍有望带来收益。比如，私募基础设施基金投资的供电网络，可从家庭用电中获得稳定收入，部分对冲基金则可在市场下跌中获利。
-
-投入资金前应考虑两个问题：如果公开市场下跌，另类资产的收益从何而来？若资金被锁定数年，是否仍有足够的现金应付开支，而不必在市场低迷时卖出股票？
-
-> 原文出處：[布局2027年 七招打造高韧性投资组合](https://www.zaobao.com.sg/finance/world/story20261213-10100273)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
-
-
----
-### 现货黄金本周收跌近2% 市场静待下周“超级央行周”
-
-*2026-12-12 21:59*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9f3539488397e4331859a200f3e209e810b859ccb3ae3cd510ac833555fa32be%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="总结一周黄金表现，现货黄金收报每安士3730.43美元，一周跌幅近2%，最高上探每安士3853.87美元，最低下探每安士3640.90美元。 （路透社）"></div>
-
-<p align="center"><em>总结一周黄金表现，现货黄金收报每安士3730.43美元，一周跌幅近2%，最高上探每安士3853.87美元，最低下探每安士3640.90美元。 （路透社）</em></p>
-
-国际 黄金 市场本周再度经历剧烈震荡。在 美国联邦储备局 宣布加息并释放2027年进一步收紧政策的鹰派信号后，金价遭遇重挫，现货黄金一周收跌近2%。
-
-然而，星期五（12月11日）尾盘黄金的强劲反弹，为多头保留了一丝希望，令较多分析师预计下周 金价 将上涨，市场也静待下周多个央行公布利率决议的“超级央行周”。
-
-现货黄金本周初开盘报每安士3786.51美元，受逢低买盘及美债收益率走低支撑，金价震荡上行。在星期三（9日）美联储利率决议公布前，现货黄金一度触及3853.87美元的一周高点。
-
-然而， 美联储如期加息25个基点 ，以及美联储主席沃什（Kevin Warsh）在讲话中强调通胀具有持久性，强化了市场对“高利率维持更长时间”的预期，推动 美元 走强，无息资产黄金也承压。
-
-星期四（10日）公布的美国11月消费价格指数（CPI）数据进一步加剧了黄金抛售潮，导致金价跌破3800美元关口。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F30d451deb718d751617689a19aac51606d845d3dd7d1c7d00139a6150144dc46&q=75" alt="金价连跌两日 星期五上午跌0.9%"></div>
-
-<p align="center"><em>金价连跌两日 星期五上午跌0.9%</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5094e9e5f05049e3fccd72b5acd5bc2c53daf365384a9a07177146a4a503c9b0&q=75" alt="交易员评估美联储加息意愿 金价星期一下跌0.49%"></div>
-
-<p align="center"><em>交易员评估美联储加息意愿 金价星期一下跌0.49%</em></p>
-
-星期五，随着美元逼近21个月高点，现货黄金一度下探至3640.90美元的周内低点。随后，由于美债收益率回落、美元走软，加之空头回补与逢低买盘介入，金价强势反弹，单日上扬1.35%，重回3700美元上方。
-
-总结一周黄金表现，现货黄金收报每安士3730.43美元，一周跌幅近2%，最高上探每安士3853.87美元，最低下探每安士3640.90美元。
-
-根据Kitco News最新的每周黄金调查，在参与调查的14名分析师中，有六人预计下周金价将上涨，三人看跌，另有五人认为金价将陷入盘整。
-
-下周市场将迎来密集的经济数据与央行决议，特别是下星期四（17日）的“超级央行日”，英国央行、欧洲央行和日本央行都将相继公布利率决议。
-
-Adrian Day资产管理公司总裁戴伊（Adrian Day）认为，市场对美联储加息的负面反应过度。尽管点阵图偏鹰派，但美联储及其他央行在抗击通胀时面临加息幅度和速度的制约，预计明年年中政策可能转向或引发市场动荡。
-
-“我估计这两种情况均利好黄金，短期内金价有望从过度抛售中温和复苏。”
-
-> 原文出處：[现货黄金本周收跌近2% 市场静待下周“超级央行周”](https://www.zaobao.com.sg/finance/world/story20261212-10145758)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
-
-
----
-### Anthropic12月21日起正式纳入纳斯达克100指数
-
-*2026-12-12 16:36*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3930571fef7fef4c15f5386336176ec8c39ec3249471944cfed5ccf7f61b3e8e%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="美国人工智能公司Anthropic将被纳入纳斯达克100指数（Nasdaq 100），并于2026年12月21日美股开盘前正式生效。 （路透社）"></div>
-
-<p align="center"><em>美国人工智能公司Anthropic将被纳入纳斯达克100指数（Nasdaq 100），并于2026年12月21日美股开盘前正式生效。 （路透社）</em></p>
-
-交易所运营商纳斯达克（Nasdaq）星期五（12月11日）宣布，美国人工智能公司 Anthropic 将被纳入纳斯达克100指数（Nasdaq 100），并于2026年12月21日美股开盘前正式生效。
-
-根据路透社报道，除了上市以来股价走势起伏不定的Anthropic外，此次一同新晋纳入纳斯达克100指数的还有四家公司，分别是通用汽车（General Motors）、希尔顿全球（Hilton Worldwide）、金佰利（Kimberly-Clark）和迈德林（Medline）。
-
-与此同时，CoreWeave、奥尼兰姆制药（Alnylam Pharmaceuticals）、德康医疗（DexCom）、微晶科技（Microchip Technology）以及Old Dominion Freight Line将被移出指数，为新成员腾出空间。
-
-Anthropic获纳入纳斯达克100指数，有望为它的股价带来新的提振，因为入选指数通常会引发追踪指数的基金买入潮。
-
-作为首家进入公开市场的纯人工智能公司，Anthropic正在为投资者开辟新领域，目前市场仍在探索如何对它估值并评估它的长期增长前景。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc5a38b59d8da83c52c4ed138fde9a7e3c4485e15180d431388424567a38dabdd&q=75" alt="Anthropic星期五收盘后将纳入富时罗素指数"></div>
-
-<p align="center"><em>Anthropic星期五收盘后将纳入富时罗素指数</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb94b2c2cb1b937850f417d00898cc992c90971c6d1c63c2420e707903df2d47f&q=75" alt="Anthropic上调自动化AI研究风险评级至“不确定”"></div>
-
-<p align="center"><em>Anthropic上调自动化AI研究风险评级至“不确定”</em></p>
-
-> 原文出處：[Anthropic12月21日起正式纳入纳斯达克100指数](https://www.zaobao.com.sg/finance/world/story20261212-10144662)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
-
-
----
-### 修改“游戏驿站风波”后新规 美证交会拟放宽做空披露要求
-
-*2026-12-12 16:29*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb6ea96a3d38038456a5d048c2317f94ec05c2dd523cf6c76dd5558d8ab9cd852%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="美国证交会12月11日在一份声明中称，此次拟议的修改是遵循去年的一项法院裁决，旨在减轻市场机构在报告证券借贷方面的负担，并简化总空头头寸的报告流程。 （REUTERS）"></div>
-
-<p align="center"><em>美国证交会12月11日在一份声明中称，此次拟议的修改是遵循去年的一项法院裁决，旨在减轻市场机构在报告证券借贷方面的负担，并简化总空头头寸的报告流程。 （REUTERS）</em></p>
-
-美国证券交易委员会 （SEC）拟对拜登政府时期出台的做空交易监管规定进行修改。该规定最初是在“游戏驿站”（GameStop）风波后于2023年通过，旨在提高华尔街做空操作的透明度。
-
-根据路透社报道，美国证交会星期五（12月11日）在一份声明中称，此次拟议的修改是遵循去年的一项法院裁决，旨在减轻市场机构在报告证券借贷方面的负担，并简化总空头头寸的报告流程。
-
-如果新提案获得通过，经纪自营商将只需报告已结算的证券借贷，而由行业出资成立的监管机构“美国金融业监管局”（FINRA）也只需公布此类借贷的汇总数据。
-
-2021年，美国散户投资者大举买入视频游戏零售商游戏驿站的股票并推高股价，导致做空该公司的对冲基金蒙受巨额损失。随后，证交会于2023年通过了旨在加强做空透明度的监管新规。
-
-然而，代表基金经理的行业组织在2023年提起诉讼，称证交会未能充分评估新规暴露的投资策略风险。2025年，立场偏保守的美国第五巡回上诉法院裁定，证交会未能妥善分析这些规定的累计经济成本与收益，并指令该机构重新制定相关规则。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa684018791dc3f9a35ce8906f7ae93873785b7689b66e6512a5cc5583599ace8&q=75" alt="周五美市盘前小幅走高 聚焦英伟达市值波动"></div>
-
-<p align="center"><em>周五美市盘前小幅走高 聚焦英伟达市值波动</em></p>
-
-对于证交会公布的修改提案，美国行业组织“管理基金协会”（Managed Funds Association）发表声明表示欢迎。协会说，证券借贷和做空是一体两面，协会欢迎证交会决定将两者结合起来加以考量。
-
-> 原文出處：[修改“游戏驿站风波”后新规 美证交会拟放宽做空披露要求](https://www.zaobao.com.sg/finance/world/story20261212-10144624)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
-
-
----
-### 乐高创始家族将全资收回“乐高乐园”全部股权
-
-*2026-12-12 16:07*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd242d927004dc9139a3aa43e46331e50ca7b1e091311780d2e246d37f0c803f5%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="乐高创始家族克里斯蒂安森旗下投资公司Kirkbi A/S在星期五（12月11日）发布声明，乐高控股将从黑石集团及加拿大退休金计划投资委员会等股东手中，收购默林娱乐剩余52.5%的股权。 （路透社）"></div>
-
-<p align="center"><em>乐高创始家族克里斯蒂安森旗下投资公司Kirkbi A/S在星期五（12月11日）发布声明，乐高控股将从黑石集团及加拿大退休金计划投资委员会等股东手中，收购默林娱乐剩余52.5%的股权。 （路透社）</em></p>
-
-丹麦玩具制造商 乐高 （Lego）背后的亿万富豪家族，已同意收购英国主题公园运营商默林娱乐（Merlin Entertainments）的剩余股权，在因财务危机被迫出售“乐高乐园”（Legoland）二十余年后，重新收回该主题公园品牌的全部所有权。
-
-根据彭博社报道，乐高创始家族克里斯蒂安森（Kirk Kristiansen）旗下投资公司Kirkbi A/S在星期五（12月11日）发布声明，乐高控股（Lego Holding）将从黑石集团（Blackstone）及加拿大退休金计划投资委员会（CPPIB） 等股东手中，收购默林娱乐剩余52.5%的股权。目前Kirkbi已持有默林娱乐47.5%的股份。
-
-交易的具体财务条款未予披露，预计将在2027年上半年完成。这个交易仍有待监管机构批准。
-
-2005年，濒临破产的乐高控股进行了全面重组，出售乐高乐园以专注于核心玩具业务。如今，随着乐高积木在全球儿童与成年人群体中持续走红、营收连年创下新高，
-
-此次收购凸显了乐高命运的戏剧性逆转。这项交易也是乐高家族将玩具、数码娱乐和主题公园业务整合至同一屋檐下的广泛战略的一部分。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd14e89fa3dc0588546646c83f281259f71f9c11b03888efeb43f6babe7ef28e7&q=75" alt="投资40亿令吉 马财政部发展迪沙鲁与乐高乐园"></div>
-
-<p align="center"><em>投资40亿令吉 马财政部发展迪沙鲁与乐高乐园</em></p>
-
-相比之下，默林娱乐近年来面临盈利疲软和成本上升的挑战，英国消费者信心下降也影响部分景点的客流量。今年早些时候，默林娱乐曾向机构投资者筹集6亿5700万英镑（约11亿新元）的私人贷款以偿还即将到期的债务，并为此抵押伦敦眼（London Eye）、伦敦海洋生物馆（SEA Life London）等英国知名景点。
-
-作为全球最大的主题公园运营商之一，默林娱乐在20个国家运营着11座乐高乐园度假区以及一系列其他景点，每年吸引超过6000万名游客。2019年，Kirkbi曾联合黑石和CPPIB将这家英国公司私有化。
-
-> 原文出處：[乐高创始家族将全资收回“乐高乐园”全部股权](https://www.zaobao.com.sg/finance/world/story20261212-10144551)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
-
-
----
-### 中国主权财富基金据报暂停新增涉美私募投资
-
-*2026-12-12 13:55*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd1d25de5f2a827586dc44327fba018752bdc23c16a516685fde28a3939a1b46c%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="今年9月25日，中国国家主席习近平和夫人彭丽媛访问美国白宫当天，华盛顿的安保围栏上挂着中美两国国旗。 （路透社）"></div>
-
-<p align="center"><em>今年9月25日，中国国家主席习近平和夫人彭丽媛访问美国白宫当天，华盛顿的安保围栏上挂着中美两国国旗。 （路透社）</em></p>
-
-（北京彭博电）中国投资有限责任公司（简称中投公司）据报已告知多家美国大型资产管理公司，将暂停通过这些机构进行美国私募投资。
-
-彭博社引述知情者报道，这家管理逾1万亿美元（约1.3万亿新元）资产的主权财富基金，已告知黑石集团、贝莱德、Hellman & Friedman、TPG和Clayton Dubilier & Rice等长期合作的资产管理机构，目前无意投资这些机构今后推出的涉美基金。
-
-知情者称，中投公司仍可能投资美国资管机构旗下专注于欧洲或亚洲市场的基金。在某些情况下，公司还要求另类资管机构为其量身定制投资工具，以避开美国市场。
-
-中美关系持续紧张之际，美国也在加大对中国投资交易的审查力度。在此背景下，中投公司过去一年在是否继续持有价值数十亿美元的美国资产这一问题上，释放出矛盾的信号。
-
-中投公司近期与资管机构的沟通显示，这家主权财富基金再次考虑采取措施，减少对美国市场的投资敞口。目前，美国占全球私募市场资产总额的一半以上。
-
-彭博社今年3月曾报道，中投公司此前已减少对美国的投资敞口，但当时正考虑向美国资管机构投入新资金。公司如今再度收缩对美投资，与其他主权财富基金和养老基金正斥资数十亿美元投资美国私募市场，形成鲜明对比。
-
-知情者称，中投公司在与欧洲资管机构的沟通中，讨论了减少对美投资敞口，并将更多资金投向欧洲和亚洲。公司也与部分资管机构讨论设立专门投资美国以外市场的基金。
-
-就在十年前，中投公司还是美国投资市场的重要资金来源。
-
-中投公司成立于2007年，旨在推动中国外汇储备多元化配置，其雄厚的资金实力帮助美国并购基金管理机构发展为如今规模庞大的另类投资机构。私募股权巨头黑石集团即将上市之际，中投公司曾同意成为其主要股东。
-
-> 原文出處：[中国主权财富基金据报暂停新增涉美私募投资](https://www.zaobao.com.sg/finance/china/story20261212-10144078)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
-
-
----
-### 美国支持设立拉美科技基金 以制衡中国影响力
-
-*2026-12-12 09:28*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe665073735a4978e2203c74c4ed8a1fac8d3c1c652c5f388eebd32c43364855e%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="美国政府星期五（12月11日）批准设立一项规模最高达4亿美元（5.2亿新元）的基金，支持科技企业在拉丁美洲发展。 （路透社档案照）"></div>
-
-<p align="center"><em>美国政府星期五（12月11日）批准设立一项规模最高达4亿美元（5.2亿新元）的基金，支持科技企业在拉丁美洲发展。 （路透社档案照）</em></p>
-
-（华盛顿彭博电）美国政府星期五（12月11日）批准设立一项规模最高达4亿美元（5.2亿新元）的基金，支持科技企业在拉丁美洲发展。华盛顿希望借此为拉美数字经济提供更多技术选择，以制衡中国在这一领域日益扩大的影响力。
-
-基金由美国国际开发金融公司（DFC）出资，投资机构Valor Capital Group负责管理，重点投资人工智能（AI）、金融科技和数码基础设施。投资对象包括拉美初创企业和拓展拉美业务的美国公司，也涵盖当地规模较小的市场。
-
-DFC首期将出资2亿美元，随着投资陆续展开，出资额最高可增至4亿美元；双方也希望借此吸引更多私人资本。
-
-DFC首席政策官顾问伯格（Ryan Berg）说，华盛顿希望扩大美国AI模型和美元支付系统在拉美的应用，并推广美国的反洗钱和客户身份核验标准。基金将把中国技术排除在投资范围外。
-
-这项基金是美国总统特朗普重振美国在西半球影响力的又一举措。曾在白宫国家安全委员会任职的Valor Capital合伙人埃斯科巴（Ramon Escobar）说，美国在施压拉美国家限制与北京往来的同时，也希望拿出有竞争力的投资方案。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F15a065f39a1b056a6d2c4680811c68279e1b00f77a7b33ad6bf2da3c93835c79&q=75" alt="拉美国家首次进入中国债市融资 巴西发行45亿美元熊猫债"></div>
-
-<p align="center"><em>拉美国家首次进入中国债市融资 巴西发行45亿美元熊猫债</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F96506806300793486c4dc365b222e0cd6c2aea3666466f991663a87828a7851a&q=75" alt="习近平见秘鲁总统 承诺援助2250万美元应对厄尔尼诺"></div>
-
-<p align="center"><em>习近平见秘鲁总统 承诺援助2250万美元应对厄尔尼诺</em></p>
-
-埃斯科巴说：“当他们寻求与美国合作时，谈判桌对面往往空无一人，而中国填补了这个空缺。如今，美国坐到了那个位子上。”
-
-另一方面，中国在拉美的投资重心正从大宗商品和传统基础设施逐步转向科技。中国科技巨头阿里巴巴去年在墨西哥推出云服务地域节点，今年8月又在巴西开设云地域节点。
-
-> 原文出處：[美国支持设立拉美科技基金 以制衡中国影响力](https://www.zaobao.com.sg/finance/china/story20261212-10143209)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
-
-
----
-### Anthropic星期五收盘后将纳入富时罗素指数
-
-*2026-12-12 00:02*
-
-Anthropic星期五收盘后将纳入富时罗素指数
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3df858c2893830ace07a83380fe6bc6d09b8da31482b6b290f694ad1d07a177f%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="人工智能公司Anthropic将于星期五（12月11日）收盘后被纳入富时罗素（FTSE Russell）指数。 （路透社）"></div>
-
-<p align="center"><em>人工智能公司Anthropic将于星期五（12月11日）收盘后被纳入富时罗素（FTSE Russell）指数。 （路透社）</em></p>
-
-人工智能公司Anthropic将于星期五（12月11日）收盘后被纳入富时罗素（FTSE Russell）指数。 （路透社）
-
-公司Anthropic将于星期五（12月11日）收盘后被纳入富时罗素（FTSE Russell）指数。这是罗素指数30多年来首次在一年内进行多次成份股调整。
-
-以罗素指数为基准的资产规模约为12.5万亿美元。这个指数上一次进行成份股调整是在6月。
-
-路透社星期五发自纽约的报道还说，富时罗素去年指出，之所以安排星期五这次额外的成份调整，是因为“近期波动加剧、个股表现分化，加之以罗素美国指数为基准的资产规模大幅增长”。
-
-预计星期五的交易量将有所增加，尤其是在收盘时段。Stephens公司分析师梅丽莎·罗伯茨（Melissa Roberts）估计，这次指数重构日的交易额约为880亿美元，低于它此前对6月份指数再平衡所估算的1500亿美元。
-
-Anthropic预测：若不加管控 AI最快2028年底全面超越顶尖人类
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff9cde6730c0ab6a3e15440a16c8d829c918c615f188e780cdc16700305d91d9d&q=75" alt="Anthropic预测：若不加管控 AI最快2028年底全面超越顶尖人类"></div>
-
-<p align="center"><em>Anthropic预测：若不加管控 AI最快2028年底全面超越顶尖人类</em></p>
-
-IPO后疑虑逐渐消退 Anthropic将迎华尔街投资评估
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F524a53586f3819d8fbd7082de66eee7a8c7d2cd6982bb6ea656c1930661e88ff&q=75" alt="IPO后疑虑逐渐消退 Anthropic将迎华尔街投资评估"></div>
-
-<p align="center"><em>IPO后疑虑逐渐消退 Anthropic将迎华尔街投资评估</em></p>
-
-乐高创始家族将全资收回“乐高乐园”全部股权
-
-> 原文出處：[Anthropic星期五收盘后将纳入富时罗素指数](https://www.zaobao.com.sg/finance/world/story20261212-10142753)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
-
-
----
-### 特朗普将在G20峰会期间与越南签署贸易协议
-
-*2026-12-13 09:16*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8033286e3b63dee1ce22641e446e994500258dc19a8778681082d90492342884%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="美国官员透露，美国总统特朗普将在下周举行的二十国集团（G20）领导人峰会期间与越南签署贸易协议，美国与印度的贸易谈判也取得进展。 （路透社）"></div>
-
-<p align="center"><em>美国官员透露，美国总统特朗普将在下周举行的二十国集团（G20）领导人峰会期间与越南签署贸易协议，美国与印度的贸易谈判也取得进展。 （路透社）</em></p>
-
-美国官员透露，美国总统特朗普将在下周举行的 二十国集团（G20） 领导人峰会期间与越南签署贸易协议，美国与印度的贸易谈判也取得进展。
-
-路透社报道，为期两天的G20峰会将于下星期一（12月14日）起，在佛罗里达州迈阿密附近的特朗普多拉尔高尔夫度假村举行。
-
-这将是美国担任G20轮值主席国期间的最后一场峰会，英国明年将接任轮值主席国。特朗普今年致力于将 G20议程聚焦于促进经济增长及放宽监管的政策 。
-
-一名美国官员星期六（12月12日）说，除了特朗普将与越南国家主席苏林签署贸易协议，美印也很有可能宣布贸易协议谈判已基本完成。
-
-这名官员说：“过去几天，我们进行了许多积极的磋商，敲定协议文本及相关承诺，因此我们相当乐观。”双方未来几天将继续磋商。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5796c9648de4c5e9c9a10e0328d1fad6a984d3c0908690559c2c6c32e7bb1fc3&q=75" alt="白宫：特朗普下周二晚设宴款待习近平"></div>
-
-<p align="center"><em>白宫：特朗普下周二晚设宴款待习近平</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc351e6a0d1ba5ce917e2a191b1cc8ae4b2b2fd7719adaa7ea6f3d41e595c0a8f&q=75" alt="习特将共进晚宴 美方淡化会晤成果预期"></div>
-
-<p align="center"><em>习特将共进晚宴 美方淡化会晤成果预期</em></p>
-
-白宫发言人凯利透露，特朗普将在峰会期间分别与土耳其总统埃尔多安及 习近平 举行双边会晤。
-
-特朗普与习近平将在星期二（15日）共进晚餐，这是两人今年第四次会晤。凯利预计，会后不会就美中关系发布新消息，但两国领导人将继续为建立公平互惠的双边经济关系定调。
-
-特朗普也将与亚美尼亚、阿塞拜疆、乌兹别克斯坦及哈萨克斯坦领导人举行联合会晤。四国领导人将签署宣言，强调促进中亚及南高加索地区持久和平与繁荣的重要性，并承诺进一步推进连接这些地区的贸易与运输走廊建设。
-
-特朗普去年在白宫主持亚美尼亚与阿塞拜疆和平峰会时启动了这一走廊项目。
-
-> 原文出處：[特朗普将在G20峰会期间与越南签署贸易协议](https://www.zaobao.com.sg/news/sea/story20261213-10146470)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
-
-
----
-### 砂盟横扫77席狂胜蝉联执政 学者：西马政党未来大选仍须“看砂脸色”
-
-*2026-12-13 00:33*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd975814744dc1d7fb3b5c9b79d0f1ab4562cee39a7253a14c75262d81eb5f3fb%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="砂拉越被称为“铜环女”（Ring Ladies）的比达友族妇女贝鲁阿贝（75岁，左）及辛盖内坎（74岁），投票后展示沾有不褪色墨汁的手指，显示她们已履行公民义务。砂拉越种族结构多元，没有单一族群占全砂人口过半优势，因此塑造了与马国其他州属大不相同的政治面貌。 （马新社）"></div>
-
-<p align="center"><em>砂拉越被称为“铜环女”（Ring Ladies）的比达友族妇女贝鲁阿贝（75岁，左）及辛盖内坎（74岁），投票后展示沾有不褪色墨汁的手指，显示她们已履行公民义务。砂拉越种族结构多元，没有单一族群占全砂人口过半优势，因此塑造了与马国其他州属大不相同的政治面貌。 （马新社）</em></p>
-
-马来西亚 砂拉越政党联盟星期六在砂拉越邦选举中毫无悬念取得压倒性胜利，一举囊括至少77席，刷新上届76席的纪录，蝉联执政；打着制衡旗号上阵的民主行动党在竞选的14席中只拿下三席，领军的砂民行党主席张健仁更失利，未能为该党接连在多场州选失利的低迷士气止血。
-
-第13届砂拉越邦选举星期六（12月12日）投票。砂看守总理阿邦佐哈里领导的砂拉越政党联盟（简称砂盟）在11月28日提名结束后，已在邦议会总数82个议席中的29席因无对手而自动当选，距离组建政府的42席简单多数门槛只差13席，为这场大胜奠定基础。
-
-这意味着本届砂选举只有53个选区必须投票。根据选举委员会周六晚10时公布的正式计票结果，砂盟赢得77席，囊括邦议会逾九成议席。
-
-在野阵营方面，首相 安华 领导的希望联盟只有民行党参选，最终赢得三席，较上届多出一席。此外，全民党主席孙伟瑄和无党籍候选人安依查纳各赢得一席。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faec41223008e484193a7a4448b83e7c27cd868895276b99e4c7b0ec13e553808&q=75" alt="砂拉越幅员辽阔且内陆地形复杂，许多偏远内陆选区的选民得跋山涉水才能到投票站投票。加帛（Kapit）区的村民星期六（12月12日）一早便结伴穿越湿滑的森林小径前往投票站履行公民责任。（马新社）"></div>
-
-<p align="center"><em>砂拉越幅员辽阔且内陆地形复杂，许多偏远内陆选区的选民得跋山涉水才能到投票站投票。加帛（Kapit）区的村民星期六（12月12日）一早便结伴穿越湿滑的森林小径前往投票站履行公民责任。（马新社）</em></p>
-
-阿邦佐哈里在胜选记者会上说，这场胜利不仅是选民给予砂盟的信任，更是必须履行的重大责任。他承诺砂盟将兑现竞选承诺，包括继续争取1963年建国契约权益、推动经济发展、改善城乡基础设施及落实教育政策，确保砂拉越持续繁荣进步。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F20cc5c417d6787b1569e61a039006c688243bbd9b171ba51fd88a6d0e3b59206&q=75" alt="砂选举提名：砂盟29席不战而胜 距执政门槛仅差13席"></div>
-
-<p align="center"><em>砂选举提名：砂盟29席不战而胜 距执政门槛仅差13席</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F013f249d65d3b2ca0397518c640ba5973df7c18b8372f01313434f3738d4cfe7&q=75" alt="砂拉越州选逾1万军警及配偶提前投票 投票率达93.26%"></div>
-
-<p align="center"><em>砂拉越州选逾1万军警及配偶提前投票 投票率达93.26%</em></p>
-
-他也说，砂盟会维持与联邦政府的良好关系。砂盟目前是联邦政府成员之一。
-
-据《中国报》报道，阿邦佐哈里将于星期天上午10时，宣誓就职新任砂拉越邦总理。
-
-砂盟大胜后，民行党秘书长陆兆福发声明说，民行党中央领导层将继续加强与砂政府的紧密合作，并相信三名胜选的砂民行党议员能不负所托，发挥制衡作用，维护砂人民利益。
-
-尽管民行党议席较上届增加一席，但领军的砂民行党主席张健仁从原选区浮罗岸，转战他曾任三届议员的哥打圣淘沙区，试图收复失地不果，在三角战中不敌寻求连任的砂盟候选人叶耀星。
-
-张健仁败选后坦言，虽然个人落败，但民行党团队增加一席，这对在本届选举中孤军作战的民行党而言已是一大收获。
-
-不过，马国拉曼大学国际关系与政治学助理教授刘惟诚接受《联合早报》访问时说，张健仁身为砂民行党主席却落败，已抵消议席增加的喜悦；加上沙巴民行党主席冯晋哲与全国秘书长陆兆福此前分别在去年11月沙巴州选及今年8月森美兰州选中败选，更凸显民行党整体已陷入疲弱状态。
-
-新加坡国际事务学会高级研究员、马国太平洋研究中心首席顾问胡逸山也说，民行党在砂选举无法一雪在沙巴、柔佛、森州及马六甲州选皆败北的前耻。
-
-他认为，东马政治生态向来与西马大不相同，此次结果虽不会直接左右全国大选，但砂盟的强势足以说明“西马（政党）还要继续看砂拉越脸色”。
-
-针对安华领导的人民公正党、国民阵线尤其是巫统以及主导国民联盟的伊斯兰党等西马政党此次集体缺席砂选举，胡逸山认为，这对他们在来届大选争取砂盟支持的作用不大。
-
-他说：“即便他们竞选，大概率也是输，所以不选也并非因为特别尊重砂盟。砂盟向来的态度是谁（在全国大选）赢得多，就偏向与谁合作。如果来届大选是伊党赢得多，砂盟也会与伊党合作。”
-
-据选委会统计，本届砂选举整体投票率为50.55%，未达选委会预期的60%，也低于2021年砂选举的60.67%。
-
-> 原文出處：[砂盟横扫77席狂胜蝉联执政 学者：西马政党未来大选仍须“看砂脸色”](https://www.zaobao.com.sg/news/sea/story20261213-10145287)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
-
-
----
-### 砂拉越选举非正式结果：砂盟已得77席确定蝉联执政
-
-*2026-12-12 19:46*
-
-根据非正式计票结果，马来西亚砂拉越政党联盟在第13届砂拉越邦选举中，已赢得总数82个邦议席中的至少71席，达到组建政府所需的简单多数门槛，蝉联执政。
-
-砂拉越选举非正式结果：砂盟已得77席确定蝉联执政
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4a6914b14b37d034fcc3e0ac1dadd4b797b8bd0b0aeaede16131d3e43b923440%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="第13届砂拉越邦选举星期六（12月12日）投票。根据非正式计票结果，砂拉越邦看守总理阿邦佐哈里领导的砂盟已经胜选。 （海峡时报）"></div>
-
-<p align="center"><em>第13届砂拉越邦选举星期六（12月12日）投票。根据非正式计票结果，砂拉越邦看守总理阿邦佐哈里领导的砂盟已经胜选。 （海峡时报）</em></p>
-
-第13届砂拉越邦选举星期六（12月12日）投票。根据非正式计票结果，砂拉越邦看守总理阿邦佐哈里领导的砂盟已经胜选。 （海峡时报）
-
-根据非正式计票结果，砂拉越政党联盟在第13届砂拉越邦选举中，已赢得总数82个邦议席中的至少71席，达到组建政府所需的简单多数门槛，蝉联执政。
-
-据《星洲日报》报道，截至周六（12月12日）晚10时45分，砂盟拿下71席，在六席领先；民主行动党则拿下三席。砂拉越民行党主席张健仁已承认在哥打圣淘沙区败选。
-
-砂拉越看守总理兼砂盟主席阿邦佐哈里周六晚宣布赢得77席。他说，这场胜利不仅是选民给予砂盟的信任，更是一份必须履行的重大责任。
-
-砂盟候选人在11月28日提名日当天，已在29个议席无对手而自动当选，创下自1996年来最多议席不战而胜的纪录。
-
-据选举委员会数据，这次投票率50.55％，即仅约一半选民出来投票，比上届60.67％低，是近几届砂拉越选举的新低。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fff2d46baee2a93c18f48ceba88c879bb548a8207ed2278bc300866db4bc97d4c&q=75" alt="砂拉越选举在即 安华重申与沙砂互信尊重"></div>
-
-<p align="center"><em>砂拉越选举在即 安华重申与沙砂互信尊重</em></p>
-
-马国砂拉越选举：11月28日提名 12月12日投票
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fab31c817f300df82021ba65fb523ffd301fedf2fb080e975b5ad5b307abf7444&q=75" alt="马国砂拉越选举：11月28日提名 12月12日投票"></div>
-
-<p align="center"><em>马国砂拉越选举：11月28日提名 12月12日投票</em></p>
-
-砂盟横扫77席狂胜蝉联执政 学者：西马政党未来大选仍须“看砂脸色”
-
-> 原文出處：[砂拉越选举非正式结果：砂盟已得77席确定蝉联执政](https://www.zaobao.com.sg/news/sea/story20261212-10145460)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
-
-
----
-### 菲律宾马拉邦住宅区发生大火
-
-*2026-12-12 18:57*
-
-菲律宾大马尼拉地区马拉邦市一带住宅区发生大火，消防员与民众一起奋力扑救，目前尚无人员伤亡报告。
-
-大马尼拉地区马拉邦市一带住宅区发生，消防员与民众一起奋力扑救，目前尚无人员伤亡报告。
-
-综合菲律宾DZRH电台和新华社报道，火灾星期六（12月12日）下午2时许，发生在马拉邦市（Malabon City）巴彦巴亚南村（Bayan-Bayanan）一带的住宅区。
-
-起火后，火势迅速扩大，在下午3时48分已被列为意味着有上百栋房屋受灾的“阿尔法特遣队”（Task Force Alpha）级别火警。
-
-社媒画面显示，多间房屋被大火吞噬，浓烟滚滚直冲天际。在消防员正奋力扑救的同时，也有居民从排水沟取水协助灭火。
-
-当地公共安全与交通管理办公室也实施交通改道，以配合灭火和紧急救援行动。地方政府也呼吁公众，尤其是受影响地区附近的居民保持警惕，暂时避开火灾现场周边。
-
-塞尔维亚炸药厂大爆炸引发2.8级地震 至少11死1600余伤
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd5dee08694e1fb808458cb048b3c663640ce368da1a09c62a2d93e128c0a0f2c&q=75" alt="塞尔维亚炸药厂大爆炸引发2.8级地震 至少11死1600余伤"></div>
-
-<p align="center"><em>塞尔维亚炸药厂大爆炸引发2.8级地震 至少11死1600余伤</em></p>
-
-韩国江原道山林发生大火迅速蔓延 500多人紧急疏散
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe9e1c35dfe9be8d147fb3ecc33b110486258b56823721e3a6b11a43ee5d88e14&q=75" alt="韩国江原道山林发生大火迅速蔓延 500多人紧急疏散"></div>
-
-<p align="center"><em>韩国江原道山林发生大火迅速蔓延 500多人紧急疏散</em></p>
-
-截至下午4时20分，消防员和紧急救援人员仍在努力控制火势，目前暂未接获人员伤亡或财产损失的报告。
-
-马国麻坡垦殖区惊现虎踪 野生动物局设笼诱捕
-
-砂拉越选举非正式结果：砂盟已得77席确定蝉联执政
-
-> 原文出處：[菲律宾马拉邦住宅区发生大火](https://www.zaobao.com.sg/news/sea/story20261212-10145298)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
-
-
----
-### 马国麻坡垦殖区惊现虎踪 野生动物局设笼诱捕
-
-*2026-12-12 17:11*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb3f4570e476180c4cd74ca37c23479ea048f89ccfb50c406d3b531e5ee771142%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="盗猎、因发展与农业扩张导致的栖息地丧失，以及猎物减少等威胁，令马来西亚的马来亚虎数量估计已不足150只，较1950年代记录的3000只大幅减少。图摄于2025年吉隆坡。 （路透社档案照片）"></div>
-
-<p align="center"><em>盗猎、因发展与农业扩张导致的栖息地丧失，以及猎物减少等威胁，令马来西亚的马来亚虎数量估计已不足150只，较1950年代记录的3000只大幅减少。图摄于2025年吉隆坡。 （路透社档案照片）</em></p>
-
-马来西亚 柔佛州麻坡岭嘉垦殖区发现老虎踪迹，马来西亚野生动物保护及国家公园局目前已设置捕兽笼，试图将它捕获。
-
-柔佛州卫生与环境委员会主席林添顺星期六（12月12日）在脸书发文说，当局接获目击报告后安装了相机陷阱，并成功拍到老虎的画面。
-
-林添顺说：“这是该地区首次发现老虎足迹，当局正密切关注事态发展。野生动物局已设置陷阱，希望能尽快捕获这只老虎。”
-
-他说，野生动物局也会不定期在当地展开监测和诱捕行动，同时继续使用相机陷阱收集画面，追踪老虎的行踪。他也呼吁公众，尤其是当地的垦殖民采取防范措施并保持警惕，避免与野生动物正面遭遇。
-
-《星报》报道，发现虎踪令岭嘉垦殖区居民感到担忧。近几个月来，当地至少有11头牛失踪或被发现死亡，当地居民起初怀疑是偷牛贼所为，直到监控画面据报拍到出现老虎。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F13042ff5df10f29d785dee0414affd2d3cd3ac5bfd4154567d69c28001696d4d&q=75" alt="马国五年2316野生动物命丧公路 包括马来貘等濒危动物"></div>
-
-<p align="center"><em>马国五年2316野生动物命丧公路 包括马来貘等濒危动物</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F51d3161547ddf96f86fc96aa71401feabd568452932dc0b167c78b5039cab885&q=75" alt="霹雳苏丹响应保育计划 为四只马来亚虎幼崽命名"></div>
-
-<p align="center"><em>霹雳苏丹响应保育计划 为四只马来亚虎幼崽命名</em></p>
-
-附近居民也表示，当地已有数十年未曾出现过老虎的踪迹。
-
-不过，这并非2026年柔佛州首次发生疑似老虎袭击牲畜的事件。今年2月，柔佛野生动物局也曾试图捕获一只相信在哥打丁宜东彭格利（Felda Penggeli Timur）垦殖区咬死牛只的老虎。
-
-报道指出，这类事件提醒人们，尽管数量已濒临极度危险的低水平，但身为马来西亚国兽的马来亚虎，仍在半岛部分地区出没。
-
-根据马来西亚2016年至2020年进行的全国老虎调查，马来亚虎的野生数量已跌破150只，栖息地丧失和盗猎是生存的主要威胁。不过，马来西亚政府今年7月表示，保育工作已见成效，马来亚虎的数量正呈上升趋势。
-
-> 原文出處：[马国麻坡垦殖区惊现虎踪 野生动物局设笼诱捕](https://www.zaobao.com.sg/news/sea/story20261212-10144803)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
-
-
----
-### 马国东铁首阶段正式通车 鹅唛至哥打峇鲁车程缩至约四小时
-
-*2026-12-12 15:02*
-
-马国东铁首阶段正式通车 鹅唛至哥打峇鲁车程缩至约四小时 - 《联合早报》是全球华文用户信任的媒体，每天与你分享关于政治、社会、文化等热门议题的言论与观点。深入探讨各种议题，尽在zaobao.com.sg。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbfbe84ae7f4bcbef75d5be560424bc993253ec3bc5845ac5d8beb970fdb8a159%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="马来西亚首相安华（前排右二）与中国全国人大常委会副委员长肖捷（前排右三）在东铁通车仪式上剪彩，宣布东铁正式投入运营。参与见证的嘉宾还包括马国交通部长陆兆福（肖捷正后方）在内。 （马新社）"></div>
-
-<p align="center"><em>马来西亚首相安华（前排右二）与中国全国人大常委会副委员长肖捷（前排右三）在东铁通车仪式上剪彩，宣布东铁正式投入运营。参与见证的嘉宾还包括马国交通部长陆兆福（肖捷正后方）在内。 （马新社）</em></p>
-
-（鹅唛综合讯） 马来西亚 东海岸铁路星期六正式通车，不仅为马国现代化基础建设及交通发展写下重要里程碑，也标志着马国半岛东西海岸迈入高效互联互通的新时代。
-
-据马国媒体报道，首相 安华 和中国全国人大常委会副委员长肖捷星期六（12月12日）下午在东铁位于雪兰莪州的鹅唛综合交通终站主持通车仪式。
-
-安华呼吁东铁沿线州政府，尤其是彭亨、登嘉楼和吉兰丹州政府把握契机，充分发掘沿线车站周边商业潜能，让东铁的发展效益成倍放大。
-
-安华也是财政部长。他说，东铁打通了发展相对滞后的东海岸地区，联邦政府希望借此让彭登丹三州在享有更便捷现代交通设施的同时，也能获得经济增长动力。
-
-安华也感谢中国对东铁的支持。他说：“这些重大项目不仅对马来西亚至关重要，对整个亚细安地区也同样关键。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6e87ab3043e2715d642fa2f94885666e36e79eb4303ba5b8f923ab3d25534a68&q=75" alt="东海岸铁路12月12日通车 马国公民首月乘车折扣30%"></div>
-
-<p align="center"><em>东海岸铁路12月12日通车 马国公民首月乘车折扣30%</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcb8dd4c9ede3fa733054791d78c569b2bac97db7f9174207d3c90a51a2336b0c&q=75" alt="马国邀请中国总理李强12月访马 见证东铁通车"></div>
-
-<p align="center"><em>马国邀请中国总理李强12月访马 见证东铁通车</em></p>
-
-他说，东铁建设过程中至少八成劳动力是马国专业人才，而在与中国政府及承建方中国交通建设集团有限公司重新谈判后，马国企业及土著承包商获颁总值约254亿5000万令吉（约79亿新元）的东铁合约。
-
-他透露，经重新谈判及数次调整路线后，东铁最终造价为749亿6000万令吉，低于最初的约860亿令吉。
-
-代表中国出席通车仪式的肖捷致辞时说，东铁开启了马国铁路发展新篇章，为深化中马全面战略合作提供新契机，也为中国与亚细安国家铺就互联互通之路。
-
-他说，马国地处东南亚，且具备独特区位优势，东铁作为泛亚铁路的关键工程，通车后将有力促进地区交通连接，持续释放辐射效应，促进区域经济一体化。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3a500c7e016d6dff7f04b8a4819e05cbe1e237d3acd0911506ccdbb78953b473&q=75" alt="马来西亚首相安华（左二）在通车仪式结束后，与中国全国人大常委会副委员长肖捷（左一）一同搭乘首趟东铁列车，从雪兰莪州鹅唛站前往彭亨州文冬站，再返回鹅唛站，亲身体验东铁的便捷服务。（马国首相办公室提供）"></div>
-
-<p align="center"><em>马来西亚首相安华（左二）在通车仪式结束后，与中国全国人大常委会副委员长肖捷（左一）一同搭乘首趟东铁列车，从雪兰莪州鹅唛站前往彭亨州文冬站，再返回鹅唛站，亲身体验东铁的便捷服务。（马国首相办公室提供）</em></p>
-
-马国交通部长 陆兆福 在仪式上说，东铁有望成为泛亚铁路网络的一部分。政府建议将东铁路线从吉兰丹州首府哥打峇鲁，延伸至紧邻泰国的边境城镇兰斗班让，以便接入泰国铁路网络，从而巩固马国作为区域互联互通及物流枢纽的地位。
-
-他认为，这将展现东铁的巨大潜力，使其不仅连接马国半岛东西海岸，未来也可成为跨境交通网络的重要一环。
-
-星期六率先通车的是第一阶段工程，即从鹅唛至哥打峇鲁全长523公里的路线。从鹅唛至雪州巴生港口的第二阶段工程仍在施工中，预计明年底或2028年初完工。
-
-东铁全长665公里，是中国“一带一路”倡议在马国实施的最大规模基础设施项目，贯穿丹州、登州、彭亨及雪州，是马国首条采用标准轨距的电气化客货共线铁路。
-
-首阶段通车后，鹅唛至哥打峇鲁的行程缩短至约四小时，比超过七小时的公路车程大幅节省时间。
-
-> 原文出處：[马国东铁首阶段正式通车 鹅唛至哥打峇鲁车程缩至约四小时](https://www.zaobao.com.sg/news/sea/story20261212-10144265)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
-
-
----
-### 近1500名缅甸移民从马国返抵缅甸
-
-*2026-12-12 09:51*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fce1f9085268b34de7b292557c05fff2e5d08d80dcda045ba56efe788e9560397%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="载有近1500名缅甸移民的缅军舰艇星期星期六（12月12日）抵达仰光附近的港口城镇丹林，这些移民的亲属在海军基地外等候。 （法新社）"></div>
-
-<p align="center"><em>载有近1500名缅甸移民的缅军舰艇星期星期六（12月12日）抵达仰光附近的港口城镇丹林，这些移民的亲属在海军基地外等候。 （法新社）</em></p>
-
-载有近1500名缅甸移民的缅军舰艇星期星期六（12月12日）抵达仰光附近的港口城镇丹林，这些移民的亲属在海军基地外等候。 （法新社）
-
-马来西亚第二次通过海路遣返的近1500名缅甸移民星期六抵达缅甸。
-
-码头的一名缅甸海军官员告诉法新社，三艘载有1450名移民的缅甸海军舰艇已抵达仰光南部的港口城镇丹林（Thanlyin）。他们抵达后转乘巴士前往临时处理中心，接受健康检查和身份核实。
-
-今年9月，马国遣返首批约1500名缅甸移民。
-
-马来西亚一直为缅甸流亡者提供庇护，境内收容约20万名在联合国注册的缅甸难民或寻求庇护者。
-
-不过，由于缅甸移民对马国社会造成压力，首相安华下令将缅甸公民遣送回国。
-
-联合国人权理事会促缅甸履行种族灭绝裁决 安理会同步开会施压
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F95e3505ac7faba570dbffdd8cc1026726383ccf5b6bf61fb64c97fac4dc91772&q=75" alt="联合国人权理事会促缅甸履行种族灭绝裁决 安理会同步开会施压"></div>
-
-<p align="center"><em>联合国人权理事会促缅甸履行种族灭绝裁决 安理会同步开会施压</em></p>
-
-马国第二轮遣返行动 1450缅甸人乘军舰回国
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1e301908bfce08dbf04e3535ca5467812a0b962878cab11e208fd449e689fa8a&q=75" alt="马国第二轮遣返行动 1450缅甸人乘军舰回国"></div>
-
-<p align="center"><em>马国第二轮遣返行动 1450缅甸人乘军舰回国</em></p>
-
-人权组织则警告，将移民遣返回饱受战乱蹂躏的缅甸，可能危及他们的安全。
-
-泰国曼谷及40府空气污染超标 未来一周料将加剧
-
-马国东铁首阶段正式通车 鹅唛至哥打峇鲁车程缩至约四小时
-
-> 原文出處：[近1500名缅甸移民从马国返抵缅甸](https://www.zaobao.com.sg/news/sea/story20261212-10143226)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
-
-
----
-### 泰国曼谷及40府空气污染超标 未来一周料将加剧
-
-*2026-12-11 21:42*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe131e57690aaf6bddc46cc64e2f5576e4abe7cbf2f8cdcfecfeac3ef4d099f27%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="泰国每年11月进入旱季后，空气污染问题就会加剧。首都曼谷星期五（12月11日）情况严重，灰蒙蒙的天空令城市天际线若隐若现，能见度显著下降。 （法新社）"></div>
-
-<p align="center"><em>泰国每年11月进入旱季后，空气污染问题就会加剧。首都曼谷星期五（12月11日）情况严重，灰蒙蒙的天空令城市天际线若隐若现，能见度显著下降。 （法新社）</em></p>
-
-（曼谷综合讯） 泰国 首都曼谷及全国40个府星期五笼罩在 雾霾 中，空气中的悬浮颗粒PM2.5浓度超过安全限值，其中19府的空气污染程度达到严重危害健康的红色预警级别。
-
-综合《曼谷邮报》及《民族报》报道，泰国地理信息与空间技术发展局星期五（12月11日）上午在官网公布的数据显示，曼谷及40个府的PM2.5浓度介于每立方米41.0微克至107.8微克，高于政府设定的每立方米37.5微克的安全水平。
-
-红色预警地区主要集中在泰国中部平原。其中，曼谷以西的龙仔厝府污染最严重，PM2.5浓度达每立方米107.8微克。
-
-另有21府的空气污染达到开始危害健康的橙色预警级别，PM2.5浓度介于每立方米41微克至73.3微克。
-
-泰国近期雾霾显著加剧，主要是季节性气象条件恶化。泰国环境与健康问题专家颂提在社交媒体发文说，曼谷正进入一个四种气象因素可能同时出现的时期，这包括低风速、高湿度、温度逆温和大气混合层高度下降在内。它们相互作用，加剧了PM2.5积聚。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7d551511c1e74f514fe10c595882d931f773537d1b1eb58531650318049e8b03&q=75" alt="民众即将欢庆排灯节 新德里空气污染恶化"></div>
-
-<p align="center"><em>民众即将欢庆排灯节 新德里空气污染恶化</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F523550101e78086fd57d1d69ec01021926f37f5dd95d6eb0085efe50cd2d4797&q=75" alt="缅甸采矿活动疑污染泰北河流 威胁沿岸居民生计"></div>
-
-<p align="center"><em>缅甸采矿活动疑污染泰北河流 威胁沿岸居民生计</em></p>
-
-此外，农民露天焚烧、工业排放和交通工具排放也导致市中心的污染物积聚。
-
-当局呼吁民众密切留意自身健康状况，尽量减少在户外逗留的时间，并戴口罩或其他个人防护装备。
-
-泰国每年旱季从11月开始持续到隔年4月，这段期间空气污染问题严重，PM2.5浓度一般在1月至3月达到峰值。
-
-> 原文出處：[泰国曼谷及40府空气污染超标 未来一周料将加剧](https://www.zaobao.com.sg/news/sea/story20261211-10141620)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
-
-
----
-### 上议员任期届满 马国第二财长阿米尔韩沙卸任
-
-*2026-12-11 21:31*
-
-上议员任期届满 马国第二财长阿米尔韩沙卸任 - 《联合早报》是全球华文用户信任的媒体，每天与你分享关于政治、社会、文化等热门议题的言论与观点。深入探讨各种议题，尽在zaobao.com.sg。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F503a6bf2a75bccc0bf4574d389bebd524078059157ff1d712817218e522aec6e%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="马来西亚首相兼财政部长安华（左）星期五（12月11日）在脸书贴文，感谢阿米尔韩沙担任第二财长期间的服务与贡献。 （取自安华脸书）"></div>
-
-<p align="center"><em>马来西亚首相兼财政部长安华（左）星期五（12月11日）在脸书贴文，感谢阿米尔韩沙担任第二财长期间的服务与贡献。 （取自安华脸书）</em></p>
-
-马来西亚 第二财政部长阿米尔韩沙的上议员任期于星期五届满，正式卸任第二财长职务。首相 安华 未公布接替人选，并表明现阶段自己将继续兼任财长。
-
-阿米尔韩沙星期五（12月11日）迎来担任上议员及第二财长的最后一天，马国财政部为他举办惊喜告别早餐会，向他致以祝福和感谢。
-
-阿米尔韩沙在会上说，他始终支持国家建设工作，并呼吁各方携手打造更美好的家园。他也希望继任者信任财政部团队，指团队成员专业能力强，在引领国家经济发展及维持经济稳定方面表现出色。
-
-谈及卸任后的计划，阿米尔韩沙说，他至今已工作近38年，希望先休息一段时间，再考虑下一份工作。
-
-马国财政部当天发文告指出，阿米尔韩沙任职期间，在制定2025年至2027年财政预算案，以及落实各项预算措施方面发挥重要作用。卸任第二财长后，他将继续担任国库控股董事，运用自身经验与专业知识，为国家经济及投资发展作出贡献。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5f2466825c0cdc15031aef84305f9b23ddbce683b40fc411f6ba6cf92f708a47&q=75" alt="AI需求带动 马国第三季经济增长5.5%"></div>
-
-<p align="center"><em>AI需求带动 马国第三季经济增长5.5%</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdf6cd6e7fea952bd5d1b225dbecaddeb3d6c14056fd25ad236dc995936b337fa&q=75" alt="财政表现改善 马总审计署：濒海战斗舰再延误"></div>
-
-<p align="center"><em>财政表现改善 马总审计署：濒海战斗舰再延误</em></p>
-
-阿米尔韩沙于2023年12月12日宣誓就任上议员，随后受委为第二财长，为期三年的上议员任期于今年12月11日届满。
-
-安华星期五受询时说，他尚未决定新任第二财长人选，并称自己将继续履行财政部长职责。
-
-他打趣回应媒体说：“还没决定，安华还在。难道你不相信我吗？他是第二财长，那第一财长是谁？”
-
-安华之后在脸书贴文，感谢阿米尔韩沙的服务与贡献。他指出，阿米尔韩沙的主要贡献包括落实柴油及RON95汽油针对性补贴措施，以及推行GEAR-uP倡议，带动国内投资并为薪资改革铺路，为国家经济奠定更加稳固、可持续及具韧性的发展基础。
-
-安华期望阿米尔韩沙继续发挥自身经验与专业知识，在其他岗位上为人民福祉及国家发展作出贡献。
-
-> 原文出處：[上议员任期届满 马国第二财长阿米尔韩沙卸任](https://www.zaobao.com.sg/news/sea/story20261211-10142357)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
-
-
----
-### 马国空军运毒案主要通缉犯 料下周二押送回国
-
-*2026-12-11 19:32*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb71b781aaa0f63914bfb7985cd2e558aa7bef5a8db1b7e0b7cc3eebc952920c2%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="疑是马来西亚空军运毒案团伙首脑的德卫乌丁星期三（12月9日）晚在印尼落网。马国警方将派遣人员前往印尼将他押送回国。 （马国警方照片）"></div>
-
-<p align="center"><em>疑是马来西亚空军运毒案团伙首脑的德卫乌丁星期三（12月9日）晚在印尼落网。马国警方将派遣人员前往印尼将他押送回国。 （马国警方照片）</em></p>
-
-（亚庇综合讯）涉嫌利用马来西亚空军航空设施 走私毒品 案的主要通缉犯德卫乌丁， 日前在印度尼西亚落网后 ，预计将于下周二移交马国警方调查。
-
-德卫乌丁是沙巴州巫统前基层领袖，马国警方早前指他很可能是此案的贩毒团伙首脑。他星期三（12月9日）晚在印尼北加里曼丹省一间住家内落网，随后被押往雅加达。
-
-据马国媒体报道，马国警察总部毒品罪案调查部总监胡申星期五（12月11日）召开记者会说，根据马印两国执法当局达成的共识，马国警方将派遣一支队伍前往雅加达，将德卫乌丁押送回国，以展开进一步调查。
-
-他说，德卫乌丁落网是两国执法单位共享情报及合作的成果。目前，警方仍在调查他如何潜逃出境，并将查明他是否拥有双重身份。
-
-胡申透露，警方已锁定沙巴两个大型贩毒团伙——“德卫帮”及“迈克帮”。其中，“德卫帮”首脑正是德卫乌丁，而“迈克帮”则涉及警方今年3月在实邦加港口侦破的毒品案。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F29817c11bf1994fd18d1a2aaa1c3bfe794c4a56c16af36d36b3728409feff61f&q=75" alt="沙巴仙本那起获逾196万冰毒 警追查是否涉空军运毒案"></div>
-
-<p align="center"><em>沙巴仙本那起获逾196万冰毒 警追查是否涉空军运毒案</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb6d8fc7366789e950fb2776c4d4c64efe1ce769976f1cfd78899e57a106f40c6&q=75" alt="马国空军贩毒案 涉案毒品多达3公吨"></div>
-
-<p align="center"><em>马国空军贩毒案 涉案毒品多达3公吨</em></p>
-
-警方调查发现，相关贩毒网络长期从泰国走私毒品，再利用马国半岛的雪兰莪州巴生港口将毒品运入东马沙巴，继而转运至菲律宾及印尼。
-
-马国警方于11月中揭露这起轰动全国的空军运毒案，捣破涉嫌利用军事航空设施走私毒品的国际贩毒团伙，起获1136公斤毒品，估计价值5688万令吉（约1777万新元）。
-
-警方至今已逮捕36名嫌犯，并提控其中12人。目前，警方仍在追捕一对34岁的夫妇努鲁莱达及纳兹里，两人涉嫌负责毒品分销与运输工作。
-
-马国首相 安华 星期五告诉媒体，他同意成立皇家调查委员会，调查不法分子利用空军资产走私毒品案。
-
-不过，他强调，执法当局应继续打击毒品走私活动，不应等到皇委会成立后才采取行动。
-
-> 原文出處：[马国空军运毒案主要通缉犯 料下周二押送回国](https://www.zaobao.com.sg/news/sea/story20261211-10141582)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有

@@ -1,3 +1,13 @@
+### https://www.youtube.com/shorts/fAb6fCDunDQ?si=1GkFNhhijD8mBSDJ
+
+*2026-12-13 05:00｜Cofacts 真的假的（社群查核資料）*
+
+https://www.youtube.com/shorts/fAb6fCDunDQ?si=1GkFNhhijD8mBSDJ
+
+> 原文出處：[https://www.youtube.com/shorts/fAb6fCDunDQ?si=1GkFNhhijD8mBSDJ](https://cofacts.tw/article/2q6mlda7j60r9)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ### https://www.facebook.com/share/r/19VyNLAXUf/
 
 *2026-12-13 04:55｜Cofacts 真的假的（社群查核資料）*
@@ -1025,13 +1035,3 @@ https://m.youtube.com/shorts/abAVjfo6M14?ra=m
 https://www.facebook.com/share/v/1Dr9rovQao/?mibextid=wwXIfr
 
 > 原文出處：[https://www.facebook.com/share/v/1Dr9rovQao/?mibextid=wwXIfr](https://cofacts.tw/article/22nqt7980ejfw)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-### 🎁$77禮券快到期！雙12快結帳💨20W急速雙孔充電器：券後$202免運費，myfone網路門市👉 twm5g.co/5trtmh
-
-*2026-12-12 14:58｜Cofacts 真的假的（社群查核資料）*
-
-🎁$77禮券快到期！雙12快結帳💨20W急速雙孔充電器：券後$202免運費，myfone網路門市👉 twm5g.co/5trtmh
-
-> 原文出處：[🎁$77禮券快到期！雙12快結帳💨20W急速雙孔充電器：券後$202免運費，myfone網路門市👉 twm5g.co/5trtmh](https://cofacts.tw/article/1a3ubsvco1z9w)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

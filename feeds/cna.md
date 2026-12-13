@@ -434,6 +434,142 @@ TVBS民調顯示，過半數藍營支持者認為現任國民黨主席鄭麗文�
 
 
 ---
+### 高雄壽山動物園小虎滿週歲　老虎變裝免費入園
+
+*2026-12-13 13:03*
+
+（中央社記者 蔡孟妤 高雄13日電）高雄壽山動物園孟加拉虎「小虎」即將迎來1歲生日，園方推出小虎慶生系列活動，19日有「萌虎慶生派對」；另19、20日和25、26、27日連2週末「老虎變裝」可免費入園。
+
+高雄市政府觀光局今天發布新聞稿表示，歡慶「小虎」成長重要里程碑，園方將推出小虎慶生系列活動。12月19日上午「萌虎慶生派對」，將安排保育員分享照養故事，讓民眾了解小虎的成長歷程及孟加拉虎的保育知識。
+
+另外，12月19、20和12月25、26、27連續2週末，園區推出老虎變裝免費入園優惠，凡穿著老虎造型服裝或配戴相關配件，如虎紋服飾、老虎頭套、耳朵髮箍，或進行老虎臉部彩繪等，即可免費入園。
+
+12月19至27日於園區內的「共學教室」將展出「小虎成長照片展」，現場設有小虎成長照片與立牌，供遊客拍照留念。12月25日下午則有老虎主題繪本故事活動及限量小虎徽章DIY體驗。
+
+此外，園方也與高雄在地品牌「不二緻果」推出小虎週歲限定聯名禮盒，限量300份、售完為止。活動期間，民眾至園區服務中心參與動物認養，還可獲得限量小虎認養卡。
+
+觀光局長高閔琳表示，「小虎」從出生到健康成長，是壽山動物園保育團隊悉心照養的成果。此次小虎慶生系列活動，期盼吸引更多親子家庭走進動物園，讓更多民眾認識孟加拉虎的生活習性與保育議題。
+
+園方說明，「小虎」於去年12月20日由孟加拉虎「二妞」與「阿生」自然交配後誕生，經園方專業評估健康及成長狀況後，今年11月12日正式公開亮相。目前小虎維持上午時段展出，歡迎民眾把握時間探訪。（編輯：張國政）1151213
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div>
+
+<p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div>
+
+<p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div>
+
+<p align="center"><em>Android App下載</em></p>
+
+> 原文出處：[高雄壽山動物園小虎滿週歲　老虎變裝免費入園](https://www.cna.com.tw/news/ahel/202612130074.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+### 談再戰2028宜蘭立委 陳琬惠：我有信心破風前行
+
+*2026-12-13 12:54*
+
+（中央社記者 王朝鈺 宜蘭13日電）台灣民眾黨宜蘭縣黨部主任委員陳琬惠今天在臉書（Facebook）發文表示，最近很多人不斷詢問她有無再次參選立法委員的信心，對抗民進黨排山倒海的攻勢，「我有信心破風前行」。
+
+陳琬惠在臉書指出，最近很多人對在野陣營選舉失利與宜蘭的前景感到焦慮，不斷詢問她有無再次參選立委的信心。面對團結一致的民進黨，中央藍營各股勢力的競逐何時會結束，以及2028年藍白如何公平合作，這是當前亟須智慧解決的關鍵問題。
+
+她說，就算藍白順利整合，以這次宜蘭縣來說，面對民進黨投入資源與總統級力道強力輔選，加上人造洋流外溢，在野陣營不但輸掉縣長，鄉鎮市長層級也被大幅翻轉，在野陣營沒有一點樂觀的本錢。
+
+陳琬惠表示，現在不是懷憂喪志的時候，籃球比賽下半場已經開打，民進黨整合早已啟動，在野陣營也有必要加快腳步，願意承擔的人更應及早表態，否則整場比賽都將拱手送人。
+
+她說，2022年第1次參選時，有人說她選完就會離開；2024年選完，有人說她會就此沉寂；今年選舉也有人說她不會真心輔選，事實說明了一切。2028年面對宜蘭鄉親的需要，她一直都在，相信時間不僅加深她對宜蘭土地的熱愛，也淬煉她團結藍白的心智。（編輯：李淑華）1151213
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div>
+
+<p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div>
+
+<p align="center"><em>Android App下載</em></p>
+
+> 原文出處：[談再戰2028宜蘭立委 陳琬惠：我有信心破風前行](https://www.cna.com.tw/news/aloc/202612130073.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+### 歐洲央行料將第3度升息　通膨壓力與高層人事交接受矚目
+
+*2026-12-13 12:49*
+
+（中央社法蘭克福13日綜合外電報導）歐洲中央銀行（ECB）預料於17日再度升息，以抑制居高不下的通膨，並為動盪的1年劃下句點，同時也準備迎接高層人事異動。
+
+伊朗戰爭引發能源價格震盪、歐盟與美國貿易關係緊張、歐元匯率大幅波動，以及法國債務問題，都讓2026年成為歐洲央行格外艱難的1年。
+
+歐元區通膨仍然偏高，11月雖降至3.7%，但遠高於歐洲央行設定的2%目標，因此市場預期，決策官員將在今年第3度升息。
+
+德國貝倫堡銀行（Berenberg Bank）資深經濟學家施密特（Felix Schmidt）告訴法新社，「預料歐洲央行將升息1碼」。若此次升息，基準利率將升至2.75%，創去年2月以來新高。
+
+美國與以色列對伊朗開戰，推升能源價格，導致全球通膨居高不下，歐洲央行並非唯一採取升息措施的央行。美國聯邦準備理事會（Fed）上週已升息，並暗示可能進一步調升利率。部分經濟學家預期，英格蘭銀行（Bank of England）17日開會時也可能再度升息，日本銀行（Bank of Japan）則預料將於18日跟進。
+
+油氣價格上漲，對歐元區21個成員國的家庭及企業衝擊尤其明顯，因為歐元區能源多仰賴進口。
+
+不過，歐元區承受能源衝擊的情況比原先預期好，尤其今年上半年，部分受創較嚴重地區的商業活動轉往歐洲，帶動當地經濟。歐盟上月將2026年歐元區經濟成長預測由原先的0.9%上調至1.2%。歐元區最大經濟體德國大幅增加公共支出，加上人工智慧（AI）熱潮，也支撐經濟成長。
+
+分析人士認為，歐元區展現的韌性，讓歐洲央行有條件再度升息，不至於對區域經濟造成太大傷害。但決策官員仍擔心，原本主要反映在能源價格的通膨可能擴散至其他領域，例如推升薪資。
+
+歐洲央行17日也將公布未來數年的經濟成長與通膨預測。這將是總裁拉加德（Christine Lagarde）任內倒數第2次政策會議，外界將密切關注她在會後記者會上的談話，尋找未來利率決策的線索。
+
+經濟學家對後續利率走向看法分歧。部分人士認為，17日升息後，本輪升息週期將告一段落。荷蘭國際集團（ING）經濟學家布茲斯基（Carsten Brzeski）認為，2027年「沒有必要再升息，否則弊大於利」。
+
+但也有人認為仍可能繼續升息。獲提名接替拉加德的前西班牙央行總裁戴柯斯（Pablo Hernández de Cos）預計明年2月上任，可能希望藉由政策表現建立聲望。
+
+拉加德卸任後將接掌世界經濟論壇（WEF）。歐洲央行首席經濟學家及執行董事會的另名重要成員也將離職，由德國及法國籍經濟學家接任。（編譯： 施施 ）1151213
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div>
+
+<p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div>
+
+<p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div>
+
+<p align="center"><em>Android App下載</em></p>
+
+> 原文出處：[歐洲央行料將第3度升息　通膨壓力與高層人事交接受矚目](https://www.cna.com.tw/news/aopl/202612130072.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ### 高雄116年中央擴大租金補貼　新戶元旦開放申請
 
 *2026-12-13 12:36*
@@ -626,6 +762,50 @@ TVBS民調顯示，過半數藍營支持者認為現任國民黨主席鄭麗文�
 
 
 ---
+### 藍白合議題 柯文哲：現階段由黃國昌負責
+
+*2026-12-13 11:51｜更新：2026-12-13 12:36*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1200x900_wmky_0_C20261213000050.jpg&q=75" alt="民眾黨創黨主席柯文哲（前右4）13日在台中市接受媒體聯訪被問到藍白合問題時表示，現階段是由民眾黨主席黃國昌負責，包括總統選舉在內。中央社記者郝雪卿攝 115年12月13日"></div>
+
+<p align="center"><em>民眾黨創黨主席柯文哲（前右4）13日在台中市接受媒體聯訪被問到藍白合問題時表示，現階段是由民眾黨主席黃國昌負責，包括總統選舉在內。中央社記者郝雪卿攝 115年12月13日</em></p>
+
+（中央社記者 郝雪卿 台中13日電）民眾黨創黨主席柯文哲今天表示，有關藍白合的問題，現階段是由民眾黨主席黃國昌負責，包括總統選舉在內；而他負責的是黨內的教育訓練，內部組織動員則由秘書長周榆修負責。
+
+台灣民眾黨今天在台中市烏日區舉行「2026台灣民眾黨民代培訓共識營」，柯文哲到場授課說，目前民眾黨當選的34名議員，其實在全台22個縣市919名議員當中約3.7%，所占數量還太少，所以要更加注重內部訓練，包括助理費如何記帳、法律層面運作、辦公室團隊如何組織外，同時大家一起聯絡感情及互相認識。
+
+柯文哲接受媒體聯訪被問到針對全台立委補選，是否有跟藍營談到藍白合議題、還有對總統大選是否看好台中市長盧秀燕出馬時表示，目前他是負責黨內教育訓練，而藍白合的對外接觸是由黃國昌負責，至於內部組織動員則是周榆修負責，黨內大致如此分工。
+
+柯文哲認為，盧秀燕目前還未表態，是適當的國民黨總統人選之一，他無法幫忙決定人選。由於民眾黨對外聯絡由黃國昌負責，所以如果盧秀燕想選總統，應該直接找黃國昌商量，他之前也有跟黃國昌討論過，對外窗口不要太多，免得麻煩，因此，藍白合問題，現階段是由黃國昌負責。
+
+對於民眾黨在台北市議會及台中市議會改選正副議長的態度，柯文哲指出，在台北市議會部分，如果黨內有人想選正副議長，可以找黃國昌、周榆修坐下來談。至於台中市議會，黃國昌這2天行程飄渺，他猜應該是在台中地區，應該還在處理，但他不知細節，原則上，對正副議長選舉，民眾黨都會採取團進團出。
+
+被問到民眾黨是否在高雄立委補選推出人選，柯文哲說，目前還未做最後決定，但現在比較麻煩的是，如果要談藍白合，到底國民黨的窗口是誰，是目前最大的問題，在未確定接觸窗口前，民眾黨能做的就是自己先準備而已。（編輯：李淑華）1151213
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div>
+
+<p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div>
+
+<p align="center"><em>Android App下載</em></p>
+
+> 原文出處：[藍白合議題 柯文哲：現階段由黃國昌負責](https://www.cna.com.tw/news/aipl/202612130059.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ### 民進黨示警中國身分證3風險　勿為眼前優惠犧牲安全自由
 
 *2026-12-13 12:16*
@@ -669,156 +849,6 @@ TVBS民調顯示，過半數藍營支持者認為現任國民黨主席鄭麗文�
 <p align="center"><em>Android App下載</em></p>
 
 > 原文出處：[民進黨示警中國身分證3風險　勿為眼前優惠犧牲安全自由](https://www.cna.com.tw/news/aipl/202612130066.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-### 北市某餐酒館遭竹聯幫砸店 警溯源逮22嫌續追主嫌
-
-*2026-12-13 12:14*
-
-（中央社記者 黃麗芸 台北13日電）北市信義區忠孝東路某間餐酒館日前遭人砸店，警方當場逮捕12嫌，溯源追查發現疑為幫派成員介入股東財務糾紛，幕後主嫌竹聯幫陳姓大哥教唆犯案，再執行3波拘搜行動逮10嫌到案。
-
-台北市警察局信義分局於10月30日獲報，指轄內忠孝東路5段某間餐酒館於當天凌晨1時許遭人持棍棒砸店，立即派員到場處理，當場逮捕全數涉案12人，現場明顯為預謀犯案，全案依涉組織犯罪及刑法聚眾鬥毆罪移送台北地檢署偵辦。
-
-經連月追查，市警局刑事警察大隊偵八隊今天透過新聞稿說明，此案當場逮捕廖姓犯嫌等12人，均聲請羈押禁見獲准，經專案小組溯源追查發現，全案為計畫性犯案，幕後疑似是幫派成員介入股東財務糾紛。
-
-據調查了解，此案為遭通緝潛逃境外的竹聯幫陳姓大哥涉於幕後指使，教唆新北市地區的幫派成員犯案，陳男於境外遙控楊姓幹部等4嫌，分頭號召鍾姓犯嫌等11人，再由廖姓犯嫌負責帶頭指揮組成行動小組。
-
-一行人於案發前先在新北市新莊區某間KTV包廂會合，由廖嫌分派任務，並預先演練若遭警方查獲時等脫罪說詞，並提供預購的口罩、棍棒作為犯案工具，再分批搭車前往店家犯案。
-
-另外，為避免警方循線溯源，犯案前還收繳保管手機，未料砸店12嫌均遭羈押，其餘共犯隨即進行手機滅證行為。
-
-全案經專案小組綿密偵查蒐證、擴大偵辦後，陸續發動3波搜索、拘提行動，陸續在雙北市、桃園機場等地，拘提共犯楊嫌等10人到案，分別負責教唆、指揮、著手及湮滅、藏匿證據等分工角色。
-
-同時，共搜索16個處所、查扣棍棒及藏匿行動電話等證物。
-
-全案22嫌以違反組織犯罪防制條例、刑法聚眾鬥毆、毀損、湮滅證據及毒品危害防制條例等罪移送北檢偵辦，其中12嫌已裁定羈押禁見，其餘則分別以新台幣1萬元至20萬元不等金額交保。
-
-此外，潛逃境外的主嫌陳男，警方將持續循跨境合作打擊犯罪模式追緝到案。
-
-市警局表示，對於黑道幫派涉犯的暴力犯罪，皆秉持從速、從嚴立場全力偵破，並擴大追查幕後犯罪組織，全力掃蕩、除惡務盡，以保障市民安全。（編輯：張銘坤）1151213
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div>
-
-<p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div>
-
-<p align="center"><em>Android App下載</em></p>
-
-> 原文出處：[北市某餐酒館遭竹聯幫砸店 警溯源逮22嫌續追主嫌](https://www.cna.com.tw/news/asoc/202612130065.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-### 不願悲劇撕裂族群 舊金山非裔市民聲援梁傑財
-
-*2026-12-13 12:10｜更新：2026-12-13 12:31*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1600x900_wmky_0_C20261213000049.jpg&q=75" alt="非裔美國人麥克尼利12日參與舊金山梁傑財日遊行，盼此悲劇不會加劇種族對立。中央社記者張欣瑜舊金山攝 115年12月13日"></div>
-
-<p align="center"><em>非裔美國人麥克尼利12日參與舊金山梁傑財日遊行，盼此悲劇不會加劇種族對立。中央社記者張欣瑜舊金山攝 115年12月13日</em></p>
-
-（中央社記者 張欣瑜 舊金山12日專電）中國移民廚師梁傑財遇害，引發外界對美國非裔與亞裔社群關係的討論。非裔美國人麥克尼利今天隻身參加舊金山悼念梁傑財的遊行。他接受中央社訪問表示遺憾，也希望這起事件不會加劇種族對立。
-
-42歲的梁傑財11月25日在紐約地鐵站遭暴力攻擊，9天後傷重不治。3名涉案青少年均已遭起訴。
-
-美聯社日前報導，亞裔美國人權益倡議人士敦促調查人員，將梁傑財的族裔背景列為可能導致他遇害的因素之一，同時提醒外界，不應利用這起事件煽動反非裔種族歧視，因為遭起訴的青少年中，至少有1人為非裔。
-
-執法單位未公布涉案者的族裔背景，此案也尚未被認定為仇恨犯罪。
-
-今天全美逾100座城市串聯集會，悼念梁傑財並訴求伸張正義。舊金山集會遊行多達數千人參與。在以亞裔為主的遊行人潮中，非裔美國人麥克尼利（Antonio Mckneely）的身影格外醒目，他獨自走在隊伍一側，隨群眾高喊「我們都是梁傑財」。
-
-麥克尼利接受中央社訪問表示，他想表達對亞裔的支持；非裔與亞裔在某些層面上是相似的，都曾因膚色不同而受到差別待遇，他因此對亞裔社群遭遇的事情感同身受。同時，他也聽說這起事件可能涉及非裔青少年，希望此事不會加劇種族對立。
-
-他向記者表示，得知這起事件時的第一個反應是：「這太離譜了，這大錯特錯。」
-
-麥克尼利認為，政府應加強對青少年的教育與輔導，協助他們重返校園或就業，避免因同儕壓力而誤入歧途。他也指出，家庭教育至關重要，父母應該鼓勵孩子求學、參加體育活動，而非讓他們在街頭遊蕩，接觸槍枝與暴力。
-
-麥克尼利強調，不願意見到單一悲劇撕裂兩個族群，指出並非所有非裔都抱有敵意，「請幫助我們，我們也會幫助你們，我會陪伴你們度過這個難關」。（編輯：田瑞華）1151213
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1600x900_wmky_0_C20261213000048.jpg&q=75" alt="舊金山響應全美梁傑財日12日舉行集會遊行，數千人舉著標語高喊「亞裔的命也是命」。中央社記者張欣瑜舊金山攝 115年12月13日"></div>
-
-<p align="center"><em>舊金山響應全美梁傑財日12日舉行集會遊行，數千人舉著標語高喊「亞裔的命也是命」。中央社記者張欣瑜舊金山攝 115年12月13日</em></p>
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div>
-
-<p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div>
-
-<p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div>
-
-<p align="center"><em>Android App下載</em></p>
-
-> 原文出處：[不願悲劇撕裂族群 舊金山非裔市民聲援梁傑財](https://www.cna.com.tw/news/aopl/202612130064.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-### 藍白合議題 柯文哲：現階段由黃國昌負責
-
-*2026-12-13 11:51｜更新：2026-12-13 12:36*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1200x900_wmky_0_C20261213000050.jpg&q=75" alt="民眾黨創黨主席柯文哲（前右4）13日在台中市接受媒體聯訪被問到藍白合問題時表示，現階段是由民眾黨主席黃國昌負責，包括總統選舉在內。中央社記者郝雪卿攝 115年12月13日"></div>
-
-<p align="center"><em>民眾黨創黨主席柯文哲（前右4）13日在台中市接受媒體聯訪被問到藍白合問題時表示，現階段是由民眾黨主席黃國昌負責，包括總統選舉在內。中央社記者郝雪卿攝 115年12月13日</em></p>
-
-（中央社記者 郝雪卿 台中13日電）民眾黨創黨主席柯文哲今天表示，有關藍白合的問題，現階段是由民眾黨主席黃國昌負責，包括總統選舉在內；而他負責的是黨內的教育訓練，內部組織動員則由秘書長周榆修負責。
-
-台灣民眾黨今天在台中市烏日區舉行「2026台灣民眾黨民代培訓共識營」，柯文哲到場授課說，目前民眾黨當選的34名議員，其實在全台22個縣市919名議員當中約3.7%，所占數量還太少，所以要更加注重內部訓練，包括助理費如何記帳、法律層面運作、辦公室團隊如何組織外，同時大家一起聯絡感情及互相認識。
-
-柯文哲接受媒體聯訪被問到針對全台立委補選，是否有跟藍營談到藍白合議題、還有對總統大選是否看好台中市長盧秀燕出馬時表示，目前他是負責黨內教育訓練，而藍白合的對外接觸是由黃國昌負責，至於內部組織動員則是周榆修負責，黨內大致如此分工。
-
-柯文哲認為，盧秀燕目前還未表態，是適當的國民黨總統人選之一，他無法幫忙決定人選。由於民眾黨對外聯絡由黃國昌負責，所以如果盧秀燕想選總統，應該直接找黃國昌商量，他之前也有跟黃國昌討論過，對外窗口不要太多，免得麻煩，因此，藍白合問題，現階段是由黃國昌負責。
-
-對於民眾黨在台北市議會及台中市議會改選正副議長的態度，柯文哲指出，在台北市議會部分，如果黨內有人想選正副議長，可以找黃國昌、周榆修坐下來談。至於台中市議會，黃國昌這2天行程飄渺，他猜應該是在台中地區，應該還在處理，但他不知細節，原則上，對正副議長選舉，民眾黨都會採取團進團出。
-
-被問到民眾黨是否在高雄立委補選推出人選，柯文哲說，目前還未做最後決定，但現在比較麻煩的是，如果要談藍白合，到底國民黨的窗口是誰，是目前最大的問題，在未確定接觸窗口前，民眾黨能做的就是自己先準備而已。（編輯：李淑華）1151213
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div>
-
-<p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div>
-
-<p align="center"><em>Android App下載</em></p>
-
-> 原文出處：[藍白合議題 柯文哲：現階段由黃國昌負責](https://www.cna.com.tw/news/aipl/202612130059.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1226,6 +1256,62 @@ TVBS民調顯示，過半數藍營支持者認為現任國民黨主席鄭麗文�
 
 
 ---
+### 不願悲劇撕裂族群 舊金山非裔市民聲援梁傑財
+
+*2026-12-13 12:10｜更新：2026-12-13 12:31*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1600x900_wmky_0_C20261213000049.jpg&q=75" alt="非裔美國人麥克尼利12日參與舊金山梁傑財日遊行，盼此悲劇不會加劇種族對立。中央社記者張欣瑜舊金山攝 115年12月13日"></div>
+
+<p align="center"><em>非裔美國人麥克尼利12日參與舊金山梁傑財日遊行，盼此悲劇不會加劇種族對立。中央社記者張欣瑜舊金山攝 115年12月13日</em></p>
+
+（中央社記者 張欣瑜 舊金山12日專電）中國移民廚師梁傑財遇害，引發外界對美國非裔與亞裔社群關係的討論。非裔美國人麥克尼利今天隻身參加舊金山悼念梁傑財的遊行。他接受中央社訪問表示遺憾，也希望這起事件不會加劇種族對立。
+
+42歲的梁傑財11月25日在紐約地鐵站遭暴力攻擊，9天後傷重不治。3名涉案青少年均已遭起訴。
+
+美聯社日前報導，亞裔美國人權益倡議人士敦促調查人員，將梁傑財的族裔背景列為可能導致他遇害的因素之一，同時提醒外界，不應利用這起事件煽動反非裔種族歧視，因為遭起訴的青少年中，至少有1人為非裔。
+
+執法單位未公布涉案者的族裔背景，此案也尚未被認定為仇恨犯罪。
+
+今天全美逾100座城市串聯集會，悼念梁傑財並訴求伸張正義。舊金山集會遊行多達數千人參與。在以亞裔為主的遊行人潮中，非裔美國人麥克尼利（Antonio Mckneely）的身影格外醒目，他獨自走在隊伍一側，隨群眾高喊「我們都是梁傑財」。
+
+麥克尼利接受中央社訪問表示，他想表達對亞裔的支持；非裔與亞裔在某些層面上是相似的，都曾因膚色不同而受到差別待遇，他因此對亞裔社群遭遇的事情感同身受。同時，他也聽說這起事件可能涉及非裔青少年，希望此事不會加劇種族對立。
+
+他向記者表示，得知這起事件時的第一個反應是：「這太離譜了，這大錯特錯。」
+
+麥克尼利認為，政府應加強對青少年的教育與輔導，協助他們重返校園或就業，避免因同儕壓力而誤入歧途。他也指出，家庭教育至關重要，父母應該鼓勵孩子求學、參加體育活動，而非讓他們在街頭遊蕩，接觸槍枝與暴力。
+
+麥克尼利強調，不願意見到單一悲劇撕裂兩個族群，指出並非所有非裔都抱有敵意，「請幫助我們，我們也會幫助你們，我會陪伴你們度過這個難關」。（編輯：田瑞華）1151213
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1600x900_wmky_0_C20261213000048.jpg&q=75" alt="舊金山響應全美梁傑財日12日舉行集會遊行，數千人舉著標語高喊「亞裔的命也是命」。中央社記者張欣瑜舊金山攝 115年12月13日"></div>
+
+<p align="center"><em>舊金山響應全美梁傑財日12日舉行集會遊行，數千人舉著標語高喊「亞裔的命也是命」。中央社記者張欣瑜舊金山攝 115年12月13日</em></p>
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div>
+
+<p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div>
+
+<p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div>
+
+<p align="center"><em>Android App下載</em></p>
+
+> 原文出處：[不願悲劇撕裂族群 舊金山非裔市民聲援梁傑財](https://www.cna.com.tw/news/aopl/202612130064.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ### 古巴局勢受關注　川普：暫無計劃採取軍事行動
 
 *2026-12-13 12:05*
@@ -1526,52 +1612,6 @@ JR九州營業部販賣課助理課長井上菜菜子表示，台灣旅客的佔
 
 
 ---
-### 曼谷PM2.5空污惡化　市府籲公私部門提前居家辦公
-
-*2026-12-13 10:43*
-
-（中央社記者 李宗憲 曼谷13日專電）泰國曼谷市政府呼籲公私部門及學校，明後兩天視情況實施居家辦公，以減少交通污染排放、預防細懸浮微粒（PM2.5）累積。市長查察表示，16日大氣擴散條件恐轉差，盼提前減排，降低空污對民眾健康造成的影響。
-
-曼谷郵報（Bangkok Post）今天報導，曼谷市政府12日宣布，呼籲政府機關、民間企業及學校配合實施居家辦公，減少道路車流及空氣污染排放，提前因應預計16日將加劇的空污。
-
-曼谷市長查察（Chadchart Sittipunt）表示，最新PM2.5濃度的24小時平均值為每立方公尺36.8微克，雖然每小時濃度呈下降趨勢，但氣象預報顯示，14日至16日大氣擴散條件不佳，夜間風勢微弱，增加懸浮微粒累積風險。
-
-查察說：「當局必須在進入高風險時期前，提前減少污染排放。」他呼籲民眾減少使用私人汽車，改搭大眾運輸工具，並避免露天焚燒及其他產生煙塵的活動。
-
-曼谷市政府常務秘書泰武（Thaiwut Khankaew）12日簽署緊急公文，要求所屬機關考慮讓員工14、15日居家辦公，但負責王太后詩麗吉（Sirikit）喪葬典禮準備工作及直接提供民眾服務的單位除外。另外，各區公所也將協調企業及學校配合。
-
-曼谷市政府另訂定分級應變措施，若全市50個行政區PM2.5濃度均超過每立方公尺37.5微克，將透過LINE發布警示；若至少1區超過75微克，則啟動細胞簡訊緊急通知。
-
-此外，將加強取締排放黑煙的車輛、監控建築工地粉塵狀況，並與鄰近府合作減少農業焚燒。
-
-曼谷市政府也提醒民眾外出時佩戴防PM2.5口罩，避免長時間從事戶外活動，並可透過AirBKK應用程式及相關網站查詢即時空氣品質。
-
-根據瑞士空氣品質技術公司IQAir指出，泰國多座城市，包括曼谷及北部觀光重鎮清邁，均飽受季節性霾害之苦，有時甚至是全球空污最嚴重的城市之一。（編輯：唐聲揚）1151213
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div>
-
-<p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div>
-
-<p align="center"><em>Android App下載</em></p>
-
-> 原文出處：[曼谷PM2.5空污惡化　市府籲公私部門提前居家辦公](https://www.cna.com.tw/news/aopl/202612130039.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
 ### 美中科技交鋒加劇 中國學者：2027恐開打新一輪科技戰
 
 *2026-12-13 11:19｜更新：2026-12-13 11:39*
@@ -1778,9 +1818,9 @@ JR九州營業部販賣課助理課長井上菜菜子表示，台灣旅客的佔
 
 
 ---
-### 彭麗媛連任中國文聯副主席 港媒指台灣有2人當選委員
+### 彭麗媛連任中國文聯副主席　港媒指台灣有2人當選委員
 
-*2026-12-13 10:20｜更新：2026-12-13 13:00*
+*2026-12-13 10:20｜更新：2026-12-13 13:05*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F2000x1333_wmkn_29194906068870_0.jpg&q=75" alt="中國文聯第12次全國代表大會與中國作協第11次全國代表大會11日在北京閉幕。（中新社）"></div>
 
@@ -1797,6 +1837,10 @@ JR九州營業部販賣課助理課長井上菜菜子表示，台灣旅客的佔
 此前，中國大陸國台辦發言人朱鳳蓮證實，共有18名台灣文藝工作者與5名台灣作家以正式代表身分出席文聯和作協大會。
 
 台灣藝人吳克群、明道現身中國文聯大會引發兩岸關注。陸委會指出，陸委會有公告一批大陸地區的黨政軍機關，台灣地區人民不得任職也不可擔任其成員，否則將違反「兩岸人民關係條例」第33條，名單包含中國文聯以及中國作家協會，因此可能作出必要處置。（編輯：邱國強）1151213
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F2000x2667_wmkn_92905626827313_0.jpg&q=75" alt="香港藝人惠英紅（左）在社群媒體分享她參加中國文聯第12次代表大會照片，包括1張台灣藝人伊能靜（右）坐在主席台下的相片。（圖取自惠英紅微博weibo.com）"></div>
+
+<p align="center"><em>香港藝人惠英紅（左）在社群媒體分享她參加中國文聯第12次代表大會照片，包括1張台灣藝人伊能靜（右）坐在主席台下的相片。（圖取自惠英紅微博weibo.com）</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F2000x2667_wmkn_25966505031260_0.jpg&q=75" alt="台灣藝人吳克群現身中國文聯大會引發兩岸關注。（圖取自吳克群微博網頁weibo.com）"></div>
 
@@ -1822,7 +1866,7 @@ JR九州營業部販賣課助理課長井上菜菜子表示，台灣旅客的佔
 
 <p align="center"><em>Android App下載</em></p>
 
-> 原文出處：[彭麗媛連任中國文聯副主席 港媒指台灣有2人當選委員](https://www.cna.com.tw/news/acn/202612130035.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+> 原文出處：[彭麗媛連任中國文聯副主席　港媒指台灣有2人當選委員](https://www.cna.com.tw/news/acn/202612130035.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -2437,63 +2481,3 @@ Vilnius Tech電子學院3年級學生耶非莫丘斯（Robertas Jefimovicius）�
 <p align="center"><em>Android App下載</em></p>
 
 > 原文出處：[美股走揚助台股反彈　法人：前波低點不宜跌破待量能回流](https://www.cna.com.tw/news/afe/202612130029.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-### 外籍散戶買台股遇隱形關卡　在台港日韓投資人點3痛點
-
-*2026-12-13 09:27｜更新：2026-12-13 10:35*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F2000x1436_wmky_58802910619340_202509010141000000.jpg&q=75" alt="台灣證券交易所招牌。（中央社檔案照片）"></div>
-
-<p align="center"><em>台灣證券交易所招牌。（中央社檔案照片）</em></p>
-
-（中央社記者 高華謙 台北13日電）受惠於AI產業蓬勃發展，台股成為這波外國人投資關注市場之一，不過在台日韓港籍投資人反映，投資台股遇3痛點，包括開立證券戶程序繁瑣且須臨櫃辦理，其次為外語資訊不足，也無法使用定期定額服務，外國人投資台股形成一道道隱形關卡。
-
-金管會表示，因涉及居留有效性查驗、護照辨識等多項文件審查流程，券商考量成本效益，目前以臨櫃辦理為主；至於證交所官網已提供英文、日文服務，公開資訊觀測站也有英文資訊。
-
-今年3月移居台灣的韓籍投資人鄭小姐，曾在中國上海生活及工作約10年。她表示，雖然中文溝通無礙，但開戶時須在多份文件上手寫地址及個人資料，寫錯字就得整份重寫，光是填寫文件及券商確認程序就耗時約1小時，從臨櫃申辦到完成開戶約需1週。
-
-她直言，若沒有中文基礎或台灣丈夫協助，外國人即使對台股感興趣，實際投資仍可能面臨困難，希望能擴大提供外國人線上預填文件、電子簽名及多語言開戶說明資料等服務，同時期盼券商APP能支援多種語言，並增加外語版企業營運及市場分析資訊。
-
-香港民眾李先生也指出，他在香港只要有銀行帳戶，就能透過網路開立證券帳戶，但在台灣必須臨櫃申辦，填寫在港工作、所得及報稅等資料，還要辦理外資登記，申辦過程約耗時2至3小時。
-
-金管會表示，外國人開戶因涉及居留有效性查驗、護照等第二證件辨識、法令遵循文件簽署及多語化契約文件建置等，券商仍須評估系統建置、流程設計及成本效益，目前多數券商仍以臨櫃辦理為主。
-
-至於在多語言支援介面，金管會表示，目前國內部分券商官網有英文版本，但需要外語服務的客戶仍屬少數，因此券商APP仍以中文介面為主，不過證交所官網提供英文、日文服務，公開資訊觀測站也有英文資訊。另外也會督導證交所及櫃買中心針對台股儀表板，研議擴大外語資訊及多語言介面服務，並適時檢討調整。
-
-投資台股10年的日本民眾Ken表示，他曾想透過定期定額投資台股卻沒辦法，只能每天看盤、挑選合適時機進場，對於外籍投資人來說，不太便利。
-
-金管會指出，現行法規並未限制外國投資人定期定額投資台股，但考量申辦需求相對有限，券商基於作業成本及效益考量，目前仍以本國投資人為主要服務對象，尊重券商經營判斷及市場機制。
-
-券商公會則說，券商主要考量成本包括系統開發、APP雙語介面、跨境稅務及洗錢防制等。
-
-鄭小姐表示，韓國近期積極推動外國投資人綜合帳戶制度，讓外國投資人不必另外開立韓國證券帳戶，即可透過海外當地券商交易韓股，希望台灣也能擴大與海外券商及金融平台合作。
-
-金管會指出，境外外國人已可透過複委託方式投資台股，外國券商可在台辦理外資登記及開戶，接受各國客戶透過複委託投資台股，客戶無須個別在台辦理外資登記及開立證券帳戶，金管會也未限制外國券商的資格及合作對象。
-
-元大證券也說，目前已在韓國、香港及泰國開放當地散戶透過元大投資台股。以韓國為例，韓國元大證券、三星證券及未來資產證券共3家券商皆透過以券商名義的綜合帳戶（Omnibus Account）處理台股交易；韓國元大證券今年台股月均交易金額為248億韓元（約新台幣6.2億元），月均交易客戶數為1688人。
-
-金管會說，未來將持續與外資、保管銀行等市場參與者溝通交流，積極研議相關措施，提升投資便利性、並兼顧市場穩定及投資人保護。（編輯：潘羿菁）1151213
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div>
-
-<p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div>
-
-<p align="center"><em>Android App下載</em></p>
-
-> 原文出處：[外籍散戶買台股遇隱形關卡　在台港日韓投資人點3痛點](https://www.cna.com.tw/news/afe/202612130019.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
