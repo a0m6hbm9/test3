@@ -149,6 +149,7 @@ def _clean_article_lines(slug, lines, drop_srcs, drop_texts=frozenset()):
             out.append(line)
             continue
         if line.startswith(IMAGE_LINE_PREFIX) or "<img" in line:
+            _caption = None
             _hm = _HTML_IMG_RE.search(line)
             if _hm:
                 # HTML 圖片行（build_markdown 新格式：有 alt 先出 div/img；圖說行另外原樣保留）
@@ -177,8 +178,15 @@ def _clean_article_lines(slug, lines, drop_srcs, drop_texts=frozenset()):
             else:
                 m = IMG_LINE_RE.match(line)
                 if m:
-                    _alt = "" if m.group(1) == "圖片" else m.group(1)
-                    line = "![" + _alt + "](" + md_url_encode(repair_malformed_url(m.group(2).strip())) + ")"
+                    _alt = "" if m.group(1) == "圖片" else " ".join(m.group(1).split())
+                    _enc = md_url_encode(repair_malformed_url(m.group(2).strip()))
+                    if _alt:
+                        # 舊 ![alt](url) 遷移做 HTML＋可見圖說，同 build_markdown 新格式一致
+                        line = ('<div align="center"><img src="' + _enc + '" alt="'
+                                + html_mod.escape(_alt, quote=True) + '"></div>')
+                        _caption = '<p align="center"><em>' + html_mod.escape(_alt) + "</em></p>"
+                    else:
+                        line = "![](" + _enc + ")"
                     src = real_src(m.group(2))
                     ident = img_identity(m.group(2))
                     if ident in seen_img_ids:
@@ -192,6 +200,9 @@ def _clean_article_lines(slug, lines, drop_srcs, drop_texts=frozenset()):
                             ads.append(line)
                         continue
             out.append(line)
+            if _caption:
+                out.append("")
+                out.append(_caption)
         else:
             stripped = line.strip()
             _tt = _title_text(stripped)

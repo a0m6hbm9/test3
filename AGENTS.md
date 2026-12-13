@@ -349,7 +349,8 @@ python3 -m unittest discover -s code/tests -v  # 回歸測試（喺 code/tests/�
   `<p align="center"><em>alt</em></p>`；冇 alt 維持 `![](url)` 空 alt（唔 invent）。
   只用 div／p／img／em＋align，唔用 figure／figcaption／class／id／style（GitHub
   會剝嗰啲，Ghost `kg-*` class 嗰套搬唔過嚟；最差情況平台剝走 align，圖同圖說照顯示）。
-  `clean_feeds` 同步識 HTML 圖行＋圖說行（去重／junk／ad 分類同 MD 語法行一致）。
+  `clean_feeds` 同步識 HTML 圖行＋圖說行（去重／junk／ad 分類同 MD 語法行一致），
+  遷移舊 `![alt](url)` 嗰陣同步轉 HTML＋圖說行（冪等，再跑唔會疊圖說）。
 - 回歸測試 91 個（新增 10 個）。
 
 ## abcchinese 後備＋sitemap Jina 後備＋61 源分類審計（2026-12-13 再追加）

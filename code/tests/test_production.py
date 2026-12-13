@@ -1538,6 +1538,23 @@ class MdAltHtmlTests(unittest.TestCase):
         self.assertIn("![](https://e.com/a.jpg)", md)
         self.assertNotIn("![圖片](", md)
 
+    def test_clean_feeds_converts_md_alt_to_html_caption(self):
+        # 舊 MD 檔嘅 ![alt](url) 遷移嗰陣轉 HTML＋可見圖說，同生成器新格式一致
+        try:
+            import clean_feeds
+        except Exception:
+            self.skipTest("clean_feeds import failed")
+        lines = ["### T", "", "![說明文字內容](https://e.com/a.jpg)", "",
+                 "> 原文出處：[T](https://e.com/1)｜授權：CC"]
+        out = clean_feeds._clean_article_lines("demo", lines, frozenset())
+        joined = "\n".join(out)
+        self.assertIn('<img src="https://e.com/a.jpg" alt="說明文字內容">', joined)
+        self.assertIn("<em>說明文字內容</em>", joined)
+        self.assertNotIn("![說明文字內容](", joined)
+        # 再行一次（HTML 分支）唔好疊加第二行圖說（idempotent）
+        out2 = clean_feeds._clean_article_lines("demo", out, frozenset())
+        self.assertEqual("\n".join(out2).count("<em>說明文字內容</em>"), 1)
+
     def test_clean_feeds_preserves_html_img_and_caption(self):
         try:
             import clean_feeds
