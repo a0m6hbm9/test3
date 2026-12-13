@@ -218,6 +218,44 @@ DW中文有 Instagram ！歡迎搜尋 dw.chinese ，看更多深入淺出的圖�
 
 
 ---
+### 共同對德國選擇黨「說不」
+
+*2026-12-13 14:18｜德才*
+
+儘管天氣陰冷潮濕，本周末德國仍有四十多個城市爆發了抗議德國選擇黨的示威集會，並呼籲當局啟動對該黨的禁黨程序。抗議活動基本是在和平氛圍下進行的。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80209819_605.jpg&q=75" alt="12月12日，布蘭登堡門前的抗議AfD集會"></div><p align="center"><em>12月12日，布蘭登堡門前的抗議AfD集會</em></p>
+
+（德國之聲中文網）共同對德國選擇黨「說不」：德國數萬人走上街頭，捍衛民主制度。社會運動組織Campact表示，全德共有13萬人參加了示威活動。西格蒙德（Ulrich Siegmund）當選成為德國首位德國選擇黨籍州長之後，儘管天氣惡劣，走上街頭參加抗議活動的人數明顯增多。
+
+此次抗議活動是由PRÜF發起的。PRÜF是德文Prüfung rettet übrigens Freiheit（審查也能守護自由）的縮寫。該組織致力於推動德國憲法法院啟動取締 德國選擇黨 的審核程序。
+
+漢堡參與集會的人數最多。警方表示，大約有2.5萬人參加了集會。而參與發起抗議活動的「星期五為未來」組織則宣稱，示威者人數超過三萬。
+
+示威活動的主會場設在勒丁斯市場（Rödingsmarkt），集會結束後，參加者又展開了行程近四公里的遊行活動。
+
+警方表示，不來梅、漢諾威以及奧爾登堡等北德城市也都舉行了規模不等的示威活動。
+
+位於柏林市中心的布蘭登堡門前，大約有八千人參加了集會活動。示威者齊聲高唱反法西斯歌曲。社會活動人士及環保積極分子諾伊鮑爾（Luisa Neubauer）在演講中高呼：「任何一場捍衛民主的抗議都比沒有抗議要好。」在談到 德國選擇黨 人獲選州長一事時，她表示，通過民主選舉上台，並不意味著反民主人士就變成了民主人士。諾伊鮑爾還批評德國總理梅爾茨沒有就 西格蒙德 當選表明立場。她說：「親愛的弗里德里希‧梅爾茨，拜託，讓您那套『保持冷靜』的說辭去見鬼吧！」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80209746_605.jpg&q=75" alt="12月12日，柏林布蘭登堡門前的抗議集會。"></div><p align="center"><em>12月12日，柏林布蘭登堡門前的抗議集會。</em></p>
+
+作家卡羅琳‧埃姆克（Carolin Emcke）也在集會上發表演講稱：「現在是屬於我們的時刻。我們要用行動表明，我們究竟有沒有從歷史中吸取教訓。」她表示，那些事到如今還在談論保持冷靜的人，根本沒有聽清時代發出的警訊。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80209497_605.jpg&q=75" alt="12月12日，萊比錫的抗議集會。"></div><p align="center"><em>12月12日，萊比錫的抗議集會。</em></p>
+
+北威州的杜塞道夫、多特蒙德、伍珀塔爾也都舉行了規模不等的示威集會。在巴伐利亞首府慕尼黑，警方表示，大約八千人參加了示威集會，示威活動是在和平氛圍下進行的。在 薩克森-安哈爾特 州首府馬格德堡，約有600人響應發起者號召，參加了抗議活動。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
+
+> 原文出處：[共同對德國選擇黨「說不」](https://www.dw.com/zh-hant/%E6%95%B8%E8%90%AC%E4%BA%BA%E8%B5%B0%E4%B8%8A%E8%A1%97%E9%A0%AD%E6%8A%97%E8%AD%B0%E5%BE%B7%E5%9C%8B%E9%81%B8%E6%93%87%E9%BB%A8/a-80212647)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 德國外長瓦德富爾喊話北京：中國也要考慮我們的核心利益，是時候向普丁發出明確訊號了
 
 *2026-12-13 11:31｜德聞*
@@ -2366,7 +2404,7 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖�
 
 Swatch近日下架一則亞裔模特兒兒拉眼角做眯眯眼樣子的廣告並致歉，但中國網民並不買賬。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F65717377_605.jpg&q=75" alt="Swatch商店"></div><p align="center"><em>Swatch商店</em></p>
+<div align="center"><img src="https://i3.wp.com/static.dw.com/image/65717377_605.jpg?w=800&ssl=1&quality=75" alt="Swatch商店"></div><p align="center"><em>Swatch商店</em></p>
 
 （德國之聲中文網）瑞士手錶製造商 Swatch（斯沃琪）近日在 Instagram 以及新浪微博發文，表示已注意到「外界對廣告中模特兒兒形象的疑慮」，並強調這則廣告已在全球全面下架。Swatch 同時致歉，稱「對於可能造成的困擾或誤解，我們深感抱歉」。
 

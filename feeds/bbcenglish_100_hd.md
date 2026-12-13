@@ -20,21 +20,21 @@ Europe correspondent Nick Beake reports from inside Baric a day after a deadly b
 ---
 ### Sensible that BBC is funded by 'everyone', director general says
 
-*2026-12-13 13:21*
+*2026-12-13 14:28*
 
-The government is due to set out its preferred funding model in a white paper that could overhaul the £180-a year licence fee
+The government is due to set out its preferred funding model in a white paper that could overhaul the £180-a year licence fee.
 
 > 原文出處：[Sensible that BBC is funded by 'everyone', director general says](https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
-### Republicans win last two House seats of midterms following Louisiana runoffs
+### Christmas travel and last day for post: Your essential guide to the festive period
 
-*2026-12-13 11:33*
+*2026-12-13 00:10*
 
-Saturday's vote was triggered after no candidate won a majority in November's midterm elections.
+From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.
 
-> 原文出處：[Republicans win last two House seats of midterms following Louisiana runoffs](https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Christmas travel and last day for post: Your essential guide to the festive period](https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -98,16 +98,6 @@ For Chinese graduates, the belief that degrees will lead to a better life is cru
 
 
 ---
-### Christmas travel and last day for post: Your essential guide to the festive period
-
-*2026-12-13 00:10*
-
-From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.
-
-> 原文出處：[Christmas travel and last day for post: Your essential guide to the festive period](https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### Folic acid's addition to white flour may now save lives, says dad of boy with spina bifida
 
 *2026-12-13 06:27*
@@ -118,6 +108,16 @@ Food producers must now add folic acid to non-wholemeal flour after experts reco
 
 
 ---
+### Republicans win last two House seats of midterms following Louisiana runoffs
+
+*2026-12-13 11:33*
+
+Saturday's vote was triggered after no candidate won a majority in November's midterm elections.
+
+> 原文出處：[Republicans win last two House seats of midterms following Louisiana runoffs](https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Burnham says plan will address 'social vandalism' of austerity
 
 *2026-12-13 10:53*
@@ -125,6 +125,16 @@ Food producers must now add folic acid to non-wholemeal flour after experts reco
 Ahead of the release of his 10-year plan on Thursday, the prime minister gives some details in an opinion piece.
 
 > 原文出處：[Burnham says plan will address 'social vandalism' of austerity](https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### The Chase star in hospital after falling ill before panto
+
+*2026-12-13 11:21*
+
+Merseyside's Theatre Royal says Mark Labbett, nicknamed The Beast, was "seriously unwell".
+
+> 原文出處：[The Chase star in hospital after falling ill before panto](https://www.bbc.co.uk/news/articles/c84gnwg5nzgxo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -145,16 +155,6 @@ The BBC speaks to Karan Johar as his epic Bollywood family drama celebrates its 
 The EastEnders star and her professional dance partner Vito Coppola were due to appear in Saturday's semi-final show.
 
 > 原文出處：[Lacey Turner forced to withdraw from Strictly after injury](https://www.bbc.co.uk/news/articles/cm62p9gw82kyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### The Chase star in hospital after falling ill before panto
-
-*2026-12-13 11:21*
-
-Merseyside's Theatre Royal says Mark Labbett, nicknamed The Beast, was "seriously unwell".
-
-> 原文出處：[The Chase star in hospital after falling ill before panto](https://www.bbc.co.uk/news/articles/c84gnwg5nzgxo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -255,13 +255,3 @@ Happy homemaker or modern-day submission? Poppy Jay steps inside the world of tr
 Great Britain's Megan Keith takes silver behind Italy's Nadia Battocletti in the women's senior race at the European Cross Country Championships for the second successive year.
 
 > 原文出處：[GB's Keith seals European cross country silver](https://www.bbc.co.uk/sport/athletics/articles/cw20xvmpjvm6o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Australia grind out draw in first Test with New Zealand
-
-*2026-12-13 09:01*
-
-Australia captain Pat Cummins and wicketkeeper Alex Carey dig in against New Zealand, ensuring the home side come out of the first Test in Perth with a draw.
-
-> 原文出處：[Australia grind out draw in first Test with New Zealand](https://www.bbc.co.uk/sport/cricket/articles/cqdr1vr5eyk3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準

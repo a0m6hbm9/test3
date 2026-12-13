@@ -750,7 +750,7 @@ Worldwide Holdings集团总执行长阿末扎基指出，而榄的第一及第�
 
 他希望，园区恢复运作后，当地居民也能参与相关商业、就业及管理活动，让旅游复苏带来的发展成果惠及社区。
 
-![](https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/52c171ad33d23df2e840e759ab31f763.jpg?w=800&ssl=1&quality=70)
+![](https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/52c171ad33d23df2e840e759ab31f763.jpg?w=800&ssl=1&quality=65)
 
 甘拜瀑布复苏计划也将着重提升各项基础设施，以改善游客体验，重新吸引人潮到访。其中一项重点工作是重新规划小贩区，为商贩提供更整齐、有序及舒适的营业空间。
 

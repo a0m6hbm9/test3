@@ -212,9 +212,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd46cb880-b88d-4a11-af5f-2b56e7da6b78%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Def9afa80-347f-428b-b12e-015a42ff00ef%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fuk-china-embassy-human-rights-day-rally-20261211%252F8233879.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170273950-37722234%26tw_session_start%3D1%26twpid%3Dtw.1797170273950.686184509102067322%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd46cb880-b88d-4a11-af5f-2b56e7da6b78%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Def9afa80-347f-428b-b12e-015a42ff00ef%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fuk-china-embassy-human-rights-day-rally-20261211%252F8233879.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170273950-37722234%26tw_session_start%3D1%26twpid%3Dtw.1797170273950.686184509102067322%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
@@ -296,7 +296,7 @@ Your feedback will be used to help improve Google Translate
 
 *2026-12-11 23:26｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261212042350im_%2Fhttps%3A%2Fgdb.voanews.com%2Fa19f2d79-c322-4114-b9d9-2a96585edfdc_w250_r1_s.jpg&q=75" alt="美国国务卿马尔科·卢比奥在国务院举行的年终新闻发布会上发言。(2026年12月9日)"></div><p align="center"><em>美国国务卿马尔科·卢比奥在国务院举行的年终新闻发布会上发言。(2026年12月9日)</em></p>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261212042350im_/https:/gdb.voanews.com/a19f2d79-c322-4114-b9d9-2a96585edfdc_w250_r1_s.jpg?w=800&quality=75" alt="美国国务卿马尔科·卢比奥在国务院举行的年终新闻发布会上发言。(2026年12月9日)"></div><p align="center"><em>美国国务卿马尔科·卢比奥在国务院举行的年终新闻发布会上发言。(2026年12月9日)</em></p>
 
 美国星期五(12月11日)对基地组织(al-Qaida)也门分支的两名高级头目实施了与恐怖主义相关的制裁，制裁对象包括该组织的首领及其协商委员会(Shura council)的一名核心成员。
 
@@ -328,9 +328,9 @@ Your feedback will be used to help improve Google Translate
 ---
 ### 台湾空军首批美制MQ-9B无人机接装，专家：掌握台海周边动态的关键利器
 
-*2026-12-11 23:12｜锺辰芳*
+*2026-12-11 23:12*
 
-<div align="center"><img src="http://web.archive.org/web/20261212051534im_/https://gdb.voanews.com/240b62f7-fdc2-4277-c389-08df3efe370f_cx0_cy10_cw0_w250_r1_s.jpg" alt="台湾向美国采购的MQ-9B“海上卫士”无人机停放在花莲空军基地棚内。(2026年12月8日，台湾国防部X帐号照片)"></div><p align="center"><em>台湾向美国采购的MQ-9B“海上卫士”无人机停放在花莲空军基地棚内。(2026年12月8日，台湾国防部X帐号照片)</em></p>
+华盛顿 —
 
 台湾空军星期二(12月8日)为2架向美国采购的MQ-9B型“海上卫士”(Sea Guardian)无人机举行接装仪式，并邀请美国在台协会(AIT)代表出席仪式，见证此一实现强化台湾现代化无人机战力目标的重要时刻。
 
@@ -338,7 +338,9 @@ Your feedback will be used to help improve Google Translate
 
 空军司令部说：“MQ-9B无人机具备长时间滞空及多元侦搜效能，系统列装后，与现有侦照能量结合，可提升整体情监侦能力；后续将依计划节点逐步推动专业训练，建立维修能量及扩大系统整合等工作，以加速成军，强化周边动态掌握。”
 
-<div align="center"><img src="http://web.archive.org/web/20261212051534im_/https://gdb.voanews.com/f471f362-d629-4345-10e6-08df3f223b28_cx3_cy1_cw96_w250_r1_s.jpg" alt="台湾空军司令部在花莲空军基地举行MQ-9B“海上卫士”接装典礼。(2026年12月8日，台湾国防部X帐号)"></div><p align="center"><em>台湾空军司令部在花莲空军基地举行MQ-9B“海上卫士”接装典礼。(2026年12月8日，台湾国防部X帐号)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Ff471f362-d629-4345-10e6-08df3f223b28_cx3_cy1_cw96_w250_r1_s.jpg&q=75" alt="Image 1: 台湾空军司令部在花莲空军基地举行MQ-9B“海上卫士”接装典礼。(2026年12月8日，台湾国防部X帐号)"></div><p align="center"><em>Image 1: 台湾空军司令部在花莲空军基地举行MQ-9B“海上卫士”接装典礼。(2026年12月8日，台湾国防部X帐号)</em></p>
+
+台湾空军司令部在花莲空军基地举行MQ-9B“海上卫士”接装典礼。(2026年12月8日，台湾国防部X帐号)
 
 北京当局宣称台湾是其领土一部分，不排除以武力实现统一；台北拒绝北京的主权宣示，赖清德领导的执政当局多次表明，中华民国与中华人民共和国互不隶属。
 
@@ -363,8 +365,6 @@ Your feedback will be used to help improve Google Translate
 因此高志荣认为，此一无人机的进驻，对台湾最重要的战略意涵就是它代表台湾的空中情监侦能力“已向中国内陆、远洋及外海延伸”，其执勤优势“形同在第一岛链咽喉构筑广大的侦搜墙”，加上其超长滞空能力，未来台湾便能与美日共享海空情资，使解放军的西太平洋区域战术迂回皆暴露在即时监控下，大幅压缩其突袭契机。
 
 “引进MQ-9B的核心政策在于实质纳入第一岛链区域联防，”高志荣说：“鉴于印太美军与日本自卫队均部署同型机，台湾应争取透过通用通讯协定与资料格式，建立美、日、台三方即时情报分享机制链结，加速将我方侦巡数据与友盟串接，构筑印太‘共同作战图像(COP)’。”
-
-標籤：台湾、军事、每日要闻
 
 > 原文出處：[台湾空军首批美制MQ-9B无人机接装，专家：掌握台海周边动态的关键利器](https://www.voachinese.com/a/taiwan-receives-two-us-made-mq-9-sea-guardian-drones-for-enhanced-aerial-surveillance-20261211/8234077.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -516,8 +516,6 @@ AIT指出，美台在开创性太空科技领域携手合作，是从1990年代�
 
 *2026-12-11 21:02｜吴心欣*
 
-<div align="center"><img src="http://web.archive.org/web/20261212013015im_/https://gdb.voanews.com/4091ff75-a976-4003-c387-08df3efe370f_w250_r1_s.jpg" alt="资料照片：日本自卫队队员在东京防卫省入口处执勤(2026年4月6日)"></div><p align="center"><em>资料照片：日本自卫队队员在东京防卫省入口处执勤(2026年4月6日)</em></p>
-
 星期五(12月11日)，日本证实已在北海道部署远程导弹“25式高速滑翔弹”。中国和俄罗斯对此部署提出抗议。不过也有分析人士认为，此项部署是东北亚安全的里程碑事件，预计将对东北亚地区安全带来积极影响。
 
 日本防卫大臣小泉进次郎(Shinjiro Koizumi)星期五在内阁会议后的记者会上宣布，日本当天已在北海道的上富良野驻地部署了远程导弹“25式高速滑翔弹”。
@@ -622,8 +620,6 @@ AIT指出，美台在开创性太空科技领域携手合作，是从1990年代�
 
 *2026-12-11 19:28｜斯洋*
 
-<div align="center"><img src="http://web.archive.org/web/20261212015150im_/https://gdb.voanews.com/2160cfea-96dc-4865-f291-08df3efe22be_w250_r1_s.jpg" alt="资料照片：在佛罗里达州多拉尔德特朗普国家多拉尔高尔夫俱乐部，2026年二十国集团领导人峰会将在此举行。(2023年10月20日)"></div><p align="center"><em>资料照片：在佛罗里达州多拉尔德特朗普国家多拉尔高尔夫俱乐部，2026年二十国集团领导人峰会将在此举行。(2023年10月20日)</em></p>
-
 唐纳德·特朗普(Donald Trump)将于12月14日至15日在美国佛罗里达州迈阿密接待来自二十国集团(G20)国家的领导人。今年的出席与缺席名单打破了几项历史惯例，这样的安排背后有何政治与外交考量，引发许多讨论。
 
 美国国务卿马尔科·卢比奥(Macro Rubio)12月2日告诉记者，预计将有34个国家出席本次峰会，包括二十国集团核心成员和12至14个观察员国。二十国集团由全球19个最大的经济体、欧盟和非洲联盟组成，其GDP占全球的85%，国际贸易额占全球的75%，人口占世界总人口的三分之二。
@@ -705,6 +701,44 @@ AIT指出，美台在开创性太空科技领域携手合作，是从1990年代�
 標籤：美国、经济·金融·贸易、G20峰会、每日要闻、20国集团（G20）、2026 G20 Miami Summit
 
 > 原文出處：[G20峰会前瞻：谁是座上宾？谁被拒门外？](https://www.voachinese.com/a/g20-summit-2026-who-makes-the-guest-list-and-who-gets-shut-out-20261211/8232994.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 一名前美陆军士兵因串谋获取并向中国传输国防信息被判70个月监禁
+
+*2026-12-11 18:36｜美国之音*
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261212044348im_/https:/gdb.voanews.com/18b39d75-6009-478e-805c-08decae8682a_w250_r1_s.jpg?w=800&quality=75" alt="资料照片：台湾军方在台中举行的演习中模拟敌军入侵时使用美制“海马斯”多管火箭系统进行实弹射击。(2026年6月10日)"></div><p align="center"><em>资料照片：台湾军方在台中举行的演习中模拟敌军入侵时使用美制“海马斯”多管火箭系统进行实弹射击。(2026年6月10日)</em></p>
+
+美国司法部星期四(12月10日)宣布，前美国陆军军人段若宇(音译，Ruoyu Duan)因串谋获取美军敏感信息和设备并传送给位于中国的人员，星期四被判处70个月监禁并在刑满后接受三年监督释放。41岁的段若宇今年9月认罪。
+
+根据法庭文件，从2021年11月至2025年3月期间，段若宇串谋获取并传输国防信息，其中包括针对美国陆军若干关键作战系统的军事计算机设备、硬盘、情报报告、训练材料、作战文件及技术手册，这些作战系统包括被称为“海马斯”(HIMARS)的高机动性火箭炮系统、M1126“斯崔克”(Stryker)步兵输送车以及M2“布雷德利”(Bradley)步兵战车。
+
+段若宇招募了时为美国陆军现役军人的田力(音译，Li Tian)和赵坚(音译，Jian Zhao) ，并将他们与中国国内寻求敏感军事信息的人员建立联系。田赵两人当时都驻扎在华盛顿州的路易斯-麦科德联合基地。
+
+法庭记录进一步显示，2021年至2024年间，段若宇从中国境内的账户收到超过5万美元的款项，并利用这些资金协助获取敏感军事信息。
+
+段某还将身为陆军士官的赵坚与中国的买家建立联系，促成多项交易，涉及具备加密功能的军用计算机、贴有密级标签的硬盘、与“海马斯”系统相关的文件以及其他敏感的陆军资料。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261212044348im_%2Fhttps%3A%2Fgdb.voanews.com%2Fc69079c1-6b7e-4bff-e4e4-08df3f2283ee_w250_r1_s.png&q=75" alt="联邦检察官公布的照片显示赵坚(音译，Jian Zhao)拍摄军事文件。"></div><p align="center"><em>联邦检察官公布的照片显示赵坚(音译，Jian Zhao)拍摄军事文件。</em></p>
+
+检方依据1917年的《间谍法》(Espionage Act of 1917)对段若宇提出串谋罪指控。
+
+除了串谋罪之外，法庭记录还显示，2024年11月，段若宇在未取得必要出口许可证的情况下，试图将一个步枪瞄准镜出口至中国。在他准备前往上海时，这件瞄准镜在他的行李中被发现。
+
+段若宇“承认他背叛了自己的国家，将敏感军事信息交给美国的主要外国敌手，并雇佣他人从事同样的活动，”美国司法部代理首席副助理部长M·斯科特·普罗克特(M. Scott Proctor)在声明中说。“他的行为不可原谅。”
+
+“受到信任能够接触敏感军事信息的人员有责任保护这些信息，”俄勒冈区联邦检察官斯科特·E·布拉福德(Scott E. Bradford)在声明中说：“被告利用其退役军人身份招募现役军人，并促成将国防信息转移给与中国有关联的人员，从而破坏了这种信任，使敏感的国防信息面临风险。保护我们国家的国防信息对于维护国家安全至关重要；任何企图利用这些信息谋取私利的行为，都将被依法追究责任。”
+
+“段若宇将美国军方敏感信息分享给中国境内人员，背叛了他的战友和国家，此项判决将让他为这一背叛行为承担后果，”联邦调查局负责反情报与间谍处的助理局长罗曼·罗扎夫斯基(Roman Rozhavsky)在声明中说。
+
+段若宇“不仅违背了自己的誓言，还招募现役军人做出同样行径，将他们所拥有的权限转化为个人私利，并以我们的国防安全为代价，” 陆军反情报司令部司令肖恩·斯廷琼(Sean Stinchon)准将在声明中说，“这一判决表明，任何利用军队的信任谋取钱财的人，都将被追究责任。”
+
+赵坚上个月对串谋收集并向与中国有关人员传输和转移国防信息的指控认罪。他定于明年3月1日接受量刑裁决。
+
+標籤：美国、法律、军事、美中关系、每日要闻
+
+> 原文出處：[一名前美陆军士兵因串谋获取并向中国传输国防信息被判70个月监禁](https://www.voachinese.com/a/former-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211/8233980.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -900,9 +934,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd46cb880-b88d-4a11-af5f-2b56e7da6b78%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Def9afa80-347f-428b-b12e-015a42ff00ef%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fuk-china-embassy-human-rights-day-rally-20261211%252F8233879.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170273950-37722234%26tw_session_start%3D1%26twpid%3Dtw.1797170273950.686184509102067322%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd46cb880-b88d-4a11-af5f-2b56e7da6b78%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Def9afa80-347f-428b-b12e-015a42ff00ef%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fuk-china-embassy-human-rights-day-rally-20261211%252F8233879.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170273950-37722234%26tw_session_start%3D1%26twpid%3Dtw.1797170273950.686184509102067322%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
@@ -913,6 +947,142 @@ Rate this translation
 Your feedback will be used to help improve Google Translate
 
 > 原文出處：[“结束一党专政，中国值得民主” 国际人权日示威者在伦敦中国使馆前抗议](https://www.voachinese.com/a/uk-china-embassy-human-rights-day-rally-20261211/8233879.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 俄军袭击乌克兰巴士致20人死亡；导弹袭击迫使美国关闭驻基辅大使馆
+
+*2026-12-11 18:12*
+
+Powered by Translate
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+
+下一页
+
+关闭 上一页 下一页
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/russian-attack-on-bus-kills-20-us-embassy-in-kyiv-closes-amid-russian-missile-barrage-20261211/8233967.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+
+俄军袭击乌克兰巴士致20人死亡；导弹袭击迫使美国关闭驻基辅大使馆
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+VOA快讯
+
+中国时间 22:20 2026年12月13日 星期日
+
+* 美国之音
+
+2026年12月12日 02:12
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa63addd2-901f-4037-b265-a21467a062fb_w1023_r1_s.jpg&q=75" alt="Image 9: 这张由乌克兰紧急服务部门提供的照片显示，俄罗斯对乌克兰扎波罗热的袭击击中这辆公交车，造成20人死亡。(2026年12月11日)"></div><p align="center"><em>Image 9: 这张由乌克兰紧急服务部门提供的照片显示，俄罗斯对乌克兰扎波罗热的袭击击中这辆公交车，造成20人死亡。(2026年12月11日)</em></p>
+
+这张由乌克兰紧急服务部门提供的照片显示，俄罗斯对乌克兰扎波罗热的袭击击中这辆公交车，造成20人死亡。(2026年12月11日)
+
+乌克兰官员表示，俄罗斯对扎波罗热市一辆公交车发动的袭击造成至少20人死亡、11人受伤。
+
+扎波罗热州州长米哈伊洛·塞米金(Mykhailo Semikin)在社媒电报(Telegram)上表示，在星期五(12月11日)的袭击中，有儿童受伤。
+
+官员表示，俄军星期四至星期五对乌克兰各地发动的袭击造成另外数十人丧生。
+
+乌克兰总统弗拉基米尔·泽连斯基(Volodymyr Zelenskyy)在电报上表示，星期四晚间，俄罗斯在不到一小时的时间内向首都基辅和第聂伯罗市发射了16枚导弹。出于安全考虑，美国驻基辅大使馆星期五关闭，工作人员转为远程办公。
+
+联合国人权代表团本星期表示，6月1日至11月30日期间，乌克兰至少有2087名平民丧生，12390人受伤。这一数字比去年同期增加了76%。
+
+基辅爆炸事件中一名将军丧生
+
+基辅市中心星期五发生一起汽车爆炸事件，导致4人死亡，其中包括一名乌克兰准将及另外两名军官。乌克兰检方已将此次爆炸定性为恐怖袭击。
+
+乌克兰媒体报道，在爆炸中身亡的将军是北方作战司令部副司令谢尔希·西尔琴科(Serhii Sirchenko)。自俄罗斯发动全面入侵之初，他便一直以乌克兰军方高级指挥员之一的身份参与指挥部队作战。
+
+基辅市长维塔利·克利奇科(Vitali Klitschko)表示，此次爆炸与俄罗斯对该市发动的袭击无关。
+
+加里宁格勒局势紧张
+
+泽连斯基总统星期四援引乌克兰军事情报称，莫斯科计划在其位于波罗的海地区的飞地加里宁格勒部署的部队，从目前的3000人增加到超过4万人，并正图谋在欧洲制造进一步的不稳定。
+
+星期四稍早，俄罗斯总统弗拉基米尔·普京(Vladimir Putin)在年终记者会上表示，莫斯科将加强加里宁格勒的防御，以应对他所称的西方夺取该领土的计划。
+
+“在那里部署的军事力量，我希望能让任何人连吞并加里宁格勒的念头都不敢有，”普京说。
+
+西方官员否认存在此类计划。北约秘书长马克·吕特(Mark Rutte)星期一表示，北约这一联盟属于防御性质，对俄罗斯并无进攻意图。
+
+美国国务卿马尔科·卢比奥(Marco Rubio)上星期向欧洲盟友发出警告，指出俄罗斯发动的战争存在外溢风险，并提到针对北约成员国领土的导弹、无人机及各类袭击正日益增多。
+
+特朗普总统与北约秘书长吕特11月25日在佛罗里达州会晤后发表联合声明，敦促俄罗斯避免采取“任何可能有意或无意导致战争扩大的行动”。
+
+打印
+
+This item is part of
+
+* #### 普京把和平协议的达成与攻占乌克兰顿涅茨克地区其余部分挂钩 * #### 俄罗斯声称在乌克兰扎波罗热和顿涅茨克地区取得进展，并展开导弹和无人机袭击 * #### 美国特使与克里姆林宫助手讨论换俘及战后安全问题 * #### 中情局局长：普京不太可能在春季之前寻求与乌克兰达成和平协议 * #### 英国情报官员：乌克兰战事爆发后已有60万俄军阵亡 * #### 俄罗斯主要核武器研究中心爆炸，五人丧生 * #### 特朗普总统：不预期普京会出席在佛罗里达州举行的G20峰会
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+> 原文出處：[俄军袭击乌克兰巴士致20人死亡；导弹袭击迫使美国关闭驻基辅大使馆](https://www.voachinese.com/a/russian-attack-on-bus-kills-20-us-embassy-in-kyiv-closes-amid-russian-missile-barrage-20261211/8233967.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -956,9 +1126,9 @@ Your feedback will be used to help improve Google Translate
 ---
 ### 入世25年中国变身世贸规则制定者 过剩产能、低价倾销冲击全球
 
-*2026-12-11 14:45｜杨安*
+*2026-12-11 14:45*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261211194821im_%2Fhttps%3A%2Fgdb.voanews.com%2Ffe191e38-98a0-4c4b-aaf2-4c48eab3da62_w250_r1_s.jpg&q=75" alt="资料照片：一艘停靠在中国山东省青岛港的集装箱船。(2025年3月4日)"></div><p align="center"><em>资料照片：一艘停靠在中国山东省青岛港的集装箱船。(2025年3月4日)</em></p>
+台北 —
 
 星期五(12月11日)是中国加入世界贸易组织(WTO)届满25年的日子。2001年在中国加入时，西方相信融入国际经贸体系的中国，最终能与西方世界接轨。25年后的中国，已然从规则的接受者摇身一变成为制定者，甚至为国际经贸体系带来新的冲击。
 
@@ -984,6 +1154,8 @@ Your feedback will be used to help improve Google Translate
 
 中国游走世贸组织规则灰色地带，经济量体成长之快，超乎经济学家所估计。
 
+中国制造从低端到高端 产能过剩各国棘手
+
 《经济学人》12月5日的封面故事指出，今年中国有望出口价值4万亿美元；今年迄今为止，中国的贸易顺差已突破100亿美元。这两项空前的数字，还是在世界各国先后祭出反倾销措施下所达成。
 
 针对中国商品的反倾销措施呈翻倍式成长。2023年27件，2024年51件，2025年97件。今年仅上半年就有58件，占同期全球总数的45%。受影响的一方包括加拿大等富裕国家、巴西等中等收入国家以及印度等较贫穷国家。
@@ -998,6 +1170,8 @@ Your feedback will be used to help improve Google Translate
 
 围绕着产能过剩与低价倾销的是被称为“新三样”的新能源车、锂电池、太阳能产品。面对看似无解的难题，《经济学人》称最乐观的情景是中国开始更多消费其生产的商品。
 
+拉中国入世错了吗？
+
 随着中国成长为一头不受控的经济巨兽，西方世界也不禁反思：“当初让中国加入WTO是否错了？”
 
 美国贸易代表贾米森·格里尔(Jamieson Greer)就认为，2001年允许中国加入WTO的原始协议是一场失败的交易与政策误判。副总统JD·万斯(J.D. Vance)任参议员之时，也曾参与国会两院共和党人推出的《中国贸易关系法》，要求取消中国的永久正常贸易关系地位。
@@ -1005,6 +1179,8 @@ Your feedback will be used to help improve Google Translate
 不过曾任美国副贸易代表与WTO副秘书长的艾伦·沃尔夫(Alan Wm. Wolff)近日撰文指出：“支持中国加入世贸组织不仅是美国正确的决定，也是唯一可行的选择。”
 
 沃尔夫强调，尽管现任政府官员现在声称中国加入世贸组织是个错误，但他们并未指出当时有其他可行的替代方案。将中国排除在贸易体系之外既不可取也不可行；这样做可能会使中国变成一个像朝鲜一样孤立且充满敌意的国家。
+
+特朗普总统发动对华贸易战
 
 刘孟俊认为，中国如今不再是世贸组织规则的接受者，而是制定者，更是多边体制坚定的维护者。
 
@@ -1017,8 +1193,6 @@ Your feedback will be used to help improve Google Translate
 美国驻华大使庞德伟星期五说，特朗普总统的做法是要确保进行公平对等的贸易。
 
 特朗普总统星期四表示，美国将延长与中国的贸易休战期，各界都在关注特朗普与中国国家主席习近平下周在二十国集团峰会间隙举行的会谈，是否能就关税、采购、出口管制等经贸议题达成新协议。
-
-標籤：经济·金融·贸易、中国、每日要闻
 
 > 原文出處：[入世25年中国变身世贸规则制定者 过剩产能、低价倾销冲击全球](https://www.voachinese.com/a/reviewing-the-25th-anniversary-of-china-joining-wto-20261211/8233904.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1148,9 +1322,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd46cb880-b88d-4a11-af5f-2b56e7da6b78%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Def9afa80-347f-428b-b12e-015a42ff00ef%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fuk-china-embassy-human-rights-day-rally-20261211%252F8233879.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170273950-37722234%26tw_session_start%3D1%26twpid%3Dtw.1797170273950.686184509102067322%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd46cb880-b88d-4a11-af5f-2b56e7da6b78%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Def9afa80-347f-428b-b12e-015a42ff00ef%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fuk-china-embassy-human-rights-day-rally-20261211%252F8233879.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170273950-37722234%26tw_session_start%3D1%26twpid%3Dtw.1797170273950.686184509102067322%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
 
@@ -1314,7 +1488,7 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd46cb880-b88d-4a11-af5f-2b56e7da6b78%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Def9afa80-347f-428b-b12e-015a42ff00ef%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fuk-china-embassy-human-rights-day-rally-20261211%252F8233879.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170273950-37722234%26tw_session_start%3D1%26twpid%3Dtw.1797170273950.686184509102067322%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
@@ -1324,7 +1498,7 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd46cb880-b88d-4a11-af5f-2b56e7da6b78%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Def9afa80-347f-428b-b12e-015a42ff00ef%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fuk-china-embassy-human-rights-day-rally-20261211%252F8233879.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170273950-37722234%26tw_session_start%3D1%26twpid%3Dtw.1797170273950.686184509102067322%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 > 原文出處：[以色列议会批准组建新的联合政府，中间派艾森科特出任总理，右翼内塔尼亚胡下台](https://www.voachinese.com/a/israeli-parliament-approves-new-center-left-government-with-gadi-eisenkot-as-pm-ousting-netanyahu-20261210/8233621.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1466,9 +1640,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd46cb880-b88d-4a11-af5f-2b56e7da6b78%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Def9afa80-347f-428b-b12e-015a42ff00ef%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fuk-china-embassy-human-rights-day-rally-20261211%252F8233879.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170273950-37722234%26tw_session_start%3D1%26twpid%3Dtw.1797170273950.686184509102067322%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd46cb880-b88d-4a11-af5f-2b56e7da6b78%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Def9afa80-347f-428b-b12e-015a42ff00ef%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fuk-china-embassy-human-rights-day-rally-20261211%252F8233879.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170273950-37722234%26tw_session_start%3D1%26twpid%3Dtw.1797170273950.686184509102067322%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
 
@@ -1602,9 +1776,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd46cb880-b88d-4a11-af5f-2b56e7da6b78%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Def9afa80-347f-428b-b12e-015a42ff00ef%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fuk-china-embassy-human-rights-day-rally-20261211%252F8233879.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170273950-37722234%26tw_session_start%3D1%26twpid%3Dtw.1797170273950.686184509102067322%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd46cb880-b88d-4a11-af5f-2b56e7da6b78%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Def9afa80-347f-428b-b12e-015a42ff00ef%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fuk-china-embassy-human-rights-day-rally-20261211%252F8233879.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170273950-37722234%26tw_session_start%3D1%26twpid%3Dtw.1797170273950.686184509102067322%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
 
@@ -1750,9 +1924,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd46cb880-b88d-4a11-af5f-2b56e7da6b78%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Def9afa80-347f-428b-b12e-015a42ff00ef%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fuk-china-embassy-human-rights-day-rally-20261211%252F8233879.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170273950-37722234%26tw_session_start%3D1%26twpid%3Dtw.1797170273950.686184509102067322%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd46cb880-b88d-4a11-af5f-2b56e7da6b78%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Def9afa80-347f-428b-b12e-015a42ff00ef%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fuk-china-embassy-human-rights-day-rally-20261211%252F8233879.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170273950-37722234%26tw_session_start%3D1%26twpid%3Dtw.1797170273950.686184509102067322%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 23"></div><p align="center"><em>Image 23</em></p>
 
@@ -1832,9 +2006,9 @@ Your feedback will be used to help improve Google Translate
 ---
 ### 美国收紧AI算力出口管制 东南亚还能成为中国的“算力跳板”吗？
 
-*2026-12-04 16:28｜杨安*
+*2026-12-04 16:28*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261207011519im_%2Fhttps%3A%2Fgdb.voanews.com%2F4753d866-b7a9-4703-a4aa-1754c42c51f0_w250_r1_s.jpg&q=75" alt="资料照片：新加坡中央商业区的海洋金融中心(Ocean Financial Centre)Megaspeed公司办公室的标识。(2026年11月10日)"></div><p align="center"><em>资料照片：新加坡中央商业区的海洋金融中心(Ocean Financial Centre)Megaspeed公司办公室的标识。(2026年11月10日)</em></p>
+台北 —
 
 在英伟达(Nvidia)首席执行官黄仁勋陷入婚外情风波，并引发美国对先进芯片外流的担忧后，华盛顿进一步收紧中国获取海外算力的渠道，东南亚首当其冲受到影响。新加坡政府目前在积极配合美国的出口管制，马来西亚为了加强监管，也在寻求美国的帮助。分析人士指出，在牵涉到美国芯片进出口以及算力方面，新马政府未来应该会特别小心。鉴于中国寻租算力需求依然强劲，未来中国可能会化整为零规避监管。
 
@@ -1845,6 +2019,8 @@ Your feedback will be used to help improve Google Translate
 这个于11月19日生效的新规特别要求向印度尼西亚、马来西亚、新加坡、泰国和巴西出口先进芯片须申请许可证，原因是这些国家的转运风险较高。
 
 近年来，东南亚数据中心产业迅速发展，逐渐形成新加坡负责承接客户需求、马来西亚提供数据中心设施和算力基础的产业格局。两国凭借相对灵活的政策环境以及在美中竞争中的战略空间，成为中国企业获取境外AI算力的重要渠道，也因此受到美国关注。
+
+新加坡积极配合美国出口管制
 
 位于黄仁勋相关争议中心的是涉嫌协助英伟达规避美国芯片出口管制的Megaspeed，正是一家总部位于新加坡的云端运算与资料中心服务商。目前美国政府已将Megaspeed列为黑名单。
 
@@ -1887,8 +2063,6 @@ Your feedback will be used to help improve Google Translate
 林盈达认为，由于中国AI晶片仅具备较低阶的训练与推论能力，中国仍会想尽办法取得高阶GPU算力，才能继续推进它的大语言模型，它只能化整为零打散偷买与偷租至更多但更小的单位，来规避监管。
 
 曾稚骅则说，对东南亚国家政府来说， AI产业的爆发是不争事实，有算力需求的也不是只有中国模型而已，因为加强管制流向中国的算力闲置，长期来说还是可以供给其他国家客户。
-
-標籤：印太、美国、科技、每日要闻
 
 > 原文出處：[美国收紧AI算力出口管制 东南亚还能成为中国的“算力跳板”吗？](https://www.voachinese.com/a/us-tightens-ai-controls-is-southeast-asia-still-china-s-gateway-20261204/8231177.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1938,15 +2112,15 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 ---
 ### 金正恩结束访华，中朝借此向美国传达什么信息？
 
-*2026-12-03 20:51｜吴心欣*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261205164251im_%2Fhttps%3A%2Fgdb.voanews.com%2F1f5ded46-b0d7-4bcd-98dd-08df3efe2be5_cx0_cy9_cw0_w250_r1_s.jpg&q=75" alt="北京的一个报刊亭展示着一份报纸，头版刊登了中国国家主席习近平在人民大会堂会见朝鲜领导人金正恩的照片。(2026年12月2日)"></div><p align="center"><em>北京的一个报刊亭展示着一份报纸，头版刊登了中国国家主席习近平在人民大会堂会见朝鲜领导人金正恩的照片。(2026年12月2日)</em></p>
+*2026-12-03 20:51*
 
 朝鲜领导人金正恩星期四(12月3日)结束对中国的首次国事访问。中国外交部表示金正恩的访华之行“圆满成功”。金正恩此行究竟从中国得到了什么？中朝两国是否借此向美国传达了什么信息？
 
 中国外交部发言人毛宁星期四在例行记者会上表示，金正恩此行取得了“圆满成功”。毛宁说，习近平和金正恩“进行了长时间的深入交流，共同为中朝关系作出了顶层设计和战略指引”。
 
 这是金正恩上台以来第七次访华，也是首次对中国进行国事访问。自1982年金正恩的祖父金日成访华以来，这是朝鲜领导人首次以国宾身份访华。
+
+中国给予金正恩盛大待遇
 
 金正恩12月1日抵达北京时，中国最高领导人习近平用天安门广场上的21响礼炮、仪仗队、红地毯以及列队欢呼的儿童来迎接他。这种盛大的礼遇是中国通常用来欢迎国际大国领导人的。
 
@@ -1958,6 +2132,8 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 康达认为，中国希望借此表达对金正恩本人的尊重，并体现出金正恩以及作为邻国和伙伴的朝鲜在中国眼中的重要性。康达认为，这对金正恩来说意义非同寻常。
 
+金正恩显著提升了国际地位
+
 观察人士普遍认为，这次访华对金正恩来说是一次巨大成功，因为他的国际地位已经得到了显著提升。
 
 华盛顿智库哈德逊研究所(Hudson Institute)中国中心主任余茂春在X上发文指出，北京在一场重大全球峰会前夕给予金正恩隆重接待，“正好给了金正恩梦寐以求的国际地位”。
@@ -1967,6 +2143,8 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 美国印太事务专家康达认为，金正恩把手中的牌打得非常出色；在很多方面，金正恩堪称乌克兰战争的最大受益者，因为他利用这场战争，彻底打破了此前所面临的国际孤立局面。
 
 康达告诉美国之音：“对他而言，最重要的两个邻国中俄几乎是在竞相争取他的青睐，这意义非同小可。这一切的根源在于：普京决定发动对乌克兰的战争，且俄军准备严重不足；结果，普京不得不转而向金正恩低头求援，甚至开出了极其丰厚的条件，以换取军事物资乃至兵力支持，这彻底改变了整个博弈的格局。”
+
+中朝两国对华盛顿传递了什么信息？
 
 余茂春曾在唐纳德·特朗普(Donald Trump)总统的第一任期内担任国务卿迈克·蓬佩奥(Mike Pompeo)的中国政策规划首席顾问。余茂春在X上发帖指出，朝鲜的核威胁与俄罗斯对乌克兰的战争，是美国最关切的两大国际安全问题，而朝鲜在这两者中都扮演着关键角色。
 
@@ -1990,23 +2168,75 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 对此，中国问题资深顾问康达告诉美国之音，金正恩对于美国采取的是“欲擒故纵”的手段，美国应该报以反“欲擒故纵”的手法，让金正恩清楚了解，美国对于他和朝鲜，并不是他们想象的那么有兴趣，美国不会任他拿捏。
 
-曹恩净是美国之音华盛顿特区总部韩语组主播兼记者。她是韩语组每周电视节目“华盛顿谈话”的第一位主持人。
-
-標籤：印太、美国、中国、朝鲜半岛局势、每日要闻
-
 > 原文出處：[金正恩结束访华，中朝借此向美国传达什么信息？](https://www.voachinese.com/a/what-message-are-china-and-north-korea-sending-to-us-20261203/8230880.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 东京月台命案激起日本民愤，专家：日中关系或已无改善可能
 
-*2026-12-03 19:11｜高锋*
+*2026-12-03 19:11*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208135145im_%2Fhttps%3A%2Fgdb.voanews.com%2Fb3533cf4-2071-4b99-e5d4-08df3f2283ee_w250_r1_s.jpg&q=75" alt="资料照片：日本一名地铁工作人员在东京涩谷站等待地铁列车的到来。(2021年7月21日)"></div><p align="center"><em>资料照片：日本一名地铁工作人员在东京涩谷站等待地铁列车的到来。(2021年7月21日)</em></p>
+Powered by Translate
 
-中国留学生在日本东京车站涉嫌把乘客推下路轨致死事件持续发酵。在大批日本民众到中国驻日大使馆外抗议后，中国官媒星期四(12月3日)称日本国内“有人借故生事”。观察人士指出，受到事件冲击，日中关系已踏上无法改善的“不归路”。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+
+下一页
+
+关闭 上一页 下一页
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/japan-subway-murder-may-further-damange-japan-china-relations-20261203/8230859.html" alt="Image 4: 16x9 Image"></div><p align="center"><em>Image 4: 16x9 Image</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+
+东京月台命案激起日本民愤，专家：日中关系或已无改善可能
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+VOA快讯
+
+中国时间 22:24 2026年12月13日 星期日
+
+* 高锋
+
+2026年12月4日 03:11
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fb3533cf4-2071-4b99-e5d4-08df3f2283ee_w1023_r1_s.jpg&q=75" alt="Image 9: 资料照片：日本一名地铁工作人员在东京涩谷站等待地铁列车的到来。(2021年7月21日)"></div><p align="center"><em>Image 9: 资料照片：日本一名地铁工作人员在东京涩谷站等待地铁列车的到来。(2021年7月21日)</em></p>
+
+资料照片：日本一名地铁工作人员在东京涩谷站等待地铁列车的到来。(2021年7月21日)
+
+香港 — 中国留学生在日本东京车站涉嫌把乘客推下路轨致死事件持续发酵。在大批日本民众到中国驻日大使馆外抗议后，中国官媒星期四(12月3日)称日本国内“有人借故生事”。观察人士指出，受到事件冲击，日中关系已踏上无法改善的“不归路”。
 
 中国留学生涉嫌在车站谋杀乘客的命案震动日本，大批日本民众周三先后到嫌犯就读的语言学校和中国驻日本大使馆外抗议，高喊“中国人滚出日本”等口号。示威者不满中国当局至今没有回应，要求中方道歉。其后中国使馆人员出面要求群众离开，双方爆发激烈口角，日本警方介入调停。
+
+杨海英：日本民众愤怒达到极点
 
 日本静冈大学教授杨海英接受美国之音采访时表示，绝大多数日本人本就对中国缺乏好感，东京月台命案进一步激起他们的愤怒。
 
@@ -2024,6 +2254,8 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 去年11月，日本首相高市早苗发表“台湾有事”言论后，当时的中国驻大阪总领事薛剑一度在社交平台发文说，要砍掉“肮脏头颅”，引发外交风波。
 
+宋国诚：日中关系已走上“不归路”
+
 宋国诚担心，连串事件冲击下，日中关系已没有改善的可能。
 
 宋国诚说：“前一阵子中国驻大阪总领事说要‘砍掉人头’。这是非常严重的外交恶意事件。现在对于中国公民在日本的犯罪行为，又采取这样一种民族主义的诡辩，那就更证明了，中日关系基本上已是一条‘不归路’了，不可能有任何改善的可能。中共其实也想借用这一种仇日的情绪，也许是报复侵华战争的仇恨，或者是日本长期以来挺台湾的立场。它必须要打击日本挺台的外交政策。”
@@ -2033,6 +2265,8 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 杨海英说：“日本民众的愤怒已转向自己的政府了，认为政府太无能，没有阻止这些犯罪的中国人，(又认为)日本语学校的经营者大多数是中国人，(当局)审查不严。发生这样的事情以后，日本政府也没有表示哀悼。面对民众的压力，日本政府也难以走向改善日中关系的方向。”
 
 事发在当地周一(11月30日)傍晚6时40分，正值下班繁忙时段。一名19岁就读大学一年级的女生在东京JR马喰町车站，在没有安装幕门的月台最前方排队候车期间，遭人从后推落路轨，被进站的快速列车撞死。20岁中国留学生张雨轩涉嫌谋杀被捕。警方调查后，确认张雨轩和死者并不认识。
+
+疑犯曾殴打父母并入住精神病院
 
 综合日本《读卖新闻》及《富士新闻网》(FNN)报道，张雨轩在中国曾升读国际学校，却由于精神健康问题中途退学。他喜欢日本动漫及铁路，过往曾多次与母亲赴日旅行，今年10月以留学生身分到日本，入读日语学校。
 
@@ -2048,7 +2282,45 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 台湾学者宋国诚表示，中国没有任何途径干涉日本的司法管辖，只能采取宣传造势、抹黑造谣等手段，不排除此举会触发日方采取反制措施，包括限制中国留学生留日，也会加强对这些学生的生活管理或者实施政治审查。
 
-標籤：印太、中国、每日要闻
+打印
+
+This item is part of
+
+* #### 中国留学生推人落轨致死 中国官媒：日方须管制滋事者 * #### 40厘米落差的舷梯 中国刻意冷落高市早苗 * #### 日本驳斥中方“侵权挑衅”指控 称紧急出动战机应对中国军机 * #### 美中俄三方会谈后，美日领导人通话 分析：消除盟友疑虑 * #### “四方安全对话”峰会结束，美日印澳深化“自由开放的印太”愿景 * #### 中国军方近期在东中国海空域开展“战备巡航”，日防卫省回应目前无法对此置评
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
 > 原文出處：[东京月台命案激起日本民愤，专家：日中关系或已无改善可能](https://www.voachinese.com/a/japan-subway-murder-may-further-damange-japan-china-relations-20261203/8230859.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -2162,9 +2434,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd46cb880-b88d-4a11-af5f-2b56e7da6b78%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Def9afa80-347f-428b-b12e-015a42ff00ef%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fuk-china-embassy-human-rights-day-rally-20261211%252F8233879.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170273950-37722234%26tw_session_start%3D1%26twpid%3Dtw.1797170273950.686184509102067322%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd46cb880-b88d-4a11-af5f-2b56e7da6b78%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Def9afa80-347f-428b-b12e-015a42ff00ef%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fuk-china-embassy-human-rights-day-rally-20261211%252F8233879.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170273950-37722234%26tw_session_start%3D1%26twpid%3Dtw.1797170273950.686184509102067322%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
@@ -2382,9 +2654,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd46cb880-b88d-4a11-af5f-2b56e7da6b78%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Def9afa80-347f-428b-b12e-015a42ff00ef%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fuk-china-embassy-human-rights-day-rally-20261211%252F8233879.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170273950-37722234%26tw_session_start%3D1%26twpid%3Dtw.1797170273950.686184509102067322%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd46cb880-b88d-4a11-af5f-2b56e7da6b78%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Def9afa80-347f-428b-b12e-015a42ff00ef%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fuk-china-embassy-human-rights-day-rally-20261211%252F8233879.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170273950-37722234%26tw_session_start%3D1%26twpid%3Dtw.1797170273950.686184509102067322%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 > 原文出處：[金正恩首次对华国事访问，中朝各打什么算盘？](https://www.voachinese.com/a/xi-holds-talks-with-kim-in-historic-state-visit-20261201/8230040.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -2514,9 +2786,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd46cb880-b88d-4a11-af5f-2b56e7da6b78%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Def9afa80-347f-428b-b12e-015a42ff00ef%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fuk-china-embassy-human-rights-day-rally-20261211%252F8233879.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170273950-37722234%26tw_session_start%3D1%26twpid%3Dtw.1797170273950.686184509102067322%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd46cb880-b88d-4a11-af5f-2b56e7da6b78%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Def9afa80-347f-428b-b12e-015a42ff00ef%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fuk-china-embassy-human-rights-day-rally-20261211%252F8233879.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170273950-37722234%26tw_session_start%3D1%26twpid%3Dtw.1797170273950.686184509102067322%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
@@ -2860,9 +3132,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd46cb880-b88d-4a11-af5f-2b56e7da6b78%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Def9afa80-347f-428b-b12e-015a42ff00ef%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fuk-china-embassy-human-rights-day-rally-20261211%252F8233879.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170273950-37722234%26tw_session_start%3D1%26twpid%3Dtw.1797170273950.686184509102067322%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd46cb880-b88d-4a11-af5f-2b56e7da6b78%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Def9afa80-347f-428b-b12e-015a42ff00ef%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fuk-china-embassy-human-rights-day-rally-20261211%252F8233879.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170273950-37722234%26tw_session_start%3D1%26twpid%3Dtw.1797170273950.686184509102067322%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
@@ -3266,11 +3538,63 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 ---
 ### “四方安全对话”峰会结束，美日印澳深化“自由开放的印太”愿景
 
-*2026-11-17 19:18｜美国之音*
+*2026-11-17 19:18*
 
-唐纳德·特朗普(Donald Trump) 于星期二(11月17日)在菲律宾马尼拉出席了“四方安全对话”(Quad)，与日本、澳大利亚和印度领导人举行会谈。四个国家领导人在深化“自由开放的印太”愿景方面达成一致意见。
+Powered by Translate
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261117214030im_%2Fhttps%3A%2Fgdb.voanews.com%2F5ed08984-f2b8-4786-96fe-08df3efe2be5_cx0_cy5_cw0_w250_r1_s.jpg&q=75" alt="美国总统唐纳德·特朗普、印度总理纳伦德拉·莫迪、日本首相高市早苗和澳大利亚总理安东尼·阿尔巴尼斯在菲律宾马尼拉出席“四方安全对话”(Quad)会议期间合影留念。(2026年11月17日)"></div><p align="center"><em>美国总统唐纳德·特朗普、印度总理纳伦德拉·莫迪、日本首相高市早苗和澳大利亚总理安东尼·阿尔巴尼斯在菲律宾马尼拉出席“四方安全对话”(Quad)会议期间合影留念。(2026年11月17日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+
+下一页
+
+关闭 上一页 下一页
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/quad-summit-concludes-deepen-commitment-to-a-free-and-open-indo-pacific-20261117/8224688.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+
+“四方安全对话”峰会结束，美日印澳深化“自由开放的印太”愿景
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+VOA快讯
+
+中国时间 22:24 2026年12月13日 星期日
+
+* 美国之音
+
+2026年11月18日 03:18
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F5ed08984-f2b8-4786-96fe-08df3efe2be5_cx0_cy5_cw0_w1023_r1_s.jpg&q=75" alt="Image 9: 美国总统唐纳德·特朗普、印度总理纳伦德拉·莫迪、日本首相高市早苗和澳大利亚总理安东尼·阿尔巴尼斯在菲律宾马尼拉出席“四方安全对话”(Quad)会议期间合影留念。(2026年11月17日)"></div><p align="center"><em>Image 9: 美国总统唐纳德·特朗普、印度总理纳伦德拉·莫迪、日本首相高市早苗和澳大利亚总理安东尼·阿尔巴尼斯在菲律宾马尼拉出席“四方安全对话”(Quad)会议期间合影留念。(2026年11月17日)</em></p>
+
+美国总统唐纳德·特朗普、印度总理纳伦德拉·莫迪、日本首相高市早苗和澳大利亚总理安东尼·阿尔巴尼斯在菲律宾马尼拉出席“四方安全对话”(Quad)会议期间合影留念。(2026年11月17日)
 
 唐纳德·特朗普(Donald Trump)总统星期二(11月17日)在菲律宾马尼拉出席了“四方安全对话”(Quad)峰会，与日本、澳大利亚和印度领导人举行会谈。四国领导人在深化“自由开放的印太”愿景方面达成一致意见。
 
@@ -3285,6 +3609,8 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 联合新闻稿还重申了“超级智能”(SI)加速器的重要性，表示四国将推出一项旨在加强信息共享与海上态域感知能力的“印太海上监视合作”倡议(Indo-Pacific Maritime Surveillance Collaboration)，并宣布2027年将首次共同参与海上演习。
 
 另外，新闻稿表示对“四方安全对话”在“海底光缆连通性与韧性伙伴关系”方面所取得的进展感到自豪，并宣布加强网络安全合作，努力实现一个开放且安全的网络空间。
+
+四方峰会中各国的诉求
 
 对于“四方安全对话”机制中的其它三国日本、澳大利亚和印度来说，他们面临的核心问题是：在特朗普总统奉行“美国优先”方针政策的背景下，如何确保美国提供可靠的安全与经济承诺。
 
@@ -3304,6 +3630,8 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 莫迪强调，印度将与其它三个国家一道，为“构建一个自由、开放、和平与繁荣的印太地区注入了新的动力，并为下一阶段的合作确立了具体目标。”
 
+“四方安全对话”峰会对中国传递的信号
+
 这是特朗普总统首次参与“四方安全对话”会议，也是四个成员国两年来首次举行峰会。
 
 这一由印太地区民主国家组成的机制，被普遍视为旨在制衡中国在该地区日益增长的影响力。但是四个成员国则坚称，该机制并非针对任何特定国家。
@@ -3316,43 +3644,11 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 不过，王元纲表示，美国去年对“四方安全对话”成员国课征关税，导致印度在金砖国家内拉拢中国和俄罗斯，美国在互信基础较为薄弱的情况下是否能再把这三国团结起来，需要进一步观察。
 
-標籤：印太、美国、每日要闻
+打印
 
-> 原文出處：[“四方安全对话”峰会结束，美日印澳深化“自由开放的印太”愿景](https://www.voachinese.com/a/quad-summit-concludes-deepen-commitment-to-a-free-and-open-indo-pacific-20261117/8224688.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
+This item is part of
 
-
----
-### 此页没有内容。
-
-*2026-09-23*
-
-Powered by Translate
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 6: Google Translate"></div><p align="center"><em>Image 6: Google Translate</em></p>
-
-Link has been copied to clipboard
-
-关注我们
-
-检索
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
-
-直播
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 9: site logo"></div><p align="center"><em>Image 9: site logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 10: site logo"></div><p align="center"><em>Image 10: site logo</em></p>
-
-VOA快讯
-
-中国时间 21:58 2026年12月13日 星期日
-
-网页地址不存在。
-
-请试一下使用检索在其他地方搜寻内容。
+关闭
 
 * 关注我们
 
@@ -3374,7 +3670,197 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd46cb880-b88d-4a11-af5f-2b56e7da6b78%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Def9afa80-347f-428b-b12e-015a42ff00ef%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fuk-china-embassy-human-rights-day-rally-20261211%252F8233879.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170273950-37722234%26tw_session_start%3D1%26twpid%3Dtw.1797170273950.686184509102067322%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+> 原文出處：[“四方安全对话”峰会结束，美日印澳深化“自由开放的印太”愿景](https://www.voachinese.com/a/quad-summit-concludes-deepen-commitment-to-a-free-and-open-indo-pacific-20261117/8224688.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 联合国人权事务高级专员“人权日”警告：我们的权利正面临前所未有的挑战
+
+*2026-12-10 18:23｜美国之音*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261211084947im_%2Fhttps%3A%2Fgdb.voanews.com%2F5c88f74b-2941-4478-0df3-08df3efe32e2_w250_r1_s.jpg&q=75" alt="菲律宾民众在菲律宾首都马尼拉举行集会，纪念“国际人权日”。(2026年12月10日)"></div><p align="center"><em>菲律宾民众在菲律宾首都马尼拉举行集会，纪念“国际人权日”。(2026年12月10日)</em></p>
+
+2026年12月10日是《世界人权宣言》发表78周年纪念日，也是“国际人权日”。联合国人权事务高级专员在“人权日”警告，人权正面临前所未有的挑战。其他国家政府也在这一天警告人权正面临各种严峻挑战，他们呼吁所有人都应该参与捍卫人权。
+
+联合国人权事务高级专员福尔克尔·蒂尔克(Volker Türk)在“人权日”发布 视频声明 ，表示人权保障了人们自由表达、过上健康而充实的生活以及在平等条件下追求梦想等权利。
+
+蒂尔克警告，人类所享有的权利正面临前所未有的挑战。他说：“在社会日益两极分化的当下，挺身捍卫他人的权利，是我们所能采取的最明智、最睿智、最有力的行动。”
+
+联合国秘书长安东尼奥·古特雷斯(António Guterres)早在12月8日就发表 声明 ，对全世界范围内人权所遭受的持续侵犯发出警告。古特雷斯表示监控正在蔓延，和平抗议遭到压制，在性别与种族平等领域来之不易的成果也正面临倒退。
+
+古特雷斯表示，无论行动大小，每个人都能有所作为。他呼吁各国政府、企业、民间社会以及世界各地的民众携起手来，共同维护并捍卫这些基本价值观。
+
+古特雷斯说：“只要齐心协力，我们就能加强全球人权架构，并保护专家、记者及民间社会活动人士免受侵害。”
+
+古特雷斯在声明中强调：“人权是道德的指南针：它是人类维护正义与和平、追究当权者责任的途径。”
+
+欧盟外交与安全政策高级代表兼欧盟委员会副主席卡娅·卡拉斯(Kaja Kallas)代表欧盟发表 声明 ，重申欧盟在欧盟内部及全球范围内捍卫普遍、不可分割且相互依存的人权承诺。
+
+声明也强调了来自战争、冲突、歧视与不平等、气候变化和虚假信息的威胁。声明特别指出：“科技的发展在带来机遇的同时，也引发了对未来的不确定性，并对人权构成了挑战。”
+
+声明表示欧盟无论在内部，还是在世界各地，都将与社会各界坚定不移地捍卫人权。
+
+台湾领导人赖清德(12月10日)日在出席“第21届亚洲民主人权奖颁奖典礼”时，回顾了台湾来之不易的公民自由背后所付出的牺牲。 赖清德 说：“台湾长期面对来自中国的压力与威胁。我们努力守护民主自由，就是希望下一代能够自由选择自己的生活，也能够传承这块土地的语言和文化。”
+
+赖清德强调“民主没有回头路，人权没有局外人”，他还誓言“不仅要守住台湾的民主，更要把对人权的关怀延伸到国界之外，支持所有在威权阴影下，努力为自由奋斗的人们。”
+
+12月5日，在“国际人权日”前夕，美国及其它12个联合国成员国签署一份 联合声明 ，“对中国的人权侵犯以及跨国镇压手段日益恶化深感关切并持续关注”。
+
+签署国表示，他们担忧7月1日通过的《民族团结进步促进法》在全国范围内推广压制性措施，导致中国在新疆、内蒙古和西藏等地对维吾尔族、蒙古族、藏族及其他少数民族群体，实施了多项严重的人权侵犯和虐待行为。此外，其境外适用条款可能会加剧跨国镇压，恐吓海外侨民群体，并侵犯其他国家的主权。
+
+联合声明特别提到香港的公民自由和法治不断受到侵蚀，民主派人士被当局处以严厉刑法。
+
+13个签署国呼吁中国尊重普世人权与基本自由，并敦促联合国会员国促使中国承担实质性责任。
+
+这13个国家是阿尔巴尼亚、澳大利亚、加拿大、爱沙尼亚、以色列、日本、拉脱维亚、立陶宛、马绍尔群岛、北马其顿、帕劳、英国和美国。
+
+中国常驻联合国代表团发言人当天称联合声明的发布“出于政治目的”，中国对此“强烈不满、坚决反对、严正拒绝”。
+
+標籤：人权、全球议题、每日要闻
+
+> 原文出處：[联合国人权事务高级专员“人权日”警告：我们的权利正面临前所未有的挑战](https://www.voachinese.com/a/world-leaders-warn-human-rights-are-under-pressure-on-human-rights-day-20261210/8233434.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 2026年回顾：遇害记者人数减少，但全球新闻自由状况恶化，中国关押记者最多
+
+*2026-12-09 23:43*
+
+Powered by Translate
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+
+下一页
+
+关闭 上一页 下一页
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/press-freedom-worsens-globally-in-2026-despite-fewer-journalist-deaths-20261209/8233082.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+
+2026年回顾：遇害记者人数减少，但全球新闻自由状况恶化，中国关押记者最多
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+VOA快讯
+
+中国时间 22:24 2026年12月13日 星期日
+
+* 美国之音
+
+2026年12月10日 07:43
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Ff171ae6b-af90-4a3d-a0b6-5e3e71cb8974_cx0_cy5_cw0_w1023_r1_s.jpg&q=75" alt="Image 9: 资料照片：在墨西哥坎佩切，独立报纸《Tribuna》的前新闻编辑室内散落着一些照片。该报已于两年前停刊。（2026年9月17日）"></div><p align="center"><em>Image 9: 资料照片：在墨西哥坎佩切，独立报纸《Tribuna》的前新闻编辑室内散落着一些照片。该报已于两年前停刊。（2026年9月17日）</em></p>
+
+资料照片：在墨西哥坎佩切，独立报纸《Tribuna》的前新闻编辑室内散落着一些照片。该报已于两年前停刊。（2026年9月17日）
+
+华盛顿 — 国际媒体监督组织星期三(12月9日)警告说，尽管2026年被杀害或遭监禁的记者人数有所下降，但全球新闻自由状况出现恶化，其中，中东和拉丁美洲被列为对记者而言最危险的地区。
+
+无国界记者(RSF)组织记录到全球共有35名新闻工作者被杀害，这是20年来最低数字，较前一年下降了49%。国际记者联盟(IFJ)则记录到24起死亡事件。
+
+根据无国界记者的年度报告，13名新闻工作者在冲突区被打死，包括七人在加沙和黎巴嫩遇难。该报告说，有21名记者被杀害的方式通常与那些涉有组织犯罪人员有关。
+
+国际记者联盟说，2025年全世界有128名记者被杀害，而无国界记者的最新报告说，2025年遇害记者人数为67人。两组织使用了不同的统计方法。
+
+无国界记者形容死亡人数下降是“具有欺骗性的进步迹象”，其原因主要是冲突区的杀戮减少，特别是在加沙停火之后。
+
+根据这份报告，35名被打死的记者中有18名在拉美遇害，其中墨西哥记录到九起死亡案例，使该国成为无国界记者统计的被杀记者最多的国家。
+
+“新闻工作者没有遭到杀害，也不意味着新闻业没有走向死亡，”无国界记者组织秘书长柏儒廷(Thibaut Bruttin) 对美联社(The Associated Press)表示，“新闻自由的劫掠者已经改变了手法。”
+
+威胁不断加大
+
+无国界记者和国际记者联盟的年度报告都提到针对新闻自由不断加大的威胁，包括逮捕、恐吓、无人机袭击和经济压力。
+
+无国界记者在28个国家记录到至少451起针对报道抗议的记者的暴力或妨碍行为。该组织说，65%的案例涉及执法人员侵犯权利。受影响最大的是法国、塞尔维亚和阿尔巴尼亚。
+
+在无国界记者组织评估的180个国家和地区中，超过半数的新闻自由状况首次被评为“困难”或“非常严重”。
+
+无国界记者的统计显示，全球46个国家共有474名记者被拘押，国际记者联盟的记录则为475人。两组织均指出，中国是全球关押记者人数最多的国家。
+
+两家监督组织警告说，政府和犯罪组织越来越利用逮捕、滥讼、限制准入、经济压力和网上骚扰来威胁或破坏新闻行业。
+
+无国界记者秘书长柏儒廷说：“新闻行业正在达到一个临界点。”
+
+国际记者联盟祖利亚娜·莱内斯(Zuliana Lainez)呼吁加强对新闻工作者的国际保护。
+
+她说：“我们需要国际工具来追究那些针对、恐吓和杀害新闻工作者的人。”
+
+无国界记者的 2026年指数 对180个国家和地区作出评估，该报告将挪威列为新闻最自由的国家，这是挪威连续10年高居榜首。
+
+美国被该报告列在第64位。按照第一名为最佳、第180名为最差的排序，俄罗斯的排名为172，中国、朝鲜、厄立特里亚在该指数中垫底，排名分别是178、179和180。
+
+打印
+
+This item is part of
+
+* #### 特朗普：中方对黎智英恨意极深 分析人士：在中共看来，如何处置黎智英关系其存亡 * #### 中国官媒CGTN前外籍雇员揭露其“令人羞耻”的新闻审查机制 * #### 美中互相驱逐对方一名记者后，美国誓言反制北京压制美国媒体 * #### 研究揭示：中国官方宣传语料已渗入全球人工智能系统 * #### 2026年世界新闻自由指数显示，中国是全世界最大的记者监狱 * #### “放了他吧”：克里斯·史密斯议员接受VOA专访，盼特朗普总统当面要求习近平释放黎智英
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
@@ -3384,21 +3870,999 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd46cb880-b88d-4a11-af5f-2b56e7da6b78%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Def9afa80-347f-428b-b12e-015a42ff00ef%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fuk-china-embassy-human-rights-day-rally-20261211%252F8233879.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170273950-37722234%26tw_session_start%3D1%26twpid%3Dtw.1797170273950.686184509102067322%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
-
-> 原文出處：[此页没有内容。](https://www.voachinese.com/web/20261009045528/https://www.voachinese.com/a/voa-interview-gop-lawmaker-d%C3%ADaz-balart-20260923/8203457.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[2026年回顾：遇害记者人数减少，但全球新闻自由状况恶化，中国关押记者最多](https://www.voachinese.com/a/press-freedom-worsens-globally-in-2026-despite-fewer-journalist-deaths-20261209/8233082.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
-### 此页没有内容。
+### COP31联合国气候峰会结束，未能达成协议
 
-*2026-09-22*
+*2026-11-23 22:07*
+
+Powered by Translate
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+
+下一页
+
+关闭 上一页 下一页
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/cop31-un-climate-summit-ends-without-agreement-20261123/8227105.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
 
 关注我们
+
+检索
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+
+COP31联合国气候峰会结束，未能达成协议
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+VOA快讯
+
+中国时间 22:24 2026年12月13日 星期日
+
+* 美国之音
+
+2026年11月24日 06:07
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F07b770c2-6895-4e56-e4af-08df3f2283ee_w1023_r1_s.jpg&q=75" alt="Image 9: 在土耳其安塔利亚举行的2026年联合国气候变化框架公约缔约方会议第31届会议(COP31)上，COP31主席穆拉特·库鲁姆(Murat Kurum)在闭幕全体会议上讲话。（2026年11月22日）"></div><p align="center"><em>Image 9: 在土耳其安塔利亚举行的2026年联合国气候变化框架公约缔约方会议第31届会议(COP31)上，COP31主席穆拉特·库鲁姆(Murat Kurum)在闭幕全体会议上讲话。（2026年11月22日）</em></p>
+
+在土耳其安塔利亚举行的2026年联合国气候变化框架公约缔约方会议第31届会议(COP31)上，COP31主席穆拉特·库鲁姆(Murat Kurum)在闭幕全体会议上讲话。（2026年11月22日）
+
+在土耳其举行的联合国气候谈判星期日(11月22日)结束，历时两个多星期的磋商未能达成协议；各国在化石燃料和气候融资等问题上未能克服严重分歧。
+
+作为共同东道国的土耳其和澳大利亚提交了最终草案，但草案未明确提及化石燃料，遭到了欧盟及一些小岛国的拒绝。
+
+爱尔兰气候部长达拉·奥布莱恩(Darragh O’Brien)代表欧盟发言时说，这份拟议协议“甚至未提及化石燃料”，“根本无法应对我们所面临的气候紧急状况”。
+
+他说，“我们竟然会有一部完全未提及化石燃料的气候法案，这简直令人无法接受。”
+
+据接受路透社采访的谈判代表透露，沙特阿拉伯是反对在相关表述中加入减少对石油、天然气和煤炭的依赖这些措辞的国家之一。
+
+美国前副总统阿尔·戈尔(Al Gore)在他的气候现实项目(Climate Reality Project)组织星期日发布的一份声明中也谴责这一结果。
+
+戈尔在声明中说：“COP31(缔约方会议第31届会议)的失败令人愤慨——少数几个石油国家竟然拥有否决权，能够阻止在任何议题中提及化石燃料，这令人愤慨。”
+
+戈尔呼吁对联合国气候谈判进程进行重大改革，并指出大多数参与国都支持采取更有力的行动。
+
+在美国总统唐纳德·特朗普(Donald Trump)退出《巴黎气候协定》并着手退出联合国气候条约之后，美国未向COP31派出官方代表团。但由美国各州及地方领导人组成的一个联盟以非官方身份出席了会议。
+
+美国政府一直主张，国际气候协定给美国施加了不公平的财政和经济负担，同时却未能让其他主要排放方承担相应责任。特朗普总统将《巴黎气候协定》斥为“一项不公平、片面且坑人的协议”，并表示，“美国绝不会在自身工业遭受损害的同时，任由中国肆无忌惮地进行污染。”
+
+在题为《在国际环境协定中将美国置于首位》的第14162号行政命令中，特朗普写道，多边气候协定“将美国纳税人的资金输送给了那些并不需要、也不应获得财政援助的国家，这不符合美国人民的利益。” 行政令进一步指示，美国未来签署的任何能源或环境协议“不得给美国造成不当或不公平的负担”，也不得阻碍美国经济增长。
+
+近200个国家参加了此次会议；会议11月9日在安塔利亚(Antalya)开幕，持续时间超出了原定星期五结束的计划。
+
+拟议文本须在近200个国家达成共识后才能获得通过。
+
+此次失败标志着2009年哥本哈根峰会以来，各国首次未能在联合国年度气候大会上达成一项统领性的政治协议。
+
+尽管谈判破裂，此前做出的国际气候承诺依然有效。
+
+此次峰会11月9日在安塔利亚开幕，原定星期五结束，但谈判超出了预定时间，使其成为有记录以来持续时间最长的联合国气候峰会。
+
+打印
+
+This item is part of
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+> 原文出處：[COP31联合国气候峰会结束，未能达成协议](https://www.voachinese.com/a/cop31-un-climate-summit-ends-without-agreement-20261123/8227105.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 美中俄三方会谈 特朗普总统：我们正在创造历史，许多议题待讨论
+
+*2026-11-19 10:01｜郑裕文*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261119141334im_%2Fhttps%3A%2Fgdb.voanews.com%2Fbf7cf596-8e03-41ea-0bd2-08df3efe32e2_w250_r1_s.jpg&q=75" alt="美国总统唐纳德·特朗普与中国国家主席习近平和俄罗斯总统弗拉基米尔·普京在深圳展开三方会谈前合影。(2026年11月19日)"></div><p align="center"><em>美国总统唐纳德·特朗普与中国国家主席习近平和俄罗斯总统弗拉基米尔·普京在深圳展开三方会谈前合影。(2026年11月19日)</em></p>
+
+美中俄三方会谈星期四(11月19日)下午在深圳展开，美国总统唐纳德·特朗普(Donald Trump)在会上表示，这是三国首次进行的三方会议，“我们正在创造历史”。他说，三人有许多议题需要探讨，“看看我们能否达成什么。”
+
+中国时间星期四下午4点26分，特朗普总统，中国国家主席习近平与俄罗斯总统弗拉基米尔·普京(Vladimir Putin)在一个蓝色背景前的讲台上拍照，背景以三种语言写着“中俄美元首深圳会晤”，两侧摆放着旗帜。三位领导人在拍照后进入会谈大厅，围坐在一张大圆桌旁，轮流发表开场致辞，正式展开三方会谈。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261119141334im_%2Fhttps%3A%2Fgdb.voanews.com%2F887c3744-a6e4-4b81-c138-08df3efe370f_w250_r1_s.jpg&q=75" alt="美国总统唐纳德·特朗普(右)、中国国家主席习近平(中)和俄罗斯总统弗拉基米尔·普京在深圳亚太经济合作组织峰会间隙举行三方会谈。(2026年11月19日)"></div><p align="center"><em>美国总统唐纳德·特朗普(右)、中国国家主席习近平(中)和俄罗斯总统弗拉基米尔·普京在深圳亚太经济合作组织峰会间隙举行三方会谈。(2026年11月19日)</em></p>
+
+根据白宫官方X账号“快速反应”(Rapid Response)发布的现场视频画面，特朗普总统在开幕致辞中说，“今天标志着我们三国之间的首次三方会议……能和你们在一起，我感到很荣幸，看看我们能否达成什么吧。”
+
+“我们确实正在创造历史，”特朗普说，“我们三人有许多议题需要探讨。”
+
+特朗普总统指出，我们有责任与存在分歧的国家进行交流。
+
+“我们有特别的责任，保持开放、尊重且富有成效的对话，讨论那些不仅影响我们人民，也影响整个地球的问题。过去的领导人往往避免与存在分歧的国家交流——而我们正好持相反看法。”他说。
+
+特朗普总统还表示，他在三方会谈前已经与俄罗斯总统普京就乌克兰问题进行了讨论。
+
+“我们接下来要讨论俄罗斯和乌克兰之间的战争……普京总统今天和我进行了长时间的讨论……我觉得事情正在发生变化。我认为他——我也希望另一方(乌克兰)——都希望看到那场战争结束。”特朗普总统说。
+
+路透社报道，俄罗斯总统普京在会上表示，三人应该讨论全球和地区问题以及能源安全。他向特朗普和习近平表示，如果美中俄三国进行建设性合作，可以增强全球稳定。
+
+针对核武器扩散问题，特朗普总统在会上表示，美国、俄罗斯和中国“在讨论如何减少地球上的核武器数量方面具有独特的地位。”
+
+他还说，一旦拥有核武器，要放弃核武器是“一件非常难做到的事情。”
+
+中国国家主席习近平则表示，应全面禁止并彻底销毁核武器，必须尽一切努力防止核战争。
+
+白宫发言人奥利维亚·威尔士(Olivia Wales)11月13日在总统亚洲行的简报会上告诉记者：“特朗普总统认为，核武器扩散非常危险。”
+
+美俄之间的《新削减战略武器条约》(New START)已于2026年2月正式到期。特朗普拒绝了俄罗斯将两国协议再延长一年的呼吁，并呼吁达成一项“新的、改进的、现代化的”协议，并将中国纳入其中。
+
+中国近年来一直在迅速扩充其核武库。五角大楼估计，中国目前拥有600多枚核弹头。到2030年，中国可能拥有超过1000枚可投入使用的核弹头。美国和俄罗斯的核武库目前都拥有5000多枚核弹头。
+
+三方会谈开始前，特朗普分别与习近平和普京进行了会面，并称两人为“朋友”。
+
+在与习近平举行的单独会谈上，特朗普总统表示，希望美中两国共同推动结束俄罗斯对乌克兰的战争。特朗普总统还谈到受伊朗战事影响的霍尔木兹海峡。他说，他和习近平都认为，必须确保石油能够通过这条水道运输。
+
+路透社报道，在为期两天的峰会期间，习近平至今尚未在任何公开表态中提及乌克兰或伊朗问题。
+
+分析人士指出，鉴于各方在乌克兰、伊朗、核武器及贸易问题上存在深刻分歧，此次三方会晤不太可能达成重大协议。
+
+美国国会两党的众议员星期三对美国之音(VOA)说，他们希望这次会晤有助于结束乌克兰战争。对于北京能在多大程度上影响普京，议员们看法不一。有议员指出，中国购买俄罗斯能源，为莫斯科继续作战提供了资金；也有议员认为，普京迄今没有表现出让步的意愿，北京对他的影响十分有限。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261119141334%2Fhttps%3A%2Fgdb.voanews.com%2F11197bb2-9bf1-43a9-82aa-f51447d13693_cx0_cy4_cw0_w100_r1.jpg&q=75" alt="在深圳市举行的亚太经济合作组织(APEC)峰会欢迎晚宴开始前，美国总统唐纳德·特朗普准备与俄罗斯总统弗拉基米尔·普京握手，中国国家主席习近平在一旁注视。(2026年11月18日)"></div><p align="center"><em>在深圳市举行的亚太经济合作组织(APEC)峰会欢迎晚宴开始前，美国总统唐纳德·特朗普准备与俄罗斯总统弗拉基米尔·普京握手，中国国家主席习近平在一旁注视。(2026年11月18日)</em></p>
+
+美中俄深圳会晤前夕，美国国会议员对北京能否促普京结束战争看法不一
+
+VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持人
+
+標籤：美国、经济·金融·贸易、中国、军事、APEC峰会、全球议题、每日要闻
+
+> 原文出處：[美中俄三方会谈 特朗普总统：我们正在创造历史，许多议题待讨论](https://www.voachinese.com/a/us-china-russia-trilateral-meeting-starts-trump-let-s-see-if-we-can-get-something-done-20261119/8225466.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 联合国秘书长告诉VOA：如果美中俄能致力于实现无核化议程，那将是一项重大成就
+
+*2026-11-16 17:06*
+
+Powered by Translate
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+
+下一页
+
+关闭 上一页 下一页
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/un-chief-to-voa-if-us-russia-and-china-commit-to-denuclearization-program-sought-by-trump-it-would-be-great-achievement-20261116/8224182.html" alt="Image 4: 16x9 Image"></div><p align="center"><em>Image 4: 16x9 Image</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+
+联合国秘书长告诉VOA：如果美中俄能致力于实现无核化议程，那将是一项重大成就
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+VOA快讯
+
+中国时间 22:26 2026年12月13日 星期日
+
+* 利平 * 美国之音
+
+2026年11月17日 01:06
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fad8d9261-506b-40d7-c0c1-08df3efe370f_w1023_r1_s.png&q=75" alt="Image 9: 联合国秘书长安东尼奥·古特雷斯在菲律宾马尼拉出席东盟-联合国峰会，回答美国之音记者的提问。（美国之音记者利平拍摄）"></div><p align="center"><em>Image 9: 联合国秘书长安东尼奥·古特雷斯在菲律宾马尼拉出席东盟-联合国峰会，回答美国之音记者的提问。（美国之音记者利平拍摄）</em></p>
+
+联合国秘书长安东尼奥·古特雷斯在菲律宾马尼拉出席东盟-联合国峰会，回答美国之音记者的提问。（美国之音记者利平拍摄）
+
+马尼拉 — 联合国秘书长安东尼奥·古特雷斯(Antonio Guterres)表示，他支持美国总统唐纳德·特朗普(Donald Trump)的一项目标，即利用本星期与中国和俄罗斯领导人举行的一场罕见的三方峰会，推动这三个世界大国实现无核化。
+
+星期一(11月16日)，在马尼拉举行的一场新闻发布会上，古特雷斯在回答美国之音(VOA)记者提问时，提到了将参加星期四在中国深圳举行的峰会的“三位领导人”--特朗普、中国国家主席习近平和俄罗斯总统弗拉基米尔·普京(Vladimir Putin)。古特雷斯表示：“如果他们能够真正致力于实现有意义的无核化，那将是世界的重大成就。”
+
+古特雷斯是在与东南亚国家联盟(东盟，ASEAN)领导人会晤后向记者发表上述言论的。东盟年度峰会今年由菲律宾主办。
+
+白宫助理新闻秘书奥利维亚·威尔士(Olivia Wales)上星期五(11月13日)向记者透露，特朗普在本星期二和星期三于马尼拉会晤东盟领导人后，将飞往深圳参加一系列会议，其中最主要的是星期四举行的美中俄三方峰会。
+
+关于此次三方会晤的议程，威尔士表示，特朗普已明确指出，他将讨论包括全球核武器削减在内的议题；特朗普认为，核武器的扩散非常危险。
+
+作为约束美国和俄罗斯两个核大国核武库控制的最后一份条约《新削减战略武器条约》(New START)，已于2月份到期。
+
+《新削减战略武器条约》由美俄双方于2010年签署，并于2011年生效。它对双方部署的战略核弹头及其运载工具设定了限制，并允许进行相互实地核查。2021年，时任总统乔·拜登(Joe Biden)与普京将《新削减战略武器条约》延长了五年(即允许的最长期限)，但双方最终还是让该条约在今年2月到期失效。此前，为抗议美国援助乌克兰抵御俄罗斯的侵略战争，莫斯科已于2023年暂停参与该条约，并停止了相关的核查活动。
+
+特朗普上个月向记者表示，他希望俄罗斯和中国能与美国一起，就各自核武库的新限制进行谈判。他指出，俄罗斯的核武库规模仅次于美国，位居世界第二；中国位居第三，但正如他所言，中国正在“追赶上来”。
+
+中国外交部发言人林剑2月份表示，美国有责任与俄罗斯共同寻求解决《新削减战略武器条约》到期问题的方案。他表示，中国“目前”不会参与核裁军谈判，因为中国的核武库规模与美俄“完全不在同一个量级”。
+
+克里姆林宫发言人德米特里·佩斯科夫(Dmitry Peskov)上个月表示，莫斯科尊重中国的立场。他认为，以三方形式讨论去核化问题“不太可能”。
+
+联合国秘书长古特雷斯在马尼拉回答记者提问时表示，如果美、中、俄三国峰会能够促成一项去核化计划，联合国“随时准备全面参与其中，并为实现这一目标贡献力量”。
+
+但他补充道：“我们能否最终达成这一目标，目前尚无定论。”
+
+打印
+
+利平(Michael Lipin)是报道白宫事务、外交政策和国际事务的美国之音(VOA)多媒体记者
+
+This item is part of
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+
+> 原文出處：[联合国秘书长告诉VOA：如果美中俄能致力于实现无核化议程，那将是一项重大成就](https://www.voachinese.com/a/un-chief-to-voa-if-us-russia-and-china-commit-to-denuclearization-program-sought-by-trump-it-would-be-great-achievement-20261116/8224182.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### G20外长会将在亚特兰大举行，聚焦航行自由、能源和粮食安全以及供应链风险等
+
+*2026-10-27 18:54*
+
+Powered by Translate
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+
+下一页
+
+关闭 上一页 下一页
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/rubio-to-host-g20-foreign-ministers-meeting-in-atlanta-20261027/8215769.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+
+G20外长会将在亚特兰大举行，聚焦航行自由、能源和粮食安全以及供应链风险等
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+VOA快讯
+
+中国时间 22:26 2026年12月13日 星期日
+
+* 美国之音
+
+2026年10月28日 02:54
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe80fce12-42aa-4c50-a942-4e021c746a6d_w1023_r1_s.jpg&q=75" alt="Image 9: 资料照片：2026年7月23日，国务卿卢比奥在结束东南亚国家联盟外长会议，离开菲律宾马尼拉时在挥手告别。"></div><p align="center"><em>Image 9: 资料照片：2026年7月23日，国务卿卢比奥在结束东南亚国家联盟外长会议，离开菲律宾马尼拉时在挥手告别。</em></p>
+
+资料照片：2026年7月23日，国务卿卢比奥在结束东南亚国家联盟外长会议，离开菲律宾马尼拉时在挥手告别。
+
+二十国集团(G20)外长会议将于本星期五(10月30日)到星期六在美国佐治亚州的亚特兰大举行。美国国务院说，美国将与G20伙伴国共同应对导致全球经济冲击的地缘政治危机，包括航行自由、能源和粮食安全以及供应链面临的威胁。
+
+美国国务院星期一在一份 声明 中说，国务卿马尔科·卢比奥(Marco Rubio)将主持本次的二十国集团外长会议。卢比奥将与来自世界主要经济体的外长，就共同面临的经济和安全挑战推进务实合作。声明还说，在会议期间，美国将与G20伙伴国共同应对导致全球经济冲击的地缘政治危机，包括航行自由、能源和粮食安全以及供应链面临的威胁。
+
+声明还说，全球安全与经济繁荣密不可分，此次讨论将为唐纳德·特朗普(Donald Trump)总统今年12月在美国迈阿密主持的G20领导人峰会以及领导人们将要探讨的更广泛的经济议程奠定基础。
+
+针对本次亚特兰大G20外长会，中国外交部尚未对外正式公布代表团名单。
+
+日本外务省表示，日本外相茂木敏充(Toshimitsu Motegi)将出席本次会议。
+
+韩国外交部消息，韩国外长赵显(Cho Hyun)计划出席此次会议，与伙伴国家探讨如何应对全球挑战，并加强国际合作。赵显还希望在会议期间与主要国家的外长举行双边会晤。
+
+韩联社报道说，如果赵显与卢比奥举行会晤，预计双方将就朝鲜半岛局势，包括朝鲜领导人金正恩近期访华等问题，以及其他双边议题交换意见。
+
+印度媒体报道， 鉴于印美关系面临外交挑战，印度外交部长苏杰生(S. Jaishankar)即将对美国进行的访问意义更加重大，将战略合作置于新的焦点。苏杰生此次访问亚特兰大，不仅会出席二十国集团会议，也将出席由美、日、印、澳组成的四方安全对话(Quad)成员国外长会议。
+
+二十国集团是一个由发展中国家和发达国家组成的国际论坛，旨在寻求解决全球经济和金融问题的方案。G20成员包括世界主要经济体，其国内生产总值占全球的85%，国际贸易额占全球的75%以上，人口约占世界总人口的三分之二。
+
+G20由19个国家和两个区域组织组成。成员包括：阿根廷、澳大利亚、巴西、加拿大、中国、法国、德国、印度、印度尼西亚、意大利、日本、韩国、墨西哥、俄罗斯、沙特阿拉伯、南非、土耳其、英国、美国，以及欧盟和非洲联盟。G20没有常设秘书处或工作人员，主席由成员国轮流担任。美国是今年的轮值主席国。
+
+打印
+
+This item is part of
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
+
+> 原文出處：[G20外长会将在亚特兰大举行，聚焦航行自由、能源和粮食安全以及供应链风险等](https://www.voachinese.com/a/rubio-to-host-g20-foreign-ministers-meeting-in-atlanta-20261027/8215769.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 一文看懂：中菲外交辞令升温，南中国海局势面临哪些风险？
+
+*2026-10-16 20:38*
+
+Powered by Translate
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+
+下一页
+
+关闭 上一页 下一页
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/explainer-china-philippines-tensions-and-the-risks-in-the-south-china-sea-20261016/8212108.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+
+一文看懂：中菲外交辞令升温，南中国海局势面临哪些风险？
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+VOA快讯
+
+中国时间 22:25 2026年12月13日 星期日
+
+* 美国之音
+
+2026年10月17日 04:38
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F7c28be14-8fb9-4678-841c-279ba5f44584_cx0_cy10_cw0_w1023_r1_s.jpg&q=75" alt="Image 9: 资料照片：2026年7月21日菲律宾总统小费迪南德·马科斯(右)召见中国驻菲律宾大使井泉(中)就7月20日中国海警与菲律宾海军在有争议的南中国海水域发生冲突，导致两名菲律宾士兵受伤一事进行会谈。"></div><p align="center"><em>Image 9: 资料照片：2026年7月21日菲律宾总统小费迪南德·马科斯(右)召见中国驻菲律宾大使井泉(中)就7月20日中国海警与菲律宾海军在有争议的南中国海水域发生冲突，导致两名菲律宾士兵受伤一事进行会谈。</em></p>
+
+资料照片：2026年7月21日菲律宾总统小费迪南德·马科斯(右)召见中国驻菲律宾大使井泉(中)就7月20日中国海警与菲律宾海军在有争议的南中国海水域发生冲突，导致两名菲律宾士兵受伤一事进行会谈。
+
+菲律宾总统小费迪南德·马科斯(Ferdinand Marcos Jr.)星期五(10月16日)表示，中国驻菲律宾大使井泉有关“中国若动用武力可能轻易获胜”的言论，听起来“很像一种威胁。”马科斯称，他将召见中国大使，要求对方进一步解释。
+
+10月15日井泉在参加一场活动时接受媒体采访，被问及菲律宾国防部长吉尔伯托·特奥多罗(Gilberto Teodoro Jr.)将中国称为地区“麻烦制造者”的言论。井泉对此予以反驳，称这种说法“毫无道理”。
+
+“菲律宾应当感到庆幸，拥有中国这样一个邻居。如果我们想动用武力，我们可能轻易就能获胜。但我们不会选择武力，我们热爱和平。”他说。
+
+针对井泉的发言，菲律宾外交部10月15日声明表示，菲中当前关系复杂，中国大使的言论“无助于改善关系，”令人遗憾。
+
+中国外交部发言人毛宁星期五则表示，“中方改善发展中菲关系的立场是明确的。希望菲方准确全面理解。”
+
+随着中菲在南中国海的领土争端持续发酵，双方的外交交锋再次升温。这场争执不仅反映出两国互信面临的挑战，也使美国与菲律宾的安全合作，以及华盛顿如何防止南中国海局势进一步升级，受到关注。
+
+南中国海长期争端
+
+这场外交风波并非孤立事件，而是南中国海争端不断累积的结果。
+
+南中国海是连接东亚与世界其他地区的重要海上通道，承担大量国际贸易运输，同时具有渔业、能源资源和战略地理位置等价值。
+
+中国声称对南中国海大部分海域拥有主权，菲律宾、越南、马来西亚、文莱等国则对该海域存在不同主张。
+
+2016年南中国海仲裁案否定了中国基于“历史性权利”提出的相关广泛海洋权利主张，但北京不接受该裁决。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F57034aee-689c-46ff-8e88-16a06bdd2519_w100_r1.jpg&q=75" alt="Image 11: 中国海军军人在永兴岛（西沙群岛的岛屿之一）巡逻（ 2016年1月29日）"></div><p align="center"><em>Image 11: 中国海军军人在永兴岛（西沙群岛的岛屿之一）巡逻（ 2016年1月29日）</em></p>
+
+对菲律宾而言，南中国海争端涉及的不只是领土与海域归属，还包括渔民活动、海上执法、资源开发，以及菲律宾能否在相关海域行使其所主张的主权权利和管辖权。
+
+军事热线暂停
+
+近期该海域的摩擦进一步加剧了双方的紧张关系。
+
+9月27日，中国军方在南中国海有争议的斯卡伯勒浅滩(中国称黄岩岛，菲律宾称马辛洛克浅滩)周边举行了海空联合演训，遭到菲律宾和美国的反对。
+
+10月4日，菲律宾海岸警卫队说，中国船只阻挠了菲方针对一艘涉嫌在南中国海中业岛(菲律宾称帕加萨岛)附近进行炸鱼作业的外国渔船所开展的执法行动。
+
+10月8日，菲律宾方面称，中国海警船在仁爱礁(菲律宾称第二托马斯浅滩)附近阻挠菲方撤离一名生病的菲律宾军人，并使用高压水炮，导致撤离行动延误近10小时。病患最终经另一处汇合点撤离。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F742315e3-c3cc-4f4d-8fd8-7dac32d10fe2_w100_r1.jpg&q=75" alt="Image 13: 资料照：菲律宾国旗飘扬在菲律宾的“马德雷山”号军舰上。自1999年以来“马德雷山”号一直搁浅在有争议的第二托马斯浅滩(中国称仁爱礁，菲律宾称阿云津礁)中。(2014年3月29日)"></div><p align="center"><em>Image 13: 资料照：菲律宾国旗飘扬在菲律宾的“马德雷山”号军舰上。自1999年以来“马德雷山”号一直搁浅在有争议的第二托马斯浅滩(中国称仁爱礁，菲律宾称阿云津礁)中。(2014年3月29日)</em></p>
+
+请同时参阅： 南中国海争端又起：中菲相互指责南中国海医疗救援事件
+
+菲律宾国防部长特奥多罗10月15日表示，出于安全考虑，菲律宾与中国军方之间的军事热线已暂停，并指责北京滥用热线、扭曲通话内容。井泉则警告，如果菲律宾不恢复军事沟通，双方可能面临更高的对抗风险。
+
+美菲安全关系面临考验
+
+中菲争端的影响并不局限于两国之间。菲律宾与美国保持安全同盟关系，因此南中国海局势也涉及美国在印太地区的安全承诺，以及如何防止局部摩擦演变为更大规模的冲突。
+
+菲律宾与美国依据共同防御条约维持安全合作。美国官员曾表示，条约适用于在南中国海遭受武装攻击的菲律宾武装部队、飞机和公务船只。菲律宾也持续加强与日本、澳大利亚等伙伴的安全合作。
+
+对华盛顿而言，难题在于如何支持菲律宾、维持威慑，同时避免局部摩擦演变为更大规模的军事冲突。军事热线暂停尤其值得关注，因为在海上对峙期间，沟通不畅可能增加误判风险。
+
+核心总结
+
+这场争议的核心，不只是外交辞令是否恰当，更在于双方长期存在的海洋主张分歧、不断累积的安全疑虑，以及彼此对对方行动意图的不同判断。
+
+对菲律宾而言，维护自身海洋权益与国家安全，是处理对华关系的重要考量；对中国而言，维护其主权主张、反驳菲律宾方面的指责，同样是其公开表态所强调的立场。美国则需要在支持菲律宾这一安全盟友与防止美中之间发生更大规模冲突之间，处理复杂的政策权衡。
+
+接下来，菲律宾总统马科斯与中国驻菲律宾大使井泉能否通过直接沟通缓和争议、双方是否恢复军事联系，以及南海是否出现新的海上对峙，都将影响地区局势走向。此次风波凸显的核心问题，是中菲长期存在的海洋权益分歧与安全互信不足；外交沟通能否持续，将成为防止紧张局势进一步升级的重要考验。
+
+打印
+
+This item is part of
+
+* #### 菲律宾外交部驳斥中国驻菲大使井泉对马尼拉“动武”的威胁 * #### 北京称台湾向中国渔船动用水炮须“承担后果”，台湾强调“正常执法” * #### 南中国海争端又起：中菲相互指责南中国海医疗救援事件 * #### 中国在五海域开展实弹射击演习，台湾国防部长：持续密切关注 * #### 菲律宾指责中国海警在中业岛附近阻挠其执法行动 * #### 菲律宾出动最大型船只和飞机驱离在巴丹群岛海域活动的中国科考船 * #### 中国在南中国海争议岛礁周边举行演习，美国谴责北京采取危险升级行动
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
+
+> 原文出處：[一文看懂：中菲外交辞令升温，南中国海局势面临哪些风险？](https://www.voachinese.com/a/explainer-china-philippines-tensions-and-the-risks-in-the-south-china-sea-20261016/8212108.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 泽连斯基宣布乌克兰不再遵守能源停火协议后，俄罗斯称炼油厂遇袭
+
+*2026-10-15 17:30*
+
+下一页
+
+关闭 上一页 下一页
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 2: 请稍等"></div><p align="center"><em>Image 2: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/russia-reports-strike-on-oil-refinery-after-zelenskyy-says-ukraine-is-done-with-energy-ceasefire-20261015/8211586.html" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+泽连斯基宣布乌克兰不再遵守能源停火协议后，俄罗斯称炼油厂遇袭
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+VOA快讯
+
+中国时间 22:26 2026年12月13日 星期日
+
+* 美国之音
+
+2026年10月16日 01:30
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F2fc9822e-a27f-4c9b-9603-751b0afa0c0c_cx0_cy9_cw0_w1023_r1_s.jpg&q=75" alt="Image 8: 资料照片：2026年10月11日，基辅受到俄罗斯空袭，其间发生一次无人机爆炸。"></div><p align="center"><em>Image 8: 资料照片：2026年10月11日，基辅受到俄罗斯空袭，其间发生一次无人机爆炸。</em></p>
+
+资料照片：2026年10月11日，基辅受到俄罗斯空袭，其间发生一次无人机爆炸。
+
+俄罗斯星期四(10月15日)报告称，乌克兰袭击了位于梁赞的一家炼油厂；此前数小时，乌克兰总统弗拉基米尔·泽连斯基(Volodymyr Zelenskyy)表示，乌克兰已“结束”针对能源设施的停火状态。
+
+俄罗斯国防部表示，此次袭击动用了无人机和导弹，并导致炼油厂起火。
+
+数月来，乌克兰不断加大针对俄罗斯能源设施的打击力度。乌克兰领导人表示，这些袭击旨在削弱俄罗斯为战争提供资金的能力。
+
+此前，美国总统唐纳德·特朗普(Donald Trump)星期日宣布俄乌之间存在一项能源停火协议，而泽连斯基表示，尽管俄军袭击了乌克兰发电厂，但乌军保持克制，没有进行此类报复性的打击。
+
+据《金融时报》星期四发表的一篇报道援引泽连斯基的话称：“(有关袭击炼油厂的)禁令已解除。我们到此结束了。”
+
+美国之音(VOA)已就泽连斯基的言论向白宫寻求置评，目前正在等待回应。
+
+克里姆林宫发言人德米特里·佩斯科夫(Dmitry Peskov)星期四对记者表示，乌克兰从未停止过对能源设施的袭击。
+
+佩斯科夫说：“乌克兰基辅政权执意针对这些设施，这与美国及其谈判代表的和平努力发生了严重冲突，而美方实际上正大力推动开启和平进程。”
+
+泽连斯基发表上述言论之际，他正在西欧寻求盟友的更多援助。他此行已于星期三获得英国的支持承诺，他还将在布鲁塞尔与欧盟领导人举行会谈。
+
+“我们在欧洲的所有人都希望这场战争结束，” 泽连斯基在社交媒体平台X上写道。“要实现这一点，需要发出强有力的信号，即对俄罗斯施加更大的真正的压力，并向乌克兰提供更多的防务支持。现在，共同行动以保护生命尤为重要。”
+
+打印
+
+This item is part of
+
+* #### 海格塞斯再为1.5万亿美元国防预算辩护，称是重建美军的“跨时代投资” * #### 俄罗斯袭击乌克兰发电厂，泽连斯基称袭击违反能源停火 * #### 特朗普总统宣布：俄乌达成立即生效的“能源停火”协议 * #### 分析人士：细节是俄乌能源停火协议的关键
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+> 原文出處：[泽连斯基宣布乌克兰不再遵守能源停火协议后，俄罗斯称炼油厂遇袭](https://www.voachinese.com/a/russia-reports-strike-on-oil-refinery-after-zelenskyy-says-ukraine-is-done-with-energy-ceasefire-20261015/8211586.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 美日第二次自由开放的印太对话，强调安全合作
+
+*2026-10-12 19:54*
+
+下一页
+
+关闭 上一页 下一页
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 2: 请稍等"></div><p align="center"><em>Image 2: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/second-u-s--japan-free-and-open-indo-pacific-dialogue-on-security-cooperation-20261012/8210469.html" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+美日第二次自由开放的印太对话，强调安全合作
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+VOA快讯
+
+中国时间 22:26 2026年12月13日 星期日
+
+* 美国之音
+
+2026年10月13日 03:54
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa539cb8d-2568-47db-7950-08df13bedfec_cx0_cy9_cw0_w1023_r1_s.jpg&q=75" alt="Image 8: 美国国务院负责政治事务副国务卿艾莉森·胡克(Allison Hooker)和日本外务省外务审议官鲶博行(Namazu Hiroyuki)在东京会面。(2026年10月12日)"></div><p align="center"><em>Image 8: 美国国务院负责政治事务副国务卿艾莉森·胡克(Allison Hooker)和日本外务省外务审议官鲶博行(Namazu Hiroyuki)在东京会面。(2026年10月12日)</em></p>
+
+美国国务院负责政治事务副国务卿艾莉森·胡克(Allison Hooker)和日本外务省外务审议官鲶博行(Namazu Hiroyuki)在东京会面。(2026年10月12日)
+
+美国国务院负责政治事务副国务卿艾莉森·胡克(Allison Hooker)星期一(10月12日)与日本外务省外务审议官鲶博行(Namazu Hiroyuki)在东京举行第二次美日“自由开放的印太(FOIP)对话”。
+
+国务院发布的 新闻稿 指出，会谈中双方承诺将美国优先事项与日本首相高市早苗所提的新版自由开放印太愿景，保持紧密一致，将这一个共同愿景转化为实际成果，并对东南亚和太平洋岛国的海上安全援助进行协调。两位外交高官还指出了美日防务工业合作的进展，并重申了对朝鲜完全无核化及立即解决朝鲜绑架问题的承诺。
+
+“自由开放的印太”起源
+
+“自由开放的印太”(FOIP)愿景始于2007年。时任日本首相安倍晋三在日本发表演说，将印度洋和太平洋视为一个整体，提出“扩大的亚洲”概念。2016年安倍晋三在肯尼亚举行的第六届东京非洲发展国际会议上，首次正式提出“自由开放的印度太平洋”战略愿景。
+
+国务院表示，星期一的美日对话纪念了这个愿景提出10周年。美日高层讨论了如何在一些优先国家将外交援助和战略基础设施对齐，包括菲律宾的吕宋经济走廊以及日美湄公河能源伙伴关系(JUMPP)。
+
+今年9月，日本首相高市早苗在联合国大会一般性辩论中，提出了新版的“自由开放的印太”框架，把能源、重要矿产、供应链、经济等议题纳入其中，并提出各国需增强自主性和韧性。
+
+高市早苗在出席联合国大会期间，也与唐纳德·特朗普(Donald Trump)总统举行会谈。她感谢特朗普对美日同盟展现出的“极其坚定的承诺”，并表示在“日益严峻的安全环境”下，包括亚洲地区的安全局势，美日高层会晤是一个向世界展示“我们同盟关系非常稳固”的契机。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe08f405b-4cfb-44e4-a5f3-4662064f5623_cx7_cy3_cw92_w100_r1.jpg&q=75" alt="Image 10: 美国总统唐纳德·特朗普在纽约举行的第81届联合国大会期间与日本首相高市早苗举行了会晤。(2026年9月22日)"></div><p align="center"><em>Image 10: 美国总统唐纳德·特朗普在纽约举行的第81届联合国大会期间与日本首相高市早苗举行了会晤。(2026年9月22日)</em></p>
+
+请同时参阅： 特朗普与高市早苗举行双边会谈，彰显美日同盟的牢固关系
+
+对话触及区域和经济安全
+
+国务院表示，星期一在东京举行的第二次对话中，双方同意更紧密地协调安全援助，特别是在东南亚和太平洋岛国的海上安全和海洋领域认知方面。双方回顾了经济安全的进展，“包括关键矿产供应链、深海矿产开发、数字连接以及能源安全”。在区域安全方面，双方讨论了与地区盟友和伙伴更紧密合作，并“对日本与北约日益增长的合作表示欢迎”。
+
+打印
+
+This item is part of
+
+* #### 特习峰会上特朗普据报敦促习近平改善日中关系，但习反应冷淡 * #### 朝鲜宣布试射一枚中程导弹，加剧朝鲜半岛紧张局势 * #### 日中两国就《联合国宪章》的“敌国条款”再度交锋 * #### 特习峰会前，卢比奥会晤日韩外长表达对台支持
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+> 原文出處：[美日第二次自由开放的印太对话，强调安全合作](https://www.voachinese.com/a/second-u-s--japan-free-and-open-indo-pacific-dialogue-on-security-cooperation-20261012/8210469.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 国际货币基金组织：AI给全球经济带来增长，也给就业市场带来巨大冲击
+
+*2026-10-12 17:51*
+
+Powered by Translate
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+
+下一页
+
+关闭 上一页 下一页
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/ai-investment-is-keeping-global-growth-up-but-also-impact-job-market-20261012/8210428.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+
+国际货币基金组织：AI给全球经济带来增长，也给就业市场带来巨大冲击
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+VOA快讯
+
+中国时间 22:25 2026年12月13日 星期日
+
+* 美国之音
+
+2026年10月13日 01:51
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F6c8fc2f4-2b9e-40fc-a75a-e426a36bb790_cx0_cy7_cw0_w1023_r1_s.jpg&q=75" alt="Image 9: 2026年10月12日，在泰国曼谷举行的国际货币基金组织和世界银行2026年年会上，国际货币基金组织总裁格奥尔基耶娃，手持一台平板电脑，上面显示着“IMF关于参与公民社会的指导说明”。"></div><p align="center"><em>Image 9: 2026年10月12日，在泰国曼谷举行的国际货币基金组织和世界银行2026年年会上，国际货币基金组织总裁格奥尔基耶娃，手持一台平板电脑，上面显示着“IMF关于参与公民社会的指导说明”。</em></p>
+
+2026年10月12日，在泰国曼谷举行的国际货币基金组织和世界银行2026年年会上，国际货币基金组织总裁格奥尔基耶娃，手持一台平板电脑，上面显示着“IMF关于参与公民社会的指导说明”。
+
+华盛顿 — 国际货币基金组织(IMF)总裁克里斯塔利娜·格奥尔基耶娃(Kristalina Georgeieva)星期一(10月12日)表示，对人工智能(AI，特朗普政府称超级智能)基础设施的强劲投资将使全球经济增长保持在3%左右，尤其惠及为其提供基础设施等相关硬件的亚洲。
+
+但她同时表示，这也预示着一场“缓慢的海啸”(Slow-moving Tsunami)，可能会对劳动力市场、税收和教育造成巨大冲击。其中，年轻毕业生首当其冲，成为被淘汰的对象。
+
+促进经济增长
+
+格奥尔基耶娃表示，人工智能投资热潮已经带来了“需求冲击和投资冲击”，这可能使发达亚洲经济体的经济增长提高0.5到1个百分点，而新兴亚洲经济体的经济增长提高0.2到0.8个百分点。
+
+> 国际货币基金组织总裁克里斯塔利娜·格奥尔基耶娃10月12日在曼谷举行的国际货币基金组织与世界银行年会上表示，人工智能基础设施投资热潮支撑全球经济维持约3%的增长，尤其惠及提供相关硬件的亚洲经济体。但她警告，全球约40%的工作岗位可能受到影响。 https://t.co/wxvi3WEtfv > > — 美国之音中文网 (@VOAChinese) October 12, 2026
+
+“正是这种加速增长的趋势，使得世界经济在能源供应冲击的拖累下，仍能保持3%左右的增长。”她说。国际货币基金组织(IMF)7月份预测2026年全球经济增长率为3%。该组织将于星期二发布更新后的展望报告。
+
+格奥尔基耶娃在曼谷举行的国际货币基金组织-世界银行年会期间，在一个关于人工智能对就业影响的小组讨论会上发表了上述言论。
+
+路透社报道，大约18000人参加这次的国际货币基金组织和世界银行的年会，其中包括IMF191个成员国的财政官员。不过，美国财政部长斯科特·贝森特(Scott Bessent)并未出席。美国代表团由副财长弗朗西斯·布鲁克(Francis Brooke)及负责国际事务的次长埃琳·布朗(Erin Browne)率领出席。
+
+负面影响
+
+当被问及人工智能对就业的负面影响时，格奥尔基耶娃援引国际货币基金组织的研究说，约40%的工作岗位将被人工智能取代、降级或淘汰，在发达经济体中这一比例甚至高达60%。低收入国家约为23%。较贫穷的国家并不是做得更好：“这仅仅是因为人工智能距离我们更远。”
+
+她说：“这是一项变革性技术。它彻底改变了我们的工作方式和生活方式。”她说道，并指出现在每天早上，她的人工智能助手都会给她发送一条30秒的日程安排信息。
+
+格奥尔基耶娃表示，美国、中国和印度是人工智能供应链中最重要的生产国，但许多为所需基础设施提供硬件的公司都位于亚洲，她还特别提到了今年年会举办地泰国。
+
+年轻人就业受影响最大
+
+格奥尔基耶娃说，年轻劳动者面临着最直接的风险。
+
+“首先，最令人担忧的是进入劳动力市场的年轻人，”格奥尔基耶娃说，“通常情况下，他们会从事一些常规的、重复性的工作，然后逐步晋升。”
+
+新加坡总统尚达曼(Tharman Shanmugaratnam)在同一个小组会上表示，各国政府应着手解决人工智能如何减少毕业生就业机会的问题。尚达曼同时担任世界银行集团就业问题高级别咨询委员会联合主席。他呼吁各国政府将“将“危机时期”的支持措施永久化，以帮助年轻人的就业率。
+
+他还补充说，在美国，“一个世纪以来，对大学毕业生的需求首次下降”，大学学历带来的薪资溢价也在缩水。如果不采取行动，一批毕业生将损失一年以上的技能。“你会对未来失去信心。”他说道。
+
+他还表示，世界各国应警惕人工智能导致发展中经济体和发达经济体在增长和就业方面出现“新的分化”。
+
+他说道：“如果我们对此过于被动，人工智能将会加剧这种分化。因此，我们必须尽一切努力，首先利用人工智能创造优质就业机会，创造那些人类能够胜任的工作，让他们即使面对人工智能也能不断晋升。”
+
+世界银行行长阿贾伊·班加(Ajay Banga)一直将就业问题作为其任期内的核心议题。他告诉记者，他并不认为人工智能会摧毁入门级工作，而且大部分的冲击将发生在那些正在构建大型人工智能模型的发达经济体中。
+
+“在新兴市场，我们不搞大型语言模型。”他还说，世界银行专注于利用“小型人工智能”，这种人工智能不需要庞大的计算能力就能为农民、诊所和教师带来生产力提升。
+
+打印
+
+This item is part of
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
+
+> 原文出處：[国际货币基金组织：AI给全球经济带来增长，也给就业市场带来巨大冲击](https://www.voachinese.com/a/ai-investment-is-keeping-global-growth-up-but-also-impact-job-market-20261012/8210428.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 南非法官纳维·皮莱获2026年诺贝尔和平奖
+
+*2026-10-09*
+
+关注我们
+
+检索
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 1: site logo"></div><p align="center"><em>Image 1: site logo</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 2: site logo"></div><p align="center"><em>Image 2: site logo</em></p>
+
+直播
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 3: site logo"></div><p align="center"><em>Image 3: site logo</em></p>
 
@@ -3406,23 +4870,75 @@ Your feedback will be used to help improve Google Translate
 
 VOA快讯
 
-中国时间 21:58 2026年12月13日 星期日
+中国时间 22:25 2026年12月13日 星期日
 
-网页地址不存在。
+2026年10月10日 08:00
 
-请试一下使用检索在其他地方搜寻内容。
+* 美国之音
 
-> 原文出處：[此页没有内容。](https://www.voachinese.com/web/20261009045528/https://www.voachinese.com/a/president-trump-addresses-un-general-assembly-with-focus-on-iran-un-reform-western-hemisphere-20260922/8202958.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
+Video 3
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fda5c7728-9f59-4ced-7930-08df13bedfec_tv_w1023_r0.jpg&q=75" alt="Image 5: 南非法官纳维·皮莱获2026年诺贝尔和平奖"></div><p align="center"><em>Image 5: 南非法官纳维·皮莱获2026年诺贝尔和平奖</em></p>
+
+Video Player is loading.
+
+Current Time 0:00
+
+Loaded: 0%
+
+Duration 0:00
+
+Stream Type直播
+
+* 更换播放源
+
+嵌入
+
+代码已经复制到剪贴板。
+
+* * *
+
+宽度 px 高度 px
+
+没有媒体可用资源
+
+下载
+
+曾任联合国人权事务高级专员及国际法院法官的纳维·皮莱(Navi Pillay)10月9日获颁诺贝尔和平奖。挪威诺贝尔委员会赞扬了她在国际法领域的贡献。
+
+* 2026年12月12日
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F2b783468-ed1d-4c28-0e1e-08df3efe32e2_tv_b1_w256_r1.jpg&q=75" alt="Image 6: 埃森科特正式取代内塔尼亚胡出任以色列总理"></div><p align="center"><em>Image 6: 埃森科特正式取代内塔尼亚胡出任以色列总理</em></p>
+
+> 原文出處：[南非法官纳维·皮莱获2026年诺贝尔和平奖](https://www.voachinese.com/a/nobel-peace-prize-20261009/8209725.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
-### 此页没有内容。
+### 卡岗、硖合宪三以镜像分子研究获诺贝尔化学奖
 
-*2026-09-22*
+*2026-10-07 17:43*
 
 Powered by Translate
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 6: Google Translate"></div><p align="center"><em>Image 6: Google Translate</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+
+下一页
+
+关闭 上一页 下一页
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/kagan-soai-win-nobel-chemistry-prize-for-work-on-mirror-image-molecules-20261007/8208765.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
 
 Link has been copied to clipboard
 
@@ -3430,23 +4946,59 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 9: site logo"></div><p align="center"><em>Image 9: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 10: site logo"></div><p align="center"><em>Image 10: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+
+卡岗、硖合宪三以镜像分子研究获诺贝尔化学奖
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
 
 VOA快讯
 
-中国时间 21:58 2026年12月13日 星期日
+中国时间 22:26 2026年12月13日 星期日
 
-网页地址不存在。
+* 美国之音
 
-请试一下使用检索在其他地方搜寻内容。
+2026年10月8日 01:43
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F96a8b01c-52bb-4993-8b28-b975d2f7f6fd_cx0_cy10_cw0_w1023_r1_s.jpg&q=75" alt="Image 9: 诺贝尔化学奖委员会主席海纳·林克、瑞典皇家科学院秘书长艾伦·穆恩斯和诺贝尔化学奖委员会成员彼得·索姆法伊在瑞典斯德哥尔摩瑞典皇家科学院举行的2026年诺贝尔化学奖颁奖典礼上宣布今年获奖者——法国的亨利·卡岗和日本的硖合宪三。(2026年10月7日)"></div><p align="center"><em>Image 9: 诺贝尔化学奖委员会主席海纳·林克、瑞典皇家科学院秘书长艾伦·穆恩斯和诺贝尔化学奖委员会成员彼得·索姆法伊在瑞典斯德哥尔摩瑞典皇家科学院举行的2026年诺贝尔化学奖颁奖典礼上宣布今年获奖者——法国的亨利·卡岗和日本的硖合宪三。(2026年10月7日)</em></p>
+
+诺贝尔化学奖委员会主席海纳·林克、瑞典皇家科学院秘书长艾伦·穆恩斯和诺贝尔化学奖委员会成员彼得·索姆法伊在瑞典斯德哥尔摩瑞典皇家科学院举行的2026年诺贝尔化学奖颁奖典礼上宣布今年获奖者——法国的亨利·卡岗和日本的硖合宪三。(2026年10月7日)
+
+星期三(10月7日)科学家亨利·卡冈(Henri Kagan)和硖合宪三(Kenso Soai)以在理解镜像分子方面的工作荣获诺贝尔化学奖，这项研究对于开发处方药至关重要。
+
+他们的研究涉及分子的对掌性，类似于同一个分子的左手和右手版本，它们可以具有不同的性质，因此在药物和农用化学品等领域有着本质上不同的用途。
+
+科学家复制分子时，最终会得到等量的两种镜像分子，对于只需要一种分子进行研究的人来说，这是一个效率低下的结果。
+
+诺贝尔委员会强调了卡岗在发现科学家可以创造出一种分子的更高比例的过程中所做的工作。
+
+硖合宪三在卡岗的研究成果基础上，发现了一种增强单侧分子复制能力的方法。他的方法，即硖合反应，可以在几乎完全一侧产生单一镜像分子。
+
+诺贝尔委员会在一份声明中说，“硖合反应被认为是迄今为止最优雅的化学实验之一。”
+
+卡岗是法国巴黎南大学(the Université Paris-Sud)的教授，硖合宪三是日本东京理科大学的教授。
+
+两人将平分120万美元奖金。
+
+诺贝尔文学奖将于星期四公布，诺贝尔和平奖将于星期五公布，诺贝尔经济学奖将于星期一公布。
+
+打印
+
+This item is part of
+
+* #### 诺贝尔物理学奖表彰关于探测来自太空的中微子的研究成果
+
+关闭
 
 * 关注我们
 
@@ -3468,211 +5020,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd46cb880-b88d-4a11-af5f-2b56e7da6b78%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Def9afa80-347f-428b-b12e-015a42ff00ef%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fuk-china-embassy-human-rights-day-rally-20261211%252F8233879.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170273950-37722234%26tw_session_start%3D1%26twpid%3Dtw.1797170273950.686184509102067322%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd46cb880-b88d-4a11-af5f-2b56e7da6b78%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Def9afa80-347f-428b-b12e-015a42ff00ef%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fuk-china-embassy-human-rights-day-rally-20261211%252F8233879.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170273950-37722234%26tw_session_start%3D1%26twpid%3Dtw.1797170273950.686184509102067322%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
-
-Original text
-
-Rate this translation
-
-Your feedback will be used to help improve Google Translate
-
-> 原文出處：[此页没有内容。](https://www.voachinese.com/web/20261009045528/https://www.voachinese.com/a/russian-strikes-kill-five-in-ukraine-ahead-of-trump-zelenskyy-meeting-in-new-york-20260922/8202900.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 此页没有内容。
-
-*2026-09-11*
-
-Powered by Translate
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 6: Google Translate"></div><p align="center"><em>Image 6: Google Translate</em></p>
-
-Link has been copied to clipboard
-
-关注我们
-
-检索
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
-
-直播
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 9: site logo"></div><p align="center"><em>Image 9: site logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 10: site logo"></div><p align="center"><em>Image 10: site logo</em></p>
-
-VOA快讯
-
-中国时间 21:58 2026年12月13日 星期日
-
-网页地址不存在。
-
-请试一下使用检索在其他地方搜寻内容。
-
-* 关注我们
-
-* * * * * * * * * *
-
-* 网上服务
-
-* 卫星信息
-
-* 其他信息
-
-中国时间
-
-XS
-
-SM
-
-MD
-
-LG
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd46cb880-b88d-4a11-af5f-2b56e7da6b78%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Def9afa80-347f-428b-b12e-015a42ff00ef%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fuk-china-embassy-human-rights-day-rally-20261211%252F8233879.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170273950-37722234%26tw_session_start%3D1%26twpid%3Dtw.1797170273950.686184509102067322%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd46cb880-b88d-4a11-af5f-2b56e7da6b78%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Def9afa80-347f-428b-b12e-015a42ff00ef%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fuk-china-embassy-human-rights-day-rally-20261211%252F8233879.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170273950-37722234%26tw_session_start%3D1%26twpid%3Dtw.1797170273950.686184509102067322%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
-
-Original text
-
-Rate this translation
-
-Your feedback will be used to help improve Google Translate
-
-> 原文出處：[此页没有内容。](https://www.voachinese.com/web/20261009045528/https://www.voachinese.com/a/brics-summit-preview-20260911/8196997.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 此页没有内容。
-
-*2026-09-02*
-
-Powered by Translate
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 6: Google Translate"></div><p align="center"><em>Image 6: Google Translate</em></p>
-
-Link has been copied to clipboard
-
-关注我们
-
-检索
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
-
-直播
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 9: site logo"></div><p align="center"><em>Image 9: site logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 10: site logo"></div><p align="center"><em>Image 10: site logo</em></p>
-
-VOA快讯
-
-中国时间 21:59 2026年12月13日 星期日
-
-网页地址不存在。
-
-请试一下使用检索在其他地方搜寻内容。
-
-* 关注我们
-
-* * * * * * * * * *
-
-* 网上服务
-
-* 卫星信息
-
-* 其他信息
-
-中国时间
-
-XS
-
-SM
-
-MD
-
-LG
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd46cb880-b88d-4a11-af5f-2b56e7da6b78%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Def9afa80-347f-428b-b12e-015a42ff00ef%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fuk-china-embassy-human-rights-day-rally-20261211%252F8233879.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170273950-37722234%26tw_session_start%3D1%26twpid%3Dtw.1797170273950.686184509102067322%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd46cb880-b88d-4a11-af5f-2b56e7da6b78%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Def9afa80-347f-428b-b12e-015a42ff00ef%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fuk-china-embassy-human-rights-day-rally-20261211%252F8233879.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170273950-37722234%26tw_session_start%3D1%26twpid%3Dtw.1797170273950.686184509102067322%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
-
-Original text
-
-Rate this translation
-
-Your feedback will be used to help improve Google Translate
-
-> 原文出處：[此页没有内容。](https://www.voachinese.com/web/20261009045528/https://www.voachinese.com/a/at-sco-summit-china-showcases-an-alternative-order-even-as-divisions-limit-action-20260902/8193302.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 此页没有内容。
-
-*2026-08-12*
-
-Powered by Translate
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 6: Google Translate"></div><p align="center"><em>Image 6: Google Translate</em></p>
-
-Link has been copied to clipboard
-
-关注我们
-
-检索
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
-
-直播
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 9: site logo"></div><p align="center"><em>Image 9: site logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 10: site logo"></div><p align="center"><em>Image 10: site logo</em></p>
-
-VOA快讯
-
-中国时间 21:59 2026年12月13日 星期日
-
-网页地址不存在。
-
-请试一下使用检索在其他地方搜寻内容。
-
-* 关注我们
-
-* * * * * * * * * *
-
-* 网上服务
-
-* 卫星信息
-
-* 其他信息
-
-中国时间
-
-XS
-
-SM
-
-MD
-
-LG
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd46cb880-b88d-4a11-af5f-2b56e7da6b78%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Def9afa80-347f-428b-b12e-015a42ff00ef%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fuk-china-embassy-human-rights-day-rally-20261211%252F8233879.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170273950-37722234%26tw_session_start%3D1%26twpid%3Dtw.1797170273950.686184509102067322%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
@@ -3682,19 +5032,31 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd46cb880-b88d-4a11-af5f-2b56e7da6b78%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Def9afa80-347f-428b-b12e-015a42ff00ef%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fuk-china-embassy-human-rights-day-rally-20261211%252F8233879.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170273950-37722234%26tw_session_start%3D1%26twpid%3Dtw.1797170273950.686184509102067322%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
-
-> 原文出處：[此页没有内容。](https://www.voachinese.com/web/20261009045528/https://www.voachinese.com/a/us-and-40-other-countries-criticized-china-missile-test-notification-at-geneva-disarmament-talks-20260812/8185583.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[卡岗、硖合宪三以镜像分子研究获诺贝尔化学奖](https://www.voachinese.com/a/kagan-soai-win-nobel-chemistry-prize-for-work-on-mirror-image-molecules-20261007/8208765.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
-### 此页没有内容。
+### G20贸易部长会议将聚焦强迫劳动与产能过剩等议题
 
-*2026-08-04*
+*2026-09-28 18:28*
 
-Powered by Translate
+下一页
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 6: Google Translate"></div><p align="center"><em>Image 6: Google Translate</em></p>
+关闭 上一页 下一页
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 2: 请稍等"></div><p align="center"><em>Image 2: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/g20-trade-ministers-take-on-forced-labor-and-global-overcapacity-20260928/8205375.html" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
 
 Link has been copied to clipboard
 
@@ -3702,23 +5064,69 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 9: site logo"></div><p align="center"><em>Image 9: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 10: site logo"></div><p align="center"><em>Image 10: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+G20贸易部长会议将聚焦强迫劳动与产能过剩等议题
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
 
 VOA快讯
 
-中国时间 21:58 2026年12月13日 星期日
+中国时间 22:25 2026年12月13日 星期日
 
-网页地址不存在。
+* 斯洋
 
-请试一下使用检索在其他地方搜寻内容。
+2026年9月29日 02:28
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd389ee2a-e5a8-4e44-8757-bd93a4de78ca_w1023_r1_s.jpg&q=75" alt="Image 8: 资料照片：美国贸易代表格里尔。(2026年9月2日)"></div><p align="center"><em>Image 8: 资料照片：美国贸易代表格里尔。(2026年9月2日)</em></p>
+
+资料照片：美国贸易代表格里尔。(2026年9月2日)
+
+华盛顿 — 美国贸易代表办公室(USTR)表示，二十国集团(G20)贸易部长级会议定于星期二(9月29日)至星期四(10月1日)在美国威斯康辛州的密尔沃基市举行。美国贸易代表贾米森·格里尔(Jamieson Greer)将主持会议，与G20成员经济体代表就全球贸易体系面临的多项问题展开讨论。
+
+根据美国贸易代表办公室9月25日的声明，部长们将就一系列广泛的议题进行讨论，包括消除全球供应链中的强迫劳动、更新最惠国待遇(MFN)原则、谴责将粮食贸易“武器化“以及应对结构性产能过剩和生产过剩问题等。
+
+钢铁产能过剩将成为会议首日的重要议题。星期三上午，钢铁产能过剩全球论坛将专门讨论全球钢铁产能过剩问题。
+
+全球钢铁产能过剩论坛(GFSEC)网站，成员国将讨论日益恶化的全球钢铁危机及其对各自钢铁行业持续影响的应对措施。会议将由美国主持，GFSEC成员国及其他受邀国家的部长级官员和高级代表将出席会议。GFSEC成立于2016年，中国曾经也是会员之一。2019年，中国退出了这一论坛，声称论坛已经完成其使命。
+
+根据GFSEC，此次部长级会议召开的背景是全球钢铁危机日益恶化，全球竞争环境日益不平衡。预计到2028年，全球钢铁产能过剩将从2024年的6.01亿吨增至7.45亿吨，达到十年来的最高水平，比GFSEC成员国目前的钢铁总产量高出3.19亿吨。
+
+美国长期将全球钢铁和工业产能过剩与美国制造商及工人面临的竞争压力联系起来。会议期间，预计，部长们将讨论制定一项全面的联合行动框架，以应对钢铁产能过剩的影响。
+
+在相关会议结束后，格里尔及与会部长还将参观位于密尔沃基的罗克韦尔自动化(Rockwell Automation)工厂，并与蓝领工人和行业代表交流。USTR表示，与会者将讨论特朗普政府的贸易政策如何推动美国“再工业化”并强化供应链。
+
+密尔沃基是美国重要的工业和制造业城市，也是多家大型企业的所在地，产业涉及食品饮料、机械制造、能源、水技术等领域。哈雷戴维森(Harley-Davidson)、布里格斯-斯特拉顿(Briggs & Stratton)以及罗克韦尔自动化等企业均与当地制造业历史和产业体系密切相关。
+
+工业产能过剩和全球经济失衡近年来已成为国际贸易政策讨论中的重要议题。美国8月底主办的G20财政部长和央行行长会议同样将“全球失衡”和工业产能过剩列为核心讨论内容。
+
+当时发布的G20声明批评过度依赖出口推动经济增长的模式，中国则成为该声明的唯一异议方。
+
+强迫劳动问题也是此次贸易部长会议的另一项重点。美国7月底将43家在中国运营的企业列入《防止强迫维吾尔人劳动法》(Uyghur Forced Labor Prevention Act)实体清单。美国国务院称，该清单是阻止强迫劳动生产的商品进入美国市场、维护公平竞争环境的重要工具。中方则批评美国在强迫劳动问题上“操弄”相关议题。
+
+印度商业和工业部长皮尤什·戈亚尔(Piyush Goyal)已经在前往华盛顿的路上。中国还没有表示谁会前来参加会议。
+
+USTR在5月19日公布的会议相关声明中表示，特朗普政府期待与G20伙伴合作，建立以“公平、互惠和平衡”贸易为基础的全球贸易秩序。
+
+在贸易部长级会议之后，G20年度峰会还将迎来领导人层级会议。美国总统特朗普计划于12月14日至15日在佛罗里达州迈阿密的特朗普国家多拉尔度假村主持G20领导人峰会。
+
+打印
+
+This item is part of
+
+* #### 美推动G20聚焦非市场政策，中国成唯一异议方
+
+关闭
 
 * 关注我们
 
@@ -3740,11 +5148,369 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd46cb880-b88d-4a11-af5f-2b56e7da6b78%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Def9afa80-347f-428b-b12e-015a42ff00ef%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fuk-china-embassy-human-rights-day-rally-20261211%252F8233879.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170273950-37722234%26tw_session_start%3D1%26twpid%3Dtw.1797170273950.686184509102067322%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd46cb880-b88d-4a11-af5f-2b56e7da6b78%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Def9afa80-347f-428b-b12e-015a42ff00ef%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fuk-china-embassy-human-rights-day-rally-20261211%252F8233879.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170273950-37722234%26tw_session_start%3D1%26twpid%3Dtw.1797170273950.686184509102067322%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+> 原文出處：[G20贸易部长会议将聚焦强迫劳动与产能过剩等议题](https://www.voachinese.com/a/g20-trade-ministers-take-on-forced-labor-and-global-overcapacity-20260928/8205375.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 特习会前VOA专访共和党议员迪亚兹-巴拉特谈美中AI对话：“不信任，但要核实”
+
+*2026-09-23 20:28*
+
+华盛顿 —
+
+美国国会共和党联邦众议员马里奥·迪亚兹-巴拉特(Rep. Mario Diaz-Balart)星期二(9月22日)在接受美国之音(VOA)专访时表示，美国的外交政策必须以国家安全为核心，面对强大的中国，美中必须打交道。针对即将到来的美中元首峰会，他认为若能在人工智能(AI)领域取得突破将是重大成果，但对于与北京达成的任何协议都必须抱持“不信任、但要核实”的态度。
+
+同一天，美国总统唐纳德·特朗普(Donald Trump) 在联合国大会发表演说时严厉批评古巴，称该国共产主义政权正面临有史以来最大的压力，并直言其“注定会失败”，这番言论引发古巴常驻联合国代表团当场离席。
+
+作为国会中少数古巴裔美国议员之一，迪亚兹-巴拉特对美国之音表示，他认为哈瓦那政府将无法熬过特朗普政府接下来的任期，并严厉批评社会主义和共产主义政策给古巴人民带来了“苦难、物资匮乏与最终的压迫”。
+
+谈到星期四即将在白宫登场的美中元首峰会，迪亚兹-巴拉特指出，鉴于AI发展已不可逆转，华盛顿应寻求与中国达成可核实的管控协议，并防范中国利用AI进行危险活动。
+
+“当我想到中国时，我会说，‘不信任，但要核实’。所以，我们能否与中国达成一项可以得到核实的协议？如果能够做到这一点，那将是一项重大成果，” 迪亚兹-巴拉特众议员说。
+
+身为佛罗里达州联邦众议员的迪亚兹-巴拉特也是“国会台湾连线”共同主席，他在访谈中强调，尽管美国国会内部存在诸多党派分歧，但在台湾议题上，两党始终保持着非常强有力的跨党派支持。
+
+迪亚兹-巴拉特同时担任众议院拨款委员会国务院、对外运作和相关项目小组委员会主席。该小组委员会负责审议美国国务院、国际发展署、全球媒体总署、美国在台协会(AIT)以及美国国会暨行政当局中国委员会(CECC)等重要涉外机构的财政拨款。
+
+以下是这次专访中文翻译。为求语句流畅，部分文字稍有删减：
+
+VOA： 我想先从第1490号众议院决议案(H. Res. 1490)谈起，该法案谴责一切形式的社会主义。今天上午在联合国大会上，特朗普总统就古巴发表了非常强硬的言论。他称古巴为一个失败的国家，并表示共产主义绝不会降临美国，但自由终将降临古巴。您认为总统的这番言论，与众议院最近刚刚通过的该决议案的宗旨是一致的吗？
+
+迪亚兹-巴拉特议员： 社会主义每一次、在每一个尝试过它的地方，都带来了破坏性的后果。你知道，共产主义者自己一直都说，社会主义只是通往共产主义的第一步。再说一次，无论称之为社会主义还是共产主义，无论你想给它贴上什么标签，这些政策从未奏效，它们带来的只有苦难、物资匮乏，以及最终的压迫。因此，这种制度已经被反复尝试过。在不同的时代、不同的国家，人们一次又一次地尝试过，结果却始终相同。这也正是为什么我们必须警惕社会主义进入美国。但如果有人想知道社会主义究竟是如何运作的，或者说它为什么行不通，那么他们可以看看委内瑞拉，也可以看看古巴。然后他们可能会说：“但那不是我们想要实行的社会主义。” 好吧，问题恰恰就在这里：凡是尝试过社会主义的地方，无一例外，最终都走向了完全相同的结局，那就是苦难、暴政、物资匮乏和贫困。
+
+VOA： 您是否支持政府采取措施促进古巴的政治变革？您希望看到美国采取哪些具体行动？
+
+迪亚兹-巴拉特议员： 我实际上确信，哈瓦那的那个政权——那个恐怖主义政权——撑不过特朗普政府接下来的两年。我之所以这么说，是因为美国政府一直在推行的政策，美国如今对这个反美政权所采取的“不再容忍”政策。他们(哈瓦那)政权派遣军队前往俄罗斯，为普京作战；它一直是西半球的一颗毒瘤，是美国的毒瘤，而且不仅危害西半球，也危害非洲。
+
+再者，甚至根据乌克兰情报部门的消息，实际上有古巴特工在乌克兰为普京作战。这是一个破产的小国，它将得到的每一美元、每一欧元，不是用来帮助古巴人民，而是用来伤害自己的人民和世界各地。而这位总统不愿接受这一点。你已经看到了施压政策，不仅针对该政权，还针对那些协助和扶持该政权的人。这正在产生效果。
+
+关键点在于，这属于公开信息，目前该政权坐拥 180亿到200亿美元的硬通货。然而，古巴人民甚至连水、电和基本生活必需品都没有，这并不是因为他们没有钱，而是因为该政权多年来获取并持续得到的每一美元、每一欧元，都被用来镇压自己的人民并在全球作恶。(美国)本届政府不愿接受这一点。他们对该政权的所作所为有着清醒的认识，不愿对此姑息。这对古巴人民是件好事，对西半球是件好事，归根结底，这也非常有益于美国的国家安全利益。
+
+VOA： 说到古巴和共产主义政府，人们自然而然会想到中国。为什么美国对中国采取的方法，与对古巴采取的方法会有所不同呢？
+
+迪亚兹-巴拉特议员： 每个案例都不相同，处理不同案例的方式也必须有所区别。外交政策绝不是一种‘一刀切’的政策，也不能是。然而，外交政策首先必须以美国的国家安全利益为优先来主导。就中国而言，无论我们愿不愿意，他们拥有核武器、庞大的军队，而且是一个非常、非常庞大的经济体。因此，你无法忽视这一现实。就古巴而言，我们面对的是一个距离美国仅90英里、且支持恐怖主义的国家。因此，假装这些差异不存在，就是脱离现实。正如美国过去对苏联帝国采取了不同的应对方式一样，正如美国对不同国家采取了不同的处理方式一样，你必须根据各个国家的具体情况来进行处理。
+
+但关键在于，你必须清楚自己面对的是谁。所以说，中国体量庞大、实力雄厚，还拥有非常庞大的军队。但他们不是我们的盟友，我们必须时刻清醒地认识到这一点，并以此为前提来对待他们。对于古巴、委内瑞拉政权或朝鲜政权，你也同样需要知道自己面对的是什么。
+
+再拿古巴来说，过去许多人会说，‘好吧，它只是个小国，所以我们不必担心。’然而，它虽是个小国，却极具破坏力，在西半球乃至其他地区严重损害了美国的利益。过去的态度往往是‘好吧，我们并不真正在乎他们在做什么’。但我们必须在乎，因为他们造成的破坏不仅波及西半球，还有非洲。顺便说一句，非洲有那么多国家至今仍未从古巴政权当年造成的破坏中恢复过来。显然，甚至在乌克兰，他们都有特工活动。而且它距离美国只有90英里。
+
+因此，当然，我们对待古巴的方式会与对待一个距离遥远、拥有庞大军队和核武器的国家有所不同。但这并不意味着我们不应该理解并清醒地认识到——中国不是我们的盟友，中国是一个非常危险的独裁政权，朝鲜、伊朗以及距离美国仅90英里的古巴也同样如此。
+
+VOA： 让我们换个话题。我们都知道，中国国家主席习近平明天将抵达华盛顿与特朗普总统会晤。您认为他们的会晤取得怎样的成果才算成功？
+
+迪亚兹-巴拉特议员： 这很有意思，你必须清楚自己面对的是什么，对吧？中国是一个非常强大的国家，这一点必须承认。无论你愿不愿意，我们都必须与中国打交道。我知道，总统希望就人工智能问题与中方展开一些对话，我认为这非常关键。关于人工智能，很有趣的事实是它已发生，并且将长期存在。即使我们在美国完全停止发展人工智能，也无法阻止中国继续推进人工智能的工作。
+
+问题在于，我们能否与中国达成一项具有约束力、并且可以核实的协议，对人工智能实施一定的管控，确保人工智能不会失控？我听说美国正在考虑的方案之一，是与中国建立某种直接沟通渠道，就像冷战时期我们与苏联建立的联系，类似于“红色电话”。这样一来，如果人工智能失控——无论是在中国，还是在美国的其他地方——双方都能够通过这些渠道直接沟通。我认为，这类举措都非常积极的。
+
+但我必须提醒大家，人工智能是不会消失的。我们要么走在人工智能发展的最前沿，要么中国显然不会停止前进。我们能否采取一些措施，包括利用人工智能，来阻止中国采取真正恶劣的、危险的行动？如果我们能够在人工智能领域达成任何可核实的协议，就像里根总统过去谈到苏联时所说的，“信任，但要核实”。当我想到中国时，我会说，“不信任，但要核实”。所以，我们能否与中国达成一项可以得到核实的协议？如果能够做到这一点，那将是一项重大成果。
+
+VOA： 关于特朗普政府对台政策，各方一直有所讨论。作为国会众议院台湾连线小组主席，您是否看到台湾政策有什么变化？您是否仍然能看到国会对台湾的跨党派支持？
+
+迪亚兹-巴拉特议员： 我很高兴你提到了国会对台湾的态度。我们必须记住，美国与台湾之间的这种特殊关系，很大程度上建立在美国国会与台湾的关系之上。卡特政府时期，卡特总统——我不知道该说这是他的智慧，还是缺乏智慧——实际上与台湾断绝了外交关系，并承认了共产主义中国。顺便说一句，当时台湾这个盟友只提前大约两个小时才得到通知。国会随后以两党合作的方式介入。此后，国会一直以非常强有力的两党合作方式发挥领导作用，充分认识到台湾的重要性。
+
+台湾是民主制，是美国的盟友，同时拥有强劲而充满活力的经济和民主制度。因此，这样的关系，这种特殊关系始于国会，而这一点从未改变。国会内部确实存在很多党派分歧，但在台湾问题上，两党一直拥有非常强有力的支持。我认为，这种两党支持是我们必须继续保持的重要基础。
+
+VOA： 议员先生，谢谢您。我们今天的访谈到这边就结束了。非常感谢您抽空接受美国之音采访。
+
+> 原文出處：[特习会前VOA专访共和党议员迪亚兹-巴拉特谈美中AI对话：“不信任，但要核实”](https://www.voachinese.com/a/voa-interview-gop-lawmaker-d%C3%ADaz-balart-20260923/8203457.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 习近平缺席联大专赴华盛顿，北京凸显对美关系优先
+
+*2026-09-22 20:18*
+
+华盛顿 —
+
+在世界各国领导人本周齐聚纽约参加第81届联合国大会高级别会议周时，中国国家主席习近平将不会出席一般性辩论，而是前往华盛顿与美国总统特朗普举行峰会。中国政府星期二(9月22日)宣布，中国国家副主席韩正将代表中国赴纽约出席联大一般性辩论。
+
+这一安排凸显出北京同时运作的两个外交层次：韩正在联合国继续宣传中国对多边主义、发展和全球治理的立场，而习近平本人则把最高层外交重心放在处理对北京最具战略影响的双边关系--美中关系。
+
+中国外交部说，韩正将于9月24日至26日赴纽约出席第81届联合国大会一般性辩论。他还将参加由中国主办的“全球发展倡议提出五周年高级别对话会”，并会见联合国秘书长、第81届联大主席以及有关国家领导人。
+
+联合国第81届大会一般性辩论星期二开幕，将持续至9月28日。今年的议程包括中东和乌克兰战争、人工智能全球治理、气候变化以及联合国自身面临的财政和制度压力。
+
+习近平则将于9月23日至25日对美国进行国事访问，并与唐纳德·特朗普(Donald Trump)总统举行两人今年第二次面对面会晤。中国外交部称，两位领导人将就美中关系以及国际问题深入交换意见。
+
+两位领导人将讨论的议题预计包括贸易、供应链、人工智能、稀土和关键矿产、伊朗以及台湾等一系列直接影响美中战略竞争的问题。
+
+美国重新审视多边体系
+
+习近平缺席联大的背景之一，是美国政府本身也正在重新评估与联合国以及其他国际机构的关系。
+
+特朗普总统今年1月下令美国退出66个国际组织和机制，其中包括31个联合国实体。白宫称，这些机构中的一些已经不再服务美国国家利益、安全、经济繁荣或主权，美国政府因此将减少参与和资金支持。
+
+特朗普政府的政策并不是完全退出联合国，而是要求美国参与国际组织时更加直接地服务国家利益。白宫此前表示，特朗普政府正在重新配置资源，并减少对其认为低效或与美国政策目标不符的机构的支持。
+
+这种调整也在华盛顿引发另一个政策问题：如果美国减少对部分国际组织的投入，中国是否会利用由此出现的空间，扩大其在联合国体系内的影响力。
+
+美国国家亚洲研究局(NBR)中国研究杰出研究员纳德吉·罗兰(Nadège Rolland)认为，北京确实希望利用联合国推进自身外交目标，但这不意味着中国要摧毁现有体系。
+
+“中国不一定希望看到联合国体系、国际体系以及其机构崩溃，”她告诉美国之音(VOA)。但她认为，北京并不同意支撑这些机构的部分规范和价值，希望这些规范被“取代、削弱或者以不同方式塑造”。
+
+她用一个比喻形容这种策略：国际机构的“外墙”可以继续存在，但内部的“家具和墙纸”可能逐渐被替换，使它们更多反映中国共产党自身的价值和利益。
+
+“大国是关键，多边是平台”
+
+习近平没有前往纽约，而是选择华盛顿，在罗兰看来，与北京长期以来的外交优先次序高度一致。
+
+她指出，中国自2002年中共十六大以来，外交政策通常按照四个层次来表述：“大国是关键、周边是首要、发展中国家是基础、多边是重要舞台。”
+
+按照这一逻辑，罗兰说，北京最重要的关系仍然是大国关系。
+
+“北京实际上是在说，最具决定性的关系是在大国层面，”她告诉美国之音，“而多边主义只是一个工具。它是一个平台，但不是最终目标。”
+
+她说，如果习近平必须在一个多边外交平台和直接处理中国最关键的大国关系之间进行选择，那么选择华盛顿并不意外。
+
+“目前排在最前面的优先事项，就是管理与华盛顿的关系，”罗兰说。
+
+中国仍在扩大联合国影响力
+
+与此同时，韩正赴纽约显示，中国并没有因为习近平缺席而放弃联合国平台。
+
+北京近年来持续推动全球发展倡议、全球安全倡议、全球文明倡议和全球治理倡议，并试图扩大这些概念在发展中国家和国际组织中的接受度。
+
+罗兰将这些不同倡议称为“同一只手上的不同手指”。
+
+她说，这些倡议分别涉及发展、安全、治理以及国际规范，但都属于北京提出的“人类命运共同体”总体构想。
+
+“这一‘人类命运共同体’愿景，实际上是中国用来描述一种不同于我们目前所处世界秩序的表述，”她说。
+
+韩正此次参加由中国主办的全球发展倡议高级别活动，也显示北京仍在利用联合国高级别周扩大这些倡议的国际能见度。
+
+全球南方成为重要竞争领域
+
+中国尤其重视在联合国争取发展中国家的支持。
+
+罗兰认为，北京的外交叙事在一些全球南方国家产生吸引力，既与中国长期投资基础设施有关，也与其合作模式有关。
+
+中国通常不会像一些西方政府那样，把透明度、政治改革、问责制或人权改善作为合作条件。
+
+“中国与这些国家合作时，并不要求政治改变，也不要求透明度、问责制，或者要求这些国家改变处理人权问题的方式，”罗兰说。
+
+她说，对部分发展中国家政府来说，这意味着与中国合作的国内政治成本相对较低。
+
+这一趋势也是美国政府关注中国全球影响力的重要背景。华盛顿近年来越来越强调，中国在基础设施、关键矿产、技术标准以及国际机构中的活动不仅具有商业意义，也可能产生长期战略影响。
+
+但发展中国家与北京加强关系并不一定意味着接受中国的全部政治主张。罗兰指出，一些国家同时利用中国提供的投资和合作项目，提高自己与美国和其他西方国家谈判时的筹码。
+
+中国会不会填补美国留下的空间？
+
+对于美国减少参与部分国际机构是否意味着中国会填补空缺，两位接受美国之音采访的专家都认为，情况没有这么简单。
+
+罗兰说，中国希望扩大国际地位和制度影响力，但并不一定愿意承担与之相应的财政和政治成本。
+
+“中国想要地位，却不想承担成本，比如财政成本或者责任，”她说，把这种做法称为一种“低成本获得国际地位”的方式。
+
+她同时指出，中国近年来的确向国际机构派遣更多专业人员，并试图影响这些机构的原则、价值和活动方向。
+
+但中国“并不一定会在这些机构里取代美国，至少不会一对一地取代美国，也不会继续持有美国过去所坚持的相同原则和价值”，她说。
+
+国际危机组织(International Crisis Group)联合国事务主任理查德·高恩(Richard Gowan)则进一步提醒，不应把中国影响力增长直接解释为北京准备“接管联合国”。
+
+高恩在给美国之音的书面回复中说，中国今年在联合国“采取了相当低调的姿态”。
+
+他说，北京知道习近平访问华盛顿会获得更多关注，而且自特朗普重返白宫以来，中国一直避免制造自己准备取代美国成为联合国主导力量的印象。
+
+这种谨慎“一方面是为了避免冒犯特朗普，另一方面也是因为北京不愿承担管理这个全球性组织的责任”，高恩说。
+
+台湾仍是联合国争议的重要案例
+
+联合国大会高级别周也通常是台湾展开国际参与外交的重要时期。
+
+北京长期把1971年联合国大会第2758号决议作为反对台湾以国家身份参加联合国及相关机构的依据。
+
+美国政府则公开反对把这项决议解释为已经决定台湾政治地位。美国和一些其他国家近年来则认为，第2758号决议解决的是“中国在联合国的代表权”问题，并未决定台湾的最终政治地位，也不应被扩大解释为完全排除台湾参与国际组织的依据。
+
+罗兰认为，第2758号决议争议是一个观察中国如何利用国际机构服务其地缘政治目标的典型案例。
+
+“这是一个非常好的案例，可以看到中国如何利用这些国际机构，主要服务自身地缘政治目标，”她说。
+
+她说，北京对国际制度的支持具有明显选择性，在制度运作有利于中国时积极利用，而在结果与中国利益发生冲突时则可能质疑其合法性。
+
+专家：真正需要观察的是华盛顿
+
+韩正赴纽约、习近平赴华盛顿，使中国本周的外交优先顺序更加清晰。
+
+北京依然重视联合国这个可以扩大对发展中国家影响、推广全球倡议和塑造国际规则的平台，但中国最高领导人的外交资源被投入到与美国的直接谈判。
+
+高恩认为，华盛顿一些有关中国即将全面控制联合国的担忧被夸大了。
+
+“美国政治人物一直担心中国会接管联合国，但这基本上是一种华盛顿式的执念，与现实的联系有限，”他说。
+
+他说，中国随着经济和全球影响力上升，自然会在联合国获得更多权力，并希望在与全球发展相关、符合自身利益的联合国机构中增加影响力。
+
+“但它并不想统治联合国，”高恩说。
+
+因此，在判断中国本周外交战略时，高恩认为，最值得关注的并不是韩正在纽约的一举一动。
+
+“我会更多关注特朗普-习近平双边峰会，而不是中国在联合国的表现，”他说。
+
+“中国在联合国自然会获得越来越多的影响力，因为它在世界上的影响力正在增加，”高恩说，“但并不存在一些美国分析人士所担忧的那种宏大的中国总体计划，要接管联合国。”
+
+罗兰则从另一个角度解释了同样的外交选择。
+
+对北京而言，她说，“多边主义只是一个工具。它是一个平台，但不是最终目标。”
+
+而当习近平必须决定本周到底要出现在哪里时，北京把最重要的关系放在了华盛顿。
+
+> 原文出處：[习近平缺席联大专赴华盛顿，北京凸显对美关系优先](https://www.voachinese.com/a/xi-skips-un-general-debate-for-washington-summit-as-china-pursues-two-track-diplomacy-2020922/8202892.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 特朗普总统在联合国大会演讲，重点表述伊朗、联合国改革和西半球问题
+
+*2026-09-22 18:54*
+
+Powered by Translate
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+
+下一页
+
+关闭 上一页 下一页
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/president-trump-addresses-un-general-assembly-with-focus-on-iran-un-reform-western-hemisphere-20260922/8202958.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+
+特朗普总统在联合国大会演讲，重点表述伊朗、联合国改革和西半球问题
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+VOA快讯
+
+中国时间 22:25 2026年12月13日 星期日
+
+* 美国之音
+
+2026年9月23日 02:54
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd4608ede-00d5-477d-8358-9a2631aa869f_w1023_r1_s.jpg&q=75" alt="Image 9: 唐纳德·特朗普总统在联合国总部举行的联合国大会上发表演讲。（2026年9月22日）"></div><p align="center"><em>Image 9: 唐纳德·特朗普总统在联合国总部举行的联合国大会上发表演讲。（2026年9月22日）</em></p>
+
+唐纳德·特朗普总统在联合国总部举行的联合国大会上发表演讲。（2026年9月22日）
+
+唐纳德·特朗普(Donald Trump)总统对世界领导人说，美国必须对伊朗采取行动，以阻止这个政权“疯狂地研发核炸弹”，并表示是他决定打击伊朗，而其他世界领导人仍然在犹豫不决。
+
+特朗普总统星期二(9月22日)在纽约联合国大会上说，他相信美国将在美国中期选举后与伊朗达成一项结束中东冲突的协议，同时警告伊朗，选举结果不会改变他阻止伊朗获得核武器能力的决心。
+
+除了伊朗问题外，演讲还涵盖美国为结束俄罗斯和乌克兰之间的战争所做的努力、加沙问题、其政府针对西半球贩毒集团采取的措施以及联合国改革。
+
+关于伊朗问题，特朗普说，他上任后给了伊朗领导人一个机会，开启了谈判，并提出“以全面的经济合作换取他们结束核计划和支持恐怖主义”。
+
+他说，“但他们拒绝了。那是一个很大的错误。”
+
+他说，这个政权已经制造出能够打击欧洲的导弹，并说这个政权的目标是“利用常规弹道导弹的掩护，疯狂地研制出核武器”。
+
+特朗普说，“如果他们得逞，那个邪恶的政权就可以永远肆意散播恐怖和死亡。”
+
+总统指出，在美伊两国6月达成结束冲突的临时协议后，伊朗政权违反了协议，对民用船只实施了“公然的恐怖主义行为”。
+
+由于美伊谈判陷入僵局，霍尔木兹海峡危机持续不断，特朗普说他需要做出一个“重大决定”。
+
+他问道，“是否会与伊朗达成协议，让他们重建家园，建立一个比以往任何时候都更加强大的国家，或许成为中东乃至世界上最强大的国家之一？还是我应该迅速消灭伊斯兰共和国，不给他们再次杀戮和摧毁人民和国家的机会？”
+
+他敦促世界各国领导人与美国一道向伊朗施压，并在经济上孤立伊朗。
+
+他说，“我呼吁所有国家与我们一道，对伊朗实施全面的经济孤立，直到他们停止袭击商船、放弃核野心并停止支持恐怖主义为止。”
+
+关于加沙问题，特朗普重点介绍了他的20点加沙和平计划的第一阶段，这个阶段停止了战争，并促成了从哈马斯恐怖组织手中释放人质。特朗普还说，美国希望看到乌克兰和俄罗斯之间致命战争的结束，他重申这场战争每月造成数万人死亡。
+
+特朗普说，委内瑞拉——美国军方今年早些时候推翻了该国前领导人尼古拉斯·马杜罗(Nicholas Maduro)——“证明美国将不再允许任何针对美国的威胁在西半球任何地方存在。”
+
+他说，“如有必要，我们将动用无可匹敌的军事力量来捍卫美国的重大国家利益，”他并称赞其政府打击贩毒集团的措施，包括将它们列为外国恐怖组织，以及使用空中打击来阻止它们。
+
+他说，“这些贩毒集团是西半球的伊斯兰国组织(ISIS)——绝非善类。他们是与文明为敌的敌人，将谋杀、强奸、酷刑和敲诈勒索作为恐怖手段。”
+
+谈到古巴，这个自特朗普上任以来一直是美国重点关注的国家时，他说国务卿马尔科·卢比奥(Marco Rubio)正在负责与这个岛国进行谈判。
+
+他说，“我的政府也在寻求从根本上改变古巴的局势，古巴的共产主义政权正面临巨大的压力——这是他们有史以来面临的最大压力。”
+
+他并说，“它正以前所未有的方式失败，而且它注定会失败。”这番言论导致古巴常驻联合国代表团走出会议厅。
+
+特朗普发表讲话之际，白宫正在大力宣传作为美国在联合国改革努力的一部分而实施的削减成本措施。
+
+他说，联合国拥有“更大的潜力”，但“必须停止强加那些没人选举过的全球主义官僚的极左议程。”
+
+他说，“没有全球政府，只要我还是总统，就不会有全球课税。”
+
+他还批评了国际刑事法院，称其为“失控的”机构。他说不会允许美国军人受到法院调查，并呼吁法院成员退出这个法院。
+
+与此同时，将于年底卸任的联合国秘书长安东尼奥·古特雷斯(Antonio Guterres)在特朗普总统发表讲话之前发表讲话，捍卫联合国的作用。
+
+古特雷斯说，联合国仍然至关重要，他呼吁对联合国安理会进行改革，称改革应反映当今形势。
+
+他说，“世界不需要一个软弱的联合国。世界需要一个足够强大的联合国来面对世界的现状，并有足够的决心去建设一个理想的世界。”
+
+古特雷斯还呼吁通过多边努力解决全球性挑战。
+
+他说，“仅靠军事力量无法确保和平。仅靠经济力量无法维持稳定，仅靠技术力量也无法保障安全。一个网络化的多极世界能够为更加平衡和具有代表性的全球问题解决创造条件。”
+
+打印
+
+This item is part of
+
+* #### 美国总统特朗普第81届联合国大会讲话(同声传译) * #### 特别报道：美国总统特朗普第81届联大演说(同声传译) * #### 特朗普总统与泽连斯基纽约会晤前夕，俄罗斯空袭乌克兰导致五人死亡 * #### 卢比奥：特朗普总统对与伊朗领导人会面“持开放态度” * #### 特习峰会前，卢比奥会晤日韩外长表达对台支持
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 Original text
 
@@ -3752,19 +5518,927 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-> 原文出處：[此页没有内容。](https://www.voachinese.com/web/20261009045528/https://www.voachinese.com/a/death-toll-in-drc-ebola-outbreak-tops-1-700-as-health-officials-seek-to-bolster-response-20260804/8182531.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[特朗普总统在联合国大会演讲，重点表述伊朗、联合国改革和西半球问题](https://www.voachinese.com/a/president-trump-addresses-un-general-assembly-with-focus-on-iran-un-reform-western-hemisphere-20260922/8202958.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 特朗普总统与泽连斯基纽约会晤前夕，俄罗斯空袭乌克兰导致五人死亡
+
+*2026-09-22 17:02*
+
+Powered by Translate
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+
+下一页
+
+关闭 上一页 下一页
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/russian-strikes-kill-five-in-ukraine-ahead-of-trump-zelenskyy-meeting-in-new-york-20260922/8202900.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+
+特朗普总统与泽连斯基纽约会晤前夕，俄罗斯空袭乌克兰导致五人死亡
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+VOA快讯
+
+中国时间 22:26 2026年12月13日 星期日
+
+* 美国之音
+
+2026年9月23日 01:02
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe0f2ae71-b3dc-4804-97df-0d209e0bc2a1_cx0_cy10_cw0_w1023_r1_s.jpg&q=75" alt="Image 9: 资料照片：美国总统唐纳德·特朗普和乌克兰总统弗拉基米尔·泽连斯基在佛罗里达州棕榈滩海湖俱乐部会晤后举行联合记者会。(2025年12月28日)"></div><p align="center"><em>Image 9: 资料照片：美国总统唐纳德·特朗普和乌克兰总统弗拉基米尔·泽连斯基在佛罗里达州棕榈滩海湖俱乐部会晤后举行联合记者会。(2025年12月28日)</em></p>
+
+资料照片：美国总统唐纳德·特朗普和乌克兰总统弗拉基米尔·泽连斯基在佛罗里达州棕榈滩海湖俱乐部会晤后举行联合记者会。(2025年12月28日)
+
+乌克兰官员星期二(9月22日)表示，俄罗斯使用导弹和无人机连夜轰炸乌克兰，造成五人死亡。与此同时，乌克兰总统弗拉基米尔·泽连斯基(Volodymyr Zelenskyy)准备在纽约联合国大会期间会见美国总统唐纳德·特朗普(Donald Trump)。
+
+会谈定于星期二晚些时候在联合国大会的间隙举行。泽连斯基在社交媒体上表示，他向美国参议员们通报了他打算向特朗普提出的缓解紧张局势的建议。俄罗斯总统弗拉基米尔·普京(Vladimir Putin)不会出席。
+
+美国国务卿马尔科·卢比奥(Marco Rubio)在会前接受福克斯新闻(Fox News)采访时表示，特朗普“一直想结束这场战争”，同时也提到了乌克兰的立场，即他们必须应对“每天晚上发射到基辅、击中平民的导弹。”
+
+“这对双方都带来伤害，我们想尽一切办法让它结束，”卢比奥说。“俄罗斯正承受着巨大损失……每星期有数千名士兵死亡，当然，乌克兰也面临猛烈攻势。”他还表示，华盛顿担心“与美国有关的船只、美国的石油供应，可能被乌克兰锁定--可能不是故意的，但仍然成为目标”，他补充说，“我们不能让这种事发生。”
+
+泽连斯基表示，乌克兰愿意减缓打击行动，如果俄罗斯也采取同样行动。他星期一在X上写道：“乌克兰的能源部门、关键基础设施以及我们的食品出口必须不再成为俄罗斯的目标，这将促使我们采取相应的缓和措施。”
+
+特朗普上星期表示双方都同意停止打击能源设施，但攻击仍在继续。俄罗斯表示，只有在西方首先解除能源制裁的情况下，它才会接受这样的停火。
+
+法国总统埃马纽埃尔·马克龙(Emmanuel Macron)星期二在社交媒体上表示，法国将向乌克兰提供更多雷达来保护其电网，并称他已与特朗普就暂停针对能源设施的袭击以及对黑海地区的袭击“暂停”一事进行了讨论。
+
+据乌克兰最大钢管生产商Interpipe公司称，俄军对该公司位于第聂伯罗的一处设施发动导弹袭击，造成四人死亡。警方称，在北部苏梅州，一名妇女被无人机击中身亡。在基辅，一栋五层公寓楼部分被毁。
+
+乌克兰总理谢尔盖·科雷茨基(Sergii Koretskyi)在电报(Telegram)平台上表示，有13个地区和首都遭到袭击，他声称俄罗斯“故意针对企业、农场、仓库、铁路、能源设施和住宅建筑”。乌克兰空军表示，俄罗斯发射了212架无人机以及弹道导弹、巡航导弹和反舰导弹。
+
+乌克兰军方表示，他们的部队袭击了位于俄罗斯萨马拉(地区的库伊比舍夫炼油厂，以及位于乌法的一个炼油厂，距离边境超过1300公里。萨马拉州州长维亚切斯拉夫·费多里谢夫(Vyacheslav Fedorishchev)在电报上表示，袭击导致一人死亡，四人受伤。俄罗斯国防部称，他们在一夜之间击落了297架乌克兰无人机。
+
+俄罗斯和乌克兰的小麦出口占全球约30%，大部分通过黑海运输。不过，智库卡内基欧洲的托马斯·德·沃尔(Thomas de Waal)在星期二的一份报告中表示，针对航运的袭击导致这两个国家上个月的农产品出口量减少了三分之二。
+
+打印
+
+This item is part of
+
+* #### 各国领导人齐聚联合国大会之际，特朗普称俄罗斯已失去对柴油行业的控制 * #### 俄罗斯举行首次战时议会选举，乌克兰平民在俄军空袭中丧生 * #### 新闻解析：国会一项全面制裁法案将进一步施加对俄罗斯的经济压力 * #### 众院通过俄伊制裁法案，最高100%二级关税授权，中国或首当其冲 * #### 美国众议院通过俄罗斯制裁法案几小时后，俄罗斯对乌克兰发动袭击
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
+
+> 原文出處：[特朗普总统与泽连斯基纽约会晤前夕，俄罗斯空袭乌克兰导致五人死亡](https://www.voachinese.com/a/russian-strikes-kill-five-in-ukraine-ahead-of-trump-zelenskyy-meeting-in-new-york-20260922/8202900.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 无国界记者组织：中国输出信息控制模式，意图塑造“世界好伙伴”形象
+
+*2026-09-21 13:29*
+
+一份最新报告显示，中国领导人习近平2012年上台之后，不仅压制了国内的异议，将媒体作为国家的喉舌机器，更试图将这一套体系输出全球。报告指出，北京实施一项以“媒体外交”为核心的全球影响力战略，旨在放大其叙事，边缘化与中共政权利益相悖的信息。
+
+无国界记者组织(RSF)星期一(9月21日)发布《宣传监测》(Propoganda Monitor)报告，揭露中国透过不同策略，对外输出威权主义的信息控制模式，用以取代新闻业。
+
+白奥兰：中国宣传机器压制一切有关中国的信息
+
+在习近平的领导下，加强中国的国际传播已成为一项优先事项。2021年5月，习近平正式提出要构建“具有鲜明中国特色的战略传播体系”。
+
+这一系列互补策略包括：内容共享协议、利用海外华文媒体、以设备换取审查、使用当地语言传播、透过大使馆向外国媒体施压、培训计划与媒体峰会、跨国镇压、宣传者与网红、投资与广告、放大立场相近的宣传。
+
+该报告作者、RSF亚太区倡议经理白奥兰(Aleksandra Bielakowska)向美国之音表示，上述策略依据不同国家地区媒体生态，调整出不同组合方式，总体而言应视为一个庞大宣传机器，其目的是建立所谓的“新世界媒体秩序”。
+
+“我认为这台宣传机器只有一个主要目标，那就是压制一切关于中国的信息，只把中国描绘成外部世界的好伙伴。同时，中国政府压制独立声音，侵犯人权，并试图以此为基础建构这种模式。”她说道。
+
+“中国传媒计划”执行长班志远(David Bandurski)以书面方式向美国之音表示，中国在影响全球舆论方面采取的是一种非常全面、以机会为导向的方式，“宣传”只是其中的一小部分。最重要的是去理解中国的战略目标，以及这些目标是否会随着时间和地域的变化而跟著作出修正。
+
+《宣传监测》报告指出，中国对内宣传赞扬国家统一、稳定、经济发展、社会秩序、共产党的合法性。对外则将自己塑造成发展中国家的捍卫者，西方主导地位的替代方案，以及经济和技术现代化的典范。
+
+在这一套叙事之下，中共政权得以掩盖其侵犯人权的行为，而新疆维吾尔自治区和西藏自治区更是彻底沦为“资讯黑洞”。
+
+新疆、西藏沦为“资讯黑洞”
+
+外籍记者若要前往新疆，往往会受到极大的压力，以及当局的严密监视、骚扰和恐吓。根据驻华外国记者协会(FCCC)2025年度报告，前往新疆的记者中，有61%的人经历过某种形式的干预、限制或骚扰；在同一年度，没有任何一名受访的记者成功获得在西藏进行报导的许可。
+
+截至2026年8月31日，没有任何独立媒体被允许进入受西藏-尼泊尔边境致命洪灾影响的地区。相较于尼泊尔官方持续上修死亡及失踪人数逾7千人，西藏一侧的伤亡人数似乎被严重低估，而报道权限仅限于中国官方媒体。
+
+对新疆与西藏实施资讯封锁之际，中国又大力推行精心策划的媒体访问。2026年6月，中国官方媒体CGTN报道称，来自19个国家的28名记者组成的新闻代表团，完成了为期一周的新疆之旅，重点关注“当地经济发展、文化遗产、生态保护和对外开放”。
+
+这一类只宣扬中国软实力、回避敏感议题的访问团，近年来同时招揽外籍网红，甚至面向一般民众。
+
+邀网红游新疆 洗白新疆故事
+
+2024年起，多名台湾网红接连发布新疆旅游视频，他们不约而同在镜头前质问“集中营在哪里？维吾尔族语哪有消失？”，最后指向“外媒乱报”的结论。
+
+台媒《天下杂志》报道，即便台湾官方禁止旅行社组团赴中国，但是去年赴中国旅游人次仍有320万，而新疆旅游团更是在老年人群体中风行。
+
+台北市立大学通识教育中心助理教授洪浦钊接受美国之音采访表示，如果是由中国官媒自己来替新疆做洗白宣传，台湾人一看就知道这是政治宣传、共产党的宣传。所以中国反向操作，让台湾人过来看新疆样貌、让台湾人回去讲新疆故事。
+
+他说：“当台湾人、台湾社会看到的是自己熟悉的、平常在网路上看到的这些网红，他用他的第一视角来跟你讲说，这我亲眼看到的、这我亲眼见到的、这我听到的等等，然后去阐述出来，反而让台湾的观众他就会比较能够接受。简单讲，中国借用的是网红跟观众之间，本来就存在的一个信任。”
+
+台湾陆委会副主委梁文杰曾表示，这一波对于“新疆美好叙事”的宣传，确实有人在背后大做文章，意图要“洗白”新疆的人权纪录。
+
+中国叙事渗透西方大语言模型
+
+随着生成式人工智能的兴起，标志着中国对资讯控制和宣传方式进入了一个新阶段。
+
+无国界记者在2025年的一项调查中发现，包括DeepSeek、Ernie和Qwen在内的几款指标中国大型语言模型，在其回复中融入了政治审查机制和官方认可的叙事。当被问及包括天安门事件、新疆和台湾在内的政治敏感问题时，中国聊天机器人倾向拒绝回答，不然就是回应与官方叙事高度吻合。
+
+“人工智能已经是许多新战略传播清晰可见的关键领域之一。”长期研究中国传播的班志远说，准确理解中国共产党的全球传播野心至关重要。
+
+更令人担忧的是，习近平所渴望的“中国叙事”已经超越国界，渗透到ChatGPT、Claude 和 Gemini等西方聊天机器人的最新版本中。
+
+俄勒冈大学社会学助理教授汉娜·韦特(Hannah Waight)分析道，中国官方媒体决定了叙事方向，进而干扰资讯环境，而像OpenAI和Anthropic这样的公司决定从互联网上获取所有这些数据，将其视为语言和知识的中立储存库，并以此训练他们的模型。
+
+在从资讯源头就被渗透的情况下，西方模型输出结果更加亲向中国叙事，尤其是使用中文向模型提出问题，比起英文或其他语言，会得到更有利于中国政府及领导人的回应。
+
+韦特指出，没有证据显示中国官方刻意将其叙事渗透西方大语言模型，因为大部分训练资料是在这些模型出现之前就已经完成收集。然而这条路径的出现，确实有可能驱使北京当局，更加主动渗透全球多数人所倚赖的西方模型。
+
+> 原文出處：[无国界记者组织：中国输出信息控制模式，意图塑造“世界好伙伴”形象](https://www.voachinese.com/a/reporters-without-borders-china-exports-its-information-control-model-in-an-attempt-to-protray-china-as-world-good-partner-20260921/8202344.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 世界各国领导人齐聚纽约，共同应对全球紧张局势、冲突、海上袭击和人口流离
+
+*2026-09-18 21:57*
+
+Powered by Translate
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+
+下一页
+
+关闭 上一页 下一页
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/world-leaders-gather-in-new-york-amid-global-tension-conflicts-maritime-attacks-and-displacement-20260918/8201607.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+
+世界各国领导人齐聚纽约，共同应对全球紧张局势、冲突、海上袭击和人口流离
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+VOA快讯
+
+中国时间 22:26 2026年12月13日 星期日
+
+* 美国之音
+
+2026年9月19日 05:57
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F756ad8f4-7318-4c3a-8daa-cbd3a2cb7ae9_w1023_r1_s.jpg&q=75" alt="Image 9: 资料照片：联合国秘书长安东尼奥·古特雷斯在联合国总部举行的联合国大会第80届会议上发表讲话，高级别周由此拉开帷幕。（2025年9月22日）"></div><p align="center"><em>Image 9: 资料照片：联合国秘书长安东尼奥·古特雷斯在联合国总部举行的联合国大会第80届会议上发表讲话，高级别周由此拉开帷幕。（2025年9月22日）</em></p>
+
+资料照片：联合国秘书长安东尼奥·古特雷斯在联合国总部举行的联合国大会第80届会议上发表讲话，高级别周由此拉开帷幕。（2025年9月22日）
+
+全球领导人齐聚纽约，出席联合国大会第81届会议。这正值美国与伊朗在中东的冲突、海上航运遭受袭击、全球能源价格上涨以及冲突导致的人口流离失所等重大危机之际。
+
+乌克兰与俄罗斯之间的战争仍在继续，与伊朗结盟的胡塞武装与沙特领导的联盟支持的也门政府之间的新冲突，在地缘政治紧张局势的背景下，成为最新的热点地区。
+
+联合国下星期会议的正式议程包括气候变化、疫情防范、海平面上升和反对种族主义等议题。
+
+预计还将讨论到2030年实现联合国17项可持续发展目标的进展目标。
+
+联合国说，在打击贫困、消除饥饿、提供优质教育、促进健康、实现性别平等和发展清洁能源等优先事项中，只有36%的目标正在按计划进行或取得了轻微进展。联合国说，近一半目标的进展过慢，15%的目标实际出现了倒退。
+
+今年的会议将以“重建信任，管理变革：一个为所有人带来实效的联合国”为主题，新当选的联大主席、孟加拉国外交部长哈利勒·拉赫曼(Khalilur Rahman)将在一年任期内主持会议。
+
+联合国表示，近130位国家元首和政府首脑将亲自出席9月22日至28日为时一个星期的高级别辩论，向世界传达他们的信息。
+
+唐纳德·特朗普(Donald Trump)总统将于9月22日高级别辩论的第一天发表讲话。美国国务院说，美国在本次会议期间将““致力于实现一个明确的目标：通过和平带来繁荣，让联合国‘回归本源’”。
+
+卢比奥国务卿将与特朗普总统共同倡导联合国回归其维护国际和平与安全、同时尊重国家主权的核心使命。
+
+国务院表示，“这意味着联合国应将国际和平与安全置于首位，尊重会员国的主权，取得可衡量的成果，并对受托管理的资源负责，”
+
+在与美国的冲突中，伊朗总统马苏德·佩泽希齐扬(Masoud Pezeshkian)率领伊朗代表团出席会议，预计将于9月23日在大会上讲话。
+
+以色列总理本杰明·内塔尼亚胡(Benjamin Netanyahu)将在第二天讲话。
+
+联合国大会星期四投票通过一项决议，允许巴勒斯坦权力机构主席马哈茂德·阿巴斯(Mahmoud Abbas)或其他高级代表提交预先录制的声明。
+
+大会说，此次决议投票是在美国决定拒绝向巴勒斯坦代表发放签证和撤销签证之后进行的。
+
+星期三，美国国务院宣布拒绝向巴勒斯坦解放组织(PLO)和巴勒斯坦民族权力机构(PA)官员发放签证，指责他们破坏了此前支持地区和平努力的承诺。
+
+巴勒斯坦常驻联合国代表团谴责延长对巴勒斯坦官员入境签证限制的决定。
+
+冲突引发的流离失所问题是全球领导人预计将重点关注的议题之一。也门不断升级的冲突已导致几万人流离失所，而苏丹残酷的内战仍在继续，流离失所人数最多，2023年4月以来已达1400万人。
+
+在下星期举行高级别辩论之前，联合国安理会星期五(9月18日)对八位联合国秘书长候选人进行了非正式投票，这八位候选人将角逐接替将在2026年12月31日卸任的现任秘书长安东尼奥·古特雷斯(Antonio Guterres)的职位。
+
+下一任秘书长的人选不会在本届会议上决定，但预计各国将发表声明，阐明他们认为什么样的秘书长才能帮助联合国渡过这个动荡的时期。
+
+在星期五联合国安理会15个成员进行的非正式投票中，领导联合国贸易和发展会议的哥斯达黎加前副总统蕾韦卡·格林斯潘(Rebeca Grynspan)以九张“鼓励”票位居榜首，圭亚那前外交部长兼常驻联合国代表卡罗琳·罗德里格斯—伯基特(Carolyn Rodrigues-Birkett)以八张“鼓励”票位居第二。乌干达外交官、前联合国副秘书长奥拉拉·奥通努(Olara Otunnu)、国际原子能机构总干事、阿根廷人拉斐尔·格罗西(Rafael Grossi)和前塞内加尔总统麦基·萨勒(Macky Sal)均获得五张“鼓励”票。
+
+这是第三次非正式投票，罗德里格斯在8月21日的第二次投票中获胜，格林斯潘在7月30日的第一次投票中获胜。
+
+其他候选人包括厄瓜多尔的伊沃内·巴基(Ivonne A-Baki)、智利的米歇尔·巴切莱特·赫里亚(Michelle Bachelet Jeria)和厄瓜多尔的玛丽亚·费尔南达·埃斯皮诺萨·加尔塞斯(María Fernanda Espinosa Garcés)。
+
+打印
+
+This item is part of
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
+
+> 原文出處：[世界各国领导人齐聚纽约，共同应对全球紧张局势、冲突、海上袭击和人口流离](https://www.voachinese.com/a/world-leaders-gather-in-new-york-amid-global-tension-conflicts-maritime-attacks-and-displacement-20260918/8201607.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 印度斡旋金砖峰会催生《新德里宣言》 印中关系回暖但进展有限
+
+*2026-09-14 14:14*
+
+Powered by Translate
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 3: Google Translate"></div><p align="center"><em>Image 3: Google Translate</em></p>
+
+下一页
+
+关闭 上一页 下一页
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 4: 请稍等"></div><p align="center"><em>Image 4: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/india-mediates-brics-warming-with-china-with-limited-progress-20260914/8197882.html" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 9: site logo"></div><p align="center"><em>Image 9: site logo</em></p>
+
+印度斡旋金砖峰会催生《新德里宣言》 印中关系回暖但进展有限
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+VOA快讯
+
+中国时间 22:25 2026年12月13日 星期日
+
+* 杨安
+
+2026年9月14日 22:14
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F159f5463-6eea-402e-df1b-08df0f463ee3_cx0_cy9_cw0_w1023_r1_s.jpg&q=75" alt="Image 10: 印度总理纳伦德拉·莫迪、俄罗斯总统弗拉基米尔·普京、中国国家主席习近平和伊朗总统马苏德·佩泽什基安2026年9月12日在印度新德里出席金砖国家峰会。"></div><p align="center"><em>Image 10: 印度总理纳伦德拉·莫迪、俄罗斯总统弗拉基米尔·普京、中国国家主席习近平和伊朗总统马苏德·佩泽什基安2026年9月12日在印度新德里出席金砖国家峰会。</em></p>
+
+印度总理纳伦德拉·莫迪、俄罗斯总统弗拉基米尔·普京、中国国家主席习近平和伊朗总统马苏德·佩泽什基安2026年9月12日在印度新德里出席金砖国家峰会。
+
+台北 — 为期两天的新德里金砖集团峰会星期天(9月13日)落幕。主办国印度展现调和鼎鼐功夫，不仅催生出中东战争交战方都能接受的峰会宣言，也守住金砖集团非西方、但不反西方的定位。
+
+第18次金砖峰会发布《新德里宣言》，呼吁中东地区保持最大程度的克制，避免采取可能恶化局势的行动。
+
+中东战争无疑是本次金砖国家领导人峰会最受关注的议题。扩员之后的金砖集团，内部分歧也伴随而来。《新德里宣言》能够顺利产出，被分析人士视为印度在外交上的重大成果。
+
+2024年成为金砖会员国的伊朗，以及阿联酋与沙特阿拉伯，在这场中东战争站在对立面。
+
+宣言不点名美以 伊朗作出让步
+
+印度席夫南达大学副教授郑嘉宾(Jabin Thomas Jacob)接受美国之音采访时表示，在全球局势如此严峻的情况下，印度能够把这些国家聚集到一个平台上，这件事本身就是一种成就。
+
+5月的金砖国家外长会议上，伊朗坚持谴责美以打击其核设施与基础设施，阿联酋则要求“对等谴责”伊朗对波斯湾邻国的无差别打击，最终难以产生联合宣言。
+
+台湾清华大学印度中心主任方天赐向美国之音表示：“(印度)成功的处理掉伊朗跟阿联之间的争议，所以能够有联合声明的产生。因为之前外长会议的时候是没办法产出联合声明的，那这次他们等于是协调成功。这个对主办国来讲，算是一个蛮重要的一个任务，然后印度也算是完成这个任务。”
+
+Video Player is loading.
+
+播放
+
+Current Time 0:00
+
+Loaded: 0%
+
+Duration-:-
+
+Stream Type直播
+
+音量
+
+更换播放源
+
+This is a modal window.
+
+The media could not be loaded, either because the server or network failed or because the format is not supported.
+
+Beginning of dialog window. Escape will cancel and close the window.
+
+Text Color Opacity Text Background Color Opacity Caption Area Background Color Opacity
+
+Font Size Text Edge Style Font Family
+
+Reset Done
+
+Close Modal Dialog End of dialog window.
+
+嵌入 分享
+
+作者 美国之音中文网
+
+代码已经复制到剪贴板。
+
+网址已复制到剪贴板
+
+* * *
+
+* * *
+
+没有媒体可用资源
+
+下载
+
+* 64 kbps | MP3
+
+弹出播放器
+
+金砖国家包含反美色彩强烈的伊朗、中国、俄罗斯，以及相对与美国亲近的阿联酋和沙特。
+
+淡江大学国际事务与战略研究所助理教授林筱甄通过书面方式向美国之音表示，虽然中国在金砖拥有最大的结构性影响力，却仍无法单方面决定集团方向。
+
+分析人士说，印度在这次峰会中一方面让伊朗有外交空间，另一方面又避免把金砖集团推向直接与美国对抗的位置。
+
+《新德里宣言》以相对中性的用词表达对中东地区紧张情势的关切，同时谴责针对民用基础设施和核设施的攻击。
+
+该宣言虽被视为间接批美国和以色列，但不把话说白即是为各方保留余地，也是向美国总统唐纳德·特朗普(Donald Trump)示好的信号。
+
+印度总理纳伦德拉·莫迪(Narendra Modi)在峰会致词强调，金砖不会抗衡西方。
+
+金砖集团不反西方
+
+印度学者郑嘉宾指出，印度一直在缓和措辞，避免金砖国家变成反西方组织。
+
+他举例说，印度没有谈到去美元化或金砖国家单一货币。它主要谈论的是各国央行之间的互通性，以及尝试推出央行数位货币等等；但即使是这些内容也没有在金砖国家最终成果文件中提及。
+
+方天赐认为，对印度而言，金砖国家是一个非西方的集团，只不过非西方，不代表要反西方。
+
+林筱甄则指出，《新德里宣言》反对单边制裁、次级制裁、关税壁垒及碳边境调整措施，表面上接近俄罗斯与中国的语言。实际上，印度借金砖削弱西方的垄断，也借制度规则限制中国的支配。
+
+习近平睽违七年访问印度 印中关系乍暖还寒
+
+逐步回稳的印中关系堪称金砖峰会场外的最大焦点。中国国家主席习近平睽违七年之后，再次造访新德里与莫迪展开双边会谈。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F6fe0e39b-1118-431e-9282-9538d5d74302_w250_r1_s.jpg&q=75" alt="Image 11: 这张由印度新闻信息局(PIB)于2026年9月12日发布的宣传照片显示，印度总理纳伦德拉·莫迪与中国国家主席习近平在双边会晤期间握手。"></div><p align="center"><em>Image 11: 这张由印度新闻信息局(PIB)于2026年9月12日发布的宣传照片显示，印度总理纳伦德拉·莫迪与中国国家主席习近平在双边会晤期间握手。</em></p>
+
+这张由印度新闻信息局(PIB)于2026年9月12日发布的宣传照片显示，印度总理纳伦德拉·莫迪与中国国家主席习近平在双边会晤期间握手。
+
+中方称两国领导人坦诚深入交换意见，就中印要做伙伴达成重要共识。印方则称两国应从战略和长远角度看待双边关系，分歧不应演变为争端。
+
+印度和中国长期存在边界争议。2020年，两国在边境线上爆发多起冲突，双方士兵都有伤亡。
+
+尽管双方都有着稳定关系并进一步发展的意图，但是两国对于如何处理边界争议的序位却依旧没共识。
+
+方天赐分析，中方认为可同时处理边界问题跟其他双边关系，不要让边界争议阻碍其他领域关系发展；印方却认为，边界问题是中印关系的基础，赋予边界问题更大重要性。由于两国目前都以发展为优先目标，因此较务实的做法是暗争但不明斗。
+
+他说：“中印关系在回暖，但是还是偶尔会感到一丝寒意。就是因为他们两边之间是缺乏互信，这一次的会面，坦白讲虽然说莫迪很多次，刻意都是拉着习近平的手，可是光靠这个领导人这样子的会面，还是不足以重建双边的互信。”
+
+* 64 kbps | MP3
+
+林筱甄直言，印中讨论边境稳定、贸易失衡、市场准入与供应链脆弱性。这是双方恢复接触后的进一步稳定化，但不代表结构性竞争已经消失。
+
+郑嘉宾也说，印中显然正处于某种程度的缓和状态，两国关系似乎正缓慢地重回正轨，但端看这次领导人会晤并没有取得太多进展。
+
+他表示，中国其实更看重本月稍晚登场的美中峰会。即便金砖机制并未被导向明确反美的一方，习近平的计划仍是借由出席金砖峰会以及与莫迪的会晤，向美国传递中国并不孤独的信号。
+
+郑嘉宾告诉美国之音：“他(习近平)已经很久没有出国访问了，而他突然决定前往比什凯克、埃及、印度，参加上合峰会、金砖峰会。现在他还要访问美国。显然，他是在试图向美国发出一些讯号。他想确保美国明白，中国在世界各地都有朋友和支持。”
+
+* 64 kbps | MP3
+
+打印
+
+This item is part of
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
+
+> 原文出處：[印度斡旋金砖峰会催生《新德里宣言》 印中关系回暖但进展有限](https://www.voachinese.com/a/india-mediates-brics-warming-with-china-with-limited-progress-20260914/8197882.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 霍尔木兹海峡伊朗货轮遇袭，胡塞武装扩大战事，加剧全球对石油断供的忧虑
+
+*2026-09-13 16:16*
+
+Powered by Translate
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+
+下一页
+
+关闭 上一页 下一页
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/strike-on-iranian-cargo-ship-in-strait-of-hormuz-kills-1-say-iranian-media-20260913/8197581.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+
+霍尔木兹海峡伊朗货轮遇袭，胡塞武装扩大战事，加剧全球对石油断供的忧虑
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+VOA快讯
+
+中国时间 22:25 2026年12月13日 星期日
+
+* 美国之音
+
+2026年9月14日 00:16
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F08769a48-d122-49ac-99ed-742412cffed7_w1023_r1_s.jpg&q=75" alt="Image 9: 资料照片：在伊朗南部港口城市阿巴斯港外海，一名男子在海湾水域涉水，背景中可见船只正通过霍尔木兹海峡。（2026年9月7日）"></div><p align="center"><em>Image 9: 资料照片：在伊朗南部港口城市阿巴斯港外海，一名男子在海湾水域涉水，背景中可见船只正通过霍尔木兹海峡。（2026年9月7日）</em></p>
+
+资料照片：在伊朗南部港口城市阿巴斯港外海，一名男子在海湾水域涉水，背景中可见船只正通过霍尔木兹海峡。（2026年9月7日）
+
+一艘伊朗货轮星期天（9月13日）清晨在霍尔木兹海峡的格什姆岛附近遇袭。仅仅在前一天，德黑兰还计划向该地区各国通报其在当地管理航运交通的一些备受争议的举措。
+
+根据伊朗官方媒体的报道，此次货轮遇袭导致一人死亡，四人受伤。过去一周以来，受到伊朗支持的也门胡塞反政府武装攻占了红海曼德海峡的一座岛屿并且控制了也门红海几乎整个海岸线，从而让该地区航运面临更大的威胁和风险。而伊朗货轮遇袭，又再次将人们的目光引向了霍尔木兹海峡。
+
+伊朗官方通讯社伊通社(IRNA)援引格什姆岛行政长官的话说，星期天发生的袭击是“恐怖主义敌人”所为。美军尚未对此发表评论。美军此前在封锁伊朗港口期间曾打击过悬挂伊朗国旗的船只，但目前正面临伊朗向美舰发射弹道导弹所带来的新威胁。
+
+美联社援引英国海上贸易行动办公室(UKMTO)报告称，一艘船只在通过霍尔海峡时遭抛射物击中，不过尚不清楚这是否是指同一事件。该机构表示，船上发生了火灾，当地有关部门正在疏散船上人员。
+
+格什姆岛距离伊朗港口城市阿巴斯港约22公里，是伊朗行使对霍尔木兹海峡控制权的关键所在。
+
+美伊冲突已经持续超过半年，而在货轮遇袭前几个小时，伊朗政府仍保持强硬姿态。
+
+伊朗总统马苏德·佩泽希齐扬(Masoud Pezeshkian)在社交媒体上发文称，“我们的人民不会屈服于恐吓。伊朗绝不投降。”
+
+在伊朗货轮遇袭的前一天，德黑兰表示，地区国家外长将于周一在阿曼举行会议，讨论伊朗与霍尔木兹海峡对岸的阿曼为管理该海峡航运所做的努力。
+
+此次会议将地区关注的焦点重新引向霍尔木兹海峡。此前不久，胡塞武装沿着也门红海海岸线南下攻城掠地，给全球航运的这条关键替代航线添加了新的压力和威胁。
+
+尽管胡塞武装声称无意与美国开战，其目标仅限于支持也门政府的邻国沙特阿拉伯，但市场对此持谨慎态度，国际油价也再次上涨。
+
+路透社援引沙特阿拉伯官媒报道说，沙特南部吉赞省遭到胡塞武装袭击，导致房屋和清真寺受损。沙特公布了一些视频，并称这是胡塞武装发动的最新一轮跨境袭击造成的破坏。胡塞武装则声称还袭击了邻近省份的一处沙特军事基地。
+
+沙特南部城市自上周以来频繁拉响警报，上周五，源自伊拉克亲伊朗民兵组织的无人机袭击了沙特横跨阿拉伯半岛、全长1200公里的东西向输油管道，导致其被关闭。该管道是绕过霍尔木兹海峡、输送中东石油至全球市场的主要通道。
+
+美联社指出，霍尔木兹海峡的商船通行量依然处于低位，因为针对该海域的袭击仍在持续。在美国和以色列于2月底发动针对伊朗的袭击之前，这里曾被视为一条关键的国际航道。尽管海峡目前面临遭袭风险，美军仍在协助和引导船只沿阿曼海岸航行，并坚称大量石油正由此顺利运出。
+
+目前仅有伊拉克通过其官方通讯社公开证实将派代表出席将于星期一在阿曼召开的会议。目前尚不清楚还有哪些国家会参加。巴林已表示不会出席，理由是它与德黑兰之间没有外交关系。
+
+自从美以与伊朗的冲突爆发以来，德黑兰一直有意对过往船只收取通行费。伊朗表示，进入波斯湾的航线将经过伊朗领海，而出港航线则将部分经过伊朗领海、部分经过阿曼领海。
+
+但德黑兰声称，与阿曼就该海峡达成协议并不意味着它将向航运开放。伊朗总统星期六在新德里接受印度“今日印度”电视台(India Today TV)采访时表示，只有在美国解除封锁的前提下，这条水道才会开放。
+
+过去几个月以来，海湾多个国家一直遭受伊朗的袭击，而德黑兰声称，这些袭击的目标是部署在海湾国家领土上的美军军事设施。该地区对此次会议抱有一定乐观情绪，希望海湾国家能借此机会，针对一场并非由其挑起的战争采取集体应对行动。
+
+专注于伊朗经济的智库“Bourse & Bazaar基金会”负责人埃斯凡迪亚尔·巴特曼格利吉(Esfandyar Batmanghelidj)在社交媒体上表示，“阿曼希望，通过展示这份已获得相当程度地区支持的协议，能迫使特朗普政府认识到，该海峡的未来将由地区国家来决定。”
+
+打印
+
+This item is part of
+
+* #### 中央司令部：自9月1日美舰遭袭以来，已有10艘伊朗油轮被摧毁 * #### 美军在海军舰艇遭导弹瞄准后打击了三艘伊朗油轮 * #### 伊拉克紧急调查沙特阿拉伯一条关键输油管道遭源自伊拉克的无人机袭击事件 * #### 胡塞武装在曼德海峡沿岸攻城略地后，美国务院发言人告诉VOA：美国正与地区盟友协调也门和红海安全问题 * #### 胡塞武装夺取也门整个红海海岸线，美国和联合国敦促其停止进攻 * #### 也门胡塞武装攻占关键的港口城镇
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
+
+> 原文出處：[霍尔木兹海峡伊朗货轮遇袭，胡塞武装扩大战事，加剧全球对石油断供的忧虑](https://www.voachinese.com/a/strike-on-iranian-cargo-ship-in-strait-of-hormuz-kills-1-say-iranian-media-20260913/8197581.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 新德里金砖峰会看什么？中东冲突、去美元化、是否反美和回温的印中关系
+
+*2026-09-12 01:12*
+
+台北 —
+
+第18次金砖国家峰会星期六(9月12日)在印度新德里登场，在中东冲突阴影垄罩下，这场包括冲突相关国家的高峰会恐怕难以避免分歧；而中国国家主席习近平在2020年中印边境冲突后首次访问印度，显示两国关系有望进一步改善。
+
+中东冲突恐成重要议题
+
+在美伊冲突近期升温，伊朗持续打击周遭国家美军基地之际，伊朗总统马苏德·佩泽希齐扬(Masoud Pezeshkian)星期五抵达新德里出席金砖国家会议。
+
+与此同时，媒体报道，阿联酋阿布扎比王储将率团出席本届金砖国家领导人峰会 与金砖国家在金融、能源、投资领域贸易总额达3120亿美元。另外，沙特阿拉伯派出了高级别外交官员--沙特外交大臣费萨尔·本·法尔汉亲王(Prince Faisal bin Farhan Al Saud)出席本次峰会。 沙特和阿联酋受到美伊冲突的波及。
+
+成立于2009年的金砖国家，创始成员国包括中国、俄罗斯、印度、巴西、南非。经过两次扩员，目前有11个成员国。伊朗、沙特和阿联酋都是在金砖国家2024年扩员后新加入了正式成员国。
+
+台湾清华大学印度中心主任方天赐接受美国之音采访时表示，峰会主办方印度最担心的就是联合宣言要怎么处理中东问题。
+
+在今年5月的金砖国家外长会议上，伊朗与阿联酋争锋相对，最终未能达成联合声明的共识，只能由印度发表主席声明。伊朗外长阿巴斯·阿拉格齐(Abbas Araghchi)在会上公开指责阿联酋直接参与针对伊朗的军事行动，称其在冲突爆发伊始不仅没有谴责，还允许使用其领土和为美以对伊军事打击提供支持。而阿联酋代表当场强硬否认所有指控，并反指伊朗对其发动了数千次导弹与无人机攻击。
+
+美国政治学者、政治风险研究和咨询公司欧亚集团(Eurasia Group)的创始人兼总裁伊恩·布雷默(Ian Bremmer)星期五在《时代》周刊撰文说，核心问题是峰会的最终公报将如何处理战争问题。最近举行的上海合作组织峰会在发表的最终文件中，含蓄地批评了美国和以色列。“我们将拭目以待，看看阿联酋代表团是否会允许德里方面使用类似的措辞。”
+
+印度金尔德全球大学国际事务学院副教授潘孟吉(Manoj Kumar Panigrahi)认为，如何对中东战争作出表态自然是峰会观察重点，不过超过半年的战争推升全球油价与通膨，而金砖国家成员又都是受影响最深的新兴经济体，“石油”是怎样都绕不开的议题。
+
+去美元化? 印中俄各有盘算
+
+至于与石油深度绑定的美元，在尝试推动去美元化金砖国家中也会是讨论重点。
+
+潘孟吉告诉美国之音:“首要议题是石油。印尼、中国、印度，对吧？他们都需要石油。如果没有石油，他们就会感到痛苦。其次是摆脱对美元的依赖。”
+
+金砖组织鼓励成员国贸易以本币结算，被视为“去美元化”进程。美国总统唐纳德·特朗普(Donald Trump)警告任何试图“去美元化”的国家都将面临关税，同时向美国市场说再见。
+
+克里姆林宫发言人德米特里·佩斯科夫(Dmitry Peskov)虽然在金砖峰会前夕对媒体表示，俄罗斯并不寻求推动“去美元化”，却也透露俄国与金砖国家的交易已有九成采用本币结算。
+
+方天赐指出，俄罗斯和中国有推动“去美元化”的动机，尤其因为俄乌战争被制裁的莫斯科，更对此有强烈需求。不过在金砖国家内部比较不反美的成员国，对“去美元化”不置可否。
+
+他说:“那印度它也是有点保留，因为印度认为说去美元化之后，你要用什么来代替?如果是变成所谓人民币或其他的，印度不会接受。这次他们谈的，就是说希望用改成所谓本币去做交易。”
+
+彭博通讯社9月10日报导，印度倾向推动成员国央行数位货币(CBDC)互联，做为跨境贸易结算的替代方案，但不太可能签署统一支付结算网路。
+
+观察人士分析，随着俄罗斯因为战争开销而沦为中国附庸的角色，该机制内现在最具话语权的自然是印度和中国。
+
+印中争夺全球南方
+
+新德里尼赫鲁大学中国研究教授谢钢(Srikanth Kondapalli)9月7日在由南亚外国记者具乐部召开的研讨会上表示，对中国而言，中国希望将金砖国家定义为一个对抗西方的单边主义和保护主义的组织。他又说，金砖国家的扩张将更有利于中国而非其他国家。
+
+台湾淡江大学国际事务与战略研究所助理教授林筱甄指出，作为东道主的印度总理纳伦德拉·莫迪(Narendra Modi)希望借由主办金砖峰会的机会，获取更大话语权。
+
+林筱甄向美国之音表示:“他可以展示，印度是一个‘全球南方’的意见的领导者，这可能是第一。那再来就是说他防止这个金砖直接由中国单方面去定义，以后金砖的政治的走向。”
+
+中印领导人都自诩为“全球南方”的领导角色，同时也是“全球南方”的可靠伙伴。
+
+印度学者潘孟吉坦言，两国价值观不同，政府体制不同，看待事物的方式也不同，不过中国作为世界上最大货品贸易经济体，在金砖国家体系内的影响力可能更胜印度。
+
+林筱甄认为，中印不论是在“全球南方”或金砖国家体系都存在明显较劲意味，而印度若不想被中国占据话语权，可以试着在粮食、能源、发展融资等议题着力。
+
+方天赐则指出，随着这一届特朗普政府冷处理美印关系，以及俄罗斯更加依赖中国，“全球南方”是新德里现在必须深化关系的对象。
+
+林筱甄说，现阶段的俄罗斯比中印都更需要金砖机制，一来作为西方制度以外的替代方案，二来证明莫斯科没有被孤立于国际舞台之外。
+
+印度会继续淡化金砖内部反美的色彩？
+
+从最初寻求提高新兴经济体在全球治理中的话语权，到如今推动金融和国际治理体系多元化，金砖国家的合作正日益被视为挑战美国主导全球秩序的一股力量。
+
+但分析人士说，过去金砖内部的任何反美言论都会被印度消化掉，但由于美国和印度关系最近的疏远，今年可能有所不同。
+
+台湾清华大学印度中心主任方天赐说：“过去金砖会议，如果要用这个所谓反美的言论的话，之前其实印度都会希望把它淡化掉，所以在中东问题，看不到太多这个金砖国家会议严厉谴责美方。那我觉得这次倒是可以观察一下，反美的言论会不会比较大一点。”
+
+台湾淡江大学的林筱甄说，印度致力于外交多角化，新德里需要趁这次金砖会议调整战略动态平衡，尤其是和中俄的关系。
+
+莫迪和俄罗斯总统弗拉基米尔·普京(Vladimir Putin)在金砖峰会正式召开前已经会晤；莫迪也预计将和习近平举办双边会谈。
+
+不过林筱甄又说，印度还是会去展示，自身可以同时经营西方体系与非西方体系的能力。
+
+不过，欧亚集团的布雷默在《时代》杂志的 文章 中说，作为东道主，印度希望此次峰会在不激怒美国的前提下取得尽可能多的成果。印度始终重视与华盛顿关系的稳定，尤其将其视为制衡中国在亚洲及其他地区日益增长的影响力的重要手段。
+
+他说，金砖创始国印度、中国、俄罗斯和巴西的联盟并不十分紧密，这限制了该集团的野心。他还说一个分裂的金砖对美国构不成威胁。
+
+> 原文出處：[新德里金砖峰会看什么？中东冲突、去美元化、是否反美和回温的印中关系](https://www.voachinese.com/a/brics-summit-preview-20260911/8196997.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
 ### 中央司令部：美国的海上封锁切断了伊朗350亿美元的石油收入
 
-*2026-12-10 18:52｜美国之音*
+*2026-12-10 18:52*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261211032008im_%2Fhttps%3A%2Fgdb.voanews.com%2F3f1f73ff-2c2b-4bbe-be93-e0b1404d3bd9_w250_r1_s.jpg&q=75" alt="资料照片：美国中央司令部司令、海军上将布拉德·库珀在美国国会山出席众议院军事委员会的一场工作会议，会议议题为“大中东及非洲地区的美国军事态势与国家安全挑战”。（2026年5月19日）"></div><p align="center"><em>资料照片：美国中央司令部司令、海军上将布拉德·库珀在美国国会山出席众议院军事委员会的一场工作会议，会议议题为“大中东及非洲地区的美国军事态势与国家安全挑战”。（2026年5月19日）</em></p>
+Powered by Translate
 
-美国在中东地区的最高军事指挥官星期四(12月10日)说，美国对伊朗实施的海上封锁已导致伊朗军方损失了350多亿美元的收入，较10月份报告的250亿美元有大幅增加。 布拉德·库珀(Brad Cooper)海军上将说，伊朗正在筹备2027年的预算，其中石油收入为“零”；此外，一家服务于伊朗伊斯兰革命卫队(IRGC)的国有银行已于两星期前倒闭；美国中央司令部(CENTCOM)仍在继续执行大约五个月前重新实施的封锁措施。 他在一份行动通报中说，“中央司令部正协助美国政府系统性地瓦解伊朗伊斯兰革命卫队资助恐怖主义、重建武器工厂以及补充军事力量的能力。” 他还说，美军已保护了4500多艘途经霍尔木兹海峡航线的船只，确保这些航线“没有水雷”；自夏天以来，美军还协助海湾国家出口了20多亿桶原油，“包括最近几星期创纪录的出口量”。 伊朗通过调解方向美国提出了七点建议，要求美国解除封锁，以换取伊朗重开霍尔木兹海峡，并就其核计划进行谈判。这个建议遭到美国的拒绝。 美国官员近几个星期说，在美国施压行动下，伊朗经济所承受的压力日益加剧，因此不必恢复对德黑兰的军事打击。 唐纳德·特朗普(Donald Trump)总统星期三拒绝从与伊朗的冲突中撤出美军。即将在1月初取得国会两院多数席位的民主党议员已提议停止为针对伊朗的进攻性行动提供资金。民主党议员说，与伊朗的冲突并未获得国会授权；白宫同时指出，美军目前并未参与实际的敌对行动。 特朗普总统在真相社交(Truth Social)上写道，“我们正处于赢得对伊朗这场战争的过程中，而民主党人却要求我们撤回军队、直接放弃，”“但我们不能这样做，因为伊朗绝不能拥有核武器，他们也不会拥有！” 另外，特朗普星期三暗示，有可能针对伊朗核设施发动新一轮打击。 他在一场庆祝光明节(Hanukkah)的活动上说，“我们彻底摧毁了伊朗的核计划。我们清除了他们的武器。我们还打击了一些之前被认为无法触及的设施。或许还有一个目标需要我们去处理：‘镐头’(Pickaxe)，‘镐头山’(Pickaxe Mountain)。” 伊朗领导人警告，针对其国家的新一轮袭击将引发严厉回应。 美国国务卿马尔科·卢比奥(Marco Rubio)星期三说，任何允许伊朗政权在国内进行铀浓缩活动的潜在协议，美国都无法接受。 他在年终记者会上对记者说，“我们不希望那些想要美国灭亡的国家具备浓缩铀的能力，”“如果他们确实需要民用核能，他们完全可以获得。而他们执意要进行铀浓缩，恰恰证明他们的企图远不止于民用核能。” 当被问及这是否意味着伊朗不得进行任何铀浓缩活动时，卢比奥说，“这是美国的一贯政策。” 国际原子能机构总干事拉斐尔·格罗西(Rafael Grossi)星期三说，伊朗外交部长阿巴斯·阿拉格奇(Abbas Araghchi)已经“很长时间”没有与他沟通了。 格罗西星期三在华盛顿特区举行的阿斯彭安全论坛(Aspen Security Forum)活动上说，“我们失去了对许多重要事项的掌控，首先就是高浓缩铀的库存--共计440公斤。这属于我们所称的‘直接使用’材料，意味着它可被用于研制核武器。” 国际原子能机构说，在2025年6月以色列与伊朗之间爆发的12天战争期间，这个机构失去了对伊朗浓缩核材料的追踪。 伊朗坚称其核计划是和平的，且用于民用目的。 伊朗总统马苏德·佩泽希齐扬(Masoud Pezeshkian)9月份在联合国说，“伊朗不接受核技术被少数几方垄断……我们明确表示，既不要核武器，也不应限制发展新的和平用途核技术。” 特朗普总统誓言阻止伊朗获取核武器，并断言，如果伊朗政权有机会，它早就已经动用核武器了。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
-標籤：美国、经济·金融·贸易、中东、军事、每日要闻
+下一页
+
+关闭 上一页 下一页
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/centcom-says-us-naval-blockade-cut-off-35-billion-in-iranian-oil-revenue-20261210/8233470.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+
+中央司令部：美国的海上封锁切断了伊朗350亿美元的石油收入
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+VOA快讯
+
+中国时间 22:23 2026年12月13日 星期日
+
+* 美国之音
+
+2026年12月11日 02:52
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F3f1f73ff-2c2b-4bbe-be93-e0b1404d3bd9_w1023_r1_s.jpg&q=75" alt="Image 9: 资料照片：美国中央司令部司令、海军上将布拉德·库珀在美国国会山出席众议院军事委员会的一场工作会议，会议议题为“大中东及非洲地区的美国军事态势与国家安全挑战”。（2026年5月19日）"></div><p align="center"><em>Image 9: 资料照片：美国中央司令部司令、海军上将布拉德·库珀在美国国会山出席众议院军事委员会的一场工作会议，会议议题为“大中东及非洲地区的美国军事态势与国家安全挑战”。（2026年5月19日）</em></p>
+
+资料照片：美国中央司令部司令、海军上将布拉德·库珀在美国国会山出席众议院军事委员会的一场工作会议，会议议题为“大中东及非洲地区的美国军事态势与国家安全挑战”。（2026年5月19日）
+
+美国在中东地区的最高军事指挥官星期四(12月10日)说，美国对伊朗实施的海上封锁已导致伊朗军方损失了350多亿美元的收入，较10月份报告的250亿美元有大幅增加。
+
+布拉德·库珀(Brad Cooper)海军上将说，伊朗正在筹备2027年的预算，其中石油收入为“零”；此外，一家服务于伊朗伊斯兰革命卫队(IRGC)的国有银行已于两星期前倒闭；美国中央司令部(CENTCOM)仍在继续执行大约五个月前重新实施的封锁措施。
+
+他在一份行动通报中说，“中央司令部正协助美国政府系统性地瓦解伊朗伊斯兰革命卫队资助恐怖主义、重建武器工厂以及补充军事力量的能力。”
+
+他还说，美军已保护了4500多艘途经霍尔木兹海峡航线的船只，确保这些航线“没有水雷”；自夏天以来，美军还协助海湾国家出口了20多亿桶原油，“包括最近几星期创纪录的出口量”。
+
+伊朗通过调解方向美国提出了七点建议，要求美国解除封锁，以换取伊朗重开霍尔木兹海峡，并就其核计划进行谈判。这个建议遭到美国的拒绝。
+
+美国官员近几个星期说，在美国施压行动下，伊朗经济所承受的压力日益加剧，因此不必恢复对德黑兰的军事打击。
+
+唐纳德·特朗普(Donald Trump)总统星期三拒绝从与伊朗的冲突中撤出美军。即将在1月初取得国会两院多数席位的民主党议员已提议停止为针对伊朗的进攻性行动提供资金。民主党议员说，与伊朗的冲突并未获得国会授权；白宫同时指出，美军目前并未参与实际的敌对行动。
+
+特朗普总统在真相社交(Truth Social)上写道，“我们正处于赢得对伊朗这场战争的过程中，而民主党人却要求我们撤回军队、直接放弃，”“但我们不能这样做，因为伊朗绝不能拥有核武器，他们也不会拥有！”
+
+另外，特朗普星期三暗示，有可能针对伊朗核设施发动新一轮打击。
+
+他在一场庆祝光明节(Hanukkah)的活动上说，“我们彻底摧毁了伊朗的核计划。我们清除了他们的武器。我们还打击了一些之前被认为无法触及的设施。或许还有一个目标需要我们去处理：‘镐头’(Pickaxe)，‘镐头山’(Pickaxe Mountain)。”
+
+伊朗领导人警告，针对其国家的新一轮袭击将引发严厉回应。
+
+美国国务卿马尔科·卢比奥(Marco Rubio)星期三说，任何允许伊朗政权在国内进行铀浓缩活动的潜在协议，美国都无法接受。
+
+他在年终记者会上对记者说，“我们不希望那些想要美国灭亡的国家具备浓缩铀的能力，”“如果他们确实需要民用核能，他们完全可以获得。而他们执意要进行铀浓缩，恰恰证明他们的企图远不止于民用核能。”
+
+当被问及这是否意味着伊朗不得进行任何铀浓缩活动时，卢比奥说，“这是美国的一贯政策。”
+
+国际原子能机构总干事拉斐尔·格罗西(Rafael Grossi)星期三说，伊朗外交部长阿巴斯·阿拉格奇(Abbas Araghchi)已经“很长时间”没有与他沟通了。
+
+格罗西星期三在华盛顿特区举行的阿斯彭安全论坛(Aspen Security Forum)活动上说，“我们失去了对许多重要事项的掌控，首先就是高浓缩铀的库存--共计440公斤。这属于我们所称的‘直接使用’材料，意味着它可被用于研制核武器。”
+
+国际原子能机构说，在2025年6月以色列与伊朗之间爆发的12天战争期间，这个机构失去了对伊朗浓缩核材料的追踪。
+
+伊朗坚称其核计划是和平的，且用于民用目的。
+
+伊朗总统马苏德·佩泽希齐扬(Masoud Pezeshkian)9月份在联合国说，“伊朗不接受核技术被少数几方垄断……我们明确表示，既不要核武器，也不应限制发展新的和平用途核技术。”
+
+特朗普总统誓言阻止伊朗获取核武器，并断言，如果伊朗政权有机会，它早就已经动用核武器了。
+
+打印
+
+This item is part of
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
 
 > 原文出處：[中央司令部：美国的海上封锁切断了伊朗350亿美元的石油收入](https://www.voachinese.com/a/centcom-says-us-naval-blockade-cut-off-35-billion-in-iranian-oil-revenue-20261210/8233470.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -3772,19 +6446,121 @@ Your feedback will be used to help improve Google Translate
 ---
 ### 卢比奥告诉VOA：美国与伊朗人民“没有争端”，批评德黑兰的政策
 
-*2026-12-09 23:03｜美国之音*
+*2026-12-09 23:03*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261210050704im_%2Fhttps%3A%2Fgdb.voanews.com%2F878fe033-c1aa-4ab9-862d-c35386550a6c_cx0_cy1_cw0_w250_r1_s.jpg&q=75" alt="美国国务卿马尔科·卢比奥在位于华盛顿特区的美国国务院举行的年终新闻发布会上向媒体发表讲话。(2026年12月9日)"></div><p align="center"><em>美国国务卿马尔科·卢比奥在位于华盛顿特区的美国国务院举行的年终新闻发布会上向媒体发表讲话。(2026年12月9日)</em></p>
+Powered by Translate
 
-美国国务卿马尔科·卢比奥(Marco Rubio)星期三对美国之音波斯语部表示，华盛顿“与伊朗人民没有争端”。他将伊朗人民与该国执政当局区分开来，并强调伊朗当局正试图破坏地区稳定。 卢比奥在美国国务院举行的年终记者会上回答美国之音提问时说：“我们支持伊朗人民。我们支持他们。我们与伊朗人民没有争端。”
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
-他补充说：“我们有争端的是一个试图输出其所谓革命、破坏地区稳定的教士政权。” 卢比奥还说，在美国旨在从经济上孤立德黑兰的制裁行动下，伊朗经济陷入严重困境，而且每况愈下。他表示，这些制裁并非针对伊朗人民。 在同一场记者会上，卢比奥表示，俄罗斯与乌克兰的战争“很快结束”的可能性很小。他说，人们应当做好这场冲突在未来两三个星期后仍将持续的准备。 卢比奥说：“我们都应当有这样的预期：一场持续了将近五年的战争，眼下还没有到即将解决的时候。” 乌克兰总统弗拉基米尔·泽连斯基(Volodymyr Zelenskyy)近日表示，唐纳德·特朗普(Donald Trump)总统不希望乌克兰在对俄战争中获胜。卢比奥对此回应说，这是“不知感恩的言论”，并提到历届美国政府向基辅提供的军事援助。 同时担任特朗普国家安全顾问的卢比奥还谈到一系列美国外交政策和国家安全议题，包括英伟达芯片争议对国家安全的影响、即将在佛罗里达州举行的二十国集团(G20)峰会、对外援助，以及古巴和委内瑞拉的局势前景。
+下一页
+
+关闭 上一页 下一页
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/rubio-tells-voa-us-has-no-quarrel-with-iranian-people-criticizes-tehran-s-policies-20261209/8233068.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+
+卢比奥告诉VOA：美国与伊朗人民“没有争端”，批评德黑兰的政策
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+VOA快讯
+
+中国时间 22:26 2026年12月13日 星期日
+
+* 美国之音
+
+2026年12月10日 07:03
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F878fe033-c1aa-4ab9-862d-c35386550a6c_cx0_cy1_cw0_w1023_r1_s.jpg&q=75" alt="Image 9: 美国国务卿马尔科·卢比奥在位于华盛顿特区的美国国务院举行的年终新闻发布会上向媒体发表讲话。(2026年12月9日)"></div><p align="center"><em>Image 9: 美国国务卿马尔科·卢比奥在位于华盛顿特区的美国国务院举行的年终新闻发布会上向媒体发表讲话。(2026年12月9日)</em></p>
+
+美国国务卿马尔科·卢比奥在位于华盛顿特区的美国国务院举行的年终新闻发布会上向媒体发表讲话。(2026年12月9日)
+
+美国国务卿马尔科·卢比奥(Marco Rubio)星期三对美国之音波斯语部表示，华盛顿“与伊朗人民没有争端”。他将伊朗人民与该国执政当局区分开来，并强调伊朗当局正试图破坏地区稳定。
+
+卢比奥在美国国务院举行的年终记者会上回答美国之音提问时说：“我们支持伊朗人民。我们支持他们。我们与伊朗人民没有争端。”
+
+他补充说：“我们有争端的是一个试图输出其所谓革命、破坏地区稳定的教士政权。”
+
+卢比奥还说，在美国旨在从经济上孤立德黑兰的制裁行动下，伊朗经济陷入严重困境，而且每况愈下。他表示，这些制裁并非针对伊朗人民。
+
+在同一场记者会上，卢比奥表示，俄罗斯与乌克兰的战争“很快结束”的可能性很小。他说，人们应当做好这场冲突在未来两三个星期后仍将持续的准备。
+
+卢比奥说：“我们都应当有这样的预期：一场持续了将近五年的战争，眼下还没有到即将解决的时候。”
+
+乌克兰总统弗拉基米尔·泽连斯基(Volodymyr Zelenskyy)近日表示，唐纳德·特朗普(Donald Trump)总统不希望乌克兰在对俄战争中获胜。卢比奥对此回应说，这是“不知感恩的言论”，并提到历届美国政府向基辅提供的军事援助。
+
+同时担任特朗普国家安全顾问的卢比奥还谈到一系列美国外交政策和国家安全议题，包括英伟达芯片争议对国家安全的影响、即将在佛罗里达州举行的二十国集团(G20)峰会、对外援助，以及古巴和委内瑞拉的局势前景。
 
 这位美国最高外交官举行年终记者会之际，距离二十国集团领导人峰会在迈阿密召开只有几天。特朗普总统和中国国家主席习近平预计将在峰会期间举行两人2026年的最后一次会晤。
 
 谈到即将举行的峰会时，卢比奥说：“我们承认，在一些领域，竞争和摩擦仍在继续。同时，我们希望避免任何可能破坏稳定的事态。”
 
-標籤：美国、经济·金融·贸易、中东、军事、G20峰会、美中峰会
+打印
+
+This item is part of
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
 
 > 原文出處：[卢比奥告诉VOA：美国与伊朗人民“没有争端”，批评德黑兰的政策](https://www.voachinese.com/a/rubio-tells-voa-us-has-no-quarrel-with-iranian-people-criticizes-tehran-s-policies-20261209/8233068.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -3792,11 +6568,65 @@ Your feedback will be used to help improve Google Translate
 ---
 ### 美联储再次上调关键利率25个基点，并表示还可能加息
 
-*2026-12-09 22:39｜美国之音*
+*2026-12-09 22:39*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261210025019im_%2Fhttps%3A%2Fgdb.voanews.com%2F4fbc145d-adc6-419a-109f-08df3f223b28_w250_r1_s.jpg&q=75" alt="美联储主席凯文·沃什宣布将利率上调0.25个百分点。(2026年12月9日)"></div><p align="center"><em>美联储主席凯文·沃什宣布将利率上调0.25个百分点。(2026年12月9日)</em></p>
+Powered by Translate
 
-美国联邦储备委员会星期三(12月9日)宣布今年第二次加息，并暗示2027年可能还会进一步加息。在此之前，美国总统唐纳德·特朗普(Donald Trump)曾敦促美联储理事会降息。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+
+下一页
+
+关闭 上一页 下一页
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/federal-reserve-again-raises-key-interest-rate-by-a-quarter-point-says-more-hikes-likely-20261209/8233065.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+
+美联储再次上调关键利率25个基点，并表示还可能加息
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+VOA快讯
+
+中国时间 22:25 2026年12月13日 星期日
+
+* 美国之音
+
+2026年12月10日 06:39
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4fbc145d-adc6-419a-109f-08df3f223b28_w1023_r1_s.jpg&q=75" alt="Image 9: 美联储主席凯文·沃什宣布将利率上调0.25个百分点。(2026年12月9日)"></div><p align="center"><em>Image 9: 美联储主席凯文·沃什宣布将利率上调0.25个百分点。(2026年12月9日)</em></p>
+
+美联储主席凯文·沃什宣布将利率上调0.25个百分点。(2026年12月9日)
+
+华盛顿 — 美国联邦储备委员会星期三(12月9日)宣布今年第二次加息，并暗示2027年可能还会进一步加息。在此之前，美国总统唐纳德·特朗普(Donald Trump)曾敦促美联储理事会降息。
 
 美联储以12比0的全票通过决议，将利率上调25个基点，也就是0.25个百分点，到4%至4.25%的区间。美联储在一份政策声明中表示，此次加息将有助于通胀“更及时”下降，其措辞与9月份加息时相同。
 
@@ -3810,7 +6640,43 @@ Your feedback will be used to help improve Google Translate
 
 沃什在5月接任美联储主席一职，外界普遍预期他会降低利率。
 
-標籤：美国、经济·金融·贸易、每日要闻
+打印
+
+This item is part of
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 > 原文出處：[美联储再次上调关键利率25个基点，并表示还可能加息](https://www.voachinese.com/a/federal-reserve-again-raises-key-interest-rate-by-a-quarter-point-says-more-hikes-likely-20261209/8233065.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -3924,7 +6790,7 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd46cb880-b88d-4a11-af5f-2b56e7da6b78%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Def9afa80-347f-428b-b12e-015a42ff00ef%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fuk-china-embassy-human-rights-day-rally-20261211%252F8233879.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170273950-37722234%26tw_session_start%3D1%26twpid%3Dtw.1797170273950.686184509102067322%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
@@ -3934,7 +6800,7 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd46cb880-b88d-4a11-af5f-2b56e7da6b78%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Def9afa80-347f-428b-b12e-015a42ff00ef%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fuk-china-embassy-human-rights-day-rally-20261211%252F8233879.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170273950-37722234%26tw_session_start%3D1%26twpid%3Dtw.1797170273950.686184509102067322%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 > 原文出處：[面临压力，伊朗关闭政府办公机构一天以节约能源](https://www.voachinese.com/a/under-pressure-iran-shuts-down-government-offices-for-a-day-to-save-energy-20261209/8233004.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -4078,7 +6944,7 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd46cb880-b88d-4a11-af5f-2b56e7da6b78%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Def9afa80-347f-428b-b12e-015a42ff00ef%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fuk-china-embassy-human-rights-day-rally-20261211%252F8233879.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170273950-37722234%26tw_session_start%3D1%26twpid%3Dtw.1797170273950.686184509102067322%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
@@ -4088,7 +6954,7 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd46cb880-b88d-4a11-af5f-2b56e7da6b78%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Def9afa80-347f-428b-b12e-015a42ff00ef%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fuk-china-embassy-human-rights-day-rally-20261211%252F8233879.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170273950-37722234%26tw_session_start%3D1%26twpid%3Dtw.1797170273950.686184509102067322%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
 > 原文出處：[美国指控三人串谋将英伟达超级智能技术非法转运中国](https://www.voachinese.com/a/us-charges-three-in-scheme-to-divert-nvidia-si-technology-to-china-20261208/8232629.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -4096,9 +6962,59 @@ Your feedback will be used to help improve Google Translate
 ---
 ### 卡塔尔称其天然气运输船在霍尔木兹海峡遇袭是“敌对行为”
 
-*2026-12-08 19:57｜美国之音*
+*2026-12-08 19:57*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208221054im_%2Fhttps%3A%2Fgdb.voanews.com%2Fc2c5aa2b-e65e-4627-0fe4-08df3f223b28_w250_r1_s.jpg&q=75" alt="从阿曼穆桑达姆港望去，霍尔木兹海峡中一艘船只冒出滚滚浓烟。(2026年12月2日)"></div><p align="center"><em>从阿曼穆桑达姆港望去，霍尔木兹海峡中一艘船只冒出滚滚浓烟。(2026年12月2日)</em></p>
+下一页
+
+关闭 上一页 下一页
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 2: 请稍等"></div><p align="center"><em>Image 2: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/qatar-says-hormuz-attack-on-its-gas-tanker-a-hostile-act-20261208/8232582.html" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+VOA快讯
+
+中国时间 22:26 2026年12月13日 星期日
+
+* 美国之音
+
+2026年12月9日 03:57
+
+卡塔尔称其天然气运输船在霍尔木兹海峡遇袭是“敌对行为”
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fc2c5aa2b-e65e-4627-0fe4-08df3f223b28_w250_r1_s.jpg&q=75" alt="Image 8: 从阿曼穆桑达姆港望去，霍尔木兹海峡中一艘船只冒出滚滚浓烟。(2026年12月2日)"></div><p align="center"><em>Image 8: 从阿曼穆桑达姆港望去，霍尔木兹海峡中一艘船只冒出滚滚浓烟。(2026年12月2日)</em></p>
+
+从阿曼穆桑达姆港望去，霍尔木兹海峡中一艘船只冒出滚滚浓烟。(2026年12月2日)
 
 卡塔尔谴责该国一艘天然气运输船在霍尔木兹海峡遭袭，称这是一起“敌对行为”。这是星期一该水道发生的第二起海上事件。
 
@@ -4120,7 +7036,31 @@ Your feedback will be used to help improve Google Translate
 
 伊朗军方声称，许多未经德黑兰许可驶经这些水域的船只触及了水雷。
 
-標籤：美国、经济·金融·贸易、中东、军事、每日要闻
+打印
+
+This item is part of
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
 
 > 原文出處：[卡塔尔称其天然气运输船在霍尔木兹海峡遇袭是“敌对行为”](https://www.voachinese.com/a/qatar-says-hormuz-attack-on-its-gas-tanker-a-hostile-act-20261208/8232582.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -4252,7 +7192,7 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd46cb880-b88d-4a11-af5f-2b56e7da6b78%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Def9afa80-347f-428b-b12e-015a42ff00ef%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fuk-china-embassy-human-rights-day-rally-20261211%252F8233879.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170273950-37722234%26tw_session_start%3D1%26twpid%3Dtw.1797170273950.686184509102067322%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
@@ -4262,7 +7202,7 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd46cb880-b88d-4a11-af5f-2b56e7da6b78%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Def9afa80-347f-428b-b12e-015a42ff00ef%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fuk-china-embassy-human-rights-day-rally-20261211%252F8233879.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170273950-37722234%26tw_session_start%3D1%26twpid%3Dtw.1797170273950.686184509102067322%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 > 原文出處：[贝森特财长：美国将加大对伊朗的经济施压](https://www.voachinese.com/a/secretary-bessent-says-us-economic-pressure-against-iran-to-intensify-20261208/8232572.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -4404,7 +7344,7 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd46cb880-b88d-4a11-af5f-2b56e7da6b78%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Def9afa80-347f-428b-b12e-015a42ff00ef%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fuk-china-embassy-human-rights-day-rally-20261211%252F8233879.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170273950-37722234%26tw_session_start%3D1%26twpid%3Dtw.1797170273950.686184509102067322%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
@@ -4414,7 +7354,7 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd46cb880-b88d-4a11-af5f-2b56e7da6b78%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Def9afa80-347f-428b-b12e-015a42ff00ef%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fuk-china-embassy-human-rights-day-rally-20261211%252F8233879.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170273950-37722234%26tw_session_start%3D1%26twpid%3Dtw.1797170273950.686184509102067322%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
 > 原文出處：[特朗普出席台积电亚利桑那扩厂动土，称美国芯片制造将很快取得全球重要地位](https://www.voachinese.com/a/president-trump-participates-tsmc-groundbreaking-ceremony-20261204/8231318.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -4424,7 +7364,7 @@ Your feedback will be used to help improve Google Translate
 
 *2026-12-04 13:01｜郑裕文*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261205034330im_%2Fhttps%3A%2Fgdb.voanews.com%2F4906a0fa-1050-4c75-a0fa-f6ca0ddffaa4_cx0_cy10_cw0_w250_r1_s.jpg&q=75" alt="资料照片：美国总统唐纳德·特朗普在与超级智能公司高管会面后，在白宫聆听英伟达首席执行官黄仁勋(右)对记者发表讲话。(2026年9月29日)"></div><p align="center"><em>资料照片：美国总统唐纳德·特朗普在与超级智能公司高管会面后，在白宫聆听英伟达首席执行官黄仁勋(右)对记者发表讲话。(2026年9月29日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261205034330im_%2Fhttps%3A%2Fgdb.voanews.com%2F4906a0fa-1050-4c75-a0fa-f6ca0ddffaa4_cx0_cy10_cw0_w250_r1_s.jpg&q=75" alt="资料照片：美国总统唐纳德·特朗普在与超级智能公司高管会面后，在白宫聆听英伟达首席执行官黄仁勋(右)对记者发表讲话。(2026年9月29日)"></div><p align="center"><em>资料照片：美国总统唐纳德·特朗普在与超级智能公司高管会面后，在白宫聆听英伟达首席执行官黄仁勋(右)对记者发表讲话。(2026年9月29日)</em></p>
 
 在英伟达首席执行官黄仁勋本周两度在国会接受议员严厉质询后，美国总统唐纳德·特朗普(Donald Trump)表示，国会共和党人可以放手调查黄仁勋，如果出现新信息，他保留撤回对黄仁勋支持的权利。星期五(12月4日)特朗普出席台积电凤凰城厂动土仪式，黄仁勋是否会同台亮相备受关注。
 
@@ -4494,11 +7434,65 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 ---
 ### 台立委称台日经贸协定或下周签署
 
-*2026-12-03 21:46｜锺辰芳*
+*2026-12-03 21:46*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261209114945im_%2Fhttps%3A%2Fgdb.voanews.com%2F41df9234-fb01-434a-e5d8-08df3f2283ee_cx0_cy8_cw0_w250_r1_s.jpg&q=75" alt="资料照片：参加在台湾台北举行的双十节游行的人士挥舞着台湾及日本的旗帜。(2026年10月10日)"></div><p align="center"><em>资料照片：参加在台湾台北举行的双十节游行的人士挥舞着台湾及日本的旗帜。(2026年10月10日)</em></p>
+Powered by Translate
 
-台湾行政院星期四(12月3日)表示，日本是台湾重要的经贸伙伴，台湾将继续拓展双方的互利合作。此前一天，一名民进党籍立法委员说，台湾和日本可能在下星期签署一项经贸协定。行政院没有证实这一时间表。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+
+下一页
+
+关闭 上一页 下一页
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/taiwan-and-japan-could-sign-comprehensive-trade-agreement-as-early-as-next-week-20261203/8230883.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+
+台立委称台日经贸协定或下周签署
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+VOA快讯
+
+中国时间 22:26 2026年12月13日 星期日
+
+* 锺辰芳
+
+2026年12月4日 05:46
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F41df9234-fb01-434a-e5d8-08df3f2283ee_cx0_cy8_cw0_w1023_r1_s.jpg&q=75" alt="Image 9: 资料照片：参加在台湾台北举行的双十节游行的人士挥舞着台湾及日本的旗帜。(2026年10月10日)"></div><p align="center"><em>Image 9: 资料照片：参加在台湾台北举行的双十节游行的人士挥舞着台湾及日本的旗帜。(2026年10月10日)</em></p>
+
+资料照片：参加在台湾台北举行的双十节游行的人士挥舞着台湾及日本的旗帜。(2026年10月10日)
+
+华盛顿 — 台湾行政院星期四(12月3日)表示，日本是台湾重要的经贸伙伴，台湾将继续拓展双方的互利合作。此前一天，一名民进党籍立法委员说，台湾和日本可能在下星期签署一项经贸协定。行政院没有证实这一时间表。
 
 民进党籍立委邱志伟星期三在立法院经济委员会审查国家发展委员会预算案时说，台日经贸协定“大概下礼拜就要签署了”。他还说，日本正在推动建立区域能源应变机制，并敦促国发会提出具体方案，争取台湾参与，以应对能源供应中断的风险。
 
@@ -4510,6 +7504,8 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 行政院经贸谈判办公室执行秘书徐崇钦在同一场记者会上说，过去一年，台日双方举行了经济贸易会议、第三国市场合作相关会议，并两度召开经济伙伴委员会会议，就双方共同关心的经贸议题及全球经济形势交换意见。他也没有透露签署日期。
 
+拟议框架涵盖数字贸易和供应链合作
+
 《日经亚洲》11月2日援引知情人士的话报道，台湾和日本正就一项范围广泛的经贸安排进行谈判，并可能在2026年底前签署。报道说，拟议框架以台湾和英国2023年签署的“强化贸易伙伴关系”安排为参照，涵盖经济韧性与创新、降低风险的产业合作、数字贸易、贸易便利化和可持续发展五个领域。
 
 据《日经亚洲》报道，拟议框架可推动双方在半导体、关键供应链以及救灾无人机等领域加强合作，并为今后就具体领域达成协议留下空间。一名知情人士说，采用框架形式也有助于降低安排的政治敏感性，减轻东京可能面临的来自北京的压力。
@@ -4520,7 +7516,45 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 日本与台湾没有正式外交关系。日本1972年与中华民国断交后，双方通过各自设立的机构处理实务关系。目前，日本台湾交流协会与台湾日本关系协会是双方维持往来的主要渠道。
 
-標籤：经济·金融·贸易、台湾、每日要闻
+打印
+
+This item is part of
+
+* #### 日本驳斥中方“侵权挑衅”指控 称紧急出动战机应对中国军机 * #### 中国军方近期在东中国海空域开展“战备巡航”，日防卫省回应目前无法对此置评 * #### G7外长联合宣言：强烈反对单方面改变台海、东中国海、南中国海现状企图 * #### 美智库：解放军百艘舰船集结西太平洋，或正模拟封锁台湾 * #### 美日韩外长在G20外长会议间隙举行三方会谈，再度确认台海和平稳定重要性
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
 
 > 原文出處：[台立委称台日经贸协定或下周签署](https://www.voachinese.com/a/taiwan-and-japan-could-sign-comprehensive-trade-agreement-as-early-as-next-week-20261203/8230883.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -4630,15 +7664,71 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 ---
 ### 黄仁勋再赴国会出席听证，誓言会将事件查个“水落石出”
 
-*2026-12-03 13:03｜郑裕文*
+*2026-12-03 13:03*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261206113836im_%2Fhttps%3A%2Fgdb.voanews.com%2F7723c88d-7093-4396-b0c3-74eae83f4e63_w250_r1_s.jpg&q=75" alt="英伟达首席执行官黄仁勋出席众议院外交事务委员会和众议院美国与中国共产党战略竞争特设委员会一次闭门的笔录会谈。(2026年12月1日)"></div><p align="center"><em>英伟达首席执行官黄仁勋出席众议院外交事务委员会和众议院美国与中国共产党战略竞争特设委员会一次闭门的笔录会谈。(2026年12月1日)</em></p>
+Powered by Translate
 
-英伟达首席执行官黄仁勋星期四(12月3日)再度前往国会，出席参议院一场公开听证会。黄仁勋在听证会前的声明中表示，相信英伟达没有把受管制芯片卖给任何它认为会或者可能会把芯片转卖到中国的客户。他誓言会将事件查个“水落石出”，并强调自己从来没有向婚外情对象黄乐提供任何敏感或机密信息。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+
+下一页
+
+关闭 上一页 下一页
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/jensen-huang-to-testify-before-senate-in-opening-hearing-20261203/8230713.html" alt="Image 4: 16x9 Image"></div><p align="center"><em>Image 4: 16x9 Image</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+
+黄仁勋再赴国会出席听证，誓言会将事件查个“水落石出”
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+VOA快讯
+
+中国时间 22:25 2026年12月13日 星期日
+
+* 郑裕文
+
+2026年12月3日 21:03
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F7723c88d-7093-4396-b0c3-74eae83f4e63_w1023_r1_s.jpg&q=75" alt="Image 9: 英伟达首席执行官黄仁勋出席众议院外交事务委员会和众议院美国与中国共产党战略竞争特设委员会一次闭门的笔录会谈。(2026年12月1日)"></div><p align="center"><em>Image 9: 英伟达首席执行官黄仁勋出席众议院外交事务委员会和众议院美国与中国共产党战略竞争特设委员会一次闭门的笔录会谈。(2026年12月1日)</em></p>
+
+英伟达首席执行官黄仁勋出席众议院外交事务委员会和众议院美国与中国共产党战略竞争特设委员会一次闭门的笔录会谈。(2026年12月1日)
+
+华盛顿 — 英伟达首席执行官黄仁勋星期四(12月3日)再度前往国会，出席参议院一场公开听证会。黄仁勋在听证会前的声明中表示，相信英伟达没有把受管制芯片卖给任何它认为会或者可能会把芯片转卖到中国的客户。他誓言会将事件查个“水落石出”，并强调自己从来没有向婚外情对象黄乐提供任何敏感或机密信息。
 
 参议院银行、住房与城市事务委员会美东时间星期四上午10点举行题为“保护美国的人工智能优势：监督美国出口管制”的听证会，唯一公开的证人就是英伟达首席执行官黄仁勋，他将面对委员会主席、南卡罗莱纳州共和党籍参议员蒂姆·斯科特(Tim Scott)以及准备在2027年出任委员会主席的马萨诸塞州民主党籍参议员伊丽莎白·沃伦(Elizabeth Warren)等议员的质询。
 
 与之前众议院闭门问询不同，这次听证将进行网络直播，外界可以即时观看听证的进行。
+
+关于Megaspeed和芯片转移
 
 黄仁勋在出席星期四参议院听证会前夕公布了开场发言稿。与星期二出席众议院闭门问询的开场发言非常相似，但有几处略有不同，
 
@@ -4660,6 +7750,8 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 “对于一个公司的首席执行官来说，回答‘我不知道’或‘我不记得’是绝对不合适的。”马斯特说。
 
+关于黄乐是否获得机密信息
+
 总部设在新加坡的Megaspeed公司是黄仁勋被调查事件的中心。黄仁勋与该公司的前高管黄乐(Alice Huan)之间有婚外情，该公司被指控非法将英伟达的先进芯片转移到中国，不过，该公司否认了这一指控。
 
 曾有媒体报道，黄乐据信是中国的情报资产。黄仁勋在众议院版开场白中承认他与黄乐的婚外情，但表示他不相信后者是中国间谍。
@@ -4669,6 +7761,8 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 但是在参议院版开场白里，黄仁勋把“我不认为”几个字去掉，直截了当表示，自己从来没有向黄乐提供机密信息。
 
 “关于黄乐，我从未向她提供过敏感或机密信息。在我与黄乐的互动中，我并不认为她是中国情报人员或间谍，而且我从未收到过美国政府关于她的防御性情报简报。”
+
+英伟达的新举措和承诺
 
 预计黄仁勋在星期四的参议院公开听证会上，还将阐述英伟达计划对其出口合规措施的一些调整。他在参议院版的开场白中新增了众议院版中未提及的英伟达举措，包括成立新的“舰队智能”(Fleet Intelligence)，采用新技术来追踪芯片走私。
 
@@ -4682,9 +7776,47 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 “我要明确指出：我相信英伟达没有把受管制芯片卖给任何它认为会或者可能会把芯片转卖到中国的客户。转移芯片是不可接受的，也是绝不容忍的。”他说。
 
+打印
+
 VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持人
 
-標籤：美国、国会报道、经济·金融·贸易、中国、每日要闻
+This item is part of
+
+* #### 英伟达总法律顾问结束国会问询；议员们称其证词与黄仁勋的说法相矛盾 * #### 众院结束对黄仁勋近12小时的闭门问询，黄承认英伟达部分芯片被转运至中国 * #### 继黄仁勋后，英伟达总法律顾问抵达国会接受问询 * #### 黄仁勋告诉美国国会议员：不相信爱丽丝·黄是中国间谍 * #### 黄仁勋即将接受国会质询，英伟达宣布设立合规职位 * #### 英伟达Blackwell芯片疑似流入上海，特朗普总统重申中国不应获得该芯片 * #### 美国议员质疑英伟达首席执行官的回归，并提出安全担忧 * #### 美国商务部将Megaspeed以及阿里巴巴新加坡子公司列入限制名单
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
 
 > 原文出處：[黄仁勋再赴国会出席听证，誓言会将事件查个“水落石出”](https://www.voachinese.com/a/jensen-huang-to-testify-before-senate-in-opening-hearing-20261203/8230713.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -4694,7 +7826,7 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 *2026-12-02 20:59｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261206110753im_%2Fhttps%3A%2Fgdb.voanews.com%2F78718a7e-3395-4b82-80dc-4aab0ed0977c_w250_r1_s.jpg&q=75" alt="资料照片：美国财政部长斯科特·贝森特(Scott Bessent)抵达白宫，出席一年一度的感恩节火鸡赦免仪式。(2026年11月24日)"></div><p align="center"><em>资料照片：美国财政部长斯科特·贝森特(Scott Bessent)抵达白宫，出席一年一度的感恩节火鸡赦免仪式。(2026年11月24日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261206110753im_%2Fhttps%3A%2Fgdb.voanews.com%2F78718a7e-3395-4b82-80dc-4aab0ed0977c_w250_r1_s.jpg&q=75" alt="资料照片：美国财政部长斯科特·贝森特(Scott Bessent)抵达白宫，出席一年一度的感恩节火鸡赦免仪式。(2026年11月24日)"></div><p align="center"><em>资料照片：美国财政部长斯科特·贝森特(Scott Bessent)抵达白宫，出席一年一度的感恩节火鸡赦免仪式。(2026年11月24日)</em></p>
 
 美国财政部星期三(12月2日)指责巴基斯坦最大银行之一在阿拉伯联合酋长国的分支机构协助伊朗的影子银行系统规避美国制裁，并计划切断该机构获取美元的渠道。
 
@@ -4858,9 +7990,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd46cb880-b88d-4a11-af5f-2b56e7da6b78%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Def9afa80-347f-428b-b12e-015a42ff00ef%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fuk-china-embassy-human-rights-day-rally-20261211%252F8233879.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170273950-37722234%26tw_session_start%3D1%26twpid%3Dtw.1797170273950.686184509102067322%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd46cb880-b88d-4a11-af5f-2b56e7da6b78%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Def9afa80-347f-428b-b12e-015a42ff00ef%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fuk-china-embassy-human-rights-day-rally-20261211%252F8233879.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170273950-37722234%26tw_session_start%3D1%26twpid%3Dtw.1797170273950.686184509102067322%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
@@ -4984,7 +8116,7 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd46cb880-b88d-4a11-af5f-2b56e7da6b78%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Def9afa80-347f-428b-b12e-015a42ff00ef%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fuk-china-embassy-human-rights-day-rally-20261211%252F8233879.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170273950-37722234%26tw_session_start%3D1%26twpid%3Dtw.1797170273950.686184509102067322%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
@@ -4994,7 +8126,7 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd46cb880-b88d-4a11-af5f-2b56e7da6b78%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Def9afa80-347f-428b-b12e-015a42ff00ef%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fuk-china-embassy-human-rights-day-rally-20261211%252F8233879.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170273950-37722234%26tw_session_start%3D1%26twpid%3Dtw.1797170273950.686184509102067322%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 > 原文出處：[国务卿卢比奥：美国针对伊朗的经济压力正在发挥作用，目前无需采取军事行动](https://www.voachinese.com/a/secretary-rubio-says-us-economic-pressure-against-iran-working-no-need-for-military-action-at-present-20261202/8230388.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -5002,13 +8134,69 @@ Your feedback will be used to help improve Google Translate
 ---
 ### 继黄仁勋后，英伟达总法律顾问抵达国会接受问询
 
-*2026-12-02 12:49｜郑裕文*
+*2026-12-02 12:49*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208043120im_%2Fhttps%3A%2Fgdb.voanews.com%2F69a1fa8f-b8db-4ec3-f1b0-08df3efe22be_cx0_cy3_cw0_w250_r1_s.jpg&q=75" alt="英伟达总法律顾问蒂姆·蒂特(中)出席众议院外交事务委员会和众议院中国问题特设委员会的闭门问询。(2026年12月2日)"></div><p align="center"><em>英伟达总法律顾问蒂姆·蒂特(中)出席众议院外交事务委员会和众议院中国问题特设委员会的闭门问询。(2026年12月2日)</em></p>
+Powered by Translate
 
-在星期二对英伟达首席执行官黄仁勋进行了近12小时的闭门问询后，美国国会众议院两个委员会星期三(12月2日)继续问询英伟达总法律顾问蒂姆·蒂特(Tim Teter)，调查其在英伟达先进芯片出口中所扮演的角色。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+
+下一页
+
+关闭 上一页 下一页
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/ndivia-s-lawyer-to-testify-before-congress-20261202/8230293.html" alt="Image 4: 16x9 Image"></div><p align="center"><em>Image 4: 16x9 Image</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+
+继黄仁勋后，英伟达总法律顾问抵达国会接受问询
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+VOA快讯
+
+中国时间 22:25 2026年12月13日 星期日
+
+* 郑裕文
+
+2026年12月2日 20:49
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F69a1fa8f-b8db-4ec3-f1b0-08df3efe22be_cx0_cy3_cw0_w1023_r1_s.jpg&q=75" alt="Image 9: 英伟达总法律顾问蒂姆·蒂特(中)出席众议院外交事务委员会和众议院中国问题特设委员会的闭门问询。(2026年12月2日)"></div><p align="center"><em>Image 9: 英伟达总法律顾问蒂姆·蒂特(中)出席众议院外交事务委员会和众议院中国问题特设委员会的闭门问询。(2026年12月2日)</em></p>
+
+英伟达总法律顾问蒂姆·蒂特(中)出席众议院外交事务委员会和众议院中国问题特设委员会的闭门问询。(2026年12月2日)
+
+华盛顿 — 在星期二对英伟达首席执行官黄仁勋进行了近12小时的闭门问询后，美国国会众议院两个委员会星期三(12月2日)继续问询英伟达总法律顾问蒂姆·蒂特(Tim Teter)，调查其在英伟达先进芯片出口中所扮演的角色。
 
 蒂特将于美国东部时间星期三上午9点接受众议院外交事务委员会和众议院中国问题特设委员会两党议员的闭门问询，这场闭门会议与黄仁勋前一天参加的闭门会议地点相同，均在美国国会雷伯恩众议院办公楼2172室举行。
+
+蒂特负责英伟达出口审查与合规
 
 60岁的蒂特在2017年加入英伟达，出任执行副总裁、总法律顾问兼公司秘书，拥有斯坦福法学院法学博士学位和加州大学戴维斯分校机械工程理学学士学位。在加入英伟达前，曾在洛克希德·马丁公司(Lockheed Martin)担任工程师，并曾担任美国第九巡回上诉法院和加州中区联邦法院的法官助理，也曾于科律律师事务所(Cooley LLP)工作超过20年。是英伟达内部一位兼具工程技术背景和法律经验的资深高管。
 
@@ -5021,6 +8209,8 @@ Your feedback will be used to help improve Google Translate
 星期一，在黄仁勋与蒂特将接受国会问询的前夕，英伟达宣布扩大其国家安全与出口管制合规计划，以加强该公司所说的“对其全球技术销售、部署及访问情况的监督”。
 
 该公司还设立了三个负责安全合规事务的高级职务--首席合规官、首席安全官与负责情报与国家安全事务的副总裁。
+
+议员将询问蒂特在芯片出口扮演的角色
 
 预计国会议员将就英伟达对美中芯片出口限制的合规措施、对第三方供应商，例如涉及黄仁勋婚外情对象黄乐(Alice Huang)的新加坡数据中心公司Megaspeed的审查与监控，向蒂特提出连串问题。
 
@@ -5036,9 +8226,47 @@ Your feedback will be used to help improve Google Translate
 
 米克斯表示，星期三对蒂特的闭门问询，“又将是漫长的一天”。
 
+打印
+
 VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持人
 
-標籤：美国、国会报道、经济·金融·贸易、中国、每日要闻
+This item is part of
+
+* #### 黄仁勋星期一恢复首席执行官的职务后，返回公司 * #### 众院结束对黄仁勋近12小时的闭门问询，黄承认英伟达部分芯片被转运至中国 * #### 黄仁勋告诉美国国会议员：不相信爱丽丝·黄是中国间谍 * #### 黄仁勋国会面谈，两党议员：聚焦中国是否窃取美国芯片 * #### 黄仁勋即将接受国会质询，英伟达宣布设立合规职位 * #### 英伟达Blackwell芯片疑似流入上海，特朗普总统重申中国不应获得该芯片 * #### 美国商务部将Megaspeed以及阿里巴巴新加坡子公司列入限制名单
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
 
 > 原文出處：[继黄仁勋后，英伟达总法律顾问抵达国会接受问询](https://www.voachinese.com/a/ndivia-s-lawyer-to-testify-before-congress-20261202/8230293.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -5046,9 +8274,63 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 ---
 ### “股神”巴菲特去世，享年96岁
 
-*2026-12-02 01:10｜张佩芝*
+*2026-12-02 01:10*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261205160447im_%2Fhttps%3A%2Fgdb.voanews.com%2Fa968eac7-865d-47dc-8ffa-e7d259c57520_cx0_cy2_cw0_w250_r1_s.jpg&q=75" alt="资料照片：时任伯克希尔·哈撒韦公司董事长兼首席执行官沃伦·巴菲特在美国纽约拍摄肖像照(2013年10月22日)"></div><p align="center"><em>资料照片：时任伯克希尔·哈撒韦公司董事长兼首席执行官沃伦·巴菲特在美国纽约拍摄肖像照(2013年10月22日)</em></p>
+Powered by Translate
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+
+下一页
+
+关闭 上一页 下一页
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/warren-buffett-dies-at-age-96-20261201/8230252.html" alt="Image 4: 16x9 Image"></div><p align="center"><em>Image 4: 16x9 Image</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+
+“股神”巴菲特去世，享年96岁
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+VOA快讯
+
+中国时间 22:26 2026年12月13日 星期日
+
+* 张佩芝
+
+2026年12月2日 09:10
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa968eac7-865d-47dc-8ffa-e7d259c57520_cx0_cy2_cw0_w1023_r1_s.jpg&q=75" alt="Image 9: 资料照片：时任伯克希尔·哈撒韦公司董事长兼首席执行官沃伦·巴菲特在美国纽约拍摄肖像照(2013年10月22日)"></div><p align="center"><em>Image 9: 资料照片：时任伯克希尔·哈撒韦公司董事长兼首席执行官沃伦·巴菲特在美国纽约拍摄肖像照(2013年10月22日)</em></p>
+
+资料照片：时任伯克希尔·哈撒韦公司董事长兼首席执行官沃伦·巴菲特在美国纽约拍摄肖像照(2013年10月22日)
 
 伯克希尔·哈撒韦(Berkshire Hathaway)公司星期二(12月1日)发表声明宣布，公司荣誉董事长沃伦·巴菲特(Warren Buffett)当天安详离世，享年96岁。
 
@@ -5078,7 +8360,45 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 “在许多方面，他也代表了美国最优秀的一面。但真正令人瞩目的不仅是他取得的成就，还有他取得这些成就的方式：严于律己、诚实正直，并对使这一切成为可能的国家怀有深深的敬意，”戴蒙说。
 
-標籤：美国、经济·金融·贸易、每日要闻
+打印
+
+美国之音国会记者张佩芝
+
+This item is part of
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
 
 > 原文出處：[“股神”巴菲特去世，享年96岁](https://www.voachinese.com/a/warren-buffett-dies-at-age-96-20261201/8230252.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -5198,9 +8518,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd46cb880-b88d-4a11-af5f-2b56e7da6b78%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Def9afa80-347f-428b-b12e-015a42ff00ef%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fuk-china-embassy-human-rights-day-rally-20261211%252F8233879.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170273950-37722234%26tw_session_start%3D1%26twpid%3Dtw.1797170273950.686184509102067322%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd46cb880-b88d-4a11-af5f-2b56e7da6b78%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Def9afa80-347f-428b-b12e-015a42ff00ef%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fuk-china-embassy-human-rights-day-rally-20261211%252F8233879.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170273950-37722234%26tw_session_start%3D1%26twpid%3Dtw.1797170273950.686184509102067322%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
@@ -5223,8 +8543,6 @@ Your feedback will be used to help improve Google Translate
 美国科技巨头英伟达(Nvidia)首席执行官黄仁勋(Jensen Huang)星期二(12月1日)出席众议院的闭门面谈，接受国会议员的质询。多位议员在会谈前表示，对黄仁勋的质询焦点不在其个人议题，而是中国是否窃取了美国最先进的芯片。
 
 黄仁勋星期二上午抵达美国国会雷伯恩众议院办公楼2172室，会议室外已经挤满了媒体记者，国会人员把走廊里的椅子搬走，拉起伸缩隔离带，以保持楼道的畅通。国会人员告诉美国之音记者，星期二的闭门会谈可能持续到傍晚才会结束。
-
-> 英伟达CEO黄仁勋12月1日上午到美国国会雷伯恩众议院办公楼2172室，接受两党国会议员有文字记录的闭门问询。参与闭门会议的包括众议院外交事务委员会主席布莱恩·马斯特和首席民主党成员格雷格里·米克斯，以及众议院中国问题特设委员会主席约翰·穆勒纳尔和首席民主党成员罗·卡纳。 更多：https://t.co/gpuAGf7GTv > > — 美国之音中文网 (@VOAChinese) December 1, 2026
 
 黄仁勋本周将两度前往国会，接受议员的闭门问询和公开听证。星期二他首先在众议院接受一次闭门笔录面谈。根据众议院外交事务委员会星期一公布的安排，由众议院外交事务委员会、众议院美国与中国共产党战略竞争特设委员会的两党领袖--两委员会的共和党籍主席与首席民主党成员对黄仁勋进行面谈。
 
@@ -5276,8 +8594,6 @@ Your feedback will be used to help improve Google Translate
 
 “中国不是我们的朋友。中共是我们最大的地缘政治对手。我们在国会的工作就是为美国人民寻找答案，尤其是在涉及我们国家安全的时候。我期待在本周四黄仁勋在参议院银行委员会作证时，做好这件事。”
 
-> China is not our friend. The CCP is our greatest geopolitical adversary. Our job in Congress is to get answers for the American people, especially when our national security is concerned. I look forward to doing just that when Jensen Huang testifies before the Senate Banking Committee this Thursday. > > — Senator Katie Boyd Britt (@SenKatieBritt) December 1, 2026
-
 众议院议长、路易斯安那州共和党众议员麦克·约翰逊星期一告诉记者，必须防止让中国获得美国的先进芯片。
 
 “我们必须防止这些芯片落入中国手中，”约翰逊说。“黄仁勋来回答这些问题是非常合适的，我很高兴他来了，”约翰逊拒绝详细说明自己具体想听黄仁勋说什么。
@@ -5294,11 +8610,7 @@ Your feedback will be used to help improve Google Translate
 ---
 ### 英伟达Blackwell芯片疑似流入上海，特朗普总统重申中国不应获得该芯片
 
-*2026-11-30 21:22｜郑裕文*
-
-美国总统唐纳德·特朗普(Donald Trump)表示，中国不应该获得英伟达最先进的Blackwell芯片。与此同时，台湾服务器公司星期一(11月30日)证实，疑似流入中国上海的英伟达先进芯片是该公司合法出售给马来西亚客户的，但并不知道为何最终被转到中国。台湾官员表示，台湾一定会配合美国政府的要求，不会违反规定。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261207024436im_%2Fhttps%3A%2Fgdb.voanews.com%2F135ad234-5d0c-4eb5-f186-08df3efe22be_w250_r1_s.jpg&q=75" alt="唐纳德·特朗普总统在白宫与记者交谈时再次强调中国不应该获得英伟达最先进的Blackwell芯片。(2026年11月29日)"></div><p align="center"><em>唐纳德·特朗普总统在白宫与记者交谈时再次强调中国不应该获得英伟达最先进的Blackwell芯片。(2026年11月29日)</em></p>
+*2026-11-30 21:22*
 
 美国总统唐纳德·特朗普(Donald Trump)表示，中国不应该获得英伟达(Nvidia)最先进的Blackwell芯片。与此同时，台湾服务器公司星期一(11月30日)证实，疑似流入中国上海的英伟达先进芯片是该公司合法出售给马来西亚客户的，但并不知道为何最终被转到中国。台湾官员表示，台湾一定会配合美国政府的要求，不会违反规定。
 
@@ -5316,6 +8628,8 @@ Blackwell是英伟达目前用于训练顶尖大模型的最先进超级智能(�
 
 “ 最先进的芯片，我们不会让任何国家得到，除了美国……我们不会把Blackwell芯片卖给别人。”
 
+台湾技嘉科技就芯片疑似流入上海提出说明
+
 上星期五，彭博社(Bloomberg)报道，在上海一处与黄仁勋外遇对象女商人黄乐有关的数据中心内，发现了配备受美国出口管制的英伟达Blackwell芯片的服务器，包括一套内含72颗芯片的GB300 NVL72整机柜，安装设备的中国企业还将其作为向金融机构贷款的抵押品。
 
 彭博社报道指出，在将产品序号输入公开资料库后发现，该设备是由台湾公司技嘉科技(Gigabyte Technology)制造，由技嘉负责将英伟达芯片组装到服务器和机柜中。
@@ -5326,6 +8640,8 @@ Blackwell是英伟达目前用于训练顶尖大模型的最先进超级智能(�
 
 刘文忠表示，将等候马来西亚客户的进一步说明。如果认定该客户违反合约，将停止供货。如果客户也是受害者，将与其共同追查。
 
+台湾国科会主委吴诚文：配合美国政府要求
+
 台湾行政院政务委员兼任国家科学及技术委员会会主委吴诚文星期一表示，台湾企业与英伟达合作的产品外销世界，台湾政府一定会配合美国政府的要求。
 
 台湾中央社报道，吴诚文星期一在面对记者询问，是否会对未来台湾的人工智能芯片出口加强管制时表示，如果有必要，台湾将与美国共同讨论，台湾经济部也会努力维持美台贸易谈判的相关协议，让全球经济发展可以更稳健发展。
@@ -5334,15 +8650,13 @@ Blackwell是英伟达目前用于训练顶尖大模型的最先进超级智能(�
 
 商务部工业与安全局(BIS)在一份发表在联邦公报网站的 声明 中表示，将这七家企业纳入“实体清单”是因为这些公司有“存在或可能参与将美国先进的运算产品转移给未经授权的最终用户或用于未经授权的用途的重大风险”。此项限制自11月25日生效。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261207024436%2Fhttps%3A%2Fgdb.voanews.com%2F47C98C0C-B161-4B39-A56A-B38C83BCAB3F_cx0_cy2_cw0_w100_r1.jpg&q=75" alt="美国商务部标识。"></div><p align="center"><em>美国商务部标识。</em></p>
-
-美国商务部将Megaspeed以及阿里巴巴新加坡子公司列入限制名单
-
 特朗普总统的白宫经济顾问凯文·哈塞特(Kevin Hassett)星期日在接受美国有线电视新闻网(CNN)《国情咨文》(State of the Union)节目采访时说：“如果有最尖端、最新的芯片--哪怕只是其中一小部分--落入了坏人之手，或是通过数据中心间接落入坏人之手--如果属实，这绝对是必须要加强的事情(出口管制)。”
 
 他接着说：“但重点是，我们仍然可能赢得竞赛，因为我们如今认识到，有些事情本可以做得更好。”
 
 美国之音就英伟达先进芯片可能流入中国以及台湾技嘉科技的回应向白宫和商务部提出问询请求，至报道发表前，尚未收到回复。
+
+英伟达宣布扩大合规计划
 
 星期一，英伟达宣布扩大其国家安全与出口管制合规计划，以加强该公司所说的“对其全球技术销售、部署及访问情况的监督”。
 
@@ -5357,10 +8671,6 @@ Blackwell是英伟达目前用于训练顶尖大模型的最先进超级智能(�
 特朗普总统星期天表示，“听证会将会很有意思”，并再次强调黄仁勋是个“卓越的人才”。特朗普表示，他并未在听证会前与黄仁勋交谈，但他指出，他了解黄仁勋，黄仁勋热爱美国。
 
 预计国会议员将就黄仁勋被指与涉嫌为中国从事间谍活动的黄乐有婚外情，以及英伟达先进芯片如何流入中国等涉及国家安全的问题对他进行质询。
-
-VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持人
-
-標籤：美国、经济·金融·贸易、中国、每日要闻
 
 > 原文出處：[英伟达Blackwell芯片疑似流入上海，特朗普总统重申中国不应获得该芯片](https://www.voachinese.com/a/trump-says-china-should-not-get-nvidia-s-blackwell-ai-chips-20261130/8229594.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -5416,7 +8726,7 @@ Link has been copied to clipboard
 
 VOA快讯
 
-中国时间 20:59 2026年12月13日 星期日
+中国时间 22:08 2026年12月13日 星期日
 
 * 美国之音
 
@@ -5522,9 +8832,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd46cb880-b88d-4a11-af5f-2b56e7da6b78%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Def9afa80-347f-428b-b12e-015a42ff00ef%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fuk-china-embassy-human-rights-day-rally-20261211%252F8233879.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170273950-37722234%26tw_session_start%3D1%26twpid%3Dtw.1797170273950.686184509102067322%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Dd46cb880-b88d-4a11-af5f-2b56e7da6b78%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Def9afa80-347f-428b-b12e-015a42ff00ef%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fuk-china-embassy-human-rights-day-rally-20261211%252F8233879.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170273950-37722234%26tw_session_start%3D1%26twpid%3Dtw.1797170273950.686184509102067322%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25265%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3D03e697eb-4720-4013-a999-a504247538b9%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3Db3d28bce-c9ff-41fe-a97a-96374570c523%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Fnationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack-20261212%252F8234318.html%26tw_engaged_ms%3D40%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797170278602-646803503%26tw_session_start%3D1%26twpid%3Dtw.1797170278602.356409814153101731%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 

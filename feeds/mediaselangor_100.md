@@ -750,7 +750,7 @@ Worldwide Holdings集团总执行长阿末扎基指出，而榄的第一及第�
 
 他希望，园区恢复运作后，当地居民也能参与相关商业、就业及管理活动，让旅游复苏带来的发展成果惠及社区。
 
-![](https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/52c171ad33d23df2e840e759ab31f763.jpg?w=800&ssl=1&quality=70)
+![](https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/52c171ad33d23df2e840e759ab31f763.jpg?w=800&ssl=1&quality=65)
 
 甘拜瀑布复苏计划也将着重提升各项基础设施，以改善游客体验，重新吸引人潮到访。其中一项重点工作是重新规划小贩区，为商贩提供更整齐、有序及舒适的营业空间。
 
@@ -4042,25 +4042,25 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 若想远离都市的喧嚣，体验不同于生态与农业旅游的独特氛围，不妨前往巴生班达马兰。在这里，你将体验到与城市截然不同的多元文化氛围，感受浓厚的人情味。
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_09.jpg?w=800&ssl=1&quality=75" alt="【吃喝玩乐在雪州】走一趟班达马兰 探索多元文化魅力"></div><p align="center"><em>【吃喝玩乐在雪州】走一趟班达马兰 探索多元文化魅力</em></p>
+<div align="center"><img src="https://selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_09.jpg" alt="【吃喝玩乐在雪州】走一趟班达马兰 探索多元文化魅力"></div><p align="center"><em>【吃喝玩乐在雪州】走一趟班达马兰 探索多元文化魅力</em></p>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_01.jpg?w=800&ssl=1&quality=75" alt="【吃喝玩乐在雪州】走一趟班达马兰 探索多元文化魅力"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_01-500x333.jpg?w=800&ssl=1&quality=75" alt="【吃喝玩乐在雪州】走一趟班达马兰 探索多元文化魅力"></div>
 
 <div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_02.jpg?w=800&ssl=1&quality=75" alt="【吃喝玩乐在雪州】走一趟班达马兰 探索多元文化魅力"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_04.jpg?w=800&ssl=1&quality=75" alt="【吃喝玩乐在雪州】走一趟班达马兰 探索多元文化魅力"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_04-500x333.jpg?w=800&ssl=1&quality=75" alt="【吃喝玩乐在雪州】走一趟班达马兰 探索多元文化魅力"></div>
 
 <div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_05.jpg?w=800&ssl=1&quality=75" alt="【吃喝玩乐在雪州】走一趟班达马兰 探索多元文化魅力"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_06.jpg?w=800&ssl=1&quality=75" alt="【吃喝玩乐在雪州】走一趟班达马兰 探索多元文化魅力"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_06-500x333.jpg?w=800&ssl=1&quality=75" alt="【吃喝玩乐在雪州】走一趟班达马兰 探索多元文化魅力"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_07.jpg?w=800&ssl=1&quality=75" alt="【吃喝玩乐在雪州】走一趟班达马兰 探索多元文化魅力"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_07-500x333.jpg?w=800&ssl=1&quality=75" alt="【吃喝玩乐在雪州】走一趟班达马兰 探索多元文化魅力"></div>
 
 <div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_10.jpg?w=800&ssl=1&quality=75" alt="【吃喝玩乐在雪州】走一趟班达马兰 探索多元文化魅力"></div>
 
 <div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_11.jpg?w=800&ssl=1&quality=75" alt="【吃喝玩乐在雪州】走一趟班达马兰 探索多元文化魅力"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_13.jpg?w=800&ssl=1&quality=75" alt="【吃喝玩乐在雪州】走一趟班达马兰 探索多元文化魅力"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_13-500x333.jpg?w=800&ssl=1&quality=75" alt="【吃喝玩乐在雪州】走一趟班达马兰 探索多元文化魅力"></div>
 
 <div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_16.jpeg?w=800&ssl=1&quality=75" alt="【吃喝玩乐在雪州】走一趟班达马兰 探索多元文化魅力"></div>
 
@@ -4068,7 +4068,7 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 <div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_18.jpg?w=800&ssl=1&quality=75" alt="【吃喝玩乐在雪州】走一趟班达马兰 探索多元文化魅力"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_20-500x333.jpg?w=800&ssl=1&quality=75" alt="【吃喝玩乐在雪州】走一趟班达马兰 探索多元文化魅力"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_20.jpg?w=800&ssl=1&quality=75" alt="【吃喝玩乐在雪州】走一趟班达马兰 探索多元文化魅力"></div>
 
 <div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_19-500x333.jpg?w=800&ssl=1&quality=75" alt="【吃喝玩乐在雪州】走一趟班达马兰 探索多元文化魅力"></div>
 
@@ -4208,7 +4208,7 @@ klang_tourism_19&20：
 
 <div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_13.jpg?w=800&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_14-500x375.jpg?w=800&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_14.jpg?w=800&ssl=1&quality=60" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
 
 <div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_15.jpg?w=800&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
 
@@ -4492,7 +4492,7 @@ klang_tourism_19&20：
 
 <div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-15.jpeg?w=800&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-13.jpg?w=800&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-13-500x333.jpg?w=800&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
 
 <div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-18.jpeg?w=800&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
 
@@ -4502,7 +4502,7 @@ klang_tourism_19&20：
 
 <div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-20-500x333.jpg?w=800&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-19-500x333.jpg?w=800&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-19.jpg?w=800&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
 
 <div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-23.jpg?w=800&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
 
@@ -4510,17 +4510,17 @@ klang_tourism_19&20：
 
 <div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/S_TOURISMRAWANG-24.jpg?w=800&ssl=1&quality=70" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-1-500x333.jpg?w=800&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-1.jpg?w=800&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
 
 <div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-2.jpg?w=800&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-4.jpg?w=800&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-4-500x333.jpg?w=800&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
 
 <div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-5.jpg?w=800&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
 
 <div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-9.jpg?w=800&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-7.jpg?w=800&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-7-500x333.jpg?w=800&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
 
 <div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-12-e1730780965897.jpg?w=800&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
 
@@ -4624,7 +4624,7 @@ klang_tourism_19&20：
 
 *2024-10-07 03:00｜刘淑美*
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_02.jpg?w=800&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』吃喝玩乐一站搞定 一起来嗨玩沙登吧！"></div><p align="center"><em>『 吃喝玩乐在雪州』吃喝玩乐一站搞定 一起来嗨玩沙登吧！</em></p>
+<div align="center"><img src="https://selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_02.jpg" alt="『 吃喝玩乐在雪州』吃喝玩乐一站搞定 一起来嗨玩沙登吧！"></div><p align="center"><em>『 吃喝玩乐在雪州』吃喝玩乐一站搞定 一起来嗨玩沙登吧！</em></p>
 
 <div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_05.jpg?w=800&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』吃喝玩乐一站搞定 一起来嗨玩沙登吧！"></div>
 
@@ -4632,23 +4632,23 @@ klang_tourism_19&20：
 
 <div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_08.jpg?w=800&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』吃喝玩乐一站搞定 一起来嗨玩沙登吧！"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_09.jpg?w=800&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』吃喝玩乐一站搞定 一起来嗨玩沙登吧！"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_09-500x333.jpg?w=800&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』吃喝玩乐一站搞定 一起来嗨玩沙登吧！"></div>
 
 <div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_10.jpg?w=800&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』吃喝玩乐一站搞定 一起来嗨玩沙登吧！"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_12-500x333.jpg?w=800&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』吃喝玩乐一站搞定 一起来嗨玩沙登吧！"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_12.jpg?w=800&ssl=1&quality=60" alt="『 吃喝玩乐在雪州』吃喝玩乐一站搞定 一起来嗨玩沙登吧！"></div>
 
 <div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_15-500x326.jpg?w=800&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』吃喝玩乐一站搞定 一起来嗨玩沙登吧！"></div>
 
 <div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_14-500x333.jpg?w=800&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』吃喝玩乐一站搞定 一起来嗨玩沙登吧！"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_16-500x333.jpg?w=800&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』吃喝玩乐一站搞定 一起来嗨玩沙登吧！"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_16.jpg?w=800&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』吃喝玩乐一站搞定 一起来嗨玩沙登吧！"></div>
 
 <div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_17.jpeg?w=800&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』吃喝玩乐一站搞定 一起来嗨玩沙登吧！"></div>
 
 <div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_18.jpeg?w=800&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』吃喝玩乐一站搞定 一起来嗨玩沙登吧！"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_22-500x322.jpg?w=800&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』吃喝玩乐一站搞定 一起来嗨玩沙登吧！"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_22.jpg?w=800&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』吃喝玩乐一站搞定 一起来嗨玩沙登吧！"></div>
 
 <div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_23.jpg?w=800&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』吃喝玩乐一站搞定 一起来嗨玩沙登吧！"></div>
 

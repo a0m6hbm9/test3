@@ -14,7 +14,7 @@ On the eve of the G20 summit in Miami, Ukraine's Volodymyr Zelenskyy has called 
 
 *2026-12-13 13:24*
 
-The group of new cardinals include the archbishops of New York, Paris and London. The appointments mark the first expansion of the College of Cardinals under his papacy.
+The group of new cardinals include the archbishops of New York, Paris and London. The appointments mark the first expansion of the College of Cardinals under Leo's papacy.
 
 標籤：News
 
@@ -86,7 +86,7 @@ The guest list and agenda for the G20 summit in Florida are sources of concern f
 
 *2026-12-13 07:24*
 
-Germany's once-powerful economy has lost some of its competitive edge. The country should look to Poland, Bulgaria and Romania for inspiration on how to adapt and build resilience, says economist Stefan Kolev.
+Germany's once-powerful economy has lost some of its competitive edge. The country should look to Poland, Bulgaria and Romania for inspiration on how to adapt and build resilience, the economist Stefan Kolev says.
 
 標籤：Germany
 

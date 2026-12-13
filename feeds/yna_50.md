@@ -74,7 +74,7 @@ zhanglili456@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F13%2FMYH20261213005500038_P1.jpg&q=75" alt="李在明启程赴美 将出席G20领导人峰会"></div><p align="center"><em>李在明启程赴美 将出席G20领导人峰会</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/13/MYH20261213005500038_P1.jpg?w=800&ssl=1&quality=75" alt="李在明启程赴美 将出席G20领导人峰会"></div><p align="center"><em>李在明启程赴美 将出席G20领导人峰会</em></p>
 
 > 原文出處：[韩联社主办河南国际越野跑嘉年华圆满落幕 | 韩联社](https://cn.yna.co.kr/view/ACK20261213000500881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
@@ -136,7 +136,7 @@ zhanglili456@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F13%2FMYH20261213005500038_P1.jpg&q=75" alt="李在明启程赴美 将出席G20领导人峰会"></div><p align="center"><em>李在明启程赴美 将出席G20领导人峰会</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/13/MYH20261213005500038_P1.jpg?w=800&ssl=1&quality=75" alt="李在明启程赴美 将出席G20领导人峰会"></div><p align="center"><em>李在明启程赴美 将出席G20领导人峰会</em></p>
 
 > 原文出處：[韩联社主办河南国际越野跑嘉年华圆满举行 | 韩联社](https://cn.yna.co.kr/view/ACK20261213000300881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
@@ -160,7 +160,7 @@ zhanglili456@yna.co.kr
 
 李在明13日起出访美国和秘鲁 将出席G20峰会
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F13%2FMYH20261213005500038_P1.jpg&q=75" alt="李在明启程赴美 将出席G20领导人峰会"></div><p align="center"><em>李在明启程赴美 将出席G20领导人峰会</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/13/MYH20261213005500038_P1.jpg?w=800&ssl=1&quality=75" alt="李在明启程赴美 将出席G20领导人峰会"></div><p align="center"><em>李在明启程赴美 将出席G20领导人峰会</em></p>
 
 > 原文出處：[李在明启程赴美 将出席G20领导人峰会 | 韩联社](https://cn.yna.co.kr/view/ACK20261213000200881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
@@ -176,7 +176,7 @@ zhanglili456@yna.co.kr
 
 下周一线法院法官们将也先后召开会议。首尔中央地方法院部长法官将于14日开会，就弹劾案进行讨论。同一日下午，首尔高等法院也将召开全体法官会议，讨论审判独立相关事宜。其间，全国法官代表会议、全国法院院长会议、首尔中央地方法院法官会议等对推进弹劾表示反对或忧虑，因此首尔高等法院法官们将在会上作何表态令人关注。大邱地方法院、大邱高等法院将于同一日召开全体法官会议，首尔南部、北部、西部地方法院将于18日召开全体法官会议。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F10%2FPYH2026121024600001300_P4.jpg&q=75" alt="资料图片：12月10日，在韩国大法院，曹喜大发表立场。 韩联社/联合采访团"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121024600001300_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：12月10日，在韩国大法院，曹喜大发表立场。 韩联社/联合采访团"></div>
 
 资料图片：12月10日，在韩国大法院，曹喜大发表立场。 韩联社/联合采访团
 
@@ -184,7 +184,7 @@ zhanglili456@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F13%2FMYH20261213005500038_P1.jpg&q=75" alt="李在明启程赴美 将出席G20领导人峰会"></div><p align="center"><em>李在明启程赴美 将出席G20领导人峰会</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/13/MYH20261213005500038_P1.jpg?w=800&ssl=1&quality=75" alt="李在明启程赴美 将出席G20领导人峰会"></div><p align="center"><em>李在明启程赴美 将出席G20领导人峰会</em></p>
 
 > 原文出處：[韩最高院长弹劾案审理下周启动 一线法官会否表态引关注 | 韩联社](https://cn.yna.co.kr/view/ACK20261213000100881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
@@ -224,7 +224,7 @@ zhanglili456@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F13%2FMYH20261213005500038_P1.jpg&q=75" alt="李在明启程赴美 将出席G20领导人峰会"></div><p align="center"><em>李在明启程赴美 将出席G20领导人峰会</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/13/MYH20261213005500038_P1.jpg?w=800&ssl=1&quality=75" alt="李在明启程赴美 将出席G20领导人峰会"></div><p align="center"><em>李在明启程赴美 将出席G20领导人峰会</em></p>
 
 > 原文出處：[2026年12月13日韩国历史上的今天 | 韩联社](https://cn.yna.co.kr/view/ACK20261105004000881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
@@ -278,7 +278,7 @@ ADOR表示，谐潾和惠仁明年将通过新辑回归，玟池将挑战演技�
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F13%2FMYH20261213005500038_P1.jpg&q=75" alt="李在明启程赴美 将出席G20领导人峰会"></div><p align="center"><em>李在明启程赴美 将出席G20领导人峰会</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/13/MYH20261213005500038_P1.jpg?w=800&ssl=1&quality=75" alt="李在明启程赴美 将出席G20领导人峰会"></div><p align="center"><em>李在明启程赴美 将出席G20领导人峰会</em></p>
 
 > 原文出處：[一周韩娱：《可能的爱》北美狂揽三奖 NewJeans官宣二人组回归 | 韩联社](https://cn.yna.co.kr/view/ACK20261211000400881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
@@ -330,7 +330,7 @@ ADOR表示，谐潾和惠仁明年将通过新辑回归，玟池将挑战演技�
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F13%2FMYH20261213005500038_P1.jpg&q=75" alt="李在明启程赴美 将出席G20领导人峰会"></div><p align="center"><em>李在明启程赴美 将出席G20领导人峰会</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/13/MYH20261213005500038_P1.jpg?w=800&ssl=1&quality=75" alt="李在明启程赴美 将出席G20领导人峰会"></div><p align="center"><em>李在明启程赴美 将出席G20领导人峰会</em></p>
 
 > 原文出處：[2026年12月12日韩国历史上的今天 | 韩联社](https://cn.yna.co.kr/view/ACK20261105003900881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
@@ -352,7 +352,7 @@ ADOR表示，谐潾和惠仁明年将通过新辑回归，玟池将挑战演技�
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F13%2FMYH20261213005500038_P1.jpg&q=75" alt="李在明启程赴美 将出席G20领导人峰会"></div><p align="center"><em>李在明启程赴美 将出席G20领导人峰会</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/13/MYH20261213005500038_P1.jpg?w=800&ssl=1&quality=75" alt="李在明启程赴美 将出席G20领导人峰会"></div><p align="center"><em>李在明启程赴美 将出席G20领导人峰会</em></p>
 
 > 原文出處：[韩政府时隔半年下调成品油最高限价 | 韩联社](https://cn.yna.co.kr/view/ACK20261211003300881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
@@ -374,7 +374,7 @@ ADOR表示，谐潾和惠仁明年将通过新辑回归，玟池将挑战演技�
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F13%2FMYH20261213005500038_P1.jpg&q=75" alt="李在明启程赴美 将出席G20领导人峰会"></div><p align="center"><em>李在明启程赴美 将出席G20领导人峰会</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/13/MYH20261213005500038_P1.jpg?w=800&ssl=1&quality=75" alt="李在明启程赴美 将出席G20领导人峰会"></div><p align="center"><em>李在明启程赴美 将出席G20领导人峰会</em></p>
 
 韩中数字广告数据可信度提升研讨会在首尔举行
 
@@ -398,7 +398,7 @@ ADOR表示，谐潾和惠仁明年将通过新辑回归，玟池将挑战演技�
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F13%2FMYH20261213005500038_P1.jpg&q=75" alt="李在明启程赴美 将出席G20领导人峰会"></div><p align="center"><em>李在明启程赴美 将出席G20领导人峰会</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/13/MYH20261213005500038_P1.jpg?w=800&ssl=1&quality=75" alt="李在明启程赴美 将出席G20领导人峰会"></div><p align="center"><em>李在明启程赴美 将出席G20领导人峰会</em></p>
 
 韩文体部长官人选：将了解旅游业界对华业务需求
 
@@ -416,7 +416,7 @@ ADOR表示，谐潾和惠仁明年将通过新辑回归，玟池将挑战演技�
 
 此前，法官代表们曾在上月30日举行的例会上发表联合声明，强烈谴责执政阵营推动弹劾大法院院长。声明指出，法官代表反对借不当弹劾等政治手段动摇审判独立，并对弹劾制度恐沦为威胁法治与三权分立的工具深表忧虑。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F30%2FPYH2026113008480001300_P4.jpg&q=75" alt="资料图片：11月30日，在位于京畿道高阳市的司法研修院，韩国各级法院法官代表发表联合声明，反对执政阵营推动弹劾大法院院长曹喜大。 韩联社/联合采访团"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113008480001300_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：11月30日，在位于京畿道高阳市的司法研修院，韩国各级法院法官代表发表联合声明，反对执政阵营推动弹劾大法院院长曹喜大。 韩联社/联合采访团"></div>
 
 资料图片：11月30日，在位于京畿道高阳市的司法研修院，韩国各级法院法官代表发表联合声明，反对执政阵营推动弹劾大法院院长曹喜大。 韩联社/联合采访团
 
@@ -424,7 +424,7 @@ ADOR表示，谐潾和惠仁明年将通过新辑回归，玟池将挑战演技�
 
 韩国法官代表发表联合声明反对弹劾最高法院院长
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F13%2FMYH20261213005500038_P1.jpg&q=75" alt="李在明启程赴美 将出席G20领导人峰会"></div><p align="center"><em>李在明启程赴美 将出席G20领导人峰会</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/13/MYH20261213005500038_P1.jpg?w=800&ssl=1&quality=75" alt="李在明启程赴美 将出席G20领导人峰会"></div><p align="center"><em>李在明启程赴美 将出席G20领导人峰会</em></p>
 
 韩法官代表21日开会就最高院院长弹劾案表态
 
@@ -444,11 +444,11 @@ ADOR表示，谐潾和惠仁明年将通过新辑回归，玟池将挑战演技�
 
 被问及宪院能否在曹喜大任期结束的明年6月5日之前作出裁决，千才玹表示，案件审理进度和具体审理安排完全由审判庭决定，现阶段难以给出明确答复，但宪院将迅速、公正地审理此案。她说，《宪法裁判所法》规定的180天审理期限属于无强制效力的训示性规定，按照《民法》关于期限计算的规定，审理期限截至明年6月8日24时。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F11%2FPYH2026121103560001300_P4.jpg&q=75" alt="资料图片：韩国宪法裁判所 韩联社"></div><p align="center"><em>资料图片：韩国宪法裁判所 韩联社</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/11/PYH2026121103560001300_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：韩国宪法裁判所 韩联社"></div><p align="center"><em>资料图片：韩国宪法裁判所 韩联社</em></p>
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F13%2FMYH20261213005500038_P1.jpg&q=75" alt="李在明启程赴美 将出席G20领导人峰会"></div><p align="center"><em>李在明启程赴美 将出席G20领导人峰会</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/13/MYH20261213005500038_P1.jpg?w=800&ssl=1&quality=75" alt="李在明启程赴美 将出席G20领导人峰会"></div><p align="center"><em>李在明启程赴美 将出席G20领导人峰会</em></p>
 
 > 原文出處：[韩宪院14日将就最高院院长弹劾案召开法官会议 | 韩联社](https://cn.yna.co.kr/view/ACK20261211002900881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
@@ -470,7 +470,7 @@ ADOR表示，谐潾和惠仁明年将通过新辑回归，玟池将挑战演技�
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F13%2FMYH20261213005500038_P1.jpg&q=75" alt="李在明启程赴美 将出席G20领导人峰会"></div><p align="center"><em>李在明启程赴美 将出席G20领导人峰会</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/13/MYH20261213005500038_P1.jpg?w=800&ssl=1&quality=75" alt="李在明启程赴美 将出席G20领导人峰会"></div><p align="center"><em>李在明启程赴美 将出席G20领导人峰会</em></p>
 
 韩羽球名将安洗莹无缘年终总决赛四强 57连胜告破
 
@@ -560,7 +560,7 @@ ADOR表示，谐潾和惠仁明年将通过新辑回归，玟池将挑战演技�
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F13%2FMYH20261213005500038_P1.jpg&q=75" alt="李在明启程赴美 将出席G20领导人峰会"></div><p align="center"><em>李在明启程赴美 将出席G20领导人峰会</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/13/MYH20261213005500038_P1.jpg?w=800&ssl=1&quality=75" alt="李在明启程赴美 将出席G20领导人峰会"></div><p align="center"><em>李在明启程赴美 将出席G20领导人峰会</em></p>
 
 > 原文出處：[统计：韩2025年工作岗位同比增24万个 增幅仅0.9% | 韩联社](https://cn.yna.co.kr/view/ACK20261211001800881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 

@@ -218,6 +218,44 @@ DW中文有 Instagram ！歡迎搜尋 dw.chinese ，看更多深入淺出的圖�
 
 
 ---
+### 共同對德國選擇黨「說不」
+
+*2026-12-13 14:18｜德才*
+
+儘管天氣陰冷潮濕，本周末德國仍有四十多個城市爆發了抗議德國選擇黨的示威集會，並呼籲當局啟動對該黨的禁黨程序。抗議活動基本是在和平氛圍下進行的。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80209819_605.jpg&q=75" alt="12月12日，布蘭登堡門前的抗議AfD集會"></div><p align="center"><em>12月12日，布蘭登堡門前的抗議AfD集會</em></p>
+
+（德國之聲中文網）共同對德國選擇黨「說不」：德國數萬人走上街頭，捍衛民主制度。社會運動組織Campact表示，全德共有13萬人參加了示威活動。西格蒙德（Ulrich Siegmund）當選成為德國首位德國選擇黨籍州長之後，儘管天氣惡劣，走上街頭參加抗議活動的人數明顯增多。
+
+此次抗議活動是由PRÜF發起的。PRÜF是德文Prüfung rettet übrigens Freiheit（審查也能守護自由）的縮寫。該組織致力於推動德國憲法法院啟動取締 德國選擇黨 的審核程序。
+
+漢堡參與集會的人數最多。警方表示，大約有2.5萬人參加了集會。而參與發起抗議活動的「星期五為未來」組織則宣稱，示威者人數超過三萬。
+
+示威活動的主會場設在勒丁斯市場（Rödingsmarkt），集會結束後，參加者又展開了行程近四公里的遊行活動。
+
+警方表示，不來梅、漢諾威以及奧爾登堡等北德城市也都舉行了規模不等的示威活動。
+
+位於柏林市中心的布蘭登堡門前，大約有八千人參加了集會活動。示威者齊聲高唱反法西斯歌曲。社會活動人士及環保積極分子諾伊鮑爾（Luisa Neubauer）在演講中高呼：「任何一場捍衛民主的抗議都比沒有抗議要好。」在談到 德國選擇黨 人獲選州長一事時，她表示，通過民主選舉上台，並不意味著反民主人士就變成了民主人士。諾伊鮑爾還批評德國總理梅爾茨沒有就 西格蒙德 當選表明立場。她說：「親愛的弗里德里希‧梅爾茨，拜託，讓您那套『保持冷靜』的說辭去見鬼吧！」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80209746_605.jpg&q=75" alt="12月12日，柏林布蘭登堡門前的抗議集會。"></div><p align="center"><em>12月12日，柏林布蘭登堡門前的抗議集會。</em></p>
+
+作家卡羅琳‧埃姆克（Carolin Emcke）也在集會上發表演講稱：「現在是屬於我們的時刻。我們要用行動表明，我們究竟有沒有從歷史中吸取教訓。」她表示，那些事到如今還在談論保持冷靜的人，根本沒有聽清時代發出的警訊。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80209497_605.jpg&q=75" alt="12月12日，萊比錫的抗議集會。"></div><p align="center"><em>12月12日，萊比錫的抗議集會。</em></p>
+
+北威州的杜塞道夫、多特蒙德、伍珀塔爾也都舉行了規模不等的示威集會。在巴伐利亞首府慕尼黑，警方表示，大約八千人參加了示威集會，示威活動是在和平氛圍下進行的。在 薩克森-安哈爾特 州首府馬格德堡，約有600人響應發起者號召，參加了抗議活動。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
+
+> 原文出處：[共同對德國選擇黨「說不」](https://www.dw.com/zh-hant/%E6%95%B8%E8%90%AC%E4%BA%BA%E8%B5%B0%E4%B8%8A%E8%A1%97%E9%A0%AD%E6%8A%97%E8%AD%B0%E5%BE%B7%E5%9C%8B%E9%81%B8%E6%93%87%E9%BB%A8/a-80212647)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 德國外長瓦德富爾喊話北京：中國也要考慮我們的核心利益，是時候向普丁發出明確訊號了
 
 *2026-12-13 11:31｜德聞*
@@ -1772,7 +1810,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 韓國國會請願網站上的一項呼籲終止對中國人免簽政策的倡議，已徵集到超過5萬人聯署。請願者提出這一要求的理由是保障韓國社會的安全。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F65288237_605.jpg&q=75" alt="首爾仁川機場大廳"></div><p align="center"><em>首爾仁川機場大廳</em></p>
+<div align="center"><img src="https://i3.wp.com/static.dw.com/image/65288237_605.jpg?w=1200&ssl=1&quality=75" alt="首爾仁川機場大廳"></div><p align="center"><em>首爾仁川機場大廳</em></p>
 
 （德國之聲中文網）據中央社報導，韓國國會「國民同意請願」網站最近出現要求取消中國公民免簽入境制度的呼聲，其中一項請願截至上周六已有超過5萬人連署。
 
@@ -1792,7 +1830,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 相關請願認為，韓國有必要重新評估中國團體遊客免簽政策，並加強外國人在入境前的身份及犯罪風險審查，並進一步加強國際犯罪訊息共享合作。對於有犯罪記錄的外國人，應進一步收緊入境管理措施。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F74223300_605.jpg&q=75" alt="掛有中文招牌的店鋪"></div><p align="center"><em>掛有中文招牌的店鋪</em></p>
+<div align="center"><img src="https://i3.wp.com/static.dw.com/image/74223300_605.jpg?w=1200&ssl=1&quality=75" alt="掛有中文招牌的店鋪"></div><p align="center"><em>掛有中文招牌的店鋪</em></p>
 
 此外，近期韓國濟州島發生多起涉及中國人的刑事案件，包括發生在中國人之間的暴力案件，也加劇了相關討論。
 
@@ -2106,7 +2144,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 川普大力扶持化石燃料、削減對風能和太陽能的支持，但美國今年創紀錄的新增發電裝機中，約93%來自可再生能源。稅收抵免到期前的搶建潮、人工智慧數據中心的用電需求和伊朗衝突引發的石油危機，共同推高了這股熱潮。不過分析人士警告，化石能源可能捲土重來。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F72532268_605.jpg&q=75" alt="（組合圖）左圖：2025年3月26日，美國總統川普在白宮橢圓形辦公室簽署行政令前，宣佈對所有進口汽車加徵關稅。右圖：2023年11月27日，加利福尼亞州北棕櫚泉（North Palm Springs）的太陽能電池板和風力發電機。"></div><p align="center"><em>（組合圖）左圖：2025年3月26日，美國總統川普在白宮橢圓形辦公室簽署行政令前，宣佈對所有進口汽車加徵關稅。右圖：2023年11月27日，加利福尼亞州北棕櫚泉（North Palm Springs）的太陽能電池板和風力發電機。</em></p>
+<div align="center"><img src="https://i3.wp.com/static.dw.com/image/72532268_605.jpg?w=1200&ssl=1&quality=75" alt="（組合圖）左圖：2025年3月26日，美國總統川普在白宮橢圓形辦公室簽署行政令前，宣佈對所有進口汽車加徵關稅。右圖：2023年11月27日，加利福尼亞州北棕櫚泉（North Palm Springs）的太陽能電池板和風力發電機。"></div><p align="center"><em>（組合圖）左圖：2025年3月26日，美國總統川普在白宮橢圓形辦公室簽署行政令前，宣佈對所有進口汽車加徵關稅。右圖：2023年11月27日，加利福尼亞州北棕櫚泉（North Palm Springs）的太陽能電池板和風力發電機。</em></p>
 
 （德國之聲中文網）美國總統川普在第二任期的大部分時間裡，一直在資助化石燃料、向鑽探開放公共土地、通過貿易協議確保全球對美國石油和天然氣的需求，同時大幅削減對風能和太陽能的支持。
 
@@ -2118,7 +2156,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 但是，隨著能源需求增加（部分原因是耗電巨大的人工智慧數據中心大量興建），而聯邦政府又繼續扶持化石燃料，這股清潔電力熱潮能否持續下去？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79626408_605.jpg&q=75" alt="2026年9月22日，加利福尼亞州卡森（Carson）馬拉松石油公司（Marathon Petroleum）洛杉磯煉油廠外，一處殼牌加油站的價格牌與一面美國國旗相對。牌上顯示，普通汽油每加侖超過6美元，柴油每加侖8美元。"></div><p align="center"><em>2026年9月22日，加利福尼亞州卡森（Carson）馬拉松石油公司（Marathon Petroleum）洛杉磯煉油廠外，一處殼牌加油站的價格牌與一面美國國旗相對。牌上顯示，普通汽油每加侖超過6美元，柴油每加侖8美元。</em></p>
+<div align="center"><img src="https://i3.wp.com/static.dw.com/image/79626408_605.jpg?w=1200&ssl=1&quality=75" alt="2026年9月22日，加利福尼亞州卡森（Carson）馬拉松石油公司（Marathon Petroleum）洛杉磯煉油廠外，一處殼牌加油站的價格牌與一面美國國旗相對。牌上顯示，普通汽油每加侖超過6美元，柴油每加侖8美元。"></div><p align="center"><em>2026年9月22日，加利福尼亞州卡森（Carson）馬拉松石油公司（Marathon Petroleum）洛杉磯煉油廠外，一處殼牌加油站的價格牌與一面美國國旗相對。牌上顯示，普通汽油每加侖超過6美元，柴油每加侖8美元。</em></p>
 
 川普政府2025年的《大而美法案》（One Big Beautiful Bill Act）取消了其民主黨前任拜登推出的風能和太陽能項目稅收抵免。但根據保護既有投資的「安全港」規定，2026年7月前開工的項目在本十年結束前仍可申領補貼。
 
@@ -2128,7 +2166,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 2026年2月，川普签署行政命令，指示美軍向燃煤電廠購電。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F62216443_605.jpg&q=75" alt="2013年3月29日，在科羅拉多州西部賴夫爾（Rifle）郊外的一處油氣水力壓裂作業現場，工人們正在維護井口。"></div><p align="center"><em>2013年3月29日，在科羅拉多州西部賴夫爾（Rifle）郊外的一處油氣水力壓裂作業現場，工人們正在維護井口。</em></p>
+<div align="center"><img src="https://i3.wp.com/static.dw.com/image/62216443_605.jpg?w=1200&ssl=1&quality=75" alt="2013年3月29日，在科羅拉多州西部賴夫爾（Rifle）郊外的一處油氣水力壓裂作業現場，工人們正在維護井口。"></div><p align="center"><em>2013年3月29日，在科羅拉多州西部賴夫爾（Rifle）郊外的一處油氣水力壓裂作業現場，工人們正在維護井口。</em></p>
 
 但分析人士認為，清潔電網電力展現出了韌性，部分原因是，與煤電和氣電相比，它在滿足日益增長的能源需求方面 建設成本更低、速度更快 。2025年美國電力需求的增長中，有一半來自人工智慧數據中心。
 
@@ -2308,7 +2346,7 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖�
 
 沃倫‧巴菲特是有史以來最成功的投資人之一。他的粉絲們喜歡他簡單而有智慧的名言，稱他為「奧馬哈的先知」。如今，這位股市傳奇人物以96歲辭世。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80112716_605.jpg&q=75" alt="圖為投資人巴菲特（2013年）"></div><p align="center"><em>圖為投資人巴菲特（2013年）</em></p>
+<div align="center"><img src="https://i3.wp.com/static.dw.com/image/80112716_605.jpg?w=1200&ssl=1&quality=75" alt="圖為投資人巴菲特（2013年）"></div><p align="center"><em>圖為投資人巴菲特（2013年）</em></p>
 
 （德國之聲中文網）「買股票最愚蠢的理由，就是因為它在漲」，這是巴菲特的名言之一。11歲時，他就已買入父親公司的三股股票。
 
@@ -2328,7 +2366,7 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖�
 
 2023年11月，芒格以99歲高齡去世。巴菲特稱讚這位長年的合作夥伴，稱後者是Berkshire Hathaway真正的締造者。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80112704_605.jpg&q=75" alt="圖為2011年時任美國總統歐巴馬向巴菲特頒發自由勳章"></div><p align="center"><em>圖為2011年時任美國總統歐巴馬向巴菲特頒發自由勳章</em></p>
+<div align="center"><img src="https://i3.wp.com/static.dw.com/image/80112704_605.jpg?w=1200&ssl=1&quality=75" alt="圖為2011年時任美國總統歐巴馬向巴菲特頒發自由勳章"></div><p align="center"><em>圖為2011年時任美國總統歐巴馬向巴菲特頒發自由勳章</em></p>
 
 巴菲特每年會邀請股東前往奧馬哈。除了2020和2021年，因新冠疫情而改為線上舉行。但其他年份裡，與巴菲特的這一會晤被稱為「資本家的伍德斯托克」聚會，巴菲特受到明星一樣的對待。他會氣定神閒、心情愉悅地給出一些投資建議，比如：投資要集中，如果你有40個女人，那麼你就一個也不瞭解。一些聰明的建議使他贏得「奧馬哈先知」的稱號。
 
@@ -2338,7 +2376,7 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖�
 
 1952年，巴菲特與蘇珊‧湯普森結婚。他曾說，購買結婚戒指是他一生的最佳投資。他們有三個孩子。1958年，他們以3.1萬美元購買了首座房子，成為億萬富翁後，他們仍住在那裡。七十年代起，巴菲特開始與門克斯（Astrid Menks）同居。但是，他與蘇珊的婚姻卻一直持續到2004年蘇珊去世。兩年後，巴菲特與門克斯結婚。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F57660087_605.jpeg&q=75" alt="圖為巴菲特與長女蘇珊出席一次活動"></div><p align="center"><em>圖為巴菲特與長女蘇珊出席一次活動</em></p>
+<div align="center"><img src="https://i3.wp.com/static.dw.com/image/57660087_605.jpeg?w=1200&ssl=1&quality=75" alt="圖為巴菲特與長女蘇珊出席一次活動"></div><p align="center"><em>圖為巴菲特與長女蘇珊出席一次活動</em></p>
 
 作為世界上最富有的人之一，巴菲特直到最後都生活的相對儉樸。與一些其他的美國超級富豪一樣，巴菲特支持對極其富有的人增稅，以減輕國家債務負擔。他曾在《紐約時報》撰文說，他和朋友們被對富豪十分友好的國會「嬌慣」的時間夠長了。
 
@@ -2366,7 +2404,7 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖�
 
 Swatch近日下架一則亞裔模特兒兒拉眼角做眯眯眼樣子的廣告並致歉，但中國網民並不買賬。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F65717377_605.jpg&q=75" alt="Swatch商店"></div><p align="center"><em>Swatch商店</em></p>
+<div align="center"><img src="https://i3.wp.com/static.dw.com/image/65717377_605.jpg?w=1200&ssl=1&quality=75" alt="Swatch商店"></div><p align="center"><em>Swatch商店</em></p>
 
 （德國之聲中文網）瑞士手錶製造商 Swatch（斯沃琪）近日在 Instagram 以及新浪微博發文，表示已注意到「外界對廣告中模特兒兒形象的疑慮」，並強調這則廣告已在全球全面下架。Swatch 同時致歉，稱「對於可能造成的困擾或誤解，我們深感抱歉」。
 
@@ -2392,7 +2430,7 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖�
 
 兩名德國電影專業的學生在自己的作品被剽竊後與剽竊者對質，並拍攝下這段經歷。如今，這部題為《天才F先生》（The Talented Mr. F）的紀錄片榮獲國際艾美獎。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F76063075_605.jpg&q=75" alt="動畫片《巴蒂》（Butty）中的主角——一個家用機器人"></div><p align="center"><em>動畫片《巴蒂》（Butty）中的主角——一個家用機器人</em></p>
+<div align="center"><img src="https://i3.wp.com/static.dw.com/image/76063075_605.jpg?w=1200&ssl=1&quality=75" alt="動畫片《巴蒂》（Butty）中的主角——一個家用機器人"></div><p align="center"><em>動畫片《巴蒂》（Butty）中的主角——一個家用機器人</em></p>
 
 （德國之聲中文網）這聽起來像是電影劇本裡的情節，卻真真實實地發生在了兩名柏林電影專業學生身上。他們將這段非同尋常的經歷拍成了紀錄片《天才F先生》，並憑借該片榮獲了 國際艾美獎 。
 
@@ -2404,7 +2442,7 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖�
 
 面對作品被公然竊取，亨內伯格和德羅斯特去做了法律咨詢。他們被告知，如果選擇訴訟，過程將既漫長又費用高昂。於是，兩位電影人決定親自採取行動，前往美國與費林頓當面對質，並將這一過程拍攝下來。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F76063102_605.jpg&q=75" alt="莫裡茨‧亨內貝格和尤利烏斯‧德羅斯特"></div><p align="center"><em>莫裡茨‧亨內貝格和尤利烏斯‧德羅斯特</em></p>
+<div align="center"><img src="https://i3.wp.com/static.dw.com/image/76063102_605.jpg?w=1200&ssl=1&quality=75" alt="莫裡茨‧亨內貝格和尤利烏斯‧德羅斯特"></div><p align="center"><em>莫裡茨‧亨內貝格和尤利烏斯‧德羅斯特</em></p>
 
 「我們本來就是拍紀錄片的，」亨內伯格告訴德國之聲，「當時我們腦海中突然閃過一個念頭：這真是一個絕佳的故事——不如把它拍成紀錄片吧。」
 
@@ -2412,7 +2450,7 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖�
 
 「我們看了他的影片部落格，深入瞭解了他的世界，」德羅斯特說，「我們甚至把他看作某種『名人』。我們挖掘出了關於他的許多訊息，非常想和他見上一面。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F76063141_605.jpg&q=75" alt="亨內伯格和德羅斯特和一面貼著各種訊息的牆"></div><p align="center"><em>亨內伯格和德羅斯特和一面貼著各種訊息的牆</em></p>
+<div align="center"><img src="https://i3.wp.com/static.dw.com/image/76063141_605.jpg?w=1200&ssl=1&quality=75" alt="亨內伯格和德羅斯特和一面貼著各種訊息的牆"></div><p align="center"><em>亨內伯格和德羅斯特和一面貼著各種訊息的牆</em></p>
 
 儘管親友們都對塞繆爾‧費林頓感到憤怒，但這兩位年輕的電影製作人卻出奇冷靜。他們心中更多的是困惑：「我們的親友都痛恨塞繆爾，但我們只想弄清楚原因。」
 
@@ -2420,7 +2458,7 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖�
 
 在見面之前，這兩位德國電影人曾設想過各種可能出現的情況：「我們設想他會有強烈的情緒反應——比如逃走、哭泣、感到羞愧，或是表現出攻擊性，但他卻始終保持著絕對的冷靜。這是我們唯一沒預料到的情況。我們原以為他的世界會崩塌，但他卻幾乎沒有任何情緒流露，」他們回憶道。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F76063120_605.jpg&q=75" alt="塞繆爾‧費林頓"></div><p align="center"><em>塞繆爾‧費林頓</em></p>
+<div align="center"><img src="https://i3.wp.com/static.dw.com/image/76063120_605.jpg?w=1200&ssl=1&quality=75" alt="塞繆爾‧費林頓"></div><p align="center"><em>塞繆爾‧費林頓</em></p>
 
 費林頓當時解釋了他如何對影片進行剪輯並加以「改進」，並稱這正是影片取得成功的原因。他同意將所獲獎金悉數交還。他那種冷靜且公事公辦的態度，讓德羅斯特和亨內伯格感到既不安又有趣。交談結束後，三人一起吃了燒烤，還打了一場籃球。
 
@@ -2442,7 +2480,7 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖�
 
 對於原始創作者而言，這起風波反而產生了一些積極影響：自這部紀錄片於2025年10月在德國上映以來，他們的那部動畫短片在YouTube上獲得了更多的關注。亨內伯格和德羅斯特將該片重新上傳，並在片尾字幕中特別鳴謝了塞繆爾‧費林頓。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80029842_605.jpg&q=75" alt="亨內伯格和德羅斯特的團隊獲獎"></div><p align="center"><em>亨內伯格和德羅斯特的團隊獲獎</em></p>
+<div align="center"><img src="https://i3.wp.com/static.dw.com/image/80029842_605.jpg?w=1200&ssl=1&quality=75" alt="亨內伯格和德羅斯特的團隊獲獎"></div><p align="center"><em>亨內伯格和德羅斯特的團隊獲獎</em></p>
 
 如今，這部紀錄片本身也獲得殊榮：德國最負盛名的電視獎項之一——格裡梅獎（Grimme Prize）以及國際艾美獎（International Emmy Award）。
 
@@ -2472,7 +2510,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 37年前，象徵東西德分裂的柏林牆倒塌。親歷這一時代變遷、分別來自東部和西部的三位作家、藝術家講述了他們的記憶，分享了他們對於統一的看法，以及對未來的希望。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79506876_605.jpg&q=75" alt="Deutschland Berlin 1989 | Menschen auf der Mauer am Brandenburger Tor"></div><p align="center"><em>Deutschland Berlin 1989 | Menschen auf der Mauer am Brandenburger Tor</em></p>
+<div align="center"><img src="https://i3.wp.com/static.dw.com/image/79506876_605.jpg?w=1200&ssl=1&quality=75" alt="Deutschland Berlin 1989 | Menschen auf der Mauer am Brandenburger Tor"></div><p align="center"><em>Deutschland Berlin 1989 | Menschen auf der Mauer am Brandenburger Tor</em></p>
 
 （德國之聲中文網）1989年11月9日， 柏林牆倒塌 ，東西德兩側都為之歡呼雀躍。然而37年後，似乎許多人對對方仍抱有相當大的成見：調查顯示，只有少數受訪者認為德國西部人和西部人之間存在強烈的共同體意識，許多人仍然認為 存在著顯著的差異 。
 
@@ -2480,7 +2518,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 1979年出生的作家莉婭‧史翠珊（Lea Streisan）童年時在東柏林親身經歷了柏林牆的倒塌。她在書籍和文章中反復提及並思考自己在東德的經歷。在2019年出版的小說《赫夫蘭‧埃克‧伯佐夫》（Hufeland Ecke Bötzow，烏爾斯坦出版社）中，她以孩子的視角講述了統一時期的故事。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79861710_605.jpg&q=75" alt="作家莉婭‧史翠珊（Lea Streisan）"></div><p align="center"><em>作家莉婭‧史翠珊（Lea Streisan）</em></p>
+<div align="center"><img src="https://i3.wp.com/static.dw.com/image/79861710_605.jpg?w=1200&ssl=1&quality=75" alt="作家莉婭‧史翠珊（Lea Streisan）"></div><p align="center"><em>作家莉婭‧史翠珊（Lea Streisan）</em></p>
 
 「1989年11月9日那一天簡直太棒了，」她在接受德國之聲採訪時說道。當時年僅10歲的她高興壞了，因為母親用所有東德人都收到的100馬克迎新金在西柏林給她買了一雙實用的冬靴。她父母的一位朋友還讓她在超市買了好多糖果，一直吃到聖誕節。
 
@@ -2488,17 +2526,17 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 東德人民通過民權運動和無數次示威遊行，最終促成了這場變革。然而，對許多人來說，他們的目標並非直接解散國家，而是對其進行改革。安克‧福伊希滕貝格（Anke Feuchtenberger）就是其中之一。她1963年出生於東柏林，並在那裡以及前東德的前波莫瑞州長大。如今，她又回到前波莫瑞州生活，但在漢堡應用科學大學任教，因此往返於兩地間。福伊希滕貝格常被譽為德國最具影響力的漫畫家，在國際上也享有盛譽。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79865296_605.jpg&q=75" alt="安克‧福伊希滕貝格（Anke Feuchtenberger）"></div><p align="center"><em>安克‧福伊希滕貝格（Anke Feuchtenberger）</em></p>
+<div align="center"><img src="https://i3.wp.com/static.dw.com/image/79865296_605.jpg?w=1200&ssl=1&quality=75" alt="安克‧福伊希滕貝格（Anke Feuchtenberger）"></div><p align="center"><em>安克‧福伊希滕貝格（Anke Feuchtenberger）</em></p>
 
 「那時候，作為藝術家，我們試圖通過海報和傳單來改變現狀，爭取更多自由，而不是徹底廢除社會主義，」她回憶道。柏林牆的倒塌當時讓她心情很複雜：「我很快意識到，我們的運動中那些富有創造力和革命性的方面很快就被消費主義所抹殺，而原本就顯而易見的民族主義傾向則如虎添翼，」費希滕貝格回憶說，「這讓我感到害怕。」
 
 對於1978年出生於巴登-符騰堡州埃門丁根（Emmendingen）的攝影家西蒙‧門納（Simon Menner）來說，柏林牆的倒塌對孩時的他「很抽象」。柏林當時離他很遠——如今他住在柏林。他說，關於兩德統一時期的電影和紀錄片所展現的東德形象非常黯淡，「但八十年代的西方其實也同樣黯淡而沉悶。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79866211_605.jpg&q=75" alt="攝影家西蒙‧門納（Simon Menner）"></div><p align="center"><em>攝影家西蒙‧門納（Simon Menner）</em></p>
+<div align="center"><img src="https://i3.wp.com/static.dw.com/image/79866211_605.jpg?w=1200&ssl=1&quality=75" alt="攝影家西蒙‧門納（Simon Menner）"></div><p align="center"><em>攝影家西蒙‧門納（Simon Menner）</em></p>
 
 這種失衡令他深感憂慮——部分原因是他自己也曾無意中促成了這種失衡。門納的作品主要關注國家監視及其運作方式。在 東德國安部（史塔西）的檔案 中（現為聯邦檔案館的一部分，可免費查閱），他發現了一批數量龐大的照片，這些照片既令他著迷又令他感到恐懼。他希望能讓更多人對此有所瞭解。他的攝影集《絕密》（2012年，Hatje Cantz出版社）收錄了一系列照片，為人們提供了一個窺見史塔西運作的獨特視角。這些照片有時令人毛骨悚然，有時讓人好奇，有時甚至荒誕不經。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79861199_605.jpg&q=75" alt="一張鋪著被縟的床"></div><p align="center"><em>一張鋪著被縟的床</em></p>
+<div align="center"><img src="https://i3.wp.com/static.dw.com/image/79861199_605.jpg?w=1200&ssl=1&quality=75" alt="一張鋪著被縟的床"></div><p align="center"><em>一張鋪著被縟的床</em></p>
 
 西蒙‧門納也想查閱西德聯邦情報局（BND）的照片檔案。「我嘗試了一年，但始終未能成功。」 事後看來，他覺得自己的項目有問題，過於片面，只關注了東德的歷史。門納認為，西德情報機構在20世紀60年代「也並非清白」，而現在「是時候」對這段歷史進行批判性審視了。在他看來，坦誠面對德國共同的歷史是實現真正統一的先決條件。
 
@@ -2506,7 +2544,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 人們對這類故事的興趣依然濃厚。2023年，安克‧福伊希滕貝格出版了近500頁的插畫小說《布穀鳥同志》（由Reprodukt出版社出版）。這是第一部獲得萊比錫書展小說類提名的插畫小說。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79865413_605.jpg&q=75" alt="《布穀鳥同志》中的一幅插畫"></div><p align="center"><em>《布穀鳥同志》中的一幅插畫</em></p>
+<div align="center"><img src="https://i3.wp.com/static.dw.com/image/79865413_605.jpg?w=1200&ssl=1&quality=75" alt="《布穀鳥同志》中的一幅插畫"></div><p align="center"><em>《布穀鳥同志》中的一幅插畫</em></p>
 
 故事從主人公20世紀60年代在虛構的東德村莊普裡奇塔諾夫（Pritschitanow）度過的童年講到兩德統一後的時代。福伊希滕貝格將她成長過程的自傳式記憶融入其中，並結合了奇幻和虛構的元素。這位藝術家表示，她感到驚訝的是，「柏林牆倒塌這麼多年之後，我的故事在西部州仍然引起了如此強烈的共鳴。」主人公克斯汀很少見到父母，因為他們是雙職工，這一點在朗讀會上經常被提及。在東德，人人享有工作權，但工作同時也被視為公民義務。那麼，西部州的人對此的關注的原因是否因為長期以來在西部州父母雙方都從事全職工作的情況遠不如前東德普遍？費希滕貝格爾認為，這種可能性很大。
 

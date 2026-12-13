@@ -1,8 +1,8 @@
 ### “威士特丹号”邮轮载近2,000名国际游客抵达西哈努克港
 
-*2026-12-11｜Agence Kampuchea Presse - AKP*
+*2026-12-11*
 
-“威士特丹号”邮轮载近2,000名国际游客抵达西哈努克港
+柬新社 金边，2026年12月11日
 
 国际邮轮“威士特丹号”（Westerdam）于周五载着近2,000名外国游客抵达柬埔寨，并安全停靠西哈努克自治港。这是该邮轮在本年度旱季期间第二次到访柬埔寨。
 
@@ -26,9 +26,13 @@
 
 “威士特丹号”上一次到访西哈努克港是在2026年12月1日，当时该邮轮载着1,877名游客抵达柬埔寨，进行为期一天的访问。
 
-中文编译: 英淑萍（Im Sopheap）
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/11/N_107.jpg?w=1200&ssl=1&quality=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
 
-標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/11/N_108.jpg?w=1200&ssl=1&quality=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/11/N_109.jpg?w=1200&ssl=1&quality=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+
+中文编译: 英淑萍（Im Sopheap）
 
 > 原文出處：[“威士特丹号”邮轮载近2,000名国际游客抵达西哈努克港](https://cn.akp.gov.kh/post/detail/376)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
 
@@ -36,7 +40,9 @@
 ---
 ### 柬埔寨呼吁加强对平民的保护并尊重国际法
 
-*2026-12-11｜Agence Kampuchea Presse - AKP*
+*2026-12-11*
+
+柬新社 金边，2026年12月11日
 
 柬埔寨呼吁在武装冲突中进一步加强对平民及人道主义工作人员的保护，并敦促各方遵守国际人道主义法，通过和平方式解决争端。
 
@@ -52,9 +58,11 @@
 
 他还重申，柬埔寨坚定支持《国际人道主义法全球倡议》（Global Initiative on International Humanitarian Law），并愿意分享相关实践经验。同时，他敦促各方保护平民、尊重国际法，并通过和平方式解决争端。
 
-中文编译: 英淑萍（Im Sopheap）
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/11/N_105.jpg?w=1200&ssl=1&quality=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
 
-標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/11/N_106.jpg?w=1200&ssl=1&quality=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
+
+中文编译: 英淑萍（Im Sopheap）
 
 > 原文出處：[柬埔寨呼吁加强对平民的保护并尊重国际法](https://cn.akp.gov.kh/post/detail/375)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
 
@@ -62,7 +70,9 @@
 ---
 ### 德崇国际机场入选“世界最美机场”榜单
 
-*2026-12-11｜Agence Kampuchea Presse - AKP*
+*2026-12-11*
+
+柬新社 金边，2026年12月11日
 
 柬埔寨驻法国大使吕大卫阁下在其Facebook个人主页上宣布，柬埔寨德崇国际机场（Techo International Airport）荣获凡尔赛奖（Prix Versailles）认可，入选“世界最美机场”榜单。
 
@@ -84,9 +94,17 @@
 
 该机场按照国际民航标准被评定为4F级国际机场，这是全球机场等级中的最高级别，能够接纳各类航空器，包括空中客车A380和波音747等世界上最大的客运飞机。
 
-中文编译: 英淑萍（Im Sopheap）
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/11/N_100.jpg?w=1200&ssl=1&quality=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
 
-標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/11/N_101.jpg?w=1200&ssl=1&quality=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/11/N_102.jpg?w=1200&ssl=1&quality=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/11/N_103.jpg?w=1200&ssl=1&quality=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/11/N_104.jpg?w=1200&ssl=1&quality=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
+
+中文编译: 英淑萍（Im Sopheap）
 
 > 原文出處：[德崇国际机场入选“世界最美机场”榜单](https://cn.akp.gov.kh/post/detail/374)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
 
@@ -94,9 +112,9 @@
 ---
 ### 柬埔寨2026年前11个月国际贸易额突破695亿美元
 
-*2026-12-10｜Agence Kampuchea Presse - AKP*
+*2026-12-10*
 
-柬埔寨2026年前11个月国际贸易额突破695亿美元
+柬新社 金边，2026年12月10日
 
 2026年前11个月，柬埔寨国际贸易总额约达695.4亿美元，较去年同期增长20.3%。这一增长反映出柬埔寨出口和进口持续扩大，同时王国在维持现有市场的基础上，不断拓展与新贸易伙伴的经贸关系。
 
@@ -122,9 +140,9 @@
 
 根据柬埔寨商务部的数据，2025年柬埔寨国际贸易总额达到652.5亿美元，较2024年增长18%。
 
-中文编译: 英淑萍（Im Sopheap）
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/11/5.jpg?w=1200&ssl=1&quality=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
 
-標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+中文编译: 英淑萍（Im Sopheap）
 
 > 原文出處：[柬埔寨2026年前11个月国际贸易额突破695亿美元](https://cn.akp.gov.kh/post/detail/373)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
 
@@ -132,9 +150,11 @@
 ---
 ### 俄罗斯汽车制造商GAZ集团有意在柬埔寨设立汽车组装厂
 
-*2026-12-10｜Agence Kampuchea Presse - AKP*
+*2026-12-10*
 
-俄罗斯汽车制造商GAZ集团有意在柬埔寨设立汽车组装厂
+Share to ៖​
+
+柬新社 金边，2026年12月10日
 
 随着柬埔寨汽车产业持续发展，俄罗斯汽车制造商GAZ集团正在探讨在柬埔寨设立汽车组装厂或汽车零部件制造厂的可能性。
 
@@ -150,53 +170,19 @@
 
 他还指出，皇家政府已完成对《2015—2025年柬埔寨工业发展政策》的评估，并正在制定2026—2035年新的工业发展政策。根据即将出台的新政策，针对汽车组装项目的投资优惠措施将进一步完善，以使相关政策更加有力、明确并具有竞争力。
 
-中文编译: 英淑萍（Im Sopheap）
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/11/4.jpg?w=1200&ssl=1&quality=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
 
-標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+中文编译: 英淑萍（Im Sopheap）
 
 > 原文出處：[俄罗斯汽车制造商GAZ集团有意在柬埔寨设立汽车组装厂](https://cn.akp.gov.kh/post/detail/372)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
-### 汽车和电子产业将助力柬埔寨于2029年顺利脱离最不发达国家行列
-
-*2026-12-10｜Agence Kampuchea Presse - AKP*
-
-汽车和电子产业将助力柬埔寨于2029年顺利脱离最不发达国家行列
-
-柬埔寨首相洪玛奈亲王表示，柬埔寨不断发展的汽车和电子产业正在经济转型过程中发挥日益重要的作用，将有助于确保柬埔寨于2029年顺利、可持续地脱离最不发达国家（LDC）行列，同时支持实现国家2050年长期发展愿景。
-
-洪玛奈亲王于周四在磅清扬省磅特拉拉县TH Automotive Manufacturing Co., Ltd.汽车制造与组装厂的雪佛兰（Chevrolet）生产线正式启用仪式上发表讲话时表示，目前柬埔寨共有15家汽车组装厂，其中10家已投入运营，2家尚未开始运营，另有3家正在建设中。
-
-他指出：“这些工厂的总投资额接近2.48亿美元，其中约28%来自国内投资者，72%来自外国投资者。”
-
-他补充说，汽车组装产业还为柬埔寨创造了超过2,741个就业岗位，充分体现了该产业在促进就业和推动国家工业发展方面日益增长的贡献。
-
-洪玛奈亲王将汽车和电子产业取得的进展归功于皇家政府为实现经济基础多元化和工业结构转型所作出的努力。
-
-他指出，柬埔寨正逐步从劳动密集型制造业转向以技能、科学和先进技术为驱动力的产业，从而建立更加多元化、更具竞争力的工业基础。
-
-首相强调，近年来柬埔寨在工业发展方面取得的成就，已成为确保国家于2029年顺利、安全脱离最不发达国家行列的重要保障和推动力量。
-
-他补充说，加强这些新兴产业将提升柬埔寨的经济韧性和竞争力，同时为实现国家2050年长期发展愿景作出贡献。
-
-他表示，汽车组装和电子制造业的扩张，也充分展现了柬埔寨在为下一阶段经济发展作准备的过程中，积极吸引投资、创造就业机会，并推动工业生产向更高附加值领域转型的努力。
-
-TH Automotive Manufacturing Co., Ltd.是一家100%由柬埔寨资本拥有的汽车组装企业，在该工厂投资近2,000万美元。工厂占地11公顷，位于磅清扬省磅特拉拉县Saeb乡Khnay Korkoh村的5号国道沿线。
-
-中文编译: 英淑萍（Im Sopheap）
-
-標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
-
-> 原文出處：[汽车和电子产业将助力柬埔寨于2029年顺利脱离最不发达国家行列](https://cn.akp.gov.kh/post/detail/371)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 柬埔寨发展理事会11月份批准价值约10亿美元的新投资项目
 
-*2026-12-10｜Agence Kampuchea Presse - AKP*
+*2026-12-10*
 
-柬埔寨发展理事会11月份批准价值约10亿美元的新投资项目
+Share to ៖​
 
 柬新社 金边， 2026 年 12 月 10 日
 
@@ -214,9 +200,13 @@ TH Automotive Manufacturing Co., Ltd.是一家100%由柬埔寨资本拥有的汽
 
 投资资本额的增长表明，柬埔寨持续吸引大型投资项目，尤其是在农业和农工业领域。与此同时，工业领域仍然是推动投资活动和创造就业机会的主要动力。
 
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/10/65.jpg?w=1200&ssl=1&quality=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
+
 中文编译 : 英淑萍 （ Im Sopheap ）
 
-標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+最新消息
+
+* * *
 
 > 原文出處：[柬埔寨发展理事会11月份批准价值约10亿美元的新投资项目](https://cn.akp.gov.kh/post/detail/370)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
 
@@ -224,9 +214,9 @@ TH Automotive Manufacturing Co., Ltd.是一家100%由柬埔寨资本拥有的汽
 ---
 ### 洪玛奈总理：柬埔寨欢迎与友好国家开展军事合作
 
-*2026-12-10｜Agence Kampuchea Presse - AKP*
+*2026-12-10*
 
-洪玛奈总理：柬埔寨欢迎与友好国家开展军事合作
+柬新社 金边，2026年12月10日
 
 柬埔寨王国政府首相洪玛奈亲王表示，柬埔寨始终对与友好国家开展军事合作持开放和欢迎态度，以增强柬埔寨皇家武装部队（RCAF）的能力，并为促进地区及全球和平、稳定与安全作出贡献。
 
@@ -248,9 +238,13 @@ TH Automotive Manufacturing Co., Ltd.是一家100%由柬埔寨资本拥有的汽
 
 通过此类合作，柬埔寨希望进一步增强自身国防能力，同时为维护地区及国际和平与安全作出建设性贡献。
 
-中文编译: 英淑萍（Im Sopheap）
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/10/62.jpg?w=1200&ssl=1&quality=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
 
-標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/10/63.jpg?w=1200&ssl=1&quality=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/10/64.jpg?w=1200&ssl=1&quality=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+
+中文编译: 英淑萍（Im Sopheap）
 
 > 原文出處：[洪玛奈总理：柬埔寨欢迎与友好国家开展军事合作](https://cn.akp.gov.kh/post/detail/369)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
 
@@ -258,9 +252,9 @@ TH Automotive Manufacturing Co., Ltd.是一家100%由柬埔寨资本拥有的汽
 ---
 ### 柬中“金龙-2026”联合军事演习圆满结束
 
-*2026-12-10｜Agence Kampuchea Presse - AKP*
+*2026-12-10*
 
-柬中“金龙-2026”联合军事演习圆满结束
+柬新社 金边，2026年12月10日
 
 柬中“金龙-2026”联合军事演习于周三圆满结束，为期15天。此次演习再次彰显了两国加强国防合作、深化全面战略伙伴关系的坚定承诺。
 
@@ -280,9 +274,13 @@ TH Automotive Manufacturing Co., Ltd.是一家100%由柬埔寨资本拥有的汽
 
 此次大规模联合演习涵盖海上、空中和陆地行动，并动用了多种军事装备，包括军舰、直升机、装甲车辆、火炮、指挥与控制系统以及无人机（UAV）。
 
-中文编译 : 英淑萍 （ Im Sopheap ）
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/10/59.jpg?w=1200&ssl=1&quality=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
 
-標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/10/60.jpg?w=1200&ssl=1&quality=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/10/61.jpg?w=1200&ssl=1&quality=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+
+中文编译 : 英淑萍 （ Im Sopheap ）
 
 > 原文出處：[柬中“金龙-2026”联合军事演习圆满结束](https://cn.akp.gov.kh/post/detail/368)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
 
@@ -290,15 +288,51 @@ TH Automotive Manufacturing Co., Ltd.是一家100%由柬埔寨资本拥有的汽
 ---
 ### 首相鼓励柬埔寨人民自豪地穿着传统高棉服饰
 
-*2026-12-08｜Agence Kampuchea Presse - AKP*
+*2026-12-08*
 
-首相鼓励柬埔寨人民自豪地穿着传统高棉服饰
+<div align="center"><img src="https://i3.wp.com/akp.gov.kh/fronts/img/akp-english.png?w=1200&ssl=1&quality=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
 
-柬埔寨王国首相洪玛奈亲王鼓励柬埔寨人民充满自信和自豪地穿着传统高棉服饰，并强调柬埔寨文化遗产在获得国际认可之前，已经过联合国教科文组织（UNESCO）专家及成员国的全面审查。 周二，洪玛奈亲王在金边出席日本大型电子及机械零部件制造商美蓓亚（柬埔寨）有限公司成立15周年庆祝活动时，再次对2026年12月2日柬埔寨传统婚礼被列入联合国教科文组织《人类非物质文化遗产代表作名录》表示祝贺。 首相强调，柬埔寨文化专家为支持申遗工作开展了大量研究和资料整理工作，并指出，申报文件已经由联合国教科文组织专家及成员国代表进行审查。他补充说，在整个审查过程中，其他成员国均未提出异议。 他强调，柬埔寨没有必要挪用其他国家的文化，因为王国拥有充分的历史证据和大量研究资料，能够证明其文化传统的历史渊源，其中包括保存在古代寺庙建筑结构上的相关图像和雕刻。 洪玛奈亲王还鼓励所有柬埔寨人民，包括居住在海外的柬埔寨同胞，自豪地穿着传统高棉服饰，因为这是祖先世代传承下来的宝贵遗产。他呼吁公众积极保护和传承这一文化瑰宝，让其能够延续至子孙后代。 柬埔寨传统婚礼通过其独特的仪式，体现了柬埔寨悠久的历史、信仰、宗教价值观及家庭习俗，其中包括“Sompeas Ptem”（敬拜仪式）和“Preah Thong Toang Sbai”（披戴纱笼仪式），以及传统音乐、舞蹈、服饰和美食。 柬埔寨传统婚礼成功列入联合国教科文组织《人类非物质文化遗产代表作名录》，标志着柬埔寨在国际上推广本国文化认同以及加强保护和传承祖先文化遗产、使其延续至后代的努力迈出了重要一步。
+Share to ៖​
+
+柬新社，金边2026年12月8日
+
+柬埔寨王国首相洪玛奈亲王鼓励柬埔寨人民充满自信和自豪地穿着传统高棉服饰，并强调柬埔寨文化遗产在获得国际认可之前，已经过联合国教科文组织（UNESCO）专家及成员国的全面审查。
+
+周二，洪玛奈亲王在金边出席日本大型电子及机械零部件制造商美蓓亚（柬埔寨）有限公司成立15周年庆祝活动时，再次对2026年12月2日柬埔寨传统婚礼被列入联合国教科文组织《人类非物质文化遗产代表作名录》表示祝贺。
+
+首相强调，柬埔寨文化专家为支持申遗工作开展了大量研究和资料整理工作，并指出，申报文件已经由联合国教科文组织专家及成员国代表进行审查。他补充说，在整个审查过程中，其他成员国均未提出异议。
+
+他强调，柬埔寨没有必要挪用其他国家的文化，因为王国拥有充分的历史证据和大量研究资料，能够证明其文化传统的历史渊源，其中包括保存在古代寺庙建筑结构上的相关图像和雕刻。
+
+洪玛奈亲王还鼓励所有柬埔寨人民，包括居住在海外的柬埔寨同胞，自豪地穿着传统高棉服饰，因为这是祖先世代传承下来的宝贵遗产。他呼吁公众积极保护和传承这一文化瑰宝，让其能够延续至子孙后代。
+
+柬埔寨传统婚礼通过其独特的仪式，体现了柬埔寨悠久的历史、信仰、宗教价值观及家庭习俗，其中包括“Sompeas Ptem”（敬拜仪式）和“Preah Thong Toang Sbai”（披戴纱笼仪式），以及传统音乐、舞蹈、服饰和美食。
+
+柬埔寨传统婚礼成功列入联合国教科文组织《人类非物质文化遗产代表作名录》，标志着柬埔寨在国际上推广本国文化认同以及加强保护和传承祖先文化遗产、使其延续至后代的努力迈出了重要一步。
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/8/A_04.jpg?w=1200&ssl=1&quality=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/8/A_05.jpg?w=1200&ssl=1&quality=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/8/A_06.jpg?w=1200&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 中文编译：英淑萍 (IM SOPHEAP)
 
-標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+最新消息
+
+* * *
+
+“威士特丹号”邮轮载近2,000名国际游客抵达西哈努克港
+
+柬埔寨2026年前11个月国际贸易额突破695亿美元
+
+俄罗斯汽车制造商GAZ集团有意在柬埔寨设立汽车组装厂
+
+<div align="center"><img src="https://akp.gov.kh/fronts/img/core-img/akp-english.png" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+
+* Email : akponline@akp.gov.kh * ​Tel : ​+855 23 430 564 * Address : ​#62, Preah Monivong Blvd., Phnom Penh, Cambodia
+
+© Copyright AKP 2018. All Rights Reserved.
 
 > 原文出處：[首相鼓励柬埔寨人民自豪地穿着传统高棉服饰](https://cn.akp.gov.kh/post/detail/367)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
 
@@ -306,9 +340,9 @@ TH Automotive Manufacturing Co., Ltd.是一家100%由柬埔寨资本拥有的汽
 ---
 ### 柬中高度评价排雷合作成果 续深化民生与安全领域协作
 
-*2026-02-12｜Agence Kampuchea Presse - AKP*
+*2026-02-12*
 
-柬中高度评价排雷合作成果 续深化民生与安全领域协作
+Share to ៖​
 
 柬新社金边，2026年2月12日—— 柬埔寨扫雷行动与受害者援助机构（CMAA）与中国驻柬埔寨大使馆高度评价双方在排雷领域取得的积极成果，并重申将继续深化合作，携手减少事故风险、改善民生福祉。
 
@@ -318,13 +352,15 @@ TH Automotive Manufacturing Co., Ltd.是一家100%由柬埔寨资本拥有的汽
 
 汪文斌大使祝贺柬埔寨排雷事业取得显著成效。他强调，排雷合作是柬中务实合作的重要优先领域。中方将继续支持柬埔寨排雷事业，助力拯救生命、改善人民生活条件。双方并计划于2026年开展联合实地考察，推进相关项目落实。
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F12%2F1.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F12%2F1.jpg&q=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F12%2F2.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F12%2F2.jpg&q=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F12%2F3.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F12%2F3.jpg&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
-標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+图片：CMAA
+
+中文编译：金华良
 
 > 原文出處：[柬中高度评价排雷合作成果 续深化民生与安全领域协作](https://cn.akp.gov.kh/post/detail/1)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
 
@@ -332,21 +368,33 @@ TH Automotive Manufacturing Co., Ltd.是一家100%由柬埔寨资本拥有的汽
 ---
 ### 汪文斌大使向2108户流离失所家庭提供援助物资
 
-*2026-04-12｜Agence Kampuchea Presse - AKP*
+*2026-04-12*
 
-Single Featured Post
+Share to ៖​
 
-汪文斌大使向2108户流离失所家庭提供援助物资
+柬新社金边，2026年4月12日 ——
+
+<div align="center"><img src="https://akp.gov.khhttps//cloud.vdootech.com/cn/2026/Aprial/12/i1.jpg" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
+
+<div align="center"><img src="https://akp.gov.khhttps//cloud.vdootech.com/cn/2026/Aprial/12/i2.jpg" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
+
+<div align="center"><img src="https://akp.gov.khhttps//cloud.vdootech.com/cn/2026/Aprial/12/i3.jpg" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+
+<div align="center"><img src="https://akp.gov.khhttps//cloud.vdootech.com/cn/2026/Aprial/12/i4.jpg" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+
+<div align="center"><img src="https://akp.gov.khhttps//cloud.vdootech.com/cn/2026/Aprial/12/i5.jpg" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
+
+<div align="center"><img src="https://akp.gov.khhttps//cloud.vdootech.com/cn/2026/Aprial/12/i6.jpg" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
+
+<div align="center"><img src="https://akp.gov.khhttps//cloud.vdootech.com/cn/2026/Aprial/12/i7.jpg" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
+
+<div align="center"><img src="https://akp.gov.khhttps//cloud.vdootech.com/cn/2026/Aprial/12/i8.jpg" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
 中国驻柬埔寨大使汪文斌于4月12日前往卜迭棉芷省与奥多棉芷省临时安置点，慰问当地流离失所民众，并向共计2108户家庭提供人道主义援助物资。其中，卜迭棉芷省共计1700户，奥多棉芷省408户。
 
-“威士特丹号”邮轮载近2,000名国际游客抵达西哈努克港
+照片：卜迭棉芷省政府/奥多棉芷省政府
 
-柬埔寨2026年前11个月国际贸易额突破695亿美元
-
-俄罗斯汽车制造商GAZ集团有意在柬埔寨设立汽车组装厂
-
-標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+记者：金华良
 
 > 原文出處：[汪文斌大使向2108户流离失所家庭提供援助物资](https://cn.akp.gov.kh/post/detail/74)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
 
@@ -354,33 +402,39 @@ Single Featured Post
 ---
 ### 洪玛奈首相会见亚投行行长兼董事会主席
 
-*2026-04-01｜Agence Kampuchea Presse - AKP*
+*2026-04-01*
 
-Single Featured Post
+Share to ៖​
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FAprial%2F1%2FM_21.jpg&q=75)
+柬新社金边，2026年4月1日——
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FAprial%2F1%2FM_22.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FAprial%2F1%2FM_21.jpg&q=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FAprial%2F1%2FM_23.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FAprial%2F1%2FM_22.jpg&q=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FAprial%2F1%2FM_24.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FAprial%2F1%2FM_23.jpg&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FAprial%2F1%2FM_25.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FAprial%2F1%2FM_24.jpg&q=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FAprial%2F1%2FM_26.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FAprial%2F1%2FM_25.jpg&q=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FAprial%2F1%2FM_27.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FAprial%2F1%2FM_26.jpg&q=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
 
-柬埔寨首相于年4月1日上午在和平大厦会见亚洲基础设施投资银行（AIIB）行长兼董事会主席邹加怡，双方进行了礼节性拜会并就相关工作交换意见。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FAprial%2F1%2FM_27.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+
+柬埔寨首相 洪玛奈 于年4月1日上午在和平大厦会见亚洲基础设施投资银行（AIIB）行长兼董事会主席邹加怡，双方进行了礼节性拜会并就相关工作交换意见。
+
+图片：Kul Renny
+
+最新消息
+
+* * *
 
 “威士特丹号”邮轮载近2,000名国际游客抵达西哈努克港
 
 柬埔寨2026年前11个月国际贸易额突破695亿美元
 
 俄罗斯汽车制造商GAZ集团有意在柬埔寨设立汽车组装厂
-
-標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 > 原文出處：[洪玛奈首相会见亚投行行长兼董事会主席](https://cn.akp.gov.kh/post/detail/60)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
 
@@ -388,39 +442,33 @@ Single Featured Post
 ---
 ### 驻柬外交使节及国际组织代表赴菩萨省实地视察泰军侵犯行为
 
-*2026-03-27｜Agence Kampuchea Presse - AKP*
+*2026-03-27*
 
-Single Featured Post
+Share to ៖​
 
-驻柬外交使节及国际组织代表赴菩萨省实地视察泰军侵犯行为
+柬新社菩萨省2026年3月27日 --
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_1.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_1.jpg&q=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_2.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_2.jpg&q=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_3.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_3.jpg&q=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_4.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_4.jpg&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_5.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_5.jpg&q=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_6.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_6.jpg&q=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_7.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_7.jpg&q=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_8.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_8.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_9.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_9.jpg&q=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
 
 驻柬埔寨的各国大使及多个国际组织代表于3月27日前往菩萨省威荣县特摩达乡，实地视察泰军侵犯柬埔寨主权的行为。该视察活动由柬埔寨副首相兼外交与国际合作部部长巴速坤率团出席。
 
-“威士特丹号”邮轮载近2,000名国际游客抵达西哈努克港
-
-柬埔寨2026年前11个月国际贸易额突破695亿美元
-
-俄罗斯汽车制造商GAZ集团有意在柬埔寨设立汽车组装厂
-
-標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+图片：Khem Sovannara
 
 > 原文出處：[驻柬外交使节及国际组织代表赴菩萨省实地视察泰军侵犯行为](https://cn.akp.gov.kh/post/detail/58)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
 
@@ -428,19 +476,31 @@ Single Featured Post
 ---
 ### 碧占莫妮夫人向磅清扬省烈士家属移交新居
 
-*2026-03-09｜Agence Kampuchea Presse - AKP*
+*2026-03-09*
 
-Single Featured Post
+Share to ៖​
+
+柬新社磅清扬，2026年3月9日——
+
+<div align="center"><img src="https://www.akp.gov.khhttps//cloud.vdootech.com/cn/2026/March/9/M_24.jpg" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
+
+<div align="center"><img src="https://www.akp.gov.khhttps//cloud.vdootech.com/cn/2026/March/9/M_25.jpg" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
+
+<div align="center"><img src="https://www.akp.gov.khhttps//cloud.vdootech.com/cn/2026/March/9/M_26.jpg" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+
+<div align="center"><img src="https://www.akp.gov.khhttps//cloud.vdootech.com/cn/2026/March/9/M_27.jpg" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+
+<div align="center"><img src="https://www.akp.gov.khhttps//cloud.vdootech.com/cn/2026/March/9/M_28.jpg" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
+
+<div align="center"><img src="https://www.akp.gov.khhttps//cloud.vdootech.com/cn/2026/March/9/M_29.jpg" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
+
+<div align="center"><img src="https://www.akp.gov.khhttps//cloud.vdootech.com/cn/2026/March/9/M_30.jpg" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
+
+<div align="center"><img src="https://www.akp.gov.khhttps//cloud.vdootech.com/cn/2026/March/9/M_31.jpg" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
 柬埔寨第一夫人碧占莫妮前往磅清扬省，向为保卫国家领土而牺牲的烈士家属移交新居。此次移交的新居是由洪玛奈首相与碧占莫妮夫人共同捐赠，同时移交的物资包括慰问金、生活用品和食品等物资。
 
-“威士特丹号”邮轮载近2,000名国际游客抵达西哈努克港
-
-柬埔寨2026年前11个月国际贸易额突破695亿美元
-
-俄罗斯汽车制造商GAZ集团有意在柬埔寨设立汽车组装厂
-
-標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+（图片：洪玛奈首相官方脸书）
 
 > 原文出處：[碧占莫妮夫人向磅清扬省烈士家属移交新居](https://cn.akp.gov.kh/post/detail/35)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
 
@@ -448,25 +508,33 @@ Single Featured Post
 ---
 ### 洪森亲王会见法语国家国际组织秘书长
 
-*2026-03-02｜Agence Kampuchea Presse - AKP*
+*2026-03-02*
 
-Single Featured Post
+<div align="center"><img src="https://i3.wp.com/akp.gov.kh/fronts/img/akp-english.png?w=1200&ssl=1&quality=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_4.jpg&q=75)
+Share to ៖​
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_5.jpg&q=75)
+柬新社金边，2026年3月2日——
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_6.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_4.jpg&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_7.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_5.jpg&q=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_8.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_6.jpg&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_9.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_7.jpg&q=75" alt="Image 17"></div><p align="center"><em>Image 17</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_8.jpg&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_9.jpg&q=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
 
 今日上午，柬埔寨代国家元首洪森亲王在金边团结大楼会见法语国家国际组织（OIF）秘书长路易丝·穆希基瓦博（Louise Mushikiwabo）女士，双方进行了礼节性拜会并就相关工作交换意见。
 
 图片：Hun Yuthkun & Kok Ky
+
+最新消息
+
+* * *
 
 “威士特丹号”邮轮载近2,000名国际游客抵达西哈努克港
 
@@ -474,7 +542,11 @@ Single Featured Post
 
 俄罗斯汽车制造商GAZ集团有意在柬埔寨设立汽车组装厂
 
-標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+<div align="center"><img src="https://akp.gov.kh/fronts/img/core-img/akp-english.png" alt="Image 25"></div><p align="center"><em>Image 25</em></p>
+
+* Email : akponline@akp.gov.kh * ​Tel : ​+855 23 430 564 * Address : ​#62, Preah Monivong Blvd., Phnom Penh, Cambodia
+
+© Copyright AKP 2018. All Rights Reserved.
 
 > 原文出處：[洪森亲王会见法语国家国际组织秘书长](https://cn.akp.gov.kh/post/detail/27)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
 
@@ -482,23 +554,33 @@ Single Featured Post
 ---
 ### 洪玛奈首相会见新任联合国驻柬协调员
 
-*2026-03-02｜Agence Kampuchea Presse - AKP*
+*2026-03-02*
 
-Single Featured Post
+<div align="center"><img src="https://i3.wp.com/akp.gov.kh/fronts/img/akp-english.png?w=1200&ssl=1&quality=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_10.jpg&q=75)
+Share to ៖​
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_11.jpg&q=75)
+柬新社金边，2026年3月2日——
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_12.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_10.jpg&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_13.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_11.jpg&q=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_14.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_12.jpg&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_15.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_13.jpg&q=75" alt="Image 17"></div><p align="center"><em>Image 17</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_14.jpg&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_15.jpg&q=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
 
 今日上午，柬埔寨首相洪玛奈在金边和平大厦会见新任联合国驻柬埔寨协调员瓦当卡·安瓦尔（Vladanka Andreeva）女士，双方进行了礼节性拜会并就相关工作交换意见。
+
+图片：Kul Renny
+
+最新消息
+
+* * *
 
 “威士特丹号”邮轮载近2,000名国际游客抵达西哈努克港
 
@@ -506,7 +588,11 @@ Single Featured Post
 
 俄罗斯汽车制造商GAZ集团有意在柬埔寨设立汽车组装厂
 
-標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+<div align="center"><img src="https://akp.gov.kh/fronts/img/core-img/akp-english.png" alt="Image 25"></div><p align="center"><em>Image 25</em></p>
+
+* Email : akponline@akp.gov.kh * ​Tel : ​+855 23 430 564 * Address : ​#62, Preah Monivong Blvd., Phnom Penh, Cambodia
+
+© Copyright AKP 2018. All Rights Reserved.
 
 > 原文出處：[洪玛奈首相会见新任联合国驻柬协调员](https://cn.akp.gov.kh/post/detail/26)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
 
@@ -514,35 +600,41 @@ Single Featured Post
 ---
 ### 洪玛奈首相出席和平委员会会议
 
-*2026-02-20｜Agence Kampuchea Presse - AKP*
+*2026-02-20*
 
-Single Featured Post
+Share to ៖​
 
 柬新社华盛顿，2026年2月20日 --
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_1.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_1.jpg&q=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_2.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_2.jpg&q=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_3.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_3.jpg&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_4.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_4.jpg&q=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_5.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_5.jpg&q=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_6.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_6.jpg&q=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_7.jpg&q=75)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_7.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
 2月19日上午（美国时间），柬埔寨首相洪玛奈在美国华盛顿出席美国和平研究所（USIP）举行的“和平委员会”（Board of Peace）会议。该委员会由美国总统特朗普倡议设立。
+
+图片：洪玛奈首相官方脸书
+
+中文编译：金华良
+
+最新消息
+
+* * *
 
 “威士特丹号”邮轮载近2,000名国际游客抵达西哈努克港
 
 柬埔寨2026年前11个月国际贸易额突破695亿美元
 
 俄罗斯汽车制造商GAZ集团有意在柬埔寨设立汽车组装厂
-
-標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 > 原文出處：[洪玛奈首相出席和平委员会会议](https://cn.akp.gov.kh/post/detail/16)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
 
@@ -556,29 +648,31 @@ Single Featured Post
 
 外交部向外国使节通报打击网络犯罪行动情况
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv2.jpg&q=75)
+![](http://web.archive.org/web/20260809161722im_/https://cloud.vdootech.com/cn/February/18/v2.jpg)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv4.jpg&q=75)
+![](http://web.archive.org/web/20260809161722im_/https://cloud.vdootech.com/cn/February/18/v4.jpg)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv6.jpg&q=75)
+![](http://web.archive.org/web/20260809161722im_/https://cloud.vdootech.com/cn/February/18/v6.jpg)
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv7.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv8.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv9.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv10.jpg&q=75)
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv3.jpg&q=75)
+![](http://web.archive.org/web/20260809161722im_/https://cloud.vdootech.com/cn/February/18/v9.jpg)
 
 2月18日上午，柬埔寨外交与国际合作部代理部长Eat Sophea，以及国务部长兼打击网络诈骗委员会秘书长Chhay Sinarith，在金边外交与国际合作部共同主持召开专题通报会，向各国驻柬使节介绍柬埔寨政府近期开展打击网络犯罪行动的有关情况。
 
-“威士特丹号”邮轮载近2,000名国际游客抵达西哈努克港
+柬埔寨部长呼吁确保流离失所平民安全返乡，称仍有逾2万人无法返...
 
-柬埔寨2026年前11个月国际贸易额突破695亿美元
+![](http://web.archive.org/web/20260809161722im_/https://cn.akp.gov.kh/uploads/posts/2026/08/07/8XO7chdVPT0NFaz09k7FBndyRm8bEpQTI94SORdo.jpg)
 
-俄罗斯汽车制造商GAZ集团有意在柬埔寨设立汽车组装厂
+柬埔寨首相鼓励各大学注重教育质量，呼吁学生恪守纪律、秉持诚信
+
+第三届柬埔寨公私部门早餐交流会举办，聚焦供应链与产业转型
+
+![](http://web.archive.org/web/20260809161722im_/https://cn.akp.gov.kh/uploads/posts/2026/08/05/LuqxojpcoFrcwu42KPT7dTVIqtKI6L0E7k2h9qLP.jpg)
+
+第23届东盟公务员事务合作会议（ACCSM）暨第8届东盟与中日韩公务...
+
+专题：金边在第二届国际议会大会（ISC-2）召开前崛起为议会外交...
+
+![](https://i3.wp.com/web.archive.org/web/20260809161722im_/https:/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&quality=75)
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 

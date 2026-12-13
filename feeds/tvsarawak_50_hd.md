@@ -192,35 +192,11 @@
 
 
 ---
-### Nicholas Kudi pertahan kerusi DUN Baleh bagi penggal kedua
-
-*2026-12-12 13:59｜Steward Dawi*
-
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-39.png&q=75)
-
-KAPIT, 12 Dis: Calon Gabungan Parti Sarawak (GPS) bagi kerusi Dewan Undangan Negeri (DUN) Baleh, Nicholas Kudi Jantai berjaya mengekalkan kemenangannya di kerusi itu dengan majoriti 4,217 undi pada Pilihan Raya Umum (PRU) DUN Sarawak ke-13.
-
-Kudi meraih 5,410 undi, iaitu bersamaan dengan 81.9 peratus daripada keseluruhan undi, sekali gus menewaskan pencabar tunggalnya, Leighton Manjah daripada Parti Bansa Dayak Sarawak (PBDS).
-
-Kemenangan itu menjadikan beliau sekali lagi diberi mandat menjadi wakil rakyat tempatan di kawasan Baleh untuk penggal yang kedua.
-
-Untuk rekod, Kudi telah meraih kemenangan sulung pada PRU DUN Sarawak pada 2021 dengan majoriti 1,909 undi.
-
-Pada pilihan raya 2021, Nicholas memperoleh 3,541 undi, menewaskan Koh Kumbong daripada Parti Sarawak Bersatu (PSB) yang mendapat 1,632 undi, Kenneth Usang George Lagong daripada DAP dengan 470 undi, serta Irwan Iskandar Sukarno Abdullah daripada Parti Bumi Kenyalang (PBK) yang memperoleh 82 undi.
-
-Kudi juga merupakan anak saudara kepada mendiang Tan Sri Datuk Amar Dr James Jemut Masing, yang mewakili Baleh selama lapan penggal berturut-turut sebelum meninggal dunia pada Oktober 2021.
-
-Kemenangannya itu turut menjadi bukti bahawa kedudukan GPS di kawasan Baleh masih kukuh dan berakar.
-
-> 原文出處：[Nicholas Kudi pertahan kerusi DUN Baleh bagi penggal kedua](https://www.tvsarawak.my/2026/12/12/nicholas-kudi-pertahan-kerusi-dun-baleh-bagi-penggal-kedua/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 选战落幕回归服务 沈桂贤：续落实人民委托
 
 *2026-12-12 15:57｜更新：2026-12-13 04:20｜Jeeridyne*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-12-at-23.53.54.jpeg&q=75)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-12-at-23.53.54.jpeg?w=1200&ssl=1&quality=75)
 
 （古晋12日讯）砂人联党主席拿督阿玛沈桂贤表示，随着为期14天竞选活动落下帷幕，人民已作出选择，无论胜选或落败，各方都应重新投入工作，履行各自责任。
 
@@ -246,7 +222,7 @@ Kemenangannya itu turut menjadi bukti bahawa kedudukan GPS di kawasan Baleh masi
 
 *2026-12-12 15:16｜Regina Lee*
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-12-at-22.56.22.jpeg&q=75)
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-12-at-22.56.22.jpeg?w=1200&ssl=1&quality=75)
 
 SIBU, 12 Dis: Calon Gabungan Parti Sarawak (GPS), Datuk Seri Tiong King Sing berjaya mempertahankan kerusi Dewan Undangan Negeri (DUN) Dudong dengan majoriti 13,369 undi, lebih dua kali ganda berbanding 5,806 undi pada pilihan raya negeri 2021.
 
@@ -263,6 +239,40 @@ Pada pilihan raya negeri 2021, Tiong memenangi kerusi Dudong selepas memperoleh 
 Kemenangan kali ini menyaksikan majoriti beliau meningkat sebanyak 7,563 undi, manakala jumlah undi diperoleh bertambah sebanyak 10,173 undi.
 
 > 原文出處：[Tiong pertahan Dudong, majoriti melonjak kepada 13,369 undi](https://www.tvsarawak.my/2026/12/12/tiong-pertahan-dudong-majoriti-melonjak-kepada-13369-undi/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Mandat 77 kerusi bukti kepercayaan rakyat terhadap GPS
+
+*2026-12-12 14:57｜更新：2026-12-12 17:01｜Jeeridyne*
+
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Watermark-25.png?w=1200&ssl=1&quality=75)
+
+KUCHING, 12 Dis: Kemenangan Gabungan Parti Sarawak (GPS) dengan memperoleh 77 kerusi pada Pilihan Raya Umum (PRU) DUN Sarawak Ke-13 mencerminkan kepercayaan rakyat terhadap gabungan itu untuk terus menerajui pentadbiran negeri.
+
+Pengerusi GPS merangkap Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, pencapaian itu merupakan satu amanah dan tanggungjawab besar yang perlu digalas bagi meneruskan agenda pembangunan serta menjamin kesejahteraan rakyat.
+
+GPS berjaya menambah satu kerusi berbanding 76 kerusi yang dimenangi pada Pilihan Raya Sarawak 2021.
+
+Beliau turut merakamkan penghargaan kepada seluruh rakyat Sarawak atas kepercayaan dan keyakinan yang terus diberikan kepada GPS untuk menerajui pentadbiran negeri.
+
+Abang Johari menegaskan bahawa mandat yang diberikan akan diterjemahkan menerusi pelaksanaan dasar dan komitmen yang telah digariskan dalam manifesto GPS.
+
+“Antara keutamaan utama ialah meneruskan usaha mendapatkan kembali hak-hak Sarawak yang masih tertunggak di bawah Perjanjian Malaysia 1963 (MA63), memperkukuh ekonomi serta mempergiat pembangunan infrastruktur di kawasan bandar dan luar bandar,” kata beliau dalam ucapan pengumuman keputusan rasmi PRU DUN Sarawak Ke-13 di BCCK sebentar tadi.
+
+Beliau menyifatkan sektor pendidikan turut menjadi antara fokus utama bagi memastikan generasi muda Sarawak mempunyai masa depan yang lebih cerah.
+
+Menurut Abang Johari, kedudukan ekonomi yang kukuh akan membolehkan kerajaan mempertingkatkan pembangunan dalam pelbagai sektor, termasuk memperluas kemudahan bekalan air dan elektrik di seluruh Sarawak, khususnya di kawasan luar bandar.
+
+Abang Johari turut menyeru seluruh kepimpinan GPS agar terus merapatkan barisan dan memperkukuh kerjasama dalam merealisasikan aspirasi menjadikan Sarawak sebuah wilayah yang maju dan makmur.
+
+Dalam pada itu, beliau merakamkan penghargaan kepada Suruhanjaya Pilihan Raya (SPR) serta pasukan keselamatan atas komitmen mereka dalam memastikan proses pilihan raya berlangsung dengan aman, lancar dan teratur.
+
+Beliau turut menghargai peranan pengamal media dalam menyampaikan laporan secara adil dan saksama, sekali gus membantu rakyat memahami dasar serta agenda pembangunan yang dilaksanakan oleh kerajaan.
+
+Abang Johari menegaskan bahawa GPS akan terus komited melaksanakan amanah yang diberikan rakyat serta meneruskan usaha menjadikan Sarawak antara wilayah termaju di Malaysia. – TVS
+
+> 原文出處：[Mandat 77 kerusi bukti kepercayaan rakyat terhadap GPS](https://www.tvsarawak.my/2026/12/12/mandat-77-kerusi-bukti-kepercayaan-rakyat-terhadap-gps/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

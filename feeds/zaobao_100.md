@@ -266,7 +266,7 @@ Sgcarmart说，公司的安全监测系统发现有人未经授权访问部分�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2b67489ca51128bd7a24c1c8a30c92d6b824f793ce6a5865ea4832b3738d54d4&q=75" alt="习近平将赴美国迈阿密出席G20领导人峰会"></div><p align="center"><em>习近平将赴美国迈阿密出席G20领导人峰会</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe780c9025b5afe33a1ec132e6625bca5f9655b022a5e409ef334aa4f997c58b4&q=75" alt="普京将以视频方式出席G20峰会 泽连斯基接受节日停火提议"></div><p align="center"><em>普京将以视频方式出席G20峰会 泽连斯基接受节日停火提议</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe780c9025b5afe33a1ec132e6625bca5f9655b022a5e409ef334aa4f997c58b4&q=75" alt="普京视讯参与G20峰会商讨俄乌局势 特朗普促泽连斯基赴莫斯科直接谈判"></div><p align="center"><em>普京视讯参与G20峰会商讨俄乌局势 特朗普促泽连斯基赴莫斯科直接谈判</em></p>
 
 总理公署说，黄总理将参与峰会讨论，探讨如何通过鼓励创新的政策和新兴科技推动经济增长。他也将在峰会期间与其他国家领导人举行双边会晤。
 
@@ -494,35 +494,37 @@ Star Learners总裁林丽美（48岁）受访时说：“我们认为这是个�
 
 
 ---
-### 中国科技业者用GPT新模型五分钟仿制《王者荣耀》游戏
+### 中国科技业者用GPT新模型20分钟生成类《王者荣耀》游戏
 
 *2026-12-13 21:03｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4fb7d9b5b272bdf4ff110deb0dcf95dde7bb3530fdaff2b99abc34795ecd1ba4%3Fo%3Dzbimg%26oloc%3Dse&q=5" alt="中国互联网企业猎豹移动董事长傅盛星期六（12月12日）发文称，他借助OpenAI最新推出的GPT-6.3模型，仅用五分钟就生成一款类似《王者荣耀》的网页游戏。图为这款AI生成游戏的角色选择界面。 （傅盛微信公众号）"></div><p align="center"><em>中国互联网企业猎豹移动董事长傅盛星期六（12月12日）发文称，他借助OpenAI最新推出的GPT-6.3模型，仅用五分钟就生成一款类似《王者荣耀》的网页游戏。图为这款AI生成游戏的角色选择界面。 （傅盛微信公众号）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4fb7d9b5b272bdf4ff110deb0dcf95dde7bb3530fdaff2b99abc34795ecd1ba4%3Fo%3Dzbimg%26oloc%3Dse&q=5" alt="中国互联网企业猎豹移动董事长傅盛星期六（12月12日）发文称，他借助OpenAI最新推出的GPT-6.3模型，用20分钟就生成一款类似《王者荣耀》的网页游戏。图为这款AI生成游戏的角色选择界面。 （傅盛微信公众号）"></div><p align="center"><em>中国互联网企业猎豹移动董事长傅盛星期六（12月12日）发文称，他借助OpenAI最新推出的GPT-6.3模型，用20分钟就生成一款类似《王者荣耀》的网页游戏。图为这款AI生成游戏的角色选择界面。 （傅盛微信公众号）</em></p>
 
-中国互联网企业猎豹移动董事长傅盛称，借助美国人工智能（AI）企业OpenAI最新推出的GPT-6.3模型，仅用五分钟就生成一款类似《王者荣耀》、具备基本战斗功能的网页游戏。
+中国互联网企业猎豹移动董事长傅盛称，借助美国人工智能（AI）企业OpenAI最新推出的GPT-6.3模型，仅用20分钟就生成一款类似《王者荣耀》、具备基本战斗功能的网页游戏。但有游戏业界人士指出，这类游戏原型距离商业化成品仍有很大差距。
 
 傅盛星期六（12月12日）在个人微信公众号发文，分享使用GPT-6.3的体验。
 
-傅盛说，他上个月曾要求美国AI企业Anthropic旗下模型Claude Fable 5.2制作网页版《王者荣耀》，耗时一整晚，期间还多次要求模型修改。此次在使用几乎相同提示词、未提供具体技术方案的情况下，GPT-6.3仅用五分钟就生成一个可玩的游戏原型。
+傅盛说，他上个月曾要求美国AI企业Anthropic旗下模型Claude Fable 5.2制作网页版《王者荣耀》，耗时一整晚，期间还多次要求模型修改。此次在使用几乎相同提示词、未提供具体技术方案的情况下，GPT-6.3迅速生成一个可玩的游戏原型。
 
-他直言：“说实话，我的第一反应是，它肯定在糊弄我。”但实际上手后，GPT-6.3的表现却让他特别意外。
+傅盛最初称，新模型仅用五分钟就完成上述任务。但他随后在微博评论区更正，指实际耗时约20分钟，包括模型的思考及生成时间。
+
+他写道：“回去看了一眼是20分钟，主要是去刷牙，回来一看完成了，感觉太快了，不过20分钟也非常快了，是快速迭代的利器。”
 
 据傅盛介绍，这款游戏提供五个可供选择的英雄角色，支持五对五人机对战，并设有小地图、虚拟摇杆、角色技能、防御塔和击杀播报等功能。
 
 傅盛说，新模型的开发速度和美术设计能力尤其令他意外。GPT-6.3不仅能自主调动多个AI智能体并行工作，也能调用图像生成模型制作游戏所需的角色、地图及技能图标等美术素材。
 
-他也坦言，目前GPT-6.3生成的游戏版本还很粗糙，无论是操作手感、游戏平衡性还是细节打磨，与成熟游戏仍有很大差距。但“才5分钟就已经做成这样了，如果让它放开手脚干上整整一晚上，到底能做出什么样的东西？”
+他也坦言，目前GPT-6.3生成的游戏版本还很粗糙，无论是操作手感、游戏平衡性还是细节打磨，与成熟游戏仍有很大差距。
+
+红星资本局引述游戏业界人士指出，GPT-6.3虽能迅速搭建游戏的基本对战框架，但在多人同步、竞技公平、操作手感、数值平衡及长期运营等方面仍有不足，距离商业化成品还有很长距离，其价值更多体现在快速验证创意。
+
+游戏产业分析师张书乐也指出，AI大模型可复制游戏的表面，但难以复制游戏的创意内核及精细化设计。不过，也有受访游戏业者预计，未来一两年内，不少游戏工作者可能面临被AI取代的风险。
 
 游戏科学创始人兼首席执行官冯骥同天在微博发文，以“惨绝人寰”形容自己观看GPT-6.3实测后的感受。
 
 冯骥认为，受先进制程产能瓶颈、组织惯性及现实世界各种制约因素影响，前沿AI目前在各行各业的普及程度仍相当有限，真正的大规模冲击还未到来。
 
-他也认为，AI时代真正稀缺的是最先进的模型及其背后的算力，而非个人使用AI的能力。
-
 冯骥还呼吁公众不要陷入AI焦虑，而应将AI节省下来的时间用于休息、娱乐及与人交往。他认为，当前最重要的问题仍在于人，即人数越来越少、却因AI掌握越来越大权力的人，将如何看待社会其他成员。
-
-冯骥还分享一段GPT-6.3耗时53分钟生成的动画短片。该模型没有调用外部视频生成工具，而是自主编写代码，操控三维制作软件生成动画并合成音乐，期间未经过人工反馈或二次修改。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1e8abba4b274bec0fcb2437fd41f6d5a3dca4e71f83d9cbcbaa5b4f3c52994c5&q=75" alt="国产游戏《黑神话：悟空》制作人冯骥星期六（12月12日）在微博分享一段GPT-6.3耗时53分钟自主生成的动画短片，制作过程未经人工反馈或二次修改。图为动画短片的画面截图。（冯骥微博视频截图）"></div><p align="center"><em>国产游戏《黑神话：悟空》制作人冯骥星期六（12月12日）在微博分享一段GPT-6.3耗时53分钟自主生成的动画短片，制作过程未经人工反馈或二次修改。图为动画短片的画面截图。（冯骥微博视频截图）</em></p>
 
@@ -530,7 +532,7 @@ OpenAI于美国时间星期五（12月11日）发布GPT-6.3 Astra。新模型进
 
 標籤：人工智能、OpenAI、中国、游戏
 
-> 原文出處：[中国科技业者用GPT新模型五分钟仿制《王者荣耀》游戏](https://www.zaobao.com.sg/news/china/story20261213-10147500)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
+> 原文出處：[中国科技业者用GPT新模型20分钟生成类《王者荣耀》游戏](https://www.zaobao.com.sg/news/china/story20261213-10147500)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -952,7 +954,7 @@ OpenAI于美国时间星期五（12月11日）发布GPT-6.3 Astra。新模型进
 
 以色列新政府上台引发两派示威 内坦亚胡号召支持者发声
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F54d28e5a540d08dfb981b016ab24e1eead787f9ec36505be41b78ba9af113ed3&q=75" alt="以色列新政府上台引发两派示威 内坦亚胡号召支持者发声"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/54d28e5a540d08dfb981b016ab24e1eead787f9ec36505be41b78ba9af113ed3?w=800&ssl=1&quality=75" alt="以色列新政府上台引发两派示威 内坦亚胡号召支持者发声"></div>
 
 以色列新政府加强遏制定居者暴力 欧盟期待改善关系
 
@@ -1424,6 +1426,36 @@ Anthropic获纳入纳斯达克100指数，有望为它的股价带来新的提�
 
 
 ---
+### 泰国曼谷空气污染持续 政府敦促居家办公
+
+*2026-12-13 22:08｜联合早报*
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0678fa230c5bb86c57f967bc26d1f2deafd37eab7ba09ee3029bf88a59f10d29?w=800&ssl=1&quality=75" alt="泰国首都曼谷空气污染情况严重，全市笼罩在雾霾中，能见度大幅下降。 （法新社）"></div><p align="center"><em>泰国首都曼谷空气污染情况严重，全市笼罩在雾霾中，能见度大幅下降。 （法新社）</em></p>
+
+（曼谷讯）泰国首都曼谷的空气污染情况持续，全市有八个地区空气中的悬浮颗粒PM2.5浓度超过国家安全标准，市政府促请政府机构、私人企业及教育机构考虑允许员工下周居家办公，以减少出行和车辆排放。
+
+《民族报》报道，曼谷空气质量信息中心星期天（12月13日）上午公布的数据显示，八个监测点的PM2.5浓度超过政府设定的每立方米37.5微克的安全限值，达到开始危害健康的橙色预警级别。
+
+大部分监测站的空气质量指数处于黄色级别，意味着空气质量属中等水平。
+
+尽管当局预计，12月13日至18日期间不会出现逆温现象，但由于风力微弱、空气流通相对不畅，悬浮颗粒仍可能持续积聚。逆温现象会导致污染物滞留在近地面。
+
+曼谷市政府因此促请公共及私人机构，尽可能安排员工星期一和二（14日及15日）居家办公。市政府还呼吁民众避免焚烧垃圾或燃香，多乘搭公共交通工具，并定期检查车辆，确保黑烟排放量不超过规定标准等，从而协助减缓PM2.5的积聚并减轻对公众的影响。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/61dc0e86da59f4bb4bec83eed8ac52ba21dd43b78217ebb830303e88993bf87f?w=800&ssl=1&quality=75" alt="泰国曼谷及40府空气污染超标 未来一周料将加剧"></div><p align="center"><em>泰国曼谷及40府空气污染超标 未来一周料将加剧</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/319904f4699afa9b2f0afe939945705bc85960af0efa4a268fb9fa8b1a9e80b4?w=800&ssl=1&quality=75" alt="泰国烧芭烟雾面积大如曼谷 全国三分一地区空污亮红色预警"></div><p align="center"><em>泰国烧芭烟雾面积大如曼谷 全国三分一地区空污亮红色预警</em></p>
+
+泰国多个地区的空气质量近期因进入旱季开始恶化，首相阿努廷已指示有关部门加快筹备“清洁空气管理办公室”，并推进实施泰国首部专门针对清洁空气的法律。
+
+据首相府消息人士说，泰国议会上个月底通过《清洁空气管理法案》后，阿努廷就向财政部、农业与合作社部、自然资源与环境部、公共卫生部及工业部下达了上述指示。
+
+標籤：泰国、污染、空气质量、曼谷
+
+> 原文出處：[泰国曼谷空气污染持续 政府敦促居家办公](https://www.zaobao.com.sg/news/sea/story20261213-10148917)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 印尼军用直升机演习坠毁 造成六死一伤
 
 *2026-12-13 21:23｜联合早报*
@@ -1454,7 +1486,7 @@ Anthropic获纳入纳斯达克100指数，有望为它的股价带来新的提�
 
 *2026-12-13 21:04｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7062c082ff19f26760f4258774a9c3327be532abb64ffa9e807925c2f066fdbb%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="马国内政部长赛夫丁（中）星期天（12月13日）告诉记者，武吉阿曼警察总部毒品罪案调查部总监胡申星期二（12月15日）将前往印尼首都雅加达，将空军贩毒案主谋德卫乌丁押返马国。 （马新社）"></div><p align="center"><em>马国内政部长赛夫丁（中）星期天（12月13日）告诉记者，武吉阿曼警察总部毒品罪案调查部总监胡申星期二（12月15日）将前往印尼首都雅加达，将空军贩毒案主谋德卫乌丁押返马国。 （马新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7062c082ff19f26760f4258774a9c3327be532abb64ffa9e807925c2f066fdbb?w=800&ssl=1&quality=75" alt="马国内政部长赛夫丁（中）星期天（12月13日）告诉记者，武吉阿曼警察总部毒品罪案调查部总监胡申星期二（12月15日）将前往印尼首都雅加达，将空军贩毒案主谋德卫乌丁押返马国。 （马新社）"></div><p align="center"><em>马国内政部长赛夫丁（中）星期天（12月13日）告诉记者，武吉阿曼警察总部毒品罪案调查部总监胡申星期二（12月15日）将前往印尼首都雅加达，将空军贩毒案主谋德卫乌丁押返马国。 （马新社）</em></p>
 
 马来西亚警方星期二（12月15日）将前往印度尼西亚，将空军贩毒案主谋德卫乌丁押解返马。警方也正追查一对相信涉案的在逃夫妇。
 
@@ -1466,9 +1498,9 @@ Anthropic获纳入纳斯达克100指数，有望为它的股价带来新的提�
 
 他指出，这类案件让警方需要比一般案件更长的调查时间。一般案件的延扣期限是七天加七天，最多14天。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F720b45ee6d90a33b8c07094a9973c231e7ab29ed851725cd5c48854176bef2f3&q=75" alt="马国空军贩毒案 军方：有人仗势绕过安检"></div><p align="center"><em>马国空军贩毒案 军方：有人仗势绕过安检</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/720b45ee6d90a33b8c07094a9973c231e7ab29ed851725cd5c48854176bef2f3?w=800&ssl=1&quality=75" alt="马国空军贩毒案 军方：有人仗势绕过安检"></div><p align="center"><em>马国空军贩毒案 军方：有人仗势绕过安检</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2e354e499276a50ce8422d81b0b969e606912f6f12a6d645f2bbdf598446adc9&q=75" alt="马国空军贩毒案已22人落网 安华：彻查庇护者后再向空军高层问责"></div><p align="center"><em>马国空军贩毒案已22人落网 安华：彻查庇护者后再向空军高层问责</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2e354e499276a50ce8422d81b0b969e606912f6f12a6d645f2bbdf598446adc9?w=800&ssl=1&quality=75" alt="马国空军贩毒案已22人落网 安华：彻查庇护者后再向空军高层问责"></div><p align="center"><em>马国空军贩毒案已22人落网 安华：彻查庇护者后再向空军高层问责</em></p>
 
 赛夫丁提醒，本案涉案人数还可能继续增加，加上马国警方还必须前往印尼调查此案，因此警方若认为延扣期限不足，就必须考虑援引其他法律，例如《2012年国家安全罪行（特别措施）法令》（SOSMA）以获得28天的扣留期限。
 
@@ -1492,7 +1524,7 @@ Anthropic获纳入纳斯达克100指数，有望为它的股价带来新的提�
 
 年底客流高峰 KLIA加开值机柜台和通关闸门
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7cfbb8b1f2acb935651df68cb5562a0917b1d51f7bbdda64b1baeb2cd8b22bf5%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="吉隆坡国际机场预计年底学校假期及圣诞节和新年假期将迎来大量旅客，已经增设值机柜台及电子闸门以应对客流高峰。 （取自吉隆坡国际机场脸书）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7cfbb8b1f2acb935651df68cb5562a0917b1d51f7bbdda64b1baeb2cd8b22bf5?w=800&ssl=1&quality=75" alt="吉隆坡国际机场预计年底学校假期及圣诞节和新年假期将迎来大量旅客，已经增设值机柜台及电子闸门以应对客流高峰。 （取自吉隆坡国际机场脸书）"></div>
 
 吉隆坡国际机场预计年底学校假期及圣诞节和新年假期将迎来大量旅客，已经增设值机柜台及电子闸门以应对客流高峰。 （取自吉隆坡国际机场脸书）
 
@@ -1508,7 +1540,7 @@ Anthropic获纳入纳斯达克100指数，有望为它的股价带来新的提�
 
 新马完成柔佛海峡边界坐标转换 大士海域划界磋商“进展显著”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5dea9d87a3e986809a902fdd491dfd1cb4ee268615da4e082db97aca6f2ba311&q=75" alt="新马完成柔佛海峡边界坐标转换 大士海域划界磋商“进展显著”"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5dea9d87a3e986809a902fdd491dfd1cb4ee268615da4e082db97aca6f2ba311?w=800&ssl=1&quality=75" alt="新马完成柔佛海峡边界坐标转换 大士海域划界磋商“进展显著”"></div>
 
 当局也将在行李领取区增派人手，尤其是第一航站。这是因为第一航站正进行行李处理系统提升工程，行李转盘的运作可能受到影响。
 
@@ -1522,7 +1554,7 @@ Anthropic获纳入纳斯达克100指数，有望为它的股价带来新的提�
 
 *2026-12-13 20:10｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F80e5d93d821f8e93ed6e6783df928f2b59caa68eb955d35210031a82145d6225%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="俄罗斯2022年入侵乌克兰爆发全面俄乌战争。近期，东南亚国家接连曝出公民被骗到俄罗斯充当雇佣兵的恶性事件。据柬埔寨受害公民的家属称，他们是应聘到俄罗斯担任私人保安，不料抵达后却被送去俄乌战争前线。 （路透社）"></div><p align="center"><em>俄罗斯2022年入侵乌克兰爆发全面俄乌战争。近期，东南亚国家接连曝出公民被骗到俄罗斯充当雇佣兵的恶性事件。据柬埔寨受害公民的家属称，他们是应聘到俄罗斯担任私人保安，不料抵达后却被送去俄乌战争前线。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/80e5d93d821f8e93ed6e6783df928f2b59caa68eb955d35210031a82145d6225?w=800&ssl=1&quality=75" alt="俄罗斯2022年入侵乌克兰爆发全面俄乌战争。近期，东南亚国家接连曝出公民被骗到俄罗斯充当雇佣兵的恶性事件。据柬埔寨受害公民的家属称，他们是应聘到俄罗斯担任私人保安，不料抵达后却被送去俄乌战争前线。 （路透社）"></div><p align="center"><em>俄罗斯2022年入侵乌克兰爆发全面俄乌战争。近期，东南亚国家接连曝出公民被骗到俄罗斯充当雇佣兵的恶性事件。据柬埔寨受害公民的家属称，他们是应聘到俄罗斯担任私人保安，不料抵达后却被送去俄乌战争前线。 （路透社）</em></p>
 
 （金边／马尼拉综合讯）柬埔寨副首相兼内政部长苏速卡说，政府已和约20名被诱骗到俄罗斯前线打仗的柬埔寨公民取得联系。
 
@@ -1534,9 +1566,9 @@ Anthropic获纳入纳斯达克100指数，有望为它的股价带来新的提�
 
 俄使馆也坚称，俄罗斯没有通过欺骗手段招募外国公民服兵役。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F155227abb3255a1c679f2aa2c68350484442cb0a5c4de95637e5ae3dbb179fdd&q=75" alt="东南亚多国民众被骗赴俄参战 柬首相下令营救受害公民"></div><p align="center"><em>东南亚多国民众被骗赴俄参战 柬首相下令营救受害公民</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/155227abb3255a1c679f2aa2c68350484442cb0a5c4de95637e5ae3dbb179fdd?w=800&ssl=1&quality=75" alt="东南亚多国民众被骗赴俄参战 柬首相下令营救受害公民"></div><p align="center"><em>东南亚多国民众被骗赴俄参战 柬首相下令营救受害公民</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F31f3d25057414f563e4fa13a4e511f6e111d35c3106c675b65249d7221e55b95&q=75" alt="约30名菲律宾劳工疑被骗到俄参军 菲政府展开搜寻"></div><p align="center"><em>约30名菲律宾劳工疑被骗到俄参军 菲政府展开搜寻</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/31f3d25057414f563e4fa13a4e511f6e111d35c3106c675b65249d7221e55b95?w=800&ssl=1&quality=75" alt="约30名菲律宾劳工疑被骗到俄参军 菲政府展开搜寻"></div><p align="center"><em>约30名菲律宾劳工疑被骗到俄参军 菲政府展开搜寻</em></p>
 
 上个星期三（9日），柬埔寨副首相兼外交部长布拉索昆在金边会见了俄罗斯驻柬大使博罗维克，对柬公民疑被“高薪工作”诱骗到俄打仗表达严重关切，并要求俄罗斯协助寻找并遣返受害的柬公民。
 
@@ -1564,7 +1596,7 @@ Anthropic获纳入纳斯达克100指数，有望为它的股价带来新的提�
 
 *2026-12-13 19:57｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbd7e35fd993751e4f309cdea6bf1beca7c4f4fe504647ef0da91b7087563f57d%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="砂拉越政党联盟主席阿邦佐哈里（左）星期天（12月13日）在砂拉越邦元首府，向邦元首旺朱乃迪（右）宣誓就任新一届砂拉越邦总理。 （马新社）"></div><p align="center"><em>砂拉越政党联盟主席阿邦佐哈里（左）星期天（12月13日）在砂拉越邦元首府，向邦元首旺朱乃迪（右）宣誓就任新一届砂拉越邦总理。 （马新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/bd7e35fd993751e4f309cdea6bf1beca7c4f4fe504647ef0da91b7087563f57d?w=800&ssl=1&quality=75" alt="砂拉越政党联盟主席阿邦佐哈里（左）星期天（12月13日）在砂拉越邦元首府，向邦元首旺朱乃迪（右）宣誓就任新一届砂拉越邦总理。 （马新社）"></div><p align="center"><em>砂拉越政党联盟主席阿邦佐哈里（左）星期天（12月13日）在砂拉越邦元首府，向邦元首旺朱乃迪（右）宣誓就任新一届砂拉越邦总理。 （马新社）</em></p>
 
 （古晋综合讯）马来西亚砂拉越政党联盟星期六在第13届砂拉越邦选举取得压倒性胜利后，联盟主席阿邦佐哈里隔天宣誓就职，继续出任砂拉越邦总理，开启他领导砂政府的第三个任期。
 
@@ -1576,9 +1608,9 @@ Anthropic获纳入纳斯达克100指数，有望为它的股价带来新的提�
 
 砂拉越上届内阁有三名副总理，即道格拉斯、阿旺登雅及沈桂贤。他们预计会继续成为新届内阁要员。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa139b3d1023324c342b27b90faad822b26a65983ed152d530854b1a020b187c4&q=75" alt="砂盟横扫77席狂胜蝉联执政 学者：西马政党未来大选仍须“看砂脸色”"></div><p align="center"><em>砂盟横扫77席狂胜蝉联执政 学者：西马政党未来大选仍须“看砂脸色”</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a139b3d1023324c342b27b90faad822b26a65983ed152d530854b1a020b187c4?w=800&ssl=1&quality=75" alt="砂盟横扫77席狂胜蝉联执政 学者：西马政党未来大选仍须“看砂脸色”"></div><p align="center"><em>砂盟横扫77席狂胜蝉联执政 学者：西马政党未来大选仍须“看砂脸色”</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3447c5efaced36d12a85f31e4b0b7ac0c8a76b2d07744993a75e08214e800770&q=75" alt="砂拉越选举非正式结果：砂盟已得77席确定蝉联执政"></div><p align="center"><em>砂拉越选举非正式结果：砂盟已得77席确定蝉联执政</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/3447c5efaced36d12a85f31e4b0b7ac0c8a76b2d07744993a75e08214e800770?w=800&ssl=1&quality=75" alt="砂拉越选举非正式结果：砂盟已得77席确定蝉联执政"></div><p align="center"><em>砂拉越选举非正式结果：砂盟已得77席确定蝉联执政</em></p>
 
 阿邦佐哈里领导的砂拉越政党联盟（简称砂盟）在星期六（12日）举行的邦选举中赢得总数82个邦议席中的77席，以超过三分之二多数优势蝉联执政。其余五席由民主行动党获得三席，以及全民党和无党籍人士各一席。
 
@@ -1610,7 +1642,7 @@ Anthropic获纳入纳斯达克100指数，有望为它的股价带来新的提�
 
 *2026-12-13 19:27｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff875d4e6ece7d974195c8a396afe3706d44288e64fb76ce5bc77cf1f3fb894f7%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="马来西亚通讯部长法米星期一（12月14日）将访问新加坡，与新加坡和印尼相关部长讨论网络安全议题。 （马新社）"></div><p align="center"><em>马来西亚通讯部长法米星期一（12月14日）将访问新加坡，与新加坡和印尼相关部长讨论网络安全议题。 （马新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f875d4e6ece7d974195c8a396afe3706d44288e64fb76ce5bc77cf1f3fb894f7?w=800&ssl=1&quality=75" alt="马来西亚通讯部长法米星期一（12月14日）将访问新加坡，与新加坡和印尼相关部长讨论网络安全议题。 （马新社）"></div><p align="center"><em>马来西亚通讯部长法米星期一（12月14日）将访问新加坡，与新加坡和印尼相关部长讨论网络安全议题。 （马新社）</em></p>
 
 （吉隆坡综合讯）马来西亚通讯部长法米星期一将访问新加坡一天，与新加坡及印度尼西亚相关部长会面，探讨加强区域社会的互联网安全。
 
@@ -1622,9 +1654,9 @@ Anthropic获纳入纳斯达克100指数，有望为它的股价带来新的提�
 
 新马印三国相关部长也将在这次会面中讨论，社媒平台处理相关内容时，与各国政府缺乏合作所带来的共同挑战。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F95f985c3c3bafc5f24dcac88750ec58178f17cc3d15ff537d795183db15bebbb&q=75" alt="阿末扎希：马国暂无意全面禁用Waze"></div><p align="center"><em>阿末扎希：马国暂无意全面禁用Waze</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/95f985c3c3bafc5f24dcac88750ec58178f17cc3d15ff537d795183db15bebbb?w=800&ssl=1&quality=75" alt="阿末扎希：马国暂无意全面禁用Waze"></div><p align="center"><em>阿末扎希：马国暂无意全面禁用Waze</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8994f6a7fa2fdd175d12e176e48225c60a6c0a7bc06f905941cb4a1e2f801440&q=75" alt="网诈仍猖獗 马国人今年首11个月被骗逾5亿新元"></div><p align="center"><em>网诈仍猖獗 马国人今年首11个月被骗逾5亿新元</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8994f6a7fa2fdd175d12e176e48225c60a6c0a7bc06f905941cb4a1e2f801440?w=800&ssl=1&quality=75" alt="网诈仍猖獗 马国人今年首11个月被骗逾5亿新元"></div><p align="center"><em>网诈仍猖獗 马国人今年首11个月被骗逾5亿新元</em></p>
 
 马国通讯部属下通讯及多媒体委员会今年5月22日发布《儿童保护及风险缓解守则》，并在6月1日正式生效。
 
@@ -1642,7 +1674,7 @@ Anthropic获纳入纳斯达克100指数，有望为它的股价带来新的提�
 
 *2026-12-13 16:53｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F65a8598d9c6bc7c2dbc4b28fe2ddffd81989fa58aa653ebe8dad66f89edf46c7%3Fo%3Dzbimg%26oloc%3Dse&q=70" alt="11月23日，在越南河内河东区的一家宠物市场，待售的狗被关在笼子里。它们的命运可能截然不同——幸运的会被人买走当宠物，不幸的则会被商贩买了当餐桌上的肉。 （路透社）"></div><p align="center"><em>11月23日，在越南河内河东区的一家宠物市场，待售的狗被关在笼子里。它们的命运可能截然不同——幸运的会被人买走当宠物，不幸的则会被商贩买了当餐桌上的肉。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/65a8598d9c6bc7c2dbc4b28fe2ddffd81989fa58aa653ebe8dad66f89edf46c7?w=800&ssl=1&quality=70" alt="11月23日，在越南河内河东区的一家宠物市场，待售的狗被关在笼子里。它们的命运可能截然不同——幸运的会被人买走当宠物，不幸的则会被商贩买了当餐桌上的肉。 （路透社）"></div><p align="center"><em>11月23日，在越南河内河东区的一家宠物市场，待售的狗被关在笼子里。它们的命运可能截然不同——幸运的会被人买走当宠物，不幸的则会被商贩买了当餐桌上的肉。 （路透社）</em></p>
 
 （河内路透电）在越南首都河内郊外的一个路边巴刹，一名男子在几十个塞满猫、狗、兔子和斗鸡等动物的笼子间焦急地寻找他失踪一个多月的宠物猫。
 
@@ -1654,11 +1686,11 @@ Anthropic获纳入纳斯达克100指数，有望为它的股价带来新的提�
 
 今年10月，胡志明市警方逮捕12人，他们涉嫌偷窃2700只猫卖给屠宰场。据警方说，活猫每公斤可卖5美元（约6.50新元），活狗则大约1.50美元。相比之下，越南最低时薪仅69美分至99美分，高额利润驱使盗窃团伙铤而走险。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F58aff205268cb6f7eee8b0629229b3b9ddc43931a090ab421aa033c739a9e6d9&q=75" alt="偷逾2700只猫卖给肉商 越南12男子被捕"></div><p align="center"><em>偷逾2700只猫卖给肉商 越南12男子被捕</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/58aff205268cb6f7eee8b0629229b3b9ddc43931a090ab421aa033c739a9e6d9?w=800&ssl=1&quality=75" alt="偷逾2700只猫卖给肉商 越南12男子被捕"></div><p align="center"><em>偷逾2700只猫卖给肉商 越南12男子被捕</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdc557e5918a2a803743d77603301fcbdfa6b23dcb867019080965db3be08396e&q=75" alt="胡志明市查获八吨未经检疫肉类 包括猫狗肉与动物内脏"></div><p align="center"><em>胡志明市查获八吨未经检疫肉类 包括猫狗肉与动物内脏</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/dc557e5918a2a803743d77603301fcbdfa6b23dcb867019080965db3be08396e?w=800&ssl=1&quality=75" alt="胡志明市查获八吨未经检疫肉类 包括猫狗肉与动物内脏"></div><p align="center"><em>胡志明市查获八吨未经检疫肉类 包括猫狗肉与动物内脏</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4f66eb445bf56c4c80b3b8442a14b3219adf767deeb83a434a31c9b91590e89b&q=75" alt="今年11月，53岁的阮善昭在河内市河东区一家宠物市场寻找他失踪的腊肠犬。他还发了寻狗启事，上面写着提供相关线索会有奖励。（路透社）"></div><p align="center"><em>今年11月，53岁的阮善昭在河内市河东区一家宠物市场寻找他失踪的腊肠犬。他还发了寻狗启事，上面写着提供相关线索会有奖励。（路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4f66eb445bf56c4c80b3b8442a14b3219adf767deeb83a434a31c9b91590e89b?w=800&ssl=1&quality=75" alt="今年11月，53岁的阮善昭在河内市河东区一家宠物市场寻找他失踪的腊肠犬。他还发了寻狗启事，上面写着提供相关线索会有奖励。（路透社）"></div><p align="center"><em>今年11月，53岁的阮善昭在河内市河东区一家宠物市场寻找他失踪的腊肠犬。他还发了寻狗启事，上面写着提供相关线索会有奖励。（路透社）</em></p>
 
 越南食用猫狗肉的历史悠久，有些人相信吃猫狗肉有助于增强活力或驱除厄运。目前，越南各地仍有餐馆卖猫狗肉，河内一些地区的街边摊位甚至能看到整只烤狗。
 
@@ -1666,7 +1698,7 @@ Anthropic获纳入纳斯达克100指数，有望为它的股价带来新的提�
 
 根据国际动物福利组织“四爪”2020年发布的报告，越南每年估计有超过500万只狗和100万只猫遭宰杀。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff7dec8c0ce02c5e065ea1931a412f62f0c6a78649fb92fff8a11e32c90e28883&q=45" alt="越南每年有超过500万只狗和100万只猫遭宰杀。图为小狗被关在河内市一个街边巴刹的笼子里。（路透社）"></div><p align="center"><em>越南每年有超过500万只狗和100万只猫遭宰杀。图为小狗被关在河内市一个街边巴刹的笼子里。（路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f7dec8c0ce02c5e065ea1931a412f62f0c6a78649fb92fff8a11e32c90e28883?w=800&ssl=1&quality=55" alt="越南每年有超过500万只狗和100万只猫遭宰杀。图为小狗被关在河内市一个街边巴刹的笼子里。（路透社）"></div><p align="center"><em>越南每年有超过500万只狗和100万只猫遭宰杀。图为小狗被关在河内市一个街边巴刹的笼子里。（路透社）</em></p>
 
 不过，由于人们转变观念，猫狗肉行业开始受到冲击，不少专卖猫狗肉的餐馆已关门。
 
@@ -1676,7 +1708,7 @@ Anthropic获纳入纳斯达克100指数，有望为它的股价带来新的提�
 
 越南法律规定，商贩必须出示所售动物的来源证明，但河内居民说，当局执法不严，许多摊贩都不知道所售动物的出处。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F264d4a6e637606cd89ba2be25ba5b7b364a506336590be25fd5cbe2b9c9f5fd8&q=75" alt="24岁的经济学专业学生潘忠清是SNNC猫狗救助中心的志愿者。他说，工作人员在接到有动物被运往屠宰场的投报后，会以高于动物肉用价值的价格将它们买下。（路透社）"></div><p align="center"><em>24岁的经济学专业学生潘忠清是SNNC猫狗救助中心的志愿者。他说，工作人员在接到有动物被运往屠宰场的投报后，会以高于动物肉用价值的价格将它们买下。（路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/264d4a6e637606cd89ba2be25ba5b7b364a506336590be25fd5cbe2b9c9f5fd8?w=800&ssl=1&quality=75" alt="24岁的经济学专业学生潘忠清是SNNC猫狗救助中心的志愿者。他说，工作人员在接到有动物被运往屠宰场的投报后，会以高于动物肉用价值的价格将它们买下。（路透社）"></div><p align="center"><em>24岁的经济学专业学生潘忠清是SNNC猫狗救助中心的志愿者。他说，工作人员在接到有动物被运往屠宰场的投报后，会以高于动物肉用价值的价格将它们买下。（路透社）</em></p>
 
 SNNC猫狗救助中心是河内规模最大的宠物收容机构，他们不时会接到民众通报，有动物正被运往屠宰场。
 
@@ -1708,7 +1740,7 @@ SNNC猫狗救助中心是河内规模最大的宠物收容机构，他们不时�
 
 哥伦比亚超市发生人质劫持事件 劫持者随后遭击毙
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1d8dcd880e9882d0baee6675a8cf13b6d5b3ed64edbe4f3b6ec142f94eab9356&q=75" alt="哥伦比亚超市发生人质劫持事件 劫持者随后遭击毙"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1d8dcd880e9882d0baee6675a8cf13b6d5b3ed64edbe4f3b6ec142f94eab9356?w=800&ssl=1&quality=75" alt="哥伦比亚超市发生人质劫持事件 劫持者随后遭击毙"></div>
 
 特朗普将在G20峰会期间与越南签署贸易协议
 
@@ -1724,7 +1756,7 @@ SNNC猫狗救助中心是河内规模最大的宠物收容机构，他们不时�
 
 *2026-12-13 09:16｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8033286e3b63dee1ce22641e446e994500258dc19a8778681082d90492342884%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="美国官员透露，美国总统特朗普将在下周举行的二十国集团（G20）领导人峰会期间与越南签署贸易协议，美国与印度的贸易谈判也取得进展。 （路透社）"></div><p align="center"><em>美国官员透露，美国总统特朗普将在下周举行的二十国集团（G20）领导人峰会期间与越南签署贸易协议，美国与印度的贸易谈判也取得进展。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8033286e3b63dee1ce22641e446e994500258dc19a8778681082d90492342884?w=800&ssl=1&quality=75" alt="美国官员透露，美国总统特朗普将在下周举行的二十国集团（G20）领导人峰会期间与越南签署贸易协议，美国与印度的贸易谈判也取得进展。 （路透社）"></div><p align="center"><em>美国官员透露，美国总统特朗普将在下周举行的二十国集团（G20）领导人峰会期间与越南签署贸易协议，美国与印度的贸易谈判也取得进展。 （路透社）</em></p>
 
 美国官员透露，美国总统特朗普将在下周举行的 二十国集团（G20） 领导人峰会期间与越南签署贸易协议，美国与印度的贸易谈判也取得进展。
 
@@ -1736,9 +1768,9 @@ SNNC猫狗救助中心是河内规模最大的宠物收容机构，他们不时�
 
 这名官员说：“过去几天，我们进行了许多积极的磋商，敲定协议文本及相关承诺，因此我们相当乐观。”双方未来几天将继续磋商。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5796c9648de4c5e9c9a10e0328d1fad6a984d3c0908690559c2c6c32e7bb1fc3&q=75" alt="白宫：特朗普下周二晚设宴款待习近平"></div><p align="center"><em>白宫：特朗普下周二晚设宴款待习近平</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5796c9648de4c5e9c9a10e0328d1fad6a984d3c0908690559c2c6c32e7bb1fc3?w=800&ssl=1&quality=75" alt="白宫：特朗普下周二晚设宴款待习近平"></div><p align="center"><em>白宫：特朗普下周二晚设宴款待习近平</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc351e6a0d1ba5ce917e2a191b1cc8ae4b2b2fd7719adaa7ea6f3d41e595c0a8f&q=75" alt="习特将共进晚宴 美方淡化会晤成果预期"></div><p align="center"><em>习特将共进晚宴 美方淡化会晤成果预期</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c351e6a0d1ba5ce917e2a191b1cc8ae4b2b2fd7719adaa7ea6f3d41e595c0a8f?w=800&ssl=1&quality=75" alt="习特将共进晚宴 美方淡化会晤成果预期"></div><p align="center"><em>习特将共进晚宴 美方淡化会晤成果预期</em></p>
 
 白宫发言人凯利透露，特朗普将在峰会期间分别与土耳其总统埃尔多安及 习近平 举行双边会晤。
 
@@ -1754,53 +1786,29 @@ SNNC猫狗救助中心是河内规模最大的宠物收容机构，他们不时�
 
 
 ---
-### 砂盟横扫77席狂胜蝉联执政 学者：西马政党未来大选仍须“看砂脸色”
+### 躲避球世锦赛 新加坡女队勇挫美国夺铜牌创历史
 
-*2026-12-13 00:33｜范晓琪*
+*2026-12-13 22:18｜陈明耀*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd975814744dc1d7fb3b5c9b79d0f1ab4562cee39a7253a14c75262d81eb5f3fb%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="砂拉越被称为“铜环女”（Ring Ladies）的比达友族妇女贝鲁阿贝（75岁，左）及辛盖内坎（74岁），投票后展示沾有不褪色墨汁的手指，显示她们已履行公民义务。砂拉越种族结构多元，没有单一族群占全砂人口过半优势，因此塑造了与马国其他州属大不相同的政治面貌。 （马新社）"></div><p align="center"><em>砂拉越被称为“铜环女”（Ring Ladies）的比达友族妇女贝鲁阿贝（75岁，左）及辛盖内坎（74岁），投票后展示沾有不褪色墨汁的手指，显示她们已履行公民义务。砂拉越种族结构多元，没有单一族群占全砂人口过半优势，因此塑造了与马国其他州属大不相同的政治面貌。 （马新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/aade733924f2538e26a0354c96ba315927d8effa05033b32d13d88911e615e9d?w=800&ssl=1&quality=75" alt="新加坡躲避球女队在世锦赛泡沫球项目中勇夺铜牌，创造我国历史。 （取自Instagram/@sumapimoments）"></div><p align="center"><em>新加坡躲避球女队在世锦赛泡沫球项目中勇夺铜牌，创造我国历史。 （取自Instagram/@sumapimoments）</em></p>
 
-马来西亚 砂拉越政党联盟星期六在砂拉越邦选举中毫无悬念取得压倒性胜利，一举囊括至少77席，刷新上届76席的纪录，蝉联执政；打着制衡旗号上阵的民主行动党在竞选的14席中只拿下三席，领军的砂民行党主席张健仁更失利，未能为该党接连在多场州选失利的低迷士气止血。
+新加坡在星期六（12月12日）落幕的泰国曼谷世界躲避球锦标赛（World Dodgeball Championships）中，于女子泡沫球项目铜牌战勇挫四届冠军美国，赢得了史上首枚奖牌。
 
-第13届砂拉越邦选举星期六（12月12日）投票。砂看守总理阿邦佐哈里领导的砂拉越政党联盟（简称砂盟）在11月28日提名结束后，已在邦议会总数82个议席中的29席因无对手而自动当选，距离组建政府的42席简单多数门槛只差13席，为这场大胜奠定基础。
+今年世锦赛共吸引36个国家、超过1400名选手来到曼谷展开激烈争夺，分成泡沫球（foam）和布球（cloth）两种球，每种球都设有男子、女子及混合性别组的比赛。
 
-这意味着本届砂选举只有53个选区必须投票。根据选举委员会周六晚10时公布的正式计票结果，砂盟赢得77席，囊括邦议会逾九成议席。
+在18个国家参加的女子泡沫球赛中，我国在B组小组赛取得第二，仅次于最后的冠军澳大利亚。她们从16强淘汰赛开始过关斩将，7比5胜阿根廷、6比5拿下中华台北，在半决赛2比6输给邻国马来西亚，和在另一场半决赛4比7不敌澳洲的美国展开铜牌战。作为淘汰赛五号种子的新加坡，继淘汰四号种子中华台北后，再完成以下克上的好戏，打败二号种子美国，首次站上领奖台。澳洲则6比4打败马来西亚夺冠。
 
-在野阵营方面，首相 安华 领导的希望联盟只有民行党参选，最终赢得三席，较上届多出一席。此外，全民党主席孙伟瑄和无党籍候选人安依查纳各赢得一席。
+难能可贵的是，我国女队平时都有全职工作或学业，这次是自费前往曼谷参赛。此外，同样自费参赛的新加坡男子队在泡沫球项目获得了第九名，我国泡沫球男女混合队则获得了第10名。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faec41223008e484193a7a4448b83e7c27cd868895276b99e4c7b0ec13e553808&q=75" alt="砂拉越幅员辽阔且内陆地形复杂，许多偏远内陆选区的选民得跋山涉水才能到投票站投票。加帛（Kapit）区的村民星期六（12月12日）一早便结伴穿越湿滑的森林小径前往投票站履行公民责任。（马新社）"></div><p align="center"><em>砂拉越幅员辽阔且内陆地形复杂，许多偏远内陆选区的选民得跋山涉水才能到投票站投票。加帛（Kapit）区的村民星期六（12月12日）一早便结伴穿越湿滑的森林小径前往投票站履行公民责任。（马新社）</em></p>
+新加坡躲避球联合会指出，在躲避球运动强国，躲避球被纳入学校的课外活动体系，并设有校际联赛，这为他们源源不断地输送了年轻人才，总会也希望将这一模式引入新加坡。他们也说，目前已有俱乐部和教练表示愿意进入校园开展指导工作。
 
-阿邦佐哈里在胜选记者会上说，这场胜利不仅是选民给予砂盟的信任，更是必须履行的重大责任。他承诺砂盟将兑现竞选承诺，包括继续争取1963年建国契约权益、推动经济发展、改善城乡基础设施及落实教育政策，确保砂拉越持续繁荣进步。
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/33fce22360aa9db75ed517575bc74be1f62bfd8a46c2e91bc15b35082c3afa23?w=800&ssl=1&quality=75" alt="马来武术世锦赛 新加坡名将法汉第六次摘冠成历史第一人"></div><p align="center"><em>马来武术世锦赛 新加坡名将法汉第六次摘冠成历史第一人</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F20cc5c417d6787b1569e61a039006c688243bbd9b171ba51fd88a6d0e3b59206&q=75" alt="砂选举提名：砂盟29席不战而胜 距执政门槛仅差13席"></div><p align="center"><em>砂选举提名：砂盟29席不战而胜 距执政门槛仅差13席</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c0e546da16b5245dc50bd59fb95b41749d670086ba8e1c08148bd86641394cd8?w=800&ssl=1&quality=75" alt="新加坡室内射箭世界系列赛 我国选手主场勇夺两银一铜"></div><p align="center"><em>新加坡室内射箭世界系列赛 我国选手主场勇夺两银一铜</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F013f249d65d3b2ca0397518c640ba5973df7c18b8372f01313434f3738d4cfe7&q=75" alt="砂拉越州选逾1万军警及配偶提前投票 投票率达93.26%"></div><p align="center"><em>砂拉越州选逾1万军警及配偶提前投票 投票率达93.26%</em></p>
+標籤：新加坡团队
 
-他也说，砂盟会维持与联邦政府的良好关系。砂盟目前是联邦政府成员之一。
-
-据《中国报》报道，阿邦佐哈里将于星期天上午10时，宣誓就职新任砂拉越邦总理。
-
-砂盟大胜后，民行党秘书长陆兆福发声明说，民行党中央领导层将继续加强与砂政府的紧密合作，并相信三名胜选的砂民行党议员能不负所托，发挥制衡作用，维护砂人民利益。
-
-尽管民行党议席较上届增加一席，但领军的砂民行党主席张健仁从原选区浮罗岸，转战他曾任三届议员的哥打圣淘沙区，试图收复失地不果，在三角战中不敌寻求连任的砂盟候选人叶耀星。
-
-张健仁败选后坦言，虽然个人落败，但民行党团队增加一席，这对在本届选举中孤军作战的民行党而言已是一大收获。
-
-不过，马国拉曼大学国际关系与政治学助理教授刘惟诚接受《联合早报》访问时说，张健仁身为砂民行党主席却落败，已抵消议席增加的喜悦；加上沙巴民行党主席冯晋哲与全国秘书长陆兆福此前分别在去年11月沙巴州选及今年8月森美兰州选中败选，更凸显民行党整体已陷入疲弱状态。
-
-新加坡国际事务学会高级研究员、马国太平洋研究中心首席顾问胡逸山也说，民行党在砂选举无法一雪在沙巴、柔佛、森州及马六甲州选皆败北的前耻。
-
-他认为，东马政治生态向来与西马大不相同，此次结果虽不会直接左右全国大选，但砂盟的强势足以说明“西马（政党）还要继续看砂拉越脸色”。
-
-针对安华领导的人民公正党、国民阵线尤其是巫统以及主导国民联盟的伊斯兰党等西马政党此次集体缺席砂选举，胡逸山认为，这对他们在来届大选争取砂盟支持的作用不大。
-
-他说：“即便他们竞选，大概率也是输，所以不选也并非因为特别尊重砂盟。砂盟向来的态度是谁（在全国大选）赢得多，就偏向与谁合作。如果来届大选是伊党赢得多，砂盟也会与伊党合作。”
-
-据选委会统计，本届砂选举整体投票率为50.55%，未达选委会预期的60%，也低于2021年砂选举的60.67%。
-
-標籤：马来西亚政治、砂拉越、选举、民主行动党、安华
-
-> 原文出處：[砂盟横扫77席狂胜蝉联执政 学者：西马政党未来大选仍须“看砂脸色”](https://www.zaobao.com.sg/news/sea/story20261213-10145287)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
+> 原文出處：[躲避球世锦赛 新加坡女队勇挫美国夺铜牌创历史](https://www.zaobao.com.sg/news/sports/story20261213-10148822)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1808,7 +1816,7 @@ SNNC猫狗救助中心是河内规模最大的宠物收容机构，他们不时�
 
 *2026-12-13 21:54｜陈芷馨*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F60f070b12004c37939b1c0dbee461a675e2f825059b887afd997276d1d4baa4b%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="黄恺宁在女子21岁以下反曲弓表现出色，连续击败多名好手并获得银牌。 （海峡时报）"></div><p align="center"><em>黄恺宁在女子21岁以下反曲弓表现出色，连续击败多名好手并获得银牌。 （海峡时报）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/60f070b12004c37939b1c0dbee461a675e2f825059b887afd997276d1d4baa4b?w=800&ssl=1&quality=75" alt="黄恺宁在女子21岁以下反曲弓表现出色，连续击败多名好手并获得银牌。 （海峡时报）"></div><p align="center"><em>黄恺宁在女子21岁以下反曲弓表现出色，连续击败多名好手并获得银牌。 （海峡时报）</em></p>
 
 在ActiveSG榜鹅体育中心举行的2026年I-Archery新加坡室内射箭世界系列赛星期天（12月13日）落幕，我国两名运动员闯入金牌战，小将黄恺宁和埃尔万·祖法卡尔（Erwan Zulfaqar）均收获银牌。在青奥会排名第四的杨恩林则拿下铜牌。
 
@@ -1820,9 +1828,9 @@ SNNC猫狗救助中心是河内规模最大的宠物收容机构，他们不时�
 
 黄恺宁赛后告诉《联合早报》：“我在金牌战中非常专注。我不断告诉自己，只需要按照平时的节奏和程序完成每一个动作即可。当我连续两轮都射出满分时，信心也随之提升。很高兴自己能够将这份信心延续到比赛结束。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc64a5a547ce66923fb4e83d918354539afc3f7ca1c3ec5509de487764f66bed8&q=75" alt="射箭亚洲杯反曲弓混合赛夺金 我国“忘年交”李岳龙杨恩林创历史"></div><p align="center"><em>射箭亚洲杯反曲弓混合赛夺金 我国“忘年交”李岳龙杨恩林创历史</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c64a5a547ce66923fb4e83d918354539afc3f7ca1c3ec5509de487764f66bed8?w=800&ssl=1&quality=75" alt="射箭亚洲杯反曲弓混合赛夺金 我国“忘年交”李岳龙杨恩林创历史"></div><p align="center"><em>射箭亚洲杯反曲弓混合赛夺金 我国“忘年交”李岳龙杨恩林创历史</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0253c4d1158162c9b6a3245e1842a534ab03062d3c875729858cf387124df42e&q=75" alt="杨恩林青奥会反曲弓获第四 高新哲闯400米跨栏决赛"></div><p align="center"><em>杨恩林青奥会反曲弓获第四 高新哲闯400米跨栏决赛</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0253c4d1158162c9b6a3245e1842a534ab03062d3c875729858cf387124df42e?w=800&ssl=1&quality=75" alt="杨恩林青奥会反曲弓获第四 高新哲闯400米跨栏决赛"></div><p align="center"><em>杨恩林青奥会反曲弓获第四 高新哲闯400米跨栏决赛</em></p>
 
 “虽然最后的加射结果不如人意，但我对自己的整体表现仍相当满意。”
 
@@ -1830,7 +1838,7 @@ SNNC猫狗救助中心是河内规模最大的宠物收容机构，他们不时�
 
 我国另一名小将杨恩林则在女子18岁以下反曲弓获得铜牌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6ce8cd8eb99a4d468fad2690b373b8bb0185a39af1a9ddd78b0398c3194d146f&q=75" alt="我国的埃尔万（黑衣）在晋级的路上都险胜对手，这次的比赛经历让他学会更相信自己的能力。（海峡时报）"></div><p align="center"><em>我国的埃尔万（黑衣）在晋级的路上都险胜对手，这次的比赛经历让他学会更相信自己的能力。（海峡时报）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6ce8cd8eb99a4d468fad2690b373b8bb0185a39af1a9ddd78b0398c3194d146f?w=800&ssl=1&quality=75" alt="我国的埃尔万（黑衣）在晋级的路上都险胜对手，这次的比赛经历让他学会更相信自己的能力。（海峡时报）"></div><p align="center"><em>我国的埃尔万（黑衣）在晋级的路上都险胜对手，这次的比赛经历让他学会更相信自己的能力。（海峡时报）</em></p>
 
 在公开组男子复合弓比赛中，我国的埃尔万虽然在资格赛只以591环排在第13位。但他的状态越来越好，从第一轮、第二轮、复赛到半决赛全都以险胜对手的方式晋级，他在半决赛击败的韩国对手还是在资格赛排名第一、2026年爱知—名古屋亚运个人赛金牌得主金悰镐。
 
@@ -1858,7 +1866,7 @@ SNNC猫狗救助中心是河内规模最大的宠物收容机构，他们不时�
 
 *2026-12-13 19:03｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2fc19219f763bb46c2ef4451135a84dbdf4374a225a607c406021927cb4b4c02%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="法汉第六次拿下马来武术世界冠军，成为赛事第一人。 （每日新闻）"></div><p align="center"><em>法汉第六次拿下马来武术世界冠军，成为赛事第一人。 （每日新闻）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2fc19219f763bb46c2ef4451135a84dbdf4374a225a607c406021927cb4b4c02?w=800&ssl=1&quality=75" alt="法汉第六次拿下马来武术世界冠军，成为赛事第一人。 （每日新闻）"></div><p align="center"><em>法汉第六次拿下马来武术世界冠军，成为赛事第一人。 （每日新闻）</em></p>
 
 新加坡马来武术好手法汉（Sheik Farhan Sheik Alauddin）在乌兹别克斯坦首都塔什干举行的马来武术世界锦标赛第六次夺冠，卫冕男子J级（90至95公斤级）冠军，成为赛事历史中最多次夺冠的运动员。
 
@@ -1870,9 +1878,9 @@ SNNC猫狗救助中心是河内规模最大的宠物收容机构，他们不时�
 
 除了法汉，新加坡也在这项12月5日到12日举行的世界大赛中再摘两金。东南亚运动会冠军达尼·安迪卡·拉扎利（Dhani Andika Razali）在男子45公斤以下级和泰国的阿哈马·潘洛（Ahamah Pangloh）并列夺得冠军；我国女将纳德拉·萨赫林（Nadhrah Sahrin）则拿下女子A级（45至50公斤级）冠军。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F237611b4dfcb06e875afd307faca08373b1090ea3c8f4cc0f024dec373e62dcb&q=75" alt="70岁轮椅上学马来武术 多次中风后重拾生活乐趣"></div><p align="center"><em>70岁轮椅上学马来武术 多次中风后重拾生活乐趣</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/237611b4dfcb06e875afd307faca08373b1090ea3c8f4cc0f024dec373e62dcb?w=800&ssl=1&quality=75" alt="70岁轮椅上学马来武术 多次中风后重拾生活乐趣"></div><p align="center"><em>70岁轮椅上学马来武术 多次中风后重拾生活乐趣</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F13fdf5789c2337b37a98025d1befe3a6853eda63019ccf84d028ab97a4af3809&q=75" alt="早人物：马来武术选手转战华人散打 出征东运会证明自我"></div><p align="center"><em>早人物：马来武术选手转战华人散打 出征东运会证明自我</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/13fdf5789c2337b37a98025d1befe3a6853eda63019ccf84d028ab97a4af3809?w=800&ssl=1&quality=75" alt="早人物：马来武术选手转战华人散打 出征东运会证明自我"></div><p align="center"><em>早人物：马来武术选手转战华人散打 出征东运会证明自我</em></p>
 
 纳德拉在决赛中以44比14战胜泰国选手春蒂达·森蒙特里（Chonthida Saenmontri）。由于技术性原因，迪卡与泰国选手阿哈马·潘洛并列获得金牌。
 
@@ -1888,7 +1896,7 @@ SNNC猫狗救助中心是河内规模最大的宠物收容机构，他们不时�
 
 *2026-12-13 18:25｜陈芷馨*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F64c2c5cc569d78612fbe588a07a32d90c625e40ae8444e34790dec65fc53e63c%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="世界第三的王祉怡收下个人第二座世界羽联年终总决赛冠军。 （法新社）"></div><p align="center"><em>世界第三的王祉怡收下个人第二座世界羽联年终总决赛冠军。 （法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/64c2c5cc569d78612fbe588a07a32d90c625e40ae8444e34790dec65fc53e63c?w=800&ssl=1&quality=75" alt="世界第三的王祉怡收下个人第二座世界羽联年终总决赛冠军。 （法新社）"></div><p align="center"><em>世界第三的王祉怡收下个人第二座世界羽联年终总决赛冠军。 （法新社）</em></p>
 
 世界第三的 中国 好手王祉怡星期天（12月13日）在杭州世界羽联年终总决赛赢得女单冠军，这是她职业生涯第二次在这项赛事赢得冠军。她赛后坦言，本周比赛很艰难，她以为自己会哭，但还是“开心多一些”。
 
@@ -1900,9 +1908,9 @@ SNNC猫狗救助中心是河内规模最大的宠物收容机构，他们不时�
 
 这是王祉怡继2024年后再度拿下年终总决赛冠军。随着这场胜利，她也跟2020和2023年的戴资颖（中华台北）、2021和2025年的安洗莹，成为世界羽联世界巡回赛总决赛女单最多冠的纪录保持者。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F07f722f7c0c025ba9a161f041a40395366a041240f166e646f4473670804b89e&q=75" alt="王祉怡连克安洗莹与山口茜 世界羽联总决赛对决陈雨菲"></div><p align="center"><em>王祉怡连克安洗莹与山口茜 世界羽联总决赛对决陈雨菲</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/07f722f7c0c025ba9a161f041a40395366a041240f166e646f4473670804b89e?w=800&ssl=1&quality=75" alt="王祉怡连克安洗莹与山口茜 世界羽联总决赛对决陈雨菲"></div><p align="center"><em>王祉怡连克安洗莹与山口茜 世界羽联总决赛对决陈雨菲</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3c2f7dbda8b208c85ccfd90cbe6415e210f5a8eb20fd9fe306d99157cc4e364e&q=75" alt="57场连胜纪录遭终结无缘总决赛四强 “大魔王”安洗莹哭了"></div><p align="center"><em>57场连胜纪录遭终结无缘总决赛四强 “大魔王”安洗莹哭了</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/3c2f7dbda8b208c85ccfd90cbe6415e210f5a8eb20fd9fe306d99157cc4e364e?w=800&ssl=1&quality=75" alt="57场连胜纪录遭终结无缘总决赛四强 “大魔王”安洗莹哭了"></div><p align="center"><em>57场连胜纪录遭终结无缘总决赛四强 “大魔王”安洗莹哭了</em></p>
 
 赛后，王祉怡说：“我以为打完这场比赛会哭，因为这周真的太不容易，太艰难，太不可思议了。但我没有，还是开心多一点。”
 
@@ -1936,13 +1944,13 @@ SNNC猫狗救助中心是河内规模最大的宠物收容机构，他们不时�
 
 *2026-12-13 17:54｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F365326b4de93e72dac31fa5f23cbbe5bd15c0e01687f24696b5ea260f01ef2c1%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="恩贾恩图攻入巴黎圣日耳曼第二球后，兴奋跳起庆祝。 （路透社）"></div><p align="center"><em>恩贾恩图攻入巴黎圣日耳曼第二球后，兴奋跳起庆祝。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/365326b4de93e72dac31fa5f23cbbe5bd15c0e01687f24696b5ea260f01ef2c1?w=800&ssl=1&quality=75" alt="恩贾恩图攻入巴黎圣日耳曼第二球后，兴奋跳起庆祝。 （路透社）"></div><p align="center"><em>恩贾恩图攻入巴黎圣日耳曼第二球后，兴奋跳起庆祝。 （路透社）</em></p>
 
 （巴黎综合电） 巴黎圣日耳曼 （PSG）星期六（12月12日）在法甲巴黎德比中，在主场以2比0轻取同城对手巴黎队（Paris FC），拿到 法甲 11连胜，下来将带着信心前往卡塔尔争取国际足联洲际杯冠军。
 
 PSG的王子公园球场和巴黎队的让—布安球场只有一街之隔。前PSG队长蒂亚戈·席尔瓦（Thiago Silva）本场比赛前受到球队表彰，也接受球迷热烈欢呼。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fab3a880b228e5dbf11cc973aaa8744a9971545c757ac674baebdd9e21e1ca945&q=75" alt="蒂亚戈·席尔瓦回到PSG，在赛前收到球迷热烈欢迎。（路透社）"></div><p align="center"><em>蒂亚戈·席尔瓦回到PSG，在赛前收到球迷热烈欢迎。（路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ab3a880b228e5dbf11cc973aaa8744a9971545c757ac674baebdd9e21e1ca945?w=800&ssl=1&quality=75" alt="蒂亚戈·席尔瓦回到PSG，在赛前收到球迷热烈欢迎。（路透社）"></div><p align="center"><em>蒂亚戈·席尔瓦回到PSG，在赛前收到球迷热烈欢迎。（路透社）</em></p>
 
 PSG在第10分钟就由维蒂尼亚（Vitinha）罚球命中，小将恩贾恩图（Ndjantou）在第42分钟扩大比分，锁定胜局。
 
@@ -1950,9 +1958,9 @@ PSG目前在14轮积35分，领先马赛（Marseille）和巴黎队多达11分�
 
 PSG下来将参加星期四（17日）午夜举行的国际足联洲际杯决赛。他们作为欧冠冠军，直接晋级决赛，将对决南非球队马梅洛迪日落（Mamelodi Sundowns），争取卫冕去年赢得的洲际杯冠军。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe726688c97672384522ca880c36df2cf339b768a0cc6b55c35dc86ececaa7cad&q=75" alt="大巴黎客场遭维拉踢和 主帅恩里克：踢得最糟糕比赛之一"></div><p align="center"><em>大巴黎客场遭维拉踢和 主帅恩里克：踢得最糟糕比赛之一</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e726688c97672384522ca880c36df2cf339b768a0cc6b55c35dc86ececaa7cad?w=800&ssl=1&quality=75" alt="大巴黎客场遭维拉踢和 主帅恩里克：踢得最糟糕比赛之一"></div><p align="center"><em>大巴黎客场遭维拉踢和 主帅恩里克：踢得最糟糕比赛之一</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8f2b538291d11aedeb964a095217a8695f0f37d7f1a513ec7bf1c96060648e07&q=75" alt="费尔曼制造全部四进球 多特蒙德德甲获胜暂扩大领先优势"></div><p align="center"><em>费尔曼制造全部四进球 多特蒙德德甲获胜暂扩大领先优势</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8f2b538291d11aedeb964a095217a8695f0f37d7f1a513ec7bf1c96060648e07?w=800&ssl=1&quality=75" alt="费尔曼制造全部四进球 多特蒙德德甲获胜暂扩大领先优势"></div><p align="center"><em>费尔曼制造全部四进球 多特蒙德德甲获胜暂扩大领先优势</em></p>
 
 非洲冠军马梅洛迪日落星期天（13日）凌晨在点球大战中5比4打败南美洲冠军帕尔梅拉斯（Palmeiras），晋级决赛。两队在常规时间互交白卷。
 
@@ -1978,7 +1986,7 @@ PSG主帅恩里克（Enrique）说：“今天的表现很不错，我们会以�
 
 *2026-12-13 16:53｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc68e5afad0c1c9de04c209400e26221d7c2dbbdb361ed8e1d4ecd045897e72c0%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="费尔曼（25号）制造全部四个进球，包括两次助攻，帮助多特蒙德拿下胜利。 （法新社）"></div><p align="center"><em>费尔曼（25号）制造全部四个进球，包括两次助攻，帮助多特蒙德拿下胜利。 （法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c68e5afad0c1c9de04c209400e26221d7c2dbbdb361ed8e1d4ecd045897e72c0?w=800&ssl=1&quality=75" alt="费尔曼（25号）制造全部四个进球，包括两次助攻，帮助多特蒙德拿下胜利。 （法新社）"></div><p align="center"><em>费尔曼（25号）制造全部四个进球，包括两次助攻，帮助多特蒙德拿下胜利。 （法新社）</em></p>
 
 （多特蒙德路透电）凭借中场费尔曼（Veerman）制造所有四个进球，多特蒙德（Dortmund）星期六（12月12日）在德甲联赛主场4比2打败奥格斯堡（Augsburg），将榜首领先优势扩大到四分。
 
@@ -1990,9 +1998,9 @@ PSG主帅恩里克（Enrique）说：“今天的表现很不错，我们会以�
 
 他接下来送出两次完美助攻，恩梅查（Nmecha）第36分钟接应费尔曼开出的角球头槌得分。五分钟后，费尔曼再开出自由球，吉拉西（Guirassy）将球送入球门。奥格斯堡下半场追回两球，但联赛三连胜仍告终，多特蒙德拿下二连胜。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4b5013dda89c8965522aaa4ef0b1a7696c7ddaf93cddbf7aa5350961e60ef73f&q=75" alt="多特蒙德欧冠逆转绝杀国际米兰 拜耳替补制胜"></div><p align="center"><em>多特蒙德欧冠逆转绝杀国际米兰 拜耳替补制胜</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4b5013dda89c8965522aaa4ef0b1a7696c7ddaf93cddbf7aa5350961e60ef73f?w=800&ssl=1&quality=75" alt="多特蒙德欧冠逆转绝杀国际米兰 拜耳替补制胜"></div><p align="center"><em>多特蒙德欧冠逆转绝杀国际米兰 拜耳替补制胜</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F160d6e6c211289305ab7ed86b8b01d8e2962d21ea398b04ceba4a242fabd93ce&q=75" alt="拜仁又添伤员 边锋奥利塞或无缘星期天德甲联赛"></div><p align="center"><em>拜仁又添伤员 边锋奥利塞或无缘星期天德甲联赛</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/160d6e6c211289305ab7ed86b8b01d8e2962d21ea398b04ceba4a242fabd93ce?w=800&ssl=1&quality=75" alt="拜仁又添伤员 边锋奥利塞或无缘星期天德甲联赛"></div><p align="center"><em>拜仁又添伤员 边锋奥利塞或无缘星期天德甲联赛</em></p>
 
 多特蒙德队长施洛特贝克（Schlotterbeck）赛后说：“过去几周，我们的表现还有不少地方不尽如人意，好在乔伊（费尔曼）今天脚法很准。”
 
@@ -2014,7 +2022,7 @@ PSG主帅恩里克（Enrique）说：“今天的表现很不错，我们会以�
 
 *2026-12-13 16:10｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff62de143e8cf2ae555533ddd2b5409d54365dac11a44e691edc8914815dbc301%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="鹰队后卫亚历山大—沃克（中黑衣）此役砍下全队最高的24分，帮助球队时隔近10年再度客胜拓荒者。 （法新社）"></div><p align="center"><em>鹰队后卫亚历山大—沃克（中黑衣）此役砍下全队最高的24分，帮助球队时隔近10年再度客胜拓荒者。 （法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f62de143e8cf2ae555533ddd2b5409d54365dac11a44e691edc8914815dbc301?w=800&ssl=1&quality=75" alt="鹰队后卫亚历山大—沃克（中黑衣）此役砍下全队最高的24分，帮助球队时隔近10年再度客胜拓荒者。 （法新社）"></div><p align="center"><em>鹰队后卫亚历山大—沃克（中黑衣）此役砍下全队最高的24分，帮助球队时隔近10年再度客胜拓荒者。 （法新社）</em></p>
 
 （波特兰综合电）亚历山大—沃克（Alexander-Walker）攻下24分，帮助亚特兰大鹰队（Atlanta Hawks）在新加坡时间星期天（12月13日）的 美国职业篮球联赛 （ NBA ）中，以121比114逆转波特兰拓荒者（Portland Trail Blazers），时隔近10年再度客胜这个对手。
 
@@ -2026,9 +2034,9 @@ PSG主帅恩里克（Enrique）说：“今天的表现很不错，我们会以�
 
 另一边厢，怀特（White）在比赛还剩24秒时上篮反超比分，助夏洛特黄蜂（Charlotte Hornets）完成大逆转，客场以96比90击败华盛顿巫师（Washington Wizards）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5818bb866219f3d3c22a4d7ec15ac04066ee848bdf5e288e6ba990932029c2f6&q=75" alt="凯尔特人击败马刺夺NBA杯冠军 文班亚马再尝失利滋味"></div><p align="center"><em>凯尔特人击败马刺夺NBA杯冠军 文班亚马再尝失利滋味</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5818bb866219f3d3c22a4d7ec15ac04066ee848bdf5e288e6ba990932029c2f6?w=800&ssl=1&quality=75" alt="凯尔特人击败马刺夺NBA杯冠军 文班亚马再尝失利滋味"></div><p align="center"><em>凯尔特人击败马刺夺NBA杯冠军 文班亚马再尝失利滋味</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F629a04b933fa3ecb9d38cc325f5bf94a1f10058d800bf9d863ea06076f73ae9a&q=75" alt="文班亚马和哈珀出战成疑 马刺NBA杯争冠遇考验"></div><p align="center"><em>文班亚马和哈珀出战成疑 马刺NBA杯争冠遇考验</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/629a04b933fa3ecb9d38cc325f5bf94a1f10058d800bf9d863ea06076f73ae9a?w=800&ssl=1&quality=75" alt="文班亚马和哈珀出战成疑 马刺NBA杯争冠遇考验"></div><p align="center"><em>文班亚马和哈珀出战成疑 马刺NBA杯争冠遇考验</em></p>
 
 黄蜂在次节一度落后多达23分，但在半场结束前将分差缩小至15分。易边再战后，黄蜂打出一波19比2的攻势，一度反超比分，末节一度再落后11分，但最终完成逆转。
 
@@ -2058,7 +2066,7 @@ PSG主帅恩里克（Enrique）说：“今天的表现很不错，我们会以�
 
 *2026-12-13 15:57｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0eb066473791f5dd248878367b1d01dd41483ee3c6323577600ce184265f08f2%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="热苏斯替补上阵，为巴塞罗那梅开二度，取得大胜。 （路透社）"></div><p align="center"><em>热苏斯替补上阵，为巴塞罗那梅开二度，取得大胜。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0eb066473791f5dd248878367b1d01dd41483ee3c6323577600ce184265f08f2?w=800&ssl=1&quality=75" alt="热苏斯替补上阵，为巴塞罗那梅开二度，取得大胜。 （路透社）"></div><p align="center"><em>热苏斯替补上阵，为巴塞罗那梅开二度，取得大胜。 （路透社）</em></p>
 
 （马拉加综合电） 西甲 领头羊 巴塞罗那 （Barcelona）星期六（12月12日）在客场以6比0大胜本赛季联赛一胜难求的垫底球队马拉加（Malaga），拿下各项赛事10连胜，暂时将领先优势扩大到11分。
 
@@ -2070,9 +2078,9 @@ PSG主帅恩里克（Enrique）说：“今天的表现很不错，我们会以�
 
 巴塞主帅弗里克赛后说：“今天踢出好的表现对我们非常重要，因为所有人都觉得我们会赢，但我很清楚，这样的比赛并不好踢。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa42f38b6c939c0c2dce4a83825663d8c7148cff6ee7d380fc6e9ca52dce5ca78&q=75" alt="欧冠2比1胜曼市登榜首 巴塞主帅弗里克：向前迈进一大步"></div><p align="center"><em>欧冠2比1胜曼市登榜首 巴塞主帅弗里克：向前迈进一大步</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a42f38b6c939c0c2dce4a83825663d8c7148cff6ee7d380fc6e9ca52dce5ca78?w=800&ssl=1&quality=75" alt="欧冠2比1胜曼市登榜首 巴塞主帅弗里克：向前迈进一大步"></div><p align="center"><em>欧冠2比1胜曼市登榜首 巴塞主帅弗里克：向前迈进一大步</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe719e43fc6d1cb741a913ca584fbfaed64e0faa3d30f514846d8c1b624acdda1&q=75" alt="曼市英超3比3战平切尔西 利物浦利兹互交白卷 阿申纳迎扩大优势良机"></div><p align="center"><em>曼市英超3比3战平切尔西 利物浦利兹互交白卷 阿申纳迎扩大优势良机</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e719e43fc6d1cb741a913ca584fbfaed64e0faa3d30f514846d8c1b624acdda1?w=800&ssl=1&quality=75" alt="曼市英超3比3战平切尔西 利物浦利兹互交白卷 阿申纳迎扩大优势良机"></div><p align="center"><em>曼市英超3比3战平切尔西 利物浦利兹互交白卷 阿申纳迎扩大优势良机</em></p>
 
 “这意味着我们从一开场就必须高度专注，拿出正确的态度和心态，把比赛强度提起来。我们从第一分钟就做到这一点，看到球队这样踢，我很高兴。”
 
@@ -2094,7 +2102,7 @@ PSG主帅恩里克（Enrique）说：“今天的表现很不错，我们会以�
 
 *2026-12-13 13:29｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff2afcffa372a755b56958c6e4b0fca2e6429cae20b6ef1bfde279e3a7311cde0%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="科尔威尔（右二黑衣）在碰球后想把球捞出龙门，但为时已晚，切尔西最后在客场和曼市言和。 （路透社）"></div><p align="center"><em>科尔威尔（右二黑衣）在碰球后想把球捞出龙门，但为时已晚，切尔西最后在客场和曼市言和。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f2afcffa372a755b56958c6e4b0fca2e6429cae20b6ef1bfde279e3a7311cde0?w=800&ssl=1&quality=75" alt="科尔威尔（右二黑衣）在碰球后想把球捞出龙门，但为时已晚，切尔西最后在客场和曼市言和。 （路透社）"></div><p align="center"><em>科尔威尔（右二黑衣）在碰球后想把球捞出龙门，但为时已晚，切尔西最后在客场和曼市言和。 （路透社）</em></p>
 
 （曼彻斯特路透电） 曼市 （Manchester City）和 利物浦 （Liverpool）星期六（12月12日）在英超联赛中，遭遇令人失望的平局，在争冠路上可能要被星期天（13日）登场的领头羊 阿申纳 （Arsenal）拉开差距。排名第二的曼市两度落后，最终在一场跌宕起伏的比赛中主场3比3战平 切尔西 （Chelsea），抢下一分。排名第三的利物浦则与利兹（Leeds）互交白卷。
 
@@ -2106,9 +2114,9 @@ PSG主帅恩里克（Enrique）说：“今天的表现很不错，我们会以�
 
 曼市主帅马雷斯卡（Maresca）也说：“这场比赛真不好说。我还是觉得，我们的表现足以赢下比赛。我们创造那么多机会，通常打进三球就能赢球。所有细节都对我们不利。我们丢了一些本该避免的球。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc4713c0e0771c6bfa3e4d771aca9f923600c586fe9c5092af38b0460feda1b54&q=75" alt="曼市财务风波扩大 英首相伯纳姆公布54项往来记录"></div><p align="center"><em>曼市财务风波扩大 英首相伯纳姆公布54项往来记录</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c4713c0e0771c6bfa3e4d771aca9f923600c586fe9c5092af38b0460feda1b54?w=800&ssl=1&quality=75" alt="曼市财务风波扩大 英首相伯纳姆公布54项往来记录"></div><p align="center"><em>曼市财务风波扩大 英首相伯纳姆公布54项往来记录</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0a44907e6b072c44e4297acd829a52f738627f5a3c9a4d9ca92d5bfa8f8bca40&q=75" alt="鲁尼与世隔绝三周加冕真人秀冠军 归来方知曼联只赢一场"></div><p align="center"><em>鲁尼与世隔绝三周加冕真人秀冠军 归来方知曼联只赢一场</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0a44907e6b072c44e4297acd829a52f738627f5a3c9a4d9ca92d5bfa8f8bca40?w=800&ssl=1&quality=75" alt="鲁尼与世隔绝三周加冕真人秀冠军 归来方知曼联只赢一场"></div><p align="center"><em>鲁尼与世隔绝三周加冕真人秀冠军 归来方知曼联只赢一场</em></p>
 
 切尔西主帅阿隆索（Alonso）同样对平局感到不满：“我们想拼尽全力守住领先优势，但没能做到。不过从整场比赛来看，我觉得各拿一分也算公平。
 
@@ -2140,7 +2148,7 @@ MFP with a magical finish 🇧🇪✨ pic.twitter.com/w3LPwBMJLA
 
 *2026-12-12 23:17｜王慧*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fead4fab45dd5596cf91a9157e94420b67a432b62ab69047834a223aa458a42da%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="去年带伤出战总决赛，屈居混双亚军的王楚钦／孙颖莎，今年强势归来，重新登顶。 （WTT世界乒联提供）"></div><p align="center"><em>去年带伤出战总决赛，屈居混双亚军的王楚钦／孙颖莎，今年强势归来，重新登顶。 （WTT世界乒联提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ead4fab45dd5596cf91a9157e94420b67a432b62ab69047834a223aa458a42da?w=800&ssl=1&quality=75" alt="去年带伤出战总决赛，屈居混双亚军的王楚钦／孙颖莎，今年强势归来，重新登顶。 （WTT世界乒联提供）"></div><p align="center"><em>去年带伤出战总决赛，屈居混双亚军的王楚钦／孙颖莎，今年强势归来，重新登顶。 （WTT世界乒联提供）</em></p>
 
 世界前头号组合王楚钦／孙颖莎星期六（12月12日）以3比1逆转中华台北组合林昀儒／郑怡静，夺得世界乒乓球职业大联盟（WTT）香港年终总决赛混双冠军。此外，这支中国组合也各自在单打中以4比1击败对手，晋级男女单打半决赛。
 
@@ -2152,9 +2160,9 @@ MFP with a magical finish 🇧🇪✨ pic.twitter.com/w3LPwBMJLA
 
 巴黎奥运会后，中华台北组合重新搭档且状态回升，本届年终总决赛连胜西班牙的罗伯勒斯（Robles）／肖瑶茜和香港的黄镇廷／杜凯琹，与中国组合会师。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F25649aac696806fb96f1b63c6b3dcc2b268d22d3ece5a7c2e860039f1bc75d47&q=75" alt="早田希娜WTT年终总决赛爆冷 首胜世界头号王曼昱进八强"></div><p align="center"><em>早田希娜WTT年终总决赛爆冷 首胜世界头号王曼昱进八强</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/25649aac696806fb96f1b63c6b3dcc2b268d22d3ece5a7c2e860039f1bc75d47?w=800&ssl=1&quality=75" alt="早田希娜WTT年终总决赛爆冷 首胜世界头号王曼昱进八强"></div><p align="center"><em>早田希娜WTT年终总决赛爆冷 首胜世界头号王曼昱进八强</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7c31708168a303cec9efb534be849bdeb0daa0173f7f9ab5a2b06dcfebdc1320&q=75" alt="巴西名将卡尔德拉上演“让二追四”戏码 晋级WTT总决赛男单八强"></div><p align="center"><em>巴西名将卡尔德拉上演“让二追四”戏码 晋级WTT总决赛男单八强</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7c31708168a303cec9efb534be849bdeb0daa0173f7f9ab5a2b06dcfebdc1320?w=800&ssl=1&quality=75" alt="巴西名将卡尔德拉上演“让二追四”戏码 晋级WTT总决赛男单八强"></div><p align="center"><em>巴西名将卡尔德拉上演“让二追四”戏码 晋级WTT总决赛男单八强</em></p>
 
 比赛开始，双方展开激烈争夺。战成四平后，中华台北组合突然发力连得四分，王楚钦／孙颖莎以9比11先失一局。次局，中国组合在5比1领先下被追到8比7，稳住心态后以11比7扳平局分。随后两局，他们则接管了比赛，以11比5、11比8获胜。
 
@@ -2174,7 +2182,7 @@ MFP with a magical finish 🇧🇪✨ pic.twitter.com/w3LPwBMJLA
 
 孙颖莎本届半决赛的对手依旧是蒯曼，后者以4比3险胜队友陈熠晋级半决赛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc08dd71f83f20a459bcd2801b70d9f5ca33ac7dd1e6a9c6bd4504476305ae97a&q=75" alt="张本美和（图）以4比3逆转中国的石洵瑶，勇闯女单半决赛。（WTT世界乒联提供）"></div><p align="center"><em>张本美和（图）以4比3逆转中国的石洵瑶，勇闯女单半决赛。（WTT世界乒联提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c08dd71f83f20a459bcd2801b70d9f5ca33ac7dd1e6a9c6bd4504476305ae97a?w=800&ssl=1&quality=75" alt="张本美和（图）以4比3逆转中国的石洵瑶，勇闯女单半决赛。（WTT世界乒联提供）"></div><p align="center"><em>张本美和（图）以4比3逆转中国的石洵瑶，勇闯女单半决赛。（WTT世界乒联提供）</em></p>
 
 在休息两天后，日本张本兄妹星期六分别出战男女单打复赛，结果一喜一忧。女单世界第三的妹妹张本美和以4比3逆转中国的石洵瑶，将交手胜负改为2比1。
 
@@ -2187,48 +2195,6 @@ MFP with a magical finish 🇧🇪✨ pic.twitter.com/w3LPwBMJLA
 標籤：乒乓球、香港
 
 > 原文出處：[王楚钦孙颖莎夺WTT总决赛混双冠军 两人齐闯单打四强](https://www.zaobao.com.sg/news/sports/story20261212-10145859)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 拜仁又添伤员 边锋奥利塞或无缘星期天德甲联赛
-
-*2026-12-12 21:47｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa3166634e16fdf25f74adf620707b10b08796d037bed30a1afcfc53840ff43b8%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="拜仁主帅孔帕尼透露，奥利塞（左）过去两场比赛都是带伤出战。 （法新社）"></div><p align="center"><em>拜仁主帅孔帕尼透露，奥利塞（左）过去两场比赛都是带伤出战。 （法新社）</em></p>
-
-（慕尼黑法新电）德甲卫冕冠军 拜仁慕尼黑 （Bayern Munich）再遭伤病打击，目前市场价值已达到德甲历来最高2亿欧元（约2亿8000万新元）的边锋奥利塞（Olise），预计因伤缺席星期天（12月13日）客场挑战霍芬海姆（Hoffenheim）的德甲联赛。
-
-拜仁主帅孔帕尼（Kompany）说，奥利塞因脚部酸痛，“很可能”无缘来临德甲联赛。
-
-他说：“迈克尔（奥利塞）大概率无法出战”，并补充称这名法国边锋在过去两场比赛中，一直在忍着剧痛带伤作战。
-
-“他脚部的疼痛非常剧烈，我们每次都得观察和评估他能否扛得住。”
-
-奥利塞此前因脚部挫伤，已经缺席了拜仁 欧冠客场负于里尔 （Lille）以及德甲 闷平老对手汉堡 （Hamburg）的比赛。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F352f924fe73a62873bc5e20dbc98ff7ab1911da620d2849f08f8371a13d16619&q=75" alt="欧冠主场不敌布拉格斯拉维亚 拜仁主帅孔帕尼：当头一棒"></div><p align="center"><em>欧冠主场不敌布拉格斯拉维亚 拜仁主帅孔帕尼：当头一棒</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F67398aeac7687873c801e73c926e18ad615e4577e9064cd3783f094478521266&q=75" alt="奥利塞破门第三门将救险 残阵拜仁小胜重登德甲榜首"></div><p align="center"><em>奥利塞破门第三门将救险 残阵拜仁小胜重登德甲榜首</em></p>
-
-不过，这名25岁的法国国脚在上轮联赛复出，并在击败帕德博恩（Paderborn）的联赛中 攻入全场唯一进球 。
-
-接连的伤病潮已经严重影响拜仁的表现，继欧冠不敌里尔之后，拜仁本周中又在欧冠赛场遭遇一场耻辱的败仗。他们在主场以 3比5惨败给捷克球队布拉格斯拉维亚 （Slavia Prague）。
-
-那是拜仁自2013年以来首次在欧冠小组赛或联赛阶段主场落败，也是队史首次在欧冠主场比赛中单场狂丢五球。
-
-更令他们无地自容的是，那是布拉格斯拉维亚历来首次在欧冠客场获胜。
-
-目前，拜仁阵中已有多名长期伤员，他们包括 凯恩 （Kane）、赛巴里（Saibari）、穆西亚拉（Musiala）、莱默尔（Laimer）和诺伊尔（Neuer）等主力。
-
-临时队长基米希（Kimmich）也因为被禁赛，无缘2026年剩余的所有比赛。
-
-拜仁唯一的好消息是，自10月以来一直因腿筋拉伤休战的前锋格纳布里（Gnabry）有望在本轮联赛中复出。
-
-拜仁本季开局强势，一度在各项赛事保持16场不败，但最近不仅吃下两场欧冠败仗，联赛也被多特蒙德（Dortmund）抢走领头羊的位置，目前以一分落后于对方。
-
-標籤：德甲、拜仁慕尼黑
-
-> 原文出處：[拜仁又添伤员 边锋奥利塞或无缘星期天德甲联赛](https://www.zaobao.com.sg/news/sports/story20261212-10145593)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2560,7 +2526,7 @@ MFP with a magical finish 🇧🇪✨ pic.twitter.com/w3LPwBMJLA
 
 
 ---
-### 一年风雨几多艰辛 “熬”当选2026年年度汉字
+### 烽烟未歇世道艰　一字“熬”尽2026
 
 *2026-12-13 13:00｜杨漾*
 
@@ -2600,7 +2566,7 @@ MFP with a magical finish 🇧🇪✨ pic.twitter.com/w3LPwBMJLA
 
 標籤：字述一年、字述一年2026、联合早报
 
-> 原文出處：[一年风雨几多艰辛 “熬”当选2026年年度汉字](https://www.zaobao.com.sg/news/singapore/story20261213-10146962)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
+> 原文出處：[烽烟未歇世道艰　一字“熬”尽2026](https://www.zaobao.com.sg/news/singapore/story20261213-10146962)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -3504,33 +3470,41 @@ MFP with a magical finish 🇧🇪✨ pic.twitter.com/w3LPwBMJLA
 
 
 ---
-### 普京将以视频方式出席G20峰会 泽连斯基接受节日停火提议
+### 普京视讯参与G20峰会商讨俄乌局势 特朗普促泽连斯基赴莫斯科直接谈判
 
 *2026-12-13 11:25｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe129c03813dcbe347f803b9da926510c7d6b84177d46be9d46714f0934e971b9%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="美国总统特朗普星期六（12月12日）透露，俄罗斯总统普京将通过视频连线方式出席下周举行的二十国集团（G20）领导人峰会。 （法新社）"></div><p align="center"><em>美国总统特朗普星期六（12月12日）透露，俄罗斯总统普京将通过视频连线方式出席下周举行的二十国集团（G20）领导人峰会。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe129c03813dcbe347f803b9da926510c7d6b84177d46be9d46714f0934e971b9%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="美国总统特朗普星期六（12月12日）透露，俄罗斯总统普京将通过视讯连线方式出席下周举行的二十国集团（G20）领导人峰会，对于为何对俄乌厚此薄彼没邀乌克兰总统泽连斯基出席，他说：“看吧，是有差别的：俄罗斯是G20成员国，泽连斯基并不是。” （法新社）"></div><p align="center"><em>美国总统特朗普星期六（12月12日）透露，俄罗斯总统普京将通过视讯连线方式出席下周举行的二十国集团（G20）领导人峰会，对于为何对俄乌厚此薄彼没邀乌克兰总统泽连斯基出席，他说：“看吧，是有差别的：俄罗斯是G20成员国，泽连斯基并不是。” （法新社）</em></p>
 
-美国 总统 特朗普 透露， 俄罗斯 总统 普京 将通过视频连线方式出席下周举行的 二十国集团（G20） 领导人峰会。 乌克兰 总统 泽连斯基 则证实，他已接受特朗普提出的节日期间停火建议。
+（西棕榈滩综合电）二十国集团领导人峰会开幕在即，据传俄乌局势将是重点议题之一。俄罗斯总统普京不会亲身赴会，但会通过视讯参与讨论。美国总统特朗普在峰会前夕与乌克兰总统泽连斯基通电话，指责基辅阻挠和平进程，甚至促泽连斯基赴莫斯科与普京直接谈判。
 
-综合路透社和法新社报道，特朗普星期六（12月12日）抵达佛罗里达州西棕榈滩后告诉记者，普京将通过视频会议平台Zoom参与峰会。
+二十国集团（G20）领导人峰会星期一（12月14日）起在美国迈阿密举行。据美国高级官员星期六（12日）向记者透露，特朗普“正在尽最大努力结束这场战争”，无论俄乌领导人是否出席峰会，“我确定这会是他想要讨论的议题，也是其他外国领袖会想谈的问题”。欧洲多国领导人也已表明，会在G20峰会上提出乌克兰相关议题。
 
-特朗普当天也证实，他前一天与泽连斯基通电话，双方谈话气氛良好，但他对俄乌迟迟未能达成和平协议感到不满。
+特朗普星期六抵达佛罗里达州西棕榈滩后向记者表示，普京会通过Zoom视讯参与峰会。
 
-他说：“我告诉他，你们必须达成协议、签署协议，结束这一切。你们必须结束这场每月造成2万5000人死亡的战争。”
+特朗普早前邀请普京参加G20峰会，却没同时邀请泽连斯基，招致批评。普京选择不亲身赴会，由外长拉夫罗夫代表出席。
 
-泽连斯基在社媒发文说，他与特朗普通话50分钟，并已接受特朗普提出的节日期间停火建议。经过美国主导的谈判， 俄乌也正筹备战争 持续近六年来最大规模的战俘交换行动，预计很快就会落实。
+面对记者提问何以对俄乌差别待遇，特朗普回说：“看吧，是有差别的：俄罗斯是G20成员国，泽连斯基并不是。”但欧洲媒体指出，不少非成员国也受邀与会。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd1c8dd9515f8b4b6b01d6c27ca8d53e89a1175e4f5a20298bf1c3729d17a78b5&q=75" alt="乌克兰明年国防开支创新高 占国内生产总值43.5%"></div><p align="center"><em>乌克兰明年国防开支创新高 占国内生产总值43.5%</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fab9a7fda20287d022a02e71d0ccb913b83327d6544400b62c92250990557bd4e&q=75" alt="特朗普据报促泽连斯基赴莫斯科与普京直接谈判"></div><p align="center"><em>特朗普据报促泽连斯基赴莫斯科与普京直接谈判</em></p>
 
-泽连斯基指出，节日期间停火将有助于增强各方对外交斡旋的信心，并为结束战争及通过谈判实现持久和平创造机会。
+特朗普也证实前一天与泽连斯基通电话。他形容双方谈话“基调非常好”，却对俄乌迟迟未能达成和平协议感到不满，强调必须尽快签署协议结束战争。
 
-美国官员透露，特朗普预计将与各国领导人讨论俄乌战争。
+特朗普说：“我告诉他，你非得谈成协议，非得把它签了，彻底结束这一切不可。你必须结束这一场每个月都有2万5000人死亡的战争。”
+
+泽连斯基在星期六播出的英国“天空新闻”（Sky News）访谈中，对乌克兰未获邀出席G20峰会表达明显不满。“我们需要（对俄罗斯）发出强大信号。G20提供了这么一个机会。对我来说，他们不邀请乌克兰，意味着乌克兰被排除在全球议程核心之外。”
+
+据英国《金融时报》报道，特朗普与泽连斯基这通长达50分钟的通话“火药味十足”，特朗普不时“提高嗓门、显得恼怒”。他指责泽连斯基阻碍结束俄乌冲突的努力，并质疑乌方是否真正致力于和平。他也要泽连斯基赴莫斯科，与普京直接谈判。
+
+报道还引述乌克兰官员称，泽连斯基在通话中试图要求美国追加提供“爱国者”防空拦截弹，但特朗普表明，乌克兰不应期待更多供应。
+
+泽连斯基周五晚在社交媒体发文说，他与特朗普进行了一次“重要通话”，乌方支持特朗普提出的“节日停火”建议及俄乌换俘，同时促美方持续对乌提供援助。
 
 標籤：特朗普、俄乌战争、俄罗斯、普京、二十国集团峰会、泽连斯基
 
-> 原文出處：[普京将以视频方式出席G20峰会 泽连斯基接受节日停火提议](https://www.zaobao.com.sg/news/world/story20261213-10146863)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
+> 原文出處：[普京视讯参与G20峰会商讨俄乌局势 特朗普促泽连斯基赴莫斯科直接谈判](https://www.zaobao.com.sg/news/world/story20261213-10146863)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---

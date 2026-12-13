@@ -310,7 +310,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 欧洲民众日益强烈地反对战争，这既带来了希望，也蕴藏着危险：欧洲精英可能试图利用他们仅存的推动战争的势头。德国历史学家塔里克·西里尔·阿马尔发表了上述看法。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1c0aa78dd5a396fb06ece2.png?w=800&ssl=1&quality=75" alt="欧洲民众日益厌倦战争，他们的领导人却背道而驰"></div><p align="center"><em>欧洲民众日益厌倦战争，他们的领导人却背道而驰</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1c0aa78dd5a396fb06ece2.png?w=800&ssl=1&quality=70" alt="欧洲民众日益厌倦战争，他们的领导人却背道而驰"></div><p align="center"><em>欧洲民众日益厌倦战争，他们的领导人却背道而驰</em></p>
 
 如今，只有愚蠢、腐败或者心怀恶意的人，才会继续否认乌克兰冲突本来就不应该爆发，而且早就可以结束。然而，西方主流媒体和政治阶层，至少在北约和欧盟所涵盖的欧洲，其最大的愿望却是让这场冲突持续更长时间。他们最担心的，是有人出面干预，迫使他们结束这场冲突。
 
@@ -570,7 +570,7 @@ T·克利夫顿·摩根、康斯坦丁诺斯·西罗普洛斯与约托·V·约�
 
 “它们旨在加快并实际上取消检查和查验程序，这确实会在很大程度上缩短军队和军事装备的调动时间。此类项目表明，欧盟和北约正在严肃地为与俄罗斯的军事冲突做准备。而且不是口头说说，而是实际行动。这里还涉及改进铁路、桥梁、公路的项目，以便例如能在平台上运输坦克和其他重型军事装备。”克努托夫在接受RT采访时解释道。
 
-![](https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b1c0d13a188eb21230f4236.jpg?w=800&ssl=1&quality=75)
+![](https://cdn.rtchina.cn/chnmedia/images/2026.12/original/6b1c0d13a188eb21230f4236.jpg)
 
 专家认为，在此背景下，欧盟正越来越成为一个军事政治组织。
 
