@@ -1324,6 +1324,10 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 “我们对索马里国民军一架直升机在瓦尔奇绍地区坠毁造成的人员死亡深感悲痛。愿真主慈悯遇难者，向索马里政府和人民表示慰问。”
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/10/6b1a7baf13dfd59a645e80ad/original/6acae3a0-6a58-4d3e-8669-360f36c57896-1796897711003.jpg?w=1200&ssl=1&quality=75" alt="土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制"></div>
+
+土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制
+
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a8abba24536f02a705959/original/0d428883-ad2a-4715-95a7-8c70ef581b42-1796901563187.jpg?w=1200&ssl=1&quality=75" alt="四位土耳其物理学家跻身全球百强榜单"></div><p align="center"><em>四位土耳其物理学家跻身全球百强榜单</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/11/25/6b06e80ee3c66f9d2584b997/original/65bfb124-eaf1-43a3-855e-11cfb1defb75-1795614734257.webp?w=1200&ssl=1&quality=75" alt="埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案"></div>
@@ -1369,8 +1373,6 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div>
 
 以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div><p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
 
 > 原文出處：[土耳其向索马里表示慰问](https://www.trtzhongwen.com/article/2a57175f8c40)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 
@@ -1822,6 +1824,10 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 普京说，俄罗斯计划提高核能在本国能源结构中的占比。他预计，随着人工智能技术推动电力需求增长，全球核能行业将迎来发展。
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/10/6b1a7baf13dfd59a645e80ad/original/6acae3a0-6a58-4d3e-8669-360f36c57896-1796897711003.jpg?w=1200&ssl=1&quality=75" alt="土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制"></div><p align="center"><em>土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a8abba24536f02a705959/original/0d428883-ad2a-4715-95a7-8c70ef581b42-1796901563187.jpg?w=1200&ssl=1&quality=75" alt="四位土耳其物理学家跻身全球百强榜单"></div><p align="center"><em>四位土耳其物理学家跻身全球百强榜单</em></p>
+
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/11/25/6b06e80ee3c66f9d2584b997/original/65bfb124-eaf1-43a3-855e-11cfb1defb75-1795614734257.webp?w=1200&ssl=1&quality=75" alt="埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案"></div><p align="center"><em>埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/04/6b12d115d316702fbae7376a/original/44c007d7-d810-4f5d-8746-e3d1474bd8cc-1796395285710.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统发表10月12日人权日致辞"></div><p align="center"><em>埃尔多安总统发表10月12日人权日致辞</em></p>
@@ -1847,10 +1853,6 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div><p align="center"><em>以军对加沙北部一难民营发动袭击 致2人死亡</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div><p align="center"><em>以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div><p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75" alt="印度南部全力防范尼帕病毒传播"></div><p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
 
 > 原文出處：[普京：阿库尤项目正在落实埃尔多安设定的目标](https://www.trtzhongwen.com/article/d7b743e4a985)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 
@@ -2036,63 +2038,7 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 泽连斯基说：“有些时候，我们两三个月都没有从美国获得导弹。遗憾的是，我们只能在没有这些导弹的情况下生活，也因此失去生命。”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/11/25/6b06e80ee3c66f9d2584b997/original/65bfb124-eaf1-43a3-855e-11cfb1defb75-1795614734257.webp?w=1200&ssl=1&quality=75" alt="埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案"></div><p align="center"><em>埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/04/6b12d115d316702fbae7376a/original/44c007d7-d810-4f5d-8746-e3d1474bd8cc-1796395285710.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统发表10月12日人权日致辞"></div><p align="center"><em>埃尔多安总统发表10月12日人权日致辞</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a60175fb7c92fdd7e5b45/original/2eb33e4c-25c3-4ba1-a584-4945ea613ccc-1796890647133.jpg?w=1200&ssl=1&quality=75" alt="土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息"></div><p align="center"><em>土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/12/6a7bcb13e41364dbce308f00/original/68e583ce-40cc-4453-b5e6-beae834b7da3-1786497811222.jpg?w=1200&ssl=1&quality=75" alt="韩国和日本称：朝鲜向东海发射导弹"></div><p align="center"><em>韩国和日本称：朝鲜向东海发射导弹</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/06/28/6a40da0f178b887e2db52853/original/45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg?w=1200&ssl=1&quality=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/09/6a4f78a7538f29a7c493561f/original/67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG?w=1200&ssl=1&quality=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div><p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/30/6b0d7b115a5bfe531fbe64ac/original/98ec23ee-72c3-4d3a-b3e5-55ff43efda67-1796045585757.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛"></div><p align="center"><em>埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b19f6601b0363c0a29eae54/original/984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg?w=1200&ssl=1&quality=75" alt="哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤"></div><p align="center"><em>哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/04/02/69ce89b7b0b4d4dbd18d7ebc/original/d0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg?w=1200&ssl=1&quality=75" alt="法国将研发射程达2500公里的弹道导弹"></div><p align="center"><em>法国将研发射程达2500公里的弹道导弹</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/05/69fa2902de488d07035ef595/original/87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg?w=1200&ssl=1&quality=75" alt="特朗普：美国正“赢得对伊战争”，不会撤出该地区"></div><p align="center"><em>特朗普：美国正“赢得对伊战争”，不会撤出该地区</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75" alt="土阿格三国内政部长将在伊斯坦布尔举行会晤"></div><p align="center"><em>土阿格三国内政部长将在伊斯坦布尔举行会晤</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div><p align="center"><em>以军对加沙北部一难民营发动袭击 致2人死亡</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div><p align="center"><em>以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div><p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b18ebec5fb7c92fdd7e5358/original/1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG?w=1200&ssl=1&quality=75" alt="印度南部全力防范尼帕病毒传播"></div><p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
-
-> 原文出處：[泽连斯基称特朗普不希望乌克兰赢得战争](https://www.trtzhongwen.com/article/405fb0d2be92)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 伊朗外长表示伊拉克安全对整个地区安全具有重要意义
-
-*2026-12-09 10:23*
-
-伊朗外长阿巴斯·阿拉格齐与伊拉克议长海巴特·哈勒布西会面。
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/09/6b18f65d12f7315ad49912ce/original/e33ab7eb-0922-40b6-8a16-96741251cea2-1796798045665.jpg?w=1200&ssl=1&quality=75" alt="伊朗外长表示伊拉克安全对整个地区安全具有重要意义"></div><p align="center"><em>伊朗外长表示伊拉克安全对整个地区安全具有重要意义</em></p>
-
-伊朗外交部长阿巴斯·阿拉格齐表示，伊拉克的稳定与安全对整个地区的安全至关重要。
-
-据伊朗塔斯尼姆通讯社报道，正在伊拉克首都巴格达进行正式访问的阿拉格齐会见了伊拉克议会议长海拜特·哈勒布西。
-
-会谈中，阿拉格齐强调了伊朗和伊拉克两国人民深厚的历史、宗教和文化纽带，并表示伊朗决心加强两国间的友好兄弟关系。
-
-阿拉格齐指出，伊拉克在地区格局中占有重要地位，其稳定与安全对整个地区的安全至关重要。他还表示，伊朗赞赏巴格达当局为在地区事务中发挥建设性作用所作的努力。
-
-伊拉克议会议长哈勒布西向阿拉格齐介绍了伊拉克国内政治局势，并表示希望“通过地区国家的理性和合作，战争与威胁的阴影能尽快从该地区消散”。
-
-双方还讨论了以色列在巴勒斯坦和黎巴嫩的占领及袭击所带来的威胁、阿拉伯半岛局势，以及美国和以色列袭击伊朗的后果。
-
-会谈结束后，阿拉格齐对媒体表示，美国正向巴格达当局施压，要求伊拉克更严厉地执行美国对伊朗的单方面制裁。他说：“我们确信伊拉克朋友不会允许这种情况发生。伊朗和伊拉克之间有着深厚的历史、文化和宗教纽带，我们相信伊朗人民将昂首挺过美国新一轮封锁和制裁。”
-
-阿拉格齐表示，伊朗无意干预伊拉克中央政府与伊拉克库尔德地区政府之间现有的问题，但“如果为实现更大的团结而请求帮助，伊朗愿意提供协助”。
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/10/6b1a7baf13dfd59a645e80ad/original/6acae3a0-6a58-4d3e-8669-360f36c57896-1796897711003.jpg?w=1200&ssl=1&quality=75" alt="土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制"></div><p align="center"><em>土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a8abba24536f02a705959/original/0d428883-ad2a-4715-95a7-8c70ef581b42-1796901563187.jpg?w=1200&ssl=1&quality=75" alt="四位土耳其物理学家跻身全球百强榜单"></div><p align="center"><em>四位土耳其物理学家跻身全球百强榜单</em></p>
 
@@ -2122,7 +2068,63 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div><p align="center"><em>以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b1918fc5fb7c92fdd7e540d/original/e31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG?w=1200&ssl=1&quality=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div><p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
+> 原文出處：[泽连斯基称特朗普不希望乌克兰赢得战争](https://www.trtzhongwen.com/article/405fb0d2be92)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 伊朗外长表示伊拉克安全对整个地区安全具有重要意义
+
+*2026-12-09 10:23*
+
+伊朗外长阿巴斯·阿拉格齐与伊拉克议长海巴特·哈勒布西会面。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/09/6b18f65d12f7315ad49912ce/original/e33ab7eb-0922-40b6-8a16-96741251cea2-1796798045665.jpg?w=1200&ssl=1&quality=75" alt="伊朗外长表示伊拉克安全对整个地区安全具有重要意义"></div><p align="center"><em>伊朗外长表示伊拉克安全对整个地区安全具有重要意义</em></p>
+
+伊朗外交部长阿巴斯·阿拉格齐表示，伊拉克的稳定与安全对整个地区的安全至关重要。
+
+据伊朗塔斯尼姆通讯社报道，正在伊拉克首都巴格达进行正式访问的阿拉格齐会见了伊拉克议会议长海拜特·哈勒布西。
+
+会谈中，阿拉格齐强调了伊朗和伊拉克两国人民深厚的历史、宗教和文化纽带，并表示伊朗决心加强两国间的友好兄弟关系。
+
+阿拉格齐指出，伊拉克在地区格局中占有重要地位，其稳定与安全对整个地区的安全至关重要。他还表示，伊朗赞赏巴格达当局为在地区事务中发挥建设性作用所作的努力。
+
+伊拉克议会议长哈勒布西向阿拉格齐介绍了伊拉克国内政治局势，并表示希望“通过地区国家的理性和合作，战争与威胁的阴影能尽快从该地区消散”。
+
+双方还讨论了以色列在巴勒斯坦和黎巴嫩的占领及袭击所带来的威胁、阿拉伯半岛局势，以及美国和以色列袭击伊朗的后果。
+
+会谈结束后，阿拉格齐对媒体表示，美国正向巴格达当局施压，要求伊拉克更严厉地执行美国对伊朗的单方面制裁。他说：“我们确信伊拉克朋友不会允许这种情况发生。伊朗和伊拉克之间有着深厚的历史、文化和宗教纽带，我们相信伊朗人民将昂首挺过美国新一轮封锁和制裁。”
+
+阿拉格齐表示，伊朗无意干预伊拉克中央政府与伊拉克库尔德地区政府之间现有的问题，但“如果为实现更大的团结而请求帮助，伊朗愿意提供协助”。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/10/6b1a7baf13dfd59a645e80ad/original/6acae3a0-6a58-4d3e-8669-360f36c57896-1796897711003.jpg?w=1200&ssl=1&quality=75" alt="土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制"></div><p align="center"><em>土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a8abba24536f02a705959/original/0d428883-ad2a-4715-95a7-8c70ef581b42-1796901563187.jpg?w=1200&ssl=1&quality=75" alt="四位土耳其物理学家跻身全球百强榜单"></div><p align="center"><em>四位土耳其物理学家跻身全球百强榜单</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/11/25/6b06e80ee3c66f9d2584b997/original/65bfb124-eaf1-43a3-855e-11cfb1defb75-1795614734257.webp?w=1200&ssl=1&quality=75" alt="埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案"></div><p align="center"><em>埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/04/6b12d115d316702fbae7376a/original/44c007d7-d810-4f5d-8746-e3d1474bd8cc-1796395285710.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统发表10月12日人权日致辞"></div><p align="center"><em>埃尔多安总统发表10月12日人权日致辞</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a60175fb7c92fdd7e5b45/original/2eb33e4c-25c3-4ba1-a584-4945ea613ccc-1796890647133.jpg?w=1200&ssl=1&quality=75" alt="土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息"></div><p align="center"><em>土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/12/6a7bcb13e41364dbce308f00/original/68e583ce-40cc-4453-b5e6-beae834b7da3-1786497811222.jpg?w=1200&ssl=1&quality=75" alt="韩国和日本称：朝鲜向东海发射导弹"></div><p align="center"><em>韩国和日本称：朝鲜向东海发射导弹</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/06/28/6a40da0f178b887e2db52853/original/45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg?w=1200&ssl=1&quality=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/09/6a4f78a7538f29a7c493561f/original/67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG?w=1200&ssl=1&quality=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div><p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/30/6b0d7b115a5bfe531fbe64ac/original/98ec23ee-72c3-4d3a-b3e5-55ff43efda67-1796045585757.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛"></div><p align="center"><em>埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b19f6601b0363c0a29eae54/original/984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg?w=1200&ssl=1&quality=75" alt="哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤"></div><p align="center"><em>哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/04/02/69ce89b7b0b4d4dbd18d7ebc/original/d0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg?w=1200&ssl=1&quality=75" alt="法国将研发射程达2500公里的弹道导弹"></div><p align="center"><em>法国将研发射程达2500公里的弹道导弹</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/05/69fa2902de488d07035ef595/original/87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg?w=1200&ssl=1&quality=75" alt="特朗普：美国正“赢得对伊战争”，不会撤出该地区"></div><p align="center"><em>特朗普：美国正“赢得对伊战争”，不会撤出该地区</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/30/6b0d5b6b0af518def8d5b32a/original/7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg?w=1200&ssl=1&quality=75" alt="土阿格三国内政部长将在伊斯坦布尔举行会晤"></div><p align="center"><em>土阿格三国内政部长将在伊斯坦布尔举行会晤</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/09/6b191701a24536f02a705125/original/47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp?w=1200&ssl=1&quality=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div><p align="center"><em>以军对加沙北部一难民营发动袭击 致2人死亡</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/09/6b192939d3b3a05cd8ded257/original/10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg?w=1200&ssl=1&quality=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div><p align="center"><em>以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人</em></p>
 
 > 原文出處：[伊朗外长表示伊拉克安全对整个地区安全具有重要意义](https://www.trtzhongwen.com/article/5dc8f2905939)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 

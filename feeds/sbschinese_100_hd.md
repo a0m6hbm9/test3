@@ -4,7 +4,7 @@
 
 澳洲網絡攻擊潮持續，百貨公司 David Jones 及維珍澳洲航空成為最新受害企業。全球多個機構接連遭黑客入侵，部份國家的公共服務更受到影響。
 
-<div align="center"><img src="https://i3.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/6a/c4/2af66cee45d29eeee4f9252a0dc5/gettyimages-509285998.jpg?w=1200&ssl=1&quality=75" alt="A Virgin Australia and Qantas jet on the tarmac at an airport."></div><p align="center"><em>A Virgin Australia and Qantas jet on the tarmac at an airport.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F6a%2Fc4%2F2af66cee45d29eeee4f9252a0dc5%2Fgettyimages-509285998.jpg&q=75" alt="A Virgin Australia and Qantas jet on the tarmac at an airport."></div><p align="center"><em>A Virgin Australia and Qantas jet on the tarmac at an airport.</em></p>
 
 Published 13 December 2026 1:03 pm
 
@@ -84,11 +84,11 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 英國女士卡特姆 (Ethel Caterham) 於 1909 年出生，是英王愛德華七世在位期間出生的最後一名在世臣民。愛德華七世於 1910 年 5 月離世。
 
-<div align="center"><img src="https://i3.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/63/2b/eb352be2438baf5d59bd5191dab8/20250502170972515890-original.jpg?w=1200&ssl=1&quality=75" alt="Woman in colourful blouse smiles at a camera while sitting on a chair"></div><p align="center"><em>Woman in colourful blouse smiles at a camera while sitting on a chair</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F63%2F2b%2Feb352be2438baf5d59bd5191dab8%2F20250502170972515890-original.jpg&q=75" alt="Woman in colourful blouse smiles at a camera while sitting on a chair"></div><p align="center"><em>Woman in colourful blouse smiles at a camera while sitting on a chair</em></p>
 
 Published 13 December 2026 10:33 am
 
-Updated 8 hrs ago, 11:43 am
+Updated 9 hrs ago, 11:43 am
 
 保持全球最長壽在世人士紀錄的英國人瑞卡特姆 (Ethel Caterham) 離世，享年 117 歲。
 
@@ -140,7 +140,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 澳洲大部份地區正受熱浪侵襲，除塔州外，各州及領地均已發出熱浪警告。昆州一個偏遠小鎮周五錄得攝氏 44.5 度高溫。
 
-<div align="center"><img src="https://i3.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/cc/77/e43e7247431db4d05a8ea72a4421/20260205199307827484-original.jpg?w=1200&ssl=1&quality=75" alt="A man and a woman sit by an ocean pool at Bronte Beach in Sydney"></div><p align="center"><em>A man and a woman sit by an ocean pool at Bronte Beach in Sydney</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fcc%2F77%2Fe43e7247431db4d05a8ea72a4421%2F20260205199307827484-original.jpg&q=75" alt="A man and a woman sit by an ocean pool at Bronte Beach in Sydney"></div><p align="center"><em>A man and a woman sit by an ocean pool at Bronte Beach in Sydney</em></p>
 
 Published 13 December 2026 9:33 am
 
@@ -208,7 +208,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 聯邦政府於日前公布年中經濟及財政展望 (MYEFO) 報告，財政部文件確認政府早前預測，淨海外移民人數將由 2025-26 年度的 29 萬人，降至本財政年度的 24.5 萬人，而在 2027-28 年度移民人數會穩定在 22.5 萬人。
 
-<div align="center"><img src="https://i3.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/fb/10/b7b284e348ad9ea09e74eb19a2d7/38f8bf64-142d-4fae-ac42-9ebd0c673a25.jpg?w=1200&ssl=1&quality=75" alt="Anthony Albanese slightly blurred as he speaks in front of a police logo. Immigration minister Tony Burke is in focus behind him."></div><p align="center"><em>Anthony Albanese slightly blurred as he speaks in front of a police logo. Immigration minister Tony Burke is in focus behind him.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Ffb%2F10%2Fb7b284e348ad9ea09e74eb19a2d7%2F38f8bf64-142d-4fae-ac42-9ebd0c673a25.jpg&q=75" alt="Anthony Albanese slightly blurred as he speaks in front of a police logo. Immigration minister Tony Burke is in focus behind him."></div><p align="center"><em>Anthony Albanese slightly blurred as he speaks in front of a police logo. Immigration minister Tony Burke is in focus behind him.</em></p>
 
 Published 12 December 2026 1:32 pm
 
@@ -278,7 +278,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 總理艾巴尼斯今天 (12 月 12 日) 前往美國參加二十國集團峰會，預計網絡安全將成為此行與其他各國領袖討論的重點之一。
 
-<div align="center"><img src="https://i3.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/bd/8b/f1276e5c47638127b2f2a8d43956/20260918125156876100-original.jpg?w=1200&ssl=1&quality=75" alt="Emirates Gisec Global"></div><p align="center"><em>Emirates Gisec Global</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fbd%2F8b%2Ff1276e5c47638127b2f2a8d43956%2F20260918125156876100-original.jpg&q=75" alt="Emirates Gisec Global"></div><p align="center"><em>Emirates Gisec Global</em></p>
 
 Published 12 December 2026 12:26 pm
 
@@ -334,7 +334,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 今年雙子座流星雨預計會非常精彩。天文學家介紹如何能夠把握這次觀賞良機。
 
-<div align="center"><img src="https://i3.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/f2/63/7fcea120433a9e68667b8c56fc01/geminids-lead.jpg?w=1200&ssl=1&quality=75" alt="A meteor shower above silhouetted cliffs."></div><p align="center"><em>A meteor shower above silhouetted cliffs.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Ff2%2F63%2F7fcea120433a9e68667b8c56fc01%2Fgeminids-lead.jpg&q=75" alt="A meteor shower above silhouetted cliffs."></div><p align="center"><em>A meteor shower above silhouetted cliffs.</em></p>
 
 Published 12 December 2026 11:26 am
 
@@ -350,7 +350,7 @@ Published 12 December 2026 11:26 am
 
 雖然雙子座流星雨在北半球觀賞效果最佳，但對於身在澳洲的民眾來說，同樣是一場極為值得觀看的流星雨盛事。
 
-<div align="center"><img src="https://i3.wp.com/assets.sbs.com.au/60/81/c90242ad47efa8ac3796b019b6e8/geminids.jpg?w=1200&ssl=1&quality=75" alt="A meteor shower above trees and a building at night."></div><p align="center"><em>A meteor shower above trees and a building at night.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F60%2F81%2Fc90242ad47efa8ac3796b019b6e8%2Fgeminids.jpg&q=75" alt="A meteor shower above trees and a building at night."></div><p align="center"><em>A meteor shower above trees and a building at night.</em></p>
 
 霍納說：「有些流星雨之所以出名，是因為偶爾會爆發成壯觀的流星風暴，但其他大部份時間的表現，都令人失望。」
 
@@ -398,7 +398,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 美國司法部指控一名中國籍人士，涉嫌透過多間空殼公司，協助將受出口管制的 Nvidia 人工智能晶片非法運往中國，再次引起外界關注中國取得美國高端人工智能 AI 晶片的途徑。
 
-<div align="center"><img src="https://i3.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/00/bc/7f9546044753b45f502e32d1764e/20261109168639324952-original.jpg?w=1200&ssl=1&quality=75" alt="The top of a building with a logo for Nvidia"></div><p align="center"><em>The top of a building with a logo for Nvidia</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F00%2Fbc%2F7f9546044753b45f502e32d1764e%2F20261109168639324952-original.jpg&q=75" alt="The top of a building with a logo for Nvidia"></div><p align="center"><em>The top of a building with a logo for Nvidia</em></p>
 
 Published 9 December 2026 9:31 am
 
@@ -448,7 +448,7 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 
 財長查默斯承認，澳洲經濟正處於嚴峻時刻，可能在好轉前，進一步轉差。澳洲家庭未來一段時間將面對更大經濟壓力。
 
-<div align="center"><img src="https://i3.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/04/a4/bfa41cb64239a13a8f56f623f6cb/gfx-251126-economic-pain-lead-image.png?w=1200&ssl=1&quality=75" alt="A composite image showing Treasurer Jim Chalmers amongst bills, groceries, and rising graphs."></div><p align="center"><em>A composite image showing Treasurer Jim Chalmers amongst bills, groceries, and rising graphs.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F04%2Fa4%2Fbfa41cb64239a13a8f56f623f6cb%2Fgfx-251126-economic-pain-lead-image.png&q=75" alt="A composite image showing Treasurer Jim Chalmers amongst bills, groceries, and rising graphs."></div><p align="center"><em>A composite image showing Treasurer Jim Chalmers amongst bills, groceries, and rising graphs.</em></p>
 
 Published 25 November 2026 10:15 am
 
@@ -544,7 +544,7 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 
 美國傳奇投資者、「股神」巴菲特 (Warren Buffett) 逝世，終年 96 歲。
 
-<div align="center"><img src="https://i3.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/25/a4/6712c1a24c149e6f860c6dc12cce/20261202189026617984-original.jpg?w=1200&ssl=1&quality=75" alt="Warren Buffett wearing a black suit and red tie, clasping hands together in front of the US flag."></div><p align="center"><em>Warren Buffett wearing a black suit and red tie, clasping hands together in front of the US flag.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F25%2Fa4%2F6712c1a24c149e6f860c6dc12cce%2F20261202189026617984-original.jpg&q=75" alt="Warren Buffett wearing a black suit and red tie, clasping hands together in front of the US flag."></div><p align="center"><em>Warren Buffett wearing a black suit and red tie, clasping hands together in front of the US flag.</em></p>
 
 Published 2 December 2026 11:23 am
 
@@ -584,7 +584,7 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 
 中方公布對 49 個國家延長赴華免簽政策至 2028 年 12 月 31 日。
 
-<div align="center"><img src="https://i3.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/d4/be/db393d4c4c5d81165200fce1d1fb/20250708177896157966-original.jpg?w=1200&ssl=1&quality=75" alt="China Visa Free"></div><p align="center"><em>China Visa Free</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fd4%2Fbe%2Fdb393d4c4c5d81165200fce1d1fb%2F20250708177896157966-original.jpg&q=75" alt="China Visa Free"></div><p align="center"><em>China Visa Free</em></p>
 
 Published 2 December 2026 7:28 pm
 
@@ -618,7 +618,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 一名男子被指為中國政府從事間諜活動，包括監視澳洲官員和香港民主活動人士，因涉嫌外國干預罪行被捕。
 
-<div align="center"><img src="https://i3.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/cb/2a/3722033a4825b3931cc1edaeb73d/spy-presser.jpg?w=1200&ssl=1&quality=75" alt="A police officer speaks at a press conference. The Australian Federal Police logo is behind her."></div><p align="center"><em>A police officer speaks at a press conference. The Australian Federal Police logo is behind her.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fcb%2F2a%2F3722033a4825b3931cc1edaeb73d%2Fspy-presser.jpg&q=75" alt="A police officer speaks at a press conference. The Australian Federal Police logo is behind her."></div><p align="center"><em>A police officer speaks at a press conference. The Australian Federal Police logo is behind her.</em></p>
 
 Published 8 December 2026 5:26 pm
 
@@ -664,7 +664,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 一名中國太陽能公司經理涉嫌將現金藏在茶葉禮盒內，企圖賄賂聯邦公職人員，被判囚 12 個月，刑期獲暫緩執行。
 
-<div align="center"><img src="https://i3.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/74/d6/1a05218b497e921f1500b783a623/untitled.jpg?w=1200&ssl=1&quality=75" alt="Untitled.jpg"></div><p align="center"><em>Untitled.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F74%2Fd6%2F1a05218b497e921f1500b783a623%2Funtitled.jpg&q=75" alt="Untitled.jpg"></div><p align="center"><em>Untitled.jpg</em></p>
 
 Published 20 August 2026 3:04 pm
 
@@ -708,7 +708,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 被譽為中國「國車」的紅旗車，預計明年初在澳洲銷售，長遠目標是一年全澳銷量達到 30,000 輛，力求「超越特斯拉 (Tesla)」。
 
-<div align="center"><img src="https://i3.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/drupal/yourlanguage/public/brand_new_cars.jpg?w=1200&ssl=1&quality=75" alt="Sri Lanka Politics"></div><p align="center"><em>Sri Lanka Politics</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Fyourlanguage%2Fpublic%2Fbrand_new_cars.jpg&q=75" alt="Sri Lanka Politics"></div><p align="center"><em>Sri Lanka Politics</em></p>
 
 Published 18 August 2026 2:31 pm
 
@@ -750,7 +750,7 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 
 澳大利亚总理阿尔巴尼斯将在G20期间首次与OpenAI首席执行官奥尔特曼举行面对面会晤。
 
-<div align="center"><img src="https://i3.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/d4/6d/2cd143a44257ac408fa69b4fb446/20261211185997485509-original.jpg?w=1200&ssl=1&quality=75" alt="The Prime Minister has convened a national response with agencies responding together to a spate of cyber security attacks."></div><p align="center"><em>The Prime Minister has convened a national response with agencies responding together to a spate of cyber security attacks.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fd4%2F6d%2F2cd143a44257ac408fa69b4fb446%2F20261211185997485509-original.jpg&q=75" alt="The Prime Minister has convened a national response with agencies responding together to a spate of cyber security attacks."></div><p align="center"><em>The Prime Minister has convened a national response with agencies responding together to a spate of cyber security attacks.</em></p>
 
 Published 12 December 2026 8:27 am
 
@@ -796,7 +796,7 @@ Share this with family and friends
 
 SBS 廣東話節目報道澳洲各大城市、中、港、台及全球新聞，並在各地設有廣東話通訊員，搜羅當地人文時事與趣聞。
 
-![](https://i3.wp.com/videocdn-sbs.akamaized.net/u/video/SBS/managed/images/2025/06/16/2433461315812_06160406_image162505_full.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvideocdn-sbs.akamaized.net%2Fu%2Fvideo%2FSBS%2Fmanaged%2Fimages%2F2025%2F06%2F16%2F2433461315812_06160406_image162505_full.jpg&q=75)
 
 SBS廣東話電台節目，每日上午9點透過SBS Radio 1收聽我們的廣東話節目。報道澳洲各大城市、中、港、台及國際新聞，並在全球各地設有廣東話通訊員，搜羅當地人文時事與趣聞。
 

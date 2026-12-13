@@ -1,3 +1,37 @@
+### 塞爾維亞炸藥廠附近居民返回住所清理　捐血中心外排長龍
+
+*2026-12-13 17:02*
+
+塞爾維亞炸藥廠附近居民返回住所清理 捐血中心外排長龍
+
+2026-12-13 HKT 17:02
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881357_1_20261213165319.jpg&q=75" alt="居民返回寓所點算損毀情況。（路透社）"></div><p align="center"><em>居民返回寓所點算損毀情況。（路透社）</em></p>
+
+塞爾維亞全國哀悼三日，悼念首都貝爾格萊德郊區巴里奇炸藥廠爆炸的死難者。 爆炸造成最少11人死亡，超過1700人受傷。看守政府總理馬楚特在政府緊急會議後表示，爆炸造成嚴重財產損失，大量房屋受損，妥善安置受災居民是當局下階段工作重點之一，國家應急指揮部將制定具體方案，為災民提供食物、衣物和住所。 不少住在涉事炸藥廠附近的居民，返回住所清理，視察房屋損毀情況。大批民眾在捐血中心外排隊，準備捐血協助傷者。 目前未清楚爆炸原因，檢察部門已介入調查。看守國防部長加希奇早前說，他未能排除工廠被人為破壞的可能性。中國駐塞爾維亞大使館證實，鄰近兩間中資企業的20多名中方員工受傷。 編輯：羅宇光
+
+> 原文出處：[塞爾維亞炸藥廠附近居民返回住所清理　捐血中心外排長龍](https://news.rthk.hk/rthk/ch/component/k2/1881357-20261213.htm)｜授權：版權屬香港電台（RTHK）所有及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 陳國基：第二期關愛隊截至8月底探訪逾23萬長者及有需要住戶
+
+*2026-12-13 16:45*
+
+陳國基：第二期關愛隊截至8月底探訪逾23萬長者及有需要住戶
+
+2026-12-13 HKT 16:45
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881356_1_20261213165712.jpg&q=75" alt="陳國基表示，截至今年8月底，第二期共有455支關愛隊，他們累計探訪超過23萬6000個長者戶及有需要住戶。（政府新聞處）"></div>
+
+陳國基表示，截至今年8月底，第二期共有455支關愛隊，他們累計探訪超過23萬6000個長者戶及有需要住戶。（政府新聞處）
+
+政務司司長陳國基表示，截至今年8月底，第二期共有455支關愛隊，他們累計探訪超過23萬6000個長者戶及有需要住戶，提供約4萬2000次簡單家居或支援服務。 陳國基出席香港島各界聯合會活動致辭時表示，行政長官今年9月公布《香港第一個五年規劃》和《施政報告》，勾畫香港的發展藍圖，同時將宏觀的長遠目標，化為具體的政策及行動，既推動香港更好融入及服務國家發展大局，亦為香港的未來發展訂明方向，最終的目標是讓市民過更好生活，共享發展成果。 同場的中聯辦副主任袁古潔表示，明年將迎來香港回歸30周年。她說，站在新的起點，面對新的形勢，香港要持續鞏固來之不易的安定局面，推動高質量發展，更好融入和服務國家的發展大局。她寄語要堅定支持特區政府和行政長官依法施政，繼續做好民生服務、鄰里互助，亦要堅定凝聚人心，壯大愛國愛港力量。 編輯：陳曉慶
+
+> 原文出處：[陳國基：第二期關愛隊截至8月底探訪逾23萬長者及有需要住戶](https://news.rthk.hk/rthk/ch/component/k2/1881356-20261213.htm)｜授權：版權屬香港電台（RTHK）所有及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 蔡若蓮：教育局一直致力推動歷史教育　引導學生深入認識國家歷史
 
 *2026-12-13 16:19*
@@ -5,6 +39,10 @@
 蔡若蓮：教育局一直致力推動歷史教育 引導學生深入認識國家歷史
 
 2026-12-13 HKT 16:19
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881355_1_20261213165750.jpg&q=75" alt="蔡若蓮表示，教育局一直致力推動歷史教育。（彭冠中攝）"></div>
+
+蔡若蓮表示，教育局一直致力推動歷史教育。（彭冠中攝）
 
 南京大屠殺死難者國家公祭日，教育局局長蔡若蓮在本港出席學生悼念儀式致辭時表示，教育局一直致力推動歷史教育，通過舉辦多元學習活動，引導學生深入認識國家歷史，體會先輩的付出與犧牲，反思個人責任和承擔。 蔡若蓮表示必須銘記歷史，又指繁榮安定的日子來之不易，要好好珍惜，感恩先輩為國家、為民族浴血奮戰和犧牲，以生命守護國土、守護家園。 她表示，要以史為鑑，明辨是非，深入學習國家歷史，特別是近代中華民族所經歷的苦難，在艱苦奮鬥中走向輝煌的歷程；面對複雜多變的世界，尤其要增強憂患意識，堅定文化自信，明白維護國家主權、安全和發展利益的重要性。她亦希望同學能夠心繫家國、勇擔責任。 編輯：陳曉慶
 
@@ -280,7 +318,7 @@
 
 2026-12-13 HKT 11:33
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881333_1_20261213113335.jpg?w=1200&ssl=1&quality=75" alt="李家超今早出席南京大屠殺死難者國家公祭日的儀式。（李家超社交專頁）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881333_1_20261213113335.jpg&q=75" alt="李家超今早出席南京大屠殺死難者國家公祭日的儀式。（李家超社交專頁）"></div>
 
 李家超今早出席南京大屠殺死難者國家公祭日的儀式。（李家超社交專頁）
 
@@ -316,7 +354,7 @@
 
 2026-12-13 HKT 10:50
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881329_1_20261213105133.jpg?w=1200&ssl=1&quality=75" alt="院方目標在醫院運作的第二個年度，啟用93張有關病床。（港台圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881329_1_20261213105133.jpg&q=75" alt="院方目標在醫院運作的第二個年度，啟用93張有關病床。（港台圖片）"></div>
 
 院方目標在醫院運作的第二個年度，啟用93張有關病床。（港台圖片）
 
@@ -352,7 +390,7 @@
 
 2026-12-13 HKT 10:31
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881327_1_20261213103905.jpg?w=1200&ssl=1&quality=75" alt="習近平早上乘坐專機，到美國邁阿密，出席二十國集團領導人峰會。（新華社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881327_1_20261213103905.jpg&q=75" alt="習近平早上乘坐專機，到美國邁阿密，出席二十國集團領導人峰會。（新華社資料圖片）"></div>
 
 習近平早上乘坐專機，到美國邁阿密，出席二十國集團領導人峰會。（新華社資料圖片）
 
@@ -396,7 +434,7 @@
 
 2026-12-13 HKT 09:50
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881324_1_20261213095007.jpg?w=1200&ssl=1&quality=75" alt="黃色暴雨警告信號生效"></div><p align="center"><em>黃色暴雨警告信號生效</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881324_1_20261213095007.jpg&q=75" alt="黃色暴雨警告信號生效"></div><p align="center"><em>黃色暴雨警告信號生效</em></p>
 
 天文台在早上9時50分發出黃色暴雨警告信號。 編輯：方潤南
 
@@ -412,7 +450,7 @@
 
 2026-12-13 HKT 09:47
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881323_1_20261213094718.jpg?w=1200&ssl=1&quality=75" alt="加拿大總理卡尼會見到訪的印度總理莫迪。（路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881323_1_20261213094718.jpg&q=75" alt="加拿大總理卡尼會見到訪的印度總理莫迪。（路透社）"></div>
 
 加拿大總理卡尼會見到訪的印度總理莫迪。（路透社）
 
@@ -430,7 +468,7 @@
 
 2026-12-13 HKT 09:44
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881322_4_20261213101520.jpg?w=1200&ssl=1&quality=75" alt="長沙灣道一個地盤發生工業意外，救護人員正在場拯救。（彭冠中攝）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881322_4_20261213101520.jpg&q=75" alt="長沙灣道一個地盤發生工業意外，救護人員正在場拯救。（彭冠中攝）"></div>
 
 長沙灣道一個地盤發生工業意外，救護人員正在場拯救。（彭冠中攝）
 
@@ -446,7 +484,7 @@
 
 2026-12-13 HKT 09:38
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881321_1_20261213093804.jpg?w=1200&ssl=1&quality=75" alt="天文台：短期內香港廣泛地區受大雨影響"></div><p align="center"><em>天文台：短期內香港廣泛地區受大雨影響</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881321_1_20261213093804.jpg&q=75" alt="天文台：短期內香港廣泛地區受大雨影響"></div><p align="center"><em>天文台：短期內香港廣泛地區受大雨影響</em></p>
 
 天文台表示，短期內香港廣泛地區受大雨影響，提醒市民提高警覺。 編輯：任順熙
 
@@ -462,7 +500,7 @@
 
 2026-12-13 HKT 08:54
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881319_2_20261213085606.jpg?w=1200&ssl=1&quality=75" alt="紀念館舉行升國旗和下半旗儀式。（央視新聞）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881319_2_20261213085606.jpg&q=75" alt="紀念館舉行升國旗和下半旗儀式。（央視新聞）"></div>
 
 紀念館舉行升國旗和下半旗儀式。（央視新聞）
 
@@ -492,7 +530,7 @@
 
 2026-12-13 HKT 08:17
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881317_1_20261213081746.jpg?w=1200&ssl=1&quality=75" alt="天文台料未來數小時本港部分地區雨勢較大"></div><p align="center"><em>天文台料未來數小時本港部分地區雨勢較大</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881317_1_20261213081746.jpg&q=75" alt="天文台料未來數小時本港部分地區雨勢較大"></div><p align="center"><em>天文台料未來數小時本港部分地區雨勢較大</em></p>
 
 天文台表示，與高空擾動相關的驟雨在珠江口至廣東西部沿岸一帶持續發展，預料未來數小時本港部分地區雨勢較大。市民應留意天氣變化。 編輯：方潤南
 
@@ -506,7 +544,7 @@
 
 2026-12-13 HKT 06:26
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881314_1_20261213062652.jpg?w=1200&ssl=1&quality=75" alt="以色列總理任命新任駐美大使"></div><p align="center"><em>以色列總理任命新任駐美大使</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881314_1_20261213062652.jpg&q=75" alt="以色列總理任命新任駐美大使"></div><p align="center"><em>以色列總理任命新任駐美大使</em></p>
 
 以色列總理艾森科特任命現任駐德國大使普羅索爾，擔任新的駐美國大使。以色列官員表示，這項任命由艾森科特和新任外長拉皮德共同決定。 現年68歲的普羅索爾是資深外交官，曾任以色列外交部總司長、以色列常駐聯合國代表及駐英國大使。 以色列傳媒較早時報道，駐美國大使萊特星期五告知艾森科特，他打算辭職。報道指，萊特是前總理內塔尼亞胡的盟友，經常發表具爭議言論。 編輯：許敬軒
 
@@ -520,7 +558,7 @@
 
 2026-12-13 HKT 05:13
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881313_1_20261213051311.jpg?w=1200&ssl=1&quality=75" alt="有家屬到場迎接回來的親人。（路透社）"></div><p align="center"><em>有家屬到場迎接回來的親人。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881313_1_20261213051311.jpg&q=75" alt="有家屬到場迎接回來的親人。（路透社）"></div><p align="center"><em>有家屬到場迎接回來的親人。（路透社）</em></p>
 
 美國海軍核動力航母喬治華盛頓號，昨日返回作為母港的日本神奈川縣橫須賀基地。艦長德里奧表示，為船員的奉獻精神和堅韌感到無比自豪。 美國海軍表示，喬治華盛頓號將會停泊至明年春季前後，進行維護檢修，艦載機已返回駐日美軍位於山口縣和神奈川縣的基地。 喬治華盛頓號為執行對伊朗戰事的任務，在5月出港，先後在太平洋和南海活動後，8月開赴中東，一直執行海上封鎖等任務至11月。 喬治華盛頓號通常主要部署在第七艦隊管轄的西太平洋海域。被派往中東之後，外界曾經指出太平洋地區的美國海軍戰力因而削弱。 編輯：許敬軒
 
@@ -536,7 +574,7 @@
 
 2026-12-13 HKT 03:46
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881312_1_20261213034632.jpg?w=1200&ssl=1&quality=75" alt="在曼哈頓一場大型示威中，民眾手持印有梁傑財肖像的標語，呼籲終結暴力。（路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881312_1_20261213034632.jpg&q=75" alt="在曼哈頓一場大型示威中，民眾手持印有梁傑財肖像的標語，呼籲終結暴力。（路透社）"></div>
 
 在曼哈頓一場大型示威中，民眾手持印有梁傑財肖像的標語，呼籲終結暴力。（路透社）
 
@@ -554,7 +592,7 @@
 
 2026-12-13 HKT 03:43
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881311_1_20261213034349.jpg?w=1200&ssl=1&quality=75" alt="夏蘭特最後一擊炒高，曼城未能全取3分。（路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881311_1_20261213034349.jpg&q=75" alt="夏蘭特最後一擊炒高，曼城未能全取3分。（路透社）"></div>
 
 夏蘭特最後一擊炒高，曼城未能全取3分。（路透社）
 
@@ -572,7 +610,7 @@
 
 2026-12-13 HKT 03:09
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881310_1_20261213030935.jpg?w=1200&ssl=1&quality=75" alt="特朗普證實，星期五曾經與烏克蘭總統澤連斯基通話。（路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881310_1_20261213030935.jpg&q=75" alt="特朗普證實，星期五曾經與烏克蘭總統澤連斯基通話。（路透社）"></div>
 
 特朗普證實，星期五曾經與烏克蘭總統澤連斯基通話。（路透社）
 
@@ -582,23 +620,23 @@
 
 
 ---
-### 塞國軍工廠爆炸逾千七死傷　全國哀悼三日　當局將妥善安置災民
+### 塞國炸藥廠爆炸逾千七死傷　全國哀悼三日　當局將妥善安置災民
 
 *2026-12-13 01:25*
 
-塞國軍工廠爆炸逾千七死傷 全國哀悼三日 當局將妥善安置災民
+塞國炸藥廠爆炸逾千七死傷 全國哀悼三日 當局將妥善安置災民
 
 2026-12-13 HKT 01:25
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881309_1_20261213012541.jpg?w=1200&ssl=1&quality=75" alt="居民返回住所清理。（路透社）"></div><p align="center"><em>居民返回住所清理。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881309_1_20261213012541.jpg&q=75" alt="居民返回住所清理。（路透社）"></div><p align="center"><em>居民返回住所清理。（路透社）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881309_2_20261213012541.jpg?w=1200&ssl=1&quality=75" alt="傷者送到貝爾格萊德的醫院治理。（路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881309_2_20261213012541.jpg&q=75" alt="傷者送到貝爾格萊德的醫院治理。（路透社）"></div>
 
 傷者送到貝爾格萊德的醫院治理。（路透社）
 
-塞爾維亞首都貝爾格萊德郊區巴里奇軍工廠爆炸事件，已造成11人死亡，超過1700人受傷，政府決定把星期日起一連三日定為全國哀悼日。中國駐塞爾維亞大使館證實，鄰近兩間中資企業的20多名中方員工受傷。 看守政府總理馬楚特在政府緊急會議後表示，爆炸造成嚴重財產損失，大量房屋受損，妥善安置受災居民是當局下階段工作重點之一，國家應急指揮部將會制定具體方案，為災民提供食品、衣物和住所。 不少住在涉事軍工廠附近的民眾，返回住所清理，片段顯示當地房屋受損嚴重，不單止玻璃碎裂、屋頂損毀，門口亦被炸開。 貝爾格萊德大學化學學院警告，爆炸可能導致空氣中細顆粒物和氮氧化物濃度升高，建議事發地點及周邊居民佩戴防護口罩，遠離事發區域。 當地政府已要求部分區域的居民，暫停使用自來水飲用和烹飪。 貝爾格萊德市長沙皮奇宣布，奧布雷諾瓦茨區和丘卡里察區進入緊急狀態，貝爾格萊德市取消全國哀悼日期間的文化及其他活動，並改造貝爾格萊德會展中心，為災民提供援助。 貝爾格萊德市中心有大批民眾排隊捐血，居民亦紛紛把衣物和食品送到市中心。 因應爆炸事件，位於塞爾維亞瓦列沃的國有軍工企業克魯希克宣布，採取額外安全措施，暫時停止生產。 目前仍未清楚爆炸原因，檢察部門已介入調查。 編輯：許敬軒
+塞爾維亞首都貝爾格萊德郊區巴里奇炸藥廠爆炸事件，已造成11人死亡，超過1700人受傷，政府決定把星期日起一連三日定為全國哀悼日。中國駐塞爾維亞大使館證實，鄰近兩間中資企業的20多名中方員工受傷。 看守政府總理馬楚特在政府緊急會議後表示，爆炸造成嚴重財產損失，大量房屋受損，妥善安置受災居民是當局下階段工作重點之一，國家應急指揮部將會制定具體方案，為災民提供食品、衣物和住所。 不少住在涉事炸藥廠附近的民眾，返回住所清理，片段顯示當地房屋受損嚴重，不單止玻璃碎裂、屋頂損毀，門口亦被炸開。 貝爾格萊德大學化學學院警告，爆炸可能導致空氣中細顆粒物和氮氧化物濃度升高，建議事發地點及周邊居民佩戴防護口罩，遠離事發區域。 當地政府已要求部分區域的居民，暫停使用自來水飲用和烹飪。 貝爾格萊德市長沙皮奇宣布，奧布雷諾瓦茨區和丘卡里察區進入緊急狀態，貝爾格萊德市取消全國哀悼日期間的文化及其他活動，並改造貝爾格萊德會展中心，為災民提供援助。 貝爾格萊德市中心有大批民眾排隊捐血，居民亦紛紛把衣物和食品送到市中心。 因應爆炸事件，位於塞爾維亞瓦列沃的國有軍工企業克魯希克宣布，採取額外安全措施，暫時停止生產。 目前仍未清楚爆炸原因，檢察部門已介入調查。 編輯：許敬軒
 
-> 原文出處：[塞國軍工廠爆炸逾千七死傷　全國哀悼三日　當局將妥善安置災民](https://news.rthk.hk/rthk/ch/component/k2/1881309-20261213.htm)｜授權：版權屬香港電台（RTHK）所有及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[塞國炸藥廠爆炸逾千七死傷　全國哀悼三日　當局將妥善安置災民](https://news.rthk.hk/rthk/ch/component/k2/1881309-20261213.htm)｜授權：版權屬香港電台（RTHK）所有及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -610,7 +648,7 @@
 
 2026-12-13 HKT 00:37
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881308_1_20261213003715.jpg?w=1200&ssl=1&quality=75" alt="普伊格德蒙特向數千名支持者發表演說。（路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881308_1_20261213003715.jpg&q=75" alt="普伊格德蒙特向數千名支持者發表演說。（路透社）"></div>
 
 普伊格德蒙特向數千名支持者發表演說。（路透社）
 
@@ -628,7 +666,7 @@
 
 2026-12-13 HKT 00:13
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881307_1_20261213001352.jpg?w=1200&ssl=1&quality=75" alt="安華乘坐馬來西亞東海岸鐵路列車。（新華社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881307_1_20261213001352.jpg&q=75" alt="安華乘坐馬來西亞東海岸鐵路列車。（新華社）"></div>
 
 安華乘坐馬來西亞東海岸鐵路列車。（新華社）
 
@@ -646,7 +684,7 @@
 
 2026-12-13 HKT 00:10
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881306_1_20261212235613.jpg?w=1200&ssl=1&quality=75" alt="由於預算談判失敗，德韋弗提交辭呈。（路透社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881306_1_20261212235613.jpg&q=75" alt="由於預算談判失敗，德韋弗提交辭呈。（路透社資料圖片）"></div>
 
 由於預算談判失敗，德韋弗提交辭呈。（路透社資料圖片）
 
@@ -664,7 +702,7 @@
 
 2026-12-12 HKT 23:17
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881305_1_20261212234837.jpg?w=1200&ssl=1&quality=75" alt="白宮官員透露，雙邊晚宴旨在作為回禮，答謝習近平上月在特朗普到深圳參加APEC峰會時，安排氣氛友好的午宴。(路透社資料圖片)"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881305_1_20261212234837.jpg&q=75" alt="白宮官員透露，雙邊晚宴旨在作為回禮，答謝習近平上月在特朗普到深圳參加APEC峰會時，安排氣氛友好的午宴。(路透社資料圖片)"></div>
 
 白宮官員透露，雙邊晚宴旨在作為回禮，答謝習近平上月在特朗普到深圳參加APEC峰會時，安排氣氛友好的午宴。(路透社資料圖片)
 
@@ -682,7 +720,7 @@
 
 2026-12-12 HKT 22:45
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881304_1_20261212225353.jpg?w=1200&ssl=1&quality=75" alt="爆炸波及範圍廣闊。（路透社）"></div><p align="center"><em>爆炸波及範圍廣闊。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881304_1_20261212225353.jpg&q=75" alt="爆炸波及範圍廣闊。（路透社）"></div><p align="center"><em>爆炸波及範圍廣闊。（路透社）</em></p>
 
 中國駐塞爾維亞大使館證實，受貝爾格萊德郊區發生的炸藥廠爆炸事故波及，鄰近的兩家中資企業的20多名中方員工受傷，無人死亡。 編輯：羅宇光
 
@@ -698,7 +736,7 @@
 
 2026-12-12 HKT 21:57
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881303_1_20261212225208.jpg?w=1200&ssl=1&quality=75" alt="孫穎莎與王楚欽組合，在混雙決賽遇上林昀儒與鄭怡靜組合。（央視截圖）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881303_1_20261212225208.jpg&q=75" alt="孫穎莎與王楚欽組合，在混雙決賽遇上林昀儒與鄭怡靜組合。（央視截圖）"></div>
 
 孫穎莎與王楚欽組合，在混雙決賽遇上林昀儒與鄭怡靜組合。（央視截圖）
 
@@ -716,7 +754,7 @@
 
 2026-12-12 HKT 21:39
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881302_1_20261212213954.jpg?w=1200&ssl=1&quality=75" alt="爆炸導致當地大批居民受傷。（路透社）"></div><p align="center"><em>爆炸導致當地大批居民受傷。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881302_1_20261212213954.jpg&q=75" alt="爆炸導致當地大批居民受傷。（路透社）"></div><p align="center"><em>爆炸導致當地大批居民受傷。（路透社）</em></p>
 
 塞爾維亞首都貝爾格萊德郊區炸藥廠爆炸事故，增至最少7人死亡，包括一名消防救援人員，另有超過1600人受傷。 新華社較早時引述中國駐塞爾維亞大使館消息，受事故波及，目前有14名中國公民留醫。 爆炸發生在當地星期六凌晨。英國廣播公司引述專家指，事發時在15分鐘內錄得10次爆炸，並觀測到一次輕微地震。 編輯：羅宇光
 
@@ -732,7 +770,7 @@
 
 2026-12-12 HKT 20:53
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881300_1_20261212205817.jpg?w=1200&ssl=1&quality=75" alt="當局說消防已阻止火勢向其他區域蔓延，正逐家逐戶搜索。（路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881300_1_20261212205817.jpg&q=75" alt="當局說消防已阻止火勢向其他區域蔓延，正逐家逐戶搜索。（路透社）"></div>
 
 當局說消防已阻止火勢向其他區域蔓延，正逐家逐戶搜索。（路透社）
 
@@ -750,7 +788,7 @@
 
 2026-12-12 HKT 20:16
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881298_1_20261212203220.jpg?w=1200&ssl=1&quality=75" alt="爆炸現場附近社區有建築物內部嚴重受損。（路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881298_1_20261212203220.jpg&q=75" alt="爆炸現場附近社區有建築物內部嚴重受損。（路透社）"></div>
 
 爆炸現場附近社區有建築物內部嚴重受損。（路透社）
 
@@ -768,7 +806,7 @@
 
 2026-12-12 HKT 19:54
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881297_1_20261212195410.jpg?w=1200&ssl=1&quality=75" alt="許正宇表示，香港黃金中央清算及結算系統的試營運暢順。（港台圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881297_1_20261212195410.jpg&q=75" alt="許正宇表示，香港黃金中央清算及結算系統的試營運暢順。（港台圖片）"></div>
 
 許正宇表示，香港黃金中央清算及結算系統的試營運暢順。（港台圖片）
 
@@ -786,7 +824,7 @@
 
 2026-12-12 HKT 19:52
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881296_1_20261212204029.jpg?w=1200&ssl=1&quality=75" alt="公署表示，相關機構已通知受影響人士並採取補救措施。（港台圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881296_1_20261212204029.jpg&q=75" alt="公署表示，相關機構已通知受影響人士並採取補救措施。（港台圖片）"></div>
 
 公署表示，相關機構已通知受影響人士並採取補救措施。（港台圖片）
 
@@ -804,36 +842,10 @@
 
 2026-12-12 HKT 19:44
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881295_1_20261212194636.jpg?w=1200&ssl=1&quality=75" alt="當局進行救援，亦安排居民疏散。（路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881295_1_20261212194636.jpg&q=75" alt="當局進行救援，亦安排居民疏散。（路透社）"></div>
 
 當局進行救援，亦安排居民疏散。（路透社）
 
 塞爾維亞衛生部通報，首都貝爾格萊德各間醫療機構，已接收巴里奇炸藥廠爆炸事故超過一千名傷者，當中120多人留院治療及接受觀察，包括超過40名兒童，一名兒童正接受深切治療。 看守政府總理馬楚特說，目前約340名無家可歸的居民，被安置在三所小學內，有關部門正籌備更多安置中心。他又說已召集舉行政府緊急會議，研究事故應對措施，並邀請國會議長、代總統丘皮奇出席。 內務部應急管理部門負責人較早時說，星期六凌晨貝爾格萊德郊區一間炸藥廠發生猛烈爆炸，遇難者包括一名消防救援人員。炸藥廠在爆炸中幾乎被夷為平地，周邊大量民房嚴重受損，部分房屋坍塌，消防救援人員已阻止火勢向其他區域蔓延，正逐家逐戶搜尋有無人被困。 報道指炸藥廠所在的市鎮，已宣布進入緊急狀態，當局進行救援，亦安排居民疏散。檢察當局說將授權有關部門調查今次爆炸事故。 報道又指今次是過去20年來巴里奇發生的第二次重大爆炸。2006年的一次爆炸，將炸藥廠一處設施夷為平地，3名工人死亡，3人受傷。 編輯：羅宇光
 
 > 原文出處：[貝爾格萊德各醫療機構接收炸藥廠爆炸事故逾千傷者](https://news.rthk.hk/rthk/ch/component/k2/1881295-20261212.htm)｜授權：版權屬香港電台（RTHK）所有及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 立法會與政府足球隊踢友誼賽
-
-*2026-12-12 19:41*
-
-2026-12-12 HKT 19:41
-
-立法會與政府足球隊踢友誼賽，立法會隊先落後兩球下，反勝3比2。 主持開球禮的行政長官李家超表示，要將施政藍圖的部署，轉化為發展經濟改善民生的實質「入球」。 編輯：梁家奇
-
-> 原文出處：[立法會與政府足球隊踢友誼賽](https://news.rthk.hk/rthk/ch/component/k2/1881293-20261212.htm)｜授權：版權屬香港電台（RTHK）所有及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 李家超工展會購物　指政府續推盛事帶動氣氛
-
-*2026-12-12 19:33*
-
-李家超工展會購物 指政府續推盛事帶動氣氛
-
-2026-12-12 HKT 19:33
-
-為期24天的工展會在維園開鑼，主持開幕禮的行政長官李家超在場購物，花了3000多元購買麵、花菇和肉丸等。 李家超表示，特區政府會繼續推動各項盛事，帶動市面氣氛，為本地企業創造更多商機。 編輯：梁家奇
-
-> 原文出處：[李家超工展會購物　指政府續推盛事帶動氣氛](https://news.rthk.hk/rthk/ch/component/k2/1881292-20261212.htm)｜授權：版權屬香港電台（RTHK）所有及公眾｜自動轉載整理，如有出入以原文為準

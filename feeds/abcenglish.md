@@ -1,3 +1,33 @@
+### Spinner Rocchiccioli's Test summer ends in injury heartbreak
+
+*2026-12-13 09:11｜Tom Wildie｜標籤：Cricket、Sport*
+
+A dropped catch ends Corey Rocchiccioli's debut Test summer, with Australia to call up two more spinners.
+
+> 原文出處：[Spinner Rocchiccioli's Test summer ends in injury heartbreak](https://www.abc.net.au/news/2026-12-13/cricket-rocchiccioli-injury-out-of-test-series/107494548)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Quick hits: Carey's exploding bat and Cummins's 150
+
+*2026-12-13 09:02｜Henry Hanson｜標籤：Cricket、Sport*
+
+Alex Carey obliterates his bat, and a determined Pat Cummins observes a marathon vigil as Australia and New Zealand draw in Perth. Here are the quick hits from day five.
+
+> 原文出處：[Quick hits: Carey's exploding bat and Cummins's 150](https://www.abc.net.au/news/2026-12-13/australia-new-zealand-first-test-day-five-quick-hits/107494200)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Australia and New Zealand emerge from Perth bruised but unbeaten
+
+*2026-12-13 08:55｜Dean Bilton｜標籤：Cricket、Sport*
+
+Both Australia and New Zealand will be left to count the cost of a gruelling draw in Perth after a game that promised so much but ultimately fizzled out.
+
+> 原文出處：[Australia and New Zealand emerge from Perth bruised but unbeaten](https://www.abc.net.au/news/2026-12-13/australia-new-zealand-first-test-day-five-analysis/107494302)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Governor-general posts first photos of Helen Haines since alleged attack
 
 *2026-12-13 08:41｜標籤：Federal Government、Community and Society*
@@ -215,33 +245,3 @@ The husband of a woman injured in a hit-run collision with an e-scooter while wa
 A Tasmanian shopkeeper says theft and antisocial behaviour is getting worse, as police reveal reports of shoplifting have risen across the state.
 
 > 原文出處：[Tasmania Police increasing patrols to target shoplifting, damage](https://www.abc.net.au/news/2026-12-13/shoplifting-anti-social-behaviour-police-increase-patrols/107493690)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### One Nation preferences on table as Zempilas plots 2029 election win
-
-*2026-12-13 00:17｜Keane Bourke｜標籤：State and Territory Government、State and Territory Parliament、Government and Politics*
-
-An historic result for his Liberal-National colleagues in Victoria has given WA Opposition Leader Basil Zempilas some wind in his sails, and its a success he's hoping to replicate in a little over two years' time.
-
-> 原文出處：[One Nation preferences on table as Zempilas plots 2029 election win](https://www.abc.net.au/news/2026-12-13/basil-zempilas-wa-liberal-leader-takes-inspiration-from-victoria/107486814)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Baby boy delivered by C-section after mother killed in Israeli air strike
-
-*2026-12-13 00:15｜標籤：Unrest, Conflict and War*
-
-An infant was delivered by emergency caesarean at a Gaza hospital overnight after the child's parents were killed in an Israeli air strike, according to a doctor at the hospital.
-
-> 原文出處：[Baby boy delivered by C-section after mother killed in Israeli air strike](https://www.abc.net.au/news/2026-12-13/baby-born-c-section-in-gaza-after-mother-killed-in-israel-strike/107493866)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Parents in this WA town are forced to choose between food and child care
-
-*2026-12-12 23:01｜Giulia Bertoglio｜標籤：Child Care、Regional Communities*
-
-In Kununurra, where childcare fees have increased by hundreds of dollars a week, some parents have to choose between food, employment and early education.
-
-> 原文出處：[Parents in this WA town are forced to choose between food and child care](https://www.abc.net.au/news/2026-12-13/kununurra-childcare-centre-crisis-fee-rise-hours-cut/107489884)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準

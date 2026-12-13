@@ -120,6 +120,34 @@
 
 
 ---
+### 越南希望美国及国际友人继续在新时代新征程上给予支持
+
+*2026-12-13 15:24｜更新：2026-12-13 15:58｜標籤：越南、美国、国际友人、亚太经合组织、CPTPP、NQ 59、HNNG 33_2、NQ10*
+
+越南常驻联合国代表团团长杜雄越大使11日晚在美国纽约主持见面会，答谢美国和国际友人，分享越南2026年突出成就和2027年发展方向。老挝、古巴和尼加拉瓜常驻联合国代表团的大使及外交官也出席了活动。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/oaySYiizFfEaidIczuURl0oOk8whT4cQZZLh8ZEGnf5nd2IS8hdJ6Iw7Zbmqdps98-HdJwVdIhkoLnzzkE6RXMyJpeyILZQRNsqDb5ylRyNAusu1esiEAGPxPnGWffEWRq4_CuS7qnmhg4kmxfRvLpc15Tuziap_4zP6DaiV9PFrB33oIc4iXtFDcdG15yCly-FtA6RQBKUilY1G-mx2Cg/vnanet_potal-doan-dai-bieu-thanh-pho-ha-noi-trao-doi-kinh-nghiem-hoat-dong-dan-cu-va-quan-tri-do-thi-tai-new-zealand-9215979-3.jpg.avif?w=1200&ssl=1&quality=75" alt="河内市代表团和越南驻新西兰大使馆代表合影。图自越通社"></div><p align="center"><em>河内市代表团和越南驻新西兰大使馆代表合影。图自越通社</em></p>
+
+12月10日至11日，在对澳大利亚和新西兰进行工作访问期间，由河内市委员、专职国会代表团副团长陈清河率领的河内市代表团分别与越南驻新西兰大使馆、新西兰创意总部（Creative HQ）和惠灵顿市议会举行工作会谈，就民选机构的组织与运作、数字化转型和城市治理等议题交流经验，并促进河内与惠灵顿两座首都的交流合作。
+
+> 原文出處：[越南希望美国及国际友人继续在新时代新征程上给予支持](https://zh.vietnamplus.vn/article-post272535.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
+
+*2026-12-13 14:53｜更新：2026-12-13 15:57｜標籤：苏林、G20峰会、发展空间、CPTPP、NQ 59、HNNG 33_2、NQ10*
+
+应美国总统唐纳德·特朗普（Donald J. Trump）邀请，越共中央总书记、国家主席苏林于12月12日至15日率领越南高级代表团赴美国出席2026年二十国集团（G20）峰会并开展双边活动。这是越南最高领导人首次出席这一重要多边论坛。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/oaySYiizFfEaidIczuURl0oOk8whT4cQZZLh8ZEGnf5nd2IS8hdJ6Iw7Zbmqdps98-HdJwVdIhkoLnzzkE6RXMyJpeyILZQRNsqDb5ylRyNAusu1esiEAGPxPnGWffEWRq4_CuS7qnmhg4kmxfRvLpc15Tuziap_4zP6DaiV9PFrB33oIc4iXtFDcdG15yCly-FtA6RQBKUilY1G-mx2Cg/vnanet_potal-doan-dai-bieu-thanh-pho-ha-noi-trao-doi-kinh-nghiem-hoat-dong-dan-cu-va-quan-tri-do-thi-tai-new-zealand-9215979-3.jpg.avif?w=1200&ssl=1&quality=75" alt="河内市代表团和越南驻新西兰大使馆代表合影。图自越通社"></div><p align="center"><em>河内市代表团和越南驻新西兰大使馆代表合影。图自越通社</em></p>
+
+12月10日至11日，在对澳大利亚和新西兰进行工作访问期间，由河内市委员、专职国会代表团副团长陈清河率领的河内市代表团分别与越南驻新西兰大使馆、新西兰创意总部（Creative HQ）和惠灵顿市议会举行工作会谈，就民选机构的组织与运作、数字化转型和城市治理等议题交流经验，并促进河内与惠灵顿两座首都的交流合作。
+
+> 原文出處：[越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间](https://zh.vietnamplus.vn/article-post272534.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程
 
 *2026-12-13 15:47｜標籤：越共中央总书记、国家主席、苏林、迈阿密、二十国集团*
@@ -163,36 +191,6 @@
 2026年越日学术合作冬季论坛于12月6日举行，越南驻日本大使馆代表、科学家、专家、学者、各组织和企业代表，以及众多在日本学习和工作的越南知识分子、研究人员和留学生出席，论坛旨在继续具体落实越共中央政治局第23-NQ/TW号决议提出的方针，将海外越南人视为直接参与祖国建设、发展和保卫事业的“战略资源”。
 
 > 原文出處：[越南留华青年知识分子网络正式成立](https://zh.vietnamplus.vn/article-post272532.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 越南出席二十国集团协调人会议
-
-*2026-12-13 11:31｜更新：2026-12-13 11:55｜標籤：G20协调人会议、阮明姮副部长、迈阿密G20峰会、跨部门代表团、2027年APEC、CPTPP、NQ 59、HNNG 33_2、NQ10*
-
-由越南外交部副部长阮明姮率领的越南外交部和财政部跨部门工作代表团12月10日至12日赴美国迈阿密出席第四次二十国集团（G20）协调人会议。
-
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/kHpkfDs1HCUtht-DhR6j3Ln0nVqhVB_CThts4k7LkWfQwoj9qMUGSXA0R5hkKxNj/vnanet-npn-3.jpg.avif?w=1200&ssl=1&quality=75" alt="越南外交部发言人范秋姮。图自越通社"></div><p align="center"><em>越南外交部发言人范秋姮。图自越通社</em></p>
-
-外交部例行记者会：越共中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
-
-12月10日下午，越南外交部发言人范秋姮在外交部例行记者会上表示，应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林将于12月12日至15日率领越南高级代表团赴美国出席二十国集团（G20）峰会并开展双边活动。
-
-> 原文出處：[越南出席二十国集团协调人会议](https://zh.vietnamplus.vn/article-post272531.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 推动越俄国防安全领域中的立法经验交流
-
-*2026-12-13 11:22｜更新：2026-12-13 11:54｜標籤：阮尹英访俄、国家杜马国防委员会、越俄防务安全合作、立法经验交流、全面战略伙伴关系、非传统安全、法律框架、CPTPP、NQ 59、HNNG 33_2*
-
-12月11日，越共中央委员、国会副主席阮尹英上将同俄罗斯联邦会议国家杜马国防委员会主席弗拉基米尔·卡萨托诺夫（Vladimir Kasatonov）举行工作会谈。
-
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/oaySYiizFfEaidIczuURl0oOk8whT4cQZZLh8ZEGnf5nd2IS8hdJ6Iw7Zbmqdps98-HdJwVdIhkoLnzzkE6RXMyJpeyILZQRNsqDb5ylRyNAusu1esiEAGPxPnGWffEWRq4_CuS7qnmhg4kmxfRvLpc15Tuziap_4zP6DaiV9PFrB33oIc4iXtFDcdG15yCly-FtA6RQBKUilY1G-mx2Cg/vnanet_potal-doan-dai-bieu-thanh-pho-ha-noi-trao-doi-kinh-nghiem-hoat-dong-dan-cu-va-quan-tri-do-thi-tai-new-zealand-9215979-3.jpg.avif?w=1200&ssl=1&quality=75" alt="河内市代表团和越南驻新西兰大使馆代表合影。图自越通社"></div><p align="center"><em>河内市代表团和越南驻新西兰大使馆代表合影。图自越通社</em></p>
-
-12月10日至11日，在对澳大利亚和新西兰进行工作访问期间，由河内市委员、专职国会代表团副团长陈清河率领的河内市代表团分别与越南驻新西兰大使馆、新西兰创意总部（Creative HQ）和惠灵顿市议会举行工作会谈，就民选机构的组织与运作、数字化转型和城市治理等议题交流经验，并促进河内与惠灵顿两座首都的交流合作。
-
-> 原文出處：[推动越俄国防安全领域中的立法经验交流](https://zh.vietnamplus.vn/article-post272530.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -253,6 +251,36 @@
 本周，极端高温天气导致越南全国用电量连续刷新纪录。据国家电力系统与市场调度运行公司消息， 5月26日国家电力系统及北部地区系统在最大功率和用电量上同步创下2026年新高。其中，国家系统最大功率达58,103兆瓦，较2025年纪录增长5.7%；日产量达12.12亿千瓦时，增长9.1%。北部系统最大功率达29,716兆瓦，增长5.4%；产量达6.29亿千瓦时，增长5.4%。
 
 > 原文出處：[一周要闻: 越南芒族“芒巫”正式被列入《UNESCO急需保护的非物质文化遗产名录》](https://zh.vietnamplus.vn/article-post272052.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 越南出席二十国集团协调人会议
+
+*2026-12-13 11:31｜更新：2026-12-13 11:55｜標籤：G20协调人会议、阮明姮副部长、迈阿密G20峰会、跨部门代表团、2027年APEC、CPTPP、NQ 59、HNNG 33_2、NQ10*
+
+由越南外交部副部长阮明姮率领的越南外交部和财政部跨部门工作代表团12月10日至12日赴美国迈阿密出席第四次二十国集团（G20）协调人会议。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/kHpkfDs1HCUtht-DhR6j3Ln0nVqhVB_CThts4k7LkWfQwoj9qMUGSXA0R5hkKxNj/vnanet-npn-3.jpg.avif?w=1200&ssl=1&quality=75" alt="越南外交部发言人范秋姮。图自越通社"></div><p align="center"><em>越南外交部发言人范秋姮。图自越通社</em></p>
+
+外交部例行记者会：越共中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
+
+12月10日下午，越南外交部发言人范秋姮在外交部例行记者会上表示，应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林将于12月12日至15日率领越南高级代表团赴美国出席二十国集团（G20）峰会并开展双边活动。
+
+> 原文出處：[越南出席二十国集团协调人会议](https://zh.vietnamplus.vn/article-post272531.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 推动越俄国防安全领域中的立法经验交流
+
+*2026-12-13 11:22｜更新：2026-12-13 11:54｜標籤：阮尹英访俄、国家杜马国防委员会、越俄防务安全合作、立法经验交流、全面战略伙伴关系、非传统安全、法律框架、CPTPP、NQ 59、HNNG 33_2*
+
+12月11日，越共中央委员、国会副主席阮尹英上将同俄罗斯联邦会议国家杜马国防委员会主席弗拉基米尔·卡萨托诺夫（Vladimir Kasatonov）举行工作会谈。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/oaySYiizFfEaidIczuURl0oOk8whT4cQZZLh8ZEGnf5nd2IS8hdJ6Iw7Zbmqdps98-HdJwVdIhkoLnzzkE6RXMyJpeyILZQRNsqDb5ylRyNAusu1esiEAGPxPnGWffEWRq4_CuS7qnmhg4kmxfRvLpc15Tuziap_4zP6DaiV9PFrB33oIc4iXtFDcdG15yCly-FtA6RQBKUilY1G-mx2Cg/vnanet_potal-doan-dai-bieu-thanh-pho-ha-noi-trao-doi-kinh-nghiem-hoat-dong-dan-cu-va-quan-tri-do-thi-tai-new-zealand-9215979-3.jpg.avif?w=1200&ssl=1&quality=75" alt="河内市代表团和越南驻新西兰大使馆代表合影。图自越通社"></div><p align="center"><em>河内市代表团和越南驻新西兰大使馆代表合影。图自越通社</em></p>
+
+12月10日至11日，在对澳大利亚和新西兰进行工作访问期间，由河内市委员、专职国会代表团副团长陈清河率领的河内市代表团分别与越南驻新西兰大使馆、新西兰创意总部（Creative HQ）和惠灵顿市议会举行工作会谈，就民选机构的组织与运作、数字化转型和城市治理等议题交流经验，并促进河内与惠灵顿两座首都的交流合作。
+
+> 原文出處：[推动越俄国防安全领域中的立法经验交流](https://zh.vietnamplus.vn/article-post272530.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -331,34 +359,6 @@
 12月10日下午，越共中央总书记、国家主席苏林在河内分别会见了正在对越南进行正式访问的俄罗斯联邦副总理德米特里·切尔内申科和阿尔及利亚国防部长级代表兼人民军总参谋长赛义德·谢赫里亚大将。
 
 > 原文出處：[越南国会主席陈青敏会见俄罗斯联邦共产党主席久加诺夫](https://zh.vietnamplus.vn/article-post272520.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 越南将进一步深化与古巴的特殊关系
-
-*2026-12-12 19:53｜標籤：越南政府总理黎明兴、2026年越南国际防务展、古巴革命武装力量部部长阿尔瓦罗、越古关系*
-
-12月12日，越南政府总理黎明兴在政府驻地会见了来访并出席2026年越南国际防务展的古巴共产党中央政治局委员、革命武装力量部部长阿尔瓦罗·洛佩斯·米耶拉。
-
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/S9ruuLUhI27S2pwzUG3LJIXvtiSTKY8mk2jQPvYCDmcx12e_D-0pHp2F_iJH9-MCYBP-moncA2OkKgQGasA10BFbvYtXVRTzuYxqzyOE6ToLZW5Wr068EgY5qEavPquNR3FdkeX_vurVeHIgBl4ieNuTO03HG0JR_YDj2jAa_1GfXBPUc5G3T5R-GZy427qp/vna-potal-thong-tan-xa-viet-nam-to-chuc-le-phat-dong-ung-ho-nhan-dan-cuba-trong-toan-nganh-8218605.jpg.avif?w=1200&ssl=1&quality=75" alt="越通社发起“越古65年情谊”募捐活动"></div><p align="center"><em>越通社发起“越古65年情谊”募捐活动</em></p>
-
-响应越南红十字会中央委员会关于支援古巴人民的号召以及“越古友好年”和两国建交65周年，8月18日，越南通讯社党委和领导班子在国家通讯中心总部举行“越南－古巴65年情谊”支援古巴人民募捐活动启动仪式。该活动进一步彰显了越南对古巴的始终如一和深情厚谊，传播了“越古并肩携手，患难与共”和“越南永远在这儿”的精神。
-
-> 原文出處：[越南将进一步深化与古巴的特殊关系](https://zh.vietnamplus.vn/article-post272519.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### ☕️ 越通社新闻下午茶（2026.12.12）
-
-*2026-12-12 18:06｜更新：2026-12-12 18:21｜標籤：越通社新闻下午茶、主要资讯、CPTPP、NQ 59、HNNG 33_2、NQ10*
-
-越通社新闻下午茶为您梳理今日主要资讯，每天一分钟，知晓天下事！
-
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/oaySYiizFfEaidIczuURl0oOk8whT4cQZZLh8ZEGnf5nd2IS8hdJ6Iw7Zbmqdps98-HdJwVdIhkoLnzzkE6RXMyJpeyILZQRNsqDb5ylRyNAusu1esiEAGPxPnGWffEWRq4_CuS7qnmhg4kmxfRvLpc15Tuziap_4zP6DaiV9PFrB33oIc4iXtFDcdG15yCly-FtA6RQBKUilY1G-mx2Cg/vnanet_potal-doan-dai-bieu-thanh-pho-ha-noi-trao-doi-kinh-nghiem-hoat-dong-dan-cu-va-quan-tri-do-thi-tai-new-zealand-9215979-3.jpg.avif?w=1200&ssl=1&quality=75" alt="河内市代表团和越南驻新西兰大使馆代表合影。图自越通社"></div><p align="center"><em>河内市代表团和越南驻新西兰大使馆代表合影。图自越通社</em></p>
-
-12月10日至11日，在对澳大利亚和新西兰进行工作访问期间，由河内市委员、专职国会代表团副团长陈清河率领的河内市代表团分别与越南驻新西兰大使馆、新西兰创意总部（Creative HQ）和惠灵顿市议会举行工作会谈，就民选机构的组织与运作、数字化转型和城市治理等议题交流经验，并促进河内与惠灵顿两座首都的交流合作。
-
-> 原文出處：[☕️ 越通社新闻下午茶（2026.12.12）](https://zh.vietnamplus.vn/article-post272517.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---

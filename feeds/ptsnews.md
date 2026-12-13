@@ -350,7 +350,7 @@
 
 一名男子日前逛全聯時，拿起冷藏架上的飲料，直接喝一口後再放回架上。這段畫面在網路上掀起熱烈討論，儘管當事男子隨後刪除影片，但仍遭其他網友備份轉傳。男子道歉並且澄清，影片拍完就馬上拿走飲料並結帳，沒放留在架上或影響其他商品。全聯回應，已留存相關事證交由法務單位處理，將依法採取必要行動。
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304728/conversions/uq89O4NJ4p4znNh5DyR2VyTg7EueyFVfW2c9Xk4Z-cover_lg.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304728%2Fconversions%2Fuq89O4NJ4p4znNh5DyR2VyTg7EueyFVfW2c9Xk4Z-cover_lg.webp&q=75)
 
 影片中的男子正在逛全聯門市，不過下一秒，卻直接拿起冷藏架上的飲料打開就喝，影片標題還寫下，當你逛賣場逛到一半口渴時，這段影片在網路曝光後，立刻掀起網友熱議。
 
@@ -440,7 +440,7 @@
 
 衛福部今（12）日表示，已修正《醫療機構設置標準》部分條文，將「三班護病比」正式入法。衛福部說明，考量不同層級醫院及區域護理人力資源差異，將自明（2027）年5月起分階段實施，由醫學中心先上路。
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304724/conversions/DHizdPuvWpKIdy7Sqivo1trS4VsPY2cpOVkjFneR-cover_lg.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304724%2Fconversions%2FDHizdPuvWpKIdy7Sqivo1trS4VsPY2cpOVkjFneR-cover_lg.webp&q=75)
 
 衛福部今日表示，已於11日發布修正《醫療機構設置標準》第12條之1及第23條，將2024年3月起推動的各層級醫院急性一般病床 「三班護病比」標準正式納入法規 ，以提升護理人員執業環境及維護醫療品質。
 
@@ -528,7 +528,7 @@
 
 中東的加薩以及南美洲的巴拉圭，持續因為豪雨衍生的災情而困擾。在巴拉圭，這幾天水患造成的死亡人數，已經增加到13人。至於加薩連日的豪雨，更讓歷經空襲的建築也面臨倒塌，其中一棟破舊的公寓，就在大雨中天花板崩落，造成3人罹難。
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304710/conversions/dRYTNj0uVKlLuF9cXCmRsJimbDsxnvpH42VwDf6I-cover_lg.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304710%2Fconversions%2FdRYTNj0uVKlLuF9cXCmRsJimbDsxnvpH42VwDf6I-cover_lg.webp&q=75)
 
 加薩地區大量的樓房，在以色列近年來頻頻空襲之下，本來就搖搖欲墜。目前又正好是中東地區的雨季，不少樓房牆壁倒塌，一棟建築更因為天花板崩落，讓數十名居民受困。
 
@@ -678,7 +678,7 @@
 
 日本東京都一位高齡100歲的老人、臥病在床20年，日常大部份時間都是由79歲的兒子獨力照顧，至少包括每天3餐餵食、更換尿布4次。去（2025）年11月，這個兒子打電話報警，自白「殺害母親」，因為「照顧累了」。檢察官調查後，認為本案的確是照護疲勞引發的悲劇，具有「可同情之處」，但考量被害人的痛苦，仍求處5年徒刑。律師則強調，被告本人年紀大又患病，因為聽到妹妹也要住進安養中心，頓時感到孤立無援，當時幾乎無路可走，因此請求法院給予緩刑。
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304704/conversions/XuIFHllfyHQWtCntJ8QedKW8e4XdO2FwHq68RDdP-cover_lg.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304704%2Fconversions%2FXuIFHllfyHQWtCntJ8QedKW8e4XdO2FwHq68RDdP-cover_lg.webp&q=75)
 
 這起悲劇發生在去年11月25日，當時79歲的渡部真人在東京町田市住處，用手和濕巾及塑膠袋掩住母親口鼻，導致高齡100歲的母親窒息死亡，隨後他打電話向警方自首，提到「照護負擔讓他筋疲力盡」；消息傳開後震驚日本社會。
 
@@ -802,7 +802,7 @@ AI產業融資疑慮升溫，加上輝達晶片出口管制風波，市場擔憂
 
 花蓮縣長驗票結束待法院公布 張峻律師：將提選舉無效之訴
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304667/conversions/MAfZsVP3yGU2wcPOYTKoFfjrzjYrjc6SH5o0Uc2k-cover_lg.webp?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304667%2Fconversions%2FMAfZsVP3yGU2wcPOYTKoFfjrzjYrjc6SH5o0Uc2k-cover_lg.webp&q=75)
 
 花蓮縣長選舉驗票今（11）日傍晚結束，344個票箱全數驗完，驗票結果待花蓮地方法院查核公布。張峻委任律師表示，因過程發現諸多選務違法疏失，將提出選舉無效之訴。花蓮縣長當選人游淑貞陣營則強調，驗票結果彰顯民意，也尊重司法救濟權利。
 
@@ -1224,7 +1224,7 @@ NGO「城市海洋研究所」創辦人兼總監戈梅斯表示，「在現今�
 
 如何讓家庭看護工獲得合理休息、有效溝通與心理支持，已是台灣面對高齡照護需求時，不容忽視的移工人權課題。因為，當家成為工作場所，當照顧別人成為沒有終點的責任，誰來照顧這些遠離家鄉的照顧者？
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304665/photo.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304665%2Fphoto.jpg&q=75)
 
 Di Balik Pintu 24 Jam
 

@@ -3876,7 +3876,7 @@ Nigina 目前正在對同樣逃離家鄉、來到伊斯坦堡的俄羅斯人進�
 
 而在卡德柯伊、反戰音樂會的現場──三月上旬才到伊斯坦堡的 Evgeniy 一個人站在場外，呼籲大家團結反戰；他手中的告示這樣寫道：「我們自顧不暇，竟讓戰爭發生。」Evgeniy 受訪時說，在 2014 年、俄羅斯 併吞了克里米亞 的時候，俄羅斯人都忙著自己的事、無暇他顧。「沒有人預見得到，居然會發生今天這樣的事情。而在我看來，即便是現在、在伊斯坦堡這裡，俄羅斯人多還是各有各忙──忙著 到銀行開戶 、忙著申請居留許可；可是在烏克蘭，戰火正在蔓延。雖然我也理解，大家都有自己的問題要面對，但再怎麼說，現在沒有什麼比烏克蘭正在經歷的一切來得更為迫切、更需要大家關注了。」
 
-![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2022/03/IMG_1625.jpeg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F03%2FIMG_1625.jpeg&q=75)
 
 音樂會場外，舉著告示的 Evgeniy（照片由作者提供）
 
@@ -4786,7 +4786,7 @@ The FCCC is concerned and saddened to learn that John Sudworth, the BBC’s awar
 
 因應這種情況，非政府組織和原住民組織 組成 聯盟，要求秘魯政府確保原住民能有 參與諮詢的權利 ，向相關企業問責。
 
-![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2021/04/DAR.jpeg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F04%2FDAR.jpeg&q=75)
 
 柲魯亞馬遜森林，靠近58號區塊。照片來自DAR。授權使用。
 
@@ -5834,7 +5834,7 @@ This story is part of Global Voices’ special coverage of COVID-19 and offers a
 
 在新冠肺炎的疫情中，世界各地的民眾利用敲擊鍋碗瓢盆的方式，吸引政治人物和決測者的注意力......
 
-![](https://i3.wp.com/globalvoices.org/wp-content/uploads/2020/04/Bolsonaro_%C3%A9_alvo_de_panela%C3%A7o_durante_pronunciamento_sobre_coronav%C3%ADrus_-_YouTube_-_2020-04-13_19.22.34.png?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F04%2FBolsonaro_%C3%A9_alvo_de_panela%C3%A7o_durante_pronunciamento_sobre_coronav%C3%ADrus_-_YouTube_-_2020-04-13_19.22.34.png&q=75)
 
 3月24日，巴西總統在電視上舉行全國性演說時，巴西民眾在自家陽台上抗議的畫面。 圖片:德國之聲(Deutsche Welle)在Youtube頻道上的新聞截圖。
 
@@ -6036,7 +6036,7 @@ So many collaborators to bring this off!! Congratulations to us all. Let’s kee
 
 針對女性的暴力行為持續提高是墨西哥女性運動最重要的挑戰。
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fes.globalvoices.org%2Fwp-content%2Fuploads%2F2020%2F03%2FZocalo8MFrase-2.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fes.globalvoices.org%2Fwp-content%2Fuploads%2F2020%2F03%2FZocalo8MFrase-2.jpg&q=75)
 
 照片拍攝於2020年3月8日墨西哥城舉辦的一場國際婦女節遊行上。文字寫著：「我們代表著那些不再存在於此的人的聲音。」
 
@@ -6486,7 +6486,7 @@ Zona Prava是數個最近 增設家暴受害者求助專線 的人權組織之�
 
 印尼留學生(Jaroni Surjomartono)在1963年抵達布拉格。在蘇哈托掌權之後，他與其他數百名學者被禁止回國。
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fid.globalvoices.org%2Fwp-content%2Fuploads%2F2019%2F12%2FRM_IMG_20191222_154656-2.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fid.globalvoices.org%2Fwp-content%2Fuploads%2F2019%2F12%2FRM_IMG_20191222_154656-2.jpg&q=75)
 
 圖為Rony Marton在其中一場面對捷克斯洛伐克群眾的表演當中。照片來自Marton的個人收藏，經授權使用。
 
@@ -6550,7 +6550,7 @@ RM： 以我們1965年的經歷來看，有各種原因造成了多個後果。�
 
 Filip Noubel：你是一名尼泊爾裔印度籍作家，成長於錫金，以英語書寫；2020年3月，你以代表印度文學的身份被邀請參加巴黎 書展 。你如何看待這種文化及語言聯繫的混合？
 
-![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F02%2FEC_PARAJULY_FUIR_300RVB.jpg&q=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F02%2FEC_PARAJULY_FUIR_300RVB.jpg&q=75)
 
 圖為Parajuly小說《我所逃離的土地》(暫譯，Land Where I Flee)的法語版本書封。圖片經授權使用。
 

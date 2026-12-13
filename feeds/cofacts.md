@@ -1,3 +1,13 @@
+### 卓榮泰不副署11法案1兆元不等、請問1兆元跑去哪裏。
+
+*2026-12-13 09:07｜Cofacts 真的假的（社群查核資料）*
+
+卓榮泰不副署11法案1兆元不等、請問1兆元跑去哪裏。
+
+> 原文出處：[卓榮泰不副署11法案1兆元不等、請問1兆元跑去哪裏。](https://cofacts.tw/article/y27lt40d28au)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### https://youtu.be/P8kYh0erJi4?si=UW0noU7_0C1iwMmz
 
 *2026-12-13 08:43｜Cofacts 真的假的（社群查核資料）*
@@ -975,13 +985,3 @@ https://youtu.be/9By6r5-yW1A?is=0HPVU97qwy0EFLN4
 https://line.me/ti/g2/cKFPtZd8F_ZXsr3rKHAkcI9yANNXwL32st7j3Q?utm_source=invitation&utm_medium=link_copy&utm_campaign=default
 
 > 原文出處：[您已受邀加入“愛心以善為本計劃☁️”。請訪問以下鏈接，加入該OpenChat。](https://cofacts.tw/article/1t5qa1c5rqfxf)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### https://www.facebook.com/share/v/1EUUiC7KKp/
-
-*2026-12-12 22:00｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/1EUUiC7KKp/
-
-> 原文出處：[https://www.facebook.com/share/v/1EUUiC7KKp/](https://cofacts.tw/article/2ywjuj0oo28jf)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準

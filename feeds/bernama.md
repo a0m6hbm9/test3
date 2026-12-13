@@ -32,7 +32,7 @@
 
 *2026-12-13 14:18｜BERNAMA｜標籤：扩大柴油补贴至慈善宗教组织·安华：执法津贴增至300令吉、news malaysia*
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/654486e25efc83f09f4daf61c608f35a6b1e38b0429a5?w=800&ssl=1&quality=75)
+![](https://web14.bernama.com/storage/photos/654486e25efc83f09f4daf61c608f35a6b1e38b0429a5)
 
 （吧巴13日马新社讯）首相拿督斯里安华指出，政府将柴油补贴管制系统（SKDS）的补贴范围扩大至慈善与福利组织，包括清真寺、教堂及非伊斯兰宗教场所等宗教团体。
 
@@ -492,7 +492,7 @@ RelatedNews Recommended
 
 *2026-12-12 09:14｜BERNAMA｜標籤：马塔加强穆斯林世界合作 · 安华：齐推动阿富汗和平【视频】、news malaysia*
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/27f7537133035338c831683bb0f420276b1b805098f92?w=800&ssl=1&quality=75)
+![](https://web14.bernama.com/storage/photos/27f7537133035338c831683bb0f420276b1b805098f92)
 
 （布城11日马新社讯）马来西亚与塔吉克斯坦秉持坚定且有原则的共同立场，谴责以色列每日在加沙和巴勒斯坦的暴行。
 

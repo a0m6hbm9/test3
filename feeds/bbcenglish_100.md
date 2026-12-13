@@ -28,23 +28,13 @@ Ahead of the release of his 10-year plan on Thursday, the prime minister gives s
 
 
 ---
-### Lacey Turner forced to withdraw from Strictly after injury
+### Christmas rail travel and last day for post: Your essential guide to the festive period
 
-*2026-12-12 21:06*
+*2026-12-13 00:10*
 
-The EastEnders star and her professional dance partner Vito Coppola were due to appear in Saturday's semi-final show.
+From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.
 
-> 原文出處：[Lacey Turner forced to withdraw from Strictly after injury](https://www.bbc.co.uk/news/articles/cm62p9gw82kyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'
-
-*2026-12-13 00:03*
-
-Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences.
-
-> 原文出處：[A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'](https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Christmas rail travel and last day for post: Your essential guide to the festive period](https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -88,23 +78,23 @@ The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found
 
 
 ---
-### How to keep your parcels safe from thieves ahead of Christmas
+### A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'
 
-*2026-12-13 01:30*
+*2026-12-13 00:03*
 
-Experts share tips on how to prevent doorstep parcel theft and what to do if your parcel is stolen.
+Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences.
 
-> 原文出處：[How to keep your parcels safe from thieves ahead of Christmas](https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'](https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
-### 500 applications and no luck: A top student's battle to find a job in China
+### 'It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25
 
-*2026-12-12 22:59*
+*2026-12-13 00:33*
 
-For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.
+The BBC speaks to Karan Johar as his epic Bollywood family drama celebrates its 25th anniversary.
 
-> 原文出處：[500 applications and no luck: A top student's battle to find a job in China](https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：['It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25](https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -118,23 +108,13 @@ More than 100 rallies were held on Saturday in at least 84 cities as protesters 
 
 
 ---
-### Christmas rail travel and last day for post: Your essential guide to the festive period
+### Lacey Turner forced to withdraw from Strictly after injury
 
-*2026-12-13 00:10*
+*2026-12-12 21:06*
 
-From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.
+The EastEnders star and her professional dance partner Vito Coppola were due to appear in Saturday's semi-final show.
 
-> 原文出處：[Christmas rail travel and last day for post: Your essential guide to the festive period](https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Nick Robinson: Burnham's big plan for Britain has been a lifetime in the making
-
-*2026-12-12 15:14*
-
-Burnham's 10-year plan is due to be published next week - but will it be credible with pledges, dates and prices?
-
-> 原文出處：[Nick Robinson: Burnham's big plan for Britain has been a lifetime in the making](https://www.bbc.co.uk/news/articles/cwvg2mgzy88yo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Lacey Turner forced to withdraw from Strictly after injury](https://www.bbc.co.uk/news/articles/cm62p9gw82kyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -155,6 +135,16 @@ Details of Andy Burnham's forthcoming 10-year plan and worries around potential 
 Los Angeles police confirmed a break-in at a Brentwood home but declined to identify the victims.
 
 > 原文出處：[Wife of The Killers guitarist says she jumped from a window carrying infant during burglary](https://www.bbc.co.uk/news/articles/cq23j55pjzryo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### How to keep your parcels safe from thieves ahead of Christmas
+
+*2026-12-13 01:30*
+
+Experts share tips on how to prevent doorstep parcel theft and what to do if your parcel is stolen.
+
+> 原文出處：[How to keep your parcels safe from thieves ahead of Christmas](https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -252,19 +242,19 @@ Happy homemaker or modern-day submission? Poppy Jay steps inside the world of tr
 
 *2026-12-13 07:39*
 
-BBC Sport columnist Tony Pulis explains why Mauricio Pochettino's situation at Manchester United shows managers are not just tacticians and psychologists, sometimes they have to be politicians and peacemakers too.
+Tony Pulis explains why Mauricio Pochettino's situation at Manchester United shows managers are not just tacticians and psychologists - they have to be politicians and peacemakers too.
 
 > 原文出處：[How fans versus owners battle gives Pochettino opportunity at Man Utd](https://www.bbc.co.uk/sport/football/articles/crgqxpdp77pgo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
-### Drama, chaos and uncertainty - a game to sum up Man City's season
+### Australia grind out draw in first Test with New Zealand
 
-*2026-12-12 21:19*
+*2026-12-13 09:01*
 
-Manchester City's dramatic 3-3 draw against Chelsea sums up Enzo Maresca's side's chaotic season and 101 minutes of action encapsulates the lack of control they possess both on and off the pitch.
+Australia captain Pat Cummins and wicketkeeper Alex Carey dig in against New Zealand, ensuring the home side come out of the first Test in Perth with a draw.
 
-> 原文出處：[Drama, chaos and uncertainty - a game to sum up Man City's season](https://www.bbc.co.uk/sport/articles/cm782gl93d3yo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Australia grind out draw in first Test with New Zealand](https://www.bbc.co.uk/sport/cricket/articles/cqdr1vr5eyk3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -278,6 +268,26 @@ Beau Greaves dominates James Wade 3-0 for her first World Darts Championship vic
 
 
 ---
+### Have Hayes' once-intimidating USA lost their aura?
+
+*2026-12-13 08:42*
+
+The United States are powerhouses of women's football and head into the 2027 Women's World Cup as record four-time winners - but have they lost their aura?
+
+> 原文出處：[Have Hayes' once-intimidating USA lost their aura?](https://www.bbc.co.uk/sport/football/articles/cq4gn396924zo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Drama, chaos and uncertainty - a game to sum up Man City's season
+
+*2026-12-12 21:19*
+
+Manchester City's dramatic 3-3 draw against Chelsea sums up Enzo Maresca's side's chaotic season and 101 minutes of action encapsulates the lack of control they possess both on and off the pitch.
+
+> 原文出處：[Drama, chaos and uncertainty - a game to sum up Man City's season](https://www.bbc.co.uk/sport/articles/cm782gl93d3yo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Liverpool's goalscoring problems prove costly for Iraola
 
 *2026-12-12 19:03*
@@ -285,16 +295,6 @@ Beau Greaves dominates James Wade 3-0 for her first World Darts Championship vic
 Liverpool failed to score at Anfield for the fourth time in the Premier League this season in the draw with Leeds. Do they have a goal problem?
 
 > 原文出處：[Liverpool's goalscoring problems prove costly for Iraola](https://www.bbc.co.uk/sport/football/articles/cx5y102nv08ro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 'Pathetic' and 'humiliating' - pressure increases on O'Neil after loss
-
-*2026-12-12 18:51*
-
-Ipswich's defending against Newcastle is described as "pathetic" and "humiliating" as pressure increases on boss Gary O'Neil following their latest loss.
-
-> 原文出處：['Pathetic' and 'humiliating' - pressure increases on O'Neil after loss](https://www.bbc.co.uk/sport/football/articles/cx7v2g0p706zo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

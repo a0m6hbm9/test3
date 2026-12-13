@@ -22,7 +22,7 @@
 
 军方起获多种枪械及装备，包括M16步枪、IWI Galil ACE-N 22步枪及M4型榴弹发射器、3把手枪、手枪弹匣、3件防弹衣及一把巴冷刀。
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/38cbd4594ae64b35b730607532e7afdf6b1e436e214e8-medium?w=1200&ssl=1&quality=75)
+![](https://i3.wp.com/web14.bernama.com/storage/photos/654486e25efc83f09f4daf61c608f35a6b1e38b0429a5-medium?w=1200&ssl=1&quality=75)
 
 ![](https://i3.wp.com/web14.bernama.com/storage/photos/2a8beaef9ca78cb342afaed15e10b1c76b1e23ac7d627-medium?w=1200&ssl=1&quality=75)
 
@@ -34,7 +34,7 @@
 
 *2026-12-13 14:18｜BERNAMA｜標籤：扩大柴油补贴至慈善宗教组织·安华：执法津贴增至300令吉、news malaysia*
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/654486e25efc83f09f4daf61c608f35a6b1e38b0429a5?w=1200&ssl=1&quality=75)
+![](https://web14.bernama.com/storage/photos/654486e25efc83f09f4daf61c608f35a6b1e38b0429a5)
 
 （吧巴13日马新社讯）首相拿督斯里安华指出，政府将柴油补贴管制系统（SKDS）的补贴范围扩大至慈善与福利组织，包括清真寺、教堂及非伊斯兰宗教场所等宗教团体。
 
@@ -59,8 +59,6 @@
 在会上，安华也宣布，昌明政府同意在吧巴兴建一座体育综合中心，为当地居民提供体育及休闲设施，因此他要求青年及体育部、经济部，以及绩效加速与协调单位（PACU）加快落实有关计划。
 
 ![](https://i3.wp.com/web14.bernama.com/storage/photos/c80d46cd2f58c1e7cb51eabc565c78e46b1e4d0aed37d-medium?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/web14.bernama.com/storage/photos/38cbd4594ae64b35b730607532e7afdf6b1e436e214e8-medium?w=1200&ssl=1&quality=75)
 
 ![](https://i3.wp.com/web14.bernama.com/storage/photos/2a8beaef9ca78cb342afaed15e10b1c76b1e23ac7d627-medium?w=1200&ssl=1&quality=75)
 
@@ -102,7 +100,7 @@
 
 ![](https://i3.wp.com/web14.bernama.com/storage/photos/c80d46cd2f58c1e7cb51eabc565c78e46b1e4d0aed37d-medium?w=1200&ssl=1&quality=75)
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/38cbd4594ae64b35b730607532e7afdf6b1e436e214e8-medium?w=1200&ssl=1&quality=75)
+![](https://i3.wp.com/web14.bernama.com/storage/photos/654486e25efc83f09f4daf61c608f35a6b1e38b0429a5-medium?w=1200&ssl=1&quality=75)
 
 > 原文出處：[法米：砂盟胜选增强联邦政局稳定·安华近期会晤砂总理加强双方合作](https://bernama.com/man/news.php?id=2647487)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有｜自動轉載整理，如有出入以原文為準
 
@@ -130,7 +128,7 @@
 
 ![](https://i3.wp.com/web14.bernama.com/storage/photos/c80d46cd2f58c1e7cb51eabc565c78e46b1e4d0aed37d-medium?w=1200&ssl=1&quality=75)
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/38cbd4594ae64b35b730607532e7afdf6b1e436e214e8-medium?w=1200&ssl=1&quality=75)
+![](https://i3.wp.com/web14.bernama.com/storage/photos/654486e25efc83f09f4daf61c608f35a6b1e38b0429a5-medium?w=1200&ssl=1&quality=75)
 
 > 原文出處：[阿邦佐哈里宣誓就任砂拉越总理](https://bernama.com/man/news.php?id=2647466)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有｜自動轉載整理，如有出入以原文為準
 
@@ -163,6 +161,8 @@
 他坦言，并非所有问题都能在短时间内解决，尽管目前持续采取措施应对这些问题。
 
 ![](https://i3.wp.com/web14.bernama.com/storage/photos/c80d46cd2f58c1e7cb51eabc565c78e46b1e4d0aed37d-medium?w=1200&ssl=1&quality=75)
+
+![](https://i3.wp.com/web14.bernama.com/storage/photos/654486e25efc83f09f4daf61c608f35a6b1e38b0429a5-medium?w=1200&ssl=1&quality=75)
 
 ![](https://i3.wp.com/web14.bernama.com/storage/photos/2a8beaef9ca78cb342afaed15e10b1c76b1e23ac7d627-medium?w=1200&ssl=1&quality=75)
 
@@ -198,9 +198,9 @@ RelatedNews Recommended
 
 警方申请延扣7持枪械菲籍男子 赛夫丁：援引移民法令扩大调查
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/38cbd4594ae64b35b730607532e7afdf6b1e436e214e8-medium?w=1200&ssl=1&quality=75)
-
 联邦沙巴良好关系推动发展·安华：已批准15亿临时拨款
+
+![](https://i3.wp.com/web14.bernama.com/storage/photos/654486e25efc83f09f4daf61c608f35a6b1e38b0429a5-medium?w=1200&ssl=1&quality=75)
 
 扩大柴油补贴至慈善宗教组织·安华：执法津贴增至300令吉
 
@@ -238,7 +238,7 @@ RelatedNews Recommended
 
 ![](https://i3.wp.com/web14.bernama.com/storage/photos/c80d46cd2f58c1e7cb51eabc565c78e46b1e4d0aed37d-medium?w=1200&ssl=1&quality=75)
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/38cbd4594ae64b35b730607532e7afdf6b1e436e214e8-medium?w=1200&ssl=1&quality=75)
+![](https://i3.wp.com/web14.bernama.com/storage/photos/654486e25efc83f09f4daf61c608f35a6b1e38b0429a5-medium?w=1200&ssl=1&quality=75)
 
 > 原文出處：[倪可敏今考察北京雄安新区·推动马中城市规划交流合作](https://bernama.com/man/news.php?id=2647483)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有｜自動轉載整理，如有出入以原文為準
 
@@ -278,7 +278,7 @@ RelatedNews Recommended
 
 ![](https://i3.wp.com/web14.bernama.com/storage/photos/c80d46cd2f58c1e7cb51eabc565c78e46b1e4d0aed37d-medium?w=1200&ssl=1&quality=75)
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/38cbd4594ae64b35b730607532e7afdf6b1e436e214e8-medium?w=1200&ssl=1&quality=75)
+![](https://i3.wp.com/web14.bernama.com/storage/photos/654486e25efc83f09f4daf61c608f35a6b1e38b0429a5-medium?w=1200&ssl=1&quality=75)
 
 > 原文出處：[法米明日访新加坡商讨网络安全·马新印探讨社媒平台不配合挑战](https://bernama.com/man/news.php?id=2647473)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有｜自動轉載整理，如有出入以原文為準
 
@@ -308,9 +308,9 @@ RelatedNews Recommended
 
 警方申请延扣7持枪械菲籍男子 赛夫丁：援引移民法令扩大调查
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/38cbd4594ae64b35b730607532e7afdf6b1e436e214e8-medium?w=1200&ssl=1&quality=75)
-
 联邦沙巴良好关系推动发展·安华：已批准15亿临时拨款
+
+![](https://i3.wp.com/web14.bernama.com/storage/photos/654486e25efc83f09f4daf61c608f35a6b1e38b0429a5-medium?w=1200&ssl=1&quality=75)
 
 扩大柴油补贴至慈善宗教组织·安华：执法津贴增至300令吉
 
@@ -346,9 +346,9 @@ RelatedNews Recommended
 
 警方申请延扣7持枪械菲籍男子 赛夫丁：援引移民法令扩大调查
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/38cbd4594ae64b35b730607532e7afdf6b1e436e214e8-medium?w=1200&ssl=1&quality=75)
-
 联邦沙巴良好关系推动发展·安华：已批准15亿临时拨款
+
+![](https://i3.wp.com/web14.bernama.com/storage/photos/654486e25efc83f09f4daf61c608f35a6b1e38b0429a5-medium?w=1200&ssl=1&quality=75)
 
 扩大柴油补贴至慈善宗教组织·安华：执法津贴增至300令吉
 
@@ -384,9 +384,9 @@ RelatedNews Recommended
 
 警方申请延扣7持枪械菲籍男子 赛夫丁：援引移民法令扩大调查
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/38cbd4594ae64b35b730607532e7afdf6b1e436e214e8-medium?w=1200&ssl=1&quality=75)
-
 联邦沙巴良好关系推动发展·安华：已批准15亿临时拨款
+
+![](https://i3.wp.com/web14.bernama.com/storage/photos/654486e25efc83f09f4daf61c608f35a6b1e38b0429a5-medium?w=1200&ssl=1&quality=75)
 
 扩大柴油补贴至慈善宗教组织·安华：执法津贴增至300令吉
 
@@ -420,9 +420,9 @@ RelatedNews Recommended
 
 警方申请延扣7持枪械菲籍男子 赛夫丁：援引移民法令扩大调查
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/38cbd4594ae64b35b730607532e7afdf6b1e436e214e8-medium?w=1200&ssl=1&quality=75)
-
 联邦沙巴良好关系推动发展·安华：已批准15亿临时拨款
+
+![](https://i3.wp.com/web14.bernama.com/storage/photos/654486e25efc83f09f4daf61c608f35a6b1e38b0429a5-medium?w=1200&ssl=1&quality=75)
 
 扩大柴油补贴至慈善宗教组织·安华：执法津贴增至300令吉
 
@@ -456,9 +456,9 @@ RelatedNews Recommended
 
 警方申请延扣7持枪械菲籍男子 赛夫丁：援引移民法令扩大调查
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/38cbd4594ae64b35b730607532e7afdf6b1e436e214e8-medium?w=1200&ssl=1&quality=75)
-
 联邦沙巴良好关系推动发展·安华：已批准15亿临时拨款
+
+![](https://i3.wp.com/web14.bernama.com/storage/photos/654486e25efc83f09f4daf61c608f35a6b1e38b0429a5-medium?w=1200&ssl=1&quality=75)
 
 扩大柴油补贴至慈善宗教组织·安华：执法津贴增至300令吉
 
@@ -494,7 +494,7 @@ RelatedNews Recommended
 
 ![](https://i3.wp.com/web14.bernama.com/storage/photos/c80d46cd2f58c1e7cb51eabc565c78e46b1e4d0aed37d-medium?w=1200&ssl=1&quality=75)
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/38cbd4594ae64b35b730607532e7afdf6b1e436e214e8-medium?w=1200&ssl=1&quality=75)
+![](https://i3.wp.com/web14.bernama.com/storage/photos/654486e25efc83f09f4daf61c608f35a6b1e38b0429a5-medium?w=1200&ssl=1&quality=75)
 
 > 原文出處：[拉赫蒙结束访问离马](https://bernama.com/man/news.php?id=2647118)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有｜自動轉載整理，如有出入以原文為準
 
@@ -538,7 +538,7 @@ RelatedNews Recommended
 
 ![](https://i3.wp.com/web14.bernama.com/storage/photos/c80d46cd2f58c1e7cb51eabc565c78e46b1e4d0aed37d-medium?w=1200&ssl=1&quality=75)
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/38cbd4594ae64b35b730607532e7afdf6b1e436e214e8-medium?w=1200&ssl=1&quality=75)
+![](https://i3.wp.com/web14.bernama.com/storage/photos/654486e25efc83f09f4daf61c608f35a6b1e38b0429a5-medium?w=1200&ssl=1&quality=75)
 
 > 原文出處：[安华：大马支持塔吉克提议·参与工业园及贸易物流枢纽](https://bernama.com/man/news.php?id=2646783)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有｜自動轉載整理，如有出入以原文為準
 
@@ -548,7 +548,7 @@ RelatedNews Recommended
 
 *2026-12-12 09:14｜BERNAMA｜標籤：马塔加强穆斯林世界合作 · 安华：齐推动阿富汗和平【视频】、news malaysia*
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/27f7537133035338c831683bb0f420276b1b805098f92?w=1200&ssl=1&quality=75)
+![](https://web14.bernama.com/storage/photos/27f7537133035338c831683bb0f420276b1b805098f92)
 
 （布城11日马新社讯）马来西亚与塔吉克斯坦秉持坚定且有原则的共同立场，谴责以色列每日在加沙和巴勒斯坦的暴行。
 
@@ -568,7 +568,7 @@ RelatedNews Recommended
 
 ![](https://i3.wp.com/web14.bernama.com/storage/photos/c80d46cd2f58c1e7cb51eabc565c78e46b1e4d0aed37d-medium?w=1200&ssl=1&quality=75)
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/38cbd4594ae64b35b730607532e7afdf6b1e436e214e8-medium?w=1200&ssl=1&quality=75)
+![](https://i3.wp.com/web14.bernama.com/storage/photos/654486e25efc83f09f4daf61c608f35a6b1e38b0429a5-medium?w=1200&ssl=1&quality=75)
 
 > 原文出處：[马塔加强穆斯林世界合作 · 安华：齐推动阿富汗和平【视频】](https://bernama.com/man/news.php?id=2646734)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有｜自動轉載整理，如有出入以原文為準
 
@@ -602,7 +602,7 @@ RelatedNews Recommended
 
 ![](https://i3.wp.com/web14.bernama.com/storage/photos/c80d46cd2f58c1e7cb51eabc565c78e46b1e4d0aed37d-medium?w=1200&ssl=1&quality=75)
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/38cbd4594ae64b35b730607532e7afdf6b1e436e214e8-medium?w=1200&ssl=1&quality=75)
+![](https://i3.wp.com/web14.bernama.com/storage/photos/654486e25efc83f09f4daf61c608f35a6b1e38b0429a5-medium?w=1200&ssl=1&quality=75)
 
 > 原文出處：[安华拉赫蒙敲定合作方向 · 冀明上半年落实议定事项](https://bernama.com/man/news.php?id=2646733)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有｜自動轉載整理，如有出入以原文為準
 
@@ -636,6 +636,6 @@ RelatedNews Recommended
 
 ![](https://i3.wp.com/web14.bernama.com/storage/photos/c80d46cd2f58c1e7cb51eabc565c78e46b1e4d0aed37d-medium?w=1200&ssl=1&quality=75)
 
-![](https://i3.wp.com/web14.bernama.com/storage/photos/38cbd4594ae64b35b730607532e7afdf6b1e436e214e8-medium?w=1200&ssl=1&quality=75)
+![](https://i3.wp.com/web14.bernama.com/storage/photos/654486e25efc83f09f4daf61c608f35a6b1e38b0429a5-medium?w=1200&ssl=1&quality=75)
 
 > 原文出處：[安华与塔总统拉赫蒙四眼会谈 · 探讨能源矿产及数码领域合作](https://bernama.com/man/news.php?id=2646669)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有｜自動轉載整理，如有出入以原文為準

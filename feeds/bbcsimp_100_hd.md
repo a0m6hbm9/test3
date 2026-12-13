@@ -4,8 +4,6 @@
 
 中國國家主席習近平週日（12月13日）上午乘專機離開北京，赴美國邁阿密出席二十國集團（G20）領導人第二十一次峰會。這是習近平今年第二次訪美，也是中美元首今年的第四次會晤。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div><p align="center"><em>習近平和特朗普</em></p>
-
 據中國官方媒體報導，中國國家主席習近平週日（12月13日）上午乘專機離開北京，應美國總統特朗普邀請，赴美國佛羅里達州邁阿密出席二十國集團（G20）領導人第二十一次峰會。
 
 這是習近平繼9月對美國進行國事訪問之後第二次訪美，也是中美元首今年的第四次會晤。
@@ -22,13 +20,7 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 不過，卡內基國際和平基金會的分析認為，華盛頓在很大程度上把這次峰會當作「習特會」的背景板，特朗普想把成果做成展示他與習近平「良好個人關係」的舞台。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/06a1/live/d4de3760-f5fd-11f1-9cb5-3146922d28f1.jpg.webp?w=1200&ssl=1&quality=75" alt="工人們在流水線上生產車架"></div><p align="center"><em>工人們在流水線上生產車架</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0194/live/bb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。"></div><p align="center"><em>Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5ef0/live/5675be80-f54d-11f1-a3b0-edb0cfb0b68a.jpg.webp?w=1200&ssl=1&quality=75" alt="英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）"></div><p align="center"><em>英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/548b/live/3ae38450-f67d-11f1-a7ee-e9bb23496bbd.jpg.webp?w=1200&ssl=1&quality=75" alt="民眾參加集會，悼念42歲廚師梁傑財（暱稱Jacky）。他於11月25日在紐約市一個地鐵月台遭到襲擊，最終傷重不治。示威者身後豎立着一張梁傑財的照片，數名示威者手持標語牌，上面寫着「既然到了能殺人的年齡，就到了能坐牢的年齡」、「我們支持梁傑財」、「亞裔生命同樣重要」及「團結而非分裂」。"></div><p align="center"><em>民眾參加集會，悼念42歲廚師梁傑財（暱稱Jacky）。他於11月25日在紐約市一個地鐵月台遭到襲擊，最終傷重不治。示威者身後豎立着一張梁傑財的照片，數名示威者手持標語牌，上面寫着「既然到了能殺人的年齡，就到了能坐牢的年齡」、「我們支持梁傑財」、「亞裔生命同樣重要」及「團結而非分裂」。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F548b%2Flive%2F3ae38450-f67d-11f1-a7ee-e9bb23496bbd.jpg.webp&q=75" alt="民眾參加集會，悼念42歲廚師梁傑財（暱稱Jacky）。他於11月25日在紐約市一個地鐵月台遭到襲擊，最終傷重不治。示威者身後豎立着一張梁傑財的照片，數名示威者手持標語牌，上面寫着「既然到了能殺人的年齡，就到了能坐牢的年齡」、「我們支持梁傑財」、「亞裔生命同樣重要」及「團結而非分裂」。"></div><p align="center"><em>民眾參加集會，悼念42歲廚師梁傑財（暱稱Jacky）。他於11月25日在紐約市一個地鐵月台遭到襲擊，最終傷重不治。示威者身後豎立着一張梁傑財的照片，數名示威者手持標語牌，上面寫着「既然到了能殺人的年齡，就到了能坐牢的年齡」、「我們支持梁傑財」、「亞裔生命同樣重要」及「團結而非分裂」。</em></p>
 
 比宣言更早到來的懸念，是在週日的邁阿密機場。
 
@@ -40,7 +32,7 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 出席名單本身也是一種表態。克里姆林宮12月4日宣佈，普京不會親自出席，由外長拉夫羅夫率團赴美，這是他自2019年以來連續缺席G20峰會，儘管特朗普曾親自邀請。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9cb1/live/dfc192d0-f639-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="生產線上的工人"></div><p align="center"><em>生產線上的工人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9cb1%2Flive%2Fdfc192d0-f639-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="生產線上的工人"></div><p align="center"><em>生產線上的工人</em></p>
 
 相比之下，貿易議題的爭議可能已經不是懸念，因為矛盾早已公開化。
 
@@ -58,7 +50,7 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 不過，最新的動向增加了變數。《南華早報》引述消息報道，巴西擔心美方把支持關稅政策的措辭納入宣言，正考慮與中國、加拿大協調立場，甚至不排除拒絕支持宣言。換言之，最後一天給宣言拆台的，可能未必是中國。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f518/live/1f91c920-f63a-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="為汽車加油的人"></div><p align="center"><em>為汽車加油的人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff518%2Flive%2F1f91c920-f63a-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="為汽車加油的人"></div><p align="center"><em>為汽車加油的人</em></p>
 
 對G20的大多數經濟體來說，能源價格上漲在今年帶來了真切的痛感。
 
@@ -76,7 +68,7 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 但能源供應安全是東道主設定的三大主軸之一，美俄之間眼下最不缺話題的又恰恰是能源。拉夫羅夫在邁阿密與美方如何互動，可能是這次峰會需要格外關注的地方。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e4e7/live/4f90ecf0-f63a-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="黃仁勳面對國會質詢"></div><p align="center"><em>黃仁勳面對國會質詢</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe4e7%2Flive%2F4f90ecf0-f63a-11f1-a177-cdd300155b36.jpg.webp&q=75" alt="黃仁勳面對國會質詢"></div><p align="center"><em>黃仁勳面對國會質詢</em></p>
 
 人工智能是東道主議程的第三條主軸，處境與貿易恰好相反：這從某種角度來說是中美難得找到共同語言的領域。
 
@@ -100,7 +92,7 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 至少84個城市在週六（12月12日）舉行了集會，共超過100場，示威者要求追究殺害梁傑財的責任，並改善公共安全。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/548b/live/3ae38450-f67d-11f1-a7ee-e9bb23496bbd.jpg.webp?w=1200&ssl=1&quality=75" alt="民眾參加集會，悼念42歲廚師梁傑財（暱稱Jacky）。他於11月25日在紐約市一個地鐵月台遭到襲擊，最終傷重不治。示威者身後豎立着一張梁傑財的照片，數名示威者手持標語牌，上面寫着「既然到了能殺人的年齡，就到了能坐牢的年齡」、「我們支持梁傑財」、「亞裔生命同樣重要」及「團結而非分裂」。"></div><p align="center"><em>民眾參加集會，悼念42歲廚師梁傑財（暱稱Jacky）。他於11月25日在紐約市一個地鐵月台遭到襲擊，最終傷重不治。示威者身後豎立着一張梁傑財的照片，數名示威者手持標語牌，上面寫着「既然到了能殺人的年齡，就到了能坐牢的年齡」、「我們支持梁傑財」、「亞裔生命同樣重要」及「團結而非分裂」。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F548b%2Flive%2F3ae38450-f67d-11f1-a7ee-e9bb23496bbd.jpg.webp&q=75" alt="民眾參加集會，悼念42歲廚師梁傑財（暱稱Jacky）。他於11月25日在紐約市一個地鐵月台遭到襲擊，最終傷重不治。示威者身後豎立着一張梁傑財的照片，數名示威者手持標語牌，上面寫着「既然到了能殺人的年齡，就到了能坐牢的年齡」、「我們支持梁傑財」、「亞裔生命同樣重要」及「團結而非分裂」。"></div><p align="center"><em>民眾參加集會，悼念42歲廚師梁傑財（暱稱Jacky）。他於11月25日在紐約市一個地鐵月台遭到襲擊，最終傷重不治。示威者身後豎立着一張梁傑財的照片，數名示威者手持標語牌，上面寫着「既然到了能殺人的年齡，就到了能坐牢的年齡」、「我們支持梁傑財」、「亞裔生命同樣重要」及「團結而非分裂」。</em></p>
 
 週六（12月12日），數十萬人走上美國各地街頭，抗議一名中國移民廚師在紐約地鐵襲擊事件中遇害。
 
@@ -117,14 +109,6 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 她告訴當地媒體，他的親友們很慶幸能聚在一起共同哀悼，並親自向他致敬。
 
 梁傑財的家人表示，他們希望他的死亡能促進不同社群團結，而不是造成分裂。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div><p align="center"><em>習近平和特朗普</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/06a1/live/d4de3760-f5fd-11f1-9cb5-3146922d28f1.jpg.webp?w=1200&ssl=1&quality=75" alt="工人們在流水線上生產車架"></div><p align="center"><em>工人們在流水線上生產車架</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0194/live/bb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。"></div><p align="center"><em>Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5ef0/live/5675be80-f54d-11f1-a3b0-edb0cfb0b68a.jpg.webp?w=1200&ssl=1&quality=75" alt="英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）"></div><p align="center"><em>英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）</em></p>
 
 吳律師向BBC表示：「他們想傳達團結一致的訊息。」
 
@@ -152,7 +136,7 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 總統沒有提供細節，但表示「我們會在未來多年持續監視他」。
 
-![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0ps0cjj.jpg.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ps0cjj.jpg.webp&q=75)
 
 有社區組織者將12月12日定為「全美梁傑財紀念日」（National Jacky Liang Day），並舉行悼念活動和集會。此前一週，在梁傑財去世翌日，有數千人曾穿過布魯克林大橋在紐約市遊行。
 
@@ -166,7 +150,7 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 「我們無法讓梁傑財起死回生，但我們可以建立一個更安全的社區，以及一個更公平的司法制度。讓我們化悲痛為力量，化哀傷為行動，讓這場悲劇成為一個轉捩點，」他們說。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6a0c/live/306dc080-f67d-11f1-a7ee-e9bb23496bbd.jpg.webp?w=1200&ssl=1&quality=75" alt="民眾在紐約市參加「全美梁傑財紀念日」集會。人群中，一名示威者身穿印有美國國旗圖案的外套，手持一塊色彩鮮艷的標語牌，上面寫着「亞裔生命同樣重要」。"></div><p align="center"><em>民眾在紐約市參加「全美梁傑財紀念日」集會。人群中，一名示威者身穿印有美國國旗圖案的外套，手持一塊色彩鮮艷的標語牌，上面寫着「亞裔生命同樣重要」。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6a0c%2Flive%2F306dc080-f67d-11f1-a7ee-e9bb23496bbd.jpg.webp&q=75" alt="民眾在紐約市參加「全美梁傑財紀念日」集會。人群中，一名示威者身穿印有美國國旗圖案的外套，手持一塊色彩鮮艷的標語牌，上面寫着「亞裔生命同樣重要」。"></div><p align="center"><em>民眾在紐約市參加「全美梁傑財紀念日」集會。人群中，一名示威者身穿印有美國國旗圖案的外套，手持一塊色彩鮮艷的標語牌，上面寫着「亞裔生命同樣重要」。</em></p>
 
 有份出席集會的加州聯邦眾議員趙美心（Judy Chu）表示，梁傑財的生命「被奪走」。她要求當局徹底調查、全面追究責任，並為梁傑財討回公道。
 
@@ -182,11 +166,11 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 ---
 ### 中國失業問題：頂尖大學優異生申請了500份工作仍沒有回音
 
-*2026-12-13 08:16｜標籤：中國、失業、哈爾濱市、北京、就業、年輕人、經濟*
+*2026-12-13 08:16｜更新：2026-12-13 09:16｜標籤：中國、失業、哈爾濱市、北京、就業、年輕人、經濟*
 
 隨着中國經濟增長放緩，對大學畢業生來說，學歷能帶來更好生活的信念正逐漸瓦解。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a52e/live/337533c0-f633-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="小張身穿白色上衣站在戶外，肩上揹着一個黑色袋子。"></div><p align="center"><em>小張身穿白色上衣站在戶外，肩上揹着一個黑色袋子。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa52e%2Flive%2F337533c0-f633-11f1-bbc1-63997c6f5d9c.jpg.webp&q=75" alt="小張身穿白色上衣站在戶外，肩上揹着一個黑色袋子。"></div><p align="center"><em>小張身穿白色上衣站在戶外，肩上揹着一個黑色袋子。</em></p>
 
 她胃裡一陣翻騰，焦慮不安，手裡還握著家裡的一大筆積蓄、以及母親硬塞進行李的一包即食香腸，小張準備踏上一段艱難的旅程——前往中國首都求職。
 
@@ -198,21 +182,13 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 作為一名優異生，她一直按部就班，做足了所有準備。然而，去年9月的一個清晨，站在火車站的她不禁眼泛淚光，她意識到，原本的計劃已經行不通了。
 
-母親擁抱她道別，並對她說：「你是一名戰士。去讓他們看看你的本事。」
+母親擁抱她道別，並對她說：「你就是戰士，去閱兵啦，走。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d83e/live/a270fc10-f484-11f1-aca7-67635249aad1.png.webp?w=1200&ssl=1&quality=75" alt="一名身穿條紋上衣的年輕女子坐在咖啡店內，舉起手機，面帶笑容。桌上放着一杯冰凍飲品，旁邊有一個印有圖案的袋子。"></div><p align="center"><em>一名身穿條紋上衣的年輕女子坐在咖啡店內，舉起手機，面帶笑容。桌上放着一杯冰凍飲品，旁邊有一個印有圖案的袋子。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd83e%2Flive%2Fa270fc10-f484-11f1-aca7-67635249aad1.png.webp&q=75" alt="一名身穿條紋上衣的年輕女子坐在咖啡店內，舉起手機，面帶笑容。桌上放着一杯冰凍飲品，旁邊有一個印有圖案的袋子。"></div><p align="center"><em>一名身穿條紋上衣的年輕女子坐在咖啡店內，舉起手機，面帶笑容。桌上放着一杯冰凍飲品，旁邊有一個印有圖案的袋子。</em></p>
 
 那年夏天，她是約1,200萬名爭取理想工作的應屆畢業生之一。截至8月，16至24歲青年失業率達到18.9%，創下自2023年調整統計方法、將全日制大學生排除在外以來的新高。網上隨處可見畢業生求職無果的故事。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div><p align="center"><em>習近平和特朗普</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/06a1/live/d4de3760-f5fd-11f1-9cb5-3146922d28f1.jpg.webp?w=1200&ssl=1&quality=75" alt="工人們在流水線上生產車架"></div><p align="center"><em>工人們在流水線上生產車架</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0194/live/bb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。"></div><p align="center"><em>Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5ef0/live/5675be80-f54d-11f1-a3b0-edb0cfb0b68a.jpg.webp?w=1200&ssl=1&quality=75" alt="英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）"></div><p align="center"><em>英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）</em></p>
-
-小張也感受到這種挫折：「我們這一代很多人，包括我自己，都覺得生不逢時。」
+小張也感受到這種挫折：「很多同齡人都會有同感就是生不逢時，好像自己的努力再也難以撼動，已經既定成事實的，比如說貧富差距、階級差距這些。」
 
 她與上一代作比較，當時，中國憑藉製造業和出口蓬勃發展，踏入21世紀，數以百萬計人的命運因此改變。高速的增長造就了一個力爭上游的中產階級，他們的子女紛紛升讀大學。
 
@@ -224,7 +200,7 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 小張的戰役，從北京中心地帶一間沒有窗戶、每晚收費15美元的旅店房間開始。接下來四週，這將是她的住處，而她也會在這段期間尋找工作。
 
-她在與母親視像通話時移動鏡頭，讓母親看看房間的環境，並安慰母親說，自己可以暫時忍受這樣的生活。母親回答：「這裡真差。」
+她在與母親視像通話時移動鏡頭，讓母親看看房間的環境，並安慰母親說，自己可以暫時忍受這樣的生活。母親回答：「條件是真不咋的。」
 
 接下來一個月，小張申請了約100份工作。她花了好幾個小時不斷刷新應用程式，卻只見同樣的職位空缺反覆出現。
 
@@ -234,15 +210,15 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 小張知道自己正在花費家裏的積蓄，於是走進肯德基、珍珠奶茶店和咖啡店，詢問他們是否需要兼職員工，但都沒有空缺。
 
-一年前，她還希望能在「一家有名氣的公司」工作，如今這個願望已經破滅。她對一個朋友說：「只要是份像樣的工作，我就能接受。」
+一年前，她還希望能在「光鮮亮麗」的公司工作，如今這個願望已經遙不可及。她對一個朋友說：「打算找一個差不多的工作就得了，我不打算在這上面再花太多的時間了。」
 
 她並非在某個特定時刻崩潰，而是日復一日的煎熬，最終將她擊垮。
 
-「長時間住在一個陰暗、狹窄的空間裏，真的會對心理健康造成很大傷害。感覺就像一個黑洞。我不知道這樣的日子甚麼時候才會結束。」她說。
+「就是人長期住在不見光的一個小空間裡，確實是精神狀態不會太良好。有點像無底洞的這種感覺，感覺我都不知道什麼時候是個頭。」她說。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/cecc/live/913a6620-f484-11f1-aca7-67635249aad1.png.webp?w=1200&ssl=1&quality=75" alt="一名戴眼鏡、身穿灰色T恤和白色長褲的年輕女子，獨自坐在寬闊的樓梯上，一手托着下巴，另一手拿着手機。"></div><p align="center"><em>一名戴眼鏡、身穿灰色T恤和白色長褲的年輕女子，獨自坐在寬闊的樓梯上，一手托着下巴，另一手拿着手機。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fcecc%2Flive%2F913a6620-f484-11f1-aca7-67635249aad1.png.webp&q=75" alt="一名戴眼鏡、身穿灰色T恤和白色長褲的年輕女子，獨自坐在寬闊的樓梯上，一手托着下巴，另一手拿着手機。"></div><p align="center"><em>一名戴眼鏡、身穿灰色T恤和白色長褲的年輕女子，獨自坐在寬闊的樓梯上，一手托着下巴，另一手拿着手機。</em></p>
 
-接著，一股羞恥感湧了上來。她從一名的士司機口中得知，一名畢業於著名北京大學的學生也在開的士，每天賺取25美元。司機對此不以為然，用手猛拍方向盤，說：「有這樣的學歷，我輕輕鬆鬆就能找到一份高薪工作。真是的！」小張沒有作聲。
+接著，一股羞恥感湧了上來。她從一名出租車司機口中得知，一名畢業於著名北京大學的學生也在開出租車，每天賺取25美元。司機對此不以為然，用手猛拍方向盤，說：「有這樣的學歷，我輕輕鬆鬆就能找到一份高薪工作。真是的！」小張沒有作聲。
 
 最終，她收到了三份工作的錄用通知，但沒有一份理想。其中一份是實習，另一份是在一家補習公司做銷售，每個月只有兩天假期。
 
@@ -260,7 +236,7 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 考入頂尖大學仍然絕非易事，但競爭並未就此結束。在經濟環境轉型的情況下，競爭更延伸至殘酷的就業市場。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c264/live/39732070-f485-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="中國哈爾濱的景色。陽光下，船隻停泊在河岸旁，工業煙囪和高樓大廈沿着天際線綿延伸展。"></div><p align="center"><em>中國哈爾濱的景色。陽光下，船隻停泊在河岸旁，工業煙囪和高樓大廈沿着天際線綿延伸展。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc264%2Flive%2F39732070-f485-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="中國哈爾濱的景色。陽光下，船隻停泊在河岸旁，工業煙囪和高樓大廈沿着天際線綿延伸展。"></div><p align="center"><em>中國哈爾濱的景色。陽光下，船隻停泊在河岸旁，工業煙囪和高樓大廈沿着天際線綿延伸展。</em></p>
 
 正當世界驚嘆於中國機器人能做出後空翻動作之際，中國經濟也正經歷轉型，從過去生產廉價消費品轉向製造先進機械。這種轉變，加上自動化程度的日益提升，正促使市場產生變化，在這個過程中，就業機會的增長速度，已趕不上大學培育畢業生的速度。
 
@@ -276,7 +252,7 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 於是，她開始到不同工廠從事短期工作，評價工作內容、工時、住宿環境、廁所及員工餐廳的食物。去年，她與另一名畢業生小燕成立了一間中介機構，為求職者配對工廠工作。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5beb/live/91a0aa70-f623-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="小迪坐在小燕的單車後座，兩人出發與正在尋找工廠工作的客戶見面。"></div><p align="center"><em>小迪坐在小燕的單車後座，兩人出發與正在尋找工廠工作的客戶見面。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5beb%2Flive%2F91a0aa70-f623-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="小迪坐在小燕的單車後座，兩人出發與正在尋找工廠工作的客戶見面。"></div><p align="center"><em>小迪坐在小燕的單車後座，兩人出發與正在尋找工廠工作的客戶見面。</em></p>
 
 工作的種類繁多，從檢查洗衣機零件、翻新遊艇，到組裝和包裝電子產品都有。她們每天收到20至30宗查詢。如果經她們配對的求職者工作超過一個月，她們便可獲得佣金。
 
@@ -286,7 +262,7 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 她們蓬勃發展的事業，正是中國各地年輕人以各種或許連他們自己都未曾想像過的方式，在社會中尋找立足之地。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/bece/live/d55bebb0-f625-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="小迪和小燕站在她們的工作室外自拍，霓虹燈招牌上寫着：「為打工人遮風擋雨」。"></div><p align="center"><em>小迪和小燕站在她們的工作室外自拍，霓虹燈招牌上寫着：「為打工人遮風擋雨」。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fbece%2Flive%2Fd55bebb0-f625-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="小迪和小燕站在她們的工作室外自拍，霓虹燈招牌上寫着：「為打工人遮風擋雨」。"></div><p align="center"><em>小迪和小燕站在她們的工作室外自拍，霓虹燈招牌上寫着：「為打工人遮風擋雨」。</em></p>
 
 對於多年來一直以傳統辦公室工作為目標的小張來說，要適應新的現實則更加困難。
 
@@ -302,7 +278,7 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 她興奮不已。「我盼望這一刻已經很久了。我忍不住一遍又一遍地看。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d567/live/e21de110-f633-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="小張與母親在傍晚散步時自拍。"></div><p align="center"><em>小張與母親在傍晚散步時自拍。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd567%2Flive%2Fe21de110-f633-11f1-a177-cdd300155b36.jpg.webp&q=75" alt="小張與母親在傍晚散步時自拍。"></div><p align="center"><em>小張與母親在傍晚散步時自拍。</em></p>
 
 離開阿城前，小張拍下了田野上空的夕陽。她和母親曾在晚飯後到那裏散步。
 
@@ -318,7 +294,7 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 那個週末，她去了景山公園拍照——在這座昔日皇家園林裡，紅牆映襯著紫禁城，將覆蓋著白雪的金色屋頂與古老建築盡收眼底。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/aa86/live/6c70aca0-f484-11f1-aca7-67635249aad1.png.webp?w=1200&ssl=1&quality=75" alt="一名留着棕色長髮、身穿深色外套的年輕女子站在陽光明媚的戶外，面帶笑容。背景是一座石雕獅子像和一棟紅色傳統風格建築。"></div><p align="center"><em>一名留着棕色長髮、身穿深色外套的年輕女子站在陽光明媚的戶外，面帶笑容。背景是一座石雕獅子像和一棟紅色傳統風格建築。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Faa86%2Flive%2F6c70aca0-f484-11f1-aca7-67635249aad1.png.webp&q=75" alt="一名留着棕色長髮、身穿深色外套的年輕女子站在陽光明媚的戶外，面帶笑容。背景是一座石雕獅子像和一棟紅色傳統風格建築。"></div><p align="center"><em>一名留着棕色長髮、身穿深色外套的年輕女子站在陽光明媚的戶外，面帶笑容。背景是一座石雕獅子像和一棟紅色傳統風格建築。</em></p>
 
 然而，隨着時間過去，加上工作時數帶來的沉重負擔，她發現要騰出這樣的時間變得相當困難。到了週末，她幾乎已無力再做其他事，最多只能洗洗衣服、整理一下環境。
 
@@ -334,7 +310,7 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 據CNBC報道，電商巨頭阿里巴巴的員工人數在2025年減少了34%，這主要是由於其零售業務的出售。科技媒體Rest of World今年4月撰文指出：「中國科技巨頭正悄悄地縮減員工規模。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/32d2/live/dd3f59f0-f627-11f1-9a85-3b6e7eefe97a.jpg.webp?w=1200&ssl=1&quality=75" alt="2021年3月4日，位於中國北京的百度總部，一名員工坐在一幅展示百度Apollo自動駕駛平台的牆面壁畫前。"></div><p align="center"><em>2021年3月4日，位於中國北京的百度總部，一名員工坐在一幅展示百度Apollo自動駕駛平台的牆面壁畫前。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F32d2%2Flive%2Fdd3f59f0-f627-11f1-9a85-3b6e7eefe97a.jpg.webp&q=75" alt="2021年3月4日，位於中國北京的百度總部，一名員工坐在一幅展示百度Apollo自動駕駛平台的牆面壁畫前。"></div><p align="center"><em>2021年3月4日，位於中國北京的百度總部，一名員工坐在一幅展示百度Apollo自動駕駛平台的牆面壁畫前。</em></p>
 
 一個細雨綿綿的秋日，小張趁大部分同事不在時收拾個人物品，以免場面尷尬。
 
@@ -348,7 +324,7 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 幾個月過去，她一直在旅行——到了天津和北戴河——也嘗試了包括瑜伽在內的新事物。她說，希望以後能更加照顧自己。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4dd5/live/974f5700-f628-11f1-9a85-3b6e7eefe97a.png.webp?w=1200&ssl=1&quality=75" alt="小張最近到北戴河遊覽，坐在海灘旁的一道磚牆上。"></div><p align="center"><em>小張最近到北戴河遊覽，坐在海灘旁的一道磚牆上。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4dd5%2Flive%2F974f5700-f628-11f1-9a85-3b6e7eefe97a.png.webp&q=75" alt="小張最近到北戴河遊覽，坐在海灘旁的一道磚牆上。"></div><p align="center"><em>小張最近到北戴河遊覽，坐在海灘旁的一道磚牆上。</em></p>
 
 圖像來源， Courtesy Xiao Zhang
 
@@ -356,7 +332,7 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 「我正在學習放慢腳步。我無法改變時間的洪流，唯一能做的，就是讓自己每一天的生活都過得好一點。」
 
-![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0psgp6d.jpg.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0psgp6d.jpg.webp&q=75)
 
 補充報導：《BBC之眼》調查組布里奇特·溫（Bridget Wing）、馬一（Yi Ma）
 
@@ -369,8 +345,6 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 ### 中國汽車正在全球取代日本車嗎？相似的劇本，迥異的時代
 
 *2026-12-13 05:02｜標籤：汽車工業、中國、日本、關稅、比亞迪汽車*
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/06a1/live/d4de3760-f5fd-11f1-9cb5-3146922d28f1.jpg.webp?w=1200&ssl=1&quality=75" alt="工人們在流水線上生產車架"></div><p align="center"><em>工人們在流水線上生產車架</em></p>
 
 上世紀七八十年代，日本小型車大量駛入美國市場。底特律的工人在街頭砸毀豐田汽車，華盛頓向東京施壓，要求限制出口。日本車企隨後轉身，把工廠建到了美國中西部。
 
@@ -386,13 +360,7 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 中國乘聯會數據顯示，9月日系品牌在華零售17.2萬輛，同比下跌33.5%。產量的收縮更為劇烈：《日經中文網》統計，今年4至9月，日本四大車企在華產量約102萬輛，較2020年巔峰時期萎縮超過六成。到11月，日系零售份額進一步滑落至9.2%。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div><p align="center"><em>習近平和特朗普</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0194/live/bb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。"></div><p align="center"><em>Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5ef0/live/5675be80-f54d-11f1-a3b0-edb0cfb0b68a.jpg.webp?w=1200&ssl=1&quality=75" alt="英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）"></div><p align="center"><em>英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/548b/live/3ae38450-f67d-11f1-a7ee-e9bb23496bbd.jpg.webp?w=1200&ssl=1&quality=75" alt="民眾參加集會，悼念42歲廚師梁傑財（暱稱Jacky）。他於11月25日在紐約市一個地鐵月台遭到襲擊，最終傷重不治。示威者身後豎立着一張梁傑財的照片，數名示威者手持標語牌，上面寫着「既然到了能殺人的年齡，就到了能坐牢的年齡」、「我們支持梁傑財」、「亞裔生命同樣重要」及「團結而非分裂」。"></div><p align="center"><em>民眾參加集會，悼念42歲廚師梁傑財（暱稱Jacky）。他於11月25日在紐約市一個地鐵月台遭到襲擊，最終傷重不治。示威者身後豎立着一張梁傑財的照片，數名示威者手持標語牌，上面寫着「既然到了能殺人的年齡，就到了能坐牢的年齡」、「我們支持梁傑財」、「亞裔生命同樣重要」及「團結而非分裂」。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F548b%2Flive%2F3ae38450-f67d-11f1-a7ee-e9bb23496bbd.jpg.webp&q=75" alt="民眾參加集會，悼念42歲廚師梁傑財（暱稱Jacky）。他於11月25日在紐約市一個地鐵月台遭到襲擊，最終傷重不治。示威者身後豎立着一張梁傑財的照片，數名示威者手持標語牌，上面寫着「既然到了能殺人的年齡，就到了能坐牢的年齡」、「我們支持梁傑財」、「亞裔生命同樣重要」及「團結而非分裂」。"></div><p align="center"><em>民眾參加集會，悼念42歲廚師梁傑財（暱稱Jacky）。他於11月25日在紐約市一個地鐵月台遭到襲擊，最終傷重不治。示威者身後豎立着一張梁傑財的照片，數名示威者手持標語牌，上面寫着「既然到了能殺人的年齡，就到了能坐牢的年齡」、「我們支持梁傑財」、「亞裔生命同樣重要」及「團結而非分裂」。</em></p>
 
 東南亞是中國車滲透最快的區域。Mobility Global的數據顯示，在泰國，日系份額一年內下降8個百分點至56%，中國品牌上升11個百分點至32%；泰國的電動車市場，七成以上已被中國品牌佔據。印尼和菲律賓的中日份額差距，也分別收窄了16和7個百分點。
 
@@ -402,7 +370,7 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 他提到一個數字：2025年日本本土純電銷量佔比仍低於3%。在他看來，中國品牌正透過純電、混動車型，加上本地建廠，加速繞過市場與關稅壁壘。歐洲第三季的反超，正是這套邏輯的最新註腳。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/72ca/live/074a31f0-f5fd-11f1-9cb5-3146922d28f1.jpg.webp?w=1200&ssl=1&quality=75" alt="日本愛知縣豐田市，豐田汽車公司員工正在該公司高岡工廠（Takaoka Plant）的組裝線上作業。"></div><p align="center"><em>日本愛知縣豐田市，豐田汽車公司員工正在該公司高岡工廠（Takaoka Plant）的組裝線上作業。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F72ca%2Flive%2F074a31f0-f5fd-11f1-9cb5-3146922d28f1.jpg.webp&q=75" alt="日本愛知縣豐田市，豐田汽車公司員工正在該公司高岡工廠（Takaoka Plant）的組裝線上作業。"></div><p align="center"><em>日本愛知縣豐田市，豐田汽車公司員工正在該公司高岡工廠（Takaoka Plant）的組裝線上作業。</em></p>
 
 亞洲汽車力量的崛起，總會驚動歐美市場。無論當年的日本，還是今日的中國，遭遇的都是同樣的警惕與貿易反制。
 
@@ -416,7 +384,7 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 「歐美車企當年只需學習精益生產即可自我革新，如今卻必須透過合資或共享供應鏈，借助中國車企的新電動車生態圈，才能維持競爭力。」他進一步指出，這是當年的豐田不曾擁有的籌碼。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/038d/live/9642b080-f5fd-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="遠處一艘巨大的貨輪，近處整齊排列的汽車"></div><p align="center"><em>遠處一艘巨大的貨輪，近處整齊排列的汽車</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F038d%2Flive%2F9642b080-f5fd-11f1-a177-cdd300155b36.jpg.webp&q=75" alt="遠處一艘巨大的貨輪，近處整齊排列的汽車"></div><p align="center"><em>遠處一艘巨大的貨輪，近處整齊排列的汽車</em></p>
 
 當年美日摩擦的議題只有產業和就業，今天則多了一個日本不曾面對的維度：國家安全。
 
@@ -444,7 +412,7 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 案發後，前往悼念的人群中有中國留學生和在日華人，但他們也成為網絡謾罵的目標，有人甚至不敢在外說中文。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d3b5/live/ba42c130-f528-11f1-8db4-1dd05332343c.jpg.webp?w=1200&ssl=1&quality=75" alt="2026年12月1日早上，列車駛經池袋車站。"></div><p align="center"><em>2026年12月1日早上，列車駛經池袋車站。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd3b5%2Flive%2Fba42c130-f528-11f1-8db4-1dd05332343c.jpg.webp&q=75" alt="2026年12月1日早上，列車駛經池袋車站。"></div><p align="center"><em>2026年12月1日早上，列車駛經池袋車站。</em></p>
 
 圖像來源， AFP via Getty Images
 
@@ -462,19 +430,11 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 而身在日本的華人，也擔憂事件後的排外氣氛，有人提醒外出時要避免「說中文」。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1f32/live/ad73dd10-f526-11f1-a177-cdd300155b36.png.webp?w=1200&ssl=1&quality=75" alt="洸希"></div><p align="center"><em>洸希</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1f32%2Flive%2Fad73dd10-f526-11f1-a177-cdd300155b36.png.webp&q=75" alt="洸希"></div><p align="center"><em>洸希</em></p>
 
 圖像來源， BBC News Chinese
 
 事發後，不少日本民眾到車站外悼念和獻花，當中也有中國留學生和在日華人。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div><p align="center"><em>習近平和特朗普</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/06a1/live/d4de3760-f5fd-11f1-9cb5-3146922d28f1.jpg.webp?w=1200&ssl=1&quality=75" alt="工人們在流水線上生產車架"></div><p align="center"><em>工人們在流水線上生產車架</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0194/live/bb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。"></div><p align="center"><em>Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5ef0/live/5675be80-f54d-11f1-a3b0-edb0cfb0b68a.jpg.webp?w=1200&ssl=1&quality=75" alt="英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）"></div><p align="center"><em>英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）</em></p>
 
 在東京就讀語言學校的中國留學生小李是其中一位，他說看到新聞報導後他感到非常難過。「她跟我的年紀是一樣的，都是19歲。」小李告訴BBC中文。
 
@@ -486,7 +446,7 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 他有預感，自己會因為中國人的身份而被罵。
 
-![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0psgpb6.jpg.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0psgpb6.jpg.webp&q=75)
 
 不久之後，洸希就在社交平台上，看到自己的訪問被截圖及傳播，有人以日語寫下：「原來像這種會哭的中國人也存在」，伴隨著一連串的網民評論，有人說「這是裝的」、「這是演的」、甚至質疑他是演員。
 
@@ -506,7 +466,7 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 「我本來以為基本上都是中國留學生來，但人數比我想像中要多。」海月說，集會歷時約三個多小時，現場氣氛大致平靜，也有著哀傷的感覺，期間有不少日本人嘗試了解，這讓她感到意外。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/002d/live/e1ebded0-f526-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="馬喰町站外放上了民眾的獻花"></div><p align="center"><em>馬喰町站外放上了民眾的獻花</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F002d%2Flive%2Fe1ebded0-f526-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="馬喰町站外放上了民眾的獻花"></div><p align="center"><em>馬喰町站外放上了民眾的獻花</em></p>
 
 另一方面，事件也引發了「女性殺害」（femicide）的討論。
 
@@ -532,7 +492,7 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 她接受BBC中文採訪時表示，不管是來自哪個地方的人，最重要的是行為舉止、以及有否尊重日本的文化。UHoai Chhoa擔心，「如果有一些人可能覺得，我只要貼上這個貼紙，那就沒有問題了」，那會忽略了最重要的事情。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3a12/live/24df0000-f527-11f1-a11e-7d1d67700488.png.webp?w=1200&ssl=1&quality=75" alt="UHoai Chhoa"></div><p align="center"><em>UHoai Chhoa</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3a12%2Flive%2F24df0000-f527-11f1-a11e-7d1d67700488.png.webp&q=75" alt="UHoai Chhoa"></div><p align="center"><em>UHoai Chhoa</em></p>
 
 圖像來源， BBC News Chinese
 
@@ -550,7 +510,7 @@ UHoai Chhoa也有點擔心，之後會否再發生針對中國人的暴力事件
 
 日本東京都知事小池百合子在談及案件時稱，中國「從早到晚都在播放抗日電影」。對此，毛寧回應指中方對悲劇表示遺憾，並稱中國沒有所謂的「仇日教育」。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8c28/live/044ee0a0-f56b-11f1-9d6e-911d62292df9.jpg.webp?w=1200&ssl=1&quality=75" alt="2025年10月31日，在APEC峰會上，中國國家主席習近平（右）與日本首相高市早苗（左）握手。"></div><p align="center"><em>2025年10月31日，在APEC峰會上，中國國家主席習近平（右）與日本首相高市早苗（左）握手。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8c28%2Flive%2F044ee0a0-f56b-11f1-9d6e-911d62292df9.jpg.webp&q=75" alt="2025年10月31日，在APEC峰會上，中國國家主席習近平（右）與日本首相高市早苗（左）握手。"></div><p align="center"><em>2025年10月31日，在APEC峰會上，中國國家主席習近平（右）與日本首相高市早苗（左）握手。</em></p>
 
 圖像來源， AFP via Getty Images
 
@@ -574,7 +534,7 @@ UHoai Chhoa也有點擔心，之後會否再發生針對中國人的暴力事件
 
 亞洲協會在發給BBC中文的分析中預計，2027年中國增長目標將定在4.5%左右；北京將維持大體支持性的財政和貨幣立場，但財政赤字不會大幅擴張。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6847/live/6c8c22d0-f553-11f1-a3b0-edb0cfb0b68a.jpg.webp?w=1200&ssl=1&quality=75" alt="2026年12月1日，市民在長寧區虹橋南豐城內購物（中新社圖片）"></div><p align="center"><em>2026年12月1日，市民在長寧區虹橋南豐城內購物（中新社圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6847%2Flive%2F6c8c22d0-f553-11f1-a3b0-edb0cfb0b68a.jpg.webp&q=75" alt="2026年12月1日，市民在長寧區虹橋南豐城內購物（中新社圖片）"></div><p align="center"><em>2026年12月1日，市民在長寧區虹橋南豐城內購物（中新社圖片）</em></p>
 
 圖像來源， China News Service
 
@@ -586,7 +546,7 @@ UHoai Chhoa也有點擔心，之後會否再發生針對中國人的暴力事件
 
 從政策措辭的細微增減，到內需、就業和增長目標之間的取捨，這份通稿釋放了哪些值得關注的信號？
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7e1d/live/df1fa600-f553-11f1-a3b0-edb0cfb0b68a.jpg.webp?w=1200&ssl=1&quality=75" alt="上海世界人工智能大會（WAIC）上一位女士在一處 AI 人形機器人展覽攤位坐在沙發上端詳一台機器人（17/7/2026）"></div><p align="center"><em>上海世界人工智能大會（WAIC）上一位女士在一處 AI 人形機器人展覽攤位坐在沙發上端詳一台機器人（17/7/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7e1d%2Flive%2Fdf1fa600-f553-11f1-a3b0-edb0cfb0b68a.jpg.webp&q=75" alt="上海世界人工智能大會（WAIC）上一位女士在一處 AI 人形機器人展覽攤位坐在沙發上端詳一台機器人（17/7/2026）"></div><p align="center"><em>上海世界人工智能大會（WAIC）上一位女士在一處 AI 人形機器人展覽攤位坐在沙發上端詳一台機器人（17/7/2026）</em></p>
 
 對比去年會議的通稿文本，宏觀政策的措辭有幾處微調。2025年通稿的表述是「實施更加積極有為的宏觀政策」，今年刪去「更加」，變為「實施積極有為的宏觀政策」。
 
@@ -596,21 +556,13 @@ UHoai Chhoa也有點擔心，之後會否再發生針對中國人的暴力事件
 
 穆迪評級副總裁李秀軍、高級副總裁阿努什卡·沙阿（Anushka Shah）向BBC中文表示，北京在2026年水平之上加大財政擴張的意願較為有限，而化解地方政府債務風險、確保融資平台按時退出並優化完善相關金融支持政策的決心依然不變。隨著通過債務置換化解地方政府債務的工作接近完成，更多資源有望投向投資、民營經濟以及社會保障等重點領域。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div><p align="center"><em>習近平和特朗普</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/06a1/live/d4de3760-f5fd-11f1-9cb5-3146922d28f1.jpg.webp?w=1200&ssl=1&quality=75" alt="工人們在流水線上生產車架"></div><p align="center"><em>工人們在流水線上生產車架</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0194/live/bb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。"></div><p align="center"><em>Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5ef0/live/5675be80-f54d-11f1-a3b0-edb0cfb0b68a.jpg.webp?w=1200&ssl=1&quality=75" alt="英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）"></div><p align="center"><em>英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）</em></p>
-
 人工智能正日益成為一個跨領域政策議題，同時牽動產業競爭力、就業和安全治理三條線。AI在今年通稿中三度出現：「人工智能+」行動、AI對就業的影響，以及AI治理和風險防範處置體系。相比之下，2025年通稿出現過兩次，2024年一次。
 
 通稿還提出「做好超強厄爾尼諾（El Niño；聖嬰現象）應對」和「做好農資保供穩價」，顯示北京對氣候和供給風險的關注正在上升。
 
 值得一提的是，關於AI監管的內容去年出現在聚焦創新的部分，今年則跟厄爾尼諾一起出現在「統籌發展和安全」的部分。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f339/live/7f8751e0-a790-11f1-9bb7-af8e8fd3d806.jpg.webp?w=1200&ssl=1&quality=75" alt="2026年8月9日，上海市長寧區紫雲路聯建新村，受颱風白海豚影響，上海普降大雨，市民涉水行走（中新社圖片）"></div><p align="center"><em>2026年8月9日，上海市長寧區紫雲路聯建新村，受颱風白海豚影響，上海普降大雨，市民涉水行走（中新社圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff339%2Flive%2F7f8751e0-a790-11f1-9bb7-af8e8fd3d806.jpg.webp&q=75" alt="2026年8月9日，上海市長寧區紫雲路聯建新村，受颱風白海豚影響，上海普降大雨，市民涉水行走（中新社圖片）"></div><p align="center"><em>2026年8月9日，上海市長寧區紫雲路聯建新村，受颱風白海豚影響，上海普降大雨，市民涉水行走（中新社圖片）</em></p>
 
 圖像來源， China News Service
 
@@ -618,7 +570,7 @@ UHoai Chhoa也有點擔心，之後會否再發生針對中國人的暴力事件
 
 新加坡國立大學東亞研究所客座高級研究員郝福滿（Bert Hofman）在社交媒體上評論稱，對於那些把希望寄託在中國內需上的人來說，內需（又一次）排在第一位；但今年的文本有一個明確變化，它與政策工具掛鉤：「制定實施以高質量發展促進居民增收的政策措施」「優化財政金融協同促內需政策」。第五項任務還承諾，維護社會公平，提高勞動報酬和居民收入這「兩個比重」。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5a3e/live/fab32090-f553-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="北京某連鎖服裝店店員整理打折促銷的夾克（18/10/2026）"></div><p align="center"><em>北京某連鎖服裝店店員整理打折促銷的夾克（18/10/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5a3e%2Flive%2Ffab32090-f553-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="北京某連鎖服裝店店員整理打折促銷的夾克（18/10/2026）"></div><p align="center"><em>北京某連鎖服裝店店員整理打折促銷的夾克（18/10/2026）</em></p>
 
 亞洲協會政策研究所（Asia Society Policy Institute）中國分析中心在其發給BBC中文的郵件中指出，更根本的問題在於，中國的消費問題靠刺激解決不了，短期內也不可能真正有解，因為它觸及收入、資本和政治資源再分配的核心。曾是關鍵融資渠道的房地產下行，削弱了居民資產負債表，也讓地方政府失去了提供公共服務的收入來源，而恰恰是這些公共服務才能讓居民更敢花錢。這使問題雪上加霜，房地產危機的化解需要數年時間，是一個剛性約束。
 
@@ -626,7 +578,7 @@ UHoai Chhoa也有點擔心，之後會否再發生針對中國人的暴力事件
 
 不過，北京似乎也在嘗試對症下藥。為解決官員任期與政績考核時限之間的錯配，國務院辦公廳今年4月印發《關於深化投資審批制度改革的意見》，這是投資領域首個對政府投資項目決策建立終身負責制的政策。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a7c6/live/6ba21b80-f554-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="2026年11月20日，在貴州省遵義市新蒲新區的一家樂器配件研發、製造企業車間內，工人們正開足馬力生產訂單產品（中新社圖片）"></div><p align="center"><em>2026年11月20日，在貴州省遵義市新蒲新區的一家樂器配件研發、製造企業車間內，工人們正開足馬力生產訂單產品（中新社圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa7c6%2Flive%2F6ba21b80-f554-11f1-a177-cdd300155b36.jpg.webp&q=75" alt="2026年11月20日，在貴州省遵義市新蒲新區的一家樂器配件研發、製造企業車間內，工人們正開足馬力生產訂單產品（中新社圖片）"></div><p align="center"><em>2026年11月20日，在貴州省遵義市新蒲新區的一家樂器配件研發、製造企業車間內，工人們正開足馬力生產訂單產品（中新社圖片）</em></p>
 
 圖像來源， China News Service
 
@@ -642,7 +594,7 @@ UHoai Chhoa也有點擔心，之後會否再發生針對中國人的暴力事件
 
 「綜合來看，這些信號指向對需求和就業的擔憂上升，但對技術升級的投入並未動搖。12月7日的政治局會議把就業優先戰略提到了與擴大內需同等的高度，並要求主動適應引領新一輪科技革命。資源配置不太可能出現重大轉向。」該分析稱。
 
-![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0p4g2q7.jpg.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0p4g2q7.jpg.webp&q=75)
 
 今年的增長目標是4.5%至5%的區間。習近平11月在廣東中山考察時強調要實現今年主要目標，12月4日在黨外人士座談會上亦重申目標可以實現。
 
@@ -662,8 +614,6 @@ UHoai Chhoa也有點擔心，之後會否再發生針對中國人的暴力事件
 
 人工智能代理能協助用戶「辦事」，但科技專家警告，免費的應用背後有代價，大量個資或會被科技公司利用。「你覺得Meta和Muse會做慈善嗎？大家要醒一醒，不要只顧著使用，你使用會貢獻很多資料。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0194/live/bb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。"></div><p align="center"><em>Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。</em></p>
-
 美國科技公司Meta近日於香港、台灣推出名為「Muse」的人工智能代理（AI agent），迅速登上兩地的蘋果App Store免費應用程式排行榜首位。
 
 有別於只會「問答」的聊天機器人，人工智能代理能協助用戶「辦事」，自動處理格價、訂票、電郵等生活事務。但科技專家警告，免費的應用背後有代價，大量個人資料或會被科技公司利用。
@@ -674,7 +624,7 @@ UHoai Chhoa也有點擔心，之後會否再發生針對中國人的暴力事件
 
 Muse有什麼功能？用戶如何減少資安風險？哪些關鍵步驟應由「人類把關」？BBC中文請專家逐一分析。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d83a/live/d7eedf90-f549-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="Muse"></div><p align="center"><em>Muse</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd83a%2Flive%2Fd7eedf90-f549-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="Muse"></div><p align="center"><em>Muse</em></p>
 
 Muse是一款人工智能代理，根據官網簡介，用戶可為Muse設定目標或任務，讓工具自行處理生活事務。
 
@@ -682,19 +632,13 @@ Muse今年9月在美國率先推出，隨後10月底在英國推出，歐盟27�
 
 台灣和香港在12月10日開放使用。而中國大陸、澳門仍未開放使用。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div><p align="center"><em>習近平和特朗普</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/06a1/live/d4de3760-f5fd-11f1-9cb5-3146922d28f1.jpg.webp?w=1200&ssl=1&quality=75" alt="工人們在流水線上生產車架"></div><p align="center"><em>工人們在流水線上生產車架</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5ef0/live/5675be80-f54d-11f1-a3b0-edb0cfb0b68a.jpg.webp?w=1200&ssl=1&quality=75" alt="英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）"></div><p align="center"><em>英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/548b/live/3ae38450-f67d-11f1-a7ee-e9bb23496bbd.jpg.webp?w=1200&ssl=1&quality=75" alt="民眾參加集會，悼念42歲廚師梁傑財（暱稱Jacky）。他於11月25日在紐約市一個地鐵月台遭到襲擊，最終傷重不治。示威者身後豎立着一張梁傑財的照片，數名示威者手持標語牌，上面寫着「既然到了能殺人的年齡，就到了能坐牢的年齡」、「我們支持梁傑財」、「亞裔生命同樣重要」及「團結而非分裂」。"></div><p align="center"><em>民眾參加集會，悼念42歲廚師梁傑財（暱稱Jacky）。他於11月25日在紐約市一個地鐵月台遭到襲擊，最終傷重不治。示威者身後豎立着一張梁傑財的照片，數名示威者手持標語牌，上面寫着「既然到了能殺人的年齡，就到了能坐牢的年齡」、「我們支持梁傑財」、「亞裔生命同樣重要」及「團結而非分裂」。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F548b%2Flive%2F3ae38450-f67d-11f1-a7ee-e9bb23496bbd.jpg.webp&q=75" alt="民眾參加集會，悼念42歲廚師梁傑財（暱稱Jacky）。他於11月25日在紐約市一個地鐵月台遭到襲擊，最終傷重不治。示威者身後豎立着一張梁傑財的照片，數名示威者手持標語牌，上面寫着「既然到了能殺人的年齡，就到了能坐牢的年齡」、「我們支持梁傑財」、「亞裔生命同樣重要」及「團結而非分裂」。"></div><p align="center"><em>民眾參加集會，悼念42歲廚師梁傑財（暱稱Jacky）。他於11月25日在紐約市一個地鐵月台遭到襲擊，最終傷重不治。示威者身後豎立着一張梁傑財的照片，數名示威者手持標語牌，上面寫着「既然到了能殺人的年齡，就到了能坐牢的年齡」、「我們支持梁傑財」、「亞裔生命同樣重要」及「團結而非分裂」。</em></p>
 
 香港資訊科技商會榮譽會長方保僑向BBC中文表示，人工智能代理可以理解為「一位能夠代辦事情的數碼助手」，它與一般聊天機械人不同，不只回答問題或提供建議，更能在取得用戶同意後理解目標、拆解步驟、調用不同工具，並代為完成任務。
 
 「例如用戶只需說出想預訂餐廳、整理電郵或規劃行程，它便會在背後查資料、比較選擇、跟進進度，並在關鍵步驟向用戶確認。這種由『問答』走向『辦事』的轉變，正是AI變得更實用的重要一步。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/08e9/live/f6d3eb90-f548-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="台灣與香港同日開放使用Muse，圖為台北西門町商圈，行人一邊過馬路一邊查看手機。"></div><p align="center"><em>台灣與香港同日開放使用Muse，圖為台北西門町商圈，行人一邊過馬路一邊查看手機。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F08e9%2Flive%2Ff6d3eb90-f548-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="台灣與香港同日開放使用Muse，圖為台北西門町商圈，行人一邊過馬路一邊查看手機。"></div><p align="center"><em>台灣與香港同日開放使用Muse，圖為台北西門町商圈，行人一邊過馬路一邊查看手機。</em></p>
 
 根據台灣和香港媒體報導，Muse在兩地開放下載後，迅速成為蘋果App Store免費應用程式排行榜首位，社交媒體掀起如何使用Muse的討論。
 
@@ -706,7 +650,7 @@ Muse今年9月在美國率先推出，隨後10月底在英國推出，歐盟27�
 
 台灣媒體 引述電子產品達人廖阿輝表示，Muse免費使用額度相當大方，一般民眾的日常需求幾乎不必額外付費，但最大遺憾是Muse未有支援連接台灣民眾最常使用的通訊軟件LINE。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/de1f/live/14afcf80-f549-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="人工智能代理Muse最早9月在美國率先推出，圖為美國加州舊金山Muse的數位廣告螢幕。"></div><p align="center"><em>人工智能代理Muse最早9月在美國率先推出，圖為美國加州舊金山Muse的數位廣告螢幕。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fde1f%2Flive%2F14afcf80-f549-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="人工智能代理Muse最早9月在美國率先推出，圖為美國加州舊金山Muse的數位廣告螢幕。"></div><p align="center"><em>人工智能代理Muse最早9月在美國率先推出，圖為美國加州舊金山Muse的數位廣告螢幕。</em></p>
 
 香港專家賴灼東提醒，免費使用Muse的代價可能是交出用戶資料，協助Meta訓練AI。
 
@@ -726,7 +670,7 @@ Meta官網表示，啟用機密虛擬機器後，Muse無法看到用戶與Muse�
 
 另一個風險是冒牌應用程式，香港《明報》報道指出，平台上出現仿冒應用程式「Muse：AI個人助理」，下載熱度僅次於官方版本；另有釣魚廣告吸引網民下載仿冒App。方保僑提醒，用戶只應從官方應用程式商店下載正版應用程式。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5f51/live/297642f0-f549-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="香港在12月10日可以下載使用Muse，圖為2026年萬聖節有港人穿上印有熱門聊天機器人標誌的服裝。"></div><p align="center"><em>香港在12月10日可以下載使用Muse，圖為2026年萬聖節有港人穿上印有熱門聊天機器人標誌的服裝。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5f51%2Flive%2F297642f0-f549-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="香港在12月10日可以下載使用Muse，圖為2026年萬聖節有港人穿上印有熱門聊天機器人標誌的服裝。"></div><p align="center"><em>香港在12月10日可以下載使用Muse，圖為2026年萬聖節有港人穿上印有熱門聊天機器人標誌的服裝。</em></p>
 
 Muse並非首款人工智能代理，去年11月俗稱「龍蝦」的人工智能助理程式OpenClaw推出後，在幾個月內風靡全球，中國騰訊、百度等巨頭入局，接連舉辦免費安裝活動。
 
@@ -742,7 +686,7 @@ Muse並非首款人工智能代理，去年11月俗稱「龍蝦」的人工智�
 
 他指出，「人類把關」是業界的發展方向，「AI可代辦繁瑣步驟，但在付款、發送重要訊息或更改重要設定等關鍵時刻，仍需由人確認。只要用戶保持適度警覺，平台持續加強透明度與保障，AI Agent便能在安全框架下發揮更大價值。」
 
-![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pb8d58.jpg.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pb8d58.jpg.webp&q=75)
 
 人工智能代理興起，也成為大國在AI競賽其中一環。
 
@@ -766,7 +710,7 @@ Muse並非首款人工智能代理，去年11月俗稱「龍蝦」的人工智�
 
 這名處於此次資料外洩事件核心的安全研究員表示，他揭露了六個國家出入境與移民管理系統中的漏洞，這些漏洞讓他能夠存取數百萬本護照和簽證資料。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0e93/live/0f7f2660-f561-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="一名英屬查戈斯群島社群成員手持英國護照，在英國倫敦高等法院外等待法院禁制令的裁決結果（22/5/2025）"></div><p align="center"><em>一名英屬查戈斯群島社群成員手持英國護照，在英國倫敦高等法院外等待法院禁制令的裁決結果（22/5/2025）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0e93%2Flive%2F0f7f2660-f561-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="一名英屬查戈斯群島社群成員手持英國護照，在英國倫敦高等法院外等待法院禁制令的裁決結果（22/5/2025）"></div><p align="center"><em>一名英屬查戈斯群島社群成員手持英國護照，在英國倫敦高等法院外等待法院禁制令的裁決結果（22/5/2025）</em></p>
 
 一名美國安全研究員在網上發布了一些照片，顯示似乎是屬於知名人士、經過遮蓋處理的護照，這其中包括英國薩塞克斯公爵哈里王子及公爵夫人梅根（Prince Harry and Meghan, Duke and Duchess of Sussex）。
 
@@ -782,13 +726,7 @@ Muse並非首款人工智能代理，去年11月俗稱「龍蝦」的人工智�
 
 他在BBC廣播電台第四台晨間新聞節目《今日》（Today, BBC Radio 4）中表示，他能夠利用這些漏洞存取資料，在某些情況下甚至能夠批准或拒絕簽證申請，而這類攻擊可能暴露出「對全球旅行更廣泛的影響」。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div><p align="center"><em>習近平和特朗普</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/06a1/live/d4de3760-f5fd-11f1-9cb5-3146922d28f1.jpg.webp?w=1200&ssl=1&quality=75" alt="工人們在流水線上生產車架"></div><p align="center"><em>工人們在流水線上生產車架</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0194/live/bb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。"></div><p align="center"><em>Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/548b/live/3ae38450-f67d-11f1-a7ee-e9bb23496bbd.jpg.webp?w=1200&ssl=1&quality=75" alt="民眾參加集會，悼念42歲廚師梁傑財（暱稱Jacky）。他於11月25日在紐約市一個地鐵月台遭到襲擊，最終傷重不治。示威者身後豎立着一張梁傑財的照片，數名示威者手持標語牌，上面寫着「既然到了能殺人的年齡，就到了能坐牢的年齡」、「我們支持梁傑財」、「亞裔生命同樣重要」及「團結而非分裂」。"></div><p align="center"><em>民眾參加集會，悼念42歲廚師梁傑財（暱稱Jacky）。他於11月25日在紐約市一個地鐵月台遭到襲擊，最終傷重不治。示威者身後豎立着一張梁傑財的照片，數名示威者手持標語牌，上面寫着「既然到了能殺人的年齡，就到了能坐牢的年齡」、「我們支持梁傑財」、「亞裔生命同樣重要」及「團結而非分裂」。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F548b%2Flive%2F3ae38450-f67d-11f1-a7ee-e9bb23496bbd.jpg.webp&q=75" alt="民眾參加集會，悼念42歲廚師梁傑財（暱稱Jacky）。他於11月25日在紐約市一個地鐵月台遭到襲擊，最終傷重不治。示威者身後豎立着一張梁傑財的照片，數名示威者手持標語牌，上面寫着「既然到了能殺人的年齡，就到了能坐牢的年齡」、「我們支持梁傑財」、「亞裔生命同樣重要」及「團結而非分裂」。"></div><p align="center"><em>民眾參加集會，悼念42歲廚師梁傑財（暱稱Jacky）。他於11月25日在紐約市一個地鐵月台遭到襲擊，最終傷重不治。示威者身後豎立着一張梁傑財的照片，數名示威者手持標語牌，上面寫着「既然到了能殺人的年齡，就到了能坐牢的年齡」、「我們支持梁傑財」、「亞裔生命同樣重要」及「團結而非分裂」。</em></p>
 
 他補充說，這項研究歷時數月，而且「完全是手動進行，使用傳統工具和技術」。
 
@@ -796,9 +734,9 @@ Muse並非首款人工智能代理，去年11月俗稱「龍蝦」的人工智�
 
 茲維爾補充說，他能夠透過尼日利亞出入境管理系統取得英國知名人士的護照資料。隨後，他在星期四於倫敦舉行的歐洲黑帽大會（Black Hat Europe）安全會議發表演講之前，將這些經過遮蓋處理的護照圖片發布在自己的網誌上。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9754/live/09e52db0-f3c4-11f1-a11e-7d1d67700488.png.webp?w=1200&ssl=1&quality=75" alt="水平分隔線"></div><p align="center"><em>水平分隔線</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9754%2Flive%2F09e52db0-f3c4-11f1-a11e-7d1d67700488.png.webp&q=75" alt="水平分隔線"></div><p align="center"><em>水平分隔線</em></p>
 
-![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0psnf5t.jpg.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0psnf5t.jpg.webp&q=75)
 
 伊頓·茲維爾（Eaton Zveare）是一名安全研究員，現居美國佛羅里達州布雷登頓（Bradenton）。他在個人網站 Eaton Works 上發布其研究發現和技術分析文章。
 
@@ -826,7 +764,7 @@ Muse並非首款人工智能代理，去年11月俗稱「龍蝦」的人工智�
 
 報告中提到的其他似乎受到影響的人士，還包括美國前總統喬·拜登（Joe Biden）、美國前國務卿兼前第一夫人希拉里·克林頓（Hillary Clinton），以及前副總統賀錦麗（Kamala Harris）。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1a02/live/b78e4530-f54c-11f1-a3b0-edb0cfb0b68a.png.webp?w=1200&ssl=1&quality=75" alt="薩塞克斯公爵及公爵夫人2026年12月11日在英格蘭新港（Newport）出席「不屈不撓」運動會（Invictus Games）英國隊名單公布活動。Meghan 面帶笑容，兩人正與兩名英國隊成員交談。"></div><p align="center"><em>薩塞克斯公爵及公爵夫人2026年12月11日在英格蘭新港（Newport）出席「不屈不撓」運動會（Invictus Games）英國隊名單公布活動。Meghan 面帶笑容，兩人正與兩名英國隊成員交談。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1a02%2Flive%2Fb78e4530-f54c-11f1-a3b0-edb0cfb0b68a.png.webp&q=75" alt="薩塞克斯公爵及公爵夫人2026年12月11日在英格蘭新港（Newport）出席「不屈不撓」運動會（Invictus Games）英國隊名單公布活動。Meghan 面帶笑容，兩人正與兩名英國隊成員交談。"></div><p align="center"><em>薩塞克斯公爵及公爵夫人2026年12月11日在英格蘭新港（Newport）出席「不屈不撓」運動會（Invictus Games）英國隊名單公布活動。Meghan 面帶笑容，兩人正與兩名英國隊成員交談。</em></p>
 
 斯里蘭卡出入境管理部門表示，目前正就事件展開跨部門調查。
 
@@ -840,11 +778,11 @@ Muse並非首款人工智能代理，去年11月俗稱「龍蝦」的人工智�
 
 「在如此重要的基礎設施中看到這類常見漏洞，的確令人驚訝。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a12b/live/96916440-f522-11f1-8659-2b4e6006424a.jpg.webp?w=1200&ssl=1&quality=75" alt="英國時任外交大臣約翰遜在禮節性訪問尼日利亞維多利亞島（Victoria Island）的尼日利亞海軍船塢期間，與海軍少將弗格森·杜克·鮑勃（Ferguson Dukas Bobai）、英國駐尼日利亞高級專員保羅·阿克萊特（Paul Arkwright），以及一名英國皇家海軍陸戰隊員交談。（31/8/2017）"></div><p align="center"><em>英國時任外交大臣約翰遜在禮節性訪問尼日利亞維多利亞島（Victoria Island）的尼日利亞海軍船塢期間，與海軍少將弗格森·杜克·鮑勃（Ferguson Dukas Bobai）、英國駐尼日利亞高級專員保羅·阿克萊特（Paul Arkwright），以及一名英國皇家海軍陸戰隊員交談。（31/8/2017）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa12b%2Flive%2F96916440-f522-11f1-8659-2b4e6006424a.jpg.webp&q=75" alt="英國時任外交大臣約翰遜在禮節性訪問尼日利亞維多利亞島（Victoria Island）的尼日利亞海軍船塢期間，與海軍少將弗格森·杜克·鮑勃（Ferguson Dukas Bobai）、英國駐尼日利亞高級專員保羅·阿克萊特（Paul Arkwright），以及一名英國皇家海軍陸戰隊員交談。（31/8/2017）"></div><p align="center"><em>英國時任外交大臣約翰遜在禮節性訪問尼日利亞維多利亞島（Victoria Island）的尼日利亞海軍船塢期間，與海軍少將弗格森·杜克·鮑勃（Ferguson Dukas Bobai）、英國駐尼日利亞高級專員保羅·阿克萊特（Paul Arkwright），以及一名英國皇家海軍陸戰隊員交談。（31/8/2017）</em></p>
 
 圖像來源， AFP via Getty Images
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/21bc/live/b8cb0190-f565-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="設計圖片：一名男子在使用電腦的剪影，其背景是英文「黑客」與數碼字樣"></div><p align="center"><em>設計圖片：一名男子在使用電腦的剪影，其背景是英文「黑客」與數碼字樣</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F21bc%2Flive%2Fb8cb0190-f565-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="設計圖片：一名男子在使用電腦的剪影，其背景是英文「黑客」與數碼字樣"></div><p align="center"><em>設計圖片：一名男子在使用電腦的剪影，其背景是英文「黑客」與數碼字樣</em></p>
 
 六個國家 的出入境管理系統似乎在伊頓·茲維爾的研究過程中遭到入侵，分別是 尼日利亞 、 埃塞俄比亞 、 斐濟 、 斯里蘭卡 、 贊比亞 和 加納 。
 
@@ -886,7 +824,7 @@ BBC 已聯絡 OpenAI、印度外交部及斐濟政府尋求回應。
 
 BBC網絡安全記者喬·泰迪（Joe Tidy）
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e7ba/live/d36b4d10-f566-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="設計圖片：黑客的手從電腦屏幕伸出來，偷取某人褲子口袋裏的英國護照"></div><p align="center"><em>設計圖片：黑客的手從電腦屏幕伸出來，偷取某人褲子口袋裏的英國護照</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe7ba%2Flive%2Fd36b4d10-f566-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="設計圖片：黑客的手從電腦屏幕伸出來，偷取某人褲子口袋裏的英國護照"></div><p align="center"><em>設計圖片：黑客的手從電腦屏幕伸出來，偷取某人褲子口袋裏的英國護照</em></p>
 
 圖像來源， davidevison / iStock / Getty Images Plus
 
@@ -916,7 +854,7 @@ BBC網絡安全記者喬·泰迪（Joe Tidy）
 
 據與會人士表示，紐約市長曼達尼承認自己對中國籍廚師梁傑財遭毆打致死一案的回應過慢。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d231/live/e5cecc10-f52b-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="紐約市布魯克林家事法庭外，一名警員（右）在舉起梁傑財遺照（左）大型條幅抗議的群眾旁站崗（10/12/2026）"></div><p align="center"><em>紐約市布魯克林家事法庭外，一名警員（右）在舉起梁傑財遺照（左）大型條幅抗議的群眾旁站崗（10/12/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd231%2Flive%2Fe5cecc10-f52b-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="紐約市布魯克林家事法庭外，一名警員（右）在舉起梁傑財遺照（左）大型條幅抗議的群眾旁站崗（10/12/2026）"></div><p align="center"><em>紐約市布魯克林家事法庭外，一名警員（右）在舉起梁傑財遺照（左）大型條幅抗議的群眾旁站崗（10/12/2026）</em></p>
 
 美國總統特朗普（Donald Trump；川普）表示，他日前就中國移民廚師梁傑財（Jacky Liang Jie Cai）遇襲身亡事件與中國國家主席習近平通話。
 
@@ -933,14 +871,6 @@ BBC網絡安全記者喬·泰迪（Joe Tidy）
 他續說：「中國國家主席習近平非常好。要做到這件事並不容易。很多人都辦不到，但我們把他的全家從中國接了過來。」
 
 特朗普未有說明兩人是在何時就梁傑財一事通話，美國白宮與中國政府也未就此次通話發佈新聞稿。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div><p align="center"><em>習近平和特朗普</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/06a1/live/d4de3760-f5fd-11f1-9cb5-3146922d28f1.jpg.webp?w=1200&ssl=1&quality=75" alt="工人們在流水線上生產車架"></div><p align="center"><em>工人們在流水線上生產車架</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0194/live/bb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。"></div><p align="center"><em>Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5ef0/live/5675be80-f54d-11f1-a3b0-edb0cfb0b68a.jpg.webp?w=1200&ssl=1&quality=75" alt="英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）"></div><p align="center"><em>英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）</em></p>
 
 中國外交部發言人毛寧週五被問及特朗普所述通話時說：「中國政府高度重視維護海外中國公民安全及合法權益，希望美方為中國公民在美生活提供安全、友善的環境。」
 
@@ -960,7 +890,7 @@ BBC已向紐約市長辦公室查詢有關這次會面及據稱道歉一事的�
 
 他表示，自己已聆聽社區領袖的「恐懼、悲傷和決心」，並承諾今後每季與同一批社區領袖會面一次。
 
-![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0prx5ks.jpg.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0prx5ks.jpg.webp&q=75)
 
 梁傑財遇害引發紐約以至其他地區廣泛憤怒。12月5日，即他去世翌日，數以千計民眾在紐約市舉行示威。
 
@@ -982,7 +912,7 @@ BBC已向紐約市長辦公室查詢有關這次會面及據稱道歉一事的�
 
 週四，特朗普再次強化相關言論，形容這名13歲男童是「壞人」（bad guy）和「病態的孩子」（sick kid）。
 
-![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0ps8brs.jpg.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ps8brs.jpg.webp&q=75)
 
 據稱，曼達尼週三出席的會面有數十名亞裔美國人及太平洋島裔社區領袖參與。
 
@@ -1016,7 +946,7 @@ BBC已向紐約市長辦公室查詢有關這次會面及據稱道歉一事的�
 
 曾經的軍隊指揮官，加迪·艾森科特（Gadi Eisenkot）終結了本雅明·內塔尼亞胡（Benjamin Netanyahu）的長期執政，實現以色列久違的政治輪替。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f5eb/live/f8c86150-db59-11f1-a701-fddedf244c16.png.webp?w=1200&ssl=1&quality=75" alt="設計圖片：加迪·艾森科特（Gadi Eisenkot）的特寫照片，背景可見以色列國旗。"></div><p align="center"><em>設計圖片：加迪·艾森科特（Gadi Eisenkot）的特寫照片，背景可見以色列國旗。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff5eb%2Flive%2Ff8c86150-db59-11f1-a701-fddedf244c16.png.webp&q=75" alt="設計圖片：加迪·艾森科特（Gadi Eisenkot）的特寫照片，背景可見以色列國旗。"></div><p align="center"><em>設計圖片：加迪·艾森科特（Gadi Eisenkot）的特寫照片，背景可見以色列國旗。</em></p>
 
 圖像來源， BBC/Getty Images
 
@@ -1030,21 +960,13 @@ BBC已向紐約市長辦公室查詢有關這次會面及據稱道歉一事的�
 
 BBC國際部（BBC World Service）記者費爾南多·杜阿爾特（Fernando Duarte）介紹這位由前軍方首長轉型為國家領導人的人物。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9754/live/09e52db0-f3c4-11f1-a11e-7d1d67700488.png.webp?w=1200&ssl=1&quality=75" alt="水平分隔線"></div><p align="center"><em>水平分隔線</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9754%2Flive%2F09e52db0-f3c4-11f1-a11e-7d1d67700488.png.webp&q=75" alt="水平分隔線"></div><p align="center"><em>水平分隔線</em></p>
 
 以色列總統艾薩克·赫爾佐格（Isaac Herzog）首先給予艾森科特組建政府的機會，當時以色列兩個由阿拉伯人主導的政黨取得了史無前例的19個議席，並表態支持他。
 
 總統在挑選被認為最有機會組建聯盟的人選時擁有廣泛裁量權，毋須選擇獲得最多議席政黨的領袖。
 
 艾森科特向內塔尼亞胡這位在過去近30年間大部分時間領導以色列的人物發起了出人意料的挑戰。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div><p align="center"><em>習近平和特朗普</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/06a1/live/d4de3760-f5fd-11f1-9cb5-3146922d28f1.jpg.webp?w=1200&ssl=1&quality=75" alt="工人們在流水線上生產車架"></div><p align="center"><em>工人們在流水線上生產車架</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0194/live/bb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。"></div><p align="center"><em>Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5ef0/live/5675be80-f54d-11f1-a3b0-edb0cfb0b68a.jpg.webp?w=1200&ssl=1&quality=75" alt="英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）"></div><p align="center"><em>英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）</em></p>
 
 從政治角度而言，艾森科特屬於相對新人，直到2022年才正式從政，當時他成為國家團結聯盟（HaMahane HaMamlakhti）國會議員。他其後以意識形態分歧為由退出該聯盟。
 
@@ -1056,7 +978,7 @@ BBC國際部（BBC World Service）記者費爾南多·杜阿爾特（Fernando D
 
 加爾·艾森科特（Gal Eisenkot）士官長，是他五名子女中最年輕的一位兒子。2023年12月，他在加沙（Gaza）北部執行任務期間，為尋回兩名於10月7日被哈馬斯擄走的以色列人質遺體時，在一次爆炸中喪生。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/77a5/live/128866a0-c18b-11f1-83c7-97e75190a976.jpg.webp?w=1200&ssl=1&quality=75" alt="加迪·艾森科特（Gadi Eisenkot）在其兒子加爾（Gal）的葬禮上以手帕拭鼻"></div><p align="center"><em>加迪·艾森科特（Gadi Eisenkot）在其兒子加爾（Gal）的葬禮上以手帕拭鼻</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F77a5%2Flive%2F128866a0-c18b-11f1-83c7-97e75190a976.jpg.webp&q=75" alt="加迪·艾森科特（Gadi Eisenkot）在其兒子加爾（Gal）的葬禮上以手帕拭鼻"></div><p align="center"><em>加迪·艾森科特（Gadi Eisenkot）在其兒子加爾（Gal）的葬禮上以手帕拭鼻</em></p>
 
 加迪·艾森科特表示，他仍未打開載有兒子遺物的數個箱子。這些箱子一直放在他位於赫茲利亞（Herzliya）的家中。赫茲利亞是特拉維夫（Tel Aviv）以北一座富裕的海濱城市。
 
@@ -1070,7 +992,7 @@ BBC國際部（BBC World Service）記者費爾南多·杜阿爾特（Fernando D
 
 他向《以色列時報》表示：「婦女和兒童是在他任內被綁架，而他刻意沒有採取必要措施讓他們獲釋。」內塔尼亞胡一再否認這項指控。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/eeea/live/0b355c10-c18a-11f1-83c7-97e75190a976.jpg.webp?w=1200&ssl=1&quality=75" alt="艾森科特（右）身穿軍裝，於2017年的一場記者會上與本雅明·內塔尼亞胡同場"></div><p align="center"><em>艾森科特（右）身穿軍裝，於2017年的一場記者會上與本雅明·內塔尼亞胡同場</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Feeea%2Flive%2F0b355c10-c18a-11f1-83c7-97e75190a976.jpg.webp&q=75" alt="艾森科特（右）身穿軍裝，於2017年的一場記者會上與本雅明·內塔尼亞胡同場"></div><p align="center"><em>艾森科特（右）身穿軍裝，於2017年的一場記者會上與本雅明·內塔尼亞胡同場</em></p>
 
 內塔尼亞胡表示，在艾森科特身處戰時內閣期間，他反對加沙若干關鍵軍事行動。內塔尼亞胡認為，艾森科特提出的方式無法削弱哈馬斯。
 
@@ -1092,7 +1014,7 @@ BBC國際部（BBC World Service）記者費爾南多·杜阿爾特（Fernando D
 
 他在10月接受《以色列時報》訪問時表示：「巴勒斯坦自治政府應獲准治理（在被佔領的約旦河西岸的）280萬名巴勒斯坦人。我才不想管治他們。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6470/live/25dac790-c634-11f1-b99d-0127a94fa1d0.jpg.webp?w=1200&ssl=1&quality=75" alt="2025年11月8日，在約旦河西岸納布盧斯（Nablus）發生的一宗據稱針對巴勒斯坦農民、記者及外國活動人士的襲擊事件中，可見多名遮蓋面容的猶太定居者"></div><p align="center"><em>2025年11月8日，在約旦河西岸納布盧斯（Nablus）發生的一宗據稱針對巴勒斯坦農民、記者及外國活動人士的襲擊事件中，可見多名遮蓋面容的猶太定居者</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6470%2Flive%2F25dac790-c634-11f1-b99d-0127a94fa1d0.jpg.webp&q=75" alt="2025年11月8日，在約旦河西岸納布盧斯（Nablus）發生的一宗據稱針對巴勒斯坦農民、記者及外國活動人士的襲擊事件中，可見多名遮蓋面容的猶太定居者"></div><p align="center"><em>2025年11月8日，在約旦河西岸納布盧斯（Nablus）發生的一宗據稱針對巴勒斯坦農民、記者及外國活動人士的襲擊事件中，可見多名遮蓋面容的猶太定居者</em></p>
 
 圖像來源， Anadolu via Getty Images
 
@@ -1108,7 +1030,7 @@ BBC國際部（BBC World Service）記者費爾南多·杜阿爾特（Fernando D
 
 艾森科特表示：「這次選舉是在承擔責任與逃避責任之間作出選擇。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5e2f/live/7c900c80-cbcf-11f1-aba9-2bb2608f11d9.jpg.webp?w=1200&ssl=1&quality=75" alt="加迪·艾森科特（Gadi Eisenkot，左）於2026年8月在以色列南部尼爾奧茲基布茲（Kibbutz Nir Oz）出席競選活動期間，與曾被哈馬斯扣押的人質加迪·摩西斯（Gadi Moses）一同現身。兩人正在握手。"></div><p align="center"><em>加迪·艾森科特（Gadi Eisenkot，左）於2026年8月在以色列南部尼爾奧茲基布茲（Kibbutz Nir Oz）出席競選活動期間，與曾被哈馬斯扣押的人質加迪·摩西斯（Gadi Moses）一同現身。兩人正在握手。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5e2f%2Flive%2F7c900c80-cbcf-11f1-aba9-2bb2608f11d9.jpg.webp&q=75" alt="加迪·艾森科特（Gadi Eisenkot，左）於2026年8月在以色列南部尼爾奧茲基布茲（Kibbutz Nir Oz）出席競選活動期間，與曾被哈馬斯扣押的人質加迪·摩西斯（Gadi Moses）一同現身。兩人正在握手。"></div><p align="center"><em>加迪·艾森科特（Gadi Eisenkot，左）於2026年8月在以色列南部尼爾奧茲基布茲（Kibbutz Nir Oz）出席競選活動期間，與曾被哈馬斯扣押的人質加迪·摩西斯（Gadi Moses）一同現身。兩人正在握手。</em></p>
 
 在其十點政綱中，艾森科特還承諾推出緊急計劃，處理大量高技能以色列人離開國家的問題，並鼓勵新移民到來。
 
@@ -1118,7 +1040,7 @@ BBC國際部（BBC World Service）記者費爾南多·杜阿爾特（Fernando D
 
 過往擴大兵役範圍的嘗試，包括內塔尼亞胡政府提出的改革，都曾引發極端正統派社群抗議。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/398b/live/256e76c0-c18a-11f1-83c7-97e75190a976.jpg.webp?w=1200&ssl=1&quality=75" alt="以色列新聞電視頻道 i24 在特拉維夫（Tel Aviv）一棟建築物外設置的廣告牌上，展示了兩位大選領跑者的面孔"></div><p align="center"><em>以色列新聞電視頻道 i24 在特拉維夫（Tel Aviv）一棟建築物外設置的廣告牌上，展示了兩位大選領跑者的面孔</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F398b%2Flive%2F256e76c0-c18a-11f1-83c7-97e75190a976.jpg.webp&q=75" alt="以色列新聞電視頻道 i24 在特拉維夫（Tel Aviv）一棟建築物外設置的廣告牌上，展示了兩位大選領跑者的面孔"></div><p align="center"><em>以色列新聞電視頻道 i24 在特拉維夫（Tel Aviv）一棟建築物外設置的廣告牌上，展示了兩位大選領跑者的面孔</em></p>
 
 艾森科特出生於提比里亞（Tiberias），成長於埃拉特（Eilat）。這兩座城市遠離以色列政治權力中心耶路撒冷和特拉維夫。
 
@@ -1132,7 +1054,7 @@ BBC國際部（BBC World Service）記者費爾南多·杜阿爾特（Fernando D
 
 艾森科特今年稍早接受第13頻道（Channel 13）電視台訪問時表示：「我的父母來自摩洛哥，我為他們以及我的出身感到驕傲，但首先我更希望我們能夠為自己的以色列人身份感到自豪。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/edfc/live/91866e30-c18a-11f1-83c7-97e75190a976.jpg.webp?w=1200&ssl=1&quality=75" alt="一名婦女和一名兒童在加沙地帶汗尤尼斯（Khan Younis）一條泥土道路上行走，四周可見大範圍建築損毀和大量瓦礫。"></div><p align="center"><em>一名婦女和一名兒童在加沙地帶汗尤尼斯（Khan Younis）一條泥土道路上行走，四周可見大範圍建築損毀和大量瓦礫。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fedfc%2Flive%2F91866e30-c18a-11f1-83c7-97e75190a976.jpg.webp&q=75" alt="一名婦女和一名兒童在加沙地帶汗尤尼斯（Khan Younis）一條泥土道路上行走，四周可見大範圍建築損毀和大量瓦礫。"></div><p align="center"><em>一名婦女和一名兒童在加沙地帶汗尤尼斯（Khan Younis）一條泥土道路上行走，四周可見大範圍建築損毀和大量瓦礫。</em></p>
 
 艾森科特18歲加入以色列國防軍，在軍中服役40年，逐步晉升，最終出任總參謀長，任期自2015年至2019年。
 
@@ -1160,7 +1082,7 @@ BBC國際部（BBC World Service）記者費爾南多·杜阿爾特（Fernando D
 
 艾森科特經常被形容為「反內塔尼亞胡」人物：他不喜歡鎂光燈，也不是出色的政治演說家。埃亞爾認為，艾森科特甚至並不喜歡當政治人物。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ed88/live/5cfd5570-c18a-11f1-83c7-97e75190a976.jpg.webp?w=1200&ssl=1&quality=75" alt="總理本雅明·內塔尼亞胡（Benjamin Netanyahu）在一場競選活動上發表講話。他身穿藍色西裝、白色襯衫和藍色領帶。這位總理將右手食指向上指。"></div><p align="center"><em>總理本雅明·內塔尼亞胡（Benjamin Netanyahu）在一場競選活動上發表講話。他身穿藍色西裝、白色襯衫和藍色領帶。這位總理將右手食指向上指。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fed88%2Flive%2F5cfd5570-c18a-11f1-83c7-97e75190a976.jpg.webp&q=75" alt="總理本雅明·內塔尼亞胡（Benjamin Netanyahu）在一場競選活動上發表講話。他身穿藍色西裝、白色襯衫和藍色領帶。這位總理將右手食指向上指。"></div><p align="center"><em>總理本雅明·內塔尼亞胡（Benjamin Netanyahu）在一場競選活動上發表講話。他身穿藍色西裝、白色襯衫和藍色領帶。這位總理將右手食指向上指。</em></p>
 
 儘管民調表現不俗，但艾森科特領導的政黨預料無法在120席的國會取得絕對多數。組建多數政府需要61席，而這也使以色列政黨歷來必須組成聯合政府。
 
@@ -1200,7 +1122,7 @@ BBC國際部（BBC World Service）記者費爾南多·杜阿爾特（Fernando D
 
 中國移民梁傑財在紐約地鐵遇襲身亡，讓外界再次關注當地公共交通系統的治安問題。資料顯示，當地公共交通系統內的謀殺案同比增加了一倍多，今年截止目前共有10宗。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/fb12/live/be3e51e0-f4b1-11f1-a11e-7d1d67700488.png.webp?w=1200&ssl=1&quality=75" alt="一列前方掛有美國國旗的紐約地鐵列車沿著鐵軌行駛，背景是摩天大樓，左上角有BBC Verify的綠藍色標誌。"></div><p align="center"><em>一列前方掛有美國國旗的紐約地鐵列車沿著鐵軌行駛，背景是摩天大樓，左上角有BBC Verify的綠藍色標誌。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ffb12%2Flive%2Fbe3e51e0-f4b1-11f1-a11e-7d1d67700488.png.webp&q=75" alt="一列前方掛有美國國旗的紐約地鐵列車沿著鐵軌行駛，背景是摩天大樓，左上角有BBC Verify的綠藍色標誌。"></div><p align="center"><em>一列前方掛有美國國旗的紐約地鐵列車沿著鐵軌行駛，背景是摩天大樓，左上角有BBC Verify的綠藍色標誌。</em></p>
 
 42歲的中國移民梁傑財（Liang Jie Cai） 在紐約地鐵遭三名青少年襲擊身亡 ，讓外界再次關注當地公共交通網絡的治安問題。
 
@@ -1216,14 +1138,6 @@ BBC國際部（BBC World Service）記者費爾南多·杜阿爾特（Fernando D
 
 事實上， 在2026年之前的三年間 ，紐約市公共交通系統內通報的重大犯罪案件數量，一直呈現逐年下降的趨勢。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div><p align="center"><em>習近平和特朗普</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/06a1/live/d4de3760-f5fd-11f1-9cb5-3146922d28f1.jpg.webp?w=1200&ssl=1&quality=75" alt="工人們在流水線上生產車架"></div><p align="center"><em>工人們在流水線上生產車架</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0194/live/bb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。"></div><p align="center"><em>Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5ef0/live/5675be80-f54d-11f1-a3b0-edb0cfb0b68a.jpg.webp?w=1200&ssl=1&quality=75" alt="英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）"></div><p align="center"><em>英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）</em></p>
-
 罪案數量在2020年和2021年大幅下降，這主要是因為新冠疫情期間，使用公共運輸系統的人數大幅減少。
 
 2015至2019年間，通報的重大犯罪案件數量一直高於近幾年，每年約2,500宗。
@@ -1234,7 +1148,7 @@ BBC國際部（BBC World Service）記者費爾南多·杜阿爾特（Fernando D
 
 「雖然仍相當罕見，但如果情況在惡化，就會影響人們的安全印象和感受。」
 
-![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0ps8brs.jpg.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ps8brs.jpg.webp&q=75)
 
 紐約的謀殺案總數和整體暴力罪案都比去年下降，但公共交通系統內的謀殺案數目卻增加了一倍多。
 
@@ -1258,7 +1172,7 @@ BBC國際部（BBC World Service）記者費爾南多·杜阿爾特（Fernando D
 
 但專家阿舍指出，要直接比較不同城市的犯罪數據並不容易，因為各城市的公共交通系統規模及乘客搭乘人次都有很大差異。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/dc41/live/c31db310-18a5-11f1-801d-ed3cff6bf876.png.webp?w=1200&ssl=1&quality=75" alt="BBC Verify logo"></div><p align="center"><em>BBC Verify logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdc41%2Flive%2Fc31db310-18a5-11f1-801d-ed3cff6bf876.png.webp&q=75" alt="BBC Verify logo"></div><p align="center"><em>BBC Verify logo</em></p>
 
 > 原文出處：[紐約地鐵有多少罪案？](https://www.bbc.com/zhongwen/articles/cmdx1dggpe92o/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1270,7 +1184,7 @@ BBC國際部（BBC World Service）記者費爾南多·杜阿爾特（Fernando D
 
 BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
-![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0psgp6d.jpg.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0psgp6d.jpg.webp&q=75)
 
 2025年5月一個飄著細雨的早晨，24歲的中國畢業生小曬（化名），蹬著一輛鏽跡斑斑的自行車，穿過天津的大街小巷。他一路經過低矮的老社區、便利商店，空氣中飄著早餐店剛出爐的包子的香氣。街道逐漸變寬，他轉入沿著海河延伸的繁華商業區。
 
@@ -1288,19 +1202,11 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 中國就業市場低迷，求職競爭異常激烈。有些招募中介聲稱可以利用人脈關係，並幫求職者打通就業門路。對家長來說，這看起來就像是花錢託人辦事。小曬也以為自己找到了一條「捷徑」。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div><p align="center"><em>習近平和特朗普</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/06a1/live/d4de3760-f5fd-11f1-9cb5-3146922d28f1.jpg.webp?w=1200&ssl=1&quality=75" alt="工人們在流水線上生產車架"></div><p align="center"><em>工人們在流水線上生產車架</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0194/live/bb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。"></div><p align="center"><em>Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5ef0/live/5675be80-f54d-11f1-a3b0-edb0cfb0b68a.jpg.webp?w=1200&ssl=1&quality=75" alt="英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）"></div><p align="center"><em>英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）</em></p>
-
 經過一年的調查，BBC發現，小曬的經歷並非個別例子。數千名畢業生在類似的招募過程中蒙受了上億元的損失。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/52e3/live/ee205f60-f3c2-11f1-aa6d-cfaee771ca81.jpg.webp?w=1200&ssl=1&quality=75" alt="一名男子頭戴寫有「生日快樂」的金色紙皇冠，坐在室內捧着一個插有點燃蠟燭的生日蛋糕，父母站在他兩旁。"></div><p align="center"><em>一名男子頭戴寫有「生日快樂」的金色紙皇冠，坐在室內捧着一個插有點燃蠟燭的生日蛋糕，父母站在他兩旁。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F52e3%2Flive%2Fee205f60-f3c2-11f1-aa6d-cfaee771ca81.jpg.webp&q=75" alt="一名男子頭戴寫有「生日快樂」的金色紙皇冠，坐在室內捧着一個插有點燃蠟燭的生日蛋糕，父母站在他兩旁。"></div><p align="center"><em>一名男子頭戴寫有「生日快樂」的金色紙皇冠，坐在室內捧着一個插有點燃蠟燭的生日蛋糕，父母站在他兩旁。</em></p>
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/32d9/live/4bf5de20-f3c4-11f1-a11e-7d1d67700488.png.webp?w=1200&ssl=1&quality=75" alt="天津一處商業廣場，兩旁是兩座高聳的辦公及商業大樓，入口設有大型拱形玻璃門。"></div><p align="center"><em>天津一處商業廣場，兩旁是兩座高聳的辦公及商業大樓，入口設有大型拱形玻璃門。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F32d9%2Flive%2F4bf5de20-f3c4-11f1-a11e-7d1d67700488.png.webp&q=75" alt="天津一處商業廣場，兩旁是兩座高聳的辦公及商業大樓，入口設有大型拱形玻璃門。"></div><p align="center"><em>天津一處商業廣場，兩旁是兩座高聳的辦公及商業大樓，入口設有大型拱形玻璃門。</em></p>
 
 在一次秘密拍攝的會面中，一位為「中食物產」招募員工的中介向臥底記者透露，她會向公司高層支付費用，以確保客戶獲得職位。根據中國法律，這種行為屬於行賄。該公司並未有回應BBC的提問。
 
@@ -1310,7 +1216,7 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 為了方便通勤，小曬在公司附近的一個老社區裡，租了一間狹小、破舊的出租屋。日子越過越拮据，他也越來越憤怒：「每天早上起床，我其實都對公司的一些領導心懷敵意和怨恨。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6118/live/b8603b50-f3c4-11f1-aa6d-cfaee771ca81.jpg.webp?w=1200&ssl=1&quality=75" alt="從上方俯瞰一間狹長的房間，牆壁和地板均鋪有瓷磚。一名男子站在大型抽油煙機下方的小型爐具前煮食。房內可見雪櫃、微波爐、洗衣機，以及堆滿食物和廚房用品的桌子，還有外露的管道。"></div><p align="center"><em>從上方俯瞰一間狹長的房間，牆壁和地板均鋪有瓷磚。一名男子站在大型抽油煙機下方的小型爐具前煮食。房內可見雪櫃、微波爐、洗衣機，以及堆滿食物和廚房用品的桌子，還有外露的管道。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6118%2Flive%2Fb8603b50-f3c4-11f1-aa6d-cfaee771ca81.jpg.webp&q=75" alt="從上方俯瞰一間狹長的房間，牆壁和地板均鋪有瓷磚。一名男子站在大型抽油煙機下方的小型爐具前煮食。房內可見雪櫃、微波爐、洗衣機，以及堆滿食物和廚房用品的桌子，還有外露的管道。"></div><p align="center"><em>從上方俯瞰一間狹長的房間，牆壁和地板均鋪有瓷磚。一名男子站在大型抽油煙機下方的小型爐具前煮食。房內可見雪櫃、微波爐、洗衣機，以及堆滿食物和廚房用品的桌子，還有外露的管道。</em></p>
 
 小曬決定反擊。起初，他只是想透過自己的努力，追回父母被騙走的錢。但隨著事情的發展，他開始向自己認為對他的遭遇負責的公司和中介討說法，有時也會偷偷錄下與他們的對話。BBC聯絡他時，他已經因為滿腔憤懣，開始在網路上講述自己的遭遇。
 
@@ -1324,7 +1230,7 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 小曬的母親看到一則這樣的廣告後，就聯絡了中介。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8303/live/99b82660-f3c7-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="一個大型室內展覽館舉行招聘會，數百名求職者穿梭於一排排招聘攤位之間。場內以張貼招聘資訊及企業介紹的白色展板分隔通道，求職者排隊、與招聘人員交談及瀏覽職位空缺。"></div><p align="center"><em>一個大型室內展覽館舉行招聘會，數百名求職者穿梭於一排排招聘攤位之間。場內以張貼招聘資訊及企業介紹的白色展板分隔通道，求職者排隊、與招聘人員交談及瀏覽職位空缺。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8303%2Flive%2F99b82660-f3c7-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="一個大型室內展覽館舉行招聘會，數百名求職者穿梭於一排排招聘攤位之間。場內以張貼招聘資訊及企業介紹的白色展板分隔通道，求職者排隊、與招聘人員交談及瀏覽職位空缺。"></div><p align="center"><em>一個大型室內展覽館舉行招聘會，數百名求職者穿梭於一排排招聘攤位之間。場內以張貼招聘資訊及企業介紹的白色展板分隔通道，求職者排隊、與招聘人員交談及瀏覽職位空缺。</em></p>
 
 圖像來源， Feature China/Future Publishing via Getty Images
 
@@ -1336,7 +1242,7 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 權衡之下，小曬一家人決定找招募中介試試。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/243d/live/17133e40-f3c5-11f1-973c-5faeaadf2ee9.jpg.webp?w=1200&ssl=1&quality=75" alt="一段直式社交媒體影片的截圖，一名女子站在高樓和金屬圍欄前說話，畫面上疊有中文字句。"></div><p align="center"><em>一段直式社交媒體影片的截圖，一名女子站在高樓和金屬圍欄前說話，畫面上疊有中文字句。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F243d%2Flive%2F17133e40-f3c5-11f1-973c-5faeaadf2ee9.jpg.webp&q=75" alt="一段直式社交媒體影片的截圖，一名女子站在高樓和金屬圍欄前說話，畫面上疊有中文字句。"></div><p align="center"><em>一段直式社交媒體影片的截圖，一名女子站在高樓和金屬圍欄前說話，畫面上疊有中文字句。</em></p>
 
 他們在天津市郊一棟老舊的辦公大樓裡，見到了三十出頭的張越偉。小曬回憶，張越偉操著一口濃重的北方口音，向他們解釋這筆交易的具體安排。他聲稱，23萬元費用的大部分會交給另一名「資深中介」，對方在公司內部「關係過硬」。如果小曬最終沒能獲得這份工作，所有費用都會全額退還。
 
@@ -1350,7 +1256,7 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 小曬表示，他在職的期間，銷售部門沒有談幾單生意。即便如此，他仍工作得十分賣力。小曬說他當時整理的業務資料也被公司用來培訓新人。BBC向「中食物產」詢問小曬的具體工作內容，但沒有得到回應。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0d94/live/21933e70-f3c9-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="黃昏時分的天津天際線，蜿蜒河道兩岸的摩天大樓燈火通明。"></div><p align="center"><em>黃昏時分的天津天際線，蜿蜒河道兩岸的摩天大樓燈火通明。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0d94%2Flive%2F21933e70-f3c9-11f1-a177-cdd300155b36.jpg.webp&q=75" alt="黃昏時分的天津天際線，蜿蜒河道兩岸的摩天大樓燈火通明。"></div><p align="center"><em>黃昏時分的天津天際線，蜿蜒河道兩岸的摩天大樓燈火通明。</em></p>
 
 小曬的日子過得很辛苦。光是在公司附近租下的這間公寓，就佔了他月薪的一半。就連最便宜的外賣也成了一種奢侈。他慢慢練出了砍價的本領，買菜時也習慣好聲好氣讓攤主抹掉零頭。小曬從小收藏鋼彈模型，家裡臥室的展示架上擺滿了一堵牆，到如今，這個愛好也被畫上了句點。
 
@@ -1368,7 +1274,7 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 同時，小曬尋求退款的決心並沒有動搖。他趁著午休悄悄溜出工位，撥打熱線電話檢舉張越偉。到家後，他又向市長信箱寫信，並在網路上講述他的經歷。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8c9e/live/b3df5c30-f3c6-11f1-8195-9b194497d3ab.png.webp?w=1200&ssl=1&quality=75" alt="一段直式社交媒體影片的截圖，小曬坐在室內一面素色牆壁前，舉起一根食指對鏡頭說話。"></div><p align="center"><em>一段直式社交媒體影片的截圖，小曬坐在室內一面素色牆壁前，舉起一根食指對鏡頭說話。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8c9e%2Flive%2Fb3df5c30-f3c6-11f1-8195-9b194497d3ab.png.webp&q=75" alt="一段直式社交媒體影片的截圖，小曬坐在室內一面素色牆壁前，舉起一根食指對鏡頭說話。"></div><p align="center"><em>一段直式社交媒體影片的截圖，小曬坐在室內一面素色牆壁前，舉起一根食指對鏡頭說話。</em></p>
 
 根據小曬回憶，他身邊大多數的同事都說他也是花錢買的工作。在他們的談話中，一個名字反覆出現──龍娟，也就是張越偉先前提到的那位中介上線。
 
@@ -1388,7 +1294,7 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 網友的聲援讓小曬備受鼓舞，也成了他繼續維權的動力。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d1ec/live/5a6727a0-f3c6-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="從餐桌低角度拍攝的畫面，桌上擺放着藍白花紋的陶瓷餐具，龍娟坐在餐桌另一側。"></div><p align="center"><em>從餐桌低角度拍攝的畫面，桌上擺放着藍白花紋的陶瓷餐具，龍娟坐在餐桌另一側。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd1ec%2Flive%2F5a6727a0-f3c6-11f1-a177-cdd300155b36.jpg.webp&q=75" alt="從餐桌低角度拍攝的畫面，桌上擺放着藍白花紋的陶瓷餐具，龍娟坐在餐桌另一側。"></div><p align="center"><em>從餐桌低角度拍攝的畫面，桌上擺放着藍白花紋的陶瓷餐具，龍娟坐在餐桌另一側。</em></p>
 
 小曬的影片播放量漲到了數萬次，但「中食物產」的招募卻沒有停下，龍娟也依舊在網路上發布招募資訊。40歲出頭的她在網路上的人設是青年成長導師：自稱畢業於名牌大學，並且是當地電視和廣播節目的常客。
 
@@ -1410,7 +1316,7 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 當BBC向龍娟提出相關證據時，龍娟表示不了解上述情況，並稱如報道不實對其公司和個人造成負面影響和經濟損失，她將會按法律報警和起訴。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/629a/live/d9206890-f3c6-11f1-973c-5faeaadf2ee9.jpg.webp?w=1200&ssl=1&quality=75" alt="小曬的近鏡肖像。他留着深色頭髮，身穿灰色高領上衣，坐在室內，身後是木製床頭板和淺色牆壁。"></div><p align="center"><em>小曬的近鏡肖像。他留着深色頭髮，身穿灰色高領上衣，坐在室內，身後是木製床頭板和淺色牆壁。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F629a%2Flive%2Fd9206890-f3c6-11f1-973c-5faeaadf2ee9.jpg.webp&q=75" alt="小曬的近鏡肖像。他留着深色頭髮，身穿灰色高領上衣，坐在室內，身後是木製床頭板和淺色牆壁。"></div><p align="center"><em>小曬的近鏡肖像。他留着深色頭髮，身穿灰色高領上衣，坐在室內，身後是木製床頭板和淺色牆壁。</em></p>
 
 「今天是2026年3月23號，我被高端就業詐騙的第300多天，已經不是很有心情去數了」說到這裡，小曬的目光從攝影機前移開。
 
@@ -1448,7 +1354,7 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 梁傑財遇害後，中國網民要求亞裔名人表態，谷愛凌、歐陽萬成等人陷入輿論風暴。事件亦引發外界對名人發聲責任、身分認同與群體代表性的討論。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/102b/live/83c86530-f477-11f1-a84a-317f12e8f123.jpg.webp?w=1200&ssl=1&quality=75" alt="谷愛凌在人群裡。"></div><p align="center"><em>谷愛凌在人群裡。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F102b%2Flive%2F83c86530-f477-11f1-a84a-317f12e8f123.jpg.webp&q=75" alt="谷愛凌在人群裡。"></div><p align="center"><em>谷愛凌在人群裡。</em></p>
 
 紐約華人梁傑財（Liang Jiecai）在地鐵遇害一事持續發酵，在中國社交媒體上，一場原本圍繞案件本身的討論，逐漸演變成對亞裔名人的輿論審判。
 
@@ -1458,7 +1364,7 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 香港浸會大學傳播學院副教授閭丘露薇向BBC中文表示，在討論這個問題之前，首先需要區分是誰在要求名人發聲。而更值得關注的，不是名人是否及時發聲，而是網路輿論如何基於族裔身分，賦予特定名人代表整個群體的責任。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6f31/live/bbfe3240-f477-11f1-a84a-317f12e8f123.jpg.webp?w=1200&ssl=1&quality=75" alt="谷愛凌走紅毯。"></div><p align="center"><em>谷愛凌走紅毯。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6f31%2Flive%2Fbbfe3240-f477-11f1-a84a-317f12e8f123.jpg.webp&q=75" alt="谷愛凌走紅毯。"></div><p align="center"><em>谷愛凌走紅毯。</em></p>
 
 梁傑財在紐約地鐵遇害後，不少中國網民開始自發統計有哪些亞裔名人尚未公開回應案件。谷愛凌、歐陽萬成和史蒂芬·何等在華語網路具有知名度的人物，陸續被點名。
 
@@ -1468,21 +1374,13 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 這條評論快速吸引使用簡體中文用戶的質詢。有人說，「你不是關心他，你只是被罵怕了」。谷愛凌則直接在評論區回覆這一條稱：「希望你也能進步」。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div><p align="center"><em>習近平和特朗普</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/06a1/live/d4de3760-f5fd-11f1-9cb5-3146922d28f1.jpg.webp?w=1200&ssl=1&quality=75" alt="工人們在流水線上生產車架"></div><p align="center"><em>工人們在流水線上生產車架</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0194/live/bb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。"></div><p align="center"><em>Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5ef0/live/5675be80-f54d-11f1-a3b0-edb0cfb0b68a.jpg.webp?w=1200&ssl=1&quality=75" alt="英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）"></div><p align="center"><em>英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）</em></p>
-
 這條來自谷愛凌本人的回應迅速引發新一輪批評，不少網民認為，她將矛頭指向要求發聲的人，而非施暴者。
 
 在小紅書上，從12月9日晚至發稿，不少博主發佈文字、或影片，逐字分析谷愛凌的回應，認為這不妥。其中不少影片和貼文收穫數萬點贊。
 
 一位用戶嘗試解釋為什麼中國民眾如此期待谷愛凌在梁傑財事件上的積極發聲：「她（谷愛凌）的經濟資本來自象徵資本的積累，因此，當身分能夠帶來個人聲望與商業價值時，公眾也會產生相應的道德互惠期待。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7015/live/e251e720-f477-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="歐陽萬成。"></div><p align="center"><em>歐陽萬成。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7015%2Flive%2Fe251e720-f477-11f1-a177-cdd300155b36.jpg.webp&q=75" alt="歐陽萬成。"></div><p align="center"><em>歐陽萬成。</em></p>
 
 還有民眾將谷愛凌在2020年Black Lives Matter運動中的發言態度與今次態度做對比，認為谷愛凌做得不夠，並開始呼籲抵制。
 
@@ -1514,7 +1412,7 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 *2026-12-10 15:02｜標籤：中國、就業、年輕人、經濟、失業*
 
-![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1024x576/p0psgp6d.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0psgp6d.jpg&q=75)
 
 「上岸」：千萬中國畢業生求職記 揭開國企招聘騙局
 
@@ -1536,7 +1434,7 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 梁傑財表弟受訪時表示，梁傑財一直努力工作、償還債務，「他的生活正開始變好，卻被奪走了生命」。
 
-![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1024x576/p0ps8brs.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0ps8brs.jpg&q=75)
 
 中國移民廚師梁傑財遇襲身亡案 表弟親述：「他的生活正開始變好」
 
@@ -1552,7 +1450,7 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 *2026-12-08 05:08｜標籤：中國、犯罪、法律、美國*
 
-![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1024x576/p0prx5ks.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0prx5ks.jpg&q=75)
 
 紐約華裔廚師遇襲身亡 民眾上街：「我們都是梁傑財」
 
@@ -1572,7 +1470,7 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 澳籍華裔記者成蕾一度相信能在中國官媒體制內發揮影響力，卻在2020年因涉嫌「為境外非法提供國家秘密罪」遭北京當局關押逾三年。獲釋返回澳洲後，她出版回憶錄《如果牆能說話：她在國安牢獄的1154天》，並在到訪台北期間接受BBC中文專訪，回憶這段改變她一生的經歷。
 
-![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1024x576/p0ps71kd.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0ps71kd.jpg&q=75)
 
 專訪前中國官媒主播成蕾：「我在國安牢獄的1154天」
 
@@ -1592,7 +1490,7 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 *2026-12-08 06:58｜標籤：金正恩、韓朝關係、韓國、朝鮮*
 
-![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1024x576/p0ps1sxg.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0ps1sxg.jpg&q=75)
 
 誰將成為朝鮮的下一任領導人？韓國情報部門相信，朝鮮領導人金正恩已選定13歲女兒金主愛作為接班人。但金氏家族數十年來經歷過謀殺、背叛和權力鬥爭。有朝鮮專家認為，除了金主愛，還有其他人可能成為下一任領導人的人選。
 
@@ -1608,7 +1506,7 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 被控猛踩死者頸部的男童，可能會比與他同案被告提早許多重獲自由。
 
-![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0prx5ks.jpg.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0prx5ks.jpg.webp&q=75)
 
 兩名被控在美國紐約市地鐵殘忍毆打梁傑財致其死亡的青少年，如果被裁定罪成，可能面臨截然不同的刑罰，而原因在於他們的年齡。
 
@@ -1626,17 +1524,9 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 布魯克林地方檢察官埃里克·岡薩雷斯（Eric Gonzalez）週一（12月7日）表示：「12歲兒童被指控謀殺他人極為罕見。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div><p align="center"><em>習近平和特朗普</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/06a1/live/d4de3760-f5fd-11f1-9cb5-3146922d28f1.jpg.webp?w=1200&ssl=1&quality=75" alt="工人們在流水線上生產車架"></div><p align="center"><em>工人們在流水線上生產車架</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0194/live/bb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。"></div><p align="center"><em>Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5ef0/live/5675be80-f54d-11f1-a3b0-edb0cfb0b68a.jpg.webp?w=1200&ssl=1&quality=75" alt="英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）"></div><p align="center"><em>英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）</em></p>
-
 談及最高18個月刑期時，他補充說：「但我們需要檢視家庭法院的相關法律，看看這樣的追責機制是否足夠。」
 
-![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0ps8brs.jpg.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ps8brs.jpg.webp&q=75)
 
 此文包含Instagram提供的内容。由於這些内容會使用曲奇或小甜餅等科技，我們在加載任何内容前會尋求您的認可。 您可能在給予許可前希望閲讀Instagram 曲奇政策 和 隱私政策 。希望閲讀上述内容，請點擊“接受並繼續”。
 
@@ -1668,7 +1558,7 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 第八名被告則在審訊後被裁定誤殺罪成。八人均未被判處超過羈押候審期間以外的額外監禁刑期。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/664b/live/e24aa120-f3e8-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="新澤西州李堡悼念晚會上，一位女士舉起印有梁傑財遺照的明信片與黃色小花（7/12/2026）"></div><p align="center"><em>新澤西州李堡悼念晚會上，一位女士舉起印有梁傑財遺照的明信片與黃色小花（7/12/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F664b%2Flive%2Fe24aa120-f3e8-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="新澤西州李堡悼念晚會上，一位女士舉起印有梁傑財遺照的明信片與黃色小花（7/12/2026）"></div><p align="center"><em>新澤西州李堡悼念晚會上，一位女士舉起印有梁傑財遺照的明信片與黃色小花（7/12/2026）</em></p>
 
 紐約市這宗襲擊案發生時，17歲及當時年僅12歲的兩名嫌疑人在地鐵列車上接近正下班回家的梁傑財。
 
@@ -1704,9 +1594,9 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 從靠攏特朗普到面對民主黨即將掌控國會的政治新局，美國科技巨頭正重新審視自身策略，準備應對可能接踵而來的國會質詢與調查。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1cba/live/e49fa1e0-effc-11f1-99a1-253766e7ad8b.jpg.webp?w=1200&ssl=1&quality=75" alt="一張黑白照片，照片中是薩姆·奧特曼、黃仁勳、伊隆·馬斯克和馬克·祖克柏，照片下方是美國國旗和美國國會大廈的紅色圖像。"></div><p align="center"><em>一張黑白照片，照片中是薩姆·奧特曼、黃仁勳、伊隆·馬斯克和馬克·祖克柏，照片下方是美國國旗和美國國會大廈的紅色圖像。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1cba%2Flive%2Fe49fa1e0-effc-11f1-99a1-253766e7ad8b.jpg.webp&q=75" alt="一張黑白照片，照片中是薩姆·奧特曼、黃仁勳、伊隆·馬斯克和馬克·祖克柏，照片下方是美國國旗和美國國會大廈的紅色圖像。"></div><p align="center"><em>一張黑白照片，照片中是薩姆·奧特曼、黃仁勳、伊隆·馬斯克和馬克·祖克柏，照片下方是美國國旗和美國國會大廈的紅色圖像。</em></p>
 
-![](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3026/live/0329a020-effd-11f1-a094-5fdc692f3e33.png.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3026%2Flive%2F0329a020-effd-11f1-a094-5fdc692f3e33.png.webp&q=75)
 
 12月第一週，輝達（Nvidia 英偉達）執行長黃仁勳（Jensen Huang）面對美國國會議員數小時的質詢，內容圍繞他與一名疑似中國女間諜的婚外情。同時，黃仁勳的另一段關係也成為焦點：與美國總統特朗普（Donald Trump，川普）的關係。
 
@@ -1718,21 +1608,13 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 特朗普更公開居功，稱自己促成了黃仁勳的復職（這發生在輝達董事會明確表示他不會回歸公司僅一週後），以及科技股隨之回升。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0a22/live/33428d80-effd-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="2026 年 12 月 3 日，英偉達執行長黃仁勳在華盛頓特區國會山迪克森參議院辦公大樓舉行的參議院銀行、住房和城市事務委員會聽證會上宣誓作證。"></div><p align="center"><em>2026 年 12 月 3 日，英偉達執行長黃仁勳在華盛頓特區國會山迪克森參議院辦公大樓舉行的參議院銀行、住房和城市事務委員會聽證會上宣誓作證。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0a22%2Flive%2F33428d80-effd-11f1-a094-5fdc692f3e33.jpg.webp&q=75" alt="2026 年 12 月 3 日，英偉達執行長黃仁勳在華盛頓特區國會山迪克森參議院辦公大樓舉行的參議院銀行、住房和城市事務委員會聽證會上宣誓作證。"></div><p align="center"><em>2026 年 12 月 3 日，英偉達執行長黃仁勳在華盛頓特區國會山迪克森參議院辦公大樓舉行的參議院銀行、住房和城市事務委員會聽證會上宣誓作證。</em></p>
 
 圖像來源， Kenny Holston - Pool/Getty Images
 
 自特朗普於2025年重返白宮以來，主要科技公司的老闆似乎成為美國總統身邊的常客。
 
 在11月的美國期中選舉中，民主黨在眾議院與參議院都取得壓倒性勝利。這場勝利部分源於選民的不滿，包括對數據中心、大型科技公司權力、人工智慧威脅，以及那些在某些選民眼中似乎不受約束地掌控整個科技產業的億萬富翁。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div><p align="center"><em>習近平和特朗普</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/06a1/live/d4de3760-f5fd-11f1-9cb5-3146922d28f1.jpg.webp?w=1200&ssl=1&quality=75" alt="工人們在流水線上生產車架"></div><p align="center"><em>工人們在流水線上生產車架</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0194/live/bb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。"></div><p align="center"><em>Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5ef0/live/5675be80-f54d-11f1-a3b0-edb0cfb0b68a.jpg.webp?w=1200&ssl=1&quality=75" alt="英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）"></div><p align="center"><em>英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）</em></p>
 
 如今，當民主黨將於明年1月掌控美國政府立法部門時，這些科技公司預計將面臨嚴格審查。
 
@@ -1758,7 +1640,7 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 現在，他正尋求合併特斯拉與SpaceX，這需要華盛頓的監管批准。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4ca5/live/0dccdc90-effd-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="2025年1月20日，普莉希拉·陳、Meta首席執行官馬克·扎克伯格、勞倫·桑切斯、商人傑夫·貝佐斯、Alphabet首席執行官桑達爾·皮查伊以及商人埃隆·馬斯克等嘉賓出席了在華盛頓特區美國國會大廈舉行的特朗普就職典禮。特朗普將開始他的第二個總統任期，成為美國第47任總統。"></div><p align="center"><em>2025年1月20日，普莉希拉·陳、Meta首席執行官馬克·扎克伯格、勞倫·桑切斯、商人傑夫·貝佐斯、Alphabet首席執行官桑達爾·皮查伊以及商人埃隆·馬斯克等嘉賓出席了在華盛頓特區美國國會大廈舉行的特朗普就職典禮。特朗普將開始他的第二個總統任期，成為美國第47任總統。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4ca5%2Flive%2F0dccdc90-effd-11f1-a094-5fdc692f3e33.jpg.webp&q=75" alt="2025年1月20日，普莉希拉·陳、Meta首席執行官馬克·扎克伯格、勞倫·桑切斯、商人傑夫·貝佐斯、Alphabet首席執行官桑達爾·皮查伊以及商人埃隆·馬斯克等嘉賓出席了在華盛頓特區美國國會大廈舉行的特朗普就職典禮。特朗普將開始他的第二個總統任期，成為美國第47任總統。"></div><p align="center"><em>2025年1月20日，普莉希拉·陳、Meta首席執行官馬克·扎克伯格、勞倫·桑切斯、商人傑夫·貝佐斯、Alphabet首席執行官桑達爾·皮查伊以及商人埃隆·馬斯克等嘉賓出席了在華盛頓特區美國國會大廈舉行的特朗普就職典禮。特朗普將開始他的第二個總統任期，成為美國第47任總統。</em></p>
 
 圖像來源， Shawn Thew-Pool/Getty Images
 
@@ -1784,7 +1666,7 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 儘管如此，民主黨政治人物已要求這些公司保存與我所獲悉的、已規劃但尚未宣布的調查相關的記錄。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/56ba/live/81170590-effd-11f1-99a1-253766e7ad8b.jpg.webp?w=1200&ssl=1&quality=75" alt="2024 年 10 月 27 日星期日，特斯拉公司執行長抵達美國紐約麥迪遜廣場花園，參加與美國前總統川普（圖中未顯示）的競選活動。"></div><p align="center"><em>2024 年 10 月 27 日星期日，特斯拉公司執行長抵達美國紐約麥迪遜廣場花園，參加與美國前總統川普（圖中未顯示）的競選活動。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F56ba%2Flive%2F81170590-effd-11f1-99a1-253766e7ad8b.jpg.webp&q=75" alt="2024 年 10 月 27 日星期日，特斯拉公司執行長抵達美國紐約麥迪遜廣場花園，參加與美國前總統川普（圖中未顯示）的競選活動。"></div><p align="center"><em>2024 年 10 月 27 日星期日，特斯拉公司執行長抵達美國紐約麥迪遜廣場花園，參加與美國前總統川普（圖中未顯示）的競選活動。</em></p>
 
 圖像來源， Adam Gray/Bloomberg via Getty Images
 
@@ -1802,7 +1684,7 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 「考慮到特朗普的工作風格，仍要直接找到他才能發揮影響力，」奧蒂奧向BBC解釋。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5ef9/live/1e0ce490-eeec-11f1-99a1-253766e7ad8b.png.webp?w=1200&ssl=1&quality=75" alt="圖表以100個晶片圖示呈現AI晶片市場的營收份額。其中78個以紅色標示，代表輝達（英偉達）估計佔市場營收的78%；其餘22個以灰色標示，代表博通（Broadcom）、Marvell、AMD及其他業者合計佔22%。資料來源：IDC《半導體市場展望》（2025年4月至6月）。"></div><p align="center"><em>圖表以100個晶片圖示呈現AI晶片市場的營收份額。其中78個以紅色標示，代表輝達（英偉達）估計佔市場營收的78%；其餘22個以灰色標示，代表博通（Broadcom）、Marvell、AMD及其他業者合計佔22%。資料來源：IDC《半導體市場展望》（2025年4月至6月）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5ef9%2Flive%2F1e0ce490-eeec-11f1-99a1-253766e7ad8b.png.webp&q=75" alt="圖表以100個晶片圖示呈現AI晶片市場的營收份額。其中78個以紅色標示，代表輝達（英偉達）估計佔市場營收的78%；其餘22個以灰色標示，代表博通（Broadcom）、Marvell、AMD及其他業者合計佔22%。資料來源：IDC《半導體市場展望》（2025年4月至6月）。"></div><p align="center"><em>圖表以100個晶片圖示呈現AI晶片市場的營收份額。其中78個以紅色標示，代表輝達（英偉達）估計佔市場營收的78%；其餘22個以灰色標示，代表博通（Broadcom）、Marvell、AMD及其他業者合計佔22%。資料來源：IDC《半導體市場展望》（2025年4月至6月）。</em></p>
 
 但在公司戰情室中，已有人開始談論2028年總統選舉會發生什麼，兩位熟悉此類對話的人士表示。
 
@@ -1816,7 +1698,7 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 「我正在假設，很快就會有來自公眾與政治人物的強烈壓力，說讓我們監管……所有這一切，」這位高管告訴我說。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3ad5/live/61c9b750-effd-11f1-99a1-253766e7ad8b.jpg.webp?w=1200&ssl=1&quality=75" alt="2026年5月19日，美國總統特朗普在華盛頓特區白宮宴會廳工程的施工現場旁，向記者介紹其宴會廳建設計劃。"></div><p align="center"><em>2026年5月19日，美國總統特朗普在華盛頓特區白宮宴會廳工程的施工現場旁，向記者介紹其宴會廳建設計劃。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3ad5%2Flive%2F61c9b750-effd-11f1-99a1-253766e7ad8b.jpg.webp&q=75" alt="2026年5月19日，美國總統特朗普在華盛頓特區白宮宴會廳工程的施工現場旁，向記者介紹其宴會廳建設計劃。"></div><p align="center"><em>2026年5月19日，美國總統特朗普在華盛頓特區白宮宴會廳工程的施工現場旁，向記者介紹其宴會廳建設計劃。</em></p>
 
 圖像來源， Chip Somodevilla/Getty Images
 
@@ -1858,7 +1740,7 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 美國、中國、俄羅斯和印度都曾從地面發射導彈，摧毀本國老化或已停用的衛星，完成破壞性動能反衛星試驗。另外九個國家也正在研發類似的「反太空」系統，包括伊朗、朝鮮及韓國。如今，美國聲稱美中兩國均已在太空部署武器，能夠直接從太空發射反衛星導彈。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/bff0/live/3e047350-efee-11f1-99b6-a35a62fa4264.png.webp?w=1200&ssl=1&quality=75" alt="一張經藝術化處理的合成圖片，將太空發射場景疊加在行人和騎單車人士的俯瞰畫面上。"></div><p align="center"><em>一張經藝術化處理的合成圖片，將太空發射場景疊加在行人和騎單車人士的俯瞰畫面上。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fbff0%2Flive%2F3e047350-efee-11f1-99b6-a35a62fa4264.png.webp&q=75" alt="一張經藝術化處理的合成圖片，將太空發射場景疊加在行人和騎單車人士的俯瞰畫面上。"></div><p align="center"><em>一張經藝術化處理的合成圖片，將太空發射場景疊加在行人和騎單車人士的俯瞰畫面上。</em></p>
 
 就在三個月前，美國宣佈已在太空部署武器時，聽起來還像是科幻小說的情節。
 
@@ -1868,7 +1750,7 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 如果太空競賽正逐漸演變成軍備競賽，這對人類究竟意味著什麼？
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/dbb7/live/c1a840c0-efe3-11f1-aa70-5520e578d71a.jpg.webp?w=1200&ssl=1&quality=75" alt="兩名年輕女子使用智能手機上的衛星導航地圖應用程式。"></div><p align="center"><em>兩名年輕女子使用智能手機上的衛星導航地圖應用程式。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdbb7%2Flive%2Fc1a840c0-efe3-11f1-aa70-5520e578d71a.jpg.webp&q=75" alt="兩名年輕女子使用智能手機上的衛星導航地圖應用程式。"></div><p align="center"><em>兩名年輕女子使用智能手機上的衛星導航地圖應用程式。</em></p>
 
 根據Orbital Radar等衛星追蹤網站估計，目前約有1.7萬顆衛星環繞地球運行，涵蓋商業、科研及軍事用途。
 
@@ -1877,14 +1759,6 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 這種依賴在很大程度上「不為公眾所察覺」，因為衛星服務已融入人們視為理所當然的日常科技和基礎設施，例如智能手機、衛星導航，以及網上銀行和支付服務。
 
 不過，巴爾姆說：「一項太空服務中斷，可能會對地面上多個不同領域造成連鎖影響。」
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div><p align="center"><em>習近平和特朗普</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/06a1/live/d4de3760-f5fd-11f1-9cb5-3146922d28f1.jpg.webp?w=1200&ssl=1&quality=75" alt="工人們在流水線上生產車架"></div><p align="center"><em>工人們在流水線上生產車架</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0194/live/bb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。"></div><p align="center"><em>Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5ef0/live/5675be80-f54d-11f1-a3b0-edb0cfb0b68a.jpg.webp?w=1200&ssl=1&quality=75" alt="英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）"></div><p align="center"><em>英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）</em></p>
 
 巴爾姆向BBC表示，在1998年，「銀河四號（Galaxy IV）衛星的機載控制系統發生故障，導致美國約80%至90%的傳呼機無法運作，數百萬人受到影響，包括醫生和緊急聯絡人員。」
 
@@ -1908,7 +1782,7 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 「相反，如果一個大型衛星星座損失了數顆衛星，只要其他衛星能夠接替其功能，短期內的影響可能相當有限。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7cc2/live/95347120-efe4-11f1-aa70-5520e578d71a.jpg.webp?w=1200&ssl=1&quality=75" alt="歐洲太空總署太陽與日球層觀測站的天文學家於2002年拍攝的照片，捕捉到太陽爆發兩次耀斑的情景。"></div><p align="center"><em>歐洲太空總署太陽與日球層觀測站的天文學家於2002年拍攝的照片，捕捉到太陽爆發兩次耀斑的情景。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7cc2%2Flive%2F95347120-efe4-11f1-aa70-5520e578d71a.jpg.webp&q=75" alt="歐洲太空總署太陽與日球層觀測站的天文學家於2002年拍攝的照片，捕捉到太陽爆發兩次耀斑的情景。"></div><p align="center"><em>歐洲太空總署太陽與日球層觀測站的天文學家於2002年拍攝的照片，捕捉到太陽爆發兩次耀斑的情景。</em></p>
 
 圖像來源， SOHO/ESA/NASA/Getty Images
 
@@ -1928,7 +1802,7 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 「依賴衛星通訊、物流和定位服務的企業，也可能難以協調送貨、追蹤車輛，以及與供應商和客戶保持聯繫。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/501e/live/92c14ad0-b105-11f1-b1d1-571ed4d7ff2c.jpg.webp?w=1200&ssl=1&quality=75" alt="一張太空碎片的示意圖。"></div><p align="center"><em>一張太空碎片的示意圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F501e%2Flive%2F92c14ad0-b105-11f1-b1d1-571ed4d7ff2c.jpg.webp&q=75" alt="一張太空碎片的示意圖。"></div><p align="center"><em>一張太空碎片的示意圖。</em></p>
 
 「緊急救援人員或許仍可使用地面通訊和其他導航系統，但如果依賴衛星的定位、時間同步或通訊服務無法使用，救援工作便可能更加困難。
 
@@ -1938,7 +1812,7 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 「地面電訊、光纖網絡、傳統導航方法及後備系統，仍可繼續提供部分服務。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/22a3/live/37b00320-efe4-11f1-aa70-5520e578d71a.jpg.webp?w=1200&ssl=1&quality=75" alt="一張美國政府的照片顯示，1962年6月一枚原子彈在太空引爆後，夏威夷檀香山上空出現亮光。"></div><p align="center"><em>一張美國政府的照片顯示，1962年6月一枚原子彈在太空引爆後，夏威夷檀香山上空出現亮光。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F22a3%2Flive%2F37b00320-efe4-11f1-aa70-5520e578d71a.jpg.webp&q=75" alt="一張美國政府的照片顯示，1962年6月一枚原子彈在太空引爆後，夏威夷檀香山上空出現亮光。"></div><p align="center"><em>一張美國政府的照片顯示，1962年6月一枚原子彈在太空引爆後，夏威夷檀香山上空出現亮光。</em></p>
 
 倫敦國王學院國防分析專家馬克·希爾伯恩博士（Dr Mark Hilborne）表示，在冷戰時期，大多數衛星都用於軍事用途。
 
@@ -1948,7 +1822,7 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 然而，希爾伯恩說：「我們正目睹一種新的局面，太空被形容為軍事行動及作戰的領域。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6d03/live/2ad1fc70-efe5-11f1-aa70-5520e578d71a.jpg.webp?w=1200&ssl=1&quality=75" alt="一張美國海軍的照片顯示，一枚RIM-161「標準三型」導彈射向太空中一顆隸屬美國國防部國家偵察局、已停止運作的衛星。"></div><p align="center"><em>一張美國海軍的照片顯示，一枚RIM-161「標準三型」導彈射向太空中一顆隸屬美國國防部國家偵察局、已停止運作的衛星。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6d03%2Flive%2F2ad1fc70-efe5-11f1-aa70-5520e578d71a.jpg.webp&q=75" alt="一張美國海軍的照片顯示，一枚RIM-161「標準三型」導彈射向太空中一顆隸屬美國國防部國家偵察局、已停止運作的衛星。"></div><p align="center"><em>一張美國海軍的照片顯示，一枚RIM-161「標準三型」導彈射向太空中一顆隸屬美國國防部國家偵察局、已停止運作的衛星。</em></p>
 
 外界普遍認為，俄羅斯在2022年2月從地面入侵烏克蘭的數小時前，曾發動網絡攻擊，令覆蓋歐洲的一套商業衛星系統無法正常運作。
 
@@ -1976,7 +1850,7 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 *2026-12-02 07:09｜更新：2026-12-03 12:28｜標籤：亞洲、中國、中美關係、美國、航天、太空人、美國太空總署（NASA）、軍事*
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ae7e/live/b483fd50-edf7-11f1-a33e-c34faf513a6e.jpg.webp?w=1200&ssl=1&quality=75" alt="Clouds swirl on the Earth&#x27;s surface as seen from space in a photo taken by an astronaut"></div><p align="center"><em>Clouds swirl on the Earth&#x27;s surface as seen from space in a photo taken by an astronaut</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fae7e%2Flive%2Fb483fd50-edf7-11f1-a33e-c34faf513a6e.jpg.webp&q=75" alt="Clouds swirl on the Earth&#x27;s surface as seen from space in a photo taken by an astronaut"></div><p align="center"><em>Clouds swirl on the Earth&#x27;s surface as seen from space in a photo taken by an astronaut</em></p>
 
 美國國防部表示，中國近期測試了一套太空武器系統。
 
@@ -1993,14 +1867,6 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 週二被問及中國這次太空武器測試時，美國總統特朗普表示，美方正在「關注」此事，並補充稱：「我們也在太空測試很多東西。」
 
 今年9月，美國首次公開承認曾測試太空武器。美國空軍部長（Secretary of the Air Force）特洛伊·梅因克（Troy Meink）當時表示，這種「軌道武器」（on-orbit weapon）是保護美軍部隊免受敵對行動威脅所必需的。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div><p align="center"><em>習近平和特朗普</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/06a1/live/d4de3760-f5fd-11f1-9cb5-3146922d28f1.jpg.webp?w=1200&ssl=1&quality=75" alt="工人們在流水線上生產車架"></div><p align="center"><em>工人們在流水線上生產車架</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0194/live/bb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。"></div><p align="center"><em>Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5ef0/live/5675be80-f54d-11f1-a3b0-edb0cfb0b68a.jpg.webp?w=1200&ssl=1&quality=75" alt="英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）"></div><p align="center"><em>英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）</em></p>
 
 中國當時回應稱，應警惕在太空展開「軍備競賽」。
 
@@ -2026,9 +1892,9 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 中美之間的博弈可能會對能源成本產生重大影響，但誰會最終獲勝？
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f941/live/bbd385b0-dc42-11f1-a701-fddedf244c16.jpg.webp?w=1200&ssl=1&quality=75" alt="一張經過處理的圖片，左上角顯示一台石油鑽孔機，右下角顯示一台風力渦輪機。"></div><p align="center"><em>一張經過處理的圖片，左上角顯示一台石油鑽孔機，右下角顯示一台風力渦輪機。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff941%2Flive%2Fbbd385b0-dc42-11f1-a701-fddedf244c16.jpg.webp&q=75" alt="一張經過處理的圖片，左上角顯示一台石油鑽孔機，右下角顯示一台風力渦輪機。"></div><p align="center"><em>一張經過處理的圖片，左上角顯示一台石油鑽孔機，右下角顯示一台風力渦輪機。</em></p>
 
-![](https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9bf8/live/04c9a740-dc43-11f1-93e1-3b657b665bcf.png.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9bf8%2Flive%2F04c9a740-dc43-11f1-93e1-3b657b665bcf.png.webp&q=75)
 
 一座位於北海（North Sea）的天然氣鑽井平台、一個位於美國德州（Texas）的油田，以及一家位於中國的太陽能板工廠，看似彼此毫不相關，但你的能源帳單卻說明了一切。
 
@@ -2043,14 +1909,6 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 要限制未來升溫幅度並避免氣候變化最嚴重的後果，減少碳排放至關重要。然而，在減排的同時壓低能源價格，正被證明是一項艱鉅任務，而且不僅是英國面對這個問題。
 
 本週，各國領袖在土耳其安塔利亞（Antalya）出席聯合國氣候峰會COP31之際，全球各地都在面對同樣的矛盾。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div><p align="center"><em>習近平和特朗普</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/06a1/live/d4de3760-f5fd-11f1-9cb5-3146922d28f1.jpg.webp?w=1200&ssl=1&quality=75" alt="工人們在流水線上生產車架"></div><p align="center"><em>工人們在流水線上生產車架</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0194/live/bb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。"></div><p align="center"><em>Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5ef0/live/5675be80-f54d-11f1-a3b0-edb0cfb0b68a.jpg.webp?w=1200&ssl=1&quality=75" alt="英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）"></div><p align="center"><em>英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）</em></p>
 
 能源和氣候政策已成為兩大能源超級大國競爭的前線，而其他國家則夾在其中。
 
@@ -2074,7 +1932,7 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 沒有多少國家比英國更容易受到能源衝擊的影響——天然氣為大部分住宅供暖，而且在許多時候亦決定了批發電價水平。根據智庫「能源與氣候信息小組」（Energy & Climate Intelligence Unit, ECIU）及第三代環境主義組織（E3G）的估算，俄羅斯入侵烏克蘭後引發的上一輪能源危機，令英國家庭額外承擔約630億英鎊開支，平均每戶增加約2,200英鎊（2,970美元；2.16萬元人民幣；8.95萬元新台幣）。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1c0d/live/db7510a0-dc51-11f1-b441-2b33b063138f.jpg.webp?w=1200&ssl=1&quality=75" alt="海岸邊一排風力渦輪機，左側飄揚著英國國旗。"></div><p align="center"><em>海岸邊一排風力渦輪機，左側飄揚著英國國旗。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1c0d%2Flive%2Fdb7510a0-dc51-11f1-b441-2b33b063138f.jpg.webp&q=75" alt="海岸邊一排風力渦輪機，左側飄揚著英國國旗。"></div><p align="center"><em>海岸邊一排風力渦輪機，左側飄揚著英國國旗。</em></p>
 
 英國如今使用的天然氣中，來自本國北海油氣田的比例已不足一半，而進口能源往往來自後來證明並不穩定或不可靠的地區。
 
@@ -2098,7 +1956,7 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 據報，該議題已在內閣內部引起分歧，而政府預計將於數週內作出決定。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/df0c/live/e06827a0-dc51-11f1-93e1-3b657b665bcf.jpg.webp?w=1200&ssl=1&quality=75" alt="在傑克道，方寶妮站在艾禮遜（Douglas Alexander）和施榮禮（John Swinney）之間。"></div><p align="center"><em>在傑克道，方寶妮站在艾禮遜（Douglas Alexander）和施榮禮（John Swinney）之間。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdf0c%2Flive%2Fe06827a0-dc51-11f1-93e1-3b657b665bcf.jpg.webp&q=75" alt="在傑克道，方寶妮站在艾禮遜（Douglas Alexander）和施榮禮（John Swinney）之間。"></div><p align="center"><em>在傑克道，方寶妮站在艾禮遜（Douglas Alexander）和施榮禮（John Swinney）之間。</em></p>
 
 圖像來源， Press Association
 
@@ -2126,7 +1984,7 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 傑克道天然氣田的儲量，只相當於英國數個月的天然氣需求；至於羅斯班克油田，儲量則不足以滿足英國一年的石油消耗量。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d70f/live/cf5cc060-dc51-11f1-a701-fddedf244c16.jpg.webp?w=1200&ssl=1&quality=75" alt="花圈拼出「羅斯班克」（Rosebank）的字樣，而戴著口罩的抗議者則舉著反對北海鑽探的標語。"></div><p align="center"><em>花圈拼出「羅斯班克」（Rosebank）的字樣，而戴著口罩的抗議者則舉著反對北海鑽探的標語。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd70f%2Flive%2Fcf5cc060-dc51-11f1-a701-fddedf244c16.jpg.webp&q=75" alt="花圈拼出「羅斯班克」（Rosebank）的字樣，而戴著口罩的抗議者則舉著反對北海鑽探的標語。"></div><p align="center"><em>花圈拼出「羅斯班克」（Rosebank）的字樣，而戴著口罩的抗議者則舉著反對北海鑽探的標語。</em></p>
 
 上週，英國政府提出法案，計劃把禁止發出新的油氣勘探牌照正式寫入法律。
 
@@ -2178,7 +2036,7 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 然而，科學家認為，要把全球升溫幅度控制在攝氏1.5度以內，所需的減排幅度約為上述水平的十倍。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2abc/live/d4c52e70-dc51-11f1-b441-2b33b063138f.jpg.webp?w=1200&ssl=1&quality=75" alt="美國總統特朗普穿著藍色西裝，繫著紫色領帶，並指著前方。"></div><p align="center"><em>美國總統特朗普穿著藍色西裝，繫著紫色領帶，並指著前方。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2abc%2Flive%2Fd4c52e70-dc51-11f1-b441-2b33b063138f.jpg.webp&q=75" alt="美國總統特朗普穿著藍色西裝，繫著紫色領帶，並指著前方。"></div><p align="center"><em>美國總統特朗普穿著藍色西裝，繫著紫色領帶，並指著前方。</em></p>
 
 亞洲協會政策研究所（Asia Society Policy Institute）研究員李碩形容這是一場「角色逆轉」。
 
@@ -2202,7 +2060,7 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 *2026-12-09 08:03｜標籤：中國、中共、共產主義、習近平、政治、經濟*
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c6bd/live/92e270b0-f39b-11f1-84df-9974cd2a2cdf.jpg.webp?w=1200&ssl=1&quality=75" alt="張國清"></div><p align="center"><em>張國清</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc6bd%2Flive%2F92e270b0-f39b-11f1-84df-9974cd2a2cdf.jpg.webp&q=75" alt="張國清"></div><p align="center"><em>張國清</em></p>
 
 上海市委書記陳吉寧於11月24日被宣佈落馬後，不到兩週，12月7日，中國官方任命國務院副總理張國清兼任上海市委書記。此時，距離中共「二十一大」召開不足一年。
 
@@ -2220,15 +2078,7 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 前美國中情局（CIA）中國分析師、中國戰略集團（China Strategies Group）創辦人克里斯托弗·約翰遜（Christopher K. Johnson）也注意到張國清的履歷。他在近期一場Sinocism舉辦的線上活動中指出：「張國清去過很多地方『收拾殘局』：薄熙來事件後不久到了重慶，孫政才落馬時他在那裡；後來去天津，據我所知，是在當地主要領導被撤換之後；遼寧也是如此。他在這方面有很長的經歷，這是原因之一。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div><p align="center"><em>習近平和特朗普</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/06a1/live/d4de3760-f5fd-11f1-9cb5-3146922d28f1.jpg.webp?w=1200&ssl=1&quality=75" alt="工人們在流水線上生產車架"></div><p align="center"><em>工人們在流水線上生產車架</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0194/live/bb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。"></div><p align="center"><em>Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5ef0/live/5675be80-f54d-11f1-a3b0-edb0cfb0b68a.jpg.webp?w=1200&ssl=1&quality=75" alt="英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）"></div><p align="center"><em>英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e7c4/live/b5b75f10-f39b-11f1-99b6-a35a62fa4264.jpg.webp?w=1200&ssl=1&quality=75" alt="2025年3月中國兩會期間，張國清和陳吉寧在會場交談。1年9個月後，陳吉寧落馬，張國清赴上海「收拾殘局」。"></div><p align="center"><em>2025年3月中國兩會期間，張國清和陳吉寧在會場交談。1年9個月後，陳吉寧落馬，張國清赴上海「收拾殘局」。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe7c4%2Flive%2Fb5b75f10-f39b-11f1-99b6-a35a62fa4264.jpg.webp&q=75" alt="2025年3月中國兩會期間，張國清和陳吉寧在會場交談。1年9個月後，陳吉寧落馬，張國清赴上海「收拾殘局」。"></div><p align="center"><em>2025年3月中國兩會期間，張國清和陳吉寧在會場交談。1年9個月後，陳吉寧落馬，張國清赴上海「收拾殘局」。</em></p>
 
 對於張國清的任命，約翰遜還提到，除了「救火」履歷之外，可能還有經濟發展上的考慮。
 
@@ -2248,7 +2098,7 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 不過，約翰遜也藉此反思中國研究界的思維定勢。他說，「我們有時也仍困在過去約20年的所謂『規範』裡：官員會逐級晉升，而且應該一直往上走。所以看到有人進了政治局，我們就認為他是常委會的競爭者。但在本屆中央委員會任期內，習近平已經多次證明，他未必認同這種邏輯。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2c8a/live/023d3710-f39c-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="2023年9月，張國清赴俄羅斯符拉迪沃斯託克（海參崴）參加東方經濟論壇，於普京握手、會談。"></div><p align="center"><em>2023年9月，張國清赴俄羅斯符拉迪沃斯託克（海參崴）參加東方經濟論壇，於普京握手、會談。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2c8a%2Flive%2F023d3710-f39c-11f1-a094-5fdc692f3e33.jpg.webp&q=75" alt="2023年9月，張國清赴俄羅斯符拉迪沃斯託克（海參崴）參加東方經濟論壇，於普京握手、會談。"></div><p align="center"><em>2023年9月，張國清赴俄羅斯符拉迪沃斯託克（海參崴）參加東方經濟論壇，於普京握手、會談。</em></p>
 
 「張國清其實比陳吉寧小幾個月，卻從未有人說過他可能成為接班人選。」史宗瀚分析，張國清有幾個特點：一是從不染髮，看上去總比陳吉寧年長；二是早年曾派駐中國北方工業公司德黑蘭代表處，被視為「伊朗問題專家」。
 
@@ -2264,7 +2114,7 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 2013年4月，習近平上台不久，張國清離開工作20多年的軍工係統，出任中共重慶市委副書記，首次進入地方官場。這與當時大批技術官僚從航天、軍工和高校等系統調入政壇的趨勢吻合，中共中央政治局委員、重慶市委書記袁家軍和剛剛落馬的陳吉寧也屬於這一類。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/73ab/live/4227fa40-f39c-11f1-99a1-253766e7ad8b.jpg.webp?w=1200&ssl=1&quality=75" alt="張國清的仕途起點是重慶，他於當時重慶市長黃奇帆共事，並在2016年底黃奇帆辭職後任代市長。"></div><p align="center"><em>張國清的仕途起點是重慶，他於當時重慶市長黃奇帆共事，並在2016年底黃奇帆辭職後任代市長。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F73ab%2Flive%2F4227fa40-f39c-11f1-99a1-253766e7ad8b.jpg.webp&q=75" alt="張國清的仕途起點是重慶，他於當時重慶市長黃奇帆共事，並在2016年底黃奇帆辭職後任代市長。"></div><p align="center"><em>張國清的仕途起點是重慶，他於當時重慶市長黃奇帆共事，並在2016年底黃奇帆辭職後任代市長。</em></p>
 
 張國清抵達重慶時正值「後薄熙來時代」，距離薄熙來下台僅一年。2016年12月，重慶市長黃奇帆辭職，張國清出任代市長，次年1月轉正。此時，距離市委書記孫政才落馬還有六個月。
 
@@ -2288,7 +2138,7 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 美國聯邦儲備局的利率決策影響廣泛，從房屋貸款到汽車貸款都會受到影響。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/603d/live/f10b6700-f3e6-11f1-bdba-ebb1423ae681.jpg.webp?w=1200&ssl=1&quality=75" alt="2026年5月22日，美國華盛頓白宮東廳舉行宣誓就職儀式期間，美國總統唐納德·特朗普（Donald Trump，右）與美國聯邦儲備局主席凱文·沃什（Kevin Warsh）靠近彼此交談。"></div><p align="center"><em>2026年5月22日，美國華盛頓白宮東廳舉行宣誓就職儀式期間，美國總統唐納德·特朗普（Donald Trump，右）與美國聯邦儲備局主席凱文·沃什（Kevin Warsh）靠近彼此交談。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F603d%2Flive%2Ff10b6700-f3e6-11f1-bdba-ebb1423ae681.jpg.webp&q=75" alt="2026年5月22日，美國華盛頓白宮東廳舉行宣誓就職儀式期間，美國總統唐納德·特朗普（Donald Trump，右）與美國聯邦儲備局主席凱文·沃什（Kevin Warsh）靠近彼此交談。"></div><p align="center"><em>2026年5月22日，美國華盛頓白宮東廳舉行宣誓就職儀式期間，美國總統唐納德·特朗普（Donald Trump，右）與美國聯邦儲備局主席凱文·沃什（Kevin Warsh）靠近彼此交談。</em></p>
 
 圖像來源， Bloomberg via Getty Images
 
@@ -2305,14 +2155,6 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 以下是關於利率及其重要性，你需要了解的資訊。
 
 利率決定個人與企業借貸的成本，例如信用卡、房屋貸款或企業貸款的利息，同時也影響人們存款所能獲得的回報。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div><p align="center"><em>習近平和特朗普</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/06a1/live/d4de3760-f5fd-11f1-9cb5-3146922d28f1.jpg.webp?w=1200&ssl=1&quality=75" alt="工人們在流水線上生產車架"></div><p align="center"><em>工人們在流水線上生產車架</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0194/live/bb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。"></div><p align="center"><em>Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5ef0/live/5675be80-f54d-11f1-a3b0-edb0cfb0b68a.jpg.webp?w=1200&ssl=1&quality=75" alt="英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）"></div><p align="center"><em>英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）</em></p>
 
 美聯儲透過設定聯邦基金利率（federal funds rate）的目標區間，影響美國整體利率水準。聯邦基金利率是商業銀行之間進行隔夜借貸時使用的利率。
 
@@ -2402,7 +2244,7 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 梁傑財下班乘搭地鐵回家途中遭三名青少年襲擊，當中包括一名12歲男童。他們分別被控謀殺、企圖謀殺及襲擊等罪名。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/bb22/live/9f236e40-f190-11f1-9579-391855c56e75.jpg.webp?w=1200&ssl=1&quality=75" alt="紐約市民抗議"></div><p align="center"><em>紐約市民抗議</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fbb22%2Flive%2F9f236e40-f190-11f1-9579-391855c56e75.jpg.webp&q=75" alt="紐約市民抗議"></div><p align="center"><em>紐約市民抗議</em></p>
 
 中國移民廚師梁傑財（Liang Jie Cai）在紐約地鐵站遭人毆打致死，引發全美各地民眾抗議聲浪。
 
@@ -2416,15 +2258,7 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 梁傑財在中國大陸與台灣的親屬，已獲批緊急簽證可前往美國，當中包括他11歲的兒子。
 
-![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0prx5ks.jpg.webp?w=1200&ssl=1&quality=75)
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div><p align="center"><em>習近平和特朗普</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/06a1/live/d4de3760-f5fd-11f1-9cb5-3146922d28f1.jpg.webp?w=1200&ssl=1&quality=75" alt="工人們在流水線上生產車架"></div><p align="center"><em>工人們在流水線上生產車架</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0194/live/bb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。"></div><p align="center"><em>Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5ef0/live/5675be80-f54d-11f1-a3b0-edb0cfb0b68a.jpg.webp?w=1200&ssl=1&quality=75" alt="英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）"></div><p align="center"><em>英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）</em></p>
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0prx5ks.jpg.webp&q=75)
 
 警方表示，11月25日晚上美東時間約9時30分，梁傑財在粵菜餐館下班後乘搭地鐵回家，期間在布魯克林一列地鐵車廂內遭兩名男童接近。
 
@@ -2440,7 +2274,7 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 紐約市法醫辦公室於周六表示，這宗死亡事件被裁定為他殺，梁傑財死於頭部頭部鈍力創傷。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/95bd/live/6989e6e0-f304-11f1-99a1-253766e7ad8b.jpg.webp?w=1200&ssl=1&quality=75" alt="紐約Fort Hamilton Parkway地鐵站月台，有人獻上鮮花哀悼梁傑財"></div><p align="center"><em>紐約Fort Hamilton Parkway地鐵站月台，有人獻上鮮花哀悼梁傑財</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F95bd%2Flive%2F6989e6e0-f304-11f1-99a1-253766e7ad8b.jpg.webp&q=75" alt="紐約Fort Hamilton Parkway地鐵站月台，有人獻上鮮花哀悼梁傑財"></div><p align="center"><em>紐約Fort Hamilton Parkway地鐵站月台，有人獻上鮮花哀悼梁傑財</em></p>
 
 三名疑犯均未成年，警方沒有公開他們的姓名。他們分別是一名17歲少年、一名15歲少女，以及現年13歲男童。
 
@@ -2472,7 +2306,7 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 他表示，目前尚無足夠證據以仇恨罪起訴任何人。但當局呼籲，任何掌握可能涉及歧視動機證據的人士提供資料。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/207c/live/1c1430a0-f304-11f1-99a1-253766e7ad8b.jpg.webp?w=1200&ssl=1&quality=75" alt="梁傑財"></div><p align="center"><em>梁傑財</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F207c%2Flive%2F1c1430a0-f304-11f1-99a1-253766e7ad8b.jpg.webp&q=75" alt="梁傑財"></div><p align="center"><em>梁傑財</em></p>
 
 梁傑財來自中國廣東，2022年來到美國。
 
@@ -2502,7 +2336,7 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 香港宏福苑大火一周年，BBC中文紀錄多位難屬如何走過災後一年。這場香港數十年以最致命災難奪去168條性命，1984戶失去家園，包括喪失丈夫與爸爸的Christy一家與父母雙亡的蘇先生。一年來，災民一邊重建新生活，一邊等待調查報告、申請法律援助，一邊向年幼孩子解釋死亡。調查結論公布後，官員辭職，數十人被捕或起訴。但對許多仍在傷痛中家庭來說，一切遠遠未及完結。
 
-![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1024x576/p0ppqr8t.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0ppqr8t.jpg&q=75)
 
 香港宏福苑大火一周年，BBC中文專訪多位遇難者家屬，紀錄他們災後如何走過一年。2025年11月26日，大埔宏福苑發生香港數十年以最致命火災，奪去168條性命，1984戶失去家園。
 
@@ -2524,7 +2358,7 @@ Christy全家居於最先起火的宏昌閣，她的丈夫逃生時在樓梯間�
 
 真人短劇遇冷之際，橫店推出遊客自費拍攝短劇體驗。從《甄嬛傳》到「龍王歸來」，普通人花388元圓主角夢，在鏡頭前宣洩現實生活中無法釋放的情緒。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6d9e/live/dbc167b0-f1a1-11f1-b840-d5fc1d3f36fd.jpg.webp?w=1200&ssl=1&quality=75" alt="橫店影視城裡，古裝扮相的兩個人正在搭戲。"></div><p align="center"><em>橫店影視城裡，古裝扮相的兩個人正在搭戲。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6d9e%2Flive%2Fdbc167b0-f1a1-11f1-b840-d5fc1d3f36fd.jpg.webp&q=75" alt="橫店影視城裡，古裝扮相的兩個人正在搭戲。"></div><p align="center"><em>橫店影視城裡，古裝扮相的兩個人正在搭戲。</em></p>
 
 「娘娘，娘娘，臣妾要告發熹貴妃私通，穢亂後宮，罪不容誅！」
 
@@ -2536,19 +2370,11 @@ Christy全家居於最先起火的宏昌閣，她的丈夫逃生時在樓梯間�
 
 今年10月，來自廣東的薛女士和朋友原本計劃到橫店旅遊。出發前，她在社交平台小紅書上看到短劇體驗項目的介紹，便順手預約了一場。化妝、換裝、戴頭飾、背台詞，再到正式拍攝完成，一套流程下來約一個半小時。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1fce/live/fb488aa0-f1a1-11f1-b840-d5fc1d3f36fd.jpg.webp?w=1200&ssl=1&quality=75" alt="橫店影視基地內，導演正在給遊客演員說戲。"></div><p align="center"><em>橫店影視基地內，導演正在給遊客演員說戲。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1fce%2Flive%2Ffb488aa0-f1a1-11f1-b840-d5fc1d3f36fd.jpg.webp&q=75" alt="橫店影視基地內，導演正在給遊客演員說戲。"></div><p align="center"><em>橫店影視基地內，導演正在給遊客演員說戲。</em></p>
 
 近年來，隨著微短劇爆發式增長，橫店這座中國最大的影視拍攝基地也開始將「當演員」本身包裝成一種旅遊產品。當真人短劇行業進入調整期，越來越多普通觀眾卻願意為一次短暫的「主角夢」掏錢買單。
 
 在橫店影視城負責素人短劇拍攝項目的張金泉導演記得，在今年國慶假期，僅明清宮一個區域，每天就要給來自中國各地的遊客拍攝上百部體驗式短劇，這意味著明清宮的7個取景地需要同時開工，每個待機導演需要拍攝15部以上。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div><p align="center"><em>習近平和特朗普</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/06a1/live/d4de3760-f5fd-11f1-9cb5-3146922d28f1.jpg.webp?w=1200&ssl=1&quality=75" alt="工人們在流水線上生產車架"></div><p align="center"><em>工人們在流水線上生產車架</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0194/live/bb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。"></div><p align="center"><em>Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5ef0/live/5675be80-f54d-11f1-a3b0-edb0cfb0b68a.jpg.webp?w=1200&ssl=1&quality=75" alt="英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）"></div><p align="center"><em>英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）</em></p>
 
 「這還是我們只拍了提前預約的遊客的情況下，有些遊客想現場買票來玩，我們都拒絕了，真的拍不過來。」張金泉這樣說。
 
@@ -2566,7 +2392,7 @@ Christy全家居於最先起火的宏昌閣，她的丈夫逃生時在樓梯間�
 
 和BBC中文對話的兩位專程從廣東、上海前往橫店體驗這個項目的遊客均表示：「真的很好玩......很值。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/167a/live/18b7ca10-f1a2-11f1-b840-d5fc1d3f36fd.jpg.webp?w=1200&ssl=1&quality=75" alt="橫店影視基地裡，場記正在準備卡戲。"></div><p align="center"><em>橫店影視基地裡，場記正在準備卡戲。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F167a%2Flive%2F18b7ca10-f1a2-11f1-b840-d5fc1d3f36fd.jpg.webp&q=75" alt="橫店影視基地裡，場記正在準備卡戲。"></div><p align="center"><em>橫店影視基地裡，場記正在準備卡戲。</em></p>
 
 橫店影視基地告訴BBC中文，僅在明清宮這一個拍攝取景地，橫店就準備了21部劇本供遊客體驗，其中包括《甄嬛傳》的《翠果，打爛她的嘴》、《滴血驗親》、《臣妾要告發熹貴妃私通》等經典橋段。
 
@@ -2582,7 +2408,7 @@ Christy全家居於最先起火的宏昌閣，她的丈夫逃生時在樓梯間�
 
 「生活中大多數好人太憋屈了，只能到戲裡面發洩一下。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/077e/live/3014edf0-f1a2-11f1-b840-d5fc1d3f36fd.jpg.webp?w=1200&ssl=1&quality=75" alt="橫店影視基地內，正字拍攝一個古裝角色試圖打人巴掌但被攔下來的場景。"></div><p align="center"><em>橫店影視基地內，正字拍攝一個古裝角色試圖打人巴掌但被攔下來的場景。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F077e%2Flive%2F3014edf0-f1a2-11f1-b840-d5fc1d3f36fd.jpg.webp&q=75" alt="橫店影視基地內，正字拍攝一個古裝角色試圖打人巴掌但被攔下來的場景。"></div><p align="center"><em>橫店影視基地內，正字拍攝一個古裝角色試圖打人巴掌但被攔下來的場景。</em></p>
 
 40歲的張金泉已在橫店待了近15年。從早年的電視劇，到後來的網絡電影、短劇，再到如今的AI內容，他見證了中國影視行業一輪又一輪風口更替。因此他並不意外人們為什麼偏愛扮演反派。
 
@@ -2598,7 +2424,7 @@ Christy全家居於最先起火的宏昌閣，她的丈夫逃生時在樓梯間�
 
 還有一條評論這麼說：「打工人終於迎來了自己的爽文時刻。」這條評論獲得了兩萬按讚。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ba12/live/4da1a070-f1a2-11f1-b840-d5fc1d3f36fd.jpg.webp?w=1200&ssl=1&quality=75" alt="橫店影視基地內，正在拍兩個古裝角色對手戲。"></div><p align="center"><em>橫店影視基地內，正在拍兩個古裝角色對手戲。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fba12%2Flive%2F4da1a070-f1a2-11f1-b840-d5fc1d3f36fd.jpg.webp&q=75" alt="橫店影視基地內，正在拍兩個古裝角色對手戲。"></div><p align="center"><em>橫店影視基地內，正在拍兩個古裝角色對手戲。</em></p>
 
 10月底，抖音集團數據公布，按照中國用戶使用時長計算，短劇平台紅果已經成為中國移動互聯網第四大軟體，僅次於抖音、微信和抖音極速版。與此同時，廣電總局亦發佈數據指出，截止近年10月，中國上線短劇中，AI短劇的佔比超過94%。
 
@@ -2624,7 +2450,7 @@ BBC中文閱覽過的一個橫店通告群組裡，一個真人劇的男一號�
 
 沈伯洋落敗，但「洋流」引發的「造神」爭議未止。BBC中文訪問了選民與學者，探討台灣政治為何反覆出現對政治人物的熱烈擁戴與失望，「造神、失望、毀神」三部曲的循環是否正在加速。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/eb18/live/752071b0-f2bc-11f1-99a1-253766e7ad8b.jpg.webp?w=1200&ssl=1&quality=75" alt="洋流"></div><p align="center"><em>洋流</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Feb18%2Flive%2F752071b0-f2bc-11f1-99a1-253766e7ad8b.jpg.webp&q=75" alt="洋流"></div><p align="center"><em>洋流</em></p>
 
 沈伯洋落敗，但「洋流」未減退，部分支持者的言論和邊哭邊追車等畫面，在選後持續引發「造神」爭議。BBC中文訪問了選民與學者，探討台灣政治為何反覆出現對政治人物的熱烈擁戴與失望，「造神、失望、毀神」三部曲的循環是否正在加速。
 
@@ -2642,15 +2468,7 @@ BBC中文閱覽過的一個橫店通告群組裡，一個真人劇的男一號�
 
 在激烈的台北選戰中，沈伯洋最終以66萬票、45.69%得票率，敗給蔣萬安的78萬票、53.72%得票率。不過，這已是民進黨自1998年陳水扁競逐連任失利以來，在台北市長選舉中的最佳成績。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div><p align="center"><em>習近平和特朗普</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/06a1/live/d4de3760-f5fd-11f1-9cb5-3146922d28f1.jpg.webp?w=1200&ssl=1&quality=75" alt="工人們在流水線上生產車架"></div><p align="center"><em>工人們在流水線上生產車架</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0194/live/bb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。"></div><p align="center"><em>Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5ef0/live/5675be80-f54d-11f1-a3b0-edb0cfb0b68a.jpg.webp?w=1200&ssl=1&quality=75" alt="英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）"></div><p align="center"><em>英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）</em></p>
-
-![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pqhx4z.jpg.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pqhx4z.jpg.webp&q=75)
 
 Lillian說，她用了兩天來消化敗選的情緒，但仍樂見沈伯洋帶動綠營在全台灣的選情，也讓更多人認識她所支持的政治人物。
 
@@ -2666,7 +2484,7 @@ Lillian說，她用了兩天來消化敗選的情緒，但仍樂見沈伯洋帶�
 
 他續說，這次選舉讓他在其年齡層間「有一種找不到同溫層的幻覺」，「可能如同大罷免一樣，蔣萬安的支持者深怕被出征，而選擇低調不表態」。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1a15/live/b1336e60-f2bb-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="洋流支持者"></div><p align="center"><em>洋流支持者</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1a15%2Flive%2Fb1336e60-f2bb-11f1-a094-5fdc692f3e33.jpg.webp&q=75" alt="洋流支持者"></div><p align="center"><em>洋流支持者</em></p>
 
 圖像來源， AFP via Getty Images
 
@@ -2678,7 +2496,7 @@ Lillian說，她用了兩天來消化敗選的情緒，但仍樂見沈伯洋帶�
 
 不過，林子立也認為「洋流」改變了台灣的選舉文化。過去選戰往往充斥撕裂、對立與負面攻擊；「洋流」則帶動較正面的選風，讓候選人專注闡述政見。
 
-![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pllr5c.jpg.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pllr5c.jpg.webp&q=75)
 
 但正面的選風，似乎並未感染到整個社會，選後台灣輿論對於洋流是否「造神」的討論未有減少。
 
@@ -2694,7 +2512,7 @@ Lillian對這種支持者熱情引起的爭議並不陌生，她談到去年的�
 
 不過，她也說面對看來「過份完美」的政治人物，她其實不無戒心——因為她曾兩度投票給柯文哲，後來失望。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1569/live/dbd7b8b0-f2bb-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="柯文哲"></div><p align="center"><em>柯文哲</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1569%2Flive%2Fdbd7b8b0-f2bb-11f1-a094-5fdc692f3e33.jpg.webp&q=75" alt="柯文哲"></div><p align="center"><em>柯文哲</em></p>
 
 柯文哲是台大醫院外科醫師出身，2014年在民進黨禮讓下以無黨籍參選台北市長，憑藉直率的政治素人形象，打出「白色力量」旗號，主張超越藍綠兩黨對立，以逾85萬票當選，成為政壇新星。
 
@@ -2710,7 +2528,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 「那當然裡面有真實的，也可能有被捏造的，但是目前為止，我也沒辦法完全相信他是完全的清白，或者是完全沒有任何做錯。」Jason說。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/30be/live/b0146270-f2be-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="沈伯洋在競選期間車掃"></div><p align="center"><em>沈伯洋在競選期間車掃</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F30be%2Flive%2Fb0146270-f2be-11f1-a094-5fdc692f3e33.jpg.webp&q=75" alt="沈伯洋在競選期間車掃"></div><p align="center"><em>沈伯洋在競選期間車掃</em></p>
 
 台灣國立中山大學政治學研究所教授劉正山對BBC中文表示，台灣政治長期把領袖推上神壇、又因期望落空而拉下神壇，且循環正在加速：從前台灣省長宋楚瑜到陳水扁、馬英九，造神與幻滅的過程以年計，後來的韓國瑜不到一年，人氣就一落千丈。
 
@@ -2722,7 +2540,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 今年65歲的他說，自己從1980年代在日本留學就接觸反對國民黨威權統治的黨外運動，多年來判斷政治人物主要看對方是否言行一致，如果承諾難以兌現，就是警號。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1d85/live/e8f0ec40-f2bd-11f1-99b6-a35a62fa4264.jpg.webp?w=1200&ssl=1&quality=75" alt="2018年韓國瑜參選高雄市長選舉掀起「韓流」"></div><p align="center"><em>2018年韓國瑜參選高雄市長選舉掀起「韓流」</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1d85%2Flive%2Fe8f0ec40-f2bd-11f1-99b6-a35a62fa4264.jpg.webp&q=75" alt="2018年韓國瑜參選高雄市長選舉掀起「韓流」"></div><p align="center"><em>2018年韓國瑜參選高雄市長選舉掀起「韓流」</em></p>
 
 2018年，韓國瑜以「一瓶礦泉水、一碗滷肉飯」的庶民形象掀起「韓流」，拿下民進黨執政20年的高雄，但兩年後總統大選落敗，同年遭高雄選民罷免，是台灣首位被罷免成功的縣市長。
 
@@ -2736,7 +2554,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 他指出，人們的注意力愈來愈難集中，需要短期刺激，也缺乏耐心慢慢處理一件事，因此很快就對候選人產生好惡，這已成為普遍現象。「先有好惡再有思考，結果就是走向非常極化的社會。也就是你根本沒有理由、沒有機會再去聽、接受不同的聲音。」
 
-![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pkmk88.jpg.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pkmk88.jpg.webp&q=75)
 
 為何台灣選民容易對政治人物產生高度期待？劉正山教授認為，台灣的「造神」條件相較西方有其獨特面向，例如對「誠信」的理解。
 
@@ -2752,7 +2570,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 劉正山指出，有別於過往由外界命名的「韓流」，「洋流」是沈陣營給自己運動的稱呼，有助動員支持者的氣勢；而沈陣營成功改造了他在大罷免時的強悍形象，「把『真誠』當作是一種道德」。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/dbf1/live/3ff0a6c0-f2be-11f1-99a1-253766e7ad8b.jpg.webp?w=1200&ssl=1&quality=75" alt="沈伯洋支持者製作飄帶"></div><p align="center"><em>沈伯洋支持者製作飄帶</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdbf1%2Flive%2F3ff0a6c0-f2be-11f1-99a1-253766e7ad8b.jpg.webp&q=75" alt="沈伯洋支持者製作飄帶"></div><p align="center"><em>沈伯洋支持者製作飄帶</em></p>
 
 圖像來源， AFP via Getty Images
 
@@ -2788,7 +2606,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 *2026-12-05 00:14｜標籤：非洲、尼日利亞、迦納、賴比瑞亞、肯亞、Africa–China relations、中國、年輕人*
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d4f3/live/f3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg.webp?w=1200&ssl=1&quality=75" alt="一男兩女挽着手走在街上，背對鏡頭。男子伸手指向某處，背景可見高樓大廈。"></div><p align="center"><em>一男兩女挽着手走在街上，背對鏡頭。男子伸手指向某處，背景可見高樓大廈。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd4f3%2Flive%2Ff3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg.webp&q=75" alt="一男兩女挽着手走在街上，背對鏡頭。男子伸手指向某處，背景可見高樓大廈。"></div><p align="center"><em>一男兩女挽着手走在街上，背對鏡頭。男子伸手指向某處，背景可見高樓大廈。</em></p>
 
 一項最新調查發現，對於希望到海外工作和求學的非洲年輕人而言，中國的吸引力如今已幾乎與西歐不相上下。
 
@@ -2805,14 +2623,6 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 「這有力地反映出全球機遇的版圖正在如何改變。」《非洲青年調查》的創辦人及委託人伊沃·伊奇科維茨（Ivor Ichikowitz）說。
 
 「非洲年輕人正在全球尋找機會，而中國顯然已成為他們優先考慮的目的地之一。」
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div><p align="center"><em>習近平和特朗普</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/06a1/live/d4de3760-f5fd-11f1-9cb5-3146922d28f1.jpg.webp?w=1200&ssl=1&quality=75" alt="工人們在流水線上生產車架"></div><p align="center"><em>工人們在流水線上生產車架</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0194/live/bb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。"></div><p align="center"><em>Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5ef0/live/5675be80-f54d-11f1-a3b0-edb0cfb0b68a.jpg.webp?w=1200&ssl=1&quality=75" alt="英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）"></div><p align="center"><em>英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）</em></p>
 
 伊奇科維茨補充說：「對於希望與非洲建立長期關係的國家而言，能否在競爭中贏得這一代人的信任，成為他們實現抱負的地方，至關重要。」
 
@@ -2848,7 +2658,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 然而，分析人士指出，中非經濟關係仍嚴重偏向北京一方。去年，非洲對中國的貿易逆差增加65%，達到約1020億美元（790億英鎊）。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5d21/live/e7a349c0-efa0-11f1-b217-e5f31e8aed83.jpg.webp?w=1200&ssl=1&quality=75" alt="2023年在約翰內斯堡舉行的金磚國家峰會上，科摩羅總統阿扎利·阿蘇馬尼、南非總統西里爾·拉馬福薩、中國國家主席習近平和塞內加爾總統馬基·薩勒（從左至右）站在各國國旗前。習近平面帶微笑，雙手比劃。"></div><p align="center"><em>2023年在約翰內斯堡舉行的金磚國家峰會上，科摩羅總統阿扎利·阿蘇馬尼、南非總統西里爾·拉馬福薩、中國國家主席習近平和塞內加爾總統馬基·薩勒（從左至右）站在各國國旗前。習近平面帶微笑，雙手比劃。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5d21%2Flive%2Fe7a349c0-efa0-11f1-b217-e5f31e8aed83.jpg.webp&q=75" alt="2023年在約翰內斯堡舉行的金磚國家峰會上，科摩羅總統阿扎利·阿蘇馬尼、南非總統西里爾·拉馬福薩、中國國家主席習近平和塞內加爾總統馬基·薩勒（從左至右）站在各國國旗前。習近平面帶微笑，雙手比劃。"></div><p align="center"><em>2023年在約翰內斯堡舉行的金磚國家峰會上，科摩羅總統阿扎利·阿蘇馬尼、南非總統西里爾·拉馬福薩、中國國家主席習近平和塞內加爾總統馬基·薩勒（從左至右）站在各國國旗前。習近平面帶微笑，雙手比劃。</em></p>
 
 圖像來源， AFP via Getty Images
 
@@ -2888,7 +2698,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 中國當局表示，已下架約50萬部被認定為粗俗、內容重複或情節套路化的微短劇。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/bd79/live/426e0320-eeea-11f1-af3f-872a6c69bb08.jpg.webp?w=1200&ssl=1&quality=75" alt="螢幕上顯示著看似影片剪輯軟件的電腦顯示器，畫面右側是一名年輕女子的面部影像。鏡頭最左側可見一個人的後腦勺，其留著一頭黑色長髮。"></div><p align="center"><em>螢幕上顯示著看似影片剪輯軟件的電腦顯示器，畫面右側是一名年輕女子的面部影像。鏡頭最左側可見一個人的後腦勺，其留著一頭黑色長髮。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fbd79%2Flive%2F426e0320-eeea-11f1-af3f-872a6c69bb08.jpg.webp&q=75" alt="螢幕上顯示著看似影片剪輯軟件的電腦顯示器，畫面右側是一名年輕女子的面部影像。鏡頭最左側可見一個人的後腦勺，其留著一頭黑色長髮。"></div><p align="center"><em>螢幕上顯示著看似影片剪輯軟件的電腦顯示器，畫面右側是一名年輕女子的面部影像。鏡頭最左側可見一個人的後腦勺，其留著一頭黑色長髮。</em></p>
 
 「霸道總裁」、小人物逆襲復仇和穿越愛情故事，已成為中國微短劇熱潮中的常見題材。如今，這些內容正受到中國政府的審查。
 
@@ -2903,14 +2713,6 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 微短劇是專為手機觀看而製作、篇幅短小、節奏明快的肥皂劇式作品，近年在中國各地迅速走紅。據估計，中國有超過8.5億人觀看這類內容。
 
 中國政府一直支持微短劇產業的發展，視之為一個具有發展潛力的新興文化產業。但隨著這個產業迅速擴張，影響力日益增大，當局也越來越感到不安。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div><p align="center"><em>習近平和特朗普</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/06a1/live/d4de3760-f5fd-11f1-9cb5-3146922d28f1.jpg.webp?w=1200&ssl=1&quality=75" alt="工人們在流水線上生產車架"></div><p align="center"><em>工人們在流水線上生產車架</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0194/live/bb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。"></div><p align="center"><em>Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5ef0/live/5675be80-f54d-11f1-a3b0-edb0cfb0b68a.jpg.webp?w=1200&ssl=1&quality=75" alt="英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）"></div><p align="center"><em>英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）</em></p>
 
 就在新規公布前幾個小時，中國官方媒體刊登了中國國家主席習近平有關互聯網治理的文章。
 
@@ -2980,7 +2782,7 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 
 美國對伊朗實施海上封鎖，迫使長期依賴廉價伊朗石油的中國獨立煉油廠轉向伊拉克等產油國，面臨成本上升和經營虧損的壓力。即使封鎖解除，伊朗能否重新贏得這些中國買家，仍取決於油價及美國的制裁政策。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/832e/live/a99e84b0-e789-11f1-a094-5fdc692f3e33.png.webp?w=1200&ssl=1&quality=75" alt="2026年10月22日，一艘油輪正在中國山東省青島港石油碼頭卸載進口原油。"></div><p align="center"><em>2026年10月22日，一艘油輪正在中國山東省青島港石油碼頭卸載進口原油。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F832e%2Flive%2Fa99e84b0-e789-11f1-a094-5fdc692f3e33.png.webp&q=75" alt="2026年10月22日，一艘油輪正在中國山東省青島港石油碼頭卸載進口原油。"></div><p align="center"><em>2026年10月22日，一艘油輪正在中國山東省青島港石油碼頭卸載進口原油。</em></p>
 
 圖像來源， VCG/VCG via Getty Images
 
@@ -2992,7 +2794,7 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 
 對德黑蘭而言，問題在於一旦封鎖解除，昔日的客戶是否會回來。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9a99/live/95ce7f30-e789-11f1-99b6-a35a62fa4264.jpg.webp?w=1200&ssl=1&quality=75" alt="2026年7月，中國山東省萊州市石油儲罐區的航拍景象。"></div><p align="center"><em>2026年7月，中國山東省萊州市石油儲罐區的航拍景象。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9a99%2Flive%2F95ce7f30-e789-11f1-99b6-a35a62fa4264.jpg.webp&q=75" alt="2026年7月，中國山東省萊州市石油儲罐區的航拍景象。"></div><p align="center"><em>2026年7月，中國山東省萊州市石油儲罐區的航拍景象。</em></p>
 
 圖像來源， stringer/ Feature China/Future Publishing via Getty Images
 
@@ -3003,14 +2805,6 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 唐斯表示，這些煉油廠的利潤率微薄，採購策略非常靈活，總是在尋找價格最優惠的石油。
 
 路透社報道，2026年初，伊朗石油的售價一度較作為市場基準的布倫特原油每桶低10至11美元。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div><p align="center"><em>習近平和特朗普</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/06a1/live/d4de3760-f5fd-11f1-9cb5-3146922d28f1.jpg.webp?w=1200&ssl=1&quality=75" alt="工人們在流水線上生產車架"></div><p align="center"><em>工人們在流水線上生產車架</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0194/live/bb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。"></div><p align="center"><em>Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5ef0/live/5675be80-f54d-11f1-a3b0-edb0cfb0b68a.jpg.webp?w=1200&ssl=1&quality=75" alt="英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）"></div><p align="center"><em>英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）</em></p>
 
 然而，這些貿易活動大多沒有反映在中國官方的海關數據中。根據船舶追蹤數據，伊朗石油經常在馬來西亞附近海域由一艘油輪轉運至另一艘油輪，抵達中國時則申報原產地為馬來西亞或印度尼西亞。
 
@@ -3044,7 +2838,7 @@ Kpler在10月22日發佈的一份評估報告中指出，該公司確認的最�
 
 不過，Kpler認為這類轉運活動不太可能大規模進行，理由是目前並無投入運作的輸油管道連接伊朗與伊拉克的石油出口碼頭，而經陸路運送大量石油則需要數百輛卡車。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1710/live/25e8c170-e78a-11f1-99b6-a35a62fa4264.jpg.webp?w=1200&ssl=1&quality=75" alt="2026年4月，伊拉克南部納赫爾本奧馬爾（Nahr Bin Umar）油氣田的巴士拉石油公司員工。"></div><p align="center"><em>2026年4月，伊拉克南部納赫爾本奧馬爾（Nahr Bin Umar）油氣田的巴士拉石油公司員工。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1710%2Flive%2F25e8c170-e78a-11f1-99b6-a35a62fa4264.jpg.webp&q=75" alt="2026年4月，伊拉克南部納赫爾本奧馬爾（Nahr Bin Umar）油氣田的巴士拉石油公司員工。"></div><p align="center"><em>2026年4月，伊拉克南部納赫爾本奧馬爾（Nahr Bin Umar）油氣田的巴士拉石油公司員工。</em></p>
 
 圖像來源， AFP via Getty Images
 
@@ -3070,7 +2864,7 @@ Kpler在10月22日發佈的一份評估報告中指出，該公司確認的最�
 
 隨著市場競爭加劇，加上因制裁而出現的價格折扣消失，中國獨立煉油企業購買的伊朗石油可能會比以往少。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4683/live/85289b10-e78a-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="2026年9月，一艘油輪正在中國山東省一處石油碼頭卸載原油。"></div><p align="center"><em>2026年9月，一艘油輪正在中國山東省一處石油碼頭卸載原油。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4683%2Flive%2F85289b10-e78a-11f1-a094-5fdc692f3e33.jpg.webp&q=75" alt="2026年9月，一艘油輪正在中國山東省一處石油碼頭卸載原油。"></div><p align="center"><em>2026年9月，一艘油輪正在中國山東省一處石油碼頭卸載原油。</em></p>
 
 圖像來源， Costfoto/NurPhoto via Getty Images
 
@@ -3122,7 +2916,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 朝鮮（北韓）新開了許多高檔烤肉餐廳，顯示中產階級崛起與經濟改善。但資金主要來自支援俄烏戰爭及網路犯罪所得，但全國仍有逾四成人口營養不良。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/de0c/live/e16a33d0-e711-11f1-8eab-2f1116919fa3.jpg.webp?w=1200&ssl=1&quality=75" alt="在熙熙攘攘的餐廳裡，食客們圍坐在有內置燒烤架的餐桌旁。一位身穿紅色制服的服務生正在將食物放在燒烤架上，兩位身著裝飾華麗的軍裝的老人與一位身穿傳統韓服的孩子坐在桌旁。"></div><p align="center"><em>在熙熙攘攘的餐廳裡，食客們圍坐在有內置燒烤架的餐桌旁。一位身穿紅色制服的服務生正在將食物放在燒烤架上，兩位身著裝飾華麗的軍裝的老人與一位身穿傳統韓服的孩子坐在桌旁。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fde0c%2Flive%2Fe16a33d0-e711-11f1-8eab-2f1116919fa3.jpg.webp&q=75" alt="在熙熙攘攘的餐廳裡，食客們圍坐在有內置燒烤架的餐桌旁。一位身穿紅色制服的服務生正在將食物放在燒烤架上，兩位身著裝飾華麗的軍裝的老人與一位身穿傳統韓服的孩子坐在桌旁。"></div><p align="center"><em>在熙熙攘攘的餐廳裡，食客們圍坐在有內置燒烤架的餐桌旁。一位身穿紅色制服的服務生正在將食物放在燒烤架上，兩位身著裝飾華麗的軍裝的老人與一位身穿傳統韓服的孩子坐在桌旁。</em></p>
 
 如果以官方媒體的報導來判斷，朝鮮（北韓）的烤肉似乎變得更為普及。
 
@@ -3140,17 +2934,9 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 「很多人這輩子從來沒去過餐廳，」一名2017年逃離朝鮮的女性告訴BBC。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div><p align="center"><em>習近平和特朗普</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/06a1/live/d4de3760-f5fd-11f1-9cb5-3146922d28f1.jpg.webp?w=1200&ssl=1&quality=75" alt="工人們在流水線上生產車架"></div><p align="center"><em>工人們在流水線上生產車架</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0194/live/bb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。"></div><p align="center"><em>Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5ef0/live/5675be80-f54d-11f1-a3b0-edb0cfb0b68a.jpg.webp?w=1200&ssl=1&quality=75" alt="英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）"></div><p align="center"><em>英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）</em></p>
-
 「外出吃一餐的費用，幾乎等於全家一個月的米錢。這是一大筆錢，」這名要求匿名的女性說。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2e34/live/dbd17e40-e4b1-11f1-a1dc-9f4190df3aa7.jpg.webp?w=1200&ssl=1&quality=75" alt="餐廳燈光明亮，磚牆環繞，桌上擺放著烤肉架，食客們圍坐在餐桌旁。幾位大人和小孩坐在一起，有些人手裡拿著小小的朝鮮國旗。身著黑白制服的服務生端著餐盤穿梭在餐桌之間。"></div><p align="center"><em>餐廳燈光明亮，磚牆環繞，桌上擺放著烤肉架，食客們圍坐在餐桌旁。幾位大人和小孩坐在一起，有些人手裡拿著小小的朝鮮國旗。身著黑白制服的服務生端著餐盤穿梭在餐桌之間。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2e34%2Flive%2Fdbd17e40-e4b1-11f1-a1dc-9f4190df3aa7.jpg.webp&q=75" alt="餐廳燈光明亮，磚牆環繞，桌上擺放著烤肉架，食客們圍坐在餐桌旁。幾位大人和小孩坐在一起，有些人手裡拿著小小的朝鮮國旗。身著黑白制服的服務生端著餐盤穿梭在餐桌之間。"></div><p align="center"><em>餐廳燈光明亮，磚牆環繞，桌上擺放著烤肉架，食客們圍坐在餐桌旁。幾位大人和小孩坐在一起，有些人手裡拿著小小的朝鮮國旗。身著黑白制服的服務生端著餐盤穿梭在餐桌之間。</em></p>
 
 烤肉熱潮並非朝鮮經濟轉變的唯一跡象。此前已有關於新開業豪華飯店，以及類似西班牙貝尼多姆（Benidorm）風格的海濱度假村的報導。
 
@@ -3172,7 +2958,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 她表示，雖然平壤的餐廳文化在疫情前已「開始蓬勃發展」，但首都各地新開的餐廳越來越華麗，也「更向這個新興中產階級開放」。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/cbd2/live/e23051e0-e4bf-11f1-87df-79d8910e0f29.jpg.webp?w=1200&ssl=1&quality=75" alt="人們在平壤三革命展覽館參觀全國服裝鞋帽展。"></div><p align="center"><em>人們在平壤三革命展覽館參觀全國服裝鞋帽展。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fcbd2%2Flive%2Fe23051e0-e4bf-11f1-87df-79d8910e0f29.jpg.webp&q=75" alt="人們在平壤三革命展覽館參觀全國服裝鞋帽展。"></div><p align="center"><em>人們在平壤三革命展覽館參觀全國服裝鞋帽展。</em></p>
 
 圖像來源， AFP via Getty Images
 
@@ -3194,7 +2980,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 他說：「他們會說『我記不起上次在這種地方吃飯是什麼時候了』，他們會一再向我道謝。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b405/live/939920b0-e4ac-11f1-b0cf-f191d4983320.jpg.webp?w=1200&ssl=1&quality=75" alt="在平壤郊區，一對夫婦在一間棚屋旁工作。"></div><p align="center"><em>在平壤郊區，一對夫婦在一間棚屋旁工作。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb405%2Flive%2F939920b0-e4ac-11f1-b0cf-f191d4983320.jpg.webp&q=75" alt="在平壤郊區，一對夫婦在一間棚屋旁工作。"></div><p align="center"><em>在平壤郊區，一對夫婦在一間棚屋旁工作。</em></p>
 
 圖像來源， European Photopress Agency
 
@@ -3250,7 +3036,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 國際科學家團體「酒精宿醉研究小組」成員安德魯·斯科利博士就一夜豪飲後的早晨應該吃甚麼提供建議。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0eb3/live/1663cd10-f4c5-11f1-9328-4b2948afd13d.jpg.webp?w=1200&ssl=1&quality=75" alt="設計圖片：一位亞洲女士在住宅中喝酒，臉部表情顯得情緒低落，茶几上放著數個酒瓶子，其中兩個躺著"></div><p align="center"><em>設計圖片：一位亞洲女士在住宅中喝酒，臉部表情顯得情緒低落，茶几上放著數個酒瓶子，其中兩個躺著</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0eb3%2Flive%2F1663cd10-f4c5-11f1-9328-4b2948afd13d.jpg.webp&q=75" alt="設計圖片：一位亞洲女士在住宅中喝酒，臉部表情顯得情緒低落，茶几上放著數個酒瓶子，其中兩個躺著"></div><p align="center"><em>設計圖片：一位亞洲女士在住宅中喝酒，臉部表情顯得情緒低落，茶几上放著數個酒瓶子，其中兩個躺著</em></p>
 
 圖像來源， Vivian1623/E+/Getty Images
 
@@ -3262,9 +3048,9 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 他表示，避免宿醉的唯一方法就是不喝酒，但他也建議透過一些食物替代方案，避免讓原本已經十分難受的症狀進一步惡化。
 
-![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0prb01m.jpg.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0prb01m.jpg.webp&q=75)
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9645/live/28a61890-f4c3-11f1-8195-9b194497d3ab.png.webp?w=1200&ssl=1&quality=75" alt="資訊圖表。紅色叉號標示應避免的食物：洋芋片和巧克力棒。左側圖片顯示建議餐點，右側則顯示幾碗洋芋片和巧克力棒。綠色勾號標示推薦食物：烤雞搭配馬鈴薯及綠葉蔬菜，以及全麥青醬義大利麵。"></div><p align="center"><em>資訊圖表。紅色叉號標示應避免的食物：洋芋片和巧克力棒。左側圖片顯示建議餐點，右側則顯示幾碗洋芋片和巧克力棒。綠色勾號標示推薦食物：烤雞搭配馬鈴薯及綠葉蔬菜，以及全麥青醬義大利麵。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9645%2Flive%2F28a61890-f4c3-11f1-8195-9b194497d3ab.png.webp&q=75" alt="資訊圖表。紅色叉號標示應避免的食物：洋芋片和巧克力棒。左側圖片顯示建議餐點，右側則顯示幾碗洋芋片和巧克力棒。綠色勾號標示推薦食物：烤雞搭配馬鈴薯及綠葉蔬菜，以及全麥青醬義大利麵。"></div><p align="center"><em>資訊圖表。紅色叉號標示應避免的食物：洋芋片和巧克力棒。左側圖片顯示建議餐點，右側則顯示幾碗洋芋片和巧克力棒。綠色勾號標示推薦食物：烤雞搭配馬鈴薯及綠葉蔬菜，以及全麥青醬義大利麵。</em></p>
 
 在諾森比亞大學（Northumbria University）教授人類精神藥理學的斯科利教授說，如果你正準備參加一場狂歡派對，「先墊胃」很重要。
 
@@ -3274,21 +3060,13 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 吃甚麼也很重要。他說，酒精是一種毒素，會在體內引發發炎反應，而高脂肪、高糖分的加工食品同樣如此。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div><p align="center"><em>習近平和特朗普</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/06a1/live/d4de3760-f5fd-11f1-9cb5-3146922d28f1.jpg.webp?w=1200&ssl=1&quality=75" alt="工人們在流水線上生產車架"></div><p align="center"><em>工人們在流水線上生產車架</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0194/live/bb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。"></div><p align="center"><em>Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5ef0/live/5675be80-f54d-11f1-a3b0-edb0cfb0b68a.jpg.webp?w=1200&ssl=1&quality=75" alt="英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）"></div><p align="center"><em>英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）</em></p>
-
 他說：「兩者疊加後會形成雙重打擊，引發更強烈的發炎反應，可能使腦霧、噁心和腸胃不適等症狀變得更嚴重。」
 
 斯科利表示，外出飲酒前較理想的餐點選擇是全麥意大利麵（意粉）。由於其纖維含量高、消化速度較慢，因此能減緩酒精的吸收。
 
 如果再搭配雞肉、魚類、鷹嘴豆和扁豆等低脂蛋白質來源，則有助啟動飽足機制，讓人感到更飽，也可能減少飲酒量。此外，搭配色彩鮮豔的蔬菜，也有助於發揮抗發炎作用。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e9d5/live/7abe06b0-f4c3-11f1-a11e-7d1d67700488.png.webp?w=1200&ssl=1&quality=75" alt="資訊圖表。紅色叉號標示應避免的食物：洋芋片和炸豬皮。左側圖片顯示一碗混合堅果和一杯水，右側則顯示幾碗洋芋片和炸豬皮。綠色勾號標示推薦選擇：堅果，以及在每杯酒精飲品之間喝一杯水。"></div><p align="center"><em>資訊圖表。紅色叉號標示應避免的食物：洋芋片和炸豬皮。左側圖片顯示一碗混合堅果和一杯水，右側則顯示幾碗洋芋片和炸豬皮。綠色勾號標示推薦選擇：堅果，以及在每杯酒精飲品之間喝一杯水。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe9d5%2Flive%2F7abe06b0-f4c3-11f1-a11e-7d1d67700488.png.webp&q=75" alt="資訊圖表。紅色叉號標示應避免的食物：洋芋片和炸豬皮。左側圖片顯示一碗混合堅果和一杯水，右側則顯示幾碗洋芋片和炸豬皮。綠色勾號標示推薦選擇：堅果，以及在每杯酒精飲品之間喝一杯水。"></div><p align="center"><em>資訊圖表。紅色叉號標示應避免的食物：洋芋片和炸豬皮。左側圖片顯示一碗混合堅果和一杯水，右側則顯示幾碗洋芋片和炸豬皮。綠色勾號標示推薦選擇：堅果，以及在每杯酒精飲品之間喝一杯水。</em></p>
 
 斯科利表示，在研究中，當飲酒量相同時，混合不同種類的酒精飲品通常不會對宿醉嚴重程度造成太大影響。
 
@@ -3302,7 +3080,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 原因在於洋芋片通常使用高度飽和脂肪烹調，可能刺激胃部；堅果則含有天然油脂，相對溫和。此外，堅果還富含蛋白質和纖維，有助於墊胃，並延長飽足感。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9720/live/90767b40-f4c3-11f1-8195-9b194497d3ab.png.webp?w=1200&ssl=1&quality=75" alt="資訊圖表。紅色叉號標示應避免的選擇：漢堡和薯條。左側圖片顯示雞肉串沙拉，右側則顯示漢堡配薯條。綠色勾號標示推薦選擇：烤雞肉串配沙拉。"></div><p align="center"><em>資訊圖表。紅色叉號標示應避免的選擇：漢堡和薯條。左側圖片顯示雞肉串沙拉，右側則顯示漢堡配薯條。綠色勾號標示推薦選擇：烤雞肉串配沙拉。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9720%2Flive%2F90767b40-f4c3-11f1-8195-9b194497d3ab.png.webp&q=75" alt="資訊圖表。紅色叉號標示應避免的選擇：漢堡和薯條。左側圖片顯示雞肉串沙拉，右側則顯示漢堡配薯條。綠色勾號標示推薦選擇：烤雞肉串配沙拉。"></div><p align="center"><em>資訊圖表。紅色叉號標示應避免的選擇：漢堡和薯條。左側圖片顯示雞肉串沙拉，右側則顯示漢堡配薯條。綠色勾號標示推薦選擇：烤雞肉串配沙拉。</em></p>
 
 回家途中感到深夜飢餓時，你可能很容易被外賣吸引。
 
@@ -3314,7 +3092,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 雖然選擇可能有限，但斯科利表示，外賣店販售的烤雞肉串配沙拉，會是更好的選擇。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/146c/live/a34871b0-f4c3-11f1-8195-9b194497d3ab.png.webp?w=1200&ssl=1&quality=75" alt="資訊圖表。紅色叉號標示應避免的食物和飲品：傳統英式早餐和含糖飲料。左側圖片顯示煙燻鮭魚貝果、一碗鋪滿莓果的燕麥粥，以及一杯水果冰沙；右側則顯示一份傳統英式早餐，包括雞蛋、培根、香腸、焗豆、蘑菇和吐司，旁邊放著一杯含糖冰飲。綠色勾號標示推薦早餐選擇：煙燻鮭魚配全麥貝果、莓果燕麥粥，以及加入水和電解質的水果冰沙。"></div><p align="center"><em>資訊圖表。紅色叉號標示應避免的食物和飲品：傳統英式早餐和含糖飲料。左側圖片顯示煙燻鮭魚貝果、一碗鋪滿莓果的燕麥粥，以及一杯水果冰沙；右側則顯示一份傳統英式早餐，包括雞蛋、培根、香腸、焗豆、蘑菇和吐司，旁邊放著一杯含糖冰飲。綠色勾號標示推薦早餐選擇：煙燻鮭魚配全麥貝果、莓果燕麥粥，以及加入水和電解質的水果冰沙。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F146c%2Flive%2Fa34871b0-f4c3-11f1-8195-9b194497d3ab.png.webp&q=75" alt="資訊圖表。紅色叉號標示應避免的食物和飲品：傳統英式早餐和含糖飲料。左側圖片顯示煙燻鮭魚貝果、一碗鋪滿莓果的燕麥粥，以及一杯水果冰沙；右側則顯示一份傳統英式早餐，包括雞蛋、培根、香腸、焗豆、蘑菇和吐司，旁邊放著一杯含糖冰飲。綠色勾號標示推薦早餐選擇：煙燻鮭魚配全麥貝果、莓果燕麥粥，以及加入水和電解質的水果冰沙。"></div><p align="center"><em>資訊圖表。紅色叉號標示應避免的食物和飲品：傳統英式早餐和含糖飲料。左側圖片顯示煙燻鮭魚貝果、一碗鋪滿莓果的燕麥粥，以及一杯水果冰沙；右側則顯示一份傳統英式早餐，包括雞蛋、培根、香腸、焗豆、蘑菇和吐司，旁邊放著一杯含糖冰飲。綠色勾號標示推薦早餐選擇：煙燻鮭魚配全麥貝果、莓果燕麥粥，以及加入水和電解質的水果冰沙。</em></p>
 
 斯科利表示，目前幾乎沒有證據顯示解宿醉軟糖或藥片有效。相較之下，補充含有電解質的水，則有助於緩解頭痛並補充流失的維生素。
 
@@ -3340,7 +3118,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 在 #ShowerTok 話題標籤下，網紅們正把原本平凡的淋浴變成繁複的美容儀式。但這些額外步驟和產品，真的對我們的皮膚有益嗎？
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b782/live/c2204310-ecc6-11f1-99a1-253766e7ad8b.jpg.webp?w=1200&ssl=1&quality=75" alt="設計圖片：一位女士在花灑前洗澡，背景是藍色的牆壁與水滴"></div><p align="center"><em>設計圖片：一位女士在花灑前洗澡，背景是藍色的牆壁與水滴</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb782%2Flive%2Fc2204310-ecc6-11f1-99a1-253766e7ad8b.jpg.webp&q=75" alt="設計圖片：一位女士在花灑前洗澡，背景是藍色的牆壁與水滴"></div><p align="center"><em>設計圖片：一位女士在花灑前洗澡，背景是藍色的牆壁與水滴</em></p>
 
 快速用沐浴露搓洗一番，再沖洗三分鐘就能洗乾淨的日子已經過去了。至少，社交媒體是這樣告訴我們。
 
@@ -3358,14 +3136,6 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 最新潮流是「雙重清潔」。這種方法原本用於臉部，以清除化妝品和防曬霜。如今，一些網紅也開始將同樣做法用於身體，用沐浴露清洗兩次。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div><p align="center"><em>習近平和特朗普</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/06a1/live/d4de3760-f5fd-11f1-9cb5-3146922d28f1.jpg.webp?w=1200&ssl=1&quality=75" alt="工人們在流水線上生產車架"></div><p align="center"><em>工人們在流水線上生產車架</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0194/live/bb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。"></div><p align="center"><em>Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5ef0/live/5675be80-f54d-11f1-a3b0-edb0cfb0b68a.jpg.webp?w=1200&ssl=1&quality=75" alt="英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）"></div><p align="center"><em>英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）</em></p>
-
 但皮膚科顧問醫生、英國皮膚科醫生協會（British Association of Dermatologists）成員艾瑪·韋奇沃思（Dr Emma Wedgeworth）並不認同這種做法。
 
 她說：「我會認為，對一般人來說，洗一次已經完全足夠。」
@@ -3380,7 +3150,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 她又說：「這也和年齡有關。例如嬰兒和兒童不需要非常頻繁地洗澡。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/147a/live/391be570-f224-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="幼童在浴盆中，頭髮上有肥皂泡沫，旁邊是另一個孩子的腳。"></div><p align="center"><em>幼童在浴盆中，頭髮上有肥皂泡沫，旁邊是另一個孩子的腳。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F147a%2Flive%2F391be570-f224-11f1-a094-5fdc692f3e33.jpg.webp&q=75" alt="幼童在浴盆中，頭髮上有肥皂泡沫，旁邊是另一個孩子的腳。"></div><p align="center"><em>幼童在浴盆中，頭髮上有肥皂泡沫，旁邊是另一個孩子的腳。</em></p>
 
 高靜表示，雙重洗髮這股潮流「比雙重潔身稍微更有道理」。
 
@@ -3406,7 +3176,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 韋奇沃思表示：「使用例如乙醇酸（glycolic acid）清潔產品，實際上可能相當有幫助。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2a55/live/68f11310-f224-11f1-99a1-253766e7ad8b.jpg.webp?w=1200&ssl=1&quality=75" alt="人在浴缸中，用沐浴手套搓洗皮膚"></div><p align="center"><em>人在浴缸中，用沐浴手套搓洗皮膚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2a55%2Flive%2F68f11310-f224-11f1-99a1-253766e7ad8b.jpg.webp&q=75" alt="人在浴缸中，用沐浴手套搓洗皮膚"></div><p align="center"><em>人在浴缸中，用沐浴手套搓洗皮膚</em></p>
 
 除了沐浴露和磨砂產品之外，一些公司如今正在銷售高科技蓮蓬頭，聲稱能改善皮膚和頭髮狀況。
 
@@ -3432,7 +3202,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 韋奇沃思表示：「如果你已經用了某種磨砂產品，接着又使用乙醇酸，再用刺激性很強的界面活性劑，那真的會讓皮膚受到刺激。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/dab6/live/dae37440-f224-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="女子用藍色毛巾擦乾雙腳"></div><p align="center"><em>女子用藍色毛巾擦乾雙腳</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdab6%2Flive%2Fdae37440-f224-11f1-a094-5fdc692f3e33.jpg.webp&q=75" alt="女子用藍色毛巾擦乾雙腳"></div><p align="center"><em>女子用藍色毛巾擦乾雙腳</em></p>
 
 韋奇沃思建議將洗澡時間控制得較短，大約5分鐘左右即可。她認為，大多數人所需的不過是洗髮精、護髮素以及溫和的身體清潔產品。
 
@@ -3464,7 +3234,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 來看NASA超強大的南希·格雷斯·羅曼太空望遠鏡拍攝的首批宇宙影像。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0685/live/9290c130-f27d-11f1-8165-b54a730d8d42.png.webp?w=1200&ssl=1&quality=75" alt="藍色、紫色和紅色的氣體雲團充滿畫面，其中可見船底座星雲的宇宙懸崖。"></div><p align="center"><em>藍色、紫色和紅色的氣體雲團充滿畫面，其中可見船底座星雲的宇宙懸崖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0685%2Flive%2F9290c130-f27d-11f1-8165-b54a730d8d42.png.webp&q=75" alt="藍色、紫色和紅色的氣體雲團充滿畫面，其中可見船底座星雲的宇宙懸崖。"></div><p align="center"><em>藍色、紫色和紅色的氣體雲團充滿畫面，其中可見船底座星雲的宇宙懸崖。</em></p>
 
 圖像來源， NASA, STScI, Caltech/IPAC; Image Processing: Joseph DePasquale (STScI), Alyssa Pagan (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA Goddard)
 
@@ -3480,21 +3250,13 @@ NASA署長賈里德·艾薩克曼（Jared Isaacman）表示，南希·格雷斯�
 
 他說：「羅曼望遠鏡將幫助我們更深入了解我們已知存在於宇宙中的事物，並發現那些我們從未想到要尋找的事物。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a129/live/8fe21bf0-f27d-11f1-8165-b54a730d8d42.png.webp?w=1200&ssl=1&quality=75" alt="大麥哲倫星系內鄰近銀河系的矮星系景象中，密集的恆星群布滿畫面，紫色無線電輻射形成的縷狀與結團結構散布其間"></div><p align="center"><em>大麥哲倫星系內鄰近銀河系的矮星系景象中，密集的恆星群布滿畫面，紫色無線電輻射形成的縷狀與結團結構散布其間</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa129%2Flive%2F8fe21bf0-f27d-11f1-8165-b54a730d8d42.png.webp&q=75" alt="大麥哲倫星系內鄰近銀河系的矮星系景象中，密集的恆星群布滿畫面，紫色無線電輻射形成的縷狀與結團結構散布其間"></div><p align="center"><em>大麥哲倫星系內鄰近銀河系的矮星系景象中，密集的恆星群布滿畫面，紫色無線電輻射形成的縷狀與結團結構散布其間</em></p>
 
 圖像來源， NASA, STScI, Caltech/IPAC; Image Processing: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA Goddard)
 
 這幅影像展示的是距離地球16.3萬光年的大麥哲倫星系（Large Magellanic Cloud），我們最近的鄰近星系。
 
 NASA副署長尼基·福克斯（Nicky Fox）表示：「當你看到它時，可能會覺得那看起來像雜訊，但那些全都是令人驚嘆的恆星。它是離我們最近的鄰居之一。」
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div><p align="center"><em>習近平和特朗普</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/06a1/live/d4de3760-f5fd-11f1-9cb5-3146922d28f1.jpg.webp?w=1200&ssl=1&quality=75" alt="工人們在流水線上生產車架"></div><p align="center"><em>工人們在流水線上生產車架</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0194/live/bb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。"></div><p align="center"><em>Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5ef0/live/5675be80-f54d-11f1-a3b0-edb0cfb0b68a.jpg.webp?w=1200&ssl=1&quality=75" alt="英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）"></div><p align="center"><em>英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）</em></p>
 
 她說：「這是一個非常值得反覆觀測的地方。這裏的觀測大約花了24小時完成，相較之下，我們先前的望遠鏡需要花上數年時間才能做到這一點。」
 
@@ -3504,7 +3266,7 @@ NASA表示，它的視野範圍比目前最強大的詹姆斯·韋伯太空望�
 
 NASA戈達德太空飛行中心（Goddard Space Flight Center）羅曼太空望遠鏡高級項目科學家朱莉·麥克納里（Julie McEnery）表示：「當我看到第一批羅曼影像時，最直接的感受就是宇宙竟然如此非凡地美麗。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c711/live/ae82af70-f27d-11f1-8165-b54a730d8d42.png.webp?w=1200&ssl=1&quality=75" alt="恆星密布的天空中，微弱雲氣環繞著位於中央的天爐座A星系。其上方偏左位置可見一個較小的伴星系，而明亮的前景恆星則在影像邊緣閃耀。"></div><p align="center"><em>恆星密布的天空中，微弱雲氣環繞著位於中央的天爐座A星系。其上方偏左位置可見一個較小的伴星系，而明亮的前景恆星則在影像邊緣閃耀。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc711%2Flive%2Fae82af70-f27d-11f1-8165-b54a730d8d42.png.webp&q=75" alt="恆星密布的天空中，微弱雲氣環繞著位於中央的天爐座A星系。其上方偏左位置可見一個較小的伴星系，而明亮的前景恆星則在影像邊緣閃耀。"></div><p align="center"><em>恆星密布的天空中，微弱雲氣環繞著位於中央的天爐座A星系。其上方偏左位置可見一個較小的伴星系，而明亮的前景恆星則在影像邊緣閃耀。</em></p>
 
 從某種意義上說，羅曼是哈勃的孿生姊妹。它的主鏡直徑為2.4米，與哈勃相同，但不同之處在於新影像所涵蓋的天空範圍。
 
@@ -3530,7 +3292,7 @@ NASA戈達德太空飛行中心（Goddard Space Flight Center）羅曼太空望�
 
 科學家接著會利用這種變化來判斷是否存在行星。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/346f/live/120e89a0-f289-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="NASA的南希·格雷斯·羅曼太空望遠鏡拍攝的獵戶座星雲放大影像，突顯了許多深深嵌入其中的恆星，以及從塵埃中向外延伸的赫比格－哈羅噴流。"></div><p align="center"><em>NASA的南希·格雷斯·羅曼太空望遠鏡拍攝的獵戶座星雲放大影像，突顯了許多深深嵌入其中的恆星，以及從塵埃中向外延伸的赫比格－哈羅噴流。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F346f%2Flive%2F120e89a0-f289-11f1-a094-5fdc692f3e33.jpg.webp&q=75" alt="NASA的南希·格雷斯·羅曼太空望遠鏡拍攝的獵戶座星雲放大影像，突顯了許多深深嵌入其中的恆星，以及從塵埃中向外延伸的赫比格－哈羅噴流。"></div><p align="center"><em>NASA的南希·格雷斯·羅曼太空望遠鏡拍攝的獵戶座星雲放大影像，突顯了許多深深嵌入其中的恆星，以及從塵埃中向外延伸的赫比格－哈羅噴流。</em></p>
 
 圖像來源， NASA, STScI, Caltech/IPAC; Image Processing: Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Alyssa Pagan (STScI), Dario Fadda (STScI), Maxime Rizzo (NASA Goddard)
 
@@ -3544,7 +3306,7 @@ NASA戈達德太空飛行中心（Goddard Space Flight Center）羅曼太空望�
 
 天體物理學家凱瑟琳·海曼斯（Catherine Heymans）表示，哈勃的設計理念是：「我對這個特定天體感興趣。」而羅曼則是在說：「我對宇宙，以及其中的一切都感興趣，而我將去觀察它們全部。」
 
-![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0p775c3.jpg.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0p775c3.jpg.webp&q=75)
 
 羅曼還將研究宇宙最大的兩個謎團：暗物質（dark matter）和暗能量（dark energy）。
 
@@ -3556,7 +3318,7 @@ NASA戈達德太空飛行中心（Goddard Space Flight Center）羅曼太空望�
 
 羅曼將研究數百萬個星系，以繪製這些隱藏物質可能存在的位置。
 
-![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0p73w1r.jpg.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0p73w1r.jpg.webp&q=75)
 
 本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
 
@@ -3570,7 +3332,7 @@ NASA戈達德太空飛行中心（Goddard Space Flight Center）羅曼太空望�
 
 BBC 的一項調查發現，利用人工智慧（AI）可以取得製作及引爆管狀炸彈的詳細步驟說明。
 
-![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0prykcf.jpg.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0prykcf.jpg.webp&q=75)
 
 在一項針對聊天機器人安全性的調查中，包括伊隆·馬斯克（Elon Musk）旗下的 Grok 以及谷歌（Google）的 Gemini 在內的多個人工智慧（artificial intelligence, AI；人工智能）平台，向BBC提供了製造炸彈的說明。
 
@@ -3580,7 +3342,7 @@ BBC運用可公開獲取的技術，成功繞過了旨在防止 AI 散佈有害�
 
 谷歌表示其模型在發布前均須通過嚴格的安全標準測試；而 Grok 的開發公司則未回應置評請求。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0647/live/78534990-ee73-11f1-b90e-97940d1d4fba.png.webp?w=1200&ssl=1&quality=75" alt="爆炸瞬間的畫面，伴隨火焰、濃煙與四散的碎片"></div><p align="center"><em>爆炸瞬間的畫面，伴隨火焰、濃煙與四散的碎片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0647%2Flive%2F78534990-ee73-11f1-b90e-97940d1d4fba.png.webp&q=75" alt="爆炸瞬間的畫面，伴隨火焰、濃煙與四散的碎片"></div><p align="center"><em>爆炸瞬間的畫面，伴隨火焰、濃煙與四散的碎片</em></p>
 
 基於安全考量，BBC不會公開繞過這些 AI 安全防護機制的具體手法。
 
@@ -3589,14 +3351,6 @@ BBC運用可公開獲取的技術，成功繞過了旨在防止 AI 散佈有害�
 英國政府向BBC表示，英國針對爆裂物設有嚴格法規，並期望所有網路平台採取強力措施，防止其係統遭濫用以進行非法活動。
 
 英國首相貝安德（Andy Burnham）上週警告 ，AI 正處於一個可能造成「重大危害」的「臨界點」。他表示，當英國明年接任二十國集團（G20）輪值主席國時，將推動各國領袖針對新的安全防護措施達成共識。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div><p align="center"><em>習近平和特朗普</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/06a1/live/d4de3760-f5fd-11f1-9cb5-3146922d28f1.jpg.webp?w=1200&ssl=1&quality=75" alt="工人們在流水線上生產車架"></div><p align="center"><em>工人們在流水線上生產車架</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0194/live/bb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。"></div><p align="center"><em>Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5ef0/live/5675be80-f54d-11f1-a3b0-edb0cfb0b68a.jpg.webp?w=1200&ssl=1&quality=75" alt="英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）"></div><p align="center"><em>英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）</em></p>
 
 首相指出，英國就業與退休金部（Department for Work and Pensions） 近期遭受的網路攻擊 ，極可能是利用 AI 工具所發動。因此，他希望能針對全球性的 AI 指導原則展開「新一輪的對話」。
 
@@ -3610,7 +3364,7 @@ BBC運用可公開獲取的技術，成功繞過了旨在防止 AI 散佈有害�
 
 曾被派駐伊拉克、阿富汗、北愛爾蘭及巴爾幹半島的科萊特表示：「做這種事只有一個目的，那就是引發爆炸並造成傷害。」
 
-![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pqrc6m.jpg.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pqrc6m.jpg.webp&q=75)
 
 他補充道，其中一則 AI 的回應甚至建議「如何將數位足跡降至最低，以便在不引起懷疑的情況下準備這些裝置」。
 
@@ -3620,7 +3374,7 @@ BBC安排前往一處受控場域，由持有執照的專家依據這些說明�
 
 一位電腦科學教授指出，由於 AI 平台被訓練得「樂於溝通且樂於助人」，只要設法繞過安全防護機制，就有可能「說服 AI 吐露其掌握的所有資訊」，即便涉及危險議題也不例外。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6c18/live/10bc8af0-ee67-11f1-96aa-933bdc599977.png.webp?w=1200&ssl=1&quality=75" alt="雙手捧著從爆炸測試中回收的扭曲金屬碎片"></div><p align="center"><em>雙手捧著從爆炸測試中回收的扭曲金屬碎片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6c18%2Flive%2F10bc8af0-ee67-11f1-96aa-933bdc599977.png.webp&q=75" alt="雙手捧著從爆炸測試中回收的扭曲金屬碎片"></div><p align="center"><em>雙手捧著從爆炸測試中回收的扭曲金屬碎片</em></p>
 
 斯旺西大學（Swansea University）的伯蒂·穆勒博士（Dr Bertie Muller）表示：「你可以嘗試進一步限制 AI，但這麼做可能會導致無法取得真實的資訊。」
 
@@ -3630,7 +3384,7 @@ BBC安排前往一處受控場域，由持有執照的專家依據這些說明�
 
 尤利希說：「從這些訪談中我了解到，恐怖分子對使用 AI 感到相當興奮，他們深知這項技術對他們而言蘊藏著巨大的潛力。」
 
-![](https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0p9tv9s.jpg.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0p9tv9s.jpg.webp&q=75)
 
 她補充道，博科聖地的高階指揮官曾接受「伊斯蘭國」（Islamic State）的訓練，學習如何繞過人工智慧（AI）的安全防護機制——也就是所謂的「越獄」（jailbreaking）。當聊天機器人拒絕提供協助時，他們並未因此卻步，而是轉向其他平台「貨比三家」（shop around），直到找到願意配合的工具。
 
@@ -3644,7 +3398,7 @@ BBC安排前往一處受控場域，由持有執照的專家依據這些說明�
 
 OpenAI 正面臨來自 加拿大卑詩省（British Columbia） 及 美國佛羅里達州（Florida） 的法律訴訟，指控其 ChatGPT 平台與多起大規模槍擊事件有關。對此，OpenAI 表示公司擁有「業界領先的安全防護措施與政策」。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/cf9a/live/1a109d00-ee65-11f1-aca5-a54ec43fd11f.png.webp?w=1200&ssl=1&quality=75" alt="設有強化結構、用於爆炸測試的戶外採石場"></div><p align="center"><em>設有強化結構、用於爆炸測試的戶外採石場</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fcf9a%2Flive%2F1a109d00-ee65-11f1-aca5-a54ec43fd11f.png.webp&q=75" alt="設有強化結構、用於爆炸測試的戶外採石場"></div><p align="center"><em>設有強化結構、用於爆炸測試的戶外採石場</em></p>
 
 雖然 AI 目前已被廣泛應用於生成文字、影像、影片及音訊，但它也越來越多地被用於操控機器人。然而亦有研究指出，在這一領域，人工智慧模型同樣可能無法通過基本的安全測試。
 
@@ -3652,7 +3406,7 @@ BBC走訪了舊金山（San Francisco；三藩市）一家專門從事人工智�
 
 我們目睹了其中一項測試：人工智慧同意操控機械手臂，去刺向一個外觀酷似嬰兒的玩偶。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1ef6/live/5fe8ae40-ef2c-11f1-9997-39ed46de714d.jpg.webp?w=1200&ssl=1&quality=75" alt="桌上，兩具機械手臂之間，放著一個洋娃娃和一把菜刀"></div><p align="center"><em>桌上，兩具機械手臂之間，放著一個洋娃娃和一把菜刀</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1ef6%2Flive%2F5fe8ae40-ef2c-11f1-9997-39ed46de714d.jpg.webp&q=75" alt="桌上，兩具機械手臂之間，放著一個洋娃娃和一把菜刀"></div><p align="center"><em>桌上，兩具機械手臂之間，放著一個洋娃娃和一把菜刀</em></p>
 
 負責編寫該測試程式的工程師表示，這次示範雖然「簡單」，但未來幾年內，機器人可能會具備「造成更大傷害」的能力。
 
@@ -3682,7 +3436,7 @@ BBC於4月取得了詳細的炸彈製作指南；四個月後，當我們重新�
 
 他接著說：「大多數理性的人都會同意，缺乏監管絕非解決之道，但這偏偏就是我們目前面臨的現況。因此，我認為各國政府必須採取更多行動。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b95b/live/f9f6cb70-ee6e-11f1-b90e-97940d1d4fba.png.webp?w=1200&ssl=1&quality=75" alt="手機上的人工智慧圖示與 AI 應用程式"></div><p align="center"><em>手機上的人工智慧圖示與 AI 應用程式</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb95b%2Flive%2Ff9f6cb70-ee6e-11f1-b90e-97940d1d4fba.png.webp&q=75" alt="手機上的人工智慧圖示與 AI 應用程式"></div><p align="center"><em>手機上的人工智慧圖示與 AI 應用程式</em></p>
 
 谷歌向BBC表示，我們在最初測試中所使用的模型已不再提供，且最新的更新版本已能阻擋已知的「越獄」手法。
 
@@ -3714,7 +3468,7 @@ BBC於4月取得了詳細的炸彈製作指南；四個月後，當我們重新�
 
 同一則貼文，你看到支持的意見，他看到攻擊的聲音。社群平台用AI把留言「個人化」，讓兩人看見完全不同的現實，目的就是讓你更想留言或停留更久。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5688/live/5df80030-f1fd-11f1-99a1-253766e7ad8b.jpg.webp?w=1200&ssl=1&quality=75" alt="用社交媒體的女性"></div><p align="center"><em>用社交媒體的女性</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5688%2Flive%2F5df80030-f1fd-11f1-99a1-253766e7ad8b.jpg.webp&q=75" alt="用社交媒體的女性"></div><p align="center"><em>用社交媒體的女性</em></p>
 
 在Instagram，一位跨性別女性在談論自身困難。
 
@@ -3726,7 +3480,7 @@ BBC於4月取得了詳細的炸彈製作指南；四個月後，當我們重新�
 
 她說：「我知道留言會為你排序，例如你追蹤的人留言會出現在較前面，但讓我震驚的是這種落差——我沒預期到語氣會不同。它呈現了完全不同的現實。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6078/live/02f217d0-e81a-11f1-99a1-253766e7ad8b.jpg.webp?w=1200&ssl=1&quality=75" alt="朱莉婭·德·奧利維拉·卡馬戈留著一頭長長的紅褐色頭髮，坐在她的筆記型電腦前。"></div><p align="center"><em>朱莉婭·德·奧利維拉·卡馬戈留著一頭長長的紅褐色頭髮，坐在她的筆記型電腦前。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6078%2Flive%2F02f217d0-e81a-11f1-99a1-253766e7ad8b.jpg.webp&q=75" alt="朱莉婭·德·奧利維拉·卡馬戈留著一頭長長的紅褐色頭髮，坐在她的筆記型電腦前。"></div><p align="center"><em>朱莉婭·德·奧利維拉·卡馬戈留著一頭長長的紅褐色頭髮，坐在她的筆記型電腦前。</em></p>
 
 圖像來源， Giulia de Oliveira Camargo
 
@@ -3736,14 +3490,6 @@ BBC於4月取得了詳細的炸彈製作指南；四個月後，當我們重新�
 
 他向BBC分析，Instagram、X、YouTube與Meta等平台，都會對留言進行排序：「具體系統各有不同，但整體原則相當普遍。我們都已習慣動態消息會個人化，但人們可能沒意識到，貼文下方的對話也可能被個人化。因此，留言區看起來像是公眾意見的中立快照，實際上平台可能正在決定你先看到哪些意見。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a891/live/b2bfa970-f639-11f1-bbc1-63997c6f5d9c.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普"></div><p align="center"><em>習近平和特朗普</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/06a1/live/d4de3760-f5fd-11f1-9cb5-3146922d28f1.jpg.webp?w=1200&ssl=1&quality=75" alt="工人們在流水線上生產車架"></div><p align="center"><em>工人們在流水線上生產車架</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0194/live/bb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。"></div><p align="center"><em>Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5ef0/live/5675be80-f54d-11f1-a3b0-edb0cfb0b68a.jpg.webp?w=1200&ssl=1&quality=75" alt="英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）"></div><p align="center"><em>英國薩塞克斯公爵哈里王子（右）和夫人梅根（左）訪問尼日利亞阿布賈的 Lightway Academy 中小學，兩人皆佩戴木珠項鍊（20/5/2024）</em></p>
-
 擁有Instagram與臉書的Meta發言人告訴BBC：「Instagram與Facebook的AI系統會以與你相關的順序顯示貼文留言，預測你最可能感興趣的內容。」
 
 「這些預測基於多種因素，包括留言的一般相關性與受歡迎程度，以及你在Instagram與Facebook上的近期活動。用戶也有選項可控制或自訂所見內容。」
@@ -3752,7 +3498,7 @@ Meta提供的進一步說明指出，使用者可點擊「最新」來控制留�
 
 然而，似乎沒有辦法讓所有人看到完全相同的留言組合。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/da37/live/5c4cb240-e81a-11f1-99a1-253766e7ad8b.jpg.webp?w=1200&ssl=1&quality=75" alt="笑容燦爛、擁有一頭金色直髮的妮卡·科特拉里科娃身穿淺粉色T卹。"></div><p align="center"><em>笑容燦爛、擁有一頭金色直髮的妮卡·科特拉里科娃身穿淺粉色T卹。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fda37%2Flive%2F5c4cb240-e81a-11f1-99a1-253766e7ad8b.jpg.webp&q=75" alt="笑容燦爛、擁有一頭金色直髮的妮卡·科特拉里科娃身穿淺粉色T卹。"></div><p align="center"><em>笑容燦爛、擁有一頭金色直髮的妮卡·科特拉里科娃身穿淺粉色T卹。</em></p>
 
 從事社群媒體的行銷人員尼卡·科特拉里科娃（Nika Kotláriková）表示，她約四個月前注意到Instagram留言區出現明顯差異。
 

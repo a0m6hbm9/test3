@@ -612,7 +612,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 墨尔本并非第一次被称为“小哥谭”或“犯罪之都”。每当发生严重暴力袭击，这类说法常常会在社交媒体上再度浮现。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F040cf680915f75b3557ce8c676c13844&q=70" alt="A memorial covered with bouquets of flowers, candles and handwritten messages."></div><p align="center"><em>A memorial covered with bouquets of flowers, candles and handwritten messages.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F040cf680915f75b3557ce8c676c13844&q=75" alt="A memorial covered with bouquets of flowers, candles and handwritten messages."></div><p align="center"><em>A memorial covered with bouquets of flowers, candles and handwritten messages.</em></p>
 
 有的人将墨尔本称为“犯罪之都”。 ( ABC News: Jason Fang )
 
@@ -2402,7 +2402,7 @@ ABC多次致电TLA，但无人接听；该公司也没有回应ABC发出的电�
 
 西悉尼大学（Western Sydney University）犯罪学讲师郭绮雯博士（Sharon Kwok）表示，“一站式”物流公司能够提高供应链效率，但如果供应链中的某个环节遭到犯罪活动渗透，也可能为有组织犯罪创造机会。
 
-<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/0e4dc179fb9bad68ec21b4bc4e078a1c?w=800&ssl=1&quality=25" alt="Police officer arrests a person in black top."></div><p align="center"><em>Police officer arrests a person in black top.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F0e4dc179fb9bad68ec21b4bc4e078a1c&q=15" alt="Police officer arrests a person in black top."></div><p align="center"><em>Police officer arrests a person in black top.</em></p>
 
 此次打击行动中，共有七人被起诉。 ( Supplied: Australian Federal Police )
 
@@ -2820,7 +2820,7 @@ ABC多次致电TLA，但无人接听；该公司也没有回应ABC发出的电�
 
 澳门方面，澳门广播电视股份有限公司（TDM）已获中央广播电视总台授权，确认转播2026年米兰冬奥会赛事。澳门目前没有运动员参加冬季奥运会。
 
-<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/4fc933332e5f3b4ef5f3be1c82600f92?w=800&ssl=1&quality=75" alt="就在冬奥会即将进入比赛阶段前，各国选手都在紧锣密鼓地集训中。"></div><p align="center"><em>就在冬奥会即将进入比赛阶段前，各国选手都在紧锣密鼓地集训中。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F4fc933332e5f3b4ef5f3be1c82600f92&q=75" alt="就在冬奥会即将进入比赛阶段前，各国选手都在紧锣密鼓地集训中。"></div><p align="center"><em>就在冬奥会即将进入比赛阶段前，各国选手都在紧锣密鼓地集训中。</em></p>
 
 爱尔达科技取得2026年冬奥会在台湾的转播权，赛事将自2月4日起播出，开幕式于2月7日凌晨2时50分（台北时间）直播。观众可通过 爱尔达电视 （ELTA.tv）、中华电信MOD和Hami Video收看。
 
@@ -2906,7 +2906,7 @@ Winter Olympic Games
 
 中国商务部贸易救济调查局负责人补充说，一旦进口量达到年度配额，自第三日起，将在现行税率基础上加征关税，且上一年度未使用的配额不结转至下一年。
 
-<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/7594110874e6e07e032c9aaac7b73e63?w=800&ssl=1&quality=75" alt="A man wearing glasses smiles to the camera"></div><p align="center"><em>A man wearing glasses smiles to the camera</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F7594110874e6e07e032c9aaac7b73e63&q=75" alt="A man wearing glasses smiles to the camera"></div><p align="center"><em>A man wearing glasses smiles to the camera</em></p>
 
 史鹤凌教授表示，澳中贸易近些年来一波三折。 ( Supplied )
 
@@ -2918,7 +2918,7 @@ Winter Olympic Games
 
 他指出，限制进口可能推高价格，但澳大利亚牛肉与巴西、阿根廷以及中国本土牛肉在定位上存在明显差异。
 
-<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/6cb93c30f8822d1a0ff4f148a138dc39?w=800&ssl=1&quality=75" alt="A man in a jacket stands at Circular Quay in front of the Sydney Opera House"></div><p align="center"><em>A man in a jacket stands at Circular Quay in front of the Sydney Opera House</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F6cb93c30f8822d1a0ff4f148a138dc39&q=75" alt="A man in a jacket stands at Circular Quay in front of the Sydney Opera House"></div><p align="center"><em>A man in a jacket stands at Circular Quay in front of the Sydney Opera House</em></p>
 
 蒂姆·哈科特教授认为，牛肉关税的最大输家是中国消费者。 ( ABC News: Dan Irvine )
 
@@ -3112,13 +3112,13 @@ Winter Olympic Games
 
 要回答这个问题，重要的是要了解过去能给我们带来什么启示。
 
-<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/03bacaaf4cee6ba4632c6591257d24a8?w=800&ssl=1&quality=75" alt="A sketch of a baby sitting in a green top"></div><p align="center"><em>A sketch of a baby sitting in a green top</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F03bacaaf4cee6ba4632c6591257d24a8%3Fsrc&q=75" alt="A sketch of a baby sitting in a green top"></div><p align="center"><em>A sketch of a baby sitting in a green top</em></p>
 
 澳大利亚丰富的移民历史可以追溯到澳大利亚原住民的祖先们在北方严酷的海道上航行并成为这片大陆最初定居者的时候。
 
 五万多年前，原住民和托雷斯海峡岛民的祖先利用复杂而有规划的导航系统，从一处岛屿到另一处岛屿，最终来到澳大利亚这块“巨型大陆”。该地区被称为萨胡尔（Sahul），是由现在的新几内亚、澳大利亚大陆和塔斯马尼亚组成的巨大陆地块。
 
-<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/e7a0336a2e2e518d8eed13965b90ba16?w=800&ssl=1&quality=75" alt="Black and white photograph of a woman in a long fur coat with a young child on her back"></div><p align="center"><em>Black and white photograph of a woman in a long fur coat with a young child on her back</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe7a0336a2e2e518d8eed13965b90ba16&q=70" alt="Black and white photograph of a woman in a long fur coat with a young child on her back"></div><p align="center"><em>Black and white photograph of a woman in a long fur coat with a young child on her back</em></p>
 
 澳大利亚的第一批原住民在艰难的地形中航行，迅速建立了一个约有1000人的新族群。千百年来，这些族群在这里繁衍生息。农耕和贸易为原住民和托雷斯海峡岛民的生计做出了贡献，在殖民化之前，这里的人口已达到80万， 有些估计数字甚至更高。
 
@@ -3130,7 +3130,7 @@ Winter Olympic Games
 
 学术界称其为“人口接管”（population takeover）， 与当代社会的“人口大更替”（great replacement）言论不谋而合。
 
-<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/703c8daaf559233e3d34fba27c770cc5?w=800&ssl=1&quality=75" alt="A sketch of a man walking in a facemask and yellow top"></div><p align="center"><em>A sketch of a man walking in a facemask and yellow top</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F703c8daaf559233e3d34fba27c770cc5%3Fsrc&q=75" alt="A sketch of a man walking in a facemask and yellow top"></div><p align="center"><em>A sketch of a man walking in a facemask and yellow top</em></p>
 
 随着以单身军人为主的殖民者人口的增长，英国在澳大利亚殖民初期的文化陷入了酗酒、耍流氓和性传播感染的泥潭。
 
@@ -3156,7 +3156,7 @@ Winter Olympic Games
 
 对那些来到这片充满机遇土地上的白人移民，高薪和有保障的就业是被强调的重点，即使原住民社区遭到边缘化并被谋杀。
 
-<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/64d1e181190f1c4d46cddbe8c922f014?w=800&ssl=1&quality=40" alt="Colourful colourful image of colonial Australia with a house, man on a horse, tractor"></div><p align="center"><em>Colourful colourful image of colonial Australia with a house, man on a horse, tractor</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F64d1e181190f1c4d46cddbe8c922f014%3Fsrc&q=50" alt="Colourful colourful image of colonial Australia with a house, man on a horse, tractor"></div><p align="center"><em>Colourful colourful image of colonial Australia with a house, man on a horse, tractor</em></p>
 
 当时的目标是每年人口增长2%，作为战后重建战略的一部分。根据计划，一半的人口增长来自移民，一半来自不断增长的后殖民地人口的出生。
 
@@ -3172,7 +3172,7 @@ Winter Olympic Games
 
 不久之后，澳大利亚开始接纳来自西南欧和东欧的移民。
 
-<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/c35daa3cf9979dbde613102dcd006333?w=800&ssl=1&quality=75" alt="A sketch a woman with a red top"></div><p align="center"><em>A sketch a woman with a red top</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fc35daa3cf9979dbde613102dcd006333%3Fsrc&q=75" alt="A sketch a woman with a red top"></div><p align="center"><em>A sketch a woman with a red top</em></p>
 
 在继续努力促进移民的同时，养育子女的高昂费用使20世纪20年代的澳大利亚家庭处境尤为艰难。20世纪20年代澳大利亚人面临的许多问题都与当代人的担忧如出一辙，当时在1919年西班牙流感疫情后不久，生活成本压力便随之而来。
 
@@ -3180,7 +3180,7 @@ Winter Olympic Games
 
 社会对她们的期望也很高。第一次世界大战和第二次世界大战结束后，社会希望妇女通过生育来帮助战后重建的压力仍然很大。
 
-<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/3d2e4c0fa37fc195b90f2556eb42dd45?w=800&ssl=1&quality=75" alt="A cartoon of a large white bird running toward a woman in a red skirt. bird has baby. woman tries to hit with umberella"></div><p align="center"><em>A cartoon of a large white bird running toward a woman in a red skirt. bird has baby. woman tries to hit with umberella</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3d2e4c0fa37fc195b90f2556eb42dd45%3Fsrc&q=75" alt="A cartoon of a large white bird running toward a woman in a red skirt. bird has baby. woman tries to hit with umberella"></div><p align="center"><em>A cartoon of a large white bird running toward a woman in a red skirt. bird has baby. woman tries to hit with umberella</em></p>
 
 但到了20世纪20年代初，生育率的下降引起了政府的注意。1921年，总和生育率为平均每名妇女生育3.1个孩子。政府非常希望进一步提高生育率，因此同年新州的基本工资专员开始关注养育子女的相关成本。
 
@@ -3208,7 +3208,7 @@ Winter Olympic Games
 
 1945年二战结束后，结婚率开始攀升。到1946年，平均生育率为3.0，1961年达到顶峰3.6，然后在婴儿潮结束时回落到平均每名妇女生育3.0个孩子。
 
-<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/276a1b6bc2a8aab656704f900fc6a9ab?w=800&ssl=1&quality=55" alt="White stars on a blue background with a map of Australia and headlines promoting life in Australia"></div><p align="center"><em>White stars on a blue background with a map of Australia and headlines promoting life in Australia</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F276a1b6bc2a8aab656704f900fc6a9ab%3Fsrc&q=75" alt="White stars on a blue background with a map of Australia and headlines promoting life in Australia"></div><p align="center"><em>White stars on a blue background with a map of Australia and headlines promoting life in Australia</em></p>
 
 到1976年，出生率再次下降，低于更替率，并一直保持至今。
 
@@ -3278,11 +3278,11 @@ Winter Olympic Games
 
 编辑: Catherine Taylor
 
-<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/0835d334919fc08ee2a4ec76312166de?w=800&ssl=1&quality=75" alt="Lidia Thorpe yelling wearing a fur cloak."></div><p align="center"><em>Lidia Thorpe yelling wearing a fur cloak.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F0835d334919fc08ee2a4ec76312166de&q=75" alt="Lidia Thorpe yelling wearing a fur cloak."></div><p align="center"><em>Lidia Thorpe yelling wearing a fur cloak.</em></p>
 
-<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/c655964a84f01eab7d101965bc535fed?w=800&ssl=1&quality=75" alt="A group of Italian internees in Australia, WWII"></div><p align="center"><em>A group of Italian internees in Australia, WWII</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fc655964a84f01eab7d101965bc535fed&q=75" alt="A group of Italian internees in Australia, WWII"></div><p align="center"><em>A group of Italian internees in Australia, WWII</em></p>
 
-<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/e2b63437ee121e7967db40cc6a718dce?w=800&ssl=1&quality=75" alt="Anthony Albanese frowns during a press conference."></div><p align="center"><em>Anthony Albanese frowns during a press conference.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe2b63437ee121e7967db40cc6a718dce&q=75" alt="Anthony Albanese frowns during a press conference."></div><p align="center"><em>Anthony Albanese frowns during a press conference.</em></p>
 
 Indigenous Australians
 
@@ -3298,7 +3298,7 @@ Pregnancy and Childbirth
 
 澳洲独立议员海伦·海恩斯在办公室外被汽车撞倒，目前已失去双腿，仍情况危急。一名43岁男子被控三项罪名，警方称这是一起有针对性的袭击，动机尚不明确。
 
-<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/34001583035a380e5e9db4ce543ce645?w=800&ssl=1&quality=75" alt="10月19日，联邦独立议员海伦·海恩斯在选区办公室外被汽车撞倒后受重伤。"></div><p align="center"><em>10月19日，联邦独立议员海伦·海恩斯在选区办公室外被汽车撞倒后受重伤。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F34001583035a380e5e9db4ce543ce645&q=75" alt="10月19日，联邦独立议员海伦·海恩斯在选区办公室外被汽车撞倒后受重伤。"></div><p align="center"><em>10月19日，联邦独立议员海伦·海恩斯在选区办公室外被汽车撞倒后受重伤。</em></p>
 
 10月19日，联邦独立议员海伦·海恩斯在选区办公室外被汽车撞倒后受重伤。 ( ABC News: Matt Roberts )
 
@@ -3314,7 +3314,7 @@ Pregnancy and Childbirth
 
 这起袭击在全国引发广泛震惊。海恩斯在旺加拉塔的办公室外，不断有人前来献花，当地居民和外地访客都难掩悲痛。
 
-<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/13809ebeeb07d134fa9be8372f25552c?w=800&ssl=1&quality=75" alt="Flowers outside Helen Haines&#x27;s electorate office"></div><p align="center"><em>Flowers outside Helen Haines&#x27;s electorate office</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F13809ebeeb07d134fa9be8372f25552c&q=75" alt="Flowers outside Helen Haines&#x27;s electorate office"></div><p align="center"><em>Flowers outside Helen Haines&#x27;s electorate office</em></p>
 
 海伦·海恩斯的选区办公室已成为社区民众表达声援的聚集地。 ( ABC News: Dallas Freedman )
 
@@ -3334,7 +3334,7 @@ Pregnancy and Childbirth
 
 此案由维州警方牵头，联合反恐小组提供支援，成员包括维州警方、联邦警察和澳大利亚安全情报局（ASIO）。ASIO局长伯吉斯（Mike Burgess）当时说，维州警方正在查明袭击动机，包括是否出于政治动机。
 
-<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/a76edc00d36cfae6df3a2cfab2c96474?w=800&ssl=1&quality=75" alt="围着警戒带的办公室"></div><p align="center"><em>围着警戒带的办公室</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fa76edc00d36cfae6df3a2cfab2c96474&q=75" alt="围着警戒带的办公室"></div><p align="center"><em>围着警戒带的办公室</em></p>
 
 案发地点在海伦·海恩斯议员的办公室外。 ( ABC News: Annie Brown )
 
@@ -3344,7 +3344,7 @@ Pregnancy and Childbirth
 
 纽金特的一名邻居对ABC说，附近居民此前多次报警，担心他的心理健康。有消息人士向ABC确认，纽金特在羁押期间已接受心理健康评估。
 
-<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/901f96e9ee9024d18a844cdf7c52259e?w=800&ssl=1&quality=75" alt="身穿跑步服的老年欧裔女性"></div><p align="center"><em>身穿跑步服的老年欧裔女性</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F901f96e9ee9024d18a844cdf7c52259e&q=75" alt="身穿跑步服的老年欧裔女性"></div><p align="center"><em>身穿跑步服的老年欧裔女性</em></p>
 
 65岁的海伦·海恩斯热爱跑步等健身运动。 ( Supplied: Jaime Chubb )
 
@@ -3358,7 +3358,7 @@ Pregnancy and Childbirth
 
 她在首次国会演讲中就主张设立强有力的联邦廉政机构。她提出的模式草案，被认为是2023年成立的国家反腐败委员会（NACC）的重要基础，她后来出任监督该机构的议会联合委员会副主席。
 
-<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/ef1461088a33ecd8cae849f294a6c547?w=800&ssl=1&quality=75" alt="年轻女子在摆放鲜花"></div><p align="center"><em>年轻女子在摆放鲜花</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fef1461088a33ecd8cae849f294a6c547&q=75" alt="年轻女子在摆放鲜花"></div><p align="center"><em>年轻女子在摆放鲜花</em></p>
 
 海伦·海恩斯遇袭后，民众在事发现场摆上鲜花表示慰问和支持。
 
@@ -3396,7 +3396,7 @@ Pregnancy and Childbirth
 
 中国为AI数字人发放身份证，旨在追究相关企业的责任，确保国家监管延伸至虚拟世界。
 
-<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/71a5f1adadca16fa45d9b395a3b04282?w=800&ssl=1&quality=75" alt="中国给AI数字人颁发了首批官方身份证。"></div><p align="center"><em>中国给AI数字人颁发了首批官方身份证。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F71a5f1adadca16fa45d9b395a3b04282&q=75" alt="中国给AI数字人颁发了首批官方身份证。"></div><p align="center"><em>中国给AI数字人颁发了首批官方身份证。</em></p>
 
 中国给AI数字人颁发了首批官方身份证。 ( Douyin: Yuri )
 
@@ -3412,7 +3412,7 @@ Pregnancy and Childbirth
 
 在北京经济技术开发区的试点项目中，她也成为全国第一个拥有“数字艺人卡”的AI偶像。
 
-<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/9314ea168d921b7846c97649fd3310eb?w=800&ssl=1&quality=75" alt="The image of a woman wearing large earrings and a black dress appears on a large screen behind a stage."></div><p align="center"><em>The image of a woman wearing large earrings and a black dress appears on a large screen behind a stage.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9314ea168d921b7846c97649fd3310eb&q=75" alt="The image of a woman wearing large earrings and a black dress appears on a large screen behind a stage."></div><p align="center"><em>The image of a woman wearing large earrings and a black dress appears on a large screen behind a stage.</em></p>
 
 Yuri是中国第一个获得“数字艺人卡”的AI偶像。 ( AFP: CFoto )
 
@@ -3424,7 +3424,7 @@ Yuri是中国第一个获得“数字艺人卡”的AI偶像。 ( AFP: CFoto )
 
 支持者认为，这项举措有助于保护知识产权、遏制网络诈骗；但批评者认为，它加强了中国对于在虚拟空间开展的活动的监管。
 
-<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/405ce1b7161fa31bc59b5380f2a3e76c?w=800&ssl=1&quality=75" alt="A man poses for a photo with an AI-generated woman with pink hair"></div><p align="center"><em>A man poses for a photo with an AI-generated woman with pink hair</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F405ce1b7161fa31bc59b5380f2a3e76c&q=75" alt="A man poses for a photo with an AI-generated woman with pink hair"></div><p align="center"><em>A man poses for a photo with an AI-generated woman with pink hair</em></p>
 
 在中国，超过100万家公司和数字人紧密相关。 ( Supplied: Johnsmith.ai )
 
@@ -3442,7 +3442,7 @@ Yuri在中国社交媒体有10万左右粉丝，她是中国目前最受欢迎�
 
 根据《中国数字人影响力指数报告》，其他数字人网红的声音或面部形象大多取材于真人。
 
-<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/9860808511d573392602f419e704a4f6?w=800&ssl=1&quality=75" alt="Screenshots of an AI digital human&#x27;s social media pages"></div><p align="center"><em>Screenshots of an AI digital human&#x27;s social media pages</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9860808511d573392602f419e704a4f6&q=75" alt="Screenshots of an AI digital human&#x27;s social media pages"></div><p align="center"><em>Screenshots of an AI digital human&#x27;s social media pages</em></p>
 
 Yuri在中国社交媒体平台拥有超过10万名粉丝。 ( Supplied: Douyin, Bilibili )
 
@@ -3462,7 +3462,7 @@ AI数字人在中国蓬勃发展的直播行业迅速走红，因为他们能够
 
 此前，一位AI演员代言隐形眼镜的广告被下架，因为网友质疑她如何能在视频中声称隐形眼镜戴起来很“舒服”。
 
-<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/5ef655524d2cb0ba59150ac369ccb7d4?w=800&ssl=1&quality=75" alt="Screenshots of advertisement featuring an AI digital human"></div><p align="center"><em>Screenshots of advertisement featuring an AI digital human</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F5ef655524d2cb0ba59150ac369ccb7d4&q=75" alt="Screenshots of advertisement featuring an AI digital human"></div><p align="center"><em>Screenshots of advertisement featuring an AI digital human</em></p>
 
 AI演员方桃子推广隐形眼镜的广告在中国引发争议。 ( Weibo: Lan Jing Xin Wen )
 
@@ -3498,7 +3498,7 @@ AI演员方桃子推广隐形眼镜的广告在中国引发争议。 ( Weibo: La
 
 随着禁止持有和存放无人机的规定即将生效，北京市民正纷纷低价出售或把他们的无人机寄出或移出北京。
 
-<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/df6b41e430791c1c3a9f2a464e4bdf37?w=800&ssl=1&quality=75" alt="当局要求市民将无人机移出北京或处理掉。"></div><p align="center"><em>当局要求市民将无人机移出北京或处理掉。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fdf6b41e430791c1c3a9f2a464e4bdf37&q=75" alt="当局要求市民将无人机移出北京或处理掉。"></div><p align="center"><em>当局要求市民将无人机移出北京或处理掉。</em></p>
 
 当局要求市民将无人机移出北京或处理掉。 ( AFP: Pedro Pardo )
 
@@ -3518,7 +3518,7 @@ AI演员方桃子推广隐形眼镜的广告在中国引发争议。 ( Weibo: La
 
 “如果他给了我，我也可以继续玩，或者给我孩子玩，还能继续发挥一些作用，但是卖掉了就彻底没有了。”
 
-<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/0c9ab0142d37dd3273ba980a593bed08?w=800&ssl=1&quality=75" alt="A white DJI consumer drone."></div><p align="center"><em>A white DJI consumer drone.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F0c9ab0142d37dd3273ba980a593bed08&q=75" alt="A white DJI consumer drone."></div><p align="center"><em>A white DJI consumer drone.</em></p>
 
 张先生已将自己的无人机送到天津父母家中。 ( Supplied: Matthew Zhang )
 
@@ -3534,7 +3534,7 @@ AI演员方桃子推广隐形眼镜的广告在中国引发争议。 ( Weibo: La
 
 北京市政府9月宣布持有禁令时表示，此举旨在“切实筑牢首都安全防线”。
 
-<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/9509b46a4f24cee99b028e4ff88cf8ea?w=800&ssl=1&quality=70" alt="A composite of three screenshots from Taobao showing a notice that the product category is restricted for sale in Beijing."></div><p align="center"><em>A composite of three screenshots from Taobao showing a notice that the product category is restricted for sale in Beijing.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9509b46a4f24cee99b028e4ff88cf8ea&q=75" alt="A composite of three screenshots from Taobao showing a notice that the product category is restricted for sale in Beijing."></div><p align="center"><em>A composite of three screenshots from Taobao showing a notice that the product category is restricted for sale in Beijing.</em></p>
 
 淘宝已禁止向收货地址在北京的用户销售电动飞行产品，包括电动纸飞机。 ( Supplied: Taobao )
 
@@ -3550,7 +3550,7 @@ AI演员方桃子推广隐形眼镜的广告在中国引发争议。 ( Weibo: La
 
 舒博士说，6月的小型飞机撞楼事件发生后，北京当局可能决定消除潜在风险，包括禁止持有无人机。
 
-<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/5d563eb587ff93ecb225d96329c66cd2?w=800&ssl=1&quality=75" alt="A woman walks past a drone store."></div><p align="center"><em>A woman walks past a drone store.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F5d563eb587ff93ecb225d96329c66cd2&q=75" alt="A woman walks past a drone store."></div><p align="center"><em>A woman walks past a drone store.</em></p>
 
 大疆是全球最大的消费级无人机制造商。 ( Reuters: Carlos Garcia Rawlins )
 
@@ -3560,7 +3560,7 @@ AI演员方桃子推广隐形眼镜的广告在中国引发争议。 ( Weibo: La
 
 无人机也是中国低空经济的主力，用于快递、农业、旅游和应急救援等。
 
-<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/675276519d4d6698f82023e7e9b476b9?w=800&ssl=1&quality=75" alt="A drone carries cargo overhead at a landslide-hit area."></div><p align="center"><em>A drone carries cargo overhead at a landslide-hit area.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F675276519d4d6698f82023e7e9b476b9&q=75" alt="A drone carries cargo overhead at a landslide-hit area."></div><p align="center"><em>A drone carries cargo overhead at a landslide-hit area.</em></p>
 
 无人机正越来越多地应用于救灾行动，包括今年8月西藏吉隆县发生泥石流后的救援工作。 ( Jiang Fan/Xinhua via AP )
 
@@ -3572,7 +3572,7 @@ AI演员方桃子推广隐形眼镜的广告在中国引发争议。 ( Weibo: La
 
 她特别提到，就在北京宣布无人机持有禁令的前几天，上海刚推出一条无人机专属配送航线，从一家快餐店向一个游客众多的滨江公园送餐。
 
-<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/2a15a9bd1f9cd14aeccc90e2321a4c12?w=800&ssl=1&quality=75" alt="A drone delivers a parcel to a park."></div><p align="center"><em>A drone delivers a parcel to a park.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2a15a9bd1f9cd14aeccc90e2321a4c12&q=75" alt="A drone delivers a parcel to a park."></div><p align="center"><em>A drone delivers a parcel to a park.</em></p>
 
 在深圳，一架无人机将网购商品送到一个公园的投递点。 ( AP: Ng Han Guan )
 
