@@ -351,3 +351,18 @@ python3 -m unittest discover -s code/tests -v  # 回歸測試（喺 code/tests/�
   會剝嗰啲，Ghost `kg-*` class 嗰套搬唔過嚟；最差情況平台剝走 align，圖同圖說照顯示）。
   `clean_feeds` 同步識 HTML 圖行＋圖說行（去重／junk／ad 分類同 MD 語法行一致）。
 - 回歸測試 91 個（新增 10 個）。
+
+## abcchinese 後備＋sitemap Jina 後備＋61 源分類審計（2026-12-13 再追加）
+
+- `abcchinese` 由 sitemap 模式改 list 模式（`https://www.abc.net.au/news/chinese`）：
+  佢嘅 `sitemap-index.xml.gz` 喺 CI 出口俾 ABC 回 403（2026-12-13 CI log 實證），
+  保留咗 100 篇舊檔過唔到 50 篇閘門；list 模式有 `fetch_list` 嘅 Jina 後備＋
+  文章頁 Jina 後備，分類頁本身就係 ABC 中文版聚合頁。
+- `_engine._load_sitemap` 加 Jina 後備：直連失敗（403/429/5xx）嗰陣經
+  `r.jina.ai` 拎返 sitemap 文字抽 `<loc>`（`.xml.gz` 二進位抽唔到就照舊 raise）；
+  `thecollectivehk` 本機煙霧跑實證直連 403 → Jina 救返。`JINA_FALLBACK=0` 可停用。
+- 61 源分類覆蓋全表審計（`/tmp/opencode/category_audit.txt`，唔入 repo）：
+  28 個聚合模式源（sitemap 15、feed 7、feedpage 2、graphql/wpjson/tdm/watchout 各 1）
+  嘅單一聚合端點本身包含全部分類文章；33 個 list/hybrid 源全部有 ≥1 條
+  分類或聚合列表頁（單 URL 嗰批如 cna `aall`、belta `all_news`、dw/yna 首頁
+  列表本身就係全分類聚合），冇空缺列表頁。

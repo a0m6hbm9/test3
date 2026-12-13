@@ -1401,9 +1401,25 @@ def _is_post_url(url, link_pattern, exclude_keywords):
 
 
 async def _load_sitemap(ctx, client, url):
-    resp = await _fetch(ctx, client, url)
-    resp.raise_for_status()
-    return _extract_sitemap_entries(resp.content.decode("utf-8", "replace"))
+    try:
+        resp = await _fetch(ctx, client, url)
+        resp.raise_for_status()
+        return _extract_sitemap_entries(resp.content.decode("utf-8", "replace"))
+    except Exception as direct_exc:
+        # 來源封機房出口（403 實例）嗰陣經 Jina 拎返 sitemap 文字再抽 <loc>；
+        # .xml.gz 嗰種二進位 sitemap Jina 會回爛碼，抽唔到就照舊 raise 原本錯誤
+        if os.environ.get("JINA_FALLBACK", "1") == "0":
+            raise
+        try:
+            resp = await _fetch(ctx, client, "https://r.jina.ai/" + url, retries=1, headers=jina_headers())
+            resp.raise_for_status()
+            entries = _extract_sitemap_entries(resp.text or "")
+        except Exception:
+            raise direct_exc
+        if not entries:
+            raise direct_exc
+        ctx.log("🔁", f"sitemap 經 Jina 後備取得：{url}")
+        return entries
 
 
 async def fetch_sitemap(ctx, client, sitemap_urls, sitemap_child_pattern, link_pattern, exclude_keywords, max_sitemap_files, sort_posts, reverse_sitemap, list_urls=()):

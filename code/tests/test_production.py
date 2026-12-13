@@ -1612,6 +1612,50 @@ class CategoryConfigTests(unittest.TestCase):
                         <= set(by_slug["rthkch"].get("list_urls", [])))
 
 
+class AbcChineseFallbackTests(unittest.TestCase):
+    def test_abcchinese_uses_list_mode_with_jina_rescue(self):
+        # ABC sitemap（.xml.gz）喺 CI 出口俾 403（2026-12-13 CI log 實證）保留 100 篇舊檔；
+        # 改 list 模式：中文版頁直接抽連結，fetch_list 本身有 Jina 後備
+        import _gen
+        cfg = {c["slug"]: c for c in _gen.CONFIGS}["abcchinese"]
+        self.assertEqual(cfg.get("mode"), "list")
+        self.assertIn("https://www.abc.net.au/news/chinese", cfg.get("list_urls", []))
+
+    def test_sitemap_load_falls_back_to_jina(self):
+        # sitemap 直連失敗（來源封機房出口）嗰陣經 Jina 拎返 XML 文字再抽 loc
+        try:
+            import _engine
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        import asyncio
+
+        class Resp:
+            def __init__(self, body):
+                self.content = body.encode()
+                self.text = body
+                self.status_code = 200
+                self.extensions = {}
+                self.headers = {}
+
+            def raise_for_status(self):
+                pass
+
+        sm = ('<urlset><url><loc>https://e.com/article/9</loc>'
+              '<lastmod>2026-12-12</lastmod></url></urlset>')
+
+        class FakeC:
+            async def get(self, url, headers=None, **kw):
+                if url.startswith("https://r.jina.ai/"):
+                    return Resp("```xml\n" + sm + "\n```")
+                raise RuntimeError("403 simulated")
+
+        ctx = _engine.Ctx(slug="demo", source="S", site_name="", source_url="https://e.com",
+                          license="x", max_retries=1, retry_backoff=0.01,
+                          log_fn=lambda i, m: None)
+        pairs = asyncio.run(_engine._load_sitemap(ctx, FakeC(), "https://e.com/wp-sitemap.xml"))
+        self.assertEqual(pairs, [("https://e.com/article/9", "2026-12-12")])
+
+
 class MaxItems50Tests(unittest.TestCase):
     def test_all_configs_default_50(self):
         import _gen

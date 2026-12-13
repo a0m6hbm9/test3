@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """ABC 中文（澳洲廣播公司） 轉載產生器
 
-資料來源：抓取網站 sitemap（非 feed）取得文章連結＋lastmod 排序，再逐篇抓文章頁（og:title／og:description／發布日期／作者＋完整全文）
+資料來源：純列表頁爬取（唔用 RSS）：抓取設定嘅列表頁抽文章連結，再逐篇抓文章頁取 og 資料＋內文
 官方網站：https://www.abc.net.au/news/chinese
 授權條款：版權屬澳洲廣播公司（ABC）及公眾
 轉載條件：ABC 由澳洲聯邦政府撥款資助；須註明出處 ABC 中文並附原文連結。
@@ -17,7 +17,6 @@
     MAX_RETRIES  每個請求最多重試幾多次（預設 3）
     RSS_WORKERS  worker threads 數目覆蓋（預設自動：free-threaded build 用最多 8 條）
     LOG_FILE     檔案日誌路徑（預設 code/output/abcchinese.log）
-    MAX_SITEMAP_FILES  最多抓幾多個 sitemap 檔（預設 3）
 
 輸出：<repo>/feeds/abcchinese.xml（RSS 2.0）＋ <repo>/feeds/abcchinese.md（Markdown 匯總），
       每篇附出處＋授權署名尾註，全部原子寫入；另產 code/output/abcchinese.log 檔案日誌
@@ -89,7 +88,7 @@ from _concurrency import detect_cpu_cores, worker_count
 SOURCE = 'ABC 中文（澳洲廣播公司）'
 SITE_NAME = 'abc.net.au'
 SOURCE_URL = 'https://www.abc.net.au/news/chinese'
-FEED_URL = 'https://www.abc.net.au/sitemaps/sitemap-index.xml.gz（改用 sitemap）'
+FEED_URL = 'https://www.abc.net.au/news/chinese（改為爬取列表頁；sitemap-index.xml.gz 喺 CI 出口俾 403）'
 LICENSE = '版權屬澳洲廣播公司（ABC）及公眾'
 LICENSE_NOTE = 'ABC 由澳洲聯邦政府撥款資助；須註明出處 ABC 中文並附原文連結。'
 PUBLIC_FUND_NOTE = "ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases."
@@ -213,18 +212,13 @@ def atomic_write(path, text):
 
 
 
-SITEMAP_URLS = ['https://www.abc.net.au/sitemaps/sitemap-index.xml.gz']
-SITEMAP_LIST_URLS = []
-SITEMAP_CHILD_PATTERN = 'chinese'
-LINK_PATTERN = 'abc\\.net\\.au/chinese/2\\d{3}-\\d{2}-\\d{2}/'
+LIST_URLS = ['https://www.abc.net.au/news/chinese']
+LIST_LINK_PATTERN = 'abc\\.net\\.au/chinese/2\\d{3}-\\d{2}-\\d{2}/'
 EXCLUDE_KEYWORDS = []
-MAX_SITEMAP_FILES = int(os.environ.get("MAX_SITEMAP_FILES", "3"))
-SORT_POSTS = True
-REVERSE_SITEMAP = False
 
 
 async def fetch_items(client):
-    return await _fetch_sitemap_impl(CTX, client, SITEMAP_URLS, SITEMAP_CHILD_PATTERN, LINK_PATTERN, EXCLUDE_KEYWORDS, MAX_SITEMAP_FILES, SORT_POSTS, REVERSE_SITEMAP, list_urls=SITEMAP_LIST_URLS)
+    return await _fetch_list_impl(CTX, client, LIST_URLS, LIST_LINK_PATTERN, EXCLUDE_KEYWORDS)
 
 
 
