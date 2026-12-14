@@ -1,3 +1,15 @@
+### India news: Modi arrives in Miami for G20
+
+*2026-12-14 06:27*
+
+Narendra Modi has reached Miami to attend the G20 summit, which begins Monday. The Indian PM held meetings with leaders of Germany and the UK on the sidelines of the gathering. DW has the latest.
+
+標籤：News
+
+> 原文出處：[India news: Modi arrives in Miami for G20](https://www.dw.com/en/india-news-modi-arrives-in-miami-for-g20/live-80214839?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Deadly earthquake jolts northwest China
 
 *2026-12-14 06:01*
@@ -919,18 +931,6 @@ To reach its renewable energy goals, Germany needs to transfer green electricity
 標籤：Environment
 
 > 原文出處：[Germany's energy transition boosted by first electricity highway](https://www.dw.com/en/germany-s-energy-transition-boosted-by-first-electricity-highway/a-80138835?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Faced with overcrowded prisons, Europe is releasing inmates early
-
-*2026-12-04 09:09*
-
-Overcrowded prisons are forcing countries across Europe to release inmates before the end of their sentences. But the decision has raised concerns about public safety, victims' rights and the risk of re-offending.
-
-標籤：World
-
-> 原文出處：[Faced with overcrowded prisons, Europe is releasing inmates early](https://www.dw.com/en/faced-with-overcrowded-prisons-europe-is-releasing-inmates-early/a-80108393?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

@@ -162,7 +162,7 @@
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=800&ssl=1&quality=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
@@ -1202,7 +1202,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=800&ssl=1&quality=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
@@ -1288,7 +1288,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=800&ssl=1&quality=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
@@ -1378,7 +1378,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=800&ssl=1&quality=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
@@ -1470,7 +1470,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=800&ssl=1&quality=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
@@ -2672,7 +2672,7 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=800&ssl=1&quality=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
@@ -2718,7 +2718,7 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=800&ssl=1&quality=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
@@ -2796,7 +2796,7 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=800&ssl=1&quality=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
@@ -2960,7 +2960,7 @@ IMD世界竞争力中心主任阿图罗·布里斯(Arturo Bris)教授指出，�
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=800&ssl=1&quality=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
@@ -3152,7 +3152,7 @@ TTU–VWAI代表向515国家指导委员会代表团移交了与烈士埋葬地�
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=800&ssl=1&quality=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
@@ -3218,7 +3218,7 @@ TTU–VWAI代表向515国家指导委员会代表团移交了与烈士埋葬地�
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=800&ssl=1&quality=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
@@ -3296,7 +3296,7 @@ TTU–VWAI代表向515国家指导委员会代表团移交了与烈士埋葬地�
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=800&ssl=1&quality=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
@@ -3378,7 +3378,7 @@ TTU–VWAI代表向515国家指导委员会代表团移交了与烈士埋葬地�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=800&ssl=1&quality=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
@@ -3446,7 +3446,7 @@ TTU–VWAI代表向515国家指导委员会代表团移交了与烈士埋葬地�
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=800&ssl=1&quality=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
@@ -3496,15 +3496,15 @@ CT Group Hi-Tech董事长陈金忠认为，该地区经济发展仍较分散，�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F03%2F133-23-55-14.png&q=75" alt="越南应用机器人技术推动工业发展"></div><p align="center"><em>越南应用机器人技术推动工业发展</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/02/32-0-9-39.png?w=800&ssl=1&quality=75" alt="越南迈向数字基础设施自主化"></div><p align="center"><em>越南迈向数字基础设施自主化</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F02%2F32-0-9-39.png&q=75" alt="越南迈向数字基础设施自主化"></div><p align="center"><em>越南迈向数字基础设施自主化</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/19/119-14-33-19.jpg?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林出席APEC第三十三次领导人会议"></div><p align="center"><em>越共中央总书记、国家主席苏林出席APEC第三十三次领导人会议</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F19%2F119-14-33-19.jpg&q=75" alt="越共中央总书记、国家主席苏林出席APEC第三十三次领导人会议"></div><p align="center"><em>越共中央总书记、国家主席苏林出席APEC第三十三次领导人会议</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/15/115-23-28-28.jpg?w=800&ssl=1&quality=75" alt="越南数字经济发展令人惊叹"></div><p align="center"><em>越南数字经济发展令人惊叹</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F15%2F115-23-28-28.jpg&q=75" alt="越南数字经济发展令人惊叹"></div><p align="center"><em>越南数字经济发展令人惊叹</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F15%2F1315-8-1-24.png&q=75" alt="河内：将知识转化为首都发展动力"></div><p align="center"><em>河内：将知识转化为首都发展动力</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/11/111-21-56-6.jpg?w=800&ssl=1&quality=75" alt="越南跻身数字竞争力和人工智能领域全球前50大经济体行列"></div><p align="center"><em>越南跻身数字竞争力和人工智能领域全球前50大经济体行列</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F11%2F111-21-56-6.jpg&q=75" alt="越南跻身数字竞争力和人工智能领域全球前50大经济体行列"></div><p align="center"><em>越南跻身数字竞争力和人工智能领域全球前50大经济体行列</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F07%2F77-23-20-3.jpg&q=75" alt="当乡村迈入数字空间：从一个二维码到数字社区"></div><p align="center"><em>当乡村迈入数字空间：从一个二维码到数字社区</em></p>
 
@@ -3898,11 +3898,11 @@ AMM-59会议：越南深化与巴拿马、卢森堡、荷兰及卡塔尔之间�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F17%2F1817-14-46-11.jpg&q=75" alt="东盟3：提高预测与合作成效，主动预防和应对挑战"></div><p align="center"><em>东盟3：提高预测与合作成效，主动预防和应对挑战</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/17/vna-potal-thu-tuong-le-minh-hung-du-hoi-nghi-cap-cao-cong-dong-chau-a-phat-thai-bang-0-lan-thu-tu-915927917-15-32-30.jpg?w=800&ssl=1&quality=75" alt="第49届东盟峰会：越南积极推动亚洲零排放共同体框架下的高效务实合作"></div><p align="center"><em>第49届东盟峰会：越南积极推动亚洲零排放共同体框架下的高效务实合作</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F17%2Fvna-potal-thu-tuong-le-minh-hung-du-hoi-nghi-cap-cao-cong-dong-chau-a-phat-thai-bang-0-lan-thu-tu-915927917-15-32-30.jpg&q=75" alt="第49届东盟峰会：越南积极推动亚洲零排放共同体框架下的高效务实合作"></div><p align="center"><em>第49届东盟峰会：越南积极推动亚洲零排放共同体框架下的高效务实合作</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F16%2Fvna-potal-thu-tuong-le-minh-hung-du-phien-doi-thoai-cua-lanh-dao-cap-cao-asean-voi-hoi-dong-lien-nghi-vien-asean-915575616-8-49-51.jpg&q=75" alt="第49届东盟峰会：越南为东盟与东盟议会联盟大会合作提出三项重点方向"></div><p align="center"><em>第49届东盟峰会：越南为东盟与东盟议会联盟大会合作提出三项重点方向</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/07/24/vna-potal-amm-59-bo-truong-ngoai-giao-le-hoai-trung-gap-song-phuong-bo-truong-ngoai-giao-panama-va-luxembourg-890926224-17-49-38.jpg?w=800&ssl=1&quality=75" alt="AMM-59会议：越南深化与巴拿马、卢森堡、荷兰及卡塔尔之间合作关系"></div><p align="center"><em>AMM-59会议：越南深化与巴拿马、卢森堡、荷兰及卡塔尔之间合作关系</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F07%2F24%2Fvna-potal-amm-59-bo-truong-ngoai-giao-le-hoai-trung-gap-song-phuong-bo-truong-ngoai-giao-panama-va-luxembourg-890926224-17-49-38.jpg&q=75" alt="AMM-59会议：越南深化与巴拿马、卢森堡、荷兰及卡塔尔之间合作关系"></div><p align="center"><em>AMM-59会议：越南深化与巴拿马、卢森堡、荷兰及卡塔尔之间合作关系</em></p>
 
 標籤：推动东盟与欧盟战略伙伴关系
 

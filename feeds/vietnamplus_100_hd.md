@@ -142,6 +142,24 @@
 
 
 ---
+### APEC 2027：越南塑造区域经济合作优先事项的机遇
+
+*2026-12-14 10:57｜更新：2026-12-14 14:02｜Vietnam+ (VietnamPlus)*
+
+举办2027 APEC“越南年”为越南继续为亚太经济合作进程作出贡献创造了机遇，同时也有助于推动对区域未来发展具有切实意义的议题。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk_bvEA7qCpG3qgzH3DrcpCAdYCoXhA_QXPw3iQ7wKYD0g0aS0OkRP5g_kLo8W9LksFPohrYGc3V_L7WcTb3Riq9qAbHmadp9gOL_ZBk_igTE99wsejlL58cvF2GAQWamv-fRlA81lfCIES2k3WTFLEhmkgoLCRxmhFLf8LyJSHqNsIfzi_m0lopkq9_0FAYPxQ%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
+
+越共中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
+
+据越通社特派记者报道，当地时间12月13日下午，越共中央总书记、国家主席苏林在美国迈阿密分别会见了Jadestone Energy公司和Carlyle Aviation Partners公司负责人。
+
+標籤：2027 APEC、越南年、亚太经济合作、美国—东盟商务理事会、USABC、布莱恩·麦克菲特斯、Brian McFeeters、CPTPP、NQ 59、HNNG 33_2
+
+> 原文出處：[APEC 2027：越南塑造区域经济合作优先事项的机遇](https://zh.vietnamplus.vn/article-post272567.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 2026年越南国家创新创业节圆满落幕
 
 *2026-12-14 10:52｜更新：2026-12-14 12:16｜Vietnam+ (VietnamPlus)*
@@ -214,24 +232,6 @@
 
 
 ---
-### 摩洛哥与东盟同意制定深化经济合作路线图
-
-*2026-12-14 10:38｜更新：2026-12-14 10:40｜Vietnam+ (VietnamPlus)*
-
-摩洛哥与东盟近日一致同意制定合作路线图，推动在多个领域上开展合作，其中优先聚焦贸易、投资、互联互通、能源及粮食安全。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F2DvYxTaDeehLzgmpirKBuw_ruem7HsljuygQuWCGqfutoX9QLsQFWuRYosCJKXLU%2Flogo.jpg.avif&q=75" alt="越南领导人致电祝贺北马其顿国庆35周年"></div><p align="center"><em>越南领导人致电祝贺北马其顿国庆35周年</em></p>
-
-印度尼西亚力争于2027年1月前完成与美国的关税协定
-
-越通社驻雅加达记者援引印度尼西亚经济统筹部长艾尔朗加·哈尔塔托（Airlangga Hartarto）的话报道，印尼与美方的谈判目前已进入收尾阶段，相关协定预计将于2026年12月或2027年1月正式签署并批准。
-
-標籤：摩洛哥、东盟、合作路线图、CPTPP、NQ 59、HNNG 33_2、NQ10
-
-> 原文出處：[摩洛哥与东盟同意制定深化经济合作路线图](https://zh.vietnamplus.vn/article-post272563.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 📝时评 越共十四届四中全会：吸引人才战略——大格局中的专项战略
 
 *2026-10-14 09:20｜更新：2026-10-14 09:35｜Vietnam+ (VietnamPlus)*
@@ -299,6 +299,24 @@
 標籤：越南国际防务展、新型装备、国际军事代表团、一周要闻
 
 > 原文出處：[一周要闻: 2026年越南国际防务展：多款新型装备首次公开亮相](https://zh.vietnamplus.vn/article-post272411.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 摩洛哥与东盟同意制定深化经济合作路线图
+
+*2026-12-14 10:38｜更新：2026-12-14 10:40｜Vietnam+ (VietnamPlus)*
+
+摩洛哥与东盟近日一致同意制定合作路线图，推动在多个领域上开展合作，其中优先聚焦贸易、投资、互联互通、能源及粮食安全。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F2DvYxTaDeehLzgmpirKBuw_ruem7HsljuygQuWCGqfutoX9QLsQFWuRYosCJKXLU%2Flogo.jpg.avif&q=75" alt="越南领导人致电祝贺北马其顿国庆35周年"></div><p align="center"><em>越南领导人致电祝贺北马其顿国庆35周年</em></p>
+
+印度尼西亚力争于2027年1月前完成与美国的关税协定
+
+越通社驻雅加达记者援引印度尼西亚经济统筹部长艾尔朗加·哈尔塔托（Airlangga Hartarto）的话报道，印尼与美方的谈判目前已进入收尾阶段，相关协定预计将于2026年12月或2027年1月正式签署并批准。
+
+標籤：摩洛哥、东盟、合作路线图、CPTPP、NQ 59、HNNG 33_2、NQ10
+
+> 原文出處：[摩洛哥与东盟同意制定深化经济合作路线图](https://zh.vietnamplus.vn/article-post272563.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1637,24 +1655,6 @@
 標籤：越南国际防务展、国防工业、联合研发、技术转让、独立自主、军民两用技术合作、人工智能、电子作战、国际防务、CPTPP
 
 > 原文出處：[2026年越南国际防务展：系列研讨会搭建国防工业国际合作新桥梁](https://zh.vietnamplus.vn/article-post272542.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔
-
-*2026-12-13 16:54｜更新：2026-12-13 17:18｜Vietnam+ (VietnamPlus)*
-
-加拿大首次在展会设立独立国家展馆并组织8家防务企业参展，表明加方对本届防务展、对越南乃至整个地区的关注度持续升温。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk_bvEA7qCpG3qgzH3DrcpCAdYCoXhA_QXPw3iQ7wKYD0g0aS0OkRP5g_kLo8W9LksFPohrYGc3V_L7WcTb3Riq9qAbHmadp9gOL_ZBk_igTE99wsejlL58cvF2GAQWamv-fRlA81lfCIES2k3WTFLEhmkgoLCRxmhFLf8LyJSHqNsIfzi_m0lopkq9_0FAYPxQ%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
-
-越共中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
-
-据越通社特派记者报道，当地时间12月13日下午，越共中央总书记、国家主席苏林在美国迈阿密分别会见了Jadestone Energy公司和Carlyle Aviation Partners公司负责人。
-
-標籤：越南、国际防务展、国防工业、DLVN
-
-> 原文出處：[2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔](https://zh.vietnamplus.vn/article-post272539.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---

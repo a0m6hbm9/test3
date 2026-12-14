@@ -1,3 +1,15 @@
+### India news: Modi arrives in Miami for G20
+
+*2026-12-14 06:27*
+
+Narendra Modi has reached Miami to attend the G20 summit, which begins Monday. The Indian PM held meetings with leaders of Germany and the UK on the sidelines of the gathering. DW has the latest.
+
+標籤：News
+
+> 原文出處：[India news: Modi arrives in Miami for G20](https://www.dw.com/en/india-news-modi-arrives-in-miami-for-g20/live-80214839?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Deadly earthquake jolts northwest China
 
 *2026-12-14 06:01*
@@ -583,15 +595,3 @@ Amid complex restitution debates, Berlin's Humboldt Forum launches reflections o
 標籤：Culture
 
 > 原文出處：[Who owns what? Humboldt Forum explores responsibility issues](https://www.dw.com/en/who-owns-what-humboldt-forum-explores-responsibility-issues/a-80158150?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Serbia: Muted presidential race after a political earthquake
-
-*2026-12-08 14:36*
-
-Just weeks after the sweeping change brought by the Student List's victory in the parliamentary election, Serbia is preparing to choose a new president — with none of the euphoria that accompanied the October poll.
-
-標籤：World
-
-> 原文出處：[Serbia: Muted presidential race after a political earthquake](https://www.dw.com/en/serbia-muted-presidential-race-after-a-political-earthquake/a-80167991?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準

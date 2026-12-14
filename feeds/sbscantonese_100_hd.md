@@ -1,8 +1,18 @@
+### 【邦迪恐襲一周年】港人親歷者：聽到聲響仍「嚇一嚇」 感治安轉差
+
+*2026-12-14 17:19*
+
+雪梨邦迪海灘恐襲一周年，有案發時曾身在現場的港人，分享這一年來的感受。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[【邦迪恐襲一周年】港人親歷者：聽到聲響仍「嚇一嚇」 感治安轉差](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/one-year-after-hong-kong-witness-escaping-bondi-beach-terror-attack/ca6y4nl3h)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 【光影會客室】藝人劉佩玥及鄭家聲訪澳 如有三日假期如何安排？
 
 *2026-12-14 16:18*
 
-香港藝人劉佩玥 (Moon) 及鄭家聲 (Nelson) 早前來到雪梨出席活動，與本地華人見面。 #sbsaudiopodcast #sbscantonese #cantonese
+香港藝人劉佩玥 (Moon) 及鄭家聲 (Nelson) 早前來到雪梨出席活動，與本地華人見面，並接受 SBS 廣東話訪問。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[【光影會客室】藝人劉佩玥及鄭家聲訪澳 如有三日假期如何安排？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/now-showing-moon-nelson/vcqjtlenb)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -985,13 +995,3 @@ Nvidia 行政總裁黃仁勳重返美國加州總部，回歸令公司的人事�
 2026 年 12 月 2 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[SBS廣東話新聞 (2026 年 12 月 2 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-news-02122026/hu1xegerf)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 澳洲境內申請特定簽證費用再加
-
-*2026-12-02 10:14*
-
-自 11 月 28 日起，部份在澳洲境內申請指定簽證人士，除原有簽證申請費用外，須額外繳付 1,500 元。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[澳洲境內申請特定簽證費用再加](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/which-visas-will-be-affected-by-australias-new-1-500-visa-fee/bk3a443ny)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準

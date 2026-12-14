@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title><![CDATA[Deutsche Welle English（德國之聲英文）]]></title>
-  <updated>2026-12-14T06:01:00+00:00</updated>
+  <updated>2026-12-14T06:27:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,20 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/india-news-modi-arrives-in-miami-for-g20/live-80214839?maca=en-rss-en-all-1573-rdf</id>
+    <title><![CDATA[India news: Modi arrives in Miami for G20]]></title>
+    <updated>2026-12-14T06:27:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Narendra Modi has reached Miami to attend the G20 summit, which begins Monday. The Indian PM held meetings with leaders of Germany and the UK on the sidelines of the gathering. DW has the latest.
+</p>
+<hr/>
+<p>原文出處：<a href="https://www.dw.com/en/india-news-modi-arrives-in-miami-for-g20/live-80214839?maca=en-rss-en-all-1573-rdf">Deutsche Welle English（德國之聲英文）</a><br/>授權條款：版權屬德國之聲（Deutsche Welle）及公眾<br/>DW 由德國聯邦政府及各州稅收資助；DW 條款原則上不允許全文轉載，本轉載註明出處並附原文連結，僅作資訊傳遞。<br/>公帑資助聲明：DW 由德國納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
+</p>]]></content>
+    <link href="https://www.dw.com/en/india-news-modi-arrives-in-miami-for-g20/live-80214839?maca=en-rss-en-all-1573-rdf"/>
+    <summary><![CDATA[Narendra Modi has reached Miami to attend the G20 summit, which begins Monday. The Indian PM held meetings with leaders of Germany and the UK on the sidelines of the gathering. DW has the latest.]]></summary>
+    <category term="News"/>
+    <published>2026-12-14T06:27:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/deadly-earthquake-jolts-northwest-china/a-80214901?maca=en-rss-en-all-1573-rdf</id>
     <title><![CDATA[Deadly earthquake jolts northwest China]]></title>
@@ -1087,20 +1101,6 @@
     <summary><![CDATA[To reach its renewable energy goals, Germany needs to transfer green electricity from the windy north to the industrial south. The country's first electricity highway aims to energize that energy transition.]]></summary>
     <category term="Environment"/>
     <published>2026-12-04T12:43:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/faced-with-overcrowded-prisons-europe-is-releasing-inmates-early/a-80108393?maca=en-rss-en-all-1573-rdf</id>
-    <title><![CDATA[Faced with overcrowded prisons, Europe is releasing inmates early]]></title>
-    <updated>2026-12-04T09:09:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Overcrowded prisons are forcing countries across Europe to release inmates before the end of their sentences. But the decision has raised concerns about public safety, victims' rights and the risk of re-offending.
-</p>
-<hr/>
-<p>原文出處：<a href="https://www.dw.com/en/faced-with-overcrowded-prisons-europe-is-releasing-inmates-early/a-80108393?maca=en-rss-en-all-1573-rdf">Deutsche Welle English（德國之聲英文）</a><br/>授權條款：版權屬德國之聲（Deutsche Welle）及公眾<br/>DW 由德國聯邦政府及各州稅收資助；DW 條款原則上不允許全文轉載，本轉載註明出處並附原文連結，僅作資訊傳遞。<br/>公帑資助聲明：DW 由德國納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
-</p>]]></content>
-    <link href="https://www.dw.com/en/faced-with-overcrowded-prisons-europe-is-releasing-inmates-early/a-80108393?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[Overcrowded prisons are forcing countries across Europe to release inmates before the end of their sentences. But the decision has raised concerns about public safety, victims' rights and the risk of re-offending.]]></summary>
-    <category term="World"/>
-    <published>2026-12-04T09:09:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/ai-to-create-and-destroy-millions-of-jobs-by-2032-says-wef/a-80133077?maca=en-rss-en-all-1573-rdf</id>

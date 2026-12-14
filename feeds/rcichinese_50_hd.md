@@ -414,7 +414,7 @@ CBC News, adaptation en chinois par Donna Chan.
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/carney-climat-environnement-plateforme-livre.jpg?w=1200&ssl=1&quality=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
 
 書中對中國政策的批評至少在三處被刪除或修改。
 
@@ -810,7 +810,7 @@ Same：我自己是過來人，想對新移民朋友說，在加拿大累積信�
 
 書中對中國政策的批評至少在三處被刪除或修改。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/jacky-liang.jpg?w=1200&ssl=1&quality=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
@@ -1144,7 +1144,7 @@ Le président Donald Trump s'adresse aux journalistes avant de monter à bord d'
 
 書中對中國政策的批評至少在三處被刪除或修改。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/jacky-liang.jpg?w=1200&ssl=1&quality=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
@@ -2532,7 +2532,7 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 書中對中國政策的批評至少在三處被刪除或修改。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/jacky-liang.jpg?w=1200&ssl=1&quality=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
@@ -2964,7 +2964,7 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 書中對中國政策的批評至少在三處被刪除或修改。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/jacky-liang.jpg?w=1200&ssl=1&quality=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
@@ -3372,7 +3372,7 @@ Le navire Concience (Photo d'archives)
 
 書中對中國政策的批評至少在三處被刪除或修改。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/jacky-liang.jpg?w=1200&ssl=1&quality=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
@@ -3856,11 +3856,11 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/carney-climat-environnement-plateforme-livre.jpg?w=1200&ssl=1&quality=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
 
 書中對中國政策的批評至少在三處被刪除或修改。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/jacky-liang.jpg?w=1200&ssl=1&quality=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
@@ -3962,7 +3962,7 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 書中對中國政策的批評至少在三處被刪除或修改。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/jacky-liang.jpg?w=1200&ssl=1&quality=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
@@ -4042,7 +4042,7 @@ Peter Zimonjic de CBC News et La Presse canadienne. Adaptation en chinois par Do
 
 書中對中國政策的批評至少在三處被刪除或修改。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/jacky-liang.jpg?w=1200&ssl=1&quality=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
@@ -4110,7 +4110,7 @@ Abby Hughes de CBC News, adaptation en chinois par Donna Chan.
 
 書中對中國政策的批評至少在三處被刪除或修改。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/jacky-liang.jpg?w=1200&ssl=1&quality=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
@@ -4198,7 +4198,7 @@ Philip Drost de CBC News, adaptation en chinois par Donna Chan.
 
 書中對中國政策的批評至少在三處被刪除或修改。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/jacky-liang.jpg?w=1200&ssl=1&quality=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
@@ -4312,7 +4312,7 @@ Natalie Stechyson de CBC News, adaptation en chinois par Donna Chan.
 
 書中對中國政策的批評至少在三處被刪除或修改。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/jacky-liang.jpg?w=1200&ssl=1&quality=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
@@ -4450,7 +4450,7 @@ Jessica Chen de Radio-Canada, adaptation en chinois par Donna Chan.
 
 書中對中國政策的批評至少在三處被刪除或修改。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/jacky-liang.jpg?w=1200&ssl=1&quality=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
@@ -4540,7 +4540,7 @@ Ariane Fournier de Radio-Canada, adaptation en chinois par Donna Chan.
 
 書中對中國政策的批評至少在三處被刪除或修改。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/jacky-liang.jpg?w=1200&ssl=1&quality=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
@@ -4656,7 +4656,7 @@ Tiago Roy de Radio-Canada, adaptation en chinois par Donna Chan.
 
 書中對中國政策的批評至少在三處被刪除或修改。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/jacky-liang.jpg?w=1200&ssl=1&quality=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
@@ -4744,7 +4744,7 @@ Avec les informations de CBC News et The Canadian Press.
 
 書中對中國政策的批評至少在三處被刪除或修改。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/jacky-liang.jpg?w=1200&ssl=1&quality=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
@@ -4878,7 +4878,7 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 書中對中國政策的批評至少在三處被刪除或修改。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/jacky-liang.jpg?w=1200&ssl=1&quality=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
@@ -4990,7 +4990,7 @@ Sis'moqon · CBC News， adaptation en chinois par Yan Liang
 
 書中對中國政策的批評至少在三處被刪除或修改。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/jacky-liang.jpg?w=1200&ssl=1&quality=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
@@ -5078,7 +5078,7 @@ Radio-Canada et CBC News, avec les informations de Canadian Press. Adaptation en
 
 書中對中國政策的批評至少在三處被刪除或修改。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/jacky-liang.jpg?w=1200&ssl=1&quality=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
@@ -5156,7 +5156,7 @@ Radio-Canada, avec des informations de Karen Pauls de CBC News. Adaptation en ch
 
 書中對中國政策的批評至少在三處被刪除或修改。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/jacky-liang.jpg?w=1200&ssl=1&quality=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
@@ -5236,7 +5236,7 @@ CBC News, Peter Zimonjic， adaptation en chinois par Yan Liang.
 
 書中對中國政策的批評至少在三處被刪除或修改。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/jacky-liang.jpg?w=1200&ssl=1&quality=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
@@ -5322,7 +5322,7 @@ Des ambulances ont été dépêchées sur le lieu de l'accident à Tsawwassen Mi
 
 書中對中國政策的批評至少在三處被刪除或修改。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/jacky-liang.jpg?w=1200&ssl=1&quality=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
@@ -5414,7 +5414,7 @@ The Associated Press, adaptation en chinois par Donna Chan.
 
 書中對中國政策的批評至少在三處被刪除或修改。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/jacky-liang.jpg?w=1200&ssl=1&quality=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
@@ -5486,7 +5486,7 @@ Ashley Burke, Jillian Kestler-D'Amours de CBC News, adaptation en chinois par Do
 
 書中對中國政策的批評至少在三處被刪除或修改。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/jacky-liang.jpg?w=1200&ssl=1&quality=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
@@ -5554,7 +5554,7 @@ Simon Bérubé et Maggie Wilcox de de Radio-Canada, adaptation en chinois par Do
 
 書中對中國政策的批評至少在三處被刪除或修改。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/jacky-liang.jpg?w=1200&ssl=1&quality=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
@@ -5670,7 +5670,7 @@ La Presse canadienne，adaptation en chinois par Yan Liang
 
 書中對中國政策的批評至少在三處被刪除或修改。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/jacky-liang.jpg?w=1200&ssl=1&quality=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
@@ -5732,7 +5732,7 @@ Jeff Lagerquist et John Mazerolle de CBC News, adaptation en chinois par Donna C
 
 書中對中國政策的批評至少在三處被刪除或修改。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/jacky-liang.jpg?w=1200&ssl=1&quality=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
@@ -5788,7 +5788,7 @@ Aloysius Wong de CBC News, adaptation en chinois par Donna Chan.
 
 書中對中國政策的批評至少在三處被刪除或修改。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/jacky-liang.jpg?w=1200&ssl=1&quality=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
@@ -5886,7 +5886,7 @@ John Paul Tasker de CBC News, adaptation en chinois par Donna Chan.
 
 書中對中國政策的批評至少在三處被刪除或修改。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/jacky-liang.jpg?w=1200&ssl=1&quality=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
@@ -5998,7 +5998,7 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 書中對中國政策的批評至少在三處被刪除或修改。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/jacky-liang.jpg?w=1200&ssl=1&quality=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
@@ -6108,7 +6108,7 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 書中對中國政策的批評至少在三處被刪除或修改。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/jacky-liang.jpg?w=1200&ssl=1&quality=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
@@ -6224,7 +6224,7 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 書中對中國政策的批評至少在三處被刪除或修改。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/jacky-liang.jpg?w=1200&ssl=1&quality=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
@@ -6482,7 +6482,7 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 書中對中國政策的批評至少在三處被刪除或修改。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/jacky-liang.jpg?w=1200&ssl=1&quality=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
@@ -6586,7 +6586,7 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 書中對中國政策的批評至少在三處被刪除或修改。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/jacky-liang.jpg?w=1200&ssl=1&quality=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
@@ -6690,7 +6690,7 @@ Steven Neu （網名：老牛）是艾省卡爾加里某石油公司付總裁，
 
 書中對中國政策的批評至少在三處被刪除或修改。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/jacky-liang.jpg?w=1200&ssl=1&quality=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
@@ -6834,7 +6834,7 @@ CBC的報道稱，總理卡尼表示，他對憲法改革持開放態度。
 
 書中對中國政策的批評至少在三處被刪除或修改。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/jacky-liang.jpg?w=1200&ssl=1&quality=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
@@ -6958,7 +6958,7 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 書中對中國政策的批評至少在三處被刪除或修改。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/jacky-liang.jpg?w=1200&ssl=1&quality=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
@@ -7088,7 +7088,7 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 書中對中國政策的批評至少在三處被刪除或修改。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/jacky-liang.jpg?w=1200&ssl=1&quality=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
@@ -7230,7 +7230,7 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 書中對中國政策的批評至少在三處被刪除或修改。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/jacky-liang.jpg?w=1200&ssl=1&quality=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 

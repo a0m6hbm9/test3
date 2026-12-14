@@ -634,6 +634,32 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 峰会期间，亚马逊雨林的保护以及作为受气候危机影响最严重的群体之一的土著人民所面临的问题成为焦点。在此背景下，土著人民在包括获得融资在内的多个领域所面临的困难屡屡被提及。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F06%2F69d3e30f8c273a09abbdc23a%2Foriginal%2F8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg&q=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F12%2F6b1cf6eafc627b401b30d408%2Foriginal%2Fe1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg&q=75" alt="土耳其向索马里表示慰问"></div><p align="center"><em>土耳其向索马里表示慰问</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F11%2F6b1bbf7138c8735c14c5fd9d%2Foriginal%2Fb7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg&q=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div><p align="center"><em>菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F30%2F6b0d5b6b0af518def8d5b32a%2Foriginal%2F7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg&q=75" alt="土阿格三国内政部长将在伊斯坦布尔举行会晤"></div><p align="center"><em>土阿格三国内政部长将在伊斯坦布尔举行会晤</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F08%2F6a4e7315a50e00db295d41ba%2Foriginal%2F98953f5c-513a-48f5-8473-1ffb84c85774-1783526165954.jpg&q=75" alt="埃尔多安总统与叙利亚总统沙拉通电话"></div><p align="center"><em>埃尔多安总统与叙利亚总统沙拉通电话</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F08%2F6b17b76abe91838f6fddaf34%2Foriginal%2F35de8bfc-b7b1-4131-aeb7-7e0970597969-1796716394171.jpg&q=75" alt="埃尔多安总统就博兹达逝世致哀"></div><p align="center"><em>埃尔多安总统就博兹达逝世致哀</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F07%2F6b16ba9d16a1426db9e5fa28%2Foriginal%2Fb437d24d-14a2-4c59-8017-211b9f439003-1796651677132.jpeg&q=75" alt="伊拉克总理扎伊迪与菲丹外长讨论双边关系及“发展之路”项目"></div><p align="center"><em>伊拉克总理扎伊迪与菲丹外长讨论双边关系及“发展之路”项目</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b16b468c50a863289a5b910%2Foriginal%2Ff50a466a-27f9-4b2f-939c-f75bdb272e27-1796650088405.jpg&q=75" alt="埃尔多安总统主持内阁会议"></div><p align="center"><em>埃尔多安总统主持内阁会议</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b15f8adc50a863289a58c28%2Foriginal%2Fd78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg&q=75" alt="土耳其就北塞选举发表声明"></div><p align="center"><em>土耳其就北塞选举发表声明</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F05%2F6b13e1b0c50a863289a513a0%2Foriginal%2F41601c00-47e1-4184-805d-6cafbf31fd01-1796465072542.jpg&q=75" alt="外交部长菲丹：我们正竭尽全力结束战争"></div><p align="center"><em>外交部长菲丹：我们正竭尽全力结束战争</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b1529acbe91838f6fdda877%2Foriginal%2Fca74a32b-468e-44f8-b0b9-b184f4582c6d-1796549036328.webp&q=75" alt="土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击"></div><p align="center"><em>土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75" alt="外长菲丹就美伊核问题解决方案发表评论"></div><p align="center"><em>外长菲丹就美伊核问题解决方案发表评论</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F12%2F6a030f3cb0e29f3f0b93caf7%2Foriginal%2Fe1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg&q=75" alt="外交部长菲丹：&quot;土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区&quot;"></div><p align="center"><em>外交部长菲丹：&quot;土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区&quot;</em></p>
+
 > 原文出處：[从柏林到安塔利亚：全球气候外交31年的历程](https://www.trtzhongwen.com/article/a4c18c5dc8f2)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -900,23 +926,53 @@ Turkish FM Hakan Fidan met Mohamed Miftah Takala, Chairman of the High Council o
 
 普京：阿库尤项目正在落实埃尔多安设定的目标
 
-部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
-
-土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
-
-土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制
-
-埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案
-
-土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
-
 俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
 
-埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛
+特朗普：美国正“赢得对伊战争”，不会撤出该地区
 
 哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤
 
-特朗普：美国正“赢得对伊战争”，不会撤出该地区
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F20%2F6a36497f746ac0031055ed14%2Foriginal%2F3a91d873-94d3-40e1-8b52-259b1e4d6ade-1781942655485.webp&q=75" alt="从加沙到地区战争：内塔尼亚胡的毁灭遗产"></div><p align="center"><em>从加沙到地区战争：内塔尼亚胡的毁灭遗产</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F09%2F6b191701a24536f02a705125%2Foriginal%2F47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp&q=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div>
+
+以军对加沙北部一难民营发动袭击 致2人死亡
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F12%2F09%2F6b192939d3b3a05cd8ded257%2Foriginal%2F10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg&q=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div>
+
+以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F09%2F6b1918fc5fb7c92fdd7e540d%2Foriginal%2Fe31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG&q=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div><p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F08%2F14%2F6a7edf848d43cef76fafdf98%2Foriginal%2F1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg&q=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div>
+
+日本各机场发生的系统故障导致航班延误和取消
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F05%2F12%2F6a02fab818b32a8fa5e90935%2Foriginal%2F0dea61c2-e227-41df-8019-37eff4796e1f-1778580152247.jpg&q=75" alt="《华盛顿邮报》：&quot;中央情报局与美国领先的人工智能公司共享情报&quot;"></div>
+
+《华盛顿邮报》："中央情报局与美国领先的人工智能公司共享情报"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F09%2F6b18ebec5fb7c92fdd7e5358%2Foriginal%2F1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG&q=75" alt="印度南部全力防范尼帕病毒传播"></div><p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b1443c2e3c66f9d2584de0e%2Foriginal%2F309f1162-3b2f-424d-a9bc-6cb2a256ee2e-1796490178518.jpg&q=75" alt="逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响"></div>
+
+逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F16%2F6afab2dc1ee202ce1252aea5%2Foriginal%2Fad37eb99-f3d4-49ba-91f1-1a5f0be98441-1794814684093.webp&q=75" alt="微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流"></div>
+
+微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F08%2F6b17e44bd52c4d84bbfadf9c%2Foriginal%2F6145726d-1d47-44a3-8074-b1f0bb37750a-1796727883179.jpg&q=75" alt="俄罗斯：“继续袭击乌克兰能源设施”"></div><p align="center"><em>俄罗斯：“继续袭击乌克兰能源设施”</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F14%2F6a569bfe4c0417825291f038%2Foriginal%2Fcd6fc931-f50f-443a-b715-4303353fddc8-1784060926132.jpg&q=75" alt="加拿大多伦多因猴痘病例增加而宣布进入疫情状态"></div>
+
+加拿大多伦多因猴痘病例增加而宣布进入疫情状态
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F07%2F12%2F6a536ff165f166511e8df916%2Foriginal%2Fd630f000-1f08-4cb2-a4b0-593191b7c160-1783853041939.webp&q=75" alt="卡塔尔：一艘液化天然气运输船遭伊朗袭击"></div><p align="center"><em>卡塔尔：一艘液化天然气运输船遭伊朗袭击</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F08%2F6b1796ee929359140e1f9b8c%2Foriginal%2F3ea3fe79-a28b-492b-a4d7-1fafa3a9f7ab-1796708078344.JPG&q=75" alt="联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击"></div>
+
+联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击
 
 > 原文出處：[特朗普称密尔沃基清真寺遭枪击事件“可怕”](https://www.trtzhongwen.com/article/6642acb04b36)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 
@@ -946,25 +1002,53 @@ Turkish FM Hakan Fidan met Mohamed Miftah Takala, Chairman of the High Council o
 
 此前有报道称，美国威斯康星州密尔沃基市一座名为“伊斯兰宣教中心”的清真寺遭到枪击，造成1人死亡、1人受伤。
 
-普京：阿库尤项目正在落实埃尔多安设定的目标
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F11%2F6b1bbf7138c8735c14c5fd9d%2Foriginal%2Fb7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg&q=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div>
+
+菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
 
 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
+
+埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案
 
 土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
 
 土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制
 
-埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案
-
 土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
-
-俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
 
 埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛
 
-哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F30%2F6b0d5b6b0af518def8d5b32a%2Foriginal%2F7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg&q=75" alt="土阿格三国内政部长将在伊斯坦布尔举行会晤"></div>
 
-特朗普：美国正“赢得对伊战争”，不会撤出该地区
+土阿格三国内政部长将在伊斯坦布尔举行会晤
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F08%2F6a4e7315a50e00db295d41ba%2Foriginal%2F98953f5c-513a-48f5-8473-1ffb84c85774-1783526165954.jpg&q=75" alt="埃尔多安总统与叙利亚总统沙拉通电话"></div><p align="center"><em>埃尔多安总统与叙利亚总统沙拉通电话</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F08%2F6b17b76abe91838f6fddaf34%2Foriginal%2F35de8bfc-b7b1-4131-aeb7-7e0970597969-1796716394171.jpg&q=75" alt="埃尔多安总统就博兹达逝世致哀"></div><p align="center"><em>埃尔多安总统就博兹达逝世致哀</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F07%2F6b16ba9d16a1426db9e5fa28%2Foriginal%2Fb437d24d-14a2-4c59-8017-211b9f439003-1796651677132.jpeg&q=75" alt="伊拉克总理扎伊迪与菲丹外长讨论双边关系及“发展之路”项目"></div>
+
+伊拉克总理扎伊迪与菲丹外长讨论双边关系及“发展之路”项目
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b16b468c50a863289a5b910%2Foriginal%2Ff50a466a-27f9-4b2f-939c-f75bdb272e27-1796650088405.jpg&q=75" alt="埃尔多安总统主持内阁会议"></div><p align="center"><em>埃尔多安总统主持内阁会议</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b15f8adc50a863289a58c28%2Foriginal%2Fd78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg&q=75" alt="土耳其就北塞选举发表声明"></div><p align="center"><em>土耳其就北塞选举发表声明</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F05%2F6b13e1b0c50a863289a513a0%2Foriginal%2F41601c00-47e1-4184-805d-6cafbf31fd01-1796465072542.jpg&q=75" alt="外交部长菲丹：我们正竭尽全力结束战争"></div><p align="center"><em>外交部长菲丹：我们正竭尽全力结束战争</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b1529acbe91838f6fdda877%2Foriginal%2Fca74a32b-468e-44f8-b0b9-b184f4582c6d-1796549036328.webp&q=75" alt="土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击"></div>
+
+土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75" alt="外长菲丹就美伊核问题解决方案发表评论"></div><p align="center"><em>外长菲丹就美伊核问题解决方案发表评论</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F12%2F6a030f3cb0e29f3f0b93caf7%2Foriginal%2Fe1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg&q=75" alt="外交部长菲丹：&quot;土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区&quot;"></div>
+
+外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13b93216a1426db9e5f0c3%2Foriginal%2F6df214a4-0868-4c87-a2ac-626a04857ef4-1796454706394.jpg&q=75" alt="埃尔多安：我们正努力使我国成为全球经济的强大力量之一"></div>
+
+埃尔多安：我们正努力使我国成为全球经济的强大力量之一
 
 > 原文出處：[土耳其强烈谴责针对美国伊斯兰中心的袭击事件](https://www.trtzhongwen.com/article/585866af1c3b)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 
@@ -1040,23 +1124,53 @@ Turkish FM Hakan Fidan met Mohamed Miftah Takala, Chairman of the High Council o
 
 普京：阿库尤项目正在落实埃尔多安设定的目标
 
-部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
-
-土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
-
-土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制
-
-埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案
-
-土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
-
 俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
 
-埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛
+特朗普：美国正“赢得对伊战争”，不会撤出该地区
 
 哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤
 
-特朗普：美国正“赢得对伊战争”，不会撤出该地区
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F20%2F6a36497f746ac0031055ed14%2Foriginal%2F3a91d873-94d3-40e1-8b52-259b1e4d6ade-1781942655485.webp&q=75" alt="从加沙到地区战争：内塔尼亚胡的毁灭遗产"></div><p align="center"><em>从加沙到地区战争：内塔尼亚胡的毁灭遗产</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F09%2F6b191701a24536f02a705125%2Foriginal%2F47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp&q=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div>
+
+以军对加沙北部一难民营发动袭击 致2人死亡
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F12%2F09%2F6b192939d3b3a05cd8ded257%2Foriginal%2F10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg&q=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div>
+
+以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F09%2F6b1918fc5fb7c92fdd7e540d%2Foriginal%2Fe31896e8-a708-4de6-9cd4-7903d328055b-1796806908858.JPG&q=75" alt="韩国在朝鲜向东海发射导弹后召开紧急会议"></div><p align="center"><em>韩国在朝鲜向东海发射导弹后召开紧急会议</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F08%2F14%2F6a7edf848d43cef76fafdf98%2Foriginal%2F1ad70670-2de5-491e-9b74-0faa42040dca-1786699652259.jpg&q=75" alt="日本各机场发生的系统故障导致航班延误和取消"></div>
+
+日本各机场发生的系统故障导致航班延误和取消
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F05%2F12%2F6a02fab818b32a8fa5e90935%2Foriginal%2F0dea61c2-e227-41df-8019-37eff4796e1f-1778580152247.jpg&q=75" alt="《华盛顿邮报》：&quot;中央情报局与美国领先的人工智能公司共享情报&quot;"></div>
+
+《华盛顿邮报》："中央情报局与美国领先的人工智能公司共享情报"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F09%2F6b18ebec5fb7c92fdd7e5358%2Foriginal%2F1cced7c0-acec-44e0-bc79-2eb48c41b99a-1796795372222.JPG&q=75" alt="印度南部全力防范尼帕病毒传播"></div><p align="center"><em>印度南部全力防范尼帕病毒传播</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b1443c2e3c66f9d2584de0e%2Foriginal%2F309f1162-3b2f-424d-a9bc-6cb2a256ee2e-1796490178518.jpg&q=75" alt="逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响"></div>
+
+逾5.6万个巴勒斯坦家庭在加沙地带1000多个地点遭冬季风暴影响
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F16%2F6afab2dc1ee202ce1252aea5%2Foriginal%2Fad37eb99-f3d4-49ba-91f1-1a5f0be98441-1794814684093.webp&q=75" alt="微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流"></div>
+
+微软发出警告：人工智能代理开始使用人类无法理解的语言进行交流
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F08%2F6b17e44bd52c4d84bbfadf9c%2Foriginal%2F6145726d-1d47-44a3-8074-b1f0bb37750a-1796727883179.jpg&q=75" alt="俄罗斯：“继续袭击乌克兰能源设施”"></div><p align="center"><em>俄罗斯：“继续袭击乌克兰能源设施”</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F14%2F6a569bfe4c0417825291f038%2Foriginal%2Fcd6fc931-f50f-443a-b715-4303353fddc8-1784060926132.jpg&q=75" alt="加拿大多伦多因猴痘病例增加而宣布进入疫情状态"></div>
+
+加拿大多伦多因猴痘病例增加而宣布进入疫情状态
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F07%2F12%2F6a536ff165f166511e8df916%2Foriginal%2Fd630f000-1f08-4cb2-a4b0-593191b7c160-1783853041939.webp&q=75" alt="卡塔尔：一艘液化天然气运输船遭伊朗袭击"></div><p align="center"><em>卡塔尔：一艘液化天然气运输船遭伊朗袭击</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F08%2F6b1796ee929359140e1f9b8c%2Foriginal%2F3ea3fe79-a28b-492b-a4d7-1fafa3a9f7ab-1796708078344.JPG&q=75" alt="联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击"></div>
+
+联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击
 
 > 原文出處：[塞尔维亚一家国防工厂发生剧烈爆炸](https://www.trtzhongwen.com/article/8e46e8627667)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 
@@ -1082,25 +1196,55 @@ Turkish FM Hakan Fidan met Mohamed Miftah Takala, Chairman of the High Council o
 
 “我们对索马里国民军一架直升机在瓦尔奇绍地区坠毁造成的人员死亡深感悲痛。愿真主慈悯遇难者，向索马里政府和人民表示慰问。”
 
-普京：阿库尤项目正在落实埃尔多安设定的目标
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F06%2F69d3e30f8c273a09abbdc23a%2Foriginal%2F8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg&q=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F11%2F6b1bbf7138c8735c14c5fd9d%2Foriginal%2Fb7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg&q=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div>
+
+菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
 
 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
+
+埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案
 
 土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
 
 土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制
 
-埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案
-
 土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
-
-俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
 
 埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛
 
-哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F30%2F6b0d5b6b0af518def8d5b32a%2Foriginal%2F7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg&q=75" alt="土阿格三国内政部长将在伊斯坦布尔举行会晤"></div>
 
-特朗普：美国正“赢得对伊战争”，不会撤出该地区
+土阿格三国内政部长将在伊斯坦布尔举行会晤
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F08%2F6a4e7315a50e00db295d41ba%2Foriginal%2F98953f5c-513a-48f5-8473-1ffb84c85774-1783526165954.jpg&q=75" alt="埃尔多安总统与叙利亚总统沙拉通电话"></div><p align="center"><em>埃尔多安总统与叙利亚总统沙拉通电话</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F08%2F6b17b76abe91838f6fddaf34%2Foriginal%2F35de8bfc-b7b1-4131-aeb7-7e0970597969-1796716394171.jpg&q=75" alt="埃尔多安总统就博兹达逝世致哀"></div><p align="center"><em>埃尔多安总统就博兹达逝世致哀</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F07%2F6b16ba9d16a1426db9e5fa28%2Foriginal%2Fb437d24d-14a2-4c59-8017-211b9f439003-1796651677132.jpeg&q=75" alt="伊拉克总理扎伊迪与菲丹外长讨论双边关系及“发展之路”项目"></div>
+
+伊拉克总理扎伊迪与菲丹外长讨论双边关系及“发展之路”项目
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b16b468c50a863289a5b910%2Foriginal%2Ff50a466a-27f9-4b2f-939c-f75bdb272e27-1796650088405.jpg&q=75" alt="埃尔多安总统主持内阁会议"></div><p align="center"><em>埃尔多安总统主持内阁会议</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b15f8adc50a863289a58c28%2Foriginal%2Fd78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg&q=75" alt="土耳其就北塞选举发表声明"></div><p align="center"><em>土耳其就北塞选举发表声明</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F05%2F6b13e1b0c50a863289a513a0%2Foriginal%2F41601c00-47e1-4184-805d-6cafbf31fd01-1796465072542.jpg&q=75" alt="外交部长菲丹：我们正竭尽全力结束战争"></div><p align="center"><em>外交部长菲丹：我们正竭尽全力结束战争</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b1529acbe91838f6fdda877%2Foriginal%2Fca74a32b-468e-44f8-b0b9-b184f4582c6d-1796549036328.webp&q=75" alt="土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击"></div>
+
+土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75" alt="外长菲丹就美伊核问题解决方案发表评论"></div><p align="center"><em>外长菲丹就美伊核问题解决方案发表评论</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F12%2F6a030f3cb0e29f3f0b93caf7%2Foriginal%2Fe1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg&q=75" alt="外交部长菲丹：&quot;土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区&quot;"></div>
+
+外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13b93216a1426db9e5f0c3%2Foriginal%2F6df214a4-0868-4c87-a2ac-626a04857ef4-1796454706394.jpg&q=75" alt="埃尔多安：我们正努力使我国成为全球经济的强大力量之一"></div>
+
+埃尔多安：我们正努力使我国成为全球经济的强大力量之一
 
 > 原文出處：[土耳其向索马里表示慰问](https://www.trtzhongwen.com/article/2a57175f8c40)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 
@@ -1135,6 +1279,46 @@ BILGE 旨在让公共服务等领域的敏感数据在封闭的内部系统中�
 卡哲尔表示，土耳其计划于2027年6月13日发布一个能力更强的模型。他邀请贡献者加入其开发者网络，并表示计划为学术、产业和公共部门项目提供支持。
 
 他说，该模型在土耳其语人工智能应用中的表现将更好。他补充道：“更重要的是，它将属于我们，属于土耳其，而且值得信赖。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F30%2F6a6b7cbfcdeb3c271e88a8d2%2Foriginal%2F9fd440b4-84a6-45f0-aa8e-d793b28b5f4a-1785429183752.jpg&q=75" alt="卡哲尔：力争2027年前建成新的芯片生产基础设施"></div><p align="center"><em>卡哲尔：力争2027年前建成新的芯片生产基础设施</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F07%2F6b168ec97331dc7bbccbbb13%2Foriginal%2Ff7466815-d970-4a36-a0a5-14df9dfc8124-1796640457539.jpg&q=75" alt="太空中的无声威胁：54,000个物体，零规则"></div><p align="center"><em>太空中的无声威胁：54,000个物体，零规则</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F15%2F69df63bc918f093128e80819%2Foriginal%2Fc3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg&q=75" alt="LG新能源遭网络攻击暂停全球生产"></div><p align="center"><em>LG新能源遭网络攻击暂停全球生产</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F03%2F6b11f8fb929359140e1f8be3%2Foriginal%2Fd9ff5b62-3b75-44d8-8e05-43de411861d9-1796339963033.jpg&q=75" alt="人形AI机器人沿纽约第五大道行走，吸引大批围观人群"></div><p align="center"><em>人形AI机器人沿纽约第五大道行走，吸引大批围观人群</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F07%2F6a4cc7b777ae194ae6330284%2Foriginal%2F8f22e123-ccb3-4407-b8a7-c5ba0df47b46-1783416759464.jpg&q=75" alt="11个月国防工业出口收入达93亿美元"></div><p align="center"><em>11个月国防工业出口收入达93亿美元</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F01%2F6b0e66d1e3c66f9d2584cce1%2Foriginal%2F2eec66cb-8f10-4e63-8c69-6f506ce9ccf6-1796105937083.jpg&q=65" alt="间歇性禁食：从科学角度来看真的有益吗？"></div><p align="center"><em>间歇性禁食：从科学角度来看真的有益吗？</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F06%2F13%2F6a2d10d8f0d756597bc1bbde%2Foriginal%2F907e3fe7-bc2e-4c6f-9661-4f1dd66e994a-1781338328437.jpg&q=75" alt="土耳其今年前10个半月鸡蛋出口额达4.69亿美元"></div><p align="center"><em>土耳其今年前10个半月鸡蛋出口额达4.69亿美元</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F04%2F02%2F69ceb89965be6c270301a5d5%2Foriginal%2F690ed7f2-7ded-4a8f-845c-4e74f608e200-1775155353105.jpg&q=75" alt="福特就在土耳其制造的车辆政策警告欧盟"></div><p align="center"><em>福特就在土耳其制造的车辆政策警告欧盟</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F06%2F6ac4fb6cba5734bc36337db3%2Foriginal%2F874f223a-4145-48de-b9e1-27a821e3329a-1791294316461.JPG&q=75" alt="Gazprom对华新增天然气供应线路建设进入收尾阶段"></div><p align="center"><em>Gazprom对华新增天然气供应线路建设进入收尾阶段</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F23%2F6b03f49f82b670fa7c7af3a9%2Foriginal%2F83655085-78b2-4d9f-9415-91083a78b08c-1795421343410.jpg&q=75" alt="音乐如何改变我们的大脑？"></div><p align="center"><em>音乐如何改变我们的大脑？</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F08%2F19%2F6a8578b2e623456a97628ddd%2Foriginal%2F0c487399-6e33-4652-a1f5-750d49ab96c4-1787132082800.jpg&q=75" alt="贸易部长博拉特：过去六个月打破所有月度出口纪录"></div><p align="center"><em>贸易部长博拉特：过去六个月打破所有月度出口纪录</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F06%2F11%2F6a2ac75cdfc13daf3615ac4d%2Foriginal%2F5ab86f31-b89d-4126-99de-ff9498d411ae-1781188444752.jpg&q=75" alt="Anthropic公司斥资数十亿美元进军人工智能市场，寄希望于人工智能的未来前景"></div><p align="center"><em>Anthropic公司斥资数十亿美元进军人工智能市场，寄希望于人工智能的未来前景</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F07%2F09%2F6a4fc964e1320003caf0e9c2%2Foriginal%2Fe67d3a8c-6bfe-4de6-990a-89572b8c0ee8-1783613796239.jpg&q=75" alt="IMF宣布与乌克兰的16亿美元协议取得进展"></div><p align="center"><em>IMF宣布与乌克兰的16亿美元协议取得进展</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F16%2F6afab9537a357088dedf733e%2Foriginal%2F4b4a1c76-82d3-4674-861f-0d94309575e0-1794816339814.jpg&q=50" alt="为什么1小时是60分钟？"></div><p align="center"><em>为什么1小时是60分钟？</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F06%2F10%2F6a28af915654cfa958a80e2d%2Foriginal%2F5b11cf24-b508-415a-8348-562385536826-1781051281419.jpg&q=75" alt="加密货币平台币安遭遇网络攻击；逾25亿美元资产被冻结"></div><p align="center"><em>加密货币平台币安遭遇网络攻击；逾25亿美元资产被冻结</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F27%2F6ae03fd422ab3d39aba8500d%2Foriginal%2F1d490626-098c-42f5-84be-686875e95708-1793081300976.jpg&q=75" alt="我们该如何预防阿尔茨海默病？"></div><p align="center"><em>我们该如何预防阿尔茨海默病？</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F03%2F31%2F69cbddce670994e193ce6133%2Foriginal%2F39263439-a8c5-4505-8925-ad2555bd2334-1774968270963.jpg&q=75" alt="黄金走弱 石油和天然气价格上涨"></div><p align="center"><em>黄金走弱 石油和天然气价格上涨</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F10%2F19%2F6ad606c02022323970b7fc3d%2Foriginal%2F55e750d8-4474-4e32-ba33-1c0927b566f7-1792411328664.jpg&q=75" alt="算法性的“煽动”：人工智能在医疗保健中的隐藏危害"></div><p align="center"><em>算法性的“煽动”：人工智能在医疗保健中的隐藏危害</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F15%2F6ad0a4b5aec7084b937d2a3a%2Foriginal%2F908ff19f-e6de-4984-9226-a78d227d7628-1792058549889.jpg&q=75" alt="好病毒|"></div><p align="center"><em>好病毒|</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F20%2F6ad723737cd993a97f44ed24%2Foriginal%2Ff9188ab7-8df0-4a1e-b6cc-1998e9273916-1792484211441.jpg&q=65" alt="一种在抗击癌症方面具有革命性意义的疫苗"></div><p align="center"><em>一种在抗击癌症方面具有革命性意义的疫苗</em></p>
 
 > 原文出處：[土耳其推出国产人工智能模型BİLGE](https://www.trtzhongwen.com/article/34a0506ad99f)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 
@@ -1532,6 +1716,8 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 他说：“尼日尔拥有丰富的地下资源和年轻的人口，不仅是西非，也是整个非洲大陆最具潜力的地区之一。土耳其公共采矿部门的机构实力与尼日尔丰富的自然资源相结合，将产生强大的协同效应。我们建立的这一伙伴关系将直接推动尼日尔的工业化和发展，同时也将把两国战略关系提升到一个全新水平。”
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F10%2F6b1a5e87a24536f02a705872%2Foriginal%2Fbb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG&q=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div><p align="center"><em>中国已解除对土耳其禽肉及禽制品出口的限制</em></p>
+
 > 原文出處：[部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"](https://www.trtzhongwen.com/article/75dae9dc3e63)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -1707,6 +1893,34 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 今天，我愿再次表示，土耳其将从我们的历史和悠久的价值观中汲取力量，继续反对压迫、不公和违法行为。我们今后也将坚定履行责任，为受压迫者发声，表达全人类的共同良知。
 
 我希望这个有意义的日子能为包括巴勒斯坦兄弟在内、所有基本权利遭到肆意践踏的人们开启一个新时期；我衷心祝贺我国人民和全人类的人权日。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F06%2F69d3e30f8c273a09abbdc23a%2Foriginal%2F8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg&q=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F12%2F6b1cf6eafc627b401b30d408%2Foriginal%2Fe1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg&q=75" alt="土耳其向索马里表示慰问"></div><p align="center"><em>土耳其向索马里表示慰问</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F11%2F6b1bbf7138c8735c14c5fd9d%2Foriginal%2Fb7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg&q=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div><p align="center"><em>菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F30%2F6b0d5b6b0af518def8d5b32a%2Foriginal%2F7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg&q=75" alt="土阿格三国内政部长将在伊斯坦布尔举行会晤"></div><p align="center"><em>土阿格三国内政部长将在伊斯坦布尔举行会晤</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F08%2F6a4e7315a50e00db295d41ba%2Foriginal%2F98953f5c-513a-48f5-8473-1ffb84c85774-1783526165954.jpg&q=75" alt="埃尔多安总统与叙利亚总统沙拉通电话"></div><p align="center"><em>埃尔多安总统与叙利亚总统沙拉通电话</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F08%2F6b17b76abe91838f6fddaf34%2Foriginal%2F35de8bfc-b7b1-4131-aeb7-7e0970597969-1796716394171.jpg&q=75" alt="埃尔多安总统就博兹达逝世致哀"></div><p align="center"><em>埃尔多安总统就博兹达逝世致哀</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F07%2F6b16ba9d16a1426db9e5fa28%2Foriginal%2Fb437d24d-14a2-4c59-8017-211b9f439003-1796651677132.jpeg&q=75" alt="伊拉克总理扎伊迪与菲丹外长讨论双边关系及“发展之路”项目"></div><p align="center"><em>伊拉克总理扎伊迪与菲丹外长讨论双边关系及“发展之路”项目</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b16b468c50a863289a5b910%2Foriginal%2Ff50a466a-27f9-4b2f-939c-f75bdb272e27-1796650088405.jpg&q=75" alt="埃尔多安总统主持内阁会议"></div><p align="center"><em>埃尔多安总统主持内阁会议</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b15f8adc50a863289a58c28%2Foriginal%2Fd78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg&q=75" alt="土耳其就北塞选举发表声明"></div><p align="center"><em>土耳其就北塞选举发表声明</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F05%2F6b13e1b0c50a863289a513a0%2Foriginal%2F41601c00-47e1-4184-805d-6cafbf31fd01-1796465072542.jpg&q=75" alt="外交部长菲丹：我们正竭尽全力结束战争"></div><p align="center"><em>外交部长菲丹：我们正竭尽全力结束战争</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b1529acbe91838f6fdda877%2Foriginal%2Fca74a32b-468e-44f8-b0b9-b184f4582c6d-1796549036328.webp&q=75" alt="土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击"></div><p align="center"><em>土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75" alt="外长菲丹就美伊核问题解决方案发表评论"></div><p align="center"><em>外长菲丹就美伊核问题解决方案发表评论</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F12%2F6a030f3cb0e29f3f0b93caf7%2Foriginal%2Fe1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg&q=75" alt="外交部长菲丹：&quot;土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区&quot;"></div><p align="center"><em>外交部长菲丹：&quot;土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区&quot;</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13b93216a1426db9e5f0c3%2Foriginal%2F6df214a4-0868-4c87-a2ac-626a04857ef4-1796454706394.jpg&q=75" alt="埃尔多安：我们正努力使我国成为全球经济的强大力量之一"></div><p align="center"><em>埃尔多安：我们正努力使我国成为全球经济的强大力量之一</em></p>
 
 > 原文出處：[埃尔多安总统发表10月12日人权日致辞](https://www.trtzhongwen.com/article/b6c3c71740d6)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 
@@ -1910,23 +2124,55 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 加告兹自治地区主席选举首轮投票于11月15日举行，第二轮投票于11月29日举行。
 
-普京：阿库尤项目正在落实埃尔多安设定的目标
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F06%2F69d3e30f8c273a09abbdc23a%2Foriginal%2F8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg&q=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F12%2F6b1cf6eafc627b401b30d408%2Foriginal%2Fe1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg&q=75" alt="土耳其向索马里表示慰问"></div><p align="center"><em>土耳其向索马里表示慰问</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F11%2F6b1bbf7138c8735c14c5fd9d%2Foriginal%2Fb7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg&q=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div>
+
+菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
 
 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
+
+埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案
 
 土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
 
 土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制
 
-埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案
-
 土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
 
-俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F30%2F6b0d5b6b0af518def8d5b32a%2Foriginal%2F7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg&q=75" alt="土阿格三国内政部长将在伊斯坦布尔举行会晤"></div>
 
-哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤
+土阿格三国内政部长将在伊斯坦布尔举行会晤
 
-特朗普：美国正“赢得对伊战争”，不会撤出该地区
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F08%2F6a4e7315a50e00db295d41ba%2Foriginal%2F98953f5c-513a-48f5-8473-1ffb84c85774-1783526165954.jpg&q=75" alt="埃尔多安总统与叙利亚总统沙拉通电话"></div><p align="center"><em>埃尔多安总统与叙利亚总统沙拉通电话</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F08%2F6b17b76abe91838f6fddaf34%2Foriginal%2F35de8bfc-b7b1-4131-aeb7-7e0970597969-1796716394171.jpg&q=75" alt="埃尔多安总统就博兹达逝世致哀"></div><p align="center"><em>埃尔多安总统就博兹达逝世致哀</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F07%2F6b16ba9d16a1426db9e5fa28%2Foriginal%2Fb437d24d-14a2-4c59-8017-211b9f439003-1796651677132.jpeg&q=75" alt="伊拉克总理扎伊迪与菲丹外长讨论双边关系及“发展之路”项目"></div>
+
+伊拉克总理扎伊迪与菲丹外长讨论双边关系及“发展之路”项目
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b16b468c50a863289a5b910%2Foriginal%2Ff50a466a-27f9-4b2f-939c-f75bdb272e27-1796650088405.jpg&q=75" alt="埃尔多安总统主持内阁会议"></div><p align="center"><em>埃尔多安总统主持内阁会议</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b15f8adc50a863289a58c28%2Foriginal%2Fd78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg&q=75" alt="土耳其就北塞选举发表声明"></div><p align="center"><em>土耳其就北塞选举发表声明</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F05%2F6b13e1b0c50a863289a513a0%2Foriginal%2F41601c00-47e1-4184-805d-6cafbf31fd01-1796465072542.jpg&q=75" alt="外交部长菲丹：我们正竭尽全力结束战争"></div><p align="center"><em>外交部长菲丹：我们正竭尽全力结束战争</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b1529acbe91838f6fdda877%2Foriginal%2Fca74a32b-468e-44f8-b0b9-b184f4582c6d-1796549036328.webp&q=75" alt="土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击"></div>
+
+土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75" alt="外长菲丹就美伊核问题解决方案发表评论"></div><p align="center"><em>外长菲丹就美伊核问题解决方案发表评论</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F12%2F6a030f3cb0e29f3f0b93caf7%2Foriginal%2Fe1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg&q=75" alt="外交部长菲丹：&quot;土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区&quot;"></div>
+
+外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13b93216a1426db9e5f0c3%2Foriginal%2F6df214a4-0868-4c87-a2ac-626a04857ef4-1796454706394.jpg&q=75" alt="埃尔多安：我们正努力使我国成为全球经济的强大力量之一"></div>
+
+埃尔多安：我们正努力使我国成为全球经济的强大力量之一
 
 > 原文出處：[埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛](https://www.trtzhongwen.com/article/c43c6b8b976d)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 
@@ -2164,6 +2410,8 @@ CIA局长约翰·拉特克利夫 / AP (Wire)
 
 拉特克利夫说：“我们在这方面的情报能力极强，清楚地知道伊朗在化学、生物、放射性和核领域究竟在做什么。总统也会获悉相关情况，以便在适当的时候作出正确决定。”
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F10%2F6b1a5e87a24536f02a705872%2Foriginal%2Fbb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG&q=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div><p align="center"><em>中国已解除对土耳其禽肉及禽制品出口的限制</em></p>
+
 > 原文出處：[中情局局长称伊朗的石油出口将于12月底停止](https://www.trtzhongwen.com/article/9b13601e7591)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -2187,6 +2435,46 @@ CIA局长约翰·拉特克利夫 / AP (Wire)
 沙拉强调，过去被当作危机讨论的叙利亚问题，如今在国际上被视为一个机遇。他说：“几天前传出了唐纳德·特朗普总统解除针对叙利亚禁令的消息，这是所能达到的最高成果之一。”
 
 沙拉还谈到了与卡塔尔埃米尔谢赫塔米姆·本·哈马德·阿勒萨尼、沙特阿拉伯王储穆罕默德·本·萨勒曼、阿联酋总统穆罕默德·本·扎耶德、土耳其总统雷杰普·塔伊普·埃尔多安和约旦国王阿卜杜拉建立的关系。他表示，叙利亚也有能力在俄罗斯、美国和法国之间的关系平衡中发挥作用。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F04%2F6aeb75ebd5d418d86d0c2b27%2Foriginal%2Ff738a64d-747c-434f-bfac-3e941eac37fd-1793816043577.jpg&q=75" alt="美国国会给以色列一记重击"></div><p align="center"><em>美国国会给以色列一记重击</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b16c0d7c50a863289a5bce0%2Foriginal%2Fd20fb148-d64b-419e-b927-1a1cfd58a8ac-1796653271899.jpg&q=75" alt="英国和乌克兰呼吁俄罗斯认真参与和平谈判"></div><p align="center"><em>英国和乌克兰呼吁俄罗斯认真参与和平谈判</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F03%2F6ae94f8ba1f364824caf5b2c%2Foriginal%2F118c1c04-d8be-46bd-918c-5a3af34c4f14-1793675147683.JPG&q=75" alt="以色列：艾森科特宣布已组建结束内塔尼亚胡时代的联合政府"></div><p align="center"><em>以色列：艾森科特宣布已组建结束内塔尼亚胡时代的联合政府</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F05%2F14%2F6a063f34c1036c76a3352934%2Foriginal%2F9bb14eb0-46b9-48a5-9300-5e35e4ae9501-1778794292048.jpg&q=75" alt="中情局局长称伊朗的石油出口将于12月底停止"></div><p align="center"><em>中情局局长称伊朗的石油出口将于12月底停止</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F07%2F15%2F6a572e43f326b018019f8553%2Foriginal%2F04b05860-9cd1-409f-a890-26cd197e1741-1784098371572.JPG&q=75" alt="泽连斯基表示乌克兰与俄罗斯核设施火灾无关"></div><p align="center"><em>泽连斯基表示乌克兰与俄罗斯核设施火灾无关</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F07%2F01%2F6a44e740d3598b9956e9ebaf%2Foriginal%2F370367b1-b1f0-49d4-ba02-0307bafd861a-1782900544245.jpg&q=75" alt="英国、法国、德国官员与美国就俄乌战争举行“富有成效”的会谈"></div><p align="center"><em>英国、法国、德国官员与美国就俄乌战争举行“富有成效”的会谈</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F25%2F6b06ce247331dc7bbccb8ef6%2Foriginal%2Fb5acf2fb-5f15-4882-9333-957694f728cc-1795608100971.webp&q=75" alt="以色列在叙利亚的代理人游戏：安卡拉将如何回应？"></div><p align="center"><em>以色列在叙利亚的代理人游戏：安卡拉将如何回应？</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F02%2F6b0fdd57929359140e1f84b7%2Foriginal%2F4f03bfbb-7266-4b74-83bd-77e8de4cb5ba-1796201815107.webp&q=75" alt="泽连斯基：“为结束战争，我们将扩大对俄罗斯本土纵深目标的打击”"></div><p align="center"><em>泽连斯基：“为结束战争，我们将扩大对俄罗斯本土纵深目标的打击”</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F08%2F26%2F6a8f60e152231eda9c1c6fb0%2Foriginal%2F96e76b94-77eb-4baa-aa6d-d77224337ca9-1787781345738.jpg&q=75" alt="联合国大会以151票赞成通过要求和平解决巴勒斯坦问题的决议"></div><p align="center"><em>联合国大会以151票赞成通过要求和平解决巴勒斯坦问题的决议</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F26%2F6b0846063cee95fa80d09683%2Foriginal%2Fc1a65b48-0972-423a-8407-64205c5c6c88-1795704326147.jpg&q=75" alt="数千人在巴黎示威要求增加教育经费预算"></div><p align="center"><em>数千人在巴黎示威要求增加教育经费预算</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F11%2F26%2F6b083c1b3cee95fa80d091ad%2Foriginal%2F33eac7e4-165f-4428-a4cf-4a55dac52c78-1795701787353.jpg&q=75" alt="阿根廷和巴拉圭领导人就&quot;深化&quot;双边关系达成一致"></div><p align="center"><em>阿根廷和巴拉圭领导人就&quot;深化&quot;双边关系达成一致</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F15%2F6af9a0c52b4a62392e76a3b4%2Foriginal%2Fda43fe67-5a0d-4024-994a-a8c465162763-1794744517714.jpg&q=75" alt="北塞浦路斯土耳其人的斗争：北塞浦路斯土耳其共和国迎来43周年"></div><p align="center"><em>北塞浦路斯土耳其人的斗争：北塞浦路斯土耳其共和国迎来43周年</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F19%2F6afe9b82d5fa73b50961e574%2Foriginal%2F0ce6a3c1-6ff4-476f-a503-a2995dd6b555-1795070850605.jpg&q=75" alt="特朗普表示，他们不会向中国或俄罗斯寻求帮助以结束与伊朗的战争："></div><p align="center"><em>特朗普表示，他们不会向中国或俄罗斯寻求帮助以结束与伊朗的战争：</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F11%2F18%2F6afd94acacf0f04047617507%2Foriginal%2F294dfe4c-a10c-4ac8-a1f1-c05c8ee0019f-1795003564087.jpg&q=75" alt="特朗普访华出席亚太经合组织峰会，并与习近平和普京举行“全球和平”会谈"></div><p align="center"><em>特朗普访华出席亚太经合组织峰会，并与习近平和普京举行“全球和平”会谈</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F16%2F6afb5fd5f182b2e1d0238afd%2Foriginal%2F4a2df13d-359c-41c1-a41b-1709fddf1077-1794858965783.jpg&q=75" alt="外长菲丹：土耳其的核心作用受到各方赞赏"></div><p align="center"><em>外长菲丹：土耳其的核心作用受到各方赞赏</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F05%2F16%2F6a08776ede488d070369835f%2Foriginal%2Fd01e11ab-3a9c-44dc-a3fe-dca44d376059-1778939758321.webp&q=75" alt="埃尔多安总统：我们将在任何平台上以最强有力的方式捍卫巴勒斯坦事业"></div><p align="center"><em>埃尔多安总统：我们将在任何平台上以最强有力的方式捍卫巴勒斯坦事业</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F09%2F29%2F6abbf422981d92d6127f8e56%2Foriginal%2Fd8879923-81ab-4a59-90d4-f41017b66efe-1790702626439.jpg&q=75" alt="德国将向乌克兰提供2亿欧元冬季援助"></div><p align="center"><em>德国将向乌克兰提供2亿欧元冬季援助</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8b02dea3042a685f51a42%2Foriginal%2F1acbec18-e32b-49a2-afe6-9e6403f2f9e8-1792585773751.webp&q=75" alt="利比亚批准与土耳其签署的海洋管辖权协议对希腊构成挑战"></div><p align="center"><em>利比亚批准与土耳其签署的海洋管辖权协议对希腊构成挑战</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F12%2F6af5a52b82b670fa7c7ac1bd%2Foriginal%2F8647dcff-1d08-4ff6-8928-145032620b13-1794483499512.jpg&q=75" alt="欧盟称“显而易见，我们的自身安全取决于乌克兰的安全”"></div><p align="center"><em>欧盟称“显而易见，我们的自身安全取决于乌克兰的安全”</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F11%2F12%2F6af62620bf73f4a78c8ec47c%2Foriginal%2Fd0deccad-b47b-4926-bdeb-9b2f41257e81-1794516512049.jpg&q=75" alt="美国代表在都柏林与泽连斯基举行会谈"></div><p align="center"><em>美国代表在都柏林与泽连斯基举行会谈</em></p>
 
 > 原文出處：[沙拉：联合国中支持戈兰高地为叙利亚领土的国家数量增至138个](https://www.trtzhongwen.com/article/5bf0b02d9650)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 
@@ -2346,6 +2634,46 @@ TDT在匈牙利首都布达佩斯开设了代表处，此举旨在不仅加强�
 
 国旗的每个角还分别代表着“ 突厥 国家组织”的正式成员国和观察员国。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13aac516a1426db9e5f0b5%2Foriginal%2Fe5604869-0829-4293-9214-77f644fd0e9e-1796451013105.webp&q=75" alt="“世界土耳其咖啡日”在世界各地得到庆祝"></div><p align="center"><em>“世界土耳其咖啡日”在世界各地得到庆祝</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F03%2F6b113727d52c4d84bbfacd3d%2Foriginal%2Fae409f38-87c6-4a4b-be13-48393ef9a8a7-1796290343551.jpg&q=75" alt="第一夫人世界残疾人日致辞"></div><p align="center"><em>第一夫人世界残疾人日致辞</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F04%2F6aeae6650edc355a84131055%2Foriginal%2F64d29da8-c907-41a6-a669-443851c8d46d-1793779301658.jpg&q=75" alt="友谊延长了海豚的寿命"></div><p align="center"><em>友谊延长了海豚的寿命</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F11%2F6af448d02fbc6aafbec6f270%2Foriginal%2F64cafdc5-c95a-4d48-b953-03fb20dd2956-1794394320260.jpg&q=75" alt="土耳其知名人士在COP31呼吁采取行动应对气候危机"></div><p align="center"><em>土耳其知名人士在COP31呼吁采取行动应对气候危机</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F11%2F6af40b2dbe945d1c01ed821c%2Foriginal%2Fdc4de5fa-7bee-4256-b1a6-296aa0df311b-1794378541119.jpg&q=40" alt="世界上最美的词是什么？"></div><p align="center"><em>世界上最美的词是什么？</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F04%2F6aeae9310edc355a84131225%2Foriginal%2F9bfbc6e5-c1ac-4b00-b4de-a04b1a9bc88e-1793780017879.jpg&q=75" alt="埃米内·埃尔多安在首尔为尤努斯·埃姆雷文化中心揭幕"></div><p align="center"><em>埃米内·埃尔多安在首尔为尤努斯·埃姆雷文化中心揭幕</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F26%2F6adf4124e678e7bd27abca0e%2Foriginal%2F9d0c2a30-2300-4f64-ada0-a0aca086663e-1793016100359.jpg&q=75" alt="认识发现世界上最古老沉船的土耳其考古学家"></div><p align="center"><em>认识发现世界上最古老沉船的土耳其考古学家</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F10%2F27%2F6ae056834c55048e9294f246%2Foriginal%2F877091ec-8182-4038-a831-499252693f19-1793087107220.jpg&q=65" alt="基尔库克第四届传统石榴节开幕"></div><p align="center"><em>基尔库克第四届传统石榴节开幕</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F23%2F6adb9390d771a40749c9057a%2Foriginal%2F40d3f4db-a815-4ab9-85c7-a27b999331b8-1792775056907.jpg&q=75" alt="土耳其第一夫人敬谒伊玛目布哈里陵墓"></div><p align="center"><em>土耳其第一夫人敬谒伊玛目布哈里陵墓</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F06%2F05%2F6a2282a0c66dff6f4fa7987c%2Foriginal%2F17458b4b-76c7-4ca3-9053-a62c03df8d6e-1780646560266.jpg&q=75" alt="语言联结的地域：突厥语族与旅游桥梁"></div><p align="center"><em>语言联结的地域：突厥语族与旅游桥梁</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F10%2F6aca05d1fc108253ed5de637%2Foriginal%2F0e5cdf24-5468-4b91-b4ee-1e14658b9dd0-1791624657776.jpg&q=75" alt="土耳其禁止社交媒体向15岁以下儿童提供服务"></div><p align="center"><em>土耳其禁止社交媒体向15岁以下儿童提供服务</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F10%2F08%2F6ac78a38e856e3c5013f87cf%2Foriginal%2F074dbe5a-c15d-4b19-9689-4a737c2b8425-1791461944954.jpg&q=75" alt="2026年诺贝尔文学奖获得者已揭晓"></div><p align="center"><em>2026年诺贝尔文学奖获得者已揭晓</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F08%2F6ac74d182b4c0a686bb2e84b%2Foriginal%2F08a74f39-9798-4793-973f-1dd8f4fc32e4-1791446296907.jpg&q=75" alt="科学家们在意大利发现了一个女性寿命异常长的小村庄"></div><p align="center"><em>科学家们在意大利发现了一个女性寿命异常长的小村庄</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F02%2F6abf971a54d01395e0a79709%2Foriginal%2F061f25cd-f2fa-46fd-b6f3-4c23c5e13838-1790940954284.jpeg&q=75" alt="透过意大利摄影师奥利沃·巴尔比耶里的镜头看世界"></div><p align="center"><em>透过意大利摄影师奥利沃·巴尔比耶里的镜头看世界</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F05%2F6ac39aa554d01395e0a7a2b8%2Foriginal%2F4eea3b3a-e714-4b3b-951c-38b88bcd848c-1791204005827.jpg&q=75" alt="埃尔多安总统参观“家庭节”活动"></div><p align="center"><em>埃尔多安总统参观“家庭节”活动</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F01%2F6abe6ee93b6cae2d06a31a49%2Foriginal%2F0eaf340f-6722-459e-bd5c-28596636b920-1790865129483.jpg&q=55" alt="土耳其唯一一个不喜欢吸烟的村庄的故事"></div><p align="center"><em>土耳其唯一一个不喜欢吸烟的村庄的故事</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F09%2F10%2F6aa311c51b6cb019406c830d%2Foriginal%2F3d3aae10-7fdc-4094-9c8a-b92211b7ce54-1789071813907.jpg&q=75" alt="第77届国际宇航大会在安塔利亚开幕"></div><p align="center"><em>第77届国际宇航大会在安塔利亚开幕</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F23%2F69ea3c2f2580f4ec6ddd38e2%2Foriginal%2F6789bdc2-add1-4562-a1b8-3f89a738113c-1776958511968.jpg&q=75" alt="TEKNOFEST东南部活动迎来第三天"></div><p align="center"><em>TEKNOFEST东南部活动迎来第三天</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F09%2F30%2F6abcd22f25234406350ae06a%2Foriginal%2F44c44607-5430-4ec4-a548-75da8709cb38-1790759471878.jpg&q=75" alt="TEKNOFEST东南部天空上演精彩飞行表演"></div><p align="center"><em>TEKNOFEST东南部天空上演精彩飞行表演</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd2udx5iz3h7s4h.cloudfront.net%2F2026%2F9%2F26%2Fcropped%2Fimage%2F136d4c42-0fd1-4b30-bc22-6090052a3cce-1783671813979_MAIN.jpg&q=75" alt="杜兰：土耳其语承载深厚文明积淀"></div><p align="center"><em>杜兰：土耳其语承载深厚文明积淀</em></p>
+
 > 原文出處：[突厥世界的联合组织：突厥国家组织](https://www.trtzhongwen.com/article/6a03562a9eed)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -2385,5 +2713,45 @@ TDT在匈牙利首都布达佩斯开设了代表处，此举旨在不仅加强�
 然而，世界卫生组织（WHO）指定的正确术语是“Covid-19”或“SARS-CoV-2”，特朗普坚持为其命名的做法是错误的、有害的，并且可能是出于政治考虑。长期以来，中美关系一直复杂而艰难，两大经济巨头展开了地缘政治权力和影响力的拉锯战。
 
 然而，《柳叶刀》杂志在2022年12月建议，在“理智的文明”中，社会应对以名称污名化疾病负责，并“严肃谴责这些不可接受的做法”。“采用中性名称是发现病毒及其疾病的第一步，但除非我们改变人类的行为，否则这肯定不会是最终的解决方案。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13aac516a1426db9e5f0b5%2Foriginal%2Fe5604869-0829-4293-9214-77f644fd0e9e-1796451013105.webp&q=75" alt="“世界土耳其咖啡日”在世界各地得到庆祝"></div><p align="center"><em>“世界土耳其咖啡日”在世界各地得到庆祝</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F03%2F6b113727d52c4d84bbfacd3d%2Foriginal%2Fae409f38-87c6-4a4b-be13-48393ef9a8a7-1796290343551.jpg&q=75" alt="第一夫人世界残疾人日致辞"></div><p align="center"><em>第一夫人世界残疾人日致辞</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F04%2F6aeae6650edc355a84131055%2Foriginal%2F64d29da8-c907-41a6-a669-443851c8d46d-1793779301658.jpg&q=75" alt="友谊延长了海豚的寿命"></div><p align="center"><em>友谊延长了海豚的寿命</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F11%2F6af448d02fbc6aafbec6f270%2Foriginal%2F64cafdc5-c95a-4d48-b953-03fb20dd2956-1794394320260.jpg&q=75" alt="土耳其知名人士在COP31呼吁采取行动应对气候危机"></div><p align="center"><em>土耳其知名人士在COP31呼吁采取行动应对气候危机</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F11%2F6af40b2dbe945d1c01ed821c%2Foriginal%2Fdc4de5fa-7bee-4256-b1a6-296aa0df311b-1794378541119.jpg&q=40" alt="世界上最美的词是什么？"></div><p align="center"><em>世界上最美的词是什么？</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F04%2F6aeae9310edc355a84131225%2Foriginal%2F9bfbc6e5-c1ac-4b00-b4de-a04b1a9bc88e-1793780017879.jpg&q=75" alt="埃米内·埃尔多安在首尔为尤努斯·埃姆雷文化中心揭幕"></div><p align="center"><em>埃米内·埃尔多安在首尔为尤努斯·埃姆雷文化中心揭幕</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F26%2F6adf4124e678e7bd27abca0e%2Foriginal%2F9d0c2a30-2300-4f64-ada0-a0aca086663e-1793016100359.jpg&q=75" alt="认识发现世界上最古老沉船的土耳其考古学家"></div><p align="center"><em>认识发现世界上最古老沉船的土耳其考古学家</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F10%2F27%2F6ae056834c55048e9294f246%2Foriginal%2F877091ec-8182-4038-a831-499252693f19-1793087107220.jpg&q=65" alt="基尔库克第四届传统石榴节开幕"></div><p align="center"><em>基尔库克第四届传统石榴节开幕</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F23%2F6adb9390d771a40749c9057a%2Foriginal%2F40d3f4db-a815-4ab9-85c7-a27b999331b8-1792775056907.jpg&q=75" alt="土耳其第一夫人敬谒伊玛目布哈里陵墓"></div><p align="center"><em>土耳其第一夫人敬谒伊玛目布哈里陵墓</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F06%2F05%2F6a2282a0c66dff6f4fa7987c%2Foriginal%2F17458b4b-76c7-4ca3-9053-a62c03df8d6e-1780646560266.jpg&q=75" alt="语言联结的地域：突厥语族与旅游桥梁"></div><p align="center"><em>语言联结的地域：突厥语族与旅游桥梁</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F10%2F6aca05d1fc108253ed5de637%2Foriginal%2F0e5cdf24-5468-4b91-b4ee-1e14658b9dd0-1791624657776.jpg&q=75" alt="土耳其禁止社交媒体向15岁以下儿童提供服务"></div><p align="center"><em>土耳其禁止社交媒体向15岁以下儿童提供服务</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F10%2F01%2F6abe96bfbcb1c019efe1c2f7%2Foriginal%2Fa29883a1-6db2-4bb4-b248-98591f316fa5-1790875327103.jpg&q=75" alt="突厥世界的联合组织：突厥国家组织"></div><p align="center"><em>突厥世界的联合组织：突厥国家组织</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F10%2F08%2F6ac78a38e856e3c5013f87cf%2Foriginal%2F074dbe5a-c15d-4b19-9689-4a737c2b8425-1791461944954.jpg&q=75" alt="2026年诺贝尔文学奖获得者已揭晓"></div><p align="center"><em>2026年诺贝尔文学奖获得者已揭晓</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F08%2F6ac74d182b4c0a686bb2e84b%2Foriginal%2F08a74f39-9798-4793-973f-1dd8f4fc32e4-1791446296907.jpg&q=75" alt="科学家们在意大利发现了一个女性寿命异常长的小村庄"></div><p align="center"><em>科学家们在意大利发现了一个女性寿命异常长的小村庄</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F02%2F6abf971a54d01395e0a79709%2Foriginal%2F061f25cd-f2fa-46fd-b6f3-4c23c5e13838-1790940954284.jpeg&q=75" alt="透过意大利摄影师奥利沃·巴尔比耶里的镜头看世界"></div><p align="center"><em>透过意大利摄影师奥利沃·巴尔比耶里的镜头看世界</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F05%2F6ac39aa554d01395e0a7a2b8%2Foriginal%2F4eea3b3a-e714-4b3b-951c-38b88bcd848c-1791204005827.jpg&q=75" alt="埃尔多安总统参观“家庭节”活动"></div><p align="center"><em>埃尔多安总统参观“家庭节”活动</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F01%2F6abe6ee93b6cae2d06a31a49%2Foriginal%2F0eaf340f-6722-459e-bd5c-28596636b920-1790865129483.jpg&q=55" alt="土耳其唯一一个不喜欢吸烟的村庄的故事"></div><p align="center"><em>土耳其唯一一个不喜欢吸烟的村庄的故事</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F09%2F10%2F6aa311c51b6cb019406c830d%2Foriginal%2F3d3aae10-7fdc-4094-9c8a-b92211b7ce54-1789071813907.jpg&q=75" alt="第77届国际宇航大会在安塔利亚开幕"></div><p align="center"><em>第77届国际宇航大会在安塔利亚开幕</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F23%2F69ea3c2f2580f4ec6ddd38e2%2Foriginal%2F6789bdc2-add1-4562-a1b8-3f89a738113c-1776958511968.jpg&q=75" alt="TEKNOFEST东南部活动迎来第三天"></div><p align="center"><em>TEKNOFEST东南部活动迎来第三天</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F09%2F30%2F6abcd22f25234406350ae06a%2Foriginal%2F44c44607-5430-4ec4-a548-75da8709cb38-1790759471878.jpg&q=75" alt="TEKNOFEST东南部天空上演精彩飞行表演"></div><p align="center"><em>TEKNOFEST东南部天空上演精彩飞行表演</em></p>
 
 > 原文出處：[从“猴痘”到“M痘”：疾病命名中的种族主义黑暗历史](https://www.trtzhongwen.com/article/9d394a486858)｜授權：版權屬土耳其廣播電視公司（TRT）所有｜自動轉載整理，如有出入以原文為準

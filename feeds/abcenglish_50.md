@@ -1,4 +1,52 @@
-### New CFMEU unit to revert "bikie club" to a union, royal commission hears
+### 'Unpretentious' SA premier Kerin farewelled at state funeral
+
+*2026-12-14 06:36｜George Yankovich*
+
+Former SA premier Rob Kerin has been remembered for his work ethic, "unpretentious" style and love of Australian foods at a state funeral service.
+
+標籤：Funerals and Memorial Services、State and Territory Government、State and Territory Parliament、Death and Dying
+
+> 原文出處：['Unpretentious' SA premier Kerin farewelled at state funeral](https://www.abc.net.au/news/2026-12-14/state-funeral-sa-premier-rob-kerin/107498040)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### McDonald speaks on Aussie Test stars' IPL futures
+
+*2026-12-14 06:31*
+
+Australian Test coach Andrew McDonald will encourage his players to appear in the upcoming IPL season so long as it does not drain them amid a gruelling international schedule.
+
+標籤：Cricket、Sport
+
+> 原文出處：[McDonald speaks on Aussie Test stars' IPL futures](https://www.abc.net.au/news/2026-12-14/australia-ipl-test-players-cummins-green-marsh-mcdonald/107498570)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Mother of teen who died of drug overdose 'devastated' over festival fatalities
+
+*2026-12-14 06:28｜Ethan Rix*
+
+The mother who lost her daughter in 2019 says she knows the pain the families are going through after two men died in suspected drug overdoses at the weekend.
+
+標籤：Drugs、Substance Abuse、Drug Education、Crime
+
+> 原文出處：[Mother of teen who died of drug overdose 'devastated' over festival fatalities](https://www.abc.net.au/news/2026-12-14/mother-devastated-suspected-drug-overdoses-epik-fesitval/107495716)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Canberra man caught drink driving eight times over legal limit
+
+*2026-12-14 06:21｜Charlie Gore*
+
+Police say members of the public intervened to take the car keys off a Canberra man, who was allegedly drink driving, after he ran a red light and crashed into vegetation next to the road.
+
+標籤：Police、Road Accidents and Incidents
+
+> 原文出處：[Canberra man caught drink driving eight times over legal limit](https://www.abc.net.au/news/2026-12-14/act-man-caught-drink-driving-8-times-limit-no-current-licence/107498288)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### New CFMEU unit to revert 'bikie club' to a union, royal commission hears
 
 *2026-12-14 06:12｜Costa Haritos and Antonia O'Flaherty*
 
@@ -6,7 +54,7 @@ The CFMEU's administrator has created a new unit to screen all candidates for un
 
 標籤：Royal Commissions、Corruption
 
-> 原文出處：[New CFMEU unit to revert "bikie club" to a union, royal commission hears](https://www.abc.net.au/news/2026-12-14/royal-commission-big-build-cfmeu-administrator-michael-crosby/107496606)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[New CFMEU unit to revert 'bikie club' to a union, royal commission hears](https://www.abc.net.au/news/2026-12-14/royal-commission-big-build-cfmeu-administrator-michael-crosby/107496606)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -22,7 +70,7 @@ The journalists have expressed their solidarity with a long-time regular columni
 
 
 ---
-### Watchdog accuses former agency boss of serious corrupt conduct
+### Watchdog accuses former aged care pricing boss of 'serious corrupt conduct'
 
 *2026-12-14 05:42｜Jack McKay*
 
@@ -30,7 +78,7 @@ The federal corruption watchdog has alleged former aged care pricing commissione
 
 標籤：Federal Government、Government and Politics、Federal Parliament
 
-> 原文出處：[Watchdog accuses former agency boss of serious corrupt conduct](https://www.abc.net.au/news/2026-12-14/former-agency-boss-john-dicer-accused-of-corrupt-conduct/107498136)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Watchdog accuses former aged care pricing boss of 'serious corrupt conduct'](https://www.abc.net.au/news/2026-12-14/former-agency-boss-john-dicer-accused-of-corrupt-conduct/107498136)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -46,7 +94,7 @@ The 35-year-old was arrested in December last year, and charged with one count e
 
 
 ---
-### Pressure mounts for public hearing into Canberra Hospital's cardiology service
+### Minister calls for urgent public hearing into troubled cardiology department
 
 *2026-12-14 05:11｜Emmy Groves and Annabel Whitehouse*
 
@@ -54,11 +102,11 @@ Pressure is mounting on an ACT parliamentary committee to convene a public heari
 
 標籤：Public Health
 
-> 原文出處：[Pressure mounts for public hearing into Canberra Hospital's cardiology service](https://www.abc.net.au/news/2026-12-14/act-health-minister-calls-for-public-hearing-cardiology/107496624)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Minister calls for urgent public hearing into troubled cardiology department](https://www.abc.net.au/news/2026-12-14/act-health-minister-calls-for-public-hearing-cardiology/107496624)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
-### Adelaide 36ers coach Trevor Gleeson has been sacked
+### Adelaide 36ers sack coach Trevor Gleeson
 
 *2026-12-14 05:07*
 
@@ -66,7 +114,7 @@ Gleeson was only appointed to the role in May, after his predecessor Mike Wells 
 
 標籤：Basketball、NBL
 
-> 原文出處：[Adelaide 36ers coach Trevor Gleeson has been sacked](https://www.abc.net.au/news/2026-12-14/adelaide-36ers-coach-trevor-gleeson-sacked/107496666)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Adelaide 36ers sack coach Trevor Gleeson](https://www.abc.net.au/news/2026-12-14/adelaide-36ers-coach-trevor-gleeson-sacked/107496666)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -180,7 +228,7 @@ Janai Samarra Safar faces charges of being a member of a terrorist organisation 
 ---
 ### Woman charged with murder after 28-year-old partner's death in hospital
 
-*2026-12-14 02:52｜Matt Garrick*
+*2026-12-14 02:52｜Matt Garrick and James Elton*
 
 NT Police have confirmed a 28-year-old woman has been charged with murder after her partner died in Royal Darwin Hospital.
 
@@ -226,7 +274,7 @@ The 18-year-old is alleged to have drafted a manifesto and discussed carrying ou
 
 
 ---
-### AI threat will test G20 as Trump prepares to play host
+### AI threat looms large as Trump prepares to host world powers
 
 *2026-12-14 02:16｜John Lyons*
 
@@ -234,7 +282,7 @@ While wars rage, tariffs wreak havoc on trade relationships and climate disrupti
 
 標籤：World Politics、AI
 
-> 原文出處：[AI threat will test G20 as Trump prepares to play host](https://www.abc.net.au/news/2026-12-14/ai-threat-looms-large-as-trump-prepares-to-host-world-powers/107492130)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[AI threat looms large as Trump prepares to host world powers](https://www.abc.net.au/news/2026-12-14/ai-threat-looms-large-as-trump-prepares-to-host-world-powers/107492130)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -247,51 +295,3 @@ The prime minister has used the meeting with AI company bosses to press the issu
 標籤：AI、Federal Government、Government and Politics、Federal Parliament、Cyber Security
 
 > 原文出處：[Albanese meets Anthropic, OpenAI CEOs in push for frontier model access](https://www.abc.net.au/news/2026-12-14/albanese-meets-ai-ceos/107496640)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Government planning to bring back Fraser Island in K'gari naming
-
-*2026-12-14 02:11｜Nikki Sorbello and Grace Whiteside*
-
-The state government opens consultation to change the island's name to Fraser Island (K'gari), which would be its second name change in three years.
-
-標籤：Indigenous Culture、Tourism and Leisure Industry、Travel and Tourism、State and Territory Government
-
-> 原文出處：[Government planning to bring back Fraser Island in K'gari naming](https://www.abc.net.au/news/2026-12-14/qld-gov-considers-renaming-kgari-to-dual-name/107495692)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Stefano Utoikamanu latest player to announce departure from Melbourne Storm
-
-*2026-12-14 01:04*
-
-Stefano Utoikamanu will join the Sydney Roosters in 2028, the latest in a host of big-name exits from the NRL club at the end of 2027.
-
-標籤：NRL、Sport、Rugby League
-
-> 原文出處：[Stefano Utoikamanu latest player to announce departure from Melbourne Storm](https://www.abc.net.au/news/2026-12-14/stefano-utoikamanu-to-leave-melbourne-storm-at-end-of-2027/107496160)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### NFL player restrained by teammates after fight, Bears score wild touchdown
-
-*2026-12-14 00:13*
-
-Detroit Lions safety Chuck Clark had to be restrained by his teammates as he reacted with rage to his ejection from Sunday's game against the Tennessee Titans.
-
-標籤：American Football、Sport
-
-> 原文出處：[NFL player restrained by teammates after fight, Bears score wild touchdown](https://www.abc.net.au/news/2026-12-14/detroit-lions-safety-chuck-clark-ejected-nfl-week-14/107495916)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Eastern Arrernte sisters make dream a reality with gallery opening
-
-*2026-12-14｜Elsie Lange*
-
-An Arrernte-owned gallery and cultural space celebrating art, culture, storytelling and language preservation has opened in the centre of Alice Springs.
-
-標籤：Indigenous Australians、Retail Industry、Art
-
-> 原文出處：[Eastern Arrernte sisters make dream a reality with gallery opening](https://www.abc.net.au/news/2026-12-14/nt-alice-springs-gallery-arrernte-sisters-aboriginal-art/107491278)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準

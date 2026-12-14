@@ -1,3 +1,23 @@
+### Meta hit by outage for WhatsApp, Facebook, Instagram
+
+*2026-12-14 14:56*
+
+Meta hit by outage for WhatsApp, Facebook, Instagram
+
+2026-12-14 HKT 14:56
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881460_1_20261214144726.jpg&q=75" alt="The outages hit Meta services for WhatsApp, Facebook, Instagram and AI agent tool Muse. Illustration: Reuters"></div>
+
+The outages hit Meta services for WhatsApp, Facebook, Instagram and AI agent tool Muse. Illustration: Reuters
+
+Some global users of Instagram, WhatsApp and other platforms run by US tech giant Meta reported service outages on Monday. The DownDetector website, which tracks reports of outages, showed a surge in users unable to access Instagram from around noon Hong Kong time on Monday. More than 32,900 users had reported problems with Instagram as of 11.36pm Eastern time on Sunday, according to Downdetector, which tracks outages by collecting status reports from several sources, including user-submitted errors. DownDetector logs for WhatsApp, Facebook and AI agent tool Muse showed a similar pattern, although outage reports for those networks appeared to have peaked. The company's site that displays the status of Meta business products said three tools – WhatsApp Business Platform, Facebook Ads Manager and Marketing application programming interface – were experiencing "high disruptions" but all others had "no known issues". "We're working to get things back to normal as quickly as possible and we apologise for any inconvenience," a Meta spokesperson told BBC. (Agencies)
+
+Edited by Altis Wong
+
+> 原文出處：[Meta hit by outage for WhatsApp, Facebook, Instagram](https://news.rthk.hk/rthk/en/component/k2/1881460-20261214.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Two killed, 48 trapped in Indian coal mine blast
 
 *2026-12-14 13:40*
@@ -2009,19 +2029,3 @@ Cathay Group is aiming to become customers' most loved service brand, as it doub
 Edited by Raymond Yeung
 
 > 原文出處：[Cathay set on winning over hearts with cabin upgrade](https://news.rthk.hk/rthk/en/component/k2/1881023-20261210.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### John Lee says HK to help forge I&T centre in GBA
-
-*2026-12-10 14:18*
-
-John Lee says HK to help forge I&T centre in GBA
-
-2026-12-10 HKT 14:18
-
-Chief Executive John Lee said Hong Kong aims to help build an international innovation and technology centre in the Greater Bay Area that serves the entire country while remaining connected to the world. This came in his opening speech on Thursday at the 2027 WAIC Hong Kong Global AI Conference, a flagship event for the global AI community. Lee said hosting the event in Hong Kong not only highlights the rising global significance of artificial intelligence but also the international community's confidence in the city as a hub for innovation, collaboration and growth. Lee pointed to Hong Kong's five-year plan, saying the blueprint supports its transformation into an international I&T centre and a hub for high-calibre talent. "We are investing at scale, advancing the development of three major I&T parks: the Science Park, where we are now; Cyberport on Hong Kong Island; as well as the Loop Hong Kong Park in the Hetao Shenzhen-Hong Kong Science and Technology Innovation Co-operation Zone and its neighbouring San Tin Technopole, both in our burgeoning Northern Metropolis," he said. Lee also emphasised Hong Kong's goal of accelerating AI development and promoting its safe and orderly application across industries so business can build and prosper responsibly.
-
-Edited by Raymond Yeung
-
-> 原文出處：[John Lee says HK to help forge I&T centre in GBA](https://news.rthk.hk/rthk/en/component/k2/1881021-20261210.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準

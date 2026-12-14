@@ -2806,6 +2806,72 @@ ShareThis BEGIN ShareThis END
 
 
 ---
+### 介壽村林木花歡慶90大壽　縣長王忠銘登門溫馨祝壽
+
+*2026-12-14*
+
+介壽村林木花歡慶90大壽 縣長王忠銘登門溫馨祝壽
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Flogo520.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261214144817_77.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261214144840_84.jpg&q=75"></div>
+
+【本報訊】南竿鄉介壽村林木花女士歡慶90歲壽辰，縣長王忠銘今（14）日上午偕同代理秘書長陳明傑、民政社會副處長劉剛前往介壽村祝壽，獻上誠摯的生日祝福。縣長並親自替林木花戴上金戒指，致贈祝壽禮金與禮物，祝福林木花健康快樂、福壽綿長。林木花早年務農、賣菜，辛勤養育5名子女，如今子女都在南竿，可就近探望照顧，生日當天親人也相聚陪伴，共享團圓時光。
+
+在縣府行政處服務的女兒陳碧芬表示，自己排行第四，上有兩位哥哥、一位姐姐，下有一位弟弟。母親目前與弟弟同住，母親共有7名孫子女，其中一位孫子在警察局服務，一家人各自忙碌之餘，也關心母親的生活。
+
+談起母親早年的辛勞，陳碧芬回憶，母親長年務農，將種植的蔬菜拿到市場販售，早期主要賣給駐軍官兵，清晨5時左右便開始早起忙碌。兄弟姐妹求學時也會幫忙賣菜，跟著母親一起張羅生計，這段一家人共同打拚的日子，至今仍留在孩子們的記憶裡。
+
+陳碧芬表示，母親大約做到快65歲，後來因腿腳狀況不佳，才逐漸放下繁重農務。如今雖已90歲，仍能扶著拐杖慢慢行走，日常則由家人與看護協助，子女住得近，也能經常前來關心，陪伴母親安度晚年。
+
+飲食方面，林木花喜歡甜食，湯圓等也是過去常吃的點心，不過因患有糖尿病，目前已盡量減少攝取。考量牙口不好，較難咀嚼肉類，家人準備餐食時多以清蒸魚搭配，青菜、水果也會細切，方便入口，讓母親維持正常三餐。對子女而言，母親早年辛苦持家，如今最盼望的就是她平安健康、天天快樂，在親人的陪伴與照顧下，度過安心而溫暖的每一天。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75" alt="縣長臉書"></div><p align="center"><em>縣長臉書</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75" alt="馬祖酒廠"></div><p align="center"><em>馬祖酒廠</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75" alt="3智慧水管家"></div><p align="center"><em>3智慧水管家</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75" alt="4北海坑道藍眼淚"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75" alt="5衛生局毒防中心"></div><p align="center"><em>5衛生局毒防中心</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75" alt="8消防局"></div><p align="center"><em>8消防局</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75" alt="10白日夢-馬祖好物"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75" alt="12白日夢-藝術島商標"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261204182514_65.jpeg&q=75" alt="6圖亞圖-社區規劃師"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75" alt="9環資局-環境維護"></div><p align="center"><em>9環資局-環境維護</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Ffrontend%2Fimg%2FItop2.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Ffrontend%2Fimg%2Ftop2.png&q=75"></div>
+
+標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
+
+> 原文出處：[介壽村林木花歡慶90大壽　縣長王忠銘登門溫馨祝壽](https://www.matsu-news.gov.tw/news/article/246876)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 縣長王忠銘赴莒光　頒發當選證書
 
 *2026-12-13｜蔡夢玲*
@@ -3070,6 +3136,72 @@ ShareThis BEGIN ShareThis END
 
 
 ---
+### 「包中」傳祝福　縣長王忠銘赴馬祖高中為高三學子大考加油
+
+*2026-12-11*
+
+「包中」傳祝福 縣長王忠銘赴馬祖高中為高三學子大考加油
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Flogo520.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261211144353_65.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261211144409_73.jpg&q=75"></div>
+
+【本報訊】為表達對在地學子的關懷與支持，大學學測等大考將於明年一月起陸續登場，縣長王忠銘今(11)日下午偕同代理秘書長陳明傑、教育處長王禮民前往國立馬祖高中，致贈肉粽與包子，取其「包中」吉祥寓意，為高三學子加油打氣，祝福考生在明年的學測、統測、申請入學、學測分科都能順利應試、金榜題名，帶著家鄉的支持邁向理想校系。
+
+縣長王忠銘今天走訪三忠、三孝、三誠及三信等四個班級，向87名高三學生表達關懷，並與師生合影。縣府準備的包子與肉粽，承載對學子的祝福，也讓正值升學準備階段的學生，在緊湊的校園備考生活中感受溫暖，也為升學之路增添信心與力量。透過縣府與學校共同參與，將對教育的支持化為實際行動，陪伴學生迎接人生重要階段。
+
+走訪各班時，王忠銘關心學生報考學測與統測的規劃，聽取師生說明不同升學選擇，並勉勵大家加油。師生也舉起「金榜題名」海報，將祝福化為熱鬧的加油聲，也為備考生活增添輕鬆片刻。
+
+教育處長王禮民表示，學測成績是學生後續申請入學的重要依據，希望高三學子把握最後準備時間，穩固學習成果，爭取好成績，為升學做好準備。他也期盼學子將個人升學方向與地方人才需求相結合，學成後回到馬祖，返鄉服務，為家鄉貢獻所學。
+
+馬祖高中表示，一顆包子、一顆粽子，看似簡單，卻承載著縣府團隊及全校師長對在地學子的深切期盼。此次由縣府提供餐點，學校師長共同為高三學生送上祝福，馬祖高中感謝縣長、教育處長及縣府團隊長期以來對學校教育與在地學子的重視及支持。全校師長也共同祝福所有高三學子，帶著家鄉滿滿的祝福，以自信、沉穩的心情迎接各項升學考試，順利邁向理想校系，開創屬於自己的精彩未來。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75" alt="縣長臉書"></div><p align="center"><em>縣長臉書</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75" alt="馬祖酒廠"></div><p align="center"><em>馬祖酒廠</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75" alt="3智慧水管家"></div><p align="center"><em>3智慧水管家</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75" alt="4北海坑道藍眼淚"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75" alt="5衛生局毒防中心"></div><p align="center"><em>5衛生局毒防中心</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75" alt="8消防局"></div><p align="center"><em>8消防局</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75" alt="10白日夢-馬祖好物"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75" alt="12白日夢-藝術島商標"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261204182514_65.jpeg&q=75" alt="6圖亞圖-社區規劃師"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75" alt="9環資局-環境維護"></div><p align="center"><em>9環資局-環境維護</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Ffrontend%2Fimg%2FItop2.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Ffrontend%2Fimg%2Ftop2.png&q=75"></div>
+
+標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
+
+> 原文出處：[「包中」傳祝福　縣長王忠銘赴馬祖高中為高三學子大考加油](https://www.matsu-news.gov.tw/news/article/246803)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 《馬祖閩東語字辭典》發表會暨紀念展覽　見證母語傳承
 
 *2026-12-11*
@@ -3135,72 +3267,6 @@ ShareThis BEGIN ShareThis END
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
 > 原文出處：[《馬祖閩東語字辭典》發表會暨紀念展覽　見證母語傳承](https://www.matsu-news.gov.tw/news/article/246813)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 「包中」傳祝福　縣長王忠銘赴馬祖高中為高三學子大考加油
-
-*2026-12-11*
-
-「包中」傳祝福 縣長王忠銘赴馬祖高中為高三學子大考加油
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Flogo520.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261211144353_65.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261211144409_73.jpg&q=75"></div>
-
-【本報訊】為表達對在地學子的關懷與支持，大學學測等大考將於明年一月起陸續登場，縣長王忠銘今(11)日下午偕同代理秘書長陳明傑、教育處長王禮民前往國立馬祖高中，致贈肉粽與包子，取其「包中」吉祥寓意，為高三學子加油打氣，祝福考生在明年的學測、統測、申請入學、學測分科都能順利應試、金榜題名，帶著家鄉的支持邁向理想校系。
-
-縣長王忠銘今天走訪三忠、三孝、三誠及三信等四個班級，向87名高三學生表達關懷，並與師生合影。縣府準備的包子與肉粽，承載對學子的祝福，也讓正值升學準備階段的學生，在緊湊的校園備考生活中感受溫暖，也為升學之路增添信心與力量。透過縣府與學校共同參與，將對教育的支持化為實際行動，陪伴學生迎接人生重要階段。
-
-走訪各班時，王忠銘關心學生報考學測與統測的規劃，聽取師生說明不同升學選擇，並勉勵大家加油。師生也舉起「金榜題名」海報，將祝福化為熱鬧的加油聲，也為備考生活增添輕鬆片刻。
-
-教育處長王禮民表示，學測成績是學生後續申請入學的重要依據，希望高三學子把握最後準備時間，穩固學習成果，爭取好成績，為升學做好準備。他也期盼學子將個人升學方向與地方人才需求相結合，學成後回到馬祖，返鄉服務，為家鄉貢獻所學。
-
-馬祖高中表示，一顆包子、一顆粽子，看似簡單，卻承載著縣府團隊及全校師長對在地學子的深切期盼。此次由縣府提供餐點，學校師長共同為高三學生送上祝福，馬祖高中感謝縣長、教育處長及縣府團隊長期以來對學校教育與在地學子的重視及支持。全校師長也共同祝福所有高三學子，帶著家鄉滿滿的祝福，以自信、沉穩的心情迎接各項升學考試，順利邁向理想校系，開創屬於自己的精彩未來。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75" alt="縣長臉書"></div><p align="center"><em>縣長臉書</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75" alt="馬祖酒廠"></div><p align="center"><em>馬祖酒廠</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75" alt="3智慧水管家"></div><p align="center"><em>3智慧水管家</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75" alt="4北海坑道藍眼淚"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75" alt="5衛生局毒防中心"></div><p align="center"><em>5衛生局毒防中心</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75" alt="8消防局"></div><p align="center"><em>8消防局</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75" alt="10白日夢-馬祖好物"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75" alt="12白日夢-藝術島商標"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261204182514_65.jpeg&q=75" alt="6圖亞圖-社區規劃師"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75" alt="9環資局-環境維護"></div><p align="center"><em>9環資局-環境維護</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Ffrontend%2Fimg%2FItop2.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Ffrontend%2Fimg%2Ftop2.png&q=75"></div>
-
-標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
-
-> 原文出處：[「包中」傳祝福　縣長王忠銘赴馬祖高中為高三學子大考加油](https://www.matsu-news.gov.tw/news/article/246803)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -4369,73 +4435,3 @@ ShareThis BEGIN ShareThis END
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
 > 原文出處：[連江縣立游泳池即日起冬季休館](https://www.matsu-news.gov.tw/news/article/246624)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 橋仔海釣大豐收　30馬斤大海鱺吸睛
-
-*2026-12-03｜鄭禮頤*
-
-南竿雲高 800呎 能見度 5000公尺 北竿雲高 700呎 能見度 10公里以上
-
-南竿雲高: 能見度: 北竿雲高: 能見度:
-
-中華民國 115 年 12 月 14 日 農曆冬月初六
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Flogo520.png&q=75"></div>
-
-li> 南竿航班 北竿航班
-
-ShareThis BEGIN ShareThis END
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261203174750_69.jpg&q=75" alt="北竿橋仔村喜見重量級海釣漁獲，身長約120公分、重達30馬斤的大海鱺格外吸睛。（圖／文：鄭禮頤）"></div>
-
-北竿橋仔村喜見重量級海釣漁獲，身長約120公分、重達30馬斤的大海鱺格外吸睛。（圖／文：鄭禮頤）
-
-【記者鄭禮頤報導】好大一尾海鱺魚！北竿橋仔村3日傍晚喜見重量級海釣漁獲，其中最大一尾身長約120公分、重達30馬斤，另一尾也有20多馬斤，兩尾合計超過50馬斤，收穫相當可觀。
-
-海鱺魚游動速度快、力道十足，尤其是體型較大的海鱺魚，上鉤後的拉力更是不容小覷，要順利將魚拉上來，除了技巧也相當考驗體力。海釣最吸引人的地方，就是永遠不知道下一尾上鉤的會是什麼魚，能釣獲一尾大魚已經令人開心，這回更是一連收穫兩尾大海鱺，著實令人羨慕。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75" alt="縣長臉書"></div><p align="center"><em>縣長臉書</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75" alt="馬祖酒廠"></div><p align="center"><em>馬祖酒廠</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75" alt="衛生局-衛生所門診表"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75" alt="1馬祖旅遊玩家"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75" alt="2馬祖海上訂位交通購票系統"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75" alt="3智慧水管家"></div><p align="center"><em>3智慧水管家</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75" alt="4北海坑道藍眼淚"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75" alt="5衛生局毒防中心"></div><p align="center"><em>5衛生局毒防中心</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75" alt="8消防局"></div><p align="center"><em>8消防局</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75" alt="10白日夢-馬祖好物"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75" alt="12白日夢-藝術島商標"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261204182514_65.jpeg&q=75" alt="6圖亞圖-社區規劃師"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75" alt="9環資局-環境維護"></div><p align="center"><em>9環資局-環境維護</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Ffrontend%2Fimg%2FItop2.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Ffrontend%2Fimg%2Ftop2.png&q=75"></div>
-
-地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276
-
-標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
-
-> 原文出處：[橋仔海釣大豐收　30馬斤大海鱺吸睛](https://www.matsu-news.gov.tw/news/article/246603)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準

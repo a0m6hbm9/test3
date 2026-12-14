@@ -2016,7 +2016,7 @@ RNZ获得的一份财务审查简报显示，奥克兰南区商业协会Papatoet
 
 报告显示，协会一直试图从Lim手中追回相关资产，但对方迄今为止几乎不配合。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--LgO1GO3c--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JSUTOU_0S7A0388_jpg?w=1200&ssl=1&quality=75" alt="Albert Lim is a former chair of the Papatoetoe Central Main Street Society and a former member of Auckland’s Ōtara-Papatoetoe Local Board."></div><p align="center"><em>Albert Lim is a former chair of the Papatoetoe Central Main Street Society and a former member of Auckland’s Ōtara-Papatoetoe Local Board.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--LgO1GO3c--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JSUTOU_0S7A0388_jpg&q=75" alt="Albert Lim is a former chair of the Papatoetoe Central Main Street Society and a former member of Auckland’s Ōtara-Papatoetoe Local Board."></div><p align="center"><em>Albert Lim is a former chair of the Papatoetoe Central Main Street Society and a former member of Auckland’s Ōtara-Papatoetoe Local Board.</em></p>
 
 Albert Lim曾担任该商业协会会长，同时也是奥克兰Ōtara-Papatoetoe地方委员会的前任委员。 RNZ / Blessen Tom
 
@@ -2044,7 +2044,7 @@ RNZ获悉，负责此次审查的会计师随后已将此事移交警方。
 
 "作为调查流程的一部分，警方曾向严重欺诈办公室（Serious Fraud Office）寻求专业指导意见。"警方发言人称，"目前，该案件已交回警方，正等待指派调查人员。"
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s----Ub79BN--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JE8WMS_lim_2_png?w=1200&ssl=1&quality=75" alt="Albert Lim contested the April 2026 Papatoetoe subdivision by-election for the Ōtara-Papatoetoe Local Board under the Independently Papatoetoe ticket."></div><p align="center"><em>Albert Lim contested the April 2026 Papatoetoe subdivision by-election for the Ōtara-Papatoetoe Local Board under the Independently Papatoetoe ticket.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs----Ub79BN--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WMS_lim_2_png&q=75" alt="Albert Lim contested the April 2026 Papatoetoe subdivision by-election for the Ōtara-Papatoetoe Local Board under the Independently Papatoetoe ticket."></div><p align="center"><em>Albert Lim contested the April 2026 Papatoetoe subdivision by-election for the Ōtara-Papatoetoe Local Board under the Independently Papatoetoe ticket.</em></p>
 
 Albert Lim曾以独立候选人身份参加2026年4月Ōtara-Papatoetoe地方委员会Papatoetoe选区的补选。 RNZ / Blessen Tom
 

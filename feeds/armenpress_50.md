@@ -1,3 +1,59 @@
+### 特朗普将接待亚美尼亚、阿塞拜疆、乌兹别克斯坦和哈萨克斯坦领导人
+
+*2026-12-14 10:26*
+
+特朗普将接待亚美尼亚、阿塞拜疆、乌兹别克斯坦和哈萨克斯坦领导人
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2Fv1dG8iVpyej4LdCrmjTNB8LyzRUrBP8qBOwj5OBO.webp&q=75" alt="特朗普将接待亚美尼亚、阿塞拜疆、乌兹别克斯坦和哈萨克斯坦领导人"></div>
+
+据自由电台报道，援引白宫发言人安娜.凯利的话称，美国总统唐纳德.特朗普将于12月15日接待亚美尼亚、阿塞拜疆、乌兹别克斯坦和哈萨克斯坦领导人，举行旨在建立中亚和南高加索持久和平与繁荣的多边协议签署仪式。凯利表示，各方还将作出推进TRIPP项目的承诺。
+
+亚美尼亚总理尼科尔.帕什尼扬、哈萨克斯坦总统卡西姆-若马尔特.托卡耶夫、乌兹别克斯坦总统沙夫卡特.米尔济约耶夫和阿塞拜疆总统伊利哈姆.阿利耶夫已受邀出席定于12月14日至15日举行的G20峰会。
+
+> 原文出處：[特朗普将接待亚美尼亚、阿塞拜疆、乌兹别克斯坦和哈萨克斯坦领导人](https://armenpress.am/zh/article/1268196)｜授權：版權屬亞美尼亞通訊社（ARMENPRESS）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 埃尔多安寻求与特朗普讨论途经亚美尼亚的路线：彭博社
+
+*2026-12-14 10:26*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FFQi4FUb69RhsD0d9a1LlSsX90Yujo5WnqiLjuek8.webp&q=75" alt="埃尔多安寻求与特朗普讨论途经亚美尼亚的路线：彭博社"></div><p align="center"><em>埃尔多安寻求与特朗普讨论途经亚美尼亚的路线：彭博社</em></p>
+
+据彭博社报道，土耳其总统雷杰普.塔伊普.埃尔多安正准备在迈阿密G20峰会期间与美国总统唐纳德.特朗普讨论连接欧洲与中东和高加索的替代贸易路线，包括美国支持、途经亚美尼亚的TRIPP路线。
+
+据报道，安卡拉支持三项重大交通倡议。其中之一是计划中的美国支持路线，该路线将途经亚美尼亚，连接土耳其与阿塞拜疆以及更东部的市场。另外两个项目是计划中的一条经叙利亚和约旦通往沙特阿拉伯的铁路走廊，以及伊拉克耗资170亿美元的“发展之路”。
+
+彭博社报道称，地区冲突暴露了包括霍尔木兹海峡在内的战略重要交通路线的脆弱性。在此背景下，埃尔多安正寻求国际社会对开发替代贸易路线的支持。
+
+彭博社还指出，埃尔多安将在G20峰会期间计划举行的会晤中讨论对土耳其重要的其他问题。特别是，他希望与特朗普就俄罗斯制造的S-400防空系统的未来达成协议，这可能为美国向土耳其交付F-35战斗机铺平道路。
+
+土耳其总统还打算与欧盟领导人讨论在“欧洲制造”倡议下确保土耳其制造的汽车及其零部件获得平等待遇的问题。
+
+> 原文出處：[埃尔多安寻求与特朗普讨论途经亚美尼亚的路线：彭博社](https://armenpress.am/zh/article/1268180)｜授權：版權屬亞美尼亞通訊社（ARMENPRESS）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 亚美尼亚总理尼科尔.帕什尼扬已抵达美国迈阿密
+
+*2026-12-14 10:25*
+
+亚美尼亚总理尼科尔.帕什尼扬已抵达美国迈阿密市进行工作访问。据亚美尼亚通讯社报道，尼科尔·帕什尼扬在其脸书页面上发布了这一消息。亚美尼亚总理是应美国总统唐纳德.特朗普的邀请访问美国，参加G20峰会。还计划举行亚美尼亚总理与国际伙伴的会晤。
+
+亚美尼亚总理尼科尔.帕什尼扬已抵达美国迈阿密
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F14%2FjUmz9xSo8SPqzxPV5a618wLbjxaXqPkJgelgLqLE.webp&q=75" alt="亚美尼亚总理尼科尔.帕什尼扬已抵达美国迈阿密"></div>
+
+亚美尼亚总理尼科尔.帕什尼扬已抵达美国迈阿密市进行工作访问。
+
+据亚美尼亚通讯社报道，尼科尔·帕什尼扬在其脸书页面上发布了这一消息。
+
+亚美尼亚总理是应美国总统唐纳德.特朗普的邀请访问美国，参加G20峰会。还计划举行亚美尼亚总理与国际伙伴的会晤。
+
+> 原文出處：[亚美尼亚总理尼科尔.帕什尼扬已抵达美国迈阿密](https://armenpress.am/zh/article/1268209)｜授權：版權屬亞美尼亞通訊社（ARMENPRESS）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 亚美尼亚总理与独联体成员国政府首脑一起参观了《莫斯科电影公园》
 
 *2026-12-11 19:42*
@@ -642,88 +698,6 @@
 
 
 ---
-### 莫斯科期待帕什尼扬出席欧亚经济联盟总理级会议
-
-*2026-12-07 10:57*
-
-莫斯科期待帕什尼扬出席欧亚经济联盟总理级会议
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F07%2FOznfqWHzmZCrbio6QCTyxtAGd4F1P85RzqH65HtB.webp&q=75" alt="莫斯科期待帕什尼扬出席欧亚经济联盟总理级会议"></div>
-
-俄罗斯副总理阿列克谢.奥韦尔丘克预计亚美尼亚总理尼科尔.帕什尼扬将出席下周在莫斯科举行的有欧亚经济联盟成员国政府首脑参加的理事会会议。
-
-“欧亚政府间理事会会议将于下周举行，欧亚经济联盟成员国政府首脑将出席。我们期待帕什尼扬参加欧亚政府间理事会会议，”俄罗斯副总理对俄罗斯新闻社表示。
-
-12月2日，总理尼科尔.帕什尼扬访问了莫斯科，并与俄罗斯总统弗拉基米尔.普京举行了会谈。亚美尼亚领导人此前宣布，他将在12月三次访问俄罗斯。
-
-> 原文出處：[莫斯科期待帕什尼扬出席欧亚经济联盟总理级会议](https://armenpress.am/zh/article/1267572)｜授權：版權屬亞美尼亞通訊社（ARMENPRESS）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 亚美尼亚国防部长出席2026年中国航展
-
-*2026-12-07 10:56*
-
-据国防部发言人阿拉姆·托罗相介绍，亚美尼亚国防部长苏伦.帕皮基扬于12月7日出席了在珠海举行的2026年中国国际航空航天博览会（«Airshow China 2026»）开幕式。苏伦.帕皮基扬于12月6日抵达中国进行工作访问。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F07%2FgDdgsbRTe0uvcxLUjZDsrAvko5hcYkYe49SP4pTx.webp&q=75" alt="亚美尼亚国防部长出席2026年中国航展"></div><p align="center"><em>亚美尼亚国防部长出席2026年中国航展</em></p>
-
-据国防部发言人阿拉姆·托罗相介绍，亚美尼亚国防部长苏伦.帕皮基扬于12月7日出席了在珠海举行的2026年中国国际航空航天博览会（«Airshow China 2026»）开幕式。
-
-苏伦.帕皮基扬于12月6日抵达中国进行工作访问。
-
-> 原文出處：[亚美尼亚国防部长出席2026年中国航展](https://armenpress.am/zh/article/1267555)｜授權：版權屬亞美尼亞通訊社（ARMENPRESS）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 尼科尔.帕什尼扬已抵达约旦
-
-*2026-12-07 09:25*
-
-亚美尼亚总理尼科尔.帕什尼扬已对约旦哈希姆王国进行工作访问。据亚美尼亚通讯社报道，亚美尼亚政府发布了这一消息。约旦司法国务部长南希.纳姆鲁卡在安曼国际机场迎接了亚美尼亚总理。总理将于12月7日参加“战争条件下的人道主义”高级别国际会议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F07%2FYnFRoA9SZZi0EmLu7qsQOi04kKAPJ8tce1XoNpL3.webp&q=75" alt="尼科尔.帕什尼扬已抵达约旦"></div><p align="center"><em>尼科尔.帕什尼扬已抵达约旦</em></p>
-
-亚美尼亚总理尼科尔.帕什尼扬已对约旦哈希姆王国进行工作访问。
-
-据亚美尼亚通讯社报道，亚美尼亚政府发布了这一消息。
-
-约旦司法国务部长南希.纳姆鲁卡在安曼国际机场迎接了亚美尼亚总理。总理将于12月7日参加“战争条件下的人道主义”高级别国际会议。
-
-> 原文出處：[尼科尔.帕什尼扬已抵达约旦](https://armenpress.am/zh/article/1267548)｜授權：版權屬亞美尼亞通訊社（ARMENPRESS）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 特朗普在与阿利耶夫的会晤中谈及了TRIPP项目
-
-*2026-12-02 11:23*
-
-美国总统唐纳德.特朗普在白宫会见阿塞拜疆总统伊利哈姆.阿利耶夫时提到了“特朗普国际和平与繁荣之路”（TRIPP）项目。特朗普表示，他事先并不知道这条路线会以他的名字命名。“我与命名这条路决定毫无关系，但他们确实以我的名字命名了一条重要贸易路线。它是最重要的贸易路线之一，也许是世界上最重要、最大的贸易路线，因为它通往俄罗斯和其他地方，”特朗普
-
-特朗普在与阿利耶夫的会晤中谈及了TRIPP项目
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F01%2F0OK8MzgwTg7Vjj7SxG2rO7qWEgdTa3pTY1DDTwUJ.webp&q=75" alt="特朗普在与阿利耶夫的会晤中谈及了TRIPP项目"></div>
-
-美国总统唐纳德.特朗普在白宫会见阿塞拜疆总统伊利哈姆.阿利耶夫时提到了“特朗普国际和平与繁荣之路”（TRIPP）项目。
-
-特朗普表示，他事先并不知道这条路线会以他的名字命名。
-
-“我与命名这条路决定毫无关系，但他们确实以我的名字命名了一条重要贸易路线。它是最重要的贸易路线之一，也许是世界上最重要、最大的贸易路线，因为它通往俄罗斯和其他地方，”特朗普说。
-
-特朗普没有给出完成TRIPP建设的具体时间表，强调没有必要急于求成。
-
-美国总统还谈到了他在解决亚美尼亚-阿塞拜疆冲突中的作用。
-
-“许多人试图解决你们两国之间的冲突。我成功做到了，这对我来说是一种荣幸，”特朗普对阿利耶夫说。
-
-亚美尼亚总理尼科尔.帕什尼扬和特朗普于11月23日发表致辞，宣布TRIPP项目启动。
-
-TRIPP是一个过境和基础设施项目，旨在通过亚美尼亚领土确保区域互联互通，并作为跨里海贸易路线的一部分，连接阿塞拜疆本土与纳希切万自治共和国。
-
-> 原文出處：[特朗普在与阿利耶夫的会晤中谈及了TRIPP项目](https://armenpress.am/zh/article/1267133)｜授權：版權屬亞美尼亞通訊社（ARMENPRESS）所有｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 2025年，大多数返回亚美尼亚的归国者来自俄罗斯
 
 *2026-01-12 13:49｜安娜·齐良*
@@ -844,6 +818,142 @@ TRIPP是一个过境和基础设施项目，旨在通过亚美尼亚领土确保
 
 
 ---
+### 共和国广场上主圣诞树的灯亮了
+
+*2026-12-14 10:26｜哈耶克·曼努基安*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FqrlKC3y8FbNhbOqqYEPG1Exbcfe709QXsBDsOPdh.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FmQE4JFTwxxXmC9a93JPvne3YsClOnyX9dxdJLuDS.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2F28EIzfI9fOrtRFFOYr6ZYA9kKQH1dQ4fc1BemLUZ.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FJGdSpBDlVk6OKcRGXpDz0iXVZ7kqecouukhvDz3A.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FENuGLbGyQAsuIS2SlhsBfW759QDxl4t2XYeULTdZ.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2F8Ilr3KZNoP091keCsSsN79huTG9IXFhOijvUdAgH.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FsnxefUVe7cO7jNCUhC3gfPGYcNbtHmKjIXGf02gH.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FVEiB4in1bZ8SmqIwF9TtB3TMYvhKFkzCwiuIOA5V.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FstJLAX8dfUkXELxZ3WODsWVkPRiMnCo40ShWPkM4.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FIKzTKGSi1PqqOtxS14zd7sXAG4I3VeSxuFWJomjk.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FK6b4gm3ut435XHqxlB0CSZAEUHiOLJW8ZS3MPoJ8.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FOVwnB76shfv7MB4zVIelWaZmZ1NuUCW9ipVhf54S.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FPf1qoWs32OedmJmXs0709TcFbU3hBntfEOBkjJdU.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FimaaOgeaOhDuJOZwCFNZ4pjTclTJVV9oTEUfbPNz.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FPrsuyXfGb4l9uM6iLV7JbieAIpVjIzKxohvL2fzR.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FZtB7gLlhbbkTmyROoxzIt1KwRuoSfZxQcFZDte5F.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FRV8wbLHcGEyzzdJz6LdJkfZU86plhIvmibIwV3kT.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FvxYo4zkU80kS7EXaeevumprN5Rm97ZcJ8Mh0FaxC.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FaEynAlJsilrZd33fQf3Ofqa6v2X5JaQC5IrPEhKa.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FWS4YE1f0lyette2R3sHnzsuAmBAvyn9DF6RVfjFP.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2Ff8tDpcITkc4Ef4qTE95vQsrNYzSq1iNeEskL5rKf.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FG44KhMHSDYQiEEDE0dSWnxpskB9IkZ0YLZB4sHaM.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FJvelCse8XcKWB2YN7S7IXG4BwhLwnZpcFmQY5XJk.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2F9o2rsjmQvvteRcv2scVrUtvbKr6oOtpFFqkvJWeo.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FwEYWBoinpamOisyCZ7jNvIkLRBo77BfRbA29Ln7Q.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2F99UK36obYfGiMlP6y7SxnQC0kmMHVHni0nyxLiqO.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2Fr0ip6TDSfOfS0jk7XdpzL8fmbaWQbcFGI7XnHtMB.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FX5Z6BJOng5fPhD6KMQFaAy48QhvHyw5LsfMSi7BK.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2F3B9tlY6707byKhBmsgFMc9qRwnCy8CjcJkO8HNEa.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FXGB1hcdQHUnRtPTp4cVHkHhdOO0k52SgPq37p3ZC.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FgU30xCOEdFk9OuKFf4ts7Ekuxi8nmT8DQfCCH4FR.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2F5GZDJePc6MYDf5JBvPhH5JWOrnYME3rglBLnEeis.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FDTyqlN9Su18UJXhdKoLa1yWA9GmV84msqOgBTFf3.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FqoNB5eRxHVMA8Y3tFfqTSbj8jTTbhWDPeVSWFxBG.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FcXJMuCpYsw7YU3RWnhCzxBJLTNJKvZ8sra2pFQqb.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FBFiRGxsblw2shYvXhxw6SlmIH09MeejXxq4uvEhf.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FLjPGq6pA7BlTafmNNe0f96OaaDRvTRBtjFlSC3kb.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FWU4LtE5s7pHGkNcXJooQecbqHeZJEyo13PNThgME.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FWFQg4GFwolReY6JdbJ2DiYfDwiXrFwwH577C0xbm.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FxaelaSNVjT0dZzohy3uyASiWVaB0d3npDmLPpF3a.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FlUnKJCCXI9G8Fno0e08Xg2trBuFn1LmGBQd9VT24.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FpPQLbrkyPDXnJNl545IZLyJAzPFYWsyi4m6NcvUZ.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2Fzs3hGlLpLPZGpZ7o71CIqxPqhoEK6iKkcNmlGgsJ.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2Fd2FVFLrGv84L7LjkLwpNTxSvzuinHtZzIQOCV0ZA.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2Fd31HP6q9gUxrgtQfv7cjGvalkXFgC8N3kaTJFFno.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FifebNzjXu94GZbX0RtTvqlNJjgPwhtKHwUc9YUUJ.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FgejFLsMUmN040od792P9BMK5iYhKtYJJ10s17Na6.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FXnvPzKXYzUV7zO8lZrZwVFOeOZEsLrndl48qQeWO.webp&q=60"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FtPildM2ZeOAbwcwzDVfDDR8xwux5vE01Br1zv5A5.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FU6Xt20OEqXp8Tn3WD5B62vwpyurzGsReg0AIvbjr.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FWhTo3F9EibVbtRbqsyUk9o07ezHSID39CTA5wCzw.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FEYSYjRpy1XUklXFEw9ViXBWeiAAd0YPKdeeevzNh.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FyiDolJMTkG0wsWbOeh4ZwfgBlslTmCUgNDBgn2Kn.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FvnTb3qVxAly7GtO8tjDsI5BoRXkSylwObRTbnCdU.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2F8ximjijQCMpMpr4J9JEB5v57ELQUGd3oMIuDePGF.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FmVbTtW7KFrKH9qcIJBzTY9PxT6ZaFy3o0oAhKoxw.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2F7MdhRz7TUzLdx6hpekn3hGrFSixFwPaz2Z5DgvlK.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FD2UDa44rxPAraZH4yOI79TvwZ1QJXS9xHLB4H32D.webp&q=70"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FeB1b6krZ56NhTPISAgnYFVEioNdynY01zJ3VNN6H.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FUWqAWVXb7oNm8SdWvldm6hvSKkUFhxfcYedhZuuf.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FQ0CiSnMmiLUAdyrB6SxWygW4w2Cn2DLk71ebbN7x.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FqgYRltdYg8jei3QmIqpszgUAUyHOMXChmLvwsB7C.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FwaR1YAIsq5u9CqWlGN0Wgmi2rOdlG6saXczcs5lA.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FFAxUZ5tW0OsCejf1KKQIYug44V3Si7jBsQh43YyR.webp&q=75"></div>
+
+> 原文出處：[共和国广场上主圣诞树的灯亮了](https://armenpress.am/zh/article/1268197)｜授權：版權屬亞美尼亞通訊社（ARMENPRESS）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 亚美尼亚总理尼科尔.帕什尼扬与罗马尼亚总统尼库绍尔.丹的一对一会晤
 
 *2026-11-24 13:31｜哈耶克·曼努基安*
@@ -907,106 +1017,6 @@ TRIPP是一个过境和基础设施项目，旨在通过亚美尼亚领土确保
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2Fa9AKKVBQRiyMwZbjfpfYRW4izFyc3msumYmNDz09.webp&q=75"></div>
 
 > 原文出處：[由亚美尼亚总理率领的代表团抵达罗马尼亚](https://armenpress.am/zh/article/1266439)｜授權：版權屬亞美尼亞通訊社（ARMENPRESS）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 2026年塔拉勒王子人类发展国际奖颁奖典礼
-
-*2026-10-29 09:14｜哈耶克·曼努基安*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FFMLYn88Jo6nSdq4faWWL8Blk82GRUN0oQ5awTeuZ.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2F7hvLI5t3oRcR3EsDyfNo2DqJGyTrtwezbEBC7W7M.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FGQwGljR52qfFmv3ITttFdSB6xOYDJ3rcpE6LuLBL.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2F8QxL0IIi82oiZX1GEm4cWnmhGK5bhVXHUOBPycL7.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FbCxZ5q4co90ijxBnwSaOV3XLpyxRauu1ZKhMfQGY.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FlgOPuKGsLQU2yaPjQAY2wwcneo9DfgZyw2ybA1QY.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FTfFyWmen9gYqJ3P4N1zPXn7SNVwlK0fBt0Ldk7NK.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FjZfqaD3vgzFMm37BqHLjdqgUzieMWgdd3zGRm7In.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FMGGk3q8sese2E4gHR7OKsbsIo19zZHDQvoIxGkjp.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FpyJrXcVg6ufpyIbIW676Hdv209v0IojPw3j5Pmx8.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FdCX7jZTrYD6DgmbglWHt6ZnWTed25qgMqWpETxuI.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FtgnmjrGqvQxcdgPol523IZzTETDy34vNSf3COzFM.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FoVc40phxNVCAMgbFz2f8axC76tT3gp60HAyT3fWt.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FVPbtIUhDp0UjWszC7UancW9kPqyhY89sKVdQIfXH.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FHH99l8CacafJTIWZL8AIDTK7HZZG3wzZh9pyUVEw.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FyrDtN6Ymzs78UcQ5ljEt9BdEdFIS9tkmpg7Cmbm6.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FXLef5rAwRZAkwXaZFM3ckQTH8rZkKDhPwp6jGHFs.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FbCGpyvB6DoDDceJ3zMPBr8yLZOqfFh5pijyvZUnY.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FAMAGVaJCAiW4H7qr50OzbUqkcUUdEYa3c0itZrXL.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FkfNY8fUocCFZ35LrBlvRyemIrtoLRa6Hz9lxrs59.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FWg5OeRHiyhqnnx22ZnR1OctzeySg5isYLTdrG0Jw.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FHMze29SNwCQDU6pDz2kvGrmOMNrE3JEJ0b9AW5Xg.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2F8BVIA6PxxC5kpxYtYRsHcOj14FcDeGt9tIzOdS4l.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FVgxBx2mqVM4OV4AXg0SL7CHclXyO7Ci9V3h5RGdy.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2F2nLcCgGQbvhwwsfWqalwUmUUC6vF9LqzkB3Kgeb6.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FzANex03aRNCQjhCUONYu8QPMtZwj7aB3sKpaXPT4.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FM0S3W9ZfUeNgJrOw0iEfXwpspT9OAM2fhw3zFb1i.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FjB51RCdfZFHCLxtg0Vpb6h4iDegAHkH1w37koJXX.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FiHQ7aoMck4MG2FnFKCj0U4n8QrIbIsymFZ3tx7va.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FI8kFowfZdydXeCldRvpg8QaHJoLyAixHkHg4W0pG.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2F4dcgA4xXw4PBc8stUSddF5lvRMdDmY52DRJXQGS6.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2F71uPpR7oIJQtoTmjcquYLohvd3hpwcIzIxb2FQrA.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2Fs1qpETndel5dmVKTz1WGGbSyIw7HqpKeV0Zb0pE0.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FVZmQIywKwcMAJtqSwSV6i8svAM5Bm9343rAa8Nou.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FRg13SFm75ArwAtNfoMmWoBBoGIjs6K06doeisfhZ.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FmjS6jJi4RJUVCwca4E9dx0PVDA0fnVw8mbzs8bqk.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FdbkmYUhwtmWDofa3eTMkVMGyrRVSYfBlzqbMOXFS.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2F1XXyoH9SS9ERpkCCD3DbVMAwcRZtWRpqGIkJDrLn.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FJmSBM0bXbksXRQMTCwUIHeKKg7mr1nY9isSSIBey.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2Fi0UuOW2RZiv8OphUjUWOKZDcAKepyKjRZ9vpg61X.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FAmdhza3DA8LeTXh9g1mSlRAIEsFkrB97H0Ay5bkI.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2F4200zZxkwidhsvaq3mGlQqVbfb1ALVH2Y3jd1we1.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2Fiy2rN67Ju2uMuTffu6u6CIuSnooCZeKGT1NcllPv.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FOpRbNivr2QZsuTdQYvloPjenpgxLOZqVK6RE7h9U.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FDfqlA51hfYbXRg4xB5oKekum46i8Vj7z6aOdoSRW.webp&q=75"></div>
-
-2026年塔拉勒王子人类发展国际奖颁奖典礼
-
-> 原文出處：[2026年塔拉勒王子人类发展国际奖颁奖典礼](https://armenpress.am/zh/article/1264157)｜授權：版權屬亞美尼亞通訊社（ARMENPRESS）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1137,3 +1147,29 @@ Firebird正在发展人工智能工厂的国际网络。其在亚美尼亚的第
 亚美尼亚自2024年2月起冻结了在集安组织的活动参与。总理尼科尔.帕什尼扬表示，集安组织未能履行对亚美尼亚的安全承诺。
 
 > 原文出處：[亚美尼亚冻结成员资格后称重返集安组织已无可能](https://armenpress.am/zh/article/1257697)｜授權：版權屬亞美尼亞通訊社（ARMENPRESS）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 研究表明，女性每周投入44至49小时用于家庭照料，工作时间多于男性
+
+*2026-07-27 13:07｜安娜·齐良*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F07%2F27%2FFI7WdI5QluOG2pbnQfMjYD22VuRaZdvwXMvTSE5e.webp&q=75" alt="研究表明，女性每周投入44至49小时用于家庭照料，工作时间多于男性"></div><p align="center"><em>研究表明，女性每周投入44至49小时用于家庭照料，工作时间多于男性</em></p>
+
+在亚美尼亚，女性每周用于工作的时间多于男性。女性因承担家务劳动，在体力上比男性负担更重。由《亚美尼亚》咨询公司受联合国人口基金亚美尼亚办事处委托、英国资助进行的研究显示，女性平均每周花费15.3小时用于家务劳动，如做饭、打扫、洗衣，并花费8.6小时用于照看子女、老一辈人等。
+
+在“亚美尼亚通讯社”新闻厅举行的记者会上，《亚美尼亚》封闭式股份公司管理咨询部门负责人提格兰·德尔巴希扬在介绍研究结果时表示，这一工作负荷的高峰期落在30至35岁的女性身上，每周达到44至49小时。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F07%2F27%2F27lw811HiqCc1fAdl4wV5DIssobAZPLkUs7Lcy7q.webp&q=75"></div>
+
+“男性平均每周花费3.6小时用于家务劳动，2.2小时用于照料事务，其负担峰值仅在30至40岁之间达到每周8至11小时。研究表明，处于工作年龄段的女性所做的工作量约为男性的4至5倍。这是非货币化的工作，即没有报酬，但女性在从事这类劳动时创造了成果，这一成果非常重要，应当得到重视，”提格兰·德尔巴希扬解释。
+
+提格兰·德尔巴希扬在分析研究结果时指出，女性所做的工作中有78%是无偿劳动。换句话说，这是女性在家中用于照料家庭所付出的工作量占比。实际上，女性所做的工作中仅有22%获得报酬。而就男性而言，约11%的工作为无偿劳动，89%为有偿劳动。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F07%2F27%2FIS5IOubZ7xpxtpZeYNdeUy7uRmYxiJJaTlWq79C3.webp&q=75"></div>
+
+发言者指出，女性在社会中的生产力要高得多，因为她们受教育程度更高。因此，发言者认为，应当为女性提供工作的机会，以免经济失去创造更高附加值的机会。
+
+发言者还强调，问题并不在于女性一定要有正式工作，也不在于家务劳动应当获得报酬，而在具备必要条件和采取差异化策略的情况下，应当让女性和家庭有权选择如何安排工作与家庭照料，这对于国家、经济、雇主和家庭都将具有重要意义。
+
+> 原文出處：[研究表明，女性每周投入44至49小时用于家庭照料，工作时间多于男性](https://armenpress.am/zh/article/1256487)｜授權：版權屬亞美尼亞通訊社（ARMENPRESS）所有｜自動轉載整理，如有出入以原文為準

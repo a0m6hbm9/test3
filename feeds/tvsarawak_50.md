@@ -194,6 +194,30 @@ Pada PRU DUN Sarawak Ke-13, Leonard (SUPP-GPS) berjaya memenangi kerusi DUN N.32
 
 
 ---
+### Kebakaran panel solar surau berjaya dipadamkan penduduk
+
+*2026-12-13 13:58｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-53-1.jpg&q=75"></div>
+
+SIMUNJAN, 13 Dis: Kebakaran melibatkan bateri panel solar di Surau Sabal Jaya di sini, berjaya dipadamkan penduduk kampung sebelum ketibaan pasukan bomba, petang tadi.
+
+Menurut Pusat Gerakan Operasi (PGO) Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak, pihaknya menerima panggilan kecemasan berhubung kejadian itu pada 5.53 petang.
+
+“Pasukan dari Balai Bomba dan Penyelamat (BBP) Serian dengan kekuatan lapan anggota bersama sebuah jentera FRT dan sebuah kenderaan Hilux tiba di lokasi pada 6.37 petang.
+
+“Setibanya di lokasi, pasukan bomba mendapati kebakaran melibatkan bahagian bateri panel solar surau, manakala dinding bangunan turut mengalami kesan bahangan api,” kata kenyataan itu.
+
+Kebakaran bagaimanapun berjaya dipadamkan penduduk menggunakan dua unit alat pemadam api jenis debu kering sebelum ketibaan pasukan bomba.
+
+Pasukan bomba kemudian menjalankan pemeriksaan bagi memastikan keadaan selamat serta tiada tanda-tanda kebakaran berulang.
+
+Operasi berjaya dikawal pada 6.45 petang dan ditamatkan sepenuhnya pada 6.50 petang.-TVS
+
+> 原文出處：[Kebakaran panel solar surau berjaya dipadamkan penduduk](https://www.tvsarawak.my/2026/12/13/kebakaran-panel-solar-surau-berjaya-dipadamkan-penduduk/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Rekod pembangunan Kennedy terus raih kepercayaan penduduk Murum
 
 *2026-12-13 09:54｜Atikah Norman*
@@ -228,55 +252,33 @@ Terdahulu, Kennedy berjaya mempertahankan kerusi DUN N.66 Murum buat penggal ket
 
 
 ---
-### Kebakaran panel solar surau berjaya dipadamkan penduduk
+### Tiada lagi rahsia, Hael Husaini,Dayang Nurfaizah bergelar suami isteri
 
-*2026-12-13 13:58｜TVS*
+*2026-12-13 09:35｜更新：2026-12-13 09:35｜Vivie Emirza*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-53-1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-51-1.jpg&q=75"></div>
 
-SIMUNJAN, 13 Dis: Kebakaran melibatkan bateri panel solar di Surau Sabal Jaya di sini, berjaya dipadamkan penduduk kampung sebelum ketibaan pasukan bomba, petang tadi.
+KUALA LUMPUR, 13 Dis: Selepas sekian lama menjadi teka-teki dalam kalangan peminat, tanda tanya mengenai hubungan dua penyanyi popular tanah air, Dayang Nurfaizah dan Hael Husaini akhirnya terjawab apabila kedua-duanya mengesahkan sudah sah mendirikan rumah tangga.
 
-Menurut Pusat Gerakan Operasi (PGO) Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak, pihaknya menerima panggilan kecemasan berhubung kejadian itu pada 5.53 petang.
+Pengesahan itu dibuat Hael menerusi satu majlis minum petang bersama barisan wartawan hiburan kanan serta penggiat industri muzik tempatan di sebuah hotel di ibu negara, hari ini.
 
-“Pasukan dari Balai Bomba dan Penyelamat (BBP) Serian dengan kekuatan lapan anggota bersama sebuah jentera FRT dan sebuah kenderaan Hilux tiba di lokasi pada 6.37 petang.
+Dalam pengumuman penuh bermakna itu, Hael secara terbuka memperkenalkan Dayang sebagai suri hatinya, sekali gus menamatkan pelbagai spekulasi mengenai hubungan istimewa mereka sebelum ini.
 
-“Setibanya di lokasi, pasukan bomba mendapati kebakaran melibatkan bahagian bateri panel solar surau, manakala dinding bangunan turut mengalami kesan bahangan api,” kata kenyataan itu.
+“Saya, Hael Husaini berbesar hati ingin mengesahkan bahawa saya telah pun berkahwin. Memperkenalkan isteri saya, Dayang Nurfaizah,” katanya.
 
-Kebakaran bagaimanapun berjaya dipadamkan penduduk menggunakan dua unit alat pemadam api jenis debu kering sebelum ketibaan pasukan bomba.
+Tidak terhenti di situ, pelantun lagu Jampi itu turut berkongsi empat keping foto eksklusif bersama Dayang menerusi akaun Instagram rasminya, @haelhusaini, yang memaparkan detik indah pasangan berkenaan dalam persalinan raja sehari.
 
-Pasukan bomba kemudian menjalankan pemeriksaan bagi memastikan keadaan selamat serta tiada tanda-tanda kebakaran berulang.
+Hantaran yang turut menandakan akaun Instagram Dayang, @dayangsayangkamu itu disertakan kapsyen ringkas “Alhamdulillah” bersama emoji hati berwarna putih.
 
-Operasi berjaya dikawal pada 6.45 petang dan ditamatkan sepenuhnya pada 6.50 petang.-TVS
+Lebih manis, perkongsian tersebut turut diiringi lagu H.E.A.L (Happy Ever After Love) nyanyian Hael sendiri sebagai latar muzik, sekali gus menyuntik elemen romantis pada pengumuman berkenaan.
 
-> 原文出處：[Kebakaran panel solar surau berjaya dipadamkan penduduk](https://www.tvsarawak.my/2026/12/13/kebakaran-panel-solar-surau-berjaya-dipadamkan-penduduk/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
+Perkongsian itu pantas mencuri tumpuan warga maya apabila ruangan komen dibanjiri ribuan ucapan tahniah daripada rakan artis serta peminat yang tumpang gembira meraikan penyatuan dua bintang tersohor itu.
 
+Berita perkahwinan tersebut pastinya menjadi antara detik paling manis dalam industri hiburan tempatan, apatah lagi kedua-dua penyanyi berkenaan memiliki kelompok peminat setia yang sekian lama mengikuti perjalanan seni mereka.
 
----
-### Pembinaan kilang pemprosesan durian dicadang di Limbang
+Bagaimanapun, butiran lanjut mengenai tarikh dan lokasi majlis pernikahan pasangan berkenaan masih belum diperincikan-TVS.
 
-*2026-12-13 10:12｜Yazid Ibrahim*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/pakcik-ijo-.png?w=800&ssl=1&quality=75"></div>
-
-LIMBANG, 13 Dis: Pembinaan kilang pemprosesan durian dicadang diwujudkan di Limbang bagi menangani isu lambakan hasil ketika musim durian, selain meningkatkan nilai tambah produk pertanian tempatan.
-
-Ketua Kampung Tanjung Darat, Hary Tayang berkata, cadangan itu diharap dapat diberi perhatian di bawah kepimpinan Ahli Dewan Undangan Negeri (ADUN) Batu Danau, Datu Jack Liam yang baharu dipilih pada Pilihan Raya Umum (PRU) Dewan Undangan DUN Sarawak Ke-13.
-
-Menurutnya, pembangunan industri hiliran durian mampu memberi manfaat kepada pekebun tempatan, khususnya ketika berlaku lambakan hasil yang menyebabkan harga buah segar merosot.
-
-“Kalau ada kilang, durian boleh diproses menjadi produk seperti aiskrim. Jadi, hasil itu bukan hanya dijual sebagai buah segar, tetapi boleh diproses dan diberi nilai tambah.
-
-“Sekarang apabila musim durian dan berlaku lambakan, harga boleh jatuh sehingga sekitar RM1 sekilogram. Jadi, kita harap ada kemudahan pemprosesan supaya hasil penduduk tidak terbuang,” katanya.
-
-Beliau berkata, kemudahan berkenaan juga berpotensi membuka peluang pekerjaan serta sumber pendapatan baharu kepada penduduk setempat.
-
-Hary berkata, industri pemprosesan durian boleh menjadi antara usaha memperkukuh sektor pertanian dan ekonomi komuniti di Limbang, selain mengurangkan kebergantungan kepada jualan buah segar semata-mata.
-
-Katanya, kewujudan kilang tempatan turut berpotensi menghasilkan pelbagai produk hiliran untuk dipasarkan ke luar Limbang, termasuk ke pasaran negara jiran.
-
-“Kita berharap dengan wakil rakyat yang baharu ini, perkara seperti ini dapat diteruskan dan diberi perhatian kerana manfaatnya bukan untuk satu kampung sahaja, tetapi boleh memberi kesan kepada komuniti di seluruh Limbang,” katanya. -TVS
-
-> 原文出處：[Pembinaan kilang pemprosesan durian dicadang di Limbang](https://www.tvsarawak.my/2026/12/13/pembinaan-kilang-pemprosesan-durian-dicadang-di-limbang/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Tiada lagi rahsia, Hael Husaini,Dayang Nurfaizah bergelar suami isteri](https://www.tvsarawak.my/2026/12/13/tiada-lagi-rahsia-hael-husainidayang-nurfaizah-bergelar-suami-isteri/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -418,33 +420,31 @@ Katanya, kewujudan kilang tempatan turut berpotensi menghasilkan pelbagai produk
 
 
 ---
-### Tiada lagi rahsia, Hael Husaini,Dayang Nurfaizah bergelar suami isteri
+### Pembinaan kilang pemprosesan durian dicadang di Limbang
 
-*2026-12-13 09:35｜更新：2026-12-13 09:35｜Vivie Emirza*
+*2026-12-13 10:12｜Yazid Ibrahim*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-51-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2Fpakcik-ijo-.png&q=75"></div>
 
-KUALA LUMPUR, 13 Dis: Selepas sekian lama menjadi teka-teki dalam kalangan peminat, tanda tanya mengenai hubungan dua penyanyi popular tanah air, Dayang Nurfaizah dan Hael Husaini akhirnya terjawab apabila kedua-duanya mengesahkan sudah sah mendirikan rumah tangga.
+LIMBANG, 13 Dis: Pembinaan kilang pemprosesan durian dicadang diwujudkan di Limbang bagi menangani isu lambakan hasil ketika musim durian, selain meningkatkan nilai tambah produk pertanian tempatan.
 
-Pengesahan itu dibuat Hael menerusi satu majlis minum petang bersama barisan wartawan hiburan kanan serta penggiat industri muzik tempatan di sebuah hotel di ibu negara, hari ini.
+Ketua Kampung Tanjung Darat, Hary Tayang berkata, cadangan itu diharap dapat diberi perhatian di bawah kepimpinan Ahli Dewan Undangan Negeri (ADUN) Batu Danau, Datu Jack Liam yang baharu dipilih pada Pilihan Raya Umum (PRU) Dewan Undangan DUN Sarawak Ke-13.
 
-Dalam pengumuman penuh bermakna itu, Hael secara terbuka memperkenalkan Dayang sebagai suri hatinya, sekali gus menamatkan pelbagai spekulasi mengenai hubungan istimewa mereka sebelum ini.
+Menurutnya, pembangunan industri hiliran durian mampu memberi manfaat kepada pekebun tempatan, khususnya ketika berlaku lambakan hasil yang menyebabkan harga buah segar merosot.
 
-“Saya, Hael Husaini berbesar hati ingin mengesahkan bahawa saya telah pun berkahwin. Memperkenalkan isteri saya, Dayang Nurfaizah,” katanya.
+“Kalau ada kilang, durian boleh diproses menjadi produk seperti aiskrim. Jadi, hasil itu bukan hanya dijual sebagai buah segar, tetapi boleh diproses dan diberi nilai tambah.
 
-Tidak terhenti di situ, pelantun lagu Jampi itu turut berkongsi empat keping foto eksklusif bersama Dayang menerusi akaun Instagram rasminya, @haelhusaini, yang memaparkan detik indah pasangan berkenaan dalam persalinan raja sehari.
+“Sekarang apabila musim durian dan berlaku lambakan, harga boleh jatuh sehingga sekitar RM1 sekilogram. Jadi, kita harap ada kemudahan pemprosesan supaya hasil penduduk tidak terbuang,” katanya.
 
-Hantaran yang turut menandakan akaun Instagram Dayang, @dayangsayangkamu itu disertakan kapsyen ringkas “Alhamdulillah” bersama emoji hati berwarna putih.
+Beliau berkata, kemudahan berkenaan juga berpotensi membuka peluang pekerjaan serta sumber pendapatan baharu kepada penduduk setempat.
 
-Lebih manis, perkongsian tersebut turut diiringi lagu H.E.A.L (Happy Ever After Love) nyanyian Hael sendiri sebagai latar muzik, sekali gus menyuntik elemen romantis pada pengumuman berkenaan.
+Hary berkata, industri pemprosesan durian boleh menjadi antara usaha memperkukuh sektor pertanian dan ekonomi komuniti di Limbang, selain mengurangkan kebergantungan kepada jualan buah segar semata-mata.
 
-Perkongsian itu pantas mencuri tumpuan warga maya apabila ruangan komen dibanjiri ribuan ucapan tahniah daripada rakan artis serta peminat yang tumpang gembira meraikan penyatuan dua bintang tersohor itu.
+Katanya, kewujudan kilang tempatan turut berpotensi menghasilkan pelbagai produk hiliran untuk dipasarkan ke luar Limbang, termasuk ke pasaran negara jiran.
 
-Berita perkahwinan tersebut pastinya menjadi antara detik paling manis dalam industri hiburan tempatan, apatah lagi kedua-dua penyanyi berkenaan memiliki kelompok peminat setia yang sekian lama mengikuti perjalanan seni mereka.
+“Kita berharap dengan wakil rakyat yang baharu ini, perkara seperti ini dapat diteruskan dan diberi perhatian kerana manfaatnya bukan untuk satu kampung sahaja, tetapi boleh memberi kesan kepada komuniti di seluruh Limbang,” katanya. -TVS
 
-Bagaimanapun, butiran lanjut mengenai tarikh dan lokasi majlis pernikahan pasangan berkenaan masih belum diperincikan-TVS.
-
-> 原文出處：[Tiada lagi rahsia, Hael Husaini,Dayang Nurfaizah bergelar suami isteri](https://www.tvsarawak.my/2026/12/13/tiada-lagi-rahsia-hael-husainidayang-nurfaizah-bergelar-suami-isteri/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Pembinaan kilang pemprosesan durian dicadang di Limbang](https://www.tvsarawak.my/2026/12/13/pembinaan-kilang-pemprosesan-durian-dicadang-di-limbang/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

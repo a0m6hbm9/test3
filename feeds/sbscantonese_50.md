@@ -1,8 +1,18 @@
+### 【邦迪恐襲一周年】港人親歷者：聽到聲響仍「嚇一嚇」 感治安轉差
+
+*2026-12-14 17:19*
+
+雪梨邦迪海灘恐襲一周年，有案發時曾身在現場的港人，分享這一年來的感受。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[【邦迪恐襲一周年】港人親歷者：聽到聲響仍「嚇一嚇」 感治安轉差](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/one-year-after-hong-kong-witness-escaping-bondi-beach-terror-attack/ca6y4nl3h)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 【光影會客室】藝人劉佩玥及鄭家聲訪澳 如有三日假期如何安排？
 
 *2026-12-14 16:18*
 
-香港藝人劉佩玥 (Moon) 及鄭家聲 (Nelson) 早前來到雪梨出席活動，與本地華人見面。 #sbsaudiopodcast #sbscantonese #cantonese
+香港藝人劉佩玥 (Moon) 及鄭家聲 (Nelson) 早前來到雪梨出席活動，與本地華人見面，並接受 SBS 廣東話訪問。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[【光影會客室】藝人劉佩玥及鄭家聲訪澳 如有三日假期如何安排？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/now-showing-moon-nelson/vcqjtlenb)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -485,13 +495,3 @@ Practise speaking the dialogue from episode #124 Talking about accessibility - �
 全球武裝衝突增加及國防開支上升，全球最大型軍火製造商的總收入創下歷史新高。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[全球軍費開支飆升創歷史新高 百大軍火商完整排名](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/global-military-spend-europeans-lead-increase/4av2gx73t)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 高息加劇3%壓力測試重擔 按揭人士困「房貸監獄」
-
-*2026-12-08 13:06*
-
-信用評分滿分仍遭銀行拒批？基準利率維持在 18 年高位，澳洲按揭壓力測試規定是否需要重新檢討，備受關注。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[高息加劇3%壓力測試重擔 按揭人士困「房貸監獄」](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/mortgage-prison-08-12-2026/ddy6qediy)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準

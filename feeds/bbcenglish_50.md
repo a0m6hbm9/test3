@@ -2,7 +2,7 @@
 
 *2026-12-14 06:00*
 
-In an exclusive interview with BBC Newsnight, Joanne Young says she previously thought her 20-year marriage had been "happy".
+In an exclusive interview with BBC Newsnight, Joanne Young, who was also raped by her husband, says she previously thought her 20-year marriage had been "happy".
 
 > 原文出處：[Woman raped by strangers after husband drugged her, tells BBC it could happen to anyone](https://www.bbc.co.uk/news/articles/c3grek95n90xo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -15,16 +15,6 @@ In an exclusive interview with BBC Newsnight, Joanne Young says she previously t
 The mother tells BBC Newsnight she never suspected her husband's sexual abuse, and that what happened to her "could happen to anybody".
 
 > 原文出處：[Watch Joanne Young in BBC interview: 'I could have died'](https://www.bbc.co.uk/news/videos/c6x2ern0j8r9o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Burnham will call out Putin if he joins G20 via video
-
-*2026-12-14 01:18*
-
-The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.
-
-> 原文出處：[Burnham will call out Putin if he joins G20 via video](https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -68,6 +58,16 @@ Some Europeans dream of not relying on the US to reach the stars - but that come
 
 
 ---
+### China earthquake kills 61 as rescuers search for survivors in freezing weather
+
+*2026-12-14 05:33*
+
+Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.
+
+> 原文出處：[China earthquake kills 61 as rescuers search for survivors in freezing weather](https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Kane wins BBC Sports Personality of the Year 2026
 
 *2026-12-13 19:42*
@@ -98,13 +98,13 @@ Temperatures could reach 17C this week with exceptionally mild air from the sub-
 
 
 ---
-### Israel's new foreign minister says suffering of Gazans is 'human tragedy'
+### 'There's no stigma in asking': How to split the cost of Christmas dinner without falling out
 
-*2026-12-13 18:45*
+*2026-12-14 00:01*
 
-In his first major speech, Yair Lapid says the plight of Palestinians in the Strip "contributed nothing to Israel's security".
+Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.
 
-> 原文出處：[Israel's new foreign minister says suffering of Gazans is 'human tragedy'](https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：['There's no stigma in asking': How to split the cost of Christmas dinner without falling out](https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -118,19 +118,9 @@ Australia's image of itself - a harmonious, safe nation - remains shattered by t
 
 
 ---
-### 'There's no stigma in asking': How to split the cost of Christmas dinner without falling out
-
-*2026-12-14 00:01*
-
-Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.
-
-> 原文出處：['There's no stigma in asking': How to split the cost of Christmas dinner without falling out](https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### The Papers: 'I will call out Putin' and 'Kane hits target'
 
-*2026-12-14 02:32*
+*2026-12-14 06:30*
 
 G20 summit tensions and Harry Kane's top sports honour make headlines in Monday's papers.
 
@@ -158,23 +148,23 @@ Find out who was honoured at the BBC Sports Personality of the Year 2026 awards 
 
 
 ---
-### Pride and Prejudice fans fired-up over 'feminist' scene - how far is too far when reinventing a classic?
+### Israel's new foreign minister says suffering of Gazans is 'human tragedy'
 
-*2026-12-13 02:21*
+*2026-12-13 18:45*
 
-"Wrong, wrong, wrong," says one Austen biographer, as the new series faces backlash for rewriting some of the characters.
+In his first major speech, Yair Lapid says the plight of Palestinians in the Strip "contributed nothing to Israel's security".
 
-> 原文出處：[Pride and Prejudice fans fired-up over 'feminist' scene - how far is too far when reinventing a classic?](https://www.bbc.co.uk/news/articles/cmr4gpre6pxxo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Israel's new foreign minister says suffering of Gazans is 'human tragedy'](https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
-### Cocaine has never been cheaper, purer, more available - or more deadly
+### Customers pay thousands for garden rooms that were never built
 
-*2026-12-13 01:08*
+*2026-12-14 06:09*
 
-Cocaine deaths now outstrip those related to heroin, with drug charities warning people are underestimating the risks.
+Fifteen people tell a BBC investigation they've paid thousands for garden rooms that haven't been built.
 
-> 原文出處：[Cocaine has never been cheaper, purer, more available - or more deadly](https://www.bbc.co.uk/news/articles/cqde1jzkkw5wo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Customers pay thousands for garden rooms that were never built](https://www.bbc.co.uk/news/articles/c60mdpy3w939o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -188,13 +178,23 @@ The comedians starred in the successful Monty Python troupe, but in recent years
 
 
 ---
-### Serbia explosion death toll rises to 14 as thousands still displaced
+### Burnham rejects claims his Man City dealings look 'dodgy'
 
-*2026-12-13 20:59*
+*2026-12-13 21:00*
 
-The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.
+The PM says he has acted with "full transparency" in declaring the events he attended during his time as Mayor of Greater Manchester.
 
-> 原文出處：[Serbia explosion death toll rises to 14 as thousands still displaced](https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Burnham rejects claims his Man City dealings look 'dodgy'](https://www.bbc.co.uk/news/articles/cry86zpj7vy5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Nigeria ranks world's second-deadliest conflict zone after Ukraine
+
+*2026-12-14 06:38*
+
+Violence has also raised concerns ahead of the January 2027 presidential election.
+
+> 原文出處：[Nigeria ranks world's second-deadliest conflict zone after Ukraine](https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -208,23 +208,13 @@ Prime Minister Mark Carney said Martin "was devoted to his country and leaves an
 
 
 ---
-### Archbishop of Westminster Richard Moth to become Cardinal
+### Serbia explosion death toll rises to 14 as thousands still displaced
 
-*2026-12-13 16:14*
+*2026-12-13 20:59*
 
-Richard Moth will be one of seven new cardinals spanning Europe, Africa and the US appointed by Pope Leo.
+The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.
 
-> 原文出處：[Archbishop of Westminster Richard Moth to become Cardinal](https://www.bbc.co.uk/news/articles/cmx20zd9qxzlo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### TV actor Lee Majors dies aged 87
-
-*2026-12-13 16:43*
-
-Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.
-
-> 原文出處：[TV actor Lee Majors dies aged 87](https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Serbia explosion death toll rises to 14 as thousands still displaced](https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -298,16 +288,6 @@ Match of the Day pundit Danny Murphy explains why he is confident Aston Villa's 
 
 
 ---
-### Title feels like a formality for Arsenal side yet to hit top gear
-
-*2026-12-13 18:24*
-
-Why does Arsenal's Premier League title defence increasingly feel like a formality, despite the Gunners failing to hit top gear so far?
-
-> 原文出處：[Title feels like a formality for Arsenal side yet to hit top gear](https://www.bbc.co.uk/sport/football/articles/cmqlqwd3lp3go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### England's Fitzpatrick and Woad win Grant Thornton Invitational
 
 *2026-12-13 22:33*
@@ -315,6 +295,16 @@ Why does Arsenal's Premier League title defence increasingly feel like a formali
 English pair Alex Fitzpatrick and Lottie Woad finish 28 under to win the 2026 Grant Thornton Invitational.
 
 > 原文出處：[England's Fitzpatrick and Woad win Grant Thornton Invitational](https://www.bbc.co.uk/sport/golf/articles/c8dx15nd75zko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 'Brain team & the professor' - how Hull City are defying the odds
+
+*2026-12-14 06:41*
+
+As Hull City prepare to host Tottenham on Monday, BBC Sport looks at how the Tigers have defied the odds since winning promotion to the Premier League.
+
+> 原文出處：['Brain team & the professor' - how Hull City are defying the odds](https://www.bbc.co.uk/sport/football/articles/cvkg50wd413ko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

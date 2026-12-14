@@ -1,3 +1,19 @@
+### Japan's Diet passes bill to cut consumption tax on food | NHK WORLD-JAPAN News
+
+*2026-12-14 14:23*
+
+Japan's Diet has passed a bill to cut the consumption tax on food. The rate will be 1 percent for two years from next April.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261214de91250_E0000272208_L.jpg&q=75"></div>
+
+Japan's Diet passes bill to cut consumption tax on food
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+> 原文出處：[Japan's Diet passes bill to cut consumption tax on food | NHK WORLD-JAPAN News](https://www3.nhk.or.jp/nhkworld/news/20261214de91250/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### BOJ: AI demand boosts sentiment at big manufacturers | NHK WORLD-JAPAN News
 
 *2026-12-14 12:27*
@@ -160,6 +176,28 @@ Earlier, Trump said he had held telephone talks with Putin and announced that th
 
 
 ---
+### ANA suspends mileage services over unauthorized access | NHK WORLD-JAPAN News
+
+*2026-12-13 17:13*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261213de90823_E0000270168_L.jpg&q=75"></div>
+
+All Nippon Airways has suspended some services for members of its mileage program after detecting what it described as unauthorized access attempts targeting parts of its systems on Saturday.
+
+As a result, online check-in and mileage crediting through members' accounts at the time of booking or boarding are currently unavailable. The airline said, however, that flight operation systems have not been affected.
+
+ANA is advising passengers to use airport check-in kiosks or other available methods to complete the boarding process. As of Sunday morning, it said there had been no major flight delays or cancellations linked to the issue.
+
+The company is investigating whether personal information belonging to mileage program members or other data may have been compromised. It added that it remains unclear when the affected services will be fully restored.
+
+ANA and other airlines experienced cancellations and delays on Wednesday due to system failures. ANA says that involved other systems than those affected in the latest incident.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+> 原文出處：[ANA suspends mileage services over unauthorized access | NHK WORLD-JAPAN News](https://www3.nhk.or.jp/nhkworld/news/20261213de90823/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Japan PM Takaichi leaves for US to attend G20 summit | NHK WORLD-JAPAN News
 
 *2026-12-13 22:27*
@@ -192,25 +230,29 @@ Takaichi is also hoping to exchange opinions with US President Donald Trump duri
 
 
 ---
-### ANA suspends mileage services over unauthorized access | NHK WORLD-JAPAN News
+### Rare grouses in Japan molt into pure white winter plumage | NHK WORLD-JAPAN News
 
-*2026-12-13 17:13*
+*2026-12-13 15:29*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261213de90823_E0000270168_L.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261213de90807_E0000270165_L.jpg&q=75"></div>
 
-All Nippon Airways has suspended some services for members of its mileage program after detecting what it described as unauthorized access attempts targeting parts of its systems on Saturday.
+Rare snow grouses have molted into their pure white winter plumage at a zoo in Toyama City, central Japan.
 
-As a result, online check-in and mileage crediting through members' accounts at the time of booking or boarding are currently unavailable. The airline said, however, that flight operation systems have not been affected.
+The Toyama City Family Park is working on breeding and rearing Japanese rock ptarmigans, a Special Natural Monument of Japan. Some of the birds, primarily young ones hatched at the zoo in July, are now on public display.
 
-ANA is advising passengers to use airport check-in kiosks or other available methods to complete the boarding process. As of Sunday morning, it said there had been no major flight delays or cancellations linked to the issue.
+The natural habitat of the species is high mountains like Japan's Northern Alps. The birds' plumage turns wintry white as daylight hours grow shorter. This helps them blend into the snowy landscape and become harder for predators to find.
 
-The company is investigating whether personal information belonging to mileage program members or other data may have been compromised. It added that it remains unclear when the affected services will be fully restored.
+As winter nears, the zoo reduces the amount of time the lights are on in the breeding space to recreate the natural environment.
 
-ANA and other airlines experienced cancellations and delays on Wednesday due to system failures. ANA says that involved other systems than those affected in the latest incident.
+Male and female birds have different colored winter feathers on their faces. The zoo found that five were male and one was female among the six birds that hatched this summer.
+
+The zoo says visitors will be able to see the birds in their winter finery until around February. After that, they gradually molt into black and brown summer plumage.
+
+Akiba Yuki of the park said a zoo is the best place to see pure white ptarmigans. She said she would like visitors to check out the white feathers covering the birds right down to their toes, and notice the differences between male and female specimens.
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
-> 原文出處：[ANA suspends mileage services over unauthorized access | NHK WORLD-JAPAN News](https://www3.nhk.or.jp/nhkworld/news/20261213de90823/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Rare grouses in Japan molt into pure white winter plumage | NHK WORLD-JAPAN News](https://www3.nhk.or.jp/nhkworld/news/20261213de90807/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -235,32 +277,6 @@ China's Foreign Ministry likewise condemned the move, saying it clearly exceeds 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 > 原文出處：[N.Korea calls Japan missile sites 'targets' | NHK WORLD-JAPAN News](https://www3.nhk.or.jp/nhkworld/news/20261213de90943/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Rare grouses in Japan molt into pure white winter plumage | NHK WORLD-JAPAN News
-
-*2026-12-13 15:29*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261213de90807_E0000270165_L.jpg&q=75"></div>
-
-Rare snow grouses have molted into their pure white winter plumage at a zoo in Toyama City, central Japan.
-
-The Toyama City Family Park is working on breeding and rearing Japanese rock ptarmigans, a Special Natural Monument of Japan. Some of the birds, primarily young ones hatched at the zoo in July, are now on public display.
-
-The natural habitat of the species is high mountains like Japan's Northern Alps. The birds' plumage turns wintry white as daylight hours grow shorter. This helps them blend into the snowy landscape and become harder for predators to find.
-
-As winter nears, the zoo reduces the amount of time the lights are on in the breeding space to recreate the natural environment.
-
-Male and female birds have different colored winter feathers on their faces. The zoo found that five were male and one was female among the six birds that hatched this summer.
-
-The zoo says visitors will be able to see the birds in their winter finery until around February. After that, they gradually molt into black and brown summer plumage.
-
-Akiba Yuki of the park said a zoo is the best place to see pure white ptarmigans. She said she would like visitors to check out the white feathers covering the birds right down to their toes, and notice the differences between male and female specimens.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-> 原文出處：[Rare grouses in Japan molt into pure white winter plumage | NHK WORLD-JAPAN News](https://www3.nhk.or.jp/nhkworld/news/20261213de90807/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -295,28 +311,6 @@ Zoo officials say the floral tribute stand will remain in place for the time bei
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 > 原文出處：[Many visit zoo to mourn death of popular monkey Punch | NHK WORLD-JAPAN News](https://www3.nhk.or.jp/nhkworld/news/20261212de90711/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Trump reportedly urges Zelenskyy to visit Moscow | NHK WORLD-JAPAN News
-
-*2026-12-13 13:39*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261213de90763_E0000270119_L.jpg&q=75"></div>
-
-The Financial Times says US President Donald Trump urged Ukrainian President Volodymyr Zelenskyy to visit Moscow for direct negotiations with Russian President Vladimir Putin.
-
-The US and Ukrainian presidents spoke via phone for about 50 minutes on Friday. The British newspaper on Saturday cited Ukrainian and European officials as saying that Trump raised his voice during the phone call, accusing Zelenskyy of obstructing efforts to end the war with Russia.
-
-The Ukrainian official reportedly said Trump pressed Zelenskyy to quickly reach an agreement with Putin, telling him he should "go to Moscow" to negotiate directly with the Russian president.
-
-The report also cited the official as saying that Zelenskyy sought to raise the question of additional Patriot air defense interceptors during the call, but Trump made it clear that Ukraine should not expect further supplies.
-
-When asked by reporters on Saturday about the phone talks, Trump said, "It was a very good tone." He added that he told Zelenskyy: "You got to get the deal done. You got to get it signed, and you got to get it finished."
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-> 原文出處：[Trump reportedly urges Zelenskyy to visit Moscow | NHK WORLD-JAPAN News](https://www3.nhk.or.jp/nhkworld/news/20261213de90763/)｜授權：版權屬日本放送協會（NHK）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

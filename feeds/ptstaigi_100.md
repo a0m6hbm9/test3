@@ -1,12 +1,12 @@
-### 東北季風影響 北部.宜蘭.澎湖.金馬地區天氣涼冷
+### 教召一改14日、連紲4年 顧立雄：後備戰力威嚇敵人
 
 *2026-12-14｜「公視台語台（Taigi TV）官方網站，提供即時台語新聞直播、優質台語連續劇、卡通及綜藝節目。內建台語新詞辭庫與文化專*
 
-東北季風影響 北部.宜蘭.澎湖.金馬地區天氣涼冷
+教召一改14日、連紲4年 顧立雄：後備戰力威嚇敵人
 
 html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-html40/loose.dtd"
 
-今仔日受著東北季風的影響，北部、宜蘭佮澎湖、金門、馬祖有較涼，毋過中南部佮花東就較無啥影響。氣象署講這禮拜有兩波冷空氣，第二波是佇拜六，有可能是冷氣團的等級，時到全臺灣會明顯反冷，各地佮前一工可能會差甲10度，低溫可能才14度爾爾。
+臺灣軍人教召明（2027）年起1冬1改、去14日，連續教召4年。國防部長顧立雄強調，「後備戰力」誠關鍵，固定編組，敵人才袂烏白亂來。啊若後備軍人因為教召、生活受著影響的問題，伊也承諾會檢討精進，研議補償制度。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FgnZehvQKbqKhL5xeaM6H-small.png&q=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
 
@@ -20,7 +20,61 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
-> 原文出處：[東北季風影響 北部.宜蘭.澎湖.金馬地區天氣涼冷](https://www.taigitv.org.tw/news/32580)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[教召一改14日、連紲4年 顧立雄：後備戰力威嚇敵人](https://www.taigitv.org.tw/news/32581)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 習近平去美國參加G20峰會 澤倫斯基無受邀請引起批評
+
+*2026-12-14｜「公視台語台（Taigi TV）官方網站，提供即時台語新聞直播、優質台語連續劇、卡通及綜藝節目。內建台語新詞辭庫與文化專*
+
+習近平去美國參加G20峰會 澤倫斯基無受邀請引起批評
+
+html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-html40/loose.dtd"
+
+2026年G20峰會佇美國邁阿密舉辦，包括中國在內的濟國領袖攏已經陸續到位，這也會是美國總統川普佮習近平今年第四改見面，外界關注美中貿易停戰佮輝達風波等爭議。露西亞總統蒲亭聽講會用視訊參加，顛倒是烏克蘭總統澤倫斯基無受著邀請，引起批評。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FgnZehvQKbqKhL5xeaM6H-small.png&q=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
+
+靜宜大學海報設計賽 若像有AI作品著獎惹議
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FYgM9Sz2gZ4ofzOiE3PJ8-small.png&q=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
+
+臺南高雄出現「火燒雲」 專家：反射日頭光所致
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FGTKzaX1R8M8bFO22NB1T-small.png&q=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
+
+84歲小妹刣死91歲阿姊 臺南國民法官判4年
+
+> 原文出處：[習近平去美國參加G20峰會 澤倫斯基無受邀請引起批評](https://www.taigitv.org.tw/news/32582)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 東北季風影響、北部涼冷 拜六全臺轉冷、低溫賰14度
+
+*2026-12-14｜「公視台語台（Taigi TV）官方網站，提供即時台語新聞直播、優質台語連續劇、卡通及綜藝節目。內建台語新詞辭庫與文化專*
+
+東北季風影響、北部涼冷 拜六全臺轉冷、低溫賰14度
+
+html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-html40/loose.dtd"
+
+12/14（一）受著東北季風的影響，北部、宜蘭佮澎湖、金門、馬祖有較涼，毋過中南部佮花東就較無啥影響。
+
+氣象署講，這禮拜有兩波冷空氣，第二波是佇12/19（六），可能是冷氣團的等級，到時全臺灣會明顯反冷，各地佮前一工可能會差甲10度，低溫可能才14度爾爾。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FgnZehvQKbqKhL5xeaM6H-small.png&q=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
+
+靜宜大學海報設計賽 若像有AI作品著獎惹議
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FYgM9Sz2gZ4ofzOiE3PJ8-small.png&q=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
+
+臺南高雄出現「火燒雲」 專家：反射日頭光所致
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FGTKzaX1R8M8bFO22NB1T-small.png&q=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
+
+84歲小妹刣死91歲阿姊 臺南國民法官判4年
+
+> 原文出處：[東北季風影響、北部涼冷 拜六全臺轉冷、低溫賰14度](https://www.taigitv.org.tw/news/32580)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -99,58 +153,6 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
 > 原文出處：[臺北車頭查埔人食酒起花 佮過路人冤家衝突](https://www.taigitv.org.tw/news/32577)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 教召連4年.一改14日 顧立雄:後備戰力嚇敵人
-
-*2026-12-14｜「公視台語台（Taigi TV）官方網站，提供即時台語新聞直播、優質台語連續劇、卡通及綜藝節目。內建台語新詞辭庫與文化專*
-
-教召連4年.一改14日 顧立雄:後備戰力嚇敵人
-
-html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-html40/loose.dtd"
-
-臺灣軍人教召明年開始一冬一改，愛去14日、連紲教召4冬。國防部長顧立雄強調「後備戰力」誠關鍵，著固定編組敵人才袂烏白亂來；抑若後備軍人因為教召受著影響的問題，伊也承諾會檢討精進、研議補償制度。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FgnZehvQKbqKhL5xeaM6H-small.png&q=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
-
-靜宜大學海報設計賽 若像有AI作品著獎惹議
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FYgM9Sz2gZ4ofzOiE3PJ8-small.png&q=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
-
-臺南高雄出現「火燒雲」 專家：反射日頭光所致
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FGTKzaX1R8M8bFO22NB1T-small.png&q=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
-
-84歲小妹刣死91歲阿姊 臺南國民法官判4年
-
-> 原文出處：[教召連4年.一改14日 顧立雄:後備戰力嚇敵人](https://www.taigitv.org.tw/news/32581)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### G20開辦 各國領袖會齊.川習今年第4改見面
-
-*2026-12-14｜「公視台語台（Taigi TV）官方網站，提供即時台語新聞直播、優質台語連續劇、卡通及綜藝節目。內建台語新詞辭庫與文化專*
-
-G20開辦 各國領袖會齊.川習今年第4改見面
-
-html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-html40/loose.dtd"
-
-2026年G20峰會佇美國邁阿密舉辦，包括中國在內的濟國領袖攏已經陸續到位，這也會是美國總統川普佮習近平今年第四改見面，外界關注美中貿易停戰佮輝達風波等爭議。抑若露西亞總統蒲亭聽講會用視訊參加，顛倒是烏克蘭總統澤倫斯基無受著邀請。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FgnZehvQKbqKhL5xeaM6H-small.png&q=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
-
-靜宜大學海報設計賽 若像有AI作品著獎惹議
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FYgM9Sz2gZ4ofzOiE3PJ8-small.png&q=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
-
-臺南高雄出現「火燒雲」 專家：反射日頭光所致
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FGTKzaX1R8M8bFO22NB1T-small.png&q=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
-
-84歲小妹刣死91歲阿姊 臺南國民法官判4年
-
-> 原文出處：[G20開辦 各國領袖會齊.川習今年第4改見面](https://www.taigitv.org.tw/news/32582)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

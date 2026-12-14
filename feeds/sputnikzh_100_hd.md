@@ -14,7 +14,7 @@ https://sputniknews.cn/20261214/1074642451.html
 
 2026-12-14T14:09+0800
 
-https://cdn.sputniknews.cn/img/07ea/0c/0e/1074647280_2:0:1264:710_1920x0_80_0_0_abad55ab5a50d7c1879876b6eea3ef06.png.webp
+https://cdn.sputniknews.cn/img/07ea/0c/0e/1074647280_2:0:1264:710_1920x0_80_0_0_d5131bca4fa04e16043a30e94bbdf7bd.png
 
 早些时候报道称，会宁5.8级地震已造成14人遇难，66人受伤。地震发生后，正在美国出席二十国集团领导人第二十一次峰会的中共中央总书记、国家主席、中央军委主席习近平立即作出重要指示指出，要全力做好人员搜救、伤员救治等工作，最大限度减少人员伤亡。密切监测震情和天气变化，防范发生次生灾害。抓紧调拨抢险救援物资，妥善安置受灾群众，确保群众温暖过冬。中共中央政治局常委、国务院总理李强作出批示指出，要抓紧全面排查受灾情况，组织协调力量全力开展人员搜救和伤员救治，尽最大努力减少伤亡，并注意加强监测预警和科学施救，严防余震等次生灾害。当前正值冬季，要妥善做好受灾群众转移安置，千方百计保障灾区群众基本生活和温暖过冬。另据中国红十字会微信公号，中国红十字会总会启动三级响应，紧急向受灾地区调拨赈济家庭包、取暖炉、棉帐篷、折叠床、棉被、卫生包、应急厕所等救灾物资3500件（套），并派出工作组赴灾区指导受灾地区红十字会协助做好群众转移安置和生活保障工作。12月14日5时13分，甘肃省白银市会宁县发生5.8级地震，震源深度10千米。多位目击者称，地震已造成房屋倒塌、受损，部分人员被困。地震发生后，甘肃省抗震救灾指挥部立即启动抗震救灾三级应急响应。
 
@@ -24,11 +24,11 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07ea/0c/0e/1074647280_159:0:1106:710_1920x0_80_0_0_7fe7f62b01511cb934d42bcf3c1f92af.png.webp
+https://cdn.sputniknews.cn/img/07ea/0c/0e/1074647280_159:0:1106:710_1920x0_80_0_0_56e5b436f5fef09f9fc7e7da38aae180.png
 
 © 照片 : © Jiang Feibo/China News Service/VCG
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/0e/1074647280_2:0:1264:710_1920x0_80_0_0_abad55ab5a50d7c1879876b6eea3ef06.png.webp?w=1200&ssl=1&quality=75" alt="中国甘肃5.8级地震已致甘肃61人遇难、百余人受伤 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>中国甘肃5.8级地震已致甘肃61人遇难、百余人受伤 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0e%2F1074647280_2%3A0%3A1264%3A710_1920x0_80_0_0_d5131bca4fa04e16043a30e94bbdf7bd.png&q=75" alt="中国甘肃5.8级地震已致甘肃61人遇难、百余人受伤 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>中国甘肃5.8级地震已致甘肃61人遇难、百余人受伤 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 据中国媒体援引甘肃省会宁县、宁夏回族自治区西吉县相关部门消息，甘肃会宁5.8级地震已至甘肃59人遇难、116人受伤，宁夏2人遇难、5人受伤。抢险救援工作正在紧张进行中。
 
@@ -42,7 +42,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/0e/1074647280_159:0:1106:710_1920x0_80_0_
 
 12月14日5时13分，甘肃省白银市会宁县发生5.8级地震，震源深度10千米。多位目击者称，地震已造成房屋倒塌、受损，部分人员被困。地震发生后，甘肃省抗震救灾指挥部立即启动抗震救灾三级应急响应。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101682%2F00%2F1016820099_0%3A399%3A3001%3A1599_1920x0_80_0_0_d72546cdbd5831006367665ecc42a038.jpg.webp&q=75" alt="中国甘肃省地震造成至少14人死亡 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>中国甘肃省地震造成至少14人死亡 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101682%2F00%2F1016820099_0%3A399%3A3001%3A1599_1920x0_80_0_0_669d2c98670ad6564c3f1016793dffdd.jpg&q=75" alt="中国甘肃省地震造成至少14人死亡 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>中国甘肃省地震造成至少14人死亡 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
@@ -202,7 +202,7 @@ https://sputniknews.cn/20261214/1074641486.html
 
 2026-12-14T09:55+0800
 
-https://cdn.sputniknews.cn/img/07ea/0b/12/1074178642_0:143:2759:1695_1920x0_80_0_0_20d937df92fd097cb288e4329edb645c.jpg.webp
+https://cdn.sputniknews.cn/img/07ea/0b/12/1074178642_0:143:2759:1695_1920x0_80_0_0_0d9b8f29ab45a3822af5106a66e22410.jpg
 
 习近平就推动中欧关系发展提出3点主张：一是坚持相互尊重，坚定伙伴定位。中国不是欧洲所面临问题的制造者，而是可以帮助欧洲解决问题、应对挑战的同路人，可以助力欧洲提升经济竞争力、改善民生福祉。中国的发展增强了世界和平稳定力量，符合包括欧盟在内的多方利益。欧盟“去风险”不应该减合作，多元化不应该“去中国化”。二是坚持互利合作，妥处经贸摩擦。经贸合作是中欧关系的压舱石、推进剂，中欧经贸关系的本质是优势互补、互利共赢，贸易不平衡是发展中的问题，正确解决办法应当是向上平衡、向前发展，推动中欧经贸关系健康稳定发展。双方要把经贸摩擦放到合适位置，通过对话协商找到双赢解决方案。中国正在实施“十五五”规划，将持续扩大内需，大力提振消费，扩大对外开放，促进产业升级，中方愿在此过程中同欧方分享发展机遇，实现中欧经贸关系动态平衡。三是坚持多边主义，展现责任担当。面对世界种种乱象，中欧作为全球两大重要力量，应当坚持真正的多边主义，携手应对全球性挑战。中方愿同欧方在发展援助、交通走廊、人工智能等领域开展双边和多边对话合作，推动构建更加公正合理的全球治理体系，为促进世界和平、稳定、繁荣发挥建设性作用。欧方表示，祝贺中国成功举办亚太经合组织领导人非正式会议，发表《深圳展望》。当前国际形势快速变化，欧中有责任共同维护多边主义，携手应对气候变化、生态环境、人工智能安全治理等全球性挑战，为世界注入更多稳定性和可预测性。欧盟高度重视欧中关系，将其摆在优先位置，愿同中方密切对话沟通，推进互利互惠合作，妥处经贸分歧，扩大相互投资，实现可持续发展。双方还就乌克兰危机等交换了意见。
 
@@ -212,11 +212,11 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07ea/0b/12/1074178642_154:0:2605:1838_1920x0_80_0_0_c05c90db077d712da77928f0deac6cdd.jpg.webp
+https://cdn.sputniknews.cn/img/07ea/0b/12/1074178642_154:0:2605:1838_1920x0_80_0_0_e6a1fed152d60a74252c5c4a63c6c831.jpg
 
 © REUTERS Maxim Shemetov
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F12%2F1074178642_0%3A143%3A2759%3A1695_1920x0_80_0_0_20d937df92fd097cb288e4329edb645c.jpg.webp&q=75" alt="习近平 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>习近平 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F12%2F1074178642_0%3A143%3A2759%3A1695_1920x0_80_0_0_0d9b8f29ab45a3822af5106a66e22410.jpg&q=75" alt="习近平 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>习近平 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 当地时间12月13日晚，中国国家主席习近平在迈阿密出席二十国集团峰会期间会见欧洲理事会主席科斯塔和欧盟委员会主席冯德莱恩。习近平指出，中方一贯高度重视中欧关系，对欧政策保持连续性，始终视欧盟为伙伴，支持欧盟战略自主。中欧合作大于竞争、共识大于分歧，一时的困难和矛盾不会阻碍中欧关系向前发展大势。双方要顺应时代潮流和人民期待，加强战略沟通，增进政治互信，拓展务实合作，妥处分歧摩擦，发展更具建设性的中欧全面战略伙伴关系。
 
@@ -228,7 +228,7 @@ https://cdn.sputniknews.cn/img/07ea/0b/12/1074178642_154:0:2605:1838_1920x0_80_0
 
 欧方表示，祝贺中国成功举办亚太经合组织领导人非正式会议，发表《深圳展望》。当前国际形势快速变化，欧中有责任共同维护多边主义，携手应对气候变化、生态环境、人工智能安全治理等全球性挑战，为世界注入更多稳定性和可预测性。高度重视欧中关系，将其摆在优先位置，愿同中方密切对话沟通，推进互利互惠合作，妥处经贸分歧，扩大相互投资，实现可持续发展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F07%2F19%2F1066558679_0%3A44%3A600%3A284_1920x0_80_0_0_a8cd949771fb26c6fa9a2dbeb6fd95fb.jpg.webp&q=75" alt="2025年习近平会见欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩（资料图） - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>2025年习近平会见欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩（资料图） - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F07%2F19%2F1066558679_0%3A44%3A600%3A284_1920x0_80_0_0_c78d6097e6b73e5e6d11e3f5c5d82afa.jpg&q=75" alt="2025年习近平会见欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩（资料图） - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>2025年习近平会见欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩（资料图） - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 习近平会见欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩
 
@@ -1686,7 +1686,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/0a/1074585825_55:0:970:686_1920x0_80_0_0_
 ---
 ### 俄技术集团：苏-75样机近期首飞
 
-*2026-12-14 14:12｜俄罗斯卫星通讯社*
+*2026-12-14 14:12｜更新：2026-12-14 14:52｜俄罗斯卫星通讯社*
 
 LiveInternet counter /LiveInternet
 
@@ -1696,7 +1696,9 @@ https://sputniknews.cn/20261214/1074647651.html
 
 2026-12-14T14:12+0800
 
-https://cdn.sputniknews.cn/img/07e5/0c/14/1035000224_0:158:3079:1890_1920x0_80_0_0_0f8506b1247a4613dd5d8e715819da6b.jpg
+2026-12-14T14:52+0800
+
+https://cdn.sputniknews.cn/img/07e5/0c/14/1035000224_0:158:3079:1890_1920x0_80_0_0_3900cd09cf7403871b419d7b4422bf69.jpg.webp
 
 他指出，苏-75“绝杀”既为俄罗斯订购商研发，也为外国订购商研发。切梅佐夫表示，该战机优势之一是较其他重型战机造价和使用成本更低。 他还说，目前正在制造首个飞行样机和用于静力试验的样机，同时还在进行战机个别系统和装置的台架测试。 2026年中国国际航空航天博览会于12月7日至13日在中国珠海举行。
 
@@ -1706,13 +1708,13 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07e5/0c/14/1035000224_174:0:2905:2048_1920x0_80_0_0_a5da9d3eb58df91e4c5acad5cbd4540f.jpg
+https://cdn.sputniknews.cn/img/07e5/0c/14/1035000224_174:0:2905:2048_1920x0_80_0_0_7b816e7d6d100c52052bb6714fdee505.jpg.webp
 
 俄罗斯, 俄中关系, 战斗机, 珠海国际航空航天博览会, 俄国家技术集团
 
 © Sputnik / Aleksandr Melnikov
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e5/0c/14/1035000224_0:158:3079:1890_1920x0_80_0_0_0f8506b1247a4613dd5d8e715819da6b.jpg?w=1200&ssl=1&quality=75" alt="俄技术集团：苏-75样机近期首飞 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>俄技术集团：苏-75样机近期首飞 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F0c%2F14%2F1035000224_0%3A158%3A3079%3A1890_1920x0_80_0_0_3900cd09cf7403871b419d7b4422bf69.jpg.webp&q=75" alt="俄技术集团：苏-75样机近期首飞 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>俄技术集团：苏-75样机近期首飞 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 俄罗斯卫星通讯社珠海12月14日电 俄罗斯国家技术集团总经理谢尔盖·切梅佐夫向卫星通讯社表示，第五代新型单发战斗机苏-75“绝杀”样机的首飞将在近期举行。
 
@@ -1726,7 +1728,7 @@ https://cdn.sputniknews.cn/img/07e5/0c/14/1035000224_174:0:2905:2048_1920x0_80_0
 
 2026年中国国际航空航天博览会于12月7日至13日在中国珠海举行。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/0b/15/1068499447_0:104:1280:616_1920x0_80_0_0_1ad47d3497060ef5df3fe4848affe0a2.png?w=1200&ssl=1&quality=75" alt="俄罗斯单发五代机苏-75 参数全面曝光 - 俄罗斯卫星通讯社, 1920, 21.11.2025"></div><p align="center"><em>俄罗斯单发五代机苏-75 参数全面曝光 - 俄罗斯卫星通讯社, 1920, 21.11.2025</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F0b%2F15%2F1068499447_0%3A104%3A1280%3A616_1920x0_80_0_0_f6dbab707d8fd10bd46679f283626628.png.webp&q=75" alt="俄罗斯单发五代机苏-75 参数全面曝光 - 俄罗斯卫星通讯社, 1920, 21.11.2025"></div><p align="center"><em>俄罗斯单发五代机苏-75 参数全面曝光 - 俄罗斯卫星通讯社, 1920, 21.11.2025</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
@@ -1774,7 +1776,7 @@ https://cdn.sputniknews.cn/img/102560/74/1025607471_281:0:4725:3333_1920x0_80_0_
 
 © AP Photo / Mark Schiefelbein
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/102560/74/1025607471_0:0:5000:2813_1920x0_80_0_0_426a8c1ce08e7f4cf27a0dbda5f0160e.jpg?w=1200&ssl=1&quality=75" alt="北京俄罗斯文化中心：超300名中国公民参加“金钥匙”全国俄语语言文化知识大赛 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>北京俄罗斯文化中心：超300名中国公民参加“金钥匙”全国俄语语言文化知识大赛 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102560%2F74%2F1025607471_0%3A0%3A5000%3A2813_1920x0_80_0_0_426a8c1ce08e7f4cf27a0dbda5f0160e.jpg&q=75" alt="北京俄罗斯文化中心：超300名中国公民参加“金钥匙”全国俄语语言文化知识大赛 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>北京俄罗斯文化中心：超300名中国公民参加“金钥匙”全国俄语语言文化知识大赛 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
 
 俄罗斯卫星通讯社北京12月13日电 北京俄罗斯文化中心对俄罗斯卫星通讯社表示，315名中国公民参加了“金钥匙”全国俄语语言文化知识大赛。
 
@@ -1784,7 +1786,7 @@ https://cdn.sputniknews.cn/img/102560/74/1025607471_281:0:4725:3333_1920x0_80_0_
 
 北京俄罗斯文化中心发布消息说：“‘金钥匙’大赛再次印证了其作为在华推广俄语和文化领域最重要活动之一的地位，而晚会则成为友谊和跨文化对话的真正庆典。”
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/0c/0f/1068894388_0:410:3070:1638_1920x0_80_0_0_13386ca3570c2f34d1997ec9f204a108.jpg?w=1200&ssl=1&quality=75" alt="В Пекине состоялся финал Всекитайского конкурса русского языка и культуры Золотой ключ - 俄罗斯卫星通讯社, 1920, 15.12.2025"></div><p align="center"><em>В Пекине состоялся финал Всекитайского конкурса русского языка и культуры Золотой ключ - 俄罗斯卫星通讯社, 1920, 15.12.2025</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F0c%2F0f%2F1068894388_0%3A410%3A3070%3A1638_1920x0_80_0_0_13386ca3570c2f34d1997ec9f204a108.jpg&q=75" alt="В Пекине состоялся финал Всекитайского конкурса русского языка и культуры Золотой ключ - 俄罗斯卫星通讯社, 1920, 15.12.2025"></div><p align="center"><em>В Пекине состоялся финал Всекитайского конкурса русского языка и культуры Золотой ключ - 俄罗斯卫星通讯社, 1920, 15.12.2025</em></p>
 
 “金钥匙”全国俄语语言文化知识大赛决赛在京举行
 
@@ -1836,13 +1838,13 @@ https://cdn.sputniknews.cn/img/102870/35/1028703582_62:0:938:657_1920x0_80_0_0_5
 
 俄罗斯国家技术集团总裁谢尔盖·切梅佐夫（资料图片）
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/102870/35/1028703582_0:47:1000:610_1920x0_80_0_0_9eefbf7256f1a30b58b8f77992de52cd.jpg?w=1200&ssl=1&quality=75" alt="俄罗斯国家技术集团总裁谢尔盖·切梅佐夫（资料图片） - 俄罗斯卫星通讯社, 1920, 12.12.2026"></div><p align="center"><em>俄罗斯国家技术集团总裁谢尔盖·切梅佐夫（资料图片） - 俄罗斯卫星通讯社, 1920, 12.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102870%2F35%2F1028703582_0%3A47%3A1000%3A610_1920x0_80_0_0_9eefbf7256f1a30b58b8f77992de52cd.jpg&q=75" alt="俄罗斯国家技术集团总裁谢尔盖·切梅佐夫（资料图片） - 俄罗斯卫星通讯社, 1920, 12.12.2026"></div><p align="center"><em>俄罗斯国家技术集团总裁谢尔盖·切梅佐夫（资料图片） - 俄罗斯卫星通讯社, 1920, 12.12.2026</em></p>
 
 俄罗斯国家技术集团首席执行官谢尔盖·切梅佐夫对俄罗斯卫星通讯社表示，集团旗下企业正在生产数十种无人机并不断扩大生产范围，同时还引入自主控制技术和应用人工智能。
 
 在接受俄罗斯卫星通讯社采访时表示：“俄罗斯国家技术集团生产数十种航空系统的无人机，而且数量还在不断增加。集团旗下企业目前正致力于扩大生产范围，开发自主控制技术和应用人工智能。”切梅佐夫还透露，此次在中国举办的珠海航展上展出了结合了无人机和巡航导弹功能的“丹-T”巡飞弹。此外，在珠海航展上展出的还有苏-57E第五代多用途战斗机、“棋盘”（Checkmate）轻型战术飞机以及可携带各种弹头或航空炸弹的S-71系列无人作战平台的三种无人机。中国国际航空航天博览会于12月7日至13日在中国珠海举行。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/0a/18/1068052610_0:410:3072:1639_1920x0_80_0_0_0261599c80d8caba5941701ec9d48fd8.jpg?w=1200&ssl=1&quality=75" alt="俄罗斯直升机控股公司：扩大在亚太直升机市场的存在 - 俄罗斯卫星通讯社, 1920, 10.12.2026"></div><p align="center"><em>俄罗斯直升机控股公司：扩大在亚太直升机市场的存在 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F0a%2F18%2F1068052610_0%3A410%3A3072%3A1639_1920x0_80_0_0_0261599c80d8caba5941701ec9d48fd8.jpg&q=75" alt="俄罗斯直升机控股公司：扩大在亚太直升机市场的存在 - 俄罗斯卫星通讯社, 1920, 10.12.2026"></div><p align="center"><em>俄罗斯直升机控股公司：扩大在亚太直升机市场的存在 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
 
 俄罗斯直升机控股公司：扩大在亚太直升机市场的存在
 
@@ -2972,6 +2974,66 @@ Commerce Building view from Mall 2
 
 
 ---
+### 美媒：美国多次要求欧洲让泽连斯基听话少发表反俄言论
+
+*2026-12-14 14:57｜俄罗斯卫星通讯社*
+
+LiveInternet counter /LiveInternet
+
+https://sputniknews.cn/20261214/1074648107.html
+
+美媒：美国多次要求欧洲让泽连斯基听话少发表反俄言论
+
+彭博社援引知情人士的话报道称，美国官员私下批评欧洲官员对俄罗斯的一些评论，并多次呼吁他们“约束”泽连斯基在公开场合发表的言论。 2026年12月14日, 俄罗斯卫星通讯社
+
+2026-12-14T14:57+0800
+
+https://cdn.sputniknews.cn/img/07ea/02/19/1069902846_0:67:1200:742_1920x0_80_0_0_8fd34e69a622948152cea4e2cc818bcf.jpg
+
+最近几周，美国加强了外交努力，以解决乌克兰冲突。美国总统特使史蒂夫·威特科夫和贾里德·库什纳与俄罗斯、乌克兰和欧洲国家的代表举行了一系列会晤。俄罗斯总统弗拉基米尔·普京此前曾多次表示，俄罗斯希望通过和平方式尽快结束在乌克兰的敌对行动。尽管莫斯科已做好谈判准备，但普京指出，他没有看到基辅政权有谈判的意愿。
+
+https://sputniknews.cn/20261213/1074635524.html
+
+feedback.cn@sputniknews.com
+
+MIA „Rossiya Segodnya“
+
+https://cdn.sputniknews.cn/img/07ea/02/19/1069902846_95:0:1162:800_1920x0_80_0_0_86f2e12ca6d2e3cef042a40efbea9010.jpg
+
+© AP Photo / Evgeniy Maloletka
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F19%2F1069902846_0%3A67%3A1200%3A742_1920x0_80_0_0_8fd34e69a622948152cea4e2cc818bcf.jpg&q=75" alt="弗拉基米尔·泽连斯基 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>弗拉基米尔·泽连斯基 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+
+彭博社援引知情人士的话报道称，美国官员私下批评欧洲官员对俄罗斯的一些评论，并多次呼吁他们“约束”泽连斯基在公开场合发表的言论。
+
+据彭博社报道：“官员……私下批评了欧洲政客（针对俄罗斯）的一些评论。此外，他们在私下谈话中多次告诫欧洲人，旨在让弗拉基米尔·泽连斯基在公开声明中保持冷静。”
+
+最近几周，美国加强了外交努力，以解决乌克兰冲突。美国总统特使史蒂夫·威特科夫和贾里德·库什纳与俄罗斯、乌克兰和欧洲国家的代表举行了一系列会晤。
+
+俄罗斯总统弗拉基米尔·普京此前曾多次表示，俄罗斯希望通过和平方式尽快结束在乌克兰的敌对行动。尽管莫斯科已做好谈判准备，但普京指出，他没有看到基辅政权有谈判的意愿。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0a%2F13%2F1073679148_0%3A145%3A3071%3A1373_1920x0_80_0_0_8eaee5b938192a810492278537b83ff0.jpg&q=75" alt="泽连斯基 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>泽连斯基 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
+
+媒体：欧洲官员曾力促泽连斯基出席G20峰会 但未能如愿
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+
+© 2026 Sputnik (卫星社) 所有权利均受保护 18+
+
+京公网安备11010502053235号
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fsites%2Fcn%2Fcn-license.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Floader.svg&q=75"></div>
+
+標籤：美国、欧洲、俄罗斯、泽连斯基
+
+> 原文出處：[美媒：美国多次要求欧洲让泽连斯基听话少发表反俄言论](https://sputniknews.cn/20261214/1074648107.html)｜授權：版權屬俄羅斯衛星通訊社（Rossiya Segodnya）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 欧洲议员：马克龙是俄法关系紧张的主要推手
 
 *2026-12-14 11:53｜俄罗斯卫星通讯社*
@@ -2986,7 +3048,7 @@ https://sputniknews.cn/20261214/1074643044.html
 
 2026-12-14T11:53+0800
 
-https://cdn.sputniknews.cn/img/07ea/03/04/1070048516_0:0:3072:1728_1920x0_80_0_0_630ee47079b8495969a8bfc9320855e6.jpg
+https://cdn.sputniknews.cn/img/07ea/03/04/1070048516_0:0:3072:1728_1920x0_80_0_0_55d6ec33eb83fe660637cff6b9d3f244.jpg.webp
 
 此前，互联网上出现马克龙与英国首相伯纳姆的通话记录，两人讨论了拖延谈判进程、将乌克兰冲突延长至2029年的意图，以及夺取加里宁格勒和克里米亚、剥夺俄罗斯通往地中海出海口等问题。 俄罗斯联邦安全会议副主席梅德韦杰夫在评论该通话记录时，将马克龙和伯纳姆的立场称为“动物性的纳粹主义”。俄罗斯外交部发言人扎哈罗娃则将通话记录内容称为“极端的沙文主义”。
 
@@ -2996,11 +3058,11 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07ea/03/04/1070048516_0:0:2732:2048_1920x0_80_0_0_36285c9884097b1603ab69677bba1627.jpg
+https://cdn.sputniknews.cn/img/07ea/03/04/1070048516_0:0:2732:2048_1920x0_80_0_0_883cddffe1a53df17b058d9bd9e0eac3.jpg.webp
 
 国际, 欧洲, 法国, 双边关系, 俄罗斯
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F03%2F04%2F1070048516_0%3A0%3A3072%3A1728_1920x0_80_0_0_630ee47079b8495969a8bfc9320855e6.jpg&q=75" alt="欧洲议员：马克龙是俄法关系紧张的主要推手 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>欧洲议员：马克龙是俄法关系紧张的主要推手 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F03%2F04%2F1070048516_0%3A0%3A3072%3A1728_1920x0_80_0_0_55d6ec33eb83fe660637cff6b9d3f244.jpg.webp&q=75" alt="欧洲议员：马克龙是俄法关系紧张的主要推手 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>欧洲议员：马克龙是俄法关系紧张的主要推手 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 俄罗斯卫星通讯社巴黎12月14日电 法国欧洲议会议员蒂埃里·马里亚尼向卫星通讯社表示，加剧俄法紧张关系的正是法国总统马克龙，其言论日益前后矛盾。
 
@@ -3010,7 +3072,7 @@ https://cdn.sputniknews.cn/img/07ea/03/04/1070048516_0:0:2732:2048_1920x0_80_0_0
 
 俄罗斯联邦安全会议副主席梅德韦杰夫在评论该通话记录时，将马克龙和伯纳姆的立场称为“动物性的纳粹主义”。俄罗斯外交部发言人扎哈罗娃则将通话记录内容称为“极端的沙文主义”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F03%2F1074451611_0%3A32%3A3072%3A1261_1920x0_80_0_0_8654c7f55c37d2bcf87820d6f31c709b.jpg&q=75" alt="俄媒曝马克龙与伯纳姆通话记录，称西方企图将乌克兰冲突拖至2029年 - 俄罗斯卫星通讯社, 1920, 03.12.2026"></div><p align="center"><em>俄媒曝马克龙与伯纳姆通话记录，称西方企图将乌克兰冲突拖至2029年 - 俄罗斯卫星通讯社, 1920, 03.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F03%2F1074451611_0%3A32%3A3072%3A1261_1920x0_80_0_0_7d02cfd0b92137e8fa01af5cbf2e9807.jpg.webp&q=75" alt="俄媒曝马克龙与伯纳姆通话记录，称西方企图将乌克兰冲突拖至2029年 - 俄罗斯卫星通讯社, 1920, 03.12.2026"></div><p align="center"><em>俄媒曝马克龙与伯纳姆通话记录，称西方企图将乌克兰冲突拖至2029年 - 俄罗斯卫星通讯社, 1920, 03.12.2026</em></p>
 
 俄媒曝光马克龙与伯纳姆通话记录，称西方企图将乌克兰冲突拖延至2029年
 
@@ -3342,7 +3404,7 @@ https://sputniknews.cn/20261214/1074638856.html
 
 2026-12-14T05:45+0800
 
-https://cdn.sputniknews.cn/img/07ea/02/12/1069823271_0:83:2990:1765_1920x0_80_0_0_78d20e324df36e28093ec5a0b4989694.jpg.webp
+https://cdn.sputniknews.cn/img/07ea/02/12/1069823271_0:83:2990:1765_1920x0_80_0_0_574c59e38bdc3f8360fd677b6eab1094.jpg
 
 克里沃鲁奇科在接受俄罗斯红星电视台采访时说：“可以说是70%—80%，这正是被无人装备摧毁的比例，但现在也不是什么秘密了，大多数任务正是由无人系统执行的。” 克里沃鲁奇科指出，这一比例不单单是“卢比孔”先进无人技术中心和最高统帅部无人系统第50旅的战果，而是整个无人系统——地面机器人系统、防空系统、无人攻击机和普通无人机的战果。 克里沃鲁奇科明确说：“当然，炮兵和航空兵也作出了贡献，但无人系统当然居首位。”
 
@@ -3352,9 +3414,9 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07ea/02/12/1069823271_41:0:2772:2048_1920x0_80_0_0_74c0f877addcc46c5106e94605daf7ea.jpg.webp
+https://cdn.sputniknews.cn/img/07ea/02/12/1069823271_41:0:2772:2048_1920x0_80_0_0_668104d7f6075e87d60743b08cb2f9cc.jpg
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F12%2F1069823271_0%3A83%3A2990%3A1765_1920x0_80_0_0_78d20e324df36e28093ec5a0b4989694.jpg.webp&q=75" alt="俄罗斯国防部副部长克里沃鲁奇科 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>俄罗斯国防部副部长克里沃鲁奇科 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F12%2F1069823271_0%3A83%3A2990%3A1765_1920x0_80_0_0_574c59e38bdc3f8360fd677b6eab1094.jpg&q=75" alt="俄罗斯国防部副部长克里沃鲁奇科 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>俄罗斯国防部副部长克里沃鲁奇科 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科电 俄罗斯国防部副部长克里沃鲁奇科表示，被摧毁的乌军武器装备中近80%是无人系统部队的战果。
 
@@ -3364,7 +3426,7 @@ https://cdn.sputniknews.cn/img/07ea/02/12/1069823271_41:0:2772:2048_1920x0_80_0_
 
 克里沃鲁奇科明确说：“当然，炮兵和航空兵也作出了贡献，但无人系统当然居首位。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F08%2F06%2F1072669602_0%3A137%3A1024%3A547_1920x0_80_0_0_b7c788637d2609dea9d505047e3abd94.jpg.webp&q=75" alt="专家：乌克兰正遭受对俄系统性失败 - 俄罗斯卫星通讯社, 1920, 06.08.2026"></div><p align="center"><em>专家：乌克兰正遭受对俄系统性失败 - 俄罗斯卫星通讯社, 1920, 06.08.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F08%2F06%2F1072669602_0%3A137%3A1024%3A547_1920x0_80_0_0_c109dbf4e35008c11c3e7e985493e1e5.jpg&q=75" alt="专家：乌克兰正遭受对俄系统性失败 - 俄罗斯卫星通讯社, 1920, 06.08.2026"></div><p align="center"><em>专家：乌克兰正遭受对俄系统性失败 - 俄罗斯卫星通讯社, 1920, 06.08.2026</em></p>
 
 俄专家：乌克兰正遭受对俄作战的系统性失败
 
@@ -3398,7 +3460,7 @@ https://sputniknews.cn/20261214/1074638531.html
 
 2026-12-14T05:10+0800
 
-https://cdn.sputniknews.cn/img/07e8/06/05/1059566410_906:349:3137:1604_1920x0_80_0_0_a15126b9baf58fb0222eaf0016af183a.jpg.webp
+https://cdn.sputniknews.cn/img/07e8/06/05/1059566410_906:349:3137:1604_1920x0_80_0_0_6bdad807ce2ee1e274fcf442da68ad12.jpg
 
 正如俄罗斯外交部此前所言，莫斯科希望借此强调承认全球经济多极现实的必要性，并增强南方国家的发言权。俄罗斯希望峰会成果有助于恢复全球经济体系的完整性，并为重返平等互利的合作模式提供动力。 拉夫罗夫于周日抵达迈阿密。 二十国集团（G20）是一个高级别论坛，主要经济体在此制定应对全球关键金融和经济挑战的共同方案。二十国集团成员国包括俄罗斯、澳大利亚、阿根廷、巴西、英国、德国、印度、印度尼西亚、意大利、加拿大、中国、墨西哥、沙特阿拉伯、美国、土耳其、法国、韩国、南非、日本、欧盟和非洲联盟。
 
@@ -3408,13 +3470,13 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07e8/06/05/1059566410_890:328:3183:2048_1920x0_80_0_0_0710206f1f5f733ec3651909eca5d94c.jpg.webp
+https://cdn.sputniknews.cn/img/07e8/06/05/1059566410_890:328:3183:2048_1920x0_80_0_0_96151dfda85f6e573d092c9f99b0d9ce.jpg
 
 国际, 俄罗斯, 谢尔盖•拉夫罗夫, 峰会
 
 © Sputnik / Asatur Yesayants
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F06%2F05%2F1059566410_906%3A349%3A3137%3A1604_1920x0_80_0_0_a15126b9baf58fb0222eaf0016af183a.jpg.webp&q=75" alt="俄罗斯外长谢尔盖·拉夫罗夫 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>俄罗斯外长谢尔盖·拉夫罗夫 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F06%2F05%2F1059566410_906%3A349%3A3137%3A1604_1920x0_80_0_0_6bdad807ce2ee1e274fcf442da68ad12.jpg&q=75" alt="俄罗斯外长谢尔盖·拉夫罗夫 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>俄罗斯外长谢尔盖·拉夫罗夫 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 俄罗斯卫星通讯社迈阿密电 俄罗斯外长谢尔盖·拉夫罗夫已抵达迈阿密，出席将于12月14日至15日举行的二十国集团（G20）峰会。
 
@@ -3422,7 +3484,7 @@ https://cdn.sputniknews.cn/img/07e8/06/05/1059566410_890:328:3183:2048_1920x0_80
 
 二十国集团（G20）是一个高级别论坛，主要经济体在此制定应对全球关键金融和经济挑战的共同方案。二十国集团成员国包括俄罗斯、澳大利亚、阿根廷、巴西、英国、德国、印度、印度尼西亚、意大利、加拿大、中国、墨西哥、沙特阿拉伯、美国、土耳其、法国、韩国、南非、日本、欧盟和非洲联盟。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F03%2F01%2F1057397672_0%3A307%3A3790%3A1823_1920x0_80_0_0_d5cc0932f6359e586110c4b269b9b815.jpg.webp&q=75" alt="俄外交部 - 俄罗斯卫星通讯社, 1920, 12.12.2026"></div><p align="center"><em>俄外交部 - 俄罗斯卫星通讯社, 1920, 12.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F03%2F01%2F1057397672_0%3A307%3A3790%3A1823_1920x0_80_0_0_a2608e59d2094b275f84c6de8d5cf71c.jpg&q=75" alt="俄外交部 - 俄罗斯卫星通讯社, 1920, 12.12.2026"></div><p align="center"><em>俄外交部 - 俄罗斯卫星通讯社, 1920, 12.12.2026</em></p>
 
 俄外交部：二十国集团峰会或为恢复公平合作提供驱动力
 
@@ -3894,7 +3956,7 @@ https://cdn.sputniknews.cn/img/102921/87/1029218725_140:0:861:541_1920x0_80_0_0_
 
 俄巴什基尔共和国启动经铁路对华供应农产品
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/102921/87/1029218725_20:0:982:541_1920x0_80_0_0_afb6846fd1d2800ec8e67521c75f771a.jpg?w=1200&ssl=1&quality=75" alt="俄巴什基尔共和国启动经铁路对华供应农产品 - 俄罗斯卫星通讯社, 1920, 12.12.2026"></div><p align="center"><em>俄巴什基尔共和国启动经铁路对华供应农产品 - 俄罗斯卫星通讯社, 1920, 12.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102921%2F87%2F1029218725_20%3A0%3A982%3A541_1920x0_80_0_0_afb6846fd1d2800ec8e67521c75f771a.jpg&q=75" alt="俄巴什基尔共和国启动经铁路对华供应农产品 - 俄罗斯卫星通讯社, 1920, 12.12.2026"></div><p align="center"><em>俄巴什基尔共和国启动经铁路对华供应农产品 - 俄罗斯卫星通讯社, 1920, 12.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月11日电 据俄罗斯《生意人报》报道，俄罗斯巴什基尔共和国已启动经南乌拉尔铁路直发对华农产品供应。
 
@@ -3904,7 +3966,7 @@ https://cdn.sputniknews.cn/img/102921/87/1029218725_140:0:861:541_1920x0_80_0_0_
 
 该码头既可处理单个集装箱，也可处理长达76节车厢的集装箱列车。集装箱规格为20英尺和40英尺，最大净重可达40吨。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/07/10/1072345715_0:410:3072:1639_1920x0_80_0_0_66f9aa3f352ee3ef93d437320feb0621.jpg?w=1200&ssl=1&quality=75" alt="中国（黑龙江）— 俄罗斯贸易促进交流会在莫斯科举办 - 俄罗斯卫星通讯社, 1920, 11.12.2026"></div><p align="center"><em>中国（黑龙江）— 俄罗斯贸易促进交流会在莫斯科举办 - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F07%2F10%2F1072345715_0%3A410%3A3072%3A1639_1920x0_80_0_0_66f9aa3f352ee3ef93d437320feb0621.jpg&q=75" alt="中国（黑龙江）— 俄罗斯贸易促进交流会在莫斯科举办 - 俄罗斯卫星通讯社, 1920, 11.12.2026"></div><p align="center"><em>中国（黑龙江）— 俄罗斯贸易促进交流会在莫斯科举办 - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
 
 中国（黑龙江）— 俄罗斯贸易促进交流会在莫斯科举办
 
@@ -3940,7 +4002,7 @@ https://sputniknews.cn/20261211/1074614028.html
 
 2026-12-11T22:40+0800
 
-https://cdn.sputniknews.cn/img/07e8/09/0d/1061554928_0:80:3130:1842_1920x0_80_0_0_892c9473720d77b114b9448dc442db7d.jpg.webp
+https://cdn.sputniknews.cn/img/07e8/09/0d/1061554928_0:80:3130:1842_1920x0_80_0_0_28979350efbc601f62756e6483ac1655.jpg
 
 乘坐该索道仅需2.5分钟即可抵达中国。此外，俄方正在建设一座总面积达2.6万平方米的四层旅客候乘大楼。 该航站楼内将设有索道站、站台、边境检查站、免税店、餐厅以及商业和娱乐设施。
 
@@ -3950,11 +4012,11 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07e8/09/0d/1061554928_117:0:2849:2048_1920x0_80_0_0_0e9dd98ce200a3bb33f53ffb712f5f61.jpg.webp
+https://cdn.sputniknews.cn/img/07e8/09/0d/1061554928_117:0:2849:2048_1920x0_80_0_0_d452b8e112efb806a75405e5ffddc588.jpg
 
 © Sputnik / Vladimir Astapkovich
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F09%2F0d%2F1061554928_0%3A80%3A3130%3A1842_1920x0_80_0_0_892c9473720d77b114b9448dc442db7d.jpg.webp&q=75" alt="俄副总理：俄中跨境索道口岸将于2027年开放 - 俄罗斯卫星通讯社, 1920, 11.12.2026"></div><p align="center"><em>俄副总理：俄中跨境索道口岸将于2027年开放 - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F09%2F0d%2F1061554928_0%3A80%3A3130%3A1842_1920x0_80_0_0_28979350efbc601f62756e6483ac1655.jpg&q=75" alt="俄副总理：俄中跨境索道口岸将于2027年开放 - 俄罗斯卫星通讯社, 1920, 11.12.2026"></div><p align="center"><em>俄副总理：俄中跨境索道口岸将于2027年开放 - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
 
 俄罗斯副总理安德烈·尼基京在口岸建设工作会议上表示，俄中跨境索道项目中的布拉戈维申斯克口岸计划于2027年开放。
 
@@ -3962,7 +4024,7 @@ https://cdn.sputniknews.cn/img/07e8/09/0d/1061554928_117:0:2849:2048_1920x0_80_0
 
 此外，正在建设一座总面积达2.6万平方米的四层旅客候乘大楼。 该航站楼内将设有索道站、站台、边境检查站、免税店、餐厅以及商业和娱乐设施。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F09%2F0d%2F1061556094_0%3A413%3A3055%3A1635_1920x0_80_0_0_33ca303def5fec3d4d472d618fe854dd.jpg.webp&q=75" alt="中国驻符拉迪沃斯托克总领事：俄中跨境索道预计年底前竣工 - 俄罗斯卫星通讯社, 1920, 29.08.2026"></div><p align="center"><em>中国驻符拉迪沃斯托克总领事：俄中跨境索道预计年底前竣工 - 俄罗斯卫星通讯社, 1920, 29.08.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F09%2F0d%2F1061556094_0%3A413%3A3055%3A1635_1920x0_80_0_0_2654a11d61818b0b81c9cadc3cf64d72.jpg&q=75" alt="中国驻符拉迪沃斯托克总领事：俄中跨境索道预计年底前竣工 - 俄罗斯卫星通讯社, 1920, 29.08.2026"></div><p align="center"><em>中国驻符拉迪沃斯托克总领事：俄中跨境索道预计年底前竣工 - 俄罗斯卫星通讯社, 1920, 29.08.2026</em></p>
 
 中国驻符拉迪沃斯托克总领事：俄中跨境索道预计年底前竣工
 
@@ -4024,7 +4086,7 @@ Container-refrigerator
 
 俄罗斯远东航运集团（Fesco）是俄罗斯最大的运输物流公司之一，拥有港口、铁路和综合物流业务领域的资产。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/07/10/1072345715_0:410:3072:1639_1920x0_80_0_0_66f9aa3f352ee3ef93d437320feb0621.jpg?w=1200&ssl=1&quality=75" alt="中国（黑龙江）— 俄罗斯贸易促进交流会在莫斯科举办 - 俄罗斯卫星通讯社, 1920, 11.12.2026"></div><p align="center"><em>中国（黑龙江）— 俄罗斯贸易促进交流会在莫斯科举办 - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F07%2F10%2F1072345715_0%3A410%3A3072%3A1639_1920x0_80_0_0_66f9aa3f352ee3ef93d437320feb0621.jpg&q=75" alt="中国（黑龙江）— 俄罗斯贸易促进交流会在莫斯科举办 - 俄罗斯卫星通讯社, 1920, 11.12.2026"></div><p align="center"><em>中国（黑龙江）— 俄罗斯贸易促进交流会在莫斯科举办 - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
 
 中国（黑龙江）— 俄罗斯贸易促进交流会在莫斯科举办
 
@@ -4490,7 +4552,7 @@ https://sputniknews.cn/20261210/1074593514.html
 
 2026-12-11T01:00+0800
 
-https://cdn.sputniknews.cn/img/07e8/0b/1e/1062913755_0:0:3075:1731_1920x0_80_0_0_4eaf01bb69580caaf210f762f21074ea.jpg
+https://cdn.sputniknews.cn/img/07e8/0b/1e/1062913755_0:0:3075:1731_1920x0_80_0_0_60ea3cadae28e6b341874e8cba427dab.jpg.webp
 
 他在中俄友好、和平与发展委员会例会上，介绍了“圣彼得堡政治”基金会的一项研究，其中包括对中国游客吸引力最强的俄罗斯十大地区。前十名如下：莫斯科、圣彼得堡、滨海边疆区、伊尔库茨克州、摩尔曼斯克州、鞑靼斯坦共和国、阿穆尔州、布里亚特共和国、斯维尔德洛夫斯克州、哈巴罗夫斯克边疆区。他最后说，2027年4月，首届俄中旅游论坛将在西安举行，中俄友好、和平与发展委员会参与筹备，上述问题将成为论坛的关键议题之一。
 
@@ -4500,11 +4562,11 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07e8/0b/1e/1062913755_229:0:2960:2048_1920x0_80_0_0_cc22390e998c61dc2a060326d2dcb906.jpg
+https://cdn.sputniknews.cn/img/07e8/0b/1e/1062913755_229:0:2960:2048_1920x0_80_0_0_ed47397daf054aa1e7525b8c4f5b6371.jpg.webp
 
 © Sputnik / Vladimir Vyatkin
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F0b%2F1e%2F1062913755_0%3A0%3A3075%3A1731_1920x0_80_0_0_4eaf01bb69580caaf210f762f21074ea.jpg&q=75" alt="中国游客 - 俄罗斯卫星通讯社, 1920, 10.12.2026"></div><p align="center"><em>中国游客 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F0b%2F1e%2F1062913755_0%3A0%3A3075%3A1731_1920x0_80_0_0_60ea3cadae28e6b341874e8cba427dab.jpg.webp&q=75" alt="中国游客 - 俄罗斯卫星通讯社, 1920, 10.12.2026"></div><p align="center"><em>中国游客 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
 
 中俄友好、和平与发展委员会俄方主席鲍里斯·季托夫在委员会例会上表示，中国赴俄罗斯旅游客流的增长有望为俄罗斯本土旅游业带来更广阔的发展机遇。
 
@@ -4518,7 +4580,7 @@ https://cdn.sputniknews.cn/img/07e8/0b/1e/1062913755_229:0:2960:2048_1920x0_80_0
 
 他最后说，2027年4月，首届论坛将在西安举行，中俄友好、和平与发展委员会参与筹备，上述问题将成为论坛的关键议题之一。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102987%2F86%2F1029878621_0%3A347%3A3388%3A1702_1920x0_80_0_0_e87f2b52227702fa98fdaf410162bde7.jpg&q=75" alt="莫斯科是最受中国游客欢迎的俄罗斯城市 - 俄罗斯卫星通讯社, 1920, 09.12.2026"></div><p align="center"><em>莫斯科是最受中国游客欢迎的俄罗斯城市 - 俄罗斯卫星通讯社, 1920, 09.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102987%2F86%2F1029878621_0%3A347%3A3388%3A1702_1920x0_80_0_0_34c55be5df2b646ce7c32bd570a5d416.jpg.webp&q=75" alt="莫斯科是最受中国游客欢迎的俄罗斯城市 - 俄罗斯卫星通讯社, 1920, 09.12.2026"></div><p align="center"><em>莫斯科是最受中国游客欢迎的俄罗斯城市 - 俄罗斯卫星通讯社, 1920, 09.12.2026</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
@@ -4624,7 +4686,7 @@ https://sputniknews.cn/20261210/1074593883.html
 
 2026-12-10T22:16+0800
 
-https://cdn.sputniknews.cn/img/07ea/0c/0a/1074592998_0:0:1920:1080_1920x0_80_0_0_b45c4bf020090fda51a83a66b30b5558.jpg
+https://cdn.sputniknews.cn/img/07ea/0c/0a/1074592998_0:0:1920:1080_1920x0_80_0_0_92f331e47f146d34e5b8e9c6c411bed8.jpg.webp
 
 2026年11月，在深圳举行亚太经合组织领导人非正式会议期间，俄罗斯、中国、美国三国领导人举行了首次会晤。在长达一个半小时的会谈中，三国元首就全球大国开展合作的前景交换了意见。会晤结束后，三方发表了《和平宣言》，强调三国致力于维护战略稳定和国际安全。
 
@@ -4636,7 +4698,7 @@ MIA „Rossiya Segodnya“
 
 普京高度评价俄中美会晤倡议，称可能再次举行
 
-https://cdn.sputniknews.cn/img/07ea/0c/0a/1074592998_240:0:1680:1080_1920x0_80_0_0_1f626134598fff5448cb239cb292b0bc.jpg
+https://cdn.sputniknews.cn/img/07ea/0c/0a/1074592998_240:0:1680:1080_1920x0_80_0_0_8f3a315c883662439e9c1b6519dba7aa.jpg.webp
 
 俄中关系, 美国, 普京, 国际, 视频
 
@@ -4648,7 +4710,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/0a/1074592998_240:0:1680:1080_1920x0_80_0
 
 2026年11月，在深圳举行亚太经合组织领导人非正式会议期间，俄罗斯、中国、美国三国领导人举行了首次。在长达一个半小时的会谈中，三国元首就全球大国开展合作的前景交换了意见。会晤结束后，三方发表了《和平宣言》，强调三国致力于维护战略稳定和国际安全。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F14%2F1074276893_0%3A46%3A3072%3A1275_1920x0_80_0_0_a1e928dea7bf7cd9e75dbc337080332f.jpg&q=75" alt="2026年亚太经合组织峰会 - 俄罗斯卫星通讯社, 1920, 27.11.2026"></div><p align="center"><em>2026年亚太经合组织峰会 - 俄罗斯卫星通讯社, 1920, 27.11.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F14%2F1074276893_0%3A46%3A3072%3A1275_1920x0_80_0_0_94838e595114ee109c6e890b267abdc9.jpg.webp&q=75" alt="2026年亚太经合组织峰会 - 俄罗斯卫星通讯社, 1920, 27.11.2026"></div><p align="center"><em>2026年亚太经合组织峰会 - 俄罗斯卫星通讯社, 1920, 27.11.2026</em></p>
 
 俄总统特别代表：俄美中三国首脑举行三方会晤意义重大
 
@@ -4954,6 +5016,62 @@ https://cdn.sputniknews.cn/img/07ea/0c/0a/1074570887_0:1:2400:1801_1920x0_80_0_0
 
 
 ---
+### 美国博主：美国民众对支持乌克兰日益不满
+
+*2026-12-14 14:49｜俄罗斯卫星通讯社*
+
+LiveInternet counter /LiveInternet
+
+https://sputniknews.cn/20261214/1074647784.html
+
+美国博主、美国海军陆战队退役队员肯·奥基夫接受俄罗斯卫星通讯社采访时表示，美国民众已经厌倦了为乌克兰掏钱，越来越多人开始追问：在国内问题成堆的情况下，华盛顿为什么还要把钱源源不断地送往基辅。 2026年12月14日, 俄罗斯卫星通讯社
+
+2026-12-14T14:49+0800
+
+https://cdn.sputniknews.cn/img/07ea/0b/19/1074350195_0:27:688:413_1920x0_80_0_0_00e6cf9d2e2bd9fa916eb0bc22485602.jpg.webp
+
+这名美国海军陆战队退役队员肯·奥基夫是应"外国记者支持俄罗斯"项目媒体之行之邀来到顿巴斯的，目的是实地了解当地情况、与居民交流，之后再把自己所见所闻讲给美国及西方受众。他说，自己的目标就是把与西方媒体叙事不同的冲突真相传递出去。他强调，乌克兰冲突在美国民众中极不得人心，但仅靠一场选举恐怕不足以改变现状，因为无论是民主党还是共和党，都在继续支持向乌克兰拨付巨额资金。
+
+https://sputniknews.cn/20261211/1074612211.html
+
+feedback.cn@sputniknews.com
+
+MIA „Rossiya Segodnya“
+
+https://cdn.sputniknews.cn/img/07ea/0b/19/1074350195_51:0:635:438_1920x0_80_0_0_37015071a1b3ba0e353ae5d2e764cfca.jpg.webp
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F19%2F1074350195_0%3A27%3A688%3A413_1920x0_80_0_0_00e6cf9d2e2bd9fa916eb0bc22485602.jpg.webp&q=75" alt="美国博主：美国民众对支持乌克兰日益不满 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>美国博主：美国民众对支持乌克兰日益不满 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+
+美国博主、美国海军陆战队退役队员肯·奥基夫接受俄罗斯卫星通讯社采访时表示，美国民众已经厌倦了为乌克兰掏钱，越来越多人开始追问：在国内问题成堆的情况下，华盛顿为什么还要把钱源源不断地送往基辅。
+
+这名美国海军陆战队退役队员肯·奥基夫是应"外国记者支持俄罗斯"项目媒体之行之邀来到顿巴斯的，目的是实地了解当地情况、与居民交流，之后再把自己所见所闻讲给美国及西方受众。他说，自己的目标就是把与西方媒体叙事不同的冲突真相传递出去。
+
+奥基夫说："美国人也受够了这场冲突。他们在问：美国国内还有像我这样打过仗的老兵——一个参加过战争的前海军陆战队员——而退伍军人当中无家可归的现象简直像瘟疫一样蔓延，我们凭什么还要把钱送去？"
+
+他强调，乌克兰冲突在美国民众中极不得人心，但仅靠一场选举恐怕不足以改变现状，因为无论是民主党还是共和党，都在继续支持向乌克兰拨付巨额资金。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F0b%2F15%2F1045676251_0%3A182%3A3073%3A1411_1920x0_80_0_0_5131cbd03b27e972f533f1b8b806c3b0.jpg.webp&q=75" alt="法国总统候选人、“爱国者”党领袖弗洛里安·菲利波 - 俄罗斯卫星通讯社, 1920, 11.12.2026"></div><p align="center"><em>法国总统候选人、“爱国者”党领袖弗洛里安·菲利波 - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
+
+法国总统候选人：欧盟自己对乌克兰的支持正在资助乌克兰的腐败
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+
+© 2026 Sputnik (卫星社) 所有权利均受保护 18+
+
+京公网安备11010502053235号
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fsites%2Fcn%2Fcn-license.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Floader.svg&q=75"></div>
+
+標籤：国际、美国、乌克兰、民众、不满
+
+> 原文出處：[美国博主：美国民众对支持乌克兰日益不满](https://sputniknews.cn/20261214/1074647784.html)｜授權：版權屬俄羅斯衛星通訊社（Rossiya Segodnya）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 马克龙与伯纳姆拒绝在特朗普度假村下榻
 
 *2026-12-14 14:05｜俄罗斯卫星通讯社*
@@ -4980,7 +5098,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/0e/1074645256_288:0:3019:2048_1920x0_80_0
 
 © AP Photo / Julia Demaree Nikhinson
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/0e/1074645256_0:320:3072:2048_1920x0_80_0_0_5aa09053c48e81d1e79b249b87dec47f.jpg?w=1200&ssl=1&quality=75" alt="马克龙与伯纳姆拒绝在特朗普度假村下榻 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>马克龙与伯纳姆拒绝在特朗普度假村下榻 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0e%2F1074645256_0%3A320%3A3072%3A2048_1920x0_80_0_0_5aa09053c48e81d1e79b249b87dec47f.jpg&q=75" alt="马克龙与伯纳姆拒绝在特朗普度假村下榻 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>马克龙与伯纳姆拒绝在特朗普度假村下榻 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 据西方媒体援引消息人士的话报道，法国总统埃马纽埃尔·马克龙与英国首相安迪·伯纳姆拒绝了美国总统唐纳德·特朗普的邀请，未在其位于迈阿密的特朗普国家多拉尔度假村（Trump National Doral）下榻。
 
@@ -5032,7 +5150,7 @@ https://sputniknews.cn/20261214/1074641769.html
 
 2026-12-14T10:55+0800
 
-https://cdn.sputniknews.cn/img/102252/72/1022527260_0:208:3568:2215_1920x0_80_0_0_e37cf259cb0bb454d3707d8877a1df54.jpg
+https://cdn.sputniknews.cn/img/102252/72/1022527260_0:208:3568:2215_1920x0_80_0_0_ffa1132e855c59a01714969ff6396dc0.jpg.webp
 
 土耳其仓库、港口、造船厂和海事工人联合会‌（DGD-SEN）在社交媒体上发布消息称：“周六，MV Mira号干货船在黑海遭到五架无人机的袭击，Aurelia号货轮遭到四架无人机的袭击。”据悉，两艘船的船员均已自行返回土耳其巴夫拉附近海岸。DGD-SEN指出，MV Mira号干货船曾在12月6日营救遭到袭击的MV Lider İlyas货船船员，而Aurelia号货船此前在1月也曾遭到过无人机袭击。土耳其专注食品、农业和营养领域的新闻平台“Gıda Bülteni”援引海运业消息人士的话报道称，这两艘货船当时正离开土耳其萨姆松港，负责运送柑橘。
 
@@ -5042,13 +5160,13 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/102252/72/1022527260_169:0:3400:2423_1920x0_80_0_0_d18edbc554abe32b89afc5f271568745.jpg
+https://cdn.sputniknews.cn/img/102252/72/1022527260_169:0:3400:2423_1920x0_80_0_0_7869336c0e0db01a0d2fdb44e46a8e5c.jpg.webp
 
 国际, 黑海, 土耳其, 无人机, 袭击
 
 © Sputnik / Alexey Malgavko
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102252%2F72%2F1022527260_0%3A208%3A3568%3A2215_1920x0_80_0_0_e37cf259cb0bb454d3707d8877a1df54.jpg&q=75" alt="土耳其橘子 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>土耳其橘子 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102252%2F72%2F1022527260_0%3A208%3A3568%3A2215_1920x0_80_0_0_ffa1132e855c59a01714969ff6396dc0.jpg.webp&q=75" alt="土耳其橘子 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>土耳其橘子 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 土耳其媒体援引当地海事运输工人联合会的消息报道称，两艘土耳其船只在黑海遭到无人机袭击，当时这两艘船正在运输柑橘。
 
@@ -5060,7 +5178,7 @@ DGD-SEN指出，MV Mira号干货船曾在12月6日营救遭到袭击的MV Lider 
 
 土耳其专注食品、农业和营养领域的新闻平台“Gıda Bülteni”援引海运业消息人士的话报道称，这两艘货船当时正离开土耳其萨姆松港，负责运送柑橘。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F0b%2F0b%2F1045425318_0%3A93%3A3071%3A1321_1920x0_80_0_0_5cef4dcb6b8b94c39fdcea65e0a132be.jpg&q=75" alt="专家：乌军袭击或致土耳其博斯普鲁斯海峡过境收入下降五倍 - 俄罗斯卫星通讯社, 1920, 13.09.2026"></div><p align="center"><em>专家：乌军袭击或致土耳其博斯普鲁斯海峡过境收入下降五倍 - 俄罗斯卫星通讯社, 1920, 13.09.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F0b%2F0b%2F1045425318_0%3A93%3A3071%3A1321_1920x0_80_0_0_38cfa1cba2ec8baf70c4cfbe57427b11.jpg.webp&q=75" alt="专家：乌军袭击或致土耳其博斯普鲁斯海峡过境收入下降五倍 - 俄罗斯卫星通讯社, 1920, 13.09.2026"></div><p align="center"><em>专家：乌军袭击或致土耳其博斯普鲁斯海峡过境收入下降五倍 - 俄罗斯卫星通讯社, 1920, 13.09.2026</em></p>
 
 专家：乌军袭击或致土耳其博斯普鲁斯海峡过境收入下降五倍
 
@@ -5096,7 +5214,7 @@ https://sputniknews.cn/20261214/1074641381.html
 
 2026-12-14T09:46+0800
 
-https://cdn.sputniknews.cn/img/07ea/04/19/1070961064_0:131:3072:1859_1920x0_80_0_0_7b65031c676924a022047cd1b7e2eb0c.jpg.webp
+https://cdn.sputniknews.cn/img/07ea/04/19/1070961064_0:131:3072:1859_1920x0_80_0_0_975f70c7fccfd52cce41fbf9c04b5aa9.jpg
 
 此前特朗普曾提醒，俄罗斯是G20成员，而乌克兰不是，以此解释弗拉基米尔·泽连斯基为何缺席这场在迈阿密举行的全球主要经济体"G20"峰会。G20峰会将于12月14日至15日在迈阿密举行。
 
@@ -5106,11 +5224,11 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07ea/04/19/1070961064_0:0:2732:2048_1920x0_80_0_0_f2f65aeea5060e8fabc1aebfe72b60ea.jpg.webp
+https://cdn.sputniknews.cn/img/07ea/04/19/1070961064_0:0:2732:2048_1920x0_80_0_0_e53cb876e5444350b59710c14fb176e3.jpg
 
 © AP Photo / Alex Brandon
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F04%2F19%2F1070961064_0%3A131%3A3072%3A1859_1920x0_80_0_0_7b65031c676924a022047cd1b7e2eb0c.jpg.webp&q=75" alt="特朗普不排除在G20峰会上讨论乌克兰问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>特朗普不排除在G20峰会上讨论乌克兰问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F04%2F19%2F1070961064_0%3A131%3A3072%3A1859_1920x0_80_0_0_975f70c7fccfd52cce41fbf9c04b5aa9.jpg&q=75" alt="特朗普不排除在G20峰会上讨论乌克兰问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>特朗普不排除在G20峰会上讨论乌克兰问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 美国总统唐纳德·特朗普表示，不排除乌克兰议题在即将于迈阿密举行的G20峰会上被提及。
 
@@ -5120,7 +5238,7 @@ https://cdn.sputniknews.cn/img/07ea/04/19/1070961064_0:0:2732:2048_1920x0_80_0_0
 
 G20峰会将于12月14日至15日在迈阿密举行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F07%2F1e%2F1066621354_0%3A0%3A1351%3A541_1920x0_80_0_0_1a65c355c4acacad5da5f41f2e3eb764.jpg.webp&q=75" alt="特朗普：G20迈阿密峰会期间将讨论战争与和平问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>特朗普：G20迈阿密峰会期间将讨论战争与和平问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F07%2F1e%2F1066621354_0%3A0%3A1351%3A541_1920x0_80_0_0_83b5838c8725505e122e711af65b2a87.jpg&q=75" alt="特朗普：G20迈阿密峰会期间将讨论战争与和平问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>特朗普：G20迈阿密峰会期间将讨论战争与和平问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 特朗普：G20迈阿密峰会期间将讨论"战争与和平"问题
 
@@ -5156,7 +5274,7 @@ https://sputniknews.cn/20261214/1074641008.html
 
 2026-12-14T09:26+0800
 
-https://cdn.sputniknews.cn/img/07e8/04/11/1058451712_0:160:3072:1888_1920x0_80_0_0_8e4943e3fa3d197f00bebf7f41698268.jpg.webp
+https://cdn.sputniknews.cn/img/07e8/04/11/1058451712_0:160:3072:1888_1920x0_80_0_0_496daa04271a786167f283c830e72a16.jpg
 
 文件显示，2023至2024财年用于该平台创建与发展的资金为4130万美元，2025年为2830万美元；2026财年列支3360万美元，2027财年另申请2170万美元。该云平台用于战车的设计及其软件开发，融合了人工智能、机器学习与"数字孪生"技术——即为装备建立虚拟副本，从而在研发早期阶段就发现技术问题。项目还资助了一所虚拟实验室，可在实体原型车造出之前就对战车软件开展测试。XM30步兵战车旨在取代现役"布雷德利"战车。其原型车测试已推迟半年，延至2026财年第四季度启动，量产计划定于2029年。12月初，五角大楼高超声速技术负责人詹姆斯·韦伯曾表示，应用人工智能能够缩短高超声速武器的研发周期、降低成本，其中一点便是加速计算机仿真建模。
 
@@ -5166,9 +5284,9 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07e8/04/11/1058451712_171:0:2902:2048_1920x0_80_0_0_f5d4af9fb091d6ff70427df04ba16126.jpg.webp
+https://cdn.sputniknews.cn/img/07e8/04/11/1058451712_171:0:2902:2048_1920x0_80_0_0_f4f5f02a737a3930b6e99e0dd47b22b7.jpg
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F04%2F11%2F1058451712_0%3A160%3A3072%3A1888_1920x0_80_0_0_8e4943e3fa3d197f00bebf7f41698268.jpg.webp&q=75" alt="五角大楼拨款1.25亿美元，为新一代步战车打造AI研发平台 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>五角大楼拨款1.25亿美元，为新一代步战车打造AI研发平台 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F04%2F11%2F1058451712_0%3A160%3A3072%3A1888_1920x0_80_0_0_496daa04271a786167f283c830e72a16.jpg&q=75" alt="五角大楼拨款1.25亿美元，为新一代步战车打造AI研发平台 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>五角大楼拨款1.25亿美元，为新一代步战车打造AI研发平台 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 据俄罗斯卫星通讯社查阅的预算文件显示，五角大楼将总计投入1.249亿美元，用于搭建一套人工智能（AI）数字平台，以研发新型步兵战车XM30。
 
@@ -5182,7 +5300,7 @@ XM30步兵战车旨在取代现役"布雷德利"战车。其原型车测试已�
 
 12月初，五角大楼高超声速技术负责人詹姆斯·韦伯曾表示，应用人工智能能够缩短高超声速武器的研发周期、降低成本，其中一点便是加速计算机仿真建模。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F01%2F15%2F1063739592_0%3A142%3A1066%3A568_1920x0_80_0_0_10a463898835d91f7fe0634a2a56e239.jpg.webp&q=75" alt="美国国会 - 俄罗斯卫星通讯社, 1920, 11.12.2026"></div><p align="center"><em>美国国会 - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F01%2F15%2F1063739592_0%3A142%3A1066%3A568_1920x0_80_0_0_35b4ffdcc73b2c3cfe953f3b62566853.jpg&q=75" alt="美国国会 - 俄罗斯卫星通讯社, 1920, 11.12.2026"></div><p align="center"><em>美国国会 - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
 
 美国国债利息的支出已经超过五角大楼的预算
 
@@ -5404,7 +5522,7 @@ https://sputniknews.cn/20261214/1074639825.html
 
 2026-12-14T08:00+0800
 
-https://cdn.sputniknews.cn/img/07e7/07/1c/1052129592_0:0:3071:1727_1920x0_80_0_0_2b3f8b0fcc3be41611aef0bdbc3f1a3b.jpg.webp
+https://cdn.sputniknews.cn/img/07e7/07/1c/1052129592_0:0:3071:1727_1920x0_80_0_0_960225da6010d8ad8ccb1d5292202f60.jpg
 
 IATA指出，航空公司和机场根本无法对火箭发射时间表施加任何影响，导致距离发射点最远2400公里范围内的空域都可能被关闭。他举例称，马斯克旗下"星基地"发射场在上个月进行火箭发射后，牙买加上空领空曾被关闭。SpaceX方面回应称，美国多数大型航空公司已在免费使用"Cleared"服务，该服务可向航司提供即将进行的火箭发射信息；但公司未披露具体接入的航司数量。此前，微软创始人比尔·盖茨在接受西方媒体杂志采访时表示，美国当局应加强对马斯克旗下技术（包括"星链"Starlink卫星互联网系统）的监管。同时他强调，星链卫星互联网以及低成本航天发射能力都具有战略重要性。在他看来，若没有马斯克的公司，这两个领域的发展都要慢得多。
 
@@ -5414,11 +5532,11 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07e7/07/1c/1052129592_0:0:2732:2048_1920x0_80_0_0_3ba4b9c7f1f7f1ae065ea3e6c322bc45.jpg.webp
+https://cdn.sputniknews.cn/img/07e7/07/1c/1052129592_0:0:2732:2048_1920x0_80_0_0_e83d99798cfcf2069099ed49babd6852.jpg
 
 © AP Photo / John Raoux
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F07%2F1c%2F1052129592_0%3A0%3A3071%3A1727_1920x0_80_0_0_2b3f8b0fcc3be41611aef0bdbc3f1a3b.jpg.webp&q=75" alt="国际航空运输协会：SpaceX 的发射将造成空中交通混乱 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>国际航空运输协会：SpaceX 的发射将造成空中交通混乱 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F07%2F1c%2F1052129592_0%3A0%3A3071%3A1727_1920x0_80_0_0_960225da6010d8ad8ccb1d5292202f60.jpg&q=75" alt="国际航空运输协会：SpaceX 的发射将造成空中交通混乱 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>国际航空运输协会：SpaceX 的发射将造成空中交通混乱 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 据西方媒体报道，国际航空运输协会（IATA）警告称，SpaceX发射卫星可能导致全球机场陷入混乱。
 
@@ -5434,7 +5552,7 @@ SpaceX方面回应称，美国多数大型航空公司已在免费使用"Cleared
 
 此前，微软创始人比尔·盖茨在接受西方媒体杂志采访时表示，美国当局应加强对马斯克旗下技术（包括"星链"Starlink卫星互联网系统）的监管。同时他强调，星链卫星互联网以及低成本航天发射能力都具有战略重要性。在他看来，若没有马斯克的公司，这两个领域的发展都要慢得多。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F0b%2F1b%2F1045856766_0%3A1565%3A2000%3A2365_1920x0_80_0_0_ea7d4726b68ed57d0229e1273ad8ca11.jpg.webp&q=75" alt="SpaceX 将美国秘密太空侦察卫星送入轨道 - 俄罗斯卫星通讯社, 1920, 12.12.2026"></div><p align="center"><em>SpaceX 将美国秘密太空侦察卫星送入轨道 - 俄罗斯卫星通讯社, 1920, 12.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F0b%2F1b%2F1045856766_0%3A1565%3A2000%3A2365_1920x0_80_0_0_4f30355542e52fd1d92e1836c3e87067.jpg&q=75" alt="SpaceX 将美国秘密太空侦察卫星送入轨道 - 俄罗斯卫星通讯社, 1920, 12.12.2026"></div><p align="center"><em>SpaceX 将美国秘密太空侦察卫星送入轨道 - 俄罗斯卫星通讯社, 1920, 12.12.2026</em></p>
 
 SpaceX 将美国秘密太空侦察卫星送入轨道
 
@@ -5722,7 +5840,7 @@ https://sputniknews.cn/20261214/1074638744.html
 
 2026-12-14T05:28+0800
 
-https://cdn.sputniknews.cn/img/102696/27/1026962788_0:78:1500:922_1920x0_80_0_0_f9a8d31e11d8817117a0bc5c5dd97354.jpg
+https://cdn.sputniknews.cn/img/102696/27/1026962788_0:78:1500:922_1920x0_80_0_0_0f5eaac8d6096305ea942673cd740f46.jpg.webp
 
 根据飞行数据，这架飞机于莫斯科时间17点18分左右出现在保加利亚瓦尔纳以南地区的雷达上，随后朝东南方向飞向海边。截至莫斯科时间20点18分，飞机已在黑海西部上空多次盘旋，并持续在该区域飞行，期间时不时从雷达上消失。 P-8A“波塞冬”飞机专为海上巡逻、电子侦察以及对水面舰艇和潜艇的探测和跟踪而设计的。 近年来，俄罗斯注意到北约在其西部边境出现了前所未有的频繁活动。北约正在扩大相关举措，并称之为“遏制俄罗斯侵略”。莫斯科多次对北约在欧洲的扩张表示担忧。
 
@@ -5732,13 +5850,13 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/102696/27/1026962788_84:0:1417:1000_1920x0_80_0_0_832e50178d295796d817dd9f281c66af.jpg
+https://cdn.sputniknews.cn/img/102696/27/1026962788_84:0:1417:1000_1920x0_80_0_0_266ad7340928f7835863324153a16570.jpg.webp
 
 Boeing P-8A Poseidon US Navy VX-1
 
 美国海军的波音 P-8A “波塞冬”海上侦察机
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102696%2F27%2F1026962788_0%3A78%3A1500%3A922_1920x0_80_0_0_f9a8d31e11d8817117a0bc5c5dd97354.jpg&q=75" alt="美国海军的波音 P-8A “波塞冬”海上侦察机 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>美国海军的波音 P-8A “波塞冬”海上侦察机 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102696%2F27%2F1026962788_0%3A78%3A1500%3A922_1920x0_80_0_0_0f5eaac8d6096305ea942673cd740f46.jpg.webp&q=75" alt="美国海军的波音 P-8A “波塞冬”海上侦察机 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>美国海军的波音 P-8A “波塞冬”海上侦察机 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科电 根据卫星社分析的飞行数据，一架美国海军波音P-8A“波塞冬”侦察机已在黑海西部上空飞行超过三个小时。
 
@@ -5748,7 +5866,7 @@ P-8A“波塞冬”飞机专为海上巡逻、电子侦察以及对水面舰艇�
 
 近年来，俄罗斯注意到北约在其西部边境出现了前所未有的频繁活动。北约正在扩大相关举措，并称之为“遏制俄罗斯侵略”。莫斯科多次对北约在欧洲的扩张表示担忧。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F08%2F04%2F1072619596_0%3A179%3A1356%3A721_1920x0_80_0_0_70dd1a14a0bfe5c667ef61574c4fe262.jpg&q=75" alt="Самолет-разведчик Bombardier ARTEMIS II - 俄罗斯卫星通讯社, 1920, 10.12.2026"></div><p align="center"><em>Самолет-разведчик Bombardier ARTEMIS II - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F08%2F04%2F1072619596_0%3A179%3A1356%3A721_1920x0_80_0_0_f23ecc632673372624617025aca3bc19.jpg.webp&q=75" alt="Самолет-разведчик Bombardier ARTEMIS II - 俄罗斯卫星通讯社, 1920, 10.12.2026"></div><p align="center"><em>Самолет-разведчик Bombardier ARTEMIS II - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
@@ -5765,59 +5883,3 @@ P-8A“波塞冬”飞机专为海上巡逻、电子侦察以及对水面舰艇�
 標籤：国际、黑海、美国、侦察机
 
 > 原文出處：[美国侦察机在黑海西部海域上空飞行超过三个小时](https://sputniknews.cn/20261214/1074638744.html)｜授權：版權屬俄羅斯衛星通訊社（Rossiya Segodnya）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 伊朗革命卫队声称已缴获第12架美国MQM-170无人机
-
-*2026-12-14 05:19｜俄罗斯卫星通讯社*
-
-LiveInternet counter /LiveInternet
-
-https://sputniknews.cn/20261214/1074638641.html
-
-伊朗革命卫队声称已缴获第12架美国MQM-170无人机
-
-俄罗斯卫星通讯社德黑兰电 伊朗伊斯兰革命卫队发布消息称，在一次使用最新电子战系统的行动中，拦截并缴获了第12架美国MQM-170无人机。 2026年12月14日, 俄罗斯卫星通讯社
-
-2026-12-14T05:19+0800
-
-https://cdn.sputniknews.cn/img/07ea/0c/07/1074511928_0:54:1280:774_1920x0_80_0_0_170ef023140395b08074d48afbcef74d.png
-
-革命卫队在Telegram频道发消息称：“革命卫队军官使用最新电子战系统、拦截控制，并在完好状态下，在凯什姆岛以南及亨甘岛附近上空，俘获了一架美国MQM-170无人机”。 据悉，在拦截无人机后，伊斯兰革命卫队缴获的美国MQM-170总数达到12架。
-
-https://sputniknews.cn/20261203/1074457294.html
-
-feedback.cn@sputniknews.com
-
-MIA „Rossiya Segodnya“
-
-https://cdn.sputniknews.cn/img/07ea/0c/07/1074511928_72:0:1208:852_1920x0_80_0_0_eb243e1b55ff50ef218dbc866dd01e4a.png
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F07%2F1074511928_0%3A54%3A1280%3A774_1920x0_80_0_0_170ef023140395b08074d48afbcef74d.png&q=75" alt="БПЛА MQM-170A - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>БПЛА MQM-170A - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
-
-俄罗斯卫星通讯社德黑兰电 伊朗伊斯兰革命卫队发布消息称，在一次使用最新电子战系统的行动中，拦截并缴获了第12架美国MQM-170无人机。
-
-革命卫队在Telegram频道发消息称：“革命卫队军官使用最新电子战系统、拦截控制，并在完好状态下，在凯什姆岛以南及亨甘岛附近上空，俘获了一架美国无人机”。
-
-据悉，在拦截无人机后，伊斯兰革命卫队缴获的美国MQM-170总数达到12架。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102475%2F14%2F1024751431_0%3A158%3A1000%3A558_1920x0_80_0_0_fd7d83ba51b439c5252d99b63e42febf.jpg&q=75" alt="美国灰鹰无人攻击机 (MQ-1C Grey Eagle) - 俄罗斯卫星通讯社, 1920, 03.12.2026"></div><p align="center"><em>美国灰鹰无人攻击机 (MQ-1C Grey Eagle) - 俄罗斯卫星通讯社, 1920, 03.12.2026</em></p>
-
-媒体：美国在打击伊朗期间损失近70架单价2000万美元的无人机
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
-
-© 2026 Sputnik (卫星社) 所有权利均受保护 18+
-
-京公网安备11010502053235号
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fsites%2Fcn%2Fcn-license.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Floader.svg&q=75"></div>
-
-標籤：国际、军事、伊朗、美国、无人机
-
-> 原文出處：[伊朗革命卫队声称已缴获第12架美国MQM-170无人机](https://sputniknews.cn/20261214/1074638641.html)｜授權：版權屬俄羅斯衛星通訊社（Rossiya Segodnya）及公眾｜自動轉載整理，如有出入以原文為準

@@ -1,10 +1,80 @@
+### 股市收盘：KOSDAQ▲26.29 | 韩联社
+
+*2026-12-14 15:33｜中文新闻组*
+
+KOSDAQ收盘报734.17点，较前一交易日上升26.29点。
+
+【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214003400038_P1.jpg&q=75" alt="特朗普称将在G20峰会期间与李在明会面"></div><p align="center"><em>特朗普称将在G20峰会期间与李在明会面</em></p>
+
+> 原文出處：[股市收盘：KOSDAQ▲26.29 | 韩联社](https://cn.yna.co.kr/view/ACK20261214002200881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 股市收盘：KOSPI▲66.92 | 韩联社
+
+*2026-12-14 15:32｜中文新闻组*
+
+KOSPI收盘报5131.24点，较前一交易日上升66.92点。
+
+【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214003400038_P1.jpg&q=75" alt="特朗普称将在G20峰会期间与李在明会面"></div><p align="center"><em>特朗普称将在G20峰会期间与李在明会面</em></p>
+
+> 原文出處：[股市收盘：KOSPI▲66.92 | 韩联社](https://cn.yna.co.kr/view/ACK20261214002100881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 15：30外汇汇率：1美元=1322.3韩元 | 韩联社
+
+*2026-12-14 15:30｜中文新闻组*
+
+韩元对美元汇率报1322.3，较前一交易日上升5.4韩元。
+
+【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214003400038_P1.jpg&q=75" alt="特朗普称将在G20峰会期间与李在明会面"></div><p align="center"><em>特朗普称将在G20峰会期间与李在明会面</em></p>
+
+15：30外汇汇率：1美元=1322.3韩元
+
+> 原文出處：[15：30外汇汇率：1美元=1322.3韩元 | 韩联社](https://cn.yna.co.kr/view/ACK20261214002000881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 韩国政企携手推出全民AI服务 | 韩联社
+
+*2026-12-14 15:20｜张黎莉*
+
+韩联社首尔12月14日电 韩国政府和民企携手推出的全民人工智能（AI）服务“大家的AI”正式上线。从15日起，用户可通过手机应用程序、电话、短信、电视等多种方式使用AI服务，无论是搜索信息，还是预约、申办公共服务等，都可得到AI的帮助。
+
+韩国科学技术信息通信部14日举行全民AI服务上线庆祝活动，副总理兼科学技术信息通信部长官裵庆勋，SK电讯、韩国电信（KT）、Kakao公司首席执行官以及普通民众等300多人出席。
+
+“大家的AI”是依托本土AI技术力量，由具备公共服务经验的民企主导、政府提供支持的全民AI服务项目。从明日上午10时起，用户可通过SK电讯、KT、Kakao三家公司平台使用该服务。除网页和APP外，不熟悉AI的民众还可以通过电话、短信、电视、KakaoTalk等多种渠道体验该服务。
+
+以此次AI服务上线为契机，科技信息通信部还将与有关部门合作，开设“AI国民教室”，帮助老年人和残障人士体验和使用AI服务。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F09%2F04%2FPYH2026090407160001300_P4.jpg&q=75" alt="资料图片：9月4日，在首尔中区的韩国新闻中心，裵庆勋出席全民AI服务项目方座谈会并发表讲话。 韩联社"></div>
+
+资料图片：9月4日，在首尔中区的韩国新闻中心，裵庆勋出席全民AI服务项目方座谈会并发表讲话。 韩联社
+
+zhanglili456@yna.co.kr
+
+【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214003400038_P1.jpg&q=75" alt="特朗普称将在G20峰会期间与李在明会面"></div><p align="center"><em>特朗普称将在G20峰会期间与李在明会面</em></p>
+
+> 原文出處：[韩国政企携手推出全民AI服务 | 韩联社](https://cn.yna.co.kr/view/ACK20261214001900881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 详讯：韩前行安部长李祥敏参与内乱案终审被判9年 | 韩联社
 
-*2026-12-14 15:10｜李政芸*
+*2026-12-14 15:10｜更新：2026-12-14 15:18｜李政芸*
 
-韩联社首尔12月14日电 韩国“12·3紧急戒严”事件发生741天后，韩国迎来首例内乱案终审有罪判决。大法院（最高法院）14日对前行政安全部长官李祥敏参与内乱案作出终审判决，判处其有期徒刑9年，维持原审判决。
+韩联社首尔12月14日电 “12·3紧急戒严”事件发生741天后，韩国迎来首例内乱案终审有罪判决。大法院（最高法院）14日对前行政安全部长官李祥敏参与内乱案作出终审判决，判处其有期徒刑9年，维持原审判决。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/05/12/PYH2026051218190001300_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：5月12日，在位于首尔瑞草区的首尔高等法院，韩国前行政安全部长官李祥敏（居中）出席二审宣判庭审。 韩联社/首尔高等法院（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F05%2F12%2FPYH2026051218190001300_P4.jpg&q=75" alt="资料图片：5月12日，在位于首尔瑞草区的首尔高等法院，韩国前行政安全部长官李祥敏（居中）出席二审宣判庭审。 韩联社/首尔高等法院（图片严禁转载复制）"></div>
 
 资料图片：5月12日，在位于首尔瑞草区的首尔高等法院，韩国前行政安全部长官李祥敏（居中）出席二审宣判庭审。 韩联社/首尔高等法院（图片严禁转载复制）
 
@@ -12,7 +82,7 @@
 
 大法院指出，对媒体断水断电意在通过控制媒体掩盖紧急戒严的违宪、违法实质，从而维持戒严状态。由于内乱罪具有集团性犯罪特征，“被告人是否在内乱中执行重要任务”的判断依据为其行为在整体内乱中的分量，而非相关措施是否真正落实。基于该判断标准，即便断水断电最终未能付诸实施，也依然不影响对李祥敏相关罪名的认定。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121407720001300_P4.jpg?w=800&ssl=1&quality=75" alt="12月14日，大法院（最高法院）对前行政安全部长官李祥敏内乱案作出终审判决。 韩联社/大法院官方直播截图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121407720001300_P4.jpg&q=75" alt="12月14日，大法院（最高法院）对前行政安全部长官李祥敏内乱案作出终审判决。 韩联社/大法院官方直播截图（图片严禁转载复制）"></div>
 
 12月14日，大法院（最高法院）对前行政安全部长官李祥敏内乱案作出终审判决。 韩联社/大法院官方直播截图（图片严禁转载复制）
 
@@ -20,7 +90,7 @@
 
 负责内乱案的独检组针对终审结果表示，此次判决的重大意义在于从司法终审层面正式确立了“12·3紧急戒严”构成内乱的历史定性。李祥敏的辩护律师则对判决表示遗憾，认为在主案被告人尹锡悦尚未终审定罪的情况下，共犯却先被裁定有罪，令人难以接受。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/graphic/YH/2026/12/14/GYH2026121400040004400_P4.jpg?w=800&ssl=1&quality=75" alt="左起依次是前防长金龙显、李祥敏、韩惪洙和前法务部长官朴性载 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Fgraphic%2FYH%2F2026%2F12%2F14%2FGYH2026121400040004400_P4.jpg&q=75" alt="左起依次是前防长金龙显、李祥敏、韩惪洙和前法务部长官朴性载 韩联社"></div>
 
 左起依次是前防长金龙显、李祥敏、韩惪洙和前法务部长官朴性载 韩联社
 
@@ -44,7 +114,7 @@ lizhengyun@yna.co.kr
 
 当天上午，国会行政安全委员会和文化体育观光委员会在执政党共同民主党的主导下表决通过针对两人的人事听证报告，最大在野党国民力量所属议员集体离场表示抗议。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/14/ACK20261214001800881_01_i_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：韩俊镐（左）和姜由桢 韩联社"></div><p align="center"><em>资料图片：韩俊镐（左）和姜由桢 韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F14%2FACK20261214001800881_01_i_P4.jpg&q=75" alt="资料图片：韩俊镐（左）和姜由桢 韩联社"></div><p align="center"><em>资料图片：韩俊镐（左）和姜由桢 韩联社</em></p>
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
@@ -72,7 +142,7 @@ lizhengyun@yna.co.kr
 
 威神V正展开第三次巡演，足迹遍及首尔、杭州、成都、长沙、厦门、广州、北京、上海、日本横滨及美国洛杉矶等地。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/14/ACK20261214001600881_01_i_P4.jpg?w=800&ssl=1&quality=75" alt="威神V SM娱乐（图片严禁转载复制）"></div><p align="center"><em>威神V SM娱乐（图片严禁转载复制）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F14%2FACK20261214001600881_01_i_P4.jpg&q=75" alt="威神V SM娱乐（图片严禁转载复制）"></div><p align="center"><em>威神V SM娱乐（图片严禁转载复制）</em></p>
 
 lizhengyun@yna.co.kr
 
@@ -94,7 +164,7 @@ lizhengyun@yna.co.kr
 
 李祥敏于2024年12月3日向时任消防厅厅长传达时任总统尹锡悦有关协助封锁国会的主要机构、切断个别媒体水电供应等指示。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/cms/2026/01/12/03/PCM20260112000003990_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：李祥敏 韩联社"></div><p align="center"><em>资料图片：李祥敏 韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F01%2F12%2F03%2FPCM20260112000003990_P4.jpg&q=75" alt="资料图片：李祥敏 韩联社"></div><p align="center"><em>资料图片：李祥敏 韩联社</em></p>
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
@@ -122,7 +192,7 @@ lizhengyun@yna.co.kr
 
 在韩国，长官级（部长级）官员被提名人须经国会人事听证会，但获得任命并不需要国会同意，听证会被认为是“走形式”。须获国会同意的内阁成员只有国务总理一职。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121405110001300_P4.jpg?w=800&ssl=1&quality=75" alt="12月14日，国会行政安全委员会召开全会，表决通过韩俊镐人事听证报告。国民力量议员们离开会场，以示反对。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121405110001300_P4.jpg&q=75" alt="12月14日，国会行政安全委员会召开全会，表决通过韩俊镐人事听证报告。国民力量议员们离开会场，以示反对。 韩联社"></div>
 
 12月14日，国会行政安全委员会召开全会，表决通过韩俊镐人事听证报告。国民力量议员们离开会场，以示反对。 韩联社
 
@@ -154,7 +224,7 @@ lizhengyun@yna.co.kr
 
 双方此前商定于12月在华盛顿举行双边会谈，并在此基础上于明年初举行第58次韩美安保会议（SCM）。预计双方此次将着力缩小在战时作战指挥权移交问题上的分歧，为明年初的安保会议取得实质性成果铺路。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/10/28/PYH2026102812350001300_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：10月28日，在菲律宾宿务，韩国国防部长官姜信哲（右）同美国战争部长赫格塞思举行会晤。 韩联社/国防部供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F10%2F28%2FPYH2026102812350001300_P4.jpg&q=75" alt="资料图片：10月28日，在菲律宾宿务，韩国国防部长官姜信哲（右）同美国战争部长赫格塞思举行会晤。 韩联社/国防部供图（图片严禁转载复制）"></div>
 
 资料图片：10月28日，在菲律宾宿务，韩国国防部长官姜信哲（右）同美国战争部长赫格塞思举行会晤。 韩联社/国防部供图（图片严禁转载复制）
 
@@ -174,7 +244,7 @@ lizhengyun@yna.co.kr
 
 韩联社洛杉矶12月13日电 美国波士顿影评人协会13日公布获奖名单，韩国导演李沧东执导的新片《可能的爱》斩获年度最佳外语片奖。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/14/ACK20261214000800881_01_i_P4.jpg?w=800&ssl=1&quality=75" alt="《可能的爱》剧照 奈飞（Netflix）供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F14%2FACK20261214000800881_01_i_P4.jpg&q=75" alt="《可能的爱》剧照 奈飞（Netflix）供图（图片严禁转载复制）"></div>
 
 《可能的爱》剧照 奈飞（Netflix）供图（图片严禁转载复制）
 
@@ -184,11 +254,11 @@ lizhengyun@yna.co.kr
 
 美国《滚石》杂志、英国广播公司（BBC）及美国前总统奥巴马也将该片列为年度佳片。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/09/21/PYH2026092115250088100_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：9月21日，在首尔龙山区的CGV星聚汇龙山爱宝客商场店，演员赵寅成（左起）、曹汝贞、导演李沧东和演员薛景求出席《可能的爱》试映会暨记者座谈会。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F09%2F21%2FPYH2026092115250088100_P4.jpg&q=75" alt="资料图片：9月21日，在首尔龙山区的CGV星聚汇龙山爱宝客商场店，演员赵寅成（左起）、曹汝贞、导演李沧东和演员薛景求出席《可能的爱》试映会暨记者座谈会。 韩联社"></div>
 
 资料图片：9月21日，在首尔龙山区的CGV星聚汇龙山爱宝客商场店，演员赵寅成（左起）、曹汝贞、导演李沧东和演员薛景求出席《可能的爱》试映会暨记者座谈会。 韩联社
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/08/25/PYH2026082514590088100_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：8月25日，新片《可能的爱》发布会在首尔麻浦区举行。图为主演赵寅成（左起）、曹汝贞、全度妍和薛景求在活动上摆出比心手势接受记者拍照。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F08%2F25%2FPYH2026082514590088100_P4.jpg&q=75" alt="资料图片：8月25日，新片《可能的爱》发布会在首尔麻浦区举行。图为主演赵寅成（左起）、曹汝贞、全度妍和薛景求在活动上摆出比心手势接受记者拍照。 韩联社"></div>
 
 资料图片：8月25日，新片《可能的爱》发布会在首尔麻浦区举行。图为主演赵寅成（左起）、曹汝贞、全度妍和薛景求在活动上摆出比心手势接受记者拍照。 韩联社
 
@@ -214,7 +284,7 @@ lizhengyun@yna.co.kr
 
 分析认为，中东战事持续不断，导致油价大涨、汇率下跌，更多游客选择短程旅游，这也带动韩中民航客运量大增。加上在中日关系持续恶化的背景下，中国赴日游需求下降，在一定程度上拉动韩中民航客运量增长。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2025/12/23/PYH2025122302790001300_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：仁川国际机场 韩联社"></div><p align="center"><em>资料图片：仁川国际机场 韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2025%2F12%2F23%2FPYH2025122302790001300_P4.jpg&q=75" alt="资料图片：仁川国际机场 韩联社"></div><p align="center"><em>资料图片：仁川国际机场 韩联社</em></p>
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
@@ -262,7 +332,7 @@ KOSDAQ开盘报722.30点，较前一交易日上升14.42点。
 
 警方对两人采取禁止出境措施，并扣押他们持有的相机和手机，正进行相关调查。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/01/11/PYH2026011101240005600_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：济州国际机场 韩联社"></div><p align="center"><em>资料图片：济州国际机场 韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F01%2F11%2FPYH2026011101240005600_P4.jpg&q=75" alt="资料图片：济州国际机场 韩联社"></div><p align="center"><em>资料图片：济州国际机场 韩联社</em></p>
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
@@ -284,7 +354,7 @@ KOSDAQ开盘报722.30点，较前一交易日上升14.42点。
 
 韩联社华盛顿12月13日电 美国总统特朗普在二十国集团（G20）领导人峰会前夕表示，他将与韩国总统李在明会面。双方是否会借此次峰会之机另举行双边首脑会谈备受关注。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/09/23/PYH2026092310060088100_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：当地时间9月22日，在纽约，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F09%2F23%2FPYH2026092310060088100_P4.jpg&q=75" alt="资料图片：当地时间9月22日，在纽约，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）"></div>
 
 资料图片：当地时间9月22日，在纽约，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）
 
@@ -294,7 +364,7 @@ KOSDAQ开盘报722.30点，较前一交易日上升14.42点。
 
 若韩美首脑会谈得以举行，预计韩国建造核动力潜艇、扩大韩美核能合作等后续磋商将成为主要议题。双方可能就战时作战指挥权移交等韩美同盟议题，以及朝核问题、朝美对话等韩半岛局势相关事宜交换意见。经贸方面，双方或将讨论韩国对美投资计划等双边贸易协议的落实情况。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111910300088100_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：当地时间11月19日，在深圳国际交流中心，韩国总统李在明（右）在亚太经合组织第三十三次领导人非正式会议合影环节与美国总统特朗普握手致意。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F19%2FPYH2026111910300088100_P4.jpg&q=75" alt="资料图片：当地时间11月19日，在深圳国际交流中心，韩国总统李在明（右）在亚太经合组织第三十三次领导人非正式会议合影环节与美国总统特朗普握手致意。 韩联社"></div>
 
 资料图片：当地时间11月19日，在深圳国际交流中心，韩国总统李在明（右）在亚太经合组织第三十三次领导人非正式会议合影环节与美国总统特朗普握手致意。 韩联社
 
@@ -402,11 +472,11 @@ lizhengyun@yna.co.kr
 
 “对位研究”预测，明年两家公司竞争将更为白热化。从明年起，HBM4在各家公司销售额中占比有望达到两位数，随着HBM4出货量增加，三星电子在全球市场所占比重有望持续升高。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/cms/2026/06/24/85/PCM20260624000085990_P4.jpg?w=800&ssl=1&quality=75" alt="SK海力士和三星电子HBM4 韩联社/SK海力士和三星电子供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F06%2F24%2F85%2FPCM20260624000085990_P4.jpg&q=75" alt="SK海力士和三星电子HBM4 韩联社/SK海力士和三星电子供图（图片严禁转载复制）"></div>
 
 SK海力士和三星电子HBM4 韩联社/SK海力士和三星电子供图（图片严禁转载复制）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/13/ACK20261213000700881_01_i_P4.jpg?w=800&ssl=1&quality=75" alt="2025年第三季度到2026年第三季度全球HBM市场份额，橙色为SK海力士，蓝色为三星电子。 “对位研究”供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F13%2FACK20261213000700881_01_i_P4.jpg&q=75" alt="2025年第三季度到2026年第三季度全球HBM市场份额，橙色为SK海力士，蓝色为三星电子。 “对位研究”供图（图片严禁转载复制）"></div>
 
 2025年第三季度到2026年第三季度全球HBM市场份额，橙色为SK海力士，蓝色为三星电子。 “对位研究”供图（图片严禁转载复制）
 
@@ -430,133 +500,13 @@ SK海力士和三星电子HBM4 韩联社/SK海力士和三星电子供图（图�
 
 值得一提的是五分位拥有的房地产资产年均增幅6.3%，在五个分位中居首。相反，一、二分位的房地产资产增幅几乎为零。由此推测，房产价格上升对净资产差距扩大产生较大影响。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/cms/2019/08/22/77/PCM20190822000177990_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片 韩联社"></div><p align="center"><em>资料图片 韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2019%2F08%2F22%2F77%2FPCM20190822000177990_P4.jpg&q=75" alt="资料图片 韩联社"></div><p align="center"><em>资料图片 韩联社</em></p>
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214003400038_P1.jpg&q=75" alt="特朗普称将在G20峰会期间与李在明会面"></div><p align="center"><em>特朗普称将在G20峰会期间与李在明会面</em></p>
 
 > 原文出處：[韩贫富差距加剧 上游两成家庭拥有超六成净资产 | 韩联社](https://cn.yna.co.kr/view/ACK20261213000600881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 韩联社主办河南国际越野跑嘉年华圆满落幕 | 韩联社
-
-*2026-12-13 14:44｜张黎莉*
-
-韩联社河南12月13日电 由韩国联合通讯社（韩联社）、京畿道河南市政府、韩国体育大学共同主办的2026年韩联社河南国际越野跑嘉年华（YHITF）13日圆满落幕。
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/13/PYH2026121301660006100_P4.jpg?w=800&ssl=1&quality=70" alt="12月13日，在河南市举行的2026年韩联社河南国际越野跑嘉年华上，28公里越野跑参赛人员正冲出跑道。 韩联社"></div>
-
-12月13日，在河南市举行的2026年韩联社河南国际越野跑嘉年华上，28公里越野跑参赛人员正冲出跑道。 韩联社
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/13/PYH2026121301720006100_P4.jpg?w=800&ssl=1&quality=75" alt="12月13日，在河南市举行的2026年韩联社河南国际越野跑嘉年华上，28公里越野跑参赛人员正在出发。 韩联社"></div>
-
-12月13日，在河南市举行的2026年韩联社河南国际越野跑嘉年华上，28公里越野跑参赛人员正在出发。 韩联社
-
-本次大赛前一天开幕。来自34个国家和地区的约5000人参赛，其中近300人为外籍人士。前一天赛事进行了5公里、10公里公路跑和15公里越野跑比赛，13日赛事进行了10公里公路跑和28公里越野跑赛事。本次比赛路线由巴塞罗那奥运会马拉松金牌得主、韩国国民体育振兴公团田径队主教练 黄永祚 主导设计。路线以生态水滨地标渼沙赛艇公园为起点，延伸至风光秀美的江边道路、河南名山黔丹山和联合国教科文组织世界文化遗产南汉山城。
-
-得益于组委会针对冬季山路潜在风险提前制定的周密安全防范措施，此次大赛成功实现了“安全零事故”。大韩红十字山岳救助队在现场全程护航，随时应对突发状况，河南警察署和河南市政府志愿者也投入现场安全管理，为赛事顺利进行提供保障。大韩越野跑协会负责山岳赛道运营，200余名韩国体育大学学生出色地发挥了“幕后功臣”的作用，积极参与安全和运营管理。
-
-为保护自然环境并推动环保型越野跑文化的深入发展，主办方还开展了“生态跑”（Eco-Run）活动，来自河南市、国民体育振兴公团、河南市企业家协会等单位的相关人士对比赛路线进行了清理维护，并开展垃圾清理等环保活动。（完）
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/13/PYH2026121301800001300_P4.jpg?w=800&ssl=1&quality=75" alt="12月13日，在河南市举行的2026年韩联社河南国际越野跑嘉年华上，28公里越野跑参赛人员正在出发。 韩联社"></div>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/13/PYH2026121301860001300_P4.jpg?w=800&ssl=1&quality=75" alt="12月13日，在河南市举行的2026年韩联社河南国际越野跑嘉年华上，28公里越野跑参赛人员正在出发。 韩联社"></div>
-
-zhanglili456@yna.co.kr
-
-【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214003400038_P1.jpg&q=75" alt="特朗普称将在G20峰会期间与李在明会面"></div><p align="center"><em>特朗普称将在G20峰会期间与李在明会面</em></p>
-
-> 原文出處：[韩联社主办河南国际越野跑嘉年华圆满落幕 | 韩联社](https://cn.yna.co.kr/view/ACK20261213000500881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 韩政府或不在今年圣诞和元旦实施特赦 | 韩联社
-
-*2026-12-13 11:31｜边龙珠*
-
-韩联社首尔12月13日电 据韩国司法界和政治界13日消息，预计政府不会在圣诞节和新年到来之际实施特别赦免。
-
-特别赦免的流程通常为，由法务部先研讨赦免对象和标准，随后由赦免审查委员会开会审查特赦对象；之后，法务部长官向总统汇报审查结果，总统在经国务会议审议后最终敲定特赦对象。特赦筹备流程通常耗时一个月左右，但据悉，法务部尚未启动赦免对象分类工作。
-
-总统李在明去年8月在光复节之际对共83.6687万人实施特别赦免，但是在去年圣诞节和今年元旦、光复节之际没有实施特赦。
-
-另外，法务部将于15日前后召开假释审查委员会会议，敲定圣诞节假释对象。（完）
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/10/13/PYH2026101312300001300_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：法务部大楼 韩联社"></div><p align="center"><em>资料图片：法务部大楼 韩联社</em></p>
-
-【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
-
-详讯：韩国光复节特赦84万人 含革新党前党首曹国
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214003400038_P1.jpg&q=75" alt="特朗普称将在G20峰会期间与李在明会面"></div><p align="center"><em>特朗普称将在G20峰会期间与李在明会面</em></p>
-
-> 原文出處：[韩政府或不在今年圣诞和元旦实施特赦 | 韩联社](https://cn.yna.co.kr/view/ACK20261213000400881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 韩联社主办河南国际越野跑嘉年华圆满举行 | 韩联社
-
-*2026-12-13 11:19｜张黎莉*
-
-韩联社河南12月13日电 由韩国联合通讯社（韩联社）、京畿道河南市政府、韩国体育大学共同主办的2026年韩联社河南国际越野跑嘉年华（YHITF）12日隆重开幕。
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/12/PYH2026121201920006100_P4.jpg?w=800&ssl=1&quality=70" alt="12月12日，在河南市，2026年韩联社河南国际越野跑嘉年华开幕，图为参赛人员冲出跑道。 韩联社"></div>
-
-12月12日，在河南市，2026年韩联社河南国际越野跑嘉年华开幕，图为参赛人员冲出跑道。 韩联社
-
-天气虽有些寒冷，但参赛者们奋力冲出起跑线，向终点挑战。本次比赛第一天为5公里、10公里公路路线、15公里越野跑赛道，次日为10公里公路路线、28公里越野跑赛道。来自34个国家和地区的约5000人参赛，其中近300人为外籍人士。
-
-韩联社社长黄大一、河南市市长李贤在、文化体育观光部第二次官（副部长）金大显等人士出席开幕式。黄大一在开幕致辞中表示，此次活动是超越竞争，将文化和社区融为一体、实现团结和互惠共赢的全球性庆典，希望今日的参赛者都能收获完成比赛的成就感，并留下难忘而珍贵的回忆。
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/12/PYH2026121202130001300_P4.jpg?w=800&ssl=1&quality=75" alt="12月12日，在河南市举行的2026年韩联社河南国际越野跑嘉年华上，韩联社社长黄大一致开幕词。 韩联社"></div>
-
-12月12日，在河南市举行的2026年韩联社河南国际越野跑嘉年华上，韩联社社长黄大一致开幕词。 韩联社
-
-河南传统艺术团、国家代表啦啦队、女团ROSE QUEEN等在开幕式上献上了精彩表演。著名歌手仁顺伊也为大赛登台献艺。赛后，为保护自然环境并推动环保型越野跑文化的深入发展，主办方还开展了“生态跑”（Eco-Run）活动，来自河南市、国民体育振兴公团、河南市企业家协会等单位的相关人士对比赛路线进行了清理维护，并开展垃圾清理等环保活动。（完）
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/12/PYH2026121202020006100_P4.jpg?w=800&ssl=1&quality=50" alt="12月12日，在河南市，2026年韩联社河南国际越野跑嘉年华开幕，图为参赛人员冲出跑道。 韩联社"></div>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/12/PYH2026121201970006100_P4.jpg?w=800&ssl=1&quality=65" alt="12月12日，在河南市，2026年韩联社河南国际越野跑嘉年华开幕，图为参赛人员冲出跑道。 韩联社"></div>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/12/PYH2026121201930006100_P4.jpg?w=800&ssl=1&quality=30" alt="12月12日，在河南市，2026年韩联社河南国际越野跑嘉年华开幕，图为参赛人员出发。 韩联社"></div>
-
-12月12日，在河南市，2026年韩联社河南国际越野跑嘉年华开幕，图为参赛人员出发。 韩联社
-
-zhanglili456@yna.co.kr
-
-【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214003400038_P1.jpg&q=75" alt="特朗普称将在G20峰会期间与李在明会面"></div><p align="center"><em>特朗普称将在G20峰会期间与李在明会面</em></p>
-
-> 原文出處：[韩联社主办河南国际越野跑嘉年华圆满举行 | 韩联社](https://cn.yna.co.kr/view/ACK20261213000300881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 李在明启程赴美 将出席G20领导人峰会 | 韩联社
-
-*2026-12-13 10:10｜边龙珠*
-
-韩联社首尔12月13日电 韩国总统李在明13日启程前往美国，出席二十国集团（G20）领导人第二十一次峰会。
-
-李在明将先访问美国迈阿密，同当地韩侨座谈，14日至15日出席G20峰会。在14日的第一阶段会议上，李在明将以“发展及放宽管制”为主题发表讲话，并出席美国总统特朗普举办的招待会和晚宴，与各国领导人互动。在15日的第二阶段会议上，李在明将以能源为主题发表讲话，并将在第三阶段会议上参加以创新为主题的讨论，之后出席闭幕式。
-
-总统府青瓦台高级人士最近在记者会上表示，正在推进李在明借G20之机同主要国家领导人举行会谈。李在明是否将同特朗普举行会谈备受关注。（完）
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/07/24/PYH2026072408310001300_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：7月24日，在首尔机场，李在明夫妇开启美国和南美之旅。 韩联社"></div>
-
-资料图片：7月24日，在首尔机场，李在明夫妇开启美国和南美之旅。 韩联社
-
-【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
-
-李在明13日起出访美国和秘鲁 将出席G20峰会
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214003400038_P1.jpg&q=75" alt="特朗普称将在G20峰会期间与李在明会面"></div><p align="center"><em>特朗普称将在G20峰会期间与李在明会面</em></p>
-
-> 原文出處：[李在明启程赴美 将出席G20领导人峰会 | 韩联社](https://cn.yna.co.kr/view/ACK20261213000200881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -570,7 +520,7 @@ zhanglili456@yna.co.kr
 
 当天上午，国会行政安全委员会和文化体育观光委员会在执政党共同民主党的主导下表决通过针对两人的人事听证报告，最大在野党国民力量所属议员集体离场表示抗议。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/14/ACK20261214001800881_01_i_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：韩俊镐（左）和姜由桢 韩联社"></div><p align="center"><em>资料图片：韩俊镐（左）和姜由桢 韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F14%2FACK20261214001800881_01_i_P4.jpg&q=75" alt="资料图片：韩俊镐（左）和姜由桢 韩联社"></div><p align="center"><em>资料图片：韩俊镐（左）和姜由桢 韩联社</em></p>
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
@@ -596,7 +546,7 @@ zhanglili456@yna.co.kr
 
 在韩国，长官级（部长级）官员被提名人须经国会人事听证会，但获得任命并不需要国会同意，听证会被认为是“走形式”。须获国会同意的内阁成员只有国务总理一职。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121405110001300_P4.jpg?w=800&ssl=1&quality=75" alt="12月14日，国会行政安全委员会召开全会，表决通过韩俊镐人事听证报告。国民力量议员们离开会场，以示反对。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121405110001300_P4.jpg&q=75" alt="12月14日，国会行政安全委员会召开全会，表决通过韩俊镐人事听证报告。国民力量议员们离开会场，以示反对。 韩联社"></div>
 
 12月14日，国会行政安全委员会召开全会，表决通过韩俊镐人事听证报告。国民力量议员们离开会场，以示反对。 韩联社
 
@@ -626,7 +576,7 @@ zhanglili456@yna.co.kr
 
 双方此前商定于12月在华盛顿举行双边会谈，并在此基础上于明年初举行第58次韩美安保会议（SCM）。预计双方此次将着力缩小在战时作战指挥权移交问题上的分歧，为明年初的安保会议取得实质性成果铺路。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/10/28/PYH2026102812350001300_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：10月28日，在菲律宾宿务，韩国国防部长官姜信哲（右）同美国战争部长赫格塞思举行会晤。 韩联社/国防部供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F10%2F28%2FPYH2026102812350001300_P4.jpg&q=75" alt="资料图片：10月28日，在菲律宾宿务，韩国国防部长官姜信哲（右）同美国战争部长赫格塞思举行会晤。 韩联社/国防部供图（图片严禁转载复制）"></div>
 
 资料图片：10月28日，在菲律宾宿务，韩国国防部长官姜信哲（右）同美国战争部长赫格塞思举行会晤。 韩联社/国防部供图（图片严禁转载复制）
 
@@ -644,7 +594,7 @@ lizhengyun@yna.co.kr
 
 韩联社华盛顿12月13日电 美国总统特朗普在二十国集团（G20）领导人峰会前夕表示，他将与韩国总统李在明会面。双方是否会借此次峰会之机另举行双边首脑会谈备受关注。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/09/23/PYH2026092310060088100_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：当地时间9月22日，在纽约，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F09%2F23%2FPYH2026092310060088100_P4.jpg&q=75" alt="资料图片：当地时间9月22日，在纽约，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）"></div>
 
 资料图片：当地时间9月22日，在纽约，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）
 
@@ -654,7 +604,7 @@ lizhengyun@yna.co.kr
 
 若韩美首脑会谈得以举行，预计韩国建造核动力潜艇、扩大韩美核能合作等后续磋商将成为主要议题。双方可能就战时作战指挥权移交等韩美同盟议题，以及朝核问题、朝美对话等韩半岛局势相关事宜交换意见。经贸方面，双方或将讨论韩国对美投资计划等双边贸易协议的落实情况。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111910300088100_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：当地时间11月19日，在深圳国际交流中心，韩国总统李在明（右）在亚太经合组织第三十三次领导人非正式会议合影环节与美国总统特朗普握手致意。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F19%2FPYH2026111910300088100_P4.jpg&q=75" alt="资料图片：当地时间11月19日，在深圳国际交流中心，韩国总统李在明（右）在亚太经合组织第三十三次领导人非正式会议合影环节与美国总统特朗普握手致意。 韩联社"></div>
 
 资料图片：当地时间11月19日，在深圳国际交流中心，韩国总统李在明（右）在亚太经合组织第三十三次领导人非正式会议合影环节与美国总统特朗普握手致意。 韩联社
 
@@ -678,7 +628,7 @@ lizhengyun@yna.co.kr
 
 另外，法务部将于15日前后召开假释审查委员会会议，敲定圣诞节假释对象。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/10/13/PYH2026101312300001300_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：法务部大楼 韩联社"></div><p align="center"><em>资料图片：法务部大楼 韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F10%2F13%2FPYH2026101312300001300_P4.jpg&q=75" alt="资料图片：法务部大楼 韩联社"></div><p align="center"><em>资料图片：法务部大楼 韩联社</em></p>
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
@@ -716,13 +666,13 @@ lizhengyun@yna.co.kr
 
 韩联社首尔12月11日电 韩国国家情报院（国情院）院长被提名人康锦实11日就在野党方面质疑其“亲华倾向”一事回应称，除中国外，她还与美国进行了不少交流。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/11/PYH2026121107580001300_P4.jpg?w=800&ssl=1&quality=75" alt="12月11日，在国会，康锦实出席国会情报委员会的人事听证会。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F11%2FPYH2026121107580001300_P4.jpg&q=75" alt="12月11日，在国会，康锦实出席国会情报委员会的人事听证会。 韩联社"></div>
 
 12月11日，在国会，康锦实出席国会情报委员会的人事听证会。 韩联社
 
 康锦实当天在国会情报委员会人事听证会上表述如上。她表示，自己曾受聘为中国地方政府特别顾问的2013年和2014年，恰好是不少韩国律所和企业积极进军中国的时期。特别顾问一职是无薪名誉职务，主要负责开展招商引资活动。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/11/PYH2026121105080001300_P4.jpg?w=800&ssl=1&quality=75" alt="12月11日，在国会，康锦实（左）在国会情报委员会人事听证会上递交宣誓书。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F11%2FPYH2026121105080001300_P4.jpg&q=75" alt="12月11日，在国会，康锦实（左）在国会情报委员会人事听证会上递交宣誓书。 韩联社"></div>
 
 12月11日，在国会，康锦实（左）在国会情报委员会人事听证会上递交宣誓书。 韩联社
 
@@ -744,7 +694,7 @@ lizhengyun@yna.co.kr
 
 去年6月，韩国水电与核电公司同捷克电力公司所属的杜库凡尼二期电厂公司签署了，合同金额为26万亿韩元（约合人民币1302亿元）。据此，韩企将在杜库凡尼地区修建两座装机容量1吉瓦（GW）级的反应堆。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/11/PYH2026121106700088100_P4.jpg?w=800&ssl=1&quality=75" alt="12月11日，在韩国总统府青瓦台，总统李在明（右）接见捷克副总理兼工贸部长卡雷尔·哈夫利切克。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F11%2FPYH2026121106700088100_P4.jpg&q=75" alt="12月11日，在韩国总统府青瓦台，总统李在明（右）接见捷克副总理兼工贸部长卡雷尔·哈夫利切克。 韩联社"></div>
 
 12月11日，在韩国总统府青瓦台，总统李在明（右）接见捷克副总理兼工贸部长卡雷尔·哈夫利切克。 韩联社
 
@@ -770,7 +720,7 @@ lizhengyun@yna.co.kr
 
 就第二次会议将何时举行的提问，魏圣洛回答，希望第二次会议能尽早举行，但目前尚不宜提及具体时间。被问及双方能否在第二次会议上大概制定出核能合作时间表时，魏圣洛说，预计能做到。因为已经耽误了不少时间，我提议抓紧时间推进磋商进程，但具体内容有待在会上商榷。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/11/ACK20261211000200881_03_i_P4.jpg?w=800&ssl=1&quality=75" alt="当地时间12月10日，在美国华盛顿特区联合车站，魏圣洛回答韩媒记者提问。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F11%2FACK20261211000200881_03_i_P4.jpg&q=75" alt="当地时间12月10日，在美国华盛顿特区联合车站，魏圣洛回答韩媒记者提问。 韩联社"></div>
 
 当地时间12月10日，在美国华盛顿特区联合车站，魏圣洛回答韩媒记者提问。 韩联社
 
@@ -792,11 +742,15 @@ lizhengyun@yna.co.kr
 
 当天早些时候，国会召开全体会议，在执政党共同民主党的主导下表决通过曹喜大弹劾案。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/cms/2026/05/06/62/PCM20260506000062990_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：青瓦台 韩联社"></div><p align="center"><em>资料图片：青瓦台 韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F05%2F06%2F62%2FPCM20260506000062990_P4.jpg&q=75" alt="资料图片：青瓦台 韩联社"></div><p align="center"><em>资料图片：青瓦台 韩联社</em></p>
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
 详讯：韩国国会通过最高院院长曹喜大弹劾案
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121411330088100_P2.jpg&q=75" alt="首尔大学生支持弹劾最高院长"></div><p align="center"><em>首尔大学生支持弹劾最高院长</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121404610088100_P2.jpg&q=75" alt="李在明在美与韩人韩侨座谈"></div><p align="center"><em>李在明在美与韩人韩侨座谈</em></p>
 
 > 原文出處：[韩总统府就国会通过最高院院长弹劾案表态 | 韩联社](https://cn.yna.co.kr/view/ACK20261210006000881?section=politics/index)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
@@ -832,7 +786,7 @@ lizhengyun@yna.co.kr
 
 韩联社首尔12月10日电 韩国国会10日召开全体会议，在执政党共同民主党的主导下表决通过大法院（最高法院）院长曹喜大弹劾案。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121023090001300_P4.jpg?w=800&ssl=1&quality=75" alt="12月10日，在韩国国会，国民力量议员们手举标语牌，抗议弹劾大法院院长曹喜大。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F10%2FPYH2026121023090001300_P4.jpg&q=75" alt="12月10日，在韩国国会，国民力量议员们手举标语牌，抗议弹劾大法院院长曹喜大。 韩联社"></div>
 
 12月10日，在韩国国会，国民力量议员们手举标语牌，抗议弹劾大法院院长曹喜大。 韩联社
 
@@ -844,13 +798,13 @@ lizhengyun@yna.co.kr
 
 民主党党首金民锡表示，国会本着对宪法和历史负责的使命感作出了重大决断，希望宪法法院根据宪法和法律作出客观且严肃的判断。国民力量党鞭郑点植则表示，今天的不当弹劾不是针对曹喜大一人，而是针对司法部门、宪法秩序和全体国民。他呼吁各方团结一心，行使抵抗不公与压迫的权利。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121021290001300_P4.jpg?w=800&ssl=1&quality=75" alt="12月10日，在韩国国会，国会议长赵正湜前往全体会议会场。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F10%2FPYH2026121021290001300_P4.jpg&q=75" alt="12月10日，在韩国国会，国会议长赵正湜前往全体会议会场。 韩联社"></div>
 
 12月10日，在韩国国会，国会议长赵正湜前往全体会议会场。 韩联社
 
 9日下午3时许，共同民主党和四大进步派政党向国会提出关于弹劾曹喜大的议案。弹劾案列举六大弹劾理由，包括曹喜大在“12·3”紧急戒严事件发生时未履行守护司法权的职责；审理在野党有力总统候选人违反《公职选举法》一案时采用不寻常的审判程序等；长期不行使大法官提请权并拒绝再次提请；内乱案庭审程序存在瑕疵等。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121021900001300_P4.jpg?w=800&ssl=1&quality=75" alt="12月10日，在韩国国会，国民力量议员们手举标语牌，抗议弹劾大法院院长曹喜大。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F10%2FPYH2026121021900001300_P4.jpg&q=75" alt="12月10日，在韩国国会，国民力量议员们手举标语牌，抗议弹劾大法院院长曹喜大。 韩联社"></div>
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
@@ -872,7 +826,7 @@ lizhengyun@yna.co.kr
 
 曹喜大表示，两起案件的审判程序均属于大法院依据《刑事诉讼法》等法律行使审判职权的范畴，不违宪、不违法。推进审判程序本身也属于司法职权范畴，在缺乏依据的情况下，仅以程序存在瑕疵为由发起弹劾，有侵害司法独立之虞。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/10/ACK20261210005800881_01_i_P4.jpg?w=800&ssl=1&quality=75" alt="12月10日，在韩国大法院，曹喜大发表立场。 韩联社/联合采访团"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F10%2FACK20261210005800881_01_i_P4.jpg&q=75" alt="12月10日，在韩国大法院，曹喜大发表立场。 韩联社/联合采访团"></div>
 
 12月10日，在韩国大法院，曹喜大发表立场。 韩联社/联合采访团
 
@@ -916,7 +870,7 @@ lizhengyun@yna.co.kr
 
 9日下午3时许，共同民主党和四大进步派政党向国会提出关于弹劾曹喜大的议案。弹劾案列举六大弹劾理由，包括曹喜大在“12·3”紧急戒严事态发生时未履行守护司法权的职责；审理在野党有力总统候选人违反《公职选举法》一案时适用不寻常的审判程序等。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121003150001300_P4.jpg?w=800&ssl=1&quality=75" alt="12月10日，大法院院长曹喜大走入大法院。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F10%2FPYH2026121003150001300_P4.jpg&q=75" alt="12月10日，大法院院长曹喜大走入大法院。 韩联社"></div>
 
 12月10日，大法院院长曹喜大走入大法院。 韩联社
 
@@ -947,6 +901,10 @@ lizhengyun@yna.co.kr
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2023%2F08%2F24%2F18%2FPCM20230824000118990_P4.jpg&q=75" alt="韩联社快讯"></div><p align="center"><em>韩联社快讯</em></p>
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121411330088100_P2.jpg&q=75" alt="首尔大学生支持弹劾最高院长"></div><p align="center"><em>首尔大学生支持弹劾最高院长</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121404610088100_P2.jpg&q=75" alt="李在明在美与韩人韩侨座谈"></div><p align="center"><em>李在明在美与韩人韩侨座谈</em></p>
 
 快讯：韩国国会通过最高院院长曹喜大弹劾案
 
@@ -982,7 +940,7 @@ lizhengyun@yna.co.kr
 
 李在明还将视察秘鲁海军造船厂，随后离开秘鲁前往加拿大温哥华，与当地韩侨举行午餐座谈会，之后回国。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111922230001300_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：2026年11月19日，在中国深圳宝安国际机场，李在明（右）和夫人金惠景启程回国。图为李在明和金惠景在总统专机“空军一号”舷梯上向前来送行的人士挥手致意。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F19%2FPYH2026111922230001300_P4.jpg&q=75" alt="资料图片：2026年11月19日，在中国深圳宝安国际机场，李在明（右）和夫人金惠景启程回国。图为李在明和金惠景在总统专机“空军一号”舷梯上向前来送行的人士挥手致意。 韩联社"></div>
 
 资料图片：2026年11月19日，在中国深圳宝安国际机场，李在明（右）和夫人金惠景启程回国。图为李在明和金惠景在总统专机“空军一号”舷梯上向前来送行的人士挥手致意。 韩联社
 
@@ -1004,7 +962,7 @@ lizhengyun@yna.co.kr
 
 后表示，我去年访美时原本计划加快推进韩美涉及核动力潜艇、核燃料浓缩与乏燃料后处理、战时作战指挥权移交等安全磋商进程，但由于众所周知的原因，相关磋商过去一年来处于停摆状态。我愿在此行中寻找突破口，推动相关磋商取得进展。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/cms/2025/12/18/72/PCM20251218000072990_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：青瓦台标志 韩联社"></div><p align="center"><em>资料图片：青瓦台标志 韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2025%2F12%2F18%2F72%2FPCM20251218000072990_P4.jpg&q=75" alt="资料图片：青瓦台标志 韩联社"></div><p align="center"><em>资料图片：青瓦台标志 韩联社</em></p>
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
@@ -1138,6 +1096,44 @@ lizhengyun@yna.co.kr
 
 
 ---
+### 股市收盘：KOSDAQ▲26.29 | 韩联社
+
+*2026-12-14 15:33｜中文新闻组*
+
+KOSDAQ收盘报734.17点，较前一交易日上升26.29点。
+
+【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+> 原文出處：[股市收盘：KOSDAQ▲26.29 | 韩联社](https://cn.yna.co.kr/view/ACK20261214002200881?section=economy/index)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 股市收盘：KOSPI▲66.92 | 韩联社
+
+*2026-12-14 15:32｜中文新闻组*
+
+KOSPI收盘报5131.24点，较前一交易日上升66.92点。
+
+【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+> 原文出處：[股市收盘：KOSPI▲66.92 | 韩联社](https://cn.yna.co.kr/view/ACK20261214002100881?section=economy/index)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 15：30外汇汇率：1美元=1322.3韩元 | 韩联社
+
+*2026-12-14 15:30｜中文新闻组*
+
+韩元对美元汇率报1322.3，较前一交易日上升5.4韩元。
+
+【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+15：30外汇汇率：1美元=1322.3韩元
+
+> 原文出處：[15：30外汇汇率：1美元=1322.3韩元 | 韩联社](https://cn.yna.co.kr/view/ACK20261214002000881?section=economy/index)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 股市开盘：KOSPI▲98.84 | 韩联社
 
 *2026-12-14 09:01｜中文新闻组*
@@ -1145,6 +1141,10 @@ lizhengyun@yna.co.kr
 KOSPI开盘报5163.16点，较前一交易日上升98.84点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121411330088100_P2.jpg&q=75" alt="首尔大学生支持弹劾最高院长"></div><p align="center"><em>首尔大学生支持弹劾最高院长</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121404610088100_P2.jpg&q=75" alt="李在明在美与韩人韩侨座谈"></div><p align="center"><em>李在明在美与韩人韩侨座谈</em></p>
 
 > 原文出處：[股市开盘：KOSPI▲98.84 | 韩联社](https://cn.yna.co.kr/view/ACK20261214000600881?section=economy/index)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
@@ -1157,6 +1157,10 @@ KOSPI开盘报5163.16点，较前一交易日上升98.84点。
 KOSDAQ开盘报722.30点，较前一交易日上升14.42点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121411330088100_P2.jpg&q=75" alt="首尔大学生支持弹劾最高院长"></div><p align="center"><em>首尔大学生支持弹劾最高院长</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121404610088100_P2.jpg&q=75" alt="李在明在美与韩人韩侨座谈"></div><p align="center"><em>李在明在美与韩人韩侨座谈</em></p>
 
 > 原文出處：[股市开盘：KOSDAQ▲14.42 | 韩联社](https://cn.yna.co.kr/view/ACK20261214000500881?section=economy/index)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
 
@@ -1172,76 +1176,14 @@ KOSDAQ开盘报722.30点，较前一交易日上升14.42点。
 
 “对位研究”预测，明年两家公司竞争将更为白热化。从明年起，HBM4在各家公司销售额中占比有望达到两位数，随着HBM4出货量增加，三星电子在全球市场所占比重有望持续升高。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/cms/2026/06/24/85/PCM20260624000085990_P4.jpg?w=800&ssl=1&quality=75" alt="SK海力士和三星电子HBM4 韩联社/SK海力士和三星电子供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F06%2F24%2F85%2FPCM20260624000085990_P4.jpg&q=75" alt="SK海力士和三星电子HBM4 韩联社/SK海力士和三星电子供图（图片严禁转载复制）"></div>
 
 SK海力士和三星电子HBM4 韩联社/SK海力士和三星电子供图（图片严禁转载复制）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/13/ACK20261213000700881_01_i_P4.jpg?w=800&ssl=1&quality=75" alt="2025年第三季度到2026年第三季度全球HBM市场份额，橙色为SK海力士，蓝色为三星电子。 “对位研究”供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F13%2FACK20261213000700881_01_i_P4.jpg&q=75" alt="2025年第三季度到2026年第三季度全球HBM市场份额，橙色为SK海力士，蓝色为三星电子。 “对位研究”供图（图片严禁转载复制）"></div>
 
 2025年第三季度到2026年第三季度全球HBM市场份额，橙色为SK海力士，蓝色为三星电子。 “对位研究”供图（图片严禁转载复制）
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
 > 原文出處：[三星电子和SK海力士全球HBM市场份额差距大幅缩小 | 韩联社](https://cn.yna.co.kr/view/ACK20261213000700881?section=economy/index)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 韩贫富差距加剧 上游两成家庭拥有超六成净资产 | 韩联社
-
-*2026-12-13 15:02｜边龙珠*
-
-韩联社世宗12月13日电 韩国国家数据处13日发布的一份调查结果显示，韩国净资产位居前20%的家庭占整体家庭净资产的65.5%。这显示了财富进一步向高资产群体集中。
-
-据调查，今年（以下均以调查年份为准）净资产（资产减负债）上游20%家庭（五分位）平均净资产为16.2914亿韩元（约合人民币820万元），从2017年至今年的年均增幅达到6.2%，较整体平均增幅（5.2%）高出1个百分点，在五个收入分级中最大。收入上游21%~40%家庭（四分位）的净资产年均增幅为4%，收入下游20%家庭（一分位）为3.4%，收入上游41~60%（三分位）为2.9%，收入下游21~40%（二分位）为2.6%。
-
-同期，五分位的净资产在整体家庭净资产中比重从60%扩大到65.5%。相反，二分位占比从5.3%下降至4.3%，三分位占比从12%下降至9.9%，四分位占比从22.1%下滑至19.9%，一分位占比从0.6%略降至0.5%。
-
-值得一提的是五分位拥有的房地产资产年均增幅6.3%，在五个分位中居首。相反，一、二分位的房地产资产增幅几乎为零。由此推测，房产价格上升对净资产差距扩大产生较大影响。（完）
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/cms/2019/08/22/77/PCM20190822000177990_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片 韩联社"></div><p align="center"><em>资料图片 韩联社</em></p>
-
-【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
-
-> 原文出處：[韩贫富差距加剧 上游两成家庭拥有超六成净资产 | 韩联社](https://cn.yna.co.kr/view/ACK20261213000600881?section=economy/index)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 韩政府时隔半年下调成品油最高限价 | 韩联社
-
-*2026-12-11 21:41｜尹洪京*
-
-韩联社世宗、首尔12月11日电 韩国产业通商部11日表示，考虑到国际油价趋稳等因素，政府自12日0时起实施的第十三轮成品油最高限价每升下调60韩元（约合人民币0.3元），为期两周。
-
-政府自6月底第七轮限价下调后连续冻结，此次时隔近半年再度下调最高限价。据此，汽油供应价格每升最高限价将为1724韩元，柴油1713韩元，煤油1320韩元，均与首轮最高限价一致。
-
-此外，政府将本轮最高限价适用期限从此前的四周缩短至两周，研究调整该制度的运行方式。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F11%2FPYH2026121112480001300_P4.jpg&q=75" alt="资料图片：首尔某加油站的油价牌，摄于12月11日。 韩联社"></div>
-
-资料图片：首尔某加油站的油价牌，摄于12月11日。 韩联社
-
-【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
-
-> 原文出處：[韩政府时隔半年下调成品油最高限价 | 韩联社](https://cn.yna.co.kr/view/ACK20261211003300881?section=economy/index)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 韩中数字广告数据可信度提升研讨会在首尔举行 | 韩联社
-
-*2026-12-11 21:18｜刘羽安*
-
-韩联社首尔12月11日电 韩国广播广告振兴公社（kobaco）和韩国广播学会11日表示，双方当天在首尔共同举办“韩中数字广告数据可信度提升研讨会”，与中国广告协会就应对数字广告虚假点击、夸大广告效果等问题的方案进行讨论。
-
-研讨会上，与会人士就建立广告交易基准数据客观认证与验证体系的必要性、中国应对无效流量（IVT）的相关案例及广告数据验证方案等进行了探讨。
-
-公社广告振兴本部长梁洪善（音）表示，提高数据可信度是夯实广告产业基础的重要工作。公社方面将以韩中合作为基础，探索符合韩国市场实际情况的解决方案。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F11%2FACK20261211003400881_01_i_P4.jpg&q=75" alt="韩中数字广告数据可信度提升研讨会合照 韩国广播广告振兴公社供图"></div>
-
-韩中数字广告数据可信度提升研讨会合照 韩国广播广告振兴公社供图
-
-【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
-
-韩中数字广告数据可信度提升研讨会在首尔举行
-
-> 原文出處：[韩中数字广告数据可信度提升研讨会在首尔举行 | 韩联社](https://cn.yna.co.kr/view/ACK20261211003400881?section=economy/index)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有｜自動轉載整理，如有出入以原文為準

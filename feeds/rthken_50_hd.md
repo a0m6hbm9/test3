@@ -1,3 +1,23 @@
+### Meta hit by outage for WhatsApp, Facebook, Instagram
+
+*2026-12-14 14:56*
+
+Meta hit by outage for WhatsApp, Facebook, Instagram
+
+2026-12-14 HKT 14:56
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881460_1_20261214144726.jpg&q=75" alt="The outages hit Meta services for WhatsApp, Facebook, Instagram and AI agent tool Muse. Illustration: Reuters"></div>
+
+The outages hit Meta services for WhatsApp, Facebook, Instagram and AI agent tool Muse. Illustration: Reuters
+
+Some global users of Instagram, WhatsApp and other platforms run by US tech giant Meta reported service outages on Monday. The DownDetector website, which tracks reports of outages, showed a surge in users unable to access Instagram from around noon Hong Kong time on Monday. More than 32,900 users had reported problems with Instagram as of 11.36pm Eastern time on Sunday, according to Downdetector, which tracks outages by collecting status reports from several sources, including user-submitted errors. DownDetector logs for WhatsApp, Facebook and AI agent tool Muse showed a similar pattern, although outage reports for those networks appeared to have peaked. The company's site that displays the status of Meta business products said three tools – WhatsApp Business Platform, Facebook Ads Manager and Marketing application programming interface – were experiencing "high disruptions" but all others had "no known issues". "We're working to get things back to normal as quickly as possible and we apologise for any inconvenience," a Meta spokesperson told BBC. (Agencies)
+
+Edited by Altis Wong
+
+> 原文出處：[Meta hit by outage for WhatsApp, Facebook, Instagram](https://news.rthk.hk/rthk/en/component/k2/1881460-20261214.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Two killed, 48 trapped in Indian coal mine blast
 
 *2026-12-14 13:40*
@@ -941,23 +961,3 @@ Anthony Joshua beat Tyson Fury by a majority decision to win the vacant WBA "sup
 Edited by Robert Kemp
 
 > 原文出處：[Joshua beats Fury as 'Battle of Britain' falls flat](https://news.rthk.hk/rthk/en/component/k2/1881260-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### HK to adopt London bullion market standards
-
-*2026-12-12 11:55*
-
-HK to adopt London bullion market standards
-
-2026-12-12 HKT 11:55
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881255_1_20261212103324.jpg&q=75" alt="Christopher Hui says the partnership will embed London Bullion Market Association standards in the SAR’s gold infrastructure. Photo: RTHK"></div>
-
-Christopher Hui says the partnership will embed London Bullion Market Association standards in the SAR’s gold infrastructure. Photo: RTHK
-
-Hong Kong will anchor its gold market development in internationally recognised delivery standards, Secretary for Financial Services and the Treasury Christopher Hui said on Saturday. He was speaking a day after the signing of a licensing agreement between Hong Kong Precious Metals Central Clearing Company and the London Bullion Market Association (LBMA). Speaking after appearing on RTHK, Hui said the partnership would embed the London association's standards into the city’s gold-market infrastructure. "The gold that goes into our system will make reference to the delivery list that is provided by the LBMA with a view to ensuring that our market as a whole is going to comply with the global standard," he said. "The overall mission of us developing a gold market in Hong Kong is to connect both international standards with the Asian liquidity and one of the underlying principles or items regarding these international standards will be the delivery list in the London Bullion Market Association." The list Hui referred to is the Good Delivery List, which is an official roster of gold and silver refineries accredited by the association. The Hong Kong clearing company said it would refer to the list to create and maintain its own roster of accredited refiners for the system. It will also check and verify that refiners of any bullion products accepted or deposited into the system meet the standards set out in the Good Delivery List. On Hong Kong’s new central clearing and settlement system for gold, expected to launch in the first quarter of 2027, Hui said the system has operated smoothly since its trial launch in July. "Before that is doable, we have to do several tests to ensure that the system is ready and also at the same time connect the current fiscal settlement system with the money settlement system in a way that we can do the DVP, delivery versus payment, in one go," he said. Bryan Chan, the clearing company’s chief executive, said on an RTHK radio programme that 11 banks are participating in the trial phase, including the three local note-issuing banks, major mainland lenders and various international financial institutions.
-
-Edited by Robert Kemp
-
-> 原文出處：[HK to adopt London bullion market standards](https://news.rthk.hk/rthk/en/component/k2/1881255-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準

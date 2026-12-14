@@ -1,8 +1,160 @@
+### 星空联盟获评为“全球最佳航空联盟” 连续七年获此殊荣
+
+*2026-12-14 14:51｜8world*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fstar_alliance_worlds_leading_airlines_alliance_2026.jpg%3Fitok%3DrvByHWSj&q=75" alt="星空联盟在2026年世界旅游大奖中，获评为“全球最佳航空联盟”。（图：星空联盟）"></div>
+
+星空联盟在2026年世界旅游大奖中，获评为“全球最佳航空联盟”。（图：星空联盟）
+
+新加坡航空公司所属的星空联盟在2026年世界旅游大奖中，获评为“全球最佳航空联盟”。这是联盟连续第七年获此殊荣。
+
+星空联盟首席执行长帕纳吉奥图利亚斯表示，对于再次获得这项肯定深感荣幸，并认为奖项反映了旅客及业界对联盟的信任。
+
+世界旅游大奖旨在表彰旅游、观光及酒店业的卓越表现，得奖者由全球符合资格的旅游业高管及消费者投票选出。
+
+星空联盟在2026年世界旅游大奖中，获评为“全球最佳航空联盟”。这是联盟连续第七年获此殊荣。
+
+新加坡航空公司所属的星空联盟（Star Alliance）今天（14日）发文告透露这一消息时说，奖项肯定了联盟在订票、机场服务和航班衔接等多个环节持续提升旅客出行体验所付出的努力。
+
+星空联盟首席执行长帕纳吉奥图利亚斯（Theo Panagiotoulias）表示，对于再次获得这项肯定深感荣幸，并认为奖项反映了旅客及业界对联盟的信任。他也指出，这项荣誉归功于旗下成员航空公司及联盟总部团队的共同努力。
+
+2026年世界旅游大奖颁奖典礼前天（12日）在坦桑尼亚塞伦盖蒂举行。 奖项旨在表彰旅游、观光及酒店业的卓越表现，得奖者由全球符合资格的旅游业高管及消费者投票选出。
+
+標籤：星空联盟、世界旅游大奖、新加坡航空公司
+
+> 原文出處：[星空联盟获评为“全球最佳航空联盟” 连续七年获此殊荣](https://www.8world.com/world/star-alliance-award-3369376)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 本地胃癌治疗新方案 免疫疗法结合化疗提高存活率
+
+*2026-12-14 13:44｜曾琬瑜*
+
+摘要：本地符合条件的胃癌患者有了新的治疗选择。在手术前后结合免疫疗法和化疗，可将患者的三年存活率从62%提高到69%。国立健保集团癌症中心至今已有不到十名患者接受治疗。
+
+一名51岁第三期胃癌患者接受联合治疗后，肿瘤明显缩小，无须接受更复杂的手术，并通过机器人辅助微创手术切除整个胃部。
+
+新疗法的药物治疗历时约14个月，但并不适合所有患者。相关免疫治疗药物目前不获政府药物津贴，也不能通过终身健保索偿。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+本地符合条件的胃癌患者有了新的治疗选择。在手术前后结合免疫疗法和化疗，有助于缩小肿瘤、降低复发风险。国际临床试验显示，同单用化疗相比，新疗法能将患者的三年存活率从62%提高到69%。 卫生科学局今年4月批准相关免疫治疗药物的新用途。国立健保集团癌症中心是本地首批采用新疗法的公共医疗机构之一，至今已有不到十名患者接受治疗。 免疫疗法过去主要用于治疗癌细胞已扩散到其他器官的晚期胃癌患者。新疗法则让仍有机会通过手术治愈的患者也能受惠。 免疫治疗药物Durvalumab通过静脉点滴给药，帮助人体免疫系统更有效地识别和攻击癌细胞。
+
+51岁的资讯科技顾问许伟勤今年3月因贫血引发头晕和呼吸急促而求医，确诊第三期胃癌，肿瘤从胃部上端延伸到食道。 医疗团队建议他在手术前后结合化疗和免疫治疗，以提高存活率，改善治疗成效。 经过约两个月的联合治疗，他的肿瘤明显缩小。 国立健保集团癌症中心外科高级顾问医生杨学伟说，医疗团队原本需要在患者的腹腔和胸腔内进行手术。肿瘤缩小后，医生无须进入胸腔，而是通过机器人辅助微创手术切除整个胃部，并接合食道和小肠。 许伟勤术后第六天恢复进食，第十天出院。他目前已完成化疗，并继续接受免疫治疗。上个月5日的扫描结果未发现活跃癌症的迹象。 他表示，接受化疗后的两三天会感到疲累、恶心和身体疼痛，但目前单独接受免疫治疗，没有感受到明显副作用。
+
+国立健保集团癌症中心肿瘤内科顾问医生袁洁怡指出，一些微小的癌细胞可能隐藏在身体其他部位，无法通过扫描检测出来，并在多年后引发癌症复发。 结合化疗和免疫疗法有助于消灭这些癌细胞，降低复发和扩散风险。不过，即使患者对新疗法反应良好，仍须接受手术和后续治疗。 患者在术前一般接受四次化疗和两次免疫治疗，为期约两个月。术后再接受约两个月的联合治疗，之后单独接受十次免疫治疗，为期约十个月。
+
+新疗法主要适用于肿瘤较大或癌细胞已扩散到附近淋巴结，但尚未扩散到远处器官的患者。 化疗可能导致免疫力减弱，增加感染风险，也可能引发恶心、呕吐、腹泻和贫血等副作用。 患有某些自身免疫性疾病的患者，例如系统性红斑狼疮或重症肌无力患者，也可能因免疫治疗导致原有病情加重，而不适合接受新疗法。 医疗团队会根据患者的年龄、健康状况和原有疾病，制定合适的治疗方案。 此外，用于这项新疗法的免疫治疗药物目前不获政府药物津贴，也不能通过终身健保索偿。
+
+標籤：胃癌、Gastric Cancer、immunotherapy、chemotherapy、免疫疗程、化疗
+
+> 原文出處：[本地胃癌治疗新方案 免疫疗法结合化疗提高存活率](https://www.8world.com/singapore/combination-of-immunotherapy-and-chemotherapy-for-gastric-cancer-patient-3369341)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 老妇服用“泡参虫草杜仲巴戟丸”后脸部浮肿 当局验出三种强效药物成分
+
+*2026-12-14 14:26｜8world*
+
+摘要：一名老妇服用从马来西亚网购的“泡参虫草杜仲巴戟丸”15天后，出现脸部浮肿和体重骤增的症状，疑似患上库欣综合征。
+
+卫生科学局检测发现，这款声称能缓解风湿、关节和肌肉疼痛的产品，含有强效类固醇、抗组胺药物和强效利尿剂，可能严重危害健康。
+
+当局呼吁公众切勿购买或开始服用这款产品，已服用者应尽快求医，切勿自行突然停药。当局也要求卖家和供应商立即停售。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fwhatsapp_image_2026-12-14_at_2.25.48_pm.jpeg%3Fitok%3DDnO1veCG&q=75" alt="含有三种强效药物成分的产品。（图：卫生科学局）"></div>
+
+含有三种强效药物成分的产品。（图：卫生科学局）
+
+一名80多岁老妇服用声称能缓解风湿、关节和肌肉疼痛的“泡参虫草杜仲巴戟丸”后，出现脸部浮肿和体重骤增的症状，疑似患上库欣综合征（Cushing's Syndrome）。这是一种可能因长期接触类固醇而引发的严重疾病。 卫生科学局发表文告说，当局接获一名医生通报，指他怀疑一名80岁的女病人服用了掺杂药物成分的保健产品。老妇的亲属是通过马来西亚电子商务平台Shopee购买这款产品。她在服用15天后，脸部出现浮肿，体重也迅速增加两公斤。 卫生科学局调查发现，目前本地没有已知的产品供应商，当局也没有发现本地电子商务平台出售这款产品。
+
+这款名为“泡参虫草杜仲巴戟丸”的产品，标签注明含有草药成分，声称能缓解风湿、关节疼痛和肌肉疼痛。不过，当局检测发现，产品含有三种强效药物成分，包括：强效类固醇地塞米松（Dexamethasone）、抗组胺药物氯苯那敏（Chlorpheniramine）和强效利尿剂呋塞米（Furosemide）。 当局指出，在没有医生监督的情况下长期服用地塞米松等类固醇，可能导致血糖升高，甚至引发糖尿病、高血压、白内障、骨质疏松、感染风险增加和库欣综合征等问题。 氯苯那敏一般用于缓解荨麻疹和鼻炎等过敏反应，副作用包括嗜睡、视力模糊、呕吐、便秘和身体协调能力下降。 过量服用呋塞米则可能导致体内水分和矿物质等大量流失，也可能造成食欲不振和低血压。
+
+卫生科学局提醒公众，切勿购买或开始服用这款产品。已经服用产品的人应尽快求医，不要自行突然停止服用，这是因为产品含有强效类固醇，在没有医生监督的情况下突然停药，可能引发严重的戒断症状，包括疲劳、虚弱和低血压，尤其是已经连续服用几个星期的人。 当局指出，年长者有时会收到家人和朋友出于好意赠送、用于缓解关节疼痛的保健产品。不过，许多长者患有慢性疾病或必须定期服药，更容易受到强效药物成分的危害。 卫生科学局提醒公众，在购买或将保健品送给年长亲属前，应先检查产品来源，警惕声称能迅速见效或具有神奇疗效的产品，并征询医生或药剂师的意见。如果发现身体出现症状，应立即求医。
+
+卫生科学局表示，所有卖家和供应商，包括电子商务平台，都必须立即停止销售这款产品。销售或供应掺杂强效药物成分产品的人，一旦罪成可被判监禁最长五年，或罚款最高5万元，或两者兼施。 公众如果掌握有关非法保健产品销售和供应的资料，可在办公时间拨打卫生科学局执法组热线6866-3485，或通过www.go.gov.sg/illegalhealthproduct举报。
+
+標籤：卫生科学局、保健品、类固醇
+
+> 原文出處：[老妇服用“泡参虫草杜仲巴戟丸”后脸部浮肿 当局验出三种强效药物成分](https://www.8world.com/singapore/hsa-warns-against-potent-steriod-product-3369371)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 轿车冲上中央分界堤 38岁司机被捕身上搜出漏税烟和药丸
+
+*2026-12-14 12:53｜8world*
+
+摘要：一名38岁男司机疑似在受酒精或药物影响下开车造成交通事故，被警方逮捕。
+
+事故昨天下午发生在维多利亚街和密驼路交界处。一辆汽车冲上中央分界堤。
+
+警方也在男司机身上找到漏税香烟、药丸和两瓶不明液体，已分别移交关税局和卫生科学局作进一步调查
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F961467949_1178760574595899_3803198209382083404_n.jpeg%3Fitok%3D4hNdulLJ&q=75" alt="维多利亚街和密驼路交界处发生车祸，一辆汽车冲上中央分界堤。（图：Facebook/SG Road Vigilante）"></div>
+
+维多利亚街和密驼路交界处发生车祸，一辆汽车冲上中央分界堤。（图：Facebook/SG Road Vigilante）
+
+一名38岁男司机疑似在受酒精或药物影响下开车造成交通事故，被警方逮捕。警方也在他身上找到漏税香烟、药丸和两瓶不明液体。
+
+《8视界新闻网》，维多利亚街（Victoria Street）和密驼路（Middle Road）交界处昨天（13日）下午3点多发生一起车祸。一辆汽车冲上中央分界堤，一人受轻伤但拒绝送院。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fphoto_1.jpg%3Fitok%3D-_pa6gN1&q=75" alt="汽车冲上中央分界堤 一人受轻伤拒送院"></div><p align="center"><em>汽车冲上中央分界堤 一人受轻伤拒送院</em></p>
+
+警方今天（14日）答复询问时透露，轿车相信是自行打滑，冲上中央分界堤。
+
+一名38岁男司机受轻伤，但拒绝送院。他之后因涉嫌在受酒精或药物影响下驾驶而被捕。
+
+警方也在他身上找到五包漏税香烟、两粒药丸和两瓶不明液体。
+
+“关税相关违法行为已交由新加坡关税局处理。可疑药物则将移交卫生科学局作进一步调查。调查目前仍在进行中。”
+
+標籤：交通意外、Traffic Accident、自行打滑、self-skidded
+
+> 原文出處：[轿车冲上中央分界堤 38岁司机被捕身上搜出漏税烟和药丸](https://www.8world.com/singapore/38-yo-man-arrested-for-driving-under-influence-of-intoxicating-substance-3369231)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 泰国：在泰柬边境清除822枚地雷 15士兵炸伤致残
+
+*2026-12-14 14:17｜8world*
+
+摘要：泰国称去年至今在柬埔寨边境发现并清除822枚PMN-2型杀伤人员地雷。
+
+泰方称15名士兵被地雷炸至永久伤残，并指柬埔寨阻挠扫雷、埋设更多地雷。
+
+泰国请求联合国协助独立调查；柬埔寨否认指控，并呼吁双方透明联合调查。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fscreenshot_2026-12-14_141721.png%3Fitok%3DPLNWx-6N&q=75" alt="泰国表示，从去年到今年以来，在同柬埔寨接壤的边境地区发现并清除822枚PMN-2型杀伤人员地雷。（图：民族报）"></div>
+
+泰国表示，从去年到今年以来，在同柬埔寨接壤的边境地区发现并清除822枚PMN-2型杀伤人员地雷。（图：民族报）
+
+泰国表示，从去年到今年以来，在同柬埔寨接壤的边境地区发现并清除822枚PMN-2型杀伤人员地雷。有15名泰国士兵被地雷炸伤，导致永久性伤残。 《民族报》报道，泰国皇家武装部队总部属下的国防学院顾问万差那中将指出，其中13人是被PMN-2型地雷炸伤，另外两人则被其他类型的地雷炸伤。 他也指责柬埔寨多次阻挠泰方人员展开人道主义扫雷行动，并在两国边境埋设更多杀伤人员地雷。 泰国外交部坚称，泰国并没有这种型号的杀伤人员地雷。泰国也已请求联合国秘书长协助成立独立调查团，对地雷事件展开调查及核实。 根据万差那，泰国和柬埔寨此前已确定13个地区，作为双方开展联合人道主义扫雷行动的地点。 不过，柬埔寨至今未回应泰国提出的扫雷行动建议，因此泰国当局自行在边境泰国一侧的五个地区展开扫雷工作，整体扫雷进度已超过95%。 万差那声称，以柬埔寨需要清理的地区面积来看，柬方扫雷工作的进展相对缓慢。他呼吁柬埔寨当局以实际行动，展现对人道主义扫雷的承诺。 柬埔寨此前已否认泰国有关埋设新杀伤人员地雷，以及阻挠人道主义扫雷行动的指控。 柬埔寨也呼吁双方展开透明的联合调查，以取得能够核实的证据，厘清存在争议的地雷事件。
+
+標籤：泰国、柬埔寨、Thailand、Cambodia、泰柬边境、地雷、mines
+
+> 原文出處：[泰国：在泰柬边境清除822枚地雷 15士兵炸伤致残](https://www.8world.com/southeast-asia/thai-military-reports-822-border-mines-urges-cambodia-to-resume-clearance-3369366)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 范文芳母女隔海遥望德光岛 《海岛岁月》留住岛民记忆
 
 *2026-12-14 13:21｜蔡可涵*
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/whatsapp_image_2026-12-14_at_11.47.32_am.jpeg?w=800&ssl=1&quality=65" alt="范文芳与母亲黄秀娣在樟宜海边接受《星期二特写：海岛岁月》摄制组访问，分享昔日德光岛的生活记忆。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fwhatsapp_image_2026-12-14_at_11.47.32_am.jpeg%3Fitok%3DGSa10-jF&q=60" alt="范文芳与母亲黄秀娣在樟宜海边接受《星期二特写：海岛岁月》摄制组访问，分享昔日德光岛的生活记忆。"></div>
 
 范文芳与母亲黄秀娣在樟宜海边接受《星期二特写：海岛岁月》摄制组访问，分享昔日德光岛的生活记忆。
 
@@ -28,7 +180,7 @@
 
 制作团队将结合珍贵的历史档案画面、前岛民提供的照片和范文芳绘制的插图，重现昔日的岛屿生活，让观众通过前岛民的记忆，认识德光岛鲜为人知的一面。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/fann_bts_14.jpeg?w=800&ssl=1&quality=75" alt="范文芳应摄制团队邀请，为《海岛岁月》绘制插图。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Ffann_bts_14.jpeg%3Fitok%3DH8TzhW57&q=75" alt="范文芳应摄制团队邀请，为《海岛岁月》绘制插图。"></div>
 
 范文芳应摄制团队邀请，为《海岛岁月》绘制插图。
 
@@ -44,7 +196,7 @@
 
 王娟说，这些童年回忆也是毛广岛一段不会再重现的历史。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/whatsapp_image_2026-12-14_at_11.46.18_am.jpeg?w=800&ssl=1&quality=75" alt="《海岛岁月》第一集编导王娟（左）乘船前往毛广岛，探寻这座炼油岛的历史与昔日岛民的生活故事。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fwhatsapp_image_2026-12-14_at_11.46.18_am.jpeg%3Fitok%3DyGEa3CV1&q=75" alt="《海岛岁月》第一集编导王娟（左）乘船前往毛广岛，探寻这座炼油岛的历史与昔日岛民的生活故事。"></div>
 
 《海岛岁月》第一集编导王娟（左）乘船前往毛广岛，探寻这座炼油岛的历史与昔日岛民的生活故事。
 
@@ -60,7 +212,7 @@
 
 “我们在潮间带拍摄的时候，看到非常多不同的物种。有一个让我印象非常深刻的，就是一个会发光的珊瑚，非常漂亮。”
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/whatsapp_image_2026-12-14_at_11.47.30_am.jpeg?w=800&ssl=1&quality=55" alt="摄制团队成员包括负责资料搜集的叶孝忠（左一）和蔡宝卿（左三）、监制陆彩萍（前排右三），以及编导史钰名（前排右二）和张冠印（右一）。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fwhatsapp_image_2026-12-14_at_11.47.30_am.jpeg%3Fitok%3DuzKlNBkT&q=65" alt="摄制团队成员包括负责资料搜集的叶孝忠（左一）和蔡宝卿（左三）、监制陆彩萍（前排右三），以及编导史钰名（前排右二）和张冠印（右一）。"></div>
 
 摄制团队成员包括负责资料搜集的叶孝忠（左一）和蔡宝卿（左三）、监制陆彩萍（前排右三），以及编导史钰名（前排右二）和张冠印（右一）。
 
@@ -110,10 +262,6 @@ Woolworths自12月8日起暂停网购服务，部分地区果菜和肉类缺货�
 
 公司也表示正在竭力修复， 并坦言在网络购物平台恢复之前， 亏损会持续增加。 公司股价自网袭以来已经下跌了12%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797172240-image.jpg%3Fitok%3D-wxZe4mH&q=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3Dj_zhIU3U&q=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
-
 標籤：澳大利亚、网络袭击、Australia、Woolworths、伍尔沃斯
 
 > 原文出處：[澳洲伍尔沃斯遭大规模网袭 损失约1.8亿澳元](https://www.8world.com/world/australia-woolworths-cyberattacks-sales-hit-3369346)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
@@ -134,15 +282,11 @@ Woolworths自12月8日起暂停网购服务，部分地区果菜和肉类缺货�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/22/2026-10-22_13h29_50.png?w=800&ssl=1&quality=75" alt="社交媒体巨头Meta。（图：路透社）"></div><p align="center"><em>社交媒体巨头Meta。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F22%2F2026-10-22_13h29_50.png%3Fitok%3D3uGC5WGl&q=75" alt="社交媒体巨头Meta。（图：路透社）"></div><p align="center"><em>社交媒体巨头Meta。（图：路透社）</em></p>
 
 科技巨头Meta旗下的多个社交媒体平台Instagram、Facebook、Muse和WhatsApp疑似服务中断，本地用户也受影响。 根据网络故障追踪网站Downdetector的数据，今天（13日）中午12点31分左右，一度有超过4000名用户通报WhatsApp服务出现问题。 截至新加坡时间今天（14日）中午12点59分，已有超过683名用户通报Instagram服务出现问题。同一时段，Muse和Facebook也分别有100多到200名用户通报服务有问题。 《8视界新闻网》记者发现，约12点半，WhatsApp无法发出照片和视频，简讯发送则不受影响。截至下午1点半，照片和视频发送功能仍未恢复。 Downdetector通过多个渠道收集服务状态报告，包括用户自行提交的故障报告，以追踪网络服务中断的情况。 Meta发言人答复《8视界新闻网》询问时表示，公司已知悉部分用户无法使用旗下的社交平台。
 
 “我们目前正设法尽快恢复正常服务，并对所造成的不便致歉。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2Fistock-1009984558.jpg%3Fitok%3DmaPDlUiL&q=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3Dj_zhIU3U&q=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
 
 標籤：WhatsApp、Instagram、Facebook
 
@@ -164,7 +308,7 @@ Woolworths自12月8日起暂停网购服务，部分地区果菜和肉类缺货�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/china.jpg?w=800&ssl=1&quality=75" alt="东莞市东部中心医院开具的诊断证明显示，张女士患有急性肠炎和急性胃炎。（图：潇湘晨报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fchina.jpg%3Fitok%3Dfod2Ja8E&q=75" alt="东莞市东部中心医院开具的诊断证明显示，张女士患有急性肠炎和急性胃炎。（图：潇湘晨报）"></div>
 
 东莞市东部中心医院开具的诊断证明显示，张女士患有急性肠炎和急性胃炎。（图：潇湘晨报）
 
@@ -194,8 +338,6 @@ Woolworths自12月8日起暂停网购服务，部分地区果菜和肉类缺货�
 
 张女士则称，由于无力支付剩余住院费用，截至今天（14日）仍未出院。她希望店家结清医疗费，并赔偿误工费，但双方尚未达成共识。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797172240-image.jpg%3Fitok%3D-wxZe4mH&q=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
-
 標籤：中国、Guangdong、女子、野菌菇、幻觉
 
 > 原文出處：[吃蘑菇火锅后出现幻觉 广东女子上吐下泻住院逾两周](https://www.8world.com/greater-china/chinese-woman-suffers-vomiting-and-diarrhoea-3369296)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
@@ -221,12 +363,6 @@ Woolworths自12月8日起暂停网购服务，部分地区果菜和肉类缺货�
 中国甘肃省发生5.8级地震。（图：新华社）
 
 中国甘肃省发生5.8级地震，死亡人数增加到61人。其中59人来自甘肃；两人来自宁夏。此外，甘肃有116人在地震中受伤。搜救工作仍在持续。《新华社》报道，中国地震台网测定，地震发生在清晨（14日）5点13分左右，震中位于白银市会宁县，震源深度约为10公里，属于浅层地震。正在美国出席二十集团领导人峰会的国家主席习近平在地震发生后立即发出指示，要求各方全力做好人员搜救、伤员救治等工作，最大限度减少人员伤亡。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797172240-image.jpg%3Fitok%3D-wxZe4mH&q=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2Fistock-1009984558.jpg%3Fitok%3DmaPDlUiL&q=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3Dj_zhIU3U&q=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
 
 標籤：中国、甘肃、China、earthquake、地震
 
@@ -254,10 +390,6 @@ Woolworths自12月8日起暂停网购服务，部分地区果菜和肉类缺货�
 
 英国军方认为，俄罗斯明年很可能加大对欧洲的混合攻击力度，但几乎可以肯定俄方无意同北大西洋公约组织开战。《法新社》报道，英国国防参谋长奈顿（Richard Knighton）将在当地时间今天（14日）发表年度演讲。英国国防部事先公布的演讲内容显示，奈顿认为，俄罗斯总统普京可能对北约成员国采取更具挑衅性的行动，在不引发战争的情况下，削弱和分化北约。英国国防情报部门主管琼斯（Matthew Jones）上个月也表示，俄罗斯并不寻求同北约开战，但他最担心的是莫斯科作出严重误判。奈顿也会在演讲中指出，英国将通过冷战以来最大规模的持续国防开支增长，协助北约威慑对手。此外，奈顿会提到英国联合情报委员会的评估。评估认为，普京极有可能在明年进一步向乌克兰施压。奈顿也透露，俄罗斯今年发射的短程弹道导弹数量几乎倍增，出动的攻击型无人机也增加了数千架。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797172240-image.jpg%3Fitok%3D-wxZe4mH&q=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3Dj_zhIU3U&q=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
-
 標籤：英国、俄罗斯、欧洲、UK、Russia、北大西洋公约组织、NATO
 
 > 原文出處：[英军：俄罗斯明年或加强对欧混合攻击 无意同北约开战](https://www.8world.com/world/russia-intensify-attacks-hybrid-warfare-2027-uk-military-chief-warn-3369241)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
@@ -284,8 +416,6 @@ Meta旗下多个社交平台宕机。（图：iStock）
 
 Meta旗下多个社交媒体平台疑似发生服务故障，新加坡、马来西亚、印度巴西及哈萨克斯坦等地均有用户反映无法正常使用Facebook、Instagram、Messenger及WhatsApp。根据故障追踪网站DownDetector的数据，相关平台的故障通报在今天（14日）中午12点过后不久激增，从用户反馈来看，WhatsApp部分用户无法发送或分享照片及其他媒体文件；Facebook用户则投诉无法发布内容。Instagram方面，有用户尝试加载动态消息（Feed）时，屏幕出现“出了点问题”（Something went wrong）的错误提示。除了新加坡，也有来自马来西亚、印度、巴西及哈萨克斯坦的用户在网上反映平台出现异常。截至目前，Meta尚未公布故障原因，也未说明服务何时能够全面恢复。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3Dj_zhIU3U&q=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
-
 標籤：Meta、故障、当机、outage、Facebook、Instagram、WhatsApp
 
 > 原文出處：[Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用](https://www.8world.com/world/meta-outage-3369236)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
@@ -306,7 +436,7 @@ Meta旗下多个社交媒体平台疑似发生服务故障，新加坡、马来�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/pro-z5k6xdho.jpeg?w=800&ssl=1&quality=75" alt="新传媒多年来积极支持企业义工活动。（图：谢伟健）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fpro-z5k6xdho.jpeg%3Fitok%3Dt-Ms3ADX&q=75" alt="新传媒多年来积极支持企业义工活动。（图：谢伟健）"></div>
 
 新传媒多年来积极支持企业义工活动。（图：谢伟健）
 
@@ -338,101 +468,9 @@ Meta旗下多个社交媒体平台疑似发生服务故障，新加坡、马来�
 
 总会鼓励企业在规划2027年的人力资源发展重点时，考虑如何让义工服务发挥更具策略性的作用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797172240-image.jpg%3Fitok%3D-wxZe4mH&q=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
-
 標籤：新加坡工商联合总会、企业、义工活动、2026年企业义工活动研究、VolunteerInc.
 
 > 原文出處：[七成企业称义工活动有助提高员工投入度 但多数企业缺乏长期规划](https://www.8world.com/singapore/sbf-report-on-corporate-volunteering-3369226)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？
-
-*2026-12-14 12:13｜8world*
-
-摘要：特朗普14日在佛州自家度假村主持两天G20峰会，焦点包括中美贸易、俄乌和平进程、AI安全和芯片管制。
-
-特朗普15日将同习近平会晤，寻求延长明年1月到期的中美贸易休战；白宫预计不会宣布新成果。
-
-普京将视讯参会、泽连斯基未获邀；俄方同意新年停火，但峰会料难达成全面和平协议。
-
-英伟达相关风波促使美国收紧先进芯片出口管制；官员认为管制不太可能成为中美元首会谈重点。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3D82ipR5yA&q=75" alt="2026年12月2日，美国总统特朗普参观位于华盛顿的“人民之家：白宫体验”博物馆。（图：路透社）"></div>
-
-2026年12月2日，美国总统特朗普参观位于华盛顿的“人民之家：白宫体验”博物馆。（图：路透社）
-
-美国总统特朗普今天（14日）将在佛罗里达州自家的高尔夫球度假村主持为期两天的二十国集团（G20）峰会。
-
-峰会举行之际，俄乌战争和伊朗战争仍在持续，美国先进芯片巨头英伟达（Nvidia）卷入的风波也持续发酵。
-
-综合美国哥伦比亚广播公司（CBS）和路透社报道，中美元首会晤、贸易与关税谈判、俄乌和平进程，以及人工智能带来的安全风险，都将成为这次峰会的关注焦点。
-
-特朗普将于当地时间星期二（15日）晚上设私人晚宴招待中国国家主席习近平，这将是两人今年第四次面对面会晤。
-
-特朗普希望延长将于明年1月10日到期的中美贸易休战协议，但延长期限和具体条件仍不明确。
-
-贸易专家认为，协议可能同上一次一样延长两个月，以继续向北京施压，要求中国按照商定数量供应稀土、关键矿产和磁铁。
-
-此外，中美也一直就削减双方总值300亿美元出口商品的关税展开磋商，主要涉及中国消费品和美国农产品，不过谈判自9月以来进展有限。
-
-一名美国高级官员透露，两国元首这次会晤主要是检视现有贸易协议的落实情况，白宫预计双方不会宣布任何新成果，现阶段的目标是维持中美关系稳定。
-
-英伟达首席执行官黄仁勋承认同新加坡公司Megaspeed前高管黄乐（Alice Huang）有婚外情。部分美国官员怀疑黄乐同中国情报机构有关联，但北京否认有关指控，路透社也未能联系上黄乐置评。
-
-美国联邦检察官近日也针对涉及Megaspeed涉嫌将美国先进芯片转运至中国的案件，公布新的控罪。
-
-英伟达表示，公司遵守美国出口管制规定，并将配合当局调查。Megaspeed则表示，黄乐已于去年8月正式离职，公司从事的是合法业务。
-
-这起风波也促使美国进一步收紧芯片出口管制，限制向新加坡、马来西亚、印度尼西亚、泰国和巴西出售先进芯片，并针对远程使用高性能人工智能芯片实施新的许可限制。
-
-不过，美国政府官员认为，出口管制属于美国国内事务，不太可能成为这次中美元首会晤的讨论重点。
-
-特朗普上个月宣布对美国14个主要贸易伙伴的商品征收新一轮关税，促使多个国家加紧同美国展开双边贸易谈判。
-
-贸易专家认为，印度和越南有望在峰会期间同美国签署贸易协议，相关协议可能将两国输美商品的关税税率上限分别设在17%和20%。
-
-泰国同美国的贸易谈判也已基本完成，但最终细节仍有待敲定。
-
-加拿大和墨西哥则希望在年底前同美国达成协议，以降低汽车、钢铁和铝制品的关税，不过谈判前景仍不明朗。
-
-俄罗斯总统普京将通过视讯方式参与峰会，俄罗斯外交部长拉夫罗夫则会亲自出席。乌克兰总统泽连斯基并未获邀。
-
-美国特使库什纳和威特科夫近期已同俄罗斯、乌克兰及欧洲方面展开多轮磋商，试图制定一项涉及领土让步、同时为乌克兰提供安全保障的和平方案。
-
-特朗普上星期五宣布，俄罗斯已同意在新年期间停火，各方也已就交换战俘达成协议。不过，预计峰会期间达成结束俄乌战争的全面和平协议的可能性不大。
-
-与此同时，出席峰会的欧洲领导人预计将寻求美国再次承诺支持乌克兰。
-
-随着利用人工智能发动的网络攻击日益增多，先进人工智能技术可能带来的安全风险也越来越受到各国关注。
-
-澳大利亚近期有多家知名企业和政府机构遭到网络攻击。澳洲总理阿尔巴尼斯上星期呼吁国际社会携手应对相关威胁，并表明将在G20峰会上提出讨论。
-
-英国将在这次峰会结束后接任G20轮值主席国，并计划将人工智能列为明年峰会的重点议题。
-
-不过，路透社指出，要争取人工智能领域两大强国美国和中国支持英国应对相关风险的倡议，恐怕并不容易。
-
-特朗普在第一任期内曾计划在旗下的多拉尔高尔夫球度假村（Trump National Doral）举办2020年七国集团（G7）峰会，但由于美国两党都对潜在的利益冲突表示担忧，最终放弃有关安排。
-
-相比之下，特朗普这次在自家产业举办国际峰会，并未引发同等程度的争议。大多数到访的国家领导人也接受了特朗普的邀请，入住度假村。
-
-不过，并非所有国家领导人都会出席这次峰会。沙特阿拉伯王储穆罕默德因中东局势紧张而缺席。去年担任G20轮值主席国的南非，则因同美国的外交关系恶化，被撤销出席峰会的邀请。
-
-随着美国即将结束G20轮值主席国任期，特朗普政府希望通过放宽监管、扩大能源供应和推动科技创新，促进全球经济增长。
-
-不过报道也指出，美国在担任G20轮值主席国期间取得的重大多边合作成果有限。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797172240-image.jpg%3Fitok%3D-wxZe4mH&q=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2Fistock-1009984558.jpg%3Fitok%3DmaPDlUiL&q=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
-
-標籤：G20 summit、Donald Trump、二十国集团峰会、特朗普
-
-> 原文出處：[从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？](https://www.8world.com/world/what-to-know-as-trump-prepares-to-host-g20-summit-at-doral-resort-3369206)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -472,12 +510,6 @@ Meta旗下多个社交媒体平台疑似发生服务故障，新加坡、马来�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fsingaporecustoms01.jpg%3Fitok%3DamE4Fsi-&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797172240-image.jpg%3Fitok%3D-wxZe4mH&q=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2Fistock-1009984558.jpg%3Fitok%3DmaPDlUiL&q=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3Dj_zhIU3U&q=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
-
 標籤：漏税香烟、马来西亚、新加坡关税局、大士景坊、新鲜胡萝卜
 
 > 原文出處：[漏税香烟藏蔬菜走私 七男子涉逃税逾49万元被捕](https://www.8world.com/singapore/seven-men-arrested-and-over-3100-cartons-of-duty-unpaid-cigarettes-seized-3369216)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
@@ -498,7 +530,7 @@ Meta旗下多个社交媒体平台疑似发生服务故障，新加坡、马来�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/6125176401724904383_1.jpg?w=800&ssl=1&quality=75" alt="66岁男子疑似持有利器，遭警方逮捕。（视频截图：TikTok/@aqssh）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F6125176401724904383_1.jpg%3Fitok%3DmyghjAan&q=75" alt="66岁男子疑似持有利器，遭警方逮捕。（视频截图：TikTok/@aqssh）"></div>
 
 66岁男子疑似持有利器，遭警方逮捕。（视频截图：TikTok/@aqssh）
 
@@ -512,15 +544,127 @@ Meta旗下多个社交媒体平台疑似发生服务故障，新加坡、马来�
 
 Singapore Police Force
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797172240-image.jpg%3Fitok%3D-wxZe4mH&q=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2Fistock-1009984558.jpg%3Fitok%3DmaPDlUiL&q=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3Dj_zhIU3U&q=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
-
 標籤：电击枪、taser、新加坡警察部队、Singapore Police Force
 
 > 原文出處：[疑似持有利器 66岁男子被捕](https://www.8world.com/singapore/66-yo-man-arrested-near-lakeside-mrt-station-3369201)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### CTE四车连环撞 一车侧翻一女司机送院
+
+*2026-12-14 12:07｜8world*
+
+摘要：中央快速公路周末发生一起涉及四辆车子的交通事故，其中一辆汽车侧翻，一名56岁女司机被送往医院。
+
+根据社交媒体TikTok上流传的照片，涉事车辆共占据三条车道。其中一辆车子侧翻，后备箱门开着。车子右侧则停着另一辆轿车，轿车车门明显凹陷。
+
+警方和民防部队答复《8视界新闻网》询问时表示，前天（12日）晚上8点30分左右接获通报，指中央快速公路（CTE）往实里达快速公路（SLE）方向，惹兰峇哈宜（Jalan Bahagia）出口前发生了一起交通事故。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F6125176401724904378.jpg%3Fitok%3Dvcq8xadB&q=75" alt="中央快速公路于12月12日晚上发生四车连环撞。（视频截图。视频：TikTok/@davengbh）"></div>
+
+中央快速公路于12月12日晚上发生四车连环撞。（视频截图。视频：TikTok/@davengbh）
+
+中央快速公路周末发生一起涉及四辆车子的交通事故，其中一辆汽车侧翻，一名56岁女司机被送往医院。
+
+事故涉及四辆汽车，造成五人受伤，其中一名56岁女司机在意识清醒的情况下被送往陈笃生医院。其余四人则受轻伤，拒绝送院。
+
+標籤：连环撞、chain collision
+
+> 原文出處：[CTE四车连环撞 一车侧翻一女司机送院](https://www.8world.com/singapore/chain-collision-cte-3369186)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 汽车车尾脚踏车突脱落 摩托车骑士撞上摔倒险遭后车碾过
+
+*2026-12-14 11:49｜8world*
+
+摘要：武吉班让高架桥上个星期四（10日）发生惊险一幕，一辆行驶中的汽车车尾所载的脚踏车突然脱落，滑入相邻车道。
+
+一名摩托车骑士闪避不及，撞上脚踏车后连人带车摔倒，所幸后方车辆及时驶向路肩，避免酿成更严重的车祸。
+
+根据行车记录仪的画面，涉事汽车在脚踏车脱落后并未立即停下，目前尚不清楚司机是否察觉脚踏车掉落，以及摩托车骑士的伤势。《8视界新闻网》已向警方和民防部队查询。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fwhatsapp_image_2026-12-14_at_11.49.00_am.jpeg%3Fitok%3DkYgW9nGX&q=75" alt="架在一辆汽车车尾的脚踏车突然脱落并滑入隔壁车道。（图：Facebook/SGRV）"></div>
+
+架在一辆汽车车尾的脚踏车突然脱落并滑入隔壁车道。（图：Facebook/SGRV）
+
+一辆汽车在行驶途中，架在车尾的脚踏车突然脱落并滑入隔壁车道，导致一名摩托车骑士闪避不及，连人带车摔倒在马路中央。 根据网民在社交媒体Facebook专页SGRV分享的视频，这起事故发生在上个星期四（10日）下午1点47分左右，地点是武吉班让高架桥。 视频画面显示，一辆汽车在公路上行驶时，原本架在车尾的脚踏车突然掉落，滑入相邻车道。在隔壁车道行驶的摩托车司机来不及刹车闪避，撞上脚踏车后失去平衡，连人带车摔倒在马路中央，险些被后方的车辆碾过。幸好后方车辆的司机反应及时，快速将车辆驶往左边的路肩才没有酿成严重车祸。画面也显示，涉事汽车在脚踏车脱落后并立即未停下，而是继续往前行驶一段距离。 根据行车记录仪，后方车辆当时开启了挡风玻璃的雨刷，事发时似乎正在下小雨。 目前尚不清楚摩托车骑士的伤势，以及汽车司机是否察觉脚踏车掉落。
+
+標籤：脚踏车、摩托车
+
+> 原文出處：[汽车车尾脚踏车突脱落 摩托车骑士撞上摔倒险遭后车碾过](https://www.8world.com/singapore/bicycle-fell-off-from-car-3369156)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 两男涉嫌贩毒被捕 当局起获1407克海洛因
+
+*2026-12-14 11:00｜8world*
+
+摘要：一名24岁马来西亚籍男子和一名62岁本地男子因涉嫌贩毒被逮捕。当局共起获1407克海洛因，估值超过14万8000元。
+
+24岁马国男子是于本月8日开着一辆马国注册的摩托，试图从大士关卡入境时被发现车内藏有1407克海洛因。
+
+经后续调查，肃毒局人员在后港51街展开行动，并逮捕了一名62岁新加坡籍男子。这名男子涉嫌从事毒品贩运活动。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+一名24岁马来西亚籍男子和一名62岁本地男子因涉嫌贩毒被逮捕。当局共起获1407克海洛因，估值超过14万8000元。
+
+移民与关卡局和中央肃毒局今天（14日）联合发文告指出，一名24岁马国男子于本月8日开着一辆马国注册的摩托车，试图从大士关卡走私1407克海洛因入境我国。
+
+移民局人员于当天早上对这辆摩托车进行深入检查时，在摩托车里找到一个藏在雨衣下的黑色背包，并在背包里头发现三个疑似含有管制毒品的包裹。移民局人员立即通知肃毒局，并将男子逮捕。
+
+当局共起获1407克海洛因，估值超过14万8000元。这些毒品足以供约670名吸毒者使用一周。
+
+当局的调查工作仍在进行中。根据《1973年滥用毒品法令》，贩运超过15克二醋吗啡（diamorphine，俗称海洛因），一旦罪名成立，可判处死刑。
+
+根据《1973年滥用毒品法令》第五条，贩运、代人贩运，或为贩运受管制毒品进行任何准备工作，皆属严重罪行。
+
+標籤：贩毒、drug offence、drugs、毒品、heroin、海洛因、移民与关卡局、Immigration & Checkpoints Authority、中央肃毒局、Central Narcotics Bureau
+
+> 原文出處：[两男涉嫌贩毒被捕 当局起获1407克海洛因](https://www.8world.com/singapore/two-men-arrested-for-suspected-drug-offences-3369131)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 黄总理抵达迈阿密出席G20峰会 期待与各国进行有成效讨论
+
+*2026-12-14 10:51｜洪宝玲*
+
+摘要：黄循财总理应美国总统特朗普邀请，抵达迈阿密准备出席二十国集团峰会，并表示期待接下来几天同各国领导人展开富有成果的讨论。
+
+黄循财抵达后会见芬兰总统斯图布，强调两国同为小型开放经济体，都重视开放贸易和以规则为基础的国际秩序，并期待深化能源、量子科技和人工智能等领域的合作。
+
+新加坡近20年来一直以受邀国身份积极参与二十国集团活动，借此反映小型开放经济体的观点，并加强同大国和中等强国的伙伴关系。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.omnycontent.com%2Fd%2Fclips%2F7740012e-e1bd-4f85-81c4-a7f50047134a%2Fe8f12ed4-5e65-4c37-9e86-a8400057488f%2F02328948-7828-4065-b575-b520003a3039%2Fimage.jpg%3Ft%3D1797219187%26size%3DMedium&q=75"></div>
+
+黄循财总理抵达美国佛罗里达州迈阿密，准备出席今年的二十国集团峰会。 总理表示， 期待接下来几天同各国领导人展开富有成果的讨论。
+
+黄循财总理抵达美国佛罗里达州迈阿密，准备出席今年的二十国集团（G20）峰会。总理表示期待接下来几天同各国领导人展开富有成果的讨论。 应美国总统特朗普邀请出席峰会的黄总理，当地时间星期天（13日）抵达迈阿密，随后会见芬兰总统斯图布。 黄总理在社交媒体贴文说，同为小型开放经济体，我国和芬兰都重视维持开放贸易和以规则为基础的国际秩序，好让两国能继续自主决定未来。 总理也说，两国在能源、量子科技和人工智能等领域的合作不断深化，包括前沿人工智能安全方面的合作。他期待同斯图布总统合作，进一步加强我国同芬兰和欧盟的关系。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fmddi_02.jpg%3Fitok%3DgFRiAOuA&q=75" alt="黄循财总理在美国佛罗里达州迈阿密会见芬兰总统斯图布。（图：数码发展及新闻部）"></div>
+
+黄循财总理在美国佛罗里达州迈阿密会见芬兰总统斯图布。（图：数码发展及新闻部）
+
+在当前全球经济不确定性加剧之际，二十国集团峰会对新加坡来说是一个重要的多边论坛。 我国支持美国担任二十国集团轮值主席国，也支持美国将促进经济增长、创新和能源安全列为优先事项。 我国虽然不是二十国集团成员，但近20年来一直以受邀国身份积极参与二十国集团的活动。我国重视通过这个平台参与国际经济讨论，反映小型开放经济体的观点，同时加强同大国和中等强国的伙伴关系。
+
+標籤：黄循财总理、Lawrence Wong、二十国集团峰会
+
+> 原文出處：[黄总理抵达迈阿密出席G20峰会 期待与各国进行有成效讨论](https://www.8world.com/singapore/prime-minister-lawrence-wong-at-g20-summit-3369116)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -558,246 +702,6 @@ Singapore Police Force
 
 
 ---
-### CTE四车连环撞 一车侧翻一女司机送院
-
-*2026-12-14 12:07｜8world*
-
-摘要：中央快速公路周末发生一起涉及四辆车子的交通事故，其中一辆汽车侧翻，一名56岁女司机被送往医院。
-
-根据社交媒体TikTok上流传的照片，涉事车辆共占据三条车道。其中一辆车子侧翻，后备箱门开着。车子右侧则停着另一辆轿车，轿车车门明显凹陷。
-
-警方和民防部队答复《8视界新闻网》询问时表示，前天（12日）晚上8点30分左右接获通报，指中央快速公路（CTE）往实里达快速公路（SLE）方向，惹兰峇哈宜（Jalan Bahagia）出口前发生了一起交通事故。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/6125176401724904378.jpg?w=800&ssl=1&quality=75" alt="中央快速公路于12月12日晚上发生四车连环撞。（视频截图。视频：TikTok/@davengbh）"></div>
-
-中央快速公路于12月12日晚上发生四车连环撞。（视频截图。视频：TikTok/@davengbh）
-
-中央快速公路周末发生一起涉及四辆车子的交通事故，其中一辆汽车侧翻，一名56岁女司机被送往医院。
-
-事故涉及四辆汽车，造成五人受伤，其中一名56岁女司机在意识清醒的情况下被送往陈笃生医院。其余四人则受轻伤，拒绝送院。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797172240-image.jpg%3Fitok%3D-wxZe4mH&q=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2Fistock-1009984558.jpg%3Fitok%3DmaPDlUiL&q=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3Dj_zhIU3U&q=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
-
-標籤：连环撞、chain collision
-
-> 原文出處：[CTE四车连环撞 一车侧翻一女司机送院](https://www.8world.com/singapore/chain-collision-cte-3369186)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 汽车车尾脚踏车突脱落 摩托车骑士撞上摔倒险遭后车碾过
-
-*2026-12-14 11:49｜8world*
-
-摘要：武吉班让高架桥上个星期四（10日）发生惊险一幕，一辆行驶中的汽车车尾所载的脚踏车突然脱落，滑入相邻车道。
-
-一名摩托车骑士闪避不及，撞上脚踏车后连人带车摔倒，所幸后方车辆及时驶向路肩，避免酿成更严重的车祸。
-
-根据行车记录仪的画面，涉事汽车在脚踏车脱落后并未立即停下，目前尚不清楚司机是否察觉脚踏车掉落，以及摩托车骑士的伤势。《8视界新闻网》已向警方和民防部队查询。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/whatsapp_image_2026-12-14_at_11.49.00_am.jpeg?w=800&ssl=1&quality=75" alt="架在一辆汽车车尾的脚踏车突然脱落并滑入隔壁车道。（图：Facebook/SGRV）"></div>
-
-架在一辆汽车车尾的脚踏车突然脱落并滑入隔壁车道。（图：Facebook/SGRV）
-
-一辆汽车在行驶途中，架在车尾的脚踏车突然脱落并滑入隔壁车道，导致一名摩托车骑士闪避不及，连人带车摔倒在马路中央。 根据网民在社交媒体Facebook专页SGRV分享的视频，这起事故发生在上个星期四（10日）下午1点47分左右，地点是武吉班让高架桥。 视频画面显示，一辆汽车在公路上行驶时，原本架在车尾的脚踏车突然掉落，滑入相邻车道。在隔壁车道行驶的摩托车司机来不及刹车闪避，撞上脚踏车后失去平衡，连人带车摔倒在马路中央，险些被后方的车辆碾过。幸好后方车辆的司机反应及时，快速将车辆驶往左边的路肩才没有酿成严重车祸。画面也显示，涉事汽车在脚踏车脱落后并立即未停下，而是继续往前行驶一段距离。 根据行车记录仪，后方车辆当时开启了挡风玻璃的雨刷，事发时似乎正在下小雨。 目前尚不清楚摩托车骑士的伤势，以及汽车司机是否察觉脚踏车掉落。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797172240-image.jpg%3Fitok%3D-wxZe4mH&q=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2Fistock-1009984558.jpg%3Fitok%3DmaPDlUiL&q=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3Dj_zhIU3U&q=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
-
-標籤：脚踏车、摩托车
-
-> 原文出處：[汽车车尾脚踏车突脱落 摩托车骑士撞上摔倒险遭后车碾过](https://www.8world.com/singapore/bicycle-fell-off-from-car-3369156)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 两男涉嫌贩毒被捕 当局起获1407克海洛因
-
-*2026-12-14 11:00｜8world*
-
-摘要：一名24岁马来西亚籍男子和一名62岁本地男子因涉嫌贩毒被逮捕。当局共起获1407克海洛因，估值超过14万8000元。
-
-24岁马国男子是于本月8日开着一辆马国注册的摩托，试图从大士关卡入境时被发现车内藏有1407克海洛因。
-
-经后续调查，肃毒局人员在后港51街展开行动，并逮捕了一名62岁新加坡籍男子。这名男子涉嫌从事毒品贩运活动。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-一名24岁马来西亚籍男子和一名62岁本地男子因涉嫌贩毒被逮捕。当局共起获1407克海洛因，估值超过14万8000元。
-
-移民与关卡局和中央肃毒局今天（14日）联合发文告指出，一名24岁马国男子于本月8日开着一辆马国注册的摩托车，试图从大士关卡走私1407克海洛因入境我国。
-
-移民局人员于当天早上对这辆摩托车进行深入检查时，在摩托车里找到一个藏在雨衣下的黑色背包，并在背包里头发现三个疑似含有管制毒品的包裹。移民局人员立即通知肃毒局，并将男子逮捕。
-
-当局共起获1407克海洛因，估值超过14万8000元。这些毒品足以供约670名吸毒者使用一周。
-
-当局的调查工作仍在进行中。根据《1973年滥用毒品法令》，贩运超过15克二醋吗啡（diamorphine，俗称海洛因），一旦罪名成立，可判处死刑。
-
-根据《1973年滥用毒品法令》第五条，贩运、代人贩运，或为贩运受管制毒品进行任何准备工作，皆属严重罪行。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797172240-image.jpg%3Fitok%3D-wxZe4mH&q=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2Fistock-1009984558.jpg%3Fitok%3DmaPDlUiL&q=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3Dj_zhIU3U&q=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
-
-標籤：贩毒、drug offence、drugs、毒品、heroin、海洛因、移民与关卡局、Immigration & Checkpoints Authority、中央肃毒局、Central Narcotics Bureau
-
-> 原文出處：[两男涉嫌贩毒被捕 当局起获1407克海洛因](https://www.8world.com/singapore/two-men-arrested-for-suspected-drug-offences-3369131)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 黄总理抵达迈阿密出席G20峰会 期待与各国进行有成效讨论
-
-*2026-12-14 10:51｜洪宝玲*
-
-摘要：黄循财总理应美国总统特朗普邀请，抵达迈阿密准备出席二十国集团峰会，并表示期待接下来几天同各国领导人展开富有成果的讨论。
-
-黄循财抵达后会见芬兰总统斯图布，强调两国同为小型开放经济体，都重视开放贸易和以规则为基础的国际秩序，并期待深化能源、量子科技和人工智能等领域的合作。
-
-新加坡近20年来一直以受邀国身份积极参与二十国集团活动，借此反映小型开放经济体的观点，并加强同大国和中等强国的伙伴关系。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/e8f12ed4-5e65-4c37-9e86-a8400057488f/02328948-7828-4065-b575-b520003a3039/image.jpg?w=800&ssl=1&quality=75"></div>
-
-黄循财总理抵达美国佛罗里达州迈阿密，准备出席今年的二十国集团峰会。 总理表示， 期待接下来几天同各国领导人展开富有成果的讨论。
-
-黄循财总理抵达美国佛罗里达州迈阿密，准备出席今年的二十国集团（G20）峰会。总理表示期待接下来几天同各国领导人展开富有成果的讨论。 应美国总统特朗普邀请出席峰会的黄总理，当地时间星期天（13日）抵达迈阿密，随后会见芬兰总统斯图布。 黄总理在社交媒体贴文说，同为小型开放经济体，我国和芬兰都重视维持开放贸易和以规则为基础的国际秩序，好让两国能继续自主决定未来。 总理也说，两国在能源、量子科技和人工智能等领域的合作不断深化，包括前沿人工智能安全方面的合作。他期待同斯图布总统合作，进一步加强我国同芬兰和欧盟的关系。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/mddi_02.jpg?w=800&ssl=1&quality=75" alt="黄循财总理在美国佛罗里达州迈阿密会见芬兰总统斯图布。（图：数码发展及新闻部）"></div>
-
-黄循财总理在美国佛罗里达州迈阿密会见芬兰总统斯图布。（图：数码发展及新闻部）
-
-在当前全球经济不确定性加剧之际，二十国集团峰会对新加坡来说是一个重要的多边论坛。 我国支持美国担任二十国集团轮值主席国，也支持美国将促进经济增长、创新和能源安全列为优先事项。 我国虽然不是二十国集团成员，但近20年来一直以受邀国身份积极参与二十国集团的活动。我国重视通过这个平台参与国际经济讨论，反映小型开放经济体的观点，同时加强同大国和中等强国的伙伴关系。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797172240-image.jpg%3Fitok%3D-wxZe4mH&q=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2Fistock-1009984558.jpg%3Fitok%3DmaPDlUiL&q=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
-
-標籤：黄循财总理、Lawrence Wong、二十国集团峰会
-
-> 原文出處：[黄总理抵达迈阿密出席G20峰会 期待与各国进行有成效讨论](https://www.8world.com/singapore/prime-minister-lawrence-wong-at-g20-summit-3369116)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 丰城淡滨尼开设霸级旗舰店 业务扩展提供逾300个就业机会
-
-*2026-12-14 09:34｜8world*
-
-摘要：丰城在淡滨尼北5道开设大型旗舰店，并计划将十层楼建筑打造成集零售、餐饮、自动化仓库、培训学院、研发实验室和企业总部于一体的综合商业零售中心。
-
-新建筑融入多项节能环保设计，包括太阳能板、冷凝水循环利用和垂直绿化设施，整体绿化覆盖率超过30%。
-
-配合业务扩展，丰城提供超过300个就业机会，涵盖零售、餐饮、技术服务和营运等领域，目前超过一半的职位已填补。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/tpm_building.jpg?w=800&ssl=1&quality=75" alt="家电零售商丰城在淡滨尼的全新霸级旗舰店。（图：丰城电器）"></div>
-
-家电零售商丰城在淡滨尼的全新霸级旗舰店。（图：丰城电器）
-
-本地家电零售商丰城（Gain City）在淡滨尼开设全新霸级旗舰店 （Gain City Megastore@Tampines） ，公司宣布将所在的十层楼建筑发展成集零售、餐饮、自动化仓库、培训学院、研发实验室和企业总部于一体的综合商业零售中心。 配合业务扩展，公司也提供超过300个就业机会，目前超过一半的职位已填补。 丰城发表声明说，位于淡滨尼北5道的新综合发展项目，总建筑面积超过80万平方英尺，其中超过10万平方英尺是零售、餐饮和体验空间，当中包括三家餐饮概念店。 除了零售和餐饮设施，公司也将分阶段启用自动化仓库、培训学院、研发实验室和企业总部。自动化仓库将协助公司改善库存管理，提高订单处理效率，并加快送货安排。新设立的培训设施也配备实训实验室，让员工通过实际操作提升技能。公司希望接下来能进一步加强员工培训、产品创新和业务营运能力。
-
-新建筑也融入多项环保设计，包括安装太阳能板、双层玻璃窗，以及采用建筑管理系统监测和管理水电消耗。 建筑也将收集和循环利用冷气系统产生的冷凝水，用于灌溉植物和水景设施。公司也落实厨余管理措施，减少废弃物。 文告指出，新发展项目的绿化覆盖率超过30%，包括屋顶花园和垂直绿化设施。
-
-公司表示，早前在双溪加株开设的大型旗舰店取得成功，因此希望在淡滨尼扩大业务规模，满足东部居民的需求。 为了筹备新店开业，丰城同东北社区发展理事会及终身学习学院合作，通过邻里就业计划提供超过300个就业机会。 公司今年6月在淡滨尼尚育民众俱乐部举办招聘活动，招聘岗位包括零售、餐饮、技术服务和营运等领域。目前，超过一半的职位已成功填补，公司仍在积极招聘员工，以应付业务扩展需求。 另一方面，配合新店开业，丰城推出12%折扣优惠，不设最低消费额和折扣上限，消费者还可获得高达12%的购物回扣券。 公司也同信用卡发行商联名推出信用卡，为持卡人提供高达3%的综合奖励。
-
-標籤：丰城电器公司、Gain city
-
-> 原文出處：[丰城淡滨尼开设霸级旗舰店 业务扩展提供逾300个就业机会](https://www.8world.com/singapore/opening-of-gain-city-megastore-at-tampines-3369056)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从
-
-*2026-12-14 08:44｜8world*
-
-摘要：国家环境局就跨境烟霾调查向丰益国际发出后续通知，要求公司在12月18日前提交尚未提供的所有相关文件和资料。
-
-丰益国际解释，公司此前已向受委任的评估机构提交资料，原以为对方会同环境局共享。公司承诺遵从当局要求，继续全面、透明地配合调查。
-
-环境局今年10月首次向十家在新加坡注册、涉及印尼棕油或林业业务的企业索取资料，本月初再次向尚未交齐资料的企业发出通知。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/26/20261026_chinatown_haze.jpg?w=800&ssl=1&quality=75" alt="烟霾。（图：CNA）"></div><p align="center"><em>烟霾。（图：CNA）</em></p>
-
-国家环境局就跨境烟霾展开的调查，向本地上市公司丰益国际（Wilmar International）发出后续通知，要求公司在12月18日之前，提交尚未提供的所有相关文件和资料。丰益国际表示，将遵从当局的要求，继续全面、透明地配合调查。 丰益国际昨天（13日）下午在新加坡交易所发文告说，公司这个月8日接获环境局根据《跨境烟霾污染法令》发出的后续通知，指环境局正针对可能抵触有关法令的罪行展开调查。 文告指出，当局审阅公司11月2日和11月10日，针对首轮通知提交的回应后，发现仍有部分文件和资料未提交。环境局于是要求公司提交尚未提供的文件和资料。 但如果丰益国际认为印度尼西亚的法律或条例禁止公司提交某些资料，就必须列出有关文件和资料的清单，并说明所依据的具体法律条文。 丰益国际表示，公司在本月9日回复环境局时解释，此前已将资料交给受委调查公司是否涉及跨境烟霾污染的评估机构化险集团（Control Risks Group），原以为评估机构会将所有文件和资料同环境局共享。 不过，环境局随后告知丰益国际，即使公司已向评估机构提交资料，仍须在本月18日之前，直接向环境局提交尚未提供的文件和资料。丰益国际已通知当局，会遵从后续通知的要求。 公司重申，将全面、透明地配合环境局和评估机构，并在有重大进展时发布公告。 国家环境局今年10月依据《跨境烟霾污染法令》，首次向十家在新加坡注册的企业发出通知，要求它们提供相关文件和资料，以调查跨境烟霾问题。 这十家公司主要从事棕油或林业业务，在印尼拥有土地特许经营权，或有关联企业在当地持有这类土地。当局这个月初再次向尚未交齐资料的企业发出第二次通知。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/firefighter_extinguishing_forest_fire_indonesia_20260905_kalimantan_ap_regina_safri.png?w=800&ssl=1&quality=75" alt="涉跨境烟霾污染 环境局再向十家本地企业发通知索资料"></div><p align="center"><em>涉跨境烟霾污染 环境局再向十家本地企业发通知索资料</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2Fistock-1009984558.jpg%3Fitok%3DmaPDlUiL&q=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
-
-標籤：跨境烟霾污染法令、国家环境局、调查、haze
-
-> 原文出處：[环境局要求丰益国际本月18日前补交烟霾调查资料 公司承诺遵从](https://www.8world.com/singapore/wilmar-responses-to-nea-follow-up-notice-3369031)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 南大助羽球员提升表现AI技术 国际青少年羽球赛上首次公开展示
-
-*2026-12-13 23:34｜8world*
-
-摘要：南洋理工大学首次公开展示人工智能羽球分析技术，通过三维模型分析球员的移动速度、击球方式和场上站位，有望提升训练成效及降低受伤风险。
-
-律政部长兼内政部第二部长唐振辉出席新加坡国际青少年羽球系列赛决赛，并与三届世锦赛男双冠军阿山搭档参加表演赛。
-
-为期七天的赛事吸引来自17个国家的565名球员参赛，超过半数来自海外。赛事期间举行的人工智能与运动科学研讨会也吸引近50人报名。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/ashr-07.jpg?w=800&ssl=1&quality=75" alt="在新加坡国际青少年羽球系列赛的一场表演赛中，新加坡律政部长兼内政部第二部长唐振辉（中）与印尼前世界冠军Mohammad Ahsan搭档出赛；南洋理工大学的研究人员利用人工智能技术对他们的动作进行了分析。（图：0G SINGAPORE/YB EVENTS &amp; SPORTS）"></div>
-
-在新加坡国际青少年羽球系列赛的一场表演赛中，新加坡律政部长兼内政部第二部长唐振辉（中）与印尼前世界冠军Mohammad Ahsan搭档出赛；南洋理工大学的研究人员利用人工智能技术对他们的动作进行了分析。（图：0G SINGAPORE/YB EVENTS & SPORTS）
-
-人工智能（AI）有望帮助羽球运动员提升竞技表现，降低受伤风险。南洋理工大学研究团队首次在新加坡国际青少年羽球系列赛上公开展示相关技术，通过人工智能追踪球员在场上的动作，并以三维模型进行分析。
-
-律政部长兼内政部第二部长唐振辉今天（13日）出席2026年新加坡国际青少年羽球系列赛（Singapore Junior International Series 2026）决赛，并与曾三度夺得世界羽球锦标赛男双冠军的印度尼西亚退役名将阿山（Mohammad Ahsan）搭档，迎战人工智能基础设施公司Zero Gravity（0G）联合创办人兼总裁Michael Heinrich，以及我国国家羽球队教练兼陪练员Vega Vio Nirwanda。
-
-南大研究团队拍摄了这场表演赛的画面，利用人工智能分析球员的移动速度、击球方式、跑动范围，以及双打搭档之间的站位。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/ashr6919.jpg?w=800&ssl=1&quality=75" alt="南洋理工大学研究团队通过人工智能分析进行了3D重现。该系统不仅能识别出每一拍由哪位球员击出以及击球类型，还能追踪每位球员的移动速度、场地覆盖范围，以及他们与搭档之间的站位情况。（图：0G SINGAPORE/YB EVENTS &amp; SPORTS）"></div>
-
-南洋理工大学研究团队通过人工智能分析进行了3D重现。该系统不仅能识别出每一拍由哪位球员击出以及击球类型，还能追踪每位球员的移动速度、场地覆盖范围，以及他们与搭档之间的站位情况。（图：0G SINGAPORE/YB EVENTS & SPORTS）
-
-研究团队也正研发一套低成本多摄像机系统，基本设备成本约为1000元，远低于市面上动辄10万至20万元的动作捕捉系统。
-
-团队接下来将着重提高系统的精准度，并计划在未来两到三年收集本地和海外球员的数据，为球员提供个性化的动作和表现分析，以期改善训练成效及预防运动损伤。
-
-唐振辉说：“人工智能应该为人服务，帮助我们加强维系社区的人际联系。人工智能企业可以通过与社区合作，展示科技如何切实改善我们的生活、健康，以及我们所热爱的运动。”
-
-为期七天的赛事共吸引来自17个国家的565名球员参赛，其中超过半数来自海外。赛事期间举行的人工智能与运动科学研讨会，也吸引近50人报名参加。
-
-標籤：人工智能技术、羽球、新加坡国际青少年羽球系列赛、唐振辉、artificial intelligence、Nanyang Technological University
-
-> 原文出處：[南大助羽球员提升表现AI技术 国际青少年羽球赛上首次公开展示](https://www.8world.com/singapore/ai-badminton-research-ntu-3368931)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 新山市区接驳巴士开跑 狮城游客建议按趟收费
 
 *2026-12-14 11:54｜8world*
@@ -812,7 +716,7 @@ Singapore Police Force
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/jb.jpg?w=800&ssl=1&quality=75" alt="穿梭新山市区的新山市区接驳巴士已启用。（图：中国报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fjb.jpg%3Fitok%3D6YQ8SK_g&q=75" alt="穿梭新山市区的新山市区接驳巴士已启用。（图：中国报）"></div>
 
 穿梭新山市区的新山市区接驳巴士已启用。（图：中国报）
 
@@ -860,7 +764,7 @@ Singapore Police Force
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/image_20261214120235_298_2.jpg?w=800&ssl=1&quality=75" alt="父亲孙文忠（右）决定捐出车祸中不幸离世的儿子（左）器官，帮助其他病患。（图：星洲日报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimage_20261214120235_298_2.jpg%3Fitok%3D5mtTLeQF&q=75" alt="父亲孙文忠（右）决定捐出车祸中不幸离世的儿子（左）器官，帮助其他病患。（图：星洲日报）"></div>
 
 父亲孙文忠（右）决定捐出车祸中不幸离世的儿子（左）器官，帮助其他病患。（图：星洲日报）
 
@@ -896,7 +800,7 @@ Singapore Police Force
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/Image_20261214101333_293_2.jpg?w=800&ssl=1&quality=75" alt="本地老字号馨香园二代许伟文勇闯越南开潮州卤味餐馆。（图：许伟文）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2FImage_20261214101333_293_2.jpg%3Fitok%3D3Frn8yjG&q=75" alt="本地老字号馨香园二代许伟文勇闯越南开潮州卤味餐馆。（图：许伟文）"></div>
 
 本地老字号馨香园二代许伟文勇闯越南开潮州卤味餐馆。（图：许伟文）
 
@@ -918,7 +822,7 @@ Singapore Police Force
 
 许伟文说，餐厅开业后生意还不错，除了吸引不少旅客，也让他们有机会接触到许多当地本土的食客。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/laoluguan2lou.jpg?w=800&ssl=1&quality=75" alt="餐馆装修古色古香，二楼设置“戏馆”。（图：许伟文）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Flaoluguan2lou.jpg%3Fitok%3DSm5g8-CK&q=75" alt="餐馆装修古色古香，二楼设置“戏馆”。（图：许伟文）"></div>
 
 餐馆装修古色古香，二楼设置“戏馆”。（图：许伟文）
 
@@ -940,7 +844,7 @@ Singapore Police Force
 
 “我们对有些菜品的味道进行了微调，减少卤菜的咸味，增加了甘甜的口感，以迎合当地人的口味。”
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/laoluguan2.jpg?w=800&ssl=1&quality=65" alt="很多游客来这里用餐打卡拍照。（图：许伟文）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Flaoluguan2.jpg%3Fitok%3DG9U1NBLh&q=70" alt="很多游客来这里用餐打卡拍照。（图：许伟文）"></div>
 
 很多游客来这里用餐打卡拍照。（图：许伟文）
 
@@ -1056,7 +960,7 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_084729.png?w=800&ssl=1&quality=75" alt="涉事渡轮原定从沙吞码头开往暹罗天地（ICONSIAM）购物中心一号码头。（图：Khaosod）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fscreenshot_2026-12-14_084729.png%3Fitok%3D7LMzL9tF&q=75" alt="涉事渡轮原定从沙吞码头开往暹罗天地（ICONSIAM）购物中心一号码头。（图：Khaosod）"></div>
 
 涉事渡轮原定从沙吞码头开往暹罗天地（ICONSIAM）购物中心一号码头。（图：Khaosod）
 
@@ -1082,7 +986,7 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1312casino.jpg?w=800&ssl=1&quality=70" alt="截至今年11月30日，柬埔寨当局已吊销22家赌场执照，并暂停另外27家赌场营业。这些赌场被指涉及网络诈骗活动。（图：柬华日报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1312casino.jpg%3Fitok%3D4mn1k1lA&q=75" alt="截至今年11月30日，柬埔寨当局已吊销22家赌场执照，并暂停另外27家赌场营业。这些赌场被指涉及网络诈骗活动。（图：柬华日报）"></div>
 
 截至今年11月30日，柬埔寨当局已吊销22家赌场执照，并暂停另外27家赌场营业。这些赌场被指涉及网络诈骗活动。（图：柬华日报）
 
@@ -1108,7 +1012,7 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_233713.png?w=800&ssl=1&quality=75" alt="马国首相安华。（图：马新社）"></div><p align="center"><em>马国首相安华。（图：马新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_233713.png%3Fitok%3DuyxywxhL&q=75" alt="马国首相安华。（图：马新社）"></div><p align="center"><em>马国首相安华。（图：马新社）</em></p>
 
 马来西亚政府把柴油补贴范围扩大至宗教、慈善与福利组织，以减少这些组织的燃油开销，同时上调执法津贴以防纰漏。
 
@@ -1144,7 +1048,7 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/fdz_9931.jpg?w=800&ssl=1&quality=75" alt="砂拉越政党联盟在州选中横扫77席，以压倒性优势继续执政。（图：CNA）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Ffdz_9931.jpg%3Fitok%3Dv95Bk7Dl&q=75" alt="砂拉越政党联盟在州选中横扫77席，以压倒性优势继续执政。（图：CNA）"></div>
 
 砂拉越政党联盟在州选中横扫77席，以压倒性优势继续执政。（图：CNA）
 
@@ -1164,7 +1068,7 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 不过，阿旺阿兹曼提醒，砂盟大胜并不意味着联邦政府就会接受砂拉越的所有诉求。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/936038064_4612514228996032_8698160843084071341_n.jpeg?w=800&ssl=1&quality=75" alt="砂拉越民主行动党主席张健仁走访选区，向选民谢票。（图：Facebook/@Chong Chieng Jen）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F936038064_4612514228996032_8698160843084071341_n.jpeg%3Fitok%3DgmbyuWmQ&q=75" alt="砂拉越民主行动党主席张健仁走访选区，向选民谢票。（图：Facebook/@Chong Chieng Jen）"></div>
 
 砂拉越民主行动党主席张健仁走访选区，向选民谢票。（图：Facebook/@Chong Chieng Jen）
 
@@ -1178,7 +1082,7 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 阿旺阿兹曼也指出，民行党在城市选民中依然有一定的支持度，尤其是在权力制衡、行政透明度及地方社区事务等议题上。不过，诗巫和美里的选举结果显示，民行党已不能再把城市及华裔占多数选区的支持视为理所当然。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/fdz_0129.jpg?w=800&ssl=1&quality=65" alt="砂拉越总理阿邦佐哈里（Abang Johari Openg，中）在古晋举行的选举成绩之夜活动上召开记者会。（图：CNA）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Ffdz_0129.jpg%3Fitok%3DEpsaNNgF&q=75" alt="砂拉越总理阿邦佐哈里（Abang Johari Openg，中）在古晋举行的选举成绩之夜活动上召开记者会。（图：CNA）"></div>
 
 砂拉越总理阿邦佐哈里（Abang Johari Openg，中）在古晋举行的选举成绩之夜活动上召开记者会。（图：CNA）
 
@@ -1192,7 +1096,7 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 马国第16届全国大选最迟须于2028年2月举行。在2022年的全国大选中，砂盟赢得砂拉越31个国会议席中的23席。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_224717.png?w=800&ssl=1&quality=75" alt="砂拉越古晋（Kuching）街头悬挂着砂拉越政党联盟（GPS）的旗帜。（图：CNA）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_224717.png%3Fitok%3DfiSIur5S&q=75" alt="砂拉越古晋（Kuching）街头悬挂着砂拉越政党联盟（GPS）的旗帜。（图：CNA）"></div>
 
 砂拉越古晋（Kuching）街头悬挂着砂拉越政党联盟（GPS）的旗帜。（图：CNA）
 
@@ -1224,7 +1128,7 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/07/screenshot_2026-11-07_194502.png?w=800&ssl=1&quality=75" alt="马来西亚首相安华。（图：Facebook/Anwar Ibrahim）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F07%2Fscreenshot_2026-11-07_194502.png%3Fitok%3DZpuxoDAb&q=75" alt="马来西亚首相安华。（图：Facebook/Anwar Ibrahim）"></div>
 
 马来西亚首相安华。（图：Facebook/Anwar Ibrahim）
 
@@ -1262,7 +1166,7 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_214700.png?w=800&ssl=1&quality=75" alt="印度尼西亚一架军用直升机在西爪哇省坠毁。（图：X/RadioElshinta）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_214700.png%3Fitok%3Dp_PQhlnM&q=75" alt="印度尼西亚一架军用直升机在西爪哇省坠毁。（图：X/RadioElshinta）"></div>
 
 印度尼西亚一架军用直升机在西爪哇省坠毁。（图：X/RadioElshinta）
 
@@ -1280,41 +1184,89 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 
 ---
-### 柔佛取缔非法赛车扣押四辆车 包括一辆狮城注册汽车
+### 从中美贸易到俄乌战争 特朗普主持的G20峰会有哪些看点？
 
-*2026-12-13 17:17｜8world*
+*2026-12-14 12:13｜8world*
 
-摘要：柔佛陆路交通局12日晚在依斯干达公主城美迪尼取缔非法赛车活动，扣押4辆车并发出263张违规通知书。
+摘要：特朗普14日在佛州自家度假村主持两天G20峰会，焦点包括中美贸易、俄乌和平进程、AI安全和芯片管制。
 
-执法人员检查90辆车，40辆被采取行动；其中一辆新加坡注册汽车被扣押，当局相信车内人员只是观赛。
+特朗普15日将同习近平会晤，寻求延长明年1月到期的中美贸易休战；白宫预计不会宣布新成果。
 
-当局行动前已监视搜证1个月；部分司机逃离，车主将被传召协助调查。
+普京将视讯参会、泽连斯基未获邀；俄方同意新年停火，但峰会料难达成全面和平协议。
+
+英伟达相关风波促使美国收紧先进芯片出口管制；官员认为管制不太可能成为中美元首会谈重点。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_171746.png?w=800&ssl=1&quality=75" alt="马来西亚柔佛州陆路交通局取缔非法赛车活动。（图：Facebook / JPJ Johor）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3D82ipR5yA&q=75" alt="2026年12月2日，美国总统特朗普参观位于华盛顿的“人民之家：白宫体验”博物馆。（图：路透社）"></div>
 
-马来西亚柔佛州陆路交通局取缔非法赛车活动。（图：Facebook / JPJ Johor）
+2026年12月2日，美国总统特朗普参观位于华盛顿的“人民之家：白宫体验”博物馆。（图：路透社）
 
-马来西亚柔佛州陆路交通局取缔非法赛车活动，共扣押四辆车，包括一辆新加坡注册汽车，并发出263张违规通知书。
+美国总统特朗普今天（14日）将在佛罗里达州自家的高尔夫球度假村主持为期两天的二十国集团（G20）峰会。
 
-马国《星报》报道，当局接到公众投诉后，昨晚（12日）在依斯干达公主城的美迪尼（Medini）展开执法行动。
+峰会举行之际，俄乌战争和伊朗战争仍在持续，美国先进芯片巨头英伟达（Nvidia）卷入的风波也持续发酵。
 
-柔佛陆路交通局局长祖卡奈因（Zulkarnain Yasin）指出，执法人员检查了90辆车子，其中40辆涉及违规，并查获210项违规行为。
+综合美国哥伦比亚广播公司（CBS）和路透社报道，中美元首会晤、贸易与关税谈判、俄乌和平进程，以及人工智能带来的安全风险，都将成为这次峰会的关注焦点。
 
-一辆新加坡注册的汽车也被扣押，不过，当局相信车内人员只是到场观赛，并没有参与非法赛车活动。
+特朗普将于当地时间星期二（15日）晚上设私人晚宴招待中国国家主席习近平，这将是两人今年第四次面对面会晤。
 
-一些司机逃离现场，但执法人员已记下车牌号码，将传召车主协助调查。
+特朗普希望延长将于明年1月10日到期的中美贸易休战协议，但延长期限和具体条件仍不明确。
 
-祖卡奈因透露，当局在展开行动前，已进行长达一个月的监视和搜证工作。
+贸易专家认为，协议可能同上一次一样延长两个月，以继续向北京施压，要求中国按照商定数量供应稀土、关键矿产和磁铁。
 
-调查发现，非法赛车活动通常在晚上11点到凌晨3点之间进行，地点较为偏僻，也吸引不少人到场围观。当局目前也在监视其他涉嫌进行非法赛车活动的地点。
+此外，中美也一直就削减双方总值300亿美元出口商品的关税展开磋商，主要涉及中国消费品和美国农产品，不过谈判自9月以来进展有限。
 
-標籤：非法赛车活动、illegal racing、柔佛州陆路交通局、JPJ
+一名美国高级官员透露，两国元首这次会晤主要是检视现有贸易协议的落实情况，白宫预计双方不会宣布任何新成果，现阶段的目标是维持中美关系稳定。
 
-> 原文出處：[柔佛取缔非法赛车扣押四辆车 包括一辆狮城注册汽车](https://www.8world.com/southeast-asia/malaysia-illegal-racing-3368596)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+英伟达首席执行官黄仁勋承认同新加坡公司Megaspeed前高管黄乐（Alice Huang）有婚外情。部分美国官员怀疑黄乐同中国情报机构有关联，但北京否认有关指控，路透社也未能联系上黄乐置评。
+
+美国联邦检察官近日也针对涉及Megaspeed涉嫌将美国先进芯片转运至中国的案件，公布新的控罪。
+
+英伟达表示，公司遵守美国出口管制规定，并将配合当局调查。Megaspeed则表示，黄乐已于去年8月正式离职，公司从事的是合法业务。
+
+这起风波也促使美国进一步收紧芯片出口管制，限制向新加坡、马来西亚、印度尼西亚、泰国和巴西出售先进芯片，并针对远程使用高性能人工智能芯片实施新的许可限制。
+
+不过，美国政府官员认为，出口管制属于美国国内事务，不太可能成为这次中美元首会晤的讨论重点。
+
+特朗普上个月宣布对美国14个主要贸易伙伴的商品征收新一轮关税，促使多个国家加紧同美国展开双边贸易谈判。
+
+贸易专家认为，印度和越南有望在峰会期间同美国签署贸易协议，相关协议可能将两国输美商品的关税税率上限分别设在17%和20%。
+
+泰国同美国的贸易谈判也已基本完成，但最终细节仍有待敲定。
+
+加拿大和墨西哥则希望在年底前同美国达成协议，以降低汽车、钢铁和铝制品的关税，不过谈判前景仍不明朗。
+
+俄罗斯总统普京将通过视讯方式参与峰会，俄罗斯外交部长拉夫罗夫则会亲自出席。乌克兰总统泽连斯基并未获邀。
+
+美国特使库什纳和威特科夫近期已同俄罗斯、乌克兰及欧洲方面展开多轮磋商，试图制定一项涉及领土让步、同时为乌克兰提供安全保障的和平方案。
+
+特朗普上星期五宣布，俄罗斯已同意在新年期间停火，各方也已就交换战俘达成协议。不过，预计峰会期间达成结束俄乌战争的全面和平协议的可能性不大。
+
+与此同时，出席峰会的欧洲领导人预计将寻求美国再次承诺支持乌克兰。
+
+随着利用人工智能发动的网络攻击日益增多，先进人工智能技术可能带来的安全风险也越来越受到各国关注。
+
+澳大利亚近期有多家知名企业和政府机构遭到网络攻击。澳洲总理阿尔巴尼斯上星期呼吁国际社会携手应对相关威胁，并表明将在G20峰会上提出讨论。
+
+英国将在这次峰会结束后接任G20轮值主席国，并计划将人工智能列为明年峰会的重点议题。
+
+不过，路透社指出，要争取人工智能领域两大强国美国和中国支持英国应对相关风险的倡议，恐怕并不容易。
+
+特朗普在第一任期内曾计划在旗下的多拉尔高尔夫球度假村（Trump National Doral）举办2020年七国集团（G7）峰会，但由于美国两党都对潜在的利益冲突表示担忧，最终放弃有关安排。
+
+相比之下，特朗普这次在自家产业举办国际峰会，并未引发同等程度的争议。大多数到访的国家领导人也接受了特朗普的邀请，入住度假村。
+
+不过，并非所有国家领导人都会出席这次峰会。沙特阿拉伯王储穆罕默德因中东局势紧张而缺席。去年担任G20轮值主席国的南非，则因同美国的外交关系恶化，被撤销出席峰会的邀请。
+
+随着美国即将结束G20轮值主席国任期，特朗普政府希望通过放宽监管、扩大能源供应和推动科技创新，促进全球经济增长。
+
+不过报道也指出，美国在担任G20轮值主席国期间取得的重大多边合作成果有限。
+
+標籤：G20 summit、Donald Trump、二十国集团峰会、特朗普
+
+> 原文出處：[从中美贸易到俄乌战争 特朗普主持的G20峰会有哪些看点？](https://www.8world.com/world/what-to-know-as-trump-prepares-to-host-g20-summit-at-doral-resort-3369206)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1332,7 +1284,7 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/ap26348047866254.jpg?w=800&ssl=1&quality=75" alt="美国印第安纳州布卢明顿市一家购物商场发生枪击案，造成一名19岁青年死亡。（图：美联社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fap26348047866254.jpg%3Fitok%3DaQ0CG-j5&q=75" alt="美国印第安纳州布卢明顿市一家购物商场发生枪击案，造成一名19岁青年死亡。（图：美联社）"></div>
 
 美国印第安纳州布卢明顿市一家购物商场发生枪击案，造成一名19岁青年死亡。（图：美联社）
 
@@ -1358,7 +1310,7 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/Screenshot%202026-12-14%20114139.png?w=800&ssl=1&quality=75" alt="印度西孟加拉邦一座煤矿场发生强烈爆炸，可能导致大约40名矿工受困。（图：今日印度）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2FScreenshot%25202026-12-14%2520114139.png%3Fitok%3DV_ITko3V&q=75" alt="印度西孟加拉邦一座煤矿场发生强烈爆炸，可能导致大约40名矿工受困。（图：今日印度）"></div>
 
 印度西孟加拉邦一座煤矿场发生强烈爆炸，可能导致大约40名矿工受困。（图：今日印度）
 
@@ -1406,7 +1358,7 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/indigo.jpg?w=800&ssl=1&quality=75" alt="微软全球服务故障波及印度靛蓝航空。（图：今日印度）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Findigo.jpg%3Fitok%3D4emNL6Kq&q=75" alt="微软全球服务故障波及印度靛蓝航空。（图：今日印度）"></div>
 
 微软全球服务故障波及印度靛蓝航空。（图：今日印度）
 
@@ -1552,32 +1504,6 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 
 ---
-### 以外长：卡萨苦难是“人道悲剧” 将继续打击哈马斯
-
-*2026-12-14 08:31｜8world*
-
-摘要：以色列新任外交部长拉皮德形容卡萨巴勒斯坦人苦难是“人道悲剧”，但强调以色列会继续打击哈马斯。
-
-拉皮德说，新政府无意恢复同巴勒斯坦的和平进程，未来几年也不会建立巴勒斯坦国。
-
-哈马斯批评拉皮德言论是在粉饰占领者形象，并掩盖以色列对巴勒斯坦人的罪行。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_222858.png%3Fitok%3DZVzBGTrQ&q=75" alt="以色列新上任的外交部长拉皮德。（图：法新社）"></div>
-
-以色列新上任的外交部长拉皮德。（图：法新社）
-
-以色列新任外交部长拉皮德（Yair Lapid）形容，卡萨地带巴勒斯坦人遭受的苦难是“人道悲剧”，但强调以色列会继续打击哈马斯组织。他在外交部权力交接仪式上说，让哈马斯继续在卡萨持有武器和掌握控制权，是令人无法接受的。拉皮德也表明，以色列新政府无意恢复同巴勒斯坦的和平进程。他说，未来几年都不会建立巴勒斯坦国，因为从安全角度来看，这并不可行，而且在2023年10月7日的突袭事件后，这在以色列国内也缺乏多数民意支持。拉皮德指前总理内坦亚胡领导的上届政府表面上，接受美国提出、旨在结束以巴冲突的20点计划，但实际上在竭力破坏。他说，新政府会立即着手解决这个问题。哈马斯回应时说，拉皮德的言论是企图粉饰占领者的形象，并掩盖以色列对巴勒斯坦人民所犯下的滔天罪行。
-
-標籤：Yair Lapid、Israel、以色列、拉皮德、卡萨地带、哈马斯、Hamas
-
-> 原文出處：[以外长：卡萨苦难是“人道悲剧” 将继续打击哈马斯](https://www.8world.com/world/new-israel-foreign-minister-acknowledges-human-tragedy-in-gaza-3369021)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 中国甘肃发生5.8级地震 习近平指示全力搜救伤员
 
 *2026-12-14 10:52｜8world*
@@ -1592,7 +1518,7 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_105158.png?w=800&ssl=1&quality=75" alt="消防救援人员在甘肃省白银市会宁县老君坡镇疏散群众。（图：新华社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fscreenshot_2026-12-14_105158.png%3Fitok%3DhmDPhWr-&q=75" alt="消防救援人员在甘肃省白银市会宁县老君坡镇疏散群众。（图：新华社）"></div>
 
 消防救援人员在甘肃省白银市会宁县老君坡镇疏散群众。（图：新华社）
 
@@ -1640,7 +1566,7 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_102813.png?w=800&ssl=1&quality=75" alt="中国国家主席习近平（中）在迈阿密出席二十国集团峰会期间会见欧洲理事会主席科斯塔（左）和欧盟委员会主席冯德莱恩（右）。（图：新华社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fscreenshot_2026-12-14_102813.png%3Fitok%3Dp9s5OhZX&q=75" alt="中国国家主席习近平（中）在迈阿密出席二十国集团峰会期间会见欧洲理事会主席科斯塔（左）和欧盟委员会主席冯德莱恩（右）。（图：新华社）"></div>
 
 中国国家主席习近平（中）在迈阿密出席二十国集团峰会期间会见欧洲理事会主席科斯塔（左）和欧盟委员会主席冯德莱恩（右）。（图：新华社）
 
@@ -1666,7 +1592,7 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_074009.png?w=800&ssl=1&quality=75" alt="中国甘肃省发生5.8级地震。（图：中国地震台网中心）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fscreenshot_2026-12-14_074009.png%3Fitok%3DEUOd3K7W&q=75" alt="中国甘肃省发生5.8级地震。（图：中国地震台网中心）"></div>
 
 中国甘肃省发生5.8级地震。（图：中国地震台网中心）
 
@@ -1692,7 +1618,7 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/download_3.jpeg?w=800&ssl=1&quality=75" alt="中国国家主席习近平抵达美国迈阿密，准备出席二十国集团峰会。（图：新华社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fdownload_3.jpeg%3Fitok%3DlIJBFRaY&q=75" alt="中国国家主席习近平抵达美国迈阿密，准备出席二十国集团峰会。（图：新华社）"></div>
 
 中国国家主席习近平抵达美国迈阿密，准备出席二十国集团峰会。（图：新华社）
 
@@ -1718,7 +1644,7 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1312twn.jpg?w=800&ssl=1&quality=75" alt="陈姓女宫主涉嫌假借神佛与过世家人附身等名义，对信徒谎称捐献金钱可保家人平安。（图：ETtoday新闻云）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1312twn.jpg%3Fitok%3DZUVIExjM&q=75" alt="陈姓女宫主涉嫌假借神佛与过世家人附身等名义，对信徒谎称捐献金钱可保家人平安。（图：ETtoday新闻云）"></div>
 
 陈姓女宫主涉嫌假借神佛与过世家人附身等名义，对信徒谎称捐献金钱可保家人平安。（图：ETtoday新闻云）
 
@@ -1772,7 +1698,7 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1312hk1.jpg?w=800&ssl=1&quality=75" alt="霍启山及娜然与一众婚礼宾客合影，800名宾客到贺出现婚礼酒会。（图：香港01）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1312hk1.jpg%3Fitok%3DtmC9x4eg&q=75" alt="霍启山及娜然与一众婚礼宾客合影，800名宾客到贺出现婚礼酒会。（图：香港01）"></div>
 
 霍启山及娜然与一众婚礼宾客合影，800名宾客到贺出现婚礼酒会。（图：香港01）
 
@@ -1782,11 +1708,11 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 仪式结束后，新人与宾客在霍家大宅共进午餐，随后于下午移师湾仔香港君悦酒店举行结婚酒会。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1312hk2.jpg?w=800&ssl=1&quality=50" alt="一对新人在沙宣道霍家大宅举行简单而隆重的婚礼。（图：香港01）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1312hk2.jpg%3Fitok%3Dj5uQkLu6&q=65" alt="一对新人在沙宣道霍家大宅举行简单而隆重的婚礼。（图：香港01）"></div>
 
 一对新人在沙宣道霍家大宅举行简单而隆重的婚礼。（图：香港01）
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1312hkcake.jpg?w=800&ssl=1&quality=65" alt="新人切结婚蛋糕，与到贺亲友一同分享。（图：香港中通社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1312hkcake.jpg%3Fitok%3DKbCNKVZ5&q=75" alt="新人切结婚蛋糕，与到贺亲友一同分享。（图：香港中通社）"></div>
 
 新人切结婚蛋糕，与到贺亲友一同分享。（图：香港中通社）
 
@@ -1798,11 +1724,11 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 酒会期间，新人向宾客祝酒，并举行切结婚蛋糕仪式，霍震霆也上台致辞。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1312hk3.jpg?w=800&ssl=1&quality=75" alt="李家超先生与一对新人合照。（图：香港01）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1312hk3.jpg%3Fitok%3DiGVw-6u2&q=75" alt="李家超先生与一对新人合照。（图：香港01）"></div>
 
 李家超先生与一对新人合照。（图：香港01）
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/1312hkleung_chun-ying.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1312hkleung_chun-ying.jpg%3Fitok%3DsE0q_cWN&q=75"></div>
 
 霍震霆致辞时感谢娜然的家人远道而来，为新人送上祝福，也感谢亲友及宾客到场见证婚礼。
 
@@ -1834,7 +1760,7 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/03/12/istock-1198444825.jpg?w=800&ssl=1&quality=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F03%2F12%2Fistock-1198444825.jpg%3Fitok%3Dzlz7EUnG&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 中国民航局拟进一步收紧行动电源（俗称充电宝）登机规定，不仅把3C认证限制扩大至从中国境内出发的国际及地区航班，每名旅客最多也只能携带两个充电宝，且飞行期间禁止使用。目前相关规定仍在公开征求意见阶段。
 
@@ -1878,7 +1804,7 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/1212huang.jpeg?w=800&ssl=1&quality=75" alt="2024年6月2日，英伟达首席执行官黄仁勋在台北一项国际电脑展发表主题演讲后，与一位支持者握手致意，黄乐在一旁观看。（图：路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F1212huang.jpeg%3Fitok%3DXMIWv0HP&q=75" alt="2024年6月2日，英伟达首席执行官黄仁勋在台北一项国际电脑展发表主题演讲后，与一位支持者握手致意，黄乐在一旁观看。（图：路透社）"></div>
 
 2024年6月2日，英伟达首席执行官黄仁勋在台北一项国际电脑展发表主题演讲后，与一位支持者握手致意，黄乐在一旁观看。（图：路透社）
 
@@ -2510,12 +2436,6 @@ BWF World Tour Finals
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ent_singapore_police_benjamincheah.jpg%3Fitok%3DSjC1Yfmp&q=75" alt="网红帅警察谢福荣求婚成功，写诗深情告白未婚妻"></div><p align="center"><em>网红帅警察谢福荣求婚成功，写诗深情告白未婚妻</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ent_ericfok_naranaerdyneeva.jpg%3Fitok%3DsEFV00YN&q=75" alt="娜然嫁霍启山婚纱价格掀热议，传婚宴伴手礼仅两盒普洱茶"></div><p align="center"><em>娜然嫁霍启山婚纱价格掀热议，传婚宴伴手礼仅两盒普洱茶</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ent_prince_taiwan_hannahquinlivan.jpg%3Fitok%3DG_FJOgVC&q=75" alt="王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅"></div><p align="center"><em>王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅</em></p>
-
 谢福荣12月12日在社交媒体上传求婚视频，大方分享人生迈入新阶段的喜悦，更亲笔写下一首诗，向未婚妻深情告白。
 
 谢福荣在贴文开头写道：“我们订婚了！我没有太多财富可以给予，只有一辈子的电子游戏、电影、歌曲、聊不完的话题，以及对真理的追寻。”
@@ -2572,15 +2492,9 @@ BWF World Tour Finals
 
 网红帅警察谢福荣求婚成功，写诗深情告白未婚妻
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ent_singapore_police_benjamincheah.jpg%3Fitok%3DSjC1Yfmp&q=75" alt="网红帅警察谢福荣求婚成功，写诗深情告白未婚妻"></div>
-
 娜然嫁霍启山婚纱价格掀热议，传婚宴伴手礼仅两盒普洱茶
 
 王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ent_prince_taiwan_hannahquinlivan.jpg%3Fitok%3DG_FJOgVC&q=75" alt="王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ent_ericfok_naranaerdyneeva.jpg%3Fitok%3Dk50Bypn2&q=75"></div>
 
 凭中国电影《封神》系列中“苏妲己”一角走红的俄罗斯与蒙古混血女星娜然，于12月12日与香港豪门第三代霍启山在香港举行婚宴酒会。
 
@@ -2642,12 +2556,6 @@ IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ent_singapore_police_benjamincheah.jpg%3Fitok%3DSjC1Yfmp&q=75" alt="网红帅警察谢福荣求婚成功，写诗深情告白未婚妻"></div><p align="center"><em>网红帅警察谢福荣求婚成功，写诗深情告白未婚妻</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ent_ericfok_naranaerdyneeva.jpg%3Fitok%3DsEFV00YN&q=75" alt="娜然嫁霍启山婚纱价格掀热议，传婚宴伴手礼仅两盒普洱茶"></div><p align="center"><em>娜然嫁霍启山婚纱价格掀热议，传婚宴伴手礼仅两盒普洱茶</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ent_prince_taiwan_hannahquinlivan.jpg%3Fitok%3DG_FJOgVC&q=75" alt="王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅"></div><p align="center"><em>王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅</em></p>
-
 （综合讯） 台湾艺人王子（邱胜翊）卷入婚外情风波，争议竟延烧至天王 周杰伦 与昆凌夫妇。据台媒报道，昆凌免费借给王子及弟弟毛弟（邱宇辰）居住4年多的台北内湖豪宅，已于今年初收回，背后原因疑与王子的不伦风波有关。
 
 王子2025年10月遭范姜彦丰指控与其妻粿粿婚内出轨，双方随后承认婚外情，形象重挫。当时不少网民也喊话昆凌，希望她收回借给王子居住的豪宅，与对方划清界线，以免夫妻俩受到波及。
@@ -2673,8 +2581,6 @@ IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F08%2F20260808_ent_jay-chou_hannah_quinlivan_01.jpg.jpg%3Fitok%3DXABqqwop&q=75" alt="周杰伦儿子拜中医为师，帮昆凌把脉精准说中“这件事”"></div><p align="center"><em>周杰伦儿子拜中医为师，帮昆凌把脉精准说中“这件事”</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F27%2F20260727_ent_e-news_the-real-surname-of-hannah-quinlivan.png%3Fitok%3DZjUGOYPO&q=75" alt="昆凌不姓“昆”，竟和唐朝一代女皇同姓！"></div><p align="center"><em>昆凌不姓“昆”，竟和唐朝一代女皇同姓！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F1797219616-image.jpg%3Fitok%3D2HIgE8Ut&q=75" alt="20261214_policeofficer_benjamin_engaged"></div><p align="center"><em>20261214_policeofficer_benjamin_engaged</em></p>
 
 ---
 
@@ -2709,12 +2615,6 @@ IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ent_singapore_police_benjamincheah.jpg%3Fitok%3DSjC1Yfmp&q=75" alt="网红帅警察谢福荣求婚成功，写诗深情告白未婚妻"></div><p align="center"><em>网红帅警察谢福荣求婚成功，写诗深情告白未婚妻</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ent_ericfok_naranaerdyneeva.jpg%3Fitok%3DsEFV00YN&q=75" alt="娜然嫁霍启山婚纱价格掀热议，传婚宴伴手礼仅两盒普洱茶"></div><p align="center"><em>娜然嫁霍启山婚纱价格掀热议，传婚宴伴手礼仅两盒普洱茶</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ent_prince_taiwan_hannahquinlivan.jpg%3Fitok%3DG_FJOgVC&q=75" alt="王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅"></div><p align="center"><em>王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_cam.jpg%3Fitok%3Dgf-3M9Ar&q=75"></div>
 
@@ -2783,12 +2683,6 @@ IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ent_singapore_police_benjamincheah.jpg%3Fitok%3DSjC1Yfmp&q=75" alt="网红帅警察谢福荣求婚成功，写诗深情告白未婚妻"></div><p align="center"><em>网红帅警察谢福荣求婚成功，写诗深情告白未婚妻</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ent_ericfok_naranaerdyneeva.jpg%3Fitok%3DsEFV00YN&q=75" alt="娜然嫁霍启山婚纱价格掀热议，传婚宴伴手礼仅两盒普洱茶"></div><p align="center"><em>娜然嫁霍启山婚纱价格掀热议，传婚宴伴手礼仅两盒普洱茶</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ent_prince_taiwan_hannahquinlivan.jpg%3Fitok%3DG_FJOgVC&q=75" alt="王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅"></div><p align="center"><em>王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
 
@@ -2934,10 +2828,6 @@ Astons Group主攻“value for money”和团体订单，不盲目打火鸡战�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ent_singapore_police_benjamincheah.jpg%3Fitok%3DSjC1Yfmp&q=75" alt="网红帅警察谢福荣求婚成功，写诗深情告白未婚妻"></div><p align="center"><em>网红帅警察谢福荣求婚成功，写诗深情告白未婚妻</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ent_prince_taiwan_hannahquinlivan.jpg%3Fitok%3DG_FJOgVC&q=75" alt="王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅"></div><p align="center"><em>王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
 年底节庆一向是餐饮业冲刺业绩的关键档期，但在成本走高、消费更趋务实的大环境下，2026年的新加坡餐饮市场普遍感受到一股“寒意”。食材价格波动、人手长期吃紧，加上消费者荷包捂得更紧，节日氛围不再自动转化为满座与爆单。
@@ -3034,11 +2924,7 @@ vibes访问了来自3个不同餐饮赛道的代表——分别从五星级酒�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_singapore_police_benjamincheah.jpg?w=800&ssl=1&quality=75" alt="网红帅警察谢福荣求婚成功，写诗深情告白未婚妻"></div><p align="center"><em>网红帅警察谢福荣求婚成功，写诗深情告白未婚妻</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_prince_taiwan_hannahquinlivan.jpg?w=800&ssl=1&quality=75" alt="王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅"></div><p align="center"><em>王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_brucewillis_demimoore.jpg?w=800&ssl=1&quality=75" alt="（图：艺人社交媒体）"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ent_brucewillis_demimoore.jpg%3Fitok%3DBVVz2tXd&q=75" alt="（图：艺人社交媒体）"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
 
 （综合讯） 好莱坞动作巨星Bruce Willis与额颞叶失智症抗争迈入第4年，健康状况令人忧心。据外媒报道，现年71岁的他病情持续恶化，而随着圣诞节即将到来，现任妻子Emma Heming Willis与前妻Demi Moore将带着5名女儿与他团聚，珍惜一家人相处的时光。
 
@@ -3052,13 +2938,13 @@ Bruce Willis的一名老友接受美国媒体《Page Six》访问时也感叹，
 
 知情人士也指出，尽管未来某一天的离别势必令人心碎，但家人目前最在意的，是让Bruce Willis每天都能过得平静、舒适，尽可能减少压力与混乱。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/20261123_ent_bruce-willis_01.png?w=800&ssl=1&quality=75" alt="Bruce Willis失智近照曝光！32岁女儿隔天突删照道歉"></div><p align="center"><em>Bruce Willis失智近照曝光！32岁女儿隔天突删照道歉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2F20261123_ent_bruce-willis_01.png%3Fitok%3DyhxZ0Hdd&q=75" alt="Bruce Willis失智近照曝光！32岁女儿隔天突删照道歉"></div><p align="center"><em>Bruce Willis失智近照曝光！32岁女儿隔天突删照道歉</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/17/20260817_ent_brucewillis.jpg?w=800&ssl=1&quality=75" alt="Bruce Willis患失智症后罕见曝光，出席爱女婚礼留下温馨合影"></div><p align="center"><em>Bruce Willis患失智症后罕见曝光，出席爱女婚礼留下温馨合影</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F17%2F20260817_ent_brucewillis.jpg%3Fitok%3D45hJLTpx&q=75" alt="Bruce Willis患失智症后罕见曝光，出席爱女婚礼留下温馨合影"></div><p align="center"><em>Bruce Willis患失智症后罕见曝光，出席爱女婚礼留下温馨合影</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/22/20260322_ent_bruce-willis-demi-moore.jpg?w=800&ssl=1&quality=75" alt="Bruce Willis 71岁生日！前妻Demi Moore暖心发声：你需要的只有爱"></div><p align="center"><em>Bruce Willis 71岁生日！前妻Demi Moore暖心发声：你需要的只有爱</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F22%2F20260322_ent_bruce-willis-demi-moore.jpg%3Fitok%3DB5LxYJOI&q=75" alt="Bruce Willis 71岁生日！前妻Demi Moore暖心发声：你需要的只有爱"></div><p align="center"><em>Bruce Willis 71岁生日！前妻Demi Moore暖心发声：你需要的只有爱</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/17/20260317_ent_e-news_bruce-willis.jpeg?w=800&ssl=1&quality=75" alt="Bruce Willis病情持续恶化！妻子心碎宣布这项计划"></div><p align="center"><em>Bruce Willis病情持续恶化！妻子心碎宣布这项计划</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F17%2F20260317_ent_e-news_bruce-willis.jpeg%3Fitok%3DGzW4Ue5D&q=75" alt="Bruce Willis病情持续恶化！妻子心碎宣布这项计划"></div><p align="center"><em>Bruce Willis病情持续恶化！妻子心碎宣布这项计划</em></p>
 
 ---
 
@@ -3094,11 +2980,7 @@ Bruce Willis的一名老友接受美国媒体《Page Six》访问时也感叹，
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_singapore_police_benjamincheah.jpg?w=800&ssl=1&quality=75" alt="网红帅警察谢福荣求婚成功，写诗深情告白未婚妻"></div><p align="center"><em>网红帅警察谢福荣求婚成功，写诗深情告白未婚妻</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_prince_taiwan_hannahquinlivan.jpg?w=800&ssl=1&quality=75" alt="王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅"></div><p align="center"><em>王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_wangleehom_mcjin_lupita_nyongo.jpg?w=800&ssl=1&quality=75" alt="（图：西东音乐）"></div><p align="center"><em>（图：西东音乐）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ent_wangleehom_mcjin_lupita_nyongo.jpg%3Fitok%3DbG_Mayrt&q=75" alt="（图：西东音乐）"></div><p align="center"><em>（图：西东音乐）</em></p>
 
 （综合讯） 42岁华裔厨师梁杰财（Jacky Liang）日前在美国纽约地铁遭3名青少年围殴致死，事件引起全球关注。歌王王力宏得知消息后，宣布捐出演唱会收益援助死者家属，更特地为梁杰财创作新歌《对不起 Jacky》，盼唤起大众的同理心。
 
@@ -3112,13 +2994,13 @@ Bruce Willis的一名老友接受美国媒体《Page Six》访问时也感叹，
 
 除了透过音乐表达关怀，王力宏也将把这场纽约布鲁克林演唱会的收益捐给梁杰财家属，以及布鲁克林青少年反暴力慈善机构，以实际行动支持受害者家属及青少年反暴力工作。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ent_zheng-shuang-jacky-liang-jie-cai-1.jpg?w=800&ssl=1&quality=75" alt="全美百场集会悼念梁杰财 郑爽戴口罩现身游行，同一段视频连发3次"></div><p align="center"><em>全美百场集会悼念梁杰财 郑爽戴口罩现身游行，同一段视频连发3次</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ent_zheng-shuang-jacky-liang-jie-cai-1.jpg%3Fitok%3Do_8EH2Pz&q=75" alt="全美百场集会悼念梁杰财 郑爽戴口罩现身游行，同一段视频连发3次"></div><p align="center"><em>全美百场集会悼念梁杰财 郑爽戴口罩现身游行，同一段视频连发3次</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ent_azealia-banks-1.jpg?w=800&ssl=1&quality=75" alt="辱骂梁杰财“炒锅奴隶” 美国女歌手遭30名纽约政要联署抵制，演唱会急喊卡"></div><p align="center"><em>辱骂梁杰财“炒锅奴隶” 美国女歌手遭30名纽约政要联署抵制，演唱会急喊卡</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ent_azealia-banks-1.jpg%3Fitok%3DHZbCBFxi&q=75" alt="辱骂梁杰财“炒锅奴隶” 美国女歌手遭30名纽约政要联署抵制，演唱会急喊卡"></div><p align="center"><em>辱骂梁杰财“炒锅奴隶” 美国女歌手遭30名纽约政要联署抵制，演唱会急喊卡</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ent_simu-liu-1.jpg?w=800&ssl=1&quality=75" alt="刘思慕宣传“Avengers: Doomsday”不忘发声 沉痛悼念华裔主厨梁杰财：每个人都该有平安回家的权利"></div><p align="center"><em>刘思慕宣传“Avengers: Doomsday”不忘发声 沉痛悼念华裔主厨梁杰财：每个人都该有平安回家的权利</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ent_simu-liu-1.jpg%3Fitok%3DYaz_XbNp&q=75" alt="刘思慕宣传“Avengers: Doomsday”不忘发声 沉痛悼念华裔主厨梁杰财：每个人都该有平安回家的权利"></div><p align="center"><em>刘思慕宣传“Avengers: Doomsday”不忘发声 沉痛悼念华裔主厨梁杰财：每个人都该有平安回家的权利</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/20261212_ent_jimny-wong_01.jpg?w=800&ssl=1&quality=75" alt="《花木兰》华裔男星声援梁杰财，竟遭12年节目开除！"></div><p align="center"><em>《花木兰》华裔男星声援梁杰财，竟遭12年节目开除！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F20261212_ent_jimny-wong_01.jpg%3Fitok%3DhUfxEfcS&q=75" alt="《花木兰》华裔男星声援梁杰财，竟遭12年节目开除！"></div><p align="center"><em>《花木兰》华裔男星声援梁杰财，竟遭12年节目开除！</em></p>
 
 ---
 
@@ -3154,13 +3036,7 @@ Bruce Willis的一名老友接受美国媒体《Page Six》访问时也感叹，
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ent_singapore_police_benjamincheah.jpg%3Fitok%3DSjC1Yfmp&q=75" alt="网红帅警察谢福荣求婚成功，写诗深情告白未婚妻"></div><p align="center"><em>网红帅警察谢福荣求婚成功，写诗深情告白未婚妻</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ent_ericfok_naranaerdyneeva.jpg%3Fitok%3DsEFV00YN&q=75" alt="娜然嫁霍启山婚纱价格掀热议，传婚宴伴手礼仅两盒普洱茶"></div><p align="center"><em>娜然嫁霍启山婚纱价格掀热议，传婚宴伴手礼仅两盒普洱茶</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ent_prince_taiwan_hannahquinlivan.jpg%3Fitok%3DG_FJOgVC&q=75" alt="王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅"></div><p align="center"><em>王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_dengxuanfeng_food_chinese_blogger.jpg?w=800&ssl=1&quality=75" alt="（图：视频画面）"></div><p align="center"><em>（图：视频画面）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ent_dengxuanfeng_food_chinese_blogger.jpg%3Fitok%3DbaqZXXLk&q=75" alt="（图：视频画面）"></div><p align="center"><em>（图：视频画面）</em></p>
 
 （综合讯） 中国大胃王网红“邓炫疯”凭借惊人食量及“全网唯一真吃”的形象走红，累积近270万粉丝，近日却被网民直击拍摄吃播视频时，将咀嚼过的食物吐出，甚至将吐出的虾饺重新串回签子上继续拍摄，引发“假吃”争议。对此，邓炫疯于12日出面回应，承认浪费食物并公开道歉。
 
@@ -3180,7 +3056,7 @@ Bruce Willis的一名老友接受美国媒体《Page Six》访问时也感叹，
 
 此外，他澄清自己从未委托任何人代为发声，并表示将针对网上造谣及冒充其账号的人采取法律行动，最后再次向粉丝致歉。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_dengxuanfeng_food_chinese_blogger_2.jpg?w=800&ssl=1&quality=75" alt="邓炫疯发布视频解释吃播争议。（图：视频画面）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ent_dengxuanfeng_food_chinese_blogger_2.jpg%3Fitok%3Dr4PobSny&q=75" alt="邓炫疯发布视频解释吃播争议。（图：视频画面）"></div>
 
 邓炫疯发布视频解释吃播争议。（图：视频画面）
 
@@ -3218,13 +3094,9 @@ Bruce Willis的一名老友接受美国媒体《Page Six》访问时也感叹，
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_singapore_police_benjamincheah.jpg?w=800&ssl=1&quality=75" alt="网红帅警察谢福荣求婚成功，写诗深情告白未婚妻"></div><p align="center"><em>网红帅警察谢福荣求婚成功，写诗深情告白未婚妻</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_prince_taiwan_hannahquinlivan.jpg?w=800&ssl=1&quality=75" alt="王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅"></div><p align="center"><em>王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_vincentzhou_01.jpg?w=800&ssl=1&quality=75" alt="（图：武贝提供 &amp; 檀健次IG）"></div><p align="center"><em>（图：武贝提供 &amp; 檀健次IG）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ent_vincentzhou_01.jpg%3Fitok%3D_pwBkqzf&q=75" alt="（图：武贝提供 &amp; 檀健次IG）"></div><p align="center"><em>（图：武贝提供 &amp; 檀健次IG）</em></p>
 
 第2届新加坡金狮大赏国际华语电影颁奖典礼早前在圣淘沙名胜世界会议中心圆满举行，金狮大赏联合创始人、组委会副主席武贝导演接受vibes专访时，预先透露第3届金狮大赏的筹备方向，包括新一届评审主席的人选、评审阵容及颁奖嘉宾的安排。
 
@@ -3238,7 +3110,7 @@ Bruce Willis的一名老友接受美国媒体《Page Six》访问时也感叹，
 
 他也希望为评审团注入更多年轻力量：“我们会考虑年轻化的选择标准，也会强调地域的多元化、专业背景的多元化。”
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_vincentzhou_02.jpg?w=800&ssl=1&quality=75" alt="（图：檀健次IG）"></div><p align="center"><em>（图：檀健次IG）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ent_vincentzhou_02.jpg%3Fitok%3Dc8CCas7W&q=75" alt="（图：檀健次IG）"></div><p align="center"><em>（图：檀健次IG）</em></p>
 
 本届凭《震耳欲聋》夺得“最佳男主角”的中国演员檀健次，是否有机会在来届金狮大赏以颁奖嘉宾的身份亮相？
 
@@ -3250,7 +3122,7 @@ Bruce Willis的一名老友接受美国媒体《Page Six》访问时也感叹，
 
 随着金狮大赏的国际影响力逐步扩大，组委会也正积极向好莱坞及欧美地区的华语电影招手，希望为海外新生代电影人提供交流平台。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_vincentzhou_03.jpg?w=800&ssl=1&quality=75" alt="（图：武贝提供）"></div><p align="center"><em>（图：武贝提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ent_vincentzhou_03.jpg%3Fitok%3DfNF9wGEB&q=75" alt="（图：武贝提供）"></div><p align="center"><em>（图：武贝提供）</em></p>
 
 武贝放眼将金狮大赏打造为国际上最具影响力的华语电影奖项，希望有朝一日成为“华语奥斯卡”。“我们还会坚持我们的初衷，不会盲目设立一些单元，会继续做好主竞赛单元。”
 
@@ -3258,13 +3130,13 @@ Bruce Willis的一名老友接受美国媒体《Page Six》访问时也感叹，
 
 武贝希望借此让新加坡观众认识亚洲其他地区兼具口碑与市场表现的优秀电影，同时吸引当地电影人来新交流，进一步认识金狮大赏及华语电影。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/30/20261130_ent_movies_golden_singa_awards_richiekoh_tanjianci.jpg?w=800&ssl=1&quality=75" alt="【金狮大赏】不敌檀健次封影帝，许瑞奇：下次再接再厉！"></div><p align="center"><em>【金狮大赏】不敌檀健次封影帝，许瑞奇：下次再接再厉！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F30%2F20261130_ent_movies_golden_singa_awards_richiekoh_tanjianci.jpg%3Fitok%3DT18Dag37&q=75" alt="【金狮大赏】不敌檀健次封影帝，许瑞奇：下次再接再厉！"></div><p align="center"><em>【金狮大赏】不敌檀健次封影帝，许瑞奇：下次再接再厉！</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/28/20261128_ent_movies_golden-singa-awards-2026-best-actor-and-actress-winners.jpeg?w=800&ssl=1&quality=75" alt="【金狮大赏】檀健次首访新加坡封影帝,《给阿嬷的情书》李思潼夺影后"></div><p align="center"><em>【金狮大赏】檀健次首访新加坡封影帝,《给阿嬷的情书》李思潼夺影后</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F28%2F20261128_ent_movies_golden-singa-awards-2026-best-actor-and-actress-winners.jpeg%3Fitok%3DhYPY6fX2&q=75" alt="【金狮大赏】檀健次首访新加坡封影帝,《给阿嬷的情书》李思潼夺影后"></div><p align="center"><em>【金狮大赏】檀健次首访新加坡封影帝,《给阿嬷的情书》李思潼夺影后</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/28/20261128_ent_movies_golden_singa_awards_6.jpg?w=800&ssl=1&quality=75" alt="【金狮大赏】功夫巨星李小龙获追颁“特别贡献奖”，女儿李香凝感性致敬"></div><p align="center"><em>【金狮大赏】功夫巨星李小龙获追颁“特别贡献奖”，女儿李香凝感性致敬</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F28%2F20261128_ent_movies_golden_singa_awards_6.jpg%3Fitok%3Dcmq3siG4&q=75" alt="【金狮大赏】功夫巨星李小龙获追颁“特别贡献奖”，女儿李香凝感性致敬"></div><p align="center"><em>【金狮大赏】功夫巨星李小龙获追颁“特别贡献奖”，女儿李香凝感性致敬</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/28/20261128_ent_golden-singa-awards-3.jpg?w=800&ssl=1&quality=75" alt="【金狮大赏】中国演员尹正、刘蕾夺“最佳男、女配角”"></div><p align="center"><em>【金狮大赏】中国演员尹正、刘蕾夺“最佳男、女配角”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F28%2F20261128_ent_golden-singa-awards-3.jpg%3Fitok%3D1ybX5pry&q=75" alt="【金狮大赏】中国演员尹正、刘蕾夺“最佳男、女配角”"></div><p align="center"><em>【金狮大赏】中国演员尹正、刘蕾夺“最佳男、女配角”</em></p>
 
 ---
 
@@ -3290,11 +3162,7 @@ Bruce Willis的一名老友接受美国媒体《Page Six》访问时也感叹，
 
 材料：干银耳（雪耳）/20g莲子（去芯）/40g薏米/25g龙眼干/25g红枣/6颗白果/8颗斑斓叶（打结）/3片清水/1800ml冬瓜糖（切段）/3片冰糖（按喜好调整）/60g做法：1. 银耳用清水浸泡约2小时，待完全泡发后，剪去底部硬蒂，再撕成小朵。2. 莲子、薏米、龙眼干和红枣洗净，浸泡约30分钟。红枣可以划几刀或去核，方便释放甜味。3. 若使用新鲜生白果，必须去壳、去衣及中间绿色胚芽，并充分煮熟；若使用熟白果或罐头白果，稍后再加入。4. 锅中加入清水，放入莲子、薏米、红枣及打结的斑斓叶。以大火煮滚后，转中小火继续煮约25分钟，让莲子逐渐软化。5. 加入泡发好的银耳和桂圆干，继续以小火炖煮约35分钟，期间偶尔轻轻搅拌，避免银耳黏锅底。煮至银耳柔软、莲子粉糯，汤汁呈现微微浓稠的状态。6. 放入白果和切段的冬瓜糖，再煮约8分钟。如果使用生白果，必须确保已经彻底煮熟。7. 最后加入冰糖，轻轻搅拌至完全融化。可先试味，再按照个人喜好调整甜度。捞出斑斓叶，即可关火。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_singapore_police_benjamincheah.jpg?w=800&ssl=1&quality=75" alt="网红帅警察谢福荣求婚成功，写诗深情告白未婚妻"></div><p align="center"><em>网红帅警察谢福荣求婚成功，写诗深情告白未婚妻</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_prince_taiwan_hannahquinlivan.jpg?w=800&ssl=1&quality=75" alt="王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅"></div><p align="center"><em>王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ls_food_eight-treasure-dessert-soup-recipe.jpeg?w=800&ssl=1&quality=75" alt="（食谱、图：Mr. Peter Cooking Show FB）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_food_eight-treasure-dessert-soup-recipe.jpeg%3Fitok%3D2Q4C05wF&q=75" alt="（食谱、图：Mr. Peter Cooking Show FB）"></div>
 
 （食谱、图：Mr. Peter Cooking Show FB）
 
@@ -3302,13 +3170,13 @@ Bruce Willis的一名老友接受美国媒体《Page Six》访问时也感叹，
 
 1. 银耳用清水浸泡约2小时，待完全泡发后，剪去底部硬蒂，再撕成小朵。 2. 莲子、薏米、龙眼干和红枣洗净，浸泡约30分钟。红枣可以划几刀或去核，方便释放甜味。 3. 若使用新鲜生白果，必须去壳、去衣及中间绿色胚芽，并充分煮熟；若使用熟白果或罐头白果，稍后再加入。 4. 锅中加入清水，放入莲子、薏米、红枣及打结的斑斓叶。以大火煮滚后，转中小火继续煮约25分钟，让莲子逐渐软化。 5. 加入泡发好的银耳和桂圆干，继续以小火炖煮约35分钟，期间偶尔轻轻搅拌，避免银耳黏锅底。煮至银耳柔软、莲子粉糯，汤汁呈现微微浓稠的状态。 6. 放入白果和切段的冬瓜糖，再煮约8分钟。如果使用生白果，必须确保已经彻底煮熟。 7. 最后加入冰糖，轻轻搅拌至完全融化。可先试味，再按照个人喜好调整甜度。捞出斑斓叶，即可关火。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/20261211_ls_food_sweet-potato-ginger-dessert-soup-recipe.jpeg?w=800&ssl=1&quality=75" alt="食谱：番薯姜糖水"></div><p align="center"><em>食谱：番薯姜糖水</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_food_sweet-potato-ginger-dessert-soup-recipe.jpeg%3Fitok%3DUCIL8ghC&q=75" alt="食谱：番薯姜糖水"></div><p align="center"><em>食谱：番薯姜糖水</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_black-glutinous-rice-porridge-with-red-dates-and-dried-longan.jpeg?w=800&ssl=1&quality=75" alt="食谱：红枣龙眼黑糯米粥"></div><p align="center"><em>食谱：红枣龙眼黑糯米粥</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_black-glutinous-rice-porridge-with-red-dates-and-dried-longan.jpeg%3Fitok%3D0XrmTVBx&q=75" alt="食谱：红枣龙眼黑糯米粥"></div><p align="center"><em>食谱：红枣龙眼黑糯米粥</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_food_traditional-mung-bean-dessert-recipe.jpeg?w=800&ssl=1&quality=75" alt="食谱：传统绿豆爽"></div><p align="center"><em>食谱：传统绿豆爽</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_food_traditional-mung-bean-dessert-recipe.jpeg%3Fitok%3DE91gICKJ&q=75" alt="食谱：传统绿豆爽"></div><p align="center"><em>食谱：传统绿豆爽</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/10/20260910_ls_food_sweet-taro-and-red-bean-soup-recipe.jpeg?w=800&ssl=1&quality=75" alt="食谱：芋头红豆汤"></div><p align="center"><em>食谱：芋头红豆汤</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F10%2F20260910_ls_food_sweet-taro-and-red-bean-soup-recipe.jpeg%3Fitok%3DOb5NOwhO&q=75" alt="食谱：芋头红豆汤"></div><p align="center"><em>食谱：芋头红豆汤</em></p>
 
 ---
 
@@ -3342,13 +3210,7 @@ Bruce Willis的一名老友接受美国媒体《Page Six》访问时也感叹，
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ent_singapore_police_benjamincheah.jpg%3Fitok%3DSjC1Yfmp&q=75" alt="网红帅警察谢福荣求婚成功，写诗深情告白未婚妻"></div><p align="center"><em>网红帅警察谢福荣求婚成功，写诗深情告白未婚妻</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ent_ericfok_naranaerdyneeva.jpg%3Fitok%3DsEFV00YN&q=75" alt="娜然嫁霍启山婚纱价格掀热议，传婚宴伴手礼仅两盒普洱茶"></div><p align="center"><em>娜然嫁霍启山婚纱价格掀热议，传婚宴伴手礼仅两盒普洱茶</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ent_prince_taiwan_hannahquinlivan.jpg%3Fitok%3DG_FJOgVC&q=75" alt="王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅"></div><p align="center"><em>王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_carinalau_charmainesheh.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ent_carinalau_charmainesheh.jpg%3Fitok%3D5plRKSNU&q=75"></div>
 
 （综合讯） 香港银色夫妻刘嘉玲、梁朝伟昨天（13日）携手现身香港中环出席时装展，两人手牵手接受媒体拍照，大方放闪。随后，刘嘉玲独自留下接受媒体访问，透露有意再拍电视剧，目前手上已有两个剧本，更直言期待与佘诗曼合作。
 
@@ -3362,13 +3224,13 @@ Bruce Willis的一名老友接受美国媒体《Page Six》访问时也感叹，
 
 刘嘉玲早年从电视圈出道，80年代与梁朝伟因拍摄经典港剧《新扎师兄》相识。如今她松口有意再拍港剧，若能与佘诗曼同台飙戏，相信将成为一大看点。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/20261212_ent_carina-lau-tony-leung_01.jpg?w=800&ssl=1&quality=75" alt="牵手梁朝伟放闪！刘嘉玲甜曝61岁生日收大礼：很感动"></div><p align="center"><em>牵手梁朝伟放闪！刘嘉玲甜曝61岁生日收大礼：很感动</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F20261212_ent_carina-lau-tony-leung_01.jpg%3Fitok%3DPw45Kip0&q=75" alt="牵手梁朝伟放闪！刘嘉玲甜曝61岁生日收大礼：很感动"></div><p align="center"><em>牵手梁朝伟放闪！刘嘉玲甜曝61岁生日收大礼：很感动</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/22/20261022_ent_tony-leung-carina-lau_01.jpg?w=800&ssl=1&quality=75" alt="刘嘉玲曾强拉老公参加饭局！梁朝伟全程不开心，眼神狂喊“你不要过来”"></div><p align="center"><em>刘嘉玲曾强拉老公参加饭局！梁朝伟全程不开心，眼神狂喊“你不要过来”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F22%2F20261022_ent_tony-leung-carina-lau_01.jpg%3Fitok%3DDCyKApBC&q=75" alt="刘嘉玲曾强拉老公参加饭局！梁朝伟全程不开心，眼神狂喊“你不要过来”"></div><p align="center"><em>刘嘉玲曾强拉老公参加饭局！梁朝伟全程不开心，眼神狂喊“你不要过来”</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_ent_charmaine-sheh-1.jpg?w=800&ssl=1&quality=75" alt="与黄子华、林峯关系极度复杂 佘诗曼预告《雨夜之徒》：跟阿峯这次有点敌对"></div><p align="center"><em>与黄子华、林峯关系极度复杂 佘诗曼预告《雨夜之徒》：跟阿峯这次有点敌对</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_charmaine-sheh-1.jpg%3Fitok%3DgBHkEW8U&q=75" alt="与黄子华、林峯关系极度复杂 佘诗曼预告《雨夜之徒》：跟阿峯这次有点敌对"></div><p align="center"><em>与黄子华、林峯关系极度复杂 佘诗曼预告《雨夜之徒》：跟阿峯这次有点敌对</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/29/20261129_ent_moses-chan-1.jpg?w=800&ssl=1&quality=75" alt="陈豪被封“花旦收割机” 逐一点评5大花旦，赞佘诗曼无敌：跟她一起成长"></div><p align="center"><em>陈豪被封“花旦收割机” 逐一点评5大花旦，赞佘诗曼无敌：跟她一起成长</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F29%2F20261129_ent_moses-chan-1.jpg%3Fitok%3DBRtqQd25&q=75" alt="陈豪被封“花旦收割机” 逐一点评5大花旦，赞佘诗曼无敌：跟她一起成长"></div><p align="center"><em>陈豪被封“花旦收割机” 逐一点评5大花旦，赞佘诗曼无敌：跟她一起成长</em></p>
 
 ---
 
@@ -3402,11 +3264,7 @@ Bruce Willis的一名老友接受美国媒体《Page Six》访问时也感叹，
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_singapore_police_benjamincheah.jpg?w=800&ssl=1&quality=75" alt="网红帅警察谢福荣求婚成功，写诗深情告白未婚妻"></div><p align="center"><em>网红帅警察谢福荣求婚成功，写诗深情告白未婚妻</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_prince_taiwan_hannahquinlivan.jpg?w=800&ssl=1&quality=75" alt="王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅"></div><p align="center"><em>王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_jacksonwang.jpg?w=800&ssl=1&quality=75" alt="（图：艺人社交媒体）"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ent_jacksonwang.jpg%3Fitok%3D4wCZeFL0&q=75" alt="（图：艺人社交媒体）"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
 
 （综合讯） 香港歌手王嘉尔因突发身体不适，临时取消12日的成都演唱会，并留医观察。他今天（14日）在社媒发文报平安，透露身体状况已有好转，并再次向歌迷郑重道歉。
 
@@ -3436,13 +3294,13 @@ Bruce Willis的一名老友接受美国媒体《Page Six》访问时也感叹，
 
 他在首场演出中不仅全程高强度唱跳，安可时还跳下舞台与内场歌迷零距离互动，并预告明年将推出中文专辑。没想到隔天却因身体不适被迫取消演出，令歌迷担忧不已。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_newyork_chef_jacky_michelleyeoh.jpg?w=800&ssl=1&quality=75" alt="华裔厨师纽约地铁遇袭身亡，杨紫琼、王嘉尔、谷爱凌捐款助遗属"></div><p align="center"><em>华裔厨师纽约地铁遇袭身亡，杨紫琼、王嘉尔、谷爱凌捐款助遗属</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_newyork_chef_jacky_michelleyeoh.jpg%3Fitok%3Dzw4O1WuA&q=75" alt="华裔厨师纽约地铁遇袭身亡，杨紫琼、王嘉尔、谷爱凌捐款助遗属"></div><p align="center"><em>华裔厨师纽约地铁遇袭身亡，杨紫琼、王嘉尔、谷爱凌捐款助遗属</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/05/20261005_ent_edison-chen-jackson-wang.jpg?w=800&ssl=1&quality=75" alt="陈冠希打给王嘉尔借48元回香港！背后操作不简单？"></div><p align="center"><em>陈冠希打给王嘉尔借48元回香港！背后操作不简单？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F05%2F20261005_ent_edison-chen-jackson-wang.jpg%3Fitok%3DbEx9_ioA&q=75" alt="陈冠希打给王嘉尔借48元回香港！背后操作不简单？"></div><p align="center"><em>陈冠希打给王嘉尔借48元回香港！背后操作不简单？</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/26/20260926_ent_jackson-wang-1.jpg?w=800&ssl=1&quality=75" alt="王嘉尔遭轰“表演型人格、死装货” 被批唱歌难听也没动怒"></div><p align="center"><em>王嘉尔遭轰“表演型人格、死装货” 被批唱歌难听也没动怒</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F26%2F20260926_ent_jackson-wang-1.jpg%3Fitok%3DSnRLtkWl&q=75" alt="王嘉尔遭轰“表演型人格、死装货” 被批唱歌难听也没动怒"></div><p align="center"><em>王嘉尔遭轰“表演型人格、死装货” 被批唱歌难听也没动怒</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/25/20260925_ent_i-dle-yuqi-jackson-wang_01.jpg?w=800&ssl=1&quality=75" alt="疯传秘恋宋雨琦7年还见家长，王嘉尔终于正面回应了！"></div><p align="center"><em>疯传秘恋宋雨琦7年还见家长，王嘉尔终于正面回应了！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F25%2F20260925_ent_i-dle-yuqi-jackson-wang_01.jpg%3Fitok%3DPFGtnh48&q=75" alt="疯传秘恋宋雨琦7年还见家长，王嘉尔终于正面回应了！"></div><p align="center"><em>疯传秘恋宋雨琦7年还见家长，王嘉尔终于正面回应了！</em></p>
 
 ---
 
@@ -3477,10 +3335,6 @@ Bruce Willis的一名老友接受美国媒体《Page Six》访问时也感叹，
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_singapore_police_benjamincheah.jpg?w=800&ssl=1&quality=75" alt="网红帅警察谢福荣求婚成功，写诗深情告白未婚妻"></div><p align="center"><em>网红帅警察谢福荣求婚成功，写诗深情告白未婚妻</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_prince_taiwan_hannahquinlivan.jpg?w=800&ssl=1&quality=75" alt="王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅"></div><p align="center"><em>王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_bts-official-lightsticks.png%3Fitok%3DAtH-sDVJ&q=75"></div>
 
@@ -3543,10 +3397,6 @@ Stadium Riverside Walk开放“The Kallang Feel Alive Zone”，设有应援练�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_singapore_police_benjamincheah.jpg?w=800&ssl=1&quality=75" alt="网红帅警察谢福荣求婚成功，写诗深情告白未婚妻"></div><p align="center"><em>网红帅警察谢福荣求婚成功，写诗深情告白未婚妻</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_prince_taiwan_hannahquinlivan.jpg?w=800&ssl=1&quality=75" alt="王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅"></div><p align="center"><em>王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
@@ -3630,10 +3480,6 @@ Stadium Riverside Walk开放“The Kallang Feel Alive Zone”，设有应援练�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ent_singapore_police_benjamincheah.jpg%3Fitok%3DSjC1Yfmp&q=75" alt="网红帅警察谢福荣求婚成功，写诗深情告白未婚妻"></div><p align="center"><em>网红帅警察谢福荣求婚成功，写诗深情告白未婚妻</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ent_prince_taiwan_hannahquinlivan.jpg%3Fitok%3DG_FJOgVC&q=75" alt="王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅"></div><p align="center"><em>王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DnjJnjpaE&q=75" alt="（摄影：林家豪）"></div><p align="center"><em>（摄影：林家豪）</em></p>
@@ -3700,13 +3546,9 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_singapore_police_benjamincheah.jpg?w=800&ssl=1&quality=75" alt="网红帅警察谢福荣求婚成功，写诗深情告白未婚妻"></div><p align="center"><em>网红帅警察谢福荣求婚成功，写诗深情告白未婚妻</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jt.jpg%3Fitok%3Dl5UKt6rn&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_prince_taiwan_hannahquinlivan.jpg?w=800&ssl=1&quality=75" alt="王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅"></div><p align="center"><em>王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_jt.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/20261211_ent_a-time_01.jpg?w=800&ssl=1&quality=75" alt="（图：文策院提供）"></div><p align="center"><em>（图：文策院提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_a-time_01.jpg%3Fitok%3DPAlTaM-X&q=75" alt="（图：文策院提供）"></div><p align="center"><em>（图：文策院提供）</em></p>
 
 青春可以有多灿烂，人生就可能有多无常。一段横跨40年的友情，承载的不仅是年少时的美好回忆，更是岁月洗礼下的人生体悟。曹瑞原导演携演员黄旭熙（Lucas）、卢以恩接受vibes访问，畅谈《时候》的创作缘起与拍摄点滴。首次以演员身份参与演出的黄旭熙，更直言曹瑞原不仅是导演，也像是自己的人生导师。
 
@@ -3714,7 +3556,7 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 从意气风发的少年到亡命天涯，这段经历让曹瑞原深刻感受到生命的无常，也成为《时候》的创作养分。他说，剧中每个角色都有属于自己的人生轨迹，即使青春再灿烂，也无法预知未来有什么在等待着自己。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/20261211_ent_a-time_02.jpg?w=800&ssl=1&quality=75" alt="（图：文策院提供）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_a-time_02.jpg%3Fitok%3DbZTNsuyk&q=75" alt="（图：文策院提供）"></div>
 
 黄旭熙和卢以恩分别饰演少年时期的“四毛”和“孙洁”。首次挑战演戏的黄旭熙，大赞卢以恩善于捕捉对手演员的情绪，两人甚至不需要言语交流，就能感受到彼此下一步的反应。让他印象最深刻的是两人首次拍摄的渡轮戏，当时双方仅经历读本阶段，便要挑战一场对角色关系至关重要的戏份。卢以恩给予的情绪反馈，让他能够自然地流露感情。
 
@@ -3722,13 +3564,13 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 对于首次演戏的黄旭熙而言，这次拍摄的收获也超越了表演本身。他形容曹瑞原仿佛是自己的人生导师，不仅引导演技，也让他对人生有了更多思考。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/20261211_ent_a-time_05.jpg?w=800&ssl=1&quality=75" alt="（图：文策院提供）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_a-time_05.jpg%3Fitok%3DkhAG4W2O&q=75" alt="（图：文策院提供）"></div>
 
 身兼演员与监制的张钧甯，也是曹瑞原寄予厚望的对象。
 
 曹瑞原透露，他希望张钧甯在拍摄期间专注于角色，到了制作后期，再参与平台合作及商业谈判等监制工作。他认为张钧甯兼具智慧、策略与实力，具备成为跨国制片人的潜力，也希望她能借由这部作品，走出另一条事业道路。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/20261211_ent_a-time_04.jpg?w=800&ssl=1&quality=75" alt="（图：文策院提供）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_a-time_04.jpg%3Fitok%3DI3OFk9YM&q=75" alt="（图：文策院提供）"></div>
 
 戏里讲述跨越40年的友情，戏外曹瑞原也亲身经历了患难见真情的故事。
 
@@ -3772,13 +3614,9 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_singapore_police_benjamincheah.jpg?w=800&ssl=1&quality=75" alt="网红帅警察谢福荣求婚成功，写诗深情告白未婚妻"></div><p align="center"><em>网红帅警察谢福荣求婚成功，写诗深情告白未婚妻</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_prince_taiwan_hannahquinlivan.jpg?w=800&ssl=1&quality=75" alt="王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅"></div><p align="center"><em>王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/20261211_ent_tv_tr-tides-of-our-islands_theme-song_03.jpeg?w=800&ssl=1&quality=75" alt="（图：《星期二特写：海岛岁月》提供）"></div><p align="center"><em>（图：《星期二特写：海岛岁月》提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F20261211_ent_tv_tr-tides-of-our-islands_theme-song_03.jpeg%3Fitok%3DVD83Xfw9&q=75" alt="（图：《星期二特写：海岛岁月》提供）"></div><p align="center"><em>（图：《星期二特写：海岛岁月》提供）</em></p>
 
 新谣黄金搭档再度合体！梁文福与许南盛继《夜的眩晕》、《只是经过》、《门》等经典之作后，相隔40年再度携手合作，为新传媒即将播出的纪录片系列《星期二特写：海岛岁月》打造主题曲《海·岛·岁月》。
 
@@ -3790,7 +3628,7 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 许南盛大赞梁文福向来擅长用最淳朴的文字直击人心，这次更将8个离岛的故事融为一股真实的海风与人情味。他特别钟爱歌词最后“心中无限辽阔，看对岸万家灯火”的意境，认为唯有暂时抽离快节奏的本岛生活、站上小岛回望，才能重新体会身边值得珍惜的温暖。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/20261211_ent_tv_tr-tides-of-our-islands_theme-song_04.jpeg?w=800&ssl=1&quality=55" alt="（图：《星期二特写：海岛岁月》提供）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F20261211_ent_tv_tr-tides-of-our-islands_theme-song_04.jpeg%3Fitok%3DmjJ_7zkK&q=55" alt="（图：《星期二特写：海岛岁月》提供）"></div>
 
 《海岛岁月》全系列共6集，制作团队不仅出动无人机航拍唯美捕捉各岛屿的自然景致，其中一集更邀请到阿姐范文芳与母亲共同参与，带领观众走入新加坡离岛昔日居民的生活故事，重温不同发展阶段的集体记忆。
 
@@ -3832,19 +3670,15 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_singapore_police_benjamincheah.jpg?w=800&ssl=1&quality=75" alt="网红帅警察谢福荣求婚成功，写诗深情告白未婚妻"></div><p align="center"><em>网红帅警察谢福荣求婚成功，写诗深情告白未婚妻</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_yj.jpg%3Fitok%3DaQzFomOd&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_prince_taiwan_hannahquinlivan.jpg?w=800&ssl=1&quality=75" alt="王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅"></div><p align="center"><em>王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F20261212_ent_micappella_02.jpg%3Fitok%3D85S9tSXL&q=75" alt="（图：Gateway Theatre提供）"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_yj.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F20261212_ent_micappella_03.jpg%3Fitok%3DMGxSIRHH&q=75" alt="（图：Gateway Theatre提供）"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/20261212_ent_micappella_02.jpg?w=800&ssl=1&quality=75" alt="（图：Gateway Theatre提供）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F20261212_ent_micappella_05.jpg%3Fitok%3DkFsD5vKa&q=75" alt="（图：Gateway Theatre提供）"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/20261212_ent_micappella_03.jpg?w=800&ssl=1&quality=75" alt="（图：Gateway Theatre提供）"></div>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/20261212_ent_micappella_05.jpg?w=800&ssl=1&quality=75" alt="（图：Gateway Theatre提供）"></div>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/20261212_ent_micappella_04.jpg?w=800&ssl=1&quality=75" alt="（图：Gateway Theatre提供）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F20261212_ent_micappella_04.jpg%3Fitok%3DlGiG96UN&q=75" alt="（图：Gateway Theatre提供）"></div>
 
 本地人声乐团麦克疯（MICappella）昨晚（11日）在Gateway Theatre的空中花园（Sky Garden）举行《唱在一起2026》年终压轴场，天台变成大型KTV，与歌迷一起用音乐为2026年收尾。
 
@@ -3864,7 +3698,7 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 除了华语流行歌曲，麦克疯还带来串联20多首歌曲的迪士尼组曲，从《狮子王》、《白雪公主》到《冰雪奇缘》等动画电影的经典旋律，带大家重温童年回忆。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/20261212_ent_micappella_01.jpg?w=800&ssl=1&quality=75" alt="（图：Gateway Theatre提供）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F20261212_ent_micappella_01.jpg%3Fitok%3DQIBGdVS_&q=75" alt="（图：Gateway Theatre提供）"></div>
 
 （图：Gateway Theatre提供）
 
@@ -3878,13 +3712,13 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 《唱在一起2026》年终压轴场今天（12日）5pm还有一场演出，票价$32（未含订票手续费）， 上SISTIC购票（可使用SG Culture Pass） 。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/11/08/20241108_ent_micappella_01.jpg?w=800&ssl=1&quality=75" alt="成团15周年演唱会 听麦克疯唱歌，还能看老友互嘲和老式舞步？"></div><p align="center"><em>成团15周年演唱会 听麦克疯唱歌，还能看老友互嘲和老式舞步？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F11%2F08%2F20241108_ent_micappella_01.jpg%3Fitok%3DH7UAME7O&q=75" alt="成团15周年演唱会 听麦克疯唱歌，还能看老友互嘲和老式舞步？"></div><p align="center"><em>成团15周年演唱会 听麦克疯唱歌，还能看老友互嘲和老式舞步？</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/29/20251029_ent_micapella-the-island-voices_01.jpg?w=800&ssl=1&quality=75" alt="MICappella x The Island Voices携手登场，12月5日人声唱响滨海艺术中心！"></div><p align="center"><em>MICappella x The Island Voices携手登场，12月5日人声唱响滨海艺术中心！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F29%2F20251029_ent_micapella-the-island-voices_01.jpg%3Fitok%3D5L5AN0vv&q=75" alt="MICappella x The Island Voices携手登场，12月5日人声唱响滨海艺术中心！"></div><p align="center"><em>MICappella x The Island Voices携手登场，12月5日人声唱响滨海艺术中心！</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/11/16/20241116_ent_micappella-justin-ow_01.jpg?w=800&ssl=1&quality=75" alt="15年这一刻，MICappella合作无间，台上发光！"></div><p align="center"><em>15年这一刻，MICappella合作无间，台上发光！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F11%2F16%2F20241116_ent_micappella-justin-ow_01.jpg%3Fitok%3DFUm8z0r9&q=75" alt="15年这一刻，MICappella合作无间，台上发光！"></div><p align="center"><em>15年这一刻，MICappella合作无间，台上发光！</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/12/20240912_ent_micappella.jpg?w=800&ssl=1&quality=75" alt="庆祝成军15周年 MICappella办特别演唱会"></div><p align="center"><em>庆祝成军15周年 MICappella办特别演唱会</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F12%2F20240912_ent_micappella.jpg%3Fitok%3DR2C2nasU&q=75" alt="庆祝成军15周年 MICappella办特别演唱会"></div><p align="center"><em>庆祝成军15周年 MICappella办特别演唱会</em></p>
 
 ---
 
@@ -3918,11 +3752,7 @@ A-Lin拍摄时与罗晨恩对戏深受触动，一度落泪；她也说这次演
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_singapore_police_benjamincheah.jpg?w=800&ssl=1&quality=75" alt="网红帅警察谢福荣求婚成功，写诗深情告白未婚妻"></div><p align="center"><em>网红帅警察谢福荣求婚成功，写诗深情告白未婚妻</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_prince_taiwan_hannahquinlivan.jpg?w=800&ssl=1&quality=75" alt="王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅"></div><p align="center"><em>王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/20261211_ent_sunshine-womens-choir-new-ending2.png?w=800&ssl=1&quality=75" alt="（图：相信音乐）"></div><p align="center"><em>（图：相信音乐）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_sunshine-womens-choir-new-ending2.png%3Fitok%3DOCqUWpSM&q=75" alt="（图：相信音乐）"></div><p align="center"><em>（图：相信音乐）</em></p>
 
 （综合讯）金曲歌后 A-Lin 受邀参与 五月天 《女也 Herstory 2 with Mayday》专辑，重新诠释点阅破亿金曲《后来的我们》，更携手创下台湾影史纪录的电影 《阳光女子合唱团》 导演林孝谦及原班人马陈意涵、孙淑媚、安心亚、何曼希等人拍摄MV，为电影打造全新结局，A-Lin更一度泪洒片场。
 
@@ -3932,19 +3762,19 @@ A-Lin笑说，林孝谦导演非常擅长“弄哭”她，从《有一种悲伤
 
 拍摄其中一幕时，A-Lin与电影中饰演陈意涵女儿的罗晨恩深情对望，原本还担心自己会笑场，没想到对方真挚的眼神，让她仿佛穿越时空，看见刚出道时青涩的自己，内心瞬间涌上感动与心疼，“你接下来会很辛苦喔，但你会越来越好的”。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/20261211_ent_sunshine-womens-choir-new-alin.png?w=800&ssl=1&quality=75" alt="（图：相信音乐）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_sunshine-womens-choir-new-alin.png%3Fitok%3DVtB2nC6O&q=75" alt="（图：相信音乐）"></div>
 
 A-Lin表示，《后来的我们》字字句句都深深打动她，从第一句歌词“然后呢”开始，便让人思考在活在当下的同时，也对未来充满期许。相较于过往众多版本，她认为自己这次唱出了“更成熟的感觉”，仿佛看着年少追梦的自己一路走到现在，充满强烈的电影画面感。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/20261211_ent_sunshine-womens-choir-new-ending.png?w=800&ssl=1&quality=75" alt="（图：相信音乐）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_sunshine-womens-choir-new-ending.png%3Fitok%3DzS2h4IhI&q=75" alt="（图：相信音乐）"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/22/20261122_ent_weng-qian-yu_01.jpg?w=800&ssl=1&quality=75" alt="【金马63】54年后的第2座金马，翁倩玉凭《阳光女子合唱团》夺下“最佳女配角”"></div><p align="center"><em>【金马63】54年后的第2座金马，翁倩玉凭《阳光女子合唱团》夺下“最佳女配角”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F22%2F20261122_ent_weng-qian-yu_01.jpg%3Fitok%3DtzWVu6oy&q=75" alt="【金马63】54年后的第2座金马，翁倩玉凭《阳光女子合唱团》夺下“最佳女配角”"></div><p align="center"><em>【金马63】54年后的第2座金马，翁倩玉凭《阳光女子合唱团》夺下“最佳女配角”</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/04/01/2026-04-01_18h37_15.png?w=800&ssl=1&quality=75" alt="台湾电影《阳光女子合唱团》将在中国大陆上映 微博标注引发争议"></div><p align="center"><em>台湾电影《阳光女子合唱团》将在中国大陆上映 微博标注引发争议</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F01%2F2026-04-01_18h37_15.png%3Fitok%3DV07399ox&q=75" alt="台湾电影《阳光女子合唱团》将在中国大陆上映 微博标注引发争议"></div><p align="center"><em>台湾电影《阳光女子合唱团》将在中国大陆上映 微博标注引发争议</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/24/0260224_ent_movie_sunshine-womens-choir.png?w=800&ssl=1&quality=75" alt="《阳光女子合唱团》逆袭飙破2700万新元票房！"></div><p align="center"><em>《阳光女子合唱团》逆袭飙破2700万新元票房！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F24%2F0260224_ent_movie_sunshine-womens-choir.png%3Fitok%3DwMcR6yWc&q=75" alt="《阳光女子合唱团》逆袭飙破2700万新元票房！"></div><p align="center"><em>《阳光女子合唱团》逆袭飙破2700万新元票房！</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/01/14/20260114_ent_sunshinewomenschoir_01.jpg?w=800&ssl=1&quality=75" alt="20260114 ent sunshinewomenschoir 01"></div><p align="center"><em>20260114 ent sunshinewomenschoir 01</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F14%2F20260114_ent_sunshinewomenschoir_01.jpg%3Fitok%3DYlAD9MsD&q=75" alt="20260114 ent sunshinewomenschoir 01"></div><p align="center"><em>20260114 ent sunshinewomenschoir 01</em></p>
 
 ---
 
@@ -3978,13 +3808,9 @@ A-Lin表示，《后来的我们》字字句句都深深打动她，从第一句
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_singapore_police_benjamincheah.jpg?w=800&ssl=1&quality=75" alt="网红帅警察谢福荣求婚成功，写诗深情告白未婚妻"></div><p align="center"><em>网红帅警察谢福荣求婚成功，写诗深情告白未婚妻</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_yj.jpg%3Fitok%3DaQzFomOd&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_prince_taiwan_hannahquinlivan.jpg?w=800&ssl=1&quality=75" alt="王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅"></div><p align="center"><em>王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_yj.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ent_masiwei_01.jpg?w=800&ssl=1&quality=75" alt="（图：Live Nation Singapore提供）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_masiwei_01.jpg%3Fitok%3Dq1EYPqjo&q=75" alt="（图：Live Nation Singapore提供）"></div>
 
 （图：Live Nation Singapore提供）
 
@@ -4030,15 +3856,11 @@ A-Lin表示，《后来的我们》字字句句都深深打动她，从第一句
 
 网红帅警察谢福荣求婚成功，写诗深情告白未婚妻
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_singapore_police_benjamincheah.jpg?w=800&ssl=1&quality=75" alt="网红帅警察谢福荣求婚成功，写诗深情告白未婚妻"></div>
-
 娜然嫁霍启山婚纱价格掀热议，传婚宴伴手礼仅两盒普洱茶
 
 王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_prince_taiwan_hannahquinlivan.jpg?w=800&ssl=1&quality=75" alt="王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅"></div>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/20261211_ls_food_sweet-potato-ginger-dessert-soup-recipe.jpeg?w=800&ssl=1&quality=75" alt="（食谱、图：Mr. Peter Cooking Show FB）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_food_sweet-potato-ginger-dessert-soup-recipe.jpeg%3Fitok%3DUJ5n41ar&q=75" alt="（食谱、图：Mr. Peter Cooking Show FB）"></div>
 
 （食谱、图：Mr. Peter Cooking Show FB）
 
@@ -4046,15 +3868,15 @@ A-Lin表示，《后来的我们》字字句句都深深打动她，从第一句
 
 1. 将橙肉番薯和黄肉番薯洗净，削去外皮，切成大小均匀的块状。将切好的番薯暂时浸泡在清水中，避免表面氧化变色。煮之前沥干水分。2. 锅中加入清水，放入老姜片和斑斓叶，以大火煮滚后转中小火，继续煮10分钟。3. 先放入其中一种番薯块，煮约5分钟，再加入另一种番薯块，继续以中小火煮15分钟，直到番薯熟透。4. 加入黑糖、冰糖和一小撮盐，轻轻搅拌至糖完全融化。可试一下甜度，根据个人喜好调整。5. 继续煮约2分钟，让糖水充分融合番薯和姜的香气。熄火后稍微焖几分钟，即可享用。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/10/20260910_ls_food_sweet-taro-and-red-bean-soup-recipe.jpeg?w=800&ssl=1&quality=75" alt="食谱：芋头红豆汤"></div><p align="center"><em>食谱：芋头红豆汤</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F10%2F20260910_ls_food_sweet-taro-and-red-bean-soup-recipe.jpeg%3Fitok%3DOb5NOwhO&q=75" alt="食谱：芋头红豆汤"></div><p align="center"><em>食谱：芋头红豆汤</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/11/14/20241114_ls_food_sweet-potato-dessert-recipe.jpg?w=800&ssl=1&quality=75" alt="食谱：红薯甜汤"></div><p align="center"><em>食谱：红薯甜汤</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F11%2F14%2F20241114_ls_food_sweet-potato-dessert-recipe.jpg%3Fitok%3DqAqZRIBc&q=75" alt="食谱：红薯甜汤"></div><p align="center"><em>食谱：红薯甜汤</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/23/20240923_ls_food_dried-orange-peel-red-bean-soup-recipe.jpg?w=800&ssl=1&quality=75" alt="食谱：养生陈皮红豆汤"></div><p align="center"><em>食谱：养生陈皮红豆汤</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F23%2F20240923_ls_food_dried-orange-peel-red-bean-soup-recipe.jpg%3Fitok%3DV6_jKDWX&q=75" alt="食谱：养生陈皮红豆汤"></div><p align="center"><em>食谱：养生陈皮红豆汤</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_black-glutinous-rice-porridge-with-red-dates-and-dried-longan.jpeg?w=800&ssl=1&quality=75" alt="食谱：红枣龙眼黑糯米粥"></div><p align="center"><em>食谱：红枣龙眼黑糯米粥</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_black-glutinous-rice-porridge-with-red-dates-and-dried-longan.jpeg%3Fitok%3D0XrmTVBx&q=75" alt="食谱：红枣龙眼黑糯米粥"></div><p align="center"><em>食谱：红枣龙眼黑糯米粥</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_food_traditional-mung-bean-dessert-recipe.jpeg?w=800&ssl=1&quality=75" alt="食谱：传统绿豆爽"></div><p align="center"><em>食谱：传统绿豆爽</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_food_traditional-mung-bean-dessert-recipe.jpeg%3Fitok%3DE91gICKJ&q=75" alt="食谱：传统绿豆爽"></div><p align="center"><em>食谱：传统绿豆爽</em></p>
 
 香格里拉酒店端出童趣圣诞甜点，能吃还能玩！泰式烤火鸡、香宫佳节套餐首登场
 
@@ -4098,13 +3920,9 @@ IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_singapore_police_benjamincheah.jpg?w=800&ssl=1&quality=75" alt="网红帅警察谢福荣求婚成功，写诗深情告白未婚妻"></div><p align="center"><em>网红帅警察谢福荣求婚成功，写诗深情告白未婚妻</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_prince_taiwan_hannahquinlivan.jpg?w=800&ssl=1&quality=75" alt="王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅"></div><p align="center"><em>王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ls_thunder-chicken-singapore-cover.jpg?w=800&ssl=1&quality=75" alt="（图：Thunder Chicken）"></div><p align="center"><em>（图：Thunder Chicken）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_thunder-chicken-singapore-cover.jpg%3Fitok%3D3ZV-uA3V&q=75" alt="（图：Thunder Chicken）"></div><p align="center"><em>（图：Thunder Chicken）</em></p>
 
 韩式炸鸡爱好者注意，又有韩国人气品牌来到抢攻你味蕾！
 
@@ -4116,7 +3934,7 @@ Thunder Chicken于2006年12月在韩国创立，凭借独特的炸鸡制作工�
 
 Thunder Chicken的招牌原味脆皮炸鸡（Crispy Original Chicken）外皮金黄酥脆，包裹着鲜嫩多汁的鸡肉。这美味秘诀在于品牌获专利认证的壳聚糖（Chitosan）腌制技术。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ls_thunder-chicken-singapore-crispy-original-chicken.jpg?w=800&ssl=1&quality=75" alt="原味脆皮炸鸡（图：Thunder Chicken）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_thunder-chicken-singapore-crispy-original-chicken.jpg%3Fitok%3DtDh5jZN3&q=75" alt="原味脆皮炸鸡（图：Thunder Chicken）"></div>
 
 原味脆皮炸鸡（图：Thunder Chicken）
 
@@ -4124,7 +3942,7 @@ Thunder Chicken的招牌原味脆皮炸鸡（Crispy Original Chicken）外皮金
 
 整只炸鸡（$22.90）切成8块，适合与亲友分享。独自用餐则可选择3块炸鸡套餐（原味$13.90、其它口味$15.90）或4块炸鸡套餐（$16.90、其它口味$19.90），均搭配网格薯条及一罐饮料。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ls_thunder-chicken-singapore-boneless-fried-chicken.jpg?w=800&ssl=1&quality=75" alt="无骨原味炸鸡（图：Thunder Chicken）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_thunder-chicken-singapore-boneless-fried-chicken.jpg%3Fitok%3DmtTlniKc&q=75" alt="无骨原味炸鸡（图：Thunder Chicken）"></div>
 
 无骨原味炸鸡（图：Thunder Chicken）
 
@@ -4134,7 +3952,7 @@ Thunder Chicken的招牌原味脆皮炸鸡（Crispy Original Chicken）外皮金
 
 蒜香炸鸡（Garlic Chicken，$26.90）裹上浓郁蒜香酱汁，每一块鸡肉都沾满咸香酱料；韩式烧烤风味炸鸡（Korean Galbi Chicken，$26.90）则将韩式烤肉酱的咸香与甘甜融入炸鸡，再撒上芝麻，两款皆不辣。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ls_thunder-chicken-garlic-chicken-green-onion-chicken.jpg?w=800&ssl=1&quality=75" alt="蒜香炸鸡、青葱炸鸡（图：Thunder Chicken）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_thunder-chicken-garlic-chicken-green-onion-chicken.jpg%3Fitok%3DK_8eKH_6&q=75" alt="蒜香炸鸡、青葱炸鸡（图：Thunder Chicken）"></div>
 
 蒜香炸鸡、青葱炸鸡（图：Thunder Chicken）
 
@@ -4142,37 +3960,37 @@ Thunder Chicken的招牌原味脆皮炸鸡（Crispy Original Chicken）外皮金
 
 喜欢经典韩式风味，可选择韩式甜辣炸鸡（Korean Sweet & Spicy Chicken，$26.90），甜中带辣，辣度适中。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ls_thunder-chicken-korean-sweet-chilli-sun-of-god.jpg?w=800&ssl=1&quality=75" alt="韩式甜辣炸鸡、Sun of Hot Chicken火辣炸鸡（图：Thunder Chicken）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_thunder-chicken-korean-sweet-chilli-sun-of-god.jpg%3Fitok%3D7xGX3Lsl&q=75" alt="韩式甜辣炸鸡、Sun of Hot Chicken火辣炸鸡（图：Thunder Chicken）"></div>
 
 韩式甜辣炸鸡、Sun of Hot Chicken火辣炸鸡（图：Thunder Chicken）
 
 自认无辣不欢？挑战辣度最高的火辣炸鸡（Sun of Hot Chicken，$26.90），炸鸡裹上以韩国青阳辣椒制成的酱油酱汁，再撒上切碎的青阳辣椒及烘烤芝麻，双重辣劲火力全开！
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ls_thunder-chicken-singapore-ban-ban.jpg?w=800&ssl=1&quality=75" alt="双拼炸鸡（图：Thunder Chicken）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_thunder-chicken-singapore-ban-ban.jpg%3Fitok%3DhDCUbSVQ&q=75" alt="双拼炸鸡（图：Thunder Chicken）"></div>
 
 双拼炸鸡（图：Thunder Chicken）
 
 有选择困难症？推荐点双拼炸鸡（Ban-Ban Half & Half，$26.90），从6款口味中任选两款，一次过足嘴瘾。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ls_thunder-chicken-singapore-sweet-onion-chicken.jpg?w=800&ssl=1&quality=75" alt="甜洋葱炸鸡（图：Thunder Chicken）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_thunder-chicken-singapore-sweet-onion-chicken.jpg%3Fitok%3DSzIMofOi&q=75" alt="甜洋葱炸鸡（图：Thunder Chicken）"></div>
 
 甜洋葱炸鸡（图：Thunder Chicken）
 
 品牌会不定期推出季节限定口味，为炸鸡菜单增添新鲜感。这个年末佳节登场的甜洋葱（Sweet Onion，3块套餐$16.90、4块套餐$20.90、整只$28.90）口味，裹在炸鸡上的浓郁香葱奶油吃起来像Sour Cream & Onion，只推出至2027年1月底。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ls_thunder-chicken-bibimbap-tteokbokki.jpg?w=800&ssl=1&quality=75" alt="韩式拌饭、辣炒年糕（图：Thunder Chicken）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_thunder-chicken-bibimbap-tteokbokki.jpg%3Fitok%3D6EAV4K8p&q=75" alt="韩式拌饭、辣炒年糕（图：Thunder Chicken）"></div>
 
 韩式拌饭、辣炒年糕（图：Thunder Chicken）
 
 想来一顿丰盛的韩式大餐，菜单上还有韩式拌饭（$10.90）、韩式炸酱面（$10.90）、韩式辣味干拌拉面配无骨炸鸡（$10.90）、泡菜芝士焗饭配无骨炸鸡（$15.90）、泡菜锅（$14.90）及辣炒年糕（$12.90）等经典料理。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ls_thunder-chicken-cheese-balls-soft-serve.jpg?w=800&ssl=1&quality=75" alt="炸芝士球、Milo和KITKAT口味霜淇淋（图：Thunder Chicken）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_thunder-chicken-cheese-balls-soft-serve.jpg%3Fitok%3Dud4gKNFK&q=75" alt="炸芝士球、Milo和KITKAT口味霜淇淋（图：Thunder Chicken）"></div>
 
 炸芝士球、Milo和KITKAT口味霜淇淋（图：Thunder Chicken）
 
 从双人分享套餐（$38.90）、家庭分享套餐（$73.90）到一次端上5只炸鸡的办公室派对套餐（$188），品牌还推出不同分量的组合，满足不同聚餐需求。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ls_thunder-chicken-singapore-chimaek.jpg?w=800&ssl=1&quality=75" alt="（图：Thunder Chicken）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_thunder-chicken-singapore-chimaek.jpg%3Fitok%3DwLIkvPLq&q=75" alt="（图：Thunder Chicken）"></div>
 
 品牌也将韩国盛行的“鸡啤”（Chimaek）炸鸡配啤酒饮食文化带到本地。点上一盘热腾腾的炸鸡，配上冰爽的韩国Cass啤酒（$9.90）或韩国烧酒（$17.90起），与三五好友边吃边聊，颇有韩剧里的聚餐氛围。
 
@@ -4180,13 +3998,13 @@ Thunder Chicken的招牌原味脆皮炸鸡（Crispy Original Chicken）外皮金
 
 Thunder Chicken 地址：3 Simei Street 6, Eastpoint Mall #01-12, Singapore 528833 营业时间：11am – 11pm *周五、周六和公共假日前夕营业至2am 官网： www.thunderchickensg.com
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/02/20261201_ls_bbq-chicken-express_01.jpg?w=800&ssl=1&quality=75" alt="韩剧同款炸鸡登陆新加坡！Stray Kids Felix爱吃的bb.q Chicken味道如何？"></div><p align="center"><em>韩剧同款炸鸡登陆新加坡！Stray Kids Felix爱吃的bb.q Chicken味道如何？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F02%2F20261201_ls_bbq-chicken-express_01.jpg%3Fitok%3DHVXEMZqL&q=75" alt="韩剧同款炸鸡登陆新加坡！Stray Kids Felix爱吃的bb.q Chicken味道如何？"></div><p align="center"><em>韩剧同款炸鸡登陆新加坡！Stray Kids Felix爱吃的bb.q Chicken味道如何？</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/18/20261118_ls_hello-arigato.jpg?w=800&ssl=1&quality=75" alt="圣诞聚餐换换口味！Hello Arigato日式炸鸡桶亲友共享，还有童趣周边收藏"></div><p align="center"><em>圣诞聚餐换换口味！Hello Arigato日式炸鸡桶亲友共享，还有童趣周边收藏</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F18%2F20261118_ls_hello-arigato.jpg%3Fitok%3DBe6l-X49&q=75" alt="圣诞聚餐换换口味！Hello Arigato日式炸鸡桶亲友共享，还有童趣周边收藏"></div><p align="center"><em>圣诞聚餐换换口味！Hello Arigato日式炸鸡桶亲友共享，还有童趣周边收藏</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/01/27/20260127_ls_berempah_bros_01.jpg?w=800&ssl=1&quality=75" alt="热爱钻研美味，MasterChef冠军开档卖椰香鸡饭配避风塘香料炸鸡"></div><p align="center"><em>热爱钻研美味，MasterChef冠军开档卖椰香鸡饭配避风塘香料炸鸡</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F27%2F20260127_ls_berempah_bros_01.jpg%3Fitok%3DZAw89l9v&q=75" alt="热爱钻研美味，MasterChef冠军开档卖椰香鸡饭配避风塘香料炸鸡"></div><p align="center"><em>热爱钻研美味，MasterChef冠军开档卖椰香鸡饭配避风塘香料炸鸡</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/10/20261110_ls_kfc-doom-menu.jpg?w=800&ssl=1&quality=75" alt="KFC联手漫威推出Doctor Doom限定美食，绿化炸鸡超邪恶！肯德基爷爷也玩Cosplay"></div><p align="center"><em>KFC联手漫威推出Doctor Doom限定美食，绿化炸鸡超邪恶！肯德基爷爷也玩Cosplay</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_kfc-doom-menu.jpg%3Fitok%3DkurCNb1_&q=75" alt="KFC联手漫威推出Doctor Doom限定美食，绿化炸鸡超邪恶！肯德基爷爷也玩Cosplay"></div><p align="center"><em>KFC联手漫威推出Doctor Doom限定美食，绿化炸鸡超邪恶！肯德基爷爷也玩Cosplay</em></p>
 
 ---
 
@@ -4210,17 +4028,13 @@ Thunder Chicken 地址：3 Simei Street 6, Eastpoint Mall #01-12, Singapore 5288
 
 *2026-12-13 11:55｜吴淑慧*
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_singapore_police_benjamincheah.jpg?w=800&ssl=1&quality=75" alt="网红帅警察谢福荣求婚成功，写诗深情告白未婚妻"></div><p align="center"><em>网红帅警察谢福荣求婚成功，写诗深情告白未婚妻</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_prince_taiwan_hannahquinlivan.jpg?w=800&ssl=1&quality=75" alt="王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅"></div><p align="center"><em>王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sh.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_singapore-chinese-music-competition-2.jpg?w=800&ssl=1&quality=75" alt="（图：主办方提供）"></div><p align="center"><em>（图：主办方提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_singapore-chinese-music-competition-2.jpg%3Fitok%3DZNxV-Bko&q=75" alt="（图：主办方提供）"></div><p align="center"><em>（图：主办方提供）</em></p>
 
 从7岁孩童到38岁成人，386名华乐好手同台较劲，谁能脱颖而出？第4届新加坡华乐比赛（Singapore Chinese Music Competition，简称SCMC）圆满落幕，19岁二胡演奏者焦惠凭一曲《第二二胡狂想曲》摘下卓越组大奖，赢走1万元奖金；板胡演奏者林祐辰则拿下“观众投选奖”。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_singapore-chinese-music-competition-1.jpg?w=800&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_singapore-chinese-music-competition-1.jpg%3Fitok%3Dti0rA2OG&q=75" alt="（图：主办方提供）"></div>
 
 由新加坡华乐团主办的2年一度新加坡华乐比赛，从11月24日至12月12日举行。经过近3周的激烈角逐，共有67名独奏参赛者及6个组合夺得各组别奖项。文化、社区及青年部长兼教育部第二部长梁振伟担任昨晚（12日）卓越组决赛暨颁奖典礼的主宾。
 
@@ -4232,7 +4046,7 @@ Thunder Chicken 地址：3 Simei Street 6, Eastpoint Mall #01-12, Singapore 5288
 
 焦惠在国际赛场上也有亮眼表现，曾于2017年获得柏林夏季国际音乐比赛二胡一等奖，今年更在第3届敦煌杯南洋艺术学院二胡国际比赛及第7届南洋国际音乐大赛中摘银。她近期也考入新加坡国家青年华乐团。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_singapore-chinese-music-competition-3.jpg?w=800&ssl=1&quality=75" alt="（图：主办方提供）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_singapore-chinese-music-competition-3.jpg%3Fitok%3DozDd3gN_&q=75" alt="（图：主办方提供）"></div>
 
 除了专业评委选出的大奖得主，现场观众也有机会为自己心仪的演奏者投票。林祐辰以富有感染力的板胡演奏赢得观众青睐，获颁“观众投选奖”，奖金为1000元。
 
@@ -4284,13 +4098,9 @@ Thunder Chicken 地址：3 Simei Street 6, Eastpoint Mall #01-12, Singapore 5288
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_singapore_police_benjamincheah.jpg?w=800&ssl=1&quality=75" alt="网红帅警察谢福荣求婚成功，写诗深情告白未婚妻"></div><p align="center"><em>网红帅警察谢福荣求婚成功，写诗深情告白未婚妻</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_prince_taiwan_hannahquinlivan.jpg?w=800&ssl=1&quality=75" alt="王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅"></div><p align="center"><em>王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/20261211_ls_bodysos_three-teens-beat-a-_man-to-death-revealing-four-dangerous-psychological-factors_01.jpg?w=800&ssl=1&quality=75" alt="（示意图：Pexels）"></div><p align="center"><em>（示意图：Pexels）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_bodysos_three-teens-beat-a-_man-to-death-revealing-four-dangerous-psychological-factors_01.jpg%3Fitok%3D17JtKFQN&q=75" alt="（示意图：Pexels）"></div><p align="center"><em>（示意图：Pexels）</em></p>
 
 街头爆发冲突，往往就是几秒钟的事。很多时候，决定一个人能不能平安回家的，不是谁的拳头更硬、体格更壮，而是人在那一瞬间大脑的反应。
 
@@ -4326,9 +4136,9 @@ Thunder Chicken 地址：3 Simei Street 6, Eastpoint Mall #01-12, Singapore 5288
 
 更可怕的是，当受害者已经倒地不动时，施暴的少年往往还没有意识到“再踢一脚就会死人”。这在心理学上叫正常化偏差（Normalcy Bias），即对危险信号麻木了。加上几个人互相推卸责任，心里那点负罪感被彻底麻痹，最终酿成了无法挽回的惨剧。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/08/20261208_ls_lifetips_how-to-protect-yourself-and-escape-when-suddenly-attacked-on-the-street_01.jpg?w=800&ssl=1&quality=75" alt="街头突遇恶意袭击，该如何防身与脱险？"></div><p align="center"><em>街头突遇恶意袭击，该如何防身与脱险？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_lifetips_how-to-protect-yourself-and-escape-when-suddenly-attacked-on-the-street_01.jpg%3Fitok%3Dx8d25lYU&q=75" alt="街头突遇恶意袭击，该如何防身与脱险？"></div><p align="center"><em>街头突遇恶意袭击，该如何防身与脱险？</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_lifetips_3-ways-to-avoid-trouble-in-public_02.jpg?w=800&ssl=1&quality=75" alt="公共场合避免招惹是非，3道防线助你躲过无妄之灾"></div><p align="center"><em>公共场合避免招惹是非，3道防线助你躲过无妄之灾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_lifetips_3-ways-to-avoid-trouble-in-public_02.jpg%3Fitok%3DgTIDcYyo&q=75" alt="公共场合避免招惹是非，3道防线助你躲过无妄之灾"></div><p align="center"><em>公共场合避免招惹是非，3道防线助你躲过无妄之灾</em></p>
 
 ---
 
@@ -4364,15 +4174,11 @@ Thunder Chicken 地址：3 Simei Street 6, Eastpoint Mall #01-12, Singapore 5288
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_singapore_police_benjamincheah.jpg?w=800&ssl=1&quality=75" alt="网红帅警察谢福荣求婚成功，写诗深情告白未婚妻"></div><p align="center"><em>网红帅警察谢福荣求婚成功，写诗深情告白未婚妻</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_prince_taiwan_hannahquinlivan.jpg?w=800&ssl=1&quality=75" alt="王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅"></div><p align="center"><em>王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_japan_01.jpg?w=800&ssl=1&quality=60" alt="（图：Pexels）"></div><p align="center"><em>（图：Pexels）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_japan_01.jpg%3Fitok%3DfMPMAXQi&q=60" alt="（图：Pexels）"></div><p align="center"><em>（图：Pexels）</em></p>
 
 日本好买好逛好玩，但钱包也特别容易失守。从买错交通Pass，到药妆店漏领优惠券，有些钱花得冤自己还蒙在鼓里。这9招帮你守住荷包，把旅费花在真正值得的地方！
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_japan_jr.jpg?w=800&ssl=1&quality=75" alt="（图：Japan Rail Pass官网）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_japan_jr.jpg%3Fitok%3D_jrVQixa&q=75" alt="（图：Japan Rail Pass官网）"></div>
 
 （图：Japan Rail Pass官网）
 
@@ -4386,7 +4192,7 @@ Thunder Chicken 地址：3 Simei Street 6, Eastpoint Mall #01-12, Singapore 5288
 
 看到小红书推荐就整篮扫货？先冷静！松本清、Sundrug、Welcia等连锁店，即使同款商品也可能有价差。热门药妆不一定比新加坡便宜，先比价再下手，免得囤了一堆还得扛回国，行李超重又多花一笔。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_japan_coupon.jpg?w=800&ssl=1&quality=75" alt="（图：松本清官网）"></div><p align="center"><em>（图：松本清官网）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_japan_coupon.jpg%3Fitok%3DdubOTtWs&q=75" alt="（图：松本清官网）"></div><p align="center"><em>（图：松本清官网）</em></p>
 
 这招超容易被忽略。松本清官方游客优惠券，消费满¥10,000（约S$81）享3%折扣、满¥30,000（约S$243）享5%、满¥50,000（约S$405）享7%，还能配合退税。Bic Camera也有最高7%额外折扣，部分百货公司如高岛屋、伊势丹也提供外国游客专属优惠。结账前搜店名加上游客优惠券，几秒钟可能就省下一笔！
 
@@ -4400,7 +4206,7 @@ Bic Camera优惠券： https://livejapan.com/public/operation/coupon/biccamera/e
 
 订日本酒店别只看Agoda、Booking.com，官网可能藏着更好的优惠！例如东横INN（Toyoko Inn）部分酒店推出连住优惠，第2、3晚各省¥1,000（约S$8）；连住7至29晚，最高还能享10%折扣。订房前搜搜“連泊プラン”（连住优惠），留意各项优惠的附带条件，再比较官网和订房平台价格，可能省下一笔。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_japan_mariokart.jpg?w=800&ssl=1&quality=50" alt="（图：Universal Studios Japan）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_japan_mariokart.jpg%3Fitok%3Dq0lQOZgG&q=40" alt="（图：Universal Studios Japan）"></div>
 
 （图：Universal Studios Japan）
 
@@ -4440,17 +4246,13 @@ Bic Camera优惠券： https://livejapan.com/public/operation/coupon/biccamera/e
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_singapore_police_benjamincheah.jpg?w=800&ssl=1&quality=75" alt="网红帅警察谢福荣求婚成功，写诗深情告白未婚妻"></div><p align="center"><em>网红帅警察谢福荣求婚成功，写诗深情告白未婚妻</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_tainan_04.jpg%3Fitok%3DA9kYSE7Y&q=75" alt="白鹭在水边伺机而动。（图：黄匡宁）"></div><p align="center"><em>白鹭在水边伺机而动。（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_prince_taiwan_hannahquinlivan.jpg?w=800&ssl=1&quality=75" alt="王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅"></div><p align="center"><em>王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_tainan_01.jpg%3Fitok%3DS1_e5Y75&q=55" alt="台江国家公园（图：黄匡宁）"></div><p align="center"><em>台江国家公园（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_tainan_04.jpg?w=800&ssl=1&quality=75" alt="白鹭在水边伺机而动。（图：黄匡宁）"></div><p align="center"><em>白鹭在水边伺机而动。（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_tainan_02.jpg%3Fitok%3DprG6vTB3&q=75" alt="台江游客中心，蓝天下的白色建筑颇有希腊风情。（图：黄匡宁）"></div><p align="center"><em>台江游客中心，蓝天下的白色建筑颇有希腊风情。（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_tainan_01.jpg?w=800&ssl=1&quality=65" alt="台江国家公园（图：黄匡宁）"></div><p align="center"><em>台江国家公园（图：黄匡宁）</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_tainan_02.jpg?w=800&ssl=1&quality=75" alt="台江游客中心，蓝天下的白色建筑颇有希腊风情。（图：黄匡宁）"></div><p align="center"><em>台江游客中心，蓝天下的白色建筑颇有希腊风情。（图：黄匡宁）</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_tainan_03.jpg?w=800&ssl=1&quality=75" alt="建筑与湿地环境共存。（图：黄匡宁）"></div><p align="center"><em>建筑与湿地环境共存。（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_tainan_03.jpg%3Fitok%3D0ygaoa8t&q=75" alt="建筑与湿地环境共存。（图：黄匡宁）"></div><p align="center"><em>建筑与湿地环境共存。（图：黄匡宁）</em></p>
 
 探索府城之外的台南，之前走过了 新化老街 ，这一次，把脚步从丘陵与平原之间移向海边。
 
@@ -4470,15 +4272,15 @@ Bic Camera优惠券： https://livejapan.com/public/operation/coupon/biccamera/e
 
 高脚屋顺应原有鱼塭地貌，以水路衔接邻近的台江水系，让建筑与湿地环境共存。走在园区里，凉风从水面吹来，鱼群在水中游动，白鹭在岸边伺机觅食，眼前所见，依然是一片与水共生的台江风景。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_tainan_09.jpg?w=800&ssl=1&quality=55" alt="红树林（图：黄匡宁）"></div><p align="center"><em>红树林（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_tainan_09.jpg%3Fitok%3DJ9PKIOgQ&q=35" alt="红树林（图：黄匡宁）"></div><p align="center"><em>红树林（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_tainan_05.jpg?w=800&ssl=1&quality=60" alt="绿色隧道（图：黄匡宁）"></div><p align="center"><em>绿色隧道（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_tainan_05.jpg%3Fitok%3DBX3FOZQK&q=40" alt="绿色隧道（图：黄匡宁）"></div><p align="center"><em>绿色隧道（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_tainan_06.jpg?w=800&ssl=1&quality=55" alt="闯入台湾亚马逊。（图：黄匡宁）"></div><p align="center"><em>闯入台湾亚马逊。（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_tainan_06.jpg%3Fitok%3DDYDXK2cY&q=35" alt="闯入台湾亚马逊。（图：黄匡宁）"></div><p align="center"><em>闯入台湾亚马逊。（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_tainan_07.jpg?w=800&ssl=1&quality=70" alt="乘坐观光管筏缓缓驶入水道（图：黄匡宁）"></div><p align="center"><em>乘坐观光管筏缓缓驶入水道（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_tainan_07.jpg%3Fitok%3DZH2ayv5l&q=70" alt="乘坐观光管筏缓缓驶入水道（图：黄匡宁）"></div><p align="center"><em>乘坐观光管筏缓缓驶入水道（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_tainan_08.jpg?w=800&ssl=1&quality=75" alt="清朝厘金局遗址。 （图：黄匡宁）"></div><p align="center"><em>清朝厘金局遗址。 （图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_tainan_08.jpg%3Fitok%3DTPqweNnq&q=75" alt="清朝厘金局遗址。 （图：黄匡宁）"></div><p align="center"><em>清朝厘金局遗址。 （图：黄匡宁）</em></p>
 
 从游客中心离开，继续往四草走，主要看点就是著名的绿色隧道。两岸红树林向中央伸展，枝叶在水道上方交织成半圆形的绿色穹顶，观光管筏缓缓驶入，眼前很快只剩下水道、树影与斑驳阳光。这里也因此有了“小亚马逊”的称号。
 
@@ -4490,13 +4292,13 @@ Bic Camera优惠券： https://livejapan.com/public/operation/coupon/biccamera/e
 
 水道两旁也不只是满眼绿色。仔细看，泥滩上有弹涂鱼跳跃，招潮蟹挥舞着大螯，鸟儿在水边觅食。阳光偶尔从枝叶缝隙洒下来，映在水面上，随着船身缓缓向前移动，刚才的喧闹又慢慢沉静下来。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_tainan_10.jpg?w=800&ssl=1&quality=75" alt="四草大众庙（图：黄匡宁）"></div><p align="center"><em>四草大众庙（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_tainan_10.jpg%3Fitok%3DyuqI0zaL&q=75" alt="四草大众庙（图：黄匡宁）"></div><p align="center"><em>四草大众庙（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_tainan_11.jpg?w=800&ssl=1&quality=75" alt="抹香鲸标本 （图：黄匡宁）"></div><p align="center"><em>抹香鲸标本 （图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_tainan_11.jpg%3Fitok%3Db8172Hq8&q=75" alt="抹香鲸标本 （图：黄匡宁）"></div><p align="center"><em>抹香鲸标本 （图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_tainan_12.jpg?w=800&ssl=1&quality=75" alt="早期的生活用具。（图：黄匡宁）"></div><p align="center"><em>早期的生活用具。（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_tainan_12.jpg%3Fitok%3DsMq8VbOz&q=75" alt="早期的生活用具。（图：黄匡宁）"></div><p align="center"><em>早期的生活用具。（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_tainan_13.jpg?w=800&ssl=1&quality=75" alt="传统粿印与厨具。（图：黄匡宁）"></div><p align="center"><em>传统粿印与厨具。（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_tainan_13.jpg%3Fitok%3D28RJWGC5&q=75" alt="传统粿印与厨具。（图：黄匡宁）"></div><p align="center"><em>传统粿印与厨具。（图：黄匡宁）</em></p>
 
 坐完船回到四草大众庙，还可以顺道看看庙堂和旁边的抹香鲸陈列馆。四草大众庙本身已有三百多年历史，原本位于台江内海的北汕尾岛，如今周围早已成为陆地。庙宇供奉的镇海元帅，相传与郑成功驱荷时期的北汕尾岛战役有关，庙后的圆冢也安葬了当年战事中的遗骸。
 
@@ -4504,23 +4306,23 @@ Bic Camera优惠券： https://livejapan.com/public/operation/coupon/biccamera/e
 
 展馆不大，母鲸与小鲸的骨骼并排悬挂。周围还陈列着其他海洋生物标本、贝壳，以及早期渔民使用的捕鱼工具和生活器具。刚刚还在红树林水道里看着活生生的湿地生态，转身却面对一对已经成为标本的鲸鱼，感觉又像从另一个角度，看见了四草与海的关系。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_tainan_14.jpg?w=800&ssl=1&quality=75" alt="安平古堡（图：黄匡宁）"></div><p align="center"><em>安平古堡（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_tainan_14.jpg%3Fitok%3DlQX_4_0q&q=75" alt="安平古堡（图：黄匡宁）"></div><p align="center"><em>安平古堡（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_tainan_15.jpg?w=800&ssl=1&quality=70" alt="古堡里的小炮台（图：黄匡宁）"></div><p align="center"><em>古堡里的小炮台（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_tainan_15.jpg%3Fitok%3DTL5Ts166&q=70" alt="古堡里的小炮台（图：黄匡宁）"></div><p align="center"><em>古堡里的小炮台（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_tainan_16.jpg?w=800&ssl=1&quality=70" alt="真正留下来的荷兰时期遗迹，只剩下这面墙（图：黄匡宁）"></div><p align="center"><em>真正留下来的荷兰时期遗迹，只剩下这面墙（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_tainan_16.jpg%3Fitok%3DAaqRziZT&q=65" alt="真正留下来的荷兰时期遗迹，只剩下这面墙（图：黄匡宁）"></div><p align="center"><em>真正留下来的荷兰时期遗迹，只剩下这面墙（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_tainan_17.jpg?w=800&ssl=1&quality=40" alt="荷兰时期的热兰遮城 （图：黄匡宁）"></div><p align="center"><em>荷兰时期的热兰遮城 （图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_tainan_17.jpg%3Fitok%3DEsDlLVBr&q=40" alt="荷兰时期的热兰遮城 （图：黄匡宁）"></div><p align="center"><em>荷兰时期的热兰遮城 （图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_tainan_18.jpg?w=800&ssl=1&quality=75" alt="德记洋行（图：黄匡宁）"></div><p align="center"><em>德记洋行（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_tainan_18.jpg%3Fitok%3DlDc-NQvF&q=75" alt="德记洋行（图：黄匡宁）"></div><p align="center"><em>德记洋行（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_tainan_19.jpg?w=800&ssl=1&quality=75" alt="安平港大鱼的祝福（图：黄匡宁）"></div><p align="center"><em>安平港大鱼的祝福（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_tainan_19.jpg%3Fitok%3D1FwcOYG5&q=75" alt="安平港大鱼的祝福（图：黄匡宁）"></div><p align="center"><em>安平港大鱼的祝福（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_tainan_20.jpg?w=800&ssl=1&quality=75" alt="黄昏时分的安平暮色迷人。（图：黄匡宁）"></div><p align="center"><em>黄昏时分的安平暮色迷人。（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_tainan_20.jpg%3Fitok%3Dnodj_mNb&q=75" alt="黄昏时分的安平暮色迷人。（图：黄匡宁）"></div><p align="center"><em>黄昏时分的安平暮色迷人。（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_tainan_21.jpg?w=800&ssl=1&quality=75" alt="渔人码头（图：黄匡宁）"></div><p align="center"><em>渔人码头（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_tainan_21.jpg%3Fitok%3DZw14CzqZ&q=75" alt="渔人码头（图：黄匡宁）"></div><p align="center"><em>渔人码头（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_tainan_22.jpg?w=800&ssl=1&quality=75" alt="乘船夜游安平运河。 （图：黄匡宁）"></div><p align="center"><em>乘船夜游安平运河。 （图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_tainan_22.jpg%3Fitok%3DTlPyJGrU&q=75" alt="乘船夜游安平运河。 （图：黄匡宁）"></div><p align="center"><em>乘船夜游安平运河。 （图：黄匡宁）</em></p>
 
 从四草往安平走，景观从红树林与湿地，逐渐换成老街、古堡与港口。这里曾是台江内海的重要港口之一，也是荷兰人统治台湾时期的重要据点。1624年，荷兰东印度公司在安平兴建热兰遮城，又称台湾城，后来成为荷兰在台湾的统治中心。1662年郑成功攻下热兰遮城，结束荷兰在台湾的统治。
 
@@ -4564,19 +4366,15 @@ Bic Camera优惠券： https://livejapan.com/public/operation/coupon/biccamera/e
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_singapore_police_benjamincheah.jpg?w=800&ssl=1&quality=75" alt="网红帅警察谢福荣求婚成功，写诗深情告白未婚妻"></div><p align="center"><em>网红帅警察谢福荣求婚成功，写诗深情告白未婚妻</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_jimthompson_01.jpg%3Fitok%3DIHaY-rsi&q=50" alt="金汤普森农场迎来花开的季节。（图：黄匡宁）"></div><p align="center"><em>金汤普森农场迎来花开的季节。（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_prince_taiwan_hannahquinlivan.jpg?w=800&ssl=1&quality=75" alt="王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅"></div><p align="center"><em>王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_jimthompson_02.jpg%3Fitok%3DXWdUMyUq&q=75" alt="大型装置艺术等着与你合照。（图：黄匡宁）"></div><p align="center"><em>大型装置艺术等着与你合照。（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_01.jpg?w=800&ssl=1&quality=65" alt="金汤普森农场迎来花开的季节。（图：黄匡宁）"></div><p align="center"><em>金汤普森农场迎来花开的季节。（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_jimthompson_02a.jpg%3Fitok%3DPfNQ2SoH&q=45" alt="大型装置艺术等着与你合照。（图：黄匡宁）"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_02.jpg?w=800&ssl=1&quality=75" alt="大型装置艺术等着与你合照。（图：黄匡宁）"></div><p align="center"><em>大型装置艺术等着与你合照。（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_jimthompson_03.jpg%3Fitok%3DqV-11kre&q=75" alt="坐上游园车游览农场。（图：黄匡宁）"></div><p align="center"><em>坐上游园车游览农场。（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_02a.jpg?w=800&ssl=1&quality=60" alt="大型装置艺术等着与你合照。（图：黄匡宁）"></div>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_03.jpg?w=800&ssl=1&quality=75" alt="坐上游园车游览农场。（图：黄匡宁）"></div><p align="center"><em>坐上游园车游览农场。（图：黄匡宁）</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_04.jpg?w=800&ssl=1&quality=75" alt="园区幅员辽阔，分成好几个区域。（图：黄匡宁）"></div><p align="center"><em>园区幅员辽阔，分成好几个区域。（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_jimthompson_04.jpg%3Fitok%3DvxCs-Kc3&q=75" alt="园区幅员辽阔，分成好几个区域。（图：黄匡宁）"></div><p align="center"><em>园区幅员辽阔，分成好几个区域。（图：黄匡宁）</em></p>
 
 提起金汤普森（Jim Thompson），马上就想到泰国丝绸，以及商场里处处可见的品牌专店。说到相关景点，很多人都知道曼谷的汤普森故居（Jim Thompson House），创办人的故居。相对少为人知的是金汤普森农场（Jim Thompson Farm），品牌在呵叻府（Nakhon Ratchasima）经营的一座广阔农场。由于地点偏远，又不是全年开放，在国际游客之间相对鲜为人知。对于泰国人来说，却是岁末凉季颇具特色的季节性旅游景点。12月到泰国自驾游的话，从考艾一路慢慢玩过去，农场本身就可以玩一整天。
 
@@ -4592,21 +4390,21 @@ Bic Camera优惠券： https://livejapan.com/public/operation/coupon/biccamera/e
 
 据官网指出，农场开放季从每年一次，改为每两年举办一次的双年展。停办期间，进行基础设施改善与生态环境更新，同时安排艺术家驻留创作，进一步加强艺术、文化与农业之间的联系。2026年冬季再次开放，将迎来一批全新委托制作的户外大型装置艺术，带来升级后的展览和体验。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_12.jpg?w=800&ssl=1&quality=75" alt="认识稻米文化（图：黄匡宁）"></div><p align="center"><em>认识稻米文化（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_jimthompson_12.jpg%3Fitok%3DhkIKR5GL&q=75" alt="认识稻米文化（图：黄匡宁）"></div><p align="center"><em>认识稻米文化（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_05.jpg?w=800&ssl=1&quality=55" alt="置身大片花海中（图：黄匡宁）"></div><p align="center"><em>置身大片花海中（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_jimthompson_05.jpg%3Fitok%3DzOZuRpSm&q=30" alt="置身大片花海中（图：黄匡宁）"></div><p align="center"><em>置身大片花海中（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_07.jpg?w=800&ssl=1&quality=70" alt="万寿菊一片亮黄（图：黄匡宁）"></div><p align="center"><em>万寿菊一片亮黄（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_jimthompson_07.jpg%3Fitok%3DK7kZZTqV&q=65" alt="万寿菊一片亮黄（图：黄匡宁）"></div><p align="center"><em>万寿菊一片亮黄（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_06.jpg?w=800&ssl=1&quality=55" alt="波斯菊姹紫嫣红（图：黄匡宁）"></div><p align="center"><em>波斯菊姹紫嫣红（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_jimthompson_06.jpg%3Fitok%3D02fC6yYu&q=35" alt="波斯菊姹紫嫣红（图：黄匡宁）"></div><p align="center"><em>波斯菊姹紫嫣红（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_08.jpg?w=800&ssl=1&quality=70" alt="花海边的艺术品（图：黄匡宁）"></div><p align="center"><em>花海边的艺术品（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_jimthompson_08.jpg%3Fitok%3DsrhQlPeO&q=60" alt="花海边的艺术品（图：黄匡宁）"></div><p align="center"><em>花海边的艺术品（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_09.jpg?w=800&ssl=1&quality=55" alt="艺术家作品（图：黄匡宁）"></div><p align="center"><em>艺术家作品（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_jimthompson_09.jpg%3Fitok%3Dz3UvNgfr&q=30" alt="艺术家作品（图：黄匡宁）"></div><p align="center"><em>艺术家作品（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_10.jpg?w=800&ssl=1&quality=65" alt="稻田区（图：黄匡宁）"></div><p align="center"><em>稻田区（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_jimthompson_10.jpg%3Fitok%3DPD30ABpI&q=55" alt="稻田区（图：黄匡宁）"></div><p align="center"><em>稻田区（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_11.jpg?w=800&ssl=1&quality=75" alt="稻米城堡（图：黄匡宁）"></div><p align="center"><em>稻米城堡（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_jimthompson_11.jpg%3Fitok%3D2G1mf8Nw&q=75" alt="稻米城堡（图：黄匡宁）"></div><p align="center"><em>稻米城堡（图：黄匡宁）</em></p>
 
 农场每年只在天气转凉的月份开放约一个月，一方面是因为凉季气候宜人，适合户外游园，另一方面也是配合当地的花卉季节。每逢开放季节，园区都会以不同主题安排花卉景观和文化活动，将装置艺术融入花海与田园风光之中。游客除了可以置身大片花海拍照打卡，也有机会认识泰国东北部的传统生活方式与工艺文化。
 
@@ -4618,19 +4416,19 @@ Bic Camera优惠券： https://livejapan.com/public/operation/coupon/biccamera/e
 
 稻田区域不只是供游客欣赏田园风光，也通过展览介绍泰国稻米文化。稻米主题展览展示来自泰国各地的不同稻米品种，并介绍稻米的风味、口感、香气，以及从稻谷加工成白米的过程。展区设有传统碾米设施，旁边有一座大型稻米城堡艺术品，以艺术形式呈现稻米在东北部生活中的重要地位。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_19.jpg?w=800&ssl=1&quality=65" alt="大卡车上的美国民谣（图：黄匡宁）"></div><p align="center"><em>大卡车上的美国民谣（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_jimthompson_19.jpg%3Fitok%3Df5K1c7Pd&q=60" alt="大卡车上的美国民谣（图：黄匡宁）"></div><p align="center"><em>大卡车上的美国民谣（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_14.jpg?w=800&ssl=1&quality=55" alt="来自泰国东北部的传统建筑（图：黄匡宁）"></div><p align="center"><em>来自泰国东北部的传统建筑（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_jimthompson_14.jpg%3Fitok%3DCkZbYoNF&q=35" alt="来自泰国东北部的传统建筑（图：黄匡宁）"></div><p align="center"><em>来自泰国东北部的传统建筑（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_15.jpg?w=800&ssl=1&quality=45" alt="传统染布（图：黄匡宁）"></div><p align="center"><em>传统染布（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_jimthompson_15.jpg%3Fitok%3DgaHZDaLs&q=45" alt="传统染布（图：黄匡宁）"></div><p align="center"><em>传统染布（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_16.jpg?w=800&ssl=1&quality=75" alt="养蚕吐丝（图：黄匡宁）"></div><p align="center"><em>养蚕吐丝（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_jimthompson_16.jpg%3Fitok%3Dq-3azdh5&q=75" alt="养蚕吐丝（图：黄匡宁）"></div><p align="center"><em>养蚕吐丝（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_17.jpg?w=800&ssl=1&quality=70" alt="认识生产流程（图：黄匡宁）"></div><p align="center"><em>认识生产流程（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_jimthompson_17.jpg%3Fitok%3DyfN3JDmg&q=75" alt="认识生产流程（图：黄匡宁）"></div><p align="center"><em>认识生产流程（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_18.jpg?w=800&ssl=1&quality=60" alt="American Isan美国村（图：黄匡宁）"></div><p align="center"><em>American Isan美国村（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_jimthompson_18.jpg%3Fitok%3D7afN9Rvg&q=50" alt="American Isan美国村（图：黄匡宁）"></div><p align="center"><em>American Isan美国村（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_13.jpg?w=800&ssl=1&quality=65" alt="Isan村（图：黄匡宁）"></div><p align="center"><em>Isan村（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_jimthompson_13.jpg%3Fitok%3DtcOX_X4a&q=55" alt="Isan村（图：黄匡宁）"></div><p align="center"><em>Isan村（图：黄匡宁）</em></p>
 
 沿着景区步道走，来到村落部分。Isan村主要展示泰国东北部的传统建筑与生活文化，农场与东北部农村有密切联系，多年来从当地搜集具有代表性的传统房屋和建筑构件，经过整理与重组，在园区内还原成一个传统村落。
 
@@ -4640,17 +4438,17 @@ Bic Camera优惠券： https://livejapan.com/public/operation/coupon/biccamera/e
 
 来到Isan村，当然也不能错过东北传统美食。园区内设有正式餐馆，供应当地特色菜肴，口味地道，价格也没有比外面的餐馆贵。餐馆配合开园季，只在活动期间营业，每年（或每两年）限定一个月。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_21.jpg?w=800&ssl=1&quality=70" alt="适合拍照的大树（图：黄匡宁）"></div><p align="center"><em>适合拍照的大树（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_jimthompson_21.jpg%3Fitok%3DRJ375fwr&q=60" alt="适合拍照的大树（图：黄匡宁）"></div><p align="center"><em>适合拍照的大树（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_20.jpg?w=800&ssl=1&quality=75" alt="实际运作的生产空间（图：黄匡宁）"></div><p align="center"><em>实际运作的生产空间（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_jimthompson_20.jpg%3Fitok%3DByKpB6dl&q=75" alt="实际运作的生产空间（图：黄匡宁）"></div><p align="center"><em>实际运作的生产空间（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_22.jpg?w=800&ssl=1&quality=65" alt="大片的向日葵田 （图：黄匡宁）"></div><p align="center"><em>大片的向日葵田 （图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_jimthompson_22.jpg%3Fitok%3DZmeAYuv4&q=60" alt="大片的向日葵田 （图：黄匡宁）"></div><p align="center"><em>大片的向日葵田 （图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_23.jpg?w=800&ssl=1&quality=45" alt="随便坐下来都是风景（图：黄匡宁）"></div><p align="center"><em>随便坐下来都是风景（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_jimthompson_23.jpg%3Fitok%3DG2Rz7rwv&q=45" alt="随便坐下来都是风景（图：黄匡宁）"></div><p align="center"><em>随便坐下来都是风景（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_25.jpg?w=800&ssl=1&quality=75" alt="金汤普森农场出品（图：黄匡宁）"></div><p align="center"><em>金汤普森农场出品（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_jimthompson_25.jpg%3Fitok%3DECaGjUJK&q=75" alt="金汤普森农场出品（图：黄匡宁）"></div><p align="center"><em>金汤普森农场出品（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_jimthompson_24.jpg?w=800&ssl=1&quality=75" alt="金汤普森泰丝产品（图：黄匡宁）"></div><p align="center"><em>金汤普森泰丝产品（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_jimthompson_24.jpg%3Fitok%3DDSEEbuJ1&q=75" alt="金汤普森泰丝产品（图：黄匡宁）"></div><p align="center"><em>金汤普森泰丝产品（图：黄匡宁）</em></p>
 
 最后一区是编织村，也是农场实际运作的生产空间，与金汤普森品牌最具代表性的泰丝直接相关。游客可以近距离了解泰丝的手工织造过程。工厂车间里成排摆放着传统织机，工作日到访时，还能看到织工坐在织机前，熟练地将丝线逐步织成布料。相比在商店里欣赏完成品，亲眼看看制作过程，更能体会一匹泰丝背后的工艺与心血。
 
