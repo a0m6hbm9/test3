@@ -1318,7 +1318,7 @@ Tech fears see HK and regional market losses scale up
 
 2026-12-11 HKT 11:01
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881133_1_20261211104715.jpg?w=1200&ssl=1&quality=75" alt="The Shanghai Composite Index opened trading down 36 points, or 0.99 percent, at 3,616 on Friday. File photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881133_1_20261211104715.jpg&q=75" alt="The Shanghai Composite Index opened trading down 36 points, or 0.99 percent, at 3,616 on Friday. File photo: RTHK"></div>
 
 The Shanghai Composite Index opened trading down 36 points, or 0.99 percent, at 3,616 on Friday. File photo: RTHK
 
@@ -1450,7 +1450,7 @@ English football cup to trial manager challenge system
 
 2026-12-11 HKT 07:16
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881095_1_20261211013119.jpg?w=1200&ssl=1&quality=75" alt="Football Video Support, or FVS, is mooted as a less intrusive method of video review than VAR, which has been routinely blamed for delays and incorrect decisions. File photo: AFP"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881095_1_20261211013119.jpg&q=75" alt="Football Video Support, or FVS, is mooted as a less intrusive method of video review than VAR, which has been routinely blamed for delays and incorrect decisions. File photo: AFP"></div>
 
 Football Video Support, or FVS, is mooted as a less intrusive method of video review than VAR, which has been routinely blamed for delays and incorrect decisions. File photo: AFP
 
@@ -1470,7 +1470,7 @@ Villa boss Emery signs new deal until 2031
 
 2026-12-11 HKT 07:15
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881089_1_20261211003959.jpg&q=75" alt="Unai Emery steered Villa to the Europa League title in May, their first major trophy in 30 years. File photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881089_1_20261211003959.jpg&q=75" alt="Unai Emery steered Villa to the Europa League title in May, their first major trophy in 30 years. File photo: Reuters"></div>
 
 Unai Emery steered Villa to the Europa League title in May, their first major trophy in 30 years. File photo: Reuters
 
@@ -1530,7 +1530,7 @@ IMF says war taking 'heavy toll' on Iranian economy
 
 2026-12-11 HKT 07:08
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881097_1_20261211035422.jpg?w=1200&ssl=1&quality=75" alt="Iran declared a nationwide public holiday on Wednesday in an effort to save resources. File photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881097_1_20261211035422.jpg&q=75" alt="Iran declared a nationwide public holiday on Wednesday in an effort to save resources. File photo: Reuters"></div>
 
 Iran declared a nationwide public holiday on Wednesday in an effort to save resources. File photo: Reuters
 
@@ -1570,7 +1570,7 @@ Nvidia unveils AI chip supply overhaul
 
 2026-12-11 HKT 06:52
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881107_1_20261211065239.jpg?w=1200&ssl=1&quality=75" alt="Nvidia CEO Jensen Huang leaves the US Capitol after a closed House Intelligence Committee hearing. Photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881107_1_20261211065239.jpg&q=75" alt="Nvidia CEO Jensen Huang leaves the US Capitol after a closed House Intelligence Committee hearing. Photo: Reuters"></div>
 
 Nvidia CEO Jensen Huang leaves the US Capitol after a closed House Intelligence Committee hearing. Photo: Reuters
 
@@ -1612,7 +1612,7 @@ Eisenkot ousts Netanyahu as PM, promises 'new chapter'
 
 2026-12-11 HKT 05:20
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881099_1_20261211050915.jpg?w=1200&ssl=1&quality=75" alt="Gadi Eisenkot had aligned with an ultra-Orthodox party in order to cobble together a coalition that parliament would approve. Photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881099_1_20261211050915.jpg&q=75" alt="Gadi Eisenkot had aligned with an ultra-Orthodox party in order to cobble together a coalition that parliament would approve. Photo: Reuters"></div>
 
 Gadi Eisenkot had aligned with an ultra-Orthodox party in order to cobble together a coalition that parliament would approve. Photo: Reuters
 
@@ -1634,7 +1634,7 @@ Trump says US will extend trade truce with China
 
 2026-12-10 HKT 22:51
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881086_1_20261210225104.jpg?w=1200&ssl=1&quality=75" alt="Presidents Xi Jinping and Donald Trump, who held talks in Shenzhen last month, are set to meet again in Miami next week. File photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881086_1_20261210225104.jpg&q=75" alt="Presidents Xi Jinping and Donald Trump, who held talks in Shenzhen last month, are set to meet again in Miami next week. File photo: Reuters"></div>
 
 Presidents Xi Jinping and Donald Trump, who held talks in Shenzhen last month, are set to meet again in Miami next week. File photo: Reuters
 
@@ -1656,7 +1656,7 @@ Wang Fuk residents warned of false messaging account
 
 2026-12-10 HKT 22:00
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881072_1_20261210220032.jpg?w=1200&ssl=1&quality=75" alt="The Social Welfare Department says it has passed the case to the police for follow-up. File photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881072_1_20261210220032.jpg&q=75" alt="The Social Welfare Department says it has passed the case to the police for follow-up. File photo: RTHK"></div>
 
 The Social Welfare Department says it has passed the case to the police for follow-up. File photo: RTHK
 
@@ -1664,97 +1664,97 @@ The Social Welfare Department (SWD) on Thursday issued a warning about a fraudul
 
 Edited by Edmond Fong
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1880032_1_20261202123340.jpg?w=1200&ssl=1&quality=75" alt="More Wang Fuk Court residents retrieve belongings"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880032_1_20261202123340.jpg&q=75" alt="More Wang Fuk Court residents retrieve belongings"></div>
 
 More Wang Fuk Court residents retrieve belongings
 
 2026-12-02 HKT 12:58
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1879644_1_20261129113352.jpg?w=1200&ssl=1&quality=75" alt="Tuen Mun scaffolding fire &#x27;likely caused by cigarette&#x27;"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1879644_1_20261129113352.jpg&q=75" alt="Tuen Mun scaffolding fire &#x27;likely caused by cigarette&#x27;"></div>
 
 Tuen Mun scaffolding fire 'likely caused by cigarette'
 
 2026-11-29 HKT 11:54
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1879596_1_20261128153713.jpg?w=1200&ssl=1&quality=75" alt="Gold Medal for Bravery for fallen firefighter"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1879596_1_20261128153713.jpg&q=75" alt="Gold Medal for Bravery for fallen firefighter"></div>
 
 Gold Medal for Bravery for fallen firefighter
 
 2026-11-28 HKT 16:18
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1879584_1_20261128113838.jpg?w=1200&ssl=1&quality=75" alt="&#x27;Decision on Wang Fuk site&#x27;s future may take years&#x27;"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1879584_1_20261128113838.jpg&q=75" alt="&#x27;Decision on Wang Fuk site&#x27;s future may take years&#x27;"></div>
 
 'Decision on Wang Fuk site's future may take years'
 
 2026-11-28 HKT 13:11
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1879412_1_20261126215905.jpg?w=1200&ssl=1&quality=75" alt="Flowers moved to make room at remembrance site: govt"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1879412_1_20261126215905.jpg&q=75" alt="Flowers moved to make room at remembrance site: govt"></div>
 
 Flowers moved to make room at remembrance site: govt
 
 2026-11-26 HKT 22:31
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1879360_1_20261126160708.jpg?w=1200&ssl=1&quality=75" alt="Tai Po fire victims remembered, one year on"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1879360_1_20261126160708.jpg&q=75" alt="Tai Po fire victims remembered, one year on"></div>
 
 Tai Po fire victims remembered, one year on
 
 2026-11-26 HKT 16:07
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1879336_1_20261126113029.jpg?w=1200&ssl=1&quality=75" alt="Govt pledges continued support for Wang Fuk residents"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1879336_1_20261126113029.jpg&q=75" alt="Govt pledges continued support for Wang Fuk residents"></div>
 
 Govt pledges continued support for Wang Fuk residents
 
 2026-11-26 HKT 12:16
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1879235_1_20261125171726.jpg?w=1200&ssl=1&quality=75" alt="CE pledges full support for Wang Fuk Court residents"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1879235_1_20261125171726.jpg&q=75" alt="CE pledges full support for Wang Fuk Court residents"></div>
 
 CE pledges full support for Wang Fuk Court residents
 
 2026-11-25 HKT 17:36
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1879181_1_20261125111719.jpg?w=1200&ssl=1&quality=75" alt="&#x27;Bid-rigging task force proves powerful deterrent&#x27;"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1879181_1_20261125111719.jpg&q=75" alt="&#x27;Bid-rigging task force proves powerful deterrent&#x27;"></div>
 
 'Bid-rigging task force proves powerful deterrent'
 
 2026-11-25 HKT 11:41
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1879042_1_20261124104204.jpg?w=1200&ssl=1&quality=75" alt="Building-upkeep sector warned bid-rigging days over"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1879042_1_20261124104204.jpg&q=75" alt="Building-upkeep sector warned bid-rigging days over"></div>
 
 Building-upkeep sector warned bid-rigging days over
 
 2026-11-24 HKT 11:20
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1879026_1_20261124093714.jpg?w=1200&ssl=1&quality=75" alt="HK$630m new support measures for Wang Fuk Court"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1879026_1_20261124093714.jpg&q=75" alt="HK$630m new support measures for Wang Fuk Court"></div>
 
 HK$630m new support measures for Wang Fuk Court
 
 2026-11-24 HKT 09:37
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1878978_1_20261123211559.jpg?w=1200&ssl=1&quality=75" alt="Govt to speed up building maintenance reforms: CE"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1878978_1_20261123211559.jpg&q=75" alt="Govt to speed up building maintenance reforms: CE"></div>
 
 Govt to speed up building maintenance reforms: CE
 
 2026-11-23 HKT 21:35
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1878969_1_20261123192211.jpg?w=1200&ssl=1&quality=75" alt="Govt task force &#x27;dismantles bid-rigging syndicate&#x27;"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1878969_1_20261123192211.jpg&q=75" alt="Govt task force &#x27;dismantles bid-rigging syndicate&#x27;"></div>
 
 Govt task force 'dismantles bid-rigging syndicate'
 
 2026-11-23 HKT 19:39
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1878901_1_20261123105442.jpg?w=1200&ssl=1&quality=75" alt="&#x27;Longer approval time worth it for major projects&#x27;"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1878901_1_20261123105442.jpg&q=75" alt="&#x27;Longer approval time worth it for major projects&#x27;"></div>
 
 'Longer approval time worth it for major projects'
 
 2026-11-23 HKT 11:32
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1878624_1_20261120183331.jpg?w=1200&ssl=1&quality=75" alt="Govt going all out to help Wang Fuk residents: CS"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1878624_1_20261120183331.jpg&q=75" alt="Govt going all out to help Wang Fuk residents: CS"></div>
 
 Govt going all out to help Wang Fuk residents: CS
 
 2026-11-20 HKT 18:47
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1878589_1_20261120141409.jpg?w=1200&ssl=1&quality=75" alt="Stiffer penalties in works in Buildings Ordinance fix"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1878589_1_20261120141409.jpg&q=75" alt="Stiffer penalties in works in Buildings Ordinance fix"></div>
 
 Stiffer penalties in works in Buildings Ordinance fix
 
@@ -1812,7 +1812,7 @@ Putin says no end in sight to Ukraine war
 
 2026-12-10 HKT 19:43
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881070_1_20261210194312.jpg?w=1200&ssl=1&quality=75" alt="Vladimir Putin did not set a date or aim for when Russia would wind down its five-year offensive in Ukraine in his year-end press conference. Photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881070_1_20261210194312.jpg&q=75" alt="Vladimir Putin did not set a date or aim for when Russia would wind down its five-year offensive in Ukraine in his year-end press conference. Photo: Reuters"></div>
 
 Vladimir Putin did not set a date or aim for when Russia would wind down its five-year offensive in Ukraine in his year-end press conference. Photo: Reuters
 
@@ -1878,7 +1878,7 @@ China denounces US bill banning auto imports
 
 2026-12-10 HKT 17:36
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881055_1_20261210173652.jpg?w=1200&ssl=1&quality=75" alt="Mao Ning says the bill passed by the US House of Representatives harms the interests of American consumers. Photo: Foreign Ministry website"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881055_1_20261210173652.jpg&q=75" alt="Mao Ning says the bill passed by the US House of Representatives harms the interests of American consumers. Photo: Foreign Ministry website"></div>
 
 Mao Ning says the bill passed by the US House of Representatives harms the interests of American consumers. Photo: Foreign Ministry website
 
@@ -1898,7 +1898,7 @@ Leading local banks raise interest rates
 
 2026-12-10 HKT 17:12
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881052_1_20261210171231.jpg?w=1200&ssl=1&quality=75" alt="For the first time since 2023, both the prime lending and savings rates are going up at HSBC. File photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881052_1_20261210171231.jpg&q=75" alt="For the first time since 2023, both the prime lending and savings rates are going up at HSBC. File photo: RTHK"></div>
 
 For the first time since 2023, both the prime lending and savings rates are going up at HSBC. File photo: RTHK
 
@@ -1918,7 +1918,7 @@ HK stocks slip as mainland shrugs off new tech curbs
 
 2026-12-10 HKT 16:53
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881045_1_20261210164442.jpg?w=1200&ssl=1&quality=75" alt="The Shenzhen Component Index ended trading on Thursday 127 points, or 1.2 percent, higher at 10,795. File photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881045_1_20261210164442.jpg&q=75" alt="The Shenzhen Component Index ended trading on Thursday 127 points, or 1.2 percent, higher at 10,795. File photo: Reuters"></div>
 
 The Shenzhen Component Index ended trading on Thursday 127 points, or 1.2 percent, higher at 10,795. File photo: Reuters
 
@@ -1958,7 +1958,7 @@ Media reps get to nation's roots with Sun Yat-sen tour
 
 2026-12-10 HKT 16:40
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881038_1_20261210164025.jpg?w=1200&ssl=1&quality=75" alt="Eliza Chan says Hong Kong provided an important foundation for Sun Yat-sen&#x27;s studies and revolutionary thinking. Photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881038_1_20261210164025.jpg&q=75" alt="Eliza Chan says Hong Kong provided an important foundation for Sun Yat-sen&#x27;s studies and revolutionary thinking. Photo: RTHK"></div>
 
 Eliza Chan says Hong Kong provided an important foundation for Sun Yat-sen's studies and revolutionary thinking. Photo: RTHK
 
@@ -1978,7 +1978,7 @@ HKMA 'highly concerned' about AI-driven cyberattacks
 
 2026-12-10 HKT 15:45
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881033_1_20261210163118.jpg?w=1200&ssl=1&quality=75" alt="The HKMA will set up an expert group within days to study how best and fast it can transition to post-quantum cryptography. File photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881033_1_20261210163118.jpg&q=75" alt="The HKMA will set up an expert group within days to study how best and fast it can transition to post-quantum cryptography. File photo: RTHK"></div>
 
 The HKMA will set up an expert group within days to study how best and fast it can transition to post-quantum cryptography. File photo: RTHK
 
@@ -2000,7 +2000,7 @@ Cathay set on winning over hearts with cabin upgrade
 
 2026-12-10 HKT 15:29
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881023_1_20261210135115.jpg?w=1200&ssl=1&quality=75" alt="Aria Studio features seats that convert fully into beds, movable dividers between centre suites, storage space and a 4K in-flight entertainment screen. Photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881023_1_20261210135115.jpg&q=75" alt="Aria Studio features seats that convert fully into beds, movable dividers between centre suites, storage space and a 4K in-flight entertainment screen. Photo: RTHK"></div>
 
 Aria Studio features seats that convert fully into beds, movable dividers between centre suites, storage space and a 4K in-flight entertainment screen. Photo: RTHK
 

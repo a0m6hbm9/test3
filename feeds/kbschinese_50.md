@@ -1,3 +1,21 @@
+### 李在明任命韩俊镐为行政安全部长官、姜由桢为文化体育观光部长官
+
+*2026-12-14 14:57*
+
+韩国国际广播电台报道：为出席二十国集团领导人峰会而在美国访问的韩国总统李在明当地时间14日批准任命韩俊镐为行政安全部长官、姜由桢为文化体育观光部长官。韩国总统府青瓦台发言人金性完当天通过公告表示，李在明已批准任命国会通过了人事听证经过报告书的韩俊镐和姜由桢。据报道，当天上 ...
+
+《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
+
+> 原文出處：[李在明任命韩俊镐为行政安全部长官、姜由桢为文化体育观光部长官](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91543)｜授權：版權屬韓國廣播公司（KBS）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 双子座流星雨14日晚上演 每小时流星数最多可达150颗
 
 *2026-12-14 14:44*
@@ -160,24 +178,6 @@
 
 
 ---
-### 李在明抵达美国迈阿密 出席二十国集团领导人峰会
-
-*2026-12-14 09:32*
-
-韩国国际广播电台报道：韩国总统李在明当地时间13日下午抵达美国迈阿密，出席二十国集团（G20）领导人第二十一次峰会。 李在明将在迈阿密主持召开韩国侨胞恳谈会，正式开启此次出访行程。 随后，李在明将于当地时间14日至15日出席G20峰会各项正式活动。 14日，李在明 ...
-
-《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
-
-> 原文出處：[李在明抵达美国迈阿密 出席二十国集团领导人峰会](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91533)｜授權：版權屬韓國廣播公司（KBS）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 北韩再次向东海发射弹道导弹 连续两天进行军事挑衅
 
 *2026-12-10 17:26*
@@ -229,6 +229,24 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
 
 > 原文出處：[李在明定于13日至19日出访 出席G20峰会并对秘鲁进行正式访问](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91512)｜授權：版權屬韓國廣播公司（KBS）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 李在明抵达美国迈阿密 出席二十国集团领导人峰会
+
+*2026-12-14 09:32*
+
+韩国国际广播电台报道：韩国总统李在明当地时间13日下午抵达美国迈阿密，出席二十国集团（G20）领导人第二十一次峰会。 李在明将在迈阿密主持召开韩国侨胞恳谈会，正式开启此次出访行程。 随后，李在明将于当地时间14日至15日出席G20峰会各项正式活动。 14日，李在明 ...
+
+《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
+
+> 原文出處：[李在明抵达美国迈阿密 出席二十国集团领导人峰会](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91533)｜授權：版權屬韓國廣播公司（KBS）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

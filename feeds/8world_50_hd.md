@@ -1,3 +1,95 @@
+### 范文芳母女隔海遥望德光岛 《海岛岁月》留住岛民记忆
+
+*2026-12-14 13:21｜蔡可涵*
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/whatsapp_image_2026-12-14_at_11.47.32_am.jpeg?w=1200&ssl=1&quality=75" alt="范文芳与母亲黄秀娣在樟宜海边接受《星期二特写：海岛岁月》摄制组访问，分享昔日德光岛的生活记忆。"></div>
+
+范文芳与母亲黄秀娣在樟宜海边接受《星期二特写：海岛岁月》摄制组访问，分享昔日德光岛的生活记忆。
+
+多年过去了，范文芳的母亲依然记得小时候在德光岛上回家的那条路。母女俩原本希望借拍摄纪录片的机会重返母亲的故乡，却因无法登岛，最终只能站在樟宜海边，遥望那座承载着母亲童年回忆的岛屿。
+
+新传媒《星期二特写》推出全新系列《海岛岁月》，制作团队筹备近一年，通过六集节目带领观众认识本地八座离岛，发掘鲜为人知的历史和人物故事，记录人与岛屿之间割舍不下的情感。
+
+从昼夜不息的毛广岛、拥有丰富海洋生态的韩都岛，到保留甘榜风貌的乌敏岛，以及前岛民难以重返的德光岛，每座岛屿都承载着不同年代国人的记忆。
+
+《海岛岁月》监制陆彩萍接受《8视界新闻网》访问时说，有人因为一个人而记住一座岛，也有人因为一处风景而想起一段岁月。
+
+“《星期二特写》是以人物故事为核心的人文纪录片，希望通过以小见大的方式，从个人的生命历程看见岛屿的蜕变和时代的变迁。”
+
+如今是我国军事训练基地的德光岛，曾是数千名岛民的家园。随着岛民陆续迁离，这座岛屿也成了许多人难以重返的故乡。
+
+陆彩萍透露，制作团队搜集德光岛历史资料时，从一则2016年的新闻报道得知，本地艺人范文芳的母亲黄秀娣和外婆都曾住在岛上，于是邀请母女俩参与拍摄。从今年7月发出邀请到9月见面，前后历时约九个星期。
+
+范文芳原本期待陪母亲重返童年故乡，却因德光岛是军事训练区，未能如愿。母女俩考虑几天后仍答应参与节目，摄制组于是安排两人在樟宜村附近的海滩拍摄，隔海遥望德光岛。
+
+陆彩萍说：“这么多年过去了，她还是记得她当年回家的那条路。所以文芳也很期待能够带妈妈重新登岛，可惜后来还是不能够如愿。”
+
+为了弥补无法登岛取景的遗憾，范文芳应制作团队邀请，亲手绘制三幅插图，为节目增添另一种呈现方式。
+
+制作团队将结合珍贵的历史档案画面、前岛民提供的照片和范文芳绘制的插图，重现昔日的岛屿生活，让观众通过前岛民的记忆，认识德光岛鲜为人知的一面。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/fann_bts_14.jpeg?w=1200&ssl=1&quality=75" alt="范文芳应摄制团队邀请，为《海岛岁月》绘制插图。"></div>
+
+范文芳应摄制团队邀请，为《海岛岁月》绘制插图。
+
+一些公众如今鲜少有机会踏足的离岛，也曾是许多人度过童年的地方。
+
+如今设有大型炼油设施的毛广岛，昔日也是一个充满生活气息的小社区。
+
+负责第一集节目的编导王娟说，毛广岛曾是许多炼油厂员工子女成长的地方，岛上不仅有杂货店、理发店，甚至还有小贩中心。
+
+由于必须乘船到本岛上学，加上船班有限，一些孩子几乎天天迟到。老师起初难以理解，后来才知道他们住在离岛上。
+
+制作团队也通过炼油公司联系到一名在毛广岛长大、如今仍在公司任职的前岛民，带他回到昔日住所外，追忆童年生活。
+
+王娟说，这些童年回忆也是毛广岛一段不会再重现的历史。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/whatsapp_image_2026-12-14_at_11.46.18_am.jpeg?w=1200&ssl=1&quality=75" alt="《海岛岁月》第一集编导王娟（左）乘船前往毛广岛，探寻这座炼油岛的历史与昔日岛民的生活故事。"></div>
+
+《海岛岁月》第一集编导王娟（左）乘船前往毛广岛，探寻这座炼油岛的历史与昔日岛民的生活故事。
+
+同毛广岛近在咫尺的韩都岛，却呈现出截然不同的风貌。
+
+站在韩都岛上，可以望见毛广岛的炼油厂，从毛广岛眺望，也能看见韩都岛的景色。
+
+王娟说，将两座岛屿放在同一集呈现，能够让观众看见新加坡离岛的多样性。
+
+摄制组除了跟随潜水教练探索海底世界，也在自然导览员的带领下走进韩都岛的潮间带，发现丰富的海洋生物。
+
+其中，最令王娟惊喜的是看似会发光的珊瑚。
+
+“我们在潮间带拍摄的时候，看到非常多不同的物种。有一个让我印象非常深刻的，就是一个会发光的珊瑚，非常漂亮。”
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/whatsapp_image_2026-12-14_at_11.47.30_am.jpeg?w=1200&ssl=1&quality=75" alt="摄制团队成员包括负责资料搜集的叶孝忠（左一）和蔡宝卿（左三）、监制陆彩萍（前排右三），以及编导史钰名（前排右二）和张冠印（右一）。"></div>
+
+摄制团队成员包括负责资料搜集的叶孝忠（左一）和蔡宝卿（左三）、监制陆彩萍（前排右三），以及编导史钰名（前排右二）和张冠印（右一）。
+
+要将散落在不同岛屿、不同时代的故事串联起来，并非易事。
+
+陆彩萍说，许多前岛民早已迁离故土，且年事已高，加上昔日的甘榜、庙宇和学校已不复存在，要寻找受访者和历史资料并不容易。制作团队也获得文史研究员和熟悉离岛的作家协助。
+
+不同岛屿由不同机构管理，加上无人机航拍限制和烟霾，也增加了制作难度。
+
+陆彩萍说：“其实每一座岛屿都有属于自己的故事。老一辈的岛民都是这些历史的最后见证者，而且他们也渐渐老去了，所以我们希望记录他们的故事，留住这些即将消失的记忆。”
+
+她希望观众通过节目认识这些岛屿的过去，并将珍贵的记忆代代相传。
+
+新谣黄金搭档梁文福和许南盛也时隔40年再度合作，为节目打造主题曲《海·岛·岁月》。
+
+《星期二特写：海岛岁月》将在2027年1月5日到2月9日，每逢星期二晚上8点半，在8频道和mewatch同步播出。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797172240-image.jpg%3Fitok%3D-wxZe4mH&q=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2Fistock-1009984558.jpg%3Fitok%3DmaPDlUiL&q=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3Dj_zhIU3U&q=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
+
+標籤：星期二特写、《星期二特写》、毛广岛、Pulau Bukom、韩都岛、Pulau Hantu、圣约翰岛 St. John Island、乌敏岛 Pulau Ubin、德光岛、Pulau tekong
+
+> 原文出處：[范文芳母女隔海遥望德光岛 《海岛岁月》留住岛民记忆](https://www.8world.com/singapore/tuesday-report-tide-of-the-islands-lead-up-3369326)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 澳洲伍尔沃斯遭大规模网袭 损失约1.8亿澳元
 
 *2026-12-14 13:49｜8world*
@@ -52,7 +144,9 @@ Woolworths自12月8日起暂停网购服务，部分地区果菜和肉类缺货�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/22/2026-10-22_13h29_50.png?w=1200&ssl=1&quality=75" alt="社交媒体巨头Meta。（图：路透社）"></div><p align="center"><em>社交媒体巨头Meta。（图：路透社）</em></p>
 
-科技巨头Meta旗下的多个社交媒体平台Instagram、Facebook、Muse和WhatsApp疑似服务中断，本地用户也受影响。根据网络故障追踪网站Downdetector的数据，今天（13日）中午12点31分左右，一度有超过4000名用户通报WhatsApp服务出现问题。截至新加坡时间今天（14日）中午12点59分，已有超过683名用户通报Instagram服务出现问题。同一时段，Muse和Facebook也分别有100多到200名用户通报服务有问题。《8视界新闻网》记者发现，约12点半，WhatsApp无法发出照片和视频，简讯发送则不受影响。截至下午1点半，照片和视频发送功能仍未恢复。Downdetector通过多个渠道收集服务状态报告，包括用户自行提交的故障报告，以追踪网络服务中断的情况。Meta尚未对此置评。
+科技巨头Meta旗下的多个社交媒体平台Instagram、Facebook、Muse和WhatsApp疑似服务中断，本地用户也受影响。 根据网络故障追踪网站Downdetector的数据，今天（13日）中午12点31分左右，一度有超过4000名用户通报WhatsApp服务出现问题。 截至新加坡时间今天（14日）中午12点59分，已有超过683名用户通报Instagram服务出现问题。同一时段，Muse和Facebook也分别有100多到200名用户通报服务有问题。 《8视界新闻网》记者发现，约12点半，WhatsApp无法发出照片和视频，简讯发送则不受影响。截至下午1点半，照片和视频发送功能仍未恢复。 Downdetector通过多个渠道收集服务状态报告，包括用户自行提交的故障报告，以追踪网络服务中断的情况。 Meta发言人答复《8视界新闻网》询问时表示，公司已知悉部分用户无法使用旗下的社交平台。
+
+“我们目前正设法尽快恢复正常服务，并对所造成的不便致歉。”
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797172240-image.jpg%3Fitok%3D-wxZe4mH&q=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
 
@@ -136,7 +230,7 @@ Woolworths自12月8日起暂停网购服务，部分地区果菜和肉类缺货�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/936173074_3502660273240081_1973695950093093616_n.jpeg?w=1200&ssl=1&quality=75" alt="中国甘肃省发生5.8级地震。（图：新华社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F936173074_3502660273240081_1973695950093093616_n.jpeg%3Fitok%3Dm-wIlLuT&q=75" alt="中国甘肃省发生5.8级地震。（图：新华社）"></div>
 
 中国甘肃省发生5.8级地震。（图：新华社）
 
@@ -144,9 +238,9 @@ Woolworths自12月8日起暂停网购服务，部分地区果菜和肉类缺货�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797172240-image.jpg%3Fitok%3D-wxZe4mH&q=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/12/istock-1009984558.jpg?w=1200&ssl=1&quality=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2Fistock-1009984558.jpg%3Fitok%3DmaPDlUiL&q=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/img_5994.jpeg?w=1200&ssl=1&quality=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3Dj_zhIU3U&q=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
 
 標籤：中国、甘肃、China、earthquake、地震
 
@@ -168,7 +262,7 @@ Woolworths自12月8日起暂停网购服务，部分地区果菜和肉类缺货�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/download%20%285%29.jpeg?w=1200&ssl=1&quality=75" alt="英国国防参谋长奈顿。（图：英国国家通讯社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fdownload%2520%285%29.jpeg%3Fitok%3Dgi6MMcJX&q=75" alt="英国国防参谋长奈顿。（图：英国国家通讯社）"></div>
 
 英国国防参谋长奈顿。（图：英国国家通讯社）
 
@@ -200,15 +294,13 @@ DownDetector数据显示，相关平台故障通报在中午12点过后不久激
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/12/istock-1009984558.jpg?w=1200&ssl=1&quality=75" alt="Meta旗下多个社交平台宕机。（图：iStock）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2Fistock-1009984558.jpg%3Fitok%3DiJtvUMa1&q=75" alt="Meta旗下多个社交平台宕机。（图：iStock）"></div>
 
 Meta旗下多个社交平台宕机。（图：iStock）
 
 Meta旗下多个社交媒体平台疑似发生服务故障，新加坡、马来西亚、印度巴西及哈萨克斯坦等地均有用户反映无法正常使用Facebook、Instagram、Messenger及WhatsApp。根据故障追踪网站DownDetector的数据，相关平台的故障通报在今天（14日）中午12点过后不久激增，从用户反馈来看，WhatsApp部分用户无法发送或分享照片及其他媒体文件；Facebook用户则投诉无法发布内容。Instagram方面，有用户尝试加载动态消息（Feed）时，屏幕出现“出了点问题”（Something went wrong）的错误提示。除了新加坡，也有来自马来西亚、印度、巴西及哈萨克斯坦的用户在网上反映平台出现异常。截至目前，Meta尚未公布故障原因，也未说明服务何时能够全面恢复。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797172240-image.jpg%3Fitok%3D-wxZe4mH&q=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2Fistock-1009984558.jpg%3Fitok%3DmaPDlUiL&q=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3Dj_zhIU3U&q=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
 
@@ -292,7 +384,7 @@ Meta旗下多个社交媒体平台疑似发生服务故障，新加坡、马来�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/img_5994.jpeg?w=1200&ssl=1&quality=75" alt="2026年12月2日，美国总统特朗普参观位于华盛顿的“人民之家：白宫体验”博物馆。（图：路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3D82ipR5yA&q=75" alt="2026年12月2日，美国总统特朗普参观位于华盛顿的“人民之家：白宫体验”博物馆。（图：路透社）"></div>
 
 2026年12月2日，美国总统特朗普参观位于华盛顿的“人民之家：白宫体验”博物馆。（图：路透社）
 
@@ -358,7 +450,7 @@ Meta旗下多个社交媒体平台疑似发生服务故障，新加坡、马来�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797172240-image.jpg%3Fitok%3D-wxZe4mH&q=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/12/istock-1009984558.jpg?w=1200&ssl=1&quality=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2Fistock-1009984558.jpg%3Fitok%3DmaPDlUiL&q=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
 
 標籤：G20 summit、Donald Trump、二十国集团峰会、特朗普
 
@@ -396,11 +488,11 @@ Meta旗下多个社交媒体平台疑似发生服务故障，新加坡、马来�
 
 根据关税法令，购买、售卖、运输、交付、储存或持有漏税香烟均属严重罪行。一旦罪成，可被判罚款最高达逃缴关税和消费税总额的40倍，或监禁最长六年，或两者兼施。涉案车辆也可能被充公。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/singaporecustoms03.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fsingaporecustoms03.jpg%3Fitok%3Dlzr9jkGM&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/singaporecustoms02.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fsingaporecustoms02.jpg%3Fitok%3D3nRpthUj&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/singaporecustoms01.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fsingaporecustoms01.jpg%3Fitok%3DamE4Fsi-&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797172240-image.jpg%3Fitok%3D-wxZe4mH&q=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
 
@@ -468,7 +560,7 @@ Singapore Police Force
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/bb748061-7430-4b89-8930-cf6188d74cfc.png?w=1200&ssl=1&quality=75" alt="陆兆福捐10万令吉薪酬给拉曼理工大学。（图：星洲日报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fbb748061-7430-4b89-8930-cf6188d74cfc.png%3Fitok%3DJQRwNHyc&q=75" alt="陆兆福捐10万令吉薪酬给拉曼理工大学。（图：星洲日报）"></div>
 
 陆兆福捐10万令吉薪酬给拉曼理工大学。（图：星洲日报）
 
@@ -484,11 +576,11 @@ Singapore Police Force
 
 近一个月辞职风波落幕 陆兆福恢复交通部长职务
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/image_13.png?w=1200&ssl=1&quality=75" alt="近一个月辞职风波落幕 陆兆福恢复交通部长职务"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2Fimage_13.png%3Fitok%3DTbUxuncu&q=75" alt="近一个月辞职风波落幕 陆兆福恢复交通部长职务"></div>
 
 马国民行党中委会议决 陆兆福复任交通部长
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/12/24/366945752_843410623816519_3669991399789015739_n.jpg?w=1200&ssl=1&quality=75" alt="马国民行党中委会议决 陆兆福复任交通部长"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F12%2F24%2F366945752_843410623816519_3669991399789015739_n.jpg%3Fitok%3D5WR9ybJf&q=75" alt="马国民行党中委会议决 陆兆福复任交通部长"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797172240-image.jpg%3Fitok%3D-wxZe4mH&q=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
 
@@ -499,60 +591,6 @@ Singapore Police Force
 標籤：马来西亚交通部长陆兆福、拉曼理工大学、个人存款、捐款
 
 > 原文出處：[陆兆福提前捐10万令吉薪酬 强调捐款与政治无关](https://www.8world.com/southeast-asia/tapping-into-his-savings-early-malaysias-anthony-loke-donates-rm100000-3369211)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 新山市区接驳巴士开跑 狮城游客建议按趟收费
-
-*2026-12-14 11:54｜8world*
-
-摘要：新山市区接驳巴士12日启用，以JB Sentral为起点循环行驶，每天清晨6点至晚上10点服务。
-
-马国公民免费乘搭；外国游客须通过My Johor Transport购买20令吉通行证，有效期两个星期。
-
-受访新加坡游客认为通行证不划算且应用程序不便，建议按趟收费并增设KSL等热门商场站点。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/jb.jpg?w=1200&ssl=1&quality=75" alt="穿梭新山市区的新山市区接驳巴士已启用。（图：中国报）"></div>
-
-穿梭新山市区的新山市区接驳巴士已启用。（图：中国报）
-
-马来西亚新山市区接驳巴士正式投入服务，有新加坡游客认为，外国游客须购买的通行证有效期太短，对于不常到访新山的游客而言并不划算，建议当局改为按趟收费，并增设更多热门购物地点的站点。
-
-马国媒体《中国报》报道，新山市区接驳巴士上个星期六（12日）正式启用，以新山中央车站（JB Sentral）为起点，采用循环路线行驶，途经任桂路（Jalan Jim Quee）、富力广场（R&F Mall）及新山零公里处（0 KM Johor Bahru）。
-
-巴士每天从清晨6点运行至晚上10点，每十分钟一趟，每天最多提供97趟服务。
-
-马国公民可免费乘搭，外国游客则须通过手机应用程序My Johor Transport购买售价20令吉（约6新元）的通行证，有效期为两个星期。
-
-受访的新加坡游客林先生认为，外国游客须额外下载手机应用程序购买通行证，较为不便。
-
-他指出，通行证的有效期只有两个星期，对于每两周才到访新山一次的新加坡人而言，并不划算。
-
-他也希望当局增设KSL综合城购物中心（KSL City Mall）站点，因为那里比富力广场有更多消费选择。
-
-另一名66岁的新加坡游客陈先生经常与朋友到新山游玩，平时多乘搭私召车前往士姑来五福城或KSL综合城购物中心。
-
-他认为，按趟收费较为理想，只要车资比电召车便宜，相信就能吸引更多外国游客乘搭。
-
-一名巴士司机透露，目前共有三辆巴士轮流提供接驳服务，乘客包括在新加坡工作的年轻人。
-
-他相信，随着新柔地铁（RTS Link）日后通车，将有更多人选择乘搭公共巴士。
-
-陈旭年文化街委员会节目策划主任林添喜则表示，文化街每逢星期六都会举办活动，并设有手作及美食摊位，相信接驳巴士服务能吸引更多民众和游客到访。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797172240-image.jpg%3Fitok%3D-wxZe4mH&q=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/12/istock-1009984558.jpg?w=1200&ssl=1&quality=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/img_5994.jpeg?w=1200&ssl=1&quality=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
-
-標籤：新山、jb johor bahru、接驳巴士、免费、反应
-
-> 原文出處：[新山市区接驳巴士开跑 狮城游客建议按趟收费](https://www.8world.com/southeast-asia/johor-bahru-city-shuttle-bus-3369196)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -688,9 +726,9 @@ Singapore Police Force
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797172240-image.jpg%3Fitok%3D-wxZe4mH&q=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/12/istock-1009984558.jpg?w=1200&ssl=1&quality=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2Fistock-1009984558.jpg%3Fitok%3DmaPDlUiL&q=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/img_5994.jpeg?w=1200&ssl=1&quality=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3Dj_zhIU3U&q=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
 
 標籤：黄循财总理、Lawrence Wong、二十国集团峰会
 
@@ -724,9 +762,9 @@ Singapore Police Force
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797172240-image.jpg%3Fitok%3D-wxZe4mH&q=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/12/istock-1009984558.jpg?w=1200&ssl=1&quality=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2Fistock-1009984558.jpg%3Fitok%3DmaPDlUiL&q=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/img_5994.jpeg?w=1200&ssl=1&quality=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3Dj_zhIU3U&q=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
 
 標籤：丰城电器公司、Gain city
 
@@ -756,9 +794,9 @@ Singapore Police Force
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797172240-image.jpg%3Fitok%3D-wxZe4mH&q=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/12/istock-1009984558.jpg?w=1200&ssl=1&quality=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2Fistock-1009984558.jpg%3Fitok%3DmaPDlUiL&q=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/img_5994.jpeg?w=1200&ssl=1&quality=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3Dj_zhIU3U&q=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
 
 標籤：跨境烟霾污染法令、国家环境局、调查、haze
 
@@ -804,9 +842,9 @@ Singapore Police Force
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797172240-image.jpg%3Fitok%3D-wxZe4mH&q=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/12/istock-1009984558.jpg?w=1200&ssl=1&quality=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2Fistock-1009984558.jpg%3Fitok%3DmaPDlUiL&q=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/img_5994.jpeg?w=1200&ssl=1&quality=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3Dj_zhIU3U&q=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
 
 標籤：人工智能技术、羽球、新加坡国际青少年羽球系列赛、唐振辉、artificial intelligence、Nanyang Technological University
 
@@ -814,53 +852,57 @@ Singapore Police Force
 
 
 ---
-### 涉偷摩托车兜风被车主撞见 三少年落网明天面控
+### 新山市区接驳巴士开跑 狮城游客建议按趟收费
 
-*2026-12-13 23:15｜8world*
+*2026-12-14 11:54｜8world*
 
-摘要：三名15岁到16岁的少年为了兜风，涉嫌在盛港偷走一辆摩托车，结果被车主发现，三人落网。
+摘要：新山市区接驳巴士12日启用，以JB Sentral为起点循环行驶，每天清晨6点至晚上10点服务。
 
-初步调查显示，三名少年当时正物色可偷来兜风的摩托车，碰巧在涉事摩托车上的一个小袋子里找到车钥匙。
+马国公民免费乘搭；外国游客须通过My Johor Transport购买20令吉通行证，有效期两个星期。
 
-三人明天（14日）将因涉嫌共同蓄意偷窃机动车辆被控上法庭，其中负责骑车的16岁少年也因涉嫌未达法定年龄骑机动车辆，以及在没有保险保障的情况下使用机动车辆而接受调查。
+受访新加坡游客认为通行证不划算且应用程序不便，建议按趟收费并增设KSL等热门商场站点。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/boys_arrested_for_stealing_motorbike.jpg?w=1200&ssl=1&quality=75" alt="三名少年为了兜风，涉嫌在盛港偷走一辆摩托车。（图：Facebook/SGRV FRONT MAN）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/jb.jpg?w=1200&ssl=1&quality=75" alt="穿梭新山市区的新山市区接驳巴士已启用。（图：中国报）"></div>
 
-三名少年为了兜风，涉嫌在盛港偷走一辆摩托车。（图：Facebook/SGRV FRONT MAN）
+穿梭新山市区的新山市区接驳巴士已启用。（图：中国报）
 
-三名15岁到16岁的少年为了兜风，涉嫌在盛港偷走一辆摩托车，结果被车主撞见。三人遭警方逮捕，明天（14日）将被控上法庭。
+马来西亚新山市区接驳巴士正式投入服务，有新加坡游客认为，外国游客须购买的通行证有效期太短，对于不常到访新山的游客而言并不划算，建议当局改为按趟收费，并增设更多热门购物地点的站点。
 
-警方今天（13日）晚间发文告说，昨天（12日）晚上10点25分左右接获通报，指盛港东通道（Sengkang East Drive）第172A座多层停车场有一辆摩托车失窃。
+马国媒体《中国报》报道，新山市区接驳巴士上个星期六（12日）正式启用，以新山中央车站（JB Sentral）为起点，采用循环路线行驶，途经任桂路（Jalan Jim Quee）、富力广场（R&F Mall）及新山零公里处（0 KM Johor Bahru）。
 
-车主随后在盛港河谷通道（Rivervale Drive）和盛港东大道（Sengkang East Way）的交界处发现自己的摩托车，于是报警求助。
+巴士每天从清晨6点运行至晚上10点，每十分钟一趟，每天最多提供97趟服务。
 
-警员迅速赶到现场，逮捕两名少年，其中16岁少年是失窃摩托车的骑士，15岁少年则是后座乘客。另一名16岁少年抵达现场时，也被警方逮捕。
+马国公民可免费乘搭，外国游客则须通过手机应用程序My Johor Transport购买售价20令吉（约6新元）的通行证，有效期为两个星期。
 
-初步调查显示，三名少年当时正物色可偷来兜风的摩托车，碰巧发现涉事摩托车，并在车上的一个小袋子里找到车钥匙。
+受访的新加坡游客林先生认为，外国游客须额外下载手机应用程序购买通行证，较为不便。
 
-三人明天将因涉嫌共谋偷窃机动车辆被控上法庭。一旦罪成，可被判监禁长达七年，以及罚款。
+他指出，通行证的有效期只有两个星期，对于每两周才到访新山一次的新加坡人而言，并不划算。
 
-驾驶摩托车的16岁少年也因涉嫌未达法定年龄开机动车辆，以及在没有保险保障的情况下使用机动车辆而接受调查。
+他也希望当局增设KSL综合城购物中心（KSL City Mall）站点，因为那里比富力广场有更多消费选择。
 
-警方提醒摩托车车主，应将摩托车停放在光线充足的地方，安装防盗警报器并确保警报器运作良好。
+另一名66岁的新加坡游客陈先生经常与朋友到新山游玩，平时多乘搭私召车前往士姑来五福城或KSL综合城购物中心。
 
-车主也可使用摩托车罩并固定两端，以及加装碟刹锁或悬挂系统防盗装置。
+他认为，按趟收费较为理想，只要车资比电召车便宜，相信就能吸引更多外国游客乘搭。
 
-警方也提醒车主，离开摩托车时应拔出车钥匙并锁好摩托车，切勿将备用钥匙留在摩托车的储物箱内。
+一名巴士司机透露，目前共有三辆巴士轮流提供接驳服务，乘客包括在新加坡工作的年轻人。
+
+他相信，随着新柔地铁（RTS Link）日后通车，将有更多人选择乘搭公共巴士。
+
+陈旭年文化街委员会节目策划主任林添喜则表示，文化街每逢星期六都会举办活动，并设有手作及美食摊位，相信接驳巴士服务能吸引更多民众和游客到访。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797172240-image.jpg%3Fitok%3D-wxZe4mH&q=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/12/istock-1009984558.jpg?w=1200&ssl=1&quality=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2Fistock-1009984558.jpg%3Fitok%3DmaPDlUiL&q=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/img_5994.jpeg?w=1200&ssl=1&quality=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3Dj_zhIU3U&q=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
 
-標籤：盛港、sengkang、偷窃、stolen、电单车、motorbike、被控、charged
+標籤：新山、jb johor bahru、接驳巴士、免费、反应
 
-> 原文出處：[涉偷摩托车兜风被车主撞见 三少年落网明天面控](https://www.8world.com/singapore/three-teenagers-arrested-for-theft-of-motor-vehicle-3368916)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[新山市区接驳巴士开跑 狮城游客建议按趟收费](https://www.8world.com/southeast-asia/johor-bahru-city-shuttle-bus-3369196)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -896,9 +938,9 @@ Singapore Police Force
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797172240-image.jpg%3Fitok%3D-wxZe4mH&q=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/12/istock-1009984558.jpg?w=1200&ssl=1&quality=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2Fistock-1009984558.jpg%3Fitok%3DmaPDlUiL&q=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/img_5994.jpeg?w=1200&ssl=1&quality=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3Dj_zhIU3U&q=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
 
 標籤：马来西亚槟城、咖啡师、致命车祸、重伤不治、捐献器官、遗爱人间
 
@@ -982,9 +1024,9 @@ Singapore Police Force
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797172240-image.jpg%3Fitok%3D-wxZe4mH&q=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/12/istock-1009984558.jpg?w=1200&ssl=1&quality=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2Fistock-1009984558.jpg%3Fitok%3DmaPDlUiL&q=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/img_5994.jpeg?w=1200&ssl=1&quality=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3Dj_zhIU3U&q=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
 
 標籤：老字号、馨香园、老滷馆、越南、胡志明市、滨城市场、Ben Thanh Market、潮州卤味、传统文化
 
@@ -1068,9 +1110,9 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797172240-image.jpg%3Fitok%3D-wxZe4mH&q=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/12/istock-1009984558.jpg?w=1200&ssl=1&quality=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2Fistock-1009984558.jpg%3Fitok%3DmaPDlUiL&q=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/img_5994.jpeg?w=1200&ssl=1&quality=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3Dj_zhIU3U&q=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
 
 標籤：马来西亚、East Coast Railway Link、东铁、体验、网络覆盖率
 
@@ -1100,9 +1142,9 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797172240-image.jpg%3Fitok%3D-wxZe4mH&q=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/12/istock-1009984558.jpg?w=1200&ssl=1&quality=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2Fistock-1009984558.jpg%3Fitok%3DmaPDlUiL&q=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/img_5994.jpeg?w=1200&ssl=1&quality=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3Dj_zhIU3U&q=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
 
 標籤：泰国、渡轮、Thailand、ferry、ICONSIAM、码头
 
@@ -1132,9 +1174,9 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797172240-image.jpg%3Fitok%3D-wxZe4mH&q=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/12/istock-1009984558.jpg?w=1200&ssl=1&quality=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2Fistock-1009984558.jpg%3Fitok%3DmaPDlUiL&q=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/img_5994.jpeg?w=1200&ssl=1&quality=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3Dj_zhIU3U&q=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
 
 標籤：赌场、吊销执照、网络诈骗、柬埔寨
 
@@ -1174,9 +1216,9 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797172240-image.jpg%3Fitok%3D-wxZe4mH&q=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/12/istock-1009984558.jpg?w=1200&ssl=1&quality=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2Fistock-1009984558.jpg%3Fitok%3DmaPDlUiL&q=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/img_5994.jpeg?w=1200&ssl=1&quality=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3Dj_zhIU3U&q=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
 
 標籤：Anwar Ibrahim、安华、津贴、柴油补贴
 
@@ -1260,9 +1302,9 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797172240-image.jpg%3Fitok%3D-wxZe4mH&q=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/12/istock-1009984558.jpg?w=1200&ssl=1&quality=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2Fistock-1009984558.jpg%3Fitok%3DmaPDlUiL&q=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/img_5994.jpeg?w=1200&ssl=1&quality=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3Dj_zhIU3U&q=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
 
 標籤：砂拉越、GPS、砂拉越政党联盟、阿邦佐哈里
 
@@ -1302,9 +1344,9 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797172240-image.jpg%3Fitok%3D-wxZe4mH&q=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/12/istock-1009984558.jpg?w=1200&ssl=1&quality=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2Fistock-1009984558.jpg%3Fitok%3DmaPDlUiL&q=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/img_5994.jpeg?w=1200&ssl=1&quality=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3Dj_zhIU3U&q=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
 
 標籤：安华、Anwar Ibrahim、人民公正党、州选举、全国大选
 
@@ -1342,9 +1384,9 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797172240-image.jpg%3Fitok%3D-wxZe4mH&q=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/12/istock-1009984558.jpg?w=1200&ssl=1&quality=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2Fistock-1009984558.jpg%3Fitok%3DmaPDlUiL&q=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/img_5994.jpeg?w=1200&ssl=1&quality=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3Dj_zhIU3U&q=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
 
 標籤：军用直升机、坠毁、military helicopter、军人
 
@@ -1386,9 +1428,9 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797172240-image.jpg%3Fitok%3D-wxZe4mH&q=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/12/istock-1009984558.jpg?w=1200&ssl=1&quality=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2Fistock-1009984558.jpg%3Fitok%3DmaPDlUiL&q=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/img_5994.jpeg?w=1200&ssl=1&quality=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3Dj_zhIU3U&q=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
 
 標籤：非法赛车活动、illegal racing、柔佛州陆路交通局、JPJ
 
@@ -1418,9 +1460,9 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797172240-image.jpg%3Fitok%3D-wxZe4mH&q=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/12/istock-1009984558.jpg?w=1200&ssl=1&quality=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2Fistock-1009984558.jpg%3Fitok%3DmaPDlUiL&q=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/img_5994.jpeg?w=1200&ssl=1&quality=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3Dj_zhIU3U&q=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
 
 標籤：美国、United States、shooting、枪击案、中弹身亡
 
@@ -1450,9 +1492,9 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797172240-image.jpg%3Fitok%3D-wxZe4mH&q=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/12/istock-1009984558.jpg?w=1200&ssl=1&quality=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2Fistock-1009984558.jpg%3Fitok%3DmaPDlUiL&q=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/img_5994.jpeg?w=1200&ssl=1&quality=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3Dj_zhIU3U&q=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
 
 標籤：印度、India、煤矿场、爆炸、blast、coal mine
 
@@ -1478,9 +1520,9 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797172240-image.jpg%3Fitok%3D-wxZe4mH&q=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/12/istock-1009984558.jpg?w=1200&ssl=1&quality=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2Fistock-1009984558.jpg%3Fitok%3DmaPDlUiL&q=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/img_5994.jpeg?w=1200&ssl=1&quality=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3Dj_zhIU3U&q=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
 
 標籤：国防授权法案、特朗普、美国、United States、Donald Trump、伊朗、Iran
 
@@ -1544,9 +1586,9 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797172240-image.jpg%3Fitok%3D-wxZe4mH&q=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/12/istock-1009984558.jpg?w=1200&ssl=1&quality=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2Fistock-1009984558.jpg%3Fitok%3DmaPDlUiL&q=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/img_5994.jpeg?w=1200&ssl=1&quality=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3Dj_zhIU3U&q=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
 
 標籤：microsoft、微软、应用软件、故障、Airline
 
@@ -1592,9 +1634,9 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797172240-image.jpg%3Fitok%3D-wxZe4mH&q=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/12/istock-1009984558.jpg?w=1200&ssl=1&quality=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2Fistock-1009984558.jpg%3Fitok%3DmaPDlUiL&q=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/img_5994.jpeg?w=1200&ssl=1&quality=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3Dj_zhIU3U&q=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
 
 標籤：华裔厨师遇袭、Chinese chef subway murder、梁杰财、Jacky Liang Jie Cai、地铁袭击、Subway Attack
 
@@ -1640,9 +1682,9 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797172240-image.jpg%3Fitok%3D-wxZe4mH&q=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/12/istock-1009984558.jpg?w=1200&ssl=1&quality=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2Fistock-1009984558.jpg%3Fitok%3DmaPDlUiL&q=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/img_5994.jpeg?w=1200&ssl=1&quality=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3Dj_zhIU3U&q=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
 
 標籤：美国俄克拉荷马州、警员、胡椒喷雾、电击枪、集体辞职
 
@@ -1668,9 +1710,9 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797172240-image.jpg%3Fitok%3D-wxZe4mH&q=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/12/istock-1009984558.jpg?w=1200&ssl=1&quality=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2Fistock-1009984558.jpg%3Fitok%3DmaPDlUiL&q=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/img_5994.jpeg?w=1200&ssl=1&quality=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3Dj_zhIU3U&q=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
 
 標籤：美国、特朗普、普京、Putin、二十国集团峰会、G20 summit
 
@@ -1700,9 +1742,9 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797172240-image.jpg%3Fitok%3D-wxZe4mH&q=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/12/istock-1009984558.jpg?w=1200&ssl=1&quality=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2Fistock-1009984558.jpg%3Fitok%3DmaPDlUiL&q=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/img_5994.jpeg?w=1200&ssl=1&quality=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3Dj_zhIU3U&q=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
 
 標籤：Yair Lapid、Israel、以色列、拉皮德、卡萨地带、哈马斯、Hamas
 
@@ -1732,9 +1774,9 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797172240-image.jpg%3Fitok%3D-wxZe4mH&q=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/12/istock-1009984558.jpg?w=1200&ssl=1&quality=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2Fistock-1009984558.jpg%3Fitok%3DmaPDlUiL&q=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/img_5994.jpeg?w=1200&ssl=1&quality=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3Dj_zhIU3U&q=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
 
 標籤：中国、甘肃、地震、习近平、China、earthquake、Xi Jinping
 
@@ -1760,9 +1802,9 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797172240-image.jpg%3Fitok%3D-wxZe4mH&q=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/12/istock-1009984558.jpg?w=1200&ssl=1&quality=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2Fistock-1009984558.jpg%3Fitok%3DmaPDlUiL&q=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/img_5994.jpeg?w=1200&ssl=1&quality=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3Dj_zhIU3U&q=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
 
 標籤：中国、China、甘肃、地震、earthquake
 
@@ -1792,9 +1834,9 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797172240-image.jpg%3Fitok%3D-wxZe4mH&q=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/12/istock-1009984558.jpg?w=1200&ssl=1&quality=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2Fistock-1009984558.jpg%3Fitok%3DmaPDlUiL&q=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/img_5994.jpeg?w=1200&ssl=1&quality=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3Dj_zhIU3U&q=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
 
 標籤：中国、习近平、Xi Jinping、China、二十国集团峰会、欧洲
 
@@ -1824,9 +1866,9 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797172240-image.jpg%3Fitok%3D-wxZe4mH&q=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/12/istock-1009984558.jpg?w=1200&ssl=1&quality=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2Fistock-1009984558.jpg%3Fitok%3DmaPDlUiL&q=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/img_5994.jpeg?w=1200&ssl=1&quality=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3Dj_zhIU3U&q=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
 
 標籤：中国、甘肃、地震、China、earthquake
 
@@ -1856,9 +1898,9 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797172240-image.jpg%3Fitok%3D-wxZe4mH&q=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/12/istock-1009984558.jpg?w=1200&ssl=1&quality=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2Fistock-1009984558.jpg%3Fitok%3DmaPDlUiL&q=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/img_5994.jpeg?w=1200&ssl=1&quality=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3Dj_zhIU3U&q=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
 
 標籤：中国、习近平、美国、二十国集团峰会、China、Xi Jinping
 
@@ -1890,9 +1932,9 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797172240-image.jpg%3Fitok%3D-wxZe4mH&q=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/12/istock-1009984558.jpg?w=1200&ssl=1&quality=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2Fistock-1009984558.jpg%3Fitok%3DmaPDlUiL&q=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/img_5994.jpeg?w=1200&ssl=1&quality=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3Dj_zhIU3U&q=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
 
 標籤：诈骗、神佛、保平安、台湾桃园市、提控
 
@@ -1922,9 +1964,9 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797172240-image.jpg%3Fitok%3D-wxZe4mH&q=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/12/istock-1009984558.jpg?w=1200&ssl=1&quality=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2Fistock-1009984558.jpg%3Fitok%3DmaPDlUiL&q=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/img_5994.jpeg?w=1200&ssl=1&quality=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3Dj_zhIU3U&q=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
 
 標籤：中国南京市、防空警报、南京大屠杀、国家公祭仪式
 
@@ -2000,9 +2042,9 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797172240-image.jpg%3Fitok%3D-wxZe4mH&q=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/12/istock-1009984558.jpg?w=1200&ssl=1&quality=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2Fistock-1009984558.jpg%3Fitok%3DmaPDlUiL&q=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/img_5994.jpeg?w=1200&ssl=1&quality=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3Dj_zhIU3U&q=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
 
 標籤：霍启山、娜然、结婚、香港李家超、霍英东集团
 
@@ -2050,9 +2092,9 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797172240-image.jpg%3Fitok%3D-wxZe4mH&q=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/12/istock-1009984558.jpg?w=1200&ssl=1&quality=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2Fistock-1009984558.jpg%3Fitok%3DmaPDlUiL&q=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/img_5994.jpeg?w=1200&ssl=1&quality=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3Dj_zhIU3U&q=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
 
 標籤：power bank、中国民航局、充电宝、行动电源、3C认证
 
@@ -2092,9 +2134,9 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797172240-image.jpg%3Fitok%3D-wxZe4mH&q=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/12/istock-1009984558.jpg?w=1200&ssl=1&quality=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2Fistock-1009984558.jpg%3Fitok%3DmaPDlUiL&q=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/img_5994.jpeg?w=1200&ssl=1&quality=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3Dj_zhIU3U&q=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
 
 標籤：黄仁勋婚外情、黄仁勋、黄乐、Alice Huang、NVIDIA
 
@@ -2148,9 +2190,9 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797172240-image.jpg%3Fitok%3D-wxZe4mH&q=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/12/istock-1009984558.jpg?w=1200&ssl=1&quality=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2Fistock-1009984558.jpg%3Fitok%3DmaPDlUiL&q=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/img_5994.jpeg?w=1200&ssl=1&quality=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3Dj_zhIU3U&q=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
 
 標籤：新元、澳元、澳大利亚、SGD、AUD、Australia
 
@@ -2184,9 +2226,9 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F1797172240-image.jpg%3Fitok%3D-wxZe4mH&q=75" alt="现实版《天外奇迹》 3.6吨木屋飞上天空"></div><p align="center"><em>现实版《天外奇迹》 3.6吨木屋飞上天空</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/12/istock-1009984558.jpg?w=1200&ssl=1&quality=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F12%2Fistock-1009984558.jpg%3Fitok%3DmaPDlUiL&q=75" alt="Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用"></div><p align="center"><em>Meta旗下多个社媒疑故障 新马等多地用户反映无法正常使用</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/img_5994.jpeg?w=1200&ssl=1&quality=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3Dj_zhIU3U&q=75" alt="从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？"></div><p align="center"><em>从中美贸易到俄乌战争 特朗普住持的G20峰会有哪些看点？</em></p>
 
 標籤：华尔街股市
 

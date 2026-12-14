@@ -598,11 +598,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hMa_715hn0mPdmuIOvsiwo8XG8fCSmVKghKMP9LMzuzQ%2F311tauca.jpg.webp&q=75"></div>
 
-2026年12月14日星期一 09:50
+2026年12月10日星期四 21:16
 
-越南2026年国际防务展圆满闭幕 参观人数近70万人次
-
-为期4天的越南2026年国际防务展13日下午在河内嘉林机场闭幕。本届展会以“和平、友谊、合作、共同发展”为主题，吸引各国众多机构、企业和国际友人参展，广受民众关注，取得圆满成功。
+在海外传承弘扬民族文化过程中，越南语不仅是交流工具，更是连接海外越南人与祖国、维系世代情感的纽带。在中国台湾彰化师范大学语言中心任教的越南语讲师范氏玲正努力创新教学方法，使越南语成为在多元文化背景下成长的年轻一代的一种骄傲。
 
 標籤：解除IUU“黄牌”警告、IUU、海防市渔业、渔船数据标准化、渔船、'解除IUU“黄牌”警告、'
 
@@ -638,9 +636,11 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHSvO_L60TO1pjZOhXSDT3GMS_j-2Xks6SYirqQK0nSxfLWAYeOzhVx1UAYSnuaCFy1glJu3Cz4vGCg1oKOvzdEac0y2GzEfWRcERKZBcDGfVJsTfiotbdk4RdMbL4ymIb2bw0RC25o3IbdCzjsWHna%2Fvnanet-khanh-hoa-phat-trien-kinh-te-tu-nhan-dong-luc-moi-cua-kinh-te-dia-phuong-8166967jpg.jpg.webp&q=75"></div>
 
-2026年11月29日星期日 16:24
+2026年12月14日星期一 10:02
 
-年末时节，在宁平省各地桃花种植区，各桃花种植户正忙碌护花，采取各项技术措施，确保桃树长势良好，在2027年丁未春节期间如期开花。凭借丰富的种植经验和积极主动的精神，广大种植户期待迎来一个丰收年，满足市场需求，增加收入。
+同奈市近2万亿越盾的明兴工业区正式动工建设
+
+越共中央政治局委员、政府常务副总理范嘉足日前出席在同奈市明兴坊举行的明兴工业区开工仪式。该项目占地面积484.65公顷，总投资近2万亿越盾，由成方房地产投资股份公司担任投资方。
 
 標籤：第68号决议、经济增长、空间、私营经济、'第68号决议、私营经济'
 
@@ -714,11 +714,11 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtaoUNIPx5TnSG1C5-m9ok4_-MHfEMfeTWunV1t9K85N-e%2F1080.jpg.avif&q=75"></div>
 
-2026年06月01日星期一 22:21
+2026年05月13日星期三 10:56
 
-大群海豚现身广宁省盖旃岛近岸海域【视频】
+富国岛被誉为东南亚发展最快的海岛旅游目的地【视频】
 
-6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
+富国岛被誉为东南亚发展最快的热门旅游目的地。据泰国《Khaosod》报报道，得益于热带自然景观与现代旅游基础设施的结合，这座越南的"玉岛"正成为区域内引人注目的旅行地。
 
 標籤：基建、越南、联合国工业发展组织、可持续发展、'基建、可持续发展'
 
@@ -734,11 +734,11 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtamqqJqjXmt4dY13MdRlILpMonOYQBaKfZk5ODxk6Fa0s%2F1080.jpg.avif&q=75"></div>
 
-2026年12月11日星期五 14:51
+2026年06月01日星期一 22:21
 
-2027年亚太经合组织标志彰显越南发展愿景【视频】
+大群海豚现身广宁省盖旃岛近岸海域【视频】
 
-越南外交部近日公布了2027年亚太经济合作组织（APEC）越南年视觉识别系统的标志。该标志与“携手共创自强、创新与共同繁荣的新纪元”这一主题紧密相连。
+6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
 
 標籤：河内市、地区生产总值、增长、经济、'河内市、经济'
 
@@ -754,11 +754,11 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfF7MTR806Z5YnNKJMcfu161cJLrLgK8Q2RTTF7NtPgmk%2F1080.jpg.avif&q=75"></div>
 
-2026年12月11日星期五 14:51
+2026年06月01日星期一 22:21
 
-2027年亚太经合组织标志彰显越南发展愿景【视频】
+大群海豚现身广宁省盖旃岛近岸海域【视频】
 
-越南外交部近日公布了2027年亚太经济合作组织（APEC）越南年视觉识别系统的标志。该标志与“携手共创自强、创新与共同繁荣的新纪元”这一主题紧密相连。
+6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
 
 標籤：胡志明主席陵、胡志明主席遗容、游客、'胡志明主席陵、游客'
 
@@ -774,9 +774,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtahVAmmUfox-ZjK4X3YYU7aAB8oF4TP_u3NywBQe8F7Ci%2F1080.jpg.avif&q=75"></div>
 
-2026年11月17日星期二 23:16
+2026年11月12日星期四 11:43
 
-顺化古都遗迹保护中心近日表示，顺化市已出台三项遗迹参观门票优惠政策，分别面向乘坐新开通旅游交通线路、参加MICE旅游（会议、研讨会和展览活动）以及医疗旅游的游客，以进一步刺激旅游需求，促进旅游业发展。
+今年最后两个月，全国需接待约550万至750万人次国际游客，月均约275万至375万人次，明显高于今年前10个月195万人次的月均水平。这一目标能否实现，很大程度上取决于各地为完成政府下达的指标所作出的努力。
 
 標籤：越南、亚洲、旅游、回访、'越南、回访'
 
@@ -1022,11 +1022,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULBCw_V0Otgf60VSmYUNBaD86kl8oG69pZRPYn6QLoLBK5nnvDd5GOIp4Bzfh0_U4lLbEPD7YE2EM3tdPeFIwEw5NtVXEO4ufmC09EjvJZplbEAehhcZ3-7MZfKb8AKi-dYsglQPrULzJtC7nEzmLx5%2Fvnanet-potal-le-don-tong-bi-thu-chu-tich-nuoc-to-lam-va-phu-nhan-tham-chinh-thuc-nhat-ban.jpg.webp&q=75"></div>
 
-2026年06月04日星期四 20:14
+2026年12月08日星期二 09:33
 
-越共中央总书记、国家主席苏林：致力于生态文明、绿色越南与和平、可持续的海洋
-
-值此世界环境日（5月5日）和世界海洋日（6月8日）之际，越共中央总书记、国家主席苏林已发表了题为“致力于生态文明、绿色越南与和平、可持续的海洋”的署名文章。《人民报》社谨向读者介绍文章全文。
+值此捷克共和国总理安德烈·巴比什对越南进行正式访问之际，双方就访问成果发表了联合声明。
 
 標籤：越南与日本、越日、共同愿景声明、'越南与日本、共同愿景声明'
 

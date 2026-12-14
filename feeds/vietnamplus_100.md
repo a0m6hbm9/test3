@@ -1736,7 +1736,7 @@
 
 越南文化、体育与旅游部设定目标：到2027年，文化产业增加值增速达到12%及以上；旅游业接待国际游客2800万至2900万人次，其中国内游客1.55亿人次；旅游总收入突破1230万亿越盾。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk5aOhwcc-YxexEJHTLtYroEtnLqMlXOt3nCJxwap00DiW0yjEfWlS154b2-EO71sXCQpBn6zaaGqmxQXQlimiNrSHccrq6vRJ_28eT_fz6UkCwHRMxqqq5erfuIip9vZptD8MBYza-D4PtEr-LFxPY4/vnanet_potal-quang-tri-tour-kham-pha-du-lich-mao-hiem-hang-son-doong-hut-khach-8468898.jpg.avif?w=800&ssl=1&quality=75" alt="韩松洞内部广阔的空间。图：越通社"></div><p align="center"><em>韩松洞内部广阔的空间。图：越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk5aOhwcc-YxexEJHTLtYroEtnLqMlXOt3nCJxwap00DiW0yjEfWlS154b2-EO71sXCQpBn6zaaGqmxQXQlimiNrSHccrq6vRJ_28eT_fz6UkCwHRMxqqq5erfuIip9vZptD8MBYza-D4PtEr-LFxPY4%2Fvnanet_potal-quang-tri-tour-kham-pha-du-lich-mao-hiem-hang-son-doong-hut-khach-8468898.jpg.avif&q=75" alt="韩松洞内部广阔的空间。图：越通社"></div><p align="center"><em>韩松洞内部广阔的空间。图：越通社</em></p>
 
 12月4日，Oxalis Adventure探险旅游有限责任公司总经理阮洲亚透露，广治省人民委员会已批准该公司试运营“探索韩松洞奇观”旅游线路，行程为洞内2天1夜。新线路拟于2027年1月起全年运营，每年接待游客约1000人次，有望丰富当地旅游产品供给、稳定居民就业，并为2027年国家旅游年增添亮点。
 

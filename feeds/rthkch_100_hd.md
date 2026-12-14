@@ -1,3 +1,17 @@
+### 許正宇：香港從功能提升與金融＋戰略轉變成通往內地最理想門戶
+
+*2026-12-14 13:58*
+
+許正宇：香港從功能提升與金融＋戰略轉變成通往內地最理想門戶
+
+2026-12-14 HKT 13:58
+
+財經事務及庫務局局長許正宇表示，香港憑藉「一國兩制」下兼具普通法制度、簡單低稅制及聯通內地的優勢，成為歐洲以至全球市場通往亞洲及內地最理想的門戶。這份國際認同建基於「功能提升」與「金融＋」兩大戰略轉變。 許正宇在一個論壇上發表視象主題演講，從3個宏觀維度闡述政府政策布局及最近實踐。在大宗商品生態圈方面，以黃金為切入點並拓展有色金屬，推動人民幣定價結算。他重申，政府目標在2028年前擴大黃金倉儲至逾2000公噸、明年首季正式啟用黃金中央清算及結算系統，以及爭取明年聯動指定銀行推行代幣化倉單融資試點。 在人民幣國際化方面，許正宇提到， 目前全球約四分之三離岸人民幣支付經由香港處理，金管局人民幣業務資金安排額度已擴展至5000億元人民幣、貸款年期延至3年、完善離岸利率曲線等。當局並積極推動更多在港外資銀行直接加入人民幣跨境支付系統，令香港的人民幣樞紐功能輻射至東盟、中東、歐洲以至拉美市場。 他又提到，香港連續8年穩居亞洲綠色及可持續債券發行首位，政府正推動大型公眾責任實體在2028年前全面採用ISSB準則。 編輯：宋家樑
+
+> 原文出處：[許正宇：香港從功能提升與金融＋戰略轉變成通往內地最理想門戶](https://news.rthk.hk/rthk/ch/component/k2/1881452-20261214.htm)｜授權：版權屬香港電台（RTHK）所有及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Meta旗下多個平台疑故障　WhatsApp等無法傳送媒體檔
 
 *2026-12-14 13:30*
@@ -5,6 +19,14 @@
 Meta旗下多個平台疑故障 WhatsApp等無法傳送媒體檔
 
 2026-12-14 HKT 13:30
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881450_1_20261214141441.jpg&q=75" alt="Threads無法上載相片或不停重複同一內容等。"></div>
+
+Threads無法上載相片或不停重複同一內容等。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881450_2_20261214141441.jpg&q=75" alt="名用戶表示，在WhatsApp無法上載及傳送相片、錄音等媒體檔案。"></div>
+
+名用戶表示，在WhatsApp無法上載及傳送相片、錄音等媒體檔案。
 
 Meta旗下多個平台包括WhatsApp、Instagram、Threads、Facebook 懷疑出現故障。 多名用戶表示，在WhatsApp無法上載及傳送相片、錄音等媒體檔案，但仍能傳送文字；Instagram 無法更新限時動態；Threads無法上載相片或不停重複同一內容等。 香港資訊科技商會榮譽會長方保僑表示，初步相信屬於平台系統層面故障，並非個別用戶帳戶出現問題。他說，大型科技平台旗下多個服務共用同一套底層架構，包括登入驗證、伺服器及網絡系統，一旦其中一個環節出現問題，便容易令多個平台同時受影響。市民如遇到相關情況，無須急於多次更改密碼或刪除應用程式，可先耐心等候平台修復，留意官方公布。 編輯：譚佩貞
 
@@ -736,7 +758,7 @@ Meta旗下多個平台包括WhatsApp、Instagram、Threads、Facebook 懷疑出�
 
 2026-12-14 HKT 08:12
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881405_1_20261214081217.jpg?w=1200&ssl=1&quality=75" alt="首爾綜合指數較早時報5172點，升108點，升2.13%。（法新社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881405_1_20261214081217.jpg&q=75" alt="首爾綜合指數較早時報5172點，升108點，升2.13%。（法新社資料圖片）"></div>
 
 首爾綜合指數較早時報5172點，升108點，升2.13%。（法新社資料圖片）
 
@@ -806,7 +828,7 @@ Meta旗下多個平台包括WhatsApp、Instagram、Threads、Facebook 懷疑出�
 
 2026-12-14 HKT 07:22
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881398_1_20261214092523.jpg?w=1200&ssl=1&quality=75" alt="習近平晤歐洲理事會主席科斯塔和歐盟委員會主席馮德萊恩。（新華社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881398_1_20261214092523.jpg&q=75" alt="習近平晤歐洲理事會主席科斯塔和歐盟委員會主席馮德萊恩。（新華社資料圖片）"></div>
 
 習近平晤歐洲理事會主席科斯塔和歐盟委員會主席馮德萊恩。（新華社資料圖片）
 
@@ -876,7 +898,7 @@ Meta旗下多個平台包括WhatsApp、Instagram、Threads、Facebook 懷疑出�
 
 2026-12-14 HKT 05:36
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881388_1_20261214053658.jpg?w=1200&ssl=1&quality=75" alt="甘肅白銀市會寧縣5.8級地震"></div><p align="center"><em>甘肅白銀市會寧縣5.8級地震</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881388_1_20261214053658.jpg&q=75" alt="甘肅白銀市會寧縣5.8級地震"></div><p align="center"><em>甘肅白銀市會寧縣5.8級地震</em></p>
 
 甘肅白銀市會寧縣發生5.8級地震，暫時未有傷亡或損毀報告。中國地震局啟動四級應急響應。 地震在清晨5時13分發生，震央距離會寧縣31公里，震源深度10公里。央視新聞報道，甘肅白銀、蘭州、定西等地民眾表示，有較強震感。 報道又說，震央周邊200公里內，近五年發生28次3級以上地震，最大是今次。 編輯：許敬軒
 
@@ -940,7 +962,7 @@ Meta旗下多個平台包括WhatsApp、Instagram、Threads、Facebook 懷疑出�
 
 2026-12-14 HKT 03:26
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881384_1_20261214032626.jpg?w=1200&ssl=1&quality=75" alt="哥倫比亞東北部無人機襲擊 六名軍人死亡"></div><p align="center"><em>哥倫比亞東北部無人機襲擊 六名軍人死亡</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881384_1_20261214032626.jpg&q=75" alt="哥倫比亞東北部無人機襲擊 六名軍人死亡"></div><p align="center"><em>哥倫比亞東北部無人機襲擊 六名軍人死亡</em></p>
 
 哥倫比亞東北部北桑坦德省阿夫雷戈市發生無人機襲擊事件，造成軍人六死四傷。 軍方發表聲明譴責襲擊，指受傷的軍人已被送院救治，軍方正採取措施保障當地安全。 新華社報道，阿夫雷戈市所在的卡塔通博地區，非法武裝活動頻繁，目前未有組織承認責任。 編輯：許敬軒
 
@@ -1010,7 +1032,7 @@ Meta旗下多個平台包括WhatsApp、Instagram、Threads、Facebook 懷疑出�
 
 2026-12-14 HKT 01:17
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881380_1_20261214011733.jpg?w=1200&ssl=1&quality=75" alt="馮德萊恩在社交平台發文說，歐洲準備好重塑歐盟與以色列的關係。（路透社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881380_1_20261214011733.jpg&q=75" alt="馮德萊恩在社交平台發文說，歐洲準備好重塑歐盟與以色列的關係。（路透社資料圖片）"></div>
 
 馮德萊恩在社交平台發文說，歐洲準備好重塑歐盟與以色列的關係。（路透社資料圖片）
 
@@ -1078,7 +1100,7 @@ Meta旗下多個平台包括WhatsApp、Instagram、Threads、Facebook 懷疑出�
 
 2026-12-13 HKT 23:41
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881376_1_20261213235504.jpg?w=1200&ssl=1&quality=75" alt="馬會表示，跑馬地及沙田馬場共吸引近4萬7000名馬迷入場。(馬會提供)"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881376_1_20261213235504.jpg&q=75" alt="馬會表示，跑馬地及沙田馬場共吸引近4萬7000名馬迷入場。(馬會提供)"></div>
 
 馬會表示，跑馬地及沙田馬場共吸引近4萬7000名馬迷入場。(馬會提供)
 
@@ -1114,7 +1136,7 @@ Meta旗下多個平台包括WhatsApp、Instagram、Threads、Facebook 懷疑出�
 
 2026-12-13 HKT 22:33
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881374_1_20261213230343.jpg?w=1200&ssl=1&quality=75" alt="康文署表示，涉事外判服務承辦商員工未有按合約訂明服務要求，履行報告異常情況責任，署方已要求承辦商即時撤換該員工。（陳裕行攝）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881374_1_20261213230343.jpg&q=75" alt="康文署表示，涉事外判服務承辦商員工未有按合約訂明服務要求，履行報告異常情況責任，署方已要求承辦商即時撤換該員工。（陳裕行攝）"></div>
 
 康文署表示，涉事外判服務承辦商員工未有按合約訂明服務要求，履行報告異常情況責任，署方已要求承辦商即時撤換該員工。（陳裕行攝）
 
@@ -1150,7 +1172,7 @@ Meta旗下多個平台包括WhatsApp、Instagram、Threads、Facebook 懷疑出�
 
 2026-12-13 HKT 21:18
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881372_1_20261213213356.jpg?w=1200&ssl=1&quality=75" alt="警方初步調查相信，意外中死亡的58歲工人，事發時在深約5米的深坑內鋪設物料時懷疑暈倒。（陳裕行攝）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881372_1_20261213213356.jpg&q=75" alt="警方初步調查相信，意外中死亡的58歲工人，事發時在深約5米的深坑內鋪設物料時懷疑暈倒。（陳裕行攝）"></div>
 
 警方初步調查相信，意外中死亡的58歲工人，事發時在深約5米的深坑內鋪設物料時懷疑暈倒。（陳裕行攝）
 
@@ -1168,7 +1190,7 @@ Meta旗下多個平台包括WhatsApp、Instagram、Threads、Facebook 懷疑出�
 
 2026-12-13 HKT 21:11
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881371_1_20261213213440.jpg?w=1200&ssl=1&quality=75" alt="數以千計民眾在當地星期六於美國多處參與集會、遊行或燭光活動悼念梁傑財。（路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881371_1_20261213213440.jpg&q=75" alt="數以千計民眾在當地星期六於美國多處參與集會、遊行或燭光活動悼念梁傑財。（路透社）"></div>
 
 數以千計民眾在當地星期六於美國多處參與集會、遊行或燭光活動悼念梁傑財。（路透社）
 
@@ -1186,7 +1208,7 @@ Meta旗下多個平台包括WhatsApp、Instagram、Threads、Facebook 懷疑出�
 
 2026-12-13 HKT 20:36
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881368_1_20261213213340.jpg?w=1200&ssl=1&quality=75" alt="聲明說3艘運油輪經過霍爾木茲海峽「未經許可的航線」時觸雷爆炸。（路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881368_1_20261213213340.jpg&q=75" alt="聲明說3艘運油輪經過霍爾木茲海峽「未經許可的航線」時觸雷爆炸。（路透社）"></div>
 
 聲明說3艘運油輪經過霍爾木茲海峽「未經許可的航線」時觸雷爆炸。（路透社）
 
@@ -1204,7 +1226,7 @@ Meta旗下多個平台包括WhatsApp、Instagram、Threads、Facebook 懷疑出�
 
 2026-12-13 HKT 20:10
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881367_1_20261213202222.jpg?w=1200&ssl=1&quality=75" alt="食環署人員巡查柴灣區內的食物業處所。（政府新聞處）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881367_1_20261213202222.jpg&q=75" alt="食環署人員巡查柴灣區內的食物業處所。（政府新聞處）"></div>
 
 食環署人員巡查柴灣區內的食物業處所。（政府新聞處）
 
@@ -1248,7 +1270,7 @@ Meta旗下多個平台包括WhatsApp、Instagram、Threads、Facebook 懷疑出�
 
 2026-12-13 HKT 19:10
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881365_1_20261213201955.jpg?w=1200&ssl=1&quality=75" alt="消防處表示，到場後曾使用氣體探測器檢測，未有發現有害氣體洩漏。（彭冠中攝）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881365_1_20261213201955.jpg&q=75" alt="消防處表示，到場後曾使用氣體探測器檢測，未有發現有害氣體洩漏。（彭冠中攝）"></div>
 
 消防處表示，到場後曾使用氣體探測器檢測，未有發現有害氣體洩漏。（彭冠中攝）
 
@@ -1266,7 +1288,7 @@ Meta旗下多個平台包括WhatsApp、Instagram、Threads、Facebook 懷疑出�
 
 2026-12-13 HKT 19:09
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881364_1_20261213201405.jpg&q=75" alt="食環署表示，本月下旬將全面推展打擊網購包裹阻街執法計劃。（食環署社交專頁）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881364_1_20261213201405.jpg&q=75" alt="食環署表示，本月下旬將全面推展打擊網購包裹阻街執法計劃。（食環署社交專頁）"></div>
 
 食環署表示，本月下旬將全面推展打擊網購包裹阻街執法計劃。（食環署社交專頁）
 
@@ -1288,7 +1310,7 @@ Meta旗下多個平台包括WhatsApp、Instagram、Threads、Facebook 懷疑出�
 
 2026-12-13 HKT 18:57
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881363_1_20261213195144.jpg?w=1200&ssl=1&quality=75" alt="香港社區組織協會宣布撥款近50萬元，推出「過渡性房屋節能津貼計劃」。（伍思平攝）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881363_1_20261213195144.jpg&q=75" alt="香港社區組織協會宣布撥款近50萬元，推出「過渡性房屋節能津貼計劃」。（伍思平攝）"></div>
 
 香港社區組織協會宣布撥款近50萬元，推出「過渡性房屋節能津貼計劃」。（伍思平攝）
 
@@ -1320,7 +1342,7 @@ Meta旗下多個平台包括WhatsApp、Instagram、Threads、Facebook 懷疑出�
 
 2026-12-13 HKT 18:00
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881359_1_20261213180840.jpg?w=1200&ssl=1&quality=75" alt="吳傑莊相信新一份預算案其中主軸，將投放更多資源於創科發展、提升人工智能技術應用等。（港台圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881359_1_20261213180840.jpg&q=75" alt="吳傑莊相信新一份預算案其中主軸，將投放更多資源於創科發展、提升人工智能技術應用等。（港台圖片）"></div>
 
 吳傑莊相信新一份預算案其中主軸，將投放更多資源於創科發展、提升人工智能技術應用等。（港台圖片）
 
@@ -1338,7 +1360,7 @@ Meta旗下多個平台包括WhatsApp、Instagram、Threads、Facebook 懷疑出�
 
 2026-12-13 HKT 17:27
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881358_2_20261213180551.jpg&q=75" alt="涉案的10部車已被扣留於九龍灣車輛扣留中心作進一步檢驗。（警方提供）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881358_2_20261213180551.jpg&q=75" alt="涉案的10部車已被扣留於九龍灣車輛扣留中心作進一步檢驗。（警方提供）"></div>
 
 涉案的10部車已被扣留於九龍灣車輛扣留中心作進一步檢驗。（警方提供）
 
@@ -1356,7 +1378,7 @@ Meta旗下多個平台包括WhatsApp、Instagram、Threads、Facebook 懷疑出�
 
 2026-12-13 HKT 17:02
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881357_1_20261213165319.jpg?w=1200&ssl=1&quality=75" alt="居民返回寓所點算損毀情況。（路透社）"></div><p align="center"><em>居民返回寓所點算損毀情況。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881357_1_20261213165319.jpg&q=75" alt="居民返回寓所點算損毀情況。（路透社）"></div><p align="center"><em>居民返回寓所點算損毀情況。（路透社）</em></p>
 
 塞爾維亞全國哀悼三日，悼念首都貝爾格萊德郊區巴里奇炸藥廠爆炸的死難者。 爆炸造成最少11人死亡，超過1700人受傷。看守政府總理馬楚特在政府緊急會議後表示，爆炸造成嚴重財產損失，大量房屋受損，妥善安置受災居民是當局下階段工作重點之一，國家應急指揮部將制定具體方案，為災民提供食物、衣物和住所。 不少住在涉事炸藥廠附近的居民，返回住所清理，視察房屋損毀情況。大批民眾在捐血中心外排隊，準備捐血協助傷者。 目前未清楚爆炸原因，檢察部門已介入調查。看守國防部長加希奇早前說，他未能排除工廠被人為破壞的可能性。中國駐塞爾維亞大使館證實，鄰近兩間中資企業的20多名中方員工受傷。 編輯：羅宇光
 
@@ -1418,7 +1440,7 @@ Meta旗下多個平台包括WhatsApp、Instagram、Threads、Facebook 懷疑出�
 
 2026-12-13 HKT 15:38
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881351_1_20261213162114.jpg?w=1200&ssl=1&quality=75" alt="孫東說，黎家盈現時正進行隔離醫學檢查及健康恢復。（孫東網誌）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881351_1_20261213162114.jpg&q=75" alt="孫東說，黎家盈現時正進行隔離醫學檢查及健康恢復。（孫東網誌）"></div>
 
 孫東說，黎家盈現時正進行隔離醫學檢查及健康恢復。（孫東網誌）
 
@@ -1436,7 +1458,7 @@ Meta旗下多個平台包括WhatsApp、Instagram、Threads、Facebook 懷疑出�
 
 2026-12-13 HKT 15:30
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881350_1_20261213161940.jpg?w=1200&ssl=1&quality=75" alt="海關檢獲的懷疑受管制屬瀕危物種的活龜。（政府新聞處）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881350_1_20261213161940.jpg&q=75" alt="海關檢獲的懷疑受管制屬瀕危物種的活龜。（政府新聞處）"></div>
 
 海關檢獲的懷疑受管制屬瀕危物種的活龜。（政府新聞處）
 
@@ -1454,7 +1476,7 @@ Meta旗下多個平台包括WhatsApp、Instagram、Threads、Facebook 懷疑出�
 
 2026-12-13 HKT 14:57
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881348_1_20261213161704.jpg?w=1200&ssl=1&quality=75" alt="卡尼與莫迪宣布兩國已完成《全面經濟伙伴關係協定》談判。（路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881348_1_20261213161704.jpg&q=75" alt="卡尼與莫迪宣布兩國已完成《全面經濟伙伴關係協定》談判。（路透社）"></div>
 
 卡尼與莫迪宣布兩國已完成《全面經濟伙伴關係協定》談判。（路透社）
 
@@ -1472,7 +1494,7 @@ Meta旗下多個平台包括WhatsApp、Instagram、Threads、Facebook 懷疑出�
 
 2026-12-13 HKT 14:55
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881347_1_20261213150054.jpg?w=1200&ssl=1&quality=75" alt="消防派出12輛消防車、8輛救護車及一輛救護電單車，85名人員到場拯救。（陳裕行攝）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881347_1_20261213150054.jpg&q=75" alt="消防派出12輛消防車、8輛救護車及一輛救護電單車，85名人員到場拯救。（陳裕行攝）"></div>
 
 消防派出12輛消防車、8輛救護車及一輛救護電單車，85名人員到場拯救。（陳裕行攝）
 
@@ -1490,7 +1512,7 @@ Meta旗下多個平台包括WhatsApp、Instagram、Threads、Facebook 懷疑出�
 
 2026-12-13 HKT 14:51
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881346_1_20261213151418.jpg?w=1200&ssl=1&quality=75" alt="特朗普表示普京將以視像方式，出席在美國舉行的二十國集團領導人峰會。（法新社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881346_1_20261213151418.jpg&q=75" alt="特朗普表示普京將以視像方式，出席在美國舉行的二十國集團領導人峰會。（法新社資料圖片）"></div>
 
 特朗普表示普京將以視像方式，出席在美國舉行的二十國集團領導人峰會。（法新社資料圖片）
 
@@ -1508,7 +1530,7 @@ Meta旗下多個平台包括WhatsApp、Instagram、Threads、Facebook 懷疑出�
 
 2026-12-13 HKT 14:44
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881345_1_20261213151343.jpg?w=1200&ssl=1&quality=75" alt="特朗普簽署短期撥款法案，避免聯邦政府停擺。（法新社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881345_1_20261213151343.jpg&q=75" alt="特朗普簽署短期撥款法案，避免聯邦政府停擺。（法新社資料圖片）"></div>
 
 特朗普簽署短期撥款法案，避免聯邦政府停擺。（法新社資料圖片）
 
@@ -1526,7 +1548,7 @@ Meta旗下多個平台包括WhatsApp、Instagram、Threads、Facebook 懷疑出�
 
 2026-12-13 HKT 14:30
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881344_1_20261213145842.jpg?w=1200&ssl=1&quality=75" alt="謝鋒指中美元首將在邁阿密書寫兩國交往的又一時代新篇。（新華社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881344_1_20261213145842.jpg&q=75" alt="謝鋒指中美元首將在邁阿密書寫兩國交往的又一時代新篇。（新華社資料圖片）"></div>
 
 謝鋒指中美元首將在邁阿密書寫兩國交往的又一時代新篇。（新華社資料圖片）
 
@@ -1542,7 +1564,7 @@ Meta旗下多個平台包括WhatsApp、Instagram、Threads、Facebook 懷疑出�
 
 2026-12-13 HKT 13:52
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881342_1_20261213135221.jpg?w=1200&ssl=1&quality=75" alt="港鐵表示，荃灣綫列車服務逐步回復正常。（港台圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881342_1_20261213135221.jpg&q=75" alt="港鐵表示，荃灣綫列車服務逐步回復正常。（港台圖片）"></div>
 
 港鐵表示，荃灣綫列車服務逐步回復正常。（港台圖片）
 
@@ -1560,7 +1582,7 @@ Meta旗下多個平台包括WhatsApp、Instagram、Threads、Facebook 懷疑出�
 
 2026-12-13 HKT 13:01
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881341_1_20261213130107.jpg?w=1200&ssl=1&quality=75" alt="菲律賓發生運鈔車劫案 損失相當於300多萬美元現金"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881341_1_20261213130107.jpg&q=75" alt="菲律賓發生運鈔車劫案 損失相當於300多萬美元現金"></div>
 
 菲律賓發生運鈔車劫案，7名武裝人員劫持運鈔車，搶走約2億菲律賓比索，相當於約312萬美元現金。 當地傳媒報道，事發在上星期四，運鈔車屬於甲米地省一間保安運輸公司。初步調查顯示，運鈔工作人員在押運途中將車停在一個商場旁邊，隨後食晚飯，返回車輛時被不明身份武裝人員劫持。劫匪在搶走現金後，釋放運鈔車工作人員。 報道引述菲律賓警方消息說，當地警方透過沿途監控片段，調查疑犯身份並展開追捕。 編輯：方潤南
 
@@ -1576,7 +1598,7 @@ Meta旗下多個平台包括WhatsApp、Instagram、Threads、Facebook 懷疑出�
 
 2026-12-13 HKT 12:55
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881340_1_20261213125755.jpg?w=1200&ssl=1&quality=75" alt="港鐵呼籲乘客考慮使用港鐵其他綫路或其他交通工具，並為行程預留充裕時間。（港台圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881340_1_20261213125755.jpg&q=75" alt="港鐵呼籲乘客考慮使用港鐵其他綫路或其他交通工具，並為行程預留充裕時間。（港台圖片）"></div>
 
 港鐵呼籲乘客考慮使用港鐵其他綫路或其他交通工具，並為行程預留充裕時間。（港台圖片）
 
@@ -1594,7 +1616,7 @@ Meta旗下多個平台包括WhatsApp、Instagram、Threads、Facebook 懷疑出�
 
 2026-12-13 HKT 12:48
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881339_1_20261213162009.jpg?w=1200&ssl=1&quality=75" alt="陳茂波在預算案宣傳片段指出，「創新，令日常生活變得更好」。（預算案宣傳片段截圖）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881339_1_20261213162009.jpg&q=75" alt="陳茂波在預算案宣傳片段指出，「創新，令日常生活變得更好」。（預算案宣傳片段截圖）"></div>
 
 陳茂波在預算案宣傳片段指出，「創新，令日常生活變得更好」。（預算案宣傳片段截圖）
 
@@ -1610,7 +1632,7 @@ Meta旗下多個平台包括WhatsApp、Instagram、Threads、Facebook 懷疑出�
 
 2026-12-13 HKT 12:43
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881338_1_20261213124357.jpg?w=1200&ssl=1&quality=75" alt="兩名工人懷疑墮坑，其後被救出。（陳裕行攝）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881338_1_20261213124357.jpg&q=75" alt="兩名工人懷疑墮坑，其後被救出。（陳裕行攝）"></div>
 
 兩名工人懷疑墮坑，其後被救出。（陳裕行攝）
 
@@ -1628,7 +1650,7 @@ Meta旗下多個平台包括WhatsApp、Instagram、Threads、Facebook 懷疑出�
 
 2026-12-13 HKT 12:08
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881337_1_20261213122029.jpg?w=1200&ssl=1&quality=75" alt="《財政預算案》將於明年2月24日發表，公眾諮詢今天正式展開。（《財政預算案》宣傳片段截圖）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881337_1_20261213122029.jpg&q=75" alt="《財政預算案》將於明年2月24日發表，公眾諮詢今天正式展開。（《財政預算案》宣傳片段截圖）"></div>
 
 《財政預算案》將於明年2月24日發表，公眾諮詢今天正式展開。（《財政預算案》宣傳片段截圖）
 
@@ -1660,7 +1682,7 @@ Meta旗下多個平台包括WhatsApp、Instagram、Threads、Facebook 懷疑出�
 
 2026-12-13 HKT 11:33
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881333_1_20261213113335.jpg?w=1200&ssl=1&quality=75" alt="李家超今早出席南京大屠殺死難者國家公祭日的儀式。（李家超社交專頁）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881333_1_20261213113335.jpg&q=75" alt="李家超今早出席南京大屠殺死難者國家公祭日的儀式。（李家超社交專頁）"></div>
 
 李家超今早出席南京大屠殺死難者國家公祭日的儀式。（李家超社交專頁）
 
@@ -1678,7 +1700,7 @@ Meta旗下多個平台包括WhatsApp、Instagram、Threads、Facebook 懷疑出�
 
 2026-12-13 HKT 11:19
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881330_1_20261213112039.jpg?w=1200&ssl=1&quality=75" alt="其中一人已被救出，由擔架送上救護車，送院時清醒。（彭冠中攝）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881330_1_20261213112039.jpg&q=75" alt="其中一人已被救出，由擔架送上救護車，送院時清醒。（彭冠中攝）"></div>
 
 其中一人已被救出，由擔架送上救護車，送院時清醒。（彭冠中攝）
 
@@ -1696,7 +1718,7 @@ Meta旗下多個平台包括WhatsApp、Instagram、Threads、Facebook 懷疑出�
 
 2026-12-13 HKT 10:50
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881329_1_20261213105133.jpg?w=1200&ssl=1&quality=75" alt="院方目標在醫院運作的第二個年度，啟用93張有關病床。（港台圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881329_1_20261213105133.jpg&q=75" alt="院方目標在醫院運作的第二個年度，啟用93張有關病床。（港台圖片）"></div>
 
 院方目標在醫院運作的第二個年度，啟用93張有關病床。（港台圖片）
 
@@ -1714,7 +1736,7 @@ Meta旗下多個平台包括WhatsApp、Instagram、Threads、Facebook 懷疑出�
 
 2026-12-13 HKT 10:43
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881328_1_20261213104348.jpg?w=1200&ssl=1&quality=75" alt="孫東指，現時進駐園區的企業機構有部分來自內地，但也充滿國際化元素。（港台圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881328_1_20261213104348.jpg&q=75" alt="孫東指，現時進駐園區的企業機構有部分來自內地，但也充滿國際化元素。（港台圖片）"></div>
 
 孫東指，現時進駐園區的企業機構有部分來自內地，但也充滿國際化元素。（港台圖片）
 
@@ -1732,7 +1754,7 @@ Meta旗下多個平台包括WhatsApp、Instagram、Threads、Facebook 懷疑出�
 
 2026-12-13 HKT 10:31
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881327_1_20261213103905.jpg?w=1200&ssl=1&quality=75" alt="習近平早上乘坐專機，到美國邁阿密，出席二十國集團領導人峰會。（新華社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881327_1_20261213103905.jpg&q=75" alt="習近平早上乘坐專機，到美國邁阿密，出席二十國集團領導人峰會。（新華社資料圖片）"></div>
 
 習近平早上乘坐專機，到美國邁阿密，出席二十國集團領導人峰會。（新華社資料圖片）
 
@@ -1776,7 +1798,7 @@ Meta旗下多個平台包括WhatsApp、Instagram、Threads、Facebook 懷疑出�
 
 2026-12-13 HKT 09:50
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881324_1_20261213095007.jpg?w=1200&ssl=1&quality=75" alt="黃色暴雨警告信號生效"></div><p align="center"><em>黃色暴雨警告信號生效</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881324_1_20261213095007.jpg&q=75" alt="黃色暴雨警告信號生效"></div><p align="center"><em>黃色暴雨警告信號生效</em></p>
 
 天文台在早上9時50分發出黃色暴雨警告信號。 編輯：方潤南
 
@@ -1792,7 +1814,7 @@ Meta旗下多個平台包括WhatsApp、Instagram、Threads、Facebook 懷疑出�
 
 2026-12-13 HKT 09:47
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881323_1_20261213094718.jpg?w=1200&ssl=1&quality=75" alt="加拿大總理卡尼會見到訪的印度總理莫迪。（路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881323_1_20261213094718.jpg&q=75" alt="加拿大總理卡尼會見到訪的印度總理莫迪。（路透社）"></div>
 
 加拿大總理卡尼會見到訪的印度總理莫迪。（路透社）
 
@@ -1810,7 +1832,7 @@ Meta旗下多個平台包括WhatsApp、Instagram、Threads、Facebook 懷疑出�
 
 2026-12-13 HKT 09:44
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881322_4_20261213101520.jpg?w=1200&ssl=1&quality=75" alt="長沙灣道一個地盤發生工業意外，救護人員正在場拯救。（彭冠中攝）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881322_4_20261213101520.jpg&q=75" alt="長沙灣道一個地盤發生工業意外，救護人員正在場拯救。（彭冠中攝）"></div>
 
 長沙灣道一個地盤發生工業意外，救護人員正在場拯救。（彭冠中攝）
 
@@ -1826,7 +1848,7 @@ Meta旗下多個平台包括WhatsApp、Instagram、Threads、Facebook 懷疑出�
 
 2026-12-13 HKT 09:38
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881321_1_20261213093804.jpg?w=1200&ssl=1&quality=75" alt="天文台：短期內香港廣泛地區受大雨影響"></div><p align="center"><em>天文台：短期內香港廣泛地區受大雨影響</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881321_1_20261213093804.jpg&q=75" alt="天文台：短期內香港廣泛地區受大雨影響"></div><p align="center"><em>天文台：短期內香港廣泛地區受大雨影響</em></p>
 
 天文台表示，短期內香港廣泛地區受大雨影響，提醒市民提高警覺。 編輯：任順熙
 
@@ -1842,24 +1864,10 @@ Meta旗下多個平台包括WhatsApp、Instagram、Threads、Facebook 懷疑出�
 
 2026-12-13 HKT 08:54
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881319_2_20261213085606.jpg?w=1200&ssl=1&quality=75" alt="紀念館舉行升國旗和下半旗儀式。（央視新聞）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881319_2_20261213085606.jpg&q=75" alt="紀念館舉行升國旗和下半旗儀式。（央視新聞）"></div>
 
 紀念館舉行升國旗和下半旗儀式。（央視新聞）
 
 南京早上舉行南京大屠殺死難者國家公祭儀式。 上午8時，侵華日軍南京大屠殺遇難同胞紀念館舉行升國旗和下半旗儀式。 公祭上午10時在紀念館集會廣場舉行。 編輯：方潤南
 
 > 原文出處：[侵華日軍南京大屠殺遇難同胞紀念館舉行升國旗和下半旗儀式](https://news.rthk.hk/rthk/ch/component/k2/1881319-20261213.htm)｜授權：版權屬香港電台（RTHK）所有及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 孫東稱約600企業申請AI掃描計劃　政府要求各部門建加密清單
-
-*2026-12-13 08:51*
-
-孫東稱約600企業申請AI掃描計劃 政府要求各部門建加密清單
-
-2026-12-13 HKT 08:51
-
-本港接連有機構發生網絡安全事故，創新科技及工業局局長孫東表示，特區政府已迅速反應，推出十多項措施應對，其中「社區AI保安掃描計劃」已全面展開，截至昨天為止，已接獲約600間企業申請；管理香港地區域名的香港互聯網註冊管理有限公司，未來一兩星期將推出新計劃，當檢測到有黑客已鎖定目標，系統將及早發出預警通知相關的企業。 孫東在一個電台節目說，政府系統目前仍然安全可控，但人工智能發展迅速，過去一段時間已攻破很多防守門檻，因此不能大意。 對於未來可能出現的網絡攻擊，孫東指出，特區政府已要求各政策局和部門，為各自系統逐步建立「加密資產清單」，盤點目前系統所用的加密技術依賴關係，並已開始考慮分階段有序將系統過渡至「後量子密碼學」，但當中涉及大量技術支持，日後新成立的「前沿科技專組」會隨即開始籌備部署，考慮如何推進相關技術發展。 編輯：任順熙
-
-> 原文出處：[孫東稱約600企業申請AI掃描計劃　政府要求各部門建加密清單](https://news.rthk.hk/rthk/ch/component/k2/1881318-20261213.htm)｜授權：版權屬香港電台（RTHK）所有及公眾｜自動轉載整理，如有出入以原文為準

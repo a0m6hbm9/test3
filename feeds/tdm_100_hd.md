@@ -144,6 +144,18 @@
 
 
 ---
+### 無人機競速世界盃澳門站舉行
+
+*2026-12-14 13:31｜澳廣視 TDM（澳門廣播電視）*
+
+2026無人機競速世界盃（中國澳門站）暨澳門無人機科技創新精英賽開幕。社會文化司司長代表、文化體育局局長梁惠敏致辭時表示，賽事首次落戶本澳，為低空科技、航空科普、青年創新搭建交流平台，充分發揮澳門聯通內地、連接世界的平台優勢。
+
+2026無人機競速世界盃（中國澳門站）暨澳門無人機科技創新精英賽12月14至18日在東亞運動會體育館舉行，匯聚全球20多個國家及地區約120名精英飛手參賽。社會文化司司長代表、文化體育局局長梁惠敏致辭時表示，無人機競速融合航空科技、體育與數字創新，賽事豐富澳門國際賽事版圖，期望透過賽事讓選手切磋技藝，同時讓市民及旅客感受科技體育的魅力。中國—澳門飛行總會理事長楊松浩勉勵年輕一代接觸航空科技、激發創新思維，推動澳門科創體育融合發展。
+
+> 原文出處：[無人機競速世界盃澳門站舉行](https://www.tdm.com.mo/zh-hant/news/1272645)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 英超阿仙奴挫般尼茅夫 曼聯不敵水晶宮
 
 *2026-12-14 13:30｜澳廣視 TDM（澳門廣播電視）*
@@ -224,9 +236,9 @@
 
 *2026-12-14 12:41｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/da7fcb0d8331661f905511a0b7f01727.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fda7fcb0d8331661f905511a0b7f01727.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/dadf1265ed64f898a45af0f47232777c.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fdadf1265ed64f898a45af0f47232777c.jpg&q=75"></div>
 
 (澳門電台消息) 工聯與聖若瑟大學聯合開展的問卷調查發現，居民對 AI時代人才轉型、琴澳就業銜接及家庭友善措施等議題的訴求突出，建議政府按年齡分層制訂就業支援措施，完善數字化技能提升與就業保障，深化深合區就業對接，以及推動家庭友善措施制度化。
 
@@ -242,15 +254,15 @@
 
 *2026-12-14 12:27｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4a2297fba2040e206fba0508a83cb760.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4a2297fba2040e206fba0508a83cb760.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/cc9d29775184c742cb0e943e3d11fcc4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcc9d29775184c742cb0e943e3d11fcc4.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/376e1e4a310a21723ff3aa15e2f6c0e9.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F376e1e4a310a21723ff3aa15e2f6c0e9.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6937cd55ea21c4a08a065922d261146b.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6937cd55ea21c4a08a065922d261146b.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3c8898994303eec2a232c761c70aa285.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3c8898994303eec2a232c761c70aa285.jpg&q=75"></div>
 
 (澳門電台消息) 2026無人機競速世界盃(中國澳門站)暨澳門無人機科技創新精英賽今日(14日)起一連 5天在東亞運動會體育館舉行，賽事匯聚 120名來自全球各地的精英飛手同場角逐。
 
@@ -266,7 +278,7 @@
 
 *2026-12-14 12:08｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/298e9ef2ae23c184fa8eaf3a04a1e003.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F298e9ef2ae23c184fa8eaf3a04a1e003.jpg&q=75"></div>
 
 (澳門電台消息) 議員梁孫旭在書面質詢中表示，《建築業職業安全健康法》已實施 3年，法律規定，安全管理人員須於申請准照續期前 5年內，完成一定時數的持續進修，其中安全主任須累計不少於 100小時，安全督導員須累計不少於40小時，他促請當局盡快建立網上查詢系統，使從業員得以隨時掌握進修進度。
 
@@ -280,7 +292,7 @@
 
 *2026-12-14 12:03｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7415d3a3e3343fd6383d29d3db5651ba.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7415d3a3e3343fd6383d29d3db5651ba.jpeg&q=75"></div>
 
 (澳門電台消息) 20國集團 (G20) 領導人峰會在美國邁阿密舉行在即。英國首相貝安德前往邁阿密途中表示，若俄羅斯總統普京以視像方式與會，他將在會上譴責俄羅斯對烏克蘭的非法入侵，同時呼籲立即停火。
 
@@ -296,15 +308,15 @@
 
 *2026-12-14 11:28｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e0d9894a42d400810d566c2d619fb237.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe0d9894a42d400810d566c2d619fb237.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c178332910af724f0303574bc92d7b81.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc178332910af724f0303574bc92d7b81.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5d74fd7e70d542affd5ae516308df74f.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5d74fd7e70d542affd5ae516308df74f.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/817c9d583821278c35290acb4a3b8f56.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F817c9d583821278c35290acb4a3b8f56.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/83903b74433801c05af2e8a594d33c9e.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F83903b74433801c05af2e8a594d33c9e.jpg&q=75"></div>
 
 (澳門電台消息) 衛生局局長羅奕龍率團考察新加坡，拜訪相關政府部門、醫院及研究所等醫療衛生機構，深化雙方在慢性病管理及傳染病防控合作。
 
@@ -320,7 +332,7 @@
 
 *2026-12-14 11:23｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a620f757b8f5e348994b7417417afa1f.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa620f757b8f5e348994b7417417afa1f.jpg&q=75"></div>
 
 (澳門電台消息) 加拿大前總理馬丁當地週日 (13日) 逝世，終年 88歲。
 
@@ -336,7 +348,7 @@
 
 *2026-12-14 11:15｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/54a045bd6fcaa82c6ee8dbe39d8d6d85.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F54a045bd6fcaa82c6ee8dbe39d8d6d85.jpg&q=75"></div>
 
 (澳門電台消息) 經濟及科技發展局表示，商社通今日(14日)起新增“中小企業援助計劃”及“青年創業援助計劃”的網上申請服務，合資格的商業企業主及創業青年，可透過商社通網站或手機應用程式提交網上申請，並利用電子身份識別工具確認所需簽署的電子文件。
 
@@ -368,9 +380,9 @@
 
 *2026-12-14 11:02｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5153f9022a7ef7065f5e41130f3f5cb3.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5153f9022a7ef7065f5e41130f3f5cb3.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f914a727c812c5864a424be4ccd50998.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff914a727c812c5864a424be4ccd50998.jpg&q=75"></div>
 
 (澳門電台消息)“澳門青年看祖國”陝西省參訪研習團今日(14日)啟程，以慶祝中國共產黨成立105周年、以及紀念中國工農紅軍長征勝利90周年，4天行程將到訪西安市及延安市。
 
@@ -384,7 +396,7 @@
 
 *2026-12-14 10:58｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9cd079c93a76be032dc757cba843851c.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9cd079c93a76be032dc757cba843851c.jpg&q=75"></div>
 
 (澳門電台消息) 港珠澳大橋邊檢大樓西公共停車場將引入“半小時收費”和“封頂收費”模式。
 
@@ -400,9 +412,9 @@
 
 *2026-12-14 10:40｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0065b8df5811e3569aa1a26840d4c9aa.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0065b8df5811e3569aa1a26840d4c9aa.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/eaa3073ded0d4fad7510053686e592f1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Feaa3073ded0d4fad7510053686e592f1.jpg&q=75"></div>
 
 (澳門電台消息) 國家主席習近平在邁阿密出席 20國集團峰會期間會見歐洲理事會主席科斯塔和歐盟委員會主席馮德萊恩。
 
@@ -440,9 +452,9 @@
 
 *2026-12-14 10:08｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8c8efd6715845f347d60f699e933dddc.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8c8efd6715845f347d60f699e933dddc.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/afd3c42acac2f341d9510abf2f2c7c5f.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fafd3c42acac2f341d9510abf2f2c7c5f.jpg&q=75"></div>
 
 (澳門電台消息) 甘肅會寧 5.8級地震，增至 14人遇難，房屋倒塌、受損，救援人員正全力搜救被困人員。距離震央 37公里的寧夏固原市西吉縣震感強烈，至今 2死 1傷。
 
@@ -476,7 +488,7 @@
 
 *2026-12-14 10:02｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d26963c36c379222d3d6abb40d3b8904.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd26963c36c379222d3d6abb40d3b8904.jpg&q=75"></div>
 
 (澳門電台消息) 經濟及科技發展局表示，因辦公大廈將於週六(19日)上午 11時至晚上 9時展開電力系統維護，期間局方網站及透過商社通平台提供的電子服務會暫停。
 
@@ -506,7 +518,7 @@
 
 *2026-12-14 09:22｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2822955f82f0e4b92e4c09cbe364c7f2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2822955f82f0e4b92e4c09cbe364c7f2.jpg&q=75"></div>
 
 (澳門電台消息) 法院將於週三 (16日) 起推出線上聲請證明和發出電子證明服務。
 
@@ -522,7 +534,7 @@
 
 *2026-12-14 08:54｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/701bce2a68692f53ef99d046c9b5a3d3.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F701bce2a68692f53ef99d046c9b5a3d3.jpg&q=75"></div>
 
 (澳門電台消息) 甘肅會寧縣 5.8級淺層地震，央視報道，至今 1人遇難，部分房屋倒塌，多人被困。中國地震局把應急響應級別升至 3級。由於當地降雪仍持續，為抗震救災工作帶來較大影響。
 
@@ -538,7 +550,7 @@
 
 *2026-12-14 08:18｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a1ad6bb37a785845ab87e32d957c2122.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa1ad6bb37a785845ab87e32d957c2122.jpg&q=75"></div>
 
 (澳門電台消息) 土耳其、埃及、印尼、約旦、巴基斯坦、卡塔爾、沙特阿拉伯和阿聯酋 8國外長發表聯合聲明，強烈譴責以色列近日空襲加沙地帶，造成平民傷亡，呼籲以方立即停止襲擊，全面遵守停火協議。
 
@@ -594,7 +606,7 @@
 
 *2026-12-14 07:35｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e3554208ecc8ca28cc5867a5d00e2db2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe3554208ecc8ca28cc5867a5d00e2db2.jpg&q=75"></div>
 
 (澳門電台消息) 美國總統特朗普據報下週與以色列新任總理艾森科特會面。
 
@@ -612,7 +624,7 @@
 
 *2026-12-14 06:49｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/eada3893c67b9bd591bde7f306887a4e.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Feada3893c67b9bd591bde7f306887a4e.jpg&q=75"></div>
 
 (澳門電台消息) 塞爾維亞軍工廠爆炸事件，消防部門再在現場發現 1遺體，死亡人數增至 14人，另有 1,700多人受傷。
 
@@ -628,7 +640,7 @@
 
 *2026-12-14 06:07｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0f9f924afcc34e302b149fc21e247eda.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0f9f924afcc34e302b149fc21e247eda.jpg&q=75"></div>
 
 (澳門電台消息) 甘肅白銀市會寧縣發生 5.8級地震，震源深度 10公里。中國地震局啟動 4級應急響應。
 
@@ -644,7 +656,7 @@
 
 *2026-12-14 00:13｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0bc8541428d32e86b0c28ed50b89e3d0.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0bc8541428d32e86b0c28ed50b89e3d0.jpg&q=75"></div>
 
 (澳門電台消息) 央視報道，國家主席習近平乘坐專機抵達美國邁阿密，應美國總統特朗普邀請，出席二十國集團 (G20) 峰會。
 
@@ -784,11 +796,11 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 *2026-12-13 23:26｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4ac844468e70ad70ff6e9837e497bebd.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4ac844468e70ad70ff6e9837e497bebd.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e892e9406ef4a195cd51fa756a0c5811.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe892e9406ef4a195cd51fa756a0c5811.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e1570f746d1f06c52b32f4e088953067.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe1570f746d1f06c52b32f4e088953067.jpg&q=75"></div>
 
 (澳門電台消息) 中國空間站近日開展多項在軌科學實驗，其中，中國與巴基斯坦合作開展的 “構建綠色微型工廠”項目順利推進。
 
@@ -804,7 +816,7 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 *2026-12-13 23:23｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ad3e9a5599e94f4333761a59c9a01fc0.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fad3e9a5599e94f4333761a59c9a01fc0.jpg&q=75"></div>
 
 (澳門電台消息) 第十六屆中國國際航空航天博覽會在珠海閉幕，今屆航展簽訂總值約 2,980億元人民幣合作協議，主展區吸引 55.4萬人參觀。另外，下一屆中國航展將於 2028年 11月 6日至 12日在珠海舉行。
 
@@ -818,7 +830,7 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 *2026-12-13 22:38｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/fbe39462e753fae0dcfeb1ad3e07d1c8.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ffbe39462e753fae0dcfeb1ad3e07d1c8.jpg&q=75"></div>
 
 (澳門電台消息) 印尼軍方直升機墜毀事故，造成 6名軍方人員死亡，另有 1人受傷。
 
@@ -832,7 +844,7 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 *2026-12-13 21:50｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2076993e5123f1e4ad41d0d8a33c9ee0.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2076993e5123f1e4ad41d0d8a33c9ee0.jpg&q=75"></div>
 
 (澳門電台消息) 世界乒乓球職業大聯盟 (WTT) 香港總決賽女單決賽，國家隊的孫穎莎以局數 4:3撃敗隊友王藝迪，第 4度奪冠。
 
@@ -848,7 +860,7 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 *2026-12-13 20:45｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0268129278f72dce091e00789a1d4093.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0268129278f72dce091e00789a1d4093.jpg&q=75"></div>
 
 (澳門電台消息) 中國廣核浙江三澳核電項目 2號機組首次併網發電，預計於明年 (2027年)正式投產發電。
 
@@ -1014,7 +1026,7 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 *2026-12-13 19:15｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3e69c6970ed951f9f433070ea64132ef.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3e69c6970ed951f9f433070ea64132ef.jpg&q=75"></div>
 
 (澳門電台消息) 河南、湖北和湖南雨雪天氣持續，內地 3個部門向 3省調撥 1.5萬件中央救災物資，支持當地妥善做好低溫雨雪冰凍災害處置工作。
 
@@ -1106,15 +1118,15 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 *2026-12-13 18:59｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ad0cebc149aa5e7cac06a5c3c983de9d.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fad0cebc149aa5e7cac06a5c3c983de9d.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ec4c929f7242d83f1ae42c1d5de8b616.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fec4c929f7242d83f1ae42c1d5de8b616.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c99d21b226cd8a2a40053041357b0eb2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc99d21b226cd8a2a40053041357b0eb2.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/125f67173e594b57583603e9e7e513c3.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F125f67173e594b57583603e9e7e513c3.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ff2134bd18295a7fb4a237d50cf406a6.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fff2134bd18295a7fb4a237d50cf406a6.jpg&q=75"></div>
 
 (澳門電台消息) 大灣區演講家大賽澳門賽區總決賽暨頒獎典禮舉行，設有少兒組、青年組及公開組，吸引約百名澳門選手參賽，各組別前 5名將代表澳門出戰下月 (2027年 1月) 在香港舉辦的總決賽，與灣區精英同台競技。
 
@@ -1130,7 +1142,7 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 *2026-12-13 18:34｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a40d05989554cee9e7a104e4a78ea22f.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa40d05989554cee9e7a104e4a78ea22f.jpg&q=75"></div>
 
 (澳門電台消息) 俄羅斯總統普京稱，俄軍正加強作戰能力，並透露最新型戰略洲際彈道導彈“薩爾馬特”已投入作戰部署。
 
@@ -1146,11 +1158,11 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 *2026-12-13 18:31｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ee4c84c3e495fc3443dc8aed5911d80e.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fee4c84c3e495fc3443dc8aed5911d80e.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/34d2ccd64734073736ef7e34a5db33ea.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F34d2ccd64734073736ef7e34a5db33ea.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b184a92089ef70a36f67af02bf19301e.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb184a92089ef70a36f67af02bf19301e.jpg&q=75"></div>
 
 (澳門電台消息) 行政長官岑浩輝在行政長官辦公室網站“澳門前行”專欄，發表題為“百萬行 一起步出澳門的團結和諧”的網誌，分享今日 (13日) 參與公益金百萬行，看着來自不同機構、行業及不同年齡層的市民並肩前行，共襄善舉，感動的同時亦體會到各界齊心推動公益事業向前發展，是澳門社會團結和諧的一道縮影。
 
@@ -1178,15 +1190,15 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 *2026-12-13 17:55｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/41bd5b349c6f7df5fbc33b9722efa284.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F41bd5b349c6f7df5fbc33b9722efa284.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f1d50b033f92ec6d3bd1ad0b66681db3.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff1d50b033f92ec6d3bd1ad0b66681db3.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7f63e503d94d90e551e8108941cbc2e3.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7f63e503d94d90e551e8108941cbc2e3.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6e7ceee305d3d27a4b274fa152447fc7.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6e7ceee305d3d27a4b274fa152447fc7.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0a05350b7aff61db67504b9d79ab344b.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0a05350b7aff61db67504b9d79ab344b.jpg&q=75"></div>
 
 (澳門電台消息) 由內地、港澳和台灣地區組成的媒體採訪團在海南最後一站，到訪博鰲樂城國際醫療旅遊先行區，了解特許醫療及自貿港各項優惠政策落地成效。
 
@@ -1202,7 +1214,7 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 *2026-12-13 17:42｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/440922360c805c48496d39c230a19347.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F440922360c805c48496d39c230a19347.jpg&q=75"></div>
 
 (澳門電台消息) 氣象局預測明日(14日)起氣溫下降，週六降至最低12℃，天氣寒冷，澳門回歸紀念日則進一步下降至最低10℃。
 
@@ -1232,17 +1244,17 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 *2026-12-13 17:22｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/038d00a380c7fba84a8c53e329a0e0cb.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F038d00a380c7fba84a8c53e329a0e0cb.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4974443fae4eaeb70681b3f8bcaad7e9.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4974443fae4eaeb70681b3f8bcaad7e9.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2c908c34f533970804eab2b90d9a8a64.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2c908c34f533970804eab2b90d9a8a64.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/65440d0239bc5cb25f997fc10d7b76ac.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F65440d0239bc5cb25f997fc10d7b76ac.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d1094c9d4623028881d04cf166f2c2f5.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd1094c9d4623028881d04cf166f2c2f5.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9fa1b8dc130fe8d21e72adc1d68e493e.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9fa1b8dc130fe8d21e72adc1d68e493e.jpg&q=75"></div>
 
 (澳門電台消息) 澳門特殊奧運會舉辦職業技能比賽頒獎禮，共 74名優秀學員獲獎。賽事歷時 3個月，涵蓋汽車美容、房務、傢俬組裝、多媒體創作、餐飲等項目，吸引 16所機構及學校共約 170人參與。
 
@@ -1258,7 +1270,7 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 *2026-12-13 17:19｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a7232a0eb72a60ba3e675eac44ee2b99.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa7232a0eb72a60ba3e675eac44ee2b99.jpg&q=75"></div>
 
 (澳門電台消息) 印尼1架軍方直升機在西爪哇省萬隆市執行訓練任務期間墜毀，至今造成 2人死亡。
 
@@ -1272,9 +1284,9 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 *2026-12-13 17:05｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/40e9944758b37061ed7e98d9503e2894.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F40e9944758b37061ed7e98d9503e2894.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7f63df1d1bd11e86c89ef23622256155.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7f63df1d1bd11e86c89ef23622256155.jpg&q=75"></div>
 
 (澳門電台消息) 有香港單牌車司機涉嫌走私1,910件手機屏幕往內地，被港珠澳大橋海關截獲。
 
@@ -1288,7 +1300,7 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 *2026-12-13 17:04｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8f21598448047068316a96d4f35f4199.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8f21598448047068316a96d4f35f4199.jpg&q=75"></div>
 
 (澳門電台消息) 也門胡塞武裝表示，已對沙特阿拉伯境內發動 5次軍事行動，打擊包括沙特東西輸油管道泵站、吉達港、利雅得的金融區，以及在拉明島的邊防部隊，行動並引發火災，造成設施受損及沙特軍方人員傷亡。
 
@@ -1304,7 +1316,7 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 *2026-12-13 16:50｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0a65e5f8be8ea7dcc62a23183c95840c.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0a65e5f8be8ea7dcc62a23183c95840c.jpg&q=75"></div>
 
 (澳門電台消息) 財政局公布的中央帳目資料顯示，11月份博彩稅收 83.5億元，按月回升近 2成；1至 11月博彩稅收累計 898.8億元，按年增加 3.6%，執行率達 97.1%，亦帶動公共財政總收入增加 2.4%。
 
@@ -1318,15 +1330,15 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 *2026-12-13 16:29｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1529d014c8406e189fdff49b93223ff6.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1529d014c8406e189fdff49b93223ff6.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5752f52992d49cb531573568b12727fa.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5752f52992d49cb531573568b12727fa.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a2880e52c1fb3a20ef38f977f5a39fd2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa2880e52c1fb3a20ef38f977f5a39fd2.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/54c78fdf86c0c392d1bd3cbbc80b3ced.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F54c78fdf86c0c392d1bd3cbbc80b3ced.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b8f847624995a10284864edaf16bc798.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb8f847624995a10284864edaf16bc798.jpg&q=75"></div>
 
 (澳門電台消息) 有協會舉行“傷健同行”大灣區無障礙挑戰賽，邀請大灣區傷健人士與本澳參賽者組隊完成挑戰，希望喚起社會對無障礙環境建設的關注，鼓勵年輕人投身社會服務。
 
@@ -1342,17 +1354,17 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 *2026-12-13 16:10｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f854405cb432c8ca839a4a20cdacfc66.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff854405cb432c8ca839a4a20cdacfc66.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/796a64078894b6b946b5a70f9822ce6c.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F796a64078894b6b946b5a70f9822ce6c.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e66a65cf0cababd2685e70ba9d28b3e0.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe66a65cf0cababd2685e70ba9d28b3e0.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ac88ab740c38281f9cd3b349a793b14d.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fac88ab740c38281f9cd3b349a793b14d.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/074e8661f53c2ffecc2a2f0889f537c8.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F074e8661f53c2ffecc2a2f0889f537c8.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b4c177175f8b3375bc7faf61789625e6.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb4c177175f8b3375bc7faf61789625e6.jpg&q=75"></div>
 
 (澳門電台消息) 中華青年展志協進會主辦長者展才活動，今屆共有 12支隊伍參賽，節目涵蓋男聲小組唱、柔力球、太極及樂隊演奏等，由青年義工與長者同台演繹，實現跨代互動交流。
 
@@ -1366,9 +1378,9 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 *2026-12-13 15:40｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/781f6854ac7ff67f3bca9f9ebf93084a.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F781f6854ac7ff67f3bca9f9ebf93084a.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e38f59de5aa409417a39f1fdcca73a1a.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe38f59de5aa409417a39f1fdcca73a1a.jpg&q=75"></div>
 
 (澳門電台消息) 以色列總理艾森科特任命現任以色列駐德國大使普羅索爾為新任駐美國大使。以色列官員表示，有關任命由艾森科特和新任外長拉皮德共同決定。
 
@@ -1418,11 +1430,11 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 *2026-12-13 15:30｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/66d4a32f66537423f372327d123a7cb0.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F66d4a32f66537423f372327d123a7cb0.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f6831c6e35529b91534b034ed20c13ed.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff6831c6e35529b91534b034ed20c13ed.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a26211d2c8993eca861745cdc034bbd7.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa26211d2c8993eca861745cdc034bbd7.jpg&q=75"></div>
 
 (澳門電台消息) 澳門國際科技產業發展協會舉辦面向在職人士的 AI應用課程，希望解決文職、行政、秘書及中小企員工在數碼辦公時代的痛點，提升辦公效率、管理能力及競爭力，約 30人參與。
 
@@ -1436,7 +1448,7 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 *2026-12-13 14:52｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/716e83b2fe6b534c6894a0bc7d286d91.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F716e83b2fe6b534c6894a0bc7d286d91.jpg&q=75"></div>
 
 (澳門電台消息) 世界乒乓球職業大聯盟 (WTT) 香港總決賽男單賽事，國乒的王楚欽無緣決賽，在 4強對巴西的卡爾德拉諾，在打足 7局下，輸 3:4出局。
 
@@ -1452,9 +1464,9 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 *2026-12-13 14:28｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b5e4c8d27bd1313a9905fb5eb8c488ee.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb5e4c8d27bd1313a9905fb5eb8c488ee.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a340a41438a053c6011389cc8420db57.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa340a41438a053c6011389cc8420db57.jpg&q=75"></div>
 
 (澳門電台消息) 第 43屆公益金百萬行接近尾聲，澳門日報讀者公益基金會理事長黃國勝受訪稱，今日 (13日) 天氣為活動帶來考驗，主辦方事前已制定備用方案，最終未有啟用，現場秩序井然。他稱，天氣無阻大眾參與百萬行的決心，共 4萬多人參與，並籌得 1,600多萬元善款，與去年 (2025年) 的 1,700多萬元的成績接近，形容非常滿意。
 
@@ -1492,11 +1504,11 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 *2026-12-13 13:33｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f17450768cc09c44a26124b6528fe702.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff17450768cc09c44a26124b6528fe702.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2c8f6ed028de4ef4cc1cc3840ae94da0.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2c8f6ed028de4ef4cc1cc3840ae94da0.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1b126045555d85c671e387d12917f19e.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1b126045555d85c671e387d12917f19e.jpg&q=75"></div>
 
 (澳門電台消息) 世界乒乓球職業大聯盟 (WTT) 香港總決賽女單 4強，國乒的孫穎莎撃敗隊友蒯曼，晉級決賽，將與淘汰日本球手張本美和的王藝迪，爭奪冠軍。
 
@@ -1630,13 +1642,13 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 *2026-12-13 12:40｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b0e4700036ebbc05efbf25dd6fe1b1a4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb0e4700036ebbc05efbf25dd6fe1b1a4.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/19c32bdba5667e1c24829ba735819610.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F19c32bdba5667e1c24829ba735819610.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/39032fe52158e96cf521bab1088b0295.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F39032fe52158e96cf521bab1088b0295.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6096b68c739fcd7ea2fff4302478a658.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6096b68c739fcd7ea2fff4302478a658.jpg&q=75"></div>
 
 (澳門電台消息) 由內地、港澳和台灣地區組成的媒體採訪團繼續海南採訪行程，上午到訪疍家文旅區，參觀博物館了解疍家文化在海南的歷史，並到漁排考察疍家文化旅遊發展。
 
@@ -1652,11 +1664,11 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 *2026-12-13 12:19｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1a045cd370e825e2d086c3a83a68850f.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1a045cd370e825e2d086c3a83a68850f.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b66eed3eb396a79ee0220d611de185eb.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb66eed3eb396a79ee0220d611de185eb.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4c01fa6d2c755d2ceb7b300d2d0520ba.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4c01fa6d2c755d2ceb7b300d2d0520ba.jpg&q=75"></div>
 
 (澳門電台消息) 南京大屠殺 89周年，位於南京的侵華日軍南京大屠殺遇難同胞紀念館上午舉行國家公祭儀式，現場鳴響防空警報，各界代表在雨中為 30多萬死難者默哀。儀仗隊其後向公祭台敬獻花圈，南京青少年代表朗讀和平宣言。
 
@@ -1672,21 +1684,21 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 *2026-12-13 12:11｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/cb34ff48413e7c0ba0d400fb4ec52267.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcb34ff48413e7c0ba0d400fb4ec52267.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/747932e302fc94966252cad8953406d1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F747932e302fc94966252cad8953406d1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/25a90c3b6dbb99e38e232fa5a065cded.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F25a90c3b6dbb99e38e232fa5a065cded.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/504339df5260471e4ff237b6cbd01e84.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F504339df5260471e4ff237b6cbd01e84.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/44004cd63bbfb7f160e5c55e0fd68568.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F44004cd63bbfb7f160e5c55e0fd68568.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b5bb4a48b494b30c0e9afa81b69e9c8b.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb5bb4a48b494b30c0e9afa81b69e9c8b.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/42d46a63436da20616fe72a524dedb2f.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F42d46a63436da20616fe72a524dedb2f.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/44c616c9a1ed0bdc26b28094ad0ca09e.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F44c616c9a1ed0bdc26b28094ad0ca09e.jpg&q=75"></div>
 
 (澳門電台消息) 再多 26間學校及托兒所的門口明日 (14日) 起設為禁煙地點。衛生局稱，已於相關機構門口外兩側地面上劃定白色界線和禁止吸煙圖示，區分禁煙與非禁煙範圍，並在當眼處張貼法定禁煙標誌，違例吸煙者可被科處 1,500元罰款。
 
@@ -1702,29 +1714,29 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 
 *2026-12-13 11:49｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/692f55be73f2bc3d5846c432ed622206.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F692f55be73f2bc3d5846c432ed622206.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c191f8afe95c286658227272d5f040e5.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc191f8afe95c286658227272d5f040e5.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d01eb2129d3c421326d495906177b6ee.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd01eb2129d3c421326d495906177b6ee.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5d1da5591cd0088882e8e7d6f98b6247.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5d1da5591cd0088882e8e7d6f98b6247.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ff0c3e90318af52e4c71121de8f14333.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fff0c3e90318af52e4c71121de8f14333.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/13a8e475058be681830274378897a8d3.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F13a8e475058be681830274378897a8d3.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/251b489b45a8910cbe1a1af8b1918366.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F251b489b45a8910cbe1a1af8b1918366.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/245d9ba1a33d728991b83f7b89dd083f.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F245d9ba1a33d728991b83f7b89dd083f.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/808ccdc42d78dc006d322f82cd0f0ef3.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F808ccdc42d78dc006d322f82cd0f0ef3.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/12c81b8ade4c0f7ae79e09443d482dac.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F12c81b8ade4c0f7ae79e09443d482dac.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9f16b73b3df3ce0f3019b916a56d0139.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9f16b73b3df3ce0f3019b916a56d0139.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b1d6f25375824820cc702fe9d324c622.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb1d6f25375824820cc702fe9d324c622.jpg&q=75"></div>
 
 (澳門電台消息) 第43屆公益金百萬行正舉行，參與的隊伍陸續到達媽閣廟前地終點。
 
@@ -1749,25 +1761,3 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 展會同期將圍繞通用航空、商務航空等應用場景舉辦專題研討活動，邀請監管機構、運營企業等代表，針對運行安全、空域協同、場景商業化等前沿議題展開交流，推動通航與無人系統在真實應用場景中深度融合，展現低空經濟多元路線協同發展的產業圖景。發布會上還舉行了戰略合作夥伴授牌儀式，多家企業與展會方現場完成合作簽約，將進一步助力展會打造成為亞太領先的通用航空與低空經濟專業展會平台。
 
 > 原文出處：[第三屆亞洲通航展明年11月珠海舉辦](https://www.tdm.com.mo/zh-hant/news/1272252)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 全美逾百場集會遊行悼念梁杰財
-
-*2026-12-13 11:19｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/55bcc38d84486e595292c3afe426ef45.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6b580ab738a5afca3319f60e84bd548e.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6df9174a4db03115e14b31e52416c2b1.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3b5778270a2a8fa7f6ea5edf635d9e51.jpg?w=1200&ssl=1&quality=75"></div>
-
-(澳門電台消息) 美國有逾百場集會和遊行，悼念在紐約地鐵被圍毆致死的中國公民梁杰財，並要求改善公共安全，保護勞工及移民家庭。
-
-在紐約，大批遊行人士當地週六 (12日) 舉標語並高呼口號，要求為梁杰財伸張正義，並呼籲停止仇恨亞裔；另有民眾到事發的布魯克林地鐵站獻花和點蠟燭，要求向施襲者追究責任。在洛杉磯，示威者默哀 42秒，悼念終年 42歲的梁杰財。
-
-3名涉案青少年被提起訴訟，其中被控二級謀殺、誤殺和襲擊罪的 17歲少年將於週一 (14日) 出庭。至於作案時 12歲、現年 13歲的男童被改控二級謀殺，美國總統特朗普形容對方絕非善類，是“定時炸彈”，必須受到應有制裁，針對未成年人的法律必須迅速修改。 (鄭家賜 何嘉敏)
-
-> 原文出處：[全美逾百場集會遊行悼念梁杰財](https://www.tdm.com.mo/zh-hant/news/1272246)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準

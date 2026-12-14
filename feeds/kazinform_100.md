@@ -992,7 +992,7 @@ NASA的主要业务领域包括：
 
 * * * * * * *
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fyuzaidehuibuhuidezhongdacheng-a177247f%2F%3Bh%25u767D%25u5BAB%25uFF1A%25u9884%25u8BA1%25u7279%25u6717%25u666E%25u4E0E%25u4E60%25u8FD1%25u5E73%25u5728%25u8FC8%25u963F%25u5BC6%25u7684%25u4F1A%25u6664%25u4E0D%25u4F1A%25u53D6%25u5F97%25u91CD%25u5927%25u6210%25u679C%3B0.9122827894599106&q=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fguojiahuigong-81eecddb%2F%3Bh%25u6258%25u5361%25u8036%25u592B%25u603B%25u7EDF%25u4F1A%25u89C1%25u4E9A%25u9A6C%25u900A%25u7F51%25u7EDC%25u670D%25u52A1%25u516C%25u53F8%25u526F%25u603B%25u88C1%3B0.24220449470481253&q=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
 
 © 2026 哈萨克国际通讯社
 
@@ -1434,6 +1434,42 @@ G20峰会能为哈萨克斯坦带来什么？
 
 
 ---
+### 国家元首致电普京 积极评价俄总统年度“直播连线”重要表态
+
+*2026-12-11 11:32*
+
+中文
+
+* 分析
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 7: 35"></div><p align="center"><em>Image 7: 35</em></p>
+
+11:32, 11 12月 2026
+
+（哈萨克国际通讯社讯）据哈萨克斯坦总统府新闻局官方社交平台X账号消息，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫近日向俄罗斯总统弗拉基米尔·普京致电，对俄方领导人在年度“直播连线”中所阐述的一系列重要观点给予积极评价。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-11/a211672b-c6ac-4a50-8efd-01269bc4bd0b.avif?w=800&ssl=1&quality=75" alt="Image 9: Тоқаев ва Путин"></div><p align="center"><em>Image 9: Тоқаев ва Путин</em></p>
+
+Фото: Ақорда
+
+托卡耶夫表示，俄罗斯总统此次成功发表讲话，对于外界理解俄方在当前国际局势最紧迫问题上的立场具有重要意义，因此也引起了国际社会的特别关注。
+
+据塔斯社报道，俄罗斯总统普京日前举行的“年度盘点”大型记者会暨“直播连线”活动共持续了3小时57分钟。期间，俄总统从超过250万条民众提问和留言中回答了88个问题。
+
+达娜 努尔巴克提 编译
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75" alt="Image 10: 达娜 努尔巴克提"></div><p align="center"><em>Image 10: 达娜 努尔巴克提</em></p>
+
+* * * * * * *
+
+<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=800&ssl=1&quality=75" alt="Image 11: LiveInternet"></div><p align="center"><em>Image 11: LiveInternet</em></p>
+
+© 2026 哈萨克国际通讯社
+
+> 原文出處：[国家元首致电普京 积极评价俄总统年度“直播连线”重要表态](https://cn.inform.kz/news/guojia-nianzhongyao-9d09175d/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 哈萨克斯坦与俄罗斯签署航天合作新协议 将携手开展月球与深空探测研究
 
 *2026-12-10 15:22*
@@ -1506,7 +1542,7 @@ Photo credit: Kazakh Ministry of Artificial Intelligence and Digital Development
 
 * * * * * * *
 
-<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=800&ssl=1&quality=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fguojiahuigong-81eecddb%2F%3Bh%25u6258%25u5361%25u8036%25u592B%25u603B%25u7EDF%25u4F1A%25u89C1%25u4E9A%25u9A6C%25u900A%25u7F51%25u7EDC%25u670D%25u52A1%25u516C%25u53F8%25u526F%25u603B%25u88C1%3B0.24220449470481253&q=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
 
 © 2026 哈萨克国际通讯社
 
@@ -1600,6 +1636,38 @@ Photo credit: Kazakh Ministry of Artificial Intelligence and Digital Development
 
 
 ---
+### 哈萨克斯坦与比利时有望开通直飞航线
+
+*2026-12-09 21:44*
+
+21:44, 09 12月 2026
+
+（ 哈萨克国际通讯社讯 ）哈萨克斯坦与比利时有望开通直飞航班。哈萨克斯坦副总理兼交通部长埃赛丽·贾娜索娃在布鲁塞尔会见比利时联邦交通、气候与生态转型大臣让-吕克·克吕克时，双方就这一议题进行了讨论。
+
+此外，哈方提议将发放给哈萨克斯坦货运车辆的年度通行许可证配额从800份提高至2000份，并以电子系统取代纸质通行证。如果这一倡议获得支持，比利时将成为欧盟首个与哈萨克斯坦建立此类机制的国家。
+
+会谈中，双方重点讨论了扩大交通物流领域双边合作、发展国际运输走廊以及加强航空往来的前景。
+
+> “我们的优先任务之一，是提高哈萨克斯坦承运人在欧洲市场的份额。通过此次谈判，我们成功将本国公路承运人的年度通行许可证配额提高至原来的2.5倍。这将为哈萨克斯坦企业拓展运输范围、巩固在欧洲市场的地位创造有利条件。”贾娜索娃在Instagram上发文表示。
+
+下一步，双方将推动通行许可证实现电子化交换。比利时有望成为首个与哈萨克斯坦建立这一机制的欧盟国家，从而简化承运人的业务流程，减少行政手续。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-09/13fbd013-b671-45df-9749-f2f9023bbb3b.webp?w=800&ssl=1&quality=75" alt="Image 1: 哈萨克斯坦与比利时有望开通直飞航线"></div><p align="center"><em>Image 1: 哈萨克斯坦与比利时有望开通直飞航线</em></p>
+
+Фото: Көлік министрлігі
+
+双方还特别关注深化航空领域合作。会谈具体涉及开通两国直飞客运航线、扩大航空货运规模，以及加强与比利时货运航空基础设施领域的合作等议题。
+
+此外，双方还讨论了发展跨里海国际运输路线（中间走廊）、推进交通和海关手续数字化、推广Smart Cargo系统，以及吸引欧洲投资和先进技术参与哈萨克斯坦交通基础设施建设等问题。
+
+> “我认为，我们两国在巩固和平方面同样大有可为。因为在和平环境下建立商业联系，本身就是为世界和平作出贡献，这也是我们一贯坚持的方向。今天我们讨论了多个具体项目，还有一两项议题需要达成共识。我相信，我们一定能够找到妥善的解决方案。通过安特卫普港开展合作的潜力十分巨大。在我看来，这是加强商业联系最有效的途径。”让-吕克·克吕克表示。
+
+会谈结束时，双方重申，愿进一步深化交通领域互利合作，推动各项联合倡议落地实施。
+
+> 原文出處：[哈萨克斯坦与比利时有望开通直飞航线](https://cn.inform.kz/news/yushiyoukai-afb24dcc/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 阿拉湖与巴尔喀什湖接待游客230万人次 哈萨克斯坦国内游持续升温
 
 *2026-12-09 09:36*
@@ -1640,7 +1708,7 @@ Photo credit: Kazakh Ministry of Artificial Intelligence and Digital Development
 
 * * * * * * *
 
-<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=800&ssl=1&quality=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fguojiahuigong-81eecddb%2F%3Bh%25u6258%25u5361%25u8036%25u592B%25u603B%25u7EDF%25u4F1A%25u89C1%25u4E9A%25u9A6C%25u900A%25u7F51%25u7EDC%25u670D%25u52A1%25u516C%25u53F8%25u526F%25u603B%25u88C1%3B0.24220449470481253&q=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
 
 © 2026 哈萨克国际通讯社
 
@@ -1868,11 +1936,57 @@ Photo credit: Kazakh Ministry of Artificial Intelligence and Digital Development
 
 * * * * * * *
 
-<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=800&ssl=1&quality=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fguojiahuigong-81eecddb%2F%3Bh%25u6258%25u5361%25u8036%25u592B%25u603B%25u7EDF%25u4F1A%25u89C1%25u4E9A%25u9A6C%25u900A%25u7F51%25u7EDC%25u670D%25u52A1%25u516C%25u53F8%25u526F%25u603B%25u88C1%3B0.24220449470481253&q=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
 
 © 2026 哈萨克国际通讯社
 
 > 原文出處：[卡拉干达—阿斯塔纳公路345辆汽车滞留，交通已开始分批恢复](https://cn.inform.kz/news/gong345yikaifen-8d3afeee/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 欧亚经济联盟批准农业产业领域联合项目融资规则
+
+*2026-12-11 07:26*
+
+中文
+
+* 分析
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+
+07:26, 11 12月 2026
+
+（哈萨克国际通讯社讯）据欧亚经济委员会官网消息，欧亚政府间理事会批准了欧亚经济联盟成员国农业产业综合体领域联合合作项目的遴选及实施过程中提供资金支持的相关规定。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-10-27/0a7469e5-5162-46e0-8848-b686f1459257.avif?w=800&ssl=1&quality=75" alt="Image 8: Бәсекелестіктен мемлекеттік сатып алуға дейін: Құрылтай ЕАЭО туралы шартқа өзгерістер енгізбек"></div><p align="center"><em>Image 8: Бәсекелестіктен мемлекеттік сатып алуға дейін: Құрылтай ЕАЭО туралы шартқа өзгерістер енгізбек</em></p>
+
+Фото: Kazinform/ЖИ
+
+该文件明确了欧亚经济联盟成员国企业参与联合项目的条件及获得资金支持的具体程序。
+
+根据规定，文件对项目遴选标准、借款人和金融机构应满足的要求、申请提交程序，以及各方在实施合作项目过程中的责任作出了明确规定，为农业产业领域资金支持机制的实际运行奠定了基础。
+
+该机制以欧亚经济联盟现行工业合作支持机制为基础制定，并沿用其主要条件。贷款利息补贴标准为项目融资所使用的本国货币基准（再融资）利率的100%，单个项目每年可获得的最高补贴金额为3.5亿俄罗斯卢布。同时，参与该机制的银行贷款利率不得高于基准利率6.5个百分点以上。
+
+联合合作项目可涵盖材料和设备供应、工程技术及建筑服务，以及以财产形式出资等内容。考虑到农业产业综合体的行业特点，项目还可涉及科学研究、土地租赁、农作物种植及畜禽养殖等相关服务。
+
+欧亚经济委员会工业和农业产业综合体事务部长戈阿尔·巴尔谢吉扬表示，将资金支持机制扩大至农业领域，将为实施联合合作项目创造更多机遇。
+
+> 我们希望，将合作项目支持机制扩大至农业产业综合体领域，能够为相关行业企业实施高科技项目创造更多机会，并有助于充分释放联盟成员国农业产业综合体的整体发展潜力。——巴尔谢吉扬说。
+
+上述决定将在《关于修订〈欧亚经济联盟条约〉中有关成员国实施农业产业综合体领域联合合作项目时提供资金支持条款的议定书》正式生效之日起实施。该议定书于2026年6月签署。
+
+据此前报道，2025年，欧亚经济联盟成员国共获得144亿美元的进口关税收入。
+
+木合塔尔 木拉提 编译
+
+* * * * * * *
+
+<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=800&ssl=1&quality=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
+
+© 2026 哈萨克国际通讯社
+
+> 原文出處：[欧亚经济联盟批准农业产业领域联合项目融资规则](https://cn.inform.kz/news/jingyeye-74c5f3cf/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2168,6 +2282,78 @@ Photo credit: Kazakh Ministry of Artificial Intelligence and Digital Development
 
 
 ---
+### 25岁哈萨克斯坦女海员担任油轮大副：下一目标是成为船长
+
+*2026-10-31 10:00*
+
+10:00, 31 10月 2026
+
+（哈萨克国际通讯社讯）年仅25岁的哈萨克斯坦女海员努赖·阿比尔卡诺娃（Нұрай Абилканова），目前已是一艘油轮的大副，负责组织船员工作、监督货物装卸及保障船舶安全。据 哈萨克斯坦El.kz网站报道 ，她是目前哈萨克斯坦船队中唯一担任船舶大副职务的女性。入行仅4年，她便从三副晋升至大副，并积累了国际航运工作经验。
+
+努赖出生并成长于哈萨克斯坦克孜勒奥尔达市。从小，她便对海上旅行、遥远国度和航海故事充满兴趣。2022年，她毕业于哈萨克斯坦—英国技术大学下属的哈萨克斯坦海事学院，主修船舶驾驶相关专业。
+
+毕业后，努赖在一艘油轮上担任三副，随后进入国际商船队，在包括集装箱船在内的多种船舶上担任二副，最终晋升为大副。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-10-30/6ba42934-d0a4-46ef-b8a4-0ac888dc99bb.webp?w=800&ssl=1&quality=75" alt="Image 1: ا"></div><p align="center"><em>Image 1: ا</em></p>
+
+Фото: Нұрай Абилканованың жеке мұрағатынан
+
+谈及最初的职业选择，她表示，起初并未完全意识到海员工作的艰辛，但希望挑战自己，尝试一个与众不同的领域。
+
+> “海洋教会了我遵守纪律，也让我学会为自己的决定承担责任。”努赖说。
+
+在男性占多数的航运行业，努赖的职业发展并非一帆风顺。
+
+她回忆，刚参加工作时，部分同事对她的专业能力缺乏信任，甚至有人拒绝执行她下达的工作指令。
+
+> “不能说所有分歧都是因为我是女性，但在以男性为主的航运行业，女性往往需要不断证明自己的能力。除了做好本职工作，还必须展现决策能力、责任意识和团队管理能力。我希望同事们认可我，是因为我是合格的专业人员，而不是因为我的性别。”
+
+面对这些情况，努赖选择通过专业知识、清晰的工作安排和公正的管理方式赢得同事的尊重。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-10-30/b2170d29-a4f3-46bd-80bc-66941edba41f.webp?w=800&ssl=1&quality=75" alt="Image 2: ا"></div><p align="center"><em>Image 2: ا</em></p>
+
+目前，她所在油轮共有12名船员。作为大副，她负责协调甲板人员及其他驾驶员的工作，监督货物装卸、压载水作业和设备运行，并确保各项操作符合安全要求。
+
+她表示，油轮运输尤其需要严格遵守安全规范，因为任何操作失误都可能危及船员生命、船舶安全及海洋环境。
+
+> “最困难的是同时监督多项工作，并准确判断优先顺序。遇到突发情况时，必须保持冷静，知道什么时候可以独立作出决定，什么时候需要立即向船长报告。”
+
+努赖也曾亲身经历海上险情。学生时期，她在大西洋一艘帆船上实习时遭遇强烈风暴。这段经历让她深刻认识到团队协作和应急准备的重要性。
+
+> “真正的专业能力并不意味着完全没有恐惧，而是在困难情况下能够控制情绪、正确判断形势，并及时采取必要措施。有时候，在海上无所作为与作出错误决定同样危险。”
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-10-30/3c17ab82-c302-4e33-881d-eea3746323a9.webp?w=800&ssl=1&quality=75" alt="Image 3: ا"></div><p align="center"><em>Image 3: ا</em></p>
+
+海员工作的另一大挑战是长期远离家人。
+
+努赖目前实行两个月出海、两个月休假的工作制度，此前也曾经历过持续半年以上的航行。
+
+她坦言，长时间在船上生活，不仅需要适应高强度工作，还需要学会与不同性格的同事相处。由于经常错过生日和家庭聚会，与亲人团聚的时光显得格外珍贵。
+
+谈及收入，她表示，海员薪酬因职务、经验、船舶类型和雇主而异。国际船队与哈萨克斯坦国内船队在薪酬待遇、劳动条件和社会保障方面也存在明显差异。
+
+她认为，哈萨克斯坦应进一步关注海员劳动权益保护，并参考国际标准完善相关法律制度。
+
+努赖的航海经历已带她到访葡萄牙、南非、阿联酋、伊朗、阿塞拜疆、荷兰、土耳其和俄罗斯等国家，以及大西洋和加勒比海部分岛屿。
+
+不过，她指出，海员的海外经历与普通旅游不同。即使船舶停靠港口，船员也未必有时间上岸游览。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-10-30/6df04345-c178-49b2-8f71-9b912b1e7b18.webp?w=800&ssl=1&quality=75" alt="Image 4: ا"></div><p align="center"><em>Image 4: ا</em></p>
+
+对于未来，努赖有着明确的职业目标——成为一名真正的船长。
+
+> “成为船长是我的主要目标。这不仅意味着职业上的进一步晋升，也意味着承担更大的责任。我希望不断学习、积累经验，在更高层次上运用自己的专业知识。”
+
+她还希望未来能够帮助更多年轻女性进入航运行业，打破社会对职业性别的传统认知。
+
+> “一个人的专业能力不取决于性别，真正重要的是知识、经验、责任感和团队合作能力。如果我的经历能够让其他女孩相信，她们也可以在这一领域取得成功，那么我的努力就是值得的。”
+
+努赖表示，希望未来继续提升专业能力，为哈萨克斯坦航运业的发展作出自己的贡献。
+
+> 原文出處：[25岁哈萨克斯坦女海员担任油轮大副：下一目标是成为船长](https://cn.inform.kz/news/25daxiayishichengweichang-14168ff3/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 托卡耶夫总统会见约翰迪尔公司管理层
 
 *2026-12-14 03:04*
@@ -2252,7 +2438,7 @@ Photo credit: Kazakh Ministry of Artificial Intelligence and Digital Development
 
 * * * * * * *
 
-<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=800&ssl=1&quality=75" alt="Image 14: LiveInternet"></div><p align="center"><em>Image 14: LiveInternet</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcounter.yadro.ru%2Fhit%3Ft44.6%3Br%3Bs1280%2A1280%2A24%3Buhttps%253A%2F%2Fcn.inform.kz%2Fnews%2Fguojiahuigong-81eecddb%2F%3Bh%25u6258%25u5361%25u8036%25u592B%25u603B%25u7EDF%25u4F1A%25u89C1%25u4E9A%25u9A6C%25u900A%25u7F51%25u7EDC%25u670D%25u52A1%25u516C%25u53F8%25u526F%25u603B%25u88C1%3B0.24220449470481253&q=75" alt="Image 14: LiveInternet"></div><p align="center"><em>Image 14: LiveInternet</em></p>
 
 © 2026 哈萨克国际通讯社
 
@@ -2732,11 +2918,19 @@ Photo credit: Anadolu Agency
 ---
 ### 欧洲高温天气致逾1.2万人死亡
 
-*2026-07-17 09:55｜更新：2026-07-17 10:10｜木合塔尔 木拉提*
+*2026-07-17 09:55*
+
+中文
+
+* 分析
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+
+09:55, 17 7月 2026
 
 （哈萨克国际通讯社讯）6月底席卷西欧的极端高温天气已造成超过1.2万人死亡。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261010050804im_%2Fhttps%3A%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-16%2Fc44f5ca9-3c10-441b-9b7e-ed58e34c3a58.webp&q=75" alt="аптап ыстық"></div><p align="center"><em>аптап ыстық</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-16/c44f5ca9-3c10-441b-9b7e-ed58e34c3a58.webp?w=800&ssl=1&quality=75" alt="Image 8: аптап ыстық"></div><p align="center"><em>Image 8: аптап ыстық</em></p>
 
 Фото: Magnific
 
@@ -2746,13 +2940,21 @@ Photo credit: Anadolu Agency
 
 世界卫生组织欧洲区域办事处主任汉斯·克鲁格表示，此类死亡事件中的大部分原本可以避免。
 
-“许多国家政府仍将高温视为普通天气现象，而非公共卫生紧急事件。今年夏天已经清楚表明，这种认识可能带来怎样的后果。”他说。
+> “许多国家政府仍将高温视为普通天气现象，而非公共卫生紧急事件。今年夏天已经清楚表明，这种认识可能带来怎样的后果。”他说。
 
 6月22日至28日期间，德国部分地区气温超过41摄氏度。同期，德国约有2.39万人死亡，较两周前增加7100人。
 
 研究显示，高温天气相关死亡者中，大多数为65岁以上老年人。持续高温可能引发中暑，并加重心血管系统和呼吸系统疾病。
 
 专家指出，随着气候变化加剧，极端高温天气可能更加频繁且持续时间更长。提前做好医疗卫生系统准备，并及时向公众发布预警，是减少人员伤亡的重要措施。
+
+木合塔尔 木拉提 编译
+
+* * * * * * *
+
+<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=800&ssl=1&quality=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
+
+© 2026 哈萨克国际通讯社
 
 > 原文出處：[欧洲高温天气致逾1.2万人死亡](https://cn.inform.kz/news/gaotian12ren-13c2a570/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -2949,6 +3151,48 @@ Photo credit: Kazinform/AI
 © 2026 哈萨克国际通讯社
 
 > 原文出處：[哈萨克斯坦与德国商定将双边定期客运航班增至每周38班](https://cn.inform.kz/news/yuguodingjiangding38-2f1377f8/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 运力翻倍：经俄发往白俄罗斯的哈萨克斯坦货运列车将增至每日17列
+
+*2026-12-11 10:04*
+
+中文
+
+* 分析
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+
+10:04, 11 12月 2026
+
+（哈萨克国际通讯社讯）据哈萨克斯坦国家铁路公司（kazakhstan temir zholy，KTZ）新闻处消息，哈萨克斯坦与俄罗斯就扩大铁路货运规模达成一致，每日接收的哈萨克斯坦发往白俄罗斯方向货运列车数量将由8列增至17列。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-10-30/a76eb425-dc6c-428f-bc3a-9ef53ff988a1.avif?w=800&ssl=1&quality=75" alt="Image 8: Қирғизистон аҳолиси Хитойга поездда қатнай олади"></div><p align="center"><em>Image 8: Қирғизистон аҳолиси Хитойга поездда қатнай олади</em></p>
+
+Фото: Kazinform
+
+日前，哈萨克斯坦国家铁路公司董事会主席叶尔塞因·纳哈斯帕耶夫与俄罗斯铁路股份公司总经理兼董事会主席奥列格·别洛泽罗夫在莫斯科举行会谈，围绕落实两国元首达成的重要共识以及深化战略合作协议展开讨论。
+
+数据显示，2026年前11个月，哈俄双边铁路货运总量同比增长3%，突破8800万吨；过境运输量同比增长4.8%，达到2650万吨。其中，“中国—欧洲—中国”路线集装箱运量同比增长17%，达33.45万标准箱（TEU）。
+
+会谈期间，哈方重点关注保障出口货物稳定运输以及共同制定具有竞争力的运价政策。双方还就国际运输走廊建设、提升跨国铁路交接站通行能力以及扩大电子运输单证应用等议题交换了意见。
+
+在莫斯科会谈前夕，哈萨克斯坦、俄罗斯和白俄罗斯三国铁路企业代表举行了三方会晤，商定将俄白铁路口岸每日接收列车总量由38列增至50列。随后，哈俄两国铁路部门进一步明确将哈萨克斯坦发往白俄罗斯方向的日均货运列车接收量从8列提高至17列。
+
+哈萨克斯坦国家铁路公司指出，上述共识将显著提升哈萨克斯坦出口商品在该方向的运输规模，助力释放经贸潜力并提高国际货运效率。
+
+此前有报道称，哈萨克斯坦正推进机车车辆更新计划，预计2025年至2030年期间采购各类型机车逾900台；2026年计划采购的256台机车中，目前已交付214台。
+
+达娜 努尔巴克提 编译
+
+* * * * * * *
+
+<div align="center"><img src="https://i3.wp.com/counter.yadro.ru/hit?w=800&ssl=1&quality=75" alt="Image 10: LiveInternet"></div><p align="center"><em>Image 10: LiveInternet</em></p>
+
+© 2026 哈萨克国际通讯社
+
+> 原文出處：[运力翻倍：经俄发往白俄罗斯的哈萨克斯坦货运列车将增至每日17列](https://cn.inform.kz/news/fafangdejiangri17-25c6e313/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -3304,21 +3548,25 @@ Legacy multi-author rendering via news.Authors removed
 ---
 ### 哈乌两国正推进80个总值18亿美元合作项目
 
-*2026-07-24 13:50｜更新：2026-07-25 10:21｜达娜 努尔巴克提*
+*2026-07-24 13:50*
+
+13:50, 24 7月 2026
 
 （哈萨克国际通讯社讯）哈萨克斯坦总理沃勒扎斯·别克帖诺夫与乌兹别克斯坦总理阿卜杜拉·阿里波夫日前在阿克套共同主持召开哈乌双边合作联合政府间委员会第二十三次会议，就深化经贸、投资、工业、交通运输等领域合作进行深入磋商。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261007165705im_%2Fhttps%3A%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-24%2Fc45f5885-7f07-45fe-ba17-1fd269dbf899.webp&q=75" alt="Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд"></div><p align="center"><em>Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд</em></p>
-
-Фото: пресс-служба Правительства РК
 
 会议首先以小范围形式举行，双方回顾了两国元首达成共识的落实情况，并确定了下一阶段合作重点。
 
 别克帖诺夫表示，在哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫和乌兹别克斯坦总统沙夫卡特·米尔济约耶夫的共同推动下，哈乌全方位合作持续深化，已成为中亚地区国家合作的典范。去年11月托卡耶夫总统对乌兹别克斯坦进行国事访问，进一步彰显了两国伙伴关系的高水平和互信基础。
 
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-24/5d6c7781-a95c-430c-a2fb-bfe5c563edb2.webp?w=800&ssl=1&quality=75" alt="Image 1: Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд"></div><p align="center"><em>Image 1: Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд</em></p>
+
+Фото: пресс-служба Правительства РК
+
 阿里波夫表示，今年两国元首在布哈拉、阿斯塔纳和突厥斯坦举行会晤期间，为两国政府进一步拓展合作明确了具体任务。乌方愿采取一切必要措施落实相关部署，推动经贸、投资、工业、交通、地方合作及人文交流取得更多成果。
 
 数据显示，2025年哈乌双边贸易额达到48亿美元。2026年前五个月，两国贸易额同比增长37%，达到23亿美元。哈萨克斯坦在冶金、机械制造、石油化工、化工、制药、交通运输装备及建材等领域具有较大出口潜力。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-24/c089346b-e45a-44f0-845b-1355cbac437d.webp?w=800&ssl=1&quality=75" alt="Image 2: Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд"></div><p align="center"><em>Image 2: Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд</em></p>
 
 别克帖诺夫强调，应高质量落实总金额78亿美元的投资与贸易合作路线图，通过实施相关项目推动贸易结构多元化、扩大双向贸易并吸引更多投资，其中工业合作仍是双方合作的重要方向。
 
@@ -3326,17 +3574,23 @@ Legacy multi-author rendering via news.Authors removed
 
 双方还讨论了交通互联互通和物流通道建设。2025年，哈乌铁路货运量同比增长16%，达到3230万吨。为进一步提升运输能力，两国制定了联合行动计划，拟将铁路运输通道年通行能力由3500万吨提升至6000万吨。
 
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-24/556fbb05-08fd-4b23-9d6d-8ba3105cb6d9.webp?w=800&ssl=1&quality=75" alt="Image 3: Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд"></div><p align="center"><em>Image 3: Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд</em></p>
+
 别克帖诺夫表示，应继续加强铁路基础设施建设，进一步拓展与中亚国家的运输联系，并建议研究升级两国相邻铁路区段、增设新的边境口岸。
 
 会议还指出，哈萨克斯坦港口基础设施利用率持续提升，双方在公路运输领域合作不断深化。通过在E-Permit系统中实施外国运输许可证电子交换机制，四年来许可证发放数量增长逾10倍，边境通关时间由9小时缩短至30分钟。
 
 在水资源领域，双方重申将在相互理解、兼顾双方利益的基础上继续深化合作。
 
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-24/0f9b5bb0-e4ea-4813-afa0-426a445a9939.webp?w=800&ssl=1&quality=75" alt="Image 4: Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд"></div><p align="center"><em>Image 4: Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд</em></p>
+
 双方还强调加强文化和人文交流的重要性。目前，两国正共同推进将两国历史文化遗产联合申报为联合国教科文组织世界遗产项目——“丝绸之路：费尔干纳—锡尔河走廊”。
 
 会议期间，哈萨克斯坦贸易和一体化部长阿尔曼·沙卡利耶夫、交通部长努尔兰·绍兰巴耶夫、水资源和灌溉部副部长塔尔加特·莫梅舍夫，以及乌兹别克斯坦投资、工业和贸易部长拉济兹·库德拉托夫、交通部长伊尔霍姆·马赫卡莫夫、水利部第一副部长佐基尔·伊什普拉托夫分别作专题汇报。
 
 会议结束后，双方一致同意进一步加强工业、交通运输及过境物流等领域合作，并签署了哈乌双边合作联合政府间委员会第二十三次会议议定书。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-24/7c1b9b38-4a61-4c49-bf67-087ec4354512.webp?w=800&ssl=1&quality=75" alt="Image 5: Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд"></div><p align="center"><em>Image 5: Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд</em></p>
 
 > 原文出處：[哈乌两国正推进80个总值18亿美元合作项目](https://cn.inform.kz/news/liangguozhengjin80ge18zuo-f1a90fa0/)｜授權：版權屬哈薩克哈通社（Kazinform）及公眾｜自動轉載整理，如有出入以原文為準
 

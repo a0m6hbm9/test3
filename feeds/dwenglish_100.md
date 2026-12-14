@@ -1,3 +1,15 @@
+### Deadly earthquake jolts northwest China
+
+*2026-12-14 06:01*
+
+Snow and blocked roads slow rescue efforts as dozens remain trapped and temperatures stay below freezing. Local authorities put the magnitude at 5.8.
+
+標籤：News
+
+> 原文出處：[Deadly earthquake jolts northwest China](https://www.dw.com/en/deadly-earthquake-jolts-northwest-china/a-80214901?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Why earthlings want new rules to keep companies from cluttering space
 
 *2026-12-14 05:38*
@@ -223,18 +235,6 @@ Kryvyi Rih was once an industrial powerhouse, but key production sites are shutt
 標籤：World
 
 > 原文出處：[Ukrainian steel town in dire straits as Russia's war grinds on](https://www.dw.com/en/ukrainian-steel-town-in-dire-straits-as-russia-s-war-grinds-on/a-80193361?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### India: Escaped tiger recaptured after days on the loose
-
-*2026-12-13 06:47*
-
-A dayslong search for an escaped tiger using drones and even elephants has been successful. The prodigal animal is now in the care of vets.
-
-標籤：News
-
-> 原文出處：[India: Escaped tiger recaptured after days on the loose](https://www.dw.com/en/india-escaped-tiger-recaptured-after-days-on-the-loose/a-80211086?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

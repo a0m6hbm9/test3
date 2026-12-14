@@ -382,7 +382,7 @@
 
 <div align="center"><img src="https://www.inmediahk.net/files/column_images/202612010mnbhgjfvgh.png"></div>
 
-【獨媒報導】 任天堂明日起至12月21日，於尖沙咀梳士巴利花園草地舉辦「Nintendo Switch 2 Winter Holiday Experience 2026」，現場設超級瑪利歐冬日木屋，集合5款遊戲試玩及商品販賣區。《Pikmin Bloom》首度香港舉行「MINI WALK！」活動，在尖沙咀一帶設6個「特殊地點」，玩家到達每個地點可獲得金色花苗及特別明信片，更有機會得到「雪花飾品皮克敏」。
+【獨媒報導】 任天堂明日起至12月21日，於尖沙咀梳士巴利花園草地舉辦「Nintendo Switch 2 Winter Holiday Experience 2026」，現場設超級瑪利歐冬日木屋，集合5 款遊戲試玩及商品販賣區。《Pikmin Bloom》首度香港舉行「MINI WALK！」活動，在尖沙咀一帶設6個「特殊地點」，玩家到達每個地點可獲得金色花苗及特別明信片，更有機會得到「雪花飾品皮克敏」。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55700733625_f9a2ea44a7_b.jpg&q=75"></div>
 
@@ -392,7 +392,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55700334211_a00cedd90e_b.jpg&q=75"></div>
 
-梳士巴利花園草地至星光大道一帶，另設有5個集印點，市民試玩任何一款遊戲後，可獲得一張集印單，集齊印章可換領一支投影電筒筆，每日限量300份。而 Nintendo Switch Online 付費計劃玩家，完成 Nintendo Account 簽到，並符合相關領取資格，可獲得限定虛擬頭像零件。
+梳士巴利花園草地至星光大道一帶，另設有5個集印點，市民試玩任何一款遊戲後，可獲得一張集印單，集齊印章可換領一支投影電筒筆，每日限量300份。而Nintendo Switch Online付費計劃玩家，完成Nintendo Account 簽到，並符合相關領取資格，可獲得限定虛擬頭像零件。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55699347392_bc4a037ef3_b.jpg&q=75"></div>
 
@@ -402,9 +402,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55699347367_c4378f8c8d_b.jpg&q=75"></div>
 
-同時《Pikmin Bloom》首次香港舉辦「MINI WALK！」，尖沙咀及海旁設6個「特殊地點」，包括海港城、iSquare英皇戲院、碼頭巴士總站、梳士巴利花園草地、K11 Art Mall 露天廣場及K11 MUSEA ，玩家到達每個地點可獲得金色花苗及特別明信片，現場亦設 Pikmin「AR拍照區」，市民現場領取整理券後，每張最多4人一同參與拍照體驗。
+同時《Pikmin Bloom》首次香港舉辦「MINI WALK！」，尖沙咀及海旁設6個「特殊地點」，包括海港城、iSquare英皇戲院、碼頭巴士總站、梳士巴利花園草地、K11 Art Mall 露天廣場及K11 MUSEA ，玩家到達每個地點可獲得金色花苗及特別明信片，現場亦設Pikmin「AR拍照區」，市民現場領取整理券後，每張最多4人一同參與拍照體驗。
 
-《Pikmin Bloom》遊戲代表分享，梳士巴利花園草地有機會遇到「雪花飾品皮克敏」，指雪花飾品皮克敏通常與天氣連動，只有真實世界下雪才會出現，所以真的很難遇到，更可能是大家第一次有機會在香港拿到，並會遇到有些較常見飾品皮克敏，大家可以趁今次機會收藏。
+《Pikmin Bloom》遊戲代表Lara Fernández Sánchez分享，梳士巴利花園草地有機會遇到「雪花飾品皮克敏」，指雪花飾品皮克敏通常與天氣連動，只有真實世界下雪才會出現，所以真的很難遇到，更可能是大家第一次有機會在香港拿到，並會遇到有些較常見飾品皮克敏，大家可以趁今次機會收藏。
 
 > 原文出處：[任天堂尖沙咀設冬日木屋 首辦《Pikmin Bloom》MINI WALK](https://www.inmediahk.net/node/%E7%94%9F%E6%B4%BB/%E4%BB%BB%E5%A4%A9%E5%A0%82%E5%B0%96%E6%B2%99%E5%92%80%E8%A8%AD%E5%86%AC%E6%97%A5%E6%9C%A8%E5%B1%8B-%E9%A6%96%E8%BE%A6%E3%80%8Apikmin-bloom%E3%80%8Bmini-walk)｜授權：未見公開授權條款（預設版權保留）｜自動轉載整理，如有出入以原文為準
 

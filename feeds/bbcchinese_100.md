@@ -66,7 +66,7 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 不過，卡內基國際和平基金會的分析認為，華盛頓在很大程度上把這次峰會當作「習特會」的背景板，特朗普想把成果做成展示他與習近平「良好個人關係」的舞台。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0194%2Flive%2Fbb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp&q=75" alt="Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。"></div><p align="center"><em>Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F25f3%2Flive%2Febcc2e90-f6d5-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="一個人坐在長椅上，望向大海。"></div><p align="center"><em>一個人坐在長椅上，望向大海。</em></p>
 
 比宣言更早到來的懸念，是在週日的邁阿密機場。
 
@@ -167,6 +167,8 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 圖像加註文字， 特朗普在1985年買下了位於棕櫚灘的海湖莊園。
 
 美國總統與佛羅里達州的關係可追溯至四十多年前。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F25f3%2Flive%2Febcc2e90-f6d5-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="一個人坐在長椅上，望向大海。"></div><p align="center"><em>一個人坐在長椅上，望向大海。</em></p>
 
 1985年，特朗普買下位於棕櫚灘島的豪華豪宅馬阿拉歌，距離多拉爾約一小時車程。「佛羅里達對特朗普一直很重要。但最初，他的焦點在馬阿拉歌，自第一任期以來，他就把它當作『冬季白宮』。」《邁阿密先驅報》記者克萊爾·赫德爾斯（Claire Heddles）今年3月告訴BBC西語部。
 
@@ -452,6 +454,8 @@ MH370原本是一班從吉隆坡飛往北京的定期航班。這架波音777客
 
 梁傑財的家人表示，他們希望他的死亡能促進不同社群團結，而不是造成分裂。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F25f3%2Flive%2Febcc2e90-f6d5-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="一個人坐在長椅上，望向大海。"></div><p align="center"><em>一個人坐在長椅上，望向大海。</em></p>
+
 吳律師向BBC表示：「他們想傳達團結一致的訊息。」
 
 梁傑財的表弟吳繼明（音譯Jiming Wu）在布魯克林的悼念活動上發言，感謝現場及世界各地人士的支持。他引用一句中國俗語，呼籲大家團結。
@@ -536,7 +540,7 @@ MH370原本是一班從吉隆坡飛往北京的定期航班。這架波音777客
 
 那年夏天，她是約1,200萬名爭取理想工作的應屆畢業生之一。截至8月，16至24歲青年失業率達到18.9%，創下自2023年調整統計方法、將全日制大學生排除在外以來的新高。網上隨處可見畢業生求職無果的故事。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0194%2Flive%2Fbb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp&q=75" alt="Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。"></div><p align="center"><em>Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F25f3%2Flive%2Febcc2e90-f6d5-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="一個人坐在長椅上，望向大海。"></div><p align="center"><em>一個人坐在長椅上，望向大海。</em></p>
 
 小張也感受到這種挫折：「很多同齡人都會有同感就是生不逢時，好像自己的努力再也難以撼動，已經既定成事實的，比如說貧富差距、階級差距這些。」
 
@@ -728,7 +732,7 @@ MH370原本是一班從吉隆坡飛往北京的定期航班。這架波音777客
 
 中國乘聯會數據顯示，9月日系品牌在華零售17.2萬輛，同比下跌33.5%。產量的收縮更為劇烈：《日經中文網》統計，今年4至9月，日本四大車企在華產量約102萬輛，較2020年巔峰時期萎縮超過六成。到11月，日系零售份額進一步滑落至9.2%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0194%2Flive%2Fbb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp&q=75" alt="Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。"></div><p align="center"><em>Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F25f3%2Flive%2Febcc2e90-f6d5-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="一個人坐在長椅上，望向大海。"></div><p align="center"><em>一個人坐在長椅上，望向大海。</em></p>
 
 東南亞是中國車滲透最快的區域。Mobility Global的數據顯示，在泰國，日系份額一年內下降8個百分點至56%，中國品牌上升11個百分點至32%；泰國的電動車市場，七成以上已被中國品牌佔據。印尼和菲律賓的中日份額差距，也分別收窄了16和7個百分點。
 
@@ -811,6 +815,8 @@ MH370原本是一班從吉隆坡飛往北京的定期航班。這架波音777客
 圖像來源， BBC News Chinese
 
 事發後，不少日本民眾到車站外悼念和獻花，當中也有中國留學生和在日華人。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0194/live/bb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp?w=800&ssl=1&quality=75" alt="Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。"></div><p align="center"><em>Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。</em></p>
 
 在東京就讀語言學校的中國留學生小李是其中一位，他說看到新聞報導後他感到非常難過。「她跟我的年紀是一樣的，都是19歲。」小李告訴BBC中文。
 
@@ -912,6 +918,8 @@ UHoai Chhoa也有點擔心，之後會否再發生針對中國人的暴力事件
 
 *2026-12-13 10:07｜大衛·羅伯森（David Robson）*
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F25f3%2Flive%2Febcc2e90-f6d5-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="一個人坐在長椅上，望向大海。"></div><p align="center"><em>一個人坐在長椅上，望向大海。</em></p>
+
 「孤獨網紅」推崇獨處時與思緒相伴的時光。科學顯示，他們的觀點或許有其道理——前提是你抱持著正確的心態。
 
 很少有事情比獨處更讓我沮喪。我屬於那種需要與人相伴才能充滿活力的人，因此即便只是短暫的獨處，對我來說也難以忍受。不過，或許我該轉換一下心態。
@@ -929,8 +937,6 @@ UHoai Chhoa也有點擔心，之後會否再發生針對中國人的暴力事件
 已有強力的證據顯示，重新定義人生事件可以有效地影響結果，就像我在我的作品《期望效應》（The Expectation Effect）一書中也探討過這一點。
 
 不妨參考有關探討人類對壓力態度的研究，「如果你將焦慮重新詮釋為興奮，你的表現會更好，你也會感到比較良好，」密西根大學研究員、即將就任耶魯大學心理學助理教授的米凱拉·羅德里格斯（Micaela Rodriguez）表示。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0194%2Flive%2Fbb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp&q=75" alt="Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。"></div><p align="center"><em>Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。</em></p>
 
 重新評估壓力甚至能影響我們的生理：如果我們將焦慮視為一種能量的徵兆，在經歷壓力事件後，心臟將會恢復得更快。
 
@@ -1096,8 +1102,6 @@ UHoai Chhoa也有點擔心，之後會否再發生針對中國人的暴力事件
 
 人工智能代理能協助用戶「辦事」，但科技專家警告，免費的應用背後有代價，大量個資或會被科技公司利用。「你覺得Meta和Muse會做慈善嗎？大家要醒一醒，不要只顧著使用，你使用會貢獻很多資料。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0194%2Flive%2Fbb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp&q=75" alt="Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。"></div><p align="center"><em>Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。</em></p>
-
 圖像加註文字， Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。
 
 美國科技公司Meta近日於香港、台灣推出名為「Muse」的人工智能代理（AI agent），迅速登上兩地的蘋果App Store免費應用程式排行榜首位。
@@ -1119,6 +1123,8 @@ Muse是一款人工智能代理，根據官網簡介，用戶可為Muse設定目
 Muse今年9月在美國率先推出，隨後10月底在英國推出，歐盟27國在12月7日開放使用。
 
 台灣和香港在12月10日開放使用。而中國大陸、澳門仍未開放使用。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F25f3%2Flive%2Febcc2e90-f6d5-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="一個人坐在長椅上，望向大海。"></div><p align="center"><em>一個人坐在長椅上，望向大海。</em></p>
 
 香港資訊科技商會榮譽會長方保僑向BBC中文表示，人工智能代理可以理解為「一位能夠代辦事情的數碼助手」，它與一般聊天機械人不同，不只回答問題或提供建議，更能在取得用戶同意後理解目標、拆解步驟、調用不同工具，並代為完成任務。
 
@@ -2542,6 +2548,8 @@ Christy全家居於最先起火的宏昌閣，她的丈夫逃生時在樓梯間�
 
 在激烈的台北選戰中，沈伯洋最終以66萬票、45.69%得票率，敗給蔣萬安的78萬票、53.72%得票率。不過，這已是民進黨自1998年陳水扁競逐連任失利以來，在台北市長選舉中的最佳成績。
 
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0194/live/bb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp?w=800&ssl=1&quality=75" alt="Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。"></div><p align="center"><em>Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pqhx4z.jpg.webp&q=75" alt="音頻加註文字， 觀看：台灣「九合一」選後民情與分析：藍綠陣營如何盤點得失？"></div><p align="center"><em>音頻加註文字， 觀看：台灣「九合一」選後民情與分析：藍綠陣營如何盤點得失？</em></p>
 
 Lillian說，她用了兩天來消化敗選的情緒，但仍樂見沈伯洋帶動綠營在全台灣的選情，也讓更多人認識她所支持的政治人物。
@@ -2904,6 +2912,8 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 
 路透社報道，2026年初，伊朗石油的售價一度較作為市場基準的布倫特原油每桶低10至11美元。
 
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0194/live/bb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp?w=800&ssl=1&quality=75" alt="Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。"></div><p align="center"><em>Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。</em></p>
+
 然而，這些貿易活動大多沒有反映在中國官方的海關數據中。根據船舶追蹤數據，伊朗石油經常在馬來西亞附近海域由一艘油輪轉運至另一艘油輪，抵達中國時則申報原產地為馬來西亞或印度尼西亞。
 
 中國海關上一次錄得直接從伊朗進口原油是在2022年，儘管船舶追蹤公司此後仍持續錄得大量伊朗石油運抵中國。
@@ -3039,6 +3049,8 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 根據聯合國世界糧食計劃署的數據，超過40%的人口——近1100萬人——仍處於營養不良狀態。
 
 「很多人這輩子從來沒去過餐廳，」一名2017年逃離朝鮮的女性告訴BBC。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0194/live/bb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp?w=800&ssl=1&quality=75" alt="Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。"></div><p align="center"><em>Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。</em></p>
 
 「外出吃一餐的費用，幾乎等於全家一個月的米錢。這是一大筆錢，」這名要求匿名的女性說。
 
@@ -3176,6 +3188,8 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 吃甚麼也很重要。他說，酒精是一種毒素，會在體內引發發炎反應，而高脂肪、高糖分的加工食品同樣如此。
 
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0194/live/bb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp?w=800&ssl=1&quality=75" alt="Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。"></div><p align="center"><em>Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。</em></p>
+
 他說：「兩者疊加後會形成雙重打擊，引發更強烈的發炎反應，可能使腦霧、噁心和腸胃不適等症狀變得更嚴重。」
 
 斯科利表示，外出飲酒前較理想的餐點選擇是全麥意大利麵（意粉）。由於其纖維含量高、消化速度較慢，因此能減緩酒精的吸收。
@@ -3255,6 +3269,8 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 她補充說：「因此，人們花費大量時間和金錢進行一些實際上可能正在破壞這道屏障的護理程序，這是很諷刺的。」
 
 最新潮流是「雙重清潔」。這種方法原本用於臉部，以清除化妝品和防曬霜。如今，一些網紅也開始將同樣做法用於身體，用沐浴露清洗兩次。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0194/live/bb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp?w=800&ssl=1&quality=75" alt="Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。"></div><p align="center"><em>Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。</em></p>
 
 但皮膚科顧問醫生、英國皮膚科醫生協會（British Association of Dermatologists）成員艾瑪·韋奇沃思（Dr Emma Wedgeworth）並不認同這種做法。
 
@@ -3390,6 +3406,8 @@ NASA署長賈里德·艾薩克曼（Jared Isaacman）表示，南希·格雷斯�
 
 NASA副署長尼基·福克斯（Nicky Fox）表示：「當你看到它時，可能會覺得那看起來像雜訊，但那些全都是令人驚嘆的恆星。它是離我們最近的鄰居之一。」
 
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0194/live/bb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp?w=800&ssl=1&quality=75" alt="Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。"></div><p align="center"><em>Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。</em></p>
+
 她說：「這是一個非常值得反覆觀測的地方。這裏的觀測大約花了24小時完成，相較之下，我們先前的望遠鏡需要花上數年時間才能做到這一點。」
 
 這座新天文台於8月30日從地球發射升空，能夠拍攝廣闊的太空全景影像。
@@ -3491,6 +3509,8 @@ BBC運用可公開獲取的技術，成功繞過了旨在防止 AI 散佈有害�
 英國政府向BBC表示，英國針對爆裂物設有嚴格法規，並期望所有網路平台採取強力措施，防止其係統遭濫用以進行非法活動。
 
 英國首相貝安德（Andy Burnham）上週警告 ，AI 正處於一個可能造成「重大危害」的「臨界點」。他表示，當英國明年接任二十國集團（G20）輪值主席國時，將推動各國領袖針對新的安全防護措施達成共識。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0194/live/bb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp?w=800&ssl=1&quality=75" alt="Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。"></div><p align="center"><em>Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。</em></p>
 
 首相指出，英國就業與退休金部（Department for Work and Pensions） 近期遭受的網路攻擊 ，極可能是利用 AI 工具所發動。因此，他希望能針對全球性的 AI 指導原則展開「新一輪的對話」。
 
@@ -3641,6 +3661,8 @@ BBC於4月取得了詳細的炸彈製作指南；四個月後，當我們重新�
 「這意味著兩個人實際上可能在同一則貼文下方看到不同版本的對話，」社群媒體顧問、《Geekout Newsletter》作者馬特·納瓦拉（Matt Navarra）說。
 
 他向BBC分析，Instagram、X、YouTube與Meta等平台，都會對留言進行排序：「具體系統各有不同，但整體原則相當普遍。我們都已習慣動態消息會個人化，但人們可能沒意識到，貼文下方的對話也可能被個人化。因此，留言區看起來像是公眾意見的中立快照，實際上平台可能正在決定你先看到哪些意見。」
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0194/live/bb2ff9d0-f548-11f1-a177-cdd300155b36.jpg.webp?w=800&ssl=1&quality=75" alt="Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。"></div><p align="center"><em>Meta今年9月起在多個國家、地區陸續推出人工智能代理Muse。</em></p>
 
 擁有Instagram與臉書的Meta發言人告訴BBC：「Instagram與Facebook的AI系統會以與你相關的順序顯示貼文留言，預測你最可能感興趣的內容。」
 

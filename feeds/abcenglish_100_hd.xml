@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title><![CDATA[ABC News English（澳洲廣播公司英文）]]></title>
-  <updated>2026-12-14T05:42:50+00:00</updated>
+  <updated>2026-12-14T06:12:52+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,44 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-14/royal-commission-big-build-cfmeu-administrator-michael-crosby/107496606</id>
+    <title><![CDATA[New CFMEU unit to revert "bikie club" to a union, royal commission hears]]></title>
+    <updated>2026-12-14T06:12:52+00:00</updated>
+    <author>
+      <name>Costa Haritos and Antonia O'Flaherty</name>
+    </author>
+    <content type="html"><![CDATA[<p>The CFMEU's administrator has created a new unit to screen all candidates for union leadership roles, with the power to veto those who have criminal records.
+</p>
+<hr/>
+<p>原文出處：<a href="https://www.abc.net.au/news/2026-12-14/royal-commission-big-build-cfmeu-administrator-michael-crosby/107496606">ABC News English（澳洲廣播公司英文）</a><br/>授權條款：版權屬澳洲廣播公司（ABC）及公眾<br/>ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。<br/>公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-14/royal-commission-big-build-cfmeu-administrator-michael-crosby/107496606"/>
+    <summary><![CDATA[The CFMEU's administrator has created a new unit to screen all candidates for union leadership roles, with the power to veto those who have criminal records.]]></summary>
+    <category term="Royal Commissions"/>
+    <category term="Corruption"/>
+    <published>2026-12-14T06:12:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-14/mercury-union-members-frustrated-by-stadium-stance/107495936</id>
+    <title><![CDATA[News Corp journalists call out Hobart newspaper's stadium stance]]></title>
+    <updated>2026-12-14T06:10:16+00:00</updated>
+    <author>
+      <name>Paddy Manning</name>
+    </author>
+    <content type="html"><![CDATA[<p>The journalists have expressed their solidarity with a long-time regular columnist, who quit after the Hobart newspaper refused to run his latest piece, which was critical of the Macquarie Point stadium.
+</p>
+<hr/>
+<p>原文出處：<a href="https://www.abc.net.au/news/2026-12-14/mercury-union-members-frustrated-by-stadium-stance/107495936">ABC News English（澳洲廣播公司英文）</a><br/>授權條款：版權屬澳洲廣播公司（ABC）及公眾<br/>ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。<br/>公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-14/mercury-union-members-frustrated-by-stadium-stance/107495936"/>
+    <summary><![CDATA[The journalists have expressed their solidarity with a long-time regular columnist, who quit after the Hobart newspaper refused to run his latest piece, which was critical of the Macquarie Point stadium.]]></summary>
+    <category term="Media"/>
+    <category term="Print Media"/>
+    <category term="Media Industry"/>
+    <category term="Information and Communication"/>
+    <published>2026-12-14T06:10:16+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-14/former-agency-boss-john-dicer-accused-of-corrupt-conduct/107498136</id>
     <title><![CDATA[Watchdog accuses former agency boss of serious corrupt conduct]]></title>
@@ -65,7 +103,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-14/adelaide-36ers-coach-trevor-gleeson-sacked/107496666</id>
-    <title><![CDATA[Breaking: Adelaide 36ers coach Trevor Gleeson has been sacked]]></title>
+    <title><![CDATA[Adelaide 36ers coach Trevor Gleeson has been sacked]]></title>
     <updated>2026-12-14T05:07:55+00:00</updated>
     <content type="html"><![CDATA[<p>Gleeson was only appointed to the role in May, after his predecessor Mike Wells quit a month on from the 36ers losing the NBL championship series in a decisive match against Sydney Kings.
 </p>
@@ -414,41 +452,5 @@
     <category term="Retail Industry"/>
     <category term="Art"/>
     <published>2026-12-14T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-14/australia-post-data-for-sale-on-dark-web/107490980</id>
-    <title><![CDATA[Australia Post data advertised for sale on dark web for $US15,000]]></title>
-    <updated>2026-12-13T23:22:24+00:00</updated>
-    <author>
-      <name>Ange Lavoipierre</name>
-    </author>
-    <content type="html"><![CDATA[<p>The stolen Australia Post database of more than 5 million customer records is being advertised for sale on the dark web for $US15,000.
-</p>
-<hr/>
-<p>原文出處：<a href="https://www.abc.net.au/news/2026-12-14/australia-post-data-for-sale-on-dark-web/107490980">ABC News English（澳洲廣播公司英文）</a><br/>授權條款：版權屬澳洲廣播公司（ABC）及公眾<br/>ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。<br/>公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-14/australia-post-data-for-sale-on-dark-web/107490980"/>
-    <summary><![CDATA[The stolen Australia Post database of more than 5 million customer records is being advertised for sale on the dark web for $US15,000.]]></summary>
-    <category term="Cyber Security"/>
-    <category term="Cyber Crime"/>
-    <category term="AI"/>
-    <category term="Data Privacy"/>
-    <published>2026-12-13T23:22:24+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-14/aston-martin-f1-ends-deal-with-military-drone-company-ondas/107495656</id>
-    <title><![CDATA[F1 team ends deal with military drone maker after staff walkout]]></title>
-    <updated>2026-12-13T23:01:11+00:00</updated>
-    <content type="html"><![CDATA[<p>The Aston Martin Formula 1 team has ended a partnership with Florida-based Ondas, a company that announced in August it would build Israel's next-generation military tactical attack drones.
-</p>
-<hr/>
-<p>原文出處：<a href="https://www.abc.net.au/news/2026-12-14/aston-martin-f1-ends-deal-with-military-drone-company-ondas/107495656">ABC News English（澳洲廣播公司英文）</a><br/>授權條款：版權屬澳洲廣播公司（ABC）及公眾<br/>ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。<br/>公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-14/aston-martin-f1-ends-deal-with-military-drone-company-ondas/107495656"/>
-    <summary><![CDATA[The Aston Martin Formula 1 team has ended a partnership with Florida-based Ondas, a company that announced in August it would build Israel's next-generation military tactical attack drones.]]></summary>
-    <category term="Formula 1"/>
-    <category term="Motor Racing"/>
-    <category term="Sport"/>
-    <published>2026-12-13T23:01:11+00:00</published>
   </entry>
 </feed>

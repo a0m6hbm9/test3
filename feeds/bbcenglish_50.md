@@ -1,3 +1,23 @@
+### Woman raped by strangers after husband drugged her, tells BBC it could happen to anyone
+
+*2026-12-14 06:00*
+
+In an exclusive interview with BBC Newsnight, Joanne Young says she previously thought her 20-year marriage had been "happy".
+
+> 原文出處：[Woman raped by strangers after husband drugged her, tells BBC it could happen to anyone](https://www.bbc.co.uk/news/articles/c3grek95n90xo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Watch Joanne Young in BBC interview: 'I could have died'
+
+*2026-12-14 06:02*
+
+The mother tells BBC Newsnight she never suspected her husband's sexual abuse, and that what happened to her "could happen to anybody".
+
+> 原文出處：[Watch Joanne Young in BBC interview: 'I could have died'](https://www.bbc.co.uk/news/videos/c6x2ern0j8r9o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Burnham will call out Putin if he joins G20 via video
 
 *2026-12-14 01:18*
@@ -85,26 +105,6 @@ Temperatures could reach 17C this week with exceptionally mild air from the sub-
 In his first major speech, Yair Lapid says the plight of Palestinians in the Strip "contributed nothing to Israel's security".
 
 > 原文出處：[Israel's new foreign minister says suffering of Gazans is 'human tragedy'](https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Lacey Turner quit Strictly with suspected broken rib
-
-*2026-12-13 16:28*
-
-The EastEnders star and her professional dance partner Vito Coppola were due to appear in Saturday's semi-final show.
-
-> 原文出處：[Lacey Turner quit Strictly with suspected broken rib](https://www.bbc.co.uk/news/articles/cwe85exggxx3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Burnham rejects claims his Man City dealings look 'dodgy'
-
-*2026-12-13 21:00*
-
-The PM says he has acted with "full transparency" in declaring the events he attended during his time as Mayor of Greater Manchester.
-
-> 原文出處：[Burnham rejects claims his Man City dealings look 'dodgy'](https://www.bbc.co.uk/news/articles/cry86zpj7vy5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

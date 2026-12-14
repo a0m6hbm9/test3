@@ -360,6 +360,164 @@
 
 
 ---
+### 12月台股期指漲544點
+
+*2026-12-14 14:02*
+
+（中央社台北14日電）台北股市今天終場漲213.78點，收37028.17點。12月台指期以37066點作收，上漲544點，與現貨相較，正價差37.83點。
+
+台灣期貨交易所為近2個月指數期貨契約訂定開盤參考價為，12月期貨36522點、明年1月期貨36673點。
+
+台股今天終場漲213.78點，收37028.17點，成交金額新台幣6153.7億元。
+
+12月台指期貨以37066點作收，漲544點，成交6萬2657口；明年1月期貨以37235點作收，漲562點，成交8548口。實際收盤價格以期交所公告為準。1151214
+
+台股反攻收斂 收漲逾200點站回37000點
+
+費半漲逾4%、台指期夜盤彈升 投顧：有利台股反彈
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：台指期貨、台北股市、台灣期貨交易所
+
+> 原文出處：[12月台股期指漲544點](https://www.cna.com.tw/news/afe/202612140122.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 12月電子期漲　金融期跌
+
+*2026-12-14 14:01*
+
+（中央社台北14日電）台北股市今天上漲213.78點，收37028.17點。12月電子期收2286.95點，上漲39點，逆價差3.89點；12月金融期收2966.2點，下跌7.4點，逆價差20.76點。
+
+12月電子期以2286.95點作收，上漲39點，成交79口。明年1月電子期以2310點作收，上漲46.3點，成交11口。
+
+電子現貨以2290.84點作收，上漲22.68點；12月電子期貨與現貨相較，逆價差3.89點。
+
+12月金融期以2966.2點作收，下跌7.4點，成交70口。明年1月金融期以3008.4點作收，上漲25.2點，成交7口。
+
+金融現貨以2986.96點作收，下跌0.39點；12月金融期貨與現貨相較，逆價差20.76點。實際收盤價以期交所公告為準。1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：電子現貨、金融期、台北股市、電子期
+
+> 原文出處：[12月電子期漲　金融期跌](https://www.cna.com.tw/news/afe/202612140121.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 健保放寬糖尿病GLP-1藥物給付　116年上路逾千人受惠
+
+*2026-12-14 13:52｜陳婕翎*
+
+（中央社記者 陳婕翎 台北14日電）每10人就有1人罹患糖尿病，健保放寬第2型糖尿病GLP-1藥物（俗稱瘦瘦針）給付條件，降低用藥門檻，明年元旦起生效，估逾千人受惠。醫界說，糖友及早用藥，實證可降心血管風險。
+
+衛生福利部中央健康保險署日前公告，放寬第2型糖尿病GLP-1類型治療藥物的健保給付條件，將特定患者的糖化血色素（HbA1c）門檻由8.5%調降至8.0%，並明確化心血管疾病相關給付條件，新制將於116年1月1日生效。
+
+健保署醫審及醫材組參議張惠萍向媒體說明，考量糖尿病患者人數眾多，且多有長期用藥需求，經115年8月藥物共同擬訂會議決議，新制預估嘉惠約2600名病人，挹注藥費約新台幣1.24億元。另外，配合這次擴增給付，經藥物共同擬訂會議決議，支付價從每支3585元調整為每支3283元。
+
+糖尿病關懷基金會執行長李弘元今天透過新聞稿表示，這次健保放寬給付，讓更多台灣病友有機會及早接受符合國際醫學實證的適切治療。糖尿病治療從傳統血糖控制，邁向以器官保護、降低重大心血管事件發生風險及延長健康餘命，新藥在這場治療典範轉變扮演關鍵角色。
+
+台灣約每10名成人就有1人罹患糖尿病。台大研究團隊今年發表的全國性研究顯示，20至44歲第2型糖尿病患者中，仍有23.5%的糖化血色素達8.5%以上，比例約為65歲以上患者的2.6倍。李弘元指出，大型臨床研究顯示，部分GLP-1類型藥物可顯著降低重大心血管事件相對風險。
+
+還有研究發現，113年糖尿病患者使用健保申報GLP-1藥物比例僅2.9%。糖尿病關懷基金會指出，這次給付條件將糖化血色素門檻由8.5%調降至8.0%，意味著病友不必等到血糖控制更差才能使用創新治療，可及早介入將血糖拉回目標範圍，使疾病獲得更好的控制。
+
+此外，健保原已針對合併重大心血管疾病的第2型糖尿病患者提供GLP-1藥物第二線治療給付。這次政策進一步明確化相關條件，包括心肌梗塞或急性冠心症病史、動脈粥狀硬化相關血管疾病曾接受再通術，如頸動脈或周邊動脈再通術、有症狀的周邊動脈疾病等狀況，明確納入給付範圍。
+
+糖尿病關懷基金會董事長蔡世澤表示，這次健保放寬給付，讓更多病友有機會在健康受到不可逆的傷害前，獲得適切治療。對糖尿病患者而言，及早獲得適切治療，不只是改善血糖數字，更有機會降低中風、腎衰竭需洗腎、心臟病等嚴重併發症風險。（編輯：吳素柔）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：李弘元、瘦瘦針、糖尿病關懷基金會、衛生福利部中央健康保險署、健保署、蔡世澤
+
+> 原文出處：[健保放寬糖尿病GLP-1藥物給付　116年上路逾千人受惠](https://www.cna.com.tw/news/ahel/202612140120.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 台股漲213.78點
+
+*2026-12-14 13:51*
+
+（中央社台北14日電）台北股市今天開高走低，收盤漲213.78點，為37028.17點，漲幅0.58%，成交金額新台幣6153.7億元。
+
+加權指數開盤為37321.96點，盤中最高37811.58點，最低36908.37點；不含金融股指數32793.17點，漲208.74點。
+
+八大類股漲跌幅：泥窯股跌1.03%、食品股跌0.12%、塑化股跌4.85%、紡織股跌0.11%、機電股漲0.98%、造紙股跌0.19%、營建股跌0.43%、金融股跌0.01%。
+
+委買張數2320萬36張，委賣張數1189萬6162張，成交張數871萬1591張。
+
+收盤時上漲358家，下跌663家，持平82家。
+
+成交量前5名個股為主動中信台灣收益、群益臺灣加權正2、元大台灣50正2、元大台灣50反1、主動統一台股增長。
+
+漲幅前5名個股為資通、中華資安、奧義賽博-KY創、訊連、北極星藥業-KY。
+
+跌幅前5名個股為宏旭-KY、華通、南亞、泰鼎-KY、隆銘綠能。1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：不含金融股指數、加權指數、台北股市
+
+> 原文出處：[台股漲213.78點](https://www.cna.com.tw/news/afe/202612140119.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 台股反攻收斂　收漲逾200點站回37000點
 
 *2026-12-14 13:47｜更新：2026-12-14 13:58｜江明晏*
@@ -375,12 +533,6 @@
 先進半導體需求旺 竹科2027年營業額挑戰2.95兆元
 
 外國人也瘋全民買股運動 直擊在台日韓港人看台股魅力
-
-費半漲逾4%、台指期夜盤彈升 投顧：有利台股反彈
-
-AI疑慮衝擊 金融三業10月持有股票市價大減5200億
-
-美股走揚助台股反彈 法人：前波低點不宜跌破待量能回流
 
 ---
 
@@ -450,7 +602,7 @@ AI疑慮衝擊 金融三業10月持有股票市價大減5200億
 ---
 ### 南韓戒嚴案首例定讞　前內政部長李祥敏涉內亂罪遭判9年
 
-*2026-12-14 13:44｜施施*
+*2026-12-14 13:44｜更新：2026-12-14 14:01｜施施*
 
 （中央社首爾14日綜合外電報導）南韓大法院（最高法院）今天維持前行政安全部長官（內政部長）李祥敏的9年有期徒刑判決。李祥敏因參與前總統尹錫悅2024年12月實施的緊急戒嚴行動，被控涉及內亂。
 
@@ -487,222 +639,6 @@ AI疑慮衝擊 金融三業10月持有股票市價大減5200億
 標籤：尹錫悅
 
 > 原文出處：[南韓戒嚴案首例定讞　前內政部長李祥敏涉內亂罪遭判9年](https://www.cna.com.tw/news/aopl/202612140116.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 新北U18史奎爾不畏勁敵先發好投　2歲開始打棒球目標大聯盟
-
-*2026-12-14 13:41｜謝靜雯*
-
-（中央社記者 謝靜雯 新北14日電）新北富邦U18棒球賽澳洲維多利亞今天與衛冕軍新北藍交手，先發投手史奎爾投4局失1分、展現壓制力；史奎爾2歲受爸爸影響開始接觸棒球，目標到美國大學隊打球、挑戰大聯盟。
-
-新北富邦國際城市U18棒球邀請賽澳洲維多利亞隊今天與地主新北藍隊交手，派出史奎爾（Darcy Squire）先發，新北藍隊前3棒打者都是今年亞洲青棒錦標賽台灣隊國手，史奎爾展現壓制力，開賽讓新北藍隊打者9上9下，直到4局才因投出觸身球保送、被敲安打掉分。
-
-史奎爾今天總計用49球投4局，僅被敲出2支安打，投出1次觸身球保送、失掉1分責失分。澳洲隊一度取得領先，但牛棚沒能守成，終場以1比2吞敗，史奎爾無關勝敗。
-
-史奎爾表示，知道新北藍隊在這個比賽已經完成8連霸，但沒有特別研究對方打者，站上投手丘想辦法投給打者打、讓打者打不好，抓下每個出局數。
-
-史奎爾首次出國就是來台灣，表示很喜歡台灣的氛圍，對球場設施印象很深刻，知道棒球是台灣的國球，也會看國際賽，但對台灣棒球沒有什麼特別的印象。
-
-史奎爾的爸爸也有打棒球，受到爸爸影響從2歲開始接觸棒球，9歲開始正式受棒球訓練，之後希望能到美國大學隊打球、目標挑戰美職大聯盟。（編輯：張銘坤）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：亞洲青棒錦標賽、新北藍隊、棒球
-
-> 原文出處：[新北U18史奎爾不畏勁敵先發好投　2歲開始打棒球目標大聯盟](https://www.cna.com.tw/news/aspt/202612140115.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 任滿前視察里長仍捧場　侯友宜：以為你們都不來了
-
-*2026-12-14 13:41｜王鴻國*
-
-（中央社記者 王鴻國 新北14日電）市長侯友宜任期即將屆滿，他今天視察貴子坑抽水站完工啟用，新莊泰山里長仍踴躍出席，讓他感動表示「我本來以為大家都不會來」，強調會做好基礎建設「離開才會比較安心」。
-
-侯友宜任期即將於24日屆滿，但他今天仍排滿「貴子坑抽水站」完工視察、興化市場BOT案開幕及新北市傳統市場競賽評核頒獎典禮等行程。因此，他對今天仍有許多里長及地方人士陪同視察表示感動。
-
-他視察抽水站工程時致詞表示，憑良心講一句話「我本來以為大家都不會來」，但這些基礎建設平常都看不到，只有碰到事情發生才發現有需要，而抽水站工程，因為貴子坑溪沿岸要做11個公園及景觀步道、自行車道，若底下的水沒有處理好，這些建設都無法推動。
-
-他表示，他8年來努力做事，因此，他今天很感動。尤其是塭仔圳是他心目中北部最重要的都市重劃案，若能做好，不僅對新莊好，也對整個新北市都好，他要做好基礎建設，「離開才會比較安心」，未來這些都要交給新市長李四川，因此，他要把基礎工作做好，也真的要謝謝大家。
-
-水利局長宋德仁指出，抽水站是防汛的最後一道防線，市府自108年至今已完成7座抽水站新（改）建，以及11座抽水站共49組抽水機組更新；今年已爭取到中央補助約新台幣25.48億元經費，接續辦理8座抽水站、38組機組更新。
-
-他表示，未來還有9座抽水站、34組機組更新計畫。同時透過抽水站提早溫機啟抽與預抽機制，他相信除了瞬間大雨宣洩不及少量積水外，新北市應該不再會有嚴重淹水災情。（編輯：林恕暉）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：新北市水利局、塭仔圳、侯友宜、李四川、宋德仁
-
-> 原文出處：[任滿前視察里長仍捧場　侯友宜：以為你們都不來了](https://www.cna.com.tw/news/aloc/202612140114.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### G20峰會邁阿密登場 川普將在自家俱樂部迎各國領袖
-
-*2026-12-14 13:40｜劉文瑜*
-
-（中央社佛州多羅14日綜合外電報導）美國總統川普今天將在邁阿密自家高爾夫俱樂部接待20國集團（G20）領袖，中國國家主席習近平將出席，俄羅斯總統普丁則預計透過視訊連線與會，引發部份歐洲國家不安。
-
-法新社報導，川普樂於把握機會，在他位於佛羅里達州、極盡奢華的多羅（Doral）度假村，以體面東道主身分款待各國領袖，然而，外界對這場峰會能在各項議題取得突破的期待不高，包括持續升溫的貿易緊張關係與棘手的俄烏戰爭。
-
-川普先前宣布普丁（Vladimir Putin）不會親自出席，但將透過視訊會議軟體平台Zoom參與G20峰會，令部分歐洲國家感到不安。
-
-英國首相柏南（Andy Burnham）在前往佛州途中表示，若普丁真的透過視訊加入會議，他將當面譴責俄羅斯入侵烏克蘭，而非離席抗議。
-
-柏南在機上對記者說：「正確做法是留在會場內，明確譴責俄羅斯非法入侵烏克蘭，並呼籲立即停火。」
-
-法國總統馬克宏（Emmanuel Macron）昨天也告訴記者，他已向川普強調法國的優先事項，包括「對烏克蘭提供支持」。
-
-川普抵達邁阿密時，被問到柏南的說法，他表示相信各國領袖「一定會尊重普丁」。
-
-普丁自2019年來便未親自參與G20領袖會議，這次將由外交部長拉夫羅夫（Sergei Lavrov）代表出席，烏克蘭總統澤倫斯基（Volodymyr Zelenskyy）則未獲邀請。
-
-峰會期間，邁阿密將祭出嚴密維安，川普國家多羅高爾夫度假村（Trump National Doral）周邊棕櫚樹林立的大道旁已架起高聳的黑色圍籬。
-
-習近平、馬克宏和印度總理莫迪（Narendra Modi）等多國領袖昨天已陸續抵達邁阿密。
-
-川普表示，峰會開始前，他將「徹夜與各國領袖會面」，首先會晤沙烏地阿拉伯國防部長；與此同時，伊朗問題也為這場峰會蒙上陰影。
-
-鑑於伊朗支持的「青年運動」（Houthis）幾乎每天對沙烏地阿拉伯發動攻擊，沙國王儲王儲穆罕默德．沙爾曼（Mohammed bin Salman）已取消前往邁阿密的計畫。
-
-川普預計明天、G20峰會結束後與習近平共進晚餐，尋求穩定雙邊關係並為延長貿易休戰協議鋪路，但美國官員表示，雙方不太可能討論中國間諜疑雲籠罩人工智慧晶片巨擘輝達（Nvidia）等議題。這將是川習今年第4次會面。
-
-習近平昨天抵達邁阿密後，另與歐盟執委會主席范德賴恩（Ursula von der Leyen）、歐盟理事會主席柯斯塔（Antonio Costa）及德國總理梅爾茨（Friedrich Merz）會面。北京與布魯塞爾正試圖避免雙方貿易戰進一步升級。
-
-法新社記者目擊約有200名支持者在機場附近街道揮舞紅色布條，歡迎習近平到訪，也有些人到場抗議。
-
-此外，支持烏克蘭的抗議人士擺放2萬隻泰迪熊，象徵基輔指控俄羅斯在戰爭期間綁架的烏克蘭兒童。
-
-川普預計今天親自迎接出席G20峰會的各國領袖，他今年稍早在這座高爾夫度假村設置一座巨大的金色個人雕像。批評人士指控川普在自家產業舉辦峰會，涉及利益衝突。
-
-白宮表示，川普接著將主持有關「經濟成長與法規鬆綁」的會談、設午宴款待賓客、會晤土耳其總統，並與越南簽署一項貿易協議。越南本月稍早宣布在河內外交使館區興建86層、高約360公尺的「川普大樓」（Trump Tower）開發案，總投資額約9.2億美元。
-
-川普昨天表示，美國與印度也「很有機會」達成貿易協議。
-
-川普今晚預計在佛州棕櫚灘海湖俱樂部（Mar-a-Lago），與各國領袖共進晚餐。（編譯： 劉文瑜 ）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：普丁、澤倫斯基、邁阿密、輝達、莫迪、習近平、馬克宏、海湖俱樂部、范德賴恩、俄烏戰爭
-
-> 原文出處：[G20峰會邁阿密登場 川普將在自家俱樂部迎各國領袖](https://www.cna.com.tw/news/aopl/202612140113.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 張惠妹建中歡唱　跳「震胸舞」同慶出道30週年
-
-*2026-12-14 13:38｜更新：2026-12-14 13:56｜洪素津*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261214/1350x900_wmkn_0_C20261214000029.jpg?w=800&ssl=1&quality=75" alt="歌手張惠妹（圖）13日重返久違的校園舞台，到建國中學128週年校慶舞會演出，並祝福自己和建中生日快樂。（聲動娛樂提供）中央社記者洪素津傳真 115年12月14日"></div><p align="center"><em>歌手張惠妹（圖）13日重返久違的校園舞台，到建國中學128週年校慶舞會演出，並祝福自己和建中生日快樂。（聲動娛樂提供）中央社記者洪素津傳真 115年12月14日</em></p>
-
-（中央社記者 洪素津 台北14日電）歌手張惠妹出道30週年，她久違重返校園舞台，獲邀擔任建中校慶舞會的嘉賓，張惠妹祝福自己和建中生日快樂，除唱「三天三夜」外，還加碼大跳近日最熱門的震胸舞，讓台下的學生嗨到爆。
-
-張惠妹近日恰逢出道30週年，她13日重返久違的校園舞台，到建國中學128週年校慶舞會演出。據新聞稿，看到台下高舉「30週年快樂」的祝賀燈牌，張惠妹感動回應，「學校校慶快樂，然後我也生日快樂，這麼特別的日子跟同學們一起過，我很開心！」
-
-當晚張惠妹接連帶來「跳進來」、「Bad Boy」炒熱氣氛，更熱情與學生互動，隨後有學生點唱「不情之請」，張惠妹笑說，「可是今天是party耶，唱這歌好嗎？」仍拗不過全場熱情，驚喜獻唱副歌寵粉，台下學生也直呼，「像是做夢一樣！」
-
-有趣的是，當「他很壞嘟嘟嘟」迷因音樂響起，張惠妹邀請6名學生上台，大跳韓國人氣團體ATEEZ「BAD」中的招牌「震胸舞」，再次成功炒熱現場氣氛，最後歡唱神曲「三天三夜」，張惠妹和學生們在狂歡氣氛中，為這場特別的校園演出畫下精彩句點。（編輯：張銘坤）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：張惠妹、建國中學
-
-> 原文出處：[張惠妹建中歡唱　跳「震胸舞」同慶出道30週年](https://www.cna.com.tw/news/amov/202612140112.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 境外業者招募導航基準站　綠籲拒絕利誘免成國安破口
-
-*2026-12-14 13:37｜許維庭*
-
-（中央社記者 許維庭 台北14日電）境外業者以報酬招募台灣民眾，在住家設置全球導航衛星系統（GNSS）基準站，引發國安疑慮。民進黨團書記長范雲呼籲民眾拒絕利誘，避免成為國安破口；民進黨立法院黨團幹事長莊瑞雄則認為，對於涉及國安風險的定位基準站，政府應建立登記制度，並釐清業者背景。
-
-境外業者近期以報酬及免費高精度定位為誘因，招募台灣民眾在屋頂架設全球導航衛星系統基準站；台灣安全官員證實，該設備與中國軍工體系及北斗衛星系統有關，恐被用於提升中共飛彈、無人機的攻擊精準度。
-
-范雲上午在黨團輿情回應記者會表示，業者以每年500美元及免費提供Wi-Fi等條件，吸引民眾在住家屋頂或附近安裝衛星系統基準站，據媒體報導，全台已有47個基準站。
-
-范雲表示，業者被指與中共軍工體系密切往來，設備可能用於無人機導航，也可能成為駭客入侵、竊取機密的管道，造成資安風險，呼籲民眾拒絕利誘。她也提醒民眾，任何涉及導航或無線通訊設備，一定要查明是否為合法業者，因為它可能是中共資訊戰，或潛在武力攻擊的破口。
-
-范雲表示，相關部門已指出裝有相關設備，可能涉及違反電信法，若證實設備是用於中共無人機導航系統，以及背後涉及中國大陸營利事業等，可能也涉及兩岸人民關係條例，呼籲國安單位應盡速釐清並向民眾說明。
-
-莊瑞雄認為，對於涉及國安風險的定位基準站，應建立登記制度，同時也應釐清業者的背景，涉及國安的事情，多一點警惕與防範，都不會違背國人的期待。（編輯：蘇龍麒）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：范雲、立法院、民進黨團、莊瑞雄
-
-> 原文出處：[境外業者招募導航基準站　綠籲拒絕利誘免成國安破口](https://www.cna.com.tw/news/aipl/202612140111.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -749,6 +685,44 @@ AI疑慮衝擊 金融三業10月持有股票市價大減5200億
 標籤：全球合作暨訓練架構、人工智慧、海底電纜、蔡英文、海軍、海巡、台灣大學
 
 > 原文出處：[台美國家韌性峰會　蔡英文籲海巡海軍合作強化海纜保護](https://www.cna.com.tw/news/aipl/202612140100.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 境外業者招募導航基準站　綠籲拒絕利誘免成國安破口
+
+*2026-12-14 13:37｜更新：2026-12-14 14:09｜許維庭*
+
+（中央社記者 許維庭 台北14日電）境外業者以報酬招募台灣民眾，在住家設置全球導航衛星系統（GNSS）基準站，引發國安疑慮。民進黨團書記長范雲呼籲民眾拒絕利誘，避免成為國安破口；民進黨立法院黨團幹事長莊瑞雄則認為，對於涉及國安風險的定位基準站，政府應建立登記制度，並釐清業者背景。
+
+境外業者近期以報酬及免費高精度定位為誘因，招募台灣民眾在屋頂架設全球導航衛星系統基準站；台灣安全官員證實，該設備與中國軍工體系及北斗衛星系統有關，恐被用於提升中共飛彈、無人機的攻擊精準度。
+
+范雲上午在黨團輿情回應記者會表示，業者以每年500美元及免費提供Wi-Fi等條件，吸引民眾在住家屋頂或附近安裝衛星系統基準站，據媒體報導，全台已有47個基準站。
+
+范雲表示，業者被指與中共軍工體系密切往來，設備可能用於無人機導航，也可能成為駭客入侵、竊取機密的管道，造成資安風險，呼籲民眾拒絕利誘。她也提醒民眾，任何涉及導航或無線通訊設備，一定要查明是否為合法業者，因為它可能是中共資訊戰，或潛在武力攻擊的破口。
+
+范雲表示，相關部門已指出裝有相關設備，可能涉及違反電信法，若證實設備是用於中共無人機導航系統，以及背後涉及中國大陸營利事業等，可能也涉及兩岸人民關係條例，呼籲國安單位應盡速釐清並向民眾說明。
+
+莊瑞雄認為，對於涉及國安風險的定位基準站，應建立登記制度，同時也應釐清業者的背景，涉及國安的事情，多一點警惕與防範，都不會違背國人的期待。（編輯：蘇龍麒）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：范雲、立法院、民進黨團、莊瑞雄
+
+> 原文出處：[境外業者招募導航基準站　綠籲拒絕利誘免成國安破口](https://www.cna.com.tw/news/aipl/202612140111.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -996,9 +970,9 @@ AI疑慮衝擊 金融三業10月持有股票市價大減5200億
 ---
 ### Meta旗下IG、臉書及Muse等在美故障　大批台灣用戶也通報災情
 
-*2026-12-14 13:33｜更新：2026-12-14 13:54｜蔡佳敏*
+*2026-12-14 13:33｜更新：2026-12-14 14:05｜蔡佳敏*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261214/1162x809_wmkn_330156764181_0.jpg?w=800&ssl=1&quality=75" alt="IG顯示發生錯誤，無法正常載入。（圖取自IG頁面instagram.com）"></div><p align="center"><em>IG顯示發生錯誤，無法正常載入。（圖取自IG頁面instagram.com）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261214/1162x809_wmkn_330156764181_0.jpg?w=800&ssl=1&quality=75" alt="IG顯示發生錯誤，無法正常載入。（圖取自IG網頁instagram.com）"></div><p align="center"><em>IG顯示發生錯誤，無法正常載入。（圖取自IG網頁instagram.com）</em></p>
 
 （中央社華盛頓13日綜合外電報導）網路故障監測網站Downdetector.com顯示，Meta Platforms旗下Instagram（IG）、臉書（Facebook）、Muse及WhatsApp今天在美國發生故障，大批用戶受到影響。
 
@@ -1029,6 +1003,72 @@ Meta未立即回應非辦公時間提出的置評請求。
 標籤：Muse、臉書、WhatsApp、Instagram
 
 > 原文出處：[Meta旗下IG、臉書及Muse等在美故障　大批台灣用戶也通報災情](https://www.cna.com.tw/news/aopl/202612140108.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### G20峰會邁阿密登場 川普將在自家俱樂部迎各國領袖
+
+*2026-12-14 13:40｜劉文瑜*
+
+（中央社佛州多羅14日綜合外電報導）美國總統川普今天將在邁阿密自家高爾夫俱樂部接待20國集團（G20）領袖，中國國家主席習近平將出席，俄羅斯總統普丁則預計透過視訊連線與會，引發部份歐洲國家不安。
+
+法新社報導，川普樂於把握機會，在他位於佛羅里達州、極盡奢華的多羅（Doral）度假村，以體面東道主身分款待各國領袖，然而，外界對這場峰會能在各項議題取得突破的期待不高，包括持續升溫的貿易緊張關係與棘手的俄烏戰爭。
+
+川普先前宣布普丁（Vladimir Putin）不會親自出席，但將透過視訊會議軟體平台Zoom參與G20峰會，令部分歐洲國家感到不安。
+
+英國首相柏南（Andy Burnham）在前往佛州途中表示，若普丁真的透過視訊加入會議，他將當面譴責俄羅斯入侵烏克蘭，而非離席抗議。
+
+柏南在機上對記者說：「正確做法是留在會場內，明確譴責俄羅斯非法入侵烏克蘭，並呼籲立即停火。」
+
+法國總統馬克宏（Emmanuel Macron）昨天也告訴記者，他已向川普強調法國的優先事項，包括「對烏克蘭提供支持」。
+
+川普抵達邁阿密時，被問到柏南的說法，他表示相信各國領袖「一定會尊重普丁」。
+
+普丁自2019年來便未親自參與G20領袖會議，這次將由外交部長拉夫羅夫（Sergei Lavrov）代表出席，烏克蘭總統澤倫斯基（Volodymyr Zelenskyy）則未獲邀請。
+
+峰會期間，邁阿密將祭出嚴密維安，川普國家多羅高爾夫度假村（Trump National Doral）周邊棕櫚樹林立的大道旁已架起高聳的黑色圍籬。
+
+習近平、馬克宏和印度總理莫迪（Narendra Modi）等多國領袖昨天已陸續抵達邁阿密。
+
+川普表示，峰會開始前，他將「徹夜與各國領袖會面」，首先會晤沙烏地阿拉伯國防部長；與此同時，伊朗問題也為這場峰會蒙上陰影。
+
+鑑於伊朗支持的「青年運動」（Houthis）幾乎每天對沙烏地阿拉伯發動攻擊，沙國王儲王儲穆罕默德．沙爾曼（Mohammed bin Salman）已取消前往邁阿密的計畫。
+
+川普預計明天、G20峰會結束後與習近平共進晚餐，尋求穩定雙邊關係並為延長貿易休戰協議鋪路，但美國官員表示，雙方不太可能討論中國間諜疑雲籠罩人工智慧晶片巨擘輝達（Nvidia）等議題。這將是川習今年第4次會面。
+
+習近平昨天抵達邁阿密後，另與歐盟執委會主席范德賴恩（Ursula von der Leyen）、歐盟理事會主席柯斯塔（Antonio Costa）及德國總理梅爾茨（Friedrich Merz）會面。北京與布魯塞爾正試圖避免雙方貿易戰進一步升級。
+
+法新社記者目擊約有200名支持者在機場附近街道揮舞紅色布條，歡迎習近平到訪，也有些人到場抗議。
+
+此外，支持烏克蘭的抗議人士擺放2萬隻泰迪熊，象徵基輔指控俄羅斯在戰爭期間綁架的烏克蘭兒童。
+
+川普預計今天親自迎接出席G20峰會的各國領袖，他今年稍早在這座高爾夫度假村設置一座巨大的金色個人雕像。批評人士指控川普在自家產業舉辦峰會，涉及利益衝突。
+
+白宮表示，川普接著將主持有關「經濟成長與法規鬆綁」的會談、設午宴款待賓客、會晤土耳其總統，並與越南簽署一項貿易協議。越南本月稍早宣布在河內外交使館區興建86層、高約360公尺的「川普大樓」（Trump Tower）開發案，總投資額約9.2億美元。
+
+川普昨天表示，美國與印度也「很有機會」達成貿易協議。
+
+川普今晚預計在佛州棕櫚灘海湖俱樂部（Mar-a-Lago），與各國領袖共進晚餐。（編譯： 劉文瑜 ）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：普丁、澤倫斯基、邁阿密、輝達、莫迪、習近平、馬克宏、海湖俱樂部、范德賴恩、俄烏戰爭
+
+> 原文出處：[G20峰會邁阿密登場 川普將在自家俱樂部迎各國領袖](https://www.cna.com.tw/news/aopl/202612140113.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1298,7 +1338,7 @@ Anthropic 10日公布的下一代模型風險評估報告指出，公司無法�
 
 *2026-12-14 11:48｜更新：2026-12-14 12:01｜朱建陵*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1184x674_wmkn_358554792744_0.jpg&q=75" alt="甘肅白銀市救援人員14日營救一名受困民眾。（圖取自甘肅消防微博weibo.com）"></div><p align="center"><em>甘肅白銀市救援人員14日營救一名受困民眾。（圖取自甘肅消防微博weibo.com）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261214/1184x674_wmkn_358554792744_0.jpg?w=800&ssl=1&quality=75" alt="甘肅白銀市救援人員14日營救一名受困民眾。（圖取自甘肅消防微博weibo.com）"></div><p align="center"><em>甘肅白銀市救援人員14日營救一名受困民眾。（圖取自甘肅消防微博weibo.com）</em></p>
 
 （中央社台北14日電）中國甘肅白銀市會寧縣今晨發生規模5.8地震，據新華社報導，從甘肅省會寧縣、寧夏回族自治區西吉縣相關部門獲悉，截至上午10時，甘肅會寧地震已造成甘肅省境內37人遇難、寧夏境內2人遇難。
 
@@ -1672,7 +1712,7 @@ Anthropic 10日公布的下一代模型風險評估報告指出，公司無法�
 
 *2026-12-14 13:02｜更新：2026-12-14 13:13*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1080x720_wmkn_348438553103_0.jpg&q=75" alt="總部位於德國法蘭克福的歐洲央行。（路透社）"></div><p align="center"><em>總部位於德國法蘭克福的歐洲央行。（路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261214/1080x720_wmkn_348438553103_0.jpg?w=800&ssl=1&quality=75" alt="總部位於德國法蘭克福的歐洲央行。（路透社）"></div><p align="center"><em>總部位於德國法蘭克福的歐洲央行。（路透社）</em></p>
 
 （中央社華盛頓13日綜合外電報導）全球主要央行本週將迎來2026年終決策大戲，預料歐盟、英國與日本都將宣布升息，反映已開發經濟體壓制通膨的決心。
 
@@ -1918,7 +1958,7 @@ Anthropic 10日公布的下一代模型風險評估報告指出，公司無法�
 
 *2026-12-14 11:38｜更新：2026-12-14 13:33｜趙敏雅*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261203/1244x700_wmkn_244537501765_0.jpg?w=800&ssl=1&quality=75" alt="龍潭科學園區南側鳥瞰圖。（圖取自新竹科學園區網頁sipa.gov.tw）"></div><p align="center"><em>龍潭科學園區南側鳥瞰圖。（圖取自新竹科學園區網頁sipa.gov.tw）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261203%2F1244x700_wmkn_244537501765_0.jpg&q=75" alt="龍潭科學園區南側鳥瞰圖。（圖取自新竹科學園區網頁sipa.gov.tw）"></div><p align="center"><em>龍潭科學園區南側鳥瞰圖。（圖取自新竹科學園區網頁sipa.gov.tw）</em></p>
 
 （中央社記者 趙敏雅 、梁家柔台北14日電）行政院日前核定龍潭科學園區擴建計畫（龍科三期），國科會主委吳誠文今天表示，台積電有明確表達進駐龍科三期意願。針對開發時程，吳誠文回應，龍科三期要開始啟動二期環評，預估需約2年時間；電力方面，經濟部已妥善解決，「在桃園龍潭各個區，這部分沒有問題」。 立法院教育及文化委員會今天邀請國科會主委吳誠文就「龍科三期開發及台灣高科技產業供電問題影響企業投資布局情形」進行專題報告，並備質詢。 吳誠文受訪表示，當初啟動龍科三期開發，主要是因應半導體產業用地需求，電力方面，經濟部已妥善解決。 台電董事長曾文生以台積電於高雄楠梓園區新增6座晶圓廠為例，為配合台積電提前完成建廠時程，台電必須在今年8月完成供電。為達成此目標，台電使用「蚯蚓幹線」的特殊工法，中間先以345kV電纜作為主幹，兩端以較細的161kV電纜作為現階段供電線路，成功減少約2年的施工時間。 曾文生指出，高雄～雄積三、四線提前逾2年完工，是台電與科學園區管理局、高雄市政府、經濟部，以及台積電通力合作的成果。他表示，台電與3個園管局保持密切聯繫，當科技廠商報編園區時，台電就已同步規劃電網，甚至新建可扮演電網強韌功能的相關工程。 吳誠文指出，台積電有表達明確進駐龍科三期的意願，但仍須視後續環評進度及相關問題能否解決而定；至於未來將導入何種先進製程，要經過台積電董事會討論後才會確定。 吳誠文說明，龍科三期開始要進入二階環評階段，竹科管理局正積極展開籌備工作，預估進入二階環評後，需約2年解決相關問題。 根據國科會書面報告，龍科三期擴建計畫已於今年12月2日獲行政院核定，整體開發面積約104.65公頃，預估可創造新台幣5500億元年產值，帶動4500個就業機會。竹科管理局將採取平行作業方式，同步推動環境影響評估、非都市土地開發許可及用地取得等工作，並與桃園市政府持續協調土地取得、居民補償及安置措施，目標2028年底陸續取得用地，提供高科技廠商進駐建廠，以加速園區開發及產業投資落地。 外界關注供電問題，國科會表示，根據推估，龍科三期終期需用電量約645MW（百萬瓦），台電已完成園區整體供電規劃，相關工程正依階段性需求排程執行，目前園區供電無虞，後續將視實際用電需求、開發期程及廠商進駐進度滾動調整，確保供電建設與產業發展同步到位。 國科會指出，目前龍潭園區廠商有台積電營運的12吋晶圓整合型扇出層疊封裝技術服務、艾克爾的半導體先進封測製程，以及專注於AI ASIC高階測試的欣銓科技龍潭分公司，未來可望於龍潭園區興建下世代先進製程晶圓廠，形成「晶圓製造加先進封裝」的整合聚落，進一步鞏固台灣在全球先進半導體製造的核心地位。 國科會表示，龍潭三期擴建計畫不僅是單一園區的土地開發，更是台灣維繫半導體全球領先地位、落實「桃竹苗大矽谷計畫」的關鍵拼圖。面對用地取得與穩定供電的雙重挑戰，將攜手經濟部與台電公司落實各項水電基礎設施及綠電配套，在兼顧環境永續與居民權益的前提下，如期如質完成園區開發。（編輯：潘羿菁）1151214
 
@@ -2058,7 +2098,7 @@ AI指標股走勢分歧，南亞重挫逾7%，南亞科、南電疲軟，PCB股�
 
 *2026-12-14 09:12｜更新：2026-12-14 09:17｜江明晏*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261214/1200x800_wmky_117453966809_202408120109000000.jpg?w=800&ssl=1&quality=75" alt="台股示意圖。（中央社檔案照片）"></div><p align="center"><em>台股示意圖。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1200x800_wmky_117453966809_202408120109000000.jpg&q=75" alt="台股示意圖。（中央社檔案照片）"></div><p align="center"><em>台股示意圖。（中央社檔案照片）</em></p>
 
 （中央社記者台北14日電）美股反彈，日韓股勁揚，台股今天開高，早盤漲逾800點，站回37600點之上；台積電上漲65元，至2075元。
 
@@ -2069,6 +2109,8 @@ AI指標股走勢分歧，南亞重挫逾7%，南亞科、南電疲軟，PCB股�
 AI疑慮衝擊 金融三業10月持有股票市價大減5200億
 
 外籍散戶買台股遇隱形關卡 在台港日韓投資人點3痛點
+
+台股反攻收斂 收漲逾200點站回37000點
 
 ---
 
@@ -2087,33 +2129,3 @@ AI疑慮衝擊 金融三業10月持有股票市價大減5200億
 標籤：聯電、聯發科、景碩、台積電、台達電、台股、國巨、欣興、早盤
 
 > 原文出處：[台股早盤漲逾800點　台積電漲65元](https://www.cna.com.tw/news/afe/202612140020.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 台股開盤漲507.57點
-
-*2026-12-14 09:03*
-
-（中央社台北14日電）台北股市今天開盤漲507.57點，加權股價指數為37321.96點，成交金額新台幣99.51億元。1151214
-
-費半漲逾4%、台指期夜盤彈升 投顧：有利台股反彈
-
-AI疑慮衝擊 金融三業10月持有股票市價大減5200億
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：加權股價指數、台北股市、開盤
-
-> 原文出處：[台股開盤漲507.57點](https://www.cna.com.tw/news/afe/202612140017.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾｜自動轉載整理，如有出入以原文為準

@@ -126,6 +126,22 @@
 
 
 ---
+### 摩洛哥与东盟同意制定深化经济合作路线图
+
+*2026-12-14 13:18*
+
+据越通社报道，摩洛哥与东盟近日一致同意制定合作路线图，推动在多个领域开展合作，其中优先聚焦贸易、投资、互联互通、能源及粮食安全。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_14%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506-7598-7787.png&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
+
+党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
+
+標籤：摩洛哥、东盟、雅加达、经济合作、合作路线图、贸易合作、投资合作、互联互通、能源安全、粮食安全
+
+> 原文出處：[摩洛哥与东盟同意制定深化经济合作路线图](https://cn.sggp.org.vn/%E6%91%A9%E6%B4%9B%E5%93%A5%E4%B8%8E%E4%B8%9C%E7%9B%9F%E5%90%8C%E6%84%8F%E5%88%B6%E5%AE%9A%E6%B7%B1%E5%8C%96%E7%BB%8F%E6%B5%8E%E5%90%88%E4%BD%9C%E8%B7%AF%E7%BA%BF%E5%9B%BE-post147678.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 同奈市近2万亿元的明兴工业区正式动工建设
 
 *2026-12-14 12:39*
@@ -235,20 +251,6 @@
 標籤：汇率、越南盾、美元、中心汇率、越南国家银行、Vietcombank、BIDV、人民币、西贡解放日报
 
 > 原文出處：[12月14日汇率：美元汇率一律上涨](https://cn.sggp.org.vn/12%E6%9C%8814%E6%97%A5%E6%B1%87%E7%8E%87%E7%BE%8E%E5%85%83%E6%B1%87%E7%8E%87%E4%B8%80%E5%BE%8B%E4%B8%8A%E6%B6%A8-post147672.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 上周国际经济十大要闻
-
-*2026-12-14 09:39*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fusd-15032025-01-7512-4956.jpg&q=75" alt="示意图。图：越通社"></div><p align="center"><em>示意图。图：越通社</em></p>
-
-12月11日美元汇率：Vietcombank银行、BIDV银行同步上调牌价
-
-標籤：国际经济十大要闻、亚洲开发银行、越南、2026年经济增长、美联储、加息、凯文·沃什、中国、WTO、里奥·阿莫代伊
-
-> 原文出處：[上周国际经济十大要闻](https://cn.sggp.org.vn/%E4%B8%8A%E5%91%A8%E5%9B%BD%E9%99%85%E7%BB%8F%E6%B5%8E%E5%8D%81%E5%A4%A7%E8%A6%81%E9%97%BB-post147668.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -380,6 +382,20 @@
 
 
 ---
+### 上周国际经济十大要闻
+
+*2026-12-14 09:39*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fusd-15032025-01-7512-4956.jpg&q=75" alt="示意图。图：越通社"></div><p align="center"><em>示意图。图：越通社</em></p>
+
+12月11日美元汇率：Vietcombank银行、BIDV银行同步上调牌价
+
+標籤：国际经济十大要闻、亚洲开发银行、越南、2026年经济增长、美联储、加息、凯文·沃什、中国、WTO、里奥·阿莫代伊
+
+> 原文出處：[上周国际经济十大要闻](https://cn.sggp.org.vn/%E4%B8%8A%E5%91%A8%E5%9B%BD%E9%99%85%E7%BB%8F%E6%B5%8E%E5%8D%81%E5%A4%A7%E8%A6%81%E9%97%BB-post147668.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 越南上周经济亮点事件（2026年12月14日）
 
 *2026-12-14 09:22｜《越通社》*
@@ -455,22 +471,6 @@
 標籤：越南、谅山省、芝麻口岸、同登-谅山口岸经济区管委会、越中边境线、政府总理于2026年9月4日的第1723号《决定》、数字技术、数字化转型、谅山省人委会
 
 > 原文出處：[构建现代化、具备区域和国际贸易互联互通能力的口岸经济区](https://cn.sggp.org.vn/%E6%9E%84%E5%BB%BA%E7%8E%B0%E4%BB%A3%E5%8C%96%E5%85%B7%E5%A4%87%E5%8C%BA%E5%9F%9F%E5%92%8C%E5%9B%BD%E9%99%85%E8%B4%B8%E6%98%93%E4%BA%92%E8%81%94%E4%BA%92%E9%80%9A%E8%83%BD%E5%8A%9B%E7%9A%84%E5%8F%A3%E5%B2%B8%E7%BB%8F%E6%B5%8E%E5%8C%BA-post147645.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 巩固政治互信，深化越南与哈萨克斯坦及俄罗斯联邦的传统友谊
-
-*2026-12-13 22:00*
-
-据越通社报道，2026年12月8日至13日，越南国会主席陈青敏和夫人率领越南高级代表团对哈萨克斯坦共和国和俄罗斯联邦进行的正式访问取得了圆满成功。此访结束后，越南外交部副部长黎氏秋姮就此次访问取得的突出成果以及今后需要重点推进落实的工作方向接受了媒体记者采访。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_14%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506-7598-7787.png&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
-
-党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
-
-標籤：越南、外交部、黎氏秋姮、陈青敏、国会主席、哈萨克斯坦、俄罗斯
-
-> 原文出處：[巩固政治互信，深化越南与哈萨克斯坦及俄罗斯联邦的传统友谊](https://cn.sggp.org.vn/%E5%B7%A9%E5%9B%BA%E6%94%BF%E6%B2%BB%E4%BA%92%E4%BF%A1%E6%B7%B1%E5%8C%96%E8%B6%8A%E5%8D%97%E4%B8%8E%E5%93%88%E8%90%A8%E5%85%8B%E6%96%AF%E5%9D%A6%E5%8F%8A%E4%BF%84%E7%BD%97%E6%96%AF%E8%81%94%E9%82%A6%E7%9A%84%E4%BC%A0%E7%BB%9F%E5%8F%8B%E8%B0%8A-post147648.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -768,7 +768,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 出席2026年越南国际防务展的各国驻越大使、国际组织代表及外国代表团高度评价本届展会的规模和专业水平，认为展会为深化与越南在国防工业领域的合作提供了良好契机。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_05%2Fa0c68e1e008080ded991-4282-5714-340-8962.jpg&q=75" alt="党中央总书记、国家主席苏林与2026年VinFuture奖领奖者合影。"></div><p align="center"><em>党中央总书记、国家主席苏林与2026年VinFuture奖领奖者合影。</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/yqdxlbjwq/2026_12_05/a0c68e1e008080ded991-4282-5714-340-8962.jpg?w=1200&ssl=1&quality=75" alt="党中央总书记、国家主席苏林与2026年VinFuture奖领奖者合影。"></div><p align="center"><em>党中央总书记、国家主席苏林与2026年VinFuture奖领奖者合影。</em></p>
 
 党中央总书记、国家主席苏林出席2026年VinFuture全球科技奖颁奖典礼
 

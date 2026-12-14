@@ -1,3 +1,27 @@
+### New CFMEU unit to revert "bikie club" to a union, royal commission hears
+
+*2026-12-14 06:12｜Costa Haritos and Antonia O'Flaherty*
+
+The CFMEU's administrator has created a new unit to screen all candidates for union leadership roles, with the power to veto those who have criminal records.
+
+標籤：Royal Commissions、Corruption
+
+> 原文出處：[New CFMEU unit to revert "bikie club" to a union, royal commission hears](https://www.abc.net.au/news/2026-12-14/royal-commission-big-build-cfmeu-administrator-michael-crosby/107496606)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### News Corp journalists call out Hobart newspaper's stadium stance
+
+*2026-12-14 06:10｜Paddy Manning*
+
+The journalists have expressed their solidarity with a long-time regular columnist, who quit after the Hobart newspaper refused to run his latest piece, which was critical of the Macquarie Point stadium.
+
+標籤：Media、Print Media、Media Industry、Information and Communication
+
+> 原文出處：[News Corp journalists call out Hobart newspaper's stadium stance](https://www.abc.net.au/news/2026-12-14/mercury-union-members-frustrated-by-stadium-stance/107495936)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Watchdog accuses former agency boss of serious corrupt conduct
 
 *2026-12-14 05:42｜Jack McKay*
@@ -34,7 +58,7 @@ Pressure is mounting on an ACT parliamentary committee to convene a public heari
 
 
 ---
-### Breaking: Adelaide 36ers coach Trevor Gleeson has been sacked
+### Adelaide 36ers coach Trevor Gleeson has been sacked
 
 *2026-12-14 05:07*
 
@@ -42,7 +66,7 @@ Gleeson was only appointed to the role in May, after his predecessor Mike Wells 
 
 標籤：Basketball、NBL
 
-> 原文出處：[Breaking: Adelaide 36ers coach Trevor Gleeson has been sacked](https://www.abc.net.au/news/2026-12-14/adelaide-36ers-coach-trevor-gleeson-sacked/107496666)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Adelaide 36ers coach Trevor Gleeson has been sacked](https://www.abc.net.au/news/2026-12-14/adelaide-36ers-coach-trevor-gleeson-sacked/107496666)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -271,27 +295,3 @@ An Arrernte-owned gallery and cultural space celebrating art, culture, storytell
 標籤：Indigenous Australians、Retail Industry、Art
 
 > 原文出處：[Eastern Arrernte sisters make dream a reality with gallery opening](https://www.abc.net.au/news/2026-12-14/nt-alice-springs-gallery-arrernte-sisters-aboriginal-art/107491278)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Australia Post data advertised for sale on dark web for $US15,000
-
-*2026-12-13 23:22｜Ange Lavoipierre*
-
-The stolen Australia Post database of more than 5 million customer records is being advertised for sale on the dark web for $US15,000.
-
-標籤：Cyber Security、Cyber Crime、AI、Data Privacy
-
-> 原文出處：[Australia Post data advertised for sale on dark web for $US15,000](https://www.abc.net.au/news/2026-12-14/australia-post-data-for-sale-on-dark-web/107490980)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### F1 team ends deal with military drone maker after staff walkout
-
-*2026-12-13 23:01*
-
-The Aston Martin Formula 1 team has ended a partnership with Florida-based Ondas, a company that announced in August it would build Israel's next-generation military tactical attack drones.
-
-標籤：Formula 1、Motor Racing、Sport
-
-> 原文出處：[F1 team ends deal with military drone maker after staff walkout](https://www.abc.net.au/news/2026-12-14/aston-martin-f1-ends-deal-with-military-drone-company-ondas/107495656)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準

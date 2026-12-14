@@ -434,8 +434,6 @@ Single Featured Post
 
 “威士特丹号”邮轮载近2,000名国际游客抵达西哈努克港
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/11/WGQRBGlBRSPgS0PtZBlXRjzWi8YsBHe0mv7EbQZf.jpg?w=1200&ssl=1&quality=75"></div>
-
 柬埔寨2026年前11个月国际贸易额突破695亿美元
 
 俄罗斯汽车制造商GAZ集团有意在柬埔寨设立汽车组装厂
@@ -523,8 +521,6 @@ Single Featured Post
 今日上午，柬埔寨首相洪玛奈在金边和平大厦会见新任联合国驻柬埔寨协调员瓦当卡·安瓦尔（Vladanka Andreeva）女士，双方进行了礼节性拜会并就相关工作交换意见。
 
 “威士特丹号”邮轮载近2,000名国际游客抵达西哈努克港
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/11/WGQRBGlBRSPgS0PtZBlXRjzWi8YsBHe0mv7EbQZf.jpg?w=1200&ssl=1&quality=75"></div>
 
 柬埔寨2026年前11个月国际贸易额突破695亿美元
 

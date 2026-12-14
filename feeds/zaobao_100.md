@@ -1,8 +1,42 @@
+### 称300万公寓瑕疵多 屋主花万元讨说法
+
+*2026-12-14 14:15｜黄佑解*
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/41da0a4042a25d5395d1318c77cf3403bfb4e5355799e8ea303294dedda96184?w=800&ssl=1&quality=75" alt="单位内贴满了用于标示瑕疵处的贴纸。 （蔡振鸿 摄）"></div><p align="center"><em>单位内贴满了用于标示瑕疵处的贴纸。 （蔡振鸿 摄）</em></p>
+
+欧南园公寓居民诉，两年前花300万元购买单位，岂料“瑕疵百处”，导致她寝食难安，花一万元请律师和测量师，向发展商讨说法。
+
+屋主陈女士（58岁）告诉《新明日报》，2024年11月，她花了300万元购入欧南园One Pearl Bank公寓的一个三房式单位。
+
+她说，原本没有想要大装修，只想在客厅增设装饰柜，并计划12月迁入新居，但验收时发现许多瑕疵，包括浴室墙面砖块不平、地面砖块不齐、卧室的木地板中空等，被迫延迟3个月搬家。
+
+“拿钥匙的四天后，我就跟发展商反映瑕疵问题，他们起初有来修复地板中空的问题，但不仅没有完全解决，还刮花了地板、弄坏房门。”
+
+记者走访时，确实发现客厅和浴室的地砖不齐、浴室门上铁钉外露、卧室木地板中空并留下划痕等。
+
+陈女士指，除了替换了房门之外，其他问题却迟迟未获得解决，严重影响她和家人的日常生活，让她心力交瘁，寝食难安。
+
+“房门2024年12月就坏了，一直到今年3月才换好。”
+
+她说，她与发展商周旋许久，求助无门下，前后花了近一万元请律师和建筑测量师，向对方讨要说法。
+
+“我花了不少钱买这间屋子，却要长期面对种种问题。若是政府组屋，还有当局可以帮忙向发展商问责。买私人房产，就得自己请律师来处理吗？”
+
+对此，公寓发展商答复本报询问时说，已知悉相关反馈，并一直与屋主保持密切沟通，以解决尚未处理的事项。“由于此事目前正通过法律途径处理，我们暂时无法进一步置评。”
+
+完整报道，请翻阅2026年12月14日的《新明日报》。
+
+標籤：民生民声、公寓
+
+> 原文出處：[称300万公寓瑕疵多 屋主花万元讨说法](https://www.zaobao.com.sg/news/singapore/story20261214-10151403)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 雨季不凉爽反而酷热！气象署：今年新加坡12月初气温偏高
 
 *2026-12-14 13:20｜邝瑜慧*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F68e09e13678408b8afff139e59041a7786623e7896a2813c50ec9a1db5a187bd%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="本地今年12月的前八天，有五天的最高气温破35摄氏度。 （郑一鸣摄）"></div><p align="center"><em>本地今年12月的前八天，有五天的最高气温破35摄氏度。 （郑一鸣摄）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/68e09e13678408b8afff139e59041a7786623e7896a2813c50ec9a1db5a187bd?w=800&ssl=1&quality=75" alt="本地今年12月的前八天，有五天的最高气温破35摄氏度。 （郑一鸣摄）"></div><p align="center"><em>本地今年12月的前八天，有五天的最高气温破35摄氏度。 （郑一鸣摄）</em></p>
 
 新加坡年底雨季出现反常高温，12月前八天的平均气温达29摄氏度，比往年12月长期月均气温的26.8摄氏度高了超过2摄氏度。12月前八天有五天的最高气温破35摄氏度，仅一天在34摄氏度以下。不过气象署指出，一般12月前两个星期的气温会比下旬来得高。
 
@@ -14,9 +48,9 @@
 
 气象署说，虽然本区域目前正出现 厄尔尼诺现象 ，但它对本地12月份的气温影响相对较弱。近几周季候风的风力间歇性减弱，加上部分日子的阵雨仅出现在局部地区而非大范围降雨，这些叠加因素可能促成了近期的炎热天气。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4bc38806a570c95e258380d76e453345fcfe2543bfa5a53ddc7d21183286fc19&q=75" alt="本地8月以来月均气温连写新高 今年或追平甚至刷新历来最热纪录"></div><p align="center"><em>本地8月以来月均气温连写新高 今年或追平甚至刷新历来最热纪录</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4bc38806a570c95e258380d76e453345fcfe2543bfa5a53ddc7d21183286fc19?w=800&ssl=1&quality=75" alt="本地8月以来月均气温连写新高 今年或追平甚至刷新历来最热纪录"></div><p align="center"><em>本地8月以来月均气温连写新高 今年或追平甚至刷新历来最热纪录</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa7eee0856a54e49d2c783ffe8039dead904217c50a2f0ed9d269cb77be555e7e&q=75" alt="全球单月平均气温升幅首破2摄氏度 2026或成最热一年"></div><p align="center"><em>全球单月平均气温升幅首破2摄氏度 2026或成最热一年</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a7eee0856a54e49d2c783ffe8039dead904217c50a2f0ed9d269cb77be555e7e?w=800&ssl=1&quality=75" alt="全球单月平均气温升幅首破2摄氏度 2026或成最热一年"></div><p align="center"><em>全球单月平均气温升幅首破2摄氏度 2026或成最热一年</em></p>
 
 本区域目前处于东北季风期，过去两周新加坡大部分日子在下午时分出现雷阵雨。不过在降雨量方面，本地近期降雨情况整体偏低。11月份的全岛平均降雨量为280.5毫米，略低于11月份长期平均值的284.3毫米。
 
@@ -34,7 +68,7 @@
 
 *2026-12-14 12:08｜何家炜*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0cccff223c274d7c4088fba0b34b8a27d6e1051e5e4260f4db9059bfeb695dd2%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="新加坡关税局在大士展开突击行动，起获3150条及6300包漏税烟，逃税约49万元。 （新加坡关税局提供）"></div><p align="center"><em>新加坡关税局在大士展开突击行动，起获3150条及6300包漏税烟，逃税约49万元。 （新加坡关税局提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0cccff223c274d7c4088fba0b34b8a27d6e1051e5e4260f4db9059bfeb695dd2?w=800&ssl=1&quality=75" alt="新加坡关税局在大士展开突击行动，起获3150条及6300包漏税烟，逃税约49万元。 （新加坡关税局提供）"></div><p align="center"><em>新加坡关税局在大士展开突击行动，起获3150条及6300包漏税烟，逃税约49万元。 （新加坡关税局提供）</em></p>
 
 “新鲜萝卜”纸箱一打开，里面竟是漏税香烟。新加坡关税局在大士展开突击行动，发现五名男子正把漏税烟从“萝卜”纸箱换装到褐色纸箱，当场逮捕七人，起获3150条及6300包漏税烟，逃税约49万零843元。
 
@@ -46,9 +80,9 @@
 
 当局也起获3150条及6300包漏税香烟，以及上述涉事马来西亚注册罗厘。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7befc711a53bf76b303b3e6af0421192a79ce5f4632ec813ff1ac790bfd28a7d&q=75" alt="汽车“浑身是烟” 暗格藏逾300条漏税烟 38岁马国男被捕"></div><p align="center"><em>汽车“浑身是烟” 暗格藏逾300条漏税烟 38岁马国男被捕</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7befc711a53bf76b303b3e6af0421192a79ce5f4632ec813ff1ac790bfd28a7d?w=800&ssl=1&quality=75" alt="汽车“浑身是烟” 暗格藏逾300条漏税烟 38岁马国男被捕"></div><p align="center"><em>汽车“浑身是烟” 暗格藏逾300条漏税烟 38岁马国男被捕</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff9e7721797113b3c509da52760c2184328c1fbac47a7505911500cd0dd442894&q=75" alt="“朋友送的”也要申报 近3.5万旅客入境未如实为物品申报共罚830万元"></div><p align="center"><em>“朋友送的”也要申报 近3.5万旅客入境未如实为物品申报共罚830万元</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f9e7721797113b3c509da52760c2184328c1fbac47a7505911500cd0dd442894?w=800&ssl=1&quality=75" alt="“朋友送的”也要申报 近3.5万旅客入境未如实为物品申报共罚830万元"></div><p align="center"><em>“朋友送的”也要申报 近3.5万旅客入境未如实为物品申报共罚830万元</em></p>
 
 初步调查显示，29岁的马来西亚籍男子是罗厘司机，他涉嫌同意驾驶载有漏税香烟的罗厘走私进入新加坡；漏税香烟藏在蔬菜货物中。
 
@@ -70,7 +104,7 @@
 
 *2026-12-14 11:34｜何家炜*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffcdef128115a5d00c1fc31638ab69779b7c7e1e6ca4e05a86f2528ea9a7bb41b%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="蓝色罗厘疑因故障停在路上，一名白衣男子便走到路中央，挥手引导巴士绕过罗厘。 （截图自TikTok账户Helenyourhomeguide）"></div><p align="center"><em>蓝色罗厘疑因故障停在路上，一名白衣男子便走到路中央，挥手引导巴士绕过罗厘。 （截图自TikTok账户Helenyourhomeguide）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/fcdef128115a5d00c1fc31638ab69779b7c7e1e6ca4e05a86f2528ea9a7bb41b?w=800&ssl=1&quality=75" alt="蓝色罗厘疑因故障停在路上，一名白衣男子便走到路中央，挥手引导巴士绕过罗厘。 （截图自TikTok账户Helenyourhomeguide）"></div><p align="center"><em>蓝色罗厘疑因故障停在路上，一名白衣男子便走到路中央，挥手引导巴士绕过罗厘。 （截图自TikTok账户Helenyourhomeguide）</em></p>
 
 罗厘抛锚挡道，两辆双层巴士卡在路上，一名白衣男子走到路中央，挥手引导巴士绕过罗厘。这一幕被拍下上传到社媒后迅速传开，网民直呼“暖心”，还有人打趣说巴士公司正需要这样的人才。
 
@@ -82,9 +116,9 @@
 
 视频至今已累计超过8万7000次观看和1900个赞，不少网民留言赞扬男子的热心举动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb71c33a282401f9ba9168b44deb4d77563425cea569e3009abbbe03971d61c03&q=75" alt="送五盒炸鸡表心意 八名小学生慰劳客工暖人心"></div><p align="center"><em>送五盒炸鸡表心意 八名小学生慰劳客工暖人心</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b71c33a282401f9ba9168b44deb4d77563425cea569e3009abbbe03971d61c03?w=800&ssl=1&quality=75" alt="送五盒炸鸡表心意 八名小学生慰劳客工暖人心"></div><p align="center"><em>送五盒炸鸡表心意 八名小学生慰劳客工暖人心</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2d142f6d951fdca937f0abe517493767c7e12bf9e905ce04c92457f7e5587743&q=75" alt="父亲紧抱脑瘫女儿冲线 新加坡半马赛上演感人一幕"></div><p align="center"><em>父亲紧抱脑瘫女儿冲线 新加坡半马赛上演感人一幕</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2d142f6d951fdca937f0abe517493767c7e12bf9e905ce04c92457f7e5587743?w=800&ssl=1&quality=75" alt="父亲紧抱脑瘫女儿冲线 新加坡半马赛上演感人一幕"></div><p align="center"><em>父亲紧抱脑瘫女儿冲线 新加坡半马赛上演感人一幕</em></p>
 
 有人评论：“看到有人主动站出来帮助他人，令人暖心。新加坡需要更多这样的社区互助精神。”也有网民打趣说，巴士公司正需要这样的人才。
 
@@ -100,7 +134,7 @@
 
 *2026-12-14 11:20｜许翔宇*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F281a03d63d9802e30b2da7176dc0e05f163087f37753c3b54b07439d7d80c200%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="80岁的林国武（绿衣）11月7日在实乞纳民众俱乐部参加跨代社区活动，向年轻人介绍传统游戏。图为他在现场与小朋友一起踢毽子，玩得不亦乐乎。 （文化、社区及青年部属下的政民合作署提供）"></div><p align="center"><em>80岁的林国武（绿衣）11月7日在实乞纳民众俱乐部参加跨代社区活动，向年轻人介绍传统游戏。图为他在现场与小朋友一起踢毽子，玩得不亦乐乎。 （文化、社区及青年部属下的政民合作署提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/281a03d63d9802e30b2da7176dc0e05f163087f37753c3b54b07439d7d80c200?w=800&ssl=1&quality=75" alt="80岁的林国武（绿衣）11月7日在实乞纳民众俱乐部参加跨代社区活动，向年轻人介绍传统游戏。图为他在现场与小朋友一起踢毽子，玩得不亦乐乎。 （文化、社区及青年部属下的政民合作署提供）"></div><p align="center"><em>80岁的林国武（绿衣）11月7日在实乞纳民众俱乐部参加跨代社区活动，向年轻人介绍传统游戏。图为他在现场与小朋友一起踢毽子，玩得不亦乐乎。 （文化、社区及青年部属下的政民合作署提供）</em></p>
 
 80岁的林国武许久未踢毽子，技巧有些生疏，但一抬腿肌肉记忆自然地就将腿上功夫找回来了。他现在不只重拾童趣，还要向孩童介绍和示范这个传统游戏，传承民俗技艺。
 
@@ -110,13 +144,13 @@
 
 黎才容说：“如今小孩的玩具一般要花钱买。向年轻一代介绍传统游戏，让他们知道不必花很多钱的玩具也挺好玩，或许还可鼓励他们少玩一些电脑游戏。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F35aa8e8863033805d3cf011bc624947eaaff91d9a2cc0e9c3c8f7af0ac61c24d&q=75" alt="林国武和黎才容夫妇上月初到实乞纳民众俱乐部参加跨代社区活动，主办方特地安排他们穿上传统服饰，在现场示范传统游戏。图为他们同在场助兴的吉祥物合影。（文化、社区及青年部属下的政民合作署提供）"></div><p align="center"><em>林国武和黎才容夫妇上月初到实乞纳民众俱乐部参加跨代社区活动，主办方特地安排他们穿上传统服饰，在现场示范传统游戏。图为他们同在场助兴的吉祥物合影。（文化、社区及青年部属下的政民合作署提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/35aa8e8863033805d3cf011bc624947eaaff91d9a2cc0e9c3c8f7af0ac61c24d?w=800&ssl=1&quality=75" alt="林国武和黎才容夫妇上月初到实乞纳民众俱乐部参加跨代社区活动，主办方特地安排他们穿上传统服饰，在现场示范传统游戏。图为他们同在场助兴的吉祥物合影。（文化、社区及青年部属下的政民合作署提供）"></div><p align="center"><em>林国武和黎才容夫妇上月初到实乞纳民众俱乐部参加跨代社区活动，主办方特地安排他们穿上传统服饰，在现场示范传统游戏。图为他们同在场助兴的吉祥物合影。（文化、社区及青年部属下的政民合作署提供）</em></p>
 
 这个跨代社区活动获得新加坡政民合作基金（SG Partnerships Fund）资助，由13名年长者与年轻人共同策划和主持讲故事、传统游戏、数码通识和现场表演等活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdbfc792893ad9ed17a63489e822c3789f973c50b7a3cfbf004bf2165fb98258d&q=75" alt="昔日师生如今成同事 工教院校友返母校传承育人精神"></div><p align="center"><em>昔日师生如今成同事 工教院校友返母校传承育人精神</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/dbfc792893ad9ed17a63489e822c3789f973c50b7a3cfbf004bf2165fb98258d?w=800&ssl=1&quality=75" alt="昔日师生如今成同事 工教院校友返母校传承育人精神"></div><p align="center"><em>昔日师生如今成同事 工教院校友返母校传承育人精神</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F060b85bdbf34677700ddbc20c7fef14166f58d5a91ce1ba2704c22def4fd2d86&q=75" alt="出国留学走进核电厂 她要给核能被理解的机会"></div><p align="center"><em>出国留学走进核电厂 她要给核能被理解的机会</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/060b85bdbf34677700ddbc20c7fef14166f58d5a91ce1ba2704c22def4fd2d86?w=800&ssl=1&quality=75" alt="出国留学走进核电厂 她要给核能被理解的机会"></div><p align="center"><em>出国留学走进核电厂 她要给核能被理解的机会</em></p>
 
 推动这个项目的社企创办人梁丝娜（35岁）说，邀请年长者参与策划和带领活动，是希望让他们也有机会当教师，而不只是被动地出席活动。
 
@@ -136,7 +170,7 @@
 
 *2026-12-14 11:13｜陈可扬*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffbb53c0d268801a8a27644251e17d2dff34089af1ccaef06d587fc045a4da7d8%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="总理兼财政部长黄循财（左二）上星期天（12月13日）在芬兰总统斯图布（Alexander Stubb，右二）下榻的特朗普国家多拉尔高尔夫度假村别墅同对方会面。陪同黄总理参加会晤的是我国外交部长维文医生（左一）。 （数码发展及新闻部提供）"></div><p align="center"><em>总理兼财政部长黄循财（左二）上星期天（12月13日）在芬兰总统斯图布（Alexander Stubb，右二）下榻的特朗普国家多拉尔高尔夫度假村别墅同对方会面。陪同黄总理参加会晤的是我国外交部长维文医生（左一）。 （数码发展及新闻部提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/fbb53c0d268801a8a27644251e17d2dff34089af1ccaef06d587fc045a4da7d8?w=800&ssl=1&quality=75" alt="总理兼财政部长黄循财（左二）上星期天（12月13日）在芬兰总统斯图布（Alexander Stubb，右二）下榻的特朗普国家多拉尔高尔夫度假村别墅同对方会面。陪同黄总理参加会晤的是我国外交部长维文医生（左一）。 （数码发展及新闻部提供）"></div><p align="center"><em>总理兼财政部长黄循财（左二）上星期天（12月13日）在芬兰总统斯图布（Alexander Stubb，右二）下榻的特朗普国家多拉尔高尔夫度假村别墅同对方会面。陪同黄总理参加会晤的是我国外交部长维文医生（左一）。 （数码发展及新闻部提供）</em></p>
 
 新加坡和芬兰同样作为小型开放经济体，在维持贸易开放和维护以规则为基础的国际秩序方面，有着共同的强烈愿望，这样两国才能继续自主规划未来。
 
@@ -150,9 +184,9 @@ Happy to meet Finnish President Alexander Stubb again. As small and open economi
 
 斯图布也在X上发文说，新加坡是芬兰和欧洲备受信任的合作伙伴，他很高兴能够就科技与安全如何变得更日益紧密联系，与黄总理交换意见。“我们双方近期在前沿人工智能模型方面共同呼吁采取行动，就是两国携手合作的例证。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F07b36f095627f421ab9b7ee6ae43b5214d92986268ee4469ef0efcb2d382c5d1&q=75" alt="黄循财总理赴美出席G20峰会 将参与推动经济增长议题讨论"></div><p align="center"><em>黄循财总理赴美出席G20峰会 将参与推动经济增长议题讨论</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/07b36f095627f421ab9b7ee6ae43b5214d92986268ee4469ef0efcb2d382c5d1?w=800&ssl=1&quality=75" alt="黄循财总理赴美出席G20峰会 将参与推动经济增长议题讨论"></div><p align="center"><em>黄循财总理赴美出席G20峰会 将参与推动经济增长议题讨论</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F51b5488cae5998619fa65a2c16ed41d922cfd44f28113b425bdd5c3fdd94c75b&q=75" alt="各国领袖齐聚迈阿密 G20峰会安保空前严密"></div><p align="center"><em>各国领袖齐聚迈阿密 G20峰会安保空前严密</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/51b5488cae5998619fa65a2c16ed41d922cfd44f28113b425bdd5c3fdd94c75b?w=800&ssl=1&quality=75" alt="各国领袖齐聚迈阿密 G20峰会安保空前严密"></div><p align="center"><em>各国领袖齐聚迈阿密 G20峰会安保空前严密</em></p>
 
 Thank you for the meeting PM @LawrenceWongST . Singapore is a trusted partner for Finland and Europe. It was a pleasure to exchange views on how technology and security are more interconnected than ever before. Our recent joint call for action of frontier AI models is an example… pic.twitter.com/5zOPnQ2fj2
 
@@ -170,7 +204,7 @@ Thank you for the meeting PM @LawrenceWongST . Singapore is a trusted partner fo
 
 *2026-12-14 09:39｜何家炜*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9cc18b36c7caa99e0f42b3faed270d0fe94031c71f1ff5d62b8248984a55a911%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="三名少年涉嫌偷电单车兜风，警员迅速到场后逮捕他们。 （取自SGRV脸书）"></div><p align="center"><em>三名少年涉嫌偷电单车兜风，警员迅速到场后逮捕他们。 （取自SGRV脸书）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9cc18b36c7caa99e0f42b3faed270d0fe94031c71f1ff5d62b8248984a55a911?w=800&ssl=1&quality=75" alt="三名少年涉嫌偷电单车兜风，警员迅速到场后逮捕他们。 （取自SGRV脸书）"></div><p align="center"><em>三名少年涉嫌偷电单车兜风，警员迅速到场后逮捕他们。 （取自SGRV脸书）</em></p>
 
 钥匙留在电单车上的小袋里，竟成三名15岁至16岁少年“兜风”的目标。他们骑走电单车后，被车主在路口撞见并报警，警方迅速到场将三人逮捕。三人星期一（12月14日）被控上法庭。
 
@@ -182,9 +216,9 @@ Thank you for the meeting PM @LawrenceWongST . Singapore is a trusted partner fo
 
 三人因涉嫌共谋偷窃机动车辆于星期一被控。一旦罪成，可被判监禁长达七年，以及罚款。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff2a524f865b7a7b4c6aef2adcaf2570b675ff5329b13b78cbc61239ddc7c0dff&q=75" alt="金文泰四男孩疑偷电单车OBU储值卡 车主喝止后逃离"></div><p align="center"><em>金文泰四男孩疑偷电单车OBU储值卡 车主喝止后逃离</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f2a524f865b7a7b4c6aef2adcaf2570b675ff5329b13b78cbc61239ddc7c0dff?w=800&ssl=1&quality=75" alt="金文泰四男孩疑偷电单车OBU储值卡 车主喝止后逃离"></div><p align="center"><em>金文泰四男孩疑偷电单车OBU储值卡 车主喝止后逃离</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Ffe7ec4fe4c919f54b1c9874ad636ce31f94565fa5b12760f50edc9d906e08df3&q=75" alt="男子超市扫马铃薯价标签 骗“买”空气炸锅"></div><p align="center"><em>男子超市扫马铃薯价标签 骗“买”空气炸锅</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/fe7ec4fe4c919f54b1c9874ad636ce31f94565fa5b12760f50edc9d906e08df3?w=800&ssl=1&quality=75" alt="男子超市扫马铃薯价标签 骗“买”空气炸锅"></div><p align="center"><em>男子超市扫马铃薯价标签 骗“买”空气炸锅</em></p>
 
 骑乘失窃电单车的16岁少年也正在接受调查，所涉罪行包括未达法定年龄骑乘机动车，以及使用无保险覆盖的机动车。
 
@@ -204,7 +238,7 @@ Thank you for the meeting PM @LawrenceWongST . Singapore is a trusted partner fo
 
 *2026-12-14 00:16｜林伟杰*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5f4842bb35fe9161b2850f93736aa276afd041a672c36ff5a132c4ea040efd1a%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="榜鹅数码园区开幕庆典星期天晚上迎来压轴节目，1600架无人机在夜空中变换出组屋、幸福家庭和水獭等图案，展现榜鹅的生活风貌。这场本地迄今规模最大的无人机灯光秀吸引大批公众到场观赏，不少人举起手机记录精彩瞬间。 （吴先邦摄）"></div><p align="center"><em>榜鹅数码园区开幕庆典星期天晚上迎来压轴节目，1600架无人机在夜空中变换出组屋、幸福家庭和水獭等图案，展现榜鹅的生活风貌。这场本地迄今规模最大的无人机灯光秀吸引大批公众到场观赏，不少人举起手机记录精彩瞬间。 （吴先邦摄）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5f4842bb35fe9161b2850f93736aa276afd041a672c36ff5a132c4ea040efd1a?w=800&ssl=1&quality=75" alt="榜鹅数码园区开幕庆典星期天晚上迎来压轴节目，1600架无人机在夜空中变换出组屋、幸福家庭和水獭等图案，展现榜鹅的生活风貌。这场本地迄今规模最大的无人机灯光秀吸引大批公众到场观赏，不少人举起手机记录精彩瞬间。 （吴先邦摄）"></div><p align="center"><em>榜鹅数码园区开幕庆典星期天晚上迎来压轴节目，1600架无人机在夜空中变换出组屋、幸福家庭和水獭等图案，展现榜鹅的生活风貌。这场本地迄今规模最大的无人机灯光秀吸引大批公众到场观赏，不少人举起手机记录精彩瞬间。 （吴先邦摄）</em></p>
 
 随着更多科技企业进驻榜鹅数码园区，榜鹅及东北区居民将有更多机会在住家附近就业。副总理颜金勇指出，园区也汇集教育、商业和休闲等设施，让居民就近享有工作、学习和生活上的便利。
 
@@ -216,15 +250,15 @@ Thank you for the meeting PM @LawrenceWongST . Singapore is a trusted partner fo
 
 新加坡理工大学与科技企业同处一个园区，也为学生创造更多实习机会，让他们能将课堂上学到的知识应用于实际工作，提升学习成效。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc777f70ab8ee318c2f951d9df2ac4c10853339b4fafab98a8135d466c09e555a&q=75" alt="智能清洁巡逻机器人 助员工腾出时间做更高价值工作"></div><p align="center"><em>智能清洁巡逻机器人 助员工腾出时间做更高价值工作</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c777f70ab8ee318c2f951d9df2ac4c10853339b4fafab98a8135d466c09e555a?w=800&ssl=1&quality=75" alt="智能清洁巡逻机器人 助员工腾出时间做更高价值工作"></div><p align="center"><em>智能清洁巡逻机器人 助员工腾出时间做更高价值工作</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb5119372c351fa136cef480782c5af080ab7957288cc9ab1e9d97910c84d7cf0&q=75" alt="榜鹅数码园区及周边组屋区首设机器人区域 为日后全岛广泛应用探路"></div><p align="center"><em>榜鹅数码园区及周边组屋区首设机器人区域 为日后全岛广泛应用探路</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b5119372c351fa136cef480782c5af080ab7957288cc9ab1e9d97910c84d7cf0?w=800&ssl=1&quality=75" alt="榜鹅数码园区及周边组屋区首设机器人区域 为日后全岛广泛应用探路"></div><p align="center"><em>榜鹅数码园区及周边组屋区首设机器人区域 为日后全岛广泛应用探路</em></p>
 
 颜金勇指出，新工大为不同年龄层的民众提供学习机会，无论年轻人还是年长者，都可接触机器人、无人机和人工智能等新兴科技，学习未来所需技能。
 
 颜金勇也感谢居民多年来对园区建设的支持，并鼓励他们继续提供意见和建议。他说：“我们与基层组织和居民合作，听取他们的想法，并向相关机构反映他们的意见，确保这个项目符合居民的需求。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0fd711c244198433fcaf96d29a1345976b2250c22ca854c9ed446417cb5667ae&q=75" alt="1600架无人机点亮榜鹅夜空，呈献本地迄今规模最大的无人机灯光秀。现场观众纷纷举起手机，捕捉精彩画面。（吴先邦摄）"></div><p align="center"><em>1600架无人机点亮榜鹅夜空，呈献本地迄今规模最大的无人机灯光秀。现场观众纷纷举起手机，捕捉精彩画面。（吴先邦摄）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0fd711c244198433fcaf96d29a1345976b2250c22ca854c9ed446417cb5667ae?w=800&ssl=1&quality=75" alt="1600架无人机点亮榜鹅夜空，呈献本地迄今规模最大的无人机灯光秀。现场观众纷纷举起手机，捕捉精彩画面。（吴先邦摄）"></div><p align="center"><em>1600架无人机点亮榜鹅夜空，呈献本地迄今规模最大的无人机灯光秀。现场观众纷纷举起手机，捕捉精彩画面。（吴先邦摄）</em></p>
 
 由裕廊集团总体规划和开发的榜鹅数码园区占地50公顷，相当于70个标准足球场。随着园区的发展，新科技将进一步走入周边组屋区。
 
@@ -240,7 +274,7 @@ Thank you for the meeting PM @LawrenceWongST . Singapore is a trusted partner fo
 
 国家公园局将旧榜鹅路改造为全长1.3公里的 榜鹅历史走道 （Punggol Heritage Trail），第二段走道星期天正式开放，整条走道预计明年中全面落成。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcc8f9daf25e6b13b1e081cb0f6532d698fa4b28345314371b121fb74b7ccb77a&q=75" alt="颜金勇副总理（左四）为第二段榜鹅历史走道开幕，过后带领众人健步行走，途中在地下通道的壁画前拍照留念。左起为国家公园局局长陈培育教授、裕廊集团总裁傅美晶、榜鹅集选区基层组织第二顾问埃莉亚妮博士、教育部兼永续发展与环境部高级政务部长普杰立医生、国家发展部兼交通部高级政务部长孙雪玲，和新加坡理工大学校长蔡其昌教授。（吴先邦摄）"></div><p align="center"><em>颜金勇副总理（左四）为第二段榜鹅历史走道开幕，过后带领众人健步行走，途中在地下通道的壁画前拍照留念。左起为国家公园局局长陈培育教授、裕廊集团总裁傅美晶、榜鹅集选区基层组织第二顾问埃莉亚妮博士、教育部兼永续发展与环境部高级政务部长普杰立医生、国家发展部兼交通部高级政务部长孙雪玲，和新加坡理工大学校长蔡其昌教授。（吴先邦摄）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/cc8f9daf25e6b13b1e081cb0f6532d698fa4b28345314371b121fb74b7ccb77a?w=800&ssl=1&quality=75" alt="颜金勇副总理（左四）为第二段榜鹅历史走道开幕，过后带领众人健步行走，途中在地下通道的壁画前拍照留念。左起为国家公园局局长陈培育教授、裕廊集团总裁傅美晶、榜鹅集选区基层组织第二顾问埃莉亚妮博士、教育部兼永续发展与环境部高级政务部长普杰立医生、国家发展部兼交通部高级政务部长孙雪玲，和新加坡理工大学校长蔡其昌教授。（吴先邦摄）"></div><p align="center"><em>颜金勇副总理（左四）为第二段榜鹅历史走道开幕，过后带领众人健步行走，途中在地下通道的壁画前拍照留念。左起为国家公园局局长陈培育教授、裕廊集团总裁傅美晶、榜鹅集选区基层组织第二顾问埃莉亚妮博士、教育部兼永续发展与环境部高级政务部长普杰立医生、国家发展部兼交通部高级政务部长孙雪玲，和新加坡理工大学校长蔡其昌教授。（吴先邦摄）</em></p>
 
 颜金勇与榜鹅集选区另外两名议员普杰立医生和孙雪玲、榜鹅集选区基层组织第二顾问埃莉亚妮（Erlyani Hamid）博士及居民一同沿着新开放的路段健行，并在地下通道的壁画前拍照留念。
 
@@ -262,7 +296,7 @@ Thank you for the meeting PM @LawrenceWongST . Singapore is a trusted partner fo
 
 *2026-12-14｜许翔宇*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc72020aab0a6eb8261b2a6dfc7ad88f33bb867f09443a2281fe1cd257151fb34%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="主管回教事务代部长扎吉哈在马来文化馆前接受早报访问时指出，联系马来回教社群的工作不应只落在主管部长一人身上，他准备推动各马来回教组织与机构也积极参与这项工作，更深入地联系社群。 （谢智扬摄）"></div><p align="center"><em>主管回教事务代部长扎吉哈在马来文化馆前接受早报访问时指出，联系马来回教社群的工作不应只落在主管部长一人身上，他准备推动各马来回教组织与机构也积极参与这项工作，更深入地联系社群。 （谢智扬摄）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c72020aab0a6eb8261b2a6dfc7ad88f33bb867f09443a2281fe1cd257151fb34?w=800&ssl=1&quality=75" alt="主管回教事务代部长扎吉哈在马来文化馆前接受早报访问时指出，联系马来回教社群的工作不应只落在主管部长一人身上，他准备推动各马来回教组织与机构也积极参与这项工作，更深入地联系社群。 （谢智扬摄）"></div><p align="center"><em>主管回教事务代部长扎吉哈在马来文化馆前接受早报访问时指出，联系马来回教社群的工作不应只落在主管部长一人身上，他准备推动各马来回教组织与机构也积极参与这项工作，更深入地联系社群。 （谢智扬摄）</em></p>
 
 在 扎吉哈 看来，主管回教事务代部长的职责，不只是确保政策有效落实，更重要的是赢得社群的信任，而这并非一朝一夕能做到的事。
 
@@ -306,7 +340,7 @@ Thank you for the meeting PM @LawrenceWongST . Singapore is a trusted partner fo
 
 *2026-12-14｜许翔宇*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcc24411c5c2e9aa4c775e4c38f762919a9d4437e1afb8f2fbf0310f470d9fc20%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="主管回教事务代部长扎吉哈（左一）希望打破马来社群是掉队的一群、需要大量社会扶持的刻板印象。他接下来的工作重点之一，是让年轻人看到有哪些机会，并协助他们发挥潜能。图为扎吉哈今年10月在他服务的马西岭—油池集选区与居民互动。 （档案照片）"></div><p align="center"><em>主管回教事务代部长扎吉哈（左一）希望打破马来社群是掉队的一群、需要大量社会扶持的刻板印象。他接下来的工作重点之一，是让年轻人看到有哪些机会，并协助他们发挥潜能。图为扎吉哈今年10月在他服务的马西岭—油池集选区与居民互动。 （档案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/cc24411c5c2e9aa4c775e4c38f762919a9d4437e1afb8f2fbf0310f470d9fc20?w=800&ssl=1&quality=75" alt="主管回教事务代部长扎吉哈（左一）希望打破马来社群是掉队的一群、需要大量社会扶持的刻板印象。他接下来的工作重点之一，是让年轻人看到有哪些机会，并协助他们发挥潜能。图为扎吉哈今年10月在他服务的马西岭—油池集选区与居民互动。 （档案照片）"></div><p align="center"><em>主管回教事务代部长扎吉哈（左一）希望打破马来社群是掉队的一群、需要大量社会扶持的刻板印象。他接下来的工作重点之一，是让年轻人看到有哪些机会，并协助他们发挥潜能。图为扎吉哈今年10月在他服务的马西岭—油池集选区与居民互动。 （档案照片）</em></p>
 
 主管回教事务代部长 扎吉哈 希望打破马来社群是掉队的一群、需要大量社会扶持的刻板印象。他认为，马来社群仍有发展空间，但更需要的是机会，让他们充分发挥潜能。
 
@@ -332,7 +366,7 @@ Thank you for the meeting PM @LawrenceWongST . Singapore is a trusted partner fo
 
 为此，回教社理会与不同企业和机构合作，提供奖学金、安排导师指导，并推出实习和海外交流项目，让更多马来青年有机会开拓视野、拓展人脉。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F562179657a78c91eea5c3aa75e229191507cb165028502c83346853b9c05d337&q=75" alt="主管回教事务代部长兼国防部高级政务部长扎吉哈（左四），12月4日在红山甘榜立达回教堂，宣布“新加坡人道援助行动”协调网络自11月成立以来的首个打包活动，招募义工打包御寒毛毯与储水罐等物资给加沙民众。图为扎吉哈与甘榜立达回教堂理事、全福基金会及回教理事会代表等，以行动呼吁公众支持全福基金会为加沙民众提供物资，所发动的筹款活动。（郑一鸣摄）"></div><p align="center"><em>主管回教事务代部长兼国防部高级政务部长扎吉哈（左四），12月4日在红山甘榜立达回教堂，宣布“新加坡人道援助行动”协调网络自11月成立以来的首个打包活动，招募义工打包御寒毛毯与储水罐等物资给加沙民众。图为扎吉哈与甘榜立达回教堂理事、全福基金会及回教理事会代表等，以行动呼吁公众支持全福基金会为加沙民众提供物资，所发动的筹款活动。（郑一鸣摄）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/562179657a78c91eea5c3aa75e229191507cb165028502c83346853b9c05d337?w=800&ssl=1&quality=75" alt="主管回教事务代部长兼国防部高级政务部长扎吉哈（左四），12月4日在红山甘榜立达回教堂，宣布“新加坡人道援助行动”协调网络自11月成立以来的首个打包活动，招募义工打包御寒毛毯与储水罐等物资给加沙民众。图为扎吉哈与甘榜立达回教堂理事、全福基金会及回教理事会代表等，以行动呼吁公众支持全福基金会为加沙民众提供物资，所发动的筹款活动。（郑一鸣摄）"></div><p align="center"><em>主管回教事务代部长兼国防部高级政务部长扎吉哈（左四），12月4日在红山甘榜立达回教堂，宣布“新加坡人道援助行动”协调网络自11月成立以来的首个打包活动，招募义工打包御寒毛毯与储水罐等物资给加沙民众。图为扎吉哈与甘榜立达回教堂理事、全福基金会及回教理事会代表等，以行动呼吁公众支持全福基金会为加沙民众提供物资，所发动的筹款活动。（郑一鸣摄）</em></p>
 
 我国上个月成立 “新加坡人道援助行动” （SG for Humanity）协调网络，汇聚政府和民间力量，更有效地为 加沙 民众提供人道援助。
 
@@ -351,76 +385,6 @@ Thank you for the meeting PM @LawrenceWongST . Singapore is a trusted partner fo
 標籤：扎吉哈、马来社群、加沙、人道救援、回教社会发展理事会
 
 > 原文出處：[扎吉哈：要打破“掉队一群”刻板印象 提供机会让马来青年发挥潜能](https://www.zaobao.com.sg/news/singapore/story20261214-10147726)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 扎吉哈：壮大马来政务官接班梯队 须从各行各业储才
-
-*2026-12-14｜许翔宇*
-
-目前我国马来政务官中，仅一人担任正部长。要壮大马来政务官的接班梯队，主管回教事务代部长 扎吉哈 认为，除了给予现有政务官更多机会展现领导力，也须加快在社群及各行各业发掘和培养领袖人才。
-
-今年7月临危受命、接掌回教事务的扎吉哈，12月初接受《联合早报》访问时，谈及马来政务官中坚力量相对单薄的情况。当记者问到以他的资历，是否有望升任正部长，扎吉哈表明，他不认为这是顺理成章的事。
-
-“这要由总理决定。我对自己的角色有不同看法……我的作用是孵化领导人才，不仅在政府里，也不仅在社群中，还包括在各行各业。”
-
-原主管回教事务代部长兼内政部高级政务部长 费绍尔 副教授，因与一名女子网上互动失当， 7月20日辞去政务官和国会议员职务 ，并退出人民行动党。
-
-身兼国防部高级政务部长的扎吉哈，是继费绍尔之后，第二名主管回教事务的非正部长级政务官。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff50447aaac5583a7e89bb98b4f7be8e30bbc0fa007e90a2773541fc523c928b9&q=75" alt="扎吉哈：主管回教事务不只落实政策 更要赢得社群信任"></div><p align="center"><em>扎吉哈：主管回教事务不只落实政策 更要赢得社群信任</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F97092e19d30f8c29743f07779a205334e4fd41ad640cdc6b54ee1250928bb557&q=75" alt="扎吉哈：要打破“掉队一群”刻板印象 提供机会让马来青年发挥潜能"></div><p align="center"><em>扎吉哈：要打破“掉队一群”刻板印象 提供机会让马来青年发挥潜能</em></p>
-
-扎吉哈透露，费绍尔对外宣布辞职约两天前， 黄循财 总理在一次内阁会议结束后告知他有关消息，并表明有意让他接管回教事务。
-
-费绍尔突然辞职，令扎吉哈深感意外。他预料到消息会给马来回教社群带来极大震撼，也深知自己须立即投入工作，安抚人心、提振信心，并确保原定项目如期推展。
-
-至于考虑多久才答应接棒，扎吉哈说，当时他不认为自己有得选。“谁都不希望这样的事发生在任何人身上，你也不会希望在这样的情况下接任这个职务。”
-
-目前五名马来政务官中，社会及家庭发展部长 马善高 是唯一的正部长，扎吉哈是唯一的高级政务部长， 拉哈尤 和 周凯年 担任政务部长， 赛义德哈伦 则是高级政务次长。在费绍尔之前，回教事务由马善高主管。
-
-扎吉哈认为，他当前的任务是让其他马来政务官有更多展现能力的机会，壮大接班梯队，让现任或未来的总理有更多可擢升的人选。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F64292a0464c44cc756156a695e8c5268cff80eb063f6298814344cffb527ec63&q=75" alt="黄循财总理今年在国庆群众大会上以马来语发表演说时，对主管回教事务代部长扎吉哈带领的马来回教政务官和议员团队给予高度评价。总理也说，这个团队将持续更新与强化，而马来回教年轻政务官也将逐渐肩负更多责任。图为今年国庆庆典上，来自回教社群的人民行动党议员和政务官合影，包括娜蒂雅（左上角顺时针）、沙礼尔、贺明医生、安迪、扎吉哈、佳馥梅、赛义德哈伦医生、文礼佳博士、何礼娜、拉哈尤，以及周凯年。（数码发展及新闻部提供）"></div><p align="center"><em>黄循财总理今年在国庆群众大会上以马来语发表演说时，对主管回教事务代部长扎吉哈带领的马来回教政务官和议员团队给予高度评价。总理也说，这个团队将持续更新与强化，而马来回教年轻政务官也将逐渐肩负更多责任。图为今年国庆庆典上，来自回教社群的人民行动党议员和政务官合影，包括娜蒂雅（左上角顺时针）、沙礼尔、贺明医生、安迪、扎吉哈、佳馥梅、赛义德哈伦医生、文礼佳博士、何礼娜、拉哈尤，以及周凯年。（数码发展及新闻部提供）</em></p>
-
-他说，几名马来政务官接下来将在不同领域发挥更大作用。例如，今年1月出任政务官的内政部兼外交部政务部长周凯年，将更积极参与上个月成立的 “新加坡人道援助行动”（SG for Humanity） 。这个网络汇聚政府、本地人道援助组织和民间力量，加强对 加沙 的人道援助。
-
-国家发展部兼教育部高级政务次长赛义德哈伦则可在青年发展和文化遗产领域贡献力量。数码发展及新闻部兼保健卫生部政务部长拉哈尤除了继续推动保健卫生事务，也可更多地为回教妇女发声。扎吉哈指出，前总统哈莉玛过去在这方面做得非常出色，“但这个缺口已有一段时间没有被填补”。
-
-至于马来后座议员，扎吉哈希望他们能在更多平台上参与不同课题的讨论，进一步提升实力。
-
-“如果你问我希望取得什么成果，又会如何衡量自己做得是否成功，我认为关键在于整个团队的表现……也就是说，让大家看到所有马来议员和政务官都很活跃，发挥影响力，有效代表社群发声。”
-
-扎吉哈认为，要扩大政治人才库，须从社群着手培养领袖。
-
-回教社会发展理事会 （Mendaki）设立的马来回教专业人士网络，从2022年至2026年，已汇聚16个行业逾2000名专业人士，协助他们提升领导能力、拓展人脉，也提供机会让他们指导年轻一代。
-
-回教社理会也在2022年推出“Tunas Bersama M³”领导力培育计划，栽培来自社区及各行业的马来回教青年领袖。计划已步入第三届，每届投入约50万元，聘请管理专家提供培训。
-
-首批学员包括后来踏入政坛的赛义德哈伦和东海岸集选区议员 何礼娜 。两人当时分别担任穆罕默德诞辰纪念奖学金基金会（LBKM）会长和新加坡回教妇女协会（PPIS）会长。不少学员完成培训后，也在马来回教组织担任领导职务。
-
-不过，扎吉哈强调，培养领袖不只是为政坛储备人才，马来回教社群也需要有人在各行各业树立榜样。
-
-“如果有公务员具备担任常任秘书的潜力，我宁愿他成为常秘，因为目前没有一位出自马来回教社群的常秘……无论是军队将领、常秘，还是银行总裁，我们需要有人在不同领域做出成绩，为社群树立榜样，而不是把所有人才都引入政坛。”
-
-如果不从政，扎吉哈最向往的是当一名家庭主夫，或从事人道救援工作。
-
-与妻子育有三个子女的扎吉哈接受《联合早报》访问时，被问到如果不从政，最想做什么。他不假思索地回答：“当个家庭主夫，那是我梦寐以求的工作。”
-
-回想与家人共度的时光，最令扎吉哈怀念的是女儿两三岁的时候。当时，他正在攻读硕士学位，大部分时间在家办公，每天都能陪伴家人，看着孩子成长。
-
-扎吉哈还有鲜为人知的一面：他会说法语，而当初学习法语，竟与他热爱足球有关。
-
-1998年，扎吉哈在南洋理工大学修读电气与电子工程学士第三年级课程时，获国家科技局（新加坡科技研究局前身）资助，到巴黎高等电子与电工技术工程师学院学习一年。他的毕业论文甚至有一部分是用法文撰写的。
-
-法国是1998年世界杯足球赛的东道国。为了到现场观赛，扎吉哈特地争取到巴黎当交换生的机会。虽然得苦学法语，但他最终如愿以偿。
-
-“那是一段珍贵的回忆。那一年，法国还赢得了世界杯。”
-
-標籤：扎吉哈、马来社群、回教理事会、回教社会发展理事会、马来人
-
-> 原文出處：[扎吉哈：壮大马来政务官接班梯队 须从各行各业储才](https://www.zaobao.com.sg/news/singapore/story20261214-10137231)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -606,7 +570,7 @@ Thank you for the meeting PM @LawrenceWongST . Singapore is a trusted partner fo
 
 日媒：安保战略修改方案提出仍称中国为最大挑战
 
-甘肃地震致39死 习近平要求最大限度减少人员伤亡
+甘肃地震致61死 习近平要求最大限度减少人员伤亡
 
 標籤：中日关系
 
@@ -1026,6 +990,40 @@ Anthropic首席执行官阿莫代伊获选《时代》年度人物
 
 
 ---
+### 金融市场波动 新加坡公积金投资计划基金第三季回报率转为负1.12%
+
+*2026-12-14 14:13｜萧维旸*
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/756f34cf2eba2112e066e64a77411871121a4dd408f1c105d409d3cddd0f1b24?w=800&ssl=1&quality=75" alt="研究指出，纳入新加坡公积金投资计划（CPFIS）的基金平均回报率有所下滑，主要归咎于债券收益率上升、亚洲科技股回调，拖累股市和固定收益率市场。 （档案照片）"></div><p align="center"><em>研究指出，纳入新加坡公积金投资计划（CPFIS）的基金平均回报率有所下滑，主要归咎于债券收益率上升、亚洲科技股回调，拖累股市和固定收益率市场。 （档案照片）</em></p>
+
+受市场剧烈波动冲击，纳入新加坡公积金投资计划（CPFIS）的基金平均回报率，在今年第三季由正转负，为负1.12%，扭转第二季12.90%的回报率。
+
+基金数据平台FundSingapore、投资研究及基金评级机构晨星（Morningstar）在星期一（12月14日）携手发布报告指出，上述基金平均回报率面临下滑，主要归咎于债券收益率上升、亚洲科技股回调，拖累股市和固定收益市场。
+
+同时，基金一年回报率也从第二季的21.99%，大幅放缓至11.39%；但三年累计回报率，则从42.12%走高至44.18%。
+
+其中，单位信托基金在第三季的回报率为负1.06%，相比之下，第二季曾迎来13.13%的涨幅。但拉长视野，单位信托基金的一年回报率达11.47%，三年累计涨幅则达到45.86%。
+
+投资联结保单 （Investment-linked insurance products）回报率也在第三季由正转负，为负1.17%，第二季则曾上涨至12.73%；以三年期计算，投资联结保单的累计回报率达43.02%，高于第二季的41.07%。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/41ed21655d68e7d614e4d134166353aa4fe6219220439aad5fdfec8936ff04b1?w=800&ssl=1&quality=75" alt="传摩根大通贝莱德与智安投竞逐管理公积金新退休投资计划"></div><p align="center"><em>传摩根大通贝莱德与智安投竞逐管理公积金新退休投资计划</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9de6ecbf6a028c145d74419ee5c3cd3b185e0d54fde85a5d3b1abb4667b0864d?w=800&ssl=1&quality=75" alt="公积金局新投资产品 或提早至2028年前推行"></div><p align="center"><em>公积金局新投资产品 或提早至2028年前推行</em></p>
+
+全球基准指数在第三季表现不一，MSCI亚太指数（日本除外）在第三季下跌1.60%，表现远比第二季的上涨28.04%来得逊色；MSCI世界指数则在第三季微升0.60%，涨幅远低于第二季的14.05%。
+
+另一方面，据新加坡投资管理协会（IMAS）成员提供的资料，今年第三季，在新加坡注册获准，并允许在本地销售的单位信托基金，获得净资金流入29亿7000万元，远超第二季的12亿8000万元。
+
+这使得今年前九个月的累计净资金流入，达到约74亿5000万元。
+
+投资多个资产类别的配置基金（Allocation fund）是最受投资者欢迎的基金类别，第三季迎来净资金流入24亿5000万元，环比增长约34%。
+
+標籤：公积金、基金、单位信托、投资联结保单
+
+> 原文出處：[金融市场波动 新加坡公积金投资计划基金第三季回报率转为负1.12%](https://www.zaobao.com.sg/finance/singapore/story20261214-10150736)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### AWS与经发局签谅解备忘录 拟在本地增100兆瓦数据中心容量
 
 *2026-12-14 13:47｜黄丽芳*
@@ -1092,7 +1090,7 @@ AWS在本地运营的数据中心全面采用新生水（NEWater）冷却而非�
 
 新加坡股市反弹 海指星期一开市重返4800点
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcd7c7768aca6082bb3bfddbc1a3a768d7997ff6dd8fbb142c036af6743895374&q=75" alt="新加坡股市反弹 海指星期一开市重返4800点"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/cd7c7768aca6082bb3bfddbc1a3a768d7997ff6dd8fbb142c036af6743895374?w=800&ssl=1&quality=75" alt="新加坡股市反弹 海指星期一开市重返4800点"></div>
 
 三企业接环境局通知交烟霾污染调查所需资料 有企业股价涨逾2%
 
@@ -1182,7 +1180,7 @@ AWS与经发局签谅解备忘录 拟在本地增100兆瓦数据中心容量
 
 跌幅最大的是泰国酿酒（Thai Beverage），股价下滑1.19%至0.415元。其他四只下跌股分别是城市发展、香港置地、怡和控股（JMH）和扬子江船业（Yangzijiang Shipbuilding），股价跌幅低于0.7%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6165c8575b643ad7a19e47e340d8365747022ed31c2447308c6768e8bc46f1f1&q=75" alt="4.41亿元收购泰电企两业务各33%股权 胜科工业股价起逾3%"></div><p align="center"><em>4.41亿元收购泰电企两业务各33%股权 胜科工业股价起逾3%</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6165c8575b643ad7a19e47e340d8365747022ed31c2447308c6768e8bc46f1f1?w=800&ssl=1&quality=75" alt="4.41亿元收购泰电企两业务各33%股权 胜科工业股价起逾3%"></div><p align="center"><em>4.41亿元收购泰电企两业务各33%股权 胜科工业股价起逾3%</em></p>
 
 <div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/766c8b4186f5bd4749f96289bfa1dee00534d4f03e8a5d56195fb2d0c1218efb?w=800&ssl=1&quality=75" alt="星期一可关注股票"></div><p align="center"><em>星期一可关注股票</em></p>
 
@@ -1268,7 +1266,7 @@ BGLNG主要从事天然气采购、供应及批发业务，负责采购液化天
 
 Forex.com分析师法瓦德·拉扎克扎达（Fawad Razaqzada）说，融资困难及迟迟无法落实资金支持，引发市场更广泛的疑问：投入AI基础设施的巨额资金，究竟能否顺利获得融资。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcd7c7768aca6082bb3bfddbc1a3a768d7997ff6dd8fbb142c036af6743895374&q=75" alt="华尔街跌势波及亚太 海指猛挫2.69%跌破4800点"></div><p align="center"><em>华尔街跌势波及亚太 海指猛挫2.69%跌破4800点</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/cd7c7768aca6082bb3bfddbc1a3a768d7997ff6dd8fbb142c036af6743895374?w=800&ssl=1&quality=75" alt="华尔街跌势波及亚太 海指猛挫2.69%跌破4800点"></div><p align="center"><em>华尔街跌势波及亚太 海指猛挫2.69%跌破4800点</em></p>
 
 CFRA Research分析师阿伦·桑达拉姆（Arun Sundaram）指出，尽管股市出现反弹，市场对AI投资热潮的发展现状仍感到“相当不安”，其中包括英伟达卷入丑闻，以及数据中心项目融资出现不确定性。
 
@@ -1433,32 +1431,6 @@ FxPro高级市场分析师库普齐凯维奇（Alex Kuptsikevich）则是看空�
 標籤：黄金、金价、美国联邦储备局
 
 > 原文出處：[美联储加息虽挫金价 分析师大多预计来临一周金价回弹](https://www.zaobao.com.sg/finance/world/story20261214-10145664)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 分析：2027年房贷利率仍低于2023年高点 私宅市场可保韧性
-
-*2026-12-13 21:04｜周文龙*
-
-分析：2027年房贷利率仍低于2023年高点 私宅市场可保韧性
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/810accdbbf17233716d0dd261c70edc18f70dfee9f353fcb966524f66ab5a8e1?w=800&ssl=1&quality=75" alt="新加坡房贷主要参照的三个月新元隔夜利率（SORA），2026年初处于约1.18%的水平，4月底一度跌至约1%的低点。不过下半年以来它已稳步回升，截至12月11日升至约1.4316%的水平。 （吴先邦摄）"></div>
-
-新加坡房贷主要参照的三个月新元隔夜利率（SORA），2026年初处于约1.18%的水平，4月底一度跌至约1%的低点。不过下半年以来它已稳步回升，截至12月11日升至约1.4316%的水平。 （吴先邦摄）
-
-美国联邦储备局重启加息周期，外加银行间流动性趋紧，新加坡房贷利率近期有上扬趋势。
-
-但受访的银行、房地产机构及理财顾问指出，尽管借贷成本上升，当前利率仍远低于2023年高点，利率温和走高预计不会大幅打击私宅买气，私宅市场韧性仍在。
-
-他们还建议，买家买房应以负担能力为优先考虑，勿试图“抄底”利率走势。
-
-丰益国际须向环境局补交烟霾调查资料 称原以为评估机构会转交
-
-增速放缓但动力不减 企业如何在2027年变局中觅商机
-
-標籤：房贷、私宅价格、SORA、利率
-
-> 原文出處：[分析：2027年房贷利率仍低于2023年高点 私宅市场可保韧性](https://www.zaobao.com.sg/finance/singapore/story20261213-10145466)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2220,6 +2192,76 @@ CS2是一款五对五的第一人称射击游戏，两队分别扮演恐怖分�
 
 
 ---
+### 扎吉哈：壮大马来政务官接班梯队 须从各行各业储才
+
+*2026-12-14｜许翔宇*
+
+目前我国马来政务官中，仅一人担任正部长。要壮大马来政务官的接班梯队，主管回教事务代部长 扎吉哈 认为，除了给予现有政务官更多机会展现领导力，也须加快在社群及各行各业发掘和培养领袖人才。
+
+今年7月临危受命、接掌回教事务的扎吉哈，12月初接受《联合早报》访问时，谈及马来政务官中坚力量相对单薄的情况。当记者问到以他的资历，是否有望升任正部长，扎吉哈表明，他不认为这是顺理成章的事。
+
+“这要由总理决定。我对自己的角色有不同看法……我的作用是孵化领导人才，不仅在政府里，也不仅在社群中，还包括在各行各业。”
+
+原主管回教事务代部长兼内政部高级政务部长 费绍尔 副教授，因与一名女子网上互动失当， 7月20日辞去政务官和国会议员职务 ，并退出人民行动党。
+
+身兼国防部高级政务部长的扎吉哈，是继费绍尔之后，第二名主管回教事务的非正部长级政务官。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff50447aaac5583a7e89bb98b4f7be8e30bbc0fa007e90a2773541fc523c928b9&q=75" alt="扎吉哈：主管回教事务不只落实政策 更要赢得社群信任"></div><p align="center"><em>扎吉哈：主管回教事务不只落实政策 更要赢得社群信任</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F97092e19d30f8c29743f07779a205334e4fd41ad640cdc6b54ee1250928bb557&q=75" alt="扎吉哈：要打破“掉队一群”刻板印象 提供机会让马来青年发挥潜能"></div><p align="center"><em>扎吉哈：要打破“掉队一群”刻板印象 提供机会让马来青年发挥潜能</em></p>
+
+扎吉哈透露，费绍尔对外宣布辞职约两天前， 黄循财 总理在一次内阁会议结束后告知他有关消息，并表明有意让他接管回教事务。
+
+费绍尔突然辞职，令扎吉哈深感意外。他预料到消息会给马来回教社群带来极大震撼，也深知自己须立即投入工作，安抚人心、提振信心，并确保原定项目如期推展。
+
+至于考虑多久才答应接棒，扎吉哈说，当时他不认为自己有得选。“谁都不希望这样的事发生在任何人身上，你也不会希望在这样的情况下接任这个职务。”
+
+目前五名马来政务官中，社会及家庭发展部长 马善高 是唯一的正部长，扎吉哈是唯一的高级政务部长， 拉哈尤 和 周凯年 担任政务部长， 赛义德哈伦 则是高级政务次长。在费绍尔之前，回教事务由马善高主管。
+
+扎吉哈认为，他当前的任务是让其他马来政务官有更多展现能力的机会，壮大接班梯队，让现任或未来的总理有更多可擢升的人选。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F64292a0464c44cc756156a695e8c5268cff80eb063f6298814344cffb527ec63&q=75" alt="黄循财总理今年在国庆群众大会上以马来语发表演说时，对主管回教事务代部长扎吉哈带领的马来回教政务官和议员团队给予高度评价。总理也说，这个团队将持续更新与强化，而马来回教年轻政务官也将逐渐肩负更多责任。图为今年国庆庆典上，来自回教社群的人民行动党议员和政务官合影，包括娜蒂雅（左上角顺时针）、沙礼尔、贺明医生、安迪、扎吉哈、佳馥梅、赛义德哈伦医生、文礼佳博士、何礼娜、拉哈尤，以及周凯年。（数码发展及新闻部提供）"></div><p align="center"><em>黄循财总理今年在国庆群众大会上以马来语发表演说时，对主管回教事务代部长扎吉哈带领的马来回教政务官和议员团队给予高度评价。总理也说，这个团队将持续更新与强化，而马来回教年轻政务官也将逐渐肩负更多责任。图为今年国庆庆典上，来自回教社群的人民行动党议员和政务官合影，包括娜蒂雅（左上角顺时针）、沙礼尔、贺明医生、安迪、扎吉哈、佳馥梅、赛义德哈伦医生、文礼佳博士、何礼娜、拉哈尤，以及周凯年。（数码发展及新闻部提供）</em></p>
+
+他说，几名马来政务官接下来将在不同领域发挥更大作用。例如，今年1月出任政务官的内政部兼外交部政务部长周凯年，将更积极参与上个月成立的 “新加坡人道援助行动”（SG for Humanity） 。这个网络汇聚政府、本地人道援助组织和民间力量，加强对 加沙 的人道援助。
+
+国家发展部兼教育部高级政务次长赛义德哈伦则可在青年发展和文化遗产领域贡献力量。数码发展及新闻部兼保健卫生部政务部长拉哈尤除了继续推动保健卫生事务，也可更多地为回教妇女发声。扎吉哈指出，前总统哈莉玛过去在这方面做得非常出色，“但这个缺口已有一段时间没有被填补”。
+
+至于马来后座议员，扎吉哈希望他们能在更多平台上参与不同课题的讨论，进一步提升实力。
+
+“如果你问我希望取得什么成果，又会如何衡量自己做得是否成功，我认为关键在于整个团队的表现……也就是说，让大家看到所有马来议员和政务官都很活跃，发挥影响力，有效代表社群发声。”
+
+扎吉哈认为，要扩大政治人才库，须从社群着手培养领袖。
+
+回教社会发展理事会 （Mendaki）设立的马来回教专业人士网络，从2022年至2026年，已汇聚16个行业逾2000名专业人士，协助他们提升领导能力、拓展人脉，也提供机会让他们指导年轻一代。
+
+回教社理会也在2022年推出“Tunas Bersama M³”领导力培育计划，栽培来自社区及各行业的马来回教青年领袖。计划已步入第三届，每届投入约50万元，聘请管理专家提供培训。
+
+首批学员包括后来踏入政坛的赛义德哈伦和东海岸集选区议员 何礼娜 。两人当时分别担任穆罕默德诞辰纪念奖学金基金会（LBKM）会长和新加坡回教妇女协会（PPIS）会长。不少学员完成培训后，也在马来回教组织担任领导职务。
+
+不过，扎吉哈强调，培养领袖不只是为政坛储备人才，马来回教社群也需要有人在各行各业树立榜样。
+
+“如果有公务员具备担任常任秘书的潜力，我宁愿他成为常秘，因为目前没有一位出自马来回教社群的常秘……无论是军队将领、常秘，还是银行总裁，我们需要有人在不同领域做出成绩，为社群树立榜样，而不是把所有人才都引入政坛。”
+
+如果不从政，扎吉哈最向往的是当一名家庭主夫，或从事人道救援工作。
+
+与妻子育有三个子女的扎吉哈接受《联合早报》访问时，被问到如果不从政，最想做什么。他不假思索地回答：“当个家庭主夫，那是我梦寐以求的工作。”
+
+回想与家人共度的时光，最令扎吉哈怀念的是女儿两三岁的时候。当时，他正在攻读硕士学位，大部分时间在家办公，每天都能陪伴家人，看着孩子成长。
+
+扎吉哈还有鲜为人知的一面：他会说法语，而当初学习法语，竟与他热爱足球有关。
+
+1998年，扎吉哈在南洋理工大学修读电气与电子工程学士第三年级课程时，获国家科技局（新加坡科技研究局前身）资助，到巴黎高等电子与电工技术工程师学院学习一年。他的毕业论文甚至有一部分是用法文撰写的。
+
+法国是1998年世界杯足球赛的东道国。为了到现场观赛，扎吉哈特地争取到巴黎当交换生的机会。虽然得苦学法语，但他最终如愿以偿。
+
+“那是一段珍贵的回忆。那一年，法国还赢得了世界杯。”
+
+標籤：扎吉哈、马来社群、回教理事会、回教社会发展理事会、马来人
+
+> 原文出處：[扎吉哈：壮大马来政务官接班梯队 须从各行各业储才](https://www.zaobao.com.sg/news/singapore/story20261214-10137231)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 【红蚂蚁】按摩院不能只做表面功夫 监管更须动真格
 
 *2026-12-13 20:49｜黄俊贤*
@@ -2278,7 +2320,7 @@ CS2是一款五对五的第一人称射击游戏，两队分别扮演恐怖分�
 
 *2026-12-13 20:30｜苏秉苓*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0b6d31d957a258061a6eb5c0f5aeedd97af9376af2194fa1471b409a879e9f24%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="Sgcarmart同日发电邮通知会员，平台于12月5日发生网络安全事件，导致部分会员资料外泄。Sgcarmart未透露有多少会员受影响。 （示意图）"></div><p align="center"><em>Sgcarmart同日发电邮通知会员，平台于12月5日发生网络安全事件，导致部分会员资料外泄。Sgcarmart未透露有多少会员受影响。 （示意图）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0b6d31d957a258061a6eb5c0f5aeedd97af9376af2194fa1471b409a879e9f24?w=800&ssl=1&quality=75" alt="Sgcarmart同日发电邮通知会员，平台于12月5日发生网络安全事件，导致部分会员资料外泄。Sgcarmart未透露有多少会员受影响。 （示意图）"></div><p align="center"><em>Sgcarmart同日发电邮通知会员，平台于12月5日发生网络安全事件，导致部分会员资料外泄。Sgcarmart未透露有多少会员受影响。 （示意图）</em></p>
 
 线上汽车买卖平台Sgcarmart及旗下汽车论坛MyCarForum的部分会员资料外泄，包括姓名、电邮地址、手机号码、出生日期、住家地址和车牌号码。两个网站已重置所有账户密码，会员须设置新密码才能重新登录。
 
@@ -2290,9 +2332,9 @@ Sgcarmart说，公司的安全监测系统发现有人未经授权访问部分�
 
 公司已采取措施控制事态，并成立专门团队协助受影响客户。公司也聘请网安和数码取证专家展开调查，进一步加强系统安全、访问权限管理和监测，并已向个人资料保护委员会通报这起事件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7e54195b56a9dcfb58a865197de3bc672252638b06949436c34dd88b654ad492&q=75" alt="樟宜机场乘客资料外泄 民航局指示航空业加强网安防护"></div><p align="center"><em>樟宜机场乘客资料外泄 民航局指示航空业加强网安防护</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7e54195b56a9dcfb58a865197de3bc672252638b06949436c34dd88b654ad492?w=800&ssl=1&quality=75" alt="樟宜机场乘客资料外泄 民航局指示航空业加强网安防护"></div><p align="center"><em>樟宜机场乘客资料外泄 民航局指示航空业加强网安防护</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6005e8cff79c0d78f5f12ee37efea37ec8b7dd628d45fadebd62524fef90ecc1&q=75" alt="餐饮运营平台遭网袭 本地多家业者顾客资料外泄"></div><p align="center"><em>餐饮运营平台遭网袭 本地多家业者顾客资料外泄</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6005e8cff79c0d78f5f12ee37efea37ec8b7dd628d45fadebd62524fef90ecc1?w=800&ssl=1&quality=75" alt="餐饮运营平台遭网袭 本地多家业者顾客资料外泄"></div><p align="center"><em>餐饮运营平台遭网袭 本地多家业者顾客资料外泄</em></p>
 
 《联合早报》记者尝试重新设置Sgcarmart账户密码后，顺利登录网站。不过，截至星期天晚上7时，记者仍无法登录MyCarForum，网页显示网站正使用安全防护服务，以抵御网络攻击。
 
@@ -2308,7 +2350,7 @@ Sgcarmart说，公司的安全监测系统发现有人未经授权访问部分�
 
 *2026-12-13 19:42｜林煇智*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F407473f8768931925e5722f8aa4c8adc31f755401bd70bfec2d2edf2fa279b09%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="Scoopy’s Gelateria复古车原本是专售冰淇淋的流动餐车，后来摇身一变成了流动展位，让车身和设备在不同活动中反复使用。创办人彭桃铭（右二）与团队（左起）市场执行员艾丽莎、营运经理胡霓珂和业务拓展人员林美洙，挤在粉蓝色亮眼的复古车上开心合影。 （郑一鸣摄）"></div><p align="center"><em>Scoopy’s Gelateria复古车原本是专售冰淇淋的流动餐车，后来摇身一变成了流动展位，让车身和设备在不同活动中反复使用。创办人彭桃铭（右二）与团队（左起）市场执行员艾丽莎、营运经理胡霓珂和业务拓展人员林美洙，挤在粉蓝色亮眼的复古车上开心合影。 （郑一鸣摄）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/407473f8768931925e5722f8aa4c8adc31f755401bd70bfec2d2edf2fa279b09?w=800&ssl=1&quality=75" alt="Scoopy’s Gelateria复古车原本是专售冰淇淋的流动餐车，后来摇身一变成了流动展位，让车身和设备在不同活动中反复使用。创办人彭桃铭（右二）与团队（左起）市场执行员艾丽莎、营运经理胡霓珂和业务拓展人员林美洙，挤在粉蓝色亮眼的复古车上开心合影。 （郑一鸣摄）"></div><p align="center"><em>Scoopy’s Gelateria复古车原本是专售冰淇淋的流动餐车，后来摇身一变成了流动展位，让车身和设备在不同活动中反复使用。创办人彭桃铭（右二）与团队（左起）市场执行员艾丽莎、营运经理胡霓珂和业务拓展人员林美洙，挤在粉蓝色亮眼的复古车上开心合影。 （郑一鸣摄）</em></p>
 
 原本以复古面包车在会展或企业活动上流动售卖 冰淇淋 的业者，灵机一动，把复古老车改装成流动展览空间，既可减少临时搭建展位产生的废料，也可借老车打开话匣子，让人们在打卡怀旧之余，想一想旧物如何再利用。
 
@@ -2318,13 +2360,13 @@ Sgcarmart说，公司的安全监测系统发现有人未经授权访问部分�
 
 彭桃铭想着，既然经营流动冰淇淋摊也得把车子开到现场，何不合二为一，把车子也用作展览空间。于是首次尝试把一辆上世纪70年代的福士伟根Kombi老车用作流动展位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F46765c23f196caed44874a4aa4bd06ebf2bf4d4a6c4fe4f6f4f1cd4c71205cab&q=75" alt="我国海事燃料多元化初显成效 替代燃料加注销量与占比逐年上升"></div><p align="center"><em>我国海事燃料多元化初显成效 替代燃料加注销量与占比逐年上升</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/46765c23f196caed44874a4aa4bd06ebf2bf4d4a6c4fe4f6f4f1cd4c71205cab?w=800&ssl=1&quality=75" alt="我国海事燃料多元化初显成效 替代燃料加注销量与占比逐年上升"></div><p align="center"><em>我国海事燃料多元化初显成效 替代燃料加注销量与占比逐年上升</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F03a861b4dcc739f674be5dd26d25505b0e56f0f3c41e25e4108b1876cb84ad78&q=75" alt="樟宜机场凋谢向日葵 化作肥料育新苗"></div><p align="center"><em>樟宜机场凋谢向日葵 化作肥料育新苗</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/03a861b4dcc739f674be5dd26d25505b0e56f0f3c41e25e4108b1876cb84ad78?w=800&ssl=1&quality=75" alt="樟宜机场凋谢向日葵 化作肥料育新苗"></div><p align="center"><em>樟宜机场凋谢向日葵 化作肥料育新苗</em></p>
 
 他称之为“循环式活动布置”，同一辆车，兼做运输、柜台和背景，桌子和设备也能带到下一场活动继续使用。“我们到现场，在活动上摆摊，活动结束后收拾好就开走。顶多拔掉几根电线。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc742d75c0167a65a1dff2a2de2185b835a22c33f84a46f8b82e0767e663c0f8c&q=75" alt="2026年1月，彭桃铭的复古福士伟根面包车在储蓄银行（POSB）的Smiley Savers路演上充当展位，鼓励孩子和年轻人开设储蓄户头，从小养成储蓄习惯。小巧的面包车加上逗趣的布置，吸引少年小朋友围观。（受访者提供）"></div><p align="center"><em>2026年1月，彭桃铭的复古福士伟根面包车在储蓄银行（POSB）的Smiley Savers路演上充当展位，鼓励孩子和年轻人开设储蓄户头，从小养成储蓄习惯。小巧的面包车加上逗趣的布置，吸引少年小朋友围观。（受访者提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c742d75c0167a65a1dff2a2de2185b835a22c33f84a46f8b82e0767e663c0f8c?w=800&ssl=1&quality=75" alt="2026年1月，彭桃铭的复古福士伟根面包车在储蓄银行（POSB）的Smiley Savers路演上充当展位，鼓励孩子和年轻人开设储蓄户头，从小养成储蓄习惯。小巧的面包车加上逗趣的布置，吸引少年小朋友围观。（受访者提供）"></div><p align="center"><em>2026年1月，彭桃铭的复古福士伟根面包车在储蓄银行（POSB）的Smiley Savers路演上充当展位，鼓励孩子和年轻人开设储蓄户头，从小养成储蓄习惯。小巧的面包车加上逗趣的布置，吸引少年小朋友围观。（受访者提供）</em></p>
 
 如今，他进一步扩大业务，供活动主办方租用复古车当展位。客户要换布置，可换车身贴膜；要用LED屏幕展示品牌或播放视频，只需换个影片，屏幕和框架都能沿用。
 
@@ -2332,7 +2374,7 @@ Sgcarmart说，公司的安全监测系统发现有人未经授权访问部分�
 
 “没人会为一张折叠桌兴奋，但停一辆Kombi在那儿，人人都成了摄影师。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe1bf2690cf888e4407f2a2ca2a53cbf63b029b91ab220e5646f16f093857bbc3&q=75" alt="彭桃铭说，延长老车的使用寿命，也须投入金钱和功夫。他旗下12辆复古车，每年保养开销估计约两三万元。（郑一鸣摄）"></div><p align="center"><em>彭桃铭说，延长老车的使用寿命，也须投入金钱和功夫。他旗下12辆复古车，每年保养开销估计约两三万元。（郑一鸣摄）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e1bf2690cf888e4407f2a2ca2a53cbf63b029b91ab220e5646f16f093857bbc3?w=800&ssl=1&quality=75" alt="彭桃铭说，延长老车的使用寿命，也须投入金钱和功夫。他旗下12辆复古车，每年保养开销估计约两三万元。（郑一鸣摄）"></div><p align="center"><em>彭桃铭说，延长老车的使用寿命，也须投入金钱和功夫。他旗下12辆复古车，每年保养开销估计约两三万元。（郑一鸣摄）</em></p>
 
 至于机械部件已难再修复的老车，团队也会保留车身，修复后改装成固定餐饮摊位，延续原有材料的用途。
 
@@ -2346,7 +2388,7 @@ Sgcarmart说，公司的安全监测系统发现有人未经授权访问部分�
 
 他的车队来自新加坡、马来西亚、澳大利亚、印度和印度尼西亚等地。从海外购车，还得安排运输、处理进口文件、缴税及办理陆路交通管理局的相关手续。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fea89955762e8678331e58cc131a43523079755f2af07afb9ed06932d729dd638&q=75" alt="彭桃铭说，老车更耗油，所以团队得谨慎规划，会规划每趟出车，尽可能充作固定展位。有些快闪活动持续数周，车辆到场后就作为固定布置，结束后才开走。（受访者提供）"></div><p align="center"><em>彭桃铭说，老车更耗油，所以团队得谨慎规划，会规划每趟出车，尽可能充作固定展位。有些快闪活动持续数周，车辆到场后就作为固定布置，结束后才开走。（受访者提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ea89955762e8678331e58cc131a43523079755f2af07afb9ed06932d729dd638?w=800&ssl=1&quality=75" alt="彭桃铭说，老车更耗油，所以团队得谨慎规划，会规划每趟出车，尽可能充作固定展位。有些快闪活动持续数周，车辆到场后就作为固定布置，结束后才开走。（受访者提供）"></div><p align="center"><em>彭桃铭说，老车更耗油，所以团队得谨慎规划，会规划每趟出车，尽可能充作固定展位。有些快闪活动持续数周，车辆到场后就作为固定布置，结束后才开走。（受访者提供）</em></p>
 
 “拥车证、保养、停车、仓储，样样都要钱，所以每辆车都得各自抵消开支回本。”
 
@@ -2376,7 +2418,7 @@ Sgcarmart说，公司的安全监测系统发现有人未经授权访问部分�
 
 *2026-12-13 19:18｜邝瑜慧*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2c08de4093470a2e2a16ac2246d6d69f6e71792ecf2ddf6dfde225e056b17a71%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="碧山13街第192座组屋26楼的贵宾观景廊，建于上世纪80年代，邀请到访的外国贵宾俯瞰当时正在成形的碧山新镇，造访过的贵宾包括1992年时任美国总统老布什的夫人芭芭拉（Barbara Bush)。这个贵宾观景廊，如今是“碧山邻里之旅”的一大亮点，通过导览活动，让碧山居民以及全岛各地的访客，有机会再踏入这个“秘密”空间，回望历史，也见证城市发展成果。 （吴先邦摄）"></div><p align="center"><em>碧山13街第192座组屋26楼的贵宾观景廊，建于上世纪80年代，邀请到访的外国贵宾俯瞰当时正在成形的碧山新镇，造访过的贵宾包括1992年时任美国总统老布什的夫人芭芭拉（Barbara Bush)。这个贵宾观景廊，如今是“碧山邻里之旅”的一大亮点，通过导览活动，让碧山居民以及全岛各地的访客，有机会再踏入这个“秘密”空间，回望历史，也见证城市发展成果。 （吴先邦摄）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2c08de4093470a2e2a16ac2246d6d69f6e71792ecf2ddf6dfde225e056b17a71?w=800&ssl=1&quality=75" alt="碧山13街第192座组屋26楼的贵宾观景廊，建于上世纪80年代，邀请到访的外国贵宾俯瞰当时正在成形的碧山新镇，造访过的贵宾包括1992年时任美国总统老布什的夫人芭芭拉（Barbara Bush)。这个贵宾观景廊，如今是“碧山邻里之旅”的一大亮点，通过导览活动，让碧山居民以及全岛各地的访客，有机会再踏入这个“秘密”空间，回望历史，也见证城市发展成果。 （吴先邦摄）"></div><p align="center"><em>碧山13街第192座组屋26楼的贵宾观景廊，建于上世纪80年代，邀请到访的外国贵宾俯瞰当时正在成形的碧山新镇，造访过的贵宾包括1992年时任美国总统老布什的夫人芭芭拉（Barbara Bush)。这个贵宾观景廊，如今是“碧山邻里之旅”的一大亮点，通过导览活动，让碧山居民以及全岛各地的访客，有机会再踏入这个“秘密”空间，回望历史，也见证城市发展成果。 （吴先邦摄）</em></p>
 
 一座藏身碧山第192座组屋26楼、鲜为人知的观景廊，曾接待过美国总统老布什夫人芭芭拉等外国贵宾，让贵宾居高俯瞰当时刚成形的碧山新镇，一窥新加坡建屋发展局组屋规划概念。
 
@@ -2388,21 +2430,21 @@ Sgcarmart说，公司的安全监测系统发现有人未经授权访问部分�
 
 “碧山邻里之旅”星期天（12月13日）由碧山—大巴窑集选区议员陈诗韵正式推介。共有22位公众报名参加这一天的导览活动，林美云（50岁，社工）是其中之一。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9061ad3c2aa7d84730cb9b501a21ac7dd81e39b432111b70d433b31a518d942c&q=75" alt="从古早味饼干到奇趣蚂蚁店 首场义顺中邻里之旅开跑"></div><p align="center"><em>从古早味饼干到奇趣蚂蚁店 首场义顺中邻里之旅开跑</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9061ad3c2aa7d84730cb9b501a21ac7dd81e39b432111b70d433b31a518d942c?w=800&ssl=1&quality=75" alt="从古早味饼干到奇趣蚂蚁店 首场义顺中邻里之旅开跑"></div><p align="center"><em>从古早味饼干到奇趣蚂蚁店 首场义顺中邻里之旅开跑</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3d5d9bdbc834118655adae61aea21fa03e73270a52188ea384bd435eba23c751&q=75" alt="大巴窑西七座组屋局部翻新 多项工程合一减少施工扰民"></div><p align="center"><em>大巴窑西七座组屋局部翻新 多项工程合一减少施工扰民</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/3d5d9bdbc834118655adae61aea21fa03e73270a52188ea384bd435eba23c751?w=800&ssl=1&quality=75" alt="大巴窑西七座组屋局部翻新 多项工程合一减少施工扰民"></div><p align="center"><em>大巴窑西七座组屋局部翻新 多项工程合一减少施工扰民</em></p>
 
 她是碧山28年的老居民了， 这次能通过活动重新认识居住地的历史文化，对她来说是难得的体验。“我一直知道全国各地都有贵宾观景台，却没想到在我生活的社区里就有一个，我在这里住了那么久，真该多了解这里的环境和邻里。”
 
 除了贵宾观景廊，导览活动也挖掘了碧山邻里商圈的特色小店和人情故事。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fefe1bd2b979157960e8a87f35dec26b525164b0020ad8ea0d5a9eb1f5f60c04c&q=75" alt="导览员带着公众深入走进碧山邻里商圈，有机会品尝Han’s Craft Coffee和姐妹小吃店提供的手冲咖啡及娘惹糕点等。（吴先邦摄）"></div><p align="center"><em>导览员带着公众深入走进碧山邻里商圈，有机会品尝Han’s Craft Coffee和姐妹小吃店提供的手冲咖啡及娘惹糕点等。（吴先邦摄）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/efe1bd2b979157960e8a87f35dec26b525164b0020ad8ea0d5a9eb1f5f60c04c?w=800&ssl=1&quality=75" alt="导览员带着公众深入走进碧山邻里商圈，有机会品尝Han’s Craft Coffee和姐妹小吃店提供的手冲咖啡及娘惹糕点等。（吴先邦摄）"></div><p align="center"><em>导览员带着公众深入走进碧山邻里商圈，有机会品尝Han’s Craft Coffee和姐妹小吃店提供的手冲咖啡及娘惹糕点等。（吴先邦摄）</em></p>
 
 碧山11街第150A座组屋的咖啡店，三家不一样的档口原来是由同一家人经营。据云吞面和卤面摊主吴美玲（48岁）说，他们一家人从父辈起就经营过不同吃食生意。2005年她先到这里开档，随后咖啡店陆续有档位空出，为了方便彼此照应，她邀家人前来开档，母亲经营传统糕点档，弟弟则改卖虾面鱼圆面。
 
 母亲黄惠兰（66岁）受访说： “平常生意主要靠回头客，这次接受主办方邀请，希望能吸引其他地方的公众前来走动，为这里的商圈带来新客流。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2849bc8e2ca294fa8924632d7465dcc826c2adfbf0f7715b85c4d3f0e1de969f&q=75" alt="碧山11街第152A座组屋的Han’s Craft Coffee，也是参与碧山邻里之旅的商家。档口业主林汶聪（56岁）原为航运公司主管，遭裁员后，因为平时喜欢喝咖啡，利用技能创前程（SkillsFuture）补贴报读手冲咖啡工作坊，一年半前在湿巴刹附近开了这家咖啡店。他说：“这里人流不多，也是40年的老区，八成是乐龄人士。希望邻里之旅活动能带动更多较年轻的人流。”（吴先邦摄）"></div><p align="center"><em>碧山11街第152A座组屋的Han’s Craft Coffee，也是参与碧山邻里之旅的商家。档口业主林汶聪（56岁）原为航运公司主管，遭裁员后，因为平时喜欢喝咖啡，利用技能创前程（SkillsFuture）补贴报读手冲咖啡工作坊，一年半前在湿巴刹附近开了这家咖啡店。他说：“这里人流不多，也是40年的老区，八成是乐龄人士。希望邻里之旅活动能带动更多较年轻的人流。”（吴先邦摄）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2849bc8e2ca294fa8924632d7465dcc826c2adfbf0f7715b85c4d3f0e1de969f?w=800&ssl=1&quality=75" alt="碧山11街第152A座组屋的Han’s Craft Coffee，也是参与碧山邻里之旅的商家。档口业主林汶聪（56岁）原为航运公司主管，遭裁员后，因为平时喜欢喝咖啡，利用技能创前程（SkillsFuture）补贴报读手冲咖啡工作坊，一年半前在湿巴刹附近开了这家咖啡店。他说：“这里人流不多，也是40年的老区，八成是乐龄人士。希望邻里之旅活动能带动更多较年轻的人流。”（吴先邦摄）"></div><p align="center"><em>碧山11街第152A座组屋的Han’s Craft Coffee，也是参与碧山邻里之旅的商家。档口业主林汶聪（56岁）原为航运公司主管，遭裁员后，因为平时喜欢喝咖啡，利用技能创前程（SkillsFuture）补贴报读手冲咖啡工作坊，一年半前在湿巴刹附近开了这家咖啡店。他说：“这里人流不多，也是40年的老区，八成是乐龄人士。希望邻里之旅活动能带动更多较年轻的人流。”（吴先邦摄）</em></p>
 
 碧山邻里之旅导览活动票价30元，公众可用新加坡文化通行证购买。10月开放报名后反响热烈，六场导览活动在两天内额满售罄，随后追加的三场也完售，主办方临时再加两场。每场参与者约20人，主办方表示若公众仍有需求，将考虑再增加场次。
 
@@ -2412,7 +2454,7 @@ Sgcarmart说，公司的安全监测系统发现有人未经授权访问部分�
 
 碧山商联会主席洪启强受访时说，第一弹的义顺中导览成功，为这次活动吸引了不少回头客。“碧山本身就是很有特色的社区，会吸引这么多人报名我并不意外，也让我们对后续的其他路线更有信心。接下来的蔡厝港导览会和两个商联会合作，看点和参观处会更多更精彩。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F83c337abf96716b08e890e911182f64f2af5d4c7612c0da54de500a4c2eeb8f8&q=75" alt="碧山商联会主席洪启强手中展示的，是碧山邻里之旅首六场导览活动附赠30元礼包中内，由碧山邻里六家商户提供的实体优惠券。其他公众也能到商联会社媒上下载更多优惠券，到碧山相应商家使用。（吴先邦摄）"></div><p align="center"><em>碧山商联会主席洪启强手中展示的，是碧山邻里之旅首六场导览活动附赠30元礼包中内，由碧山邻里六家商户提供的实体优惠券。其他公众也能到商联会社媒上下载更多优惠券，到碧山相应商家使用。（吴先邦摄）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/83c337abf96716b08e890e911182f64f2af5d4c7612c0da54de500a4c2eeb8f8?w=800&ssl=1&quality=75" alt="碧山商联会主席洪启强手中展示的，是碧山邻里之旅首六场导览活动附赠30元礼包中内，由碧山邻里六家商户提供的实体优惠券。其他公众也能到商联会社媒上下载更多优惠券，到碧山相应商家使用。（吴先邦摄）"></div><p align="center"><em>碧山商联会主席洪启强手中展示的，是碧山邻里之旅首六场导览活动附赠30元礼包中内，由碧山邻里六家商户提供的实体优惠券。其他公众也能到商联会社媒上下载更多优惠券，到碧山相应商家使用。（吴先邦摄）</em></p>
 
 標籤：全国商联总会、碧山、陈诗韵
 
@@ -2424,7 +2466,7 @@ Sgcarmart说，公司的安全监测系统发现有人未经授权访问部分�
 
 *2026-12-13 18:00｜姚进顺*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5b7500eb4425ffffc786d8ecfbd703600702bed51c2e4646fef664bf4b1b1871%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="警方从男子身上起获现款超过900新元，以及总值约700新元的外国货币。警方在记者会展示的证物，还包括一些衣物和一个路易威登（Louis Vuitton）名牌包。 （李冠卫摄）"></div><p align="center"><em>警方从男子身上起获现款超过900新元，以及总值约700新元的外国货币。警方在记者会展示的证物，还包括一些衣物和一个路易威登（Louis Vuitton）名牌包。 （李冠卫摄）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5b7500eb4425ffffc786d8ecfbd703600702bed51c2e4646fef664bf4b1b1871?w=800&ssl=1&quality=75" alt="警方从男子身上起获现款超过900新元，以及总值约700新元的外国货币。警方在记者会展示的证物，还包括一些衣物和一个路易威登（Louis Vuitton）名牌包。 （李冠卫摄）"></div><p align="center"><em>警方从男子身上起获现款超过900新元，以及总值约700新元的外国货币。警方在记者会展示的证物，还包括一些衣物和一个路易威登（Louis Vuitton）名牌包。 （李冠卫摄）</em></p>
 
 一名34岁中国籍男子于星期六（12月12日）下午持社交访问准证从樟宜机场入境后，同一天晚上便到私宅区破门行窃。附近一名女佣发现男子形迹可疑，协助警方在接获报案后90分钟内破案。落网男子将于星期一（14日）被控上法庭。
 
@@ -2440,13 +2482,13 @@ Sgcarmart说，公司的安全监测系统发现有人未经授权访问部分�
 
 警方过后从男子身上起获超过900新元，以及总值约700新元的多国货币。警员事后也进入附近丛林展开搜索，起获一把螺丝起子、珠宝、超过600新元现金，以及总值约600新元的多国货币。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff2c9a808d117c8b65eb5bdda701570b378241238202cd977670bd25813bc5573&q=75" alt="警方向媒体展示从涉案男子身上和丛林中所起获的证物。（李冠卫摄）"></div><p align="center"><em>警方向媒体展示从涉案男子身上和丛林中所起获的证物。（李冠卫摄）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f2c9a808d117c8b65eb5bdda701570b378241238202cd977670bd25813bc5573?w=800&ssl=1&quality=75" alt="警方向媒体展示从涉案男子身上和丛林中所起获的证物。（李冠卫摄）"></div><p align="center"><em>警方向媒体展示从涉案男子身上和丛林中所起获的证物。（李冠卫摄）</em></p>
 
 这名34岁男子将于星期一在破门行窃的罪名下被控。若罪成，他可被判坐牢最长10年，另加罚款。
 
 此外，在案发时为警方提供关键线索的40岁女佣西蒂马萨罗（Siti Maisaroh），也在星期天的记者会上获警方颁发感谢状，以表彰她与警方的社区合作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff78d7cddfbeb47eeb9c7b03484d6b31d8dd37860613c44228e2a4a70675dd89c&q=75" alt="东陵警署副署长周敬伟副助理警察总监（左）向西蒂马萨罗颁发感谢状。（李冠卫摄）"></div><p align="center"><em>东陵警署副署长周敬伟副助理警察总监（左）向西蒂马萨罗颁发感谢状。（李冠卫摄）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f78d7cddfbeb47eeb9c7b03484d6b31d8dd37860613c44228e2a4a70675dd89c?w=800&ssl=1&quality=75" alt="东陵警署副署长周敬伟副助理警察总监（左）向西蒂马萨罗颁发感谢状。（李冠卫摄）"></div><p align="center"><em>东陵警署副署长周敬伟副助理警察总监（左）向西蒂马萨罗颁发感谢状。（李冠卫摄）</em></p>
 
 周敬伟透露，涉案男子是于案发当天下午入境我国，调查显示他是单独行动。
 
@@ -2474,7 +2516,7 @@ Sgcarmart说，公司的安全监测系统发现有人未经授权访问部分�
 
 *2026-12-13 18:00｜陈可扬*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb80630928b37f2f09879e03071bc25458748fb225d7a55b176ea791e37ff29eb%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="第21届二十国集团（G20）领导人峰会星期一（12月14日）在美国佛罗里达州迈阿密开幕。峰会会场附近的迈阿密国际机场前，已挂起G20成员及包括新加坡（右三）在内的受邀国家的旗帜。 （林明顺摄）"></div><p align="center"><em>第21届二十国集团（G20）领导人峰会星期一（12月14日）在美国佛罗里达州迈阿密开幕。峰会会场附近的迈阿密国际机场前，已挂起G20成员及包括新加坡（右三）在内的受邀国家的旗帜。 （林明顺摄）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b80630928b37f2f09879e03071bc25458748fb225d7a55b176ea791e37ff29eb?w=800&ssl=1&quality=75" alt="第21届二十国集团（G20）领导人峰会星期一（12月14日）在美国佛罗里达州迈阿密开幕。峰会会场附近的迈阿密国际机场前，已挂起G20成员及包括新加坡（右三）在内的受邀国家的旗帜。 （林明顺摄）"></div><p align="center"><em>第21届二十国集团（G20）领导人峰会星期一（12月14日）在美国佛罗里达州迈阿密开幕。峰会会场附近的迈阿密国际机场前，已挂起G20成员及包括新加坡（右三）在内的受邀国家的旗帜。 （林明顺摄）</em></p>
 
 地缘冲突持续、全球贸易摩擦加剧、能源供应面临风险，新兴科技也加速改变全球经济格局。适逢美国独立250周年， 二十国集团（G20）领导人峰会 时隔17年重返美国，各国领导人如何在动荡的国际局势下寻求合作、推动经济增长，备受关注。
 
@@ -2486,7 +2528,7 @@ Sgcarmart说，公司的安全监测系统发现有人未经授权访问部分�
 
 过去四年，G20峰会先后由印度尼西亚、印度、巴西和南非四个新兴经济体主办。与去年南非主办的峰会侧重可持续发展和发展融资不同，美国今年将议题重心放在经济增长、能源供应和科技创新。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2b67489ca51128bd7a24c1c8a30c92d6b824f793ce6a5865ea4832b3738d54d4&q=75" alt="习近平将赴美国迈阿密出席G20领导人峰会"></div><p align="center"><em>习近平将赴美国迈阿密出席G20领导人峰会</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2b67489ca51128bd7a24c1c8a30c92d6b824f793ce6a5865ea4832b3738d54d4?w=800&ssl=1&quality=75" alt="习近平将赴美国迈阿密出席G20领导人峰会"></div><p align="center"><em>习近平将赴美国迈阿密出席G20领导人峰会</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe780c9025b5afe33a1ec132e6625bca5f9655b022a5e409ef334aa4f997c58b4&q=75" alt="普京视讯参与G20峰会商讨俄乌局势 特朗普促泽连斯基赴莫斯科直接谈判"></div><p align="center"><em>普京视讯参与G20峰会商讨俄乌局势 特朗普促泽连斯基赴莫斯科直接谈判</em></p>
 
@@ -2520,7 +2562,7 @@ Sgcarmart说，公司的安全监测系统发现有人未经授权访问部分�
 
 *2026-12-13 17:54｜傅丽云*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9762ffe525751a13d0236c706d0c99d0486656e033ad2f886d648be854f11d9f%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="交通部长兼财政部第二部长萧振祥（左三）星期天（12月13日）在脸书贴文说，他上个月与陆路交通管理局团队到访英国伦敦和曼彻斯特，了解这两个城市如何为未来的巴士服务作准备，包括电动巴士基础设施建设、员工培训，以及如何在营运中运用人工智能。 （取自萧振祥脸书）"></div><p align="center"><em>交通部长兼财政部第二部长萧振祥（左三）星期天（12月13日）在脸书贴文说，他上个月与陆路交通管理局团队到访英国伦敦和曼彻斯特，了解这两个城市如何为未来的巴士服务作准备，包括电动巴士基础设施建设、员工培训，以及如何在营运中运用人工智能。 （取自萧振祥脸书）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9762ffe525751a13d0236c706d0c99d0486656e033ad2f886d648be854f11d9f?w=800&ssl=1&quality=75" alt="交通部长兼财政部第二部长萧振祥（左三）星期天（12月13日）在脸书贴文说，他上个月与陆路交通管理局团队到访英国伦敦和曼彻斯特，了解这两个城市如何为未来的巴士服务作准备，包括电动巴士基础设施建设、员工培训，以及如何在营运中运用人工智能。 （取自萧振祥脸书）"></div><p align="center"><em>交通部长兼财政部第二部长萧振祥（左三）星期天（12月13日）在脸书贴文说，他上个月与陆路交通管理局团队到访英国伦敦和曼彻斯特，了解这两个城市如何为未来的巴士服务作准备，包括电动巴士基础设施建设、员工培训，以及如何在营运中运用人工智能。 （取自萧振祥脸书）</em></p>
 
 随着 电动巴士 和 人工智能 等科技改变 巴士 营运方式，我国正在检讨现有运作模式，以期在未来几年进一步改善乘客的出行体验。
 
@@ -2532,9 +2574,9 @@ Sgcarmart说，公司的安全监测系统发现有人未经授权访问部分�
 
 随着电动巴士逐步投入服务，陆交局也相应调整巴士配套的招标要求。以去年颁发经营权的淡滨尼巴士配套为例，这是我国首个涉及大规模部署电动巴士的招标配套，投标方案的评估比重为质量占60%、价格占40%，当局尤其重视业者营运和维修大批电动巴士的能力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F05e2e6cf7f853b84367ab44771e95217862a65f0aa6aa172b758a49707d5b639&q=75" alt="660辆新电动巴士年底陆续上路 双层巴士楼梯增“红绿灯”"></div><p align="center"><em>660辆新电动巴士年底陆续上路 双层巴士楼梯增“红绿灯”</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/05e2e6cf7f853b84367ab44771e95217862a65f0aa6aa172b758a49707d5b639?w=800&ssl=1&quality=75" alt="660辆新电动巴士年底陆续上路 双层巴士楼梯增“红绿灯”"></div><p align="center"><em>660辆新电动巴士年底陆续上路 双层巴士楼梯增“红绿灯”</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F33ef6f32a6d9104c1a1afdf6781d050488f44a7fdf3496957dbe0d15858d5e41&q=75" alt="万礼巴士车厂及三个新综合交通枢纽将部署电动巴士充电系统"></div><p align="center"><em>万礼巴士车厂及三个新综合交通枢纽将部署电动巴士充电系统</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/33ef6f32a6d9104c1a1afdf6781d050488f44a7fdf3496957dbe0d15858d5e41?w=800&ssl=1&quality=75" alt="万礼巴士车厂及三个新综合交通枢纽将部署电动巴士充电系统"></div><p align="center"><em>万礼巴士车厂及三个新综合交通枢纽将部署电动巴士充电系统</em></p>
 
 得标的巴士业者Go-Ahead在这方面表现最突出，投标方案详细说明如何将其姐妹公司在伦敦营运电动巴士的知识和经验引进新加坡。
 
@@ -2556,7 +2598,7 @@ Sgcarmart说，公司的安全监测系统发现有人未经授权访问部分�
 
 *2026-12-13 17:35｜李嘉敏*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F25d24ca73b30f91b6c587798aae7934badd7bb6235a7cddf08904999e533756d%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="一年一度的“杨厝港日”星期日（12月13日）在杨厝港民众俱乐部举行，现场为六至12个月大的婴儿举办了婴儿爬行比赛“爬爬乐”（Diaper Dash）。杨厝港区议员叶汉荣在活动上，宣布推出育儿奖励计划“杨厝港小新生”（Yio Little Beginnings）。 （邝启聪摄）"></div><p align="center"><em>一年一度的“杨厝港日”星期日（12月13日）在杨厝港民众俱乐部举行，现场为六至12个月大的婴儿举办了婴儿爬行比赛“爬爬乐”（Diaper Dash）。杨厝港区议员叶汉荣在活动上，宣布推出育儿奖励计划“杨厝港小新生”（Yio Little Beginnings）。 （邝启聪摄）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/25d24ca73b30f91b6c587798aae7934badd7bb6235a7cddf08904999e533756d?w=800&ssl=1&quality=75" alt="一年一度的“杨厝港日”星期日（12月13日）在杨厝港民众俱乐部举行，现场为六至12个月大的婴儿举办了婴儿爬行比赛“爬爬乐”（Diaper Dash）。杨厝港区议员叶汉荣在活动上，宣布推出育儿奖励计划“杨厝港小新生”（Yio Little Beginnings）。 （邝启聪摄）"></div><p align="center"><em>一年一度的“杨厝港日”星期日（12月13日）在杨厝港民众俱乐部举行，现场为六至12个月大的婴儿举办了婴儿爬行比赛“爬爬乐”（Diaper Dash）。杨厝港区议员叶汉荣在活动上，宣布推出育儿奖励计划“杨厝港小新生”（Yio Little Beginnings）。 （邝启聪摄）</em></p>
 
 为鼓励居民 生育 ，杨厝港基层组织推出新计划，为符合条件的新生儿家庭提供200元现金及多项商家优惠，预计每年惠及约50户家庭。
 
@@ -2568,9 +2610,9 @@ Sgcarmart说，公司的安全监测系统发现有人未经授权访问部分�
 
 这项计划不仅着眼于新生儿的需求，也旨在为整个家庭提供支持。除了200元现金，符合条件的家庭还可获得100元昇菘超市购物券、家庭式连锁卡拉OK品牌Teo Heng的两张50元消费券，以及在租用杨厝港民众俱乐部多功能室时可享有25％折扣。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff2452702c68bfccbf25761fbb21de8c3dc60ab518096774cbd230322c916eb17&q=75" alt="2028年起育儿假增至最多12天 公共服务部门明年7月起提前实施"></div><p align="center"><em>2028年起育儿假增至最多12天 公共服务部门明年7月起提前实施</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f2452702c68bfccbf25761fbb21de8c3dc60ab518096774cbd230322c916eb17?w=800&ssl=1&quality=75" alt="2028年起育儿假增至最多12天 公共服务部门明年7月起提前实施"></div><p align="center"><em>2028年起育儿假增至最多12天 公共服务部门明年7月起提前实施</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F880580323d542264edabf9ac4c05e01d37c13db8d8251cd1d66bfab985ddbf79&q=75" alt="因工作常缺席亲子活动 在职妈妈盼更多育儿假弥补遗憾"></div><p align="center"><em>因工作常缺席亲子活动 在职妈妈盼更多育儿假弥补遗憾</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/880580323d542264edabf9ac4c05e01d37c13db8d8251cd1d66bfab985ddbf79?w=800&ssl=1&quality=75" alt="因工作常缺席亲子活动 在职妈妈盼更多育儿假弥补遗憾"></div><p align="center"><em>因工作常缺席亲子活动 在职妈妈盼更多育儿假弥补遗憾</em></p>
 
 学前教育机构Star Learners也是这项计划的社区伙伴，将为报读旗下托儿所的18个月及以上孩童提供300元入学津贴，免收130元注册费，还附送价值150元的迎新礼包，包括书包、午睡垫等上学用品。
 
@@ -2580,7 +2622,7 @@ Star Learners总裁林丽美（48岁）受访时说：“我们认为这是个�
 
 银行经理邬巧慧（34岁）育有一名11个月大的女儿，目前怀有四个月身孕，腹中男宝宝的预产期是明年5月。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa7593bd7a982dcad1ab85b6d4ab27d6e0eec09be352320f83354c615498c0c72&q=75" alt="邬巧慧（34岁，右起）抱着11个月大的女儿罗子妍，与丈夫罗伟汉（40岁）一同参加“杨厝港日”活动。（邝启聪摄）"></div><p align="center"><em>邬巧慧（34岁，右起）抱着11个月大的女儿罗子妍，与丈夫罗伟汉（40岁）一同参加“杨厝港日”活动。（邝启聪摄）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a7593bd7a982dcad1ab85b6d4ab27d6e0eec09be352320f83354c615498c0c72?w=800&ssl=1&quality=75" alt="邬巧慧（34岁，右起）抱着11个月大的女儿罗子妍，与丈夫罗伟汉（40岁）一同参加“杨厝港日”活动。（邝启聪摄）"></div><p align="center"><em>邬巧慧（34岁，右起）抱着11个月大的女儿罗子妍，与丈夫罗伟汉（40岁）一同参加“杨厝港日”活动。（邝启聪摄）</em></p>
 
 她在活动上得知这项计划后说：“正好我明年就要生产，这对我来说是个很好的消息。”
 
@@ -2598,7 +2640,7 @@ Star Learners总裁林丽美（48岁）受访时说：“我们认为这是个�
 
 *2026-12-13 17:00｜陆佳丽*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe5ee47f42f6e8de83c853cb9fabefa46dc506ab859d6986899c831f7a10bc973%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="人力部代部长刘洁敏（穿花上衣者）在新加坡博览中心举行的国际客工日庆祝活动上致辞时说，不少客工擅长烹饪、绘画、音乐、摄影或体育运动，她希望更多国人能认识他们工作以外的一面。现场展出的一幅素描，由客工穆鲁盖延（左一）历时两周完成，画中有建国总理李光耀和新加坡地标。 （邝启聪摄）"></div><p align="center"><em>人力部代部长刘洁敏（穿花上衣者）在新加坡博览中心举行的国际客工日庆祝活动上致辞时说，不少客工擅长烹饪、绘画、音乐、摄影或体育运动，她希望更多国人能认识他们工作以外的一面。现场展出的一幅素描，由客工穆鲁盖延（左一）历时两周完成，画中有建国总理李光耀和新加坡地标。 （邝启聪摄）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e5ee47f42f6e8de83c853cb9fabefa46dc506ab859d6986899c831f7a10bc973?w=800&ssl=1&quality=75" alt="人力部代部长刘洁敏（穿花上衣者）在新加坡博览中心举行的国际客工日庆祝活动上致辞时说，不少客工擅长烹饪、绘画、音乐、摄影或体育运动，她希望更多国人能认识他们工作以外的一面。现场展出的一幅素描，由客工穆鲁盖延（左一）历时两周完成，画中有建国总理李光耀和新加坡地标。 （邝启聪摄）"></div><p align="center"><em>人力部代部长刘洁敏（穿花上衣者）在新加坡博览中心举行的国际客工日庆祝活动上致辞时说，不少客工擅长烹饪、绘画、音乐、摄影或体育运动，她希望更多国人能认识他们工作以外的一面。现场展出的一幅素描，由客工穆鲁盖延（左一）历时两周完成，画中有建国总理李光耀和新加坡地标。 （邝启聪摄）</em></p>
 
 客工和外籍帮佣休息日将有更多去处，可与朋友聚会、参加体育 活动 、学习新技能或培养个人兴趣。人力部与社区伙伴合作，在全岛试点增设10个临时康乐空间，其中两个已启用，其余八个本月起陆续开放。
 
@@ -2610,9 +2652,9 @@ Star Learners总裁林丽美（48岁）受访时说：“我们认为这是个�
 
 旧加冷机场则从11月起成为客工和外籍帮佣的另一个休闲去处，由新加坡宿舍协会（DASL）负责管理，举办体育活动、游戏和舞蹈表演等，首月就吸引约6200人次到访。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb478155e340f9c24e2b50ff70772e54023ee9ac59999057db4168bc26766a92f&q=75" alt="本地员工和客工混合组队踢球深化友谊 缅甸客工五场进九球"></div><p align="center"><em>本地员工和客工混合组队踢球深化友谊 缅甸客工五场进九球</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b478155e340f9c24e2b50ff70772e54023ee9ac59999057db4168bc26766a92f?w=800&ssl=1&quality=75" alt="本地员工和客工混合组队踢球深化友谊 缅甸客工五场进九球"></div><p align="center"><em>本地员工和客工混合组队踢球深化友谊 缅甸客工五场进九球</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F01295418274f762e8d5feb1f1ed43e53893247f62a8c1558c0b7ba74ee2c49ed&q=75" alt="本地废料管理公司推全员分红 50名客工人人有份"></div><p align="center"><em>本地废料管理公司推全员分红 50名客工人人有份</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/01295418274f762e8d5feb1f1ed43e53893247f62a8c1558c0b7ba74ee2c49ed?w=800&ssl=1&quality=75" alt="本地废料管理公司推全员分红 50名客工人人有份"></div><p align="center"><em>本地废料管理公司推全员分红 50名客工人人有份</em></p>
 
 其余八个临时康乐空间将从12月起陆续启用，试点为期六个月。人力部通过客工活动资助金，为六个获选的非政府组织和社区伙伴提供经费，让他们在客工和外籍帮佣休息日经常到访的地点开办活动。
 
@@ -2622,7 +2664,7 @@ Star Learners总裁林丽美（48岁）受访时说：“我们认为这是个�
 
 “休闲活动不仅能让帮佣放松身心，也能让她们更有归属感和满足感，加强她们与社区的联系。当她们以更愉快、精神饱满的状态回到雇主家中，也有助于促进良好的雇佣关系。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe2d56c0b6fae9035942bc421422c33391c290f2f7940bd48b7caaf0fec8230df&q=75" alt="以“家乡之味”为主题的国际客工日庆祝活动吸引约1万名客工、外籍帮佣和公众参与。活动通过美食、文化表演和互动节目，展现客工和帮佣的多元文化与才华，并肯定他们对新加坡的贡献。（邝启聪摄）"></div><p align="center"><em>以“家乡之味”为主题的国际客工日庆祝活动吸引约1万名客工、外籍帮佣和公众参与。活动通过美食、文化表演和互动节目，展现客工和帮佣的多元文化与才华，并肯定他们对新加坡的贡献。（邝启聪摄）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e2d56c0b6fae9035942bc421422c33391c290f2f7940bd48b7caaf0fec8230df?w=800&ssl=1&quality=75" alt="以“家乡之味”为主题的国际客工日庆祝活动吸引约1万名客工、外籍帮佣和公众参与。活动通过美食、文化表演和互动节目，展现客工和帮佣的多元文化与才华，并肯定他们对新加坡的贡献。（邝启聪摄）"></div><p align="center"><em>以“家乡之味”为主题的国际客工日庆祝活动吸引约1万名客工、外籍帮佣和公众参与。活动通过美食、文化表演和互动节目，展现客工和帮佣的多元文化与才华，并肯定他们对新加坡的贡献。（邝启聪摄）</em></p>
 
 为方便客工和外籍帮佣掌握各地的活动资讯，人力部将在明年上半年推出新的应用，整合现有的工作准证应用SGWorkPass，以及客工健康管理应用FWMOMCare，并增设活动查询功能。
 
@@ -2632,7 +2674,7 @@ Star Learners总裁林丽美（48岁）受访时说：“我们认为这是个�
 
 刘洁敏希望，这种包容精神不只在每年12月的庆祝活动中体现，而是能贯穿全年。她指出，不少客工和帮佣擅长烹饪、绘画、音乐、摄影或运动，希望更多国人能认识他们工作以外的一面，与他们成为朋友。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F63f2c54f852449da7c0540b1c86f7d5b40528c8a67c7a191f3ae6d5f22325ce5&q=75" alt="今年的国际客工日活动获得超过200个机构和1400多名义工响应，主要庆祝活动星期天在新加坡博览中心三号展厅举行。（邝启聪摄）"></div><p align="center"><em>今年的国际客工日活动获得超过200个机构和1400多名义工响应，主要庆祝活动星期天在新加坡博览中心三号展厅举行。（邝启聪摄）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/63f2c54f852449da7c0540b1c86f7d5b40528c8a67c7a191f3ae6d5f22325ce5?w=800&ssl=1&quality=70" alt="今年的国际客工日活动获得超过200个机构和1400多名义工响应，主要庆祝活动星期天在新加坡博览中心三号展厅举行。（邝启聪摄）"></div><p align="center"><em>今年的国际客工日活动获得超过200个机构和1400多名义工响应，主要庆祝活动星期天在新加坡博览中心三号展厅举行。（邝启聪摄）</em></p>
 
 来自印度的26岁烧焊工穆鲁盖延，三年前离乡背井到新加坡工作。在这里结交的朋友和生活中的点滴，为他带来不少欢乐，也冲淡了他的思乡之情。
 
@@ -2652,25 +2694,25 @@ Star Learners总裁林丽美（48岁）受访时说：“我们认为这是个�
 
 *2026-12-13 16:58｜黄宇璇*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5946542709353492bbd65827b331fa84222c6db878f6cabac90824115a04f02e%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="一只灰头渔雕星期天早上被发现动也不动地倒挂在嘉湖庭（The LakeGarden Residences）公寓外。 （受访者提供）"></div><p align="center"><em>一只灰头渔雕星期天早上被发现动也不动地倒挂在嘉湖庭（The LakeGarden Residences）公寓外。 （受访者提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5946542709353492bbd65827b331fa84222c6db878f6cabac90824115a04f02e?w=800&ssl=1&quality=75" alt="一只灰头渔雕星期天早上被发现动也不动地倒挂在嘉湖庭（The LakeGarden Residences）公寓外。 （受访者提供）"></div><p align="center"><em>一只灰头渔雕星期天早上被发现动也不动地倒挂在嘉湖庭（The LakeGarden Residences）公寓外。 （受访者提供）</em></p>
 
 疑似单爪卡在 公寓 窗缝，一只灰头渔雕倒挂在高楼外约40分钟后不见踪影。巧的是，前一天也有人拍到一只灰头渔雕在同一地点受困，疑似是同一只禽鸟。目击者推测，鸟儿可能把玻璃外墙的倒影误认成同类，试图攻击时不慎受困。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8b73e7039d0959cb252f394d1c498744f53d9268a3a04b9ccc900f9cc77dcf1c&q=75" alt="灰头渔雕疑似单爪卡在公寓窗缝，倒挂在高楼外约40分钟后不见踪影。（受访者提供）"></div><p align="center"><em>灰头渔雕疑似单爪卡在公寓窗缝，倒挂在高楼外约40分钟后不见踪影。（受访者提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8b73e7039d0959cb252f394d1c498744f53d9268a3a04b9ccc900f9cc77dcf1c?w=800&ssl=1&quality=75" alt="灰头渔雕疑似单爪卡在公寓窗缝，倒挂在高楼外约40分钟后不见踪影。（受访者提供）"></div><p align="center"><em>灰头渔雕疑似单爪卡在公寓窗缝，倒挂在高楼外约40分钟后不见踪影。（受访者提供）</em></p>
 
 目击者马志伟（55岁，游泳教练）告诉《联合早报》，他在星期天（12月13日）早上约8时16分，发现一只灰头渔雕倒挂在嘉湖庭（The LakeGarden Residences）公寓的玻璃外墙上。
 
 同天较早时候，爱好摄影的他到裕华园拍摄珍稀鸟类时，途中就看到一只灰头渔雕（Grey-headed Fish Eagle）在公寓附近飞行。约20分钟后，他走近公寓时，就发现这只鸟的一只脚疑似卡在15楼的窗户缝隙中，倒挂在建筑物外墙。根据视频画面，鸟儿展开了单侧翅膀，倒挂纹丝不动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe888e91b8a684d27be25fa2d6892216f04763c03a0593cb37d6d3957183f8d0a&q=75" alt="目击者马志伟星期天早上发现一只灰头渔雕倒挂在嘉湖庭（The LakeGarden Residences）公寓外。（受访者提供）"></div><p align="center"><em>目击者马志伟星期天早上发现一只灰头渔雕倒挂在嘉湖庭（The LakeGarden Residences）公寓外。（受访者提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e888e91b8a684d27be25fa2d6892216f04763c03a0593cb37d6d3957183f8d0a?w=800&ssl=1&quality=75" alt="目击者马志伟星期天早上发现一只灰头渔雕倒挂在嘉湖庭（The LakeGarden Residences）公寓外。（受访者提供）"></div><p align="center"><em>目击者马志伟星期天早上发现一只灰头渔雕倒挂在嘉湖庭（The LakeGarden Residences）公寓外。（受访者提供）</em></p>
 
 马志伟说，他观察了一阵子后，便向附近正在施工的承包商求助，希望他们协助鸟儿脱困，同时也通知了 国家公园局 。他接着到别处继续拍摄，稍后再返回时，鸟儿已经不见踪影。他估计，鸟儿至少受困40分钟。
 
 国家公园局人员于上午约10时48分回电，告知他承包商前往现场时已看不见鸟儿。马志伟推测，鸟儿可能已经自行脱困，但他并未亲眼看见鸟儿飞走，因此无法确认它是否安全。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff59652079b27d357517c59994a06b47b6e4983df1f4134e3614a4d64d45fe9b0&q=75" alt="犀鸟义顺组屋垃圾桶探头探脑 网民笑称忙找“预购组屋”"></div><p align="center"><em>犀鸟义顺组屋垃圾桶探头探脑 网民笑称忙找“预购组屋”</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f59652079b27d357517c59994a06b47b6e4983df1f4134e3614a4d64d45fe9b0?w=800&ssl=1&quality=75" alt="犀鸟义顺组屋垃圾桶探头探脑 网民笑称忙找“预购组屋”"></div><p align="center"><em>犀鸟义顺组屋垃圾桶探头探脑 网民笑称忙找“预购组屋”</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbbac7459c87b0f4859b3641a90a68bc6e0e2abc4f20b32e9bed52877522a03d4&q=75" alt="硕鸟疑受惊闯入组屋住家 住户拿晾衣杆“请”它出门"></div><p align="center"><em>硕鸟疑受惊闯入组屋住家 住户拿晾衣杆“请”它出门</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/bbac7459c87b0f4859b3641a90a68bc6e0e2abc4f20b32e9bed52877522a03d4?w=800&ssl=1&quality=75" alt="硕鸟疑受惊闯入组屋住家 住户拿晾衣杆“请”它出门"></div><p align="center"><em>硕鸟疑受惊闯入组屋住家 住户拿晾衣杆“请”它出门</em></p>
 
 至于鸟儿受困的原因，马志伟猜测可能与建筑物的窗户设计或玻璃反射有关。“它可能把玻璃上的倒影误认为另一只灰头渔雕，试图攻击对方时不慎受困。”他也提到，猛禽有时会在空中互相抓住对方的脚爪，纠缠在一起，甚至一起坠落地面。
 
@@ -2692,7 +2734,7 @@ Star Learners总裁林丽美（48岁）受访时说：“我们认为这是个�
 
 *2026-12-13 15:49｜王佳慧*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe0df350574f1d1fbf9b276b83109d755eb1ce1b82d5b1ee8c81c86054190417e%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="推事庭认为，在新加坡炎热潮湿的气候下，男子穿短裤、赤膊，在公园跑步、散步或运动，是普遍为公众接受的现象。 （王佳慧摄）"></div><p align="center"><em>推事庭认为，在新加坡炎热潮湿的气候下，男子穿短裤、赤膊，在公园跑步、散步或运动，是普遍为公众接受的现象。 （王佳慧摄）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e0df350574f1d1fbf9b276b83109d755eb1ce1b82d5b1ee8c81c86054190417e?w=800&ssl=1&quality=75" alt="推事庭认为，在新加坡炎热潮湿的气候下，男子穿短裤、赤膊，在公园跑步、散步或运动，是普遍为公众接受的现象。 （王佳慧摄）"></div><p align="center"><em>推事庭认为，在新加坡炎热潮湿的气候下，男子穿短裤、赤膊，在公园跑步、散步或运动，是普遍为公众接受的现象。 （王佳慧摄）</em></p>
 
 看到男人在外跑步遛狗打赤膊，女子认为伤风化报警35次，甚至闹上推事庭，被驳回后又上诉，结果遭斥责是无理缠讼、滥用司法资源。
 
@@ -2704,9 +2746,9 @@ Star Learners总裁林丽美（48岁）受访时说：“我们认为这是个�
 
 11月4日，她在聆讯开始前，提交43页书面陈词并附上照片，并援引相关法令条文。她主张这些男子的穿着“有伤公共风化或公共秩序”，应被视为在公共场所“裸体”，构成违法行为。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8efba67aa0d50202b97de45d0307792a9457168eb7becba94c7696eb5780c5ab&q=75" alt="18次恶作剧拨电报警还朝警车扔鸡蛋 28岁男子被押回现场助查"></div><p align="center"><em>18次恶作剧拨电报警还朝警车扔鸡蛋 28岁男子被押回现场助查</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8efba67aa0d50202b97de45d0307792a9457168eb7becba94c7696eb5780c5ab?w=800&ssl=1&quality=75" alt="18次恶作剧拨电报警还朝警车扔鸡蛋 28岁男子被押回现场助查"></div><p align="center"><em>18次恶作剧拨电报警还朝警车扔鸡蛋 28岁男子被押回现场助查</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0332e9f47b98dd5e36ed6fb163f356a27a44d926b892f6ecd53ed6535e6c89ba&q=75" alt="索偿失败骂推事“当对方律师” 妇女遭批或涉藐视法庭"></div><p align="center"><em>索偿失败骂推事“当对方律师” 妇女遭批或涉藐视法庭</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0332e9f47b98dd5e36ed6fb163f356a27a44d926b892f6ecd53ed6535e6c89ba?w=800&ssl=1&quality=75" alt="索偿失败骂推事“当对方律师” 妇女遭批或涉藐视法庭"></div><p align="center"><em>索偿失败骂推事“当对方律师” 妇女遭批或涉藐视法庭</em></p>
 
 警方经调查未发现任何刑事犯罪行为，推事庭因此驳回投诉，但投诉人不满结果，提出此次上诉。
 
@@ -2726,13 +2768,13 @@ Star Learners总裁林丽美（48岁）受访时说：“我们认为这是个�
 
 *2026-12-13 15:48｜黄慧君*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff73e2f4c3e9f84c2e25fd91bd23aae05d935b0bf88f08645b4908bb6e9638084%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="傅记鸡饭摊位于大巴窑北第206座组屋楼下。 （黄慧君摄）"></div><p align="center"><em>傅记鸡饭摊位于大巴窑北第206座组屋楼下。 （黄慧君摄）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f73e2f4c3e9f84c2e25fd91bd23aae05d935b0bf88f08645b4908bb6e9638084?w=800&ssl=1&quality=75" alt="傅记鸡饭摊位于大巴窑北第206座组屋楼下。 （黄慧君摄）"></div><p align="center"><em>傅记鸡饭摊位于大巴窑北第206座组屋楼下。 （黄慧君摄）</em></p>
 
 鸡饭摊摊主突然心脏病复发送院，顾客们纷纷在脸书留言关心。摊主事后回应，称会尽力继续营业，直到无法撑下去为止。
 
 这起事件发生在星期三（12月9日）下午，在大巴窑北路第206座组屋开档的傅记鸡饭摊主傅宝贵（46岁）在家中突感腹部不适，随后蔓延到心脏，即使用药了也无法抑制疼痛，最终让妻子电召救护车入院。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3f64a829e292ed1d0576c994da432fdca2137480fd7bf294738ec561cfcda04c&q=75" alt="傅宝贵心脏不适，妻子电召救护车。（取自傅记鸡饭脸书）"></div><p align="center"><em>傅宝贵心脏不适，妻子电召救护车。（取自傅记鸡饭脸书）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/3f64a829e292ed1d0576c994da432fdca2137480fd7bf294738ec561cfcda04c?w=800&ssl=1&quality=75" alt="傅宝贵心脏不适，妻子电召救护车。（取自傅记鸡饭脸书）"></div><p align="center"><em>傅宝贵心脏不适，妻子电召救护车。（取自傅记鸡饭脸书）</em></p>
 
 他入院后，妻子在脸书专页上发贴文说明情况，以免有顾客来光顾时扑空。不少顾客获悉后纷纷在留言区送上祝福和关心，期待他能尽快好起来，并且恢复营业。
 
@@ -2740,9 +2782,9 @@ Star Learners总裁林丽美（48岁）受访时说：“我们认为这是个�
 
 他说，感觉心脏不适时就会立即用药，大部分情况都能缓和好转。“这一次事发前几天，我曾感觉胸口发紧，脖子僵硬。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Fef02fe96ab99ac95d7ad8137d4e30b65fd132be6ba7c29cb38f36ec12145d3f2&q=75" alt="大巴窑开面摊 九旬翁手伤数月仍日开档九小时"></div><p align="center"><em>大巴窑开面摊 九旬翁手伤数月仍日开档九小时</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/ef02fe96ab99ac95d7ad8137d4e30b65fd132be6ba7c29cb38f36ec12145d3f2?w=800&ssl=1&quality=75" alt="大巴窑开面摊 九旬翁手伤数月仍日开档九小时"></div><p align="center"><em>大巴窑开面摊 九旬翁手伤数月仍日开档九小时</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F70b739c55b2172fc09efaea7210501f3012470c68efaa16e2ea7be2d160f6494&q=75" alt="男摊主生日当天确诊末期癌 大巴窑老字号面摊暂休业"></div><p align="center"><em>男摊主生日当天确诊末期癌 大巴窑老字号面摊暂休业</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/70b739c55b2172fc09efaea7210501f3012470c68efaa16e2ea7be2d160f6494?w=800&ssl=1&quality=75" alt="男摊主生日当天确诊末期癌 大巴窑老字号面摊暂休业"></div><p align="center"><em>男摊主生日当天确诊末期癌 大巴窑老字号面摊暂休业</em></p>
 
 谈及鸡饭摊，傅宝贵说，他会尽力继续经营，直到自己不得不放弃为止。“没多少人会愿意来接手一个普普通通的摊位。”
 
@@ -2758,7 +2800,7 @@ Star Learners总裁林丽美（48岁）受访时说：“我们认为这是个�
 
 *2026-12-13 15:46｜张曦予*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffa7087145fd72a28a08e416ba67489ba6dcfde66cf817147ce7d1705e53ed4d7%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="一只老鼠在素食摊的展示柜内吃米粉。 （受访者提供）"></div><p align="center"><em>一只老鼠在素食摊的展示柜内吃米粉。 （受访者提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/fa7087145fd72a28a08e416ba67489ba6dcfde66cf817147ce7d1705e53ed4d7?w=800&ssl=1&quality=75" alt="一只老鼠在素食摊的展示柜内吃米粉。 （受访者提供）"></div><p align="center"><em>一只老鼠在素食摊的展示柜内吃米粉。 （受访者提供）</em></p>
 
 南大食堂素食摊惊现“肥鼠”，紧挨着盛放炒米粉等餐食的托盘，引发学生关注 食品安全 。负责人称，摊位已关闭消杀，待检查后才重新营业。
 
@@ -2770,9 +2812,9 @@ Star Learners总裁林丽美（48岁）受访时说：“我们认为这是个�
 
 劳先生说，之前也曾看见食堂门口有老鼠跑来跑去，希望事件能引起有关部门重视。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F298703e98c63f8aae928fcbe066a6871e5db73344ecfa08d77189097db2b4610&q=75" alt="饮料惊见死苍蝇漂浮 消费者举报 食品局调查"></div><p align="center"><em>饮料惊见死苍蝇漂浮 消费者举报 食品局调查</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/298703e98c63f8aae928fcbe066a6871e5db73344ecfa08d77189097db2b4610?w=800&ssl=1&quality=75" alt="饮料惊见死苍蝇漂浮 消费者举报 食品局调查"></div><p align="center"><em>饮料惊见死苍蝇漂浮 消费者举报 食品局调查</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7d9dd33a8fd964cd0cab94f7de51db5d4acb341a2977e141533ba5b2225d89cb&q=75" alt="本地鼠洞数量回升近18%至4000个 组屋区最多"></div><p align="center"><em>本地鼠洞数量回升近18%至4000个 组屋区最多</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7d9dd33a8fd964cd0cab94f7de51db5d4acb341a2977e141533ba5b2225d89cb?w=800&ssl=1&quality=75" alt="本地鼠洞数量回升近18%至4000个 组屋区最多"></div><p align="center"><em>本地鼠洞数量回升近18%至4000个 组屋区最多</em></p>
 
 记者星期六晚上走访时，一进入食堂，便闻到浓浓的消毒水味，几名身穿制服的清洁人员正在食堂内忙碌地进行清洁工作。
 
@@ -2791,54 +2833,6 @@ Star Learners总裁林丽美（48岁）受访时说：“我们认为这是个�
 標籤：民生民声、食品安全、老鼠、南洋理工大学、鼠患
 
 > 原文出處：[南大食堂惊见肥鼠 素食摊内偷吃米粉](https://www.zaobao.com.sg/news/singapore/story20261213-10147332)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 兀兰垃圾车倒车酿祸 七旬骑车妇遭碾毙
-
-*2026-12-13 15:11｜陈秋静*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Fc21b1d22ea6f31f8b0ca1da11ba83a2ccad5dcff4eb43da918bd87356d0a9c2e%3Fo%3Dzbimg%26oloc%3Dse&q=55" alt="女骑士遭垃圾车倒车时撞倒并碾过，当场不治。 （陈秋静摄）"></div><p align="center"><em>女骑士遭垃圾车倒车时撞倒并碾过，当场不治。 （陈秋静摄）</em></p>
-
-七旬嫂骑脚踏车经过组屋楼下时，遭倒车的垃圾车撞倒碾过，肚破肠流丧命。
-
-这起致命车祸发生于星期六（12月12日）上午10时零5分，地点是兀兰16通道第573C座组屋旁，靠近垃圾槽的车道。
-
-《新明日报》接获读者通报后立即赶往现场，只见一辆属于欧绿保—华与华公司的蓝色垃圾车停在车道上，距离车尾不远处则搭起一个蓝色帐篷，帐篷下隐约可见一辆米白色脚踏车。
-
-据观察，帐篷与垃圾车之间的地面上，铺着一块约2米长的塑料布，相信是用来遮盖死者的残骸。警方也在现场拉起警戒线，防止公众靠近。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F285441252bb0e4067caab5e5fd7508b9294668a2a3fb975d1d5e2d34c2ff96c3&q=75" alt="警方封锁现场调查超过四个小时。（陈秋静摄）"></div><p align="center"><em>警方封锁现场调查超过四个小时。（陈秋静摄）</em></p>
-
-附近一名男居民（40岁，销售员）受访时说，事发时垃圾车正在倒车入库，七旬阿嫂在车后方的车道上。“一般相信阿嫂应该是躲闪不及，才被撞倒碾过。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F31d2bd9c5dddd2e0a307371d131085711a589f970ec1e61a5524902672ea2b05&q=75" alt="七旬叔骑车送餐遭撞 战胜癌魔车祸丧命"></div><p align="center"><em>七旬叔骑车送餐遭撞 战胜癌魔车祸丧命</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Ff500c4ee5230d887c5d91aa86e103a00c9fae58da0e5e3bb474ddb761e2520d3&q=75" alt="三天三起致命车祸 75岁送餐员遭撞飞吐血死"></div><p align="center"><em>三天三起致命车祸 75岁送餐员遭撞飞吐血死</em></p>
-
-记者现场所见，死者身穿粉色上衣和黑色花纹短裤，腹部有大量鲜红的血迹，场面令人触目惊心。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F7f11bcacac0ec1e481cc8bee8e30633e6170e48dfc9a79fbd43bdf365678a755&q=75" alt="死者留下来的脚踏车。（陈秋静摄）"></div><p align="center"><em>死者留下来的脚踏车。（陈秋静摄）</em></p>
-
-新加坡警察部队受询时证实，指上述地点发生一起涉及垃圾车和脚踏车的交通事故。一名72岁女骑士被救护人员当场宣告不治，52岁男垃圾车司机则在清醒的情况下送院，目前协助警方调查。案件在调查中。
-
-新加坡民防部队也证实，一人在现场被宣告不治。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F86c91ac4f8cc8f97915c522beef44e7ef52d0000fcd59f15e8577d8e2bd75d7e&q=75" alt="当局事后清理血迹斑斑的现场。（陈秋静摄）"></div><p align="center"><em>当局事后清理血迹斑斑的现场。（陈秋静摄）</em></p>
-
-路人目击撞人一幕，吓得尖叫，赶紧喊司机停车。
-
-男居民也指出，事发时有一名阿叔正在现场，目睹死者遭垃圾车撞倒碾过的一幕，顿时吓得失声尖叫，并赶紧大喊让司机停车。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F28715700fa5a1f393665fef58a4b13f01d239a1aa28fb3ccd96fdbd930d5ee4b&q=70" alt="警方在现场展开调查。（陈秋静摄）"></div><p align="center"><em>警方在现场展开调查。（陈秋静摄）</em></p>
-
-根据他描述，阿叔事后疑因受到过度惊吓，没在现场多作逗留，便匆匆离去。
-
-完整报道，请翻阅2026年12月13日的《新明日报》。
-
-標籤：民生民声、交通意外、脚踏车、兀兰、致命车祸、车祸
-
-> 原文出處：[兀兰垃圾车倒车酿祸 七旬骑车妇遭碾毙](https://www.zaobao.com.sg/news/singapore/story20261213-10147584)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---

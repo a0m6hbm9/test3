@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title><![CDATA[Cofacts 真的假的]]></title>
-  <updated>2026-12-14T05:33:11.436000+00:00</updated>
+  <updated>2026-12-14T06:02:17.405000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,30 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/cofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/2vhas34ly1w5k</id>
+    <title><![CDATA[【Apple 扣款通知】]]></title>
+    <updated>2026-12-14T06:02:17.405000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>【Apple 扣款通知】
+</p>
+<p>您的 Apple ID 於 12/14 有一筆 Gift Card 訂單（NT$90,000，30 張）付款未完成，狀態為「等待付款」。
+</p>
+<p>系統標記原因：與過往消費習慣不符、登入裝置異常。若逾期未處理，Apple ID 將被鎖定。
+</p>
+<p>本人購買：請勿重複手動付款，系統將自動從綁定卡片扣款。 非本人操作：帳號可能已外洩，請聯繫客服。
+</p>
+<p>處理期限：12/14 23:59 Apple 官方客服 LINE：@040ufils
+</p>
+<hr/>
+<p>原文出處：<a href="https://cofacts.tw/article/2vhas34ly1w5k">Cofacts 真的假的</a><br/>授權條款：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）<br/>須署名並以相同方式分享（CC BY-SA 4.0）；資料由公民協作產生、真偽由社群查核，公開轉載前請自行到 cofacts.tw 確認最新授權條款。<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
+</p>]]></content>
+    <link href="https://cofacts.tw/article/2vhas34ly1w5k"/>
+    <summary><![CDATA[【Apple 扣款通知】]]></summary>
+    <published>2026-12-14T06:02:17.405000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/3cy3x5fbw888w</id>
     <title><![CDATA[https://www.facebook.com/share/r/1AEKgTYP21/]]></title>
@@ -1443,43 +1467,5 @@
     <link href="https://cofacts.tw/article/27wywo2hi2fr0"/>
     <summary><![CDATA[【面試步驟一】]]></summary>
     <published>2026-12-13T11:22:19.376000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/iduhberyztv2</id>
-    <title><![CDATA[🔹 測試完成後分潤]]></title>
-    <updated>2026-12-13T11:22:19.375000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>🔹 測試完成後分潤：
-</p>
-<p>‧ 由公司提供 30,000 元本金
-</p>
-<p>‧ 假設獲利為 100,000 元
-</p>
-<p>‧ 提領到帳後 130,000 元
-</p>
-<p>🔸 分紅分成：
-</p>
-<p>‧ 公司 60%，客戶 40%
-</p>
-<p>‧ 給公司 60,000 元 【程式費】
-</p>
-<p>‧ 歸還本金 30,000 元
-</p>
-<p>‧ 剩餘 40,000 元 為您的分紅
-</p>
-<p>✅ 重要申明
-</p>
-<p>合作過程中無須支付任何費用，若程式操作虧損也無須賠償，並可獲得 10,000 元作為協助測試的費用。
-</p>
-<p>以上看完後有興趣參與，請直接留言！
-</p>
-<hr/>
-<p>原文出處：<a href="https://cofacts.tw/article/iduhberyztv2">Cofacts 真的假的</a><br/>授權條款：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）<br/>須署名並以相同方式分享（CC BY-SA 4.0）；資料由公民協作產生、真偽由社群查核，公開轉載前請自行到 cofacts.tw 確認最新授權條款。<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
-</p>]]></content>
-    <link href="https://cofacts.tw/article/iduhberyztv2"/>
-    <summary><![CDATA[🔹 測試完成後分潤：]]></summary>
-    <published>2026-12-13T11:22:19.375000+00:00</published>
   </entry>
 </feed>

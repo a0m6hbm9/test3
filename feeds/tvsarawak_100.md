@@ -252,33 +252,31 @@ Operasi berjaya dikawal pada 6.45 petang dan ditamatkan sepenuhnya pada 6.50 pet
 
 
 ---
-### Tiada lagi rahsia, Hael Husaini,Dayang Nurfaizah bergelar suami isteri
+### Pembinaan kilang pemprosesan durian dicadang di Limbang
 
-*2026-12-13 09:35｜更新：2026-12-13 09:35｜Vivie Emirza*
+*2026-12-13 10:12｜Yazid Ibrahim*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-51-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/pakcik-ijo-.png?w=800&ssl=1&quality=75"></div>
 
-KUALA LUMPUR, 13 Dis: Selepas sekian lama menjadi teka-teki dalam kalangan peminat, tanda tanya mengenai hubungan dua penyanyi popular tanah air, Dayang Nurfaizah dan Hael Husaini akhirnya terjawab apabila kedua-duanya mengesahkan sudah sah mendirikan rumah tangga.
+LIMBANG, 13 Dis: Pembinaan kilang pemprosesan durian dicadang diwujudkan di Limbang bagi menangani isu lambakan hasil ketika musim durian, selain meningkatkan nilai tambah produk pertanian tempatan.
 
-Pengesahan itu dibuat Hael menerusi satu majlis minum petang bersama barisan wartawan hiburan kanan serta penggiat industri muzik tempatan di sebuah hotel di ibu negara, hari ini.
+Ketua Kampung Tanjung Darat, Hary Tayang berkata, cadangan itu diharap dapat diberi perhatian di bawah kepimpinan Ahli Dewan Undangan Negeri (ADUN) Batu Danau, Datu Jack Liam yang baharu dipilih pada Pilihan Raya Umum (PRU) Dewan Undangan DUN Sarawak Ke-13.
 
-Dalam pengumuman penuh bermakna itu, Hael secara terbuka memperkenalkan Dayang sebagai suri hatinya, sekali gus menamatkan pelbagai spekulasi mengenai hubungan istimewa mereka sebelum ini.
+Menurutnya, pembangunan industri hiliran durian mampu memberi manfaat kepada pekebun tempatan, khususnya ketika berlaku lambakan hasil yang menyebabkan harga buah segar merosot.
 
-“Saya, Hael Husaini berbesar hati ingin mengesahkan bahawa saya telah pun berkahwin. Memperkenalkan isteri saya, Dayang Nurfaizah,” katanya.
+“Kalau ada kilang, durian boleh diproses menjadi produk seperti aiskrim. Jadi, hasil itu bukan hanya dijual sebagai buah segar, tetapi boleh diproses dan diberi nilai tambah.
 
-Tidak terhenti di situ, pelantun lagu Jampi itu turut berkongsi empat keping foto eksklusif bersama Dayang menerusi akaun Instagram rasminya, @haelhusaini, yang memaparkan detik indah pasangan berkenaan dalam persalinan raja sehari.
+“Sekarang apabila musim durian dan berlaku lambakan, harga boleh jatuh sehingga sekitar RM1 sekilogram. Jadi, kita harap ada kemudahan pemprosesan supaya hasil penduduk tidak terbuang,” katanya.
 
-Hantaran yang turut menandakan akaun Instagram Dayang, @dayangsayangkamu itu disertakan kapsyen ringkas “Alhamdulillah” bersama emoji hati berwarna putih.
+Beliau berkata, kemudahan berkenaan juga berpotensi membuka peluang pekerjaan serta sumber pendapatan baharu kepada penduduk setempat.
 
-Lebih manis, perkongsian tersebut turut diiringi lagu H.E.A.L (Happy Ever After Love) nyanyian Hael sendiri sebagai latar muzik, sekali gus menyuntik elemen romantis pada pengumuman berkenaan.
+Hary berkata, industri pemprosesan durian boleh menjadi antara usaha memperkukuh sektor pertanian dan ekonomi komuniti di Limbang, selain mengurangkan kebergantungan kepada jualan buah segar semata-mata.
 
-Perkongsian itu pantas mencuri tumpuan warga maya apabila ruangan komen dibanjiri ribuan ucapan tahniah daripada rakan artis serta peminat yang tumpang gembira meraikan penyatuan dua bintang tersohor itu.
+Katanya, kewujudan kilang tempatan turut berpotensi menghasilkan pelbagai produk hiliran untuk dipasarkan ke luar Limbang, termasuk ke pasaran negara jiran.
 
-Berita perkahwinan tersebut pastinya menjadi antara detik paling manis dalam industri hiburan tempatan, apatah lagi kedua-dua penyanyi berkenaan memiliki kelompok peminat setia yang sekian lama mengikuti perjalanan seni mereka.
+“Kita berharap dengan wakil rakyat yang baharu ini, perkara seperti ini dapat diteruskan dan diberi perhatian kerana manfaatnya bukan untuk satu kampung sahaja, tetapi boleh memberi kesan kepada komuniti di seluruh Limbang,” katanya. -TVS
 
-Bagaimanapun, butiran lanjut mengenai tarikh dan lokasi majlis pernikahan pasangan berkenaan masih belum diperincikan-TVS.
-
-> 原文出處：[Tiada lagi rahsia, Hael Husaini,Dayang Nurfaizah bergelar suami isteri](https://www.tvsarawak.my/2026/12/13/tiada-lagi-rahsia-hael-husainidayang-nurfaizah-bergelar-suami-isteri/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Pembinaan kilang pemprosesan durian dicadang di Limbang](https://www.tvsarawak.my/2026/12/13/pembinaan-kilang-pemprosesan-durian-dicadang-di-limbang/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -417,6 +415,36 @@ Bagaimanapun, butiran lanjut mengenai tarikh dan lokasi majlis pernikahan pasang
 “选举已结束，无论大家有没有投票给我，往后有事，依然可以来找我。我会继续为朋岭每一位居民服务。”
 
 > 原文出處：[黄鸿圣坦然接受败选 坚定延续服务承诺](https://www.tvsarawak.my/2026/12/13/%e9%bb%84%e9%b8%bf%e5%9c%a3%e5%9d%a6%e7%84%b6%e6%8e%a5%e5%8f%97%e8%b4%a5%e9%80%89-%e5%9d%9a%e5%ae%9a%e5%bb%b6%e7%bb%ad%e6%9c%8d%e5%8a%a1%e6%89%bf%e8%af%ba/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Tiada lagi rahsia, Hael Husaini,Dayang Nurfaizah bergelar suami isteri
+
+*2026-12-13 09:35｜更新：2026-12-13 09:35｜Vivie Emirza*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-51-1.jpg?w=800&ssl=1&quality=75"></div>
+
+KUALA LUMPUR, 13 Dis: Selepas sekian lama menjadi teka-teki dalam kalangan peminat, tanda tanya mengenai hubungan dua penyanyi popular tanah air, Dayang Nurfaizah dan Hael Husaini akhirnya terjawab apabila kedua-duanya mengesahkan sudah sah mendirikan rumah tangga.
+
+Pengesahan itu dibuat Hael menerusi satu majlis minum petang bersama barisan wartawan hiburan kanan serta penggiat industri muzik tempatan di sebuah hotel di ibu negara, hari ini.
+
+Dalam pengumuman penuh bermakna itu, Hael secara terbuka memperkenalkan Dayang sebagai suri hatinya, sekali gus menamatkan pelbagai spekulasi mengenai hubungan istimewa mereka sebelum ini.
+
+“Saya, Hael Husaini berbesar hati ingin mengesahkan bahawa saya telah pun berkahwin. Memperkenalkan isteri saya, Dayang Nurfaizah,” katanya.
+
+Tidak terhenti di situ, pelantun lagu Jampi itu turut berkongsi empat keping foto eksklusif bersama Dayang menerusi akaun Instagram rasminya, @haelhusaini, yang memaparkan detik indah pasangan berkenaan dalam persalinan raja sehari.
+
+Hantaran yang turut menandakan akaun Instagram Dayang, @dayangsayangkamu itu disertakan kapsyen ringkas “Alhamdulillah” bersama emoji hati berwarna putih.
+
+Lebih manis, perkongsian tersebut turut diiringi lagu H.E.A.L (Happy Ever After Love) nyanyian Hael sendiri sebagai latar muzik, sekali gus menyuntik elemen romantis pada pengumuman berkenaan.
+
+Perkongsian itu pantas mencuri tumpuan warga maya apabila ruangan komen dibanjiri ribuan ucapan tahniah daripada rakan artis serta peminat yang tumpang gembira meraikan penyatuan dua bintang tersohor itu.
+
+Berita perkahwinan tersebut pastinya menjadi antara detik paling manis dalam industri hiburan tempatan, apatah lagi kedua-dua penyanyi berkenaan memiliki kelompok peminat setia yang sekian lama mengikuti perjalanan seni mereka.
+
+Bagaimanapun, butiran lanjut mengenai tarikh dan lokasi majlis pernikahan pasangan berkenaan masih belum diperincikan-TVS.
+
+> 原文出處：[Tiada lagi rahsia, Hael Husaini,Dayang Nurfaizah bergelar suami isteri](https://www.tvsarawak.my/2026/12/13/tiada-lagi-rahsia-hael-husainidayang-nurfaizah-bergelar-suami-isteri/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
