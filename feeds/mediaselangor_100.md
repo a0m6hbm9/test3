@@ -1,3 +1,179 @@
+### 警方旺吉辇突击走私集团 起获328公斤冰毒
+
+*2026-12-14 11:40｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F577fe46d56e80e8b0949b85576edda7e.jpg&q=75" alt="警方旺吉辇突击走私集团 起获328公斤冰毒"></div><p align="center"><em>警方旺吉辇突击走私集团 起获328公斤冰毒</em></p>
+
+（莎阿南14日讯）警方在玻璃市旺吉辇展开行动，起获328公斤疑似冰毒，市值约1630万令吉，惟一批走私嫌犯已逃往泰国边境。
+
+武吉阿曼内部安全及公共秩序局总监拿督斯里莫哈末尤斯里哈山巴斯里指出，这项行动于上周五在加基武吉路展开，由该局玻璃市特别行动队联合普通行动部队第二营执行。
+
+他说，行动队伍于清晨5时50分左右，在距离国境约8公里处进行监视时，发现一批约20至25名男子行踪可疑。
+
+“当突击队伍采取行动并表明警员身份后，现场随即传出数声枪响，枪声来自该批男子所在方向。
+
+“为了自卫，警员朝森林方向开了两枪，随后所有嫌犯逃往泰国边境。”
+
+根据《每日都市报》报道，莫哈末尤斯里是今日在加央召开记者会时，如此表示。
+
+他说，警方随后检查现场草丛，在14个白色麻袋内发现328包不同颜色、印有中文字样的塑料包装，怀疑装有冰毒。
+
+这批毒品包括：黄色包装161包，重173公斤，价值860万令吉；浅绿色包装103包，重109公斤，价值542万令吉；金色包装24包，重25公斤，价值124万令吉；绿色包装20包，重21公斤，价值104万令吉。
+
+他说，警方相信该走私集团涉及泰国籍人士，并与本地人合作，目前正积极追查其余嫌犯及幕后主谋。
+
+所有起获物品已送往巴东勿刹县警区总部毒品罪案调查组，案件援引《1952年危险毒品法令》第39B条文调查。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F64f1741eb2b9492c58e337c00c5c30bf.jpg&q=75" alt="贩毒集团以饮料瓶掩饰分销 警方捣破6据点起逾202万毒品"></div><p align="center"><em>贩毒集团以饮料瓶掩饰分销 警方捣破6据点起逾202万毒品</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F50257d9416435fa15b784166b8a09507.png&q=75" alt="玻总警长明年亲访校园 加强防范霸凌性骚扰"></div><p align="center"><em>玻总警长明年亲访校园 加强防范霸凌性骚扰</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Faa5c6e7e7bfc9f357dbab7bddb75f590.webp&q=75" alt="涉辱玻璃王室及州勋章 男子遭警逮捕"></div><p align="center"><em>涉辱玻璃王室及州勋章 男子遭警逮捕</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2Faa45fe935bb79a2fa2a3a93cb130f869.webp&q=75" alt="4州毒品问题严重 吉兰丹居首"></div><p align="center"><em>4州毒品问题严重 吉兰丹居首</em></p>
+
+標籤：毒品、警方、玻璃市
+
+
+---
+### 今起开放农历新年购物券申请 王诗棋：直至额满为止
+
+*2026-12-14 11:36｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F0bb7ca327893e959ec2246b2bc55f5df.jpg&q=75" alt="今起开放农历新年购物券申请 王诗棋：直至额满为止"></div><p align="center"><em>今起开放农历新年购物券申请 王诗棋：直至额满为止</em></p>
+
+（莎阿南14日讯）随着农历新年即将来临，史里肯邦安区州议员王诗棋服务中心已于今日起，正式开放申请2027年农历新年购物券，直至额满为止。
+
+王诗棋日前透过脸书发文指出，这项购物券旨在减轻雪兰莪州人民的佳节开销负担，并从即日起开放申请至额满为止。
+
+她表示，申请者需准备的文件，包括夫妻双方身份证副本、家庭收入证明（月入少于3000令吉）、离婚证书或死亡证书副本（如有）。
+
+她提醒， 雪州乐龄亲善基金 （SMUE）及雪州快乐补助金（BINGKAS）受惠者，不可申请这项援助计划，且每户家庭只限申请一份购物券。
+
+”名额有限，先到先得！请大家帮忙把好消息分享出去，让有需要的街坊邻居都能受惠。“
+
+今年，雪州政府拨款1848万令吉推行佳节购物券 ，比去年增加200万令吉，让9万2400名受惠者为开斋节、农历新年及屠妖节做好准备。
+
+此外，雪州政府也推出国家英雄日购物券（Baucar Jom Shopping Hari Pahlawan Negara），每名退伍军人可获得200令吉援助，惠及8317名退伍军人，总拨款达170万令吉。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F1956564fe698785f63be159cd75c3868.jpg&q=75" alt="巴巴莱都盼明年州预算案 增加Blueprint及Jom Shopping拨款"></div><p align="center"><em>巴巴莱都盼明年州预算案 增加Blueprint及Jom Shopping拨款</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F5e0b2e041ddd8c49b408ba7d815b4e91.jpg&q=75" alt="丹绒士拔44名退役军人 获200令吉佳节购物券"></div><p align="center"><em>丹绒士拔44名退役军人 获200令吉佳节购物券</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F900772df6ed3c604c1e18287177813eb.jpg&q=75" alt="雪州“英雄日佳节购物券”今起发放 助退休军人警员减轻负担"></div><p align="center"><em>雪州“英雄日佳节购物券”今起发放 助退休军人警员减轻负担</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2F23a72a74819b631d6b7e164023cb2f4a.jpg&q=75" alt="雪大臣颁佳节购物券予后勤人员 助减轻佳节开销"></div><p align="center"><em>雪大臣颁佳节购物券予后勤人员 助减轻佳节开销</em></p>
+
+標籤：佳节购物券、王诗棋、开放申请
+
+
+---
+### 柔彭登料续迎雷雨至本周五
+
+*2026-12-14 11:34｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F9ce14779c0e1a36a8eefc170e79bae27.png&q=75" alt="柔彭登料续迎雷雨至本周五"></div><p align="center"><em>柔彭登料续迎雷雨至本周五</em></p>
+
+（莎阿南14日讯）马来西亚气象局预测，柔佛、彭亨和登嘉楼等州属，将持续出现强降雨和雷暴，直至本月18日。
+
+大马气象局总监莫哈末希山指出，根据最新天气预报模式的分析显示，半岛东部出现风力汇聚现象。
+
+他今日发文告表示，基于上述情况，预计也将出现雷暴、豪雨和强风，且主要发生于半岛西部的傍晚和入夜初期。
+
+有鉴于此，当局促请公众时刻查阅和官方社交媒体，并下载 myCuaca应用程序，以获取最新且准确的天气资讯。
+
+此前，气象局已针对雪兰莪两个县区，即沙白安南和瓜雪和数个州属的局部地区，发布雷暴、大雨和强风警报，直至今晚9时。
+
+雪州及巴生谷雨势持续 气象局提醒慎防闪电水灾
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F40ed52e31ff8bf3775b99f4435d8b038.png&q=75" alt="雪州及巴生谷雨势持续 气象局提醒慎防闪电水灾"></div>
+
+雷暴袭击雪布东马多区至5pm 风险区注意水位
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F45ea27967027c454bea7cca7b13af8c4.png&q=75" alt="雷暴袭击雪布东马多区至5pm 风险区注意水位"></div>
+
+气象局发天气警报 5州属部分地区雷暴豪雨至中午
+
+雷雨持续至夜晚 雪隆与多州续有雨至9pm
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F01396a5312e4d2a344fa7774ed725a48.png&q=75" alt="雷雨持续至夜晚 雪隆与多州续有雨至9pm"></div>
+
+標籤：雷暴、气象局、天气预测
+
+
+---
+### 【东盟大学运动会】我国男女泳将刷新记录 各摘一银一金
+
+*2026-12-14 11:33｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe39aa35ee2455c0a8b998b1a54d53d9e.jpg&q=75" alt="【东盟大学运动会】我国男女泳将刷新记录 各摘一银一金"></div><p align="center"><em>【东盟大学运动会】我国男女泳将刷新记录 各摘一银一金</em></p>
+
+（莎阿南14日讯）我国泳将张昕琳今日在2026年东盟大学运动会（AUG）女子50米仰泳项目中，刷新全国纪录，而其队友邱浩延则在男子400米自由泳项目中，缔造新的赛会纪录。
+
+这场赛事于今日在莎阿南的雪兰莪州水上运动中心举办，庄欣琳以29秒22的成绩夺得银牌，同时刷新她于2024年，在新加坡创下的29秒32全国纪录。
+
+她今日向马新社表示：“我感到非常高兴，因为我已经很久没有刷新个人最佳成绩了。时隔两年，我今天终于做到了，同时也刷新全国纪录。”
+
+不过，这项成绩却未能让她摘下金牌，印尼选手弗莱琳（Flairene Candrea）以29秒09的成绩夺冠，而泰国选手布南帕特（Boonamphat Saovanee）则以29秒30的成绩，夺下铜牌。
+
+另一方面，24岁的邱浩延在男子400米自由泳项目中，展现实力，以3分54秒45的成绩夺得金牌，同时打破我国选手沈威胜（译音）于2018年创下的3分55秒02赛会纪录。
+
+从第4泳道出发的邱浩延，最终力压越南选手陈俊英梅（Tran Tuan Anh Mai）夺冠，后者以4分03秒69的成绩摘银，泰国选手拉塔威（Thammananthachote Ratthawit）则以4分05秒75的成绩，获得铜牌。
+
+他表示，参加亚运会并重新投入400米自由泳项目，并非易事。
+
+“我在亚运会的表现也不太理想，但今天的成绩至少比当时稍微好一些。”
+
+不过，邱浩延今日未能实现争夺双金的愿望，皆因他在男子4×100米自由泳接力项目中，仅能收获银牌。
+
+由林殷全、陈凯信、张峻哲及邱浩延组成的马来西亚队，以3分24秒84的成绩摘银，未能超越以3分22秒18夺金的印尼队。
+
+新加坡队则以3分26秒47的成绩，摘下铜牌。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fba520bf7c635f79f8febbf6127125de0.png&q=75" alt="扎希：东盟海合会可深化能源合作"></div><p align="center"><em>扎希：东盟海合会可深化能源合作</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F5985dd7005975dfa28575cc97b54983a.jpg&q=75" alt="中总积极走访东盟国家 深化区域经贸合作拓商机"></div><p align="center"><em>中总积极走访东盟国家 深化区域经贸合作拓商机</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2Fc197f60de9f2d3f405684134804d6593.jpg&q=75" alt="打造更强大中产阶级增购买力 刘镇东：减少对美国市场依赖"></div><p align="center"><em>打造更强大中产阶级增购买力 刘镇东：减少对美国市场依赖</em></p>
+
+標籤：东盟、运动会、泳将
+
+
+---
+### 安华：基设老化用水需求增加 促联邦各州携手加强水务管理
+
+*2026-12-14 11:22｜马新社*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe959292c0c0bad073587812d23c1836b.jpg&q=75" alt="安华：基设老化用水需求增加 促联邦各州携手加强水务管理"></div><p align="center"><em>安华：基设老化用水需求增加 促联邦各州携手加强水务管理</em></p>
+
+（吉隆坡14日讯）首相拿督斯里安华敦促联邦政府与州政府同心协力克服水务管理挑战，不受繁文缛节或管辖权限的限制，从而确保尽快解决融资和执行方面的问题。
+
+他今天在脸书专页发文指出，我国水务管理亟待解决的挑战包括基础设施老化、极端天气风险，以及数据中心等新兴领域用水需求与日俱增。
+
+安华也是财政部长，他说，上述课题是他今天主持国家水务理事会（MAN）第8次会议所讨论的事项之一。
+
+“我们也必须通过综合流域管理（IRBM），以及推动高用水需求领域采用替代水源，加强长期防范措施。”
+
+安华也强调，衡量成效的标准不应仅取决于拨款数额或计划数量，反之，人民从经济增长享有成果的同时，也有必要兼顾为了子孙后代着想而保护水资源的责任。
+
+专家：我国水资源未短缺 管理改革科技应用是关键
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F45c456cf126a5705ec86c3fa5e1bb08b.jpg&q=75" alt="专家：我国水资源未短缺 管理改革科技应用是关键"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Facf2c5486d64fa1cc78f4fcb89557c69.jpg&q=75" alt="安华：中央沙巴联合监督州内工程"></div><p align="center"><em>安华：中央沙巴联合监督州内工程</em></p>
+
+二管道项目损失减至30亿令吉 安华：50亿贷款改拨供水项目
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Fd1697a7f8781838c319847249d95e474.jpg&q=75" alt="二管道项目损失减至30亿令吉 安华：50亿贷款改拨供水项目"></div>
+
+安华悼念加拿大前总理马丁 缅怀挚友与坚守原则政治家
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F2c58bdb8632a9eb0f9776ba2dfed18e3.jpg&q=75" alt="安华悼念加拿大前总理马丁 缅怀挚友与坚守原则政治家"></div>
+
+標籤：安华、水务、水供
+
+
+---
 ### 华裔男子昨坠河失踪 今证实溺毙
 
 *2026-12-14 11:00｜雪兰莪媒体团队*
@@ -21,8 +197,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F4afead58785429d86219907bd6eb0315.jpg&q=75" alt="主持昏礼讲座后没回家 传教士疑失控坠河亡"></div>
 
 標籤：坠河、溺毙、消拯局、霹雳
-
-> 原文出處：[华裔男子昨坠河失踪 今证实溺毙](https://mediaselangor.com/zh/2026/12/412821)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -54,8 +228,6 @@
 
 標籤：马新社、监管理事会
 
-> 原文出處：[马新社监管理事会新主席拉惹阿末 今听取业务汇报](https://mediaselangor.com/zh/2026/12/412815)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 雷雨持续至入夜 雪2县料有雨至9pm
@@ -83,8 +255,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F0daa8290a091ccbc711eae13821563bf.png&q=75" alt="气象局发雷雨预告 雪州4县及多州有雷雨"></div><p align="center"><em>气象局发雷雨预告 雪州4县及多州有雷雨</em></p>
 
 標籤：雷雨、天气预报、气象局
-
-> 原文出處：[雷雨持续至入夜 雪2县料有雨至9pm](https://mediaselangor.com/zh/2026/12/412830)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -134,8 +304,6 @@
 
 標籤：抑郁症、革职、警员、上诉庭
 
-> 原文出處：[患抑郁症缺勤214天遭革职 上诉庭令恢复警员职位警阶](https://mediaselangor.com/zh/2026/12/412819)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 关税局11个月侦破6505宗走私案 起获逾27亿令吉物品
@@ -179,8 +347,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F8554de01ca4b5b36708a1b0377c884a5.webp&q=75" alt="修车厂藏805箱走私烟 警方“獠牙行动1”捕一人"></div><p align="center"><em>修车厂藏805箱走私烟 警方“獠牙行动1”捕一人</em></p>
 
 標籤：皇家关税局、走私、逃税、香烟、酒类
-
-> 原文出處：[关税局11个月侦破6505宗走私案 起获逾27亿令吉物品](https://mediaselangor.com/zh/2026/12/412817)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -228,8 +394,6 @@
 
 標籤：法米、通讯部、网络安全、保护儿童
 
-> 原文出處：[马新同意加强网络安全合作 保护儿童家庭免受威胁诈骗](https://mediaselangor.com/zh/2026/12/412812)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 解决轻快铁站到商业区断点 SS15增18电动滑板车停车点
@@ -276,8 +440,6 @@ SS15商业区将增设18个电动滑板车停车点，方便公共交通使用�
 
 標籤：电动滑板车、SS15、黄美诗
 
-> 原文出處：[解决轻快铁站到商业区断点 SS15增18电动滑板车停车点](https://mediaselangor.com/zh/2026/12/412810)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 手机存达伊沙宣传内容 餐厅职员改口认罪监3年
@@ -318,8 +480,6 @@ SS15商业区将增设18个电动滑板车停车点，方便公共交通使用�
 
 標籤：恐怖组织、监禁、餐厅
 
-> 原文出處：[手机存达伊沙宣传内容 餐厅职员改口认罪监3年](https://mediaselangor.com/zh/2026/12/412805)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 安华悼念加拿大前总理马丁 缅怀挚友与坚守原则政治家
@@ -358,8 +518,6 @@ SS15商业区将增设18个电动滑板车停车点，方便公共交通使用�
 
 標籤：安华、加拿大、保罗马丁
 
-> 原文出處：[安华悼念加拿大前总理马丁 缅怀挚友与坚守原则政治家](https://mediaselangor.com/zh/2026/12/412803)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 雪兰莪及多州料雷雨强风 警报生效至傍晚6时
@@ -395,8 +553,6 @@ SS15商业区将增设18个电动滑板车停车点，方便公共交通使用�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2Fb9dfb3c325219d029e0048c6b3d9469d.jpg&q=75" alt="雪森甲柔多个地区 及布城料有雷雨至12pm"></div>
 
 標籤：雷暴雨、强风、气象局
-
-> 原文出處：[雪兰莪及多州料雷雨强风 警报生效至傍晚6时](https://mediaselangor.com/zh/2026/12/412802)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -448,8 +604,6 @@ SS15商业区将增设18个电动滑板车停车点，方便公共交通使用�
 
 標籤：诈骗、警方、网络诈骗
 
-> 原文出處：[雪州警方捣破6诈骗集团 逮捕38人起获逾17万财物](https://mediaselangor.com/zh/2026/12/412794)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 实达阿南山坡土崩区已铺设帆布 防范二次坍塌
@@ -491,8 +645,6 @@ SS15商业区将增设18个电动滑板车停车点，方便公共交通使用�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fe641c80815288b67aa8cd59770b0bac9.jpg&q=75" alt="乌雪市议会数字技术试点见效 万挠克南嘉公寓土崩问题解决"></div>
 
 標籤：土崩、MBSA、实达阿南
-
-> 原文出處：[实达阿南山坡土崩区已铺设帆布 防范二次坍塌](https://mediaselangor.com/zh/2026/12/412790)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -548,8 +700,6 @@ MHO的律师诺法兹林（Nur Fazrin Ahmad）指出，警方已针对受害者�
 
 標籤：投资、榴梿、咖啡
 
-> 原文出處：[46投资者陷高回酬投资计划 损失约1200万令吉](https://mediaselangor.com/zh/2026/12/412792)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 斯里曼丹金店黄金投资案 雪州警方证实接获4宗报案
@@ -591,8 +741,6 @@ MHO的律师诺法兹林（Nur Fazrin Ahmad）指出，警方已针对受害者�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F8554de01ca4b5b36708a1b0377c884a5.webp&q=75" alt="女子商场内骚扰孩童 警方证实接2起报案"></div><p align="center"><em>女子商场内骚扰孩童 警方证实接2起报案</em></p>
 
 標籤：斯里曼丹金店、黄金投资计划、报案
-
-> 原文出處：[斯里曼丹金店黄金投资案 雪州警方证实接获4宗报案](https://mediaselangor.com/zh/2026/12/412786)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -636,8 +784,6 @@ MHO的律师诺法兹林（Nur Fazrin Ahmad）指出，警方已针对受害者�
 
 標籤：雪州精明巴士、TBG、黄思汉、轻快铁站、鹅唛
 
-> 原文出處：[雪州精明巴士接驳TBG与LRT 黄思汉：鼓励民众乘搭](https://mediaselangor.com/zh/2026/12/412780)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 所有领袖须申报财产确保廉正 安华：政治地位不能谋取私利
@@ -675,8 +821,6 @@ MHO的律师诺法兹林（Nur Fazrin Ahmad）指出，警方已针对受害者�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F32175c8b6d92c6baff78f896c14eab19.jpg&q=75" alt="扩大柴油补贴至慈善宗教组织 安华：执法津贴增至300令吉"></div><p align="center"><em>扩大柴油补贴至慈善宗教组织 安华：执法津贴增至300令吉</em></p>
 
 標籤：安华、申报财产、政府首脑
-
-> 原文出處：[所有领袖须申报财产确保廉正 安华：政治地位不能谋取私利](https://mediaselangor.com/zh/2026/12/412771)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -718,48 +862,6 @@ MHO的律师诺法兹林（Nur Fazrin Ahmad）指出，警方已针对受害者�
 
 標籤：陆路交通局、执法人员
 
-> 原文出處：[逾4000陆交局执法人员 明年起津贴调高至300令吉](https://mediaselangor.com/zh/2026/12/412770)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 雪州罪案指数同比降23% 总警长：警民合作奏效
-
-*2026-12-14 06:56｜雪兰莪媒体团队*
-
-雪州今年罪案指数较去年同期下降23%，提控率达71%，财物及暴力罪案分别减24%与22%。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2Ff039ccb7cbd5ff3553cebc636b707b44.jpg&q=75" alt="雪州罪案指数同比降23% 总警长：警民合作奏效"></div><p align="center"><em>雪州罪案指数同比降23% 总警长：警民合作奏效</em></p>
-
-（莎阿南14日讯）雪兰莪今年1月1日至12月14日的罪案指数较去年同期下降23%，警方提控率则达71%。
-
-据《阳光日报》报道，雪州总警长拿督沙兹里指出，财物罪案减少24%，暴力罪案则下降22%，州内所有警区同期的罪案指数也均录得下降。
-
-他今日在雪州警察总部举行的新闻发布会上表示，这项成果归功于警方与社区、民众、非政府组织及各方的紧密合作。
-
-他指出，警方根据公众提供的情报制定并落实行动规划，配合有效管理及媒体伙伴的协助，共同促成罪案率下滑。
-
-他补充，今年刑事案件的提控率达到71%，雪州各警区的提控率也全部超过70%。
-
-捕近9.7万涉罪外籍人士 总警长：警方誓严厉执法
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2Fa2b23c51875332bc21f2255794a7cc08.jpg&q=75" alt="捕近9.7万涉罪外籍人士 总警长：警方誓严厉执法"></div>
-
-警方加强屠妖节防罪案巡逻 调动6395警力及3466车辆
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F1943008e8a50b32778caea71522e3dff.jpg&q=75" alt="警方加强屠妖节防罪案巡逻 调动6395警力及3466车辆"></div>
-
-加影精明城市指挥中心（三）：“天眼”不只防灾 CCTV也助警方追凶
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2Fdeae330d38ef6a0990d37ec4fda1a2ad.jpg&q=75" alt="加影精明城市指挥中心（三）：“天眼”不只防灾 CCTV也助警方追凶"></div>
-
-国内罗兴亚人犯罪率仅0.02% 警总长：网诈金额翻倍近30亿
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2Fd4efd5392437d4f841941f7e1b9fede6.png&q=75" alt="国内罗兴亚人犯罪率仅0.02% 警总长：网诈金额翻倍近30亿"></div>
-
-標籤：罪案、雪兰莪、警民合作
-
-> 原文出處：[雪州罪案指数同比降23% 总警长：警民合作奏效](https://mediaselangor.com/zh/2026/12/412767)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 用户反映Meta旗下平台故障 WhatsApp脸书IG受影响
@@ -791,8 +893,6 @@ META青少年保护措施限于美国 张念群冀安全功能推广至全球
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F89776d1d0638da88c58d0ced7852705b.jpg&q=75" alt="META青少年保护措施限于美国 张念群冀安全功能推广至全球"></div>
 
 標籤：Meta、社交媒体、WhatsApp
-
-> 原文出處：[用户反映Meta旗下平台故障 WhatsApp脸书IG受影响](https://mediaselangor.com/zh/2026/12/412768)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -835,8 +935,6 @@ P维蒂雅说，诺沙扎里也须照顾71岁、患有瘫痪及高血压的父�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F2c8883a7bfa018e2390a358acb753578.jpg&q=75" alt="雪州警方捣破6诈骗集团 逮捕38人起获逾17万财物"></div><p align="center"><em>雪州警方捣破6诈骗集团 逮捕38人起获逾17万财物</em></p>
 
 標籤：诈骗、面控、勋衔、不认罪
-
-> 原文出處：[涉以雪州勋衔诈40万 4男被控否认有罪](https://mediaselangor.com/zh/2026/12/412754)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -882,167 +980,43 @@ P维蒂雅说，诺沙扎里也须照顾71岁、患有瘫痪及高血压的父�
 
 標籤：经济部长、阿克马、ECRL、中小企业
 
-> 原文出處：[东铁扩大丹州中小企业商机 阿克马：减少依赖当地市场](https://mediaselangor.com/zh/2026/12/412748)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
-### 涉助外籍人士非法入境 AKPS官员与航司职员被控
+### 雪州罪案指数同比降23% 总警长：警民合作奏效
 
-*2026-12-14 05:58｜雪兰莪媒体团队*
+*2026-12-14 06:56｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F8b8fff99490a92dbd28478ea3766c427.webp&q=75" alt="涉助外籍人士非法入境 AKPS官员与航司职员被控"></div><p align="center"><em>涉助外籍人士非法入境 AKPS官员与航司职员被控</em></p>
+雪州今年罪案指数较去年同期下降23%，提控率达71%，财物及暴力罪案分别减24%与22%。
 
-（莎阿南14日讯）一名马来西亚边境管制及保护机构（AKPS）官员及一名航空公司职员，因涉嫌于上月通过吉隆坡国际机场（KLIA）走私两名外籍人士入境，今日在巴生地庭面控。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2Ff039ccb7cbd5ff3553cebc636b707b44.jpg&q=75" alt="雪州罪案指数同比降23% 总警长：警民合作奏效"></div><p align="center"><em>雪州罪案指数同比降23% 总警长：警民合作奏效</em></p>
 
-根据《每日新闻》报道，40岁的阿里夫丁助理警监在法官雅丝敏阿都拉萨宣读控状后，点头表示明白，但由于案件属于高庭审理权限，法庭没有记录其认罪答辩。
+（莎阿南14日讯）雪兰莪今年1月1日至12月14日的罪案指数较去年同期下降23%，警方提控率则达71%。
 
-控状指出，身为公务员的阿里夫丁涉嫌于11月16日晚上11时30分，在吉隆坡国际机场第二航站楼国际抵达大厅的A2移民柜台（亚太经合组织／外交通道），协助一名38岁的越南女子非法入境。
+据《阳光日报》报道，雪州总警长拿督沙兹里指出，财物罪案减少24%，暴力罪案则下降22%，州内所有警区同期的罪案指数也均录得下降。
 
-他被控抵触2007年反人口贩卖及反走私移民法令（ATIPSOM）第26B（d）条文。一旦罪成，可被判终身监禁，或不少于5年监禁及鞭笞。
+他今日在雪州警察总部举行的新闻发布会上表示，这项成果归功于警方与社区、民众、非政府组织及各方的紧密合作。
 
-另一宗案件中，36岁的航空公司职员莫哈末阿玛，则被控与一名仍在逃人士共同意图，于11月18日晚上10时10分，在吉隆坡国际机场第一航站楼一号管制站，走私一名31岁的孟加拉男子入境。
+他指出，警方根据公众提供的情报制定并落实行动规划，配合有效管理及媒体伙伴的协助，共同促成罪案率下滑。
 
-他面对反人口贩卖及反走私移民法令第26A条文，并援引刑事法典第34条文提控。一旦罪成，最高可被判监禁20年及罚款。
+他补充，今年刑事案件的提控率达到71%，雪州各警区的提控率也全部超过70%。
 
-副检察司努丽雅及诺希达雅建议法庭不准两名被告保释，理由是相关罪名属于不可保释的罪行。
+捕近9.7万涉罪外籍人士 总警长：警方誓严厉执法
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2Fca482615551e57c582eebcd74a9ad8e0.jpg&q=75" alt="执法冲突中涉嫌致伤两警员 苏海里料明日面控"></div><p align="center"><em>执法冲突中涉嫌致伤两警员 苏海里料明日面控</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2Fa2b23c51875332bc21f2255794a7cc08.jpg&q=75" alt="捕近9.7万涉罪外籍人士 总警长：警方誓严厉执法"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F02%2Faeb9824f3cfa0033fb48356fe6ff2581.png&q=75" alt="传AKPS总监苏海里 调回警队服务"></div><p align="center"><em>传AKPS总监苏海里 调回警队服务</em></p>
+警方加强屠妖节防罪案巡逻 调动6395警力及3466车辆
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F02%2F5fb9f2f63745536c80183fb5f345c889.jpg&q=75" alt="首10月起获物品总值3.2亿令吉 边管机构执法成果按年增逾4倍"></div><p align="center"><em>首10月起获物品总值3.2亿令吉 边管机构执法成果按年增逾4倍</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F1943008e8a50b32778caea71522e3dff.jpg&q=75" alt="警方加强屠妖节防罪案巡逻 调动6395警力及3466车辆"></div>
 
-標籤：AKPS、被控、外籍人士、KLIA
+加影精明城市指挥中心（三）：“天眼”不只防灾 CCTV也助警方追凶
 
-> 原文出處：[涉助外籍人士非法入境 AKPS官员与航司职员被控](https://mediaselangor.com/zh/2026/12/412749)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2Fdeae330d38ef6a0990d37ec4fda1a2ad.jpg&q=75" alt="加影精明城市指挥中心（三）：“天眼”不只防灾 CCTV也助警方追凶"></div>
 
+国内罗兴亚人犯罪率仅0.02% 警总长：网诈金额翻倍近30亿
 
----
-### 塞梅鲁火山今喷发4次 火山灰喷至1300公尺
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2Fd4efd5392437d4f841941f7e1b9fede6.png&q=75" alt="国内罗兴亚人犯罪率仅0.02% 警总长：网诈金额翻倍近30亿"></div>
 
-*2026-12-14 05:51｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fc991c1a4230c7929434b5cb11f6d6c1e.webp&q=75" alt="塞梅鲁火山今喷发4次 火山灰喷至1300公尺"></div><p align="center"><em>塞梅鲁火山今喷发4次 火山灰喷至1300公尺</em></p>
-
-（雅加达14日讯）印尼东爪哇省的 塞梅鲁火山 （Gunung Semeru），自今日凌晨至少喷发4次，火山灰喷至高出山顶1300公尺，目前当局仍维持第二高的警戒级别。
-
-火山与地质灾害防治中心（PVMBG） 指出，该火山于当地时间凌晨12时44分至6时07分之间喷发，其中，第3次喷发于清晨5时07分发生，持续至少133秒，并喷出最高的火山灰柱。
-
-该中心透过官网发布报告表示，根据观察，白色至灰色、密度中等的火山灰柱，朝南方飘移。
-
-”首3次喷发产生的火山灰，均朝南方飘移，而第4次喷发则喷出浓密火山灰，朝西北方向扩散。”
-
-据悉，塞梅鲁火山海拔3676米，位于卢马姜县（Lumajang）与玛琅县（Malang）交界处，是爪哇岛最高的山峰。
-
-鉴于塞梅鲁火山的警戒级别维持在第三级，该中心劝请民众勿在距离火山山顶半径5公里范围内，以及山顶东南方向13公里范围内的贝苏克科博坎河（Sungai Besuk Kobokan）沿岸，进行任何活动。
-
-同时，针对13公里禁区以外的区域，当局也劝请民众与河岸保持至少500米距离，皆因火山碎屑流可能会从山顶，向外延伸最远达17公里。
-
-当局提醒民众，须警惕河流及山谷沿线可能出现的熔岩及火山泥流。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F627eb1965887e8680da6086eac4272c8.png&q=75" alt="马驻雅加达大使馆 促准备赴印公民查航班状态"></div><p align="center"><em>马驻雅加达大使馆 促准备赴印公民查航班状态</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F1d609a7c26a28590299c0f0c0d1dcbc7.jpg&q=75" alt="印尼火山灰飘向我国？ 气象局驳斥：勿散播错误消息"></div><p align="center"><em>印尼火山灰飘向我国？ 气象局驳斥：勿散播错误消息</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fb96e56af3ea2a52f7c3f6bf71542e7e0.jpg&q=75" alt="亚航恢复雅加达航线 马航剩5航班仍取消"></div><p align="center"><em>亚航恢复雅加达航线 马航剩5航班仍取消</em></p>
-
-標籤：火山喷发、印尼、塞梅鲁火山
-
-> 原文出處：[塞梅鲁火山今喷发4次 火山灰喷至1300公尺](https://mediaselangor.com/zh/2026/12/412745)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 涉嫌在云顶谋杀本地老翁 2外籍男今面控谋杀罪
-
-*2026-12-14 05:39｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F70943b51e517f0830d7afb1ad4e57111.jpg&q=75" alt="涉嫌在云顶谋杀本地老翁 2外籍男今面控谋杀罪"></div><p align="center"><em>涉嫌在云顶谋杀本地老翁 2外籍男今面控谋杀罪</em></p>
-
-（文冬14日讯）一名阿尔及利亚籍男子及一名黎巴嫩籍男子，涉嫌于11月29日在云顶高原谋杀一名60岁本地男子，今日在文冬推事庭面控谋杀罪。
-
-马新社报道，由于分别31岁及27岁的两名被告，均不谙马来语或英语，因此法庭未向他们宣读控状。
-
-副检察司西蒂纳必拉向法庭申请择定新的过堂日期，并要求禁止让两名被告保释。
-
-推事莫哈末艾曼随后择定案件于12月29日过堂，以便安排阿拉伯语翻译员出庭，同时谕令两名被告不得保释。
-
-两名男子均面对刑事法典第302条文（谋杀）下的控罪。一旦罪成，可被判处死刑；若未被判处死刑，则可被判监禁30至40年，以及鞭笞不少于12下。
-
-文冬代警区主任阿兹米副警监于12月1日发文告指出，警方于11月29日上午8时13分，在云顶高原一家酒店客房的浴室内，发现一具疑遭谋杀的本地男子遗体。
-
-他表示，酒店管理层是在接获水管漏水的投诉后，发现死者遗体，经调查发现，死者身上有多处伤痕而涉及刑事罪。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2F6c386b7355ed41e22c79636d0ea71d96.webp&q=75" alt="涉嫌谋杀印尼男子 2好友今面控"></div><p align="center"><em>涉嫌谋杀印尼男子 2好友今面控</em></p>
-
-【永平中四女生毙命】同班男学生被控谋杀 不准保释
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2Fdc02ded9fab169387adc8d2ed1436e01.jpg&q=75" alt="【永平中四女生毙命】同班男学生被控谋杀 不准保释"></div>
-
-【永平中四女生毙命】16岁同班男同学今被控谋杀
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2Fa164950c8c62e2de996c97e9cbbfb316.jpg&q=75" alt="【永平中四女生毙命】16岁同班男同学今被控谋杀"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F94927b5d02fe5fc83d12b3a40457e0cc.jpg&q=75" alt="失踪华商变浮尸案 4被告今被控谋杀罪"></div><p align="center"><em>失踪华商变浮尸案 4被告今被控谋杀罪</em></p>
-
-標籤：谋杀罪、外籍男子、面控、云顶高原
-
-> 原文出處：[涉嫌在云顶谋杀本地老翁 2外籍男今面控谋杀罪](https://mediaselangor.com/zh/2026/12/412743)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 卫生部：放眼医疗机构数码化 提前5年达标
-
-*2026-12-14 04:58｜马新社*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F1bb1bd14c389fbb82e43aa5c3a553102.jpg&q=75" alt="卫生部：放眼医疗机构数码化 提前5年达标"></div><p align="center"><em>卫生部：放眼医疗机构数码化 提前5年达标</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F5a2cd46c33a26f631cc27660d92956b6.webp&q=75" alt="卫生部：放眼医疗机构数码化 提前5年达标"></div>
-
-（布城14日讯）卫生部放眼所有初级医疗与牙科诊所，以及医院分别在2028年和2030年之前全面数码化，比在《卫生白皮书》所作出的承诺提前5年实现。
-
-卫生部长拿督斯里祖基菲里阿末博士说，卫生部将强化大马电子健康记录（MyEHR）及大马数码健康认证网络（MDHCN），以支持这项举措，从而实现政府和私人医疗机构之间无缝及安全分享病患健康记录。
-
-他说：“今天，我们通过两项全国性的突破性举措一劳永逸地消除该隔阂，其中一个是MyEHR，它将通过一个整合的电子健康记录系统，连接政府医疗机构。
-
-“至于MDHCN，则将让病患能在政府和私人医疗服务提供者之间，安全地分享本身的健康记录。”
-
-他今天推介“推进一人一健康记录”（Advancing 1 Person, 1 Record）倡议，在致词时这么说。
-
-祖基菲里说，这两项举措旨在解决医疗体系长期以来缺乏整合的问题，病患在不同医疗机构求诊时，经常必须重复提供病史及接受相同的检查。
-
-他指出，34个医疗保健平台包括MySejahtera、药剂服务、化验室及血库，如今已通过MyEHR相互连接，无需大规模更换医院现有的系统。
-
-他说：“通过MDHCN，人民可前往任何参与此计划的诊所，出示手机上安全且设有时限的二维码，并让医生在数秒内查阅重要健康资料摘要。
-
-“这将使人民无需重复接受检查，同时仍可完全掌控本身的资料。”
-
-他提到，私人界也积极响应，目前已有超过3000间私人家庭诊所及8家大型医院集团加入。
-
-“事实上，我们甚至已在国外验证这突破性成果。在去年朝圣季节期间，沙地阿拉伯的医院能安全地读取超过3万4000名大马朝觐者的健康记录，为跨境医疗服务建立新标杆。
-
-“在国内，‘一人一健康记录’已在数百万大马人民的掌中逐步成为现实。如今，人民已可直接通过MySejahtera查阅本身的疫苗接种、处方、免疫接种、牙科、健康筛查及初级医疗记录。”
-
-祖基菲里说，卫生部正与通讯及多媒体委员会，放眼在2028年之前把让2488家初级医疗诊所接入网络。
-
-他指出，医疗及牙科诊所采用电子病历（EMR）的规模也已扩大至4倍以上，其中玻璃市和纳闽的初级医疗服务已全面数码化。
-
-“这些改进也进一步提升服务传递，如今向数码诊所求诊的病患中，87%能在60分钟内见到医生，超过60%病患则能在30分钟内获得医疗服务。”
-
-祖基菲里提到，更广泛的数码化议程也将加强精准执行公共卫生工作，让卫生部可从应对疾病转向鉴定新出现的健康风险，并对最有需要的社区采取介入措施。
-
-他解释，卫生部无需再根据上个月的报告作出应对，而是能近乎实时地鉴定新出现的疾病集群及医院运作瓶颈，并在危机爆发之前，精准地为有需要的社区调派医生、安排病床及提供预防性医疗服务。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F6b465a60bfa8e4f8f3c768a6d3a086c9.jpg&q=75" alt="保证全国医疗机构不关闭 卫长驳斥昔加末医院关闭传言"></div><p align="center"><em>保证全国医疗机构不关闭 卫长驳斥昔加末医院关闭传言</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F11%2Fb86b3271d8f22c71a372e2e68efa345b.png&q=75" alt="49医疗机构受水灾影响 卫长：19家暂关闭并转移运作"></div><p align="center"><em>49医疗机构受水灾影响 卫长：19家暂关闭并转移运作</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F03%2Faa5281a6f3f7e84224f60bae35cd9ef3.jpg&q=75" alt="雪州高教机构59人染风疹 卫长：线上教学延至明年1月13日"></div><p align="center"><em>雪州高教机构59人染风疹 卫长：线上教学延至明年1月13日</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F1e73aa6643d649baa9a77b549ba72369.jpg&q=75" alt="大马迄今仅发现1宗Perijove冠病例 祖基菲里：暂无证据显示更具危险性"></div><p align="center"><em>大马迄今仅发现1宗Perijove冠病例 祖基菲里：暂无证据显示更具危险性</em></p>
-
-標籤：卫生部、数码化、医疗机构
-
-> 原文出處：[卫生部：放眼医疗机构数码化 提前5年达标](https://mediaselangor.com/zh/2026/12/412734)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
+標籤：罪案、雪兰莪、警民合作
 
 
 ---
@@ -1087,8 +1061,6 @@ P维蒂雅说，诺沙扎里也须照顾71岁、患有瘫痪及高血压的父�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F2d9617007a3b964d671994d56b16d118.jpg&q=75" alt="梳邦再也市政厅启用i-Sekat系统 拖欠税务和费用将受限申请执照"></div><p align="center"><em>梳邦再也市政厅启用i-Sekat系统 拖欠税务和费用将受限申请执照</em></p>
 
 標籤：梳邦再也市政厅（MBSJ）、黄美诗、SS15、轻快铁站
-
-> 原文出處：[20万提升SS15行人道竣工 黄美诗：完善首末一公里衔接](https://mediaselangor.com/zh/2026/12/412756)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1136,8 +1108,6 @@ P维蒂雅说，诺沙扎里也须照顾71岁、患有瘫痪及高血压的父�
 
 標籤：滞洪池、圣淘沙、MBDK、闪电水灾
 
-> 原文出處：[圣淘沙千禧花园将建干式滞洪池 保休闲空间·降水灾风险](https://mediaselangor.com/zh/2026/12/412742)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 拆11座非法桥梁·筑高6合法桥梁 各机构致力解武吉拉惹镇水患
@@ -1184,8 +1154,6 @@ P维蒂雅说，诺沙扎里也须照顾71岁、患有瘫痪及高血压的父�
 
 標籤：武吉拉惹镇、闪电水灾、桥梁、柯鹏飞、JPS
 
-> 原文出處：[拆11座非法桥梁·筑高6合法桥梁 各机构致力解武吉拉惹镇水患](https://mediaselangor.com/zh/2026/12/412739)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 配合WCE工程施工 巴生沙白安南路左侧车道关闭至下周
@@ -1225,8 +1193,6 @@ WCE改善雪北交通连接 丹绒加弄至巴生车程料缩短近半
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F09a3fcd2d50dae1b1316d2bb20965e31.jpg&q=75" alt="配合西海岸大道衔接工程 巴生沙白安南路左车道关9天"></div>
 
 標籤：WCE、封路、西海岸大道
-
-> 原文出處：[配合WCE工程施工 巴生沙白安南路左侧车道关闭至下周](https://mediaselangor.com/zh/2026/12/412741)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1273,8 +1239,6 @@ LIMAS彻查巴生武吉古布路百年旧墓地疑遭侵占安葬外籍人士一
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F234498c5f7c51d180ba3ae317df310d9.jpg&q=75" alt="“柔州神庙限高十年不闻不问” 林耀明质疑马华政治表演"></div><p align="center"><em>“柔州神庙限高十年不闻不问” 林耀明质疑马华政治表演</em></p>
 
 標籤：LIMAS、黄思汉、墓地、外籍人士
-
-> 原文出處：[巴生百年旧墓地疑遭侵占 黄思汉：LIMAS将展开核查](https://mediaselangor.com/zh/2026/12/412729)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1340,8 +1304,6 @@ TAPAUasia创意总监兼TAPAUfest活动总监阿末法里斯指出，在雪州�
 
 標籤：TAPAUfest、乌鲁冷岳、艺术节
 
-> 原文出處：[森林河畔间感受音乐艺术 TAPAUfest逾2000人到场](https://mediaselangor.com/zh/2026/12/412710)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 班登英达电竞赛吸引350人 明年拟扩展至跨州联赛
@@ -1382,8 +1344,6 @@ TAPAUasia创意总监兼TAPAUfest活动总监阿末法里斯指出，在雪州�
 
 標籤：依兹汉、班登英达、电竞赛
 
-> 原文出處：[班登英达电竞赛吸引350人 明年拟扩展至跨州联赛](https://mediaselangor.com/zh/2026/12/412689)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 黄思汉跟进公主城防洪进展 确保排水系统运作正常
@@ -1422,8 +1382,6 @@ TAPAUasia创意总监兼TAPAUfest活动总监阿末法里斯指出，在雪州�
 
 標籤：蒲种公主城、黄思汉、排水系统
 
-> 原文出處：[黄思汉跟进公主城防洪进展 确保排水系统运作正常](https://mediaselangor.com/zh/2026/12/412685)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 雪州拨1300万提升莎阿南两蓄水池 依兹汉：降低武吉拉惹水灾风险
@@ -1460,8 +1418,6 @@ TAPAUasia创意总监兼TAPAUfest活动总监阿末法里斯指出，在雪州�
 
 標籤：雪州政府、莎阿南、蓄水池、提升、依兹汉
 
-> 原文出處：[雪州拨1300万提升莎阿南两蓄水池 依兹汉：降低武吉拉惹水灾风险](https://mediaselangor.com/zh/2026/12/412682)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 沙叻市集回收116.61公斤食物 转赠有需要群体减少浪费
@@ -1495,8 +1451,6 @@ TAPAUasia创意总监兼TAPAUfest活动总监阿末法里斯指出，在雪州�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F04%2Fea388eca660a2262210571d7e4a1368d.jpg&q=75" alt="【雪州议会】SELCAT将查4县防洪工程 刘永山：检视拨款及进展"></div><p align="center"><em>【雪州议会】SELCAT将查4县防洪工程 刘永山：检视拨款及进展</em></p>
 
 標籤：雪邦、沙叻市集、回收计划
-
-> 原文出處：[沙叻市集回收116.61公斤食物 转赠有需要群体减少浪费](https://mediaselangor.com/zh/2026/12/412679)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1546,8 +1500,6 @@ TAPAUasia创意总监兼TAPAUfest活动总监阿末法里斯指出，在雪州�
 
 標籤：哥打哥文宁湖滨公园、步道、湿滑、提升、黄智荣
 
-> 原文出處：[耗资20万提升湖滨公园步道 莎阿南市议员：施工路段暂时关闭](https://mediaselangor.com/zh/2026/12/412634)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 益山慈悯市集今早来到 莲花苑、双溪侨华、乌鲁安南及史里肯邦安
@@ -1588,8 +1540,6 @@ TAPAUasia创意总监兼TAPAUfest活动总监阿末法里斯指出，在雪州�
 
 標籤：益山慈悯市集
 
-> 原文出處：[益山慈悯市集今早来到 莲花苑、双溪侨华、乌鲁安南及史里肯邦安](https://mediaselangor.com/zh/2026/12/412568)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 锡米山新村更换老旧水管 王俊伟：5公里工程完成37%
@@ -1625,8 +1575,6 @@ Siti Rohaizah Zainal
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fa0755125212de64d4a94b90b595b83f9.jpg&q=75" alt="资讯传播快更须独立思考 王俊伟：年轻人应辨别真伪"></div>
 
 標籤：锡米山新村、水管更换、王俊伟
-
-> 原文出處：[锡米山新村更换老旧水管 王俊伟：5公里工程完成37%](https://mediaselangor.com/zh/2026/12/412637)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1667,54 +1615,6 @@ Siti Rohaizah Zainal
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F0b75c6e11a0adb22a3b76822f33c1667.jpg&q=75" alt="乌雪士拉央市会联手取缔非法垃圾 违例者接罚单及限14天整改"></div>
 
 標籤：MPS、非法摆摊、充公
-
-> 原文出處：[士拉央市会取缔非法摆摊 充公65件摊贩用具](https://mediaselangor.com/zh/2026/12/412633)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 雪州每周监督快速防洪工程 年底目标完成率近九成
-
-*2026-12-13 11:13｜Suhaila Shahrul Annuar*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2Fbbf340f347593612a82d23c794259d97.jpg&q=75" alt="雪州每周监督快速防洪工程 年底目标完成率近九成"></div><p align="center"><em>雪州每周监督快速防洪工程 年底目标完成率近九成</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F9346af75ec5b505007a09d3f37543cbf.jpg&q=75" alt="雪州每周监督快速防洪工程 年底目标完成率近九成"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2Fbc0814592da455f1a0ffdff66f747d0e.jpg&q=75" alt="雪州每周监督快速防洪工程 年底目标完成率近九成"></div>
-
-（安邦再也13日讯）雪兰莪州政府每周监督州内各项 “快速见效”（quick win）防洪工程 的进度，确保工程按计划推进，尤其是针对水灾频发的高风险地区。
-
-雪兰莪农业及基础设施行政议员拿督依兹汉指出，他也会亲自前往工程现场视察，并与相关机构跟进施工进度，及时解决工程面对的问题。
-
-他说，早前获批的“快速见效”防洪工程已有超过70%完成，州政府放眼在今年12月底前，将整体完成率提升至近90%，但不包括近期才获批的追加工程。
-
-“我每周都会监督防洪工程进度，确保各项工程持续推进。由于获批项目数量不少，部分工程进度有时较为缓慢，因此我们必须加强监督，尤其是快速及中期防洪措施。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F86d6b7d2c69aac41e671551941e4772c.jpg&q=75"></div>
-
-依兹汉强调，解决水患问题有赖各单位紧密合作，包括地方政府、水利灌溉局（JPS）、国能（TNB）及各公用事业服务供应商，因为水流管理并非单一机构的责任。
-
-“只要各相关机构携手落实工程，并解决电缆及水管等设施阻碍排水的问题，相信就能逐步改善水患，尤其是闪电水灾。”
-
-他也指出，州政府正密切关注水灾反复发生的地区，以寻求更全面及长远的解决方案。
-
-“这是我目前的工作重点，即着手解决那些长期存在、反复发生且一直难以根治的问题。我们将寻求最佳方案应对这些挑战，尽管这无疑需要投入高昂成本。
-
-“我们将集中力量，以创新及跳出常规的思维，彻底解决这些反复发生的水患问题！”
-
-依兹汉早前指出，雪州政府通过“快速见效”（quick win）措施推行的 255项防洪工程（RTB） 中，已有70%的项目完成，涉及近7000万令吉拨款。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fc2ff1984737cb14d7e6a8aab7d32ab72.jpg&q=75" alt="雪州70%快速见效防洪工程竣工 依兹汉：巴生占大部分项目"></div><p align="center"><em>雪州70%快速见效防洪工程竣工 依兹汉：巴生占大部分项目</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fb8dc057ca6de39e8cb46aca628f9116e.jpg&q=75" alt="快速防洪措施见效 雪州多个黑区积水改善"></div><p align="center"><em>快速防洪措施见效 雪州多个黑区积水改善</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F11%2Fb9b453dcb264914c02f9d60150da1bcf.jpg&q=75" alt="雪州增拨7000万令吉治水 近70%紧急防洪项目竣工"></div><p align="center"><em>雪州增拨7000万令吉治水 近70%紧急防洪项目竣工</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2Fc6dc2a99ff91aa3130e89ce58e0e8f10.jpg&q=75" alt="雪州拟善用绿地蓄洪 推动自然方案应对水灾"></div><p align="center"><em>雪州拟善用绿地蓄洪 推动自然方案应对水灾</em></p>
-
-標籤：快速见效、quick win、防洪工程、依兹汉、雪州
-
-> 原文出處：[雪州每周监督快速防洪工程 年底目标完成率近九成](https://mediaselangor.com/zh/2026/12/412642)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1771,8 +1671,6 @@ Siti Rohaizah Zainal
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2Fb6bd9f365d6650e91b3979906791a30e.jpg&q=75" alt="卫生部明年添购400辆新救护车 加强紧急医疗应对能力"></div><p align="center"><em>卫生部明年添购400辆新救护车 加强紧急医疗应对能力</em></p>
 
 標籤：我们的救护车、救护车、阿米鲁丁
-
-> 原文出處：[我们的雪州救护车 为B40群开出的生命之车](https://mediaselangor.com/zh/2025/12/333563)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1840,8 +1738,6 @@ Siti Rohaizah Zainal
 
 標籤：雪州可负担房屋、我的雪州房屋、精明租屋、组屋复新、柏汉阿曼
 
-> 原文出處：[建好屋、救烂尾、提品质 雪州三大行动打造宜居家园](https://mediaselangor.com/zh/2025/10/326425)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 雪州心脏治疗援助计划 守护人民的“心跳声”
@@ -1907,8 +1803,6 @@ Siti Rohaizah Zainal
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F3835c09d49914abd34c1ae08d9af4c66.jpg&q=75" alt="马运会丹州代表团官员 昨意外后心脏病去世"></div><p align="center"><em>马运会丹州代表团官员 昨意外后心脏病去世</em></p>
 
 標籤：雪州心脏治疗援助计划、心脏病、心跳
-
-> 原文出處：[雪州心脏治疗援助计划 守护人民的“心跳声”](https://mediaselangor.com/zh/2025/08/315818)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1980,8 +1874,6 @@ Siti Rohaizah Zainal
 
 標籤：选区划分、选民、资源、雪兰莪
 
-> 原文出處：[【选区重划专题一】高人口选区议员促重划选区 指“票少资源多、票多却吃亏”不公](https://mediaselangor.com/zh/2026/01/339170)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 夹缝中的新角色：陪诊员的多重职责与挑战
@@ -2047,8 +1939,6 @@ Siti Rohaizah Zainal
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Fc94ad39421fce240e7a099e34130000f.jpg&q=75" alt="【医路相伴系列1/4】陪诊服务成医疗照护新需求 陪伴患者安心走过就医流程"></div><p align="center"><em>【医路相伴系列1/4】陪诊服务成医疗照护新需求 陪伴患者安心走过就医流程</em></p>
 
 標籤：陪诊员、医院、挑战、负担、医疗
-
-> 原文出處：[夹缝中的新角色：陪诊员的多重职责与挑战](https://mediaselangor.com/zh/2026/01/337442)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2121,8 +2011,6 @@ Siti Rohaizah Zainal
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F164fef0dbf1aca085283a792b42bcf1e.jpg&q=75" alt="【医路相伴系列2/4】陈韵嘉：陪诊成第二职业新选择 月嫂护理员银发族投入照护领域"></div><p align="center"><em>【医路相伴系列2/4】陈韵嘉：陪诊成第二职业新选择 月嫂护理员银发族投入照护领域</em></p>
 
 標籤：陪诊员、医院、照护
-
-> 原文出處：[在医院走廊守护尊严：带你认识陪诊员](https://mediaselangor.com/zh/2026/01/337440)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2204,8 +2092,6 @@ Siti Rohaizah Zainal
 
 標籤：巴生港口、巴生港务局、港口、谢汉廷、蔡胜华、报关行、货运
 
-> 原文出處：[【驶向世界的巴生港3/3】跻身全球十大最繁忙港口 巴生港须三大关键稳住领先地位](https://mediaselangor.com/zh/2025/12/334331)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 【驶向世界的巴生港2/3】加厘岛第三港口料2028年动工 启用后年处理量达3000万标准箱
@@ -2271,8 +2157,6 @@ Siti Rohaizah Zainal
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2F5a8d080dc3261a827d6de3de849fe1dc.png&q=75" alt="📦 PKFZ拟推海运电商一站式清关"></div><p align="center"><em>📦 PKFZ拟推海运电商一站式清关</em></p>
 
 標籤：巴生港口、欧阳捍华、巴生港务局、加厘岛、第三港口
-
-> 原文出處：[【驶向世界的巴生港2/3】加厘岛第三港口料2028年动工 启用后年处理量达3000万标准箱](https://mediaselangor.com/zh/2025/12/334320)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2352,8 +2236,6 @@ Siti Rohaizah Zainal
 
 標籤：巴生港口、巴生港务局、欧阳捍华、港口、北港、西港、吞吐量、集装箱
 
-> 原文出處：[【驶向世界的巴生港1/3】政策、地理与效率齐发力 巴生港口驶向世界级舞台](https://mediaselangor.com/zh/2025/12/334312)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 【专题：谁来清走废车？4/4】 废车处理“卡”法令 雪州促简化报废机制解困境
@@ -2414,8 +2296,6 @@ Siti Rohaizah Zainal
 
 標籤：废车、黄瑞林、执法、权限、报废程序
 
-> 原文出處：[【专题：谁来清走废车？4/4】 废车处理“卡”法令 雪州促简化报废机制解困境](https://mediaselangor.com/zh/2025/10/326764)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 【专题：谁来清走废车？3/4】报废车不用排长龙 线上注销更方便安全
@@ -2475,8 +2355,6 @@ Car Medic呼吁车主切勿将废车弃之不理，尤其报废程序目前已�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F6c1347021ac8a431a0f6eecd66ccb11c.jpg&q=70" alt="法米：内阁同意修订弃置车管理指南"></div><p align="center"><em>法米：内阁同意修订弃置车管理指南</em></p>
 
 標籤：废车、CarMedic、陆路交通局、JPJ、报废
-
-> 原文出處：[【专题：谁来清走废车？3/4】报废车不用排长龙 线上注销更方便安全](https://mediaselangor.com/zh/2025/10/326581)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2547,8 +2425,6 @@ Car Medic有限公司经理官建兴与官宙维受访时表示，公司作为�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F6740b94cb1f2052b49d26eee49399a12.jpg&q=75" alt="MPAJ辖区内取缔废车 发14罚单·5次充公"></div><p align="center"><em>MPAJ辖区内取缔废车 发14罚单·5次充公</em></p>
 
 標籤：废车、环保、CarMedic、回收厂、汽车处理设施
-
-> 原文出處：[【专题：谁来清走废车？2/4】别让废车淹没城市 “废物变宝”的重生之路](https://mediaselangor.com/zh/2025/10/326572)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2636,8 +2512,6 @@ Car Medic有限公司经理官建兴与官宙维受访时表示，公司作为�
 
 標籤：废车、专题、地方政府、车库、公共停车位、梳邦再也市政厅、八打灵再也市政厅、加影市议会
 
-> 原文出處：[【专题：谁来清走废车？1/4】废车拖不动，塞爆车库！ 程序繁琐考验地方政府](https://mediaselangor.com/zh/2025/10/326495)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 【街头，不该是它唯一的家5/5】当收容所不再堪重负 市议员：制度与公众意识为关键
@@ -2705,8 +2579,6 @@ Car Medic有限公司经理官建兴与官宙维受访时表示，公司作为�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F97c0a0f4a488166f2199db4683fcfceb.png&q=75" alt="领养代替购买，让毛小孩不再流浪"></div><p align="center"><em>领养代替购买，让毛小孩不再流浪</em></p>
 
 標籤：流浪动物、地方政府、收容所
-
-> 原文出處：[【街头，不该是它唯一的家5/5】当收容所不再堪重负 市议员：制度与公众意识为关键](https://mediaselangor.com/zh/2025/10/325853)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2796,8 +2668,6 @@ Car Medic有限公司经理官建兴与官宙维受访时表示，公司作为�
 
 標籤：流浪动物、地方政府、李富豪、卫生、动物福利、收容所、中转站
 
-> 原文出處：[【街头，不该是它唯一的家4/5】不是“抓了就算”　地方政府面对治理挑战](https://mediaselangor.com/zh/2025/10/325630)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 【街头，不该是它唯一的家3/4】NGO：打破恶性循环 绝育、教育与政策才是出路
@@ -2870,8 +2740,6 @@ Car Medic有限公司经理官建兴与官宙维受访时表示，公司作为�
 
 標籤：流浪动物、Paw Tarian、非政府组织、绝育
 
-> 原文出處：[【街头，不该是它唯一的家3/4】NGO：打破恶性循环 绝育、教育与政策才是出路](https://mediaselangor.com/zh/2025/10/325434)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 【街头，不该是它唯一的家2/4】弃养与缺乏绝育酿流浪危机　 专家倡推TNR人道治理
@@ -2933,8 +2801,6 @@ Car Medic有限公司经理官建兴与官宙维受访时表示，公司作为�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F3699a7c50f9822aeafbc79f9c3a1a106.jpg&q=75" alt="政府考虑设立特殊基金 加强流浪动物福利管理"></div><p align="center"><em>政府考虑设立特殊基金 加强流浪动物福利管理</em></p>
 
 標籤：流浪动物、捕捉—绝育—放回、TNR、兽医、训狗师
-
-> 原文出處：[【街头，不该是它唯一的家2/4】弃养与缺乏绝育酿流浪危机　 专家倡推TNR人道治理](https://mediaselangor.com/zh/2025/10/325186)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -3003,8 +2869,6 @@ Car Medic有限公司经理官建兴与官宙维受访时表示，公司作为�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F3699a7c50f9822aeafbc79f9c3a1a106.jpg&q=75" alt="政府考虑设立特殊基金 加强流浪动物福利管理"></div><p align="center"><em>政府考虑设立特殊基金 加强流浪动物福利管理</em></p>
 
 標籤：流浪动物、饲主、TNR
-
-> 原文出處：[【街头，不该是它唯一的家1/4】流浪动物问题源头在人 饲主：养宠物是一辈子的责任](https://mediaselangor.com/zh/2025/10/325198)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -3093,8 +2957,6 @@ LRT3不仅是一条交通线，更是一条复兴线。对居民，它意味着�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2Ff6a81b7b29634b06d95dca23d93a94e4.jpg&q=75" alt="LRT3客流量首年料达6.7万 Prasarana：5年内冲破11.7万"></div><p align="center"><em>LRT3客流量首年料达6.7万 Prasarana：5年内冲破11.7万</em></p>
 
 標籤：轻快铁第三干线、LRT3、巴生、莎阿南大道、接驳系统、代步工具
-
-> 原文出處：[【专题2/2】LRT3要改变出行习惯 接驳系统成关键考验](https://mediaselangor.com/zh/2025/10/323145)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -3188,8 +3050,6 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 標籤：轻快铁第三干线、LRT3、巴生谷、人潮、商机、经济、旅游业
 
-> 原文出處：[【专题1/2】LRT3，盼点亮巴生老区未来！](https://mediaselangor.com/zh/2025/10/323144)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 【婚育渐远.人口新局专题】结婚、生子还是自由？年轻家庭说出真心话
@@ -3280,8 +3140,6 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 標籤：人口、不婚不育、年轻夫妇、育儿责任、双薪家庭
 
-> 原文出處：[【婚育渐远.人口新局专题】结婚、生子还是自由？年轻家庭说出真心话](https://mediaselangor.com/zh/2025/09/320687)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 【婚育渐远.人口新局专题】推奖励金鼓励提升生育率 乡团苦喊：申请者屈指可数
@@ -3340,8 +3198,6 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 標籤：人口、不婚不育、奖励金、乡团、陈添财、刘蔚莉、马来西亚刘氏宗祠、巴生惠州会馆、生育率
 
-> 原文出處：[【婚育渐远.人口新局专题】推奖励金鼓励提升生育率 乡团苦喊：申请者屈指可数](https://mediaselangor.com/zh/2025/09/320576)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 【婚育渐远.人口新局专题】人口变迁重塑政治版图 学者：跨族群议题将成核心
@@ -3397,8 +3253,6 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F6d2f0a9f3af705ca07201956cfe450db.png&q=75" alt="主要医疗价格上涨推动 我国医疗通胀率升3.0%"></div><p align="center"><em>主要医疗价格上涨推动 我国医疗通胀率升3.0%</em></p>
 
 標籤：专题、人口结构、统计局、华裔、胡逸山、跨族群、政治版图
-
-> 原文出處：[【婚育渐远.人口新局专题】人口变迁重塑政治版图 学者：跨族群议题将成核心](https://mediaselangor.com/zh/2025/09/320391)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -3498,8 +3352,6 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 標籤：加影、吃喝玩乐在雪州、沙爹、辣汤、锡米山
 
-> 原文出處：[【吃喝玩乐在雪州】走读加影：品味老街故事，寻觅地道美食](https://mediaselangor.com/zh/2025/10/324432)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 雪州旅游展惊喜连连　民众游客争相探索隐藏景点
@@ -3544,8 +3396,6 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 標籤：HEADERAD、RENCANA PILIHAN、SELANGOR、TOURISM
 
-> 原文出處：[雪州旅游展惊喜连连　民众游客争相探索隐藏景点](https://mediaselangor.com/zh/2025/07/308766)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 鼓浪屿号停靠巴生港口 雪州旅游业迎新契机
@@ -3583,8 +3433,6 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F03%2Fb1391f63cfe2853cf72cdc56720d2ed9.jpg&q=75" alt="首批导览员瓜雪及沙白站岗 带游客“听故事、走文化路”"></div><p align="center"><em>首批导览员瓜雪及沙白站岗 带游客“听故事、走文化路”</em></p>
 
 標籤：HEADERAD、NATIONAL、RENCANA PILIHAN、TOURISM
-
-> 原文出處：[鼓浪屿号停靠巴生港口 雪州旅游业迎新契机](https://mediaselangor.com/zh/2025/07/300203)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -3654,8 +3502,6 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 標籤：HEADERAD、RENCANA PILIHAN、SELANGOR、TOURISM
 
-> 原文出處：[首批导览员瓜雪及沙白站岗 带游客“听故事、走文化路”](https://mediaselangor.com/zh/2025/07/294735)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 雪州旅游局下半年转攻国内市场 蔡依霖：越战越勇，誓创高峰！
@@ -3701,8 +3547,6 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F3b9c4b9fcd1b708cd800f8160ee87ebb.jpg&q=75" alt="【RMK13】大臣：雪州与中央步伐一致 盼加速加厘岛港与西港扩建"></div><p align="center"><em>【RMK13】大臣：雪州与中央步伐一致 盼加速加厘岛港与西港扩建</em></p>
 
 標籤：HEADERAD、RENCANA PILIHAN、SELANGOR、TOURISM
-
-> 原文出處：[雪州旅游局下半年转攻国内市场 蔡依霖：越战越勇，誓创高峰！](https://mediaselangor.com/zh/2025/07/293754)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -3828,8 +3672,6 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 標籤：HEADERAD、RENCANA PILIHAN、SELANGOR、TOURISM
 
-> 原文出處：[【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事](https://mediaselangor.com/zh/2025/07/284844)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 捍卫荣誉再添雪州魅力！ 旅游局奋力前行吸引游客
@@ -3875,8 +3717,6 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F806e4e3b04c94898eb664fa38332f69e.jpg&q=75" alt="【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事"></div><p align="center"><em>【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事</em></p>
 
 標籤：HEADERAD、RENCANA PILIHAN、SELANGOR、TOURISM
-
-> 原文出處：[捍卫荣誉再添雪州魅力！ 旅游局奋力前行吸引游客](https://mediaselangor.com/zh/2025/06/275364)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -3962,8 +3802,6 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 標籤：HEADERAD、RENCANA PILIHAN、SELANGOR、TOURISM
 
-> 原文出處：[穿越时光隧道重温旧时人情味 双溪威历史文物馆满满回忆杀](https://mediaselangor.com/zh/2025/06/267703)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 假期去哪儿？雪邦12必玩打卡点 等你来嗨翻！
@@ -4026,8 +3864,6 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 標籤：HEADERAD、RENCANA PILIHAN、SELANGOR、TOURISM
 
-> 原文出處：[假期去哪儿？雪邦12必玩打卡点 等你来嗨翻！](https://mediaselangor.com/zh/2025/06/267066)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 逾10万人到访雪旅游局展位 创130万销售额打响雪州旅游年
@@ -4075,8 +3911,6 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F01%2F16343961ae25f9d2faa3629bc28b7c04.jpg&q=75" alt="【RMK13】设清真委会提高产能 助中小企业扩大规模"></div><p align="center"><em>【RMK13】设清真委会提高产能 助中小企业扩大规模</em></p>
 
 標籤：HEADERAD、NATIONAL、TOURISM
-
-> 原文出處：[逾10万人到访雪旅游局展位 创130万销售额打响雪州旅游年](https://mediaselangor.com/zh/2025/04/262150)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -4213,8 +4047,6 @@ klang_tourism_19&20：
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F158aed55b7f9f540ba66688067d31702.jpg&q=70" alt="【吃喝玩乐在雪州】新古毛：走进英殖民风小镇"></div><p align="center"><em>【吃喝玩乐在雪州】新古毛：走进英殖民风小镇</em></p>
 
 標籤：吃喝玩乐在雪州、班达马兰、多元文化
-
-> 原文出處：[【吃喝玩乐在雪州】走一趟班达马兰 探索多元文化魅力](https://mediaselangor.com/zh/2025/03/257463)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -4384,8 +4216,6 @@ klang_tourism_19&20：
 
 標籤：HEADERAD、NATIONAL、RENCANA PILIHAN、SELANGOR、TOURISM
 
-> 原文出處：[【灵蛇献瑞】新春好去处，雪州玩翻天！](https://mediaselangor.com/zh/2025/01/249370)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 仁嘉隆幸福村.特色庙寺闻名 雪南部走廊重要吸睛元素
@@ -4432,8 +4262,6 @@ klang_tourism_19&20：
 
 標籤：HEADERAD、RENCANA PILIHAN、SELANGOR、TOURISM
 
-> 原文出處：[仁嘉隆幸福村.特色庙寺闻名 雪南部走廊重要吸睛元素](https://mediaselangor.com/zh/2025/01/249340)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 仁嘉隆幸福村新春庆典隆重引爆 拱门率先亮灯打响新春首炮
@@ -4475,8 +4303,6 @@ klang_tourism_19&20：
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F806e4e3b04c94898eb664fa38332f69e.jpg&q=75" alt="【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事"></div><p align="center"><em>【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事</em></p>
 
 標籤：HEADERAD、RENCANA PILIHAN、SELANGOR、TOURISM
-
-> 原文出處：[仁嘉隆幸福村新春庆典隆重引爆 拱门率先亮灯打响新春首炮](https://mediaselangor.com/zh/2025/01/249337)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -4521,8 +4347,6 @@ klang_tourism_19&20：
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F806e4e3b04c94898eb664fa38332f69e.jpg&q=75" alt="【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事"></div><p align="center"><em>【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事</em></p>
 
 標籤：RENCANA PILIHAN、SELANGOR、TOURISM
-
-> 原文出處：[雪州北部走廊瞄准百万游客 黄瑞林：生态旅游潜力无限](https://mediaselangor.com/zh/2024/12/244974)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -4659,8 +4483,6 @@ klang_tourism_19&20：
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FQgNTn1X1SgU%2Fmaxresdefault.jpg&q=75" alt="【吃喝玩乐在雪州】班达马兰，文化于美食探索之旅！"></div><p align="center"><em>【吃喝玩乐在雪州】班达马兰，文化于美食探索之旅！</em></p>
 
 標籤：吃喝玩乐在雪州、万挠
-
-> 原文出處：[『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅](https://mediaselangor.com/zh/2024/11/239332)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -4802,8 +4624,6 @@ klang_tourism_19&20：
 
 標籤：吃喝玩乐在雪州、沙登
 
-> 原文出處：[『 吃喝玩乐在雪州』吃喝玩乐一站搞定 一起来嗨玩沙登吧！](https://mediaselangor.com/zh/2024/10/235276)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 配合2025旅游年办嘉年华 雪州展示美食和文化魅力
@@ -4845,8 +4665,6 @@ klang_tourism_19&20：
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F806e4e3b04c94898eb664fa38332f69e.jpg&q=75" alt="【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事"></div><p align="center"><em>【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事</em></p>
 
 標籤：HEADERAD、SELANGOR、TOURISM
-
-> 原文出處：[配合2025旅游年办嘉年华 雪州展示美食和文化魅力](https://mediaselangor.com/zh/2024/10/234907)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -4910,8 +4728,6 @@ klang_tourism_19&20：
 
 標籤：NATIONAL、RENCANA PILIHAN、SELANGOR、TOURISM
 
-> 原文出處：[2025雪州旅游年蓄势待发 12月推介吉祥物.旅游日历](https://mediaselangor.com/zh/2024/09/234358)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 学校假期遇上公假连假 欢迎游客玩转瓜雪！
@@ -4951,8 +4767,6 @@ klang_tourism_19&20：
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F03%2Fb1391f63cfe2853cf72cdc56720d2ed9.jpg&q=75" alt="首批导览员瓜雪及沙白站岗 带游客“听故事、走文化路”"></div>
 
 標籤：HEADERAD、NATIONAL、SELANGOR、TOURISM
-
-> 原文出處：[学校假期遇上公假连假 欢迎游客玩转瓜雪！](https://mediaselangor.com/zh/2024/09/232352)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -5062,8 +4876,6 @@ klang_tourism_19&20：
 
 標籤：双溪威新村、人情味、采矿、割胶
 
-> 原文出處：[【新村志】双溪威新村：都市角落的人情味](https://mediaselangor.com/zh/2025/10/327017)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 从蚶田到景点　双溪由渔村华丽转身 【2/2】
@@ -5123,8 +4935,6 @@ Siham街是村里的独特风景。过去，许多村民在家门前剥蚶，蚶
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F03%2F77d5e53f4857915cd141197c7f813938.jpg&q=75" alt="勿借“去马共化”挑动种族情绪 倪可敏强调新村贡献不容否定"></div><p align="center"><em>勿借“去马共化”挑动种族情绪 倪可敏强调新村贡献不容否定</em></p>
 
 標籤：双溪由渔村、新村、旅游业、养蚶
-
-> 原文出處：[从蚶田到景点　双溪由渔村华丽转身 【2/2】](https://mediaselangor.com/zh/2025/08/315681)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -5193,8 +5003,6 @@ Siham街是村里的独特风景。过去，许多村民在家门前剥蚶，蚶
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F547042de4b8ca00b695ea01e160c82dd.jpg&q=75" alt="巴力马杭逾350户水灾家庭 已获3000令吉援助金"></div><p align="center"><em>巴力马杭逾350户水灾家庭 已获3000令吉援助金</em></p>
 
 標籤：双溪由渔村、瓜拉雪兰莪、鲜蚶、捕鱼
-
-> 原文出處：[百年蚶村 听双溪由潮起潮落【1/2】](https://mediaselangor.com/zh/2025/08/315679)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -5299,5 +5107,3 @@ Siham街是村里的独特风景。过去，许多村民在家门前剥蚶，蚶
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F334f5039e47aa6217769573f3d2700db.jpg&q=75" alt="霸占森林保留地20年建宿舍 深夜突击捕104外籍住客！"></div><p align="center"><em>霸占森林保留地20年建宿舍 深夜突击捕104外籍住客！</em></p>
 
 標籤：HEADERAD、RENCANA PILIHAN、SELANGOR
-
-> 原文出處：[【新村志】从迁徙到扎根 千百家村的半世纪故事](https://mediaselangor.com/zh/2025/07/302756)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準

@@ -52,8 +52,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：宝宝、孕妇、新生儿
 
-> 原文出處：[洗发店秒变产房　特殊地点出生的宝宝会不会更有“福”？ - 红蚂蚁](https://www.redants.sg/overview/story-8803478)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### AI冲击下越来越多新加坡人产生焦虑　该如何找回快乐？ - 红蚂蚁
@@ -123,8 +121,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：幸福国家、人工智能
-
-> 原文出處：[AI冲击下越来越多新加坡人产生焦虑　该如何找回快乐？ - 红蚂蚁](https://www.redants.sg/overview/story-8797221)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -338,8 +334,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：法医、赵自成、谋杀
 
-> 原文出處：[法医赵自成教授“正义之刃”系列（十二）：秉烛杀人夜 - 红蚂蚁](https://www.redants.sg/good-reads/story-8794246)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 粥多僧少？　新加坡数码与科技人才紧缺却频频招不到人 - 红蚂蚁
@@ -420,8 +414,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：职业、数码
 
-> 原文出處：[粥多僧少？　新加坡数码与科技人才紧缺却频频招不到人 - 红蚂蚁](https://www.redants.sg/overview/story-8791022)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 区域领袖忙煲电话粥？　谁叫中东局势让大家开火煮饭都可能成问题 - 红蚂蚁
@@ -469,8 +461,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：能源危机、石油、伊朗、新加坡、黄循财、澳大利亚、新西兰、电话
-
-> 原文出處：[区域领袖忙煲电话粥？　谁叫中东局势让大家开火煮饭都可能成问题 - 红蚂蚁](https://www.redants.sg/overview/story-8785613)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -541,8 +531,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：中东、战争、伊朗、天然气、发电、煤炭、环保、净零碳排放
-
-> 原文出處：[这场仗打下来　亚洲各国的环保减碳又要走回头路了？ - 红蚂蚁](https://www.redants.sg/overview/story-8785574)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -626,8 +614,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：看护、男性、职场、老人
 
-> 原文出處：[更多男性为照顾年长者离职　尽孝与“尽职”能否不必二选一？ - 红蚂蚁](https://www.redants.sg/overview/story-8767743)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 新电信、星展相继“沦陷”　是否该有个“没科技日子照过”的备案？ - 红蚂蚁
@@ -704,8 +690,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：新电信、星展银行、服务中断、科技、电子支付
 
-> 原文出處：[新电信、星展相继“沦陷”　是否该有个“没科技日子照过”的备案？ - 红蚂蚁](https://www.redants.sg/overview/story-8762994)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 买不停手　中国和印度大妈撑起全球黄金市场半边天？ - 红蚂蚁
@@ -781,8 +765,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：黄金、中国、印度、妇女、投资
-
-> 原文出處：[买不停手　中国和印度大妈撑起全球黄金市场半边天？ - 红蚂蚁](https://www.redants.sg/overview/story-8756073)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -880,8 +862,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：机器人、AI
 
-> 原文出處：[人形机器人开始失控不听指令　未来出现人机纠纷该由谁负责？ - 红蚂蚁](https://www.redants.sg/overview/story-8755194)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### AI搞到大家杯弓蛇影　以色列总理每天都得证明“我还没死” - 红蚂蚁
@@ -964,8 +944,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：以色列、总理、内坦亚胡、AI、人工智能、深伪、伊朗
 
-> 原文出處：[AI搞到大家杯弓蛇影　以色列总理每天都得证明“我还没死” - 红蚂蚁](https://www.redants.sg/overview/story-8750451)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 离乡求生却步步惊心　某些缅甸客工被骗来新加坡从事灰色行业 - 红蚂蚁
@@ -1041,8 +1019,6 @@ Zaw和Kyaw（左一）为了能在新加坡工作，向中介支付了超过4000
 Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：客工、缅甸
-
-> 原文出處：[离乡求生却步步惊心　某些缅甸客工被骗来新加坡从事灰色行业 - 红蚂蚁](https://www.redants.sg/overview/story-8749612)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1158,8 +1134,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：新加坡、组屋、预购组屋、黄金地段、运气
 
-> 原文出處：[女子抱怨多次申购BTO组屋不果　现有制度非完美但已是最合理？ - 红蚂蚁](https://www.redants.sg/overview/story-8744272)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 中东冲击新加坡能源安全　不怕缺电只怕电费太贵 - 红蚂蚁
@@ -1246,8 +1220,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：新加坡、电费、中东、冲突、天然气、发电
 
-> 原文出處：[中东冲击新加坡能源安全　不怕缺电只怕电费太贵 - 红蚂蚁](https://www.redants.sg/overview/story-8723391)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 13次申请BTO组屋次次落空　是运气太背还是眼光过高？ - 红蚂蚁
@@ -1329,8 +1301,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：新加坡、组屋、预购组屋、建屋局、剩余组屋、黄金地段组屋
-
-> 原文出處：[13次申请BTO组屋次次落空　是运气太背还是眼光过高？ - 红蚂蚁](https://www.redants.sg/overview/story-8716984)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1440,8 +1410,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：中东、伊朗、原油价格、原油、机票价格、油价
 
-> 原文出處：[伊朗战事推高全球油价　新加坡人已经开始感到切肤之痛 - 红蚂蚁](https://www.redants.sg/overview/story-8716544)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 健身房多几间，肚腩就少几寸？　马国健身房执照费骤减80%对抗肥胖 - 红蚂蚁
@@ -1520,8 +1488,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：肥胖、肥胖率、运动、健身房
 
-> 原文出處：[健身房多几间，肚腩就少几寸？　马国健身房执照费骤减80%对抗肥胖 - 红蚂蚁](https://www.redants.sg/overview/story-8709891)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 中东局势紧张　迪拜富豪准备把钱转来新加坡？ - 红蚂蚁
@@ -1585,8 +1551,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：中东、迪拜、新加坡、伊朗、冲突、富豪
-
-> 原文出處：[中东局势紧张　迪拜富豪准备把钱转来新加坡？ - 红蚂蚁](https://www.redants.sg/overview/story-8704841)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1668,8 +1632,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：新加坡、大学、就业、全职
 
-> 原文出處：[大学毕业生全职就业率持续滑落　是他们太挑还是生不逢时？ - 红蚂蚁](https://www.redants.sg/overview/story-8693276)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 美以空袭伊朗既快且狠　“东升西降”论调有破功之虞？ - 红蚂蚁
@@ -1747,8 +1709,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：伊朗、美国、以色列、中国、冲突、东升西降
-
-> 原文出處：[美以空袭伊朗既快且狠　“东升西降”论调有破功之虞？ - 红蚂蚁](https://www.redants.sg/overview/story-8687183)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1854,8 +1814,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：退休、年长者
 
-> 原文出處：[做到老OK？　新加坡退休年龄再上调，年长者多选择重新雇佣 - 红蚂蚁](https://www.redants.sg/overview/story-8678975)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 巴士车长越来越高龄？　优渥条件也难请到年轻新加坡籍车长 - 红蚂蚁
@@ -1942,8 +1900,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：巴士车长、巴士
 
-> 原文出處：[巴士车长越来越高龄？　优渥条件也难请到年轻新加坡籍车长 - 红蚂蚁](https://www.redants.sg/overview/story-8666210)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 151亿的盈余怎么解释，可否让大家先爽一下？　财爷这样说 - 红蚂蚁
@@ -2009,8 +1965,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：财政预测精准度、财政预算案、消费税、消费税补助券、黄循财
-
-> 原文出處：[151亿的盈余怎么解释，可否让大家先爽一下？　财爷这样说 - 红蚂蚁](https://www.redants.sg/overview/story-8647709)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2085,8 +2039,6 @@ Deliveroo确定退出新加坡市场后，本地媒体引述的学者专家几�
 Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：送餐平台、Deliveroo、Grab、Foodpanda、竞争、送餐员、消费者
-
-> 原文出處：[Deliveroo退出新加坡市场　网民掀起“可惜不是你”的哀悼？ - 红蚂蚁](https://www.redants.sg/overview/story-8646008)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2167,8 +2119,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：冬奥会
-
-> 原文出處：[冬奥场上的时间管理大师　同时教导13国选手的他有何过人之处？ - 红蚂蚁](https://www.redants.sg/overview/story-8645420)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2260,8 +2210,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：国会、财政预算案、毕丹星、财政预测精准度、严燕松、罗守恩
 
-> 原文出處：[“财政盈余”这头大象很巨大　额外的钱何时回馈人民？ - 红蚂蚁](https://www.redants.sg/overview/story-8634539)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 让红蚂蚁晕头转向的国会辩论：这些比喻到底想说些什么？ - 红蚂蚁
@@ -2350,8 +2298,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：国会、财政预算案、黄伟中、任梓铭、鱼生、鲳鱼、公鸡碗
 
-> 原文出處：[让红蚂蚁晕头转向的国会辩论：这些比喻到底想说些什么？ - 红蚂蚁](https://www.redants.sg/overview/story-8633530)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 若RTS单程票价介于5至7新元　日后会成为越堤族的首选吗？ - 红蚂蚁
@@ -2427,8 +2373,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：新柔地铁、越堤族、车票、通勤、跨境
-
-> 原文出處：[若RTS单程票价介于5至7新元　日后会成为越堤族的首选吗？ - 红蚂蚁](https://www.redants.sg/overview/story-8631697)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2520,8 +2464,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：新加坡、移民与关卡局、入境、旅客、风险
 
-> 原文出處：[来新加坡“闯关失败”的人变多了　想闯关成功这些事就别做 - 红蚂蚁](https://www.redants.sg/overview/story-8626631)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 以假乱真的最高境界？　印度大学因机器狗被踢爆不是自研尴尬退出峰会 - 红蚂蚁
@@ -2610,8 +2552,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：版权、侵权、印度、人工智能、大学、瑞幸咖啡、知识产权
 
-> 原文出處：[以假乱真的最高境界？　印度大学因机器狗被踢爆不是自研尴尬退出峰会 - 红蚂蚁](https://www.redants.sg/overview/story-8606613)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 从租房到掌厨年夜饭：印族男子与华人家庭双向奔赴的亲情 - 红蚂蚁
@@ -2673,8 +2613,6 @@ Elvin 一家会陪他庆祝屠妖节，也会到柔佛探访他的家人；他�
 Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：团圆饭、多元种族
-
-> 原文出處：[从租房到掌厨年夜饭：印族男子与华人家庭双向奔赴的亲情 - 红蚂蚁](https://www.redants.sg/overview/story-8605249)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2776,8 +2714,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：新年、清明节、麦当劳、红包
 
-> 原文出處：[这些“大吉利是”的农历新年设计　不是年味满满而是恶意漫漫？ - 红蚂蚁](https://www.redants.sg/overview/story-8460148)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 朝鲜下一任领导是妹妹、女儿，还是另有其人？ - 红蚂蚁
@@ -2850,8 +2786,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：朝鲜、金正恩、金珠爱、金与正、领导人、接班、交接
 
-> 原文出處：[朝鲜下一任领导是妹妹、女儿，还是另有其人？ - 红蚂蚁](https://www.redants.sg/overview/story-8462332)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 财政预算案也尽在不言中？　一个没有明说的目标藏在两个环节里 - 红蚂蚁
@@ -2917,8 +2851,6 @@ AI潜能无限，却须驾驭得当。（商业时报）
 Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：财政预算案、黄循财、公积金、AI、员工
-
-> 原文出處：[财政预算案也尽在不言中？　一个没有明说的目标藏在两个环节里 - 红蚂蚁](https://www.redants.sg/overview/story-8456988)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -3007,8 +2939,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：冬奥会、总理、运动员
-
-> 原文出處：[将不可能化为可能让梦想成真　新加坡冬奥滑雪选手有总理帮他打Call - 红蚂蚁](https://www.redants.sg/overview/story-8455355)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -3106,8 +3036,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：盲盒、新年、童年
 
-> 原文出處：[从Tikam tikam到Happy meal：新加坡一代人有一代人的“盲盒” - 红蚂蚁](https://www.redants.sg/overview/story-8444705)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 温故而知新　尚穆根此次访问中国也去了陕西延安“学习” - 红蚂蚁
@@ -3193,8 +3121,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：新加坡、新中关系、尚穆根、中国共产党、习近平
-
-> 原文出處：[温故而知新　尚穆根此次访问中国也去了陕西延安“学习” - 红蚂蚁](https://www.redants.sg/overview/story-8442110)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -3282,8 +3208,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：病毒、预防、疫苗
 
-> 原文出處：[新加坡麻疹病例回升　拜年庆团圆别忘了留心防范 - 红蚂蚁](https://www.redants.sg/overview/story-8434310)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 6岁女童魂断牛车水　马路安全再敲警钟 - 红蚂蚁
@@ -3364,8 +3288,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：车祸、牛车水、行人、游客
 
-> 原文出處：[6岁女童魂断牛车水　马路安全再敲警钟 - 红蚂蚁](https://www.redants.sg/overview/story-8411652)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 不是“真急了”就是“玩完了”　把新加坡说得如此不堪的视频你看过几个？ - 红蚂蚁
@@ -3445,8 +3367,6 @@ YouTube用户的视频一旦累积一定的观看量，便能赚取收益。（�
 Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：AI、假视频、黄循财、新加坡
-
-> 原文出處：[不是“真急了”就是“玩完了”　把新加坡说得如此不堪的视频你看过几个？ - 红蚂蚁](https://www.redants.sg/overview/story-8363552)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -3538,8 +3458,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：猪肉、鸡肉、鸡蛋、进口
 
-> 原文出處：[马国考虑不养猪　对曾闹“鸡荒”“蛋荒”的新加坡有何影响？ - 红蚂蚁](https://www.redants.sg/overview/story-8331573)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 乌节路路口秒变舞台　新加坡其实没想象中那么沉闷死板 - 红蚂蚁
@@ -3619,8 +3537,6 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：乌节路、街头表演
-
-> 原文出處：[乌节路路口秒变舞台　新加坡其实没想象中那么沉闷死板 - 红蚂蚁](https://www.redants.sg/overview/story-8310930)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -3704,8 +3620,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：诈骗、柬埔寨、泰国、新加坡、警局、中国、公安
 
-> 原文出處：[拍电影建影视城　搞诈骗就在泰柬边境还原各国警察局 - 红蚂蚁](https://www.redants.sg/overview/story-8294771)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 陈之财不满五天刑罚提出上诉　合理维权还是“走个过场”？ - 红蚂蚁
@@ -3782,8 +3696,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：上诉、名人
 
-> 原文出處：[陈之财不满五天刑罚提出上诉　合理维权还是“走个过场”？ - 红蚂蚁](https://www.redants.sg/overview/story-8293391)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### “钞能力”变弱物价也相近？　新加坡人不再热衷去新山办年货 - 红蚂蚁
@@ -3858,8 +3770,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：新年、年货、马币
 
-> 原文出處：[“钞能力”变弱物价也相近？　新加坡人不再热衷去新山办年货 - 红蚂蚁](https://www.redants.sg/overview/story-8275274)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 癌症找上越来越多年轻人　医生：这股全球趋势不是检测更准确那么简单 - 红蚂蚁
@@ -3929,8 +3839,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：癌症、年轻人
-
-> 原文出處：[癌症找上越来越多年轻人　医生：这股全球趋势不是检测更准确那么简单 - 红蚂蚁](https://www.redants.sg/overview/story-8235733)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -4006,8 +3914,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：病毒、传染病
 
-> 原文出處：[致死率高达75%还无药可解　新加坡人该担心立百病毒吗？ - 红蚂蚁](https://www.redants.sg/overview/story-8215478)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 实践经验与技能越来越吃香　理工学院终于甩开“二等”标签？ - 红蚂蚁
@@ -4081,8 +3987,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：理工学院、毕业、就业率、升学
-
-> 原文出處：[实践经验与技能越来越吃香　理工学院终于甩开“二等”标签？ - 红蚂蚁](https://www.redants.sg/overview/story-8204487)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -4176,8 +4080,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：新加坡、医疗体系、医生、海外、医学院、老龄化
 
-> 原文出處：[新加坡扩大承认海外医学院　本地医生究竟有多缺？ - 红蚂蚁](https://www.redants.sg/overview/story-8193909)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 比亚迪蝉联新加坡畅销车榜首　但一马当先的势头能持续多久？ - 红蚂蚁
@@ -4243,8 +4145,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：电动车
-
-> 原文出處：[比亚迪蝉联新加坡畅销车榜首　但一马当先的势头能持续多久？ - 红蚂蚁](https://www.redants.sg/overview/story-8193533)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -4332,8 +4232,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：AI、人工智能、黄仁勋、英伟达、新加坡、白领、蓝领
 
-> 原文出處：[不怕被AI取代　AI大佬称这类工作最有“钱途” - 红蚂蚁](https://www.redants.sg/overview/story-8143121)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 越来越多人为情绪价值买单　“反差萌”潮玩如何火出圈？ - 红蚂蚁
@@ -4402,8 +4300,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：消费模式
 
-> 原文出處：[越来越多人为情绪价值买单　“反差萌”潮玩如何火出圈？ - 红蚂蚁](https://www.redants.sg/overview/story-8135979)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 毕丹星不再是LO之后　这组“继续前行”的照片有张熟面孔经常出现 - 红蚂蚁
@@ -4471,8 +4367,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：工人党、毕丹星、反对党领袖、刘程强、林瑞莲、费沙
-
-> 原文出處：[毕丹星不再是LO之后　这组“继续前行”的照片有张熟面孔经常出现 - 红蚂蚁](https://www.redants.sg/overview/story-8131316)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -4552,8 +4446,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：餐盒
 
-> 原文出處：[中央厨房供餐频遭诟病　新加坡可否借鉴日本校餐制度？ - 红蚂蚁](https://www.redants.sg/overview/story-8130622)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 美国一边想买下格陵兰　一边呼吁大家慷慨解囊助大使馆庆祝独立日 - 红蚂蚁
@@ -4615,8 +4507,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：美国、格陵兰、特朗普、斯塔默、马克龙、关税
-
-> 原文出處：[美国一边想买下格陵兰　一边呼吁大家慷慨解囊助大使馆庆祝独立日 - 红蚂蚁](https://www.redants.sg/overview/story-8125866)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -4693,8 +4583,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：新加坡、生育率、调查、下一代、育儿
-
-> 原文出處：[低生育率“元凶”之一？　近七成新加坡人不认为下一代会过得更好 - 红蚂蚁](https://www.redants.sg/overview/story-8125384)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -4798,8 +4686,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：刘太格
 
-> 原文出處：[新加坡人的日常生活　处处可见刘太格的“手笔” - 红蚂蚁](https://www.redants.sg/overview/story-8124915)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 和平无价，奖章平价？　诺贝尔和平奖章成了送特朗普的见面礼 - 红蚂蚁
@@ -4863,8 +4749,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：特朗普、诺贝尔和平奖、委内瑞拉
-
-> 原文出處：[和平无价，奖章平价？　诺贝尔和平奖章成了送特朗普的见面礼 - 红蚂蚁](https://www.redants.sg/overview/story-8114222)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -4937,8 +4821,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：国会、国会议事记录
-
-> 原文出處：[哪位议员“最多问题”？　这台“望远镜”让你一探究竟 - 红蚂蚁](https://www.redants.sg/overview/story-8113013)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -5029,8 +4911,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：水獭
-
-> 原文出處：[水獭快要断子绝孙？　细数新加坡人与水獭的爱恨情仇 - 红蚂蚁](https://www.redants.sg/overview/story-8109480)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -5130,8 +5010,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：工人党、国会反对党领袖、毕丹星、秘书长、党魁
 
-> 原文出處：[总理直接把球踢给工人党　摆在他们眼前有三条路 - 红蚂蚁](https://www.redants.sg/overview/story-8107794)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 人生下半场多半孤苦又可怜？　这些阿公阿嬷活得比你我精彩 - 红蚂蚁
@@ -5218,8 +5096,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：乐龄、年长者、老龄化
 
-> 原文出處：[人生下半场多半孤苦又可怜？　这些阿公阿嬷活得比你我精彩 - 红蚂蚁](https://www.redants.sg/overview/story-8096371)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 餐桌都会自己清理了　我们的公民意识也该“理一理” - 红蚂蚁
@@ -5294,8 +5170,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：桌面、小贩中心、公共卫生、食堂、自动化
 
-> 原文出處：[餐桌都会自己清理了　我们的公民意识也该“理一理” - 红蚂蚁](https://www.redants.sg/overview/story-8091629)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 柔佛自动通关系统又“闹脾气”　未来新柔地铁通车只是换个地方“罚站”？ - 红蚂蚁
@@ -5367,8 +5241,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：新柔地铁、新加坡、马来西亚、关卡、通关
-
-> 原文出處：[柔佛自动通关系统又“闹脾气”　未来新柔地铁通车只是换个地方“罚站”？ - 红蚂蚁](https://www.redants.sg/overview/story-8090126)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -5451,8 +5323,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：新加坡、马来西亚、新移民、婚姻、家庭、跨国婚姻
-
-> 原文出處：[不少马国人选择移民新加坡　原来是为了爱情？ - 红蚂蚁](https://www.redants.sg/overview/story-8079089)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -5540,8 +5410,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：食品安全、食品安全局、小贩、口罩
 
-> 原文出處：[多此一举？　新食品安全标准更严格却更麻烦 - 红蚂蚁](https://www.redants.sg/overview/story-8078883)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 马来西亚着手对付垃圾虫是好事　但要比新加坡还干净，能吗？ - 红蚂蚁
@@ -5624,8 +5492,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：垃圾、垃圾虫、干净
 
-> 原文出處：[马来西亚着手对付垃圾虫是好事　但要比新加坡还干净，能吗？ - 红蚂蚁](https://www.redants.sg/overview/story-8072610)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 华中餐盒到底好不好吃？　来看具名和不具名的学生怎么说 - 红蚂蚁
@@ -5705,8 +5571,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：食堂、供应商、餐盒、华侨中学
-
-> 原文出處：[华中餐盒到底好不好吃？　来看具名和不具名的学生怎么说 - 红蚂蚁](https://www.redants.sg/overview/story-8068004)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -5800,8 +5664,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：新加坡、股市、年轻人、投资、新加坡交易所
 
-> 原文出處：[新加坡股市“老人味”太重　新交所出招有用吗？ - 红蚂蚁](https://www.redants.sg/overview/story-8067462)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 电子烟花样百出　只怪不法商家太有“创意” - 红蚂蚁
@@ -5888,8 +5750,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：电子烟、智能手机
 
-> 原文出處：[电子烟花样百出　只怪不法商家太有“创意” - 红蚂蚁](https://www.redants.sg/overview/story-8066723)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 官委议员中不中立？　前有辞职参选当官，今有穿过“白衣”遭揭穿 - 红蚂蚁
@@ -5973,8 +5833,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：新加坡、官委议员、争议、行动党、赛义德哈伦、哈雷什
-
-> 原文出處：[官委议员中不中立？　前有辞职参选当官，今有穿过“白衣”遭揭穿 - 红蚂蚁](https://www.redants.sg/overview/story-8062069)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -6064,8 +5922,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：家暴、男人
 
-> 原文出處：[有泪不轻“谈”的男性　日益成为家暴的隐形受害者 - 红蚂蚁](https://www.redants.sg/overview/story-8061868)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### PSLE为何需要“魔王级”试题？　因为获75分以上的考生其实有这么多！ - 红蚂蚁
@@ -6137,8 +5993,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：小六会考、考题、钟形曲线
-
-> 原文出處：[PSLE为何需要“魔王级”试题？　因为获75分以上的考生其实有这么多！ - 红蚂蚁](https://www.redants.sg/overview/story-8059001)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -6225,8 +6079,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：委内瑞拉、马杜罗、美国、特朗普、军队、逮捕
-
-> 原文出處：[马杜罗被捕　全因没人告诉他“有内鬼，要终止交易”？ - 红蚂蚁](https://www.redants.sg/overview/story-8056743)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -6318,8 +6170,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：新加坡、人力部、劳动市场、教师、人工智能、白领、蓝领
 
-> 原文出處：[2025年哪些行业最求贤若渴？　新加坡最吃香的是这几类工作 - 红蚂蚁](https://www.redants.sg/overview/story-8045485)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 猫山王神话不再　实现“榴梿自由”趁现在？ - 红蚂蚁
@@ -6398,8 +6248,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：榴梿、猫山王、价格、新加坡、马来西亚
 
-> 原文出處：[猫山王神话不再　实现“榴梿自由”趁现在？ - 红蚂蚁](https://www.redants.sg/overview/story-8037105)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 研究：两岁前过度使用屏幕的青少年决策力减弱，还变得更焦虑 - 红蚂蚁
@@ -6471,8 +6319,6 @@ GUSTO于2009年启动，对本地孕妇的健康状况及产后子女的发育�
 Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：孩童、手机、屏幕时间
-
-> 原文出處：[研究：两岁前过度使用屏幕的青少年决策力减弱，还变得更焦虑 - 红蚂蚁](https://www.redants.sg/overview/story-8036917)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -6555,8 +6401,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：新加坡、组屋、转售组屋、价格、房市、租金
-
-> 原文出處：[明年这类组屋更多了　转售价和租金应该不会再“一飞冲天”？ - 红蚂蚁](https://www.redants.sg/overview/story-8027525)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -6644,8 +6488,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：特朗普、美国、战列舰、冠名、特朗普金卡
 
-> 原文出處：[最自恋美国总统非他莫属？　除了战舰还有这些东西被特朗普“冠名” - 红蚂蚁](https://www.redants.sg/overview/story-8007213)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 白宫历任总统铭牌沦为特朗普“复仇”工具　媒体立即打脸 - 红蚂蚁
@@ -6709,8 +6551,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：美国总统、特朗普、拜登、奥巴马、白宫
-
-> 原文出處：[白宫历任总统铭牌沦为特朗普“复仇”工具　媒体立即打脸 - 红蚂蚁](https://www.redants.sg/overview/story-7992679)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -6810,8 +6650,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：新加坡、信用卡、卡债、逾期偿还、欠债还钱
 
-> 原文出處：[新加坡的信用卡逾期欠款破90亿新元创10年新高　趋势令人担忧 - 红蚂蚁](https://www.redants.sg/overview/story-7984394)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### “数字人民币”即将开放使用　新加坡人在中国消费更划算？ - 红蚂蚁
@@ -6904,8 +6742,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：数字人民币、中国、旅游、新加坡、电子支付
 
-> 原文出處：[“数字人民币”即将开放使用　新加坡人在中国消费更划算？ - 红蚂蚁](https://www.redants.sg/overview/story-7981093)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 每五个新加坡人有三个至少每年出国一次　你是其中之一吗？ - 红蚂蚁
@@ -6997,8 +6833,6 @@ YouGov的这项调查于今年10月20日至11月11日进行，一共有1006名�
 Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：新加坡、出国、旅游、调查、生活成本、机票、日本、马来西亚、中国
-
-> 原文出處：[每五个新加坡人有三个至少每年出国一次　你是其中之一吗？ - 红蚂蚁](https://www.redants.sg/overview/story-7975055)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -7098,8 +6932,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：新加坡、平台人员法案、送货员、包裹、快递员、快递
 
-> 原文出處：[“收入低得离谱”　新加坡包裹快递员成了被压榨的一方？ - 红蚂蚁](https://www.redants.sg/overview/story-7958364)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 动物热爱者协会陷入危机：做慈善要满腔热忱也要客观冷静 - 红蚂蚁
@@ -7169,8 +7001,6 @@ ALL目前除了停止收容动物，也正在缩小规模。当局也正在和�
 Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：动物、慈善机构、尚穆根、动物热爱者协会、国家公园局、流浪狗
-
-> 原文出處：[动物热爱者协会陷入危机：做慈善要满腔热忱也要客观冷静 - 红蚂蚁](https://www.redants.sg/overview/story-7953727)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -7258,8 +7088,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：新加坡、人力部、工作、失业、中年、技能创前程
 
-> 原文出處：[自动化及AI等新科技来势汹汹　50多岁新加坡人首当其冲？ - 红蚂蚁](https://www.redants.sg/overview/story-7952006)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### “我自己做”真的更好？　又一家咖啡店被摊主接手后咸鱼翻身 - 红蚂蚁
@@ -7329,8 +7157,6 @@ Daniel Tan没有对此表态，但刘温川表示，只要业主不涨租金，�
 Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：咖啡店、摊主、租金、摊位
-
-> 原文出處：[“我自己做”真的更好？　又一家咖啡店被摊主接手后咸鱼翻身 - 红蚂蚁](https://www.redants.sg/overview/story-7947654)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -7410,8 +7236,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：澳洲、社交媒体、禁令、16岁、新加坡
 
-> 原文出處：[全球首例！澳洲禁止16岁以下使用社媒　各国包括新加坡都在观察成效 - 红蚂蚁](https://www.redants.sg/overview/story-7946822)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 在东南亚遭遣返的10万名中国人　回国后重操旧业专骗外国人？ - 红蚂蚁
@@ -7488,8 +7312,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：诈骗、中国、缅甸
 
-> 原文出處：[在东南亚遭遣返的10万名中国人　回国后重操旧业专骗外国人？ - 红蚂蚁](https://www.redants.sg/overview/story-7939598)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 投票结果不理想能再来？　关于中峇鲁组屋HIP得票率不达标的几个问题 - 红蚂蚁
@@ -7563,8 +7385,6 @@ HIP必须获得75%合格屋主投赞成票，才能进行。
 Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：组屋、居家改进计划、中峇鲁、投票、符策翔、建屋发展局
-
-> 原文出處：[投票结果不理想能再来？　关于中峇鲁组屋HIP得票率不达标的几个问题 - 红蚂蚁](https://www.redants.sg/overview/story-7935550)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -7658,8 +7478,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：新柔地铁、跨境德士、收费、交通、新马、新马领导人非正式峰会
 
-> 原文出處：[未来从新加坡去新山有地铁德士可搭　但隐忧依然不少 - 红蚂蚁](https://www.redants.sg/overview/story-7934328)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 香港宏福苑大火后续：民众欲言又止自嘲“不好多讲” - 红蚂蚁
@@ -7731,8 +7549,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：香港、宏福苑、火灾、维稳、究责、真相
-
-> 原文出處：[香港宏福苑大火后续：民众欲言又止自嘲“不好多讲” - 红蚂蚁](https://www.redants.sg/overview/story-7923640)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -7834,8 +7650,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：新航、印度航空、亏损、投资
 
-> 原文出處：[印度航空再爆离谱操作　新航这项投资是否踩到雷？ - 红蚂蚁](https://www.redants.sg/overview/story-7917054)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 旅客申诉行李出得太慢有损樟宜机场国际地位　机场道歉：人为失误 - 红蚂蚁
@@ -7918,8 +7732,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：樟宜机场、行李、世界第一
 
-> 原文出處：[旅客申诉行李出得太慢有损樟宜机场国际地位　机场道歉：人为失误 - 红蚂蚁](https://www.redants.sg/overview/story-7912091)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 说好的加强沟通呢？　地铁延误SMRT却“一声不吭”遭炮轰 - 红蚂蚁
@@ -7985,8 +7797,6 @@ SMRT脸书等官方渠道若“无声无息”，乘客就只有在抵达地铁�
 Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：新加坡、地铁、故障、沟通、SMRT
-
-> 原文出處：[说好的加强沟通呢？　地铁延误SMRT却“一声不吭”遭炮轰 - 红蚂蚁](https://www.redants.sg/overview/story-7911730)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -8069,8 +7879,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：新加坡、旅游、中国、游客、日本
-
-> 原文出處：[又到新加坡“游客比国人多”的季节　这国游客会是最佳助攻手？ - 红蚂蚁](https://www.redants.sg/overview/story-7906315)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -8163,5 +7971,3 @@ Eagle Dumpster Rental 的环境专家 Brian McDaid也说：
 Red Anthill Ventures Pte. Ltd. 版权所有
 
 標籤：干净、城市、肮脏
-
-> 原文出處：[全球最“不干净”20大城市：印度竟然缺席，新山榜上有名？ - 红蚂蚁](https://www.redants.sg/overview/story-7904807)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有｜自動轉載整理，如有出入以原文為準

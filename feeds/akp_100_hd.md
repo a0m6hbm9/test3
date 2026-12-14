@@ -30,8 +30,6 @@
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
-> 原文出處：[洪玛奈首相重申柬埔寨保护吴哥遗产的坚定承诺](https://cn.akp.gov.kh/post/detail/379)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 柬埔寨在巴域市平衡居民诉求与边境基础设施建设
@@ -59,8 +57,6 @@
 中文编译 : 英淑萍 （ Im Sopheap ）
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
-
-> 原文出處：[柬埔寨在巴域市平衡居民诉求与边境基础设施建设](https://cn.akp.gov.kh/post/detail/378)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -91,8 +87,6 @@
 中文编译 : 英淑萍 （ Im Sopheap ）
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
-
-> 原文出處：[柬埔寨参议院主席祝贺柬埔寨加入联合国71周年](https://cn.akp.gov.kh/post/detail/377)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -128,8 +122,6 @@
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
-> 原文出處：[“威士特丹号”邮轮载近2,000名国际游客抵达西哈努克港](https://cn.akp.gov.kh/post/detail/376)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 柬埔寨呼吁加强对平民的保护并尊重国际法
@@ -153,8 +145,6 @@
 中文编译: 英淑萍（Im Sopheap）
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
-
-> 原文出處：[柬埔寨呼吁加强对平民的保护并尊重国际法](https://cn.akp.gov.kh/post/detail/375)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -185,8 +175,6 @@
 中文编译: 英淑萍（Im Sopheap）
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
-
-> 原文出處：[德崇国际机场入选“世界最美机场”榜单](https://cn.akp.gov.kh/post/detail/374)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -224,8 +212,6 @@
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
-> 原文出處：[柬埔寨2026年前11个月国际贸易额突破695亿美元](https://cn.akp.gov.kh/post/detail/373)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 俄罗斯汽车制造商GAZ集团有意在柬埔寨设立汽车组装厂
@@ -251,8 +237,6 @@
 中文编译: 英淑萍（Im Sopheap）
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
-
-> 原文出處：[俄罗斯汽车制造商GAZ集团有意在柬埔寨设立汽车组装厂](https://cn.akp.gov.kh/post/detail/372)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -286,8 +270,6 @@ TH Automotive Manufacturing Co., Ltd.是一家100%由柬埔寨资本拥有的汽
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
-> 原文出處：[汽车和电子产业将助力柬埔寨于2029年顺利脱离最不发达国家行列](https://cn.akp.gov.kh/post/detail/371)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 柬埔寨发展理事会11月份批准价值约10亿美元的新投资项目
@@ -316,8 +298,6 @@ TH Automotive Manufacturing Co., Ltd.是一家100%由柬埔寨资本拥有的汽
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
-> 原文出處：[柬埔寨发展理事会11月份批准价值约10亿美元的新投资项目](https://cn.akp.gov.kh/post/detail/370)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 柬中高度评价排雷合作成果 续深化民生与安全领域协作
@@ -341,8 +321,6 @@ TH Automotive Manufacturing Co., Ltd.是一家100%由柬埔寨资本拥有的汽
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F12%2F3.jpg&q=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
-
-> 原文出處：[柬中高度评价排雷合作成果 续深化民生与安全领域协作](https://cn.akp.gov.kh/post/detail/1)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -386,8 +364,6 @@ Single Featured Post
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
-> 原文出處：[东盟重申打击非法武器贸易的承诺，并支持东盟排雷行动区域中心（ARMAC）](http://web.archive.org/web/20261024045920/https://cn.akp.gov.kh/post/detail/294)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 柬埔寨首相呼吁民众相信政府维护国家领土完整的努力
@@ -425,8 +401,6 @@ Single Featured Post
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
-
-> 原文出處：[柬埔寨首相呼吁民众相信政府维护国家领土完整的努力](http://web.archive.org/web/20261024045920/https://cn.akp.gov.kh/post/detail/293)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -476,8 +450,6 @@ Single Featured Post
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
-> 原文出處：[联合国海洋法公约调解委员会同意将柬埔寨提出的建议纳入建立信任措施一揽子方案](http://web.archive.org/web/20261024045920/https://cn.akp.gov.kh/post/detail/292)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 普拉索昆副首相：恢复外交关系是和平解决争端的关键
@@ -522,8 +494,6 @@ Single Featured Post
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
-> 原文出處：[普拉索昆副首相：恢复外交关系是和平解决争端的关键](http://web.archive.org/web/20261024045920/https://cn.akp.gov.kh/post/detail/291)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 柬埔寨与法国重申贸易合作承诺
@@ -562,8 +532,6 @@ Single Featured Post
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
-> 原文出處：[柬埔寨与法国重申贸易合作承诺](http://web.archive.org/web/20261024045920/https://cn.akp.gov.kh/post/detail/290)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 汪文斌大使向2108户流离失所家庭提供援助物资
@@ -585,8 +553,6 @@ Single Featured Post
 “威士特丹号”邮轮载近2,000名国际游客抵达西哈努克港
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
-
-> 原文出處：[汪文斌大使向2108户流离失所家庭提供援助物资](https://cn.akp.gov.kh/post/detail/74)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -621,8 +587,6 @@ Single Featured Post
 “威士特丹号”邮轮载近2,000名国际游客抵达西哈努克港
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
-
-> 原文出處：[洪玛奈首相会见亚投行行长兼董事会主席](https://cn.akp.gov.kh/post/detail/60)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -664,8 +628,6 @@ Single Featured Post
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
-> 原文出處：[驻柬外交使节及国际组织代表赴菩萨省实地视察泰军侵犯行为](https://cn.akp.gov.kh/post/detail/58)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 碧占莫妮夫人向磅清扬省烈士家属移交新居
@@ -685,8 +647,6 @@ Single Featured Post
 “威士特丹号”邮轮载近2,000名国际游客抵达西哈努克港
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
-
-> 原文出處：[碧占莫妮夫人向磅清扬省烈士家属移交新居](https://cn.akp.gov.kh/post/detail/35)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -722,8 +682,6 @@ Single Featured Post
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
-> 原文出處：[洪森亲王会见法语国家国际组织秘书长](https://cn.akp.gov.kh/post/detail/27)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 洪玛奈首相会见新任联合国驻柬协调员
@@ -755,8 +713,6 @@ Single Featured Post
 “威士特丹号”邮轮载近2,000名国际游客抵达西哈努克港
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
-
-> 原文出處：[洪玛奈首相会见新任联合国驻柬协调员](https://cn.akp.gov.kh/post/detail/26)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -793,8 +749,6 @@ Single Featured Post
 “威士特丹号”邮轮载近2,000名国际游客抵达西哈努克港
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
-
-> 原文出處：[洪玛奈首相出席和平委员会会议](https://cn.akp.gov.kh/post/detail/16)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -833,5 +787,3 @@ Single Featured Post
 “威士特丹号”邮轮载近2,000名国际游客抵达西哈努克港
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
-
-> 原文出處：[外交部向外国使节通报打击网络犯罪行动情况](https://cn.akp.gov.kh/post/detail/15)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準

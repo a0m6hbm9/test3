@@ -74,8 +74,6 @@
 
 標籤：中美關係、習近平、唐納德·川普（唐納德·特朗普）、中國、美國、20國集團
 
-> 原文出處：[習近平抵美出席G20：特朗普未親自接機，白宮為何降低「習特會」期待？](https://www.bbc.com/zhongwen/articles/cjy5xzqy2039o/trad?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 「雙城論壇」：蔣萬安連任後首次在台北舉行 有哪些看點？
@@ -202,8 +200,6 @@
 
 標籤：台灣、中國、台灣「九合一」地方選舉2026、政治、台北（臺北）、上海
 
-> 原文出處：[「雙城論壇」：蔣萬安連任後首次在台北舉行 有哪些看點？](https://www.bbc.com/zhongwen/articles/cqp830jvvnzeo/trad?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 中國甘肅地震致61人死亡 應急人員在嚴寒下搜救
@@ -247,8 +243,6 @@
 我們使用了人工智慧協助翻譯這篇文章，它的原文是英文。在發佈之前，BBC記者檢查了翻譯的內容。
 
 標籤：亞洲、中國、地震、習近平
-
-> 原文出處：[中國甘肅地震致61人死亡 應急人員在嚴寒下搜救](https://www.bbc.com/zhongwen/articles/cmx2rzpqvzq3o/trad?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -373,8 +367,6 @@
 本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
 
 標籤：美國、唐納德·川普（唐納德·特朗普）、佛羅里達州、棕櫚灘、邁阿密、拉丁美洲、政治、西棕櫚灘、20國集團、中國
-
-> 原文出處：[G20峰會：特朗普如何將邁阿密變成全球政治中心](https://www.bbc.com/zhongwen/articles/cmly7rj5k085o/trad?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -576,8 +568,6 @@
 
 標籤：性暴力、Violence against women、Newsnight、Victoria Derbyshire、英國、性、親密關係、人際關係、浪漫關係、家庭
 
-> 原文出處：[喬安妮向BBC表示，她遭下藥性侵的恐怖經歷「可能發生在任何人身上」。](https://www.bbc.com/zhongwen/articles/c8x2rzp9k1kwo/trad?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 白金漢宮曾就安德魯銀行家與朝鮮聯繫發警告 香港商人牽涉其中
@@ -698,8 +688,6 @@
 
 標籤：朝鮮、安德魯王子、英國、英國王室、盧森堡、犯罪、銀行業、金正恩、盧森堡市、法律
 
-> 原文出處：[白金漢宮曾就安德魯銀行家與朝鮮聯繫發警告 香港商人牽涉其中](https://www.bbc.com/zhongwen/articles/ck20v93q25wdo/trad?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### G20峰會：貝安德稱若普京透過影片參加 他將公開譴責對方
@@ -753,8 +741,6 @@
 本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
 
 標籤：貝安德、弗拉迪米爾·普丁（弗拉迪米爾·普京）、20國集團、俄烏戰爭、俄羅斯、英國、美國、烏克蘭、烏克蘭臨時被佔領土、唐納德·川普（唐納德·特朗普）
-
-> 原文出處：[G20峰會：貝安德稱若普京透過影片參加 他將公開譴責對方](https://www.bbc.com/zhongwen/articles/cvde10d11lppo/trad?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -813,8 +799,6 @@
 報導指，由於神韻作為非營利的慈善機構，無需申報捐款者或可能獲得政府資金的細節。《紐約時報》於 2024年曾報導 ，神韻及其他相關組織涉規避聯邦規定，獲得了4800萬美元（約3.2億人民幣）的新冠疫情救濟金。
 
 標籤：犯罪、美國、紐約州、中國、法律、政治、宗教信仰
-
-> 原文出處：[法輪功團體神韻藝術團遭美國執法部門搜查 無人被捕](https://www.bbc.com/zhongwen/articles/c8g469ev4d14o/trad?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -895,8 +879,6 @@
 本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
 
 標籤：美國、中國、紐約、唐納德·川普（唐納德·特朗普）、犯罪、法律、抗議
-
-> 原文出處：[美國多地舉行悼念集會，遇害廚師梁傑財的家人呼籲團結](https://www.bbc.com/zhongwen/articles/c60md77jgkwlo/trad?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -989,8 +971,6 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 這反映出中美在邁阿密談AI的兩面性：一方面，雙方對AI的全球監管方向罕見地趨同；另一方面，算力與市場的競爭卻絲毫未見降溫。
 
 標籤：中美關係、唐納德·川普（唐納德·特朗普）、習近平、中國、美國
-
-> 原文出處：[習近平赴美出席G20峰會：接機規格、貿易、AI、能源等四大看點](https://www.bbc.com/zhongwen/articles/cqevrm89mlyro/trad?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1190,8 +1170,6 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 
 標籤：中國、失業、哈爾濱市、北京、就業、年輕人、經濟
 
-> 原文出處：[中國失業問題：頂尖大學優異生申請了500份工作仍沒有回音](https://www.bbc.com/zhongwen/articles/cmz6q44729exo/trad?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 中國汽車正在全球取代日本車嗎？相似的劇本，迥異的時代
@@ -1261,8 +1239,6 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 但他也點明了現實的難處：「智能電動車高度涉及數據、隱私與人工智能等敏感技術，地緣政治帶來的合規與安全審查，使這波出海遠比單純在海外建廠更為艱難。」
 
 標籤：汽車工業、中國、日本、關稅、比亞迪汽車
-
-> 原文出處：[中國汽車正在全球取代日本車嗎？相似的劇本，迥異的時代](https://www.bbc.com/zhongwen/articles/cvn0d7n64djwo/trad?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1368,8 +1344,6 @@ MH370原本是一班從吉隆坡飛往北京的定期航班。這架波音777客
 
 標籤：金融財經、馬來西亞、航空事故和事件、航空旅行
 
-> 原文出處：[為什麼在印度洋搜尋馬航MH370航班如此重要？](https://www.bbc.com/zhongwen/articles/cjvg2770xrxro/trad?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 「上岸」：千萬中國畢業生求職記 BBC調查國企招聘騙局操盤人
@@ -1390,8 +1364,6 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 標籤：中國、就業、年輕人、經濟、失業
 
-> 原文出處：[「上岸」：千萬中國畢業生求職記 BBC調查國企招聘騙局操盤人](https://www.bbc.com/zhongwen/articles/c6pw4ezx82wwo/trad?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 中國移民廚師梁傑財遇襲身亡案 表弟親述：「他的生活正開始變好」
@@ -1410,8 +1382,6 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 標籤：犯罪、美國、移民、中國、法律
 
-> 原文出處：[中國移民廚師梁傑財遇襲身亡案 表弟親述：「他的生活正開始變好」](https://www.bbc.com/zhongwen/articles/ckgj3p0l48xxo/trad?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 紐約華裔廚師遇襲身亡 民眾上街：「我們都是梁傑財」
@@ -1429,8 +1399,6 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 部分地方官員要求調查事件是否涉及仇恨犯罪。中國方面亦呼籲美方依法公正處理案件。
 
 標籤：中國、犯罪、法律、美國
-
-> 原文出處：[紐約華裔廚師遇襲身亡 民眾上街：「我們都是梁傑財」](https://www.bbc.com/zhongwen/articles/cqp8648kg4p2o/trad?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1454,8 +1422,6 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 標籤：中國、澳洲（澳大利亞）、人權、防衛事務、新聞工作者、媒體、監獄
 
-> 原文出處：[「以為安全，直到不安全了」成蕾專訪：三年中國牢獄如何改變前官媒主播](https://www.bbc.com/zhongwen/articles/cm4gn4p41d58o/trad?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 朝鮮統治家族不為人知的秘密
@@ -1469,8 +1435,6 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 這條影片將深入探討這個家族的內幕，並分析金氏的權力繼承安排是否已成定局。
 
 標籤：金正恩、韓朝關係、韓國、朝鮮
-
-> 原文出處：[朝鮮統治家族不為人知的秘密](https://www.bbc.com/zhongwen/articles/cm5y19lv475ko/trad?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1561,8 +1525,6 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊。
 
 標籤：紐約、美國、犯罪、法律、紐約州、法官、華人社區、中美關係、中國
-
-> 原文出處：[紐約梁傑財命案：為何兩名被控謀殺的美國青少年，可能面臨截然不同的命運？](https://www.bbc.com/zhongwen/articles/cm868d77yldlo/trad?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1718,8 +1680,6 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 標籤：黃仁勳、輝達（英偉達、Nvidia）、Artificial intelligence and law、唐納德·川普（唐納德·特朗普）、技術新知、科學天地、經濟、民主黨、金融財經
 
-> 原文出處：[黃仁勳遭參議院嚴厲質詢　美國科技巨頭的考驗或才剛開始](https://www.bbc.com/zhongwen/articles/cqr7g3dxy3kyo/trad?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 太空競賽演變成軍備競賽，對人類意味著什麼？
@@ -1842,15 +1802,13 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 標籤：軍事、航天、人造衛星、Space Race、俄羅斯、軍事政策、防衛戰、防衛事務、中國、美國
 
-> 原文出處：[太空競賽演變成軍備競賽，對人類意味著什麼？](https://www.bbc.com/zhongwen/articles/cq98xk4y9dpro/trad?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 美國國防部稱中國測試新型太空武器，可擊中衛星
 
 *2026-12-02 07:09｜更新：2026-12-03 12:28｜喬·吉尼托（Joel Guinto）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fae7e%2Flive%2Fb483fd50-edf7-11f1-a33e-c34faf513a6e.jpg.webp&q=75" alt="Clouds swirl on the Earth&#x27;s surface as seen from space in a photo taken by an astronaut"></div><p align="center"><em>Clouds swirl on the Earth&#x27;s surface as seen from space in a photo taken by an astronaut</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fae7e%2Flive%2Fb483fd50-edf7-11f1-a33e-c34faf513a6e.jpg.webp&q=75" alt="Clouds swirl on the Earth's surface as seen from space in a photo taken by an astronaut"></div><p align="center"><em>Clouds swirl on the Earth&#x27;s surface as seen from space in a photo taken by an astronaut</em></p>
 
 圖像加註文字， The US had long warned about efforts by China and Russia to militarise space
 
@@ -1885,8 +1843,6 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 2024年6月，中國的「嫦娥六號」返回地球，帶回了人類首次取得的月球背面樣本。
 
 標籤：亞洲、中國、中美關係、美國、航天、太空人、美國太空總署（NASA）、軍事
-
-> 原文出處：[美國國防部稱中國測試新型太空武器，可擊中衛星](https://www.bbc.com/zhongwen/articles/cw3dg0nl3ym0o/trad?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2065,8 +2021,6 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 封面圖片來源：Getty Images/Reuters
 
 標籤：環境、氣候變化、COP31、可再生能源、石油和天然氣工業、經濟、能源、中國、英國、美國
-
-> 原文出處：[中美能源大戰，如何影響你的帳單？](https://www.bbc.com/zhongwen/articles/cmvg2er51z1wo/trad?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2256,8 +2210,6 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 標籤：中國、China economy、亞洲、失業、Youth unemployment、就業、經濟、年輕人
 
-> 原文出處：[花23萬元能買一份國企工作？BBC調查中國「鐵飯碗」背後的招聘陷阱](https://www.bbc.com/zhongwen/articles/cw808928xgxjo/trad?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 中共中央經濟工作會議定調2027：就業躍升為最大關切，二十一大前把「擾動降到最低」
@@ -2343,8 +2295,6 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 亞洲協會認為，二十一大召開前，北京的本能是把擾動降到最低，但中國需要的許多經濟調整天然帶有擾動性。北京可能實現一部分近期的政治經濟目標，卻未必能實質化解這個國家更深層的結構性失衡。
 
 標籤：中國、經濟、中共、習近平、人工智慧、技術新知、就業、金融財經、公共財政、政府
-
-> 原文出處：[中共中央經濟工作會議定調2027：就業躍升為最大關切，二十一大前把「擾動降到最低」](https://www.bbc.com/zhongwen/articles/ckdd1lq9953ro/trad?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2452,8 +2402,6 @@ Muse並非首款人工智能代理，去年11月俗稱「龍蝦」的人工智�
 
 標籤：人工智慧、Meta公司、社交媒體、Facebook、電腦安全、中國、技術新知、科學天地、台灣、香港
 
-> 原文出處：[Muse登陸台灣香港：AI代理能做什麼？風險怎麼防？](https://www.bbc.com/zhongwen/articles/cq702yd3896yo/trad?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 移民梁傑財紐約遇害：為何引發中國網絡討伐谷愛凌等亞裔名人？
@@ -2515,8 +2463,6 @@ Muse並非首款人工智能代理，去年11月俗稱「龍蝦」的人工智�
 「把對公共事件的關心，變成一場道德競賽是不健康的。」她說，「捐款金額或表態速度，都不能直接等同於一個人的同情心與責任感。」
 
 標籤：中國、美國、犯罪、亞洲、法律
-
-> 原文出處：[移民梁傑財紐約遇害：為何引發中國網絡討伐谷愛凌等亞裔名人？](https://www.bbc.com/zhongwen/articles/cx62p1z336rjo/trad?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2599,8 +2545,6 @@ Muse並非首款人工智能代理，去年11月俗稱「龍蝦」的人工智�
 多年過去，他口中的「技術能力」與「產業鏈的靈魂」，與北京今天的經濟議程高度重合。這也為理解張國清此次南下上海，提供了另一條線索。
 
 標籤：中國、中共、共產主義、習近平、政治、經濟
-
-> 原文出處：[陳吉寧落馬後，為何派副總理張國清赴上海「救火」？](https://www.bbc.com/zhongwen/articles/cx30g211574zo/trad?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2768,8 +2712,6 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 標籤：台灣、台灣「九合一」地方選舉2026、政治、選舉、中國
 
-> 原文出處：[「洋流」掀「造神」爭議：台灣選民和學者怎麼看？](https://www.bbc.com/zhongwen/articles/c98r747662jgo/trad?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 調查：越來越多非洲年輕人欲赴中國留學就業
@@ -2864,8 +2806,6 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 標籤：非洲、尼日利亞、迦納、賴比瑞亞、肯亞、Africa–China relations、中國、年輕人
 
-> 原文出處：[調查：越來越多非洲年輕人欲赴中國留學就業](https://www.bbc.com/zhongwen/articles/cmy86yzz68jyo/trad?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 中國微短劇熱潮下的監管風暴：「霸道總裁」、穿越劇等常見套路遭整治
@@ -2951,8 +2891,6 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
 
 標籤：中國、亞洲、娛樂、審查、社交媒體、技術新知
-
-> 原文出處：[中國微短劇熱潮下的監管風暴：「霸道總裁」、穿越劇等常見套路遭整治](https://www.bbc.com/zhongwen/articles/cwm2my7v3j56o/trad?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -3096,8 +3034,6 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 標籤：中國、伊朗、石油和天然氣工業、伊朗制裁、China economy、伊拉克、美國
 
-> 原文出處：[失去伊朗石油供應，中國小型煉油廠如何應對？](https://www.bbc.com/zhongwen/articles/c3qj5y7lwrn9o/trad?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 朝鮮烤肉店熱潮：戰爭與網絡犯罪帶來大量資金推波助瀾
@@ -3226,8 +3162,6 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 標籤：朝鮮、亞洲、網路犯罪、金正恩、韓朝關係、食品、經濟、貧窮、中國、烏克蘭
 
-> 原文出處：[朝鮮烤肉店熱潮：戰爭與網絡犯罪帶來大量資金推波助瀾](https://www.bbc.com/zhongwen/articles/c8vg24d63zw4o/trad?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 解酒：你常吃的食物可能讓你的宿醉更糟糕——喝酒後不妨試試這四種替代選擇
@@ -3311,8 +3245,6 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
 
 標籤：Hangover、Alcohol、食品、健康衛生、酗酒、醫學研究、公眾假期、春節、英國、飲食與營養
-
-> 原文出處：[解酒：你常吃的食物可能讓你的宿醉更糟糕——喝酒後不妨試試這四種替代選擇](https://www.bbc.com/zhongwen/articles/c5evrl2wlmm8o/trad?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -3405,8 +3337,6 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
 
 標籤：心理健康、健康衛生、社會、網紅、社交媒體
-
-> 原文出處：[為何擁抱獨處有助改善心理健康](https://www.bbc.com/zhongwen/articles/c920xj07mp13o/trad?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -3532,8 +3462,6 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 標籤：健康衛生、社交媒體、Skin Care、Self-care、個人護理、科學天地、TikTok、互聯網、假消息
 
-> 原文出處：[#ShowerTok：「洗過頭」了嗎？來揭開洗澡迷思真相](https://www.bbc.com/zhongwen/articles/c8r4g7642v1no/trad?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 美國 NASA 南希·格雷斯·羅曼太空望遠鏡首批圖像曝光
@@ -3639,8 +3567,6 @@ NASA戈達德太空飛行中心（Goddard Space Flight Center）羅曼太空望�
 本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
 
 標籤：Telescope、天文學、科學天地、外太空、美國太空總署（NASA）、Dark Energy、航天
-
-> 原文出處：[美國 NASA 南希·格雷斯·羅曼太空望遠鏡首批圖像曝光](https://www.bbc.com/zhongwen/articles/cwp80p18g210o/trad?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -3787,5 +3713,3 @@ BBC於4月取得了詳細的炸彈製作指南；四個月後，當我們重新�
 本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
 
 標籤：技術新知、電腦安全、科學天地、人工智慧、威爾士（威爾斯）、防衛事務、反恐、爆炸、炸彈處置、英國
-
-> 原文出處：[AI告訴BBC如何製造並引爆炸彈](https://www.bbc.com/zhongwen/articles/c5rmgpnrd11jo/trad?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準

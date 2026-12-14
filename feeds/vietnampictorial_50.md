@@ -44,8 +44,6 @@
 
 標籤：越共中央总书记
 
-> 原文出處：[越共中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人](https://vietnam.vnanet.vn/chinese/tin-van/%E8%B6%8A%E5%85%B1%E4%B8%AD%E5%A4%AE%E6%80%BB%E4%B9%A6%E8%AE%B0%E3%80%81%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E8%8B%8F%E6%9E%97%E5%9C%A8%E7%BE%8E%E5%9B%BD%E4%BC%9A%E8%A7%81jadestone-energy%E5%92%8Ccarlyle-aviation-partners%E5%85%AC%E5%8F%B8%E8%B4%9F%E8%B4%A3%E4%BA%BA-482065.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 越南国会主席陈青敏和夫人参观俄罗斯国立特列季亚科夫画廊
@@ -99,8 +97,6 @@
 2026年会安国际灯笼节开幕 8个国家12个代表团参加
 
 標籤：越南国会主席陈青敏和夫人参观俄罗斯国立特列季亚科夫画廊
-
-> 原文出處：[越南国会主席陈青敏和夫人参观俄罗斯国立特列季亚科夫画廊](https://vietnam.vnanet.vn/chinese/tin-tuc/%E8%B6%8A%E5%8D%97%E5%9B%BD%E4%BC%9A%E4%B8%BB%E5%B8%AD%E9%99%88%E9%9D%92%E6%95%8F%E5%92%8C%E5%A4%AB%E4%BA%BA%E5%8F%82%E8%A7%82%E4%BF%84%E7%BD%97%E6%96%AF%E5%9B%BD%E7%AB%8B%E7%89%B9%E5%88%97%E5%AD%A3%E4%BA%9A%E7%A7%91%E5%A4%AB%E7%94%BB%E5%BB%8A-481824.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -174,8 +170,6 @@
 
 標籤：越共中央总书记、国家主席苏林启程赴美出席二十国集团峰会并在美国开展双边活动
 
-> 原文出處：[越共中央总书记、国家主席苏林启程赴美出席二十国集团峰会并在美国开展双边活动](https://vietnam.vnanet.vn/chinese/tin-van/%E8%B6%8A%E5%85%B1%E4%B8%AD%E5%A4%AE%E6%80%BB%E4%B9%A6%E8%AE%B0%E3%80%81%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E8%8B%8F%E6%9E%97%E5%90%AF%E7%A8%8B%E8%B5%B4%E7%BE%8E%E5%87%BA%E5%B8%AD%E4%BA%8C%E5%8D%81%E5%9B%BD%E9%9B%86%E5%9B%A2%E5%B3%B0%E4%BC%9A%E5%B9%B6%E5%9C%A8%E7%BE%8E%E5%9B%BD%E5%BC%80%E5%B1%95%E5%8F%8C%E8%BE%B9%E6%B4%BB%E5%8A%A8-481814.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 芒族“芒巫”：越南第18项列入联合国教科文组织名录的文化遗产
@@ -246,8 +240,6 @@
 
 標籤：芒族“芒巫”：越南第18项列入联合国教科文组织名录的文化遗产
 
-> 原文出處：[芒族“芒巫”：越南第18项列入联合国教科文组织名录的文化遗产](https://vietnam.vnanet.vn/chinese/long-form/%E8%8A%92%E6%97%8F%E8%8A%92%E5%B7%AB%EF%BC%9A%E8%B6%8A%E5%8D%97%E7%AC%AC18%E9%A1%B9%E5%88%97%E5%85%A5%E8%81%94%E5%90%88%E5%9B%BD%E6%95%99%E7%A7%91%E6%96%87%E7%BB%84%E7%BB%87%E5%90%8D%E5%BD%95%E7%9A%84%E6%96%87%E5%8C%96%E9%81%97%E4%BA%A7-481500.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 越共中央总书记、国家主席苏林出席2026年越南国际防务展开幕式
@@ -277,8 +269,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F10%2Fvna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-khai-mac-trien-lam-quoc-phong-quoc-te-viet-nam-2026-921132210-10-17-30.jpg&q=75"></div>
 
 標籤：越共中央总书记、国家主席苏林出席2026年越南国际防务展开幕式
-
-> 原文出處：[越共中央总书记、国家主席苏林出席2026年越南国际防务展开幕式](https://vietnam.vnanet.vn/chinese/long-form/%E8%B6%8A%E5%85%B1%E4%B8%AD%E5%A4%AE%E6%80%BB%E4%B9%A6%E8%AE%B0%E3%80%81%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E8%8B%8F%E6%9E%97%E5%87%BA%E5%B8%AD2026%E5%B9%B4%E8%B6%8A%E5%8D%97%E5%9B%BD%E9%99%85%E9%98%B2%E5%8A%A1%E5%B1%95%E5%BC%80%E5%B9%95%E5%BC%8F-481496.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -317,8 +307,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F18%2Fvna-potal-ha-noi-yoga-cuoi-khoi-nguon-sang-tao-tai-cho-dong-xuan-916106318-11-13-50.jpg&q=75"></div>
 
 標籤：“大笑瑜伽”在同春市场激发创意
-
-> 原文出處：[“大笑瑜伽”在同春市场激发创意](https://vietnam.vnanet.vn/chinese/long-form/%E5%A4%A7%E7%AC%91%E7%91%9C%E4%BC%BD%E5%9C%A8%E5%90%8C%E6%98%A5%E5%B8%82%E5%9C%BA%E6%BF%80%E5%8F%91%E5%88%9B%E6%84%8F-481275.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -362,8 +350,6 @@
 
 標籤：拔河——连接多元文化的遗产
 
-> 原文出處：[拔河——连接多元文化的遗产](https://vietnam.vnanet.vn/chinese/long-form/%E6%8B%94%E6%B2%B3%E2%80%94%E2%80%94%E8%BF%9E%E6%8E%A5%E5%A4%9A%E5%85%83%E6%96%87%E5%8C%96%E7%9A%84%E9%81%97%E4%BA%A7-481283.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 越南在韩国大力推进旅游推介与商贸对接
@@ -400,8 +386,6 @@
 
 標籤：越南在韩国大力推进旅游推介与商贸对接
 
-> 原文出處：[越南在韩国大力推进旅游推介与商贸对接](https://vietnam.vnanet.vn/chinese/tin-tuc/%E8%B6%8A%E5%8D%97%E5%9C%A8%E9%9F%A9%E5%9B%BD%E5%A4%A7%E5%8A%9B%E6%8E%A8%E8%BF%9B%E6%97%85%E6%B8%B8%E6%8E%A8%E4%BB%8B%E4%B8%8E%E5%95%86%E8%B4%B8%E5%AF%B9%E6%8E%A5-481247.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 越南12岁杂技新秀在俄罗斯国际杂技节荣获金奖
@@ -437,8 +421,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F05%2F75-8-18-52.jpg&q=75" alt="2026年会安国际灯笼节开幕 8个国家12个代表团参加"></div><p align="center"><em>2026年会安国际灯笼节开幕 8个国家12个代表团参加</em></p>
 
 標籤：越南12岁杂技新秀在俄罗斯国际杂技节荣获金奖
-
-> 原文出處：[越南12岁杂技新秀在俄罗斯国际杂技节荣获金奖](https://vietnam.vnanet.vn/chinese/tin-tuc/%E8%B6%8A%E5%8D%9712%E5%B2%81%E6%9D%82%E6%8A%80%E6%96%B0%E7%A7%80%E5%9C%A8%E4%BF%84%E7%BD%97%E6%96%AF%E5%9B%BD%E9%99%85%E6%9D%82%E6%8A%80%E8%8A%82%E8%8D%A3%E8%8E%B7%E9%87%91%E5%A5%96-481245.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -492,8 +474,6 @@
 
 標籤：越南与马尔代夫合作迎来新机遇
 
-> 原文出處：[越南与马尔代夫合作迎来新机遇](https://vietnam.vnanet.vn/chinese/tin-tuc/%E8%B6%8A%E5%8D%97%E4%B8%8E%E9%A9%AC%E5%B0%94%E4%BB%A3%E5%A4%AB%E5%90%88%E4%BD%9C%E8%BF%8E%E6%9D%A5%E6%96%B0%E6%9C%BA%E9%81%87-481056.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 时评：真相——社交媒体用户的文化标尺
@@ -525,8 +505,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F19%2F219-14-33-26.jpg&q=75" alt="越南正式接任2027年APEC东道主"></div><p align="center"><em>越南正式接任2027年APEC东道主</em></p>
 
 標籤：时评：真相——社交媒体用户的文化标尺
-
-> 原文出處：[时评：真相——社交媒体用户的文化标尺](https://vietnam.vnanet.vn/chinese/tin-tuc/%E6%97%B6%E8%AF%84%EF%BC%9A%E7%9C%9F%E7%9B%B8%E2%80%94%E2%80%94%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E7%94%A8%E6%88%B7%E7%9A%84%E6%96%87%E5%8C%96%E6%A0%87%E5%B0%BA-481826.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -592,8 +570,6 @@
 
 標籤：越南与塔吉克斯坦发表关于发展两国友好和全面互利合作关系的联合声明
 
-> 原文出處：[越南与塔吉克斯坦发表关于发展两国友好和全面互利合作关系的联合声明](https://vietnam.vnanet.vn/chinese/tin-tuc/%E8%B6%8A%E5%8D%97%E4%B8%8E%E5%A1%94%E5%90%89%E5%85%8B%E6%96%AF%E5%9D%A6%E5%8F%91%E8%A1%A8%E5%85%B3%E4%BA%8E%E5%8F%91%E5%B1%95%E4%B8%A4%E5%9B%BD%E5%8F%8B%E5%A5%BD%E5%92%8C%E5%85%A8%E9%9D%A2%E4%BA%92%E5%88%A9%E5%90%88%E4%BD%9C%E5%85%B3%E7%B3%BB%E7%9A%84%E8%81%94%E5%90%88%E5%A3%B0%E6%98%8E-481450.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 2026年越南国际防务展：越南海陆空重器同台
@@ -649,8 +625,6 @@ TP-150型教练巡逻机。图自越通社
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
 
 標籤：2026年越南国际防务展：越南海陆空重器同台
-
-> 原文出處：[2026年越南国际防务展：越南海陆空重器同台](https://vietnam.vnanet.vn/chinese/tin-van/2026%E5%B9%B4%E8%B6%8A%E5%8D%97%E5%9B%BD%E9%99%85%E9%98%B2%E5%8A%A1%E5%B1%95%EF%BC%9A%E8%B6%8A%E5%8D%97%E6%B5%B7%E9%99%86%E7%A9%BA%E9%87%8D%E5%99%A8%E5%90%8C%E5%8F%B0-482038.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -736,8 +710,6 @@ TP-150型教练巡逻机。图自越通社
 
 標籤：2026年越南国际防务展：系列研讨会搭建国防工业国际合作新桥梁
 
-> 原文出處：[2026年越南国际防务展：系列研讨会搭建国防工业国际合作新桥梁](https://vietnam.vnanet.vn/chinese/tin-van/2026%E5%B9%B4%E8%B6%8A%E5%8D%97%E5%9B%BD%E9%99%85%E9%98%B2%E5%8A%A1%E5%B1%95%EF%BC%9A%E7%B3%BB%E5%88%97%E7%A0%94%E8%AE%A8%E4%BC%9A%E6%90%AD%E5%BB%BA%E5%9B%BD%E9%98%B2%E5%B7%A5%E4%B8%9A%E5%9B%BD%E9%99%85%E5%90%88%E4%BD%9C%E6%96%B0%E6%A1%A5%E6%A2%81-482037.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀
@@ -792,8 +764,6 @@ TP-150型教练巡逻机。图自越通社
 
 標籤：越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀
 
-> 原文出處：[越南政府副总理胡国勇：为各民族年轻一代奋发向上插上翅膀](https://vietnam.vnanet.vn/chinese/tin-van/%E8%B6%8A%E5%8D%97%E6%94%BF%E5%BA%9C%E5%89%AF%E6%80%BB%E7%90%86%E8%83%A1%E5%9B%BD%E5%8B%87%EF%BC%9A%E4%B8%BA%E5%90%84%E6%B0%91%E6%97%8F%E5%B9%B4%E8%BD%BB%E4%B8%80%E4%BB%A3%E5%A5%8B%E5%8F%91%E5%90%91%E4%B8%8A%E6%8F%92%E4%B8%8A%E7%BF%85%E8%86%80-482036.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 越南希望美国及国际友人继续在新时代新征程上给予支持
@@ -841,8 +811,6 @@ TP-150型教练巡逻机。图自越通社
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
 
 標籤：越南希望美国及国际友人继续在新时代新征程上给予支持
-
-> 原文出處：[越南希望美国及国际友人继续在新时代新征程上给予支持](https://vietnam.vnanet.vn/chinese/tin-van/%E8%B6%8A%E5%8D%97%E5%B8%8C%E6%9C%9B%E7%BE%8E%E5%9B%BD%E5%8F%8A%E5%9B%BD%E9%99%85%E5%8F%8B%E4%BA%BA%E7%BB%A7%E7%BB%AD%E5%9C%A8%E6%96%B0%E6%97%B6%E4%BB%A3%E6%96%B0%E5%BE%81%E7%A8%8B%E4%B8%8A%E7%BB%99%E4%BA%88%E6%94%AF%E6%8C%81-482035.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -925,8 +893,6 @@ TP-150型教练巡逻机。图自越通社
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
 
 標籤：2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔
-
-> 原文出處：[2026年越南国际防务展：越南与各合作伙伴的国防工业合作前景广阔](https://vietnam.vnanet.vn/chinese/tin-van/2026%E5%B9%B4%E8%B6%8A%E5%8D%97%E5%9B%BD%E9%99%85%E9%98%B2%E5%8A%A1%E5%B1%95%EF%BC%9A%E8%B6%8A%E5%8D%97%E4%B8%8E%E5%90%84%E5%90%88%E4%BD%9C%E4%BC%99%E4%BC%B4%E7%9A%84%E5%9B%BD%E9%98%B2%E5%B7%A5%E4%B8%9A%E5%90%88%E4%BD%9C%E5%89%8D%E6%99%AF%E5%B9%BF%E9%98%94-482034.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1022,8 +988,6 @@ TP-150型教练巡逻机。图自越通社
 
 標籤：越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间
 
-> 原文出處：[越共中央总书记、国家主席苏林出席G20峰会：彰显国家地位 拓展合作与发展空间](https://vietnam.vnanet.vn/chinese/tin-van/%E8%B6%8A%E5%85%B1%E4%B8%AD%E5%A4%AE%E6%80%BB%E4%B9%A6%E8%AE%B0%E3%80%81%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E8%8B%8F%E6%9E%97%E5%87%BA%E5%B8%ADg20%E5%B3%B0%E4%BC%9A%EF%BC%9A%E5%BD%B0%E6%98%BE%E5%9B%BD%E5%AE%B6%E5%9C%B0%E4%BD%8D-%E6%8B%93%E5%B1%95%E5%90%88%E4%BD%9C%E4%B8%8E%E5%8F%91%E5%B1%95%E7%A9%BA%E9%97%B4-482033.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 2026年前11个月，越南对外投资资金达 34.6 亿美元
@@ -1092,8 +1056,6 @@ TP-150型教练巡逻机。图自越通社
 
 標籤：2026年前11个月、越南对外投资资金达 34.6 亿美元
 
-> 原文出處：[2026年前11个月，越南对外投资资金达 34.6 亿美元](https://vietnam.vnanet.vn/chinese/tin-van/2026%E5%B9%B4%E5%89%8D11%E4%B8%AA%E6%9C%88%EF%BC%8C%E8%B6%8A%E5%8D%97%E5%AF%B9%E5%A4%96%E6%8A%95%E8%B5%84%E8%B5%84%E9%87%91%E8%BE%BE-346-%E4%BA%BF%E7%BE%8E%E5%85%83-481951.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程
@@ -1143,8 +1105,6 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
 
 標籤：越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程
-
-> 原文出處：[越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程](https://vietnam.vnanet.vn/chinese/tin-van/%E8%B6%8A%E5%85%B1%E4%B8%AD%E5%A4%AE%E6%80%BB%E4%B9%A6%E8%AE%B0%E3%80%81%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E8%8B%8F%E6%9E%97%E6%8A%B5%E8%BE%BE%E8%BF%88%E9%98%BF%E5%AF%86-%E5%BC%80%E5%A7%8B%E8%AE%BF%E7%BE%8E%E8%A1%8C%E7%A8%8B-481950.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1213,8 +1173,6 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
 
 標籤：2026年前11个月货物进出口总额增长 35.2%
-
-> 原文出處：[2026年前11个月货物进出口总额增长 35.2%](https://vietnam.vnanet.vn/chinese/tin-van/2026%E5%B9%B4%E5%89%8D11%E4%B8%AA%E6%9C%88%E8%B4%A7%E7%89%A9%E8%BF%9B%E5%87%BA%E5%8F%A3%E6%80%BB%E9%A2%9D%E5%A2%9E%E9%95%BF-352-481949.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1299,8 +1257,6 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
 
 標籤：越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章
-
-> 原文出處：[越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章](https://vietnam.vnanet.vn/chinese/tin-van/%E8%B6%8A%E5%8D%97%E4%B8%8E%E5%A1%94%E5%90%89%E5%85%8B%E6%96%AF%E5%9D%A6%E6%B7%B1%E5%8C%96%E4%BC%A0%E7%BB%9F%E5%8F%8B%E5%A5%BD%E5%90%88%E4%BD%9C-%E5%BC%80%E5%90%AF%E5%8F%8C%E8%BE%B9%E5%85%B3%E7%B3%BB%E6%96%B0%E7%AF%87%E7%AB%A0-481948.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1389,8 +1345,6 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
 
 標籤：越南与保加利亚分享核电和灵活电力系统经验
-
-> 原文出處：[越南与保加利亚分享核电和灵活电力系统经验](https://vietnam.vnanet.vn/chinese/tin-van/%E8%B6%8A%E5%8D%97%E4%B8%8E%E4%BF%9D%E5%8A%A0%E5%88%A9%E4%BA%9A%E5%88%86%E4%BA%AB%E6%A0%B8%E7%94%B5%E5%92%8C%E7%81%B5%E6%B4%BB%E7%94%B5%E5%8A%9B%E7%B3%BB%E7%BB%9F%E7%BB%8F%E9%AA%8C-481947.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1481,8 +1435,6 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
 
 標籤：越南入境人员防疫规定
-
-> 原文出處：[越南入境人员防疫规定](https://vietnam.vnanet.vn/chinese/tin-van/%E8%B6%8A%E5%8D%97%E5%85%A5%E5%A2%83%E4%BA%BA%E5%91%98%E9%98%B2%E7%96%AB%E8%A7%84%E5%AE%9A-292145.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1618,8 +1570,6 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 標籤：2027 APEC年：越南为塑造区域议程作出贡献
 
-> 原文出處：[2027 APEC年：越南为塑造区域议程作出贡献](https://vietnam.vnanet.vn/chinese/tin-tuc/2027-apec%E5%B9%B4%EF%BC%9A%E8%B6%8A%E5%8D%97%E4%B8%BA%E5%A1%91%E9%80%A0%E5%8C%BA%E5%9F%9F%E8%AE%AE%E7%A8%8B%E4%BD%9C%E5%87%BA%E8%B4%A1%E7%8C%AE-480714.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 传统武术——连接越南与世界的新桥梁
@@ -1724,8 +1674,6 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 標籤：传统武术——连接越南与世界的新桥梁
 
-> 原文出處：[传统武术——连接越南与世界的新桥梁](https://vietnam.vnanet.vn/chinese/tin-tuc/%E4%BC%A0%E7%BB%9F%E6%AD%A6%E6%9C%AF%E2%80%94%E2%80%94%E8%BF%9E%E6%8E%A5%E8%B6%8A%E5%8D%97%E4%B8%8E%E4%B8%96%E7%95%8C%E7%9A%84%E6%96%B0%E6%A1%A5%E6%A2%81-479657.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 烟火气里的“无界课堂”
@@ -1808,8 +1756,6 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 標籤：烟火气里的“无界课堂”
 
-> 原文出處：[烟火气里的“无界课堂”](https://vietnam.vnanet.vn/chinese/long-form/%E7%83%9F%E7%81%AB%E6%B0%94%E9%87%8C%E7%9A%84%E6%97%A0%E7%95%8C%E8%AF%BE%E5%A0%82-479010.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 越南旅游业力争在2027年实现新突破
@@ -1845,8 +1791,6 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F03%2F13-0-21-34.jpg&q=70" alt="北宁市在2026年水果节期间推出93条免费旅游线路"></div><p align="center"><em>北宁市在2026年水果节期间推出93条免费旅游线路</em></p>
 
 標籤：越南旅游业力争在2027年实现新突破
-
-> 原文出處：[越南旅游业力争在2027年实现新突破](https://vietnam.vnanet.vn/chinese/tin-tuc/%E8%B6%8A%E5%8D%97%E6%97%85%E6%B8%B8%E4%B8%9A%E5%8A%9B%E4%BA%89%E5%9C%A82027%E5%B9%B4%E5%AE%9E%E7%8E%B0%E6%96%B0%E7%AA%81%E7%A0%B4-481825.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1884,8 +1828,6 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 標籤：越南河粉荟萃 南北风味开启香飘世界新征程
 
-> 原文出處：[越南河粉荟萃 南北风味开启香飘世界新征程](https://vietnam.vnanet.vn/chinese/tin-tuc/%E8%B6%8A%E5%8D%97%E6%B2%B3%E7%B2%89%E8%8D%9F%E8%90%83-%E5%8D%97%E5%8C%97%E9%A3%8E%E5%91%B3%E5%BC%80%E5%90%AF%E9%A6%99%E9%A3%98%E4%B8%96%E7%95%8C%E6%96%B0%E5%BE%81%E7%A8%8B-481960.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 加大旅游推广力度 深挖越印旅游合作潜力
@@ -1922,8 +1864,6 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 標籤：加大旅游推广力度 深挖越印旅游合作潜力
 
-> 原文出處：[加大旅游推广力度 深挖越印旅游合作潜力](https://vietnam.vnanet.vn/chinese/tin-tuc/%E5%8A%A0%E5%A4%A7%E6%97%85%E6%B8%B8%E6%8E%A8%E5%B9%BF%E5%8A%9B%E5%BA%A6-%E6%B7%B1%E6%8C%96%E8%B6%8A%E5%8D%B0%E6%97%85%E6%B8%B8%E5%90%88%E4%BD%9C%E6%BD%9C%E5%8A%9B-481614.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 越南河粉的故事：从一道美食到文化象征的漫长历程
@@ -1957,8 +1897,6 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F10%2F03%2F73-8-40-28.png&q=75" alt="越南蒜辣鱼露入选全球最美味蘸料前三名"></div><p align="center"><em>越南蒜辣鱼露入选全球最美味蘸料前三名</em></p>
 
 標籤：越南河粉的故事：从一道美食到文化象征的漫长历程
-
-> 原文出處：[越南河粉的故事：从一道美食到文化象征的漫长历程](https://vietnam.vnanet.vn/chinese/tin-tuc/%E8%B6%8A%E5%8D%97%E6%B2%B3%E7%B2%89%E7%9A%84%E6%95%85%E4%BA%8B%EF%BC%9A%E4%BB%8E%E4%B8%80%E9%81%93%E7%BE%8E%E9%A3%9F%E5%88%B0%E6%96%87%E5%8C%96%E8%B1%A1%E5%BE%81%E7%9A%84%E6%BC%AB%E9%95%BF%E5%8E%86%E7%A8%8B-481246.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2006,8 +1944,6 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F09%2F18%2Fpotal-doan-the-thao-viet-nam-du-le-thuong-co-asiad-20-9032657-218-21-39-25.png&q=75" alt="越南国旗在2026年亚运会赛场飘扬"></div><p align="center"><em>越南国旗在2026年亚运会赛场飘扬</em></p>
 
-> 原文出處：[数百名运动员报名参加2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛](https://vietnam.vnanet.vn/chinese/tin-tuc/%E6%95%B0%E7%99%BE%E5%90%8D%E8%BF%90%E5%8A%A8%E5%91%98%E6%8A%A5%E5%90%8D%E5%8F%82%E5%8A%A02026%E5%B9%B4%E4%B8%A4%E5%9B%BD%E4%B8%80%E8%B5%9B%E9%81%93%E8%80%81%E8%A1%97%EF%BC%88%E8%B6%8A%E5%8D%97%EF%BC%89%E2%80%94%E6%B2%B3%E5%8F%A3%EF%BC%88%E4%B8%AD%E5%9B%BD%EF%BC%89%E5%9B%BD%E9%99%85%E8%87%AA%E8%A1%8C%E8%BD%A6%E8%B5%9B-482040.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 新马戏成为全球新趋势
@@ -2049,8 +1985,6 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F09%2F18%2Fvna-potal-khai-mac-lien-hoan-nhac-jazz-quoc-te-ha-noi-2026-903208318-10-26-0.jpg&q=75" alt="2026年河内国际爵士音乐节开幕"></div><p align="center"><em>2026年河内国际爵士音乐节开幕</em></p>
 
 標籤：新马戏成为全球新趋势
-
-> 原文出處：[新马戏成为全球新趋势](https://vietnam.vnanet.vn/chinese/tin-tuc/%E6%96%B0%E9%A9%AC%E6%88%8F%E6%88%90%E4%B8%BA%E5%85%A8%E7%90%83%E6%96%B0%E8%B6%8B%E5%8A%BF-481961.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2104,8 +2038,6 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 標籤：让越南语在多元文化背景下薪火相传
 
-> 原文出處：[让越南语在多元文化背景下薪火相传](https://vietnam.vnanet.vn/chinese/tin-tuc/%E8%AE%A9%E8%B6%8A%E5%8D%97%E8%AF%AD%E5%9C%A8%E5%A4%9A%E5%85%83%E6%96%87%E5%8C%96%E8%83%8C%E6%99%AF%E4%B8%8B%E8%96%AA%E7%81%AB%E7%9B%B8%E4%BC%A0-481615.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 巨型灯笼上的500张竹根雕刻人脸
@@ -2144,8 +2076,6 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 標籤：巨型灯笼上的500张竹根雕刻人脸
 
-> 原文出處：[巨型灯笼上的500张竹根雕刻人脸](https://vietnam.vnanet.vn/chinese/tin-tuc/%E5%B7%A8%E5%9E%8B%E7%81%AF%E7%AC%BC%E4%B8%8A%E7%9A%84500%E5%BC%A0%E7%AB%B9%E6%A0%B9%E9%9B%95%E5%88%BB%E4%BA%BA%E8%84%B8-481451.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 2026年越南OCOP产品节吸引逾30万人次 成交额近4000亿越盾
@@ -2177,8 +2107,6 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F23%2Fvna-potal-can-tho-trinh-dien-cong-nghe-tien-tien-trong-san-xuat-lua-chat-luong-cao-phat-thai-thap-917246623-8-58-6.jpg&q=75" alt="第二届越南国际稻米产业节开幕"></div><p align="center"><em>第二届越南国际稻米产业节开幕</em></p>
 
 標籤：2026年越南OCOP产品节吸引逾30万人次 成交额近4000亿越盾
-
-> 原文出處：[2026年越南OCOP产品节吸引逾30万人次 成交额近4000亿越盾](https://vietnam.vnanet.vn/chinese/tin-tuc/2026%E5%B9%B4%E8%B6%8A%E5%8D%97ocop%E4%BA%A7%E5%93%81%E8%8A%82%E5%90%B8%E5%BC%95%E9%80%BE30%E4%B8%87%E4%BA%BA%E6%AC%A1-%E6%88%90%E4%BA%A4%E9%A2%9D%E8%BF%914000%E4%BA%BF%E8%B6%8A%E7%9B%BE-481058.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2228,8 +2156,6 @@ Saigon Co.op 副总经理阮玉胜表示，企业应将礼品市场作为提升�
 
 標籤：越南年货礼品市场提前升温
 
-> 原文出處：[越南年货礼品市场提前升温](https://vietnam.vnanet.vn/chinese/tin-tuc/%E8%B6%8A%E5%8D%97%E5%B9%B4%E8%B4%A7%E7%A4%BC%E5%93%81%E5%B8%82%E5%9C%BA%E6%8F%90%E5%89%8D%E5%8D%87%E6%B8%A9-481959.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 越南老街推动与中国云南之间的跨境经济和物流合作
@@ -2265,8 +2191,6 @@ Saigon Co.op 副总经理阮玉胜表示，企业应将礼品市场作为提升�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F23%2Fvna-potal-can-tho-trinh-dien-cong-nghe-tien-tien-trong-san-xuat-lua-chat-luong-cao-phat-thai-thap-917246623-8-58-6.jpg&q=75" alt="第二届越南国际稻米产业节开幕"></div><p align="center"><em>第二届越南国际稻米产业节开幕</em></p>
 
 標籤：越南老街推动与中国云南之间的跨境经济和物流合作
-
-> 原文出處：[越南老街推动与中国云南之间的跨境经济和物流合作](https://vietnam.vnanet.vn/chinese/tin-tuc/%E8%B6%8A%E5%8D%97%E8%80%81%E8%A1%97%E6%8E%A8%E5%8A%A8%E4%B8%8E%E4%B8%AD%E5%9B%BD%E4%BA%91%E5%8D%97%E4%B9%8B%E9%97%B4%E7%9A%84%E8%B7%A8%E5%A2%83%E7%BB%8F%E6%B5%8E%E5%92%8C%E7%89%A9%E6%B5%81%E5%90%88%E4%BD%9C-480864.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2316,8 +2240,6 @@ Saigon Co.op 副总经理阮玉胜表示，企业应将礼品市场作为提升�
 
 標籤：河内发挥老年人资源优势 发展银发经济
 
-> 原文出處：[河内发挥老年人资源优势 发展银发经济](https://vietnam.vnanet.vn/chinese/tin-tuc/%E6%B2%B3%E5%86%85%E5%8F%91%E6%8C%A5%E8%80%81%E5%B9%B4%E4%BA%BA%E8%B5%84%E6%BA%90%E4%BC%98%E5%8A%BF-%E5%8F%91%E5%B1%95%E9%93%B6%E5%8F%91%E7%BB%8F%E6%B5%8E-480716.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 2026年越南“一乡一品”节首次在胡志明市举办
@@ -2353,8 +2275,6 @@ Saigon Co.op 副总经理阮玉胜表示，企业应将礼品市场作为提升�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F23%2Fvna-potal-can-tho-trinh-dien-cong-nghe-tien-tien-trong-san-xuat-lua-chat-luong-cao-phat-thai-thap-917246623-8-58-6.jpg&q=75" alt="第二届越南国际稻米产业节开幕"></div><p align="center"><em>第二届越南国际稻米产业节开幕</em></p>
 
 標籤：2026年越南“一乡一品”节首次在胡志明市举办
-
-> 原文出處：[2026年越南“一乡一品”节首次在胡志明市举办](https://vietnam.vnanet.vn/chinese/tin-tuc/2026%E5%B9%B4%E8%B6%8A%E5%8D%97%E4%B8%80%E4%B9%A1%E4%B8%80%E5%93%81%E8%8A%82%E9%A6%96%E6%AC%A1%E5%9C%A8%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E4%B8%BE%E5%8A%9E-480423.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2403,8 +2323,6 @@ Saigon Co.op 副总经理阮玉胜表示，企业应将礼品市场作为提升�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F12%2F1012-21-56-5.jpg&q=75" alt="北宁省加强与中国企业合作"></div><p align="center"><em>北宁省加强与中国企业合作</em></p>
 
 標籤：越南留华青年知识分子网络正式成立
-
-> 原文出處：[越南留华青年知识分子网络正式成立](https://vietnam.vnanet.vn/chinese/tin-tuc/%E8%B6%8A%E5%8D%97%E7%95%99%E5%8D%8E%E9%9D%92%E5%B9%B4%E7%9F%A5%E8%AF%86%E5%88%86%E5%AD%90%E7%BD%91%E7%BB%9C%E6%AD%A3%E5%BC%8F%E6%88%90%E7%AB%8B-482039.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2455,8 +2373,6 @@ Saigon Co.op 副总经理阮玉胜表示，企业应将礼品市场作为提升�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F12%2F1012-21-56-5.jpg&q=75" alt="北宁省加强与中国企业合作"></div><p align="center"><em>北宁省加强与中国企业合作</em></p>
 
 標籤：在华越南侨胞愿贡献智慧、汇聚资源助力国家发展
-
-> 原文出處：[在华越南侨胞愿贡献智慧、汇聚资源助力国家发展](https://vietnam.vnanet.vn/chinese/tin-tuc/%E5%9C%A8%E5%8D%8E%E8%B6%8A%E5%8D%97%E4%BE%A8%E8%83%9E%E6%84%BF%E8%B4%A1%E7%8C%AE%E6%99%BA%E6%85%A7%E3%80%81%E6%B1%87%E8%81%9A%E8%B5%84%E6%BA%90%E5%8A%A9%E5%8A%9B%E5%9B%BD%E5%AE%B6%E5%8F%91%E5%B1%95-481616.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2516,8 +2432,6 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 越南最高领导人出席2026年APEC会议助力推动发展经验分享、增进共识、深化多边合作
 
-> 原文出處：[2027 APEC “越南年”：彰显越南外交地位与战略担当：彰显越南外交地位与战略担当](https://vietnam.vnanet.vn/chinese/tin-tuc/2027-apec-%E8%B6%8A%E5%8D%97%E5%B9%B4%EF%BC%9A%E5%BD%B0%E6%98%BE%E8%B6%8A%E5%8D%97%E5%A4%96%E4%BA%A4%E5%9C%B0%E4%BD%8D%E4%B8%8E%E6%88%98%E7%95%A5%E6%8B%85%E5%BD%93%EF%BC%9A%E5%BD%B0%E6%98%BE%E8%B6%8A%E5%8D%97%E5%A4%96%E4%BA%A4%E5%9C%B0%E4%BD%8D%E4%B8%8E%E6%88%98%E7%95%A5%E6%8B%85%E5%BD%93-480587.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 中国专家：越南有望在2027年APEC会议上推动包容性增长与创新合作
@@ -2576,8 +2490,6 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 標籤：中国专家：越南有望在2027年APEC会议上推动包容性增长与创新合作
 
-> 原文出處：[中国专家：越南有望在2027年APEC会议上推动包容性增长与创新合作](https://vietnam.vnanet.vn/chinese/tin-tuc/%E4%B8%AD%E5%9B%BD%E4%B8%93%E5%AE%B6%EF%BC%9A%E8%B6%8A%E5%8D%97%E6%9C%89%E6%9C%9B%E5%9C%A82027%E5%B9%B4apec%E4%BC%9A%E8%AE%AE%E4%B8%8A%E6%8E%A8%E5%8A%A8%E5%8C%85%E5%AE%B9%E6%80%A7%E5%A2%9E%E9%95%BF%E4%B8%8E%E5%88%9B%E6%96%B0%E5%90%88%E4%BD%9C-480067.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 越中鲜果供应链对接论坛为双方企业创造洽谈平台
@@ -2623,8 +2535,6 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F12%2F1012-21-56-5.jpg&q=75" alt="北宁省加强与中国企业合作"></div><p align="center"><em>北宁省加强与中国企业合作</em></p>
 
 標籤：越中鲜果供应链对接论坛为双方企业创造洽谈平台
-
-> 原文出處：[越中鲜果供应链对接论坛为双方企业创造洽谈平台](https://vietnam.vnanet.vn/chinese/tin-tuc/%E8%B6%8A%E4%B8%AD%E9%B2%9C%E6%9E%9C%E4%BE%9B%E5%BA%94%E9%93%BE%E5%AF%B9%E6%8E%A5%E8%AE%BA%E5%9D%9B%E4%B8%BA%E5%8F%8C%E6%96%B9%E4%BC%81%E4%B8%9A%E5%88%9B%E9%80%A0%E6%B4%BD%E8%B0%88%E5%B9%B3%E5%8F%B0-479904.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2684,8 +2594,6 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 標籤：越共十四届四中全会新闻公报（第二号）
 
-> 原文出處：[越共十四届四中全会新闻公报（第二号）](https://vietnam.vnanet.vn/chinese/tin-van/%E8%B6%8A%E5%85%B1%E5%8D%81%E5%9B%9B%E5%B1%8A%E5%9B%9B%E4%B8%AD%E5%85%A8%E4%BC%9A%E6%96%B0%E9%97%BB%E5%85%AC%E6%8A%A5%EF%BC%88%E7%AC%AC%E4%BA%8C%E5%8F%B7%EF%BC%89-470775.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 2027年APEC峰会：越南发挥连接作用，创造共同增长动力
@@ -2729,8 +2637,6 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
 
 標籤：2027年APEC峰会：越南发挥连接作用、创造共同增长动力
-
-> 原文出處：[2027年APEC峰会：越南发挥连接作用，创造共同增长动力](https://vietnam.vnanet.vn/chinese/tin-van/2027%E5%B9%B4apec%E5%B3%B0%E4%BC%9A%EF%BC%9A%E8%B6%8A%E5%8D%97%E5%8F%91%E6%8C%A5%E8%BF%9E%E6%8E%A5%E4%BD%9C%E7%94%A8%EF%BC%8C%E5%88%9B%E9%80%A0%E5%85%B1%E5%90%8C%E5%A2%9E%E9%95%BF%E5%8A%A8%E5%8A%9B-480193.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2808,8 +2714,6 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 標籤：科技创新和数字化转型助推工贸业增长
 
-> 原文出處：[科技创新和数字化转型助推工贸业增长](https://vietnam.vnanet.vn/chinese/tin-van/%E7%A7%91%E6%8A%80%E5%88%9B%E6%96%B0%E5%92%8C%E6%95%B0%E5%AD%97%E5%8C%96%E8%BD%AC%E5%9E%8B%E5%8A%A9%E6%8E%A8%E5%B7%A5%E8%B4%B8%E4%B8%9A%E5%A2%9E%E9%95%BF-480413.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 越南数字经济发展“令人惊叹”
@@ -2854,8 +2758,6 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 標籤：越南数字经济发展“令人惊叹”
 
-> 原文出處：[越南数字经济发展“令人惊叹”](https://vietnam.vnanet.vn/chinese/tin-tuc/%E8%B6%8A%E5%8D%97%E6%95%B0%E5%AD%97%E7%BB%8F%E6%B5%8E%E5%8F%91%E5%B1%95%E4%BB%A4%E4%BA%BA%E6%83%8A%E5%8F%B9-477396.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 越南跻身数字竞争力和人工智能领域全球前50大经济体行列
@@ -2891,5 +2793,3 @@ IMD世界竞争力中心主任阿图罗·布里斯(Arturo Bris)教授指出，�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F07%2F77-23-20-3.jpg&q=75" alt="当乡村迈入数字空间：从一个二维码到数字社区"></div><p align="center"><em>当乡村迈入数字空间：从一个二维码到数字社区</em></p>
 
 標籤：越南跻身数字竞争力和人工智能领域全球前50大经济体行列
-
-> 原文出處：[越南跻身数字竞争力和人工智能领域全球前50大经济体行列](https://vietnam.vnanet.vn/chinese/tin-tuc/%E8%B6%8A%E5%8D%97%E8%B7%BB%E8%BA%AB%E6%95%B0%E5%AD%97%E7%AB%9E%E4%BA%89%E5%8A%9B%E5%92%8C%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E9%A2%86%E5%9F%9F%E5%85%A8%E7%90%83%E5%89%8D50%E5%A4%A7%E7%BB%8F%E6%B5%8E%E4%BD%93%E8%A1%8C%E5%88%97-476734.html)｜授權：版權屬越南通訊社（VNA）旗下越南畫報及公眾｜自動轉載整理，如有出入以原文為準

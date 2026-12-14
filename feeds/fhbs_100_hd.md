@@ -8,8 +8,6 @@
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
 
-> 原文出處：[總統賴清德：讓每位選擇臺灣的人安心生活 打造包容社會](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=414&TID=1)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 雙城論壇約100人獲准來臺　陸委會：依規定審查、非刻意卡關
@@ -21,8 +19,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.fhbs594.com.tw%2Ftw%2FuFiles%2Fnews%2F7B08BB76-6E66-456F-B145-F93D19549A52.jpg&q=75"></div>
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
-
-> 原文出處：[雙城論壇約100人獲准來臺　陸委會：依規定審查、非刻意卡關](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=413&TID=1)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -36,8 +32,6 @@
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
 
-> 原文出處：[陸委會：北市府訪團名單未齊 雙城論壇陸方層級添變數](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=412&TID=1)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 陸委會：臺籍航空仍有餘裕 春節不需特別加班
@@ -49,8 +43,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.fhbs594.com.tw%2Ftw%2FuFiles%2Fnews%2F19195.jpg&q=75"></div>
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
-
-> 原文出處：[陸委會：臺籍航空仍有餘裕 春節不需特別加班](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=411&TID=1)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -64,8 +56,6 @@
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
 
-> 原文出處：[陳吉寧案震盪上海　陸委會：雙城論壇先看北市有沒有送件](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=409&TID=1)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 外交部「政經記者團III」訪台　聚焦台海安全、科技及民主
@@ -77,8 +67,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.fhbs594.com.tw%2Ftw%2FuFiles%2Fnews%2F%E5%A4%96%E4%BA%A4%E9%83%A8%E6%94%BF%E5%8B%99%E6%AC%A1%E9%95%B7%E5%90%B3%E5%BF%97%E4%B8%AD%E8%88%87%E3%80%8C%E6%94%BF%E7%B6%93%E8%A8%98%E8%80%85%E5%9C%98III%E3%80%8D%E8%A8%AA%E8%B3%93%E4%BA%A4%E6%B5%81%EF%BC%8C%E5%B0%B1%E5%8D%80%E5%9F%9F%E5%AE%89%E5%85%A8%E3%80%81%E5%9C%8B%E9%98%B2%E7%A7%91%E6%8A%80%E5%8F%8A%E5%8F%B0%E7%81%A3%E5%9C%8B%E9%9A%9B%E5%8F%83%E8%88%87%E7%AD%89%E8%AD%B0%E9%A1%8C%E4%BA%A4%E6%8F%9B%E6%84%8F%E8%A6%8B%E3%80%82%28%E7%85%A7%E7%89%87%E4%BE%86%E6%BA%90%EF%BC%9A%E5%A4%96%E4%BA%A4%E9%83%A8%E6%8F%90%E4%BE%9B%29.jpg&q=75"></div>
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
-
-> 原文出處：[外交部「政經記者團III」訪台　聚焦台海安全、科技及民主](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=402&TID=1)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -92,8 +80,6 @@
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
 
-> 原文出處：[總統賴清德：十傑守護國人、開拓新路　政府以百億海外圓夢基金助青年追夢](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=408&TID=1)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 美期中選舉迎新國會局勢 外交部持續聯繫厚植友台力量
@@ -105,8 +91,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.fhbs594.com.tw%2Ftw%2FuFiles%2Fnews%2FScreenshot_20261125_212837_YouTube.jpg&q=75"></div>
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
-
-> 原文出處：[美期中選舉迎新國會局勢 外交部持續聯繫厚植友台力量](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=401&TID=1)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -120,8 +104,6 @@
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
 
-> 原文出處：[推總和外交拓台美地方產業 外交部助台商深耕美國投資](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=400&TID=1)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 學者建議制定「跨境鎮壓」專法　遏阻中共對我長臂管轄
@@ -133,8 +115,6 @@
 <div align="center"><img src="https://i3.wp.com/www.fhbs594.com.tw/tw/uFiles/news/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E5%A4%A7%E9%99%B8%E5%A7%94%E5%93%A1%E6%9C%83%20%28%E5%9C%96%E7%89%87%E4%BE%86%E6%BA%90%EF%BC%9A%E5%BE%A9%E8%88%88%E9%9B%BB%E5%8F%B0%E8%A8%98%E8%80%85%E6%94%9D%29_2026112521340467250.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
-
-> 原文出處：[學者建議制定「跨境鎮壓」專法　遏阻中共對我長臂管轄](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=399&TID=1)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -148,8 +128,6 @@
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
 
-> 原文出處：[施振榮返臺稱達成APEC任務　籲別讓數位落差變AI落差](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=398&TID=1)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 川習會談臺海？梁文傑：台灣非重點　APEC接機未見國臺辦「算合理」
@@ -161,8 +139,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.fhbs594.com.tw%2Ftw%2FuFiles%2Fnews%2FS__26419312_2026112014581778307.jpg&q=75"></div>
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
-
-> 原文出處：[川習會談臺海？梁文傑：台灣非重點　APEC接機未見國臺辦「算合理」](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=397&TID=1)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -176,8 +152,6 @@
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
 
-> 原文出處：[南非逼遷我代表處 外交部：拒絕強制、持續交涉捍衛尊嚴](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=396&TID=1)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 美中俄峰會將登場 外交部：台美溝通暢通、樂見印太安全合作
@@ -189,8 +163,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.fhbs594.com.tw%2Ftw%2FuFiles%2Fnews%2FScreenshot_20261117_152042_YouTube.jpg&q=75"></div>
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
-
-> 原文出處：[美中俄峰會將登場 外交部：台美溝通暢通、樂見印太安全合作](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=395&TID=1)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -204,8 +176,6 @@
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
 
-> 原文出處：[中共海警假執法真擴權　海巡署嚴正駁斥統戰廣播](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=404&TID=1)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 外交部推動無人機外交 打造亞洲民主供應鏈樞紐
@@ -217,8 +187,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.fhbs594.com.tw%2Ftw%2FuFiles%2Fnews%2F1794294035172~2.jpg&q=75"></div>
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
-
-> 原文出處：[外交部推動無人機外交 打造亞洲民主供應鏈樞紐](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=394&TID=1)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -232,8 +200,6 @@
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
 
-> 原文出處：[Rti四語共響文化美食音樂祭12/13登場　「央廣1號」廣播車首次亮相](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=403&TID=1)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 外交部說明駐雪梨辦事處購屋進度 預計明年底前完成搬遷
@@ -245,8 +211,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.fhbs594.com.tw%2Ftw%2FuFiles%2Fnews%2F20261103_110410~2.jpg&q=75"></div>
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
-
-> 原文出處：[外交部說明駐雪梨辦事處購屋進度 預計明年底前完成搬遷](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=393&TID=1)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -260,8 +224,6 @@
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
 
-> 原文出處：[台歐民主科技論壇登場　深化AI及無人機交流](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=392&TID=1)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 黃逸豪遭中共跨境鎮壓　陸委會盼朝野支持反滲透修法
@@ -273,8 +235,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.fhbs594.com.tw%2Ftw%2FuFiles%2Fnews%2F20261022_160638.jpg&q=75"></div>
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
-
-> 原文出處：[黃逸豪遭中共跨境鎮壓　陸委會盼朝野支持反滲透修法](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=390&TID=1)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -288,8 +248,6 @@
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
 
-> 原文出處：[台籍教師遭陸拘禁逾80天　海基會籲陸方保障人民權益](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=342&TID=1)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 封鎖「台青e家」求職網　陸委會：防青年個資外洩
@@ -301,8 +259,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.fhbs594.com.tw%2Ftw%2FuFiles%2Fnews%2F%E9%99%B8%E5%A7%94%E6%9C%83%E7%99%BC%E8%A8%80%E4%BA%BA%E6%A2%81%E6%96%87%E5%82%91%E6%96%BC%E4%BE%8B%E8%A1%8C%E8%A8%98%E8%80%85%E6%9C%83%E7%99%BC%E8%A8%80.jpg&q=75"></div>
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
-
-> 原文出處：[封鎖「台青e家」求職網　陸委會：防青年個資外洩](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=341&TID=1)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -316,8 +272,6 @@
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
 
-> 原文出處：[賴總統凱達格蘭論壇提3主張 強化防衛韌性、打造「非紅供應鏈」](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=340&TID=1)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 小熊貓交流名單卡關？ 陸委會：北市未續送申請
@@ -329,8 +283,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.fhbs594.com.tw%2Ftw%2FuFiles%2Fnews%2FS__29581316_2026073111103488650.jpg&q=75"></div>
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
-
-> 原文出處：[小熊貓交流名單卡關？ 陸委會：北市未續送申請](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=339&TID=1)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -344,8 +296,6 @@
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
 
-> 原文出處：[內政部聲請解散統促黨　7縣市15宮廟遭滲透](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=338&TID=1)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 友邦史國上將訪台　外交部促增派武官深化交流
@@ -357,8 +307,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.fhbs594.com.tw%2Ftw%2FuFiles%2Fnews%2F%E5%9C%96%E8%AA%AA%E4%B8%80%EF%BC%9A%E5%A4%96%E4%BA%A4%E9%83%A8%E6%94%BF%E5%8B%99%E6%AC%A1%E9%95%B7%E9%99%B3%E6%98%8E%E7%A5%BA%E6%AD%A1%E8%BF%8E%E5%8F%B2%E7%93%A6%E5%B8%9D%E5%B0%BC%E7%8E%8B%E5%9C%8B%E5%9C%8B%E9%98%B2%E8%BB%8D%E5%8F%B8%E4%BB%A4%E6%B3%95%E5%8F%A4%E5%BE%B7%E4%B8%8A%E5%B0%87%EF%BC%88Mashikilisana_Moses_Fakudze%EF%BC%8C%E5%8F%B3%E4%BA%8C%EF%BC%89%E8%88%87%E5%85%AC%E5%85%B1%E6%9C%8D%E5%8B%99%E9%83%A8%E9%95%B7%E9%A6%AC%E7%91%9F%E5%AF%87%EF%BC%88Mabulala_Maseko%EF%BC%8C%E5%B7%A6%E4%B8%80%EF%BC%89%E8%A8%AA%E5%9C%98%E3%80%82.jpg&q=75"></div>
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
-
-> 原文出處：[友邦史國上將訪台　外交部促增派武官深化交流](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=337&TID=1)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -372,8 +320,6 @@
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
 
-> 原文出處：[央廣發布RtiTalk資訊平台 打造新住民共創生態圈](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=336&TID=1)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 賴總統登丹江艦勗勉官兵　強調漢光演習重視臨機應變與部隊互信
@@ -385,8 +331,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.fhbs594.com.tw%2Ftw%2FuFiles%2Fnews%2F%E8%B3%B4%E6%B8%85%E5%BE%B7%E7%B8%BD%E7%B5%B1%E6%97%A5%E5%89%8D%E5%89%8D%E5%BE%80%E9%AB%98%E9%9B%84%E5%87%BA%E5%B8%AD%E3%80%8C%E6%B5%B7%E8%BB%8D%E4%B8%B9%E6%B1%9F%E8%BB%8D%E8%89%A6%E6%88%90%E8%BB%8D%E5%85%B8%E7%A6%AE%E3%80%8D%EF%BC%8C%E4%B8%A6%E9%A0%90%E7%A5%9D%E3%80%8C%E6%BC%A2%E5%85%8942%E8%99%9F%E6%BC%94%E7%BF%92%E3%80%8D%E5%9C%93%E6%BB%BF%E6%88%90%E5%8A%9F.jpg&q=75"></div>
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
-
-> 原文出處：[賴總統登丹江艦勗勉官兵　強調漢光演習重視臨機應變與部隊互信](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=335&TID=1)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -400,8 +344,6 @@
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
 
-> 原文出處：[瓜國11支獲獎咖啡豆來台　外交部：展現友邦經貿合作成果](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=334&TID=1)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 泰總理阿努廷重申一中　林佳龍：影響台泰關係
@@ -413,8 +355,6 @@
 <div align="center"><img src="https://i3.wp.com/www.fhbs594.com.tw/tw/uFiles/news/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E5%A4%96%E4%BA%A4%E9%83%A8%20%28%E5%BE%A9%E8%88%88%E9%9B%BB%E5%8F%B0%E8%A8%98%E8%80%85%E6%94%9D%29.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
-
-> 原文出處：[泰總理阿努廷重申一中　林佳龍：影響台泰關係](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=333&TID=1)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -428,8 +368,6 @@
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
 
-> 原文出處：[「拉丁美洲暨加勒比海經貿辦事處」今揭牌　外交部：6友邦創互利共榮](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=332&TID=1)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 張雪機車擬來臺設點遭卡　陸委會：涉陸資背景須特別審查
@@ -441,8 +379,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.fhbs594.com.tw%2Ftw%2FuFiles%2Fnews%2FS__29581316.jpg&q=75"></div>
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
-
-> 原文出處：[張雪機車擬來臺設點遭卡　陸委會：涉陸資背景須特別審查](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=331&TID=1)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -456,8 +392,6 @@
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
 
-> 原文出處：[大陸科研船在我東部外海活動　陸委會：企圖宣示台海管轄權](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=330&TID=1)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 無人載具專法公聽會聚焦產業落地　業界盼政策長期穩定、法規鬆綁
@@ -469,8 +403,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.fhbs594.com.tw%2Ftw%2FuFiles%2Fnews%2F%E7%AB%8B%E6%B3%95%E9%99%A2%E7%B6%93%E6%BF%9F%E5%A7%94%E5%93%A1%E6%9C%83%E4%BB%8A%E5%A4%A9%E8%88%89%E8%A1%8C%E3%80%8C%E5%A6%82%E4%BD%95%E8%97%89%E7%94%B1%E7%84%A1%E4%BA%BA%E8%BC%89%E5%85%B7%E5%B0%88%E6%B3%95%EF%BC%8C%E5%BC%B7%E5%8C%96%E5%9C%8B%E9%98%B2%E8%87%AA%E4%B8%BB%E4%BF%83%E9%80%B2%E5%9C%8B%E9%9A%9B%E5%90%88%E4%BD%9C%E7%99%BC%E5%B1%95%E6%9C%AC%E5%9C%9F%E7%94%A2%E6%A5%AD%E3%80%8D%E5%85%AC%E8%81%BD%E6%9C%83%E3%80%82%E5%9C%96%EF%BC%8F%E5%8F%96%E8%87%AA%E5%9C%8B%E6%9C%83%E9%A0%BB%E9%81%93.png&q=75"></div>
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
-
-> 原文出處：[無人載具專法公聽會聚焦產業落地　業界盼政策長期穩定、法規鬆綁](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=329&TID=1)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -484,8 +416,6 @@
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
 
-> 原文出處：[林佳龍會亞總新任總會長　提「三層商機」推經貿外交布局](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=328&TID=1)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 蕭美琴嘉義參拜談三大施政重點　強調國安、經濟與社福並進
@@ -497,8 +427,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.fhbs594.com.tw%2Ftw%2FuFiles%2Fnews%2F%E8%95%AD%E7%BE%8E%E7%90%B4%E5%89%AF%E7%B8%BD%E7%B5%B1%E4%BB%8A%EF%BC%8821%EF%BC%89%E6%97%A5%E4%B8%8B%E5%8D%88%E5%89%8D%E5%BE%80%E3%80%8C%E5%98%89%E7%BE%A9%E4%BB%81%E6%AD%A6%E5%AE%AE%E3%80%8D%E5%8F%8A%E3%80%8C%E5%A4%A7%E6%BA%AA%E5%8E%9D%E7%B4%AB%E5%BE%AE%E5%AE%AE%E3%80%8D%E5%8F%83%E6%8B%9C%E7%A5%88%E7%A6%8F%EF%BC%8C%E7%A5%88%E6%B1%82%E8%87%BA%E7%81%A3%E7%99%BE%E6%A5%AD%E8%88%88%E6%97%BA%E3%80%81%E6%B0%91%E5%AF%8C%E5%9C%8B%E5%BC%B7%E3%80%81%E9%A2%A8%E8%AA%BF%E9%9B%A8%E9%A0%86%E3%80%81%E5%9C%8B%E6%B3%B0%E6%B0%91%E5%AE%89.jpg&q=75"></div>
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
-
-> 原文出處：[蕭美琴嘉義參拜談三大施政重點　強調國安、經濟與社福並進](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=327&TID=1)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -512,8 +440,6 @@
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
 
-> 原文出處：[推無人機外交 臺日簽合作意向書　打造非紅供應鏈與人才培育體系](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=326&TID=1)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 蕭美琴參觀亞洲生技展　強調打造「臺灣品牌」信任力
@@ -525,8 +451,6 @@
 <div align="center"><img src="https://i3.wp.com/www.fhbs594.com.tw/tw/uFiles/news/%E8%95%AD%E7%BE%8E%E7%90%B4%E5%89%AF%E7%B8%BD%E7%B5%B1%E4%BB%8A%EF%BC%8817%EF%BC%89%E6%97%A5%E4%B8%8A%E5%8D%88%E5%89%8D%E5%BE%80%E5%8D%97%E6%B8%AF%E5%B1%95%E8%A6%BD%E9%A4%A8%E5%8F%83%E8%A7%80%E3%80%8C2026%E4%BA%9E%E6%B4%B2%E7%94%9F%E6%8A%80%E5%A4%A7%E5%B1%95%E3%80%8D%EF%BC%88BIO%20Asia-Taiwan%20Exhibition%EF%BC%89.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
-
-> 原文出處：[蕭美琴參觀亞洲生技展　強調打造「臺灣品牌」信任力](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=325&TID=1)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -540,8 +464,6 @@
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
 
-> 原文出處：[中共統戰鎖定青年教師　沈有忠：企圖建立校園節點](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=324&TID=1)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 賴總統見法國在臺協會代表　談青年海外圓夢：科技是翅膀、文化是臉龐
@@ -553,8 +475,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.fhbs594.com.tw%2Ftw%2FuFiles%2Fnews%2F55383460250_8e9fd85def_o.jpg&q=75"></div>
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
-
-> 原文出處：[賴總統見法國在臺協會代表　談青年海外圓夢：科技是翅膀、文化是臉龐](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=322&TID=1)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -568,8 +488,6 @@
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
 
-> 原文出處：[混淆事件脈絡的錯誤資訊，輝達總部落腳北士科目前履約正常。](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=407&TID=2)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 網傳「今年超徵預估破兆，普發現金2萬不用舉債」？財政部僅預估中央超徵300到600億，普發2萬仍須舉債
@@ -581,8 +499,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.fhbs594.com.tw%2Ftw%2FuFiles%2Fnews%2F4412-2-1024x676.jpg&q=75"></div>
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
-
-> 原文出處：[網傳「今年超徵預估破兆，普發現金2萬不用舉債」？財政部僅預估中央超徵300到600億，普發2萬仍須舉債](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=406&TID=2)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -596,8 +512,6 @@
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
 
-> 原文出處：[台灣選票不會記載文字或符號。傳言源自美國選務謠言，與台灣選舉無關。](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=405&TID=2)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 網傳圖片「白宮公布馬杜洛被俘後的第一張照片」？
@@ -609,8 +523,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.fhbs594.com.tw%2Ftw%2FuFiles%2Fnews%2F3967-1-768x768.jpg&q=75"></div>
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
-
-> 原文出處：[網傳圖片「白宮公布馬杜洛被俘後的第一張照片」？](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=228&TID=2)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -624,8 +536,6 @@
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
 
-> 原文出處：[網傳影片「健保卡背面藏黃金密碼」？](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=229&TID=2)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 網傳「中國海警封鎖基隆、台南、高雄、花蓮港口」？
@@ -637,8 +547,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.fhbs594.com.tw%2Ftw%2FuFiles%2Fnews%2F3960-1-768x768.jpg&q=75"></div>
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
-
-> 原文出處：[網傳「中國海警封鎖基隆、台南、高雄、花蓮港口」？](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=227&TID=2)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -652,8 +560,6 @@
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
 
-> 原文出處：[網傳影片「德國電視台誤播台灣影片創收視奇蹟」？](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=226&TID=2)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 網傳「聞臭屁味可以降低失智風險」？
@@ -665,8 +571,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.fhbs594.com.tw%2Ftw%2FuFiles%2Fnews%2F3942_3-768x768.jpg&q=75"></div>
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
-
-> 原文出處：[網傳「聞臭屁味可以降低失智風險」？](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=225&TID=2)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -680,8 +584,6 @@
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
 
-> 原文出處：[網傳「排行第一的蔬菜，茼蒿是鐵的冠軍」？](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=224&TID=2)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 網傳影片「義大利披薩店老闆嘲諷台灣遊客，當地市長向中國道歉」？
@@ -693,8 +595,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.fhbs594.com.tw%2Ftw%2FuFiles%2Fnews%2F3914-0.jpg&q=75"></div>
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
-
-> 原文出處：[網傳影片「義大利披薩店老闆嘲諷台灣遊客，當地市長向中國道歉」？](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=223&TID=2)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -708,8 +608,6 @@
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
 
-> 原文出處：[網傳影片「你見過這樣的水果嗎、泡了變色」？](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=222&TID=2)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 網傳「日本官員宣布，將在48小時內取消非法滯留日本的中國人簽證、沒收3000億日圓資產，並全面清查中國人在日非法行為」？
@@ -721,8 +619,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.fhbs594.com.tw%2Ftw%2FuFiles%2Fnews%2F3897-1-768x768.jpg&q=75"></div>
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
-
-> 原文出處：[網傳「日本官員宣布，將在48小時內取消非法滯留日本的中國人簽證、沒收3000億日圓資產，並全面清查中國人在日非法行為」？](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=221&TID=2)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -736,8 +632,6 @@
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
 
-> 原文出處：[網傳影片「10月美國堪薩斯下起巨大冰雹」？](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=220&TID=2)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 網傳「美國國土安全局消息：川普正準備宣布美國承認台灣獨立」？
@@ -749,8 +643,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.fhbs594.com.tw%2Ftw%2FuFiles%2Fnews%2F3887-1-768x768.jpg&q=75"></div>
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
-
-> 原文出處：[網傳「美國國土安全局消息：川普正準備宣布美國承認台灣獨立」？](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=219&TID=2)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -764,8 +656,6 @@
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
 
-> 原文出處：[新台幣偽鈔比例低。網傳「中國準備大批新台幣偽鈔」並無根據](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=218&TID=2)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 網傳影片「女子幫忙身障者撿袋子後被迷暈，遭人口販運」？
@@ -777,8 +667,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.fhbs594.com.tw%2Ftw%2FuFiles%2Fnews%2F3875-1-2-768x768.jpg&q=75"></div>
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
-
-> 原文出處：[網傳影片「女子幫忙身障者撿袋子後被迷暈，遭人口販運」？](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=217&TID=2)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -792,8 +680,6 @@
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
 
-> 原文出處：[接種流感疫苗與麻醉無關，也沒有不能吃海鮮、辛辣食物或飲酒等禁忌。](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=215&TID=2)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 「當危機來臨時：臺灣全民安全指引」＆「全民國防應變手冊」
@@ -805,8 +691,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.fhbs594.com.tw%2Ftw%2FuFiles%2Fnews%2F%E5%AE%89%E5%85%A8%E5%BC%95%E5%B0%8E.png&q=75"></div>
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
-
-> 原文出處：[「當危機來臨時：臺灣全民安全指引」＆「全民國防應變手冊」](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=241&TID=3)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -820,8 +704,6 @@
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
 
-> 原文出處：[民國115年全民國防教育寒假戰鬥營活動報名資訊](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=231&TID=3)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 民國115年【國軍形象月曆】隆重登場
@@ -833,8 +715,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.fhbs594.com.tw%2Ftw%2FuFiles%2Fnews%2F%E5%9C%8B%E8%BB%8D%E5%BD%A2%E8%B1%A1%E6%9C%88%E6%9B%86.png&q=75"></div>
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
-
-> 原文出處：[民國115年【國軍形象月曆】隆重登場](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=232&TID=3)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -848,8 +728,6 @@
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
 
-> 原文出處：[民國114年全民國防教育有獎徵答活動](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=230&TID=3)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 復興廣播電臺116年節目企劃、新聞編播及審聽人員徵選公告
@@ -859,8 +737,6 @@
 復興廣播電臺116年節目企劃、新聞編播及審聽人員徵選公告節目製播：以「兩岸專業」、「國際接軌」、「多元文化」、「在地發聲」、「社會公益」為節目企劃主軸，並代表電臺參與各項廣播節目競賽。意者請提供個人基本履歷、節目企劃書(書面、電子檔各乙份，請依附件格式製作)及節目試聽音檔(mp3格式，近3年曾有本電臺工作經驗者免附)，紙本資料請寄至臺北總臺，電子檔請寄至電臺電子信箱。繳交期限：自即日起至115年11月30日。新聞編播人員：需求員額2名。工作時間：週一至週五每日09、11、13、15、17、19時，實施10分鐘現場新聞播報。繳交資料：個人基本履歷及新聞播報試聽帶(mp3格式，近3年曾有本電臺工作經驗者免附)。繳交期限：自即日起至115年9月30日止。節目審聽人員：需求員額2名。工作條件：具聽打經驗者佳。繳交資料：個人基本履歷。繳交期限：自即日起至115年9月30日止。注意事項：企劃書請使用本臺統一格式，未使用制式格式或未於期限內繳交，視同未完成報名程序。企劃書之「節目類別」，請參考115年「廣播金鐘獎」分類規範。如有疑問請洽節目科Mikey(黃專員02-2882-3450#938)(臺北總臺地址：臺北市士林區中山北路五段280巷5號Email：fhbs594@gmail.com)
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
-
-> 原文出處：[復興廣播電臺116年節目企劃、新聞編播及審聽人員徵選公告](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=351&TID=4)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -872,8 +748,6 @@
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
 
-> 原文出處：[115年下半年廣播裝備校測暨裝備維保作業致短暫斷訊事宜](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=248&TID=4)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 復興廣播電臺「2025國際短波聽友會」公告
@@ -884,8 +758,6 @@
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
 
-> 原文出處：[復興廣播電臺「2025國際短波聽友會」公告](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=51&TID=4)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 2025 Fu-Hsin Broadcasting Station International Shortwave Event
@@ -895,8 +767,6 @@
 Dear global listeners, It’s that time of year again—our annual highlight event is back! We sincerely thank listeners from around the world for your continued support of our shortwave programs. Fu-Hsin Broadcasting Station is pleased to announce the “2025 International Shortwave Event”, running from September 1 to October 31.Listeners residing outside of Taiwan are welcome to submit their entries via email only.All entries must include a Shortwave Reception Report with an attached MP3 recording (15–20 seconds) and your contact information. Upon submission, you will receive a special edition QSL verification card and be entered into a lucky draw. Great prizes await—don’t miss out!▶ Contest Period: September 1 to October 31▶How to Enter• Submissions must be sent by email only to: FHBSTP@fhbs.com.tw• A valid Shortwave Reception Report must be attached including an MP3 audio recording• An MP3 audio recording (15 to 20 seconds) featuring spoken content (e.g., program host or interview), excluding music. The recording must be identifiable as a Fu-Hsin shortwave broadcast.•File naming format: “2025 + reception date (ddmm) + location”• Complete the rest of the report using the provided format.▶ Lucky Draw Date: November 10, 2025▶ Winner Announcement: November 14, 2025 Winners will be announced on the station website: https://fhbs.com.tw▶ Prize Distribution: November 24 to 28, 2025Download: Shortwave Reception Report Format
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
-
-> 原文出處：[2025 Fu-Hsin Broadcasting Station International Shortwave Event](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=50&TID=4)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -910,8 +780,6 @@ Dear global listeners, It’s that time of year again—our annual highlight eve
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
 
-> 原文出處：[復興電台116年簽約說明會登場　攜手主持人再創佳績](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=410&TID=5)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 復興廣播電台首獲葛蕾西獎　紐文中心：外交經驗轉為感人故事
@@ -923,8 +791,6 @@ Dear global listeners, It’s that time of year again—our annual highlight eve
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.fhbs594.com.tw%2Ftw%2FuFiles%2Fnews%2F123.jpeg&q=75"></div>
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
-
-> 原文出處：[復興廣播電台首獲葛蕾西獎　紐文中心：外交經驗轉為感人故事](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=312&TID=5)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -938,8 +804,6 @@ Dear global listeners, It’s that time of year again—our annual highlight eve
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
 
-> 原文出處：[復興電台明年推出72檔節目 3新聲注入廣播新活力](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=198&TID=5)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 《微光提燈者》｜第4站：#社團法人中華安得烈慈善協會
@@ -951,8 +815,6 @@ Dear global listeners, It’s that time of year again—our annual highlight eve
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.fhbs594.com.tw%2Ftw%2FuFiles%2Fnews%2F532295660_1222603326549709_6850906915401994664_n.jpg&q=75"></div>
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
-
-> 原文出處：[《微光提燈者》｜第4站：#社團法人中華安得烈慈善協會](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=3&TID=5)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -966,8 +828,6 @@ Dear global listeners, It’s that time of year again—our annual highlight eve
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
 
-> 原文出處：[國合會駐史瓦帝尼技術團計畫經理彭明煜　盼協助友邦「彎道超車」](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=56&TID=5)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 復興電臺與海科大合辦座談會　總臺長李淑蕙：審慎應對中共對臺威脅
@@ -979,5 +839,3 @@ Dear global listeners, It’s that time of year again—our annual highlight eve
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.fhbs594.com.tw%2Ftw%2FuFiles%2Fnews%2F20250522_094422-1536x1152.jpg&q=75"></div>
 
 標籤：復興廣播電臺、復興廣播電台、暑期實習、廣播線上聽、新聞焦點、PODCAST、復興分臺、臺北轉播站、臺中轉播站
-
-> 原文出處：[復興電臺與海科大合辦座談會　總臺長李淑蕙：審慎應對中共對臺威脅](https://www.fhbs594.com.tw/tw/news/ugc_news_detail.aspx?ID=57&TID=5)｜授權：版權屬復興廣播電臺及公眾｜自動轉載整理，如有出入以原文為準

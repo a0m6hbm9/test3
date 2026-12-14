@@ -1,3 +1,301 @@
+### 胰妥讚健保給付門檻明年元旦起放寬 全台估2600名糖友受惠 ｜ 公視新聞 PNN
+
+*2026-12-14 18:05｜更新：2026-12-14 18:05｜洪詩宸*
+
+健保署日前公告，與「瘦瘦針」同為GLP-1類藥物的胰妥讚，將從明（2027）年元旦起放寬健保給付門檻，從現行糖化血色素大於8.5%以上，下修為8.0%，估計全台將有2600名糖尿病患者受惠。此外，為因應本次擴大給付，健保署也同步調降藥價，從每支3585元調降為3283元、減少302元。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304848%2FecWaL5pYyrKGp6ig81TcGcJGXLBpjLLblCYIvKeV.webp&q=75" alt="健保署日前公告，將於明年元旦起，放寬胰妥讚的健保給付門檻。（圖／資料照）"></div><p align="center"><em>健保署日前公告，將於明年元旦起，放寬胰妥讚的健保給付門檻。（圖／資料照）</em></p>
+
+健保署日前公告，將於明年元旦起放寬胰妥讚健保給付門檻，從現行第二型糖尿病患者「接受指定藥物治療6個月後，糖化血色素仍大於8.5%以上」，下修為8.0%，估計全台將有2600名糖尿病患者受惠。
+
+健保署醫審及醫材組參議張惠萍說明，台灣糖尿病患者眾多，且多有長期用藥需求，因此於今年8月的藥物共同擬訂會議決議擴大給付，為因應本次擴大給付，也將同步調降藥價，從現行每支3585元調降為3283元、減少302元。
+
+胰妥讚成分為司美格魯肽（semaglutide），屬於坊間俗稱為「瘦瘦針」的GLP-1類藥物，與週纖達成分相同，但兩者核可的適應症與治療劑量不同，且僅胰妥讚有健保給付。根據食藥署公布的仿單資料， 胰妥讚 用於治療第二型糖尿病患者； 週纖達 則用於體重控制、治療代謝功能異常相關脂肪性肝炎（俗稱非酒精性脂肪肝）。
+
+根據 國健署 資訊，全國約有200多萬名糖尿病患者，且每年以2.5萬名的速度持續增加，每年約有近萬人因糖尿病死亡，常居國人十大死因之一。除糖尿病外，糖尿病導致的併發症也影響國人健康甚鉅，對醫療造成龐大負擔。
+
+據萬芳醫院衛教說明，胰妥讚並非胰島素，而是GLP-1受體促效劑，是人體腸道分泌的其中一種腸泌素，能夠促進胰臟釋放胰島素、抑制升糖素分泌，有減緩胃排空的功能來協助血糖穩定；此外，腸泌素也能降低食慾，因此對體重管理有幫助。
+
+
+---
+### 花蓮縣長驗票結果正式公布 張峻、游淑貞差距縮小至238票未翻盤 ｜ 公視新聞 PNN
+
+*2026-12-14 17:44｜更新：2026-12-14 17:44｜洪詩宸*
+
+花蓮縣長驗票結果正式公布 張峻、游淑貞差距縮小至238票未翻盤
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304847%2FF9hAlHOuPMbcO1SULwhXyiUdyD1UG0HEuKMI54yL.webp&q=75" alt="花蓮地院公布花蓮縣長選舉驗票結果，仍維持由游淑貞當選。（圖／資料照）"></div><p align="center"><em>花蓮地院公布花蓮縣長選舉驗票結果，仍維持由游淑貞當選。（圖／資料照）</em></p>
+
+花蓮地院今（14）日下午公布花蓮縣長選舉驗票結果，無黨籍張峻最終得票數為6萬2548票、國民黨游淑貞則為6萬2786票，兩人差距雖由357票縮減為238票但仍未出現翻盤，仍維持由游淑貞當選。由於驗票作業實際已於11日完成，張峻委任律師當日即表示，因驗票過程發現諸多選務違法疏失，將再提出選舉無效之訴。
+
+花蓮地院14日下午公布，無黨籍候選人張峻得票數為6萬2548票，較投票當日中選會公布得票數6萬2656票減少108票；國民黨游淑貞最新得票數為6萬2786票，較投票日公布之6萬3013票減少227票，兩人差距從357票縮小為238票，仍維持由游淑貞當選，並未翻盤。
+
+由於驗票作業實際於11日完成，今日僅為地院公布實際查核後之最終票數，張峻委任律師已在11日得知結果後表示，因過程發現諸多選務違法疏失，將再提出選舉無效之訴。
+
+花蓮縣長當選人游淑貞陣營則強調，驗票結果彰顯民意，也尊重對手司法救濟權利。
+
+花蓮縣長驗票結束待法院公布 張峻律師：將提選舉無效之訴
+
+
+---
+### "4 ngôn ngữ 1 nhịp đập" quy tụ đông đảo cộng đồng người nhập cư ｜ 公視新聞 PNN
+
+*2026-12-14 18:21｜Minh Hà*
+
+Tại quảng trường Nhà hát Quốc gia vào ngày 13/12 đã diễn ra lễ hội ẩm thực và âm nhạc mang tên "4 ngôn ngữ - 1 nhịp đập", quy tụ các lao động nhập cư, tân di dân và du học sinh đến từ bốn quốc gia Đông Nam Á. Sự kiện mong muốn thông qua ẩm thực và âm nhạc để thu hẹp khoảng cách giữa mọi người. Tổng thống Lại Thanh Đức cũng trực tiếp đến tham dự, phát biểu và giao lưu với người dân.
+
+Trà sữa Thái Lan, bánh lá dứa thơm lừng, các món ăn vặt truyền thống của Indonesia và các gian hàng trang phục truyền thống Đông Nam Á cùng hiện diện trong "Lễ hội ẩm thực và âm nhạc 4 ngôn ngữ" đã khai mạc vào ngày 13/12 tại Quảng trường Nhà hát Quốc gia và Hội trường Hòa nhạc, quy tụ cộng đồng người nhập cư, lao động di trú và sinh viên quốc tế đến từ Việt Nam, Indonesia, Philippines và Thái Lan, thu hút cả khách du lịch tới tham dự.
+
+==Anh Mai Quốc Khang // Nhân viên làm trong ngành sản xuất thiết bị làm lạnh== Công nhân lành nghề nước ngoài cần phải làm việc đủ 5 năm, cộng thêm lương hoặc chứng chỉ bổ sung, mới được phép xin cấp thẻ cư trú vĩnh viễn. Vì vậy, tôi mong muốn sau khi hội đủ được các điều kiện để sớm tạo được một giải pháp tốt hơn cho lao động nước ngoài.
+
+Anh Mai Quốc Khang là lao động di trú đến từ Việt Nam đã làm việc tại Đài Loan được 12 năm. Do dân số già hóa và tỷ lệ sinh thấp ở Đài Loan, vấn đề thiếu lao động đang ngày càng trầm trọng. Anh Mai Quốc Khang cho rằng hiện chính phủ đang dần nới lỏng các hạn chế đối với người lao động nước ngoài, và các tổ chức như Hiệp hội Phát triển Người lao động nước ngoài tại Đài Loan vẫn liên tục cung cấp các khóa học tiếng Trung và giao lưu văn hóa để giúp người lao động nước ngoài được hòa nhập tốt hơn vào xã hội Đài Loan.
+
+==Tổng thống Lại Thanh Đức== Chính phủ sẽ thông qua các đảm bảo về mặt thể chế từng bước cải thiện quyền và lợi ích của di dân mới trên mọi mặt bao gồm cuộc sống, việc làm, văn hóa và tham gia xã hội.
+
+Ngoài ra, Tổng thống Lại Thanh Đức cũng đề cập rằng, chính phủ sẽ kéo dài thời gian thăm thân của cha mẹ di dân mới từ 6 tháng lên 1 năm, mong rằng có thể cung cấp các điều kiện lao động tốt hơn cho di dân mới. Hiện tại số năm làm việc tích lũy tối đa của lao động di trú tại Đài Loan là 12 năm, đối với khán hộ công có thể đăng ký vào cơ chế đánh giá của Bộ Lao động, nếu phù hợp điều kiện, khán hộ công có thể kéo dài thời gian làm việc tích lũy đến 14 năm, điều này sẽ kết hợp với chính sách giữ chân nhân tài, khuyến khích lao động ở lại làm việc lâu dài hơn.
+
+
+---
+### Trợ lý AI Muse vướng nghi vấn rủi ro thông tin ｜ 公視新聞 PNN
+
+*2026-12-14 18:20｜Minh Hà*
+
+Trợ lý AI có tên Muse do Meta ra mắt mới đây có thể đảm nhận nhiều công việc như sắp xếp email, trả lời tin nhắn, mua sắm trực tuyến và đặt vé. Tuy nhiên, gần đây có thông tin cho rằng một số tài khoản có dấu hiệu bị chiếm quyền sau khi liên kết với tài khoản mạng xã hội, làm dấy lên lo ngại về an ninh. Các chuyên gia cũng cảnh báo người dùng cần thận trọng khi cấp quyền truy cập, tránh để AI tự ý thực hiện các thao tác vượt quá phạm vi cho phép, dẫn đến rò rỉ thông tin cá nhân.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304862%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Nhiều người chọn việc sử dụng trợ lý AI để xử lý các tác vụ như lên lịch làm việc, so sánh giá khi mua sắm trực tuyến hoặc đặt chỗ trực tuyến. Gần đây Meta cho ra mắt một hệ thống trợ lý AI Muse, có thể giúp người dùng đọc email và tin nhắn, trả lời email, đăng bài và đặt vé.
+
+==Nhân viên lập kế hoạch tiếp thị của công ty quảng cáo== Vì khi mới ra mắt rất nhanh cho du nhập vào Đài Loan nên tôi đã cấp quyền ngay lập tức. Sau khi được cấp quyền rồi bỗng dưng mình cảm thấy cấp quyền quá nhiều.
+
+Tuy nhiên, theo các báo cáo gần đây cho thấy một số tài khoản Threads của người dùng đã bị hack sau khi liên kết với Muse, làm dấy lên lo ngại về khả năng các tài khoản mạng xã hội được liên kết với cùng một trung tâm quản lý tài khoản Meta.
+
+==Chủ tịch Lưu Ngạn Bá // Hiệp hội Phát triển An ninh Kỹ thuật số Đài Loan== Tin tặc có thể thông qua các trang web lợi dụng một số lỗ hổng có thể phát tán mã độc hoặc các phương thức tấn công khác.
+
+Giới chuyên gia khuyến cáo người dùng nên cấp quyền cho AI một cách phù hợp và xác định rõ ràng các nguyên tắc hành vi, yêu cầu AI phải được sự đồng ý trước khi thực hiện giao dịch hoặc gửi tin nhắn. Đồng thời, tránh để một AI duy nhất xử lý tất cả các nhiệm vụ và ngăn chặn sự chồng chéo nhiệm vụ giữa các AI khác nhau, điều này có thể dẫn đến các đơn đặt hàng hoặc phản hồi trùng lặp. Nền tảng cũng nên tăng cường các cơ chế bảo mật, công khai rõ ràng thông tin mà AI truy cập và lưu giữ hồ sơ hoạt động để theo dõi và xác minh sau này.
+
+
+---
+### Hiểm họa xâm nhập làn xe cơ giới: Kẻ nằm đường, người lao xe ｜ 公視新聞 PNN
+
+*2026-12-14 18:20｜Quốc Đạt*
+
+Gần đây liên tục ghi nhận những sự cố nguy hiểm do người đi bộ xâm nhập vào làn xe cơ giới. Rạng sáng thứ Bảy tuần trước, tại Tân Bắc, một cô gái bất ngờ chạy ra đường chặn xe, sau đó nằm xuống mặt đường, bị nhiều ô tô cán qua và tử vong tại chỗ. Trước đó một ngày, trên Cao tốc số 3 đoạn qua địa phận Nam Đầu, một người đàn ông thản nhiên đi bộ giữa dòng xe đang chạy với tốc độ cao, may mắn được người dân kịp thời kéo ra khỏi khu vực nguy hiểm.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304861%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Trưa ngày 11, trên cao tốc số 3 đoạn qua Nam Đầu, một người đàn ông bất ngờ lao vào làn xe, trèo qua dải phân cách giữa đường rồi liên tục di chuyển qua lại giữa các dòng phương tiện lưu thông theo hai chiều, thậm chí còn bị ô tô va quệt. May mắn, người dân đã kịp thời đưa người này ra khỏi khu vực nguy hiểm. Sau khi nhận được tin báo, cảnh sát đã đưa người đàn ông về trụ sở, lập biên bản xử lý vi phạm theo quy định pháp luật và chuyển hồ sơ để xử lý.
+
+Trong khi đó, vào rạng sáng ngày 12, tại khu Trung Hòa, thành phố Tân Bắc, đã xảy ra một vụ tai nạn giao thông chết người. Một cô gái chưa rõ nguyên nhân đã tự ý chặn xe giữa đường, sau đó nằm ngang trên làn đường và bị nhiều xe ô tô liên tiếp cán qua, dẫn đến tử vong ngay tại chỗ. Cảnh sát đã trích xuất camera giám sát để xác minh danh tính của nạn nhân, đồng thời triệu tập các tài xế liên quan đến làm việc.
+
+
+---
+### Tháp Songling Star ở Nam Đầu khai trương đón du khách ｜ 公視新聞 PNN
+
+*2026-12-14 18:20｜Minh Hà*
+
+Tháp Songling Star tại Nam Đầu đã lần đầu mở cửa đón khách vào thứ 7 tuần trước. Ở độ cao 50m trên thân tháp, có lối đi bằng kính trong suốt trên không, thử thách lòng can đảm của du khách. Đứng trên đỉnh tháp, du khách còn có thể phóng tầm mắt bao quát toàn cảnh đồng bằng Chương Hóa, và dãy núi Ngọc Sơn; tuy nhiên hiện điểm du lịch này vẫn đang trong quá trình đấu thầu ủy thác vận hành nên chưa mở cửa toàn bộ các hạng mục.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304860%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Du khách cẩn thận bước lên lối đi bằng kính trong suốt, nơi họ có thể chiêm ngưỡng toàn cảnh núi non xanh tươi và những đồn trà bên dưới, nhưng đây cũng là một thử thách lớn đối với lòng can đảm. Khi leo lên đỉnh tháp, du khách không chỉ được ngắm nhìn phong cảnh đồng bằng Chương Hóa mà còn có thể nhìn thấy dãy núi Ngọc Sơn ở phía xa vào những ngày trời quang đãng, khiến những người tới trải nghiệm đầu tiên phải thốt lên rằng thật đáng giá.
+
+==Du khách== Đài quan sát rất đẹp nhất định phải đến đây để trải nghiệm.
+
+==Du khách== Cũng giống như những con đường mòn bình thường, bạn hãy nhìn lên và nhìn về phía trước đừng nhìn xuống, nếu không bạn sẽ càng ngày càng sợ hãi.
+
+Tòa tháp quan sát Songling Star này nằm cạnh chùa Songboling Shoutian, một trung tâm tôn giáo ở địa phương, với tổng chiều cao 58 mét và một công viên rộng 333 mét vuông, hy vọng trở thành một điểm du lịch mới.
+
+==Phó Tổng thư ký Giản Dục Dân // Chính quyền huyện Nam Đầu== Hiện chính quyền huyện có kế hoạch giao cho công ty tư nhân vận hành. Hiện tại đang trong quá trình đấu thầu, vào khoảng giữa năm sau để xem liệu có được trúng thầu suôn sẻ hay không.
+
+Trước mắt, công viên vẫn trong giai đoạn thu hút đầu tư, ngày khai trương và thông tin bán vé vẫn chưa được công bố. Theo các học giả du lịch phân tích, sự biến động trong sự bùng nổ du lịch nội địa, cùng với chi phí vận hành tăng cao, đã khiến các doanh nghiệp thận trọng hơn khi tham gia vận hành. Nên đề xuất chính phủ cần nắm rõ nhu cầu của các doanh nghiệp trước khi đấu thầu, cung cấp các điều kiện hoạt động thuận lợi và tích hợp các nguồn tài nguyên du lịch xung quanh để tăng tính thu hút đầu tư và đảm bảo hoạt động suôn sẻ trong tương lai.
+
+
+---
+### Mỹ sắp ký thỏa thuận thương mại với Việt Nam tại Hội nghị G20 ｜ 公視新聞 PNN
+
+*2026-12-14 18:19｜Quốc Đạt*
+
+Trước thềm hội nghị G20 diễn ra tại Miami (Mỹ) vào ngày 14, Đại diện Thương mại Mỹ Jamieson Greer cho biết Việt Nam đã đồng ý xóa bỏ thuế quan đối với một số mặt hàng công nghiệp và nông sản của Mỹ. Hai bên dự kiến ký kết thỏa thuận thương mại trong khuôn khổ hội nghị. Việt Nam kỳ vọng thỏa thuận này sẽ giúp Mỹ giảm thuế nhập khẩu đối với hàng hóa Việt Nam, tránh tác động từ mức thuế có thể lên tới 35%.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304859%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Đại diện Thương mại Mỹ, ông Jamieson Greer tiết lộ, Việt Nam đã đồng ý xóa bỏ thuế quan đối với hàng hóa công nghiệp của Mỹ và miễn thuế đối với gần như toàn bộ nông sản Mỹ. Đổi lại, Mỹ sẽ giảm thuế nhập khẩu đối với hàng hóa Việt Nam, qua đó giảm áp lực từ mức thuế có thể lên tới 35%. Mỹ là một trong những thị trường xuất khẩu quan trọng của Việt Nam. Các mặt hàng xuất khẩu chủ lực sang Mỹ gồm sản phẩm điện tử, quần áo, giày dép và đồ nội thất. Năm 2025, Mỹ nhập khẩu khoảng 193,9 tỷ USD hàng hóa từ Việt Nam, trong khi xuất khẩu sang Việt Nam chỉ đạt 15,6 tỷ USD, khiến mức thâm hụt thương mại với Việt Nam lên tới 178,3 tỷ USD.
+
+
+---
+### เทศกาลอาหาร-ดนตรี 4 ภาษา รวมพลังชาวอาเซียน ｜ 公視新聞 PNN
+
+*2026-12-14 18:18｜วิรทัต ศรีสมบัติ*
+
+เมื่อวานนี้ (13 ธ.ค.) บริเวณลานด้านหน้าโรงละครแห่งชาติและหอแสดงดนตรีแห่งชาติ มีการจัดงานนัดพบผู้ฟังสี่ภาษา โดยมีทั้งแรงงานต่างชาติ ผู้ตั้งถิ่นฐานใหม่ และนักศึกษาต่างชาติจาก 4 ประเทศในเอเชียตะวันออกเฉียงใต้เข้าร่วมงาน ขณะที่ประธานาธิบดีไล่ชิงเต๋อก็ได้เดินทางมาร่วมงาน พร้อมกล่าวสุนทรพจน์และพบปะประชาชนด้วย
+
+ชาไทย ขนมชั้นและขนมเปียกปูนใบเตยสีสด ขนมพื้นเมืองอินโดนีเซีย ตลอดจนบูธจำหน่ายชุดพื้นเมืองของภูมิภาคเอเชียตะวันออกเฉียงใต้ ล้วนเป็นส่วนหนึ่งของเทศกาลอาหารและดนตรี 4 ภาษา ที่จัดขึ้น ณ ลานกิจกรรมด้านวัฒนธรรม อนุสรณ์สถานเจียงไคเช็ก กรุงไทเป เมื่อวานนี้ (13 ธ.ค.69) ในงานดึงดูดผู้ตั้งถิ่นฐานใหม่ แรงงานและนักศึกษาต่างชาติทั้งจากเวียดนาม อินโดนีเซีย ฟิลิปปินส์ รวมถึงไทยและนักท่องเที่ยวอีกจำนวนไม่น้อย
+
+==Mai Quốc Khang//แรงงานชาวเวียดนามในอุตสาหกรรมผลิตเครื่องทำความเย็นและเครื่องปรับอากาศ== แรงงานทักษะต่างชาติต้องทำงานครบ 5 ปี และต้องผ่านเกณฑ์ด้านเงินเดือนหรือใบรับรองทักษะวิชาชีพ จึงจะสามารถยื่นขอถิ่นที่อยู่ถาวรได้ ฉันจึงหวังว่า จะมีมาตรการที่ช่วยให้ผ่านเกณฑ์ได้เร็วขึ้น
+
+Mai Quốc Khang แรงงานจากเวียดนามรายนี้ ทำงานในไต้หวันนานถึง 12 ปี ปัจจุบันปัญหาขาดแคลนแรงงานในไต้หวันทวีความรุนแรงขึ้น เนื่องมาจากภาวะสังคมสูงวัยและอัตราการเกิดต่ำ Mai Quốc Khang เผยว่า รัฐบาลได้ทยอยผ่อนคลายข้อจำกัดด้านแรงงานต่างชาติ ขณะที่สมาคมพัฒนาแรงงานต่างชาติในไต้หวันและหน่วยงานต่าง ๆ ยังคงจัดหลักสูตรภาษาจีนและการสื่อสารข้ามวัฒนธรรม เพื่อช่วยให้แรงงานต่างชาติปรับตัวเข้ากับสังคมไต้หวันได้ดียิ่งขึ้น
+
+==ไล่ ชิงเต๋อ//ประธานาธิบดีไต้หวัน== รัฐบาลจะวางระบบคุ้มครองสิทธิอย่างเป็นรูปธรรม เพื่อยกระดับสิทธิของผู้ตั้งถิ่นฐานใหม่ ทั้งด้านการใช้ชีวิต การจ้างงาน วัฒนธรรม และการมีส่วนร่วมในสังคม
+
+ประธานาธิบดีไล่ชิงเต๋อเผยว่า รัฐบาลได้ขยายระยะเวลาพำนักของบิดามารดาที่เดินทางมาเยี่ยมผู้ตั้งถิ่นฐานใหม่จาก 6 เดือนเป็น 1 ปี พร้อมมุ่งยกระดับสภาพการจ้างงานให้ดียิ่งขึ้น ปัจจุบันแรงงานต่างชาติสามารถทำงานในไต้หวันได้สูงสุด 12 ปี ส่วนผู้อนุบาลที่ผ่านเกณฑ์การประเมินตามระบบของกระทรวงแรงงาน สามารถขยายระยะเวลาทำงานได้ถึง 14 ปี เพื่อให้สอดคล้องกับนโยบายรักษาบุคลากรและส่งเสริมให้แรงงานต่างชาติทำงานในไต้หวันในระยะยาว
+
+
+---
+### ลือเชื่อมบัญชีกับ Muse แล้วถูกแฮก หวั่นข้อมูลรั่วไหล ｜ 公視新聞 PNN
+
+*2026-12-14 18:17｜วิรทัต ศรีสมบัติ*
+
+ช่วงเร็วๆ นี้ Meta ได้เปิดตัว “Muse” ผู้ช่วย AI ที่สามารถจัดการงานแทนผู้ใช้ได้ ตั้งแต่จัดการอีเมล ตอบข้อความ ซื้อสินค้าออนไลน์และจองตั๋ว แต่ล่าสุดกลับพบว่าบัญชีโซเชียลมีเดียถูกแฮ็กหลังเชื่อมต่อกับ AI ซึ่งสร้างความกังวลด้านความปลอดภัย ผู้เชี่ยวชาญเตือนว่า ควรระมัดระวังการให้สิทธิ์การเข้าถึงเพื่อป้องกันการทำงานเกินขอบเขตจนทำให้ข้อมูลรั่วไหล
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304857%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+หลายคนเลือกใช้ AI ช่วยในการจัดตารางงาน เปรียบเทียบราคาสินค้า หรือแม้แต่จองร้านอาหาร ล่าสุด Meta เปิดตัว Muse ผู้ช่วย AI ที่สามารถอ่านและตอบกลับอีเมลหรือข้อความ โพสต์โซเชียลมีเดีย รวมถึงแย่งซื้อตั๋วต่างๆด้วย
+
+==เจ้าหน้าที่ฝ่ายวางแผนการตลาดบริษัทโฆษณา== เพราะตอนที่เปิดตัว มันมาแรงมากในไต้หวัน ฉันเลยกดยินยอมให้เข้าถึงข้อมูลทันที แต่พอกดยินยอมไปแล้ว จู่ ๆ ก็รู้สึกว่าเหมือนว่าจะให้เข้าถึงมากเกินไป
+
+ล่าสุดมีรายงานว่า ผู้ใช้บางรายถูกแฮกบัญชี Threads หลังเชื่อมต่อกับ Muse ทำให้เกิดความกังวลด้านความปลอดภัย เนื่องจากบัญชีโซเชียลมีเดียในเครือ Meta เชื่อมโยงกันผ่านศูนย์จัดการบัญชีเดียวกัน
+
+==หลิวเยี่ยนป๋อ//ประธานสมาคมพัฒนาความปลอดภัยดิจิทัลไต้หวัน== แฮกเกอร์อาจอาศัย ช่องโหว่ต่าง ๆ บนหน้าเว็บไซต์ เพื่อฝังไวรัสหรือโจมตีระบบด้วยวิธีอื่น ๆ
+
+ผู้เชี่ยวชาญแนะให้จำกัดสิทธิ์การเข้าถึงและกำหนดขอบเขตการทำงานของ AI ให้ชัดเจน พร้อมตั้งค่าให้ผู้ใช้กดยืนยันทุกครั้งก่อนที่ AI จะทำธุรกรรมหรือส่งข้อความ หลีกเลี่ยงการใช้ AI ตัวเดียวจัดการทุกงาน หรือมอบหมายงานซ้ำซ้อนให้ AI หลายตัว จนอาจเกิดการสั่งซื้อสินค้าหรือตอบอีเมลซ้ำ ขณะเดียวกันผู้ให้บริการควรเพิ่มมาตรการรักษาความปลอดภัย ควรเปิดเผยว่า AI จะเข้าถึงข้อมูลใดบ้าง และบันทึกประวัติการทำงานเพื่อให้ตรวจสอบย้อนหลังได้
+
+
+---
+### ทางด่วนระทึก! หญิงนอนขวางถนนถูกรถทับ ชายเดินฝ่าฝูงรถ ｜ 公視新聞 PNN
+
+*2026-12-14 18:17｜พรญาณี งามจรัสฤทัย*
+
+เกิดเหตุคนเดินเท้ารุกล้ำช่องทางจราจรบนทางด่วนต่อเนื่อง เมื่อช่วงเช้ามืดวันที่ 12 ธ.ค. ที่เขตจงเหอ นครนิวไทเป หญิงรายหนึ่งเข้าไปขวางรถก่อนนอนลงกลางถนน ถูกรถยนต์หลายคันขับทับจนเสียชีวิต ขณะที่ช่วงเที่ยงของวันก่อนหน้า มีชายรายหนึ่งเข้าไปในช่องทางจราจรบนทางด่วนหมายเลข 3 ช่วงเมืองหนานโถว โชคดีที่ประชาชนช่วยพาตัวออกมาได้ทัน
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304856%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+เมื่อช่วงเที่ยงวันที่ 11 ธ.ค.พบชายรายหนึ่งรุกล้ำช่องทางจราจรบนทางด่วนหมายเลข 3 ช่วงหนานโถว ปีนข้ามเกาะกลางถนนและเดินฝ่าฝูงรถทั้งสองฝั่ง จนถูกรถยนต์เฉี่ยวชน โชคดีที่ประชาชนช่วยพาตัวออกมาได้ทัน ก่อนที่ตำรวจจะนำตัวไปดำเนินคดีตามกฎหมาย
+
+ขณะที่ช่วงเช้ามืดวันที่ 12 ธ.ค. ที่เขตจงเหอ นครนิวไทเป หญิงรายหนึ่งเข้าไปขวางรถกลางถนนโดยไม่ทราบสาเหตุ ก่อนนอนลงกลางถนน จนถูกรถทับจนเสียชีวิตในที่เกิดเหตุ ด้านตำรวจได้ตรวจสอบภาพจากกล้องวงจรปิดเพื่อสืบหาตัวตนของผู้เสียชีวิต พร้อมเรียกผู้ขับขี่ที่เกี่ยวข้องมาสอบปากคำ
+
+
+---
+### หนานโถวเปิดตัวหอชมวิวซงหลิ่งจือซิง แลนด์มาร์กแห่งใหม่ ｜ 公視新聞 PNN
+
+*2026-12-14 18:17｜วิรทัต ศรีสมบัติ*
+
+หอชมวิวซงหลิ่งจือซิง หรือ Songling Star หอชมวิวแลนด์มาร์กแห่งใหม่ในตำบลหมิงเจียน เมืองหนานโถว ได้เปิดให้ประชาชนเข้าชมเป็นครั้งแรกเมื่อวันเสาร์ที่ผ่านมา (12 ธ.ค.) โดยไฮไลท์อยู่ที่ทางเดินกระจกใสลอยฟ้าความสูง 50 เมตร นักท่องเที่ยวสามารถท้าทายความกล้าและชมทัศนียภาพด้านล่างได้ ในส่วนของยอดหอคอยก็สามารถชมวิวที่ราบจางฮั่ว แม่น้ำจั๋วสุ่ย และเทือกเขาอวี้ซานได้ อย่างไรก็ตามพื้นที่โครงการยังอยู่ในระหว่างสรรหาผู้เข้ามาบริหารจัดการ จึงยังไม่ได้เปิดให้บริการเต็มรูปแบบ
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304855%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+นักท่องเที่ยวค่อยๆเดินบน skywalk กระจกใสอย่างระมัดระวัง พร้อมชมวิวภูเขาเขียวขจีและไร่ชาที่อยู่เบื้องล่าง เมื่อขึ้นไปถึงยอดหอชมวิว จะได้สัมผัสทัศนียภาพของที่ราบจางฮว่าแบบสุดลูกหูลูกตา ยิ่งในวันที่ฟ้าเปิด ยังสามารถมองเห็นได้ไกลถึงเทือกเขาอวี้ซาน ทำเอานักท่องเที่ยวที่ได้มาสัมผัสบรรยากาศก่อนใครต่างบอกเป็นเสียงเดียวกันว่าคุ้มค่าแก่การมาเยือน
+
+==นักท่องเที่ยว== จุดชมวิวสวยมาก ต้องมาสัมผัสด้วยตัวเองให้ได้
+
+==นักท่องเที่ยว== ก็เหมือนเดินบนทางเดินทั่วไป แค่มองข้างบนหรือมองไปข้างหน้าก็พอ อย่ามองลงไปข้างล่าง ยิ่งมองก็ยิ่งกลัว
+
+หอชมวิวซงหลิ่งจือซิง(松嶺之星) ตั้งอยู่ติดกับวัดซงไป่หลิ่งโซ่วเทียนกง(松柏嶺受天宮) ซึ่งเป็นศูนย์รวมศรัทธาของประชาชน ตัวหอสูง 58 เมตร ตั้งอยู่บนพื้นที่กว่า 3,300 ตารางเมตร โดยหวังให้เป็นแหล่งท่องเที่ยวแห่งใหม่
+
+==เจี่ยนอวี้หมิน//รองเลขาธิการเทศบาลหนานโถว== ขณะนี้ทางเทศบาลมีแผนให้ภาคเอกชนเข้ามาบริหาร อยู่ระหว่างเปิดประมูล คาดว่าราวกลางปีหน้า น่าจะทราบว่าจะสามารถหาผู้รับสัมปทานได้หรือไม่
+
+ขณะนี้ยังอยู่ระหว่างการสรรหาเอกชนเข้ามาบริหาร จึงยังไม่ประกาศวันเปิดให้บริการและรายละเอียดการจำหน่ายบัตร ด้านนักวิชาการด้านการท่องเที่ยวชี้ว่า ตลาดท่องเที่ยวในประเทศที่ผันผวนและต้นทุนที่สูงขึ้น ทำให้เอกชนระมัดระวังการลงทุน จึงแนะให้ภาครัฐสำรวจความต้องการของผู้ประกอบการก่อนเปิดประมูล กำหนดเงื่อนไขที่เอื้อต่อการทำธุรกิจ และเชื่อมโยงแหล่งท่องเที่ยวโดยรอบ เพื่อดึงดูดการลงทุนจากภาคเอกชน
+
+
+---
+### เหตุระเบิดในเซอร์เบีย ดับ 14 เจ็บกว่าพัน อพยพ 6,000 คน ｜ 公視新聞 PNN
+
+*2026-12-14 18:16｜พรญาณี งามจรัสฤทัย*
+
+เมื่อวันที่ 12 ธ.ค.ที่ผ่านมา เกิดเหตุระเบิดที่โรงงานผลิตวัตถุระเบิดใกล้กรุงเบลเกรด เมืองหลวงของเซอร์เบีย ส่งผลให้มีผู้เสียชีวิต 14 ราย บาดเจ็บกว่า 1,770 ราย และประชาชนกว่า 6,000 คนต้องอพยพออกจากพื้นที่ นอกจากนี้ทางการยังไม่ตัดความเป็นไปได้ว่าเหตุระเบิดอาจเกิดจากการก่อวินาศกรรม พร้อมสั่งยกระดับมาตรการรักษาความปลอดภัยในสถานที่ทางทหารทั่วประเทศ
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304854%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+เซอร์เบียประกาศไว้อาลัยทั่วประเทศ 3 วัน ตั้งแต่วันที่ 13 ธ.ค.เพื่อรำลึกถึงผู้เสียชีวิตจากเหตุระเบิดที่โรงงานผลิตอาวุธวัตถุระเบิด ซึ่งสร้างความเสียหายเป็นวงกว้าง มีผู้เสียชีวิต 14 ราย บาดเจ็บกว่า 1,770 ราย และประชาชน 6,000 คนต้องไร้ที่อยู่อาศัย แรงระเบิดเทียบเท่าแผ่นดินไหวขนาด 2.8 บ้านเรือนส่วนใหญ่ในเมืองบาริช ซึ่งเป็นที่ตั้งของโรงงาน ได้รับความเสียหายอย่างหนัก ส่วนสาเหตุการระเบิดยังอยู่ระหว่างสอบสวน โดยทางการยังไม่ตัดความเป็นไปได้ว่าเหตุระเบิดอาจเกิดจากการก่อวินาศกรรม
+
+
+---
+### PMA, pelajar asing meriahkan Festival Budaya, Musik dan Kuliner 4 Bahasa ｜ 公視新聞 PNN
+
+*2026-12-14 18:14｜Shantina*
+
+Festival Budaya, Musik dan Kuliner 4 Bahasa berlangsung meriah di pelataran Chiang Kai-shek Memorial Hall kemarin. Selain PMA, imigran baru dan pelajar asing, Presiden Lai Ching-te juga hadir untuk menyampaikan pidato sekaligus berinteraksi dengan para hadirin.
+
+Teh susu Tailan, kue pandan dan aneka ragam jajanan Indonesia hingga pakaian tradisional Asia Tenggara memeriahkan Festival Budaya, Musik dan Kuliner Empat Bahasa di pelataran Chiang Kai-shek Memorial Hall pada tanggal 13. Acara yang mempertemukan para diaspora dari Vietnam, Indonesia, Filipina dan Tailan ini juga menarik perhatian wisatawan.
+
+==Mai Quốc Khang // PMA Vietnam sektor manufaktur ventilasi mesin pendingin== Untuk (menjadi) pekerja teknis asing harus bekerja (genap) 5 tahun Selain itu juga harus memenuhi syarat gaji atau sertifikat Sebelum mengajukan permohonan izin tinggal permanen Jadi saya berharap Bisa segera menyediakan program yang lebih baik
+
+Quốc Khang, pekerja asal Vietnam, telah bekerja 12 tahun di Taiwan. Di tengah kondisi penuaan penduduk dan rendahnya angka kelahiran yang memicu krisis tenaga kerja, ia menyebut pemerintah Taiwan mulai melonggarkan aturan bagi pekerja migran. Organisasi seperti GWO juga menyediakan program bahasa Mandarin dan komunikasi lintas budaya agar mereka mudah berintegrasi dengan masyarakat Taiwan.
+
+==Lai Ching-te // Presiden== Pemerintah akan menyempurnakan sistem perlindungan melalui Kebijakan terstruktur agar hakdan kepentingan imigran baru dalam aspek kehidupan Pekerjaan, kebudayaan serta partisipasi sosial bisa terjamin
+
+Presiden Lai menyampaikan masa kunjungan orang tua imigran baru diperpanjang dari enam bulan menjadi satu tahun demi kenyamanan mereka. Di sektor ketenagakerjaan, batas masa kerja PMA di Taiwan adalah 12 tahun, dan khusus bagi perawat sektor informal yang memenuhi syarat dapat diperpanjang hingga 14 tahun. Kebijakan ini dipadukan dengan program retensi pekerja guna mempertahankan tenaga kerja terampil.
+
+
+---
+### Akun medsos diretas usai terhubung Muse, picu isu keamanan siber ｜ 公視新聞 PNN
+
+*2026-12-14 18:14｜Shantina*
+
+Platform Meta belum lama lalu meluncurkan agen AI bernama "Muse" yang mampu menangani tugas mulai dari membalas e-mail hingga memesan tiket. Namun, laporan terkait penyalahgunaan akun medsos setelah terhubung oleh Muse juga dilaporkan akhir-akhir ini. Pakar menyarankan pengguna untuk berhati-hati saat memberikan izin akses kepada teknologi AI guna mencegah kebocoran data pribadi.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304852%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Meta merilis agen AI bernama “Muse” yang mampu membantu tugas harian, mulai dari penjadwalan, belanja hingga reservasi daring. Teknologi AI ini juga dapat membaca dan membalas email, mengunggah artikel hingga membantu pengguna merebut tiket.
+
+==Staf Perencanaan Pemasaran Perusahaan Periklanan== Ketika (Muse) pertama kali hadir di Taiwan Peluncurannya berlangsung cepat dan menarik perhatian banyak orang Karena itu, saya langsung buka cukup banyak akses ke dia Namun setelah dibuka Saya tiba-tiba merasa telah memberikan terlalu banyak izin
+
+Namun, sebuah akun Threads yang diduga diretas setelah terhubung dengan Muse memicu kekhawatiran sosal terkait risiko keamanan akibat integrasi berbagai akun dalam satu pusat pengelolaan Meta.
+
+==Liu Yan-bo // Ketua Asosiasi Pengembangan Keamanan Digital (TDSDA)== Peretas mungkin akan memanfaatkan Sejumlah celah keamanan pada halaman situs tertentu Untuk menyisipkan virus atau melancarkan serangan siber
+
+Pakar mengimbau agar pengguna membuat batasan jelas bagi agen AI, seperti mewajibkan izin sebelum transaksi daring atau kirim pesan. Hindari menyerahkan semua tugas ke satu AI atau memberi tugas tumpang tindih yang bisa memicu pemesanan atau balasan email berulang. Platform pun wajib memperkuat keamanan, melaporkan akses data dan mencatat rekam jejak aktivitas AI untuk keperluan audit.
+
+
+---
+### Wanita berbaring di atas jalan dan tewas dilindas mobil, pria terobos jalur kendaraan ｜ 公視新聞 PNN
+
+*2026-12-14 18:14｜Jonathan*
+
+Seorang wanita menerobos jalan tol di Distrik Zhonghe, Kota New Taipei tanggal 12 dini hari, lalu berbaring di atas jalan dan tewas dilindas kendaraan. Sehari sebelumnya, seorang pria juga melintas di ruas Jalan Bebas Hambatan No. 3, Kabupaten Nantou. Untungnya, ia sempat dituntun keluar oleh warga setempat.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304851%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Tanggal 11 siang, seorang pria tiba-tiba menerobos jalur kendaraan di Jalan Bebas Hambatan No.3, Kabupaten Nantou, lalu memanjat partisi dan berseliweran di tengah arus kendaraan dua arah hingga terserempet mobil. Untungnya, ia sempat dituntun keluar oleh warga. Kini, ia telah diamankan polisi guna didakwa sesuai hukum.
+
+Sementara tanggal 12 dini hari, seorang wanita tewas terlindas usai menghentikan mobil dan berbaring di atas jalan Distrik Zhonghe, Kota New Taipei. Pihak kepolisian telah memeriksa rekaman kamera pengawas untuk mengidentifikasi wanita tersebut dan memanggil pengemudi yang terlibat untuk dimintai keterangan.
+
+
+---
+### Destinasi wisata baru "Songling Star" di Nantou resmi dibuka untuk umum ｜ 公視新聞 PNN
+
+*2026-12-14 18:13｜Shantina*
+
+Menara wisata "Songling Star" di Desa Mingjian, Kabupaten Nantou diresmikan untuk pertama kalinya pada Sabtu lalu. Lewat wahana jembatan kaca transparan yang berada di atas ketinggian 58 meter, pengunjung dapat menikmati pemandangan sungai dan pegunungan di sekitarnya. Namun, untuk sementara ini, area taman wisata masih belum terbuka untuk publik.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304850%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Wisatawan melangkah hati-hati di atas jembatan kaca transparan berlatar pegunungan hijau dan perkebunan teh, yang menguji adrenalin mereka yang takut ketinggian. Dari menara puncak, pengunjung dapat menikmati panorama dataran Changhua hingga Pegunungan Yushan saat cuaca cerah, membuat pengalaman ini terasa sangat berharga.
+
+==Pengunjung== Dek observasi sangat indah Jadi harus dikunjungi
+
+==Pengunjung== Kurang lebih hampir mirip dengan (jalur setapak pada umumnya) Jadi fokus ke atas dan ke depan Jangan tatap ke bawah, kalau tidak kita bisa semakin takut
+
+Berdiri setinggi 58 meter di dekat Kuil Shoutian Songboling, menara wisata Songling Star diharapkan dapat menjadi destinasi baru dan menarik banyak wisatawan.
+
+==Jian Yu-min // Wakil Sekjen Pemkab Nantou== Untuk saat ini, pemkab berencana menyerahkan hak kelola kepada instansi swasta Saat ini masih dalam proses pencarian, semoga pertengahan tahun depan Hal kelola (taman) bisa dikontrakkan kepada pihak luar
+
+Kawasan wisata ini masih mencari mitra pengelola dengan jadwal pembukaan dan harga tiket yang belum diumumkan. Akademisi pariwisata menilai, iklim industri wisata domestik dan naiknya biaya operasional membuat investor lebih berhati-hati. Pemerintah disarankan menyusun skema tender yang menarik serta mengintegrasikan potensi wisata di area sekitar taman guna memastikan kelancaran operasional di masa mendatang.
+
+
+---
+### Ledakan di Serbia tewaskan 14 orang, lukai ribuan korban, 6.000 kehilangan rumah ｜ 公視新聞 PNN
+
+*2026-12-14 18:13｜Jonathan*
+
+Ledakan dahsyat terjadi di sebuah pabrik bahan peledak di Serbia tanggal 12, mengakibatkan 14 orang tewas, 1.770 korban cedera dan memaksa lebih dari 6.000 warga untuk mengungsi. Pejabat Serbia tidak mengesampingkan adanya sabotase yang disengaja, sehingga telah mengeluarkan perintah status siaga pada fasilitas militer di seluruh negeri.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304849%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Sejak tanggal 13, Serbia menetapkan masa berkabung nasional selama tiga hari untuk mengenang korban ledakan pada pabrik militer yang menewaskan 14 orang, melukai 1.770 korban dan mengakibatkan 6.000 warga kehilangan tempat tinggal. Peristiwa yang terjadi tanggal 12 dini hari ini diwarnai dengan 10 kali ledakan beruntun dalam kurun setengah jam, setara dengan intensitas gempa bermagnitudo 2,8. Mayoritas permukiman di sekitar pabrik dekat Kota Baric hancur lebur hingga tak dapat dihuni dalam waktu singkat. Penyebab ledakan masih dalam penyelidikan. Otoritas juga tidak menutup kemungkinan adanya sabotase yang disengaja.
+
+
+---
 ### 中國甘肅發生規模5.8地震 已知釀61人死亡、逾百人受傷 ｜ 公視新聞 PNN
 
 *2026-12-14 16:37｜更新：2026-12-14 16:48｜吳思嬋*
@@ -17,8 +315,6 @@
 12月14日，宁夏西吉县发生5.8级地震后，有网友拍摄到当地房屋受损情况。视频显示，部分房屋墙体出现明显裂缝，部分建筑受损严重。 https://t.co/SyCQ6uohQA
 
 正在美國出席G20的 中國國家主席習近平則指示 ，全力進行搜救工作，最大限度減少傷亡，並密切監測震情及天氣變化，以防再度發生災害。新華社報導，中國國家發展改革委員會擬撥款 1億人民幣 ，約相當於台幣5億元，用於甘肅救災與重建工作。
-
-> 原文出處：[中國甘肅發生規模5.8地震 已知釀61人死亡、逾百人受傷 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839953)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -40,8 +336,6 @@
 
 于松桓表示，這36個具有差異表現的小型蛋白質，未來有機會發展為癌症診斷標記或新藥標靶，但仍須透過後續實驗確認其作用機制與治療價值。中山大學則透過新聞稿指出，目前團隊研究方向主要聚焦於肺癌、大腸癌跟乳癌，未來有望延伸至各樣癌症。
 
-> 原文出處：[中山大學開發辨識人體小蛋白AI模型 有望成癌症診斷標記 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839952)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### WHO公布「青年健康政策指南」 台灣病友協會4建議獲採納 ｜ 公視新聞 PNN
@@ -61,8 +355,6 @@ WHO青年理事會代表團是自2025年11月起，開始調查各國青年健�
 劉桓睿也提及，WHO此次公布的官方文件中，均直接標示協會英文全名「Taiwan Young Patient Association」，以及標註受訪者來自台灣，並未出現中國（China）字樣。
 
 而在此次WHO公布的政策指南中，也提及健康教育的重要性，包含協助青年認識焦慮與憂鬱等心理健康議題、性健康與生殖健康等正確性知識，以及在社群媒體分辨假訊息等方法，並建議各國政府建立分散式的青年諮詢平台與地方健康諮詢中心，確保弱勢及偏遠地區青年也能參與健康決策。
-
-> 原文出處：[WHO公布「青年健康政策指南」 台灣病友協會4建議獲採納 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839951)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -94,8 +386,6 @@ Anthropic分析認為，支持加速發展的受訪者，多會提及個人或�
 
 至於台灣的受訪者中，不希望被改變的事情以「友誼與社交生活」與「藝術」各占比13%最高，「工作與職位」則占比11%。
 
-> 原文出處：[希望AI幫忙改善教育或工作？ Anthropic揭全球49萬人調查結果 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839923)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 彰化抽驗手搖飲糖度近9成標示不符 「半糖」驗出最高9分糖含量 ｜ 公視新聞 PNN
@@ -117,8 +407,6 @@ Anthropic分析認為，支持加速發展的受訪者，多會提及個人或�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304841%2Fconversions%2F01M9SQVKYMQERGFX55GEQQ7XVG-webp.webp&q=75" alt="（圖／彰化縣衛生局）"></div>
 
 彰化縣衛生局呼籲，飲料業者應全面檢視各飲品之調製配方，將原料本身或烹煮過程加入的糖份，以及現場調製添加之蔗糖液、高果糖糖漿等含量一併納入計算，並如實進行標示及廣告，以提供消費者正確的含糖量資訊，避免民眾因相信所購買的是減糖飲品，而降低對糖分攝取警覺。
-
-> 原文出處：[彰化抽驗手搖飲糖度近9成標示不符 「半糖」驗出最高9分糖含量 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839922)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -144,8 +432,6 @@ Anthropic分析認為，支持加速發展的受訪者，多會提及個人或�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304833%2Fconversions%2F01M9SMXT8JM4DBX0QFTQSY02PZ-webp.webp&q=75" alt="五人制棒球比賽規定，每盤派出5名球員上場，選手只能用手擊球和接球。（圖／WBSC提供）"></div><p align="center"><em>五人制棒球比賽規定，每盤派出5名球員上場，選手只能用手擊球和接球。（圖／WBSC提供）</em></p>
 
-> 原文出處：[決勝盤攻5分大局擊敗宿敵古巴 台灣奪五人制棒球世界冠軍 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839921)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 海巡查獲中國走私禽流感疫苗 估可供12.5萬隻家禽施打 ｜ 公視新聞 PNN
@@ -166,15 +452,13 @@ Anthropic分析認為，支持加速發展的受訪者，多會提及個人或�
 
 海巡署表示，該批遭查扣的疫苗成分不明，也未經檢驗，若流入國內恐危害動物防疫體系及肉類食品安全；呼籲業者及民眾切勿私自進口或使用來路不明的動物用藥，以免造成防疫破口。
 
-> 原文出處：[海巡查獲中國走私禽流感疫苗 估可供12.5萬隻家禽施打 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839920)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 桃園龍科三期擴建獲政院核准 國科會：依規劃供電無虞 ｜ 公視新聞 PNN
 
 *2026-12-14 12:57｜更新：2026-12-14 18:01｜許家瑞*
 
-龍潭科學園區三期擴建計畫，12月2日獲行政院核定，將向東擴建104公頃。國科會主委吳誠文今（14）日證實，台積電已明確表達進駐意願，但具體製程尚未定案。龍科三期歷經土地徵收爭議、縮減開發範圍，如今即將啟動二階環評，力拚2028年底前取得用地。由於園區全面開發後，預估用電需求達645MW，經濟部也正推動電網建設，確保供電能及時到位。
+龍潭科學園區三期擴建計畫，已經獲得行政院核定，國科會證實，台積電已明確表達進駐意願。龍科三期歷經土地徵收爭議、縮減開發範圍，如今即將啟動二階環評，力拚2028年底前取得用地。由於園區全面開發後，預估用電需求達645MW，經濟部正推動電網建設，確保供電能及時到位。
 
 行政院2日正式核定「龍潭科學園區三期擴建計畫」，將在原有龍潭園區106.94公頃的基礎上，向東擴建104.65公頃。原有園區廠商涵蓋積體電路、光電及精密機械等產業，擴建區域則規劃導入下一世代半導體先進製程，更傳出台積電可能興建3座晶圓廠。
 
@@ -190,15 +474,13 @@ Anthropic分析認為，支持加速發展的受訪者，多會提及個人或�
 
 國科會強調，供電都有規劃，目前沒有缺電，經濟部也表示，目前正推動9項短期電網新建工程，並規劃興建「龍科超高壓變電所」，因應長期用電需求。未來土地、水電能否配合廠商建廠時程到位，將是龍科三期開發案一大考驗。
 
-> 原文出處：[桃園龍科三期擴建獲政院核准 國科會：依規劃供電無虞 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839919)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 教召明年起改1年1次、每次14天 國防部長顧立雄允研議補償機制 ｜ 公視新聞 PNN
 
 *2026-12-14 12:35｜更新：2026-12-14 17:10｜謝政霖*
 
-國防部宣布，後備軍人教召明（2027）年起改為1年1召、一次14天、連召4年，卻也引發部分民怨，擔心影響大家工作和生活，還有網友透露自己住在台北，召訓地點卻在離島。國防部長顧立雄承諾會檢討精進，研議補償制度，把影響降到最低，也強調後備戰力是聯合作戰的關鍵戰力。
+後備軍人教召，明（2027）年起改為一年一召、連續4年，一次14天的訓期，在受訓滿4次後，解除編管，這方案近來引發熱烈討論，還有網友透露，自己住在台北，查詢到召訓地點卻在離島，面對各界聲音，而國防部長顧立雄承諾會檢討精進，研議補償制度，也強調後備戰力是聯合作戰的關鍵戰力。
 
 2027年的後備軍人教育召集，本（12）月9日開放查詢，不過從明年起改為1年1次、每次14天、連召4年，引發熱議。後備軍人除了擔心工作收入與生活安排受影響，還有網友透露自己住在台北，召訓地點卻在離島。
 
@@ -215,8 +497,6 @@ Anthropic分析認為，支持加速發展的受訪者，多會提及個人或�
 顧立雄指出，「台美的軍事交流是維護印太和平的一個基石，那軍售更是強化我們防衛能力的一個重要關鍵，這是台美共同的戰略利益。」
 
 至於空軍鳳翔專案籌獲的66架全新F-16V（Block 70）戰機，繼前兩批共5架飛返台灣後，傳出最新一批6架戰機已在台北時間12日清晨飛抵美國德州，有望年底前返台。對此顧立雄回應，有確切交運時程，會再向外界進行報告。
-
-> 原文出處：[教召明年起改1年1次、每次14天 國防部長顧立雄允研議補償機制 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839918)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -237,8 +517,6 @@ Anthropic分析認為，支持加速發展的受訪者，多會提及個人或�
 衛福部次長呂建德表示，「鬆綁人籍合一的限制，由居住地代收件與訪視、戶籍地審核，而街友由所在地就近提供多元自立服務。」
 
 由於《社會救助法》已經超過10年未修正，且衛福部於2024年4月預告修正草案後，至今延宕多年、尚未完成修法，因此立法院衛環委員會14日上午舉行「社會救助法修法方向」公聽會，廣徵專家學者及民間團體意見。對此，衛福部強調，草案會綜合考量各界意見，目前無具體時程。
-
-> 原文出處：[社救法現行制度遭批接不住窮人 衛福部：修法草案將考量各意見 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839917)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -266,8 +544,6 @@ Anthropic分析認為，支持加速發展的受訪者，多會提及個人或�
 
 學者黃勢璋肯定新法有助微型企業招募員工，台灣連鎖加盟促進協會理事長吳永強也建議，未來能夠增加預算補助、微型企業在勞工接受培育時的替代勞力，以增加業者提升人才素質與創新的意願。
 
-> 原文出處：[中小微企業轉型條例草案公聽會 業者：盼改善資金取得 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839916)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 美光桃園工會結束絕食抗爭 勞資爭議調解會12/18進行 ｜ 公視新聞 PNN
@@ -292,8 +568,6 @@ Anthropic分析認為，支持加速發展的受訪者，多會提及個人或�
 
 勞動部則回應，日前桃園市政府勞動局已經召開3次調解會議，都還沒能達成共識。18日的續行調解，勞動部將派員協助透過協商凝聚共識。
 
-> 原文出處：[美光桃園工會結束絕食抗爭 勞資爭議調解會12/18進行 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839915)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 習近平抵美參加G20峰會 蒲亭線上參與、澤倫斯基未受邀 ｜ 公視新聞 PNN
@@ -316,8 +590,6 @@ Anthropic分析認為，支持加速發展的受訪者，多會提及個人或�
 
 峰會15日閉幕後，川普與習近平將進行今年第4度會面，並舉行雙邊晚宴。由於美中貿易休戰協議，將於明（2027）年1月10日到期，加上涉及輝達的共諜風波、關稅，與出口管制等摩擦，白宮提前為晚宴降溫，預期不會有重大協議出爐，兩國互動能否穩住局勢成為焦點。
 
-> 原文出處：[習近平抵美參加G20峰會 蒲亭線上參與、澤倫斯基未受邀 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839914)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 以色列新外長矢言重建國際形象 扭轉納坦雅胡執政路線 ｜ 公視新聞 PNN
@@ -335,8 +607,6 @@ Anthropic分析認為，支持加速發展的受訪者，多會提及個人或�
 示威者米茲拉伊說：「左派沒有試圖彌合國家的分歧，讓人民團結，反而選擇走相反的道路，加深社會對立，組成一個讓我們彼此更加分裂的政府。」
 
 納坦雅胡表示，他對大批民眾上街感到驕傲，並補充「這才剛開始」。新任國家安全部長、左派政治人物戈蘭表示，示威自由是以色列民主的基本價值，但這並不代表可以煽動暴力，現場傳出「殺光阿拉伯人」的口號，以及針對民選官員的威脅，都是不可逾越的紅線。
-
-> 原文出處：[以色列新外長矢言重建國際形象 扭轉納坦雅胡執政路線 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839913)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -358,15 +628,11 @@ Anthropic分析認為，支持加速發展的受訪者，多會提及個人或�
 
 面對團訟訴求，台灣森那美起亞發聲明回應，尊重消費者依法維護權益，並強調已經主動修正規格配備表，並下架相關貼文；今年7月起更啟動車主安心守護方案，提供延長保固及終身免費回廠健檢，未來將秉持負責任的態度妥善面對。
 
-> 原文出處：[KIA休旅車安全認證廣告不實 消保協會啟動團體訴訟 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839910)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 海巡查獲集團走私中國動物疫苗 數量估可供12.5萬隻家禽施打 ｜ 公視新聞 PNN
 
 *2026-12-14 13:28｜更新：2026-12-14 14:32｜詹淑雲*
-
-花蓮縣長驗票結果正式公布 張峻、游淑貞差距縮小至238票未翻盤
 
 海巡查獲集團走私中國動物疫苗 數量估可供12.5萬隻家禽施打
 
@@ -375,8 +641,6 @@ Anthropic分析認為，支持加速發展的受訪者，多會提及個人或�
 海巡署偵防分署桃園查緝隊副隊長曹昌群表示，「當場查獲4箱未經許可輸入非法疫苗，共160瓶，總計4萬毫升，貼標示重組禽流感病毒疫苗等簡體字樣，全案依違反《動物用藥品管理法》移送台灣桃園地方檢察署偵辦。」
 
 海巡署評估，這些非法動物疫苗如果流入台灣，可供約12萬5000隻家禽施打；也強調這批疫苗未經許可輸入，成分不明且未經檢驗，恐怕會造成動物防疫及食安風險，呼籲民眾不要私自進口來路不明的動物用藥。
-
-> 原文出處：[海巡查獲集團走私中國動物疫苗 數量估可供12.5萬隻家禽施打 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839909)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -398,15 +662,11 @@ Anthropic分析認為，支持加速發展的受訪者，多會提及個人或�
 
 專家憂心，回填時若無確實把關，恐讓各種營建剩餘土石方填入農地，呼籲確實回填乾淨的砂石土，以免農地出現土壤結構與肥力破壞，甚至有害物質累積等衍生問題。
 
-> 原文出處：[美濃遭盜採農地有機具動工 高市府：業者進場清理廢棄物 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839906)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 新莊違停車拒檢逃逸 駕駛三峽遭逮、毒品快篩呈陽性 ｜ 公視新聞 PNN
 
 *2026-12-14 12:35｜更新：2026-12-14 14:48｜張梓嘉*
-
-花蓮縣長驗票結果正式公布 張峻、游淑貞差距縮小至238票未翻盤
 
 新莊違停車拒檢逃逸 駕駛三峽遭逮、毒品快篩呈陽性
 
@@ -415,8 +675,6 @@ Anthropic分析認為，支持加速發展的受訪者，多會提及個人或�
 新北市警新莊分局偵查隊長田啓廷說明，「在三峽區中正路 趁林嫌騎車時攔查並拘提到案，經附帶搜索當場查獲一級毒品依托咪酯菸彈1顆、毒品注射針筒1支。」
 
 由於林嫌落網時，正騎乘機車，警方也針對林嫌騎乘機車的行為實施唾液毒品快篩，結果呈第一級毒品依托咪酯陽性反應，依法查扣機車並且舉發交通違規；警訊後全案依毒品及公共危險等罪嫌究辦。
-
-> 原文出處：[新莊違停車拒檢逃逸 駕駛三峽遭逮、毒品快篩呈陽性 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839905)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -448,8 +706,6 @@ Anthropic分析認為，支持加速發展的受訪者，多會提及個人或�
 
 警方獲報立即派員到場，確認涉案男子身分為22歲的日籍人士，台中地檢署偵訊後聲押，台中地方法院於14日中午裁定羈押。
 
-> 原文出處：[涉竊專櫃價值850萬元黃金 2男一審認罪遭判刑 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839904)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 桃園道路基金明年縮減4.5億 議員籲盤點經費、建立重鋪機制 ｜ 公視新聞 PNN
@@ -474,8 +730,6 @@ Anthropic分析認為，支持加速發展的受訪者，多會提及個人或�
 
 對此工務局表示，預算編列已考量需求及基金餘額，每年仍維持投入8到9億元辦理刨鋪修補，並依鋪面檢測評分，優先整修前10名路段；若公所經費不足，迫切案件也會優先撥補。
 
-> 原文出處：[桃園道路基金明年縮減4.5億 議員籲盤點經費、建立重鋪機制 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839903)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 雲林農會百坪空間活化 成縣內首座食農教育推動中心 ｜ 公視新聞 PNN
@@ -495,8 +749,6 @@ Anthropic分析認為，支持加速發展的受訪者，多會提及個人或�
 雲林縣縣長張麗善回應，「如果要到我們農業大縣來體驗食農教育的話，就有一個可以為你們安排所有行程，深入到我們農田裡面來體會農民辛苦。」
 
 雲縣府農業處也說，為推動食農教育，今（2026）年促成31所學校與31處食農教育場域合作，超過2萬2000名學生透過校園午餐及體驗課程認識在地農業，未來食農教育推動中心會結合食材教育、農產料理實作，讓參與者深入了解農產品從產地到餐桌歷程。
-
-> 原文出處：[雲林農會百坪空間活化 成縣內首座食農教育推動中心 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839902)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -520,15 +772,11 @@ Anthropic分析認為，支持加速發展的受訪者，多會提及個人或�
 
 學者分析，目前國人赴中國旅遊和中國客來台逆差持續擴大，今年1到10月已有300多萬名國人赴中國，但僅有50幾萬名中國客來台，若是兩岸觀光無法恢復正常往來，估計明年來台旅客千萬人次還是難達標。
 
-> 原文出處：[民代關切國旅補助墊高房價 觀光署：擬改成直接補給旅客 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839900)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 台東縣公布75家列管非法民宿 全縣旅宿暫未發現哄抬房價 ｜ 公視新聞 PNN
 
 *2026-12-14 13:56｜更新：2026-12-14 14:45｜章明哲*
-
-花蓮縣長驗票結果正式公布 張峻、游淑貞差距縮小至238票未翻盤
 
 台東縣公布75家列管非法民宿 全縣旅宿暫未發現哄抬房價
 
@@ -545,8 +793,6 @@ Anthropic分析認為，支持加速發展的受訪者，多會提及個人或�
 台東縣觀光處長卜敏正說明，「我們要求業者依照你們的備查房價來收費，那也不得因為我們遊客太多或訂房率太高而任意調整房價。」
 
 縣府表示，陸續還會進行稽查，也要提醒旅宿業者，要保障已經訂房旅客權益，不要因為價格要調整取消訂房，一查被檢舉，會依《消保法》處罰3萬到30萬元。
-
-> 原文出處：[台東縣公布75家列管非法民宿 全縣旅宿暫未發現哄抬房價 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839899)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -565,8 +811,6 @@ Anthropic分析認為，支持加速發展的受訪者，多會提及個人或�
 章穎承說明，「相關民眾暫無提出告訴意願，為維護現場安全及避免危害擴大，員警依法對其實施保護管束，全案後續將依《社會秩序維護法》第87條第1款規定裁處。」
 
 雖然路人受到波及，但選擇暫不提告，所幸沒有造成人員受傷，不過，男子當眾失控的脫序行為，仍將依《社會秩序維護法》第87條第1項第1款加暴行於人，裁處1萬8千元以下罰鍰，為自己的失控付出代價。
-
-> 原文出處：[北車酒醉男子與路人拉扯 遭警壓制管束、依社維法開罰 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839890)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -596,8 +840,6 @@ Anthropic分析認為，支持加速發展的受訪者，多會提及個人或�
 
 自俄烏戰爭爆發以來，捷克、保加利亞、德國、愛沙尼亞等歐洲多國的軍火庫與國防工廠，接連發生爆炸或縱火案，多國情報單位都指控，為俄國混合戰與破壞行動，但俄方全數否認。目前塞國有組織犯罪檢察官辦公室已主導偵辦，政府也已呼籲要提升全國軍事設施的安全戒備。
 
-> 原文出處：[塞爾維亞炸藥工廠爆炸 已14死逾千傷、6千人被迫撤離 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839889)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### WMO示警全球70年來最強聖嬰 估持續至明年3月機率近100% ｜ 公視新聞 PNN
@@ -626,8 +868,6 @@ Anthropic分析認為，支持加速發展的受訪者，多會提及個人或�
 
 厄瓜多官方統計，從8月底到12月初，全國已有46人死於聖嬰相關災害。世界氣象組織預估，這波強聖嬰持續到明年3月的機率接近100%。
 
-> 原文出處：[WMO示警全球70年來最強聖嬰 估持續至明年3月機率近100% ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839884)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 林昀儒、鄭怡靜惜敗中國對手 WTT香港年終總決賽收下亞軍 ｜ 公視新聞 PNN
@@ -649,8 +889,6 @@ Anthropic分析認為，支持加速發展的受訪者，多會提及個人或�
 但第2局法漢展開猛烈反擊，36歲的周天成在多拍來回中，體能備受考驗，以12比21讓出、遭到追平。決勝局小天奮力救球、咬緊比數，可惜後段未能守成，在苦戰1小時又23分鐘後，以15比21吞敗、止步四強。
 
 周天成雖然無緣生涯首張年終賽男單冠軍賽門票，但仍追平個人年終賽最佳戰績，並成為賽史男單最年長的四強選手。
-
-> 原文出處：[林昀儒、鄭怡靜惜敗中國對手 WTT香港年終總決賽收下亞軍 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839874)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -676,8 +914,6 @@ Meta日前推出的AI助理Muse，從整理email、回覆訊息到網購訂票�
 
 學者則呼籲，平台方也要強化安全性，AI助理所存取到的資訊、都得明確告知使用者，並保留進行動作時的推理紀錄，供後續必要時追蹤查驗。
 
-> 原文出處：[請AI助理代勞訂票、回信 憂Muse連動多帳號資安外洩 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839846)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### G20峰會將在邁阿密登場 加拿大、印度搶先CEPA談判 ｜ 公視新聞 PNN
@@ -695,8 +931,6 @@ G20峰會將在14日於美國邁阿密登場，川普預計在峰會期間與越
 兩國還簽署了11項協議，涵蓋技能合作、食品安全、國防合作和民用航空等領域。這是莫迪睽違十多年來首度正式訪問加拿大，象徵兩國過去，因錫克教分離主義領袖在加國遇刺而急凍的關係，全面回暖。
 
 美國14日將在邁阿密主辦兩天的G20領袖峰會。白宮官員證實，川普預計在峰會期間，與越南國家主席蘇林正式簽署雙邊貿易協議。越南可望擺脫美方最高35%關稅陰霾，解除成衣與製鞋等出口產業危機。此外美印貿易協商也近尾聲，可望在峰會宣布重大進展，至於備受矚目的川習會，預料將聚焦延長2027年1月到期的美中貿易休戰協議，暫時不會有重大貿易協定宣布。
-
-> 原文出處：[G20峰會將在邁阿密登場 加拿大、印度搶先CEPA談判 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839839)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -721,8 +955,6 @@ G20峰會將在14日於美國邁阿密登場，川普預計在峰會期間與越
 台南市長黃偉哲表示，「會全力以赴，然後讓二仁溪恢復一個生態盎然，而且是一個非常漂亮的河川。」
 
 橫跨兩縣市的二仁溪二期清污工程，預計將在2028年底完工，中央、地方與民間共同監督，盼望能為二仁溪的生態復育，拼上最後一塊拼圖。
-
-> 原文出處：[遭廢五金污染遺留逾2萬噸廢棄物 二仁溪清污預計2028年完工 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839837)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -750,8 +982,6 @@ G20峰會將在14日於美國邁阿密登場，川普預計在峰會期間與越
 
 交通團體分析，指出彰南路部分路口屬於小巷接大馬路，駕駛人很容易憑直覺切出不自然的轉彎軌跡，提醒駕駛人應該，把路口轉彎引導線，對齊實際行車軌跡，配合轉彎減速，才能減少誤判及意外發生的機會。
 
-> 原文出處：[彰化庇護島去年至今遭撞20次 工務段強化反光警示 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839836)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 聯手11個家庭打造紙箱商店街 中山大與當地國小活化高雄鹽埕 ｜ 公視新聞 PNN
@@ -773,8 +1003,6 @@ G20峰會將在14日於美國邁阿密登場，川普預計在峰會期間與越
 中山大學人文暨科學跨領域學系副教授宋世祥說，「結合我們社區的需要與需求，我們最需要的事情，是讓我們的同學看到社區的需要是什麼，然後透過他們的創意，結合他們的實作的能力，來嘗試幫社區解決問題。」
 
 創意轉化為地方實踐，也讓社區居民在參與中凝聚共識，加上大學責任持續扎根，活化老鹽埕，正逐步累積出新能量。
-
-> 原文出處：[聯手11個家庭打造紙箱商店街 中山大與當地國小活化高雄鹽埕 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839834)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -800,8 +1028,6 @@ G20峰會將在14日於美國邁阿密登場，川普預計在峰會期間與越
 
 台灣製藥業者則認為，一旦開放，若外商藥廠將生產線設在成本低廉的國家，可能出現削價競爭、品質難管控等問題，主管機關恐怕也難以把關。
 
-> 原文出處：[末梢血液循環藥優庫利暖缺貨 食藥署研議開放「一證多廠」 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839832)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 雞蛋供不應求 賣場平價洗選蛋每人限購4盒 ｜ 公視新聞 PNN
@@ -823,8 +1049,6 @@ G20峰會將在14日於美國邁阿密登場，川普預計在峰會期間與越
 台北市蛋商公會理事長林天來指出，「應該的啦，比上次進口蛋好多了，量就會起來了啊。」
 
 養雞協會指出，會視國內市場調節進口量，不會一次到位，而農業部推估隨著年菜備貨結束，後續寒假開始，團膳業者供貨減少，雞蛋需求也會趨緩。
-
-> 原文出處：[雞蛋供不應求 賣場平價洗選蛋每人限購4盒 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839831)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -849,8 +1073,6 @@ G20峰會將在14日於美國邁阿密登場，川普預計在峰會期間與越
 國民黨台北市議員詹為元說，「我想不需要去特別限制上海官員來台灣的層級，畢竟層級越高 對於城市之間交流，可以更具有效率以及更直接，很多東西都可以直接對談。」
 
 今（2026）年雙城論壇預計簽署時尚、交通相關合作備忘錄，論壇主會場預計在台北晶華酒店登場，晚宴則安排在圓山大飯店舉行，至於後續交流能有多少效益，各界持續關注。
-
-> 原文出處：[雙城論壇16日於晶華酒店登場 上海台辦聯絡處長徐皓率隊抵台 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839830)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -888,8 +1110,6 @@ G20峰會將在14日於美國邁阿密登場，川普預計在峰會期間與越
 
 以色列前國防軍參謀總長艾森科特宣誓就任以色列新總理，終結納坦雅胡長達19年的執政。美國總統川普看好艾森科特表現，法國總統馬克宏也發文祝賀，但納坦雅胡痛批新政府欺騙選民，誓言全力推翻。
 
-> 原文出處：[一週大事／梁傑財身亡引發抗議潮 雲林花蓮驗票結果出爐（2026.12.07-12.13） ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839829)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 三波東北季風本週接力報到 北台灣週一高溫驟降近10℃ ｜ 公視新聞 PNN
@@ -907,8 +1127,6 @@ G20峰會將在14日於美國邁阿密登場，川普預計在峰會期間與越
 中央大學大氣系兼任副教授吳德榮指出，「20號、21號這兩天這一波就比較強，目前電腦模擬的強度，大約可以達到大陸冷氣團的標準，也就是台北氣象站會降到14℃左右。那在比較空曠一點的平地，它就很可能就會降到10℃左右，甚至10℃以下。」
 
 吳德榮表示，這波冷氣團屬後期模擬，強度與時間仍會調整，需持續觀察，提醒未來一週氣溫起伏大，14日起沿海風浪增強，民眾外出記得注意安全，也要做好保暖。
-
-> 原文出處：[三波東北季風本週接力報到 北台灣週一高溫驟降近10℃ ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839826)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -929,8 +1147,6 @@ G20峰會將在14日於美國邁阿密登場，川普預計在峰會期間與越
 國民黨台北市議員楊植斗說，「免費營養午餐的政策是正確的喔，可是台北市的市政是被盯得最緊的喔，我們沒有任何的藉口就必須要做到最好，如果未來再次爆發食安風險的話，市府應該要有人可以下台負責。」
 
 教育局也指出，快篩補助並非單一措施，而是與整體校園午餐食安防護網緊密相扣，同步推動「北市營養午餐六大精進作為」，也將成立「府級學校營養午餐督導委員會」，透過跨局處統籌督導並持續列管追蹤午餐的安全與品質。
-
-> 原文出處：[北市推「雙軌快篩補助」 疑似食物中毒篩檢最高補助2千 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839825)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -954,8 +1170,6 @@ G20峰會將在14日於美國邁阿密登場，川普預計在峰會期間與越
 
 針對護理界意見，衛福部表示，考量不同層級醫院及不同地理區域，人力資源差異，將採分階段方式實施，以利各地完成護理人力配置及相關配套準備，統計截至10月，全國整體達標率90.1%，將持續監測各醫院三班護病比達標。
 
-> 原文出處：[三班護病比明年5月起分階實施 衛福部：考量不同層級人力差異 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839823)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 華航擬停售機上免稅品 最快明年1月實施 ｜ 公視新聞 PNN
@@ -977,8 +1191,6 @@ G20峰會將在14日於美國邁阿密登場，川普預計在峰會期間與越
 旅遊部落客傑西大叔指出，「飛機上會有2到3台推車，加起來大約是60到100公斤的重量，那以過去一年華航大約是5萬7千個航班的營運狀態來講，減少載重對於高油價時代的營運有明顯的降本增益的效果。」
 
 不過，目前其他國籍航空，都沒有停售免稅品計畫。長榮航空表示，未來會陸續推出多元化獨家商品滿足需求；星宇航空回應，將持續依旅客需求優化商品選擇與購物體驗。台灣虎航也表示免稅品業務仍會正常銷售供應。
-
-> 原文出處：[華航擬停售機上免稅品 最快明年1月實施 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839822)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1008,8 +1220,6 @@ G20峰會將在14日於美國邁阿密登場，川普預計在峰會期間與越
 
 梁傑財表弟為身後家屬在網路平台Gofundme發起的募款，金額已經突破1220萬美元，成為平台今年最大的募款案，除了科技巨頭，影視巨星慷慨解囊，更多的捐款來自跨種族民眾數十數百美元的小額捐款，凸顯本案對整個社會的震撼。
 
-> 原文出處：[全美上百城市為梁傑財討公道 親屬預計12/18出席葬禮 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839821)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 台中2男開車撞民宅討債釀火警 屋內3女逃生其中1人墜樓骨折 ｜ 公視新聞 PNN
@@ -1036,8 +1246,6 @@ G20峰會將在14日於美國邁阿密登場，川普預計在峰會期間與越
 
 2名嫌犯在警方偵訊後，依殺人未遂、恐嚇及公共危險等罪嫌，移送台中地檢署偵辦，並建請檢方聲請羈押，是否還有其他共犯，警方也持續調查釐清。
 
-> 原文出處：[台中2男開車撞民宅討債釀火警 屋內3女逃生其中1人墜樓骨折 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839819)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 四語共響美食音樂祭兩廳院登場 促進東南亞文化交流 ｜ 公視新聞 PNN
@@ -1061,8 +1269,6 @@ G20峰會將在14日於美國邁阿密登場，川普預計在峰會期間與越
 總統賴清德也提到，政府將新住民父母的探視期限，從半年延長到一年，希望提供新住民更好的勞動條件。
 
 而目前移工在台累計工作年限最長是12年，看護工則可以向勞動部申請評點機制，符合條件的看護工，就能將累計工作期間延長至14年，以此搭配留才久用政策，鼓勵長期發展。
-
-> 原文出處：[四語共響美食音樂祭兩廳院登場 促進東南亞文化交流 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839818)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1088,8 +1294,6 @@ G20峰會將在14日於美國邁阿密登場，川普預計在峰會期間與越
 
 「小虎」是壽山動物園保育團隊悉心照養的成果，園方期待民眾在親近小虎的過程中，認識孟加拉虎生活習性和相關保育議題，把對動物的喜愛轉為關懷保育的實際行動，也讓動物園成為生命教育的重要場所。
 
-> 原文出處：[壽山動物園孟加拉虎寶寶滿周歲 遊客「扮老虎」可免費入園 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839817)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 塞爾維亞炸藥廠連環爆 釀11死逾1700傷 ｜ 公視新聞 PNN
@@ -1114,8 +1318,6 @@ G20峰會將在14日於美國邁阿密登場，川普預計在峰會期間與越
 
 這座成立於1938年的炸藥廠，究竟是純屬意外還是人為蓄意破壞，塞爾維亞當局已經展開調查，而這場突如其來的連環爆炸，周邊大批民宅嚴重毀損，讓許多災民的家園在一夕之間化為烏有。
 
-> 原文出處：[塞爾維亞炸藥廠連環爆 釀11死逾1700傷 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839812)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 公民記者報導自身申請居服經驗 獲PeoPo公民新聞獎【涉己新聞】 ｜ 公視新聞 PNN
@@ -1137,8 +1339,6 @@ G20峰會將在14日於美國邁阿密登場，川普預計在峰會期間與越
 世新大學廣電系學生林恬均指出，「我是一個非相關科系，我不是新聞系的學生，我是今年才雙主修新聞系的，所以這是我第一次做新聞，期許我自己可以在未來用更專業的新聞角度，然後透過我的視角，帶給這個社會上更多不同的樣貌。」
 
 本屆一共191件作品參賽，不只長照議題，包含生態永續、文化保存、職人故事通通都有。不過主辦單位坦言，參賽的專題作品相較往年有減少，說明在AI時代下，堅持走進社區、挖掘故事，確實不容易，鼓勵公民記者持續貼近土地、親身觀察，與社會互動。
-
-> 原文出處：[公民記者報導自身申請居服經驗 獲PeoPo公民新聞獎【涉己新聞】 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839769)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1162,8 +1362,6 @@ G20峰會將在14日於美國邁阿密登場，川普預計在峰會期間與越
 
 高雄市農業局強調，將持續擴大社區參與，結合科技監測，建立更完善的生態保育及巡護網絡，也期盼更多高雄市民加入志工隊的行列。
 
-> 原文出處：[高雄志工在柴山宣導不餵食觀念 盼從源頭減少人猴衝突 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839768)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 南投新景點松嶺之星首度開放 塔身50公尺處設透明玻璃步道 ｜ 公視新聞 PNN
@@ -1186,8 +1384,6 @@ G20峰會將在14日於美國邁阿密登場，川普預計在峰會期間與越
 
 學者建議，政府單位在招標前要充分掌握，業者的實際需求，同時也要創造更有利的經營條件，加上周邊景點的系統性整合，放大整體觀光效益，才能提升民間廠商進駐意願，與未來營運的順暢。
 
-> 原文出處：[南投新景點松嶺之星首度開放 塔身50公尺處設透明玻璃步道 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839767)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 高雄女子種睫毛後眼睛不適 持球棒進美睫店理論 ｜ 公視新聞 PNN
@@ -1209,8 +1405,6 @@ G20峰會將在14日於美國邁阿密登場，川普預計在峰會期間與越
 消費者保護協會呼籲，暴力不能解決問題，反而會增加其它不必要的困擾。台灣消費者保護協會副秘書長黃琞傜表示，「我們還是說她不要使用暴力，才有辦法走正規的消費爭議的去解決。」
 
 消費糾紛演變成暴力衝突，雙方互控，理性維權才能避免爭議，衍生成另一場法律糾紛。
-
-> 原文出處：[高雄女子種睫毛後眼睛不適 持球棒進美睫店理論 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839766)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1242,8 +1436,6 @@ G20峰會將在14日於美國邁阿密登場，川普預計在峰會期間與越
 
 由於此次調查也發現，拖到上午9時後吃的學童，4項負面狀態風險都較高，其中打瞌睡風險更高出4成，建議8時前吃比較好。
 
-> 原文出處：[調查：84%學童天天吃早餐 打瞌睡、心情差等風險降低 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839765)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 男子擅喝冷藏架上飲料再放回 全聯：已留存事證交由法務處理 ｜ 公視新聞 PNN
@@ -1270,8 +1462,6 @@ G20峰會將在14日於美國邁阿密登場，川普預計在峰會期間與越
 
 專家建議，要避免類似情況再出現，業者可透過增加店員巡視，確認商品安全無虞，另外，當發生可疑的消費者行為時，也可透過通報機制進行處理。全聯呼籲，民眾切勿模仿，才能共同維護安心、安全的購物環境。
 
-> 原文出處：[男子擅喝冷藏架上飲料再放回 全聯：已留存事證交由法務處理 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839764)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 美威州清真寺槍擊案釀1死1傷 19歲嫌犯受傷送醫不治 ｜ 公視新聞 PNN
@@ -1292,8 +1482,6 @@ G20峰會將在14日於美國邁阿密登場，川普預計在峰會期間與越
 
 案發後，警方一面第一時間發布警告，呼籲民眾不要接近現場，也加強巡邏案發的清真寺附近。對於這起震驚地方的槍擊案，密爾瓦基市長強生對死傷者與家屬表達哀悼，也強調必須重視槍械氾濫的問題。
 
-> 原文出處：[美威州清真寺槍擊案釀1死1傷 19歲嫌犯受傷送醫不治 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839763)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 國防部：教召選員非隨機抽籤 依各部隊任務需求辦理 ｜ 公視新聞 PNN
@@ -1307,8 +1495,6 @@ G20峰會將在14日於美國邁阿密登場，川普預計在峰會期間與越
 國防部今日再說明，新制教召的選員機制，是依各部隊任務需求，並非隨機抽籤，並強調召訓次數累計達4次後，就會解除編管，次年由新員遞補，不存在重複動員。
 
 此外，也會透過提前公佈召集預告資訊等措施，方便後備軍人及早安排工作。對於各界提出的意見，國防部也將持續檢討精進。
-
-> 原文出處：[國防部：教召選員非隨機抽籤 依各部隊任務需求辦理 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839762)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1332,8 +1518,6 @@ G20峰會將在14日於美國邁阿密登場，川普預計在峰會期間與越
 
 驗票完成後，張嘉郡表態，未來會與新任縣長劉建國一起為雲林打拼，也希望選務爭議，成為民主進化的價值。而當選人劉建國強調，深知責任加重，但會不辜負鄉親期待。
 
-> 原文出處：[雲林縣長選舉驗票完成 張嘉郡：接受敗選、不提訴訟 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839761)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 三班護病比正式入法 醫學中心明年5月先實施 ｜ 公視新聞 PNN
@@ -1354,8 +1538,6 @@ G20峰會將在14日於美國邁阿密登場，川普預計在峰會期間與越
 
 此外，護理全聯會也提及，此次修法，精神科醫院的急性一般病床仍採全日平均護病比，無法真實反映各班人力缺口，呼籲儘速盤點人力配置與照護需求，讓精神科也有分班標準。
 
-> 原文出處：[三班護病比正式入法 醫學中心明年5月先實施 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839760)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 雲林縣長選舉驗票進度達88% 地院：已尋獲用餘票 ｜ 公視新聞 PNN
@@ -1373,8 +1555,6 @@ G20峰會將在14日於美國邁阿密登場，川普預計在峰會期間與越
 民進黨組織部主任劉厚承表示，「我們自行統計的數據，基本上我們還是維持穩定領先當中，預計12日應該會完成驗票，我們對驗票結果其實充滿信心，而且也相當穩定都在領先當中，那我想張家應該是花了200萬，驗了一個寂寞。」
 
 雲林地方法院表示，之前未尋獲的541號投開票所一袋用餘票，經過勘驗並不是獨立置放，而是隨同放入有效票總包袋內，經開啟驗票後順利尋獲。12日持續進行剩餘74投開票所重新計票工作，會在法定時程內完成全部重新計票。
-
-> 原文出處：[雲林縣長選舉驗票進度達88% 地院：已尋獲用餘票 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839757)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1398,8 +1578,6 @@ G20峰會將在14日於美國邁阿密登場，川普預計在峰會期間與越
 
 分析師表示，如果接下來外資期貨空單能減少，加上國安基金如果能確定擴大規模，有助市場信心恢復，加權指數可望反攻，重返4萬點。學者則提醒，投資人切勿以融資進場，避免股市波動，影響自身財務狀況。
 
-> 原文出處：[台股本週累計重挫4149點 金管會：非單一市場異常波動 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839756)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 男子闖國3反覆穿越雙向車道 自小客車閃避不及擦撞 ｜ 公視新聞 PNN
@@ -1420,8 +1598,6 @@ G20峰會將在14日於美國邁阿密登場，川普預計在峰會期間與越
 
 而在新北市中和區景平路與成功路口，12日凌晨有名女子，因不明原因在路中任意攔車，隨後橫躺在車道上，導致多輛汽車閃避不及接連輾過，女子當場失去生命跡象。警方目前已調閱沿線監視器，比對查明女子身分，並且通知相關肇事車輛駕駛到案說明。
 
-> 原文出處：[男子闖國3反覆穿越雙向車道 自小客車閃避不及擦撞 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839755)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 巴拉圭水患已釀13死 當地政府估逾2萬家庭待撤離 ｜ 公視新聞 PNN
@@ -1439,8 +1615,6 @@ G20峰會將在14日於美國邁阿密登場，川普預計在峰會期間與越
 另外一棟樓房則是因為牆壁倒塌，導致1名14歲少年逃生不及而當場被壓死。外電引述救難單位的統計，加薩地區總共有將近1700個類似的社區，受到近來的極端天候衝擊，其中約790個被列為「極度危險」。飽受水患之苦的帳篷超過3萬6000個，大約5萬個家庭受到影響。
 
 同樣受到水災衝擊的南美洲國家巴拉圭，死於水患的人數已經增加到13人。首都亞松森的居民有的用小艇、有的用卡車攜帶家具等生活用品，避難到安全的地方。目前有超過4000個家庭被迫離開，亞松森市政府指出，如果河川水位持續上漲，需要撤離的家庭總數將超過2萬個。
-
-> 原文出處：[巴拉圭水患已釀13死 當地政府估逾2萬家庭待撤離 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839753)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1463,8 +1637,6 @@ G20峰會將在14日於美國邁阿密登場，川普預計在峰會期間與越
 環境部長彭啓明表示，「要砍什麼，一定要有一個程序SOP來進行，甚至有些樹，它本身是不是要原生種，或是說有些被被馴化的，很不錯的種也可以種 ，其實這個都未來在法規，或是在都市林委員會裡面，都會一起來把它明定清楚。」
 
 在都市要多種樹也要種對樹，更要做好維護，環境部強調種樹5大效益，包括可遮蔭、降溫6到8℃，可淨化空氣、增加防洪韌性，年雨水截流量6立方米，更能確保生物多樣性。
-
-> 原文出處：[環境部推國土綠蔭氣候調適計畫 荒野協會：都市種樹需有配套 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839752)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1492,8 +1664,6 @@ G20峰會將在14日於美國邁阿密登場，川普預計在峰會期間與越
 
 台灣擁有豐富林業資源和生態，主辦單位和贊助單位也都表示，期盼透過影像故事、影像教育，喚起更多民眾對環境永續的重視。
 
-> 原文出處：[國家地理雜誌台灣攝影大賽頒獎 逾1.6萬件參賽作品創新高 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839749)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 張勝煇、周文毅獲頒宏道獎 棒球傳奇郭泰源得終身成就獎 ｜ 公視新聞 PNN
@@ -1520,8 +1690,6 @@ G20峰會將在14日於美國邁阿密登場，川普預計在峰會期間與越
 
 宏道基金會董事長、前中華奧會主席林鴻道強調，宏道獎最重要的精神，就是向所有運動場上的幕後英雄致敬，他也特別向總統賴清德及運動部長李洋喊話，希望政府能更加重視並支持運科，進一步提升國際競爭力。
 
-> 原文出處：[張勝煇、周文毅獲頒宏道獎 棒球傳奇郭泰源得終身成就獎 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839748)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 基輔使館區汽車爆炸 烏軍准將等4人罹難 ｜ 公視新聞 PNN
@@ -1543,8 +1711,6 @@ G20峰會將在14日於美國邁阿密登場，川普預計在峰會期間與越
 俄羅斯總統外交顧問烏沙科夫表示，「大規模戰俘交換，將於12月15日至16日左右進行，也就是在天主教聖誕節之前，川普立即支持我們的提議，稱這正是新年和聖誕節假期前所需要的。」
 
 烏克蘭方面期盼，這場開戰以來最大規模的換俘，與難得的假期停火，能成為推動持久和平談判的契機，而非短暫休兵後再度重啟戰火。
-
-> 原文出處：[基輔使館區汽車爆炸 烏軍准將等4人罹難 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839743)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1570,8 +1736,6 @@ G20峰會將在14日於美國邁阿密登場，川普預計在峰會期間與越
 
 英國廣播公司BBC Sport曾報導，雷諾斯與麥克艾亨利2021年收購雷克斯漢姆後，球隊已連續3季升級，球隊估值也從當初收購時的200萬英鎊，攀升至約3億5000萬英鎊。如今休傑克曼也有望加入英國足球的明星投資行列，反映足球俱樂部的商業價值與國際品牌效益，正吸引更多娛樂產業名人關注。
 
-> 原文出處：[休傑克曼有意投資英冠球隊 「諾維奇」股東證實洽談順利 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839733)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 日本79歲翁弒百歲母 自首稱照護疲憊、遭檢求刑5年 ｜ 公視新聞 PNN
@@ -1595,8 +1759,6 @@ G20峰會將在14日於美國邁阿密登場，川普預計在峰會期間與越
 律師佐藤慎之助表示，「我認為支援照護家庭的制度其實不多，由誰來傾聽家人的心聲，地區該如何提供後續支援，難道不是一個非常重要的課題嗎？」
 
 NHK分析，過去5年來，日本發生的老老照護殺人案件，發現嫌犯因身心俱疲無力照顧而犯案者占了7成，而曾經向家人或他人求助者，只有3成。如何提供更完善的長照制度、周遭社會是否能提供輔助資源，將是高齡化社會共同面臨的難題，而針對這起案例，法院將在15日做出裁決。
-
-> 原文出處：[日本79歲翁弒百歲母 自首稱照護疲憊、遭檢求刑5年 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839729)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1622,8 +1784,6 @@ NHK分析，過去5年來，日本發生的老老照護殺人案件，發現嫌�
 
 蒲亭還邀請烏克蘭總統澤倫斯基到莫斯科來直接談。但是在記者會結束後，俄軍又發射彈道飛彈，攻擊烏克蘭首都基輔和其他城市；烏克蘭則襲擊俄國南部港口城市塔根羅格，雙方都指控造成民宅毀損與百姓傷亡。
 
-> 原文出處：[蒲亭記者會未提俄烏終戰時間表 揚言拿下頓內茨克、強化核部署 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839728)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 中國浙江寧波工廠火災 已知釀3死33傷 ｜ 公視新聞 PNN
@@ -1635,8 +1795,6 @@ NHK分析，過去5年來，日本發生的老老照護殺人案件，發現嫌�
 火警地點是在寧波市的北侖區，可以看到熊熊烈焰從廠房竄出來，大量濃煙直衝天際。
 
 受到波及的是一家科技公司跟一家包裝材料公司，因為工廠裡面堆放大量易燃物品，導致火勢一發不可收拾。除了已經造成3人死亡，還有部分逃生工人的衣物被燒毀，可能有嚴重燒傷。
-
-> 原文出處：[中國浙江寧波工廠火災 已知釀3死33傷 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839722)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1668,8 +1826,6 @@ NHK分析，過去5年來，日本發生的老老照護殺人案件，發現嫌�
 
 現任商務部長盧特尼克則反擊，指控拜登政府的管制措施存在漏洞，讓輝達部分晶片得以流入中國。盧特尼克預計17日赴國會作證，屆時美國政府的出口管制政策及執行疏失，也將成為國會追究的焦點。
 
-> 原文出處：[黃仁勳第3度赴美國會作證 坦承疏失、提輝達海外營運改革 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839720)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### AI融資疑慮、Fed升息隱憂 台股收盤跌2065點史上第6大 ｜ 公視新聞 PNN
@@ -1694,8 +1850,6 @@ AI產業融資疑慮升溫，加上輝達晶片出口管制風波，市場擔憂
 
 專家分析，輝達晶片出口管制風波對台積電營運影響有限，但AI產業疑慮短期內難以消化，恐持續波及亞洲股市。後續可觀察台股是否出現利空不跌、外資連續買超等止跌訊號。
 
-> 原文出處：[AI融資疑慮、Fed升息隱憂 台股收盤跌2065點史上第6大 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839719)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 花蓮縣長驗票結束待法院公布 張峻律師：將提選舉無效之訴 ｜ 公視新聞 PNN
@@ -1715,8 +1869,6 @@ AI產業融資疑慮升溫，加上輝達晶片出口管制風波，市場擔憂
 花蓮縣長選舉結果，國民黨候選人游淑貞以357票，險勝無黨籍候選人張峻，但張峻陣營聲請驗票。經法院6個工作日重新計票，全縣13鄉鎮市共344個票箱，已經在今日傍晚全數驗完。
 
 花蓮地方法院則發聲明強調，有關重新計票結果，將於合議庭確認相關數據後，公布重新計票後之票數。
-
-> 原文出處：[花蓮縣長驗票結束待法院公布 張峻律師：將提選舉無效之訴 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839718)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1740,8 +1892,6 @@ AI產業融資疑慮升溫，加上輝達晶片出口管制風波，市場擔憂
 
 8席立委補選，藍營部分，目前金門縣黨部主委楊鎮浯表態，有意願爭取金門立委補選。國民黨中常會9日拍板，各選區採徵召方式決定人選，並視實際選情，結合友黨跟無黨籍人士，目標勝選。九合一大選落幕，立委補選各黨積極布局，提前為2028總統立委選舉備戰。
 
-> 原文出處：[回台南參選立委補選？ 王義川：黨若需要就做準備 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839717)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 環團批政院修法美化核電 卓揆：持續與社會強化溝通 ｜ 公視新聞 PNN
@@ -1763,8 +1913,6 @@ AI產業融資疑慮升溫，加上輝達晶片出口管制風波，市場擔憂
 卓榮泰表示，「我們會跟團體以及社會各界再多多的溝通。依照《公投法》之後，政府必定要有因應的作為，我也希望大家為台灣的經濟，也為台灣的環境共同努力。」
 
 國民黨團則批評，修法是在玩文字遊戲，喊話政府要正視民意。民眾黨團10日就質疑，行政院是拿核安三原則，拖延核二、核三重啟。不過民進黨團強調，原則明確化、賦予政府責任是好事，更重申核安跟核廢處置問題至關重要。能源政策再成朝野角力議題。
-
-> 原文出處：[環團批政院修法美化核電 卓揆：持續與社會強化溝通 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839716)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1790,8 +1938,6 @@ AI產業融資疑慮升溫，加上輝達晶片出口管制風波，市場擔憂
 
 除了落實防護，更應提醒親友留意可疑接觸，避免被有心人士利用，無意間成為境外勢力滲透與刺探機密的破口。
 
-> 原文出處：[林宸佑涉共諜案獲50萬交保 檢方：仍有羈押必要已提抗告 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839715)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 明道、吳克群出席中國文聯大會 立委邱議瑩籲修法撤銷國籍 ｜ 公視新聞 PNN
@@ -1815,8 +1961,6 @@ AI產業融資疑慮升溫，加上輝達晶片出口管制風波，市場擔憂
 海基會秘書長羅文嘉認為，「中國要消滅台灣的政權和國家，我們跑去那邊聽訓也好，鼓掌也好、叫好也好，確實是不應該有的行為。」
 
 對於立委呼籲修法納入「撤銷國籍」，海基會秘書長羅文嘉表示尊重，至於海陸兩會到中國交流的情況，他則透露，近2、3年海基會人員成功到對岸交流次數只有3、4次，像是副秘書長、主任秘書也曾分別申請參加共打活動與台商活動，但都沒有得到對岸允許。
-
-> 原文出處：[明道、吳克群出席中國文聯大會 立委邱議瑩籲修法撤銷國籍 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839714)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1842,8 +1986,6 @@ AI產業融資疑慮升溫，加上輝達晶片出口管制風波，市場擔憂
 
 事後，李女雖然返還款項，檢方調查後仍依法起訴。因為犯罪對象為未成年院生，檢方請求法院依《兒少法》加重其刑二分之一。中心在案發後也修改存摺和印章的保管辦法，希望透過雙人覆核、定期帳務核對等作法，保障兒少個人財產。
 
-> 原文出處：[涉盜領安置機構兒少存款7.3萬 台北兒福中心社工遭起訴 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839713)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 兒少權法收養強制媒合機制 憲法法庭認定部分違憲即起失效 ｜ 公視新聞 PNN
@@ -1865,8 +2007,6 @@ AI產業融資疑慮升溫，加上輝達晶片出口管制風波，市場擔憂
 光寰協會理事長蔡尚謙指出，「如何去做這個社工與服務對象適配比例，要不要定下來、定死，我覺得這可能是有問題，就可能是在地方政府要追加預算，特別去做這樣的一個處理。」
 
 律師也強調，只要原生家庭要出養孩子，一樣都要由社工進行評估。各縣市個案數量可能不同，未來也需要地方政府進行盤點，安排社工預算與服務對象比例。
-
-> 原文出處：[兒少權法收養強制媒合機制 憲法法庭認定部分違憲即起失效 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839711)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1892,8 +2032,6 @@ AI產業融資疑慮升溫，加上輝達晶片出口管制風波，市場擔憂
 
 檢方對2名邀集者各求刑1年以上，其餘7人各求刑10個月以上。台中地檢署表示，對聚眾飆車案件依法從嚴偵辦，並視個案情節建請法院從重量刑，也呼籲民眾切勿邀集或參與非法飆車，共同維護交通安全。
 
-> 原文出處：[國道車隊遮牌、競速飆168公里 20人遭依公共危險罪送辦 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839709)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 諾貝爾和平獎得主皮萊親自領獎 回憶昔日南非種族隔離經驗 ｜ 公視新聞 PNN
@@ -1917,8 +2055,6 @@ AI產業融資疑慮升溫，加上輝達晶片出口管制風波，市場擔憂
 而世界猶太人大會最新的聲明指出，納薇皮萊長期以來旗幟鮮明的反猶太，頒獎予以表揚勢必侵蝕諾貝爾和平獎所楬櫫的原則。
 
 由於12月10日是諾貝爾逝世紀念日，因此同一天的其他獎項，包括文學獎、醫學獎等等，也在瑞典首都斯德哥爾摩同時舉行。
-
-> 原文出處：[諾貝爾和平獎得主皮萊親自領獎 回憶昔日南非種族隔離經驗 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839707)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1948,8 +2084,6 @@ WPS基金會執行長Jeffrey Ordaniel表示，「我認為促使我們進行這�
 
 第一島鏈國家，除了在軍事威脅下，持續提升防衛能力，面對資訊操弄的空戰，日本政府今年更成立了國家情報局，在各國積極應對的同時，這次也透過民間計畫，開啟三方合作的契機。
 
-> 原文出處：[台日菲研究揭中國資訊操弄 企圖藉社群媒體影響輿論 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839704)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 巴西小章魚以塑膠垃圾為家 海洋生物學家憂反映環境危機 ｜ 公視新聞 PNN
@@ -1974,8 +2108,6 @@ NGO「城市海洋研究所」創辦人兼總監戈梅斯表示，「在現今�
 
 而在巴西，每10隻誤吃塑膠的海洋動物，會有1隻死亡。專家示警，這群「住進塑膠瓶的章魚」，正是海洋污染改變生物習性的警訊，也反映出全球當前所面臨的環境危機。
 
-> 原文出處：[巴西小章魚以塑膠垃圾為家 海洋生物學家憂反映環境危機 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839703)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 防治中心引進國際新戒酒模式 教導家屬同理陪伴取代責備 ｜ 公視新聞 PNN
@@ -1999,8 +2131,6 @@ NGO「城市海洋研究所」創辦人兼總監戈梅斯表示，「在現今�
 衛福部心理健康司專委洪嘉璣說，「部分酒癮個案，他可能不自覺自己酒癮其實是個疾病，那有一些醫院也有一些，針對比較嚴重的個案也有提供一些共病的照護。」
 
 目前酒防治中心已串聯全國133家酒癮治療機構，設有專線，建構起從諮詢、轉介到治療的服務網絡，透過家庭支持與正向溝通，協助更多有需求的個案接受治療。
-
-> 原文出處：[防治中心引進國際新戒酒模式 教導家屬同理陪伴取代責備 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839702)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2028,8 +2158,6 @@ NGO「城市海洋研究所」創辦人兼總監戈梅斯表示，「在現今�
 
 學者認為，若能建立家電減碳效益的認定機制，未來透過企業出資，鼓勵民眾汰換老舊家電，不僅能減輕民眾購買家電的負擔，也有助於節電減碳。
 
-> 原文出處：[家電汰舊換新節能補助年底退場 環境學者籲企業出資延續 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839701)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 屏東海豐園區開發案環評初審 委員質疑空污降低方案可行性 ｜ 公視新聞 PNN
@@ -2055,373 +2183,3 @@ NGO「城市海洋研究所」創辦人兼總監戈梅斯表示，「在現今�
 環評委員江右君指出，「在整個的節能節電，還有節水方面的一些措施，或者是管理的話，希望可以再更具有強制力。」
 
 屏東縣政府表示，產業園區會先引進半導體與關聯產業，及太空科技、綠色能源等產業，總用電51.3萬瓩，已取得台電同意供電計畫，用水會逐年增加再生水。不過針對開發單位表示，計畫區並無草鴞繁殖，環委存疑，並認為生態迴避補償措施不足。
-
-> 原文出處：[屏東海豐園區開發案環評初審 委員質疑空污降低方案可行性 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839700)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 陽明交大成立健康科技評估中心 AI整合病友經驗、助新藥納健保 ｜ 公視新聞 PNN
-
-*2026-12-11 21:01｜更新：2026-12-11 21:07｜謝政霖*
-
-癌症已連續44年位居國人10大死因第1位，許多癌症新藥價格昂貴，且健保並非全面給付，為了讓健保新藥評估納入更多病友心聲，陽明交大今（11）日宣布成立「健康科技評估中心」，透過AI整合病友經驗，協助健保給付新藥評估，並強調，新藥價值不能只看價格，應讓具價值的治療有機會納入健保，減輕病友負擔。
-
-癌症已連續44年位居國人10大死因第1位，每年奪走約5萬條生命，為了延長晚期或復發病人的存活期，癌症新藥與精準醫療成為治療關鍵，但許多癌症新藥價格昂貴，且健保並非全面給付。
-
-為了讓健保新藥評估納入更多病友心聲，陽明交大11日宣布成立「健康科技評估中心」，利用AI建立台灣本土實證科學證據，未來可協助健保政策的制定。
-
-陽明交大健康科技評估中心主任蔡憶文表示，「透過用AI的方式，以及透過一些現代化的方式來蒐集資料，健康科技評估呢，才能夠真正幫得到我們的健保，怎麼樣去審查藥、要不要收載、怎麼樣的定價。」
-
-陽明交大表示，各國疾病特性、醫療成本及病人需求不同，國外的成本效益分析結果，未必適合直接套用在台灣，因此將整合病人的治療成效、醫療費用及生活品質等資料，呈現台灣醫療現況，並強調，新藥價值不能只看價格，應讓具價值的治療、有機會納入健保，減輕病友負擔。
-
-癌症希望基金會副執行長嚴必文指出，「自費負擔就有20%以上的家庭說他其實是已經支付超過百萬，如果健保不給付新藥的話，其實我們就說，它就會讓一個癌症的家庭可能會因病而貧。」
-
-健保署則回應指出，國家醫療科技評估中心設置條例、立法院已三讀通過，預計明（2027）年將掛牌成立。
-
-健保署醫審及藥材組長黃育文表示，「法人條例通過之後呢，我們第一個階段是期望可以招募到110名員額，稍稍的擴增一下這個人力。」
-
-健保署強調，新設立的行政法人國家醫療科技評估中心，能加速新藥與新醫材納入健保給付，並擴大病友在評估決策中的影響力，也讓急需救命新藥的病友，例如罕病用藥能提早獲得治療，減輕自費負擔。
-
-> 原文出處：[陽明交大成立健康科技評估中心 AI整合病友經驗、助新藥納健保 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839698)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 聾聽合作打造共融劇場 共同參與攜手創作 ｜ 公視新聞 PNN
-
-*2026-12-11 18:34｜王興中*
-
-來看劇場表演如何讓聾人和聽障者也能參與？複象公場五年前開始將手語融入戲劇演出，也邀請聾人演員共同創作，累積不少合作經驗。為了讓這些經驗能提供其他劇團參考，團隊進一步規劃《聽障、聾人劇場參與手冊》，讓聾人真正走進創作和演出。
-
-聾人演員和聽人演員同台演出，台下觀眾也能透過手機觀看字幕，讓不同需求的觀眾都能好好地看戲。這是今年複象公場推出的戲劇《聽見你的聲音》。
-
-「在跟聾人聽障表演者在一起工作的時候，會發現我們很多時候必須要一次地先把訊息給傳達完成，可能讓他們試一次結束後呢，然後我們再停下來，然後我們再去檢討前面發生了什麼事情，我覺得這種節奏感其實跟我們一般聽人在工作（邊演邊修正）是差非常非常多的。」複象公場導演李承叡分享自己跟聾聽演員合作下來的經驗。
-
-提供共融劇場、和聾人合作，有很多事前料想不到的地方，導演李承叡也因此開始思考，如何將過去與聾人、聽障者合作的經驗整理下來，提供其他劇團參考，進而規劃《聽障、聾人劇場參與手冊》。
-
-李承叡說「現在好像已經有越來越多的藝術家或者是文化場館、藝術場館等等的，他們會想要跟聾人或者是聽障團體有一些合作的計劃，那或許我可以去把一些我自己跟我身邊的一些人工作的一些經驗，然後把它整理成一個資料。」
-
-希望其他有意與聾人、聽障者合作的劇團，不必每次都從零開始。這次也邀請聾人、手語翻譯員，以及曾與聾人演員合作的導演，一起從不同角度提供意見。
-
-參與討論的聾人吳家瑜認為，劇場共融不應該是只著重觀眾能不能看懂表演，聾人和聽障演員在整個過程當中的參與，同樣重要「如果聽人找聾人一同演出，關於劇情應該可以一起研究，不要要求完全照本宣科。找聾人比手語，如果只是能比出來就好，連內容適不適合的討論都沒有，這樣找我們去的意義是什麼？」
-
-聾人演員和聽人演員在舞台上的互動，需要更多設計。經常協助聾聽溝通的手語翻譯員也是演員的蕭匡宇，他認為他的角色不只是翻譯，也是幫助雙方找到一起工作的方法「把我自己在手語翻譯的角度，還有跟劇場合作的一些經驗，不管是在翻譯、協助翻譯上面，或者是我自己在做所謂的視形傳譯，甚至自己是一個手語演員的這些經驗都提供出來，讓導演他們可以去做一些思考跟撰寫。」
-
-這本手冊預計從劇場創作、舞台演出到觀眾觀賞等不同階段，整理聾人、聽障者參與劇場的相關需求與建議。李承叡表示，預計今年底完成初稿，之後將公開在社群網站，邀請更多人參與討論，再逐步修正。希望透過經驗分享與交流，讓更多劇團投入共融，也讓聾人和聽障者與劇場之間的距離，越來越近。
-
-> 原文出處：[聾聽合作打造共融劇場 共同參與攜手創作 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839664)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 24小時待命的背後：看護移工在台灣偏鄉照護中的孤獨與心理困境 ｜ 公視新聞 PNN
-
-*2026-12-11 18:02｜更新：2026-12-11 18:11｜Marry Ardita (印尼籍移工)*
-
-對許多台灣人而言，家是休息與放鬆的地方，但對多數來台工作的家庭看護工而言，雇主的家卻是沒有下班時間的職場。她們承擔全天候的照護責任，照顧癱瘓、失智，甚至仰賴呼吸器維生的重症長者，工作時間與生活空間幾乎完全重疊，卻往往缺乏明確的休假保障。
-
-這樣的處境對身在偏鄉的看護工來說、更加艱難。同為看護工的Marry，記錄了幾位在台中靠海的偏鄉、大安區的同鄉，他們的工作日常。其中一名看護工揚蒂（Yanti）獨自照顧一名全身癱瘓、需要定期抽痰的長者，沉重的醫療照護責任讓她經常無法充分休息。除了身體勞累，偏遠地區資訊取得不易、社交支持有限，也讓她承受更大的心理壓力。
-
-還有，語言隔閡對她們而言，更是難以跨越的障礙。即使來台前學習過中文，到了台灣偏鄉，長者往往使用台語溝通，讓看護工難以理解照護需求，也無法順利與雇主交流。當工作壓力、溝通困難與思鄉情緒交織，有人甚至萌生放棄工作、返回家鄉的念頭，但為了改善家庭經濟，仍只能咬牙堅持。
-
-面對移工日益沉重的心理負擔，Marry還訪問了台北印尼經濟貿易代表處（KDEI Taipei）如何處理有心理困擾的移工個案，也點出了部分移工因無法承受雇主的不合理對待，在求助無門時選擇自行離開雇主、陷入失聯或逾期居留的困境。
-
-如何讓家庭看護工獲得合理休息、有效溝通與心理支持，已是台灣面對高齡照護需求時，不容忽視的移工人權課題。因為，當家成為工作場所，當照顧別人成為沒有終點的責任，誰來照顧這些遠離家鄉的照顧者？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304665%2Fphoto.jpg&q=75" alt="報導人：印尼籍移工 Marry Ardita"></div><p align="center"><em>報導人：印尼籍移工 Marry Ardita</em></p>
-
-Di Balik Pintu 24 Jam
-
-Bagi sebagian Masyarakat Taiwan rumah adalah tempat untuk beristirahat, namun bagi ratusan migran asal Indonesia, rumah majikan adalah ruang kerja tanpa batas tempat dimana mana waktu bergulir tanpa mengenal kata selesai bekerja 24 jam penuh tanpa kepastian hak libur memikul tanggung jawab berat merawat nyawa manusia namun dengan upah yang lebih kecil dengan puluh pabrik yang hanya bekerja di delapan jam sehari.
-
-Ini bukan cerita tentang lelahnya fisik, ini tentang isolasi berlapis, kendala bahasa, dan runtuhnya kesehatan mental yang bersembunyi rapat.Di dalam kamar berukuran 3X4 meter ini Yanti memikul tanggung jawab medis yang teramat berat. Ia merawat lansia dengan komplikasi kritis bergantung pada ventilator, dan membutuhkan sedot Dahak secara berkala.
-
-Mengapa lokasi pedesaan seperti Daan ini perlu disorot, karena wilayah pelosok informasi sangat terbatas membuat beban psikologis dua kali lipat lebih berat. Saya di sini menjaga pasien yang mempunyai penyakit komplikasi dan lumpuh total, kadang kurang istirahat. Untuk mencari rezeki terus untuk keluarga juga di rumah satu - satunya cara ya mental kita harus kuat fisik kita harus kuat.
-
-Lokasi pelosok seperti di Daan Taichung tersimpan realitas sunyi para perawat lansia.
-
-disini isolasi bukan sekedar jarak geografis melainkan rutinitas tanpa jeda kesehatan mental dan kestabilan emosi di sektor domestik ini berhadapan langsung dengan para pasien berkebutuhan khusus seperti lumpuh dan demensia krisis mental diperparah oleh pembatas bahasa.
-
-Di daerah pelosok bahasa mandarin yang dipelajari di indonesia seringkali tidak berlaku, lansia setempat umumnya berkomunikasi dengan bahasa daerah ( hokkien Taiwan ) .
-
-Di sini saya hanya tinggal dengan pasien yang menjaga nenek yang lumpuh total dan demensia kendalanya yang pasien bahasa Hokkien dan saya bahasa Mandarinnya kurangnya komunikasi dengan pasien dan majikan…pingin nyerah pingin, pingin pulang tapi tujuan awal ke Taiwan itu adalah membantu perekonomian keluarga.
-
-Merespons pergeseran pola peraduan dan tingginya beban psikologis sektor domestik informal otoritas perwakilan di Taiwan terus mengupayakan ruang perlindungan.
-
-KDEI Taipei sangat menghimbau kepada Teman-teman untuk menjaga kesehatan mental , kesehatan mental itu sangat penting teman-teman yang merasa mentalnya terganggu silahkan bisa mengadu ke 1955,kemudian nanti jika tidak di respon hubungi hotline KDEI Taipei jangan merasa sendiri di Taiwan .Silahkan Laporkan kepada kami jika ada oknum-oknum agensi yang memperlakukan teman-teman tidak manusiawi .
-
-Beban psikologis yang sangat berat di lingkungan kerja , tak jarang mendorong sebagian migran dengan mengambil mengambil langkah extrim dengan meninggalkan pemberi kerja status tanpa dokumen atau overstay pada akirnya menjadi realitas pahit untuk melepaskan diri dari tekanan .
-
-Mendapatkan bos yang tidak bagus tidak baik, kerja tidak ada istirahat kita putus asa sudah bicara dengan agen , yaaaa cuma bilang sabar - sabar ..untuk para PMI seburuk apapun keadaanmu di rumah majikan jangan pernah berfikir untuk kabur karena kabur hanya memperburuk keadaan dan tindakan tersebut jurstru akan menghilangkan status legal kalian.
-
-> 原文出處：[24小時待命的背後：看護移工在台灣偏鄉照護中的孤獨與心理困境 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839663)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 以船為家的漁工：把生活留在海上，把希望寄回印尼 ｜ 公視新聞 PNN
-
-*2026-12-11 17:39｜更新：2026-12-14 11:38｜Amini (印尼籍移工)*
-
-離鄉背井的在台印尼漁工，除了必須承受高強度的海上作業，居住環境同樣是一大考驗。由於陸地上缺乏專屬的住宿空間，部分漁工的日常便直接緊繫在船艙裡。這種「以船為家」的生活型態，是多數遠洋漁業的常態。根據同為來台打拚的移工Amini的觀察，對許多漁工而言，這不僅是妥協，也是一種務實的抉擇——相較於在岸上額外租屋，留宿船上能省下可觀開銷，也能在隨時出海的節奏中迅速上工。透過壓縮自己的生活空間，他們得以將有限的血汗錢留給遠方，一肩扛起印尼家人的生活重擔。
-
-台灣是印尼移工重要的海外工作目的地，其中遠洋漁業更有大量印尼籍船員投入。然而，對許多印尼漁工而言，來台工作除了面對勞動條件與收入問題，還有一個經常被忽略的處境：當漁船沒有出海時，他們究竟住在哪裡？
-
-由於缺乏固定的陸上宿舍，不少印尼漁工只能長期以漁船作為生活空間。船艙不僅是工作場所，也必須兼作設備存放、睡眠與休息的地方。部分船員表示，從招募階段就已經知道來台工作必須住在船上，對他們而言，這似乎已成為工作的一部分。加上住在船上不必負擔房租，還能節省開銷、方便隨時出海，因此有人認為這樣的生活並無不妥。
-
-然而，海員援助組織「海星聖母」（Stella Maris）指出，漁工接受船上生活，未必代表他們真正擁有選擇。當工作場所同時成為居住空間，魚腥味、有限的生活環境，以及工作與休息難以區隔等問題，都可能影響身心健康。尤其遇到颱風或海象惡劣時，長期停留在船上的漁工，更可能面臨安全風險。
-
-根據台灣農業部漁業署統計，截至2025年底，台灣共有15,926名印尼籍船員，約占外籍船員總數的67.5%。面對龐大的漁工人口，印尼駐台北經濟貿易辦事處（KDEI）表示，早在2015、2016年便曾呼籲雇主提供船外住宿空間，但當時部分船員認為住在船上較自由，也不必支付住宿費用，因此未能進一步推動。
-
-如今，印尼駐台代表處正與台灣相關單位持續討論船員宿舍問題。當省下房租成為漁工選擇住在船上的理由，這究竟是個人意願，還是現實條件下不得不接受的安排？如何在尊重船員選擇的同時，提供安全、舒適且有尊嚴的居住環境，已成為台灣漁業勞動權益不容忽視的課題。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304798%2Fphoto.jpg&q=75" alt="報導人： 印尼籍移工Amini"></div><p align="center"><em>報導人： 印尼籍移工Amini</em></p>
-
-Kehidupan ABK Indonesia di Taiwan tidak hanya dihadapkan pada tuntutan pekerjaan, tetapi juga persoalan tempat tinggal. Sebagian ABK menjalani keseharian di atas kapal karena tidak memiliki tempat tinggal khusus di darat. Kondisi ini sudah diketahui sejak proses perekrutan dan dianggap sebagai hal yang biasa. Meski demikian, sebagian ABK tidak mempermasalahkannya karena tinggal di kapal dinilai lebih hemat dibandingkan harus menyewa tempat tinggal. Selain itu, mereka juga lebih mudah bersiap dan segera bekerja ketika harus melaut. Dengan demikian, penghasilan yang diperoleh dapat lebih banyak digunakan untuk memenuhi kebutuhan pribadi dan keluarga di Indonesia.
-
-> 原文出處：[以船為家的漁工：把生活留在海上，把希望寄回印尼 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839662)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 明道、吳克群出席中國文聯大會 卓榮泰：會形成錯誤示範 ｜ 公視新聞 PNN
-
-*2026-12-11 17:10｜更新：2026-12-11 17:20｜謝承恩*
-
-台灣藝人明道、吳克群等23位台灣文藝工作者及作家，8日現身參加中國文聯大會、中國作協全國代表大會，中國國台辦稱相關人員是以「正式代表」身分出席。行政院長卓榮泰今（11）日回應，藝人及文藝團體若參與中共統戰會議，甚至發表不利於中華民國台灣的言論，會形成錯誤示範。綠委邱議瑩質疑現行罰款太輕，應修法加入撤銷國籍罰則。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304636%2Fconversions%2FeunWBslNaIUlqJ9ZmbXDagWq0lANxcUWkt3y25H1-cover_lg.webp&q=75" alt="行政院長卓榮泰回應，吳克群等人參加中國文聯大會，會形成錯誤示範。（圖／取自國會頻道）"></div><p align="center"><em>行政院長卓榮泰回應，吳克群等人參加中國文聯大會，會形成錯誤示範。（圖／取自國會頻道）</em></p>
-
-台灣藝人明道、吳克群等人，8日現身中國文學藝術界聯合會第12次全國代表大會、中國作家協會第11次全國代表大會。國台辦發言人朱鳳蓮表示，此次共有18位台灣文藝工作者、5位台灣作家以「正式代表」身分與會。
-
-行政院長卓榮泰11日赴立院備詢時回應，藝人及文藝團體若參與中共統戰會議，甚至發表不利於中華民國台灣的言論，會形成錯誤示範，政府支持兩岸在對等尊嚴原則下正常交流，也鼓勵民間團體多接觸、增進了解，但強調交流必須以台灣為主體，秉持國家立場。卓榮泰也強調，國安會議中有提到中共在文化方面「未統先治」等統戰行為，會對此詳加防範。
-
-陸委會副主委梁文傑則在昨（10）日針對此事表示，中國文聯與中國作協均已被公告列入禁止任職或擔任成員的具政治性團體名單，正在釐清吳克群、明道等人「正式代表」的實際性質與定位，若確認違規可依《兩岸人民關係條例》第33條第2項與第90條規定，處最高50萬元罰鍰。
-
-民進黨立委邱議瑩質詢時表示，中國文聯及中國作協均是由習近平親自主持，明道、吳克群等人以正式代表身分出席，是把自己變成統戰樣本；而吳克群面對可能觸法情況，甚至說出「罰再多都願意」，認為現行《兩岸人民關係條例》罰款太輕，加上嚴重涉及國安議題，應該修法將罰則加入撤銷台灣國籍。
-
-> 原文出處：[明道、吳克群出席中國文聯大會 卓榮泰：會形成錯誤示範 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839661)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 7.923 trẻ sơ sinh trong tháng 11, Cơ Long có tỷ suất sinh thấp nhất ｜ 公視新聞 PNN
-
-*2026-12-11 17:29｜Tố Nga*
-
-Dân số Đài Loan đã 35 tháng liên tiếp ghi nhận mức độ tăng trưởng âm. Theo thống kê của Bộ Nội chính, tháng 11 năm nay Đài Loan chỉ có trên 7.900 trẻ sơ sinh chào đời, trong đó Cơ Long có tỷ suất sinh thấp nhất, đứng kế tiếp là Gia Nghĩa và Đài Nam. Theo học giả nhận định, mặc dù các chính sách hỗ trợ phần nào giúp giảm bớt gánh nặng nuôi con cho các gia đình, nhưng quan niệm sinh con của thế hệ trẻ hiện đã thay đổi, vì vậy chính phủ cần đưa ra các giải pháp toàn diện hơn.
-
-==Ông Tạ // Người dân thành phố Cơ Long== Do vấn đề kinh tế nên mọi người không thể sinh con. Đúng vậy, nuôi không nổi.
-
-Một ông bố hai con tại Cơ Long chia sẻ, áp lực kinh tế và chăm sóc con nhỏ hiện rất lớn, khiến nhiều bạn bè xung quanh anh đều quyết định không sinh con để tránh gánh nặng. Theo số liệu thống kê của Bộ Nội chính, số trẻ sơ sinh trong tháng 11 chỉ ghi nhận 7.923 trẻ, giảm 112 trẻ so với tháng 10 và giảm 23 trẻ so với cùng kỳ năm ngoái; tỷ suất sinh thô toàn Đài Loan đạt 4,15 phần nghìn, trong đó Đài Đông, Bành Hồ và Vân Lâm dẫn đầu, còn Cơ Long, Gia Nghĩa và Đài Nam ở mức thấp nhất.
-
-==Giám đốc Lã Khánh Vĩ // Phòng Dân chính Thành phố Cơ Long== Xét cho cùng thì toàn Đài Loan đều đang sụt giảm tỷ lệ sinh nên thực ra mức độ tác động nhờ chính sách chính phủ có lẽ cũng chỉ có hạn, nhưng chúng tôi vẫn hy vọng rằng đóng góp thêm được bao nhiêu thì cố gắng bấy nhiêu.
-
-Thống kê mới nhất cho thấy tổng dân số Đài Loan hiện ở mức 23.197.511 người, giảm 6.489 người so với tháng trước và giảm 108.574 người so với cùng kỳ năm ngoái, đánh dấu 35 tháng liên tiếp tăng trưởng âm. Học giả nhận định, dù chính quyền trung ương lẫn địa phương đã tung ra nhiều chính sách khuyến sinh, nhưng quan niệm sống của giới trẻ đã thay đổi, hiện nay việc sinh con nối dõi không còn là lựa chọn bắt buộc hay ưu tiên hàng đầu như trước.
-
-==Phó Giáo sư Quách Trinh Lan // Khoa Xã hội học, Đại học Quốc lập Đài Loan== Nhóm đối tượng chịu tác động bởi những chính sách này hẳn phải là những người vốn đã có ý định sinh con. chính sách sẽ giúp giảm nhẹ gánh nặng cho họ.
-
-Giới học giả nhận định các chính sách khuyến sinh hiện nay sẽ phát huy hiệu quả với những người vốn đã có ý định sinh con. Tuy nhiên, không phải ai cũng có nhu cầu sinh con, vì vậy để nâng cao tỷ lệ sinh, bài toán đặt ra là cần những hướng tiếp cận đa chiều hơn.
-
-> 原文出處：[7.923 trẻ sơ sinh trong tháng 11, Cơ Long có tỷ suất sinh thấp nhất ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839660)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Bắc bộ và Đông bộ trời lạnh ẩm do ảnh hưởng gió mùa Đông Bắc ｜ 公視新聞 PNN
-
-*2026-12-11 17:28｜Hải Yến*
-
-Do ảnh hưởng bởi gió mùa Đông Bắc, thời tiết tại Bắc bộ và Đông bộ vào 11/12 trở nên lạnh và ẩm, theo Sở Khí tượng Trung ương cho biết, hệ thống mây vùng Hoa Nam tiếp tục dịch chuyển theo hướng Đông, vì vậy khu vực Bắc bộ và Đông Bắc bộ có khả năng xảy ra mưa lớn cục bộ, đồng thời đã ban hành dự báo mưa lớn đối với thành phố Cơ Long và khu vực bờ biển phía Bắc.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304644%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Sở Khí tượng cho biết cuối tuần này, hệ thống mây Hoa Nam sẽ dịch chuyển ra xa Đài Loan, khiến mưa giảm nhẹ ở khu vực từ Đào Viên trở xuống phía nam. Trong khi đó, mưa tại Đài Bắc và miền Đông có thể tăng, đến Chủ nhật ngày 13/12 mới giảm bớt, thời tiết cũng sẽ ấm dần lên. Từ đêm Chủ nhật đến rạng sáng thứ Hai , một đợt gió mùa Đông Bắc mới sẽ tràn về, khiến miền Bắc và miền Đông chuyển lạnh và ẩm. Đến thứ Tư tuần tới, đợt không khí lạnh bắt đầu suy yếu, nhiệt độ nhích lên và mưa giảm, tuy nhiên đến thứ Năm, độ ẩm sẽ tăng trở lại. Nhắc nhở người dân nên theo dõi diễn biến thời tiết và chuẩn bị áo ấm phù hợp.
-
-> 原文出處：[Bắc bộ và Đông bộ trời lạnh ẩm do ảnh hưởng gió mùa Đông Bắc ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839659)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Vụ bé trai tử vong ở Cao Hùng, phát hiện phản ứng với ma túy ｜ 公視新聞 PNN
-
-*2026-12-11 17:27｜Tố Nga*
-
-Tại Cao Hùng vào tháng 2 năm nay xảy ra vụ việc một bé trai chưa đến 3 tháng tuổi tử vong do ngủ nằm sấp, nhưng kết quả kiểm tra mẫu tóc của bé lại phát hiện có phản ứng với ma túy. Qua điều tra phát hiện, cha mẹ cháu bé đã nhiều lần hút thuốc lá điện tử có chứa ma túy trước mặt các con nhỏ, vì vậy đã khởi tố hai người theo tội danh vô ý gây chết người, đồng thời giao cho Cục Xã hội sắp xếp việc chăm sóc thay thế đối với hai người con khác.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304643%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Chiếc nôi nhỏ vẫn đặt trong phòng trọ, hộp sữa còn nguyên trên bàn trang điểm, song bé trai chưa đầy 3 tháng tuổi đã vĩnh viễn ra đi. Tháng 2 năm nay, bé tử vong sau khi được đưa đi cấp cứu vì ngủ nằm sấp dẫn đến ngạt thở. Quá trình điều tra, phát hiện cha mẹ bé có tiền án ma túy, nên đã lấy mẫu tóc của nạn nhân đi xét nghiệm kết quả dương tính với ma túy. Mở rộng điều tra, cơ quan chức năng xác định cặp vợ chồng có 3 con nhỏ này đã nhiều lần hút thuốc lá điện tử chứa tinh dầu pha trộn với ma túy etomidate và ketamine ngay trước mặt các con, trong khoảng thời gian từ tháng 12 năm ngoái đến tháng 2 năm nay.
-
-==Kiểm sát trưởng Ngụy Hào Dũng // Sở Kiểm sát Địa phương Cao Hùng== Cặp vợ chồng họ Hứa và họ Lý nhiều lần ở chung một phòng với trẻ nhỏ và hút ở cự ly gần thuốc lá điện tử chứa tinh dầu có pha trộn ketamine và etomidate dẫn đến cả 3 đứa trẻ đều có phản ứng dương tính với ma túy.
-
-Bác sĩ cảnh báo, cả etomidate và ketamine đều là hoạt chất ức chế thần kinh trung ương. Với trẻ dưới 3 tuổi, việc hít phải khói ma túy có thể gây suy hô hấp, làm tổn hại đến sự phát triển của mô não và để lại những di chứng lâu dài.
-
-==Bác sĩ Nhan Tông Hải // Khoa Thận, Bệnh viện Chang Gung Linkou== Thực ra điều đáng lo ngại nhất vẫn là nó sẽ lập tức gây ra những ảnh hưởng tức thời ví dụ như đầu óc lơ mơ, suy hô hấp điều này rất có khả năng xảy ra.
-
-Hai người con còn lại của cặp vợ chồng này hiện đã được Cục Xã hội bố trí nơi chăm sóc thay thế. Phía cảnh sát cho biết sẽ kích hoạt cơ chế bảo vệ trẻ em và thanh thiếu niên để rà soát toàn bộ các trường hợp vi phạm ma túy có con nhỏ dưới 12 tuổi, kịp thời can thiệp và chỉ dỡ bỏ giám sát sau khi đối tượng chấp hành xong bản án. Chính quyền thành phố cũng nhấn mạnh sẽ thẩm định thận trọng trước khi xem xét cho các em quay về nhà, và việc chăm sóc thay thế hiện không ấn định thời hạn.
-
-> 原文出處：[Vụ bé trai tử vong ở Cao Hùng, phát hiện phản ứng với ma túy ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839658)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Ra mắt trợ lý cá nhân Muse, có thể thực hiện các tác vụ được giao ｜ 公視新聞 PNN
-
-*2026-12-11 17:27｜Hải Yến*
-
-Từ chỗ có thể trò chuyện và trả lời câu hỏi, AI tạo sinh nay đã có thể thực hiện những nhiệm vụ được người dùng giao phó. Ngày 10/12, Meta - Công ty mẹ của Facebook, chính thức cho ra mắt trợ lý AI Muse tại Đài Loan. Trợ lý ảo này có thể cung cấp thông tin và thực hiện các tác vụ theo yêu cầu. Khi AI tham gia sâu hơn vào sinh hoạt hằng ngày, những lo ngại về bảo mật thông tin và quyền riêng tư cũng gia tăng.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304642%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Chỉ cần nhập lệnh, AI có thể hỗ trợ người dùng so sánh giá trên nhiều nền tảng, lên kế hoạch du lịch, thậm chí AI vẫn có thể tiếp tục thực hiện nhiệm vụ ngay cả khi người dùng đã tắt ứng dụng. Lần này, Meta hợp tác với 11 đối tác tại Đài Loan, sự hợp tác này có thể làm thay đổi thói quen tiêu dùng của người dân. Tuy nhiên, việc cấp cho AI quyền truy cập email và tài khoản mạng xã hội có thể làm tăng nguy cơ rò rỉ dữ liệu cá nhân. Nếu AI mua nhầm hàng hoặc đặt nhầm vé máy bay, ai sẽ là người chịu trách nhiệm? Meta nhấn mạnh rằng, các thao tác nhạy cảm phải được người dùng đồng ý. Các chuyên gia cũng khuyến cáo người dùng chỉ cấp quyền cần thiết cho AI và tự xác nhận các giao dịch quan trọng như thanh toán.
-
-> 原文出處：[Ra mắt trợ lý cá nhân Muse, có thể thực hiện các tác vụ được giao ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839657)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Phẫn nộ vụ đầu bếp gốc Hoa bị đánh tử vong ở New York ｜ 公視新聞 PNN
-
-*2026-12-11 17:26｜Tố Nga*
-
-Vụ án 3 thiếu hiên hành hung dã man dẫn đến cái chết thương tâm của đầu bếp người Mỹ gốc Hoa tại New York đã gây rúng động dư luận toàn thế giới. Nhưng trong phiên tòa vào ngày 10/12, việc Thẩm Phán cho phép bị cáo dưới 13 tuổi không cần hầu hòa và bác yêu cầu giam giữ tại cơ sở khép kín, đã làm châm ngòi cuộc biểu tình của hàng trăm người. Tổng thống Mỹ Donald Trump cũng kêu gọi sửa đổi luật để nghiêm trị người chưa thành niên phạm tội nghiêm trọng.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304641%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Ngày 8/12, Hạ viện Mỹ đã dành một phút mặc niệm cho đầu bếp gốc Hoa Lương Kiệt Tài, nạn nhân bị hành hung tử vong trên tàu điện ngầm New York. Trước đó, vào đêm trước Lễ Tạ ơn, trên đường tan ca về nhà, nạn nhân 42 tuổi đã bị 3 thiếu niên gốc Phi vô cớ gây sự, tấn công và đạp mạnh vào đầu trên tàu điện ngầm, dẫn đến chấn thương quá nặng và không qua khỏi.
-
-Ba nghi phạm đều là trẻ vị thành niên; riêng nghi phạm nhỏ tuổi nhất mới 13 tuổi, bị truy tố theo các tội danh giết người cấp độ hai và ngộ sát cấp độ một. Tuy nhiên, thẩm phán đã chấp thuận cho bị cáo vắng mặt tại tòa, đồng thời bác kiến nghị giam giữ tại cơ sở khép kín từ phía công tố để giữ nguyên hình thức quản thúc mở như ban đầu. Phán quyết đã châm ngòi cho sự phẫn nộ của đám đông người biểu tình bên ngoài tòa án.
-
-==Người biểu tình== Đối với tôi, việc cậu ta (bị cáo 13 tuổi) bị kết tội mới được coi là công lý. Bất kể cậu ta bao nhiêu tuổi , tôi cho rằng những kẻ đã sát hại Lương Kiệt Tài đều phải bị kết tội. Chúng tôi cần công lý.
-
-Vào ngày 10/12, Tổng thống Mỹ Donald Trump cho biết ông đã có cuộc điện đàm với Chủ tịch Trung Quốc Tập Cận Bình về vụ án này, hai bên sẽ phối hợp thu xếp để gia đình nạn nhân tại Trung Quốc sớm sang Mỹ. Đề cập đến tình tiết vụ án qua dữ liệu camera giám sát, ông Trump bày tỏ thái độ phẫn nộ, gọi bị cáo 13 tuổi là kẻ bệnh hoạn và nhấn mạnh cần phải bị trừng phạt nghiêm khắc.
-
-==Tổng thống Mỹ Donald Trump== Tôi không quan tâm cậu ta 12 tuổi hay 100 tuổi. Cậu ta là một đứa trẻ bệnh hoạn, vô cùng bệnh hoạn, và cậu ta cũng sẽ không bao giờ thay đổi đâu.
-
-Phê phán gay gắt hệ thống tư pháp bang New York, ông Trump nhấn mạnh sự bất hợp lý khi một bị cáo 13 tuổi phạm tội giết người lại chỉ chịu mức án cao nhất là 18 tháng tại cơ sở giáo dưỡng, đồng thời gọi quy định này là một nỗi sỉ nhục. Ông tuyên bố sẽ ký sắc lệnh hành pháp buộc những kẻ vị thành niên gây án bạo lực nghiêm trọng phải hầu tòa như người trưởng thành và có thể nhận án chung thân, nhằm chấm dứt tình trạng lấy mác chưa thành niên làm "lá chắn" để trốn tránh hình phạt.
-
-> 原文出處：[Phẫn nộ vụ đầu bếp gốc Hoa bị đánh tử vong ở New York ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839656)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### ทารกเกิดใหม่พ.ย.นี้ 7,923 คน จีหลงอัตราเกิดต่ำสุด ｜ 公視新聞 PNN
-
-*2026-12-11 17:24｜พรญาณี งามจรัสฤทัย*
-
-กระทรวงมหาดไทยไต้หวันเผยสถิติทารกแรกเกิดเดือนพฤศจิกายนปีนี้ 7,923 คน จีหลงอัตราการเกิดต่ำสุด รองลงมาคือเจียอี้และไถหนาน ขณะที่ประชากรลดลงต่อเนื่องเป็นเดือนที่ 35 นักวิชาการชี้ว่าแม้มาตรการสนับสนุนการเลี้ยงดูบุตรช่วยแบ่งเบาภาระได้บางส่วน แต่ค่านิยมการมีบุตรของคนรุ่นใหม่เปลี่ยนไป รัฐจึงต้องเร่งหามาตรการรองรับอย่างรอบด้าน
-
-==คุณเซี่ย // ประชาชนเมืองจีหลง== ด้วยปัจจัยทางเศรษฐกิจ หลายคนไม่สามารถมีลูกได้ ใช่ เลี้ยงไม่ไหว
-
-คุณพ่อลูกสองรายหนึ่งในจีหลงเผยว่า การเลี้ยงลูกต้องเผชิญกับแรงกดดันไม่น้อย ขณะที่เพื่อนบางคนก็ตัดสินใจไม่มีลูก เพราะกังวลว่าจะรับภาระไม่ไหว ข้อมูลจากกระทรวงมหาดไทยเผยว่า เดือน พ.ย. มีเด็กเกิดใหม่เพียง 7,923 คน ลดลงจากเดือนต.ค. 112 คน และลดลงจากช่วงเดียวกันของปีก่อน 23 คน อัตราการเกิดทั่วไต้หวันอยู่ที่ 4.15 ต่อประชากร 1,000 คน โดยไถตง เผิงหู และหยุนหลินมีอัตราการเกิดสูงสุด ขณะที่จีหลง เจียอี้ และไถหนานมีอัตราการเกิดต่ำสุด
-
-==ลวี่ ชิ่งเหว่ย // ผอ.กิจการพลเรือนจีหลง== จากปัญหาอัตราการเกิดลดลงทั่วไต้หวัน ด้วยเหตุนี้ นโยบายของภาครัฐ อาจมีขีดจำกัดในการเข้าไปแก้ไขปัญหา อย่างไรก็ตาม เรายังคงหวังว่า จะพยายามทำทุกอย่างเท่าที่สามารถทำได้
-
-จากข้อมูลสถิติล่าสุดพบว่า ไต้หวันมีประชากร 23,197,511 คน ลดลงจากเดือนก่อน 6,489 คน และจากช่วงเดียวกันของปีก่อน 108,574 คน ถือเป็นการลดลงติดต่อกัน 35 เดือน นักวิชาการชี้ว่า แม้รัฐบาลกลางและท้องถิ่นจะออกนโยบายกระตุ้นการเกิดหลายด้าน แต่ด้วยค่านิยมของคนรุ่นใหม่ที่เปลี่ยนไป การมีลูกจึงไม่ใช่เรื่องจำเป็นหรือเป้าหมายอันดับแรกของชีวิตอีกต่อไป
-
-==กัวเจินหลาน // รศ.ภาควิชาสังคมวิทยา ม.แห่งชาติไต้หวัน== นโยบายเหล่านี้จะส่งผลกับกลุ่ม คนที่มีความตั้งใจจะมีบุตร เป็นการแบ่งเบาภาระให้พวกเขา
-
-นักวิชาการมองว่า นโยบายเหล่านี้จะได้ผลกับกลุ่มคนที่มีความตั้งใจจะมีลูกอยู่แล้ว อย่างไรก็ตาม ไม่ใช่ทุกคนที่ต้องการมีลูก ดังนั้น การหาแนวทางเพิ่มอัตราการเกิด อาจจำเป็นต้องพิจารณาปัจจัยในหลายมิติมากขึ้น
-
-> 原文出處：[ทารกเกิดใหม่พ.ย.นี้ 7,923 คน จีหลงอัตราเกิดต่ำสุด ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839655)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### ลมมรสุมตะวันออกเฉียง ทำภาคเหนือ-ตะวันออกชื้นเย็น ｜ 公視新聞 PNN
-
-*2026-12-11 17:24｜จารุวรรณ สุทธิธนกูล*
-
-อิทธิพลจากลมมรสุมตะวันออกเฉียงเหนือ ทำให้วันนี้พื้นที่ภาคเหนือและภาคตะวันออกมีอากาศชื้นเย็น กรมอุตุนิยมวิทยาไต้หวันระบุว่า กลุ่มเมฆฝนจากทางตอนใต้ของจีนยังเคลื่อนตัวไปทางตะวันออกต่อเนื่อง ประชาชนในพื้นที่ภาคเหนือและภาคตะวันออกเฉียงเหนือต้องเฝ้าระวังฝนตกหนักเป็นบางจุด ทั้งนี้ กรมอุตุฯ ได้ออกประกาศเตือนฝนตกหนักในเมืองจีหลงและชายฝั่งทางตอนเหนือแล้ว
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304639%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-กรมอุตุนิยมวิทยาไต้หวันระบุว่า ในช่วงสุดสัปดาห์นี้ กลุ่มเมฆฝนทางตอนใต้ของจีนเคลื่อนห่างออกไป พื้นที่ตั้งแต่เถาหยวนลงไปทางตอนใต้ ปริมาณฝนจะค่อยๆ ลดลง อย่างไรก็ตาม กรุงไทเปและภาคตะวันออกยังมีโอกาสเกิดฝนตกสูง จนถึงวันอาทิตย์ที่ 13 ธันวาคม ฝนจะเริ่มเบาบางลงและอากาศจะอุ่นขึ้น คืนวันอาทิตย์ถึงวันจันทร์หน้า จะมีแนวปะทะอากาศอีกระลอกเคลื่อนผ่าน ส่งผลให้ภาคเหนือและภาคตะวันออกกลับมาชื้นและเย็นลง ตั้งแต่วันพุธหน้าเป็นต้นไป ลมมรสุมตะวันออกเฉียงเหนือจะอ่อนกำลังลง อุณหภูมิจะสูงขึ้นและฝนจะลดลง แต่พฤหัสบดีหน้าอากาศจะเริ่มกลับมาชื้นอีกครั้ง
-
-> 原文出處：[ลมมรสุมตะวันออกเฉียง ทำภาคเหนือ-ตะวันออกชื้นเย็น ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839654)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### ทารกชายนอนคว่ำขาดอากาศหายใจเสียชีวิต พบสารเสพติดในเส้นผม ｜ 公視新聞 PNN
-
-*2026-12-11 17:11｜พรญาณี งามจรัสฤทัย*
-
-เมื่อเดือนกุมภาพันธ์ปีนี้ เกิดเหตุทารกชายวัยไม่ถึง 3 เดือนนอนคว่ำขาดอากาศหายใจเสียชีวิตในนครเกาสง ผลตรวจเส้นผมพบสารเสพติดในร่างกาย หลังเจ้าหน้าที่ตำรวจและอัยการสืบสวนพบว่าพ่อแม่สูบบุหรี่ไฟฟ้าผสมสารเสพติดใกล้ลูกบ่อยครั้ง จึงสั่งฟ้องในข้อหาประมาทเป็นเหตุให้ผู้อื่นถึงแก่ความตาย ส่วนบุตรอีก 2 คนหน่วยงานสวัสดิการสังคมได้รับไปดูแลแล้ว
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304638%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-ภายในบ้านเช่ายังมีเตียงเด็กและนมผงวางอยู่ แต่ทารกชายวัยไม่ถึง 3 เดือน ได้จากไปอย่างไม่มีวันหวนกลับ เมื่อเดือนกุมภาพันธ์ที่ผ่านมา ทารกชายนอนคว่ำจนขาดอากาศหายใจและเสียชีวิตหลังถูกนำส่งโรงพยาบาล อัยการและตำรวจพบว่าพ่อแม่มีประวัติคดียาเสพติด อีกทั้งผลตรวจเส้นผมของทารกยังพบสารเสพติดด้วย จากการขยายผลพบว่า ทั้งคู่มีลูกเล็ก 3 คน และสูบบุหรี่ไฟฟ้าผสมเอโทมิเดตและเคตามีนต่อหน้าลูกตั้งแต่เดือนธันวาคมปีก่อนถึงเดือนกุมภาพันธ์ปีนี้ บ่อยครั้ง
-
-==เว่ยหาวหย่ง // หัวหน้าอัยการนครเกาสง== สามีภรรยาคู่นี้อยู่ในห้องเดียวกับลูกเล็กบ่อยครั้ง และสูบบุหรี่ไฟฟ้าใกล้ๆ ลูก ซึ่งมีส่วนผสมของเคตามีน และเอโทมิเดต ทำให้ตรวจพบสารเสพติดในร่างกายของลูกทั้ง 3 คน
-
-แพทย์ชี้ว่า เอโทมิเดตและเคตามีนมีฤทธิ์กดระบบประสาทส่วนกลาง หากเด็กอายุต่ำกว่า 3 ปีสัมผัสควันสารเสพติด อาจเกิดภาวะหายใจล้มเหลว ทั้งยังส่งผลต่อพัฒนาการทางสมอง และเสี่ยงเกิดผลกระทบต่อสุขภาพในระยะยาว
-
-==เหยียนจงไห่ // แพทย์เฉพาะทางโรคไต รพ.ฉางเกิงหลินโข่ว== สิ่งที่น่ากังวลมากที่สุดก็คือ สารเหล่านี้จะส่งผลต่อร่างกายทันที เช่น ไม่ค่อยรู้สึกตัว หรือภาวะหายใจล้มเหลว ซึ่งมีโอกาสเกิดขึ้นสูง
-
-ขณะนี้สำนักกิจการสังคมได้รับตัวลูกอีก 2 คนของทั้งคู่ไปดูแลแล้ว นอกจากนี้ตามมาตรการคุ้มครองเด็กและเยาวชน จะมีการตรวจสอบว่าผู้เกี่ยวข้องกับคดียาเสพติดมีลูกอายุไม่ถึง 12 ปีหรือไม่ เพื่อให้สามารถเข้าคุ้มครองเด็กได้อย่างทันท่วงที พร้อมติดตามเฝ้าระวังจนสิ้นสุดการบังคับโทษในคดียาเสพติด ด้านเทศบาลนครเกาสงจะประเมินเงื่อนไขการส่งเด็กกลับคืนสู่ครอบครัวอย่างรอบคอบ โดยไม่จำกัดระยะเวลาการดูแล
-
-> 原文出處：[ทารกชายนอนคว่ำขาดอากาศหายใจเสียชีวิต พบสารเสพติดในเส้นผม ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839653)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Muse เอเจนต์ AI เปิดตัวในไต้หวัน ชูจุดเด่นทำงานแทนได้จริง ｜ 公視新聞 PNN
-
-*2026-12-11 17:10｜จารุวรรณ สุทธิธนกูล*
-
-Meta บริษัทแม่ของเฟซบุ๊ก เปิดตัว Muse เอเจนต์ AI ตัวใหม่ อย่างเป็นทางการในไต้หวัน เมื่อวันที่ 10 ธันวาคม ซึ่งสามารถช่วยค้นหาและให้ข้อมูล รวมถึงทำงานแทนผู้ใช้ได้ อย่างไรก็ตาม เมื่อเทคโนโลยีเข้ามามีบทบาทในชีวิตประจำวันของผู้คนมากขึ้น ก็สร้างความกังวลด้านความปลอดภัยของข้อมูลส่วนบุคคลและความเป็นส่วนตัว
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304637%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-เพียงพิมพ์คำสั่ง AI ก็สามารถเทียบราคาข้ามแพลตฟอร์มและวางแผนท่องเที่ยวได้ แม้ปิดแอปฯ ไว้ก็ยังทำงานต่อได้ Meta จับมือ 11 พันธมิตร ซึ่งอาจเปลี่ยนพฤติกรรมการช้อปปิ้งของผู้คนในอนาคต อย่างไรก็ตาม การที่ AI เข้าถึงอีเมลหรือบัญชีโซเชียลมีเดีย อาจเพิ่มความเสี่ยงข้อมูลส่วนบุคคลรั่วไหล และหากซื้อสินค้าผิดหรือจองตั๋วเครื่องบินพลาด ใครจะเป็นผู้รับผิดชอบ Meta ย้ำว่า การดำเนินการที่ละเอียดอ่อนต้องได้รับความยินยอมจากผู้ใช้ ขณะที่ผู้เชี่ยวชาญเตือนว่าควรหลีกเลี่ยงการให้สิทธิ์มากเกินไป และควรตรวจสอบการชำระเงินหรือธุรกรรมสำคัญด้วยตนเอง
-
-> 原文出處：[Muse เอเจนต์ AI เปิดตัวในไต้หวัน ชูจุดเด่นทำงานแทนได้จริง ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839652)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### เชฟจีน “เหลียงเจี๋ยไฉ” ถูกวัยรุ่นทำร้าย ดับในรถไฟใต้ดินนิวยอร์ก ｜ 公視新聞 PNN
-
-*2026-12-11 17:10｜พรญาณี งามจรัสฤทัย*
-
-เมื่อปลายเดือนที่แล้ว เกิดคดี เหลียงเจี๋ยไฉ หรือ แจ็กกี้เหลียง เชฟชาวจีน ถูกวัยรุ่น 3 คนรุมทำร้ายจนเสียชีวิตในรถไฟใต้ดินนิวยอร์ก จนกลายเป็นประเด็นที่ทั่วโลกจับตา ในการพิจารณาคดีของศาลเมื่อวันที่ 10 ธันวาคม ผู้พิพากษายกเว้นไม่ให้จำเลยวัย 13 ปีมาศาล และไม่รับคำร้องที่จะส่งตัวไปคุมขังในสถานกักกันแบบปิด ทำให้ผู้คนหลายร้อยคนไม่พอใจและออกมาประท้วง ด้านประธานาธิบดีทรัมป์เรียกร้องให้แก้กฎหมายและลงโทษเยาวชนที่ก่อคดีอุกฉกรรจ์ขั้นรุนแรง
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304635%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-เมื่อวันที่ 8 ธ.ค.สภาสหรัฐฯ ร่วมสงบนิ่งไว้อาลัยแก่เหลียงเจี๋ยไฉ เชฟชาวจีนที่ถูกทำร้ายจนเสียชีวิตในรถไฟใต้ดินนิวยอร์ก โดยเชฟวัย 42 ปี ถูกวัยรุ่นเชื้อสายแอฟริกัน 3 คน เข้ามาหาเรื่องและรุมทำร้าย รวมถึงกระทืบศีรษะอย่างรุนแรง จนเสียชีวิตจากอาการบาดเจ็บสาหัส
-
-จำเลยวัย 13 ปี ถูกตั้งข้อหาฆาตกรรมระดับ 2 และฆ่าคนตายโดยไม่เจตนาระดับ 1 ศาลอนุญาตให้ไม่ต้องมาศาล พร้อมยกคำร้องขอย้ายตัวไปยังสถานควบคุมเยาวชนแบบปิด โดยให้คงการดูแลแบบเปิดตามเดิม สร้างความไม่พอใจแก่ผู้ประท้วงนอกศาล
-
-==ผู้ชุมนุมประท้วง== สำหรับฉัน เขา(จำเลยวัย 13 ปี) ต้องถูกตัดสินว่ามีความผิด ไม่ว่าเขาจะอายุเท่าไรก็ตาม คนที่เป็นเหตุให้เหลียงเจี๋ยไฉเสียชีวิต ควรถูกตัดสินว่ามีความผิด เราต้องการความยุติธรรม
-
-เมื่อวานนี้(10 ธ.ค.) ประธานาธิบดีทรัมป์เผยว่า ได้โทรศัพท์หารือกับสีจิ้นผิง เพื่อร่วมกันประสานให้ครอบครัวเหลียงเจี๋ยไฉในจีนเดินทางไปสหรัฐฯ โดยเร็ว พร้อมกล่าวถึงภาพจากกล้องวงจรปิด และประณามพฤติกรรมของจำเลยวัย 13 ปี โดยย้ำว่าต้องได้รับโทษหนัก
-
-==โดนัลด์ ทรัมป์ // ประธานาธิบดีสหรัฐฯ== ผมไม่สนว่าเขาจะอายุ 12 หรือ 100 ปี เขาเป็นเด็กที่มีพฤติกรรมผิดปกติ ผิดปกติอย่างมาก และเขาก็จะไม่มีทางเปลี่ยน
-
-ทรัมป์ยังวิจารณ์กฎหมายรัฐนิวยอร์ก ชี้ว่าแม้จำเลยวัย 13 ปีจะถูกตัดสินว่ามีความผิดฐานฆาตกรรม ก็จะถูกส่งเข้าสถานฝึกอบรมเยาวชนสูงสุดเพียง 18 เดือน พร้อมประณามว่าเป็นระบบที่น่าอับอาย และเผยว่าเตรียมลงนามคำสั่งฝ่ายบริหาร ให้เยาวชนที่ก่ออาชญากรรมรุนแรงถูกพิจารณาคดีในฐานะผู้ใหญ่ และอาจเผชิญโทษจำคุกตลอดชีวิต โดยไม่ให้อายุเป็นข้ออ้างในการหลีกเลี่ยงโทษหนักอีกต่อไป
-
-> 原文出處：[เชฟจีน “เหลียงเจี๋ยไฉ” ถูกวัยรุ่นทำร้าย ดับในรถไฟใต้ดินนิวยอร์ก ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839651)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Jumlah bayi baru lahir November 7.923 orang, angka kelahiran terendah di Keelung ｜ 公視新聞 PNN
-
-*2026-12-11 17:03｜更新：2026-12-11 17:04｜Maidin Hindrawan*
-
-Statistik Kementerian Dalam Negeri menunjukkan, bayi yang lahir pada bulan November tahun ini hanya mencapai 7.923 orang. Populasi Taiwan telah mengalami pertumbuhan negatif selama 35 bulan berturut-turut. Pakar menilai, walau kebijakan perawatan anak membantu meringankan beban keluarga, pola pikir generasi baru perihal memiliki anak telah berubah. Oleh sebab itu, pemerintah harus menanggapi masalah ini dari segi multi-aspek.
-
-==Bapak Hsieh//Warga Kota Keelung== Akibat unsur ekonomi, banyak orang akhirnya tidak bisa punya anak Karena tidak sanggup membiayainya
-
-Seorang ayah dua anak di Keelung mengaku bahwa membesarkan anak bukan hal mudah, banyak temannya memilih untuk tidak mempunyai anak karena khawatir dengan biaya pengasuhan. Menurut statistik Kementerian Dalam Negeri (MOI), jumlah bayi yang baru lahir pada November hanya 7.923 orang, berkurang 112 orang banding Oktober dan 23 orang banding periode yang sama tahun lalu; sementara angka kelahiran nasional mencapai 4,15 per 1.000 penduduk, yang tertinggi tercatat di Taitung, Penghu, dan Yunlin, dan terendah tercatat di Keelung, Chiayi, dan Tainan.
-
-==Lu Ching-wei//Kepala Departemen Urusan Sipil, Pemerintah Kota Keelung== Angka kelahiran sedang menurun di seluruh Taiwan Tenaga intervensi (yang bisa diinjeksikan) mungkin terbatas Tapi kami tetap berharap Bisa melakukan sebanyak mungkin
-
-Statistik terbaru menunjukkan, populasi Taiwan pada November adalah 23.197.511 jiwa, berkurang 6.489 orang banding bulan sebelumnya dan 108.574 banding periode yang sama tahun lalu, dan mencatat pertumbuhan negatif 35 bulan berturut-turut. Pakar menilai, kendati pemerintah pusat dan daerah meluncurkan berbagai kebijakan mendorong kelahiran, perubahan nilai generasi muda membuat memiliki keturunan bukan lagi kebutuhan atau prioritas utama.
-
-==Janet Chen//Associate professor Departemen Sosiologi, NTU== Kelompok yang mungkin terpengaruh oleh kebijakan-kebijakan ini Adalah mereka yang memang sudah berkeinginan memiliki anak Beban mereka diringankan
-
-Pakar menilai berbagai kebijakan pemerintah memang dapat memberikan dampak positif bagi masyarakat yang memiliki keinginan untuk mempunyai anak, namun tidak semua orang berpandangan serupa, maka upaya meningkatkan angka kelahiran mungkin membutuhkan pertimbangan multi-aspek.
-
-> 原文出處：[Jumlah bayi baru lahir November 7.923 orang, angka kelahiran terendah di Keelung ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839650)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Terdampak angin monsun timur laut, cuaca sejuk basah selimuti area utara+timur ｜ 公視新聞 PNN
-
-*2026-12-11 17:03｜Jonathan*
-
-Angin monsun timur laut membuat cuaca di wilayah utara dan timur hari ini terasa sejuk dan lembap. CWA menyatakan, wilayah utara dan timur laut perlu mewaspadai potensi hujan lebat sporadis. Peringatan hujan lebat telah dikeluarkan untuk Kota Keelung dan wilayah pesisir utara.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304633%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Administrasi Cuaca Pusat (CWA) menyampaikan, seiring menjauhnya fron awan Tiongkok Selatan, curah hujan dari Taoyuan ke selatan berangsur mereda pada akhir pekan ini, namun wilayah Taipei Raya dan timur masih berpeluang diguyur hujan. Hujan akan mulai mereda dan suhu kembali menghangat pada hari Minggu tanggal 13. Menjelang Minggu larut malam hingga Senin, fron awan lainnya akan melintas dan membawa pola cuaca sejuk basah ke wilayah utara dan timur. Angin monsun timur laut melemah pada Rabu depan. Suhu bertahap naik, hujan mereda. Namun, kadar uap air akan kembali meningkat pada Kamis depan. Warga diimbau memerhatikan perubahan cuaca dan mengenakan pakaian hangat.
-
-> 原文出處：[Terdampak angin monsun timur laut, cuaca sejuk basah selimuti area utara+timur ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839649)｜授權：版權屬公共電視文化事業基金會（公視）及公眾｜自動轉載整理，如有出入以原文為準

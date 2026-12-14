@@ -52,8 +52,6 @@
 
 標籤：china
 
-> 原文出處：[习近平再赴美　特习热络美中互疑](https://www.rfa.org/mandarin/zhengzhi/waijiao/2026/12/13/china-us-xi-jinping-trump-leaders-summit-g20-summit/)｜授權：歡迎重用 RFA 原創文字內容及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 悼念梁杰财 全美上百华社同步集会响应
@@ -79,8 +77,6 @@
 美国总统特朗普12日表示，梁杰财的家属已抵达美国，将出席12月18日举行的葬礼。他也感谢中国国家主席习近平提供协助。特朗普在12日的社媒发文中以“病态、疯狂的恶棍“称呼凶嫌。他也认为针对未成年人的法律规定必须修改，而且必须尽快修改。“现在就解决这个问题，而不是等到多年以后，眼睁睁地看着他证明我是对的”。
 
 標籤：china
-
-> 原文出處：[悼念梁杰财 全美上百华社同步集会响应](https://www.rfa.org/mandarin/yataibaodao/2026/12/13/jackyliang-gather-chinese/)｜授權：歡迎重用 RFA 原創文字內容及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -139,8 +135,6 @@
 最后，拉珍哲彤表示，中共似乎正在等待达赖喇嘛圆寂，期待西藏运动就会因此失去动员能力，西藏议题也就会从此消失。但他们看见的是另一种可能性，就是持续不断将境内的藏人声音传递给世界，突破中共的资讯封锁，将藏人的故事带到世界面前，不再让中共唯一掌握西藏的话语权，“西藏的未来，应该由西藏人民自己决定。”
 
 標籤：china
-
-> 原文出處：[嘉洛：中共力推“藏文化体验”时，藏族下一代被迫断根](https://www.rfa.org/mandarin/yataibaodao/2026/12/12/ccp-promotes-tibetan-culture-experience-tourism-as-tibetan-children-caught-in-intellectual-war/)｜授權：歡迎重用 RFA 原創文字內容及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -226,8 +220,6 @@
 
 標籤：china
 
-> 原文出處：[书市寒冬 一本台湾小说在中国起风](https://www.rfa.org/mandarin/ytbdzhuantixilie/2026/12/11/book-literature-taiwan-china/)｜授權：歡迎重用 RFA 原創文字內容及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 美警告中国不断扩大的武器库 对区域稳定构成“不断演变的挑战”
@@ -262,8 +254,6 @@
 
 標籤：china
 
-> 原文出處：[美警告中国不断扩大的武器库 对区域稳定构成“不断演变的挑战”](https://www.rfa.org/mandarin/xinwenkuaixun/2026/12/11/us-warns-chinas-expanding-arsenal-poses-evolving-challenge-to-stability/)｜授權：歡迎重用 RFA 原創文字內容及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 习近平抵达迈阿密出席G20下榻处成谜
@@ -291,8 +281,6 @@
 此外，在习近平以往的出访行程中，抗议者和反制抗议的支持者都会迅速在他下榻的旅馆集结对峙。但这一次迈阿密G20会议，外界难以确知习近平住在哪里。美国媒体CNN报导，特朗普总统邀请各国领袖入住”特朗普国家 (Trump National)度假村”，但也有与会元首没进住。因此习近平的住处仍然成谜。姜晓明接受本台访问时证实，抗议人士这次的确难以确认习近平的住处，但他认为此事也并不奇怪，因为习近平出访时，向来就是最高级别的安保规格。”他对自己人身安全的严峻状况，其实是很清楚的”。
 
 標籤：china
-
-> 原文出處：[习近平抵达迈阿密出席G20下榻处成谜](https://www.rfa.org/mandarin/yataibaodao/2026/12/14/g20-xijinping-miami/)｜授權：歡迎重用 RFA 原創文字內容及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -344,8 +332,6 @@
 
 標籤：china
 
-> 原文出處：[G20登场前 习近平见欧盟领导人 分歧难解](https://www.rfa.org/mandarin/zhengzhi/waijiao/2026/12/14/g20-china-eu-us-relations-xi-jinping-trump-trade-war/)｜授權：歡迎重用 RFA 原創文字內容及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 甘肃白银市会宁县5.8级地震 逾百人死伤
@@ -371,8 +357,6 @@
 新华社报道，甘肃省抗震救灾指挥部启动抗震救灾三级应急响应，应急、消防等部门已赶赴现场。正在美国出席二十国集团领导人第二十一次峰会的中国国家主席习近平立即作出重要指示，要求全力救灾。国务院副总理刘国中率有关部门负责同志赶赴现场指导救援处置工作。
 
 標籤：china
-
-> 原文出處：[甘肃白银市会宁县5.8级地震 逾百人死伤](https://www.rfa.org/mandarin/xinwenkuaixun/2026/12/14/earthquake-baiyin-gansu-china/)｜授權：歡迎重用 RFA 原創文字內容及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -428,8 +412,6 @@
 
 標籤：china
 
-> 原文出處：[“祖母无法为孙子讲故事” 嘉洛揭露中共消灭藏语政策](https://www.rfa.org/mandarin/yataibaodao/2026/12/10/gyal-lo-awarded-2026-asia-democracy-and-human-rights-award-by-taiwan-foundation-for-democracy-tfd/)｜授權：歡迎重用 RFA 原創文字內容及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 李卓人阮晓寰在狱中获民主奖
@@ -474,8 +456,6 @@
 
 標籤：china
 
-> 原文出處：[李卓人阮晓寰在狱中获民主奖](https://www.rfa.org/mandarin/zhengzhi/renquan/2026/12/10/china-dissidents-hong-kong-lee-cheuk-yan-ruan-xiaohuan-democracy-award/)｜授權：歡迎重用 RFA 原創文字內容及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 浙大撤销基督教研究中心 基督教学术空间收窄
@@ -507,8 +487,6 @@
 全国基督教两会（中国基督教三自爱国运动委员会与中国基督教协会）在2023至2027年工作纲要中提出，要在教义教规、礼仪习俗和教会管理等方面推进“中国化”。国家宗教事务局等五部门发布的《互联网宗教信息服务管理办法》自2022年3月起施行，要求面向公众提供网上宗教信息须取得许可，并将网上讲经讲道限于获许可的宗教团体、宗教院校和寺观教堂的自建平台。
 
 標籤：china
-
-> 原文出處：[浙大撤销基督教研究中心 基督教学术空间收窄](https://www.rfa.org/mandarin/shehui/2026/12/09/chinareligious-beliefszhejiang-universitychristianity/)｜授權：歡迎重用 RFA 原創文字內容及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -546,8 +524,6 @@
 
 標籤：china
 
-> 原文出處：[美国起诉中国籍商人 指控其协助Megaspeed将搭载英伟达芯片的服务器转运至中国](https://www.rfa.org/mandarin/xinwenkuaixun/2026/12/09/us-alleges-chinese-ceo-worked-with-megaspeed-to-divert-nvidia-technology-to-china/)｜授權：歡迎重用 RFA 原創文字內容及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 张国清兼任上海市委书记 政治前途受瞩目
@@ -578,8 +554,6 @@
 
 標籤：china
 
-> 原文出處：[张国清兼任上海市委书记 政治前途受瞩目](https://www.rfa.org/mandarin/zhengzhi/2026/12/08/cpc-zhang-guoqing-secretary-of-the-shanghai-municipal-committee-21st-national-congress/)｜授權：歡迎重用 RFA 原創文字內容及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 全美多地游行集会要求严惩凶手 华裔厨师遇袭12天后北京首表态
@@ -601,8 +575,6 @@
 12月7日，中国外交部发言人毛宁在例行记者会上对梁杰财表示沉痛哀悼，敦促美方依法严惩肇事者、防止歧视性暴力，并确认总领馆将根据家属需要依法提供协助。
 
 標籤：china
-
-> 原文出處：[全美多地游行集会要求严惩凶手 华裔厨师遇袭12天后北京首表态](https://www.rfa.org/mandarin/xinwenkuaixun/2026/12/07/us-protests-chinese-american-chef-attack-beijing-response/)｜授權：歡迎重用 RFA 原創文字內容及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -651,8 +623,6 @@
 这可能才是“跨国镇压”背后，真正值得关注的问题。
 
 標籤：china
-
-> 原文出處：[离开中国就安全了？维吾尔人面对“跨国镇压”](https://www.rfa.org/mandarin/guoji/2026/08/31/xinjiang-uyghurs-transnational-repression/)｜授權：歡迎重用 RFA 原創文字內容及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -920,8 +890,6 @@
 
 標籤：china
 
-> 原文出處：[美国司法系统是否成了北京镇压批评者的工具？](https://www.rfa.org/mandarin/zhengzhi/renquan/2025/04/16/special-reportschina-lawfare-transnational-repression/)｜授權：歡迎重用 RFA 原創文字內容及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### “未统先治” 台湾示警北京扩大对台管辖战略
@@ -949,8 +917,6 @@
 陈世民说，台湾可争取其他国家共同应对北京的军事和外交施压，并检视现行法律能否有效处理受境外指使的跟监、恐吓和暴力。
 
 標籤：china
-
-> 原文出處：[“未统先治” 台湾示警北京扩大对台管辖战略](https://www.rfa.org/mandarin/yataibaodao/2026/12/07/taiwan-weighs-in-on-beijing-influence-on-cross-strait-relations/)｜授權：歡迎重用 RFA 原創文字內容及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1006,8 +972,6 @@
 
 標籤：china
 
-> 原文出處：[周末读书 / 成蕾：7分钟，8个字的泄密犯](https://www.rfa.org/mandarin/yataibaodao/2026/12/05/chenglei-australia-prisoner/)｜授權：歡迎重用 RFA 原創文字內容及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### AI假账号、政治迷因、广告投放 中国介入台湾地方选举多管齐下
@@ -1054,8 +1018,6 @@ FactLink调查主任马丽昕则说，中国现在操弄台湾信息环境的手
 
 標籤：china
 
-> 原文出處：[AI假账号、政治迷因、广告投放 中国介入台湾地方选举多管齐下](https://www.rfa.org/mandarin/yataibaodao/2026/12/04/china-information-manipulation-in-taiwan-nine-in-one-local-election/)｜授權：歡迎重用 RFA 原創文字內容及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 黄仁勋国会听证之际 研究报告指中企在东南亚数据中心投资暴增
@@ -1089,8 +1051,6 @@ FactLink调查主任马丽昕则说，中国现在操弄台湾信息环境的手
 荣鼎集团9月发布的另一份研究指出，中国开发前沿AI模型的实验室过去主要向大型云服务商租用算力，而基础设施和算力成本上涨，已让部分企业面临更大的财务压力。如果海外供应商进一步收紧服务，依赖这些供应商的中国AI企业可能得花更多钱租用算力，或推迟大型模型的训练计划。影响有多大，要看原有供应商能否获准继续提供服务，以及企业能多快找到替代算力。
 
 標籤：china
-
-> 原文出處：[黄仁勋国会听证之际 研究报告指中企在东南亚数据中心投资暴增](https://www.rfa.org/mandarin/yataibaodao/2026/12/03/chinese-data-centers-surge-in-southeast-asia/)｜授權：歡迎重用 RFA 原創文字內容及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1166,8 +1126,6 @@ FactLink调查主任马丽昕则说，中国现在操弄台湾信息环境的手
 
 標籤：china
 
-> 原文出處：[黄仁勋众院听证12小时  挨批”天真”、”国安盲点”](https://www.rfa.org/mandarin/yataibaodao/2026/12/02/nvidia-huang-congress-hearing/)｜授權：歡迎重用 RFA 原創文字內容及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 选后覆盘：从大幅落后到人气旋风 “洋流”是如何兴起的？
@@ -1222,8 +1180,6 @@ FactLink调查主任马丽昕则说，中国现在操弄台湾信息环境的手
 
 標籤：china
 
-> 原文出處：[选后覆盘：从大幅落后到人气旋风 “洋流”是如何兴起的？](https://www.rfa.org/mandarin/yataibaodao/2026/12/02/taiwan-taipei-mayor-election-analysis-ocean-current-puma-shen/)｜授權：歡迎重用 RFA 原創文字內容及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 金正恩罕见对中国进行国事访问 为重启与特朗普对话增添契机
@@ -1270,8 +1226,6 @@ FactLink调查主任马丽昕则说，中国现在操弄台湾信息环境的手
 
 標籤：china
 
-> 原文出處：[金正恩罕见对中国进行国事访问 为重启与特朗普对话增添契机](https://www.rfa.org/mandarin/yataibaodao/2026/12/02/kim-xi-meeting-implication/)｜授權：歡迎重用 RFA 原創文字內容及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### (独家)接待加国观选团 台博馆传遭炸弹威胁 证据指向跨境恐吓惯犯
@@ -1300,8 +1254,6 @@ FactLink调查主任马丽昕则说，中国现在操弄台湾信息环境的手
 
 標籤：china
 
-> 原文出處：[(独家)接待加国观选团 台博馆传遭炸弹威胁 证据指向跨境恐吓惯犯](https://www.rfa.org/mandarin/yataibaodao/2026/12/01/bomb-threat-taiwan/)｜授權：歡迎重用 RFA 原創文字內容及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 金正恩将访中国与习近平会面
@@ -1323,8 +1275,6 @@ FactLink调查主任马丽昕则说，中国现在操弄台湾信息环境的手
 此外，今年10月，金正恩刚到访与朝鲜接壤的辽宁丹东，当天往返。当时距离APEC峰会开幕已不到两周；特朗普在会前曾表示可能与金正恩会面，最终并未成行。
 
 標籤：china
-
-> 原文出處：[金正恩将访中国与习近平会面](https://www.rfa.org/mandarin/yataibaodao/2026/11/30/kimjongun-china-xijinping/)｜授權：歡迎重用 RFA 原創文字內容及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1349,8 +1299,6 @@ FactLink调查主任马丽昕则说，中国现在操弄台湾信息环境的手
 据红星新闻报道，一名目击者说，当时他驾驶小轿车在对面车道行驶，隧道都走了一半了，隔壁隧道货车突然起火，由于风向问题，烟很快从疏散通道窜到他所在隧道，他立马丢车往隧道口跑，“烟来得非常快，百米冲刺跑都跑不过，跑了一公里多，跑离隧道口最后两三百米的时候，真以为自己不行了。”据报道，大部分死者为烟熏致死。
 
 標籤：china
-
-> 原文出處：[福建宁德隧道货车起火酿26人死](https://www.rfa.org/mandarin/xinwenkuaixun/2026/12/05/truck-fire-in-chinas-fujian-highway-tunnel-26-dead/)｜授權：歡迎重用 RFA 原創文字內容及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1378,8 +1326,6 @@ FactLink调查主任马丽昕则说，中国现在操弄台湾信息环境的手
 
 標籤：china
 
-> 原文出處：[沈晓明退居二线未满月即被查 中国政坛再震动](https://www.rfa.org/mandarin/xinwenkuaixun/2026/12/02/china-shen-xiaoming-investigation/)｜授權：歡迎重用 RFA 原創文字內容及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 绯闻、国安与出口管制：黄仁勋接受美国会超8小时闭门质询，说了什么?
@@ -1395,8 +1341,6 @@ FactLink调查主任马丽昕则说，中国现在操弄台湾信息环境的手
 受白宫考虑入股英伟达等消息影响，英伟达股价当天走高。众议院情报委员会会前退出此次联合问询，引发两党对调查透明度的争议。按照国会接下来的听证日程，英伟达总法律顾问蒂姆·特特（Tim Teter）将于12月2日接受上述众议院两委员会的闭门问询；12月3日上午10时，黄仁勋则将作为唯一证人出席参议院银行委员会围绕《保护美国人工智能优势：美国出口管制监督》举行的公开听证会，届时这场电视直播质询预计将引发更广泛的媒体与监管聚焦。
 
 標籤：china
-
-> 原文出處：[绯闻、国安与出口管制：黄仁勋接受美国会超8小时闭门质询，说了什么?](https://www.rfa.org/mandarin/xinwenkuaixun/2026/12/01/jensen-huang-congress-closed-door-hearing/)｜授權：歡迎重用 RFA 原創文字內容及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1420,8 +1364,6 @@ FactLink调查主任马丽昕则说，中国现在操弄台湾信息环境的手
 
 標籤：china
 
-> 原文出處：[金正恩访华与习近平会面 各方盘算与对美博弈前瞻](https://www.rfa.org/mandarin/xinwenkuaixun/2026/12/01/kim-jong-un-xi-jinping-meeting/)｜授權：歡迎重用 RFA 原創文字內容及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 中宣部原副部长蔡赴朝被开除党籍
@@ -1439,8 +1381,6 @@ FactLink调查主任马丽昕则说，中国现在操弄台湾信息环境的手
 蔡赴朝任内曾签署规定，禁止电视台在每集电视剧中间插播广告。随着网络影音兴起，他在2014年提出，网络与传统媒体应适用统一的内容标准，网络剧和微电影应实行“先审后播”。
 
 標籤：china
-
-> 原文出處：[中宣部原副部长蔡赴朝被开除党籍](https://www.rfa.org/mandarin/yataibaodao/2026/11/26/caifuchao-anticorruption-ccp/)｜授權：歡迎重用 RFA 原創文字內容及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1492,8 +1432,6 @@ FactLink调查主任马丽昕则说，中国现在操弄台湾信息环境的手
 
 標籤：china
 
-> 原文出處：[中德外长北京对话 台海议题受关注](https://www.rfa.org/mandarin/zhengzhi/waijiao/2026/12/07/chinese-and-german-foreign-ministers-wang-yi-situation-regarding-taiwan/)｜授權：歡迎重用 RFA 原創文字內容及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 台湾地方选举：”洋流”虽止步北市却挹注各地
@@ -1523,8 +1461,6 @@ FactLink调查主任马丽昕则说，中国现在操弄台湾信息环境的手
 王丹认为”洋流”现象让海外很多追求中国民主的人看到，在一个华人社会里，确实民主在台湾是一步一步深化的，甚至在”我们认为都撬不动的这种天龙国里头，这都能够带起这样大的政治变化”，这种民主的”优质化”，给海外很多自由派中国人很大的信心。
 
 標籤：china
-
-> 原文出處：[台湾地方选举：”洋流”虽止步北市却挹注各地](https://www.rfa.org/mandarin/yataibaodao/2026/11/28/taiwan-election-shenboyan/)｜授權：歡迎重用 RFA 原創文字內容及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1558,8 +1494,6 @@ FactLink调查主任马丽昕则说，中国现在操弄台湾信息环境的手
 
 標籤：china
 
-> 原文出處：[藏人学者：中共政权恐以操弄”观湖”程序，介入达赖喇嘛转世](https://www.rfa.org/mandarin/guoji/yatai/2026/11/22/dalailama-reincarnation-china/)｜授權：歡迎重用 RFA 原創文字內容及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 美中俄元首三方会晤　将展开降低核风险对话
@@ -1592,8 +1526,6 @@ FactLink调查主任马丽昕则说，中国现在操弄台湾信息环境的手
 
 標籤：china
 
-> 原文出處：[美中俄元首三方会晤　将展开降低核风险对话](https://www.rfa.org/mandarin/yataibaodao/2026/11/19/tri-party-summit-apec/)｜授權：歡迎重用 RFA 原創文字內容及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 美中元首峰会，聚焦农产贸易及结束俄乌战争
@@ -1622,8 +1554,6 @@ FactLink调查主任马丽昕则说，中国现在操弄台湾信息环境的手
 
 標籤：china
 
-> 原文出處：[美中元首峰会，聚焦农产贸易及结束俄乌战争](https://www.rfa.org/mandarin/yataibaodao/2026/11/19/apec-summit-us-china/)｜授權：歡迎重用 RFA 原創文字內容及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 深圳APEC峰会 高市早苗接待规格明显较低
@@ -1649,8 +1579,6 @@ FactLink调查主任马丽昕则说，中国现在操弄台湾信息环境的手
 中山强调，即使两国存在外交分歧，确保对方领袖安全也是理所当然的责任，要求中国清楚交代舷梯架设及安全检查安排。
 
 標籤：china
-
-> 原文出處：[深圳APEC峰会 高市早苗接待规格明显较低](https://www.rfa.org/mandarin/yataibaodao/2026/11/19/apec-takaichi-shenzhen/)｜授權：歡迎重用 RFA 原創文字內容及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1712,8 +1640,6 @@ FactLink调查主任马丽昕则说，中国现在操弄台湾信息环境的手
 
 標籤：china
 
-> 原文出處：[西工大购芯片公告消失 两百亿项目生变](https://www.rfa.org/mandarin/shangye/jingji/2026/11/15/china-nvidia-jensen-huang-chips-large-scale-data-models/)｜授權：歡迎重用 RFA 原創文字內容及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 黄仁勋突辞英伟达CEO 全球AI产业迎“地震”
@@ -1744,8 +1670,6 @@ FactLink调查主任马丽昕则说，中国现在操弄台湾信息环境的手
 
 標籤：china
 
-> 原文出處：[黄仁勋突辞英伟达CEO 全球AI产业迎“地震”](https://www.rfa.org/mandarin/guoji/2026/11/12/nvidia-jensen-huang-resign-alice-huang-national-security-ai/)｜授權：歡迎重用 RFA 原創文字內容及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 流亡海外中国媒体人程万军飞抵台湾桃园机场寻求人道保护
@@ -1767,8 +1691,6 @@ FactLink调查主任马丽昕则说，中国现在操弄台湾信息环境的手
 曾建元呼吁台湾政府基于人道考虑，坚守不遣返政治犯的原则：“在没有相关法律的基础之上，希望政府方面能够就这个案做成政治上的决定，在第三国收容他之前，让他可以在台湾先平安地生活，来等待他能够真正获得自由身份那个时刻的到来。”
 
 標籤：china
-
-> 原文出處：[流亡海外中国媒体人程万军飞抵台湾桃园机场寻求人道保护](https://www.rfa.org/mandarin/guoji/yatai/gangtai/2026/11/03/chinese-exile-chengwanjun-taiwan-airport-seek-humanitarianprotection/)｜授權：歡迎重用 RFA 原創文字內容及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1822,8 +1744,6 @@ FactLink调查主任马丽昕则说，中国现在操弄台湾信息环境的手
 
 標籤：china
 
-> 原文出處：[“利剑27”前推西南诸岛 美日验证持续作战能力](https://www.rfa.org/mandarin/guoji/yatai/2026/10/29/keen-sword72-exercise/)｜授權：歡迎重用 RFA 原創文字內容及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 人权工作者：以”有罪推定”原则对抗跨国镇压
@@ -1853,8 +1773,6 @@ FactLink调查主任马丽昕则说，中国现在操弄台湾信息环境的手
 蔡智豪呼吁欧洲各界持续关注香港政治囚犯与遭受迫害者，在与中国及香港当局往来时提出人权议题，并建立可信任的求助、法律、心理及安全支持管道。他强调：「保障安全的责任，不能只依靠当事人的勇气。」
 
 標籤：china
-
-> 原文出處：[人权工作者：以”有罪推定”原则对抗跨国镇压](https://www.rfa.org/mandarin/guoji/2026/10/12/transnational-repression-leeminzhe/)｜授權：歡迎重用 RFA 原創文字內容及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1896,8 +1814,6 @@ FactLink调查主任马丽昕则说，中国现在操弄台湾信息环境的手
 
 標籤：china
 
-> 原文出處：[新疆作家之子称父获刑七年半 赴挪威求庇护](https://www.rfa.org/mandarin/shehui/shaoshuminzu/2026/12/06/china-xinjiang-kazakh-muslim-political-asylum/)｜授權：歡迎重用 RFA 原創文字內容及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 秦城监狱扩建　知情人士称部分官员转关押异地
@@ -1932,8 +1848,6 @@ FactLink调查主任马丽昕则说，中国现在操弄台湾信息环境的手
 
 標籤：china
 
-> 原文出處：[秦城监狱扩建　知情人士称部分官员转关押异地](https://www.rfa.org/mandarin/zhengzhi/2026/11/23/china-qincheng-prison-imprisonment-prison-corrupt-officials/)｜授權：歡迎重用 RFA 原創文字內容及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 多地查账从企业个人继续扩大 寺庙、道观也成对象
@@ -1967,8 +1881,6 @@ FactLink调查主任马丽昕则说，中国现在操弄台湾信息环境的手
 中国学者赵先生把寺庙查账与此前针对私企、网络主播的税务查处相比较。他说，检查功德箱收入及寺庙商业活动，既涉及地方财政收入，也涉及当局对宗教场所的财务管控：“我认为这不是在宗教领域的反腐行动，更像是一场收割。归根结底是地方财政预算收紧。”
 
 標籤：china
-
-> 原文出處：[多地查账从企业个人继续扩大 寺庙、道观也成对象](https://www.rfa.org/mandarin/shehui/2026/11/10/china-tax-audits-temples-income-tax-fines-economic-downturn/)｜授權：歡迎重用 RFA 原創文字內容及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2014,8 +1926,6 @@ FactLink调查主任马丽昕则说，中国现在操弄台湾信息环境的手
 
 標籤：china
 
-> 原文出處：[美国中期选举国会易手　对华政策面临新博弈](https://www.rfa.org/mandarin/shehui/2026/11/05/zhongguo-meiguo-zhongqi-xuanju-guohui-zhong-mei-guanxi-dui-hua-zhengce-22-china-us-midterm-elections-congress-us-china-relations-policy-toward-china/)｜授權：歡迎重用 RFA 原創文字內容及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 深圳APEC加强安保　桑拿店须上传顾客身分
@@ -2054,8 +1964,6 @@ X账号“李老师不是你老师”转述，深圳龙华区“玖道耕全牛�
 
 標籤：china
 
-> 原文出處：[深圳APEC加强安保　桑拿店须上传顾客身分](https://www.rfa.org/mandarin/shehui/2026/11/04/china-apec-heightened-security-shenzhen-restrictions-on-kitchen-knives/)｜授權：歡迎重用 RFA 原創文字內容及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 北京佳全教会牧师被批捕　七同工取保候审
@@ -2093,8 +2001,6 @@ X账号“李老师不是你老师”转述，深圳龙华区“玖道耕全牛�
 佳全教会于2006年3月在周子逊夫妇租住的家中开始主日敬拜，同年8月在北京望京一栋写字楼正式建立。崔进荣表示，过去20年间，教会曾多次更换聚会场地，也曾遭遇礼拜堂被封锁。周子逊此次被批捕后，她正通过律师了解丈夫的情况，并呼吁各地教会持续关注。
 
 標籤：china
-
-> 原文出處：[北京佳全教会牧师被批捕　七同工取保候审](https://www.rfa.org/mandarin/shehui/2026/10/29/china-family-gathering-religion-jiaquan-church-zhou-zixun/)｜授權：歡迎重用 RFA 原創文字內容及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2142,8 +2048,6 @@ X账号“李老师不是你老师”转述，深圳龙华区“玖道耕全牛�
 
 標籤：china
 
-> 原文出處：[姆巴佩称毛泽东独裁者 中国举国声讨](https://www.rfa.org/mandarin/shehui/2026/10/28/china-mbappe-mao-zedong-football-patriotism/)｜授權：歡迎重用 RFA 原創文字內容及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 周末读书 / 安田峰俊： “恐龙研究，是中国少数仍然’正常’的领域”
@@ -2179,8 +2083,6 @@ X账号“李老师不是你老师”转述，深圳龙华区“玖道耕全牛�
 安田峰俊说，在中国现今的政治、学术气氛之下，恐龙研究领域，相对还是一个很能与世界知识界对接的正常领域。他真心希望能这样的现况能一直维持下来，否则“再政治化下去，哪一天真的出现’习氏中华伟大龙’这种名称，真的就太悲哀了。”
 
 標籤：china
-
-> 原文出處：[周末读书 / 安田峰俊： “恐龙研究，是中国少数仍然’正常’的领域”](https://www.rfa.org/mandarin/wenhua/2026/11/15/dinosaur-china-yasudaminetoshi/)｜授權：歡迎重用 RFA 原創文字內容及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2221,5 +2123,3 @@ X账号“李老师不是你老师”转述，深圳龙华区“玖道耕全牛�
 而是，当“开玩笑”本身也需要越来越谨慎的时候，喜剧还能不能保持它最重要的东西——对现实的讽刺和冒犯？
 
 標籤：china
-
-> 原文出處：[郭德纲改编红歌被查：相声“红线”越来越窄？](https://www.rfa.org/mandarin/wenhua/2026/08/21/guo-de-gang-red-song-investigation-comedy-red-lines/)｜授權：歡迎重用 RFA 原創文字內容及公眾｜自動轉載整理，如有出入以原文為準

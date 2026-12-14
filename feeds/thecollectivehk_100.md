@@ -4,6 +4,8 @@
 
 政府今（14日）舉行「五中全會精神宣講會」，特首李家超指全會強調「自我革命精神」、「嚴明紀律作風」、「狠抓工作落實」、「提升治理效能」，是香港最需要的管治品質。他又指「國家從嚴治黨」對特區治理實踐有重要啟發及指導作用，所謂「從嚴」是大家要走出舒適圈，「不允許遇到難點就繞道、退縮，更不允許將『說了』當成『做了』」，強調要落實「愛國者治港」，最終檢驗標準是能否交出「實質成績單」。
 
+<div align="center"><img src="http://web.archive.org/web/20261214060125im_/https://thecollectivehk.com/wp-content/uploads/2026/12/P2026121400245_photo_1345970-1024x538.jpeg"></div>
+
 政府今舉辦「中共二十屆五中全會精神宣講會」，行政長官李家超作開場發言。（政府新聞處相片）
 
 中央政府應特區政府要求，由中央黨校（國家行政學院）分管日常工作的副校長謝春濤、以及中國工程院黨組書記、院長張玉卓宣講。
@@ -28,8 +30,6 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261214060125im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
 
-> 原文出處：[宣講會｜李家超：不允遇難就繞道，說了當做了](https://thecollectivehk.com/%e5%ae%a3%e8%ac%9b%e6%9c%83-%e6%9d%8e%e5%ae%b6%e8%b6%85-%e4%b8%8d%e5%85%81%e9%81%87%e9%9b%a3%e7%b9%9e%e9%81%93%e8%aa%aa%e4%ba%86%e7%95%b6%e5%81%9a%e4%ba%86/)｜授權：CC BY（見官方版權聲明）｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 廁所猝死｜男子死去三日無人知　康文署炒清潔工　研科技偵測廁格
@@ -37,6 +37,8 @@
 *2026-12-14 01:29｜更新：2026-12-14 01:36｜集誌社記者*
 
 深水埗運動場， 45 歲男子歐陽兆濠，在廁格猝死，員工在三日內明知廁格反鎖，沒按合約要求向上級報告關門了事。康文署周日（13日）指已要求承辦商即時撤換該員工，嚴正要求加強監察。事發後，康文署說，「明白外判服務不等於外判責任」，指會研究運用科技偵測長時間被佔用廁格等。
+
+<div align="center"><img src="http://web.archive.org/web/20261213182556im_/https://thecollectivehk.com/wp-content/uploads/2026/12/A-1024x138.png"></div>
 
 康文署表示高度重視事件，以最嚴肅態度跟進。康文署表示，12 月 8 至 10 日，同一外員工，連續數晚發現有關廁格持續反鎖，但沒向管理人員報告，就關閉廁所。康文署說，根據合約訂明，清潔人員須就任何異常情況，立即向場地管理人員報告。
 
@@ -46,8 +48,6 @@
 
 標籤：康文署
 
-> 原文出處：[廁所猝死｜男子死去三日無人知　康文署炒清潔工　研科技偵測廁格](https://thecollectivehk.com/%e5%bb%81%e6%89%80%e7%8c%9d%e6%ad%bb%ef%bd%9c%e7%94%b7%e5%ad%90%e6%ad%bb%e5%8e%bb%e4%b8%89%e6%97%a5%e7%84%a1%e4%ba%ba%e7%9f%a5%e3%80%80%e5%ba%b7%e6%96%87%e7%bd%b2%e7%82%92%e6%b8%85%e6%bd%94%e5%b7%a5/)｜授權：CC BY（見官方版權聲明）｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 疑醉酒打架｜MLA 《你一定覺得我是飲醉酒》演唱會散場期間　附近兩人疑醉酒打架被警制伏
@@ -55,6 +55,12 @@
 *2026-12-14 00:04｜更新：2026-12-14 00:05｜集誌社記者*
 
 my little airport 2026 年香港演唱會《你一定覺得我是飲醉酒》，今日尾場，晚上在西九文化區竹翠公園散場時，大批觀眾散去。隔著鐵網，人潮以外，兩名相信跟演唱會無關的人士，疑似醉酒打架，在場的藍帽子上前將他們制伏。
+
+<div align="center"><img src="http://web.archive.org/web/20261213162046im_/https://thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-23.43.52-1-1024x768.jpeg"></div>
+
+<div align="center"><img src="http://web.archive.org/web/20261213162046im_/https://thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-23.43.52-2-1024x768.jpeg"></div>
+
+<div align="center"><img src="http://web.archive.org/web/20261213162046im_/https://thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-23.43.52-1024x768.jpeg"></div>
 
 ---
 
@@ -64,8 +70,6 @@ my little airport 2026 年香港演唱會《你一定覺得我是飲醉酒》，
 
 標籤：MLA、演唱會、西九文化區
 
-> 原文出處：[疑醉酒打架｜MLA 《你一定覺得我是飲醉酒》演唱會散場期間　附近兩人疑醉酒打架被警制伏](https://thecollectivehk.com/%e7%96%91%e9%86%89%e9%85%92%e6%89%93%e6%9e%b6%ef%bd%9cmla-%e3%80%8a%e4%bd%a0%e4%b8%80%e5%ae%9a%e8%a6%ba%e5%be%97%e6%88%91%e6%98%af%e9%a3%b2%e9%86%89%e9%85%92%e3%80%8b%e6%bc%94%e5%94%b1%e6%9c%83/)｜授權：CC BY（見官方版權聲明）｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 圖輯｜地盤外的衙前圍七約太平清醮
@@ -74,9 +78,23 @@ my little airport 2026 年香港演唱會《你一定覺得我是飲醉酒》，
 
 每十年一屆的衙前圍七約太平清醮，昨天及今日（12、13日）一連兩日舉行，每十年一屆，今年已是第 31 屆。昨先有盆齋宴、恭請天后娘娘到位，再有揚旙、淨壇、啟壇迎佛及進行法事；今日再有醒獅、放生文雀，黃昏及晚上，有大士出遊，祭大幽，及進行化大士法事。衙前圍村的天后宮，在 1726年建成，衙前圍的民居已人去樓空，多被清拆，現已是地盤，天后宮也在地盤附近位置，儀式在天后宮及附近的德公立學校進行。昔日的衙前圍七約太平清醮，由七約村落，包括衙前圍村、沙埔村、大磡村、隔坑村、打鼓嶺村、石鼓壟村及衙前塱村合辦，其後隨城市發展，對上一次的衙前圍七約太平清醮，由衙前圍村吳氏族人負責籌辦。
 
-<div align="center"><img src="http://web.archive.org/web/20261213152037im_/https://thecollectivehk.com/wp-content/uploads/2026/12/CW_5668-1024x683.jpeg"></div>
+<div align="center"><img src="http://web.archive.org/web/20261213152037im_/https://thecollectivehk.com/wp-content/uploads/2026/12/CW_4328-1024x683.jpeg"></div>
 
-<div align="center"><img src="http://web.archive.org/web/20261213152037im_/https://thecollectivehk.com/wp-content/uploads/2026/12/CW_5219-1024x683.jpeg"></div>
+<div align="center"><img src="http://web.archive.org/web/20261213152037im_/https://thecollectivehk.com/wp-content/uploads/2026/12/CW_4366-1024x683.jpeg"></div>
+
+<div align="center"><img src="http://web.archive.org/web/20261213152037im_/https://thecollectivehk.com/wp-content/uploads/2026/12/CW_6936-1024x698.jpeg"></div>
+
+<div align="center"><img src="http://web.archive.org/web/20261213152037im_/https://thecollectivehk.com/wp-content/uploads/2026/12/DJI_20261213143452_0009_D-1024x576.jpeg"></div>
+
+<div align="center"><img src="http://web.archive.org/web/20261213152037im_/https://thecollectivehk.com/wp-content/uploads/2026/12/DJI_20261213143452_0009_D-2-1024x576.jpeg"></div>
+
+<div align="center"><img src="http://web.archive.org/web/20261213152037im_/https://thecollectivehk.com/wp-content/uploads/2026/12/DJI_20261213143907_0023_D-2-1024x576.jpeg"></div>
+
+<div align="center"><img src="http://web.archive.org/web/20261213152037im_/https://thecollectivehk.com/wp-content/uploads/2026/12/DJI_20261213143317_0004_D-2-1024x576.jpeg"></div>
+
+<div align="center"><img src="http://web.archive.org/web/20261213152037im_/https://thecollectivehk.com/wp-content/uploads/2026/12/CW_7108-2-1024x643.jpeg"></div>
+
+<div align="center"><img src="http://web.archive.org/web/20261213152037im_/https://thecollectivehk.com/wp-content/uploads/2026/12/CW_7133-2-1024x668.jpeg"></div>
 
 ---
 
@@ -86,7 +104,121 @@ my little airport 2026 年香港演唱會《你一定覺得我是飲醉酒》，
 
 標籤：圖輯、衙前圍七約太平清醮
 
-> 原文出處：[圖輯｜地盤外的衙前圍七約太平清醮](https://thecollectivehk.com/%e5%9c%96%e8%bc%af%ef%bd%9c%e5%9c%b0%e7%9b%a4%e5%a4%96%e7%9a%84%e8%a1%99%e5%89%8d%e5%9c%8d%e4%b8%83%e7%b4%84%e5%a4%aa%e5%b9%b3%e6%b8%85%e9%86%ae/)｜授權：CC BY（見官方版權聲明）｜自動轉載整理，如有出入以原文為準
+
+---
+### 資料外洩｜豐澤網購客戶資料失守　直擊騙徒如何「精準行騙」
+
+*2026-12-13 09:57｜更新：2026-12-13 13:38｜集誌社記者*
+
+最近一個月，香港頻頻爆出資料外洩事件，近 40 機構的個人資料外洩。騙徒取得客戶資料後，會如何「精準行騙」？記者近日在豐澤網購取貨後，接到懷疑騙徒來電，聲稱自己訂購的iPad 「有輻射」，需要回收到廣州檢測，騙徒將電話轉駁至另一「機構」，以 120 元「質量保險金」賠償，「利誘」記者提供戶口號碼。 當記者要求索取更多文件證明，對方說出：「你係 2026 年 12 月 9 日 10 點 06 分 05 秒提交個名單」，又說自己好忙：「我哋冇可能因為你 120 蚊，你打亂我哋內部計劃，你明唔明呀？」豐澤向客戶發放電郵則確認，不法份子冒充豐澤職員，對此予以強烈譴責。
+
+記者於本月九日於豐澤網上訂購 iPad 後實體取貨，翌日收到到貨通知後，一小時內，已收到懷疑騙徒來電。
+
+該名騙徒自稱是豐澤員工，能準確說出訂單編號、訂購貨品、日期、買家姓名等資料。他聲稱因為貨品批次有問題，產品「有幅射」，要回收到廣州重新檢測；並向記者指，豐澤有購買「運輸保險」，可向另一個保險公司 WhatsApp電話作網上索償。騙徒企圖索取記者的戶口號碼。
+
+<div align="center"><img src="http://web.archive.org/web/20261213192419im_/https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_2058-1024x768.jpeg"></div>
+
+其後記者電話聯絡到一名聲稱是「中國人民保險（香港）公司」的職員，對方以普通話稱，接獲豐澤「內部通知」，因出現「運送質量」問題，需要跟進理賠。對方在電話中向記者提出：「你的送貨地點是新城市廣場六樓對不對？」「你的物品延遲發貨，你買了一個 ipad mini 對不對？」「有時後時海關檢查，都無法控制，我們這邊是做理賠」。當記者向他索要更多資料時，騙徒表示，「查詢不到你買了甚麼東西，但能查詢到你下單編號」，又指香港同事可以跟進。
+
+緊接自稱為「豐澤」職員再致電，該人以廣東話聲稱，因為物流問題，所有貨品均要回收，又稱公司「忙緊通知緊」、「管理層開緊會」，稱等六小時後會在各大商場、網站刊登通告。
+
+<div align="center"><img src="http://web.archive.org/web/20261213192419im_/https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_2073-768x1024-1.jpeg"></div>
+
+記者要求對方提供更多文件證明，對方說：「先生呀，我哋呢邊真係好忙」，「你咁都唔信我，我呢面建議你放棄辦理啦，好唔好呀？我哋呢面好多功夫要做」。「我哋冇可能因為你 120 蚊，你打亂我哋內部計劃，你明唔明呀？有時有啲嘢，大家互相配合」。
+
+「我呢面同你對，確認為買咗呢個商品，確認係質量問題，你係 2026 年 12 月 9 日 10 點 06 分 05 秒提交個名單，你去實體店擺貨，係咪呀，先生？你選擇懷疑唔相信嘅，我真係建議放棄領錢 120 蚊，唔使傾啦，我𠵱家幫你取消，你以後有問題，去告我哋啦，你唔使打畀我啦，你咁多問題，我直接幫你取消咗佢啦，你以後有何問題，你去告我哋「豐澤」得㗎啦，我冇時間同你去諗呀」
+
+<div align="center"><img src="http://web.archive.org/web/20261213192419im_/https://thecollectivehk.com/wp-content/uploads/2026/12/355fc8a6-be0f-4153-bca1-51a40f91ed94-471x1024.jpeg"></div>
+
+豐澤向客戶發放電郵則確認，不法份子冒充豐澤職員、送貨員，或自稱物流公司及支付機構，以電話或 WhatsApp 聯絡客戶。公司已即時展開調查及加強保安措施，但未有表明是否有資料外洩。豐澤對不法份子行為予以強烈譴責。
+
+中國人民保險（香港）公司刊登公告，指不法分子通過仿冒網站、虛假鏈接，或欺詐信息誘導提供個人資料或進行資金交易，呼籲切勿市民經非官方網站辦理業務、進行交易。
+
+上月初，個人資料私隱專員公署指截至 10 月 30 日，公署在多間機構通報資料外洩後，共接獲 51 宗投訴和 48 宗查詢，涉及的損失金額由約港幣一萬元至超過 150 萬元不等。有關騙案手法是利用外洩個人資料製作逼真的釣魚訊息或電郵，或冒充相關機構職員或客服，向受外洩事故影響客戶進行「精準詐騙」，包括購物或航班資料，訛稱可安排退貨退款，誘使消費者提供銀行戶口號碼、信用卡號碼及密碼或轉帳。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261213192419im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F02%2F20260203-YIK_0808.jpeg&q=75"></div>
+
+私隱專員鍾麗玲月初於電台節目《千禧年代》表示，黑客透過人工智能盜取個人資料，令今次範圍範圍牽涉更廣，相信情況會持續一段時間，且在日本、南韓、新加坡等地都有同類情況。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261213192419im_%2Fhttps%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2025%2F03%2F4K7A5133-1-e1741152034208-1024x538.jpeg&q=75"></div>
+
+翻查資料，自 10 月 26 日起至 12 月 12 日，香港已有最少有 40 個機構出現個人資料外洩事故，涉及政府部門、大學、醫院、保險公司、珠寶、百貨公司等。本周香港再新增至少五間機構資料外洩，累計至少 34 間機構，新增機構包括教育大學、「位元堂」、「菲臘牙科醫院」、「實惠」、「AXA（安盛保險）」。
+
+相關報道： 這一個月，香港有什麼私隱被外洩？ 最少 28 機構「失守」 累計逾 400 萬人次受影響
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261213192419im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
+
+標籤：個人資料外洩
+
+
+---
+### 同路舍｜首個無家者運動日　他們如何從野宿走到鍛鍊自強？
+
+*2026-12-13 07:51｜更新：2026-12-13 14:38｜集誌社記者*
+
+在馬鞍山啟新書院，上周六（4日）的運動日，競技項目別樹一格，除了近年流行的匹克球，竟有地壺、射籃球機，甚至䟴腳比賽。這是主辦單位「同路舍」根據無家者身體狀況和能力而精選的項目，是首個無家者運動日，讓約 60 名無家者與約 60 義工，透過運動交流，建立夥伴關係與對社會的歸屬感，亦期展現人權涵蓋參與運動、照顧身心及平等參與社區生活的權利。
+
+<div align="center"><img src="http://web.archive.org/web/20261213192419im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20261205-ESO_9511-1024x592.jpeg"></div>
+
+「同路舍」舉行首個無家者運動日，讓約 60 名無家者與約 60 義工，透過運動交流，建立夥伴關係。
+
+「同路最強・熱血運動祭」由啟新書院協辦和借出場地，並由書院學生協助策劃、籌備、擔任啦啦隊及安排物流，與無家者並肩比賽。同路舍早前曾舉行預賽，藉以了解無家者的能力，以調整比賽項目。
+
+<div align="center"><img src="http://web.archive.org/web/20261213192419im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20261205-YIK_5770-1024x655.jpeg"></div>
+
+阿華在街頭流落約一星期後，獲善導會轉介入住同路舍宿舍，並在社區廚房任職助理。
+
+61 歲的阿華，在預賽時初試推地壺，在運動祭再玩，自覺有進步：「都唔係好難玩嗰隻，呢次發力順啲，賽道都平滑啲」。他數月前離開懲教設施，無瓦遮頭，在街頭流落約一星期後，獲善導會轉介入住同路舍宿舍，並在社區廚房任職助理。
+
+射籃球機，地壺、甚至䟴腳比賽，都是「同路最強・熱血運動祭」的運動項目。
+
+阿華這日無需上班，主動報名參加運動祭，目的只有一個：「希望喺度識多啲同事，大家溝通吓，各方面都好啲嘅。」他指同路舍的氣氛如家庭融洽，同事互相包容，社工不吝協助，因此想趁運動祭積極擴闊圈子。玩了一個上午，他已跟其他同事約好去運動中心健身。
+
+<div align="center"><img src="http://web.archive.org/web/20261213192419im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20261205-YIK_5704-1024x660.jpeg"></div>
+
+<div align="center"><img src="http://web.archive.org/web/20261213192419im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20261205-YIK_5593-1024x764.jpeg"></div>
+
+<div align="center"><img src="http://web.archive.org/web/20261213192419im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20261205-YIK_5658-1024x756.jpeg"></div>
+
+協助阿華的個案工作員 Jacky 表示，阿華的身體狀況較佳，但普遍無家者生活環境衛生欠佳、長期營養不良，加上邁入中老年，身體出現大小毛病，若是行動不便或患長期病，更難改善求職機會和生活環境。「你冇穩定嘅居所，心緒未安寧，你好難關注自己嘅身體健康。」因此，他指出當無家者健康好轉，方有能力改善財政、就業等情況。
+
+協助阿華的個案工作員 Jacky 表示，當無家者健康好轉，方有能力改善財政、就業等情況。
+
+<div align="center"><img src="http://web.archive.org/web/20261213192419im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20261205-YIK_5792-1024x766.jpeg"></div>
+
+Vicky 曾在一間賓館後樓梯露宿長達兩個月。
+
+Vicky 的經歷，正好印證健康好，壞怎令人生翻天覆地。大約兩年前，失業已久的她，終於找到工作，外出買工衣時，在住所的樓梯滑倒，從廿多級樓梯跌落，跌斷慣用的左手。手術後，她手部傷勢無法用力，到處求職不果，狼狽中更遺失身份證和回鄉卡。
+
+她用盡積蓄，申請入住政府短期宿舍沒有回音，惟有在一間賓館後樓梯露宿長達兩個月。她後來經楊震社會服務處介紹往同路舍領取飯盒，職員得知其狀況，即時安排她入住宿舍。
+
+負責跟進其個案的個案工作員 KK 記得，Vicky 在中心足球比賽觀賽時，非常落力為同路舍的隊員打氣。「真係好落力、好落力為我哋打氣，咁有活力嘅佢令我印象深刻。」她表示，無家者即使能自立，不少人亦會因不同挫折需要重返宿舍暫住，Vicky 亦曾經如此，「我見過最好嘅佢係點，我就希望可以見返嗰個佢。」
+
+<div align="center"><img src="http://web.archive.org/web/20261213192419im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20261205-YIK_5815-1024x750.jpeg"></div>
+
+現時 Vicky 已覓得新工作，雖然工資比受傷前少三成，但她表示已經很滿足，亦無需再住宿舍。她依然會不時回同路舍跟街坊食飯聊天，「有感情嘛」。這次運動祭，她奮力挑戰射籃機，爭取最高分數，KK 看在眼裡也為她高興：「佢經歷咗好多嘢，睇住佢由無心機，到願意花精神嚟玩，好多嘢都漸漸上軌道。」
+
+<div align="center"><img src="http://web.archive.org/web/20261213192419im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20261205-YIK_5847-1024x743.jpeg"></div>
+
+作為倡議型慈善組織，同路舍項目總監吳兆康認為，現時政府的無家者服務成效指標，只量度無家者有沒有住所，而同路舍所量度的，是他們有沒有重新生活。他引述聯合國教科文組織《體育教育、體育活動和體育運動國際憲章》指出，參與體育活動是每個人的基本權利，並應為長者及殘疾人士提供共融、合適及安全的參與機會。
+
+吳兆康強調，每個人都應有參與運動、建立夥伴關係和被社區需要的機會，期望政策與服務在安置之外，為無家者的身心健康和社區連結留出空間。
+
+擔任義工的啟新書院參與運動祭後，亦有新想法。12 年級學生領袖 Audrey Wong 認為，「無家」不只是缺少一個住所，也可能是缺乏歸屬感，因此希望活動能加深人與人的連繫，「因為每個人的完整，都離不開塑造我們的社群」。另一位 12 年級學生領袖 Luciana Guo 表示，體驗到運動有凝聚社群的獨特力量，能跨越世代距離，超越不同背景。
+
+相關報道： 無家者｜「微就業」是什麼？ 同路舍倡結合住宿等服務助脫困 終覓工作過來人哽咽：畀啲時間我哋改過 圖輯｜凍！寒冬送暖 派衫煮羊腩煲 義工入夜落區關愛無家者
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261213192419im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
+
+標籤：同路舍、無家者
 
 
 ---
@@ -98,15 +230,23 @@ my little airport 2026 年香港演唱會《你一定覺得我是飲醉酒》，
 
 兩名身穿競委會風褸的人士到場，列席荃威花園的業主大會。
 
+<div align="center"><img src="http://web.archive.org/web/20261213192418im_/https://thecollectivehk.com/wp-content/uploads/2026/12/LMH_0320-1024x683.jpeg"></div>
+
 據了解，反圍標聯合特遣隊總共派七人到場，包括最少三名警方代表、兩名競委會代表、兩名廉政公署代表。截至下午 2 時 50 分，記者目測超過 100 人參與會議。大會公布截至下午 3 時 01 分，有 5.71% 業權的業戶出席會議。不過，最終因未達法定人數而流會。
+
+<div align="center"><img src="http://web.archive.org/web/20261213192418im_/https://thecollectivehk.com/wp-content/uploads/2026/12/LMH_0179-1024x683.jpeg"></div>
 
 法團秘書趙恩來在會議開始前解釋會議目的，是跟進周年業主大會通過的電動車充電基礎設施工程，指接獲中標承建商「YSL Consultants Ltd」通知，公司內部出現問題，包括有人「穿櫃桶底」，要求延遲簽約。
 
 趙恩來續指，該公司未能提供履約保險金，而該公司提供的工程保險，保險公司指未有繳付保費。且承建商列明的分判商一再更改，法團認為屬違反標書條款。趙指承建商有出信反駁，但缺乏文件證實。他表示，如今日大會通過繼續合約，但若承建商仍有違反標書條款的情況，法團仍不會簽署合約。
 
+<div align="center"><img src="http://web.archive.org/web/20261213192418im_/https://thecollectivehk.com/wp-content/uploads/2026/12/LMH_0238-1024x683.jpeg"></div>
+
 趙補充 8 月曾諮詢環保署，得到建議不要簽約；另曾諮詢市建局招標妥，獲悉若與現有承建商解約，而其他承建商的價錢與招標時一致，仍可揀選該次入標的其他承建商。
 
 特遣隊早前展開第一擊，拘 28 人，包括 10 間顧問公司、6 間承建商等負責人，涉嫌欺詐、偽造文書及串謀詐騙等罪名；據悉「樑建築」亦有被搜查。資料顯示， 「樑建築」多次與宏福苑工程顧問「鴻毅」、屯門怡樂花園工程顧問「遠東建築師」同時競投。
+
+<div align="center"><img src="http://web.archive.org/web/20261213192418im_/https://thecollectivehk.com/wp-content/uploads/2026/12/LMH_0090-1024x683.jpeg"></div>
 
 相關報道： 打擊圍標｜特遣隊拘 33 人 涉 15 屋苑 1.3 億工程 據了解兩間被搜公司曾入標宏福苑 宏福苑報告｜打擊圍標特遣隊第一擊 圍標集團 28 人被捕 揭「職業法團」成員、離世專業人士「簽署」
 
@@ -117,8 +257,6 @@ my little airport 2026 年香港演唱會《你一定覺得我是飲醉酒》，
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261213192418im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
 
 標籤：宏福苑、打擊圍標
-
-> 原文出處：[打擊圍標｜特遣隊列席荃威花園業主大會　出席人數不足「流會」](https://thecollectivehk.com/%e6%89%93%e6%93%8a%e5%9c%8d%e6%a8%99%ef%bd%9c%e7%89%b9%e9%81%a3%e9%9a%8a%e5%88%97%e5%b8%ad%e8%8d%83%e5%a8%81%e8%8a%b1%e5%9c%92%e6%a5%ad%e4%b8%bb%e5%a4%a7%e6%9c%83%e3%80%80%e5%87%ba%e5%b8%ad%e4%ba%ba/)｜授權：CC BY（見官方版權聲明）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -139,67 +277,3 @@ my little airport 2026 年香港演唱會《你一定覺得我是飲醉酒》，
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261211181904im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
 
 標籤：47人案、宏福苑業主大會、張賢登、新聞自由指數、記協
-
-> 原文出處：[聚焦．Podcast｜37 分鐘回顧　宏福苑業主大會爭議　新聞自由指數新低　悼念張賢登　私隱連環外洩　47 人案新消息](https://thecollectivehk.com/podcast-%e5%9b%9e%e9%a1%a7%e5%ae%8f%e7%a6%8f%e8%8b%91%e6%a5%ad%e4%b8%bb%e5%a4%a7%e6%9c%83-%e6%96%b0%e8%81%9e%e8%87%aa%e7%94%b1%e6%8c%87%e6%95%b8-%e5%bc%b5%e8%b3%a2%e7%99%bb-47%e4%ba%ba%e6%a1%88/)｜授權：CC BY（見官方版權聲明）｜自動轉載整理，如有出入以原文為準
-
-
----
-### 臺日「假裝」｜《集誌社》引《公開資料守則》索涉事樓宇名單　等了 48 日　機電署以「會令司法受損」為由拒提供
-
-*2026-12-11 23:54｜更新：2026-12-11 23:59｜集誌社記者*
-
-臺日電梯於十月被揭「假裝」升降機防火門框組件，機電工程署發現，涉及 338 幢大廈，署方先以「尊重私人業權」為由，不公開名單。《集誌社》 引用《公開資料守則》向署方索取涉事樓宇名單，等了 48 日後，機電署以「案件進入刑事調查及搜證階段」拒提資料。 一直有研究《公開資料守則》的香港大學未來媒體學院教授傅景華指出，受影響大廈不只住客使用，公開名單理應符合公共利益，「諗唔明公布會有咩（司法）影響？」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261211162619im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FWhatsApp-Image-2026-10-16-at-12.49.14.jpeg&q=75"></div>
-
-臺日電梯「假裝」事件，在 10 月 15 日「引爆」，先是機電署在晚上 10 時 36 分，出稿「開名」公布，兩租置屋邨–沙田博康邨、觀塘翠屏（北）邨，共 48 部升降機，未有安裝防火門框組件。房委會其後在 11 時 32 分再出稿指，會嚴肅跟進，追究臺日電梯責任。警方在 10 月 16 日拘捕臺日電梯三人。
-
-機電署其後檢驗由臺日及其他公司負責的樓宇升降機組件，陸續發現有由臺日負責的大廈升降機有「假裝」組件。《集誌社》曾向機電署索取涉事樓字名單，署方在 10 月 17 日，以「所有樓宇均為私人樓宇，尊重私人業權及業主意願」為由，拒公開涉及屋苑及樓宇名單。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261211162619im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2F%E6%A9%9F%E9%9B%BB%E7%BD%B2%E6%96%BC%E6%9C%AC%E5%91%A8%E4%B8%80%E5%AE%8C%E6%88%90%E5%85%86%E5%BA%B7%E8%8B%91%E7%AC%AC%E4%B8%89%E3%80%81%E7%AC%AC%E5%9B%9B%E6%9C%9F%E5%B7%A1%E6%9F%A5%EF%BC%8C%E7%99%BC%E7%8F%BE-11-%E5%B9%A2%E6%A8%93%E5%AE%87%E3%80%81%E5%85%B133%E9%83%A8%E5%8D%87%E9%99%8D%E6%A9%9F%E5%85%A8%E6%95%B8%E6%9C%AA%E6%9C%89%E5%AE%89%E8%A3%9D%E9%98%B2%E7%81%AB%E9%96%80%E6%A1%86%E7%B5%84%E4%BB%B6%E3%80%82.jpeg&q=75"></div>
-
-《集誌社》記者在 10 月 23 日，引用《公開資料守則》，向機電署索取漏裝升降機組件的大廈名單、各區分布。機電署在 17 日後，即 11 月 9 日回覆指，涉及兩租置屋邨及 338 幢私人樓宇共 720 部升降機。
-
-但署方不肯提供涉事大廈名單，表示「其他資料的公開事宜，本署正徵詢律政司的法律意見」。署長潘國英同日見記者，也只公布涉 338 幢大廈、720部升降機的數據。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261211162619im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F02%2F20260203-YIK_0804.jpeg&q=75"></div>
-
-對於機電署早前以「尊重私人業權及業主意願」為由拒公布名單，《集誌社》曾向個人資料私隱專員公署查詢，私隱專員公署在 11 月 13 日回覆指，不評論個別事件，但純粹大廈名稱「並不構成個人資料」，但若大廈名稱附加樓層、單位號碼及座號，則視乎情況可構成「個人資料」。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261211162619im_%2Fhttps%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2F20261016-YIK_9292-1024x752.jpeg&q=75"></div>
-
-「擠牙膏」指大廈全在 1990 年前落成
-
-機電署同日繼續以「擠牙膏」形式交代資料，在立法會發展事務委員會提及，338 幢大廈都是「在 1990 年前落成，升降機門板使用 30 至 50 年」。
-
-到了 12 月 10 日，即記者引用《公開資料守則》索取資料的 48 日後，機電署再有回覆，但仍拒提供大廈名單。今次拒絕的理由是，因案件正作刑事調查，考慮執法及法律訴訟等因素後，基於《守則》指，「資料如披露會令司法（包括進行審訊和執行或施行法律的工作）受到傷害或損害」，故未能提供資料。
-
-機電署只表示，未安裝門框組件的「臺日升降機」所涉樓宇，在香港區涉及 95 幢；九龍區涉及 190 幢；新界區涉及 53 幢。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261211162619im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2F20261016-YIK_9285.jpeg&q=75"></div>
-
-一直有研究《公開資料守則》的香港大學未來媒體學院教授傅景華指，政府公開資料，除考慮指引列明的法律因素，亦需考慮「公眾利益」。傅景華指，今次事件影響 338 幢大廈，機電署曾指會通知大廈業主立案法團，但他認為，大廈不只住客出入，如市民探親、其他訪客都會受直接影響，明顯已具備重大公眾利益，「如果出咗事邊個負責？」，傅景華說：「諗唔明公布會有咩（司法）影響？」
-
-記者已向機電署要求覆檢結果，並要求署方解釋，為何「披露會令司法受到傷害」？正待署方回覆。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261211162619im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F11%2FDVS08956.jpeg&q=75"></div>
-
-集誌社檔案｜以「面對索償」拒披露瑪麗斜𨋢槽詳情 兩個月後調查報告卻公開 「尊重私人業權」、「披露會令司法受到傷害或損害」、「未來面對索償」⋯⋯臺日電梯「假裝」組件、瑪麗醫斜𨋢槽⋯⋯近期爆出涉政府部門監管的施工醜聞，官員第一時間總以上述理由，拒即時「開誠布公」。以「瑪麗醫斜𨋢槽」事件為例，發展局長甯漢豪起初「會索償」為由拒披露詳情，但兩個月後在「調查報告」卻又和盤托出。 翻查資料，今年八月，瑪麗醫院新臨床大樓，被爆出頻頻壞𨋢，𨋢槽傾斜，發展局局長甯漢豪在 9 月 8 日 首交代事件時，只提及醫院升降機「井道」，外牆結構尺寸有偏差，已找到解決方法，但她沒交代「解決方法」是什麼。她當時指，未來會面對索償，「可以能夠避免呢，都唔希望係呢個階段公開地有一個嘅討論」。曾有傳媒以《公開資料守則》索取資料無果。不過，發展局在 11 月 12 日提交 報告 時，羅列升降機安裝、監工問題，包括指明井道偏差達 62 至 82 毫米，以及原本應為「長方形」的𨋢槽，傾斜變成「平行四邊形」等詳情。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261211162619im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F01%2FCW_6586.jpeg&q=75"></div>
-
-集誌社檔案｜《資訊自由法》 林鄭「走數」 翻查資料，法律改革委員會在 2013 年成立委員會研究《公開資料守則》改革，官方網站顯示仍然為「進行中的研究」。 2014 年，時任申訴專員黎年公布主動調查守則結果時，曾批評守則落後，對部門拒絕披露資料欠缺有效處分、監管，並促請政府制定《資訊自由法》。 2017 年，林鄭月娥競選等首時，曾承諾推動《資訊自由法》。2018 年底，法改會就《公開資料》、《檔案法》作為期三個月的公眾諮詢， 黎年 亦提到，部門對於現行守則的詮釋過於保守，但「遲到好過無到」，然而兩條法例至今仍只停留在公眾諮詢階段。不過，《資訊自由法》的立法，至今仍未有下聞，成為林鄭其中一項「走數」記錄 。 香港大學未來媒體學院教授傅景華指出，圍繞《公開資料守則》改革討論多年，但法改會早已沒有進展，「亦都唔相信政府會想繼續 proceed⋯⋯我覺得唔好期望公眾對資訊、access to information 嘅權利會有咩大改變」。他認為，如官員覺得不能預計提供資料的後果，自然選擇拒絕公開，相比使用守則索取，依靠立法會質詢似乎更有效。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261211162619im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F09%2F20260919_Funeral_Tung-38.jpeg&q=75"></div>
-
-相關報道： 臺日電梯「假裝」｜臺日涉嫌 在 78 幢樓「假裝組件」 據報機電署要承辦商「自簽」證十年處理升降機有抗火效能
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261211162619im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
-
-標籤：臺日「假裝」
-
-> 原文出處：[臺日「假裝」｜《集誌社》引《公開資料守則》索涉事樓宇名單　等了 48 日　機電署以「會令司法受損」為由拒提供](https://thecollectivehk.com/%e8%87%ba%e6%97%a5%e3%80%8c%e5%81%87%e8%a3%9d%e3%80%8d%ef%bd%9c%e3%80%8a%e9%9b%86%e8%aa%8c%e7%a4%be%e3%80%8b%e5%bc%95%e3%80%8a%e5%85%ac%e9%96%8b%e8%b3%87%e6%96%99%e5%ae%88%e5%89%87%e3%80%8b%e7%b4%a2/)｜授權：CC BY（見官方版權聲明）｜自動轉載整理，如有出入以原文為準

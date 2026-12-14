@@ -30,8 +30,6 @@
 
 现金真的就是自由，这绝非虚言。现金是一种公共产品，不分年龄、不设技术门槛，人人都可以使用。它使我们能够全天候地匿名、直接、无第三方地进行日常交易，即使服务器出现故障或网络连接出现问题。
 
-> 原文出處：[废除现金？](https://www.deutschland.de/zh-hans/topic/jingji/feichuxianjin-liyubi)｜授權：版權屬德國聯邦政府（deutschland.de 編輯部）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 少工作，更健康？
@@ -67,8 +65,6 @@
 当然可行！虽然并非所有机构都能直接增加一天闭业日，但这本非必要。毕竟多数岗位本就存在错峰工作制。以护理行业为例：超高工作强度迫使该领域长期采用轮班制。这恰恰是许多从业者选择兼职而收入锐减的主因。若在维持全额薪资的前提下推行四天工作制，既能保障从业人员健康，又能缓解人才短缺：员工病假率将显著下降，甚至可能将工作时间从缩短后的全职标准进一步提升。
 
 理论上，四天工作制适用于多数岗位，部分企业已开始实践，某些行业确实比其他行业更适合这种模式。归根结底，这或许仍是资金问题——现行法律已允许通过非全日制模式实现多种四天工作制方案，但极低的采用率表明这并非解决之道。
-
-> 原文出處：[少工作，更健康？](https://www.deutschland.de/zh-hans/sitiangongzuozhi-liyubi)｜授權：版權屬德國聯邦政府（deutschland.de 編輯部）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -106,8 +102,6 @@
 
 手机禁令将使数字素养的培养沦为运气问题。那些在家庭中学会理性使用媒体的人很幸运。那些在校外获得相关指导的人也很幸运。而其他孩子则一无所获。特别是那些起点最低的儿童，他们被抛在后面。
 
-> 原文出處：[在学校实施手机禁令是否合理？](https://www.deutschland.de/zh-hans/topic/zhishi/jiaoyuyuxuexi/shoujijinling-ketang-taolun)｜授權：版權屬德國聯邦政府（deutschland.de 編輯部）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 16 岁开始选举——合理还是不合理？
@@ -139,8 +133,6 @@
 无法参与决策会令人感到沮丧，并可能削弱他们的积极性。并且：在 议会民主制 中，选举具有特别强大的影响力。如果能够投票，人们就会更有动力去了解政治信息。从 16 岁开始拥有选举权可以减少挫败感，并提高参与度。这样一来，未来议题、年轻人的生活现状和利益诉求也能在公共讨论中获得更多关注。
 
 1972 年，德国将选举年龄从 21 岁下调至 18 岁。从那以后，这个年龄段的投票率一直低于平均水平。原因在于年轻人对传统政党信任度下降，对政治越来越失望。这正是各政党需要着力解决的问题。仅靠调整选举年龄无法化解这一困境。反之，降低选举年龄就能提高投票率的说法也缺乏依据。在奥地利和马耳他等允许 16 岁以上公民投票的国家，从长期来看，投票率并未因此而提高。
-
-> 原文出處：[16 岁开始选举——合理还是不合理？](https://www.deutschland.de/zh-hans/topic/zhengzhi/jiangdixuanjunianling-liyubi)｜授權：版權屬德國聯邦政府（deutschland.de 編輯部）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -178,8 +170,6 @@
 
 我首先要问，我们指的是哪个平台。WhatsApp、Snapchat 和 TikTok 各不相同。家长应针对每个平台决定孩子是否可以使用，以及在什么条件下可以使用。重要的是了解技术防护措施，并持续就风险进行沟通。孩子不应该在无人陪伴的情况下独自上网。
 
-> 原文出處：[16 岁以下禁止使用社交媒体：保护之举还是错误方向？](https://www.deutschland.de/zh-hans/shejiao-meiti-jinling-16-sui-liyubi)｜授權：版權屬德國聯邦政府（deutschland.de 編輯部）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 你会为了自己的国家而参战吗？
@@ -211,8 +201,6 @@
 最具说服力的反驳并非基于实用主义，而是基于道德：战争本身就是错误的，没有任何国家有权将人送上死路。这一观点值得尊重。但它却因一个关键的前提而站不住脚：即所有行为体都遵循相同的道德标准。这在经验上是不成立的。当其他国家都在进行防卫时，一个放弃防卫的国家，对其本应保护的人民而言，就是玩忽职守。此外，和平主义只能在已经实现安全的地方作为一种政治立场来表达，也就是在民主制度已经成功捍卫自身的地方。
 
 对方最强有力的论点是，德国的许多自由比其他地方给予得更慷慨——例如 言论自由 和行动自由。然而，一旦发生战争，这些权利将受到极大限制，只有战争结束后才会完全恢复。由此可以看出：这些自由对国家而言并非一种价值，并非像人们常说的那样是不可动摇的终极目的——国家是否给予这些自由，取决于它们对国家是否有用。
-
-> 原文出處：[你会为了自己的国家而参战吗？](https://www.deutschland.de/zh-hans/topic/zhengzhi/deguodeyiwubingyizhiliyubi)｜授權：版權屬德國聯邦政府（deutschland.de 編輯部）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -248,8 +236,6 @@
 
 仅仅一次飞往美国的航班，其排放量就是尼泊尔个人年度碳排放量的两倍。航空旅行使个人年度碳排放量远远超出了《巴黎协定》1.5 摄氏度目标的范围。这些数据让我感同身受，因为我深切关心地球和子孙后代的未来。这对我来说也清楚地表明，我们在政策层面必须建立一个针对环境损害的公平征税体系，因为“照旧”的做法将严重突破地球的承载极限。
 
-> 原文出處：[航空出行还合乎时代吗？](https://www.deutschland.de/zh-hans/topic/shenghuo/chuxingyuluyou/hangkongchuxing-dujia-liyubi)｜授權：版權屬德國聯邦政府（deutschland.de 編輯部）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 选择党禁令：支持与反对的理由分别是什么？
@@ -284,8 +270,6 @@
 
 只有 联邦宪法法院 才能宣布政党禁令。联邦议院、联邦参议院或联邦政府均可提出申请。仅有违宪立场不足以构成禁令的理由。该政党必须积极致力于破坏或推翻自由民主的基本秩序。此外，还必须有具体证据表明该政党有可能实现其违宪的目标。如果一个政党被禁止，它将被解散；组建替代组织同样被禁止。禁止政党的程序源于德国的历史经验，特别是魏玛共和国 (1919–1933) 的覆灭及其后纳粹主义时期的经历。纳粹分子利用民主工具——如言论自由和选举自由——从内部瓦解并废除了民主制度。 在联邦德国的历史上，联邦宪法法院曾两次宣布政党禁令：1952 年针对具有纳粹主义倾向的社会主义帝国党 (SRP)，1956 年针对斯大林主义的德国共产党 (KPD)。
 
-> 原文出處：[选择党禁令：支持与反对的理由分别是什么？](https://www.deutschland.de/zh-hans/topic/zhengzhi/xuanzedang-jinling-liyubi-jinlingchengxu)｜授權：版權屬德國聯邦政府（deutschland.de 編輯部）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 住房社会化：解决方案还是歧途？
@@ -318,8 +302,6 @@
 
 德国是一个租房者众多的国家——近 53% 的人口租房居住，这一比例在欧盟各国中居首。然而，尤其是在大城市，近年来租金大幅上涨，可负担的住房十分紧缺。因此，柏林早在 2021 年就举行了一次全民公投，多数人赞成征收大型住房企业。在 2026 年柏林州议会选举中，这一议题也扮演了重要角色。获得最多选票的左翼党主张推行社会化。
 
-> 原文出處：[住房社会化：解决方案还是歧途？](https://www.deutschland.de/zh-hans/topic/shenghuo/liyubi-zhufangshehuihua)｜授權：版權屬德國聯邦政府（deutschland.de 編輯部）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 统一了，致力于民主、和平与安全
@@ -346,8 +328,6 @@
 
 作为国际专业人才，我如何在德国找到工作？
 
-> 原文出處：[统一了，致力于民主、和平与安全](https://www.deutschland.de/zh-hans/topic/zhengzhi/tongyilezhiliyuminzhuhepingyuanquan)｜授權：版權屬德國聯邦政府（deutschland.de 編輯部）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 强大的知识所在地
@@ -369,8 +349,6 @@
 在国际学生眼里，德国已成为继美国和英国之后最受欢迎的留学国家。而德国学生向国外流动的比例也很高，达到30%。
 
 高校中国际员工的数量也在过去十年里上升了约三分之二，目前约占10%。许多德国高校致力于“出口”课程，按照德国模板在国际教育市场建设高校。从国际比较看，德国教育制度基本上能相当好地适应劳动力市场需求。德国有86%的成人拥有高中毕业会考证书或职业培训毕业证书，而经合组织的平均值仅为75%。
-
-> 原文出處：[强大的知识所在地](https://www.deutschland.de/zh-hans/topic/zhishi/jiaoyuyuxuexi/qiangdadezhishisuozaide)｜授權：版權屬德國聯邦政府（deutschland.de 編輯部）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -404,8 +382,6 @@
 
 德国人和法国近邻不同，至今无法主张自己曾革命性地介入了世界史进程，而随着 作为中东 欧大规模自由公民权运动一部分的和平革命爆发，德国人正好在法国人之后200年还是着力地将自己载入了欧洲革命史。可以说，这是走向西方的漫漫长路（海因 里希-奥古斯特温克勒）中决定性的一步，统一后的德国也因此放弃了走特殊道路的要求。
 
-> 原文出處：[柏林墙倒塌和两德统一](https://www.deutschland.de/zh-hans/topic/zhengzhi/deguoyuouzhou/bailinqiangdaotaheliangdetongyi)｜授權：版權屬德國聯邦政府（deutschland.de 編輯部）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 丰富的多样性
@@ -430,8 +406,6 @@
 
 过去几年社会经济的转变在 德国催生了新的社会风险状况，并使得社会按经济生活条件呈现出进一步的扇形分层。虽然2014年的失业人数为1991年来最低，仅为270万人，但同时德国却有六分之一的人面临贫困威胁，尤其是青年人和单身父母。而东部和西部之间的社会差异也继续存在。
 
-> 原文出處：[丰富的多样性](https://www.deutschland.de/zh-hans/topic/shenghuo/shehuiyurongru/fengfudeduoyangxing)｜授權：版權屬德國聯邦政府（deutschland.de 編輯部）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 充满活力的文化国度
@@ -451,8 +425,6 @@
 具有移民背景的年轻艺术家找到了新的表达形式，如在音乐方面，还有诗歌领域，对不同来源文化的接触与融合做出回应。
 
 在娱乐和高雅文化越来越模 糊的界限之间，地区性艺术与文化中心发展成新的德国文化活跃中心。它们共同形成了一个力场，在浓缩形式中映射德国镜像。 另外，伴随洪堡论坛的建造，在2019年之前在柏林中心重建的 宫殿里将形成一个文化灯塔 项目。其特点是向世界开放，并将促成国际的知识交流和文 化对 话。
-
-> 原文出處：[充满活力的文化国度](https://www.deutschland.de/zh-hans/topic/wenhua/yishuyujianzhu/chongmanhuolidewenhuaguodu)｜授權：版權屬德國聯邦政府（deutschland.de 編輯部）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -475,8 +447,6 @@
 专家认为，随着城市的复兴，增长与创新还将不断发展，因此预测到2030年大城市的人口数量还会大规模增长，从而给住房市场、市内交通和基础设施带来巨大影响。特别是18岁到24岁年龄段的人们体现出迁居城市的强烈愿望。德国在城市化方面符合全球趋势。而城市对游客也同样有着巨大的吸引力 -- 正是柏林有着一种特殊的磁力，不断刷新来客纪录。在欧洲，这个340万人口的大都市绝对过夜人数位居第三，仅次于伦敦和巴黎。
 
 不过，与对城市生活的向往并列的，还有对地域性的需求 -- 尤其是在食物方面。生态食品经济在德国的农业中占有稳固的地位，每年生态产品的销售额达 到76亿欧元。占农业企业8%的23500家生态农庄经营着6.3%的农业用地。保护生态产品的途 径包括认证（约7.04万种产品带有德国国家生态标识）、严格的消费者保护和全面的标识义务。2014年，讲德语的人口中有775万人自称素食者；90万人自称严格素食。但享受也绝对少不了。2015年德国有282家餐馆获得米其林指南中的至少一颗星，这个数字自2010年来已上升了25%。
-
-> 原文出處：[多彩之国](https://www.deutschland.de/zh-hans/topic/shenghuo/shenghuofangshiyumeishi/duocaizhiguo)｜授權：版權屬德國聯邦政府（deutschland.de 編輯部）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -506,8 +476,6 @@
 
 2014年，每个互联网用户每周有5.9天在线，他们每日在互联网上的时间大约为166分钟。一半人用移动设备上网。另外，互联网用户的整整一半是 私人社区会员。数字革命为公共领域带来了新的定义，社交媒体和博客空间是开放的对话社会的产物，在这个社会中，每个人都能参与话语，形成 舆论。互联网中 互动的集体平 台是否同时能形成未来数字新 闻业的基础，尚需拭目以待。例如，在德国，人们很好奇地跟踪2014年作为众筹项目启动的在 线杂志 《Krautreporter》（《众筹记者》）的发展。
 
-> 原文出處：[媒体的飞速变迁](https://www.deutschland.de/zh-hans/topic/wenhua/goutongyumeiti/meitidefeisubianqian)｜授權：版權屬德國聯邦政府（deutschland.de 編輯部）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 成功的改革
@@ -530,8 +498,6 @@
 
 但我们也面临着新的任务。与其他工业国家一样，人口结构的转变和由此导致的社会老龄化和萎缩是一个挑战。也是因为这个原因，德国希望简化移民程序，方便新移民融入。
 
-> 原文出處：[成功的改革](https://www.deutschland.de/zh-hans/topic/zhengzhi/deguoyuouzhou/chenggongdegaige)｜授權：版權屬德國聯邦政府（deutschland.de 編輯部）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 气候政策的先行者
@@ -551,8 +517,6 @@
 一个完好的环境，包括清洁的空气、干净的水域、多样的自然，是高质量生活的前提。1994年，环境保护作为德国国家目标写入了《基本法》。空气和水域质量方面的指标几年来已有显著改善。二氧化硫和氮氧化物等有害物质的排放已显著减少--引入火电厂的过滤装置和汽车尾气净化催化剂对此也功不可没。人均饮用水消耗的下降也很可观，从每日高于140升的峰值降到了约120升。
 
 德国奉行的战略是，在可持续经济的意义下，把经济发展与环境保护结合起来。这里的核心抓手，除了扩建可再生能源之外，还包括提高能源与资源利用效率以及智能地使用可再生原材料。这是一种一举两得的战略，一方面可为环境与气候减负，另一方面则可创造新的经营领域与工作岗位。
-
-> 原文出處：[气候政策的先行者](https://www.deutschland.de/zh-hans/topic/huanjing/deqiuyuqihou/qihouzhengcedexianxingzhe)｜授權：版權屬德國聯邦政府（deutschland.de 編輯部）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -581,8 +545,6 @@
 德国是继意大利之后全世界最大的时尚出口国；在国 内外有着一批成功的设计师：埃娃•格罗恩巴赫（Eva Gronbach）、沃尔夫冈•卓普，卡尔•拉格菲尔德，米夏 埃尔•米夏埃尔斯基（Michael Michalsky）、伯恩哈 德•威廉；慕尼黑国际体育用品及运动时装贸易博览会 （ ispo）和柏林“Bread & Butter”国际时装展都是世界 上占主导地位的博览会。
 
 在国际上成就非凡的德国建筑师事务所：阿尔伯特•施 佩尔及合伙人，冯•格康、玛格及合伙人；可持续建筑日 益风行，其重要的代表人物有：斯蒂芬•班尼士、克里斯 托弗•英根霍芬、维尔纳•索贝克
-
-> 原文出處：[向世界开放、现代，且生活方式多姿多彩](https://www.deutschland.de/zh-hans/topic/shenghuo/xiangshijiekaifangxiandaiqieshenghuofangshiduoziduocai)｜授權：版權屬德國聯邦政府（deutschland.de 編輯部）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -613,8 +575,6 @@ www.bundesregierung.de
 位于卡尔斯鲁厄的联邦宪法法院（BVerfG）监督《基本法》的遵守情况。它是行使宪法管辖权的最高机关，在政治上独立于所有其他宪法机关，并且只根据诉请开展工作。联邦宪法法院的决定是最终决定，对所有其他国家机关具有约束力。
 
 德国公民每四年选举一次他们在共和国最强大的宪法机关的代表：德国联邦议院讨论和决定法律，选举总理，监督政府工作，决定预算和联邦国防军海外行动。1999年起，议员们在柏林帝国议会大厦开会，这是德国首都最吸引游客的一个地方。
-
-> 原文出處：[德国国家](https://www.deutschland.de/zh-hans/topic/politik/deutschland-europa/staat)｜授權：版權屬德國聯邦政府（deutschland.de 編輯部）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -710,8 +670,6 @@ www.schleswig-holstein.de
 
 An error has occurred. Please try again later.
 
-> 原文出處：[德国联邦州](https://www.deutschland.de/zh-hans/topic/politik/deutschland-europa/laender)｜授權：版權屬德國聯邦政府（deutschland.de 編輯部）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 创新，且拥有“德国制造”的强势品牌
@@ -732,8 +690,6 @@ An error has occurred. Please try again later.
 
 德国拥有高度发达和动态增长的基础设施，拥有大约 42000公里长的铁路网和230000公里长的公路网。德国 拥有世界上最现代化的电话通信网之一
 
-> 原文出處：[创新，且拥有“德国制造”的强势品牌](https://www.deutschland.de/zh-hans/topic/jingji/chuangxinqieyongyoudeguozhizaodeqiangshipinpai)｜授權：版權屬德國聯邦政府（deutschland.de 編輯部）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 高技能、网络化，研究与教育强势
@@ -751,8 +707,6 @@ An error has occurred. Please try again later.
 在欧洲国家之中，德国在专利申报方面排名第一。由此，德国与日本和美国一起同属世界上三大最 具创新力的国家。
 
 1948年以来，有17项诺贝尔奖颁发给了马克斯-普朗克协 会的科学家。此外，国际知名的机构有：应用研究领域的 弗朗霍夫协会、科研领域广泛的莱布尼茨协会以及拥有 18家国际领先的大型研究机构的亥姆霍兹联合会。
-
-> 原文出處：[高技能、网络化，研究与教育强势](https://www.deutschland.de/zh-hans/topic/zhishi/gaojinengwangluohuayanjiuyujiaoyuqiangshi)｜授權：版權屬德國聯邦政府（deutschland.de 編輯部）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -778,8 +732,6 @@ An error has occurred. Please try again later.
 
 双元制：除了公法性（资金来自收费）广播电视机构（ 德国电视一台、德国电视二台）之外，还有私营（资金来自广告）广播电视台。德国电视二台是欧洲最大的电视台，德国的对外广播电台是“德国之声”（“德国之声”电视，“德国之声”广播，“德国之声”网站）
 
-> 原文出處：[艺术和现代媒体既传统又富有创造力](https://www.deutschland.de/zh-hans/topic/wenhua/yishuhexiandaimeitijichuantongyoufuyouchuangzaoli)｜授權：版權屬德國聯邦政府（deutschland.de 編輯部）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 致力于环境，拥有远大目标
@@ -799,8 +751,6 @@ An error has occurred. Please try again later.
 随着 中国和美国 ， 从 风力发电 是世界上 最大的能源 生产国，仅次于 超过35,000 兆瓦的 德国
 
 随着 装机量超过 30,000 峰容量 （ 兆瓦 ） 德国是 欧洲的 1 号 ，提前 意大利和西班牙
-
-> 原文出處：[致力于环境，拥有远大目标](https://www.deutschland.de/zh-hans/topic/huanjing/zhiliyuhuanjingyongyouyuandamubiao)｜授權：版權屬德國聯邦政府（deutschland.de 編輯部）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -826,8 +776,6 @@ An error has occurred. Please try again later.
 
 70年代是外部和平的10年，但德国国内的政治却并不平静：以安德烈亚斯·巴德尔、古德龙·恩斯林和乌里克·迈恩霍夫为首的红军派（RAF）要用袭击和绑架来动摇国家、经济和社会。1977年，恐怖行动达到高潮，最终以首要恐怖分子在狱中自尽而告终。
 
-> 原文出處：[德国庆祝](https://www.deutschland.de/zh-hans/topic/zhengzhi/deguoyuouzhou/deguoqingzhu)｜授權：版權屬德國聯邦政府（deutschland.de 編輯部）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 世界自然遗产 : 北海浅滩
@@ -851,8 +799,6 @@ Piwik is not available or is blocked. Please check your adblocker settings.
 地鳖虫、灰海豹、贻贝和海藻：在约 1 万平方公里的区域内，约有 1 万种动植物和微生物生存于此，它们适应不断变化的地貌，其中一些生物只有在这里才能找到。每年也有 1000 到 1200 万只候鸟在瓦登海停留，它们从南非飞往西伯利亚北部甚至加拿大，途中在滩涂上觅食。海底隐藏着瓦登海的独特宝藏：在一立方米的水、淤泥和沙子中，可以发现多达 10 万只微小动物——它们往往伪装得很好，乍一看根本认不出来。
 
 黑色的淤泥、咸湿的空气、白色的沙丘沙，还有五颜六色的沙滩椅：瓦登海不仅是一个生态宝库，也是一个受欢迎的度假胜地。这个新的世界自然遗产还包括五个北弗里斯兰群岛和七个东弗里斯兰群岛，为游客带来了很多乐趣。宣传口号是“感受瓦登”：每年，数以百万计的游客来到 450 公里长的海岸线上度假，或几小时，或几天，或几周。许多人喜欢在退潮时卷起裤腿在滩涂上漫步，感受脚底的沙粒或淤泥。还有人喜欢乘坐马车和游船。沿着海岸和岛屿，众多信息中心和国家公园内的自然小径可让人们深入了解瓦登海的迷人世界。将旅游与自然保护相结合的教育工作，让人们更加了解这片独特的海滨生命绿洲。
-
-> 原文出處：[世界自然遗产 : 北海浅滩](https://www.deutschland.de/zh-hans/topic/shenghuo/chuxingyuluyou/shijieziranyichan-beihaiqiantan)｜授權：版權屬德國聯邦政府（deutschland.de 編輯部）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -878,8 +824,6 @@ www.interkulturellewoche.de
 
 © www.deutschland.de
 
-> 原文出處：[针对移民子女的启动资助](https://www.deutschland.de/zh-hans/topic/shenghuo/shehuiyurongru/zhenduiyiminzinudeqidongzizhu)｜授權：版權屬德國聯邦政府（deutschland.de 編輯部）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 行善于社会
@@ -901,8 +845,6 @@ www.deutscher-engagementpreis.de
 www.engagiert-in-deutschland.de
 
 © www.deutschland.de
-
-> 原文出處：[行善于社会](https://www.deutschland.de/zh-hans/topic/shenghuo/shehuiyurongru/xingshanyushehui)｜授權：版權屬德國聯邦政府（deutschland.de 編輯部）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -926,8 +868,6 @@ www.bmu.de/allgemein/aktuell/160.php
 
 © www.deutschland.de
 
-> 原文出處：[虚拟发电厂](https://www.deutschland.de/zh-hans/topic/jingji/chuangxinyujishu/xunifadianchang)｜授權：版權屬德國聯邦政府（deutschland.de 編輯部）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 德国的双轨制教育体系
@@ -942,8 +882,6 @@ Dieses YouTube-Video kann in einem neuen Tab abgespielt werden
 
 我们使用 YouTube 嵌入内容，可能会收集有关您的活动数据。请核对详细内容并接受服务，以查看这些内容。
 
-> 原文出處：[德国的双轨制教育体系](https://www.deutschland.de/zh-hans/topic/zhishi/jiaoyuyuxuexi/deguodeshuangguizhijiaoyutixi)｜授權：版權屬德國聯邦政府（deutschland.de 編輯部）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 德国能源转型与欧洲邻国之间的关系
@@ -957,8 +895,6 @@ Dieses YouTube-Video kann in einem neuen Tab abgespielt werden
 Dieses YouTube-Video kann in einem neuen Tab abgespielt werden
 
 我们使用 YouTube 嵌入内容，可能会收集有关您的活动数据。请核对详细内容并接受服务，以查看这些内容。
-
-> 原文出處：[德国能源转型与欧洲邻国之间的关系](https://www.deutschland.de/zh-hans/topic/huanjing/nengyuanzhuanxiang/deguonengyuanzhuanxingyuouzhoulinguozhijiandeguanxi)｜授權：版權屬德國聯邦政府（deutschland.de 編輯部）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -980,8 +916,6 @@ www.sachsenimports.com
 
 © www.deutschland.de
 
-> 原文出處：[营造圣诞浪漫气氛的纪念品](https://www.deutschland.de/zh-hans/topic/shenghuo/chuxingyuluyou/yingzaoshengdanlangmanqifendejinianpin)｜授權：版權屬德國聯邦政府（deutschland.de 編輯部）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### “发现 DE”：访问德累斯顿
@@ -1001,8 +935,6 @@ www.sachsenimports.com
 同样著名的是德累斯顿的明星建筑，它们中有一些直到最近几年才被重建：圣母教堂、茨温格宫、布吕尔平台和申培尔歌剧院。若只是流连于重建的巴洛克式的德累斯顿，那便错过了这座城市的其他方面。例如新城内区，这里有巴洛克式的民宅，是这座城市最美的街区之一；还有新城外区，它是欧洲最大的、相连成片的帝国建立初年的历史城区之一。在这里，可以小憩一下，喝“一小碗荷森”（萨克森人这么叫“一杯咖啡”），想一想到底是冬天还是夏天去德累斯顿。
 
 © www.deutschland.de
-
-> 原文出處：[“发现 DE”：访问德累斯顿](https://www.deutschland.de/zh-hans/topic/shenghuo/chuxingyuluyou/faxian-defangwendeleisidun)｜授權：版權屬德國聯邦政府（deutschland.de 編輯部）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1028,8 +960,6 @@ www.land-der-ideen.de
 
 © www.deutschland.de
 
-> 原文出處：[出自德国的好创意：波比车](https://www.deutschland.de/zh-hans/topic/shenghuo/shenghuofangshiyumeishi/chuzideguodehaochuangyibobiche)｜授權：版權屬德國聯邦政府（deutschland.de 編輯部）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 德意志数字图书馆上线
@@ -1052,8 +982,6 @@ www.deutsche-digitale-bibliothek.de
 
 © www.deutschland.de
 
-> 原文出處：[德意志数字图书馆上线](https://www.deutschland.de/zh-hans/topic/wenhua/goutongyumeiti/deyizhishuzitushuguanshangxian)｜授權：版權屬德國聯邦政府（deutschland.de 編輯部）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 畅销书《咕噜牛》背后的画家
@@ -1073,8 +1001,6 @@ www.deutsche-digitale-bibliothek.de
 但并没有太多人认识咕噜牛背后的这位友善、谦逊的艺术家。他出生在汉堡，谈话中乡音始终未改，虽然大学毕业后他已经在英国呆了30年。他现年55岁，和家人一起生活在伦敦，已经出版了大量作品。
 
 © www.deutschland.de
-
-> 原文出處：[畅销书《咕噜牛》背后的画家](https://www.deutschland.de/zh-hans/topic/shenghuo/shehuiyurongru/changxiaoshuguluniubeihoudehuajia)｜授權：版權屬德國聯邦政府（deutschland.de 編輯部）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1096,8 +1022,6 @@ www.deutsche-digitale-bibliothek.de
 
 © www.deutschland.de
 
-> 原文出處：[“Entdecke DE”: 山在呼唤](https://www.deutschland.de/zh-hans/topic/shenghuo/chuxingyuluyou/entdecke-de-shanzaihuhuan)｜授權：版權屬德國聯邦政府（deutschland.de 編輯部）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 德国人怎么吃？
@@ -1117,8 +1041,6 @@ www.deutsche-digitale-bibliothek.de
 国际绿色周， 2013年1月18日至27日，柏林
 
 © www.deutschland.de
-
-> 原文出處：[德国人怎么吃？](https://www.deutschland.de/zh-hans/topic/shenghuo/shenghuofangshiyumeishi/deguorenzenmechi)｜授權：版權屬德國聯邦政府（deutschland.de 編輯部）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1146,8 +1068,6 @@ www.zentrum-juedische-studien.de
 
 © www.deutschland.de
 
-> 原文出處：[犹太人生活在德国](https://www.deutschland.de/zh-hans/topic/shenghuo/shehuiyurongru/youtairenshenghuozaideguo)｜授權：版權屬德國聯邦政府（deutschland.de 編輯部）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 7.5厘米的游戏乐趣
@@ -1167,8 +1087,6 @@ www.zentrum-juedische-studien.de
 www.spielwarenmesse.de
 
 © www.deutschland.de
-
-> 原文出處：[7.5厘米的游戏乐趣](https://www.deutschland.de/zh-hans/topic/jingji/pinpaiyushichang/75limideyouxilequ)｜授權：版權屬德國聯邦政府（deutschland.de 編輯部）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1190,8 +1108,6 @@ www.berlinale.de/en/im_fokus/videostreaming
 
 © www.deutschland.de
 
-> 原文出處：[驭熊人](https://www.deutschland.de/zh-hans/topic/wenhua/goutongyumeiti/yuxiongren)｜授權：版權屬德國聯邦政府（deutschland.de 編輯部）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 小相机，大影响
@@ -1209,8 +1125,6 @@ www.berlinale.de/en/im_fokus/videostreaming
 有关莱卡的这一切，摄影爱好者很快也可以亲身体验：公司新建的总部日前在黑森州的韦茨拉尔落成，其中的体验世界可以让参观者洞悉这家传统企业的历史。
 
 © www.deutschland.de
-
-> 原文出處：[小相机，大影响](https://www.deutschland.de/zh-hans/topic/jingji/chuangxinyujishu/xiaoxiangjidayingxiang)｜授權：版權屬德國聯邦政府（deutschland.de 編輯部）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1232,8 +1146,6 @@ www.bayreuther-festspiele.de
 
 © www.deutschland.de
 
-> 原文出處：[“Entdecke .de”：拜罗伊特神话](https://www.deutschland.de/zh-hans/topic/shenghuo/chuxingyuluyou/entdecke-debailuoyiteshenhua)｜授權：版權屬德國聯邦政府（deutschland.de 編輯部）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 嗅觉艺术
@@ -1253,8 +1165,6 @@ Sissel Tolaas抓住了斯德哥尔摩、伦敦、开普敦、墨西哥城和柏�
 Sissel Tolaas自视为某种气味大使。她认为人们应当更有意识地去嗅。“我们生活的世界经过了除臭、消毒和掩饰，这是为了保护我们，同时却也使我们远离了许多重要的信息。”
 
 © www.deutschland.de
-
-> 原文出處：[嗅觉艺术](https://www.deutschland.de/zh-hans/topic/shenghuo/shenghuofangshiyumeishi/xiujueyishu)｜授權：版權屬德國聯邦政府（deutschland.de 編輯部）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1280,8 +1190,6 @@ www.mehrgenerationenhaeuser.de
 
 © www.deutschland.de
 
-> 原文出處：[多代之家让年轻人和老人走到一起](https://www.deutschland.de/zh-hans/topic/shenghuo/shehuiyurongru/duodaizhijiarangnianqingrenhelaorenzoudaoyiqi)｜授權：版權屬德國聯邦政府（deutschland.de 編輯部）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 密集电力推动能源转向
@@ -1301,8 +1209,6 @@ www.mehrgenerationenhaeuser.de
 联邦政府对此类项目提供支持，2013年起在《可再生能源法》框架内推出一种旨在将风电更好纳入电力市场中的“远程可控奖金”
 
 © www.deutschland.de
-
-> 原文出處：[密集电力推动能源转向](https://www.deutschland.de/zh-hans/topic/jingji/chuangxinyujishu/mijidianlituidongnengyuanzhuanxiang)｜授權：版權屬德國聯邦政府（deutschland.de 編輯部）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1326,8 +1232,6 @@ www.bergwaldprojekt.de
 
 © www.deutschland.de
 
-> 原文出處：[软旅游方兴未艾](https://www.deutschland.de/zh-hans/topic/shenghuo/chuxingyuluyou/ruanluyoufangxingweiai)｜授權：版權屬德國聯邦政府（deutschland.de 編輯部）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 亚洲国际旅游交易会
@@ -1350,8 +1254,6 @@ www.bergwaldprojekt.de
 
 © www.deutschland.de
 
-> 原文出處：[亚洲国际旅游交易会](https://www.deutschland.de/zh-hans/topic/shenghuo/chuxingyuluyou/yazhouguojiluyoujiaoyihui)｜授權：版權屬德國聯邦政府（deutschland.de 編輯部）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 留学德国
@@ -1363,5 +1265,3 @@ www.bergwaldprojekt.de
 Dieses YouTube-Video kann in einem neuen Tab abgespielt werden
 
 我们使用 YouTube 嵌入内容，可能会收集有关您的活动数据。请核对详细内容并接受服务，以查看这些内容。
-
-> 原文出處：[留学德国](https://www.deutschland.de/zh-hans/topic/zhishi/jiaoyuyuxuexi/liuxuedeguo)｜授權：版權屬德國聯邦政府（deutschland.de 編輯部）所有｜自動轉載整理，如有出入以原文為準

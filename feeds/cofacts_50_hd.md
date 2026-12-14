@@ -1,3 +1,89 @@
+### 【myfone網路門市｜訂單安全核對通知】
+
+*2026-12-14 11:18｜Cofacts 真的假的（社群查核資料）*
+
+【myfone網路門市｜訂單安全核對通知】
+
+親愛的顧客您好：
+
+系統偵測到您於今日建立了一筆高金額新訂單。為保障您的消費權益並避免誤操作導致扣款，請協助核對以下訂單明細：
+
+訂購時間：2026-12-14
+
+商品名稱：(Apple) iPhone Duo 512G 星光白(5G) x1
+
+訂單金額：NT$ 81,900
+
+付款方式： 網路刷卡 (Mastercard 金融卡／信用卡)
+
+配送方式： 宅配
+
+宅配地址：台北市北投區中央北路一段52號
+
+【後續處理說明】
+
+確認購買： 若此筆訂單為您的訂單需求，請直接忽略本通知，我們將依約為您安排出貨。
+
+專人將立即為您協助處理。
+
+官方 LINE 客服 ID：@078iblud
+
+myfone網路門市 敬上
+
+
+---
+### 快檢查你家冰箱！台灣超市5款無糖豆漿紅黑榜大公開！第一名竟是護血管神物🟢這3款暗藏傷腎危機❌再亂喝血管直接報廢https://youtu.be/cmiFeB0-…
+
+*2026-12-14 11:05｜Cofacts 真的假的（社群查核資料）*
+
+快檢查你家冰箱！台灣超市5款無糖豆漿紅黑榜大公開！第一名竟是護血管神物🟢這3款暗藏傷腎危機❌再亂喝血管直接報廢https://youtu.be/cmiFeB0-kbo?si=XByQ_BYHz9cyaAl2
+
+
+---
+### 【Apple ID 安全通知】
+
+*2026-12-14 10:55｜Cofacts 真的假的（社群查核資料）*
+
+【Apple ID 安全通知】
+
+系統偵測到疑似未經授權的購買嘗試，交易已遭攔截。
+
+■ 訂單詳情
+
+- 項目：Nintendo eShop 禮物卡 3000 元（30 張）
+
+- 金額：NT$ 90,000
+
+- 日期：2026/12/14
+
+- 狀態：等待付款
+
+■ 異常原因
+
+- 消費模式不符
+
+- 登入裝置異常
+
+■ 處理要求
+
+- 目的：避免帳號 ID 安全問題及遭鎖定
+
+- 期限：2026/12/14 23:59 前
+
+- 動作：聯絡 Apple 支援中心
+
+■ 注意事項
+
+- 本人操作：請勿手動嘗試付款，系統將自動從綁定信用卡／簽帳金融卡扣款並寄出禮物卡。
+
+- 非本人授權：代表 Apple ID 帳密可能已外洩，請立即聯絡 Apple 支援中心 Line。
+
+支援中心 Line ID：@432hmihz
+
+https://line.me/ti/p/~@432hmihz
+
+
+---
 ### 【金榜函授 EasyLearn｜系統訂單通知】
 
 *2026-12-14 10:37｜Cofacts 真的假的（社群查核資料）*
@@ -35,8 +121,6 @@
 官方 LINE 客服ID：@911qucud
 
 金榜函授 EasyLearn 系統通知
-
-> 原文出處：[【金榜函授 EasyLearn｜系統訂單通知】](https://cofacts.tw/article/2687aafu4ilek)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -80,8 +164,6 @@
 
 【 達摩本草】敬上
 
-> 原文出處：[【達摩本草｜訂單下單核對通知】](https://cofacts.tw/article/3r66t73y6f4sp)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### ，🟢【WhatsApp 安全中心】尊敬的用戶您好，請點選以上按鈕【取得安全碼】完成身分驗證，防止帳號因未及時處理而自動凍結。感謝您的體諒與支持！ © 2026 …
@@ -89,8 +171,6 @@
 *2026-12-14 09:58｜Cofacts 真的假的（社群查核資料）*
 
 ，🟢【WhatsApp 安全中心】尊敬的用戶您好，請點選以上按鈕【取得安全碼】完成身分驗證，防止帳號因未及時處理而自動凍結。感謝您的體諒與支持！ © 2026 WhatsApp官方安全驗證流程。 𝐖𝐡𝐚𝐭𝐬𝐀𝐩𝐩 版權所有
-
-> 原文出處：[，🟢【WhatsApp 安全中心】尊敬的用戶您好，請點選以上按鈕【取得安全碼】完成身分驗證，防止帳號因未及時處理而自動凍結。感謝您的體諒與支持！ © 2026 …](https://cofacts.tw/article/1aoglpzpba20e)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -100,8 +180,6 @@
 
 https://www.lemaiapp.com/m/oswWASoQ4CbIKmRVJdIC2RpUgGR2
 
-> 原文出處：[https://www.lemaiapp.com/m/oswWASoQ4CbIKmRVJdIC2RpUgGR2](https://cofacts.tw/article/rp3vv0wosbc2)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### https://www.facebook.com/share/v/1A1LgrRDBq/?mibextid=wwXIfr
@@ -109,8 +187,6 @@ https://www.lemaiapp.com/m/oswWASoQ4CbIKmRVJdIC2RpUgGR2
 *2026-12-14 09:37｜Cofacts 真的假的（社群查核資料）*
 
 https://www.facebook.com/share/v/1A1LgrRDBq/?mibextid=wwXIfr
-
-> 原文出處：[https://www.facebook.com/share/v/1A1LgrRDBq/?mibextid=wwXIfr](https://cofacts.tw/article/gfjhok834hp0)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -130,8 +206,6 @@ https://www.facebook.com/share/v/1A1LgrRDBq/?mibextid=wwXIfr
 
 • 門市地址 :
 
-> 原文出處：[【此內容僅用於商品寄出使用】](https://cofacts.tw/article/3k9srdcy9q1vr)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 我已經收到您參與本次體驗活動的資料，體驗過程中產生的費用，廠商都會幫您吸收，免付任何費用！
@@ -146,8 +220,6 @@ https://www.facebook.com/share/v/1A1LgrRDBq/?mibextid=wwXIfr
 
 若您"同意"收到商品後反饋心得，請填寫以下寄貨資料！謝謝👇
 
-> 原文出處：[我已經收到您參與本次體驗活動的資料，體驗過程中產生的費用，廠商都會幫您吸收，免付任何費用！](https://cofacts.tw/article/1iqrdfyldb6de)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 來源：聯合新聞網
@@ -160,8 +232,6 @@ https://www.facebook.com/share/v/1A1LgrRDBq/?mibextid=wwXIfr
 
 https://search.app/3rr5JcbRKHT1uosx8
 
-> 原文出處：[來源：聯合新聞網](https://cofacts.tw/article/1bpykd8sejdg7)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### https://www.threads.com/share/_vdKIDeh0
@@ -170,8 +240,6 @@ https://search.app/3rr5JcbRKHT1uosx8
 
 https://www.threads.com/share/_vdKIDeh0
 
-> 原文出處：[https://www.threads.com/share/_vdKIDeh0](https://cofacts.tw/article/3lvsurq8a9fxv)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 電話是-0277571494也是詐騙對嗎
@@ -179,8 +247,6 @@ https://www.threads.com/share/_vdKIDeh0
 *2026-12-14 09:30｜Cofacts 真的假的（社群查核資料）*
 
 電話是-0277571494也是詐騙對嗎
-
-> 原文出處：[電話是-0277571494也是詐騙對嗎](https://cofacts.tw/article/13xyyly92ucjb)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -192,8 +258,6 @@ https://www.threads.com/share/_vdKIDeh0
 
 這是詐騙嗎
 
-> 原文出處：[現代紫微斗數」線上體驗課通常是由「科技紫微網」創辦人張盛舒推出的約 1.5 小時線上入門課，主打把傳統紫微斗數簡化為「12 宮＋14 主星」模型，用來認識自己與…](https://cofacts.tw/article/rnl2wrjoave3)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### https://www.facebook.com/share/v/1CsSE28XBb/
@@ -201,8 +265,6 @@ https://www.threads.com/share/_vdKIDeh0
 *2026-12-14 09:18｜Cofacts 真的假的（社群查核資料）*
 
 https://www.facebook.com/share/v/1CsSE28XBb/
-
-> 原文出處：[https://www.facebook.com/share/v/1CsSE28XBb/](https://cofacts.tw/article/3ot8zcyrnzq4i)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -212,8 +274,6 @@ https://www.facebook.com/share/v/1CsSE28XBb/
 
 我帶來的 徒子徒孫
 
-> 原文出處：[我帶來的 徒子徒孫](https://cofacts.tw/article/2DnYc6IBEY7yIwhpxqdW)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### https://www.tkww.hk/a/202506/05/AP684120ace4b0fbda9a202e95.html
@@ -221,8 +281,6 @@ https://www.facebook.com/share/v/1CsSE28XBb/
 *2026-12-14 09:18｜Cofacts 真的假的（社群查核資料）*
 
 https://www.tkww.hk/a/202506/05/AP684120ace4b0fbda9a202e95.html
-
-> 原文出處：[https://www.tkww.hk/a/202506/05/AP684120ace4b0fbda9a202e95.html](https://cofacts.tw/article/1uzaz6xln6ohg)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -290,8 +348,6 @@ service@mjib.gov.tw
 
 更健康的生活環境
 
-> 原文出處：[親愛的臺灣鄉親](https://cofacts.tw/article/zTnXc6IBEY7yIwhpMKee)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### https://www.threads.com/share/_1e7nekEg
@@ -300,8 +356,6 @@ service@mjib.gov.tw
 
 https://www.threads.com/share/_1e7nekEg
 
-> 原文出處：[https://www.threads.com/share/_1e7nekEg](https://cofacts.tw/article/lc3vvitzgzse)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### https://boba.app/tw?utm_source=meta&utm_medium=cpc&utm_campaign=th_jp_tw_2026112…
@@ -309,8 +363,6 @@ https://www.threads.com/share/_1e7nekEg
 *2026-12-14 09:12｜Cofacts 真的假的（社群查核資料）*
 
 https://boba.app/tw?utm_source=meta&utm_medium=cpc&utm_campaign=th_jp_tw_20261128&utm_content=tw_mascot7_line_20261201&utm_term=tw_ios&fbclid=IwdGRzaAWK0bZleHRuA2FlbQEwAHBkb2YFYWRpZAGrNu_Y6ePRc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfVdJdDCsHt2WJ3hhWpuWoyBjHQ6DRkE7CRvKisVS2AOFa-ki_Lyg-SqRjlc4_aem_36t5u0QYp_kYwWLY7lvU_Q&utm_id=120250187248630625
-
-> 原文出處：[https://boba.app/tw?utm_source=meta&utm_medium=cpc&utm_campaign=th_jp_tw_2026112…](https://cofacts.tw/article/1cimu3fgqlt28)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -333,8 +385,6 @@ https://boba.app/tw?utm_source=meta&utm_medium=cpc&utm_campaign=th_jp_tw_2026112
 一句話：錢從哪裡來，就讓銀行把它送回哪裡去，不要自己轉。
 
 存起來，轉給家裡最好心、最怕麻煩別人的那個人。追蹤我，每天拆一個詐騙手法。
-
-> 原文出處：[帳戶突然多了一筆陌生人匯進來的錢，接著有人傳訊息：「不好意思我轉錯了，可以幫我轉回來嗎？」多數人第一個反應是趕快轉回去，覺得這樣才厚道。順序錯了，先做這四件事](https://cofacts.tw/article/35ay6gndq0k1l)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -370,8 +420,6 @@ https://boba.app/tw?utm_source=meta&utm_medium=cpc&utm_campaign=th_jp_tw_2026112
 
 (示意圖／AI生成，僅作為新聞說明輔助使用)
 
-> 原文出處：[一年區區 500 美元的報酬，換你家屋頂變成對岸飛彈跟無人機的精準定位點！這位收錢的屋主示範了什麼叫貪小便宜惹大禍，全台竟然已經有 47 個據點悄悄架設完成，這…](https://cofacts.tw/article/rp0hdr9umml4)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### https://www.taichung.gov.tw/8868/8872/9962/3424083
@@ -379,8 +427,6 @@ https://boba.app/tw?utm_source=meta&utm_medium=cpc&utm_campaign=th_jp_tw_2026112
 *2026-12-14 08:22｜Cofacts 真的假的（社群查核資料）*
 
 https://www.taichung.gov.tw/8868/8872/9962/3424083
-
-> 原文出處：[https://www.taichung.gov.tw/8868/8872/9962/3424083](https://cofacts.tw/article/cbnp604h2339)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -390,8 +436,6 @@ https://www.taichung.gov.tw/8868/8872/9962/3424083
 
 先和你自我介紹一下，我住新北，77年次，自己開了一個小服裝設計工作室，有一個9歲的女兒，丈夫是車禍去世了....前些年因為這事情把自己封閉了起來，現在一切慢慢好起來，想多認識些朋友，當然有遇到聊得來的話會選擇往伴侶方向去發展
 
-> 原文出處：[先和你自我介紹一下，我住新北，77年次，自己開了一個小服裝設計工作室，有一個9歲的女兒，丈夫是車禍去世了....前些年因為這事情把自己封閉了起來，現在一切慢慢好…](https://cofacts.tw/article/h3apjuedxisf)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### https://www.facebook.com/share/v/1Fc3hFxXee/?mibextid=wwXIfr
@@ -399,8 +443,6 @@ https://www.taichung.gov.tw/8868/8872/9962/3424083
 *2026-12-14 08:06｜Cofacts 真的假的（社群查核資料）*
 
 https://www.facebook.com/share/v/1Fc3hFxXee/?mibextid=wwXIfr
-
-> 原文出處：[https://www.facebook.com/share/v/1Fc3hFxXee/?mibextid=wwXIfr](https://cofacts.tw/article/3n9jg8xu9nbu6)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -445,8 +487,6 @@ tranbinhduy0801@gma...》
 我好不你全顔黃早
 
 123
-
-> 原文出處：[3:40](https://cofacts.tw/article/QjmSc6IBEY7yIwhpXqd2)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -504,66 +544,6 @@ iMessage
 
 123
 
-> 原文出處：[3:41](https://cofacts.tw/article/PzmSc6IBEY7yIwhpWaez)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### 3:41
-
-*2026-12-14 08:01｜Cofacts 真的假的（社群查核資料）*
-
-3:41
-
-消費
-
-本次登入所用
-
-陌生
-
-裝置,並非你惯田的
-
-83
-
-您未及時 tranbinhduy0801@gma... 》
-
-的卡片完成扣款,帳戶亦可能面
-
-臨凍結,請於期限內與蝦皮支援
-
-中心客服聯繫。
-
-截止時間:2026/12/14 23:59前
-
-請依您的實際情形因應:
-
-若這筆是您本人消費,不需另外
-
-操作,系統會依流程正常出貨。
-
-若此筆交易不是您本人授權,代
-
-表帳號可能已經被盜用,請立刻
-
-聯絡蝦皮支援中心申請止付、攔
-
-截訂單,並盡快更改密碼、檢查
-
-綁定的付款卡。
-
-蝦皮支援官方客服LINE
-
-ID:@677iwjjj
-
-+
-
-Message
-
-我好不你全顔黃早⊗
-
-123
-
-> 原文出處：[3:41](https://cofacts.tw/article/PjmSc6IBEY7yIwhpWadz)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### https://youtube.com/shorts/dBJ0T3Q0u0o?si=IQHUZADHnfha1Eyf
@@ -572,8 +552,6 @@ Message
 
 https://youtube.com/shorts/dBJ0T3Q0u0o?si=IQHUZADHnfha1Eyf
 
-> 原文出處：[https://youtube.com/shorts/dBJ0T3Q0u0o?si=IQHUZADHnfha1Eyf](https://cofacts.tw/article/2vw0fkglc6wcm)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### OMG. 是真的還是AI？
@@ -581,8 +559,6 @@ https://youtube.com/shorts/dBJ0T3Q0u0o?si=IQHUZADHnfha1Eyf
 *2026-12-14 07:29｜Cofacts 真的假的（社群查核資料）*
 
 OMG. 是真的還是AI？
-
-> 原文出處：[OMG. 是真的還是AI？](https://cofacts.tw/article/ymzanietmdv8)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -654,76 +630,6 @@ iMessage
 
 55
 
-> 原文出處：[137](https://cofacts.tw/article/3Dlmc6IBEY7yIwhpMabE)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### 137
-
-*2026-12-14 07:13｜Cofacts 真的假的（社群查核資料）*
-
-137
-
-3:11
-
-+234 706 775 2495 >
-
-2026/12/14,已有一筆訂單送出並
-
-完成授權:
-
-品項:蝦皮購物卡 NT$3,000,共
-
-30張,合計 NT$90,000
-
-現況:已授權,待出貨
-
-系統將此筆交易標記為異常的原因
-
-有兩點:第一,此筆高額消費與
-
-您過去的消費模式有明顯落差;第
-
-二,本次登入所用設備為陌生裝
-
-置,並非您慣用的手機。倘若您
-
-未及時處理,款項將自您綁定的卡
-
-片完成扣款,帳戶亦可能面臨凍
-
-結,請於期限內與蝦皮支援中心客
-
-服聯繫。
-
-截止時間:2026/12/14 23:59 前
-
-請依您的實際情形因應:
-
-若這筆是您本人消費,不需另外操
-
-作,系統會依流程正常出貨。
-
-若此筆交易不是您本人授權,代表
-
-帳號可能已經被盜用,請立刻聯絡
-
-蝦皮支援中心申請止付、攔截訂
-
-單,並盡快更改密碼、檢查綁定的
-
-付款卡。
-
-蝦皮支援官方客服 LINE
-
-ID:@942nckhc
-
-+ iMessage
-
-55
-
-> 原文出處：[137](https://cofacts.tw/article/2jlmc6IBEY7yIwhpKqZe)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 親愛的臺灣鄉親，不知道你們家附近鄰近有沒有裝這種裝置，大小大概15公分左右，
@@ -762,8 +668,6 @@ ID:@942nckhc
 
 • 線上陳情系統：至 NCC 官網（http://www.ncc.gov.tw）
 
-> 原文出處：[親愛的臺灣鄉親，不知道你們家附近鄰近有沒有裝這種裝置，大小大概15公分左右，](https://cofacts.tw/article/2xi45kwjtujz6)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 【Apple 扣款通知】
@@ -780,8 +684,6 @@ ID:@942nckhc
 
 處理期限：12/14 23:59 Apple 官方客服 LINE：@040ufils
 
-> 原文出處：[【Apple 扣款通知】](https://cofacts.tw/article/2vhas34ly1w5k)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### https://www.facebook.com/share/r/1AEKgTYP21/
@@ -790,8 +692,6 @@ ID:@942nckhc
 
 https://www.facebook.com/share/r/1AEKgTYP21/
 
-> 原文出處：[https://www.facebook.com/share/r/1AEKgTYP21/](https://cofacts.tw/article/3cy3x5fbw888w)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 焦點
@@ -799,8 +699,6 @@ https://www.facebook.com/share/r/1AEKgTYP21/
 *2026-12-14 05:09｜Cofacts 真的假的（社群查核資料）*
 
 焦點
-
-> 原文出處：[焦點](https://cofacts.tw/article/GDn0cqIBEY7yIwhpfqY5)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -822,8 +720,6 @@ https://www.facebook.com/share/r/1AEKgTYP21/
 
 屋頂恐成共軍導航基地
 
-> 原文出處：[•請注意你家大樓屋頂](https://cofacts.tw/article/1ruzr2eoj6zsg)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 2027年4月移工可以申請永居的有10萬，以後台灣不知東南亞那一個國家佔有，移工家屬以後也可以依親，只要外籍移工家人生重病都來台灣，台灣人的資源最後都被稀釋，所…
@@ -831,8 +727,6 @@ https://www.facebook.com/share/r/1AEKgTYP21/
 *2026-12-14 05:05｜Cofacts 真的假的（社群查核資料）*
 
 2027年4月移工可以申請永居的有10萬，以後台灣不知東南亞那一個國家佔有，移工家屬以後也可以依親，只要外籍移工家人生重病都來台灣，台灣人的資源最後都被稀釋，所以永居是那個人通過的？
-
-> 原文出處：[2027年4月移工可以申請永居的有10萬，以後台灣不知東南亞那一個國家佔有，移工家屬以後也可以依親，只要外籍移工家人生重病都來台灣，台灣人的資源最後都被稀釋，所…](https://cofacts.tw/article/2upwkn097rpki)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -842,8 +736,6 @@ https://www.facebook.com/share/r/1AEKgTYP21/
 
 https://www.facebook.com/share/v/192RMLjzES/
 
-> 原文出處：[https://www.facebook.com/share/v/192RMLjzES/](https://cofacts.tw/article/2697xy94lfclj)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### https://www.nippon.com/hk/behind/l00130/
@@ -851,8 +743,6 @@ https://www.facebook.com/share/v/192RMLjzES/
 *2026-12-14 03:43｜Cofacts 真的假的（社群查核資料）*
 
 https://www.nippon.com/hk/behind/l00130/
-
-> 原文出處：[https://www.nippon.com/hk/behind/l00130/](https://cofacts.tw/article/2l2yjl2gedwda)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -862,8 +752,6 @@ https://www.nippon.com/hk/behind/l00130/
 
 https://www.facebook.com/share/r/1Ce3C4CCvn/?mibextid=wwXIfr
 
-> 原文出處：[https://www.facebook.com/share/r/1Ce3C4CCvn/?mibextid=wwXIfr](https://cofacts.tw/article/1e5xnco2xain9)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### https://www.threads.com/@310mnzuo
@@ -872,8 +760,6 @@ https://www.facebook.com/share/r/1Ce3C4CCvn/?mibextid=wwXIfr
 
 https://www.threads.com/@310mnzuo
 
-> 原文出處：[https://www.threads.com/@310mnzuo](https://cofacts.tw/article/ys9l6i1ikm2f)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### https://www.facebook.com/share/v/152kQbuVR6r/
@@ -881,8 +767,6 @@ https://www.threads.com/@310mnzuo
 *2026-12-14 02:40｜Cofacts 真的假的（社群查核資料）*
 
 https://www.facebook.com/share/v/152kQbuVR6r/
-
-> 原文出處：[https://www.facebook.com/share/v/152kQbuVR6r/](https://cofacts.tw/article/2si4sxrhd0lc7)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -914,8 +798,6 @@ https://www.facebook.com/share/v/152kQbuVR6r/
 
 3. 高燒持續不退（例如逾 72 小時），或退燒後又突然惡化、咳出血痰。
 
-> 原文出處：[轉PO 網友A流文章](https://cofacts.tw/article/1ey2u2exhk3mu)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### https://punch-kun.netlify.app/
@@ -924,8 +806,6 @@ https://www.facebook.com/share/v/152kQbuVR6r/
 
 https://punch-kun.netlify.app/
 
-> 原文出處：[https://punch-kun.netlify.app/](https://cofacts.tw/article/qkaz09d32aqz)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### https://share.gemini.google/8mQLiB8HjyDG
@@ -933,8 +813,6 @@ https://punch-kun.netlify.app/
 *2026-12-14 02:12｜Cofacts 真的假的（社群查核資料）*
 
 https://share.gemini.google/8mQLiB8HjyDG
-
-> 原文出處：[https://share.gemini.google/8mQLiB8HjyDG](https://cofacts.tw/article/1sgnaoyl2bc59)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -953,8 +831,6 @@ https://share.gemini.google/8mQLiB8HjyDG
 及台灣之芹菜。
 
 小心食用保平安。
-
-> 原文出處：[早安！台灣快成毒島了！毒品泛濫，販及吸毒者有罪。](https://cofacts.tw/article/1sfv4mx3with9)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1025,8 +901,6 @@ https://line.me/ti/p/
 + iMessage
 
 级
-
-> 原文出處：[若](https://cofacts.tw/article/kjk7cqIBEY7yIwhpQKQY)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1120,8 +994,6 @@ https://youtube.com/shorts/3_V-4a73kbU?is=BWoWE4LeGr5M-7N3
 
 「你再揑孩子的腳，信不信我揙你呀！」
 
-> 原文出處：[中國工程師有多牛？這三座摩天大樓太瘋狂了……。](https://cofacts.tw/article/poei7hdkdpc0)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### https://youtube.com/shorts/rbciJOdXqaU?si=CAbS2BEPyCShOQn0
@@ -1129,8 +1001,6 @@ https://youtube.com/shorts/3_V-4a73kbU?is=BWoWE4LeGr5M-7N3
 *2026-12-14 01:39｜Cofacts 真的假的（社群查核資料）*
 
 https://youtube.com/shorts/rbciJOdXqaU?si=CAbS2BEPyCShOQn0
-
-> 原文出處：[https://youtube.com/shorts/rbciJOdXqaU?si=CAbS2BEPyCShOQn0](https://cofacts.tw/article/1lszvy1iftkjo)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1162,8 +1032,6 @@ https://youtube.com/shorts/rbciJOdXqaU?si=CAbS2BEPyCShOQn0
 
 https://youtu.be/e8pkMLgvd6w?si=CWIdi7cQY_mx_C6J
 
-> 原文出處：[中國崛起全靠 “國運”？](https://cofacts.tw/article/5iuf27t6932u)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### https://tw.yahoo.com/autos/%E5%9C%8B%E9%81%93%E5%85%A7%E5%81%B4%E5%BE%8C%E6%96%B…
@@ -1171,15 +1039,3 @@ https://youtu.be/e8pkMLgvd6w?si=CWIdi7cQY_mx_C6J
 *2026-12-14 00:28｜Cofacts 真的假的（社群查核資料）*
 
 https://tw.yahoo.com/autos/%E5%9C%8B%E9%81%93%E5%85%A7%E5%81%B4%E5%BE%8C%E6%96%B9%E8%BB%8A%E6%AF%94%E8%BC%83%E5%BF%AB%E8%A6%81%E7%A6%AE%E8%AE%93-%E9%AB%98%E5%85%AC%E5%B1%80-%E5%89%8D%E8%BB%8A%E4%B8%8D%E7%94%A8%E8%AE%93-%E6%9B%B4%E4%B8%8D%E8%83%BD%E8%B6%85%E9%80%9F-082304286.html?link_source=ta_first_comment&taid=6b1b4b23a4464a0001f12275&utm_campaign=trueanthem&utm_content=autos&utm_medium=social&utm_source=facebook&fbclid=IwZnRzaAWMDEBleHRuA2FlbQIxMQBwZG9mBWZkaWQWUUCOYZhwPhxX7k-WvCV8GZvCsozdeHNydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR_QvmxRtDhS9i4Opi7iooPEku0MEnNbRTOU2MG0oVSy9Qfwcx3jDz1Ptgq93A_aem_fBIO76XnqyqTjgp-aG7Vhw
-
-> 原文出處：[https://tw.yahoo.com/autos/%E5%9C%8B%E9%81%93%E5%85%A7%E5%81%B4%E5%BE%8C%E6%96%B…](https://cofacts.tw/article/2tf3j1dp2hccb)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### https://youtube.com/shorts/c50ZPOkVHQE?si=HwSr9vcTpXC1SMbq
-
-*2026-12-14 00:05｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/c50ZPOkVHQE?si=HwSr9vcTpXC1SMbq
-
-> 原文出處：[https://youtube.com/shorts/c50ZPOkVHQE?si=HwSr9vcTpXC1SMbq](https://cofacts.tw/article/3f5de0hys3mjv)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準

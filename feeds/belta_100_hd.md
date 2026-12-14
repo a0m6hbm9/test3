@@ -1,3 +1,335 @@
+### 白俄罗斯愿向库尔斯克州供应客运、市政和农业机械
+
+*2026-12-14 14:33*
+
+Monday, 14 December 2026
+
+白俄罗斯愿向库尔斯克州供应客运、市政和农业机械
+
+白俄罗斯在欧亚经济联盟国家中粮食自给率最高
+
+"对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标
+
+国家高级官员将在"我们的孩子"行动期间访问150多家机构
+
+库尔斯克州州长提议白俄罗斯解决扩大贸易额的雄心任务
+
+白俄罗斯驻埃及侨民代表："我们想为祖国福祉发挥自身潜力"
+
+欧亚经济委员会部长：白俄罗斯是欧亚经济联盟合作链建设的真正推动者
+
+白俄罗斯核电站二号机组开始计划性预防维修
+
+卢卡申科提议助力库尔斯克州推进区域气化工程
+
+第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成
+
+我们会一直支持、鼎力相助：卢卡申科谈及与库尔斯克州的合作发展
+
+推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用
+
+白俄罗斯在独联体框架下推出新倡议：常驻代表委员会明斯克会议总结 2026 年工作成果
+
+内务部长解读1996 年护法体系为何濒临承压极限
+
+科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展
+
+宪法法院院长解读全白人民代表大会遴选机制的独特之处
+
+谢尔盖延科：全白人民代表大会是重要平台，每位代表都能为国家发展贡献力量
+
+战略多元化：政治学家谈卢卡申科访问远弧国家的意义
+
+白俄罗斯对海湾国家有何吸引力？政治学家观点
+
+沃尔福维奇：欧盟国家军事化不利于恢复睦邻对话
+
+白俄罗斯计划到2040年恢复多达30%的受损泥炭地和沼泽
+
+"白俄罗斯林业造纸工业"康采恩：林业产品平均70%用于出口
+
+"白俄罗斯能源"公司介绍电力工作者如何在恶劣天气下消除事故断电
+
+波洛茨克举办塔里奇业余电影公开竞赛：谁捧走了大奖？
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797246382_50081_big.jpg&q=75"></div>
+
+白通社明斯克12月14日电 白通社报道。白俄罗斯愿充分保障库尔斯克州对客运、市政、农业、应急救援和消防机械的供应。白俄罗斯副总理亚历山大·捷列霍夫在与俄罗斯库尔斯克州州长亚历山大·欣施泰因会晤时作出上述表示。
+
+亚历山大·捷列霍夫表示："库尔斯克州是白俄罗斯最重要的贸易经济伙伴。在我们互动中，特别关注的对象无疑是我分管的建筑领域以及住房和公共事业问题。我们愿继续根据库尔斯克地区的需求建设住房、基础设施和社会设施。我们真诚珍视该地区领导层和居民的高度信任。我们愿继续积极参与落实你们的规划。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FNPET8831_rezultat.jpg&q=75"></div>
+
+同时，不仅项目设计和建筑组织的服务会有需求，白俄罗斯工业产品也会有需求。副总理指出："包括货运机械、专用电梯设备、电气设备。实际上，就是建设住房及任何其他设施所使用的全部产品品类。"
+
+生产协作方面也形成了良好基础。具体而言，正在研究企业间的联合项目，从库尔斯克"电气机组"公司在明斯克发动机厂发动机基础上制造船舶装置，到"格罗德诺氮肥"与"联盟纺织-ST"公司合作开发新型帘线织物。
+
+农工综合体也是同样有前景的方向。亚历山大·捷列霍夫指出："库尔斯克州仍是白俄罗斯的油菜籽关键供应方。此外，2026年白俄罗斯大幅增加了库尔斯克葵花籽油和猪肉的进口量。反过来，白俄罗斯生产商愿满足库尔斯克农民对化肥、杀虫剂和除草剂，以及种子、兽药、饲料、畜牧用预混料等诸多产品的需求。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET8711_rezultat.jpg&q=75"></div>
+
+副总理补充说："发展住房和公共事业基础设施是另一个双方有巨大共同利益的领域。我们明确表示愿意讨论并让白俄罗斯专业组织参与库尔斯克州气化规划的实施以及排水和供水设施建设项目。我们积累了不错的项目储备，也应用了不错的技术，包括白俄罗斯自己培育的技术。"
+
+除经济和贸易外，会晤还讨论了人文方面。亚历山大·捷列霍夫补充说："教育领域互动积极发展。在青年军事爱国主义教育方面，正在实施联合研究项目，这最终有助于巩固双方关系的基础。借此机会我想说，白俄罗斯向所有库尔斯克人敞开大门。因为白俄罗斯是一个拥有有趣历史、丰富传统和美丽自然的国家。白俄罗斯被称为城堡之国，因此邀请你们参观白俄罗斯境内的历史遗迹。"
+
+库尔斯克州州长则指出，与白俄罗斯的互动在各个方向都在发展。具体而言，俄罗斯该地区的儿童在白俄罗斯疗养院休养和治疗。贸易经济合作和扩大贸易额也是关注重点。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET8923_rezultat.jpg&q=75"></div>
+
+据州长介绍，来到白俄罗斯的有该地区政府代表以及大型商界代表团，包括工业和农业最大企业的负责人。其中既有已经与白俄罗斯积极互动并希望扩大合作的企业，也有刚刚迈出第一步的企业。
+
+亚历山大·欣施泰因宣布："我们所谈的一切，我们都准备立即与所有官员、商界代表共同落实，他们将继续执行双方之间的协议和约定。顺便说一句，今天已经与维捷布斯克州、戈梅利州、格罗德诺州、莫吉廖夫州和明斯克签署了协议。访问期间计划与布列斯特州签署协议。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FNPET8533_1_rezultat.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797244570_50080_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797244297_50079_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797242896_50077_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797239344_50074_medium.jpg&q=75"></div>
+
+白俄罗斯与乌兹别克斯坦准备发展航空和公路货运合作
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797246879_50069_small.jpg&q=75"></div>
+
+noindex /noindex /noindex
+
+卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
+
+卢卡申科祝贺加迪・艾森科特被批准为以色列总理
+
+捷尔捷利：俄罗斯与乌克兰计划下周在白俄罗斯境内进行大规模交换
+
+白俄罗斯青年柔道选手在埃及比赛中夺得 12 枚奖牌
+
+卢卡申科总结大型外访成果：“此行收获百倍于投入”
+
+“强领袖为盾护民族，独路径作鉴启西方”西方学界重估白俄罗斯模式与卢卡申科角色
+
+卢卡申科称印度是南亚关键利益方向，最高层访问正在筹备
+
+
+---
+### 白俄罗斯在欧亚经济联盟国家中粮食自给率最高
+
+*2026-12-14 14:18*
+
+Monday, 14 December 2026
+
+白俄罗斯在欧亚经济联盟国家中粮食自给率最高
+
+"对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标
+
+国家高级官员将在"我们的孩子"行动期间访问150多家机构
+
+库尔斯克州州长提议白俄罗斯解决扩大贸易额的雄心任务
+
+白俄罗斯驻埃及侨民代表："我们想为祖国福祉发挥自身潜力"
+
+欧亚经济委员会部长：白俄罗斯是欧亚经济联盟合作链建设的真正推动者
+
+白俄罗斯核电站二号机组开始计划性预防维修
+
+卢卡申科提议助力库尔斯克州推进区域气化工程
+
+第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成
+
+我们会一直支持、鼎力相助：卢卡申科谈及与库尔斯克州的合作发展
+
+推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用
+
+白俄罗斯在独联体框架下推出新倡议：常驻代表委员会明斯克会议总结 2026 年工作成果
+
+内务部长解读1996 年护法体系为何濒临承压极限
+
+科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展
+
+宪法法院院长解读全白人民代表大会遴选机制的独特之处
+
+谢尔盖延科：全白人民代表大会是重要平台，每位代表都能为国家发展贡献力量
+
+战略多元化：政治学家谈卢卡申科访问远弧国家的意义
+
+白俄罗斯对海湾国家有何吸引力？政治学家观点
+
+沃尔福维奇：欧盟国家军事化不利于恢复睦邻对话
+
+白俄罗斯计划到2040年恢复多达30%的受损泥炭地和沼泽
+
+"白俄罗斯林业造纸工业"康采恩：林业产品平均70%用于出口
+
+"白俄罗斯能源"公司介绍电力工作者如何在恶劣天气下消除事故断电
+
+波洛茨克举办塔里奇业余电影公开竞赛：谁捧走了大奖？
+
+"我们不各回各的'民族小院'"：斯皮岑谈1991年别洛韦日协议如何被呈现
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797244570_50080_big.jpg&q=75"></div>
+
+戈阿尔·巴尔谢吉扬指出，欧亚经济联盟内部的一定专业分工已经自然形成。她表示："具体而言，白俄罗斯传统上在乳制品行业、蔬菜种植和油菜籽种植方面领先。亚美尼亚以水果和浆果产品著称，哈萨克斯坦以粮食、豆类、油料作物和畜牧业见长。吉尔吉斯斯坦重点发展蔬菜、水果和瓜类作物。俄罗斯是粮食、油料和蔬菜及其他多种农产品最大的生产国。至于严格行政划分角色，一方只生产牛奶，另一方只生产禽肉，我认为这不合适，我们对此不予讨论。"
+
+白通社莫斯科12月14日电 白通社报道。白俄罗斯在欧亚经济联盟国家中粮食自给率最高。欧亚经济委员会工业和农工综合体委员（部长）戈阿尔·巴尔谢吉扬在关于欧亚经济联盟国家工业和农工综合体合作的电视连线中作出上述表示。
+
+据欧亚经济委员会部长介绍，目前欧亚经济联盟粮食自给率总体为93%，2026年这一指标应提高到93.7%。她表示："粮食自给率最高的是白俄罗斯，为91.5%，俄罗斯为91.2%。哈萨克斯坦为87%，吉尔吉斯斯坦为77.2%，亚美尼亚为68.3%。同时，通过积极的相互贸易，联盟国家有效互补。"
+
+今年1至8月，欧亚经济联盟农业产值增长2%，达到980亿美元。欧亚经济委员会部长强调："其中，白俄罗斯、俄罗斯和哈萨克斯坦增速领先。"
+
+欧亚经济联盟在粮食、糖、植物油、肉类方面完全依靠自身生产满足内部需求，牛奶、牛肉、土豆和蔬菜也几乎100%自给。对进口水果的依赖正在减少。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797244297_50079_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797242896_50077_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797239344_50074_medium.jpg&q=75"></div>
+
+白俄罗斯与乌兹别克斯坦准备发展航空和公路货运合作
+
+联盟交通：白俄罗斯与俄罗斯如何发展地铁和铁路运输领域协作
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797246879_50069_small.jpg&q=75"></div>
+
+noindex /noindex /noindex
+
+卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
+
+卢卡申科祝贺加迪・艾森科特被批准为以色列总理
+
+捷尔捷利：俄罗斯与乌克兰计划下周在白俄罗斯境内进行大规模交换
+
+白俄罗斯青年柔道选手在埃及比赛中夺得 12 枚奖牌
+
+卢卡申科总结大型外访成果：“此行收获百倍于投入”
+
+“强领袖为盾护民族，独路径作鉴启西方”西方学界重估白俄罗斯模式与卢卡申科角色
+
+卢卡申科称印度是南亚关键利益方向，最高层访问正在筹备
+
+白俄罗斯拟增加中白工业园“巨石”开发公司法定基金
+
+
+---
+### "对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标
+
+*2026-12-14 14:05*
+
+Monday, 14 December 2026
+
+"对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标
+
+国家高级官员将在"我们的孩子"行动期间访问150多家机构
+
+库尔斯克州州长提议白俄罗斯解决扩大贸易额的雄心任务
+
+白俄罗斯驻埃及侨民代表："我们想为祖国福祉发挥自身潜力"
+
+欧亚经济委员会部长：白俄罗斯是欧亚经济联盟合作链建设的真正推动者
+
+白俄罗斯核电站二号机组开始计划性预防维修
+
+卢卡申科提议助力库尔斯克州推进区域气化工程
+
+第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成
+
+我们会一直支持、鼎力相助：卢卡申科谈及与库尔斯克州的合作发展
+
+推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用
+
+白俄罗斯在独联体框架下推出新倡议：常驻代表委员会明斯克会议总结 2026 年工作成果
+
+内务部长解读1996 年护法体系为何濒临承压极限
+
+科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展
+
+宪法法院院长解读全白人民代表大会遴选机制的独特之处
+
+谢尔盖延科：全白人民代表大会是重要平台，每位代表都能为国家发展贡献力量
+
+战略多元化：政治学家谈卢卡申科访问远弧国家的意义
+
+白俄罗斯对海湾国家有何吸引力？政治学家观点
+
+沃尔福维奇：欧盟国家军事化不利于恢复睦邻对话
+
+白俄罗斯计划到2040年恢复多达30%的受损泥炭地和沼泽
+
+"白俄罗斯林业造纸工业"康采恩：林业产品平均70%用于出口
+
+"白俄罗斯能源"公司介绍电力工作者如何在恶劣天气下消除事故断电
+
+波洛茨克举办塔里奇业余电影公开竞赛：谁捧走了大奖？
+
+"我们不各回各的'民族小院'"：斯皮岑谈1991年别洛韦日协议如何被呈现
+
+"家庭是最好的教育学校"："布列斯特英雄要塞"纪念综合体主任谈爱国主义
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797244297_50079_big.jpg&q=75"></div>
+
+白通社明斯克12月14日电 白通社报道。白俄罗斯与俄罗斯库尔斯克州贸易额进一步增长具备充分理由。俄罗斯该地区州长亚历山大·欣施泰因在与白俄罗斯总统会晤后向记者作出上述表示。
+
+州长表示："我们的贸易额已达到6亿美元。过去四年这一数字增长了好几倍。因此我在总统会晤中（白通社注：在总统会晤中）谈到了前景，作为一个目标，它虽然雄心勃勃，但重要的是为自己设定并为之努力。需要朝着这一指标推进，我们有一切理由这样做。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FGOR_9625-kopija_result.jpg&q=75"></div>
+
+他指出，目前白俄罗斯与库尔斯克州在工业协作和农业方面正积极发展互动。库尔斯克州许多商界代表来到白俄罗斯，讨论进一步合作前景。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FGOR_1270-kopija_result-1.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FMGUK2158_result-1.jpg&q=75"></div>
+
+据亚历山大·欣施泰因介绍，有优先方向，其中之一是建筑领域。他补充说："我们将非常高兴白方扩大在库尔斯克州的参与。我们即将实施恢复被毁边境地区的大规模计划。但除此之外，今天已经有一些设施，我们很高兴在那里看到白俄罗斯朋友和伙伴。"
+
+例如，他提议白方考虑参与在库尔斯克建设新木偶剧院大楼的项目。建设用地已经选定，设计阶段即将开始。这位俄罗斯地区领导人表示："如果白俄罗斯兄弟参与这个项目，那对所有库尔斯克居民来说确实将非常具有标志性和纪念意义。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FGOR_3128_result-1.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FGOR_3268_result-1-2.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FMGUK3063-kopija_result.jpg&q=75"></div>
+
+该州已通过气化规划，合作伙伴也看到这一领域有很大的合作潜力。
+
+亚历山大·欣施泰因对白方不仅口头、而且实际行动上的帮助和支持表示感谢。他表示："总体而言，没有任何一个活动方向是我们封闭的。相反，我们极其希望扩大合作，欢迎白俄罗斯投资者前来。从这个意义上说，活动空间非常广阔，因为自去年起库尔斯克州全境被赋予自由经济区地位。"
+
+除了落实共同经济潜力，亚历山大·欣施泰因还认为，扩大与白俄罗斯在文化、体育、人文合作以及维护共同历史记忆方面的联系具有巨大前景。
+
+关于文化领域，州长提议考虑在库尔斯克州奥博扬市为白俄罗斯人民诗人雅库布·科拉斯设立纪念碑，他曾在那里任教数年。明年将是这位诗人诞辰145周年。亚历山大·欣施泰因不排除这可以是明斯克独立大街上所立纪念碑的缩小版。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797242896_50077_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797239344_50074_medium.jpg&q=75"></div>
+
+白俄罗斯与乌兹别克斯坦准备发展航空和公路货运合作
+
+联盟交通：白俄罗斯与俄罗斯如何发展地铁和铁路运输领域协作
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796994299_49997_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797236790_50069_small.jpg&q=75"></div>
+
+面向 2030 年的战略：第七届全白俄罗斯人民大会第二次会议代表为五年期确定了哪些优先事项
+
+noindex /noindex /noindex
+
+卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
+
+卢卡申科祝贺加迪・艾森科特被批准为以色列总理
+
+捷尔捷利：俄罗斯与乌克兰计划下周在白俄罗斯境内进行大规模交换
+
+白俄罗斯青年柔道选手在埃及比赛中夺得 12 枚奖牌
+
+卢卡申科总结大型外访成果：“此行收获百倍于投入”
+
+“强领袖为盾护民族，独路径作鉴启西方”西方学界重估白俄罗斯模式与卢卡申科角色
+
+卢卡申科称印度是南亚关键利益方向，最高层访问正在筹备
+
+白俄罗斯拟增加中白工业园“巨石”开发公司法定基金
+
+
+---
 ### 国家高级官员将在"我们的孩子"行动期间访问150多家机构
 
 *2026-12-14 13:52*
@@ -64,13 +396,9 @@ Monday, 14 December 2026
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797238875_50073_medium.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797237877_50072_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797237493_50071_medium.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797237877_50072_medium.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797236223_50068_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797234514_50065_medium.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797236790_50069_small.jpg&q=75"></div>
 
@@ -93,8 +421,6 @@ noindex /noindex /noindex
 卢卡申科称印度是南亚关键利益方向，最高层访问正在筹备
 
 白俄罗斯拟增加中白工业园“巨石”开发公司法定基金
-
-> 原文出處：[国家高级官员将在"我们的孩子"行动期间访问150多家机构](https://chn.belta.by/society/view/150-50078-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -178,11 +504,7 @@ Monday, 14 December 2026
 
 这位俄罗斯地区领导人总结说："我希望这次以州长身份的首次访问（白通社注：以州长身份）能在各个方向取得重大成果。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797239344_50074_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797185394_50054_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797012817_50010_medium.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797239344_50074_medium.jpg&q=75"></div>
 
 白俄罗斯与乌兹别克斯坦准备发展航空和公路货运合作
 
@@ -215,8 +537,6 @@ noindex /noindex /noindex
 卢卡申科称印度是南亚关键利益方向，最高层访问正在筹备
 
 白俄罗斯拟增加中白工业园“巨石”开发公司法定基金
-
-> 原文出處：[库尔斯克州州长提议白俄罗斯解决扩大贸易额的雄心任务](https://chn.belta.by/economics/view/-50077-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -274,7 +594,7 @@ Monday, 14 December 2026
 
 滑雪运动员托鲁巴罗娃在哈萨克斯坦东欧杯分站赛夺得两枚铜牌
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797241908_50076_big.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797241908_50076_big.jpg&q=75"></div>
 
 白通社明斯克12月14日电 白通社报道。议员们在一读中通过了《关于批准修改2023年6月16日白俄罗斯共和国政府与越南社会主义共和国政府教育合作协议的议定书》法案。
 
@@ -286,13 +606,11 @@ Monday, 14 December 2026
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797238875_50073_medium.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797237877_50072_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797237493_50071_medium.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797237877_50072_medium.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797236223_50068_medium.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797234514_50065_medium.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797234549_50064_medium.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797236790_50069_small.jpg&q=75"></div>
 
@@ -315,122 +633,6 @@ noindex /noindex /noindex
 卢卡申科称印度是南亚关键利益方向，最高层访问正在筹备
 
 白俄罗斯拟增加中白工业园“巨石”开发公司法定基金
-
-> 原文出處：[议员批准与越南教育合作协议议定书](https://chn.belta.by/society/view/-50076-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 白俄罗斯驻埃及侨民代表："我们想为祖国福祉发挥自身潜力"
-
-*2026-12-14 13:09*
-
-Monday, 14 December 2026
-
-白俄罗斯驻埃及侨民代表："我们想为祖国福祉发挥自身潜力"
-
-欧亚经济委员会部长：白俄罗斯是欧亚经济联盟合作链建设的真正推动者
-
-白俄罗斯核电站二号机组开始计划性预防维修
-
-卢卡申科提议助力库尔斯克州推进区域气化工程
-
-第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成
-
-我们会一直支持、鼎力相助：卢卡申科谈及与库尔斯克州的合作发展
-
-推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用
-
-白俄罗斯在独联体框架下推出新倡议：常驻代表委员会明斯克会议总结 2026 年工作成果
-
-内务部长解读1996 年护法体系为何濒临承压极限
-
-科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展
-
-宪法法院院长解读全白人民代表大会遴选机制的独特之处
-
-谢尔盖延科：全白人民代表大会是重要平台，每位代表都能为国家发展贡献力量
-
-战略多元化：政治学家谈卢卡申科访问远弧国家的意义
-
-白俄罗斯对海湾国家有何吸引力？政治学家观点
-
-沃尔福维奇：欧盟国家军事化不利于恢复睦邻对话
-
-白俄罗斯计划到2040年恢复多达30%的受损泥炭地和沼泽
-
-"白俄罗斯林业造纸工业"康采恩：林业产品平均70%用于出口
-
-"白俄罗斯能源"公司介绍电力工作者如何在恶劣天气下消除事故断电
-
-波洛茨克举办塔里奇业余电影公开竞赛：谁捧走了大奖？
-
-"我们不各回各的'民族小院'"：斯皮岑谈1991年别洛韦日协议如何被呈现
-
-"家庭是最好的教育学校"："布列斯特英雄要塞"纪念综合体主任谈爱国主义
-
-莫斯科国际关系学院教授：西方政客如今积极谈论核武器扩散而非裁军
-
-总统视察与特别嘱托：布列斯特要塞“边境岛”如何向游客敞开大门
-
-滑雪运动员托鲁巴罗娃在哈萨克斯坦东欧杯分站赛夺得两枚铜牌
-
-历史学家：乌克兰国家体制的建立始于全面违反法律
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797240520_50075_big.jpg&q=75"></div>
-
-白通社明斯克12月14日电 白通社报道。外交部下属海外白俄罗斯人事务协商委员会的会议有助于交流经验，以便更有效地为祖国工作。正在参加该委员会第11次会议的埃及白俄罗斯侨民组织"塔拉卡"负责人奥克萨娜·哈利莫年科在与记者交谈时指出了这一点。
-
-奥克萨娜·哈利莫年科强调："我已经第二次参加委员会会议。能成为这类活动的一部分非常愉快。委员会有助于海外白俄罗斯人交流经验，使我们的活动更加有效。"
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FYRZR0811_1_result.jpg&q=75"></div>
-
-她介绍说，自己在国外生活了20多年，明白白俄罗斯侨民群体积累了大量专业知识、人脉和经验。这位侨民代表指出："希望为我们的祖国发挥这一潜力。例如，我参与各种交易，也就是说，潜力不仅限于文化方面。"
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FYRZR0711_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FYRZR1175_result.jpg&q=75"></div>
-
-白俄罗斯外交部下属海外白俄罗斯人事务协商委员会第11次会议正在明斯克举行，外交部长马克西姆·雷任科夫参加。该委员会是一个合议机构，与会者协调加强国家与海外白俄罗斯人之间伙伴关系的联合步骤。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797235616_50067_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797230593_50062_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797188281_50058_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797188654_50056_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796988513_49982_medium.jpg&q=75"></div>
-
-雷任科夫：白俄总统访印筹备工作推进中，双方正探寻合作新思路
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796982650_49976_medium.jpg&q=75"></div>
-
-谢尔盖延科：白俄罗斯对古巴的支持“始终如一、从未改变”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797236790_50069_small.jpg&q=75"></div>
-
-面向 2030 年的战略：第七届全白俄罗斯人民大会第二次会议代表为五年期确定了哪些优先事项
-
-noindex /noindex /noindex
-
-卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
-
-卢卡申科祝贺加迪・艾森科特被批准为以色列总理
-
-捷尔捷利：俄罗斯与乌克兰计划下周在白俄罗斯境内进行大规模交换
-
-白俄罗斯青年柔道选手在埃及比赛中夺得 12 枚奖牌
-
-卢卡申科总结大型外访成果：“此行收获百倍于投入”
-
-“强领袖为盾护民族，独路径作鉴启西方”西方学界重估白俄罗斯模式与卢卡申科角色
-
-卢卡申科称印度是南亚关键利益方向，最高层访问正在筹备
-
-白俄罗斯拟增加中白工业园“巨石”开发公司法定基金
-
-> 原文出處：[白俄罗斯驻埃及侨民代表："我们想为祖国福祉发挥自身潜力"](https://chn.belta.by/politics/view/-50075-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -500,10 +702,6 @@ Monday, 14 December 2026
 
 戈阿尔·巴尔谢吉扬强调："白俄罗斯的经验受到欢迎。白方的贡献为一体化设定了高速度，为新倡议奠定了基础。这一经验对于机械制造等系统重要性行业的新倡议尤为宝贵，白俄罗斯在这些行业中真正发挥着实际合作链推动者的作用。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797185394_50054_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797012817_50010_medium.jpg&q=75"></div>
-
 白俄罗斯与乌兹别克斯坦准备发展航空和公路货运合作
 
 联盟交通：白俄罗斯与俄罗斯如何发展地铁和铁路运输领域协作
@@ -541,8 +739,6 @@ noindex /noindex /noindex
 白俄罗斯拟增加中白工业园“巨石”开发公司法定基金
 
 卢卡申科主持专题会议，讨论扩大外汇合同信息查询权限
-
-> 原文出處：[欧亚经济委员会部长：白俄罗斯是欧亚经济联盟合作链建设的真正推动者](https://chn.belta.by/economics/view/-50074-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -620,15 +816,13 @@ Monday, 14 December 2026
 
 指出，通过新规范将加强国家法律基础。具体而言，这些规范规定调整提交金融业务材料特殊表格的期限；取消特别监管金融业务的登记；使身份识别门槛金额与金融行动特别工作组建议保持一致。此外，还明确了对受益所有人信息的要求，受益所有人是指最终拥有例如公司并或控制公司的自然人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797237877_50072_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797237493_50071_medium.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797237877_50072_medium.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797236223_50068_medium.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797234514_50065_medium.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797234549_50064_medium.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797230827_50063_medium.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797230827_50063_medium.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797236790_50069_small.jpg&q=75"></div>
 
@@ -653,8 +847,6 @@ noindex /noindex /noindex
 白俄罗斯拟增加中白工业园“巨石”开发公司法定基金
 
 卢卡申科主持专题会议，讨论扩大外汇合同信息查询权限
-
-> 原文出處：[防止犯罪所得合法化问题法案一读通过](https://chn.belta.by/society/view/-50073-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -724,15 +916,13 @@ Monday, 14 December 2026
 
 进行计划性预防维修旨在确保核电站安全可靠运行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797237493_50071_medium.jpg&q=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797236223_50068_medium.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797234514_50065_medium.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797234549_50064_medium.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797230827_50063_medium.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797230827_50063_medium.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797229961_50061_medium.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797229961_50061_medium.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797236790_50069_small.jpg&q=75"></div>
 
@@ -758,15 +948,21 @@ noindex /noindex /noindex
 
 卢卡申科主持专题会议，讨论扩大外汇合同信息查询权限
 
-> 原文出處：[白俄罗斯核电站二号机组开始计划性预防维修](https://chn.belta.by/society/view/-50072-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 卢卡申科提议助力库尔斯克州推进区域气化工程
 
-*2026-12-14 11:42｜更新：2026-12-14 12:54*
+*2026-12-14 11:42｜更新：2026-12-14 14:13*
 
 Monday, 14 December 2026
+
+"对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标
+
+国家高级官员将在"我们的孩子"行动期间访问150多家机构
+
+库尔斯克州州长提议白俄罗斯解决扩大贸易额的雄心任务
+
+白俄罗斯驻埃及侨民代表："我们想为祖国福祉发挥自身潜力"
 
 欧亚经济委员会部长：白俄罗斯是欧亚经济联盟合作链建设的真正推动者
 
@@ -807,16 +1003,6 @@ Monday, 14 December 2026
 "我们不各回各的'民族小院'"：斯皮岑谈1991年别洛韦日协议如何被呈现
 
 "家庭是最好的教育学校"："布列斯特英雄要塞"纪念综合体主任谈爱国主义
-
-莫斯科国际关系学院教授：西方政客如今积极谈论核武器扩散而非裁军
-
-总统视察与特别嘱托：布列斯特要塞“边境岛”如何向游客敞开大门
-
-滑雪运动员托鲁巴罗娃在哈萨克斯坦东欧杯分站赛夺得两枚铜牌
-
-历史学家：乌克兰国家体制的建立始于全面违反法律
-
-自由式滑雪运动员皮利片科和杰鲁戈在欧洲杯芬兰站获奖
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797242098_50070_big.jpg&q=75"></div>
 
@@ -860,8 +1046,6 @@ Monday, 14 December 2026
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797236790_50069_small.jpg&q=75"></div>
 
-面向 2030 年的战略：第七届全白俄罗斯人民大会第二次会议代表为五年期确定了哪些优先事项
-
 noindex /noindex /noindex
 
 卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
@@ -878,15 +1062,27 @@ noindex /noindex /noindex
 
 白俄罗斯拟增加中白工业园“巨石”开发公司法定基金
 
-> 原文出處：[卢卡申科提议助力库尔斯克州推进区域气化工程](https://chn.belta.by/president/view/-50070-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成
 
-*2026-12-14 11:32*
+*2026-12-14 11:32｜更新：2026-12-14 14:15*
 
 Monday, 14 December 2026
+
+"对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标
+
+国家高级官员将在"我们的孩子"行动期间访问150多家机构
+
+库尔斯克州州长提议白俄罗斯解决扩大贸易额的雄心任务
+
+白俄罗斯驻埃及侨民代表："我们想为祖国福祉发挥自身潜力"
+
+欧亚经济委员会部长：白俄罗斯是欧亚经济联盟合作链建设的真正推动者
+
+白俄罗斯核电站二号机组开始计划性预防维修
+
+卢卡申科提议助力库尔斯克州推进区域气化工程
 
 第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成
 
@@ -922,27 +1118,7 @@ Monday, 14 December 2026
 
 "家庭是最好的教育学校"："布列斯特英雄要塞"纪念综合体主任谈爱国主义
 
-莫斯科国际关系学院教授：西方政客如今积极谈论核武器扩散而非裁军
-
-总统视察与特别嘱托：布列斯特要塞“边境岛”如何向游客敞开大门
-
-滑雪运动员托鲁巴罗娃在哈萨克斯坦东欧杯分站赛夺得两枚铜牌
-
-历史学家：乌克兰国家体制的建立始于全面违反法律
-
-自由式滑雪运动员皮利片科和杰鲁戈在欧洲杯芬兰站获奖
-
-总统工作周报：水事峰会谋共识，阿联酋合作拓新路，外访文集鉴征程，预算审议定全局
-
-莫吉廖夫话剧院院长：年接待观众逾6.5万，文化旅游成新增长点
-
-白俄罗斯女网球选手夺得埃及国际网联双打冠军
-
-“林间湖泊”疗养院更新医疗基础并开设皮肤病治疗
-
-伊利亚·普罗塔斯进球并当选“华盛顿”获胜比赛第二明星
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797236223_50068_big.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797246740_50068_big.jpg&q=75"></div>
 
 白通社明斯克12月14日电 白通社报道。2025年12月18日至19日在明斯克举行的第七届全白俄罗斯人民大会第二次会议代表选举了最高法院和宪法法院新院长。值全白俄罗斯人民大会成立30周年之际，白通社提议回顾白俄罗斯政治体系最重要机关之一的历史。30年、30个事实、30篇报道，本社准备了一系列关于该大会的材料，将介绍这一最高人民权力机关的建立过程及其在白俄罗斯当代生活中的作用。
 
@@ -958,19 +1134,15 @@ Monday, 14 December 2026
 
 全白俄罗斯人民大会是白俄罗斯最高人民权力代表机关，确定社会和国家发展的战略方向，保障宪法制度的不可动摇、代际传承和公民和谐。自2024年起，具有宪法地位的全白俄罗斯人民大会会议每年举行。第七届全白俄罗斯人民大会第三次会议将于2026年12月17日至18日在明斯克举行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797234514_50065_medium.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797243238_50078_medium.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797230827_50063_medium.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797241908_50076_medium.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797229961_50061_medium.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797238875_50073_medium.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797229468_50060_medium.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797237877_50072_medium.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797229263_50059_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797236790_50069_small.jpg&q=75"></div>
-
-面向 2030 年的战略：第七届全白俄罗斯人民大会第二次会议代表为五年期确定了哪些优先事项
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797246879_50069_small.jpg&q=75"></div>
 
 noindex /noindex /noindex
 
@@ -990,23 +1162,17 @@ noindex /noindex /noindex
 
 白俄罗斯拟增加中白工业园“巨石”开发公司法定基金
 
-卢卡申科主持专题会议，讨论扩大外汇合同信息查询权限
-
-图尔钦：独联体国家共同文化密码为形成共同电影市场奠定基础
-
-> 原文出處：[第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成](https://chn.belta.by/society/view/-50068-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 我们会一直支持、鼎力相助：卢卡申科谈及与库尔斯克州的合作发展
 
-*2026-12-14 11:24｜更新：2026-12-14 13:06*
+*2026-12-14 11:24｜更新：2026-12-14 14:14*
 
 亚历山大・卢卡申科说：就我们当前的合作而言，我们还能做得更多，我相信双方会拓展合作。我们彼此亲近、地域相邻，不需要长途转运物资。力所能及之事，我们一定办好
 
 我们会一直支持、鼎力相助：卢卡申科谈及与库尔斯克州的合作发展
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797236790_50069_big.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797246879_50069_big.jpg&q=75"></div>
 
 亚历山大・卢卡申科说：“就我们当前的合作而言，我们还能做得更多，我相信双方会拓展合作。我们彼此亲近、地域相邻，不需要长途转运物资。力所能及之事，我们一定办好。”
 
@@ -1052,9 +1218,7 @@ noindex /noindex /noindex
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797059802_50016_medium.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797236790_50069_small.jpg&q=75"></div>
-
-> 原文出處：[我们会一直支持、鼎力相助：卢卡申科谈及与库尔斯克州的合作发展](https://chn.belta.by/president/view/-50069-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有｜自動轉載整理，如有出入以原文為準
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797246879_50069_small.jpg&q=75"></div>
 
 
 ---
@@ -1167,169 +1331,3 @@ noindex /noindex /noindex
 卢卡申科主持专题会议，讨论扩大外汇合同信息查询权限
 
 图尔钦：独联体国家共同文化密码为形成共同电影市场奠定基础
-
-> 原文出處：[卢卡申科就甘肃地震向习近平致慰问电](https://chn.belta.by/president/view/-50066-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 值白俄罗斯妇女年，大赦法案二读获得通过
-
-*2026-12-14 10:56*
-
-Monday, 14 December 2026
-
-白俄罗斯在独联体框架下推出新倡议：常驻代表委员会明斯克会议总结 2026 年工作成果
-
-内务部长解读1996 年护法体系为何濒临承压极限
-
-科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展
-
-宪法法院院长解读全白人民代表大会遴选机制的独特之处
-
-谢尔盖延科：全白人民代表大会是重要平台，每位代表都能为国家发展贡献力量
-
-战略多元化：政治学家谈卢卡申科访问远弧国家的意义
-
-白俄罗斯对海湾国家有何吸引力？政治学家观点
-
-沃尔福维奇：欧盟国家军事化不利于恢复睦邻对话
-
-白俄罗斯计划到2040年恢复多达30%的受损泥炭地和沼泽
-
-"白俄罗斯林业造纸工业"康采恩：林业产品平均70%用于出口
-
-"白俄罗斯能源"公司介绍电力工作者如何在恶劣天气下消除事故断电
-
-波洛茨克举办塔里奇业余电影公开竞赛：谁捧走了大奖？
-
-"我们不各回各的'民族小院'"：斯皮岑谈1991年别洛韦日协议如何被呈现
-
-"家庭是最好的教育学校"："布列斯特英雄要塞"纪念综合体主任谈爱国主义
-
-莫斯科国际关系学院教授：西方政客如今积极谈论核武器扩散而非裁军
-
-总统视察与特别嘱托：布列斯特要塞“边境岛”如何向游客敞开大门
-
-滑雪运动员托鲁巴罗娃在哈萨克斯坦东欧杯分站赛夺得两枚铜牌
-
-历史学家：乌克兰国家体制的建立始于全面违反法律
-
-自由式滑雪运动员皮利片科和杰鲁戈在欧洲杯芬兰站获奖
-
-总统工作周报：水事峰会谋共识，阿联酋合作拓新路，外访文集鉴征程，预算审议定全局
-
-莫吉廖夫话剧院院长：年接待观众逾6.5万，文化旅游成新增长点
-
-白俄罗斯女网球选手夺得埃及国际网联双打冠军
-
-“林间湖泊”疗养院更新医疗基础并开设皮肤病治疗
-
-伊利亚·普罗塔斯进球并当选“华盛顿”获胜比赛第二明星
-
-白俄罗斯组合未进入乌法俄罗斯冬季两项杯单混合接力前十
-
-巴拉诺维奇将开展弹道鉴定，布列斯特将开展视频技术鉴定
-
-白俄罗斯诗人波格丹诺维奇诗歌朗诵会在莫斯科举行，公民与爱情主题交相辉映
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797234514_50065_big.jpg&q=75"></div>
-
-白通社明斯克 12 月 14 日电 白通社报道。议员今日二读通过《因白俄罗斯妇女年实行大赦》法案。
-
-大赦适用对象包括未成年时期犯罪者，以及下列几类女性：孕妇、过失犯罪者、育有未满 18 岁子女者、达到法定退休年龄者、一二级残疾人、属于第二、第四临床分组的肿瘤患者、切尔诺贝利核事故及其他辐射事故受害者。
-
-大赦不适用于以下人员：在未撤销、未届满前科期间故意犯罪者；被列入参与极端主义活动人员名单，或是列入涉恐怖主义活动组织与自然人（含个体经营者）名单者；犯有极端主义罪行、情节加重的故意杀人罪、侵害未成年人罪行的人员。
-
-相关方面表示，本次大赦不会对国内治安形势造成明显负面影响。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797230827_50063_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797229961_50061_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797229468_50060_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797229263_50059_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797187440_50057_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797164084_50045_small.jpg&q=75"></div>
-
-面向 2030 年的战略：第七届全白俄罗斯人民大会第二次会议代表为五年期确定了哪些优先事项
-
-noindex /noindex /noindex
-
-卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
-
-卢卡申科祝贺加迪・艾森科特被批准为以色列总理
-
-捷尔捷利：俄罗斯与乌克兰计划下周在白俄罗斯境内进行大规模交换
-
-白俄罗斯青年柔道选手在埃及比赛中夺得 12 枚奖牌
-
-卢卡申科总结大型外访成果：“此行收获百倍于投入”
-
-“强领袖为盾护民族，独路径作鉴启西方”西方学界重估白俄罗斯模式与卢卡申科角色
-
-卢卡申科称印度是南亚关键利益方向，最高层访问正在筹备
-
-白俄罗斯拟增加中白工业园“巨石”开发公司法定基金
-
-卢卡申科主持专题会议，讨论扩大外汇合同信息查询权限
-
-图尔钦：独联体国家共同文化密码为形成共同电影市场奠定基础
-
-中白工业园开发公司注册资本将增加5500万美元
-
-> 原文出處：[值白俄罗斯妇女年，大赦法案二读获得通过](https://chn.belta.by/society/view/-50065-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 白俄罗斯在独联体框架下推出新倡议：常驻代表委员会明斯克会议总结 2026 年工作成果
-
-*2026-12-14 10:43｜更新：2026-12-14 10:49*
-
-白俄罗斯在独联体框架下推出新倡议：常驻代表委员会明斯克会议总结 2026 年工作成果
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797234549_50064_big.jpg&q=75"></div>
-
-独联体第一副秘书长康斯坦丁・布拉克表示，会议核心议题之一是确定落实 12 月 11 日在莫斯科召开的独联体政府首脑理事会决议的具体举措。他介绍：“本次会议议程共包含九项议题。其中，鉴于人事变动，会议将提请各方商定独联体吉尔吉斯斯坦总统选举观察团新任负责人人选；同时还将研讨完善反腐败机制、保障能源安全等问题。此外，我们总结常驻代表委员会全年工作，并确定下一年度规划。”
-
-据他介绍，2026 年在土库曼斯坦轮值主持下，常驻代表委员会共召开 14 场会议，审议 80 余项议题。本年度恰逢独联体成立 35 周年，独联体工作重点集中在深化经贸联系、释放共同人文文化空间潜力，以及维护地区稳定与安全。
-
-全年内，常驻代表委员会会同独联体执行委员会重点推动独联体最高机构各项决议落地。委员会持续更新路线图，落实各国代表团团长在独联体国家元首理事会、政府首脑理事会、外长理事会、经济理事会上提出的各项倡议。
-
-工作围绕多个方向推进，涵盖经济合作、安全、政治、人文及社会领域。委员会会议定期听取各项既定活动的进展汇报，确定配套补充措施，并跟踪各项倡议的落实情况。
-
-重点方向包括推进独联体与欧亚经济委员会之间的协作。双方于 5 月签署《落实独联体执行委员会与欧亚经济委员会深化合作备忘录 2026—2030 年活动计划》。
-
-安全领域，常驻代表委员会审议打击恐怖主义与极端主义、协调独联体相关专门机构工作、落实该领域各项倡议等议题，同时重点推动独联体同上海合作组织、集体安全条约组织开展协作。
-
-人文领域，本年度重要活动包括独联体各国参与第 33 届明斯克国际图书展销会、纪念切尔诺贝利核电站事故 40 周年联合活动，以及传承卫国战争历史记忆相关工作。
-
-此外，常驻代表委员会持续协调独联体各行业专门机构的工作。年内听取七家相关机构的工作报告，其中包括跨国反腐败理事会、独联体成员国总检察长协调理事会、卫生合作理事会。
-
-另一项重要成果是完善独联体高层机构会议筹备机制。会前预审文件草案、协调各国意见的工作模式，基本杜绝了临近开会时从议程撤下议题的情况。
-
-谈及相关工作的意义，康斯坦丁・布拉克强调，取得的成果证明独联体作为国际组织运转有效，能够推动成员国合作落地、取得实效。
-
-常驻代表委员会计划在 2027 年继续推进一体化合作重点方向。工作计划草案纳入多项提案：白俄罗斯与俄罗斯提议研讨《21 世纪欧亚多样性与多极化宪章》草案相关工作；哈萨克斯坦提议审议《独联体至 2035 年发展战略》编制进展。
-
-此外，根据乌兹别克斯坦的提议，计划举办独联体成员国青年政策经验交流研讨会（含线上形式），并安排独联体高层机构举办异地会议与配套活动。
-
-下一阶段工作任务包括持续提升各行业合作机构的工作效能、完善独联体条约法律体系、跟踪决议执行情况，推动各国提出的倡议落到实处。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797230827_50063_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797229961_50061_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797229468_50060_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797229263_50059_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797187440_50057_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797186005_50055_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797164084_50045_small.jpg&q=75"></div>
-
-> 原文出處：[白俄罗斯在独联体框架下推出新倡议：常驻代表委员会明斯克会议总结 2026 年工作成果](https://chn.belta.by/society/view/2026-50064-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有｜自動轉載整理，如有出入以原文為準

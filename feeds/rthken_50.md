@@ -14,8 +14,6 @@ Hong Kong and mainland stocks rose on Monday after Beijing reiterated its pledge
 
 Edited by Tony Sabine
 
-> 原文出處：[HK, mainland markets hop up amid wait for summit talks](https://news.rthk.hk/rthk/en/component/k2/1881465-20261214.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### November surge helps visitor numbers surge past 2025
@@ -34,8 +32,6 @@ The Hong Kong Tourism Board on Monday that visitor arrivals hit 4.65 million in 
 
 Edited by Tony Sabine
 
-> 原文出處：[November surge helps visitor numbers surge past 2025](https://news.rthk.hk/rthk/en/component/k2/1881469-20261214.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### UK accuses Russia of cyberattack on energy sector
@@ -46,15 +42,13 @@ UK accuses Russia of cyberattack on energy sector
 
 2026-12-14 HKT 16:49
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881472_1_20261214164941.jpg&q=75" alt="British PM Andy Burnham says his government was &#x27;almost certain&#x27; Russia&#x27;s security services launched cyber attacks on the UK energy sector. Photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881472_1_20261214164941.jpg&q=75" alt="British PM Andy Burnham says his government was 'almost certain' Russia's security services launched cyber attacks on the UK energy sector. Photo: Reuters"></div>
 
 British PM Andy Burnham says his government was 'almost certain' Russia's security services launched cyber attacks on the UK energy sector. Photo: Reuters
 
 Britain on Monday accused Russia of being behind a cyberattack on Britain's energy sector in June, as it announced sanctions against Moscow's FSB security services. British Prime Minister Andy Burnham's office said in a statement the FSB "almost certainly carried out an offensive cyber-attack against a target in Britain's energy sector". The attack was "the first known of its kind by the Russian state against the UK", the statement said. The impact was "limited", it said, and at no point threatened the country's energy supply. London attributed the targeting of its energy sector to the the FSB's Centre 16. The same Russian unit was behind an offensive cyber operation against Poland's energy grid in December 2025, it added. "The UK has sanctioned FSB Centre 16 in response. The government also took immediate action following the attack, to brief energy sector CEOs on what they need to do to protect their systems," the statement said. According to the UK government Russia is continuing to target the UK, European partners and Nato allies who support Ukraine through "hybrid activity including cyber, sabotage, arson, information manipulation and targeted lethal operations". "Russian aggression doesn't stop at Ukraine's borders. This cyber-attack on our energy sector shows the lengths the Kremlin is willing to go to," Burnham said in the statement. "We will not tolerate state-backed attacks on our critical infrastructure or on our allies," he added. Moscow's embassy in London said Russia had "no plans, reasons or intentions to attack the UK". The allegations comes as warnings also grow worldwide about cybersecurity risks as advances in AI reveal vulnerabilities in online systems. (Agencies)
 
 Edited by Tony Sabine
-
-> 原文出處：[UK accuses Russia of cyberattack on energy sector](https://news.rthk.hk/rthk/en/component/k2/1881472-20261214.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -76,8 +70,6 @@ Last updated: 2026-12-14 HKT 18:38
 
 Edited by Tony Sabine
 
-> 原文出處：[Three injured in Tsuen Wan food facility blast](https://news.rthk.hk/rthk/en/component/k2/1881470-20261214.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### National academy vows full support for HK's I&T push
@@ -96,8 +88,6 @@ The head of the Chinese Academy of Engineering, Zhang Yuzhuo, on Monday said the
 
 Edited by Tony Sabine
 
-> 原文出處：[National academy vows full support for HK's I&T push](https://news.rthk.hk/rthk/en/component/k2/1881449-20261214.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Officials urged to think out of box to deliver for HK
@@ -114,8 +104,6 @@ John Lee says more than 1,000 civil servants attended the two-and-a-half-hour lo
 
 Chief Executive John Lee on Monday called on Hong Kong officials to step out of their comfort zone and not shy away from difficulties. His remarks came at the conclusion of a seminar on promoting the spirit of the fifth plenary session of the 20th Communist Party of China Central Committee. Calling the two-and-a-half-hour-long seminar highly instructive and inspiring, Lee said SAR officials must not take words for deeds or accomplishments and plans for implementation. The SAR government, he added, must closely apply that spirit to the SAR’s actual circumstances to constantly innovate itself and better meet residents’ demands. Enhancing the level and effectiveness of governance to improve livelihoods is part of the spirit of the plenary session, Lee noted, pointing out that the SAR had been carrying out reforms to tackle long-standing, complex and difficult issues in recent years, including passing laws on ride-hailing services as well as basic housing units. He said these laws embodied executive-led governance, making use of policy formulation and legislative proposals to ensure enhanced governance effectiveness. He noted that reform is a continuous process with no end point. “For the first time, we have formulated Hong Kong’s first five-year plan that aligns with the nation’s 15th Five-Year Plan – shifting from the past mindset of positive non-interventionism to a better combination of effective market and capable government,” Lee said. “This itself is a self-innovation, showcasing Hong Kong’s determination to proactively knowing how to change, responding to change and pursuing change.” The governance team, Lee stressed, will transform the spirit into execution ability for continuous self-improvement, knowing how to change, responding to change as well as pursuing change to resolve deeply-rooted conflicts and issues in society and the economy. It will also think outside the box and deliver tangible outcomes across various fields through more proactive ownership to allow the public to enjoy development dividends, he added. More than 1,000 people attended the seminar, with some 600 SAR officials, Executive Council members and lawmakers present at the main venue at the central government offices in Tamar, while more than 400 senior civil servants joined via a satellite venue at Sheung Wan Civic Centre. Staff across departments also watched the broadcast live at their respective offices.
 
-> 原文出處：[Officials urged to think out of box to deliver for HK](https://news.rthk.hk/rthk/en/component/k2/1881451-20261214.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Meta hit by outage for WhatsApp, Facebook, Instagram
@@ -126,15 +114,9 @@ Meta hit by outage for WhatsApp, Facebook, Instagram
 
 2026-12-14 HKT 14:56
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881460_1_20261214144726.jpg&q=75" alt="The outages hit Meta services for WhatsApp, Facebook, Instagram and AI agent tool Muse. Illustration: Reuters"></div>
-
-The outages hit Meta services for WhatsApp, Facebook, Instagram and AI agent tool Muse. Illustration: Reuters
-
 Some global users of Instagram, WhatsApp and other platforms run by US tech giant Meta reported service outages on Monday. The DownDetector website, which tracks reports of outages, showed a surge in users unable to access Instagram from around noon Hong Kong time on Monday. More than 32,900 users had reported problems with Instagram as of 11.36pm Eastern time on Sunday, according to Downdetector, which tracks outages by collecting status reports from several sources, including user-submitted errors. DownDetector logs for WhatsApp, Facebook and AI agent tool Muse showed a similar pattern, although outage reports for those networks appeared to have peaked. The company's site that displays the status of Meta business products said three tools – WhatsApp Business Platform, Facebook Ads Manager and Marketing application programming interface – were experiencing "high disruptions" but all others had "no known issues". "We're working to get things back to normal as quickly as possible and we apologise for any inconvenience," a Meta spokesperson told BBC. (Agencies)
 
 Edited by Altis Wong
-
-> 原文出處：[Meta hit by outage for WhatsApp, Facebook, Instagram](https://news.rthk.hk/rthk/en/component/k2/1881460-20261214.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -154,8 +136,6 @@ An explosion ripped through a coal mine in eastern India, killing at least two w
 
 Edited by Tony Sabine
 
-> 原文出處：[Two killed, 48 trapped in Indian coal mine blast](https://news.rthk.hk/rthk/en/component/k2/1881448-20261214.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Muslim-majority nations slam latest deadly Gaza strike
@@ -174,8 +154,6 @@ Eight Muslim-majority nations condemned on Monday a fresh Israeli airstrike on G
 
 Edited by Tony Sabine
 
-> 原文出處：[Muslim-majority nations slam latest deadly Gaza strike](https://news.rthk.hk/rthk/en/component/k2/1881446-20261214.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Follow party lead on self-improvement, officials urged
@@ -186,19 +164,13 @@ Follow party lead on self-improvement, officials urged
 
 2026-12-14 HKT 13:23
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881434_1_20261214112336.jpg&q=75" alt="John Lee says SAR officials should be guided by the spirit of the fifth plenary session into concrete action to advance the city&#x27;s prosperity and stability. Photo: RTHK"></div>
-
-John Lee says SAR officials should be guided by the spirit of the fifth plenary session into concrete action to advance the city's prosperity and stability. Photo: RTHK
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881434_2_20261214112336.jpg&q=75" alt="Liaison office director Zhou Ji says the seminar shows Beijing&#x27;s support and care for the SAR. Photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881434_2_20261214112336.jpg&q=75" alt="Liaison office director Zhou Ji says the seminar shows Beijing's support and care for the SAR. Photo: RTHK"></div>
 
 Liaison office director Zhou Ji says the seminar shows Beijing's support and care for the SAR. Photo: RTHK
 
 Chief Executive John Lee stressed the importance of studying and implementing the spirit of the fifth plenary session of the 20th Communist Party of China Central Committee on Monday, saying it was crucial for Hong Kong’s development. In his opening speech at a seminar to promote the spirit of the plenary session, he said SAR officials should also be guided by that spirit into coming up with concrete action to help drive the city’s long term prosperity and stability, as well as contribute to the nation’s development. “We must deeply grasp the spirit of the plenary session, and transform it into the SAR governance team’s execution ability for continuous self-improvement, knowing how to change, responding to change as well as pursuing change,” he said. The plenary session emphasises continuous efforts to achieve the Party’s self-purification, self-improvement, self-innovation and self-enhancement, he pointed out, adding that implementing the SAR’s inaugural five-year plan and resolving the deep-rooted conflicts and issues in economic and social development also require the courage to improve and innovate. He thanked Beijing for approving members of the central government’s publicity delegation to host the seminar in the SAR. The director of Beijing’s liaison office in Hong Kong, Zhou Ji, said the Party’s continued strengthening and firm leadership is the foundation that keeps "One Country, Two Systems" advancing steadily. He said the seminar would allow Hong Kong’s governance team to grasp the essence and value of the session's spirit. “I believe everyone present can certainly take the lead to tell the good stories of the Communist Party of China, and the stories of the successful implementation of 'One Country, Two Systems' in Hong Kong, step up the cohesion and influence of patriotic groups dedicated to the nation and Hong Kong, fully implement the principle of patriots administering Hong Kong, better support the SAR government in administering according to the law, driving Hong Kong society to further boost confidence in development, and further step up the awareness and motivation to integrate into and serve the nation’s development,” he said. By holding the seminar at a time when the SAR had just launched its five-year blueprint and ahead of the 30th anniversary of the SAR's establishment, Zhou said it fully shows President Xi Jinping's and the central government’s care and support for Hongkongers and staunch support for the SAR's development. Senior government officials and people from various sectors of the community attended the seminar either at government headquarters or a satellite venue at Sheung Wan Civic Centre.
 
 Edited by Tony Sabine
-
-> 原文出處：[Follow party lead on self-improvement, officials urged](https://news.rthk.hk/rthk/en/component/k2/1881434-20261214.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -220,8 +192,6 @@ A member of the central government’s publicity delegation on Monday said the k
 
 Edited by Tony Sabine
 
-> 原文出處：[Fifth Plenary Session of great significance: official](https://news.rthk.hk/rthk/en/component/k2/1881438-20261214.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Nancy Ip reappointed as HKUST president
@@ -232,15 +202,9 @@ Nancy Ip reappointed as HKUST president
 
 2026-12-14 HKT 12:20
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881431_1_20261214111516.jpg&q=75" alt="Nancy IP will continue to lead HKUST as president for a further five-year term. Photo courtesy of HKUST"></div>
-
-Nancy IP will continue to lead HKUST as president for a further five-year term. Photo courtesy of HKUST
-
 The Hong Kong University of Science and Technology (HKUST) Council announced on Monday that Nancy Ip has been reappointed to lead the institution for a further five-year term, effective from October 19, 2027, to October 18, 2032. In announcing the decision, council chairman Harry Shum highlighted Ip's exceptional leadership and forward-looking strategic vision, noting the significant progress the university had made during her tenure. "Since becoming HKUST's fifth president in 2022, professor Nancy Ip has led the university through a period of significant strategic growth, reinforcing HKUST's position as a world-leading research university and strengthening its standing across teaching, research, and innovation," Shum said. Under her leadership the university had achieved a major milestone by securing the government's approval to set up a school of medicine, turning an ambitious vision into reality, he said, adding that she had also advanced key priorities, including faculty recruitment, interdisciplinary education and research, campus expansion, global partnerships and philanthropic support. Ip said she was "deeply humbled by the trust and support of the council and the entire university community", as well as honoured to continue serving the institution. "Since joining HKUST in 1993, I have had the privilege of witnessing the university's extraordinary rise from a young institution in its formative years to a globally respected university." "HKUST is not just my academic home, but also the place where I have pursued my lifelong passion for education, research and innovation," she said. The world is entering a period of profound change, opportunity and challenge, Ip said, adding that the Northern Metropolis development, the new medical school and rapid advances in frontier technologies such as artificial intelligence are opening up fresh horizons for the university. The university said Ip's second term will begin at a pivotal moment, when she will not only bring the school of medicine into full operation but also spearhead HKUST's contributions to the Northern Metropolis, helping realise the vision of integrated university towns connecting education, technology and industry.
 
 Edited by Tony Sabine
-
-> 原文出處：[Nancy Ip reappointed as HKUST president](https://news.rthk.hk/rthk/en/component/k2/1881431-20261214.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -260,8 +224,6 @@ Lawmaker Vincent Cheng called on Monday for a thorough review of how Leisure and
 
 Edited by Tony Sabine
 
-> 原文出處：[Death spurs call for stricter checks at LCSD venues](https://news.rthk.hk/rthk/en/component/k2/1881432-20261214.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Xi calls for dialogue in solving China-EU trade issues
@@ -279,8 +241,6 @@ President Xi Jinping said China is willing to share development opportunities wi
 President Xi Jinping on Sunday said China would always see the European Union as a partner and supported its strategic autonomy, noting that China-EU cooperation outweighs competition, and the two sides share more common ground than differences. Xi made the remarks while meeting with European Council President Antonio Costa and European Commission President Ursula von der Leyen in Miami, ahead of the G20 leaders' summit in Florida. He said that temporary difficulties and contradictions would not hinder the general trend of China-EU relations moving forward. Xi said the two sides should strengthen strategic communication, enhance political mutual trust, expand practical cooperation, properly handle differences and frictions, and work toward developing a more constructive China-EU comprehensive strategic partnership. The president noted that economic and trade cooperation is the ballast and propeller of China-EU relations, and that trade imbalances between the two sides is a problem that has emerged in the course of development, and the right way to address it is through upward balance and further development. He said China and the EU should treat trade and economic frictions in a proper way and seek mutually beneficial solutions through dialogue and consultation, adding Beijing was willing to share development opportunities with Europe and achieve dynamic balance of trade. The trade gap between the two sides grew to around one billion euros a day last year on the back of a strong wave of Chinese imports. Costa and von der Leyen welcomed progress in EU-China trade and investment talks, according to a joint statement. But "they stressed the urgent need to translate this progress into tangible and lasting results, notably on market access, a level playing field and reliable supply chains," it added. The pair also reaffirmed the EU's commitment to a "constructive" relationship with Beijing. Xi also met German Chancellor Friedrich Merz in Florida, where he called for Berlin's support in managing EU-China relations, CCTV reported. "It is hoped that the German side will promote the EU to move in the same direction as China (and) help the economic and trade cooperation between China and the EU to move upward and forward to balance," Xi told Merz. (Xinhua/AFP)
 
 Edited by Cecil Wong
-
-> 原文出處：[Xi calls for dialogue in solving China-EU trade issues](https://news.rthk.hk/rthk/en/component/k2/1881435-20261214.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -300,8 +260,6 @@ The death toll from a 5.8-magnitude earthquake that struck northwest China on Mo
 
 Edited by Cecil Wong
 
-> 原文出處：[Gansu quake death toll rises to 61](https://news.rthk.hk/rthk/en/component/k2/1881430-20261214.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### HK, region up as AI faces new earnings, Lutnick tests
@@ -319,8 +277,6 @@ The Shenzhen Component Index opened 69 points, or 0.65 percent, higher at 10,753
 Asian share markets rallied on Monday after a bounce on Wall Street offered hope for a break in the recent cycle of AI-driven selling, while a fistful of central banks meet this week with at least three expected to raise borrowing costs. In Hong Kong, the benchmark Hang Seng Index started trading for the day higher by 160 points, or 0.72 percent, at 22,388. The China enterprises index rose 60 points, or 0.79 percent, to 7,593 while the tech index was up 49 points, 1.37 percent, at 3,609. Up north, the Shanghai Composite Index inched less than one point higher to 3,630. The Shenzhen Component Index opened 69 points, or 0.65 percent, higher at 10,753 while the ChiNext Index opened 16 points, or 0.7 percent, higher at 2,333. The gains came as tech sentiment faces yet more tests in upcoming earnings from Oracle and Micron Technology while the Nvidia imbroglio gets another chapter as US Commerce Secretary Howard Lutnick testifies in Congress on Thursday. The chip giant has almost halved in value since its October peak, shedding US$2.8 trillion in market capitalisation or roughly the annual gross domestic product of Italy. "Worries grow that the AI metropolis only gets half built as the circular financing strictness and scrutiny makes for a much tougher road especially on the neoclouds," said Dan Ives, a senior managing director at Yorkville Ives. "The Lutnick hearing will either help or hurt Jensen Huang and Nvidia and likely determine the path forward for Jensen staying on as CEO or departing in early 2027." There are also likely to be plenty of headlines generated by leaders of the G20 who meet in Miami this week, with President Xi Jinping set to be feted by his US counterpart, Donald Trump, at dinner on Tuesday. Early on Monday, investors seemed to be hoping for the best as the Nikkei rose 554 points, or 0.96 percent, higher at 58,118 in Tokyo after losing almost four percent last week. It sat 1,061 points higher at one stage before noon. A closely watched survey of business by the Bank of Japan showed sentiment at major manufacturers hit its highest since 1991, despite all the angst over AI investment. In Seoul, the Kospi opened 98 points, or 1.95 percent, higher at 5,163 and was 68 points up at one stage before lunch. The European Central Bank, Bank of Japan and Bank of England are expected to raise rates by 25 basis points, though the latter is seen as a closer call than the first two. Central banks in Sweden and Norway are seen on hold. "After six years of well-above-target inflation, there is a growing urgency to finish the job, lest credibility be lost and expectations de-anchor," said Bruce Kasman, chief economist at JPMorgan. "Absent further material market disruptions, central banks look committed to higher rates in the coming months." "Our forecast sees [developed market] policy rates tightening 60 basis points by the end of the first quarter. If our growth and inflation outlook is right, we would see the risks to this as skewed towards even more hikes." (Agencies)
 
 Edited by Tony Sabine
-
-> 原文出處：[HK, region up as AI faces new earnings, Lutnick tests](https://news.rthk.hk/rthk/en/component/k2/1881422-20261214.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -344,8 +300,6 @@ Brock Purdy threw for 217 yards and two touchdowns on Sunday as the San Francisc
 
 Edited by Tony Sabine
 
-> 原文出處：[49ers clinch NFL playoff spot as Bengals dump Chiefs](https://news.rthk.hk/rthk/en/component/k2/1881423-20261214.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### At least 14 dead in Gansu quake
@@ -366,8 +320,6 @@ Last updated: 2026-12-14 HKT 10:21
 
 Edited by Cecil Wong
 
-> 原文出處：[At least 14 dead in Gansu quake](https://news.rthk.hk/rthk/en/component/k2/1881409-20261214.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Real Madrid rout Osasuna to stay in Liga title fight
@@ -385,8 +337,6 @@ Real Madrid crushed Osasuna 5-0 to remain eight points behind leaders Barcelona.
 Real Madrid demolished Osasuna 5-0 on Sunday to avoid losing ground on La Liga leaders Barcelona, who are eight points clear at the top. The champions had stretched that lead to 11 points on Saturday by crushing Malaga 6-0 but Jose Mourinho's side eased to a similar landslide victory with goals from Kylian Mbappé, Bernardo Silva, Arda Guler, Vinicius Junior and Carlos Espi. Los Blancos hit four in a win at Arsenal in the Champions League on Wednesday and followed that up with another high-scoring outing back in the Spanish capital. Winger Vinicius, who has struggled to find his best form this season, started on the left for Real Madrid with record signing Yan Diomandé rested, and scored the goal of the night with a long-range blast. "It was spectacular, the truth is Vini had a great game, I'm really happy for him... and it was an amazing goal," Espi told Real Madrid TV. Madrid came out of the blocks quickly and Osasuna goalkeeper Sergio Herrera made a good save to deny Silva. Mourinho's team played at a fast pace and won a penalty when Mbappé hit the deck in the box after being pushed by Jorge Herrando. The French superstar drove it beyond Herrera's dive to put Madrid ahead. "We know where we are and the penalties they whistle for Madrid, and we can't do anything... if the referee blows for it and VAR doesn't say anything," Osasuna midfielder Jon Moncayola told DAZN. The hosts continued to apply heavy pressure as Osasuna, 12th, battled to stay afloat at the Santiago Bernabeu. Jude Bellingham appealed for another penalty after he was shoved in the area by Diego Rico, but it was not given. Valentin Rosier lashed narrowly wide of the top corner on a rare Osasuna foray forward before the interval. Madrid extended their lead in the 51st minute through Silva from close range after a good move involving Vinicius, Bellingham and Mbappé. The latter pulled the ball back for Guler, who diverted it into Silva's path to finish. Eduardo Camavinga curled a shot inches wide of Herrera's post with the goalkeeper at full stretch as Madrid tried to kill off the match. At the other end Aimar Oroz's low effort beat Thibaut Courtois and the upright, and Madrid fans applauded Vinicius for tracking back to defend, something he has not always done. Guler rattled home Madrid's third goal from the edge of the box in the 69th minute after Bellingham fed him. Vinicius should have extended the lead but kicked air instead of ball after Guler's cross found him well placed to score. The Brazilian winger did not have to wait long to make amends in spectacular fashion, rifling into the top corner from outside the area for Madrid's fourth. Substitute Espi capped the victory by adding the fifth late on, initially flagged offside but corrected after a VAR review. Ferland Mendy made a return from a long-term thigh injury as a late substitute, making his first appearance since May. "Everyone in this squad has to chip in, I'm very happy for him (that he is back)," added Espi. (AFP)
 
 Edited by Cecil Wong
-
-> 原文出處：[Real Madrid rout Osasuna to stay in Liga title fight](https://news.rthk.hk/rthk/en/component/k2/1881400-20261214.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -406,8 +356,6 @@ US actor Lee Majors, who starred in the 1970s cult television series "The Six Mi
 
 Edited by Cecil Wong
 
-> 原文出處：['Six Million Dollar Man' star Lee Majors dies](https://news.rthk.hk/rthk/en/component/k2/1881402-20261214.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Australians mark one year since Bondi Beach shooting
@@ -425,8 +373,6 @@ Australian lifesavers gather on Bondi Beach to mark the first anniversary of a m
 Flags flew at half-mast as rescuers gathered to pay tribute at the world-famous Bondi Beach on Monday, one year since gunmen opened fire at a Hanukkah festival in Australia's worst mass shooting in decades. Last year's attack, allegedly by a father and son, was one of the worst on Jews worldwide since the October 7, 2023, killings by Hamas in Israel. Fifteen people were killed – including a 10-year-old girl and elderly Holocaust survivors – and dozens were wounded. An elderly woman became the 16th victim last month, dying from complications linked to her wounds. One year on and the shooting still stirs widespread anger over the failure to shield Jewish Australians from harm. "There's still an element of disbelief," Alex Ryvchin of the Executive Council of Australian Jewry said. "In our hearts you still can't quite believe it happened." On Friday, a high-powered royal commission tasked with investigating the shooting will lay down its final report – likely reigniting debate over antisemitism, tolerance and what the security services could have done to prevent the attack. Flags flew at half-mast at dawn Monday on Bondi Beach, where hundreds of surf lifesavers – whose members are credited with rescuing dozens of people in the immediate aftermath of the shooting – gathered in a moment of unity. Lifesavers embraced and stood arm in arm before taking to the sea, oars raised in tribute to those who lost their lives a year ago. Later in the day, "A Moment for Bondi" will see communities hold a minute of silence at 6.42 pm local time – the moment the first shots rang out. The minute of silence is expected to be observed nationally. One year since the shootings, the country's spy agency warned there is a persistent threat to Jewish people in Australia and a risk of "copycat" attacks. One of the alleged gunmen, Sajid Akram, was shot and killed by police during the assault. His son Naveed, an Australian-born citizen who remains in prison, has been charged with terrorism and multiple counts of murder and attempted murder. (AFP)
 
 Edited by Cecil Wong
-
-> 原文出處：[Australians mark one year since Bondi Beach shooting](https://news.rthk.hk/rthk/en/component/k2/1881399-20261214.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -452,8 +398,6 @@ Manchester United's miserable season hit a new low in a 2-1 defeat against releg
 
 Edited by Cecil Wong
 
-> 原文出處：[Man U misery continues as Arsenal end winless run](https://news.rthk.hk/rthk/en/component/k2/1881397-20261214.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Former Canadian PM Paul Martin dies at 88
@@ -472,8 +416,6 @@ Former Canadian Prime Minister Paul Martin, who eliminated the country’s feder
 
 Edited by Cecil Wong
 
-> 原文出處：[Former Canadian PM Paul Martin dies at 88](https://news.rthk.hk/rthk/en/component/k2/1881395-20261214.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### New Israel FM acknowledges 'human tragedy' in Gaza
@@ -484,7 +426,7 @@ New Israel FM acknowledges 'human tragedy' in Gaza
 
 2026-12-14 HKT 07:08
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881394_1_20261214070839.jpg&q=75" alt="Yair Lapid said the suffering of the residents of Gaza is a &quot;human tragedy and contributes nothing to Israel&#x27;s security&quot;. Photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881394_1_20261214070839.jpg&q=75" alt="Yair Lapid said the suffering of the residents of Gaza is a &quot;human tragedy and contributes nothing to Israel's security&quot;. Photo: Reuters"></div>
 
 Yair Lapid said the suffering of the residents of Gaza is a "human tragedy and contributes nothing to Israel's security". Photo: Reuters
 
@@ -493,8 +435,6 @@ Jamie Clarke reports
 Israeli Foreign Minister Yair Lapid on Sunday ruled out Palestinian statehood "in the coming years" but said there were other ways to improve relations with the Palestinians. In his first major policy speech since taking office, Lapid vowed to engage with states whose ties with Israel deteriorated under former Prime Minister Benjamin Netanyahu, including France, while rejecting accusations of genocide and apartheid. "It is acceptable for friends to ask difficult questions. And it is incumbent on us to provide better answers," he told employees at the Foreign Ministry in Jerusalem. Lapid, who was previously foreign minister from 2021 to 2022 before briefly serving as prime minister, acknowledged many allies would be disappointed with the government's position on Palestinian statehood, which Netanyahu also openly opposed. "A Palestinian state will not be established in the coming years. It is not feasible from a security standpoint, and following October 7, it also lacks majority support within Israel," he said, referring to the October 2023 Hamas attack. Successive Israeli governments have opposed the establishment of a Palestinian state and few foreign governments would have expected a major policy shift following the election. Gadi Eisenkot, Israel's new prime minister, campaigned on the promise that if elected, his government would not allow a Palestinian state. Lapid said that Israel would "not sell the world any illusions" when it came to the question of Palestinian statehood but that relations with the Palestinians were not a "zero-sum game" and could be improved in many ways, though he offered no specifics and made no mention of the Ramallah-based Palestinian Authority. He said Israel would make "a genuine effort to improve the situation regarding the Palestinians" in the occupied West Bank and to implement US President Donald Trump's plan to end the Gaza war. The Gaza plan, which has stalled, in part due to resistance from Netanyahu, offers the possibility of Palestinian statehood. In the West Bank, Eisenkot's government would "put an end" to Israeli militant settler violence against Palestinians, Lapid said, calling perpetrators criminals and terrorists. Violent settler attacks surged under the previous government, led by Netanyahu, which pursued a policy of expanding settlements that most countries consider illegal under international law. The violence has drawn widespread international criticism, including from the United States, Israel's closest ally, while Britain, France and Canada, once staunch supporters of Israel, in September announced sanctions targeting settlements. Lapid acknowledged the dire conditions facing Palestinians in Gaza, describing their suffering as a "human tragedy" that did nothing to improve Israel's security, and said that "children should not have to die in the wars of adults". He also said it was "unfathomable" that Hamas, whose October 7, 2023, attack triggered the war in Gaza, still had weapons and retained control in the territory. "We will have to address this," he said. Alluding to previous statements from Netanyahu's cabinet members, Lapid vowed that under Eisenkot, "if a minister says that it is permissible to starve civilians, he will be dismissed". Hamas nonetheless dismissed Lapid's remarks, describing them as an attempt to "whitewash the image of the occupation and cover up the heinous crimes committed against our Palestinian people". Israel has continued to carry out frequent air strikes in Gaza since an October 2025 ceasefire. At least four Palestinians were killed in an Israeli air strike on central Gaza on Sunday, Palestinian medics said. An Israeli military spokesperson said the military had carried out a strike targeting militants. Lapid also said he would revive and expand regional diplomatic and economic initiatives, including the Abraham Accords, the Negev Forum and I2U2 – which groups India, Israel, the UAE and the US – as well as a proposed trade corridor linking India to Europe through the Middle East. He indicated a reset with countries that have led opposition to Israel's policies in Gaza, saying Israel would return its ambassador to Spain and inform Ireland it wished to reopen its embassy in Dublin. (Agencies)
 
 Edited by Cecil Wong
-
-> 原文出處：[New Israel FM acknowledges 'human tragedy' in Gaza](https://news.rthk.hk/rthk/en/component/k2/1881394-20261214.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -518,8 +458,6 @@ Serbian authorities said on Sunday that they had tightened security at key defen
 
 Edited by Cecil Wong
 
-> 原文出處：[Serbia tightens security as blast toll rises to 14](https://news.rthk.hk/rthk/en/component/k2/1881393-20261214.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Iran says mines hit five tankers in Strait of Hormuz
@@ -530,15 +468,13 @@ Iran says mines hit five tankers in Strait of Hormuz
 
 2026-12-14 HKT 06:42
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881392_1_20261214064244.jpg&q=75" alt="The US Central Command has rejected Iran&#x27;s claim that five tankers have hit mines in the Strait of Hormuz. File photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881392_1_20261214064244.jpg&q=75" alt="The US Central Command has rejected Iran's claim that five tankers have hit mines in the Strait of Hormuz. File photo: Reuters"></div>
 
 The US Central Command has rejected Iran's claim that five tankers have hit mines in the Strait of Hormuz. File photo: Reuters
 
 Five tankers have struck naval mines and caught fire in the Strait of Hormuz since the early hours of Sunday, Iran's Revolutionary Guards navy said in two separate statements, although the US Central Command said no ships were hit. "NO ships have ever hit sea mines while transiting internationally recognised traffic lanes in the Strait of Hormuz," the command said on X. "All primary transit routes through the strait were cleared of sea mines by US forces earlier this year and remain clear today," it added. The Guards said the incidents occurred despite US military aircraft escorting some of the vessels. In an initial statement, the Guards said one tanker was hit in the eastern part of the strait and two others north of Ghannam Island, off Oman's Musandam Peninsula, while using routes Iran considers unauthorised. A second statement published later on Sunday said: "One of these tankers was in the northern area of Qeshm Island, and the other was in the eastern part of the Strait of Hormuz. Both were engulfed in flames and explosions after colliding with naval mines." The Revolutionary Guards also said the US military had lost an MQ-9 drone overnight and that Iranian forces captured a US MQM-170 drone on Sunday in airspace over Iran's Qeshm Island. The Pentagon and the US Central Command did not immediately reply to a request for comment on the drones. (Reuters)
 
 Edited by Cecil Wong
-
-> 原文出處：[Iran says mines hit five tankers in Strait of Hormuz](https://news.rthk.hk/rthk/en/component/k2/1881392-20261214.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -553,8 +489,6 @@ President Xi arrives in Miami for G20 summit
 President Xi Jinping on Sunday arrived in Florida for the G20 summit hosted by Donald Trump. This marks President Xi's second visit to the United States this year and 12th attendance at the G20 summit since 2013. During Xi's previous visit in September, the two leaders agreed to support each other in hosting the Apec Economic Leaders' Meeting and the G20 Summit. When China held the Apec meeting in November, Trump attended the event. Trade tensions and the intractable Ukraine conflict likely to top the agenda in Florida. Weakened at home by the Democratic rout of his Republican party in the US midterms, President Trump is seeking to show he is still a force to be reckoned with on the world stage. But hopes for a breakthrough on Russia's war in Ukraine have receded since the US leader admitted that Russian President Vladimir Putin would not be coming to the talks at a Trump-owned golf resort in Florida. Instead, the Russian leader "will be going through Zoom," Trump told reporters on the tarmac of his namesake airport in West Palm Beach on Saturday night. Hundreds of supporters lined the streets near the airport with red banners to welcome Xi, whom Trump will host for a separate dinner after the summit closes. Mexican President Claudia Sheinbaum arrived on a commercial flight, and was welcomed by supporters at the airport. Putin has not attended a meeting of the Group of 20 leading economies in person since 2019. Ukrainian President Volodymyr Zelensky has notably not been invited, with Trump telling reporters that he "is not a member of the G20... there's a difference." The US leader said on Friday he had negotiated two holiday truces in the conflict. Zelensky said on Sunday world leaders "must not forget who the aggressor really is," referring to Russia. "It is important that our partners do not forget this obvious truth when deciding whether to support Ukraine." Trump is hosting the G20 at his National Doral club, where visiting leaders will be able to see a supersized golden statue of the 80-year-old that was installed this year. The choice of venue has sparked accusations of a conflict of interest between the presidency and billionaire Trump's family businesses. Several foreign delegations have opted not to stay there. US officials have been playing down Trump's "small bilateral dinner" with Xi at the end of the G20 on Tuesday. "The two leaders will continue to set the tone for a fair and reciprocal economic relationship," said White House Deputy Press Secretary Anna Kelly, adding that "we are not expecting any announcements from this event." Their fourth meeting of the year could pave the way for an extension of a trade truce between the world's two largest economies. But specific issues, including the scandal engulfing AI chip giant Nvidia, are unlikely to be discussed, US officials said. Trump, who has declared a "Golden Age of America" despite voter anger over the cost of living, is keen to use the US-hosted summit to focus on the world economy. However, the turbulent global situation will loom over leaders amid the chandeliers and gold decor at Doral. Trump is expected to discuss the Ukraine war with G20 leaders. "The president's working very hard to help get a conclusion to that war," a senior US official told reporters. Trump will sign a trade deal with Vietnam and there is a "good chance" of a US deal with India, although agreements with Mexico and Canada are not expected. The Iran war will also cast a shadow over the summit. Saudi Arabia's Crown Prince Mohammed bin Salman, whose country is a G20 member, cancelled plans to travel to Miami as his country faces near-daily attacks by Iran-backed Houthis. Trump is set to host the traditional summit dinner on Monday night at his Mar-a-Lago seaside home-and-club in Palm Beach, which is 110 kilometres up the coast from Doral, prompting major road closures. "There's going to be a big, long family-like table where people are going to speak," a US official said. (Xinhua/AFP)
 
 Edited by Cecil Wong
-
-> 原文出處：[President Xi arrives in Miami for G20 summit](https://news.rthk.hk/rthk/en/component/k2/1881391-20261214.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -572,8 +506,6 @@ Workers put up fencing near a compound where a tiger that escaped from a zoo was
 
 A tiger that escaped from a wildlife centre and eluded rescuers for eight days was finally caught on Sunday in the capital of India’s southern Tamil Nadu state. Rescuers tranquilised the ageing and injured tiger with a dart gun and caught it while taking precautions to protect both the animal and nearby residents, the Tamil Nadu Forest Department said in a statement. The 12-year-old male tiger is now under veterinary observation, it said. The tiger, known by its tag as T37, escaped from a wildlife rescue centre at the Arignar Anna Zoological Park in Chennai on December 5. The animal changed direction repeatedly and disappeared into the forest as search teams struggled to track it down. On Friday, officials struck it with a tranquiliser dart, but it again evaded rescuers. “The tiger is in good health,” RV Ranjithkumar, the state’s forest minister, said in a social media post, He said a detailed investigation would examine how the tiger managed to escape, while security at the rescue centre will be strengthened. The tiger was first captured in September with an injured leg and weakened hunting abilities in the Nilgiri Hills in an operation that lasted 29 days, after the animal was blamed for killing two people. The tiger was later transferred to the Chennai rescue centre. Hundreds of rescuers, trackers, police officers and commandos joined the search, with teams deploying thermal-imaging drones and specially trained kumki elephants to help locate it. Kumki elephants are specially trained to help rescuers navigate forests and assist in capturing wild animals. The search operation also became the subject of a legal debate after a court in Tamil Nadu ordered forest officials to capture it alive rather than kill it. Officials said the court intervened after the forest department’s order to hunt the animal was misinterpreted as a kill order. Restaurants, brands and even the state police department had turned to social media to post AI-generated images of the elusive tiger. Although some criticised making light of the search operation, others hoped the sudden burst of interest would lead to broader conversations about wildlife conservation in the country. India, home to more than 70 percent of the world’s wild tigers, protects the animals through strict wildlife laws and 58 dedicated reserves. Some 3,682 tigers were estimated to be in the country, according to India’s tiger census in 2022. Experts say conservation efforts have helped their numbers to recover, but growing encounters with humans pose fresh challenges. (AP)
 
-> 原文出處：[Elusive tiger caught in India after frustrating search](https://news.rthk.hk/rthk/en/component/k2/1881369-20261213.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Evening News on TV32 - Dec 13
@@ -589,8 +521,6 @@ Evening News on TV32 - Dec 13
 - President Xi Jinping heads to Miami for the G20 summit. - John Lee joins a ceremony to mark Nanjing Massacre National Memorial Day. - And Serbia begins three days of mourning for the victims of a massive factory blast.
 
 Top stories for Sunday, Dec 13, 2026
-
-> 原文出處：[Evening News on TV32 - Dec 13](https://news.rthk.hk/rthk/en/component/k2/1881366-20261213.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -608,8 +538,6 @@ Sun Dong says Lai Ka-ying is currently undergoing quarantine medical checks and 
 
 Technology minister Sun Dong on Sunday said more astronauts from the two SARs could have the opportunity to join the nation's space missions, as the aerospace industry advances and strengthens international cooperation. Sun's comments came after Hong Kong astronaut Lai Ka-ying completed her mission on the nation's Tiangong space station in late November. Speaking on a television programme, Sun said that Lai is currently undergoing quarantine medical checks and health recovery. He noted that authorities are maintaining close contact with the mainland, and did not rule out the possibility of Lai returning to Hong Kong next year. "I believe that in the future, as our nation's space programme continues to advance – especially as it becomes more open and places greater emphasis on international cooperation – there will definitely be opportunities for the nation to select astronauts from the Hong Kong and Macau regions again," he said. "I also hope that many of our young people in Hong Kong will get ready to join our nation's space industry in the future." Meanwhile, Sun pointed out on his online blog that two pilot production lines had successfully launched at the Hong Kong Microelectronics Research and Development Institute over the past week. He said the institute's pilot lines are expected to handle over 50 project trial production requests annually, covering research and development, small-scale trials, pilot runs, and low-volume production. Sun also said that prior to the launch of the pilot lines, the institute had already secured industry cooperation agreements worth tens of millions of dollars, demonstrating market demand for pilot services. He said that the launch of the pilot lines will enable a new collaborative model that leverages Hong Kong’s alignment with international markets and standards alongside the Greater Bay Area's comprehensive supply chain. The minister said this would allow the two regions to achieve coordinated development in the semiconductor sector.
 
-> 原文出處：[More space missions for HKers in future: tech chief](https://news.rthk.hk/rthk/en/component/k2/1881352-20261213.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### President Xi Jinping leaves for G20 summit in Miami
@@ -626,8 +554,6 @@ Xi Jinping will be meeting Donald Trump for a fourth time this year in Miami. Fi
 
 President Xi Jinping left Beijing on Sunday to attend the G20 summit in Miami and meet his US counterpart Donald Trump. It would be the fourth meeting in 2026 between the leaders of the world's two biggest economies. Xi's entourage includes Cai Qi, a member of the Standing Committee of the Political Bureau of the Communist Party of China Central Committee, Foreign Minister Wang Yi, and Vice Premier He Lifeng. The two leaders will have dinner together on Tuesday night. In an editorial published soon after Xi took off from the capital, Xinhua News Agency wrote that the upcoming Miami summit provides the leaders with a precious opportunity to reinvigorate the spirit of solidarity and cooperation. Trump, meanwhile, has said that Russian president Vladimir Putin would join the G20 summit via video link. "President Putin will be working, will be going through Zoom," Trump said. (Xinhua/AFP)
 
-> 原文出處：[President Xi Jinping leaves for G20 summit in Miami](https://news.rthk.hk/rthk/en/component/k2/1881354-20261213.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### FS vows financial support for blueprint policies
@@ -643,8 +569,6 @@ FS vows financial support for blueprint policies
 Paul Chan says Hong Kong must manage its finances prudently. Photo courtesy of Paul Chan’s blog
 
 Financial Secretary Paul Chan on Sunday said the public consultation for the 2027-28 Budget has started. Writing in his weekly blog, Chan said the government would make sure that policies set out in the city's first five-year plan and the Policy Address are matched with corresponding financial resources. The Budget, to be delivered on February 24, would invest in infrastructure and industries to boost long-term competitiveness, while also addressing livelihood needs such as healthcare, education and social services, he said. Chan said technological change was driving industrial transformation, changing every aspect of life. The government would think about how to use public resources precisely and promote technological innovation to facilitate people’s daily lives and create better job opportunities, he said. The finance chief said the national 15th Five-Year Plan and the city’s five-year blueprint had offered important guidance to the preparation of the Budget. The Central Economic Work Conference held in Beijing earlier had also provided the city with the latest national-level development direction of boosting domestic demand and employment, which is of great significance to the SAR’s high-quality development, he added. Chan noted that Hong Kong’s economy had expanded by 5.1 percent year-on-year in the first three quarters, and growth for the year as a whole is expected to be the fastest in five years. However, he said the pace and extent of growth vary across sectors, with some industries facing rising costs and keener competition. He added that the rapid growth of AI had also brought new opportunities as well as challenges to the job market. Against this backdrop, authorities should consider how to assist various sectors in transforming and seizing business opportunities, enabling more small and medium-sized enterprises to make good use of AI and digital tools, and strengthening support for the working population, Chan said. He went on to say that Hong Kong must manage its finances prudently given a complex and volatile external environment.
-
-> 原文出處：[FS vows financial support for blueprint policies](https://news.rthk.hk/rthk/en/component/k2/1881349-20261213.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -664,8 +588,6 @@ The Labour Department on Sunday said it was highly concerned about a fatal work 
 
 Last updated: 2026-12-13 HKT 21:59
 
-> 原文出處：[One dead, one rescued after construction accident](https://news.rthk.hk/rthk/en/component/k2/1881343-20261213.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Officials pay tribute to Nanjing Massacre victims
@@ -679,8 +601,6 @@ Officials pay tribute to Nanjing Massacre victims
 Chief Executive John Lee attended a ceremony on Sunday to commemorate the Nanjing Massacre National Memorial Day at the Central Government Offices. The ceremony began at 10am with the playing of the national anthem, followed by two minutes of silence. During the ceremony, Lee laid a wreath, led participants in a bow of respect to the victims, and signed a memorial book. Those in attendance included the director of Beijing's liaison office in Hong Kong, Zhou Ji, former chief executives Donald Tsang and Carrie Lam, senior government officials, Executive Council members and lawmakers. In a social media post, Lee said the SAR government would continue to promote patriotic education so that the younger generation could remember history, carry forward national spirits and cherish the hard-won peace. On the mainland, a national memorial ceremony for the victims of the massacre was held at the Memorial Hall of the Victims in Nanjing Massacre by Japanese Invaders in Nanjing on Sunday morning. During the ceremony, the national flag was lowered to half-mast and wreaths were laid to pay tribute to the victims.
 
 Edited by Tony Sabine
-
-> 原文出處：[Officials pay tribute to Nanjing Massacre victims](https://news.rthk.hk/rthk/en/component/k2/1881335-20261213.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -700,8 +620,6 @@ Secretary for Innovation, Technology and Industry Sun Dong on Sunday said the Ho
 
 Edited by Tony Sabine
 
-> 原文出處：[HKIRC to launch real-time cyber threat alerts](https://news.rthk.hk/rthk/en/component/k2/1881334-20261213.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Vance declares 'era of globalisation is over'
@@ -712,15 +630,13 @@ Vance declares 'era of globalisation is over'
 
 2026-12-13 HKT 11:30
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881332_1_20261213113010.jpg&q=75" alt="In a speech to US executives from some of America&#x27;s biggest companies, JD Vance said the era of unfettered global trade was drawing to a close. Photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881332_1_20261213113010.jpg&q=75" alt="In a speech to US executives from some of America's biggest companies, JD Vance said the era of unfettered global trade was drawing to a close. Photo: Reuters"></div>
 
 In a speech to US executives from some of America's biggest companies, JD Vance said the era of unfettered global trade was drawing to a close. Photo: Reuters
 
 US Vice President JD Vance proclaimed the end of globalism in an address to American industry executives in Florida on Saturday ahead of next week's G20 leaders summit, and said companies needed to better reward employees or face revolt. Vance, 42, who has sought to position himself as US President Donald Trump's successor, emphasised the need for a new brand of economic populism, urging companies to offer workers perks such as stock ownership as artificial intelligence encroaches on jobs. "So let me say it loud and clear today: The era of globalism is over," Vance told the G20 Business Roundtable event on the sidelines of a meeting of leaders from the world's biggest economies. Vance this month offered his clearest vision yet for a possible 2028 presidential campaign, while saying the Republican Party and administration have not done enough to address voters' economic frustrations, corporations also must do more on that front, he said on Saturday. "Either industry leaders, like all of you, will allow your countrymen to share in the prosperity they helped you create, or we're going to get socialism," Vance said. "I think that is really the path before us ... make sure the economy produces enough good jobs, enough steady hours, enough good benefits, and enough pay increases so that every American who works hard and plays by the rules can support a family." He urged executives to give employees a stake in their companies' success by offering them equity. "Make sure the executives aren't the only ones getting stock," he said. "Give ownership to the workers on the line, at the counter, to the guys driving the trucks." The Business Roundtable did not respond to a request for comment. During remarks at the event at Trump's golf club near Miami, Vance invoked former US president Ronald Reagan, whom Republicans revere for his stance against big government and espousal of conservative values, while drawing a line to Trump and himself. Even Democrats have moved closer to Reagan's vision, Vance said, citing former president Bill Clinton's 1996 statement that "the era of big government is over." The vice president pointed to some Democrats' support for moves to bring manufacturing back to the US. "And virtually no member of Congress will stand up and celebrate an offshored factory as the efficient relocation of capital that benefits us all," he said, adding that Trump's "Make America Great Again" initiatives have won the day. Immediately after last month's midterm elections in which Democrats made big gains, Vance identified war with Iran as the main cause of Republican losses. He has since shifted his messaging to focus on economic issues behind voter discontent. Vance has not said he will run for president in 2028, but polls indicate he is a frontrunner among possible Republican candidates, along with Secretary of State Marco Rubio, a Florida native who has strong support among Latinos. In recent remarks, and again on Saturday, Vance has seized on concern about unregulated AI and high healthcare costs. As technology continues to improve companies' output, employees must not be left behind, he said. "If that boom in productivity isn't accompanied by an increase in workers' wages, then we will have built the most productive economy in the history of the world, and the angriest population in the world to go along with it," he said. "That is a dangerous combination, my friends." (Reuters)
 
 Edited by Tony Sabine
-
-> 原文出處：[Vance declares 'era of globalisation is over'](https://news.rthk.hk/rthk/en/component/k2/1881332-20261213.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -740,8 +656,6 @@ India has agreed to buy Canadian crops like lentils and yellow peas up to a cert
 
 Edited by Tony Sabine
 
-> 原文出處：[Canada, India agree to slash or eliminate most tariffs](https://news.rthk.hk/rthk/en/component/k2/1881331-20261213.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Thousands rally against AfD party's rise to power
@@ -760,8 +674,6 @@ Tens of thousands of Germans protested nationwide on Saturday against the far ri
 
 Edited by Tony Sabine
 
-> 原文出處：[Thousands rally against AfD party's rise to power](https://news.rthk.hk/rthk/en/component/k2/1881320-20261213.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Fundraising drive, rallies for family of slain chef
@@ -776,8 +688,6 @@ An online fundraiser for the family of Chinese chef Liang "Jacky" Jiecai, whose 
 
 Edited by Tony Sabine
 
-> 原文出處：[Fundraising drive, rallies for family of slain chef](https://news.rthk.hk/rthk/en/component/k2/1881316-20261213.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Man City, Liverpool stumble in pursuit of Arsenal
@@ -788,15 +698,13 @@ Man City, Liverpool stumble in pursuit of Arsenal
 
 2026-12-13 HKT 07:47
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881315_1_20261213074715.jpg&q=75" alt="Manchester City&#x27;s Erling Haaland shoots at goal at the Etihad Stadium. Photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881315_1_20261213074715.jpg&q=75" alt="Manchester City's Erling Haaland shoots at goal at the Etihad Stadium. Photo: Reuters"></div>
 
 Manchester City's Erling Haaland shoots at goal at the Etihad Stadium. Photo: Reuters
 
 Manchester City squandered a golden chance to crank up the pressure on Premier League leaders Arsenal on Saturday after being held to a 3-3 draw by Chelsea while toothless Liverpool also fluffed their lines. The Etihad witnessed a thrilling see-saw match between City and Chelsea, but Erling Haaland will rue a glaring miss in the dying seconds. City boss Enzo Maresca was facing Chelsea for the first time since his acrimonious exit from Stamford Bridge in the middle of last season. His former club drew first blood when Levi Colwill turned the ball home in the 20th minute following a clever free-kick routine. But the home team, who came into the match with just two wins from 11 games in all competitions, came out firing after the break. Haaland swept home Jeremy Doku's cross for his 125th Premier League goal in the 52nd minute. Ten minutes later they were ahead after Elliot Anderson danced through the Chelsea defence and hit a beautifully weighted cross for Iliman Ndiaye to finish. City were now well on top but the game still had plenty of twists and turns to come. Chelsea drew level against the run of play after England forward Morgan Rogers rose at the near post and glanced home and Cole Palmer put them back in front, with his goal given following a long VAR check. But the visitors' celebrations were cut short when Colwill scored an own goal after colliding with his goalkeeper Emiliano Martinez. The officials announced there would be 11 minutes of stoppage time. Martinez was called into action to keep out a deflected Ndiaye effort and Haaland blazed over with the goal at his mercy. City are three points behind Arsenal, who have a game in hand, while Liverpool are a further two points back after a frustrating goalless draw against Leeds. The Reds have now won just three out of their eight Premier League home games this season and forward Alexander Isak has gone off the boil after an impressive start to the season. The Reds were keen to make amends after last week's 3-0 hammering by Chelsea and a late collapse against Porto in midweek. Liverpool created plenty of openings, but they were thwarted by a stubborn defence, and James Trafford impressed in the visitors' goal. "I'm frustrated," said Liverpool boss Andoni Iraola. "It's another of those games, no? We should have won it, had enough chances to, but didn't win it. "Two points we're definitely going to miss, I liked the spirit, Leeds is not an easy team, we had clear chances to score goals but haven't done it." Elsewhere on Saturday, Newcastle blew away Ipswich with three goals in the opening nine minutes. Newcastle boss Matthias Jaissle called for a reaction from his team after last week's painful loss to neighbours Sunderland and his team delivered in spectacular style. Belgium international Matias Fernandez-Pardo opened the scoring in the first minute and dinked home a second shortly afterwards. Dara O'Shea turned the ball into his own net in the ninth minute after Joelinton played the ball back across the box following a Fernandez-Pardo cross. Ipswich were unable to respond and end the day in the bottom three, with pressure mounting on manager Gary O'Neil. Brentford are up to fourth in the table after a 2-0 win at Fulham's Craven Cottage ground, with goals from Jaidon Anthony and Keane Lewis-Potter. Arsenal, who are winless in their past six games in all competitions, host Bournemouth on Sunday. (AFP)
 
 Edited by Tony Sabine
-
-> 原文出處：[Man City, Liverpool stumble in pursuit of Arsenal](https://news.rthk.hk/rthk/en/component/k2/1881315-20261213.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -816,8 +724,6 @@ The East Coast Rail Link connects the east and west coasts of peninsula Malaysia
 
 After a decade in the making, Malaysia's China-backed, US$18 billion railway began operations on Saturday, in a milestone for Beijing's Belt and Road Initiative. The 665-kilometre East Coast Rail Link (ECRL) project, connecting northeastern Malaysia to the Strait of Malacca, was scrapped in 2018 by then-prime minister Mahathir Mohamad but was revived a year later. Malaysia estimates total costs of around 75 billion ringgit, including about 50 billion ringgit for construction. Prime Minister Anwar Ibrahim said on Saturday that the rail link is a significant project, not only for Malaysia but also for the Asean region and Asia. "We are not merely talking about a single project, the ECRL. We are talking about maintaining and further strengthening bilateral relations, particularly as we face an uncertain political environment and increasingly heated geopolitical tensions," he said. National People's Congress Standing Committee vice chairman Xiao Jie, said the rail link would create economic opportunities and improve the lives of residents. Built by China Communications Construction, the link connects Port Klang on the west coast with Kota Bharu in the northeastern state of Kelantan. Initial services will run between Gombak, near Kuala Lumpur, and Kota Bharu, cutting travel time between the cities to about four hours, compared to seven by road. The link is expected to carry 1.4 million passengers annually from 2027, according to project owner Malaysia Rail Link. In October, Anwar said Malaysia and China had agreed to extend the railway to the Thai border, potentially connecting it to other China-backed rail projects in the region. Premier Li Qiang said in 2024 the move could help realise a proposed pan-Asia railway from Kunming to Singapore. (Reuters)
 
-> 原文出處：[Malaysian railway rolls in new link for Belt and Road](https://news.rthk.hk/rthk/en/component/k2/1881280-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Death toll rises, injuries top 1700 after Serbia blast
@@ -836,8 +742,6 @@ A series of blasts ripped through an explosives manufacturer in a suburb of Serb
 
 Last updated: 2026-12-12 HKT 23:26
 
-> 原文出處：[Death toll rises, injuries top 1700 after Serbia blast](https://news.rthk.hk/rthk/en/component/k2/1881301-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Evening News on TV32 - Dec 12
@@ -853,8 +757,6 @@ Evening News on TV32 - Dec 12
 - Powerful explosions rip through an industrial area in Serbia, injuring over 700 people. - Authorities launch a probe after a man was found dead inside a toilet cubicle three days after he went for a jog. - Shoppers flock to Victoria Park as the annual Hong Kong Brands and Products Expo opens.
 
 Top stories for Saturday, Dec 12, 2026
-
-> 原文出處：[Evening News on TV32 - Dec 12](https://news.rthk.hk/rthk/en/component/k2/1881299-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -872,8 +774,6 @@ Palestinian boys stand on a front-end loader as Palestinians search for missing 
 
 Israeli strikes in Gaza on Saturday killed four people including a man and his pregnant wife, the territory's civil defence agency said. When asked by AFP, the Israeli military confirmed "strikes targeting military operatives" in both areas, without immediately providing further details. The strikes came on Gadi Eisenkot's second full day as Israel's new prime minister, with the former military chief promising changes from predecessor Benjamin Netanyahu, but vowing to keep up strikes on Gaza to destroy Hamas's capabilities. Israeli strikes on Friday killed 11 people including a young girl in the war-shattered Palestinian territory, according to the civil defence agency, which provides rescue services. In the early hours of Saturday, the civil defence said a man and his pregnant wife were killed and three people were injured in Israeli bombardment on a tent for displaced people west of Khan Yunis in southern Gaza. Nearby Nasser Hospital confirmed receiving the bodies of a man and his pregnant wife, both in their 30s. It said the deceased woman underwent surgery, after which her baby was placed in an incubator. Another Israeli airstrike near an intersection in central Gaza City killed two people and injured several others, the civil defence said. Civil defence spokesman Mahmoud Bassal said at least 15 people had been killed since dawn on Friday. "The escalation of Israeli aggression continues, despite expectations that it might subside particularly following the departure of Netanyahu and the formation of a new government," he said. More than 1,720 Palestinians have been killed in Gaza since the ceasefire, according to an AFP tally based on Gaza's health ministry, whose figures are considered reliable by the United Nations. The Israeli military said it had killed on Friday an Islamic Jihad commander "who was presented as a basketball player in the national Palestinian team". Musa's death brought the number of people killed from Palestinian sporting, youth and scouting movements in Gaza since the war began over three years ago to 1,023, the Palestine Olympic Committee said. (AFP/Reuters)
 
-> 原文出處：[Israel strikes in Gaza kill pregnant woman, 3 others](https://news.rthk.hk/rthk/en/component/k2/1881294-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Pricerite and AXA hit in latest data-breach attacks
@@ -890,8 +790,6 @@ Two data breaches hit retailer Pricerite while a third hit insurer AXA. Photo mo
 
 A fresh wave of data-breach cases has hit Hong Kong, with the city’s largest home-furnishing and homeware retailer reporting two breaches and insurer AXA disclosing another. The Office of the Privacy Commissioner for Personal Data (PCPD) said it received a data-breach notification from retailer Pricerite Group on November 18. The company said it had discovered on November 9 a suspected hacking incident in which member-account data had been changed without authorisation. Preliminary information indicates the incident may affect nearly 1.4 million members. The names, email addresses and membership numbers of about 1,339,650 members may have been affected, while another 18 members may also have had their phone numbers and addresses exposed. Pricerite Group said it had suspended all application programming interface services and shut down the relevant platform as a remedial measure, and had notified all affected individuals. Meanwhile, the PCPD said it had also received a data-breach notification from Pricerite Group's subsidiary, Pricerite Home, on November 9. In that incident, the number of affected individuals has not yet been determined, but preliminary information indicates the compromised data may include names, phone numbers, addresses, shopping dates, details of goods purchased and purchase amounts. The privacy commissioner's office said it had commenced investigations into both incidents in accordance with established mechanisms. Separately, AXA said it discovered on December 8 an information-security incident involving non-customers directly using its system, which led to unauthorised access to personal data belonging to some customers in Hong Kong and Macao and related financial advisers. The company apologised to affected individuals and said the incident had not affected its customer services, with all services operating normally. AXA said it has taken measures to control the situation, suspended the operation of affected functions, strengthened system security and monitoring, and reported the incident to the relevant regulators. It is notifying affected individuals and providing the necessary assistance.
 
-> 原文出處：[Pricerite and AXA hit in latest data-breach attacks](https://news.rthk.hk/rthk/en/component/k2/1881283-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Man found dead in sports ground toilet days after jog
@@ -903,8 +801,6 @@ Man found dead in sports ground toilet days after jog
 2026-12-12 HKT 17:48
 
 The Leisure and Cultural Services Department has launched an investigation after a 45-year-old man was found dead inside a toilet cubicle in Cheung Sha Wan. The man, surnamed Au Yeung, is believed to have gone running at Sham Shui Po Sports Ground on Tuesday night before he was found dead in the cubicle about three days later. Police said uniformed officers were carrying out duties at the venue when they found him at around 2.30pm on Friday. He was suspected to have fainted or collapsed inside the cubicle. He was certified dead at the scene, and the cause of death is pending an autopsy. Officers said the man’s belongings were found in the sports ground’s changing room earlier this week and sent to police as lost property. In response to enquiries, the LCSD said it was deeply saddened by the incident and offered its deepest condolences to the man’s family. The department said it has launched an in-depth internal investigation and will seriously handle any violations or negligence that it finds. It said there are guidelines in place requiring venue staff to conduct regular, scheduled inspections of facilities under their management and to report any abnormalities to superiors immediately for follow-up action. The LCSD added that it is highly concerned about the incident, has immediately reviewed and strengthened inspections at the venue, and is fully cooperating with the police investigation.
-
-> 原文出處：[Man found dead in sports ground toilet days after jog](https://news.rthk.hk/rthk/en/component/k2/1881278-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -922,8 +818,6 @@ Christine Choi says universities with more diversified and stable funding plans 
 
 Secretary for Education Christine Choi said bids for the three sites in the Hung Shui Kiu University Town show strong interest from institutions. Speaking on Commercial Radio on Saturday, she said bids for the three campus sites at Hung Shui Kiu, the first of the Northern Metropolis university towns to be launched, would be closely evaluated by a vetting panel led by Chief Secretary Eric Chan. Choi said the panel would assess each institution's reputation as well as academic research track record, alongside its development phasing and how well its timeline aligns with local industrial development. She stressed that financing would be key and that institutions with more diversified and stable funding plans would score higher in assessments. "They cannot rely solely on government funding," Choi stressed. "We view our support as an encouragement, so in the long run, institutions really need to have diversified sources." The government is offering loans of up to HK$10 billion to help cover campus construction costs. Choi added that the vetting panel wants institutions to offer programmes tailored to the broader interests of the tech hub, supporting "industry-education integration and the alignment of industry, academia, and research". A total of around 26 hectares are up for grabs in the three Hung Shui Kiu University Town sites, with allocation results expected early next year.
 
-> 原文出處：[Hung Shui Kiu 'drawing strong interest from unis'](https://news.rthk.hk/rthk/en/component/k2/1881282-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Brands and products expo opens with 'rich rewards' vow
@@ -935,8 +829,6 @@ Brands and products expo opens with 'rich rewards' vow
 2026-12-12 HKT 15:54
 
 Crowds gathered at Victoria Park on Saturday for the opening of the annual Hong Kong Brands and Products Expo, a 24-day event featuring 11 themed zones and more than 900 booths. Organised by the Chinese Manufacturers’ Association of Hong Kong, this year’s expo includes zones dedicated to ginseng, dried seafood and soup packs; beauty and healthcare; and living and household goods. The first day featured the expo’s diamond jubilee lucky bag promotion, with limited HK$1 lucky bags – including abalone, lingzhi or hairy crab sets – going on sale in small quantities on a first-come, first-served basis. Among those waiting was a visitor, Wan, who said she had been queuing since Friday night in the hope of snagging one of the limited HK$1 lucky bags. "I only brought a small cart so I won't be able to buy too much," she said. Another visitor, Hung, said he arrived around 7am just for fun to see whether he could grab a lucky bag. "I also want to buy a gas water heater. It is the Brands and Products Expo so I decided to check it out," he said. "I checked the prices and it should be about HK$10,000." Speaking at the opening ceremony, association president Wingco Lo said exhibitors had prepared a wide range of discounts and special offers. "To give back to the public, exhibitors have prepared massive discounts and offers this year, and organisers have arranged rich rewards worth more than HK$4 million in total, using real offers to thank everyone for their support over the years," he said. Lo added that this year’s expo also introduces new technology, including three artificial intelligence robots that will interact with visitors. Chief Executive John Lee also officiated at the opening ceremony and later visited the stalls, buying more than HK$3,400 worth of goods. Lee said he had purchased items including noodles, dried shiitake mushrooms and meatballs at his wife’s request. He described his shopping trip as fruitful and said the expo marked the beginning of a series of festive events in the city, including WinterFest and the New Year countdown show. The expo is open daily from 11am to 9pm, with the final day on January 4 closing an hour earlier at 8pm.
-
-> 原文出處：[Brands and products expo opens with 'rich rewards' vow](https://news.rthk.hk/rthk/en/component/k2/1881267-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -954,8 +846,6 @@ The Boston Celtics celebrate the win over the San Antonio Spurs in Indianapolis.
 
 Paul George scored 22 points to spark the Boston Celtics over San Antonio 94-84 in the NBA Cup final, delivering Spurs superstar Victor Wembanyama another heartbreaking defeat. George scored 15 points in the fourth quarter to deny a Spurs fightback while Derrick White added 19 and Boston's defensive work shined at Hinkle Fieldhouse in Indianapolis on Friday. Boston's Jayson Tatum, who was named the cup's most valuable player, added 14 points, 18 rebounds and seven assists while reserve Baylor Scheierman contributed 14 points and 10 rebounds for the Celtics. "It's just a unique opportunity," Tatum said. "We talk all the time about trying to simulate a playoff atmosphere, trick your mind in December to get ready for April, May and June, and that's what we did." Each Celtics player received US$604,985 in prize money plus early season bragging rights in the fight to June's NBA Finals. "What separated the guys was their competitive character and connection," Celtics coach Joe Mazzulla said. "They take great ownership. They care about the details. They care about each other." It was the third consecutive championship game loss for French star Wembanyama. The versatile 2.24-metre center and the Spurs lost last year's NBA Cup final and last season's NBA Finals to New York. Wembanyama scored 30 points on 12-of-22 shooting but hit only 2-of-9 from three-point range. He also added 14 rebounds in a losing cause and said the Spurs learned "a lot" from the loss. "They shot 35 percent from the field. Neither team shot well. Or both teams guarded well maybe. "But they got 17 offensive rebounds and we got five. They had 19 more shots than us and against a team that plays good basketball like them, that won't go. That won't cut it." (AFP)
 
-> 原文出處：[Celtics down Spurs to deny Wemby yet another NBA Cup](https://news.rthk.hk/rthk/en/component/k2/1881268-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### At least 700 injured in blasts at Serbian factory
@@ -969,5 +859,3 @@ At least 700 injured in blasts at Serbian factory
 Overnight blasts at a Serbian military explosives factory near the country's capital injured at least 700 people, a Belgrade hospital doctor told state television RTS on Saturday, with an official saying some deaths were feared. "I can confirm that there are fatalities," said Luka Causic, the head of the national emergency services. "A member of the firefighting unit died a hero. So far, around 700 people have been injured." The blasts at the explosives factory, less than 30 kilometres from Belgrade, forced the evacuation of residents. The blast occurred around 3.30am at a Prva Iskra factory warehouse in the town of Baric. Several smaller explosions followed the first. Local media published photos of a huge fire at the scene. N1 television reported that the local seismology institute registered a tremor from the blast. Emergency services sent teams as the blast shattered houses in the vicinity. Emergency official Luka Causic said, “there is hardly a house that wasn’t damaged.” (Agencies) _____________________________
 
 Last updated: 2026-12-12 HKT 16:40
-
-> 原文出處：[At least 700 injured in blasts at Serbian factory](https://news.rthk.hk/rthk/en/component/k2/1881273-20261212.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾｜自動轉載整理，如有出入以原文為準

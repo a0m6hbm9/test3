@@ -12,8 +12,6 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
 
-> 原文出處：[韩片《可能的爱情》获波士顿及旧金山影评人协会奖](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91547)｜授權：版權屬韓國廣播公司（KBS）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 12月14日主要外汇牌价和韩国综合股价指数
@@ -29,8 +27,6 @@
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
-
-> 原文出處：[12月14日主要外汇牌价和韩国综合股价指数](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91546)｜授權：版權屬韓國廣播公司（KBS）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -48,8 +44,6 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
 
-> 原文出處：[韩国四大宫殿、宗庙及朝鲜王陵年参观人数即将突破2000万人次](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91545)｜授權：版權屬韓國廣播公司（KBS）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 韩三分之二国民无宗教信仰 宗教人口占比10年间下降9.1个百分点
@@ -65,8 +59,6 @@
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
-
-> 原文出處：[韩三分之二国民无宗教信仰 宗教人口占比10年间下降9.1个百分点](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91544)｜授權：版權屬韓國廣播公司（KBS）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -84,8 +76,6 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
 
-> 原文出處：[李在明任命韩俊镐为行政安全部长官、姜由桢为文化体育观光部长官](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91543)｜授權：版權屬韓國廣播公司（KBS）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 双子座流星雨14日晚上演 每小时流星数最多可达150颗
@@ -101,8 +91,6 @@
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
-
-> 原文出處：[双子座流星雨14日晚上演 每小时流星数最多可达150颗](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91542)｜授權：版權屬韓國廣播公司（KBS）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -120,8 +108,6 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
 
-> 原文出處：[韩去年新婚夫妇数量十年来首次增加 无子女新婚夫妇占比近一半](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91541)｜授權：版權屬韓國廣播公司（KBS）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 韩美防长将于15日在美举行会谈 战时作战指挥权移交问题受关注
@@ -137,8 +123,6 @@
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
-
-> 原文出處：[韩美防长将于15日在美举行会谈 战时作战指挥权移交问题受关注](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91540)｜授權：版權屬韓國廣播公司（KBS）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -156,8 +140,6 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
 
-> 原文出處：[韩国围绕弹劾大法院院长的舆论战升级 执政党主导通过韩俊镐人事听证报告](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91539)｜授權：版權屬韓國廣播公司（KBS）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 韩国前行政安全部长官李祥敏终审被判有期徒刑9年
@@ -173,8 +155,6 @@
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
-
-> 原文出處：[韩国前行政安全部长官李祥敏终审被判有期徒刑9年](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91538)｜授權：版權屬韓國廣播公司（KBS）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -192,8 +172,6 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
 
-> 原文出處：[北韩再次向东海发射弹道导弹 连续两天进行军事挑衅](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91516)｜授權：版權屬韓國廣播公司（KBS）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 韩国江原道山区大雪预警持续至11日 最大降雪量或达15厘米
@@ -210,8 +188,6 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
 
-> 原文出處：[韩国江原道山区大雪预警持续至11日 最大降雪量或达15厘米](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91513)｜授權：版權屬韓國廣播公司（KBS）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 李在明定于13日至19日出访 出席G20峰会并对秘鲁进行正式访问
@@ -227,5 +203,3 @@
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
-
-> 原文出處：[李在明定于13日至19日出访 出席G20峰会并对秘鲁进行正式访问](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91512)｜授權：版權屬韓國廣播公司（KBS）及公眾｜自動轉載整理，如有出入以原文為準

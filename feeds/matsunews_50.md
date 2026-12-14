@@ -52,8 +52,6 @@
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
-> 原文出處：[首次閩東語認證考試　馬祖、桃園同步登場](https://www.matsu-news.gov.tw/news/article/246863)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 縣長王忠銘赴莒光頒發當選證書
@@ -120,8 +118,6 @@ ShareThis BEGIN ShareThis END
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
-> 原文出處：[縣長王忠銘赴莒光頒發當選證書](https://www.matsu-news.gov.tw/news/article/246864)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 馬祖、金門攜手參展中國國際旅遊交易會
@@ -178,8 +174,6 @@ ShareThis BEGIN ShareThis END
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
-> 原文出處：[馬祖、金門攜手參展中國國際旅遊交易會](https://www.matsu-news.gov.tw/news/article/246866)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 停航4天後　新臺馬輪載運434人抵馬
@@ -234,8 +228,6 @@ ShareThis BEGIN ShareThis END
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
-> 原文出處：[停航4天後　新臺馬輪載運434人抵馬](https://www.matsu-news.gov.tw/news/article/246867)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 連江縣老花眼鏡配置最高補助一千元
@@ -287,8 +279,6 @@ ShareThis BEGIN ShareThis END
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Ffrontend%2Fimg%2Ftop2.png&q=75"></div>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
-
-> 原文出處：[連江縣老花眼鏡配置最高補助一千元](https://www.matsu-news.gov.tw/news/article/246838)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -344,8 +334,6 @@ ShareThis BEGIN ShareThis END
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
-> 原文出處：[東北季風連續4天停航　東引對外交通仰賴直升機](https://www.matsu-news.gov.tw/news/article/246840)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 國際藝術駐村　俄羅斯當代舞者近期進駐梅石創作
@@ -399,8 +387,6 @@ ShareThis BEGIN ShareThis END
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Ffrontend%2Fimg%2Ftop2.png&q=75"></div>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
-
-> 原文出處：[國際藝術駐村　俄羅斯當代舞者近期進駐梅石創作](https://www.matsu-news.gov.tw/news/article/246842)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -463,8 +449,6 @@ ShareThis BEGIN ShareThis END
 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
-
-> 原文出處：[東北季風增強　馬祖明起明顯降溫](https://www.matsu-news.gov.tw/news/article/246846)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -530,8 +514,6 @@ https://www.nfa.gov.tw/
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
-> 原文出處：[天冷吃鍋暖身　衛生局：慎防一氧化碳中毒](https://www.matsu-news.gov.tw/news/article/246847)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 中選會頒發當選證書　王忠銘：以韌性智慧島嶼推動縣政
@@ -585,8 +567,6 @@ https://www.nfa.gov.tw/
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Ffrontend%2Fimg%2Ftop2.png&q=75"></div>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
-
-> 原文出處：[中選會頒發當選證書　王忠銘：以韌性智慧島嶼推動縣政](https://www.matsu-news.gov.tw/news/article/246818)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -642,8 +622,6 @@ https://www.nfa.gov.tw/
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
-> 原文出處：[國防部核定連江縣睦鄰經費3400萬元](https://www.matsu-news.gov.tw/news/article/246819)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 馬祖跨年Chill晚會暖身　交旅局推線上分享抽好禮
@@ -697,8 +675,6 @@ https://www.nfa.gov.tw/
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Ffrontend%2Fimg%2Ftop2.png&q=75"></div>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
-
-> 原文出處：[馬祖跨年Chill晚會暖身　交旅局推線上分享抽好禮](https://www.matsu-news.gov.tw/news/article/246820)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -754,8 +730,6 @@ https://www.nfa.gov.tw/
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
-> 原文出處：[全國語文競賽週日登場　14位學子赴台爭取佳績](https://www.matsu-news.gov.tw/news/article/246821)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 春節遊藝活動籌備啟動　大年初一介壽廣場登場
@@ -809,8 +783,6 @@ https://www.nfa.gov.tw/
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Ffrontend%2Fimg%2Ftop2.png&q=75"></div>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
-
-> 原文出處：[春節遊藝活動籌備啟動　大年初一介壽廣場登場](https://www.matsu-news.gov.tw/news/article/246786)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -866,8 +838,6 @@ https://www.nfa.gov.tw/
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
-> 原文出處：[復興村曹起榕歡慶93歲生日　縣長溫馨祝壽](https://www.matsu-news.gov.tw/news/article/246788)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 消防職場安全衛生評鑑　連江縣獲全國特優
@@ -921,8 +891,6 @@ https://www.nfa.gov.tw/
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Ffrontend%2Fimg%2Ftop2.png&q=75"></div>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
-
-> 原文出處：[消防職場安全衛生評鑑　連江縣獲全國特優](https://www.matsu-news.gov.tw/news/article/246789)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -978,8 +946,6 @@ https://www.nfa.gov.tw/
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
-> 原文出處：[南北之星兩客船持續委託船仲出售　韓、菲及希臘業者洽詢](https://www.matsu-news.gov.tw/news/article/246793)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 軍公教加給調漲　年底前完成補發
@@ -1032,8 +998,6 @@ https://www.nfa.gov.tw/
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
-> 原文出處：[軍公教加給調漲　年底前完成補發](https://www.matsu-news.gov.tw/news/article/246760)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 北竿選舉爆現金賄選案　連江地檢署約談9人、2人交保
@@ -1085,8 +1049,6 @@ https://www.nfa.gov.tw/
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Ffrontend%2Fimg%2Ftop2.png&q=75"></div>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
-
-> 原文出處：[北竿選舉爆現金賄選案　連江地檢署約談9人、2人交保](https://www.matsu-news.gov.tw/news/article/246761)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1156,8 +1118,6 @@ ShareThis BEGIN ShareThis END
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
-> 原文出處：[臺馬之星展開年度歲修　東引航線南北之星2號代航](https://www.matsu-news.gov.tw/news/article/246762)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 北竿白沙平水尊王廟前涼亭完成修繕
@@ -1214,8 +1174,6 @@ ShareThis BEGIN ShareThis END
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
-> 原文出處：[北竿白沙平水尊王廟前涼亭完成修繕](https://www.matsu-news.gov.tw/news/article/246763)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 消防局防火管理人訓練講習　1月23、24日開課，即起報名
@@ -1265,8 +1223,6 @@ ShareThis BEGIN ShareThis END
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Ffrontend%2Fimg%2Ftop2.png&q=75"></div>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
-
-> 原文出處：[消防局防火管理人訓練講習　1月23、24日開課，即起報名](https://www.matsu-news.gov.tw/news/article/246764)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1322,8 +1278,6 @@ ShareThis BEGIN ShareThis END
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
-> 原文出處：[王忠銘：加速改善交通設施、小三通航班銜接](https://www.matsu-news.gov.tw/news/article/246740)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 小三通琅岐航線替代航班　南北海運接手營運
@@ -1375,8 +1329,6 @@ ShareThis BEGIN ShareThis END
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Ffrontend%2Fimg%2Ftop2.png&q=75"></div>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
-
-> 原文出處：[小三通琅岐航線替代航班　南北海運接手營運](https://www.matsu-news.gov.tw/news/article/246743)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1432,8 +1384,6 @@ ShareThis BEGIN ShareThis END
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
-> 原文出處：[「離島通」平台試營運　海空交通資訊一站掌握](https://www.matsu-news.gov.tw/news/article/246742)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 社論／閩東語認證考試　 馬祖母語復振新里程碑
@@ -1483,8 +1433,6 @@ ShareThis BEGIN ShareThis END
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Ffrontend%2Fimg%2Ftop2.png&q=75"></div>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
-
-> 原文出處：[社論／閩東語認證考試　 馬祖母語復振新里程碑](https://www.matsu-news.gov.tw/news/article/246859)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1536,8 +1484,6 @@ ShareThis BEGIN ShareThis END
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
-> 原文出處：[社論／消防職安做得好　地方安全更有保障](https://www.matsu-news.gov.tw/news/article/246841)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 社論／媒體行銷   提升馬祖能見度的大功臣
@@ -1587,8 +1533,6 @@ ShareThis BEGIN ShareThis END
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Ffrontend%2Fimg%2Ftop2.png&q=75"></div>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
-
-> 原文出處：[社論／媒體行銷   提升馬祖能見度的大功臣](https://www.matsu-news.gov.tw/news/article/246822)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1640,8 +1584,6 @@ ShareThis BEGIN ShareThis END
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
-> 原文出處：[社論／及早行銷明年度各鄉觀光活動](https://www.matsu-news.gov.tw/news/article/246790)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 社論／金安獎的肯定與期許
@@ -1691,8 +1633,6 @@ ShareThis BEGIN ShareThis END
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Ffrontend%2Fimg%2Ftop2.png&q=75"></div>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
-
-> 原文出處：[社論／金安獎的肯定與期許](https://www.matsu-news.gov.tw/news/article/246756)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1744,8 +1684,6 @@ ShareThis BEGIN ShareThis END
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
-> 原文出處：[社論／離島青年政策的核心是就業](https://www.matsu-news.gov.tw/news/article/246736)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 社論／離島資源有限　更應做好源頭減量
@@ -1795,8 +1733,6 @@ ShareThis BEGIN ShareThis END
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Ffrontend%2Fimg%2Ftop2.png&q=75"></div>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
-
-> 原文出處：[社論／離島資源有限　更應做好源頭減量](https://www.matsu-news.gov.tw/news/article/246707)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1848,8 +1784,6 @@ ShareThis BEGIN ShareThis END
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
-> 原文出處：[社論／導入AI工具，提升施政服務品質](https://www.matsu-news.gov.tw/news/article/246680)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 社論／幼兒健保全額補助　打造友善育兒環境
@@ -1899,8 +1833,6 @@ ShareThis BEGIN ShareThis END
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Ffrontend%2Fimg%2Ftop2.png&q=75"></div>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
-
-> 原文出處：[社論／幼兒健保全額補助　打造友善育兒環境](https://www.matsu-news.gov.tw/news/article/246657)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1952,8 +1884,6 @@ ShareThis BEGIN ShareThis END
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
-> 原文出處：[社論／感謝各領域志工對馬祖的貢獻](https://www.matsu-news.gov.tw/news/article/246636)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 社論／力求兩馬小三通航線不中斷
@@ -2003,8 +1933,6 @@ ShareThis BEGIN ShareThis END
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Ffrontend%2Fimg%2Ftop2.png&q=75"></div>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
-
-> 原文出處：[社論／力求兩馬小三通航線不中斷](https://www.matsu-news.gov.tw/news/article/246605)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2056,8 +1984,6 @@ ShareThis BEGIN ShareThis END
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
-> 原文出處：[社論／以韌性智慧為永續馬祖築基](https://www.matsu-news.gov.tw/news/article/246589)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 社論／維繫軍民一家的優良傳統
@@ -2107,8 +2033,6 @@ ShareThis BEGIN ShareThis END
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Ffrontend%2Fimg%2Ftop2.png&q=75"></div>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
-
-> 原文出處：[社論／維繫軍民一家的優良傳統](https://www.matsu-news.gov.tw/news/article/246553)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2160,8 +2084,6 @@ ShareThis BEGIN ShareThis END
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
-> 原文出處：[社論／讓塑膠袋多用一次　打造馬祖資源循環生活](https://www.matsu-news.gov.tw/news/article/246534)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 社論／選舉結束　團結開始
@@ -2211,8 +2133,6 @@ ShareThis BEGIN ShareThis END
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Ffrontend%2Fimg%2Ftop2.png&q=75"></div>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
-
-> 原文出處：[社論／選舉結束　團結開始](https://www.matsu-news.gov.tw/news/article/246511)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2264,8 +2184,6 @@ ShareThis BEGIN ShareThis END
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
-> 原文出處：[社論／步道串起馬祖的山海與人文](https://www.matsu-news.gov.tw/news/article/246487)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 社論／投下神聖一票　讓馬祖越來越好
@@ -2315,8 +2233,6 @@ ShareThis BEGIN ShareThis END
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Ffrontend%2Fimg%2Ftop2.png&q=75"></div>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
-
-> 原文出處：[社論／投下神聖一票　讓馬祖越來越好](https://www.matsu-news.gov.tw/news/article/246463)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2368,8 +2284,6 @@ ShareThis BEGIN ShareThis END
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
-> 原文出處：[社論／守護道路交通安全人人有責](https://www.matsu-news.gov.tw/news/article/246430)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 社論／離島醫療專科門診支援應制度化
@@ -2419,8 +2333,6 @@ ShareThis BEGIN ShareThis END
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Ffrontend%2Fimg%2Ftop2.png&q=75"></div>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
-
-> 原文出處：[社論／離島醫療專科門診支援應制度化](https://www.matsu-news.gov.tw/news/article/246400)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2472,8 +2384,6 @@ ShareThis BEGIN ShareThis END
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
-> 原文出處：[社論／國旅補助非萬靈丹　提升競爭力才是長久之道](https://www.matsu-news.gov.tw/news/article/246370)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 社論／讓安全成為馬祖最重要的生活底氣
@@ -2523,8 +2433,6 @@ ShareThis BEGIN ShareThis END
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Ffrontend%2Fimg%2Ftop2.png&q=75"></div>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
-
-> 原文出處：[社論／讓安全成為馬祖最重要的生活底氣](https://www.matsu-news.gov.tw/news/article/246347)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2576,8 +2484,6 @@ ShareThis BEGIN ShareThis END
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
-> 原文出處：[社論／善用低軌衛星共同契約　讓馬祖通訊韌性多一個選項](https://www.matsu-news.gov.tw/news/article/246326)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 社論／面對車輛成長　馬祖交通治理應有長遠規劃
@@ -2627,8 +2533,6 @@ ShareThis BEGIN ShareThis END
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Ffrontend%2Fimg%2Ftop2.png&q=75"></div>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
-
-> 原文出處：[社論／面對車輛成長　馬祖交通治理應有長遠規劃](https://www.matsu-news.gov.tw/news/article/246302)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2680,8 +2584,6 @@ ShareThis BEGIN ShareThis END
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
-> 原文出處：[社論／讓特色賽道成為北硬超馬的亮點](https://www.matsu-news.gov.tw/news/article/246285)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 社論／打造馬祖運動島　政府民間一起動起來
@@ -2731,5 +2633,3 @@ ShareThis BEGIN ShareThis END
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Ffrontend%2Fimg%2Ftop2.png&q=75"></div>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
-
-> 原文出處：[社論／打造馬祖運動島　政府民間一起動起來](https://www.matsu-news.gov.tw/news/article/246248)｜授權：版權屬馬祖日報社（連江縣政府）及公眾｜自動轉載整理，如有出入以原文為準

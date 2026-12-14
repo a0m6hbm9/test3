@@ -18,8 +18,6 @@
 
 有意参与义诊或欲了解详情的民众，可致电019-8173106或011-36964389询问。
 
-> 原文出處：[济兴善社施医赠药 弘扬药圣济世精神](https://www.tvsarawak.my/2026/12/14/%e6%b5%8e%e5%85%b4%e5%96%84%e7%a4%be%e6%96%bd%e5%8c%bb%e8%b5%a0%e8%8d%af-%e5%bc%98%e6%89%ac%e8%8d%af%e5%9c%a3%e6%b5%8e%e4%b8%96%e7%b2%be%e7%a5%9e/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 砂元首主持圣诞茶会 各宗教领袖共叙和谐
@@ -43,8 +41,6 @@
 另一方面，道格拉斯在活动上致词时指出，砂如今所享有的宗教和谐，是前人历经努力所缔造的珍贵遗产，值得各界共同珍惜与维护。
 
 他强调，民众不应将宗教和谐视为理所当然，而应肩负起维护及传承这份珍贵遗产的共同责任，让宗教和谐精神得以延续，惠及下一代。
-
-> 原文出處：[砂元首主持圣诞茶会 各宗教领袖共叙和谐](https://www.tvsarawak.my/2026/12/14/%e7%a0%82%e5%85%83%e9%a6%96%e4%b8%bb%e6%8c%81%e5%9c%a3%e8%af%9e%e8%8c%b6%e4%bc%9a-%e5%90%84%e5%ae%97%e6%95%99%e9%a2%86%e8%a2%96%e5%85%b1%e5%8f%99%e5%92%8c%e8%b0%90/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -78,8 +74,6 @@
 
 她也指出，相较于挑衅性的政治言论，选民更关注政府的实际施政表现及所取得的发展成果。
 
-> 原文出處：[砂新内阁有望换血 青年女性领袖受关注](https://www.tvsarawak.my/2026/12/14/%e7%a0%82%e6%96%b0%e5%86%85%e9%98%81%e6%9c%89%e6%9c%9b%e6%8d%a2%e8%a1%80-%e9%9d%92%e5%b9%b4%e5%a5%b3%e6%80%a7%e9%a2%86%e8%a2%96%e5%8f%97%e5%85%b3%e6%b3%a8/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 关税局侦破6505宗案件 首11个月涉案值27.3亿
@@ -106,8 +100,6 @@
 
 他呼吁民众积极提供走私活动的情报，可拨打关税局免费热线1-800-88-8855，或前往邻近的关税局办事处举报。
 
-> 原文出處：[关税局侦破6505宗案件 首11个月涉案值27.3亿](https://www.tvsarawak.my/2026/12/14/%e5%85%b3%e7%a8%8e%e5%b1%80%e4%be%a6%e7%a0%b46505%e5%ae%97%e6%a1%88%e4%bb%b6-%e9%a6%9611%e4%b8%aa%e6%9c%88%e6%b6%89%e6%a1%88%e5%80%bc27-3%e4%ba%bf/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 砂新内阁备受关注 阿邦佐吁耐心等候
@@ -131,8 +123,6 @@
 砂盟由四大成员党组成，分别是砂土保党、砂人联党、砂人民党及民进党。
 
 随着阿邦佐哈里正式开启新一届执政任期，新内阁人事布局及部长职务分配，也成为各界关注焦点。
-
-> 原文出處：[砂新内阁备受关注 阿邦佐吁耐心等候](https://www.tvsarawak.my/2026/12/14/%e7%a0%82%e6%96%b0%e5%86%85%e9%98%81%e5%a4%87%e5%8f%97%e5%85%b3%e6%b3%a8-%e9%98%bf%e9%82%a6%e4%bd%90%e5%90%81%e8%80%90%e5%bf%83%e7%ad%89%e5%80%99/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -180,8 +170,6 @@ Katanya, hubungan rapat antara wakil rakyat dengan masyarakat penting bagi membi
 
 Pada PRU DUN Sarawak Ke-13, Leonard (SUPP-GPS) berjaya memenangi kerusi DUN N.32 Simanggang dengan memperoleh 5,881 undi, menewaskan calon Bebas Wilson Entebang yang meraih 5,746 undi, manakala calon Parti Bumi Kenyalang (PBK), Peli Aron memperoleh 62 undi. – TVS
 
-> 原文出處：[Penduduk mahu Leonard lebih dekat dengan rakyat](https://www.tvsarawak.my/2026/12/13/penduduk-mahu-leonard-lebih-dekat-dengan-rakyat/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Kebakaran panel solar surau berjaya dipadamkan penduduk
@@ -203,8 +191,6 @@ Kebakaran bagaimanapun berjaya dipadamkan penduduk menggunakan dua unit alat pem
 Pasukan bomba kemudian menjalankan pemeriksaan bagi memastikan keadaan selamat serta tiada tanda-tanda kebakaran berulang.
 
 Operasi berjaya dikawal pada 6.45 petang dan ditamatkan sepenuhnya pada 6.50 petang.-TVS
-
-> 原文出處：[Kebakaran panel solar surau berjaya dipadamkan penduduk](https://www.tvsarawak.my/2026/12/13/kebakaran-panel-solar-surau-berjaya-dipadamkan-penduduk/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -242,8 +228,6 @@ Kedua-dua wakil belia itu berharap lebih banyak peluang dapat disediakan bagi me
 
 Semalam, Kennedy Chukpai Ugon disahkan kekal di DUN N.66 Murum buat penggal ketiga pada Pilihan Raya Umum (PRU) Dewan Undangan Negeri (DUN) Sarawak Ke-13 dengan memperoleh 7,019 undi dengan majoriti 4,034 undi. – TVS
 
-> 原文出處：[Pembangunan belia Murum perlu seiring penglibatan anak muda](https://www.tvsarawak.my/2026/12/13/pembangunan-belia-murum-perlu-seiring-penglibatan-anak-muda/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Penduduk harap komuniti dilibatkan dalam pembangunan ekonomi Limbang
@@ -273,8 +257,6 @@ Dalam perkembangan berkaitan, Datuk Dr Abdul Rahman Ismail daripada GPS berjaya 
 Beliau memperoleh 11,314 undi dengan majoriti 10,897 undi, menewaskan calon Bebas, Ali Abdullah yang meraih 417 undi dalam pertandingan dua penjuru itu.
 
 Kemenangan berkenaan menyaksikan Abdul Rahman terus mengekalkan mandat sebagai wakil rakyat Bukit Kota untuk penggal kelima, selepas turut memenangi kerusi berkenaan pada PRN 2006, 2011, 2016 dan 2021. – TVS
-
-> 原文出處：[Penduduk harap komuniti dilibatkan dalam pembangunan ekonomi Limbang](https://www.tvsarawak.my/2026/12/13/penduduk-harap-komuniti-dilibatkan-dalam-pembangunan-ekonomi-limbang/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -310,8 +292,6 @@ Katanya, KPDN mempunyai hampir 2,500 anggota penguat kuasa yang bertanggungjawab
 
 “KPDN ketika ini mempunyai hampir 2,500 anggota penguatkuasa dan ia merupakan satu bentuk pengiktirafan kepada komitmen tinggi dalam melaksanakan tanggungjawab mereka,” katanya. -TVS
 
-> 原文出處：[Papar bakal miliki kompleks sukan di Kampung Beringis](https://www.tvsarawak.my/2026/12/13/papar-bakal-miliki-kompleks-sukan-di-kampung-beringis/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 关税局反贪会联手执法 截获近400万令吉烟酒
@@ -342,8 +322,6 @@ Katanya, KPDN mempunyai hampir 2,500 anggota penguat kuasa yang bertanggungjawab
 
 他也呼吁民众积极配合关税局提供情报，共同打击香烟、酒类、爆竹、毒品及车辆等走私活动，同时提醒民众切勿参与任何形式的走私活动。
 
-> 原文出處：[关税局反贪会联手执法 截获近400万令吉烟酒](https://www.tvsarawak.my/2026/12/14/%e5%85%b3%e7%a8%8e%e5%b1%80%e5%8f%8d%e8%b4%aa%e4%bc%9a%e8%81%94%e6%89%8b%e6%89%a7%e6%b3%95-%e6%88%aa%e8%8e%b7%e8%bf%91400%e4%b8%87%e4%bb%a4%e5%90%89%e7%83%9f%e9%85%92/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 甘肃会宁5.8级地震酿61死 习近平指示全力搜救
@@ -363,8 +341,6 @@ Katanya, KPDN mempunyai hampir 2,500 anggota penguat kuasa yang bertanggungjawab
 目前，中国国务院副总理刘国中已率领有关部门负责人赶赴灾区指导救援工作，甘肃及宁夏也已组织力量展开抢险救灾。
 
 另据央视新闻报道，中国财政部及应急管理部已紧急拨付1亿4000万元人民币救灾资金，用于人员搜救、灾民转移安置、排除安全隐患及受损民房修复等工作。
-
-> 原文出處：[甘肃会宁5.8级地震酿61死 习近平指示全力搜救](https://www.tvsarawak.my/2026/12/14/%e7%94%98%e8%82%83%e4%bc%9a%e5%ae%815-8%e7%ba%a7%e5%9c%b0%e9%9c%87%e9%85%bf61%e6%ad%bb-%e4%b9%a0%e8%bf%91%e5%b9%b3%e6%8c%87%e7%a4%ba%e5%85%a8%e5%8a%9b%e6%90%9c%e6%95%91/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -388,8 +364,6 @@ Katanya, KPDN mempunyai hampir 2,500 anggota penguat kuasa yang bertanggungjawab
 
 他也呼吁各界继续携手合作，共同推动丹绒峇都区的发展，携手创造更美好的未来。
 
-> 原文出處：[潘隆铭：选举虽落幕 服务人民不间断](https://www.tvsarawak.my/2026/12/14/%e6%bd%98%e9%9a%86%e9%93%ad%ef%bc%9a%e9%80%89%e4%b8%be%e8%99%bd%e8%90%bd%e5%b9%95-%e6%9c%8d%e5%8a%a1%e4%ba%ba%e6%b0%91%e4%b8%8d%e9%97%b4%e6%96%ad/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 3名上议员宣誓就职 阿旺比米吁恪守廉正
@@ -412,8 +386,6 @@ Katanya, KPDN mempunyai hampir 2,500 anggota penguat kuasa yang bertanggungjawab
 
 现年64岁的迈克慕扎持有玛拉工艺大学（UiTM）公共行政文凭，拥有丰富的行政及政治经验。他曾于2016年至2023年担任砂总理政治秘书，并于2023年12月首次受委为上议员。
 
-> 原文出處：[3名上议员宣誓就职 阿旺比米吁恪守廉正](https://www.tvsarawak.my/2026/12/14/3%e5%90%8d%e4%b8%8a%e8%ae%ae%e5%91%98%e5%ae%a3%e8%aa%93%e5%b0%b1%e8%81%8c-%e9%98%bf%e6%97%ba%e6%af%94%e7%b1%b3%e5%90%81%e6%81%aa%e5%ae%88%e5%bb%89%e6%ad%a3/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 习特料维持共识 中美贸易求稳
@@ -435,8 +407,6 @@ Katanya, KPDN mempunyai hampir 2,500 anggota penguat kuasa yang bertanggungjawab
 分析人士认为，在受到美国国内政治压力，以及中国为迎接2027年中国共产党全国代表大会所展开筹备工作影响，两国关系明年将面临更加严峻考验。
 
 对北京而言，维持和华盛顿较为稳定关系相当重要，因为这将让习近平有更多空间专注于国内议程。尽管贸易休战协议有望延长，但全球两大强国之间竞争，预料将继续下去。
-
-> 原文出處：[习特料维持共识 中美贸易求稳](https://www.tvsarawak.my/2026/12/14/%e4%b9%a0%e7%89%b9%e6%96%99%e7%bb%b4%e6%8c%81%e5%85%b1%e8%af%86-%e4%b8%ad%e7%be%8e%e8%b4%b8%e6%98%93%e6%b1%82%e7%a8%b3/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -461,8 +431,6 @@ Katanya, KPDN mempunyai hampir 2,500 anggota penguat kuasa yang bertanggungjawab
 不过，他提醒民众，特别是高风险群体，依然须保持警惕，若出现症状，应尽快接受检查。
 
 另外，雪兰莪一所高等教育学府的风疹病例维持在59宗。校方将继续落实线上教学，直至明年1月13日，以切断感染链。
-
-> 原文出處：[JN.1变种现踪大马 卫长：全国仅录一病例](https://www.tvsarawak.my/2026/12/14/jn-1%e5%8f%98%e7%a7%8d%e7%8e%b0%e8%b8%aa%e5%a4%a7%e9%a9%ac-%e5%8d%ab%e9%95%bf%ef%bc%9a%e5%85%a8%e5%9b%bd%e4%bb%85%e5%bd%95%e4%b8%80%e7%97%85%e4%be%8b/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -490,8 +458,6 @@ Katanya, KPDN mempunyai hampir 2,500 anggota penguat kuasa yang bertanggungjawab
 
 与此同时，政府正加紧落实渐进式薪金政策，并获得参与各方的高度认同。不过，政府仍将展开检讨，以评估该政策是否在2027年后继续推行。
 
-> 原文出處：[经济部明年聚焦薪资 力破中等收入陷阱](https://www.tvsarawak.my/2026/12/14/%e7%bb%8f%e6%b5%8e%e9%83%a8%e6%98%8e%e5%b9%b4%e8%81%9a%e7%84%a6%e8%96%aa%e8%b5%84-%e5%8a%9b%e7%a0%b4%e4%b8%ad%e7%ad%89%e6%94%b6%e5%85%a5%e9%99%b7%e9%98%b1/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 轿车失控坠达闽河 渔民及时援救两女子
@@ -511,8 +477,6 @@ Katanya, KPDN mempunyai hampir 2,500 anggota penguat kuasa yang bertanggungjawab
 警方援引1987年陆路交通法令第43（1）条文调查此案。
 
 艾力森也提醒道路使用者时刻保持警惕，谨慎驾驶，并秉持礼让精神，以避免交通事故发生。
-
-> 原文出處：[轿车失控坠达闽河 渔民及时援救两女子](https://www.tvsarawak.my/2026/12/14/%e8%bd%bf%e8%bd%a6%e5%a4%b1%e6%8e%a7%e5%9d%a0%e8%be%be%e9%97%bd%e6%b2%b3-%e6%b8%94%e6%b0%91%e5%8f%8a%e6%97%b6%e6%8f%b4%e6%95%91%e4%b8%a4%e5%a5%b3%e5%ad%90/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -535,8 +499,6 @@ Katanya, KPDN mempunyai hampir 2,500 anggota penguat kuasa yang bertanggungjawab
 警方进一步调查发现，来自霹雳州的嫌犯曾涉及多宗毒品相关案件，其尿液检测结果也对冰毒呈阳性反应。
 
 嫌犯今早已被延扣7天，警方目前援引《刑事法典》第302条文（谋杀）调查此案。
-
-> 原文出處：[4岁男童遭虐致死 继父延扣7天助查](https://www.tvsarawak.my/2026/12/13/4%e5%b2%81%e7%94%b7%e7%ab%a5%e9%81%ad%e8%99%90%e8%87%b4%e6%ad%bb-%e7%bb%a7%e7%88%b6%e5%bb%b6%e6%89%a37%e5%a4%a9%e5%8a%a9%e6%9f%a5/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -563,5 +525,3 @@ Katanya, KPDN mempunyai hampir 2,500 anggota penguat kuasa yang bertanggungjawab
 他也祝贺砂总理阿邦佐哈里及砂盟在选举中取得压倒性胜利。
 
 他相信，双方长期建立的承诺、支持与共识，将有助于进一步化解更多未解事宜，同时为国家营造更有利经商与投资环境，吸引国内外资金涌入，全面带动国家发展与经济增长。
-
-> 原文出處：[法米：砂盟胜选稳定联邦政局](https://www.tvsarawak.my/2026/12/13/%e6%b3%95%e7%b1%b3%ef%bc%9a%e7%a0%82%e7%9b%9f%e8%83%9c%e9%80%89%e7%a8%b3%e5%ae%9a%e8%81%94%e9%82%a6%e6%94%bf%e5%b1%80/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準

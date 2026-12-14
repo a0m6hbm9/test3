@@ -12,7 +12,7 @@
 
 在獸醫和飼育員陪伴下，Punch結束了短短503天的猴生，小小身軀旁擺著最愛的紅毛猩猩玩偶，在無法主動擁抱的無機臂彎中，永遠長眠。消息公開後，大批網友心碎哀悼，社群上滿是對Punch的不捨、道別和祝福，大家都記得他在玩偶懷裡那蜷縮的姿態，拖著玩偶四處行走探索的模樣，被其他猴子欺負後、落寞尋求玩偶安撫的無辜神情。
 
-2025年7月26日，Punch在動物園誕生， 一出生就被母猴忽視，隔了一天轉由兩名「飼育員爸爸」接手人工撫養 。今年（2026）1月，飼育員將原該群居的Punch放回猴山區，與猴群一起生活。但是年幼的Punch沒有媽媽陪伴，遭到猴群排斥，還有猴子推擠他。飼育員為了提供幼猴安全感，找來IKEA的紅毛猩猩絨毛玩偶，代替缺席的母猴，成為他的奧蘭媽媽（オランママ）。
+2025年7月26日，Punch在動物園誕生， 母猴未能表現出育幼行為，隔天轉由兩名「飼育員爸爸」接手人工撫養 。今年（2026）1月，飼育員將原該群居的Punch放回猴山區，與猴群一起生活。但是年幼的Punch沒有媽媽陪伴，遭到猴群排斥，還有猴子推擠他。飼育員為了提供幼猴安全感，找來IKEA的紅毛猩猩絨毛玩偶，代替缺席的母猴，成為他的奧蘭媽媽（オランママ）。
 
 可以看到，一旦Punch在群體中受挫，會馬上依偎玩偶媽媽尋求安慰，他開始拖著體形比自己還大的奧蘭媽媽走動，探索柵欄中的世界。Punch依賴絨毛玩具的身影，由市川市動植物園官方的X帳號公開，觀看量在短時間內就衝破310萬次，由日本到世界，包括台灣，許多人關心寂寞的Punch。
 
@@ -107,8 +107,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75" alt="報導者學院"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-> 原文出處：[【投書】再見Punch！從實驗室到動物園，那些小猴子們教會人類的愛與勇氣](https://www.twreporter.org/a/opinion-goodbye-punch)｜授權：CC BY-NC-ND 3.0 TW｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -206,8 +204,6 @@ VR看似取消了景框與距離，看似讓人擺脫取景、丈量、占有世
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
-> 原文出處：[蔡旻螢／走進風景之後：《雲在兩千米》與沉浸式影像的觀看邊界](https://www.twreporter.org/a/photo-the-clouds-are-two-thousand-meters-up-vr-immersion)｜授權：CC BY-NC-ND 3.0 TW｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 【圖文故事】祭歌未歇──賽夏族paSta'ay十年大祭
@@ -218,7 +214,7 @@ VR看似取消了景框與距離，看似讓人擺脫取景、丈量、占有世
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75" alt="The Reporter Logo"></div><p align="center"><em>The Reporter Logo</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210105734-f8d8d18d9b61d4333ae7503a3cdd5119-mobile.jpg&q=75" alt="芒草在賽夏族paSta&#x27;ay（矮靈祭）中具重要的象徵意涵，據部落耆老描述，此為賽夏族人與矮靈之間的信物。（攝影／謝佩穎）"></div><p align="center"><em>芒草在賽夏族paSta&#x27;ay（矮靈祭）中具重要的象徵意涵，據部落耆老描述，此為賽夏族人與矮靈之間的信物。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210105734-f8d8d18d9b61d4333ae7503a3cdd5119-mobile.jpg&q=75" alt="芒草在賽夏族paSta'ay（矮靈祭）中具重要的象徵意涵，據部落耆老描述，此為賽夏族人與矮靈之間的信物。（攝影／謝佩穎）"></div><p align="center"><em>芒草在賽夏族paSta&#x27;ay（矮靈祭）中具重要的象徵意涵，據部落耆老描述，此為賽夏族人與矮靈之間的信物。（攝影／謝佩穎）</em></p>
 
 人口不多的賽夏族，一年間有十餘個大小祭典，其中最重要的即為paSta'ay（音近巴斯達隘，矮靈祭）。祭典的舉辦是為了表達對矮靈的感謝與歉疚。早在正式祭典前一、兩個月的準備期間，賽夏族人便懷著敬畏之心，謹慎遵循繁複的祭儀與禁忌，並將祭典視為與族群共存亡的象徵。
 
@@ -236,9 +232,9 @@ VR看似取消了景框與距離，看似讓人擺脫取景、丈量、占有世
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210111920-9bf2f7ad9027b7deae2eafc5c3aa42c7-mobile.jpg&q=50" alt="北群五峰的十年大祭，由夏家負責背負sinaton（大祭旗）。祭典中，胡姓、章姓族人協助扶旗，每隔兩小時左右會進祭場繞場。（攝影／謝佩穎）"></div><p align="center"><em>北群五峰的十年大祭，由夏家負責背負sinaton（大祭旗）。祭典中，胡姓、章姓族人協助扶旗，每隔兩小時左右會進祭場繞場。（攝影／謝佩穎）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112105-6934978016ba06c83293785e7daf03fe-mobile.jpg&q=75" alt="肩旗（kilakil）呈倒扇形，南群的肩旗則為長形。旗面寫有家族姓氏，通常綴有鈴鐺與色彩鮮豔的飾物。各姓氏的壯丁扛著肩旗，全程踏著微微跳動的步伐，讓旗身持續搖晃，以此娛樂停留在旗上、觀看祭典的ta&#x27;ay（矮靈）。（攝影／謝佩穎）"></div><p align="center"><em>肩旗（kilakil）呈倒扇形，南群的肩旗則為長形。旗面寫有家族姓氏，通常綴有鈴鐺與色彩鮮豔的飾物。各姓氏的壯丁扛著肩旗，全程踏著微微跳動的步伐，讓旗身持續搖晃，以此娛樂停留在旗上、觀看祭典的ta&#x27;ay（矮靈）。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112105-6934978016ba06c83293785e7daf03fe-mobile.jpg&q=75" alt="肩旗（kilakil）呈倒扇形，南群的肩旗則為長形。旗面寫有家族姓氏，通常綴有鈴鐺與色彩鮮豔的飾物。各姓氏的壯丁扛著肩旗，全程踏著微微跳動的步伐，讓旗身持續搖晃，以此娛樂停留在旗上、觀看祭典的ta'ay（矮靈）。（攝影／謝佩穎）"></div><p align="center"><em>肩旗（kilakil）呈倒扇形，南群的肩旗則為長形。旗面寫有家族姓氏，通常綴有鈴鐺與色彩鮮豔的飾物。各姓氏的壯丁扛著肩旗，全程踏著微微跳動的步伐，讓旗身持續搖晃，以此娛樂停留在旗上、觀看祭典的ta&#x27;ay（矮靈）。（攝影／謝佩穎）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112124-4879656e966e4adb50fe33234efcd014-mobile.jpg&q=75" alt="祭典的參加者須先前往祭屋，由朱家族人協助在身上繫上芒草，讓ta&#x27;ay（矮靈）辨識出是「自己人」。圖為族人將事先摘好的芒草帶入祭屋。（攝影／謝佩穎）"></div><p align="center"><em>祭典的參加者須先前往祭屋，由朱家族人協助在身上繫上芒草，讓ta&#x27;ay（矮靈）辨識出是「自己人」。圖為族人將事先摘好的芒草帶入祭屋。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112124-4879656e966e4adb50fe33234efcd014-mobile.jpg&q=75" alt="祭典的參加者須先前往祭屋，由朱家族人協助在身上繫上芒草，讓ta'ay（矮靈）辨識出是「自己人」。圖為族人將事先摘好的芒草帶入祭屋。（攝影／謝佩穎）"></div><p align="center"><em>祭典的參加者須先前往祭屋，由朱家族人協助在身上繫上芒草，讓ta&#x27;ay（矮靈）辨識出是「自己人」。圖為族人將事先摘好的芒草帶入祭屋。（攝影／謝佩穎）</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112140-763aa0b0c5d3fc9673adb3f142ba56c7-mobile.jpg&q=75" alt="祭儀第二天午夜零時，朱姓總主祭（前中）與趙姓頭目（後中）率領各姓氏爐主走到祭場中央，面向東方祭告矮靈並訓勉族人。（攝影／謝佩穎）"></div><p align="center"><em>祭儀第二天午夜零時，朱姓總主祭（前中）與趙姓頭目（後中）率領各姓氏爐主走到祭場中央，面向東方祭告矮靈並訓勉族人。（攝影／謝佩穎）</em></p>
 
@@ -262,7 +258,7 @@ VR看似取消了景框與距離，看似讓人擺脫取景、丈量、占有世
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112540-072b5791676ed5261f6187264f193ed5-mobile.jpg&q=75" alt="（攝影／謝佩穎）"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112559-f95128721a87012a62b3d85256b23418-mobile.jpg&q=75" alt="2026年11月7日，正式祭典前，賽夏族南、北群族人依約相聚於苗栗縣南庄鄉中港溪畔，舉行&#x27;a&#x27;iyalaeho:（河邊會談）。依照paSta&#x27;ay（矮靈祭）的祭儀規矩，南、北群族人會在祭典前一、兩週舉行會談，共同檢討上次祭典的缺失，並交流此次祭典的籌備進度。（攝影／謝佩穎）"></div><p align="center"><em>2026年11月7日，正式祭典前，賽夏族南、北群族人依約相聚於苗栗縣南庄鄉中港溪畔，舉行&#x27;a&#x27;iyalaeho:（河邊會談）。依照paSta&#x27;ay（矮靈祭）的祭儀規矩，南、北群族人會在祭典前一、兩週舉行會談，共同檢討上次祭典的缺失，並交流此次祭典的籌備進度。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112559-f95128721a87012a62b3d85256b23418-mobile.jpg&q=75" alt="2026年11月7日，正式祭典前，賽夏族南、北群族人依約相聚於苗栗縣南庄鄉中港溪畔，舉行'a'iyalaeho:（河邊會談）。依照paSta'ay（矮靈祭）的祭儀規矩，南、北群族人會在祭典前一、兩週舉行會談，共同檢討上次祭典的缺失，並交流此次祭典的籌備進度。（攝影／謝佩穎）"></div><p align="center"><em>2026年11月7日，正式祭典前，賽夏族南、北群族人依約相聚於苗栗縣南庄鄉中港溪畔，舉行&#x27;a&#x27;iyalaeho:（河邊會談）。依照paSta&#x27;ay（矮靈祭）的祭儀規矩，南、北群族人會在祭典前一、兩週舉行會談，共同檢討上次祭典的缺失，並交流此次祭典的籌備進度。（攝影／謝佩穎）</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112619-a3a715c54de5a7a3c62de79b934ee82d-mobile.jpg&q=75" alt="（攝影／謝佩穎）"></div>
 
@@ -272,7 +268,7 @@ VR看似取消了景框與距離，看似讓人擺脫取景、丈量、占有世
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112832-615b25f7a5b256b9070c5e4371e73911-mobile.jpg&q=75" alt="（攝影／謝佩穎）"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261212101058-04d1729e78f5fbbc4727436d52c0ea0f-mobile.jpg&q=75" alt="祭儀結束後隔日，賽夏南北群再度聚集上坪溪畔進行河邊送靈儀式，各姓氏的耆老在總主祭及趙氏頭目的帶領之下，手持祭品面向上坪溪下游祭拜ta&#x27;ay，並插於河沙上，彼此珍重再見。（攝影／謝佩穎）"></div><p align="center"><em>祭儀結束後隔日，賽夏南北群再度聚集上坪溪畔進行河邊送靈儀式，各姓氏的耆老在總主祭及趙氏頭目的帶領之下，手持祭品面向上坪溪下游祭拜ta&#x27;ay，並插於河沙上，彼此珍重再見。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261212101058-04d1729e78f5fbbc4727436d52c0ea0f-mobile.jpg&q=75" alt="祭儀結束後隔日，賽夏南北群再度聚集上坪溪畔進行河邊送靈儀式，各姓氏的耆老在總主祭及趙氏頭目的帶領之下，手持祭品面向上坪溪下游祭拜ta'ay，並插於河沙上，彼此珍重再見。（攝影／謝佩穎）"></div><p align="center"><em>祭儀結束後隔日，賽夏南北群再度聚集上坪溪畔進行河邊送靈儀式，各姓氏的耆老在總主祭及趙氏頭目的帶領之下，手持祭品面向上坪溪下游祭拜ta&#x27;ay，並插於河沙上，彼此珍重再見。（攝影／謝佩穎）</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112920-f41f3bc401a630ddbd0cb73d356dd13a-mobile.jpg&q=75" alt="（攝影／謝佩穎）"></div>
 
@@ -284,7 +280,7 @@ VR看似取消了景框與距離，看似讓人擺脫取景、丈量、占有世
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210113029-e7bc9be854e755cc66b2051af1c0a316-mobile.jpg&q=75" alt="（攝影／謝佩穎）"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210003908-44fda0deeaf0ad4fba584596dec26650-w400.jpg&q=75" alt="走進賽夏族心靈宇宙──在paSta&#x27;ay十年大祭與矮靈的約定"></div><p align="center"><em>走進賽夏族心靈宇宙──在paSta&#x27;ay十年大祭與矮靈的約定</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210003908-44fda0deeaf0ad4fba584596dec26650-w400.jpg&q=75" alt="走進賽夏族心靈宇宙──在paSta'ay十年大祭與矮靈的約定"></div><p align="center"><em>走進賽夏族心靈宇宙──在paSta&#x27;ay十年大祭與矮靈的約定</em></p>
 
 記者隨著《矮人祭之歌》數位修復版放映，走進位於新竹縣五峰鄉原拍攝地的賽夏矮靈祭場。恰逢十年大祭，我們從祭典的準備期、河邊會議、練歌現場、祭場，最後隨著族人抵達溪邊完成河邊送靈儀式，感受到矮人與賽夏人的約定，百年來根深蒂固。
 
@@ -338,8 +334,6 @@ VR看似取消了景框與距離，看似讓人擺脫取景、丈量、占有世
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
-> 原文出處：[【圖文故事】祭歌未歇──賽夏族paSta'ay十年大祭](https://www.twreporter.org/a/photo-2026-back-to-the-ritual-site-with-songs-of-pastaay)｜授權：CC BY-NC-ND 3.0 TW｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 40年後重返記錄現場──隨《矮人祭之歌》唱進賽夏文化
@@ -348,7 +342,7 @@ VR看似取消了景框與距離，看似讓人擺脫取景、丈量、占有世
 
 今年適逢賽夏族矮靈祭十年大祭，影視聽中心帶著數位修復版的《矮人祭之歌》，回到當年拍攝地放映。40年後，群山環繞的祭場依然是北賽夏群的集會中心，看完紀錄片的耆老也激動地說：「40年後，我們還是唱一樣的歌、跳一樣的舞。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210104200-d6a14c9b5ce48ecbae590e266b13d4f4-mobile.jpg&q=75" alt="paSta&#x27;ay 期間，祭場上3天歌舞不能間斷，為了搭配悠緩沉靜的祭歌，通常是簡單的牽手圍舞，僅在邀請外族一起下場同樂的「娛靈」橋段，歌曲較為活潑，場上也得跑動起來。（攝影／謝佩穎）"></div><p align="center"><em>paSta&#x27;ay 期間，祭場上3天歌舞不能間斷，為了搭配悠緩沉靜的祭歌，通常是簡單的牽手圍舞，僅在邀請外族一起下場同樂的「娛靈」橋段，歌曲較為活潑，場上也得跑動起來。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210104200-d6a14c9b5ce48ecbae590e266b13d4f4-mobile.jpg&q=75" alt="paSta'ay 期間，祭場上3天歌舞不能間斷，為了搭配悠緩沉靜的祭歌，通常是簡單的牽手圍舞，僅在邀請外族一起下場同樂的「娛靈」橋段，歌曲較為活潑，場上也得跑動起來。（攝影／謝佩穎）"></div><p align="center"><em>paSta&#x27;ay 期間，祭場上3天歌舞不能間斷，為了搭配悠緩沉靜的祭歌，通常是簡單的牽手圍舞，僅在邀請外族一起下場同樂的「娛靈」橋段，歌曲較為活潑，場上也得跑動起來。（攝影／謝佩穎）</em></p>
 
 2026年9月，國家電影及視聽文化中心（影視聽中心）帶著數位修復版 《矮人祭之歌》（Songs of Pasta'ay, 1988） ，回到原拍攝地的新竹縣賽夏族矮靈祭場放映。將近40年過去，群山環繞的祭場依然是北賽夏群的集會中心，看完大螢幕的數位修復版後，因紀錄片與導演 胡台麗 相熟的耆老朱志敏激動地說：「40年後，我們還是唱一樣的歌、跳一樣的舞。」
 
@@ -408,7 +402,7 @@ paSta'ay近乎肅穆低沉的氛圍，始終帶有獨樹一幟的神祕氣息。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261209190558-67380d6b5e07f05bd6bc1ac68c86e902-mobile.jpg&q=75" alt="祭歌練唱時，賽夏青年捧著自《矮人祭之歌》定調後又流經40年理解重新詮釋的歌本，認識祭歌唱法及其意涵。（攝影／謝佩穎）"></div><p align="center"><em>祭歌練唱時，賽夏青年捧著自《矮人祭之歌》定調後又流經40年理解重新詮釋的歌本，認識祭歌唱法及其意涵。（攝影／謝佩穎）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261209190521-eaec0759eab9fee59ca6b344f5a59175-mobile.jpg&q=75" alt="祭歌演唱為paSta&#x27;ay最核心支柱，自結期後，賽夏人即會安排數場練唱，族人肅靜認真以待，每場練唱持續5、6個小時，在體力及意志上是不小的考驗。（攝影／謝佩穎）"></div><p align="center"><em>祭歌演唱為paSta&#x27;ay最核心支柱，自結期後，賽夏人即會安排數場練唱，族人肅靜認真以待，每場練唱持續5、6個小時，在體力及意志上是不小的考驗。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261209190521-eaec0759eab9fee59ca6b344f5a59175-mobile.jpg&q=75" alt="祭歌演唱為paSta'ay最核心支柱，自結期後，賽夏人即會安排數場練唱，族人肅靜認真以待，每場練唱持續5、6個小時，在體力及意志上是不小的考驗。（攝影／謝佩穎）"></div><p align="center"><em>祭歌演唱為paSta&#x27;ay最核心支柱，自結期後，賽夏人即會安排數場練唱，族人肅靜認真以待，每場練唱持續5、6個小時，在體力及意志上是不小的考驗。（攝影／謝佩穎）</em></p>
 
 祭典準備期間的細節繁多，以及相關祭儀綿密複雜，在未有文字、電子設備前，賽夏人依靠口耳相傳、身體力行，將內容如傳遞火把般維持光炬不滅，一代代交接至今。對照1936年的影像紀錄，主要祭儀過程與現在大致相同，但能維持其「不變」，卻是賽夏人在這近百年間的幾次大變動震盪中，力抗外族以及時間巨流，所奮力留下的結果。
 
@@ -420,7 +414,7 @@ paSta'ay近乎肅穆低沉的氛圍，始終帶有獨樹一幟的神祕氣息。
 
 依此努力與耆老溝通，朱劍鳴進一步解釋，文化定義中最重要的就是價值觀和倫理觀，「價值觀是我們對事物的判斷跟看法，倫理就不只是人與人之間的關係，還有包括對萬物，包括那個豬啊、野生的動物，也都是倫理。」最後，加以可能會「違法被罰款」的警告發揮作用，paSta'ay第一次出現分切好的豬肉，事先以塑膠袋呈裝擺放，至於該由誰來下手操第一刀，這樣的爭論再也無從發生。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261209181655-94db4acf10b4afc218d48ed06f15495a-mobile.jpg&q=75" alt="在祭屋外的矮人祭典管理委員會現任總幹事朱劍鳴，為守護paSta&#x27;ay精神，在現代社會流變與族人間，試圖找出平衡之道。（攝影／謝佩穎）"></div><p align="center"><em>在祭屋外的矮人祭典管理委員會現任總幹事朱劍鳴，為守護paSta&#x27;ay精神，在現代社會流變與族人間，試圖找出平衡之道。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261209181655-94db4acf10b4afc218d48ed06f15495a-mobile.jpg&q=75" alt="在祭屋外的矮人祭典管理委員會現任總幹事朱劍鳴，為守護paSta'ay精神，在現代社會流變與族人間，試圖找出平衡之道。（攝影／謝佩穎）"></div><p align="center"><em>在祭屋外的矮人祭典管理委員會現任總幹事朱劍鳴，為守護paSta&#x27;ay精神，在現代社會流變與族人間，試圖找出平衡之道。（攝影／謝佩穎）</em></p>
 
 對賽夏人而言，paSta'ay具有不容質疑的崇高地位，瑣碎繁雜的祭儀，百年來也許經過數以萬計的「人力」投入，得以將其非物質性的文化意涵留傳至今。舊影像雖附生於肉眼看得見的物質上，卻也同樣面臨時間即將淘洗沖刷殆盡的壓力，如無多方持續匯入專業，一般大眾是不可能以如此輕鬆的姿態，走入一段歷史時光。
 
@@ -438,11 +432,11 @@ paSta'ay近乎肅穆低沉的氛圍，始終帶有獨樹一幟的神祕氣息。
 
 ★繼續閱讀： 〈走進賽夏族心靈宇宙──在paSta'ay十年大祭與矮靈的約定〉
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210003908-44fda0deeaf0ad4fba584596dec26650-w400.jpg&q=75" alt="走進賽夏族心靈宇宙──在paSta&#x27;ay十年大祭與矮靈的約定"></div><p align="center"><em>走進賽夏族心靈宇宙──在paSta&#x27;ay十年大祭與矮靈的約定</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210003908-44fda0deeaf0ad4fba584596dec26650-w400.jpg&q=75" alt="走進賽夏族心靈宇宙──在paSta'ay十年大祭與矮靈的約定"></div><p align="center"><em>走進賽夏族心靈宇宙──在paSta&#x27;ay十年大祭與矮靈的約定</em></p>
 
 記者隨著《矮人祭之歌》數位修復版放映，走進位於新竹縣五峰鄉原拍攝地的賽夏矮靈祭場。恰逢十年大祭，我們從祭典的準備期、河邊會議、練歌現場、祭場，最後隨著族人抵達溪邊完成河邊送靈儀式，感受到矮人與賽夏人的約定，百年來根深蒂固。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210105734-f8d8d18d9b61d4333ae7503a3cdd5119-w400.jpg&q=75" alt="PaSta&#x27;ay十年大祭圖輯"></div><p align="center"><em>PaSta&#x27;ay十年大祭圖輯</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210105734-f8d8d18d9b61d4333ae7503a3cdd5119-w400.jpg&q=75" alt="PaSta'ay十年大祭圖輯"></div><p align="center"><em>PaSta&#x27;ay十年大祭圖輯</em></p>
 
 在尚未建立族語書寫系統、也沒有電子設備協助記錄的年代，賽夏族人仰賴口耳相傳與百年來的身體實踐，將paSta'ay的文化意涵傳承至今。在世代交替之際，青壯輩也努力在長輩的叮囑與指導下，摸索一條自己能穩穩踏上的路。
 
@@ -492,8 +486,6 @@ paSta'ay近乎肅穆低沉的氛圍，始終帶有獨樹一幟的神祕氣息。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
-> 原文出處：[40年後重返記錄現場──隨《矮人祭之歌》唱進賽夏文化](https://www.twreporter.org/a/2026-back-to-the-ritual-site-with-songs-of-pastaay-1)｜授權：CC BY-NC-ND 3.0 TW｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 走進賽夏族心靈宇宙──在paSta'ay十年大祭與矮靈的約定
@@ -502,7 +494,7 @@ paSta'ay近乎肅穆低沉的氛圍，始終帶有獨樹一幟的神祕氣息。
 
 記者隨著《矮人祭之歌》數位修復版放映，走進位於新竹縣五峰鄉原拍攝地的賽夏矮靈祭場。恰逢十年大祭，我們從祭典的準備期、河邊會議、練歌現場、祭場，最後隨著族人抵達溪邊完成河邊送靈儀式，感受到矮人與賽夏人的約定，百年來根深蒂固。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210003908-44fda0deeaf0ad4fba584596dec26650-mobile.jpg&q=75" alt="paSta&#x27;ay前，各氏族即會遵守嚴格的規範，各自製作、裝飾代表家族的肩旗。上場時，扛著肩旗的男丁必須全程保持微微跳動步伐，據悉是為娛樂附著其上的矮靈。（攝影／謝佩穎）"></div><p align="center"><em>paSta&#x27;ay前，各氏族即會遵守嚴格的規範，各自製作、裝飾代表家族的肩旗。上場時，扛著肩旗的男丁必須全程保持微微跳動步伐，據悉是為娛樂附著其上的矮靈。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210003908-44fda0deeaf0ad4fba584596dec26650-mobile.jpg&q=75" alt="paSta'ay前，各氏族即會遵守嚴格的規範，各自製作、裝飾代表家族的肩旗。上場時，扛著肩旗的男丁必須全程保持微微跳動步伐，據悉是為娛樂附著其上的矮靈。（攝影／謝佩穎）"></div><p align="center"><em>paSta&#x27;ay前，各氏族即會遵守嚴格的規範，各自製作、裝飾代表家族的肩旗。上場時，扛著肩旗的男丁必須全程保持微微跳動步伐，據悉是為娛樂附著其上的矮靈。（攝影／謝佩穎）</em></p>
 
 今年（2026）9月11日，記者隨著 胡台麗 40年前拍攝的 《矮人祭之歌》（Songs of Pasta'ay, 1988） 數位修復版放映，走進位於新竹縣五峰鄉原拍攝地的賽夏矮靈祭場。恰逢paSta'ay（矮靈祭）十年大祭，《報導者》從祭典前的準備期開始，先後翻山涉水到達苗栗中港溪畔的河邊會議，再赴鵝公髻山口的練歌現場，祭典最後兩天回到可遠眺群山的祭場，最後，再隨賽夏族人步伐抵達上坪溪邊，完成河邊送靈儀式。感受到ta'ay（音同達隘，矮人）與賽夏人的約定，百年來依舊根深蒂固、未見動搖。
 
@@ -536,7 +528,7 @@ paSta'ay近乎肅穆低沉的氛圍，始終帶有獨樹一幟的神祕氣息。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261209223556-48ffa48d12edc39f4bdbd16f8f27a912-mobile.jpg&q=75" alt="唯有十年大祭才會現身的大祭旗，20幾公斤重、高近10公尺，由夏家為主要執旗者，胡姓、章姓為協助者，每隔兩小時左右會進祭場繞場，視覺上非常壯觀。（攝影／謝佩穎）"></div><p align="center"><em>唯有十年大祭才會現身的大祭旗，20幾公斤重、高近10公尺，由夏家為主要執旗者，胡姓、章姓為協助者，每隔兩小時左右會進祭場繞場，視覺上非常壯觀。（攝影／謝佩穎）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261209223530-89eb37a4ecf38092c60157b04de64a67-mobile.jpg&q=75" alt="paSta&#x27;ay的另一個標誌為臀鈴，由各氏族製作、背負的臀鈴，裝飾有小圓鏡、鈕扣、串珠，依靠背負者擺動身軀，使懸吊的竹管或金屬製管撞擊出聲。（攝影／謝佩穎）"></div><p align="center"><em>paSta&#x27;ay的另一個標誌為臀鈴，由各氏族製作、背負的臀鈴，裝飾有小圓鏡、鈕扣、串珠，依靠背負者擺動身軀，使懸吊的竹管或金屬製管撞擊出聲。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261209223530-89eb37a4ecf38092c60157b04de64a67-mobile.jpg&q=75" alt="paSta'ay的另一個標誌為臀鈴，由各氏族製作、背負的臀鈴，裝飾有小圓鏡、鈕扣、串珠，依靠背負者擺動身軀，使懸吊的竹管或金屬製管撞擊出聲。（攝影／謝佩穎）"></div><p align="center"><em>paSta&#x27;ay的另一個標誌為臀鈴，由各氏族製作、背負的臀鈴，裝飾有小圓鏡、鈕扣、串珠，依靠背負者擺動身軀，使懸吊的竹管或金屬製管撞擊出聲。（攝影／謝佩穎）</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261209223605-6095ef89a100e6089b50736915f9df38-mobile.jpg&q=75" alt="肩旗早期又稱為舞帽、舞冠，因後來飾品益重，頭撐不住，才改為以肩膀承重。肩旗有其神聖地位，即使休息時擱置地上，非特定者也不可隨意觸碰。（攝影／謝佩穎）"></div><p align="center"><em>肩旗早期又稱為舞帽、舞冠，因後來飾品益重，頭撐不住，才改為以肩膀承重。肩旗有其神聖地位，即使休息時擱置地上，非特定者也不可隨意觸碰。（攝影／謝佩穎）</em></p>
 
@@ -584,7 +576,7 @@ paSta'ay近乎肅穆低沉的氛圍，始終帶有獨樹一幟的神祕氣息。
 
 身為曾凝聚南北賽夏群30年的重要耆老朱秀春孫女，朱潔舲耳濡目染，稱自小是跟著朱家媳婦（媽媽）在廚房長大，不過直至28歲左右，有感老一輩逐漸凋零「好像來不及了」，才覺急迫。她稱之前都是參加祭典，完全認同自己是賽夏人之後就是「參與」，這兩年積極學習族語、參與賽夏族的各式集會，遇不懂之事就追著長輩問，將長輩的生活過往及其所蘊含的文化意涵，點滴拾回。朱潔舲認為：
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210094843-1bd01e649654bb0e4efcfde8841dcc0c-mobile.jpg&q=75" alt="練唱之夜，身為祭歌組一員的朱潔舲，從歌聲與曲意中用心感覺與koko&#x27;之間的關聯，領受其帶來的引領與祝福。（攝影／謝佩穎）"></div><p align="center"><em>練唱之夜，身為祭歌組一員的朱潔舲，從歌聲與曲意中用心感覺與koko&#x27;之間的關聯，領受其帶來的引領與祝福。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210094843-1bd01e649654bb0e4efcfde8841dcc0c-mobile.jpg&q=75" alt="練唱之夜，身為祭歌組一員的朱潔舲，從歌聲與曲意中用心感覺與koko'之間的關聯，領受其帶來的引領與祝福。（攝影／謝佩穎）"></div><p align="center"><em>練唱之夜，身為祭歌組一員的朱潔舲，從歌聲與曲意中用心感覺與koko&#x27;之間的關聯，領受其帶來的引領與祝福。（攝影／謝佩穎）</em></p>
 
 因與賽夏最重要的文化體現paSta'ay有關，在國家電影及視聽文化中心（影視聽中心）協調修復與放映《矮人祭之歌》的過程中，賽夏族人抱持著與辦理祭典同樣戒慎戒恐的姿態，也數度帶著影視聽中心執行長杜麗琴以酒食祭告祖靈與ta'ay，以最素樸的方式言說、取得同意，小心不要觸犯禁忌。
 
@@ -612,7 +604,7 @@ paSta'ay近乎肅穆低沉的氛圍，始終帶有獨樹一幟的神祕氣息。
 
 今年適逢賽夏族矮靈祭十年大祭，影視聽中心帶著數位修復版的《矮人祭之歌》，回到當年拍攝地放映。40年後，群山環繞的祭場依然是北賽夏群的集會中心，看完紀錄片的耆老也激動地說：「40年後，我們還是唱一樣的歌、跳一樣的舞。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210105734-f8d8d18d9b61d4333ae7503a3cdd5119-w400.jpg&q=75" alt="PaSta&#x27;ay十年大祭圖輯"></div><p align="center"><em>PaSta&#x27;ay十年大祭圖輯</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210105734-f8d8d18d9b61d4333ae7503a3cdd5119-w400.jpg&q=75" alt="PaSta'ay十年大祭圖輯"></div><p align="center"><em>PaSta&#x27;ay十年大祭圖輯</em></p>
 
 在尚未建立族語書寫系統、也沒有電子設備協助記錄的年代，賽夏族人仰賴口耳相傳與百年來的身體實踐，將paSta'ay的文化意涵傳承至今。在世代交替之際，青壯輩也努力在長輩的叮囑與指導下，摸索一條自己能穩穩踏上的路。
 
@@ -661,8 +653,6 @@ paSta'ay近乎肅穆低沉的氛圍，始終帶有獨樹一幟的神祕氣息。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75" alt="報導者學院"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-> 原文出處：[走進賽夏族心靈宇宙──在paSta'ay十年大祭與矮靈的約定](https://www.twreporter.org/a/2026-back-to-the-ritual-site-with-songs-of-pastaay-2)｜授權：CC BY-NC-ND 3.0 TW｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -840,8 +830,6 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
-> 原文出處：[【投書】「我們不想只是僥倖活下來」：東京馬喰町站事件後，夾縫中的在日中國女性行動者們](https://www.twreporter.org/a/opinion-chinese-female-activists-in-japan-speak-out-after-tokyo-bakurocho-station-tragedy)｜授權：CC BY-NC-ND 3.0 TW｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 【Podcast】「美術館叔叔」性侵案25年定讞，散布兒少性影像另判2年：以照顧孩子為名，為何多年犯行未被察覺？【重訪《獵童風暴》】
@@ -917,8 +905,6 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75" alt="報導者學院"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-> 原文出處：[【Podcast】「美術館叔叔」性侵案25年定讞，散布兒少性影像另判2年：以照顧孩子為名，為何多年犯行未被察覺？【重訪《獵童風暴》】](https://www.twreporter.org/a/podcast-2026-12-11)｜授權：CC BY-NC-ND 3.0 TW｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1056,8 +1042,6 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
-> 原文出處：[葉浩／戰爭從來不是道德真空──戰爭威脅下重讀華瑟的《正義與不正義的戰爭》（上）](https://www.twreporter.org/a/bookreview-just-and-unjust-wars-1)｜授權：CC BY-NC-ND 3.0 TW｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 葉浩／政治共同體的自決責任──戰爭威脅下重讀華瑟的《正義與不正義的戰爭》（下）
@@ -1189,8 +1173,6 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75" alt="報導者學院"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-> 原文出處：[葉浩／政治共同體的自決責任──戰爭威脅下重讀華瑟的《正義與不正義的戰爭》（下）](https://www.twreporter.org/a/bookreview-just-and-unjust-wars-2)｜授權：CC BY-NC-ND 3.0 TW｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1428,8 +1410,6 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
-> 原文出處：[從巷戰中的塞拉耶佛到《吃佛》，專訪芭芭拉．德米克：非虛構寫作的凡人之歌](https://www.twreporter.org/a/interview-barbara-demick)｜授權：CC BY-NC-ND 3.0 TW｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 一場未完成的公投後，賽鴿海翔300公里長征的賽制能否開啟討論空間？
@@ -1658,8 +1638,6 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
-> 原文出處：[一場未完成的公投後，賽鴿海翔300公里長征的賽制能否開啟討論空間？](https://www.twreporter.org/a/racing-pigeon-conservation-referendum)｜授權：CC BY-NC-ND 3.0 TW｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 家人缺席之後：陪伴陌生人走完最後一程的有緣人
@@ -1809,8 +1787,6 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75" alt="報導者學院"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-> 原文出處：[家人缺席之後：陪伴陌生人走完最後一程的有緣人](https://www.twreporter.org/a/age-of-disconnection-strangers-last-journey)｜授權：CC BY-NC-ND 3.0 TW｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1974,8 +1950,6 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
-> 原文出處：[18張圖表，帶你看2026九合一大選關鍵結果](https://www.twreporter.org/a/data-reporter-2026-local-elections-result-charts)｜授權：CC BY-NC-ND 3.0 TW｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 吃盤乾炒牛河，找到善惡背後的理解──《善男信女》楊兩全的香港浮世繪
@@ -2120,8 +2094,6 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
-> 原文出處：[吃盤乾炒牛河，找到善惡背後的理解──《善男信女》楊兩全的香港浮世繪](https://www.twreporter.org/a/2026-taipei-golden-horse-film-festival-we-are-born-good)｜授權：CC BY-NC-ND 3.0 TW｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 【POV遊戲】通學路上：體驗孩童上學考驗
@@ -2209,8 +2181,6 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75" alt="報導者學院"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-> 原文出處：[【POV遊戲】通學路上：體驗孩童上學考驗](https://www.twreporter.org/a/school-zone-safety-pov-game)｜授權：CC BY-NC-ND 3.0 TW｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2344,8 +2314,6 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
-> 原文出處：[Bolt司機台64線丟包乘客案，國民法官一審「遺棄致死罪」判刑13年](https://www.twreporter.org/a/bolt-driver-gets-13-years-in-fatal-abandonment-case)｜授權：CC BY-NC-ND 3.0 TW｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 那一天來臨前，我該怎麼做──善終對話，持續進行
@@ -2455,8 +2423,6 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75" alt="報導者學院"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-> 原文出處：[那一天來臨前，我該怎麼做──善終對話，持續進行](https://www.twreporter.org/a/controversy-over-vsed-in-taiwan-end-of-life-conversations)｜授權：CC BY-NC-ND 3.0 TW｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2662,8 +2628,6 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
-> 原文出處：[台南廢棄物爆炸毀民宅：溯源失靈、難究責，居民災後3週仍求償無門](https://www.twreporter.org/a/tainan-magnesium-explosion)｜授權：CC BY-NC-ND 3.0 TW｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 8年第4次核能公投：核電振興經濟？6大爭點看「廢除非核家園」公投
@@ -2833,8 +2797,6 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75" alt="報導者學院"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-> 原文出處：[8年第4次核能公投：核電振興經濟？6大爭點看「廢除非核家園」公投](https://www.twreporter.org/a/2026-local-elections-referendum-to-abolish-the-nuclear-free-policy)｜授權：CC BY-NC-ND 3.0 TW｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -3028,8 +2990,6 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
-> 原文出處：[台灣融合教育比率全球名列前茅，為何一再發生特教生衝突事件？](https://www.twreporter.org/a/inclusive-education-in-taiwan-conflicts-and-challenges-1)｜授權：CC BY-NC-ND 3.0 TW｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 線上收聽：《報導者》Podcast節目The Real Story、路邊攤計畫列表
@@ -3117,8 +3077,6 @@ EP11、EP12｜ 最熱門的蝸居、最奇葩的裝潢：台灣租屋市場的�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75" alt="報導者學院"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-> 原文出處：[線上收聽：《報導者》Podcast節目The Real Story、路邊攤計畫列表](https://www.twreporter.org/a/podcast-list)｜授權：CC BY-NC-ND 3.0 TW｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -3332,8 +3290,6 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
-> 原文出處：[劉千鈺、鄭宇辰／當影像成為有機的物質總和：2026巴塞隆納實驗攝影節](https://www.twreporter.org/a/photo-barcelona-experimental-photo-festival-2026)｜授權：CC BY-NC-ND 3.0 TW｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 【圖輯】金馬63：把艱難化為永恆的光
@@ -3445,8 +3401,6 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75" alt="報導者學院"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-> 原文出處：[【圖輯】金馬63：把艱難化為永恆的光](https://www.twreporter.org/a/photo-2026-taipei-golden-horse-film-festival)｜授權：CC BY-NC-ND 3.0 TW｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -3573,8 +3527,6 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75" alt="報導者學院"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-> 原文出處：[【Hello World】從天而降的「高山海嘯」：冰河退縮、救災矛盾和沉默的跨境預警，如何加劇尼泊爾世紀洪災？](https://www.twreporter.org/a/hello-world-2026-08-31)｜授權：CC BY-NC-ND 3.0 TW｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -3717,8 +3669,6 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75" alt="報導者學院"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-> 原文出處：[「高深」莫測，三度發布紅色警戒又解除：花蓮萬里溪堰塞湖穩定溢流，互動地圖看災防過程](https://www.twreporter.org/a/hualien-wanli-creek-barrier-lake)｜授權：CC BY-NC-ND 3.0 TW｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -3872,8 +3822,6 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
-> 原文出處：[【Data Reporter】獨家圖解：橋梁機車道實體分隔島拆除後，交通事故降低多少？](https://www.twreporter.org/a/rethinking-motorcycle-lane-safety-on-the-danjiang-bridge-2)｜授權：CC BY-NC-ND 3.0 TW｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 《報導者》常見問題 Q&A
@@ -4008,8 +3956,6 @@ KKBOX｜ https://bit.ly/3vHAeED
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
-> 原文出處：[《報導者》常見問題 Q&A](https://www.twreporter.org/a/about-us-questions)｜授權：CC BY-NC-ND 3.0 TW｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 《報導者》影響力報告：看見深度追蹤報導對社會的實質改變
@@ -4086,8 +4032,6 @@ KKBOX｜ https://bit.ly/3vHAeED
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
-> 原文出處：[《報導者》影響力報告：看見深度追蹤報導對社會的實質改變](https://www.twreporter.org/a/impact-and-annual-report)｜授權：CC BY-NC-ND 3.0 TW｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 《報導者》公益合作
@@ -4158,8 +4102,6 @@ KKBOX｜ https://bit.ly/3vHAeED
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
-> 原文出處：[《報導者》公益合作](https://www.twreporter.org/a/cooperation)｜授權：CC BY-NC-ND 3.0 TW｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 5個方法讓你第一時間掌握《報導者》最新消息
@@ -4226,8 +4168,6 @@ KKBOX｜ https://bit.ly/3vHAeED
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
-> 原文出處：[5個方法讓你第一時間掌握《報導者》最新消息](https://www.twreporter.org/a/how-to-follow-the-reporter)｜授權：CC BY-NC-ND 3.0 TW｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 授權許可
@@ -4277,8 +4217,6 @@ KKBOX｜ https://bit.ly/3vHAeED
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75" alt="報導者學院"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-> 原文出處：[授權許可](https://www.twreporter.org/a/license-footer)｜授權：CC BY-NC-ND 3.0 TW｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -4347,5 +4285,3 @@ KKBOX｜ https://bit.ly/3vHAeED
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75" alt="報導者學院"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-> 原文出處：[報導者－隱私權保護](https://www.twreporter.org/a/privacy-footer)｜授權：CC BY-NC-ND 3.0 TW｜自動轉載整理，如有出入以原文為準

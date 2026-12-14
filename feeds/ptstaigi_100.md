@@ -1,3 +1,123 @@
+### 彰化抽驗手摵茶 將近9成糖量比標示閣較加
+
+*2026-12-14｜「公視台語台（Taigi TV）官方網站，提供即時台語新聞直播、優質台語連續劇、卡通及綜藝節目。內建台語新詞辭庫與文化專*
+
+彰化抽驗手摵茶 將近9成糖量比標示閣較加
+
+html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-html40/loose.dtd"
+
+彰化抽查70項「手摵茶」，發現有欲九成的飲料，「內底加的糖」攏比標示的閣較濟。有營養師就提醒講，長期食傷甜，恐驚會增加大箍閣有慢性病的風險，呼籲民眾愛注意。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FgnZehvQKbqKhL5xeaM6H-small.png&q=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
+
+靜宜大學海報設計賽 若像有AI作品著獎惹議
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FYgM9Sz2gZ4ofzOiE3PJ8-small.png&q=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
+
+臺南高雄出現「火燒雲」 專家：反射日頭光所致
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FGTKzaX1R8M8bFO22NB1T-small.png&q=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
+
+84歲小妹刣死91歲阿姊 臺南國民法官判4年
+
+
+---
+### 統計：這3年國人平均門診 1年就醫16.5擺
+
+*2026-12-14｜「公視台語台（Taigi TV）官方網站，提供即時台語新聞直播、優質台語連續劇、卡通及綜藝節目。內建台語新詞辭庫與文化專*
+
+統計：這3年國人平均門診 1年就醫16.5擺
+
+html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-html40/loose.dtd"
+
+根據健保署的統計，最近三年，國人平均「1年就醫16.5改」，舊年甚至有人一年看診657改。醫改團體認為，定定去看診，無一定攏是「浪費健保資源」，呼籲健保署應該分析原因，提供整合性醫療來解決問題。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FgnZehvQKbqKhL5xeaM6H-small.png&q=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
+
+靜宜大學海報設計賽 若像有AI作品著獎惹議
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FYgM9Sz2gZ4ofzOiE3PJ8-small.png&q=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
+
+臺南高雄出現「火燒雲」 專家：反射日頭光所致
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FGTKzaX1R8M8bFO22NB1T-small.png&q=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
+
+84歲小妹刣死91歲阿姊 臺南國民法官判4年
+
+
+---
+### 臺北公車門挾著乘客揹仔 門煞故障無法度開
+
+*2026-12-14｜「公視台語台（Taigi TV）官方網站，提供即時台語新聞直播、優質台語連續劇、卡通及綜藝節目。內建台語新詞辭庫與文化專*
+
+臺北公車門挾著乘客揹仔 門煞故障無法度開
+
+html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-html40/loose.dtd"
+
+今仔日（12/14）早起，臺北一台往民生社區的公車，有乘客的揹仔去予門挾牢咧，車門煞毋知影為啥物，閣拄仔好故障，連司機嘛拍袂開，尾仔是司機跳出去車外來操作開門，才總算解決。佳哉這層意外無造成乘客著傷。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FgnZehvQKbqKhL5xeaM6H-small.png&q=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
+
+靜宜大學海報設計賽 若像有AI作品著獎惹議
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FYgM9Sz2gZ4ofzOiE3PJ8-small.png&q=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
+
+臺南高雄出現「火燒雲」 專家：反射日頭光所致
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FGTKzaX1R8M8bFO22NB1T-small.png&q=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
+
+84歲小妹刣死91歲阿姊 臺南國民法官判4年
+
+
+---
+### 序大坐輪椅無縛安全帶摔落致死 照服員被判刑
+
+*2026-12-14｜「公視台語台（Taigi TV）官方網站，提供即時台語新聞直播、優質台語連續劇、卡通及綜藝節目。內建台語新詞辭庫與文化專*
+
+序大坐輪椅無縛安全帶摔落致死 照服員被判刑
+
+html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-html40/loose.dtd"
+
+屏東一間長照機構，傳出一个中風失智的濟歲人，因為坐輪椅無縖安全帶，徛無在、摔著頭，送病院搶救16工，猶是不幸過往。斯當時佇邊仔的照服員，嘛予法院按照過失致死，判刑五個月。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FgnZehvQKbqKhL5xeaM6H-small.png&q=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
+
+靜宜大學海報設計賽 若像有AI作品著獎惹議
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FYgM9Sz2gZ4ofzOiE3PJ8-small.png&q=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
+
+臺南高雄出現「火燒雲」 專家：反射日頭光所致
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FGTKzaX1R8M8bFO22NB1T-small.png&q=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
+
+84歲小妹刣死91歲阿姊 臺南國民法官判4年
+
+
+---
+### 華信高雄-花蓮明年2/11停飛 運能投入離島
+
+*2026-12-14｜「公視台語台（Taigi TV）官方網站，提供即時台語新聞直播、優質台語連續劇、卡通及綜藝節目。內建台語新詞辭庫與文化專*
+
+華信高雄-花蓮明年2/11停飛 運能投入離島
+
+html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-html40/loose.dtd"
+
+華信航空高雄往回花蓮的航線，因為實在無啥人坐，已經確定明年2/11就會停飛。華信航空表示，未來會共運能投入離島航線的服務。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FgnZehvQKbqKhL5xeaM6H-small.png&q=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
+
+靜宜大學海報設計賽 若像有AI作品著獎惹議
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FYgM9Sz2gZ4ofzOiE3PJ8-small.png&q=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
+
+臺南高雄出現「火燒雲」 專家：反射日頭光所致
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FGTKzaX1R8M8bFO22NB1T-small.png&q=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
+
+84歲小妹刣死91歲阿姊 臺南國民法官判4年
+
+
+---
 ### 教召一改14日、連紲4年 顧立雄：後備戰力威嚇敵人
 
 *2026-12-14｜「公視台語台（Taigi TV）官方網站，提供即時台語新聞直播、優質台語連續劇、卡通及綜藝節目。內建台語新詞辭庫與文化專*
@@ -19,8 +139,6 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FGTKzaX1R8M8bFO22NB1T-small.png&q=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
-
-> 原文出處：[教召一改14日、連紲4年 顧立雄：後備戰力威嚇敵人](https://www.taigitv.org.tw/news/32581)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -45,8 +163,6 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FGTKzaX1R8M8bFO22NB1T-small.png&q=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
-
-> 原文出處：[習近平去美國參加G20峰會 澤倫斯基無受邀請引起批評](https://www.taigitv.org.tw/news/32582)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -74,8 +190,6 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
-> 原文出處：[東北季風影響、北部涼冷 拜六全臺轉冷、低溫賰14度](https://www.taigitv.org.tw/news/32580)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 塞爾維亞軍工廠半暝爆炸 上無14死、超過千傷
@@ -99,8 +213,6 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FGTKzaX1R8M8bFO22NB1T-small.png&q=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
-
-> 原文出處：[塞爾維亞軍工廠半暝爆炸 上無14死、超過千傷](https://www.taigitv.org.tw/news/32579)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -126,8 +238,6 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
-> 原文出處：[血路尾循環藥「優庫利暖」欠貨 食藥署欲討論](https://www.taigitv.org.tw/news/32578)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 臺北車頭查埔人食酒起花 佮過路人冤家衝突
@@ -151,8 +261,6 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FGTKzaX1R8M8bFO22NB1T-small.png&q=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
-
-> 原文出處：[臺北車頭查埔人食酒起花 佮過路人冤家衝突](https://www.taigitv.org.tw/news/32577)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -178,8 +286,6 @@ Meta推出AI助理Muse，對整理電子批、回覆訊息，到網路訂票，M
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
-> 原文出處：[連結AI助理Muse 社群口座被偷引資安疑慮](https://www.taigitv.org.tw/news/32576)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 卵雞生袂赴賣 賣場實施合理價洗選卵限制買
@@ -203,8 +309,6 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FGTKzaX1R8M8bFO22NB1T-small.png&q=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
-
-> 原文出處：[卵雞生袂赴賣 賣場實施合理價洗選卵限制買](https://www.taigitv.org.tw/news/32575)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -230,8 +334,6 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
-> 原文出處：[雲林縣長選舉驗票完成 張嘉郡：接受敗選袂提選舉無效](https://www.taigitv.org.tw/news/32573)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 中和查某人路裡閘車 煞倒佇車道予車軋死
@@ -253,8 +355,6 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FGTKzaX1R8M8bFO22NB1T-small.png&q=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
-
-> 原文出處：[中和查某人路裡閘車 煞倒佇車道予車軋死](https://www.taigitv.org.tw/news/32574)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -280,8 +380,6 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
-> 原文出處：[黃仁勳第3擺國會作證 承認晶片予人轉賣中國](https://www.taigitv.org.tw/news/32572)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 配合公投刪除"非核家園" 環團:政策行倒退
@@ -305,8 +403,6 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FGTKzaX1R8M8bFO22NB1T-small.png&q=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
-
-> 原文出處：[配合公投刪除"非核家園" 環團:政策行倒退](https://www.taigitv.org.tw/news/32567)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -332,8 +428,6 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
-> 原文出處：[國會投票通過 艾森科特宣誓就任以色列總理](https://www.taigitv.org.tw/news/32566)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 若像擋仔各樣 楠梓有公車挵飲料店.4人輕傷
@@ -357,8 +451,6 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FGTKzaX1R8M8bFO22NB1T-small.png&q=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
-
-> 原文出處：[若像擋仔各樣 楠梓有公車挵飲料店.4人輕傷](https://www.taigitv.org.tw/news/32565)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -384,8 +476,6 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
-> 原文出處：[涉跨國詐騙拐5億 主嫌交保失蹤今總算掠著](https://www.taigitv.org.tw/news/32564)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 未成年揍死華裔廚子 13歲被告免出庭惹公論
@@ -409,8 +499,6 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FGTKzaX1R8M8bFO22NB1T-small.png&q=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
-
-> 原文出處：[未成年揍死華裔廚子 13歲被告免出庭惹公論](https://www.taigitv.org.tw/news/32563)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -436,8 +524,6 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
-> 原文出處：[雲林驗票進度70% 張嘉郡可能提"選舉無效"](https://www.taigitv.org.tw/news/32562)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 「日常下的白色刻痕」展覽𤆬民眾認捌民主人權
@@ -462,8 +548,6 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
-> 原文出處：[「日常下的白色刻痕」展覽𤆬民眾認捌民主人權](https://www.taigitv.org.tw/news/32571)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 涉嫌偷領安置機構兒少存款 女社工被起訴
@@ -485,8 +569,6 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FGTKzaX1R8M8bFO22NB1T-small.png&q=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
-
-> 原文出處：[涉嫌偷領安置機構兒少存款 女社工被起訴](https://www.taigitv.org.tw/news/32570)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -512,8 +594,6 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
-> 原文出處：[中天前主播林宸佑涉中國間諜案 被求刑12年](https://www.taigitv.org.tw/news/32569)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 臺灣藝人以「正式代表」 出席中國文聯大會
@@ -537,8 +617,6 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FGTKzaX1R8M8bFO22NB1T-small.png&q=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
-
-> 原文出處：[臺灣藝人以「正式代表」 出席中國文聯大會](https://www.taigitv.org.tw/news/32568)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -564,8 +642,6 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
-> 原文出處：[《我無愛遊樂園》台文繪本 用母語講居住正義](https://www.taigitv.org.tw/news/32561)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 輝達補交第三季財報 承認內部出現重大缺失
@@ -589,8 +665,6 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FGTKzaX1R8M8bFO22NB1T-small.png&q=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
-
-> 原文出處：[輝達補交第三季財報 承認內部出現重大缺失](https://www.taigitv.org.tw/news/32556)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -618,8 +692,6 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
-> 原文出處：[美國FED升息1碼 美股大起、臺股開盤起成千點](https://www.taigitv.org.tw/news/32555)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 謝典霖羈押閣再選牢議員 提出戒護宣誓就職
@@ -643,8 +715,6 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FGTKzaX1R8M8bFO22NB1T-small.png&q=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
-
-> 原文出處：[謝典霖羈押閣再選牢議員 提出戒護宣誓就職](https://www.taigitv.org.tw/news/32554)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -670,8 +740,6 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
-> 原文出處：[40冬上強破壞力風暴襲首都 巴拉圭11死、80%地區失電](https://www.taigitv.org.tw/news/32553)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 雙城論壇12/16起鼓 上海副市長欲𤆬團訪臺
@@ -695,8 +763,6 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FGTKzaX1R8M8bFO22NB1T-small.png&q=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
-
-> 原文出處：[雙城論壇12/16起鼓 上海副市長欲𤆬團訪臺](https://www.taigitv.org.tw/news/32552)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -722,8 +788,6 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
-> 原文出處：[川普連日呼籲降息 聯準會堅持升息1碼對抗通膨](https://www.taigitv.org.tw/news/32551)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 11月出世嬰仔7923人 「粗出世率」基隆上低
@@ -747,8 +811,6 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FGTKzaX1R8M8bFO22NB1T-small.png&q=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
-
-> 原文出處：[11月出世嬰仔7923人 「粗出世率」基隆上低](https://www.taigitv.org.tw/news/32560)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -774,8 +836,6 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
-> 原文出處：[美國聯準會升息一碼 暗示明年恐驚閣升兩碼](https://www.taigitv.org.tw/news/32559)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 出世無三個月過身 嬰仔佮爸母攏有毒品反應
@@ -799,8 +859,6 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FGTKzaX1R8M8bFO22NB1T-small.png&q=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
-
-> 原文出處：[出世無三個月過身 嬰仔佮爸母攏有毒品反應](https://www.taigitv.org.tw/news/32558)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -826,8 +884,6 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
-> 原文出處：[網衝搤中國用「借錢免還」 唌臺灣人辦身分證](https://www.taigitv.org.tw/news/32557)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 雙城論壇12/16開辦 上海副市長tshuā團來臺灣
@@ -852,8 +908,6 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
-> 原文出處：[雙城論壇12/16開辦 上海副市長tshuā團來臺灣](https://www.taigitv.org.tw/news/32545)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 機車違規切換車道造成車禍 肇事騎士煞閬港
@@ -877,135 +931,3 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FGTKzaX1R8M8bFO22NB1T-small.png&q=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
-
-> 原文出處：[機車違規切換車道造成車禍 肇事騎士煞閬港](https://www.taigitv.org.tw/news/32540)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 高雄市飯店趁演唱會搐懸價 觀光局介入稽查
-
-*2026-12-09｜「公視台語台（Taigi TV）官方網站，提供即時台語新聞直播、優質台語連續劇、卡通及綜藝節目。內建台語新詞辭庫與文化專*
-
-高雄市飯店趁演唱會搐懸價 觀光局介入稽查
-
-html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-html40/loose.dtd"
-
-高雄市辦演唱會帶動經濟發展，毋過見擺若辦，飯店價數就起真雄。明年三月底閣欲辦大港開唱，新興區一間飯店一暝開甲2萬，其他飯店凊彩攏嘛愛萬五以上，觀光局已經派人稽查，講價數只要若傷超過就會罰。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FgnZehvQKbqKhL5xeaM6H-small.png&q=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
-
-靜宜大學海報設計賽 若像有AI作品著獎惹議
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FYgM9Sz2gZ4ofzOiE3PJ8-small.png&q=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
-
-臺南高雄出現「火燒雲」 專家：反射日頭光所致
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FGTKzaX1R8M8bFO22NB1T-small.png&q=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
-
-84歲小妹刣死91歲阿姊 臺南國民法官判4年
-
-> 原文出處：[高雄市飯店趁演唱會搐懸價 觀光局介入稽查](https://www.taigitv.org.tw/news/32541)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 澳洲連鎖超市被網攻 1400萬筆人客個資漏洩
-
-*2026-12-09｜「公視台語台（Taigi TV）官方網站，提供即時台語新聞直播、優質台語連續劇、卡通及綜藝節目。內建台語新詞辭庫與文化專*
-
-澳洲連鎖超市被網攻 1400萬筆人客個資漏洩
-
-html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-html40/loose.dtd"
-
-澳洲連鎖超市伍爾沃斯集團，進前遭受網路攻擊，有1400萬筆顧客資料洩漏出去，倉庫管理系統嘛受攻擊，致使這間連鎖超市暫時共線頂賣場佮會員APP等服務先關起來。消息一出來，害𪜶的股價落4.2%。 另外，Microsoft的總裁史密斯嘛呼籲美國政府制定法律，要求上先進的人工智慧模型愛接受強制性的安全測試。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FgnZehvQKbqKhL5xeaM6H-small.png&q=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
-
-靜宜大學海報設計賽 若像有AI作品著獎惹議
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FYgM9Sz2gZ4ofzOiE3PJ8-small.png&q=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
-
-臺南高雄出現「火燒雲」 專家：反射日頭光所致
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FGTKzaX1R8M8bFO22NB1T-small.png&q=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
-
-84歲小妹刣死91歲阿姊 臺南國民法官判4年
-
-> 原文出處：[澳洲連鎖超市被網攻 1400萬筆人客個資漏洩](https://www.taigitv.org.tw/news/32550)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 高雄市飯店趁演唱會搐懸價 觀光局介入稽查
-
-*2026-12-09｜「公視台語台（Taigi TV）官方網站，提供即時台語新聞直播、優質台語連續劇、卡通及綜藝節目。內建台語新詞辭庫與文化專*
-
-高雄市飯店趁演唱會搐懸價 觀光局介入稽查
-
-html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-html40/loose.dtd"
-
-高雄辦演唱會帶動經濟發展，毋過見擺若辦，飯店價數就起真雄。明（2027）年3月底欲辦大港開唱，新興區1間飯店1暝開甲2萬箍，其他的飯店凊彩攏嘛愛1.5萬以上；觀光局已經派人稽查，講飯店價數只要傷超過就會裁罰。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FgnZehvQKbqKhL5xeaM6H-small.png&q=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
-
-靜宜大學海報設計賽 若像有AI作品著獎惹議
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FYgM9Sz2gZ4ofzOiE3PJ8-small.png&q=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
-
-臺南高雄出現「火燒雲」 專家：反射日頭光所致
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FGTKzaX1R8M8bFO22NB1T-small.png&q=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
-
-84歲小妹刣死91歲阿姊 臺南國民法官判4年
-
-> 原文出處：[高雄市飯店趁演唱會搐懸價 觀光局介入稽查](https://www.taigitv.org.tw/news/32544)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 機車違規切換車道造成車禍 肇事騎士煞閬港
-
-*2026-12-09｜「公視台語台（Taigi TV）官方網站，提供即時台語新聞直播、優質台語連續劇、卡通及綜藝節目。內建台語新詞辭庫與文化專*
-
-機車違規切換車道造成車禍 肇事騎士煞閬港
-
-html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-html40/loose.dtd"
-
-彰化市彰美路昨昏（12/8）發生一層車禍，有一个騎車的雄雄切去外線，害後壁的人閃袂赴自按呢挵起去，結果事主煞走去無欲插。目前警方已經通知駕駛到案，除了欲共罰交通違規，伊嘛牽涉著公共危險罪。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FgnZehvQKbqKhL5xeaM6H-small.png&q=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
-
-靜宜大學海報設計賽 若像有AI作品著獎惹議
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FYgM9Sz2gZ4ofzOiE3PJ8-small.png&q=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
-
-臺南高雄出現「火燒雲」 專家：反射日頭光所致
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FGTKzaX1R8M8bFO22NB1T-small.png&q=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
-
-84歲小妹刣死91歲阿姊 臺南國民法官判4年
-
-> 原文出處：[機車違規切換車道造成車禍 肇事騎士煞閬港](https://www.taigitv.org.tw/news/32543)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 雙城論壇12/16開辦 上海副市長tshuā團來臺灣
-
-*2026-12-09｜「公視台語台（Taigi TV）官方網站，提供即時台語新聞直播、優質台語連續劇、卡通及綜藝節目。內建台語新詞辭庫與文化專*
-
-雙城論壇12/16開辦 上海副市長tshuā團來臺灣
-
-html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-html40/loose.dtd"
-
-臺北上海雙城論壇12/16臺北舉辦，上海市副市長盧山tshuā團來臺灣，毋過上海市台辦正副主任袂使入境，臺北市副市長林奕華表示遺憾。民進黨認為，台辦佮上海市府官員的性質無仝，「城市交流」無應該有國安疑慮。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FgnZehvQKbqKhL5xeaM6H-small.png&q=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
-
-靜宜大學海報設計賽 若像有AI作品著獎惹議
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FYgM9Sz2gZ4ofzOiE3PJ8-small.png&q=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
-
-臺南高雄出現「火燒雲」 專家：反射日頭光所致
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2FGTKzaX1R8M8bFO22NB1T-small.png&q=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
-
-84歲小妹刣死91歲阿姊 臺南國民法官判4年
-
-> 原文出處：[雙城論壇12/16開辦 上海副市長tshuā團來臺灣](https://www.taigitv.org.tw/news/32542)｜授權：版權屬公共電視文化事業基金會及公眾｜自動轉載整理，如有出入以原文為準

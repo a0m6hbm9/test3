@@ -50,8 +50,6 @@ Wright说："这些珍贵的物品并不是我们与华人社区联系所留下�
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3211893
 
-> 原文出處：[“百万银针”：基督城展览向针灸师致敬](https://www.rnz.co.nz/news/chinese/3211893/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 美中科技战扩展至人形机器人领域 中国企业主导全球市场
@@ -162,8 +160,6 @@ MERICS发现，中国的人形机器人产业在开发机器人智能方面严�
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3207427
 
-> 原文出處：[美中科技战扩展至人形机器人领域 中国企业主导全球市场](https://www.rnz.co.nz/news/chinese/3207427/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 为避免法律纠纷，RNZ叫停包括亚洲团队在内四个部门的裁员计划
@@ -220,8 +216,6 @@ Etū工会总监Amy Hansen呼吁下届政府妥善处理RNZ的预算问题。
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3210301%2Frnz
 
-> 原文出處：[为避免法律纠纷，RNZ叫停包括亚洲团队在内四个部门的裁员计划](https://www.rnz.co.nz/news/chinese/3210301/rnz)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 华裔老人外出钓鱼两周未归，警方呼吁公众提供线索
@@ -263,8 +257,6 @@ Supplied / Police
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1O9r-moI--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4LUL087_copyright_image_289541&q=75" alt="cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack"></div><p align="center"><em>cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3203482
-
-> 原文出處：[华裔老人外出钓鱼两周未归，警方呼吁公众提供线索](https://www.rnz.co.nz/news/chinese/3203482/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -330,8 +322,6 @@ Jang建议保持过滤装置的清洁，清除棉絮和沙粒至关重要。无�
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3162744
 
-> 原文出處：[又到了孩子在海边玩沙的季节，家长请注意洗衣机维护](https://www.rnz.co.nz/news/chinese-featured/3162744/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Ellerslie谋杀案主犯被判终身监禁，至少监内服刑26年
@@ -370,7 +360,7 @@ Ellerslie华裔夫妇遇害案主犯凶手今日被定罪，Lok Fung Lorrence Li
 
 "任何人都不应该遭受那样的对待，任何人也都不应该眼睁睁地看着自己所爱的人遭受那样的对待。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--52ja1qWN--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JDVVTG_Ricky_Kwok_jpg&q=75" alt="Ricky Kwok told the court his father&#x27;s birthday should be a day of celebration, but will now be a day of mourning."></div><p align="center"><em>Ricky Kwok told the court his father&#x27;s birthday should be a day of celebration, but will now be a day of mourning.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--52ja1qWN--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JDVVTG_Ricky_Kwok_jpg&q=75" alt="Ricky Kwok told the court his father's birthday should be a day of celebration, but will now be a day of mourning."></div><p align="center"><em>Ricky Kwok told the court his father&#x27;s birthday should be a day of celebration, but will now be a day of mourning.</em></p>
 
 Ricky Kwok。 RNZ / Amy Williams
 
@@ -420,8 +410,6 @@ Ricky对RNZ表示，他的父母善良体贴、广受欢迎，他希望人们记
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3114284%2Fellerslie-26
 
-> 原文出處：[Ellerslie谋杀案主犯被判终身监禁，至少监内服刑26年](https://www.rnz.co.nz/news/chinese-featured/3114284/ellerslie-26)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 政治学者呼吁接触机密信息的人远离社交媒体，避免外国势力干预
@@ -465,8 +453,6 @@ RNZ已向外交部求证该案中是否有身在澳大利亚或新西兰本土�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TtFtMYV2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75" alt="Papatoetoe."></div><p align="center"><em>Papatoetoe.</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3114760
-
-> 原文出處：[政治学者呼吁接触机密信息的人远离社交媒体，避免外国势力干预](https://www.rnz.co.nz/news/chinese-featured/3114760/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -528,8 +514,6 @@ Maelzer、Sheehan表示，对于12个月以内固定期合同的员工来说，�
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3081160
 
-> 原文出處：[年假期间赶上生病，可以要求雇主年假改病假吗？](https://www.rnz.co.nz/news/chinese-featured/3081160/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 天气预报分级：新西兰的气象预警体系是如何运作的？
@@ -540,7 +524,7 @@ Maelzer、Sheehan表示，对于12个月以内固定期合同的员工来说，�
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/559615
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--hmSAFG9---%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4KRY4YW_Weather_warnings_JPG&q=75" alt="MetService&#x27;s weather watches and warnings on the morning of 10 April. Weather watches are denoted by yellow, while warnings are orange."></div><p align="center"><em>MetService&#x27;s weather watches and warnings on the morning of 10 April. Weather watches are denoted by yellow, while warnings are orange.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--hmSAFG9---%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4KRY4YW_Weather_warnings_JPG&q=75" alt="MetService's weather watches and warnings on the morning of 10 April. Weather watches are denoted by yellow, while warnings are orange."></div><p align="center"><em>MetService&#x27;s weather watches and warnings on the morning of 10 April. Weather watches are denoted by yellow, while warnings are orange.</em></p>
 
 Photo credit: Supplied/MetService
 
@@ -622,8 +606,6 @@ RNZ（Radio New Zealand）是新西兰法定的民防应急广播电台，当紧
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/559615
 
-> 原文出處：[天气预报分级：新西兰的气象预警体系是如何运作的？](https://www.rnz.co.nz/news/chinese/559615/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### RNZ中文与印度版块已经上线，为新西兰亚裔社区提供新闻与相关资讯
@@ -669,8 +651,6 @@ RNZ亚裔社区版块所发布的内容，也提供给新西兰全国各地和�
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/494063%2Frnz
-
-> 原文出處：[RNZ中文与印度版块已经上线，为新西兰亚裔社区提供新闻与相关资讯](https://www.rnz.co.nz/news/chinese/494063/rnz)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -724,8 +704,6 @@ Robinson还建议人们不要点击钓鱼链接，使用身份验证程序以及
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3167755
 
-> 原文出處：[网络攻击日趋频繁，防御部门主管呼吁民众注意基本安全常识](https://www.rnz.co.nz/news/chinese/3167755/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 【实时更新】风助火势引发多起次生灾害，南岛多地处于强风警报中
@@ -753,8 +731,6 @@ RNZ是新西兰法定的民防应急广播电台，当紧急情况发生时，RN
 国家应急管理局（National Emergency Management Agency，NEMA）建议，在发生危机或民防紧急情况时如果遭遇停电或其他形式的通讯中断的情况，应使用以电池供电的收音机或车载广播以保持了解和掌握紧急资讯。
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3160651
-
-> 原文出處：[【实时更新】风助火势引发多起次生灾害，南岛多地处于强风警报中](https://www.rnz.co.nz/news/chinese/3160651/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -849,8 +825,6 @@ Beaumont鼓励消费者浏览新西兰银行业协会的网站，了解更多银
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TtFtMYV2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75" alt="Papatoetoe."></div><p align="center"><em>Papatoetoe.</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3137826%2F5000
-
-> 原文出處：[奥克兰居民近5000纽元不翼而飞：购物旺季，警惕银行卡侧录盗刷](https://www.rnz.co.nz/news/chinese/3137826/5000)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -950,8 +924,6 @@ Consumers were encouraged to check the association's website for more tips on ba
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_english/3136247%2Fcard-skimming-warning-amid-busy-shopping-season
 
-> 原文出處：[Card-skimming warning amid busy shopping season](https://www.rnz.co.nz/news/chinese/3136247/card-skimming-warning-amid-busy-shopping-season)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 机遇党与国家党已举行“多次”会谈，Wong对进展感到满意
@@ -991,8 +963,6 @@ Seymour昨天（周三）证实，自谈判开始以来，他只与国家党和�
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3139328%2Fwong
-
-> 原文出處：[机遇党与国家党已举行“多次”会谈，Wong对进展感到满意](https://www.rnz.co.nz/news/chinese/3139328/wong)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1071,8 +1041,6 @@ ABC了解到，沈易欣还涉嫌收钱监视澳大利亚高级政府官员、�
 案件被押后至2月再审。不过，沈易欣的律师约翰·卡恩（John Kahn）表示，他将申请安排下周开庭，以替当事人申请保释。
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3134461
-
-> 原文出處：[澳籍华人沈易欣被控为中国从事间谍活动 其在澳商业背景浮出水面](https://www.rnz.co.nz/news/chinese/3134461/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1158,8 +1126,6 @@ Deputy Commissioner Sirec suggested Shen was acting as a lone wolf rather than o
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_english/3136630%2Fwho-is-shen-yixin-the-alleged-lone-wolf-spy-for-china-charged-with-foreign-interference
 
-> 原文出處：[Who is Shen Yixin, the alleged lone wolf spy for China charged with foreign interference?](https://www.rnz.co.nz/news/chinese/3136630/who-is-shen-yixin-the-alleged-lone-wolf-spy-for-china-charged-with-foreign-interference)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 央行加息25个基点，OCR升至3%；明年或将继续加息
@@ -1205,8 +1171,6 @@ ANZ银行高级经济师Miles Workman认为，央行明年可能还会有两次�
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3118434%2F25-ocr-3-percent
-
-> 原文出處：[央行加息25个基点，OCR升至3%；明年或将继续加息](https://www.rnz.co.nz/news/chinese/3118434/25-ocr-3-percent)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1305,8 +1269,6 @@ Lim曾在2022年11月至2025年10月间担任奥克兰Ōtara-Papatoetoe地方委
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3093471
-
-> 原文出處：[奥克兰南区一商会前任会长或涉嫌职务犯罪，警方已立案调查](https://www.rnz.co.nz/news/chinese/3093471/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1428,8 +1390,6 @@ He unsuccessfully contested the Papatoetoe subdivision election for the Ōtara-P
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_english/3080515%2Fpolice-assess-alleged-financial-irregularities-at-papatoetoe-business-society
 
-> 原文出處：[Police assess alleged financial irregularities at Papatoetoe business society](https://www.rnz.co.nz/news/chinese/3080515/police-assess-alleged-financial-irregularities-at-papatoetoe-business-society)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 2027年拼假指南及公共假期提醒
@@ -1495,8 +1455,6 @@ Westland 纪念日：11月29日周一；
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3062377%2F2027
-
-> 原文出處：[2027年拼假指南及公共假期提醒](https://www.rnz.co.nz/news/chinese/3062377/2027)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1592,8 +1550,6 @@ Cooper介绍，他们公司每周都会收到一些希望移民新西兰的高�
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3067742
 
-> 原文出處：[移民局增补投资移民细则，黄金签证“卡住”许多中国投资者？](https://www.rnz.co.nz/news/chinese/3067742/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 国家党、行动党党魁进行大选后首次正式会面
@@ -1624,8 +1580,6 @@ Caption: 行动党党魁David Seymour与国家党党魁Christopher Luxon进行�
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3071141
 
-> 原文出處：[国家党、行动党党魁进行大选后首次正式会面](https://www.rnz.co.nz/news/chinese/3071141/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 执政谈判进程预计本周加速
@@ -1655,8 +1609,6 @@ Luxon本人将在谈判期间担任财政部长职务，并且其中大部分职
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3067225
-
-> 原文出處：[执政谈判进程预计本周加速](https://www.rnz.co.nz/news/chinese/3067225/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1719,8 +1671,6 @@ Luxon现在争取到一些更多时间来考虑职务补缺问题，他可以让
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2995672%2Fluxon
-
-> 原文出處：[令状返回被推迟，更多时间意味着Luxon有更多选择吗？](https://www.rnz.co.nz/news/chinese/2995672/luxon)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1791,462 +1741,6 @@ RNZ发布在求职网站Seek上的招聘广告称，该电台的未来将取决�
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3005283%2Frnz-3
-
-> 原文出處：[RNZ财务审计结果推迟至明年3月公布，新任财务主管招聘工作已启动](https://www.rnz.co.nz/news/chinese/3005283/rnz-3)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
-
-
----
-### 天气预报分级：新西兰的气象预警体系是如何运作的？
-
-*2025-05-01 14:19｜RNZ | Te Reo Irirangi o Aotearoa*
-
-上月初，气象服务部门MetService向惠灵顿发出了"红色"强风警报，称"破坏性"强风或将造成严重损失。
-
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/559615
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--hmSAFG9---%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4KRY4YW_Weather_warnings_JPG&q=75" alt="MetService&#x27;s weather watches and warnings on the morning of 10 April. Weather watches are denoted by yellow, while warnings are orange."></div><p align="center"><em>MetService&#x27;s weather watches and warnings on the morning of 10 April. Weather watches are denoted by yellow, while warnings are orange.</em></p>
-
-Photo credit: Supplied/MetService
-
-不过，天气预报中的红色、橙色、黄色到底是什么意思？天气情况要糟糕的什么程度才会触发警报（warning）或预警（watch）？而一旦相关提醒发布，人们如何获悉？
-
-当出现恶劣天气情况时，MetService采用一个基于不同颜色的三类分级预报系统来提醒新西兰人。
-
-天气"预警"用黄色表示，而"警报"则通常用橙色表示，最高级别的红色警报只有在出现极端天气，并且预计会导致严重影响时才会发布。
-
-世界气象组织（World Meteorological Organisation）建议在恶劣天气事件的预报中使用基于颜色编码系统。这个体系也在许多其他国家使用，包括英国和美国，新西兰也是这个组织的成员。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--eIdShvos--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4KRY8D1_MicrosoftTeams_image_10_png&q=75" alt="The Waiho River sitting above 8m as rain hits the West Coast."></div><p align="center"><em>The Waiho River sitting above 8m as rain hits the West Coast.</em></p>
-
-随着大雨侵袭Westland地区，世界气象组织工作人员对Waiho河的水情进行评估。 RNZ/Nathan Mckinnon
-
-随着大雨侵袭Westland地区，世界气象组织工作人员对Waiho河的水情进行评估。
-
-当可能发生恶劣天气（但尚未完全确认）时，会发出恶劣天气预警。
-
-一旦发布天气预警，公众应保持警惕，并时刻关注本地的实时天气预报。通常，天气预警会在潜在的恶劣天气发生前1到3天发布。
-
-在MetService的气象地图和其他渠道中，黄色预警会配有一个环形图标出现。
-
-当预报人员认为即将到来的天气符合恶劣天气标准时，会发布橙色警报。
-
-降雨预报方面，橙色警报意味着6小时内降水量超过50毫米、或者24小时内超过100毫米，并且影响范围广泛（1000平方公里或以上）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--lA4e7tCz--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4KRY6M2_MicrosoftTeams_image_12_png&q=75" alt="The slip on State Highway 6 between Fox Glacier and Franz Josef as heavy rain hits the West Coast."></div><p align="center"><em>The slip on State Highway 6 between Fox Glacier and Franz Josef as heavy rain hits the West Coast.</em></p>
-
-Supplied/Stewart Glasson
-
-Supplied/Stewart Glasson
-
-风力预报方面，橙色警报意味着波及范围广泛的强风，其风速最小也要达到90公里/小时，或者频繁达到110公里/小时的瞬时大风。
-
-如果是降雪，橙色警报意味着北岛海拔1000米以下出现大范围降雪；或者南坎特伯雷、奥塔哥或南岛任何海拔不足500米的地区出现大范围降雪。要触发该警报，积雪深度需要在6小时内达到10厘米，或者24小时内达到25厘米。
-
-MetService表示，当发布橙色天气警报的时候，公众需要做好准备并采取适当的应对措施。
-
-"（这种天气）可能会对人们的日常工作生活带来影响，并对人、动物和财产带来潜在风险。"
-
-MetService发布的大多数恶劣天气警报为橙色警报，在气象地图中用六边形图标表示。
-
-这类警报仅在新西兰发生最为极端的天气事件、并预计会带来严重影响和安全问题才会启用。
-
-适用于红色警报的天气系统可能造成的后果包括：大规模停电、公路和桥梁被冲毁、树木被刮倒、社区被隔离、大面积滑坡和人员疏散。
-
-MetService表示，红色警报意味着需要立即采取行动保护受天气影响的公众、动物和财产。
-
-"公众也应该做好准备，听从官方机构和应急部门的建议。"
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--kRzPuNAb--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4KTOWST_IMG_4509_JPG&q=75" alt="A photo taken on 22 February 2023 shows Karekare homes destroyed by a slip during Cyclone Gabrielle."></div><p align="center"><em>A photo taken on 22 February 2023 shows Karekare homes destroyed by a slip during Cyclone Gabrielle.</em></p>
-
-Leonard Powell
-
-在气象地图中，红色警报的图标用三角形表示。
-
-红色警报是2019年5月被引入的，在最初3年仅有限地启用过几次。其中包括2021年5月的坎特伯雷洪水，以及2022年的Gisborne和Wairoa洪水。
-
-上一次红色警报是在奥克兰洪灾和Gabrielle气旋之前，警报范围涉及北岛部分地区。
-
-大多数MetService发布红色警报的天气事件，其严重程度会导致地方或区域宣布进入紧急状态。
-
-严重风暴警报是一个单独的警报，它只有在出现以下一种或几种情况时才会发布：
-
-严重风暴警报没有橙色和红色的区别，只有红色。
-
-实时信息可以在MetService的 警报/预警网页 上查到。
-
-您也可以通过RNZ网站或手机app关注我们的直播内容，或者关注RNZ的 Facebook 、 Instagram 、或者 Tiktok 账号获取更多资讯。
-
-此外，我们的民防实时信息也会在 YouTube频道 中进行直播。
-
-国家应急管理局（National Emergency Management Agency，NEMA）建议，在发生危机或民防紧急情况时，如果遭遇停电或其他形式的通讯中断的情况，应使用以电池供电的收音机或车载广播以保持了解和掌握紧急资讯。
-
-RNZ（Radio New Zealand）是新西兰法定的民防应急广播电台，当紧急情况发生时，RNZ会提供重要信息和最新动态。
-
-您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
-
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/559615
-
-> 原文出處：[天气预报分级：新西兰的气象预警体系是如何运作的？](https://www.rnz.co.nz/news/chinese-featured/559615/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
-
-
----
-### 奥克兰居民近5000纽元不翼而飞：购物旺季，警惕银行卡侧录盗刷
-
-*2026-12-10 11:41｜RNZ | Te Reo Irirangi o Aotearoa*
-
-RNZ / News / 中文 / 精选新闻
-
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3137826%2F5000
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--XeKCmgiG--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JLOXF2_liu_chen_profile_tight_2026_png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--woTsN9m7--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4NMTL7M_image_crop_67792&q=75" alt="Credit card payment EFTPOS"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
-
-Caption: 银行和官方提醒消费者，在自动取款机或EFTPOS终端输入密码时，应始终用手遮挡密码。 Photo credit: 123RF
-
-随着购物旺季到来，多人在社交媒体上分享自己银行卡信息遭窃取的经历，有关部门提醒消费者提高警惕。
-
-银行和官方提醒消费者，在自动取款机或EFTPOS终端输入密码时，应始终用手遮挡密码。
-
-奥克兰居民Jamie Qi曾于"黑色星期五"（Black Friday）当天在Westgate购物，第二天，她发现自己的银行卡被冻结。
-
-Qi通过网上银行查看账户后发现，11月27日和28日，她的账户发生了七笔现金提款交易，总金额达4850纽币。
-
-"我看下网银发现有很多笔（取款），然后又不是我，我那时候才意识到，可能（出了问题）。"Qi说。
-
-Kiwibank告诉Qi，银行在检测到可疑交易活动后，冻结了她的账户。
-
-Qi随后向警方报案，并联系了银行的反欺诈团队。几天后，她被盗取的款项被退还回来。
-
-Kiwibank向RNZ证实，这起事件涉及银行卡侧录盗刷（card skimming）。
-
-该行一名发言人表示，调查发现，Qi的银行卡信息被用于未经授权的现金提款交易。
-
-"我们采取了措施保障账户安全，并向客户退还了损失的款项。"发言人说。
-
-发言人表示，犯罪分子正不断使用愈加复杂的手段来获取人们的银行卡信息和个人识别码（PIN）。
-
-其中一种手段就是银行卡侧录盗刷。犯罪分子利用设备窃取银行卡信息和密码，随后伪造银行卡，进行未经授权的交易。
-
-"黑色星期五等大型购物促销活动可能为犯罪分子创造可乘之机，因为这段时间交易量增加，消费者也可能更频繁地在不同零售商和场所使用银行卡。"发言人说。
-
-发言人建议消费者，在付款或提取现金时遮挡密码，留意自动取款机和支付终端是否有任何异常或可疑之处，定期检查银行账户交易记录，并在发现可疑交易时立即联系银行。
-
-Qi表示，她过去没有在输入银行卡密码时用手遮挡的习惯，但以后会这样做。
-
-"觉得就是大家都警惕一下.....以前觉得还是不太可能会发生这种事，但现在看的话，确实有的时候你也不知道为什么会发生......所以还是得小心。"Qi说。
-
-Waitematā地区刑事调查经理、高级侦缉警长Adam Lough表示，警方已对Qi的案件进行评估，但没有发现任何能够推动调查进展的线索。
-
-Lough表示，警方还接获了其他涉及同一家银行客户的类似报案。
-
-"警方建议，无论在哪里使用银行卡，包括自动取款机和停车缴费机，都应始终用手遮挡，防止他人看到密码。"Lough说。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--xJ3XReae--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JEIG0C_Black_Friday_5_jpg&q=75" alt="Black Friday sales Auckland"></div><p align="center"><em>Black Friday sales Auckland</em></p>
-
-奥克兰一处"黑色星期五"促销活动的标志。 Nick Monro
-
-奥克兰一处"黑色星期五"促销活动的标志。
-
-Qi在中文社交媒体平台小红书上分享了自己的经历后，一些网友留言表示，自己最近也遭遇了类似的银行卡信息被盗刷及未经授权的网上购物交易，这些事件也涉及其他银行。
-
-但尼丁居民Jasmine Huang表示，在自己之前的银行卡被他人用于网上购物后，她开始用贴纸遮住新银行卡上的安全码（CVV）。
-
-10月晚些时候，Huang发现自己的银行账户被一家她从未使用过的澳大利亚订阅服务扣除了十几纽元。
-
-她立即冻结了银行卡，并在联系银行和那家澳大利亚公司后，成功追回了这笔钱。
-
-由于担心旧银行卡的信息已经泄露，Huang还申请了一张新银行卡。
-
-"[我担心]又有钱被人盗刷了。"她说。她还表示，自己到现在也不知道银行卡的信息是如何泄露的。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--hQ5AXMyR--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JGEOWR_Roger_Beaumont_outside_1_jpeg&q=75" alt="New Zealand Banking Association chief executive Roger Beaumont"></div><p align="center"><em>New Zealand Banking Association chief executive Roger Beaumont</em></p>
-
-新西兰银行业协会首席执行官Roger Beaumont。 Supplied
-
-新西兰银行业协会首席执行官Roger Beaumont。
-
-新西兰银行业协会（New Zealand Banking Association）首席执行官Roger Beaumont表示，犯罪分子通常会在自动取款机和EFTPOS刷卡终端的读卡器上安装设备，窃取银行卡信息，随后通过偷窥他人输入密码，或使用隐藏摄像头拍摄的方式获取密码。
-
-他建议消费者妥善保管银行卡，保护个人密码，在输入密码时遮挡键盘，并定期检查银行交易记录，以便及时发现任何未经授权的交易。
-
-谈及未经授权的网上购物，Beaumont表示，黑客可能通过入侵零售商的线上客户账户，而获取相关信息。
-
-"我们建议消费者在网上购物时，选择值得信赖的零售商。"他说。
-
-"检查网站的安全性。在提供个人信息之前，确保对方会妥善保护这些信息。"
-
-Beaumont鼓励消费者浏览新西兰银行业协会的网站，了解更多银行安全 建议 。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TtFtMYV2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75" alt="Papatoetoe."></div><p align="center"><em>Papatoetoe.</em></p>
-
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3137826%2F5000
-
-> 原文出處：[奥克兰居民近5000纽元不翼而飞：购物旺季，警惕银行卡侧录盗刷](https://www.rnz.co.nz/news/chinese-featured/3137826/5000)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
-
-
----
-### 奥克兰南区一商会前任会长或涉嫌职务犯罪，警方已立案调查
-
-*2026-12-08 16:40｜RNZ | Te Reo Irirangi o Aotearoa*
-
-RNZ / News / 中文 / 精选新闻
-
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3093471
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--xOA4dybR--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JMUAYH_Blessen_Tom_profile_tight_2026_png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--H1Oa2Z02--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75" alt="Papatoetoe."></div><p align="center"><em>Papatoetoe.</em></p>
-
-Caption: Papatoetoe城区中心。 Photo credit: RNZ / Blessen Tom
-
-在有关前任会长涉及的多项违规财务交易引发质疑后，警方正就一起涉及奥克兰南区一家商业协会的欺诈指控进行调查。
-
-RNZ获得的一份财务审查简报显示，奥克兰南区商业协会Papatoetoe Central Main Street Society（PCMSS）在近10年间存在多项财务违规行为，其中包括前任会长Albert Lim涉嫌自己批准向他本人支付的款项，以及涉及其亲属和关联商家的交易。
-
-报告还对涉及Lim一名亲属的交易表示关切，这名亲属目前是奥克兰市议会员工。市议会确认，正就相关事宜与该名员工了解情况。
-
-报告还发现了潜在的利益冲突，以及未经协会执行委员会批准的支付款项。其中一组总额为14115纽元的款项被报告归类为"可能涉嫌欺诈"。
-
-报告还显示，Lim曾自行批准向本人支付服务费用，但这些服务并未获得执行委员会的批准。相关发票同样由Lim本人开具，而他也是这些款项的签署批准人之一。
-
-报告还另外发现了总额近10万纽元（$99470）的关联方交易，以及价值1700纽元的促销兑换款项。
-
-除此之外，报告中还显示总额16387纽元、涉及协会资金的资产采购，相关费用随后被报销给这名前会长。
-
-报告显示，协会一直试图从Lim手中追回相关资产，但对方迄今为止几乎不配合。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--LgO1GO3c--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JSUTOU_0S7A0388_jpg&q=75" alt="Albert Lim is a former chair of the Papatoetoe Central Main Street Society and a former member of Auckland’s Ōtara-Papatoetoe Local Board."></div><p align="center"><em>Albert Lim is a former chair of the Papatoetoe Central Main Street Society and a former member of Auckland’s Ōtara-Papatoetoe Local Board.</em></p>
-
-Albert Lim曾担任该商业协会会长，同时也是奥克兰Ōtara-Papatoetoe地方委员会的前任委员。 RNZ / Blessen Tom
-
-Albert Lim曾担任该商业协会会长，同时也是奥克兰Ōtara-Papatoetoe地方委员会的前任委员。
-
-此次财务审查源于2025年对该协会财务状况进行的一次审计。当时审计发现了多项违规情况，促使奥克兰市议会的"商业改善区项目"（Business Improvement District）团队要求进一步审查协会的财务状况。
-
-最新一次审查由该协会在2026年初委托开展，审查范围涵盖2016年7月至2025年6月期间的财务流水。
-
-审查由一名具有商业改善区项目经验的注册特许会计师负责，并发现了多项财务违规情况。
-
-RNZ获悉，负责此次审查的会计师随后已将此事移交警方。
-
-该协会于2026年10月发布的绩效报告也对涉及Lim亲属的交易表示关切。
-
-报告指出，在分别截至2025年3月31日和2026年3月31日的两个财年中，Lim的一名亲属曾为协会提供活动管理服务，并分别在这两个财年获得1.2万纽元报酬。
-
-"执行委员会已对这些交易进行了审查，并指出，目前没有足够的信息证明相关服务是在独立、公平的交易原则下发生的，也无法证明其收费标准符合市场价格。"
-
-"因此，委员会无法认定这些款项是否是按照正常商业条款支付的。"
-
-报告还指出，在财务结算日之后，协会向该亲属及其他与Lim有关联人士支付款项的问题，已向警方报案。报案内容涉及这些交易的合理性、授权情况，以及是否属于潜在的关联方交易。
-
-警方向RNZ证实，今年6月确实收到了一项有关欺诈的指控，目前由警方主导调查。
-
-"作为调查流程的一部分，警方曾向严重欺诈办公室（Serious Fraud Office）寻求专业指导意见。"警方发言人称，"目前，该案件已交回警方，正等待指派调查人员。"
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs----Ub79BN--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WMS_lim_2_png&q=75" alt="Albert Lim contested the April 2026 Papatoetoe subdivision by-election for the Ōtara-Papatoetoe Local Board under the Independently Papatoetoe ticket."></div><p align="center"><em>Albert Lim contested the April 2026 Papatoetoe subdivision by-election for the Ōtara-Papatoetoe Local Board under the Independently Papatoetoe ticket.</em></p>
-
-Albert Lim曾以独立候选人身份参加2026年4月Ōtara-Papatoetoe地方委员会Papatoetoe选区的补选。 RNZ / Blessen Tom
-
-Albert Lim曾以独立候选人身份参加2026年4月Ōtara-Papatoetoe地方委员会Papatoetoe选区的补选。
-
-市议会告诉RNZ，2025年11月，市议会工作人员受邀就该协会即将召开的年度会员大会的成员提名程序提供建议，市议会由此发现了协会在治理方面存在违规情况。
-
-随后，市议会依据其2025年【商业改善区政策】第2条71款规定对其展开审查。
-
-奥克兰市议会集团战略、转型与合作关系主管Anna Bray表示："作为此次审查的一部分，市议会工作人员发现了与支出审批治理流程有关的违规情况，并建议PCMSS聘请独立会计师对过往财务记录进行审查。"
-
-Bray表示，审计发现，该协会在财务职责、决策及款项审批方面不符合相关专业知识、规范流程以及操作程序。
-
-她还确认，市议会已经获悉一名市议会员工也牵涉其中，正在按照适当程序审查。
-
-"鉴于此事仍在处理中，同时为确保相关程序的完整性，市议会无法就是否有任何现任或前任雇员涉及相关指控、调查或纪律处分发表评论。"Bray说。
-
-PCMSS是代表在当地商业改善区内经营的企业的商业协会组织。该协会获得由奥克兰市议会征收的专项地税资金，用于资助旨在支持和推广当地商业群体的各项举措。
-
-根据奥克兰市议会网站公布的信息，奥克兰共有50个商业改善区，代表超过2.5万家企业，其物业资本价值总额估计达727亿纽元。
-
-该协会一名发言人对RNZ表示，协会执行委员会已接受财务审查的结果，并正在严肃处理此事。
-
-"我们正在等待有关部门进一步调查的结果，并将继续按要求予以配合。"发言人说。
-
-协会表示，已多次尝试从Lim手中追回协会资产，但均未成功。该发言人说："据信，相关协会资产仍然由前任会长持有，有关资产追讨事宜，我们已另行向警方报案。"
-
-发言人表示，协会的首要任务是维护会员的最大利益、支持当地企业，并推动区域中心的发展。
-
-" 鉴于调查仍在进行，现阶段不宜就具体事项进一步发表评论。"
-
-Lim曾在2022年11月至2025年10月间担任奥克兰Ōtara-Papatoetoe地方委员会委员。今年4月，他曾以独立候选人身份竞选Ōtara-Papatoetoe地方委员会Papatoetoe选区的议席，但未能当选。
-
-您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
-
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3093471
-
-> 原文出處：[奥克兰南区一商会前任会长或涉嫌职务犯罪，警方已立案调查](https://www.rnz.co.nz/news/chinese-featured/3093471/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
-
-
----
-### 2027年拼假指南及公共假期提醒
-
-*2026-12-07 11:45｜RNZ | Te Reo Irirangi o Aotearoa*
-
-RNZ / News / 中文 / 精选新闻
-
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3062377%2F2027
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--6Sek4RuL--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75" alt="Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park"></div><p align="center"><em>Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park</em></p>
-
-Caption: 通过一些合理规划，你可以在最小化消耗年假的情况下把自己的实际假期最大化。 Photo credit: 123rf.com
-
-通过一些合理规划，你可以在最小化消耗年假的情况下把自己的实际假期最大化。
-
-由于圣诞节、节礼日以及新年法定公假都赶上周五和周六，因此节礼日公假将延休至12月28日周一，而1月2日的假期将延休至2027年1月4日。
-
-如果想获得一个长达12天的连休，可以在上述公假前请12月23日、24日，以及29日至31日的年假进行拼假，这样节后复工时间为1月5日。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Exr2do5D--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4K8TCKT_cybele_and_bevan_heSw4bqjgCk_unsplash_jpg&q=75" alt="A person with cupped hands full of foil-wrapped Easter eggs."></div><p align="center"><em>A person with cupped hands full of foil-wrapped Easter eggs.</em></p>
-
-Cybèle and Bevan / Unsplash
-
-Cybèle and Bevan / Unsplash
-
-复活节公共假期是3月26日和29日，如果从3月30日至4月2日请4天年假，就可以获得总计10天的连休长假。
-
-2027年全国公共假期和地方纪念日假期都有哪些？
-
-新年翌日：1月2日周六（顺延至1月4日周一）；
-
-怀唐伊日：2月6日周六（延休至2月8日周一）；
-
-Taranaki 纪念日：3月8日周一；
-
-澳新军团日：4月25日（延休至4月26日周一）；
-
-Marlborough 纪念日：11月1日周一；
-
-Westland 纪念日：11月29日周一；
-
-圣诞节：12月25日周六（延休至12月27日周一）；
-
-节礼日：12月26日周日（延休至12月28日周二）；
-
-虽然各学校的具体开学日期有所不同，但第一学期最迟将于1月28日周四至2月3日周三之间开学。
-
-第二学期于4月27日周二开始，到7月2日周五结束。这期间包括两个公共假期--澳新军团日（延休至4月27日）和6月7日的国王生日。
-
-第三学期于7月19日周一开始，到9月24日周五结束，在此期间没有全国性公假。
-
-第四学期于10月11日周一开始，最晚不得晚于12月17日周五结束，其中包括10月25日的劳动节假期。
-
-第一学期假期（秋假）为4月10日至26日；
-
-第二学期假期（寒假）为7月3日至18日；
-
-第三学期假期（春假）为9月25日至10月10日；
-
-第四学期假期（暑假）最迟不晚于10月18日开始，从学校放假日开始算起直至2027年开学，总时长5周到6周不等。
-
-您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
-
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3062377%2F2027
-
-> 原文出處：[2027年拼假指南及公共假期提醒](https://www.rnz.co.nz/news/chinese-featured/3062377/2027)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
-
-
----
-### 移民局增补投资移民细则，黄金签证“卡住”许多中国投资者？
-
-*2026-12-07 14:39｜RNZ | Te Reo Irirangi o Aotearoa*
-
-新西兰移民局正在填补其黄金签证规则中的一个"小疏漏"，以确保面临国际制裁的人无法获得居留权。细则调整中包括严重刑事指控、或与倡导或实施严重犯罪的政府或政权有关联的任何人。
-
-RNZ / News / 中文 / 精选新闻
-
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3067742
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--4_7F3GUp--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JLQFOI_amy_williams_profile_tight_2026_png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--jsExG5Kw--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75" alt="Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background."></div><p align="center"><em>Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.</em></p>
-
-Caption: 新西兰移民局正在填补其黄金签证规则中的一个"小疏漏"。 Photo credit: RNZ
-
-此外，移民局还对黄金签证申请人的资金来源方式进行收紧，严格限制"贷款投资"或成人娱乐业的利润作为资金来源。
-
-一些移民专家表示，大部分客户背景合规性较高，可以通过现有的警方和安全审查。
-
-商业、创新及就业部MBIE的边境与投资移民政策主管Stacey O'Dowd说，高级活跃投资者签证（AIPV）的政策中发现了一个可能带来不可接受的风险的"微小纰漏"。
-
-"增补版细则赋予移民局更高的拒签权限，因为如果批准（某些群体的）居留权，可能会对新西兰移民系统造成不可接受的风险。"
-
-她说，签证申请人符合移民局的品行标准，但可能引发更广泛的风险担忧的情况很少见。
-
-"纰漏之处在于，申请人可能符合现有品行要求，但如果批准该人居留权，仍然可能存在对新西兰移民系统构成不可接受风险的担忧。" O'Dowd说，"增补细则是为了给评估这些罕见案例提供更清晰的依据，移民局为期一年的政策审查参考了一些实际案例来做出相关政策增补。"
-
-移民局并没有提供在政策更新之前有多少申请人符合风险阈值范围内的数据。
-
-"新西兰移民局目前没有根据增补细则对此前已经获批的申请进行追溯性评估，因此即便存在这类情况，我们也无法确定有多少已获批申请人属于新标准下'不可接受风险'的范围内。"O'Dowd说，"由于我们只评估了极个别案例，所以无法提供相关案例的详情或审批意见等进一步细节，因为这样做可能泄露申请人隐私。"
-
-新版投资移民签证自去年4月实施以来已经吸引了超1000份申请，总承诺投资规模已达55亿纽元。
-
-大多数申请人选择的是"增长型"投资类别，即三年内在新西兰投资500万纽元以上，同时满足最低21天境内居留记录要求。
-
-Queen City Law律所董事总经理Marcus Beveridge说，移民局已经有关于申请人收入合法性与背景合规的核查步骤。
-
-"即便目前这个类别的拒签率非常低，我们也不认为制定这样的补充条款是明智之举，因为我们已经有保护新西兰声誉的措施了。"他说，"作为签证流程的一部分，我们必须证明他们的收入是合法的，我们需要证明资金来源清晰明确，并且符合适用于所有此类事项的反洗钱规定。"
-
-Beveridge表示，核查内容包括取得其原籍国的无犯罪记录证明，以及过去10年中居住超过一年的任何国家的无犯罪记录证明。
-
-"我们大多数客户都有英国、美国的无犯罪记录证明。"
-
-他表示，需要额外工作才能获批的疑难案例只占极少数。
-
-"大多数申请人背景较为合规。这些年来，我们确实代理过一两个需要办理所谓'品行豁免'、或者需要高级移民官介入的特殊申请人，不过最终都成功获批。"
-
-移民公司NZ Immigration Partners首席执行官David Cooper认为，移民局对其风险规则的调整似乎只是行政上的。
-
-"我认为加上这些补充规定是为了移民局内部流程更方便。其他商务签证也有这项内容，而且确实有必要加进去，以避免未来可能出现的任何潜在的损害我们声誉的申请。"
-
-他不清楚是否有已经获批的投资移民对移民法规构成了更广泛风险。
-
-"移民局在批准申请前会对申请人进行全方位审查，我不知道谁能把所有检查都混过去。"
-
-此次对黄金签证规则的补充中还进一步明确了有关使用借贷等资金来源的规则：即只有在签证申请人因不可抗力导致其资产变现成本过高或不切实际时，才可以使用借贷资金。
-
-规则中还提到，签证申请人必须有实际打算清算、转移和投资其制定资产的想法。
-
-O'Dowd说，移民局在审理过程中总结发现，有必要对使用借贷资金申请黄金签证的条件做出明确限定。
-
-"这些补充强化了最初的政策意图，即借贷条款仅适用于真实情况--申请人因不可抗力导致无法变现其指定的资产。"她说，"除非在获得原则性批准（AIP）后出现特殊情况，否则申请人应在拿到AIP后开始投资申请时承诺的资产。"
-
-自去年4月起，移民局共收到1021份黄金签证申请，其中超过319份来自美国，197份来自中国内地，另有131份来自香港。
-
-Beveridge表示，他已经看到了政策变化对中国客户的影响。
-
-"这周和上个月的两次细则调整让中国内地的客户更难清算其资产，并将现金转移至香港后汇往新西兰。"
-
-他预计，可能会有50个家庭面临被拒签或主动撤签。
-
-"这段时间中国政府也在收紧政策，防止人们向海外汇款，同时加大对向境外汇款者的税收力度，确实是难上加难。"
-
-Cooper说，这将影响那些想要避免在本国缴纳高额税款的人。
-
-他表示，尽管申请仍占到倒数，但是"我认为他们（新西兰移民局）正在收紧黄金签证，因为越来越多的客户要求走贷款渠道。"
-
-"这种情况通常是因为在某些司法管辖区，资金以某种实体形式被固化，将这些资产变现并转移到海外会产生高额税务。"
-
-Cooper表示，另一种可能性是资产价值下跌导致的。
-
-"（黄金）签证的设置初衷就是为了让高净值人群把自己的资金带到新西兰，而不是通过第三方才能把钱带到新西兰。"他说，"归根结底，这取决于他们移民新西兰的动机是什么，如果这些人的意愿非常强，有些人愿意付出一些代价。"
-
-Cooper介绍，他们公司每周都会收到一些希望移民新西兰的高净值客户的咨询。
-
-政府还引入了一个通过管理基金统筹的租转售房产开发政策，该政策于12月7日生效。
-
-您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
-
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3067742
-
-> 原文出處：[移民局增补投资移民细则，黄金签证“卡住”许多中国投资者？](https://www.rnz.co.nz/news/chinese-featured/3067742/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2349,8 +1843,6 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4MAX985_copyright_image_262909&q=75"></div>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2981881
-
-> 原文出處：[解释性报道：在新西兰旅行，如何才能避免吃停车罚单？](https://www.rnz.co.nz/news/chinese-featured/2981881/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2500,8 +1992,6 @@ Wong表示，自己在竞选期间与多个华人团体进行过接触，以深�
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3006322
 
-> 原文出處：[下届国会中华裔议员数量减少引发代表性不足担忧](https://www.rnz.co.nz/news/chinese-featured/3006322/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 你会给孩子的老师送圣诞礼物吗？别有压力，它不是强制性的
@@ -2585,8 +2075,6 @@ Bridget说，高中老师很少能受到礼物跟卡片，因为他们每周要�
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2979416
-
-> 原文出處：[你会给孩子的老师送圣诞礼物吗？别有压力，它不是强制性的](https://www.rnz.co.nz/news/chinese-featured/2979416/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2700,8 +2188,6 @@ Luxon热衷于公共部门改革，并且不太可能遭到优先党的反对（
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2941576
 
-> 原文出處：[每个党都有自己的重点政策，四党谈判会有阻力吗？](https://www.rnz.co.nz/news/chinese-featured/2941576/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 新政府、国会组建时间线：换届过渡期什么时候才算结束？
@@ -2763,8 +2249,6 @@ Luxon办公室表示，总理有意将相关职务交由现任其他部长担任
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2922848
-
-> 原文出處：[新政府、国会组建时间线：换届过渡期什么时候才算结束？](https://www.rnz.co.nz/news/chinese-featured/2922848/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2866,8 +2350,6 @@ Peters应该会很想看到自己这两位执政联盟搭档如何回应部落�
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2926869%2Fluxon-seymour
 
-> 原文出處：[分析：优先党有可能倒向左翼阵营吗？这可能是Luxon和Seymour的噩梦](https://www.rnz.co.nz/news/chinese-featured/2926869/luxon-seymour)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 财务危机持续发酵，RNZ Asia 、商业新闻及技术团队或面临裁员
@@ -2917,8 +2399,6 @@ RNZ进一步解释称："RNZ提议不再继续提供常规的新闻报道翻译�
 您对我们的翻译满意吗？如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz。谢谢！
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2816188%2Frnz-asia
-
-> 原文出處：[财务危机持续发酵，RNZ Asia 、商业新闻及技术团队或面临裁员](https://www.rnz.co.nz/news/chinese-featured/2816188/rnz-asia)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -3018,8 +2498,6 @@ Lai还表示，由于费用问题，小企业往往会放弃商标争议。
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2814442%2Fyfc
 
-> 原文出處：[遭肯德基反对，亚裔少年再次放弃注册“YFC”商标](https://www.rnz.co.nz/news/chinese-featured/2814442/yfc)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Luxon的“办公室保卫战”：复杂的四党谈判是必经之路
@@ -3091,8 +2569,6 @@ RNZ / Samuel Rillstone
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2835604%2Fluxon
-
-> 原文出處：[Luxon的“办公室保卫战”：复杂的四党谈判是必经之路](https://www.rnz.co.nz/news/chinese-featured/2835604/luxon)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -3244,8 +2720,6 @@ Dudgeon表示，自2025年初以来，已有超过1000名65岁及以上的华人
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2799403
 
-> 原文出處：[活到老学到老，华人长者通过学英语开启新生活](https://www.rnz.co.nz/news/chinese-featured/2799403/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 违规赶海处罚新规今起实施，违反者可处250纽元罚金
@@ -3281,8 +2755,6 @@ Shane Jones表示，作为一项广泛的宣传活动的一部分，渔政部门
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2791365%2F250
-
-> 原文出處：[违规赶海处罚新规今起实施，违反者可处250纽元罚金](https://www.rnz.co.nz/news/chinese-featured/2791365/250)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -3345,8 +2817,6 @@ Murray表示，他们希望在完成博物馆主楼的重建后将展览带回�
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2814085
-
-> 原文出處：[坎特伯雷数百件碧玉珍宝前往中国参展](https://www.rnz.co.nz/news/chinese-featured/2814085/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -3516,8 +2986,6 @@ Tawhai认为，红蓝两党支持率下跌的主要原因在于短时思维和"�
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2772524
 
-> 原文出處：[是厌倦政治还是厌倦政客？时政专家：传统大党如不反思，选民将进一步流失](https://www.rnz.co.nz/news/chinese-featured/2772524/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 解释性报道：老师碰触学生身体是否合法，新西兰法律有相应规定
@@ -3634,8 +3102,6 @@ Walsh说："教师委员会及其纪律机构审理的所有案件，都会根�
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2748471
 
-> 原文出處：[解释性报道：老师碰触学生身体是否合法，新西兰法律有相应规定](https://www.rnz.co.nz/news/chinese-featured/2748471/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 受雇工作，还是善意帮扶？华人在农场12年，被裁定雇佣关系不成立
@@ -3726,8 +3192,6 @@ Higgins还指出，Niu从未申请过允许他在新西兰合法从事有偿工�
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2710354%2F12
 
-> 原文出處：[受雇工作，还是善意帮扶？华人在农场12年，被裁定雇佣关系不成立](https://www.rnz.co.nz/news/chinese-featured/2710354/12)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 奥克兰市长接受中国官媒专访：惠灵顿支持美国，但我们支持中国
@@ -3768,7 +3232,7 @@ Brown在采访中几乎忘记了自己的公职身份。
 
 "我之前几任市长都当过政客。"他说， "（但）我不一样，我是从基层干起来的总理--呃不，最大城市的市长。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Klto-Mi4--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JOND4B_Image_160_jpg&q=75" alt="Auckland Mayor Wayne Brown taking questions after discussing the findings of the State of Auckland report, the Auckland regional deal and the city&#x27;s national role."></div><p align="center"><em>Auckland Mayor Wayne Brown taking questions after discussing the findings of the State of Auckland report, the Auckland regional deal and the city&#x27;s national role.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Klto-Mi4--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JOND4B_Image_160_jpg&q=75" alt="Auckland Mayor Wayne Brown taking questions after discussing the findings of the State of Auckland report, the Auckland regional deal and the city's national role."></div><p align="center"><em>Auckland Mayor Wayne Brown taking questions after discussing the findings of the State of Auckland report, the Auckland regional deal and the city&#x27;s national role.</em></p>
 
 奥克兰市长Wayne Brown。 RNZ / Marika Khabazi
 
@@ -3811,8 +3275,6 @@ Brown说，他此前试图游说中央政府放宽中国游客的签证要求。
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2684719
-
-> 原文出處：[奥克兰市长接受中国官媒专访：惠灵顿支持美国，但我们支持中国](https://www.rnz.co.nz/news/chinese-featured/2684719/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -3906,8 +3368,6 @@ Rashbrooke指出，1986年皇家委员会关于选举体制改革的调查中发
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2660157%2Fmmp
 
-> 原文出處：[数十名学者联名呼吁改革MMP制度：蓄意制造超额席位，已背离民主原则](https://www.rnz.co.nz/news/chinese-featured/2660157/mmp)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### “民主的辉煌时代已经过去”：奥克兰市长结束中国访问后呼吁新西兰重新审视MMP制度
@@ -3920,7 +3380,7 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2653053%2Fmmp
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--CG-9E1E4--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JOND4B_Image_159_jpg&q=75" alt="Auckland Mayor Wayne Brown taking questions after discussing the findings of the State of Auckland report, the Auckland regional deal and the city&#x27;s national role."></div><p align="center"><em>Auckland Mayor Wayne Brown taking questions after discussing the findings of the State of Auckland report, the Auckland regional deal and the city&#x27;s national role.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--CG-9E1E4--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JOND4B_Image_159_jpg&q=75" alt="Auckland Mayor Wayne Brown taking questions after discussing the findings of the State of Auckland report, the Auckland regional deal and the city's national role."></div><p align="center"><em>Auckland Mayor Wayne Brown taking questions after discussing the findings of the State of Auckland report, the Auckland regional deal and the city&#x27;s national role.</em></p>
 
 Caption: 奥克兰市长Wayne Brown十分认可中国在许多方面的行事方式。 Photo credit: RNZ / Marika Khabazi
 
@@ -3970,8 +3430,6 @@ Brown此行前往中国主要目的是参加在上海举办的第九届中国国
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2653053%2Fmmp
 
-> 原文出處：[“民主的辉煌时代已经过去”：奥克兰市长结束中国访问后呼吁新西兰重新审视MMP制度](https://www.rnz.co.nz/news/chinese-featured/2653053/mmp)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 公关专家分析黄仁勋婚外情风波：道德瑕疵或要为股东利益让步
@@ -3986,7 +3444,7 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--PxIzviKT--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JLOMOY_susan_edmunds_profile_tight_2026_png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--ina6EsNX--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JF8C75_AFP__20260716__C2CE4GU__v1__HighRes__JapanUsAiNvidiaShipsKawasakiGamesSega_jpg&q=75" alt="Nvidia CEO Jensen Huang attends the Q&amp;A session with the media during Nvidia/Japan AI Ecosystem Reception in Tokyo on July 16, 2026. AI-powered robots for use in shipbuilding, the Japanese firm said on July 16 during a visit to Tokyo by the US chip giant&#x27;s CEO Jensen Huang."></div><p align="center"><em>Nvidia CEO Jensen Huang attends the Q&amp;A session with the media during Nvidia/Japan AI Ecosystem Reception in Tokyo on July 16, 2026. AI-powered robots for use in shipbuilding, the Japanese firm said on July 16 during a visit to Tokyo by the US chip giant&#x27;s CEO Jensen Huang.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--ina6EsNX--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JF8C75_AFP__20260716__C2CE4GU__v1__HighRes__JapanUsAiNvidiaShipsKawasakiGamesSega_jpg&q=75" alt="Nvidia CEO Jensen Huang attends the Q&amp;A session with the media during Nvidia/Japan AI Ecosystem Reception in Tokyo on July 16, 2026. AI-powered robots for use in shipbuilding, the Japanese firm said on July 16 during a visit to Tokyo by the US chip giant's CEO Jensen Huang."></div><p align="center"><em>Nvidia CEO Jensen Huang attends the Q&amp;A session with the media during Nvidia/Japan AI Ecosystem Reception in Tokyo on July 16, 2026. AI-powered robots for use in shipbuilding, the Japanese firm said on July 16 during a visit to Tokyo by the US chip giant&#x27;s CEO Jensen Huang.</em></p>
 
 Caption: 黄仁勋因婚外情风波辞职，其影响力已从科技界扩散到更大领域。 Photo credit: AFP
 
@@ -4021,5 +3479,3 @@ Caption: 黄仁勋因婚外情风波辞职，其影响力已从科技界扩散�
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2634753
-
-> 原文出處：[公关专家分析黄仁勋婚外情风波：道德瑕疵或要为股东利益让步](https://www.rnz.co.nz/news/chinese-featured/2634753/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準

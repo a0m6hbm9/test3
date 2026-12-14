@@ -64,8 +64,6 @@
 
 怒瓦闊特縣比德爾市／一頂安全帽孤零零地留在原地，等待主人（照片由作者提供；經授權使用）
 
-> 原文出處：[尼泊爾：洪災之後的援助與重建](https://zht.globalvoices.org/2026/11/06/37348/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 前進倫敦書展：讓世界看見南亞
@@ -174,8 +172,6 @@ ASC： 以翻譯作品來說，小說受到的關注確實比非小說要多；�
 
 偶爾也會有那種一切都很順的時候，但那並不是常態。寫書本來就是需要投入大量時間、心力的事情；而一本書的誕生，往往也需要投注相應的努力。耐心與毅力，都是不可或缺的。
 
-> 原文出處：[前進倫敦書展：讓世界看見南亞](https://zht.globalvoices.org/2026/05/15/37282/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 泰緬邊境：Thapyay 的重生之路
@@ -220,8 +216,6 @@ Thapyay 知道，有許多流亡中的女性也正面臨到相似的挑戰。她
 
 無論是 Thapyay 所學習到的技能、全心投入的工作，還是一點一滴打造出來的韌性，全都是這段歷程的一部分──就如同許多流亡在邊境的女性，她也在努力前行，一步一腳印。
 
-> 原文出處：[泰緬邊境：Thapyay 的重生之路](https://zht.globalvoices.org/2026/04/14/37270/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 委內瑞拉：陌生而令人恐懼的聲響
@@ -264,8 +258,6 @@ Thapyay 知道，有許多流亡中的女性也正面臨到相似的挑戰。她
 
 對於一個飽受摧殘的國家來說，砲聲隆隆也不過是另一種聲響，讓我們見識到了：暴力原來還可以這般令人膽寒。
 
-> 原文出處：[委內瑞拉：陌生而令人恐懼的聲響](https://zht.globalvoices.org/2026/01/19/37259/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 請多多支持全球之聲的募款活動！
@@ -287,8 +279,6 @@ Thapyay 知道，有許多流亡中的女性也正面臨到相似的挑戰。她
 如果說，讀者每次的點閱都能為我們帶來一美元的收益，我們就不會需要進行募款了！而如果我們每個月都能得到這樣的固定收益，我們就可以更加沒有顧慮地針對各項活動去進行長期的規畫。但我們也知道，出於各種原因，並不是每個人都有能力負擔這樣的費用，所以我們寧願這樣來看待它：也許每個月的點閱量之中，有五分之一能為我們帶來五美元的收益、有十分之一能為我們帶來十美元的收益；也許有人因為贊同我們的理念，就算沒有時間閱讀我們的報導，也願意投入二十五美元來贊助我們；又或者有人會因為欣賞我們翻譯品質，願意贊助我們十五美元⋯⋯您知道的，聚沙成塔、積少也能成多。
 
 我們誠摯地希望，您會願意考慮 贊助我們 ；如果您出於任何原因無法以捐款的方式進行贊助，我們也還是希望您能撥出時間、瀏覽一下我們的網站，然後把它推薦給您的親朋好友──因為全球之聲不僅僅是一個新聞網站，更是一個廣大的社群，我們也希望您能成為其中的一員。接下來，我們將會透過社群媒體和大家分享更多關於全球之聲、關於本次募款活動的內容；請您協助轉發，好讓大家有機會認識我們、贊助我們。衷心感謝您的支持！
-
-> 原文出處：[請多多支持全球之聲的募款活動！](https://zht.globalvoices.org/2025/08/04/37161/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -366,8 +356,6 @@ JC：你對太極 拳的 初學者，有何建議？
 
 最後，返璞歸真，進入忘我的境界，就是練成了。
 
-> 原文出處：[別再誤會太極拳了：孫佩強大師揭祕「以柔克剛」的真正意涵](https://zht.globalvoices.org/2025/07/29/37175/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 賽德克族語數位工作者藍若水／Sayun Pihaw──要探討如何打開視角、擴大理解
@@ -413,8 +401,6 @@ SP： 賽德克族維基百科借鑑了排灣族的 排灣經典 ， 採用短�
 錄影很簡單，但剪輯卻很困難， 因為我們的文化是很容易讓自己族人理解， 但我們要如何用第三視角讓其他族群的人們可以理解？ 這就是一個很值得探討的點。
 
 我們會對本次的活動進行錄影；有興趣對這個主題進行了解卻錯過報名的朋友們，都可以到 這裡 自由觀看。
-
-> 原文出處：[賽德克族語數位工作者藍若水／Sayun Pihaw──要探討如何打開視角、擴大理解](https://zht.globalvoices.org/2025/06/25/37110/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -472,8 +458,6 @@ TK： 我認為現在老中青三代都非常樂於接觸 Line 、 抖音 或 FB
 
 我們會對本次的活動進行錄影；有興趣對這個主題進行了解卻錯過報名的朋友們，都可以到 這裡 自由觀看。
 
-> 原文出處：[泰雅族語數位工作者楊宬律／Tapas Katu──使用族語是很正常的事](https://zht.globalvoices.org/2025/06/23/37049/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 泰雅族語數位工作者呂仲安／Pasang Teru──小而持續的努力才會累積成改變
@@ -518,8 +502,6 @@ PT： 我認為可以從「語言+興趣」的結合開始做起， 像是開設
 
 我們會對本次的活動進行錄影；有興趣對這個主題進行了解卻錯過報名的朋友們，都可以到 這裡 自由觀看。
 
-> 原文出處：[泰雅族語數位工作者呂仲安／Pasang Teru──小而持續的努力才會累積成改變](https://zht.globalvoices.org/2025/06/21/37063/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 阿美族語數位工作者 Omah Canglah──族語也可以很現代！
@@ -558,8 +540,6 @@ OC： 強化社群媒體上的族語曝光，應該是最容易可以提升年�
 
 我們會對本次的活動進行錄影；有興趣對這個主題進行了解卻錯過報名的朋友們，都可以到 這裡 自由觀看。
 
-> 原文出處：[阿美族語數位工作者 Omah Canglah──族語也可以很現代！](https://zht.globalvoices.org/2025/06/18/37031/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 歡迎參加「臺灣原住民語言的數位推動」
@@ -597,8 +577,6 @@ OC： 強化社群媒體上的族語曝光，應該是最容易可以提升年�
 ➡️ 為了感謝大家的分享，我們會為每位講者準備一份與會證明～
 
 這是一場線上、線下同步進行的混合式聚會。你可以在報名時告訴我們，你是希望來到破曉咖啡現場參與或者透過網路線上參與──由於場地的限制，想要現場參與的大家還請盡早報名！我們同時也會對這場活動進行錄影，讓無法即時參與的大家也有機會一起來了解當天所談論的主題，或者在會後將影片分享給其他有興趣的朋友。
-
-> 原文出處：[歡迎參加「臺灣原住民語言的數位推動」](https://zht.globalvoices.org/2025/05/13/36998/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -639,8 +617,6 @@ OC： 強化社群媒體上的族語曝光，應該是最容易可以提升年�
 我們每個人都可以選擇：要不要檢視自己的行為、要不要承認自己的過失、要不要成為更好的自己。我們也都可以選擇要不要身體力行地去擁抱良善，而不像多數人一樣只是嘴上說說。想讓「善狼」勝出？這才是正確的餵養之道。
 
 很好的內文，但我在思考的是…以這種情況來看，在未來將會越來越可怕，因為從眾效應使得社會上的惡狼數量增長，甚至導致善狼受到惡狼群的霸凌，最後，善狼也變成惡狼。霸凌的習氣猶如病毒般擴散。
-
-> 原文出處：[防微杜漸談霸凌](https://zht.globalvoices.org/2025/04/19/36960/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -692,8 +668,6 @@ OC： 強化社群媒體上的族語曝光，應該是最容易可以提升年�
 
 無論你對什麼有興趣，都能從這些加勒比播客中找到有趣的觀點。不妨試聽看看 —— 抑或者，開始自己的播客生涯！
 
-> 原文出處：[值得在國際播客日上收聽的加勒比播客](https://zht.globalvoices.org/2025/03/30/36827/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 政治煤氣燈效應如何敗壞公共政策？剖析南非、巴西和美國先例
@@ -735,8 +709,6 @@ ANC總部。影像來源： Babak Fakhamzadeh. 授權條款：需標示原作者
 根據 Meta 公司 報告 ， 2022 年 4 月他們移除了 62 個發布伐林假訊息的 Facebook 和 Instagram 頁面及帳號，其中有些帳號和巴西軍方有關。這些訊息瞄準 本國閱聽人 ，使假訊息導致的 煤氣燈效應 影響巴西民眾，讓人民認為波索納洛政府 難以信賴 ，進一步成為制定氣候政策來預防亞馬遜雨林被 徹底破壞 的阻礙。
 
 煤氣燈效應不只在政治圈中廣為使用，從南非、美國到巴西可見其蹤，也很可能妨礙重要的公共政策制定。政治人物透過扭曲輿論和不參與政策辯論等手段，一般大眾並沒辦法真正讓他們負責。人身攻擊、誤導資訊、錯誤資訊、操縱數據、誇大成就及自我吹捧都會 破壞 民眾為質疑掌權者決策所做的努力。正因如此， 重要的公共政策 經常不是被忽視，就是在國會中沒有經過嚴謹立法就倉促通過。
-
-> 原文出處：[政治煤氣燈效應如何敗壞公共政策？剖析南非、巴西和美國先例](https://zht.globalvoices.org/2025/01/11/35729/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -788,8 +760,6 @@ To further enhance the regulation of the application of drones, the Transport an
 
 在中國，無人機已廣泛應用於娛樂及物流配送等領域。
 
-> 原文出處：[天眼巡航：港警欲使用AI無人機巡邏隊](https://zht.globalvoices.org/2024/12/22/36780/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 來自前蘇聯，一群沒有國家的人
@@ -829,8 +799,6 @@ Elena 說：「我從 2005 年開始就一直嘗試給自己申請〔身分〕�
 2023 年 1 月 5 日，（白羅斯總統） 盧卡申科 簽署了一項法案：允許政府以「白羅斯的法律對其已無約束之力」為由，對因政治因素而外逃的白羅斯人祭出「撤銷國籍」的手段。此前一年，盧卡申科政府也啟用了一項「特殊訴訟程序」，好讓〔政府〕能夠對異議分子進行缺席審判；此一程序不但為「撤銷國籍」的做法提供了法律依據，甚至允許當局任意沒收這些人所留下的財產。
 
 由白羅斯反對派領袖 季哈諾夫斯卡婭 所組建的聯合過渡內閣已經承諾，將史無前例地著手發行「新白羅斯」護照。但在那之前，被迫滯留海外、卻在一夕之間發現自己失去了國籍的白羅斯人，只會越來越多。
-
-> 原文出處：[來自前蘇聯，一群沒有國家的人](https://zht.globalvoices.org/2024/11/21/36727/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -908,8 +876,6 @@ Tiktok 上的埃及用戶 @100._._6 也經常發布影片，一邊讚揚埃及�
 
 隨著網路不實訊息和國際現實衝突之間的距離越來越小，非洲之角為這場數位戰爭可能付出的代價，只會有增無減。
 
-> 原文出處：[非洲之角：社群媒體激化區域情勢](https://zht.globalvoices.org/2024/10/12/36637/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 尼泊爾：服務小眾的紀錄片工作者──Rajan Kathet 專訪
@@ -968,8 +934,6 @@ RK： 《巡冬沒有假期 》首次在尼泊爾上映，是在 2023 年的尼�
 
 RK： 雖然在尼泊爾，以鄉村為題材的電影是不少，但這個國家還有許多你在一般的媒體和電影裡面看不到的地方。你在大部分電影裡面所看到的「鄉村」，描繪的不是加德滿都的鄰近地區，就是熱門的旅遊景點；但在尼泊爾，其實還有很多連政府、媒體、電影工作者都鮮少踏足的偏遠地區。到頭來，尼泊爾電影中所呈現出來的「鄉村」，多半都侷限在了一種關於「鄉村」的刻板印象裡；〔多數人〕只是不斷複製前人的套路，根本沒有好好去探索這片土地，好好去認識它的豐富多變以及細緻風貌。
 
-> 原文出處：[尼泊爾：服務小眾的紀錄片工作者──Rajan Kathet 專訪](https://zht.globalvoices.org/2024/10/07/36602/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 抵制新疆棉花，對中亞的環境和勞工權利影響有多大？
@@ -1016,8 +980,6 @@ RK： 雖然在尼泊爾，以鄉村為題材的電影是不少，但這個國�
 
 當我們探討（烏茲別克的）中資紡織工廠或棉花產業時，我們需要明白任何倡議工作都沒有辦法進行。當我們進行抵制烏茲別克棉花的運動時，西方公司紛紛響應，但中國公司豪不在意。他們繼續購買烏茲別克棉花，並且對人權侵犯或環境正義毫不關心。如果西方公司來到烏茲別克會好得多，因為他們在勞動和環境方面遵循非常嚴格的規定。我們在中國公司身上看不到這種情況。
 
-> 原文出處：[抵制新疆棉花，對中亞的環境和勞工權利影響有多大？](https://zht.globalvoices.org/2024/10/03/36657/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 巴西電動車蓬勃發展背後的中國影響力
@@ -1061,8 +1023,6 @@ RK： 雖然在尼泊爾，以鄉村為題材的電影是不少，但這個國�
 另一個重要的討論點是，哪些巴西人能夠參與這場電動車的轉型？
 
 PNME 的研究顯示，電動車購買仍然集中在巴西東南部，該地區占2023年電動車總銷量的一半。相比之下，北部地區的銷量卻低於3%。 數據顯示 ，購買電動車較多的州大多是經濟較富裕的州，這凸顯了需要制定全國性政策，以確保所有人能平等獲得電動車。由於電動車的生產成本比燃油車高出10%至30%，這可能導致電動車僅對巴西的上層社會經濟階層可及。
-
-> 原文出處：[巴西電動車蓬勃發展背後的中國影響力](https://zht.globalvoices.org/2024/09/30/36630/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1127,8 +1087,6 @@ Fodeco 公司不是孤例 。 Downstream 是一家在香港註冊的公司，它
 Timber processing enterprises shall establish ledgers for the entry and exit of raw materials and products. No unit or individual may purchase, process, or transport timber known to be of illegal origin, such as stolen or indiscriminately logged timber.
 
 然而，這項規定尚未明確涵蓋進口木材，也不要求企業對其木材採購進行盡職調查。中國自然資源部已經將 修改這項規定 列入其修法議程，何時實施，仍未可知。
-
-> 原文出處：[非洲米翁波林地遭破壞，中國是否需要負責？](https://zht.globalvoices.org/2024/07/11/36480/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1206,8 +1164,6 @@ Las empresas estadounidenses en Ecuador siempre han tenido declaraciones con int
 
 「他們已經延遲拆除（油田）的建設了，」希門尼斯說。
 
-> 原文出處：[歷史性公投之後，厄瓜多真的會停止在亞馬遜地區開採油田嗎？](https://zht.globalvoices.org/2024/07/11/36466/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 中國增加土庫曼天然氣進口，綠色轉型與甲烷洩露矛盾突顯
@@ -1268,8 +1224,6 @@ Las empresas estadounidenses en Ecuador siempre han tenido declaraciones con int
 
 用天然氣替代煤炭是中國實現氣候承諾的途徑之一，但改道從土庫曼去進口天然氣，這對改善全球氣候到底有何好處，值得懷疑。
 
-> 原文出處：[中國增加土庫曼天然氣進口，綠色轉型與甲烷洩露矛盾突顯](https://zht.globalvoices.org/2024/07/11/36497/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 對中國太陽能板重新徵稅，巴西希望發展本土產業
@@ -1312,8 +1266,6 @@ The government aims to decarbonize the Amazon, to replace the diesel-based gener
 
 何繼江認為，最佳路徑是全球化的分工協作，各國發展不同的產業，作為中國在太陽能核心產業優勢的補充。他說，如果巴西參與上游產業將需要多年時間和大量資本投資，這將不可避免地延遲綠色能源轉型並增加其成本。
 
-> 原文出處：[對中國太陽能板重新徵稅，巴西希望發展本土產業](https://zht.globalvoices.org/2024/07/11/36459/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 一宗謀殺案後，亞塞拜然女性聚集巴庫抗議
@@ -1341,8 +1293,6 @@ The government aims to decarbonize the Amazon, to replace the diesel-based gener
 「婦女覺得陷入困境了」，阿加札德說道，「家暴庇護所太少，她們不敢向警方或官員求救，因為他們通常試圖讓家庭和解，而實際上只是讓受害者重回施虐者的魔掌。」
 
 「我們在政府大樓前抗議的目的，是為了吸引在這棟建築物裡的監察員還有家庭事務婦幼委員會的關注，他們有直接的責任打擊國家內的這些問題。」
-
-> 原文出處：[一宗謀殺案後，亞塞拜然女性聚集巴庫抗議](https://zht.globalvoices.org/2024/06/02/35028/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1456,8 +1406,6 @@ Ao decretar emergência climática, você pode ter ações que sejam continuadas
 
 泡在水中的阿列格雷港。 照片 來源：Ricardo Stuckert/Presidency of the Republic，經許可使用。
 
-> 原文出處：[巴西南部暴雨致災](https://zht.globalvoices.org/2024/05/15/36441/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 烏克蘭：房間裡的大象──役齡男性逃避動員
@@ -1523,8 +1471,6 @@ Fesenko 認為，戰爭期間，對於〔個人〕權利和自由的限縮，都
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ffr.globalvoicesonline.org%2Fwp-content%2Fuploads%2F2014%2F05%2FBulli_BTE_CreditBaptisteCogitore.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoicesonline.org%2Fwp-content%2Fuploads%2F2013%2F04%2Ftr.png&q=75"></div>
-
-> 原文出處：[烏克蘭：房間裡的大象──役齡男性逃避動員](https://zht.globalvoices.org/2024/04/30/36424/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1634,8 +1580,6 @@ DRC： 牙買加的農業活動是由化學公司負責的。幾乎每個星期�
 
 有機農業的實踐和世界蜜蜂日所要傳遞的訊息是一致的。不止是蜜蜂，所有授粉媒介都需要一個良好的農業環境，使牠們能夠在大自然中發揮其作用，為長期的永續發展做出貢獻。
 
-> 原文出處：[世界蜜蜂日：牙買加農民讚毛茸茸小夥伴授粉有功](https://zht.globalvoices.org/2024/04/27/35811/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 東南亞十年回顧──數位威權與公民運動
@@ -1677,8 +1621,6 @@ DRC： 牙買加的農業活動是由化學公司負責的。幾乎每個星期�
 譯者：Alex Wu, Jackson Wu, Rick Chen, Sam Wu
 
 本文來自全球之聲倡議計畫 Advox ，以捍衛言論自由與對抗網路審查為宗旨。 所有文章
-
-> 原文出處：[東南亞十年回顧──數位威權與公民運動](https://zht.globalvoices.org/2024/04/14/36801/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1744,8 +1686,6 @@ GV: 請問您 如何看待台灣政府處理香港事務。
 
 本來台灣對香港 事務 就有一套方法，但 目前 身分處理是一個問題，目前尚無制度化的管道 。不過 我不認為 現在的台灣 政府沒有意願去做， 只是台灣 政府必須考慮 若 給予香港人政治庇護是否 會在 與中國迴旋的有限空間中再增添變數。
 
-> 原文出處：[苗博雅訪問：太陽花世代從政者如何看待台灣「第三勢力」的發展](https://zht.globalvoices.org/2024/03/28/36384/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 在斯里蘭卡，探索遷徙、歸屬與家的意義
@@ -1804,8 +1744,6 @@ Firi Rahman：我現在還住在奴隸島。這個專案已經停了一陣子，
 
 〔編按：奴隸島已經更名為 Kompagngna Veediya ，是當地新興的 商業區 〕
 
-> 原文出處：[在斯里蘭卡，探索遷徙、歸屬與家的意義](https://zht.globalvoices.org/2024/02/24/36349/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 喜歡塔可餅？那就感謝鄂圖曼帝國吧！
@@ -1814,7 +1752,7 @@ Firi Rahman：我現在還住在奴隸島。這個專案已經停了一陣子，
 
 你知道在美國廣受歡迎的墨西哥經典小吃「醃豬肉塔可餅」，其實和中東頗有淵源嗎？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoicesonline.org%2Fwp-content%2Fuploads%2F2015%2F05%2F5682149811_68db0db2dc_o.jpg&q=75" alt="Tacos al pastor from Carmela&#x27;s Mexican Restaurant in Beaumont, Texas. Credit: Randy Edwards/CC BY-NC-ND 2.0"></div><p align="center"><em>Tacos al pastor from Carmela&#x27;s Mexican Restaurant in Beaumont, Texas. Credit: Randy Edwards/CC BY-NC-ND 2.0</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoicesonline.org%2Fwp-content%2Fuploads%2F2015%2F05%2F5682149811_68db0db2dc_o.jpg&q=75" alt="Tacos al pastor from Carmela's Mexican Restaurant in Beaumont, Texas. Credit: Randy Edwards/CC BY-NC-ND 2.0"></div><p align="center"><em>Tacos al pastor from Carmela&#x27;s Mexican Restaurant in Beaumont, Texas. Credit: Randy Edwards/CC BY-NC-ND 2.0</em></p>
 
 德州 Carmela 墨西哥餐廳的醃豬肉塔可餅（圖片來自：Randy Edwards／CC BY-NC-ND 2.0）
 
@@ -1828,7 +1766,7 @@ Firi Rahman：我現在還住在奴隸島。這個專案已經停了一陣子，
 
 「沙威瑪是個非常、非常有趣的東西。」在這個名喚 Al Waary 的路邊小攤上，巴勒斯坦的人類學家 Ali Qleibo 這樣告訴我們。而說到「沙威瑪」這個詞呢，它原本是來自於土耳其語的 çevirme ，意思就是「轉動」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoicesonline.org%2Fwp-content%2Fuploads%2F2015%2F05%2F11.jpg&q=75" alt="Ali Qleibo, a Palestinian anthropologist, in front of Al Waary shawarma stand in Jerusalem. Credit: Daniel Estrin. Published with PRI&#x27;s permission"></div><p align="center"><em>Ali Qleibo, a Palestinian anthropologist, in front of Al Waary shawarma stand in Jerusalem. Credit: Daniel Estrin. Published with PRI&#x27;s permission</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoicesonline.org%2Fwp-content%2Fuploads%2F2015%2F05%2F11.jpg&q=75" alt="Ali Qleibo, a Palestinian anthropologist, in front of Al Waary shawarma stand in Jerusalem. Credit: Daniel Estrin. Published with PRI's permission"></div><p align="center"><em>Ali Qleibo, a Palestinian anthropologist, in front of Al Waary shawarma stand in Jerusalem. Credit: Daniel Estrin. Published with PRI&#x27;s permission</em></p>
 
 巴勒斯坦人類學家 Ali Qleibo（攝於耶路撒冷的 Al Waary 沙威瑪小攤）（照片來自：Daniel Estrin／經 PRI 授權使用）
 
@@ -1842,7 +1780,7 @@ Firi Rahman：我現在還住在奴隸島。這個專案已經停了一陣子，
 
 人口外移之所以會發生，不外乎是出於幾個原因：工作機會、躲避徵召以及 宗派 暴力；而中東移民來到〔墨西哥〕，也帶來了他們的食物。《 塔可星球 》一書的作者──歷史學家 Jeffrey Pilcher──告訴我們：「早在三〇年代，就已經有供應沙威瑪的餐廳了。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoicesonline.org%2Fwp-content%2Fuploads%2F2015%2F05%2FCROPshawarma.jpg&q=75" alt="A shawarma sandwich in Jerusalem. Swap in pork for lamb, and a tortilla for a pita, and you&#x27;ve got the Mexican classic, Taco al Pastor. Credit: Daniel Estrin. Published with PRI&#x27;s permission"></div><p align="center"><em>A shawarma sandwich in Jerusalem. Swap in pork for lamb, and a tortilla for a pita, and you&#x27;ve got the Mexican classic, Taco al Pastor. Credit: Daniel Estrin. Published with PRI&#x27;s permission</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoicesonline.org%2Fwp-content%2Fuploads%2F2015%2F05%2FCROPshawarma.jpg&q=75" alt="A shawarma sandwich in Jerusalem. Swap in pork for lamb, and a tortilla for a pita, and you've got the Mexican classic, Taco al Pastor. Credit: Daniel Estrin. Published with PRI's permission"></div><p align="center"><em>A shawarma sandwich in Jerusalem. Swap in pork for lamb, and a tortilla for a pita, and you&#x27;ve got the Mexican classic, Taco al Pastor. Credit: Daniel Estrin. Published with PRI&#x27;s permission</em></p>
 
 這是耶路撒冷的沙威瑪三明治──只消將羊肉換成豬肉、將皮塔餅換成玉米餅，就成了墨西哥經典美食──醃豬肉塔可餅（圖片來自：Daniel Estrin／經 PRI 授權使用）
 
@@ -1857,8 +1795,6 @@ Firi Rahman：我現在還住在奴隸島。這個專案已經停了一陣子，
 我們的塔可餅歷史學家 Pilcher 還補充說，雖然這道中東經典美食傳入墨西哥的時間確實較晚，但這一點也不影響它作為墨西哥經典小吃的地位。他強調：「不是只有能夠追溯到 阿茲提克 人或 馬雅 人身上的東西才叫做道地。一代一代的墨西哥人，都不斷地在為『墨西哥』賦予嶄新的意義。」
 
 但話說回來，無論裡頭包的是羊肉還是豬肉，外面用的是玉米餅或皮塔餅，你又是在耶路撒冷或波特蘭遇上這道美食，它的基本要素是不會變的：脂肪和火、一把香料、一頓快餐，還有──傳統的味道。
-
-> 原文出處：[喜歡塔可餅？那就感謝鄂圖曼帝國吧！](https://zht.globalvoices.org/2024/02/14/29803/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1925,8 +1861,6 @@ Qassir 認為：「Nasrallah 是有意要淡化這次的暗殺事件，好讓大
 The location and nature of the response cannot be determined because it is linked to the conditions on the arena. However, it is clear that Hezbollah will not slide into a major confrontation or war unless Israeli aggression advances.
 
 戰場上，牽一髮而動全身；下一步的發展，誰也無法預料。但顯然真主黨目前並沒有全力投入戰爭的打算──除非以色列採取了更進一步的侵略行動。
-
-> 原文出處：[黎巴嫩：戰爭在即？](https://zht.globalvoices.org/2024/01/31/36339/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2008,8 +1942,6 @@ Ignacio/Ñasio was convinced that the language of his parents and grandparents w
 
 Ignacio 相信，無論是現在的人們或將來的世代，都應該要好好珍惜上一輩所留下來的語言，盡情地去使用它、去滋養它。對於他來說，Bésɨro 並不是什麼來自過去的有趣遺跡，而是他的日常生活裡不可或缺、理所當然的存在。無論是為人父、為人子，從事研究教學、翻譯寫作或者公開演講，他始終是這樣相信著；而他的信念也感染了他的親人、朋友、鄰居和同事，讓他們同樣相信：Bésɨro 是大家共有的〔文化〕資產，應該被滋養、被珍惜，而不是一股正在衰微、 急待悼念的力量。和他相處過的人，絕對不會忘記他所帶給他們的影響；相信就連那些和他素昧平生的人們──無論老幼──也都能持續透過 Ignacio 經年累月所留下的工作成果和各種書籍、音檔得到啟發，從而有同樣的信心〔去擁抱自己的語言〕。
 
-> 原文出處：[Ignacio Tomichá Chuvé 的永恆遺產：Besɨro 語的網路復振](https://zht.globalvoices.org/2023/10/24/35976/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 蒙古：恐龍能否提振觀光？
@@ -2051,8 +1983,6 @@ Our favorite fossils for #FossilFriday ! The Fighting #dinosaurs , protoceratops
 勇士特暴龍 化石／烏蘭巴托蒙古恐龍中央博物館（照片由作者提供／經授權使用）
 
 對於相關追討行動最為積極的，要算是蒙古的古生物學家 Bolortsetseg Minjin 了──Minjin 是 蒙古恐龍研究中心 的負責人；而她成立這個研究中心，便是 為了 保護當地的恐龍化石，也希望能為培育蒙古未來的古生物學家盡一份力量。多虧有 Minjin 這樣的人，如今的蒙古才能夠以擁有恐龍化石這樣的文化遺產為傲；而對於古生物學的推廣，也讓這份文化遺產成了蒙古國家認同的一部分。蒙古當局已經 宣布 ，2023、2024 將是他們的「觀光旅遊年」，也對恐龍化石所能帶來的觀光效益寄予厚望；而蒙古的恐龍，或許確能讓他們美夢成真。
-
-> 原文出處：[蒙古：恐龍能否提振觀光？](https://zht.globalvoices.org/2023/08/28/36241/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2099,8 +2029,6 @@ Our favorite fossils for #FossilFriday ! The Fighting #dinosaurs , protoceratops
 在 2014 年以後，我自己、和我身邊許多精通烏語的人都仍然繼續使用俄語，就為了表態──我們經常要承受來自同胞的攻擊、還要被貼上「親俄」的標籤，就因為我們來自「有分離主義傾向」的地區、說著「錯誤」的語言。然而，到了 2022 年，我們的種種不滿，都變得無關緊要了──在俄羅斯總統普丁對烏克蘭發動全面攻擊之後，我們都別無選擇地、成了一條船上的人。於是，在短短的時間裡，他就辦到了幾代烏克蘭愛國分子都沒能辦到的事：將烏克蘭給全面「烏克蘭化」。一度被視為「鄉下語言」、難登大雅之堂的烏克蘭語，這下成了年輕人的主流語言；他們受過良好的教育、富有創意、相對富裕，對於社會或政治議題也勇於投入。相較之下，還說俄語的多半只剩那些教育程度不高、較為年長且窮苦的人；現在的他們，處境就更顯邊緣了。
 
 而烏克蘭語也終於在 2022 這年受到烏克蘭人的認同，被看作是門「豐富、靈活而迷人的語言」。這門長久以來備受壓抑的語言，總算在它的發源地找到了歸宿。
-
-> 原文出處：[我在烏克蘭，唾棄自己的母語](https://zht.globalvoices.org/2023/07/07/35925/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2161,8 +2089,6 @@ Ingelse 進一步指出：「仇外和歧視言論的存在，都是可以預見
 而荷蘭的民意代表也正在積極推動 AI 的相關立法，以期能對這項技術有更完善的規範。隸屬於綠黨／歐洲自由聯盟黨團的歐洲議會代表 Kim van Sparrentak，便曾在一個 推特討論串 中寫道：「AI 發展的核心問題在於，它完全是市場導向：上億的產業，卻無法可管。」
 
 歐盟目前正就一項 AI 法案進行商議，希望能對上述情形加以規範；就在六月中旬， 歐洲議會 已將該項草案送交 歐盟理事會 進行進一步討論。截至目前為止，該法案的要點之一，便是 禁止〔利用 AI 技術來進行〕「社會評分」 ，以期避免由此衍生的差別待遇。
-
-> 原文出處：[《Undertones》想要津貼？那就學好荷文、當個男人](https://zht.globalvoices.org/2023/07/05/36329/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2242,8 +2168,6 @@ RNA: Besides the [Russian] racist Islamophobic government, which staged the geno
 
 RNA： 除了談論歧視又恐伊的俄羅斯政府是如何在九〇年代屠戮車臣人民、又是如何在千禧年前後假「全球反恐」之名大舉清算高加索的知識分子，這樣的話題只有在討論反恐行動的時候才會有人提起。再沒有人比俄羅斯官員、還有俄羅斯的自由派對於美國懷有更深的伊底帕斯情結了；連「為什麼〔美國〕可以轟炸伊拉克，就我們不行」這樣的話，他們也說得出口。
 
-> 原文出處：[「中亞文學仍是俄語的天下」──維吾爾作家 Ramil Niyazov-Adyldzhyan 專訪](https://zht.globalvoices.org/2023/07/04/35882/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 迦納：推廣本土語言之路，絕不讓任何人掉隊
@@ -2293,8 +2217,6 @@ MKF ： 提升語言和文化的能見度，應該 可以算是鼓勵年輕人�
 家長和社群領袖也應該鼓勵年輕人 在家裡、社區聚會和文化活動上， 多多使用 Gurene 語來 進行日常 溝通，這有助於強化它的重要性， 也能 鼓勵 大家持續地去使用這個語言。
 
 〔此外〕 沉浸式課程 也能幫助 年輕人在自然的環境中學習 、使用 Gurene 語；這些沉浸式課程可以安排在不上課的日子，也可以當成是一種課後活動。
-
-> 原文出處：[迦納：推廣本土語言之路，絕不讓任何人掉隊](https://zht.globalvoices.org/2023/06/30/35864/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2394,8 +2316,6 @@ I have the impression a lot is required from African literature, which, by the w
 
 我自己是覺得，大家對非洲文學的要求還挺多，但別忘了，它可是連一百歲都還不到呢！也許我們應該靜靜地任它發展，過個三百年再回來看看。我認為，一旦我們能夠多多把注意力放在這些文學作品本身，我們對非洲及非洲文學的觀感，都將會大不相同。
 
-> 原文出處：[流動的文學風景：Fiston Mwanza Mujila 談文化認同與離散文學](https://zht.globalvoices.org/2023/04/28/34482/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 尼泊爾：米飯、扁豆有益健康
@@ -2462,8 +2382,6 @@ Subhadra 還教導他，在進行餐前禱告的時候，要為神明獻上米�
 
 譯者：Anna Hsieh, Enya Wang, Riley Hung, Yi-Shr Hung
 
-> 原文出處：[尼泊爾：米飯、扁豆有益健康](https://zht.globalvoices.org/2023/04/28/36102/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 土耳其震災：伊斯蘭宗教領袖以童謠撫慰人心
@@ -2501,8 +2419,6 @@ Omer Faruk 叔叔曾經在卡赫拉曼馬拉什這裡擔任過宗教領袖。我
 至於〔他為大家所唱的〕這首 土耳其童謠 ，說的是一個農夫和他的農場裡所發生的事情；這個農夫名叫阿里巴巴，而他的農場上除了貓狗和孩子們，還有牛、有羊又養雞。
 
 譯者：Frances Yang / Sylvia Liu / Jennifer Chiang / Belinda Kao
-
-> 原文出處：[土耳其震災：伊斯蘭宗教領袖以童謠撫慰人心](https://zht.globalvoices.org/2023/03/14/36064/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2568,8 +2484,6 @@ This guided tours remind us that we must be patient and should not become indiff
 
 油麻地有兩萬居民，他們最終都將以不同的方式死去；而我們相信，他們死後的靈魂，都將成為這個城市的一部分，繼續徘徊在大街小巷，時時提醒著人們「存在」的意義。我們希望藉著這樣的導覽，為這些幽魂提供一個舞台，讓他們能夠好好地說出自己的故事。
 
-> 原文出處：[香港故事：亡者之聲](https://zht.globalvoices.org/2023/01/05/28873/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 台灣：賽德克簡史
@@ -2627,8 +2541,6 @@ Betcha didn't know Taiwan has many indigenous tribes. Here is one, the Seediq �
 然而，賽德克的族人們和他們的語言仍然面臨到許多的挑戰──許多台灣原住民為了追求更好的社經資源和教育機會， 不得不 學習 國語 和英文。
 
 而今，如何以影音等數位的方式，為下一代將語言給保存下來，就成了當務之急。 湯愛玉 〔副教授〕就曾在自己的 相關論文 中，針對賽德克語的保存提出了一些具體方向；〔文中所提到的〕現存文獻，計有 1994 年所出版的《太魯閣聖詩》（台灣基督長老教會太魯閣中會）、2000 年所出版的《 賽德克語參考語法 》（張氏）及 2006 年所出版的《 太魯閣族語簡易字典 》（花蓮縣秀林鄉公所）等。在賽德克語的保存方面，夏威夷大學語言學系與夏威夷語言學會的語言文獻培訓中心也多有協助；只不過，要好好地將語言給傳承下去，還有更多的工作要做。
-
-> 原文出處：[台灣：賽德克簡史](https://zht.globalvoices.org/2022/12/28/30236/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2706,8 +2618,6 @@ A post shared by upasna 🎙️ Comeback Minimalist (@comebackminimalist)
 
 在全世界，有越來越多的年輕女性試圖藉著書寫、繪畫及梗圖創作，來挑戰、甚至推翻傳統性別角色所加諸他們的期待。他們在做這些事的時候，多少帶著點幽默感和同理心；但網路酸民為了「捍衛」自己的男性特權所進行的惡意攻擊，卻是變本加厲、有增無減。而我們有責任透過談論、書寫，去挑戰這些性別框架，只希望有一天，不管是對穿裙子的小男孩、或是玩玩具兵的小女孩，都不會再有人「另眼相待」。
 
-> 原文出處：[印度古吉拉特邦：男生、女生該怎樣？](https://zht.globalvoices.org/2022/12/25/29789/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 巴西：氣候變遷對亞馬遜原住民的生計和文化造成威脅
@@ -2778,8 +2688,6 @@ Yamado 聚落的 Baniwa 族人 Alcir Ricardo 告訴我們，這些都經由內�
 
 「原住民知道水位升高時該怎麼辦。」她繼續說道：「他們的看法應該受到重視。」
 
-> 原文出處：[巴西：氣候變遷對亞馬遜原住民的生計和文化造成威脅](https://zht.globalvoices.org/2022/10/22/35390/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 孟加拉茶工：工資低微怎糊口？
@@ -2788,7 +2696,7 @@ Yamado 聚落的 Baniwa 族人 Alcir Ricardo 告訴我們，這些都經由內�
 
 孟加拉的茶工們發動罷工，要求把每日最低工資調漲到 300 塔卡（3.16 美元）；而最終為自己爭取到每日 170 塔卡（1.80 美元）的微幅調漲。但這樣對他們來說，足夠了嗎？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F09%2FTufan-tea-workers.jpg&q=75" alt="Tea is the most popular drink in Bangladesh. Depicting the plights of the low wages of the tea-estate workers, young artist Tufan Chakma has raised the question of whether people are drinking workers&#x27; blood. Image from Facebook. Used with permission."></div><p align="center"><em>Tea is the most popular drink in Bangladesh. Depicting the plights of the low wages of the tea-estate workers, young artist Tufan Chakma has raised the question of whether people are drinking workers&#x27; blood. Image from Facebook. Used with permission.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F09%2FTufan-tea-workers.jpg&q=75" alt="Tea is the most popular drink in Bangladesh. Depicting the plights of the low wages of the tea-estate workers, young artist Tufan Chakma has raised the question of whether people are drinking workers' blood. Image from Facebook. Used with permission."></div><p align="center"><em>Tea is the most popular drink in Bangladesh. Depicting the plights of the low wages of the tea-estate workers, young artist Tufan Chakma has raised the question of whether people are drinking workers&#x27; blood. Image from Facebook. Used with permission.</em></p>
 
 茶是孟加拉最受歡迎的飲品。年輕藝術家 Tufan Chakma 想透過這幅畫作讓大家看見低薪茶工的困境，也問問自己：你在啜飲的是茶、還是茶工的血汗？（圖片 取自臉書 ，經許可使用）
 
@@ -2831,8 +2739,6 @@ Why do we have to see this poster [Editor's note: the poster reads “we want br
 在 1860 到 1870 年間，〔印度〕阿薩姆邦和〔孟加拉〕錫爾赫特地區的茶園所帶來的商機， 吸引 了許多外資投入此間；這讓當地茶業的發展越發蓬勃，對於勞力的需求也越見增長。Riad Mahmud 與 Alida Binte Saqi 曾在 2014 年的〈 孟加拉茶園與茶工史 〉一文中指出，茶工移入的過程 幾乎和奴隸貿易沒有兩樣 ──最初來到錫爾赫特的茶工多數並非土生土長，而是來自印度一些飽受飢荒之苦的地方；這些被稱為「苦力」的茶工是被騙來茶園的，而當地人、茶園主及政府官員待他們如同奴隸。
 
 即便到了二十一世紀，這些茶工的處境也沒有改善多少。由於近來的罷工事件，他們的工資之微薄、生活之困苦，還有他們所遭遇的不平等對待，才再次受到大眾的關注。
-
-> 原文出處：[孟加拉茶工：工資低微怎糊口？](https://zht.globalvoices.org/2022/10/05/35365/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2897,8 +2803,6 @@ I would say that collecting mesoplastics is not only useful but also fun to do. 
 但這個計畫的收穫，還不只在環保意識的提升。根據分析，在這些志工所找到的塑膠碎片之中，並沒有拋棄式吸管、免洗餐具或者免洗杯的蹤影。這意味著什麼？這表示歐盟執委會在 2021 年所頒布的禁塑令，已經有了初步的成效。因為此前的研究發現，在日常垃圾之中，這類塑膠用品的佔比依然很高；但現在，卻一點也沒有它們的蹤影了。
 
 那麼，接下來呢？首先，我們可以把這個計畫繼續下去。如果你也想加入這個公民科學計畫，可以聯繫 格丁尼亞科學實驗中心 。
-
-> 原文出處：[波蘭：海鳥為何愛吃塑膠？你也想來追根究柢？](https://zht.globalvoices.org/2022/09/03/35711/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2986,8 +2890,6 @@ Among innumerable setbacks, the manual foresees criminal investigation on abused
 
 巴西文化雜誌 Piauí 曾刊載過 一篇文章 ，指巴西公衛系統在 2019 年，共錄有 195,000 人次因墮胎／流產入院──也就是說，平均一天有 535 人；而這 195,000 人次中，每一百人裡、僅有一例是合法墮胎，其餘的九十九例皆為流產、或者不明原因的妊娠中止。
 
-> 原文出處：[巴西：兩起爭議事件，暴露了反墮胎人士的虛偽](https://zht.globalvoices.org/2022/08/26/35311/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 加勒比地區：糧食風暴迫在眉睫
@@ -3060,8 +2962,6 @@ African Development Bank President @akin_adesina addressing private sector opera
 
 This story is part of Global Voices’ special coverage of COVID-19 and offers a view on the pandemic from the perspective of our global community of contributors. 所有文章
 
-> 原文出處：[加勒比地區：糧食風暴迫在眉睫](https://zht.globalvoices.org/2022/07/29/35212/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 何謂「專業」？──後疫情時代的職場服儀
@@ -3114,8 +3014,6 @@ As a gender-nonconforming academic, I have been struggling with what constitutes
 
 「重返辦公室」讓我們看見了職場中因為「能見度」而衍生的種種不公平之處、權力與影響力在這中間所扮演的角色，以及職場中首當其衝的少數族群。如果真心想要落實多元、公平、共融，想要好好處理這牽涉到性別／認同、身心障礙、以及種種不成文偏見的議題，則企業主務必要有意識地採取相關措施、消弭不當的常規做法，以避免在無意之中造成外表歧視、助長白人至上的頑固之風。倘若能秉持性別中立與多元共融的精神、放寬衣著標準，職場中的少數族群便可望迎來更多機會。
 
-> 原文出處：[何謂「專業」？──後疫情時代的職場服儀](https://zht.globalvoices.org/2022/07/19/35118/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 瓜地馬拉：馬雅精神導師因「使用巫術」遭到綁架
@@ -3161,8 +3059,6 @@ Choc Cuz 被人救出的時候，可以看到她的額上有傷；而對她動�
 來自精神導師組織 Oxlaju Q'anil 的 German Choc 也解釋說，在一個群體之中，「精神導師」是為了幫助人們、振興馬雅文化、協助解決問題而存在的；他們也是「 時間的守護者 」。
 
 在聲明中，German Choc 這樣說道：「我要嚴正要求當局採取行動、讓這樣的事情不要再發生。我也希望教會各級領袖，可以不要再把精神導師當成罪人，大家和平共處；也讓原住民可以自由依循他們的文化傳統去進行那些精神儀式──這是瓜地馬拉憲法第 66 條明文保障的權利；〔這樣的法條〕也是政府承認、尊重不同文化，希望境內各原住民族的生活方式、習俗傳統、社會組織，乃至於服飾、語言和方言都得以振興的體現。」
-
-> 原文出處：[瓜地馬拉：馬雅精神導師因「使用巫術」遭到綁架](https://zht.globalvoices.org/2022/07/15/35148/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -3288,7 +3184,7 @@ And once we clear the last vestiges of the former regime from the seats of power
 
 而在將前任政府的最後一絲痕跡也從權位之上抹去之後，我們還有很多工作要做。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F07%2FAmaliniPhoto2-1.jpg&q=75" alt="A scene of a living, breathing &#x27;monument&#x27; of people. Colombo July 9, 2022. Image by Amalini via Twitter. Used with permission."></div><p align="center"><em>A scene of a living, breathing &#x27;monument&#x27; of people. Colombo July 9, 2022. Image by Amalini via Twitter. Used with permission.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F07%2FAmaliniPhoto2-1.jpg&q=75" alt="A scene of a living, breathing 'monument' of people. Colombo July 9, 2022. Image by Amalini via Twitter. Used with permission."></div><p align="center"><em>A scene of a living, breathing &#x27;monument&#x27; of people. Colombo July 9, 2022. Image by Amalini via Twitter. Used with permission.</em></p>
 
 抗爭群眾以肉身搭成一座「紀念碑」（照片係由 Amalini 於 2022 年 7 月 9 日攝於可倫坡，並分享於推特；經許可使用）
 
@@ -3297,8 +3193,6 @@ And once we clear the last vestiges of the former regime from the seats of power
 The changes brought about in the last few weeks give hope that sustained, innovative, and inclusive citizen mobilization has a chance to transform Sri Lanka.
 
 過去幾週內所發生的改變，讓人有了一絲希望。也許憑藉著〔該國人民〕不懈的努力、創新而兼容並蓄的動員能力，斯里蘭卡的現況將能翻轉有望。
-
-> 原文出處：[斯里蘭卡：群眾湧入官邸，總統同意辭職](https://zht.globalvoices.org/2022/07/13/35259/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -3337,8 +3231,6 @@ The changes brought about in the last few weeks give hope that sustained, innova
 我懇請全球各地的讀者諸君，試著去理解我們的處境。就從為緬甸政府軍「正名」開始吧？
 
 Desmond 主修國際發展，長期關注和平進程及轉型正義。
-
-> 原文出處：[緬甸：政府軍不該被稱為「緬甸國防軍」](https://zht.globalvoices.org/2022/07/13/35132/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -3420,8 +3312,6 @@ Mahapatra 進一步說道：「相較之下，MSD 裝置其實不太需要保養
 
 〔而我們還可以〕把這個「太陽能廚師」和無煙節能爐臺進行整合──國際太陽能創新委員會的理事 Richik Ghosh Thakur 曾在一次電話訪談中這樣說道：「除了提供照明之外，MSD 裝置所產生的電能也可以驅動鼓風機來提昇烹調速度、同時降低污染。」
 
-> 原文出處：[印度：太陽能技術為農村帶來可負擔的潔淨能源](https://zht.globalvoices.org/2022/07/03/35137/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 能源危機：非洲葡語系國家能否為歐洲解危？
@@ -3495,8 +3385,6 @@ Equatorial Guinea, like Angola, has an export infrastructure ready, with shipmen
 赤道幾內亞和安哥拉一樣擁有現成的出口設施，並且與西班牙、智利和美國之間都有航運往來。但儘管各方需求孔急、大型石油公司亟欲擺脫俄羅斯，這兩項對於商業發展應該都有所助益；但官僚成習這點，卻大大降低了該國對於市場的吸引力。
 
 在非洲的葡語系國家之外，當然也有其他選項──比方說，今年四月，歐盟第三大經濟體義大利便簽署了一項協議，打算從阿爾及利亞進口更多的天然氣；這個北非國家目前已有三條輸歐天然氣管線，一條遠達義大利，兩條通往西班牙。
-
-> 原文出處：[能源危機：非洲葡語系國家能否為歐洲解危？](https://zht.globalvoices.org/2022/06/30/35341/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -3612,8 +3500,6 @@ The fact is that Javari Valley’s region is an area fraught with violence. Epis
 
 與此同時，〔積極為 FUNAI 原住民工作者爭取權益的〕 INA 組織 也和巴西非盈利的社經研究機構 INESC 聯手 發表了 一份報告── 《反原住民的基金會：波索納洛治下的 FUNAI》──詳盡剖析了現任政府的相關政策。
 
-> 原文出處：[巴西：原民團體要求徹查兩人遇害真相](https://zht.globalvoices.org/2022/06/28/35135/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 哈薩克斯坦議員表示：Netflix影集《魷魚游戲》反映了該國日常
@@ -3661,8 +3547,6 @@ The fact is that Javari Valley’s region is an area fraught with violence. Epis
 A post shared by TROLL.UZ (@troll.uz)
 
 中亞國家人民對於 Netflix 這齣反烏托邦影集的真實回應，反映了各國近年來社會經濟狀況越加惡化、人民也負債累累的情形。
-
-> 原文出處：[哈薩克斯坦議員表示：Netflix影集《魷魚游戲》反映了該國日常](https://zht.globalvoices.org/2022/06/19/34934/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -3715,8 +3599,6 @@ Vijesti 想藉著這首反戰歌曲、鼓勵各界投入援助烏克蘭的人道
 應大眾要求， 比耶洛波列 的民間組織也在 3 月 23 日舉辦了 類似的活動 ，以幫助因為俄羅斯入侵烏克蘭、而來到當地落腳的難民。該鎮一家收容了 14 個家庭 、36 名難民的旅館，對鎮民與企業發起這樣的捐助表示感謝。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F02%2FRussia-invades-Ukraine-small.png&q=75"></div>
-
-> 原文出處：[蒙特內哥羅：年輕歌手獻聲反戰，唱出孩子們的心聲](https://zht.globalvoices.org/2022/06/07/34634/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -3780,8 +3662,6 @@ At the international level, democracies are being weakened by the asymmetry betw
 
 本文來自全球之聲倡議計畫 Advox ，以捍衛言論自由與對抗網路審查為宗旨。 所有文章
 
-> 原文出處：[香港：新聞環境急劇惡化](https://zht.globalvoices.org/2022/06/05/34905/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 世界可以沒有普丁，但我們能不能沒有俄羅斯？
@@ -3815,8 +3695,6 @@ At the international level, democracies are being weakened by the asymmetry betw
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F03%2FUkraine-SC-1.png&q=75"></div>
 
 這篇文章屬於俄語網路回聲計畫的一部分，此計劃的目的是全球之聲為了解讀俄語網際網路所進行 所有文章 ·
-
-> 原文出處：[世界可以沒有普丁，但我們能不能沒有俄羅斯？](https://zht.globalvoices.org/2022/04/28/34606/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -3886,8 +3764,6 @@ Nigina 也有同感。在和幾名記者同鄉暫時棲身的公寓裡，她對�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F03%2FUkraine-SC-1.png&q=75"></div>
 
-> 原文出處：[俄羅斯：反戰人士逃離鐵腕](https://zht.globalvoices.org/2022/04/01/34526/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 烏克蘭：身處圍城馬立波
@@ -3952,8 +3828,6 @@ Today they destroyed the building of the main department of the State Emergency 
 
 他又說：「（俄羅斯外長）Lavrov 已經聲明，除非烏克蘭能夠滿足〔俄方的〕要求，否則俄軍將會持續轟炸馬立波；基本上，他們就是把整個城市當作人質。在他們的心目中，馬立波是個親俄的城市；人們應該帶著鮮花、迎接俄軍的到來才是。這根本就是報復。」
 
-> 原文出處：[烏克蘭：身處圍城馬立波](https://zht.globalvoices.org/2022/03/23/34512/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 亞美尼亞家庭因疫情陷入貧困
@@ -4003,8 +3877,6 @@ Today they destroyed the building of the main department of the State Emergency 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F04%2Fgv-covid-600.png&q=75" alt="COVID-19"></div><p align="center"><em>COVID-19</em></p>
 
 This story is part of Global Voices’ special coverage of COVID-19 and offers a view on the pandemic from the perspective of our global community of contributors. 所有文章
-
-> 原文出處：[亞美尼亞家庭因疫情陷入貧困](https://zht.globalvoices.org/2022/02/22/34359/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -4075,8 +3947,6 @@ You may remember that a while ago we did a Q&A about what films #CCP hates, well
 資深電影人陳果所執導的《鬼你同住》也入圍了多個獎項。這部 2021 年 8 月於香港上映的驚悚喜劇，描述在香港連當鬼也得跟其他鬼和活人爭奪生活空間，對香港社會資本主義的剝削現象，作出了狠狠的批判。 яндекс
 
 本文來自全球之聲倡議計畫 Advox ，以捍衛言論自由與對抗網路審查為宗旨。 所有文章
-
-> 原文出處：[金馬獎：香港禁片在台大放異彩](https://zht.globalvoices.org/2021/12/16/34784/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -4186,8 +4056,6 @@ The rising cost of labour in China may lead to the transfer of some Greek shipbu
 
 本文是「 公民媒體觀察 」項目就中國「一帶一路」計劃的論述調查的成果。是項調查主要探討各社會和社區對中國主導發展的潛在利益和害處的不同觀點。若希望了解更多關於此項目及其方法，請 點擊 。
 
-> 原文出處：[希臘航運巨頭是中國地中海「一帶一路」大型項目的始作俑者？](https://zht.globalvoices.org/2021/10/12/34400/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 博爾索納羅的反華言論有否助長巴西反亞裔仇恨？
@@ -4248,8 +4116,6 @@ The rising cost of labour in China may lead to the transfer of some Greek shipbu
 
 本文是「 公民媒體觀察 」項目就中國「一帶一路」計劃的論述調查的成果。是項調查主要探討各社會和社區對中國主導發展的潛在利益和害處的不同觀點。若希望了解更多關於此項目及其方法，請 點擊 。
 
-> 原文出處：[博爾索納羅的反華言論有否助長巴西反亞裔仇恨？](https://zht.globalvoices.org/2021/10/12/34397/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 希臘和中國對於「一帶一路」倡議的表述大相徑庭
@@ -4297,8 +4163,6 @@ IIER的報告指出，希臘媒體在中國沒有駐派記者。與此同時，�
 「兩國之間的貿易正在增長，但在航運和能源以外的領域的合作前景較少。」湯切夫說。「從現在開始，中國國有企業不太可能獲得比雷埃夫斯規模級別的大合同。」他補充說：「在這種情況下，文化活動，作為一種簡單和便宜的關係培養形式，在未來幾年將變得更為重要。」
 
 本文是「 公民媒體觀察 」項目就中國「一帶一路」計劃的論述調查的成果。是項調查主要探討各社會和社區對中國主導發展的潛在利益和害處的不同觀點。若希望了解更多關於此項目及其方法，請 點擊 。
-
-> 原文出處：[希臘和中國對於「一帶一路」倡議的表述大相徑庭](https://zht.globalvoices.org/2021/10/11/34393/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -4378,8 +4242,6 @@ Without these fears, there would be no violent reaction to fake news or rumours.
 
 本文是「 公民媒體觀察 」項目就中國「一帶一路」計劃的論述調查的成果。是項調查主要探討各社會和社區對中國主導發展的潛在利益和害處的不同觀點。若希望了解更多關於此項目及其方法，請 點擊 。
 
-> 原文出處：[「恐華症」如何成為哈薩克斯坦反對派的政治工具？](https://zht.globalvoices.org/2021/10/11/34380/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 土耳其的中部走廊：伊斯坦布爾運河和「一帶一路」
@@ -4439,8 +4301,6 @@ Vox報告的截圖，「中國主導全球貿易的萬億美元計劃」。
 土耳其政府對這些批評完全卻充耳不聞，仍然專注推動「伊斯坦布爾運河」工程。
 
 本文是「 公民媒體觀察 」項目就中國「一帶一路」計劃的論述調查的成果。是項調查主要探討各社會和社區對中國主導發展的潛在利益和害處的不同觀點。若希望了解更多關於此項目及其方法，請 點擊 。
-
-> 原文出處：[土耳其的中部走廊：伊斯坦布爾運河和「一帶一路」](https://zht.globalvoices.org/2021/10/07/34372/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -4540,8 +4400,6 @@ We borrowed money for these projects and we signed contracts by which the manage
 
 本文是「 公民媒體觀察 」項目就中國「一帶一路」計劃的論述調查的成果。是項調查主要探討各社會和社區對中國主導發展的潛在利益和害處的不同觀點。若希望了解更多關於此項目及其方法，請 點擊 。
 
-> 原文出處：[吉爾吉斯斯坦的反華情緒是否足以阻止「一帶一路」關鍵建設？](https://zht.globalvoices.org/2021/10/07/34368/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 尼日利亞中資企業被指廣泛虐待勞工 玷污雙邊關係
@@ -4630,8 +4488,6 @@ They weren’t satisfied, now they are forcing workers to work(either you come t
 
 瑞爾森大學加拿大移民與融合卓越研究中心（CERC）的研究員歐拉貝（Oreva Olakpe） 直言 ：「中國外交誇大了互利、平等和尊重這些理念……對中國的高度依賴意味着在中尼關係雙邊關係中，尼日利亞一方能採取主動權的空間會受到限制。」他認為，中國公司在尼日利亞的侵權行為將持續存在，直到兩國之間的權力制衡在實際上趨於平衡。
 
-> 原文出處：[尼日利亞中資企業被指廣泛虐待勞工 玷污雙邊關係](https://zht.globalvoices.org/2021/10/06/34356/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 從飲食到文化挪用：中國對埃塞俄比亞的文化威脅
@@ -4677,8 +4533,6 @@ They weren’t satisfied, now they are forcing workers to work(either you come t
 埃塞俄比亞官員將繼續慶祝中國的貸款、投資和疫苗，但資本的流動可能不會轉化為更深入的文化交流。看來，兩國的經濟交往將繼續與埃塞俄比亞社會中的文化恐懼和微細抵抗共存。
 
 本文是「 公民媒體觀察 」項目就中國「一帶一路」計劃的論述調查的成果。是項調查主要探討各社會和社區對中國主導發展的潛在利益和害處的不同觀點。若希望了解更多關於此項目及其方法，請 點擊 。
-
-> 原文出處：[從飲食到文化挪用：中國對埃塞俄比亞的文化威脅](https://zht.globalvoices.org/2021/10/06/34353/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -4764,8 +4618,6 @@ The FCCC is concerned and saddened to learn that John Sudworth, the BBC’s awar
 
 本文是「 公民媒體觀察 」項目就中國「一帶一路」計劃的論述調查的成果。是項調查主要探討各社會和社區對中國主導發展的潛在利益和害處的不同觀點。若希望了解更多關於此項目及其方法，請 點擊 。
 
-> 原文出處：[巴西駐中國記者的匱乏如何影響兩國的相互印象？](https://zht.globalvoices.org/2021/10/05/34347/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 原住民譴責中國在秘魯亞馬遜森林開採石油
@@ -4834,8 +4686,6 @@ Entry to Urubamba district, where Lote 58 is located. Photo from DAR, used with 
 
 本文是「 公民媒體觀察 」項目就中國「一帶一路」計劃的論述調查的成果。是項調查主要探討各社會和社區對中國主導發展的潛在利益和害處的不同觀點。若希望了解更多關於此項目及其方法，請 點擊 。
 
-> 原文出處：[原住民譴責中國在秘魯亞馬遜森林開採石油](https://zht.globalvoices.org/2021/10/05/34342/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 博卡拉：又見禿鷹
@@ -4887,8 +4737,6 @@ Entry to Urubamba district, where Lote 58 is located. Photo from DAR, used with 
 忽歇爾河畔，正在啄食牛屍的的禿鷹（ 照片： Krishna Mani Baral ／ 尼泊爾時報 ／ 經許可使用）
 
 截至目前為止，喜馬拉雅山南麓的 平原帶 上共設有 超過六處 的禿鷹食堂，分別座落在納瓦爾帕拉西、 魯潘德希 、 當縣 、 凱拉利 、卡斯基與 桑薩里 等地。多虧有他們的努力，尼泊爾境內一度從 160 萬驟降到僅剩兩萬隻的禿鷹，數量已有顯著的增加。 Discover rewards on more glory casino . Glory casino runs daily promos.
-
-> 原文出處：[博卡拉：又見禿鷹](https://zht.globalvoices.org/2021/08/23/34588/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -4986,8 +4834,6 @@ It's hard not to lose hope. But if you do, they win.
 
 在緬甸，確實有很多的藝術家都甘願冒著生命危險、挺身與軍方相抗；除了以創作分享來展現反抗意志，許多人更是不惜走上街頭、投身群眾。而像「三指禮」這樣的聲援活動，則是持續提醒著人們：不要忘記緬甸人民對於民主的追求，也不要忘記他們需要全世界來做他們堅定的後盾。
 
-> 原文出處：[藝界人士以「三指禮」對緬甸反政變抗爭進行聲援](https://zht.globalvoices.org/2021/05/03/34332/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 白俄羅斯政府：劍指部落客、記者、文創工作者
@@ -5058,8 +4904,6 @@ Semchaka 告訴國際特赦組織：「第一次被捕之後，我不敢回家�
 
 本文來自全球之聲倡議計畫 Advox ，以捍衛言論自由與對抗網路審查為宗旨。 所有文章
 
-> 原文出處：[白俄羅斯政府：劍指部落客、記者、文創工作者](https://zht.globalvoices.org/2021/03/24/34256/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 中國下架著名盜版網站：只因侵權，抑或另有意圖？
@@ -5109,8 +4953,6 @@ Semchaka 告訴國際特赦組織：「第一次被捕之後，我不敢回家�
 明確地講，盜版是錯誤的，為創作者和出品方付費天經地義，因為影視也是一種商品，但我們這裡的問題在於這付費的正途不通。 如果說二十年前，中國的消費者還尚且沒有足夠的版權意識，那麼現在，看看那些國內網站付費會員制的情況就會明白，無論意識層面還是消費能力層面，我們都已經沒有問題，我們願意給那些優質的娛樂內容付費，但我們舉著錢無處可付。 誰能告訴我，我想看HBO、Netflix、Showtime、Hulu、amazon、AMC 、Apple+等等一系列最大眾的串流媒體內容，我該怎麼辦？牆佇立在我們面前，它巍峨堅固得讓人絕望，但人類尋求精神滿足的欲望與尋求肉身滿足的慾望一樣強烈且不可抵擋，所以，饑餓的人只能另尋門路，那些歪門邪道都是被逼無奈的選擇。
 
 本文來自全球之聲倡議計畫 Advox ，以捍衛言論自由與對抗網路審查為宗旨。 所有文章
-
-> 原文出處：[中國下架著名盜版網站：只因侵權，抑或另有意圖？](https://zht.globalvoices.org/2021/03/06/34382/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -5165,8 +5007,6 @@ We have come a long way since the coup seven years ago. The fight is going to be
 To me, it’s of utmost importance that you never doubt yourself. There’s gonna be the work you hate, you are gonna feel tired and confused whether you’ve chosen the right part. But if it’s what you love, never stop do art. If you fail, try and fail again until you fall in love with your failure.
 
 對我來說，最最重要的是：永遠不要懷疑自己。一定會有些作品讓你不怎麼滿意，你會倦怠、搞不清楚自己是不是做錯了什麼。但如果你是真心喜歡，就絕對不要停止創作。如果搞砸了，那就捲土重來、屢敗屢戰，在你也能愛上這些挫折以前、都不要放棄。
-
-> 原文出處：[泰國數位藝術家筆下的常民處境與民主追求](https://zht.globalvoices.org/2021/02/10/34214/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -5226,8 +5066,6 @@ ZM：我認為要說挑戰的話，著重在個人層面比起專注於整體產
 
 This story is part of Global Voices’ special coverage of COVID-19 and offers a view on the pandemic from the perspective of our global community of contributors. 所有文章
 
-> 原文出處：[孟加拉獨立影人鏡頭下的疫情](https://zht.globalvoices.org/2020/12/30/34161/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 奈及利亞總統蔑視青年發起的#EndSARS運動
@@ -5273,8 +5111,6 @@ This story is part of Global Voices’ special coverage of COVID-19 and offers a
 女權聯盟 宣布 「今後將不再接受#EndSARS和平示威的相關捐款」，並表示旗下所剩捐款將會用來「供應緊急醫療、為被不正當拘留之人民提供法律協助，以及為受警方虐待的受害者及死者家屬提供紓困金」。［編按：女權聯盟在聲明中解釋，決定停止接受#EndSARS捐款是為了回歸其幫助婦女的宗旨。］
 
 誠如 阿迪契所說 ，不論此後事態如何發展，組織此次社運的奈及利亞青年將永傳不朽，他們是「 有勇氣做出行動、對社會不滿的世代，為了希望、為了奈及利亞的潛力而發聲， 其英勇行為使人敬佩」。
-
-> 原文出處：[奈及利亞總統蔑視青年發起的#EndSARS運動](https://zht.globalvoices.org/2020/11/24/33825/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -5416,8 +5252,6 @@ In the image: “The world says it already misses you. Come back!”.
 
 無疑地，季諾的遺風及他的教導，將永遠留在大家心中；而他的作品，也會繼續為往後的人們帶來歡笑。
 
-> 原文出處：[《瑪法達》之父與世長辭](https://zht.globalvoices.org/2020/11/02/33813/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 白俄羅斯詩人反思故鄉發生的動盪：「這是一個分裂國家中的游擊行動」
@@ -5475,8 +5309,6 @@ VM： 我的新詩集Music for the Dead and Resurrected是一本極度具有白�
 今天，我寫了一份與白俄羅斯人團結同在的聲明，送到了好幾個編輯手上。我希望能立刻出版這份聲明，這樣每個人才能拋下手上做的事，好好看看我的家鄉發生了什麼。當我點下「傳送」鍵時，這份信息從我手中傳出，但一股巨大的恐懼剎時籠罩我。我猜想我是否幻想出了我在聲明中所描述的那些事。我幻想著有人讀了它―有人邊吃午餐邊讀，然後說：「喔，她太過火了，這麼憤怒，這麼情緒化，」，而我害怕每件事都是我自己瘋狂的腦袋欺騙著我。
 
 接著我的手機響了。我親愛的朋友從明斯克透過Telegram和我連絡：「我們聽見了槍響和爆炸聲。外面世界有人看到我們嗎？」
-
-> 原文出處：[白俄羅斯詩人反思故鄉發生的動盪：「這是一個分裂國家中的游擊行動」](https://zht.globalvoices.org/2020/09/11/33730/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -5537,8 +5369,6 @@ To není moje první práce s vyprávěním příběhu prostřednictvím výšiv
 這並不是我第一次透過刺繡的媒介專注於講述一個敘事想法的作品。幾年前，我刺了一個名為Ženokol的漫畫系列。儘管我使用不同的藝術技巧，今年發生的全國覺醒單純就需要使用代表這個國家的刺繡技法。過去幾個月的事件代表了我們偉大歷史中的一部份；白俄羅斯改變了，覺醒了，而巨大的改變必須要以刺繡的符碼書寫！我計畫要以今年的總統大選為主題創作一個長篇漫畫。但是這不是一個能最快完成的技法，所以會需要一些時間。
 
 Rufina Bazlova的刺繡作品可以在 Instagram 上看見。
-
-> 原文出處：[以刺繡紀錄白俄羅斯示威的藝術家](https://zht.globalvoices.org/2020/09/04/33727/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -5628,8 +5458,6 @@ Dieguito, Oliver and I are super ready for the #MarriageEquality #MarriageEquali
 
 Dieguito、Oliver 和我都早就準備好了！ #MarriageEquality（婚姻平權） #MarriageEqualityCR（婚姻平權．哥斯大黎加） #lovewins（真愛無敵）
 
-> 原文出處：[哥斯大黎加：同婚合法，網友同慶](https://zht.globalvoices.org/2020/06/30/33510/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 在推特上講述黑人歷史的巴西作家
@@ -5698,8 +5526,6 @@ O racismo estrutural mira corpos não brancos, o cultural tem como alvo nosso im
 
 結構性的種族歧視瞄準了非白人群體，這個文化以我們的幻想為目標。它在那兒，試圖要在你能企圖踏上拳擊台之前就將你擊倒。在團體合作下，它們試著要確保笛卡兒所說的「我思，故我在」對你來說一點意義也沒有。基於透過故事形塑我們對等存在的能力，人類發明了他們自己是誰。
 
-> 原文出處：[在推特上講述黑人歷史的巴西作家](https://zht.globalvoices.org/2020/06/16/31242/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 為何香港未死
@@ -5766,8 +5592,6 @@ O racismo estrutural mira corpos não brancos, o cultural tem como alvo nosso im
 
 請各位好好照顧自己。我們之所以有希望，就是因為我們會行動。我們要穩住自己，重新振作，好好活著去準備未來的戰鬥。
 
-> 原文出處：[為何香港未死](https://zht.globalvoices.org/2020/05/31/33412/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 趕走居家隔離憂鬱 俄羅斯人瘋臉書社團重新創作名畫
@@ -5823,8 +5647,6 @@ Izoizolyatsiya臉書社團發起名畫再創作的挑戰，變成一股舉國狂
 This story is part of Global Voices’ special coverage of COVID-19 and offers a view on the pandemic from the perspective of our global community of contributors. 所有文章
 
 這篇文章屬於俄語網路回聲計畫的一部分，此計劃的目的是全球之聲為了解讀俄語網際網路所進行 所有文章 ·
-
-> 原文出處：[趕走居家隔離憂鬱 俄羅斯人瘋臉書社團重新創作名畫](https://zht.globalvoices.org/2020/05/14/33162/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -5940,8 +5762,6 @@ Con himno y tutti #SuenaUru guay #uruguay #montevideo #cacerolazo pic.twitter.co
 
 This story is part of Global Voices’ special coverage of COVID-19 and offers a view on the pandemic from the perspective of our global community of contributors. 所有文章
 
-> 原文出處：[從巴西、科索沃到菲律賓　居家隔離民眾如何透過窗口抗議](https://zht.globalvoices.org/2020/05/02/32963/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 獅子山共和國廢除長達10年的禁止懷孕女孩上學禁令
@@ -6025,8 +5845,6 @@ So many collaborators to bring this off!! Congratulations to us all. Let’s kee
 在全非洲，學生因為懷孕或是身為母親就被拒於學校大門之外…2018年11月，世界銀行因為對坦尚尼亞排除懷孕少女以及青少年母親求學現象的擔憂，扣押了坦尚尼亞政府申請的3億美金中等教育領域貸款。
 
 然而，在女權團體近3年來持續對於坦尚尼亞類似上學禁令的抗議之下，2020年4月7日，坦尚尼亞 政府決定允許懷孕女學生繼續上學 ，以此做為接受世界銀行5億美元貸款的條件。
-
-> 原文出處：[獅子山共和國廢除長達10年的禁止懷孕女孩上學禁令](https://zht.globalvoices.org/2020/04/29/33038/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -6138,8 +5956,6 @@ Hoy #8M nombramos a todas las que nos faltan, a las que hoy no pueden marchar co
 
 此處列出的幾個例子說明了墨西哥女性在面臨逆境時，如何決定利用網絡及集體力量來陳述她們的憤怒，並組織起來對抗性別暴力。
 
-> 原文出處：[數位行動、繪畫以及全國性抗議：墨西哥女性如何抗議性別暴力](https://zht.globalvoices.org/2020/04/27/32709/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 巴爾幹媒體跨域合作　共同發起反假訊息運動
@@ -6173,8 +5989,6 @@ ADN-Balkans的創始成員包含兩個全球之聲的內容夥伴，分別是來
 聯盟成員也有來自族群多元的科索沃，如科索沃事實查核組織「 Internews Kosova 」、以阿爾巴尼亞語製作新聞的「 KALLXO 」以及使用賽爾維亞語的入口網站「 Crno beli svet」 （簡稱CBS）。
 
 來自阿爾巴尼亞的權威事實查核機構「 Faktoje.al 」也是ADN-Balkans的創始成員，而ADN-Balkans也有四個來自希臘的成員：位於雅典聚焦新聞素養工作的「 JAJ.gr 」、希臘頂尖事實查核服務機構「 Thessalonian Ellinika Hoaxes 」、賽薩洛尼基亞里士多德大學（ Aristotle University of Thessaloniki）大眾傳播與新聞學院的 和平新聞研究室 （ Peace Journalism Lab）以及 南歐數位通訊實驗室 （Digital Communication Network SouthEast Europe Hub）。
-
-> 原文出處：[巴爾幹媒體跨域合作　共同發起反假訊息運動](https://zht.globalvoices.org/2020/04/23/32991/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -6242,8 +6056,6 @@ https://twitter.com/FundHuesped/status/1244732085098733568
 
 This story is part of Global Voices’ special coverage of COVID-19 and offers a view on the pandemic from the perspective of our global community of contributors. 所有文章
 
-> 原文出處：[居家隔離中的阿根廷女性 齊聚窗口抗議性暴力案件增加](https://zht.globalvoices.org/2020/04/22/32879/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 生活在邊緣的烏茲別克羅里人
@@ -6305,8 +6117,6 @@ FN：政府對於該社群所面臨的社會議題採取了什麼處理方式？
 AБ: Проблема социальной незащищенности цыган «Люли», от части в том, что о них никому ничего не известно в обществе. Где они проживают и в каком количестве? От суда следует что власти могут вести любую политику по отношению к цыганской диаспоре и это всегда будет оставаться незамеченным. Поэтому для соблюдения их конституционных прав, необходима прозрачность ситуации и максимально возможная её информативность.
 
 AB： 羅里人缺乏社會保護的主要原因相當簡單，那就是幾乎沒有人了解他們。他們住在那裡？他們有多少人？無論政府採取怎樣的政策，都不會有效的。這就是何以要保護這群人的憲法保障權益，就需要先從透明度以及更多資訊的了解做起。
-
-> 原文出處：[生活在邊緣的烏茲別克羅里人](https://zht.globalvoices.org/2020/04/22/32487/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -6404,8 +6214,6 @@ Repeal/amend laws that arbitrarily stifle speech!
 
 This story is part of Global Voices’ special coverage of COVID-19 and offers a view on the pandemic from the perspective of our global community of contributors. 所有文章
 
-> 原文出處：[反制錯誤報導武漢肺炎資訊的媒體　馬來西亞政府下令採取「強硬措施」](https://zht.globalvoices.org/2020/04/22/33009/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 防堵新冠疫情居家隔離 俄女性主義者憂家暴案激增
@@ -6476,8 +6284,6 @@ Zona Prava是數個最近 增設家暴受害者求助專線 的人權組織之�
 
 這篇文章屬於俄語網路回聲計畫的一部分，此計劃的目的是全球之聲為了解讀俄語網際網路所進行 所有文章 ·
 
-> 原文出處：[防堵新冠疫情居家隔離 俄女性主義者憂家暴案激增](https://zht.globalvoices.org/2020/04/16/32815/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 從印尼流亡者到捷克斯洛伐克流行明星：Rony Marton訪談
@@ -6529,8 +6335,6 @@ RM： 以我們1965年的經歷來看，有各種原因造成了多個後果。�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ffr.globalvoicesonline.org%2Fwp-content%2Fuploads%2F2014%2F05%2FBulli_BTE_CreditBaptisteCogitore.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoicesonline.org%2Fwp-content%2Fuploads%2F2012%2F09%2F7850623222_c24a17b2fb_z.jpg&q=75"></div>
-
-> 原文出處：[從印尼流亡者到捷克斯洛伐克流行明星：Rony Marton訪談](https://zht.globalvoices.org/2020/04/11/32354/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -6589,8 +6393,6 @@ PP： 我和我的譯者合作得相當緊密。我很享受有譯者在詮釋�
 FN：現在印度及尼泊爾的閱讀文化如何？在西方我們一直聽到獨立書店掙扎著想要生存下去的消息。在南亞情況有所不同嗎？
 
 PP： 你剛好在一個頗為特殊的時期問了我這個問題。我不久前才發現，我作品的盜版版本充斥於市面上。我想我應該還是要感到榮幸，因為這件事突顯出的底線是人們還是有在閱讀。做為一個作家我要面對上百個挑戰，我不認為處理盜版該是其中一項挑戰。過去幾天，我與我的出版社以及經銷商透過電子郵件往來，討論了他們會採取的行動。如果從文學嘉年華不斷增生的情況來看，這是一個身為印度作家會感到興奮的時代。我在我家鄉的書店Rachna Books所看到的場面讓我感到很驚喜。那間書店已經變成的一個觀光景點。想像一下書店出現在必遊景點清單上的情況！人們真的在閱讀，而書本也賣得出去。不久前我到加德滿都，我造訪了我尼泊爾語作品的出版社Nepalaya，看到《廓爾喀人的女兒》的尼泊爾語版本賣出了超過1萬本。這不是很棒嗎？他們正是書中所寫到的那一群人，說著書中角色所說的語言，而他們成了這本書的讀者。這很感人。這本書觸及到了尼泊爾最偏遠的角落。
-
-> 原文出處：[文學做為探索印度-尼泊爾混雜性的入口：作家Prajwal Parajuly訪問](https://zht.globalvoices.org/2020/04/06/32483/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -6663,5 +6465,3 @@ Social structures dictate the state of indigenous languages, and this is where d
 — UNPFII (@UN4Indigenous) December 18, 2019
 
 \#Today （今天），在 #IYIL2019 （原住民族語國際年）劃下句點之後， #UNGA （聯合國大會）通過了有關 #IndigenousPeoples （原住民）權利的一項決議 案 👉 https://bit.ly/38PJo6I ；在各項相關事務之外，聯合國也宣布了：2022─2032 年為 #IndigenousLanguages （原住民族語）國際十年。 我們還有很多事要做！ #WeAreIndigenous （我們都是原住民）
-
-> 原文出處：[從瑞典到墨西哥：原住民族的語言正在消失](https://zht.globalvoices.org/2020/04/05/33592/)｜授權：CC BY 3.0｜自動轉載整理，如有出入以原文為準

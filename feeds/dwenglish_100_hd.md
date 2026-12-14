@@ -6,8 +6,6 @@ A preliminary probe suggests the explosion was due to a methane gas buildup duri
 
 標籤：News
 
-> 原文出處：[Dozens feared trapped after deadly coal mine explosion in India](https://www.dw.com/en/dozens-feared-trapped-after-deadly-coal-mine-explosion-in-india/a-80217375?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### UK blames Russia for energy sector cyberattack, sanctions spy unit
@@ -17,8 +15,6 @@ A preliminary probe suggests the explosion was due to a methane gas buildup duri
 A cyberattack on Britain's energy sector has been traced by UK officials to a Russian unit also blamed for targeting Poland's power grid. The UK has imposed sanctions ahead of a G20 summit Putin is expected to join.
 
 標籤：News
-
-> 原文出處：[UK blames Russia for energy sector cyberattack, sanctions spy unit](https://www.dw.com/en/uk-blames-russia-for-energy-sector-cyberattack-sanctions-spy-unit/a-80215510?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -30,8 +26,6 @@ Ahead of the G20 summit, the chancellor has urged the Chinese president to use h
 
 標籤：News
 
-> 原文出處：[Germany news: Merz calls on Xi to help end Ukraine conflict](https://www.dw.com/en/germany-news-merz-calls-on-xi-to-help-end-ukraine-conflict/live-80214903?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### India news: Modi arrives in Miami for G20
@@ -41,8 +35,6 @@ Ahead of the G20 summit, the chancellor has urged the Chinese president to use h
 Narendra Modi has reached Miami to attend the G20 summit, which begins Monday. The Indian PM held meetings with leaders of Germany and the UK on the sidelines of the gathering. DW has the latest.
 
 標籤：News
-
-> 原文出處：[India news: Modi arrives in Miami for G20](https://www.dw.com/en/india-news-modi-arrives-in-miami-for-g20/live-80214839?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -54,8 +46,6 @@ Snow and blocked roads slow rescue efforts as dozens remain trapped and temperat
 
 標籤：News
 
-> 原文出處：[Deadly earthquake jolts northwest China](https://www.dw.com/en/deadly-earthquake-jolts-northwest-china/a-80214901?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Why earthlings want new rules to keep companies from cluttering space
@@ -65,8 +55,6 @@ Snow and blocked roads slow rescue efforts as dozens remain trapped and temperat
 As ever more satellites and debris clutter outer space, calls for stricter rules and regulations are growing. So what are companies and governments permitted to do in space? And what is forbidden?
 
 標籤：Science
-
-> 原文出處：[Why earthlings want new rules to keep companies from cluttering space](https://www.dw.com/en/why-earthlings-want-new-rules-to-keep-companies-from-cluttering-space/a-80195154?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -78,8 +66,6 @@ In Germany, organ donation is only possible if the patient is confirmed to have 
 
 標籤：World
 
-> 原文出處：[Organ donation: Why Germany excludes potential donors](https://www.dw.com/en/organ-donation-why-germany-excludes-potential-donors/a-80210147?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Former Canadian Prime Minister Paul Martin dies at 88
@@ -89,8 +75,6 @@ In Germany, organ donation is only possible if the patient is confirmed to have 
 Paul Martin, who was one of Canada's most important finance ministers, has died at the age of 88. Martin helped establish the Group of 20 (G20) forum in 1999.
 
 標籤：News
-
-> 原文出處：[Former Canadian Prime Minister Paul Martin dies at 88](https://www.dw.com/en/former-canadian-prime-minister-paul-martin-dies-at-88/a-80214602?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -102,8 +86,6 @@ US President Donald Trump is hosting world leaders for the G20 summit in Miami. 
 
 標籤：News
 
-> 原文出處：[G20: World leaders double down on diplomacy before summit begins](https://www.dw.com/en/g20-world-leaders-double-down-on-diplomacy-before-summit-begins/live-80214236?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Somali Airlines back in the sky after 35-year break
@@ -113,8 +95,6 @@ US President Donald Trump is hosting world leaders for the G20 summit in Miami. 
 Somalia's national carrier has returned to the skies, 35 years after stopping service due to civil war. Televised images showed three Somali Airlines planes touching down at Mogadishu's Aden Adde Airport on Sunday.
 
 標籤：News
-
-> 原文出處：[Somali Airlines back in the sky after 35-year break](https://www.dw.com/en/somali-airlines-back-in-the-sky-after-35-year-break/a-80214189?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -126,8 +106,6 @@ Israel's new government has begun reaching out to allies and neighbors in hopes 
 
 標籤：News
 
-> 原文出處：[Foreign Minister Lapid says Israel will reset international relations](https://www.dw.com/en/foreign-minister-lapid-says-israel-will-reset-international-relations/a-80213988?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Serbian prosecutors probe deadly blast at explosives factory
@@ -137,8 +115,6 @@ Israel's new government has begun reaching out to allies and neighbors in hopes 
 As Serbia begins three days of mourning for victims, criminal prosecutors are looking for causes of Saturday's disaster. Possible sabotage cannot be ruled out, according to the country's caretaker defense minister.
 
 標籤：News
-
-> 原文出處：[Serbian prosecutors probe deadly blast at explosives factory](https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -150,8 +126,6 @@ Atiku Abubakar's ADC party said there was a "calculated assassination" attempt p
 
 標籤：News
 
-> 原文出處：[Nigerian opposition leader Atiku decries alleged attack on campaign](https://www.dw.com/en/nigerian-opposition-leader-atiku-decries-alleged-attack-on-campaign/a-80213370?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Israeli PM Eisenkot to launch independent probe into October 7 attacks
@@ -161,8 +135,6 @@ Atiku Abubakar's ADC party said there was a "calculated assassination" attempt p
 New Israeli Prime Minister Gadi Eisenkot has promised to set up an independent state inquiry into the Hamas attack. His predecessor, Benjamin Netanyahu, long opposed such demands.
 
 標籤：News
-
-> 原文出處：[Israeli PM Eisenkot to launch independent probe into October 7 attacks](https://www.dw.com/en/israeli-pm-eisenkot-to-launch-independent-probe-into-october-7-attacks/a-80213057?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -174,8 +146,6 @@ India has the mineral resources but lacks China's processing capacity. New Delhi
 
 標籤：World
 
-> 原文出處：[Can India's rare earth industry challenge China's dominance?](https://www.dw.com/en/can-india-s-rare-earth-industry-challenge-china-s-dominance/a-80191198?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### As Trump welcomes Russia to G20, Zelenskyy appeals to Ukraine's allies
@@ -185,8 +155,6 @@ India has the mineral resources but lacks China's processing capacity. New Delhi
 On the eve of the G20 summit in Miami, President Volodymyr Zelenskyy has called on allies not to overlook Russia's continued attacks on Ukraine. He also urged them to remember that Russia started the war.
 
 標籤：News
-
-> 原文出處：[As Trump welcomes Russia to G20, Zelenskyy appeals to Ukraine's allies](https://www.dw.com/en/as-trump-welcomes-russia-to-g20-zelenskyy-appeals-to-ukraine-s-allies/a-80212564?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -198,8 +166,6 @@ The group of new cardinals include the archbishops of New York, Paris and London
 
 標籤：News
 
-> 原文出處：[Pope Leo XIV appoints 7 new cardinals in first papal picks](https://www.dw.com/en/pope-leo-xiv-appoints-7-new-cardinals-in-first-papal-picks/a-80212320?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### France's hard left hails Greens' backing of Melenchon for president
@@ -209,8 +175,6 @@ The group of new cardinals include the archbishops of New York, Paris and London
 The backing from France's Greens gives hard-left politician Jean-Luc Melenchon a boost in his bid to reach next year's presidential runoff. Far-right leader Marine Le Pen is currently topping the polls.
 
 標籤：News
-
-> 原文出處：[France's hard left hails Greens' backing of Melenchon for president](https://www.dw.com/en/france-s-hard-left-hails-greens-backing-of-melenchon-for-president/a-80212184?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -222,8 +186,6 @@ Trump says the US is not considering immediate military action against Cuba, as 
 
 標籤：News
 
-> 原文出處：[Trump plays down reports of possible US military action against Cuba](https://www.dw.com/en/trump-plays-down-reports-of-possible-us-military-action-against-cuba/a-80211462?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Germany news: Anti-AfD protests take place nationwide
@@ -233,8 +195,6 @@ Trump says the US is not considering immediate military action against Cuba, as 
 Mass nationwide protests have taken place in response to the Saxony-Anhalt legislature's election of a far-right state premier on Tuesday. The number of mpox infections in Germany is on the rise again.
 
 標籤：News
-
-> 原文出處：[Germany news: Anti-AfD protests take place nationwide](https://www.dw.com/en/germany-news-anti-afd-protests-take-place-nationwide/live-80206830?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -246,8 +206,6 @@ The guest list and agenda for the G20 summit in Florida are sources of concern f
 
 標籤：Germany
 
-> 原文出處：[Friedrich Merz has low expectations for Trump's G20-Summit in Miami](https://www.dw.com/en/friedrich-merz-has-low-expectations-for-trump-s-g20-summit-in-miami/a-80204695?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Eastern Europe can teach Germany to adapt in times of crisis
@@ -257,8 +215,6 @@ The guest list and agenda for the G20 summit in Florida are sources of concern f
 Germany's once-powerful economy has lost some of its competitive edge. The country should look to Poland, Bulgaria and Romania for inspiration on how to adapt and build resilience, the economist Stefan Kolev says.
 
 標籤：Germany
-
-> 原文出處：[Eastern Europe can teach Germany to adapt in times of crisis](https://www.dw.com/en/eastern-europe-can-teach-germany-to-adapt-in-times-of-crisis/a-80204280?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -270,8 +226,6 @@ Harakat Ashab al-Yamin al-Islamiya, or HAYI, has been linked to acts of arson, b
 
 標籤：World
 
-> 原文出處：[HAYI terror group, active in Europe, believed to be linked to Iran](https://www.dw.com/en/hayi-terror-group-active-in-europe-believed-to-be-linked-to-iran/a-80205339?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Ukrainian steel town in dire straits as Russia's war grinds on
@@ -281,8 +235,6 @@ Harakat Ashab al-Yamin al-Islamiya, or HAYI, has been linked to acts of arson, b
 Kryvyi Rih was once an industrial powerhouse, but key production sites are shutting down as Russia's attacks continue. What does this mean for the city's residents?
 
 標籤：World
-
-> 原文出處：[Ukrainian steel town in dire straits as Russia's war grinds on](https://www.dw.com/en/ukrainian-steel-town-in-dire-straits-as-russia-s-war-grinds-on/a-80193361?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -294,8 +246,6 @@ The deadly blasts at an explosives plant near Belgrade have shaken Serbia's defe
 
 標籤：World
 
-> 原文出處：[Serbia: Is the Balkans' arms powerhouse in trouble?](https://www.dw.com/en/serbia-is-the-balkans-arms-powerhouse-in-trouble/a-80210125?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### What LGBTQ+, migrant and disability communities fear under AfD
@@ -305,8 +255,6 @@ The deadly blasts at an explosives plant near Belgrade have shaken Serbia's defe
 Migrants and refugees have long been targets of the far-right Alternative for Germany party in Saxony-Anhalt. Now, the AfD's policies may also target children with disabilities and LGBTQ+ communities.
 
 標籤：Germany
-
-> 原文出處：[What LGBTQ+, migrant and disability communities fear under AfD](https://www.dw.com/en/what-lgbtq-migrant-and-disability-communities-fear-under-afd/a-80198115?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -318,8 +266,6 @@ The number of homeless people continues to rise in Germany’s two biggest citie
 
 標籤：Germany
 
-> 原文出處：[Homeless EU citizens in Germany face deportation push](https://www.dw.com/en/homeless-eu-citizens-in-germany-face-deportation-push/a-80204424?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Catalan separatist Puigdemont lands in Spain as power shifts in Madrid
@@ -329,8 +275,6 @@ The number of homeless people continues to rise in Germany’s two biggest citie
 Former Catalan leader Carles Puigdemont has returned to Spain after nearly a decade in exile. Hours after landing, he is already seeking to revive Catalonia's independence movement.
 
 標籤：News
-
-> 原文出處：[Catalan separatist Puigdemont lands in Spain as power shifts in Madrid](https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -342,8 +286,6 @@ Marine Le Pen, head of the right-populist National Rally party, is topping the p
 
 標籤：World
 
-> 原文出處：[Nationalist gains in Germany and Spain embolden France's Le Pen and RN](https://www.dw.com/en/nationalist-gains-in-germany-and-spain-embolden-france-s-le-pen-and-rn/a-80173387?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### FIFA Women's World Cup draw: USA face Sweden rematch
@@ -353,8 +295,6 @@ Marine Le Pen, head of the right-populist National Rally party, is topping the p
 The United States have a chance for revenge against Sweden while holders Spain will play debutants Malawi. Hosts Brazil face an intriguing tie against North Korea and Germany face a challenge against Norway.
 
 標籤：Sports
-
-> 原文出處：[FIFA Women's World Cup draw: USA face Sweden rematch](https://www.dw.com/en/fifa-women-s-world-cup-draw-usa-face-sweden-rematch/a-80205098?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -366,8 +306,6 @@ EU leaders had hoped to agree on the bloc's next budget before the end of the ye
 
 標籤：World
 
-> 原文出處：[EU's delayed budget showdown puts Ukraine support in 'limbo'](https://www.dw.com/en/eu-s-delayed-budget-showdown-puts-ukraine-support-in-limbo/a-80202489?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### New AfD state premier shakes Berlin's political establishment
@@ -377,8 +315,6 @@ EU leaders had hoped to agree on the bloc's next budget before the end of the ye
 The election of Ulrich Siegmund of the far-right AfD to head the state government in Saxony-Anhalt has put the federal government in Berlin under pressure, widening cracks in the governing coalition.
 
 標籤：Germany
-
-> 原文出處：[New AfD state premier shakes Berlin's political establishment](https://www.dw.com/en/new-afd-state-premier-shakes-berlin-s-political-establishment/a-80199242?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -390,8 +326,6 @@ A hard-fought draw in the 13th game was all it took to clinch the title for the 
 
 標籤：Sports
 
-> 原文出處：[Sindarov wins World Chess Championship](https://www.dw.com/en/sindarov-wins-world-chess-championship/a-80200124?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Nazis in video games: What they can teach us about history
@@ -401,8 +335,6 @@ A hard-fought draw in the 13th game was all it took to clinch the title for the 
 Nazis are common villains in video games. They require little explanation and give players a clear enemy. But some games take a more nuanced approach to exploring the Nazi era.
 
 標籤：Culture
-
-> 原文出處：[Nazis in video games: What they can teach us about history](https://www.dw.com/en/nazis-in-video-games-what-they-can-teach-us-about-history/a-80132979?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -414,8 +346,6 @@ Elon Musk wants a million people on Mars, and a permanent civilization there wou
 
 標籤：Science
 
-> 原文出處：[Can humans have babies on Mars? Why science isn't ready yet](https://www.dw.com/en/can-humans-have-babies-on-mars-why-science-isn-t-ready-yet/a-80169534?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Ursula von der Leyen rules out third term as EU chief
@@ -425,8 +355,6 @@ Elon Musk wants a million people on Mars, and a permanent civilization there wou
 Von der Leyen did not say what she plans to do when her current term ends in 2029, but stressed that she wanted to spend more time with family.
 
 標籤：News
-
-> 原文出處：[Ursula von der Leyen rules out third term as EU chief](https://www.dw.com/en/ursula-von-der-leyen-rules-out-third-term-as-eu-chief/a-80196001?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -438,8 +366,6 @@ Jews in Germany have reacted to the Alternative for Germany's rise to power in S
 
 標籤：Germany
 
-> 原文出處：[Jewish voices sound alarm as far-right AfD takes power in German state](https://www.dw.com/en/jewish-voices-sound-alarm-as-far-right-afd-takes-power-in-german-state/a-80191629?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Guggenheim Abu Dhabi opens after two decades in the making
@@ -449,8 +375,6 @@ Jews in Germany have reacted to the Alternative for Germany's rise to power in S
 Announced 20 years ago, the long-delayed museum designed by Frank Gehry finally opens. It is part of the Emirates' push to change its conservative image.
 
 標籤：Culture
-
-> 原文出處：[Guggenheim Abu Dhabi opens after two decades in the making](https://www.dw.com/en/guggenheim-abu-dhabi-opens-after-two-decades-in-the-making/a-80178826?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -462,8 +386,6 @@ As FIFA gears up for the draw for next year's Women's World Cup, a survey shows 
 
 標籤：Sports
 
-> 原文出處：[Women's football: Study finds 1 in 5 players unpaid for country](https://www.dw.com/en/women-s-football-study-finds-1-in-5-players-unpaid-for-country/a-80188745?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### How China's WTO membership changed global trade forever
@@ -473,8 +395,6 @@ As FIFA gears up for the draw for next year's Women's World Cup, a survey shows 
 The shockwaves from China joining the World Trade Organization are still reshaping the global economy after 25 years. Was membership a huge error by the West, or have the benefits outweighed the costs?
 
 標籤：Business
-
-> 原文出處：[How China's WTO membership changed global trade forever](https://www.dw.com/en/how-china-s-wto-membership-changed-global-trade-forever/a-80165637?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -486,8 +406,6 @@ The digital euro is intended to complement cash and be Europe's response to a gr
 
 標籤：News
 
-> 原文出處：[EU reaches key agreement on digital euro](https://www.dw.com/en/eu-reaches-key-agreement-on-digital-euro/a-80187046?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Germany news: Far-right state premier makes Berlin debut
@@ -497,8 +415,6 @@ The digital euro is intended to complement cash and be Europe's response to a gr
 State premiers, including the new far-right leader of Saxony-Anhalt, are to meet today with the chancellor. And a survey shows that many young people in Germany feel unheard by politicians.
 
 標籤：News
-
-> 原文出處：[Germany news: Far-right state premier makes Berlin debut](https://www.dw.com/en/germany-news-far-right-state-premier-makes-berlin-debut/live-80186628?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -510,8 +426,6 @@ Kaliningrad was long thought of as the most "European" part of Russia. But since
 
 標籤：World
 
-> 原文出處：[How Russia's war against Ukraine is changing life in Kaliningrad](https://www.dw.com/en/how-russia-s-war-against-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Azerbaijan opposition leader Karimli sentenced to 17 years in prison
@@ -521,8 +435,6 @@ Kaliningrad was long thought of as the most "European" part of Russia. But since
 Azerbaijani president Ilham Aliyev's political opponent Karimli has been behind bars for more than a year. Now, a court in Baku sentenced him to 17 years in prison.
 
 標籤：World
-
-> 原文出處：[Azerbaijan opposition leader Karimli sentenced to 17 years in prison](https://www.dw.com/en/azerbaijan-opposition-leader-karimli-sentenced-to-17-years-in-prison/a-80036095?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -534,8 +446,6 @@ The AfD has appointed an all-male cabinet for Saxony-Anhalt. Several of the new 
 
 標籤：Germany
 
-> 原文出處：[AfD in Saxony-Anhalt: How far-right is the new government?](https://www.dw.com/en/afd-in-saxony-anhalt-how-far-right-is-the-new-government/a-80183494?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Turkish Cypriot election result boosts federal camp ahead of UN talks
@@ -545,8 +455,6 @@ The AfD has appointed an all-male cabinet for Saxony-Anhalt. Several of the new 
 What does Sunday's election victory for the Turkish Cypriot left mean for talks at the UN in New York on Thursday that seek to resume negotiations aimed at resolving the Cyprus issue and ending the island's division?
 
 標籤：World
-
-> 原文出處：[Turkish Cypriot election result boosts federal camp ahead of UN talks](https://www.dw.com/en/turkish-cypriot-election-result-boosts-federal-camp-ahead-of-un-talks/a-80181485?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -558,8 +466,6 @@ Bayern Munich are used to breaking records but a shock Champions League defeat s
 
 標籤：Sports
 
-> 原文出處：[Bayern Munich reeling as problems pile up](https://www.dw.com/en/bayern-munich-reeling-as-problems-pile-up/a-80180411?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### G20 summit: Can it overcome growing geopolitical divisions?
@@ -569,8 +475,6 @@ Bayern Munich are used to breaking records but a shock Champions League defeat s
 As trade disputes and geopolitical tensions deepen, experts say the G20 remains vital for global economic cooperation. But can leaders deliver meaningful results?
 
 標籤：Business
-
-> 原文出處：[G20 summit: Can it overcome growing geopolitical divisions?](https://www.dw.com/en/g20-summit-can-it-overcome-growing-geopolitical-divisions/a-80174194?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -582,8 +486,6 @@ The AfD has become the first far-right party to lead a German state since WWII. 
 
 標籤：Culture
 
-> 原文出處：[Far-right AfD threatens to cut funding for 'modern-thinking' culture](https://www.dw.com/en/far-right-afd-threatens-to-cut-funding-for-modern-thinking-culture/a-78071511?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### President Steinmeier's Middle East farewell tour: A focus on diplomacy
@@ -593,8 +495,6 @@ The AfD has become the first far-right party to lead a German state since WWII. 
 As Frank-Walter Steinmeier prepares to leave office in 2027, his final trip to the Middle East can be read as a great symbol for his long career. His message was that trust-building and rule of law must be pursued.
 
 標籤：Germany
-
-> 原文出處：[President Steinmeier's Middle East farewell tour: A focus on diplomacy](https://www.dw.com/en/president-steinmeier-s-middle-east-farewell-tour-a-focus-on-diplomacy/a-80172365?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -606,8 +506,6 @@ Reports of a complete breakdown in the Russia-North Korea relationship may be ov
 
 標籤：World
 
-> 原文出處：[Are Russia and North Korea no longer partners?](https://www.dw.com/en/are-russia-and-north-korea-no-longer-partners/a-80170149?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### AfD in charge: What will change in Saxony-Anhalt?
@@ -617,8 +515,6 @@ Reports of a complete breakdown in the Russia-North Korea relationship may be ov
 The small eastern state of Saxony-Anhalt is now making history as the AfD takes over the government. Here's what the far-right party has in store.
 
 標籤：Germany
-
-> 原文出處：[AfD in charge: What will change in Saxony-Anhalt?](https://www.dw.com/en/afd-in-charge-what-will-change-in-saxony-anhalt/a-80164897?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -630,8 +526,6 @@ Amid complex restitution debates, Berlin's Humboldt Forum launches reflections o
 
 標籤：Culture
 
-> 原文出處：[Who owns what? Humboldt Forum explores responsibility issues](https://www.dw.com/en/who-owns-what-humboldt-forum-explores-responsibility-issues/a-80158150?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Serbia: Muted presidential race after a political earthquake
@@ -641,8 +535,6 @@ Amid complex restitution debates, Berlin's Humboldt Forum launches reflections o
 Just weeks after the sweeping change brought by the Student List's victory in the parliamentary election, Serbia is preparing to choose a new president — with none of the euphoria that accompanied the October poll.
 
 標籤：World
-
-> 原文出處：[Serbia: Muted presidential race after a political earthquake](https://www.dw.com/en/serbia-muted-presidential-race-after-a-political-earthquake/a-80167991?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -654,8 +546,6 @@ Steeplechaser Frehiwot Gesese has died at the age of 20 with her husband a suspe
 
 標籤：Sports
 
-> 原文出處：[Ethiopian athlete, 20, dies with husband named as suspect](https://www.dw.com/en/ethiopian-athlete-20-dies-with-husband-named-as-suspect/a-80166772?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Germany's AfD becomes first far-right party to lead a state since WWII
@@ -665,8 +555,6 @@ Steeplechaser Frehiwot Gesese has died at the age of 20 with her husband a suspe
 In the second round of voting, Ulrich Siegmund became Germany's first far-right state premier since the Nazis were defeated in 1945. Follow DW.
 
 標籤：News
-
-> 原文出處：[Germany's AfD becomes first far-right party to lead a state since WWII](https://www.dw.com/en/germany-s-afd-becomes-first-far-right-party-to-lead-a-state-since-wwii/live-80147209?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -678,8 +566,6 @@ Ulrich Siegmund has become the first Alternative for Germany (AfD) politician to
 
 標籤：Germany
 
-> 原文出處：[Who is Ulrich Siegmund, Germany's first AfD premier?](https://www.dw.com/en/who-is-ulrich-siegmund-germany-s-first-afd-premier/a-80164823?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Soaring prices: Can central banks bring inflation under control?
@@ -689,8 +575,6 @@ Ulrich Siegmund has become the first Alternative for Germany (AfD) politician to
 Inflation in the eurozone and the United States has remained high, forcing the European Central Bank and the Federal Reserve to balance efforts to bring it back to target without slowing economic growth.
 
 標籤：Business
-
-> 原文出處：[Soaring prices: Can central banks bring inflation under control?](https://www.dw.com/en/soaring-prices-can-central-banks-bring-inflation-under-control/a-80154260?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -702,8 +586,6 @@ Zelenskyy and Finnish PM Petteri Orpo hosted a civil defense summit in Helsinki 
 
 標籤：News
 
-> 原文出處：[Ukraine updates: Zelenskyy, Finnish PM host civil defense summit](https://www.dw.com/en/ukraine-updates-zelenskyy-finnish-pm-host-civil-defense-summit/live-80164143?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### UK youth social media ban set to start in May
@@ -713,8 +595,6 @@ Zelenskyy and Finnish PM Petteri Orpo hosted a civil defense summit in Helsinki 
 Under 16-year-olds in the UK will be banned from using several social media platforms, the government says. The move comes as many countries across the world have already enforced or are mulling similar bans.
 
 標籤：News
-
-> 原文出處：[UK youth social media ban set to start in May](https://www.dw.com/en/uk-youth-social-media-ban-set-to-start-in-may/a-80164039?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -726,8 +606,6 @@ AI systems are now producing proposed proofs for some of mathematics' hardest pr
 
 標籤：Science
 
-> 原文出處：[Why Fields Medal winner Peter Scholze refuses to use AI](https://www.dw.com/en/why-fields-medal-winner-peter-scholze-refuses-to-use-ai/a-80061029?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Why music is good for the brain
@@ -737,8 +615,6 @@ AI systems are now producing proposed proofs for some of mathematics' hardest pr
 The "Notes and Neurons" concert series explores how music can support brain health, emotional connection and even prevent disease. Researchers hope to gain new insights with the help of audiences.
 
 標籤：Culture
-
-> 原文出處：[Why music is good for the brain](https://www.dw.com/en/why-music-is-good-for-the-brain/a-80156185?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -750,8 +626,6 @@ In Afghanistan, Roya Karimi escaped a forced marriage. In Norway, she's built a 
 
 標籤：Sports
 
-> 原文出處：[Roya Karimi: From child bride to top bodybuilder](https://www.dw.com/en/roya-karimi-from-child-bride-to-top-bodybuilder/a-80159770?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Far-right AfD takes aim at how Germany remembers the Holocaust
@@ -761,8 +635,6 @@ In Afghanistan, Roya Karimi escaped a forced marriage. In Norway, she's built a 
 Germany has long sought to remember Nazi-era crimes to avert future atrocities. But as the far-right Alternative for Germany (AfD) gains clout, historians, survivors and minority groups warn the past is being questioned.
 
 標籤：Germany
-
-> 原文出處：[Far-right AfD takes aim at how Germany remembers the Holocaust](https://www.dw.com/en/far-right-afd-takes-aim-at-how-germany-remembers-the-holocaust/a-80159376?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -774,8 +646,6 @@ A German-Iranian man has been convicted of abusing children and young people onl
 
 標籤：News
 
-> 原文出處：[Germany: 'White Tiger' online abuser gets over 9 years in jail](https://www.dw.com/en/germany-white-tiger-online-abuser-gets-over-9-years-in-jail/a-80157407?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Germany news: Merz ally warns against backing far right in state vote
@@ -785,8 +655,6 @@ A German-Iranian man has been convicted of abusing children and young people onl
 A top conservative says members of his CDU who vote for a far-right candidate in Saxony-Anhalt will be expelled. A court has handed down a verdict in the trial of a man accused of sadistic online crimes.
 
 標籤：News
-
-> 原文出處：[Germany news: Merz ally warns against backing far right in state vote](https://www.dw.com/en/germany-news-merz-ally-warns-against-backing-far-right-in-state-vote/live-80154485?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -798,8 +666,6 @@ Cramps, bleeding, even miscarriages: That is what respondents to a French survey
 
 標籤：World
 
-> 原文出處：[Some scientists have linked tear gas to reproduction issues](https://www.dw.com/en/some-scientists-have-linked-tear-gas-to-reproduction-issues/a-80151025?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### German car industry lags in international comparison
@@ -809,8 +675,6 @@ Cramps, bleeding, even miscarriages: That is what respondents to a French survey
 Key German carmakers turned in losses in the third quarter, while international rivals have posted revenue rises, an analysis shows. The industry is facing a multitude of challenges, particularly from China.
 
 標籤：News
-
-> 原文出處：[German car industry lags in international comparison](https://www.dw.com/en/german-car-industry-lags-in-international-comparison/a-80152383?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -822,8 +686,6 @@ People around the world are having less sex and fewer children. Researchers beli
 
 標籤：Science
 
-> 原文出處：[Less sex, fewer children: How technology is changing our sexuality](https://www.dw.com/en/less-sex-fewer-children-how-technology-is-changing-our-sexuality/a-80123709?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Germany is desperately seeking its fighter jet of the future
@@ -833,8 +695,6 @@ People around the world are having less sex and fewer children. Researchers beli
 Germany's military needs a new fighter jet. Since plans to develop one with France collapsed earlier this year, Germany has been looking for an alternative. But time is short and the price is high.
 
 標籤：Germany
-
-> 原文出處：[Germany is desperately seeking its fighter jet of the future](https://www.dw.com/en/germany-is-desperately-seeking-its-fighter-jet-of-the-future/a-80150799?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -846,8 +706,6 @@ Armenia’s draft equality law includes sexual orientation for the first time. W
 
 標籤：World
 
-> 原文出處：[Armenia's draft equality law leaves queer citizens skeptical](https://www.dw.com/en/armenia-s-draft-equality-law-leaves-queer-citizens-skeptical/a-80135231?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 'Act now' on AI weapons threat, warns UK spy chief
@@ -857,8 +715,6 @@ Armenia’s draft equality law includes sexual orientation for the first time. W
 The head of MI6, Blaise Metreweli, told a security forum in Qatar that the world should expect a "period of broad, complex cyber disruption ahead."
 
 標籤：News
-
-> 原文出處：['Act now' on AI weapons threat, warns UK spy chief](https://www.dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -870,8 +726,6 @@ As millions of youths struggle to find a foothold in work and education prospect
 
 標籤：Business
 
-> 原文出處：[AI and economic stagnation reshape employment prospects for youths](https://www.dw.com/en/ai-and-economic-stagnation-reshape-employment-prospects-for-youths/a-80117686?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### The far-right AfD has a pathway to power in Saxony-Anhalt
@@ -881,8 +735,6 @@ As millions of youths struggle to find a foothold in work and education prospect
 Ulrich Siegmund, of the far-right Alternative for Germany party, is hoping to be elected head of government in the small state of Saxony-Anhalt on Tuesday. But Siegmund doesn't have all the necessary votes — yet.
 
 標籤：Germany
-
-> 原文出處：[The far-right AfD has a pathway to power in Saxony-Anhalt](https://www.dw.com/en/the-far-right-afd-has-a-pathway-to-power-in-saxony-anhalt/a-80145120?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -894,8 +746,6 @@ Frank-Walter Steinmeier has renewed his call for a two-state solution during a v
 
 標籤：News
 
-> 原文出處：[Germany news: Steinmeier urges Israel to pursue two-state solution](https://www.dw.com/en/germany-news-steinmeier-urges-israel-to-pursue-two-state-solution/live-80147897?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Russia: What really happened at the nuclear research center blast?
@@ -905,8 +755,6 @@ Frank-Walter Steinmeier has renewed his call for a two-state solution during a v
 Russian authorities have given the all-clear after 5 were killed in a fire and explosion at a Russian nuclear research facility. Experts say it is not comparable to the Chernobyl nuclear disaster, but questions remain.
 
 標籤：World
-
-> 原文出處：[Russia: What really happened at the nuclear research center blast?](https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -918,8 +766,6 @@ The World Economic Forum has announced Christine Lagarde as its choice to head t
 
 標籤：News
 
-> 原文出處：[Christine Lagarde elected to head WEF in Davos, as ECB stint wraps up](https://www.dw.com/en/christine-lagarde-elected-to-head-wef-in-davos-as-ecb-stint-wraps-up/a-80146521?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Chess reinvents itself — but at what cost?
@@ -929,8 +775,6 @@ The World Economic Forum has announced Christine Lagarde as its choice to head t
 The 2026 World Chess Championship is held in a Geneva library — but chess has bigger ambitions. With half a million peak viewers and faster formats ahead, FIDE is racing to make the ancient game click online.
 
 標籤：Sports
-
-> 原文出處：[Chess reinvents itself — but at what cost?](https://www.dw.com/en/chess-reinvents-itself-but-at-what-cost/a-80141613?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -942,8 +786,6 @@ Walt Disney was born 125 years ago and died 65 years later. An urban legend clai
 
 標籤：Culture
 
-> 原文出處：[Frozen dreams: Walt Disney myths and the science of cryonics](https://www.dw.com/en/frozen-dreams-walt-disney-myths-and-the-science-of-cryonics/a-80121374?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Germany's energy transition boosted by first electricity highway
@@ -953,8 +795,6 @@ Walt Disney was born 125 years ago and died 65 years later. An urban legend clai
 To reach its renewable energy goals, Germany needs to transfer green electricity from the windy north to the industrial south. The country's first electricity highway aims to energize that energy transition.
 
 標籤：Environment
-
-> 原文出處：[Germany's energy transition boosted by first electricity highway](https://www.dw.com/en/germany-s-energy-transition-boosted-by-first-electricity-highway/a-80138835?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -966,8 +806,6 @@ The World Economic Forum says employers expect 217 million jobs to be created an
 
 標籤：Business
 
-> 原文出處：[AI to create and destroy millions of jobs by 2032, says WEF](https://www.dw.com/en/ai-to-create-and-destroy-millions-of-jobs-by-2032-says-wef/a-80133077?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### African leaders push to end reliance on outside money
@@ -977,8 +815,6 @@ The World Economic Forum says employers expect 217 million jobs to be created an
 Ghanaian President John Mahama signed a number of memoranda of understanding to move toward a financially healthier Africa that's less reliant on foreign capital.
 
 標籤：News
-
-> 原文出處：[African leaders push to end reliance on outside money](https://www.dw.com/en/african-leaders-push-to-end-reliance-on-outside-money/a-80132106?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -990,8 +826,6 @@ A century after the death of the "Father of Impressionism," Monet's work still h
 
 標籤：Culture
 
-> 原文出處：[How Monet invites us to slow down and enjoy the moment](https://www.dw.com/en/how-monet-invites-us-to-slow-down-and-enjoy-the-moment/a-80051011?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Bitcoin, crypto shares tumble after AI giants' encryption warning
@@ -1001,8 +835,6 @@ A century after the death of the "Father of Impressionism," Monet's work still h
 Investors rushed to offload cryptocurrency holdings as trading ramped up on Thursday. This followed warnings from US security agencies and tech giants about the encryption standards that underpin cryptocurrencies.
 
 標籤：News
-
-> 原文出處：[Bitcoin, crypto shares tumble after AI giants' encryption warning](https://www.dw.com/en/bitcoin-crypto-shares-tumble-after-ai-giants-encryption-warning/a-80129587?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1014,8 +846,6 @@ A leading interpreter of the German-Jewish experience, Zimmermann was also a voc
 
 標籤：Culture
 
-> 原文出處：[Israeli historian and Netanyahu critic Moshe Zimmermann dies at 82](https://www.dw.com/en/israeli-historian-and-netanyahu-critic-moshe-zimmermann-dies-at-82/a-80127944?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Gündogan, Götze and Özil lead push for player voice at FIFA
@@ -1025,8 +855,6 @@ A leading interpreter of the German-Jewish experience, Zimmermann was also a voc
 A group of current and former players including Ilkay Gündogan, Mario Götze and Mesut Özil are calling for a permanent Players' Council with a real vote inside FIFA — just months before the FIFA presidential election.
 
 標籤：Sports
-
-> 原文出處：[Gündogan, Götze and Özil lead push for player voice at FIFA](https://www.dw.com/en/g%C3%BCndogan-g%C3%B6tze-and-%C3%B6zil-lead-push-for-player-voice-at-fifa/a-80127172?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1038,8 +866,6 @@ Viewers around the world are watching six Finnish puppies grow up live, around t
 
 標籤：Science
 
-> 原文出處：[Stressed? Depressed? Watching a puppy live stream could help](https://www.dw.com/en/stressed-depressed-watching-a-puppy-live-stream-could-help/a-80120376?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Can a SpaceX-Tesla merger help Elon Musk achieve the impossible?
@@ -1049,8 +875,6 @@ Viewers around the world are watching six Finnish puppies grow up live, around t
 A plan to merge SpaceX and Tesla is reportedly moving toward a potential year-end deadline. Any deal is set to face fierce shareholder opposition and regulatory hurdles — and not just in the US.
 
 標籤：Business
-
-> 原文出處：[Can a SpaceX-Tesla merger help Elon Musk achieve the impossible?](https://www.dw.com/en/can-a-spacex-tesla-merger-help-elon-musk-achieve-the-impossible/a-79937088?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1062,8 +886,6 @@ Six months before the tournament in Brazil, the German women's football authorit
 
 標籤：Sports
 
-> 原文出處：[Women's Bundesliga struggles ahead of World Cup](https://www.dw.com/en/women-s-bundesliga-struggles-ahead-of-world-cup/a-80114234?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Russia threatens Munich Olympic bid over hockey ban
@@ -1073,8 +895,6 @@ Six months before the tournament in Brazil, the German women's football authorit
 Russia's sports minister has warned that Munich's Olympic bid could be annulled if Russia is excluded from next year's Ice Hockey World Championship in Germany. The IOC has declined to back the claim.
 
 標籤：Sports
-
-> 原文出處：[Russia threatens Munich Olympic bid over hockey ban](https://www.dw.com/en/russia-threatens-munich-olympic-bid-over-hockey-ban/a-80119550?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1086,8 +906,6 @@ US automaker Ford built cars in Cologne for nearly 100 years. By June 2028, that
 
 標籤：Business
 
-> 原文出處：[Ford's long history of car production in Germany comes to an end](https://www.dw.com/en/ford-s-long-history-of-car-production-in-germany-comes-to-an-end/a-80118866?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### What is looksmaxxing? Risks, bonesmashing and warning signs
@@ -1097,8 +915,6 @@ US automaker Ford built cars in Cologne for nearly 100 years. By June 2028, that
 Looksmaxxing starts with skin care and the gym. For some young men, it ends with starvation, steroids and hitting their own faces. A researcher explains why they do it — and when it turns dangerous.
 
 標籤：Science
-
-> 原文出處：[What is looksmaxxing? Risks, bonesmashing and warning signs](https://www.dw.com/en/what-is-looksmaxxing-risks-bonesmashing-and-warning-signs/a-80059034?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1110,8 +926,6 @@ It's only a pilot project, but Germany's plan to send asylum-seekers to deportat
 
 標籤：Germany
 
-> 原文出處：[Germany's plans for Rwanda deportations face criticism](https://www.dw.com/en/germany-s-plans-for-rwanda-deportations-face-criticism/a-80117312?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### A lesson for Netflix: Why ancient statues have small penises
@@ -1121,8 +935,6 @@ It's only a pilot project, but Germany's plan to send asylum-seekers to deportat
 Netflix has been slapped with a huge fine for a joke about the short penis of Michelangelo's David. If the film producers had lived in ancient times, their judgment of the penis's length would likely have been different.
 
 標籤：Culture
-
-> 原文出處：[A lesson for Netflix: Why ancient statues have small penises](https://www.dw.com/en/a-lesson-for-netflix-why-ancient-statues-have-small-penises/a-65151780?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1134,8 +946,6 @@ The NBA is pushing a €10-billion plan to aid development of a European league 
 
 標籤：Sports
 
-> 原文出處：[NBA's €10-billion European bet — will it pay off?](https://www.dw.com/en/nba-s-%E2%82%AC10-billion-european-bet-will-it-pay-off/a-80095886?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Warren Buffett: Oracle of Omaha dies
@@ -1145,8 +955,6 @@ The NBA is pushing a €10-billion plan to aid development of a European league 
 US business magnate Warren Buffett was one of the world's most successful investors. His fans loved him for his inspiring quotes and fondly called him the "Oracle of Omaha." Buffett died at the age of 96.
 
 標籤：Business
-
-> 原文出處：[Warren Buffett: Oracle of Omaha dies](https://www.dw.com/en/warren-buffett-oracle-of-omaha-dies/a-80112770?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1158,8 +966,6 @@ Michael Caine, the British actor who rose to fame in Alfie and The Italian Job, 
 
 標籤：News
 
-> 原文出處：[Oscar winner Michael Caine dies aged 93](https://www.dw.com/en/oscar-winner-michael-caine-dies-aged-93/a-80110632?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 'Slopaganda' is named the Oxford Word of the Year, reflecting AI disinformation fears and awareness
@@ -1169,8 +975,6 @@ Michael Caine, the British actor who rose to fame in Alfie and The Italian Job, 
 "Slopaganda," in its modern usage, marries the ideas of AI "slop" content and propaganda. Oxford University Press said the award didn't just reflect concerns about slopaganda, but also growing public awareness of it.
 
 標籤：News
-
-> 原文出處：['Slopaganda' is named the Oxford Word of the Year, reflecting AI disinformation fears and awareness](https://www.dw.com/en/slopaganda-is-named-the-oxford-word-of-the-year-reflecting-ai-disinformation-fears-and-awareness/a-80106529?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1182,8 +986,6 @@ Despite the Trump administration's efforts to wind back solar and wind energy, a
 
 標籤：Environment
 
-> 原文出處：[US green energy booms, defying Trump rollbacks](https://www.dw.com/en/us-green-energy-booms-defying-trump-rollbacks/a-79998622?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Chess: World championship challenger Sindarov wins back-to-back games, takes pole position versus Gukesh
@@ -1193,5 +995,3 @@ Despite the Trump administration's efforts to wind back solar and wind energy, a
 Uzbekistan's Javokhir Sindarov has struck a pair of hammer blows on consecutive days in his bid to win chess' top title. Back-to-back wins against defending champ Gukesh Dommaraju could prove an insurmountable advantage.
 
 標籤：News
-
-> 原文出處：[Chess: World championship challenger Sindarov wins back-to-back games, takes pole position versus Gukesh](https://www.dw.com/en/chess-world-championship-challenger-sindarov-wins-back-to-back-games-takes-pole-position-versus-gukesh/a-80100989?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準

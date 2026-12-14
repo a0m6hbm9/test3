@@ -4,7 +4,7 @@
 
 近日，太原省委副书记、省人委会省长阮世孟就评估2026年经济社会发展目标、指标的实施结果，预计2027年的指标主持了会议。出席此会议的有省人委会各位副省长，以及省各行、各部门机关的领导人，等。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-12-01%2Fa1ba1624-1947-4124-ad24-af4a1b07a0aa_ctt.jpg&q=75" alt="太原省委副书记、省人委会省长阮世孟主持了会议。"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-12-01/a1ba1624-1947-4124-ad24-af4a1b07a0aa_ctt.jpg?w=1200&ssl=1&quality=75" alt="太原省委副书记、省人委会省长阮世孟主持了会议。"></div>
 
 太原省委副书记、省人委会省长阮世孟主持了会议。
 
@@ -18,8 +18,6 @@
 
 標籤：发展路程、招商引资、经济增长、财政预算收入
 
-> 原文出處：[坚决完成2026年经济社会发展目标](https://cn.baothainguyen.vn/%E5%9D%9A%E5%86%B3%E5%AE%8C%E6%88%902026%E5%B9%B4%E7%BB%8F%E6%B5%8E%E7%A4%BE%E4%BC%9A%E5%8F%91%E5%B1%95%E7%9B%AE%E6%A0%87)｜授權：版權屬太原廣播電視報（太原省）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 提高加工制造企业的技术能力
@@ -28,7 +26,7 @@
 
 属于科技工艺部的创新局近日与太原科技厅、所属太原大学的工业技术大学配合举行了关于提高北部地区的加工制造业企业的科技和创新水平和能力的研讨会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-12-01%2Fb3fd76eb-02cd-4c92-bebe-7793c6405553_hoi-thao.jpg&q=75" alt="加工制造业企业的科技和创新水平和能力的研讨会。"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-12-01/b3fd76eb-02cd-4c92-bebe-7793c6405553_hoi-thao.jpg?w=1200&ssl=1&quality=75" alt="加工制造业企业的科技和创新水平和能力的研讨会。"></div>
 
 加工制造业企业的科技和创新水平和能力的研讨会。
 
@@ -40,8 +38,6 @@
 
 標籤：加工制造企业、科技、创新水平、核心技术
 
-> 原文出處：[提高加工制造企业的技术能力](https://cn.baothainguyen.vn/%E6%8F%90%E9%AB%98%E5%8A%A0%E5%B7%A5%E5%88%B6%E9%80%A0%E4%BC%81%E4%B8%9A%E7%9A%84%E6%8A%80%E6%9C%AF%E8%83%BD%E5%8A%9B)｜授權：版權屬太原廣播電視報（太原省）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 贸易联结，提升农产品
@@ -50,7 +46,7 @@
 
 太原省工商厅近日举行了2026年太原农产品、“一乡一品”OCOP产品、手工业村与旅游相结合的节日的开幕式。省委副书记、省祖国阵线主席丁光宣出席了此开幕式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-12-01%2Fc091b1b8-cb23-4c88-bf66-feb5c4b4308e_hoi-cho.jpg&q=75" alt="2026年太原农产品、“一乡一品”OCOP产品、手工业村与旅游相结合的节日的开幕式。"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-12-01/c091b1b8-cb23-4c88-bf66-feb5c4b4308e_hoi-cho.jpg?w=1200&ssl=1&quality=75" alt="2026年太原农产品、“一乡一品”OCOP产品、手工业村与旅游相结合的节日的开幕式。"></div>
 
 2026年太原农产品、“一乡一品”OCOP产品、手工业村与旅游相结合的节日的开幕式。
 
@@ -60,8 +56,6 @@
 
 標籤：太原农产品、OCOP产品、手工业村、销售市场
 
-> 原文出處：[贸易联结，提升农产品](https://cn.baothainguyen.vn/%E8%B4%B8%E6%98%93%E8%81%94%E7%BB%93-%E6%8F%90%E5%8D%87%E5%86%9C%E4%BA%A7%E5%93%81)｜授權：版權屬太原廣播電視報（太原省）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 省委书记检查各项目的展开进度
@@ -70,15 +64,13 @@
 
 11月4日，党中央执委会委员、省委书记郑春长对嘉摆桥新建项目、以及从高岸桥到塔况坝段的右桥堤坝项目的展开进度进行检查。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-11-06%2Fd62b2266-1d87-49ce-92c2-6cbee55ce193_bt.jpg&q=75" alt="省委书记检查各项目的展开进度。"></div><p align="center"><em>省委书记检查各项目的展开进度。</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-11-06/d62b2266-1d87-49ce-92c2-6cbee55ce193_bt.jpg?w=1200&ssl=1&quality=75" alt="省委书记检查各项目的展开进度。"></div><p align="center"><em>省委书记检查各项目的展开进度。</em></p>
 
 嘉摆桥新建项目的总投资金额为 804 0 多 亿越盾。目前，该项目正在加快施工进度。就在玲山坊的征地拆迁工作已达 99.24% ，在潘廷逢坊的已达 98.42% 。 经实地 检查，省委书记建议各行、各有关部门、地方和投资业主集中实施完成征地拆迁工作，利用有利天气加快施工，力争于 2026 年 12 月 22 日进行技术通车。对于路过范廷逢、玲山、嘉床和关朝等四个坊的从高岸桥到塔况坝段的右桥堤坝项目，目前各职能单位正在对受该项目影响的民户开展统计、清点工作。
 
 经检查，省委书记要求各行、各部门和地方尽快完成征地拆迁补偿、为居民安置再定居等工作，以将土地移交给项目。对于那些已经有了土地平面的位置，投资业主和承包商必须立即进行施工；施工工作必须与确保景观、都市空间的要求相结合，尤其是在 武元甲 广场区域。省委书记强调，这些工程对防洪、保护居民区和都市基础设施的安全具有重要的意义，为完善交通系统、美化都市面貌做出贡献。因此，各级、各行、各有关部门和地方要提高责任精神， 以确保进度、质量和投资效果决心展开各项目。
 
 標籤：嘉摆桥、技术通车、再定居、交通系统
-
-> 原文出處：[省委书记检查各项目的展开进度](https://cn.baothainguyen.vn/%E7%9C%81%E5%A7%94%E4%B9%A6%E8%AE%B0%E6%A3%80%E6%9F%A5%E5%90%84%E9%A1%B9%E7%9B%AE%E7%9A%84%E5%B1%95%E5%BC%80%E8%BF%9B%E5%BA%A6)｜授權：版權屬太原廣播電視報（太原省）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -88,7 +80,7 @@
 
 11月1日，太原省委副书记、省人委会省长阮世孟赴访了罗平乡的茶原料区、茶叶生产基地和生态旅游模型。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-11-03%2F8c02a1df-5f07-49b6-b0dd-77922ba26e18_ctt.jpg&q=75" alt="省长参观了石桥茶园、玉芽茶合作社的原料区、以及茶叶生产和展示区。"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-11-03/8c02a1df-5f07-49b6-b0dd-77922ba26e18_ctt.jpg?w=1200&ssl=1&quality=75" alt="省长参观了石桥茶园、玉芽茶合作社的原料区、以及茶叶生产和展示区。"></div>
 
 省长参观了石桥茶园、玉芽茶合作社的原料区、以及茶叶生产和展示区。
 
@@ -100,8 +92,6 @@
 
 標籤：茶原料区、生态旅游、太原茶品牌、旅游区
 
-> 原文出處：[发挥罗平茶区的价值、拓展旅游潜能](https://cn.baothainguyen.vn/%E5%8F%91%E6%8C%A5%E7%BD%97%E5%B9%B3%E8%8C%B6%E5%8C%BA%E7%9A%84%E4%BB%B7%E5%80%BC-%E6%8B%93%E5%B1%95%E6%97%85%E6%B8%B8%E6%BD%9C%E8%83%BD)｜授權：版權屬太原廣播電視報（太原省）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 确保完成2026年的各项任务, 目标
@@ -110,7 +100,7 @@
 
 为评估2026年前9个月的任务实施结果，近日，太原省委副书记、省人民议会主席裴文良已与普安、万春、忠诚、福顺四个坊和成功乡等地进行了工作会谈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-10-24%2F2d993e49-d609-495d-8950-877e7cafc1eb_bvl.jpg&q=75" alt="太原省委副书记、省人民议会主席裴文良已与普安、万春、忠诚、福顺四个坊和成功乡进行了作会谈。"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-10-24/2d993e49-d609-495d-8950-877e7cafc1eb_bvl.jpg?w=1200&ssl=1&quality=75" alt="太原省委副书记、省人民议会主席裴文良已与普安、万春、忠诚、福顺四个坊和成功乡进行了作会谈。"></div>
 
 太原省委副书记、省人民议会主席裴文良已与普安、万春、忠诚、福顺四个坊和成功乡进行了作会谈。
 
@@ -120,8 +110,6 @@
 
 標籤：财政预算收入、经济发展、拆迁补偿、再定居区
 
-> 原文出處：[确保完成2026年的各项任务, 目标](https://cn.baothainguyen.vn/%E7%A1%AE%E4%BF%9D%E5%AE%8C%E6%88%902026%E5%B9%B4%E7%9A%84%E5%90%84%E9%A1%B9%E4%BB%BB%E5%8A%A1-%E7%9B%AE%E6%A0%87)｜授權：版權屬太原廣播電視報（太原省）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 太原坚决加快公共投资资金的拨付
@@ -130,7 +118,7 @@
 
 太原省委副书记、省人委会省长阮世孟近日就督促2026年公共投资资金拨付、以及国家目标计划的实施进度主持了会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-10-22%2F70642bdf-813f-4316-bed4-39850c2ad38c_ct.jpg&q=75" alt="太原省委副书记、省人委会省长阮世孟主持会议。"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-10-22/70642bdf-813f-4316-bed4-39850c2ad38c_ct.jpg?w=1200&ssl=1&quality=75" alt="太原省委副书记、省人委会省长阮世孟主持会议。"></div>
 
 太原省委副书记、省人委会省长阮世孟主持会议。
 
@@ -140,8 +128,6 @@
 
 標籤：公共投资资金、国家目标计划、投资档案、资金来源
 
-> 原文出處：[太原坚决加快公共投资资金的拨付](https://cn.baothainguyen.vn/%E5%A4%AA%E5%8E%9F%E5%9D%9A%E5%86%B3%E5%8A%A0%E5%BF%AB%E5%85%AC%E5%85%B1%E6%8A%95%E8%B5%84%E8%B5%84%E9%87%91%E7%9A%84%E6%8B%A8%E4%BB%98)｜授權：版權屬太原廣播電視報（太原省）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 加快新农村建设与减贫的进度
@@ -150,7 +136,7 @@
 
 省人委会近日举行了关于督促新农村建设和减贫进度的会议。省人委会副省长、省国家目标计划指导委员会副会长杨文亮主持了此会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-10-29%2Fdf8f7ce2-8808-40c2-b091-a2c0a644459a_giam-ngheo.jpg&q=75" alt="省人委会副省长、省国家目标计划指导委员会副会长杨文亮主持会议。"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-10-29/df8f7ce2-8808-40c2-b091-a2c0a644459a_giam-ngheo.jpg?w=1200&ssl=1&quality=75" alt="省人委会副省长、省国家目标计划指导委员会副会长杨文亮主持会议。"></div>
 
 省人委会副省长、省国家目标计划指导委员会副会长杨文亮主持会议。
 
@@ -164,8 +150,6 @@
 
 標籤：农村建设、国家目标计划、多维贫困标准、新农村标准
 
-> 原文出處：[加快新农村建设与减贫的进度](https://cn.baothainguyen.vn/%E5%8A%A0%E5%BF%AB%E6%96%B0%E5%86%9C%E6%9D%91%E5%BB%BA%E8%AE%BE%E4%B8%8E%E5%87%8F%E8%B4%AB%E7%9A%84%E8%BF%9B%E5%BA%A6)｜授權：版權屬太原廣播電視報（太原省）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 尽快完成国际茶节的准备工作
@@ -174,7 +158,7 @@
 
 近日，省委常委会委员、省人委会副省长、太原国际茶节组委会会长阮氏鸾就审查、评估2026年太原国际茶节的准备工作的进度情况主持了会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-10-24%2F8814756a-1485-4fdc-8e3c-e5c6f9ddd418_loan.jpg&q=75" alt="省委常委会委员、省人委会副省长、太原国际茶节组委会会长阮氏鸾主持了会议。"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-10-24/8814756a-1485-4fdc-8e3c-e5c6f9ddd418_loan.jpg?w=1200&ssl=1&quality=75" alt="省委常委会委员、省人委会副省长、太原国际茶节组委会会长阮氏鸾主持了会议。"></div>
 
 省委常委会委员、省人委会副省长、太原国际茶节组委会会长阮氏鸾主持了会议。
 
@@ -184,8 +168,6 @@
 
 標籤：太原国际茶节、烟花燃放、现场直播、宣传工作
 
-> 原文出處：[尽快完成国际茶节的准备工作](https://cn.baothainguyen.vn/%E5%B0%BD%E5%BF%AB%E5%AE%8C%E6%88%90%E5%9B%BD%E9%99%85%E8%8C%B6%E8%8A%82%E7%9A%84%E5%87%86%E5%A4%87%E5%B7%A5%E4%BD%9C)｜授權：版權屬太原廣播電視報（太原省）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 集中为茶节做好准备工作
@@ -194,15 +176,13 @@
 
 近日，省委常委会委员、省人委会副省长阮氏鸾就检查、评估2026年太原国际茶节的组办任务的实施进度主持了会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-10-09%2F08848951-fb03-4b57-ae99-aca22e881552_pct.jpg&q=75" alt="集中实施好茶节的准备工作。"></div><p align="center"><em>集中实施好茶节的准备工作。</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-10-09/08848951-fb03-4b57-ae99-aca22e881552_pct.jpg?w=1200&ssl=1&quality=75" alt="集中实施好茶节的准备工作。"></div><p align="center"><em>集中实施好茶节的准备工作。</em></p>
 
 据文化、体育和旅游厅的报告显示，与在政府办公厅的国际会议中心成功举行的 2026 年太原国际茶节的新闻发布会的同时，目前， 2026-2030 年阶段的河内 - 太原铁路旅游产品的遗产列车开发组办的准备工作正在继续配合实施。投资促进活动、乡村集市空间、茶街与美食空间等的组办展示空间的建设工作 、茶节的推广介绍活动等正在受到各单位部门和地方配合实施 。 此外，人行道和步行街空间正在收到施工单位加快进度，力争最迟于 10 月 20 日之前将其移交给本省以举行茶节；后勤、安全秩序等工作在受到各职能机关制定展开方案。在 2026 年太原国际茶节的框架之内将举行步行街的剪彩仪式、以及步行街的艺术表演活动。
 
 在此会议上发表讲话时，省人委会副省长肯定：茶节的举行时间即将到来，因此准备工作需要加快进度。副省长要求各行、各部门、单位集中检查、配合、按所交的任务加快准备工作的进度，确保茶节成功举行，为推广 “ 山上的湖泊 - 云中的美茶 ” 的形象，向国内外游客推广及肯定太原特产茶区的地位作出贡献。
 
 標籤：太原国际茶节、铁路旅游产品、美食空间、艺术表演
-
-> 原文出處：[集中为茶节做好准备工作](https://cn.baothainguyen.vn/%E9%9B%86%E4%B8%AD%E4%B8%BA%E8%8C%B6%E8%8A%82%E5%81%9A%E5%A5%BD%E5%87%86%E5%A4%87%E5%B7%A5%E4%BD%9C)｜授權：版權屬太原廣播電視報（太原省）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -212,7 +192,7 @@
 
 近日，太原省委常委会委员、省人委会副省长阮氏鸾对本省一些社会住宅投资项目、以及拆迁补偿工作等的进度进行检查。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-09-16%2F5e5bd61b-9454-49f9-9850-b681ea3d185b_ktra-du-an.jpg&q=75" alt="省人委会副省长阮氏鸾对本省一些社会住宅投资项目的进度进行检查。"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-09-16/5e5bd61b-9454-49f9-9850-b681ea3d185b_ktra-du-an.jpg?w=1200&ssl=1&quality=75" alt="省人委会副省长阮氏鸾对本省一些社会住宅投资项目的进度进行检查。"></div>
 
 省人委会副省长阮氏鸾对本省一些社会住宅投资项目的进度进行检查。
 
@@ -226,8 +206,6 @@
 
 標籤：社会住宅、TNG Land、商业住宅、拆迁补偿
 
-> 原文出處：[加快社会住宅项目和征地拆迁工作的进度](https://cn.baothainguyen.vn/%E5%8A%A0%E5%BF%AB%E7%A4%BE%E4%BC%9A%E4%BD%8F%E5%AE%85%E9%A1%B9%E7%9B%AE%E5%92%8C%E5%BE%81%E5%9C%B0%E6%8B%86%E8%BF%81%E5%B7%A5%E4%BD%9C%E7%9A%84%E8%BF%9B%E5%BA%A6)｜授權：版權屬太原廣播電視報（太原省）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 太原奋斗列入行政改革领先的五个地方之组
@@ -236,7 +214,7 @@
 
 太原省人委会省长要求各行、各部门单位和地方就改善行政改革指数和国家行政机关服务满意度指数集中同步实施各项任务和措施；力争在2026年列入全国五个领先省市之组。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-09-16%2F4d0e048a-f77f-407a-86df-fc4b84532416_cchc.jpg&q=75" alt="太原奋斗列入行政改革领先的五个地方之组。"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-09-16/4d0e048a-f77f-407a-86df-fc4b84532416_cchc.jpg?w=1200&ssl=1&quality=75" alt="太原奋斗列入行政改革领先的五个地方之组。"></div>
 
 太原奋斗列入行政改革领先的五个地方之组。
 
@@ -246,8 +224,6 @@
 
 標籤：行政改革、服务满意度指数、联通一门制、绿色通道
 
-> 原文出處：[太原奋斗列入行政改革领先的五个地方之组](https://cn.baothainguyen.vn/%E5%A4%AA%E5%8E%9F%E5%A5%8B%E6%96%97%E5%88%97%E5%85%A5%E8%A1%8C%E6%94%BF%E6%94%B9%E9%9D%A9%E9%A2%86%E5%85%88%E7%9A%84%E4%BA%94%E4%B8%AA%E5%9C%B0%E6%96%B9%E4%B9%8B%E7%BB%84)｜授權：版權屬太原廣播電視報（太原省）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 贸易联结，拓展各地方之间的市场
@@ -256,11 +232,11 @@
 
 在2023-2025年阶段、展望至2030年的胡志明市与北部和中部以北的各地方之间的经济社会发展合作协议实施的总结活动之内，近日，参与此协议的各地方之间的大规模贸易联结及产品展示活动在义安省举行了。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw200%2Fe7837c027f6ecd14017ffa4e5f2a0e34%2F082026%2Fnong-san-thai-nguyen-138_20260813191706_20260820183105.jpg&q=75" alt="扩大跨国的农业和电子商贸的合作"></div><p align="center"><em>扩大跨国的农业和电子商贸的合作</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w200/e7837c027f6ecd14017ffa4e5f2a0e34/082026/nong-san-thai-nguyen-138_20260813191706_20260820183105.jpg?w=1200&ssl=1&quality=75" alt="扩大跨国的农业和电子商贸的合作"></div><p align="center"><em>扩大跨国的农业和电子商贸的合作</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw200%2Fe7837c027f6ecd14017ffa4e5f2a0e34%2F112023%2Fdscf6205_20231125173019_20231125181807_20231126140037.jpg&q=75" alt="各企业、合作社之间的联结销售农产"></div><p align="center"><em>各企业、合作社之间的联结销售农产</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w200/e7837c027f6ecd14017ffa4e5f2a0e34/112023/dscf6205_20231125173019_20231125181807_20231126140037.jpg?w=1200&ssl=1&quality=75" alt="各企业、合作社之间的联结销售农产"></div><p align="center"><em>各企业、合作社之间的联结销售农产</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-09-15%2F289215e1-4fe2-4233-9654-9c4b861a3789_ket-noi-giao-thuong.jpg&q=75" alt="贸易联结，拓展各地方之间的市场"></div><p align="center"><em>贸易联结，拓展各地方之间的市场</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-09-15/289215e1-4fe2-4233-9654-9c4b861a3789_ket-noi-giao-thuong.jpg?w=1200&ssl=1&quality=75" alt="贸易联结，拓展各地方之间的市场"></div><p align="center"><em>贸易联结，拓展各地方之间的市场</em></p>
 
 该活动吸引了来自 8 个省市的 150 多家企业的参与，带来了数百种“一乡一品” OCOP 产品、特征商品和典型的旅游服务。展示空间设计多样、介绍了区域性的各类农产品和地方特产，为推广各地的潜能、优势做出贡献。
 
@@ -269,8 +245,6 @@
 这是让各企业相互见面、交流、寻找合作机会、拓展产品销售市场之际，同时为促进区域联结、提高“一乡一品” OCOP 产品的价值、发展商品供应链、将各地方的旅游形象和文化特色推广介绍到广大消费者。该活动证明了各省市的经济社会发展的联结合作的有效性，为新的发展阶段创造动力。
 
 標籤：特征商品、合作协议、农产品
-
-> 原文出處：[贸易联结，拓展各地方之间的市场](https://cn.baothainguyen.vn/%E8%B4%B8%E6%98%93%E8%81%94%E7%BB%93-%E6%8B%93%E5%B1%95%E5%90%84%E5%9C%B0%E6%96%B9%E4%B9%8B%E9%97%B4%E7%9A%84%E5%B8%82%E5%9C%BA)｜授權：版權屬太原廣播電視報（太原省）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -282,7 +256,7 @@
 
 新工业区、工业群——为两位数增长拓展余地
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-11-06%2F8e9cf8bd-d27f-4204-ab52-c23bb122edf8_kcn.jpg&q=75" alt="加快各工业区的基础设施建设。"></div><p align="center"><em>加快各工业区的基础设施建设。</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-11-06/8e9cf8bd-d27f-4204-ab52-c23bb122edf8_kcn.jpg?w=1200&ssl=1&quality=75" alt="加快各工业区的基础设施建设。"></div><p align="center"><em>加快各工业区的基础设施建设。</em></p>
 
 个工业区加快征地拆迁、补偿和基础设施建设等工作。同时，
 
@@ -292,8 +266,6 @@
 
 標籤：工业区基础设施、集中数字技术区、企业协会、外商投资企业
 
-> 原文出處：[加快各工业区的基础设施建设](https://cn.baothainguyen.vn/%E5%8A%A0%E5%BF%AB%E5%90%84%E5%B7%A5%E4%B8%9A%E5%8C%BA%E7%9A%84%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD%E5%BB%BA%E8%AE%BE)｜授權：版權屬太原廣播電視報（太原省）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 在加速施工进度的工程上
@@ -302,7 +274,7 @@
 
 2026年年末几个月，太原的交通及基础设施工程正在加速施工，利用天气的有利条件完成工作量。与此同时，各地方和投资业主都集中解决困难阻碍，加快公共投资资金的拨付，为促进经济增长做出贡献。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-11-03%2F28f90f77-bde2-42af-a56b-3aca91601cfc_ba-be-na-hang-2.jpg&q=75" alt="北件——三海湖与宣光省那杭联接线路正在紧张完成剩余的项目。"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-11-03/28f90f77-bde2-42af-a56b-3aca91601cfc_ba-be-na-hang-2.jpg?w=1200&ssl=1&quality=75" alt="北件——三海湖与宣光省那杭联接线路正在紧张完成剩余的项目。"></div>
 
 北件——三海湖与宣光省那杭联接线路正在紧张完成剩余的项目。
 
@@ -314,7 +286,7 @@
 
 今年， 甜瑞乡 收到公共投资资金的分摊为 249 0 亿越盾。截至目前，资金拨付率达 80% 以上 。 该 地方正在继续督促各投资业主、承包商，力整在年内完成资金拨付的计划。 太原省、甜瑞乡人委会副乡长 - 阮曰台先生，强调： 当各单位收到资金时就按每周、每月进行检查及评估进度，特别关注征地拆迁工作，为当地各项目服务。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-11-03%2F4107bbda-443a-4b3c-99b5-f237867b11f4_ba-be-na-hang.jpg&q=75" alt="各省级机关单位及92个乡坊已有了资金拨付的保证书。"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-11-03/4107bbda-443a-4b3c-99b5-f237867b11f4_ba-be-na-hang.jpg?w=1200&ssl=1&quality=75" alt="各省级机关单位及92个乡坊已有了资金拨付的保证书。"></div>
 
 各省级机关单位及92个乡坊已有了资金拨付的保证书。
 
@@ -326,8 +298,6 @@
 
 標籤：公共投资资金、投资业主、经济增长、投资手续
 
-> 原文出處：[在加速施工进度的工程上](https://cn.baothainguyen.vn/%E5%9C%A8%E5%8A%A0%E9%80%9F%E6%96%BD%E5%B7%A5%E8%BF%9B%E5%BA%A6%E7%9A%84%E5%B7%A5%E7%A8%8B%E4%B8%8A)｜授權：版權屬太原廣播電視報（太原省）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 太原省的招商引资工作的亮点
@@ -336,7 +306,7 @@
 
 本着具有选择性的招商引资、优先高科技项目、加强外资企业与国内企业之间的联结的定向，太原在继续肯定其对投资商的吸引力。2026年9个月内的招商引资结果是个积极的信号，同时也提出了要提高资金源质量的要求，为经济可持续增长创造动力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-10-24%2Fa9f7653d-282d-42b2-9149-c53a74d40da7_thu-hut-2.jpg&q=75" alt="招商引资是太原省的亮点。"></div><p align="center"><em>招商引资是太原省的亮点。</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-10-24/a9f7653d-282d-42b2-9149-c53a74d40da7_thu-hut-2.jpg?w=1200&ssl=1&quality=75" alt="招商引资是太原省的亮点。"></div><p align="center"><em>招商引资是太原省的亮点。</em></p>
 
 设于公江二号工业区的越南石贝德信息科技有限责任公司制定了 2026 年出口额达 4000 万美元的目标。截至九月底，该企业已完成了年度计划的 80% 以上。便利的投资环境、以及各职能部门的互助是有助于该企业维持生产经营活动的因素。 越南石贝德信息科技有限责任公司、进出口处处长——周雪彬女士，分享： 当问题发生时，企业也得到了太原海关的及时指导及互助。
 
@@ -344,7 +314,7 @@
 
 在 2026 年前 9 个月，太原省新颁发了总注册金额为 58.1 亿 多 美元的 23 个外商直接投资 ( FDI )项目；对 22 个项目调整增资总额为 22.4 亿多美元。至目前的累计，全省共有总注册资金为近 195 亿美元的 250 个外商直接投资 ( FDI )项目。这一结果表明投资环境的吸引力，同时对提高各项目的质量、加强外资企业与国内企业之间的联结、以及发挥投资资金效果等提出了要求。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-10-24%2F7289f7d0-07ff-48b1-8726-390d0d3e7793_thu-hut.jpg&q=75" alt="全省共有总注册资金为近195亿美元的250个外商直接投资(FDI)项目。"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-10-24/7289f7d0-07ff-48b1-8726-390d0d3e7793_thu-hut.jpg?w=1200&ssl=1&quality=75" alt="全省共有总注册资金为近195亿美元的250个外商直接投资(FDI)项目。"></div>
 
 全省共有总注册资金为近195亿美元的250个外商直接投资(FDI)项目。
 
@@ -354,8 +324,6 @@
 
 標籤：招商引资、外资企业、国内企业、可持续增长
 
-> 原文出處：[太原省的招商引资工作的亮点](https://cn.baothainguyen.vn/%E5%A4%AA%E5%8E%9F%E7%9C%81%E7%9A%84%E6%8B%9B%E5%95%86%E5%BC%95%E8%B5%84%E5%B7%A5%E4%BD%9C%E7%9A%84%E4%BA%AE%E7%82%B9)｜授權：版權屬太原廣播電視報（太原省）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### “年轻化” 私营经济
@@ -364,7 +332,7 @@
 
 私营经济不仅在规模和经营领域上，而且还在思维、技术和人力方面等正进入一个强劲转型的阶段。年轻的企业、新的经营模型、以及一代能干的人力资源正在为这个经济领域创造日益现代化的面貌。在太原，这种“年轻化”正在 创造更多的动力，让企业革新、提高竞争力、并为经济体营造新的价值。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-10-09%2F809f359c-aad2-4247-a25b-89bf912723f8_kttn.jpg&q=75" alt="“年轻化”私营经济为经济体营造新的价值。"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-10-09/809f359c-aad2-4247-a25b-89bf912723f8_kttn.jpg?w=1200&ssl=1&quality=75" alt="“年轻化”私营经济为经济体营造新的价值。"></div>
 
 “年轻化”私营经济为经济体营造新的价值。
 
@@ -374,7 +342,7 @@
 
 与扩大经营模型的同时，年轻化领导队伍正在创造更多的动力，让企业创新、推动数字化转型、提升融入能力。 在那家从事运输行业运营活动的荷兰股份公司，自 2026 年初任命年轻的总经理以来，生产经营调控和组织方面创造了大大的转变。经 9 个月的运营活动之后，该单位的营收额达 198 0 亿越盾，为 642 名劳动者创造了稳定工作，并为国家财政预算贡献了 70 亿越盾。 荷兰商贸与旅游股份公司总经理——阮秋草女士，分享： 始终尊重并维持荷兰留下的文化价值，并续继承这些价值，适应市场的变化。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-10-09%2Fcfbfcf90-552f-4019-9cf2-54050a2df6f8_kttn-2.jpg&q=75" alt="太原在有着巨大的余地让私营经济领域蓬勃发展。"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-10-09/cfbfcf90-552f-4019-9cf2-54050a2df6f8_kttn-2.jpg?w=1200&ssl=1&quality=75" alt="太原在有着巨大的余地让私营经济领域蓬勃发展。"></div>
 
 太原在有着巨大的余地让私营经济领域蓬勃发展。
 
@@ -386,8 +354,6 @@
 
 標籤：私营经济、人力资源、数字化转型、国家财政预算
 
-> 原文出處：[“年轻化” 私营经济](https://cn.baothainguyen.vn/%E5%B9%B4%E8%BD%BB%E5%8C%96-%E7%A7%81%E8%90%A5%E7%BB%8F%E6%B5%8E)｜授權：版權屬太原廣播電視報（太原省）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 太原机械行业：从加工到增长的关键环节
@@ -396,7 +362,7 @@
 
 机械行业是太原省工业的重要组成部分。在制造业剧增的背景下，机械行业面对着更深加入供应链的机会。然而，为了对本省的经济两位数增长目标做出更大的贡献，在技术工艺、人力和生产空间等方面的困难急需解决的。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-09-29%2Ff432e6c7-321a-467b-9a68-3d468aefcc81_3b476df3-bee9-465d-a055-6a7f42638563-anh-chinh-sua-1790522501879.jpg&q=75" alt="VNC起重机和工业结构制造有限责任公司建立了相当稳定的市。场"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-09-29/f432e6c7-321a-467b-9a68-3d468aefcc81_3b476df3-bee9-465d-a055-6a7f42638563-anh-chinh-sua-1790522501879.jpg?w=1200&ssl=1&quality=75" alt="VNC起重机和工业结构制造有限责任公司建立了相当稳定的市。场"></div>
 
 VNC起重机和工业结构制造有限责任公司建立了相当稳定的市。场
 
@@ -410,7 +376,7 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 
 更新技术、学习发展国家的生产经验有助于该企业缩短积累过程、接近市场日益增高的要求。 WEDM VINA生产和商贸股份公司调控经理——阮氏庄女士，表示： 在下段时间，我们也将联结以出口到外国，将与韩国的合作伙伴进行工作会谈。那是一个具有强势的市场，是我们制有长久战略的市场。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-09-29%2F4d073a72-5d38-4848-ac13-3229c805a575_co-khi-1-20260127092749.jpg&q=75" alt="太原机械行业正在努力提高技术含量、精度和产品价值。"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-09-29/4d073a72-5d38-4848-ac13-3229c805a575_co-khi-1-20260127092749.jpg?w=1200&ssl=1&quality=75" alt="太原机械行业正在努力提高技术含量、精度和产品价值。"></div>
 
 太原机械行业正在努力提高技术含量、精度和产品价值。
 
@@ -424,8 +390,6 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 
 標籤：机械行业、技术工艺、两位数增长、机械设备
 
-> 原文出處：[太原机械行业：从加工到增长的关键环节](https://cn.baothainguyen.vn/%E5%A4%AA%E5%8E%9F%E6%9C%BA%E6%A2%B0%E8%A1%8C%E4%B8%9A-%E4%BB%8E%E5%8A%A0%E5%B7%A5%E5%88%B0%E5%A2%9E%E9%95%BF%E7%9A%84%E5%85%B3%E9%94%AE%E7%8E%AF%E8%8A%82)｜授權：版權屬太原廣播電視報（太原省）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 市场的购买力剧增
@@ -436,7 +400,7 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 
 太原省消费服务比2025年同期增长12.5%
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-09-29%2Fca8b8ee9-6b22-4c16-bb04-01ba6b784b62_971e2525-77db-4dfb-b392-0b6641402115-suc-mua.jpg&q=75" alt="第三季度的零售和消费服务营收额增长了两位数。"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-09-29/ca8b8ee9-6b22-4c16-bb04-01ba6b784b62_971e2525-77db-4dfb-b392-0b6641402115-suc-mua.jpg?w=1200&ssl=1&quality=75" alt="第三季度的零售和消费服务营收额增长了两位数。"></div>
 
 第三季度的零售和消费服务营收额增长了两位数。
 
@@ -454,8 +418,6 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 
 標籤：商品、消费服务、商品流通、消费刺激
 
-> 原文出處：[市场的购买力剧增](https://cn.baothainguyen.vn/%E5%B8%82%E5%9C%BA%E7%9A%84%E8%B4%AD%E4%B9%B0%E5%8A%9B%E5%89%A7%E5%A2%9E)｜授權：版權屬太原廣播電視報（太原省）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 推动私营经济的发展
@@ -464,15 +426,13 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 
 政治局的68号决议确定私营经济是国家经济体最重要的动力之一。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-09-16%2F59184a3e-a562-4676-8c24-6261d2dacad4_kt-tu-nhan.jpg&q=75" alt="政治局的68号决议推动私营经济的发展。"></div><p align="center"><em>政治局的68号决议推动私营经济的发展。</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-09-16/59184a3e-a562-4676-8c24-6261d2dacad4_kt-tu-nhan.jpg?w=1200&ssl=1&quality=75" alt="政治局的68号决议推动私营经济的发展。"></div><p align="center"><em>政治局的68号决议推动私营经济的发展。</em></p>
 
 为了具体化这一内容，太原省正在同步展开了改善投资经营环境、互助企业和经营户发展等多项措施。
 
 户个体经营户转型为企业模型。这就是让本省继续发展企业队伍，为将私营经济成为可持续增长的动力作出贡献的一个重要的资源和余地。
 
 標籤：私营经济、经营环境、税务机关、个体经营户
-
-> 原文出處：[推动私营经济的发展](https://cn.baothainguyen.vn/%E6%8E%A8%E5%8A%A8%E7%A7%81%E8%90%A5%E7%BB%8F%E6%B5%8E%E7%9A%84%E5%8F%91%E5%B1%95)｜授權：版權屬太原廣播電視報（太原省）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -482,7 +442,7 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 
 面对市场的要求日益增高的背景下，提高生产能力、产品质量、扩大销售渠道正在成为对合作社的迫切要求。在太原省，通过资金、人力、科技应用和贸易促进等多项互助政策，各合作社正在逐步革新活动运营方式，提高竞争力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-12-01%2F276d0d6f-ddbf-4a7c-8677-cbecdb6cea54_kttt-2.jpg&q=75" alt="香云茶合作社的两款茶品获得了国家级OCOP五星级认证。"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-12-01/276d0d6f-ddbf-4a7c-8677-cbecdb6cea54_kttt-2.jpg?w=1200&ssl=1&quality=75" alt="香云茶合作社的两款茶品获得了国家级OCOP五星级认证。"></div>
 
 香云茶合作社的两款茶品获得了国家级OCOP五星级认证。
 
@@ -492,7 +452,7 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 
 “合作社联盟多年以来一直与我们并肩同行并为我们做互助，特别是在人力资源的互助政策。我认为这一政策对我们这样的中小型企业非常重要，因为人力资源的资金对于特殊的旅游业是一个相当多的成本。” - 太原省、新疆乡、进安茶叶与社区旅游合作社成员——裴文阳哥，表示。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-12-01%2F35beb3eb-be3c-4cf7-8ee5-d1bc3f25cc7e_kttt.jpg&q=75" alt="集体经济发展的许多互助措施。"></div><p align="center"><em>集体经济发展的许多互助措施。</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-12-01/35beb3eb-be3c-4cf7-8ee5-d1bc3f25cc7e_kttt.jpg?w=1200&ssl=1&quality=75" alt="集体经济发展的许多互助措施。"></div><p align="center"><em>集体经济发展的许多互助措施。</em></p>
 
 太原省合作社联盟主席——阮文勇先生，强调： 我们集中于基本小组，第一是集中于宣传党和国家的机制、政策，特别是本省对集体经济的互助政策。其次，我们还加强了对合作社的管理培训、建立生产经营方案。
 
@@ -501,8 +461,6 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 值得注意的是，在 2026 年太原国际茶节，太原省合作社联盟配合举办了茶饮食联欢会，吸引了 35 个合作社、企业、经营户，以及 75 位国内外厨师、艺人、专家的参与，展示了 100 多道以茶为创意的菜肴和饮品。互助集体经济不仅是解决眼前暂时的困难，而且还提高每个合作社的内在能力。从而激发主动性和创造精神、为集体经济领域创造新的驱动力。
 
 標籤：集体经济、合作社、竞争力、科技应用
-
-> 原文出處：[集体经济发展的许多互助措施](https://cn.baothainguyen.vn/%E9%9B%86%E4%BD%93%E7%BB%8F%E6%B5%8E%E5%8F%91%E5%B1%95%E7%9A%84%E8%AE%B8%E5%A4%9A%E4%BA%92%E5%8A%A9%E6%8E%AA%E6%96%BD)｜授權：版權屬太原廣播電視報（太原省）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -514,7 +472,7 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 
 属于农业和环境部的2026年“越南最佳农村旅游目的地”赛会的组委会近日批阅了全国8个典型农村旅游目的地的评选结果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-12-01%2F18f1587e-bc30-477a-9de1-d05a3062675c_thai-hai.jpg&q=75" alt="泰海村被推崇为2026年越南最佳农村旅游目的地。"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-12-01/18f1587e-bc30-477a-9de1-d05a3062675c_thai-hai.jpg?w=1200&ssl=1&quality=75" alt="泰海村被推崇为2026年越南最佳农村旅游目的地。"></div>
 
 泰海村被推崇为2026年越南最佳农村旅游目的地。
 
@@ -526,8 +484,6 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 
 標籤：泰海村、农村旅游目的地、传统文化、旅游发展
 
-> 原文出處：[泰海村被推崇为2026年越南最佳农村旅游目的地](https://cn.baothainguyen.vn/%E6%B3%B0%E6%B5%B7%E6%9D%91%E8%A2%AB%E6%8E%A8%E5%B4%87%E4%B8%BA2026%E5%B9%B4%E8%B6%8A%E5%8D%97%E6%9C%80%E4%BD%B3%E5%86%9C%E6%9D%91%E6%97%85%E6%B8%B8%E7%9B%AE%E7%9A%84%E5%9C%B0)｜授權：版權屬太原廣播電視報（太原省）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 太原：工业的腾飞、知识的传播
@@ -536,7 +492,7 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 
 一个地方的地位以通过其发展能力和传播力而肯定的。对于太原省，工业与教育培训是营造这种地位的两个支柱。生产力得到提升、人力资源得到培训培养、知识续返回服务生活。这两种资源之间的发展与结合正在创造更多的弹跳力，肯定了太原在北部中游和山区地区的作用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-11-06%2F6d4d444e-9714-48c7-bb1a-f05938f3f3ed_tri-thuc-2.jpg&q=75" alt="各工业区、工业群的成立及投资创造了更多的就业机会。"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-11-06/6d4d444e-9714-48c7-bb1a-f05938f3f3ed_tri-thuc-2.jpg?w=1200&ssl=1&quality=75" alt="各工业区、工业群的成立及投资创造了更多的就业机会。"></div>
 
 各工业区、工业群的成立及投资创造了更多的就业机会。
 
@@ -546,7 +502,7 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 
 企业的信心是通过承诺得到履行而积累的。在区域发展愿景中，政府总理 2026 年 4 月 4 日的 610 号决定将太原建设成为东北小区域及整个北部中游和山区地区的工业、都市、服务、教育和医疗等领域的中心的定向。这一定向提出要把工业的发展与人力资源的培训结合起来。而太原就有一个特别的优势：在生产空间附近就是本区一个大型的培训和研究中心。 32 年来，每个开学季的时候都是一段漫长的把自全国各地的年轻学生送到太原大学的人群。在他们的行囊中就有家庭的信心、期望、以及用知识改变生活的渴望。 2025 年，太原大学的整个培训系统的规模超过 115,000 名学生。 2020 - 2025 年阶段，太原大学培养了近 45,000 名毕业生，其中的约 80% 在北部中游和山区地区服务。课堂上的知识继续得到使用及传播。对于那些还困难的地区，培养一个富有专业知识并与家乡紧密相连的人，是创造一个长久的资源。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-11-06%2F0067ce78-1fc4-4c31-bf9a-9b4ef93217f8_tri-thuc.jpg&q=75" alt="2020-2025年阶段，太原大学培养了近45,000名毕业生。"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-11-06/0067ce78-1fc4-4c31-bf9a-9b4ef93217f8_tri-thuc.jpg?w=1200&ssl=1&quality=75" alt="2020-2025年阶段，太原大学培养了近45,000名毕业生。"></div>
 
 2020-2025年阶段，太原大学培养了近45,000名毕业生。
 
@@ -556,8 +512,6 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 
 標籤：人力资源、生产行业、全球供应链、投资环境
 
-> 原文出處：[太原：工业的腾飞、知识的传播](https://cn.baothainguyen.vn/%E5%A4%AA%E5%8E%9F-%E5%B7%A5%E4%B8%9A%E7%9A%84%E8%85%BE%E9%A3%9E-%E7%9F%A5%E8%AF%86%E7%9A%84%E4%BC%A0%E6%92%AD)｜授權：版權屬太原廣播電視報（太原省）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 太原学生传播绿色生活的通牒
@@ -566,15 +520,13 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 
 近日，教育与培训部与驻越联合国儿童基金会（UNICEF）以及太原省教育与培训厅配合举行了2026年“学生与绿色生活方式”的研讨会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-11-03%2F830f352e-e194-4437-b77e-c4a7790a657c_hoc-sinh-voi-song-xanh.jpg&q=75" alt="太原学生传播绿色生活的通牒。"></div><p align="center"><em>太原学生传播绿色生活的通牒。</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-11-03/830f352e-e194-4437-b77e-c4a7790a657c_hoc-sinh-voi-song-xanh.jpg?w=1200&ssl=1&quality=75" alt="太原学生传播绿色生活的通牒。"></div><p align="center"><em>太原学生传播绿色生活的通牒。</em></p>
 
 在此研讨会上，代表们强调教育为提高年轻一代对环保、形成保护环境的习惯与责任的意识的作用。其中，学校要注重将环保、应付气候变化的内容纳入各学科和体验活动之中；鼓励学生主动提出并实施符合实际条件情况的倡议。在此活动框架之内，学生们可以进行交流、讨论有关气候和环境问题，分享绿色生活的创意、模型，并根据话题小组进行讨论。
 
 研讨会不仅有助于提高学生对环保的认识，而且还肯定学生们在建设可持续未来的主体作用。从在学校和生活中维持着的小行动开始，每个学生将会成为一个积极的因素，为在社区传播绿色生活方式做出贡献。
 
 標籤：绿色生活、保护环境、教育
-
-> 原文出處：[太原学生传播绿色生活的通牒](https://cn.baothainguyen.vn/%E5%A4%AA%E5%8E%9F%E5%AD%A6%E7%94%9F%E4%BC%A0%E6%92%AD%E7%BB%BF%E8%89%B2%E7%94%9F%E6%B4%BB%E7%9A%84%E9%80%9A%E7%89%92)｜授權：版權屬太原廣播電視報（太原省）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -584,7 +536,7 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 
 发展现代的农业、提高收入，让居民能在自己的家乡致富和过上好日子。这是太原省委的关于2026-2030年阶段农村区域全面发展的第20号提案的贯串目标。从实践生产来看，有效的经济模型正在显出正确的走向，为农村地区创造了积极的转变。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-11-03%2Fe2095638-d655-4e07-8e7a-ab6cf5a276b9_xd-ntm.jpg&q=75" alt="黎德全哥的3B黄牛畜养模型。"></div><p align="center"><em>黎德全哥的3B黄牛畜养模型。</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-11-03/e2095638-d655-4e07-8e7a-ab6cf5a276b9_xd-ntm.jpg?w=1200&ssl=1&quality=75" alt="黎德全哥的3B黄牛畜养模型。"></div><p align="center"><em>黎德全哥的3B黄牛畜养模型。</em></p>
 
 在富平乡，黎德全哥的农场按循环畜养模型发展了一个规模为 30 头的 3B 黄牛 。由于应用技术、主动饲料源、利用废物养蚯蚓，每个畜养周期预计给德全哥带来 4 亿 5 0 00万越盾的利润。 该 畜养场还为当地劳动者创造了稳定的工作机会。
 
@@ -592,7 +544,7 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 
 在新疆乡，在 5 公顷的面积上按有机茶叶生产模型的原龙茶叶合作社正在为改变耕作习惯做出贡献。从小规模的零散生产习惯，居民们转向联结、应用技术、提高产品的质量和价值。 太原省、新疆乡、南泰村 - 阮文达哥，表示： 我们参加了原龙茶叶合作社，该合作社收购了我们的茶原料，还为村民们组办了有机茶的制作、或者是一些栽培规程的培训，合作社还互助了化肥，等。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-11-03%2F99226e9f-520d-4749-8a37-dda98cf6fc85_xd-ntm-2.jpg&q=75" alt="现实化农村地区全面发展的目标。"></div><p align="center"><em>现实化农村地区全面发展的目标。</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-11-03/99226e9f-520d-4749-8a37-dda98cf6fc85_xd-ntm-2.jpg?w=1200&ssl=1&quality=75" alt="现实化农村地区全面发展的目标。"></div><p align="center"><em>现实化农村地区全面发展的目标。</em></p>
 
 为了扩大有效的做法，太原省劝农中心展开了 10 个模型，为 2650 人次组办了 69 个培训班。社区劝农网络在 92 个乡坊维持活动，将先进技术进步带给居民。
 
@@ -601,8 +553,6 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 出于具体的模型的 20 号提案正在逐步走入生活。农村地区的全面发展定向不仅对生产革新创造动力，而且还朝着根本的目标；这就是让人民有工作、有稳定的收入、能享受发展的成果，并与家乡长久相依。这正是太原建设生态的农业、现代的农村、文明的农民的坚实基础。
 
 標籤：经济模型、循环畜养模型、劝农中心、数字化转型
-
-> 原文出處：[现实化农村地区全面发展的目标](https://cn.baothainguyen.vn/%E7%8E%B0%E5%AE%9E%E5%8C%96%E5%86%9C%E6%9D%91%E5%9C%B0%E5%8C%BA%E5%85%A8%E9%9D%A2%E5%8F%91%E5%B1%95%E7%9A%84%E7%9B%AE%E6%A0%87)｜授權：版權屬太原廣播電視報（太原省）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -614,7 +564,7 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 
 太原： 在各所医疗单位展开实施不使用现金的支付
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-10-29%2F507a8059-1531-444e-90b7-258ba8d73c55_benh-vien-a.jpg&q=75" alt="甲医院率先展开数字医院模型。"></div><p align="center"><em>甲医院率先展开数字医院模型。</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-10-29/507a8059-1531-444e-90b7-258ba8d73c55_benh-vien-a.jpg?w=1200&ssl=1&quality=75" alt="甲医院率先展开数字医院模型。"></div><p align="center"><em>甲医院率先展开数字医院模型。</em></p>
 
 目前，甲医院已在各科室稳定展开运行了包括
 
@@ -626,8 +576,6 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 
 標籤：综合医院、电子病历档案、数字化服务、诊治活动
 
-> 原文出處：[甲医院率先展开数字医院模型](https://cn.baothainguyen.vn/%E7%94%B2%E5%8C%BB%E9%99%A2%E7%8E%87%E5%85%88%E5%B1%95%E5%BC%80%E6%95%B0%E5%AD%97%E5%8C%BB%E9%99%A2%E6%A8%A1%E5%9E%8B)｜授權：版權屬太原廣播電視報（太原省）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 将270亿越盾互助合作社的发展
@@ -636,15 +584,13 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 
 从年初至今，太原省合作社发展互助基金会的资金信贷互助工作已严密、有效地展开。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-09-04%2F170c1774-dc95-4607-a1a1-975994d36de2_cc40619f-0b59-4432-aa20-b32bfa5b2276-kien-tao-che.jpg&q=75" alt="将270亿越盾互助合作社的发展。"></div><p align="center"><em>将270亿越盾互助合作社的发展。</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-09-04/170c1774-dc95-4607-a1a1-975994d36de2_cc40619f-0b59-4432-aa20-b32bfa5b2276-kien-tao-che.jpg?w=1200&ssl=1&quality=75" alt="将270亿越盾互助合作社的发展。"></div><p align="center"><em>将270亿越盾互助合作社的发展。</em></p>
 
 亿越盾，按规定确保正确性、公开性和透明性。
 
 同时，该基金还为合作社加强咨询、互助完善生产方案、财政档案和贷款手续。此活动有助于合作社更方便地接近资金、提高资金使用效果。对本金债务和利息的收回工作都严格按签订的合同实施，为确保该基金会的资金安全及可持续发展作出贡献。对于由客观原因而遇到困难的情况，该基金会已主动严紧关注；同时及时按规定提出符合的互助措施，为合作社稳定生产创造条件。
 
 標籤：合作社、资金信贷、财政档案、贷款手续
-
-> 原文出處：[将270亿越盾互助合作社的发展](https://cn.baothainguyen.vn/%E5%B0%86270%E4%BA%BF%E8%B6%8A%E7%9B%BE%E4%BA%92%E5%8A%A9%E5%90%88%E4%BD%9C%E7%A4%BE%E7%9A%84%E5%8F%91%E5%B1%95)｜授權：版權屬太原廣播電視報（太原省）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -654,7 +600,7 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 
 近日，太原省委常委会委员、省人委会副省长阮氏栾，就展开茶叶行业数字化转型和战略性技术产品发展的任务主持了会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-09-04%2Faa69b6f2-5a5d-4c23-8805-d3f66a5302f8_701d4ec0-ede3-40d8-bfb3-6f1a019997ec-anh-chinh-sua-1787836323872.jpg&q=75" alt="发展太原茶业的战略性技术产品是省人委会副省长阮氏栾的发表。"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-09-04/aa69b6f2-5a5d-4c23-8805-d3f66a5302f8_701d4ec0-ede3-40d8-bfb3-6f1a019997ec-anh-chinh-sua-1787836323872.jpg?w=1200&ssl=1&quality=75" alt="发展太原茶业的战略性技术产品是省人委会副省长阮氏栾的发表。"></div>
 
 发展太原茶业的战略性技术产品是省人委会副省长阮氏栾的发表。
 
@@ -666,8 +612,6 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 
 標籤：战略性技术产品、联结链、新农村建设、原料区
 
-> 原文出處：[发展太原茶业的战略性技术产品](https://cn.baothainguyen.vn/%E5%8F%91%E5%B1%95%E5%A4%AA%E5%8E%9F%E8%8C%B6%E4%B8%9A%E7%9A%84%E6%88%98%E7%95%A5%E6%80%A7%E6%8A%80%E6%9C%AF%E4%BA%A7%E5%93%81)｜授權：版權屬太原廣播電視報（太原省）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 加快科技实施资金的拨付
@@ -676,7 +620,7 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 
 近日，太原省委常委会委员、省人委会副省长阮氏鸾就评估科技工艺、创新和数字化转型等任务的实施的资金拨付情况主持了会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-09-04%2F4a83e9c6-efe6-4007-a7f3-3b5b0e7445f3_b185ddf1-feab-4a67-9d34-2255592f77c9-giai-ngan3.jpg&q=75" alt="省人委会副省长阮氏鸾主持了会议。"></div><p align="center"><em>省人委会副省长阮氏鸾主持了会议。</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-09-04/4a83e9c6-efe6-4007-a7f3-3b5b0e7445f3_b185ddf1-feab-4a67-9d34-2255592f77c9-giai-ngan3.jpg?w=1200&ssl=1&quality=75" alt="省人委会副省长阮氏鸾主持了会议。"></div><p align="center"><em>省人委会副省长阮氏鸾主持了会议。</em></p>
 
 年，太原省已对科技工艺、创新和数字化转型等任务安排了
 
@@ -692,8 +636,6 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 
 標籤：科技工艺、数字化转型、经济增长、手续
 
-> 原文出處：[加快科技实施资金的拨付](https://cn.baothainguyen.vn/%E5%8A%A0%E5%BF%AB%E7%A7%91%E6%8A%80%E5%AE%9E%E6%96%BD%E8%B5%84%E9%87%91%E7%9A%84%E6%8B%A8%E4%BB%98)｜授權：版權屬太原廣播電視報（太原省）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 工业为年末的增长创造余地
@@ -704,13 +646,11 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 
 新工业区、工业群——为两位数增长拓展余地
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-09-16%2Fdedd6d0d-06a1-4786-af44-fa7c0f1969ec_cong-nghiep.jpg&q=75" alt="工业为年末的增长创造余地。"></div><p align="center"><em>工业为年末的增长创造余地。</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-09-16/dedd6d0d-06a1-4786-af44-fa7c0f1969ec_cong-nghiep.jpg?w=1200&ssl=1&quality=75" alt="工业为年末的增长创造余地。"></div><p align="center"><em>工业为年末的增长创造余地。</em></p>
 
 。然而，纺织业、制药、橡胶和塑料等一些行业仍然面临市场和订单的困难。在年末几个月，本省集中提高增长质量、优先发展机械制造、电子、金属生产等领域；同时加快各工业群的征地拆迁进度，为招商引资创造土地基金、保持生产节奏、营造增长动力。
 
 標籤：工业生产指数、工商厅、加工制造业、招商引资
-
-> 原文出處：[工业为年末的增长创造余地](https://cn.baothainguyen.vn/%E5%B7%A5%E4%B8%9A%E4%B8%BA%E5%B9%B4%E6%9C%AB%E7%9A%84%E5%A2%9E%E9%95%BF%E5%88%9B%E9%80%A0%E4%BD%99%E5%9C%B0)｜授權：版權屬太原廣播電視報（太原省）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -720,11 +660,11 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 
 近日，太原省委常委会委员、省人委会副省长阮氏鸾已与由日-越经济交流中心经理上田义明教授为团长的工作团，就茶叶及其产品的生产、加工和发展领域的合作机会主持了工作会谈。出席此会谈的有本省一些有关部门单位的领导人、茶叶企业及合作社的代表，等。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw200%2Fe7837c027f6ecd14017ffa4e5f2a0e34%2F062026%2F1_20260617120441_copy_20260617124914_20260619142922.webp&q=75" alt="推动合作、提高茶产品在日本市场的价值"></div><p align="center"><em>推动合作、提高茶产品在日本市场的价值</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w200/e7837c027f6ecd14017ffa4e5f2a0e34/062026/1_20260617120441_copy_20260617124914_20260619142922.webp?w=1200&ssl=1&quality=75" alt="推动合作、提高茶产品在日本市场的价值"></div><p align="center"><em>推动合作、提高茶产品在日本市场的价值</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw200%2Fe7837c027f6ecd14017ffa4e5f2a0e34%2F062026%2Fthai-nguyen_20260328172521_20260610172644.webp&q=75" alt="与企业联结，太原推动增长"></div><p align="center"><em>与企业联结，太原推动增长</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w200/e7837c027f6ecd14017ffa4e5f2a0e34/062026/thai-nguyen_20260328172521_20260610172644.webp?w=1200&ssl=1&quality=75" alt="与企业联结，太原推动增长"></div><p align="center"><em>与企业联结，太原推动增长</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-09-15%2F94f5b3cb-bdff-4a2f-8bf7-35565a1e44f6_tn-nb.jpg&q=75" alt="省人委会副省长阮氏鸾与日-越经济交流中心进行工作会谈。"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-09-15/94f5b3cb-bdff-4a2f-8bf7-35565a1e44f6_tn-nb.jpg?w=1200&ssl=1&quality=75" alt="省人委会副省长阮氏鸾与日-越经济交流中心进行工作会谈。"></div>
 
 省人委会副省长阮氏鸾与日-越经济交流中心进行工作会谈。
 
@@ -740,8 +680,6 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 
 標籤：茶叶企业、绿茶、原材料
 
-> 原文出處：[凭借日本技术提高太原茶的价值](https://cn.baothainguyen.vn/%E5%87%AD%E5%80%9F%E6%97%A5%E6%9C%AC%E6%8A%80%E6%9C%AF%E6%8F%90%E9%AB%98%E5%A4%AA%E5%8E%9F%E8%8C%B6%E7%9A%84%E4%BB%B7%E5%80%BC)｜授權：版權屬太原廣播電視報（太原省）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 第68号决议为私营经济的发展开路
@@ -750,7 +688,7 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 
 实施政治局的关于发展私营经济的第68号决议此举已改变了太原非国有企业领域的面貌。从改善投资环境、增加新成立的企业的数量到经济主体、私营领域的革新主动性。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-09-15%2F3cf87a79-bf5b-4541-93a3-bac3fbd8643c_nghi-quyet-68-2.jpg&q=75" alt="第68号决议为私营经济的发展开路。"></div><p align="center"><em>第68号决议为私营经济的发展开路。</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-09-15/3cf87a79-bf5b-4541-93a3-bac3fbd8643c_nghi-quyet-68-2.jpg?w=1200&ssl=1&quality=75" alt="第68号决议为私营经济的发展开路。"></div><p align="center"><em>第68号决议为私营经济的发展开路。</em></p>
 
 从经营户成为企业的 辉宁 在生产经营活动中有了新的转变。转型的决定就在市场扩展和经营环境日益有利的时候实施了。 辉宁卫浴设备有限责任公司代表—范国辉先生，表示： 目前，公司刚刚从个体经营户转为企业，收到了国家的三年企业所得税减免的互助，只需上缴增值税的 10%。与去年相比，增长率相当高。
 
@@ -758,7 +696,7 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 
 “ 从乡级到省级等各级政权的积极和坚决入手，从专门干部到领导人都体现极为高度的决心、并在实施及展开过程中都及时解决各种瓶颈阻碍；这将创造非常好的动力，更重要的是为投资商在未来继续并随时投资于太原营造嘉好的心理。” - 太原省、CNT集团股份公司经理——范泰山先生，分享。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-09-15%2F6a50f2f2-9b91-4a53-9ec7-d857e76dafce_nghi-quyet-68-3.jpg&q=75" alt="太原新成立的企业就为1,928家，将本省的企业总数升为 15100多家。"></div><p align="center"><em>太原新成立的企业就为1,928家，将本省的企业总数升为 15100多家。</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-09-15/6a50f2f2-9b91-4a53-9ec7-d857e76dafce_nghi-quyet-68-3.jpg?w=1200&ssl=1&quality=75" alt="太原新成立的企业就为1,928家，将本省的企业总数升为 15100多家。"></div><p align="center"><em>太原新成立的企业就为1,928家，将本省的企业总数升为 15100多家。</em></p>
 
 太原新成立的企业就为 1,928 家，将本省的企业总数升为 15100多家。
 
@@ -769,8 +707,6 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 2026-2030 年阶段是太原迈向将私营经济成为主要动力，奋斗至 2030 年对国家预算总收作出 18-20% 的贡献的目标。实践性的决策将继续开辟更多的余地，让企业扩大投资、不断壮大并为当地经济做出更多的贡献。
 
 標籤：第68号决议、私营经济、竞争力、增长率
-
-> 原文出處：[第68号决议为私营经济的发展开路](https://cn.baothainguyen.vn/%E7%AC%AC68%E5%8F%B7%E5%86%B3%E8%AE%AE%E4%B8%BA%E7%A7%81%E8%90%A5%E7%BB%8F%E6%B5%8E%E7%9A%84%E5%8F%91%E5%B1%95%E5%BC%80%E8%B7%AF)｜授權：版權屬太原廣播電視報（太原省）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -784,7 +720,7 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 
 太原省成为全国首个有两个县达到“新农村建设升级版标准”的省份
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-10-24%2F62809db6-eb24-42ac-a9f9-a46672ed44d8_ntm.jpg&q=75" alt="太原力争2026年就有15个乡达新农村标准。"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-10-24/62809db6-eb24-42ac-a9f9-a46672ed44d8_ntm.jpg?w=1200&ssl=1&quality=75" alt="太原力争2026年就有15个乡达新农村标准。"></div>
 
 太原力争2026年就有15个乡达新农村标准。
 
@@ -798,8 +734,6 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 
 標籤：新农村标准、可持续减贫、少数民族、国家目标计划
 
-> 原文出處：[太原力争2026年就有15个乡达新农村标准](https://cn.baothainguyen.vn/%E5%A4%AA%E5%8E%9F%E5%8A%9B%E4%BA%892026%E5%B9%B4%E5%B0%B1%E6%9C%8915%E4%B8%AA%E4%B9%A1%E8%BE%BE%E6%96%B0%E5%86%9C%E6%9D%91%E6%A0%87%E5%87%86)｜授權：版權屬太原廣播電視報（太原省）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 从潜能到增长价值的农产品
@@ -808,7 +742,7 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 
 从含着大山浓厚气息的“一乡一品”OCOP产品到大规模的专耕种植区的太原省北边地区正在积极改变及革新生产思维、推进加工和联接市场。唤醒现有的优势不仅提升农产品的价值，而且还为当地经济开辟新的增长余地。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-10-22%2F01e5d4fb-10e3-4e6e-a10c-f5720e6107b6_tai-hoan-20250708094620.jpg&q=75" alt="财欢合作社制造了达“一乡一品”五星级的OCOP认证的粉丝产品。"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-10-22/01e5d4fb-10e3-4e6e-a10c-f5720e6107b6_tai-hoan-20250708094620.jpg?w=1200&ssl=1&quality=75" alt="财欢合作社制造了达“一乡一品”五星级的OCOP认证的粉丝产品。"></div>
 
 财欢合作社制造了达“一乡一品”五星级的OCOP认证的粉丝产品。
 
@@ -818,7 +752,7 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 
 “我们的粉丝业从 1965 年就开始生产了，但那时规模很小。近几年来，在合作社的努力，我们的粉丝业就越来越发展、市场也不断扩大，粉丝产品已出口到欧洲。” - 太原省、昆明乡、财欢合作社社员 - 农氏深姐，表示。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-10-22%2F575ff0f0-59b9-4cb9-8c95-7004ce98e59e_bun-kho-20220614160834.jpg&q=75" alt="红伦合作社将科技应用于生产、提高产品质量。"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-10-22/575ff0f0-59b9-4cb9-8c95-7004ce98e59e_bun-kho-20220614160834.jpg?w=1200&ssl=1&quality=75" alt="红伦合作社将科技应用于生产、提高产品质量。"></div>
 
 红伦合作社将科技应用于生产、提高产品质量。
 
@@ -828,8 +762,6 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 
 標籤：OCOP产品、专耕种植区、农产品、特色农产品
 
-> 原文出處：[从潜能到增长价值的农产品](https://cn.baothainguyen.vn/%E4%BB%8E%E6%BD%9C%E8%83%BD%E5%88%B0%E5%A2%9E%E9%95%BF%E4%BB%B7%E5%80%BC%E7%9A%84%E5%86%9C%E4%BA%A7%E5%93%81)｜授權：版權屬太原廣播電視報（太原省）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 政策信贷总余额达10万1150多亿越盾
@@ -838,7 +770,7 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 
 太原省社会政策银行分行近日就评估今年前9个月的活动结果、展开2026年末几个月的任务举行了第四季度的工作会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-10-22%2Fa43c99a2-3542-47fc-8332-ac10a7216450_nhcs.jpg&q=75" alt="政策信贷总余额达10万1150多亿越盾。"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-10-22/a43c99a2-3542-47fc-8332-ac10a7216450_nhcs.jpg?w=1200&ssl=1&quality=75" alt="政策信贷总余额达10万1150多亿越盾。"></div>
 
 政策信贷总余额达10万1150多亿越盾。
 
@@ -850,8 +782,6 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 
 標籤：政策信贷、委托贷款、社会政策银行、到期贷款
 
-> 原文出處：[政策信贷总余额达10万1150多亿越盾](https://cn.baothainguyen.vn/%E6%94%BF%E7%AD%96%E4%BF%A1%E8%B4%B7%E6%80%BB%E4%BD%99%E9%A2%9D%E8%BE%BE10%E4%B8%871150%E5%A4%9A%E4%BA%BF%E8%B6%8A%E7%9B%BE)｜授權：版權屬太原廣播電視報（太原省）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 太原旅游发展的动力
@@ -860,7 +790,7 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 
 在太原省人民议会第十五届第六次会议上，关于2026-2030年阶段的旅游发展的一些互助政策的76号决议已经通过。值得注意的是 这些互助政策都直接集中于关键因素，以提高本省各旅游目的地的产品和服务质量及竞争力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-10-09%2F1529fef5-4619-4f66-b7a5-ea5cb687d1c9_du-lich.jpg&q=75" alt="76号决议还将政策扩展到直接从事旅游的家庭户、企业和单位。"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-10-09/1529fef5-4619-4f66-b7a5-ea5cb687d1c9_du-lich.jpg?w=1200&ssl=1&quality=75" alt="76号决议还将政策扩展到直接从事旅游的家庭户、企业和单位。"></div>
 
 76号决议还将政策扩展到直接从事旅游的家庭户、企业和单位。
 
@@ -870,7 +800,7 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 
 “太原的旅游企业大多数是中小型企业，实力和资金有限，所以最近国家的资金互助已非常明确的指出：投资一个旅游点就按企业提出的规模而定互助金额。我认为这是一个积极之处，是对企业的互助资金，以便为企业创造条件，让其增加动力、大胆投资、开发太原的旅游潜能。” - 太原旅游协会会长——杜重侠先生，强调。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-10-09%2F9ff21e27-ebf3-4a6b-9057-34d4d9cf23e2_2512-thainguyen3.jpg&q=75" alt="太原旅游逐步专业性的发展。"></div><p align="center"><em>太原旅游逐步专业性的发展。</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-10-09/9ff21e27-ebf3-4a6b-9057-34d4d9cf23e2_2512-thainguyen3.jpg?w=1200&ssl=1&quality=75" alt="太原旅游逐步专业性的发展。"></div><p align="center"><em>太原旅游逐步专业性的发展。</em></p>
 
 旅游发展不一定要从大规模项目开始。这可以是一个经过改造整修的传统房屋来接待游客，或是一个完善的休息室、或是一个经过精心投资的展示当地特产的空间。除了资金和基础设施的互助外，该决议还关注旅游业务的培训、培养计划。因为与基础设施的同时，服务质量和专搞旅游的队伍是营造游客体验的直接因素。
 
@@ -880,8 +810,6 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 
 標籤：旅游发展、饮食体验区、傣族文化
 
-> 原文出處：[太原旅游发展的动力](https://cn.baothainguyen.vn/%E5%A4%AA%E5%8E%9F%E6%97%85%E6%B8%B8%E5%8F%91%E5%B1%95%E7%9A%84%E5%8A%A8%E5%8A%9B)｜授權：版權屬太原廣播電視報（太原省）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 加快上廷工业区的征地拆迁工作
@@ -890,7 +818,7 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 
 居民的共识正在为上廷工业区的征地拆迁工作创造便利。开工之后，提出的要求就是相关各方必须迅速把决心精神变为具体的工作，确保该项目按进度展开的。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-10-09%2Fca54596f-e139-4ca8-9709-a26a1748bb1f_kcn.jpg&q=75" alt="居民的共识正在为征地拆迁工作创造便利。"></div><p align="center"><em>居民的共识正在为征地拆迁工作创造便利。</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-10-09/ca54596f-e139-4ca8-9709-a26a1748bb1f_kcn.jpg?w=1200&ssl=1&quality=75" alt="居民的共识正在为征地拆迁工作创造便利。"></div><p align="center"><em>居民的共识正在为征地拆迁工作创造便利。</em></p>
 
 8 月 19 日，上廷工业区在 甜瑞乡 动工。这是该项目从准备阶段转向现场展开的里程碑。开工仪式之后，征地拆迁、基础设施准备及确保该项目进度等各项工作收到各方集中实施。在统计、清点过程中，居民的共识正在为征地拆迁工作创造便利。杨德石哥是对这一主张表示响应支持的民户之一。 太原省、甜瑞乡、玉明村——杨德石哥，分享： 以前我们的祖辈和子孙们都务农的，现在有了工业区，我们也希望有机会走得更远，让后代的生活更好。我家也对上庭工业区的建设完全一致的。
 
@@ -898,15 +826,13 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 
 “这是本省的重点项目，因此我们确定好：征地拆迁工作是核心作用，也是一项具体的工作。我们对 上庭 工业区项目的展开过程中也感到非常高兴，因为受到了居民的共识，从展开的会议到统计、清点、制定补偿互助方案、征地拆迁、以及为居民支付的过程中，居民们对这个项目都表示了高度的共识。” - 太原省、甜瑞乡人委会常务副乡长——阮曰台先生，强调。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-10-09%2Fe8285686-3890-4e02-9876-d77c989660c4_kcn-2.jpg&q=75" alt="上廷工业区的总面积为128.78公顷。"></div><p align="center"><em>上廷工业区的总面积为128.78公顷。</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-10-09/e8285686-3890-4e02-9876-d77c989660c4_kcn-2.jpg?w=1200&ssl=1&quality=75" alt="上廷工业区的总面积为128.78公顷。"></div><p align="center"><em>上廷工业区的总面积为128.78公顷。</em></p>
 
 与征地拆迁的同时，规模为 7.34 公顷的上廷再定居区已完成了征地拆迁工作的 88% ，预计将在 2026 年 10 月份开工建设基础设施。这是继续实施与该项目相关工作的一个重要条件。 太原Satvian工业区发展有限责任公司总经理——阮宝坚先生，表示： 截至目前，投资业主已拆迁了约 25 公顷，并力争在下段时间将完成第一阶段的 35 公顷。到那时，投资业主将集中展开征地拆迁工作，以完善基础设施，并具备开盘的条件。 预计至 2027 年第二季度将开始销售。
 
 从移交的平面开始，接下来的责任是组办展开施工，确保资源、并按所承诺的进度实施。在政权的坚决入手、居民的共识、投资业主的具体行动的时候，上廷工业区将早日形成，满足到太原来的二级投资商的需求。
 
 標籤：上廷工业区、征地拆迁、基础设施、再定居区
-
-> 原文出處：[加快上廷工业区的征地拆迁工作](https://cn.baothainguyen.vn/%E5%8A%A0%E5%BF%AB%E4%B8%8A%E5%BB%B7%E5%B7%A5%E4%B8%9A%E5%8C%BA%E7%9A%84%E5%BE%81%E5%9C%B0%E6%8B%86%E8%BF%81%E5%B7%A5%E4%BD%9C)｜授權：版權屬太原廣播電視報（太原省）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -918,15 +844,13 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 
 连接太原-富寿的三岛隧道： 拓展北部中游山区地区的发展余地
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-09-29%2Fa56574f4-02ff-460f-ad9e-9f22a1fcade3_image-639257843714945889.jpg&q=75" alt="投资建设太原与富寿两省联接的三岛隧道。"></div><p align="center"><em>投资建设太原与富寿两省联接的三岛隧道。</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-09-29/a56574f4-02ff-460f-ad9e-9f22a1fcade3_image-639257843714945889.jpg?w=1200&ssl=1&quality=75" alt="投资建设太原与富寿两省联接的三岛隧道。"></div><p align="center"><em>投资建设太原与富寿两省联接的三岛隧道。</em></p>
 
 年的规划、而展开投资建设的，旨在加强交通联接、减少移转时间、发展区域旅游联结、建设河内
 
 系统按现行标准同步设置。投资形式就按公私合营
 
 標籤：三岛隧道、旅游联结链、智能交通系统、公私合营
-
-> 原文出處：[投资建设太原与富寿两省联接的三岛隧道](https://cn.baothainguyen.vn/%E6%8A%95%E8%B5%84%E5%BB%BA%E8%AE%BE%E5%A4%AA%E5%8E%9F%E4%B8%8E%E5%AF%8C%E5%AF%BF%E4%B8%A4%E7%9C%81%E8%81%94%E6%8E%A5%E7%9A%84%E4%B8%89%E5%B2%9B%E9%9A%A7%E9%81%93)｜授權：版權屬太原廣播電視報（太原省）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -936,7 +860,7 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 
 2026年8个月，太原省社会政策银行已向近15700名客户支付了1万9380多亿越盾的贷款。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-09-16%2F0bf5275c-25dc-4930-9621-56a67cc3b8d2_thai-nguyen.jpg&q=75" alt="拨付1万9000多亿越盾的政策信贷资金。"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-09-16/0bf5275c-25dc-4930-9621-56a67cc3b8d2_thai-nguyen.jpg?w=1200&ssl=1&quality=75" alt="拨付1万9000多亿越盾的政策信贷资金。"></div>
 
 拨付1万9000多亿越盾的政策信贷资金。
 
@@ -946,8 +870,6 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 
 標籤：社会政策银行、政策信贷、资金源
 
-> 原文出處：[拨付1万9000多亿越盾的政策信贷资金](https://cn.baothainguyen.vn/%E6%8B%A8%E4%BB%981%E4%B8%879000%E5%A4%9A%E4%BA%BF%E8%B6%8A%E7%9B%BE%E7%9A%84%E6%94%BF%E7%AD%96%E4%BF%A1%E8%B4%B7%E8%B5%84%E9%87%91)｜授權：版權屬太原廣播電視報（太原省）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 激活茶叶行业的数字化转型任务
@@ -956,11 +878,11 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 
 实施2026-2030年阶段的茶业数字化转型计划，太原省正在展开各项措施，以制定及激活数字化转型任务。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw200%2Fimages%2F2026-09-04%2Fc590e776-3991-42d4-889c-d49d7ecabdfe_701d4ec0-ede3-40d8-bfb3-6f1a019997ec-anh-chinh-sua-1787836323872.jpg&q=75" alt="发展太原茶业的战略性技术产品"></div><p align="center"><em>发展太原茶业的战略性技术产品</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w200/images/2026-09-04/c590e776-3991-42d4-889c-d49d7ecabdfe_701d4ec0-ede3-40d8-bfb3-6f1a019997ec-anh-chinh-sua-1787836323872.jpg?w=1200&ssl=1&quality=75" alt="发展太原茶业的战略性技术产品"></div><p align="center"><em>发展太原茶业的战略性技术产品</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw200%2Fe7837c027f6ecd14017ffa4e5f2a0e34%2F062026%2F1_20260617120441_copy_20260617124914_20260619142922.webp&q=75" alt="推动合作、提高茶产品在日本市场的价值"></div><p align="center"><em>推动合作、提高茶产品在日本市场的价值</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w200/e7837c027f6ecd14017ffa4e5f2a0e34/062026/1_20260617120441_copy_20260617124914_20260619142922.webp?w=1200&ssl=1&quality=75" alt="推动合作、提高茶产品在日本市场的价值"></div><p align="center"><em>推动合作、提高茶产品在日本市场的价值</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-09-15%2Ffbdab6f5-e428-4273-a7b6-97c8bc7f5307_che-thai1.jpg&q=75" alt="激活茶叶行业的数字化转型任务。"></div><p align="center"><em>激活茶叶行业的数字化转型任务。</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-09-15/fbdab6f5-e428-4273-a7b6-97c8bc7f5307_che-thai1.jpg?w=1200&ssl=1&quality=75" alt="激活茶叶行业的数字化转型任务。"></div><p align="center"><em>激活茶叶行业的数字化转型任务。</em></p>
 
 年底，本省就集中实施调控机制及展开计划等各项任务；优先茶业的构建和数据；展开已具备了条件的任务，如：建立太原茶品牌识别码、研究及建立茶叶种植、栽培、采摘、加工的技术咨询聊天机器人。
 
@@ -972,8 +894,6 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 
 標籤：茶叶行业、数字化转型、品牌识别码、数据
 
-> 原文出處：[激活茶叶行业的数字化转型任务](https://cn.baothainguyen.vn/%E6%BF%80%E6%B4%BB%E8%8C%B6%E5%8F%B6%E8%A1%8C%E4%B8%9A%E7%9A%84%E6%95%B0%E5%AD%97%E5%8C%96%E8%BD%AC%E5%9E%8B%E4%BB%BB%E5%8A%A1)｜授權：版權屬太原廣播電視報（太原省）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 推进农村旅游的发展
@@ -982,7 +902,7 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 
 太原省人委会今日颁行了2026-2030年阶段的农村旅游发展计划，旨在创造就业机会、提高人民的收入、为建设可持续的新农村做出贡献。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-09-04%2F3770ef57-ec4f-4d9a-b6c2-05b47370022e_khai-thac1-20251205191617.jpg&q=75" alt="推进农村旅游的发展。"></div><p align="center"><em>推进农村旅游的发展。</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-09-04/3770ef57-ec4f-4d9a-b6c2-05b47370022e_khai-thac1-20251205191617.jpg?w=1200&ssl=1&quality=75" alt="推进农村旅游的发展。"></div><p align="center"><em>推进农村旅游的发展。</em></p>
 
 本省制定了社区旅游、生态旅游和农业体验旅游的发展；形成与茶文化、茶区、“一乡一品”
 
@@ -994,8 +914,6 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 
 標籤：农村旅游、生态旅游、民族文化、旅游景点
 
-> 原文出處：[推进农村旅游的发展](https://cn.baothainguyen.vn/%E6%8E%A8%E8%BF%9B%E5%86%9C%E6%9D%91%E6%97%85%E6%B8%B8%E7%9A%84%E5%8F%91%E5%B1%95)｜授權：版權屬太原廣播電視報（太原省）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 万春坊步行街的落成仪式
@@ -1004,13 +922,11 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 
 近日，万春坊地区景观空间亮点的步行街的落成仪式正式举行。出席此仪式的有党中央执委会委员、太原省委副书记、省人委会省长王国俊，省委常务委员会各委员，省人民议会、省人委会、省祖国阵线委员会的领导人，等。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-09-04%2F565a9f54-6051-4519-8110-41b189d4cbfa_2847472f-dc24-4ab0-bfa2-3b85378955f4-pho-di-bo2.jpg&q=75" alt="万春坊步行街的长度为300米。"></div><p align="center"><em>万春坊步行街的长度为300米。</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-09-04/565a9f54-6051-4519-8110-41b189d4cbfa_2847472f-dc24-4ab0-bfa2-3b85378955f4-pho-di-bo2.jpg?w=1200&ssl=1&quality=75" alt="万春坊步行街的长度为300米。"></div><p align="center"><em>万春坊步行街的长度为300米。</em></p>
 
 个摊位、以满足饮食需求。这条街期望将为市民和游客带来许多独特的街头艺术表演，在一个宽敞和现代的新文化空间的丰富多样的活动。步行街的试点举办活动将创造一个健康的社区生活、与令人印象深刻的商贸服务相结合的环境。这就是一个具有重要意义的、标志着整个政治系统在保持及发挥当地现有优势的努力的重大活动之一；为推动万春坊地区的夜间经济发展、并创造景观的亮点等作出贡献。
 
 標籤：万春坊、步行街、文化空间、夜间经济
-
-> 原文出處：[万春坊步行街的落成仪式](https://cn.baothainguyen.vn/%E4%B8%87%E6%98%A5%E5%9D%8A%E6%AD%A5%E8%A1%8C%E8%A1%97%E7%9A%84%E8%90%BD%E6%88%90%E4%BB%AA%E5%BC%8F)｜授權：版權屬太原廣播電視報（太原省）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1020,12 +936,10 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 
 目前，太原省的桂树面积为11600多公顷、八角的为3400多公顷。这是具有高经济价值的、适宜自然条件的，并在朝着商品化生产方向发展的作物。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-09-04%2Ff33814e0-f5a4-4b8a-8272-6076297a0ac2_que-huong-cach-mang-vuon-len-nho-trong-rung-170640-9-215324-165144-345-202953.jpg&q=75" alt="太原省发展桂树、八角的集中种植区。"></div><p align="center"><em>太原省发展桂树、八角的集中种植区。</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.baothainguyen.vn/w2000/images/2026-09-04/f33814e0-f5a4-4b8a-8272-6076297a0ac2_que-huong-cach-mang-vuon-len-nho-trong-rung-170640-9-215324-165144-345-202953.jpg?w=1200&ssl=1&quality=75" alt="太原省发展桂树、八角的集中种植区。"></div><p align="center"><em>太原省发展桂树、八角的集中种植区。</em></p>
 
 对于桂树，本省定向将形成桂树集中种植区，目标至
 
 亿越盾。发展桂树、八角的集中原料区将为朝着商品化方向进行栽培，把生产与加工和销售相结合，从而提高作物的经济价值、增加收入创造条件。
 
 標籤：桂树、八角、集中种植区、经济价值
-
-> 原文出處：[发展桂树、八角的集中种植区](https://cn.baothainguyen.vn/%E5%8F%91%E5%B1%95%E6%A1%82%E6%A0%91-%E5%85%AB%E8%A7%92%E7%9A%84%E9%9B%86%E4%B8%AD%E7%A7%8D%E6%A4%8D%E5%8C%BA)｜授權：版權屬太原廣播電視報（太原省）及公眾｜自動轉載整理，如有出入以原文為準

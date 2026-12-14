@@ -62,8 +62,6 @@ Stephen表示，跨國公司或許能夠安排員工在海外工作，但規模�
 
 DW中文有 Instagram ！歡迎搜尋 dw.chinese ，看更多深入淺出的圖文與影音報導。
 
-> 原文出處：[美國H-1B簽證門檻提高、向高薪人才傾斜 中國留學生求職難上加難](https://www.dw.com/zh-hant/h-1b%E6%94%BF%E7%AD%96%E6%94%B6%E7%B7%8A-%E8%8F%AF%E4%BA%BA%E7%A7%91%E6%8A%80%E4%BA%BA%E6%89%8D%E7%9A%84%E7%BE%8E%E5%9C%8B%E5%A4%A2%E8%BF%8E%E4%BE%86%E8%87%B3%E6%9A%97%E6%99%82%E5%88%BB/a-80216026)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 赴美留學的人數減少 一些學生改赴中國 原因何在？
@@ -112,8 +110,6 @@ NAFSA與國際教育科技公司JB International合作開展的一項研究發�
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
-> 原文出處：[赴美留學的人數減少 一些學生改赴中國 原因何在？](https://www.dw.com/zh-hant/%E8%B5%B4%E7%BE%8E%E7%95%99%E5%AD%B8%E7%9A%84%E4%BA%BA%E6%95%B8%E6%B8%9B%E5%B0%91-%E4%B8%80%E4%BA%9B%E5%AD%B8%E7%94%9F%E6%94%B9%E8%B5%B4%E4%B8%AD%E5%9C%8B-%E5%8E%9F%E5%9B%A0%E4%BD%95%E5%9C%A8/a-79961436)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 美國收緊多類簽證規定 中國記者和留學生首當其沖
@@ -154,7 +150,41 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
-> 原文出處：[美國收緊多類簽證規定 中國記者和留學生首當其沖](https://www.dw.com/zh-hant/%E7%BE%8E%E5%9C%8B%E6%94%B6%E7%B7%8A%E5%A4%9A%E9%A1%9E%E7%B0%BD%E8%AD%89%E8%A6%8F%E5%AE%9A-%E4%B8%AD%E5%9C%8B%E8%A8%98%E8%80%85%E5%92%8C%E7%95%99%E5%AD%B8%E7%94%9F%E9%A6%96%E7%95%B6%E5%85%B6%E6%B2%96/a-78009008)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
+
+---
+### 涉間諜罪在中國獲刑 日本藥企前高管刑滿獲釋 曾震動在華日企
+
+*2026-12-14 10:51｜德聞*
+
+日本外務省周一表示，一名自2023年起在中國被扣押的日本公民刑滿獲釋、返回日本。據日媒報導，此人此前因被認定「從事間諜活動」在中國被判入獄，原本為藥企高管，曾在「中國日本商會」擔任要職，其被拘一事曾給在華開展業務的日企帶來衝擊。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F60884838_605.jpg&q=75" alt="圖為日本和中國國旗以及裂痕"></div><p align="center"><em>圖為日本和中國國旗以及裂痕</em></p>
+
+日本共同社的報導指出，此人曾擔任安斯泰來駐華公司的高管，是資深派駐人員，還「擔任過由在華日企等組成的『中國日本商會』的要職，其被拘一事給日本政府以及在華開展業務的日企帶來了衝擊」。 圖片來源： daniel0Z/Zoonar/picture alliance
+
+（德國之聲中文網）據日本共同社報導，這名日本公民曾在日本製藥企業安斯泰來（Astellas Pharma）工作，此前 因被認定從事間諜活動 而在中國獲刑。
+
+日本外務省在給法新社的一份聲明中表示：「我們已確認，該名日本公民於2023年3月在北京被中國當局拘押，2025年7月被判處三年零六個月有期徒刑，於今年12月14日服刑期滿，並於同日返回日本。」
+
+據日本廣播協會（NHK）報導，日本駐華大使金杉憲治轉述了該名日本公民的話，稱他在回到日本後感到「由衷地鬆了一口氣」。該名日本公民通過日本駐華大使表示：「對於在此期間給予我支持的所有人，我深表感謝。」
+
+金杉憲治大使未透露此人的姓名，但他表示，該名日本公民在被拘押期間長期處於「嚴苛的環境」中，對此他感到遺憾。
+
+據法新社報導，該名被扣押者在中國工作了20年。
+
+據日本共同社報導，此人是一名60多歲的男子，曾經擔任安斯泰來當地公司的高管，是資深派駐人員。在2023年3月被拘留時，他正要結束在華任期、返回日本。該男子還曾「擔任過由在華日企等組成的『中國日本商會』的要職。 其被拘一事給日本政府以及在華開展業務的日企帶來了衝擊」。
+
+共同社報導也指出，日本政府此前一直要求中方提前釋放該男子，但中方未予回應。
+
+據日本政府統計， 自2014年中國實施《反間諜法》以來，已有17名日本公民在中國被扣押。 目前仍有4人在押。
+
+延伸閱讀： 中國拘捕一名日本教授 指控從事間諜活動
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
 
 ---
@@ -202,8 +232,6 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
-> 原文出處：[共同對德國選擇黨「說不」](https://www.dw.com/zh-hant/%E6%95%B8%E8%90%AC%E4%BA%BA%E8%B5%B0%E4%B8%8A%E8%A1%97%E9%A0%AD%E6%8A%97%E8%AD%B0%E5%BE%B7%E5%9C%8B%E9%81%B8%E6%93%87%E9%BB%A8/a-80212647)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 德國外長瓦德富爾喊話北京：中國也要考慮我們的核心利益，是時候向普丁發出明確訊號了
@@ -233,8 +261,6 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
-
-> 原文出處：[德國外長瓦德富爾喊話北京：中國也要考慮我們的核心利益，是時候向普丁發出明確訊號了](https://www.dw.com/zh-hant/%E5%BE%B7%E5%9C%8B%E5%A4%96%E9%95%B7%E8%A8%AA%E8%8F%AF%E6%AD%B8%E4%BE%86%E5%96%8A%E8%A9%B1%E4%B8%AD%E5%9C%8B%E6%98%AF%E6%99%82%E5%80%99%E5%90%91%E6%99%AE%E4%B8%81%E7%99%BC%E5%87%BA%E6%98%8E%E7%A2%BA%E8%A8%8A%E8%99%9F%E4%BA%86/a-80212199)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -283,8 +309,6 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
-
-> 原文出處：[新疆羈押死亡事件：洩露警方文件記錄294起案例 專家稱實際數字或遠高於此](https://www.dw.com/zh-hant/%E6%96%B0%E7%96%86%E7%BE%88%E6%8A%BC%E6%AD%BB%E4%BA%A1%E4%BA%8B%E4%BB%B6%E7%A0%94%E7%A9%B6%E5%B0%8F%E7%B5%84%E6%95%B4%E7%90%86%E5%87%BA294%E8%B5%B7%E6%A1%88%E4%BE%8B/a-80212848)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -350,8 +374,6 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
-> 原文出處：[梁傑財募捐行動已獲1200萬善款 全美各地集會呼籲嚴懲凶手](https://www.dw.com/zh-hant/%E5%85%A8%E7%BE%8E%E5%90%84%E5%9C%B0%E9%9B%86%E6%9C%83%E7%B7%AC%E6%87%B7%E9%81%87%E5%AE%B3%E8%8F%AF%E4%BA%BA-%E5%91%BC%E7%B1%B2%E5%9A%B4%E6%87%B2%E5%87%B6%E6%89%8B/a-80212318)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### G20峰會：川普将設晚宴歡迎習近平來訪
@@ -397,8 +419,6 @@ G20峰會：白宮為「川習會」降低預期 圖片來源： Doug Mills/REUT
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
-
-> 原文出處：[G20峰會：川普将設晚宴歡迎習近平來訪](https://www.dw.com/zh-hant/g20%E5%B3%B0%E6%9C%83%E7%99%BD%E5%AE%AE%E7%82%BA%E5%B7%9D%E7%BF%92%E6%9C%83%E9%99%8D%E4%BD%8E%E9%A0%90%E6%9C%9F/a-80211674)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -472,8 +492,6 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
-> 原文出處：[塞爾維亞巴裡奇軍工廠爆炸 當局疏散全鎮居民](https://www.dw.com/zh-hant/%E5%A1%9E%E7%88%BE%E7%B6%AD%E4%BA%9E%E7%82%B8%E8%97%A5%E5%BB%A0%E5%9A%B4%E9%87%8D%E7%88%86%E7%82%B8-%E8%87%B3%E5%B0%9113%E6%AD%BB-%E9%80%BE1800%E4%BA%BA%E5%82%B7/a-80209004)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### DeepSeek尋求2500億美元IPO估值，擬2月前申請科創板上市
@@ -515,8 +533,6 @@ DeepSeek在2025年1月發布R1模型，震動全球科技和金融市場。該�
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
-
-> 原文出處：[DeepSeek尋求2500億美元IPO估值，擬2月前申請科創板上市](https://www.dw.com/zh-hant/deepseek%E6%B2%96%E5%88%BA%E7%A7%91%E5%89%B5%E6%9D%BF-%E4%BC%B0%E5%80%BC%E7%9B%AE%E6%A8%992500%E5%84%84%E7%BE%8E%E5%85%83/a-80191197)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -570,8 +586,6 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
-> 原文出處：[普丁會失去平壤後援嗎？](https://www.dw.com/zh-hant/%E4%B8%AD%E6%9C%9D%E9%9D%A0%E6%94%8F-%E6%99%AE%E4%B8%81%E6%9C%83%E5%A4%B1%E5%8E%BB%E5%B9%B3%E5%A3%A4%E5%BE%8C%E6%8F%B4%E5%97%8E/a-80203204)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 鴿糞壓壞漢堡中央火車站天花板　德國如何應對城市鴿患？
@@ -607,8 +621,6 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
-
-> 原文出處：[鴿糞壓壞漢堡中央火車站天花板　德國如何應對城市鴿患？](https://www.dw.com/zh-hant/%E5%BE%B7%E5%9C%8B%E6%BC%A2%E5%A0%A1%E7%81%AB%E8%BB%8A%E7%AB%99%E5%A4%A9%E8%8A%B1%E6%9D%BF%E9%81%AD%E9%B4%BF%E7%B3%9E%E5%A3%93%E5%A3%9E/a-80200234)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -709,8 +721,6 @@ Jackey告訴DW，參與白紙的記憶「又開始清楚一些了」。「當時
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
-
-> 原文出處：[給記憶打包歸檔：「白紙運動」紀錄片導演周子傑的創傷日記](https://www.dw.com/zh-hant/%E6%94%BF%E6%B2%BB%E6%8A%91%E9%AC%B1%E5%83%8F%E9%BC%BB%E7%82%8E%E5%A6%82%E5%BD%B1%E9%9A%A8%E5%BD%A2%E5%B0%88%E8%A8%AA%E4%B8%AD%E5%9C%8B%E7%B4%80%E9%8C%84%E7%89%87%E5%B0%8E%E6%BC%94%E5%91%A8%E5%AD%90%E5%82%91/a-80197391)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -874,8 +884,6 @@ DW：你很常跟媒體訴說這段記憶與經歷，甚至自己寫了書。反
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
-> 原文出處：[專訪前中國官媒主播成蕾：國安監獄1154天如何「精神翻牆」？](https://www.dw.com/zh-hant/%E5%B0%88%E8%A8%AA%E6%88%90%E8%95%BE%E6%88%91%E4%B8%8D%E8%83%BD%E8%AE%93%E4%B8%AD%E5%9C%8B%E7%9B%A3%E7%8D%84%E7%9A%84%E6%95%85%E4%BA%8B%E6%B2%92%E4%BA%BA%E7%9F%A5%E9%81%93/a-80186090)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 德國選擇黨西格蒙德：首位極右翼州長如何營銷自己的網路形象，有哪些政治主張
@@ -938,8 +946,6 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
-> 原文出處：[德國選擇黨西格蒙德：首位極右翼州長如何營銷自己的網路形象，有哪些政治主張](https://www.dw.com/zh-hant/%E5%BE%9E%E9%8A%B7%E5%94%AE%E5%93%A1%E5%88%B0%E9%A6%96%E4%BD%8D%E5%BE%B7%E5%9C%8B%E9%81%B8%E6%93%87%E9%BB%A8%E5%B7%9E%E9%95%B7%E8%A5%BF%E6%A0%BC%E8%92%99%E5%BE%B7%E4%BD%95%E8%A8%B1%E4%BA%BA%E4%B9%9F/a-80178784)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 牆外文摘：買台灣或打台灣都太貴，所以中共選擇騙——國共聯手輔選的三部曲
@@ -985,8 +991,6 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
-
-> 原文出處：[牆外文摘：買台灣或打台灣都太貴，所以中共選擇騙——國共聯手輔選的三部曲](https://www.dw.com/zh-hant/%E7%89%86%E5%A4%96%E6%96%87%E6%91%98%E9%A8%99%E5%8F%B0%E7%81%A3%E7%82%BA%E4%BB%80%E9%BA%BC%E6%AF%94%E6%89%93%E5%8F%B0%E7%81%A3%E6%9B%B4%E5%8A%83%E7%AE%97/a-80211789)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1084,8 +1088,6 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
-> 原文出處：[長平觀察：川普称為梁傑財致電習近平，北京則操弄此類案件的輿論宣傳](https://www.dw.com/zh-hant/%E9%95%B7%E5%B9%B3%E8%A7%80%E5%AF%9F%E7%BF%92%E8%BF%91%E5%B9%B3%E6%9C%83%E5%92%8C%E5%B7%9D%E6%99%AE%E8%81%8A%E6%A2%81%E5%82%91%E8%B2%A1%E6%A1%88%E5%97%8E/a-80209069)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 德語媒體：面對中美 歐洲必須回擊
@@ -1131,8 +1133,6 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
-
-> 原文出處：[德語媒體：面對中美 歐洲必須回擊](https://www.dw.com/zh-hant/%E5%BE%B7%E8%AA%9E%E5%AA%92%E9%AB%94%E9%9D%A2%E5%B0%8D%E4%B8%AD%E7%BE%8E%E9%9C%B8%E5%87%8C-%E6%AD%90%E6%B4%B2%E4%B8%8D%E5%86%8D%E5%BF%8D%E6%B0%A3%E5%90%9E%E8%81%B2/a-80192342)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1181,8 +1181,6 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
-
-> 原文出處：[德語媒體：張國清——從上海走向權力中心？](https://www.dw.com/zh-hant/%E5%BE%B7%E8%AA%9E%E5%AA%92%E9%AB%94%E5%BC%B5%E5%9C%8B%E6%B8%85%E5%BE%9E%E4%B8%8A%E6%B5%B7%E8%B5%B0%E5%90%91%E6%AC%8A%E5%8A%9B%E4%B8%AD%E5%BF%83/a-80182570)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1236,8 +1234,6 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
-> 原文出處：[德語媒體：從無人機到作戰機器人 - 珠海航展上的中國軍事技術](https://www.dw.com/zh-hant/%E5%BE%B7%E8%AA%9E%E5%AA%92%E9%AB%94%E5%BE%9E%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95%E7%9C%8B%E4%B8%AD%E5%9C%8B%E8%BB%8D%E5%8A%9B/a-80169973)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 德語媒體：華盛頓對華鷹派重佔上風
@@ -1284,8 +1280,6 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
-> 原文出處：[德語媒體：華盛頓對華鷹派重佔上風](https://www.dw.com/zh-hant/%E5%BE%B7%E8%AA%9E%E5%AA%92%E9%AB%94%E8%8B%B1%E5%81%89%E9%81%94%E9%86%9C%E8%81%9E%E5%A3%AF%E5%A4%A7%E4%BA%86%E8%8F%AF%E7%9B%9B%E9%A0%93%E5%B0%8D%E8%8F%AF%E9%B7%B9%E6%B4%BE/a-80161343)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 日本人氣小獼猴Punchi病逝 心愛玩偶陪伴最後一程
@@ -1328,8 +1322,6 @@ Punch的故事打動許多民眾，吸引大批遊客前往動物園 圖片來�
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
-> 原文出處：[日本人氣小獼猴Punchi病逝 心愛玩偶陪伴最後一程](https://www.dw.com/zh-hant/%E5%BE%9E%E9%81%AD%E6%AF%8D%E7%8C%B4%E9%81%BA%E6%A3%84%E5%88%B0%E6%94%B6%E7%8D%B2%E5%85%A8%E7%90%83%E5%AF%B5%E6%84%9B-%E6%97%A5%E6%9C%AC%E5%B0%8F%E7%8D%BC%E7%8C%B4punch%E7%97%85%E9%80%9D/a-80200225)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 時事通訊登記
@@ -1337,8 +1329,6 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 *2012-02-04 11:34*
 
 歡迎進入德國之聲時事通訊服務。您可以在此登記訂閱所有的時事通訊。
-
-> 原文出處：[時事通訊登記](https://www.dw.com/zh-hant/%E6%99%82%E4%BA%8B%E9%80%9A%E8%A8%8A%E7%99%BB%E8%A8%98/a-15718269)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1494,8 +1484,6 @@ You can contact DW's data protection officer and data protection supervision at
 
 Deutsche Welle Kurt-Schumacher-Strasse 3 53113 Bonn T. +49.228.429-0
 
-> 原文出處：[Data Privacy Policy](https://www.dw.com/zh-hant/european-union-general-data-protection-regulation-gdpr-valid-may-25-2018/a-66186039)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Legal notice
@@ -1513,8 +1501,6 @@ Value Added Tax identification number: DE123052407
 Legally represented by the .
 
 This legal notice extends to the social media profiles of Deutsche Welle.
-
-> 原文出處：[Legal notice](https://www.dw.com/zh-hant/legal-notice/a-66186090)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1586,8 +1572,6 @@ You can also contact us by mail or telephone:
 
 Kurt-Schumacher-Str. 3 53113 Bonn Germany T +49.228.429 - 0
 
-> 原文出處：[Accessibility statement](https://www.dw.com/zh-hant/accessibility-statement/a-66186627)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 在華被押美國學者之妻：所有希望都寄託在川普身上
@@ -1636,8 +1620,6 @@ Kurt-Schumacher-Str. 3 53113 Bonn Germany T +49.228.429 - 0
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
-> 原文出處：[在華被押美國學者之妻：所有希望都寄託在川普身上](https://www.dw.com/zh-hant/%E7%BE%8E%E5%9C%8B%E5%AD%B8%E8%80%85%E5%9C%A8%E8%8F%AF%E9%81%AD%E7%BE%88%E6%8A%BC%E6%95%B8%E6%9C%88-%E5%85%B6%E5%A6%BB%E5%AF%84%E6%9C%9B%E5%B7%9D%E7%BF%92%E6%9C%83/a-80208522)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 日本首相高市早苗在APEC遇冷 專家預期中日關係將保持低溫
@@ -1683,8 +1665,6 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
-
-> 原文出處：[日本首相高市早苗在APEC遇冷 專家預期中日關係將保持低溫](https://www.dw.com/zh-hant/%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97apec%E9%81%AD%E5%86%B7%E9%81%87-%E4%B8%AD%E6%97%A5%E9%97%9C%E4%BF%82%E4%BD%95%E5%8E%BB%E4%BD%95%E5%BE%9E/a-80036153)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1744,8 +1724,6 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
-> 原文出處：[不到兩周急劇逆轉——英偉達董事會恢復黃仁勳CEO職務，川普称"正確且恰當的決定"](https://www.dw.com/zh-hant/%E8%8B%B1%E5%81%89%E9%81%94%E5%AE%A3%E4%BD%88%E9%BB%83%E4%BB%81%E5%8B%B3%E5%8D%B3%E5%88%BB%E5%BE%A9%E4%BB%BB%E9%A6%96%E5%B8%AD%E5%9F%B7%E8%A1%8C%E5%AE%98/a-80022108)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 德國不同意兩兆欧元的歐盟財政預算 降低後德國仍然嫌太高
@@ -1777,8 +1755,6 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
-
-> 原文出處：[德國不同意兩兆欧元的歐盟財政預算 降低後德國仍然嫌太高](https://www.dw.com/zh-hant/%E5%BE%B5%E6%94%B6%E6%95%B8%E5%AD%97%E7%A8%85%E6%8C%BD%E6%95%91%E6%AD%90%E7%9B%9F%E9%A0%90%E7%AE%97-%E5%BE%B7%E5%9C%8B%E4%BB%8D%E7%84%B6%E4%B8%8D%E6%BB%BF%E6%84%8F/a-80013029)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1824,8 +1800,6 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
-> 原文出處：[德國外長中國一日行：呼籲平等市場準入 敦促北京推動俄烏停戰](https://www.dw.com/zh-hant/%E5%BE%B7%E5%9C%8B%E5%A4%96%E9%95%B7%E4%B8%AD%E5%9C%8B%E4%B8%80%E6%97%A5%E8%A1%8C%E5%91%BC%E7%B1%B2%E5%85%AC%E5%B9%B3%E5%B8%82%E5%A0%B4%E6%BA%96%E5%85%A5%E4%B8%A6%E4%BF%83%E4%BF%84%E5%81%9C%E6%88%B0/a-80158131)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 牆外文摘：國民黨守住雙北卻失掉中台灣，北京的地方協力網路已難以為繼
@@ -1863,8 +1837,6 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 DW 中文有 Instagram ！歡迎搜尋 dw.chinese ，看更多深入淺出的圖文與影音報導。
-
-> 原文出處：[牆外文摘：國民黨守住雙北卻失掉中台灣，北京的地方協力網路已難以為繼](https://www.dw.com/zh-hant/%E7%89%86%E5%A4%96%E6%96%87%E6%91%98%E4%BB%A5%E7%B6%93%E4%BF%83%E7%B5%B1%E7%82%BA%E4%BB%80%E9%BA%BC%E5%A4%B1%E9%9D%88%E4%BA%86/a-80151861)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1916,8 +1888,6 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese ，看更多深入淺出的圖
 
 DW 中文有 Instagram ！歡迎搜尋 dw.chinese ，看更多深入淺出的圖文與影音報導。
 
-> 原文出處：[要求取消對中國人免簽 韓國超5萬人聯署](https://www.dw.com/zh-hant/%E8%A6%81%E6%B1%82%E5%8F%96%E6%B6%88%E5%B0%8D%E4%B8%AD%E5%9C%8B%E4%BA%BA%E5%85%8D%E7%B0%BD-%E9%9F%93%E5%9C%8B%E8%B6%855%E8%90%AC%E4%BA%BA%E8%81%AF%E7%BD%B2/a-79259078)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 艾未未：希望回到中國
@@ -1945,8 +1915,6 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese ，看更多深入淺出的圖
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
-
-> 原文出處：[艾未未：希望回到中國](https://www.dw.com/zh-hant/%E8%89%BE%E6%9C%AA%E6%9C%AA%E5%B8%8C%E6%9C%9B%E5%9B%9E%E5%88%B0%E4%B8%AD%E5%9C%8B/a-78332753)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1977,8 +1945,6 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 DW 中文有 Instagram ！歡迎搜尋 dw.chinese ，看更多深入淺出的圖文與影音報導。
-
-> 原文出處：[爆炸、吶喊、沖鋒聲此起彼落 中國「紅色旅遊景點「推出歷史戰爭體驗](https://www.dw.com/zh-hant/%E7%88%86%E7%82%B8%E5%90%B6%E5%96%8A%E6%B2%96%E9%8B%92%E8%81%B2%E6%AD%A4%E8%B5%B7%E5%BD%BC%E8%90%BD-%E4%B8%AD%E5%9C%8B%E7%B4%85%E8%89%B2%E6%97%85%E9%81%8A%E6%99%AF%E9%BB%9E%E6%8E%A8%E5%87%BA%E6%AD%B7%E5%8F%B2%E6%88%B0%E7%88%AD%E9%AB%94%E9%A9%97/a-78260505)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2026,8 +1992,6 @@ Megaspeed稱，這名高管從未為該公司工作過，也沒有權限代表�
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
-> 原文出處：[黃仁勳再受國會質詢 宣佈英偉達推出計畫 防範晶片流向中國](https://www.dw.com/zh-hant/%E8%8B%B1%E5%81%89%E9%81%94%E6%8E%A8%E5%87%BA%E9%98%B2%E7%AF%84%E6%99%B6%E7%89%87%E8%B5%B0%E7%A7%81%E6%8E%AA%E6%96%BD-%E7%BE%8E%E5%9C%8B%E6%9C%83%E8%AD%B0%E5%93%A1%E7%8C%9B%E7%83%88%E6%8A%A8%E6%93%8A/a-80199516)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 歐盟擬推「斷電開關」可更快禁止進口，北京：將堅決維護自身正當權益
@@ -2073,8 +2037,6 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
-
-> 原文出處：[歐盟擬推「斷電開關」可更快禁止進口，北京：將堅決維護自身正當權益](https://www.dw.com/zh-hant/%E4%B8%8D%E9%BB%9E%E5%90%8D%E5%8A%8D%E6%8C%87%E4%B8%AD%E5%9C%8B-%E6%AD%90%E7%9B%9F%E4%BB%8A%E6%8E%A8%E6%96%B7%E9%9B%BB%E9%96%8B%E9%97%9C%E8%B2%BF%E6%98%93%E5%B7%A5%E5%85%B7/a-80180562)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2124,8 +2086,6 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
-> 原文出處：[大眾汽車高層在是否將中國開發的低成本軟體引入歐洲的問題上存在分歧。這凸顯了該公司在竭力削減成本之際，其技術戰略在內部所出現的裂痕。](https://www.dw.com/zh-hant/%E6%B6%88%E6%81%AF%E4%BA%BA%E5%A3%AB%E5%A4%A7%E7%9C%BE%E5%85%AC%E5%8F%B8%E9%AB%98%E5%B1%A4%E5%B0%B1%E5%9C%A8%E6%AD%90%E6%B4%B2%E4%BD%BF%E7%94%A8%E4%B8%AD%E5%9C%8B%E8%BB%9F%E9%AB%94%E4%B8%80%E4%BA%8B%E7%88%86%E7%99%BC%E5%9A%B4%E9%87%8D%E5%88%86%E6%AD%A7/a-80169405)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 德國商會最新問卷 德企希望加大投資中國 不單是為銷售市場 更是為保持全球競爭力
@@ -2159,8 +2119,6 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
-
-> 原文出處：[德國商會最新問卷 德企希望加大投資中國 不單是為銷售市場 更是為保持全球競爭力](https://www.dw.com/zh-hant/%E9%80%86%E9%A2%A8%E8%80%8C%E4%B8%8A%E5%BE%B7%E4%BC%81%E5%8A%A0%E5%A4%A7%E6%8A%95%E8%B3%87%E4%B8%AD%E5%9C%8B/a-80157440)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2217,8 +2175,6 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
-
-> 原文出處：[中國加入世貿是否是個戰略錯誤？25年來正反雙方持續論辯](https://www.dw.com/zh-hant/%E4%B8%AD%E5%9C%8B%E5%85%A5%E4%B8%9625%E5%B9%B4%E5%88%A9%E5%BC%8A%E4%B9%8B%E8%BE%AF%E8%88%87%E5%85%A8%E7%90%83%E8%B2%BF%E6%98%93%E7%A7%A9%E5%BA%8F%E4%B9%8B%E8%AE%8A/a-80192771)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2302,8 +2258,6 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
-> 原文出處：[川普削減風能太陽能支持，美國新增電力裝機卻九成以上來自可再生能源，「陽光和風不必經過霍爾木茲海峽」](https://www.dw.com/zh-hant/%E5%B7%9D%E6%99%AE%E5%8A%9B%E6%8C%BA%E5%8C%96%E7%9F%B3%E8%83%BD%E6%BA%90-%E7%BE%8E%E5%9C%8B%E7%B6%A0%E8%89%B2%E9%9B%BB%E5%8A%9B%E5%8D%BB%E9%80%86%E5%8B%A2%E5%A4%A7%E6%BC%B2/a-80120709)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 轉向國產晶片也恐跟不上，騰訊總裁稱美國新規「讓中國所有人都倒退了」
@@ -2363,8 +2317,6 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖文與影音報導。
-
-> 原文出處：[轉向國產晶片也恐跟不上，騰訊總裁稱美國新規「讓中國所有人都倒退了」](https://www.dw.com/zh-hant/%E7%BE%8E%E5%9C%8B%E5%B0%81%E5%A0%B5%E6%B5%B7%E5%A4%96%E7%AE%97%E5%8A%9B-%E9%A8%B0%E8%A8%8A%E7%B8%BD%E8%A3%81%E7%A8%B1%E8%AE%93%E4%B8%AD%E5%9C%8B%E6%89%80%E6%9C%89%E4%BA%BA%E9%83%BD%E5%80%92%E9%80%80%E4%BA%86/a-80117054)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2428,8 +2380,6 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖�
 
 DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖文與影音報導。
 
-> 原文出處：[巴菲特去世 成為股市傳奇人物 始終生活相對儉樸並樂於捐贈](https://www.dw.com/zh-hant/%E5%B7%B4%E8%8F%B2%E7%89%B996%E6%AD%B2%E5%8E%BB%E4%B8%96-%E6%9C%89%E5%A5%A7%E9%A6%AC%E5%93%88%E5%85%88%E7%9F%A5%E4%B9%8B%E7%A8%B1/a-80116972)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### Swatch廣告「瞇瞇眼」惹議下架 中網友怒轟
@@ -2455,8 +2405,6 @@ Swatch近日下架一則亞裔模特兒兒拉眼角做眯眯眼樣子的廣告�
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖文與影音報導。
-
-> 原文出處：[Swatch廣告「瞇瞇眼」惹議下架 中網友怒轟](https://www.dw.com/zh-hant/swatch%E5%BB%A3%E5%91%8A%E7%9E%87%E7%9E%87%E7%9C%BC%E6%83%B9%E8%AD%B0%E4%B8%8B%E6%9E%B6-%E4%B8%AD%E7%B6%B2%E5%8F%8B%E6%80%92%E8%BD%9F/a-73698105)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2546,8 +2494,6 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖�
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
-> 原文出處：[作品被剽竊 兩位電影人將打假經歷拍成紀錄片獲獎](https://www.dw.com/zh-hant/%E4%BD%9C%E5%93%81%E8%A2%AB%E5%89%BD%E7%AB%8A-%E5%85%A9%E4%BD%8D%E9%9B%BB%E5%BD%B1%E4%BA%BA%E5%B0%87%E6%89%93%E5%81%87%E7%B6%93%E6%AD%B7%E6%8B%8D%E6%88%90%E7%B4%80%E9%8C%84%E7%89%87%E7%8D%B2%E7%8D%8E/a-80066616)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 柏林牆倒塌37年：我們還有多分裂？
@@ -2617,5 +2563,3 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖文與影音報導。
-
-> 原文出處：[柏林牆倒塌37年：我們還有多分裂？](https://www.dw.com/zh-hant/%E6%9F%8F%E6%9E%97%E7%89%86%E5%80%92%E5%A1%8C37%E5%B9%B4%E4%B9%8B%E5%BE%8C-%E6%88%91%E5%80%91%E9%82%84%E6%9C%89%E5%A4%9A%E5%88%86%E8%A3%82/a-79899655)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準

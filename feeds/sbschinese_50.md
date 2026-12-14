@@ -60,8 +60,6 @@ Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
-> 原文出處：[【維州選舉】綠黨再下一城 19歲大學生創澳洲政壇紀錄](https://www.sbs.com.au/language/chinese/zh-hant/article/from-her-familys-pizza-shop-to-parliament-meet-australias-youngest-mp/zubcbcylp)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 【全球網絡安全危機】澳洲再有大型企業中招 多國政府及企業受波及
@@ -138,8 +136,6 @@ Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
-> 原文出處：[【全球網絡安全危機】澳洲再有大型企業中招 多國政府及企業受波及](https://www.sbs.com.au/language/chinese/zh-hant/article/cyber-attacks-cause-mass-disruption-worldwide-as-more-australian-companies-breached/3rfnvn8q6)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 【享年117歲】全球最長壽英國人瑞離世 曾在香港創辦幼兒學校
@@ -196,8 +192,6 @@ Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
-> 原文出處：[【享年117歲】全球最長壽英國人瑞離世 曾在香港創辦幼兒學校](https://www.sbs.com.au/language/chinese/zh-hant/article/ethel-caterham-worlds-oldest-person-dies-aged-117-in-england/3hw60fbk5)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 總理赴美出席G20峰會 將與科技巨頭商討網絡安全
@@ -253,8 +247,6 @@ Updated 12 December 2026 1:53 pm
 Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-> 原文出處：[總理赴美出席G20峰會 將與科技巨頭商討網絡安全](https://www.sbs.com.au/language/chinese/zh-hant/article/the-pm-will-travel-to-the-us-attending-the-g20-summit-and-discuss-cybersecurity-with-major-technology-companies/m6w0wnpps)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -352,8 +344,6 @@ Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
-> 原文出處：[財長警告明年經濟恐更差 專家教路慳錢應對2027年挑戰](https://www.sbs.com.au/language/chinese/zh-hant/article/australia-cost-of-living-economic-pain-jim-chalmers-household-finance-tips-2027/7jfsct1zy)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 美國投資大師「股神」巴菲特逝世 終年96歲
@@ -393,8 +383,6 @@ Source : AFP, Reuters
 Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-> 原文出處：[美國投資大師「股神」巴菲特逝世 終年96歲](https://www.sbs.com.au/language/chinese/zh-hant/article/us-billionaire-warren-buffett-dies-aged-96/b7l7j0q3p)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -466,8 +454,6 @@ Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
-> 原文出處：[難民權益組織批評政府年中經濟報告 削減移民權益如同「打劫」](https://www.sbs.com.au/language/chinese/zh-hant/article/myefo-2026-27-australia-visa-fee-hikes-onshore-surcharge-asylum-protection-appeals/oph1ed62g)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 澳洲華裔男子被控外國干預罪 涉為中國國安監視港人
@@ -514,8 +500,6 @@ Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
-> 原文出處：[澳洲華裔男子被控外國干預罪 涉為中國國安監視港人](https://www.sbs.com.au/language/chinese/zh-hant/article/australia-arrests-man-over-alleged-foreign-interference-for-china/w9w1hjq3j)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 向澳官員贈茶葉藏賄款 中企高管判監禁緩刑獲釋
@@ -560,8 +544,6 @@ Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
-> 原文出處：[向澳官員贈茶葉藏賄款 中企高管判監禁緩刑獲釋](https://www.sbs.com.au/language/chinese/zh-hant/article/chinese-national-pleads-guilty-to-trying-to-bribe-public-official-with-20-000/4a8welpbu)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 阿尔巴尼斯赴美出席G20峰会 网络安全与AI成重点议题
@@ -605,8 +587,6 @@ Published 12 December 2026 8:27 am
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 Share this with family and friends
-
-> 原文出處：[阿尔巴尼斯赴美出席G20峰会 网络安全与AI成重点议题](https://www.sbs.com.au/language/chinese/zh-hans/article/the-prime-minister-to-raise-cyber-security-and-artificial-intelligence-concerns-at-g20-summit-in-america/zuj6g5oqq)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -674,8 +654,6 @@ Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
-> 原文出處：[【極端高溫】全國多地發熱浪及山火警告 各州何時降溫？](https://www.sbs.com.au/language/chinese/zh-hant/article/temperatures-in-sydney-melbourne-brisbane-adelaide-as-heatwave-grows/jizl54pis)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 中國再延長對澳洲等49國免簽安排至2028年底
@@ -710,8 +688,6 @@ Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
-> 原文出處：[中國再延長對澳洲等49國免簽安排至2028年底](https://www.sbs.com.au/language/chinese/zh-hant/article/china-extends-visa-free-entry-for-australia-until-the-end-of-2028/vo4lkanu4)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 我們的團隊 - Meet the Cantonese team
@@ -737,8 +713,6 @@ Skip to article content
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 Share this with family and friends
-
-> 原文出處：[我們的團隊 - Meet the Cantonese team](https://www.sbs.com.au/language/chinese/zh-hant/article/meet-the-cantonese-team/zyzswxw37)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -779,8 +753,6 @@ Updated 9 December 2026 1:31 pm
 Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-> 原文出處：[全澳新冠感染急升 11月確診個案增至逾9,000宗](https://www.sbs.com.au/language/chinese/zh-hant/article/covid-19-infections-surge-across-australia-as-cases-rise-by-51-per-cent/vsz265aqi)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -831,8 +803,6 @@ Updated 27 August 2026 1:47 pm
 Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-> 原文出處：[日本知名藝術家草間彌生逝世 享年97歲](https://www.sbs.com.au/language/chinese/zh-hant/article/renowned-japanese-artist-kusama-yayoi-dies-at-97/j6xpu105r)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -895,8 +865,6 @@ By Niv Sadrolodabaee
 Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-> 原文出處：[「穿越海洋與火焰的旅程」：澳洲各界悼念羅伯茨的文化貢獻](https://www.sbs.com.au/language/chinese/zh-hant/article/a-journey-through-ocean-and-fire-australia-remembers-rhoda-roberts-for-her-powerful-work/p0czqt16x)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -982,7 +950,7 @@ SBS 常駐長老羅伯茨於 2016 年因對表演藝術的卓越貢獻獲頒澳�
 
 她亦製作每周一期的全國節目《Deadly Voices from the House》(2016)，並推動 2016 年 Songlines 計畫，該計畫用原住民藝術作品點亮了歌劇院的帆形結構，以 Badu Gili 投影。該計畫於 2018 年全國原住民及島民周 (NAIDOC) 前夕啟動，每天以原住民藝術作品點亮歌劇院東側的貝內隆帆形結構。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fa6%2Ffd%2F343f50be4ca8aa377243e3ef0d64%2Ffirst-in-line-presenters.jpg&q=75" alt="A female news anchor in an orange-and-black blazer sits next to a male anchor in a suit. There&#x27;s an Indigenous logo with &quot;First in Line&quot; written at the bottom, behind them."></div><p align="center"><em>A female news anchor in an orange-and-black blazer sits next to a male anchor in a suit. There&#x27;s an Indigenous logo with &quot;First in Line&quot; written at the bottom, behind them.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fa6%2Ffd%2F343f50be4ca8aa377243e3ef0d64%2Ffirst-in-line-presenters.jpg&q=75" alt="A female news anchor in an orange-and-black blazer sits next to a male anchor in a suit. There's an Indigenous logo with &quot;First in Line&quot; written at the bottom, behind them."></div><p align="center"><em>A female news anchor in an orange-and-black blazer sits next to a male anchor in a suit. There&#x27;s an Indigenous logo with &quot;First in Line&quot; written at the bottom, behind them.</em></p>
 
 羅伯茨（左）曾主持澳洲首個原住民時事節目《First in Line》。
 
@@ -1062,8 +1030,6 @@ SBS 原住民事務總監、Guugu Yimithirr 及 Birri Gubba 女性 Tanya Denning
 
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
-> 原文出處：[羅伯茨 Rhoda Roberts：改變國家的文化先鋒](https://www.sbs.com.au/language/chinese/zh-hant/article/rhoda-roberts-ao-cultural-warrior-who-changed-nation/1ka9m1ahh)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 澳洲華人公益金宣布完成商標註冊
@@ -1100,8 +1066,6 @@ Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
-> 原文出處：[澳洲華人公益金宣布完成商標註冊](https://www.sbs.com.au/language/chinese/zh-hant/article/accf-announces-trademark-registration-at-its-lny-gala-dinner/r75jh1j06)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 農曆新年遇上齋戒月 華人穆斯林家庭的節日意義
@@ -1110,7 +1074,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 當農曆新年遇上齋戒月，墨爾本一個華人穆斯林家庭，在傳統與信仰之間尋找平衡。對他們而言，送舊迎新與心靈淨化並無衝突，最重要是尊重和包容。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F40%2F38%2F0215df0e4e6e92b5e9cc08aebcbb%2Fsot-for-ramadan-meets-lny-1.jpg&q=75" alt="SOT for &#x27;ramadan meets lny-1.jpg"></div><p align="center"><em>SOT for &#x27;ramadan meets lny-1.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F40%2F38%2F0215df0e4e6e92b5e9cc08aebcbb%2Fsot-for-ramadan-meets-lny-1.jpg&q=75" alt="SOT for 'ramadan meets lny-1.jpg"></div><p align="center"><em>SOT for &#x27;ramadan meets lny-1.jpg</em></p>
 
 團圓與齋戒之間。
 
@@ -1122,7 +1086,7 @@ By Molina Liu , Kat Siu
 
 凌晨四時，當大多數人仍在睡夢中，墨爾本 Point Cook 這一家早已忙過不停，在廚房準備各種食材。SBS 普通話訪問當天，正值農曆新年大年初三，同時是齋戒月首日。兩個分別屬於不同文化傳統的重要節日，罕有地重疊，為這個家庭帶來更大意義。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F7d%2Fcc%2F93e50cee453187134f9bdf98bebf%2Fsot-for-ramadan-meets-lny-2.jpg&q=75" alt="SOT for &#x27;ramadan meets lny-2.jpg"></div><p align="center"><em>SOT for &#x27;ramadan meets lny-2.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F7d%2Fcc%2F93e50cee453187134f9bdf98bebf%2Fsot-for-ramadan-meets-lny-2.jpg&q=75" alt="SOT for 'ramadan meets lny-2.jpg"></div><p align="center"><em>SOT for &#x27;ramadan meets lny-2.jpg</em></p>
 
 清晨已經在廚房準備。 Credit: Molina Liu
 
@@ -1130,13 +1094,13 @@ By Molina Liu , Kat Siu
 
 「今天是第一天，可以吃到早上 5 時 06 分，之後不能進食。晚上 8 時 20 分日落後才可以開齋。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fff%2F01%2Feb21b79c4d74991c2d18aa82fb5c%2Fsot-for-ramadan-meets-lny-3.jpg&q=75" alt="SOT for &#x27;ramadan meets lny-3.jpg"></div><p align="center"><em>SOT for &#x27;ramadan meets lny-3.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fff%2F01%2Feb21b79c4d74991c2d18aa82fb5c%2Fsot-for-ramadan-meets-lny-3.jpg&q=75" alt="SOT for 'ramadan meets lny-3.jpg"></div><p align="center"><em>SOT for &#x27;ramadan meets lny-3.jpg</em></p>
 
 齋戒開始前的早餐特別豐富。 Credit: Molina Liu
 
 他們家中雪櫃上，貼有一份根據日出日落時間編排的齋戒月作息表，提醒家人按時用餐。對華人而言，農曆新年是家人與親友團聚的重要節日，楊紅賢一家亦不例外。今年有不少親友專程回到澳洲共聚，迎接新歲 —— 迎接一個穆斯林家庭的農曆新年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fa0%2F81%2F804639774a518ce1b8e5fa00dfc2%2Fsot-for-ramadan-meets-lny-4.jpg&q=75" alt="SOT for &#x27;ramadan meets lny-4.jpg"></div><p align="center"><em>SOT for &#x27;ramadan meets lny-4.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fa0%2F81%2F804639774a518ce1b8e5fa00dfc2%2Fsot-for-ramadan-meets-lny-4.jpg&q=75" alt="SOT for 'ramadan meets lny-4.jpg"></div><p align="center"><em>SOT for &#x27;ramadan meets lny-4.jpg</em></p>
 
 雪櫃貼有齋戒月作息表。 Credit: Molina Liu
 
@@ -1183,8 +1147,6 @@ By Molina Liu , Kat Siu
 Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-> 原文出處：[農曆新年遇上齋戒月 華人穆斯林家庭的節日意義](https://www.sbs.com.au/language/chinese/zh-hant/article/lny-meets-ramadan-cantonese/b7gx8k51q)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1247,5 +1209,3 @@ By Niv Sadrolodabaee
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 Share this with family and friends
-
-> 原文出處：[“穿越海洋与火焰的旅程”：澳大利亚缅怀罗达·罗伯茨](https://www.sbs.com.au/language/chinese/zh-hans/article/a-journey-through-ocean-and-fire-australia-remembers-rhoda-roberts-for-her-powerful-work/krztqorjv)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準

@@ -12,8 +12,6 @@
 
 標籤：黎明兴、陶红兰、卫生部、第72号决议、电子健康手册、Nghị quyết 71、Giáo Dục、Đào Tạo、NQ 71
 
-> 原文出處：[越南政府总理黎明兴：卫生部门应以人民健康和满意度作为衡量工作成效的标准](https://zh.vietnamplus.vn/article-post272577.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人
@@ -29,8 +27,6 @@
 据越通社特派记者报道，当地时间12月13日下午，越共中央总书记、国家主席苏林在美国迈阿密分别会见了Jadestone Energy公司和Carlyle Aviation Partners公司负责人。
 
 標籤：苏林总书记、访美、越美全面战略伙伴、人工智能、数据中心、关键矿产、能源合作、越南国际金融中心、特朗普集团、CPTPP
-
-> 原文出處：[越共中央总书记、国家主席苏林会见美国多家领先集团和投资基金负责人](https://zh.vietnamplus.vn/article-post272572.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -48,8 +44,6 @@
 
 標籤：越南高空经济、航空客运、两位数增长、扩充机队规模、隆城国际航空港、嘉平国际航空港、国际航空中转枢纽、2027年APEC配套工程、Nghị quyết 79、Kinh tế nhà nước
 
-> 原文出處：[高空经济迎来加速腾飞新机遇](https://zh.vietnamplus.vn/article-post272564.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 数字化转型使13个部委及机关每年减少130万个劳动工时
@@ -65,8 +59,6 @@
 2027年丁未年春节将至，海外越南人回国探亲、阖家团聚的需求日益增加。围绕欠税引发的相关问题，一些不准确甚至歪曲、误读法律规定的说法容易误导公众，使人误以为欠税人员将无法回国。事实上，暂缓出境与入境是两个不同的法律概念，适用范围必须明确区分；对有关部门正在采取的措施，也应客观看待，推动解决实际问题，切实保障民众的合法权益。
 
 標籤：数字化转型、劳动工时、行政审批事项、阮成永、编制削减、Nghị quyết 66、pháp luật、đột phá thể chế、NQ 66
-
-> 原文出處：[数字化转型使13个部委及机关每年减少130万个劳动工时](https://zh.vietnamplus.vn/article-post272584.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -84,8 +76,6 @@
 
 標籤：人工智能机器人、林同省、行政手续、第57号决议
 
-> 原文出處：[人工智能机器人：林同省办理行政手续的得力“助手”](https://zh.vietnamplus.vn/article-post270817.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 西宁省力争吸引至少3个物流中心落户
@@ -101,8 +91,6 @@
 第五届全球海外越南人会议于12月9日下午正式闭幕，结束了12月8日至10日日程框架内的主要活动。众多海外侨胞知识分子建议从单纯联系转向务实科技合作，并与国家具体发展任务相结合；建立灵活的合作机制，加强全球越南裔专家队伍的联动，推动技术转让、技术自主以及高素质人才培养。
 
 標籤：西宁省、物流中心、民营经济、港口、基础设施、第68号决议、Kinh tế tư nhân、NQ 68
-
-> 原文出處：[西宁省力争吸引至少3个物流中心落户](https://zh.vietnamplus.vn/article-post270502.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -120,8 +108,6 @@
 
 標籤：全民健康体检、医疗就诊管理局、医疗数字化转型、电子病历互认、基层医疗建设、医保结算改革、Nghị quyết 72、Sức khỏe、NQ 72
 
-> 原文出處：[8930万民众接受定期健康体检和筛查](https://zh.vietnamplus.vn/article-post272582.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 2026年越南国际防务展：合同总额较2024年激增逾2.6倍
@@ -138,7 +124,37 @@
 
 標籤：越南、国际防务展、越南人民军、CPTPP、NQ 59、HNNG 33_2、NQ10
 
-> 原文出處：[2026年越南国际防务展：合同总额较2024年激增逾2.6倍](https://zh.vietnamplus.vn/article-post272579.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
+
+---
+### 黎明兴总理: 主动适应人口老龄化，确保生育率达到更替水平
+
+*2026-12-14 18:24｜Vietnam+ (VietnamPlus)*
+
+12月14日，越南政府总理黎明兴在河内出席卫生部2026年工作总结暨2027年任务部署会议。会议以线上方式与全国各省市进行视频连线。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FHpbxXqWuXMGD-E8rPsYvkG_cHI9CcBNjq7OG0pEMBDwvhS4XIaccV8eMCNJOKUc_%2Fvnanet-thuoc.jpg.avif&q=75" alt="附图。图自越通社"></div><p align="center"><em>附图。图自越通社</em></p>
+
+越南政府监察总署公布药品经营领域多家公司违规行为监察结论
+
+越南政府监察总署近日正式公布关于药品管理与经营工作（重点聚焦进口药品价格）的监察结论。监察组对卫生部药品管理局以及7家药品经营企业进行了现场监察，其中包括大昌华嘉（DKSH）、裕利医药（Zuellig）、皇德（Hoàng Đức）、Delta、Traphaco及其两家子公司。
+
+標籤：卫生部
+
+
+---
+### 富国太阳航空成为越南首家订购波音777X客机的航空公司
+
+*2026-12-14 17:22｜更新：2026-12-14 18:07｜Vietnam+ (VietnamPlus)*
+
+富国太阳航空正式成为越南首家、东南亚第二家将运营波音777X系列客机的航空公司。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FC7MMHZ450-pVN3JsF5JXirecRdeThir4QC3m2vIi5CFhu4Ytg4LSqu1zWdJxPRxRy_pyCSANqtN2jz62whoOtP2eM3zW53z_jIHWxpVG-ILALNO_9XSehzRSM6WB28o7rDmR97CRYZbWgwWMysHs2Cb4aysxRyDP5fhan45hBvmBAlvG6rUjWCaDPI_KzR8n5giPAKJUMVL9BVaxJ2Y8lg%2Fvnanet_vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-nguoi-viet-nam-o-nuoc-ngoai-toan-the-gioi-lan-thu-5-9207100.jpg.avif&q=75" alt="越南为海外侨胞知识分子掌握核心技术创造便利条件"></div>
+
+越南为海外侨胞知识分子掌握核心技术创造便利条件
+
+第五届全球海外越南人会议于12月9日下午正式闭幕，结束了12月8日至10日日程框架内的主要活动。众多海外侨胞知识分子建议从单纯联系转向务实科技合作，并与国家具体发展任务相结合；建立灵活的合作机制，加强全球越南裔专家队伍的联动，推动技术转让、技术自主以及高素质人才培养。
+
+標籤：富国太阳航空、民营、第68号决议、美国、波音、航空、越南、越美、CPTPP、NQ 59
 
 
 ---
@@ -156,8 +172,6 @@
 
 標籤：越印双边贸易、进出口创历史新高、越南贸易顺差、手机与电子产品出口、咖啡出口、CPTPP、NQ 59、HNNG 33_2、NQ10
 
-> 原文出處：[越印双边贸易创下历史新高](https://zh.vietnamplus.vn/article-post272589.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 宁平迎来数千名体育舞蹈选手参赛
@@ -173,8 +187,6 @@
 2025年7月10日晚，越南体操联合会与KTA艺术培训中心（King The Art）在胡志明市第七军区体育馆联合举行“2025年越南体育舞蹈节”（Vietnam Dancesport Festival 2025）。此次赛事吸引了来自37个国家和地区的3000多名运动员参赛。
 
 標籤：宁平省、体育舞蹈、亚洲世界级赛事、Văn hóa soi đường、NQ 80、Hệ giá trị Việt_ 1
-
-> 原文出處：[宁平迎来数千名体育舞蹈选手参赛](https://zh.vietnamplus.vn/article-post272587.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -192,44 +204,6 @@
 
 標籤：全民抗战80周年、人民力量、1946—1954年、抗战胜利、DLVN
 
-> 原文出處：[全民抗战80周年：人民力量铸就1946—1954年抗战胜利](https://zh.vietnamplus.vn/article-post272571.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### ☕️ 越通社新闻下午茶（2026.12.14）
-
-*2026-12-14 16:30｜更新：2026-12-14 16:35｜Vietnam+ (VietnamPlus)*
-
-越通社新闻下午茶为您梳理今日主要资讯，每天一分钟，知晓天下事！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk_bvEA7qCpG3qgzH3DrcpCAdYCoXhA_QXPw3iQ7wKYD0g0aS0OkRP5g_kLo8W9LksFPohrYGc3V_L7WcTb3Riq9qAbHmadp9gOL_ZBk_igTE99wsejlL58cvF2GAQWamv-fRlA81lfCIES2k3WTFLEhmkgoLCRxmhFLf8LyJSHqNsIfzi_m0lopkq9_0FAYPxQ%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
-
-越共中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
-
-据越通社特派记者报道，当地时间12月13日下午，越共中央总书记、国家主席苏林在美国迈阿密分别会见了Jadestone Energy公司和Carlyle Aviation Partners公司负责人。
-
-標籤：越通社简讯、下午茶、CPTPP、NQ 59、HNNG 33_2、NQ10
-
-> 原文出處：[☕️ 越通社新闻下午茶（2026.12.14）](https://zh.vietnamplus.vn/article-post272586.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 丁未新春：约1500名海外越南人将出席胡志明市迎春见面会
-
-*2026-12-14 16:32｜更新：2026-12-14 16:34｜Vietnam+ (VietnamPlus)*
-
-将有约1500名代表参加由胡志明市人民委员会于2027年1月25日至26日举办的“海外越南人迎丁未新春见面会”系列活动。主要活动将于1月26日在统一大会堂举行。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk3Lt-bwn1cM1Bkps6pJiOXrieaxmkKVZmnGSi8h5dtkxD93KaYZ5EJC4g_82n_KhxBlFrWCUkH1V8ka0255THvVf_WV3N8nH_fe5Gv8ldzYAHtL-iFEjwAmfu6zCOmQuS3aJkkVhhLN7rfTgh2w32lpCdp6E30JmvkGCQ9PIZlnB%2Fvnanet_potal-cuc-thue-giai-dap-vuong-mac-cua-kieu-bao-ve-tam-hoan-xuat-canh-do-nghia-vu-thue-9212832.jpg.avif&q=75" alt="2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社"></div><p align="center"><em>2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社</em></p>
-
-正确认识欠税暂缓出境规定 助力海外侨胞安心回国过年
-
-2027年丁未年春节将至，海外越南人回国探亲、阖家团聚的需求日益增加。围绕欠税引发的相关问题，一些不准确甚至歪曲、误读法律规定的说法容易误导公众，使人误以为欠税人员将无法回国。事实上，暂缓出境与入境是两个不同的法律概念，适用范围必须明确区分；对有关部门正在采取的措施，也应客观看待，推动解决实际问题，切实保障民众的合法权益。
-
-標籤：胡志明市人民委员会、海外越南人、迎丁未新春见面会、VNHP
-
-> 原文出處：[丁未新春：约1500名海外越南人将出席胡志明市迎春见面会](https://zh.vietnamplus.vn/article-post272588.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 📝时评 越共十四届四中全会：吸引人才战略——大格局中的专项战略
@@ -245,8 +219,6 @@
 据越通社特派记者报道，当地时间12月13日下午，越共中央总书记、国家主席苏林在美国迈阿密分别会见了Jadestone Energy公司和Carlyle Aviation Partners公司负责人。
 
 標籤：越南人才战略、越共十四届四中全会、苏林、人才引进、人才重用、东盟前三、国家战略、HNTW 4
-
-> 原文出處：[📝时评 越共十四届四中全会：吸引人才战略——大格局中的专项战略](https://zh.vietnamplus.vn/article-post269697.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -264,24 +236,6 @@
 
 標籤：芒巫、少数民族、传统文化、信仰活动
 
-> 原文出處：[越南“芒巫”仪式——UNESCO急需保护的非物质文化遗产](https://zh.vietnamplus.vn/article-post272311.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 苏林总书记、国家主席见证越美双方交换多份双边合作文本
-
-*2026-12-14 15:24｜Vietnam+ (VietnamPlus)*
-
-出席2026年G20峰会并在美国开展系列双边活动期间，当地时间12月13日下午，越共中央总书记、国家主席苏林和越南高级代表团在迈阿密市见证了越美伙伴交换多份双边合作文本。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fl1FsmNlFDovr0AkG5DNHjDzbJ-1JqdeIItKqDGO4rMTp0X7zb8JEfOrk0CUHHHmAn1wT1HORt0-UfhmcuNu6qQ%2Fgiao-su-lien-hang.jpg.avif&q=75" alt="越南在联合国的多边视野与建设性地位"></div><p align="center"><em>越南在联合国的多边视野与建设性地位</em></p>
-
-值此越共中央总书记、国家主席苏林出席第81届联合国大会高级别周并在美国开展双边活动之际，美国哥伦比亚大学韦瑟黑德东亚研究所所长阮氏莲姮教授认为，此次出访具有双重战略意义：一方面推动越美全面战略伙伴关系取得实质性进展，另一方面继续彰显越南在多边论坛上日益增强的担当、作用和地位。
-
-標籤：苏林总书记、越美关系、双边合作文本、交换、融入国际
-
-> 原文出處：[苏林总书记、国家主席见证越美双方交换多份双边合作文本](https://zh.vietnamplus.vn/article-post272581.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 越南与2027年APEC的新纪元连接使命
@@ -298,8 +252,6 @@
 
 標籤：APEC2027、越南外交、富国岛、经济一体化、数字转型、绿色增长、中等强国、供应链韧性
 
-> 原文出處：[越南与2027年APEC的新纪元连接使命](https://zh.vietnamplus.vn/article-post272390.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 一周要闻: 2026年越南国际防务展：多款新型装备首次公开亮相
@@ -314,7 +266,37 @@
 
 標籤：越南国际防务展、新型装备、国际军事代表团、一周要闻
 
-> 原文出處：[一周要闻: 2026年越南国际防务展：多款新型装备首次公开亮相](https://zh.vietnamplus.vn/article-post272411.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
+
+---
+### ☕️ 越通社新闻下午茶（2026.12.14）
+
+*2026-12-14 16:30｜更新：2026-12-14 16:35｜Vietnam+ (VietnamPlus)*
+
+越通社新闻下午茶为您梳理今日主要资讯，每天一分钟，知晓天下事！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk_bvEA7qCpG3qgzH3DrcpCAdYCoXhA_QXPw3iQ7wKYD0g0aS0OkRP5g_kLo8W9LksFPohrYGc3V_L7WcTb3Riq9qAbHmadp9gOL_ZBk_igTE99wsejlL58cvF2GAQWamv-fRlA81lfCIES2k3WTFLEhmkgoLCRxmhFLf8LyJSHqNsIfzi_m0lopkq9_0FAYPxQ%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
+
+越共中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
+
+据越通社特派记者报道，当地时间12月13日下午，越共中央总书记、国家主席苏林在美国迈阿密分别会见了Jadestone Energy公司和Carlyle Aviation Partners公司负责人。
+
+標籤：越通社简讯、下午茶、CPTPP、NQ 59、HNNG 33_2、NQ10
+
+
+---
+### 丁未新春：约1500名海外越南人将出席胡志明市迎春见面会
+
+*2026-12-14 16:32｜更新：2026-12-14 16:34｜Vietnam+ (VietnamPlus)*
+
+将有约1500名代表参加由胡志明市人民委员会于2027年1月25日至26日举办的“海外越南人迎丁未新春见面会”系列活动。主要活动将于1月26日在统一大会堂举行。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk3Lt-bwn1cM1Bkps6pJiOXrieaxmkKVZmnGSi8h5dtkxD93KaYZ5EJC4g_82n_KhxBlFrWCUkH1V8ka0255THvVf_WV3N8nH_fe5Gv8ldzYAHtL-iFEjwAmfu6zCOmQuS3aJkkVhhLN7rfTgh2w32lpCdp6E30JmvkGCQ9PIZlnB%2Fvnanet_potal-cuc-thue-giai-dap-vuong-mac-cua-kieu-bao-ve-tam-hoan-xuat-canh-do-nghia-vu-thue-9212832.jpg.avif&q=75" alt="2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社"></div><p align="center"><em>2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社</em></p>
+
+正确认识欠税暂缓出境规定 助力海外侨胞安心回国过年
+
+2027年丁未年春节将至，海外越南人回国探亲、阖家团聚的需求日益增加。围绕欠税引发的相关问题，一些不准确甚至歪曲、误读法律规定的说法容易误导公众，使人误以为欠税人员将无法回国。事实上，暂缓出境与入境是两个不同的法律概念，适用范围必须明确区分；对有关部门正在采取的措施，也应客观看待，推动解决实际问题，切实保障民众的合法权益。
+
+標籤：胡志明市人民委员会、海外越南人、迎丁未新春见面会、VNHP
 
 
 ---
@@ -332,8 +314,6 @@
 
 標籤：2027年APEC、富国重点工程、安江省、公共投资资金拨付、行政审批、绿色通道、一把手责任制、基础设施建设、CPTPP、NQ 59
 
-> 原文出處：[严格落实“三不”原则，全力推进服务2027年APEC会议的21个项目建设](https://zh.vietnamplus.vn/article-post272585.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 2026年越南国际防务展：俄罗斯愿在东南亚授权生产无人机
@@ -350,7 +330,19 @@
 
 標籤：2026年越南国际防务展、俄罗斯、东南亚、无人机、CPTPP、NQ 59、HNNG 33_2、NQ10
 
-> 原文出處：[2026年越南国际防务展：俄罗斯愿在东南亚授权生产无人机](https://zh.vietnamplus.vn/article-post272576.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
+
+---
+### 苏林总书记、国家主席见证越美双方交换多份双边合作文本
+
+*2026-12-14 15:24｜Vietnam+ (VietnamPlus)*
+
+出席2026年G20峰会并在美国开展系列双边活动期间，当地时间12月13日下午，越共中央总书记、国家主席苏林和越南高级代表团在迈阿密市见证了越美伙伴交换多份双边合作文本。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fl1FsmNlFDovr0AkG5DNHjDzbJ-1JqdeIItKqDGO4rMTp0X7zb8JEfOrk0CUHHHmAn1wT1HORt0-UfhmcuNu6qQ%2Fgiao-su-lien-hang.jpg.avif&q=75" alt="越南在联合国的多边视野与建设性地位"></div><p align="center"><em>越南在联合国的多边视野与建设性地位</em></p>
+
+值此越共中央总书记、国家主席苏林出席第81届联合国大会高级别周并在美国开展双边活动之际，美国哥伦比亚大学韦瑟黑德东亚研究所所长阮氏莲姮教授认为，此次出访具有双重战略意义：一方面推动越美全面战略伙伴关系取得实质性进展，另一方面继续彰显越南在多边论坛上日益增强的担当、作用和地位。
+
+標籤：苏林总书记、越美关系、双边合作文本、交换、融入国际
 
 
 ---
@@ -368,8 +360,6 @@
 
 標籤：林海特色、罗布斯塔咖啡、邦美蜀、CPTPP、NQ 59、HNNG 33_2、NQ10
 
-> 原文出處：[弘扬林海特色，向世界罗布斯塔咖啡之都目标迈进](https://zh.vietnamplus.vn/article-post272580.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 2027 APEC“越南年”：彰显越南在多边机制中的引领能力
@@ -385,8 +375,6 @@
 据越通社特派记者报道，当地时间12月13日下午，越共中央总书记、国家主席苏林在美国迈阿密分别会见了Jadestone Energy公司和Carlyle Aviation Partners公司负责人。
 
 標籤：APEC“越南年”、越南、多边机制、引领能力、CPTPP、NQ 59、HNNG 33_2、NQ10
-
-> 原文出處：[2027 APEC“越南年”：彰显越南在多边机制中的引领能力](https://zh.vietnamplus.vn/article-post272573.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -404,44 +392,6 @@
 
 標籤：苏林总书记、会见、美国企业
 
-> 原文出處：[越共中央总书记、国家主席苏林会见美国企业及跨国集团代表](https://zh.vietnamplus.vn/article-post272574.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### APEC 2027：越南塑造区域经济合作优先事项的机遇
-
-*2026-12-14 10:57｜更新：2026-12-14 14:02｜Vietnam+ (VietnamPlus)*
-
-举办2027 APEC“越南年”为越南继续为亚太经济合作进程作出贡献创造了机遇，同时也有助于推动对区域未来发展具有切实意义的议题。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk_bvEA7qCpG3qgzH3DrcpCAdYCoXhA_QXPw3iQ7wKYD0g0aS0OkRP5g_kLo8W9LksFPohrYGc3V_L7WcTb3Riq9qAbHmadp9gOL_ZBk_igTE99wsejlL58cvF2GAQWamv-fRlA81lfCIES2k3WTFLEhmkgoLCRxmhFLf8LyJSHqNsIfzi_m0lopkq9_0FAYPxQ%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
-
-越共中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
-
-据越通社特派记者报道，当地时间12月13日下午，越共中央总书记、国家主席苏林在美国迈阿密分别会见了Jadestone Energy公司和Carlyle Aviation Partners公司负责人。
-
-標籤：2027 APEC、越南年、亚太经济合作、美国—东盟商务理事会、USABC、布莱恩·麦克菲特斯、Brian McFeeters、CPTPP、NQ 59、HNNG 33_2
-
-> 原文出處：[APEC 2027：越南塑造区域经济合作优先事项的机遇](https://zh.vietnamplus.vn/article-post272567.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 2026年越南国家创新创业节圆满落幕
-
-*2026-12-14 10:52｜更新：2026-12-14 12:16｜Vietnam+ (VietnamPlus)*
-
-经过3天的活动，为创新创业界举办了多项务实活动的2026年越南国家创新创业节（TECHFEST）于12月13日圆满落幕。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FdnYyIDUB4W3btKcHR7LjzaEDl7Pox3xbIitD-jRrr5lGomB-TYSVoeyjvSdKTv7xQeJ2AXtlXJmG29AFarFa8A%2Fvnanet-ha-noi2.jpg.avif&q=75" alt="河内市启动科学技术与创新发展基金。图自越通社"></div><p align="center"><em>河内市启动科学技术与创新发展基金。图自越通社</em></p>
-
-河内市启动科学技术与创新发展基金 推出两个新数字平台
-
-12月12日晚，在河内创新倡议计划框架下，为响应2026年越南国家创新创业节（TECHFEST Vietnam 2026）、迎接2027 APEC越南年，河内市正式启动河内市科学技术与创新发展基金（HANSTIF），同时推出超级应用iHanoi（SuperApp iHanoi）和科学技术、创新与数字化转型政策支持门户HanoiNext两大数字平台。
-
-標籤：越南、国家创新创业节、TECHFEST、Nghị quyết 57、NQ 57
-
-> 原文出處：[2026年越南国家创新创业节圆满落幕](https://zh.vietnamplus.vn/article-post272565.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 第十六届国会第二次会议：正式新增两个法定带薪节假日
@@ -458,8 +408,6 @@
 
 標籤：第十六届国会、第二次会议、新增、法定带薪节假日、Kỳ họp thứ Hai、Quốc hội khóa XVI
 
-> 原文出處：[第十六届国会第二次会议：正式新增两个法定带薪节假日](https://zh.vietnamplus.vn/article-post271528.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 越共中央总书记、国家主席苏林与中共中央总书记、国家主席习近平举行会谈
@@ -474,8 +422,6 @@
 
 標籤：越中关系、习近平、苏林、APEC 2026
 
-> 原文出處：[越共中央总书记、国家主席苏林与中共中央总书记、国家主席习近平举行会谈](https://zh.vietnamplus.vn/article-post271308.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 苏林总书记、国家主席出席2026年APEC领导人非正式会议并接任2027年东道主职责
@@ -489,8 +435,6 @@
 2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
 
 標籤：APEC 2027、越南APEC、圣彼得堡国际经济论坛、黎氏秋姮、亚太经合组织、数字化转型、供应链韧性、自由开放贸易、绿色增长、多边贸易体系
-
-> 原文出處：[苏林总书记、国家主席出席2026年APEC领导人非正式会议并接任2027年东道主职责](https://zh.vietnamplus.vn/article-post271424.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -508,8 +452,6 @@
 
 標籤：越共中央总书记、国家主席苏林、2027年APEC东道主、APEC、东道主、亚太经济合作组织、习近平、CPTPP、NQ 59、HNNG 33_2
 
-> 原文出處：[越南正式接任2027年APEC东道主](https://zh.vietnamplus.vn/article-post271426.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 越共中央总书记、国家主席苏林启程出席2026年APEC领导人会议周并在中国开展双边活动
@@ -525,8 +467,6 @@
 据越通社特派记者报道，当地时间12月13日下午，越共中央总书记、国家主席苏林在美国迈阿密分别会见了Jadestone Energy公司和Carlyle Aviation Partners公司负责人。
 
 標籤：中国共产党中央委员会总书记、中华人民共和国主席习近平、越共中央总书记、国家主席苏林、苏林、河内、中国深圳、2026年亚太经合组织、APEC、2026年亚太经合组织领导人会议周
-
-> 原文出處：[越共中央总书记、国家主席苏林启程出席2026年APEC领导人会议周并在中国开展双边活动](https://zh.vietnamplus.vn/article-post271283.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -544,8 +484,6 @@
 
 標籤：河内市、科学技术、创新发展基金、新数字平台、Nghị quyết 57、NQ 57
 
-> 原文出處：[河内市启动科学技术与创新发展基金 推出两个新数字平台](https://zh.vietnamplus.vn/article-post272540.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 遗产深处的历史印记
@@ -559,8 +497,6 @@
 锣钲何时出现在饱经阳光风雨的西原大地上，无人知晓。它如同浸润着生活气息的地下水流。这一独特文化类型的主人是西原各民族居民：巴拿族、埃地族、嘉莱族、墨侬族等等。锣钲就是西原人的生活。它是最珍贵的财产，是人同神灵、祖先和超自然世界沟通的神圣媒介。锣声伴随每个人的生命历程，从出生、成长、成年直到归于尘土。锣声也是村庄在刺牛节、新米节、关仓节、新龙屋落成节等节庆中的心跳，铸就了无比牢固的社区凝聚力。
 
 標籤：河内市、三兴乡、贝溪寺、特殊历史遗迹、秘密地道系统、文化之光
-
-> 原文出處：[遗产深处的历史印记](https://zh.vietnamplus.vn/article-post272457.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -578,8 +514,6 @@
 
 標籤：越南、韩国、越韩防务政策对话、防务合作、国防工业、战后遗留问题、和平村扫雷项目、军事人才培养、东盟防长扩大会议、东海问题
 
-> 原文出處：[越南与韩国举行第13次防务政策对话](https://zh.vietnamplus.vn/article-post272470.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 建设学习型城市：从对话走向行动
@@ -595,8 +529,6 @@
 2027年丁未年春节将至，海外越南人回国探亲、阖家团聚的需求日益增加。围绕欠税引发的相关问题，一些不准确甚至歪曲、误读法律规定的说法容易误导公众，使人误以为欠税人员将无法回国。事实上，暂缓出境与入境是两个不同的法律概念，适用范围必须明确区分；对有关部门正在采取的措施，也应客观看待，推动解决实际问题，切实保障民众的合法权益。
 
 標籤：学习型城市、代际互联、气候变化适应能力、全球学习型城市建设指标体系、互动研讨会、联合国教科文组织、Nghị quyết 71、Giáo Dục、Đào Tạo、NQ 71
-
-> 原文出處：[建设学习型城市：从对话走向行动](https://zh.vietnamplus.vn/article-post272475.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -614,8 +546,6 @@
 
 標籤：胡志明市、优惠套餐、数字消费、数字化转型、金融中心、Nghị quyết 57、NQ 57
 
-> 原文出處：[胡志明市推出系列优惠套餐 激发数字消费活力](https://zh.vietnamplus.vn/article-post272379.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 同奈市近2万亿越盾的明兴工业区正式动工建设
@@ -632,26 +562,6 @@
 
 標籤：同奈市、明兴工业区、动工建设、Kinh tế tư nhân、NQ 68
 
-> 原文出處：[同奈市近2万亿越盾的明兴工业区正式动工建设](https://zh.vietnamplus.vn/article-post272551.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 苏林总书记、国家主席见证越美双方交换多份双边合作文本
-
-*2026-12-14 08:02｜更新：2026-12-14 08:16｜Vietnam+ (VietnamPlus)*
-
-越通社特派记者报道，出席2026年G20峰会并在美国开展系列双边活动期间，当地时间12月13日下午，越共中央总书记、国家主席苏林和越南高级代表团在迈阿密市见证了越美伙伴交换多份双边合作文本。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk_bvEA7qCpG3qgzH3DrcpCAdYCoXhA_QXPw3iQ7wKYD0g0aS0OkRP5g_kLo8W9LksFPohrYGc3V_L7WcTb3Riq9qAbHmadp9gOL_ZBk_igTE99wsejlL58cvF2GAQWamv-fRlA81lfCIES2k3WTFLEhmkgoLCRxmhFLf8LyJSHqNsIfzi_m0lopkq9_0FAYPxQ%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
-
-越共中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
-
-据越通社特派记者报道，当地时间12月13日下午，越共中央总书记、国家主席苏林在美国迈阿密分别会见了Jadestone Energy公司和Carlyle Aviation Partners公司负责人。
-
-標籤：苏林总书记、国家主席、见证、越美、交换、双边合作文本、美国企业、CPTPP、NQ 59、HNNG 33_2
-
-> 原文出處：[苏林总书记、国家主席见证越美双方交换多份双边合作文本](https://zh.vietnamplus.vn/article-post272550.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 创新旅游产品让文化遗产焕发新活力
@@ -665,8 +575,6 @@
 2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
 
 標籤：传统文化
-
-> 原文出處：[创新旅游产品让文化遗产焕发新活力](https://zh.vietnamplus.vn/article-post272449.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -682,8 +590,6 @@
 
 標籤：苏林、美国企业、G20峰会、迈阿密、莫德纳、波音、越美合作
 
-> 原文出處：[越共中央总书记、国家主席苏林会见美国企业集团代表](https://zh.vietnamplus.vn/article-post272546.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 2026年越南国际防务展收官日：民众纷至沓来
@@ -697,8 +603,6 @@
 2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
 
 標籤：越南国际防务展、嘉林机场、2026防务展、越南军事装备、Viettel集团、S-125-VT导弹、无人机
-
-> 原文出處：[2026年越南国际防务展收官日：民众纷至沓来](https://zh.vietnamplus.vn/article-post272536.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -714,8 +618,6 @@
 
 標籤：丁礼街、读书文化、还剑湖
 
-> 原文出處：[丁礼街——河内爱书人的书香天地](https://zh.vietnamplus.vn/article-post272444.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 广宁市将遗产资源转化为特色旅游产品
@@ -730,8 +632,6 @@
 
 標籤：第80-NQ/TW号决议、广宁市、世界自然遗产、下龙湾、名胜古迹群、文化遗产资源、文化旅游
 
-> 原文出處：[广宁市将遗产资源转化为特色旅游产品](https://zh.vietnamplus.vn/article-post272423.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 边境旅游的独特魅力
@@ -745,8 +645,6 @@
 12月4日，Oxalis Adventure探险旅游有限责任公司总经理阮洲亚透露，广治省人民委员会已批准该公司试运营“探索韩松洞奇观”旅游线路，行程为洞内2天1夜。新线路拟于2027年1月起全年运营，每年接待游客约1000人次，有望丰富当地旅游产品供给、稳定居民就业，并为2027年国家旅游年增添亮点。
 
 標籤：老街省、旅游、独特魅力、对外关系
-
-> 原文出處：[边境旅游的独特魅力](https://zh.vietnamplus.vn/article-post272401.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -764,8 +662,6 @@
 
 標籤：洞穴、自然景观、文化特色、广治省、金富乡、数字技术、旅游目的地、游客、人工智能、双语旅游网站
 
-> 原文出處：[在数字空间推广旅游 塑造旅游目的地形象](https://zh.vietnamplus.vn/article-post272422.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 越南旅游业力争在2027年实现新突破
@@ -781,8 +677,6 @@
 12月1日上午，泰国国家航空公司（Thai Airways）搭载160多名乘客从泰国曼谷起飞的TG558航班于9时45分降落在越南岘港国际机场，标志着该航空公司曼谷—岘港直达航线的正式开通。这条航线不仅提升岘港与泰国之间航空联通性，也为通过曼谷这一中转枢纽吸引来自欧洲、澳大利亚等远程市场的游客创造了机遇。
 
 標籤：越南、旅游业、越南旅游业、Văn hóa soi đường、NQ 80、Hệ giá trị Việt_ 1
-
-> 原文出處：[越南旅游业力争在2027年实现新突破](https://zh.vietnamplus.vn/article-post272462.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -800,8 +694,6 @@
 
 標籤：越南政府监察总署、药品经营领域、违规行为、监察结论、Nghị quyết 72、Sức khỏe、NQ 72
 
-> 原文出處：[越南政府监察总署公布药品经营领域多家公司违规行为监察结论](https://zh.vietnamplus.vn/article-post272583.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 数百名运动员报名参加2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛
@@ -815,8 +707,6 @@
 10月30日至11月1日，在阿尔及利亚学习越南传统武术的学员参加了在布迈尔代斯省举行的比赛，角逐国家队入选资格。这不仅是一项体育赛事，更展现了越南文化在数千公里之外的阿尔及利亚所焕发的生命力和传播力。在这个越南侨民人数不多的国家，越南文化价值依然受到当地民众的欢迎和珍视，并得到传承。
 
 標籤：运动员、报名参加、两国一赛道、河口、国际自行车赛、越中、CPTPP、NQ 59、HNNG 33_2、NQ10
-
-> 原文出處：[数百名运动员报名参加2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛](https://zh.vietnamplus.vn/article-post272467.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -832,8 +722,6 @@
 
 標籤：越南车手、国际拉力短道赛、2026年越南长山国际越野拉力短道赛、Nghị quyết 72、Sức khỏe、NQ 72
 
-> 原文出處：[越南车手在国际拉力短道赛中表现亮眼](https://zh.vietnamplus.vn/article-post272183.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
-
 
 ---
 ### 国际足联主席吉安尼·因凡蒂诺承诺全面支持越南足球发展
@@ -847,8 +735,6 @@
 10月30日至11月1日，在阿尔及利亚学习越南传统武术的学员参加了在布迈尔代斯省举行的比赛，角逐国家队入选资格。这不仅是一项体育赛事，更展现了越南文化在数千公里之外的阿尔及利亚所焕发的生命力和传播力。在这个越南侨民人数不多的国家，越南文化价值依然受到当地民众的欢迎和珍视，并得到传承。
 
 標籤：VFF、国际足联主席吉安尼·因凡蒂诺、越南足球协会、足球发展、Nghị quyết 72、Sức khỏe、NQ 72
-
-> 原文出處：[国际足联主席吉安尼·因凡蒂诺承诺全面支持越南足球发展](https://zh.vietnamplus.vn/article-post272036.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -866,4 +752,18 @@
 
 標籤：文体旅十大新闻、越南文化体育与旅游部、文化报、第80-NQ/TW号决议、第26-NQ/TW号决议、候选事件、Văn hóa soi đường、NQ 80、Hệ giá trị Việt_ 1
 
-> 原文出處：[2026年越南文化、体育与旅游十大新闻评选活动正式启动](https://zh.vietnamplus.vn/article-post271916.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有｜自動轉載整理，如有出入以原文為準
+
+---
+### 越南河粉荟萃 南北风味开启香飘世界新征程
+
+*2026-12-12 22:00｜更新：2026-12-13 06:15｜Vietnam+ (VietnamPlus)*
+
+从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情。2026年越南河粉日不仅将为胡志明市带来一场美食盛宴，也将成为向世界推介越南特色美食、提升越南河粉国际影响力的重要契机。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
+
+国际合作在顺化遗产保护工作中发挥重要作用
+
+历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
+
+標籤：越南河粉、2026年越南河粉日、胡志明市、越南美食、河粉文化、全球河粉地图、数字化转型、美食旅游、百万碗河粉、越南文化
