@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """NHK World Radio Japan News（English） 轉載產生器
 
-資料來源：抓取 RSS/ATOM feed：https://www3.nhk.or.jp/rj/podcast/rss/english.xml
+資料來源：純列表頁爬取（唔用 RSS）：抓取設定嘅列表頁抽文章連結，再逐篇抓文章頁取 og 資料＋內文
 官方網站：https://www3.nhk.or.jp/nhkworld/
 授權條款：版權屬日本放送協會（NHK）及公眾
 轉載條件：NHK 條款對圖片／音訊／影片有特別限制，本轉載只含文字；須註明出處 NHK 並附原文連結。
@@ -88,14 +88,14 @@ from _concurrency import detect_cpu_cores, worker_count
 SOURCE = 'NHK World Radio Japan News（English）'
 SITE_NAME = 'nhk.or.jp'
 SOURCE_URL = 'https://www3.nhk.or.jp/nhkworld/'
-FEED_URL = 'https://www3.nhk.or.jp/rj/podcast/rss/english.xml'
+FEED_URL = 'https://www3.nhk.or.jp/rj/podcast/rss/english.xml（已變只剩 1 篇，2026-12-14 改用列表頁）'
 LICENSE = '版權屬日本放送協會（NHK）及公眾'
 LICENSE_NOTE = 'NHK 條款對圖片／音訊／影片有特別限制，本轉載只含文字；須註明出處 NHK 並附原文連結。'
 PUBLIC_FUND_NOTE = "NHK 由日本國民收視費（公共性質）資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases."
 TITLE_SUFFIXES = ()
 NO_IMAGES = False
 FETCH_FULLTEXT = False
-LOAD_ARTICLE_PAGE = False
+LOAD_ARTICLE_PAGE = True
 OUTPUT_FILE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feeds", 'nhkenglish' + "_50.xml")
 OUTPUT_MD = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feeds", 'nhkenglish' + "_50.md")
 OUTPUT_HD_FILE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feeds", 'nhkenglish' + "_50_hd.xml")
@@ -218,8 +218,13 @@ def atomic_write(path, text):
 
 
 
+LIST_URLS = ['https://www3.nhk.or.jp/nhkworld/en/news/', 'https://www3.nhk.or.jp/nhkworld/news/backstories/']
+LIST_LINK_PATTERN = 'nhk\\.or\\.jp/nhkworld/news/\\d{8}[a-z]{2}\\d+/'
+EXCLUDE_KEYWORDS = ['upld', '/tags/', '/weather']
+
+
 async def fetch_items(client):
-    return await _fetch_feed_impl(CTX, client)
+    return await _fetch_list_impl(CTX, client, LIST_URLS, LIST_LINK_PATTERN, EXCLUDE_KEYWORDS)
 
 
 

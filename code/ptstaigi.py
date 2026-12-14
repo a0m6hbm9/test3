@@ -218,7 +218,7 @@ def atomic_write(path, text):
 
 
 
-LIST_URLS = ['https://www.taigitv.org.tw/news', 'https://www.taigitv.org.tw/latest-news', 'https://www.taigitv.org.tw/news?page=2', 'https://www.taigitv.org.tw/news?page=3']
+LIST_URLS = ['https://www.taigitv.org.tw/news', 'https://www.taigitv.org.tw/news?page=2', 'https://www.taigitv.org.tw/news?page=3']
 LIST_LINK_PATTERN = 'taigitv\\.org\\.tw/news/\\d+'
 EXCLUDE_KEYWORDS = []
 

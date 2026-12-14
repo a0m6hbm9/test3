@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """自由亞洲電台粵語 RFA Cantonese 轉載產生器
 
-資料來源：抓取 RSS/ATOM feed：https://www.rfa.org/cantonese/rss2.xml
+資料來源：純列表頁爬取（唔用 RSS）：抓取設定嘅列表頁抽文章連結，再逐篇抓文章頁取 og 資料＋內文
 官方網站：https://www.rfa.org/cantonese
 授權條款：歡迎重用 RFA 原創文字內容及公眾
 轉載條件：RFA 條款：歡迎重用原創文字，但嚴禁音訊、影片及圖片，因此本轉載只含文字；須附 RFA 指定致謝字句、原文網址，並保留文中所有超連結。
@@ -88,14 +88,14 @@ from _concurrency import detect_cpu_cores, worker_count
 SOURCE = '自由亞洲電台粵語 RFA Cantonese'
 SITE_NAME = 'rfa.org'
 SOURCE_URL = 'https://www.rfa.org/cantonese'
-FEED_URL = 'https://www.rfa.org/cantonese/rss2.xml'
+FEED_URL = 'https://www.rfa.org/cantonese/rss2.xml（已凍結多年只剩 1 篇，2026-12-14 改用列表頁，同 rfamandarin 做法）'
 LICENSE = '歡迎重用 RFA 原創文字內容及公眾'
 LICENSE_NOTE = 'RFA 條款：歡迎重用原創文字，但嚴禁音訊、影片及圖片，因此本轉載只含文字；須附 RFA 指定致謝字句、原文網址，並保留文中所有超連結。'
 PUBLIC_FUND_NOTE = "RFA 由美國國會撥款（USAGM）資助，屬非營利私營媒體；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases."
 TITLE_SUFFIXES = ()
 NO_IMAGES = True
 FETCH_FULLTEXT = False
-LOAD_ARTICLE_PAGE = False
+LOAD_ARTICLE_PAGE = True
 OUTPUT_FILE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feeds", 'rfacantonese' + "_50.xml")
 OUTPUT_MD = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feeds", 'rfacantonese' + "_50.md")
 OUTPUT_HD_FILE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feeds", 'rfacantonese' + "_50_hd.xml")
@@ -218,8 +218,13 @@ def atomic_write(path, text):
 
 
 
+LIST_URLS = ['https://www.rfa.org/cantonese/', 'https://www.rfa.org/cantonese/hong-kong/', 'https://www.rfa.org/cantonese/taiwan/', 'https://www.rfa.org/cantonese/in-depth/', 'https://www.rfa.org/cantonese/law-justice/', 'https://www.rfa.org/cantonese/opinion/', 'https://www.rfa.org/cantonese/fact-check/', 'https://www.rfa.org/cantonese/technology/']
+LIST_LINK_PATTERN = 'rfa\\.org/cantonese/.+?/2\\d{3}/\\d{2}/\\d{2}/[^/?#]+/?$'
+EXCLUDE_KEYWORDS = ['/video/', '/audio', '/podcasts']
+
+
 async def fetch_items(client):
-    return await _fetch_feed_impl(CTX, client)
+    return await _fetch_list_impl(CTX, client, LIST_URLS, LIST_LINK_PATTERN, EXCLUDE_KEYWORDS)
 
 
 

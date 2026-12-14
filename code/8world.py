@@ -218,7 +218,7 @@ def atomic_write(path, text):
 
 
 
-LIST_URLS = ['https://www.8world.com/realtime', 'https://www.8world.com/singapore', 'https://www.8world.com/southeast-asia', 'https://www.8world.com/world', 'https://www.8world.com/malaysia', 'https://www.8world.com/asia', 'https://www.8world.com/china', 'https://www.8world.com/business', 'https://www.8world.com/sports', 'https://www.8world.com/lifestyle', 'https://www.8world.com/entertainment']
+LIST_URLS = ['https://www.8world.com/realtime', 'https://www.8world.com/singapore', 'https://www.8world.com/southeast-asia', 'https://www.8world.com/world', 'https://www.8world.com/greater-china', 'https://www.8world.com/finance', 'https://www.8world.com/sports', 'https://www.8world.com/lifestyle', 'https://www.8world.com/entertainment', 'https://www.8world.com/news', 'https://www.8world.com/In-Depth']
 LIST_LINK_PATTERN = '8world\\.com/[a-z-]+/[^/"\\s]+-\\d+$'
 EXCLUDE_KEYWORDS = ['/watch/', '/topic/', '/in-depth/', 'vibes', 'soyoung']
 

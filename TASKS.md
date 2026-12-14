@@ -149,3 +149,19 @@
 - [x] 全樹複驗：XML 數 = CONFIGS × 4、每源 8 檔齊全、上限 50/100、審計 0 問題
 - [x] 分批 commit/push（簽名 `sig=G`），等 CI 落地後 fetch 最新樹再全量複驗一次
 - [x] 本檔回寫：每個子項打勾或註明排除理由＋probe 證據（HTTP 狀態／日期樣本）
+
+## 第二輪複驗結果（2026-12-14 fact-checking）
+
+- 全樹對照：82 源 328 XML 齊全、validator ALL OK、審計 0 問題、142 測試 OK；表格一二 60 個已落實站全部有檔，9 個排除站（shinmin/zbschools/vnanet/azertac/parstoday/wamzh/spa/unaoic/irnazh）全部無檔。
+- 停滯源逐個實證（全部係來源端停產，唔係管線壞）：
+  - `redants` 最新文章 2026-03-31（SP H 收縮後停刊；現行 pattern 仍匹配 live overview 嘅 story 連結）
+  - `voacantonese` 最新 2025-03-14（VOA 粵語服務停播；live 首頁最新文章就係 2025-03-14 篇）
+  - `watchout` /news 得返 95、96 兩篇（最新 2026-05-27），網站轉咗做 election 互動遊戲專題
+  - `globalvoices` 最新子 sitemap 202611、最後文章 2026-11-06（中文版放緩）
+  - `undpzh` 最新新聞稿 2025-11-13（官方稀疏更新；Jina 列表實證最新就係嗰篇）
+  - 以上維持收錄保留舊檔，唔刪源。
+- 修好兩個凍結源：
+  - `rfacantonese`：rss2.xml 凍結多年（得 1 篇 2015 文章）→ 改 list 模式（首頁＋hong-kong/taiwan/in-depth/law-justice/opinion/fact-check/technology），煙霧出 62 條連結、日期到 2025-06-30 停播告別文（同研究檔備忘 2025-07-01 停運吻合）。
+  - `nhkenglish`：podcast RSS 變 1 篇 → 改 list 模式（/en/news/ 轉址 /nhkworld/news/，pattern `\d{8}[a-z]{2}\d+`），煙霧經 Jina 出 40 條連結、日期到今日。
+- 全源 list_urls 直接抓取掃描（311 條 URL）：除已知沙盒封鎖／JS 空殼（Jina 後備，CI feed 新鮮實證）外，揪到 8world 4 條 404（/malaysia /asia /china /business）→ 換成現行 /greater-china /finance /news /In-Depth，煙霧逐頁有連結；剔走兩個實證零命中 URL（ptstaigi /latest-news、thainguyennews /chinh-tri 同 /thai-nguyen-hom-nay，兩者直連＋Jina 都係 0）。
+- 作者覆蓋 _50 版 58.9%（1943/3299）；8world 相關新聞集群 0。

@@ -218,7 +218,7 @@ def atomic_write(path, text):
 
 
 
-LIST_URLS = ['https://cn.baothainguyen.vn/', 'https://cn.baothainguyen.vn/tin-tuc', 'https://cn.baothainguyen.vn/chinh-tri', 'https://cn.baothainguyen.vn/kinh-doanh-va-dau-tu', 'https://cn.baothainguyen.vn/xa-hoi', 'https://cn.baothainguyen.vn/thai-nguyen-hom-nay']
+LIST_URLS = ['https://cn.baothainguyen.vn/', 'https://cn.baothainguyen.vn/tin-tuc', 'https://cn.baothainguyen.vn/kinh-doanh-va-dau-tu', 'https://cn.baothainguyen.vn/xa-hoi']
 LIST_LINK_PATTERN = 'cn\\.baothainguyen\\.vn/[^/]+$'
 EXCLUDE_KEYWORDS = ['tin-tuc', 'chinh-tri', 'kinh-doanh', 'xa-hoi', 'video', 'english', 'tieng-han', 'tim-kiem', 'thai-nguyen-hom-nay']
 
