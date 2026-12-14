@@ -174,3 +174,16 @@
   - `_fetch_article_via_jina` 加電頭署名：正文首行「【 曾宏智 高雄美濃 】 2026-12-13」格式（Hakka TV 兩篇樣本實證）：客家電視台由 0/17 變有署名（煙霧實證「楊以諾」「曾宏智」）。RCI 文末英文名署名太脆弱，唔做。
 - 排除站覆探結論不變：SPA 中文 Jina 只回 tenders/contact 連結、WAM Jina 空、Shinmin Jina 無文章連結、VNA Jina 500。
 - TV BRICS 有 1 篇日期 2026-12-16（來源端未來日期，validator 門檻內，保留）。
+
+## I. 圖片 alt／圖說顯示升級（對照 `research/imgAlt_2026_12_14.txt`，2026-12-14）
+
+> 背景：Ghost CMS（端傳媒實例）封面圖自動入正文＋標題灌入 alt＋非 ASCII 轉 hex 實體＋kg-* class／figure 排版，搬去 GitHub 會被剝走。我哋嘅做法唔抄 Ghost：只用 GitHub／GitLab／Codeberg／Forgejo／Bitbucket 共通嘅 `<div align="center">`＋`<p align="center"><em>`，來源有俾先顯示，唔 invent（唔學 Ghost 將標題塞入 alt）。
+> 審計證據（2026-12-14 快照）：feeds 入面 `kg-` = 0、`id="%"` = 0、`<u>` = 0、alt 內 hex 實體 = 0、`class=` 6158 條（feed-mode 來源 HTML 原樣保留，GitHub MD 側 build_markdown 已全部拍平做文字，XML 讀者無害，唔郁 sanitizer 免洗走成批 entry hash）。真缺口：`<figure><figcaption>` 圖說喺主抽取迴圈完全漏失（DW 實證：來源 figure 有 alt＋figcaption 含圖片來源，入 feed 只剩 alt，figcaption 文字唔見咗）。
+
+- [x] **I1 figure 圖說捕捉**（`_engine._extract_content_html` 兩個迴圈）：img 祖先 `<figure>` 嘅 `<figcaption>` 文字（≥8 字、過 junk 檢查）——alt 空就用 figcaption 做 alt 屬性（來源提供，唔係 invent）；alt 已有且 figcaption 不同就喺圖後 emit 一段 caption `<p>`（下游 MD/XML 會因 alt∈正文段落而唔重複出圖說，figcaption 段本身就係可見圖說）；fallback 迴圈跳過 figcaption 元素本身避免重複。
+- [x] **I2 無 alt 圖一致 HTML 顯示**：MD 由 `![](url)` 改 `<div align="center"><img src="..."></div>` 一行（唔加 alt 屬性、唔加圖說，唔 invent）；XML `_xml_img_captions` 全部 http 圖都置中（parent `<p>` 加 align 或包 div），圖說 `<em>` 淨係有 alt 先出。
+- [x] **I3 alt 實體解碼**：extractor 嘅 alt_txt 行 `unescape_text_deep`（雙重編碼都還原做真中文，輸出唔再有 `&#x...;`）。
+- [x] **I4 回歸鎖**：封面圖／og:image 永遠唔灌標題做 alt（沿用現行無 alt 行為＋測試）；無 alt 永遠唔出「圖片」佔位字（沿用現行政策＋測試改期望）。
+- [x] **I5 clean_feeds 同步遷移**：HTML 無 alt 行唔再轉返 `![](url)`、舊 MD `![](url)` 遷移做新 div 一行，冪等；遷移後跑 parity 抽查（XML 圖說數 vs MD 圖說數）。
+- [x] **I6 Ghost 元素審計收尾**：callout 卡／`<u>`／heading id 喺 extractor 已拍平做段落文字（merge 咗入正文，唔會漏字）；`class=` 保留屬 harmless（見上），唔改 sanitizer。
+- [x] **I7 驗證**：新增測試（figcaption→alt 後備、figcaption 段落、無 alt MD 新格式、XML 無 alt 置中、雙重編碼 alt 解碼）＋煙霧（dwchinese figure 文章、hakkatv 無 alt 圖）＋全套測試＋CI 複驗圖說 parity。

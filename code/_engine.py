@@ -259,6 +259,22 @@ def _8world_summary_html(ctx, soup):
     return _8world_summary_parts(lis)
 
 
+def _figure_caption_text(img):
+    # <figure><figcaption> 圖說（來源提供，唔係 invent）：
+    # Ghost 文章頁 figure 入面 figcaption 先係印出嚟見到嘅圖說（imgAlt 研究檔實證），
+    # DW 嗰種 figcaption 仲包含圖片來源。我哋唔留 figure/figcaption/class 標籤落 feed
+    # （GitHub 會剝），只將文字抽出做 alt 後備／圖說段，排版交俾 builder 嘅共通 HTML
+    fig = img.find_parent("figure")
+    if fig is None:
+        return ""
+    cap = fig.find("figcaption")
+    if cap is None:
+        return ""
+    t = re.sub(r"[\[\]]", "", unescape_text_deep(cap.get_text(" ", strip=True)))
+    t = re.sub(r"\s+", " ", t).strip()
+    return t if len(t) >= 8 and not is_junk_text(t) else ""
+
+
 def _extract_content_html(ctx, soup):
     if ctx.no_images:
         for img_tag in soup.find_all("img"):
@@ -268,17 +284,30 @@ def _extract_content_html(ctx, soup):
     summary_html = _8world_summary_html(ctx, soup) if ctx.slug == "8world" else ""
     paras = []
     seen_srcs = set()
+
+    def _img_paras(el):
+        src = _img_src(el)
+        if not src or src.startswith("data:") or src in seen_srcs:
+            return []
+        if not src.startswith("http"):
+            return []
+        seen_srcs.add(src)
+        # alt 行 unescape_text_deep：雙重編碼嘅實體（&#x...; 之類）還原做真中文
+        alt_raw = re.sub(r"[\[\]]", "", unescape_text_deep((el.get("alt") or "").strip()))
+        alt_raw = re.sub(r"\s+", " ", alt_raw).strip()
+        caption_txt = _figure_caption_text(el)
+        alt_txt = alt_raw or caption_txt
+        alt_attr = (' alt="' + html_mod.escape(alt_txt, quote=True) + '"') if alt_txt else ""
+        out = ['<p><img src="' + html_mod.escape(src, quote=True) + '"' + alt_attr + ' /></p>']
+        if caption_txt and alt_raw and caption_txt != alt_raw:
+            # 有 alt 又有不同 figcaption：圖說段跟喺圖後面（下游 builder 見 alt 已喺段落外
+            # 仲會出 alt 圖說，兩個都係來源文字，唔同內容唔算重複）
+            out.append("<p>" + html_mod.escape(caption_txt) + "</p>")
+        return out
+
     for el in node.find_all(["p", "img"]):
         if getattr(el, "name", "") == "img":
-            src = _img_src(el)
-            if not src or src.startswith("data:") or src in seen_srcs:
-                continue
-            if not src.startswith("http"):
-                continue
-            seen_srcs.add(src)
-            alt_txt = re.sub(r"[\[\]]", "", (el.get("alt") or "").strip())
-            alt_attr = (' alt="' + html_mod.escape(alt_txt, quote=True) + '"') if alt_txt else ""
-            paras.append('<p><img src="' + html_mod.escape(src, quote=True) + '"' + alt_attr + ' /></p>')
+            paras.extend(_img_paras(el))
             continue
         text = unescape_text_deep(el.get_text(" ", strip=True))
         if len(text) >= 20 and not is_junk_text(text):
@@ -293,16 +322,10 @@ def _extract_content_html(ctx, soup):
         seen_texts = set()
         for el in node.find_all(True):
             name = getattr(el, "name", "")
+            if name == "figcaption":
+                continue  # 圖說已經喺 _img_paras 經 figure 處理，唔好喺 fallback 重複出段
             if name == "img":
-                src = _img_src(el)
-                if not src or src.startswith("data:") or src in seen_srcs:
-                    continue
-                if not src.startswith("http"):
-                    continue
-                seen_srcs.add(src)
-                alt_txt = re.sub(r"[\[\]]", "", (el.get("alt") or "").strip())
-                alt_attr = (' alt="' + html_mod.escape(alt_txt, quote=True) + '"') if alt_txt else ""
-                paras.append('<p><img src="' + html_mod.escape(src, quote=True) + '"' + alt_attr + ' /></p>')
+                paras.extend(_img_paras(el))
                 continue
             direct = "".join(el.find_all(string=True, recursive=False)).strip()
             direct = re.sub(r"\s+", " ", direct)
@@ -1200,10 +1223,8 @@ def _xml_img_captions(body):
         src = (img.get("src") or "").strip()
         if not (src.startswith("http") or src.startswith("//")):
             continue
-        alt = " ".join((img.get("alt") or "").split())
-        if not alt or alt in seen_alts or alt in existing_texts:
-            continue  # 冇 alt 唔 invent；同文重複 alt／alt 同正文已有段落逐字相同 圖說只出一次／唔出
-        seen_alts.add(alt)
+        # 全部 http 圖都置中顯示（跨 GitHub/GitLab/Codeberg/Forgejo/Bitbucket 通用 HTML）；
+        # 冇 alt 嗰啲淨置中，唔加圖說、唔 invent（I2，2026-12-14）
         node = img
         if node.parent is not None and node.parent.name == "a":
             node = node.parent
@@ -1215,6 +1236,10 @@ def _xml_img_captions(body):
             div["align"] = "center"
             node.wrap(div)
             host = div
+        alt = " ".join((img.get("alt") or "").split())
+        if not alt or alt in seen_alts or alt in existing_texts:
+            continue  # 冇 alt 唔 invent；同文重複 alt／alt 同正文已有段落逐字相同 圖說只出一次／唔出
+        seen_alts.add(alt)
         cap = soup.new_tag("p")
         cap["align"] = "center"
         em = soup.new_tag("em")
@@ -1335,8 +1360,9 @@ def build_markdown(ctx, items, hd=False):
                                 _img_html += '<p align="center"><em>' + html_mod.escape(alt_txt) + "</em></p>"
                             lines.append(_img_html)
                         else:
-                            # 冇 alt 就唔好加字：出空 alt（![](url)），唔好invent「圖片」呢類假替代文字
-                            lines.append("![](" + md_url_encode(img_src) + ")")
+                            # 冇 alt 就唔好加字：用同一跨平台 HTML 置中出圖（唔加 alt 屬性、
+                            # 唔加圖說），唔好 invent「圖片」呢類假替代文字（I2，2026-12-14）
+                            lines.append('<div align="center"><img src="' + md_url_encode(img_src) + '"></div>')
                 else:
                     text = clean_text_line(el.get_text(" ", strip=True))
                     if text and not is_junk_text(text):

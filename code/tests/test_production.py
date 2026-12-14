@@ -963,8 +963,9 @@ class AltTextTests(unittest.TestCase):
                  "> 原文出處：[T](https://e.com/1)｜授權：CC"]
         out = clean_feeds._clean_article_lines("demo", lines, frozenset())
         joined = "\n".join(out)
-        self.assertIn("![](https://e.com/a.jpg)", joined)
+        self.assertIn('<div align="center"><img src="https://e.com/a.jpg"></div>', joined)
         self.assertNotIn("![圖片](", joined)
+        self.assertNotIn("![](https://e.com/a.jpg)", joined)
         self.assertIn("### T", joined)  # 舊 ## 標題遷移做 ###
         lines2 = ["### T2", "", "![圖片](https://e.com/b.jpg)", "",
                   "> 原文出處：[T](https://e.com/1)｜授權：CC"]
@@ -1143,8 +1144,10 @@ class GeneratedTemplateTests(unittest.TestCase):
                 "content_html": '<p>正文內容文字，夠長用來測試。</p><img src="https://e.com/a.jpg">',
                 "summary": ""}
         md = generated.build_markdown([item])
-        self.assertIn("![](https://e.com/a.jpg)", md)
+        # 無 alt：跨平台 HTML 置中出圖（I2），唔加 alt 屬性、唔 invent「圖片」假字
+        self.assertIn('<div align="center"><img src="https://e.com/a.jpg"></div>', md)
         self.assertNotIn("![圖片](", md)
+        self.assertNotIn("![](https://e.com/a.jpg)", md)
 
     def test_atomic_write_delegates(self):
         with tempfile.TemporaryDirectory() as d:
@@ -1555,8 +1558,9 @@ class MdAltHtmlTests(unittest.TestCase):
                 "content_html": '<p><img src="https://e.com/a.jpg"></p>',
                 "summary": ""}
         md = generated.build_markdown([item])
-        self.assertIn("![](https://e.com/a.jpg)", md)
+        self.assertIn('<div align="center"><img src="https://e.com/a.jpg"></div>', md)
         self.assertNotIn("![圖片](", md)
+        self.assertNotIn("![](https://e.com/a.jpg)", md)
 
     def test_clean_feeds_converts_md_alt_to_html_caption(self):
         # 舊 MD 檔嘅 ![alt](url) 遷移嗰陣轉 HTML＋可見圖說，同生成器新格式一致
@@ -2733,6 +2737,107 @@ class Research2026PhaseTests(unittest.TestCase):
             item = asyncio.run(_engine.fetch_article_page(ctx, FakeC(), "https://e.com/news-detail/1"))
         self.assertEqual(item["title"], "真文章標題")
         self.assertIsNotNone(item.get("published"))
+
+
+class ImgAltDisplay2026Tests(unittest.TestCase):
+    """imgAlt 研究檔（2026-12-14）：figure 圖說捕捉＋無 alt 置中 HTML＋實體解碼"""
+
+    def _ctx(self):
+        import _engine
+        return _engine.Ctx(slug="demo", source="S", site_name="", source_url="https://e.com",
+                           license="x", log_fn=lambda i, m: None)
+
+    def test_figure_caption_becomes_alt_when_alt_empty(self):
+        try:
+            import _engine
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        from bs4 import BeautifulSoup
+        soup = BeautifulSoup(
+            '<html><body><article>'
+            '<p>正文第一段內容，夠長用來通過抽取檢查，繼續寫多幾句確保總長度足夠超過門檻值。</p>'
+            '<figure><img src="https://e.com/a.jpg">'
+            '<figcaption>三藩市悼念活動現場圖片說明文字</figcaption></figure>'
+            '<p>正文第二段內容，繼續寫多幾句確保段落存在並且長度足夠作測試用途。</p>'
+            '</article></body></html>', "lxml")
+        out = _engine._extract_content_html(self._ctx(), soup)
+        self.assertIn('alt="三藩市悼念活動現場圖片說明文字"', out)
+
+    def test_figure_caption_emitted_as_paragraph_when_alt_differs(self):
+        try:
+            import _engine
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        from bs4 import BeautifulSoup
+        soup = BeautifulSoup(
+            '<html><body><article>'
+            '<p>正文第一段內容，夠長用來通過抽取檢查，繼續寫多幾句確保總長度足夠超過門檻值。</p>'
+            '<figure><img src="https://e.com/a.jpg" alt="現場照片替代文字">'
+            '<figcaption>集會現場圖片來源：Karl Mondon/AFP</figcaption></figure>'
+            '<p>正文第二段內容，繼續寫多幾句確保段落存在並且長度足夠作測試用途。</p>'
+            '</article></body></html>', "lxml")
+        out = _engine._extract_content_html(self._ctx(), soup)
+        self.assertIn('alt="現場照片替代文字"', out)
+        self.assertIn("<p>集會現場圖片來源：Karl Mondon/AFP</p>", out)
+
+    def test_alt_double_encoded_entities_decoded(self):
+        # 雙重編碼 &#x...;（&amp;#x5f9e;）要還原做真中文，唔好留實體喺 alt
+        try:
+            import _engine
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        from bs4 import BeautifulSoup
+        soup = BeautifulSoup(
+            '<html><body><article>'
+            '<p>正文第一段內容，夠長用來通過抽取檢查，繼續寫多幾句確保總長度足夠超過門檻值。</p>'
+            '<p><img src="https://e.com/a.jpg" alt="&amp;#x5f9e;&amp;#x5f8c;&amp;#x5ba4;"></p>'
+            '<p>正文第二段內容，繼續寫多幾句確保段落存在並且長度足夠作測試用途。</p>'
+            '</article></body></html>', "lxml")
+        out = _engine._extract_content_html(self._ctx(), soup)
+        self.assertIn('alt="從後室"', out)
+        self.assertNotIn("&#x", out)
+
+    def test_feature_image_never_uses_title_as_alt(self):
+        # Ghost 將標題灌入封面圖 alt 嗰種做法唔抄：og:image 置頂圖保持無 alt
+        try:
+            import _engine
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        from bs4 import BeautifulSoup
+        soup = BeautifulSoup(
+            '<html><head><meta property="og:title" content="文章標題全文">'
+            '<meta property="og:image" content="https://e.com/cover.jpg"></head>'
+            '<body><article><p>正文內容，夠長用來測試封面圖置頂時唔好灌標題入 alt，繼續寫多幾句。</p>'
+            '</article></body></html>', "lxml")
+        item = _engine._parse_article_soup(self._ctx(), soup, "https://e.com/a/1")
+        self.assertIn('<img src="https://e.com/cover.jpg"', item["content_html"])
+        self.assertNotIn('alt="文章標題全文"', item["content_html"])
+
+    def test_xml_no_alt_image_centered_without_caption(self):
+        try:
+            import _engine
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        out = _engine._xml_img_captions('<p><img src="https://e.com/a.jpg"/></p>')
+        self.assertIn('align="center"', out)
+        self.assertNotIn("<em>", out)
+        out2 = _engine._xml_img_captions('<img src="https://e.com/b.jpg">')
+        self.assertIn('<div align="center">', out2)
+        self.assertNotIn("<em>", out2)
+
+    def test_clean_feeds_no_alt_migration_idempotent(self):
+        try:
+            import clean_feeds
+        except Exception:
+            self.skipTest("clean_feeds import failed")
+        lines = ["### T", "", "![](https://e.com/a.jpg)", "",
+                 "> 原文出處：[T](https://e.com/1)｜授權：CC"]
+        out = clean_feeds._clean_article_lines("demo", lines, frozenset())
+        joined = "\n".join(out)
+        self.assertIn('<div align="center"><img src="https://e.com/a.jpg"></div>', joined)
+        self.assertNotIn("![](https://e.com/a.jpg)", joined)
+        out2 = clean_feeds._clean_article_lines("demo", out, frozenset())
+        self.assertEqual("\n".join(out2).count('<img src="https://e.com/a.jpg">'), 1)
 
 
 if __name__ == "__main__":

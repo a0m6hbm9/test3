@@ -101,6 +101,13 @@ def _crossdup_drop(slug, articles):
                     src = real_src(m.group(2))
                     if src:
                         counts[src] = counts.get(src, 0) + 1
+            elif "<img" in line:
+                # HTML 圖行（新格式）都計跨文重複，唔好淨計 markdown 圖行
+                _hm = _HTML_IMG_RE.search(line)
+                if _hm:
+                    src = real_src(_hm.group(1).strip())
+                    if src:
+                        counts[src] = counts.get(src, 0) + 1
     threshold = _crossdup_threshold(slug, total, CROSSDUP_MIN_COUNT, CROSSDUP_MIN_RATIO)
     return frozenset(
         src for src, n in counts.items()
@@ -167,7 +174,8 @@ def _clean_article_lines(slug, lines, drop_srcs, drop_texts=frozenset()):
                         # 組合一行（圖＋圖說同行）保留一行，唔好拆開
                         line += '<p align="center"><em>' + html_mod.escape(_alt) + "</em></p>"
                 else:
-                    line = "![](" + _enc + ")"
+                    # 無 alt HTML 圖行：同生成器新格式一致（置中 div，唔加字），唔好轉返 markdown
+                    line = '<div align="center"><img src="' + _enc + '"></div>'
                 src = real_src(_src_raw)
                 ident = img_identity(_src_raw)
                 if ident in seen_img_ids:
@@ -191,7 +199,8 @@ def _clean_article_lines(slug, lines, drop_srcs, drop_texts=frozenset()):
                                 + html_mod.escape(_alt, quote=True) + '"></div>'
                                 + '<p align="center"><em>' + html_mod.escape(_alt) + "</em></p>")
                     else:
-                        line = "![](" + _enc + ")"
+                        # 舊 ![](url) 無 alt 遷移做置中 HTML div（同 build_markdown 新格式一致）
+                        line = '<div align="center"><img src="' + _enc + '"></div>'
                     src = real_src(m.group(2))
                     ident = img_identity(m.group(2))
                     if ident in seen_img_ids:

@@ -1,0 +1,85 @@
+你貼出嚟呢段 XML 係 **端傳媒（Initium Media）用 Ghost CMS（版本 6.83）自動產生嘅 RSS 2.0 Feed**，**並唔係 GitHub Markdown**。
+
+佢之所以做到入面嗰啲效果（例如藍色提示框、封面圖自動帶 `alt`、標題連 `id` 等等），背後係成套 **Ghost CMS 嘅 HTML 輸出機制 + 自家 CSS**，同 GitHub 嘅渲染環境有好大分別。以下將入面每一個細節逐一拆解：
+
+---
+
+### 1. 佢哋點樣處理圖片同 `alt` text？
+
+睇返你段 XML 入面第一同第二篇文章嘅開頭：
+```xml
+<media:content url="https://storage.ghost.io/.../OGLevel0.jpg" medium="image"/>
+<content:encoded><![CDATA[
+  <img src="https://storage.ghost.io/.../OGLevel0.jpg" alt="&#x5f9e;&#x5f8c;&#x5ba4;...">
+  ...
+]]></content:encoded>
+```
+呢度發生咗三件事：
+1. **自動插入封面圖（Feature Image）**：Ghost 嘅內置 RSS 產生器會自動將文章設定好嘅 **Feature Image**，擺一份入 `<media:content>`（畀 RSS 閱讀器抓縮圖用），同時自動喺正文 `<content:encoded>` 最頂插一張 `<img>`。
+2. **自動將文章標題塞入 `alt`**：Ghost 預設將文章標題直接填入嗰張封面圖嘅 `alt="..."` 屬性入面（第一篇解碼後就係「從後室到夢核，「閾限空間」究竟是什麼？」；第二篇就係「［黑盒觀測報告 #03］走出同溫層，然後呢？」）。
+3. **注意：呢個 `alt` text 依然冇「印」出嚟**：喺呢段 RSS 入面，`alt` 都只係留喺 `<img>` 標籤入面（畀無障礙讀屏或者破圖時用），並**冇**轉成頁面上面見到嘅圖片說明（Caption）。
+   * 如果作者喺 Ghost 編輯器**內文**入面插圖並且手動填咗 Caption（圖說），Ghost 先會輸出成語義化嘅 `<figure>` 同 `<figcaption>`：
+     ```html
+     <figure class="kg-image-card">
+       <img class="kg-image" src="..." alt="...">
+       <figcaption>呢度先係印出嚟見到嘅圖說</figcaption>
+     </figure>
+     ```
+   * 而呢個寫法喺 **Ghost 自己個網站** 先有效，因為 Ghost 自己有載入 CSS 去排版 `.kg-image-card` 同 `<figcaption>`；搬去 GitHub 就會被 GitHub 過濾器剝走 `<figure>`、`<figcaption>` 同 `class`。
+
+---
+
+### 2. 點解啲中文字全部變成 `&#x5f9e;&#x5f8c;...;`？
+
+呢啲叫做 **十六進制 HTML 數字字元參照（Hexadecimal HTML Numeric Character References）**：
+* 格式係 `&#x` + Unicode 十六進制編碼 + `;`。
+* 舉幾個你段 XML 入面嘅例子：
+  * `&#x5f9e;` = Unicode `U+5F9E` = **從**
+  * `&#x5f8c;` = Unicode `U+5F8C` = **後**
+  * `&#x5ba4;` = Unicode `U+5BA4` = **室**
+  * `&#x1f5a4;` = Unicode `U+1F5A4` = **🖤**（黑心 Emoji）
+* **點解 Ghost 要咁轉？** 因為 RSS 係 XML 格式，Ghost 喺將文章 HTML 打包入 `<content:encoded>` 時，HTML 序列化器將所有非 ASCII 字元（包括中文、標點、Emoji）全部轉成 `&#x...;` 實體編碼，確保無論任何 RSS 閱讀器或者舊系統解析 XML 都唔會出現亂碼或編碼衝突。瀏覽器／RSS App 讀到時會自動還原做正常中文字。
+
+---
+
+### 3. 入面其他 HTML 元素（Callout 卡片、標題、底線）係點樣做到？
+
+你段 Code 入面仲有幾個好值得留意嘅地方，全部都係 **Ghost 專屬**、但 **GitHub 唔會照單全收** 嘅機制：
+
+#### (a) 藍色提示框（Callout Card）
+```html
+<div class="kg-card kg-callout-card kg-callout-card-blue">
+  <div class="kg-callout-emoji">&#x1f5a4;</div>
+  <div class="kg-callout-text">...</div>
+</div>
+```
+* 呢個係 Ghost 編輯器（Koenig）內置嘅 **Callout Card** 組件。
+* Ghost 唔係靠 inline `style="..."` 上色，而係靠 `kg-card`、`kg-callout-card`、`kg-callout-card-blue` 呢幾個 **CSS class**，再由網站載入 Ghost 官方預設樣式表（同埋主題 CSS）去呈現藍色底框、圓角同埋 Emoji 排版。
+* **如果直接貼去 GitHub**：GitHub 會將所有 `class="..."` 屬性刪除，結果只會變返普通一行行嘅黑字，冇藍色框亦冇排版。
+
+#### (b) 標題與 URL 編碼 `id`
+```html
+<h2 id="%E6%8E%A5%E8%A7%B8%E5%A2%9E%E5%8A%A0%E4%BA%86%EF%BC%8C%E5%88%86%E6%AD%A7%E5%8D%BB%E6%9C%AA%E5%BF%85%E6%B8%9B%E5%B0%91">
+```
+* Ghost 自動將中文標題轉成 UTF-8 Percent-encoding（`%E6%8E%A5...` =「接觸增加了，分歧卻未必減少」）做錨點 `id`。
+* 喺 GitHub 上面，如果你手動寫 `id="..."`，GitHub 會強行加前綴變成 `id="user-content-..."`，或者由 GitHub 自己根據標題重新產生錨點。
+
+#### (c) 底線標籤 `<u>`
+第二篇最尾有句：
+```html
+<a href="..."><u>&#x54f2;&#x53e4;&#x83ef;&#x62c9;...</u></a>
+```
+* Ghost 允許用標準 HTML `<u>` 畫底線；但 **GitHub 會將 `<u>` 剝走**，喺 GitHub 想畫底線要用 `<ins>...</ins>`。
+
+---
+
+### 4. 總結對比：如果想喺 GitHub 做到類似效果，應該點寫？
+
+因為 GitHub 唔係你自己 host 嘅 Ghost 網站，冇得載入 `kg-card` CSS，所以要轉用 GitHub 原生支援嘅對應寫法：
+
+| 想做嘅效果 | Ghost CMS（你段 XML 嘅做法） | GitHub Markdown（正確替代寫法） |
+| :--- | :--- | :--- |
+| **圖片 + 可見圖說（正常／大字）** | `<figure class="kg-image-card">` + `<figcaption>` | `<div align="center">` + `<img>` + 文字 或 `<h3 align="center">圖說</h3>` |
+| **藍色提示框（Callout）** | `<div class="kg-card kg-callout-card kg-callout-card-blue">` | GitHub 原生 Alerts 語法：<br>`> [!NOTE]`<br>`> 提示內容` |
+| **底線文字** | `<u>文字</u>` | `<ins>文字</ins>` |
+| **保留 `alt` text** | `<img src="..." alt="...">` | `<img src="..." alt="...">` 或 `[url]` |
