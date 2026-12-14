@@ -1986,7 +1986,7 @@ AIFC的运营模式对越南国际金融中心建设和运营过程具有重要�
 
 朱坊新德居民小组总面积1.8公顷的陈廷燕先生的柚子园和南阳乡同橘村总面积2公顷的阮文茂先生的橘子园分别荣获二等奖。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F580%2F2026%2F11%2F26%2F3-bac-ninh-cong-nhan-vuon-cay-an-qua-dep.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fimg.baobacninhtv.vn%2FMedias%2F580%2F2026%2F11%2F26%2F3-bac-ninh-cong-nhan-vuon-cay-an-qua-dep.jpg&q=75"></div>
 
 朱坊新德居民小组总面积1.8公顷的陈廷燕先生的柚子园荣获二等奖。
 

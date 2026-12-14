@@ -1,3 +1,177 @@
+### 鳄鱼胃里惊现腐蚀1角硬币 万态兽医吁公众妥善保管随身物品
+
+*2026-12-14 18:36｜8world*
+
+摘要：万态野生动物世界一只侏儒凯门鳄接受健康检查时，被发现胃里有一枚已经腐蚀的1角硬币。兽医随后通过胃镜成功取出硬币，无须动手术。
+
+万态动物医疗与保健部助理总监王毅睿提醒公众妥善保管随身物品，避免动物误食异物。他指出，鳄鱼胃酸酸性极强，可能导致硬币释放金属物质，影响动物健康。
+
+他透露，万态野生动物世界近期还发生另外两起类似事件，分别有毛绒玩具被科莫多巨蜥和海狮吞下，兽医团队之后都介入取出异物。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fscreenshot_2026-12-14_183555.png%3Fitok%3Dz-z5RQZI&q=75" alt="万态野生动物世界一只侏儒凯门鳄接受健康检查时，被发现胃里有一枚已经腐蚀的1角钱硬币。（图：Instagram/hengyirui）"></div>
+
+万态野生动物世界一只侏儒凯门鳄接受健康检查时，被发现胃里有一枚已经腐蚀的1角钱硬币。（图：Instagram/hengyirui）
+
+万态野生动物世界（Mandai Wildlife Reserve）一只侏儒凯门鳄接受健康检查时，被发现胃里有一枚已经腐蚀的1角钱硬币。所幸兽医随后成功通过胃镜取出异物，让鳄鱼无须动手术。
+
+据亚洲新闻台CNA报道，万态动物医疗与保健部助理总监王毅睿前天（12日）在Instagram发文透露，兽医是在为鳄鱼进行健康检查时发现这枚硬币，并通过胃镜将它取出。
+
+他指出，鳄鱼类动物的胃酸酸性极强，可能导致误食的硬币释放金属物质，进而影响动物健康。
+
+他也提醒公众妥善保管随身物品，避免动物误食异物。他透露，万态野生动物世界近期还发生另外两起类似事件，分别有 毛绒玩具被科莫多巨蜥吞下 ，以及玩具被海狮吞食，兽医团队之后都需要介入取出异物。
+
+他说，兽医团队近期越来越擅长为动物取出异物，但并不希望再发生这类事件。
+
+標籤：新加坡、Singapore、万态野生动物集团、鳄鱼
+
+> 原文出處：[鳄鱼胃里惊现腐蚀1角硬币 万态兽医吁公众妥善保管随身物品](https://www.8world.com/singapore/corroded-coin-removed-from-stomach-of-dwarf-caiman-3369581)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 制造商总会调查：逾八成受访企业料明年营运成本上涨
+
+*2026-12-14 18:33｜8world*
+
+摘要：新加坡制造商总会的一项调查显示，83%的受访企业预计明年营运成本继续上涨，尽管69%对业务前景有信心。
+
+调查涵盖超过100家会员企业，其中64%今年面对招聘困难，而这些企业中有近半数因此流失订单或被迫拒绝接单。
+
+制造商总会建议政府在2027年财政预算案中，提供针对性的营运成本援助，并加强人力及数码转型方面的支持。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fgfx_smf.jpeg%3Fitok%3DJDfyBaI3&q=75" alt="制造商总会调查：逾八成受访企业料明年营运成本上涨。（档案照）"></div>
+
+制造商总会调查：逾八成受访企业料明年营运成本上涨。（档案照）
+
+新加坡制造商总会的一项调查显示，83%的受访企业预计明年营运成本将继续上涨。尽管近七成企业对业务前景有信心，但成本压力和人手短缺仍影响部分企业的招聘及投资计划。
+
+调查发现，69%的受访企业对明年的业务前景有信心，54%预计营业额将增长，但83%预计营运成本会进一步上涨。
+
+在提供成本涨幅预测的企业中，56%的小型企业预计明年成本将上涨超过10%，高于规模较大企业的31%。
+
+今年已有84%的受访企业面对营运成本上涨的问题，44%表示营业利润率恶化。
+
+半数企业认为，人力成本是最大的成本压力来源，其次是原材料及零件成本。
+
+调查也发现，64%的受访企业今年面对招聘困难。
+
+在这些企业中，49%因人手不足而流失订单或被迫拒绝接单，46%则出现延迟交货或项目进度受影响的情况。
+
+面对经营压力，60%的受访企业选择接受较低的利润率，以保住生意，40%减少或冻结招聘，28%则推迟扩张或投资计划。
+
+调查显示，81%的受访企业已开始试用或部署人工智能技术。
+
+在这些企业中，86%表示员工生产力有所改善，但只有35%认为改善幅度显著。
+
+另外，已在业务营运中部署自动化或人工智能技术的企业，有88%对明年业务前景有信心，高于其他企业的61%。
+
+不过总会也指出，这些数据不能证明采用相关技术直接导致企业表现改善。
+
+针对2027年财政预算案，34%的受访企业认为，减轻营运及能源成本的措施最有帮助，其次是人工智能、自动化及生产力援助，占21%。
+
+制造商总会建议政府为制造业中小型企业提供针对性的短期营运成本援助和租金减免，并检讨外籍劳工税及配额制度。
+
+总会也建议扩大节能津贴计划（Energy Efficiency Grant）的范围，同时加强企业在数码转型、人力发展及融资方面的支持。
+
+制造商总会在今年10月20日至11月1日期间，针对来自旗下十大行业组别的超过100家会员企业展开调查，以了解企业对2027年经济前景的看法，以及对财政预算案的期望。受访企业中，56%是员工少于50人的小型企业。
+
+標籤：新加坡制造商总会、营运成本、招聘、投资、业务前景
+
+> 原文出處：[制造商总会调查：逾八成受访企业料明年营运成本上涨](https://www.8world.com/singapore/smf-survey-and-budget-wishlist-3369576)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 88岁老翁逝世 警方发文告寻死者亲属
+
+*2026-12-14 18:24｜8world*
+
+摘要：一名88岁老翁过世，警方正在寻找死者的亲属。
+
+警方今天（14日）发文告表示，Lee Men Wat生前住在武吉巴督老人院，于本月7日去世，警方希望找到他的亲属。
+
+公众若有相关信息，可拨打警方热线或上网提交资料，所有信息将获保密。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Funtitled_design_13.png%3Fitok%3DiaIlOWIS&q=75" alt="一名88岁老翁过世，警方正在寻找死者的亲属。（图：新加坡警察部队）"></div>
+
+一名88岁老翁过世，警方正在寻找死者的亲属。（图：新加坡警察部队）
+
+一名88岁老翁过世，警方正在寻找死者的亲属。警方今天（14日）发文告表示，Lee Men Wat生前住在武吉巴督老人院，于本月7日去世，警方希望找到他的亲属。如果有任何相关信息，公众可拨打警方热线1800-255-0000，或上网www.police.gov.sg/iwitness提供资料给警方。所有资料将保密。
+
+標籤：寻人启事、新加坡警察部队
+
+> 原文出處：[88岁老翁逝世 警方发文告寻死者亲属](https://www.8world.com/singapore/police-appeal-nok-88yo-men-passed-away-3369566)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕
+
+*2026-12-14 18:12｜8world*
+
+摘要：移民与关卡局近日查获一个包裹，内有十包疑似含有大麻成分的软糖及十个电子烟弹。中央肃毒局随后逮捕两名15岁和16岁的外籍男学生。
+
+肃毒局警告，含有大麻成分的产品可能以看似无害的形式出售，误导青少年。滥用大麻不仅可能损害记忆力及认知功能，也可能影响青少年的脑部发育。
+
+肃毒局提醒公众，即使产品只含微量受管制毒品，也受我国毒品法令管制，并呼吁家长及早与孩子讨论毒品危害。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fhero_image_-_2026-12-14t180721.810.jpg%3Fitok%3DAUkZZVfS&q=75" alt="十包软糖和十个电子烟烟弹在一个包裹中被查获，两者均疑似含有大麻成分。（图：中央肃毒局）"></div>
+
+十包软糖和十个电子烟烟弹在一个包裹中被查获，两者均疑似含有大麻成分。（图：中央肃毒局）
+
+移民与关卡局本月5日查获一个包裹，内有十包疑含大麻成分的软糖及十个疑含大麻成分的电子烟弹。中央肃毒局随后展开跟进执法行动，逮捕两名年龄分别为15岁和16岁的外籍男学生。
+
+中央肃毒局（CNB）今天（14日）发文告表示，两人涉嫌触犯毒品相关法令，调查工作仍在进行中。当局提醒公众，切勿以为通过网络购买毒品，就能隐瞒身份、逃过执法。
+
+当局密切关注各种非法获取毒品的渠道，包括网络平台和即时通讯应用程序，并与移民与关卡局等执法机构紧密合作，侦查及阻止各种毒品走私活动，包括通过邮寄方式将毒品运入我国。
+
+肃毒局指出，此次查获的产品显示，毒品也可能以看似无害的形式出现。
+
+含有大麻成分的软糖、烘焙食品及电子烟弹等产品，可能被不负责任地宣传为无害的消费品。色彩鲜艳的包装也可能吸引青少年，误导他们以为这些产品无害。
+
+肃毒局强调，无论以何种形式呈现，大麻都有害健康，并具有成瘾性。
+
+滥用大麻可能损害记忆力及认知功能，并增加出现心理健康问题的风险。大麻对青少年的危害尤其严重，因为它可能影响脑部发育。
+
+根据《1973年滥用毒品法令》（Misuse of Drugs Act 1973），大麻属于A级受管制毒品。未经授权吸食、持有、贩运、进口或出口受管制毒品，均属违法行为。
+
+有关规定适用于任何形式的大麻产品，即使产品只含微量受管制毒品，也不例外。
+
+肃毒局也提醒出国旅游的公众，提防含有大麻成分的产品，即使身在海外，也不应吸毒。
+
+加坡公民或永久居民若被发现曾在海外吸食受管制毒品，将被视同在本地吸毒，可依法受到惩处。
+
+肃毒局指出，青少年除了可能受到含毒产品营销手法的误导，也可能在网上接触淡化毒品危害的错误信息。
+
+当局呼吁家长主动了解孩子在网上接触的内容，及早并定期与孩子讨论毒品的危害，帮助辨别事实与错误信息。
+
+家长也应提醒孩子，切勿食用或使用来历不明的产品，也不要随意接受陌生人提供的这类物品。
+
+家长可通过肃毒局网站上的预防毒品教育资源，获取与孩子讨论毒品危害的实用建议。
+
+若担心孩子可能涉及毒品活动，或发现疑似含有受管制毒品的产品，公众可联系肃毒局寻求建议及协助。
+
+掌握毒品相关线索的公众，则可拨打肃毒局热线1800-325-6666举报。
+
+標籤：中央肃毒局、包裹、毒品、移民与关卡局、网购、大麻
+
+> 原文出處：[涉嫌网购含大麻成分软糖及电子烟弹 两外籍男学生被捕](https://www.8world.com/singapore/two-foreign-students-arrested-for-ordering-suspected-cannabis-products-3369561)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 英国指俄罗斯对英能源领域发动网络攻击 宣布实施制裁
 
 *2026-12-14 18:02｜8world*
@@ -139,6 +313,10 @@
 ---
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F31%2Fistock-2240286508.jpg%3Fitok%3DNWGpKyV4&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.omnycontent.com%2Fd%2Fclips%2F7740012e-e1bd-4f85-81c4-a7f50047134a%2Fe8f12ed4-5e65-4c37-9e86-a8400057488f%2F08b3bf66-dd21-4a92-b803-b52000ae233a%2Fimage.jpg%3Ft%3D1797244511%26size%3DMedium&q=75"></div>
+
+本地近来频频发生网络安全事件，个人资料接连外泄。受访专家预计，随着佳节来临，未来三个星期可能发生更多网络安全事件。（图：iStock）
 
 本地近来发生的网络安全事件频传，个人资料接连外泄。有专家预计，随着佳节来临，未来三个星期可能发生更多网络安全事件。人工智能让黑客能更快入侵系统，不法分子也可利用外泄资料制作以假乱真的钓鱼邮件，公众须提高警惕。
 
@@ -382,42 +560,6 @@ Meta也通报称，截至下午3点19分，Facebook广告管理工具已恢复�
 
 
 ---
-### 日本参议院通过减税法案 食品和饮料消费税率将从8%降至1%
-
-*2026-12-14 17:06｜8world*
-
-摘要：日本参议院14日通过《减税法案》，明年4月起把食品和饮料消费税从8%降至1%，为期两年。
-
-这是日本1989年实施消费税以来首次下调税率，旨在缓解物价上涨压力。
-
-政府2027财年将推出收入挂钩现金补助，约3400万人受惠；减税所需10万亿日元资金来源仍未明确。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fscreenshot_2026-12-07_171721.png%3Fitok%3DoKW2eZkq&q=75" alt="日本。（图：路透社）"></div><p align="center"><em>日本。（图：路透社）</em></p>
-
-日本国会参议院通过《减税法案》，从明年4月起，将食品和饮料的消费税率从8%，下调到1%，为期两年，以缓解物价上涨给民众带来的经济负担。
-
-这是日本自1989年实施消费税以来，首次下调税率。
-
-《共同网》报道，日本参议院今天（14日）召开全体会议，最终以微弱优势通过法案。
-
-除了减税，日本政府也将在2027财政年度推出和收入挂钩的现金补助计划，预计约3400万人受惠，占在职劳动人口的六成，补助金额将根据子女人数增加。
-
-日本政府表示，结合减税和现金补助措施，符合补助条件的劳动者实际上将无需承担相关税负。不过，两年减税措施所需的10万亿日元资金来源仍未明确，政府预计将在年底公布详情。
-
-随着《减税法案》获得通过，零售商预计将加快调整收银系统等准备工作。
-
-有意见质疑减税能否有效降低物价。对此，日本政府将密切关注价格走势，并为可能面临收入减少的中小型农户，以及客流量可能下滑的餐饮业者提供支援。
-
-標籤：日本、消费税
-
-> 原文出處：[日本参议院通过减税法案 食品和饮料消费税率将从8%降至1%](https://www.8world.com/world/japan-passes-bill-to-cut-food-and-beverage-tax-to-1-percent-3369491)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 称“肚子饿”三度偷外卖 67岁男惯犯判监十个月
 
 *2026-12-14 16:25｜8world*
@@ -443,40 +585,6 @@ Meta也通报称，截至下午3点19分，Facebook广告管理工具已恢复�
 標籤：偷窃、送餐、偷外卖、food delivery、Theft、court case、国家法院、state courts
 
 > 原文出處：[称“肚子饿”三度偷外卖 67岁男惯犯判监十个月](https://www.8world.com/singapore/man-jailed-for-stealing-food-from-delivery-bags-3369446)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 中国释放因间谍罪服刑的日本制药公司高管
-
-*2026-12-14 16:55｜8world*
-
-中国释放一名被指在当地从事间谍活动的日本公民。《共同网》报道，获释的是日本安斯泰来制药公司60多岁的日籍男高管。他曾在中国工作了二十年，并在由进驻中国的日资企业组成的中国日本商会担任过要职。根据日本外交部的声明，这名日本公民在2023年3月在北京被捕，2025年7月被判处坐牢三年又六个月。他在今天（14日）刑满出狱，并在同一天回返日本。《日本放送协会NHK》报道，日本驻华大使金杉宪治（Kenji Kanasugi）对这名日本公民被长期置于“严酷的环境”中表示遗憾。《法新社》报道，根据日本政府的数据，自中国在2014年实施《反间谍法》以来，已有17名日本公民在中国被拘留，其中四人目前仍在狱中。
-
-摘要：中国释放一名被指从事间谍活动的日本公民；他14日刑满出狱并返日。
-
-获释者是日本安斯泰来制药公司60多岁日籍男高管，曾在中国工作20年。
-
-日本政府称，自中国2014年实施《反间谍法》以来，已有17名日本公民在中国被拘留，4人仍在狱中。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimage-c2a760df.jpg%3Fitok%3D6Po8x74c&q=75" alt="日本安斯泰来制药公司。（图：朝日新闻）"></div><p align="center"><em>日本安斯泰来制药公司。（图：朝日新闻）</em></p>
-
-中国释放一名被指在当地从事间谍活动的日本公民。
-
-《共同网》报道，获释的是日本安斯泰来制药公司60多岁的日籍男高管。他曾在中国工作了二十年，并在由进驻中国的日资企业组成的中国日本商会担任过要职。
-
-根据日本外交部的声明，这名日本公民在2023年3月在北京被捕，2025年7月被判处坐牢三年又六个月。他在今天（14日）刑满出狱，并在同一天回返日本。
-
-《日本放送协会NHK》报道，日本驻华大使金杉宪治（Kenji Kanasugi）对这名日本公民被长期置于“严酷的环境”中表示遗憾。
-
-《法新社》报道，根据日本政府的数据，自中国在2014年实施《反间谍法》以来，已有17名日本公民在中国被拘留，其中四人目前仍在狱中。
-
-標籤：中国、日本、spy 间谍、中日关系
-
-> 原文出處：[中国释放因间谍罪服刑的日本制药公司高管](https://www.8world.com/greater-china/china-releases-japanese-pharmaceutical-executive-jailed-for-espionage-3369486)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -609,192 +717,6 @@ Meta也通报称，截至下午3点19分，Facebook广告管理工具已恢复�
 標籤：胃癌、Gastric Cancer、immunotherapy、chemotherapy、免疫疗程、化疗
 
 > 原文出處：[本地胃癌治疗新方案 免疫疗法结合化疗提高存活率](https://www.8world.com/singapore/combination-of-immunotherapy-and-chemotherapy-for-gastric-cancer-patient-3369341)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 老妇服用“泡参虫草杜仲巴戟丸”后脸部浮肿 当局验出三种强效药物成分
-
-*2026-12-14 14:26｜8world*
-
-摘要：一名老妇服用从马来西亚网购的“泡参虫草杜仲巴戟丸”15天后，出现脸部浮肿和体重骤增的症状，疑似患上库欣综合征。
-
-卫生科学局检测发现，这款声称能缓解风湿、关节和肌肉疼痛的产品，含有强效类固醇、抗组胺药物和强效利尿剂，可能严重危害健康。
-
-当局呼吁公众切勿购买或开始服用这款产品，已服用者应尽快求医，切勿自行突然停药。当局也要求卖家和供应商立即停售。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fwhatsapp_image_2026-12-14_at_2.25.48_pm.jpeg%3Fitok%3DDnO1veCG&q=75" alt="含有三种强效药物成分的产品。（图：卫生科学局）"></div>
-
-含有三种强效药物成分的产品。（图：卫生科学局）
-
-一名80多岁老妇服用声称能缓解风湿、关节和肌肉疼痛的“泡参虫草杜仲巴戟丸”后，出现脸部浮肿和体重骤增的症状，疑似患上库欣综合征（Cushing's Syndrome）。这是一种可能因长期接触类固醇而引发的严重疾病。 卫生科学局发表文告说，当局接获一名医生通报，指他怀疑一名80岁的女病人服用了掺杂药物成分的保健产品。老妇的亲属是通过马来西亚电子商务平台Shopee购买这款产品。她在服用15天后，脸部出现浮肿，体重也迅速增加两公斤。 卫生科学局调查发现，目前本地没有已知的产品供应商，当局也没有发现本地电子商务平台出售这款产品。
-
-这款名为“泡参虫草杜仲巴戟丸”的产品，标签注明含有草药成分，声称能缓解风湿、关节疼痛和肌肉疼痛。不过，当局检测发现，产品含有三种强效药物成分，包括：强效类固醇地塞米松（Dexamethasone）、抗组胺药物氯苯那敏（Chlorpheniramine）和强效利尿剂呋塞米（Furosemide）。 当局指出，在没有医生监督的情况下长期服用地塞米松等类固醇，可能导致血糖升高，甚至引发糖尿病、高血压、白内障、骨质疏松、感染风险增加和库欣综合征等问题。 氯苯那敏一般用于缓解荨麻疹和鼻炎等过敏反应，副作用包括嗜睡、视力模糊、呕吐、便秘和身体协调能力下降。 过量服用呋塞米则可能导致体内水分和矿物质等大量流失，也可能造成食欲不振和低血压。
-
-卫生科学局提醒公众，切勿购买或开始服用这款产品。已经服用产品的人应尽快求医，不要自行突然停止服用，这是因为产品含有强效类固醇，在没有医生监督的情况下突然停药，可能引发严重的戒断症状，包括疲劳、虚弱和低血压，尤其是已经连续服用几个星期的人。 当局指出，年长者有时会收到家人和朋友出于好意赠送、用于缓解关节疼痛的保健产品。不过，许多长者患有慢性疾病或必须定期服药，更容易受到强效药物成分的危害。 卫生科学局提醒公众，在购买或将保健品送给年长亲属前，应先检查产品来源，警惕声称能迅速见效或具有神奇疗效的产品，并征询医生或药剂师的意见。如果发现身体出现症状，应立即求医。
-
-卫生科学局表示，所有卖家和供应商，包括电子商务平台，都必须立即停止销售这款产品。销售或供应掺杂强效药物成分产品的人，一旦罪成可被判监禁最长五年，或罚款最高5万元，或两者兼施。 公众如果掌握有关非法保健产品销售和供应的资料，可在办公时间拨打卫生科学局执法组热线6866-3485，或通过www.go.gov.sg/illegalhealthproduct举报。
-
-標籤：卫生科学局、保健品、类固醇
-
-> 原文出處：[老妇服用“泡参虫草杜仲巴戟丸”后脸部浮肿 当局验出三种强效药物成分](https://www.8world.com/singapore/hsa-warns-against-potent-steriod-product-3369371)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 轿车冲上中央分界堤 38岁司机被捕身上搜出漏税烟和药丸
-
-*2026-12-14 12:53｜8world*
-
-摘要：一名38岁男司机疑似在受酒精或药物影响下开车造成交通事故，被警方逮捕。
-
-事故昨天下午发生在维多利亚街和密驼路交界处。一辆汽车冲上中央分界堤。
-
-警方也在男司机身上找到漏税香烟、药丸和两瓶不明液体，已分别移交关税局和卫生科学局作进一步调查
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F938727729_1142856762086576_107976918730253959_n.jpeg%3Fitok%3DtU5_u_Zt&q=45" alt="轿车冲上分界堤。（图：Facebook/Complaint Singapore）"></div>
-
-轿车冲上分界堤。（图：Facebook/Complaint Singapore）
-
-一名38岁男司机疑似在受酒精或药物影响下开车造成交通事故，被警方逮捕。警方也在他身上找到漏税香烟、药丸和两瓶不明液体。
-
-《8视界新闻网》 早前报道 ，维多利亚街（Victoria Street）和密驼路（Middle Road）交界处昨天（13日）下午3点多发生一起车祸。一辆汽车冲上中央分界堤，一人受轻伤但拒绝送院。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fphoto_1.jpg%3Fitok%3D-_pa6gN1&q=75" alt="汽车冲上中央分界堤 一人受轻伤拒送院"></div><p align="center"><em>汽车冲上中央分界堤 一人受轻伤拒送院</em></p>
-
-警方今天（14日）答复询问时透露，轿车相信是自行打滑，冲上中央分界堤。
-
-一名38岁男司机受轻伤，但拒绝送院。他之后因涉嫌在受酒精或药物影响下驾驶而被捕。
-
-警方也在他身上找到五包漏税香烟、两粒药丸和两瓶不明液体。
-
-“关税相关违法行为已交由新加坡关税局处理。可疑药物则将移交卫生科学局作进一步调查。调查目前仍在进行中。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F961467949_1178760574595899_3803198209382083404_n.jpeg%3Fitok%3D9lLQoWU6&q=75" alt="维多利亚街和密驼路交界处发生车祸，一辆汽车冲上中央分界堤。（图：Facebook/SG Road Vigilante）"></div>
-
-维多利亚街和密驼路交界处发生车祸，一辆汽车冲上中央分界堤。（图：Facebook/SG Road Vigilante）
-
-標籤：交通意外、Traffic Accident、自行打滑、self-skidded
-
-> 原文出處：[轿车冲上中央分界堤 38岁司机被捕身上搜出漏税烟和药丸](https://www.8world.com/singapore/38-yo-man-arrested-for-driving-under-influence-of-intoxicating-substance-3369231)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 范文芳母女隔海遥望德光岛 《海岛岁月》留住岛民记忆
-
-*2026-12-14 13:21｜蔡可涵*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fwhatsapp_image_2026-12-14_at_11.47.32_am.jpeg%3Fitok%3DGSa10-jF&q=60" alt="范文芳与母亲黄秀娣在樟宜海边接受《星期二特写：海岛岁月》摄制组访问，分享昔日德光岛的生活记忆。"></div>
-
-范文芳与母亲黄秀娣在樟宜海边接受《星期二特写：海岛岁月》摄制组访问，分享昔日德光岛的生活记忆。
-
-多年过去了，范文芳的母亲依然记得小时候在德光岛上回家的那条路。母女俩原本希望借拍摄纪录片的机会重返母亲的故乡，却因无法登岛，最终只能站在樟宜海边，遥望那座承载着母亲童年回忆的岛屿。
-
-新传媒《星期二特写》推出全新系列《海岛岁月》，制作团队筹备近一年，通过六集节目带领观众认识本地八座离岛，发掘鲜为人知的历史和人物故事，记录人与岛屿之间割舍不下的情感。
-
-从昼夜不息的毛广岛、拥有丰富海洋生态的韩都岛，到保留甘榜风貌的乌敏岛，以及前岛民难以重返的德光岛，每座岛屿都承载着不同年代国人的记忆。
-
-《海岛岁月》监制陆彩萍接受《8视界新闻网》访问时说，有人因为一个人而记住一座岛，也有人因为一处风景而想起一段岁月。
-
-“《星期二特写》是以人物故事为核心的人文纪录片，希望通过以小见大的方式，从个人的生命历程看见岛屿的蜕变和时代的变迁。”
-
-如今是我国军事训练基地的德光岛，曾是数千名岛民的家园。随着岛民陆续迁离，这座岛屿也成了许多人难以重返的故乡。
-
-陆彩萍透露，制作团队搜集德光岛历史资料时，从一则2016年的新闻报道得知，本地艺人范文芳的母亲黄秀娣和外婆都曾住在岛上，于是邀请母女俩参与拍摄。从今年7月发出邀请到9月见面，前后历时约九个星期。
-
-范文芳原本期待陪母亲重返童年故乡，却因德光岛是军事训练区，未能如愿。母女俩考虑几天后仍答应参与节目，摄制组于是安排两人在樟宜村附近的海滩拍摄，隔海遥望德光岛。
-
-陆彩萍说：“这么多年过去了，她还是记得她当年回家的那条路。所以文芳也很期待能够带妈妈重新登岛，可惜后来还是不能够如愿。”
-
-为了弥补无法登岛取景的遗憾，范文芳应制作团队邀请，亲手绘制三幅插图，为节目增添另一种呈现方式。
-
-制作团队将结合珍贵的历史档案画面、前岛民提供的照片和范文芳绘制的插图，重现昔日的岛屿生活，让观众通过前岛民的记忆，认识德光岛鲜为人知的一面。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Ffann_bts_14.jpeg%3Fitok%3DH8TzhW57&q=75" alt="范文芳应摄制团队邀请，为《海岛岁月》绘制插图。"></div>
-
-范文芳应摄制团队邀请，为《海岛岁月》绘制插图。
-
-一些公众如今鲜少有机会踏足的离岛，也曾是许多人度过童年的地方。
-
-如今设有大型炼油设施的毛广岛，昔日也是一个充满生活气息的小社区。
-
-负责第一集节目的编导王娟说，毛广岛曾是许多炼油厂员工子女成长的地方，岛上不仅有杂货店、理发店，甚至还有小贩中心。
-
-由于必须乘船到本岛上学，加上船班有限，一些孩子几乎天天迟到。老师起初难以理解，后来才知道他们住在离岛上。
-
-制作团队也通过炼油公司联系到一名在毛广岛长大、如今仍在公司任职的前岛民，带他回到昔日住所外，追忆童年生活。
-
-王娟说，这些童年回忆也是毛广岛一段不会再重现的历史。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fwhatsapp_image_2026-12-14_at_11.46.18_am.jpeg%3Fitok%3DyGEa3CV1&q=75" alt="《海岛岁月》第一集编导王娟（左）乘船前往毛广岛，探寻这座炼油岛的历史与昔日岛民的生活故事。"></div>
-
-《海岛岁月》第一集编导王娟（左）乘船前往毛广岛，探寻这座炼油岛的历史与昔日岛民的生活故事。
-
-同毛广岛近在咫尺的韩都岛，却呈现出截然不同的风貌。
-
-站在韩都岛上，可以望见毛广岛的炼油厂，从毛广岛眺望，也能看见韩都岛的景色。
-
-王娟说，将两座岛屿放在同一集呈现，能够让观众看见新加坡离岛的多样性。
-
-摄制组除了跟随潜水教练探索海底世界，也在自然导览员的带领下走进韩都岛的潮间带，发现丰富的海洋生物。
-
-其中，最令王娟惊喜的是看似会发光的珊瑚。
-
-“我们在潮间带拍摄的时候，看到非常多不同的物种。有一个让我印象非常深刻的，就是一个会发光的珊瑚，非常漂亮。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fwhatsapp_image_2026-12-14_at_11.47.30_am.jpeg%3Fitok%3DuzKlNBkT&q=65" alt="摄制团队成员包括负责资料搜集的叶孝忠（左一）和蔡宝卿（左三）、监制陆彩萍（前排右三），以及编导史钰名（前排右二）和张冠印（右一）。"></div>
-
-摄制团队成员包括负责资料搜集的叶孝忠（左一）和蔡宝卿（左三）、监制陆彩萍（前排右三），以及编导史钰名（前排右二）和张冠印（右一）。
-
-要将散落在不同岛屿、不同时代的故事串联起来，并非易事。
-
-陆彩萍说，许多前岛民早已迁离故土，且年事已高，加上昔日的甘榜、庙宇和学校已不复存在，要寻找受访者和历史资料并不容易。制作团队也获得文史研究员和熟悉离岛的作家协助。
-
-不同岛屿由不同机构管理，加上无人机航拍限制和烟霾，也增加了制作难度。
-
-陆彩萍说：“其实每一座岛屿都有属于自己的故事。老一辈的岛民都是这些历史的最后见证者，而且他们也渐渐老去了，所以我们希望记录他们的故事，留住这些即将消失的记忆。”
-
-她希望观众通过节目认识这些岛屿的过去，并将珍贵的记忆代代相传。
-
-新谣黄金搭档梁文福和许南盛也时隔40年再度合作，为节目打造主题曲《海·岛·岁月》。
-
-《星期二特写：海岛岁月》将在2027年1月5日到2月9日，每逢星期二晚上8点半，在8频道和mewatch同步播出。
-
-標籤：星期二特写、《星期二特写》、毛广岛、Pulau Bukom、韩都岛、Pulau Hantu、圣约翰岛 St. John Island、乌敏岛 Pulau Ubin、德光岛、Pulau tekong
-
-> 原文出處：[范文芳母女隔海遥望德光岛 《海岛岁月》留住岛民记忆](https://www.8world.com/singapore/tuesday-report-tide-of-the-islands-lead-up-3369326)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Meta旗下多个社媒平台疑服务中断 部分本地WhatsApp用户无法发送照片和视频
-
-*2026-12-14 13:29｜8world*
-
-摘要：Meta旗下Instagram、Facebook和WhatsApp等多个社交平台服务中断，本地用户受影响。
-
-网络故障追踪网站Downdetector数据显示，截至今天（14日）中午12点31分，一度有超过4000名用户通报WhatsApp服务出现问题，600多名本地用户也通报Instagram服务出现问题。
-
-《8视界新闻网》记者发现，WhatsApp无法发送照片和视频，但文字简讯不受影响。截至下午1点半，相关功能仍未恢复，Meta尚未对此置评。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F22%2F2026-10-22_13h29_50.png%3Fitok%3D3uGC5WGl&q=75" alt="社交媒体巨头Meta。（图：路透社）"></div><p align="center"><em>社交媒体巨头Meta。（图：路透社）</em></p>
-
-科技巨头Meta旗下的多个社交媒体平台Instagram、Facebook、Muse和WhatsApp疑似服务中断，本地用户也受影响。 根据网络故障追踪网站Downdetector的数据，今天（14日）中午12点31分左右，一度有超过4000名用户通报WhatsApp服务出现问题。 截至新加坡时间今天（14日）中午12点59分，已有超过683名用户通报Instagram服务出现问题。同一时段，Muse和Facebook也分别有100多到200名用户通报服务有问题。 《8视界新闻网》记者发现，约12点半，WhatsApp无法发出照片和视频，简讯发送则不受影响。截至下午1点半，照片和视频发送功能仍未恢复。 Downdetector通过多个渠道收集服务状态报告，包括用户自行提交的故障报告，以追踪网络服务中断的情况。 Meta发言人答复《8视界新闻网》询问时表示，公司已知悉部分用户无法使用旗下的社交平台。
-
-“我们目前正设法尽快恢复正常服务，并对所造成的不便致歉。”
-
-標籤：WhatsApp、Instagram、Facebook
-
-> 原文出處：[Meta旗下多个社媒平台疑服务中断 部分本地WhatsApp用户无法发送照片和视频](https://www.8world.com/singapore/meta-services-down-3369331)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1260,6 +1182,42 @@ CNA记者乘搭的列车昨天（13日）早上9点05分准时驶离鹅唛站，
 
 
 ---
+### 日本参议院通过减税法案 食品和饮料消费税率将从8%降至1%
+
+*2026-12-14 17:06｜8world*
+
+摘要：日本参议院14日通过《减税法案》，明年4月起把食品和饮料消费税从8%降至1%，为期两年。
+
+这是日本1989年实施消费税以来首次下调税率，旨在缓解物价上涨压力。
+
+政府2027财年将推出收入挂钩现金补助，约3400万人受惠；减税所需10万亿日元资金来源仍未明确。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fscreenshot_2026-12-07_171721.png%3Fitok%3DoKW2eZkq&q=75" alt="日本。（图：路透社）"></div><p align="center"><em>日本。（图：路透社）</em></p>
+
+日本国会参议院通过《减税法案》，从明年4月起，将食品和饮料的消费税率从8%，下调到1%，为期两年，以缓解物价上涨给民众带来的经济负担。
+
+这是日本自1989年实施消费税以来，首次下调税率。
+
+《共同网》报道，日本参议院今天（14日）召开全体会议，最终以微弱优势通过法案。
+
+除了减税，日本政府也将在2027财政年度推出和收入挂钩的现金补助计划，预计约3400万人受惠，占在职劳动人口的六成，补助金额将根据子女人数增加。
+
+日本政府表示，结合减税和现金补助措施，符合补助条件的劳动者实际上将无需承担相关税负。不过，两年减税措施所需的10万亿日元资金来源仍未明确，政府预计将在年底公布详情。
+
+随着《减税法案》获得通过，零售商预计将加快调整收银系统等准备工作。
+
+有意见质疑减税能否有效降低物价。对此，日本政府将密切关注价格走势，并为可能面临收入减少的中小型农户，以及客流量可能下滑的餐饮业者提供支援。
+
+標籤：日本、消费税
+
+> 原文出處：[日本参议院通过减税法案 食品和饮料消费税率将从8%降至1%](https://www.8world.com/world/japan-passes-bill-to-cut-food-and-beverage-tax-to-1-percent-3369491)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 厄尔尼诺现象引发暴雨洪灾 厄瓜多尔宣布全国进入90天紧急状态
 
 *2026-12-14 16:50｜8world*
@@ -1573,6 +1531,40 @@ Woolworths自12月8日起暂停网购服务，部分地区果菜和肉类缺货�
 標籤：澳大利亚、网络袭击、Australia、Woolworths、伍尔沃斯
 
 > 原文出處：[澳洲伍尔沃斯遭大规模网袭 损失约1.8亿澳元](https://www.8world.com/world/australia-woolworths-cyberattacks-sales-hit-3369346)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 中国释放因间谍罪服刑的日本制药公司高管
+
+*2026-12-14 16:55｜8world*
+
+中国释放一名被指在当地从事间谍活动的日本公民。《共同网》报道，获释的是日本安斯泰来制药公司60多岁的日籍男高管。他曾在中国工作了二十年，并在由进驻中国的日资企业组成的中国日本商会担任过要职。根据日本外交部的声明，这名日本公民在2023年3月在北京被捕，2025年7月被判处坐牢三年又六个月。他在今天（14日）刑满出狱，并在同一天回返日本。《日本放送协会NHK》报道，日本驻华大使金杉宪治（Kenji Kanasugi）对这名日本公民被长期置于“严酷的环境”中表示遗憾。《法新社》报道，根据日本政府的数据，自中国在2014年实施《反间谍法》以来，已有17名日本公民在中国被拘留，其中四人目前仍在狱中。
+
+摘要：中国释放一名被指从事间谍活动的日本公民；他14日刑满出狱并返日。
+
+获释者是日本安斯泰来制药公司60多岁日籍男高管，曾在中国工作20年。
+
+日本政府称，自中国2014年实施《反间谍法》以来，已有17名日本公民在中国被拘留，4人仍在狱中。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimage-c2a760df.jpg%3Fitok%3D6Po8x74c&q=75" alt="日本安斯泰来制药公司。（图：朝日新闻）"></div><p align="center"><em>日本安斯泰来制药公司。（图：朝日新闻）</em></p>
+
+中国释放一名被指在当地从事间谍活动的日本公民。
+
+《共同网》报道，获释的是日本安斯泰来制药公司60多岁的日籍男高管。他曾在中国工作了二十年，并在由进驻中国的日资企业组成的中国日本商会担任过要职。
+
+根据日本外交部的声明，这名日本公民在2023年3月在北京被捕，2025年7月被判处坐牢三年又六个月。他在今天（14日）刑满出狱，并在同一天回返日本。
+
+《日本放送协会NHK》报道，日本驻华大使金杉宪治（Kenji Kanasugi）对这名日本公民被长期置于“严酷的环境”中表示遗憾。
+
+《法新社》报道，根据日本政府的数据，自中国在2014年实施《反间谍法》以来，已有17名日本公民在中国被拘留，其中四人目前仍在狱中。
+
+標籤：中国、日本、spy 间谍、中日关系
+
+> 原文出處：[中国释放因间谍罪服刑的日本制药公司高管](https://www.8world.com/greater-china/china-releases-japanese-pharmaceutical-executive-jailed-for-espionage-3369486)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2468,8 +2460,6 @@ BWF World Tour Finals
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F10%2F20260410_ent_singapore_police_taiwan_benjamin_cheah.jpg%3Fitok%3D353LnS4g&q=75" alt="后港防诈骗视频红到台湾，台警全剧本照抄引发争议"></div><p align="center"><em>后港防诈骗视频红到台湾，台警全剧本照抄引发争议</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_food_a-chilly-christmas-and-how-fnb-businesses-bring-the-heat_07.jpeg%3Fitok%3DIZuGZpL5&q=75" alt="这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！"></div><p align="center"><em>这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！</em></p>
-
 ---
 
 ---
@@ -2532,13 +2522,11 @@ BWF World Tour Finals
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F29%2F20261129_ent_eric-fok-narana-erdyneeva-1.jpg%3Fitok%3D_J945Myp&q=75" alt="霍启山获颁铜紫荆星章 晒全家福、娜然合照放闪，正式公开恋情登热搜"></div>
 
+圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾
+
 良木园酒店创意圣诞佳肴，烤火鸡内藏乌冬面、泡芙堆叠成圣诞树！
 
 香格里拉酒店端出童趣圣诞甜点，能吃还能玩！泰式烤火鸡、香宫佳节套餐首登场
-
-这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_food_a-chilly-christmas-and-how-fnb-businesses-bring-the-heat_07.jpeg%3Fitok%3DIZuGZpL5&q=75" alt="这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！"></div>
 
 ---
 
@@ -2597,8 +2585,6 @@ BWF World Tour Finals
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F08%2F20260808_ent_jay-chou_hannah_quinlivan_01.jpg.jpg%3Fitok%3DXABqqwop&q=75" alt="周杰伦儿子拜中医为师，帮昆凌把脉精准说中“这件事”"></div><p align="center"><em>周杰伦儿子拜中医为师，帮昆凌把脉精准说中“这件事”</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F27%2F20260727_ent_e-news_the-real-surname-of-hannah-quinlivan.png%3Fitok%3DZjUGOYPO&q=75" alt="昆凌不姓“昆”，竟和唐朝一代女皇同姓！"></div><p align="center"><em>昆凌不姓“昆”，竟和唐朝一代女皇同姓！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_food_a-chilly-christmas-and-how-fnb-businesses-bring-the-heat_07.jpeg%3Fitok%3DIZuGZpL5&q=75" alt="这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！"></div><p align="center"><em>这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！</em></p>
 
 ---
 
@@ -2667,8 +2653,6 @@ BWF World Tour Finals
 萧歆霓形容自己在剧中的角色，是个活泼开朗、对很多事都充满好奇、可可爱爱的女生。她和杨言在剧中擦出火花，戏外两人却不是彼此的菜？观看访问视频。
 
 《我的哥哥是海王》已于 Mediacorp Microdrama TikTok 上线， 每天更新 5 集； 12 月2 4 日起，于 mewatch 及 Mediacorp Drama YouTube 频道播出。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_food_a-chilly-christmas-and-how-fnb-businesses-bring-the-heat_07.jpeg%3Fitok%3DIZuGZpL5&q=75" alt="这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！"></div><p align="center"><em>这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！</em></p>
 
 ---
 
@@ -2816,8 +2800,6 @@ The Rose Veranda节庆下午茶迷你自助餐（图：Shangri-la Singapore）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F27%2F20261127_ls_tablescape-festive-celebration-set.jpg%3Fitok%3DHGS5R_k_&q=75" alt="圣诞大餐不必自己煮！Tablescape豪华烤火鸡、威灵顿三文鱼组丰盛套餐，在家轻松招待亲友"></div><p align="center"><em>圣诞大餐不必自己煮！Tablescape豪华烤火鸡、威灵顿三文鱼组丰盛套餐，在家轻松招待亲友</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾"></div><p align="center"><em>圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾</em></p>
-
 ---
 
 ---
@@ -2916,8 +2898,6 @@ vibes访问了来自3个不同餐饮赛道的代表——分别从五星级酒�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F16%2F20261111_ls_paul_xmas2026_01.jpg%3Fitok%3DOUf6IDyX&q=75" alt="芝麻酱香烤火鸡配糯米饭、茶熏火腿……让PAUL圣诞新品抢占你家餐桌C位！"></div><p align="center"><em>芝麻酱香烤火鸡配糯米饭、茶熏火腿……让PAUL圣诞新品抢占你家餐桌C位！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾"></div><p align="center"><em>圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾</em></p>
-
 ---
 
 ---
@@ -2936,6 +2916,74 @@ vibes访问了来自3个不同餐饮赛道的代表——分别从五星级酒�
 
 
 ---
+### 独自跑医院、打排卵针，夏于乔揭6年辛酸求子路
+
+*2026-12-14 18:31｜vibes by 8world*
+
+摘要：夏于乔2019年与林书宇结婚后展开6年求子路，经历多次人工受孕失败，长期独自接受疗程，情绪一度失控并求助身心科。
+
+夫妻俩曾考虑收养，林书宇也心疼劝她别太辛苦；夏于乔后来暂停近两年，放下压力后于去年成功怀孕，并在今年6月迎来爱女。
+
+夏于乔接拍《小孩才做选择》时已怀孕却未察觉，怀孕初期忍着不适拍戏，靠宽松服装与镜头调整，顺利完成5个多月孕期的拍摄。
+
+拍摄危险过马路戏时，夏于乔本能护住孕肚，体会到身份转变，也更深刻感受到母亲保护孩子的直觉。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ent_kimihsia.jpg%3Fitok%3D4XOVCU4J&q=75" alt="（图：艺人社交媒体）"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
+
+（综合讯） 台湾女星夏于乔今年6月迎来爱女，正式升格当妈妈。近日为新剧《小孩才做选择》宣传的她，首度公开长达6年的辛酸求子历程，透露自己曾经历多次人工受孕失败，一度身心俱疲，不得不求助身心科。
+
+夏于乔2019年与导演林书宇结婚，婚后第2年便开始备孕，并经历数次人工受孕疗程。由于林书宇当时经常在加拿大工作，她只能独自到医院接受疗程、自己打排卵针，更得独自面对一次次失败的失落感。
+
+谈及那段日子，夏于乔难掩心酸：“每次都会抱着希望，但失败的时候，老公刚好在工作不在身边，我只能自己面对。”
+
+她透露，当时的自己经常毫无预警地掉眼泪，这才惊觉心理状态已亮起红灯，最终求助身心科，并通过药物稳定情绪。
+
+“我不希望在这样的时刻硬去要小孩。”夏于乔决定暂停求子计划，让自己休息近两年。
+
+求子屡屡碰壁，夫妻俩也曾认真考虑收养小孩，原本计划若过了40岁仍未能怀孕，就着手提出申请。不过，由于台湾的收养程序繁复且耗时，两人几度犹豫。
+
+林书宇也不舍老婆受苦，曾心疼劝她：“要不我们就不要这么辛苦。”更温柔安慰她，即使两人过一辈子的二人世界也很好。
+
+后来，夏于乔听从前辈建议，试着从身心灵彻底放下求子这件事，没想到去年终于迎来怀孕喜讯。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ent_kimihsia_2.jpg%3Fitok%3DF4GTjF0w&q=75"></div>
+
+巧合的是，夏于乔接演《小》时，完全不知道自己已经怀孕，直到读剧本阶段才惊喜验出两条线。
+
+由于遵循怀孕未满3个月不对外公开的习俗，她只能默默忍受孕吐及反胃等不适。有一次，制作人察觉她气色不佳，还私讯经纪人关心：“乔乔今天没什么笑，心情不好吗？”
+
+为了遮掩孕肚，夏于乔在定装时频频要求造型师准备较宽松的服装，直到怀孕满3个月才正式向剧组报喜。所幸戏服裤头都加了松紧带，加上拍摄时巧妙调整镜头角度，让怀孕5个多月的她顺利完成拍摄。
+
+有趣的是，同剧演员禾浩辰得知她怀孕的消息后，竟激动得眼眶泛泪，直喊：“我真的太感动了！”让夏于乔哭笑不得，当场吐槽：“你不要哭，爸爸不是你！”身为二宝爸的李国毅则立即与她交流育儿心得。
+
+向来拍戏相当拼命的夏于乔，也因为怀孕对自己的身体有了全新的体悟。
+
+她透露，剧中有一场失魂落魄过马路、险些被车撞上的戏，尽管剧组安排了专业特技车手，导演也再三保证会精准刹车，但正式开拍时，眼见车子迎面驶来，她竟本能地双手护住孕肚，往后跳开。
+
+当时吓得差点落泪的她，第一时间还自责：“我怎么这么不专业？”随后才恍然大悟：“原来我身份改变了，身体里有个比我还重要的东西。”
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：夏于乔、Kimi Hsia
+
+> 原文出處：[独自跑医院、打排卵针，夏于乔揭6年辛酸求子路](https://www.8world.com/e-news/kimi-hsia-painful-six-years-journey-motherhood-hospital-visits-alone-3369571)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾
 
 *2026-12-14 17:56｜陈诗雨*
@@ -2951,8 +2999,6 @@ vibes访问了来自3个不同餐饮赛道的代表——分别从五星级酒�
 ---
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="（图：Pan Pacific Singapore）"></div>
 
 （图：Pan Pacific Singapore）
 
@@ -3018,8 +3064,6 @@ Pacific Emporium佳节下午茶（图：Pan Pacific Singapore）
 
 供应至12月30日，7道式午餐$250++，8道式晚餐$350++。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_food_a-chilly-christmas-and-how-fnb-businesses-bring-the-heat_07.jpeg%3Fitok%3DIZuGZpL5&q=75" alt="这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！"></div><p align="center"><em>这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！</em></p>
-
 ---
 
 ---
@@ -3079,8 +3123,6 @@ Pacific Emporium佳节下午茶（图：Pan Pacific Singapore）
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F27%2F20261027_ent_the-ooooone_02.jpg%3Fitok%3DBaqLaMgc&q=75" alt="20261027 ent the-ooooone 02"></div><p align="center"><em>20261027 ent the-ooooone 02</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F26%2F20261026_ent_jacky-wu-kangkang-jason-chung-ju-pao_01.jpg%3Fitok%3D3x2yQS2y&q=75" alt="吴宗宪坦言想淡出演艺圈 有意来新发展事业？"></div><p align="center"><em>吴宗宪坦言想淡出演艺圈 有意来新发展事业？</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_food_a-chilly-christmas-and-how-fnb-businesses-bring-the-heat_07.jpeg%3Fitok%3DIZuGZpL5&q=75" alt="这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！"></div><p align="center"><em>这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！</em></p>
 
 ---
 
@@ -3164,8 +3206,6 @@ Biscoff莓果圣诞彩球蛋糕（$98，800g） 则将焦糖饼干的香气与�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F12%2F10%2F20241210_ls_goodwoodparkhotel_01.jpg%3Fitok%3DdR5_Fbvt&q=75" alt="到良木园酒店感受节日奢华滋味！"></div><p align="center"><em>到良木园酒店感受节日奢华滋味！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾"></div><p align="center"><em>圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾</em></p>
-
 ---
 
 ---
@@ -3217,8 +3257,6 @@ Biscoff莓果圣诞彩球蛋糕（$98，800g） 则将焦糖饼干的香气与�
 该动画由曾获艾美奖提名的美国编剧兼作家Jordan Gershowitz担任首席编剧，屡获殊荣的新加坡制作人Leslie Lee及Carlene Tan联同曾获金马奖及安纳西国际动画电影节奖项的新加坡制作公司Robot Playground Media的其他制作人共同打造，并由泰国Igloo Studio负责动画制作。
 
 除了推动作品在区域市场播出，此次合作也体现新传媒致力于发展原创知识产权（IP），让本地原创内容跨越不同平台、媒介形式及市场，触及更广泛的观众群。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾"></div><p align="center"><em>圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾</em></p>
 
 ---
 
@@ -3275,8 +3313,6 @@ Jonalyn Saxer随即脱下外衣和鞋袜，跳入河中朝小狗游去。她抱�
 Jonalyn Saxer跳河救狗的视频在社媒广泛流传，不仅引起网民关注，也获外媒转载，其演员身份随之曝光。
 
 Jonalyn Saxer借机提醒大众注意安全：“我不建议大家跳进情况不明的水域，而且我想提醒大家，不要默认每个人都会游泳。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_food_a-chilly-christmas-and-how-fnb-businesses-bring-the-heat_07.jpeg%3Fitok%3DIZuGZpL5&q=75" alt="这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！"></div><p align="center"><em>这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！</em></p>
 
 ---
 
@@ -3338,8 +3374,6 @@ Jonalyn Saxer借机提醒大众注意安全：“我不建议大家跳进情况�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F03%2F20261103_ent_perfect-crown.jpg%3Fitok%3D8zw-rMjw&q=55" alt="2026年“最烂韩剧”出炉，IU、边佑锡“Perfect Crown”夺冠！孙艺真、丁海寅新剧也上榜"></div><p align="center"><em>2026年“最烂韩剧”出炉，IU、边佑锡“Perfect Crown”夺冠！孙艺真、丁海寅新剧也上榜</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_food_a-chilly-christmas-and-how-fnb-businesses-bring-the-heat_07.jpeg%3Fitok%3DIZuGZpL5&q=75" alt="这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！"></div><p align="center"><em>这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！</em></p>
-
 ---
 
 ---
@@ -3393,8 +3427,6 @@ Bruce Willis的一名老友接受美国媒体《Page Six》访问时也感叹，
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F22%2F20260322_ent_bruce-willis-demi-moore.jpg%3Fitok%3DB5LxYJOI&q=75" alt="Bruce Willis 71岁生日！前妻Demi Moore暖心发声：你需要的只有爱"></div><p align="center"><em>Bruce Willis 71岁生日！前妻Demi Moore暖心发声：你需要的只有爱</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F17%2F20260317_ent_e-news_bruce-willis.jpeg%3Fitok%3DGzW4Ue5D&q=75" alt="Bruce Willis病情持续恶化！妻子心碎宣布这项计划"></div><p align="center"><em>Bruce Willis病情持续恶化！妻子心碎宣布这项计划</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_food_a-chilly-christmas-and-how-fnb-businesses-bring-the-heat_07.jpeg%3Fitok%3DIZuGZpL5&q=75" alt="这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！"></div><p align="center"><em>这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！</em></p>
 
 ---
 
@@ -3452,8 +3484,6 @@ Bruce Willis的一名老友接受美国媒体《Page Six》访问时也感叹，
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F20261212_ent_jimny-wong_01.jpg%3Fitok%3DhUfxEfcS&q=75" alt="《花木兰》华裔男星声援梁杰财，竟遭12年节目开除！"></div><p align="center"><em>《花木兰》华裔男星声援梁杰财，竟遭12年节目开除！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾"></div><p align="center"><em>圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾</em></p>
-
 ---
 
 ---
@@ -3469,66 +3499,6 @@ Bruce Willis的一名老友接受美国媒体《Page Six》访问时也感叹，
 標籤：梁杰财、Jacky Liang Jie Cai、Wang Lee Hom、王力宏、Lupita Nyong'o、MC Jin、欧阳靖
 
 > 原文出處：[继续为梁杰财发声，王力宏现场教纽约观众4句华语](https://www.8world.com/e-news/jackly-liang-jie-cai-wang-leehom-teaches-new-york-audience-four-chinese-3369336)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 食物塞进嘴里又吐出，中国大胃王网红邓炫疯回应“假吃”争议
-
-*2026-12-14 12:36｜vibes by 8world*
-
-摘要：中国大胃王网红邓炫疯被拍到吃播时吐出食物，连吐出的虾饺也重新串回签子拍摄，引发“假吃”与浪费食物争议。
-
-邓炫疯12日回应，承认3段吐食画面属实并道歉，表示会公开完整监控及素材，还原当天拍摄经过。
-
-邓炫疯称自己并非全程“吃一口、吐一口”，并解释虾饺、烧鹅和叉烧片段的情况，也说剩余餐点之后已通过直播吃完。
-
-邓炫疯坦言已厌倦大胃王视频拍摄方式，今后将对网上造谣及冒充其账号的人采取法律行动。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ent_dengxuanfeng_food_chinese_blogger.jpg%3Fitok%3DbaqZXXLk&q=75" alt="（图：视频画面）"></div><p align="center"><em>（图：视频画面）</em></p>
-
-（综合讯） 中国大胃王网红“邓炫疯”凭借惊人食量及“全网唯一真吃”的形象走红，累积近270万粉丝，近日却被网民直击拍摄吃播视频时，将咀嚼过的食物吐出，甚至将吐出的虾饺重新串回签子上继续拍摄，引发“假吃”争议。对此，邓炫疯于12日出面回应，承认浪费食物并公开道歉。
-
-发布视频的网民表示，在餐厅偶遇正在拍摄视频的邓炫疯，原本想记录他的惊人食量，却意外拍下他将食物放入口中咀嚼后，又几乎原封不动吐出的画面。相关视频曝光后，引发网民质疑他长期以来标榜的“真吃”形象。
-
-针对争议， 邓炫疯12日在社媒发布视频回应 ，承认网上流传的3个吐出食物的画面属实，并为浪费食物的行为向大众道歉，承诺之后将公开当天完整的监控画面及拍摄素材，还原事件经过。
-
-不过，他对于外界仅凭3个视频片段，就认定他全程“吃一口、吐一口”感到不解。他强调，当天在餐厅拍摄超过1小时，除了画面中吐出的部分食物，其余餐点都有吃下肚，部分吐出的食物后来也有重新吃掉。
-
-邓炫疯进一步解释，当时吃虾饺时因为一口吃得太多，担心镜头效果过于浮夸，影响视频流量，因此将虾饺吐出准备重拍，后来却因虾饺皮冷掉、口感不佳而将其丢弃。
-
-至于烧鹅，他解释是因为肉中带有骨头，吐出剔除骨头后便重新拍摄，并连皮带肉吃下。对于网上广泛流传的叉烧画面，他则坦承确实浪费了食物。
-
-他也强调，拍摄结束后剩下的大量餐点，后来都通过直播吃完。
-
-邓炫疯也借此吐露心声，坦言自己早已厌倦大胃王视频的拍摄方式。长期以来，这种拍摄模式不仅无法让他像一般人那样享受美食，反而更像是在表演、作秀，也让身心承受沉重负担。
-
-此外，他澄清自己从未委托任何人代为发声，并表示将针对网上造谣及冒充其账号的人采取法律行动，最后再次向粉丝致歉。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ent_dengxuanfeng_food_chinese_blogger_2.jpg%3Fitok%3Dr4PobSny&q=75" alt="邓炫疯发布视频解释吃播争议。（图：视频画面）"></div>
-
-邓炫疯发布视频解释吃播争议。（图：视频画面）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_food_a-chilly-christmas-and-how-fnb-businesses-bring-the-heat_07.jpeg%3Fitok%3DIZuGZpL5&q=75" alt="这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！"></div><p align="center"><em>这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：邓炫疯、吃播
-
-> 原文出處：[食物塞进嘴里又吐出，中国大胃王网红邓炫疯回应“假吃”争议](https://www.8world.com/e-news/chinese-mukbang-influencer-deng-xuan-feng-responds-fake-eating-caught-3369221)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -3575,8 +3545,6 @@ ARMY看过来！韩国天团BTS即将在新加坡演出4晚，你的应援装备
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DKcHaPb3w&q=75" alt="BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有"></div><p align="center"><em>BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02_0.jpg%3Fitok%3DbCp45H9j&q=75" alt="圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空"></div><p align="center"><em>圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾"></div><p align="center"><em>圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾</em></p>
 
 ---
 
@@ -3662,8 +3630,6 @@ Stadium Riverside Walk开放“The Kallang Feel Alive Zone”，设有应援练�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_food_a-chilly-christmas-and-how-fnb-businesses-bring-the-heat_07.jpeg%3Fitok%3DIZuGZpL5&q=75" alt="这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！"></div><p align="center"><em>这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！</em></p>
-
 ---
 
 ---
@@ -3729,8 +3695,6 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_03.jpg%3Fitok%3DAdP6hZIr&q=75" alt="BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地"></div><p align="center"><em>BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F19%2F20261019_ent_bts_01.jpg%3Fitok%3DDnNk6I4F&q=75" alt="全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动"></div><p align="center"><em>全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾"></div><p align="center"><em>圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾</em></p>
 
 ---
 
@@ -3810,8 +3774,6 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F28%2F20261128_ent_golden-singa-awards-3.jpg%3Fitok%3D1ybX5pry&q=75" alt="【金狮大赏】中国演员尹正、刘蕾夺“最佳男、女配角”"></div><p align="center"><em>【金狮大赏】中国演员尹正、刘蕾夺“最佳男、女配角”</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾"></div><p align="center"><em>圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾</em></p>
-
 ---
 
 ---
@@ -3877,8 +3839,6 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 原来，多年前这名好友在越南创业时，曹瑞原曾鼓励对方，并提出免费为他的工厂拍摄简介，希望他日后事业有成，也能支持自己拍电影。没想到，当年为了鼓励好友而许下的约定，竟在数十年后兑现。
 
 “当你有一个真心的朋友的时候，他会在你最需要的时候出现。”曹瑞原感慨，自己身边的朋友虽然不多，但每一位都有着举足轻重的分量。他也将这份真诚融入创作理念，认为无论做人、交友还是演戏，真诚都是最重要的条件。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_food_a-chilly-christmas-and-how-fnb-businesses-bring-the-heat_07.jpeg%3Fitok%3DIZuGZpL5&q=75" alt="这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！"></div><p align="center"><em>这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！</em></p>
 
 ---
 
@@ -3964,8 +3924,6 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F12%2F20240912_ent_micappella.jpg%3Fitok%3DR2C2nasU&q=75" alt="庆祝成军15周年 MICappella办特别演唱会"></div><p align="center"><em>庆祝成军15周年 MICappella办特别演唱会</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾"></div><p align="center"><em>圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾</em></p>
-
 ---
 
 ---
@@ -4022,8 +3980,6 @@ A-Lin表示，《后来的我们》字字句句都深深打动她，从第一句
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F14%2F20260114_ent_sunshinewomenschoir_01.jpg%3Fitok%3DYlAD9MsD&q=75" alt="20260114 ent sunshinewomenschoir 01"></div><p align="center"><em>20260114 ent sunshinewomenschoir 01</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾"></div><p align="center"><em>圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾</em></p>
-
 ---
 
 ---
@@ -4078,8 +4034,6 @@ A-Lin表示，《后来的我们》字字句句都深深打动她，从第一句
 
 日期： 2027年2月13日（星期六） 地点： 新传媒剧院（The Theatre at Mediacorp） 票价： S$148至S$308（未含订票手续费） 售票： www.ticketmaster.sg 、+65 6018 7645
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾"></div><p align="center"><em>圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾</em></p>
-
 ---
 
 ---
@@ -4119,8 +4073,6 @@ A-Lin表示，《后来的我们》字字句句都深深打动她，从第一句
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_food_traditional-mung-bean-dessert-recipe.jpeg%3Fitok%3DE91gICKJ&q=75" alt="食谱：传统绿豆爽"></div><p align="center"><em>食谱：传统绿豆爽</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F10%2F20260910_ls_food_sweet-taro-and-red-bean-soup-recipe.jpeg%3Fitok%3DOb5NOwhO&q=75" alt="食谱：芋头红豆汤"></div><p align="center"><em>食谱：芋头红豆汤</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_food_a-chilly-christmas-and-how-fnb-businesses-bring-the-heat_07.jpeg%3Fitok%3DIZuGZpL5&q=75" alt="这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！"></div><p align="center"><em>这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！</em></p>
 
 ---
 
@@ -4181,8 +4133,6 @@ A-Lin表示，《后来的我们》字字句句都深深打动她，从第一句
 今年适逢新加坡华乐团成立30周年，这场赛事也别具意义。
 
 新加坡华乐团行政总监何伟山表示，新加坡华乐比赛不仅旨在发掘优秀的演奏人才，更希望为他们提供持续学习、成长与突破自我的机会，并通过赛事、专业交流及本地创作的推广，让新加坡华乐艺术薪火相传、蓬勃发展。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾"></div><p align="center"><em>圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾</em></p>
 
 ---
 
@@ -4258,8 +4208,6 @@ A-Lin表示，《后来的我们》字字句句都深深打动她，从第一句
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_lifetips_3-ways-to-avoid-trouble-in-public_02.jpg%3Fitok%3DgTIDcYyo&q=75" alt="公共场合避免招惹是非，3道防线助你躲过无妄之灾"></div><p align="center"><em>公共场合避免招惹是非，3道防线助你躲过无妄之灾</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾"></div><p align="center"><em>圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾</em></p>
-
 ---
 
 ---
@@ -4333,8 +4281,6 @@ Bic Camera优惠券： https://livejapan.com/public/operation/coupon/biccamera/e
 主题乐园的快速通关票动辄加价，难道不买就得排到天荒地老？其实有窍门！大阪环球影城的Mario Kart、Harry Potter等热门设施设有Single Rider单人通道。
 
 今年1月起，东京迪士尼也将这项服务扩大至“Beauty and the Beast”、“Frozen”、“Peter Pan”等3大热门设施。只要愿意跟同伴分开坐，就有机会免费缩短排队时间。不过单人通道不一定全天开放，建议先向现场工作人员查询，再决定要不要买快速通关票，把钱花在刀口上。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_pan-pacific-singapore-festive-sweet-treats.jpg%3Fitok%3D8b9oC0dh&q=75" alt="圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾"></div><p align="center"><em>圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾</em></p>
 
 ---
 
@@ -4455,8 +4401,6 @@ Bic Camera优惠券： https://livejapan.com/public/operation/coupon/biccamera/e
 黄昏时分，在安平港边散步，看夕照与渔火点点。渔人码头可乘船游运河，坐上游船从水上看安平，古老的港口又换了一副面貌。从路面上看，运河暗暗没什么看头，从船上看两岸却灯火通明，光影在河面上波光闪闪。
 
 从台江的湿地、四草的红树林，到安平的古堡与港口，这一趟走的其实是一条不断改变的海岸线。当港口亮起灯火，古老的历史与眼前的城市交叠在一起，才发现所谓沧海桑田，并不是历史书里的故事，而是台南直到今天仍在发生的变化。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_food_a-chilly-christmas-and-how-fnb-businesses-bring-the-heat_07.jpeg%3Fitok%3DIZuGZpL5&q=75" alt="这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！"></div><p align="center"><em>这个冬天有点冷？看餐饮业者如何把圣诞佳节“热”起来！</em></p>
 
 ---
 

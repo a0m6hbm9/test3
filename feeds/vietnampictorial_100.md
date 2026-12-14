@@ -4750,7 +4750,7 @@ AMM-59会议：越南深化与巴拿马、卢森堡、荷兰及卡塔尔之间�
 
 本届电影节由越南文化、体育与旅游部会同河内市人民委员会及有关机构联合举办，于11月28日至12月2日举行。通过影片展映、专业交流、文化互动、贸易促进和合作对接等活动，电影节为国内外电影人、艺术家、专家和企业搭建了交流合作平台，进一步宣传越南和河内形象，促进国际文化交流，推动越南电影业融入国际社会及文化产业发展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F313-13-8-21.png&q=75" alt="新马戏成为全球新趋势"></div><p align="center"><em>新马戏成为全球新趋势</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/313-13-8-21.png?w=800&ssl=1&quality=75" alt="新马戏成为全球新趋势"></div><p align="center"><em>新马戏成为全球新趋势</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F25%2Fpotal-tp-ho-chi-minh-chuong-trinh-nghe-thuat-mung-ngay-van-hoa-viet-nam-9176733-125-11-15-4.png&q=75" alt="通过艺术活动连接遗产、文化与旅游"></div><p align="center"><em>通过艺术活动连接遗产、文化与旅游</em></p>
 
@@ -5644,13 +5644,13 @@ Orchistra Inc则以珍罕宝石惊艳全场：重达82.88克拉的无烧斯里�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2023%2F05%2F18%2F3018-7-58-50.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F01%2F111-7-58-19.jpg&q=75" alt="守护林同省吉仙地区玛族传统织锦文化"></div><p align="center"><em>守护林同省吉仙地区玛族传统织锦文化</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/01/111-7-58-19.jpg?w=800&ssl=1&quality=75" alt="守护林同省吉仙地区玛族传统织锦文化"></div><p align="center"><em>守护林同省吉仙地区玛族传统织锦文化</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F22%2Fpotal-le-hoi-sen-ha-noi-2026-trao-danh-hieu-cho-lang-nghe-va-nghe-uop-tra-sen-tay-ho-885250022-15-34-53.png&q=75" alt="越南手工艺村：守护文化底蕴，创造民众生计"></div><p align="center"><em>越南手工艺村：守护文化底蕴，创造民众生计</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/22/potal-le-hoi-sen-ha-noi-2026-trao-danh-hieu-cho-lang-nghe-va-nghe-uop-tra-sen-tay-ho-885250022-15-34-53.png?w=800&ssl=1&quality=1" alt="越南手工艺村：守护文化底蕴，创造民众生计"></div><p align="center"><em>越南手工艺村：守护文化底蕴，创造民众生计</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F05%2F21%2F1019-10-54-5521-9-29-17.jpg&q=75" alt="游客指尖上的古街银饰技艺"></div><p align="center"><em>游客指尖上的古街银饰技艺</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/05/21/1019-10-54-5521-9-29-17.jpg?w=800&ssl=1&quality=75" alt="游客指尖上的古街银饰技艺"></div><p align="center"><em>游客指尖上的古街银饰技艺</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F06%2F29%2F1529-16-42-36.jpg&q=75" alt="西湖莲花茶——河内中心的遗产韵味"></div><p align="center"><em>西湖莲花茶——河内中心的遗产韵味</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/06/29/1529-16-42-36.jpg?w=800&ssl=1&quality=75" alt="西湖莲花茶——河内中心的遗产韵味"></div><p align="center"><em>西湖莲花茶——河内中心的遗产韵味</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F09%2F15%2F1115-15-31-50.jpg&q=75" alt="万福丝绸手工艺村创新发展"></div><p align="center"><em>万福丝绸手工艺村创新发展</em></p>
 

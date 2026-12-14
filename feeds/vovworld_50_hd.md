@@ -26,7 +26,7 @@ Audio Player Latest Section Popular Section
 
 [VOVWORLD] - 当地时间12月13日上午，苏林总书记、国家主席在美国迈阿密会见了美国企业和集团代表。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_14.12_fms_2_anh_2.jpg&q=75"></div>
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/og_image/public/2026-12/bq_14.12_fms_2_anh_2.jpg"></div>
 
 会见美国莫德纳（Moderna）生物技术公司首席执行官斯特凡·邦塞尔（Stephane Jean Noel Bancel）、公司领导层以及越南疫苗股份公司（VNVC）代表时，苏林对莫德纳与越南疫苗股份公司签署合作谅解备忘录表示欢迎，认为这为莫德纳在越南的长期发展奠定了重要基础，同时也为美越两国工商界在医疗卫生和生物技术领域开辟了具体务实的合作方向。苏林希望莫德纳公司不仅将越南视为极具潜力的疫苗消费市场，更将越南看作有能力参与研发、临床试验以及逐步接收和掌握先进生物技术的合作伙伴。
 
@@ -44,7 +44,7 @@ Audio Player Latest Section Popular Section
 
 *2026-12-14*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_14.12_fms_4_0.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_14.12_fms_4_0.jpg?w=1200&ssl=1&quality=75"></div>
 
 星期一, 10:34, 14/12/2026
 
@@ -66,7 +66,7 @@ Audio Player Latest Section Popular Section
 
 *2026-12-14*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F14.12%2520fms%25203.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/14.12%20fms%203.jpg?w=1200&ssl=1&quality=75"></div>
 
 2027年亚太经合组织峰会：越南融入进程的新里程碑
 
@@ -164,7 +164,7 @@ Audio Player Latest Section Popular Section
 
 *2026-12-14*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F14.12_fms_9_0.jpg&q=75"></div>
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/og_image/public/2026-12/14.12_fms_9_0.jpg"></div>
 
 星期一, 10:37, 14/12/2026
 
@@ -204,7 +204,7 @@ Audio Player Latest Section Popular Section
 
 *2026-12-14*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_14.12_fms_5_anh_1.jpg&q=75"></div>
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/og_image/public/2026-12/bq_14.12_fms_5_anh_1.jpg"></div>
 
 星期一, 11:42, 14/12/2026
 
@@ -230,7 +230,7 @@ Audio Player Latest Section Popular Section
 
 [VOVWORLD] - 12月10日至12日，越南外交部副部长阮明姮率领由外交部和财政部官员组成的跨部门工作代表团出席在美国佛罗里达州迈阿密市举行的二十国集团（G20）峰会第四次协调人会议（Sherpa）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F1000308595.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/1000308595.jpg?w=1200&ssl=1&quality=75"></div>
 
 这是2026年最后一次协调人会议，目的是完成将于12月14日至15日在迈阿密举行的二十国集团峰会的筹备工作。二十国集团成员国和受邀国家高级官员参加会议，其中包括越南。
 
@@ -778,7 +778,7 @@ APEC 2027：共同构建共同繁荣的新合作阶段
 
 [VOVWORLD] - “决心与自豪”。这是演员和战士们12月8日上午在河内嘉林机场举行的2026年第三届越南国际防务展开幕式第二次彩排中所展现出的精神。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_8.12_am_20_anh_2_0.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_8.12_am_20_anh_2_0.jpg?w=1200&ssl=1&quality=75"></div>
 
 每个人都决心为观众和国际友人带来一场精彩绝伦的艺术盛宴，并对能为展会的成功举办贡献力量而感到自豪。
 

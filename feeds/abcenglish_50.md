@@ -10,7 +10,7 @@ Ferrari's F1 team has lost its boss, with Fred Vasseur resigning as team princip
 
 
 ---
-### UK 'almost certain' Russia behind June energy sector cyber attack
+### British PM accuses Russia of cyber attack on the UK's energy infrastructure
 
 *2026-12-14 09:46*
 
@@ -18,7 +18,7 @@ British Prime Minister Andy Burnham has accused Russia of being behind a cyber a
 
 標籤：Cyber Security、Cyber Crime
 
-> 原文出處：[UK 'almost certain' Russia behind June energy sector cyber attack](https://www.abc.net.au/news/2026-12-14/uk-accuses-russia-of-energy-cyber-attack/107499214)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[British PM accuses Russia of cyber attack on the UK's energy infrastructure](https://www.abc.net.au/news/2026-12-14/uk-accuses-russia-of-energy-cyber-attack/107499214)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

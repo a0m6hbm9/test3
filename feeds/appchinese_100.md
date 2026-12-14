@@ -184,6 +184,12 @@
 
 双方探讨了与华为合作建立国家人工智能中心的可能性，旨在为初创企业、开发者、专业人士和学生提供价格合理的计算资源。双方还探讨了人工智能代币和本地人工智能基础设施投资的相关机遇。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FSherry-Rehman-1.jpeg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FFinal-APP-Digital-Logo-04.png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2Fchina-pakistan-flags-1-2.jpg&q=75"></div>
@@ -193,12 +199,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-11-at-10.51.13-AM-2048x1366-1.jpeg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FBeijing-Shanghai-high.jpeg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2FFlag_of_the_Peoples_Republic_of_China.svg_.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-10-113717.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2Fasif-ali-zardari-1-1.webp&q=75"></div>
 
 > 原文出處：[技术部长与华为代表团探讨人工智能网络安全和数字基础设施领域的合作](https://chinese.app.com.pk/2026/12/11/35714/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有｜自動轉載整理，如有出入以原文為準
 
@@ -228,6 +228,22 @@
 
 技术部长与华为代表团探讨人工智能网络安全和数字基础设施领域的合作
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FSherry-Rehman-1.jpeg&q=75"></div>
+
+Sherry Rehman：巴中友谊是互信与战略合作的典范
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FFinal-APP-Digital-Logo-04.png&q=75"></div>
+
+中国电动汽车制造商助力东南亚构建本地供应链
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2Fchina-pakistan-flags-1-2.jpg&q=75"></div>
+
+中国武术国际大赛在徐州举行 巴基斯坦青年表现出色
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-41.jpg&q=75"></div>
 
 国际会议探讨中巴经济走廊2.0框架下青年机遇与数字化转型
@@ -235,26 +251,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-11-143953.png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FBeijing-Shanghai-high.jpeg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2FFlag_of_the_Peoples_Republic_of_China.svg_.png&q=75"></div>
-
-金砖国家论坛在厦门举行，聚焦合作与共同发展
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-10-113717.png&q=75"></div>
-
-巴基斯坦商务部长：巴基斯坦崛起为贸易枢纽和投资目的地
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2Fasif-ali-zardari-1-1.webp&q=75"></div>
-
-总统在国际人权日重申巴基斯坦对人权的承诺
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-10-113500.png&q=75"></div>
-
-中国芯片设备行业蓄势待发，即将迎来强劲增长
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FSenate-Standing-Committee-on-Defence-Chairman-Mushahid-Hussain-Syed-768x432-1.jpg&q=75"></div>
-
-Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛起的关键
 
 > 原文出處：[总理向商界保证全力支持解决贸易壁垒](https://chinese.app.com.pk/2026/12/11/35711/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有｜自動轉載整理，如有出入以原文為準
 
@@ -284,21 +280,21 @@ Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛�
 
 此次运行图调整正值中国持续推进高速铁路技术创新之际。目前，中国正进一步朝着实现时速400公里高铁商业化运营的目标迈进。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FSherry-Rehman-1.jpeg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FFinal-APP-Digital-Logo-04.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2Fchina-pakistan-flags-1-2.jpg&q=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-41.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-11-143953.png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-11-at-10.51.13-AM-2048x1366-1.jpeg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2FFlag_of_the_Peoples_Republic_of_China.svg_.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-10-113717.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2Fasif-ali-zardari-1-1.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-10-113500.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FSenate-Standing-Committee-on-Defence-Chairman-Mushahid-Hussain-Syed-768x432-1.jpg&q=75"></div>
 
 > 原文出處：[北京—上海高铁将再次提速，所有列车将采用时速350公里的“复兴号”动车组](https://chinese.app.com.pk/2026/12/11/35708/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有｜自動轉載整理，如有出入以原文為準
 
@@ -324,21 +320,21 @@ Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛�
 
 他指出，金砖国家机制可以帮助各国共同应对人工智能、就业和青年发展等方面的挑战，并表示希望中国在即将担任轮值主席国期间能够提出更多富有启发性的想法。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FSherry-Rehman-1.jpeg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FFinal-APP-Digital-Logo-04.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2Fchina-pakistan-flags-1-2.jpg&q=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-41.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-11-143953.png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-11-at-10.51.13-AM-2048x1366-1.jpeg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FBeijing-Shanghai-high.jpeg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-10-113717.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2Fasif-ali-zardari-1-1.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-10-113500.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FSenate-Standing-Committee-on-Defence-Chairman-Mushahid-Hussain-Syed-768x432-1.jpg&q=75"></div>
 
 > 原文出處：[金砖国家论坛在厦门举行，聚焦合作与共同发展](https://chinese.app.com.pk/2026/12/10/35706/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有｜自動轉載整理，如有出入以原文為準
 
@@ -360,21 +356,21 @@ Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛�
 
 一些关注酒店业、培训技能和妇女经济赋权的商界人士也参加了会议。部长在开场白中感谢英国巴基斯坦工商会自1979年以来为促进英巴两国企业与两国政府之间的联系所做出的努力。他表示，巴基斯坦的地理位置、年轻且技术娴熟的劳动力以及正在进行的经济改革，使其成为英国企业拓展供应链、进军海湾地区、中亚和中国市场的天然合作伙伴。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FSherry-Rehman-1.jpeg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FFinal-APP-Digital-Logo-04.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2Fchina-pakistan-flags-1-2.jpg&q=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-41.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-11-143953.png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-11-at-10.51.13-AM-2048x1366-1.jpeg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FBeijing-Shanghai-high.jpeg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2FFlag_of_the_Peoples_Republic_of_China.svg_.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2Fasif-ali-zardari-1-1.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-10-113500.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FSenate-Standing-Committee-on-Defence-Chairman-Mushahid-Hussain-Syed-768x432-1.jpg&q=75"></div>
 
 > 原文出處：[巴基斯坦商务部长：巴基斯坦崛起为贸易枢纽和投资目的地](https://chinese.app.com.pk/2026/12/10/35702/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有｜自動轉載整理，如有出入以原文為準
 
@@ -385,8 +381,6 @@ Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛�
 *2025-02-06 15:30*
 
 image content A generated by theme end A
-
-<div align="center"><img src="http://web.archive.org/web/20250321203056im_/https://chinese.app.com.pk/wp-content/uploads/2025/02/image-14.png" alt="President Zardari, Premier Li discuss trade cooperation, people-to-people linkages"></div><p align="center"><em>President Zardari, Premier Li discuss trade cooperation, people-to-people linkages</em></p>
 
 巴通社北京2月6日电 周四阿西夫·阿里·扎尔达里总统与中华人民共和国国务院总理李强举行双边会晤，两国领导人讨论了通过B2B和私营部门联系加强贸易和经济合作的机会。 他重申巴基斯坦致力于进一步加强双边关系，强调两国之间久经考验、根深蒂固、持久的伙伴关系。总统和李总理讨论贸易合作、人文联系 扎尔达里总统强调了中巴经济走廊（CPEC）在促进地区互联互通和经济增长方面的关键作用，并对中国继续支持巴基斯坦发展议程表示赞赏。 双方探讨了CPEC 2.0下的高质量发展，重点深化可再生能源、科技、基础设施、农业等领域合作，进一步促进共同进步、共同繁荣。 双方强调扩大人文交流，构建新时代更加紧密的中巴命运共同体的重要性。
 
@@ -506,7 +500,7 @@ image content A generated by theme end A
 
 image content A generated by theme end A
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20250917171924im_%2Fhttps%3A%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2024%2F09%2Fimage-90.png&q=75" alt="习主席强调全面推进高质量“一带一路”合作"></div><p align="center"><em>习主席强调全面推进高质量“一带一路”合作</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20250917171924im_%2Fhttps%3A%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2024%2F09%2Fimage-90.png&q=75" alt="习主席强调全面推进高质量“一带一路”合作"></div><p align="center"><em>习主席强调全面推进高质量“一带一路”合作</em></p>
 
 中国国家主席习主席强调全面推进“一带一路”倡议下的高质量合作。他表示，必须坚定战略自信，保持战略聚焦，以责任感勇敢行动，共创“一带一路”合作更加光明的未来。习主席指出，自2013年以来，“一带一路”合作取得重大成果，为增进中国与参与国的友谊、促进各国经济社会发展做出了贡献。他表示，要妥善处理增强参与国成就感与确保中国利益的关系，并呼吁采取具体措施维护中国海外利益。迄今为止，中国已与150多个国家和30多个国际组织签署了“一带一路”合作文件。
 
@@ -519,8 +513,6 @@ image content A generated by theme end A
 *2024-11-29 14:59*
 
 image content A generated by theme end A
-
-<div align="center"><img src="http://web.archive.org/web/20250320014856im_/https://chinese.app.com.pk/wp-content/uploads/2024/11/image-78.png" alt="CPEC Chili Project earns reward at ongoing CISCE"></div><p align="center"><em>CPEC Chili Project earns reward at ongoing CISCE</em></p>
 
 巴通社北京 中巴经济走廊辣椒项目在11月26日正式开幕的第二届中国国际供应链博览会（CISCE）上获奖。在获奖作品中，由四川大学巴基斯坦研究中心宋志辉教授和中国农业大学刘雅静博士共同撰写的题为《提升中巴经济走廊下绿色农业供应链质量：巴基斯坦-中国辣椒项目案例研究》的报告脱颖而出，荣获商业倡导奖类别三等奖。
 
@@ -560,8 +552,6 @@ image content A generated by theme end A
 
 image content A generated by theme end A
 
-<div align="center"><img src="http://web.archive.org/web/20250319190637im_/https://chinese.app.com.pk/wp-content/uploads/2024/11/image-36.png" alt="中国大学通过青少年职业培训加强中巴教育联系"></div><p align="center"><em>中国大学通过青少年职业培训加强中巴教育联系</em></p>
-
 巴通社北京11月14日电 “一带一路”健康与食品安全国际联合实验室由中国浙江农工大学（ZAFU）和巴基斯坦霍乱兽医大学（CUPAS）在中国浙江正式成立。此次签约和揭幕仪式标志着国际学术合作的一个重要里程碑。据中国经济网（CEN）周四报道，该实验室的成立标志着学术合作的新阶段，丰富学术探索，促进信息交流，应对全球挑战，改善全球社会福利。该实验室以ZAFU的“中澳动物健康大数据分析联合实验室”为基础，与巴基斯坦、俄罗斯、埃及、伊朗、泰国、澳大利亚、意大利等国家的大学和研究机构合作。ZAFU动物科学与兽医学院院长强调，联合实验室将重点关注未来阶段的人才培养、教职员工和学生交流以及科学研究。
 
 > 原文出處：[中国和巴基斯坦启动新的“一带一路”联合实验室，应对健康和食品安全挑战](http://web.archive.org/web/20250207102435/https://chinese.app.com.pk/2024/11/14/27120/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有｜自動轉載整理，如有出入以原文為準
@@ -585,8 +575,6 @@ image content A generated by theme end A
 *2023-06-23 21:58*
 
 image content A generated by theme end A
-
-<div align="center"><img src="http://web.archive.org/web/20230924104503im_/https://chinese.app.com.pk/wp-content/uploads/2023/06/PM-Shehbaz-696x388-1.png" alt="Pakistan keen to benefit from Brazilian experience in agriculture sector: PM"></div><p align="center"><em>Pakistan keen to benefit from Brazilian experience in agriculture sector: PM</em></p>
 
 巴通社巴黎6月23日电 巴基斯坦总理夏巴兹·谢里夫周五表示，巴基斯坦热衷于从巴西在农业领域使用现代技术的经验中受益。夏巴兹总理举行的新全球融资协定峰会期间会见了巴西总统Luiz Inácio Lula da Silva。两国领导人对双边在多边论坛上的合作水平表示满意。双方还同意促进和扩大两国合作，并密切协调努力，在共同利益的各个领域挖掘新的合作潜力。巴西总统转达了他对巴基斯坦总理和人民的良好祝愿。
 
@@ -632,8 +620,6 @@ image content A generated by theme end A
 
 *2023-06-23 15:03*
 
-<div align="center"><img src="http://web.archive.org/web/20230924102537im_/https://chinese.app.com.pk/wp-content/uploads/2023/06/image-186.png" alt="IsDB’s partnership to help flood-hit people rebuild lives: PM"></div><p align="center"><em>IsDB’s partnership to help flood-hit people rebuild lives: PM</em></p>
-
 巴通社巴黎6月23日电 巴基斯坦总理夏巴兹·谢里夫周五表示，伊斯兰开发银行（IsDB）与巴基斯坦的有益伙伴关系将大大有助于帮助该国遭受洪灾的人民重建他们的生活和生计。
 
 在巴黎举行的新全球融资契约峰会期间，总理在与ISDB主席Muhammad Al Jasser博士的会晤中表示，该机构的支持将支持政府的可持续发展目标。会议讨论了巴基斯坦和ISDB之间的长期合作和接触。
@@ -645,6 +631,24 @@ image content A generated by theme end A
 总理承认主席个人的贡献和领导作用，激发了这一巨大的财政支持。总理向主席介绍了最近成立的特别投资促进理事会的情况，该理事会旨在简化在该国的外国投资，并提供一个窗口解决方案，以解决外国投资者的所有关切。他还再次邀请ISDB主席在方便的情况下尽早访问巴基斯坦。
 
 > 原文出處：[巴基斯坦总理称ISDB合作帮助洪灾灾民重建生活](http://web.archive.org/web/20230624135410/https://chinese.app.com.pk/2023/06/23/14723/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 巴基斯坦总理和欧盟委员会主席讨论双边多领域合作
+
+*2023-06-23 14:13*
+
+image content A generated by theme end A
+
+巴通社巴黎6月23日电 巴基斯坦总理夏巴兹·谢里夫在新一届全球融资契约峰会期间会见了欧盟委员会主席乌尔苏拉·冯德莱恩。
+
+总理感谢委员会主席参加今年1月9日在日内瓦举行的巴基斯坦气候复原力国际会议。他转达了巴基斯坦的承诺，即继续与欧洲机构密切合作，在受洪灾影响的地区恢复和重建。
+
+总理对巴基斯坦与欧盟之间的高层互动表示赞赏，并再次邀请欧盟委员会主席访问巴基斯坦。他回顾了普惠制的重要性，满意地指出，普惠制正在步入正轨，在这方面有坚定的政治承诺。
+
+欧盟委员会主席赞扬巴基斯坦为从2022年洪灾中恢复所做的努力，并保证将继续提供支持。她赞赏欧盟和巴基斯坦之间正在进行的合作，包括普惠制。
+
+> 原文出處：[巴基斯坦总理和欧盟委员会主席讨论双边多领域合作](http://web.archive.org/web/20230624135410/https://chinese.app.com.pk/2023/06/23/14715/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -666,6 +670,20 @@ In my meeting with the UN Secretary General @antonioguterres on the sidelines of
 
 
 ---
+### 夏巴兹总理出席法国总统举办的晚宴
+
+*2023-06-23 11:13*
+
+image content A generated by theme end A
+
+巴通社巴黎6月23日电 巴基斯坦总理夏巴兹·谢里夫周四出席了法国总统伊曼纽尔·马克龙为新全球融资契约峰会的参与者国家元首举行的晚宴。
+
+总理抵达爱丽舍宫时受到法国总统和第一夫人的接待。
+
+> 原文出處：[夏巴兹总理出席法国总统举办的晚宴](http://web.archive.org/web/20230624135410/https://chinese.app.com.pk/2023/06/23/14698/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 巴基斯坦呼吁国际社会确保公平、明智地分配资源
 
 *2023-06-22 21:59*
@@ -677,6 +695,18 @@ In my meeting with the UN Secretary General @antonioguterres on the sidelines of
 他补充说，200万所房屋要么被完全摧毁，要么部分受损。巴基斯坦人民勇敢地面对洪水的毁灭性影响。 他说，他的政府不得不从自己稀缺的资源中花费数亿美元，向全国各地的洪灾灾民提供经济援助。 他补充说：“我们非常感谢全球友好国家作出的宝贵和及时的贡献。” 他说，国际金融机构同意提供贷款帮助数百万人，但这会给巴基斯坦带来负担，进一步加剧本已岌岌可危的金融状况。 夏巴兹·谢里夫说，他带着联合国秘书长前往洪水受灾地区，那里的城市一个接一个地被淹没。 他回忆说，数千名妇女在为洪灾灾民设立的营地生下孩子，并补充说，在偏远地区，政府不得不在临时营地提供食物、药品、水和教育。
 
 > 原文出處：[巴基斯坦呼吁国际社会确保公平、明智地分配资源](http://web.archive.org/web/20230624135410/https://chinese.app.com.pk/2023/06/22/14694/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 巴基斯坦总理会见John Kerry；强调损失和损害基金下的资源动员
+
+*2023-06-22 21:26*
+
+image content A generated by theme end A
+
+巴通社巴黎6月22日电 巴基斯坦总理夏巴兹·谢里夫周四表示，实现在第27届缔约方会议上设立的损失和损害基金下的资源动员承诺是至关重要的。在新的全球融资协定峰会期间，总理在会见美国总统气候问题特使John Kerry时表示，环境问题是一个共同的问题，需要共同的战略和努力。两位领导人都对彼此表示良好祝愿。总理对John Kerry和美国政府在环境相关问题上的优先事项表示赞赏。John Kerry首次被任命为总统气候问题特使，也表明人们意识到了这一问题的重要性。总理指出，环境问题正在对发展中国家的发展和增长率产生不利影响。他强调，2022年史无前例的洪灾加剧了巴基斯坦的经济困境。总理敦促发达国家帮助发展中国家克服环境问题对其增长率的负面影响。他认为，正在巴黎举行的新的全球筹资协定首脑会议是发展中世界的一线希望。此外，他说，国际金融基础设施的改革对向发展中国家提供资源也很重要。
+
+> 原文出處：[巴基斯坦总理会见John Kerry；强调损失和损害基金下的资源动员](http://web.archive.org/web/20230624135410/https://chinese.app.com.pk/2023/06/22/14691/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -740,6 +770,46 @@ image content A generated by theme end A
 
 
 ---
+### 巴基斯坦总理和国际货币基金组织总裁讨论双边合作
+
+*2023-06-22 13:12*
+
+image content A generated by theme end A
+
+巴通社巴黎6月22日电 巴基斯坦总理夏巴兹·谢里夫和国际货币基金组织(IMF)总裁克里斯塔琳娜·格奥尔基耶娃周四在新的全球融资协定峰会期间会晤，就巴基斯坦和IMF之间正在进行的计划和合作交换了意见。
+
+夏巴兹·谢里夫回忆起5月27日他们最近的电话交谈，向格奥尔基耶娃通报了巴基斯坦的经济前景。
+
+总理概述了政府为经济增长和稳定所采取的步骤。他强调，先前在扩大基金机制下进行第9次审查的所有行动都已完成，巴基斯坦政府完全致力于履行与货币基金组织商定的义务。
+
+总理表示，希望在国际货币基金组织的扩展基金机制下分配的资金将尽快释放。
+
+这将有助于加强巴基斯坦正在进行的稳定经济的努力，并为其人民带来解脱。国际货币基金组织总裁分享了该组织对正在进行的审查进程的看法。
+
+> 原文出處：[巴基斯坦总理和国际货币基金组织总裁讨论双边合作](http://web.archive.org/web/20230624135410/https://chinese.app.com.pk/2023/06/22/14665/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 巴基斯坦总理将在巴黎出席新的全球融资协定峰会
+
+*2023-06-21 22:32*
+
+image content A generated by theme end A
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20230703062827im_%2Fhttps%3A%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2023%2F06%2Fimage-176.png&q=75"></div>
+
+巴通社巴黎(法国)6月21日电 应法国总统伊曼纽尔·马克龙的邀请，巴基斯坦总理夏巴兹·谢里夫周三抵达巴黎，对巴黎进行正式访问，出席新的全球融资协定峰会。
+
+当总理和他的代表团降落在巴黎机场时，巴基斯坦驻法国大使和外交官员以及法国政府高级官员都热情接待了他。
+
+访问期间，总理将出席由法国主办、来自50多个国家的国家元首和代表参加的新全球融资协定峰会。
+
+夏巴兹总理还将与世界各国领导人一起出席法国总统为与会政要举行的晚宴。访问期间，总理还将与不同国家元首举行双边会晤。
+
+> 原文出處：[巴基斯坦总理将在巴黎出席新的全球融资协定峰会](http://web.archive.org/web/20230624135410/https://chinese.app.com.pk/2023/06/21/14668/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 总统在国庆日向科威特领导人和人民致以问候
 
 *2026-02-25 14:29*
@@ -757,6 +827,50 @@ image content A generated by theme end A
 总统称，在科威特充满活力的巴基斯坦社群是两国之间重要的桥梁，为科威特的发展做出了贡献，同时也加强了两国人民之间的联系。
 
 > 原文出處：[总统在国庆日向科威特领导人和人民致以问候](http://web.archive.org/web/20260226015824/https://chinese.app.com.pk/2026/02/25/32739/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 巴基斯坦总理邀请卡塔尔商人探索在巴基斯坦的投资机遇
+
+*2026-02-24 17:40*
+
+image content A generated by theme end A
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260225203009im_%2Fhttps%3A%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F02%2Fimage-51.png&q=75" alt="PM invites Qatar’s businessmen to explore opportunities in Pakistan"></div><p align="center"><em>PM invites Qatar’s businessmen to explore opportunities in Pakistan</em></p>
+
+巴通社多哈2月24日电 巴基斯坦总理夏巴兹·谢里夫周二强调了巴基斯坦不断改善的宏观经济指标以及为促进外国投资而推出的改革措施，并邀请卡塔尔商会成员探讨基础设施、物流、能源、农业、科技和出口导向型制造业等领域的合作机遇。
+
+总理对代表团的来访表示欢迎，并赞赏卡塔尔商会为加强两国经济和商业联系所发挥的建设性作用。
+
+他强调，巴基斯坦高度重视私营部门主导的合作，将其视为双边伙伴关系的重要支柱。
+
+总理强调了特别投资促进委员会（SIFC）作为一站式平台的作用，平台能够确保投资者获得透明、高效且及时的决策。
+
+双方同意保持密切联系，包括本月晚些时候巴基斯坦-卡塔尔投资工作组访问多哈期间，以及举办商业论坛，以将讨论转化为具体的经济伙伴关系。
+
+> 原文出處：[巴基斯坦总理邀请卡塔尔商人探索在巴基斯坦的投资机遇](http://web.archive.org/web/20260226015824/https://chinese.app.com.pk/2026/02/24/32732/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 总统和总理强烈谴责科哈特发生的针对警车的恐怖袭击
+
+*2026-02-24 16:06*
+
+image content A generated by theme end A
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260225203125im_%2Fhttps%3A%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F02%2Fimage-66.png&q=75" alt="President, PM strongly condemn terrorist attack on police vehicle in Kohat"></div><p align="center"><em>President, PM strongly condemn terrorist attack on police vehicle in Kohat</em></p>
+
+巴通社伊斯兰堡2月24日电 周二，总统阿西夫·阿里·扎尔达里和总理穆罕默德·夏巴兹强烈谴责了菲特纳·哈瓦里吉恐怖组织在开伯尔-普赫图赫瓦省科哈特地区对一辆警车发动的恐怖袭击。
+
+总统和总理向殉职的警官阿萨德·马穆德和其他警员致敬。
+
+他们还向殉职警官和其他烈士的家属表示慰问和哀悼。
+
+总统表示，殉职警员为祖国做出了巨大牺牲。
+
+总统府新闻处在一份新闻稿中表示，总统进一步重申，在外国势力支持下滋生的恐怖主义毒瘤正在被根除。
+
+> 原文出處：[总统和总理强烈谴责科哈特发生的针对警车的恐怖袭击](http://web.archive.org/web/20260226015824/https://chinese.app.com.pk/2026/02/24/32728/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -874,7 +988,7 @@ image content A generated by theme end A
 
 image content A generated by theme end A
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260222012337im_%2Fhttps%3A%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F02%2Fimage-45.png&q=75" alt="Pakistan, Sri Lanka to deepen cooperation in sports, security, counter-narcotics"></div><p align="center"><em>Pakistan, Sri Lanka to deepen cooperation in sports, security, counter-narcotics</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20260222012337im_%2Fhttps%3A%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F02%2Fimage-45.png&q=75" alt="Pakistan, Sri Lanka to deepen cooperation in sports, security, counter-narcotics"></div><p align="center"><em>Pakistan, Sri Lanka to deepen cooperation in sports, security, counter-narcotics</em></p>
 
 巴通社伊斯兰堡2月16日电巴基斯坦联邦内政部长兼巴基斯坦板球委员会主席Mohsin Naqvi在对科伦坡进行正式访问期间，分别与斯里兰卡体育和青年事务部长Affairs Sunil Kumara苏尼尔·库马拉·加马格以及内政部长阿南达·维杰亚帕拉举行了重要会晤，双方同意加强在体育、安全和禁毒领域的合作。
 
@@ -928,7 +1042,7 @@ image content A generated by theme end A
 
 image content A generated by theme end A
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20250220012906im_%2Fhttps%3A%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2024%2F08%2Fimage-64.png&q=75" alt="Victory of Arshad Nadeem in Olympics to inspire youngsters: Tarar"></div><p align="center"><em>Victory of Arshad Nadeem in Olympics to inspire youngsters: Tarar</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20250220012906im_%2Fhttps%3A%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2024%2F08%2Fimage-64.png&q=75" alt="Victory of Arshad Nadeem in Olympics to inspire youngsters: Tarar"></div><p align="center"><em>Victory of Arshad Nadeem in Olympics to inspire youngsters: Tarar</em></p>
 
 巴通社伊斯兰堡8月9日电 联邦部长阿塔乌拉·塔拉尔祝贺巴基斯坦运动员阿尔沙德·纳迪姆在巴黎奥运会上获得金牌，并表示他的努力、奉献和能力使他成为首屈一指的巴基斯坦运动员。塔拉尔将纳迪姆的胜利称为国家的胜利。
 
@@ -1010,7 +1124,7 @@ image content A generated by theme end A
 
 image content A generated by theme end A
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20250426153109im_%2Fhttps%3A%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2024%2F05%2Fimage-69.png&q=75" alt="Chilam Josh festival continuing in Kalash valleys in full swing"></div><p align="center"><em>Chilam Josh festival continuing in Kalash valleys in full swing</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20250426153109im_%2Fhttps%3A%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2024%2F05%2Fimage-69.png&q=75" alt="Chilam Josh festival continuing in Kalash valleys in full swing"></div><p align="center"><em>Chilam Josh festival continuing in Kalash valleys in full swing</em></p>
 
 巴通社伊斯兰堡5月14日电 为期四天的Chilam Josh音乐节第二天在Bumbut、Birir和Rumbur三个卡拉什山谷如火如荼地进行，以招待来自全国各地的游客。
 
@@ -1232,7 +1346,7 @@ image content A generated by theme end A
 
 *2024-04-03 14:54*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20250810030908im_%2Fhttps%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2024%2F04%2Fimage-14-696x461.png&q=1" alt="Turkmenistan Ambassador, Pakistan’s minister discuss bilateral trade strategies"></div><p align="center"><em>Turkmenistan Ambassador, Pakistan’s minister discuss bilateral trade strategies</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20250810030908im_%2Fhttps%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2024%2F04%2Fimage-14-696x461.png&q=75" alt="Turkmenistan Ambassador, Pakistan’s minister discuss bilateral trade strategies"></div><p align="center"><em>Turkmenistan Ambassador, Pakistan’s minister discuss bilateral trade strategies</em></p>
 
 巴通社伊斯兰堡4月3日电 土库曼斯坦驻巴基斯坦大使阿塔季扬·莫夫拉莫夫（Atadjan Movlamov）祝贺联邦商务部长贾姆·卡迈勒·汗担任部长，并参与了旨在加强两国贸易关系的讨论。
 
@@ -1372,7 +1486,7 @@ image content A generated by theme end A
 
 image content A generated by theme end A
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20250219211351im_%2Fhttps%3A%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2023%2F10%2Fimage-93.png&q=75" alt="Shamshad for customizing IMF program in economic contexts of partnering countries"></div><p align="center"><em>Shamshad for customizing IMF program in economic contexts of partnering countries</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20250219211351im_%2Fhttps%3A%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2023%2F10%2Fimage-93.png&q=1" alt="Shamshad for customizing IMF program in economic contexts of partnering countries"></div><p align="center"><em>Shamshad for customizing IMF program in economic contexts of partnering countries</em></p>
 
 巴通社伊斯兰堡10 月 14 日电 看守财政部长沙姆沙德·阿赫塔尔博士（Dr Shamshad Akhtar）周六强调，有必要根据伙伴国独特的经济背景定制国际货币基金组织（IMF）的计划。
 

@@ -1,3 +1,89 @@
+### 【金榜函授 EasyLearn｜系統訂單通知】
+
+*2026-12-14 10:37｜Cofacts 真的假的（社群查核資料）*
+
+【金榜函授 EasyLearn｜系統訂單通知】
+
+系統已收到您的課程訂購資料。
+
+訂單商品：
+
+116-投考組合－高分加強班－116初等一般行政＋116司五錄事－全套－雲端函授
+
+訂單金額資訊：
+
+原價 NT$60,600
+
+優惠價 NT$52,722
+
+折抵 NT$7,878
+
+交易日期：2026年12月14日
+
+付款管道：網路－MASTER 金融卡／信用卡
+
+目前交易狀態：
+
+交易待處理（款項確認中）
+
+如果上述資訊與您相符，您可以忽略此通知。
+
+如有任何訂單疑問，或非本人操作，您的帳號密碼與信用卡或金融卡資料疑似外洩並遭到盜刷。
+
+請直接聯絡 官方客服LINE協助處理。
+
+官方 LINE 客服ID：@911qucud
+
+金榜函授 EasyLearn 系統通知
+
+> 原文出處：[【金榜函授 EasyLearn｜系統訂單通知】](https://cofacts.tw/article/2687aafu4ilek)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 【達摩本草｜訂單下單核對通知】
+
+*2026-12-14 10:37｜Cofacts 真的假的（社群查核資料）*
+
+【達摩本草｜訂單下單核對通知】
+
+親愛的顧客您好：
+
+系統偵測到您於今日建立了一筆高金額新訂單。為保障您的消費權益並避免誤操作導致扣款，請協助核對以下訂單明細：
+
+訂購時間： 2026-12-14
+
+商品名稱： ［達摩本草JOGUMAN］ABCPRO+雙向調節益生菌粉包禮盒組
+
+商品小計： NT$1999× 10
+
+訂單總計： NT$19,990
+
+付款方式： 網路刷卡 (Mastercard 金融卡／信用卡)
+
+配送方式： 宅配
+
+配送地址： 台北市北投區中央北路一段63號
+
+【後續處理說明】
+
+確認購買： 若此筆訂單為您的訂單需求，請直接忽略本通知，我們將依約為您安排出貨。
+
+若非本人訂購，或懷疑帳號與卡片資訊有外洩風險，請務必於 2026-12-14 23:59:59 前 聯繫官方客服辦理取消。
+
+申請流程： 加入下方官方 LINE 并留言告知「我要取消今日新訂單」，專人將立即為您協助處理。
+
+官方 LINE 客服 ID：@190duyxs
+
+官方 LINE 連結：https://page.line.me/190duyxs
+
+感謝您對達摩本草的信任與支持，交給您的東西，也是我們自己也敢吃的保健食品！
+
+【 達摩本草】敬上
+
+> 原文出處：[【達摩本草｜訂單下單核對通知】](https://cofacts.tw/article/3r66t73y6f4sp)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### ，🟢【WhatsApp 安全中心】尊敬的用戶您好，請點選以上按鈕【取得安全碼】完成身分驗證，防止帳號因未及時處理而自動凍結。感謝您的體諒與支持！ © 2026 …
 
 *2026-12-14 09:58｜Cofacts 真的假的（社群查核資料）*
@@ -1097,25 +1183,3 @@ https://tw.yahoo.com/autos/%E5%9C%8B%E9%81%93%E5%85%A7%E5%81%B4%E5%BE%8C%E6%96%B
 https://youtube.com/shorts/c50ZPOkVHQE?si=HwSr9vcTpXC1SMbq
 
 > 原文出處：[https://youtube.com/shorts/c50ZPOkVHQE?si=HwSr9vcTpXC1SMbq](https://cofacts.tw/article/3f5de0hys3mjv)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### https://www.facebook.com/share/v/1JaXrtrLT5/?mibextid=wwXIfr
-
-*2026-12-13 23:22｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/1JaXrtrLT5/?mibextid=wwXIfr
-
-> 原文出處：[https://www.facebook.com/share/v/1JaXrtrLT5/?mibextid=wwXIfr](https://cofacts.tw/article/jcilrhe1pghp)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### 起床別急著喝水！醫示警：口腔細菌量「比糞便多10倍」 | 三立新聞網 | LINE TODAY
-
-*2026-12-13 23:11｜Cofacts 真的假的（社群查核資料）*
-
-起床別急著喝水！醫示警：口腔細菌量「比糞便多10倍」 | 三立新聞網 | LINE TODAY
-
-https://liff.line.me/1454987169-1WAXAP3K/v3/article/2DJ2RLP?utm_source=lineshare
-
-> 原文出處：[起床別急著喝水！醫示警：口腔細菌量「比糞便多10倍」 | 三立新聞網 | LINE TODAY](https://cofacts.tw/article/1ebvo61rjchsd)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準

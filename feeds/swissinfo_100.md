@@ -1,3 +1,25 @@
+### 以色列内阁通过成立调查委员会 追查哈玛斯恐攻维安疏失
+
+*2026-12-14 10:20｜更新：2026-12-14 10:36｜SWI swissinfo.ch*
+
+以色列内阁通过成立调查委员会 追查哈玛斯恐攻维安疏失
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92537729.jpg%3Fver%3Dfd578a53&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社耶路撒冷14日电） 以色列新政府今天一致通过成立国家调查委员会，调查2023年10月7日巴勒斯坦伊斯兰主义组织哈玛斯（Hamas）对以色列发动攻击事件背后的维安疏失。
+
+法新社报导，以色列总理艾森科特（Gadi Eisenkot）表示：「依法成立独立且专业的国家调查委员会，是开始提供解答的最佳方式。」
+
+他的前任尼坦雅胡（Benjamin Netanyahu）先前曾拒绝进行相关调查。
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+> 原文出處：[以色列内阁通过成立调查委员会 追查哈玛斯恐攻维安疏失](https://www.swissinfo.ch/chi/%e4%bb%a5%e8%89%b2%e5%88%97%e5%86%85%e9%98%81%e9%80%9a%e8%bf%87%e6%88%90%e7%ab%8b%e8%b0%83%e6%9f%a5%e5%a7%94%e5%91%98%e4%bc%9a-%e8%bf%bd%e6%9f%a5%e5%93%88%e7%8e%9b%e6%96%af%e6%81%90%e6%94%bb%e7%bb%b4%e5%ae%89%e7%96%8f%e5%a4%b1/92537742)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 瑞士年轻人度假更青睐熟悉的目的地
 
 *2026-12-14 09:44｜SWI swissinfo.ch*

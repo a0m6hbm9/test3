@@ -126,6 +126,22 @@
 
 
 ---
+### 8930万民众接受定期健康体检和筛查
+
+*2026-12-14 17:37*
+
+截至目前，全国已有约8930万民众接受了定期健康体检和筛查，覆盖率约达全国总人口的87%。这是贯彻落实全民健康保健方针取得的重要成果，同时也为构建国家健康数据库奠定了坚实基础。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_09%2F7-panel-discussion-ai-and-digital-transformation-of-healthcare-7611-4761.jpeg&q=75" alt="活动现场。图自VFT"></div><p align="center"><em>活动现场。图自VFT</em></p>
+
+越南在医疗领域的人工智能拥有快速发展机遇，但必须从越南本土数据起步
+
+標籤：越南、人口老龄化、非传染性疾病、卫生部、陶红兰、医疗就诊管理局、何英德、定期健康体检和筛查、公立医院、私立医院
+
+> 原文出處：[8930万民众接受定期健康体检和筛查](https://cn.sggp.org.vn/8930%E4%B8%87%E6%B0%91%E4%BC%97%E6%8E%A5%E5%8F%97%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BD%93%E6%A3%80%E5%92%8C%E7%AD%9B%E6%9F%A5-post147694.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 每个地方都必须主动加速 以创造显著转变
 
 *2026-12-14 17:17｜草阮*
@@ -235,22 +251,6 @@
 標籤：2027年APEC、越南年、富国、海外越南知识分子、西贡解放日报
 
 > 原文出處：[从英国看2027年APEC：越南知识分子的“大使”使命](https://cn.sggp.org.vn/%E4%BB%8E%E8%8B%B1%E5%9B%BD%E7%9C%8B2027%E5%B9%B4apec%E8%B6%8A%E5%8D%97%E7%9F%A5%E8%AF%86%E5%88%86%E5%AD%90%E7%9A%84%E5%A4%A7%E4%BD%BF%E4%BD%BF%E5%91%BD-post147680.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 纪念全国抗战日80周年电视联播节目 连接6个会场
-
-*2026-12-14 13:37｜永春*
-
-值此全国抗战日80周年（1946.12.19—2026.12.19）之际，越南电视台（VTV）联合6个省市的党部、政府和人民举办特别政论艺术电视联播节目《胜利的信念》。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_14%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506-7598-7787.png&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
-
-党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
-
-標籤：全国抗战日80周年、胜利的信念、电视联播节目、越南电视台、VTV、河内、胡志明市、海防、岘港、德乐
-
-> 原文出處：[纪念全国抗战日80周年电视联播节目 连接6个会场](https://cn.sggp.org.vn/%E7%BA%AA%E5%BF%B5%E5%85%A8%E5%9B%BD%E6%8A%97%E6%88%98%E6%97%A580%E5%91%A8%E5%B9%B4%E7%94%B5%E8%A7%86%E8%81%94%E6%92%AD%E8%8A%82%E7%9B%AE-%E8%BF%9E%E6%8E%A56%E4%B8%AA%E4%BC%9A%E5%9C%BA-post147681.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -379,6 +379,22 @@
 標籤：第十届全国体育运动会、胡志明市体育代表团、团体总成绩第一、197枚金牌、河内体育代表团、军队体育代表团、36个体育代表团、文化体育旅游部奖励旗帜、岘港市承办2030年运动会、会旗交接仪式
 
 > 原文出處：[2026年第十届全国体育运动会闭幕：胡志明市体育代表团荣获团体总成绩第一](https://cn.sggp.org.vn/2026%E5%B9%B4%E7%AC%AC%E5%8D%81%E5%B1%8A%E5%85%A8%E5%9B%BD%E4%BD%93%E8%82%B2%E8%BF%90%E5%8A%A8%E4%BC%9A%E9%97%AD%E5%B9%95%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E4%BD%93%E8%82%B2%E4%BB%A3%E8%A1%A8%E5%9B%A2%E8%8D%A3%E8%8E%B7%E5%9B%A2%E4%BD%93%E6%80%BB%E6%88%90%E7%BB%A9%E7%AC%AC%E4%B8%80-post147640.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 纪念全国抗战日80周年电视联播节目 连接6个会场
+
+*2026-12-14 13:37｜永春*
+
+值此全国抗战日80周年（1946.12.19—2026.12.19）之际，越南电视台（VTV）联合6个省市的党部、政府和人民举办特别政论艺术电视联播节目《胜利的信念》。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_14%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506-7598-7787.png&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
+
+党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
+
+標籤：全国抗战日80周年、胜利的信念、电视联播节目、越南电视台、VTV、河内、胡志明市、海防、岘港、德乐
+
+> 原文出處：[纪念全国抗战日80周年电视联播节目 连接6个会场](https://cn.sggp.org.vn/%E7%BA%AA%E5%BF%B5%E5%85%A8%E5%9B%BD%E6%8A%97%E6%88%98%E6%97%A580%E5%91%A8%E5%B9%B4%E7%94%B5%E8%A7%86%E8%81%94%E6%92%AD%E8%8A%82%E7%9B%AE-%E8%BF%9E%E6%8E%A56%E4%B8%AA%E4%BC%9A%E5%9C%BA-post147681.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -747,22 +763,6 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 標籤：越南、国际防务展、河内、嘉林机场、欧越、全面战略伙伴关系、欧盟、法国驻越南大使、意大利驻越南大使、国防工业合作
 
 > 原文出處：[越南2026年国际防务展赢得国际合作伙伴好评](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%972026%E5%B9%B4%E5%9B%BD%E9%99%85%E9%98%B2%E5%8A%A1%E5%B1%95%E8%B5%A2%E5%BE%97%E5%9B%BD%E9%99%85%E5%90%88%E4%BD%9C%E4%BC%99%E4%BC%B4%E5%A5%BD%E8%AF%84-post147625.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 手机充电时发生爆炸 12岁男童痛失右眼球
-
-*2026-12-13 18:42｜玉蓉*
-
-手机在充电过程中突然爆炸，导致一名男童双眼及双手严重受伤。患儿被迫接受右眼球摘除手术，一节手指断离，其余手指亦遭受重创。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_09%2F7-panel-discussion-ai-and-digital-transformation-of-healthcare-7611-4761.jpeg&q=75" alt="活动现场。图自VFT"></div><p align="center"><em>活动现场。图自VFT</em></p>
-
-越南在医疗领域的人工智能拥有快速发展机遇，但必须从越南本土数据起步
-
-標籤：老街省全科医院、中央眼科医院、眼球、眼角膜、充电、易燃物品、发生爆炸、摘除手术
-
-> 原文出處：[手机充电时发生爆炸 12岁男童痛失右眼球](https://cn.sggp.org.vn/%E6%89%8B%E6%9C%BA%E5%85%85%E7%94%B5%E6%97%B6%E5%8F%91%E7%94%9F%E7%88%86%E7%82%B8-12%E5%B2%81%E7%94%B7%E7%AB%A5%E7%97%9B%E5%A4%B1%E5%8F%B3%E7%9C%BC%E7%90%83-post147656.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---

@@ -18,13 +18,13 @@ The mother tells BBC Newsnight she never suspected her husband's sexual abuse, a
 
 
 ---
-### Burnham will call out Putin if he joins G20 via video
+### Burnham says he will call out Putin if he joins G20 via video
 
 *2026-12-14 09:15*
 
 The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.
 
-> 原文出處：[Burnham will call out Putin if he joins G20 via video](https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Burnham says he will call out Putin if he joins G20 via video](https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -108,13 +108,13 @@ Sharing the cost can ease the financial burden, but asking guests to chip in may
 
 
 ---
-### A year on from Bondi shooting, a divided Australia looks for hope
+### Andy contracted HIV from infected blood aged seven – now he's got weeks to live
 
-*2026-12-13 19:02*
+*2026-12-14 06:21*
 
-Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.
+The musician and campaigner was given infected blood at a children's hospital when he was aged seven.
 
-> 原文出處：[A year on from Bondi shooting, a divided Australia looks for hope](https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Andy contracted HIV from infected blood aged seven – now he's got weeks to live](https://www.bbc.co.uk/news/articles/cm70277e48j9o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -138,13 +138,13 @@ Find out who was honoured at the BBC Sports Personality of the Year 2026 awards 
 
 
 ---
-### Andy contracted HIV from infected blood aged seven – now he's got weeks to live
+### A year on from Bondi shooting, a divided Australia looks for hope
 
-*2026-12-14 06:21*
+*2026-12-13 19:02*
 
-The musician and campaigner was given infected blood at a children's hospital when he was aged seven.
+Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.
 
-> 原文出處：[Andy contracted HIV from infected blood aged seven – now he's got weeks to live](https://www.bbc.co.uk/news/articles/cm70277e48j9o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[A year on from Bondi shooting, a divided Australia looks for hope](https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -170,7 +170,7 @@ Manchester City's appeal against an independent commission's verdict that they b
 ---
 ### Israel's new cabinet approves inquiry into 7 October 2023 attack
 
-*2026-12-14 09:52*
+*2026-12-14 10:30*
 
 It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.
 
@@ -244,17 +244,17 @@ Beauty dreams, missing machines and thousands of pounds lost. Nicola Goodwin inv
 
 Director-General Matt Brittin argues for the BBC’s future.
 
-> 原文出處：[Should Everyone Pay For The BBC?](https://www.bbc.co.uk/sounds/play/p0pr11cf?at_mid=HjCXVEggxc&at_campaign=Newscast_The_Week_Funding_The_BBC_Adult_Social_Care_And_The_Ten_Year_Plan_news_rail&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=sounds&at_brand=p05299nl&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Newscast_The_Week_Funding_The_BBC_Adult_Social_Care_And_The_Ten_Year_Plan_news_rail&at_bbc_team=BBC&at_creation=News)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Should Everyone Pay For The BBC?](https://www.bbc.co.uk/sounds/play/p0pr12r8?at_mid=nS9F3Ze5G1&at_campaign=Newscast_Should_Everyone_Pay_For_The_BBC_news_rail&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=sounds&at_brand=p05299nl&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Newscast_Should_Everyone_Pay_For_The_BBC_news_rail&at_bbc_team=BBC&at_creation=News)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
-### Poppy Jay explores the appeal of being a tradwife
+### A Richard Curtis rom-com played out in the animal kingdom
 
-*2026-11-16 06:00*
+*2026-11-27 06:00*
 
-Happy homemaker or modern-day submission? Poppy Jay steps inside the world of tradwives
+Richard Curtis brings the romcom to the natural world.
 
-> 原文出處：[Poppy Jay explores the appeal of being a tradwife](https://www.bbc.co.uk/iplayer/episode/m0034fdk?at_mid=rYnXJmy2He&at_campaign=Young_British_and_Tradwife&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0034fdk&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Young_British_and_Tradwife&at_bbc_team=BBC)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[A Richard Curtis rom-com played out in the animal kingdom](https://www.bbc.co.uk/iplayer/episode/m0033h1s?at_mid=Sl7OrcAAEa&at_campaign=Love_Naturally&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033h1s&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Love_Naturally&at_bbc_team=BBC)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

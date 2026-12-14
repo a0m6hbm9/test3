@@ -26,7 +26,7 @@ Audio Player Latest Section Popular Section
 
 [VOVWORLD] - 当地时间12月13日上午，苏林总书记、国家主席在美国迈阿密会见了美国企业和集团代表。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_14.12_fms_2_anh_2.jpg&q=75"></div>
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/og_image/public/2026-12/bq_14.12_fms_2_anh_2.jpg"></div>
 
 会见美国莫德纳（Moderna）生物技术公司首席执行官斯特凡·邦塞尔（Stephane Jean Noel Bancel）、公司领导层以及越南疫苗股份公司（VNVC）代表时，苏林对莫德纳与越南疫苗股份公司签署合作谅解备忘录表示欢迎，认为这为莫德纳在越南的长期发展奠定了重要基础，同时也为美越两国工商界在医疗卫生和生物技术领域开辟了具体务实的合作方向。苏林希望莫德纳公司不仅将越南视为极具潜力的疫苗消费市场，更将越南看作有能力参与研发、临床试验以及逐步接收和掌握先进生物技术的合作伙伴。
 
@@ -44,7 +44,7 @@ Audio Player Latest Section Popular Section
 
 *2026-12-14*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_14.12_fms_4_0.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_14.12_fms_4_0.jpg?w=1200&ssl=1&quality=75"></div>
 
 星期一, 10:34, 14/12/2026
 
@@ -66,7 +66,7 @@ Audio Player Latest Section Popular Section
 
 *2026-12-14*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F14.12%2520fms%25203.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/14.12%20fms%203.jpg?w=1200&ssl=1&quality=75"></div>
 
 2027年亚太经合组织峰会：越南融入进程的新里程碑
 
@@ -164,7 +164,7 @@ Audio Player Latest Section Popular Section
 
 *2026-12-14*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F14.12_fms_9_0.jpg&q=75"></div>
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/og_image/public/2026-12/14.12_fms_9_0.jpg"></div>
 
 星期一, 10:37, 14/12/2026
 
@@ -204,7 +204,7 @@ Audio Player Latest Section Popular Section
 
 *2026-12-14*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_14.12_fms_5_anh_1.jpg&q=75"></div>
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/og_image/public/2026-12/bq_14.12_fms_5_anh_1.jpg"></div>
 
 星期一, 11:42, 14/12/2026
 
@@ -230,7 +230,7 @@ Audio Player Latest Section Popular Section
 
 [VOVWORLD] - 12月10日至12日，越南外交部副部长阮明姮率领由外交部和财政部官员组成的跨部门工作代表团出席在美国佛罗里达州迈阿密市举行的二十国集团（G20）峰会第四次协调人会议（Sherpa）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F1000308595.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/1000308595.jpg?w=1200&ssl=1&quality=75"></div>
 
 这是2026年最后一次协调人会议，目的是完成将于12月14日至15日在迈阿密举行的二十国集团峰会的筹备工作。二十国集团成员国和受邀国家高级官员参加会议，其中包括越南。
 
@@ -778,7 +778,7 @@ APEC 2027：共同构建共同繁荣的新合作阶段
 
 [VOVWORLD] - “决心与自豪”。这是演员和战士们12月8日上午在河内嘉林机场举行的2026年第三届越南国际防务展开幕式第二次彩排中所展现出的精神。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_8.12_am_20_anh_2_0.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_8.12_am_20_anh_2_0.jpg?w=1200&ssl=1&quality=75"></div>
 
 每个人都决心为观众和国际友人带来一场精彩绝伦的艺术盛宴，并对能为展会的成功举办贡献力量而感到自豪。
 
@@ -1672,7 +1672,7 @@ Audio Player Latest Section Popular Section
 
 [VOVWORLD] - 在过去二十多年里，人数超过650万的海外越南人群体已成为国家的重要资源。除资金资源外，海外侨胞在知识、经验和国际人脉方面的资源，也正通过适当的体制和机制，准确投入到新纪元国家发展洪流中。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-09%2F10.09_tsct_am_01_0.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-09/10.09_tsct_am_01_0.jpg?w=1200&ssl=1&quality=75"></div>
 
 在新阶段，问题不在于如何让海外侨胞作出更多贡献，而在于如何让有能力、有意愿贡献的人找到正确的地方、正确的需求，以及足够便利的机制，将其能力转化为国家的价值。中央第23号决议正是一个重要基础，为海外侨胞直接、实质和有效参与国家发展进程提供了机制和便利条件。
 
@@ -2950,7 +2950,7 @@ GoTrust公司董事长范俊英表示：“该模式旨在实现每次出行都�
 
 [VOVWORLD] - 宣光省松瓦乡是一个山区边境乡，居住着17个民族，其中大部分是少数民族。为了提高当地居民的法律意识，预防毒品滥用，并增强保卫边境的责任感，边防部队、公安和地方政府采取了有效的宣传措施，帮助他们稳定生活，发展事业。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F7.11-pst7-anh_2_3.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/7.11-pst7-anh_2_3.jpeg?w=1200&ssl=1&quality=75"></div>
 
 从早上7点开始，松瓦乡和斯盘村文化馆就热闹非凡。今天，宣光省边防部队联合松瓦边防哨所、松瓦乡公安局以及乡团体组织开展了一场宣传活动，旨在教育和提醒居民不要种植或复种罂粟及其他含有毒品成分的植物，并向民众普及相关法律知识。
 

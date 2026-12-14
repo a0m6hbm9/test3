@@ -1,3 +1,63 @@
+### 华裔男子昨坠河失踪 今证实溺毙
+
+*2026-12-14 11:00｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F924dd65f9376e09ac65a64869d724225.webp&q=75" alt="华裔男子昨坠河失踪 今证实溺毙"></div><p align="center"><em>华裔男子昨坠河失踪 今证实溺毙</em></p>
+
+（怡保14日讯）一名华裔男子昨日疑在苏丹纳兹林沙大桥（Jambatan Sultan Nazrin Shah）坠入失踪后，今日被发现已不幸溺毙。
+
+霹雳州消拯局行动组助理主任沙巴罗兹指出，消拯人员于今日中午12时10分，在距离坠河位置约9公里处，发现死者叶志森（译音，23岁）的遗体。
+
+他今日发文告表示，消拯人员使用安顺志愿消防队（PBS Teluk Intan）的船只，将死者遗体从河中打捞上岸，并送往位于峇眼拿督海事局码头的消拯行动控制中心。
+
+”死者遗体已移交警方，以采取进一步行动。“
+
+他提及，消拯局于昨日上午8时53分，接获有关事故的紧急投报，随即出动7艘船只及一辆水上摩托车，并将搜寻范围扩大至距离坠河地点14公里处，同时沿着河岸展开搜索。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fb18732c98d3946f09c03686f6f713f07.webp&q=75" alt="河中寻蛤蜊失踪 少年遗体深夜寻获"></div><p align="center"><em>河中寻蛤蜊失踪 少年遗体深夜寻获</em></p>
+
+主持昏礼讲座后没回家 传教士疑失控坠河亡
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F4afead58785429d86219907bd6eb0315.jpg&q=75" alt="主持昏礼讲座后没回家 传教士疑失控坠河亡"></div>
+
+標籤：坠河、溺毙、消拯局、霹雳
+
+> 原文出處：[华裔男子昨坠河失踪 今证实溺毙](https://mediaselangor.com/zh/2026/12/412821)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 马新社监管理事会新主席拉惹阿末 今听取业务汇报
+
+*2026-12-14 10:45｜马新社*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F4c7162f9b9fef4dcaf4ca57c797710f7.png&q=75" alt="马新社监管理事会新主席拉惹阿末 今听取业务汇报"></div><p align="center"><em>马新社监管理事会新主席拉惹阿末 今听取业务汇报</em></p>
+
+（吉隆坡14日讯）马新社监管理事会新任主席拿督拉惹阿末莫扎努丁，今天访问马新社总社，这是他自11月16日受委以来首次到访。
+
+也是怡保第一高庭主审法官的拉惹阿末莫扎努丁，在约一小时的访问期间，听取马新社高层管理人员汇报核心业务、战略发展方向，以及为应对当前媒体格局挑战而推动的新闻传播转型工作。
+
+在场迎接的高层包括马新社总执行长拿汀巴杜卡努鲁阿菲达、副总编辑（全国新闻）莫哈末苏克里、副总编辑（财经新闻）哈丽娜，以及管理与财务服务总管莎丽花。
+
+现年54岁的拉惹阿末莫扎努丁受委任期至2027年8月31日，接替于今年9月30日退休的高庭法官拿督阿兹哈阿都哈密。
+
+他在立法和司法领域拥有丰富经验，在2022年9月受委为司法专员之前，曾担任执业律师逾20年，并于2024年11月宣誓就任高庭法官。
+
+1967年马新社法令（780法令）规定，监管理事会主席由国家元首委任，按惯例由高庭法官出任，以保障该理事会的独立性和透明度，确保马新社始终遵循成立宗旨和原则。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fc0f9121b68492dfdde9574d48e384b1c.jpg&q=75" alt="马新社监管理事会迎来3名新成员"></div><p align="center"><em>马新社监管理事会迎来3名新成员</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2F554925fd21e6cd55bba20eaac01740ff.png&q=75" alt="马新社新华社探讨AI合作 聚焦新闻编采与联合培训"></div><p align="center"><em>马新社新华社探讨AI合作 聚焦新闻编采与联合培训</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F036c0c29415fdcb84b12d321fd42ae2d.png&q=75" alt="雪州苏丹凝聚社会维护团结 黄振威：人民大小事都关心"></div><p align="center"><em>雪州苏丹凝聚社会维护团结 黄振威：人民大小事都关心</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fb8203689dbf153da69c09040973d55f2.png&q=75" alt="打击虚假信息须以公信为本 马新社吁建立跨国核查机制"></div><p align="center"><em>打击虚假信息须以公信为本 马新社吁建立跨国核查机制</em></p>
+
+標籤：马新社、监管理事会
+
+> 原文出處：[马新社监管理事会新主席拉惹阿末 今听取业务汇报](https://mediaselangor.com/zh/2026/12/412815)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 雷雨持续至入夜 雪2县料有雨至9pm
 
 *2026-12-14 10:27｜雪兰莪媒体团队*
@@ -6,7 +66,7 @@
 
 （莎阿南14日讯）雷雨续来袭！雪兰莪州2个县区预计将迎来雷雨天气，直至今日晚上9时。
 
-马来西亚气象局官方脸书于今日傍晚6时更新天气预告时表示，雪州两个地区将迎来雷雨，包括沙白安南喝瓜拉雪兰莪。
+马来西亚气象局官方脸书于今日傍晚6时更新天气预告时表示，雪州两个地区将迎来雷雨，包括沙白安南和瓜拉雪兰莪。
 
 此外，吉打、霹雳和彭亨，则有局部地区预计将迎来雷雨天气，直至晚上9时。
 
@@ -424,7 +484,7 @@ SS15商业区将增设18个电动滑板车停车点，方便公共交通使用�
 
 鹅唛9哩发生土崩及泥浆水 士拉央市会开罚业者
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F5e83f15a73b494d2e9da1086e17640c2.jpg&q=60" alt="鹅唛9哩发生土崩及泥浆水 士拉央市会开罚业者"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F5e83f15a73b494d2e9da1086e17640c2.jpg&q=65" alt="鹅唛9哩发生土崩及泥浆水 士拉央市会开罚业者"></div>
 
 乌雪市议会数字技术试点见效 万挠克南嘉公寓土崩问题解决
 
@@ -826,52 +886,6 @@ P维蒂雅说，诺沙扎里也须照顾71岁、患有瘫痪及高血压的父�
 
 
 ---
-### 20万提升SS15行人道竣工 黄美诗：完善首末一公里衔接
-
-*2026-12-14 06:09｜Suhaila Shahrul Annuar*
-
-梳邦再也市政厅耗资20万令吉提升SS15商业区及贞卡道行人道工程竣工，完善首末一公里衔接。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F3132875971a796d05802e0e0674ee3ab.jpg&q=75" alt="20万提升SS15行人道竣工 黄美诗：完善首末一公里衔接"></div><p align="center"><em>20万提升SS15行人道竣工 黄美诗：完善首末一公里衔接</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F53c3fd2dd5ce55ab8d67a0922860d026.jpg&q=75" alt="20万提升SS15行人道竣工 黄美诗：完善首末一公里衔接"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F3d0b01c1f9f9a4bc6bb368ad7aedf1bb.jpg&q=75" alt="20万提升SS15行人道竣工 黄美诗：完善首末一公里衔接"></div>
-
-（莎阿南14日讯）梳邦再也市政厅（MBSJ）耗资20万令吉，提升SS15商业区及贞卡道（Persiaran Jengka）周边行人道的工程已竣工，预料将为民众，尤其是公共交通使用者，提供更舒适、安全的步行环境。
-
-梳邦再也州议员黄美诗指出，这项邻近SS15轻快铁站的工程涵盖多项设施提升，着重保障行人安全及改善通行便利。
-
-她说，SS15/4D路段的行人道全长约250公尺、宽2.4公尺，为民众提供更宽敞舒适的步行空间。贞卡道原有的行人道也已拓宽，并打通通往大众银行一带的通道，方便民众往来。
-
-为提升交通安全，当局也在贞卡道、Pelita嘛嘛档及Big Family餐馆前方增设3个凸起式行人过路处，促使车辆减速，让行人更安全地过马路。
-
-此外，大众银行前方的路段也已收窄，作为交通管制措施，进一步保障行人过马路的安全。
-
-黄美诗今日在记者会上表示，整条行人道均已铺设导盲砖，方便视障人士使用。工程竣工后，步行环境及通行便利明显改善，也让残障人士、长者及儿童等群体能更安全地使用行人道。
-
-她指出，根据国家基建公司（Prasarana）的数据，SS15轻快铁站每日平均有约1万1200人次进出，入站及出站人次各约5600。
-
-因此，提供舒适、安全的步行基础设施至关重要，有助完善轻快铁站与SS15商业区之间的首末一公里衔接。
-
-另一方面，黄思汉鼓励雪州各地方政府及州议员以这项工程为榜样，在各自辖区加强首末一公里的出行衔接，让更多行人享有安全舒适的通道。
-
-他表示，这项计划为社区带来显著改善，也证明只要善用拨款，老旧商业区同样能够提升，打造更友善的步行环境。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2Fba8d123e7667df8c5a3950de86b3e5c9.jpg&q=50" alt="斥资76万建地下蓄水池 缓解梳邦两大路段水患"></div><p align="center"><em>斥资76万建地下蓄水池 缓解梳邦两大路段水患</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2Fd13fd3eb6936c9e8bd21fbcd37f473b7.jpg&q=75" alt="电动滑板车成新代步选择 SS15微型交通计划反应热烈"></div><p align="center"><em>电动滑板车成新代步选择 SS15微型交通计划反应热烈</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F606252331bf17f7bc2d2794e233f91fa.jpg&q=60" alt="居民建议沙登岭BS5/28休闲公园增设景观台 欢迎大众8月31日投选理想设施"></div><p align="center"><em>居民建议沙登岭BS5/28休闲公园增设景观台 欢迎大众8月31日投选理想设施</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F2d9617007a3b964d671994d56b16d118.jpg&q=75" alt="梳邦再也市政厅启用i-Sekat系统 拖欠税务和费用将受限申请执照"></div><p align="center"><em>梳邦再也市政厅启用i-Sekat系统 拖欠税务和费用将受限申请执照</em></p>
-
-標籤：梳邦再也市政厅（MBSJ）、黄美诗、SS15、轻快铁站
-
-> 原文出處：[20万提升SS15行人道竣工 黄美诗：完善首末一公里衔接](https://mediaselangor.com/zh/2026/12/412756)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 涉助外籍人士非法入境 AKPS官员与航司职员被控
 
 *2026-12-14 05:58｜雪兰莪媒体团队*
@@ -1032,91 +1046,49 @@ P维蒂雅说，诺沙扎里也须照顾71岁、患有瘫痪及高血压的父�
 
 
 ---
-### 政府推“由大马制造” 议程 冀本地企业拥自主IP品牌
+### 20万提升SS15行人道竣工 黄美诗：完善首末一公里衔接
 
-*2026-12-14 04:42｜马新社*
+*2026-12-14 06:09｜Suhaila Shahrul Annuar*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F860326f4fd040de071b7e293553ea020.jpg&q=75" alt="政府推“由大马制造” 议程 冀本地企业拥自主IP品牌"></div><p align="center"><em>政府推“由大马制造” 议程 冀本地企业拥自主IP品牌</em></p>
+梳邦再也市政厅耗资20万令吉提升SS15商业区及贞卡道行人道工程竣工，完善首末一公里衔接。
 
-（吉隆坡14日讯）政府放眼通过“由马来西亚制造”（Made by Malaysia）议程推动工业转型，助力更多本地企业拥有自主知识产权（IP）、品牌和研发能力，以提升国家经济的附加值和多元化程度。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F3132875971a796d05802e0e0674ee3ab.jpg&q=75" alt="20万提升SS15行人道竣工 黄美诗：完善首末一公里衔接"></div><p align="center"><em>20万提升SS15行人道竣工 黄美诗：完善首末一公里衔接</em></p>
 
-投资、贸易及工业部副部长沈志勤指出，相较于我国过去侧重组装和生产活动的“在大马制造”（Made in Malaysia），“由大马制造”则放眼推动本地工业转型，迈向由大马企业自主研发并拥有产品、技术和品牌。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F53c3fd2dd5ce55ab8d67a0922860d026.jpg&q=75" alt="20万提升SS15行人道竣工 黄美诗：完善首末一公里衔接"></div>
 
-他说，前者一般是采用外国投入要素，辅以少量本地投入要素，最终在大马完成组装，而后者则具有更高层次的目标。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F3d0b01c1f9f9a4bc6bb368ad7aedf1bb.jpg&q=75" alt="20万提升SS15行人道竣工 黄美诗：完善首末一公里衔接"></div>
 
-“‘由大马制造’的愿景，是让本地企业迈向更高层次，拥有自主知识产权、自有品牌和自主研发能力，最终让产品真正归大马所有，并具备更高的复杂程度，而不只是引进外国技术。
+（莎阿南14日讯）梳邦再也市政厅（MBSJ）耗资20万令吉，提升SS15商业区及贞卡道（Persiaran Jengka）周边行人道的工程已竣工，预料将为民众，尤其是公共交通使用者，提供更舒适、安全的步行环境。
 
-“目前，这些跨国企业被视为外国投资，虽然确实涉及技术转移，产品也是在大马制造，但知识产权还是归这些通常立基于海外的企业所有。”
+梳邦再也州议员黄美诗指出，这项邻近SS15轻快铁站的工程涵盖多项设施提升，着重保障行人安全及改善通行便利。
 
-他今天在国会上议院会议问答环节，回答拿督斯里诺依娜雅上议员的附加提问，即政府是否有意为跨国企业提供税务奖掖，以鼓励这些企业承诺协助大马强化“由大马制造”议程。
+她说，SS15/4D路段的行人道全长约250公尺、宽2.4公尺，为民众提供更宽敞舒适的步行空间。贞卡道原有的行人道也已拓宽，并打通通往大众银行一带的通道，方便民众往来。
 
-较早前，沈志勤回答丹斯里卢成全上议员有关如何评估“由大马制造”成效的附加提问时说，实现这个愿景是持续推进的过程，目前尚未达到预期目标，政府正致力于提升本地企业在设计、生产投入、原材料、研发和品牌建设方面的能力。
+为提升交通安全，当局也在贞卡道、Pelita嘛嘛档及Big Family餐馆前方增设3个凸起式行人过路处，促使车辆减速，让行人更安全地过马路。
 
-他以棕油、橡胶手套和家具业为例，指出这些领域具备依托本地能力研发产品的潜力。
+此外，大众银行前方的路段也已收窄，作为交通管制措施，进一步保障行人过马路的安全。
 
-“以橡胶手套为例，我们在大马进行研发，拥有大马品牌，生产投入和原材料等也在本地生产。
+黄美诗今日在记者会上表示，整条行人道均已铺设导盲砖，方便视障人士使用。工程竣工后，步行环境及通行便利明显改善，也让残障人士、长者及儿童等群体能更安全地使用行人道。
 
-“这是我们可以推动这类产品迈向‘由大马制造’的一个例子。”
+她指出，根据国家基建公司（Prasarana）的数据，SS15轻快铁站每日平均有约1万1200人次进出，入站及出站人次各约5600。
 
-他谈及家具业指出，若该领域的企业能够强化研发和设计能力，并提高本地成分的使用比例，就有潜力转向“由大马制造”模式。
+因此，提供舒适、安全的步行基础设施至关重要，有助完善轻快铁站与SS15商业区之间的首末一公里衔接。
 
-沈志勤说，这项议程符合2030年新工业大蓝图（NIMP 2030）的第一项使命，即提高经济复杂度，鼓励工业从低附加值的组装和生产活动，转向研发、设计和知识产权开发等上游活动，以及品牌建设和市场营销等下游活动。
+另一方面，黄思汉鼓励雪州各地方政府及州议员以这项工程为榜样，在各自辖区加强首末一公里的出行衔接，让更多行人享有安全舒适的通道。
 
-为加强开拓国际市场的能力，大马对外贸易发展局（MATRADE）通过出口商发展计划、贸易咨询服务、贸易便利化措施和目标式奖掖支持这项议程。
+他表示，这项计划为社区带来显著改善，也证明只要善用拨款，老旧商业区同样能够提升，打造更友善的步行环境。
 
-沈志勤说，企业在参与投贸部和旗下机构举办的出口推广计划之前，也须接受出口准备度评估工具（ERAT）的评估，以鉴定企业开拓国际市场的准备程度。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2Fba8d123e7667df8c5a3950de86b3e5c9.jpg&q=50" alt="斥资76万建地下蓄水池 缓解梳邦两大路段水患"></div><p align="center"><em>斥资76万建地下蓄水池 缓解梳邦两大路段水患</em></p>
 
-此外，大马设计理事会（MRM）也肩负协助本地企业，尤其是中小型企业建立自主品牌形象、提升产品品质和竞争力的职责，并推动企业从原始设备制造（OEM）模式，转向自主品牌制造（OBM）模式。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2F6e82ae2c2c45ead8dfdae1c54cf2b7a6.jpg&q=75" alt="解决轻快铁站到商业区断点 SS15增18电动滑板车停车点"></div><p align="center"><em>解决轻快铁站到商业区断点 SS15增18电动滑板车停车点</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F5e340dff18c40f9c06acf63fe183d99a.jpg&q=75" alt="大马自主研发6款半导体芯片 潜在销售额达3亿令吉"></div><p align="center"><em>大马自主研发6款半导体芯片 潜在销售额达3亿令吉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F606252331bf17f7bc2d2794e233f91fa.jpg&q=60" alt="居民建议沙登岭BS5/28休闲公园增设景观台 欢迎大众8月31日投选理想设施"></div><p align="center"><em>居民建议沙登岭BS5/28休闲公园增设景观台 欢迎大众8月31日投选理想设施</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F097cdb62cb48a6f2532aa3b8ffcb7639.jpg&q=75" alt="政府拟检讨加强外资本地化要求 刘镇东：助中小企摆脱辅助角色"></div><p align="center"><em>政府拟检讨加强外资本地化要求 刘镇东：助中小企摆脱辅助角色</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F2d9617007a3b964d671994d56b16d118.jpg&q=75" alt="梳邦再也市政厅启用i-Sekat系统 拖欠税务和费用将受限申请执照"></div><p align="center"><em>梳邦再也市政厅启用i-Sekat系统 拖欠税务和费用将受限申请执照</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F0df6310da214fac3838724898576fb7e.jpg&q=75" alt="购波音客机属马航扩张计划 扎夫鲁：保障客机安全和永续"></div><p align="center"><em>购波音客机属马航扩张计划 扎夫鲁：保障客机安全和永续</em></p>
+標籤：梳邦再也市政厅（MBSJ）、黄美诗、SS15、轻快铁站
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2Fd3e8f493b721957ac675dfa8807e2132.jpg&q=75" alt="泰柬选在大马举行和平谈判 安华归因政治稳定经济发展"></div><p align="center"><em>泰柬选在大马举行和平谈判 安华归因政治稳定经济发展</em></p>
-
-標籤：大马制造、沈志勤、研发、品牌
-
-> 原文出處：[政府推“由大马制造” 议程 冀本地企业拥自主IP品牌](https://mediaselangor.com/zh/2026/12/412731)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 陆兆福兑现承诺 捐10万部长薪金助拉曼学生
-
-*2026-12-14 04:31｜雪兰莪媒体团队*
-
-陆兆福兑现承诺，率先捐出10万令吉部长薪金及津贴予拉曼理工大学学生贷学金基金。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F19724e8901dd1190040c6aa1fc88487f.jpg&q=75" alt="陆兆福兑现承诺 捐10万部长薪金助拉曼学生"></div><p align="center"><em>陆兆福兑现承诺 捐10万部长薪金助拉曼学生</em></p>
-
-（吉隆坡14日讯）交通部长陆兆福兑现早前承诺，率先从个人储蓄中拨出10万令吉，作为未来3个月部长薪金及津贴的捐款，并全数捐予拉曼理工大学学生贷学金基金，以协助有经济困难的学生完成学业。
-
-陆兆福今日到访拉曼理工大学吉隆坡总校，出席学生贷学金基金捐款移交仪式时表示，在扣除相关款项后，他每月可领取的部长薪金及津贴约为3万3400令吉，因此今日移交的10万令吉，属于预先支付的首3个月捐款。
-
-谈及选择拉曼理工大学作为首个捐助对象的原因时，他指出，该校设有完善的学生援助机制，并会定期向捐赠者提供受惠学生的资料，让捐赠者更了解学生的家庭背景及实际需求，确保援助能够精准发挥作用。
-
-至于是否会将部长薪金捐助其他高等教育学府，陆兆福坦言，个人财力始终有限，不可能兼顾所有院校，因此必须有所取舍。
-
-不过，他强调，这并不代表不会向其他学府提供协助，包括其母校马来西亚国立大学在内。他未来将通过不同渠道继续支持教育发展，而非仅作一次性的捐助。
-
-根据校方资料，拉曼理工大学学生贷学金基金成立于1979年，主要通过提供免息贷款，协助经济条件较差的学生完成高等教育。基金的运作长期依赖校友、企业、基金会及社会热心人士的捐款支持。
-
-身兼行动党秘书长的陆兆福，早前因贯彻该党反对前首相拿督斯里纳吉居家服刑的立场而辞去交通部长职务。不过，国家元首苏丹依布拉欣于本月2日谕令他恢复履行部长职责。
-
-行动党中央执行委员会随后于本月7日召开会议，并议决由陆兆福恢复担任交通部长。陆兆福也承诺，在本届国会任期届满前，将其领取的部长薪金及津贴全部捐作教育用途。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F27ab3d1405b28a6cb6a3fdc20327a406.jpg&q=75" alt="陆兆福祝贺阿邦佐哈里续掌砂政 感谢选民支持火箭3人当选"></div><p align="center"><em>陆兆福祝贺阿邦佐哈里续掌砂政 感谢选民支持火箭3人当选</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F03%2Fbe586240b42cc438b475bb04893e6dc5.jpg&q=75" alt="联邦火箭代表续加强与砂政府合作 陆兆福：维护民利推动砂州发展"></div><p align="center"><em>联邦火箭代表续加强与砂政府合作 陆兆福：维护民利推动砂州发展</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fbb4eda552a30736bc90de95cdd442980.jpg&q=75" alt="东铁有望衔接泰国铁路网络 陆兆福：巩固物流枢纽地位"></div><p align="center"><em>东铁有望衔接泰国铁路网络 陆兆福：巩固物流枢纽地位</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F04%2Ff0039cfaa19385d581fb26d1abd7e07c.jpg&q=75" alt="2027年独中拨款获批准 明年1月芙蓉举行移交仪式"></div><p align="center"><em>2027年独中拨款获批准 明年1月芙蓉举行移交仪式</em></p>
-
-標籤：陆兆福、拉曼、学生、捐款
-
-> 原文出處：[陆兆福兑现承诺 捐10万部长薪金助拉曼学生](https://mediaselangor.com/zh/2026/12/412730)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[20万提升SS15行人道竣工 黄美诗：完善首末一公里衔接](https://mediaselangor.com/zh/2026/12/412756)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1538,7 +1510,7 @@ TAPAUasia创意总监兼TAPAUfest活动总监阿末法里斯指出，在雪州�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F5b4b0791a41a6822472c215ebdd8e810.jpg&q=15" alt="耗资20万提升湖滨公园步道 莎阿南市议员：施工路段暂时关闭"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F7a36b5fab491e2c0e2651726cd8ce8af.jpg&q=75" alt="耗资20万提升湖滨公园步道 莎阿南市议员：施工路段暂时关闭"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F7a36b5fab491e2c0e2651726cd8ce8af.jpg&q=70" alt="耗资20万提升湖滨公园步道 莎阿南市议员：施工路段暂时关闭"></div>
 
 （莎阿南14日讯）为改善哥打哥文宁湖滨公园（Taman Tasik Kota Kemuning）步道湿滑及积水问题，莎阿南市政厅（MBSA）耗资20万7000令吉展开步道提升工程，施工期间部分路段将暂时关闭，以保障公众安全。
 
@@ -1688,7 +1660,7 @@ Siti Rohaizah Zainal
 
 鹅唛9哩发生土崩及泥浆水 士拉央市会开罚业者
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F5e83f15a73b494d2e9da1086e17640c2.jpg&q=60" alt="鹅唛9哩发生土崩及泥浆水 士拉央市会开罚业者"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F5e83f15a73b494d2e9da1086e17640c2.jpg&q=65" alt="鹅唛9哩发生土崩及泥浆水 士拉央市会开罚业者"></div>
 
 乌雪士拉央市会联手取缔非法垃圾 违例者接罚单及限14天整改
 
