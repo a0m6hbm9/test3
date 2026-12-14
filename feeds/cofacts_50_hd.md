@@ -1,3 +1,65 @@
+### https://www.threads.com/@310mnzuo
+
+*2026-12-14 02:40｜Cofacts 真的假的（社群查核資料）*
+
+https://www.threads.com/@310mnzuo
+
+> 原文出處：[https://www.threads.com/@310mnzuo](https://cofacts.tw/article/ys9l6i1ikm2f)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### https://www.facebook.com/share/v/152kQbuVR6r/
+
+*2026-12-14 02:40｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/152kQbuVR6r/
+
+> 原文出處：[https://www.facebook.com/share/v/152kQbuVR6r/](https://cofacts.tw/article/2si4sxrhd0lc7)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 轉PO 網友A流文章
+
+*2026-12-14 02:37｜Cofacts 真的假的（社群查核資料）*
+
+轉PO 網友A流文章
+
+有類似症狀多注意些，可別忽視它。
+
+今天中了個獎 ，不是好康的，是A型流感，因為快倒下去，晚上8點多趕緊搭救護車去高醫急診。
+
+從開始咳嗽了半天 ，到進入症狀期，感覺食慾不佳，頭疼昏眩，走路不穩，全身無力，快跌倒要扶著，到醫院已經嚴重到發燒39.3°，腰部疼痛(好像被機車撞傷)。
+
+快篩結果，真的是A型流感。醫生給了克流感藥要吃5天，普通感冒藥吃三天。醫生還有根據相關數字判讀有無中風現象。
+
+流感進入症狀期後，不快篩用對藥，二天後引發並發症更嚴重，建議不要硬撐，因為它比一般感冒更容易會引發肺炎、心肌炎或腦炎等併發症。
+
+48 小時黃金評估期： 抗病毒藥物通常在發病 48 小時內開始使用效果較佳，有助縮短病程與降低重症風險；若症狀明顯或有疑慮，可及早請醫師評估。
+
+高風險族群： 65 歲以上長者、未滿 5 歲嬰幼兒、孕婦、肥胖者，以及有慢性肺病、心血管疾病、糖尿病或免疫較弱者，感染後更容易惡化，建議儘速就醫。
+
+出現這些警訊請立刻就醫。
+
+1. 呼吸急促、呼吸困難、胸痛或嘴唇發紫。
+
+2. 意識改變、嗜睡、叫不醒或活動力明顯變差。
+
+3. 高燒持續不退（例如逾 72 小時），或退燒後又突然惡化、咳出血痰。
+
+> 原文出處：[轉PO 網友A流文章](https://cofacts.tw/article/1ey2u2exhk3mu)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
+### https://punch-kun.netlify.app/
+
+*2026-12-14 02:26｜Cofacts 真的假的（社群查核資料）*
+
+https://punch-kun.netlify.app/
+
+> 原文出處：[https://punch-kun.netlify.app/](https://cofacts.tw/article/qkaz09d32aqz)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### https://share.gemini.google/8mQLiB8HjyDG
 
 *2026-12-14 02:12｜Cofacts 真的假的（社群查核資料）*
@@ -1105,51 +1167,3 @@ https://health.tvbs.com.tw/life/367452?from=readmore&utm_medium=health_fb_cmttex
 https://youtube.com/shorts/uD02SB1jwuo?si=MHV8L5vedNrBCSjv
 
 > 原文出處：[https://youtube.com/shorts/uD02SB1jwuo?si=MHV8L5vedNrBCSjv](https://cofacts.tw/article/2jh0muxqy5cuk)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### 您好，我這邊是職人搬家貨運，因為希望能給大家更好的服務品質，以下為滿意度調查表，再麻煩不吝指教謝謝。 mitake.tw/QA0QBN
-
-*2026-12-13 09:41｜Cofacts 真的假的（社群查核資料）*
-
-您好，我這邊是職人搬家貨運，因為希望能給大家更好的服務品質，以下為滿意度調查表，再麻煩不吝指教謝謝。 mitake.tw/QA0QBN
-
-希望大家都可以幫我們填寫，讓我們可以去更好的服務各位，給各位更好的品質，謝謝。
-
-> 原文出處：[您好，我這邊是職人搬家貨運，因為希望能給大家更好的服務品質，以下為滿意度調查表，再麻煩不吝指教謝謝。 mitake.tw/QA0QBN](https://cofacts.tw/article/2rb4yd03utlzn)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### https://youtube.com/shorts/KstbdsFBwGU?si=XqWkAh4KGRhLuSFk
-
-*2026-12-13 09:31｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/KstbdsFBwGU?si=XqWkAh4KGRhLuSFk
-
-> 原文出處：[https://youtube.com/shorts/KstbdsFBwGU?si=XqWkAh4KGRhLuSFk](https://cofacts.tw/article/2xj0jxm751qdw)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### 【一卡通電支帳務中心】代扣協議生效提醒
-
-*2026-12-13 09:25｜Cofacts 真的假的（社群查核資料）*
-
-【一卡通電支帳務中心】代扣協議生效提醒
-
-您已成功授權「iOS app store商城」開通「iPASS MONEY 免密自動扣款」服務，首期扣款金額 NT$2,490 將於 45 分鐘後自動從您的綁定銀行帳戶劃扣，後續每月 13 日將自動續費。
-
-如未曾授權此協議，請務必於扣款前聯繫線上專員解除代扣綁定：
-
-協議解除專員 Line ID:@439sxetm
-
-> 原文出處：[【一卡通電支帳務中心】代扣協議生效提醒](https://cofacts.tw/article/28y9myp3ral5t)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準
-
-
----
-### 卓榮泰不副署11法案1兆元不等、請問1兆元跑去哪裏。
-
-*2026-12-13 09:07｜Cofacts 真的假的（社群查核資料）*
-
-卓榮泰不副署11法案1兆元不等、請問1兆元跑去哪裏。
-
-> 原文出處：[卓榮泰不副署11法案1兆元不等、請問1兆元跑去哪裏。](https://cofacts.tw/article/y27lt40d28au)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）｜自動轉載整理，如有出入以原文為準

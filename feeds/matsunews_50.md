@@ -4,9 +4,9 @@
 
 ![](https://i3.wp.com/www.matsu-news.gov.tw/logo520.png?w=800&ssl=1&quality=75)
 
-![](https://www.matsu-news.gov.tw/uploads/news/thumb/20261213233556_15.jpg)
+![](https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261213233556_15.jpg?w=800&ssl=1&quality=75)
 
-<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/news/thumb/20261213233556_38.jpg" alt="文化部首次馬祖閩東語認證考試13日在馬祖、桃園兩地同步考試，共有223人報名考試。（圖／文：馮紹夫）"></div>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261213233556_38.jpg?w=800&ssl=1&quality=75" alt="文化部首次馬祖閩東語認證考試13日在馬祖、桃園兩地同步考試，共有223人報名考試。（圖／文：馮紹夫）"></div>
 
 文化部首次馬祖閩東語認證考試13日在馬祖、桃園兩地同步考試，共有223人報名考試。（圖／文：馮紹夫）
 
@@ -130,7 +130,7 @@ ShareThis BEGIN ShareThis END
 
 ![](https://i3.wp.com/www.matsu-news.gov.tw/logo520.png?w=800&ssl=1&quality=75)
 
-![](https://www.matsu-news.gov.tw/uploads/news/thumb/20261213233843_59.jpg)
+![](https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261213233843_59.jpg?w=800&ssl=1&quality=75)
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261213233843_94.jpg?w=800&ssl=1&quality=75" alt="2026中國國際旅遊交易會12日至14日登場，金馬攜手推廣離島風光，爭取更多交流合作機會。（圖：交旅局）"></div>
 
@@ -188,7 +188,7 @@ ShareThis BEGIN ShareThis END
 
 ![](https://i3.wp.com/www.matsu-news.gov.tw/logo520.png?w=800&ssl=1&quality=75)
 
-<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/news/thumb/20261213234016_11.JPG" alt="新臺馬輪停航4天後，13日清晨載運旅客及民生物資抵達東引中柱港，紓解連日停航造成的交通及物資補給需求。（圖／文：陳其敏）"></div>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261213234016_11.JPG?w=800&ssl=1&quality=75" alt="新臺馬輪停航4天後，13日清晨載運旅客及民生物資抵達東引中柱港，紓解連日停航造成的交通及物資補給需求。（圖／文：陳其敏）"></div>
 
 新臺馬輪停航4天後，13日清晨載運旅客及民生物資抵達東引中柱港，紓解連日停航造成的交通及物資補給需求。（圖／文：陳其敏）
 

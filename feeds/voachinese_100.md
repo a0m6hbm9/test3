@@ -66,7 +66,7 @@
 
 *2026-12-13 12:46｜郑裕文*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261214005324im_/https:/gdb.voanews.com/7efc5759-a014-4eb6-f017-08df3efe22be_w250_r1_s.jpg?w=800&quality=75" alt="资料照片：美国总统唐纳德·特朗普抵达中国深圳，中国国家主席习近平前往机场迎接。(2026年11月18日)"></div><p align="center"><em>资料照片：美国总统唐纳德·特朗普抵达中国深圳，中国国家主席习近平前往机场迎接。(2026年11月18日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261214005324im_%2Fhttps%3A%2Fgdb.voanews.com%2F7efc5759-a014-4eb6-f017-08df3efe22be_w250_r1_s.jpg&q=75" alt="资料照片：美国总统唐纳德·特朗普抵达中国深圳，中国国家主席习近平前往机场迎接。(2026年11月18日)"></div><p align="center"><em>资料照片：美国总统唐纳德·特朗普抵达中国深圳，中国国家主席习近平前往机场迎接。(2026年11月18日)</em></p>
 
 美国总统唐纳德·特朗普(Donald Trump)将在迈阿密举行的二十国集团(G20)峰会间隙与中国国家主席习近平举行会谈，超级智能(通常称人工智能或AI)和先进芯片预计将成焦点之一。会谈前许多专家表示，美中可能寻求管控风险，但在如何监管、是否限制技术发展和芯片出口等问题上仍存在分歧，峰会不太可能达成任何协议或重大突破。
 
@@ -146,7 +146,7 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 *2026-12-12 21:40｜美国之音*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261213151457im_/https:/gdb.voanews.com/6d0d6406-4cdf-4260-bd97-78a3805207fe_w250_r1_s.jpg?w=800&quality=75" alt="资料照片：美国财政部长斯科特·贝森特(Scott Bessent)在财政部举行的记者会上发表讲话。(2026年12月8日)"></div><p align="center"><em>资料照片：美国财政部长斯科特·贝森特(Scott Bessent)在财政部举行的记者会上发表讲话。(2026年12月8日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261213151457im_%2Fhttps%3A%2Fgdb.voanews.com%2F6d0d6406-4cdf-4260-bd97-78a3805207fe_w250_r1_s.jpg&q=75" alt="资料照片：美国财政部长斯科特·贝森特(Scott Bessent)在财政部举行的记者会上发表讲话。(2026年12月8日)"></div><p align="center"><em>资料照片：美国财政部长斯科特·贝森特(Scott Bessent)在财政部举行的记者会上发表讲话。(2026年12月8日)</em></p>
 
 美国财政部长斯科特·贝森特(Scott Bessent)星期六(12月12日)高度评价美国军方在霍尔木兹海峡周边海域对伊朗的封锁行动，认为这一封锁行动已经有效切断伊朗对其最大客户中国的石油出口。
 
@@ -204,7 +204,7 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 *2026-12-12 21:21｜美国之音*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261213151543im_/https:/gdb.voanews.com/a3f2e577-e744-4a1e-8f4f-14e0bfb3528f_w250_r1_s.jpg?w=800&quality=75" alt="2026年12月12日，在华盛顿特区美国国会大厦附近的抗议活动中，人们举着悼念华人厨师梁杰财的标语。"></div><p align="center"><em>2026年12月12日，在华盛顿特区美国国会大厦附近的抗议活动中，人们举着悼念华人厨师梁杰财的标语。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261213151543im_%2Fhttps%3A%2Fgdb.voanews.com%2Fa3f2e577-e744-4a1e-8f4f-14e0bfb3528f_w250_r1_s.jpg&q=75" alt="2026年12月12日，在华盛顿特区美国国会大厦附近的抗议活动中，人们举着悼念华人厨师梁杰财的标语。"></div><p align="center"><em>2026年12月12日，在华盛顿特区美国国会大厦附近的抗议活动中，人们举着悼念华人厨师梁杰财的标语。</em></p>
 
 全美各地星期六(12月12日)举行声势浩大的集会和游行活动，纪念在纽约市地铁内遭年轻人残忍殴打致死的华人厨师梁杰财，并要求严惩杀害梁杰财的凶手。 美联社援引协调此次活动的倡导组织之一“全美华人协会”(United Chinese Americans)的数字称，从阿拉斯加州的安克雷奇到纽约市的布鲁克林，从西海岸的洛杉矶到美国首都华盛顿，各地社区共计划举办100多场活动。 在华盛顿、芝加哥、休斯顿以及其他数十个城市举行的示威活动也呼吁进行司法改革，以改善公共安全，并保护劳动者家庭及移民家庭。 在纽约曼哈顿下城的一场大型示威活动中，人们举着印有梁杰财照片的标语，呼吁停止暴力。他们在前往市政厅的游行途中，高呼“为梁杰财伸张正义”、“没有正义就没有和平”等口号。 纽约州参议员刘醇逸(John Liu)表示，梁杰财的离世戳到了纽约市亚裔美国人社区中许多人的痛处。 这位来自皇后区的民主党人对美联社说：“我们仿佛能设身处地地想象到，如果自己深夜乘坐地铁，也可能陷入梁杰财当时所遭遇的那种境地。这就是为什么这件事让人如此心痛。” 11月25日深夜，42岁的梁杰财在一家中餐馆做完厨师工作后乘地铁回家，在车厢里遭到几个少年的挑衅和侮辱。 旁观者拍摄的视频显示，梁杰财逃下列车后，两名少年紧追不舍，并在他无助地倒在站台上时对他进行猛烈殴打。其中一名较年幼的少年甚至跳到空中，猛力踩踏已经失去知觉的梁杰财。 他在医院接受了超过一周的救治，但由于伤势过重，最终于12月4日不幸离世。 此次袭击背后的动机仍在调查中。三名年轻嫌疑人目前仍被拘留。 其中年龄最大的一名嫌疑人(17岁)已被控谋杀罪，并将于星期一出庭受审。 年龄最小的一名嫌疑人在袭击发生时为12岁，现已年满13岁；他将在纽约市专门审理未成年人犯罪案件的家庭法院面临指控。 此外，还有一名来自康涅狄格州的15岁女孩。据纽约市检察官称，她加剧了冲突，但并未被指控参与殴打；她也将在家庭法院面临轻罪指控。 特朗普：梁的家人已抵达美国，并将参加他的葬礼 美国总统唐纳德·特朗普(Donald Trump)星期六表示，梁杰财的家人已抵达美国，并将参加定于下星期举行的葬礼。 特朗普在社交媒体“真实社交”(Truth Social)上发文称：“我非常荣幸能促成梁杰财(Jacky Liang)的家人来到美国。他是一位厨师，却被一名12岁的暴徒残忍杀害。他的家人刚刚抵达，并将参加星期五举行的葬礼。”特朗普还写道：“感谢中国国家主席习近平，是他促成了这一切。”
 
@@ -220,7 +220,7 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 *2026-12-12 16:44｜美国之音*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261213151614im_/https:/gdb.voanews.com/632f74ed-d0ab-4660-b6f2-bf92b5c15654_w250_r1_s.jpg?w=800&quality=75" alt="资料照片：美国网络司令部司令兼国家安全局局长约书亚·拉德(Joshua Rudd)在国会山出席参议院军事委员会的听证会。(2026年4月28日)"></div><p align="center"><em>资料照片：美国网络司令部司令兼国家安全局局长约书亚·拉德(Joshua Rudd)在国会山出席参议院军事委员会的听证会。(2026年4月28日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261213151614im_%2Fhttps%3A%2Fgdb.voanews.com%2F632f74ed-d0ab-4660-b6f2-bf92b5c15654_w250_r1_s.jpg&q=75" alt="资料照片：美国网络司令部司令兼国家安全局局长约书亚·拉德(Joshua Rudd)在国会山出席参议院军事委员会的听证会。(2026年4月28日)"></div><p align="center"><em>资料照片：美国网络司令部司令兼国家安全局局长约书亚·拉德(Joshua Rudd)在国会山出席参议院军事委员会的听证会。(2026年4月28日)</em></p>
 
 一个外国敌对势力的黑客最近入侵了美国网络司令部(US Cyber Command)的网络，但美国战争部向美国之音(VOA)表示，因黑客入侵而受影响的是一个非涉密开发环境，而且受影响的开发环境在完成补丁更新和系统稳定化之后已经恢复运作。
 
@@ -270,11 +270,73 @@ Artex是一款基于人工智能的进攻性安全框架，能够在极少人工
 
 
 ---
+### 埃森科特正式取代内塔尼亚胡出任以色列总理
+
+*2026-12-11*
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 1: site logo"></div><p align="center"><em>Image 1: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 2: site logo"></div><p align="center"><em>Image 2: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 3: site logo"></div><p align="center"><em>Image 3: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+
+VOA快讯
+
+中国时间 10:45 2026年12月14日 星期一
+
+2026年12月12日 11:27
+
+Video 3
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F2b783468-ed1d-4c28-0e1e-08df3efe32e2_tv_w1023_r0.jpg&q=75" alt="Image 5: 埃森科特正式取代内塔尼亚胡出任以色列总理"></div><p align="center"><em>Image 5: 埃森科特正式取代内塔尼亚胡出任以色列总理</em></p>
+
+Video Player is loading.
+
+Current Time 0:00
+
+Loaded: 1.19%
+
+Duration 2:42
+
+Stream Type直播
+
+* 更换播放源 * 240p * 360p * 480p * 720p * 1080p * Auto, selected
+
+嵌入
+
+代码已经复制到剪贴板。
+
+* * *
+
+宽度 px 高度 px
+
+没有媒体可用资源
+
+下载
+
+加迪·艾森科特已宣誓就任以色列总理，正式取代了长期执政的前任本雅明·内塔尼亚胡。艾森科特承诺将“弥合”这个分裂国家的“创伤”。
+
+* 2026年12月11日
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F653fd0db-b5f1-43ba-e673-08df3f2283ee_tv_b1_w33_r1.jpg&q=75" alt="Image 7: G20承诺兑现率创新低！专家期待特朗普总统在迈阿密“让G20再次伟大”"></div><p align="center"><em>Image 7: G20承诺兑现率创新低！专家期待特朗普总统在迈阿密“让G20再次伟大”</em></p>
+
+> 原文出處：[埃森科特正式取代内塔尼亚胡出任以色列总理](https://www.voachinese.com/a/israel-politics-20261211/8234202.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 中国珠海航展示新式军力；分析人士：美军正努力维持优势
 
 *2026-12-11 23:39｜魏之*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261212144319im_/https:/gdb.voanews.com/4de788bf-bf69-4408-f24d-08df3efe22be_w250_r1_s.jpg?w=800&quality=75" alt="美国空军准将塔德·克拉克等美军代表2026年12月7日出席在珠海举行的中国国际航空航天博览会的开幕式，一名中国空军人员站在他们身边。克拉克任美国空军部负责国际事务的副部长帮办的地区事务主任，常驻办公地点在五角大楼。"></div><p align="center"><em>美国空军准将塔德·克拉克等美军代表2026年12月7日出席在珠海举行的中国国际航空航天博览会的开幕式，一名中国空军人员站在他们身边。克拉克任美国空军部负责国际事务的副部长帮办的地区事务主任，常驻办公地点在五角大楼。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261212144319im_%2Fhttps%3A%2Fgdb.voanews.com%2F4de788bf-bf69-4408-f24d-08df3efe22be_w250_r1_s.jpg&q=75" alt="美国空军准将塔德·克拉克等美军代表2026年12月7日出席在珠海举行的中国国际航空航天博览会的开幕式，一名中国空军人员站在他们身边。克拉克任美国空军部负责国际事务的副部长帮办的地区事务主任，常驻办公地点在五角大楼。"></div><p align="center"><em>美国空军准将塔德·克拉克等美军代表2026年12月7日出席在珠海举行的中国国际航空航天博览会的开幕式，一名中国空军人员站在他们身边。克拉克任美国空军部负责国际事务的副部长帮办的地区事务主任，常驻办公地点在五角大楼。</em></p>
 
 本星期，中国在其规模最大的珠海航空展上展示了从机器人士兵、自主无人机到隐形战机等一系列全新的军事能力。美国太平洋司令部星期五(12月11日)对媒体表示，中国研发的先进武器对美国国家安全和地区稳定构成了“不断演变的挑战”。
 
@@ -292,7 +354,7 @@ Artex是一款基于人工智能的进攻性安全框架，能够在极少人工
 
 中国航空工业集团研发的两款无人机--“云影-200”(CS-200)和“云影-500”(CS-500)于12月7日在珠海航展首次公开亮相。这些无人机与伊朗的“见证者”(Shahed)系列机型相似，既可用于自杀攻击式的集群攻击，也可用于加强监视和战场态势感知。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261212144319im_/https:/gdb.voanews.com/f9c75f40-942f-4c45-b065-4d31d851824e_w250_r0_s.jpg?w=800&quality=75" alt="资料照片：在中国广东省珠海市举行的中国国际航空航天博览会上，一名男子正在观看展出的云影-500无人机。(2026年12月8日)"></div><p align="center"><em>资料照片：在中国广东省珠海市举行的中国国际航空航天博览会上，一名男子正在观看展出的云影-500无人机。(2026年12月8日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261212144319im_%2Fhttps%3A%2Fgdb.voanews.com%2Ff9c75f40-942f-4c45-b065-4d31d851824e_w250_r0_s.jpg&q=75" alt="资料照片：在中国广东省珠海市举行的中国国际航空航天博览会上，一名男子正在观看展出的云影-500无人机。(2026年12月8日)"></div><p align="center"><em>资料照片：在中国广东省珠海市举行的中国国际航空航天博览会上，一名男子正在观看展出的云影-500无人机。(2026年12月8日)</em></p>
 
 制造商计划初期实现年产1万架的产能，并声称其最大产能可达10万架。中国航空工业集团还为这些无人机配备了自主飞行和智能协同能力。
 
@@ -334,7 +396,7 @@ Artex是一款基于人工智能的进攻性安全框架，能够在极少人工
 
 *2026-12-11 23:26｜美国之音*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261212042350im_/https:/gdb.voanews.com/a19f2d79-c322-4114-b9d9-2a96585edfdc_w250_r1_s.jpg?w=800&quality=75" alt="美国国务卿马尔科·卢比奥在国务院举行的年终新闻发布会上发言。(2026年12月9日)"></div><p align="center"><em>美国国务卿马尔科·卢比奥在国务院举行的年终新闻发布会上发言。(2026年12月9日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261212042350im_%2Fhttps%3A%2Fgdb.voanews.com%2Fa19f2d79-c322-4114-b9d9-2a96585edfdc_w250_r1_s.jpg&q=75" alt="美国国务卿马尔科·卢比奥在国务院举行的年终新闻发布会上发言。(2026年12月9日)"></div><p align="center"><em>美国国务卿马尔科·卢比奥在国务院举行的年终新闻发布会上发言。(2026年12月9日)</em></p>
 
 美国星期五(12月11日)对基地组织(al-Qaida)也门分支的两名高级头目实施了与恐怖主义相关的制裁，制裁对象包括该组织的首领及其协商委员会(Shura council)的一名核心成员。
 
@@ -410,7 +472,7 @@ Artex是一款基于人工智能的进攻性安全框架，能够在极少人工
 
 *2026-12-11 21:39｜林枫*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261214005235im_/https:/gdb.voanews.com/ffbf3ba3-a358-49d6-c106-08df3efe370f_cx0_cy3_cw0_w250_r1_s.jpg?w=800&quality=75" alt="唐纳德·特朗普总统和中国国家主席习近平抵达中国深圳市的深圳国际交流中心，出席亚太经合组织(APEC)经济领导人会议的欢迎晚宴。(2026年11月18日)"></div><p align="center"><em>唐纳德·特朗普总统和中国国家主席习近平抵达中国深圳市的深圳国际交流中心，出席亚太经合组织(APEC)经济领导人会议的欢迎晚宴。(2026年11月18日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261214005235im_%2Fhttps%3A%2Fgdb.voanews.com%2Fffbf3ba3-a358-49d6-c106-08df3efe370f_cx0_cy3_cw0_w250_r1_s.jpg&q=75" alt="唐纳德·特朗普总统和中国国家主席习近平抵达中国深圳市的深圳国际交流中心，出席亚太经合组织(APEC)经济领导人会议的欢迎晚宴。(2026年11月18日)"></div><p align="center"><em>唐纳德·特朗普总统和中国国家主席习近平抵达中国深圳市的深圳国际交流中心，出席亚太经合组织(APEC)经济领导人会议的欢迎晚宴。(2026年11月18日)</em></p>
 
 唐纳德·特朗普(Donald Trump)总统表示，美国和中国将延长贸易休战。中国外交部星期五(12月11日)证实，中国国家主席习近平将前来美国佛罗里达州出席二十国集团(G20)峰会，但没有确认双方已就延期达成协议。两大经济体的贸易休战即将在明年1月10日到期，休战能否延长、延长多久以及附带哪些条件，都还有待双方敲定。
 
@@ -482,7 +544,7 @@ Artex是一款基于人工智能的进攻性安全框架，能够在极少人工
 
 *2026-12-11 21:18｜锺辰芳*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261212144537im_/https:/gdb.voanews.com/1dce92ba-5416-40bd-10e5-08df3f223b28_cx0_cy5_cw0_w250_r1_s.jpg?w=800&quality=75" alt="台湾副总统萧美琴(左7)在台北总统府会晤美国国务院太空产业伙伴机会考察团。左6为美国在台协会处长谷立言。(台湾总统府12月9日发布照片)"></div><p align="center"><em>台湾副总统萧美琴(左7)在台北总统府会晤美国国务院太空产业伙伴机会考察团。左6为美国在台协会处长谷立言。(台湾总统府12月9日发布照片)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261212041207im_%2Fhttps%3A%2Fgdb.voanews.com%2F1dce92ba-5416-40bd-10e5-08df3f223b28_cx0_cy5_cw0_w250_r1_s.jpg&q=75" alt="台湾副总统萧美琴(左7)在台北总统府会晤美国国务院太空产业伙伴机会考察团。左6为美国在台协会处长谷立言。(台湾总统府12月9日发布照片)"></div><p align="center"><em>台湾副总统萧美琴(左7)在台北总统府会晤美国国务院太空产业伙伴机会考察团。左6为美国在台协会处长谷立言。(台湾总统府12月9日发布照片)</em></p>
 
 由美国国务院组织的一个太空产业考察团本星期访问了台湾，与台湾政府和产业界领袖会晤，探讨如何强化美台商业太空领域的合作。台湾副总统萧美琴在会晤代表团时表示，太空领域对台湾安全至关重要，尤其是台湾对外连结的海底电缆经常遭到“蓄意破坏”，太空通讯对台湾强化韧性通讯与备援能力更是关键一环。
 
@@ -509,6 +571,42 @@ AIT指出，美台在开创性太空科技领域携手合作，是从1990年代�
 標籤：印太、科技、台湾、每日要闻
 
 > 原文出處：[美国务院太空产业考察团访台寻商机，萧美琴：太空领域攸关台湾安全与韧性通讯](https://www.voachinese.com/a/us-commercial-space-delegation-visited-taiwan-as-island-viewed-space-as-critical-to-its-national-security-20261211/8234061.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 特朗普总统: 普京同意在节日期间实现停火，并交换逾3400名俄乌被囚人员
+
+*2026-12-11 21:11｜美国之音*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261212085828im_%2Fhttps%3A%2Fgdb.voanews.com%2Ff4c8839e-1756-4d14-8819-fb460e6079e1_w250_r1_s.jpg&q=75" alt="资料照片：唐纳德·特朗普总统在佛罗里达州多拉尔市的特朗普多拉尔迈阿密国家度假村举行的共和党议员议题研讨会上发表讲话。(2026年3月9日)"></div><p align="center"><em>资料照片：唐纳德·特朗普总统在佛罗里达州多拉尔市的特朗普多拉尔迈阿密国家度假村举行的共和党议员议题研讨会上发表讲话。(2026年3月9日)</em></p>
+
+美国总统唐纳德·特朗普(Donald Trump)星期五(12月11日)宣布，俄罗斯总统弗拉基米尔·普京(Vladimir Putin)已同意在俄乌冲突中实施两次节日期间的临时停火，双方还将大规模交换被囚人员。
+
+特朗普表示，停火期将设在12月31日至1月2日，以及1月6日至1月8日。他是在星期五与普京通电话后宣布这一消息的。
+
+“我与俄罗斯总统弗拉基米尔·普京进行了一次富有成效的交谈。他同意在12月31日至1月2日期间，以及1月6日至1月8日期间实行‘节日停火’。每次停火均从午夜过一分钟开始，”他在真相社交(Truth Social)平台上贴文说。
+
+“我希望俄罗斯和乌克兰人民能够在和平中迎接新年、并庆祝东正教圣诞节，”他写道。
+
+特朗普还宣布了一项据称是自俄乌冲突爆发以来规模最大的换囚行动，共涉及3404名被囚人员--双方各1702人。此次换囚是11月10日至11日在阿布扎比举行的、由美国斡旋的俄乌双方代表会谈所促成的结果。这是自今年早些时候以来，交战双方首次进行此类换囚。
+
+特朗普将此举形容为“给这些饱受恐惧与悲痛折磨的家庭的一份美好礼物”。
+
+乌克兰和俄罗斯方面尚未对此作出回应，不过双方官员此前已承认，有关交换被囚人员的谈判正在进行中。
+
+特朗普作出这一宣布之前，乌克兰星期五稍早报告说，俄罗斯对扎波罗热发动了新一轮袭击。乌克兰总统弗拉基米尔·泽连斯基(Volodymyr Zelenskyy)在社交平台X上发文称，这些袭击造成“多人”丧生。泽连斯基还对欧盟针对俄罗斯实施的新一轮制裁措施表示了赞赏。
+
+与此同时，俄罗斯塔斯社星期五援引俄国防部消息报道称，俄军防空系统夜间在多个州以及黑海和亚速海上空拦截并摧毁了482架乌克兰无人机。
+
+特朗普誓言要结束乌克兰战争。他表示，这场战争估计每月导致约2.5万至3万人死亡，其中绝大多数是战斗人员。
+
+围绕领土控制权、乌克兰安全保障以及和平条款的争议，是阻碍达成突破的关键症结。特朗普还表示，普京与泽连斯基之间相互仇视，这也是达成和平协议的一大障碍。
+
+“我们的目标是让所有被囚人员回家，最重要的是，尽快结束这场荒谬且沾满鲜血的战争！”特朗普说。“我希望我们能在新的一年里乘着这个势头，为俄罗斯、乌克兰、欧洲乃至全世界开启一个和平、稳定与繁荣的新时代。”
+
+標籤：欧洲、军事、乌克兰局势、每日要闻
+
+> 原文出處：[特朗普总统: 普京同意在节日期间实现停火，并交换逾3400名俄乌被囚人员](https://www.voachinese.com/a/president-trump-says-putin-agrees-to-holiday-ceasefire-swap-of-over-3-400-russia-ukraine-prisoners-20261211/8234060.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -568,7 +666,7 @@ AIT指出，美台在开创性太空科技领域携手合作，是从1990年代�
 
 *2026-12-11 20:45｜美国之音*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261212072617im_/https:/gdb.voanews.com/82a4b345-7761-4a0a-b53e-576f6a9490c7_w250_r1_s.jpg?w=800&quality=75" alt="英伟达首席执行官黄仁勋在众议院情报常设特别委员会进行了一场保密访谈后，离开美国国会大厦。(2026年12月10日)"></div><p align="center"><em>英伟达首席执行官黄仁勋在众议院情报常设特别委员会进行了一场保密访谈后，离开美国国会大厦。(2026年12月10日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261212072617im_%2Fhttps%3A%2Fgdb.voanews.com%2F82a4b345-7761-4a0a-b53e-576f6a9490c7_w250_r1_s.jpg&q=75" alt="英伟达首席执行官黄仁勋在众议院情报常设特别委员会进行了一场保密访谈后，离开美国国会大厦。(2026年12月10日)"></div><p align="center"><em>英伟达首席执行官黄仁勋在众议院情报常设特别委员会进行了一场保密访谈后，离开美国国会大厦。(2026年12月10日)</em></p>
 
 英伟达(Nvidia)首席执行官黄仁勋(Jensen Huang)已就个人及安全方面的疏漏致歉，并承诺对公司海外业务运营进行全面整改，以防止先进的超级智能(通常被称为人工智能或AI)芯片被转运至中国。
 
@@ -622,13 +720,13 @@ AIT指出，美台在开创性太空科技领域携手合作，是从1990年代�
 
 Powered by Translate
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=800&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
 下一页
 
 关闭 上一页 下一页
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
 
 <div align="center"><img src="https://www.voachinese.com/a/iran-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211/8234007.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
@@ -648,15 +746,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
 
 面对美国经济压力，伊朗宣布再次实施全国范围停摆
 
@@ -672,7 +770,7 @@ VOA快讯
 
 2026年12月12日 03:48
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/d24bbe3e-2b51-47c1-88f0-e64570fda321_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 资料照片：在伊朗霍尔木兹海峡沿岸港口城市阿巴斯港的一处传统集市上，一名鱼贩正与一位顾客交谈。(2026年12月8日)"></div><p align="center"><em>Image 9: 资料照片：在伊朗霍尔木兹海峡沿岸港口城市阿巴斯港的一处传统集市上，一名鱼贩正与一位顾客交谈。(2026年12月8日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd24bbe3e-2b51-47c1-88f0-e64570fda321_w1023_r1_s.jpg&q=75" alt="Image 9: 资料照片：在伊朗霍尔木兹海峡沿岸港口城市阿巴斯港的一处传统集市上，一名鱼贩正与一位顾客交谈。(2026年12月8日)"></div><p align="center"><em>Image 9: 资料照片：在伊朗霍尔木兹海峡沿岸港口城市阿巴斯港的一处传统集市上，一名鱼贩正与一位顾客交谈。(2026年12月8日)</em></p>
 
 资料照片：在伊朗霍尔木兹海峡沿岸港口城市阿巴斯港的一处传统集市上，一名鱼贩正与一位顾客交谈。(2026年12月8日)
 
@@ -746,7 +844,7 @@ MD
 
 LG
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 Original text
 
@@ -754,9 +852,9 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 > 原文出處：[面对美国经济压力，伊朗宣布再次实施全国范围停摆](https://www.voachinese.com/a/iran-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211/8234007.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -860,7 +958,7 @@ Your feedback will be used to help improve Google Translate
 
 12月初，联合国秘书长发言人斯特凡纳·迪雅里克(Stéphane Dujarric)在一个简报会上被问到联合国是否被邀请参加本次G20峰会，他回答说，联合国并没有受到邀请。如果被邀请，一定会前往参加。他还表示，联合国曾经多次参与G20的峰会。不过，他又补充说，联合国已经与G20峰会2027年的东道主国英国就峰会事宜进行讨论。
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/11764a24-bfe6-4dbe-10f5-08df3f223b28_w250_r1_s.png?w=800&ssl=1&quality=75" alt="Image 1: 美主办G20峰会，谁未获邀请？"></div><p align="center"><em>Image 1: 美主办G20峰会，谁未获邀请？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F11764a24-bfe6-4dbe-10f5-08df3f223b28_w250_r1_s.png&q=75" alt="Image 1: 美主办G20峰会，谁未获邀请？"></div><p align="center"><em>Image 1: 美主办G20峰会，谁未获邀请？</em></p>
 
 美主办G20峰会，谁未获邀请？
 
@@ -876,9 +974,63 @@ Your feedback will be used to help improve Google Translate
 ---
 ### 一名前美陆军士兵因串谋获取并向中国传输国防信息被判70个月监禁
 
-*2026-12-11 18:36｜美国之音*
+*2026-12-11 18:36*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261212044348im_/https:/gdb.voanews.com/18b39d75-6009-478e-805c-08decae8682a_w250_r1_s.jpg?w=800&quality=75" alt="资料照片：台湾军方在台中举行的演习中模拟敌军入侵时使用美制“海马斯”多管火箭系统进行实弹射击。(2026年6月10日)"></div><p align="center"><em>资料照片：台湾军方在台中举行的演习中模拟敌军入侵时使用美制“海马斯”多管火箭系统进行实弹射击。(2026年6月10日)</em></p>
+Powered by Translate
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 3: Google Translate"></div><p align="center"><em>Image 3: Google Translate</em></p>
+
+下一页
+
+关闭 上一页 下一页
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 4: 请稍等"></div><p align="center"><em>Image 4: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/former-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211/8233980.html" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 9: site logo"></div><p align="center"><em>Image 9: site logo</em></p>
+
+一名前美陆军士兵因串谋获取并向中国传输国防信息被判70个月监禁
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+VOA快讯
+
+中国时间 10:45 2026年12月14日 星期一
+
+* 美国之音
+
+2026年12月12日 02:36
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F18b39d75-6009-478e-805c-08decae8682a_w1023_r1_s.jpg&q=75" alt="Image 10: 资料照片：台湾军方在台中举行的演习中模拟敌军入侵时使用美制“海马斯”多管火箭系统进行实弹射击。(2026年6月10日)"></div><p align="center"><em>Image 10: 资料照片：台湾军方在台中举行的演习中模拟敌军入侵时使用美制“海马斯”多管火箭系统进行实弹射击。(2026年6月10日)</em></p>
+
+资料照片：台湾军方在台中举行的演习中模拟敌军入侵时使用美制“海马斯”多管火箭系统进行实弹射击。(2026年6月10日)
 
 美国司法部星期四(12月10日)宣布，前美国陆军军人段若宇(音译，Ruoyu Duan)因串谋获取美军敏感信息和设备并传送给位于中国的人员，星期四被判处70个月监禁并在刑满后接受三年监督释放。41岁的段若宇今年9月认罪。
 
@@ -890,7 +1042,9 @@ Your feedback will be used to help improve Google Translate
 
 段某还将身为陆军士官的赵坚与中国的买家建立联系，促成多项交易，涉及具备加密功能的军用计算机、贴有密级标签的硬盘、与“海马斯”系统相关的文件以及其他敏感的陆军资料。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261212044348im_/https:/gdb.voanews.com/c69079c1-6b7e-4bff-e4e4-08df3f2283ee_w250_r1_s.png?w=800&quality=75" alt="联邦检察官公布的照片显示赵坚(音译，Jian Zhao)拍摄军事文件。"></div><p align="center"><em>联邦检察官公布的照片显示赵坚(音译，Jian Zhao)拍摄军事文件。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fc69079c1-6b7e-4bff-e4e4-08df3f2283ee_w250_r1_s.png&q=75" alt="Image 11: 联邦检察官公布的照片显示赵坚(音译，Jian Zhao)拍摄军事文件。"></div><p align="center"><em>Image 11: 联邦检察官公布的照片显示赵坚(音译，Jian Zhao)拍摄军事文件。</em></p>
+
+联邦检察官公布的照片显示赵坚(音译，Jian Zhao)拍摄军事文件。
 
 检方依据1917年的《间谍法》(Espionage Act of 1917)对段若宇提出串谋罪指控。
 
@@ -904,9 +1058,49 @@ Your feedback will be used to help improve Google Translate
 
 段若宇“不仅违背了自己的誓言，还招募现役军人做出同样行径，将他们所拥有的权限转化为个人私利，并以我们的国防安全为代价，” 陆军反情报司令部司令肖恩·斯廷琼(Sean Stinchon)准将在声明中说，“这一判决表明，任何利用军队的信任谋取钱财的人，都将被追究责任。”
 
+段若宇、田力和赵坚去年3月被捕。
+
 赵坚上个月对串谋收集并向与中国有关人员传输和转移国防信息的指控认罪。他定于明年3月1日接受量刑裁决。
 
-標籤：美国、法律、军事、美中关系、每日要闻
+打印
+
+This item is part of
+
+* #### 一名被控向中国买家传输敏感国防信息的现役军人认罪 * #### 一名被控收集武器信息并向中国传输的前美军士兵认罪 * #### 三名美陆军现役与前军人因涉盗窃政府财产和贿赂而被捕，其中一人被控向位于中国的个人传输国防信息 * #### 美海军陆战队一前情报分析员因故意传输机密国防信息而被起诉 * #### 充当中国间谍 前美国海军士官魏金超被判处200个月监禁 * #### 被控向中国出售国防信息的美国陆军士官认罪
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
 > 原文出處：[一名前美陆军士兵因串谋获取并向中国传输国防信息被判70个月监禁](https://www.voachinese.com/a/former-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211/8233980.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -914,9 +1108,63 @@ Your feedback will be used to help improve Google Translate
 ---
 ### 法国常驻联合国代表: 伊朗无权管控霍尔木兹海峡；法国支持在乌克兰实现公正和平
 
-*2026-12-11 18:21｜美国之音*
+*2026-12-11 18:21*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261212020619im_/https:/gdb.voanews.com/49c21dcd-6245-47d3-a201-84ecc0192201_w250_r1_s.jpg?w=800&quality=75" alt="资料照片：法国常驻联合国代表热罗姆·博纳丰在联合国安理会会议上发言。(2025年6月30日)"></div><p align="center"><em>资料照片：法国常驻联合国代表热罗姆·博纳丰在联合国安理会会议上发言。(2025年6月30日)</em></p>
+Powered by Translate
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+
+下一页
+
+关闭 上一页 下一页
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/france-s-un-ambassador-tells-voa-iran-has-no-right-to-control-hormuz-backs-efforts-for-just-peace-in-ukraine-20261211/8233933.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+
+法国常驻联合国代表: 伊朗无权管控霍尔木兹海峡；法国支持在乌克兰实现公正和平
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+VOA快讯
+
+中国时间 10:45 2026年12月14日 星期一
+
+* 美国之音
+
+2026年12月12日 02:21
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F49c21dcd-6245-47d3-a201-84ecc0192201_w1023_r1_s.jpg&q=75" alt="Image 9: 资料照片：法国常驻联合国代表热罗姆·博纳丰在联合国安理会会议上发言。(2025年6月30日)"></div><p align="center"><em>Image 9: 资料照片：法国常驻联合国代表热罗姆·博纳丰在联合国安理会会议上发言。(2025年6月30日)</em></p>
+
+资料照片：法国常驻联合国代表热罗姆·博纳丰在联合国安理会会议上发言。(2025年6月30日)
 
 法国常驻联合国代表向美国之音(VOA)表示，伊朗无权控制霍尔木兹海峡，无权向商船征收通行费，也无权决定哪些船只可以通过这一战略水道。
 
@@ -940,6 +1188,8 @@ Your feedback will be used to help improve Google Translate
 
 他表示，伊朗需要在该地区发挥建设性的邻国作用。
 
+监控针对伊朗的制裁
+
 鉴于伊朗阻挠国际原子能机构(IAEA)专家进入其核设施，这位法国大使表示，尽管联合国安理会内部仍存在分歧，但各方正致力于就如何执行联合国针对伊朗的制裁措施寻求独立的建议。
 
 在被问及俄罗斯和中国反对设立独立的制裁监督机制一事时，博纳丰强调，这种僵局并未解除联合国会员国执行制裁的义务。
@@ -954,6 +1204,8 @@ Your feedback will be used to help improve Google Translate
 
 他表示，伊朗已经生产出“远远超过了任何可能的民用需求的大量浓缩铀”，这引发了人们对于能否核实其核计划用于和平目的的担忧。
 
+俄罗斯与乌克兰
+
 谈及俄罗斯近期向法国及其他欧洲国家开展的外交接触，博纳丰重申了法国对乌克兰主权和领土完整的支持，以及对美国为促使俄罗斯重返谈判桌所作努力的支持。
 
 “没有乌克兰的参与，就不应有关于乌克兰的任何决定，”他说。“而没有欧洲的参与，就不能有任何关于欧洲的决定。”
@@ -964,7 +1216,45 @@ Your feedback will be used to help improve Google Translate
 
 2022年2月，俄罗斯侵入乌克兰，俄乌战争由此爆发。
 
-標籤：欧洲、中东、军事、美国之音专访、乌克兰局势、联合国事务、每日要闻
+打印
+
+This item is part of
+
+* #### 美财长：伊朗经济崩溃进入“加速阶段” * #### 中央司令部：美国的海上封锁切断了伊朗350亿美元的石油收入 * #### 卢比奥告诉VOA：美国与伊朗人民“没有争端”，批评德黑兰的政策 * #### 面临压力，伊朗关闭政府办公机构一天以节约能源 * #### 英国：伊朗对英企业发动网络攻击并监视外交人员 * #### 普京把和平协议的达成与攻占乌克兰顿涅茨克地区其余部分挂钩 * #### 俄罗斯声称在乌克兰扎波罗热和顿涅茨克地区取得进展，并展开导弹和无人机袭击 * #### 美国特使与克里姆林宫助手讨论换俘及战后安全问题 * #### 中情局局长：普京不太可能在春季之前寻求与乌克兰达成和平协议 * #### 英国情报官员：乌克兰战事爆发后已有60万俄军阵亡
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 > 原文出處：[法国常驻联合国代表: 伊朗无权管控霍尔木兹海峡；法国支持在乌克兰实现公正和平](https://www.voachinese.com/a/france-s-un-ambassador-tells-voa-iran-has-no-right-to-control-hormuz-backs-efforts-for-just-peace-in-ukraine-20261211/8233933.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1026,19 +1316,57 @@ Your feedback will be used to help improve Google Translate
 
 
 ---
+### 俄军袭击乌克兰巴士致20人死亡；导弹袭击迫使美国关闭驻基辅大使馆
+
+*2026-12-11 18:12｜美国之音*
+
+乌克兰官员表示，俄罗斯对扎波罗热市一辆公交车发动的袭击造成至少20人死亡、11人受伤。
+
+扎波罗热州州长米哈伊洛·塞米金(Mykhailo Semikin)在社媒电报(Telegram)上表示，在星期五(12月11日)的袭击中，有儿童受伤。
+
+官员表示，俄军星期四至星期五对乌克兰各地发动的袭击造成另外数十人丧生。
+
+乌克兰总统弗拉基米尔·泽连斯基(Volodymyr Zelenskyy)在电报上表示，星期四晚间，俄罗斯在不到一小时的时间内向首都基辅和第聂伯罗市发射了16枚导弹。出于安全考虑，美国驻基辅大使馆星期五关闭，工作人员转为远程办公。
+
+联合国人权代表团本星期表示，6月1日至11月30日期间，乌克兰至少有2087名平民丧生，12390人受伤。这一数字比去年同期增加了76%。
+
+基辅市中心星期五发生一起汽车爆炸事件，导致4人死亡，其中包括一名乌克兰准将及另外两名军官。乌克兰检方已将此次爆炸定性为恐怖袭击。
+
+乌克兰媒体报道，在爆炸中身亡的将军是北方作战司令部副司令谢尔希·西尔琴科(Serhii Sirchenko)。自俄罗斯发动全面入侵之初，他便一直以乌克兰军方高级指挥员之一的身份参与指挥部队作战。
+
+基辅市长维塔利·克利奇科(Vitali Klitschko)表示，此次爆炸与俄罗斯对该市发动的袭击无关。
+
+泽连斯基总统星期四援引乌克兰军事情报称，莫斯科计划在其位于波罗的海地区的飞地加里宁格勒部署的部队，从目前的3000人增加到超过4万人，并正图谋在欧洲制造进一步的不稳定。
+
+星期四稍早，俄罗斯总统弗拉基米尔·普京(Vladimir Putin)在年终记者会上表示，莫斯科将加强加里宁格勒的防御，以应对他所称的西方夺取该领土的计划。
+
+“在那里部署的军事力量，我希望能让任何人连吞并加里宁格勒的念头都不敢有，”普京说。
+
+西方官员否认存在此类计划。北约秘书长马克·吕特(Mark Rutte)星期一表示，北约这一联盟属于防御性质，对俄罗斯并无进攻意图。
+
+美国国务卿马尔科·卢比奥(Marco Rubio)上星期向欧洲盟友发出警告，指出俄罗斯发动的战争存在外溢风险，并提到针对北约成员国领土的导弹、无人机及各类袭击正日益增多。
+
+特朗普总统与北约秘书长吕特11月25日在佛罗里达州会晤后发表联合声明，敦促俄罗斯避免采取“任何可能有意或无意导致战争扩大的行动”。
+
+標籤：欧洲、军事、每日要闻
+
+> 原文出處：[俄军袭击乌克兰巴士致20人死亡；导弹袭击迫使美国关闭驻基辅大使馆](https://www.voachinese.com/a/russian-attack-on-bus-kills-20-us-embassy-in-kyiv-closes-amid-russian-missile-barrage-20261211/8233967.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 英国首相誓言在G20峰会上就乌克兰问题与普京正面交锋
 
 *2026-12-13 21:50*
 
 Powered by Translate
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=800&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
 下一页
 
 关闭 上一页 下一页
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
 
 <div align="center"><img src="https://www.voachinese.com/a/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit-20261213/8234552.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
@@ -1058,15 +1386,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
 
 英国首相誓言在G20峰会上就乌克兰问题与普京正面交锋
 
@@ -1082,7 +1410,7 @@ VOA快讯
 
 2026年12月14日 05:50
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/d42de4ad-39cf-4764-8885-2093ca26c9ee_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 英国首相安迪·伯纳姆(Andy Burnham)及其夫人玛丽-弗朗斯·范·希尔(Marie-France van Heel)抵达佛罗里达州迈阿密国际机场，出席由美国总统唐纳德·特朗普(Donald Trump)主办的二十国集团(G20)峰会。(2026年12月13日)"></div><p align="center"><em>Image 9: 英国首相安迪·伯纳姆(Andy Burnham)及其夫人玛丽-弗朗斯·范·希尔(Marie-France van Heel)抵达佛罗里达州迈阿密国际机场，出席由美国总统唐纳德·特朗普(Donald Trump)主办的二十国集团(G20)峰会。(2026年12月13日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd42de4ad-39cf-4764-8885-2093ca26c9ee_w1023_r1_s.jpg&q=75" alt="Image 9: 英国首相安迪·伯纳姆(Andy Burnham)及其夫人玛丽-弗朗斯·范·希尔(Marie-France van Heel)抵达佛罗里达州迈阿密国际机场，出席由美国总统唐纳德·特朗普(Donald Trump)主办的二十国集团(G20)峰会。(2026年12月13日)"></div><p align="center"><em>Image 9: 英国首相安迪·伯纳姆(Andy Burnham)及其夫人玛丽-弗朗斯·范·希尔(Marie-France van Heel)抵达佛罗里达州迈阿密国际机场，出席由美国总统唐纳德·特朗普(Donald Trump)主办的二十国集团(G20)峰会。(2026年12月13日)</em></p>
 
 英国首相安迪·伯纳姆(Andy Burnham)及其夫人玛丽-弗朗斯·范·希尔(Marie-France van Heel)抵达佛罗里达州迈阿密国际机场，出席由美国总统唐纳德·特朗普(Donald Trump)主办的二十国集团(G20)峰会。(2026年12月13日)
 
@@ -1142,9 +1470,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
 Original text
 
@@ -1152,9 +1480,297 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 > 原文出處：[英国首相誓言在G20峰会上就乌克兰问题与普京正面交锋](https://www.voachinese.com/a/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit-20261213/8234552.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 原声带：王丹｜20岁进秦城 我们一路看中国断崖式倒退
+
+*2026-12-12*
+
+Powered by Translate
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 3: site logo"></div><p align="center"><em>Image 3: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+VOA快讯
+
+中国时间 10:46 2026年12月14日 星期一
+
+2026年12月13日 09:00
+
+* 萧雨
+
+* * *
+
+Video 2
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F18e6501c-f247-4283-99c9-08df3efe2be5_tv_w1023_r0.jpg&q=75" alt="Image 7: 原声带：王丹｜20岁进秦城 我们一路看中国断崖式倒退"></div><p align="center"><em>Image 7: 原声带：王丹｜20岁进秦城 我们一路看中国断崖式倒退</em></p>
+
+Video Player is loading.
+
+播放
+
+暂停
+
+Current Time 0:00
+
+Loaded: 0.73%
+
+00:00
+
+Duration 40:41
+
+Stream Type直播
+
+音量
+
+* 更换播放源 * 240p * 360p * 480p * 720p * 1080p * Auto, selected
+
+更换播放源Fullscreen
+
+This is a modal window.
+
+Beginning of dialog window. Escape will cancel and close the window.
+
+Text Color Opacity Text Background Color Opacity Caption Area Background Color Opacity
+
+Font Size Text Edge Style Font Family
+
+Reset Done
+
+Close Modal Dialog End of dialog window.
+
+嵌入
+
+代码已经复制到剪贴板。
+
+宽度 px 高度 px
+
+没有媒体可用资源
+
+下载
+
+1989年六四镇压后，20岁的王丹踏上了逃亡路。 在一艘从芜湖开往南京的长江渡轮上，他从广播中第一次听到，自己成了全国头号通缉犯。 他打开背包，把从广场上带出的传单、文件和信件倒入长江。望着暮色中的江水，他想，我们经历的时代注定会被写入历史。 几个星期后，王丹在北京被捕，关进秦城监狱。他两次入狱，被判刑，在铁窗后度过了人生中的大段青春。 1998年，29岁的王丹以保外就医的名义离开中国。28年过去，他再也没有回到故乡，也被禁止他回到故乡北京去和父母做最后的告别。 今天的王丹如何回望当年的选择与代价？他又如何看待新一代因为政治抗争而深陷囹圄的香港年轻人？
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+更多内容 显示更少内容
+
+1989年六四镇压后，20岁的王丹踏上了逃亡路。
+
+在一艘从芜湖开往南京的长江渡轮上，他从广播中第一次听到，自己成了全国头号通缉犯。
+
+他打开背包，把从广场上带出的传单、文件和信件倒入长江。望着暮色中的江水，他想，我们经历的时代注定会被写入历史。
+
+几个星期后，王丹在北京被捕，关进秦城监狱。他两次入狱，被判刑，在铁窗后度过了人生中的大段青春。
+
+1998年，29岁的王丹以保外就医的名义离开中国。28年过去，他再也没有回到故乡，也被禁止他回到故乡北京去和父母做最后的告别。
+
+今天的王丹如何回望当年的选择与代价？他又如何看待新一代因为政治抗争而深陷囹圄的香港年轻人？
+
+* 2026年12月6日#### 《原声带》罗胜春｜爱的代价：从岁月静好到颠覆者 * 2026年11月29日#### 原声带：伍雷 (下)｜从热血律师到吊证流亡 我不会在共产党面前掉眼泪 * 2026年11月22日#### 原声带：伍雷 (上)｜逃离中国，逃不出中共的手掌心——揭开中共跨境镇压内幕 * 2026年11月15日#### 原声带：胡平｜母亲临终前嘱咐我：不要回中国 * 2026年11月7日#### 原声带：信力建｜从办学到坐牢，一个民营企业家的幻梦人生 * 2026年11月3日#### 原声带：查建英(下)｜从希望到幻灭，这个党是不会变的
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe19551aa-634e-4050-f1fe-08df3efe22be_tv_b1_w33_r1.jpg&q=75" alt="Image 9: 《原声带》罗胜春｜爱的代价：从岁月静好到颠覆者"></div><p align="center"><em>Image 9: 《原声带》罗胜春｜爱的代价：从岁月静好到颠覆者</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fcee2f4fb-664c-40d5-0f6c-08df3f223b28_tv_b1_w33_r1.jpg&q=75" alt="Image 11: 原声带：伍雷 (下)｜从热血律师到吊证流亡 我不会在共产党面前掉眼泪"></div><p align="center"><em>Image 11: 原声带：伍雷 (下)｜从热血律师到吊证流亡 我不会在共产党面前掉眼泪</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4d6e2618-417b-4da3-0c19-08df3efe32e2_tv_b1_w33_r1.jpg&q=75" alt="Image 13: 原声带：伍雷 (上)｜逃离中国，逃不出中共的手掌心——揭开中共跨境镇压内幕"></div><p align="center"><em>Image 13: 原声带：伍雷 (上)｜逃离中国，逃不出中共的手掌心——揭开中共跨境镇压内幕</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbfe26d3b-0374-41a2-c09e-08df3efe370f_w33_r1.png&q=75" alt="Image 15: roll the tape hu ping"></div><p align="center"><em>Image 15: roll the tape hu ping</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F098630d1-34a8-490c-ccd1-08df13be6519_w33_r1.png&q=75" alt="Image 17: roll the tape xin lijian"></div><p align="center"><em>Image 17: roll the tape xin lijian</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F71f2a6e6-f24b-4d60-7b04-08df13bedfec_w33_r1.jpg&q=75" alt="Image 19: roll the tape zha jianying part2"></div><p align="center"><em>Image 19: roll the tape zha jianying part2</em></p>
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
+
+> 原文出處：[原声带：王丹｜20岁进秦城 我们一路看中国断崖式倒退](https://www.voachinese.com/a/roll-the-tape-wang-dan-20261212/8234032.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 【鹰与盾】美军F-16坠海，救人的竟是无人艇！从救人到突袭伊朗港口 揭秘美军在中东的无人舰队
+
+*2026-12-10*
+
+Powered by Translate
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 3: site logo"></div><p align="center"><em>Image 3: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+VOA快讯
+
+中国时间 10:46 2026年12月14日 星期一
+
+2026年12月11日 19:00
+
+* * *
+
+Video 2
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0b5afd7b-b7f8-446d-c374-08df3efe370f_tv_w1023_r0.jpg&q=75" alt="Image 7: 【鹰与盾】美军F-16坠海，救人的竟是无人艇！从救人到突袭伊朗港口 揭秘美军在中东的无人舰队"></div><p align="center"><em>Image 7: 【鹰与盾】美军F-16坠海，救人的竟是无人艇！从救人到突袭伊朗港口 揭秘美军在中东的无人舰队</em></p>
+
+Video Player is loading.
+
+播放
+
+暂停
+
+Current Time 0:01
+
+Loaded: 9.89%
+
+0:01
+
+Duration 5:22
+
+Stream Type直播
+
+音量
+
+* 更换播放源 * 240p * 360p * 480p * 720p * 1080p * Auto, selected
+
+更换播放源Fullscreen
+
+This is a modal window.
+
+Beginning of dialog window. Escape will cancel and close the window.
+
+Text Color Opacity Text Background Color Opacity Caption Area Background Color Opacity
+
+Font Size Text Edge Style Font Family
+
+Reset Done
+
+Close Modal Dialog End of dialog window.
+
+嵌入
+
+代码已经复制到剪贴板。
+
+宽度 px 高度 px
+
+没有媒体可用资源
+
+下载
+
+12月4日，一架美国空军F-16在霍尔木兹海峡附近坠海。第一个赶到飞行员身边的，不是救援直升机，而是一艘没有任何人驾驶的无人艇。这已经是今年第二次，美军用“海盗”号无人艇在中东把飞行员从海上救回来。今天就聊聊那艘把飞行员捞上来的无人艇，以及美军这几年在中东悄悄建立起来的无人舰队
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+* 2026年12月4日#### 【鹰与盾】美国陆军2027财年三大王牌：夏延II倾转旋翼机、M1E3坦克、暗鹰高超音速导弹全解析 * 2026年12月3日#### 【鹰与盾】暗鹰正式上岗！美军高超音速力量进入高低搭配新时代：暗鹰、CPS、黑胡子一次看懂 * 2026年11月28日#### 【鹰与盾】美国空军50万美元防空导弹，三家公司拿下合同，集装箱发射暗藏玄机 * 2026年11月26日#### 【鹰与盾】F-35C首次在福特级航母成规模起降！二号舰肯尼迪号测试进展全解析：电磁弹射、先进拦阻装置、MQ-25 * 2026年11月21日#### 【鹰与盾】2027不攻台 戴维森窗口没了吗？戴维森警告5年后 美日台盟友改变了什么？大清洗会改变习近平的目标吗？ * 2025年3月15日#### 【鹰与盾】洛克希德·马丁公司推出廉价巡航导弹CMMT | 安杜里尔推出梭鱼低成本导弹
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01e7e7f0-752d-4dac-c2b0-08df3efe370f_w33_r1.jpg&q=75" alt="Image 9: 【鹰与盾】美国陆军2027财年三大王牌：夏延II倾转旋翼机、M1E3坦克、暗鹰高超音速导弹全解析"></div><p align="center"><em>Image 9: 【鹰与盾】美国陆军2027财年三大王牌：夏延II倾转旋翼机、M1E3坦克、暗鹰高超音速导弹全解析</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F928d4857-413f-421f-c292-08df3efe370f_tv_b1_w33_r1.jpg&q=75" alt="Image 11: 【鹰与盾】暗鹰正式上岗！美军高超音速力量进入高低搭配新时代：暗鹰、CPS、黑胡子一次看懂"></div><p align="center"><em>Image 11: 【鹰与盾】暗鹰正式上岗！美军高超音速力量进入高低搭配新时代：暗鹰、CPS、黑胡子一次看懂</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F82fc139a-4159-43e5-e560-08df3f2283ee_w33_r1.jpg&q=75" alt="Image 13: 【鹰与盾】美国空军50万美元防空导弹，三家公司拿下合同，集装箱发射暗藏玄机"></div><p align="center"><em>Image 13: 【鹰与盾】美国空军50万美元防空导弹，三家公司拿下合同，集装箱发射暗藏玄机</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F1e36f00b-8529-4d63-0f3a-08df3f223b28_tv_b1_w33_r1.jpg&q=75" alt="Image 15: 【鹰与盾】F-35C首次在福特级航母成规模起降！二号舰肯尼迪号测试进展全解析：电磁弹射、先进拦阻装置、MQ-25"></div><p align="center"><em>Image 15: 【鹰与盾】F-35C首次在福特级航母成规模起降！二号舰肯尼迪号测试进展全解析：电磁弹射、先进拦阻装置、MQ-25</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd9f03bd2-3324-478f-e49c-08df3f2283ee_w33_r1.jpeg&q=75" alt="Image 17: 【鹰与盾】2027不攻台 戴维森窗口没了吗？"></div><p align="center"><em>Image 17: 【鹰与盾】2027不攻台 戴维森窗口没了吗？</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F3c8f464e-bfec-4cef-09f7-08dd5c8b1668_w33_r1.jpg&q=75" alt="Image 19: 【鹰与盾】洛克希德·马丁公司推出廉价巡航导弹CMMT | 安杜里尔推出梭鱼低成本导弹"></div><p align="center"><em>Image 19: 【鹰与盾】洛克希德·马丁公司推出廉价巡航导弹CMMT | 安杜里尔推出梭鱼低成本导弹</em></p>
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
+
+> 原文出處：[【鹰与盾】美军F-16坠海，救人的竟是无人艇！从救人到突袭伊朗港口 揭秘美军在中东的无人舰队](https://www.voachinese.com/a/eagle-and-shield-ep164-20261210/8233805.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1162,7 +1778,7 @@ Your feedback will be used to help improve Google Translate
 
 *2026-12-11 04:00｜美国之音*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261211164951im_/https:/gdb.voanews.com/653fd0db-b5f1-43ba-e673-08df3f2283ee_tv_b1_w250_r1.jpg?w=800&quality=75" alt="G20承诺兑现率创新低！专家期待特朗普总统在迈阿密“让G20再次伟大”"></div><p align="center"><em>G20承诺兑现率创新低！专家期待特朗普总统在迈阿密“让G20再次伟大”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261211164951im_%2Fhttps%3A%2Fgdb.voanews.com%2F653fd0db-b5f1-43ba-e673-08df3f2283ee_tv_b1_w250_r1.jpg&q=75" alt="G20承诺兑现率创新低！专家期待特朗普总统在迈阿密“让G20再次伟大”"></div><p align="center"><em>G20承诺兑现率创新低！专家期待特朗普总统在迈阿密“让G20再次伟大”</em></p>
 
 研究显示，G20成员国对2025年峰会承诺的履行率跌至2013年开始追踪以来的最低水平。G20峰会承诺越来越多，为什么兑现的却越来越少？特朗普总统将于１２月１４至１５日在迈阿密主持G20峰会。面对地缘政治竞争和成员国利益分歧，美国能否推动G20从会谈转向具体行动？多伦多大学G20研究小组主任约翰·柯顿(John Kirton) 接受美国之音采访时表示，他期待特朗普总统能够“让G20再次伟大”。
 
@@ -1180,7 +1796,7 @@ Your feedback will be used to help improve Google Translate
 
 Powered by Translate
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=800&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
 Link has been copied to clipboard
 
@@ -1188,15 +1804,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 3: site logo"></div><p align="center"><em>Image 3: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 3: site logo"></div><p align="center"><em>Image 3: site logo</em></p>
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 VOA快讯
 
@@ -1210,7 +1826,7 @@ VOA快讯
 
 Video 2
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/e9829ffa-e24e-4a92-f299-08df3efe22be_w1023_r1.jpg?w=800&ssl=1&quality=75" alt="Image 7: VOA今日焦点 (2026年12月11日) 特朗普总统将在G20期间 与中国国家主席习近平会晤"></div><p align="center"><em>Image 7: VOA今日焦点 (2026年12月11日) 特朗普总统将在G20期间 与中国国家主席习近平会晤</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe9829ffa-e24e-4a92-f299-08df3efe22be_w1023_r1.jpg&q=75" alt="Image 7: VOA今日焦点 (2026年12月11日) 特朗普总统将在G20期间 与中国国家主席习近平会晤"></div><p align="center"><em>Image 7: VOA今日焦点 (2026年12月11日) 特朗普总统将在G20期间 与中国国家主席习近平会晤</em></p>
 
 Video Player is loading.
 
@@ -1264,17 +1880,17 @@ Close Modal Dialog End of dialog window.
 
 * 2026年12月11日#### VOA今日焦点 (2026年12月10日) 特朗普总统：将延长美中贸易休战 * 2026年12月10日#### VOA今日焦点 (2026年12月9日) 卢比奥：美中两国领导人的互动是积极的 * 2026年12月9日#### VOA今日焦点 (2026年12月8日) 特朗普总统呼吁加重惩罚 华人厨师遇袭身亡案嫌疑人 * 2026年12月8日#### VOA今日焦点 (2026年12月7日) 中国厨师纽约地铁遇袭身亡 一名17岁少年被控谋杀罪 * 2026年12月5日#### VOA今日焦点 (2026年12月4日) 特朗普总统和美国科技业高管 齐聚台积电亚历桑那州扩厂典礼 * 2026年12月4日#### VOA今日焦点 (2026年12月3日) 黄仁勋参议院公听会受“拷问” 特朗普总统：让他专注发展英伟达
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/81494a9a-9cc8-41d7-999b-08df3efe2be5_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 9: VOA今日焦点 (2026年12月10日) 特朗普总统：将延长美中贸易休战"></div><p align="center"><em>Image 9: VOA今日焦点 (2026年12月10日) 特朗普总统：将延长美中贸易休战</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F81494a9a-9cc8-41d7-999b-08df3efe2be5_w33_r1.jpg&q=75" alt="Image 9: VOA今日焦点 (2026年12月10日) 特朗普总统：将延长美中贸易休战"></div><p align="center"><em>Image 9: VOA今日焦点 (2026年12月10日) 特朗普总统：将延长美中贸易休战</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/bdca06fb-66ac-4deb-0de4-08df3efe32e2_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 11: VOA今日焦点 (2026年12月9日) 卢比奥：美中两国领导人的互动是积极的"></div><p align="center"><em>Image 11: VOA今日焦点 (2026年12月9日) 卢比奥：美中两国领导人的互动是积极的</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbdca06fb-66ac-4deb-0de4-08df3efe32e2_w33_r1.jpg&q=75" alt="Image 11: VOA今日焦点 (2026年12月9日) 卢比奥：美中两国领导人的互动是积极的"></div><p align="center"><em>Image 11: VOA今日焦点 (2026年12月9日) 卢比奥：美中两国领导人的互动是积极的</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/e5378728-ca0b-4f19-e63b-08df3f2283ee_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 13: VOA今日焦点 (2026年12月8日) 特朗普总统呼吁加重惩罚 华人厨师遇袭身亡案嫌疑人"></div><p align="center"><em>Image 13: VOA今日焦点 (2026年12月8日) 特朗普总统呼吁加重惩罚 华人厨师遇袭身亡案嫌疑人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe5378728-ca0b-4f19-e63b-08df3f2283ee_w33_r1.jpg&q=75" alt="Image 13: VOA今日焦点 (2026年12月8日) 特朗普总统呼吁加重惩罚 华人厨师遇袭身亡案嫌疑人"></div><p align="center"><em>Image 13: VOA今日焦点 (2026年12月8日) 特朗普总统呼吁加重惩罚 华人厨师遇袭身亡案嫌疑人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/84b6ee17-6975-4824-1063-08df3f223b28_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 15: VOA今日焦点 (2026年12月7日) 中国厨师纽约地铁遇袭身亡 一名17岁少年被控谋杀罪"></div><p align="center"><em>Image 15: VOA今日焦点 (2026年12月7日) 中国厨师纽约地铁遇袭身亡 一名17岁少年被控谋杀罪</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F84b6ee17-6975-4824-1063-08df3f223b28_w33_r1.jpg&q=75" alt="Image 15: VOA今日焦点 (2026年12月7日) 中国厨师纽约地铁遇袭身亡 一名17岁少年被控谋杀罪"></div><p align="center"><em>Image 15: VOA今日焦点 (2026年12月7日) 中国厨师纽约地铁遇袭身亡 一名17岁少年被控谋杀罪</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/2c9e263b-9393-4095-c2c6-08df3efe370f_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 17: VOA今日焦点 (2026年12月4日) 特朗普总统和美国科技业高管 齐聚台积电亚历桑那州扩厂典礼"></div><p align="center"><em>Image 17: VOA今日焦点 (2026年12月4日) 特朗普总统和美国科技业高管 齐聚台积电亚历桑那州扩厂典礼</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F2c9e263b-9393-4095-c2c6-08df3efe370f_w33_r1.jpg&q=75" alt="Image 17: VOA今日焦点 (2026年12月4日) 特朗普总统和美国科技业高管 齐聚台积电亚历桑那州扩厂典礼"></div><p align="center"><em>Image 17: VOA今日焦点 (2026年12月4日) 特朗普总统和美国科技业高管 齐聚台积电亚历桑那州扩厂典礼</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/e1a057a8-c757-444e-8f85-b6e1641f4040_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 19: VOA今日焦点 (2026年12月3日) 黄仁勋参议院公听会受“拷问” 特朗普总统：让他专注发展英伟达"></div><p align="center"><em>Image 19: VOA今日焦点 (2026年12月3日) 黄仁勋参议院公听会受“拷问” 特朗普总统：让他专注发展英伟达</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe1a057a8-c757-444e-8f85-b6e1641f4040_w33_r1.jpg&q=75" alt="Image 19: VOA今日焦点 (2026年12月3日) 黄仁勋参议院公听会受“拷问” 特朗普总统：让他专注发展英伟达"></div><p align="center"><em>Image 19: VOA今日焦点 (2026年12月3日) 黄仁勋参议院公听会受“拷问” 特朗普总统：让他专注发展英伟达</em></p>
 
 * 关注我们
 
@@ -1296,9 +1912,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
 
 Original text
 
@@ -1306,7 +1922,7 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
 
 > 原文出處：[VOA今日焦点 (2026年12月11日) 特朗普总统将在G20期间 与中国国家主席习近平会晤](https://www.voachinese.com/a/voatoday-20261211/8234078.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1318,7 +1934,7 @@ Your feedback will be used to help improve Google Translate
 
 Powered by Translate
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=800&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
 Link has been copied to clipboard
 
@@ -1326,21 +1942,21 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 3: site logo"></div><p align="center"><em>Image 3: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 3: site logo"></div><p align="center"><em>Image 3: site logo</em></p>
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 VOA快讯
 
 中国时间 10:17 2026年12月14日 星期一
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/56125c87-18b8-43f7-7dbc-08de3bec8ac7_w144_r5.jpg?w=800&ssl=1&quality=75" alt="Image 7: 美国之音中文广播"></div><p align="center"><em>Image 7: 美国之音中文广播</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F56125c87-18b8-43f7-7dbc-08de3bec8ac7_w144_r5.jpg&q=75" alt="Image 7: 美国之音中文广播"></div><p align="center"><em>Image 7: 美国之音中文广播</em></p>
 
 2026年12月12日 07:00
 
@@ -1348,7 +1964,7 @@ VOA快讯
 
 * * *
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/caba7c5e-594a-44af-f29a-08df3efe22be_w250_r1.jpg?w=800&ssl=1&quality=75" alt="Image 8: 美国之音中文广播 (2026年12月11日) 以色列议会批准组建新的联合政府，中间派艾森科特出任总理，右翼内塔尼亚胡下台；法国常驻联合国代表: 伊朗无权管控霍尔木兹海峡；法国支持在乌克兰实现公正和平"></div><p align="center"><em>Image 8: 美国之音中文广播 (2026年12月11日) 以色列议会批准组建新的联合政府，中间派艾森科特出任总理，右翼内塔尼亚胡下台；法国常驻联合国代表: 伊朗无权管控霍尔木兹海峡；法国支持在乌克兰实现公正和平</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fcaba7c5e-594a-44af-f29a-08df3efe22be_w250_r1.jpg&q=75" alt="Image 8: 美国之音中文广播 (2026年12月11日) 以色列议会批准组建新的联合政府，中间派艾森科特出任总理，右翼内塔尼亚胡下台；法国常驻联合国代表: 伊朗无权管控霍尔木兹海峡；法国支持在乌克兰实现公正和平"></div><p align="center"><em>Image 8: 美国之音中文广播 (2026年12月11日) 以色列议会批准组建新的联合政府，中间派艾森科特出任总理，右翼内塔尼亚胡下台；法国常驻联合国代表: 伊朗无权管控霍尔木兹海峡；法国支持在乌克兰实现公正和平</em></p>
 
 Video Player is loading.
 
@@ -1400,17 +2016,17 @@ Close Modal Dialog End of dialog window.
 
 * 2026年12月11日#### 美国之音中文广播 (2026年12月10日) * 2026年12月10日#### 美国之音中文广播 (2026年12月9日)-伊朗当局下令政府机构12月9日关闭一天；国务卿卢比奥说，特朗普总统与习近平下星期即将举行的会晤是积极的 * 2026年12月9日#### 美国之音中文广播 (2026年12月8日) 梁杰财家属代理律师：各界帮助“难以置信”，盼案件推动修法；贝森特财长：美国将加大对伊朗的经济施压 * 2026年12月8日#### 美国之音中文广播 (2026年12月7日) 美国纪念使美国卷入第二次世界大战的珍珠港事件85周年；罗斯在乌克兰各地发动的袭击造成至少五人死亡、至少33人受伤 * 2026年12月5日#### 美国之音中文广播 (2026年12月4日) 特朗普总统：不预期普京会出席在佛罗里达州举行的G20峰会；特朗普总统给予63人赦免或减刑 * 2026年12月4日#### 美国之音中文广播 (2026年12月3日)
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/1d4ae712-9d04-4a31-999f-08df3efe2be5_w256_r1.jpg?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F1d4ae712-9d04-4a31-999f-08df3efe2be5_w256_r1.jpg&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/68255d87-a0e2-4a95-0de6-08df3efe32e2_w256_r1.jpg?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F68255d87-a0e2-4a95-0de6-08df3efe32e2_w256_r1.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/059683cd-09c9-40fa-0dca-08df3efe32e2_w256_r1.jpg?w=800&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F059683cd-09c9-40fa-0dca-08df3efe32e2_w256_r1.jpg&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/c8fe810b-10b1-4f90-1067-08df3f223b28_w256_r1.jpg?w=800&ssl=1&quality=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fc8fe810b-10b1-4f90-1067-08df3f223b28_w256_r1.jpg&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/fed6f04b-e9c4-4663-e5f3-08df3f2283ee_w256_r1.jpg?w=800&ssl=1&quality=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Ffed6f04b-e9c4-4663-e5f3-08df3f2283ee_w256_r1.jpg&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/b998f7f0-c4cd-4d0e-c2ac-08df3efe370f_w256_r1.jpg?w=800&ssl=1&quality=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fb998f7f0-c4cd-4d0e-c2ac-08df3efe370f_w256_r1.jpg&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
 * 关注我们
 
@@ -1432,9 +2048,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
 
 Original text
 
@@ -1442,7 +2058,7 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 23"></div><p align="center"><em>Image 23</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 23"></div><p align="center"><em>Image 23</em></p>
 
 > 原文出處：[美国之音中文广播 (2026年12月11日) 以色列议会批准组建新的联合政府，中间派艾森科特出任总理，右翼内塔尼亚胡下台；法国常驻联合国代表: 伊朗无权管控霍尔木兹海峡；法国支持在乌克兰实现公正和平](https://www.voachinese.com/a/8228862.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -1452,7 +2068,7 @@ Your feedback will be used to help improve Google Translate
 
 *2026-12-09 21:28｜斯洋*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261210030616im_/https:/gdb.voanews.com/aca971da-8674-46c8-bbb3-4b20d58fe53f_w250_r1_s.jpg?w=800&quality=75" alt="韩国首尔，一名男子走过一台电视屏幕，屏幕上显示了朝鲜于2026年12月9日发射导弹。"></div><p align="center"><em>韩国首尔，一名男子走过一台电视屏幕，屏幕上显示了朝鲜于2026年12月9日发射导弹。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261210030616im_%2Fhttps%3A%2Fgdb.voanews.com%2Faca971da-8674-46c8-bbb3-4b20d58fe53f_w250_r1_s.jpg&q=75" alt="韩国首尔，一名男子走过一台电视屏幕，屏幕上显示了朝鲜于2026年12月9日发射导弹。"></div><p align="center"><em>韩国首尔，一名男子走过一台电视屏幕，屏幕上显示了朝鲜于2026年12月9日发射导弹。</em></p>
 
 美军太平洋司令部美国东部时间星期三(12月9日)下午就朝鲜发射导弹发表声明说，注意到朝鲜当天的导弹发射，并正与盟友和伙伴密切磋。声明还说根据目前的评估，此次事件不会对美国人员或领土，以及美国的盟友构成“迫在眉睫的威胁”。
 
@@ -1486,13 +2102,13 @@ Your feedback will be used to help improve Google Translate
 
 Powered by Translate
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=800&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
 下一页
 
 关闭 上一页 下一页
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
 
 <div align="center"><img src="https://www.voachinese.com/a/us-marks-85th-anniversary-of-pearl-harbor-attack-that-drew-country-into-world-war-ii-20261207/8232189.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
@@ -1512,15 +2128,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
 
 美国纪念使美国卷入第二次世界大战的珍珠港事件85周年
 
@@ -1536,7 +2152,7 @@ VOA快讯
 
 2026年12月8日 04:01
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/f65bbaf4-482c-41bf-829a-25759b4f0b50_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 2025年12月7日，在珍珠港事件84周年纪念日前夕，檀香山“亚利桑那”号战列舰纪念馆的景象。"></div><p align="center"><em>Image 9: 2025年12月7日，在珍珠港事件84周年纪念日前夕，檀香山“亚利桑那”号战列舰纪念馆的景象。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Ff65bbaf4-482c-41bf-829a-25759b4f0b50_w1023_r1_s.jpg&q=75" alt="Image 9: 2025年12月7日，在珍珠港事件84周年纪念日前夕，檀香山“亚利桑那”号战列舰纪念馆的景象。"></div><p align="center"><em>Image 9: 2025年12月7日，在珍珠港事件84周年纪念日前夕，檀香山“亚利桑那”号战列舰纪念馆的景象。</em></p>
 
 2025年12月7日，在珍珠港事件84周年纪念日前夕，檀香山“亚利桑那”号战列舰纪念馆的景象。
 
@@ -1586,11 +2202,11 @@ MD
 
 LG
 
-<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 Original text
 
@@ -1604,9 +2220,9 @@ Your feedback will be used to help improve Google Translate
 ---
 ### 美国收紧AI算力出口管制 东南亚还能成为中国的“算力跳板”吗？
 
-*2026-12-04 16:28｜杨安*
+*2026-12-04 16:28*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261207011519im_/https:/gdb.voanews.com/4753d866-b7a9-4703-a4aa-1754c42c51f0_w250_r1_s.jpg?w=800&quality=75" alt="资料照片：新加坡中央商业区的海洋金融中心(Ocean Financial Centre)Megaspeed公司办公室的标识。(2026年11月10日)"></div><p align="center"><em>资料照片：新加坡中央商业区的海洋金融中心(Ocean Financial Centre)Megaspeed公司办公室的标识。(2026年11月10日)</em></p>
+台北 —
 
 在英伟达(Nvidia)首席执行官黄仁勋陷入婚外情风波，并引发美国对先进芯片外流的担忧后，华盛顿进一步收紧中国获取海外算力的渠道，东南亚首当其冲受到影响。新加坡政府目前在积极配合美国的出口管制，马来西亚为了加强监管，也在寻求美国的帮助。分析人士指出，在牵涉到美国芯片进出口以及算力方面，新马政府未来应该会特别小心。鉴于中国寻租算力需求依然强劲，未来中国可能会化整为零规避监管。
 
@@ -1617,6 +2233,8 @@ Your feedback will be used to help improve Google Translate
 这个于11月19日生效的新规特别要求向印度尼西亚、马来西亚、新加坡、泰国和巴西出口先进芯片须申请许可证，原因是这些国家的转运风险较高。
 
 近年来，东南亚数据中心产业迅速发展，逐渐形成新加坡负责承接客户需求、马来西亚提供数据中心设施和算力基础的产业格局。两国凭借相对灵活的政策环境以及在美中竞争中的战略空间，成为中国企业获取境外AI算力的重要渠道，也因此受到美国关注。
+
+新加坡积极配合美国出口管制
 
 位于黄仁勋相关争议中心的是涉嫌协助英伟达规避美国芯片出口管制的Megaspeed，正是一家总部位于新加坡的云端运算与资料中心服务商。目前美国政府已将Megaspeed列为黑名单。
 
@@ -1660,9 +2278,49 @@ Your feedback will be used to help improve Google Translate
 
 曾稚骅则说，对东南亚国家政府来说， AI产业的爆发是不争事实，有算力需求的也不是只有中国模型而已，因为加强管制流向中国的算力闲置，长期来说还是可以供给其他国家客户。
 
-標籤：印太、美国、科技、每日要闻
-
 > 原文出處：[美国收紧AI算力出口管制 东南亚还能成为中国的“算力跳板”吗？](https://www.voachinese.com/a/us-tightens-ai-controls-is-southeast-asia-still-china-s-gateway-20261204/8231177.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 德外长访华前夕，德驻台代表强调德台关系不受中国左右
+
+*2026-12-04 14:37｜郑裕文*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208162558im_%2Fhttps%3A%2Fgdb.voanews.com%2Ff0f6bdc1-d024-498f-f1e8-08df3efe22be_cx0_cy4_cw0_w250_r1_s.jpg&q=75" alt="资料照片：德国外交部长约翰·瓦德富尔在马德里与西班牙外长举行联合新闻发布会时发言。瓦德富尔将于12月7日访问中国。(2025年5月26日)"></div><p align="center"><em>资料照片：德国外交部长约翰·瓦德富尔在马德里与西班牙外长举行联合新闻发布会时发言。瓦德富尔将于12月7日访问中国。(2025年5月26日)</em></p>
+
+德国驻台湾代表狄嘉信(Karsten Tietz)表示，加强与台湾的关系符合德国的国家利益，德国与台湾的关系，不受到中国的言论左右。与此同时，中国外交部星期五(12月4日)宣布，德国外长瓦德富尔将于下周访问中国。
+
+德國駐台代表、德國在台協會處長狄嘉信在去年8月抵达台湾就职。
+
+台湾中央社报道，狄嘉信星期四晚上在台湾外国记者会发表讲话时说，德国的前任驻台代表曾经被告知，其职责就是不要惹事、不要触怒中国，并尽可能保持低调，不要引起任何注意
+
+中央社报道，狄嘉信说：“这种情况已经改变，希望各位在过去一年半已经注意到，如今我们的任务是依据德国的国家利益发展与台湾的关系，而不是看台湾的邻国(指中国)怎么说。”
+
+狄嘉信引述北约秘书长马克·吕特(Mark Rutte)的表述，指出台海的和平与稳定符合德国的利益，因为中国如果对台湾采取行动，台海之间爆发冲突，将导致严重的经济后果，也可能让俄罗斯借机对欧洲国家动手。
+
+狄嘉信说，因此，这两个战略区域是不能分开对待的，“台湾有事，也就是欧洲有事”。
+
+“这些事态其实都发生在同一个战略区域，因此，这意味着，对德国和欧洲来说，台湾有事也就是欧洲有事。“狄嘉信在会上说。
+
+路透社报道，台湾一直在寻求与欧洲建立更紧密的联系，特别是在2022年俄罗斯入侵乌克兰后。许多欧洲国家对中国支持俄罗斯的立场抱持批评态度，
+
+去年9月，刚上任的狄嘉信在接受台湾中央社访问时表示，随着台湾在各领域重要性的提升，德国在台协会正在扩大规模，他指出，德国在整个亚太区域的外交驻点，只有台湾在进行扩编。
+
+狄嘉信曾派驻香港，他对中央社表示，在见证香港自由空间遭受的打压后，民主台湾令人振奋，台湾充分展现民主的普世价值。
+
+德国之声星期五报道，过去台湾政府高层要访问德国颇有困难，但最近以来，这一现象开始出现松动。今年6月，台湾外交部长林佳龙访问德国，11月台湾国家安全会议副秘书长林飞帆到柏林出席安全会议并发表演说，德国防长以及总参谋长均出席了此次会议。
+
+不过星期五，中国外交部宣布，德国外长约翰·瓦德富尔(Johann David Wadephul)应中国外交部长、中共中央政治局委员王毅邀请，将于下周一访问中国。
+
+中国外交部发言人郭嘉昆星期五表示，中德建交54年来，始终保持良好发展态势，两国作为世界第二、第三大经济体，巩固双边关系，有利两国也有利促进世界和平繁荣。
+
+郭嘉昆表示，瓦德富尔访问期间，两国外长将举行第九轮中德外交与安全战略对话，就中德、中欧关系和共同关系的国际和地区热点问题深入交换意见。
+
+VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持人
+
+標籤：印太、欧洲、台湾、每日要闻
+
+> 原文出處：[德外长访华前夕，德驻台代表强调德台关系不受中国左右](https://www.voachinese.com/a/german-foreign-minister-to-visit-china-next-week-as-berlin-s-taipei-envoy-says-ties-with-taiwan-won-t-be-dictated-by-beijing-20261204/8231132.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1734,7 +2392,7 @@ Your feedback will be used to help improve Google Translate
 
 *2026-12-03 19:11｜高锋*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208135145im_/https:/gdb.voanews.com/b3533cf4-2071-4b99-e5d4-08df3f2283ee_w250_r1_s.jpg?w=800&quality=75" alt="资料照片：日本一名地铁工作人员在东京涩谷站等待地铁列车的到来。(2021年7月21日)"></div><p align="center"><em>资料照片：日本一名地铁工作人员在东京涩谷站等待地铁列车的到来。(2021年7月21日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208135145im_%2Fhttps%3A%2Fgdb.voanews.com%2Fb3533cf4-2071-4b99-e5d4-08df3f2283ee_w250_r1_s.jpg&q=75" alt="资料照片：日本一名地铁工作人员在东京涩谷站等待地铁列车的到来。(2021年7月21日)"></div><p align="center"><em>资料照片：日本一名地铁工作人员在东京涩谷站等待地铁列车的到来。(2021年7月21日)</em></p>
 
 中国留学生在日本东京车站涉嫌把乘客推下路轨致死事件持续发酵。在大批日本民众到中国驻日大使馆外抗议后，中国官媒星期四(12月3日)称日本国内“有人借故生事”。观察人士指出，受到事件冲击，日中关系已踏上无法改善的“不归路”。
 
@@ -1792,13 +2450,13 @@ Your feedback will be used to help improve Google Translate
 
 Powered by Translate
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=800&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
 下一页
 
 关闭 上一页 下一页
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
 
 <div align="center"><img src="https://www.voachinese.com/a/japan-says-it-will-stay-alert-after-china-cites-provocations-for-air-patrol-20261203/8230758.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
@@ -1818,15 +2476,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
 
 日本驳斥中方“侵权挑衅”指控 称紧急出动战机应对中国军机
 
@@ -1842,7 +2500,7 @@ VOA快讯
 
 2026年12月4日 02:01
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/5ba09b17-d186-4ed4-a9d3-140ddf9f553d_cx0_cy9_cw0_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 资料照片：一架中国轰-6轰炸机正在东中国海上空飞行。该照片由日本航空自卫队战机在紧急升空应对时拍摄。(2019年4月15日)"></div><p align="center"><em>Image 9: 资料照片：一架中国轰-6轰炸机正在东中国海上空飞行。该照片由日本航空自卫队战机在紧急升空应对时拍摄。(2019年4月15日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F5ba09b17-d186-4ed4-a9d3-140ddf9f553d_cx0_cy9_cw0_w1023_r1_s.jpg&q=75" alt="Image 9: 资料照片：一架中国轰-6轰炸机正在东中国海上空飞行。该照片由日本航空自卫队战机在紧急升空应对时拍摄。(2019年4月15日)"></div><p align="center"><em>Image 9: 资料照片：一架中国轰-6轰炸机正在东中国海上空飞行。该照片由日本航空自卫队战机在紧急升空应对时拍摄。(2019年4月15日)</em></p>
 
 资料照片：一架中国轰-6轰炸机正在东中国海上空飞行。该照片由日本航空自卫队战机在紧急升空应对时拍摄。(2019年4月15日)
 
@@ -1894,11 +2552,11 @@ MD
 
 LG
 
-<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 Original text
 
@@ -1907,6 +2565,72 @@ Rate this translation
 Your feedback will be used to help improve Google Translate
 
 > 原文出處：[日本驳斥中方“侵权挑衅”指控 称紧急出动战机应对中国军机](https://www.voachinese.com/a/japan-says-it-will-stay-alert-after-china-cites-provocations-for-air-patrol-20261203/8230758.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 美国亚洲盟友加强合作，菲律宾防长称中方对菲澳防务合作说三道四是一种“偏执”
+
+*2026-12-02 19:01*
+
+菲律宾国防部长吉尔伯托·特奥多罗(Gilberto Teodoro Jr.)星期三(12月2日)将中国对菲律宾与澳大利亚最近签署防务合作协议的反应是一种“偏执”表现，强调这一合作有可能破坏北京怀有的某种图谋。
+
+特奥多罗是在塔吉格市(Taguig City)举行的第15届亚太安全合作理事会(CSCAP)大会上致辞时作上述表示的。
+
+菲律宾与澳大利亚11月15日签署了一项被称为“菲律宾-澳大利亚防务合作安排”的新国防协议，旨在加强合作，简化两国联合军事行动的协调程序，并“加强嚇阻”中国在南中国海的军事扩张。
+
+特奥多罗当时向记者表示，该协议通过简化协调程序，使两国双边《访问部队地位协定》(SOVFA)的执行过程更加顺畅。
+
+“以前做一件事可能需要100个步骤，现在只需10个步骤即可完成，”他说。
+
+特奥多罗指出，该协议将为双方在海、空、陆军力量，以及人道主义援助和救灾方面的更紧密合作铺平道路，并将增强菲律宾的“可信威慑态势”，包括在南中国海地区。
+
+澳大利亚最近还宣布计划升级菲律宾境内的五个基地，以扩大双方的防务合作。与此同时，美国也在菲律宾境内的军事基地进行投资扩建，以此应对中国在南中国海持续的军事扩张。
+
+中国指责菲律宾“搅局闹海”
+
+中国国防部发言人陈曦大校在11月26日举行的例行记者会上不指名地批评“菲个别政客”出于一己私利散步涉华虚假叙事，不断挑衅滋事，“妄图拉拢域外势力撑腰壮胆、搅局闹海”，因此“只会加剧局势紧张，破坏地区稳定”。
+
+陈曦还呼吁“有关域外国家”切实尊重中方在南中国海的主权和权益，“停止插手介入南海问题”。
+
+“他们所表现出的这种偏执是在掩盖某种图谋。如果你们没有某种会被这种安排破坏的的意图，就不会表现出这种偏执，”特奥多罗星期三针对陈曦的批评反驳说。
+
+日本加强与菲律宾合作
+
+同样与中国存在领土主权争议、而且与北京关系持续恶化的日本政府11月9日与菲律宾签署协议，根据“政府安全保障能力强化支援”(OSA)框架，向菲律宾无偿提供价值43亿日元(约合2,673万美元)的沿岸监视雷达和监视用无人航空器(UAV)。
+
+共同社报道说，由于中国在东中国海和南中国海扩大活动，日菲正加强防卫合作。自2023年度OSA制度启动以来，菲律宾是唯一连续4年成为日本装备提供对象国的国家。
+
+共同社说，根据2023年达成的协议，日本已于今年2月向菲律宾交付5台雷达。报道援引日本政府相关人士的话说，此次新达成协议提供的雷达是专门用于军事的型号，可监视的范围更广。日方希望通过提供雷达和无人机帮助提升菲律宾的海洋监视能力，力图制衡中国。
+
+“为抗衡凭借力量单方面改变现状的尝试，日本将继续协助志同道合国家提升威慑力，” 日本驻菲律宾大使北川克郎在签字仪式上致辞时表示。
+
+美菲合作升级巴斯科机场
+
+美国最近也与菲律宾宣布合作升级位于菲律宾最北端巴丹群岛省巴丹岛的巴斯科机场。该机场距离台湾仅190公里，扼守巴士海峡，战略地位十分重要。
+
+美国总统唐纳德·特朗普(Donald Trump)11月18日访问马尼拉并与菲律宾总统小费迪南德·马科斯(Ferdinand Marcos Jr.)举行峰会后，白宫正式公布这一美菲合作项目。
+
+巴斯科机场距离马尼拉约650公里，受地形条件限制，目前跑道较短且无法全天候运行，难以起降大型军机。升级后可提升美菲在巴士海峽和吕宋海峡周边的军事行动通行能力，同时改善灾害应急响应与商业供应链运作。
+
+1960年签署的《美日安保条约》是美日维护亚太地区和平、稳定和繁荣的重要基石。不过两国最近除了强化安全关系外，也在防务分担、关键矿产、供应链韧性以及前沿科技拓展等方面深化合作。
+
+美日构建“第一岛链”防御体系
+
+日本防卫相小泉进次郎与美国战争部长皮特·赫格塞思(Pete Hegseth)10月28日在菲律宾宿务举行会谈，一致同意为构建从日本南西诸岛连接台湾、菲律宾的“第一岛链”防御体系而展开合作，以遏制中国。
+
+去年11月日本首相高市早苗在国会答辩时称，如果北京对台湾发动武力攻击，可能构成日本“存立危机事态”，暗示日本自卫队可行使自卫权武力介入。此举对中日关系造成严重的冲击，让双边关系跌入1972年建交以来的谷底。
+
+日本、菲律宾加强与台湾关系
+
+但是日本与台湾的经贸关系却持续蓬勃发展。台湾国家发展委员会主委叶俊显星期三在台湾立法院答询时暗示，台湾与日本下周将签署经贸协定。他并表示，台湾未来希望与日本深化稀土供应链、产业及金融等领域合作。
+
+同样遭到北京军事威胁和压力的台湾与菲律宾也在加强合作。11月9日，台湾国家太空中心与菲律宾国家太空署在“2026台湾太空国际年会暨太空产业博览会”期间首度签署《台菲太空合作了解备忘录》，聚焦太空技术建构、环境监测与卫星资料灾防应用、基础设施共享及产业交流。
+
+面对中国海警在台海和南中国海的灰色地带动态，台湾与菲律宾也在探讨如何加强海上安全协调与海巡交流，探讨双方公务船在敏感海域的关注与应对。台湾海巡署正在规划明年10月派人防务菲律宾。
+
+中国政府随着其经济与军事实力的崛起，正在南中国海、东中国海以及台海地区以越来越咄咄逼人的方式声张主权和权益，不断与周边国家产生摩擦、对峙和冲突，这也迫使美国在亚太的一些盟国，特别是中国的邻国协调立场和政策，加强合作，以更有效地应对共同的挑战。
+
+> 原文出處：[美国亚洲盟友加强合作，菲律宾防长称中方对菲澳防务合作说三道四是一种“偏执”](https://www.voachinese.com/a/us-allies-in-asia-enhance-cooperation-to-counter-china-20261202/8230433.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1974,17 +2698,71 @@ Your feedback will be used to help improve Google Translate
 ---
 ### 金正恩会晤习近平，是否谈及朝鲜无核化受关注
 
-*2026-12-01 14:31｜郑裕文*
+*2026-12-01 14:31*
 
-朝鲜领导人金正恩(Kim Jong Un)星期二(12月1日)在北京与中国国家主席习近平举行会谈，外界关注双方是否谈及朝鲜无核化问题以及美国朝鲜领导人会晤安排，中国外交部对此没有做出正面回复。
+Powered by Translate
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261207124623im_/https:/gdb.voanews.com/662d2002-0c12-4b65-0fa8-08df3f223b28_cx0_cy3_cw0_w250_r1_s.jpg?w=800&quality=75" alt="在韩国首尔火车站一个电视屏幕上的画面显示，中国国家主席习近平与朝鲜领导人金正恩在北京人民大会堂合影。(2026年12月1日)"></div><p align="center"><em>在韩国首尔火车站一个电视屏幕上的画面显示，中国国家主席习近平与朝鲜领导人金正恩在北京人民大会堂合影。(2026年12月1日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
-朝鲜领导人金正恩星期二(12月1日)在北京与中国国家主席习近平举行会谈，外界关注双方是否谈及朝鲜无核化问题以及美国朝鲜领导人会晤安排，中国外交部对此没有做出正面回复。
+下一页
+
+关闭 上一页 下一页
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/xi-jinping-met-with-north-korean-leader-kim-jong-un-20261201/8229854.html" alt="Image 4: 16x9 Image"></div><p align="center"><em>Image 4: 16x9 Image</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+
+金正恩会晤习近平，是否谈及朝鲜无核化受关注
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+VOA快讯
+
+中国时间 10:46 2026年12月14日 星期一
+
+* 郑裕文
+
+2026年12月1日 22:31
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F662d2002-0c12-4b65-0fa8-08df3f223b28_cx0_cy3_cw0_w1023_r1_s.jpg&q=75" alt="Image 9: 在韩国首尔火车站一个电视屏幕上的画面显示，中国国家主席习近平与朝鲜领导人金正恩在北京人民大会堂合影。(2026年12月1日)"></div><p align="center"><em>Image 9: 在韩国首尔火车站一个电视屏幕上的画面显示，中国国家主席习近平与朝鲜领导人金正恩在北京人民大会堂合影。(2026年12月1日)</em></p>
+
+在韩国首尔火车站一个电视屏幕上的画面显示，中国国家主席习近平与朝鲜领导人金正恩在北京人民大会堂合影。(2026年12月1日)
+
+华盛顿 — 朝鲜领导人金正恩星期二(12月1日)在北京与中国国家主席习近平举行会谈，外界关注双方是否谈及朝鲜无核化问题以及美国朝鲜领导人会晤安排，中国外交部对此没有做出正面回复。
 
 这是金正恩自去年10月以来第三次访问中国，也是首度对中国进行国事访问。
 
 根据中国官媒的视频画面显示，金正恩星期二与妻子李雪主抵达北京人民大会堂，出席为他们举行的欢迎仪式，中国国家主席习近平与妻子彭丽媛与其握手并合影。
+
+在欢迎仪式后，习近平与金正恩举行会谈。
 
 今年是《朝中友好合作互助条约》签署65周年，路透社援引中国官媒的报道指，习近平告诉金正恩，两国应该“释放实际合作的潜力”，“推动中朝经贸关系健康稳定发展”。
 
@@ -2012,9 +2790,47 @@ Your feedback will be used to help improve Google Translate
 
 上一次中国邀请朝鲜领导人进行国事访问是在1982年。当时金正恩的祖父金日成在中国停留了10天，并会晤了时任中国领导人邓小平和国务院总理赵紫阳。
 
+打印
+
 VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持人
 
-標籤：印太、经济·金融·贸易、中国、军事、朝鲜半岛局势、每日要闻
+This item is part of
+
+* #### 金正恩将对中国进行国事访问，专家：习近平或在G20峰会上向特朗普传话 * #### 应习近平邀请，朝鲜领导人金正恩近期将访华 * #### 金正恩传12月初访华，李在明：中朝峰会值得期待但变数很多 * #### 金正恩往返中朝边境新鸭绿江大桥，突然对丹东作一日游 * #### 新鸭绿江大桥将开通，中朝俄各打什么算盘？ * #### 朝鲜批评美对台军售，白宫重申特朗普总统将在近期内针对新军售做决定 * #### 朝鲜宣布试射一枚中程导弹，加剧朝鲜半岛紧张局势
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
 
 > 原文出處：[金正恩会晤习近平，是否谈及朝鲜无核化受关注](https://www.voachinese.com/a/xi-jinping-met-with-north-korean-leader-kim-jong-un-20261201/8229854.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -2026,13 +2842,13 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 Powered by Translate
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=800&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
 下一页
 
 关闭 上一页 下一页
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
 
 <div align="center"><img src="https://www.voachinese.com/a/kim-jong-un-to-make-first-state-visit-to-china-ahead-of-miami-g20-20261130/8229593.html" alt="Image 4: 16x9 Image"></div><p align="center"><em>Image 4: 16x9 Image</em></p>
 
@@ -2052,15 +2868,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
 
 金正恩将对中国进行国事访问，专家：习近平或在G20峰会上向特朗普传话
 
@@ -2074,7 +2890,7 @@ VOA快讯
 
 2026年12月1日 05:18
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/fa071e90-8c64-4521-c24e-08df3efe370f_cx0_cy5_cw0_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 资料照片：在结束对朝鲜平壤的国事访问后举行的送行仪式上，朝鲜领导人金正恩及其夫人李雪主与中国国家主席习近平及其夫人彭丽媛并肩而行。(2026年6月9日)"></div><p align="center"><em>Image 9: 资料照片：在结束对朝鲜平壤的国事访问后举行的送行仪式上，朝鲜领导人金正恩及其夫人李雪主与中国国家主席习近平及其夫人彭丽媛并肩而行。(2026年6月9日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Ffa071e90-8c64-4521-c24e-08df3efe370f_cx0_cy5_cw0_w1023_r1_s.jpg&q=75" alt="Image 9: 资料照片：在结束对朝鲜平壤的国事访问后举行的送行仪式上，朝鲜领导人金正恩及其夫人李雪主与中国国家主席习近平及其夫人彭丽媛并肩而行。(2026年6月9日)"></div><p align="center"><em>Image 9: 资料照片：在结束对朝鲜平壤的国事访问后举行的送行仪式上，朝鲜领导人金正恩及其夫人李雪主与中国国家主席习近平及其夫人彭丽媛并肩而行。(2026年6月9日)</em></p>
 
 资料照片：在结束对朝鲜平壤的国事访问后举行的送行仪式上，朝鲜领导人金正恩及其夫人李雪主与中国国家主席习近平及其夫人彭丽媛并肩而行。(2026年6月9日)
 
@@ -2136,7 +2952,7 @@ MD
 
 LG
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
 Original text
 
@@ -2144,11 +2960,179 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
 
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 
 > 原文出處：[金正恩将对中国进行国事访问，专家：习近平或在G20峰会上向特朗普传话](https://www.voachinese.com/a/kim-jong-un-to-make-first-state-visit-to-china-ahead-of-miami-g20-20261130/8229593.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 菲律宾前总统杜特尔特在国际刑事法院的庭审中拒绝认罪
+
+*2026-11-30 19:04*
+
+Powered by Translate
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+
+下一页
+
+关闭 上一页 下一页
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/former-philippines-president-duterte-pleads-not-guilty-as-trial-begins-at-international-criminal-court-20261130/8229562.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+
+菲律宾前总统杜特尔特在国际刑事法院的庭审中拒绝认罪
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+VOA快讯
+
+中国时间 10:46 2026年12月14日 星期一
+
+* 美国之音
+
+2026年12月1日 03:04
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fb0439099-1a2b-4f77-98ce-439530a5663b_w1023_r1_s.jpg&q=75" alt="Image 9: 菲律宾前总统罗德里戈·杜特尔特在荷兰海牙的国际刑事法院出庭，就其涉嫌犯有反人类罪接受审判。（2026年11月30日）"></div><p align="center"><em>Image 9: 菲律宾前总统罗德里戈·杜特尔特在荷兰海牙的国际刑事法院出庭，就其涉嫌犯有反人类罪接受审判。（2026年11月30日）</em></p>
+
+菲律宾前总统罗德里戈·杜特尔特在荷兰海牙的国际刑事法院出庭，就其涉嫌犯有反人类罪接受审判。（2026年11月30日）
+
+菲律宾前总统罗德里戈·杜特尔特(Rodrigo Duterte)星期一(11月30日)在海牙国际刑事法院受审，并对三项反人类罪指控表示无罪。
+
+检察官说，杜特尔特组建并领导了由警员及其他人组成的队伍，“肩负着杀害罪犯的使命”，尤其针对那些被指涉嫌毒品犯罪的人员。
+
+检察官说，杜特尔特2011年至2019年间从事了这些活动，包括他担任达沃(Davao)市市长以及担任菲律宾总统时期。
+
+杜特尔特的法律团队说，他对警方及武装团体的行为不承担责任，且相关指控不足以构成“反人类罪”。
+
+国际刑事法院检察官朱利安·尼科尔斯(Julian Nicholls)星期一向法庭表示，杜特尔特所为并非是开展“禁毒战争”，而是“蓄意的大规模杀戮，即由行刑队和警察对平民进行的屠杀”。
+
+菲律宾执法部门报告，在杜特尔特任内发生了6000多起杀戮事件，人权组织则表示，这一数字可能高达三万。
+
+国际刑事法院说，已有500多名受害者获准参与诉讼程序，整个审判过程可能需要几年时间才能完成。
+
+在检察官针对此案展开初步调查后，菲律宾于2019年退出了国际刑事法院。杜特尔特在宣布这一决定时说，这个法院违背了正当程序和无罪推定原则。
+
+打印
+
+This item is part of
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+> 原文出處：[菲律宾前总统杜特尔特在国际刑事法院的庭审中拒绝认罪](https://www.voachinese.com/a/former-philippines-president-duterte-pleads-not-guilty-as-trial-begins-at-international-criminal-court-20261130/8229562.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 指示专机提前抵达深圳，以便“偶遇”特朗普总统? 高市早苗亲自反驳：不实报道
+
+*2026-11-27 23:19｜斯洋*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261207132816im_%2Fhttps%3A%2Fgdb.voanews.com%2Fc899662b-131d-4bae-90b4-258412af2929_w250_r1_s.jpg&q=75" alt="2026年11月19日，日本首相高市早苗在中国深圳举行的亚太经合组织峰会期间举行的一个记者会上发言。"></div><p align="center"><em>2026年11月19日，日本首相高市早苗在中国深圳举行的亚太经合组织峰会期间举行的一个记者会上发言。</em></p>
+
+日本首相高市早苗(Sanae Takaichi）星期五(11月27日)驳斥了有关她在中国深圳亚太经合组织(APEC)峰会期间，指示自己的专机提前抵达一小时，以便创造与其他国家领导人相遇机会的报道。她反驳说，这是“不实报道”。她还表示，她澄清这件事是因为它还事关日本自卫队的声誉。
+
+此前，有媒体报道说，高市早苗自己下令让专机提前抵达，以便可以在机场创造与美国总统唐纳德·特朗普(Donald Trump) “偶遇”的机会，所以造成中国深圳机场的停机坪事件--高市早苗专机抵达时，舱门与接机客梯车(舷梯)之间出现约40厘米高度落差的争议事件。
+
+高市早苗驳斥有关自己下令提前抵达深圳的报道
+
+高市早苗11月27日在X上转贴了日本外务部外务报道官北村俊博(Kitamura Toshihiro)对她指示专机提前抵达深圳相关报道的驳斥，并写道：“近日有不实报道称，我曾下令政府专机提前抵达深圳机场，以便我出席近期举行的亚太经合组织峰会。外务省的外务报道官已发表声明予以驳斥。鉴于此事也关系到为确保政府专机准时起降而辛勤工作的自卫队的荣誉，我在此转发该声明。”
+
+北村俊博此前一天在X上发帖说，高市首相的专机是按时抵达的。他在贴文中写道：“一些媒体报道称，为配合高市首相出席亚太经合组织峰会，政府方面下达指示并安排专机提前抵达深圳，以便她能在机场与其他国家领导人会面。然而，这些报道完全没有根据。比如，政府专机并非按照高市首相的指示提前一小时抵达深圳，而是按时抵达的。”
+
+1月18日，发生在深圳机场停机坪上的一幕视频在网上迅速传播。视频显示，高市早苗乘坐政府专机抵达深圳机场，出席亚太经合组织）领导人会议时，飞机舱门与舷梯之间突然出现一个高达40多厘米的落差。高市早苗下机时，不得不侧身扶住舱门，才能跨过这一落差，整个过程显得有些狼狈。
+
+在这段视频流出后，包括美国的《纽约时报》的媒体，尤其是日本媒体都在问“高市早苗在中国是否被冷遇了？“
+
+日本评论员还提到，高市早苗抵达时，机场没有像其他领导人那样，有民众为她欢呼，而且迎接她的一名低级别的官员--已退休的中国前驻希腊大使、前外交部发言人章启月 。 相比之下，习近平亲自前往机场迎接了美国总统唐纳德·特朗普(Donald Trump)，中共中央政治局常委蔡奇为俄罗斯总统弗拉基米尔·普京(Vladimir Putin)接机。
+
+由于高市女士此前曾表示，她患有类风湿性关节炎，并且腿部装有人工关节。日本评论员称，此次事件存在安全隐患。
+
+“如果首相穿着裙子和高跟鞋下船，不慎滑倒受伤怎么办？”执政的自民党议员中山泰秀(Yasuhide Nakayama)11月18日当天在社交媒体X上写道。他说：“我们应该要求中方就舷梯的安装和安全检查做出合理解释。”
+
+自民党官员萩生田幸一(Koichi Hagiuda)11月25日在一个新闻发布会上表示：“我认为东道国中国并非有意不敬。这很可能是一起意料之外的突发事件。”
+
+但11月26日，日本维新会参议员石平在参议院外交防卫委员会质询时，就深圳宝安机场的停机坪事件向中国政府表示“强烈抗议”。
+
+《 女性自身》报道：首相自己下令提前抵达，中国媒体转载
+
+11月26日，日本女性周刊杂志《女性自身》发出一篇报道说，政府专机提前一个小时抵达，是高市首相自己指示的。报道说，这并非中方的“冷遇”，而是“高市首相咎由自取”。报道还援引日本外务省工作人员的话说，高市早苗这么做的原因是，“她似乎希望比特朗普总统更早抵达深圳，甚至可能在机场与他交谈”。
+
+报道甚至为中国派出章启月接待高市早苗辩护。文章说，“她是前驻日大使章曙的女儿，才貌双全，以其机智幽默的谈吐而闻名。在她担任外交部发言人期间，甚至被美国国务院誉为‘永恒的亚洲美人’。在中国，她被公认为职业女性的榜样。”
+
+文章还说，章启月女士似乎急于迎接高市早苗首相，因为她比预期提前到达，甚至来不及换衣服或化妆。
+
+《女性自身》的这篇文章一出来随即被中国的媒体转载，中国凤凰网和《澎湃》新闻都有转载，中心意思就是，日本媒体说，“高市早苗抵达深圳时所谓的‘冷遇’完全是‘自找的’。她指使政府专机提前1小时抵达，想抢在特朗普之前，在机场和他说上几句话。”
+
+高市早苗2025年11月在国会答询时表示，如果台海发生涉及武力冲突的紧急事态，可能构成日本法律所称的“存立危机事态”，为日本行使集体自卫权提供依据。这番言论引发中国强烈不满，也使日中关系持续紧张。中国不断加大对日本的施压力度，措施包括限制军民两用物项对日出口、鼓励中国公民不要赴日旅游，并对稀土等战略物资实施出口管制作为反制措施。
+
+深圳机场停机坪事件第二天，11月19日，中国外交部发言人郭嘉昆在主持例行记者会时被问到对访华领导人的机场迎接方式。他表示，中国“根据国际惯例，对所有参会放作出适当的礼宾安排”。
+
+標籤：印太、每日要闻
+
+> 原文出處：[指示专机提前抵达深圳，以便“偶遇”特朗普总统? 高市早苗亲自反驳：不实报道](https://www.voachinese.com/a/takaichi-rejects-claim-her-plane-arrived-early-in-shenzhen-20261127/8228769.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -2158,13 +3142,13 @@ Your feedback will be used to help improve Google Translate
 
 Powered by Translate
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=800&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
 下一页
 
 关闭 上一页 下一页
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
 
 <div align="center"><img src="https://www.voachinese.com/a/philippines-no-need-for-beijing-s-permission-to-pursue-defense-ties-20261127/8228643.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
@@ -2184,15 +3168,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
 
 菲律宾：中国“无权也无道德基础”指使菲律宾如何选择防务伙伴
 
@@ -2208,7 +3192,7 @@ VOA快讯
 
 2026年11月28日 00:19
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0aff-0242-ab86-08dc91f24d87_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 菲律宾武装部队2024年6月17日发布的视频截图照片显示，中国海岸警卫队成员在南中国海第二托马斯沙洲（中国称为仁爱礁）附近冲撞菲律宾海岸警卫队船只并发生暴力冲突。"></div><p align="center"><em>Image 9: 菲律宾武装部队2024年6月17日发布的视频截图照片显示，中国海岸警卫队成员在南中国海第二托马斯沙洲（中国称为仁爱礁）附近冲撞菲律宾海岸警卫队船只并发生暴力冲突。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-ab86-08dc91f24d87_w1023_r1_s.jpg&q=75" alt="Image 9: 菲律宾武装部队2024年6月17日发布的视频截图照片显示，中国海岸警卫队成员在南中国海第二托马斯沙洲（中国称为仁爱礁）附近冲撞菲律宾海岸警卫队船只并发生暴力冲突。"></div><p align="center"><em>Image 9: 菲律宾武装部队2024年6月17日发布的视频截图照片显示，中国海岸警卫队成员在南中国海第二托马斯沙洲（中国称为仁爱礁）附近冲撞菲律宾海岸警卫队船只并发生暴力冲突。</em></p>
 
 菲律宾武装部队2024年6月17日发布的视频截图照片显示，中国海岸警卫队成员在南中国海第二托马斯沙洲（中国称为仁爱礁）附近冲撞菲律宾海岸警卫队船只并发生暴力冲突。
 
@@ -2266,7 +3250,7 @@ MD
 
 LG
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 Original text
 
@@ -2274,21 +3258,99 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 > 原文出處：[菲律宾：中国“无权也无道德基础”指使菲律宾如何选择防务伙伴](https://www.voachinese.com/a/philippines-no-need-for-beijing-s-permission-to-pursue-defense-ties-20261127/8228643.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
+### 美台海关执法人员举行研讨会，合作打击跨国犯罪
+
+*2026-11-23 16:17｜美国之音*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261205171717im_%2Fhttps%3A%2Fgdb.voanews.com%2F236d7d86-351c-4ab5-e4be-08df3f2283ee_cx0_cy8_cw0_w250_r1_s.jpeg&q=75" alt="美国国土安全调查局在X平台公布的照片显示，该机构与台湾关务署2026年11月19日至20日共同主办第20届美台反走私情资交流研讨会。"></div><p align="center"><em>美国国土安全调查局在X平台公布的照片显示，该机构与台湾关务署2026年11月19日至20日共同主办第20届美台反走私情资交流研讨会。</em></p>
+
+美国国土安全调查局(HSI)证实与台湾关务署共同主办了一次反走私研讨会。国土安全调查局表示，美台正在共同努力打击跨国犯罪并加强地区安全。
+
+隶属美国国土安全部移民与海关执法局(ICE)的国土安全调查局星期日(11月22日)在X平台发贴证实，该机构与台湾财政部关务署共同主办了研讨会，交换打击走私的信息，这“标志着这一重要伙伴关系建立20年”。
+
+帖文说，在为期两天的研讨会期间，“来自美国、英国、日本、新西兰、澳大利亚的执法专家和其他国际伙伴聚集在一起，分享走私新趋势和跨境执法合作的见解。”
+
+台湾关务署之前发布的声明说，该署与美国国土安全调查局于11月19日和20日共同举办了“第20届台美反走私情资交流研讨会”。除了各国执法专家与国际组织代表“来台授课”外，台湾海关资深官员也分享了台湾缉毒犬队“强化边境查获能力之卓越成果，达成双向务实深层对话”。
+
+美国国土安全调查局的帖文说：“美国和台湾正在共同努力打击跨国犯罪并加强地区安全！”
+
+该研讨会始于2004年。国土安全调查局说，这一伙伴关系已经培训了1000多名执法人员。
+
+国土安全调查局在帖文中说：“20年来，美国与台湾共同努力，保护我们的社区并加强地区安全。我们期待在今后的岁月里继续加强这一牢固的伙伴关系！”
+
+標籤：印太、法律、台湾、每日要闻
+
+> 原文出處：[美台海关执法人员举行研讨会，合作打击跨国犯罪](https://www.voachinese.com/a/us-and-taiwan-customs-enforcement-officers-hold-seminar-to-combat-smuggling-20261123/8226948.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 国际法院裁决缅甸针对罗兴亚人犯下种族灭绝罪
 
-*2026-11-19 23:44｜美国之音*
+*2026-11-19 23:44*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261120015038im_/https:/gdb.voanews.com/8b5b7a8f-8e6f-4ea4-9075-6d585db14d14_cx0_cy4_cw0_w250_r1_s.jpg?w=800&quality=1" alt="在荷兰海牙，在国际法院认定缅甸对罗兴亚人实施了种族灭绝后，冈比亚方面的律师阿尔萨兰·苏莱曼(Arsalan Suleman)与冈比亚司法部长兼总检察长道达·贾洛(Dawda Jallow)一同向媒体发表讲话。此前，冈比亚向国际法院提起诉讼，指控缅甸对罗兴亚穆斯林少数群体实施了种族灭绝。(2026年11月19日)"></div><p align="center"><em>在荷兰海牙，在国际法院认定缅甸对罗兴亚人实施了种族灭绝后，冈比亚方面的律师阿尔萨兰·苏莱曼(Arsalan Suleman)与冈比亚司法部长兼总检察长道达·贾洛(Dawda Jallow)一同向媒体发表讲话。此前，冈比亚向国际法院提起诉讼，指控缅甸对罗兴亚穆斯林少数群体实施了种族灭绝。(2026年11月19日)</em></p>
+下一页
+
+关闭 上一页 下一页
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 2: 请稍等"></div><p align="center"><em>Image 2: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/top-un-court-rules-myanmar-committed-genocide-against-rohingya-20261119/8225789.html" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+VOA快讯
+
+中国时间 10:46 2026年12月14日 星期一
+
+* 美国之音
+
+2026年11月20日 07:44
+
+国际法院裁决缅甸针对罗兴亚人犯下种族灭绝罪
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8b5b7a8f-8e6f-4ea4-9075-6d585db14d14_cx0_cy4_cw0_w250_r1_s.jpg&q=75" alt="Image 8: 在荷兰海牙，在国际法院认定缅甸对罗兴亚人实施了种族灭绝后，冈比亚方面的律师阿尔萨兰·苏莱曼(Arsalan Suleman)与冈比亚司法部长兼总检察长道达·贾洛(Dawda Jallow)一同向媒体发表讲话。此前，冈比亚向国际法院提起诉讼，指控缅甸对罗兴亚穆斯林少数群体实施了种族灭绝。(2026年11月19日)"></div><p align="center"><em>Image 8: 在荷兰海牙，在国际法院认定缅甸对罗兴亚人实施了种族灭绝后，冈比亚方面的律师阿尔萨兰·苏莱曼(Arsalan Suleman)与冈比亚司法部长兼总检察长道达·贾洛(Dawda Jallow)一同向媒体发表讲话。此前，冈比亚向国际法院提起诉讼，指控缅甸对罗兴亚穆斯林少数群体实施了种族灭绝。(2026年11月19日)</em></p>
+
+在荷兰海牙，在国际法院认定缅甸对罗兴亚人实施了种族灭绝后，冈比亚方面的律师阿尔萨兰·苏莱曼(Arsalan Suleman)与冈比亚司法部长兼总检察长道达·贾洛(Dawda Jallow)一同向媒体发表讲话。此前，冈比亚向国际法院提起诉讼，指控缅甸对罗兴亚穆斯林少数群体实施了种族灭绝。(2026年11月19日)
 
 联合国的最高法庭—位于海牙的国际法院(ICJ)星期四(11月19日)裁决，缅甸在2017年的残暴军事镇压期间针对罗兴亚穆斯林少数民族实施了种族灭绝。
+
+国际法院以9比6得出了结论。
 
 国际法院院长岩泽雄司(Yuji Iwasawa)在宣布判决时说，这家联合国司法机构判定，缅甸“在若开邦北部对罗兴亚群体实施了种族灭绝，违反了其在《防止及惩治灭绝种族罪公约》规定下的义务。”
 
@@ -2322,7 +3384,33 @@ Your feedback will be used to help improve Google Translate
 
 国际法院的裁决具有法律约束力，但是该法院执行裁决的能力有限。
 
-標籤：印太、人权、法律、缅甸动向、联合国事务、每日要闻
+打印
+
+This item is part of
+
+* #### 东盟领导人峰会开幕，但未能与中国就“南海行为准则”达成协议 * #### 缅甸军政府寻求美国加大对其稀土矿业的投资 * #### 军政府领导人遭通缉 缅甸批评阿根廷法院 * #### 阿根廷法院向缅甸军方领导人发出国际逮捕令
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
 
 > 原文出處：[国际法院裁决缅甸针对罗兴亚人犯下种族灭绝罪](https://www.voachinese.com/a/top-un-court-rules-myanmar-committed-genocide-against-rohingya-20261119/8225789.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -2334,13 +3422,13 @@ Your feedback will be used to help improve Google Translate
 
 Powered by Translate
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=800&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
 下一页
 
 关闭 上一页 下一页
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
 
 <div align="center"><img src="https://www.voachinese.com/a/u-s-house-passes-bill-aimed-at-dismantling-scam-syndicates-linked-to-china-20261119/8225715.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
@@ -2360,15 +3448,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
 
 美众议院通过旨在瓦解与中国有关联的诈骗集团的法案
 
@@ -2384,7 +3472,7 @@ VOA快讯
 
 2026年11月20日 05:21
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/02aacdff-7730-4c9f-8244-7995645373e9_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 资料照片：美国国会大厦"></div><p align="center"><em>Image 9: 资料照片：美国国会大厦</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F02aacdff-7730-4c9f-8244-7995645373e9_w1023_r1_s.jpg&q=75" alt="Image 9: 资料照片：美国国会大厦"></div><p align="center"><em>Image 9: 资料照片：美国国会大厦</em></p>
 
 资料照片：美国国会大厦
 
@@ -2444,7 +3532,7 @@ MD
 
 LG
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 Original text
 
@@ -2452,9 +3540,9 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 > 原文出處：[美众议院通过旨在瓦解与中国有关联的诈骗集团的法案](https://www.voachinese.com/a/u-s-house-passes-bill-aimed-at-dismantling-scam-syndicates-linked-to-china-20261119/8225715.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -2464,15 +3552,67 @@ Your feedback will be used to help improve Google Translate
 
 *2026-11-19 19:54*
 
-华盛顿 —
+Powered by Translate
 
-唐纳德·特朗普(Donald Trump)星期四(11月19日)在与中国和俄罗斯领导人举行史无前例的三方会谈后和日本首相高市早苗举行了电话会谈，双方讨论了诸多国际问题。另外，高市早苗同一天重申，日本政府对台湾问题的基本立场没有任何改变。日本分析人士指出，高市在台湾问题上的表态，目的应该是让中日冲突不要再升温，而美日领导人会后通话可以起到稳定日本国内政治和消除同盟国疑虑的作用。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+
+下一页
+
+关闭 上一页 下一页
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/us-japan-leaders-hold-call-that-could-stabilize-japanese-politics-and-ease-allies-concerns-20261119/8225687.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+
+美中俄三方会谈后，美日领导人通话 分析：消除盟友疑虑
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+VOA快讯
+
+中国时间 10:18 2026年12月14日 星期一
+
+* 吴心欣
+
+2026年11月20日 03:54
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd6227a5b-9f71-47f8-e467-08df3f2283ee_cx0_cy8_cw0_w1023_r1_s.jpg&q=75" alt="Image 9: 日本首相高市早苗在中国深圳举行的亚太经合组织(APEC)领导人会议期间，在新闻发布会上发言。(2026年11月19日)"></div><p align="center"><em>Image 9: 日本首相高市早苗在中国深圳举行的亚太经合组织(APEC)领导人会议期间，在新闻发布会上发言。(2026年11月19日)</em></p>
+
+日本首相高市早苗在中国深圳举行的亚太经合组织(APEC)领导人会议期间，在新闻发布会上发言。(2026年11月19日)
+
+华盛顿 — 唐纳德·特朗普(Donald Trump)星期四(11月19日)在与中国和俄罗斯领导人举行史无前例的三方会谈后和日本首相高市早苗举行了电话会谈，双方讨论了诸多国际问题。另外，高市早苗同一天重申，日本政府对台湾问题的基本立场没有任何改变。日本分析人士指出，高市在台湾问题上的表态，目的应该是让中日冲突不要再升温，而美日领导人会后通话可以起到稳定日本国内政治和消除同盟国疑虑的作用。
 
 日本首相高市早苗(Sanae Takaichi)星期四在结束APEC峰会后回到日本，她当晚与美国总统特朗普举行了电话会谈。根据高市早苗发在社媒平台X上的帖子，特朗普向她介绍了美中俄首脑会谈与美中首脑会谈的情况。高市写道： “我们就国际社会面临的诸多议题，包括印太地区局势及乌克兰局势等，坦诚交换了意见。”
 
 高市指出，日本“一直与美国保持着密切沟通，致力于加强日美同盟，并就包括印太局势在内的各类议题进行磋商。”
-
-> フィリピン・マニラ及び中国・深圳（シンセン）での一連の日程を終えて、帰国しました。 本日午前は、APEC首脳会議に出席しました。 世界経済の不確実性が高まる中、地域の成長と繁栄に向け、以下の点を強調しました。 ・「ルールに基づく自由で公正な国際経済秩序」の強化 ・エネルギーを始めとするサプライチェーン強靱化の必要性 ・WTO改革への積極的な関与 今回採択された「深圳首脳宣言」には、質の高いインフラや、越境データの信頼強化といった、我が国が重視する要素も多く盛り込まれました。 日本の考えが、参加エコノミーに広く共有され、支持された証と受け止めています。 今回の外遊を通じて深めることのできた各国との協力を基に、国際社会の課題への対処に一層注力してまいります。 そして、帰国直後の先ほど、午後10時半から、エアフォース・ワンで帰国中のトランプ大統領と電話会談を行いました。 トランプ大統領からは、今般の米中首脳会談や米中露首脳会談について詳細に説明があり、インド太平洋情勢やウクライナ情勢を含む国際社会の諸課題について率直に意見交換を行いました。 これまで米国との間では、日米同盟の強化やインド太平洋情勢を含む諸課題について緊密に意思疎通を行ってきています。 私自身も、今週マニラにおいてトランプ大統領に対して、クアッド首脳会合の場においても、別途、二人の間で懇談した機会においても、我が国の考え方を改めてお伝えしました。 今や最も信頼し合える同盟国である日米の関係を、更なる高みに引き上げてまいります。 また、今般、民主主義国家であるクアッドの首脳が揺るぎない結束を示したように、同盟国・同志国とも緊密に連携し、自由で開かれた国際秩序の維持・強化に向けて取り組んでいきます。 > > — 高市早苗 (@takaichi_sanae) November 19, 2026
 
 日本秋田国际教养大学(Akita International University)全球研究项目副教授陈宥桦告诉美国之音(VOA)，美日关系在高市时期比以往时期都不密切，日本政府正用各种制度性的方式来维系美日关系，“会后通话”就是这种方式之一。
 
@@ -2510,6 +3650,44 @@ Your feedback will be used to help improve Google Translate
 
 日本政府可能在2026年底前通过内阁会议修改《国家安全保障战略》《国家防卫战略》和《防卫力量整备计划》这三份安保文件。观察人士普遍认为，日中关系恐将面临更为紧张的局面。
 
+打印
+
+This item is part of
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
+
 > 原文出處：[美中俄三方会谈后，美日领导人通话 分析：消除盟友疑虑](https://www.voachinese.com/a/us-japan-leaders-hold-call-that-could-stabilize-japanese-politics-and-ease-allies-concerns-20261119/8225687.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
 
@@ -2518,7 +3696,7 @@ Your feedback will be used to help improve Google Translate
 
 *2026-11-19 17:59｜杨安*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261121195319im_/https:/gdb.voanews.com/46697933-6c08-4852-860b-d369970b4761_w250_r1_s.jpg?w=800&quality=75" alt="2026年11月19日，中国国家主席习近平(中)、美国总统特朗普(右)和俄罗斯总统普京(左)抵达位于深圳的麒麟山庄，参加亚太经济合作组织峰会期间的三方会晤。"></div><p align="center"><em>2026年11月19日，中国国家主席习近平(中)、美国总统特朗普(右)和俄罗斯总统普京(左)抵达位于深圳的麒麟山庄，参加亚太经济合作组织峰会期间的三方会晤。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261121195319im_%2Fhttps%3A%2Fgdb.voanews.com%2F46697933-6c08-4852-860b-d369970b4761_w250_r1_s.jpg&q=75" alt="2026年11月19日，中国国家主席习近平(中)、美国总统特朗普(右)和俄罗斯总统普京(左)抵达位于深圳的麒麟山庄，参加亚太经济合作组织峰会期间的三方会晤。"></div><p align="center"><em>2026年11月19日，中国国家主席习近平(中)、美国总统特朗普(右)和俄罗斯总统普京(左)抵达位于深圳的麒麟山庄，参加亚太经济合作组织峰会期间的三方会晤。</em></p>
 
 11月19日(星期四)，美中俄三国元首在历史性会谈后发表《和平宣言》，重申“核战争打不赢，也打不得”。分析人士说，《和平宣言》最重要的部分就是三国就核战争达成共识，虽然有关核战争的声明含糊简短，也没有明确的交付成果，但因为三国“基本上同意不让其他国家拥有核武器，避免拥有核武器，并避免彼此之间发生核战争，”所以，结果已经好于预期。
 
@@ -2602,7 +3780,7 @@ Your feedback will be used to help improve Google Translate
 
 美国总统唐纳德·特朗普(Donald Trump)星期三(11月18日)抵达中国深圳，中国国家主席习近平前往机场迎接。特朗普总统将在深圳出席亚太经合组织(APEC)领导人会议，并与习近平和俄罗斯总统弗拉基米尔·普京(Vladimir Putin)举行历史性的三方峰会，这标志着特朗普总统此次亚洲外交之行的高潮。
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/69e5ed49-4a4b-4e49-0b9a-08df3efe32e2_w250_r0_s.jpg?w=800&ssl=1&quality=75" alt="Image 1: 美国总统唐纳德·特朗普抵达中国深圳宝安国际机场，中国国家主席习近平前往机场迎接。(2026年11月18日)"></div><p align="center"><em>Image 1: 美国总统唐纳德·特朗普抵达中国深圳宝安国际机场，中国国家主席习近平前往机场迎接。(2026年11月18日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F69e5ed49-4a4b-4e49-0b9a-08df3efe32e2_w250_r0_s.jpg&q=75" alt="Image 1: 美国总统唐纳德·特朗普抵达中国深圳宝安国际机场，中国国家主席习近平前往机场迎接。(2026年11月18日)"></div><p align="center"><em>Image 1: 美国总统唐纳德·特朗普抵达中国深圳宝安国际机场，中国国家主席习近平前往机场迎接。(2026年11月18日)</em></p>
 
 美国总统唐纳德·特朗普抵达中国深圳宝安国际机场，中国国家主席习近平前往机场迎接。(2026年11月18日)
 
@@ -2856,13 +4034,13 @@ SI安全合作仍存有限空间
 
 Powered by Translate
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=800&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
 下一页
 
 关闭 上一页 下一页
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
 
 <div align="center"><img src="https://www.voachinese.com/a/quad-summit-concludes-deepen-commitment-to-a-free-and-open-indo-pacific-20261117/8224688.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
@@ -2882,15 +4060,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
 
 “四方安全对话”峰会结束，美日印澳深化“自由开放的印太”愿景
 
@@ -2906,7 +4084,7 @@ VOA快讯
 
 2026年11月18日 03:18
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/5ed08984-f2b8-4786-96fe-08df3efe2be5_cx0_cy5_cw0_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 美国总统唐纳德·特朗普、印度总理纳伦德拉·莫迪、日本首相高市早苗和澳大利亚总理安东尼·阿尔巴尼斯在菲律宾马尼拉出席“四方安全对话”(Quad)会议期间合影留念。(2026年11月17日)"></div><p align="center"><em>Image 9: 美国总统唐纳德·特朗普、印度总理纳伦德拉·莫迪、日本首相高市早苗和澳大利亚总理安东尼·阿尔巴尼斯在菲律宾马尼拉出席“四方安全对话”(Quad)会议期间合影留念。(2026年11月17日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F5ed08984-f2b8-4786-96fe-08df3efe2be5_cx0_cy5_cw0_w1023_r1_s.jpg&q=75" alt="Image 9: 美国总统唐纳德·特朗普、印度总理纳伦德拉·莫迪、日本首相高市早苗和澳大利亚总理安东尼·阿尔巴尼斯在菲律宾马尼拉出席“四方安全对话”(Quad)会议期间合影留念。(2026年11月17日)"></div><p align="center"><em>Image 9: 美国总统唐纳德·特朗普、印度总理纳伦德拉·莫迪、日本首相高市早苗和澳大利亚总理安东尼·阿尔巴尼斯在菲律宾马尼拉出席“四方安全对话”(Quad)会议期间合影留念。(2026年11月17日)</em></p>
 
 美国总统唐纳德·特朗普、印度总理纳伦德拉·莫迪、日本首相高市早苗和澳大利亚总理安东尼·阿尔巴尼斯在菲律宾马尼拉出席“四方安全对话”(Quad)会议期间合影留念。(2026年11月17日)
 
@@ -2984,9 +4162,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
 Original text
 
@@ -2994,7 +4172,7 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 > 原文出處：[“四方安全对话”峰会结束，美日印澳深化“自由开放的印太”愿景](https://www.voachinese.com/a/quad-summit-concludes-deepen-commitment-to-a-free-and-open-indo-pacific-20261117/8224688.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -3006,13 +4184,13 @@ Your feedback will be used to help improve Google Translate
 
 Powered by Translate
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=800&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
 下一页
 
 关闭 上一页 下一页
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
 
 <div align="center"><img src="https://www.voachinese.com/a/world-leaders-warn-human-rights-are-under-pressure-on-human-rights-day-20261210/8233434.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
@@ -3032,15 +4210,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
 
 联合国人权事务高级专员“人权日”警告：我们的权利正面临前所未有的挑战
 
@@ -3056,7 +4234,7 @@ VOA快讯
 
 2026年12月11日 02:23
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/5c88f74b-2941-4478-0df3-08df3efe32e2_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 菲律宾民众在菲律宾首都马尼拉举行集会，纪念“国际人权日”。(2026年12月10日)"></div><p align="center"><em>Image 9: 菲律宾民众在菲律宾首都马尼拉举行集会，纪念“国际人权日”。(2026年12月10日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F5c88f74b-2941-4478-0df3-08df3efe32e2_w1023_r1_s.jpg&q=75" alt="Image 9: 菲律宾民众在菲律宾首都马尼拉举行集会，纪念“国际人权日”。(2026年12月10日)"></div><p align="center"><em>Image 9: 菲律宾民众在菲律宾首都马尼拉举行集会，纪念“国际人权日”。(2026年12月10日)</em></p>
 
 菲律宾民众在菲律宾首都马尼拉举行集会，纪念“国际人权日”。(2026年12月10日)
 
@@ -3126,9 +4304,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
 Original text
 
@@ -3136,7 +4314,7 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 > 原文出處：[联合国人权事务高级专员“人权日”警告：我们的权利正面临前所未有的挑战](https://www.voachinese.com/a/world-leaders-warn-human-rights-are-under-pressure-on-human-rights-day-20261210/8233434.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -3150,7 +4328,7 @@ Your feedback will be used to help improve Google Translate
 
 关闭 上一页 下一页
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 2: 请稍等"></div><p align="center"><em>Image 2: 请稍等</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 2: 请稍等"></div><p align="center"><em>Image 2: 请稍等</em></p>
 
 <div align="center"><img src="https://www.voachinese.com/a/press-freedom-worsens-globally-in-2026-despite-fewer-journalist-deaths-20261209/8233082.html" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
 
@@ -3170,15 +4348,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
 2026年回顾：遇害记者人数减少，但全球新闻自由状况恶化，中国关押记者最多
 
@@ -3194,7 +4372,7 @@ VOA快讯
 
 2026年12月10日 07:43
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/f171ae6b-af90-4a3d-a0b6-5e3e71cb8974_cx0_cy5_cw0_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 8: 资料照片：在墨西哥坎佩切，独立报纸《Tribuna》的前新闻编辑室内散落着一些照片。该报已于两年前停刊。（2026年9月17日）"></div><p align="center"><em>Image 8: 资料照片：在墨西哥坎佩切，独立报纸《Tribuna》的前新闻编辑室内散落着一些照片。该报已于两年前停刊。（2026年9月17日）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Ff171ae6b-af90-4a3d-a0b6-5e3e71cb8974_cx0_cy5_cw0_w1023_r1_s.jpg&q=75" alt="Image 8: 资料照片：在墨西哥坎佩切，独立报纸《Tribuna》的前新闻编辑室内散落着一些照片。该报已于两年前停刊。（2026年9月17日）"></div><p align="center"><em>Image 8: 资料照片：在墨西哥坎佩切，独立报纸《Tribuna》的前新闻编辑室内散落着一些照片。该报已于两年前停刊。（2026年9月17日）</em></p>
 
 资料照片：在墨西哥坎佩切，独立报纸《Tribuna》的前新闻编辑室内散落着一些照片。该报已于两年前停刊。（2026年9月17日）
 
@@ -3262,9 +4440,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
 
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 > 原文出處：[2026年回顾：遇害记者人数减少，但全球新闻自由状况恶化，中国关押记者最多](https://www.voachinese.com/a/press-freedom-worsens-globally-in-2026-despite-fewer-journalist-deaths-20261209/8233082.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -3276,7 +4454,7 @@ LG
 
 Powered by Translate
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=800&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
 Link has been copied to clipboard
 
@@ -3284,15 +4462,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 3: site logo"></div><p align="center"><em>Image 3: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 3: site logo"></div><p align="center"><em>Image 3: site logo</em></p>
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 VOA快讯
 
@@ -3304,7 +4482,7 @@ VOA快讯
 
 Video 2
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/5dee22eb-2335-4e0b-c291-08df3efe370f_tv_w1023_r0.jpg?w=800&ssl=1&quality=75" alt="Image 7: 北约外长会晤讨论如何防止俄乌战火蔓延至乌克兰境外"></div><p align="center"><em>Image 7: 北约外长会晤讨论如何防止俄乌战火蔓延至乌克兰境外</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F5dee22eb-2335-4e0b-c291-08df3efe370f_tv_w1023_r0.jpg&q=75" alt="Image 7: 北约外长会晤讨论如何防止俄乌战火蔓延至乌克兰境外"></div><p align="center"><em>Image 7: 北约外长会晤讨论如何防止俄乌战火蔓延至乌克兰境外</em></p>
 
 Video Player is loading.
 
@@ -3358,27 +4536,27 @@ Close Modal Dialog End of dialog window.
 
 * 欧洲 #### 俄罗斯袭击基辅导致5人死亡、购物中心遭袭，德英使馆受损召见俄使节 * 欧洲 #### 特朗普总统：不预期普京会出席在佛罗里达州举行的G20峰会 * 欧洲 #### 俄罗斯主要核武器研究中心爆炸，五人丧生 * 欧洲 #### 英国情报官员：乌克兰战事爆发后已有60万俄军阵亡
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/3a6accc7-a911-4ff3-bd9b-f805ef76a83c_w144_r1.jpg?w=800&ssl=1&quality=75" alt="Image 9: 16x9 Image"></div><p align="center"><em>Image 9: 16x9 Image</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F3a6accc7-a911-4ff3-bd9b-f805ef76a83c_w144_r1.jpg&q=75" alt="Image 9: 16x9 Image"></div><p align="center"><em>Image 9: 16x9 Image</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/045875de-dc0f-4f4d-a8d9-cc4cbc34dfe0_w144_r1.jpg?w=800&ssl=1&quality=75" alt="Image 11: 16x9 Image"></div><p align="center"><em>Image 11: 16x9 Image</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F045875de-dc0f-4f4d-a8d9-cc4cbc34dfe0_w144_r1.jpg&q=75" alt="Image 11: 16x9 Image"></div><p align="center"><em>Image 11: 16x9 Image</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/c3e8fdaf-f825-478d-8e0e-193c0113e96a_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 13: 16x9 Image"></div><p align="center"><em>Image 13: 16x9 Image</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fc3e8fdaf-f825-478d-8e0e-193c0113e96a_w33_r1.jpg&q=75" alt="Image 13: 16x9 Image"></div><p align="center"><em>Image 13: 16x9 Image</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/87c28304-5d6e-4082-ba64-f1e3d3047b69_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 15: 16x9 Image"></div><p align="center"><em>Image 15: 16x9 Image</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F87c28304-5d6e-4082-ba64-f1e3d3047b69_w33_r1.jpg&q=75" alt="Image 15: 16x9 Image"></div><p align="center"><em>Image 15: 16x9 Image</em></p>
 
 * 2026年12月12日#### 埃森科特正式取代内塔尼亚胡出任以色列总理 * 2026年12月11日#### G20承诺兑现率创新低！专家期待特朗普总统在迈阿密“让G20再次伟大” * 2026年12月11日#### 纽约华裔厨师遇害案引发关注 特朗致电习近平协助家属赴美 * 2026年12月11日#### 2026国会人权展会 * 2026年12月9日#### 华裔地铁袭击案17岁少年被控谋杀 特朗普呼吁追究责任 * 2026年12月9日#### 美财长：伊朗经济崩溃进入“加速阶段”
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/2b783468-ed1d-4c28-0e1e-08df3efe32e2_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 17: 埃森科特正式取代内塔尼亚胡出任以色列总理"></div><p align="center"><em>Image 17: 埃森科特正式取代内塔尼亚胡出任以色列总理</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F2b783468-ed1d-4c28-0e1e-08df3efe32e2_tv_b1_w33_r1.jpg&q=75" alt="Image 17: 埃森科特正式取代内塔尼亚胡出任以色列总理"></div><p align="center"><em>Image 17: 埃森科特正式取代内塔尼亚胡出任以色列总理</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/653fd0db-b5f1-43ba-e673-08df3f2283ee_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 19: G20承诺兑现率创新低！专家期待特朗普总统在迈阿密“让G20再次伟大”"></div><p align="center"><em>Image 19: G20承诺兑现率创新低！专家期待特朗普总统在迈阿密“让G20再次伟大”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F653fd0db-b5f1-43ba-e673-08df3f2283ee_tv_b1_w33_r1.jpg&q=75" alt="Image 19: G20承诺兑现率创新低！专家期待特朗普总统在迈阿密“让G20再次伟大”"></div><p align="center"><em>Image 19: G20承诺兑现率创新低！专家期待特朗普总统在迈阿密“让G20再次伟大”</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/edf5ed00-c2f5-446a-0e02-08df3efe32e2_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 21: 纽约华裔厨师遇害案引发关注 特朗致电习近平协助家属赴美"></div><p align="center"><em>Image 21: 纽约华裔厨师遇害案引发关注 特朗致电习近平协助家属赴美</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fedf5ed00-c2f5-446a-0e02-08df3efe32e2_tv_b1_w33_r1.jpg&q=75" alt="Image 21: 纽约华裔厨师遇害案引发关注 特朗致电习近平协助家属赴美"></div><p align="center"><em>Image 21: 纽约华裔厨师遇害案引发关注 特朗致电习近平协助家属赴美</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/e99745d4-44df-4b62-c370-08df3efe370f_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 23: 2026国会人权展会"></div><p align="center"><em>Image 23: 2026国会人权展会</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe99745d4-44df-4b62-c370-08df3efe370f_tv_b1_w33_r1.jpg&q=75" alt="Image 23: 2026国会人权展会"></div><p align="center"><em>Image 23: 2026国会人权展会</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/7b3a4d2e-4196-4d77-c32d-08df3efe370f_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 25: 华裔地铁袭击案17岁少年被控谋杀 特朗普呼吁追究责任"></div><p align="center"><em>Image 25: 华裔地铁袭击案17岁少年被控谋杀 特朗普呼吁追究责任</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F7b3a4d2e-4196-4d77-c32d-08df3efe370f_tv_b1_w33_r1.jpg&q=75" alt="Image 25: 华裔地铁袭击案17岁少年被控谋杀 特朗普呼吁追究责任"></div><p align="center"><em>Image 25: 华裔地铁袭击案17岁少年被控谋杀 特朗普呼吁追究责任</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/66efd27e-98da-4bba-f240-08df3efe22be_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 27: 美财长：伊朗经济崩溃进入“加速阶段”"></div><p align="center"><em>Image 27: 美财长：伊朗经济崩溃进入“加速阶段”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F66efd27e-98da-4bba-f240-08df3efe22be_tv_b1_w33_r1.jpg&q=75" alt="Image 27: 美财长：伊朗经济崩溃进入“加速阶段”"></div><p align="center"><em>Image 27: 美财长：伊朗经济崩溃进入“加速阶段”</em></p>
 
 * 关注我们
 
@@ -3400,9 +4578,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 28"></div><p align="center"><em>Image 28</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 28"></div><p align="center"><em>Image 28</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 29"></div><p align="center"><em>Image 29</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 29"></div><p align="center"><em>Image 29</em></p>
 
 Original text
 
@@ -3410,7 +4588,7 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 30"></div><p align="center"><em>Image 30</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 30"></div><p align="center"><em>Image 30</em></p>
 
 > 原文出處：[北约外长会晤讨论如何防止俄乌战火蔓延至乌克兰境外](https://www.voachinese.com/a/nato-russia-20261202/8230686.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -3424,7 +4602,7 @@ Your feedback will be used to help improve Google Translate
 
 关闭 上一页 下一页
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 2: 请稍等"></div><p align="center"><em>Image 2: 请稍等</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 2: 请稍等"></div><p align="center"><em>Image 2: 请稍等</em></p>
 
 <div align="center"><img src="https://www.voachinese.com/a/cop31-un-climate-summit-ends-without-agreement-20261123/8227105.html" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
 
@@ -3444,15 +4622,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
 COP31联合国气候峰会结束，未能达成协议
 
@@ -3468,7 +4646,7 @@ VOA快讯
 
 2026年11月24日 06:07
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/07b770c2-6895-4e56-e4af-08df3f2283ee_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 8: 在土耳其安塔利亚举行的2026年联合国气候变化框架公约缔约方会议第31届会议(COP31)上，COP31主席穆拉特·库鲁姆(Murat Kurum)在闭幕全体会议上讲话。（2026年11月22日）"></div><p align="center"><em>Image 8: 在土耳其安塔利亚举行的2026年联合国气候变化框架公约缔约方会议第31届会议(COP31)上，COP31主席穆拉特·库鲁姆(Murat Kurum)在闭幕全体会议上讲话。（2026年11月22日）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F07b770c2-6895-4e56-e4af-08df3f2283ee_w1023_r1_s.jpg&q=75" alt="Image 8: 在土耳其安塔利亚举行的2026年联合国气候变化框架公约缔约方会议第31届会议(COP31)上，COP31主席穆拉特·库鲁姆(Murat Kurum)在闭幕全体会议上讲话。（2026年11月22日）"></div><p align="center"><em>Image 8: 在土耳其安塔利亚举行的2026年联合国气候变化框架公约缔约方会议第31届会议(COP31)上，COP31主席穆拉特·库鲁姆(Murat Kurum)在闭幕全体会议上讲话。（2026年11月22日）</em></p>
 
 在土耳其安塔利亚举行的2026年联合国气候变化框架公约缔约方会议第31届会议(COP31)上，COP31主席穆拉特·库鲁姆(Murat Kurum)在闭幕全体会议上讲话。（2026年11月22日）
 
@@ -3530,9 +4708,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
 
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 > 原文出處：[COP31联合国气候峰会结束，未能达成协议](https://www.voachinese.com/a/cop31-un-climate-summit-ends-without-agreement-20261123/8227105.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -3544,13 +4722,13 @@ LG
 
 Powered by Translate
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=800&ssl=1&quality=75" alt="Image 3: Google Translate"></div><p align="center"><em>Image 3: Google Translate</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 3: Google Translate"></div><p align="center"><em>Image 3: Google Translate</em></p>
 
 下一页
 
 关闭 上一页 下一页
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 4: 请稍等"></div><p align="center"><em>Image 4: 请稍等</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 4: 请稍等"></div><p align="center"><em>Image 4: 请稍等</em></p>
 
 <div align="center"><img src="https://www.voachinese.com/a/us-china-russia-trilateral-meeting-starts-trump-let-s-see-if-we-can-get-something-done-20261119/8225466.html" alt="Image 5: 16x9 Image"></div><p align="center"><em>Image 5: 16x9 Image</em></p>
 
@@ -3570,15 +4748,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 9: site logo"></div><p align="center"><em>Image 9: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 9: site logo"></div><p align="center"><em>Image 9: site logo</em></p>
 
 美中俄三方会谈 特朗普总统：我们正在创造历史，许多议题待讨论
 
@@ -3594,7 +4772,7 @@ VOA快讯
 
 2026年11月19日 18:01
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/bf7cf596-8e03-41ea-0bd2-08df3efe32e2_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 10: 美国总统唐纳德·特朗普与中国国家主席习近平和俄罗斯总统弗拉基米尔·普京在深圳展开三方会谈前合影。(2026年11月19日)"></div><p align="center"><em>Image 10: 美国总统唐纳德·特朗普与中国国家主席习近平和俄罗斯总统弗拉基米尔·普京在深圳展开三方会谈前合影。(2026年11月19日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbf7cf596-8e03-41ea-0bd2-08df3efe32e2_w1023_r1_s.jpg&q=75" alt="Image 10: 美国总统唐纳德·特朗普与中国国家主席习近平和俄罗斯总统弗拉基米尔·普京在深圳展开三方会谈前合影。(2026年11月19日)"></div><p align="center"><em>Image 10: 美国总统唐纳德·特朗普与中国国家主席习近平和俄罗斯总统弗拉基米尔·普京在深圳展开三方会谈前合影。(2026年11月19日)</em></p>
 
 美国总统唐纳德·特朗普与中国国家主席习近平和俄罗斯总统弗拉基米尔·普京在深圳展开三方会谈前合影。(2026年11月19日)
 
@@ -3602,7 +4780,7 @@ VOA快讯
 
 中国时间星期四下午4点26分，特朗普总统，中国国家主席习近平与俄罗斯总统弗拉基米尔·普京(Vladimir Putin)在一个蓝色背景前的讲台上拍照，背景以三种语言写着“中俄美元首深圳会晤”，两侧摆放着旗帜。三位领导人在拍照后进入会谈大厅，围坐在一张大圆桌旁，轮流发表开场致辞，正式展开三方会谈。
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/887c3744-a6e4-4b81-c138-08df3efe370f_w650_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 11: 美国总统唐纳德·特朗普(右)、中国国家主席习近平(中)和俄罗斯总统弗拉基米尔·普京在深圳亚太经济合作组织峰会间隙举行三方会谈。(2026年11月19日)"></div><p align="center"><em>Image 11: 美国总统唐纳德·特朗普(右)、中国国家主席习近平(中)和俄罗斯总统弗拉基米尔·普京在深圳亚太经济合作组织峰会间隙举行三方会谈。(2026年11月19日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F887c3744-a6e4-4b81-c138-08df3efe370f_w650_r1_s.jpg&q=75" alt="Image 11: 美国总统唐纳德·特朗普(右)、中国国家主席习近平(中)和俄罗斯总统弗拉基米尔·普京在深圳亚太经济合作组织峰会间隙举行三方会谈。(2026年11月19日)"></div><p align="center"><em>Image 11: 美国总统唐纳德·特朗普(右)、中国国家主席习近平(中)和俄罗斯总统弗拉基米尔·普京在深圳亚太经济合作组织峰会间隙举行三方会谈。(2026年11月19日)</em></p>
 
 美国总统唐纳德·特朗普(右)、中国国家主席习近平(中)和俄罗斯总统弗拉基米尔·普京在深圳亚太经济合作组织峰会间隙举行三方会谈。(2026年11月19日)
 
@@ -3646,7 +4824,7 @@ VOA快讯
 
 美国国会两党的众议员星期三对美国之音(VOA)说，他们希望这次会晤有助于结束乌克兰战争。对于北京能在多大程度上影响普京，议员们看法不一。有议员指出，中国购买俄罗斯能源，为莫斯科继续作战提供了资金；也有议员认为，普京迄今没有表现出让步的意愿，北京对他的影响十分有限。
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/11197bb2-9bf1-43a9-82aa-f51447d13693_cx0_cy4_cw0_w100_r1.jpg?w=800&ssl=1&quality=75" alt="Image 13: 在深圳市举行的亚太经济合作组织(APEC)峰会欢迎晚宴开始前，美国总统唐纳德·特朗普准备与俄罗斯总统弗拉基米尔·普京握手，中国国家主席习近平在一旁注视。(2026年11月18日)"></div><p align="center"><em>Image 13: 在深圳市举行的亚太经济合作组织(APEC)峰会欢迎晚宴开始前，美国总统唐纳德·特朗普准备与俄罗斯总统弗拉基米尔·普京握手，中国国家主席习近平在一旁注视。(2026年11月18日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F11197bb2-9bf1-43a9-82aa-f51447d13693_cx0_cy4_cw0_w100_r1.jpg&q=75" alt="Image 13: 在深圳市举行的亚太经济合作组织(APEC)峰会欢迎晚宴开始前，美国总统唐纳德·特朗普准备与俄罗斯总统弗拉基米尔·普京握手，中国国家主席习近平在一旁注视。(2026年11月18日)"></div><p align="center"><em>Image 13: 在深圳市举行的亚太经济合作组织(APEC)峰会欢迎晚宴开始前，美国总统唐纳德·特朗普准备与俄罗斯总统弗拉基米尔·普京握手，中国国家主席习近平在一旁注视。(2026年11月18日)</em></p>
 
 请同时参阅： 美中俄深圳会晤前夕，美国国会议员对北京能否促普京结束战争看法不一
 
@@ -3680,7 +4858,7 @@ MD
 
 LG
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 
 Original text
 
@@ -3688,9 +4866,9 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 17"></div><p align="center"><em>Image 17</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 17"></div><p align="center"><em>Image 17</em></p>
 
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
 
 > 原文出處：[美中俄三方会谈 特朗普总统：我们正在创造历史，许多议题待讨论](https://www.voachinese.com/a/us-china-russia-trilateral-meeting-starts-trump-let-s-see-if-we-can-get-something-done-20261119/8225466.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -3702,7 +4880,7 @@ Your feedback will be used to help improve Google Translate
 
 联合国秘书长安东尼奥·古特雷斯(Antonio Guterres)表示，支持美国总统唐纳德·特朗普(Donald Trump)的一项目标，即利用本星期与中国和俄罗斯领导人举行的一场罕见的三方峰会，推动这三个世界大国实现无核化。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261211000356im_/https:/gdb.voanews.com/ad8d9261-506b-40d7-c0c1-08df3efe370f_w250_r1_s.png?w=800&quality=75" alt="联合国秘书长安东尼奥·古特雷斯在菲律宾马尼拉出席东盟-联合国峰会，回答美国之音记者的提问。（美国之音记者利平拍摄）"></div><p align="center"><em>联合国秘书长安东尼奥·古特雷斯在菲律宾马尼拉出席东盟-联合国峰会，回答美国之音记者的提问。（美国之音记者利平拍摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261211000356im_%2Fhttps%3A%2Fgdb.voanews.com%2Fad8d9261-506b-40d7-c0c1-08df3efe370f_w250_r1_s.png&q=75" alt="联合国秘书长安东尼奥·古特雷斯在菲律宾马尼拉出席东盟-联合国峰会，回答美国之音记者的提问。（美国之音记者利平拍摄）"></div><p align="center"><em>联合国秘书长安东尼奥·古特雷斯在菲律宾马尼拉出席东盟-联合国峰会，回答美国之音记者的提问。（美国之音记者利平拍摄）</em></p>
 
 联合国秘书长安东尼奥·古特雷斯(Antonio Guterres)表示，他支持美国总统唐纳德·特朗普(Donald Trump)的一项目标，即利用本星期与中国和俄罗斯领导人举行的一场罕见的三方峰会，推动这三个世界大国实现无核化。
 
@@ -3742,13 +4920,13 @@ Your feedback will be used to help improve Google Translate
 
 Powered by Translate
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=800&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
 下一页
 
 关闭 上一页 下一页
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
 
 <div align="center"><img src="https://www.voachinese.com/a/ukraine-russia-and-us-open-first-three-way-talks-since-february-in-abu-dhabi-20261110/8220987.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
@@ -3768,15 +4946,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
 
 美国、乌克兰、俄罗斯在阿布扎比开启今年2月以来的首次三方会谈
 
@@ -3792,7 +4970,7 @@ VOA快讯
 
 2026年11月11日 00:47
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/0cfac005-8c75-4e85-0ab6-08df3efe32e2_cx0_cy10_cw0_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 由美国主导的乌克兰与俄罗斯谈判星期二(2026年11月10日)在阿布扎比展开。"></div><p align="center"><em>Image 9: 由美国主导的乌克兰与俄罗斯谈判星期二(2026年11月10日)在阿布扎比展开。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0cfac005-8c75-4e85-0ab6-08df3efe32e2_cx0_cy10_cw0_w1023_r1_s.jpg&q=75" alt="Image 9: 由美国主导的乌克兰与俄罗斯谈判星期二(2026年11月10日)在阿布扎比展开。"></div><p align="center"><em>Image 9: 由美国主导的乌克兰与俄罗斯谈判星期二(2026年11月10日)在阿布扎比展开。</em></p>
 
 由美国主导的乌克兰与俄罗斯谈判星期二(2026年11月10日)在阿布扎比展开。
 
@@ -3868,11 +5046,11 @@ MD
 
 LG
 
-<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 Original text
 
@@ -3890,13 +5068,13 @@ Your feedback will be used to help improve Google Translate
 
 Powered by Translate
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=800&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
 下一页
 
 关闭 上一页 下一页
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
 
 <div align="center"><img src="https://www.voachinese.com/a/rubio-to-host-g20-foreign-ministers-meeting-in-atlanta-20261027/8215769.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
@@ -3916,15 +5094,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
 
 G20外长会将在亚特兰大举行，聚焦航行自由、能源和粮食安全以及供应链风险等
 
@@ -3940,7 +5118,7 @@ VOA快讯
 
 2026年10月28日 02:54
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/e80fce12-42aa-4c50-a942-4e021c746a6d_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 资料照片：2026年7月23日，国务卿卢比奥在结束东南亚国家联盟外长会议，离开菲律宾马尼拉时在挥手告别。"></div><p align="center"><em>Image 9: 资料照片：2026年7月23日，国务卿卢比奥在结束东南亚国家联盟外长会议，离开菲律宾马尼拉时在挥手告别。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe80fce12-42aa-4c50-a942-4e021c746a6d_w1023_r1_s.jpg&q=75" alt="Image 9: 资料照片：2026年7月23日，国务卿卢比奥在结束东南亚国家联盟外长会议，离开菲律宾马尼拉时在挥手告别。"></div><p align="center"><em>Image 9: 资料照片：2026年7月23日，国务卿卢比奥在结束东南亚国家联盟外长会议，离开菲律宾马尼拉时在挥手告别。</em></p>
 
 资料照片：2026年7月23日，国务卿卢比奥在结束东南亚国家联盟外长会议，离开菲律宾马尼拉时在挥手告别。
 
@@ -3990,11 +5168,11 @@ MD
 
 LG
 
-<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 Original text
 
@@ -4014,7 +5192,7 @@ Your feedback will be used to help improve Google Translate
 
 关闭 上一页 下一页
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 2: 请稍等"></div><p align="center"><em>Image 2: 请稍等</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 2: 请稍等"></div><p align="center"><em>Image 2: 请稍等</em></p>
 
 <div align="center"><img src="https://www.voachinese.com/a/explainer-china-philippines-tensions-and-the-risks-in-the-south-china-sea-20261016/8212108.html" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
 
@@ -4034,15 +5212,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
 一文看懂：中菲外交辞令升温，南中国海局势面临哪些风险？
 
@@ -4058,7 +5236,7 @@ VOA快讯
 
 2026年10月17日 04:38
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/7c28be14-8fb9-4678-841c-279ba5f44584_cx0_cy10_cw0_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 8: 资料照片：2026年7月21日菲律宾总统小费迪南德·马科斯(右)召见中国驻菲律宾大使井泉(中)就7月20日中国海警与菲律宾海军在有争议的南中国海水域发生冲突，导致两名菲律宾士兵受伤一事进行会谈。"></div><p align="center"><em>Image 8: 资料照片：2026年7月21日菲律宾总统小费迪南德·马科斯(右)召见中国驻菲律宾大使井泉(中)就7月20日中国海警与菲律宾海军在有争议的南中国海水域发生冲突，导致两名菲律宾士兵受伤一事进行会谈。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F7c28be14-8fb9-4678-841c-279ba5f44584_cx0_cy10_cw0_w1023_r1_s.jpg&q=75" alt="Image 8: 资料照片：2026年7月21日菲律宾总统小费迪南德·马科斯(右)召见中国驻菲律宾大使井泉(中)就7月20日中国海警与菲律宾海军在有争议的南中国海水域发生冲突，导致两名菲律宾士兵受伤一事进行会谈。"></div><p align="center"><em>Image 8: 资料照片：2026年7月21日菲律宾总统小费迪南德·马科斯(右)召见中国驻菲律宾大使井泉(中)就7月20日中国海警与菲律宾海军在有争议的南中国海水域发生冲突，导致两名菲律宾士兵受伤一事进行会谈。</em></p>
 
 资料照片：2026年7月21日菲律宾总统小费迪南德·马科斯(右)召见中国驻菲律宾大使井泉(中)就7月20日中国海警与菲律宾海军在有争议的南中国海水域发生冲突，导致两名菲律宾士兵受伤一事进行会谈。
 
@@ -4084,7 +5262,7 @@ VOA快讯
 
 2016年南中国海仲裁案否定了中国基于“历史性权利”提出的相关广泛海洋权利主张，但北京不接受该裁决。
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/57034aee-689c-46ff-8e88-16a06bdd2519_w100_r1.jpg?w=800&ssl=1&quality=75" alt="Image 10: 中国海军军人在永兴岛（西沙群岛的岛屿之一）巡逻（ 2016年1月29日）"></div><p align="center"><em>Image 10: 中国海军军人在永兴岛（西沙群岛的岛屿之一）巡逻（ 2016年1月29日）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F57034aee-689c-46ff-8e88-16a06bdd2519_w100_r1.jpg&q=75" alt="Image 10: 中国海军军人在永兴岛（西沙群岛的岛屿之一）巡逻（ 2016年1月29日）"></div><p align="center"><em>Image 10: 中国海军军人在永兴岛（西沙群岛的岛屿之一）巡逻（ 2016年1月29日）</em></p>
 
 对菲律宾而言，南中国海争端涉及的不只是领土与海域归属，还包括渔民活动、海上执法、资源开发，以及菲律宾能否在相关海域行使其所主张的主权权利和管辖权。
 
@@ -4098,7 +5276,7 @@ VOA快讯
 
 10月8日，菲律宾方面称，中国海警船在仁爱礁(菲律宾称第二托马斯浅滩)附近阻挠菲方撤离一名生病的菲律宾军人，并使用高压水炮，导致撤离行动延误近10小时。病患最终经另一处汇合点撤离。
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/742315e3-c3cc-4f4d-8fd8-7dac32d10fe2_w100_r1.jpg?w=800&ssl=1&quality=75" alt="Image 12: 资料照：菲律宾国旗飘扬在菲律宾的“马德雷山”号军舰上。自1999年以来“马德雷山”号一直搁浅在有争议的第二托马斯浅滩(中国称仁爱礁，菲律宾称阿云津礁)中。(2014年3月29日)"></div><p align="center"><em>Image 12: 资料照：菲律宾国旗飘扬在菲律宾的“马德雷山”号军舰上。自1999年以来“马德雷山”号一直搁浅在有争议的第二托马斯浅滩(中国称仁爱礁，菲律宾称阿云津礁)中。(2014年3月29日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F742315e3-c3cc-4f4d-8fd8-7dac32d10fe2_w100_r1.jpg&q=75" alt="Image 12: 资料照：菲律宾国旗飘扬在菲律宾的“马德雷山”号军舰上。自1999年以来“马德雷山”号一直搁浅在有争议的第二托马斯浅滩(中国称仁爱礁，菲律宾称阿云津礁)中。(2014年3月29日)"></div><p align="center"><em>Image 12: 资料照：菲律宾国旗飘扬在菲律宾的“马德雷山”号军舰上。自1999年以来“马德雷山”号一直搁浅在有争议的第二托马斯浅滩(中国称仁爱礁，菲律宾称阿云津礁)中。(2014年3月29日)</em></p>
 
 请同时参阅： 南中国海争端又起：中菲相互指责南中国海医疗救援事件
 
@@ -4148,9 +5326,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
 > 原文出處：[一文看懂：中菲外交辞令升温，南中国海局势面临哪些风险？](https://www.voachinese.com/a/explainer-china-philippines-tensions-and-the-risks-in-the-south-china-sea-20261016/8212108.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -4162,13 +5340,13 @@ LG
 
 Powered by Translate
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=800&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
 下一页
 
 关闭 上一页 下一页
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
 
 <div align="center"><img src="https://www.voachinese.com/a/russia-reports-strike-on-oil-refinery-after-zelenskyy-says-ukraine-is-done-with-energy-ceasefire-20261015/8211586.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
@@ -4188,15 +5366,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
 
 泽连斯基宣布乌克兰不再遵守能源停火协议后，俄罗斯称炼油厂遇袭
 
@@ -4212,7 +5390,7 @@ VOA快讯
 
 2026年10月16日 01:30
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/2fc9822e-a27f-4c9b-9603-751b0afa0c0c_cx0_cy9_cw0_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 资料照片：2026年10月11日，基辅受到俄罗斯空袭，其间发生一次无人机爆炸。"></div><p align="center"><em>Image 9: 资料照片：2026年10月11日，基辅受到俄罗斯空袭，其间发生一次无人机爆炸。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F2fc9822e-a27f-4c9b-9603-751b0afa0c0c_cx0_cy9_cw0_w1023_r1_s.jpg&q=75" alt="Image 9: 资料照片：2026年10月11日，基辅受到俄罗斯空袭，其间发生一次无人机爆炸。"></div><p align="center"><em>Image 9: 资料照片：2026年10月11日，基辅受到俄罗斯空袭，其间发生一次无人机爆炸。</em></p>
 
 资料照片：2026年10月11日，基辅受到俄罗斯空袭，其间发生一次无人机爆炸。
 
@@ -4264,11 +5442,11 @@ MD
 
 LG
 
-<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 Original text
 
@@ -4286,13 +5464,13 @@ Your feedback will be used to help improve Google Translate
 
 Powered by Translate
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=800&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
 下一页
 
 关闭 上一页 下一页
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
 
 <div align="center"><img src="https://www.voachinese.com/a/second-u-s--japan-free-and-open-indo-pacific-dialogue-on-security-cooperation-20261012/8210469.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
@@ -4312,15 +5490,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
 
 美日第二次自由开放的印太对话，强调安全合作
 
@@ -4336,7 +5514,7 @@ VOA快讯
 
 2026年10月13日 03:54
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/a539cb8d-2568-47db-7950-08df13bedfec_cx0_cy9_cw0_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 美国国务院负责政治事务副国务卿艾莉森·胡克(Allison Hooker)和日本外务省外务审议官鲶博行(Namazu Hiroyuki)在东京会面。(2026年10月12日)"></div><p align="center"><em>Image 9: 美国国务院负责政治事务副国务卿艾莉森·胡克(Allison Hooker)和日本外务省外务审议官鲶博行(Namazu Hiroyuki)在东京会面。(2026年10月12日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa539cb8d-2568-47db-7950-08df13bedfec_cx0_cy9_cw0_w1023_r1_s.jpg&q=75" alt="Image 9: 美国国务院负责政治事务副国务卿艾莉森·胡克(Allison Hooker)和日本外务省外务审议官鲶博行(Namazu Hiroyuki)在东京会面。(2026年10月12日)"></div><p align="center"><em>Image 9: 美国国务院负责政治事务副国务卿艾莉森·胡克(Allison Hooker)和日本外务省外务审议官鲶博行(Namazu Hiroyuki)在东京会面。(2026年10月12日)</em></p>
 
 美国国务院负责政治事务副国务卿艾莉森·胡克(Allison Hooker)和日本外务省外务审议官鲶博行(Namazu Hiroyuki)在东京会面。(2026年10月12日)
 
@@ -4354,7 +5532,7 @@ VOA快讯
 
 高市早苗在出席联合国大会期间，也与唐纳德·特朗普(Donald Trump)总统举行会谈。她感谢特朗普对美日同盟展现出的“极其坚定的承诺”，并表示在“日益严峻的安全环境”下，包括亚洲地区的安全局势，美日高层会晤是一个向世界展示“我们同盟关系非常稳固”的契机。
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/e08f405b-4cfb-44e4-a5f3-4662064f5623_cx7_cy3_cw92_w100_r1.jpg?w=800&ssl=1&quality=75" alt="Image 11: 美国总统唐纳德·特朗普在纽约举行的第81届联合国大会期间与日本首相高市早苗举行了会晤。(2026年9月22日)"></div><p align="center"><em>Image 11: 美国总统唐纳德·特朗普在纽约举行的第81届联合国大会期间与日本首相高市早苗举行了会晤。(2026年9月22日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe08f405b-4cfb-44e4-a5f3-4662064f5623_cx7_cy3_cw92_w100_r1.jpg&q=75" alt="Image 11: 美国总统唐纳德·特朗普在纽约举行的第81届联合国大会期间与日本首相高市早苗举行了会晤。(2026年9月22日)"></div><p align="center"><em>Image 11: 美国总统唐纳德·特朗普在纽约举行的第81届联合国大会期间与日本首相高市早苗举行了会晤。(2026年9月22日)</em></p>
 
 请同时参阅： 特朗普与高市早苗举行双边会谈，彰显美日同盟的牢固关系
 
@@ -4390,11 +5568,11 @@ MD
 
 LG
 
-<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
 Original text
 
@@ -4412,13 +5590,13 @@ Your feedback will be used to help improve Google Translate
 
 Powered by Translate
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=800&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
 下一页
 
 关闭 上一页 下一页
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
 
 <div align="center"><img src="https://www.voachinese.com/a/ai-investment-is-keeping-global-growth-up-but-also-impact-job-market-20261012/8210428.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
@@ -4438,15 +5616,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
 
 国际货币基金组织：AI给全球经济带来增长，也给就业市场带来巨大冲击
 
@@ -4462,7 +5640,7 @@ VOA快讯
 
 2026年10月13日 01:51
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/6c8fc2f4-2b9e-40fc-a75a-e426a36bb790_cx0_cy7_cw0_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 2026年10月12日，在泰国曼谷举行的国际货币基金组织和世界银行2026年年会上，国际货币基金组织总裁格奥尔基耶娃，手持一台平板电脑，上面显示着“IMF关于参与公民社会的指导说明”。"></div><p align="center"><em>Image 9: 2026年10月12日，在泰国曼谷举行的国际货币基金组织和世界银行2026年年会上，国际货币基金组织总裁格奥尔基耶娃，手持一台平板电脑，上面显示着“IMF关于参与公民社会的指导说明”。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F6c8fc2f4-2b9e-40fc-a75a-e426a36bb790_cx0_cy7_cw0_w1023_r1_s.jpg&q=75" alt="Image 9: 2026年10月12日，在泰国曼谷举行的国际货币基金组织和世界银行2026年年会上，国际货币基金组织总裁格奥尔基耶娃，手持一台平板电脑，上面显示着“IMF关于参与公民社会的指导说明”。"></div><p align="center"><em>Image 9: 2026年10月12日，在泰国曼谷举行的国际货币基金组织和世界银行2026年年会上，国际货币基金组织总裁格奥尔基耶娃，手持一台平板电脑，上面显示着“IMF关于参与公民社会的指导说明”。</em></p>
 
 2026年10月12日，在泰国曼谷举行的国际货币基金组织和世界银行2026年年会上，国际货币基金组织总裁格奥尔基耶娃，手持一台平板电脑，上面显示着“IMF关于参与公民社会的指导说明”。
 
@@ -4532,7 +5710,7 @@ MD
 
 LG
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 Original text
 
@@ -4540,9 +5718,9 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 > 原文出處：[国际货币基金组织：AI给全球经济带来增长，也给就业市场带来巨大冲击](https://www.voachinese.com/a/ai-investment-is-keeping-global-growth-up-but-also-impact-job-market-20261012/8210428.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -4556,15 +5734,15 @@ Your feedback will be used to help improve Google Translate
 
 检索
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 1: site logo"></div><p align="center"><em>Image 1: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 1: site logo"></div><p align="center"><em>Image 1: site logo</em></p>
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 2: site logo"></div><p align="center"><em>Image 2: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 2: site logo"></div><p align="center"><em>Image 2: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 3: site logo"></div><p align="center"><em>Image 3: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 3: site logo"></div><p align="center"><em>Image 3: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
 
 VOA快讯
 
@@ -4576,7 +5754,7 @@ VOA快讯
 
 Video 3
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/da5c7728-9f59-4ced-7930-08df13bedfec_tv_w1023_r0.jpg?w=800&ssl=1&quality=75" alt="Image 5: 南非法官纳维·皮莱获2026年诺贝尔和平奖"></div><p align="center"><em>Image 5: 南非法官纳维·皮莱获2026年诺贝尔和平奖</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fda5c7728-9f59-4ced-7930-08df13bedfec_tv_w1023_r0.jpg&q=75" alt="Image 5: 南非法官纳维·皮莱获2026年诺贝尔和平奖"></div><p align="center"><em>Image 5: 南非法官纳维·皮莱获2026年诺贝尔和平奖</em></p>
 
 Video Player is loading.
 
@@ -4606,7 +5784,7 @@ Stream Type直播
 
 * 2026年12月12日
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/2b783468-ed1d-4c28-0e1e-08df3efe32e2_tv_b1_w256_r1.jpg?w=800&ssl=1&quality=75" alt="Image 6: 埃森科特正式取代内塔尼亚胡出任以色列总理"></div><p align="center"><em>Image 6: 埃森科特正式取代内塔尼亚胡出任以色列总理</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F2b783468-ed1d-4c28-0e1e-08df3efe32e2_tv_b1_w256_r1.jpg&q=75" alt="Image 6: 埃森科特正式取代内塔尼亚胡出任以色列总理"></div><p align="center"><em>Image 6: 埃森科特正式取代内塔尼亚胡出任以色列总理</em></p>
 
 > 原文出處：[南非法官纳维·皮莱获2026年诺贝尔和平奖](https://www.voachinese.com/a/nobel-peace-prize-20261009/8209725.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -4618,13 +5796,13 @@ Stream Type直播
 
 Powered by Translate
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=800&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
 下一页
 
 关闭 上一页 下一页
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
 
 <div align="center"><img src="https://www.voachinese.com/a/kagan-soai-win-nobel-chemistry-prize-for-work-on-mirror-image-molecules-20261007/8208765.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
@@ -4644,15 +5822,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
 
 卡岗、硖合宪三以镜像分子研究获诺贝尔化学奖
 
@@ -4668,7 +5846,7 @@ VOA快讯
 
 2026年10月8日 01:43
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/96a8b01c-52bb-4993-8b28-b975d2f7f6fd_cx0_cy10_cw0_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 诺贝尔化学奖委员会主席海纳·林克、瑞典皇家科学院秘书长艾伦·穆恩斯和诺贝尔化学奖委员会成员彼得·索姆法伊在瑞典斯德哥尔摩瑞典皇家科学院举行的2026年诺贝尔化学奖颁奖典礼上宣布今年获奖者——法国的亨利·卡岗和日本的硖合宪三。(2026年10月7日)"></div><p align="center"><em>Image 9: 诺贝尔化学奖委员会主席海纳·林克、瑞典皇家科学院秘书长艾伦·穆恩斯和诺贝尔化学奖委员会成员彼得·索姆法伊在瑞典斯德哥尔摩瑞典皇家科学院举行的2026年诺贝尔化学奖颁奖典礼上宣布今年获奖者——法国的亨利·卡岗和日本的硖合宪三。(2026年10月7日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F96a8b01c-52bb-4993-8b28-b975d2f7f6fd_cx0_cy10_cw0_w1023_r1_s.jpg&q=75" alt="Image 9: 诺贝尔化学奖委员会主席海纳·林克、瑞典皇家科学院秘书长艾伦·穆恩斯和诺贝尔化学奖委员会成员彼得·索姆法伊在瑞典斯德哥尔摩瑞典皇家科学院举行的2026年诺贝尔化学奖颁奖典礼上宣布今年获奖者——法国的亨利·卡岗和日本的硖合宪三。(2026年10月7日)"></div><p align="center"><em>Image 9: 诺贝尔化学奖委员会主席海纳·林克、瑞典皇家科学院秘书长艾伦·穆恩斯和诺贝尔化学奖委员会成员彼得·索姆法伊在瑞典斯德哥尔摩瑞典皇家科学院举行的2026年诺贝尔化学奖颁奖典礼上宣布今年获奖者——法国的亨利·卡岗和日本的硖合宪三。(2026年10月7日)</em></p>
 
 诺贝尔化学奖委员会主席海纳·林克、瑞典皇家科学院秘书长艾伦·穆恩斯和诺贝尔化学奖委员会成员彼得·索姆法伊在瑞典斯德哥尔摩瑞典皇家科学院举行的2026年诺贝尔化学奖颁奖典礼上宣布今年获奖者——法国的亨利·卡岗和日本的硖合宪三。(2026年10月7日)
 
@@ -4718,9 +5896,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
 Original text
 
@@ -4728,7 +5906,7 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 > 原文出處：[卡岗、硖合宪三以镜像分子研究获诺贝尔化学奖](https://www.voachinese.com/a/kagan-soai-win-nobel-chemistry-prize-for-work-on-mirror-image-molecules-20261007/8208765.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -4740,13 +5918,13 @@ Your feedback will be used to help improve Google Translate
 
 Powered by Translate
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=800&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
 下一页
 
 关闭 上一页 下一页
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
 
 <div align="center"><img src="https://www.voachinese.com/a/g20-trade-ministers-take-on-forced-labor-and-global-overcapacity-20260928/8205375.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
@@ -4766,15 +5944,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
 
 G20贸易部长会议将聚焦强迫劳动与产能过剩等议题
 
@@ -4790,7 +5968,7 @@ VOA快讯
 
 2026年9月29日 02:28
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/d389ee2a-e5a8-4e44-8757-bd93a4de78ca_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 资料照片：美国贸易代表格里尔。(2026年9月2日)"></div><p align="center"><em>Image 9: 资料照片：美国贸易代表格里尔。(2026年9月2日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd389ee2a-e5a8-4e44-8757-bd93a4de78ca_w1023_r1_s.jpg&q=75" alt="Image 9: 资料照片：美国贸易代表格里尔。(2026年9月2日)"></div><p align="center"><em>Image 9: 资料照片：美国贸易代表格里尔。(2026年9月2日)</em></p>
 
 资料照片：美国贸易代表格里尔。(2026年9月2日)
 
@@ -4850,9 +6028,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
 Original text
 
@@ -4860,7 +6038,7 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 > 原文出處：[G20贸易部长会议将聚焦强迫劳动与产能过剩等议题](https://www.voachinese.com/a/g20-trade-ministers-take-on-forced-labor-and-global-overcapacity-20260928/8205375.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -4868,9 +6046,9 @@ Your feedback will be used to help improve Google Translate
 ---
 ### 特习会前VOA专访共和党议员迪亚兹-巴拉特谈美中AI对话：“不信任，但要核实”
 
-*2026-09-23 20:28｜李逸华*
+*2026-09-23 20:28*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261118164233im_/https:/gdb.voanews.com/01000000-0aff-0242-bde7-08dc448343e8_cx0_cy0_cw99_w250_r1_s.png?w=800&quality=75" alt="美国国会共和党联邦众议员马里奥·迪亚兹-巴拉特2024年3月13日接受美国之音专访。"></div><p align="center"><em>美国国会共和党联邦众议员马里奥·迪亚兹-巴拉特2024年3月13日接受美国之音专访。</em></p>
+华盛顿 —
 
 美国国会共和党联邦众议员马里奥·迪亚兹-巴拉特(Rep. Mario Diaz-Balart)星期二(9月22日)在接受美国之音(VOA)专访时表示，美国的外交政策必须以国家安全为核心，面对强大的中国，美中必须打交道。针对即将到来的美中元首峰会，他认为若能在人工智能(AI)领域取得突破将是重大成果，但对于与北京达成的任何协议都必须抱持“不信任、但要核实”的态度。
 
@@ -4884,7 +6062,9 @@ Your feedback will be used to help improve Google Translate
 
 身为佛罗里达州联邦众议员的迪亚兹-巴拉特也是“国会台湾连线”共同主席，他在访谈中强调，尽管美国国会内部存在诸多党派分歧，但在台湾议题上，两党始终保持着非常强有力的跨党派支持。
 
-迪亚兹-巴拉特同时担任众议院拨款委员会国务院、对外运作和相关项目小组委员会主席。该小组委员会负责审议美国国务院、国际发展署、全球媒体总署、美国在台协会(AIT)以及美国国会暨行政当局中国委员会(CECC)等重要涉外机构的财政拨款。 以下是这次专访中文翻译。为求语句流畅，部分文字稍有删减：
+迪亚兹-巴拉特同时担任众议院拨款委员会国务院、对外运作和相关项目小组委员会主席。该小组委员会负责审议美国国务院、国际发展署、全球媒体总署、美国在台协会(AIT)以及美国国会暨行政当局中国委员会(CECC)等重要涉外机构的财政拨款。
+
+以下是这次专访中文翻译。为求语句流畅，部分文字稍有删减：
 
 VOA： 我想先从第1490号众议院决议案(H. Res. 1490)谈起，该法案谴责一切形式的社会主义。今天上午在联合国大会上，特朗普总统就古巴发表了非常强硬的言论。他称古巴为一个失败的国家，并表示共产主义绝不会降临美国，但自由终将降临古巴。您认为总统的这番言论，与众议院最近刚刚通过的该决议案的宗旨是一致的吗？
 
@@ -4914,13 +6094,15 @@ VOA： 让我们换个话题。我们都知道，中国国家主席习近平明�
 
 问题在于，我们能否与中国达成一项具有约束力、并且可以核实的协议，对人工智能实施一定的管控，确保人工智能不会失控？我听说美国正在考虑的方案之一，是与中国建立某种直接沟通渠道，就像冷战时期我们与苏联建立的联系，类似于“红色电话”。这样一来，如果人工智能失控——无论是在中国，还是在美国的其他地方——双方都能够通过这些渠道直接沟通。我认为，这类举措都非常积极的。
 
-但我必须提醒大家，人工智能是不会消失的。我们要么走在人工智能发展的最前沿，要么中国显然不会停止前进。我们能否采取一些措施，包括利用人工智能，来阻止中国采取真正恶劣的、危险的行动？如果我们能够在人工智能领域达成任何可核实的协议，就像里根总统过去谈到苏联时所说的，“信任，但要核实”。当我想到中国时，我会说，“不信任，但要核实”。所以，我们能否与中国达成一项可以得到核实的协议？如果能够做到这一点，那将是一项重大成果。 VOA： 关于特朗普政府对台政策，各方一直有所讨论。作为国会众议院台湾连线小组主席，您是否看到台湾政策有什么变化？您是否仍然能看到国会对台湾的跨党派支持？ 迪亚兹-巴拉特议员： 我很高兴你提到了国会对台湾的态度。我们必须记住，美国与台湾之间的这种特殊关系，很大程度上建立在美国国会与台湾的关系之上。卡特政府时期，卡特总统——我不知道该说这是他的智慧，还是缺乏智慧——实际上与台湾断绝了外交关系，并承认了共产主义中国。顺便说一句，当时台湾这个盟友只提前大约两个小时才得到通知。国会随后以两党合作的方式介入。此后，国会一直以非常强有力的两党合作方式发挥领导作用，充分认识到台湾的重要性。
+但我必须提醒大家，人工智能是不会消失的。我们要么走在人工智能发展的最前沿，要么中国显然不会停止前进。我们能否采取一些措施，包括利用人工智能，来阻止中国采取真正恶劣的、危险的行动？如果我们能够在人工智能领域达成任何可核实的协议，就像里根总统过去谈到苏联时所说的，“信任，但要核实”。当我想到中国时，我会说，“不信任，但要核实”。所以，我们能否与中国达成一项可以得到核实的协议？如果能够做到这一点，那将是一项重大成果。
+
+VOA： 关于特朗普政府对台政策，各方一直有所讨论。作为国会众议院台湾连线小组主席，您是否看到台湾政策有什么变化？您是否仍然能看到国会对台湾的跨党派支持？
+
+迪亚兹-巴拉特议员： 我很高兴你提到了国会对台湾的态度。我们必须记住，美国与台湾之间的这种特殊关系，很大程度上建立在美国国会与台湾的关系之上。卡特政府时期，卡特总统——我不知道该说这是他的智慧，还是缺乏智慧——实际上与台湾断绝了外交关系，并承认了共产主义中国。顺便说一句，当时台湾这个盟友只提前大约两个小时才得到通知。国会随后以两党合作的方式介入。此后，国会一直以非常强有力的两党合作方式发挥领导作用，充分认识到台湾的重要性。
 
 台湾是民主制，是美国的盟友，同时拥有强劲而充满活力的经济和民主制度。因此，这样的关系，这种特殊关系始于国会，而这一点从未改变。国会内部确实存在很多党派分歧，但在台湾问题上，两党一直拥有非常强有力的支持。我认为，这种两党支持是我们必须继续保持的重要基础。
 
 VOA： 议员先生，谢谢您。我们今天的访谈到这边就结束了。非常感谢您抽空接受美国之音采访。
-
-標籤：美洲、国会报道、美中关系、美国之音专访、全球议题、美中峰会、每日要闻
 
 > 原文出處：[特习会前VOA专访共和党议员迪亚兹-巴拉特谈美中AI对话：“不信任，但要核实”](https://www.voachinese.com/a/voa-interview-gop-lawmaker-d%C3%ADaz-balart-20260923/8203457.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -5074,13 +6256,13 @@ VOA： 议员先生，谢谢您。我们今天的访谈到这边就结束了。�
 
 Powered by Translate
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=800&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
 下一页
 
 关闭 上一页 下一页
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
 
 <div align="center"><img src="https://www.voachinese.com/a/president-trump-addresses-un-general-assembly-with-focus-on-iran-un-reform-western-hemisphere-20260922/8202958.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
@@ -5100,15 +6282,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
 
 特朗普总统在联合国大会演讲，重点表述伊朗、联合国改革和西半球问题
 
@@ -5124,7 +6306,7 @@ VOA快讯
 
 2026年9月23日 02:54
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/d4608ede-00d5-477d-8358-9a2631aa869f_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 唐纳德·特朗普总统在联合国总部举行的联合国大会上发表演讲。（2026年9月22日）"></div><p align="center"><em>Image 9: 唐纳德·特朗普总统在联合国总部举行的联合国大会上发表演讲。（2026年9月22日）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd4608ede-00d5-477d-8358-9a2631aa869f_w1023_r1_s.jpg&q=75" alt="Image 9: 唐纳德·特朗普总统在联合国总部举行的联合国大会上发表演讲。（2026年9月22日）"></div><p align="center"><em>Image 9: 唐纳德·特朗普总统在联合国总部举行的联合国大会上发表演讲。（2026年9月22日）</em></p>
 
 唐纳德·特朗普总统在联合国总部举行的联合国大会上发表演讲。（2026年9月22日）
 
@@ -5212,9 +6394,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
 Original text
 
@@ -5222,7 +6404,7 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 > 原文出處：[特朗普总统在联合国大会演讲，重点表述伊朗、联合国改革和西半球问题](https://www.voachinese.com/a/president-trump-addresses-un-general-assembly-with-focus-on-iran-un-reform-western-hemisphere-20260922/8202958.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -5234,13 +6416,13 @@ Your feedback will be used to help improve Google Translate
 
 Powered by Translate
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=800&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
 下一页
 
 关闭 上一页 下一页
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
 
 <div align="center"><img src="https://www.voachinese.com/a/russian-strikes-kill-five-in-ukraine-ahead-of-trump-zelenskyy-meeting-in-new-york-20260922/8202900.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
@@ -5260,15 +6442,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
 
 特朗普总统与泽连斯基纽约会晤前夕，俄罗斯空袭乌克兰导致五人死亡
 
@@ -5284,7 +6466,7 @@ VOA快讯
 
 2026年9月23日 01:02
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/e0f2ae71-b3dc-4804-97df-0d209e0bc2a1_cx0_cy10_cw0_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 资料照片：美国总统唐纳德·特朗普和乌克兰总统弗拉基米尔·泽连斯基在佛罗里达州棕榈滩海湖俱乐部会晤后举行联合记者会。(2025年12月28日)"></div><p align="center"><em>Image 9: 资料照片：美国总统唐纳德·特朗普和乌克兰总统弗拉基米尔·泽连斯基在佛罗里达州棕榈滩海湖俱乐部会晤后举行联合记者会。(2025年12月28日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe0f2ae71-b3dc-4804-97df-0d209e0bc2a1_cx0_cy10_cw0_w1023_r1_s.jpg&q=75" alt="Image 9: 资料照片：美国总统唐纳德·特朗普和乌克兰总统弗拉基米尔·泽连斯基在佛罗里达州棕榈滩海湖俱乐部会晤后举行联合记者会。(2025年12月28日)"></div><p align="center"><em>Image 9: 资料照片：美国总统唐纳德·特朗普和乌克兰总统弗拉基米尔·泽连斯基在佛罗里达州棕榈滩海湖俱乐部会晤后举行联合记者会。(2025年12月28日)</em></p>
 
 资料照片：美国总统唐纳德·特朗普和乌克兰总统弗拉基米尔·泽连斯基在佛罗里达州棕榈滩海湖俱乐部会晤后举行联合记者会。(2025年12月28日)
 
@@ -5338,9 +6520,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
 Original text
 
@@ -5348,7 +6530,7 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 > 原文出處：[特朗普总统与泽连斯基纽约会晤前夕，俄罗斯空袭乌克兰导致五人死亡](https://www.voachinese.com/a/russian-strikes-kill-five-in-ukraine-ahead-of-trump-zelenskyy-meeting-in-new-york-20260922/8202900.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -5426,13 +6608,13 @@ Your feedback will be used to help improve Google Translate
 
 Powered by Translate
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=800&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
 下一页
 
 关闭 上一页 下一页
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
 
 <div align="center"><img src="https://www.voachinese.com/a/world-leaders-gather-in-new-york-amid-global-tension-conflicts-maritime-attacks-and-displacement-20260918/8201607.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
@@ -5452,15 +6634,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
 
 世界各国领导人齐聚纽约，共同应对全球紧张局势、冲突、海上袭击和人口流离
 
@@ -5476,7 +6658,7 @@ VOA快讯
 
 2026年9月19日 05:57
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/756ad8f4-7318-4c3a-8daa-cbd3a2cb7ae9_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 资料照片：联合国秘书长安东尼奥·古特雷斯在联合国总部举行的联合国大会第80届会议上发表讲话，高级别周由此拉开帷幕。（2025年9月22日）"></div><p align="center"><em>Image 9: 资料照片：联合国秘书长安东尼奥·古特雷斯在联合国总部举行的联合国大会第80届会议上发表讲话，高级别周由此拉开帷幕。（2025年9月22日）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F756ad8f4-7318-4c3a-8daa-cbd3a2cb7ae9_w1023_r1_s.jpg&q=75" alt="Image 9: 资料照片：联合国秘书长安东尼奥·古特雷斯在联合国总部举行的联合国大会第80届会议上发表讲话，高级别周由此拉开帷幕。（2025年9月22日）"></div><p align="center"><em>Image 9: 资料照片：联合国秘书长安东尼奥·古特雷斯在联合国总部举行的联合国大会第80届会议上发表讲话，高级别周由此拉开帷幕。（2025年9月22日）</em></p>
 
 资料照片：联合国秘书长安东尼奥·古特雷斯在联合国总部举行的联合国大会第80届会议上发表讲话，高级别周由此拉开帷幕。（2025年9月22日）
 
@@ -5550,9 +6732,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
 Original text
 
@@ -5560,7 +6742,7 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 > 原文出處：[世界各国领导人齐聚纽约，共同应对全球紧张局势、冲突、海上袭击和人口流离](https://www.voachinese.com/a/world-leaders-gather-in-new-york-amid-global-tension-conflicts-maritime-attacks-and-displacement-20260918/8201607.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -5572,13 +6754,13 @@ Your feedback will be used to help improve Google Translate
 
 Powered by Translate
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=800&ssl=1&quality=75" alt="Image 3: Google Translate"></div><p align="center"><em>Image 3: Google Translate</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 3: Google Translate"></div><p align="center"><em>Image 3: Google Translate</em></p>
 
 下一页
 
 关闭 上一页 下一页
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 4: 请稍等"></div><p align="center"><em>Image 4: 请稍等</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 4: 请稍等"></div><p align="center"><em>Image 4: 请稍等</em></p>
 
 <div align="center"><img src="https://www.voachinese.com/a/india-mediates-brics-warming-with-china-with-limited-progress-20260914/8197882.html" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
 
@@ -5598,15 +6780,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 9: site logo"></div><p align="center"><em>Image 9: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 9: site logo"></div><p align="center"><em>Image 9: site logo</em></p>
 
 印度斡旋金砖峰会催生《新德里宣言》 印中关系回暖但进展有限
 
@@ -5622,7 +6804,7 @@ VOA快讯
 
 2026年9月14日 22:14
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/159f5463-6eea-402e-df1b-08df0f463ee3_cx0_cy9_cw0_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 10: 印度总理纳伦德拉·莫迪、俄罗斯总统弗拉基米尔·普京、中国国家主席习近平和伊朗总统马苏德·佩泽什基安2026年9月12日在印度新德里出席金砖国家峰会。"></div><p align="center"><em>Image 10: 印度总理纳伦德拉·莫迪、俄罗斯总统弗拉基米尔·普京、中国国家主席习近平和伊朗总统马苏德·佩泽什基安2026年9月12日在印度新德里出席金砖国家峰会。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F159f5463-6eea-402e-df1b-08df0f463ee3_cx0_cy9_cw0_w1023_r1_s.jpg&q=75" alt="Image 10: 印度总理纳伦德拉·莫迪、俄罗斯总统弗拉基米尔·普京、中国国家主席习近平和伊朗总统马苏德·佩泽什基安2026年9月12日在印度新德里出席金砖国家峰会。"></div><p align="center"><em>Image 10: 印度总理纳伦德拉·莫迪、俄罗斯总统弗拉基米尔·普京、中国国家主席习近平和伊朗总统马苏德·佩泽什基安2026年9月12日在印度新德里出席金砖国家峰会。</em></p>
 
 印度总理纳伦德拉·莫迪、俄罗斯总统弗拉基米尔·普京、中国国家主席习近平和伊朗总统马苏德·佩泽什基安2026年9月12日在印度新德里出席金砖国家峰会。
 
@@ -5718,7 +6900,7 @@ Close Modal Dialog End of dialog window.
 
 逐步回稳的印中关系堪称金砖峰会场外的最大焦点。中国国家主席习近平睽违七年之后，再次造访新德里与莫迪展开双边会谈。
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/6fe0e39b-1118-431e-9282-9538d5d74302_w250_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 11: 这张由印度新闻信息局(PIB)于2026年9月12日发布的宣传照片显示，印度总理纳伦德拉·莫迪与中国国家主席习近平在双边会晤期间握手。"></div><p align="center"><em>Image 11: 这张由印度新闻信息局(PIB)于2026年9月12日发布的宣传照片显示，印度总理纳伦德拉·莫迪与中国国家主席习近平在双边会晤期间握手。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F6fe0e39b-1118-431e-9282-9538d5d74302_w250_r1_s.jpg&q=75" alt="Image 11: 这张由印度新闻信息局(PIB)于2026年9月12日发布的宣传照片显示，印度总理纳伦德拉·莫迪与中国国家主席习近平在双边会晤期间握手。"></div><p align="center"><em>Image 11: 这张由印度新闻信息局(PIB)于2026年9月12日发布的宣传照片显示，印度总理纳伦德拉·莫迪与中国国家主席习近平在双边会晤期间握手。</em></p>
 
 这张由印度新闻信息局(PIB)于2026年9月12日发布的宣传照片显示，印度总理纳伦德拉·莫迪与中国国家主席习近平在双边会晤期间握手。
 
@@ -5770,7 +6952,7 @@ MD
 
 LG
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 Original text
 
@@ -5778,9 +6960,9 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
 > 原文出處：[印度斡旋金砖峰会催生《新德里宣言》 印中关系回暖但进展有限](https://www.voachinese.com/a/india-mediates-brics-warming-with-china-with-limited-progress-20260914/8197882.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -5833,8 +7015,6 @@ Your feedback will be used to help improve Google Translate
 ### 新德里金砖峰会看什么？中东冲突、去美元化、是否反美和回温的印中关系
 
 *2026-09-12 01:12｜杨安*
-
-<div align="center"><img src="http://web.archive.org/web/20260912073904im_/https://gdb.voanews.com/61d84e2c-bb0b-4ac8-aa9f-101739ebe1b5_w250_r1_s.jpg" alt="第18次金砖国家峰会2026年9月12日在印度新德里登场。"></div><p align="center"><em>第18次金砖国家峰会2026年9月12日在印度新德里登场。</em></p>
 
 第18次金砖国家峰会星期六(9月12日)在印度新德里登场，在中东冲突阴影垄罩下，这场包括冲突相关国家的高峰会恐怕难以避免分歧；而中国国家主席习近平在2020年中印边境冲突后首次访问印度，显示两国关系有望进一步改善。
 
@@ -6040,7 +7220,7 @@ This item is part of
 
 关闭 上一页 下一页
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 2: 请稍等"></div><p align="center"><em>Image 2: 请稍等</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 2: 请稍等"></div><p align="center"><em>Image 2: 请稍等</em></p>
 
 <div align="center"><img src="https://www.voachinese.com/a/rubio-tells-voa-us-has-no-quarrel-with-iranian-people-criticizes-tehran-s-policies-20261209/8233068.html" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
 
@@ -6060,15 +7240,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
 VOA快讯
 
@@ -6084,7 +7264,7 @@ VOA快讯
 
 * 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/878fe033-c1aa-4ab9-862d-c35386550a6c_cx0_cy1_cw0_w250_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 8: 美国国务卿马尔科·卢比奥在位于华盛顿特区的美国国务院举行的年终新闻发布会上向媒体发表讲话。(2026年12月9日)"></div><p align="center"><em>Image 8: 美国国务卿马尔科·卢比奥在位于华盛顿特区的美国国务院举行的年终新闻发布会上向媒体发表讲话。(2026年12月9日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F878fe033-c1aa-4ab9-862d-c35386550a6c_cx0_cy1_cw0_w250_r1_s.jpg&q=75" alt="Image 8: 美国国务卿马尔科·卢比奥在位于华盛顿特区的美国国务院举行的年终新闻发布会上向媒体发表讲话。(2026年12月9日)"></div><p align="center"><em>Image 8: 美国国务卿马尔科·卢比奥在位于华盛顿特区的美国国务院举行的年终新闻发布会上向媒体发表讲话。(2026年12月9日)</em></p>
 
 美国国务卿马尔科·卢比奥在位于华盛顿特区的美国国务院举行的年终新闻发布会上向媒体发表讲话。(2026年12月9日)
 
@@ -6146,7 +7326,7 @@ LG
 
 关闭 上一页 下一页
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 2: 请稍等"></div><p align="center"><em>Image 2: 请稍等</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 2: 请稍等"></div><p align="center"><em>Image 2: 请稍等</em></p>
 
 <div align="center"><img src="https://www.voachinese.com/a/federal-reserve-again-raises-key-interest-rate-by-a-quarter-point-says-more-hikes-likely-20261209/8233065.html" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
 
@@ -6166,15 +7346,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
 VOA快讯
 
@@ -6190,7 +7370,7 @@ VOA快讯
 
 * 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/4fbc145d-adc6-419a-109f-08df3f223b28_w250_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 8: 美联储主席凯文·沃什宣布将利率上调0.25个百分点。(2026年12月9日)"></div><p align="center"><em>Image 8: 美联储主席凯文·沃什宣布将利率上调0.25个百分点。(2026年12月9日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4fbc145d-adc6-419a-109f-08df3f223b28_w250_r1_s.jpg&q=75" alt="Image 8: 美联储主席凯文·沃什宣布将利率上调0.25个百分点。(2026年12月9日)"></div><p align="center"><em>Image 8: 美联储主席凯文·沃什宣布将利率上调0.25个百分点。(2026年12月9日)</em></p>
 
 美联储主席凯文·沃什宣布将利率上调0.25个百分点。(2026年12月9日)
 
@@ -6244,13 +7424,13 @@ LG
 
 Powered by Translate
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=800&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
 下一页
 
 关闭 上一页 下一页
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
 
 <div align="center"><img src="https://www.voachinese.com/a/under-pressure-iran-shuts-down-government-offices-for-a-day-to-save-energy-20261209/8233004.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
@@ -6270,15 +7450,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
 
 面临压力，伊朗关闭政府办公机构一天以节约能源
 
@@ -6294,7 +7474,7 @@ VOA快讯
 
 2026年12月10日 04:09
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/ccc525af-2a55-4c2e-850f-8e5278235a24_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 2026年12月9日，伊朗男子坐在德黑兰街头一家咖啡馆外。"></div><p align="center"><em>Image 9: 2026年12月9日，伊朗男子坐在德黑兰街头一家咖啡馆外。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fccc525af-2a55-4c2e-850f-8e5278235a24_w1023_r1_s.jpg&q=75" alt="Image 9: 2026年12月9日，伊朗男子坐在德黑兰街头一家咖啡馆外。"></div><p align="center"><em>Image 9: 2026年12月9日，伊朗男子坐在德黑兰街头一家咖啡馆外。</em></p>
 
 2026年12月9日，伊朗男子坐在德黑兰街头一家咖啡馆外。
 
@@ -6346,9 +7526,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
 Original text
 
@@ -6356,7 +7536,7 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 > 原文出處：[面临压力，伊朗关闭政府办公机构一天以节约能源](https://www.voachinese.com/a/under-pressure-iran-shuts-down-government-offices-for-a-day-to-save-energy-20261209/8233004.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -6400,7 +7580,7 @@ Your feedback will be used to help improve Google Translate
 
 检方表示，尽管超微电脑在2025年2月下旬左右针对与Megaspeed的业务往来实施了合规冻结，但廖益贤继续与邵树伟合作，代表Megaspeed及其中国客户从超微电脑采购服务器。他们两人2025年全年保持着往来，并数次在亚洲会面。他们在短信中明确承认邵树伟利用不同的公司下订单。美国司法部还提到，廖益贤与邵树伟都意识到Megaspeed以及那位高管引起的公共关注。
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/4b6c04a9-2dca-4944-e63a-08df3f2283ee_w250_r0_s.png?w=800&ssl=1&quality=75" alt="Image 1: 美国司法部公布的照片显示廖益贤(右)与邵树伟会面。"></div><p align="center"><em>Image 1: 美国司法部公布的照片显示廖益贤(右)与邵树伟会面。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4b6c04a9-2dca-4944-e63a-08df3f2283ee_w250_r0_s.png&q=75" alt="Image 1: 美国司法部公布的照片显示廖益贤(右)与邵树伟会面。"></div><p align="center"><em>Image 1: 美国司法部公布的照片显示廖益贤(右)与邵树伟会面。</em></p>
 
 美国司法部公布的照片显示廖益贤(右)与邵树伟会面。
 
@@ -6426,13 +7606,13 @@ Your feedback will be used to help improve Google Translate
 
 Powered by Translate
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=800&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
 下一页
 
 关闭 上一页 下一页
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
 
 <div align="center"><img src="https://www.voachinese.com/a/qatar-says-hormuz-attack-on-its-gas-tanker-a-hostile-act-20261208/8232582.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
@@ -6452,15 +7632,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
 
 卡塔尔称其天然气运输船在霍尔木兹海峡遇袭是“敌对行为”
 
@@ -6476,7 +7656,7 @@ VOA快讯
 
 2026年12月9日 03:57
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/c2c5aa2b-e65e-4627-0fe4-08df3f223b28_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 从阿曼穆桑达姆港望去，霍尔木兹海峡中一艘船只冒出滚滚浓烟。(2026年12月2日)"></div><p align="center"><em>Image 9: 从阿曼穆桑达姆港望去，霍尔木兹海峡中一艘船只冒出滚滚浓烟。(2026年12月2日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fc2c5aa2b-e65e-4627-0fe4-08df3f223b28_w1023_r1_s.jpg&q=75" alt="Image 9: 从阿曼穆桑达姆港望去，霍尔木兹海峡中一艘船只冒出滚滚浓烟。(2026年12月2日)"></div><p align="center"><em>Image 9: 从阿曼穆桑达姆港望去，霍尔木兹海峡中一艘船只冒出滚滚浓烟。(2026年12月2日)</em></p>
 
 从阿曼穆桑达姆港望去，霍尔木兹海峡中一艘船只冒出滚滚浓烟。(2026年12月2日)
 
@@ -6526,11 +7706,11 @@ MD
 
 LG
 
-<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 Original text
 
@@ -6548,13 +7728,13 @@ Your feedback will be used to help improve Google Translate
 
 Powered by Translate
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=800&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
 下一页
 
 关闭 上一页 下一页
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
 
 <div align="center"><img src="https://www.voachinese.com/a/secretary-bessent-says-us-economic-pressure-against-iran-to-intensify-20261208/8232572.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
@@ -6574,15 +7754,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
 
 贝森特财长：美国将加大对伊朗的经济施压
 
@@ -6598,7 +7778,7 @@ VOA快讯
 
 2026年12月9日 03:27
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/ea8ef608-1463-460d-90ad-9f27265922db_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 2026年12月8日星期二，财政部长斯科特·贝森特在位于华盛顿的美国财政部举行的记者会上讲话。"></div><p align="center"><em>Image 9: 2026年12月8日星期二，财政部长斯科特·贝森特在位于华盛顿的美国财政部举行的记者会上讲话。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fea8ef608-1463-460d-90ad-9f27265922db_w1023_r1_s.jpg&q=75" alt="Image 9: 2026年12月8日星期二，财政部长斯科特·贝森特在位于华盛顿的美国财政部举行的记者会上讲话。"></div><p align="center"><em>Image 9: 2026年12月8日星期二，财政部长斯科特·贝森特在位于华盛顿的美国财政部举行的记者会上讲话。</em></p>
 
 2026年12月8日星期二，财政部长斯科特·贝森特在位于华盛顿的美国财政部举行的记者会上讲话。
 
@@ -6668,9 +7848,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
 Original text
 
@@ -6678,7 +7858,7 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 > 原文出處：[贝森特财长：美国将加大对伊朗的经济施压](https://www.voachinese.com/a/secretary-bessent-says-us-economic-pressure-against-iran-to-intensify-20261208/8232572.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -6692,7 +7872,7 @@ Your feedback will be used to help improve Google Translate
 
 关闭 上一页 下一页
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 2: 请稍等"></div><p align="center"><em>Image 2: 请稍等</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 2: 请稍等"></div><p align="center"><em>Image 2: 请稍等</em></p>
 
 <div align="center"><img src="https://www.voachinese.com/a/president-trump-participates-tsmc-groundbreaking-ceremony-20261204/8231318.html" alt="Image 3: 16x9 Image"></div><p align="center"><em>Image 3: 16x9 Image</em></p>
 
@@ -6712,15 +7892,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
 特朗普出席台积电亚利桑那扩厂动土，称美国芯片制造将很快取得全球重要地位
 
@@ -6736,7 +7916,7 @@ VOA快讯
 
 2026年12月5日 05:53
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/1f21694b-cc58-413c-e5f2-08df3f2283ee_cx0_cy17_cw0_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 8: 美国总统唐纳德·特朗普与台积电董事长魏哲家出席台积电亚利桑那园区扩厂动土仪式。(2026年12月4日)"></div><p align="center"><em>Image 8: 美国总统唐纳德·特朗普与台积电董事长魏哲家出席台积电亚利桑那园区扩厂动土仪式。(2026年12月4日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F1f21694b-cc58-413c-e5f2-08df3f2283ee_cx0_cy17_cw0_w1023_r1_s.jpg&q=75" alt="Image 8: 美国总统唐纳德·特朗普与台积电董事长魏哲家出席台积电亚利桑那园区扩厂动土仪式。(2026年12月4日)"></div><p align="center"><em>Image 8: 美国总统唐纳德·特朗普与台积电董事长魏哲家出席台积电亚利桑那园区扩厂动土仪式。(2026年12月4日)</em></p>
 
 美国总统唐纳德·特朗普与台积电董事长魏哲家出席台积电亚利桑那园区扩厂动土仪式。(2026年12月4日)
 
@@ -6816,9 +7996,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 > 原文出處：[特朗普出席台积电亚利桑那扩厂动土，称美国芯片制造将很快取得全球重要地位](https://www.voachinese.com/a/president-trump-participates-tsmc-groundbreaking-ceremony-20261204/8231318.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -6902,7 +8082,7 @@ LG
 
 关闭 上一页 下一页
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 2: 请稍等"></div><p align="center"><em>Image 2: 请稍等</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 2: 请稍等"></div><p align="center"><em>Image 2: 请稍等</em></p>
 
 <div align="center"><img src="https://www.voachinese.com/a/taiwan-and-japan-could-sign-comprehensive-trade-agreement-as-early-as-next-week-20261203/8230883.html" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
 
@@ -6922,15 +8102,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
 台立委称台日经贸协定或下周签署
 
@@ -6946,7 +8126,7 @@ VOA快讯
 
 2026年12月4日 05:46
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/41df9234-fb01-434a-e5d8-08df3f2283ee_cx0_cy8_cw0_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 8: 资料照片：参加在台湾台北举行的双十节游行的人士挥舞着台湾及日本的旗帜。(2026年10月10日)"></div><p align="center"><em>Image 8: 资料照片：参加在台湾台北举行的双十节游行的人士挥舞着台湾及日本的旗帜。(2026年10月10日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F41df9234-fb01-434a-e5d8-08df3f2283ee_cx0_cy8_cw0_w1023_r1_s.jpg&q=75" alt="Image 8: 资料照片：参加在台湾台北举行的双十节游行的人士挥舞着台湾及日本的旗帜。(2026年10月10日)"></div><p align="center"><em>Image 8: 资料照片：参加在台湾台北举行的双十节游行的人士挥舞着台湾及日本的旗帜。(2026年10月10日)</em></p>
 
 资料照片：参加在台湾台北举行的双十节游行的人士挥舞着台湾及日本的旗帜。(2026年10月10日)
 
@@ -7002,9 +8182,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
 
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 > 原文出處：[台立委称台日经贸协定或下周签署](https://www.voachinese.com/a/taiwan-and-japan-could-sign-comprehensive-trade-agreement-as-early-as-next-week-20261203/8230883.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -7058,7 +8238,7 @@ LG
 
 众议院美国与中国共产党战略竞争特设委员会主席穆勒纳尔与丁格尔众议员今年5月跨党推出了该法案的众议院版本。
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/588d0e5c-c121-47ba-848b-08de3bec8ac7_w250_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 1: 合成资料照片：两位来自密歇根州的联邦众议员：共和党籍的穆勒纳尔(左)与民主党籍的丁格尔"></div><p align="center"><em>Image 1: 合成资料照片：两位来自密歇根州的联邦众议员：共和党籍的穆勒纳尔(左)与民主党籍的丁格尔</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F588d0e5c-c121-47ba-848b-08de3bec8ac7_w250_r1_s.jpg&q=75" alt="Image 1: 合成资料照片：两位来自密歇根州的联邦众议员：共和党籍的穆勒纳尔(左)与民主党籍的丁格尔"></div><p align="center"><em>Image 1: 合成资料照片：两位来自密歇根州的联邦众议员：共和党籍的穆勒纳尔(左)与民主党籍的丁格尔</em></p>
 
 合成资料照片：两位来自密歇根州的联邦众议员：共和党籍的穆勒纳尔(左)与民主党籍的丁格尔
 
@@ -7100,7 +8280,7 @@ LG
 
 民主党众议员丁格尔在声明中说：“中国共产党利用巨额政府补贴、不公平贸易行为、货币操纵以及奴工，获取不公平优势，并损害美国工人的利益。中国汽车制造商正咄咄逼人地向全球市场扩张，通过这些手段压低价格、抢占市场份额，并导致其他制造商破产。我们绝不能允许他们在美国故技重施。”
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/d9cfa24a-1e09-423d-3169-08de3c9a2615_w250_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 2: 合成资料照片：来自俄亥俄州的共和党参议员莫雷诺(左)与来自密歇根州的民主党参议员斯洛特金"></div><p align="center"><em>Image 2: 合成资料照片：来自俄亥俄州的共和党参议员莫雷诺(左)与来自密歇根州的民主党参议员斯洛特金</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd9cfa24a-1e09-423d-3169-08de3c9a2615_w250_r1_s.jpg&q=75" alt="Image 2: 合成资料照片：来自俄亥俄州的共和党参议员莫雷诺(左)与来自密歇根州的民主党参议员斯洛特金"></div><p align="center"><em>Image 2: 合成资料照片：来自俄亥俄州的共和党参议员莫雷诺(左)与来自密歇根州的民主党参议员斯洛特金</em></p>
 
 合成资料照片：来自俄亥俄州的共和党参议员莫雷诺(左)与来自密歇根州的民主党参议员斯洛特金
 
@@ -7118,13 +8298,13 @@ LG
 
 Powered by Translate
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=800&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
 下一页
 
 关闭 上一页 下一页
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
 
 <div align="center"><img src="https://www.voachinese.com/a/jensen-huang-to-testify-before-senate-in-opening-hearing-20261203/8230713.html" alt="Image 4: 16x9 Image"></div><p align="center"><em>Image 4: 16x9 Image</em></p>
 
@@ -7144,15 +8324,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
 
 黄仁勋再赴国会出席听证，誓言会将事件查个“水落石出”
 
@@ -7168,7 +8348,7 @@ VOA快讯
 
 2026年12月3日 21:03
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/7723c88d-7093-4396-b0c3-74eae83f4e63_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 英伟达首席执行官黄仁勋出席众议院外交事务委员会和众议院美国与中国共产党战略竞争特设委员会一次闭门的笔录会谈。(2026年12月1日)"></div><p align="center"><em>Image 9: 英伟达首席执行官黄仁勋出席众议院外交事务委员会和众议院美国与中国共产党战略竞争特设委员会一次闭门的笔录会谈。(2026年12月1日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F7723c88d-7093-4396-b0c3-74eae83f4e63_w1023_r1_s.jpg&q=75" alt="Image 9: 英伟达首席执行官黄仁勋出席众议院外交事务委员会和众议院美国与中国共产党战略竞争特设委员会一次闭门的笔录会谈。(2026年12月1日)"></div><p align="center"><em>Image 9: 英伟达首席执行官黄仁勋出席众议院外交事务委员会和众议院美国与中国共产党战略竞争特设委员会一次闭门的笔录会谈。(2026年12月1日)</em></p>
 
 英伟达首席执行官黄仁勋出席众议院外交事务委员会和众议院美国与中国共产党战略竞争特设委员会一次闭门的笔录会谈。(2026年12月1日)
 
@@ -7256,9 +8436,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
 Original text
 
@@ -7266,7 +8446,7 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
 > 原文出處：[黄仁勋再赴国会出席听证，誓言会将事件查个“水落石出”](https://www.voachinese.com/a/jensen-huang-to-testify-before-senate-in-opening-hearing-20261203/8230713.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
@@ -7278,13 +8458,13 @@ Your feedback will be used to help improve Google Translate
 
 Powered by Translate
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=800&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
 下一页
 
 关闭 上一页 下一页
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
 
 <div align="center"><img src="https://www.voachinese.com/a/us-treasury-moves-to-sanction-uae-branch-of-pakistani-bank-over-links-with-iran-transactions-20261202/8230486.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
@@ -7304,15 +8484,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
 
 因与伊朗交易有关联，美国财政部制裁巴基斯坦某银行阿联酋分行
 
@@ -7328,7 +8508,7 @@ VOA快讯
 
 2026年12月3日 04:59
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/78718a7e-3395-4b82-80dc-4aab0ed0977c_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 资料照片：美国财政部长斯科特·贝森特(Scott Bessent)抵达白宫，出席一年一度的感恩节火鸡赦免仪式。(2026年11月24日)"></div><p align="center"><em>Image 9: 资料照片：美国财政部长斯科特·贝森特(Scott Bessent)抵达白宫，出席一年一度的感恩节火鸡赦免仪式。(2026年11月24日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F78718a7e-3395-4b82-80dc-4aab0ed0977c_w1023_r1_s.jpg&q=75" alt="Image 9: 资料照片：美国财政部长斯科特·贝森特(Scott Bessent)抵达白宫，出席一年一度的感恩节火鸡赦免仪式。(2026年11月24日)"></div><p align="center"><em>Image 9: 资料照片：美国财政部长斯科特·贝森特(Scott Bessent)抵达白宫，出席一年一度的感恩节火鸡赦免仪式。(2026年11月24日)</em></p>
 
 资料照片：美国财政部长斯科特·贝森特(Scott Bessent)抵达白宫，出席一年一度的感恩节火鸡赦免仪式。(2026年11月24日)
 
@@ -7378,7 +8558,7 @@ MD
 
 LG
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 Original text
 
@@ -7386,11 +8566,73 @@ Rate this translation
 
 Your feedback will be used to help improve Google Translate
 
-<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 > 原文出處：[因与伊朗交易有关联，美国财政部制裁巴基斯坦某银行阿联酋分行](https://www.voachinese.com/a/us-treasury-moves-to-sanction-uae-branch-of-pakistani-bank-over-links-with-iran-transactions-20261202/8230486.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 各国领导人、商界高管悼念沃伦·巴菲特
+
+*2026-12-02 20:16*
+
+世界各国领导人、政府官员及商界领袖纷纷向美国亿万富翁、投资者兼慈善家沃伦·巴菲特(Warren Buffett)致以敬意。巴菲特于星期二(12月1日)去世，享年96岁。各界人士高度赞扬了他的投资成就、慷慨善举以及高尚品格。
+
+美国财政部长斯科特·贝森特(Scott Bessent)在接受美国消费者新闻与商业频道(CNBC)采访时表示，巴菲特不仅是“一位卓越的风险管理者”，还“始终超常乐观”。
+
+美国前总统巴拉克·奥巴马(Barack Obama)称赞了巴菲特的正直与慷慨。
+
+奥巴马在社交平台X上写道：“沃伦·巴菲特作为投资者的非凡才能使他跻身全球最富有的人之列，而他的高尚品格则让他成为最受敬仰的人之一。”
+
+美国前总统比尔·克林顿(Bill Clinton)和前国务卿希拉里·克林顿(Hillary Clinton)称巴菲特为“开创性的慈善家”。
+
+克林顿夫妇在一份声明中表示：“我们将怀念他的智慧与幽默感。尽管世界失去了一位巨人，但他留下的精神遗产必将代代相传。”
+
+以色列总理本雅明·内塔尼亚胡(Benjamin Netanyahu)赞扬了巴菲特在以色列的投资及其对以色列的支持。
+
+内塔尼亚胡在X上写道：“今天，世界失去了一位当代最杰出的投资者，以色列也失去了一位真正的朋友。沃伦·巴菲特是以色列投资领域的先驱者。”
+
+乌克兰总统弗拉基米尔·泽连斯基(Volodymyr Zelenskyy)对巴菲特及其家人给予乌克兰的支持表示赞赏。
+
+巴菲特的遗产
+
+沃伦·巴菲特被誉为“奥马哈先知”(Oracle of Omaha)。他通过买入被低估的企业并长期持有(往往长达数十年)的投资策略，成为了全球最负盛名的投资者之一。
+
+他将伯克希尔·哈撒韦公司(Berkshire Hathaway)从一家陷入困境的纺织制造商，转型为一家市值达1.2万亿美元的综合性企业集团。在他的领导下，该公司的投资回报率远超美国股市的整体表现。
+
+巴菲特于1930年8月30日出生在内布拉斯加州的奥马哈。他的父亲霍华德·巴菲特(Howard Buffett)是一位股票经纪人，曾四度当选国会议员；他的母亲是莱拉·巴菲特(Leila Buffett)。
+
+1950年从内布拉斯加大学毕业后，巴菲特前往哥伦比亚大学攻读硕士学位。在那里，他师从本杰明·格雷厄姆(Benjamin Graham)。格雷厄姆被广泛誉为“价值投资之父”。
+
+1965年，巴菲特取得了伯克希尔·哈撒韦公司的控制权，并建立起一个商业帝国，其投资组合中包括盖可保险公司(Geico)和可口可乐等公司。
+
+尽管坐拥巨额财富，巴菲特却以其简朴的生活方式、给世人的投资建议以及慈善事业而闻名。他向慈善机构捐赠了至少660亿美元的股票，并承诺将捐出其几乎全部的个人财富。
+
+他的投资理念和慈善捐赠影响了全球几代投资者和商业领袖。
+
+美国商业领袖们纷纷作出回应
+
+前纽约市市长、彭博社创始人迈克尔·布隆伯格(Michael Bloomberg)表示，巴菲特最大的影响力“并非来自他如何赚钱，而是来自他如何捐出这些钱”。
+
+布隆伯格在X上写道：“正如他的观点能够撼动市场一样，他的捐赠也促使更多人以更宏大的视野去思考，并更慷慨地解囊相助。”
+
+摩根大通首席执行官杰米·戴蒙(Jamie Dimon)称赞了巴菲特的商业遗产及其爱国情怀。
+
+戴蒙说：“沃伦代表了美国资本主义最优秀的一面--在许多方面，他也代表了美国最美好的一面。”
+
+谷歌及Alphabet首席执行官桑达尔·皮查伊(Sundar Pichai)表示，巴菲特是“历史上最伟大的长期投资者之一，他留下了非凡的遗产，塑造了现代商业，并激励了无数人”。
+
+苹果公司执行董事长蒂姆·库克(Tim Cook)称，巴菲特“是一位拥有非凡智慧、善良品质和高尚品格的人”。
+
+微软联合创始人比尔·盖茨(Bill Gates)对这位多年好友的离世表达了深切悲痛。
+
+盖茨在X上写道：“沃伦的离世让我心碎。他是我生命中最重要的人之一--既是挚友、导师，也如父亲般给予我指引。”
+
+This item is part of
+
+> 原文出處：[各国领导人、商界高管悼念沃伦·巴菲特](https://www.voachinese.com/a/world-leaders-business-executives-mourn-warren-buffett-20261202/8230469.html)｜授權：Public domain（僅限 VOA 原創內容）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -7402,7 +8644,7 @@ Your feedback will be used to help improve Google Translate
 
 关闭 上一页 下一页
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 2: 请稍等"></div><p align="center"><em>Image 2: 请稍等</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 2: 请稍等"></div><p align="center"><em>Image 2: 请稍等</em></p>
 
 <div align="center"><img src="https://www.voachinese.com/a/secretary-rubio-says-us-economic-pressure-against-iran-working-no-need-for-military-action-at-present-20261202/8230388.html" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
 
@@ -7422,15 +8664,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
 VOA快讯
 
@@ -7446,7 +8688,7 @@ VOA快讯
 
 * 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/9d84ab4f-6f53-4c8c-88ab-175fbb4afebf_w250_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 8: 美国国务卿马尔科·卢比奥在布鲁塞尔北约总部举行的北约外长会议期间对媒体讲话。(2026年12月2日)"></div><p align="center"><em>Image 8: 美国国务卿马尔科·卢比奥在布鲁塞尔北约总部举行的北约外长会议期间对媒体讲话。(2026年12月2日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F9d84ab4f-6f53-4c8c-88ab-175fbb4afebf_w250_r1_s.jpg&q=75" alt="Image 8: 美国国务卿马尔科·卢比奥在布鲁塞尔北约总部举行的北约外长会议期间对媒体讲话。(2026年12月2日)"></div><p align="center"><em>Image 8: 美国国务卿马尔科·卢比奥在布鲁塞尔北约总部举行的北约外长会议期间对媒体讲话。(2026年12月2日)</em></p>
 
 美国国务卿马尔科·卢比奥在布鲁塞尔北约总部举行的北约外长会议期间对媒体讲话。(2026年12月2日)
 
@@ -7554,13 +8796,13 @@ LG
 
 Powered by Translate
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=800&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fgooglelogo%2F1x%2Fgooglelogo_color_42x16dp.png&q=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
 下一页
 
 关闭 上一页 下一页
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
 
 <div align="center"><img src="https://www.voachinese.com/a/warren-buffett-dies-at-age-96-20261201/8230252.html" alt="Image 4: 16x9 Image"></div><p align="center"><em>Image 4: 16x9 Image</em></p>
 
@@ -7580,15 +8822,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
 
 “股神”巴菲特去世，享年96岁
 
@@ -7604,7 +8846,7 @@ VOA快讯
 
 2026年12月2日 09:10
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/a968eac7-865d-47dc-8ffa-e7d259c57520_cx0_cy2_cw0_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 资料照片：时任伯克希尔·哈撒韦公司董事长兼首席执行官沃伦·巴菲特在美国纽约拍摄肖像照(2013年10月22日)"></div><p align="center"><em>Image 9: 资料照片：时任伯克希尔·哈撒韦公司董事长兼首席执行官沃伦·巴菲特在美国纽约拍摄肖像照(2013年10月22日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa968eac7-865d-47dc-8ffa-e7d259c57520_cx0_cy2_cw0_w1023_r1_s.jpg&q=75" alt="Image 9: 资料照片：时任伯克希尔·哈撒韦公司董事长兼首席执行官沃伦·巴菲特在美国纽约拍摄肖像照(2013年10月22日)"></div><p align="center"><em>Image 9: 资料照片：时任伯克希尔·哈撒韦公司董事长兼首席执行官沃伦·巴菲特在美国纽约拍摄肖像照(2013年10月22日)</em></p>
 
 资料照片：时任伯克希尔·哈撒韦公司董事长兼首席执行官沃伦·巴菲特在美国纽约拍摄肖像照(2013年10月22日)
 
@@ -7664,11 +8906,11 @@ MD
 
 LG
 
-<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2Fi%2Fadsct%3Fbci%3D3%26dv%3DAmerica%252FNew_York%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D2%26event_id%3Da46e2611-43b9-415c-908e-4124d47d4393%26events%3D%255B%255B%2522pageview%2522%252C%257B%257D%255D%255D%26integration%3Dadvertiser%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4cd92952-96b8-4419-83d2-e09f3113e392%26tw_ch_fvl%3DChromium%252F158.0.8127.88%252CNot.A%252FBrand%252F24.0.0.0%252CGoogle%2520Chrome%252F158.0.8127.88%26tw_document_href%3Dhttps%253A%252F%252Fwww.voachinese.com%252Fa%252Firan-announces-another-nationwide-shutdown-amid-us-economic-pressure-20261211%252F8234007.html%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_order_quantity%3D0%26tw_pid_src%3D1%26tw_sale_amount%3D0%26tw_session_count%3D1%26tw_session_id%3D1797214665316-764361742%26tw_session_start%3D1%26twpid%3Dtw.1797214665315.146263829680309866%26txn_id%3Do9g5u%26type%3Djavascript%26version%3D2.4.14&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.gstatic.com%2Fimages%2Fbranding%2Fproductlogos%2Ftranslate_2026%2Fv1%2Fweb-24dp%2Flogo_translate_2026_color_1x_web_24dp.png&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
 Original text
 
@@ -7688,7 +8930,7 @@ Your feedback will be used to help improve Google Translate
 
 关闭 上一页 下一页
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 2: 请稍等"></div><p align="center"><em>Image 2: 请稍等</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2Fimg%2Fplayer-spinner.png&q=75" alt="Image 2: 请稍等"></div><p align="center"><em>Image 2: 请稍等</em></p>
 
 <div align="center"><img src="https://www.voachinese.com/a/uk-branch-of-state-owned-iran-bank-collapses-under-sanctions-20261201/8229927.html" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
 
@@ -7708,15 +8950,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-compact.svg%3Fcb%3D325&q=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo.svg%3Fcb%3D325&q=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print.gif%3Fcb%3D325&q=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voachinese.com%2FContent%2Fresponsive%2FVOA%2Fzh-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
 VOA快讯
 
@@ -7732,7 +8974,7 @@ VOA快讯
 
 * 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/43f45f89-d1ac-4e18-c597-08dda7ea185f_w250_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 8: 资料照片：伊朗塞帕银行。(2025年6月17日)"></div><p align="center"><em>Image 8: 资料照片：伊朗塞帕银行。(2025年6月17日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F43f45f89-d1ac-4e18-c597-08dda7ea185f_w250_r1_s.jpg&q=75" alt="Image 8: 资料照片：伊朗塞帕银行。(2025年6月17日)"></div><p align="center"><em>Image 8: 资料照片：伊朗塞帕银行。(2025年6月17日)</em></p>
 
 资料照片：伊朗塞帕银行。(2025年6月17日)
 

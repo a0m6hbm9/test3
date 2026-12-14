@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title><![CDATA[ABC News English（澳洲廣播公司英文）]]></title>
-  <updated>2026-12-14T02:23:07+00:00</updated>
+  <updated>2026-12-14T02:37:33+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,24 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-14/illegal-gambling-in-toorak-money-seized-man-arrested/107496686</id>
+    <title><![CDATA[Police seize nearly $50,000 from alleged illegal gambling ring in Toorak]]></title>
+    <updated>2026-12-14T02:37:33+00:00</updated>
+    <author>
+      <name>Natasha Schapova</name>
+    </author>
+    <content type="html"><![CDATA[<p>Authorities searched an apartment in Melbourne's south-east where 13 people had gathered for an alleged illegal gambling event, arresting a man believed to be the ringleader.
+</p>
+<hr/>
+<p>原文出處：<a href="https://www.abc.net.au/news/2026-12-14/illegal-gambling-in-toorak-money-seized-man-arrested/107496686">ABC News English（澳洲廣播公司英文）</a><br/>授權條款：版權屬澳洲廣播公司（ABC）及公眾<br/>ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。<br/>公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-14/illegal-gambling-in-toorak-money-seized-man-arrested/107496686"/>
+    <summary><![CDATA[Authorities searched an apartment in Melbourne's south-east where 13 people had gathered for an alleged illegal gambling event, arresting a man believed to be the ringleader.]]></summary>
+    <category term="Police"/>
+    <category term="Gambling"/>
+    <published>2026-12-14T02:37:33+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-14/qld-man-charged-with-298-more-offences/107496486</id>
     <title><![CDATA[Man charged with allegedly planning terrorist act, child abuse offences]]></title>
@@ -44,7 +62,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-14/albanese-meets-ai-ceos/107496640</id>
-    <title><![CDATA[PM discusses response to cyber attacks with AI CEOs]]></title>
+    <title><![CDATA[PM says advanced AI models 'explicitly' discussed with tech CEOs]]></title>
     <updated>2026-12-14T02:16:14+00:00</updated>
     <author>
       <name>Tom Lowrey</name>
@@ -384,18 +402,18 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-14/federal-politics-live-blog-albanese-openai-meeting/107495226</id>
-    <title><![CDATA[Live: PM says advanced AI models 'explicitly' discussed with company bosses]]></title>
+    <title><![CDATA[Live: Corruption watchdog finds former senior public servant engaged in 'serious corrupt conduct']]></title>
     <updated>2026-12-13T19:58:33+00:00</updated>
     <author>
       <name>Joshua Boscaini</name>
     </author>
-    <content type="html"><![CDATA[<p>OpenAI's chief told the prime minister there is no evidence its artificial intelligence models are behind cyber attacks on Australian businesses. Follow live.
+    <content type="html"><![CDATA[<p>The National Anti-Corruption Commission says a former senior public servant engaged in "serious corrupt conduct" by subverting recruitment and procurement processes. Follow live.
 </p>
 <hr/>
 <p>原文出處：<a href="https://www.abc.net.au/news/2026-12-14/federal-politics-live-blog-albanese-openai-meeting/107495226">ABC News English（澳洲廣播公司英文）</a><br/>授權條款：版權屬澳洲廣播公司（ABC）及公眾<br/>ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。<br/>公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-14/federal-politics-live-blog-albanese-openai-meeting/107495226"/>
-    <summary><![CDATA[OpenAI's chief told the prime minister there is no evidence its artificial intelligence models are behind cyber attacks on Australian businesses. Follow live.]]></summary>
+    <summary><![CDATA[The National Anti-Corruption Commission says a former senior public servant engaged in "serious corrupt conduct" by subverting recruitment and procurement processes. Follow live.]]></summary>
     <category term="Government and Politics"/>
     <category term="Federal Government"/>
     <category term="Parliament"/>
@@ -435,24 +453,5 @@
     <summary><![CDATA[Queenslanders are being warned "hot and sticky" conditions will likely persist across parts of the state until Wednesday.]]></summary>
     <category term="Weather"/>
     <published>2026-12-13T19:48:45+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-14/financial-pressures-behind-tourism-decline/107480054</id>
-    <title><![CDATA[As inflation hits, country towns urge tourists to keep visiting]]></title>
-    <updated>2026-12-13T19:39:04+00:00</updated>
-    <author>
-      <name>Josh Brine and Becc Bird</name>
-    </author>
-    <content type="html"><![CDATA[<p>Operators in the regions rely on summer tourism, but financial strain is leading some customers to cut their holidays short.
-</p>
-<hr/>
-<p>原文出處：<a href="https://www.abc.net.au/news/2026-12-14/financial-pressures-behind-tourism-decline/107480054">ABC News English（澳洲廣播公司英文）</a><br/>授權條款：版權屬澳洲廣播公司（ABC）及公眾<br/>ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。<br/>公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-14/financial-pressures-behind-tourism-decline/107480054"/>
-    <summary><![CDATA[Operators in the regions rely on summer tourism, but financial strain is leading some customers to cut their holidays short.]]></summary>
-    <category term="Tourism and Leisure Industry"/>
-    <category term="Travel and Tourism"/>
-    <category term="Regional Communities"/>
-    <published>2026-12-13T19:39:04+00:00</published>
   </entry>
 </feed>

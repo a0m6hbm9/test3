@@ -1,10 +1,10 @@
-### Woolworths 遭網絡攻擊 聖誕前多州貨架缺貨
+### Woolworths遭網絡攻擊 聖誕前多州貨架缺貨
 
 *2026-12-14 11:42*
 
-受網絡攻擊影響，供應鏈持續受阻，澳洲多間Woolworths超級市場上周出現貨架空空如也的情況，部分商品供應短缺，令消費者未能買到所需貨品。 #sbsaudiopodcast
+受網絡攻擊影響，供應鏈受阻。澳洲多間超級市場上周貨架空空如也，部份商品供應短缺，消費者未能買到所需貨品。 #sbsaudiopodcast #sbscantonese #cantonese
 
-> 原文出處：[Woolworths 遭網絡攻擊 聖誕前多州貨架缺貨](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/woolies-cyber-crisis/2kvo3fbor)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Woolworths遭網絡攻擊 聖誕前多州貨架缺貨](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/woolies-cyber-crisis/2kvo3fbor)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

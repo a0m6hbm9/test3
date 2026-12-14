@@ -1,3 +1,99 @@
+### 中国甘肃5.8级地震 多人死亡数人受困
+
+*2026-12-14 02:40｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/171bc573bc2c3621ab2f7773e024980e.webp?w=800&ssl=1&quality=75" alt="中国甘肃5.8级地震 多人死亡数人受困"></div><p align="center"><em>中国甘肃5.8级地震 多人死亡数人受困</em></p>
+
+（兰州14日讯）中国西北部甘肃省今日凌晨发生5.8级地震，造成多人死亡，另有数人受困于倒塌建筑物内，伤亡情况仍有待进一步确认。
+
+中国地震台网中心（CENC）指出，地震于星期一凌晨5时13分（北京时间）发生，震央位于白银市会宁县。
+
+甘肃陇西凌晨5.6级地震 农村多栋房屋受损
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/06/9783226ab03b9728a663da1d40569132.webp?w=800&ssl=1&quality=75" alt="甘肃陇西凌晨5.6级地震 农村多栋房屋受损"></div>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/a9ec2605eb663c2938b7bd6ced0ab846.jpg?w=800&ssl=1&quality=75" alt="美促北京停止施压 尊重台湾民主选择"></div><p align="center"><em>美促北京停止施压 尊重台湾民主选择</em></p>
+
+雪州明年加强中国印尼旅游宣传 放眼吸引更多国际游客
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/6abe7792d597ae360e4daf791ff01224.jpg?w=800&ssl=1&quality=75" alt="雪州明年加强中国印尼旅游宣传 放眼吸引更多国际游客"></div>
+
+大马欢迎美企投资生产晶片 安华：不接受限制中企条件
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/1191dd7d8e7396348cd4db2c1f957f1c.jpg?w=800&ssl=1&quality=75" alt="大马欢迎美企投资生产晶片 安华：不接受限制中企条件"></div>
+
+標籤：中国、甘肃省、地震
+
+> 原文出處：[中国甘肃5.8级地震 多人死亡数人受困](https://mediaselangor.com/zh/2026/12/412705)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 森林河畔间感受音乐艺术 TAPAUfest逾2000人到场
+
+*2026-12-14 02:37｜Sofia Nasir*
+
+第八届TAPAUfest首次移师双溪贞卡举行，两天吸引逾2000名访客，设30摊位及12名艺人演出。
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/a1f50252b1ac720915e437daf605d0a8.jpg?w=800&ssl=1&quality=75" alt="森林河畔间感受音乐艺术 TAPAUfest逾2000人到场"></div><p align="center"><em>森林河畔间感受音乐艺术 TAPAUfest逾2000人到场</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/0710921b737adda2dc89b58c1d9d56b6.jpg?w=800&ssl=1&quality=65" alt="森林河畔间感受音乐艺术 TAPAUfest逾2000人到场"></div>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/7d2352ebbddfc27974d3e726986432fc.jpg?w=800&ssl=1&quality=60" alt="森林河畔间感受音乐艺术 TAPAUfest逾2000人到场"></div>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/90975508b416674780647332efde7c16.jpg?w=800&ssl=1&quality=60" alt="森林河畔间感受音乐艺术 TAPAUfest逾2000人到场"></div>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/f108e2e0502ac03a5c48a160ad2bcdbe.jpg?w=800&ssl=1&quality=75" alt="森林河畔间感受音乐艺术 TAPAUfest逾2000人到场"></div>
+
+（莎阿南14日讯）独立音乐与艺术节TAPAUfest在乌鲁冷岳Chongkak Park & Resort连续举行两天，吸引逾2000名访客到场，在森林与河畔之间感受音乐、艺术与自然交融的魅力。
+
+迈入第八届的TAPAUfest不仅汇聚国内外艺术人才，也结合双溪贞卡（Sungai Congkak）的自然景观，展现当地的旅游特色。
+
+TAPAUasia创意总监兼TAPAUfest活动总监阿末法里斯指出，在雪州旅游局的支持与合作下，这项创办于2014年的艺术节首次移师双溪贞卡举行。
+
+他表示，当地的森林与河流营造出独特氛围，让访客在欣赏演出的同时亲近自然，享受有别于以往的节庆体验。
+
+他接受《雪兰莪媒体》访问时说，这是第八届TAPAUfest，也是活动首次在双溪贞卡举办。当地的森林与河流尤其吸引人，能让访客感受到宁静。
+
+![](https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/8d9b46184d3558b005c7881100445ad6.jpg?w=800&ssl=1&quality=75)
+
+尽管天气不稳定，访客依然陆续到场，并积极参与各项活动。
+
+阿末法里斯透露，本届活动设有逾30个摊位，并安排12名本地及海外艺人演出，阵容包括来自印尼、泰国及新加坡的艺人。
+
+主办单位希望明年继续在双溪贞卡举办TAPAUfest，并将其发展为年度活动，逐步把当地打造为艺术与文化活动的重要据点。
+
+雪州旅游局企业通讯经理阿末纳兹里指出，该局首次与TAPAUfest合作，主要是看好这项艺术节吸引游客的潜力。
+
+他说，选择双溪贞卡作为活动地点，也符合雪州旅游局的推广方向。该局希望通过鹅唛乌鲁冷岳地质公园的旅游推广活动，带动乌鲁冷岳特色景点的发展。
+
+他表示，该局关注TAPAUfest品牌及其发展潜力已有一段时间，而乌鲁冷岳也在鹅唛乌鲁冷岳地质公园的旅游推广范围内。
+
+![](https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/0e9e34f47644e42fb63cb6de6f0b7f04.jpg?w=800&ssl=1&quality=75)
+
+他认为，这项合作有助提升当地的旅游吸引力，吸引更多国内外游客到访。
+
+阿末纳兹里补充，鉴于活动有助推动雪州旅游业发展，该局有意在未来5年继续与主办单位合作。
+
+作为Chongkak Park & Resort的官方运营单位，雪州旅游局也高度重视休闲区内各项活动的环境保护与安全措施。
+
+他强调，该局对环保设有严格要求，也会考虑突发灾害及意外事故的风险，限制入场人数，以保障访客安全。
+
+鹅唛乌鲁冷岳地质公园于2022年获列为国家地质公园，占地逾11万2000公顷，范围横跨两个县的行政辖区及三个地方政府辖区，拥有20个主要地质景点。
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/eefd1cfea40028ab952f069672473d4e.png?w=800&ssl=1&quality=75" alt="14公里石英山脊具世界级价值 鹅唛乌冷地质公园最快明年申遗"></div><p align="center"><em>14公里石英山脊具世界级价值 鹅唛乌冷地质公园最快明年申遗</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/45ea27967027c454bea7cca7b13af8c4.png?w=800&ssl=1&quality=75" alt="雪州3县遇强降雨袭击 至少8个地区发生水灾"></div><p align="center"><em>雪州3县遇强降雨袭击 至少8个地区发生水灾</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/8554de01ca4b5b36708a1b0377c884a5.webp?w=800&ssl=1&quality=75" alt="黄宝腾Satria撞倒女骑士逃逸 警方追查司机下落"></div><p align="center"><em>黄宝腾Satria撞倒女骑士逃逸 警方追查司机下落</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/d703296af1ecf7f77699eeb7c68ef3ae.jpg?w=800&ssl=1&quality=75" alt="闪避横越马路动物 轿车失控坠河司机无恙"></div><p align="center"><em>闪避横越马路动物 轿车失控坠河司机无恙</em></p>
+
+標籤：TAPAUfest、乌鲁冷岳、艺术节
+
+> 原文出處：[森林河畔间感受音乐艺术 TAPAUfest逾2000人到场](https://mediaselangor.com/zh/2026/12/412710)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 沟渠惊现人类头骨及骨骸 失踪者父亲认出部分物品
 
 *2026-12-14 02:16｜雪兰莪媒体团队*
@@ -700,42 +796,6 @@ Siti Rohaizah Zainal
 
 
 ---
-### 65名小商贩参与转型计划 雪州助掌握AI拓展业务
-
-*2026-12-13 10:40｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/6a94cfcb88fc5835224d90fe610c472e.jpg?w=800&ssl=1&quality=65" alt="65名小商贩参与转型计划 雪州助掌握AI拓展业务"></div><p align="center"><em>65名小商贩参与转型计划 雪州助掌握AI拓展业务</em></p>
-
-（莎阿南13日讯）雪兰莪州政府通过2026年“ 雪州小商家转型援助计划 ”（TABS），为65名小商贩提供培训与指导，协助他们掌握人工智能（AI）技术及数码营销，提升业务经营能力。
-
-雪州消除贫穷及人力资源事务行政议员巴巴莱都指出，参与这项为期5个月计划的商家，皆为雪州消除贫穷蓝图援助计划（Blueprint）及雪州印裔企业家器材援助计划（i-SEED）的受惠者。
-
-他说，参与者将接触多项创业课程，包括策略规划、财务管理、数码营销与销售，以及如何在商业运作中应用人工智能。
-
-“计划也涵盖个人及小组指导环节，并安排参与者走访商家营业场所及进行标杆学习，让他们获得更全面的学习体验。”
-
-他在脸书发帖指出，参与者受促善用所学知识、技能及经验，进一步拓展业务、增加收入，并为当地社区创造更多就业机会。
-
-另一方面，巴巴莱都认为，雪州发展机构（PKNS）可通过旗下子公司PKNS FMI，探讨参与雪州关怀政府房屋计划的合作机会。
-
-“双方尤其可研究合作兴建房屋，为低收入群体及有需要的家庭提供更安全、舒适的居所。”
-
-他指出，这项合作也符合雪州政府的目标，即进一步强化PKNS作为州发展机构的角色，以推动社会经济发展及提升人民福祉。
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/37daa4f8309b956c8a71e6fa79fd79e5.jpg?w=800&ssl=1&quality=75" alt="原住民青年掌握技能拓展出路 巴巴莱杜鼓励参与TVET"></div><p align="center"><em>原住民青年掌握技能拓展出路 巴巴莱杜鼓励参与TVET</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/3d9c5786312ec65c4bac6513a26ecb33.jpg?w=800&ssl=1&quality=75" alt="雪州援助瓜雪26乡区小商贩 添购设备改善营运"></div><p align="center"><em>雪州援助瓜雪26乡区小商贩 添购设备改善营运</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/1ebbf161ec57b833546946caf6761f4f.jpg?w=800&ssl=1&quality=75" alt="雪州小商家转型援助计划 扶持微企持续发展与竞争"></div><p align="center"><em>雪州小商家转型援助计划 扶持微企持续发展与竞争</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/bbf340f347593612a82d23c794259d97.jpg?w=800&ssl=1&quality=75" alt="雪州每周监督快速防洪工程 年底目标完成率近九成"></div><p align="center"><em>雪州每周监督快速防洪工程 年底目标完成率近九成</em></p>
-
-標籤：雪州、巴巴莱都、小贩商、AI、TABS、雪州小商家转型援助计划
-
-> 原文出處：[65名小商贩参与转型计划 雪州助掌握AI拓展业务](https://mediaselangor.com/zh/2026/12/412639)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 军机运毒案复杂且嫌犯众多 内长：援引SOSMA延长扣留期
 
 *2026-12-13 10:18｜马新社*
@@ -1120,37 +1180,39 @@ Siti Rohaizah Zainal
 
 
 ---
-### 旺阿兹莎：防范家暴须从小教育 培养尊重他人及情绪管理意识
+### 65名小商贩参与转型计划 雪州助掌握AI拓展业务
 
-*2026-12-13 07:36｜雪兰莪媒体团队*
+*2026-12-13 10:40｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/9beb1598cf8dcb9721327a1ac74d5b65.jpg?w=800&ssl=1&quality=75" alt="旺阿兹莎：防范家暴须从小教育 培养尊重他人及情绪管理意识"></div><p align="center"><em>旺阿兹莎：防范家暴须从小教育 培养尊重他人及情绪管理意识</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/6a94cfcb88fc5835224d90fe610c472e.jpg?w=800&ssl=1&quality=65" alt="65名小商贩参与转型计划 雪州助掌握AI拓展业务"></div><p align="center"><em>65名小商贩参与转型计划 雪州助掌握AI拓展业务</em></p>
 
-（瓜拉雪兰莪13日讯）首相夫人拿督斯里旺阿兹莎指出，应从儿童时期开始灌输礼仪、品德、情绪管理及相互尊重的观念，以培养拒绝任何形式暴力，尤其是针对妇女和儿童暴力行为的新一代。
+（莎阿南13日讯）雪兰莪州政府通过2026年“ 雪州小商家转型援助计划 ”（TABS），为65名小商贩提供培训与指导，协助他们掌握人工智能（AI）技术及数码营销，提升业务经营能力。
 
-她说，遏制针对妇女及儿童的暴力行为必须受到高度重视，因为每个人无论年龄、性别或背景，都有权获得保护。
+雪州消除贫穷及人力资源事务行政议员巴巴莱都指出，参与这项为期5个月计划的商家，皆为雪州消除贫穷蓝图援助计划（Blueprint）及雪州印裔企业家器材援助计划（i-SEED）的受惠者。
 
-也是马来西亚希盟夫人福利慈善联谊协会（KASIH MALAYSIA）主席的旺阿兹莎指出，解决暴力问题不应仅着重于提供投诉管道及受害者援助，也必须涵盖短期和长期预防措施，避免更多人成为施暴者。
+他说，参与者将接触多项创业课程，包括策略规划、财务管理、数码营销与销售，以及如何在商业运作中应用人工智能。
 
-她举例，芬兰从学前教育阶段便开始向儿童灌输身体安全、情绪管理及相互尊重的知识，同时鼓励家长，包括父亲积极参与。
+“计划也涵盖个人及小组指导环节，并安排参与者走访商家营业场所及进行标杆学习，让他们获得更全面的学习体验。”
 
-“我们需要推动世代改变，包括举办更多倡导活动，尤其是提高年轻人的醒觉意识，让他们明白虐待他人是错误且不应发生的行为。”
+他在脸书发帖指出，参与者受促善用所学知识、技能及经验，进一步拓展业务、增加收入，并为当地社区创造更多就业机会。
 
-旺阿兹莎也是敦拉萨镇国会议员，今日在八丁燕带育智华小，为“为妇女与儿童挺身而出，团结推动改变”计划主持开幕时，如是指出。
+另一方面，巴巴莱都认为，雪州发展机构（PKNS）可通过旗下子公司PKNS FMI，探讨参与雪州关怀政府房屋计划的合作机会。
 
-出席者包括卫生部长兼瓜拉雪兰莪国会议员拿督斯里祖基菲里，以及八打灵全体尊严集团（Martabat PJ）主席张凤玲（译音）。
+“双方尤其可研究合作兴建房屋，为低收入群体及有需要的家庭提供更安全、舒适的居所。”
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/9f9263b76cc55052f8322461679349a5.jpg?w=800&ssl=1&quality=75" alt="政府设立多项保护及援助机制 旺阿兹莎：保护妇孺免被施暴"></div><p align="center"><em>政府设立多项保护及援助机制 旺阿兹莎：保护妇孺免被施暴</em></p>
+他指出，这项合作也符合雪州政府的目标，即进一步强化PKNS作为州发展机构的角色，以推动社会经济发展及提升人民福祉。
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/9671d2147d10334f45115ffd0f95b5c3.jpg?w=800&ssl=1&quality=75" alt="旺阿兹莎：性别平等应成为社会经济发展催化剂"></div><p align="center"><em>旺阿兹莎：性别平等应成为社会经济发展催化剂</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/37daa4f8309b956c8a71e6fa79fd79e5.jpg?w=800&ssl=1&quality=75" alt="原住民青年掌握技能拓展出路 巴巴莱杜鼓励参与TVET"></div><p align="center"><em>原住民青年掌握技能拓展出路 巴巴莱杜鼓励参与TVET</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/ecab418f551d205060c05a0b855dc7cf.png?w=800&ssl=1&quality=75" alt="寿命延长更需独立生活 旺阿兹莎促提升健康意识"></div><p align="center"><em>寿命延长更需独立生活 旺阿兹莎促提升健康意识</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/3d9c5786312ec65c4bac6513a26ecb33.jpg?w=800&ssl=1&quality=75" alt="雪州援助瓜雪26乡区小商贩 添购设备改善营运"></div><p align="center"><em>雪州援助瓜雪26乡区小商贩 添购设备改善营运</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/7688944dcf39cf60566f00a9108a87f3.jpg?w=800&ssl=1&quality=75" alt="英雄基金筹获逾350万令吉 旺姐：须关注退伍军人福祉"></div><p align="center"><em>英雄基金筹获逾350万令吉 旺姐：须关注退伍军人福祉</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/1ebbf161ec57b833546946caf6761f4f.jpg?w=800&ssl=1&quality=75" alt="雪州小商家转型援助计划 扶持微企持续发展与竞争"></div><p align="center"><em>雪州小商家转型援助计划 扶持微企持续发展与竞争</em></p>
 
-標籤：旺阿兹莎、暴力行为
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/bbf340f347593612a82d23c794259d97.jpg?w=800&ssl=1&quality=75" alt="雪州每周监督快速防洪工程 年底目标完成率近九成"></div><p align="center"><em>雪州每周监督快速防洪工程 年底目标完成率近九成</em></p>
 
-> 原文出處：[旺阿兹莎：防范家暴须从小教育 培养尊重他人及情绪管理意识](https://mediaselangor.com/zh/2026/12/412607)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
+標籤：雪州、巴巴莱都、小贩商、AI、TABS、雪州小商家转型援助计划
+
+> 原文出處：[65名小商贩参与转型计划 雪州助掌握AI拓展业务](https://mediaselangor.com/zh/2026/12/412639)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -1631,48 +1693,6 @@ MPAJ响应国际反贪日 强调廉洁施政与透明治理
 標籤：雪州圣诞节庆典、阿米鲁丁、多元文化
 
 > 原文出處：[雪州圣诞庆典促进各族和谐 民众珍惜多元文化与宗教特色](https://mediaselangor.com/zh/2026/12/412537)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 雪州政府绝不姑息贪污滥权 阿米鲁丁：不论身份地位一视同仁
-
-*2026-12-13 02:25｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/c3f0fa2fc2394082a5527391900ff4e8.jpg?w=800&ssl=1&quality=75" alt="雪州政府绝不姑息贪污滥权 阿米鲁丁：不论身份地位一视同仁"></div><p align="center"><em>雪州政府绝不姑息贪污滥权 阿米鲁丁：不论身份地位一视同仁</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ee00b1e0d49b0ff0be144cf45743a33b.jpg?w=800&ssl=1&quality=75" alt="雪州政府绝不姑息贪污滥权 阿米鲁丁：不论身份地位一视同仁"></div>
-
-（莎阿南13日讯）雪兰莪州政府绝不姑息任何形式的贪污及滥权行为，无论涉及者拥有何种身份、地位或影响力，都不会获得宽容。
-
-雪州州务大臣拿督斯里阿米鲁丁指出，这项承诺符合雪州苏丹沙拉夫丁殿下的御谕，即强调加强廉正文化及提升州政府行政素质的重要性。
-
-他昨日通过脸书发文指出，州政府将继续优先关注与人民日常生活息息相关的课题，包括水灾、垃圾管理、道路维修、可负担房屋及城市贫穷问题。
-
-他说，政府作出的每项决定，都必须附带明确的后续行动、指定负责单位，并落实监督机制，以确保人民面对的问题获得解决。
-
-阿米鲁丁也感谢雪州苏丹殿下的御谕及劝诫，并强调州政府全体行政团队将继续秉持廉正及尽责的精神，履行所肩负的职责。
-
-较早前，他出席在巴生阿南沙王宫举行的雪州苏丹沙拉夫丁殿下81岁华诞 册封及颁授勋衔仪式 ，共有86人在仪式上获颁雪州勋衔。
-
-雪州苏丹沙拉夫丁殿下在仪式上御谕， 促请州领导层更频繁深入民间 ，尤其是经常接获投诉的地区，亲自聆​​听居民的心声与诉求。
-
-殿下也强调，实地巡视所得的结果，必须提呈至行政层面，以采取后续行动。
-
-殿下同时要求州行政团队必须具备廉正操守、远见及高效率，认真履行受委托的职责。
-
-“州政府真正的施政素质，将取决于公共服务的效率、执法的坚定程度，以及解决人民所面对问题的决心。”
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/0d5f4a0af0f047202f477931e211e47a.jpg?w=800&ssl=1&quality=75" alt="雪苏丹81岁华诞兼登基25周年 阿米鲁丁感念殿下关怀子民"></div><p align="center"><em>雪苏丹81岁华诞兼登基25周年 阿米鲁丁感念殿下关怀子民</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/148d46ecdea7404c57b625dd9be1cf6d.jpg?w=800&ssl=1&quality=75" alt="雪苏丹华诞册封86人 扎碧达、阿妮阿末、纳兹里封拿督"></div><p align="center"><em>雪苏丹华诞册封86人 扎碧达、阿妮阿末、纳兹里封拿督</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/fa98ba96c355d2b8d60143a36f00426d.jpg?w=800&ssl=1&quality=70" alt="雪苏丹81岁华诞 86人获册封勋衔及勋章"></div><p align="center"><em>雪苏丹81岁华诞 86人获册封勋衔及勋章</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/2db7e39b9f2a139220aee1fc84df3e1e.jpg?w=800&ssl=1&quality=75" alt="雪州苏丹81岁华诞庆典 明册封86人包括5拿督斯里"></div><p align="center"><em>雪州苏丹81岁华诞庆典 明册封86人包括5拿督斯里</em></p>
-
-標籤：贪污、阿米鲁丁、廉正文化、雪州苏丹、华诞
-
-> 原文出處：[雪州政府绝不姑息贪污滥权 阿米鲁丁：不论身份地位一视同仁](https://mediaselangor.com/zh/2026/12/412531)｜授權：版權屬雪蘭莪媒體（Media Selangor）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

@@ -222,36 +222,6 @@ Pilihan raya yang melabuhkan tirainya semalam menyaksikan GPS memperoleh majorit
 
 
 ---
-### Tiga ekor buaya berjaya ditangkap di Tebingan Sungai Sarawak
-
-*2026-12-13 02:33｜TVS*
-
-![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-13T090713.964.png?w=1200&ssl=1&quality=75)
-
-KUCHING, 13 Dis: Tiga ekor buaya berjaya ditangkap dan dikeluarkan dari Sungai Sarawak menerusi operasi pemantauan dan penangkapan yang dijalankan Sarawak Forestry Corporation (SFC) sejak 7 Disember lalu.
-
-Dalam operasi terbaharu kelmarin pasukan Swift Wildlife Action Team (SWAT) SFC dengan kerjasama pemburu buaya berlesen, Sarawak CROCTER, berjaya menangkap dua ekor buaya masing-masing berukuran lima dan lapan kaki.
-
-Operasi berkenaan dilaksanakan susulan beberapa laporan penampakan buaya di sekitar Tebingan Sungai Sarawak khususnya di kawasan tumpuan orang ramai.
-
-SFC dalam kenyataannya memaklumkan operasi pemantauan dan penangkapan masih diteruskan bagi mengesan buaya lain, terutama yang bersaiz besar dan dilaporkan berada di sekitar kawasan berkenaan.
-
-“Orang ramai bagaimanapun diingatkan supaya tidak menganggap kawasan Tebingan Sungai Sarawak sudah bebas daripada ancaman buaya walaupun tiga reptilia itu berjaya ditangkap.
-
-“Mereka turut dinasihatkan supaya sentiasa berwaspada ketika berada berhampiran sungai serta mengelakkan diri daripada berada terlalu dekat dengan gigi air,” kata kenyataan itu.
-
-Orang ramai juga diminta tidak memberi makanan kepada buaya atau membuang sisa makanan ke dalam sungai kerana tindakan itu boleh menarik kehadiran reptilia berkenaan.
-
-Sebarang penampakan buaya hendaklah dilaporkan segera menerusi aplikasi Sarawak Croc Watch, talian hotline atau pejabat SFC berhampiran.
-
-SFC merakamkan penghargaan kepada orang ramai yang menyalurkan maklumat serta semua pihak yang membantu menjayakan operasi berkenaan.
-
-SFC menegaskan komitmennya untuk terus mengurus konflik manusia-buaya dengan mengutamakan keselamatan komuniti.-TVS
-
-> 原文出處：[Tiga ekor buaya berjaya ditangkap di Tebingan Sungai Sarawak](https://www.tvsarawak.my/2026/12/13/tiga-ekor-buaya-berjaya-ditangkap-di-tebingan-sungai-sarawak/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### Wanita ditemukan rentung dalam kebakaran rumah di Lundu
 
 *2026-12-13 04:03｜TVS*
@@ -277,6 +247,54 @@ Mangsa kemudian diserahkan kepada pihak polis dan Kementerian Kesihatan Malaysia
 Operasi melibatkan seramai 11 anggota BBP Lundu dengan bantuan sebuah jentera CFRT, LFRT dan EMRS, selain enam anggota polis serta dua anggota KKM.-TVS
 
 > 原文出處：[Wanita ditemukan rentung dalam kebakaran rumah di Lundu](https://www.tvsarawak.my/2026/12/13/wanita-ditemukan-rentung-dalam-kebakaran-rumah-di-lundu/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Penduduk mahu Leonard lebih dekat dengan rakyat
+
+*2026-12-13 12:42｜Asmah Adenan*
+
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-52-1.jpg?w=1200&ssl=1&quality=75)
+
+SRI AMAN, 13 Dis: Kemenangan tipis Ahli Dewan Undangan Negeri (ADUN) N.32 Simanggang, Leonard Libau Anol pada Pilihan Raya Umum (PRU) Dewan Undangan Negeri (DUN) Sarawak Ke-13 semalam disifatkan sebagai peluang untuk beliau membuktikan kemampuan serta menunaikan janji kepada penduduk setempat.
+
+Pesara polis, Rahmat Mohamad Pakir, yang juga penduduk Kampung Muhibbah berkata, walaupun kemenangan Leonard dengan majoriti tipis, keputusan itu tetap memberi ruang kepada wakil rakyat baharu berkenaan untuk membuktikan keupayaannya membawa pembaharuan dan meneruskan pembangunan di kawasan Simanggang.
+
+Menurutnya, jumlah majoriti yang diperoleh bukan perkara utama, sebaliknya keupayaan Leonard melaksanakan tanggungjawab serta menyelesaikan perkara yang masih belum dapat direalisasikan oleh wakil rakyat terdahulu.
+
+“Berapa undi yang dia dapat tidaklah menjadi masalah kerana perkara itu boleh diperbaiki melalui pembaharuan terhadap perkara lama yang terbengkalai dan ada juga yang tidak sempat dilakukan oleh calon terdahulu.
+
+“Ini merupakan satu peluang yang diberikan kepada calon baharu untuk membuktikan legasi yang akan dilakukannya,” katanya kepada TVS.
+
+Rahmat berkata, penduduk khususnya di kawasan N.32 Simanggang berharap pembangunan yang dirancang dapat diteruskan bagi meningkatkan kemajuan kawasan itu, sekali gus memberi manfaat kepada masyarakat setempat.
+
+Rahmat turut mengingatkan penduduk supaya tidak terlalu awal membuat penilaian negatif terhadap kepimpinan baharu, sebaliknya memberikan ruang kepada Leonard untuk melaksanakan tanggungjawab yang diamanahkan.
+
+Katanya, pembangunan bukan sesuatu yang boleh dilaksanakan dalam tempoh singkat kerana memerlukan perancangan teliti, penyelarasan peruntukan serta proses pelaksanaan yang mengambil masa.
+
+“Sebagai rakyat atau warga, kita perlu bersabar menunggu pembangunan disiapkan. Sesuatu pembangunan bukan perkara yang boleh dilakukan dengan mudah dan cepat kerana ia memerlukan perancangan serta peruntukan yang perlu diselaraskan,” katanya.
+
+Sementara itu, bagi pesara kerajaan, Nurul Halim Mohamad Wasli berkata, kemenangan dengan majoriti tipis sebanyak 135 undi itu membuktikan masih terdapat ruang untuk memperkukuh keyakinan penduduk terhadap kepimpinan GPS di Simanggang.
+
+Halim mengakui tidak menjangkakan Leonard mampu memenangi kerusi berkenaan berikutan persaingan sengit dengan calon Bebas, Wilson Entebang.
+
+“Pada mulanya, saya sendiri tidak menduga calon GPS, Encik Leonard akan menang kerana persaingan dengan Wilson amat sengit.
+
+“Namun, alhamdulillah dan syukur kerana penduduk di sini masih memberikan kepercayaan kepada GPS, khususnya kepada Premier Sarawak serta calon yang dipilih untuk meneruskan agenda pembangunan di kawasan ini,” katanya.
+
+Menurutnya, antara perkara yang diharapkan dapat diberikan perhatian oleh wakil rakyat baharu itu ialah menaik taraf kemudahan jalan raya, khususnya memperluaskan jalan serta meningkatkan sistem perparitan bagi memastikan keselesaan dan keselamatan pengguna.
+
+Selain itu, Halim berharap komitmen Leonard dalam memperkukuh sektor pendidikan dan membuka lebih banyak peluang ekonomi serta pekerjaan kepada penduduk setempat dapat direalisasikan termasuk projek pembangunan yang telah dirancang dan diluluskan menerusi inisiatif Projek Transformasi Luar Bandar (RTP) bagi tahun 2027 dapat diteruskan, khususnya projek yang memberi manfaat kepada penduduk Kampung Muhibbah.
+
+Halim turut menyuarakan harapan agar cadangan pembinaan jalan pintas dari kawasan Hospital Sri Aman ke kawasan berhampiran SMK Sri Aman diberikan perhatian bagi melancarkan pergerakan trafik serta mengurangkan kesesakan di kawasan berkenaan.
+
+Dalam pada itu, Halim berpandangan kemenangan tipis tersebut perlu dijadikan peringatan kepada Leonard supaya lebih mendekati masyarakat dan meningkatkan kehadiran dalam program serta aktiviti bersama penduduk.
+
+Katanya, hubungan rapat antara wakil rakyat dengan masyarakat penting bagi membina kepercayaan serta memastikan setiap permasalahan penduduk dapat diketahui dan diberikan perhatian sewajarnya.
+
+Pada PRU DUN Sarawak Ke-13, Leonard (SUPP-GPS) berjaya memenangi kerusi DUN N.32 Simanggang dengan memperoleh 5,881 undi, menewaskan calon Bebas Wilson Entebang yang meraih 5,746 undi, manakala calon Parti Bumi Kenyalang (PBK), Peli Aron memperoleh 62 undi. – TVS
+
+> 原文出處：[Penduduk mahu Leonard lebih dekat dengan rakyat](https://www.tvsarawak.my/2026/12/13/penduduk-mahu-leonard-lebih-dekat-dengan-rakyat/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -439,6 +457,36 @@ Operasi melibatkan seramai 11 anggota BBP Lundu dengan bantuan sebuah jentera CF
 随着砂盟在本届选举中大获全胜，该盟已获得人民赋予的新委托，将继续掌舵砂政权。
 
 > 原文出處：[阿邦佐：砂依法争取权益 携联邦寻求共赢](https://www.tvsarawak.my/2026/12/13/%e9%98%bf%e9%82%a6%e4%bd%90%ef%bc%9a%e7%a0%82%e4%be%9d%e6%b3%95%e4%ba%89%e5%8f%96%e6%9d%83%e7%9b%8a-%e6%90%ba%e8%81%94%e9%82%a6%e5%af%bb%e6%b1%82%e5%85%b1%e8%b5%a2/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Tiga ekor buaya berjaya ditangkap di Tebingan Sungai Sarawak
+
+*2026-12-13 02:33｜TVS*
+
+![](https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-13T090713.964.png?w=1200&ssl=1&quality=75)
+
+KUCHING, 13 Dis: Tiga ekor buaya berjaya ditangkap dan dikeluarkan dari Sungai Sarawak menerusi operasi pemantauan dan penangkapan yang dijalankan Sarawak Forestry Corporation (SFC) sejak 7 Disember lalu.
+
+Dalam operasi terbaharu kelmarin pasukan Swift Wildlife Action Team (SWAT) SFC dengan kerjasama pemburu buaya berlesen, Sarawak CROCTER, berjaya menangkap dua ekor buaya masing-masing berukuran lima dan lapan kaki.
+
+Operasi berkenaan dilaksanakan susulan beberapa laporan penampakan buaya di sekitar Tebingan Sungai Sarawak khususnya di kawasan tumpuan orang ramai.
+
+SFC dalam kenyataannya memaklumkan operasi pemantauan dan penangkapan masih diteruskan bagi mengesan buaya lain, terutama yang bersaiz besar dan dilaporkan berada di sekitar kawasan berkenaan.
+
+“Orang ramai bagaimanapun diingatkan supaya tidak menganggap kawasan Tebingan Sungai Sarawak sudah bebas daripada ancaman buaya walaupun tiga reptilia itu berjaya ditangkap.
+
+“Mereka turut dinasihatkan supaya sentiasa berwaspada ketika berada berhampiran sungai serta mengelakkan diri daripada berada terlalu dekat dengan gigi air,” kata kenyataan itu.
+
+Orang ramai juga diminta tidak memberi makanan kepada buaya atau membuang sisa makanan ke dalam sungai kerana tindakan itu boleh menarik kehadiran reptilia berkenaan.
+
+Sebarang penampakan buaya hendaklah dilaporkan segera menerusi aplikasi Sarawak Croc Watch, talian hotline atau pejabat SFC berhampiran.
+
+SFC merakamkan penghargaan kepada orang ramai yang menyalurkan maklumat serta semua pihak yang membantu menjayakan operasi berkenaan.
+
+SFC menegaskan komitmennya untuk terus mengurus konflik manusia-buaya dengan mengutamakan keselamatan komuniti.-TVS
+
+> 原文出處：[Tiga ekor buaya berjaya ditangkap di Tebingan Sungai Sarawak](https://www.tvsarawak.my/2026/12/13/tiga-ekor-buaya-berjaya-ditangkap-di-tebingan-sungai-sarawak/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

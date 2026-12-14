@@ -142,7 +142,7 @@ Takaichi is also hoping to exchange opinions with US President Donald Trump duri
 
 North Korea has sharply criticized Japan's deployment of long-range missiles at a Ground Self-Defense Force camp in the northern prefecture of Hokkaido, warning that sites hosting the weapons could become key targets for Pyongyang.
 
-![](https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261213de90943_E0000270757_L.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261213de90943_E0000270757_L.jpg&q=75)
 
 Japan's Defense Ministry began deploying the missiles at Camp Kamifurano on Friday. The ministry says they can serve as counterstrike capabilities.
 
@@ -356,7 +356,7 @@ The railway is scheduled to be fully operational in January 2028.
 
 Thailand's luxury real estate market is booming as the government rolls out the welcome mat for wealthy foreign buyers.
 
-![](https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261211de90457_E0000268379_L.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261211de90457_E0000268379_L.jpg&q=75)
 
 One of the key features of the premium SCOPE Thonglor condo tower located in central Bangkok is that there is only one residence on each floor.
 

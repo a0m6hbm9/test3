@@ -1,3 +1,15 @@
+### Police seize nearly $50,000 from alleged illegal gambling ring in Toorak
+
+*2026-12-14 02:37｜Natasha Schapova*
+
+Authorities searched an apartment in Melbourne's south-east where 13 people had gathered for an alleged illegal gambling event, arresting a man believed to be the ringleader.
+
+標籤：Police、Gambling
+
+> 原文出處：[Police seize nearly $50,000 from alleged illegal gambling ring in Toorak](https://www.abc.net.au/news/2026-12-14/illegal-gambling-in-toorak-money-seized-man-arrested/107496686)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Man charged with allegedly planning terrorist act, child abuse offences
 
 *2026-12-14 02:23*
@@ -22,7 +34,7 @@ While wars rage, tariffs wreak havoc on trade relationships and climate disrupti
 
 
 ---
-### PM discusses response to cyber attacks with AI CEOs
+### PM says advanced AI models 'explicitly' discussed with tech CEOs
 
 *2026-12-14 02:16｜Tom Lowrey*
 
@@ -30,7 +42,7 @@ The prime minister has used the meeting with AI company bosses to press the issu
 
 標籤：AI、Federal Government、Government and Politics、Federal Parliament、Cyber Security
 
-> 原文出處：[PM discusses response to cyber attacks with AI CEOs](https://www.abc.net.au/news/2026-12-14/albanese-meets-ai-ceos/107496640)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[PM says advanced AI models 'explicitly' discussed with tech CEOs](https://www.abc.net.au/news/2026-12-14/albanese-meets-ai-ceos/107496640)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -250,15 +262,15 @@ Supply disruptions continue across Woolworths in the wake of a cyber attack. The
 
 
 ---
-### Live: PM says advanced AI models 'explicitly' discussed with company bosses
+### Live: Corruption watchdog finds former senior public servant engaged in 'serious corrupt conduct'
 
 *2026-12-13 19:58｜Joshua Boscaini*
 
-OpenAI's chief told the prime minister there is no evidence its artificial intelligence models are behind cyber attacks on Australian businesses. Follow live.
+The National Anti-Corruption Commission says a former senior public servant engaged in "serious corrupt conduct" by subverting recruitment and procurement processes. Follow live.
 
 標籤：Government and Politics、Federal Government、Parliament
 
-> 原文出處：[Live: PM says advanced AI models 'explicitly' discussed with company bosses](https://www.abc.net.au/news/2026-12-14/federal-politics-live-blog-albanese-openai-meeting/107495226)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Live: Corruption watchdog finds former senior public servant engaged in 'serious corrupt conduct'](https://www.abc.net.au/news/2026-12-14/federal-politics-live-blog-albanese-openai-meeting/107495226)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -283,15 +295,3 @@ Queenslanders are being warned "hot and sticky" conditions will likely persist a
 標籤：Weather
 
 > 原文出處：[Sweltering days ahead for Queensland as heatwave conditions continue](https://www.abc.net.au/news/2026-12-14/queensland-heatwave-conditions-continue-until-wednesday/107493886)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### As inflation hits, country towns urge tourists to keep visiting
-
-*2026-12-13 19:39｜Josh Brine and Becc Bird*
-
-Operators in the regions rely on summer tourism, but financial strain is leading some customers to cut their holidays short.
-
-標籤：Tourism and Leisure Industry、Travel and Tourism、Regional Communities
-
-> 原文出處：[As inflation hits, country towns urge tourists to keep visiting](https://www.abc.net.au/news/2026-12-14/financial-pressures-behind-tourism-decline/107480054)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準

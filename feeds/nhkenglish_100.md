@@ -250,7 +250,7 @@ Zoo officials say the floral tribute stand will remain in place for the time bei
 
 *2026-12-13 15:29*
 
-![](https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261213de90807_E0000270165_L.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261213de90807_E0000270165_L.jpg&q=1)
 
 Rare snow grouses have molted into their pure white winter plumage at a zoo in Toyama City, central Japan.
 
@@ -382,7 +382,7 @@ A major real estate firm says new condo supply in central Bangkok nearly tripled
 
 Indonesia's agriculture minister, Andi Amran Sulaiman, has been chosen as the country's new vice president. He succeeds Gibran Rakabuming Raka, the son of former President Joko Widodo.
 
-![](https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261211de90456_E0000268385_L.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261211de90456_E0000268385_L.jpg&q=75)
 
 Gibran resigned last month amid questions over his academic background and eligibility for the post. Experts say the appointment of a new vice president could strengthen President Prabowo Subianto's grip on power. The country's parliament convened a plenary session on Friday. At least 700 members of the People's Consultative Assembly attended. Amran was selected through consensus with no objections.
 
@@ -616,7 +616,7 @@ The government is considering subsidies to help fund discount coupons for restau
 
 Japan's finance minister is warning markets that the authorities could soon act to stem the yen's weakness.
 
-![](https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261211de90103_E0000265542_L.jpg?w=800&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261211de90103_E0000265542_L.jpg&q=75)
 
 This comes after the currency fell to the upper 161-yen range against the dollar, a level not seen since July.
 

@@ -10,11 +10,11 @@
 
 另外，莫文韜希望，會所未來加入更多復康設施，及從飲品入手，讓球員恢復得更快及改善身體質素。
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55706018695_35a071a3ac_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55706018695_35a071a3ac_b.jpg&q=75)
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55705795684_d671a7d113_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55705795684_d671a7d113_b.jpg&q=75)
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55704615877_3849aa6082_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55704615877_3849aa6082_b.jpg&q=75)
 
 預告將增兵 嘆欠運要搵風水師
 
@@ -22,9 +22,9 @@
 
 莫文韜認為球隊今季有進步空間，亦出現欠運的情況：「一開始賽程，都唔知點解賽程排成咁，全部對晒頭嗰啲，好易被佢打到無信心。」他續提到在之後的四場比賽與同級的球隊交手，卻被對手在補時扳平：「真係唔係好得，除咗搵外援之外，我哋會拜神，同埋搵風水師睇一睇。」
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55706021035_8419734121_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55706021035_8419734121_b.jpg&q=75)
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55704618062_a06a35a37c_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55704618062_a06a35a37c_b.jpg&q=75)
 
 伍樂城：女團做音樂與踢波均需台下十年功
 
@@ -32,7 +32,7 @@
 
 伍樂城又期望透過今次合作，Honey Punch 能夠成為橋樑，將充滿動感的流行音樂元素，帶入球場，令球場更熱血沸騰。
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55704619062_b4f59aaf34_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55704619062_b4f59aaf34_b.jpg&q=75)
 
 獲委任為青苗發展專員 李輝立：原本是出任賽事監督
 
@@ -40,7 +40,7 @@
 
 李輝立稱原本是出任賽事監督一職，惟姚基斯認為其出任流浪總監數十年，在退休後卻改任賽事監督是十分低微：「佢突然間整個『專員』俾我，我被人笑我級數好高，內部可能有啲人覺得唔係咁好。」
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55705801569_2c8745b1b8_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55705801569_2c8745b1b8_b.jpg&q=75)
 
 足總董事局未通過該委任 冀一併協助三梯隊
 
@@ -60,43 +60,43 @@
 
 （獨媒報導） 至尊沙田周日在主場斧山道運動場出戰港超聯，以2：0擊敗冠忠南區，取得今季第二場聯賽勝仗，並且為各項共13場賽事以來，第一次保持清白之身。今場焦點之一落在來自韓國的女藝人，現為台灣味全龍 Dragon Beauties 啦啦隊成員李多慧，她在半場表演，並先以流利普通話發言多謝球迷，並熱舞打氣助慶。
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55705620176_aea72cfe58_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55705620176_aea72cfe58_b.jpg&q=75)
 
 至尊沙田今場由黃梓謙把關，並盡用6名外援，包括馬斯奧、鄧達思、安沙、鷹取聖、艾托爾及占士史葛。南區則續有隊長佐佐木周任正選，配合黃皓雋、井上龍也及卡朗攻堅。
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55706030160_36cd107758_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55706030160_36cd107758_b.jpg&q=75)
 
 上半場南區先開波，至尊沙田欲採取主動，18分鐘，占士史葛右路盤球推進，此子勉強起腳，皮球落入林學曦腳下，後者禁區外起腳得手，收死伍瑋謙，主隊先拔頭籌領先1：0。鄧達思及後在禁區內疑犯手球，惟球證黃寶陞未有表示，引起南區球員不滿，至尊沙田半場領先一球。
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55706031120_d8f44dc8f2_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55706031120_d8f44dc8f2_b.jpg&q=75)
 
 李多慧半場表演助慶 安沙下半場入波
 
 今場焦點之一落在來自韓國的女藝人，現為台灣味全龍Dragon Beauties 啦啦隊成員李多慧，至尊沙田邀請其在半場表演，她先以流利普通話發言多謝球迷，並熱舞打氣助慶。
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55705625641_16356be45b_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55705625641_16356be45b_b.jpg&q=75)
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55704633937_bf1bf996a2_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55704633937_bf1bf996a2_b.jpg&q=75)
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55704635267_6d1807256d_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55704635267_6d1807256d_b.jpg&q=75)
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55705817229_7dbdc3b478_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55705817229_7dbdc3b478_b.jpg&q=75)
 
 下半場換邊，南區換入史提芬彭利拿，收起卡朗，惟仍未能取回主導權，只能透過兩翼高空攻勢。56分鐘，至尊沙田一次角球攻勢，安沙接應頂入，主隊贏到2：0。58分鐘，南區眼見勢色不對，派出潘沛軒、川瀨浩太，收起佐佐木周及李嘉耀。
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55705816469_3a3eb2e15b_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55705816469_3a3eb2e15b_b.jpg&q=75)
 
 逾千人入場 王至尊對贏波感非常開心
 
 南區及後繼續加強攻勢，透過高空轟炸。67分鐘，史提芬彭利拿禁區內竟用「上帝之手」拍打皮球，被罰黃牌。兩隊及後互有攻勢，均未能轉化成入球。
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55705631306_7714227ee2_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55705631306_7714227ee2_b.jpg&q=75)
 
 戰至補時階段，潘沛軒左路單刀竟射中柱，未能為南區破蛋，至尊沙田最後2：0贏波，取得今季第二場聯賽勝仗，兼為各項共13場賽事以來，首次保持清白之身，安沙在賽後獲選為今場最佳球員。
 
 今場入場人數為1,033人，至尊沙田班主兼球員王至尊在賽後表示，對贏波感到非常開心，因為球隊今季成為網絡熱話，「流量大咗，成隊波都一齊承受」：「我哋作為升班馬，每一場都進步緊。」
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55705818064_fd01d09155_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55705818064_fd01d09155_b.jpg&q=75)
 
 下月簽兩名新外援 指本地球員欠選擇
 
@@ -110,7 +110,7 @@
 
 記者追問王至尊，該名「一場限定」的世界級球員「有無提示」，他表示「國籍一講就知」、「好大提示㗎啦已經」。
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55705631436_2ba3fed0dc_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55705631436_2ba3fed0dc_b.jpg&q=75)
 
 港超聯或改期遷就省港盃 王至尊：希望就唔好改啦
 
@@ -118,13 +118,13 @@
 
 至尊沙田原定在1月10日重返「真主場」，在沙田運動場出戰大埔，被問到改期會否打亂部署，王至尊表明至尊沙田完全配合港隊，但球隊現正護級，已沒有失分空間：「希望就唔好改啦，因為後面嗰四場主場嘉賓我都請晒。如果佢一改，我又要再改啲嘉賓，就有啲溝通成本。你話如果配合返港隊，我都願意。」
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55705819129_2ff6261b72_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55705819129_2ff6261b72_b.jpg&q=75)
 
 力保主場入場人數1,000人 王灝兒落淚
 
 王至尊提到，今季KPI是力保球隊主場平均入場人數為1,000人，即使轉往沙田運動場作賽，亦有信心做到。
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55706041305_04d60190e5_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55706041305_04d60190e5_b.jpg&q=75)
 
 在接受記者訪問後，王至尊向看台嗌咪，感謝一眾球迷尤其創始會員的支持，表示再次贏波並不容易，並揚言在下月對大埔的賽事贏波，其妻子兼歌手王灝兒聞言後落淚，王至尊立刻擁抱安慰。
 
@@ -140,11 +140,11 @@
 
 【獨媒報導】 工展會周六在銅鑼灣維園開鑼，今年設有11個展區，逾900個攤位售賣不同類型產品，廠商會副會長施榮恆預計，工展會舉行期間正值節日消費旺季，訪港旅客人數將持續增加，相信有助吸引更多市民及旅客到場，估計今屆工展會會與去年相若，有大約130萬人次參加工展會，銷售額大約為10億元。
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55702444188_7b0ebb9f02_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55702444188_7b0ebb9f02_b.jpg&q=75)
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55702724185_a624d61485_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55702724185_a624d61485_b.jpg&q=75)
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55702725070_06e6bc5905_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55702725070_06e6bc5905_b.jpg&q=75)
 
 廠商會今年12月12日至明年1月4日，在銅鑼灣維園舉行第60屆工展會，開放時間為上午11時至晚上9時，最後一天則提早於晚上8時閉幕。除最後一天外，其餘日子晚上7時後免費入場。今屆工展會設有逾900個攤位，劃分為11個主題展區，包括「食品飲料區」、「蔘茸海味湯料區」、「Chill飲Chill食區」、「香港名牌廣場區」、「生活家居區」及「服飾精品區」等。
 
@@ -152,11 +152,11 @@
 
 施榮恆
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55702324991_7ecd848bf1_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55702324991_7ecd848bf1_b.jpg&q=75)
 
 施榮恆又預計，工展會舉行期間正值聖誕及新年消費旺季，訪港旅客人數將持續增加，加上銅鑼灣一帶將舉辦不同節慶活動，相信有助吸引更多市民及旅客到場，對今屆工展會的銷情充滿信心，去年有大約130萬人次參加工展會，銷售額大約為10億元，保守估計今年會與去年相若。
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55702724160_0902c3d190_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55702724160_0902c3d190_b.jpg&q=75)
 
 冀年尾消費力回升 內地客攜手提箱買海味數目增
 
@@ -164,13 +164,13 @@
 
 潘權輝
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55702443093_b34dbf8f49_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55702443093_b34dbf8f49_b.jpg&q=75)
 
 安記海味董事總經理潘權輝表示，本港市民的消費力在7月至8月較強，其後稍為回落，形容市民需要「唞一唞」，期望隨着年尾做冬及農曆新年等節日臨近，「消費力可再次釋放」。他表示，過往工展會購買海味的顧客以本港市民為主，內地旅客約佔一成，近年隨着有關自用合理數量的海味乾貨可合法攜帶入境內地的資訊加強宣傳，明顯有更多內地旅客專程攜帶手提箱到場選購海味。
 
 陳小姐
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55702336381_0e4a80134f_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55702336381_0e4a80134f_b.jpg&q=75)
 
 有參展商料新皇崗口岸令內地消費者增加
 
@@ -192,7 +192,7 @@
 
 李慧琼今日首次以主席身份召開年結記者會，總結今屆立法會第一個會期的工作，並以「守正創新、擔當為民」形容今年的工作。她指在「完善」選舉制度，及落實愛國者治港原則後，立法會已由昔日的「內耗對抗」轉變為高效的團結協作。
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55702135934_b0cbb27d5f_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55702135934_b0cbb27d5f_b.jpg&q=75)
 
 今年舉行33次會議 通過18項政府法案
 
@@ -202,7 +202,7 @@
 
 此外，李慧琼指上月三讀通過的《北部都會區發展條例草案》是關乎香港重大發展的法案，為佔全港三分之一土地的單一區域制定專屬法例，為北都發展拆牆鬆綁、提速提效，具有重要的開創意義。
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55701950946_cdb68bfdfd_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55701950946_cdb68bfdfd_b.jpg&q=75)
 
 重申「沒有調研便沒有發言權」
 
@@ -216,7 +216,7 @@
 
 李慧琼續稱，「議員嘅一啲意見」、「或者大家報道嘅一啲花邊新聞」：「我就唔會comment呢啲花邊新聞。其實我同議員都係有商有量，有傾偈。」她認為議員均同意將調研成果制度化，並同意每半年提交工作報告，認為議員絕對理解及樂意透過自身行動，「展現公眾睇我哋係更希望更好、更有效咁嘅履職」。
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55702062698_60b1efa6b4_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55702062698_60b1efa6b4_b.jpg&q=75)
 
 江旻憓書面方式與記者聯絡 李慧琼指議員應謙虛聆聽所有意見
 
@@ -238,7 +238,7 @@
 
 民建聯大埔支部辦事處
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55701943271_c09377cb24_z.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55701943271_c09377cb24_z.jpg&q=75)
 
 記者查詢不獲回覆 黨友無法聯繫
 
@@ -248,13 +248,13 @@
 
 （資料圖片）
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55697198041_d8e3c7f6ff_z.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55697198041_d8e3c7f6ff_z.jpg&q=75)
 
 今日大埔區議會大廈管理工作小組會前，《獨媒》向胡綽謙追問「聯絡到葉俊傑未、葉疑似偷拍是否恰當、會否要求葉向宏福苑居民道歉以及事件會否影響民建聯形象及聲譽」等，胡僅重覆昨日的說法稱未搵到葉俊傑，並多番重申無回應。
 
 胡綽謙
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55702055288_2760936432_z.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55702055288_2760936432_z.jpg&q=75)
 
 會後胡綽謙進入會議室後門，未從正門離開。
 
@@ -276,7 +276,7 @@
 
 陳振英
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55700601839_f40420fb79_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55700601839_f40420fb79_b.jpg&q=75)
 
 陳振英：望記者給予時間予議員與媒體打交道
 
@@ -302,7 +302,7 @@
 
 記協圖片
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55700555339_b946b1fe14_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55700555339_b946b1fe14_b.jpg&q=75)
 
 重啟公眾調查 七年來首錄顯著下跌創新低
 
@@ -312,7 +312,7 @@
 
 記協圖片
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55700482523_9ff7f536af_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55700482523_9ff7f536af_b.jpg&q=75)
 
 公眾三評分顯著下跌 「傳媒顧忌評批特區政府」跌幅最甚
 
@@ -324,7 +324,7 @@
 
 記協圖片
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55700482518_db63edeaed_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55700482518_db63edeaed_b.jpg&q=75)
 
 新聞工作者四評分顯著下跌 「記者編輯自我審查」有相對改善
 
@@ -342,7 +342,7 @@
 
 鄭嘉如
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55700340966_9ee34a5666_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55700340966_9ee34a5666_b.jpg&q=75)
 
 指前線遭干擾、機構受官方壓力 加劇自我審查
 
@@ -362,7 +362,7 @@
 
 資料圖片
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55674645296_a80feb2631_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55674645296_a80feb2631_b.jpg&q=75)
 
 宏福苑報道涉「輿論引導」 逃避紅線會致寸步難行
 
@@ -384,23 +384,23 @@
 
 【獨媒報導】 任天堂明日起至12月21日，於尖沙咀梳士巴利花園草地舉辦「Nintendo Switch 2 Winter Holiday Experience 2026」，現場設超級瑪利歐冬日木屋，集合5 款遊戲試玩及商品販賣區。《Pikmin Bloom》首度香港舉行「MINI WALK！」活動，在尖沙咀一帶設6個「特殊地點」，玩家到達每個地點可獲得金色花苗及特別明信片，更有機會得到「雪花飾品皮克敏」。
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55700733625_f9a2ea44a7_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55700733625_f9a2ea44a7_b.jpg&q=75)
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55699347242_617be8698a_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55699347242_617be8698a_b.jpg&q=75)
 
 冬日木屋設於梳士巴利花園草地中央，屋外佈滿燈飾，配上禮物盒、聖誕樹、超級蘑菇、火之花及無敵星等裝飾，木屋兩旁的樹亦掛上級瑪利歐主題燈飾。場內分為商品販賣區及試玩區，提供5款新遊戲予市民試玩，包括《皮克敏 4 Nintendo Switch 2 Edition + 大家來挑戰! 當多慮檢定》、《 Nintendo Switch Sports Resort》、《 Pokémon Pokopia》、《超級瑪利歐派對空前盛會Nintendo Switch 2 Edition + 空前盛會TV》，以及《節奏天國奇蹟之星》，試玩後更可獲貼紙一張，有意參加須在會場接待處領取即日整理券。
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55700334211_a00cedd90e_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55700334211_a00cedd90e_b.jpg&q=75)
 
 梳士巴利花園草地至星光大道一帶，另設有5個集印點，市民試玩任何一款遊戲後，可獲得一張集印單，集齊印章可換領一支投影電筒筆，每日限量300份。而Nintendo Switch Online付費計劃玩家，完成Nintendo Account 簽到，並符合相關領取資格，可獲得限定虛擬頭像零件。
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55699347392_bc4a037ef3_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55699347392_bc4a037ef3_b.jpg&q=75)
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55700334296_ae1f89fe73_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55700334296_ae1f89fe73_b.jpg&q=75)
 
 至於商品販賣區，市民除了可購買 Nintendo Switch 2 主機及遊戲軟體外，亦有多款文具精品，包括新出的「咚奇剛＆波琳」公仔、《動物森友會》的「小潤」鎖匙扣公仔、「Pikmin & Oatchi」鎖匙扣，以及Mario 賽車環保袋等。
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55699347367_c4378f8c8d_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55699347367_c4378f8c8d_b.jpg&q=75)
 
 同時《Pikmin Bloom》首次香港舉辦「MINI WALK！」，尖沙咀及海旁設6個「特殊地點」，包括海港城、iSquare英皇戲院、碼頭巴士總站、梳士巴利花園草地、K11 Art Mall 露天廣場及K11 MUSEA ，玩家到達每個地點可獲得金色花苗及特別明信片，現場亦設Pikmin「AR拍照區」，市民現場領取整理券後，每張最多4人一同參與拍照體驗。
 
@@ -422,7 +422,7 @@
 
 龐建貽（資料圖片）
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/54022570846_7bd09c4268_b.jpg?w=1200&ssl=1&quality=75" alt="龐建貽"></div><p align="center"><em>龐建貽</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F54022570846_7bd09c4268_b.jpg&q=75" alt="龐建貽"></div><p align="center"><em>龐建貽</em></p>
 
 他重申海洋公園去年度以免費及福利門票入場人次約為92萬，而海洋公園在港人心中是「獨有的地方」，帶來不少歡樂，形容「呢啲價值好難用數字去估計」。他又引述政府經濟師估算，海洋公園對香港的附加經濟價值約18億。
 
@@ -436,13 +436,13 @@
 
 資料圖片
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55585796667_65592ac194_b.jpg?w=1200&ssl=1&quality=75" alt="Panda Exhibit_2"></div><p align="center"><em>Panda Exhibit_2</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55585796667_65592ac194_b.jpg&q=75" alt="Panda Exhibit_2"></div><p align="center"><em>Panda Exhibit_2</em></p>
 
 此外，明年開放的海洋哺乳動物館，將展示布氏鯨骨骼標本，2028年亦有新歷險主題區。加上明年是海洋公園50周年，料對入場人次有幫助。
 
 資料圖片
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55585796647_3c9ccc0d0c_b.jpg?w=1200&ssl=1&quality=75" alt="Marine Mammal Conservation Centre_1"></div><p align="center"><em>Marine Mammal Conservation Centre_1</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55585796647_3c9ccc0d0c_b.jpg&q=75" alt="Marine Mammal Conservation Centre_1"></div><p align="center"><em>Marine Mammal Conservation Centre_1</em></p>
 
 他又稱，Panda Friends 官方IP已與數十個品牌聯乘，令特權費在去年度有約一倍增長。未來盼與香港電影更多合作，今年萬聖節便與電影系列《陰陽路》聯乘。
 
@@ -450,7 +450,7 @@
 
 水上樂園持續虧蝕，不過由前一年度的1.48億元減少至1.46億元。收入則由8,530萬，減少近兩成至6,830萬。
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55273468895_35c1f6ddd7_b.jpg?w=1200&ssl=1&quality=75" alt="DSC02644"></div><p align="center"><em>DSC02644</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55273468895_35c1f6ddd7_b.jpg&q=75" alt="DSC02644"></div><p align="center"><em>DSC02644</em></p>
 
 去年龐建貽曾稱「唔敢完全否定」會否關閉水上樂園，他今年則指樂園2021年才開幕「想俾多少少機會佢」，會嘗試新模式及新策略，包括引入音樂、運動等項目，在不同月份及季節接觸不同觀眾，提供「新玩法」。今年冬天較熱，水上樂園亦會繼續開放，現時是「繼續嘗試嘅階段」。
 
@@ -486,17 +486,17 @@
 
 疑為葉俊傑的被指偷拍者
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55697198146_d9e063820f_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55697198146_d9e063820f_b.jpg&q=75)
 
 另一名被帶上警車男子
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55696206952_b9f1679766_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55696206952_b9f1679766_b.jpg&q=75)
 
 翻查資料，葉俊傑自2023年起擔任大埔寶雅關愛隊隊長，並曾兩度參選區議會但均落敗。2019年區選，葉俊傑代表民建聯出戰大埔區寶雅選區，以3,300票大敗予6,657 票的新民主同盟周炫瑋。2023年區選「完善」後，葉出戰大埔區地區委員會界別選舉，獲得44票，未獲當選。
 
 圖片來源：葉俊傑社交媒體
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55698991030_9cb805e950_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55698991030_9cb805e950_b.jpg&q=75)
 
 離開時向警員指自己 警員稱不知是否同僚
 
@@ -508,7 +508,7 @@
 
 當晚在場的其他關愛隊成員。
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55700347888_4ecc7d258c_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55700347888_4ecc7d258c_b.jpg&q=75)
 
 民政：寶雅關愛隊當晚無到場支援
 
@@ -516,19 +516,19 @@
 
 當晚照片（左一）；葉俊傑的社交媒體相片（左二、右二）；社交媒體上標註了葉俊傑的相片（右一）
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55699249637_240d77bdfe_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55699249637_240d77bdfe_b.jpg&q=75)
 
 當晚照片（左）；葉俊傑的社交媒體相片（中、右）
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55700344448_9dfe9918f3_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55700344448_9dfe9918f3_b.jpg&q=75)
 
 當晚照片（左）；葉俊傑的社交媒體相片（右）
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55699249632_75f0dde1a1_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55699249632_75f0dde1a1_b.jpg&q=75)
 
 當晚照片（左）；葉俊傑的社交媒體相片（右）
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55700635335_922688af4a_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55700635335_922688af4a_b.jpg&q=75)
 
 翻查舊照 有同款波鞋、相同位置有癦 《獨媒》翻查葉俊傑的社交媒體相片，發現葉與當晚疑涉偷拍的戴帽男子外形相似，包括左邊耳朵下方有癦和右邊頸有癦；另外，葉有與該名男子款式相近的黑白色帶手錶、牛仔褲及同款波鞋。
 
@@ -548,13 +548,13 @@
 
 他又提到，近年學校面對「殺校」壓力，或多或少加劇學生壓力。學校為催谷學生成績及活動，「小學殺校壓力比中學更加大，校長及老師都好緊張要谷成績、谷嗰啲活動咩都好，即係有啲嘢俾人睇，等佢可以收到學生。」
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55698829260_3d1910a647_b.jpg?w=1200&ssl=1&quality=75" alt="Slide24"></div><p align="center"><em>Slide24</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55698829260_3d1910a647_b.jpg&q=75" alt="Slide24"></div><p align="center"><em>Slide24</em></p>
 
 何濼生強調，不反對學生「操卷」，但如過度操練令運動及社交時間減少，屬本末倒置、犧牲下一代小朋友。
 
 嶺大STEAM教育及研究中心教授何濼生
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55697950967_4b396d7294_b.jpg?w=1200&ssl=1&quality=75" alt="無標題"></div><p align="center"><em>無標題</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55697950967_4b396d7294_b.jpg&q=75" alt="無標題"></div><p align="center"><em>無標題</em></p>
 
 言語欺凌更普遍
 
@@ -562,17 +562,17 @@
 
 嶺大提供圖片
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55698592129_8378f8b4d7_b.jpg?w=1200&ssl=1&quality=75" alt="嶺大提供圖片"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55698592129_8378f8b4d7_b.jpg&q=75" alt="嶺大提供圖片"></div>
 
 嶺大提供圖片
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55698521938_a4b52e2f60_b.jpg?w=1200&ssl=1&quality=75" alt="嶺大提供圖片"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55698521938_a4b52e2f60_b.jpg&q=75" alt="嶺大提供圖片"></div>
 
 「校園無欺凌指數」則按年下跌1.34%，由3.72跌至3.67，小學欺凌情況普遍比中學嚴重，相比肢體欺凌，言語欺凌更為普遍。
 
 嶺大提供圖片
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55697424082_817f17b596_b.jpg?w=1200&ssl=1&quality=75" alt="嶺大提供圖片"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55697424082_817f17b596_b.jpg&q=75" alt="嶺大提供圖片"></div>
 
 何濼生表示，壓力增加皆會令欺凌數字上升或下跌，一受不住壓力、較脆弱學生，如未能應付個人情緒，一旦讓其他人同學看見，便容易成為受欺凌對象。他籲家長教導小朋友管理個人情緒，受欺凌時採取「唔理咁多」、「唔係咁著意」，欺凌者便會放棄，「如果遇到啲蝦你嘅人，你唔好理咁多，亦都唔好驚，盡量你當冇到，咁樣其實係最好嘅方法減少欺凌」。
 
@@ -580,17 +580,17 @@
 
 此外，學童對「活在世上很有價值」認同感較去年升3.48%，由6.90微升至7.14，惟學生年級愈高，認同感則愈低。調查又指學童活動壓力急升，由去年的2.51上升至2.93，升幅達16.73%，同時學業壓力亦明顯上升，當中小四壓力較去年急升11.07%。
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55698522153_cdb73c34da_b.jpg?w=1200&ssl=1&quality=75" alt="嶺大提供圖片"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55698522153_cdb73c34da_b.jpg&q=75" alt="嶺大提供圖片"></div>
 
 嶺大提供圖片
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55698592529_528bb7b103_b.jpg?w=1200&ssl=1&quality=75" alt="嶺大提供圖片"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55698592529_528bb7b103_b.jpg&q=75" alt="嶺大提供圖片"></div>
 
 港大臨床醫學院兒童及青少年科學系臨床教授葉柏強指，香港學校之間的競爭加劇，認為小朋友快樂成長、全方位發展至為重要，如過於著重學術表現，反過來影響學生睡眠質素及身心健康，籲社會更重視全人培育，給予小朋友一個開心環境成長。
 
 港大臨床醫學院兒童及青少年科學系臨床教授葉柏強
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55699342380_16e80c90cf_b.jpg?w=1200&ssl=1&quality=75" alt="港大臨床醫學院兒童及青少年科學系臨床教授葉柏強"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55699342380_16e80c90cf_b.jpg&q=75" alt="港大臨床醫學院兒童及青少年科學系臨床教授葉柏強"></div>
 
 施永青指年輕員工不善與人相處
 
@@ -598,7 +598,7 @@
 
 中原地產創辦人施永青
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55697950202_363aff9109_b.jpg?w=1200&ssl=1&quality=75" alt="中原地產創辦人施永青"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55697950202_363aff9109_b.jpg&q=75" alt="中原地產創辦人施永青"></div>
 
 > 原文出處：[調查指學童活動壓力急升 指與追獎追排名及學校「殺校」壓力有關](https://www.inmediahk.net/node/%E6%94%BF%E7%B6%93/%E8%AA%BF%E6%9F%A5%E6%8C%87%E5%AD%B8%E7%AB%A5%E6%B4%BB%E5%8B%95%E5%A3%93%E5%8A%9B%E6%80%A5%E5%8D%87-%E6%8C%87%E8%88%87%E8%BF%BD%E7%8D%8E%E8%BF%BD%E6%8E%92%E5%90%8D%E5%8F%8A%E5%AD%B8%E6%A0%A1%E3%80%8C%E6%AE%BA%E6%A0%A1%E3%80%8D%E5%A3%93%E5%8A%9B%E6%9C%89%E9%97%9C)｜授權：未見公開授權條款（預設版權保留）｜自動轉載整理，如有出入以原文為準
 
@@ -616,7 +616,7 @@
 
 何韻詩Facebook圖片
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55700175846_b6a577eea0_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55700175846_b6a577eea0_b.jpg&q=75)
 
 書寫過程中考量直說與留白多少 「一場跟自己的拉鋸」
 
@@ -626,7 +626,7 @@
 
 何韻詩Facebook圖片
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55699188847_e8d462b667_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55699188847_e8d462b667_b.jpg&q=75)
 
 原望新碟新書同時推出 自言不自量力
 
@@ -636,7 +636,7 @@
 
 何韻詩Facebook圖片
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55700358394_34cc4aba4c_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55700358394_34cc4aba4c_b.jpg&q=75)
 
 原已抽起太坦白文章 惟發現有「好些洞」成不了書
 
@@ -646,7 +646,7 @@
 
 何韻詩Facebook圖片
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55700576205_9338839fee_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55700576205_9338839fee_b.jpg&q=75)
 
 撫平少年疤痕 對舊有「藝人」身份完全告別
 
@@ -668,15 +668,15 @@
 
 有網民中午在社交網站Threads發文，指機場系統出現故障。《獨媒》記者下午到機場客運大樓視察，國泰航空櫃位的人龍已經散去，自助登機設施亦回復正常，機場電子屏幕未見航班有多班顯示延誤。
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55698629116_e33df98975_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55698629116_e33df98975_b.jpg&q=75)
 
 機管局回覆表示，受其中一個航空公司旅客登記系統供應商的系統故障影響，今天中午起部分航空公司，包括國泰航空的旅客登記系統一度受影響，旅客登記服務須改為由地勤人員人手進行，所須時間較長。
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55697639567_f65498ff2f_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55697639567_f65498ff2f_b.jpg&q=75)
 
 不過，稱機管局系統自下午1時45分起陸續恢復，並已派員協助旅客以及於客運大樓作出相關廣播，惟由於部分航班可能延誤，旅客請瀏覽航空公司、機管局網頁及My HKG手機應用程式查閱航班最新資訊。
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55698811859_a346eccdcb_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55698811859_a346eccdcb_b.jpg&q=75)
 
 此外，同一時間日本東京羽田、成田國際機場的國泰、日航亦出現系統故障，需要改用人手辦理登機。有網民張貼相片，顯示韓國仁川國際機場、印尼蘇加諾哈達國際機場亦出現同樣情況，外界關注今次事件涉及航空公司共用的系統 Amadeus。
 
@@ -696,7 +696,7 @@
 
 大埔宏福苑援助基金截至今年3月31日共收到約47.07億元，當中包括43.91億元捐款，3億元政府注資，及約728.3萬元利息，及885萬元兌換收益。
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55674777421_0da6009af5_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55674777421_0da6009af5_b.jpg&q=75)
 
 基金期內支出約7.14億元，其中2.39億元用作業主租金及搬遷補助，約1.94億元用作生活津貼，約1.87億元為業主補助。另外，4,200萬元為慰問金及殮葬金，學生、工友、受傷、外籍家庭傭工及租戶搬遷補助，分別為894萬元、632萬元、500萬元、240萬元，及195萬元。
 
@@ -720,7 +720,7 @@
 
 施俊輝（立法會截圖）
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55698584351_fe08ffc84f_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55698584351_fe08ffc84f_b.jpg&q=75)
 
 沒再提「企業社會責任」 改稱尊重市場
 
@@ -728,13 +728,13 @@
 
 譚鎮國（立法會截圖）
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55698694853_2b1cdb2641_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55698694853_2b1cdb2641_b.jpg&q=75)
 
 譚鎮國追問當局會否重推免入息審查2,500元學生津貼，提醒當局雖然想「唔好統統派，但都唔好統統唔派」。施俊輝即時表示其說法不正確，當局最初不設資產審查津貼，是為了應對當時社會情況，現在看來的需要是「精準」投放資源，有經濟困難的學生可以申請有資產審查的援助措施。
 
 陳克勤（立法會截圖）
 
-![](https://i3.wp.com/live.staticflickr.com/65535/55698584341_8cc3e65375_b.jpg?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55698584341_8cc3e65375_b.jpg&q=75)
 
 稱學生可單獨買啟動碼 「套裝」綑綁非事實
 

@@ -82,7 +82,7 @@
 
 台灣羽球與桌球好手，在年終賽場都有精彩表現。桌球混雙搭檔林昀儒與鄭怡靜，在WTT香港年終總決賽，一路過關斬將、闖進決賽；只是面對中國強敵王楚欽與孫穎莎組合，卻先盛後衰以1比3的局數惜敗，奪下亞軍。另外台灣羽球一哥周天成，則在BWF世界巡迴賽年終總決賽四強戰，苦戰3局落敗；雖然止步四強，但仍追平個人在年終賽最佳成績，並寫下賽史男單最年長四強球員紀錄。
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304790/conversions/7TzdyiMseTi1ytbWSv68zdanNYQgLei1Jz6pRENf-cover_lg.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304790%2Fconversions%2F7TzdyiMseTi1ytbWSv68zdanNYQgLei1Jz6pRENf-cover_lg.webp&q=75)
 
 精彩的大角度調動，讓對手無法回擊，取得6比4領先，WTT香港年終總決賽，林昀儒和鄭怡靜搭檔，在混雙決賽開賽就有不錯發揮，以11比9先搶首局。
 
@@ -230,7 +230,7 @@ G20峰會將在14日於美國邁阿密登場，川普預計在峰會期間與越
 
 老牌末梢血液循環用藥「優庫利暖」，近期在基層藥局傳出缺貨狀況，食藥署已經發出開會通知單，將於下週針對藥品供應進行討論。
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304771/conversions/AR1zSei3X8noGKTDlKmLK67o0TullKYHwTuJStYx-cover_lg.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304771%2Fconversions%2FAR1zSei3X8noGKTDlKmLK67o0TullKYHwTuJStYx-cover_lg.webp&q=75)
 
 一片片綠色糖衣錠排開，這是國內老牌末梢血液循環用藥「優庫利暖」，過去基層藥局大約每個月就要叫貨一整盒，如今則傳出供貨亮紅燈，有藥局從10月開始就叫不到貨，也有藥局緊急向盤商訂貨，但也已經是最後庫存。
 
@@ -306,31 +306,31 @@ G20峰會將在14日於美國邁阿密登場，川普預計在峰會期間與越
 
 《公視新聞網》為您精選一週國內外大事，關注焦點包括：梁傑財身亡引發抗議潮、雲林花蓮驗票結果出爐、中國仲介誘國人赴中辦身分證、2027年教召改1年1召、內政部擬修《政治獻金法》、以色列新總理艾森科特上任。
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304786/conversions/IMyRSoPYZbVGLpoKlXh9TQL7h7CyRzrTQN4gQ6A9-cover_lg.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304786%2Fconversions%2FIMyRSoPYZbVGLpoKlXh9TQL7h7CyRzrTQN4gQ6A9-cover_lg.webp&q=75)
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304762/conversions/01M9QABK4063QCYM2X4X35DRBW-webp.webp?w=1200&ssl=1&quality=75" alt="（圖／募款平台GoFundMe ）"></div><p align="center"><em>（圖／募款平台GoFundMe ）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304762%2Fconversions%2F01M9QABK4063QCYM2X4X35DRBW-webp.webp&q=75" alt="（圖／募款平台GoFundMe ）"></div><p align="center"><em>（圖／募款平台GoFundMe ）</em></p>
 
 紐約華裔廚師梁傑財在11月底搭地鐵返家途中，遭3名未成年嫌犯圍毆，送醫後仍傷重不治，引發亞裔社群示威，要求司法究責外，也呼籲改善地鐵治安。
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304763/conversions/01M9QABK88DHKPRHA9DQ37Q3K2-webp.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304763%2Fconversions%2F01M9QABK88DHKPRHA9DQ37Q3K2-webp.webp&q=75)
 
 2026年九合一大選結束， 花蓮 與 雲林 等2地縣長選戰縣市的驗票結果出爐，均維持原本結果並未翻盤。雲林縣長候選人張嘉郡表示，坦然接受敗選結果，不會提出選舉無效訴訟。花蓮縣長候選人張峻則說，因驗票過程發現多項選務違法疏失，將提出選舉無效之訴。
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304764/conversions/01M9QABKCERZPFWYMHDD9G24K4-webp.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304764%2Fconversions%2F01M9QABKCERZPFWYMHDD9G24K4-webp.webp&q=75)
 
 近期有網紅以紀錄片形式，指控有台灣仲介聯手中國代辦業者，誘騙國人赴中辦身分證。陸委會指出，檢警已展開調查，並透露近2年來，已有132人因持有中國身分證，而被取消台灣身分。
 
 仲介如何誘台人到中國辦身分證？此舉違反哪些規範？
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304765/conversions/01M9QABKGHWNQ0B1CCX98EB2MP-webp.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304765%2Fconversions%2F01M9QABKGHWNQ0B1CCX98EB2MP-webp.webp&q=75)
 
 國防部宣布自2027起，將教召頻率由現行「2年1召」縮短為「1年1召」，每次天數維持14天、總次數維持4次不變。
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304766/conversions/01M9QABKMRW8H6VFC1DENDVCEA-webp.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304766%2Fconversions%2F01M9QABKMRW8H6VFC1DENDVCEA-webp.webp&q=75)
 
 針對朝野立委在網路直播時，接受觀眾「抖內（贊助）」的情況，內政部表示，考量境外資金的疑慮及金流查核困難，擬朝禁止的方向修法。
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304767/conversions/01M9QABKRY36HZJGN2R1J7DQTZ-webp.webp?w=1200&ssl=1&quality=75" alt="（圖／以色列政府新聞辦公室）"></div><p align="center"><em>（圖／以色列政府新聞辦公室）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304767%2Fconversions%2F01M9QABKRY36HZJGN2R1J7DQTZ-webp.webp&q=75" alt="（圖／以色列政府新聞辦公室）"></div><p align="center"><em>（圖／以色列政府新聞辦公室）</em></p>
 
 以色列前國防軍參謀總長艾森科特宣誓就任以色列新總理，終結納坦雅胡長達19年的執政。美國總統川普看好艾森科特表現，法國總統馬克宏也發文祝賀，但納坦雅胡痛批新政府欺騙選民，誓言全力推翻。
 
@@ -382,7 +382,7 @@ G20峰會將在14日於美國邁阿密登場，川普預計在峰會期間與越
 ---
 ### 三班護病比明年5月起分階實施 衛福部：考量不同層級人力差異 ｜ 公視新聞 PNN
 
-*2026-12-13 12:44｜更新：2026-12-13 13:37｜林志堅*
+*2026-12-13 12:44｜更新：2026-12-14 10:18｜林志堅*
 
 「三班護病比」入法再掀爭議！衛福部長石崇良原先承諾，2027年底前全面實施，但11日發布的修正規定，醫學中心2027年5月率先上路，區域及地區醫院卻延至2028年。護理團體批評承諾跳票，也質疑「全院平均」的計算方式，無法反映人力缺口。衛福部回應，考量各醫院人力差異，才分階段上路。
 
@@ -698,7 +698,7 @@ G20峰會將在14日於美國邁阿密登場，川普預計在峰會期間與越
 
 一名男子日前逛全聯時，拿起冷藏架上的飲料，直接喝一口後再放回架上。這段畫面在網路上掀起熱烈討論，儘管當事男子隨後刪除影片，但仍遭其他網友備份轉傳。男子道歉並且澄清，影片拍完就馬上拿走飲料並結帳，沒放留在架上或影響其他商品。全聯回應，已留存相關事證交由法務單位處理，將依法採取必要行動。
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304728/conversions/uq89O4NJ4p4znNh5DyR2VyTg7EueyFVfW2c9Xk4Z-cover_lg.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304728%2Fconversions%2Fuq89O4NJ4p4znNh5DyR2VyTg7EueyFVfW2c9Xk4Z-cover_lg.webp&q=75)
 
 影片中的男子正在逛全聯門市，不過下一秒，卻直接拿起冷藏架上的飲料打開就喝，影片標題還寫下，當你逛賣場逛到一半口渴時，這段影片在網路曝光後，立刻掀起網友熱議。
 
@@ -788,7 +788,7 @@ G20峰會將在14日於美國邁阿密登場，川普預計在峰會期間與越
 
 衛福部今（12）日表示，已修正《醫療機構設置標準》部分條文，將「三班護病比」正式入法。衛福部說明，考量不同層級醫院及區域護理人力資源差異，將自明（2027）年5月起分階段實施，由醫學中心先上路。
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304724/conversions/DHizdPuvWpKIdy7Sqivo1trS4VsPY2cpOVkjFneR-cover_lg.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304724%2Fconversions%2FDHizdPuvWpKIdy7Sqivo1trS4VsPY2cpOVkjFneR-cover_lg.webp&q=75)
 
 衛福部今日表示，已於11日發布修正《醫療機構設置標準》第12條之1及第23條，將2024年3月起推動的各層級醫院急性一般病床 「三班護病比」標準正式納入法規 ，以提升護理人員執業環境及維護醫療品質。
 
@@ -876,7 +876,7 @@ G20峰會將在14日於美國邁阿密登場，川普預計在峰會期間與越
 
 中東的加薩以及南美洲的巴拉圭，持續因為豪雨衍生的災情而困擾。在巴拉圭，這幾天水患造成的死亡人數，已經增加到13人。至於加薩連日的豪雨，更讓歷經空襲的建築也面臨倒塌，其中一棟破舊的公寓，就在大雨中天花板崩落，造成3人罹難。
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304710/conversions/dRYTNj0uVKlLuF9cXCmRsJimbDsxnvpH42VwDf6I-cover_lg.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304710%2Fconversions%2FdRYTNj0uVKlLuF9cXCmRsJimbDsxnvpH42VwDf6I-cover_lg.webp&q=75)
 
 加薩地區大量的樓房，在以色列近年來頻頻空襲之下，本來就搖搖欲墜。目前又正好是中東地區的雨季，不少樓房牆壁倒塌，一棟建築更因為天花板崩落，讓數十名居民受困。
 
@@ -1026,7 +1026,7 @@ G20峰會將在14日於美國邁阿密登場，川普預計在峰會期間與越
 
 日本東京都一位高齡100歲的老人、臥病在床20年，日常大部份時間都是由79歲的兒子獨力照顧，至少包括每天3餐餵食、更換尿布4次。去（2025）年11月，這個兒子打電話報警，自白「殺害母親」，因為「照顧累了」。檢察官調查後，認為本案的確是照護疲勞引發的悲劇，具有「可同情之處」，但考量被害人的痛苦，仍求處5年徒刑。律師則強調，被告本人年紀大又患病，因為聽到妹妹也要住進安養中心，頓時感到孤立無援，當時幾乎無路可走，因此請求法院給予緩刑。
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304704/conversions/XuIFHllfyHQWtCntJ8QedKW8e4XdO2FwHq68RDdP-cover_lg.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304704%2Fconversions%2FXuIFHllfyHQWtCntJ8QedKW8e4XdO2FwHq68RDdP-cover_lg.webp&q=75)
 
 這起悲劇發生在去年11月25日，當時79歲的渡部真人在東京町田市住處，用手和濕巾及塑膠袋掩住母親口鼻，導致高齡100歲的母親窒息死亡，隨後他打電話向警方自首，提到「照護負擔讓他筋疲力盡」；消息傳開後震驚日本社會。
 
@@ -1150,7 +1150,7 @@ AI產業融資疑慮升溫，加上輝達晶片出口管制風波，市場擔憂
 
 花蓮縣長驗票結束待法院公布 張峻律師：將提選舉無效之訴
 
-![](https://i3.wp.com/news-data.pts.org.tw/media/304667/conversions/MAfZsVP3yGU2wcPOYTKoFfjrzjYrjc6SH5o0Uc2k-cover_lg.webp?w=1200&ssl=1&quality=75)
+![](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304667%2Fconversions%2FMAfZsVP3yGU2wcPOYTKoFfjrzjYrjc6SH5o0Uc2k-cover_lg.webp&q=75)
 
 花蓮縣長選舉驗票今（11）日傍晚結束，344個票箱全數驗完，驗票結果待花蓮地方法院查核公布。張峻委任律師表示，因過程發現諸多選務違法疏失，將提出選舉無效之訴。花蓮縣長當選人游淑貞陣營則強調，驗票結果彰顯民意，也尊重司法救濟權利。
 

@@ -952,13 +952,13 @@ For online shopping fraud, a hacker might have accessed a retailer's online cust
 
 Consumers were encouraged to check the association's website for more tips on banking safety, Beaumont said.
 
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--icGSVAAO--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDMRP8_Thomas_Lin_jpg?w=1200&ssl=1&quality=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
+
 <div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--OD0MzJum--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDW455_c3d483b557f5d808553356f2ac28f93e_avif?w=1200&ssl=1&quality=75" alt="Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)"></div><p align="center"><em>Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)</em></p>
 
 ![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--s6dHURS3--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NJA642_gallery_image_55531?w=1200&ssl=1&quality=75)
 
 <div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75" alt="Papatoetoe."></div><p align="center"><em>Papatoetoe.</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--MIZ6knRr--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7FQQ_Xu_Nan_Wong_jpg?w=1200&ssl=1&quality=75" alt="Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term."></div><p align="center"><em>Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_english/3136247%2Fcard-skimming-warning-amid-busy-shopping-season
 
@@ -1088,13 +1088,13 @@ Deputy Commissioner Sirec suggested Shen was acting as a lone wolf rather than o
 
 * This article first appeared in the ABC .
 
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--icGSVAAO--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDMRP8_Thomas_Lin_jpg?w=1200&ssl=1&quality=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
+
 <div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s---tmT7lJJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NMTL7M_image_crop_67792?w=1200&ssl=1&quality=75" alt="Credit card payment EFTPOS"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
 
 ![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--s6dHURS3--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NJA642_gallery_image_55531?w=1200&ssl=1&quality=75)
 
 <div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75" alt="Papatoetoe."></div><p align="center"><em>Papatoetoe.</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--MIZ6knRr--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7FQQ_Xu_Nan_Wong_jpg?w=1200&ssl=1&quality=75" alt="Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term."></div><p align="center"><em>Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_english/3136630%2Fwho-is-shen-yixin-the-alleged-lone-wolf-spy-for-china-charged-with-foreign-interference
 
@@ -1348,13 +1348,13 @@ Lim is a former member of Auckland’s Ōtara-Papatoetoe Local Board, serving fr
 
 He unsuccessfully contested the Papatoetoe subdivision election for the Ōtara-Papatoetoe Local Board under the Independently Papatoetoe ticket in April.
 
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--icGSVAAO--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDMRP8_Thomas_Lin_jpg?w=1200&ssl=1&quality=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
+
 <div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s---tmT7lJJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NMTL7M_image_crop_67792?w=1200&ssl=1&quality=75" alt="Credit card payment EFTPOS"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
 
 <div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--OD0MzJum--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDW455_c3d483b557f5d808553356f2ac28f93e_avif?w=1200&ssl=1&quality=75" alt="Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)"></div><p align="center"><em>Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)</em></p>
 
 ![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--s6dHURS3--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NJA642_gallery_image_55531?w=1200&ssl=1&quality=75)
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--MIZ6knRr--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7FQQ_Xu_Nan_Wong_jpg?w=1200&ssl=1&quality=75" alt="Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term."></div><p align="center"><em>Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_english/3080515%2Fpolice-assess-alleged-financial-irregularities-at-papatoetoe-business-society
 
@@ -1867,126 +1867,6 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2981881
 
 > 原文出處：[解释性报道：在新西兰旅行，如何才能避免吃停车罚单？](https://www.rnz.co.nz/news/chinese/2981881/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
-
-
----
-### Explainer: How to avoid parking fines when travelling in New Zealand?
-
-*2026-12-08 11:25｜RNZ | Te Reo Irirangi o Aotearoa*
-
-RNZ / News / 中文 / 英语新闻
-
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_english/2979950%2Fexplainer-how-to-avoid-parking-fines-when-travelling-in-new-zealand
-
-![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--XeKCmgiG--/w_32/f_auto/q_auto:eco/4JLOXF2_liu_chen_profile_tight_2026_png?w=1200&ssl=1&quality=75)
-
-![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--eo09tCft--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4NJA642_gallery_image_55531?w=1200&ssl=1&quality=75)
-
-Explainer - The Department of Conservation will start to charge car park fees at an additional eight popular tourist sites across the North and South Islands from mid-December.
-
-Half hourly charges and daily caps will be levied at seven South Island places: Tasman Glacier, Kepler Track (control gates), Kura Tāwhiti/Castle Hill, Blue Pools, Routeburn Divide, Deepwater Basin (Piopiotahi/Milford Sound) and Devils Punchbowl.
-
-In the North Island, parking fees will also be charged at Te Hāwere-a-Maki/Goat Island marine reserve near Leigh.
-
-The new parking charges follow fees introduced last year at Punakaiki Pancake Rocks, Franz Josef Glacier and White Horse Hill near the popular Hooker Valley Track in Aoraki Mt Cook National Park.
-
-A number of international visitors have shared their experiences of being fined at DOC sites or other locations due to various reasons online, including failing to pay or parking in places they weren't supposed to park.
-
-No traveller likes dealing with extra headaches while on the road, so here are a few things related to parking you should be mindful of to avoid incurring a fine.
-
-Drivers should not park where traffic signs prohibit them from stopping or parking.
-
-They can't park on the right-hand side of a road, except in a one-way street, and on no stopping lines - those broken yellow lines placed near the edge of a road.
-
-Drivers also can't park on any footpath, pedestrian crossing, cycle lane, traffic island, taxi stand or marked bus stop, or where a sign says that part of the road is only for buses, taxis or goods service vehicles.
-
-They are also not allowed to park on a fire hydrant, or alongside another parked vehicle.
-
-Private or public car parks can also place restrictions on where a particular type of vehicle can or can't park.
-
-Parking inappropriately may risk being fined or having the vehicle towed away.
-
-More rules can be found on the Transport Agency's website .
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--xXzWZeiS--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4KC5CYU_Whitehorse_Hill_carpark_Aoraki_Mount_Cook_credit_DOC_jpg?w=1200&ssl=1&quality=75" alt="The White Horse Hill carpark in Aoraki/Mount Cook National Park provides access to several popular day and overnight walks"></div><p align="center"><em>The White Horse Hill carpark in Aoraki/Mount Cook National Park provides access to several popular day and overnight walks</em></p>
-
-The car park at White Horse Hill near the popular Hooker Valley Track in Aoraki Mt Cook National Park.
-
-SUPPLIED / DEPARTMENT OF CONSERVATION
-
-No, not always. Signs typically state the maximum length of time drivers can park in a particular place - usually accompanying a letter "P".
-
-For example, "P60" means drivers are allowed to park in that car park for an hour maximum.
-
-A loading zone often has a much shorter time limit, for example five or 10 minutes, allowing people to unload goods or people, but the vehicle must not be left unattended for more than the amount of time specified on the sign.
-
-Shopping malls and supermarkets often provide free parking spaces for customers, but drivers risk being fined if they are not a customer or stay beyond the permitted time limit.
-
-Examples of parking signs can be found on the Transport Agency's website .
-
-How you pay depends on where you park. Many council car parks and on-street spaces use pay-by-plate systems, where drivers just need to enter their plate number, and no display ticket is required.
-
-Council car parks generally accept credit and debit cards, but not all accept coins or banknotes.
-
-DOC says payment machines are highly visible at its paid car parks, which accept debit and credit cards, but not cash.
-
-For the three DOC sites that already charge parking fees - Punakaiki, Franz Josef and Aoraki Mt Cook - drivers can pay on arrival or before they leave.
-
-For the eight sites where a fee will be implemented from 14 December, drivers must pay on arrival.
-
-Parking infringement fees are generally set by the government and enforced by local authorities, so the fine amount is largely the same across different councils, although councils can set lower fees for some overstaying offences.
-
-For example, generally, parking over a specified time limit can face a fine between $20 and $97.
-
-Parking on broken yellow lines can incur fines of $100, and parking at a disabled car park without displaying a valid permit carries a fine of $750.
-
-For DOC sites, non-payment of parking fees will incur breach notices of $75.
-
-Yes, but disputing a fine does not mean it will be cancelled.
-
-If you believe a parking infringement notice was issued incorrectly, you can ask the issuing authority to review it and provide evidence supporting your case.
-
-For example, Auckland Council says successful disputes should have a valid legal basis and strong evidence to support them.
-
-If drivers intend to dispute their ticket or request a court hearing, they should do this before making a payment, the council says.
-
-The council also says drivers should submit a dispute in writing as that could allow evidence to be attached and provides a written record of the dispute.
-
-Parking fees at DOC sites will be enforced by outside company Stellar, which has installed the paid parking hardware.
-
-The absence of an obvious camera or parking officer doesn't mean a car park isn't monitored.
-
-In some cases, cameras record the entry and exit times of vehicles as well as their registration information.
-
-In other cases, staff monitor the site each day.
-
-Leaving New Zealand doesn't necessarily mean unpaid parking fines disappear, and drivers can still be charged from overseas.
-
-For parking infringements issued by local councils or other authorities, drivers who fail to pay by the due date will have their fines transferred to a court.
-
-The fine then becomes an infringement fine, and additional court costs of $55 will be added.
-
-Drivers can contact the Ministry of Justice to make a payment plan.
-
-If a visitor is driving a rental car, returning the vehicle doesn't end their liability.
-
-Rental companies in New Zealand are required to keep records of their cars and individuals who hire them, meaning a hirer can be identified and held responsible for infringements they incur while using the vehicle.
-
-If you believe a notice has been issued incorrectly, it's better to follow the relevant dispute process rather than simply ignore it.
-
-![](https://i3.wp.com/media.rnztools.nz/rnz/image/upload/4MAX985_copyright_image_262909?w=1200&ssl=1&quality=75)
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s---tmT7lJJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NMTL7M_image_crop_67792?w=1200&ssl=1&quality=75" alt="Credit card payment EFTPOS"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--OD0MzJum--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDW455_c3d483b557f5d808553356f2ac28f93e_avif?w=1200&ssl=1&quality=75" alt="Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)"></div><p align="center"><em>Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--TtFtMYV2--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=1200&ssl=1&quality=75" alt="Papatoetoe."></div><p align="center"><em>Papatoetoe.</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--MIZ6knRr--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7FQQ_Xu_Nan_Wong_jpg?w=1200&ssl=1&quality=75" alt="Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term."></div><p align="center"><em>Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.</em></p>
-
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_english/2979950%2Fexplainer-how-to-avoid-parking-fines-when-travelling-in-new-zealand
-
-> 原文出處：[Explainer: How to avoid parking fines when travelling in New Zealand?](https://www.rnz.co.nz/news/chinese/2979950/explainer-how-to-avoid-parking-fines-when-travelling-in-new-zealand)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用｜自動轉載整理，如有出入以原文為準
 
 
 ---

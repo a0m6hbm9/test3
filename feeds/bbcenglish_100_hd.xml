@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title><![CDATA[BBC News English（英國廣播公司英文）]]></title>
-  <updated>2026-12-14T02:22:57+00:00</updated>
+  <updated>2026-12-14T02:39:43+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -25,8 +25,8 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[16 dead in earthquake in north-west China - state media]]></title>
-    <updated>2026-12-14T02:22:57+00:00</updated>
+    <title><![CDATA[39 dead in earthquake in north-west China - state media]]></title>
+    <updated>2026-12-14T02:39:43+00:00</updated>
     <content type="html"><![CDATA[<p>Dozens more are injured after a 5.8 magnitude earthquake struck Gansu province in China's north-west.
 </p>
 <hr/>
@@ -34,7 +34,7 @@
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[Dozens more are injured after a 5.8 magnitude earthquake struck Gansu province in China's north-west.]]></summary>
-    <published>2026-12-14T02:22:57+00:00</published>
+    <published>2026-12-14T02:39:43+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -89,19 +89,6 @@
     <published>2026-12-13T20:59:41+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Israel's new foreign minister says suffering of Gazans is 'human tragedy']]></title>
-    <updated>2026-12-13T18:45:13+00:00</updated>
-    <content type="html"><![CDATA[<p>In his first major speech, Yair Lapid says the plight of Palestinians in the Strip "contributed nothing to Israel's security".
-</p>
-<hr/>
-<p>原文出處：<a href="https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&amp;at_campaign=rss">BBC News English（英國廣播公司英文）</a><br/>授權條款：版權屬英國廣播公司（BBC）及公眾<br/>BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。<br/>公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[In his first major speech, Yair Lapid says the plight of Palestinians in the Strip "contributed nothing to Israel's security".]]></summary>
-    <published>2026-12-13T18:45:13+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Kane wins BBC Sports Personality of the Year 2026]]></title>
     <updated>2026-12-13T19:42:44+00:00</updated>
@@ -126,6 +113,19 @@
     <link href="https://www.bbc.co.uk/weather/articles/c95y145ee7lvo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[Temperatures could reach 17C this week with exceptionally mild air from the sub-tropics moving in across the UK, as Simon King explains.]]></summary>
     <published>2026-12-14T01:31:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Israel's new foreign minister says suffering of Gazans is 'human tragedy']]></title>
+    <updated>2026-12-13T18:45:13+00:00</updated>
+    <content type="html"><![CDATA[<p>In his first major speech, Yair Lapid says the plight of Palestinians in the Strip "contributed nothing to Israel's security".
+</p>
+<hr/>
+<p>原文出處：<a href="https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&amp;at_campaign=rss">BBC News English（英國廣播公司英文）</a><br/>授權條款：版權屬英國廣播公司（BBC）及公眾<br/>BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。<br/>公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[In his first major speech, Yair Lapid says the plight of Palestinians in the Strip "contributed nothing to Israel's security".]]></summary>
+    <published>2026-12-13T18:45:13+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&amp;at_campaign=rss</id>
@@ -193,6 +193,19 @@
     <published>2026-12-14T00:01:45+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqx2xz0l9e0xo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[The Papers: 'I will call out Putin' and 'Kane hits target']]></title>
+    <updated>2026-12-14T02:32:54+00:00</updated>
+    <content type="html"><![CDATA[<p>G20 summit tensions and Harry Kane's top sports honour make headlines in Monday's papers.
+</p>
+<hr/>
+<p>原文出處：<a href="https://www.bbc.co.uk/news/articles/cqx2xz0l9e0xo?at_medium=RSS&amp;at_campaign=rss">BBC News English（英國廣播公司英文）</a><br/>授權條款：版權屬英國廣播公司（BBC）及公眾<br/>BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。<br/>公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqx2xz0l9e0xo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[G20 summit tensions and Harry Kane's top sports honour make headlines in Monday's papers.]]></summary>
+    <published>2026-12-14T02:32:54+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/swimming/articles/cw8r72n8n58lo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[A plea that moved the PM - Goodburn wins Helen Rollason award]]></title>
     <updated>2026-12-13T20:18:05+00:00</updated>
@@ -243,19 +256,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cqde1jzkkw5wo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[Cocaine deaths now outstrip those related to heroin, with drug charities warning people are underestimating the risks.]]></summary>
     <published>2026-12-13T01:08:30+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[The hunt for missing flight MH370 is back on but will finding it solve the mystery?]]></title>
-    <updated>2026-12-13T00:27:57+00:00</updated>
-    <content type="html"><![CDATA[<p>The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?
-</p>
-<hr/>
-<p>原文出處：<a href="https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&amp;at_campaign=rss">BBC News English（英國廣播公司英文）</a><br/>授權條款：版權屬英國廣播公司（BBC）及公眾<br/>BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。<br/>公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由自動轉載程式整理自來源網站的公開內容，僅供閱讀參考；如有出入，一律以原文為準。內容與圖片的版權歸來源網站及權利人所有，如需使用或授權，請聯絡來源單位。
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?]]></summary>
-    <published>2026-12-13T00:27:57+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cj752gxznryxo?at_medium=RSS&amp;at_campaign=rss</id>

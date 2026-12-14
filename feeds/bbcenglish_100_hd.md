@@ -8,13 +8,13 @@ The prime minister says he will demand an immediate ceasefire in Ukraine in any 
 
 
 ---
-### 16 dead in earthquake in north-west China - state media
+### 39 dead in earthquake in north-west China - state media
 
-*2026-12-14 02:22*
+*2026-12-14 02:39*
 
 Dozens more are injured after a 5.8 magnitude earthquake struck Gansu province in China's north-west.
 
-> 原文出處：[16 dead in earthquake in north-west China - state media](https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[39 dead in earthquake in north-west China - state media](https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -58,16 +58,6 @@ The cause of the blast in Barič, which injured more than 1,700 people, remains 
 
 
 ---
-### Israel's new foreign minister says suffering of Gazans is 'human tragedy'
-
-*2026-12-13 18:45*
-
-In his first major speech, Yair Lapid says the plight of Palestinians in the Strip "contributed nothing to Israel's security".
-
-> 原文出處：[Israel's new foreign minister says suffering of Gazans is 'human tragedy'](https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### Kane wins BBC Sports Personality of the Year 2026
 
 *2026-12-13 19:42*
@@ -85,6 +75,16 @@ England captain Harry Kane is named BBC Sports Personality of the Year and Men's
 Temperatures could reach 17C this week with exceptionally mild air from the sub-tropics moving in across the UK, as Simon King explains.
 
 > 原文出處：[Temperatures could touch 17C in unseasonably mild spell](https://www.bbc.co.uk/weather/articles/c95y145ee7lvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Israel's new foreign minister says suffering of Gazans is 'human tragedy'
+
+*2026-12-13 18:45*
+
+In his first major speech, Yair Lapid says the plight of Palestinians in the Strip "contributed nothing to Israel's security".
+
+> 原文出處：[Israel's new foreign minister says suffering of Gazans is 'human tragedy'](https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -138,6 +138,16 @@ Sharing the cost can ease the financial burden, but asking guests to chip in may
 
 
 ---
+### The Papers: 'I will call out Putin' and 'Kane hits target'
+
+*2026-12-14 02:32*
+
+G20 summit tensions and Harry Kane's top sports honour make headlines in Monday's papers.
+
+> 原文出處：[The Papers: 'I will call out Putin' and 'Kane hits target'](https://www.bbc.co.uk/news/articles/cqx2xz0l9e0xo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### A plea that moved the PM - Goodburn wins Helen Rollason award
 
 *2026-12-13 20:18*
@@ -175,16 +185,6 @@ Find out who was honoured at the BBC Sports Personality of the Year 2026 awards 
 Cocaine deaths now outstrip those related to heroin, with drug charities warning people are underestimating the risks.
 
 > 原文出處：[Cocaine has never been cheaper, purer, more available - or more deadly](https://www.bbc.co.uk/news/articles/cqde1jzkkw5wo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### The hunt for missing flight MH370 is back on but will finding it solve the mystery?
-
-*2026-12-13 00:27*
-
-The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?
-
-> 原文出處：[The hunt for missing flight MH370 is back on but will finding it solve the mystery?](https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
