@@ -1,3 +1,23 @@
+### SBS 晚間新聞 (2026 年 12 月 14 日)
+
+*2026-12-14 18:33*
+
+請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[SBS 晚間新聞 (2026 年 12 月 14 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/20261214-sbscantonese-nightly-news/oyc08gqvx)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 【禮品卡騙案】警方警告疑針對華人社區 雪梨八旬長者損失二千元
+
+*2026-12-14 18:22*
+
+雪梨一名八十多歲長者，近日接到電話，對方聲音與她認識、曾協助申請家居養老服務的工作人員一模一樣，要求她代買禮品卡 (Gift Card)，並提供卡背面嘅密碼 (PIN)，結果被騙去 2,000 元。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[【禮品卡騙案】警方警告疑針對華人社區 雪梨八旬長者損失二千元](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/gift-card-scams-targeting-multicultural-communities/a9vz1jeqw)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 【邦迪恐襲一周年】港人親歷者：聽到聲響仍「嚇一嚇」 感治安轉差
 
 *2026-12-14 17:19*
@@ -975,23 +995,3 @@ Nvidia 行政總裁黃仁勳重返美國加州總部，回歸令公司的人事�
 澳洲住宅車房成創業基地。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[【車房經濟】澳洲住宅車房成移民創業基地](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/its-world-class-stuff-whats-really-hiding-in-australias-garages/en16uhq7h)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 【創意家常菜】蕃茄響鈴肥牛蝦滑卷
-
-*2026-12-02 11:47*
-
-今集【好煮意】，Anne Chen 和蔡苡雯會教大家自家煮「蕃茄響鈴肥牛蝦滑卷」。詳盡食譜請參考以下網頁內容。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[【創意家常菜】蕃茄響鈴肥牛蝦滑卷](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/fusion-express-tomato-beef-prawn-crispy-bean-curd-rolls/csv3q48ym)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### SBS廣東話新聞 (2026 年 12 月 2 日)
-
-*2026-12-02 11:00*
-
-2026 年 12 月 2 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[SBS廣東話新聞 (2026 年 12 月 2 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-news-02122026/hu1xegerf)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準

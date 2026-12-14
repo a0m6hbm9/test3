@@ -2974,6 +2974,70 @@ Commerce Building view from Mall 2
 
 
 ---
+### 俄总统特别代表：美国参与乌克兰谈判将取得进展
+
+*2026-12-14 15:30｜俄罗斯卫星通讯社*
+
+LiveInternet counter /LiveInternet
+
+https://sputniknews.cn/20261214/1074648233.html
+
+俄总统特别代表：美国参与乌克兰谈判将取得进展
+
+俄罗斯总统负责对外投资和经济合作事务的特别代表、俄罗斯直接投资基金总裁基里尔·德米特里耶夫表示，美国参与乌克兰谈判有助于取得进展。 2026年12月14日, 俄罗斯卫星通讯社
+
+2026-12-14T15:30+0800
+
+https://cdn.sputniknews.cn/img/07e9/03/14/1064589791_0:110:1024:686_1920x0_80_0_0_9b87b20208343a339548fbf82591a214.jpg
+
+阿联酋《国家报》（The National）援引德米特里耶夫的话报道称：该报指出，德米特里耶夫并未具体说明和平计划的具体内容是什么。德米特里耶夫出席了在迈阿密举行的二十国集团（G20）投资周，这是一个主权财富基金负责人和主要投资者讨论全球经济未来以及主要大国合作的国际平台。
+
+https://sputniknews.cn/20261209/1074545259.html
+
+feedback.cn@sputniknews.com
+
+MIA „Rossiya Segodnya“
+
+https://cdn.sputniknews.cn/img/07e9/03/14/1064589791_109:0:1024:686_1920x0_80_0_0_ac8a29105cd8ce655cafdf424ef2e6c0.jpg
+
+© Sputnik / Alexander Vilf
+
+俄罗斯直接投资基金总裁基里尔•德米特里耶夫
+
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/03/14/1064589791_0:110:1024:686_1920x0_80_0_0_9b87b20208343a339548fbf82591a214.jpg?w=1200&ssl=1&quality=75" alt="俄罗斯直接投资基金总裁基里尔•德米特里耶夫 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>俄罗斯直接投资基金总裁基里尔•德米特里耶夫 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+
+俄罗斯总统负责对外投资和经济合作事务的特别代表、俄罗斯直接投资基金总裁基里尔·德米特里耶夫表示，美国参与乌克兰谈判有助于取得进展。
+
+阿联酋《国家报》（The National）援引德米特里耶夫的话报道称：
+
+“我们相信，通过共同合作并遵守美国总统唐纳德·总统和平计划中的一些要点，我们可以在乌克兰和人道主义问题上的接触方面取得重大进展。”
+
+该报指出，德米特里耶夫并未具体说明和平计划的具体内容是什么。
+
+德米特里耶夫出席了在迈阿密举行的二十国集团（G20）投资周，这是一个主权财富基金负责人和主要投资者讨论全球经济未来以及主要大国合作的国际平台。
+
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/0c/0f/1068886286_0:0:1281:513_1920x0_80_0_0_acde6d5fe6063f9f44d1b2fb05836ec6.jpg?w=1200&ssl=1&quality=75" alt="美国知名经济学家杰弗里·萨克斯 - 俄罗斯卫星通讯社, 1920, 09.12.2026"></div><p align="center"><em>美国知名经济学家杰弗里·萨克斯 - 俄罗斯卫星通讯社, 1920, 09.12.2026</em></p>
+
+美国经济学家：俄罗斯在乌克兰冲突谈判中具有强势地位
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+
+© 2026 Sputnik (卫星社) 所有权利均受保护 18+
+
+京公网安备11010502053235号
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fsites%2Fcn%2Fcn-license.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Floader.svg&q=75"></div>
+
+標籤：俄罗斯、美国、乌克兰、谈判
+
+> 原文出處：[俄总统特别代表：美国参与乌克兰谈判将取得进展](https://sputniknews.cn/20261214/1074648233.html)｜授權：版權屬俄羅斯衛星通訊社（Rossiya Segodnya）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 美媒：美国多次要求欧洲让泽连斯基听话少发表反俄言论
 
 *2026-12-14 14:57｜俄罗斯卫星通讯社*
@@ -2988,7 +3052,7 @@ https://sputniknews.cn/20261214/1074648107.html
 
 2026-12-14T14:57+0800
 
-https://cdn.sputniknews.cn/img/07ea/02/19/1069902846_0:67:1200:742_1920x0_80_0_0_8fd34e69a622948152cea4e2cc818bcf.jpg
+https://cdn.sputniknews.cn/img/07ea/02/19/1069902846_0:67:1200:742_1920x0_80_0_0_fd7ea5477daa42049e011799d2f7b5a8.jpg.webp
 
 最近几周，美国加强了外交努力，以解决乌克兰冲突。美国总统特使史蒂夫·威特科夫和贾里德·库什纳与俄罗斯、乌克兰和欧洲国家的代表举行了一系列会晤。俄罗斯总统弗拉基米尔·普京此前曾多次表示，俄罗斯希望通过和平方式尽快结束在乌克兰的敌对行动。尽管莫斯科已做好谈判准备，但普京指出，他没有看到基辅政权有谈判的意愿。
 
@@ -2998,11 +3062,11 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07ea/02/19/1069902846_95:0:1162:800_1920x0_80_0_0_86f2e12ca6d2e3cef042a40efbea9010.jpg
+https://cdn.sputniknews.cn/img/07ea/02/19/1069902846_95:0:1162:800_1920x0_80_0_0_0cf22a4ecf60f5e32ed1fe7446c185e9.jpg.webp
 
 © AP Photo / Evgeniy Maloletka
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F19%2F1069902846_0%3A67%3A1200%3A742_1920x0_80_0_0_8fd34e69a622948152cea4e2cc818bcf.jpg&q=75" alt="弗拉基米尔·泽连斯基 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>弗拉基米尔·泽连斯基 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/02/19/1069902846_0:67:1200:742_1920x0_80_0_0_fd7ea5477daa42049e011799d2f7b5a8.jpg.webp?w=1200&ssl=1&quality=75" alt="弗拉基米尔·泽连斯基 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>弗拉基米尔·泽连斯基 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 彭博社援引知情人士的话报道称，美国官员私下批评欧洲官员对俄罗斯的一些评论，并多次呼吁他们“约束”泽连斯基在公开场合发表的言论。
 
@@ -3012,7 +3076,7 @@ https://cdn.sputniknews.cn/img/07ea/02/19/1069902846_95:0:1162:800_1920x0_80_0_0
 
 俄罗斯总统弗拉基米尔·普京此前曾多次表示，俄罗斯希望通过和平方式尽快结束在乌克兰的敌对行动。尽管莫斯科已做好谈判准备，但普京指出，他没有看到基辅政权有谈判的意愿。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0a%2F13%2F1073679148_0%3A145%3A3071%3A1373_1920x0_80_0_0_8eaee5b938192a810492278537b83ff0.jpg&q=75" alt="泽连斯基 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>泽连斯基 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0a/13/1073679148_0:145:3071:1373_1920x0_80_0_0_0858748e4f362685e134180508ebf815.jpg.webp?w=1200&ssl=1&quality=75" alt="泽连斯基 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>泽连斯基 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
 
 媒体：欧洲官员曾力促泽连斯基出席G20峰会 但未能如愿
 
@@ -3048,7 +3112,7 @@ https://sputniknews.cn/20261214/1074643044.html
 
 2026-12-14T11:53+0800
 
-https://cdn.sputniknews.cn/img/07ea/03/04/1070048516_0:0:3072:1728_1920x0_80_0_0_55d6ec33eb83fe660637cff6b9d3f244.jpg.webp
+https://cdn.sputniknews.cn/img/07ea/03/04/1070048516_0:0:3072:1728_1920x0_80_0_0_630ee47079b8495969a8bfc9320855e6.jpg
 
 此前，互联网上出现马克龙与英国首相伯纳姆的通话记录，两人讨论了拖延谈判进程、将乌克兰冲突延长至2029年的意图，以及夺取加里宁格勒和克里米亚、剥夺俄罗斯通往地中海出海口等问题。 俄罗斯联邦安全会议副主席梅德韦杰夫在评论该通话记录时，将马克龙和伯纳姆的立场称为“动物性的纳粹主义”。俄罗斯外交部发言人扎哈罗娃则将通话记录内容称为“极端的沙文主义”。
 
@@ -3058,11 +3122,11 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07ea/03/04/1070048516_0:0:2732:2048_1920x0_80_0_0_883cddffe1a53df17b058d9bd9e0eac3.jpg.webp
+https://cdn.sputniknews.cn/img/07ea/03/04/1070048516_0:0:2732:2048_1920x0_80_0_0_36285c9884097b1603ab69677bba1627.jpg
 
 国际, 欧洲, 法国, 双边关系, 俄罗斯
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F03%2F04%2F1070048516_0%3A0%3A3072%3A1728_1920x0_80_0_0_55d6ec33eb83fe660637cff6b9d3f244.jpg.webp&q=75" alt="欧洲议员：马克龙是俄法关系紧张的主要推手 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>欧洲议员：马克龙是俄法关系紧张的主要推手 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F03%2F04%2F1070048516_0%3A0%3A3072%3A1728_1920x0_80_0_0_630ee47079b8495969a8bfc9320855e6.jpg&q=75" alt="欧洲议员：马克龙是俄法关系紧张的主要推手 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>欧洲议员：马克龙是俄法关系紧张的主要推手 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 俄罗斯卫星通讯社巴黎12月14日电 法国欧洲议会议员蒂埃里·马里亚尼向卫星通讯社表示，加剧俄法紧张关系的正是法国总统马克龙，其言论日益前后矛盾。
 
@@ -3072,7 +3136,7 @@ https://cdn.sputniknews.cn/img/07ea/03/04/1070048516_0:0:2732:2048_1920x0_80_0_0
 
 俄罗斯联邦安全会议副主席梅德韦杰夫在评论该通话记录时，将马克龙和伯纳姆的立场称为“动物性的纳粹主义”。俄罗斯外交部发言人扎哈罗娃则将通话记录内容称为“极端的沙文主义”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F03%2F1074451611_0%3A32%3A3072%3A1261_1920x0_80_0_0_7d02cfd0b92137e8fa01af5cbf2e9807.jpg.webp&q=75" alt="俄媒曝马克龙与伯纳姆通话记录，称西方企图将乌克兰冲突拖至2029年 - 俄罗斯卫星通讯社, 1920, 03.12.2026"></div><p align="center"><em>俄媒曝马克龙与伯纳姆通话记录，称西方企图将乌克兰冲突拖至2029年 - 俄罗斯卫星通讯社, 1920, 03.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F03%2F1074451611_0%3A32%3A3072%3A1261_1920x0_80_0_0_8654c7f55c37d2bcf87820d6f31c709b.jpg&q=75" alt="俄媒曝马克龙与伯纳姆通话记录，称西方企图将乌克兰冲突拖至2029年 - 俄罗斯卫星通讯社, 1920, 03.12.2026"></div><p align="center"><em>俄媒曝马克龙与伯纳姆通话记录，称西方企图将乌克兰冲突拖至2029年 - 俄罗斯卫星通讯社, 1920, 03.12.2026</em></p>
 
 俄媒曝光马克龙与伯纳姆通话记录，称西方企图将乌克兰冲突拖延至2029年
 
@@ -3091,63 +3155,3 @@ https://cdn.sputniknews.cn/img/07ea/03/04/1070048516_0:0:2732:2048_1920x0_80_0_0
 標籤：国际、欧洲、法国、双边关系、俄罗斯
 
 > 原文出處：[欧洲议员：马克龙是俄法关系紧张的主要推手](https://sputniknews.cn/20261214/1074643044.html)｜授權：版權屬俄羅斯衛星通訊社（Rossiya Segodnya）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 俄总统助理：泰国提议俄罗斯投资建设集装箱和粮食码头
-
-*2026-12-14 09:09｜更新：2026-12-14 12:30｜俄罗斯卫星通讯社*
-
-LiveInternet counter /LiveInternet
-
-https://sputniknews.cn/20261214/1074640868.html
-
-俄总统助理：泰国提议俄罗斯投资建设集装箱和粮食码头
-
-俄罗斯总统助理兼海事委员会主席尼古拉•帕特鲁舍夫表示，泰国已向俄罗斯提议，在林查班深水港投资建设自有集装箱和粮食码头。 2026年12月14日, 俄罗斯卫星通讯社
-
-2026-12-14T09:09+0800
-
-2026-12-14T12:30+0800
-
-https://cdn.sputniknews.cn/img/07e8/04/18/1058620691_0:121:2969:1791_1920x0_80_0_0_ae6728dd73f22cb0581181c0b5a8a2ba.jpg
-
-帕特鲁舍夫告诉《俄罗斯报》：“泰方提议由俄罗斯在林查班深水港投资建设自有集装箱和粮食码头。泰国超过60%的集装箱货物经过该港口。”据他介绍，俄罗斯物流运营商还提议探讨开通从林查班到符拉迪沃斯托克的集装箱直航航线。此外，俄罗斯军舰编队计划于2027年对泰国进行两次友好访问，以纪念两国建交130周年。帕特鲁舍夫指出，俄罗斯也期待泰国海军官兵的到访。
-
-https://sputniknews.cn/20261119/1074228314.html
-
-feedback.cn@sputniknews.com
-
-MIA „Rossiya Segodnya“
-
-https://cdn.sputniknews.cn/img/07e8/04/18/1058620691_158:0:2887:2047_1920x0_80_0_0_ca6c139a86b7a31ad0077c2078bfb496.jpg
-
-© Sputnik / Victor Tolochko
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F04%2F18%2F1058620691_0%3A121%3A2969%3A1791_1920x0_80_0_0_ae6728dd73f22cb0581181c0b5a8a2ba.jpg&q=75" alt="尼古拉•帕特鲁舍夫 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>尼古拉•帕特鲁舍夫 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
-
-俄罗斯总统助理兼海事委员会主席尼古拉•帕特鲁舍夫表示，泰国已向俄罗斯提议，在林查班深水港投资建设自有集装箱和粮食码头。
-
-帕特鲁舍夫告诉《俄罗斯报》：“泰方提议由俄罗斯在林查班深水港投资建设自有集装箱和粮食码头。泰国超过60%的集装箱货物经过该港口。”
-
-据他介绍，俄罗斯物流运营商还提议探讨开通从林查班到符拉迪沃斯托克的集装箱直航航线。
-
-此外，俄罗斯军舰编队计划于2027年对进行两次友好访问，以纪念两国建交130周年。帕特鲁舍夫指出，俄罗斯也期待泰国海军官兵的到访。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F13%2F1074228934_0%3A156%3A1920%3A924_1920x0_80_0_0_7de3905eb88ac11e6d2c97bd30d8d731.jpg&q=75" alt="普京：泰国是俄罗斯的长期伙伴 - 俄罗斯卫星通讯社, 1920, 19.11.2026"></div><p align="center"><em>普京：泰国是俄罗斯的长期伙伴 - 俄罗斯卫星通讯社, 1920, 19.11.2026</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
-
-© 2026 Sputnik (卫星社) 所有权利均受保护 18+
-
-京公网安备11010502053235号
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fsites%2Fcn%2Fcn-license.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Floader.svg&q=75"></div>
-
-標籤：国际、俄罗斯、泰国
-
-> 原文出處：[俄总统助理：泰国提议俄罗斯投资建设集装箱和粮食码头](https://sputniknews.cn/20261214/1074640868.html)｜授權：版權屬俄羅斯衛星通訊社（Rossiya Segodnya）及公眾｜自動轉載整理，如有出入以原文為準

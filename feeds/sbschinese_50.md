@@ -154,7 +154,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 13 December 2026 10:33 am
 
-Updated 4 hrs ago, 2:04 pm
+Updated 5 hrs ago, 2:04 pm
 
 保持全球最長壽在世人士紀錄的英國人瑞卡特姆 (Ethel Caterham) 離世，享年 117 歲。
 
@@ -200,153 +200,13 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 
 ---
-### 【極端高溫】全國多地發熱浪及山火警告 各州何時降溫？
-
-*2026-12-13 09:33*
-
-澳洲大部份地區受熱浪侵襲，除塔州外，各州及領地已發出熱浪警告。昆州一個偏遠小鎮周五錄得攝氏 44.5 度高溫。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fcc%2F77%2Fe43e7247431db4d05a8ea72a4421%2F20260205199307827484-original.jpg&q=75" alt="A man and a woman sit by an ocean pool at Bronte Beach in Sydney"></div><p align="center"><em>A man and a woman sit by an ocean pool at Bronte Beach in Sydney</em></p>
-
-維州及南澳部份地區預料周日起降溫，新州東岸可能要到周一晚上才會降溫。 Source: AAP / Jessica Hromas
-
-Published 13 December 2026 9:33 am
-
-Updated 4 hrs ago, 2:09 pm
-
-澳洲大陸大部份地區正受熱浪侵襲，部份地區周末氣溫預料升至攝氏 45 度。
-
-隨著多地氣溫升至攝氏 30 多度，除塔州外，全澳各州及領地已發出熱浪警告。
-
-位於昆州與北領地交界附近的偏遠小鎮 Urandangi，周五錄得攝氏 44.5 度高溫，是當日全澳最高氣溫。
-
-布里斯本、Ipswich、Goondiwindi、Mapoon、Weipa、Windorah、Aurukun、Boulia、Birdsville 及 Beaudesert，預料出現極端熱浪。
-
-周末熱浪進一步加劇，昆州多地最高氣溫預料升至攝氏 40 度以上。
-
-昆州消防部門周六發出兩項警告，呼籲居民避免接觸該州西北部 Camooweal 及最北部 Helenvale 附近山火產生的濃煙。
-
-新州中北部沿岸地區發出極端熱浪警告，州內大範圍地區亦預料出現嚴重熱浪。
-
-受影響最嚴重的地區，包括：雪梨西部及北部、Gosford、Newcastle、Armidale、Grafton 及 Lismore。
-
-氣溫預料周日升至最高，達攝氏 30 多度至近 40 度至 45 度，到下周較後時間才會回落。
-
-新州由 Northern Slopes 至維州邊境的大範圍地區，周末山火危險級別為「高」(High)，消防人員正致力撲救山火。
-
-首都領地，坎培拉多區氣溫預料升至近攝氏 40 度，包括 Belconnen、Tuggeranong、Woden Valley 及 Gungahlin。
-
-維州東北部及 East Gippsland 預料出現嚴重熱浪，受影響地區包括 Corryong、Mallacoota、Omeo 及周邊地區。氣溫預料升至接近攝氏 40 度，其後逐步回落。
-
-南澳西部氣溫率先升至最高，炎熱天氣其後向東蔓延。Coober Pedy、Oodnadatta、Roxby Downs、Hawker、Leigh Creek、Marree 及 Oak Valley，預料攝氏 30 多度至近 40 至 45 度。
-
-西澳南部內陸地區，包括大維多利亞沙漠 (Great Victoria Desert) 部份地區，氣溫料升至攝氏 40 度以上。
-
-北領地氣溫可能升至攝氏 45 度，雷暴可能帶來乾雷電 (dry lightning) 風險。
-
-氣象專家何特 (Jonathan How) 警告，由於降雨量不足，雷暴可能引發新的山火。
-
-他接受澳洲廣播公司 (ABC) 節目訪問時表示：「這些雷暴帶來的降雨量不多，而土地相當乾燥。因此有可能會引發新的山火。」
-
-維州及南澳部份地區料由周日起降溫，新州東岸氣溫可能要到周一晚上才會回落。
-
-內陸地區氣溫預料持續接近攝氏 40 度，直至下周中期。
-
-塔州周末未有發出熱浪警告，但仍面臨山火威脅，尤其該州東岸 Triabunna 一帶。當局呼籲居民密切留意情況，預料該區發生山火將難以控制。
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-> 原文出處：[【極端高溫】全國多地發熱浪及山火警告 各州何時降溫？](https://www.sbs.com.au/language/chinese/zh-hant/article/temperatures-in-sydney-melbourne-brisbane-adelaide-as-heatwave-grows/jizl54pis)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 難民權益組織批評政府年中經濟報告 削減移民權益如同「打劫」
-
-*2026-12-12 13:32｜Jack Revell*
-
-聯邦政府於日前公布年中經濟及財政展望 (MYEFO) 報告，財政部文件確認政府早前預測，淨海外移民人數將由 2025-26 年度的 29 萬人，降至本財政年度的 24.5 萬人，而在 2027-28 年度移民人數會穩定在 22.5 萬人。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Ffb%2F10%2Fb7b284e348ad9ea09e74eb19a2d7%2F38f8bf64-142d-4fae-ac42-9ebd0c673a25.jpg&q=75" alt="Anthony Albanese slightly blurred as he speaks in front of a police logo. Immigration minister Tony Burke is in focus behind him."></div><p align="center"><em>Anthony Albanese slightly blurred as he speaks in front of a police logo. Immigration minister Tony Burke is in focus behind him.</em></p>
-
-《年中經濟與財政展望》(MYEFO) 報告估計，本年度實施上調的簽證申請費用，將於五年內為政府額外帶來 53 億元的收益。 Source: AAP / Hilary Wardhaugh
-
-Published 12 December 2026 1:32 pm
-
-Updated 12 December 2026 1:59 pm
-
-雖然移民人數下降，但政府從簽證費用的收入，預計將在一年內增加近 32%。由 2025-26 年度的 46.6 億元，增至 2026-27 年度的 61.4 億元，並會在 2029-30 年度，進一步攀升至 73.6 億元。這意味簽證費用將成為政府一項規模更大的收入來源，甚至超越主要銀行稅 (Major Bank Levy) 及煙草稅。
-
-文件亦顯示，政府預計未來四年透過預收庇護申請上訴費，以及調高法院立案費用，合共增加 671 萬元收入。有關措施引起爭議，外界揚言會向高等法院提出訴訟。
-
-政府預計，這些新措施有助改善財政收支狀況，同時確保醫療及護理服務的撥款不受影響。財長查默斯 (Jim Chalmers) 形容，這份年中經濟與財政展望報告是「有史以來最負責任」，但相關政策受到各界批評。
-
-工黨為打擊濫用「保護簽證制度」，預計未來四年，行政覆核仲裁庭 (Administrative Review Tribunal) 將因此增加 5,960 萬元收入，而聯邦法院 (Federal Court) 亦會因處理相關上訴案件，帶來 750 萬元收益。
-
-有關費用上調，源於政府 11 月低調實施一項新規定，要求提出保護簽證 (protection visa) 上訴的申請人，預先繳付 1,863.5 元費用。
-
-此外，根據年中經濟及財政展望報告提出的措施，持保護簽證申請人一旦離開澳洲，將被禁止再次入境。政府亦計劃擴大遣返及拘留措施的適用範圍，禁止移民代理協助缺乏「合理事實或法律依據」的申請個案。
-
-尋求庇護者資源中心 (Asylum Seeker Resource Centre) 總監卡拉帕納吉奧蒂迪斯 (Kon Karapanagiotidis) 向 SBS 新聞表示，這些改革意味政府正從「慈善機構手中偷錢，藉此牟利」。
-
-由於尋求庇護者往往沒有工作權，也無法領取 Centrelink 福利，加上在內政部進行初步評估期間，甚至未必獲安排面談。像尋求庇護者資源中心這類社區法律中心，需要代當事人支付近 2,000 元上訴費用，以免他們因無力繳費而錯過 28 天上訴期限，面臨被遣返的風險。
-
-卡拉帕納吉奧蒂迪斯估計，新措施可能令中心每年額外增加 10 至 20 萬元開支。他指出這筆資金原本可以用來為尋求庇護者提供食物及藥物。
-
-雖然申請人一旦上訴成功，相關費用可獲退還，但他認為，這項收費是對尋求庇護權利的侵害。他表示，假如他們代表的尋求庇護者因無力繳費而錯過上訴期限，他計劃向高等法院提出訴訟，挑戰有關規定。又認為新收費涉嫌違反《種族歧視法》(Racial Discrimination Act)，亦很可能違憲。
-
-卡拉帕納吉奧蒂迪斯指出，政府聲稱收取有關費用，是為了阻嚇「濫用制度人士」，但他認為這個說法並不成立。他表示慈善機構曾敦促工黨政府，恢復尋求庇護者「強制性初步面談」機制。
-
-他質疑：「如果政府真正目的是防止濫用制度，為甚麼不為慈善機構設立豁免條款？」
-
-SBSB 已就事件聯絡內政部，要求作出回應。
-
-根據年中經濟及財政展望報告估計，本年度實施上調的簽證申請費用，將在五年內為政府額外帶來 53 億元收益。
-
-而 7 月起，各類簽證費用已全面上升 25%，來自太平洋島國、東帝汶及東盟國家學生則不受影響。居民回澳簽證 (Resident Return Visa)、過橋簽證 (Bridging Visa B) 及新西蘭公民家庭簽證 (New Zealand Citizen Family Relationship visa) 費用則上升兩倍。
-
-另外，11 月 28 日起，針對澳洲境內申請的學生簽證、畢業生簽證、配偶簽證、子女簽證及父母簽證，加徵 1,500 元附加費。
-
-澳洲移民學會 (Migration Institute of Australia) 會長 Peter van Vliet 向 SBS 新聞表示，政府今年「大幅增加」簽證費用，指政府越來越傾向將移民及澳洲公民的配偶，視為「搖錢樹」，藉此填補財政收益。
-
-他表示：「臨時畢業生簽證 (Temporary Graduate visa) 費用竟然在短短一年內，由 2,300 元暴漲至 7,250 元。」又指澳洲境內申請的配偶簽證費用，高達 13,210 元。而 2007 年有關費用是低於 2,000 元。
-
-他認為，費用增加，但內政部提供的服務質素未有提升，這些漲幅亦遠超出核發簽證的實際成本。
-
-卡拉帕納吉奧蒂迪斯批評工黨此舉是「敲詐移民」，導致勞工階層的公民及已取得永久居留權的難民，因費用過高而無法與家人團聚。
-
-由 2027 年 7 月起，內政部亦會針對簽證狀況網上查詢系統 (VEVO) 查詢，收取最高 25 分的費用，並對申請獲取「緊急旅行紀錄」人士，收取 45 元。預計這些改變會為政府額外帶來 1,420 萬元收入。
-
-今次的年中經濟及財政展望報告其他措施，包括限制國際學生延長居留期限，或增加隨行親屬；亦會針對第二及第三年工作假期簽證 (Working Holiday Maker visas)，分別設定 45,000 及 25,000 的上限。根據自由貿易協定，英國公民則可獲豁免。
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-> 原文出處：[難民權益組織批評政府年中經濟報告 削減移民權益如同「打劫」](https://www.sbs.com.au/language/chinese/zh-hant/article/myefo-2026-27-australia-visa-fee-hikes-onshore-surcharge-asylum-protection-appeals/oph1ed62g)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 總理赴美出席G20峰會 將與科技巨頭商討網絡安全
 
 *2026-12-12 12:26*
 
 總理艾巴尼斯今天 (12 月 12 日) 前往美國參加二十國集團峰會，預計網絡安全將成為此行與其他各國領袖討論的重點之一。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fbd%2F8b%2Ff1276e5c47638127b2f2a8d43956%2F20260918125156876100-original.jpg&q=75" alt="Emirates Gisec Global"></div><p align="center"><em>Emirates Gisec Global</em></p>
+<div align="center"><img src="https://i3.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/bd/8b/f1276e5c47638127b2f2a8d43956/20260918125156876100-original.jpg?w=800&ssl=1&quality=75" alt="Emirates Gisec Global"></div><p align="center"><em>Emirates Gisec Global</em></p>
 
 艾巴尼斯將會在美國首次與 OpenAI 行政總裁阿爾特曼 (Sam Altman) 進行會晤。 Source: AP / Fatima Shbair/AP Photo/Fatima Shbair
 
@@ -404,7 +264,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 財長查默斯承認，澳洲經濟正處於嚴峻時刻，可能在好轉前，進一步轉差。澳洲家庭未來一段時間將面對更大經濟壓力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F04%2Fa4%2Fbfa41cb64239a13a8f56f623f6cb%2Fgfx-251126-economic-pain-lead-image.png&q=75" alt="A composite image showing Treasurer Jim Chalmers amongst bills, groceries, and rising graphs."></div><p align="center"><em>A composite image showing Treasurer Jim Chalmers amongst bills, groceries, and rising graphs.</em></p>
+<div align="center"><img src="https://i3.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/04/a4/bfa41cb64239a13a8f56f623f6cb/gfx-251126-economic-pain-lead-image.png?w=800&ssl=1&quality=75" alt="A composite image showing Treasurer Jim Chalmers amongst bills, groceries, and rising graphs."></div><p align="center"><em>A composite image showing Treasurer Jim Chalmers amongst bills, groceries, and rising graphs.</em></p>
 
 財長查默斯 (Jim Chalmers) 警告，全球及本地多項因素影響下，踏入 2027 年，全澳失業率和通脹率仍會維持高企，經濟增長則會放緩。 Source: AAP, Getty / AdobeStock / agrus / Rawf8 / Ioana / creativestock / Mick Tsikas / NurPhoto
 
@@ -502,7 +362,7 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 
 美國傳奇投資者、「股神」巴菲特 (Warren Buffett) 逝世，終年 96 歲。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F25%2Fa4%2F6712c1a24c149e6f860c6dc12cce%2F20261202189026617984-original.jpg&q=75" alt="Warren Buffett wearing a black suit and red tie, clasping hands together in front of the US flag."></div><p align="center"><em>Warren Buffett wearing a black suit and red tie, clasping hands together in front of the US flag.</em></p>
+<div align="center"><img src="https://i3.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/25/a4/6712c1a24c149e6f860c6dc12cce/20261202189026617984-original.jpg?w=800&ssl=1&quality=75" alt="Warren Buffett wearing a black suit and red tie, clasping hands together in front of the US flag."></div><p align="center"><em>Warren Buffett wearing a black suit and red tie, clasping hands together in front of the US flag.</em></p>
 
 美國投資大師巴菲特 (Warren Buffett) 被譽為股神。 Source: AP / Andrew Harnik
 
@@ -538,27 +398,63 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 
 
 ---
-### 中國再延長對澳洲等49國免簽安排至2028年底
+### 難民權益組織批評政府年中經濟報告 削減移民權益如同「打劫」
 
-*2026-12-02 19:28*
+*2026-12-12 13:32｜Jack Revell*
 
-中方公布對 49 個國家延長赴華免簽政策至 2028 年 12 月 31 日。
+聯邦政府於日前公布年中經濟及財政展望 (MYEFO) 報告，財政部文件確認政府早前預測，淨海外移民人數將由 2025-26 年度的 29 萬人，降至本財政年度的 24.5 萬人，而在 2027-28 年度移民人數會穩定在 22.5 萬人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fd4%2Fbe%2Fdb393d4c4c5d81165200fce1d1fb%2F20250708177896157966-original.jpg&q=75" alt="China Visa Free"></div><p align="center"><em>China Visa Free</em></p>
+<div align="center"><img src="https://i3.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/fb/10/b7b284e348ad9ea09e74eb19a2d7/38f8bf64-142d-4fae-ac42-9ebd0c673a25.jpg?w=800&ssl=1&quality=75" alt="Anthony Albanese slightly blurred as he speaks in front of a police logo. Immigration minister Tony Burke is in focus behind him."></div><p align="center"><em>Anthony Albanese slightly blurred as he speaks in front of a police logo. Immigration minister Tony Burke is in focus behind him.</em></p>
 
-澳洲人自 2024 年中開始可免簽入境中國。 Source: AP / Andy Wong/AP/AAP Image
+《年中經濟與財政展望》(MYEFO) 報告估計，本年度實施上調的簽證申請費用，將於五年內為政府額外帶來 53 億元的收益。 Source: AAP / Hilary Wardhaugh
 
-Published 2 December 2026 7:28 pm
+Published 12 December 2026 1:32 pm
 
-中國自 2024 年 6 月國務院總理李強訪澳後，將澳洲納入單方面免簽國家範圍；翌年對 45 國延長免簽至 2026 年底。
+Updated 12 December 2026 1:59 pm
 
-中國外交部周二 (12 月 1 日) 公布，為持續便利中外人員往來，決定對 49 國單方面免簽政策延至 2028 年 12 月 31 日。持普通護照前往中國內地經商、旅遊、探親、交流、過境不超過 30 天，可免辦簽證入境。
+雖然移民人數下降，但政府從簽證費用的收入，預計將在一年內增加近 32%。由 2025-26 年度的 46.6 億元，增至 2026-27 年度的 61.4 億元，並會在 2029-30 年度，進一步攀升至 73.6 億元。這意味簽證費用將成為政府一項規模更大的收入來源，甚至超越主要銀行稅 (Major Bank Levy) 及煙草稅。
 
-延長單方面免簽政策的國家，包括：法國、德國、西班牙、意大利、荷蘭、瑞士、愛爾蘭、匈牙利、奧地利、比利時、盧森堡、澳洲、新西蘭、波蘭、葡萄牙、希臘、塞浦路斯、斯洛維尼亞、斯洛伐克、挪威、芬蘭、丹麥、冰島、摩納哥、列支敦士登、安道爾、南韓、保加利亞、羅馬尼亞、克羅地亞、黑山、北馬其頓、馬爾他、愛沙尼亞、拉脫維亞、日本、巴西、阿根廷、智利、秘魯、烏拉圭、沙特阿拉伯、阿曼、科威特、巴林、俄羅斯、瑞典、加拿大、英國。
+文件亦顯示，政府預計未來四年透過預收庇護申請上訴費，以及調高法院立案費用，合共增加 671 萬元收入。有關措施引起爭議，外界揚言會向高等法院提出訴訟。
 
-澳洲公民免簽措施適用於中國內地所有對外開放的航空、陸路和水運口岸，沒有入境次數限制，單次停留不超過 30 天。工作、讀書、定居、新聞採訪及停留超過 30 天，仍須提前申請簽證。
+政府預計，這些新措施有助改善財政收支狀況，同時確保醫療及護理服務的撥款不受影響。財長查默斯 (Jim Chalmers) 形容，這份年中經濟與財政展望報告是「有史以來最負責任」，但相關政策受到各界批評。
 
-根據中國國家移民管理局的數據，2026 年 1 月至 8 月，各口岸入境外國人近 6,129 萬人次，較去年同期增長 19.5%。透過免簽政策入境的外國人達 2,372 萬人次，佔入境外國人總數近四成。
+工黨為打擊濫用「保護簽證制度」，預計未來四年，行政覆核仲裁庭 (Administrative Review Tribunal) 將因此增加 5,960 萬元收入，而聯邦法院 (Federal Court) 亦會因處理相關上訴案件，帶來 750 萬元收益。
+
+有關費用上調，源於政府 11 月低調實施一項新規定，要求提出保護簽證 (protection visa) 上訴的申請人，預先繳付 1,863.5 元費用。
+
+此外，根據年中經濟及財政展望報告提出的措施，持保護簽證申請人一旦離開澳洲，將被禁止再次入境。政府亦計劃擴大遣返及拘留措施的適用範圍，禁止移民代理協助缺乏「合理事實或法律依據」的申請個案。
+
+尋求庇護者資源中心 (Asylum Seeker Resource Centre) 總監卡拉帕納吉奧蒂迪斯 (Kon Karapanagiotidis) 向 SBS 新聞表示，這些改革意味政府正從「慈善機構手中偷錢，藉此牟利」。
+
+由於尋求庇護者往往沒有工作權，也無法領取 Centrelink 福利，加上在內政部進行初步評估期間，甚至未必獲安排面談。像尋求庇護者資源中心這類社區法律中心，需要代當事人支付近 2,000 元上訴費用，以免他們因無力繳費而錯過 28 天上訴期限，面臨被遣返的風險。
+
+卡拉帕納吉奧蒂迪斯估計，新措施可能令中心每年額外增加 10 至 20 萬元開支。他指出這筆資金原本可以用來為尋求庇護者提供食物及藥物。
+
+雖然申請人一旦上訴成功，相關費用可獲退還，但他認為，這項收費是對尋求庇護權利的侵害。他表示，假如他們代表的尋求庇護者因無力繳費而錯過上訴期限，他計劃向高等法院提出訴訟，挑戰有關規定。又認為新收費涉嫌違反《種族歧視法》(Racial Discrimination Act)，亦很可能違憲。
+
+卡拉帕納吉奧蒂迪斯指出，政府聲稱收取有關費用，是為了阻嚇「濫用制度人士」，但他認為這個說法並不成立。他表示慈善機構曾敦促工黨政府，恢復尋求庇護者「強制性初步面談」機制。
+
+他質疑：「如果政府真正目的是防止濫用制度，為甚麼不為慈善機構設立豁免條款？」
+
+SBSB 已就事件聯絡內政部，要求作出回應。
+
+根據年中經濟及財政展望報告估計，本年度實施上調的簽證申請費用，將在五年內為政府額外帶來 53 億元收益。
+
+而 7 月起，各類簽證費用已全面上升 25%，來自太平洋島國、東帝汶及東盟國家學生則不受影響。居民回澳簽證 (Resident Return Visa)、過橋簽證 (Bridging Visa B) 及新西蘭公民家庭簽證 (New Zealand Citizen Family Relationship visa) 費用則上升兩倍。
+
+另外，11 月 28 日起，針對澳洲境內申請的學生簽證、畢業生簽證、配偶簽證、子女簽證及父母簽證，加徵 1,500 元附加費。
+
+澳洲移民學會 (Migration Institute of Australia) 會長 Peter van Vliet 向 SBS 新聞表示，政府今年「大幅增加」簽證費用，指政府越來越傾向將移民及澳洲公民的配偶，視為「搖錢樹」，藉此填補財政收益。
+
+他表示：「臨時畢業生簽證 (Temporary Graduate visa) 費用竟然在短短一年內，由 2,300 元暴漲至 7,250 元。」又指澳洲境內申請的配偶簽證費用，高達 13,210 元。而 2007 年有關費用是低於 2,000 元。
+
+他認為，費用增加，但內政部提供的服務質素未有提升，這些漲幅亦遠超出核發簽證的實際成本。
+
+卡拉帕納吉奧蒂迪斯批評工黨此舉是「敲詐移民」，導致勞工階層的公民及已取得永久居留權的難民，因費用過高而無法與家人團聚。
+
+由 2027 年 7 月起，內政部亦會針對簽證狀況網上查詢系統 (VEVO) 查詢，收取最高 25 分的費用，並對申請獲取「緊急旅行紀錄」人士，收取 45 元。預計這些改變會為政府額外帶來 1,420 萬元收入。
+
+今次的年中經濟及財政展望報告其他措施，包括限制國際學生延長居留期限，或增加隨行親屬；亦會針對第二及第三年工作假期簽證 (Working Holiday Maker visas)，分別設定 45,000 及 25,000 的上限。根據自由貿易協定，英國公民則可獲豁免。
 
 瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
 
@@ -570,7 +466,7 @@ Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
-> 原文出處：[中國再延長對澳洲等49國免簽安排至2028年底](https://www.sbs.com.au/language/chinese/zh-hant/article/china-extends-visa-free-entry-for-australia-until-the-end-of-2028/vo4lkanu4)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[難民權益組織批評政府年中經濟報告 削減移民權益如同「打劫」](https://www.sbs.com.au/language/chinese/zh-hant/article/myefo-2026-27-australia-visa-fee-hikes-onshore-surcharge-asylum-protection-appeals/oph1ed62g)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -580,7 +476,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 一名男子被指為中國政府從事間諜活動，包括監視澳洲官員和香港民主活動人士，因涉嫌外國干預罪行被捕。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fcb%2F2a%2F3722033a4825b3931cc1edaeb73d%2Fspy-presser.jpg&q=75" alt="A police officer speaks at a press conference. The Australian Federal Police logo is behind her."></div><p align="center"><em>A police officer speaks at a press conference. The Australian Federal Police logo is behind her.</em></p>
+<div align="center"><img src="https://i3.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/cb/2a/3722033a4825b3931cc1edaeb73d/spy-presser.jpg?w=800&ssl=1&quality=75" alt="A police officer speaks at a press conference. The Australian Federal Police logo is behind her."></div><p align="center"><em>A police officer speaks at a press conference. The Australian Federal Police logo is behind her.</em></p>
 
 聯邦警察負責國家安全的副警務處長西雷克。 Source: AAP / Mick Tsikas
 
@@ -628,7 +524,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 一名中國太陽能公司經理涉嫌將現金藏在茶葉禮盒內，企圖賄賂聯邦公職人員，被判囚 12 個月，刑期獲暫緩執行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F74%2Fd6%2F1a05218b497e921f1500b783a623%2Funtitled.jpg&q=75" alt="Untitled.jpg"></div><p align="center"><em>Untitled.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/74/d6/1a05218b497e921f1500b783a623/untitled.jpg?w=800&ssl=1&quality=75" alt="Untitled.jpg"></div><p align="center"><em>Untitled.jpg</em></p>
 
 被告在雪梨國際機場準備離境時被捕，之後被引渡到昆州。 Credit: AFP/Queensland Police
 
@@ -711,6 +607,110 @@ Published 12 December 2026 8:27 am
 Share this with family and friends
 
 > 原文出處：[阿尔巴尼斯赴美出席G20峰会 网络安全与AI成重点议题](https://www.sbs.com.au/language/chinese/zh-hans/article/the-prime-minister-to-raise-cyber-security-and-artificial-intelligence-concerns-at-g20-summit-in-america/zuj6g5oqq)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 【極端高溫】全國多地發熱浪及山火警告 各州何時降溫？
+
+*2026-12-13 09:33*
+
+澳洲大部份地區受熱浪侵襲，除塔州外，各州及領地已發出熱浪警告。昆州一個偏遠小鎮周五錄得攝氏 44.5 度高溫。
+
+<div align="center"><img src="https://i3.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/cc/77/e43e7247431db4d05a8ea72a4421/20260205199307827484-original.jpg?w=800&ssl=1&quality=75" alt="A man and a woman sit by an ocean pool at Bronte Beach in Sydney"></div><p align="center"><em>A man and a woman sit by an ocean pool at Bronte Beach in Sydney</em></p>
+
+維州及南澳部份地區預料周日起降溫，新州東岸可能要到周一晚上才會降溫。 Source: AAP / Jessica Hromas
+
+Published 13 December 2026 9:33 am
+
+Updated 5 hrs ago, 2:09 pm
+
+澳洲大陸大部份地區正受熱浪侵襲，部份地區周末氣溫預料升至攝氏 45 度。
+
+隨著多地氣溫升至攝氏 30 多度，除塔州外，全澳各州及領地已發出熱浪警告。
+
+位於昆州與北領地交界附近的偏遠小鎮 Urandangi，周五錄得攝氏 44.5 度高溫，是當日全澳最高氣溫。
+
+布里斯本、Ipswich、Goondiwindi、Mapoon、Weipa、Windorah、Aurukun、Boulia、Birdsville 及 Beaudesert，預料出現極端熱浪。
+
+周末熱浪進一步加劇，昆州多地最高氣溫預料升至攝氏 40 度以上。
+
+昆州消防部門周六發出兩項警告，呼籲居民避免接觸該州西北部 Camooweal 及最北部 Helenvale 附近山火產生的濃煙。
+
+新州中北部沿岸地區發出極端熱浪警告，州內大範圍地區亦預料出現嚴重熱浪。
+
+受影響最嚴重的地區，包括：雪梨西部及北部、Gosford、Newcastle、Armidale、Grafton 及 Lismore。
+
+氣溫預料周日升至最高，達攝氏 30 多度至近 40 度至 45 度，到下周較後時間才會回落。
+
+新州由 Northern Slopes 至維州邊境的大範圍地區，周末山火危險級別為「高」(High)，消防人員正致力撲救山火。
+
+首都領地，坎培拉多區氣溫預料升至近攝氏 40 度，包括 Belconnen、Tuggeranong、Woden Valley 及 Gungahlin。
+
+維州東北部及 East Gippsland 預料出現嚴重熱浪，受影響地區包括 Corryong、Mallacoota、Omeo 及周邊地區。氣溫預料升至接近攝氏 40 度，其後逐步回落。
+
+南澳西部氣溫率先升至最高，炎熱天氣其後向東蔓延。Coober Pedy、Oodnadatta、Roxby Downs、Hawker、Leigh Creek、Marree 及 Oak Valley，預料攝氏 30 多度至近 40 至 45 度。
+
+西澳南部內陸地區，包括大維多利亞沙漠 (Great Victoria Desert) 部份地區，氣溫料升至攝氏 40 度以上。
+
+北領地氣溫可能升至攝氏 45 度，雷暴可能帶來乾雷電 (dry lightning) 風險。
+
+氣象專家何特 (Jonathan How) 警告，由於降雨量不足，雷暴可能引發新的山火。
+
+他接受澳洲廣播公司 (ABC) 節目訪問時表示：「這些雷暴帶來的降雨量不多，而土地相當乾燥。因此有可能會引發新的山火。」
+
+維州及南澳部份地區料由周日起降溫，新州東岸氣溫可能要到周一晚上才會回落。
+
+內陸地區氣溫預料持續接近攝氏 40 度，直至下周中期。
+
+塔州周末未有發出熱浪警告，但仍面臨山火威脅，尤其該州東岸 Triabunna 一帶。當局呼籲居民密切留意情況，預料該區發生山火將難以控制。
+
+瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+Share this with family and friends
+
+SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
+> 原文出處：[【極端高溫】全國多地發熱浪及山火警告 各州何時降溫？](https://www.sbs.com.au/language/chinese/zh-hant/article/temperatures-in-sydney-melbourne-brisbane-adelaide-as-heatwave-grows/jizl54pis)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 中國再延長對澳洲等49國免簽安排至2028年底
+
+*2026-12-02 19:28*
+
+中方公布對 49 個國家延長赴華免簽政策至 2028 年 12 月 31 日。
+
+<div align="center"><img src="https://i3.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/d4/be/db393d4c4c5d81165200fce1d1fb/20250708177896157966-original.jpg?w=800&ssl=1&quality=75" alt="China Visa Free"></div><p align="center"><em>China Visa Free</em></p>
+
+澳洲人自 2024 年中開始可免簽入境中國。 Source: AP / Andy Wong/AP/AAP Image
+
+Published 2 December 2026 7:28 pm
+
+中國自 2024 年 6 月國務院總理李強訪澳後，將澳洲納入單方面免簽國家範圍；翌年對 45 國延長免簽至 2026 年底。
+
+中國外交部周二 (12 月 1 日) 公布，為持續便利中外人員往來，決定對 49 國單方面免簽政策延至 2028 年 12 月 31 日。持普通護照前往中國內地經商、旅遊、探親、交流、過境不超過 30 天，可免辦簽證入境。
+
+延長單方面免簽政策的國家，包括：法國、德國、西班牙、意大利、荷蘭、瑞士、愛爾蘭、匈牙利、奧地利、比利時、盧森堡、澳洲、新西蘭、波蘭、葡萄牙、希臘、塞浦路斯、斯洛維尼亞、斯洛伐克、挪威、芬蘭、丹麥、冰島、摩納哥、列支敦士登、安道爾、南韓、保加利亞、羅馬尼亞、克羅地亞、黑山、北馬其頓、馬爾他、愛沙尼亞、拉脫維亞、日本、巴西、阿根廷、智利、秘魯、烏拉圭、沙特阿拉伯、阿曼、科威特、巴林、俄羅斯、瑞典、加拿大、英國。
+
+澳洲公民免簽措施適用於中國內地所有對外開放的航空、陸路和水運口岸，沒有入境次數限制，單次停留不超過 30 天。工作、讀書、定居、新聞採訪及停留超過 30 天，仍須提前申請簽證。
+
+根據中國國家移民管理局的數據，2026 年 1 月至 8 月，各口岸入境外國人近 6,129 萬人次，較去年同期增長 19.5%。透過免簽政策入境的外國人達 2,372 萬人次，佔入境外國人總數近四成。
+
+瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+Share this with family and friends
+
+SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
+> 原文出處：[中國再延長對澳洲等49國免簽安排至2028年底](https://www.sbs.com.au/language/chinese/zh-hant/article/china-extends-visa-free-entry-for-australia-until-the-end-of-2028/vo4lkanu4)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

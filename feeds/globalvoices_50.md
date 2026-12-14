@@ -28,7 +28,7 @@
 
 當局尚未對長期重建計畫的具體進度發布 更進一步的消息 。 大部分的外援目前仍然用於滿足醫療援助、食物和臨時住所（如帳篷）等緊急需求 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FWhat-are-the-houses.webp&q=15" alt="空無一人的房子還能叫做家嗎？圖中為記者 Susmita Aryal。怒瓦闊特縣比德爾市／攝於2026 年 10 月 7 日（照片由 Maya Devi Aryal 提供）"></div><p align="center"><em>空無一人的房子還能叫做家嗎？圖中為記者 Susmita Aryal。怒瓦闊特縣比德爾市／攝於2026 年 10 月 7 日（照片由 Maya Devi Aryal 提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2026/10/What-are-the-houses.webp?w=800&ssl=1&quality=1" alt="空無一人的房子還能叫做家嗎？圖中為記者 Susmita Aryal。怒瓦闊特縣比德爾市／攝於2026 年 10 月 7 日（照片由 Maya Devi Aryal 提供）"></div><p align="center"><em>空無一人的房子還能叫做家嗎？圖中為記者 Susmita Aryal。怒瓦闊特縣比德爾市／攝於2026 年 10 月 7 日（照片由 Maya Devi Aryal 提供）</em></p>
 
 空無一人的房子還能叫做家嗎？本文作者 Susmita Aryal 在 2026 年 10 月 7 日，於怒瓦闊特縣比德爾市的廢墟之中留下了身影（照片由 Maya Devi Aryal 提供；經授權使用）
 
@@ -1072,7 +1072,7 @@ PNME 的研究顯示，電動車購買仍然集中在巴西東南部，該地區
 
 中國是世界上最大的木材進口國，它正在如何影響非洲的森林和木材工業？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F06%2FFlickr_-_ggallice_-_Miombo_woodland_1.jpeg&q=45"></div>
+<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2024/06/Flickr_-_ggallice_-_Miombo_woodland_1.jpeg?w=800&ssl=1&quality=60"></div>
 
 米歐波林地。圖片許可：Wikicommons license CC BY 2.0 DEED
 
@@ -1662,7 +1662,7 @@ DRC： 牙買加的農業活動是由化學公司負責的。幾乎每個星期�
 
 在泰國，青年學生也發起了民主運動，決心不讓軍方繼續干政。回顧 2023 年在野陣營所取得的 勝利 ，在很大程度上要歸功於年輕人願意挺身而出，持續呼籲政府恢復公開選舉、重回民主法治；他們不但透過網路組織街頭抗議，也透過網路來放大要求改革的聲量。泰國政府仗著有軍方撐腰，打壓起批評的聲音是 毫不手軟 ，但由年輕人所主導的反抗運動也並未因此停歇。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F03%2FCambdia2.jpg&q=75" alt="Mong Palatino"></div><p align="center"><em>Mong Palatino</em></p>
+<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2024/03/Cambdia2.jpg?w=800&ssl=1&quality=75" alt="Mong Palatino"></div><p align="center"><em>Mong Palatino</em></p>
 
 2022 年二月，作者在一場於柬埔寨所舉行的和平會議中發表演說（照片來自 Karlos Manlupig，經許可使用）
 
@@ -1982,7 +1982,7 @@ Ignacio Tomichá 是個開路先鋒，讓我們看到應該怎樣讓原住民語
 
 （編按：安地斯山脈由南向北將玻利維亞分成兩個部分， 地勢較低的東側 正是 Ignacio 的故鄉）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F09%2F374653313_705644704938877_3254453768275541442_n.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2023/09/374653313_705644704938877_3254453768275541442_n.jpg?w=800&ssl=1&quality=75"></div>
 
 正在進行「都原之聲」廣播節目的 Ignacio Tomichá Chuvé（照片提供：都原之聲／經授權使用）
 
@@ -2016,7 +2016,7 @@ Ignacio 相信，無論是現在的人們或將來的世代，都應該要好好
 
 *2023-08-28 06:00｜更新：2024-01-29 14:28｜Nurbek Bekmurzaev*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F07%2F1690445180324.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2023/07/1690445180324-scaled.jpg?w=800&ssl=1&quality=75"></div>
 
 櫛龍 化石／位於烏蘭巴托的 Hunnu 購物中心（照片由作者提供／經授權使用）
 
@@ -2172,7 +2172,7 @@ Ingelse 進一步指出：「仇外和歧視言論的存在，都是可以預見
 
 雖然多數維吾爾人都身處中國，但也有為數不少的維吾爾人以中亞地區的哈薩克為家；在那裡，他們得以享有較多的言論自由。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F05%2Fphoto_2023-04-30-15.17.22.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2023/05/photo_2023-04-30-15.17.22.jpeg?w=800&ssl=1&quality=75"></div>
 
 Ramil Niyazov-Adyldzhyan 於伊斯坦堡（經授權使用）
 
@@ -2472,7 +2472,7 @@ Subhadra 還教導他，在進行餐前禱告的時候，要為神明獻上米�
 
 為了撫慰卡赫拉曼馬拉什的大小災民，Ömer Faruk Amca 透過清真寺的擴音器為大家唱了首土耳其童謠。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F03%2Fjames-tiono-KNQMq7_rG-c-unsplash.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2023/03/james-tiono-KNQMq7_rG-c-unsplash.jpg?w=800&ssl=1&quality=75"></div>
 
 （照片來源： James Tiono ／ 依 Unsplash 授權 使用 ）
 
@@ -2578,7 +2578,7 @@ This guided tours remind us that we must be patient and should not become indiff
 
 台灣的賽德克族也曾有過一段為了自身權益、挺身對抗日本殖民政權的歷史。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2019%2F07%2FSeediq-House.png&q=65" alt="A traditional Seediq House. Image by Kaisanan Ahuan. Used with permission."></div><p align="center"><em>A traditional Seediq House. Image by Kaisanan Ahuan. Used with permission.</em></p>
+<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2019/07/Seediq-House.png?w=800&ssl=1&quality=70" alt="A traditional Seediq House. Image by Kaisanan Ahuan. Used with permission."></div><p align="center"><em>A traditional Seediq House. Image by Kaisanan Ahuan. Used with permission.</em></p>
 
 賽德克族的傳統建築（照片：Kaisanan Ahuan／經許可使用）
 
@@ -2600,7 +2600,7 @@ Betcha didn't know Taiwan has many indigenous tribes. Here is one, the Seediq �
 
 在 1895 年、日本殖民台灣之前，賽德克族原本是在霧社的深山裡頭，與世隔絕地過著自己的日子；他們也以獨特的 紋面 文化而聞名。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2019%2F07%2FToda-Village.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2019/07/Toda-Village.png?w=800&ssl=1&quality=75"></div>
 
 霧社山上的村落（照片：Kaisanan Ahuan／經許可使用）
 
@@ -2612,13 +2612,13 @@ Betcha didn't know Taiwan has many indigenous tribes. Here is one, the Seediq �
 
 而霧社事件也以電影的形式被記錄了下來 ── 由 魏德聖 所導演的《 賽德克．巴萊 》（意即「真正的賽德克」或「真正的人」）便是以霧社事件為藍本改編而來的；其獨特之處在於，裡面的演員是真正以賽德克語來演出。這部電影在賽德克族人之間廣受歡迎，並且在 2012 年的威尼斯影展獲得 金獅獎 （最佳影片）的提名。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2019%2F07%2FWall-Painting.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2019/07/Wall-Painting.png?w=800&ssl=1&quality=75"></div>
 
 南投霧社事件紀念公園裡的壁畫（照片：Kaisanan Ahuan／經許可使用）
 
 自 1940 年代後期、 國民黨 來到台灣之後，為了方便管理，賽德克族被錯誤地歸類為 泰雅族 的一支，達七十年之久；一直要到 2008 年的四月，賽德克族才 終獲正名 ，成為台灣的第十四個原住民族。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2019%2F07%2FScreen-Shot-2019-07-25-at-10.44.59-am.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2019/07/Screen-Shot-2019-07-25-at-10.44.59-am.png?w=800&ssl=1&quality=75"></div>
 
 描繪賽德克族的壁畫（照片：Kaisanan Ahuan／經許可使用）
 

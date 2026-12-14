@@ -76,35 +76,33 @@
 
 
 ---
+### 具有历史深度和全面战略性质的牢固友好关系
+
+*2026-12-13*
+
+<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/a0f5d602cd1092bfee82cf2c504902e0.webp?w=800&ssl=1&quality=75"></div>
+
+具有历史深度和全面战略性质的牢固友好关系
+
+2026年十二月13日 周日 13:58
+
+阿尔及尔——阿尔及利亚与中华人民共和国之间根深蒂固的牢固友好关系，以深厚的历史底蕴和全面战略性质为显著特征，两国的枢纽性联盟已成为稳定与共同发展的支柱，以及“南南合作”与团结的典范。
+
+> 原文出處：[具有历史深度和全面战略性质的牢固友好关系](https://www.aps.dz/cn/algerie/actualite-nationale/mxlu6dtn-%E5%85%B7%E6%9C%89%E5%8E%86%E5%8F%B2%E6%B7%B1%E5%BA%A6%E5%92%8C%E5%85%A8%E9%9D%A2%E6%88%98%E7%95%A5%E6%80%A7%E8%B4%A8%E7%9A%84%E7%89%A2%E5%9B%BA%E5%8F%8B%E5%A5%BD%E5%85%B3%E7%B3%BB)｜授權：版權屬阿爾及利亞新聞社（APS）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 阿尔及利亚的战略作用受到强调（分析）
 
 *2026-12-13*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fb4d9a5d34d5c8cef6e9bb1a5216703f5.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/b4d9a5d34d5c8cef6e9bb1a5216703f5.webp?w=800&ssl=1&quality=75"></div>
 
 2026年十二月13日 周日 14:44
 
 斯德哥尔摩（瑞典）——阿尔及利亚通过加强外交关系以及与萨赫勒地区各国的安全合作，在该地区发挥着战略性作用，并成为影响地区格局演变的重要因素。瑞典研究机构“非洲安全分析组织”发表的一份分析报告指出了这一点。
 
 > 原文出處：[阿尔及利亚的战略作用受到强调（分析）](https://www.aps.dz/cn/monde/afrique/mxlwapl3-%E9%98%BF%E5%B0%94%E5%8F%8A%E5%88%A9%E4%BA%9A%E7%9A%84%E6%88%98%E7%95%A5%E4%BD%9C%E7%94%A8%E5%8F%97%E5%88%B0%E5%BC%BA%E8%B0%83-%E5%88%86%E6%9E%90)｜授權：版權屬阿爾及利亞新聞社（APS）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 阿尔及利亚为巩固非洲大陆的安全、稳定与发展所采取的方针受到赞扬
-
-*2026-12-13*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F27e40c40432d97acaf2fdb2404fbf954.webp&q=75"></div>
-
-关于“阿尔及利亚与非洲关系的文明与精神维度”的会议
-
-阿尔及利亚为巩固非洲大陆的安全、稳定与发展所采取的方针受到赞扬
-
-2026年十二月13日 周日 16:24
-
-阿尔及尔——参加“阿尔及利亚与非洲关系的文明与精神维度”国际会议的多位伊斯兰学者、宗教长老以及阿拉伯和非洲国家代表，对阿尔及利亚在共和国总统阿卜杜勒马吉德·特本的领导下，致力于巩固非洲的安全、和平与稳定，并推动非洲各国发展进程的方针表示赞赏。
-
-> 原文出處：[阿尔及利亚为巩固非洲大陆的安全、稳定与发展所采取的方针受到赞扬](https://www.aps.dz/cn/algerie/actualite-nationale/mxlz8zac-%E9%98%BF%E5%B0%94%E5%8F%8A%E5%88%A9%E4%BA%9A%E4%B8%BA%E5%B7%A9%E5%9B%BA%E9%9D%9E%E6%B4%B2%E5%A4%A7%E9%99%86%E7%9A%84%E5%AE%89%E5%85%A8-%E7%A8%B3%E5%AE%9A%E4%B8%8E%E5%8F%91%E5%B1%95%E6%89%80%E9%87%87%E5%8F%96%E7%9A%84%E6%96%B9%E9%92%88%E5%8F%97%E5%88%B0%E8%B5%9E%E6%89%AC)｜授權：版權屬阿爾及利亞新聞社（APS）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---

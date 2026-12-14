@@ -1196,7 +1196,7 @@ AWS与经发局签谅解备忘录 拟在本地增100兆瓦数据中心容量
 
 文告指出，集团在天然气采购、发电及综合能源解决方案方面的能力，将与B.Grimm Power成熟的营运平台及客户关系形成互补。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6165c8575b643ad7a19e47e340d8365747022ed31c2447308c6768e8bc46f1f1&q=75" alt="胜科工业与马国国油公司合作 未来可相互买卖液化天然气"></div><p align="center"><em>胜科工业与马国国油公司合作 未来可相互买卖液化天然气</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6165c8575b643ad7a19e47e340d8365747022ed31c2447308c6768e8bc46f1f1?w=1200&ssl=1&quality=75" alt="胜科工业与马国国油公司合作 未来可相互买卖液化天然气"></div><p align="center"><em>胜科工业与马国国油公司合作 未来可相互买卖液化天然气</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6008fcb898607b1b85d6d33f6ec6e142bc364689181a97173a66fb32cd20d59f&q=75" alt="胜科合资企业于越南的4.8亿美元超大规模数据中心园区动土"></div><p align="center"><em>胜科合资企业于越南的4.8亿美元超大规模数据中心园区动土</em></p>
 
@@ -2452,7 +2452,7 @@ Thank you for the meeting PM @LawrenceWongST . Singapore is a trusted partner fo
 
 身兼国防部高级政务部长的扎吉哈，是继费绍尔之后，第二名主管回教事务的非正部长级政务官。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff50447aaac5583a7e89bb98b4f7be8e30bbc0fa007e90a2773541fc523c928b9&q=75" alt="扎吉哈：主管回教事务不只落实政策 更要赢得社群信任"></div><p align="center"><em>扎吉哈：主管回教事务不只落实政策 更要赢得社群信任</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f50447aaac5583a7e89bb98b4f7be8e30bbc0fa007e90a2773541fc523c928b9?w=1200&ssl=1&quality=75" alt="扎吉哈：主管回教事务不只落实政策 更要赢得社群信任"></div><p align="center"><em>扎吉哈：主管回教事务不只落实政策 更要赢得社群信任</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F97092e19d30f8c29743f07779a205334e4fd41ad640cdc6b54ee1250928bb557&q=75" alt="扎吉哈：要打破“掉队一群”刻板印象 提供机会让马来青年发挥潜能"></div><p align="center"><em>扎吉哈：要打破“掉队一群”刻板印象 提供机会让马来青年发挥潜能</em></p>
 

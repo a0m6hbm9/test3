@@ -46,6 +46,38 @@
 
 
 ---
+### 政府总理黎明兴出席2027年医疗卫生工作部署会议
+
+*2026-12-14 13:00｜玉蓉*
+
+12月14日上午，卫生部召开2027年医疗卫生工作部署会议。政府总理黎明兴出席会议并发表执导讲话。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_14%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506-7598-7787.png&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
+
+党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
+
+標籤：政府总理、黎明兴、2027年医疗卫生工作部署会议、卫生部长、陶红兰、党“十四大”决议、基层医疗网络、定期健康检查计划、数字化转型、西贡解放日报
+
+> 原文出處：[政府总理黎明兴出席2027年医疗卫生工作部署会议](https://cn.sggp.org.vn/%E6%94%BF%E5%BA%9C%E6%80%BB%E7%90%86%E9%BB%8E%E6%98%8E%E5%85%B4%E5%87%BA%E5%B8%AD2027%E5%B9%B4%E5%8C%BB%E7%96%97%E5%8D%AB%E7%94%9F%E5%B7%A5%E4%BD%9C%E9%83%A8%E7%BD%B2%E4%BC%9A%E8%AE%AE-post147675.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 胡志明市市委书记陈留光会见老挝总领事
+
+*2026-12-14 14:33｜瑞武*
+
+12月14日上午，党中央政治局委员、胡志明市市委书记陈留光会见老挝驻胡志明市总领事丰西·本米赛（Phonesy Bounmixay），欢送其任满归国。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_14%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506-7598-7787.png&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
+
+党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
+
+標籤：胡志明市、陈留光、老挝总领事、丰西本米赛、老挝、越老关系、双边合作、地方合作、旅游合作、旅游产品
+
+> 原文出處：[胡志明市市委书记陈留光会见老挝总领事](https://cn.sggp.org.vn/%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E5%B8%82%E5%A7%94%E4%B9%A6%E8%AE%B0%E9%99%88%E7%95%99%E5%85%89%E4%BC%9A%E8%A7%81%E8%80%81%E6%8C%9D%E6%80%BB%E9%A2%86%E4%BA%8B-post147683.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
 
 *2026-12-14 10:36｜更新：2026-12-14 10:51*
@@ -75,38 +107,6 @@
 標籤：苏林、总书记、国家主席、2026年G20峰会、越美双边合作文本、迈阿密市、越南科技部、Meta、Trump Tower Hanoi、Sun PhuQuoc Airways
 
 > 原文出處：[苏林总书记、国家主席见证越美双方交换多份双边合作文本](https://cn.sggp.org.vn/%E8%8B%8F%E6%9E%97%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E8%A7%81%E8%AF%81%E8%B6%8A%E7%BE%8E%E5%8F%8C%E6%96%B9%E4%BA%A4%E6%8D%A2%E5%A4%9A%E4%BB%BD%E5%8F%8C%E8%BE%B9%E5%90%88%E4%BD%9C%E6%96%87%E6%9C%AC-post147665.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 越美促进航空、物流、旅游领域合作
-
-*2026-12-14 09:07*
-
-据越通社报道，当地时间12月13日上午，越南党中央总书记、国家主席苏林在美国迈阿密市会见了美国FedEx、Golding Brothers Partners、Atlas Air Worldwide、FTAI Aviation等集团领导。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_14%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506-7598-7787.png&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
-
-党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
-
-標籤：苏林、美国迈阿密、FedEx联邦快递、Golding Brothers Partners、Atlas Air Worldwide、FTAI Aviation、越美合作、航空货运、国际物流、隆城机场
-
-> 原文出處：[越美促进航空、物流、旅游领域合作](https://cn.sggp.org.vn/%E8%B6%8A%E7%BE%8E%E4%BF%83%E8%BF%9B%E8%88%AA%E7%A9%BA%E7%89%A9%E6%B5%81%E6%97%85%E6%B8%B8%E9%A2%86%E5%9F%9F%E5%90%88%E4%BD%9C-post147666.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 越南党中央总书记、国家主席苏林：推动增长与合作，为共同繁荣开辟道路
-
-*2026-12-14 07:57*
-
-据越通社报道，在出席G20峰会并在美国开展系列双边活动期间，当地时间12月13日中午，越南党中央总书记、国家主席苏林在全球技术论坛上发表讲话。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_14%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506-7598-7787.png&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
-
-党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
-
-標籤：苏林、党中央总书记、国家主席、全球技术论坛、科学技术、创新创意、数字化转型、人工智能、半导体产业、数字基础设施
-
-> 原文出處：[越南党中央总书记、国家主席苏林：推动增长与合作，为共同繁荣开辟道路](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E5%85%9A%E4%B8%AD%E5%A4%AE%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E8%8B%8F%E6%9E%97%E6%8E%A8%E5%8A%A8%E5%A2%9E%E9%95%BF%E4%B8%8E%E5%90%88%E4%BD%9C%E4%B8%BA%E5%85%B1%E5%90%8C%E7%B9%81%E8%8D%A3%E5%BC%80%E8%BE%9F%E9%81%93%E8%B7%AF-post147663.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -254,13 +254,29 @@
 
 
 ---
+### 12月14日汇率：美元汇率一律上涨
+
+*2026-12-14 10:07｜更新：2026-12-14 14:21｜黎芳／越通社*
+
+12月14日，越南盾兑美元汇率在各家银行一律上涨。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fusd-15032025-01-7512-4956.jpg&q=75" alt="示意图。图：越通社"></div><p align="center"><em>示意图。图：越通社</em></p>
+
+12月11日美元汇率：Vietcombank银行、BIDV银行同步上调牌价
+
+標籤：汇率、越南盾、美元、中心汇率、越南国家银行、Vietcombank、BIDV、人民币、西贡解放日报
+
+> 原文出處：[12月14日汇率：美元汇率一律上涨](https://cn.sggp.org.vn/12%E6%9C%8814%E6%97%A5%E6%B1%87%E7%8E%87%E7%BE%8E%E5%85%83%E6%B1%87%E7%8E%87%E4%B8%80%E5%BE%8B%E4%B8%8A%E6%B6%A8-post147672.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 南部地区持续高温，局部气温超过35摄氏度
 
 *2026-12-14 09:33｜更新：2026-12-14 11:14｜福文*
 
 12月14日上午，南部气象水文台预报，未来3天，南部地区和胡志明市天气普遍晴朗，云量较少，局部地区出现高温。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fvna-potal-chien-dich-500-ngay-dem-da-quy-tap-29-bo-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-3856-572.jpg&q=75" alt="K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社"></div><p align="center"><em>K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_11/vna-potal-chien-dich-500-ngay-dem-da-quy-tap-29-bo-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-3856-572.jpg?w=1200&ssl=1&quality=75" alt="K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社"></div><p align="center"><em>K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社</em></p>
 
 500个昼夜行动：黎氏莲公园第二阶段已归集501具烈士遗骸
 
@@ -308,29 +324,13 @@
 
 12月13日上午，胡志明市慈裕医院经过改造升级后，正式启用400张医疗保险（医保）服务病床，有助于提高诊疗质量，为民众在宽敞、现代化的环境中享受医疗服务创造条件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_09%2F7-panel-discussion-ai-and-digital-transformation-of-healthcare-7611-4761.jpeg&q=75" alt="活动现场。图自VFT"></div><p align="center"><em>活动现场。图自VFT</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cqjwqcadl/2026_12_09/7-panel-discussion-ai-and-digital-transformation-of-healthcare-7611-4761.jpeg?w=1200&ssl=1&quality=75" alt="活动现场。图自VFT"></div><p align="center"><em>活动现场。图自VFT</em></p>
 
 越南在医疗领域的人工智能拥有快速发展机遇，但必须从越南本土数据起步
 
 標籤：慈裕医院、医保服务病床、医疗保险、医院改造升级、诊疗质量、现代化医疗设施、医疗服务公平性、卫生部长陶红兰、医院管理效能、患者护理质量
 
 > 原文出處：[慈裕医院启用400张医保服务病床](https://cn.sggp.org.vn/%E6%85%88%E8%A3%95%E5%8C%BB%E9%99%A2%E5%90%AF%E7%94%A8400%E5%BC%A0%E5%8C%BB%E4%BF%9D%E6%9C%8D%E5%8A%A1%E7%97%85%E5%BA%8A-post147636.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 2026年第十届全国体育运动会闭幕：胡志明市体育代表团荣获团体总成绩第一
-
-*2026-12-13 13:49｜更新：2026-12-13 16:16｜阮英—黄潮*
-
-12月12日，2026年第十届全国体育运动会闭幕仪式在胡志明市富寿马戏团和多功能表演剧场（富寿坊）隆重举行。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_11%2Fpotal-hon-400-van-dong-vien-tham-du-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-9212599-2439-3430.jpg&q=75" alt="老街省文体旅游厅关于2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛的新闻发布会。图自越通社"></div><p align="center"><em>老街省文体旅游厅关于2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛的新闻发布会。图自越通社</em></p>
-
-数百名运动员报名参加2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛
-
-標籤：第十届全国体育运动会、胡志明市体育代表团、团体总成绩第一、197枚金牌、河内体育代表团、军队体育代表团、36个体育代表团、文化体育旅游部奖励旗帜、岘港市承办2030年运动会、会旗交接仪式
-
-> 原文出處：[2026年第十届全国体育运动会闭幕：胡志明市体育代表团荣获团体总成绩第一](https://cn.sggp.org.vn/2026%E5%B9%B4%E7%AC%AC%E5%8D%81%E5%B1%8A%E5%85%A8%E5%9B%BD%E4%BD%93%E8%82%B2%E8%BF%90%E5%8A%A8%E4%BC%9A%E9%97%AD%E5%B9%95%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E4%BD%93%E8%82%B2%E4%BB%A3%E8%A1%A8%E5%9B%A2%E8%8D%A3%E8%8E%B7%E5%9B%A2%E4%BD%93%E6%80%BB%E6%88%90%E7%BB%A9%E7%AC%AC%E4%B8%80-post147640.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -350,35 +350,35 @@
 
 
 ---
+### 2026年第十届全国体育运动会闭幕：胡志明市体育代表团荣获团体总成绩第一
+
+*2026-12-13 13:49｜更新：2026-12-13 16:16｜阮英—黄潮*
+
+12月12日，2026年第十届全国体育运动会闭幕仪式在胡志明市富寿马戏团和多功能表演剧场（富寿坊）隆重举行。
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/aoboplu/2026_12_11/potal-hon-400-van-dong-vien-tham-du-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-9212599-2439-3430.jpg?w=1200&ssl=1&quality=75" alt="老街省文体旅游厅关于2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛的新闻发布会。图自越通社"></div><p align="center"><em>老街省文体旅游厅关于2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛的新闻发布会。图自越通社</em></p>
+
+数百名运动员报名参加2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛
+
+標籤：第十届全国体育运动会、胡志明市体育代表团、团体总成绩第一、197枚金牌、河内体育代表团、军队体育代表团、36个体育代表团、文化体育旅游部奖励旗帜、岘港市承办2030年运动会、会旗交接仪式
+
+> 原文出處：[2026年第十届全国体育运动会闭幕：胡志明市体育代表团荣获团体总成绩第一](https://cn.sggp.org.vn/2026%E5%B9%B4%E7%AC%AC%E5%8D%81%E5%B1%8A%E5%85%A8%E5%9B%BD%E4%BD%93%E8%82%B2%E8%BF%90%E5%8A%A8%E4%BC%9A%E9%97%AD%E5%B9%95%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E4%BD%93%E8%82%B2%E4%BB%A3%E8%A1%A8%E5%9B%A2%E8%8D%A3%E8%8E%B7%E5%9B%A2%E4%BD%93%E6%80%BB%E6%88%90%E7%BB%A9%E7%AC%AC%E4%B8%80-post147640.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 越南河粉荟萃 南北风味开启香飘世界新征程
 
 *2026-12-13 08:40｜更新：2026-12-13 12:24*
 
 从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情。2026年越南河粉日不仅将为胡志明市带来一场美食盛宴，也将成为向世界推介越南特色美食、提升越南河粉国际影响力的重要契机。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_03%2Fvf-5924-4316.jpg&q=75" alt="Vincom当代艺术中心与VinFuture基金会代表向参加《绽放 VI》展览的9位艺术家献花致谢。图自VinFuture基金会"></div><p align="center"><em>Vincom当代艺术中心与VinFuture基金会代表向参加《绽放 VI》展览的9位艺术家献花致谢。图自VinFuture基金会</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_03/vf-5924-4316.jpg?w=1200&ssl=1&quality=75" alt="Vincom当代艺术中心与VinFuture基金会代表向参加《绽放 VI》展览的9位艺术家献花致谢。图自VinFuture基金会"></div><p align="center"><em>Vincom当代艺术中心与VinFuture基金会代表向参加《绽放 VI》展览的9位艺术家献花致谢。图自VinFuture基金会</em></p>
 
 《绽放 VI——从实验到现实》展览再现科学知识向现实生活应用转化的历程
 
 標籤：2026年越南河粉日、越南河粉文化、南北河粉风味、越南美食国际推广、全球河粉地图、美食旅游数字化、新定坊数字化美食旅游地图、百万碗河粉活动、传统餐饮数字化转型、全国越南河粉周
 
 > 原文出處：[越南河粉荟萃 南北风味开启香飘世界新征程](https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E6%B2%B3%E7%B2%89%E8%8D%9F%E8%90%83-%E5%8D%97%E5%8C%97%E9%A3%8E%E5%91%B3%E5%BC%80%E5%90%AF%E9%A6%99%E9%A3%98%E4%B8%96%E7%95%8C%E6%96%B0%E5%BE%81%E7%A8%8B-post147631.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 左关坊与各华人会馆值建军节探访第四海军区
-
-*2026-12-12 19:47｜更新：2026-12-12 21:52｜心雨*
-
-值越南人民军建军日（12月22日）到来之际，12月11日至13日，胡志明市左关坊领导率领代表团，与各华人会馆代表及退伍军人前往第四海军区司令部开展探访慰问活动，与海军亲切交流，致以节日问候和诚挚祝福。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_02%2Fscreenshot-2026-12-02-143948-9100-7047.png&q=75" alt="胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事"></div>
-
-胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事
-
-標籤：左关坊、左关坊领导、各华人会馆、军民情义、饮水思源、保卫国家主权、春节慰问礼物、越南人民建军节、第四海军区
-
-> 原文出處：[左关坊与各华人会馆值建军节探访第四海军区](https://cn.sggp.org.vn/%E5%B7%A6%E5%85%B3%E5%9D%8A%E4%B8%8E%E5%90%84%E5%8D%8E%E4%BA%BA%E4%BC%9A%E9%A6%86%E5%80%BC%E5%BB%BA%E5%86%9B%E8%8A%82%E6%8E%A2%E8%AE%BF%E7%AC%AC%E5%9B%9B%E6%B5%B7%E5%86%9B%E5%8C%BA-post147627.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -395,22 +395,6 @@
 標籤：菲律宾、马尼拉、直升机、蒙廷卢帕市、5人受伤、菲律宾首都、贝尔505型直升机、西贡解放日报
 
 > 原文出處：[菲律宾马尼拉一直升机坠毁 5人受伤](https://cn.sggp.org.vn/%E8%8F%B2%E5%BE%8B%E5%AE%BE%E9%A9%AC%E5%B0%BC%E6%8B%89%E4%B8%80%E7%9B%B4%E5%8D%87%E6%9C%BA%E5%9D%A0%E6%AF%81-5%E4%BA%BA%E5%8F%97%E4%BC%A4-post147670.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 12月14日汇率：美元汇率一律上涨
-
-*2026-12-14 10:07｜黎芳／越通社*
-
-12月14日，越南盾兑美元汇率在各家银行一律上涨。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fusd-15032025-01-7512-4956.jpg&q=75" alt="示意图。图：越通社"></div><p align="center"><em>示意图。图：越通社</em></p>
-
-12月11日美元汇率：Vietcombank银行、BIDV银行同步上调牌价
-
-標籤：汇率、越南盾、美元、中心汇率、越南国家银行、Vietcombank、BIDV、人民币、西贡解放日报
-
-> 原文出處：[12月14日汇率：美元汇率一律上涨](https://cn.sggp.org.vn/12%E6%9C%8814%E6%97%A5%E6%B1%87%E7%8E%87%E7%BE%8E%E5%85%83%E6%B1%87%E7%8E%87%E4%B8%80%E5%BE%8B%E4%B8%8A%E6%B6%A8-post147672.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -480,7 +464,7 @@
 
 距离圣诞节仅剩十余天，胡志明市多条街道、教堂及教区已张灯结彩、璀璨夺目。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fvna-potal-chien-dich-500-ngay-dem-da-quy-tap-29-bo-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-3856-572.jpg&q=75" alt="K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社"></div><p align="center"><em>K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_11/vna-potal-chien-dich-500-ngay-dem-da-quy-tap-29-bo-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-3856-572.jpg?w=1200&ssl=1&quality=75" alt="K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社"></div><p align="center"><em>K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社</em></p>
 
 500个昼夜行动：黎氏莲公园第二阶段已归集501具烈士遗骸
 
@@ -496,7 +480,7 @@
 
 12月13日，胡志明市司法厅与市律师团配合举办2026年律师执业相关法律专题培训会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fvna-potal-chien-dich-500-ngay-dem-da-quy-tap-29-bo-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-3856-572.jpg&q=75" alt="K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社"></div><p align="center"><em>K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_11/vna-potal-chien-dich-500-ngay-dem-da-quy-tap-29-bo-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-3856-572.jpg?w=1200&ssl=1&quality=75" alt="K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社"></div><p align="center"><em>K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社</em></p>
 
 500个昼夜行动：黎氏莲公园第二阶段已归集501具烈士遗骸
 
@@ -618,6 +602,22 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 
 ---
+### 左关坊与各华人会馆值建军节探访第四海军区
+
+*2026-12-12 19:47｜更新：2026-12-12 21:52｜心雨*
+
+值越南人民军建军日（12月22日）到来之际，12月11日至13日，胡志明市左关坊领导率领代表团，与各华人会馆代表及退伍军人前往第四海军区司令部开展探访慰问活动，与海军亲切交流，致以节日问候和诚挚祝福。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_02%2Fscreenshot-2026-12-02-143948-9100-7047.png&q=75" alt="胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事"></div>
+
+胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事
+
+標籤：左关坊、左关坊领导、各华人会馆、军民情义、饮水思源、保卫国家主权、春节慰问礼物、越南人民建军节、第四海军区
+
+> 原文出處：[左关坊与各华人会馆值建军节探访第四海军区](https://cn.sggp.org.vn/%E5%B7%A6%E5%85%B3%E5%9D%8A%E4%B8%8E%E5%90%84%E5%8D%8E%E4%BA%BA%E4%BC%9A%E9%A6%86%E5%80%BC%E5%BB%BA%E5%86%9B%E8%8A%82%E6%8E%A2%E8%AE%BF%E7%AC%AC%E5%9B%9B%E6%B5%B7%E5%86%9B%E5%8C%BA-post147627.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 胡志明市8名优秀少数民族学生、青年获表扬
 
 *2026-12-12 14:45｜更新：2026-12-12 15:46｜心雨*
@@ -704,7 +704,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 胡志明市正进入加快都市整饬的阶段，决心到2030年完成迁移逾4万间在河涌与沿涌住房的目标。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fvna-potal-chien-dich-500-ngay-dem-da-quy-tap-29-bo-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-3856-572.jpg&q=75" alt="K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社"></div><p align="center"><em>K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_11/vna-potal-chien-dich-500-ngay-dem-da-quy-tap-29-bo-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-3856-572.jpg?w=1200&ssl=1&quality=75" alt="K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社"></div><p align="center"><em>K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社</em></p>
 
 500个昼夜行动：黎氏莲公园第二阶段已归集501具烈士遗骸
 
@@ -720,7 +720,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 7月1日上午，正在委内瑞拉执行国际救援任务的越南公安部工作组通报称，救援力量已抵达位于拉瓜伊拉州一栋倒塌的9层居民楼现场。目前，仍有15名居民被困在废墟之中。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_11%2Fvna-potal-chien-dich-500-ngay-dem-da-quy-tap-29-bo-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-3856-572.jpg&q=75" alt="K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社"></div><p align="center"><em>K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_11/vna-potal-chien-dich-500-ngay-dem-da-quy-tap-29-bo-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-3856-572.jpg?w=1200&ssl=1&quality=75" alt="K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社"></div><p align="center"><em>K74队官兵继续在黎氏莲公园B区开展烈士遗骸搜寻归集工作。图自越通社</em></p>
 
 500个昼夜行动：黎氏莲公园第二阶段已归集501具烈士遗骸
 
@@ -778,16 +778,16 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 
 ---
-### 政府总理黎明兴出席2027年医疗卫生工作部署会议
+### 手机充电时发生爆炸 12岁男童痛失右眼球
 
-*2026-12-14 13:00｜玉蓉*
+*2026-12-13 18:42｜玉蓉*
 
-12月14日上午，卫生部召开2027年医疗卫生工作部署会议。政府总理黎明兴出席会议并发表执导讲话。
+手机在充电过程中突然爆炸，导致一名男童双眼及双手严重受伤。患儿被迫接受右眼球摘除手术，一节手指断离，其余手指亦遭受重创。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_14%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506-7598-7787.png&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cqjwqcadl/2026_12_09/7-panel-discussion-ai-and-digital-transformation-of-healthcare-7611-4761.jpeg?w=1200&ssl=1&quality=75" alt="活动现场。图自VFT"></div><p align="center"><em>活动现场。图自VFT</em></p>
 
-党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
+越南在医疗领域的人工智能拥有快速发展机遇，但必须从越南本土数据起步
 
-標籤：政府总理、黎明兴、2027年医疗卫生工作部署会议、卫生部长、陶红兰、党“十四大”决议、基层医疗网络、定期健康检查计划、数字化转型、西贡解放日报
+標籤：老街省全科医院、中央眼科医院、眼球、眼角膜、充电、易燃物品、发生爆炸、摘除手术
 
-> 原文出處：[政府总理黎明兴出席2027年医疗卫生工作部署会议](https://cn.sggp.org.vn/%E6%94%BF%E5%BA%9C%E6%80%BB%E7%90%86%E9%BB%8E%E6%98%8E%E5%85%B4%E5%87%BA%E5%B8%AD2027%E5%B9%B4%E5%8C%BB%E7%96%97%E5%8D%AB%E7%94%9F%E5%B7%A5%E4%BD%9C%E9%83%A8%E7%BD%B2%E4%BC%9A%E8%AE%AE-post147675.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準
+> 原文出處：[手机充电时发生爆炸 12岁男童痛失右眼球](https://cn.sggp.org.vn/%E6%89%8B%E6%9C%BA%E5%85%85%E7%94%B5%E6%97%B6%E5%8F%91%E7%94%9F%E7%88%86%E7%82%B8-12%E5%B2%81%E7%94%B7%E7%AB%A5%E7%97%9B%E5%A4%B1%E5%8F%B3%E7%9C%BC%E7%90%83-post147656.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有｜自動轉載整理，如有出入以原文為準

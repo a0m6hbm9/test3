@@ -1254,7 +1254,7 @@ BGLNG主要从事天然气采购、供应及批发业务，负责采购液化天
 
 Forex.com分析师法瓦德·拉扎克扎达（Fawad Razaqzada）说，融资困难及迟迟无法落实资金支持，引发市场更广泛的疑问：投入AI基础设施的巨额资金，究竟能否顺利获得融资。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcd7c7768aca6082bb3bfddbc1a3a768d7997ff6dd8fbb142c036af6743895374&q=75" alt="华尔街跌势波及亚太 海指猛挫2.69%跌破4800点"></div><p align="center"><em>华尔街跌势波及亚太 海指猛挫2.69%跌破4800点</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/cd7c7768aca6082bb3bfddbc1a3a768d7997ff6dd8fbb142c036af6743895374?w=800&ssl=1&quality=75" alt="华尔街跌势波及亚太 海指猛挫2.69%跌破4800点"></div><p align="center"><em>华尔街跌势波及亚太 海指猛挫2.69%跌破4800点</em></p>
 
 CFRA Research分析师阿伦·桑达拉姆（Arun Sundaram）指出，尽管股市出现反弹，市场对AI投资热潮的发展现状仍感到“相当不安”，其中包括英伟达卷入丑闻，以及数据中心项目融资出现不确定性。
 

@@ -346,6 +346,12 @@ Share to ៖​
 
 * * *
 
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/14/N0QC1DwimTcI9vEI8EBsspYjGfRWeC9vLpCyULZB.jpg?w=800&ssl=1&quality=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/14/PGcnMKyWhSlXMzesbtOWLvUOegJFfRLh0fxERL1q.jpg?w=800&ssl=1&quality=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/14/ENudTXzbr72CEzkdRmy03cudAwbTegdp4czQ1JMT.jpg?w=800&ssl=1&quality=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
+
 > 原文出處：[柬埔寨发展理事会11月份批准价值约10亿美元的新投资项目](https://cn.akp.gov.kh/post/detail/370)｜授權：版權屬柬埔寨新聞社（AKP）所有｜自動轉載整理，如有出入以原文為準
 
 
@@ -441,6 +447,12 @@ Share to ៖​
 最新消息
 
 * * *
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F14%2FN0QC1DwimTcI9vEI8EBsspYjGfRWeC9vLpCyULZB.jpg&q=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F14%2FPGcnMKyWhSlXMzesbtOWLvUOegJFfRLh0fxERL1q.jpg&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F14%2FENudTXzbr72CEzkdRmy03cudAwbTegdp4czQ1JMT.jpg&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
 “威士特丹号”邮轮载近2,000名国际游客抵达西哈努克港
 
@@ -544,6 +556,12 @@ Share to ៖​
 
 * * *
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F14%2FN0QC1DwimTcI9vEI8EBsspYjGfRWeC9vLpCyULZB.jpg&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F14%2FPGcnMKyWhSlXMzesbtOWLvUOegJFfRLh0fxERL1q.jpg&q=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F14%2FENudTXzbr72CEzkdRmy03cudAwbTegdp4czQ1JMT.jpg&q=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
+
 “威士特丹号”邮轮载近2,000名国际游客抵达西哈努克港
 
 <div align="center"><img src="https://akp.gov.kh/fronts/img/core-img/akp-english.png" alt="Image 25"></div><p align="center"><em>Image 25</em></p>
@@ -585,6 +603,12 @@ Share to ៖​
 最新消息
 
 * * *
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F14%2FN0QC1DwimTcI9vEI8EBsspYjGfRWeC9vLpCyULZB.jpg&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F14%2FPGcnMKyWhSlXMzesbtOWLvUOegJFfRLh0fxERL1q.jpg&q=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F14%2FENudTXzbr72CEzkdRmy03cudAwbTegdp4czQ1JMT.jpg&q=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
 
 “威士特丹号”邮轮载近2,000名国际游客抵达西哈努克港
 
@@ -629,6 +653,12 @@ Share to ៖​
 最新消息
 
 * * *
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F14%2FN0QC1DwimTcI9vEI8EBsspYjGfRWeC9vLpCyULZB.jpg&q=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F14%2FPGcnMKyWhSlXMzesbtOWLvUOegJFfRLh0fxERL1q.jpg&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F14%2FENudTXzbr72CEzkdRmy03cudAwbTegdp4czQ1JMT.jpg&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
 “威士特丹号”邮轮载近2,000名国际游客抵达西哈努克港
 

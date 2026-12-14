@@ -1,3 +1,23 @@
+### SBS 晚間新聞 (2026 年 12 月 14 日)
+
+*2026-12-14 18:33*
+
+請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[SBS 晚間新聞 (2026 年 12 月 14 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/20261214-sbscantonese-nightly-news/oyc08gqvx)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 【禮品卡騙案】警方警告疑針對華人社區 雪梨八旬長者損失二千元
+
+*2026-12-14 18:22*
+
+雪梨一名八十多歲長者，近日接到電話，對方聲音與她認識、曾協助申請家居養老服務的工作人員一模一樣，要求她代買禮品卡 (Gift Card)，並提供卡背面嘅密碼 (PIN)，結果被騙去 2,000 元。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[【禮品卡騙案】警方警告疑針對華人社區 雪梨八旬長者損失二千元](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/gift-card-scams-targeting-multicultural-communities/a9vz1jeqw)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 【邦迪恐襲一周年】港人親歷者：聽到聲響仍「嚇一嚇」 感治安轉差
 
 *2026-12-14 17:19*
@@ -475,23 +495,3 @@ From food relief to trauma-informed support for children — Australia's communi
 Practise speaking the dialogue from episode #124 Talking about accessibility - 讓我們一同練習上星期在第 124 集學會的詞彙。 Find the full episode, learning notes and more free resources at SBS Learn English . #sbsaudiopodcast #sbslearnenglish - #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[Bonus Practice: #124 Asking about accessibility (Med) - 【SBS學英語】重溫 124 集：了解無障礙設施](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/bonus-practice-124-talking-about-accessibility/kb49nhxkm)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### SBS 晚間新聞 (2026 年 12 月 8 日)
-
-*2026-12-08 18:30*
-
-請收聽本台為大家準備的每日重點新聞簡報。 #sbscantonese #cantonese
-
-> 原文出處：[SBS 晚間新聞 (2026 年 12 月 8 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/20261208-sbscantonese-nightly-news/elak5j93o)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 全球軍費開支飆升創歷史新高 百大軍火商完整排名
-
-*2026-12-08 13:44*
-
-全球武裝衝突增加及國防開支上升，全球最大型軍火製造商的總收入創下歷史新高。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[全球軍費開支飆升創歷史新高 百大軍火商完整排名](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/global-military-spend-europeans-lead-increase/4av2gx73t)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾｜自動轉載整理，如有出入以原文為準

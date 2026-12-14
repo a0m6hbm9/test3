@@ -420,6 +420,42 @@ This item is part of
 
 
 ---
+### ??????????????????????????
+
+*2025-03-15 13:10｜美國之音*
+
+????????????????????·??(David Perdue)????????????????????????(AIT)????????(Anny Vu)????????????????1300??????????????????
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261009045457im_%2Fhttps%3A%2Fgdb.voanews.com%2Fba90d11b-6543-4af9-10c4-08dd5c8d307c_cx0_cy30_cw97_w250_r1_s.jpg&q=75" alt="???(Anny Vu)"></div><p align="center"><em>???(Anny Vu)</em></p>
+
+武安妮(Anny Vu)
+
+路透社獨家報道，在美國駐中國大使人選戴維·珀杜(David Perdue)任命案得到參議院批准前，國務院指派美國在台北協會(AIT)政治科科長武安妮(Anny Vu)出任臨時代辦，督導駐北京大使館的1300名工作人員和在中國的其他領事館人員。
+
+美國國務院一名發言人星期四(3月13日)晚間向路透社透露，武安妮將擔任美國駐中國大使館臨時代辦。她將領導中國使團，直到參議院批准的大使到任。
+
+據AIT官網上的個人簡歷，武安妮在出任AIT政治科科長之前，曾在位於華盛頓的美國國務院 “中國事務協調辦公室”（Office of China Coordination）擔任高階職務。
+
+在首任的唐納德·特朗普(Donald Trump)政府以及喬·拜登(Joe Biden)政府期間，武安妮在國家安全委員會擔任多個職務，包括擔任中國事務主任。
+
+2021年，武安妮因在聯合國對抗中國影響力而獲得美國外交協會(American Foreign Service Association)頒發的 “建設性異議” (constructive dissent)獎。根據美國外交協會網站，她在聯合國兩個機構負責人選舉期間，積極遊說支持其他候選人，以對抗中國提名的人選。
+
+AIT官網上已經移除了武安妮的個人簡歷頁面；至截稿前AIT未回覆置評。
+
+自今年1月美國前中國華大使尼古拉斯·伯恩斯(Nicholas Burns）隨拜登卸任後，由國務院資深外交官貝莎蘭（Sarah Beran）暫代業務。
+
+美國參議院議員可以決定加快大使提名，但由於政治原因，這個過程有時會被推遲。珀杜的確認聽證會日期尚未確定。
+
+特朗普於去年12宣布曾為聯邦參議員的珀杜出任美國駐中國大使。來自喬治亞州的珀杜自2015年至2021年擔任聯邦參議員，是唯一曾在參院軍事委員會、外交委員會皆任職過的共和黨人。在此之前，珀杜擔任企業高管40年，曾長居香港與新加坡。
+
+特朗普在他的社交媒體真相社交上發帖說：“作為財富500強的首席執行官，戴維擁有40年的國際商業生涯，並曾在美國參議院任職，他帶來寶貴的專業知識，以幫助我們建立與中國的關系。他將在實施我的戰略以維護該地區的和平以及與中國領導人建立富有成效的工作關系方面發揮重要作用。”
+
+標籤：中國、美國、美中關係、編輯推薦、美國駐華大使、戴維·珀杜、David Perdue、美國在台協會政治組長武安妮、武安妮、Anny Vu
+
+> 原文出處：[??????????????????????????](https://www.voacantonese.com/a/us-to-install-senior-diplomat-as-charge-to-oversee-china-embassy-20250315/8011627.html)｜授權：Public domain（仅限 VOA 原创内容）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### G7促俄國接受停火協議 否則面臨進一步制裁
 
 *2025-03-15 12:48*
@@ -1740,19 +1776,19 @@ Link has been copied to clipboard
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.voacantonese.com%2FContent%2Fresponsive%2FVOA%2Fzh-yue-CN%2Fimg%2Flogo-print_color.png%3Fcb%3D325&q=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-特朗普的鋼鋁關稅生效 全球反應強烈
-
-分享
-
-* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
-
 突發新聞
 
 * 美國之音
 
 2025年3月13日
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fdf8d5878-9389-4e17-af1c-35b6466297a6_cx0_cy10_cw0_w1023_r1_s.jpg&q=75" alt="Image 8: 2025年2月11日工人在加拿大安大略省多倫多的鋼鐵供應商”北約克鋼鐵公司“搬運鋼鐵產品。"></div><p align="center"><em>Image 8: 2025年2月11日工人在加拿大安大略省多倫多的鋼鐵供應商”北約克鋼鐵公司“搬運鋼鐵產品。</em></p>
+特朗普的鋼鋁關稅生效 全球反應強烈
+
+分享
+
+* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fdf8d5878-9389-4e17-af1c-35b6466297a6_cx0_cy10_cw0_w250_r1_s.jpg&q=75" alt="Image 8: 2025年2月11日工人在加拿大安大略省多倫多的鋼鐵供應商”北約克鋼鐵公司“搬運鋼鐵產品。"></div><p align="center"><em>Image 8: 2025年2月11日工人在加拿大安大略省多倫多的鋼鐵供應商”北約克鋼鐵公司“搬運鋼鐵產品。</em></p>
 
 2025年2月11日工人在加拿大安大略省多倫多的鋼鐵供應商”北約克鋼鐵公司“搬運鋼鐵產品。
 

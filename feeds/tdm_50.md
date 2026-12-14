@@ -210,6 +210,42 @@
 
 
 ---
+### 甘肅陜西湖北等局地料今明有大到暴雪
+
+*2026-12-14 15:37｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b467980788c49a9faf4435dccc215dc5.jpg?w=800&ssl=1&quality=75"></div>
+
+(澳門電台消息) 中央氣象台預計，甘肅、陜西及湖北等地部分地區今明 2天 (14日和15日)有大到暴雪，其中湖北西南部局地有降雪量 20至 25毫米的大暴雪，部分地區新增積雪深度 3至 10厘米，局地可達 15厘米以上。
+
+交通運輸部將低溫雨雪冰凍防禦響應等級由三級提升至二級，要求各地嚴格落實預警響應閉環，嚴防暴雪、凍雨、冰粒複合災害風險，抓好交通管控，加密主要通道巡查頻次，及時發布路況信息，引導公眾錯峰、避峰出行。(鄭家賜 李美琪)
+
+> 原文出處：[甘肅陜西湖北等局地料今明有大到暴雪](https://www.tdm.com.mo/zh-hant/news/1272666)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 調查指人才轉型訴求突出 倡分層支援
+
+*2026-12-14 15:30｜澳廣視 TDM（澳門廣播電視）*
+
+產業多元和人工智能發展讓就業環境迎來新變化。一項調查顯示，本澳居民對人工智能時代人才轉型、琴澳就業銜接等訴求突出，建議政府按年齡分層制訂就業支援措施。
+
+數字化經濟轉型、人工智能發展、經濟適度多元等可能會為就業市場帶來新的機遇和挑戰。不少市民期望政府和企業能夠在工作中提供更多專業培訓。
+
+市民：“不同行業也好，其實AI已經是大趨勢了，其實你不說市民已經在用了，但是怎樣可以更加專業化？”
+
+市民：“有小朋友需要照顧，或有老人家需要照顧，如果企業沒有支持的話，其實沒有那麼多時間去學。”
+
+工會聯合總會與聖若瑟大學澳門社會發展觀察中心於本年6月至12月聯合開展澳門居民對勞動政策執行滿意度調查，共收回問卷1,115份。調查發現，居民對人工智慧時代人才轉型、琴澳就業銜接及家庭友善措施等議題訴求突出，建議政府按年齡分層制訂就業支援措施。
+
+工聯副理事長李靜儀：“針對一些從學生至初入職勞動市場的青年，我們都會建議政府更進一步構建完善‘培訓＋津貼＋就業’的聯動支援機制。同步透過個人的一些進修津貼，支持我們的青年或從業員持續增值，雙向推動青年的技能提升，亦可輔助企業吸納人才，強化重點產業的人才與崗位的對接。”
+
+研究團隊促請政府把家庭友善措施由自願、嘉許性質逐步推向制度化、法定化。
+
+> 原文出處：[調查指人才轉型訴求突出 倡分層支援](https://www.tdm.com.mo/zh-hant/news/1272636)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 無人機競速世界盃澳門站舉行
 
 *2026-12-14 13:31｜澳廣視 TDM（澳門廣播電視）*
@@ -226,11 +262,11 @@
 
 *2026-12-14 13:30｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Faff82891d9b8606671741532216292b7.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/aff82891d9b8606671741532216292b7.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F547264fa08a8628d48e7fc55c84c8f59.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/547264fa08a8628d48e7fc55c84c8f59.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F998ea1a9c623dc8c80a43d1f12cf8a3f.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/998ea1a9c623dc8c80a43d1f12cf8a3f.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 英格蘭超級足球聯賽，榜首阿仙奴主場 4:1擊敗般尼茅夫，結束各項賽事連續 6場不勝，榜首領先優勢擴大至 6分。曼聯在榜尾大戰作客水晶宮，輸 1:2。
 
@@ -296,7 +332,7 @@
 
 *2026-12-14 13:18｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1c80671d18ed1baba60bfafbf0c9e3d3.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1c80671d18ed1baba60bfafbf0c9e3d3.jpeg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 德國鍍膜材料公司辛德豪瑟獲中方解除出口管制。
 
@@ -448,11 +484,11 @@
 
 *2026-12-14 11:19｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F50aa5b7a72c10e7652242937b3b4f9e7.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/50aa5b7a72c10e7652242937b3b4f9e7.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7938b085c45c5d4763aa290a95c00587.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7938b085c45c5d4763aa290a95c00587.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0952a43c45bb7675b89672c4610d048f.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0952a43c45bb7675b89672c4610d048f.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 甘肅 5.8級地震，連同鄰近的寧夏自治區，至今共 39人遇難，其中在甘肅 37人死亡、88人受傷、41人被困。寧夏 2死 3傷，逾 400間房屋倒塌或出現裂縫，有道路塌方。
 
@@ -468,7 +504,7 @@
 
 *2026-12-14 11:15｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F54a045bd6fcaa82c6ee8dbe39d8d6d85.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/54a045bd6fcaa82c6ee8dbe39d8d6d85.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 經濟及科技發展局表示，商社通今日(14日)起新增“中小企業援助計劃”及“青年創業援助計劃”的網上申請服務，合資格的商業企業主及創業青年，可透過商社通網站或手機應用程式提交網上申請，並利用電子身份識別工具確認所需簽署的電子文件。
 
@@ -594,7 +630,7 @@
 
 *2026-12-14 10:02｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd26963c36c379222d3d6abb40d3b8904.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d26963c36c379222d3d6abb40d3b8904.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 經濟及科技發展局表示，因辦公大廈將於週六(19日)上午 11時至晚上 9時展開電力系統維護，期間局方網站及透過商社通平台提供的電子服務會暫停。
 
@@ -624,7 +660,7 @@
 
 *2026-12-14 09:22｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2822955f82f0e4b92e4c09cbe364c7f2.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2822955f82f0e4b92e4c09cbe364c7f2.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 法院將於週三 (16日) 起推出線上聲請證明和發出電子證明服務。
 
@@ -640,7 +676,7 @@
 
 *2026-12-14 08:54｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F701bce2a68692f53ef99d046c9b5a3d3.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/701bce2a68692f53ef99d046c9b5a3d3.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 甘肅會寧縣 5.8級淺層地震，央視報道，至今 1人遇難，部分房屋倒塌，多人被困。中國地震局把應急響應級別升至 3級。由於當地降雪仍持續，為抗震救災工作帶來較大影響。
 
@@ -656,7 +692,7 @@
 
 *2026-12-14 08:18｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa1ad6bb37a785845ab87e32d957c2122.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a1ad6bb37a785845ab87e32d957c2122.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 土耳其、埃及、印尼、約旦、巴基斯坦、卡塔爾、沙特阿拉伯和阿聯酋 8國外長發表聯合聲明，強烈譴責以色列近日空襲加沙地帶，造成平民傷亡，呼籲以方立即停止襲擊，全面遵守停火協議。
 
@@ -672,7 +708,7 @@
 
 *2026-12-14 07:57｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F399b7001b22537fa60441e207659afbb.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/399b7001b22537fa60441e207659afbb.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 國家主席習近平在美國邁阿密會見歐洲理事會主席科斯塔和歐盟委員會主席馮德萊恩。
 
@@ -702,7 +738,7 @@
 
 *2026-12-14 07:35｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe3554208ecc8ca28cc5867a5d00e2db2.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e3554208ecc8ca28cc5867a5d00e2db2.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 美國總統特朗普據報下週與以色列新任總理艾森科特會面。
 
@@ -720,7 +756,7 @@
 
 *2026-12-14 06:49｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Feada3893c67b9bd591bde7f306887a4e.jpg&q=60"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/eada3893c67b9bd591bde7f306887a4e.jpg?w=800&ssl=1&quality=70"></div>
 
 (澳門電台消息) 塞爾維亞軍工廠爆炸事件，消防部門再在現場發現 1遺體，死亡人數增至 14人，另有 1,700多人受傷。
 
@@ -736,7 +772,7 @@
 
 *2026-12-14 06:07｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0f9f924afcc34e302b149fc21e247eda.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0f9f924afcc34e302b149fc21e247eda.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 甘肅白銀市會寧縣發生 5.8級地震，震源深度 10公里。中國地震局啟動 4級應急響應。
 
@@ -752,7 +788,7 @@
 
 *2026-12-14 00:13｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0bc8541428d32e86b0c28ed50b89e3d0.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0bc8541428d32e86b0c28ed50b89e3d0.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 央視報道，國家主席習近平乘坐專機抵達美國邁阿密，應美國總統特朗普邀請，出席二十國集團 (G20) 峰會。
 
@@ -831,37 +867,3 @@ G20峰會當地週一 (14日) 起一連 2天召開，習近平將發表重要講
 至於青少年組錦標由香港的韓兆恩贏得。
 
 > 原文出處：[澳門國際小型賽車：祖莫贏得成人組錦標](https://www.tdm.com.mo/zh-hant/news/1272489)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 羽聯總決賽：王祉怡挫陳雨菲封后
-
-*2026-12-13 23:39｜澳廣視 TDM（澳門廣播電視）*
-
-世界羽毛球巡迴賽總決賽，國家隊的王祉怡直落兩局擊敗陳雨菲，相隔一屆再奪得這項女單冠軍。
-
-賽事自2023年起連續四屆在杭州舉行，坐擁主場之利的國家隊，今年五個項目當中有四項能躋身決賽，包括畫面所見的女單，上演一場內訌戰，由藍衫的王祉怡對陳雨菲。兩位球手都曾贏得這總決賽，王祉怡較為近期，在兩年前首次封后，今屆晉級之路接連淘汰“一姐”安洗瑩及山口茜，表現充滿說服力，首局最多落後四分，及時回勇，以21比19先下一城。世界排名第三對第四，未有激烈戰況，緊接一局雙方賽至9比5，落後的陳雨菲突然崩盤，連失五分被拉開，最後輸7比21，王祉怡直落兩局獲勝，生涯第二次贏得這冠軍，追平戴資穎及安洗瑩奪冠次數紀錄。
-
-國家隊另一項有冠軍進帳的是女雙，黑衫的劉聖書夥拍譚寧，對日本的福島由紀與松本麻佑，首局原本勢均力敵，但國家隊組合下半段受到全面壓制連失九分，先輸10比21。雙方今年由年頭鬥到年尾，六次交手，劉聖書和譚寧戰績稍為佔優，贏了四次。這對世界排名第一的拍檔稍後完成逆轉，連贏21比9及21比14，局數反勝2比1，女雙成功登頂。
-
-混雙方面，黑衫國家隊的馮彥哲與黃東萍，今季參加13站巡迴賽，贏得6座冠軍，早前獲得年度最佳組合獎，總決賽再下一城，以21比16及21比9擊敗法國的傑古爾及戴路爾，連續兩屆奪冠。
-
-至於國家隊男雙組合陳柏陽和劉毅，直落兩局不敵韓國的金元昊和徐承宰，獲得亞軍。
-
-> 原文出處：[羽聯總決賽：王祉怡挫陳雨菲封后](https://www.tdm.com.mo/zh-hant/news/1272486)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### WTT總決賽：孫穎莎險勝王藝迪第四次封后
-
-*2026-12-13 23:38｜澳廣視 TDM（澳門廣播電視）*
-
-在香港舉行的世界乒乓球職業大聯盟年終總決賽，巴西球手卡達蘭盧與國家隊的孫穎莎分別奪得男、女單冠軍，其中孫穎莎局數4比3險勝王藝迪，第四次在這項賽事封后。
-
-兩位國家隊球手會師女單決賽，藍黑衫的孫穎莎首局落後8比10下，一口氣連取4分，反勝刁時12比10。孫穎莎在今屆總決賽雙線作戰，早前夥拍王楚欽贏得混雙冠軍，緊接一局延續狀態贏11比6。王藝迪在晉級路上接連淘汰兩位日本球手早田希娜與張本美和，第三局她贏11比7，追近大分。孫穎莎曾於2021至2023年連續三屆在這項賽事封后，之後一局贏11比6，局數領先至3比1，勝利在望。
-
-雙方最近一次交手是上個月的蒙彼利埃冠軍賽，當時打足七局孫穎莎取勝，今次同樣激烈，落後的王藝迪，隨後以13比11及11比6連追兩局，將比賽拖入決勝局。但笑到最後的都是孫穎莎，決勝局賽成9平後連取兩分，險勝11比9，大分4比3擊敗王藝迪，第四次在年終總決賽贏得女單冠軍。
-
-至於男單決賽，畫面右方世界排名第7的巴西球手卡達蘭盧，迎戰低5位的日本球手戶上隼輔，戶上隼輔一度領先局數2比1。卡達蘭盧在四強苦戰七局淘汰三屆冠軍王楚欽，之後表現回勇，連贏11比9及11比5，大分反超前3比2。戶上隼輔亦相當頑強，其後以11比9追回一局，不過狀態未能保持。卡達蘭盧在決勝局打出5比0開局，順勢贏11比2，局數4比3勝出，首次在年終總決賽封王。
-
-> 原文出處：[WTT總決賽：孫穎莎險勝王藝迪第四次封后](https://www.tdm.com.mo/zh-hant/news/1272483)｜授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾｜自動轉載整理，如有出入以原文為準

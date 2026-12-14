@@ -1,3 +1,57 @@
+### 韩片《可能的爱情》获波士顿及旧金山影评人协会奖
+
+*2026-12-14 16:23*
+
+韩国国际广播电台报道：韩国导演李沧东执导的Netflix电影《可能的爱情》荣获美国两个影评人协会奖项。波士顿影评人协会当地时间13日通过官方社交平台X（原推特）账号宣布，《可能的爱情》获得最佳外语片奖。波士顿影评人协会成立于1981年，是美国新英格兰地区的影评人协会，今年 ...
+
+《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
+
+> 原文出處：[韩片《可能的爱情》获波士顿及旧金山影评人协会奖](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91547)｜授權：版權屬韓國廣播公司（KBS）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 12月14日主要外汇牌价和韩国综合股价指数
+
+*2026-12-14 16:11*
+
+韩国国际广播电台报道：顾客现钞买入价，1美元兑韩币的汇率是1比1344.01, 1元人民币兑韩币的汇率是1比207.43；顾客现钞卖出价，1美元兑韩币的汇率是1比1297.79，1元人民币兑韩币的汇率是1比187.69。12月14日韩国综合股价指数（KOSPI）5131.24点收 ...
+
+《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
+
+> 原文出處：[12月14日主要外汇牌价和韩国综合股价指数](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91546)｜授權：版權屬韓國廣播公司（KBS）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 韩国四大宫殿、宗庙及朝鲜王陵年参观人数即将突破2000万人次
+
+*2026-12-14 16:06*
+
+韩国国际广播电台报道：韩国国家遗产厅14日表示，景福宫、昌德宫、昌庆宫、德寿宫四大宫殿、宗庙及朝鲜王陵今年的参观人数预计将首次突破2000万人次，创历史新高。国家遗产厅介绍称，截至11日，今年累计参观人数为1990万人次，预计16日前后将突破2000万人次。这一数字较去年全年的1 ...
+
+《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
+
+> 原文出處：[韩国四大宫殿、宗庙及朝鲜王陵年参观人数即将突破2000万人次](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91545)｜授權：版權屬韓國廣播公司（KBS）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 韩三分之二国民无宗教信仰 宗教人口占比10年间下降9.1个百分点
 
 *2026-12-14 15:47*
@@ -124,60 +178,6 @@
 
 
 ---
-### 韩国时隔15年再度承办联合国旅游组织正式会议
-
-*2026-12-14 11:02*
-
-韩国国际广播电台报道：韩国文化体育观光部（简称“文体部”）14日宣布，韩国成功争取到联合国旅游组织正式会议的举办权，第38届亚太及南亚联合区域委员会会议将于16日在江原道江陵市江陵会展中心举行。这是自2011年10月在庆州举办第19届全体会议以来，时隔15年联合国旅游组织的法定正式会议再 ...
-
-《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
-
-> 原文出處：[韩国时隔15年再度承办联合国旅游组织正式会议](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91537)｜授權：版權屬韓國廣播公司（KBS）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 韩国高校时局宣言持续发酵：国会应就弹劾曹喜大作出说明
-
-*2026-12-14 10:41*
-
-韩国国际广播电台报道：在围绕弹劾大法院院长曹喜大的争议持续发酵之际，周末期间韩国各高校又接连发表时局宣言，表达忧虑。延世大学总学生会中央运营委员会12日发表反对弹劾大法院院长的时局宣言，指出国会应当说明弹劾的依据与方式，并强调，批评与弹劾之间存在不可逾越的界限。弘益大学首 ...
-
-《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
-
-> 原文出處：[韩国高校时局宣言持续发酵：国会应就弹劾曹喜大作出说明](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91536)｜授權：版權屬韓國廣播公司（KBS）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 韩国国会弹劾大法院院长引发舆论战 朝野双方展开攻势
-
-*2026-12-14 10:18*
-
-韩国国际广播电台报道：韩国国会推进弹劾大法院院长这一前所未有的事态持续发酵，多所高校接连发表时局宣言，朝野双方随即全面展开舆论攻势。据报道，共同民主党等推动弹劾的5个执政阵营政党再次举行会议，就反对弹劾大法院院长曹喜大的主张作出回应。这些政党表示，此前已多次给予曹喜大纠正反复出现 ...
-
-《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
-
-> 原文出處：[韩国国会弹劾大法院院长引发舆论战 朝野双方展开攻势](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91535)｜授權：版權屬韓國廣播公司（KBS）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### 北韩再次向东海发射弹道导弹 连续两天进行军事挑衅
 
 *2026-12-10 17:26*
@@ -232,6 +232,24 @@
 
 
 ---
+### 韩国高校时局宣言持续发酵：国会应就弹劾曹喜大作出说明
+
+*2026-12-14 10:41*
+
+韩国国际广播电台报道：在围绕弹劾大法院院长曹喜大的争议持续发酵之际，周末期间韩国各高校又接连发表时局宣言，表达忧虑。延世大学总学生会中央运营委员会12日发表反对弹劾大法院院长的时局宣言，指出国会应当说明弹劾的依据与方式，并强调，批评与弹劾之间存在不可逾越的界限。弘益大学首 ...
+
+《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
+
+> 原文出處：[韩国高校时局宣言持续发酵：国会应就弹劾曹喜大作出说明](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91536)｜授權：版權屬韓國廣播公司（KBS）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 美中元首15日共进晚餐 特朗普称将会见李在明
 
 *2026-12-14 09:56*
@@ -247,3 +265,39 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
 
 > 原文出處：[美中元首15日共进晚餐 特朗普称将会见李在明](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91534)｜授權：版權屬韓國廣播公司（KBS）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 韩国时隔15年再度承办联合国旅游组织正式会议
+
+*2026-12-14 11:02*
+
+韩国国际广播电台报道：韩国文化体育观光部（简称“文体部”）14日宣布，韩国成功争取到联合国旅游组织正式会议的举办权，第38届亚太及南亚联合区域委员会会议将于16日在江原道江陵市江陵会展中心举行。这是自2011年10月在庆州举办第19届全体会议以来，时隔15年联合国旅游组织的法定正式会议再 ...
+
+《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
+
+> 原文出處：[韩国时隔15年再度承办联合国旅游组织正式会议](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91537)｜授權：版權屬韓國廣播公司（KBS）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 韩国国会弹劾大法院院长引发舆论战 朝野双方展开攻势
+
+*2026-12-14 10:18*
+
+韩国国际广播电台报道：韩国国会推进弹劾大法院院长这一前所未有的事态持续发酵，多所高校接连发表时局宣言，朝野双方随即全面展开舆论攻势。据报道，共同民主党等推动弹劾的5个执政阵营政党再次举行会议，就反对弹劾大法院院长曹喜大的主张作出回应。这些政党表示，此前已多次给予曹喜大纠正反复出现 ...
+
+《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
+
+> 原文出處：[韩国国会弹劾大法院院长引发舆论战 朝野双方展开攻势](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91535)｜授權：版權屬韓國廣播公司（KBS）及公眾｜自動轉載整理，如有出入以原文為準

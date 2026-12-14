@@ -1196,7 +1196,7 @@ AWS与经发局签谅解备忘录 拟在本地增100兆瓦数据中心容量
 
 文告指出，集团在天然气采购、发电及综合能源解决方案方面的能力，将与B.Grimm Power成熟的营运平台及客户关系形成互补。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6165c8575b643ad7a19e47e340d8365747022ed31c2447308c6768e8bc46f1f1&q=75" alt="胜科工业与马国国油公司合作 未来可相互买卖液化天然气"></div><p align="center"><em>胜科工业与马国国油公司合作 未来可相互买卖液化天然气</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6165c8575b643ad7a19e47e340d8365747022ed31c2447308c6768e8bc46f1f1?w=1200&ssl=1&quality=75" alt="胜科工业与马国国油公司合作 未来可相互买卖液化天然气"></div><p align="center"><em>胜科工业与马国国油公司合作 未来可相互买卖液化天然气</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6008fcb898607b1b85d6d33f6ec6e142bc364689181a97173a66fb32cd20d59f&q=75" alt="胜科合资企业于越南的4.8亿美元超大规模数据中心园区动土"></div><p align="center"><em>胜科合资企业于越南的4.8亿美元超大规模数据中心园区动土</em></p>
 

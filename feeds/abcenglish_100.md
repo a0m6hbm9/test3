@@ -1,3 +1,75 @@
+### Sacred tribute to Bondi's 16 victims 'a living reminder'
+
+*2026-12-14 07:38*
+
+A Jewish Torah scroll pre-dating the Holocaust has been dedicated in memory to the 16 people who died, and in recognition of those who courageously stepped forward to help others.
+
+標籤：Community and Society、Religion、Terrorism
+
+> 原文出處：[Sacred tribute to Bondi's 16 victims 'a living reminder'](https://www.abc.net.au/news/2026-12-14/nsw-bondi-terror-attack-one-year-anniversary-tributes-torah/107496470)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Meta investigates after global outage takes down Facebook and Instagram
+
+*2026-12-14 07:33｜Ange Lavoipierre*
+
+Tech giant Meta has experienced outages affecting platforms including Instagram, WhatsApp, Facebook and Messenger.
+
+標籤：Social Media、Cyber Security
+
+> 原文出處：[Meta investigates after global outage takes down Facebook and Instagram](https://www.abc.net.au/news/2026-12-14/global-meta-outage-affects-instagram-facebook-messenger/107498944)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Lifeguards were unprepared when nine-year-old boy drowned, inquest hears
+
+*2026-12-14 07:30｜Jackson Byrne*
+
+A former ambulance volunteer says the lifeguards "seem panicked" and he "took over care" of Cyrus John Buck after he was pulled from the pool.
+
+標籤：Courts、Death and Dying、Accidents and Emergency Incidents
+
+> 原文出處：[Lifeguards were unprepared when nine-year-old boy drowned, inquest hears](https://www.abc.net.au/news/2026-12-14/frustration-response-lifeguards-nine-year-old-drowned-waikerie/107495750)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Breaking: Mine plan rejected for potentially 'irreversible' risks to human health
+
+*2026-12-14 07:21｜Hamish Cole*
+
+The Independent Planning Commission rejects an application to develop the Bowdens Silver Mine near Mudgee, finding the project could have potentially "irreversible" impacts on human health.
+
+標籤：Mining and Metals Industry
+
+> 原文出處：[Breaking: Mine plan rejected for potentially 'irreversible' risks to human health](https://www.abc.net.au/news/2026-12-14/bowdens-silver-mine-near-mudgee-rejected-by-ipc/107484404)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### $10,000 donated after church break-in leaves Christmas hampers damaged
+
+*2026-12-14 07:10｜Eliza Bidstrup*
+
+When parish priest Father Peter James Porteous arrived at his church on Sunday he found meat that was supposed to go to those in need, scattered all over the floor.
+
+標籤：Crime、Christmas、Regional Communities
+
+> 原文出處：[$10,000 donated after church break-in leaves Christmas hampers damaged](https://www.abc.net.au/news/2026-12-14/christmas-hampers-damaged-after-church-break-in/107496766)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### At least 50 trapped after Indian mine blast as carbon monoxide blocks rescuers
+
+*2026-12-14 07:09*
+
+A deadly explosion has triggered a large-scale rescue operation involving India's air force as well as teams from the national ⁠disaster response agency.
+
+標籤：Coal
+
+> 原文出處：[At least 50 trapped after Indian mine blast as carbon monoxide blocks rescuers](https://www.abc.net.au/news/2026-12-14/india-mine-blast-traps-miners-rescue-efforts/107498602)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 'Unpretentious' SA premier Kerin farewelled at state funeral
 
 *2026-12-14 06:36｜George Yankovich*
@@ -58,7 +130,7 @@ The CFMEU's administrator has created a new unit to screen all candidates for un
 
 
 ---
-### News Corp journalists call out Hobart newspaper's stadium stance
+### News Corp staff call out 'censorship' after long-time writer's column refused
 
 *2026-12-14 06:10｜Paddy Manning*
 
@@ -66,7 +138,7 @@ The journalists have expressed their solidarity with a long-time regular columni
 
 標籤：Media、Print Media、Media Industry、Information and Communication
 
-> 原文出處：[News Corp journalists call out Hobart newspaper's stadium stance](https://www.abc.net.au/news/2026-12-14/mercury-union-members-frustrated-by-stadium-stance/107495936)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[News Corp staff call out 'censorship' after long-time writer's column refused](https://www.abc.net.au/news/2026-12-14/mercury-union-members-frustrated-by-stadium-stance/107495936)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -94,15 +166,15 @@ The 35-year-old was arrested in December last year, and charged with one count e
 
 
 ---
-### Minister calls for urgent public hearing into troubled cardiology department
+### Public hearing into troubled cardiology department won't happen before year's end
 
 *2026-12-14 05:11｜Emmy Groves and Annabel Whitehouse*
 
-Pressure is mounting on an ACT parliamentary committee to convene a public hearing into Canberra Hospital's cardiology service by the end of this week.
+A parliamentary committee has ruled out holding a public hearing into Canberra Hospital's cardiology department by the end of the week.
 
 標籤：Public Health
 
-> 原文出處：[Minister calls for urgent public hearing into troubled cardiology department](https://www.abc.net.au/news/2026-12-14/act-health-minister-calls-for-public-hearing-cardiology/107496624)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Public hearing into troubled cardiology department won't happen before year's end](https://www.abc.net.au/news/2026-12-14/act-health-minister-calls-for-public-hearing-cardiology/107496624)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -223,75 +295,3 @@ Janai Samarra Safar faces charges of being a member of a terrorist organisation 
 標籤：Courts、Islam、Terrorism
 
 > 原文出處：['ISIS bride' who returned to Sydney granted bail amid alleged terror links](https://www.abc.net.au/news/2026-12-14/nsw-janai-samarra-safar-islamic-state-bail-granted/107496680)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Woman charged with murder after 28-year-old partner's death in hospital
-
-*2026-12-14 02:52｜Matt Garrick and James Elton*
-
-NT Police have confirmed a 28-year-old woman has been charged with murder after her partner died in Royal Darwin Hospital.
-
-標籤：Crime、Homicide、Domestic Violence
-
-> 原文出處：[Woman charged with murder after 28-year-old partner's death in hospital](https://www.abc.net.au/news/2026-12-14/woman-charged-with-murder-after-partner-death-minyerri-nt/107495940)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Cyber attack targets IT systems of Tasmania Legal Aid service
-
-*2026-12-14 02:51｜Josh Duggan*
-
-A cyber attack has attempted to gain unauthorised access to the IT systems of Tasmania Legal Aid, resulting in the body shutting down its online lodgement system as a precaution.
-
-標籤：Cyber Security、Cyber Crime
-
-> 原文出處：[Cyber attack targets IT systems of Tasmania Legal Aid service](https://www.abc.net.au/news/2026-12-14/tas-legal-aid-online-service-taken-down-amid-suspicious-activity/107496862)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Police seize nearly $50,000 from alleged illegal gambling ring in Toorak
-
-*2026-12-14 02:37｜Natasha Schapova*
-
-Authorities searched an apartment in Melbourne's south-east where 13 people had gathered for an alleged illegal gambling event, arresting a man believed to be the ringleader.
-
-標籤：Police、Gambling
-
-> 原文出處：[Police seize nearly $50,000 from alleged illegal gambling ring in Toorak](https://www.abc.net.au/news/2026-12-14/illegal-gambling-in-toorak-money-seized-man-arrested/107496686)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Man accused of terror plot charged with almost 300 child abuse offences
-
-*2026-12-14 02:23*
-
-The 18-year-old is alleged to have drafted a manifesto and discussed carrying out a "mass-casualty" attack as well as soliciting child exploitation material.
-
-標籤：Crime
-
-> 原文出處：[Man accused of terror plot charged with almost 300 child abuse offences](https://www.abc.net.au/news/2026-12-14/qld-man-charged-with-298-more-offences/107496486)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### AI threat looms large as Trump prepares to host world powers
-
-*2026-12-14 02:16｜John Lyons*
-
-While wars rage, tariffs wreak havoc on trade relationships and climate disruption causes growing problems, a different issue of great urgency will hover over the upcoming G20 meeting: artificial intelligence.
-
-標籤：World Politics、AI
-
-> 原文出處：[AI threat looms large as Trump prepares to host world powers](https://www.abc.net.au/news/2026-12-14/ai-threat-looms-large-as-trump-prepares-to-host-world-powers/107492130)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Albanese meets Anthropic, OpenAI CEOs in push for frontier model access
-
-*2026-12-14 02:16｜Tom Lowrey*
-
-The prime minister has used the meeting with AI company bosses to press the issue of Australia's access to frontier AI models.
-
-標籤：AI、Federal Government、Government and Politics、Federal Parliament、Cyber Security
-
-> 原文出處：[Albanese meets Anthropic, OpenAI CEOs in push for frontier model access](https://www.abc.net.au/news/2026-12-14/albanese-meets-ai-ceos/107496640)｜授權：版權屬澳洲廣播公司（ABC）及公眾｜自動轉載整理，如有出入以原文為準

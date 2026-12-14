@@ -1610,7 +1610,7 @@ DRC : Yes, the flowering periods are far less predictable. The initial work on t
 
 DRC ：是的，咖啡樹的花期變得越來越難以預測。當這個計畫剛開始進行且處於初始工作階段時，研究者幾乎無法確定甚麼時候應該進入咖啡種植園的特定區域，以及如何在花期時抵達那裡。因為那裡的道路建設很糟糕，只有四輪驅動車才能開進去，而且現有資金根本無法負擔日益增加的交通成本。然而，他們依舊找到了一些有著非常少蜜蜂的區域。話說回來，氣候變化確實影響了咖啡樹開花的質量。已經有其他國家的研究表明，氣溫上升會導致開出的花朵變形，或者說導致更少花朵開花。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F05%2FCentris-fasciata-Folichon-18-June-21_DSC9654.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2023/05/Centris-fasciata-Folichon-18-June-21_DSC9654.jpg?w=1200&ssl=1&quality=75"></div>
 
 條紋油蜂（又稱Striped Oil-Digger，學名為Centris fasciata）是一種在牙買加發現的野生蜜蜂。它也可能在大安地列斯群島的其他地區生存。（照片：Vaughan Turland／經許可使用）
 
@@ -2304,7 +2304,7 @@ MKF ： 提升語言和文化的能見度，應該 可以算是鼓勵年輕人�
 
 剛果裔的奧地利作家 Fiston Mwanza Mujila 認為：法語文壇的基本生態，正是法語系非裔作家所要面臨的最大挑戰。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F11%2FPHOTO-METAILIE-.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2021/11/PHOTO-METAILIE-.jpg?w=1200&ssl=1&quality=75"></div>
 
 Fiston Mwanza Mujila（照片：Jürgen Fuchs／經許可使用）
 

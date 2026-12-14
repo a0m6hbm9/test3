@@ -1,86 +1,150 @@
-### 川普點名妻女任駐聯合國大使　伊凡卡火速婉拒 - 國際
+### 「安東森」摘羽球年終賽第2冠　生涯首登世界球王 - 運動
 
-*2026-12-14 14:55｜華視新聞網*
+*2026-12-14 15:25｜華視新聞網*
 
-川普點名妻女任駐聯合國大使 伊凡卡火速婉拒
+「安東森」摘羽球年終賽第2冠 生涯首登世界球王
 
-美國總統川普在G20峰會登場前，意外談起下一任美國駐聯合國大使的人選，不只點名自己的女兒伊凡卡，就連第一夫人梅蘭妮亞也在他的考慮名單之中。
+世界羽聯BWF年終總決賽，丹麥名將安東森(Anders Antonsen)，昨(13)日在男單冠軍戰，以兩個21比9，直落二擊敗印尼好手法漢(Alwi Farhan)，生涯第2度在年終賽封王。
 
-不過伊凡卡很快就在社群平台發文，表明無意出任這項職務，現階段仍希望專注於家庭和個人事業。隨著現任駐聯合國大使瓦爾茲即將轉任白宮發言人，究竟誰會接下這項外交重任，目前還是未知數。
+開局後，安東森早早取得領先，以21比9先下一城。第2局，安東森以20比9握有冠軍點，兩人從網前一路打到後場，最後對手回球出界，讓他順利捧起冠軍盃，也能獲得28萬美元、大約台幣926萬的獎金。等到15日最新世界排名公布，也將是他生涯首度登上男單世界第一。安東森賽後笑說，感覺整個職業生涯都在等這一刻，就算只當一週，但以後可以在簡歷上，寫下「世界第一」，讓他感到非常開心。
 
 [[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
 
-日本參議院通過減稅法案 消費稅將首度調降
+新北U18顏承君超前安 新北藍隊擊敗澳洲維多利亞
 
-「嵐」成日本年度漢字 反映男團告別、颱風侵襲
+新北U18史奎爾不畏勁敵先發好投 2歲開始打棒球目標大聯盟
 
-美駐希臘大使「季伏爾」爆醜聞恐遭拔 川普：我們不高興
+高中鋁棒聯賽沈風3分砲帶攻勢 鶯歌睽違6年重返4強
 
-澳洲邦代海灘槍擊案滿週年 代理總理誓言根除反猶太主義
+「台日國際交流賽」明年3月登場 雙方主帥相見歡
 
-南韓戒嚴案首例定讞 前內政部長李祥敏涉內亂罪遭判9年
+新北U18林亞倫先發3.2局飆7K 盼控球穩定多練滑球增武器
 
-川普稱美國可能對伊朗發動攻勢 徹底解決這一切
+TPBL洋將洛斯柯轟32分、11籃板 海神淹沒特攻收5連勝
 
-聯合國會議審查川普任內人權紀錄 美國再缺席挨批
+台日棒球交流賽門票18日全面開賣 最貴票價2680元
 
-微軟當機取消逾250航班 印度靛藍航空營運漸回穩
-
-70歲老婦不服執法 遭員警噴灑辣椒水.多次電擊
-
-G20峰會邁阿密登場 川普將在自家俱樂部迎各國領袖
-
-高市早苗紐約會川普 美中峰會前協調對中認知
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FwCeoi8dnRHE%2Fhqdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Flo-yoaXWshk%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FBsu5rBZUu7M%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ff3nNRyU3UNM%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610133089473.jpg&q=75"></div>
-
-標籤：美國、聯合國、大使、婉拒、川普、伊凡卡
-
-> 原文出處：[川普點名妻女任駐聯合國大使　伊凡卡火速婉拒 - 國際](https://news.cts.com.tw/cts/international/202612/202612143111791.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 台灣健將捧世界冠軍！　5人制棒球賽打敗古巴登頂 - 運動
-
-*2026-12-14 14:50｜華視新聞網*
+世界盃5人制棒球賽台灣奪隊史首冠 陳炫辰獲MVP
 
 台灣健將捧世界冠軍！ 5人制棒球賽打敗古巴登頂
 
-關心體育焦點，在世界盃5人制棒球賽】，國家代表隊傳回好消息！Team Taiwan一路過關斬將闖進冠軍賽，迎戰世界排名第一的「紅色閃電」古巴隊，台灣好手雖然輸掉了第1盤，但他們展現強大的韌性、後面連贏2盤，終場就以2比1，拿下台灣在世界盃五人制棒球賽的第一座冠軍！
+Tatum單節5記三分 塞爾提克逆轉籃網奪5連勝
 
-場邊觀眾用力拍手，迎接台灣代表隊的選手，走進頒獎典禮的會場！這一群穿著藍色CT戰袍的球員，在世界盃五人制棒球賽，打敗各國強敵、捧起冠軍！我國代表隊的官方會歌，也在波多黎各響起。
+TPBL洋將麥基關鍵三分打 戰神客場險勝夢想家
 
-5人制棒球賽是由世界棒壘球總會，所推廣的新興運動，不用球棒、手套、不用大型的棒球場，只要一顆橡膠球，打者用手掌或者是拳頭擊球、就可以開打，採用「男女混合」制！
+世界盃5人制棒球賽台灣擊敗勁敵古巴 抱回隊史首冠
 
-Team Taiwan這次是參加第三屆的世界盃5人制棒球賽，特地飛到波多黎各，原本晉級冠軍戰，就已經改寫隊史最佳成績，沒想到他們還扳倒了「紅色閃電」。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
 
-賽事主播說：「目前1出局，陳炫辰打擊，中華台北有大好機會，打得很強勁，打在中間，一壘跑者安全上壘，2分要跑回來了，傳到二壘，又是安全下庄。」
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FNLk-WkjfOgk%2Fmaxresdefault.jpg&q=75"></div>
 
-前兩屆都拿下冠軍的古巴隊，確實在第一盤，讓Team Taiwan吃足苦頭，但台灣教練團很快變換隊形、選手們也積極搶分，安打攻勢不斷串聯，以8比1搶下第二盤。第三盤也延續火力、再加上古巴隊守備不穩，一口氣搶分，第三盤以11比6獲勝。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FaKRTIVvsYlk%2Fmaxresdefault.jpg&q=75"></div>
 
-賽事主播說：「打到右半邊，比賽結束，中華台北獲勝了。」Team Taiwan在比賽結束那瞬間，非常激動地慶祝，因為這是台灣第一次，在世界盃五人制棒球賽拿下冠軍。雖然這個項目屬於新興運動，但是代表隊最近幾年不斷創造佳績，也證明台灣，已經具備世界一流的實力。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FRGL-UxyvJZg%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FwCeoi8dnRHE%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/5d/46/88/c3/5d4688c3e7c46d29fd06817af7e38fe5.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Flo-yoaXWshk%2Fmaxresdefault.jpg&q=75"></div>
+中國甘肅5.8地震增至61死！ 逾6000房屋倒塌、大雪阻救災
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FBsu5rBZUu7M%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612143111804.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ff3nNRyU3UNM%2Fmaxresdefault.jpg&q=75"></div>
+鄭麗文封殺2028立委提名？ 凌濤怒批阻止講真話
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F45%2F39%2F2c%2F6a%2F45392c6a55e7a16c7b91086c24bd4adb.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/external-media/7829f812ac878b2b19ae599bd0ce160e.webp"></div>
 
-標籤：冠軍、古巴、波多黎各、5人制棒球
+【網路溫度計】蛋餅哪間最好吃？雙北十大名店討論度揭曉
 
-> 原文出處：[台灣健將捧世界冠軍！　5人制棒球賽打敗古巴登頂 - 運動](https://news.cts.com.tw/cts/sports/202612/202612143111785.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
+標籤：中國、羽球、世界球王、安東森
+
+> 原文出處：[「安東森」摘羽球年終賽第2冠　生涯首登世界球王 - 運動](https://news.cts.com.tw/cts/sports/202612/202612143111805.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 鄭麗文封殺2028立委提名？　凌濤怒批阻止講真話 - 政治
+
+*2026-12-14 15:25｜華視新聞網*
+
+鄭麗文封殺2028立委提名？ 凌濤怒批阻止講真話
+
+九合一選舉落幕，但國民黨內檢討黨主席鄭麗文聲音不斷，雖然鄭麗文呼籲「不要再網內互打」。然而，身兼國民黨中評委的桃園市議員凌濤爆料，選後首場中山會報尚未檢討戰局，就有人先點名他與國民黨立委黃健豪，說「不管你們要不要選，黨都不會提名你」。
+
+可以聽到凌濤表示，國民黨高層在11月30日的中山會報，特別點明他和黃健豪，讓他相當困惑。凌濤也認為這樣的舉動，根本是讓打仗完的士兵被萬箭穿心，同時也喊話鄭麗文，不該阻擋黨內同志說真話。
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+
+境外業者招募導航基準站 綠籲拒絕利誘免成國安破口
+
+美媒：爭取被押公民獲釋 美國揚言調高赴中旅行警告級別
+
+從政41年 86歲10屆嘉市副議長張榮藏退休
+
+藍召開選後檢討會！ 自稱黨員男子衝黨中央抗議
+
+國民黨丟6縣市！黨內掀逼宮聲浪 鄭麗文：中央及地方黨務主管先留任
+
+兩岸觀光沒開放仍編預算推廣 觀光署：需保持微溫
+
+經濟部：中小微企業補助輔導 資源要看得到也吃得到
+
+柯競辦再質疑政治獻金 賴競辦：國民黨慣用抹黑
+
+凌濤控遭點名「不提名」封口 李乾龍：沒有這件事啦
+
+賴總統監誓 核安會主委陳明真等7人完成宣誓
+
+台美國家韌性峰會 蔡英文籲海巡海軍合作強化海纜保護
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FNLk-WkjfOgk%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FaKRTIVvsYlk%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FRGL-UxyvJZg%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111715.jpg&q=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611303106943.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/5d/53/04/8d/5d53048dc9f74eb139271aec6c5701c5.webp"></div>
+
+標籤：鄭麗文、提名、檢討、凌濤
+
+> 原文出處：[鄭麗文封殺2028立委提名？　凌濤怒批阻止講真話 - 政治](https://news.cts.com.tw/cts/politics/202612/202612143111804.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 中國甘肅5.8地震增至61死！　逾6000房屋倒塌、大雪阻救災 - 國際
+
+*2026-12-14 15:25｜華視新聞網*
+
+中國甘肅5.8地震增至61死！ 逾6000房屋倒塌、大雪阻救災
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/5d/46/88/c3/5d4688c3e7c46d29fd06817af7e38fe5.webp" alt="(圖/翻攝自 微博)"></div><p align="center"><em>(圖/翻攝自 微博)</em></p>
+
+中國甘肅省白銀市會寧縣今(14)日清晨5時許發生規模5.8地震，震源深度僅10公里。根據中國官方最新消息，這起地震已造成甘肅、寧夏兩地共61人死亡、121人受傷，搜救活動基本結束。據了解，當地有超過6000棟房屋因地震倒塌，救災團隊全力協助災民轉移安置。
+
+中國甘肅省白銀市會寧縣14日清晨5時13分發生規模5.8地震，震央在甘肅白銀市會寧縣老坡鎮老君村，地震深度僅10公里。根據新華社報導，地震已造成甘肅境內59人罹難、116人受傷，現場搜救基本結束；寧夏境內也有2人遇難、5人受傷。總計61人遇難、121人受傷。
+
+至於這起地震為何造成嚴重傷亡，有中國網友分析，因當地農村多為自建「土房子」，抗震能力弱，加上這起地震震源深度僅10公里，許多房屋倒塌，造成居民被活埋受困。新華社報導也指出，甘肅會寧因地震倒損的房屋多達6380間。
+
+且當地目前正在下雪，低溫約-2度至-7度，增加救援難度。在邁阿密參加G20峰會的中國國家主席習近平，在地震發生後也下令緊急調撥搶險救援物資，妥善安置受災群眾。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FNLk-WkjfOgk%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FaKRTIVvsYlk%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FRGL-UxyvJZg%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612143111747.jpg"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1d%2F58%2F31%2F3f%2F1d58313f8dcecb6fc80a0f657105e485.webp&q=75"></div>
+
+標籤：中國、地震、倒塌、甘肅
+
+> 原文出處：[中國甘肅5.8地震增至61死！　逾6000房屋倒塌、大雪阻救災 - 國際](https://news.cts.com.tw/cts/international/202612/202612143111803.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -96,13 +160,13 @@ Team Taiwan這次是參加第三屆的世界盃5人制棒球賽，特地飛到�
 
 中國央視記者說：「地震已經造成了人員遇難，有數名被困群眾被成功救出，並送往醫院接受救治。」根據中國地震台網速報目錄，震央周邊200公里內，近5年共發生28次規模3以上的地震，而這次的5.8強震也是當地近年來最大的一次。不料，強震過後又碰上持續降雪，甘肅省氣象台已經發布暴雪藍色預警，預計部分地區將出現大雪甚至暴雪，前往災區的高速公路也因積雪薄冰影響行車，讓原本就艱困的救援行動，更是雪上加霜。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FwCeoi8dnRHE%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Flo-yoaXWshk%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FNLk-WkjfOgk%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FBsu5rBZUu7M%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FaKRTIVvsYlk%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ff3nNRyU3UNM%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FRGL-UxyvJZg%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1d%2F58%2F31%2F3f%2F1d58313f8dcecb6fc80a0f657105e485.webp&q=75"></div>
 
@@ -136,11 +200,11 @@ Team Taiwan這次是參加第三屆的世界盃5人制棒球賽，特地飛到�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FRGL-UxyvJZg%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111736.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612143111736.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111730.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111730.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111729.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612143111729.jpg"></div>
 
 標籤：歌手、唱歌、阿妹、新歌、建中舞會
 
@@ -190,15 +254,15 @@ Team Taiwan這次是參加第三屆的世界盃5人制棒球賽，特地飛到�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FRGL-UxyvJZg%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111730.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111730.jpg&q=75"></div>
 
 何欣純首波小內閣揭曉 蔡其昌2幕僚入市府
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111727.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111727.jpg&q=75"></div>
 
 景美溪變「牛奶河」 社區消防泡沫又外溢恐再挨罰
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111728.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612143111728.jpg"></div>
 
 耶誕泡泡秀噴進眼睛刺痛！民眾紅腫流淚 縣府：符合規範
 
@@ -224,19 +288,19 @@ Team Taiwan這次是參加第三屆的世界盃5人制棒球賽，特地飛到�
 
 除了自家競選及國會團隊入府，何欣純也跨縣市攬才，延攬前新竹市衛生局長吳欣席、前新北市經發局長何怡明，以及新竹市地政處長何憲棋、現任地方稅務局長沈政安則獲得留任。台中市長當選人(民)何欣純說：「我說我要組成一個最強台中隊，延攬不分黨派的人才。」何欣純首波小內閣，跨縣市攬才也啟用年輕世代，強調用人不分黨派，至於其他局處人選也將陸續公布。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FwCeoi8dnRHE%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Flo-yoaXWshk%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FNLk-WkjfOgk%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FBsu5rBZUu7M%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FaKRTIVvsYlk%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ff3nNRyU3UNM%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FRGL-UxyvJZg%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Faf%2Fcd%2Fb9%2F25%2Fafcdb925b9aa9df1459038d58004f9b5.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/af/cd/b9/25/afcdb925b9aa9df1459038d58004f9b5.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111504.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612133111504.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612123111246.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612123111246.jpg"></div>
 
 標籤：台中市長、內閣、何欣純
 
@@ -270,9 +334,9 @@ Team Taiwan這次是參加第三屆的世界盃5人制棒球賽，特地飛到�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FRGL-UxyvJZg%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111688.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612143111688.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111465.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612133111465.jpg"></div>
 
 標籤：烏克蘭、美國、習近平、G20、川普、川習會
 
@@ -294,19 +358,19 @@ Team Taiwan這次是參加第三屆的世界盃5人制棒球賽，特地飛到�
 
 對於屏東公園使用的泡泡液成分引發民眾疑慮，縣政府也火速出面澄清。傳播暨國際事務處副處長鄧媜瑛說：「我們這次使用的煙霧還有泡泡水，都是符合產品的合格檢驗規範，但是我們還是不建議民眾在體驗煙霧泡泡的時候，直接接觸眼睛或是臉部。」泡泡漫天飛舞，民眾也要留意別讓泡泡直接接觸眼睛，才能開心玩樂也玩得安心。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FwCeoi8dnRHE%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Flo-yoaXWshk%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FNLk-WkjfOgk%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FBsu5rBZUu7M%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FaKRTIVvsYlk%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ff3nNRyU3UNM%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FRGL-UxyvJZg%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111727.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111727.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111725.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612143111725.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111724.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111724.jpg&q=75"></div>
 
 標籤：眼睛、流淚、泡泡、泡泡秀
 
@@ -334,17 +398,17 @@ Team Taiwan這次是參加第三屆的世界盃5人制棒球賽，特地飛到�
 
 上週獲報泡沫污染河川時，北市環保局已經對社區，依法開罰5萬2500元，不到一週時間又重演，這回不排除加重開罰。北市環保局稽查大隊第一中隊長林建中說：「我們這次還會再做一次處分，他這個是處以3萬元，到3百萬元以下的罰鍰。」幸好截至14日上午，經過檢測水質狀況無異常，否則連續幾天「牛奶河」，附近居民難以安心。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FwCeoi8dnRHE%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Flo-yoaXWshk%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FNLk-WkjfOgk%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FBsu5rBZUu7M%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FaKRTIVvsYlk%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ff3nNRyU3UNM%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FRGL-UxyvJZg%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fcc%2Fba%2Fbc%2Fa3%2Fccbabca38e285a364922404a6fef87a6.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/cc/ba/bc/a3/ccbabca38e285a364922404a6fef87a6.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F87%2Ff9%2F0a%2F7f%2F87f90a7fd59f8a2d5f0d42d66d6fef08.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/87/f9/0a/7f/87f90a7fd59f8a2d5f0d42d66d6fef08.webp"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111723.jpg&q=75"></div>
 
@@ -368,15 +432,15 @@ Team Taiwan這次是參加第三屆的世界盃5人制棒球賽，特地飛到�
 
 屏東縣政府長照處副處長田禮芳說：「應留意長者的動態狀況，採取適切的防護措施以及注意安全的看視，避免有應注意而未注意的情事。」法院認為陸姓照服員因為一時疏忽，造成老翁重傷不治，也讓家屬承受失去親人的痛苦，最終被判處有期徒刑5個月，全案仍可上訴。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FwCeoi8dnRHE%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Flo-yoaXWshk%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FNLk-WkjfOgk%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FBsu5rBZUu7M%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FaKRTIVvsYlk%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ff3nNRyU3UNM%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FRGL-UxyvJZg%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111724.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111724.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111723.jpg&q=75"></div>
 
@@ -408,13 +472,13 @@ Team Taiwan這次是參加第三屆的世界盃5人制棒球賽，特地飛到�
 
 ※《華視新聞網》提醒您，拒絕毒品 珍惜生命※
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FwCeoi8dnRHE%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Flo-yoaXWshk%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FNLk-WkjfOgk%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FBsu5rBZUu7M%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FaKRTIVvsYlk%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ff3nNRyU3UNM%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FRGL-UxyvJZg%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111723.jpg&q=75"></div>
 
@@ -446,57 +510,19 @@ Team Taiwan這次是參加第三屆的世界盃5人制棒球賽，特地飛到�
 
 428次列車外，還有多個班次也受到影響延誤，台鐵派柴電機車救援外，也啟動公路接駁，而民眾只希望回家的路，都能平安順利。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FwCeoi8dnRHE%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Flo-yoaXWshk%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FNLk-WkjfOgk%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FBsu5rBZUu7M%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FaKRTIVvsYlk%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ff3nNRyU3UNM%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FRGL-UxyvJZg%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111650.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612133111650.jpg"></div>
 
 標籤：台鐵、跳電、南迴線
 
 > 原文出處：[台鐵「瀧溪-大武」跳電　列車停隧道.無空調開門通風 - 社會](https://news.cts.com.tw/cts/society/202612/202612143111723.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 護理長遭控放醫檢師刪偷拍證據　聯醫：有即時應變 - 綜合
-
-*2026-12-13 19:20｜華視新聞網*
-
-護理長遭控放醫檢師刪偷拍證據 聯醫：有即時應變
-
-遭時任台北市聯合醫院仁愛院區謝姓醫檢師偷拍的女病患，在刑事訴訟定讞之後，也接著打民事訴訟。但是她透露，對方以沒有照片證據，也沒有散布為由，希望減少賠償金額。受害者質疑，她在當下反映遭醫檢師偷拍時，院方護理長有疏漏，讓醫檢師回到檢查室，才讓他有機會刪除影像。但是聯合醫院方面強調，護理長有即時採取應變及協助措施，並且當月就已經終止該醫檢師的勞動契約。
-
-打開1999網頁詳細寫明原因，向台北市政府陳情，但被北市聯醫仁愛院區，一名謝姓醫檢師偷拍的受害者，申訴指控院內護理長，未依性騷擾防治法第七條協助保全證據，反向阻攔被害人並放任加害者滅證。
-
-遭偷拍女子說：「顯然醫院這方面是有疏漏，沒有保全到證據證據全部都被刪光，那後續我陳情之後得到的回覆竟然都是，他們都有協助被害人保全證據，然後也有一些陰注陽錯的說法完全都在卸責。」當事人質疑證據保全有疏漏，認為當時已經反映遭偷拍，院方處置不當讓醫檢師有機會刪除影片。
-
-對此北市聯醫表示，院方當時在事件發生隔天，立即啟動人事評議及調查程序，經查證屬實依規定予以記過處分，並在同年5月終止該員勞動契約，護理長在事件發生當下，有即時採取應變及協助措施，事件發生後已全面檢討相關作業流程，強化內部管理及監督機制。
-
-社會局說：「護理師就是要協助被害人去跟警察提出申訴，還要報警，請警察到場處理，那這部分，其實護理師當下都有做到，沒有公權力可以直接把這個影像扣留。」，目前訴訟還在進行當中，但根據當事人說法，即便刑事方面已經定讞，但在民事訴訟中，謝姓醫檢師這邊主張，沒有照片證據也沒有散布，希望減少賠償金額。
-
-非當事律師黃柏榮說：「有沒有散布的情況下，在精神慰撫金的考量就會不一樣，所以在如果說有散布的情形，通常應該是會判賠比較多。」，偷拍案涉及台北市府多個單位，當事人捍衛自身權益尋求幫助，一次次的說明都得再次揭開傷疤，只希望相關單位給個交代，讓這些傷口慢慢癒合。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FwCeoi8dnRHE%2Fhqdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Flo-yoaXWshk%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FBsu5rBZUu7M%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ff3nNRyU3UNM%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111579.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F86%2F91%2Feb%2F05%2F8691eb05ae7ce451b7152f7a624dff4c.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111598.jpg&q=75"></div>
-
-標籤：護理長、湮滅證據、醫檢師
-
-> 原文出處：[護理長遭控放醫檢師刪偷拍證據　聯醫：有即時應變 - 綜合](https://news.cts.com.tw/cts/general/202612/202612133111599.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -534,6 +560,48 @@ Team Taiwan這次是參加第三屆的世界盃5人制棒球賽，特地飛到�
 
 
 ---
+### 何欣純首波小內閣名單出爐　張廖萬堅任副市長、最年輕局長僅28歲 - 政治
+
+*2026-12-14 10:45｜華視新聞網*
+
+何欣純首波小內閣名單出爐 張廖萬堅任副市長、最年輕局長僅28歲
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/af/cd/b9/25/afcdb925b9aa9df1459038d58004f9b5.webp" alt="(圖/翻攝自 何欣純 臉書)"></div><p align="center"><em>(圖/翻攝自 何欣純 臉書)</em></p>
+
+台中市長當選人何欣純今(14)日公布首波小內閣13人名單，副市長由教育部政務次長張廖萬堅以及前行政院國土安全辦公室主任林傑出任，秘書長由交通部公路局副局長周廷彰出任，過去柳川、綠川整治即由他推動；另外還有盧市府團隊現任地方稅務局長沈政安，是唯一獲何欣純留任政務官。
+
+何欣純公布第一波市府小內閣名單如下，副市長由張廖萬堅、林傑出任，秘書長由周廷彰出任、副秘書長李如芳、建設局長由陳永傑出任、教育局長由黃瀞儀、衛生局長由吳欣席出任，秘書處長由朱昌龍出任。
+
+而運動局長由中華職棒副秘書長蔡克斯出任，蔡克斯曾任立法院副院長蔡其昌辦公室特別助理，累積豐富的政策規劃、行政協調經驗，並於中華職棒聯盟服務多年，負責賽事經營、企業招商、品牌行銷等工作，領導中華職棒蓬勃發展成績斐然。
+
+新聞局長由林俊裕出任，年僅28歲，為此波名單中最年輕的首長，他曾任立法院副院長蔡其昌辦公室副執行長，以及在這次選戰中擔任何欣純競選總部發言人。
+
+何欣純首波小內閣也實現跨黨派攬才，經濟發展局長何怡明曾任新北市府經發局長，是台中女中、逢甲大學都市計畫學系、建築及都市計畫研究所畢業，熟悉產業政策、工業區發展與招商引資。
+
+地政局長則由現任新竹市府地政處長的何憲棋出任，同為台中出身，歷任台北縣政府地政局視導、台中縣政府地政局科長、內政部地政司視察、台中市政府地政局科長及專門委員，曾獲內政部地政貢獻獎與台中市模範公務人員，可謂經驗豐富。
+
+盧市府現任地方稅務局長沈政安則獲何欣純留任，沈政安為逢甲大學商學博士，歷任地方稅務局副局長、主任秘書、專門委員，推動智慧稅務與便民服務績效卓著，何欣純肯定其專業，期盼延續優質稅務服務，守護市民權益。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FNLk-WkjfOgk%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FaKRTIVvsYlk%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FRGL-UxyvJZg%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612133111504.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612123111246.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612113110935.jpg"></div>
+
+標籤：台中市長、內閣、何欣純、張廖萬堅
+
+> 原文出處：[何欣純首波小內閣名單出爐　張廖萬堅任副市長、最年輕局長僅28歲 - 政治](https://news.cts.com.tw/cts/politics/202612/202612143111660.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 造價5.5億！南投「玄天上帝麥克風」限時開放登塔 - 綜合
 
 *2026-12-13 18:20｜華視新聞網*
@@ -550,17 +618,17 @@ Team Taiwan這次是參加第三屆的世界盃5人制棒球賽，特地飛到�
 
 走著走著民眾逐漸適應，也開始樂在其中，不過今日這天只是暫時開放，縣府說目前仍在招標階段，後續要等民間廠商進駐後，才會正式對外開放。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FwCeoi8dnRHE%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Flo-yoaXWshk%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FNLk-WkjfOgk%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FBsu5rBZUu7M%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FaKRTIVvsYlk%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ff3nNRyU3UNM%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FRGL-UxyvJZg%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111602.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612133111602.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111601.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612133111601.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111599.jpg&q=75"></div>
 
@@ -570,23 +638,25 @@ Team Taiwan這次是參加第三屆的世界盃5人制棒球賽，特地飛到�
 
 
 ---
-### 遺失VIP演唱會門票　女粉絲查序號揪疑似侵占者 - 綜合
+### 女兒在試衣間遭偷拍！老爸「暴怒壓制」偷拍狼　22歲日籍男遭聲押 - 生活
 
-*2026-12-13 18:15｜華視新聞網*
+*2026-12-14 11:00｜華視新聞網*
 
-遺失VIP演唱會門票 女粉絲查序號揪疑似侵占者
+女兒在試衣間遭偷拍！老爸「暴怒壓制」偷拍狼 22歲日籍男遭聲押
 
-饒舌歌手Top Barry，近日在台北流行音樂中心舉行演唱會，吸引大批歌迷買票進場支持。但是有粉絲買了最貴的VIP特區，卻在入場前意外遺失，她靈機一動去排隊人群一一詢問，問到第三人時，就發現了本來屬於她的序號。雖然最終順利進場觀賞演出，但她愈想愈氣，看完演唱會後便到派出所提出侵占告訴，除了幫自己出口氣，也希望撿票賊可以乖乖記取教訓。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F93%2F54%2Fd3%2Ff7%2F9354d3f79f2debfe7f9b930e3bcba4fe.webp&q=75" alt="(圖/翻攝自 @shehg_pin Threads)"></div>
 
-一開場，就獲得滿滿尖叫聲，饒舌歌手Top Barry，近日來台開唱，不少粉絲都買票進場支持，沒想到卻有女子，在前往演唱會會場的路上搞丟了票，當事人戴小姐說：「(從路上我還有摸到到剪票口就沒有)，(去問排隊的粉絲發現自己的序號)。」
+台中市某百貨公司內的服飾店，13日傳出偷拍事件，一名22歲日籍男子涉嫌持手機在試衣間偷拍女性，一名18歲的女子看見後立刻告訴父母，其父親與熱心民眾、店員隨即上前壓制該名男子並報警。這名日籍男子被逮還大叫「No！No！No！」警方詢後送辦，檢方認定他有逃亡、反覆實行之虞，向法院聲請羈押。
 
-戴小姐在演唱會前，遺失自己花錢買來的門票相當失落，但沒想到竟有女子，拿著這張撿來的票準備進場，手腕上綁著藍色手環，戴小姐發現的時候，這名撿到門票的女子，早已完成報到，讓她相當傻眼，11日晚間，戴小姐與男友搭捷運到昆陽站，步行6分鐘，就能抵達台北流行音樂中心，沒想到因為外套口袋比較淺，門票半路掉了出來，還被其他人占為己有。
+事發在13日下午5點多，一名18歲的女子與家人在台中某百貨公司內的服飾店內逛街，拿了褲子進到試衣間試穿，沒想到抬頭一看，竟發現一支黑色手機從隔壁間上方伸過來，疑似在偷拍，女子離開試衣間後立刻告訴父母。
 
-歌曲Can't go back說：「What can I say，What can I talk，當熟悉的臉龐他對著我，我記不清多少次睡不著，可能我忘了初心是為什麼。」，雖然戴小姐後續仍有順利進場，但原本是滿懷期待，買了最貴的VIP特區，進場前卻出現這樣的插曲，心情難免受到影響。
+女子的父親相當氣憤，上前壓制這名偷拍的日籍男子，一旁熱心民眾及店員也上前幫忙，阻止日男刪除影像滅證並報警處理。男子不斷掙扎試圖逃離，還大喊「OK！OK！OK！I'm sorry I'm sorry」、「NO！NO！NO」，現場一度混亂。
 
-當事人戴小姐說：「(很傻眼掉5秒就被撿去用。」律師葉碩美說：「原買主只要拿著購票證明，或者是相關的兌換紀錄，以證明自己是所有權人，就可以對這個拾得人提出告訴。」
+警方獲報到場將這名22歲日籍男子帶回警局，查扣手機並依法移送法辦。台中地檢署認為，該名日籍男涉犯無故竊錄他人非公開之活動、無故攝錄性影像未遂等罪嫌，犯罪嫌疑重大，且有逃亡、反覆實行同一犯罪之虞，向台中地院聲請羈押。
 
-雖然撿到門票的女子，最終沒能夠僥倖入場，但這樣的行為已經觸法，戴小姐事後也經到派出所提告侵占，除了幫自己出口氣，也希望撿票賊能記取教訓。
+(圖/翻攝自 @shehg_pin Threads)
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb6%2F53%2F59%2Ff9%2Fb65359f94f1691a796c44b39ff687b9d.webp&q=75" alt="(圖/翻攝自 @shehg_pin Threads)"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
 
@@ -596,31 +666,51 @@ Team Taiwan這次是參加第三屆的世界盃5人制棒球賽，特地飛到�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FRGL-UxyvJZg%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2F17%2F92%2F49%2F9c17924940077429a61e741896d8968d.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Faf%2Fcd%2Fb9%2F25%2Fafcdb925b9aa9df1459038d58004f9b5.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611123100397.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111674.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111583.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F21%2F07%2Ffa%2F9c%2F2107fa9c253243a48a07235b118b7b24.webp&q=75"></div>
 
-標籤：演唱會、VIP、門票、侵占
+標籤：日本、百貨、偷拍、試衣間
 
-> 原文出處：[遺失VIP演唱會門票　女粉絲查序號揪疑似侵占者 - 綜合](https://news.cts.com.tw/cts/general/202612/202612133111576.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[女兒在試衣間遭偷拍！老爸「暴怒壓制」偷拍狼　22歲日籍男遭聲押 - 生活](https://news.cts.com.tw/cts/life/202612/202612143111662.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
-### 從政41年　86歲10屆嘉市副議長張榮藏退休 - 政治
+### 川普點名妻女任駐聯合國大使　伊凡卡火速婉拒 - 國際
 
-*2026-12-14 14:05｜華視新聞網*
+*2026-12-14 14:55｜華視新聞網*
 
-從政41年 86歲10屆嘉市副議長張榮藏退休
+川普點名妻女任駐聯合國大使 伊凡卡火速婉拒
 
-嘉義市政壇資深議員，從政41年，寫下「十連霸」紀錄的86歲副議長張榮藏，今年沒競選連任，確定從政壇退休，今(14)日上午市議會臨時會最後一天，議長陳姿妏特別頒贈匾額感謝他。至於外界關心的議會正副龍頭誰來選，外界認為無黨籍現任議長陳姿妏連任機會大，至於副議長人選，目前有多人被點名。
+美國總統川普在G20峰會登場前，意外談起下一任美國駐聯合國大使的人選，不只點名自己的女兒伊凡卡，就連第一夫人梅蘭妮亞也在他的考慮名單之中。
 
-嘉義市議會人員VS.正副議長說：「副議長，讚。」從議長手上接下匾額，86歲的嘉義市議會副議長張榮藏，今年沒競選連任將從政壇退休。嘉義市議會副議長張榮藏說：「卸任公職但是仍然會關心嘉義市市民的福利。」無黨籍的張榮藏是嘉義市政壇資深議員，從政41年，寫下「十連霸」紀錄，在政壇服務數十年，他說退休後還是會關心市政。
+不過伊凡卡很快就在社群平台發文，表明無意出任這項職務，現階段仍希望專注於家庭和個人事業。隨著現任駐聯合國大使瓦爾茲即將轉任白宮發言人，究竟誰會接下這項外交重任，目前還是未知數。
 
-外界也關注議會正副龍頭之爭，來看看第12屆嘉義市議員共23席，這次國民黨拿下8席，民進黨6席，無黨籍9席依然佔優勢，現任議長無黨籍陳姿妏有意爭取連任。嘉義市議會議長陳姿妏說：「他也是一位非常值得我們尊敬的議事前輩。」
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
 
-目前民進黨表態不推正副議長人選，傾向支持現任議長，投票採團進團出原則，國民黨採開放投票。至於副議長人選，外傳新當選無黨籍洪斐昭、連任的無黨議員李忠曆、新當選市長黃敏惠姪子無黨黃政融，與藍營連任的議員郭定緯，都被點名，最後由誰出線還有待觀察。
+日本參議院通過減稅法案 消費稅將首度調降
+
+「嵐」成日本年度漢字 反映男團告別、颱風侵襲
+
+美駐希臘大使「季伏爾」爆醜聞恐遭拔 川普：我們不高興
+
+澳洲邦代海灘槍擊案滿週年 代理總理誓言根除反猶太主義
+
+南韓戒嚴案首例定讞 前內政部長李祥敏涉內亂罪遭判9年
+
+川普稱美國可能對伊朗發動攻勢 徹底解決這一切
+
+聯合國會議審查川普任內人權紀錄 美國再缺席挨批
+
+微軟當機取消逾250航班 印度靛藍航空營運漸回穩
+
+70歲老婦不服執法 遭員警噴灑辣椒水.多次電擊
+
+G20峰會邁阿密登場 川普將在自家俱樂部迎各國領袖
+
+高市早苗紐約會川普 美中峰會前協調對中認知
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
 
@@ -630,15 +720,11 @@ Team Taiwan這次是參加第三屆的世界盃5人制棒球賽，特地飛到�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FRGL-UxyvJZg%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F04%2Ff6%2Fe8%2F57%2F04f6e857e61a1befebb606a2f11d97ee.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610133089473.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111775.jpg&q=75"></div>
+標籤：美國、聯合國、大使、婉拒、川普、伊凡卡
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111774.jpg&q=75"></div>
-
-標籤：退休、議員、張榮藏
-
-> 原文出處：[從政41年　86歲10屆嘉市副議長張榮藏退休 - 政治](https://news.cts.com.tw/cts/politics/202612/202612143111776.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[川普點名妻女任駐聯合國大使　伊凡卡火速婉拒 - 國際](https://news.cts.com.tw/cts/international/202612/202612143111791.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -660,17 +746,17 @@ Team Taiwan這次是參加第三屆的世界盃5人制棒球賽，特地飛到�
 
 對此，北市都發局回應，設計監造費及工程費分別於114年及115年，經平均地權基金管理委員會審議通過，市府也已經於115年5月主動函知議會，絕無以小金庫規避議會監督情事，信義區遮陽傘，從預算審查到施工品質，持續引發市政攻防。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FwCeoi8dnRHE%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Flo-yoaXWshk%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FNLk-WkjfOgk%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FBsu5rBZUu7M%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FaKRTIVvsYlk%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ff3nNRyU3UNM%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FRGL-UxyvJZg%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111775.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111766.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612143111766.jpg"></div>
 
 標籤：北市府、遮陽傘、焊痕
 
@@ -692,15 +778,15 @@ Team Taiwan這次是參加第三屆的世界盃5人制棒球賽，特地飛到�
 
 員工在菜園裡忙著採收，車板上堆了滿滿高麗菜，本來要開放給民眾自採，但因土壤太濕擔心安危，才改由員工採收便宜販售，后里區高麗菜園老闆說：「要趕快把它處理掉，我少賺一點，趕快賣給這些鄉親。」高麗菜價跌，農民開放自採或便宜販售，不只省了運送成本，也讓民眾體驗農夫樂趣，一舉兩得。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FwCeoi8dnRHE%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Flo-yoaXWshk%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FNLk-WkjfOgk%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FBsu5rBZUu7M%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FaKRTIVvsYlk%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ff3nNRyU3UNM%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FRGL-UxyvJZg%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111601.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612133111601.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111599.jpg&q=75"></div>
 
@@ -718,13 +804,13 @@ Team Taiwan這次是參加第三屆的世界盃5人制棒球賽，特地飛到�
 
 滅火器攻蛋最終場！歌迷熱情喊「加班」 連兩場喊出二安
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fa3%2F60%2F86%2Fa2%2Fa36086a2e5bdff2e3a55e640c813c67f.webp&q=75" alt="圖 / 火氣音樂 提供"></div><p align="center"><em>圖 / 火氣音樂 提供</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/a3/60/86/a2/a36086a2e5bdff2e3a55e640c813c67f.webp" alt="圖 / 火氣音樂 提供"></div><p align="center"><em>圖 / 火氣音樂 提供</em></p>
 
 金曲最佳樂團滅火器「ON FIRE DAY 2026 滅火器高雄巨蛋演唱會」邁入第二日，在主唱楊大正清唱「時間是三點半，南下的長途暝車」歌聲中展開，萬名樂迷在〈長途夜車〉合唱中跟著滅火器重返 26 年前，位於高雄巨蛋旁的母校三民家商出發的這段旅程。緊接著，〈站在這裡〉在貝斯手皮皮的跳躍帶動下全場跳翻，樂迷在〈人生〉歌曲中跟著節奏興奮揮舞毛巾，點燃故鄉高雄樂迷的熱血。
 
 演出中團員們在台上聊起少年回憶，大正、宇辰、皮皮輪流分享，「當時我們三個高中同學，一路走到現在走了 26 年。」並開玩笑指鼓手柯光：「不包含後面這個年輕帥哥啦！當時他還在『媽媽十塊』！」大正感性分享，「那時候我們每天都在隔壁那個學校上課、當學生，一起有同樣的夢想，卻從來沒想過當時還是菱角田的這個地方，會長出一座巨蛋體育館，然後在 26 年後，我們一起回到夢想最開始的地方。」 圖 / 火氣音樂 提供
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fa4%2Fb5%2F0c%2Ff4%2Fa4b50cf45309104b9d32dab76710dce3.webp&q=75" alt="圖 / 火氣音樂 提供"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/a4/b5/0c/f4/a4b50cf45309104b9d32dab76710dce3.webp" alt="圖 / 火氣音樂 提供"></div>
 
 主唱大正表示「今天是北高巨蛋的最後一場，也是我的家人唯一有來的一場，我媽媽有來、舅舅也有來。」大正分享自己會開始唱歌其實和舅舅很有關係，當時舅舅家有一台卡拉OK機，那時很常唱張學友的〈情書〉，大正笑說「剛剛在後台有看到張學友的海報，現在可以跟他在一樣的場地開唱，很值得鼓勵吧！」接著以描寫親情的〈心內話〉獻給家人，並以〈家和萬事興〉獻給每一位女性，也特別要獻給到場支持的母親。
 
@@ -744,21 +830,21 @@ Team Taiwan這次是參加第三屆的世界盃5人制棒球賽，特地飛到�
 
 安可最後一首歌〈繼續向前行〉結束後，滅火器在歌迷熱烈的呼喊中，回到台上二安，接連演唱多首成團初期作品〈今天喝酒了〉、〈惡夢9125〉、〈天鳥〉、〈你家爆炸我沒有哭〉，還驚喜為現場歌迷唱生日快樂歌，為北高雙蛋最終場的高雄巨蛋演出劃下圓滿感動的句點。 圖 / 火氣音樂 提供
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F13%2Fd2%2F39%2Fd7%2F13d239d7b9ab7fb363a77a11d64662e3.webp&q=75" alt="圖 / 火氣音樂 提供"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/13/d2/39/d7/13d239d7b9ab7fb363a77a11d64662e3.webp" alt="圖 / 火氣音樂 提供"></div>
 
 滅火器 12/12 實體發行第七張專輯《你也是夢想家 START to have a dream》，也搶先在高雄巨蛋宣布即將在明年（2027）5/29 高雄 LIVE WAREHOUSE、6/5 台中 Legacy、6/12 台北 Legacy TERA 展開專輯巡迴演出，新專輯則將在 1/1 正式上架數位串流平台。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FwCeoi8dnRHE%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Flo-yoaXWshk%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FNLk-WkjfOgk%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FBsu5rBZUu7M%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FaKRTIVvsYlk%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ff3nNRyU3UNM%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FRGL-UxyvJZg%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111499.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612133111499.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612123111417.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612123111417.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111775.jpg&q=75"></div>
 
@@ -774,21 +860,21 @@ Team Taiwan這次是參加第三屆的世界盃5人制棒球賽，特地飛到�
 
 「蓬萊米百年特展暨市集活動」11/28-29華山盛大登場
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F89%2F52%2F0b%2F62%2F89520b628c0b337376a3cf5b00a22a9c.webp&q=75" alt="蓬萊米百年特展暨市集活動"></div><p align="center"><em>蓬萊米百年特展暨市集活動</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/89/52/0b/62/89520b628c0b337376a3cf5b00a22a9c.webp" alt="蓬萊米百年特展暨市集活動"></div><p align="center"><em>蓬萊米百年特展暨市集活動</em></p>
 
 從1926年育成的第一粒蓬萊米，到如今餐桌上不可或缺的熱飯，蓬萊米在今年迎來百年里程碑。農業部特別以「一粒米的時代行旅」為題，於11月28日至29日在臺北華山1914文創園區東2C及東2D館推出「蓬萊米百年特展暨市集活動」。農業部胡忠一次長指出，臺灣稻米已從提升量產，蛻變為追求極致口感，近年來更積極導入AI科技，以因應氣候變遷；臺灣米風味口感同時也深受日本消費者的喜愛，114年更外銷逾萬噸支援日本缺糧危機。胡次長表示，本次特展除展現稻米世紀育種脈絡，現場更規劃食米教育互動體驗、「精饌米獎」品牌米試吃，並集結優質米糧業者舉辦市集活動，誠摯邀請國人於週末投完票後，前往共同見證臺灣米食百年的傳承與榮耀。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff3%2F45%2Ffb%2F33%2Ff345fb334b882271c21e7c71d147b120.webp&q=75" alt="光影長廊探索百年蓬萊米的演進"></div><p align="center"><em>光影長廊探索百年蓬萊米的演進</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/f3/45/fb/33/f345fb334b882271c21e7c71d147b120.webp" alt="光影長廊探索百年蓬萊米的演進"></div><p align="center"><em>光影長廊探索百年蓬萊米的演進</em></p>
 
 農業部說明，本次特展在華山園區精心規劃四大核心展區與寓教於樂的互動體驗，非常適合全家大小及親子一同前來探索學習。展覽首先引領民眾穿越第一展區「時代的演進」，回顧蓬萊米自1926年定名，見證從以前「能吃飽」就好，到現在追求「香Q好吃」，看似平常的白飯，藏著無數人的智慧與汗水；第二展區「土地、農民與生活」透過傳統農耕機具實體展示，重現早期鄰舍互助與順應節氣的農村生活記憶；第三展區「從田裡到餐桌」則呈現稻穀蛻變為米飯的過程，現場打造古早「割稻飯」打卡場景，並規劃精饌米獎好米試吃活動，外食族民眾在外用餐時認明「臺灣米標章」，即可輕鬆吃到品質新鮮的優質國產米，為日常飲食健康把關。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F80%2F32%2F2a%2F8c%2F80322a8ca429cd0d7819135d4f4b25c7.webp&q=75" alt="現場有親子共學互動闖關任務"></div><p align="center"><em>現場有親子共學互動闖關任務</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/80/32/2a/8c/80322a8ca429cd0d7819135d4f4b25c7.webp" alt="現場有親子共學互動闖關任務"></div><p align="center"><em>現場有親子共學互動闖關任務</em></p>
 
 至於第四展區「蓬萊米科技發展區」，則呈現全國農業試驗所及七大農業改良場以現代科技守護稻米的成果，讓每一口飯更好吃、更友善環境，包括面對極端氣候，育出更耐熱、節水的新品種，利用無人機、AI智慧監測與智慧水門落實精準控水，達到省水減碳；以及推出義式燉飯米、清酒專用米與多元米烘焙製品等，讓米食成為您我飲食日常。為了吸引更多親子共學，現場將推出「時空米粒集章護照」闖關任務，只要在展區完成農業趣味問答集滿印章，或參加「蓬萊米大搜查」化身米糧偵探尋找指定打卡線索並拍照上傳Facebook，即可至服務台兌換精美限量米禮，讓小朋友玩得開心、滿載而歸！
 
 除了四大主題展區外，米糧市集更是本次百年盛會不容錯過的焦點。全臺各地優質好米、純米製成的米蛋糕、米漢堡、米鳳梨酥、米蛋捲及各式米點心伴手禮，提供消費者一站式購足在地好米的絕佳機會。為實質回饋支持國產優質好米的民眾，農業部特別規劃「市集消費滿額贈」超值優惠活動，凡於市集各攤位消費累積達到指定門檻，憑消費憑證即可兌換限量好禮！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F10%2F17%2F35%2F24%2F10173524ab5079c7211f8d0bea4578dd.webp&q=75" alt="米糧市集"></div><p align="center"><em>米糧市集</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/10/17/35/24/10173524ab5079c7211f8d0bea4578dd.webp" alt="米糧市集"></div><p align="center"><em>米糧市集</em></p>
 
 11月28日至29日適逢週末假期，民眾在投下神聖一票、履行公民權利之餘，歡迎攜家帶眷相約華山1914文創園區，共同見證蓬萊米走過百年的璀璨歷程，親身感受臺灣稻作一路走來的科技進程與豐碩研發成果，並力挺在地辛勤耕耘的稻農與優質品牌，把產地直送的優質米糧與安心美味打包帶回家！
 
@@ -800,51 +886,13 @@ Team Taiwan這次是參加第三屆的世界盃5人制棒球賽，特地飛到�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FRGL-UxyvJZg%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611253105022.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202611/202611253105022.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202610%2F202610223092826.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202610/202610223092826.jpg"></div>
 
 標籤：蓬萊米
 
 > 原文出處：[「蓬萊米百年特展暨市集活動」11/28-29華山盛大登場 - 產業](https://news.cts.com.tw/cts/pr/202612/202612143111689.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 大胃王YTR「30秒吃烤雞」挑戰失敗！　店家挨批還被騷擾：已請警察處理 - 生活
-
-*2026-12-14 14:28｜華視新聞網*
-
-大胃王YTR「30秒吃烤雞」挑戰失敗！ 店家挨批還被騷擾：已請警察處理
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F45%2F39%2F2c%2F6a%2F45392c6a55e7a16c7b91086c24bd4adb.webp&q=75" alt="圖／翻攝YouTube吃貨豪豪"></div><p align="center"><em>圖／翻攝YouTube吃貨豪豪</em></p>
-
-大胃王YouTuber「吃貨豪豪」近日參加一家位在基隆的餐廳所舉辦的「30秒吃烤雞」挑戰，只要在規定時間內吃完，店家就免費請吃烤雞。不過，後來豪豪還是挑戰失敗，但店家仍決定請他。怎料，影片公布後，疑似出現一些不理智的粉絲，被店家指控不停撥打騷擾電話，目前業者已找警方介入處理，並發文反擊酸民。
-
-豪豪日前聽聞活動後，特地前往拍片參加挑戰，根據規則，參賽人必須在30秒吃完一隻烤雞，而豪豪最後沒能成功，總共花了7分鐘才吃完。由於他是第一位參賽者，因此業者表明，願意請吃這隻520元的烤雞，並拜託豪豪幫忙宣傳。
-
-然而，影片一出，不少觀眾則質疑活動設計，痛批業者「根本故意讓人吃不完來付錢」、「店家真的很誇張！店家自己試試看有可能嗎」，事件持續發酵，還疑似出現不理智的網友，不僅涉及網路霸凌，還有不停撥打電話騷擾，讓業者忍無可忍。
-
-業者隨即透過粉專發文表示，大家都很關注挑戰30秒失敗，但卻忽略豪豪說烤雞很好吃。針對活動設計的質疑，業者解釋，老闆是期待能看到中國自媒體創作者吳半飽來參加，透露遊戲其實是為其設計，分享到對方曾用20秒吸完一隻雞，甚至只需要1秒鐘就能吸完一隻雞腿，因此令老闆讚嘆不已。
-
-業者也說，謝謝豪豪的影片，直呼太有影響力，雖然粉絲的反應很激動，但相信他本人是充滿善意的。業者強調沒有為難任何人，大家都是知道規則自願參與，失敗沒關係，人生本來就是要勇敢克服困難，但豪粉的報復性留言應該也會讓所有店家警惕，相關行為除了網路霸凌，還有不停騷擾電話。對此，業者透露，已經讓警察幫忙處理，呼籲大家謹慎言行。
-
-業者也提醒，公然毀謗和侮辱具有刑事責任，呼籲粉絲維持良好家教，「你們的行為可能會讓豪豪成為所有店家的拒絕往來戶，豪豪不是不知道規則難度來挑戰的，失敗要有風度，不是讓粉絲來任性報復。為什麼店家不能設計艱難的挑戰？有影響到你們的人生嗎？你考不上台大都是台大的錯嗎？」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FwCeoi8dnRHE%2Fhqdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Flo-yoaXWshk%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FBsu5rBZUu7M%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ff3nNRyU3UNM%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F7a%2Ff6%2F7e%2Fc5%2F7af67ec51d82b4bf441f37f4172a54f2.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111775.jpg&q=75"></div>
-
-標籤：大胃王、挑戰、烤雞、YouTube、網紅
-
-> 原文出處：[大胃王YTR「30秒吃烤雞」挑戰失敗！　店家挨批還被騷擾：已請警察處理 - 生活](https://news.cts.com.tw/cts/life/202612/202612143111784.html)｜授權：版權屬中華電視股份有限公司及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -958,13 +1006,13 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75" alt="放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FwCeoi8dnRHE%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Flo-yoaXWshk%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FNLk-WkjfOgk%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FBsu5rBZUu7M%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FaKRTIVvsYlk%2Fmaxresdefault.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ff3nNRyU3UNM%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FRGL-UxyvJZg%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
 
@@ -1064,9 +1112,9 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111602.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612133111602.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111601.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612133111601.jpg"></div>
 
 標籤：宜蘭、環境、博覽會、永續
 

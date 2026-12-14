@@ -1,3 +1,15 @@
+### Germany news: Merz calls on Xi to help end Ukraine conflict
+
+*2026-12-14 07:32*
+
+Ahead of the G20 summit, the chancellor has urged the Chinese president to use his influence on Moscow over its invasion of Ukraine. A commission on the rental situation is due to present its findings. DW has more
+
+標籤：News
+
+> 原文出處：[Germany news: Merz calls on Xi to help end Ukraine conflict](https://www.dw.com/en/germany-news-merz-calls-on-xi-to-help-end-ukraine-conflict/live-80214903?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### India news: Modi arrives in Miami for G20
 
 *2026-12-14 06:27*
@@ -58,7 +70,7 @@ Paul Martin, who was one of Canada's most important finance ministers, has died 
 
 
 ---
-### World leaders prepare for G20 summit in Miami
+### G20: World leaders double down on diplomacy before summit begins
 
 *2026-12-14 01:51*
 
@@ -66,7 +78,7 @@ US President Donald Trump is hosting world leaders for the G20 summit in Miami. 
 
 標籤：News
 
-> 原文出處：[World leaders prepare for G20 summit in Miami](https://www.dw.com/en/world-leaders-prepare-for-g20-summit-in-miami/live-80214236?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[G20: World leaders double down on diplomacy before summit begins](https://www.dw.com/en/g20-world-leaders-double-down-on-diplomacy-before-summit-begins/live-80214236?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -883,18 +895,6 @@ The World Economic Forum has announced Christine Lagarde as its choice to head t
 標籤：News
 
 > 原文出處：[Christine Lagarde elected to head WEF in Davos, as ECB stint wraps up](https://www.dw.com/en/christine-lagarde-elected-to-head-wef-in-davos-as-ecb-stint-wraps-up/a-80146521?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Crete: Protests as more and more refugees arrive from Libya
-
-*2026-12-04 18:33*
-
-Crete has increasingly become a hub for migration out of Libya. Politicians and residents are at odds over the establishment of new reception centers on the island.
-
-標籤：World
-
-> 原文出處：[Crete: Protests as more and more refugees arrive from Libya](https://www.dw.com/en/crete-protests-as-more-and-more-refugees-arrive-from-libya/a-80144661?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---

@@ -1,3 +1,15 @@
+### Germany news: Merz calls on Xi to help end Ukraine conflict
+
+*2026-12-14 07:32*
+
+Ahead of the G20 summit, the chancellor has urged the Chinese president to use his influence on Moscow over its invasion of Ukraine. A commission on the rental situation is due to present its findings. DW has more
+
+標籤：News
+
+> 原文出處：[Germany news: Merz calls on Xi to help end Ukraine conflict](https://www.dw.com/en/germany-news-merz-calls-on-xi-to-help-end-ukraine-conflict/live-80214903?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### India news: Modi arrives in Miami for G20
 
 *2026-12-14 06:27*
@@ -58,7 +70,7 @@ Paul Martin, who was one of Canada's most important finance ministers, has died 
 
 
 ---
-### World leaders prepare for G20 summit in Miami
+### G20: World leaders double down on diplomacy before summit begins
 
 *2026-12-14 01:51*
 
@@ -66,7 +78,7 @@ US President Donald Trump is hosting world leaders for the G20 summit in Miami. 
 
 標籤：News
 
-> 原文出處：[World leaders prepare for G20 summit in Miami](https://www.dw.com/en/world-leaders-prepare-for-g20-summit-in-miami/live-80214236?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[G20: World leaders double down on diplomacy before summit begins](https://www.dw.com/en/g20-world-leaders-double-down-on-diplomacy-before-summit-begins/live-80214236?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -583,15 +595,3 @@ The small eastern state of Saxony-Anhalt is now making history as the AfD takes 
 標籤：Germany
 
 > 原文出處：[AfD in charge: What will change in Saxony-Anhalt?](https://www.dw.com/en/afd-in-charge-what-will-change-in-saxony-anhalt/a-80164897?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Who owns what? Humboldt Forum explores responsibility issues
-
-*2026-12-08 14:41*
-
-Amid complex restitution debates, Berlin's Humboldt Forum launches reflections on ownership with its new thematic focus, "Mine. Yours. Ours!?."
-
-標籤：Culture
-
-> 原文出處：[Who owns what? Humboldt Forum explores responsibility issues](https://www.dw.com/en/who-owns-what-humboldt-forum-explores-responsibility-issues/a-80158150?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾｜自動轉載整理，如有出入以原文為準

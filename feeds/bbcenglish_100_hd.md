@@ -1,10 +1,10 @@
-### Woman raped by strangers after husband drugged her, tells BBC it could happen to anyone
+### Woman raped by strangers after husband drugged her tells BBC it could happen to anyone
 
 *2026-12-14 06:00*
 
 In an exclusive interview with BBC Newsnight, Joanne Young, who was also raped by her husband, says she previously thought her 20-year marriage had been "happy".
 
-> 原文出處：[Woman raped by strangers after husband drugged her, tells BBC it could happen to anyone](https://www.bbc.co.uk/news/articles/c3grek95n90xo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[Woman raped by strangers after husband drugged her tells BBC it could happen to anyone](https://www.bbc.co.uk/news/articles/c3grek95n90xo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -15,6 +15,16 @@ In an exclusive interview with BBC Newsnight, Joanne Young, who was also raped b
 The mother tells BBC Newsnight she never suspected her husband's sexual abuse, and that what happened to her "could happen to anybody".
 
 > 原文出處：[Watch Joanne Young in BBC interview: 'I could have died'](https://www.bbc.co.uk/news/videos/c6x2ern0j8r9o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Burnham will call out Putin if he joins G20 via video
+
+*2026-12-14 01:18*
+
+The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.
+
+> 原文出處：[Burnham will call out Putin if he joins G20 via video](https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -68,16 +78,6 @@ Dozens are believed to be trapped as the quake in Gansu collapsed buildings and 
 
 
 ---
-### Kane wins BBC Sports Personality of the Year 2026
-
-*2026-12-13 19:42*
-
-England captain Harry Kane is named BBC Sports Personality of the Year and Men's Footballer of the Year 2026.
-
-> 原文出處：[Kane wins BBC Sports Personality of the Year 2026](https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
 ### Anthropic boss says 'we don't know how' AI models work
 
 *2026-12-14 04:45*
@@ -128,13 +128,13 @@ G20 summit tensions and Harry Kane's top sports honour make headlines in Monday'
 
 
 ---
-### A plea that moved the PM - Goodburn wins Helen Rollason award
+### A plea that moved the PM - Archie Goodburn wins Helen Rollason award
 
 *2026-12-13 20:18*
 
 Archie Goodburn is presented the Helen Rollason Award after his impassioned plea to the Prime Minister to invest more into brain cancer research.
 
-> 原文出處：[A plea that moved the PM - Goodburn wins Helen Rollason award](https://www.bbc.co.uk/sport/swimming/articles/cw8r72n8n58lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+> 原文出處：[A plea that moved the PM - Archie Goodburn wins Helen Rollason award](https://www.bbc.co.uk/sport/swimming/articles/cw8r72n8n58lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -145,6 +145,16 @@ Archie Goodburn is presented the Helen Rollason Award after his impassioned plea
 Find out who was honoured at the BBC Sports Personality of the Year 2026 awards show.
 
 > 原文出處：[All of the winners from Sports Personality 2026](https://www.bbc.co.uk/sport/articles/cwp9dl3j21rjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### Kane wins BBC Sports Personality of the Year 2026
+
+*2026-12-13 19:42*
+
+England captain Harry Kane is named BBC Sports Personality of the Year and Men's Footballer of the Year 2026.
+
+> 原文出處：[Kane wins BBC Sports Personality of the Year 2026](https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -175,16 +185,6 @@ Fifteen people tell a BBC investigation they've paid thousands for garden rooms 
 The comedians starred in the successful Monty Python troupe, but in recent years reports have emerged of a falling out.
 
 > 原文出處：[Michael Palin 'not sure truce is possible' over John Cleese and Eric Idle feud](https://www.bbc.co.uk/news/articles/cj752gxznryxo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Burnham rejects claims his Man City dealings look 'dodgy'
-
-*2026-12-13 21:00*
-
-The PM says he has acted with "full transparency" in declaring the events he attended during his time as Mayor of Greater Manchester.
-
-> 原文出處：[Burnham rejects claims his Man City dealings look 'dodgy'](https://www.bbc.co.uk/news/articles/cry86zpj7vy5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -268,6 +268,16 @@ Manchester United are facing up to the real prospect of being bottom of the Prem
 
 
 ---
+### Bills deny Packers as 49ers book play-off spot - NFL week 14
+
+*2026-12-14 07:12*
+
+The Buffalo Bills bounce back to beat the Green Bay Packers while the San Francisco 49ers become the first team to book their spot in the NFL play-offs.
+
+> 原文出處：[Bills deny Packers as 49ers book play-off spot - NFL week 14](https://www.bbc.co.uk/sport/american-football/articles/c6m25rl79my2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### Aston Martin ditch sponsor that supplies Israeli army
 
 *2026-12-13 21:14*
@@ -275,6 +285,16 @@ Manchester United are facing up to the real prospect of being bottom of the Prem
 Aston Martin has ended its sponsorship contract with a company that makes drones for the Israeli army.
 
 > 原文出處：[Aston Martin ditch sponsor that supplies Israeli army](https://www.bbc.co.uk/sport/formula1/articles/c6zxvznrkvpko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
+### 'Brain team & the professor' - how Hull City are defying the odds
+
+*2026-12-14 06:41*
+
+As Hull City prepare to host Tottenham on Monday, BBC Sport looks at how the Tigers have defied the odds since winning promotion to the Premier League.
+
+> 原文出處：['Brain team & the professor' - how Hull City are defying the odds](https://www.bbc.co.uk/sport/football/articles/cvkg50wd413ko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -295,23 +315,3 @@ Match of the Day pundit Danny Murphy explains why he is confident Aston Villa's 
 English pair Alex Fitzpatrick and Lottie Woad finish 28 under to win the 2026 Grant Thornton Invitational.
 
 > 原文出處：[England's Fitzpatrick and Woad win Grant Thornton Invitational](https://www.bbc.co.uk/sport/golf/articles/c8dx15nd75zko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 'Brain team & the professor' - how Hull City are defying the odds
-
-*2026-12-14 06:41*
-
-As Hull City prepare to host Tottenham on Monday, BBC Sport looks at how the Tigers have defied the odds since winning promotion to the Premier League.
-
-> 原文出處：['Brain team & the professor' - how Hull City are defying the odds](https://www.bbc.co.uk/sport/football/articles/cvkg50wd413ko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### Resilient Rangers end trophy famine - now they hope feast will follow
-
-*2026-12-13 19:35*
-
-It wasn't easy, but Rangers ended their three-year trophy drought by showing their personality, writes Tom English.
-
-> 原文出處：[Resilient Rangers end trophy famine - now they hope feast will follow](https://www.bbc.co.uk/sport/football/articles/c6n0l714y2evo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾｜自動轉載整理，如有出入以原文為準

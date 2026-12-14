@@ -2974,6 +2974,70 @@ Commerce Building view from Mall 2
 
 
 ---
+### 俄总统特别代表：美国参与乌克兰谈判将取得进展
+
+*2026-12-14 15:30｜俄罗斯卫星通讯社*
+
+LiveInternet counter /LiveInternet
+
+https://sputniknews.cn/20261214/1074648233.html
+
+俄总统特别代表：美国参与乌克兰谈判将取得进展
+
+俄罗斯总统负责对外投资和经济合作事务的特别代表、俄罗斯直接投资基金总裁基里尔·德米特里耶夫表示，美国参与乌克兰谈判有助于取得进展。 2026年12月14日, 俄罗斯卫星通讯社
+
+2026-12-14T15:30+0800
+
+https://cdn.sputniknews.cn/img/07e9/03/14/1064589791_0:110:1024:686_1920x0_80_0_0_9b87b20208343a339548fbf82591a214.jpg
+
+阿联酋《国家报》（The National）援引德米特里耶夫的话报道称：该报指出，德米特里耶夫并未具体说明和平计划的具体内容是什么。德米特里耶夫出席了在迈阿密举行的二十国集团（G20）投资周，这是一个主权财富基金负责人和主要投资者讨论全球经济未来以及主要大国合作的国际平台。
+
+https://sputniknews.cn/20261209/1074545259.html
+
+feedback.cn@sputniknews.com
+
+MIA „Rossiya Segodnya“
+
+https://cdn.sputniknews.cn/img/07e9/03/14/1064589791_109:0:1024:686_1920x0_80_0_0_ac8a29105cd8ce655cafdf424ef2e6c0.jpg
+
+© Sputnik / Alexander Vilf
+
+俄罗斯直接投资基金总裁基里尔•德米特里耶夫
+
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/03/14/1064589791_0:110:1024:686_1920x0_80_0_0_9b87b20208343a339548fbf82591a214.jpg?w=1200&ssl=1&quality=75" alt="俄罗斯直接投资基金总裁基里尔•德米特里耶夫 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>俄罗斯直接投资基金总裁基里尔•德米特里耶夫 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+
+俄罗斯总统负责对外投资和经济合作事务的特别代表、俄罗斯直接投资基金总裁基里尔·德米特里耶夫表示，美国参与乌克兰谈判有助于取得进展。
+
+阿联酋《国家报》（The National）援引德米特里耶夫的话报道称：
+
+“我们相信，通过共同合作并遵守美国总统唐纳德·总统和平计划中的一些要点，我们可以在乌克兰和人道主义问题上的接触方面取得重大进展。”
+
+该报指出，德米特里耶夫并未具体说明和平计划的具体内容是什么。
+
+德米特里耶夫出席了在迈阿密举行的二十国集团（G20）投资周，这是一个主权财富基金负责人和主要投资者讨论全球经济未来以及主要大国合作的国际平台。
+
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/0c/0f/1068886286_0:0:1281:513_1920x0_80_0_0_acde6d5fe6063f9f44d1b2fb05836ec6.jpg?w=1200&ssl=1&quality=75" alt="美国知名经济学家杰弗里·萨克斯 - 俄罗斯卫星通讯社, 1920, 09.12.2026"></div><p align="center"><em>美国知名经济学家杰弗里·萨克斯 - 俄罗斯卫星通讯社, 1920, 09.12.2026</em></p>
+
+美国经济学家：俄罗斯在乌克兰冲突谈判中具有强势地位
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+
+© 2026 Sputnik (卫星社) 所有权利均受保护 18+
+
+京公网安备11010502053235号
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fsites%2Fcn%2Fcn-license.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Floader.svg&q=75"></div>
+
+標籤：俄罗斯、美国、乌克兰、谈判
+
+> 原文出處：[俄总统特别代表：美国参与乌克兰谈判将取得进展](https://sputniknews.cn/20261214/1074648233.html)｜授權：版權屬俄羅斯衛星通訊社（Rossiya Segodnya）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 美媒：美国多次要求欧洲让泽连斯基听话少发表反俄言论
 
 *2026-12-14 14:57｜俄罗斯卫星通讯社*
@@ -2988,7 +3052,7 @@ https://sputniknews.cn/20261214/1074648107.html
 
 2026-12-14T14:57+0800
 
-https://cdn.sputniknews.cn/img/07ea/02/19/1069902846_0:67:1200:742_1920x0_80_0_0_8fd34e69a622948152cea4e2cc818bcf.jpg
+https://cdn.sputniknews.cn/img/07ea/02/19/1069902846_0:67:1200:742_1920x0_80_0_0_fd7ea5477daa42049e011799d2f7b5a8.jpg.webp
 
 最近几周，美国加强了外交努力，以解决乌克兰冲突。美国总统特使史蒂夫·威特科夫和贾里德·库什纳与俄罗斯、乌克兰和欧洲国家的代表举行了一系列会晤。俄罗斯总统弗拉基米尔·普京此前曾多次表示，俄罗斯希望通过和平方式尽快结束在乌克兰的敌对行动。尽管莫斯科已做好谈判准备，但普京指出，他没有看到基辅政权有谈判的意愿。
 
@@ -2998,11 +3062,11 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07ea/02/19/1069902846_95:0:1162:800_1920x0_80_0_0_86f2e12ca6d2e3cef042a40efbea9010.jpg
+https://cdn.sputniknews.cn/img/07ea/02/19/1069902846_95:0:1162:800_1920x0_80_0_0_0cf22a4ecf60f5e32ed1fe7446c185e9.jpg.webp
 
 © AP Photo / Evgeniy Maloletka
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F19%2F1069902846_0%3A67%3A1200%3A742_1920x0_80_0_0_8fd34e69a622948152cea4e2cc818bcf.jpg&q=75" alt="弗拉基米尔·泽连斯基 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>弗拉基米尔·泽连斯基 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/02/19/1069902846_0:67:1200:742_1920x0_80_0_0_fd7ea5477daa42049e011799d2f7b5a8.jpg.webp?w=1200&ssl=1&quality=75" alt="弗拉基米尔·泽连斯基 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>弗拉基米尔·泽连斯基 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 彭博社援引知情人士的话报道称，美国官员私下批评欧洲官员对俄罗斯的一些评论，并多次呼吁他们“约束”泽连斯基在公开场合发表的言论。
 
@@ -3012,7 +3076,7 @@ https://cdn.sputniknews.cn/img/07ea/02/19/1069902846_95:0:1162:800_1920x0_80_0_0
 
 俄罗斯总统弗拉基米尔·普京此前曾多次表示，俄罗斯希望通过和平方式尽快结束在乌克兰的敌对行动。尽管莫斯科已做好谈判准备，但普京指出，他没有看到基辅政权有谈判的意愿。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0a%2F13%2F1073679148_0%3A145%3A3071%3A1373_1920x0_80_0_0_8eaee5b938192a810492278537b83ff0.jpg&q=75" alt="泽连斯基 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>泽连斯基 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0a/13/1073679148_0:145:3071:1373_1920x0_80_0_0_0858748e4f362685e134180508ebf815.jpg.webp?w=1200&ssl=1&quality=75" alt="泽连斯基 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>泽连斯基 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
 
 媒体：欧洲官员曾力促泽连斯基出席G20峰会 但未能如愿
 
@@ -3048,7 +3112,7 @@ https://sputniknews.cn/20261214/1074643044.html
 
 2026-12-14T11:53+0800
 
-https://cdn.sputniknews.cn/img/07ea/03/04/1070048516_0:0:3072:1728_1920x0_80_0_0_55d6ec33eb83fe660637cff6b9d3f244.jpg.webp
+https://cdn.sputniknews.cn/img/07ea/03/04/1070048516_0:0:3072:1728_1920x0_80_0_0_630ee47079b8495969a8bfc9320855e6.jpg
 
 此前，互联网上出现马克龙与英国首相伯纳姆的通话记录，两人讨论了拖延谈判进程、将乌克兰冲突延长至2029年的意图，以及夺取加里宁格勒和克里米亚、剥夺俄罗斯通往地中海出海口等问题。 俄罗斯联邦安全会议副主席梅德韦杰夫在评论该通话记录时，将马克龙和伯纳姆的立场称为“动物性的纳粹主义”。俄罗斯外交部发言人扎哈罗娃则将通话记录内容称为“极端的沙文主义”。
 
@@ -3058,11 +3122,11 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07ea/03/04/1070048516_0:0:2732:2048_1920x0_80_0_0_883cddffe1a53df17b058d9bd9e0eac3.jpg.webp
+https://cdn.sputniknews.cn/img/07ea/03/04/1070048516_0:0:2732:2048_1920x0_80_0_0_36285c9884097b1603ab69677bba1627.jpg
 
 国际, 欧洲, 法国, 双边关系, 俄罗斯
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F03%2F04%2F1070048516_0%3A0%3A3072%3A1728_1920x0_80_0_0_55d6ec33eb83fe660637cff6b9d3f244.jpg.webp&q=75" alt="欧洲议员：马克龙是俄法关系紧张的主要推手 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>欧洲议员：马克龙是俄法关系紧张的主要推手 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F03%2F04%2F1070048516_0%3A0%3A3072%3A1728_1920x0_80_0_0_630ee47079b8495969a8bfc9320855e6.jpg&q=75" alt="欧洲议员：马克龙是俄法关系紧张的主要推手 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>欧洲议员：马克龙是俄法关系紧张的主要推手 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 俄罗斯卫星通讯社巴黎12月14日电 法国欧洲议会议员蒂埃里·马里亚尼向卫星通讯社表示，加剧俄法紧张关系的正是法国总统马克龙，其言论日益前后矛盾。
 
@@ -3072,7 +3136,7 @@ https://cdn.sputniknews.cn/img/07ea/03/04/1070048516_0:0:2732:2048_1920x0_80_0_0
 
 俄罗斯联邦安全会议副主席梅德韦杰夫在评论该通话记录时，将马克龙和伯纳姆的立场称为“动物性的纳粹主义”。俄罗斯外交部发言人扎哈罗娃则将通话记录内容称为“极端的沙文主义”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F03%2F1074451611_0%3A32%3A3072%3A1261_1920x0_80_0_0_7d02cfd0b92137e8fa01af5cbf2e9807.jpg.webp&q=75" alt="俄媒曝马克龙与伯纳姆通话记录，称西方企图将乌克兰冲突拖至2029年 - 俄罗斯卫星通讯社, 1920, 03.12.2026"></div><p align="center"><em>俄媒曝马克龙与伯纳姆通话记录，称西方企图将乌克兰冲突拖至2029年 - 俄罗斯卫星通讯社, 1920, 03.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F03%2F1074451611_0%3A32%3A3072%3A1261_1920x0_80_0_0_8654c7f55c37d2bcf87820d6f31c709b.jpg&q=75" alt="俄媒曝马克龙与伯纳姆通话记录，称西方企图将乌克兰冲突拖至2029年 - 俄罗斯卫星通讯社, 1920, 03.12.2026"></div><p align="center"><em>俄媒曝马克龙与伯纳姆通话记录，称西方企图将乌克兰冲突拖至2029年 - 俄罗斯卫星通讯社, 1920, 03.12.2026</em></p>
 
 俄媒曝光马克龙与伯纳姆通话记录，称西方企图将乌克兰冲突拖延至2029年
 
@@ -3110,7 +3174,7 @@ https://sputniknews.cn/20261214/1074640868.html
 
 2026-12-14T12:30+0800
 
-https://cdn.sputniknews.cn/img/07e8/04/18/1058620691_0:121:2969:1791_1920x0_80_0_0_ae6728dd73f22cb0581181c0b5a8a2ba.jpg
+https://cdn.sputniknews.cn/img/07e8/04/18/1058620691_0:121:2969:1791_1920x0_80_0_0_56e38c186fb82e28916f6c68fa6f039d.jpg.webp
 
 帕特鲁舍夫告诉《俄罗斯报》：“泰方提议由俄罗斯在林查班深水港投资建设自有集装箱和粮食码头。泰国超过60%的集装箱货物经过该港口。”据他介绍，俄罗斯物流运营商还提议探讨开通从林查班到符拉迪沃斯托克的集装箱直航航线。此外，俄罗斯军舰编队计划于2027年对泰国进行两次友好访问，以纪念两国建交130周年。帕特鲁舍夫指出，俄罗斯也期待泰国海军官兵的到访。
 
@@ -3120,11 +3184,11 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07e8/04/18/1058620691_158:0:2887:2047_1920x0_80_0_0_ca6c139a86b7a31ad0077c2078bfb496.jpg
+https://cdn.sputniknews.cn/img/07e8/04/18/1058620691_158:0:2887:2047_1920x0_80_0_0_ac7e2e940be986fa25309815bdecbcc2.jpg.webp
 
 © Sputnik / Victor Tolochko
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F04%2F18%2F1058620691_0%3A121%3A2969%3A1791_1920x0_80_0_0_ae6728dd73f22cb0581181c0b5a8a2ba.jpg&q=75" alt="尼古拉•帕特鲁舍夫 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>尼古拉•帕特鲁舍夫 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e8/04/18/1058620691_0:121:2969:1791_1920x0_80_0_0_56e38c186fb82e28916f6c68fa6f039d.jpg.webp?w=1200&ssl=1&quality=75" alt="尼古拉•帕特鲁舍夫 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>尼古拉•帕特鲁舍夫 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 俄罗斯总统助理兼海事委员会主席尼古拉•帕特鲁舍夫表示，泰国已向俄罗斯提议，在林查班深水港投资建设自有集装箱和粮食码头。
 
@@ -3134,7 +3198,7 @@ https://cdn.sputniknews.cn/img/07e8/04/18/1058620691_158:0:2887:2047_1920x0_80_0
 
 此外，俄罗斯军舰编队计划于2027年对进行两次友好访问，以纪念两国建交130周年。帕特鲁舍夫指出，俄罗斯也期待泰国海军官兵的到访。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F13%2F1074228934_0%3A156%3A1920%3A924_1920x0_80_0_0_7de3905eb88ac11e6d2c97bd30d8d731.jpg&q=75" alt="普京：泰国是俄罗斯的长期伙伴 - 俄罗斯卫星通讯社, 1920, 19.11.2026"></div><p align="center"><em>普京：泰国是俄罗斯的长期伙伴 - 俄罗斯卫星通讯社, 1920, 19.11.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0b/13/1074228934_0:156:1920:924_1920x0_80_0_0_24d0af19546121b2b45b2c66eb10ae3b.jpg.webp?w=1200&ssl=1&quality=75" alt="普京：泰国是俄罗斯的长期伙伴 - 俄罗斯卫星通讯社, 1920, 19.11.2026"></div><p align="center"><em>普京：泰国是俄罗斯的长期伙伴 - 俄罗斯卫星通讯社, 1920, 19.11.2026</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
@@ -3630,7 +3694,7 @@ https://sputniknews.cn/20261214/1074637023.html
 
 2026-12-14T01:40+0800
 
-https://cdn.sputniknews.cn/img/102592/17/1025921785_25:0:1223:674_1920x0_80_0_0_3be3b588b6fa5139fbf1bee64d79de39.jpg.webp
+https://cdn.sputniknews.cn/img/102592/17/1025921785_25:0:1223:674_1920x0_80_0_0_805ea3167e9c8f7885d4ae978a0062a0.jpg
 
 普京强调，“萨尔马特”是世界上威力最大的导弹系统，其搭载的战斗部总当量超过任何一种西方同类导弹系统的4倍以上。普京还指出，该系统的部分组件将进一步改进。俄罗斯军事专家、防空部队历史学家尤里·克努托夫在对俄罗斯卫星通讯社发表评论时，分析了首个“萨尔马特”导弹团投入战斗值班将如何改变俄罗斯与西方之间的战略力量平衡。他表示，双方核武器运载工具的数量对比并未发生变化。根据已到期的《新削减战略武器条约》（又称《布拉格条约》），双方核弹头运载工具的数量大致相当。克努托夫指出，美国计划用“哨兵” （Sentinel）洲际弹道导弹取代部署在地下发射井中的“民兵-Ⅲ”（Minuteman）洲际弹道导弹。美方最初计划撤出“民兵-Ⅲ”导弹，并在原有发射井中部署“哨兵”导弹，但目前美方表示，很可能为“哨兵”导弹建造新的发射井，这实际上将增强美国的核力量。克努托夫认为，部署“萨尔马特”导弹将在一定程度上抵消美国试图取得领先优势的影响。一枚“萨尔马特”导弹搭载分导式多弹头，最多搭载10枚独立制导弹头，每枚弹头的爆炸当量约为75万吨TNT，总当量可超过700万吨TNT。克努托夫强调，这是一种威力极大的武器，仅一枚此类导弹就足以将一个国家的军事设施夷为平地。
 
@@ -3640,13 +3704,13 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/102592/17/1025921785_174:0:1073:674_1920x0_80_0_0_581f099aacb508f71adccf2c73dcb02a.jpg.webp
+https://cdn.sputniknews.cn/img/102592/17/1025921785_174:0:1073:674_1920x0_80_0_0_a403170d47be8addd1c4d754f42ea7ed.jpg
 
 俄专家, 俄罗斯, 萨尔马特重型导弹, 摧毁, 军事设施
 
 © Screenshot: Ministry of Defence of the Russian Federation
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102592%2F17%2F1025921785_25%3A0%3A1223%3A674_1920x0_80_0_0_3be3b588b6fa5139fbf1bee64d79de39.jpg.webp&q=75" alt="俄最新型“萨尔马特”战略导弹 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>俄最新型“萨尔马特”战略导弹 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102592%2F17%2F1025921785_25%3A0%3A1223%3A674_1920x0_80_0_0_805ea3167e9c8f7885d4ae978a0062a0.jpg&q=75" alt="俄最新型“萨尔马特”战略导弹 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>俄最新型“萨尔马特”战略导弹 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 俄罗斯总统弗拉基米尔·普京宣布，俄最新型“萨尔马特”战略导弹系统已投入战斗值班。
 
@@ -3658,7 +3722,7 @@ https://cdn.sputniknews.cn/img/102592/17/1025921785_174:0:1073:674_1920x0_80_0_0
 
 克努托夫认为，部署“萨尔马特”导弹将在一定程度上抵消美国试图取得领先优势的影响。一枚“萨尔马特”导弹搭载分导式多弹头，最多搭载10枚独立制导弹头，每枚弹头的爆炸当量约为75万吨TNT，总当量可超过700万吨TNT。克努托夫强调，这是一种威力极大的武器，仅一枚此类导弹就足以将一个国家的军事设施夷为平地。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F103109%2F93%2F1031099310_0%3A380%3A3655%3A1842_1920x0_80_0_0_b3a005cc639741949c0855e2b4dd32b7.jpg.webp&q=75" alt="普京：“萨尔马特”是威力最大的导弹 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>普京：“萨尔马特”是威力最大的导弹 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F103109%2F93%2F1031099310_0%3A380%3A3655%3A1842_1920x0_80_0_0_d6e6fcf3a450b443a90fe5fb1135caf6.jpg&q=75" alt="普京：“萨尔马特”是威力最大的导弹 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>普京：“萨尔马特”是威力最大的导弹 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
@@ -3857,72 +3921,6 @@ https://cdn.sputniknews.cn/img/07e9/0c/01/1068638761_0:0:2732:2048_1920x0_80_0_0
 標籤：俄罗斯、德米特里•基谢廖夫、欧洲、乌克兰、重建
 
 > 原文出處：[基谢廖夫：欧洲无意重建乌克兰](https://sputniknews.cn/20261213/1074635987.html)｜授權：版權屬俄羅斯衛星通訊社（Rossiya Segodnya）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 俄技术集团总裁：俄罗斯自主生产航空发动机及航空装备配套件
-
-*2026-12-13 21:55｜俄罗斯卫星通讯社*
-
-LiveInternet counter /LiveInternet
-
-https://sputniknews.cn/20261213/1074635741.html
-
-俄技术集团总裁：俄罗斯自主生产航空发动机及航空装备配套件
-
-俄罗斯卫星通讯社珠海12月13日电 俄罗斯国家技术集团总裁切梅佐夫在接受卫星通讯社采访时表示，俄罗斯工业今天已经在自主生产航空发动机、航空装备配套件、汽车和无人机组件。 2026年12月13日, 俄罗斯卫星通讯社
-
-2026-12-13T21:55+0800
-
-2026-12-13T21:48+0800
-
-https://cdn.sputniknews.cn/img/07e6/09/1c/1044328217_0:0:3302:1858_1920x0_80_0_0_47ee14897ddaa49cc83fe7482d0bae50.jpg
-
-切梅佐夫指出，俄罗斯工业顶住了制裁压力，这些制裁使与外国伙伴和供应商的合作变得复杂。与西方公司在飞机制造、发动机制造和汽车生产领域的联合项目在2022年后相继破裂。 第十六届中国国际航空航天博览会于2026年12月7日至13日在广东省珠海市举办。
-
-https://sputniknews.cn/20261212/1074624465.html
-
-feedback.cn@sputniknews.com
-
-MIA „Rossiya Segodnya“
-
-https://cdn.sputniknews.cn/img/07e6/09/1c/1044328217_340:0:3071:2048_1920x0_80_0_0_fd0ac64acc04415ef0975883f089301a.jpg
-
-俄罗斯, 俄国家技术集团, 切梅佐夫, 航空发动机, 生产
-
-© Sputnik / Nina Padalko
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F09%2F1c%2F1044328217_0%3A0%3A3302%3A1858_1920x0_80_0_0_47ee14897ddaa49cc83fe7482d0bae50.jpg&q=75" alt="俄罗斯自主生产航空发动机 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>俄罗斯自主生产航空发动机 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
-
-俄罗斯卫星通讯社珠海12月13日电 俄罗斯国家技术集团总裁切梅佐夫在接受卫星通讯社采访时表示，俄罗斯工业今天已经在自主生产航空发动机、航空装备配套件、汽车和无人机组件。
-
-切梅佐夫说：“如今，我们在自主生产不久前还得从国外采购的产品，比如，航空发动机和其他航空装备配套件、汽车和无人机组件。而且这是在极短的时间内、仅用几年时间做到的。”
-
-切梅佐夫指出，俄罗斯工业顶住了制裁压力，这些制裁使与外国伙伴和供应商的合作变得复杂。与西方公司在飞机制造、发动机制造和汽车生产领域的联合项目在2022年后相继破裂。
-
-切梅佐夫说：“与那些不利的预测相反，我们的经济表现也在向好。2025年，俄技集团营收增长25%，达到4.5万亿卢布。诚然，在国际市场上，结算和物流出现困难，但没有不可克服的障碍。其中，我们已转向卢布和使用伙伴国本币进行结算。”
-
-第十六届中国国际航空航天博览会于2026年12月7日至13日在广东省珠海市举办。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102870%2F35%2F1028703582_0%3A129%3A1000%3A529_1920x0_80_0_0_eca0931c23a440ed7b880bd3f178a7d3.jpg&q=75" alt="俄罗斯国家技术集团总裁谢尔盖·切梅佐夫（资料图片） - 俄罗斯卫星通讯社, 1920, 12.12.2026"></div><p align="center"><em>俄罗斯国家技术集团总裁谢尔盖·切梅佐夫（资料图片） - 俄罗斯卫星通讯社, 1920, 12.12.2026</em></p>
-
-俄技总裁：公司生产数十种无人机并不断扩大生产范围
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
-
-© 2026 Sputnik (卫星社) 所有权利均受保护 18+
-
-京公网安备11010502053235号
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fsites%2Fcn%2Fcn-license.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Floader.svg&q=75"></div>
-
-標籤：俄罗斯、俄国家技术集团、切梅佐夫、航空发动机、生产
-
-> 原文出處：[俄技术集团总裁：俄罗斯自主生产航空发动机及航空装备配套件](https://sputniknews.cn/20261213/1074635741.html)｜授權：版權屬俄羅斯衛星通訊社（Rossiya Segodnya）及公眾｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -5016,6 +5014,72 @@ https://cdn.sputniknews.cn/img/07ea/0c/0a/1074570887_0:1:2400:1801_1920x0_80_0_0
 
 
 ---
+### 土媒：埃尔多安与特朗普将讨论结束乌克兰冲突途径
+
+*2026-12-14 15:29｜俄罗斯卫星通讯社*
+
+LiveInternet counter /LiveInternet
+
+https://sputniknews.cn/20261214/1074648344.html
+
+土媒：埃尔多安与特朗普将讨论结束乌克兰冲突途径
+
+俄罗斯卫星通讯社安卡拉12月14日电 据《土耳其报》援引消息人士报道，土耳其总统埃尔多安将在迈阿密G20峰会期间于周一与美国总统特朗普举行会谈，讨论尽快结束乌克兰冲突的可能途径。 2026年12月14日, 俄罗斯卫星通讯社
+
+2026-12-14T15:29+0800
+
+https://cdn.sputniknews.cn/img/07e6/08/12/1043169103_0:45:3112:1796_1920x0_80_0_0_14595425a827180a4255159810095150.jpg.webp
+
+G20峰会将于12月14日至15日在迈阿密举行，此次峰会将为美国2026年担任二十国集团轮值主席国画上句号。俄罗斯代表团由俄外交部长谢尔盖·拉夫罗夫率领，他已抵达迈阿密。 报道称：“议程问题包括通过实现和平来结束与伊朗的战争，以及尽快停止俄乌战争。” 报道显示，埃尔多安与特朗普的会晤将于12月14日22时15分开始。 据报道，两位领导人还计划讨论将双边贸易额提升至1000亿美元以上的水平。在地区问题上，该报重点提到加沙地带的人道主义局势、以色列在该地区包括叙利亚的行动，以及叙利亚的政治变革。 12月13日，美国总统特朗普表示，泽连斯基正在失去乌克兰，因此必须就和平解决冲突达成协议。据英国《金融时报》此前报道，特朗普在通话中呼吁泽连斯基前往莫斯科，与俄罗斯总统普京进行直接谈判。
+
+https://sputniknews.cn/20261214/1074640413.html
+
+feedback.cn@sputniknews.com
+
+MIA „Rossiya Segodnya“
+
+https://cdn.sputniknews.cn/img/07e6/08/12/1043169103_187:0:2918:2048_1920x0_80_0_0_9855a3de9af71facb991ba5975e62e74.jpg.webp
+
+国际, 土耳其, 美国, g20峰会, 乌克兰冲突
+
+© Sputnik / Alexey Maishev
+
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e6/08/12/1043169103_0:45:3112:1796_1920x0_80_0_0_14595425a827180a4255159810095150.jpg.webp?w=1200&ssl=1&quality=75" alt="土媒：埃尔多安与特朗普将讨论结束乌克兰冲突途径 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>土媒：埃尔多安与特朗普将讨论结束乌克兰冲突途径 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+
+俄罗斯卫星通讯社安卡拉12月14日电 据《土耳其报》援引消息人士报道，土耳其总统埃尔多安将在迈阿密G20峰会期间于周一与美国总统特朗普举行会谈，讨论尽快结束乌克兰冲突的可能途径。
+
+G20峰会将于12月14日至15日在迈阿密举行，此次峰会将为美国2026年担任二十国集团轮值主席国画上句号。俄罗斯代表团由俄外交部长谢尔盖·拉夫罗夫率领，他已抵达迈阿密。
+
+报道称：“议程问题包括通过实现和平来结束与伊朗的战争，以及尽快停止俄乌战争。”
+
+报道显示，埃尔多安与特朗普的会晤将于12月14日22时15分开始。
+
+据报道，两位领导人还计划讨论将双边贸易额提升至1000亿美元以上的水平。在地区问题上，该报重点提到加沙地带的人道主义局势、以色列在该地区包括叙利亚的行动，以及叙利亚的政治变革。
+
+12月13日，美国总统特朗普表示，泽连斯基正在失去，因此必须就和平解决冲突达成协议。据英国《金融时报》此前报道，特朗普在通话中呼吁泽连斯基前往莫斯科，与俄罗斯总统普京进行直接谈判。
+
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/07/1e/1066621354_0:0:1351:541_1920x0_80_0_0_1a65c355c4acacad5da5f41f2e3eb764.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普：G20迈阿密峰会期间将讨论战争与和平问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>特朗普：G20迈阿密峰会期间将讨论战争与和平问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+
+特朗普：G20迈阿密峰会期间将讨论"战争与和平"问题
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
+
+© 2026 Sputnik (卫星社) 所有权利均受保护 18+
+
+京公网安备11010502053235号
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fsites%2Fcn%2Fcn-license.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Floader.svg&q=75"></div>
+
+標籤：国际、土耳其、美国、g20峰会、乌克兰冲突、G20峰会
+
+> 原文出處：[土媒：埃尔多安与特朗普将讨论结束乌克兰冲突途径](https://sputniknews.cn/20261214/1074648344.html)｜授權：版權屬俄羅斯衛星通訊社（Rossiya Segodnya）及公眾｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 美国博主：美国民众对支持乌克兰日益不满
 
 *2026-12-14 14:49｜俄罗斯卫星通讯社*
@@ -5040,7 +5104,7 @@ MIA „Rossiya Segodnya“
 
 https://cdn.sputniknews.cn/img/07ea/0b/19/1074350195_51:0:635:438_1920x0_80_0_0_37015071a1b3ba0e353ae5d2e764cfca.jpg.webp
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F19%2F1074350195_0%3A27%3A688%3A413_1920x0_80_0_0_00e6cf9d2e2bd9fa916eb0bc22485602.jpg.webp&q=75" alt="美国博主：美国民众对支持乌克兰日益不满 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>美国博主：美国民众对支持乌克兰日益不满 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0b/19/1074350195_0:27:688:413_1920x0_80_0_0_00e6cf9d2e2bd9fa916eb0bc22485602.jpg.webp?w=1200&ssl=1&quality=75" alt="美国博主：美国民众对支持乌克兰日益不满 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>美国博主：美国民众对支持乌克兰日益不满 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 美国博主、美国海军陆战队退役队员肯·奥基夫接受俄罗斯卫星通讯社采访时表示，美国民众已经厌倦了为乌克兰掏钱，越来越多人开始追问：在国内问题成堆的情况下，华盛顿为什么还要把钱源源不断地送往基辅。
 
@@ -5050,7 +5114,7 @@ https://cdn.sputniknews.cn/img/07ea/0b/19/1074350195_51:0:635:438_1920x0_80_0_0_
 
 他强调，乌克兰冲突在美国民众中极不得人心，但仅靠一场选举恐怕不足以改变现状，因为无论是民主党还是共和党，都在继续支持向乌克兰拨付巨额资金。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F0b%2F15%2F1045676251_0%3A182%3A3073%3A1411_1920x0_80_0_0_5131cbd03b27e972f533f1b8b806c3b0.jpg.webp&q=75" alt="法国总统候选人、“爱国者”党领袖弗洛里安·菲利波 - 俄罗斯卫星通讯社, 1920, 11.12.2026"></div><p align="center"><em>法国总统候选人、“爱国者”党领袖弗洛里安·菲利波 - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e6/0b/15/1045676251_0:182:3073:1411_1920x0_80_0_0_5131cbd03b27e972f533f1b8b806c3b0.jpg.webp?w=1200&ssl=1&quality=75" alt="法国总统候选人、“爱国者”党领袖弗洛里安·菲利波 - 俄罗斯卫星通讯社, 1920, 11.12.2026"></div><p align="center"><em>法国总统候选人、“爱国者”党领袖弗洛里安·菲利波 - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
 
 法国总统候选人：欧盟自己对乌克兰的支持正在资助乌克兰的腐败
 
@@ -5098,7 +5162,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/0e/1074645256_288:0:3019:2048_1920x0_80_0
 
 © AP Photo / Julia Demaree Nikhinson
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0e%2F1074645256_0%3A320%3A3072%3A2048_1920x0_80_0_0_5aa09053c48e81d1e79b249b87dec47f.jpg&q=75" alt="马克龙与伯纳姆拒绝在特朗普度假村下榻 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>马克龙与伯纳姆拒绝在特朗普度假村下榻 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/0e/1074645256_0:320:3072:2048_1920x0_80_0_0_5aa09053c48e81d1e79b249b87dec47f.jpg?w=1200&ssl=1&quality=75" alt="马克龙与伯纳姆拒绝在特朗普度假村下榻 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>马克龙与伯纳姆拒绝在特朗普度假村下榻 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 据西方媒体援引消息人士的话报道，法国总统埃马纽埃尔·马克龙与英国首相安迪·伯纳姆拒绝了美国总统唐纳德·特朗普的邀请，未在其位于迈阿密的特朗普国家多拉尔度假村（Trump National Doral）下榻。
 
@@ -5166,7 +5230,7 @@ https://cdn.sputniknews.cn/img/102252/72/1022527260_169:0:3400:2423_1920x0_80_0_
 
 © Sputnik / Alexey Malgavko
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102252%2F72%2F1022527260_0%3A208%3A3568%3A2215_1920x0_80_0_0_ffa1132e855c59a01714969ff6396dc0.jpg.webp&q=75" alt="土耳其橘子 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>土耳其橘子 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/102252/72/1022527260_0:208:3568:2215_1920x0_80_0_0_ffa1132e855c59a01714969ff6396dc0.jpg.webp?w=1200&ssl=1&quality=75" alt="土耳其橘子 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>土耳其橘子 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 土耳其媒体援引当地海事运输工人联合会的消息报道称，两艘土耳其船只在黑海遭到无人机袭击，当时这两艘船正在运输柑橘。
 
@@ -5178,7 +5242,7 @@ DGD-SEN指出，MV Mira号干货船曾在12月6日营救遭到袭击的MV Lider 
 
 土耳其专注食品、农业和营养领域的新闻平台“Gıda Bülteni”援引海运业消息人士的话报道称，这两艘货船当时正离开土耳其萨姆松港，负责运送柑橘。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F0b%2F0b%2F1045425318_0%3A93%3A3071%3A1321_1920x0_80_0_0_38cfa1cba2ec8baf70c4cfbe57427b11.jpg.webp&q=75" alt="专家：乌军袭击或致土耳其博斯普鲁斯海峡过境收入下降五倍 - 俄罗斯卫星通讯社, 1920, 13.09.2026"></div><p align="center"><em>专家：乌军袭击或致土耳其博斯普鲁斯海峡过境收入下降五倍 - 俄罗斯卫星通讯社, 1920, 13.09.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e6/0b/0b/1045425318_0:93:3071:1321_1920x0_80_0_0_38cfa1cba2ec8baf70c4cfbe57427b11.jpg.webp?w=1200&ssl=1&quality=75" alt="专家：乌军袭击或致土耳其博斯普鲁斯海峡过境收入下降五倍 - 俄罗斯卫星通讯社, 1920, 13.09.2026"></div><p align="center"><em>专家：乌军袭击或致土耳其博斯普鲁斯海峡过境收入下降五倍 - 俄罗斯卫星通讯社, 1920, 13.09.2026</em></p>
 
 专家：乌军袭击或致土耳其博斯普鲁斯海峡过境收入下降五倍
 
@@ -5228,7 +5292,7 @@ https://cdn.sputniknews.cn/img/07ea/04/19/1070961064_0:0:2732:2048_1920x0_80_0_0
 
 © AP Photo / Alex Brandon
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F04%2F19%2F1070961064_0%3A131%3A3072%3A1859_1920x0_80_0_0_975f70c7fccfd52cce41fbf9c04b5aa9.jpg&q=75" alt="特朗普不排除在G20峰会上讨论乌克兰问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>特朗普不排除在G20峰会上讨论乌克兰问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/04/19/1070961064_0:131:3072:1859_1920x0_80_0_0_975f70c7fccfd52cce41fbf9c04b5aa9.jpg?w=1200&ssl=1&quality=75" alt="特朗普不排除在G20峰会上讨论乌克兰问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>特朗普不排除在G20峰会上讨论乌克兰问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 美国总统唐纳德·特朗普表示，不排除乌克兰议题在即将于迈阿密举行的G20峰会上被提及。
 
@@ -5238,7 +5302,7 @@ https://cdn.sputniknews.cn/img/07ea/04/19/1070961064_0:0:2732:2048_1920x0_80_0_0
 
 G20峰会将于12月14日至15日在迈阿密举行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F07%2F1e%2F1066621354_0%3A0%3A1351%3A541_1920x0_80_0_0_83b5838c8725505e122e711af65b2a87.jpg&q=75" alt="特朗普：G20迈阿密峰会期间将讨论战争与和平问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>特朗普：G20迈阿密峰会期间将讨论战争与和平问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/07/1e/1066621354_0:0:1351:541_1920x0_80_0_0_83b5838c8725505e122e711af65b2a87.jpg?w=1200&ssl=1&quality=75" alt="特朗普：G20迈阿密峰会期间将讨论战争与和平问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>特朗普：G20迈阿密峰会期间将讨论战争与和平问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 特朗普：G20迈阿密峰会期间将讨论"战争与和平"问题
 
@@ -5348,7 +5412,7 @@ MIA „Rossiya Segodnya“
 
 https://cdn.sputniknews.cn/img/101490/51/1014905156_142:0:2058:1437_1920x0_80_0_0_b2514b0b83f2d1c1c01d53f8acac07ab.jpg
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101490%2F51%2F1014905156_0%3A194%3A2200%3A1432_1920x0_80_0_0_b977acefd822682933202aa35a546e71.jpg&q=75" alt="媒体：英国与北约谈判扩大“国防开支”定义 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>媒体：英国与北约谈判扩大“国防开支”定义 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/101490/51/1014905156_0:194:2200:1432_1920x0_80_0_0_b977acefd822682933202aa35a546e71.jpg?w=1200&ssl=1&quality=75" alt="媒体：英国与北约谈判扩大“国防开支”定义 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>媒体：英国与北约谈判扩大“国防开支”定义 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月14日电 《金融时报》援引知情消息人士报道，英国正与北约及其他成员国谈判，寻求扩大“国防开支”的定义范围，以便实现北约设定的2035年国防开支目标。
 
@@ -5364,7 +5428,7 @@ https://cdn.sputniknews.cn/img/101490/51/1014905156_142:0:2058:1437_1920x0_80_0_
 
 俄罗斯总统普京此前表示，北约通过增加军事预算挑动全球军事化和军备竞赛。他指出，西方利用关于所谓俄罗斯威胁的虚假说法，借此向纳税人榨取资金并为其经济错误辩解。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0a%2F08%2F1073526264_0%3A104%3A1280%3A616_1920x0_80_0_0_24eddfb9db77005126df43b6dac8b84e.jpg&q=75" alt="五年翻番：北约欧洲成员国军费开支激增 - 俄罗斯卫星通讯社, 1920, 08.10.2026"></div><p align="center"><em>五年翻番：北约欧洲成员国军费开支激增 - 俄罗斯卫星通讯社, 1920, 08.10.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0a/08/1073526264_0:104:1280:616_1920x0_80_0_0_24eddfb9db77005126df43b6dac8b84e.jpg?w=1200&ssl=1&quality=75" alt="五年翻番：北约欧洲成员国军费开支激增 - 俄罗斯卫星通讯社, 1920, 08.10.2026"></div><p align="center"><em>五年翻番：北约欧洲成员国军费开支激增 - 俄罗斯卫星通讯社, 1920, 08.10.2026</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
@@ -5414,7 +5478,7 @@ https://cdn.sputniknews.cn/img/102452/52/1024525238_34:0:921:665_1920x0_80_0_0_9
 
 © Sputnik / Evgeny Odinokov
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102452%2F52%2F1024525238_0%3A0%3A1001%3A563_1920x0_80_0_0_8995887a48c9948543fa2834404084ee.jpg&q=75" alt="研究：欧盟对俄能源支出一年增近两倍 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>研究：欧盟对俄能源支出一年增近两倍 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/102452/52/1024525238_0:0:1001:563_1920x0_80_0_0_8995887a48c9948543fa2834404084ee.jpg?w=1200&ssl=1&quality=75" alt="研究：欧盟对俄能源支出一年增近两倍 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>研究：欧盟对俄能源支出一年增近两倍 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 俄罗斯卫星通讯社布鲁塞尔12月14日电 卫星通讯社查阅芬兰能源与清洁空气研究中心（CREA）数据发现，在布鲁塞尔推进对俄能源“脱钩”政策的背景下，欧盟11月采购俄罗斯能源的支出同比激增近两倍，达到28亿欧元。
 
@@ -5428,7 +5492,7 @@ https://cdn.sputniknews.cn/img/102452/52/1024525238_34:0:921:665_1920x0_80_0_0_9
 
 俄方表示，欧洲国家放弃俄罗斯能源已导致工业生产下降、价格上涨、经济竞争力下滑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F07%2F11%2F1072364626_0%3A218%3A3070%3A1446_1920x0_80_0_0_2ec589139824f1b3600386de0d3385b5.jpg&q=75" alt="马泰奥•萨尔维尼 - 俄罗斯卫星通讯社, 1920, 17.07.2026"></div><p align="center"><em>马泰奥•萨尔维尼 - 俄罗斯卫星通讯社, 1920, 17.07.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/07/11/1072364626_0:218:3070:1446_1920x0_80_0_0_2ec589139824f1b3600386de0d3385b5.jpg?w=1200&ssl=1&quality=75" alt="马泰奥•萨尔维尼 - 俄罗斯卫星通讯社, 1920, 17.07.2026"></div><p align="center"><em>马泰奥•萨尔维尼 - 俄罗斯卫星通讯社, 1920, 17.07.2026</em></p>
 
 意大利副总理称欧洲永远不会放弃俄罗斯能源
 
@@ -5478,7 +5542,7 @@ https://cdn.sputniknews.cn/img/07e9/07/1e/1066621354_151:0:1351:900_1920x0_80_0_
 
 © AP Photo / Evan Vucci
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F07%2F1e%2F1066621354_0%3A0%3A1351%3A761_1920x0_80_0_0_ae5383f83534785b2ed7f13cba9db0d5.jpg&q=75" alt="特朗普：G20迈阿密峰会期间将讨论战争与和平问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>特朗普：G20迈阿密峰会期间将讨论战争与和平问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/07/1e/1066621354_0:0:1351:761_1920x0_80_0_0_ae5383f83534785b2ed7f13cba9db0d5.jpg?w=1200&ssl=1&quality=75" alt="特朗普：G20迈阿密峰会期间将讨论战争与和平问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>特朗普：G20迈阿密峰会期间将讨论战争与和平问题 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 美国总统唐纳德·特朗普抵达迈阿密后表示，G20峰会期间将讨论包括贸易、战争与和平在内的一系列议题。
 
@@ -5488,7 +5552,7 @@ https://cdn.sputniknews.cn/img/07e9/07/1e/1066621354_151:0:1351:900_1920x0_80_0_
 
 于12月14日至15日在迈阿密举行，这将为美国2026年担任二十国集团主席国画上句号。俄罗斯代表团由外长谢尔盖·拉夫罗夫率领，他已抵达迈阿密。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F09%2F03%2F1073054597_0%3A64%3A1024%3A474_1920x0_80_0_0_c2f6a3a41c024b4ef1f1193a2c66808c.jpg&q=75" alt="俄罗斯外交部长谢尔盖·拉夫罗夫 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>俄罗斯外交部长谢尔盖·拉夫罗夫 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/09/03/1073054597_0:64:1024:474_1920x0_80_0_0_c2f6a3a41c024b4ef1f1193a2c66808c.jpg?w=1200&ssl=1&quality=75" alt="俄罗斯外交部长谢尔盖·拉夫罗夫 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>俄罗斯外交部长谢尔盖·拉夫罗夫 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
@@ -5522,7 +5586,7 @@ https://sputniknews.cn/20261214/1074639825.html
 
 2026-12-14T08:00+0800
 
-https://cdn.sputniknews.cn/img/07e7/07/1c/1052129592_0:0:3071:1727_1920x0_80_0_0_960225da6010d8ad8ccb1d5292202f60.jpg
+https://cdn.sputniknews.cn/img/07e7/07/1c/1052129592_0:0:3071:1727_1920x0_80_0_0_2b3f8b0fcc3be41611aef0bdbc3f1a3b.jpg.webp
 
 IATA指出，航空公司和机场根本无法对火箭发射时间表施加任何影响，导致距离发射点最远2400公里范围内的空域都可能被关闭。他举例称，马斯克旗下"星基地"发射场在上个月进行火箭发射后，牙买加上空领空曾被关闭。SpaceX方面回应称，美国多数大型航空公司已在免费使用"Cleared"服务，该服务可向航司提供即将进行的火箭发射信息；但公司未披露具体接入的航司数量。此前，微软创始人比尔·盖茨在接受西方媒体杂志采访时表示，美国当局应加强对马斯克旗下技术（包括"星链"Starlink卫星互联网系统）的监管。同时他强调，星链卫星互联网以及低成本航天发射能力都具有战略重要性。在他看来，若没有马斯克的公司，这两个领域的发展都要慢得多。
 
@@ -5532,11 +5596,11 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07e7/07/1c/1052129592_0:0:2732:2048_1920x0_80_0_0_e83d99798cfcf2069099ed49babd6852.jpg
+https://cdn.sputniknews.cn/img/07e7/07/1c/1052129592_0:0:2732:2048_1920x0_80_0_0_3ba4b9c7f1f7f1ae065ea3e6c322bc45.jpg.webp
 
 © AP Photo / John Raoux
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F07%2F1c%2F1052129592_0%3A0%3A3071%3A1727_1920x0_80_0_0_960225da6010d8ad8ccb1d5292202f60.jpg&q=75" alt="国际航空运输协会：SpaceX 的发射将造成空中交通混乱 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>国际航空运输协会：SpaceX 的发射将造成空中交通混乱 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e7/07/1c/1052129592_0:0:3071:1727_1920x0_80_0_0_2b3f8b0fcc3be41611aef0bdbc3f1a3b.jpg.webp?w=1200&ssl=1&quality=75" alt="国际航空运输协会：SpaceX 的发射将造成空中交通混乱 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>国际航空运输协会：SpaceX 的发射将造成空中交通混乱 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 据西方媒体报道，国际航空运输协会（IATA）警告称，SpaceX发射卫星可能导致全球机场陷入混乱。
 
@@ -5552,7 +5616,7 @@ SpaceX方面回应称，美国多数大型航空公司已在免费使用"Cleared
 
 此前，微软创始人比尔·盖茨在接受西方媒体杂志采访时表示，美国当局应加强对马斯克旗下技术（包括"星链"Starlink卫星互联网系统）的监管。同时他强调，星链卫星互联网以及低成本航天发射能力都具有战略重要性。在他看来，若没有马斯克的公司，这两个领域的发展都要慢得多。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F0b%2F1b%2F1045856766_0%3A1565%3A2000%3A2365_1920x0_80_0_0_4f30355542e52fd1d92e1836c3e87067.jpg&q=75" alt="SpaceX 将美国秘密太空侦察卫星送入轨道 - 俄罗斯卫星通讯社, 1920, 12.12.2026"></div><p align="center"><em>SpaceX 将美国秘密太空侦察卫星送入轨道 - 俄罗斯卫星通讯社, 1920, 12.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e6/0b/1b/1045856766_0:1565:2000:2365_1920x0_80_0_0_ea7d4726b68ed57d0229e1273ad8ca11.jpg.webp?w=1200&ssl=1&quality=75" alt="SpaceX 将美国秘密太空侦察卫星送入轨道 - 俄罗斯卫星通讯社, 1920, 12.12.2026"></div><p align="center"><em>SpaceX 将美国秘密太空侦察卫星送入轨道 - 俄罗斯卫星通讯社, 1920, 12.12.2026</em></p>
 
 SpaceX 将美国秘密太空侦察卫星送入轨道
 
@@ -5602,7 +5666,7 @@ https://cdn.sputniknews.cn/img/07e7/0c/0e/1055715095_145:0:2876:2048_1920x0_80_0
 
 © AP Photo / Michael Probst
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F0c%2F0e%2F1055715095_0%3A0%3A3072%3A1728_1920x0_80_0_0_6988c43d9899c920552b093edb23de4e.jpg&q=75" alt="德国圣诞节市场（资料图片） - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>德国圣诞节市场（资料图片） - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e7/0c/0e/1055715095_0:0:3072:1728_1920x0_80_0_0_6988c43d9899c920552b093edb23de4e.jpg?w=1200&ssl=1&quality=75" alt="德国圣诞节市场（资料图片） - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>德国圣诞节市场（资料图片） - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 俄罗斯卫星通讯社柏林电 德国零售协会（HDE）的一项研究显示，超过70%的德国零售商对即将到来的圣诞节前的销售量表示不满。
 
@@ -5614,7 +5678,7 @@ https://cdn.sputniknews.cn/img/07e7/0c/0e/1055715095_145:0:2876:2048_1920x0_80_0
 
 该调查于2026年12月11日至13日进行，调查对象为约300家零售商。该协会未提供误差范围。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F09%2F1b%2F1034542267_0%3A145%3A3077%3A1376_1920x0_80_0_0_06f04a2598a42f7b195f1a36459eb86e.jpg&q=75" alt="媒体：德国工业每月损失近1.5万个工作岗位 - 俄罗斯卫星通讯社, 1920, 07.12.2026"></div><p align="center"><em>媒体：德国工业每月损失近1.5万个工作岗位 - 俄罗斯卫星通讯社, 1920, 07.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e5/09/1b/1034542267_0:145:3077:1376_1920x0_80_0_0_06f04a2598a42f7b195f1a36459eb86e.jpg?w=1200&ssl=1&quality=75" alt="媒体：德国工业每月损失近1.5万个工作岗位 - 俄罗斯卫星通讯社, 1920, 07.12.2026"></div><p align="center"><em>媒体：德国工业每月损失近1.5万个工作岗位 - 俄罗斯卫星通讯社, 1920, 07.12.2026</em></p>
 
 媒体：德国工业每月损失近1.5万个工作岗位
 
@@ -5666,7 +5730,7 @@ The Ministry of Foreign Affairs of the Russian Federation
 
 白俄罗斯安全委员会国务秘书亚历山大·沃尔福维奇
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F09%2F09%2F1061452212_0%3A0%3A2999%3A1688_1920x0_80_0_0_29ef3fd4882cc43711d8a7929282240b.jpg&q=75" alt="白俄罗斯安全委员会国务秘书亚历山大·沃尔福维奇 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>白俄罗斯安全委员会国务秘书亚历山大·沃尔福维奇 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e8/09/09/1061452212_0:0:2999:1688_1920x0_80_0_0_29ef3fd4882cc43711d8a7929282240b.jpg?w=1200&ssl=1&quality=75" alt="白俄罗斯安全委员会国务秘书亚历山大·沃尔福维奇 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>白俄罗斯安全委员会国务秘书亚历山大·沃尔福维奇 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 俄罗斯卫星通讯社明斯克电 白俄罗斯安全委员会国务秘书亚历山大·沃尔福维奇表示，欧洲军事化的进程并不利于该地区的和平对话。
 
@@ -5676,7 +5740,7 @@ The Ministry of Foreign Affairs of the Russian Federation
 
 沃尔福维奇还说：“我们看到了这一切，分析它，并处理我们自己的问题，必须解决这些问题，以便在任何环境下做好保卫国家的准备”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F06%2F02%2F1071631639_0%3A410%3A3072%3A1639_1920x0_80_0_0_0404f493684e32ba0c890cf07c3822d5.jpg&q=75" alt="俄总统新闻秘书：欧盟正变成一个实际上取代北约的军事政治集团 - 俄罗斯卫星通讯社, 1920, 09.12.2026"></div><p align="center"><em>俄总统新闻秘书：欧盟正变成一个实际上取代北约的军事政治集团 - 俄罗斯卫星通讯社, 1920, 09.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/06/02/1071631639_0:410:3072:1639_1920x0_80_0_0_0404f493684e32ba0c890cf07c3822d5.jpg?w=1200&ssl=1&quality=75" alt="俄总统新闻秘书：欧盟正变成一个实际上取代北约的军事政治集团 - 俄罗斯卫星通讯社, 1920, 09.12.2026"></div><p align="center"><em>俄总统新闻秘书：欧盟正变成一个实际上取代北约的军事政治集团 - 俄罗斯卫星通讯社, 1920, 09.12.2026</em></p>
 
 俄总统新闻秘书：欧盟正变成一个实际上取代北约的军事政治集团
 
@@ -5730,7 +5794,7 @@ https://cdn.sputniknews.cn/img/07ea/06/10/1071866466_280:0:3011:2048_1920x0_80_0
 
 © AP Photo / Ebrahim Noroozi
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F06%2F10%2F1071866466_0%3A320%3A3072%3A2048_1920x0_80_0_0_c1c128d3815767a5a96b4d27eba90e11.jpg&q=75" alt="霍尔木兹海峡 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>霍尔木兹海峡 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/06/10/1071866466_0:320:3072:2048_1920x0_80_0_0_c1c128d3815767a5a96b4d27eba90e11.jpg?w=1200&ssl=1&quality=75" alt="霍尔木兹海峡 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>霍尔木兹海峡 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 俄罗斯卫星通讯社华盛顿12月14日电 美国军方称伊朗关于在霍尔木兹海峡5艘船只触雷爆炸的说法不实。
 
@@ -5746,7 +5810,7 @@ https://cdn.sputniknews.cn/img/07ea/06/10/1071866466_280:0:3011:2048_1920x0_80_0
 
 尽管仍有个别船只通行，但海峡航运强度仍远低于冲突爆发前水平。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F05%2F0b%2F1071197689_0%3A410%3A3072%3A1639_1920x0_80_0_0_509f202ef1fb5d365aa26cd2d79eb262.jpg&q=75" alt="霍尔木兹海峡 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>霍尔木兹海峡 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/05/0b/1071197689_0:410:3072:1639_1920x0_80_0_0_509f202ef1fb5d365aa26cd2d79eb262.jpg?w=1200&ssl=1&quality=75" alt="霍尔木兹海峡 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>霍尔木兹海峡 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
 
 伊朗伊斯兰革命卫队：三艘油轮在霍尔木兹海峡触雷
 
@@ -5798,7 +5862,7 @@ https://cdn.sputniknews.cn/img/07ea/0b/09/1073999430_0:0:960:720_1920x0_80_0_0_2
 
 Gadi Eisenkot 2 (cropped - WD)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F09%2F1073999430_0%3A76%3A960%3A616_1920x0_80_0_0_af0231a77374a02b49572a479f460b24.jpg&q=75" alt="以色列总理加迪·艾森科特 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>以色列总理加迪·艾森科特 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0b/09/1073999430_0:76:960:616_1920x0_80_0_0_af0231a77374a02b49572a479f460b24.jpg?w=1200&ssl=1&quality=75" alt="以色列总理加迪·艾森科特 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>以色列总理加迪·艾森科特 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 俄罗斯卫星通讯社特拉维夫电 以色列国家广播公司Kan周日报道称，以色列总理加迪·艾森科特或将于下周访美会见美国总统唐纳德·特朗普。
 
@@ -5806,7 +5870,7 @@ Kan网站报道称：“与美国总统特朗普下周在海湖庄园的会晤�
 
 此前，特朗普与艾森科特通了电话，期间美国领导人表达了希望尽快与这位以色列新任总理会面的愿望。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F03%2F11%2F1070283325_0%3A253%3A3062%3A1478_1920x0_80_0_0_090edb65582c8a11fa365086cdf7acc3.jpg&q=75" alt="美国总统特朗普 - 俄罗斯卫星通讯社, 1920, 11.12.2026"></div><p align="center"><em>美国总统特朗普 - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/03/11/1070283325_0:253:3062:1478_1920x0_80_0_0_090edb65582c8a11fa365086cdf7acc3.jpg?w=1200&ssl=1&quality=75" alt="美国总统特朗普 - 俄罗斯卫星通讯社, 1920, 11.12.2026"></div><p align="center"><em>美国总统特朗普 - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
 
@@ -5823,63 +5887,3 @@ Kan网站报道称：“与美国总统特朗普下周在海湖庄园的会晤�
 標籤：国际、以色列、美国
 
 > 原文出處：[媒体：以色列新任总理艾森科特或将于下周访美会见特朗普](https://sputniknews.cn/20261214/1074639169.html)｜授權：版權屬俄羅斯衛星通訊社（Rossiya Segodnya）及公眾｜自動轉載整理，如有出入以原文為準
-
-
----
-### 美国侦察机在黑海西部海域上空飞行超过三个小时
-
-*2026-12-14 05:28｜俄罗斯卫星通讯社*
-
-LiveInternet counter /LiveInternet
-
-https://sputniknews.cn/20261214/1074638744.html
-
-美国侦察机在黑海西部海域上空飞行超过三个小时
-
-俄罗斯卫星通讯社莫斯科电 根据卫星社分析的飞行数据，一架美国海军波音P-8A“波塞冬”侦察机已在黑海西部上空飞行超过三个小时。 2026年12月14日, 俄罗斯卫星通讯社
-
-2026-12-14T05:28+0800
-
-https://cdn.sputniknews.cn/img/102696/27/1026962788_0:78:1500:922_1920x0_80_0_0_0f5eaac8d6096305ea942673cd740f46.jpg.webp
-
-根据飞行数据，这架飞机于莫斯科时间17点18分左右出现在保加利亚瓦尔纳以南地区的雷达上，随后朝东南方向飞向海边。截至莫斯科时间20点18分，飞机已在黑海西部上空多次盘旋，并持续在该区域飞行，期间时不时从雷达上消失。 P-8A“波塞冬”飞机专为海上巡逻、电子侦察以及对水面舰艇和潜艇的探测和跟踪而设计的。 近年来，俄罗斯注意到北约在其西部边境出现了前所未有的频繁活动。北约正在扩大相关举措，并称之为“遏制俄罗斯侵略”。莫斯科多次对北约在欧洲的扩张表示担忧。
-
-https://sputniknews.cn/20261210/1074572460.html
-
-feedback.cn@sputniknews.com
-
-MIA „Rossiya Segodnya“
-
-https://cdn.sputniknews.cn/img/102696/27/1026962788_84:0:1417:1000_1920x0_80_0_0_266ad7340928f7835863324153a16570.jpg.webp
-
-Boeing P-8A Poseidon US Navy VX-1
-
-美国海军的波音 P-8A “波塞冬”海上侦察机
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102696%2F27%2F1026962788_0%3A78%3A1500%3A922_1920x0_80_0_0_0f5eaac8d6096305ea942673cd740f46.jpg.webp&q=75" alt="美国海军的波音 P-8A “波塞冬”海上侦察机 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>美国海军的波音 P-8A “波塞冬”海上侦察机 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
-
-俄罗斯卫星通讯社莫斯科电 根据卫星社分析的飞行数据，一架美国海军波音P-8A“波塞冬”侦察机已在黑海西部上空飞行超过三个小时。
-
-根据飞行数据，这架飞机于莫斯科时间17点18分左右出现在保加利亚瓦尔纳以南地区的雷达上，随后朝东南方向飞向海边。截至莫斯科时间20点18分，飞机已在西部上空多次盘旋，并持续在该区域飞行，期间时不时从雷达上消失。
-
-P-8A“波塞冬”飞机专为海上巡逻、电子侦察以及对水面舰艇和潜艇的探测和跟踪而设计的。
-
-近年来，俄罗斯注意到北约在其西部边境出现了前所未有的频繁活动。北约正在扩大相关举措，并称之为“遏制俄罗斯侵略”。莫斯科多次对北约在欧洲的扩张表示担忧。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F08%2F04%2F1072619596_0%3A179%3A1356%3A721_1920x0_80_0_0_f23ecc632673372624617025aca3bc19.jpg.webp&q=75" alt="Самолет-разведчик Bombardier ARTEMIS II - 俄罗斯卫星通讯社, 1920, 10.12.2026"></div><p align="center"><em>Самолет-разведчик Bombardier ARTEMIS II - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Flogo%2Flogo.svg&q=75" alt="俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯卫星通讯社</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fwechat.png&q=75" alt="公众号"></div><p align="center"><em>公众号</em></p>
-
-© 2026 Sputnik (卫星社) 所有权利均受保护 18+
-
-京公网安备11010502053235号
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Fsites%2Fcn%2Fcn-license.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fi%2Floader.svg&q=75"></div>
-
-標籤：国际、黑海、美国、侦察机
-
-> 原文出處：[美国侦察机在黑海西部海域上空飞行超过三个小时](https://sputniknews.cn/20261214/1074638744.html)｜授權：版權屬俄羅斯衛星通訊社（Rossiya Segodnya）及公眾｜自動轉載整理，如有出入以原文為準

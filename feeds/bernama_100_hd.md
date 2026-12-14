@@ -24,7 +24,9 @@
 
 有鉴于此，他向大型贪污宣战，并呼吁年轻人共同打击可能破坏制度及摧毁民族文明的贪腐行为。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4f12369e444e0c33b14c923623e28b315ea143b30066c-medium&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/341871109c63a60689b065be6f18f4da685d04051483f-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4f12369e444e0c33b14c923623e28b315ea143b30066c-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：所有领袖须申报财产确保廉正·安华：政治地位不能谋取私利、news malaysia
 
@@ -142,6 +144,42 @@
 
 
 ---
+### 安华冀提高公正廉正醒觉意识·建议研讨会推广至城市和大学
+
+*2026-12-14 14:26｜BERNAMA*
+
+安华冀提高公正廉正醒觉意识·建议研讨会推广至城市和大学
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/7eb861274a6bfc9c8af17ad052140d166b1f8c0b3dd02?w=1200&ssl=1&quality=75"></div>
+
+（吉隆坡14日马新社讯）首相拿督斯里安华建议，将有关公正、信托责任和廉正的研讨活动拓展至全国各城市和大学，以提高民众尤其是年轻一代的醒觉意识。
+
+他说，应继续举办类似2026年吉隆坡公正与信任峰会的小型研讨会，作为深入探讨相关课题的平台，并避免社会陷入种族或特定利益的狭隘争论。
+
+安华指出，年轻一代参与这类论坛至关重要，因为他们拥有开明思想和崇高理想。
+
+“因此，我希望这类交流活动能继续在各城市和大学举行……我更倾向于邀请并确保思想开明和怀抱理想的年轻人参与其中。”
+
+他今天在2026年吉隆坡公正与信任峰会上发表主题演讲时，这么说。
+
+有鉴于此，安华说，公共信托有限公司（Amanah Raya Bhd）举办上述论坛的努力值得全力支持，以确保有关廉正的辩论得以进一步推广，并让民众尤其是国家未来的接班人，领悟廉正价值观的真谛。
+
+RelatedNews Recommended
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/341871109c63a60689b065be6f18f4da685d04051483f-medium?w=1200&ssl=1&quality=75"></div>
+
+明年执法津贴增至300令吉 · 逾4千陆交局执法人员受惠
+
+所有领袖须申报财产确保廉正·安华：政治地位不能谋取私利
+
+香港启德帝盛酒店荣获2025 香港环境卓越大奖铜奖
+
+標籤：安华冀提高公正廉正醒觉意识·建议研讨会推广至城市和大学、news malaysia
+
+> 原文出處：[安华冀提高公正廉正醒觉意识·建议研讨会推广至城市和大学](https://bernama.com/man/news.php?id=2647854)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有｜自動轉載整理，如有出入以原文為準
+
+
+---
 ### 东铁扩大丹州中小企业商机 · 阿克玛：减少依赖当地市场
 
 *2026-12-14 14:00｜BERNAMA*
@@ -248,6 +286,8 @@
 
 此外，大马设计理事会（MRM）也肩负协助本地企业，尤其是中小型企业建立自主品牌形象、提升产品品质和竞争力的职责，并推动企业从原始设备制造（OEM）模式，转向自主品牌制造（OBM）模式。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/341871109c63a60689b065be6f18f4da685d04051483f-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：政府推“由大马制造” 议程·冀本地企业拥自主ip品牌、news malaysia
 
 > 原文出處：[政府推“由大马制造” 议程·冀本地企业拥自主ip品牌](https://bernama.com/man/news.php?id=2647805)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有｜自動轉載整理，如有出入以原文為準
@@ -279,6 +319,8 @@
 然而，他说，这项自主权必须体现在提升机构能力、强化治理、提高辩论质量，以及增强国会监督职能的成效。
 
 “这项改革应该为国会带来实质性的附加价值，而非仅调整行政架构，却依然维持现状。”
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/341871109c63a60689b065be6f18f4da685d04051483f-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：3名上议员宣誓就职 · 阿旺比米促秉持廉正、news malaysia
 
@@ -380,6 +422,8 @@ RelatedNews Recommended
 
 他坦言，并非所有问题都能在短时间内解决，尽管目前持续采取措施应对这些问题。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/341871109c63a60689b065be6f18f4da685d04051483f-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：联邦沙巴良好关系推动发展·安华：已批准15亿临时拨款、news malaysia
 
 > 原文出處：[联邦沙巴良好关系推动发展·安华：已批准15亿临时拨款](https://bernama.com/man/news.php?id=2647535)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有｜自動轉載整理，如有出入以原文為準
@@ -409,6 +453,8 @@ RelatedNews Recommended
 砂盟由4个成员党组成，分别是土保党（PBB）、砂人联党（SUPP）、民主进步党（PDP）和砂拉越人民党（PRS）。
 
 RelatedNews Recommended
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/341871109c63a60689b065be6f18f4da685d04051483f-medium?w=1200&ssl=1&quality=75"></div>
 
 明年执法津贴增至300令吉 · 逾4千陆交局执法人员受惠
 
@@ -518,6 +564,8 @@ RelatedNews Recommended
 
 此外，安华赞赏拉赫蒙的领导能力和丰富经验，带领塔吉克迈向和平与经济发展，并促进贸易和投资，并向在场的拉赫蒙保证，大马将继续加强与该国的友好关系与合作。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/341871109c63a60689b065be6f18f4da685d04051483f-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：安华：大马支持塔吉克提议·参与工业园及贸易物流枢纽、news malaysia
 
 > 原文出處：[安华：大马支持塔吉克提议·参与工业园及贸易物流枢纽](https://bernama.com/man/news.php?id=2646783)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有｜自動轉載整理，如有出入以原文為準
@@ -550,6 +598,8 @@ RelatedNews Recommended
 
 双方互换的照会涵盖外交培训、能源合作、投资保护、避免双重征税及数码转型等重点领域。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/341871109c63a60689b065be6f18f4da685d04051483f-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：安华拉赫蒙敲定合作方向 · 冀明上半年落实议定事项、news malaysia
 
 > 原文出處：[安华拉赫蒙敲定合作方向 · 冀明上半年落实议定事项](https://bernama.com/man/news.php?id=2646733)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有｜自動轉載整理，如有出入以原文為準
@@ -581,6 +631,8 @@ RelatedNews Recommended
 2025年，马来西亚与塔吉克斯坦的双边贸易总额增至7200万令吉（1690万美元）。
 
 大马对塔吉克斯坦的出口总额为7190万令吉（1690万美元），进口额则为10万令吉（3万1000美元）。
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/341871109c63a60689b065be6f18f4da685d04051483f-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：安华与塔总统拉赫蒙四眼会谈 · 探讨能源矿产及数码领域合作、news malaysia
 
@@ -672,6 +724,8 @@ RelatedNews Recommended
 
 “我赞赏阿邦佐哈里的领导，他为砂拉越发展带来各种新理念与新举措，同时维护砂拉越州政府与联邦政府之间良好的关系与合作。”
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/341871109c63a60689b065be6f18f4da685d04051483f-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：法米：砂盟胜选增强联邦政局稳定·安华近期会晤砂总理加强双方合作、news malaysia
 
 > 原文出處：[法米：砂盟胜选增强联邦政局稳定·安华近期会晤砂总理加强双方合作](https://bernama.com/man/news.php?id=2647487)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有｜自動轉載整理，如有出入以原文為準
@@ -706,47 +760,11 @@ RelatedNews Recommended
 
 他强调，良好的城市规划不仅关乎城市未来的发展，更直接影响人民的生活品质，房地部将持续加强国际交流与合作，为下一代打造更绿色、更智慧及更宜居的城市。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/341871109c63a60689b065be6f18f4da685d04051483f-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：倪可敏今考察北京雄安新区·推动马中城市规划交流合作、news malaysia
 
 > 原文出處：[倪可敏今考察北京雄安新区·推动马中城市规划交流合作](https://bernama.com/man/news.php?id=2647483)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有｜自動轉載整理，如有出入以原文為準
-
-
----
-### 法米明日访新加坡商讨网络安全·马新印探讨社媒平台不配合挑战
-
-*2026-12-13 11:54｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F1b655e90b15bb0d9f026b55a24e991cb6b02bc4b641dd&q=75"></div>
-
-（吉隆坡13日马新社讯）昌明政府发言人兼通讯部长拿督斯里法米明日将前往新加坡进行为期一天的访问，与新加坡及印尼同僚会面，探讨如何加强区域社会的互联网安全。
-
-他说，此次会面旨在分享各国在确保更安全互联网环境方面所采取的各项措施及取得的成果与进展。
-
-他说，讨论也将考量其他国家的政策发展，包括澳洲通过有关社交媒体平台算法使用选择权的法律，以及英国限制16岁以下人士使用社交媒体的措施。
-
-“因此，我们看到许多国家已经开始采取类似的做法。”
-
-法米也是班底谷国会议员，他今早出席班底谷国会议员办公室主办的割礼活动后，向记者这么说。
-
-法米说，在访问新加坡期间，他计划与Meta、TikTok及谷歌等数码平台代表会面，讨论他们在落实有关儿童保护及网络安全的修订守则前的准备情况。
-
-他说，一些平台已展现落实必要调整的决心，而另有一些平台仍需进一步推动，以促使它们采取适当措施，确保遵守相关规定。
-
-“因此，我们希望确保这些平台做好准备，让过程顺利进行。”
-
-法米在11月提到，大马、新加坡及印尼预计于12月中旬举行讨论，以协调应对社交媒体平台不愿全面且自动化处理有害网络内容的问题。
-
-他补充，此次与邻国同僚会面，也旨在讨论数码平台服务提供商在处理相关内容时，缺乏合作所带来的共同挑战。
-
-另一方面，法米认为，应继续培养儿童的阅读习惯，以提高他们的专注力及理解能力。
-
-他说，阅读书本能够训练儿童较长时间专注于同一内容，相比之下，使用数码设备则让用户在不同内容之间轻易切换。
-
-“阅读书本时，书本是静止地放在他们手中。因此，阅读和理解能力的培养同样重要，这有助于训练孩子在进行某项活动时保持专注。”
-
-標籤：法米明日访新加坡商讨网络安全·马新印探讨社媒平台不配合挑战、news malaysia
-
-> 原文出處：[法米明日访新加坡商讨网络安全·马新印探讨社媒平台不配合挑战](https://bernama.com/man/news.php?id=2647473)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有｜自動轉載整理，如有出入以原文為準
 
 
 ---
@@ -826,6 +844,8 @@ RelatedNews Recommended
 
 他表明，经济部将继续推动经济结构转型，以解决可能导致我国发展落后的制约因素。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/341871109c63a60689b065be6f18f4da685d04051483f-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：阿克玛：不能安于下游优势 · 大马须推动自主研发晶片、news malaysia
 
 > 原文出處：[阿克玛：不能安于下游优势 · 大马须推动自主研发晶片](https://bernama.com/man/news.php?id=2646245)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有｜自動轉載整理，如有出入以原文為準
@@ -868,6 +888,8 @@ RelatedNews Recommended
 
 “对于LVGT，在12个月内销往大马的低价商品总额超过50万令吉的卖家，必须向大马皇家关税局注册。此义务也涵盖在LVGT条例之下，被视为卖家的平台营运商。”
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/341871109c63a60689b065be6f18f4da685d04051483f-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：第二财长：SJKP自2008年批近13万份申请、news malaysia
 
 > 原文出處：[第二财长：SJKP自2008年批近13万份申请](https://bernama.com/man/news.php?id=2645994)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有｜自動轉載整理，如有出入以原文為準
@@ -893,6 +915,8 @@ RelatedNews Recommended
 他今天在上议院总结2027年供应法案辩论时，这么说。
 
 有鉴于此，沈志勤说，该数据显示我国人民的就业机会增加，尤其是在就业质量及薪金有所提升。
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/341871109c63a60689b065be6f18f4da685d04051483f-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：2022至今年9月制造业创逾33万工作、news malaysia
 
@@ -974,6 +998,8 @@ RelatedNews Recommended
 
 2025年，泰国是马来西亚全球第六大贸易伙伴，也是东盟国家中第二大贸易伙伴，双边贸易总额达1185亿7000万令吉（277亿3000万美元）。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/341871109c63a60689b065be6f18f4da685d04051483f-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：首10月贸易额提前超越2027目标 · 马泰第二座友谊大桥明年3月动工【视频】、news malaysia
 
 > 原文出處：[首10月贸易额提前超越2027目标 · 马泰第二座友谊大桥明年3月动工【视频】](https://bernama.com/man/news.php?id=2645465)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有｜自動轉載整理，如有出入以原文為準
@@ -1001,6 +1027,8 @@ RelatedNews Recommended
 他也呼吁两国善用拉赫蒙丰富的区域领导经验，造福国际社会更广泛范围。
 
 “让我们把握这个难得的机会，拉赫蒙总统在前苏联、中亚地区乃至塔吉克斯坦都拥有卓越的资历和丰富的经验。我们应借此机会分享他的经验，携手为穆斯林世界和国际社会做出贡献。”
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/341871109c63a60689b065be6f18f4da685d04051483f-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：马塔加强穆斯林世界合作 · 安华：齐推动阿富汗和平【视频】、news malaysia
 
@@ -1039,6 +1067,8 @@ RelatedNews Recommended
 另一方面，安华在首相官邸设官方午宴款待拉赫蒙。
 
 出席者包括外交部长拿督斯里莫哈末哈山、投资、贸易及工业部长拿督斯里佐哈里阿都干尼，以及经济部长阿克玛纳斯鲁拉。
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/341871109c63a60689b065be6f18f4da685d04051483f-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：安华应拉赫蒙邀请明年出访 · 成大马首位首相官访塔吉克、news malaysia
 
@@ -1102,6 +1132,8 @@ RelatedNews Recommended
 
 两国已提前超越此前共同设定的2027年双边贸易额达300亿美元的目标。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/341871109c63a60689b065be6f18f4da685d04051483f-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：马泰重申加强合作惠及人民 · 安华访问延续两国友谊互信、news malaysia
 
 > 原文出處：[马泰重申加强合作惠及人民 · 安华访问延续两国友谊互信](https://bernama.com/man/news.php?id=2645350)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有｜自動轉載整理，如有出入以原文為準
@@ -1148,6 +1180,8 @@ RelatedNews Recommended
 
 他希望双方通过分享专业知识及经验，能够加强两国应对安全挑战的能力，同时提高灾害管理方面的应急准备。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/341871109c63a60689b065be6f18f4da685d04051483f-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：卡塔尔投资局有意拓展在马投资·扎希：加强安全及灾害管理合作、news malaysia
 
 > 原文出處：[卡塔尔投资局有意拓展在马投资·扎希：加强安全及灾害管理合作](https://bernama.com/man/news.php?id=2645249)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有｜自動轉載整理，如有出入以原文為準
@@ -1185,6 +1219,8 @@ RelatedNews Recommended
 他感谢卡塔尔政府的热情款待，并肯定该国在确保对话和外交渠道保持畅通方面所发挥的作用，尤其是在推动西亚和平的努力方面。
 
 卡塔尔是大马在西亚的主要战略伙伴之一，两国去年的双边贸易额达33亿7000万令吉（7亿9000万美元）。
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/341871109c63a60689b065be6f18f4da685d04051483f-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：扎希：大马愿与格鲁吉亚分享清真认证专业、news malaysia
 
@@ -1252,6 +1288,8 @@ RS Hyper 专为最大限度提高空间受限型仓库环境中的吞吐量而�
 
 RS Hyper 在高并发作业、路径密度、取货效率、运营安全和工业设计等方面实现了多项技术突破：
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/341871109c63a60689b065be6f18f4da685d04051483f-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：彰显紧凑空间内的高吞吐能力、news malaysia
 
 > 原文出處：[Geekplus RoboShuttle Hyper 入围 IFOY Award 2027 决赛，彰显紧凑空间内的高吞吐能力](https://bernama.com/man/news.php?id=2646869)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有｜自動轉載整理，如有出入以原文為準
@@ -1275,6 +1313,8 @@ Denodo 荣获 AWS Financial Services Technology Competency 认证
 SOURCE: Denodo Technologies Inc. (“Denodo”)
 
 RelatedNews Recommended
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/341871109c63a60689b065be6f18f4da685d04051483f-medium?w=1200&ssl=1&quality=75"></div>
 
 明年执法津贴增至300令吉 · 逾4千陆交局执法人员受惠
 
@@ -1331,6 +1371,8 @@ MDP 是 Nearhuman 的第二款产品，此前其第一款产品车载 AI 安全�
 媒体垂询： Nearhuman 新闻办公室 info@nearhuman.co
 
 SOURCE: Nearhuman Ltd
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/341871109c63a60689b065be6f18f4da685d04051483f-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：Nearhuman 推出 MDP、以便于 AI 智能体操控联网硬件、news malaysia
 
@@ -1394,6 +1436,8 @@ YYForce Inc. 投资者关系部 电子邮箱：ir@yyforce.ai 官网： https://w
 
 SOURCE: YYForce Inc.
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/341871109c63a60689b065be6f18f4da685d04051483f-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：YYForce 力争 2027 年泰国业务营收突破 1 亿泰铢、news malaysia
 
 > 原文出處：[YYForce 力争 2027 年泰国业务营收突破 1 亿泰铢](https://bernama.com/man/news.php?id=2645925)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有｜自動轉載整理，如有出入以原文為準
@@ -1433,6 +1477,8 @@ Amazon Leo 是 Amazon 的低地球轨道卫星网络。其使命是为现有网�
 本公告可能包含基于当前对未来事件的预期和假设而作出的前瞻性陈述。这些陈述可通过诸如“预计”、“将”或类似术语加以识别，受风险和不确定性影响，可能会被证明不准确。这些陈述反映了截至本公告日期可获得的信息，相关公司不承担更新其内容的任何义务。不能保证任何前瞻性陈述必将实现，不应过度依赖此类陈述。本公告不构成任何司法管辖区内的金融推广或证券买卖要约。
 
 本公告所附照片可通过以下链接获取： http://www.globenewswire.com/NewsRoom/AttachmentNg/72d9b084-f23c-483e-a34c-2eb208d754f2
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/341871109c63a60689b065be6f18f4da685d04051483f-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：SPACE42 与 Amazon Leo 在阿联酋推出低地球轨道宽带服务、news malaysia
 
@@ -1479,6 +1525,8 @@ Gartner 于 2026 年 10 月警告称：“攻击者往往会在环境中潜伏�
 此次产品发布恰逢 Quest Security Labs 发布年度《2027 年 ITDR 现状研究》。研究发现，目前已有 66% 的组织建立了 ITDR 实践体系，高于去年的 57%。尽管取得了进展，仍有 65% 的组织表示，非人类身份是其身份基础设施中最难监控或保护的部分；目前仅有 46% 的组织使用自动化威胁响应功能；73% 的组织每年进行身份恢复测试的次数不足两次。只有 37% 的组织表示，非常有把握在遭遇勒索软件攻击后完全恢复身份系统。
 
 研究结果进一步表明，行业正日益将重心转向身份韧性：安全负责人不仅要检测威胁，还必须持续了解身份风险暴露情况、遏制安全失陷，并在预防措施失效时恢复可信的业务运行。
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/341871109c63a60689b065be6f18f4da685d04051483f-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：Quest Software 推动新一代身份安全发展、65% 的企业认为非人类身份是最大威胁、news malaysia
 
