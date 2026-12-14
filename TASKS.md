@@ -220,3 +220,11 @@
 - 頁尾移除 CI 首輪驗證：9 個源嗰輪抓取失敗保留舊檔（含頁尾），其餘全轉新格式；廣告分隔線全球 818 處保留（修前 820，差幅係輪次 churn）。RNZ／台語台同標題同日期去重生效（CI 樹 dup 標題 = 0）。
 - 審計（audit_all）淨返：pictorial 1 篇 DUP-PARA（前後兩棵樹都係同一篇，化妝級問題，保留觀察）；Cofacts EMPTY-BODY 5 篇預期喺 CI 新 round 消失（summary 截斷修復）。
 - 157 測試全過（新增 summary 截斷回歸 2 測試）。
+
+## 第六輪深層審計結果（2026-12-14）
+
+- 頁尾移除：CI 首輪 73/82 源轉新格式、次輪只剩 hakkatv 1 源保留舊檔；`> 原文出處` 全樹掃描只剩嗰 4 檔，係嗰輪抓取失敗 retained（設計行為），下個成功 round 轉換。
+- summary 截斷修復驗證：Cofacts EMPTY-BODY 16 → 0（多行短文保留全文）；清洗後二次 substance 檢查嗰輪剔走 0 篇（檢查生效但無命中，屬預期）。
+- 文章數波動（17,864 → 17,052）成因已查 CI log（run 49281313983）：RTHK 嗰輪俾來源 403 封（sitemap 搵到 35,160 篇但文章頁全 403，靠 Jina 救返 15 篇）、AKP 撞 Jina 匿名 401/429、VOV 部分抓取失敗——全部係出口／限流瞬態，唔係回歸；下個 round 自然回升。
+- 剩低審計flag：montsame/uza EMPTY-BODY（相片文＋短電訊，來源本來就係咁；montsame 嗰批係 retained 舊 feed，下個成功 round 會俾二次檢查剔走）、pictorial DUP-PARA 1 篇（前後兩棵樹同一篇，觀察中）。
+- 用戶側待辦維持：CI repo secret 加 `JINA_API_KEY`（AKP 嗰類靠 Jina 後備嘅源成日撞匿名限流 401/429）。
