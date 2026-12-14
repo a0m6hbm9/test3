@@ -44,7 +44,11 @@
 
 The Associated Press, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/russian-president-vladimir-putin-55970.png?w=800&ssl=1&quality=75" alt="俄羅斯總統普京通過視頻連線發表講話。"></div><p align="center"><em>俄羅斯總統普京通過視頻連線發表講話。</em></p>
+
+在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fmark-carney-narendra-modi-ottawa-inde-69545.JPG&q=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
@@ -59,10 +63,6 @@ The Associated Press, adaptation en chinois par Donna Chan.
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
 
 書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
 
 ---
@@ -296,7 +296,11 @@ Camille Lee表示，少數族裔所面臨的結構性歧視和社會困境，并
 
 Camille Lee最后表示，她更希望大家在游行結束之后，能夠重新投入自己的學習、工作和生活。作為少數族裔，我們既有為社會作出貢獻的責任，也有獲得平等、尊嚴與安全的權利。這些權利并不取決于我們的學歷、職業或社會地位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/russian-president-vladimir-putin-55970.png?w=800&ssl=1&quality=75" alt="俄羅斯總統普京通過視頻連線發表講話。"></div><p align="center"><em>俄羅斯總統普京通過視頻連線發表講話。</em></p>
+
+在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
@@ -311,10 +315,6 @@ Camille Lee最后表示，她更希望大家在游行結束之后，能夠重新
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
 
 書中對中國政策的批評至少在三處被刪除或修改。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
 
 ---
@@ -402,7 +402,11 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 Kate McKenna de CBC News, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/russian-president-vladimir-putin-55970.png?w=800&ssl=1&quality=75" alt="俄羅斯總統普京通過視頻連線發表講話。"></div><p align="center"><em>俄羅斯總統普京通過視頻連線發表講話。</em></p>
+
+在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
@@ -417,10 +421,6 @@ Kate McKenna de CBC News, adaptation en chinois par Donna Chan.
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
-
-Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
 
 ---
@@ -780,7 +780,11 @@ Same：我自己是過來人，想對新移民朋友說，在加拿大累積信�
 
 加拿大議員是如何被選舉出來的？誰可以成為候選人？誰有權投票？各政黨的經費從哪里來？瀏覽一下這些問題的答案，將有助于您理解加拿大的政治生活。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/russian-president-vladimir-putin-55970.png?w=800&ssl=1&quality=75" alt="俄羅斯總統普京通過視頻連線發表講話。"></div><p align="center"><em>俄羅斯總統普京通過視頻連線發表講話。</em></p>
+
+在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
@@ -795,10 +799,6 @@ Same：我自己是過來人，想對新移民朋友說，在加拿大累積信�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
-
-書中對中國政策的批評至少在三處被刪除或修改。
 
 
 ---
@@ -1112,7 +1112,11 @@ Le président Donald Trump s'adresse aux journalistes avant de monter à bord d'
 
 伊朗經濟困境引發的示威活動周四蔓延至邊遠省份，當局稱，至少有六人喪生，這是此次示威活動首次出現死亡事件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/russian-president-vladimir-putin-55970.png?w=800&ssl=1&quality=75" alt="俄羅斯總統普京通過視頻連線發表講話。"></div><p align="center"><em>俄羅斯總統普京通過視頻連線發表講話。</em></p>
+
+在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
@@ -1127,10 +1131,6 @@ Le président Donald Trump s'adresse aux journalistes avant de monter à bord d'
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
-
-書中對中國政策的批評至少在三處被刪除或修改。
 
 
 ---
@@ -2498,7 +2498,11 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 米歇爾.朱諾-卡蘇亞曾經在九零年代擔任加拿大安全情報機構（CSIS）的亞太區主任，研究中國在加拿大的影響力超過三十年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/russian-president-vladimir-putin-55970.png?w=800&ssl=1&quality=75" alt="俄羅斯總統普京通過視頻連線發表講話。"></div><p align="center"><em>俄羅斯總統普京通過視頻連線發表講話。</em></p>
+
+在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
@@ -2513,10 +2517,6 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
-
-書中對中國政策的批評至少在三處被刪除或修改。
 
 
 ---
@@ -2928,7 +2928,11 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 這筆資金將被用于建立新的移民途徑，加快申請處理，并在新移民抵達加拿大后提供支持。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/russian-president-vladimir-putin-55970.png?w=800&ssl=1&quality=75" alt="俄羅斯總統普京通過視頻連線發表講話。"></div><p align="center"><em>俄羅斯總統普京通過視頻連線發表講話。</em></p>
+
+在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
@@ -2943,10 +2947,6 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
-
-書中對中國政策的批評至少在三處被刪除或修改。
 
 
 ---
@@ -3430,7 +3430,11 @@ Le navire Concience (Photo d'archives)
 
 他希望，未來五年，自己的畫廊可以保持 小而精 的狀態，不盲目擴張，繼續踏實做有意義的展覽。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/russian-president-vladimir-putin-55970.png?w=800&ssl=1&quality=75" alt="俄羅斯總統普京通過視頻連線發表講話。"></div><p align="center"><em>俄羅斯總統普京通過視頻連線發表講話。</em></p>
+
+在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
@@ -3445,10 +3449,6 @@ Le navire Concience (Photo d'archives)
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
-
-書中對中國政策的批評至少在三處被刪除或修改。
 
 
 ---
@@ -3572,7 +3572,11 @@ Guillaume Côté是 Ensemble pour les sans-abris 組織的發起人，過去三�
 
 卡加利： 卡城華人社區服務中心 Diversecities （新窗口）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/russian-president-vladimir-putin-55970.png?w=800&ssl=1&quality=75" alt="俄羅斯總統普京通過視頻連線發表講話。"></div><p align="center"><em>俄羅斯總統普京通過視頻連線發表講話。</em></p>
+
+在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
@@ -3587,10 +3591,6 @@ Guillaume Côté是 Ensemble pour les sans-abris 組織的發起人，過去三�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
-
-書中對中國政策的批評至少在三處被刪除或修改。
 
 
 ---
@@ -3814,7 +3814,11 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 
 他說，只要我們能繼續抗爭，我們絕對會堅持下去。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/russian-president-vladimir-putin-55970.png?w=800&ssl=1&quality=75" alt="俄羅斯總統普京通過視頻連線發表講話。"></div><p align="center"><em>俄羅斯總統普京通過視頻連線發表講話。</em></p>
+
+在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
@@ -3829,10 +3833,6 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
-
-書中對中國政策的批評至少在三處被刪除或修改。
 
 
 ---
@@ -3914,7 +3914,11 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 照片：Radio Canada International / Samir Bendjafer
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/russian-president-vladimir-putin-55970.png?w=800&ssl=1&quality=75" alt="俄羅斯總統普京通過視頻連線發表講話。"></div><p align="center"><em>俄羅斯總統普京通過視頻連線發表講話。</em></p>
+
+在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
@@ -3929,10 +3933,6 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
-
-書中對中國政策的批評至少在三處被刪除或修改。
 
 
 ---
@@ -4000,7 +4000,11 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 Murray Brewster & Catharine Tunney de CBC News. Adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/russian-president-vladimir-putin-55970.png?w=800&ssl=1&quality=75" alt="俄羅斯總統普京通過視頻連線發表講話。"></div><p align="center"><em>俄羅斯總統普京通過視頻連線發表講話。</em></p>
+
+在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
@@ -4015,10 +4019,6 @@ Murray Brewster & Catharine Tunney de CBC News. Adaptation en chinois par Donna 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
-
-書中對中國政策的批評至少在三處被刪除或修改。
 
 
 ---
@@ -4156,7 +4156,11 @@ Peter Zimonjic de CBC News, adaptation en chinois par Donna Chan.
 
 Philip Drost de CBC News, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/russian-president-vladimir-putin-55970.png?w=800&ssl=1&quality=75" alt="俄羅斯總統普京通過視頻連線發表講話。"></div><p align="center"><em>俄羅斯總統普京通過視頻連線發表講話。</em></p>
+
+在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
@@ -4171,10 +4175,6 @@ Philip Drost de CBC News, adaptation en chinois par Donna Chan.
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
-
-書中對中國政策的批評至少在三處被刪除或修改。
 
 
 ---
@@ -4334,7 +4334,11 @@ PEQ項目曾于2025年11月被叫停，取而代之的是 技術工人甄選項�
 
 CBC News, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/russian-president-vladimir-putin-55970.png?w=800&ssl=1&quality=75" alt="俄羅斯總統普京通過視頻連線發表講話。"></div><p align="center"><em>俄羅斯總統普京通過視頻連線發表講話。</em></p>
+
+在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
@@ -4349,10 +4353,6 @@ CBC News, adaptation en chinois par Donna Chan.
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
-
-書中對中國政策的批評至少在三處被刪除或修改。
 
 
 ---
@@ -4470,7 +4470,11 @@ CBC News, adaptation en chinois par Donna Chan.
 
 Jessica Chen de Radio-Canada, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/russian-president-vladimir-putin-55970.png?w=800&ssl=1&quality=75" alt="俄羅斯總統普京通過視頻連線發表講話。"></div><p align="center"><em>俄羅斯總統普京通過視頻連線發表講話。</em></p>
+
+在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
@@ -4485,10 +4489,6 @@ Jessica Chen de Radio-Canada, adaptation en chinois par Donna Chan.
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
-
-書中對中國政策的批評至少在三處被刪除或修改。
 
 
 ---
@@ -4558,7 +4558,11 @@ PEQ項目早前曾讓上任政府傷透腦筋。2025年11月宣布關閉該項�
 
 Ariane Fournier de Radio-Canada, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/russian-president-vladimir-putin-55970.png?w=800&ssl=1&quality=75" alt="俄羅斯總統普京通過視頻連線發表講話。"></div><p align="center"><em>俄羅斯總統普京通過視頻連線發表講話。</em></p>
+
+在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
@@ -4573,10 +4577,6 @@ Ariane Fournier de Radio-Canada, adaptation en chinois par Donna Chan.
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
-
-書中對中國政策的批評至少在三處被刪除或修改。
 
 
 ---
@@ -4672,7 +4672,11 @@ Ariane Fournier de Radio-Canada, adaptation en chinois par Donna Chan.
 
 Tiago Roy de Radio-Canada, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/russian-president-vladimir-putin-55970.png?w=800&ssl=1&quality=75" alt="俄羅斯總統普京通過視頻連線發表講話。"></div><p align="center"><em>俄羅斯總統普京通過視頻連線發表講話。</em></p>
+
+在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
@@ -4687,10 +4691,6 @@ Tiago Roy de Radio-Canada, adaptation en chinois par Donna Chan.
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
-
-書中對中國政策的批評至少在三處被刪除或修改。
 
 
 ---
@@ -4758,7 +4758,11 @@ Tiago Roy de Radio-Canada, adaptation en chinois par Donna Chan.
 
 Avec les informations de CBC News et The Canadian Press.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/russian-president-vladimir-putin-55970.png?w=800&ssl=1&quality=75" alt="俄羅斯總統普京通過視頻連線發表講話。"></div><p align="center"><em>俄羅斯總統普京通過視頻連線發表講話。</em></p>
+
+在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
@@ -4773,10 +4777,6 @@ Avec les informations de CBC News et The Canadian Press.
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
-
-書中對中國政策的批評至少在三處被刪除或修改。
 
 
 ---
@@ -4954,7 +4954,11 @@ Sis'moqon · CBC News， adaptation en chinois par Yan Liang
 
 Radio-Canada et CBC News, avec les informations de Canadian Press. Adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/russian-president-vladimir-putin-55970.png?w=800&ssl=1&quality=75" alt="俄羅斯總統普京通過視頻連線發表講話。"></div><p align="center"><em>俄羅斯總統普京通過視頻連線發表講話。</em></p>
+
+在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
@@ -4969,10 +4973,6 @@ Radio-Canada et CBC News, avec les informations de Canadian Press. Adaptation en
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
-
-書中對中國政策的批評至少在三處被刪除或修改。
 
 
 ---
@@ -5030,7 +5030,11 @@ Radio-Canada et CBC News, avec les informations de Canadian Press. Adaptation en
 
 Radio-Canada, avec des informations de Karen Pauls de CBC News. Adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/russian-president-vladimir-putin-55970.png?w=800&ssl=1&quality=75" alt="俄羅斯總統普京通過視頻連線發表講話。"></div><p align="center"><em>俄羅斯總統普京通過視頻連線發表講話。</em></p>
+
+在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
@@ -5045,10 +5049,6 @@ Radio-Canada, avec des informations de Karen Pauls de CBC News. Adaptation en ch
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
-
-書中對中國政策的批評至少在三處被刪除或修改。
 
 
 ---
@@ -5108,7 +5108,11 @@ Radio-Canada, avec des informations de Karen Pauls de CBC News. Adaptation en ch
 
 CBC News, Peter Zimonjic， adaptation en chinois par Yan Liang.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/russian-president-vladimir-putin-55970.png?w=800&ssl=1&quality=75" alt="俄羅斯總統普京通過視頻連線發表講話。"></div><p align="center"><em>俄羅斯總統普京通過視頻連線發表講話。</em></p>
+
+在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
@@ -5123,10 +5127,6 @@ CBC News, Peter Zimonjic， adaptation en chinois par Yan Liang.
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
-
-書中對中國政策的批評至少在三處被刪除或修改。
 
 
 ---
@@ -5192,7 +5192,11 @@ Des ambulances ont été dépêchées sur le lieu de l'accident à Tsawwassen Mi
 
 一份聲明指出，警員已抵達現場，正在調查。警方將其定性為 醫療相關事件 的事故，同時呼吁公眾避開該區域。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/russian-president-vladimir-putin-55970.png?w=800&ssl=1&quality=75" alt="俄羅斯總統普京通過視頻連線發表講話。"></div><p align="center"><em>俄羅斯總統普京通過視頻連線發表講話。</em></p>
+
+在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
@@ -5207,10 +5211,6 @@ Des ambulances ont été dépêchées sur le lieu de l'accident à Tsawwassen Mi
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
-
-書中對中國政策的批評至少在三處被刪除或修改。
 
 
 ---
@@ -5352,7 +5352,11 @@ The Associated Press, adaptation en chinois par Donna Chan.
 
 Ashley Burke, Jillian Kestler-D'Amours de CBC News, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/russian-president-vladimir-putin-55970.png?w=800&ssl=1&quality=75" alt="俄羅斯總統普京通過視頻連線發表講話。"></div><p align="center"><em>俄羅斯總統普京通過視頻連線發表講話。</em></p>
+
+在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
@@ -5367,10 +5371,6 @@ Ashley Burke, Jillian Kestler-D'Amours de CBC News, adaptation en chinois par Do
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
-
-書中對中國政策的批評至少在三處被刪除或修改。
 
 
 ---
@@ -5418,7 +5418,11 @@ Ashley Burke, Jillian Kestler-D'Amours de CBC News, adaptation en chinois par Do
 
 Simon Bérubé et Maggie Wilcox de de Radio-Canada, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/russian-president-vladimir-putin-55970.png?w=800&ssl=1&quality=75" alt="俄羅斯總統普京通過視頻連線發表講話。"></div><p align="center"><em>俄羅斯總統普京通過視頻連線發表講話。</em></p>
+
+在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
@@ -5433,10 +5437,6 @@ Simon Bérubé et Maggie Wilcox de de Radio-Canada, adaptation en chinois par Do
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
-
-書中對中國政策的批評至少在三處被刪除或修改。
 
 
 ---
@@ -5532,7 +5532,11 @@ You Want It Darker：父子間的最后一次合作
 
 La Presse canadienne，adaptation en chinois par Yan Liang
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/russian-president-vladimir-putin-55970.png?w=800&ssl=1&quality=75" alt="俄羅斯總統普京通過視頻連線發表講話。"></div><p align="center"><em>俄羅斯總統普京通過視頻連線發表講話。</em></p>
+
+在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
@@ -5547,10 +5551,6 @@ La Presse canadienne，adaptation en chinois par Yan Liang
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
-
-書中對中國政策的批評至少在三處被刪除或修改。
 
 
 ---
@@ -5598,7 +5598,11 @@ La Presse canadienne，adaptation en chinois par Yan Liang
 
 Abby Hughes de CBC News, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/russian-president-vladimir-putin-55970.png?w=800&ssl=1&quality=75" alt="俄羅斯總統普京通過視頻連線發表講話。"></div><p align="center"><em>俄羅斯總統普京通過視頻連線發表講話。</em></p>
+
+在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
@@ -5613,10 +5617,6 @@ Abby Hughes de CBC News, adaptation en chinois par Donna Chan.
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
-
-書中對中國政策的批評至少在三處被刪除或修改。
 
 
 ---
@@ -5676,7 +5676,11 @@ Abby Hughes de CBC News, adaptation en chinois par Donna Chan.
 
 Peter Zimonjic de CBC News et La Presse canadienne. Adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/russian-president-vladimir-putin-55970.png?w=800&ssl=1&quality=75" alt="俄羅斯總統普京通過視頻連線發表講話。"></div><p align="center"><em>俄羅斯總統普京通過視頻連線發表講話。</em></p>
+
+在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
@@ -5691,10 +5695,6 @@ Peter Zimonjic de CBC News et La Presse canadienne. Adaptation en chinois par Do
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
-
-書中對中國政策的批評至少在三處被刪除或修改。
 
 
 ---
@@ -5736,7 +5736,11 @@ Peter Zimonjic de CBC News et La Presse canadienne. Adaptation en chinois par Do
 
 Jeff Lagerquist et John Mazerolle de CBC News, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/russian-president-vladimir-putin-55970.png?w=800&ssl=1&quality=75" alt="俄羅斯總統普京通過視頻連線發表講話。"></div><p align="center"><em>俄羅斯總統普京通過視頻連線發表講話。</em></p>
+
+在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
@@ -5751,10 +5755,6 @@ Jeff Lagerquist et John Mazerolle de CBC News, adaptation en chinois par Donna C
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
-
-書中對中國政策的批評至少在三處被刪除或修改。
 
 
 ---
@@ -5790,7 +5790,11 @@ Jeff Lagerquist et John Mazerolle de CBC News, adaptation en chinois par Donna C
 
 Aloysius Wong de CBC News, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/russian-president-vladimir-putin-55970.png?w=800&ssl=1&quality=75" alt="俄羅斯總統普京通過視頻連線發表講話。"></div><p align="center"><em>俄羅斯總統普京通過視頻連線發表講話。</em></p>
+
+在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
@@ -5805,10 +5809,6 @@ Aloysius Wong de CBC News, adaptation en chinois par Donna Chan.
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
-
-書中對中國政策的批評至少在三處被刪除或修改。
 
 
 ---
@@ -5900,7 +5900,11 @@ Aloysius Wong de CBC News, adaptation en chinois par Donna Chan.
 
 照片：Reuters / Ann Wang
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/russian-president-vladimir-putin-55970.png?w=800&ssl=1&quality=75" alt="俄羅斯總統普京通過視頻連線發表講話。"></div><p align="center"><em>俄羅斯總統普京通過視頻連線發表講話。</em></p>
+
+在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
@@ -5915,10 +5919,6 @@ Aloysius Wong de CBC News, adaptation en chinois par Donna Chan.
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
-
-書中對中國政策的批評至少在三處被刪除或修改。
 
 
 ---
@@ -6008,7 +6008,11 @@ Aloysius Wong de CBC News, adaptation en chinois par Donna Chan.
 
 他最后表示，我希望人們能看清這件事情的本質，我們移居美國，做為新移民，該如何理解這個國家，該如何以美國利益為核心，而不要讓一些舊有的觀點來傷害破壞這個國家的法律體系。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/russian-president-vladimir-putin-55970.png?w=800&ssl=1&quality=75" alt="俄羅斯總統普京通過視頻連線發表講話。"></div><p align="center"><em>俄羅斯總統普京通過視頻連線發表講話。</em></p>
+
+在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
@@ -6023,10 +6027,6 @@ Aloysius Wong de CBC News, adaptation en chinois par Donna Chan.
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
-
-書中對中國政策的批評至少在三處被刪除或修改。
 
 
 ---
@@ -6140,7 +6140,11 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 2026年夏季的移民沙龍（SIIQ）活動上，新移民可以在這里找到與法語學習、工作機會、移民程序、社會服務、以及魁省其他地區等不同的信息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/russian-president-vladimir-putin-55970.png?w=800&ssl=1&quality=75" alt="俄羅斯總統普京通過視頻連線發表講話。"></div><p align="center"><em>俄羅斯總統普京通過視頻連線發表講話。</em></p>
+
+在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
@@ -6155,10 +6159,6 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
-
-書中對中國政策的批評至少在三處被刪除或修改。
 
 
 ---
@@ -6254,7 +6254,11 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 照片：Radio-Canada / Statistics Canada/CBC
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/russian-president-vladimir-putin-55970.png?w=800&ssl=1&quality=75" alt="俄羅斯總統普京通過視頻連線發表講話。"></div><p align="center"><em>俄羅斯總統普京通過視頻連線發表講話。</em></p>
+
+在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
@@ -6269,10 +6273,6 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
-
-書中對中國政策的批評至少在三處被刪除或修改。
 
 
 ---
@@ -6510,7 +6510,11 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 加廣感謝杰森.肯尼接收采訪，作為與平反華裔人頭稅的整個過程最為密切的政府官員代表，與我們共同回顧那段對華裔來說非常重要的歷史。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/russian-president-vladimir-putin-55970.png?w=800&ssl=1&quality=75" alt="俄羅斯總統普京通過視頻連線發表講話。"></div><p align="center"><em>俄羅斯總統普京通過視頻連線發表講話。</em></p>
+
+在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
@@ -6525,10 +6529,6 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
-
-書中對中國政策的批評至少在三處被刪除或修改。
 
 
 ---
@@ -6612,7 +6612,11 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 來自溫哥華的華裔-烏克蘭/波蘭混血歌手葉銘恒（Tayler Shaw）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/russian-president-vladimir-putin-55970.png?w=800&ssl=1&quality=75" alt="俄羅斯總統普京通過視頻連線發表講話。"></div><p align="center"><em>俄羅斯總統普京通過視頻連線發表講話。</em></p>
+
+在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
@@ -6627,10 +6631,6 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
-
-書中對中國政策的批評至少在三處被刪除或修改。
 
 
 ---
@@ -6714,7 +6714,11 @@ Steven Neu （網名：老牛）是艾省卡爾加里某石油公司付總裁，
 
 2008年，老牛出版作品《印第安悲歌》（本人提供）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/russian-president-vladimir-putin-55970.png?w=800&ssl=1&quality=75" alt="俄羅斯總統普京通過視頻連線發表講話。"></div><p align="center"><em>俄羅斯總統普京通過視頻連線發表講話。</em></p>
+
+在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
@@ -6729,10 +6733,6 @@ Steven Neu （網名：老牛）是艾省卡爾加里某石油公司付總裁，
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
-
-書中對中國政策的批評至少在三處被刪除或修改。
 
 
 ---
@@ -6856,7 +6856,11 @@ CBC的報道稱，總理卡尼表示，他對憲法改革持開放態度。
 
 照片：Radio-Canada / 本人提供
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/russian-president-vladimir-putin-55970.png?w=800&ssl=1&quality=75" alt="俄羅斯總統普京通過視頻連線發表講話。"></div><p align="center"><em>俄羅斯總統普京通過視頻連線發表講話。</em></p>
+
+在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
@@ -6871,10 +6875,6 @@ CBC的報道稱，總理卡尼表示，他對憲法改革持開放態度。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
-
-書中對中國政策的批評至少在三處被刪除或修改。
 
 
 ---
@@ -7106,7 +7106,11 @@ CBC的報道稱，總理卡尼表示，他對憲法改革持開放態度。
 
 照片：The Canadian Press / Jack Farrell
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/russian-president-vladimir-putin-55970.png?w=800&ssl=1&quality=75" alt="俄羅斯總統普京通過視頻連線發表講話。"></div><p align="center"><em>俄羅斯總統普京通過視頻連線發表講話。</em></p>
+
+在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
@@ -7121,10 +7125,6 @@ CBC的報道稱，總理卡尼表示，他對憲法改革持開放態度。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
-
-書中對中國政策的批評至少在三處被刪除或修改。
 
 
 ---
@@ -7246,7 +7246,11 @@ CBC的報道稱，總理卡尼表示，他對憲法改革持開放態度。
 
 照片：The Canadian Press / Jack Farrell
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fliang-jie-cai-new-york.jpg&q=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/russian-president-vladimir-putin-55970.png?w=800&ssl=1&quality=75" alt="俄羅斯總統普京通過視頻連線發表講話。"></div><p align="center"><em>俄羅斯總統普京通過視頻連線發表講話。</em></p>
+
+在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_160/v1/ici-info/1x1/liang-jie-cai-new-york.jpg?w=800&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
@@ -7261,7 +7265,3 @@ CBC的報道稱，總理卡尼表示，他對憲法改革持開放態度。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_160%2Fv1%2Fici-info%2F1x1%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
-
-書中對中國政策的批評至少在三處被刪除或修改。

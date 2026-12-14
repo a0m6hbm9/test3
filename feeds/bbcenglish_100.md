@@ -62,6 +62,14 @@ Baroness Anne Longfield warns that similar abuse is "still happening now" as the
 
 
 ---
+### UK electric vehicle sales target to be cut by government
+
+*2026-12-14 22:02*
+
+New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.
+
+
+---
 ### Russia confirms Christmas and New Year ceasefires in Ukraine
 
 *2026-12-14 16:23*
@@ -75,14 +83,6 @@ If the December and January ceasefires are observed, Ukraine will have a total o
 *2026-12-14 16:03*
 
 It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.
-
-
----
-### No court action over Ann Widdecombe death comments
-
-*2026-12-14 15:27*
-
-The University of Aberdeen employee was charged over social media comments about the death of the former MP.
 
 
 ---
@@ -160,9 +160,9 @@ The move is likely to trigger fresh debate about Britain's energy strategy and t
 ---
 ### Teenager pleads not guilty to murder of Liang Jie Cai in New York subway attack
 
-*2026-12-14 17:53*
+*2026-12-14 22:25*
 
-A judge also rules that Naizaya Gaddist's case will stay in criminal court rather than family court, where sentencing is less severe.
+Naizaya Gaddist will be tried as an adult in a criminal court, while the other two suspects, aged 13 and 15, will face the charges in a family court for the fatal attack.
 
 
 ---
@@ -222,14 +222,6 @@ Boxing promoter Frank Warren says he does not feel that Tyson Fury needs to figh
 
 
 ---
-### Vasseur resigns as Ferrari team boss after difficult season
-
-*2026-12-14 10:08*
-
-Frederic Vasseur resigns as Ferrari team principal with immediate effect.
-
-
----
 ### Six-game ban is sad and weird - Springboks' Erasmus
 
 *2026-12-14 16:25*
@@ -238,16 +230,24 @@ South Africa head coach Rassie Erasmus says a six-match ban, which means he will
 
 
 ---
+### Lack of response to Tarling death unbearable, says father
+
+*2026-12-14 21:12*
+
+The father of cyclist Fin Tarling, who died in a collision with a van during a race, says there has been an "unbearable" lack of subsequent action from the sport's world governing body.
+
+
+---
+### PSG rival Arsenal for Nusa - Tuesday's gossip
+
+*2026-12-14 21:06*
+
+Arsenal will face competition from Paris St-Germain for RB Leipzig's Antonio Nusa, while Victor Osimhen is keen to join Manchester United.
+
+
+---
 ### The English coaches set to battle the Lionesses in Brazil
 
 *2026-12-14 08:00*
 
 When the Lionesses head to the 2027 Women's World Cup next summer, there will be four Englishwomen hoping to beat them to the title.
-
-
----
-### Afghan players may be barred from English cricket
-
-*2026-12-14 14:28*
-
-Afghanistan players could be blocked from playing in domestic English competitions in response to the England and Wales Cricket Board’s stance on the Afghanistan Premier League.

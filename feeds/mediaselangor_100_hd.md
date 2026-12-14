@@ -2526,7 +2526,7 @@ Car Medic有限公司经理官建兴与官宙维受访时表示，公司作为�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F6c1347021ac8a431a0f6eecd66ccb11c.jpg&q=75" alt="法米：内阁同意修订弃置车管理指南"></div><p align="center"><em>法米：内阁同意修订弃置车管理指南</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F8f542438bde79a10131c1038ee4eecf8.jpg&q=75" alt="太子园第三期草场焕然一新 安邦市会拨5万提升设施"></div><p align="center"><em>太子园第三期草场焕然一新 安邦市会拨5万提升设施</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/8f542438bde79a10131c1038ee4eecf8.jpg?w=1200&ssl=1&quality=75" alt="太子园第三期草场焕然一新 安邦市会拨5万提升设施"></div><p align="center"><em>太子园第三期草场焕然一新 安邦市会拨5万提升设施</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F6740b94cb1f2052b49d26eee49399a12.jpg&q=75" alt="MPAJ辖区内取缔废车 发14罚单·5次充公"></div><p align="center"><em>MPAJ辖区内取缔废车 发14罚单·5次充公</em></p>
 
@@ -3024,7 +3024,7 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 “LRT3的通车对巴生区的居民与商家肯定是利好消息，因为这条现代化的公共交通系统已有效的贯通巴生，为社区发展注入新的活力。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F09%2Ff3f68d045f597c219d0ac4d7f9ecd963.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/f3f68d045f597c219d0ac4d7f9ecd963.jpg?w=1200&ssl=1&quality=75"></div>
 
 巴生市中心与老街最能体现沉寂的缩影。务边路、太平街与中路，曾是商贸繁盛的地带，但如今人潮锐减，店屋大量空置。
 
@@ -3064,7 +3064,7 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F1c777f4a6c837035420b47ef728260cb.jpg&q=75" alt="LRT3成巴生谷西部重要交通枢纽 阿米鲁丁：惠及逾200万居民"></div><p align="center"><em>LRT3成巴生谷西部重要交通枢纽 阿米鲁丁：惠及逾200万居民</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2Fc2c1ff0748c7ab0d90358989e8944613.jpg&q=75" alt="嘉玛丽雅：LRT3助改变通勤习惯 将与MBPJ商改善周边设施"></div><p align="center"><em>嘉玛丽雅：LRT3助改变通勤习惯 将与MBPJ商改善周边设施</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/c2c1ff0748c7ab0d90358989e8944613.jpg?w=1200&ssl=1&quality=75" alt="嘉玛丽雅：LRT3助改变通勤习惯 将与MBPJ商改善周边设施"></div><p align="center"><em>嘉玛丽雅：LRT3助改变通勤习惯 将与MBPJ商改善周边设施</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2Fe32996b7115b47dabfdffde5f9c42dac.jpg&q=75" alt="巴生居民对LRT3充满期待 议员盼善用公共交通接驳服务"></div><p align="center"><em>巴生居民对LRT3充满期待 议员盼善用公共交通接驳服务</em></p>
 
@@ -4902,11 +4902,11 @@ klang_tourism_19&20：
 
 *2025-08-13 03:30*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F7102f2d9fed9f0d46fa427081849f786.jpg&q=75" alt="从蚶田到景点 双溪由渔村华丽转身 【2/2】"></div><p align="center"><em>从蚶田到景点 双溪由渔村华丽转身 【2/2】</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/7102f2d9fed9f0d46fa427081849f786.jpg?w=1200&ssl=1&quality=75" alt="从蚶田到景点 双溪由渔村华丽转身 【2/2】"></div><p align="center"><em>从蚶田到景点 双溪由渔村华丽转身 【2/2】</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2Fd5cedd027c0a2367129a1c4fb70d241b.jpg&q=75" alt="从蚶田到景点 双溪由渔村华丽转身 【2/2】"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F8baf8764f81a66b8cf85435141fe4432.jpg&q=75" alt="从蚶田到景点 双溪由渔村华丽转身 【2/2】"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/8baf8764f81a66b8cf85435141fe4432.jpg?w=1200&ssl=1&quality=75" alt="从蚶田到景点 双溪由渔村华丽转身 【2/2】"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2Fbd30e8edf8265d50236f1d1b8d986262.jpg&q=75" alt="从蚶田到景点 双溪由渔村华丽转身 【2/2】"></div>
 
@@ -4966,7 +4966,7 @@ Siham街是村里的独特风景。过去，许多村民在家门前剥蚶，蚶
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2Ff62b09ff964ee8399919cb3e6eec7d02.jpg&q=75" alt="百年蚶村 听双溪由潮起潮落【1/2】"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F7102f2d9fed9f0d46fa427081849f786.jpg&q=75" alt="百年蚶村 听双溪由潮起潮落【1/2】"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/7102f2d9fed9f0d46fa427081849f786.jpg?w=1200&ssl=1&quality=75" alt="百年蚶村 听双溪由潮起潮落【1/2】"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F5efc42a5026bf7d05dbad61798b3c1c0.jpg&q=75" alt="百年蚶村 听双溪由潮起潮落【1/2】"></div>
 
@@ -4982,7 +4982,7 @@ Siham街是村里的独特风景。过去，许多村民在家门前剥蚶，蚶
 
 在接受《雪兰莪媒体》的采访中，双溪由渔村村长黄跃前安排了与村委成员吴秀慧、张伟佺、陈玟輮的对话，他们分享了与双溪由渔村的故事和回忆。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F8baf8764f81a66b8cf85435141fe4432.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/8baf8764f81a66b8cf85435141fe4432.jpg?w=1200&ssl=1&quality=75"></div>
 
 双溪由渔村早期交通不便，村民们上下学都需依赖渡轮。一旦错过渡轮班次，必须绕过一座大山而行，得耗时1小时以上。
 

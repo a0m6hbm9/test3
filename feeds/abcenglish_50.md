@@ -1,4 +1,94 @@
-### Tim Tszyu resists retirement calls after fourth knockout loss
+### Live: PM meets Donald Trump at G20 meeting in Florida
+
+*2026-12-14 22:16｜Joshua Boscaini*
+
+Anthony Albanese has met with US President Donald Trump at the G20 summit in Miami, Florida. Follow live.
+
+標籤：Government and Politics、Federal Government、Parliament
+
+
+---
+### Road to garden village used in The Great Gatsby set to reopen
+
+*2026-12-14 22:16｜Lani Oataway*
+
+Eight months after it was closed to tourists due to significant instability, the road to garden estates and nut farms has been deemed safe enough to reopen.
+
+標籤：Roads、Regional Communities、Travel and Tourism
+
+
+---
+### Woolworths warns of 'difficult few days' ahead as suppliers lose products
+
+*2026-12-14 22:15｜Stephanie Chalmers*
+
+Supermarket giant Woolworths says supply gaps have extended to metro Sydney and greater Melbourne, causing shortages of meat, groceries, fruit and vegetables.
+
+標籤：Cyber Crime、Supermarkets
+
+
+---
+### Hobart City Council rejects bid for mandatory Acknowledgement of Country
+
+*2026-12-14 22:07｜Lucy Shannon*
+
+Hobart City Council has knocked back a bid to introduce mandatory Acknowledgements of Country at the start of every meeting.
+
+標籤：Local Government、Indigenous Protocols、Race Relations、Reconciliation
+
+
+---
+### Warren Buffet will donate fortune to employees as well as charity
+
+*2026-12-14 21:54*
+
+Warren Buffet's fortune will mostly be distributed to charity in the next eight years. But the billionaire left millions to family members and others in his circle. The details are now public.
+
+標籤：Business, Economics and Finance
+
+
+---
+### Demand for homelessness support surges ahead of festive season
+
+*2026-12-14 21:33｜Isabella Carbone*
+
+More than 120 people have sought help for the first time from an Adelaide homelessness service in recent weeks, with record demand for food and essentials.
+
+標籤：Homelessness、Christmas、Community Organisations
+
+
+---
+### NSW prospects take over AFLW draft as Swans and Giants cash in
+
+*2026-12-14 21:07*
+
+The best talent in NSW, a region that traditionally has been a recruiting wasteland for Australian rules football, took centre stage at the AFLW draft.
+
+標籤：AFL Women’s、Australian Rules Football、Sport
+
+
+---
+### Doctors urge NT government to expedite air testing for carcinogens
+
+*2026-12-14 20:51｜Roxanne Fitzgerald*
+
+Northern Territory doctors are urging the NT government to fast-track air quality testing for toxic pollutants including carcinogens in Darwin, after it was revealed the nearby Inpex gas plant has been releasing harmful emissions into the air since 2019.
+
+標籤：Doctors and Medical Professionals、Air Pollution、Oil and Gas、Greenhouse Gases、Business and Industry Regulation、State and Territory Government
+
+
+---
+### Live: Woolworths says SE Qld, Adelaide hit hardest by grocery supply gaps
+
+*2026-12-14 20:19｜Alison Branley and Jasper Wells*
+
+Woolworths says it's working hard to ensure supplies, while the Australian dollar is in the doldrums. Follow live.
+
+標籤：Stock Market、Economic Trends and Indicators、Interest Rates、Inflation、Cost of Living
+
+
+---
+### Tszyu says he will return to ring despite health warnings from boxing peers
 
 *2026-12-14 20:10*
 
@@ -18,7 +108,7 @@ The Rural Fire Service and waste facilities are urging people to consider the fi
 
 
 ---
-### Cruz Hewitt granted wildcard to first Australian Open main draw
+### Lleyton Hewitt's son awarded wildcard spot in Australian Open
 
 *2026-12-14 19:47*
 
@@ -28,7 +118,7 @@ Cruz Hewitt will make his hotly anticipated Australian Open main draw debut in 2
 
 
 ---
-### All ACT government departments failing in reducing workplace harm
+### More 'worn out' Canberra teachers reporting negative impacts on wellbeing
 
 *2026-12-14 19:41｜Adam Shirley*
 
@@ -60,7 +150,7 @@ Abuse survivors like Peter Morris have been left in limbo in their pursuit for c
 ---
 ### Bridge over busy NSW highway allows wildlife to take the high road
 
-*2026-12-14 19:27*
+*2026-12-14 19:27｜Kelly Fuller*
 
 Spiky bottoms and tiny furry tails are being captured by hidden cameras on a wildlife bridge above the Princes Motorway.
 
@@ -78,7 +168,7 @@ World leaders including Prime Minister Anthony Albanese are forced to sit silent
 
 
 ---
-### PALM scheme needs more oversight to prevent modern slavery, institute says
+### Risk of modern slavery if PALM scheme oversight not improved, institute says
 
 *2026-12-14 19:08｜Emma Field and Justine Longmore*
 
@@ -98,7 +188,7 @@ Government departments are adopting artificial intelligence "largely without con
 
 
 ---
-### Melbourne woman accuses Vietnam of 'lies' over her husband's detention
+### Vietnam account of Australian man's detention 'full of lies', wife says
 
 *2026-12-14 19:07｜Mary Tran and Stephen Dziedzic*
 
@@ -108,7 +198,7 @@ Vietnam has "firmly and categorically" rejected allegations it abducted Melbourn
 
 
 ---
-### Humid heat flagged as a major risk in Australia's climate report card
+### Major climate report warns of dangerous heat and humidity duo
 
 *2026-12-14 19:05｜Romy Stephens*
 
@@ -155,93 +245,3 @@ The five-time Archibald Prize finalist — and bestselling author and stand-up c
 A new analysis suggests some patients with early-stage triple-negative breast cancer may not need post-operative immunotherapy. But more research is needed before guidelines change.
 
 標籤：Breast Cancer、Cancer、Medical Research
-
-
----
-### Hundreds of investors lose $25 million as resort developer flies overseas
-
-*2026-12-14 18:20｜Jessica Longbottom and Bec Symons*
-
-Families were sold a dream of resort-style living. Now they're living a nightmare, with nothing to show for their investment after the developer flew to Pakistan.
-
-標籤：Courts、Urban Development and Planning、Business, Economics and Finance
-
-
----
-### More than 24 hours in emergency not unusual for northern Tasmanian patients
-
-*2026-12-14 18:17｜Lucy MacDonald*
-
-A report shows Tasmanian hospitals are going in the wrong direction on almost all indicators, with patients at northern hospitals regularly waiting more than a day in emergency departments before they're admitted to a ward.
-
-標籤：Public Health、Disaster and Emergency Response、Health Administration
-
-
----
-### A year after Bondi, pain lingers as mourners call for rejection of hate
-
-*2026-12-14 18:06｜Dan Harrison*
-
-As people came together to remember the victims of the deadliest terror attack on Australian soil, many expressed a determination not to be cowed by terror, while some said the attack was entirely foreseeable.
-
-標籤：Terrorism
-
-
----
-### How AI threatens to break the great social compact of our time
-
-*2026-12-14 18:00｜Ian Verrender*
-
-The era where computer geeks get revenge seems to have ended and the economic impact of AI on the workplace looms large.
-
-標籤：AI、Education Policy、Higher Education、Quantum Technology、Society
-
-
----
-### Laundries, accessibility ramps to go in pursuit of cheaper home builds
-
-*2026-12-14 18:00｜Tom Crowley*
-
-The government has released an options paper on ways to simplify the building code, saying the current rules are too complex and costly.
-
-標籤：Federal Government、Government and Politics、Federal Parliament、Economy
-
-
----
-### Rights groups flag 'significant risk' of Australian arms fuelling Sudan war
-
-*2026-12-14 18:00｜Annika Burgess and Caitlin Kelly*
-
-The Australian government is being urged to suspend military exports to the United Arab Emirates, one of its largest weapons markets, over concerns its arms will end up in the hands of militia in Sudan.
-
-標籤：Armed Conflict、Unrest, Conflict and War、Defence Industry
-
-
----
-### Age pensioners unsure about downsizing's impact on payments
-
-*2026-12-14 18:00｜Lottie Twyford*
-
-Heather Hoare says she didn't realise her age pension payments would be impacted by the sale of her home.
-
-標籤：Housing Policy、Older People
-
-
----
-### New Israeli government announces inquiry into October 7 attacks
-
-*2026-12-14 15:22｜Matthew Doran*
-
-The inquiry will look into alleged intelligence and security failures that occurred in the lead up to the October 7 attacks by Hamas, which claimed the lives of around 1,200 people in 2023.
-
-標籤：War
-
-
----
-### British MPs call for review after Prince Harry denied police protection
-
-*2026-12-14 14:20*
-
-The royal was denied security and has had to pay for his own arrangements after he returned to the UK with his wife Meghan and children earlier this year.
-
-標籤：Royalty、Human Interest、World Politics、Government and Politics

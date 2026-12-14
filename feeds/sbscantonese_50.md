@@ -1,3 +1,11 @@
+### 塔州大學收生不足 校園部份土地將改作其他用途
+
+*2026-12-15 08:30*
+
+塔州西北部地區一所大學因學生不足而需將大學部份是土地更改用途。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### SBS 晚間新聞 (2026 年 12 月 14 日)
 
 *2026-12-14 18:33*
@@ -10,7 +18,7 @@
 
 *2026-12-14 18:22*
 
-雪梨一名 80 多歲長者，近日接到電話，當事人稱對方聲音與認識、曾協助申請家居養老服務的工作人員一樣，要求她代買禮品卡 (Gift Card)，並提供卡背面密碼 (PIN)，結果被騙去 2,000 元。 #sbsaudiopodcast #sbscantonese #cantonese
+雪梨一名 80 多歲華裔長者，近日接到電話，當事人稱對方聲音與認識、曾協助申請家居養老服務的工作人員一樣，要求她代買禮品卡 (Gift Card)，並提供卡背面密碼 (PIN)，結果被騙去 2,000 元。警方懷疑，近期發生多宗禮品卡騙案，是以華人社區為目標。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
@@ -387,11 +395,3 @@ From food relief to trauma-informed support for children — Australia's communi
 *2026-12-09 09:00*
 
 儲銀 (RBA) 昨日公布今年最後一次議息結果，維持現金利率在 4.85 厘不變。回顧 2026 年，合共加息五次，累計加息 1.25 厘。加息是儲銀抗通脹唯一出路嗎？ #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### Bonus Practice: #124 Asking about accessibility (Med) - 【SBS學英語】重溫 124 集：了解無障礙設施
-
-*2026-12-09 07:00*
-
-Practise speaking the dialogue from episode #124 Talking about accessibility - 讓我們一同練習上星期在第 124 集學會的詞彙。 Find the full episode, learning notes and more free resources at SBS Learn English . #sbsaudiopodcast #sbslearnenglish - #sbsaudiopodcast #sbscantonese #cantonese

@@ -1,3 +1,83 @@
+### That shit happens! Real life, I’ll stomp you fuck out!
+
+*2026-12-14 21:29｜Cofacts 真的假的（社群查核資料）*
+
+That shit happens! Real life, I’ll stomp you fuck out!
+
+Keep talking, keep talking!
+
+Real life, real life.
+
+Keep talking, I'm telling you, if you don't back the fuck up away from me, I'm telling you, I'm telling you, you're gonna have a problem. I'm telling you back the fuck up away from me.
+
+You see that, I don't give a fuck about none of that. You're gonna back the fuck up away from me, you understand that? You're gonna back the fuck up.
+
+Check. 注意安全。注意安全。我已经录了，我已经录了，我已经录了。
+
+I bet you to fuck you well.
+
+Bitch back the fuck up.
+
+The fuck wrong, motherfucker? That’s why y'all get stomped the fuck up.
+
+Wow, what a great example for your kids. What a great example for your kids, for your little one. What a great example. What a great example. Hey, look at your Open the poster, open the poster. You remember your friend?
+
+Keep talking.
+
+
+---
+### 向凌云 ·追蹤
+
+*2026-12-14 21:29｜Cofacts 真的假的（社群查核資料）*
+
+向凌云 ·追蹤
+
+9小時·日
+
+昨晚和平集會後,我們在地鐵紅線(Metro Red
+
+Line)上遭到威脅和嘲笑——兩個年輕孩子面前。
+
+當我們選擇退後並緩和局勢時,攻擊者把我們的
+
+手機打開並反覆嘲笑我們:「這就是你們被踩踏的
+
+原因。」
+
+克制不是軟弱。對致命暴力和威脅和平通勤者的
+
+受害者進行嘲笑,在我們的城市沒有任何地方。
+
+分享這個訊息,鼓勵大家保持警覺,互相保護,
+
+並堅定地對抗仇恨和交通暴力。
+
+\#StopAsianHate #PublicSafety
+
+\#TransitSafety #StandAgainstHate
+
+\#EndViolence #CommunityUnity
+
+☆為此翻譯評分
+
+
+---
+### 關於梁傑財事件，這就是某些黑人的水準！😱😱😱
+
+*2026-12-14 21:29｜Cofacts 真的假的（社群查核資料）*
+
+關於梁傑財事件，這就是某些黑人的水準！😱😱😱
+
+
+---
+### https://youtu.be/gZTW9x-hGEE?si=HNPyOy6owjpRyJbm
+
+*2026-12-14 21:18｜Cofacts 真的假的（社群查核資料）*
+
+https://youtu.be/gZTW9x-hGEE?si=HNPyOy6owjpRyJbm
+
+
+---
 ### 賴清德到處強姦護理師、立委助理、貪污勞力士手錶。賴清德集結武裝部隊到處強姦市民美術師女人。賴清德集結武裝部隊、武裝車隊到處貪污公器私用、貪污酒、貪污土地、貪污房…
 
 *2026-12-14 20:09｜Cofacts 真的假的（社群查核資料）*
@@ -2035,33 +2115,3 @@ $357,783
 過程公開透明
 
 立即領取限定回饋名額
-
-
----
-### 就可以進行實名認證，先設置交易密碼，地址不要設定
-
-*2026-12-13 11:22｜Cofacts 真的假的（社群查核資料）*
-
-就可以進行實名認證，先設置交易密碼，地址不要設定
-
-
----
-### 記得到右上角的安全中心，進行實名認證，認證結束再截圖傳在此處。
-
-*2026-12-13 11:22｜Cofacts 真的假的（社群查核資料）*
-
-記得到右上角的安全中心，進行實名認證，認證結束再截圖傳在此處。
-
-
----
-### 🧩【合作方式】
-
-*2026-12-13 11:22｜Cofacts 真的假的（社群查核資料）*
-
-🧩【合作方式】
-
-由於您是我們的測試員，所以我們會提供操作資金至您註冊的虛擬貨幣平台內進行程式穩定度測試。
-
-📌您本身【無須支出任何資金】
-
-📌操作過程中不會使用到您的銀行帳戶

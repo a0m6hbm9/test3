@@ -482,7 +482,7 @@ SLP在北宁市开工建设一座占地12.7万平方米的双层厂房项目
 
 （北宁报网）2026年12月，SLP正式启动了位于北宁市安丰II-C工业园区的双层现成厂房（RBF）的SLP园区安丰2C建设项目。该项目标志着SLP在越南北部扩张战略的下一步，同时也为越南最具活力的工业中心之一增添了现代化、灵活且可立即投入运营的生产空间。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fkt-copy-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/kt-copy-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 位于北宁市的SLP园区安丰2C双层厂房项目举行了奠基仪式。
 
@@ -782,9 +782,9 @@ MViSTA是一套连接越南、泰国、马来西亚和新加坡的国际海底�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fkt.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fdl1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/05/dl1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fct3.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/05/ct3.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：2026年北宁水果节绚丽色彩
 
@@ -2338,7 +2338,7 @@ TTDI是一套用于评估各项因素和政策的指标体系，旨在衡量这�
 
 新增全年探险线路不仅能丰富游客选择、缩短等待时间，也有助于缓解旅游业季节性经营问题，为当地居民创造稳定就业和收入。同时，此举将进一步挖掘世界自然遗产风芽-格邦国家公园的旅游潜力，推动遗产保护与旅游发展相协调，提升广治省旅游吸引力，为2027年国家旅游年增添新亮点。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fct3.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/05/ct3.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fct.jpg&q=75"></div>
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title><![CDATA[ABC News English（澳洲廣播公司英文）]]></title>
-  <updated>2026-12-14T20:10:12+00:00</updated>
+  <updated>2026-12-14T22:16:20+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -11,8 +11,149 @@
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-15/federal-politics-live-blog-albanese-trump/107500250</id>
+    <title><![CDATA[Live: PM meets Donald Trump at G20 meeting in Florida]]></title>
+    <updated>2026-12-14T22:16:20+00:00</updated>
+    <author>
+      <name>Joshua Boscaini</name>
+    </author>
+    <content type="html"><![CDATA[<p>Anthony Albanese has met with US President Donald Trump at the G20 summit in Miami, Florida. Follow live.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-15/federal-politics-live-blog-albanese-trump/107500250"/>
+    <summary><![CDATA[Anthony Albanese has met with US President Donald Trump at the G20 summit in Miami, Florida. Follow live.]]></summary>
+    <category term="Government and Politics"/>
+    <category term="Federal Government"/>
+    <category term="Parliament"/>
+    <published>2026-12-14T22:16:20+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-15/blue-mountains-mount-wilson-road-reopening/107488168</id>
+    <title><![CDATA[Road to garden village used in The Great Gatsby set to reopen]]></title>
+    <updated>2026-12-14T22:16:02+00:00</updated>
+    <author>
+      <name>Lani Oataway</name>
+    </author>
+    <content type="html"><![CDATA[<p>Eight months after it was closed to tourists due to significant instability, the road to garden estates and nut farms has been deemed safe enough to reopen.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-15/blue-mountains-mount-wilson-road-reopening/107488168"/>
+    <summary><![CDATA[Eight months after it was closed to tourists due to significant instability, the road to garden estates and nut farms has been deemed safe enough to reopen.]]></summary>
+    <category term="Roads"/>
+    <category term="Regional Communities"/>
+    <category term="Travel and Tourism"/>
+    <published>2026-12-14T22:16:02+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-15/woolworths-warns-of-difficult-few-days-ahead/107500080</id>
+    <title><![CDATA[Woolworths warns of 'difficult few days' ahead as suppliers lose products]]></title>
+    <updated>2026-12-14T22:15:14+00:00</updated>
+    <author>
+      <name>Stephanie Chalmers</name>
+    </author>
+    <content type="html"><![CDATA[<p>Supermarket giant Woolworths says supply gaps have extended to metro Sydney and greater Melbourne, causing shortages of meat, groceries, fruit and vegetables.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-15/woolworths-warns-of-difficult-few-days-ahead/107500080"/>
+    <summary><![CDATA[Supermarket giant Woolworths says supply gaps have extended to metro Sydney and greater Melbourne, causing shortages of meat, groceries, fruit and vegetables.]]></summary>
+    <category term="Cyber Crime"/>
+    <category term="Supermarkets"/>
+    <published>2026-12-14T22:15:14+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-15/hobart-council-acknowledgement-of-country-mandatory/107495796</id>
+    <title><![CDATA[Hobart City Council rejects bid for mandatory Acknowledgement of Country]]></title>
+    <updated>2026-12-14T22:07:37+00:00</updated>
+    <author>
+      <name>Lucy Shannon</name>
+    </author>
+    <content type="html"><![CDATA[<p>Hobart City Council has knocked back a bid to introduce mandatory Acknowledgements of Country at the start of every meeting.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-15/hobart-council-acknowledgement-of-country-mandatory/107495796"/>
+    <summary><![CDATA[Hobart City Council has knocked back a bid to introduce mandatory Acknowledgements of Country at the start of every meeting.]]></summary>
+    <category term="Local Government"/>
+    <category term="Indigenous Protocols"/>
+    <category term="Race Relations"/>
+    <category term="Reconciliation"/>
+    <published>2026-12-14T22:07:37+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-15/warren-buffet-leaves-millions-to-longtime-employees/107500006</id>
+    <title><![CDATA[Warren Buffet will donate fortune to employees as well as charity]]></title>
+    <updated>2026-12-14T21:54:04+00:00</updated>
+    <content type="html"><![CDATA[<p>Warren Buffet's fortune will mostly be distributed to charity in the next eight years. But the billionaire left millions to family members and others in his circle. The details are now public.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-15/warren-buffet-leaves-millions-to-longtime-employees/107500006"/>
+    <summary><![CDATA[Warren Buffet's fortune will mostly be distributed to charity in the next eight years. But the billionaire left millions to family members and others in his circle. The details are now public.]]></summary>
+    <category term="Business, Economics and Finance"/>
+    <published>2026-12-14T21:54:04+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-15/sa-hutt-street-homelessness-christmas-demand-surge/107497356</id>
+    <title><![CDATA[Demand for homelessness support surges ahead of festive season]]></title>
+    <updated>2026-12-14T21:33:23+00:00</updated>
+    <author>
+      <name>Isabella Carbone</name>
+    </author>
+    <content type="html"><![CDATA[<p>More than 120 people have sought help for the first time from an Adelaide homelessness service in recent weeks, with record demand for food and essentials.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-15/sa-hutt-street-homelessness-christmas-demand-surge/107497356"/>
+    <summary><![CDATA[More than 120 people have sought help for the first time from an Adelaide homelessness service in recent weeks, with record demand for food and essentials.]]></summary>
+    <category term="Homelessness"/>
+    <category term="Christmas"/>
+    <category term="Community Organisations"/>
+    <published>2026-12-14T21:33:23+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-15/nsw-prospects-take-over-the-aflw-draft/107500044</id>
+    <title><![CDATA[NSW prospects take over AFLW draft as Swans and Giants cash in]]></title>
+    <updated>2026-12-14T21:07:25+00:00</updated>
+    <content type="html"><![CDATA[<p>The best talent in NSW, a region that traditionally has been a recruiting wasteland for Australian rules football, took centre stage at the AFLW draft.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-15/nsw-prospects-take-over-the-aflw-draft/107500044"/>
+    <summary><![CDATA[The best talent in NSW, a region that traditionally has been a recruiting wasteland for Australian rules football, took centre stage at the AFLW draft.]]></summary>
+    <category term="AFL Women’s"/>
+    <category term="Australian Rules Football"/>
+    <category term="Sport"/>
+    <published>2026-12-14T21:07:25+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-15/ama-nt-urges-government-to-fast-track-air-quality-testing-inpex/107493114</id>
+    <title><![CDATA[Doctors urge NT government to expedite air testing for carcinogens]]></title>
+    <updated>2026-12-14T20:51:28+00:00</updated>
+    <author>
+      <name>Roxanne Fitzgerald</name>
+    </author>
+    <content type="html"><![CDATA[<p>Northern Territory doctors are urging the NT government to fast-track air quality testing for toxic pollutants including carcinogens in Darwin, after it was revealed the nearby Inpex gas plant has been releasing harmful emissions into the air since 2019.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-15/ama-nt-urges-government-to-fast-track-air-quality-testing-inpex/107493114"/>
+    <summary><![CDATA[Northern Territory doctors are urging the NT government to fast-track air quality testing for toxic pollutants including carcinogens in Darwin, after it was revealed the nearby Inpex gas plant has been releasing harmful emissions into the air since 2019.]]></summary>
+    <category term="Doctors and Medical Professionals"/>
+    <category term="Air Pollution"/>
+    <category term="Oil and Gas"/>
+    <category term="Greenhouse Gases"/>
+    <category term="Business and Industry Regulation"/>
+    <category term="State and Territory Government"/>
+    <published>2026-12-14T20:51:28+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290</id>
+    <title><![CDATA[Live: Woolworths says SE Qld, Adelaide hit hardest by grocery supply gaps]]></title>
+    <updated>2026-12-14T20:19:05+00:00</updated>
+    <author>
+      <name>Alison Branley and Jasper Wells</name>
+    </author>
+    <content type="html"><![CDATA[<p>Woolworths says it's working hard to ensure supplies, while the Australian dollar is in the doldrums. Follow live.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290"/>
+    <summary><![CDATA[Woolworths says it's working hard to ensure supplies, while the Australian dollar is in the doldrums. Follow live.]]></summary>
+    <category term="Stock Market"/>
+    <category term="Economic Trends and Indicators"/>
+    <category term="Interest Rates"/>
+    <category term="Inflation"/>
+    <category term="Cost of Living"/>
+    <published>2026-12-14T20:19:05+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2026-12-15/tim-tszyu-resists-retirement-calls-after-knockout-loss/107499976</id>
-    <title><![CDATA[Tim Tszyu resists retirement calls after fourth knockout loss]]></title>
+    <title><![CDATA[Tszyu says he will return to ring despite health warnings from boxing peers]]></title>
     <updated>2026-12-14T20:10:12+00:00</updated>
     <content type="html"><![CDATA[<p>A defiant Tim Tszyu is vowing to box on, ignoring pleas to hang up the gloves after a fourth brutal world-title beat-down in the past two-and-a-half years.
 </p>]]></content>
@@ -38,7 +179,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-15/cruz-hewitt-granted-wildcard-to-first-australian-open-main-draw/107499946</id>
-    <title><![CDATA[Cruz Hewitt granted wildcard to first Australian Open main draw]]></title>
+    <title><![CDATA[Lleyton Hewitt's son awarded wildcard spot in Australian Open]]></title>
     <updated>2026-12-14T19:47:03+00:00</updated>
     <content type="html"><![CDATA[<p>Cruz Hewitt will make his hotly anticipated Australian Open main draw debut in 2027 after being awarded a prized wildcard.
 </p>]]></content>
@@ -50,7 +191,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-15/act-directorates-failing-to-reduce-incidence-workplace-injuries/107495792</id>
-    <title><![CDATA[All ACT government departments failing in reducing workplace harm]]></title>
+    <title><![CDATA[More 'worn out' Canberra teachers reporting negative impacts on wellbeing]]></title>
     <updated>2026-12-14T19:41:58+00:00</updated>
     <author>
       <name>Adam Shirley</name>
@@ -96,6 +237,9 @@
     <id>https://www.abc.net.au/news/2026-12-15/cawleys-bridge-wildlife-crossing-threatened-pygmy-possum/107496014</id>
     <title><![CDATA[Bridge over busy NSW highway allows wildlife to take the high road]]></title>
     <updated>2026-12-14T19:27:20+00:00</updated>
+    <author>
+      <name>Kelly Fuller</name>
+    </author>
     <content type="html"><![CDATA[<p>Spiky bottoms and tiny furry tails are being captured by hidden cameras on a wildlife bridge above the Princes Motorway.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-15/cawleys-bridge-wildlife-crossing-threatened-pygmy-possum/107496014"/>
@@ -123,7 +267,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-15/australia-institute-proposal-ato-payments-palm-workers/107495834</id>
-    <title><![CDATA[PALM scheme needs more oversight to prevent modern slavery, institute says]]></title>
+    <title><![CDATA[Risk of modern slavery if PALM scheme oversight not improved, institute says]]></title>
     <updated>2026-12-14T19:08:28+00:00</updated>
     <author>
       <name>Emma Field and Justine Longmore</name>
@@ -156,7 +300,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-15/vietnam-rejects-allegations-it-abducted-hiep-tran/107499390</id>
-    <title><![CDATA[Melbourne woman accuses Vietnam of 'lies' over her husband's detention]]></title>
+    <title><![CDATA[Vietnam account of Australian man's detention 'full of lies', wife says]]></title>
     <updated>2026-12-14T19:07:01+00:00</updated>
     <author>
       <name>Mary Tran and Stephen Dziedzic</name>
@@ -172,7 +316,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-15/humid-heat-flagged-as-major-risk-in-state-of-the-climate-report/107447866</id>
-    <title><![CDATA[Humid heat flagged as a major risk in Australia's climate report card]]></title>
+    <title><![CDATA[Major climate report warns of dangerous heat and humidity duo]]></title>
     <updated>2026-12-14T19:05:32+00:00</updated>
     <author>
       <name>Romy Stephens</name>
@@ -255,145 +399,5 @@
     <category term="Cancer"/>
     <category term="Medical Research"/>
     <published>2026-12-14T18:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/lake-narracan-resort-ijaz-ahmad-ijaz-investigation/107382712</id>
-    <title><![CDATA[Hundreds of investors lose $25 million as resort developer flies overseas]]></title>
-    <updated>2026-12-14T18:20:32+00:00</updated>
-    <author>
-      <name>Jessica Longbottom and Bec Symons</name>
-    </author>
-    <content type="html"><![CDATA[<p>Families were sold a dream of resort-style living. Now they're living a nightmare, with nothing to show for their investment after the developer flew to Pakistan.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/lake-narracan-resort-ijaz-ahmad-ijaz-investigation/107382712"/>
-    <summary><![CDATA[Families were sold a dream of resort-style living. Now they're living a nightmare, with nothing to show for their investment after the developer flew to Pakistan.]]></summary>
-    <category term="Courts"/>
-    <category term="Urban Development and Planning"/>
-    <category term="Business, Economics and Finance"/>
-    <published>2026-12-14T18:20:32+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/emergency-department-wait-times-tasmanian-hospitals/107486200</id>
-    <title><![CDATA[More than 24 hours in emergency not unusual for northern Tasmanian patients]]></title>
-    <updated>2026-12-14T18:17:15+00:00</updated>
-    <author>
-      <name>Lucy MacDonald</name>
-    </author>
-    <content type="html"><![CDATA[<p>A report shows Tasmanian hospitals are going in the wrong direction on almost all indicators, with patients at northern hospitals regularly waiting more than a day in emergency departments before they're admitted to a ward.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/emergency-department-wait-times-tasmanian-hospitals/107486200"/>
-    <summary><![CDATA[A report shows Tasmanian hospitals are going in the wrong direction on almost all indicators, with patients at northern hospitals regularly waiting more than a day in emergency departments before they're admitted to a ward.]]></summary>
-    <category term="Public Health"/>
-    <category term="Disaster and Emergency Response"/>
-    <category term="Health Administration"/>
-    <published>2026-12-14T18:17:15+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/mourners-remember-victims-of-bondi-attack-and-reject-hate/107499556</id>
-    <title><![CDATA[A year after Bondi, pain lingers as mourners call for rejection of hate]]></title>
-    <updated>2026-12-14T18:06:59+00:00</updated>
-    <author>
-      <name>Dan Harrison</name>
-    </author>
-    <content type="html"><![CDATA[<p>As people came together to remember the victims of the deadliest terror attack on Australian soil, many expressed a determination not to be cowed by terror, while some said the attack was entirely foreseeable.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/mourners-remember-victims-of-bondi-attack-and-reject-hate/107499556"/>
-    <summary><![CDATA[As people came together to remember the victims of the deadliest terror attack on Australian soil, many expressed a determination not to be cowed by terror, while some said the attack was entirely foreseeable.]]></summary>
-    <category term="Terrorism"/>
-    <published>2026-12-14T18:06:59+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/nowhere-to-live-and-now-out-of-work-thanks-to-ai/107497478</id>
-    <title><![CDATA[How AI threatens to break the great social compact of our time]]></title>
-    <updated>2026-12-14T18:00:00+00:00</updated>
-    <author>
-      <name>Ian Verrender</name>
-    </author>
-    <content type="html"><![CDATA[<p>The era where computer geeks get revenge seems to have ended and the economic impact of AI on the workplace looms large.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/nowhere-to-live-and-now-out-of-work-thanks-to-ai/107497478"/>
-    <summary><![CDATA[The era where computer geeks get revenge seems to have ended and the economic impact of AI on the workplace looms large.]]></summary>
-    <category term="AI"/>
-    <category term="Education Policy"/>
-    <category term="Higher Education"/>
-    <category term="Quantum Technology"/>
-    <category term="Society"/>
-    <published>2026-12-14T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/laundries-ramps-on-chopping-block-as-labor-pursues-cheap-homes/107498578</id>
-    <title><![CDATA[Laundries, accessibility ramps to go in pursuit of cheaper home builds]]></title>
-    <updated>2026-12-14T18:00:00+00:00</updated>
-    <author>
-      <name>Tom Crowley</name>
-    </author>
-    <content type="html"><![CDATA[<p>The government has released an options paper on ways to simplify the building code, saying the current rules are too complex and costly.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/laundries-ramps-on-chopping-block-as-labor-pursues-cheap-homes/107498578"/>
-    <summary><![CDATA[The government has released an options paper on ways to simplify the building code, saying the current rules are too complex and costly.]]></summary>
-    <category term="Federal Government"/>
-    <category term="Government and Politics"/>
-    <category term="Federal Parliament"/>
-    <category term="Economy"/>
-    <published>2026-12-14T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/australia-weapons-arms-exports-transfers-uae-sudan-civil-war/107473190</id>
-    <title><![CDATA[Rights groups flag 'significant risk' of Australian arms fuelling Sudan war]]></title>
-    <updated>2026-12-14T18:00:00+00:00</updated>
-    <author>
-      <name>Annika Burgess and Caitlin Kelly</name>
-    </author>
-    <content type="html"><![CDATA[<p>The Australian government is being urged to suspend military exports to the United Arab Emirates, one of its largest weapons markets, over concerns its arms will end up in the hands of militia in Sudan.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/australia-weapons-arms-exports-transfers-uae-sudan-civil-war/107473190"/>
-    <summary><![CDATA[The Australian government is being urged to suspend military exports to the United Arab Emirates, one of its largest weapons markets, over concerns its arms will end up in the hands of militia in Sudan.]]></summary>
-    <category term="Armed Conflict"/>
-    <category term="Unrest, Conflict and War"/>
-    <category term="Defence Industry"/>
-    <published>2026-12-14T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/qld-impact-of-downsizing-on-age-pension-payments/107320852</id>
-    <title><![CDATA[Age pensioners unsure about downsizing's impact on payments]]></title>
-    <updated>2026-12-14T18:00:00+00:00</updated>
-    <author>
-      <name>Lottie Twyford</name>
-    </author>
-    <content type="html"><![CDATA[<p>Heather Hoare says she didn't realise her age pension payments would be impacted by the sale of her home.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/qld-impact-of-downsizing-on-age-pension-payments/107320852"/>
-    <summary><![CDATA[Heather Hoare says she didn't realise her age pension payments would be impacted by the sale of her home.]]></summary>
-    <category term="Housing Policy"/>
-    <category term="Older People"/>
-    <published>2026-12-14T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/israel-government-approves-october-7-inquiry/107499382</id>
-    <title><![CDATA[New Israeli government announces inquiry into October 7 attacks]]></title>
-    <updated>2026-12-14T15:22:09+00:00</updated>
-    <author>
-      <name>Matthew Doran</name>
-    </author>
-    <content type="html"><![CDATA[<p>The inquiry will look into alleged intelligence and security failures that occurred in the lead up to the October 7 attacks by Hamas, which claimed the lives of around 1,200 people in 2023.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/israel-government-approves-october-7-inquiry/107499382"/>
-    <summary><![CDATA[The inquiry will look into alleged intelligence and security failures that occurred in the lead up to the October 7 attacks by Hamas, which claimed the lives of around 1,200 people in 2023.]]></summary>
-    <category term="War"/>
-    <published>2026-12-14T15:22:09+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/prince-harry-police-protection-review-appeal/107499554</id>
-    <title><![CDATA[British MPs call for review after Prince Harry denied police protection]]></title>
-    <updated>2026-12-14T14:20:32+00:00</updated>
-    <content type="html"><![CDATA[<p>The royal was denied security and has had to pay for his own arrangements after he returned to the UK with his wife Meghan and children earlier this year.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/prince-harry-police-protection-review-appeal/107499554"/>
-    <summary><![CDATA[The royal was denied security and has had to pay for his own arrangements after he returned to the UK with his wife Meghan and children earlier this year.]]></summary>
-    <category term="Royalty"/>
-    <category term="Human Interest"/>
-    <category term="World Politics"/>
-    <category term="Government and Politics"/>
-    <published>2026-12-14T14:20:32+00:00</published>
   </entry>
 </feed>

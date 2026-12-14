@@ -1,37 +1,3 @@
-### G20峰会 川普称俄乌希望达成协议
-
-*2026-12-14 19:35｜更新：2026-12-14 20:05｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92541630.jpg%3Fver%3Dea8f4fba&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社佛罗里达州多罗14日电） 美国总统川普今天表示，他相信俄罗斯和乌克兰都希望达成和平协议。
-
-川普在美国佛罗里达州主持G20峰会，俄罗斯外交部长拉夫罗夫（Sergei Lavrov）出席，但乌克兰未获邀请。
-
-川普告诉与会领袖：「在短时间内有3次不同的停火，我认为这两个国家都有意达成协议。」他敦促俄罗斯与乌克兰结束这场「荒谬」的战争。
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-
----
-### 川普称希望与习近平达成炼油协议
-
-*2026-12-14 19:35｜更新：2026-12-14 20:06｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92541644.jpg%3Fver%3Dc67679f0&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社佛罗里达州多罗14日电） 美国总统川普今天在佛罗里达州举行的20国集团（G20）峰会上表示，他希望与中国国家主席习近平达成炼油协议。
-
-川普说：「我们希望能与习主席达成协议，将石油运往中国提炼。我们期待促成此事，这对两国来说都是一项重大的协议。」
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-
----
 ### G20峰会期间　越南公布与波音公司260多亿美元交易案
 
 *2026-12-14 14:20｜更新：2026-12-14 14:36｜SWI swissinfo.ch*

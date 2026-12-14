@@ -346,15 +346,13 @@
 
 
 ---
-### 住房供应将大幅增加
+### 马尔代夫148年来首次遭遇热带气旋
 
-*2025-01-23 21:35｜Sherzod Isayev*
+*2026-12-11 11:20｜Sherzod Isayev*
 
-1月23日，总统沙夫卡特·米尔济约耶夫主持会议，讨论2024年抵押贷款计划框架内工作成果以及2025年的计划。
+马尔代夫群岛预计将出现强烈热带风暴。这可能是自1878年以来袭击该群岛的最强气旋。气象学家预计最糟糕的情况将出现在12月11日。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F01%2F23%2F16%2F47%2FtE3jxddv1RkGX7x8kPx2oJXag7iiXGW8_low.jpg&q=75" alt="今年，预算中将拨出 15.5 万亿苏姆资源用于资助住房计划"></div>
-
-今年，预算中将拨出 15.5 万亿苏姆资源用于资助住房计划
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2021%2F05%2F07%2F06%2F06%2FeGVxZ6UMkByrjHGs6bPoXAwvaqF3zhJu_low.jpg&q=75" alt="马尔代夫前总统在该国首都爆炸中受伤"></div><p align="center"><em>马尔代夫前总统在该国首都爆炸中受伤</em></p>
 
 
 ---

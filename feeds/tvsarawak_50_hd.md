@@ -182,31 +182,23 @@ Menurutnya, kejohanan seumpama itu turut memberi nilai tambah kepada pembangunan
 
 
 ---
-### Fasiliti, jurulatih berkualiti kunci pembangunan bola sepak
+### Michael Mujah angkat sumpah senator penggal kedua
 
-*2026-12-14 01:10｜TVS*
+*2026-12-14 03:48｜TVS*
 
-KUCHING, 14 Dis: Penyediaan fasiliti latihan berkualiti dan peningkatan kemahiran jurulatih tempatan perlu diberi perhatian bagi melahirkan lebih ramai pemain bola sepak muda berpotensi di Sarawak. Pengarah Teknikal Program Pembangunan Bola Sepak Negara (NFDP), Datuk Ong Kim Swee berkata, kemudahan asas seperti padang latihan yang berkualiti dan gimnasium amat penting dalam menyokong pembangunan fizikal serta meningkatkan keupayaan individu pemain, khususnya mereka yang berusia antara 15 hingga 16 tahun.
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2Fmicheal.jpg-e1797219921998.jpeg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_20261213_194502.jpg.jpeg&q=75"></div>
+KUALA LUMPUR, 14 Dis: Ketua Cawangan Parti Pesaka Bumiputera Bersatu (PBB) Murum, Michael Mujah Lihan hari ini mengangkat sumpah jawatan sebagai Ahli Dewan Negara bagi penggal kedua di hadapan Yang Dipertua Dewan Negara, Datuk Seri Awang Bemee Awang Ali Basah.
 
-Pengarah Teknikal Program Pembangunan Bola Sepak Negara (NFDP), Datuk Ong Kim Swee berkata, kemudahan asas seperti padang latihan yang berkualiti dan gimnasium amat penting dalam menyokong pembangunan fizikal serta meningkatkan keupayaan individu pemain, khususnya mereka yang berusia antara 15 hingga 16 tahun.
+Pelantikan semula anak jati Belaga itu menerusi pilihan Dewan Undangan Negeri (DUN) Sarawak berkuat kuasa bagi tempoh tiga tahun bermula 11 Disember 2026 hingga 10 Disember 2029.
 
-Menurutnya, pembangunan bola sepak dalam kalangan pemain muda bukan sekadar bergantung kepada bakat semula jadi, sebaliknya perlu disokong oleh kualiti latihan serta persekitaran yang kondusif bagi membantu mereka mengembangkan potensi secara menyeluruh.
+Pemegang Diploma Pentadbiran Awam daripada Universiti Teknologi MARA (UiTM) berusia 64 tahun itu mempunyai pengalaman luas dalam pentadbiran dan politik, termasuk pernah berkhidmat sebagai Setiausaha Politik kepada Premier Sarawak dari 2016 hingga 2023 sebelum pertama kali dilantik sebagai senator pada Disember 2023.
 
-“Pertama, mereka memerlukan kualiti latihan yang lebih baik. Bukan sahaja jurulatih, malah fasiliti latihan juga amat penting kerana ketika berusia 15 hingga 16 tahun, banyak aspek perlu diberi perhatian dalam pembangunan individu pemain.
+Turut mengangkat sumpah pada majlis di Bangunan Parlimen hari ini ialah Ketua UMNO Bahagian Sekijang, Datuk Dr Baharum Mohamed yang merupakan lantikan baharu pilihan DUN Johor bagi tempoh 27 November 2026 hingga 26 November 2029.
 
-“Jadi, kita perlu memikirkan kualiti terbaik untuk mereka dengan menyediakan segala kemudahan yang diperlukan,” katanya.
+Selain itu, Menteri di Jabatan Perdana Menteri (Hal Ehwal Agama), Dr Zulkifli Hasan turut dilantik semula oleh Seri Paduka Baginda Yang di-Pertuan Agong bagi tempoh 12 Disember 2026 hingga 11 Disember 2029.
 
-Beliau berkata demikian ketika ditemui pemberita selepas menyaksikan perlawanan akhir kategori bawah 16 tahun antara Kuching City FC Academy dengan Warrior for Legacy (WFL) FC pada Kejohanan PETRONAS Youth Football Champions League (PYFCL) 2026 di Stadium Taha Ariffin, di sini, pada Ahad.
-
-Dalam pada itu, Kim Swee turut menekankan kepentingan menyediakan peluang kepada jurulatih tempatan untuk mengikuti kursus kejurulatihan bagi meningkatkan pengetahuan dan kemahiran masing-masing.
-
-Katanya, usaha memperkukuh kompetensi jurulatih merupakan antara elemen penting dalam ekosistem pembangunan bola sepak kerana pemain berkualiti memerlukan bimbingan daripada jurulatih yang memiliki ilmu serta kemahiran yang mencukupi.
-
-Justeru, platform pembangunan profesional untuk jurulatih perlu diperluas bagi memastikan mereka dapat meningkatkan keupayaan dan menyesuaikan pendekatan latihan mengikut perkembangan semasa bola sepak.
-
-Kim Swee turut menjelaskan bahawa kaedah pembangunan bola sepak masa kini perlu seiring dengan perubahan dan keperluan semasa, bukannya terus bergantung kepada pendekatan yang digunakan 20 hingga 30 tahun lalu.-TVS
+Pelantikan Michael dan Baharum dibuat mengikut Perkara 45(1)(a) Perlembagaan Persekutuan yang memperuntukkan pemilihan dua Ahli Dewan Negara bagi setiap negeri, manakala pelantikan Zulkifli adalah berdasarkan Perkara 45(1)(b) yang memberi kuasa pelantikan kepada Yang di-Pertuan Agong.-TVS.
 
 
 ---

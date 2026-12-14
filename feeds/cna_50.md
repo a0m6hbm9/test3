@@ -340,6 +340,170 @@
 
 
 ---
+### 川普G20演說力讚關稅政策　習近平稱處理貿易失衡應擴大合作
+
+*2026-12-15 05:28｜侯姿瑩*
+
+（中央社記者 侯姿瑩 華盛頓14日專電）美國總統川普今天在20國集團（G20）峰會力讚自己的關稅政策，隨後發言的中國國家主席習近平則強調，保護主義保護不出新產業、新就業，處理貿易失衡的正確做法不是限制貿易往來，而是擴大合作。
+
+美國今年擔任G20輪值主席國，川普（Donald Trump）今、明兩天在佛羅里達州多羅（Doral）主持G20峰會。他在開場致詞表示，會中將討論貿易、戰爭及和平等多項議題，還將美國經濟實力歸功於「關稅和其它事項」。
+
+川普重返白宮以來關稅措施不斷，盼藉以改善美國貿易逆差問題並促使製造業回流。
+
+他今天表示，「關稅正在嘉惠企業，因為只要在美國設廠，就不會被課徵關稅」，還提到自己近期出席台積電在亞利桑那州擴廠動土典禮，並形容台積電董事長暨總裁魏哲家是「了不起的人物」，台積電在當地的投資將是美國有史以來規模最大的製造業投資。
+
+川普致詞結束後，各國與會領袖接續發言。根據會議直播的英文口譯，坐在川普右手邊的習近平表示，當前世界經濟面臨諸多挑戰，G20成員是國際及區域的重要力量，應該為世界經濟謀成長，改善各國人民福祉。
+
+習近平提出3大重點。第一，建立穩健強韌的全球成長基礎：在相互尊重經濟政策主權的基礎上，持續加強財政、貨幣、監管現代化等政策協調，必須防範、分散金融和新興技術領域的風險，讓科技創新賦能貿易與眾多產業，也需要共同維護全球產業及供應鏈「穩定暢通」。
+
+第二，營造開放包容的全球成長環境至關重要。習近平表示，保護主義保護不出新產業、新就業，也保護不出競爭力；自由無阻的貿易對健康的全球經濟至關重要，處理貿易失衡的正確做法不是限制貿易往來，而是擴大合作，推動貿易向上平衡發展。
+
+第三，拓展全球成長的合作共贏路徑至關重要。習近平指出，上個月在中國深圳舉行的亞太經濟合作會議（APEC）峰會，開闢亞太合作的新境界。
+
+他表示，中國致力於實現「中華民族偉大復興」，川普致力於「讓美國再次偉大」，其他G20成員也各自擁有發展藍圖。這些願景可以並行不悖、相互成就，而非彼此削弱。
+
+習近平還說，中國正為世界提供愈來愈多的投資機會、市場機會和合作機會。
+
+外媒指出，川習兩人的談話凸顯了全球最大兩個經濟體之間關稅休戰協議的脆弱性。
+
+川習明晚還將進行雙邊晚宴，此為兩人今年第4度的雙邊會晤。川普先前表示，預期明年1月10日到期的美中貿易休戰協議將能延長。（編輯：陳彥鈞）1151215
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：保護主義、關稅、台積電、習近平、亞太經濟合作會議、川普、20國集團
+
+
+---
+### G20晚宴將登場　彭博：黃仁勳擬出席
+
+*2026-12-15 05:13*
+
+（中央社邁阿密14日綜合外電報導）彭博（Bloomberg News）引述知情人士說法，晶片巨擘輝達（NVIDIA）執行長黃仁勳預計會在20國集團（G20）峰會期間，出席美國總統川普和其他G20領袖參加的晚宴。
+
+彭博報導指出，今天這場晚宴將在佛羅里達州的川普（Donald Trump）私人宅邸海湖俱樂部（Mar-a-Lago）舉行，此處距離G20峰會舉辦地多羅（Doral）高爾夫度假村大約60英里遠。
+
+知情人士透露，預計多位G20成員國領導人將出席晚宴，其中包括中國國家主席習近平。
+
+報導提到，預計還會有其他企業高層出席該晚宴。
+
+邀請黃仁勳出席G20晚宴，將是川普繼續力挺這位深陷爭議的科技巨擘掌門人之最新例證。
+
+黃仁勳因為曾跟一名涉嫌為中國從事間諜活動的女性有婚外情，還有為了解釋輝達遵守美國出口管制規定的情況，他先前赴美國國會遭到嚴厲質問。（編輯：陳彥鈞）1151215
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：輝達、黃仁勳、彭博、習近平、海湖俱樂部、川普、20國集團
+
+
+---
+### 普丁G20否認俄羅斯侵略　烏克蘭抨擊謊話連篇
+
+*2026-12-15 04:34｜盧映孜*
+
+（中央社基輔/莫斯科14日綜合外電報導）俄羅斯總統普丁今天透過視訊向20國集團（G20）峰會發表談話，堅稱俄羅斯並未入侵烏克蘭。烏克蘭外交部長西比哈抨擊這是「荒謬連篇謊言」。
+
+綜合法新社和路透社報導，普丁（Vladimir Putin）否認俄羅斯入侵烏克蘭，並稱俄軍在當地的軍事行動是為了尊重人民行使「自決權」，重申目的在維護烏克蘭境內俄語人口權利。
+
+普丁表示，俄羅斯準備好與烏克蘭、美國及歐洲合作尋求和平解決方案，對於達成和平協議的呼聲表示歡迎，但在達成任何協議前必須確認烏克蘭領導層執政合法性。
+
+普丁長久以來主張，烏克蘭總統澤倫斯基（Volodymyr Zelenskyy）在2024年任期屆滿後仍繼續執政且未舉行選舉，因此缺乏合法性。烏克蘭駁斥這項指控，表示只要國家仍處於緊急狀態就無法舉行選舉。
+
+普丁抨擊西方國家對俄羅斯祭出制裁，稱「切斷與俄羅斯的關係，以及針對我國無止盡的制裁，特別是在能源領域，已導致歐洲陷入『去工業化』」。
+
+普丁感謝美國總統川普在支持推動和平計畫方面做出「相當大的貢獻」。
+
+普丁也警告核戰風險，表示「核戰永遠不會有贏家」。
+
+西比哈（Andriy Sybiga）隨後在社群平台X發文表示：「全世界今天都看到普丁重拾2022年那套謊言，距離和平愈來愈遠。」
+
+西比哈說：「我們向所有不得不坐在那裡聽完這番荒謬連篇謊言的領袖致上慰問。我們也衷心感謝所有挺身捍衛真相、直言事情本質的夥伴。」（編譯： 盧映孜 ）1151215
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：普丁、澤倫斯基、烏克蘭、俄羅斯、俄烏戰爭、20國集團
+
+
+---
+### 高市早苗G20峰會致詞　不容許以武力單方面改變現狀
+
+*2026-12-15 04:24｜陳彥鈞*
+
+（中央社邁阿密14日綜合外電報導）本屆20國集團（G20）領導人峰會今天在美國佛州邁阿密登場，日本首相高市早苗於全體會議致詞稱，在世界任何地方，都絕不能容許以武力或脅迫手段來單方面試圖改變現狀。
+
+彭博（Bloomberg News）、安納杜魯新聞社（Anadolu Agency）報導，高市早苗於G20峰會表示，不透明與過度補貼等非市場政策及做法導致的產能過剩，正加劇全球失衡，國際社會有必要採取協調一致之因應措施。
+
+高市早苗還說，限制關鍵礦產出口將對供應鏈構成威脅。
+
+高市早苗也呼籲盡快穩定整個中東地區局勢，並確保荷莫茲海峽（Strait of Hormuz）和曼德海峽（Bab el-Mandeb Strait）的自由安全航行。
+
+她提到，歐洲-大西洋地區及印度洋-太平洋地區的安全，正變得「愈來愈密不可分」。
+
+高市早苗指出，日本將與國際社會合作來應對各種挑戰，並實現公正而持久的和平。
+
+她更強調，在全世界任何地方，都絕不能容忍以武力或脅迫手段來單方面試圖改變現狀。（編譯： 陳彥鈞 ）1151215
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：荷莫茲海峽、邁阿密、彭博、高市早苗、20國集團
+
+
+---
 ### 中國移民梁傑財紐約遇害　17歲青少年被控謀殺不認罪
 
 *2026-12-15 03:32｜侯姿瑩*
@@ -463,86 +627,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：DAX指數、FTSE 100指數、歐洲中央銀行
-
-
----
-### 花滑界第2人　劉美賢獲選美聯社年度最佳女運動員
-
-*2026-12-15 01:48｜盧映孜*
-
-（中央社洛杉磯14日綜合外電報導）美國華裔花式滑冰選手劉美賢今年2月在米蘭冬奧逆轉奪金，終結美國花滑女單24年奧運金牌荒，她今天再度締造歷史，獲選美聯社年度最佳女運動員，成為這個獎項設立96年來第2位獲獎的花滑選手。
-
-美聯社報導，劉美賢（Alysa Liu）是自奧運金牌得主佛萊明（Peggy Fleming）1968年獲選美聯社年度最佳女運動員以來首位獲此殊榮的花滑選手。
-
-根據57名美聯社工作人員與會員組成的評選小組投票結果，劉美賢以1票之差險勝去年得主、美國女子職籃WNBA球星威爾森（A'ja Wilson），哈薩克女網好手芮芭奇娜（Elena Rybakina）則再落後1票。劉美賢表示，能與這些對體壇具有重大影響力的女性並列讓她感到不可思議，也深感榮幸。
-
-美聯社年度最佳運動員獎於1931年首度頒發，當時獲選最佳男、女運動員分別是美國職棒大聯盟聖路易紅雀的馬丁（Pepper Martin）和奧運游泳3金得主麥迪遜（Helene Madison）。其他歷屆得主包括女子高球傳奇迪德里克森（Babe Didrikson）、女網球星小威廉絲（Serena Williams）及體操天后拜爾絲（Simone Biles）。
-
-劉美賢說：「我真的很喜歡當運動員。我對這個身分充滿浪漫想像。我覺得運動員做的事很酷，而我每天都能訓練、健身，照顧好自己的身體就是我的工作。我真的很喜歡。能以運動員的身分受到肯定真的很開心。」
-
-劉美賢13歲時就成為美國史上最年輕的全國花滑冠軍，但在2022年北京冬奧獲得第6名後，因身心俱疲而退出競技賽場。她曾坦言，當時甚至憎恨滑冰，之後轉而登山、就讀加州大學洛杉磯分校（UCLA），直到與朋友滑雪時重新感受到運動的樂趣，才萌生復出念頭，並決定按照自己的方式重返賽場。
-
-劉美賢2024年回歸，隔年3月在波士頓舉行的世界錦標賽勇奪冠軍，終結美國19年世錦賽花滑女單冠軍荒。她去年秋天再拿下國際滑冰總會花式滑冰大獎賽美國站（Skate America）和總決賽冠軍。
-
-劉美賢今年2月前往米蘭-科爾蒂納（Milan-Cortina）參加冬季奧運，先協助美國隊在團體賽衛冕金牌，再於女子個人項目奪金。
-
-劉美賢本季暫停參賽，不是再次退休，只是休息，但她的腳步幾乎沒有因此慢下來。她獲頒奧克蘭市鑰、ESPY最佳突破運動員獎，並與耐吉（Nike）、絲芙蘭（Sephora）及路易威登（Louis Vuitton）等品牌合作，也出席紐約大都會博物館慈善晚宴（Met Gala），並在iHeartRadio音樂獎頒發年度藝人獎給泰勒絲（Taylor Swift）。
-
-劉美賢最近已重新展開訓練，計劃明年參加數場滑冰表演，之後將把重心轉向下一個賽季重返競技賽場。她被問到是否想過4年後在法國衛冕奧運金牌時露出招牌笑容說：「我想滑冰滑得更久，但你永遠不知道會發生什麼事。我不抱任何期待。」（編譯： 盧映孜 ）1151215
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：劉美賢、世界錦標賽、花式滑冰、美國職棒大聯盟、泰勒絲、拜爾絲、美聯社
-
-
----
-### 川普主持G20峰會登場　俄羅斯外長缺席領袖大合照
-
-*2026-12-15 01:22｜陳彥鈞*
-
-（中央社邁阿密14日綜合外電報導）本屆20國集團（G20）領導人峰會今天於佛羅里達州邁阿密展開，會議開始之前，美國總統川普和其他國家領袖一同拍攝大合照，但俄羅斯外交部長拉夫羅夫缺席了合影。
-
-美國有線電視新聞網（CNN）報導，在G20領袖大合照中，川普（Donald Trump）兩側分別站著中國國家主席習近平以及土耳其總統艾爾段（Recep Tayyip Erdogan）。
-
-川普表示：「非常感謝大家，這將是相當成功的兩天，非常感謝你們。」
-
-領導人大合照結束後，川普要出席G20全體會議。
-
-法新社報導，歐洲國家官員先前曾拒絕跟俄羅斯代表一同亮相，拉夫羅夫（Sergei Lavrov）也沒有出現在這次G20領袖傳統大合照中。
-
-克里姆林宮發言人培斯科夫（Dmitry Peskov）稍早告訴俄羅斯塔斯社（TASS），俄國總統普丁（Vladimir Putin）將透過視訊參與G20峰會。（編譯： 陳彥鈞 ）1151215
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：普丁、培斯科夫、邁阿密、習近平、美國有線電視新聞網、俄羅斯塔斯社、拉夫羅夫、艾爾段、川普、G20峰會
 
 
 ---
@@ -916,6 +1000,42 @@
 
 
 ---
+### 川普主持G20峰會登場　俄羅斯外長缺席領袖大合照
+
+*2026-12-15 01:22｜陳彥鈞*
+
+（中央社邁阿密14日綜合外電報導）本屆20國集團（G20）領導人峰會今天於佛羅里達州邁阿密展開，會議開始之前，美國總統川普和其他國家領袖一同拍攝大合照，但俄羅斯外交部長拉夫羅夫缺席了合影。
+
+美國有線電視新聞網（CNN）報導，在G20領袖大合照中，川普（Donald Trump）兩側分別站著中國國家主席習近平以及土耳其總統艾爾段（Recep Tayyip Erdogan）。
+
+川普表示：「非常感謝大家，這將是相當成功的兩天，非常感謝你們。」
+
+領導人大合照結束後，川普要出席G20全體會議。
+
+法新社報導，歐洲國家官員先前曾拒絕跟俄羅斯代表一同亮相，拉夫羅夫（Sergei Lavrov）也沒有出現在這次G20領袖傳統大合照中。
+
+克里姆林宮發言人培斯科夫（Dmitry Peskov）稍早告訴俄羅斯塔斯社（TASS），俄國總統普丁（Vladimir Putin）將透過視訊參與G20峰會。（編譯： 陳彥鈞 ）1151215
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：普丁、培斯科夫、邁阿密、習近平、美國有線電視新聞網、俄羅斯塔斯社、拉夫羅夫、艾爾段、川普、G20峰會
+
+
+---
 ### CNN：川習G20峰會後另行會晤　15日共進晚餐
 
 *2026-12-14 23:52｜陳正健*
@@ -927,6 +1047,8 @@ CNN：川習G20峰會後另行會晤 15日共進晚餐
 川普本週與習近平的會晤，將是兩人今年最後一次碰面。雙方此前已展開一段密集的面對面外交接觸。川普一向重視與中國領袖的人際關係，認為這有助於緩和全球兩大經濟體之間的關係。
 
 一名美國高層官員形容，這場會晤將是一場「社交性」晚宴，也是對兩人上月在中國深圳共進午餐的回請。這名官員還說，這將是一場「相當不受事先安排限制的會晤」。（編譯：）1151214
+
+川普G20演說力讚關稅政策 習近平稱處理貿易失衡應擴大合作
 
 川普稱G20將討論貿易、戰爭與和平 與習近平談AI
 
@@ -951,158 +1073,6 @@ CNN：川習G20峰會後另行會晤 15日共進晚餐
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：習近平、深圳、美國有線電視新聞網、川普、中國、20國集團
-
-
----
-### 隔海策劃暴力搶劫案　日本犯罪集團首腦遭判死刑
-
-*2026-12-14 22:13｜劉淑琴*
-
-（中央社東京14日綜合外電報導）日本法院今天判處一名犯罪集團首腦死刑。這名首腦從遠端策劃一連串暴力搶劫案，造成1人死亡。法院痛批他的罪行「極為卑劣」。
-
-日本放送協會（NHK）指出，這是日本首度針對造成1人死亡、而非多人死亡的強盜殺人案判處死刑。
-
-法新社報導，42歲的犯罪集團首腦渡邊優樹（Yuki Watanabe）面臨的指控包括強盜、詐欺、竊盜及侵入住宅。
-
-東京地方法院表示，渡邊被控從海外「安全的據點」籌劃犯案，並透過社群媒體招募「棋子」，再從遠端指揮他們執行犯罪。
-
-日本近年來出現透過網路招募貧困人士，甚至未成年人從事犯罪活動的「暗黑打工」（yami baito）現象。
-
-2023年東京一戶民宅發生一起90歲婦人慘遭殺害的強盜殺人案，犯罪集團依當時身在菲律賓的渡邊指示，將90歲老婦捆綁並毆打致死，隨後搶走貴重物品。
-
-法院表示，渡邊等人利用Telegram等加密通訊軟體，策劃指揮一連串犯罪行為，估計不法所得達1億300萬日圓（約63萬6000美元），共有13名受害者，其中1人死亡。
-
-審判長石田壽一（Toshikazu Ishida）表示，被告的犯行「極為卑劣且情節重大，非傳統搶劫案所能比擬」，顯示他「極度漠視人命」。（編譯： 劉淑琴 ）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：東京地方法院、日本放送協會、Telegram
-
-
----
-### 俄媒：俄外長赴美G20峰會為避「不友善國家」　飛了21小時多
-
-*2026-12-14 22:04｜張正芊*
-
-（中央社莫斯科14日綜合外電報導）俄羅斯國家通訊社塔斯社（TASS）報導，已抵達美國邁阿密準備出席20國集團（G20）峰會的俄國外交部長拉夫羅夫，這趟航程為避開一些「不友善國家」，整整耗時21小時20分鐘。
-
-「莫斯科時報」（The Moscow Times）報導，拉夫羅夫（Sergey Lavrov）10月前往美國亞特蘭大（Atlanta）出席G20外長會議時，便飛行了20小時10分鐘。這趟前往邁阿密的行程，則創下他飛往美國費時最久紀錄。
-
-報導還說，自從俄羅斯全面侵略烏克蘭後，拉夫羅夫已多次訪問美國。但他2024年7月出席聯合國安全理事會（UNSC）會議時，從莫斯科飛往紐約僅費時12小時多；他今年9月出席第81屆聯合國大會時，飛行時間也差不多。
-
-本屆G20峰會將於14至15日舉行，美國總統川普（Donald Trump）曾邀請俄羅斯總統普丁（Vladimir Putin）出席，但普丁最後選擇以視訊方式與會。
-
-川普表示，這場峰會將以「貿易、戰爭與和平」為主要議題。但烏克蘭總統澤倫斯基（Volodymyr Zelenskyy）未獲邀出席。（編譯： 張正芊 ）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：普丁、澤倫斯基、美國、邁阿密、塔斯社、烏克蘭、俄羅斯、拉夫羅夫、川普、20國集團
-
-
----
-### 俄軍證實　耶誕與新年假期將在烏克蘭停火
-
-*2026-12-14 21:51｜更新：2026-12-14 22:00｜陳正健*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F960x640_wmkn_849217906896_0.jpg&q=75" alt="圖為基輔國家歌劇院外遭到俄方無人機攻擊。（路透社）"></div><p align="center"><em>圖為基輔國家歌劇院外遭到俄方無人機攻擊。（路透社）</em></p>
-
-（中央社莫斯科14日綜合外電報導）俄羅斯軍方今天證實，耶誕節及新年假期期間將在烏克蘭停火。美國總統川普（Donald Trump）及克里姆林宮此前也已發出類似聲明。
-
-法新社報導，俄羅斯國防部表示：「在這段期間，所有砲擊、飛彈攻擊、空襲，以及遠程高精準武器的使用…都將全面暫停。」（編譯：）1151214
-
-川普稱普丁同意新年假期俄烏停火 敲定新一波換俘3404人
-
-川普宣布能源停火後 俄軍首度未襲烏克蘭這類設施
-
-克宮：普丁下令暫停攻擊基輔3天 配合川普特使訪當地
-
-柏南：英能源系統6月遭網攻 「幾乎確定」是俄所為
-
-英軍最高將領示警：俄羅斯2027年恐加強攻烏及對歐混合戰
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：新年、耶誕節、克里姆林宮、烏克蘭、俄羅斯國防部、俄羅斯、俄烏戰爭、川普
-
-
----
-### 梁傑財遇害事件美歌手發文涉種族歧視　紐約演唱會遭取消
-
-*2026-12-14 21:10｜劉淑琴*
-
-（中央社紐約13日綜合外電報導）美國饒舌歌手班克斯（Azealia Banks）在社群平台發表針對在紐約地鐵衝突中喪生的中國移民梁傑財的種族歧視言論，引發強烈反彈。班克斯原定在紐約市索尼音樂廳舉行的演唱會已遭取消。
-
-根據好萊塢報導網站（HollywoodReporter.com），紐約市議會議長梅寧（Julie Menin）今天在社群平台X發文表示，班克斯原定明天在索尼音樂廳（Sony Hall）舉行的演唱會已經取消。
-
-她寫道：「我已向藍調娛樂集團（Blue Note Entertainment Group）確認，他們已正式取消班克斯在索尼音樂廳的演唱會。很高興他們聽到外界對這些有害且帶有種族歧視意味言論的抗議聲浪。」
-
-以廚師為業的梁傑財11月25日深夜在紐約市布魯克林的漢密爾頓堡公園大道（Fort Hamilton Parkway）地鐵站遭3名青少年毆打，本月4日傷重不治。隔日，紐約華裔僑社發起大遊行，事件震驚全美。
-
-梁傑財遇害後，班克斯持續在X平台發表針對梁傑財及華裔社群的不實言論。
-
-在12月7日的一則貼文中，她稱梁傑財是「非法中國勞工」，並指他「施用甲基安非他命，或任何他在中餐館長時間血汗工作時使用的毒品，在列車上嗑到神智不清」。
-
-班克斯還說：「別跟我來這套，我們不會為某個吸毒成癮的非法中國炒鍋奴隸，去討論非裔青少年的問題。」
-
-班克斯的種族歧視言論迅速在社群媒體引發反彈。梅寧與另外30名紐約市官員也致函索尼音樂廳，要求取消班克斯的演唱會。索尼音樂廳由藍調娛樂集團與索尼公司（Sony Corporation）合作持有並營運。（編譯： 劉淑琴 ）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：梁傑財、密爾頓、紐約市
 
 
 ---
@@ -2031,3 +2001,39 @@ AI技術帶來的威脅，也讓資安產業同樣受惠，帕羅奧圖網路公
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：主動中信台灣收益、外資及陸資、台新新光金、台積電、台股
+
+
+---
+### 亞洲股市多收漲　科技股帶動反彈
+
+*2026-12-14 17:18｜陳正健*
+
+（中央社香港14日綜合外電報導）亞洲科技股今天反彈，帶動區域股市多收漲，投資人在經歷上週市場震盪後逢低買進，但市場對人工智慧（AI）熱潮疑慮仍揮之不去，使漲勢受到抑制。
+
+法新社報導，投資人受到美股上週五強勁表現激勵，加上油價大幅下挫帶來支撐，市場對中東危機再次升溫的疑慮隨之減弱。
+
+今年下半年，與AI投資熱潮相關的企業股價經歷大起大落，市場憂心估值過高，並且擔心投入AI產業的龐大資金何時才能獲得回報。
+
+通膨飆升迫使各國央行升息，進一步加深市場疑慮，美國聯邦準備理事會（Fed）上週更釋出訊號，明年可能進一步升息。
+
+科技股上週五領跌亞洲股市，但本週初卻反過來帶動區域股市走高。東京與首爾股市今天均上漲，日韓兩國是亞洲一些大型AI相關企業的所在地。
+
+台北、香港、上海、新加坡、曼谷、威靈頓及馬尼拉股市也上揚。雪梨與孟買股市則下跌。（編譯： 陳正健 ）1151214
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：美國聯邦準備理事會、人工智慧、首爾、東京

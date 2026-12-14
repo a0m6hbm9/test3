@@ -500,7 +500,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F19%2F1519-8-54-13.jpg&q=75" alt="苏林总书记、国家主席访华：彰显2027年APEC东道主的信心 拓展越中合作空间"></div><p align="center"><em>苏林总书记、国家主席访华：彰显2027年APEC东道主的信心 拓展越中合作空间</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F19%2F219-14-33-26.jpg&q=75" alt="越南正式接任2027年APEC东道主"></div><p align="center"><em>越南正式接任2027年APEC东道主</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/19/219-14-33-26.jpg?w=800&ssl=1&quality=75" alt="越南正式接任2027年APEC东道主"></div><p align="center"><em>越南正式接任2027年APEC东道主</em></p>
 
 標籤：时评：真相——社交媒体用户的文化标尺
 

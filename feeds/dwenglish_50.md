@@ -1,3 +1,23 @@
+### Brazil: Indigenous Amazonian leader Raoni Metuktire dies
+
+*2026-12-14 21:34*
+
+The Amazonian leader resisted deforestation and encroachment on Indigenous lands, violently at times. Environmentalists, filmmakers and pop stars like Sting were drawn to his cause. He was thought to be 94 years old.
+
+標籤：News
+
+
+---
+### G20: Germany's Merz confronts Russia's Lavrov over 'pointless' war
+
+*2026-12-14 20:58*
+
+Following a remote address by Russia's President Vladimir Putin at G20, German Chancellor Friedrich Merz said 700,000 Russian soldiers have been killed and Moscow needed to "stop" before talks start. DW has the latest.
+
+標籤：News
+
+
+---
 ### ECB presents new euro banknotes
 
 *2026-12-14 19:24*
@@ -25,16 +45,6 @@ Republicans have won the last two midterm races in Louisiana, where votes were s
 Manuela Schwesig is expected to take over as leader of the center-left Social Democratic Party (SPD) in January. She could give the party new momentum and make life difficult for German Chancellor Friedrich Merz.
 
 標籤：Germany
-
-
----
-### Trump opens G20 summit, urges peace deals in Iran, Ukraine
-
-*2026-12-14 16:51*
-
-As the G20 summit starts in Miami, US President Donald Trump said he would like to see peace deals for Iran and Ukraine "done." Russia's Vladimir Putin said Moscow was ready to work with the US and Europe. DW has more.
-
-標籤：News
 
 
 ---
@@ -183,16 +193,6 @@ Why does Germany prohibit organ donation after circulatory death? Countries like
 *2026-12-14 02:54*
 
 Paul Martin, who was one of Canada's most important finance ministers, has died at the age of 88. Martin helped establish the Group of 20 (G20) forum in 1999.
-
-標籤：News
-
-
----
-### Somali Airlines back in the sky after 35-year break
-
-*2026-12-13 23:29*
-
-Somalia's national carrier has returned to the skies, 35 years after stopping service due to civil war. Televised images showed three Somali Airlines planes touching down at Mogadishu's Aden Adde Airport on Sunday.
 
 標籤：News
 

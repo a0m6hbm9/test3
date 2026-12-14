@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title><![CDATA[BBC News English（英國廣播公司英文）]]></title>
-  <updated>2026-12-14T19:37:42+00:00</updated>
+  <updated>2026-12-14T22:25:15+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -91,6 +91,16 @@
     <published>2026-12-14T16:37:46+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[UK electric vehicle sales target to be cut by government]]></title>
+    <updated>2026-12-14T22:02:39+00:00</updated>
+    <content type="html"><![CDATA[<p>New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.]]></summary>
+    <published>2026-12-14T22:02:39+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Russia confirms Christmas and New Year ceasefires in Ukraine]]></title>
     <updated>2026-12-14T16:23:19+00:00</updated>
@@ -109,16 +119,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.]]></summary>
     <published>2026-12-14T16:03:02+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cjwy5zwxw4leo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[No court action over Ann Widdecombe death comments]]></title>
-    <updated>2026-12-14T15:27:14+00:00</updated>
-    <content type="html"><![CDATA[<p>The University of Aberdeen employee was charged over social media comments about the death of the former MP.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cjwy5zwxw4leo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The University of Aberdeen employee was charged over social media comments about the death of the former MP.]]></summary>
-    <published>2026-12-14T15:27:14+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -213,12 +213,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Teenager pleads not guilty to murder of Liang Jie Cai in New York subway attack]]></title>
-    <updated>2026-12-14T17:53:10+00:00</updated>
-    <content type="html"><![CDATA[<p>A judge also rules that Naizaya Gaddist's case will stay in criminal court rather than family court, where sentencing is less severe.
+    <updated>2026-12-14T22:25:15+00:00</updated>
+    <content type="html"><![CDATA[<p>Naizaya Gaddist will be tried as an adult in a criminal court, while the other two suspects, aged 13 and 15,  will face the charges in a family court for the fatal attack.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[A judge also rules that Naizaya Gaddist's case will stay in criminal court rather than family court, where sentencing is less severe.]]></summary>
-    <published>2026-12-14T17:53:10+00:00</published>
+    <summary><![CDATA[Naizaya Gaddist will be tried as an adult in a criminal court, while the other two suspects, aged 13 and 15,  will face the charges in a family court for the fatal attack.]]></summary>
+    <published>2026-12-14T22:25:15+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm1j645ed4z0o?at_medium=RSS&amp;at_campaign=rss</id>
@@ -291,16 +291,6 @@
     <published>2026-12-14T19:03:29+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Vasseur resigns as Ferrari team boss after difficult season]]></title>
-    <updated>2026-12-14T10:08:56+00:00</updated>
-    <content type="html"><![CDATA[<p>Frederic Vasseur resigns as Ferrari team principal with immediate effect.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Frederic Vasseur resigns as Ferrari team principal with immediate effect.]]></summary>
-    <published>2026-12-14T10:08:56+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/sport/rugby-union/articles/cwp9d3pem08zo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Six-game ban is sad and weird - Springboks' Erasmus]]></title>
     <updated>2026-12-14T16:25:43+00:00</updated>
@@ -311,6 +301,26 @@
     <published>2026-12-14T16:25:43+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/cycling/articles/cx4gnqygjnleo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Lack of response to Tarling death unbearable, says father]]></title>
+    <updated>2026-12-14T21:12:15+00:00</updated>
+    <content type="html"><![CDATA[<p>The father of cyclist Fin Tarling, who died in a collision with a van during a race, says there has been an "unbearable" lack of subsequent action from the sport's world governing body.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/cycling/articles/cx4gnqygjnleo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The father of cyclist Fin Tarling, who died in a collision with a van during a race, says there has been an "unbearable" lack of subsequent action from the sport's world governing body.]]></summary>
+    <published>2026-12-14T21:12:15+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cw5y1merldkvo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[PSG rival Arsenal for Nusa - Tuesday's gossip]]></title>
+    <updated>2026-12-14T21:06:44+00:00</updated>
+    <content type="html"><![CDATA[<p>Arsenal will face competition from Paris St-Germain for RB Leipzig's Antonio Nusa, while Victor Osimhen is keen to join Manchester United.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cw5y1merldkvo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Arsenal will face competition from Paris St-Germain for RB Leipzig's Antonio Nusa, while Victor Osimhen is keen to join Manchester United.]]></summary>
+    <published>2026-12-14T21:06:44+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cjlydqrwvqdko?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[The English coaches set to battle the Lionesses in Brazil]]></title>
     <updated>2026-12-14T08:00:26+00:00</updated>
@@ -319,15 +329,5 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/cjlydqrwvqdko?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[When the Lionesses head to the 2027 Women's World Cup next summer, there will be four Englishwomen hoping to beat them to the title.]]></summary>
     <published>2026-12-14T08:00:26+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/cricket/articles/cmkgd8944q59o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Afghan players may be barred from English cricket]]></title>
-    <updated>2026-12-14T14:28:57+00:00</updated>
-    <content type="html"><![CDATA[<p>Afghanistan players could be blocked from playing in domestic English competitions in response to the England and Wales Cricket Board’s stance on the Afghanistan Premier League.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/cmkgd8944q59o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Afghanistan players could be blocked from playing in domestic English competitions in response to the England and Wales Cricket Board’s stance on the Afghanistan Premier League.]]></summary>
-    <published>2026-12-14T14:28:57+00:00</published>
   </entry>
 </feed>

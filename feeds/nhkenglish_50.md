@@ -1,20 +1,46 @@
-### Tokyo court hands death sentence to 'Luffy' ringleader | NHK WORLD-JAPAN News
+### Israel approves October 2023 attack inquiry | NHK WORLD-JAPAN News
 
-*2026-12-14 16:17*
+*2026-12-15 06:08*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261214de91312_E0000272485_L.jpg&q=75"></div>
+Israel's government on Monday approved the establishment of a state commission of inquiry to examine why the Hamas attack of October 2023 was not prevented.
 
-The Tokyo District Court sentenced Watanabe Yuki to death for his involvement in seven robberies, including one that left a woman dead.
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de91559_E0000274932_L.jpg&q=75"></div>
 
-The 42-year-old leader of a crime group received the sentence Monday.
+The attack by the Islamic group killed about 1,200 people in Israel and prompted the government of then-Prime Minister Benjamin Netanyahu to launch military operations in the Gaza Strip and elsewhere in the Middle East.
 
-In one of the robberies, a 90-year-old woman died after being beaten with a metal bar at her home in Tokyo's Komae City. Prosecutors said he directed the crime remotely while he was detained in an immigration facility in the Philippines.
+The latest move fulfills one of Prime Minister Gadi Eisenkot's campaign promises. He took office earlier this month. Eisenkot has described an independent and professional state commission as the "best way to begin providing answers."
 
-Watanabe was sentenced to death even though his defense team had argued that he was only an accessory in four of the cases, including the fatal Komae robbery. The team had also argued the defendant was not guilty in three of the cases.
+According to Israeli media reports, the commission will examine Israel's policy toward Hamas since 2014, as well as the Israeli military's intelligence-gathering activities.
 
-Presiding judge Ishida Toshikazu said the case was unprecedented and outrageous. He denounced the defendant for committing a serious crime without even risking his own safety.
+The reports say the commission will have the authority to subpoena witnesses and compel the production of documents. The president of the Supreme Court will appoint the panel's chair and members.
 
-This is the first time a robbery resulting in a single death has led to a capital punishment sentence in Japan.
+The commission is expected to issue preliminary findings within one year and a final report within two years.
+
+Media outlets have also reported that Netanyahu received advance warnings from neighboring countries about a possible Hamas attack.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### Sri Lankan family urges Japan to prevent detention deaths | NHK WORLD-JAPAN News
+
+*2026-12-14 22:35*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261214de91519_E0000274898_L.jpg&q=75"></div>
+
+The family of a Sri Lankan woman who died in detention at an immigration facility in Nagoya, central Japan, has asked the Japanese government to offer an apology and take measures to prevent similar incidents.
+
+Wishma Sandamali died at a facility of the Nagoya Regional Immigration Services Bureau in March 2021 at age 33 after complaining of feeling sick.
+
+Her bereaved family filed a damages lawsuit against the government. On Friday, the Nagoya District Court ruled that the government must pay more than 26 million yen, or about 160,000 dollars. The court said the immigration authorities failed to fulfill their obligation to seek emergency transport for the woman.
+
+Sandamali's family and its legal team visited the Justice Ministry on Monday. They presented a letter addressed to the minister and the head of the Immigration Services Agency.
+
+The letter calls on the government to take its responsibility sincerely and offer a heartfelt apology to the family. It also calls for the prompt introduction and public disclosure of effective measures to prevent similar incidents from happening again, including improvements at detention facilities to medical care and information sharing. Wishma's sister Wayomi said she wants the authorities to carefully read the letter and think of the requests without neglecting it.
+
+Lawyer Ibusuki Shoichi said the Immigration Services Agency has not changed its stance toward respecting the rights and lives of detainees even after Wishma died. He stated that he had wanted the Justice Minister or equivalent to receive the letter, but it was instead seen by a lower official. He added that he has doubts about whether the government takes the ruling seriously.
+
+The agency says it will look into the ruling closely and respond appropriately. It is not clear whether the decision will be appealed.
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
@@ -43,30 +69,6 @@ The government also says it will discuss funding options during budget talks thr
 Opposition parties have argued that too many details of the plan remain unclear. They question how the government will make up for the loss of consumption tax revenue and fund the support payments.
 
 Experts also have differing views on whether the tax cut will help bring down prices.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
-### Sri Lankan family urges Japan to prevent detention deaths | NHK WORLD-JAPAN News
-
-*2026-12-14 22:35*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261214de91519_E0000274898_L.jpg&q=75"></div>
-
-The family of a Sri Lankan woman who died in detention at an immigration facility in Nagoya, central Japan, has asked the Japanese government to offer an apology and take measures to prevent similar incidents.
-
-Wishma Sandamali died at a facility of the Nagoya Regional Immigration Services Bureau in March 2021 at age 33 after complaining of feeling sick.
-
-Her bereaved family filed a damages lawsuit against the government. On Friday, the Nagoya District Court ruled that the government must pay more than 26 million yen, or about 160,000 dollars. The court said the immigration authorities failed to fulfill their obligation to seek emergency transport for the woman.
-
-Sandamali's family and its legal team visited the Justice Ministry on Monday. They presented a letter addressed to the minister and the head of the Immigration Services Agency.
-
-The letter calls on the government to take its responsibility sincerely and offer a heartfelt apology to the family. It also calls for the prompt introduction and public disclosure of effective measures to prevent similar incidents from happening again, including improvements at detention facilities to medical care and information sharing. Wishma's sister Wayomi said she wants the authorities to carefully read the letter and think of the requests without neglecting it.
-
-Lawyer Ibusuki Shoichi said the Immigration Services Agency has not changed its stance toward respecting the rights and lives of detainees even after Wishma died. He stated that he had wanted the Justice Minister or equivalent to receive the letter, but it was instead seen by a lower official. He added that he has doubts about whether the government takes the ruling seriously.
-
-The agency says it will look into the ruling closely and respond appropriately. It is not clear whether the decision will be appealed.
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
@@ -126,29 +128,17 @@ The organizers say the letters will be translated into Russian by volunteers and
 
 
 ---
-### Foreign accounts posing as Japanese flood social media | NHK WORLD-JAPAN News
+### Bangkok ferry crash injures at least 24 | NHK WORLD-JAPAN News
 
-*2026-12-14 12:24｜NHK (Japan Broadcasting Corporation)*
+*2026-12-14 21:45*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261202de84791_E0000232974_L.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261214de91505_E0000274845_L.jpg&q=75"></div>
 
-A growing number of overseas social media accounts have been posting content that appears to be from Japanese users. Many are believed to be AI-generated with the aim of generating revenue, and some contain anti-foreigner narratives.
+Thai authorities are investigating what caused a ferry accident in Bangkok on Sunday that left at least 24 people injured, including 19 foreign nationals.
 
-A post on X from someone claiming to be a Japanese taxi driver relating their experience with a foreign passenger went viral in November. It said the passenger complained about payment, leading to a dispute, and was viewed nearly two million times.
+Authorities say Japanese, South Koreans, Singaporeans and Malaysians were among the foreign nationals injured when the vessel hit a pier on the Chao Phraya River. None are in serious condition. Officials say the boat's transmission system may have malfunctioned. Local transport authorities have ordered tighter safety checks on passenger boats and piers.
 
-But the account behind the post listed its location as Africa and had repeatedly shared stories that presented the author as Japanese. They included claims that the car of a colleague's mother was hit by a foreigner, and others involving disputes on a bullet train with a non-Japanese.
-
-These posts began to surge in September and more than 10,000 had appeared by mid-November. NHK analyzed 13 accounts that repeatedly shared such content. Together they posted more than 6,500 times in the month through November 15, and they were reposted more than 145,000 times. Posts containing anti-foreigner or discriminatory content were particularly likely to gain traction. A total of 129 such posts were reposted about 48,000 times. One was reposted more than 12,000 times.
-
-Some posts contained phrases indicating that AI had been used to generate them, such as instructions to shorten the text for X. These accounts appear to have repeatedly posted AI-generated content in an effort to increase views and earn revenue.
-
-Similar cases have occurred before, when overseas-based accounts spread unverified or false information in Japanese. After the Noto Peninsula earthquake in January 2024, accounts listing locations such as Pakistan, India and the United Arab Emirates posted false rescue requests on X. The posts were deemed to be from "impression zombies" - Japanese slang for accounts earning revenue through large numbers of impressions, or views. Some of the posts disrupted rescue efforts and made accurate disaster information harder to find. One Pakistani man told NHK that he had repeatedly posted in Japanese to earn money. Recently, content depicting Japanese family life and everyday experiences has been posted by accounts based in countries including South Korea, Vietnam and India. Those posts are believed to have been generated using AI. Some of the accounts have posted what appear to be manuals on how to create Japanese-language content, while others have shared reports of the revenue they earned from such activity.
-
-NHK reached out to one of the accounts that listed its location as "Africa". It had posted content giving the impression the writer was Japanese and included posts containing discriminatory remarks about foreigners. The account responded by asking what benefit it would gain from speaking to NHK and stopped replying.
-
-Taira Kazuhiro, a professor at J. F. Oberlin University in Tokyo, who specializes in the flow of information on social media, says X has a large user base in Japan compared with many countries, making it an attractive market for people seeking to generate revenue. He says advances in generative AI may be contributing to the rise of a new type of "impression zombie" account. These can produce natural-sounding Japanese posts that are increasingly difficult to distinguish from those of genuine Japanese users.
-
-Taira says posts about foreigners may spread more easily because many are designed to attract attention and provoke anger. He points out that some content creators have realized that posts about foreigners are particularly effective at generating engagement with Japanese users. The professor cautions people against reacting immediately to posts that use emotionally charged language. He advises users to take time to check the source and examine what kind of account is behind the content.
+The accident comes just as tourist numbers are expected to surge for the New Year holiday period.
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
@@ -202,6 +192,28 @@ Miyuki Omori NHK World Producer
 
 
 ---
+### Tokyo court hands death sentence to 'Luffy' ringleader | NHK WORLD-JAPAN News
+
+*2026-12-14 16:17*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261214de91312_E0000272485_L.jpg&q=75"></div>
+
+The Tokyo District Court sentenced Watanabe Yuki to death for his involvement in seven robberies, including one that left a woman dead.
+
+The 42-year-old leader of a crime group received the sentence Monday.
+
+In one of the robberies, a 90-year-old woman died after being beaten with a metal bar at her home in Tokyo's Komae City. Prosecutors said he directed the crime remotely while he was detained in an immigration facility in the Philippines.
+
+Watanabe was sentenced to death even though his defense team had argued that he was only an accessory in four of the cases, including the fatal Komae robbery. The team had also argued the defendant was not guilty in three of the cases.
+
+Presiding judge Ishida Toshikazu said the case was unprecedented and outrageous. He denounced the defendant for committing a serious crime without even risking his own safety.
+
+This is the first time a robbery resulting in a single death has led to a capital punishment sentence in Japan.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
 ### ANA suspends mileage services over unauthorized access | NHK WORLD-JAPAN News
 
 *2026-12-13 17:13*
@@ -217,6 +229,54 @@ ANA is advising passengers to use airport check-in kiosks or other available met
 The company is investigating whether personal information belonging to mileage program members or other data may have been compromised. It added that it remains unclear when the affected services will be fully restored.
 
 ANA and other airlines experienced cancellations and delays on Wednesday due to system failures. ANA says that involved other systems than those affected in the latest incident.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### US rallies condemn anti-Asian violence after NY killing | NHK WORLD-JAPAN News
+
+*2026-12-14 08:23*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261214de91037_E0000271295_L.jpg&q=75"></div>
+
+Momentum to condemn anti-Asian discrimination and violence has been building with rallies across the United States since a Chinese immigrant died following an attack on a New York City subway.
+
+The chef in his 40s was attacked by teenagers on his way home from work last month. He died on December 4 from severe head injuries.
+
+Protest rallies were held across the US on Saturday. A large crowd gathered at a Manhattan square near Chinatown, where demonstrators held placards bearing such messages as "Asian Lives Matter."
+
+Police arrested three teenagers in connection with the attack, though authorities note that there is not enough evidence to support hate crime charges.
+
+Still, many demonstrators believe discrimination played a role in the attack, chanting slogans such as "Stop Asian Hate."
+
+A Taiwan-born doctor who took part in the rally said everyone feels worried even when they just want to go to the doctor or a supermarket. He added that violence against Asians is continuing, warning that Japanese and South Korean people could also become targets.
+
+On the same day, a memorial gathering was held in front of the subway station where the violence occurred. The victim's cousin called on local communities to unite to prevent a recurrence, saying: "When you break one chopstick, it's easy. When all the chopsticks, 20 chopsticks stick together, it's hard to break it as one."
+
+People of various races and religions attended the gathering, taking the podium to call for solidarity. Afterward, participants laid flowers and placed candles at the site.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### Japan's Diet passes bill to cut consumption tax on food | NHK WORLD-JAPAN News
+
+*2026-12-14 14:23*
+
+Japan's Diet has passed legislation to cut the consumption tax on food to 1 percent for two years starting from April.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261214de91250_E0000272208_L.jpg&q=75"></div>
+
+The bill was initially rejected by a majority of opposition lawmakers at an Upper House committee on Friday.
+
+But on Monday, the Upper House approved the legislation at a plenary session with support from the main governing Liberal Democratic Party, coalition partner the Japan Innovation Party, and other lawmakers.
+
+The bill passed by a vote of 126 to 117.
+
+It's the first time in 47 years that government-sponsored legislation rejected by an Upper House committee has passed at a plenary session and become law.
+
+And it will be the first cut to the consumption tax since Japan introduced the levy in 1989.
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
@@ -252,32 +312,6 @@ Takaichi is also hoping to exchange opinions with US President Donald Trump duri
 
 
 ---
-### US rallies condemn anti-Asian violence after NY killing | NHK WORLD-JAPAN News
-
-*2026-12-14 08:23*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261214de91037_E0000271295_L.jpg&q=75"></div>
-
-Momentum to condemn anti-Asian discrimination and violence has been building with rallies across the United States since a Chinese immigrant died following an attack on a New York City subway.
-
-The chef in his 40s was attacked by teenagers on his way home from work last month. He died on December 4 from severe head injuries.
-
-Protest rallies were held across the US on Saturday. A large crowd gathered at a Manhattan square near Chinatown, where demonstrators held placards bearing such messages as "Asian Lives Matter."
-
-Police arrested three teenagers in connection with the attack, though authorities note that there is not enough evidence to support hate crime charges.
-
-Still, many demonstrators believe discrimination played a role in the attack, chanting slogans such as "Stop Asian Hate."
-
-A Taiwan-born doctor who took part in the rally said everyone feels worried even when they just want to go to the doctor or a supermarket. He added that violence against Asians is continuing, warning that Japanese and South Korean people could also become targets.
-
-On the same day, a memorial gathering was held in front of the subway station where the violence occurred. The victim's cousin called on local communities to unite to prevent a recurrence, saying: "When you break one chopstick, it's easy. When all the chopsticks, 20 chopsticks stick together, it's hard to break it as one."
-
-People of various races and religions attended the gathering, taking the podium to call for solidarity. Afterward, participants laid flowers and placed candles at the site.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
 ### N.Korea calls Japan missile sites 'targets' | NHK WORLD-JAPAN News
 
 *2026-12-13 20:03*
@@ -295,52 +329,6 @@ In the statement, Kim said what he described as moves by Japanese "neo-militaris
 Russia's Foreign Ministry also criticized the deployment, saying Moscow would be forced to take countermeasures to offset the threat.
 
 China's Foreign Ministry likewise condemned the move, saying it clearly exceeds the scope of Japan's exclusively defense-oriented policy.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
-### Japan's Diet passes bill to cut consumption tax on food | NHK WORLD-JAPAN News
-
-*2026-12-14 14:23*
-
-Japan's Diet has passed legislation to cut the consumption tax on food to 1 percent for two years starting from April.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261214de91250_E0000272208_L.jpg&q=75"></div>
-
-The bill was initially rejected by a majority of opposition lawmakers at an Upper House committee on Friday.
-
-But on Monday, the Upper House approved the legislation at a plenary session with support from the main governing Liberal Democratic Party, coalition partner the Japan Innovation Party, and other lawmakers.
-
-The bill passed by a vote of 126 to 117.
-
-It's the first time in 47 years that government-sponsored legislation rejected by an Upper House committee has passed at a plenary session and become law.
-
-And it will be the first cut to the consumption tax since Japan introduced the levy in 1989.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
-### Rare grouses in Japan molt into pure white winter plumage | NHK WORLD-JAPAN News
-
-*2026-12-13 15:29*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261213de90807_E0000270165_L.jpg&q=75"></div>
-
-Rare snow grouses have molted into their pure white winter plumage at a zoo in Toyama City, central Japan.
-
-The Toyama City Family Park is working on breeding and rearing Japanese rock ptarmigans, a Special Natural Monument of Japan. Some of the birds, primarily young ones hatched at the zoo in July, are now on public display.
-
-The natural habitat of the species is high mountains like Japan's Northern Alps. The birds' plumage turns wintry white as daylight hours grow shorter. This helps them blend into the snowy landscape and become harder for predators to find.
-
-As winter nears, the zoo reduces the amount of time the lights are on in the breeding space to recreate the natural environment.
-
-Male and female birds have different colored winter feathers on their faces. The zoo found that five were male and one was female among the six birds that hatched this summer.
-
-The zoo says visitors will be able to see the birds in their winter finery until around February. After that, they gradually molt into black and brown summer plumage.
-
-Akiba Yuki of the park said a zoo is the best place to see pure white ptarmigans. She said she would like visitors to check out the white feathers covering the birds right down to their toes, and notice the differences between male and female specimens.
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
@@ -371,22 +359,6 @@ Twelve percent called for a significant increase, and 41 percent said the budget
 Successive Japanese governments have maintained the Three Non-Nuclear Principles of not possessing, not producing, and not permitting the introduction of nuclear weapons into the country.
 
 Asked about their opinions on the principles, 56 percent said they should be maintained, 35 percent called for a revision, and 9 percent said they could not say or did not answer.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
-### Bangkok ferry crash injures at least 24 | NHK WORLD-JAPAN News
-
-*2026-12-14 21:45*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261214de91505_E0000274845_L.jpg&q=75"></div>
-
-Thai authorities are investigating what caused a ferry accident in Bangkok on Sunday that left at least 24 people injured, including 19 foreign nationals.
-
-Authorities say Japanese, South Koreans, Singaporeans and Malaysians were among the foreign nationals injured when the vessel hit a pier on the Chao Phraya River. None are in serious condition. Officials say the boat's transmission system may have malfunctioned. Local transport authorities have ordered tighter safety checks on passenger boats and piers.
-
-The accident comes just as tourist numbers are expected to surge for the New Year holiday period.
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
@@ -461,6 +433,34 @@ The Malaysian government suspended construction at one time, citing the project'
 The Transport Ministry regards the project as an important development in transportation infrastructure, which will drastically reduce travel time, narrow regional gaps and promote economic growth.
 
 The railway is scheduled to be fully operational in January 2028.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### Foreign accounts posing as Japanese flood social media | NHK WORLD-JAPAN News
+
+*2026-12-14 12:24｜NHK (Japan Broadcasting Corporation)*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261202de84791_E0000232974_L.jpg&q=75"></div>
+
+A growing number of overseas social media accounts have been posting content that appears to be from Japanese users. Many are believed to be AI-generated with the aim of generating revenue, and some contain anti-foreigner narratives.
+
+A post on X from someone claiming to be a Japanese taxi driver relating their experience with a foreign passenger went viral in November. It said the passenger complained about payment, leading to a dispute, and was viewed nearly two million times.
+
+But the account behind the post listed its location as Africa and had repeatedly shared stories that presented the author as Japanese. They included claims that the car of a colleague's mother was hit by a foreigner, and others involving disputes on a bullet train with a non-Japanese.
+
+These posts began to surge in September and more than 10,000 had appeared by mid-November. NHK analyzed 13 accounts that repeatedly shared such content. Together they posted more than 6,500 times in the month through November 15, and they were reposted more than 145,000 times. Posts containing anti-foreigner or discriminatory content were particularly likely to gain traction. A total of 129 such posts were reposted about 48,000 times. One was reposted more than 12,000 times.
+
+Some posts contained phrases indicating that AI had been used to generate them, such as instructions to shorten the text for X. These accounts appear to have repeatedly posted AI-generated content in an effort to increase views and earn revenue.
+
+Similar cases have occurred before, when overseas-based accounts spread unverified or false information in Japanese. After the Noto Peninsula earthquake in January 2024, accounts listing locations such as Pakistan, India and the United Arab Emirates posted false rescue requests on X. The posts were deemed to be from "impression zombies" - Japanese slang for accounts earning revenue through large numbers of impressions, or views. Some of the posts disrupted rescue efforts and made accurate disaster information harder to find. One Pakistani man told NHK that he had repeatedly posted in Japanese to earn money. Recently, content depicting Japanese family life and everyday experiences has been posted by accounts based in countries including South Korea, Vietnam and India. Those posts are believed to have been generated using AI. Some of the accounts have posted what appear to be manuals on how to create Japanese-language content, while others have shared reports of the revenue they earned from such activity.
+
+NHK reached out to one of the accounts that listed its location as "Africa". It had posted content giving the impression the writer was Japanese and included posts containing discriminatory remarks about foreigners. The account responded by asking what benefit it would gain from speaking to NHK and stopped replying.
+
+Taira Kazuhiro, a professor at J. F. Oberlin University in Tokyo, who specializes in the flow of information on social media, says X has a large user base in Japan compared with many countries, making it an attractive market for people seeking to generate revenue. He says advances in generative AI may be contributing to the rise of a new type of "impression zombie" account. These can produce natural-sounding Japanese posts that are increasingly difficult to distinguish from those of genuine Japanese users.
+
+Taira says posts about foreigners may spread more easily because many are designed to attract attention and provoke anger. He points out that some content creators have realized that posts about foreigners are particularly effective at generating engagement with Japanese users. The professor cautions people against reacting immediately to posts that use emotionally charged language. He advises users to take time to check the source and examine what kind of account is behind the content.
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 

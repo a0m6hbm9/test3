@@ -1,3 +1,83 @@
+### That shit happens! Real life, I’ll stomp you fuck out!
+
+*2026-12-14 21:29｜Cofacts 真的假的（社群查核資料）*
+
+That shit happens! Real life, I’ll stomp you fuck out!
+
+Keep talking, keep talking!
+
+Real life, real life.
+
+Keep talking, I'm telling you, if you don't back the fuck up away from me, I'm telling you, I'm telling you, you're gonna have a problem. I'm telling you back the fuck up away from me.
+
+You see that, I don't give a fuck about none of that. You're gonna back the fuck up away from me, you understand that? You're gonna back the fuck up.
+
+Check. 注意安全。注意安全。我已经录了，我已经录了，我已经录了。
+
+I bet you to fuck you well.
+
+Bitch back the fuck up.
+
+The fuck wrong, motherfucker? That’s why y'all get stomped the fuck up.
+
+Wow, what a great example for your kids. What a great example for your kids, for your little one. What a great example. What a great example. Hey, look at your Open the poster, open the poster. You remember your friend?
+
+Keep talking.
+
+
+---
+### 向凌云 ·追蹤
+
+*2026-12-14 21:29｜Cofacts 真的假的（社群查核資料）*
+
+向凌云 ·追蹤
+
+9小時·日
+
+昨晚和平集會後,我們在地鐵紅線(Metro Red
+
+Line)上遭到威脅和嘲笑——兩個年輕孩子面前。
+
+當我們選擇退後並緩和局勢時,攻擊者把我們的
+
+手機打開並反覆嘲笑我們:「這就是你們被踩踏的
+
+原因。」
+
+克制不是軟弱。對致命暴力和威脅和平通勤者的
+
+受害者進行嘲笑,在我們的城市沒有任何地方。
+
+分享這個訊息,鼓勵大家保持警覺,互相保護,
+
+並堅定地對抗仇恨和交通暴力。
+
+\#StopAsianHate #PublicSafety
+
+\#TransitSafety #StandAgainstHate
+
+\#EndViolence #CommunityUnity
+
+☆為此翻譯評分
+
+
+---
+### 關於梁傑財事件，這就是某些黑人的水準！😱😱😱
+
+*2026-12-14 21:29｜Cofacts 真的假的（社群查核資料）*
+
+關於梁傑財事件，這就是某些黑人的水準！😱😱😱
+
+
+---
+### https://youtu.be/gZTW9x-hGEE?si=HNPyOy6owjpRyJbm
+
+*2026-12-14 21:18｜Cofacts 真的假的（社群查核資料）*
+
+https://youtu.be/gZTW9x-hGEE?si=HNPyOy6owjpRyJbm
+
+
+---
 ### 賴清德到處強姦護理師、立委助理、貪污勞力士手錶。賴清德集結武裝部隊到處強姦市民美術師女人。賴清德集結武裝部隊、武裝車隊到處貪污公器私用、貪污酒、貪污土地、貪污房…
 
 *2026-12-14 20:09｜Cofacts 真的假的（社群查核資料）*
@@ -1035,51 +1115,3 @@ iMessage
 *2026-12-14 05:33｜Cofacts 真的假的（社群查核資料）*
 
 https://www.facebook.com/share/r/1AEKgTYP21/
-
-
----
-### 焦點
-
-*2026-12-14 05:09｜Cofacts 真的假的（社群查核資料）*
-
-焦點
-
-屋頂恐成共軍導航基地 全
-
-台已47處
-
-
----
-### •請注意你家大樓屋頂
-
-*2026-12-14 05:09｜Cofacts 真的假的（社群查核資料）*
-
-•請注意你家大樓屋頂
-
-有沒有被裝這個15cm碟形天線它的用途是幫中共導引飛彈、無人機一旦發現 請通報 法務部調查局
-
-•專線：0800-007-007
-
-•信籍：service@mjib.gov.tw
-
-• 官網：mjib.gov.tw
-
-焦點
-
-屋頂恐成共軍導航基地
-
-
----
-### 2027年4月移工可以申請永居的有10萬，以後台灣不知東南亞那一個國家佔有，移工家屬以後也可以依親，只要外籍移工家人生重病都來台灣，台灣人的資源最後都被稀釋，所…
-
-*2026-12-14 05:05｜Cofacts 真的假的（社群查核資料）*
-
-2027年4月移工可以申請永居的有10萬，以後台灣不知東南亞那一個國家佔有，移工家屬以後也可以依親，只要外籍移工家人生重病都來台灣，台灣人的資源最後都被稀釋，所以永居是那個人通過的？
-
-
----
-### https://www.facebook.com/share/v/192RMLjzES/
-
-*2026-12-14 03:49｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/192RMLjzES/
